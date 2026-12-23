@@ -32,7 +32,7 @@ $\binom{n}{j} = n(n - 1) \cdots (n - j + 1)/j!$ yazın; bu, $n$'ye göre dereces
 $S$, $S_0$'ı Artin halkası olan ve $S_0$-cebiri olarak $S_1$'in $r$ elemanıyla üretilen bir dereceli halka olsun. $M$ sonlu üreteçli bir dereceli $S$-modülü olsun.
 
 1. $\operatorname{HS}_M(t) = \dfrac{N(t)}{(1 - t)^r}$ olan bir $N \in \mathbb{Z}[t]$ polinomu vardır.
-2. Yeterince büyük her $n$ için $H_M(n) = P_M(n)$ olan biricik bir $P_M \in \mathbb{Q}[n]$ polinomu vardır ve $P_M \ne 0$ ise $\deg P_M \le r - 1$ olur.
+2. $H_M(n) = P_M(n)$ eşitliğini yeterince büyük her $n$ için sağlayan biricik bir $P_M \in \mathbb{Q}[n]$ polinomu vardır ve $P_M \ne 0$ ise $\deg P_M \le r - 1$ olur.
 3. $P_M \ne 0$ ise, $g(1) \ne 0$ olmak üzere $\operatorname{HS}_M(t) = g(t)/(1 - t)^c$ yazmak için $1 - t$ çarpanlarını sadeleştirin. O zaman $c \ge 1$, $\deg P_M = c - 1$ olur ve $P_M$'nin baş katsayısı $g(1)/(c - 1)!$'dir.
 :::
 

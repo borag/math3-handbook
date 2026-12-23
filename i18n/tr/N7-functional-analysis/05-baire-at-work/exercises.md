@@ -69,7 +69,7 @@ $E_n x = (x_1, \dots, x_n, 0, 0, \ldots)$ olsun.
 :::
 
 ::: exercise exr:omap-lean {level=2 lean=true}
-Lean'de Mathlib ile `E` ve `F` gerçek Banach uzayları ve `T : E →L[ℝ] F` örten olsun. @thm:omap-open-mapping teoremindeki gibi `IsOpenMap T`'yi ispatlayın. Sonra `T` birebir de olsun ve @thm:omap-bounded-inverse teoremindeki gibi, her `y` için `T (S y) = y` olan bir `S : F →L[ℝ] E` kurun.
+Lean'de Mathlib ile `E` ve `F` gerçek Banach uzayları ve `T : E →L[ℝ] F` örten olsun. @thm:omap-open-mapping teoremindeki gibi `IsOpenMap T`'yi ispatlayın. Sonra `T` birebir de olsun ve @thm:omap-bounded-inverse teoremindeki gibi, `T (S y) = y` eşitliğini her `y` için sağlayan bir `S : F →L[ℝ] E` kurun.
 :::
 
 ::: exercise exr:omap-open-from-inverse {level=3}

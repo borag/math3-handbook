@@ -10,7 +10,7 @@ Laplace dönüşümü, sabit katsayılı bir doğrusal denklemi ve başlangıç 
 
 ## Dönüşüm
 
-Bir $f \colon [0, \infty) \to \mathbb{C}$ fonksiyonu için, her $t \ge 0$ için $|f(t)| \le Me^{\alpha t}$ olacak biçimde $M$ ve $\alpha$ sabitleri varsa, $f$ fonksiyonu $\alpha$ [üstel mertebe]{.idx}sindendir. Her sınırlı aralıkta $f$'nin yalnızca sonlu sayıda sıçraması varsa, her sıçrama noktasında tek yönlü limitler varsa ve $f$ başka yerlerde sürekliyse, $f$ parçalı süreklidir.
+Bir $f \colon [0, \infty) \to \mathbb{C}$ fonksiyonu için, $|f(t)| \le Me^{\alpha t}$ eşitsizliğini her $t \ge 0$ için sağlayan $M$ ve $\alpha$ sabitleri varsa, $f$ fonksiyonu $\alpha$ [üstel mertebe]{.idx}sindendir. Her sınırlı aralıkta $f$'nin yalnızca sonlu sayıda sıçraması varsa, her sıçrama noktasında tek yönlü limitler varsa ve $f$ başka yerlerde sürekliyse, $f$ parçalı süreklidir.
 
 ::: definition def:lsys-laplace (Laplace dönüşümü)
 $f$, $[0, \infty)$ üzerinde parçalı sürekli ve $\alpha$ üstel mertebesinden olsun. $f$'nin **Laplace dönüşümü** (Laplace transform) şu fonksiyondur:

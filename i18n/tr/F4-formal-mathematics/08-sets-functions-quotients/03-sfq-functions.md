@@ -134,7 +134,7 @@ Bir `Equiv` veridir, önerme değildir. `α ≃ β` tipinin iki terimi farklı o
 F1, @thm:bijective-iff-inverse teoremini ispatladı: bir fonksiyon ancak ve ancak tersi varsa birebir örtendir. Lean'de tersten birebir örten dönüşüme giden yön, verilen dönüşümler hakkında bir ispattır. Öbür yön ise ters dönüşümü kurmak zorundadır.
 
 ::: theorem thm:sfq-bijective-equiv (Birebir örten dönüşüm paketli eşleme verir)
-`f : α → β` birebir örten olsun. O zaman her `a` için `e a = f a` olan bir `e : α ≃ β` vardır.
+`f : α → β` birebir örten olsun. O zaman öyle bir `e : α ≃ β` vardır ki her `a` için `e a = f a` olur.
 :::
 
 ::: proof

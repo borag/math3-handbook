@@ -29,7 +29,7 @@ $\kappa$ sonsuz bir kardinal olsun. $|X| < \operatorname{cf} \kappa$ olan her $X
 :::
 
 ::: proof
-$X$ kofinal olsaydı, sıra tipi en az $\operatorname{cf} \kappa$ olurdu. $\operatorname{cf} \kappa$ bir kardinal olduğu için (@prop:cof-cof-cof) bu durumda $|X| \ge \operatorname{cf} \kappa$ olurdu. Demek ki $X$ kofinal değildir ve her $\gamma \in X$ için $\gamma < \beta$ olan bir $\beta < \kappa$ vardır.
+$X$ kofinal olsaydı, sıra tipi en az $\operatorname{cf} \kappa$ olurdu. $\operatorname{cf} \kappa$ bir kardinal olduğu için (@prop:cof-cof-cof) bu durumda $|X| \ge \operatorname{cf} \kappa$ olurdu. Demek ki $X$ kofinal değildir ve öyle bir $\beta < \kappa$ vardır ki her $\gamma \in X$ için $\gamma < \beta$ olur.
 :::
 
 ::: lean lem:cof-bounded

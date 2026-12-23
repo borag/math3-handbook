@@ -105,7 +105,7 @@ return c
 ## Asimptotik olarak iyi kodlar
 
 ::: definition def:cbd-asymptotically-good (Asimptotik olarak iyi aile)
-$C_1, C_2, \dots$, sabit bir alfabe üzerinde, uzunlukları sonsuza ıraksayan kodlar olsun. Her $C_i$'nin oranı en az $R_0$ ve göreli uzaklığı en az $\delta_0$ olacak biçimde $R_0 > 0$ ve $\delta_0 > 0$ sayıları varsa, bunlara **asimptotik olarak iyi kod ailesi** (asymptotically good family of codes) denir.
+$C_1, C_2, \dots$, sabit bir alfabe üzerinde, uzunlukları sonsuza ıraksayan kodlar olsun. Her $C_i$'nin oranının en az $R_0$ ve göreli uzaklığının en az $\delta_0$ olduğu, bütün kodlar için ortak $R_0 > 0$ ve $\delta_0 > 0$ sayıları varsa bu kodlara **asimptotik olarak iyi kod ailesi** (asymptotically good family of codes) denir.
 :::
 
 Böyle kodlar her uzunlukta sembollerinin sabit bir kesrinde ileti taşır ve konumların sabit bir kesrine kadar hatayı düzeltir. @thm:cbd-asymptotic gereğince her $q$ için vardırlar. Daha fazlasını söyleyebiliriz: doğrusal kodların büyük bölümü böyle aileler oluşturur.

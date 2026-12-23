@@ -46,7 +46,7 @@ Bu, **doğrusal formlar üzerine Minkowski teoremi**dir (Minkowski's theorem on 
 Yaklaştırma üzerine Dirichlet teoremi (T1, @prop:cfr-dirichlet) hemen çıkar. T1 onu tek bir sayı için güvercin yuvası ilkesiyle ya da sürekli kesirlerle ispatlar. Bu kısmın yöntemi birkaç sayıyı birlikte ele alır.
 
 ::: corollary cor:geon-dirichlet (Birkaç sayı için Dirichlet teoremi)
-$x_1, \dots, x_m$ gerçek sayılar ve $N \geq 1$ bir tam sayı olsun. $1 \leq q \leq N^m$ ve bütün $i$'ler için $\lvert qx_i - p_i \rvert < \frac1N$ olan $q, p_1, \dots, p_m$ tam sayıları vardır.
+$x_1, \dots, x_m$ gerçek sayılar ve $N \geq 1$ bir tam sayı olsun. Öyle $q, p_1, \dots, p_m$ tam sayıları vardır ki $1 \leq q \leq N^m$ ve bütün $i$'ler için $\lvert qx_i - p_i \rvert < \frac1N$ olur.
 :::
 
 ::: proof

@@ -92,7 +92,7 @@ $L_8$ (üstte) ve $L_9$ (altta) üzerinde üç turluk bir oyun. Kopyalayan @prop
 :::
 
 ::: proposition prop:dfn-even-not-definable (Çift olma birinci mertebeden değildir)
-Her $m \geq 1$ için ancak ve ancak $m$ çift ise $L_m \models \sigma$ olacak biçimde, $\{<\}$ dilinde bir $\sigma$ cümlesi yoktur.
+$\{<\}$ dilinde, bütün $m \geq 1$ değerlerinde birden “$L_m \models \sigma$ ancak ve ancak $m$ çift ise geçerlidir” koşulunu sağlayan bir $\sigma$ cümlesi yoktur.
 :::
 
 ::: proof

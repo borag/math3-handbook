@@ -42,9 +42,9 @@ Bu durumda çözüm bir sabit farkıyla biriciktir. $\int_U u \, dx = 0$ olan ç
 ::: proof
 *Koşul gereklidir*: $v = 1$ alın.
 
-*Ortalaması $0$ olan fonksiyonlar.* $H = \{ v \in H^1(U) : \int_U v \, dx = 0 \}$ olsun. Bu, $H^1(U)$'nun kapalı bir alt uzayıdır. Poincaré-Wirtinger eşitsizliği (@thm:esm-poincare-wirtinger) gereğince $v \in H$ için $\lVert v \rVert \le C_1 \lVert \nabla v \rVert$ olan bir $C_1$ sabiti vardır. Demek ki
+*Ortalaması $0$ olan fonksiyonlar.* $H = \{ v \in H^1(U) : \int_U v \, dx = 0 \}$ olsun. Bu, $H^1(U)$'nun kapalı bir alt uzayıdır. Poincaré-Wirtinger eşitsizliği (@thm:esm-poincare-wirtinger) gereğince öyle bir $C_1$ sabiti vardır ki $v \in H$ için $\lVert v \rVert \le C_1 \lVert \nabla v \rVert$ olur. Demek ki
 $$ \int_U A \nabla v \cdot \nabla v \, dx \ge a_0 \lVert \nabla v \rVert^2 \ge \frac{a_0}{1 + C_1^2} \lVert v \rVert_{H^1(U)}^2 , \qquad v \in H . $$
-$\ell(v) = \int_U f v \, dx + \int_{\partial U} h v \, dS$ fonksiyoneli, @thm:esb-trace gereğince $H^1(U)$ üzerinde sınırlıdır ve normu en çok $C_2 (\lVert f \rVert + \lVert h \rVert_{L^2(\partial U)})$'dur. @thm:hilb-lax-milgram gereğince her $v \in H$ için $\int_U A \nabla u \cdot \nabla v \, dx = \ell(v)$ olan yalnız bir $u \in H$ vardır ve $u$ kestirimi sağlar.
+$\ell(v) = \int_U f v \, dx + \int_{\partial U} h v \, dS$ fonksiyoneli, @thm:esb-trace gereğince $H^1(U)$ üzerinde sınırlıdır ve normu en çok $C_2 (\lVert f \rVert + \lVert h \rVert_{L^2(\partial U)})$'dur. @thm:hilb-lax-milgram gereğince öyle yalnız bir $u \in H$ vardır ki her $v \in H$ için $\int_U A \nabla u \cdot \nabla v \, dx = \ell(v)$ olur ve $u$ kestirimi sağlar.
 
 *Bütün test fonksiyonları.* Her $v \in H^1(U)$, $v_0 \in H$ ve bir $t$ sabiti ile $v_0 + t$'dir. Sabit için sol taraf $0$'dır ve @eq:ewk-compatibility gereğince $\ell(t) = 0$'dır. Demek ki $u$ bir zayıf çözümdür.
 

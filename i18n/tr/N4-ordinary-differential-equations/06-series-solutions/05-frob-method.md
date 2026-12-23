@@ -20,9 +20,9 @@ $0$, @eq:frob-regular denkleminin bir düzgün tekil noktası olsun ve $p$ ile $
 :::
 
 ::: proof
-$F(r) = (r - r_1)(r - r_2)$ olduğundan, $d = r_1 - r_2 \ge 0$ için $F(r_1 + k) = k (k + d)$ ve $F(r_2 + k) = k (k - d)$ olur. Birincisi $k \ge 1$ için en az $k^2$'dir. $d$ bir tam sayı değilse ikincisinin $k \ge 1$ için sıfırı yoktur ve $(k - d)/k \to 1$ olduğundan, her $k \ge 1$ için $|k - d| \ge \delta k$ olacak şekilde bir $\delta \in (0, 1]$ vardır. Böylece $r = r_1$ için ve ikinci durumda $r = r_2$ için @eq:frob-frobenius-recurrence bütün $a_k$ değerlerini belirler ve $|F(r + k)| \ge \delta k^2$ olur; $r_1$ için $\delta = 1$'dir.
+$F(r) = (r - r_1)(r - r_2)$ olduğundan, $d = r_1 - r_2 \ge 0$ için $F(r_1 + k) = k (k + d)$ ve $F(r_2 + k) = k (k - d)$ olur. Birincisi $k \ge 1$ için en az $k^2$'dir. $d$ bir tam sayı değilse ikincisinin $k \ge 1$ için sıfırı yoktur ve $(k - d)/k \to 1$ olduğundan, öyle bir $\delta \in (0, 1]$ vardır ki her $k \ge 1$ için $|k - d| \ge \delta k$ olur. Böylece $r = r_1$ için ve ikinci durumda $r = r_2$ için @eq:frob-frobenius-recurrence bütün $a_k$ değerlerini belirler ve $|F(r + k)| \ge \delta k^2$ olur; $r_1$ için $\delta = 1$'dir.
 
-$0 < \rho < R$ olacak şekilde bir $\rho$ seçin. @thm:frob-analytic ispatındaki gibi, her $m$ için $|p_m| \le M \rho^{-m}$ ve $|q_m| \le M \rho^{-m}$ olacak şekilde bir $M$ vardır. $j < k$ için
+$0 < \rho < R$ olacak şekilde bir $\rho$ seçin. @thm:frob-analytic ispatındaki gibi, öyle bir $M$ vardır ki her $m$ için $|p_m| \le M \rho^{-m}$ ve $|q_m| \le M \rho^{-m}$ olur. $j < k$ için
 $$ \big| (r + j) p_{k-j} + q_{k-j} \big| \le M (|r| + j + 1) \rho^{-(k-j)} \le M (|r| + 1) \, k \, \rho^{-(k-j)} . $$
 $K = M(|r| + 1)/\delta$ alınırsa indirgeme bağıntısı şunu verir:
 $$ |a_k| \le \frac{K}{k} \sum_{j=0}^{k-1} \rho^{-(k-j)} |a_j| , \qquad k \ge 1 . $$

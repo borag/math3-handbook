@@ -61,7 +61,7 @@ $p > 1$ için bu sınırlı değildir ve gerçekten de $s \notin W^{1,p}$'dir. $
 Adımları $h = 0.4$, $0.2$ ve $0.1$ olan fark bölümleri. (a) $|x|$ için $-1$ ile $1$ arasında kalırlar ve işarete yakınsarlar. (b) Bir basamak için, yüksekliği $\frac1h$ ve genişliği $h$ olan dikdörtgenlerdir. Alan her zaman $1$'dir.
 :::
 
-$p = \infty$ için 2. madde doğrudur: fark bölümleri bütün yönlerde sınırlı olan bir fonksiyon, $U$ içindeki her yuvar üzerinde, hemen her yerde bir Lipschitz fonksiyonuna eşittir ve @prop:esb-lipschitz uygulanır.
+$p = \infty$ için 2. madde doğrudur: fark bölümleri bütün yönlerde sınırlı olan bir fonksiyon, $U$ içindeki her yuvar üzerinde, bir Lipschitz fonksiyonuna hemen her yerde eşittir ve @prop:esb-lipschitz uygulanır.
 
 ::: pitfall pit:edq-one-sequence (Kümeye bağlı olan bir sınır)
 2\. maddede $K$ sabiti $V$'ye bağlı olmamalıdır. Sınır $V$'ye bağlıysa her $V \Subset U$ için $\partial_k u \in L^p(V)$ elde ederiz ve $\partial U$'nun yakınındaki davranış hakkında hiçbir şey elde etmeyiz. $(0, 1)$ üzerinde $\log x$ fonksiyonu $p = 2$ için bir örnektir: fark bölümleri her $(\delta, 1 - \delta)$ aralığı üzerinde sınırlıdır.

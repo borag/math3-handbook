@@ -18,7 +18,7 @@ Refleksif bir uzay tamdır: $J$, $X$'ten $X^{**}$ üzerine bir izometrik izomorf
 
 Sonlu boyutlu her normlu uzay refleksiftir (@exr:refl-finite-dim).
 
-Bir $H$ Hilbert uzayı refleksiftir. Riesz-Fréchet teoremi (@thm:hilb-riesz-frechet) gereğince her $f \in H^*$, tek bir $y_f \in H$ için $\langle y_f, \cdot \rangle$'dir ve $\lVert f \rVert = \lVert y_f \rVert$ olur. Gerçek skalerlerle $f \mapsto y_f$ dönüşümü doğrusaldır, dolayısıyla $H^*$, $\langle f, g \rangle = \langle y_f, y_g \rangle$ ile bir Hilbert uzayıdır. $\Phi \in H^{**}$ olsun. $H^*$'a uygulanan teorem, her $f$ için $\Phi(f) = \langle y_f, y_g \rangle = f(y_g)$ olan bir $g \in H^*$ verir. Demek ki $\Phi = J y_g$'dir.
+Bir $H$ Hilbert uzayı refleksiftir. Riesz-Fréchet teoremi (@thm:hilb-riesz-frechet) gereğince her $f \in H^*$, tek bir $y_f \in H$ için $\langle y_f, \cdot \rangle$'dir ve $\lVert f \rVert = \lVert y_f \rVert$ olur. Gerçek skalerlerle $f \mapsto y_f$ dönüşümü doğrusaldır, dolayısıyla $H^*$, $\langle f, g \rangle = \langle y_f, y_g \rangle$ ile bir Hilbert uzayıdır. $\Phi \in H^{**}$ olsun. $H^*$'a uygulanan teorem, $\Phi(f) = \langle y_f, y_g \rangle = f(y_g)$ eşitliğini her $f$ için sağlayan bir $g \in H^*$ verir. Demek ki $\Phi = J y_g$'dir.
 
 ::: proposition prop:refl-ellp ($L^p$ uzayları refleksiftir)
 $1 < p < \infty$ ve $\mu$ bir ölçü olsun. O zaman $L^p(\mu)$ refleksiftir. Özel olarak $\ell^p$ refleksiftir.

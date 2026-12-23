@@ -29,7 +29,7 @@ $a > 1$ ile $H(p) = \frac{|p|^a}{a}$ olsun ve $b$, $\frac1a + \frac1b = 1$ olan 
 $H \colon \mathbb{R}^n \to \mathbb{R}$ dışbükey ve süperlineer olsun.
 
 1. @eq:phj-lagrangian içindeki maksimum her $q$ için vardır ve $L$ dışbükey ve süperlineerdir.
-2. Her $p$ için, bütün $r \in \mathbb{R}^n$'ler için $H(r) \ge H(p) + q \cdot (r - p)$ olan bir $q$ vardır.
+2. Her $p$ için, öyle bir $q$ vardır ki bütün $r \in \mathbb{R}^n$'ler için $H(r) \ge H(p) + q \cdot (r - p)$ olur.
 3. Her $p$ için $H(p) = \max_{q \in \mathbb{R}^n} \big( p \cdot q - L(q) \big)$'dur.
 :::
 

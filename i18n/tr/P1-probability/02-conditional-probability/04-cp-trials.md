@@ -16,7 +16,7 @@ kümesi, bu kelimeyle başlayan sonuçları içerir. İlk $n$ atış kelimeyi ve
 $$\mathbb{P}([a_1 \dots a_n]) = p^{k} (1 - p)^{n - k}, \quad \text{burada } k = a_1 + \dots + a_n \text{ tura sayısıdır.}$$
 
 ::: theorem thm:cp-coin-tossing (Sonsuz yazı tura atma modeli)
-$\mathcal{F}$, bütün $[a_1 \dots a_n]$ kümelerini içeren, $\Omega = \{0, 1\}^{\mathbb{N}_{\ge 1}}$ üzerindeki en küçük σ-cebir olsun. $(\Omega, \mathcal{F})$ üzerinde, her sonlu kelime için $\mathbb{P}([a_1 \dots a_n]) = p^k (1 - p)^{n - k}$ olacak şekilde tek bir $\mathbb{P}$ olasılık ölçüsü vardır. Bu uzayda $n = 1, 2, \dots$ için $H_n = \{\omega : \omega_n = 1\}$ olayları karşılıklı bağımsızdır ve $\mathbb{P}(H_n) = p$ olur.
+$\mathcal{F}$, bütün $[a_1 \dots a_n]$ kümelerini içeren, $\Omega = \{0, 1\}^{\mathbb{N}_{\ge 1}}$ üzerindeki en küçük σ-cebir olsun. $(\Omega, \mathcal{F})$ üzerinde öyle tek bir $\mathbb{P}$ olasılık ölçüsü vardır ki her sonlu kelime için $\mathbb{P}([a_1 \dots a_n]) = p^k (1 - p)^{n - k}$ olur. Bu uzayda $n = 1, 2, \dots$ için $H_n = \{\omega : \omega_n = 1\}$ olayları karşılıklı bağımsızdır ve $\mathbb{P}(H_n) = p$ olur.
 :::
 
 ::: lean thm:cp-coin-tossing

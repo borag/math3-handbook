@@ -80,7 +80,7 @@ $E_1, E_2, \ldots$, ortalaması $1$ olan bağımsız üstel değişkenler olsun 
 $\mathbb{E}[\xi_1^4] < \infty$ ve $\sigma = 1$ olsun ve $\tau_n$, @thm:dnsk-skorokhod-embedding teoremindeki gibi olsun.
 
 1. $\mathbb{E}[\tau_1^2] \le 4 \, \mathbb{E}[\xi_1^4]$ olduğunu gösterin. $B_t^4 - 6 t B_t^2 + 3 t^2$ martingalini ve Cauchy-Schwarz eşitsizliğini kullanın.
-2. Her bir $\eta > 0$ için, bütün $n$'ler için $\mathbb{P}(\lvert B_{\tau_n} - B_n \rvert > C n^{1/4}) \le \eta$ olan bir $C$ olduğunu gösterin.
+2. Her bir $\eta > 0$ için, $\mathbb{P}(\lvert B_{\tau_n} - B_n \rvert > C n^{1/4}) \le \eta$ eşitsizliğini bütün $n$'ler için sağlayan bir $C$ olduğunu gösterin.
 :::
 
 ::: exercise exr:dnsk-limit-points {level=3}

@@ -91,7 +91,7 @@ Aslında $\mathcal{H}^s(C) = 1$ olur; @exr:haus-hausdorff alıştırması bunu i
 
 ## Açık küme koşulu
 
-Yukarıdaki sezgisel hesap, fazla çakışmayan kopyalara ihtiyaç duyar. Her $i$ için $f_i(V) \subseteq V$ ve her $i \ne j$ için $f_i(V) \cap f_j(V) = \varnothing$ olacak şekilde boş olmayan, sınırlı bir açık $V$ kümesi varsa $f_1, \dots, f_q$ benzerliklerinin **açık küme koşulu**nu (open set condition) sağladığı söylenir. Cantor kümesi için $V = (0, 1)$ alın; Sierpiński üçgeni için $T$'nin içindeki açık üçgeni alın. @fig:haus-koch, oranı $\frac13$ olan dört dönüşümden gelen Koch eğrisini, bir $V$ üçgeniyle gösteriyor.
+Yukarıdaki sezgisel hesap, fazla çakışmayan kopyalara ihtiyaç duyar. Boş olmayan, sınırlı bir açık $V$ kümesi $f_i(V) \subseteq V$ koşulunu her $i$ için ve $f_i(V) \cap f_j(V) = \varnothing$ koşulunu her $i \ne j$ için sağlıyorsa $f_1, \dots, f_q$ benzerliklerinin **açık küme koşulu**nu (open set condition) sağladığı söylenir. Cantor kümesi için $V = (0, 1)$ alın; Sierpiński üçgeni için $T$'nin içindeki açık üçgeni alın. @fig:haus-koch, oranı $\frac13$ olan dört dönüşümden gelen Koch eğrisini, bir $V$ üçgeniyle gösteriyor.
 
 ::: figure fig:haus-koch {fig=n6-haus-koch width=0.95}
 Koch eğrisinin $0$, $1$, $2$ ve $4$. aşamaları. Eğri, karmaşık gösterimle $f_1(z) = z/3$, $f_2(z) = e^{i\pi/3} z/3 + \frac13$, $f_3(z) = e^{-i\pi/3} z/3 + \frac12 + \frac{\sqrt3}{6} i$ ve $f_4(z) = z/3 + \frac23$ dönüşümlerinin çekicisidir. $k$. aşamada $4^k$ doğru parçası vardır ve uzunluk $(4/3)^k$'dır. Köşeleri $0$, $1$ ve $\frac12 + \frac{\sqrt3}{6} i$ olan açık $V$ üçgeni boyalıdır; $1$. aşamada onun dört görüntüsü de boyalıdır. Bunlar $V$ içinde kalır ve çakışmaz.

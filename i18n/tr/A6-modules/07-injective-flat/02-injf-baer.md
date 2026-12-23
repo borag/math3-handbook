@@ -13,7 +13,7 @@ $\mathbb{Z}/4$ halkası kendi üzerinde injektif modül müdür? Tanım her bire
 $\mathbb{Z}/4$-modülü $\mathbb{Z}/2$ bu sınamadan geçemez. $f(2) = 1$ olan $f: (2) \to \mathbb{Z}/2$ dönüşümü doğrusaldır, çünkü $\mathbb{Z}/4$ içinde $r \cdot 2 = 0$ yalnızca çift $r$ için olur. Bir $g$ genişlemesi için $g(2) = 2g(1) = 0 \neq 1$ olurdu.
 
 ::: theorem thm:injf-baer (Baer ölçütü)
-$R$ bir halka ve $E$ bir sol $R$-modül olsun. O zaman $E$, ancak ve ancak $R$'nin her sol ideali $I$ için her $R$-doğrusal $f: I \to E$ dönüşümü bir $R$-doğrusal $R \to E$ dönüşümüne genişliyorsa injektiftir. Denk olarak, böyle her $f$ için, her $a \in I$ için $f(a) = ae$ olacak biçimde bir $e \in E$ vardır.
+$R$ bir halka ve $E$ bir sol $R$-modül olsun. O zaman $E$, ancak ve ancak $R$'nin her sol ideali $I$ için her $R$-doğrusal $f: I \to E$ dönüşümü bir $R$-doğrusal $R \to E$ dönüşümüne genişliyorsa injektiftir. Denk olarak, böyle her $f$ için, öyle bir $e \in E$ vardır ki her $a \in I$ için $f(a) = ae$ olur.
 :::
 
 Koşulun iki biçimi birbirine denktir, çünkü bir $R$-doğrusal $g: R \to E$ dönüşümü $r \mapsto r\,g(1)$ biçimindedir. Dolayısıyla $g$, ancak ve ancak $e = g(1)$ için $I$ üzerinde $f(a) = ae$ ise $f$'yi genişletir.
@@ -23,7 +23,7 @@ Koşul, tanımın $A = I$, $B = R$ durumudur, bu yüzden her injektif modül bu 
 
 Kısmi genişleme, $A \subseteq C \subseteq B$ olan bir $C$ alt modülü ile $A$ üzerinde $f$ ile uyuşan bir $h: C \to E$ doğrusal dönüşümünden oluşan $(C, h)$ ikilisidir. $C \subseteq C'$ ve $h'$, $C$ üzerinde $h$ ile uyuşuyorsa $(C, h) \leq (C', h')$ yazın. $(A, f)$ ikilisi bir kısmi genişlemedir. $(C_k, h_k)$ kısmi genişlemelerden oluşan bir zincir olsun. $C_k$'lerin birleşimi olan $C$ bir alt modüldür, çünkü $C$'nin herhangi iki elemanı aynı $C_k$ içinde yer alır. $c \in C_k$ için $h(c) = h_k(c)$ alın. Bu, $k$'ye bağlı değildir, çünkü $h_k$'ler kesiştikleri yerde uyuşur. Böylece $(C, h)$ zincirin bir üst sınırıdır. Zorn lemması (@thm:fld-zorn) gereğince maksimal bir $(C, h)$ kısmi genişlemesi vardır.
 
-$C \neq B$ olduğunu varsayın ve $b \notin C$ olacak biçimde $b \in B$ seçin. $I = \{r \in R : rb \in C\}$ kümesi bir sol idealdir ve $\varphi(r) = h(rb)$, $I \to E$ doğrusal dönüşümüdür. Koşul gereğince her $r \in I$ için $h(rb) = re$ olan bir $e \in E$ vardır. $C' = C + Rb$ ve $h'(c + rb) = h(c) + re$ olsun. Bu iyi tanımlıdır: $c + rb = c' + r'b$ ise $(r - r')b = c' - c \in C$ olur, dolayısıyla $r - r' \in I$ ve $h(c') - h(c) = h((r - r')b) = (r - r')e$ bulunur. $h'$ doğrusaldır ve $C$ üzerinde $h$ ile uyuşur, bu yüzden $(C', h')$, $(C, h)$'den büyük bir kısmi genişlemedir. Bu mümkün değildir, dolayısıyla $C = B$ ve $g = h$, $f$'yi genişletir.
+$C \neq B$ olduğunu varsayın ve $b \notin C$ olacak biçimde $b \in B$ seçin. $I = \{r \in R : rb \in C\}$ kümesi bir sol idealdir ve $\varphi(r) = h(rb)$, $I \to E$ doğrusal dönüşümüdür. Koşul gereğince öyle bir $e \in E$ vardır ki her $r \in I$ için $h(rb) = re$ olur. $C' = C + Rb$ ve $h'(c + rb) = h(c) + re$ olsun. Bu iyi tanımlıdır: $c + rb = c' + r'b$ ise $(r - r')b = c' - c \in C$ olur, dolayısıyla $r - r' \in I$ ve $h(c') - h(c) = h((r - r')b) = (r - r')e$ bulunur. $h'$ doğrusaldır ve $C$ üzerinde $h$ ile uyuşur, bu yüzden $(C', h')$, $(C, h)$'den büyük bir kısmi genişlemedir. Bu mümkün değildir, dolayısıyla $C = B$ ve $g = h$, $f$'yi genişletir.
 :::
 
 @fig:injf-zorn ispatı gösteriyor. Zorn lemması $g$'yi bulmak için bir yöntem vermez. Sonlu üreteçli bir $B$ için, $C$'den $C + Rb$'ye geçiş adımını her üreteç için bir kez uygulamak $g$'yi sonlu sayıda adımda verir.

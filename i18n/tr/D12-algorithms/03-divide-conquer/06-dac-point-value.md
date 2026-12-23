@@ -32,7 +32,7 @@ $x_0, \dots, x_{m-1}$ birbirinden farklı sayılar olsun. $(x_0, A(x_0)), \dots,
 Değerlerle verilen biçim tam bir betimlemedir. Bunu sonraki önerme gösterir. İspatı, katsayıları herhangi bir cisimde olan polinomlar için çalışır. Örneğin rasyonel, gerçek ya da karmaşık sayılar veya bir asal modülünde tam sayılar için.
 
 ::: proposition prop:dac-interpolation (Interpolasyon)
-$x_0, \dots, x_{n-1}$ birbirinden farklı, $y_0, \dots, y_{n-1}$ ise herhangi sayılar olsun. Her $i$ için $A(x_i) = y_i$ olan, derecesi $n$'den küçük tek bir $A$ polinomu vardır.
+$x_0, \dots, x_{n-1}$ birbirinden farklı, $y_0, \dots, y_{n-1}$ ise herhangi sayılar olsun. Derecesi $n$'den küçük öyle tek bir $A$ polinomu vardır ki her $i$ için $A(x_i) = y_i$ olur.
 :::
 
 ::: proof

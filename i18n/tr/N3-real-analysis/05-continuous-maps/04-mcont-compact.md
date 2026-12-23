@@ -48,7 +48,7 @@ Teorem kompaktlığı ister. $(0, 1]$ aralığında $1/x$ fonksiyonu sınırlı 
 ::: corollary cor:mcont-nearest-point (En yakın noktalar ve uzaklıklar)
 1. $K$, $X$'in boş olmayan kompakt bir kümesi ve $p \in X$ olsun. O zaman bir $k \in K$ noktası için $d(p, k) = d(p, K)$ olur.
 2. Boş olmayan kompakt bir $K$ kümesinin $d(x, y) = \operatorname{diam} K$ olacak biçimde iki noktası $x$ ve $y$ vardır.
-3. $K$ kompakt, $F$ de $X$'te kapalı olsun, ikisi de boş olmasın ve $K \cap F = \emptyset$ olsun. O zaman her $x \in K$ ve $y \in F$ için $d(x, y) \ge r$ olacak biçimde bir $r > 0$ vardır.
+3. $K$ kompakt, $F$ de $X$'te kapalı olsun, ikisi de boş olmasın ve $K \cap F = \emptyset$ olsun. O zaman öyle bir $r > 0$ vardır ki her $x \in K$ ve $y \in F$ için $d(x, y) \ge r$ olur.
 :::
 
 ::: proof
@@ -81,6 +81,6 @@ $g = f^{-1}$ dönüşümünün sürekli olduğunu @thm:mcont-open-preimage için
 
 ::: check chk:mcont-compact
 1. $f(x, y) = x + y$ fonksiyonunun kapalı birim diskteki en büyük ve en küçük değerini ve bunların oluştuğu noktaları bulun.
-2. $f \colon [0, 1] \to \mathbb{R}$ sürekli olsun ve her $x$ için $f(x) > 0$ olsun. Her $x$ için $f(x) \ge c$ olacak biçimde bir $c > 0$ olduğunu gösterin. Bu, $(0, 1]$ aralığında da geçerli midir?
+2. $f \colon [0, 1] \to \mathbb{R}$ sürekli olsun ve her $x$ için $f(x) > 0$ olsun. $f(x) \ge c$ eşitsizliğini her $x$ için sağlayan bir $c > 0$ olduğunu gösterin. Bu, $(0, 1]$ aralığında da geçerli midir?
 3. $[0, 2\pi)$ üzerine $d(s, t) = \min(|s - t|, 2\pi - |s - t|)$ metriğini koyun. Bu metrikte $2\pi$ yakınındaki noktalar $0$'a yakındır. Bu uzayın kompakt olduğunu ve $t \mapsto (\cos t, \sin t)$ dönüşümünün bu uzaydan $S$ üzerine bir homeomorfizma olduğunu gösterin.
 :::

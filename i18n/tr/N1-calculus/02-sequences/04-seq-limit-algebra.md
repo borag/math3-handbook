@@ -25,7 +25,7 @@ $$ \lvert (a_n + b_n) - (a + b) \rvert \le \lvert a_n - a \rvert + \lvert b_n - 
 
 3. Şöyle yazın:
 $$ a_n b_n - a b = a_n (b_n - b) + b (a_n - a) . $$ {#eq:seq-product-split}
-@prop:convergent-bounded gereğince her $n$ için $\lvert a_n \rvert \le M$ olmasını sağlayan bir $M > 0$ vardır. $\varepsilon > 0$ olsun. $n \ge N_1$ için $\lvert b_n - b \rvert < \varepsilon / (2M)$ olmasını sağlayan bir $N_1$ seçin. $n \ge N_2$ için $\lvert a_n - a \rvert < \varepsilon / (2 \lvert b \rvert + 1)$ olmasını sağlayan bir $N_2$ seçin. $n \ge \max(N_1, N_2)$ için şu sağlanır:
+@prop:convergent-bounded gereğince öyle bir $M > 0$ vardır ki her $n$ için $\lvert a_n \rvert \le M$ olur. $\varepsilon > 0$ olsun. $n \ge N_1$ için $\lvert b_n - b \rvert < \varepsilon / (2M)$ olmasını sağlayan bir $N_1$ seçin. $n \ge N_2$ için $\lvert a_n - a \rvert < \varepsilon / (2 \lvert b \rvert + 1)$ olmasını sağlayan bir $N_2$ seçin. $n \ge \max(N_1, N_2)$ için şu sağlanır:
 $$ \lvert a_n b_n - a b \rvert \le M \lvert b_n - b \rvert + \lvert b \rvert \lvert a_n - a \rvert < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon . $$
 
 4. Madde 3 gereğince $1/b_n \to 1/b$ olduğunu göstermek yeter. Tanımda $\varepsilon = \lvert b \rvert / 2$ alın: bir $N_1$ için $n \ge N_1$ iken $\lvert b_n - b \rvert < \lvert b \rvert / 2$ olur. O zaman $\lvert b_n \rvert \ge \lvert b \rvert - \lvert b - b_n \rvert > \lvert b \rvert / 2$ bulunur. Bu $n$ değerleri için şu sağlanır:

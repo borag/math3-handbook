@@ -31,7 +31,7 @@ $p(x) = x^3 - 3x + 2$ olsun.
 :::
 
 ::: exercise exr:rft-compare {level=1}
-Her $x$ için $a(x - 1)^2 + b(x - 1) + c = 3x^2 - 5x + 3$ olacak şekilde $a$, $b$ ve $c$ sayılarını bulun. Cevabınızı $x = 2$ için kontrol edin.
+$a(x - 1)^2 + b(x - 1) + c = 3x^2 - 5x + 3$ eşitliğini her $x$ için sağlayan $a$, $b$ ve $c$ sayılarını bulun. Cevabınızı $x = 2$ için kontrol edin.
 :::
 
 ::: exercise exr:rft-factor-cubic {level=1}

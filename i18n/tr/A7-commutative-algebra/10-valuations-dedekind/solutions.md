@@ -105,7 +105,7 @@ $$ 21 = 3 \cdot 7 = (4 + \sqrt{-5})(4 - \sqrt{-5}) = (1 + 2\sqrt{-5})(1 - 2\sqrt
 :::
 
 ::: solution exr:dede-semilocal
-$\mathfrak{p}_1, \dots, \mathfrak{p}_r$ sıfırdan farklı asalların hepsi ve $I$ sıfırdan farklı bir ideal olsun. @prop:dede-crt önermesinin 2. maddesi gereğince, her $i$ için $v_{\mathfrak{p}_i}(\alpha) = v_{\mathfrak{p}_i}(I)$ olan, sıfırdan farklı bir $\alpha \in I$ vardır. @thm:dede-factorization gereğince $\alpha A$ ve $I$ eşittir, çünkü üsleri aynıdır. İspat cisimleri kapsar: o zaman $r = 0$ ve $I = A$'dır, $\alpha$ ise sıfırdan farklı herhangi bir elemandır.
+$\mathfrak{p}_1, \dots, \mathfrak{p}_r$ sıfırdan farklı asalların hepsi ve $I$ sıfırdan farklı bir ideal olsun. @prop:dede-crt önermesinin 2. maddesi gereğince sıfırdan farklı öyle bir $\alpha \in I$ vardır ki her $i$ için $v_{\mathfrak{p}_i}(\alpha) = v_{\mathfrak{p}_i}(I)$ olur. @thm:dede-factorization gereğince $\alpha A$ ve $I$ eşittir, çünkü üsleri aynıdır. İspat cisimleri kapsar: o zaman $r = 0$ ve $I = A$'dır, $\alpha$ ise sıfırdan farklı herhangi bir elemandır.
 :::
 
 ::: solution exr:dede-hyperelliptic

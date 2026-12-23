@@ -60,7 +60,7 @@ $H((\cos s, \sin s), t) = (2 t + \cos s, \sin s)$ olsun. $H$ süreklidir, $H_0 =
 ::: solution exr:fsp-pointwise-product
 $f_i \to f$ olsun ve $x \in X$ alın. $U$, $Y$'nin $f(x) \in U$ olan bir açık kümesi olsun. $\{ g : g(x) \in U \}$ kümesi $f$'nin açık bir komşuluğudur, bu yüzden @def:fil-net-limit gereğince belli bir indisten sonraki bütün $i$ için $f_i$'yi içerir. O zaman bu $i$ değerleri için $f_i(x) \in U$ olur, dolayısıyla $f_i(x) \to f(x)$ olur.
 
-Tersine, her $x$ için $f_i(x) \to f(x)$ olsun ve $W$, $f$'nin bir komşuluğu olsun. $W$, $f$'yi içeren $\{ g : g(x_k) \in U_k \text{ şu değerler için: } k = 1, \dots, m \}$ biçiminde bir temel küme içerir. Her $k$ için, bütün $i \ge i_k$ değerlerinde $f_i(x_k) \in U_k$ olacak şekilde bir $i_k$ indisi vardır. İndis kümesi yönlendirilmiş olduğundan, her $k$ için $i_0 \ge i_k$ sağlayan bir $i_0$ vardır. $i \ge i_0$ için $f_i$ dönüşümü temel kümenin içindedir, dolayısıyla $f_i \to f$ olur.
+Tersine, her $x$ için $f_i(x) \to f(x)$ olsun ve $W$, $f$'nin bir komşuluğu olsun. $W$, $f$'yi içeren $\{ g : g(x_k) \in U_k \text{ şu değerler için: } k = 1, \dots, m \}$ biçiminde bir temel küme içerir. Her $k$ için, bütün $i \ge i_k$ değerlerinde $f_i(x_k) \in U_k$ olacak şekilde bir $i_k$ indisi vardır. İndis kümesi yönlendirilmiş olduğundan, öyle bir $i_0$ vardır ki her $k$ için $i_0 \ge i_k$ olur. $i \ge i_0$ için $f_i$ dönüşümü temel kümenin içindedir, dolayısıyla $f_i \to f$ olur.
 :::
 
 ::: solution exr:fsp-discrete

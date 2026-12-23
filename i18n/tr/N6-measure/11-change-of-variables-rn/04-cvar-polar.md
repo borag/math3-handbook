@@ -51,7 +51,7 @@ ve bu, @prop:radn-chain-rule gereğince @eq:cvar-polar eşitliğidir. İntegrall
 :::
 
 ::: definition def:cvar-radial (Radyal fonksiyon)
-$\mathbb{R}^n$ üzerindeki bir $f$ fonksiyonu, her $x \ne 0$ için $f(x) = f_0(|x|)$ olacak şekilde $(0, \infty)$ üzerinde bir $f_0$ fonksiyonu varsa **radyal** (radial) fonksiyondur.
+$\mathbb{R}^n$ üzerindeki bir $f$ fonksiyonu, $(0, \infty)$ üzerinde, $f(x) = f_0(|x|)$ eşitliğini her $x \ne 0$ için sağlayan bir $f_0$ fonksiyonu varsa **radyal** (radial) fonksiyondur.
 :::
 
 Radyal bir Borel $f \ge 0$ için @eq:cvar-polar içindeki iç integral $f_0(r) \, \sigma(S^{n-1})$ olur, dolayısıyla şu eşitlik geçerlidir:

@@ -52,7 +52,7 @@ Bir bölüm tipi üzerinde bir fonksiyon. `α` tipi, `s` setoidinin üç sınıf
 :::
 
 ::: theorem thm:sfq-lift (Bölüm tipinin evrensel özelliği)
-`f : α → β`, `s` setoidinin sınıfları üzerinde sabit olsun. O zaman her `a : α` için `g ⟦a⟧ = f a` olan tek bir `g : Quotient s → β` vardır.
+`f : α → β`, `s` setoidinin sınıfları üzerinde sabit olsun. O zaman `g ⟦a⟧ = f a` eşitliğini her `a : α` için sağlayan tek bir `g : Quotient s → β` vardır.
 :::
 
 ::: proof

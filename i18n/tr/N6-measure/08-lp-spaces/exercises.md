@@ -75,7 +75,7 @@ $2 \le p < \infty$ olsun.
 :::
 
 ::: exercise exr:lsp-riesz-dual {level=4}
-$1 < p \le 2$ olsun, $q$ de $p$'nin eşleniği olsun ve $\Lambda$, $L^p[0, 1]$ üzerinde $|\Lambda f| \le C \lVert f \rVert_p$ koşulunu sağlayan doğrusal bir dönüşüm olsun. $\lVert g \rVert_q \le C$ koşulunu ve bütün $f \in L^p$ için $\Lambda f = \int f g$ eşitliğini sağlayan bir $g \in L^q[0, 1]$ bulunduğunu gösterin [@riesz1910].
+$1 < p \le 2$ olsun, $q$ de $p$'nin eşleniği olsun ve $\Lambda$, $L^p[0, 1]$ üzerinde $|\Lambda f| \le C \lVert f \rVert_p$ koşulunu sağlayan doğrusal bir dönüşüm olsun. $\lVert g \rVert_q \le C$ koşulunu ve $\Lambda f = \int f g$ eşitliğini bütün $f \in L^p$ için sağlayan bir $g \in L^q[0, 1]$ bulunduğunu gösterin [@riesz1910].
 
 1. $L^2 \subseteq L^p$ kapsamasını ve @prop:lsp-l2-functional önermesini kullanarak bir $g \in L^2$ bulun.
 2. $\Lambda$'yı $f = |g|^{q - 1} \operatorname{sign}(g) \mathbf{1}_{\{|g| \le N\}}$ fonksiyonu üzerinde test edin.

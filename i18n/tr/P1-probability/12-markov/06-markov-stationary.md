@@ -40,7 +40,7 @@ burada $\binom{M}{k-1}(M - k + 1) = \binom{M}{k} k$ ve $\binom{M}{k+1}(k + 1) = 
 Sonlu ve indirgenemez bir zincir her duruma çabucak geri döner. Sonraki lemma bunu kesin hâle getirir. Bir $k$ durumu için, Kısım 4'teki $H_k = H_{\{k\}}$ ulaşma zamanını ve Kısım 5'teki $T_k$ dönüş zamanını hatırlayın.
 
 ::: lemma lem:markov-geometric-tail (Ulaşma zamanlarının kuyrukları geometriktir)
-Zincir sonlu bir $S$ kümesi üzerinde indirgenemez olsun ve $k$ bir durum olsun. Her $i$ durumu ve her $t \ge 0$ için $\mathbb{P}_i(H_k > tm) \le (1 - \varepsilon)^t$ olacak biçimde bir $m \ge 1$ tam sayısı ve bir $\varepsilon > 0$ sayısı vardır. Özel olarak $\mathbb{E}_i[H_k] \le \frac{m}{\varepsilon}$ ve $\mathbb{E}_k[T_k] < \infty$.
+Zincir sonlu bir $S$ kümesi üzerinde indirgenemez olsun ve $k$ bir durum olsun. Öyle bir $m \ge 1$ tam sayısı ve öyle bir $\varepsilon > 0$ sayısı vardır ki her $i$ durumu ve her $t \ge 0$ için $\mathbb{P}_i(H_k > tm) \le (1 - \varepsilon)^t$ olur. Özel olarak $\mathbb{E}_i[H_k] \le \frac{m}{\varepsilon}$ ve $\mathbb{E}_k[T_k] < \infty$.
 :::
 
 ::: proof

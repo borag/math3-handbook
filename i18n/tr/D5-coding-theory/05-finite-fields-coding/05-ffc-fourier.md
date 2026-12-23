@@ -71,7 +71,7 @@ $q = 2$ ve $\alpha$, @ex:ffld-f16 örneğindeki gibi olsun. $v(x) = 1 + x + x^4$
 $\mathbb{F}_2$ üzerinde uzunluğu 15 olan bir kelime (üstte) ve $\mathbb{F}_{16}$ üzerindeki dönüşümü (altta). Aşağıdaki her çizgi bir siklotomik yan kümenin indislerini birleştirir. $2j$'deki değer, $j$'deki değerin karesidir.
 :::
 
-Dönüşüm ağırlığı da ölçer. $V$'yi, bütün $j$ tam sayıları için $V_{j+n} = V_j$ olan periyodik bir diziye uzatın. Bu dizinin doğrusal karmaşıklığı, bütün $j$ tam sayıları için $V_j = c_1 V_{j-1} + \dots + c_L V_{j-L}$ olacak biçimde $c_1, \dots, c_L \in F$ sabitlerinin bulunduğu en küçük $L \ge 0$'dır.
+Dönüşüm ağırlığı da ölçer. $V$'yi, bütün $j$ tam sayıları için $V_{j+n} = V_j$ olan periyodik bir diziye uzatın. Bu dizinin doğrusal karmaşıklığı, $V_j = c_1 V_{j-1} + \dots + c_L V_{j-L}$ eşitliğini bütün $j$ tam sayıları için sağlayan $c_1, \dots, c_L \in F$ sabitlerinin bulunduğu en küçük $L \ge 0$'dır.
 
 ::: proposition prop:ffc-blahut (Blahut teoremi)
 $V$, $v \in F^n$'nin dönüşümü olsun. $\operatorname{wt}(v)$ ağırlığı, periyodik $V$ dizisinin doğrusal karmaşıklığıdır.

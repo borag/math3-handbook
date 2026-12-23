@@ -12,7 +12,7 @@ reviewed_by: ""
 $(V, \rho)$ ve $(W, \sigma)$, $G$'nin $k$ üzerinde temsilleri olsun. Bütün $g \in G$ için $f\rho(g) = \sigma(g)f$ olan bir $f: V \to W$ doğrusal dönüşümüne **örgüleyen dönüşüm** (intertwining map) denir. Bunlar $\operatorname{Hom}(V, W)$'nin bir $\operatorname{Hom}_G(V, W)$ alt uzayını oluşturur. Birebir örten bir örgüleyen dönüşüm varsa $V$ ile $W$'ye **denk temsiller** (equivalent representations) denir ve $V \cong W$ yazarız.
 :::
 
-Tabanlar cinsinden, derecesi $n$ olan $\rho$ ve $\sigma$ matris temsilleri, bütün $g$ için $\sigma(g) = P\rho(g)P^{-1}$ olan, $g$'ye bağlı olmayan bir tersinir $P$ matrisi varsa denktir. Demek ki üçgenin @sec:rgal-opening kısmındaki iki matris biçimi denktir. Derecesi $1$ olan iki temsil yalnızca eşitlerse denktir, çünkü $1 \times 1$ matrisler birbiriyle değişmelidir. Örneğin $\omega = e^{2\pi i/3}$ olmak üzere $C_3$'ün $g \mapsto \omega$ ve $g \mapsto \omega^2$ temsilleri denk değildir.
+Tabanlar cinsinden, derecesi $n$ olan $\rho$ ve $\sigma$ matris temsilleri, $\sigma(g) = P\rho(g)P^{-1}$ eşitliğini bütün $g$ için sağlayan, $g$'ye bağlı olmayan bir tersinir $P$ matrisi varsa denktir. Demek ki üçgenin @sec:rgal-opening kısmındaki iki matris biçimi denktir. Derecesi $1$ olan iki temsil yalnızca eşitlerse denktir, çünkü $1 \times 1$ matrisler birbiriyle değişmelidir. Örneğin $\omega = e^{2\pi i/3}$ olmak üzere $C_3$'ün $g \mapsto \omega$ ve $g \mapsto \omega^2$ temsilleri denk değildir.
 
 ::: definition def:rgal-subrepresentation (Alt temsil)
 Bütün $g \in G$ için $\rho(g)U \subseteq U$ olan bir $U$ alt uzayına $(V, \rho)$'nun bir **alt temsil**i (subrepresentation) denir.

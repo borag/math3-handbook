@@ -59,7 +59,7 @@ $\nu_n$, $[0, 1]$ üzerinde yoğunluğu $\sin(2 \pi n x)$ olan ölçü olsun; b�
 ::: exercise exr:wtop-sphere-l2 {level=2}
 $S$, uzayın birim küresi olsun.
 
-1. @prop:wtop-sphere-dense önermesini ispatlayın. Önce @thm:hahn-norming ile $\overline{B}_X$'in zayıf kapalı olduğunu gösterin. $\lVert x_0 \rVert < 1$ ve bir $U = U(x_0; f_1, \dots, f_n; \varepsilon)$ temel kümesi için, her $i$ için $f_i(y) = 0$ olan bir $y \ne 0$ alın ve $t > 0$ için $\lVert x_0 + t y \rVert$'ye bakın.
+1. @prop:wtop-sphere-dense önermesini ispatlayın. Önce @thm:hahn-norming ile $\overline{B}_X$'in zayıf kapalı olduğunu gösterin. $\lVert x_0 \rVert < 1$ ve bir $U = U(x_0; f_1, \dots, f_n; \varepsilon)$ temel kümesi için, $f_i(y) = 0$ eşitliğini her $i$ için sağlayan bir $y \ne 0$ alın ve $t > 0$ için $\lVert x_0 + t y \rVert$'ye bakın.
 2. $\ell^2$ içinde $\lVert x \rVert < 1$ olsun. $\lVert x + t_n e_n \rVert = 1$ olan $t_n > 0$ bulun ve $x + t_n e_n \rightharpoonup x$ olduğunu gösterin. Demek ki yuvarın her noktası, $S$ içindeki bir dizinin zayıf limitidir.
 3. $\ell^1$ içinde $x_n \in S$ ve $x_n \rightharpoonup x$ olsun. Kısım 7.2'deki Schur teoremiyle $\lVert x \rVert = 1$ olduğunu gösterin. 1\. maddeyle karşılaştırın. Bu, diziler ve zayıf kapanış hakkında ne söyler?
 :::

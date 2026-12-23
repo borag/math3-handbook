@@ -11,7 +11,7 @@ Yoğun bir küme üzerinde tanımlı bir fonksiyonun, bütün uzaya çoğu zaman
 Her $\varepsilon > 0$ için, $d(a, a') < \delta$ olan bütün $a, a' \in A$ için $d_Y(f(a), f(a')) < \varepsilon$ olacak biçimde bir $\delta > 0$ varsa, metrik uzaylar arasındaki bir $f \colon A \to Y$ dönüşümüne [düzgün sürekli]{.idx} denir. Gerçek fonksiyonlar için bu, @def:uniformly-continuous tanımıdır ve Bölüm 5 bu dönüşümleri genel olarak inceler. Her izometrik gömme, $\delta = \varepsilon$ ile düzgün süreklidir. Burada bu dönüşümlerin bir özelliğine ihtiyacımız var: düzgün sürekli bir dönüşüm Cauchy dizilerini Cauchy dizilerine gönderir. Gerçekten, $(a_n)$ bir Cauchy dizisiyse ve $\delta$, $\varepsilon$'a karşılık geliyorsa, büyük $m$ ve $n$ için $d(a_m, a_n) < \delta$ olur ve böylece $d_Y(f(a_m), f(a_n)) < \varepsilon$ olur.
 
 ::: theorem thm:cmpl-extension (Düzgün sürekli dönüşümlerin genişlemesi)
-$A$, bir $X$ metrik uzayının yoğun bir alt kümesi olsun, $Y$ tam bir metrik uzay olsun ve $f \colon A \to Y$ düzgün sürekli olsun. O zaman her $a \in A$ için $g(a) = f(a)$ olan tek bir düzgün sürekli $g \colon X \to Y$ dönüşümü vardır. Her $x \in X$ için ve $a_n \to x$ olan her $a_n \in A$ dizisi için şu eşitlik geçerlidir:
+$A$, bir $X$ metrik uzayının yoğun bir alt kümesi olsun, $Y$ tam bir metrik uzay olsun ve $f \colon A \to Y$ düzgün sürekli olsun. O zaman öyle tek bir düzgün sürekli $g \colon X \to Y$ dönüşümü vardır ki her $a \in A$ için $g(a) = f(a)$ olur. Her $x \in X$ için ve $a_n \to x$ olan her $a_n \in A$ dizisi için şu eşitlik geçerlidir:
 $$ g(x) = \lim_{n \to \infty} f(a_n) . $$
 :::
 

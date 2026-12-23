@@ -35,7 +35,7 @@ $\delta_n$'nin bir alt dizisinin, dağılım fonksiyonu $F$ olan bir $\mu$ dağ�
 Dağılım fonksiyonlarının her dizisinin böyle bir fonksiyona yakınsayan bir alt dizisi olduğunu söyleyen sonuca **Helly seçim teoremi** (Helly's selection theorem) denir.
 
 ::: theorem thm:wconv-helly (Helly seçim teoremi)
-$F_1, F_2, \ldots$, $\mathbb{R}$ üzerinde dağılım fonksiyonları olsun. $G$'nin sürekli olduğu her $x$ noktasında $F_{n_k}(x) \to G(x)$ olacak biçimde bir $F_{n_k}$ alt dizisi ve bir $G$ eksik dağılım fonksiyonu vardır.
+$F_1, F_2, \ldots$, $\mathbb{R}$ üzerinde dağılım fonksiyonları olsun. Öyle bir $F_{n_k}$ alt dizisi ve öyle bir $G$ eksik dağılım fonksiyonu vardır ki $G$'nin sürekli olduğu her $x$ noktasında $F_{n_k}(x) \to G(x)$ olur.
 :::
 
 ::: proof

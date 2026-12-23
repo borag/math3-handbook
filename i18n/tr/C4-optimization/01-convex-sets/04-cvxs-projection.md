@@ -11,7 +11,7 @@ Bir talebi karşılamayan bir diyet, talebi karşılayan en yakın diyetle düze
 ::: theorem thm:cvxs-projection (Kapalı bir dışbükey kümeye izdüşüm)
 $C \subseteq \mathbb{R}^n$ boş olmayan, kapalı ve dışbükey bir küme olsun ve $y \in \mathbb{R}^n$ olsun.
 
-1. $C$ içinde, her $z \in C$ için $\lVert y - x \rVert \le \lVert y - z \rVert$ koşulunu sağlayan tek bir $x$ noktası vardır.
+1. $C$ içinde öyle tek bir $x$ noktası vardır ki her $z \in C$ için $\lVert y - x \rVert \le \lVert y - z \rVert$ olur.
 2. Bir $x \in C$ noktası ancak ve ancak şu koşulu sağlıyorsa bu en yakın noktadır:
 $$ \langle y - x , z - x \rangle \le 0 \qquad \text{şu noktaların her biri için: } z \in C . $$ {#eq:cvxs-obtuse}
 :::

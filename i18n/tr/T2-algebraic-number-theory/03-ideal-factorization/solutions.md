@@ -123,7 +123,7 @@ Demek ki $b = \pm 1$ ve, aynı işaretle, $3a^2 = 13 \pm 1$ olur. $b = 1$ için 
 :::
 
 ::: solution exr:idfn-class-prime-to
-$c$ bir sınıf ve $\mathfrak{a}$, $\mathcal{O}_K$'nin $c^{-1}$ sınıfındaki bir ideali olsun. $\mathfrak{p}_1, \dots, \mathfrak{p}_r$, $\mathfrak{b}$'yi bölen asallar olsun. A7, @prop:dede-crt önermesinin ikinci maddesi gereğince, bütün $i$'ler için $v_{\mathfrak{p}_i}(\alpha) = v_{\mathfrak{p}_i}(\mathfrak{a})$ olan, sıfırdan farklı bir $\alpha \in \mathfrak{a}$ vardır. ($r = 0$ ise sıfırdan farklı herhangi bir $\alpha \in \mathfrak{a}$ alın.) O zaman $\alpha \in \mathfrak{a}$ olduğundan $\alpha\mathfrak{a}^{-1}$, $\mathcal{O}_K$'nin bir idealidir. $c$ sınıfındadır ve her $\mathfrak{p}_i$'deki üssü $0$'dır. Demek ki $\mathfrak{b}$ ile aralarında asaldır.
+$c$ bir sınıf ve $\mathfrak{a}$, $\mathcal{O}_K$'nin $c^{-1}$ sınıfındaki bir ideali olsun. $\mathfrak{p}_1, \dots, \mathfrak{p}_r$, $\mathfrak{b}$'yi bölen asallar olsun. A7, @prop:dede-crt önermesinin ikinci maddesi gereğince sıfırdan farklı öyle bir $\alpha \in \mathfrak{a}$ vardır ki bütün $i$'ler için $v_{\mathfrak{p}_i}(\alpha) = v_{\mathfrak{p}_i}(\mathfrak{a})$ olur. ($r = 0$ ise sıfırdan farklı herhangi bir $\alpha \in \mathfrak{a}$ alın.) O zaman $\alpha \in \mathfrak{a}$ olduğundan $\alpha\mathfrak{a}^{-1}$, $\mathcal{O}_K$'nin bir idealidir. $c$ sınıfındadır ve her $\mathfrak{p}_i$'deki üssü $0$'dır. Demek ki $\mathfrak{b}$ ile aralarında asaldır.
 :::
 
 ::: solution exr:idfn-minus-14

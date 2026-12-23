@@ -11,7 +11,7 @@ Sürekli fonksiyonlardan oluşan bir aile her noktada sınırlı olup yine de bi
 ## Her noktada sınırlı, bir yuvar üzerinde sınırlı
 
 ::: proposition prop:baire-osgood (Osgood teoremi)
-$X$ boş olmayan tam bir metrik uzay olsun ve $\mathcal{F}$, her $x \in X$ için $\sup_{f \in \mathcal{F}} |f(x)| < \infty$ koşulunu sağlayan bir $X \to \mathbb{R}$ sürekli fonksiyonlar ailesi olsun. O zaman boş olmayan bir $B$ açık yuvarı ve her $f \in \mathcal{F}$ ve her $y \in B$ için $|f(y)| \le n$ olacak biçimde bir $n$ sayısı vardır. Bu tür yuvarların birleşimi $X$ içinde yoğundur.
+$X$ boş olmayan tam bir metrik uzay olsun ve $\mathcal{F}$, her $x \in X$ için $\sup_{f \in \mathcal{F}} |f(x)| < \infty$ koşulunu sağlayan bir $X \to \mathbb{R}$ sürekli fonksiyonlar ailesi olsun. O zaman boş olmayan öyle bir $B$ açık yuvarı ve öyle bir $n$ sayısı vardır ki her $f \in \mathcal{F}$ ve her $y \in B$ için $|f(y)| \le n$ olur. Bu tür yuvarların birleşimi $X$ içinde yoğundur.
 :::
 
 ::: proof

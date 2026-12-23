@@ -42,7 +42,7 @@ $R$-modüllerinin bir $0 \to N \xrightarrow{f} M \xrightarrow{g} P \to 0$ kısa 
 
 1. $gs = \mathrm{id}_P$ olacak şekilde bir $s: P \to M$ homomorfizması vardır.
 2. $rf = \mathrm{id}_N$ olacak şekilde bir $r: M \to N$ homomorfizması vardır.
-3. Her $n \in N$, $p \in P$ için $h(n, 0) = f(n)$ ve $g(h(n, p)) = p$ olacak şekilde bir $h: N \oplus P \to M$ izomorfizması vardır.
+3. Öyle bir $h: N \oplus P \to M$ izomorfizması vardır ki her $n \in N$, $p \in P$ için $h(n, 0) = f(n)$ ve $g(h(n, p)) = p$ olur.
 :::
 
 ::: proof

@@ -23,7 +23,7 @@ $f \colon [0, 1] \to [0, 1]$ sürekli olsun ve $0 = c_0 < c_1 < \cdots < c_m = 1
 $f$, $J_i$ üzerinde monoton olduğundan ve uçlarını $c_p$ ve $c_q$ noktalarına taşıdığından, $f(J_i)$ görüntüsü $c_p$ ile $c_q$ arasındaki aralıktır. Bu aralık, $M_{ij} = 1$ olan $J_j$ aralıklarının birleşimidir. Bir $c > 1$ için, $x$ ve $y$ aynı $J_i$ içinde olduğunda $|f(x) - f(y)| \ge c\, |x - y|$ oluyorsa, dönüşüm bölüntü üzerinde genişleyendir.
 
 ::: proposition prop:symb-markov-semiconjugacy (Bir Markov bölüntüsünün kodlaması)
-$J_1, \ldots, J_m$, $f$'nin geçiş matrisi $M$ olan bir Markov bölüntüsü olsun ve $f$ bu bölüntü üzerinde genişleyen olsun. $\Sigma_M$, $1, \ldots, m$ sembolleri üzerinde @eq:symb-sigma-a içindeki alt kaydırma olsun. Her $s \in \Sigma_M$ için, her $n \ge 0$ için $f^n(\pi(s)) \in J_{s_n}$ koşulunu sağlayan tek bir $\pi(s)$ noktası vardır. $\pi \colon \Sigma_M \to [0, 1]$ dönüşümü sürekli ve örtendir ve $\pi \circ \sigma = f \circ \pi$ sağlanır. Bir $x$ noktasının yörüngesi $c_j$ noktalarından birine rastlamıyorsa, $x$'in $\pi$ altında tek bir ters görüntüsü vardır.
+$J_1, \ldots, J_m$, $f$'nin geçiş matrisi $M$ olan bir Markov bölüntüsü olsun ve $f$ bu bölüntü üzerinde genişleyen olsun. $\Sigma_M$, $1, \ldots, m$ sembolleri üzerinde @eq:symb-sigma-a içindeki alt kaydırma olsun. Her $s \in \Sigma_M$ için, öyle tek bir $\pi(s)$ noktası vardır ki her $n \ge 0$ için $f^n(\pi(s)) \in J_{s_n}$ olur. $\pi \colon \Sigma_M \to [0, 1]$ dönüşümü sürekli ve örtendir ve $\pi \circ \sigma = f \circ \pi$ sağlanır. Bir $x$ noktasının yörüngesi $c_j$ noktalarından birine rastlamıyorsa, $x$'in $\pi$ altında tek bir ters görüntüsü vardır.
 :::
 
 ::: proof

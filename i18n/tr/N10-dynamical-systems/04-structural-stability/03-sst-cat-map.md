@@ -130,7 +130,7 @@ Eşleniklik birim dönüşüme yakındır: $\kappa < 1$ büzülme sabiti olmak �
 Birim dönüşüme yakın bir eşleniklik tektir, çünkü kedi dönüşümü simidin farklı noktalarını ileri ya da geri zamanda birbirinden uzaklaştırır.
 
 ::: definition def:sst-expansive (Ekspansif dönüşüm)
-Kompakt bir $X$ metrik uzayının bir $f$ homeomorfizması için, $X$'in $x \ne y$ olan herhangi iki noktası için $d(f^n(x), f^n(y)) > c$ koşulunu sağlayan bir $n \in \mathbb{Z}$ bulunacak biçimde bir $c > 0$ varsa $f$'ye **ekspansif dönüşüm** (expansive map) denir. $c$ sayısı $f$'nin bir ekspansiflik sabitidir.
+Kompakt bir $X$ metrik uzayının bir $f$ homeomorfizması için şu koşulu sağlayan bir $c > 0$ varsa $f$'ye **ekspansif dönüşüm** (expansive map) denir: $X$'in $x \ne y$ olan herhangi iki noktası için $d(f^n(x), f^n(y)) > c$ olan bir $n \in \mathbb{Z}$ vardır. $c$ sayısı $f$'nin bir ekspansiflik sabitidir.
 :::
 
 ::: proposition prop:sst-expansive (Kedi dönüşümü ekspansiftir)

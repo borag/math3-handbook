@@ -9,7 +9,7 @@ reviewed_by: ""
 $\overline{K}$ h.s. değildir ve ispat bundan fazlasını gösterir. $\overline{K}$ içinde kalan her h.s. $W_e$ kümesi için $e$ sayısı, $W_e$'nin kaçırdığı bir $\overline{K}$ elemanıdır. Post, tümleyeni bu özelliğe sahip olan h.s. bir kümeye yaratıcı adını verdi [@post1944].
 
 ::: definition def:tdeg-creative (Üretken ve yaratıcı kümeler)
-Her $e$ için şunu sağlayan tam hesaplanabilir bir $p$ varsa $Y \subseteq \mathbb{N}$ kümesine **üretken** (productive) denir:
+Şunu her $e$ için sağlayan tam hesaplanabilir bir $p$ varsa $Y \subseteq \mathbb{N}$ kümesine **üretken** (productive) denir:
 $$ W_e \subseteq Y \implies p(e) \in Y \setminus W_e . $$
 Böyle bir $p$, $Y$ için bir *üretken fonksiyon*dur. $\overline{C}$ üretkense, h.s. bir $C$ kümesine **yaratıcı** (creative) denir.
 :::

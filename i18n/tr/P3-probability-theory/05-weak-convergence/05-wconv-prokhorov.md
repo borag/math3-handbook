@@ -35,7 +35,7 @@ $\mu_n$, $\mathbb{R}$ üzerinde sıkı bir dağılım dizisi olsun. O zaman bir 
 :::
 
 ::: proof
-Helly teoremi (@thm:wconv-helly) gereğince $F_{n_k}$ dağılım fonksiyonlarından oluşan bir alt dizi, $G$'nin her süreklilik noktasında bir $G$ eksik dağılım fonksiyonuna yakınsar. $\varepsilon > 0$ olsun ve her $n$ için $\mu_n([-a, a]) > 1 - \varepsilon$ olan bir $a$ seçin. $G$'nin $x < -a$ ve $y > a$ süreklilik noktalarını seçin. O zaman
+Helly teoremi (@thm:wconv-helly) gereğince $F_{n_k}$ dağılım fonksiyonlarından oluşan bir alt dizi, $G$'nin her süreklilik noktasında bir $G$ eksik dağılım fonksiyonuna yakınsar. $\varepsilon > 0$ olsun ve $\mu_n([-a, a]) > 1 - \varepsilon$ eşitsizliğini her $n$ için sağlayan bir $a$ seçin. $G$'nin $x < -a$ ve $y > a$ süreklilik noktalarını seçin. O zaman
 $$ G(x) = \lim_k F_{n_k}(x) \le \varepsilon , \qquad G(y) = \lim_k F_{n_k}(y) \ge 1 - \varepsilon . $$
 Böylece her $\varepsilon$ için $G(-\infty) \le \varepsilon$ ve $G(\infty) \ge 1 - \varepsilon$ olur; yani $G$ bir dağılım fonksiyonudur. @prop:wconv-cdf gereğince $\mu_{n_k}$, dağılım fonksiyonu $G$ olan dağılıma zayıf yakınsar.
 
@@ -76,7 +76,7 @@ $m \to \infty$ alın. Portmanteau teoremi gereğince $\mu_{n_k} \Rightarrow \mu$
 $$ \mu(G_{m,k}) \le \liminf_j \mu_{k_j}(G_{m,k}) \le \liminf_j \mu_{k_j}(G_{m,k_j}) \le 1 - \delta . $$
 Bu, $k \to \infty$ iken $\mu(G_{m,k}) \to 1$ olmasıyla çelişir.
 
-Şimdi $\varepsilon > 0$ olsun. Her $m$ için, her $\mu \in \Pi$ için $\mu(G_{m,k_m}) > 1 - \varepsilon 2^{-m}$ olan bir $k_m$ seçin ve $K$, $\bigcap_m G_{m,k_m}$ kümesinin kapanışı olsun. Her $m$ için $K$, yarıçapı $1/m$ olan $k_m$ tane kapalı yuvarla örtülür, dolayısıyla $K$ tümüyle sınırlıdır. $K$, tam $S$ uzayında kapalıdır, dolayısıyla tamdır ve bu yüzden kompakttır. Her $\mu \in \Pi$ için
+Şimdi $\varepsilon > 0$ olsun. Her $m$ için, $\mu(G_{m,k_m}) > 1 - \varepsilon 2^{-m}$ eşitsizliğini her $\mu \in \Pi$ için sağlayan bir $k_m$ seçin ve $K$, $\bigcap_m G_{m,k_m}$ kümesinin kapanışı olsun. Her $m$ için $K$, yarıçapı $1/m$ olan $k_m$ tane kapalı yuvarla örtülür, dolayısıyla $K$ tümüyle sınırlıdır. $K$, tam $S$ uzayında kapalıdır, dolayısıyla tamdır ve bu yüzden kompakttır. Her $\mu \in \Pi$ için
 $$ \mu(S \setminus K) \le \sum_m \mu(S \setminus G_{m,k_m}) < \sum_m \varepsilon 2^{-m} = \varepsilon . $$
 :::
 

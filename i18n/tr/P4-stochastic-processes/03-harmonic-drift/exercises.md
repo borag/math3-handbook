@@ -108,7 +108,7 @@ Sonlu kümenin yerini, içinden başlayan zincirin başlangıcını unuttuğu bi
 
 1. $V(x) = 1 + x^2$ için $\mathbb{E}_x[V(X_1)] = a^2 V(x) + 2 - a^2$ olduğunu gösterin.
 2. $a^2 < \lambda < 1$ ve $C = \{x : V(x) \le (2 - a^2)/(\lambda - a^2)\}$ olsun. $\mathbb{E}_x[V(X_1)] \le \lambda V(x) + (2 - a^2) \mathbf{1}_C(x)$ ve $\mathbb{E}_x[\lambda^{-\tau_C}] \le V(x)$ olduğunu gösterin.
-3. Bütün $x \in C$ ve bütün $B$ Borel kümeleri için $\mathbb{P}_x(X_1 \in B) \ge \delta \nu(B)$ olacak biçimde bir $\delta > 0$ sayısı ve $\mathbb{R}$ üzerinde bir $\nu$ olasılığı olduğunu gösterin.
+3. $\mathbb{P}_x(X_1 \in B) \ge \delta \nu(B)$ eşitsizliğini bütün $x \in C$ ve bütün $B$ Borel kümeleri için sağlayan bir $\delta > 0$ sayısı ve $\mathbb{R}$ üzerinde bir $\nu$ olasılığı olduğunu gösterin.
 4. Ortalaması $0$ ve varyansı $1/(1 - a^2)$ olan $\pi$ normal dağılımının durağan olduğunu ve $X_n$'nin dağılımının her başlangıçtan $\pi$'ye zayıf yakınsadığını gösterin. $\int V \, d\pi$'yi, @thm:drift-comparison teoreminin düşündürdüğü $(2 - a^2)/(1 - \lambda)$ sınırıyla karşılaştırın.
 :::
 

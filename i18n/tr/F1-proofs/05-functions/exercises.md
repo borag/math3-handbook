@@ -145,7 +145,7 @@ example {α β : Type} (f : α → β) (g : β → α)
 2. $f(n)$'nin 1987'ye bölümünden kalanın yalnızca $n$'nin kalanına bağlı olduğu sonucunu çıkarın. Böylece $f$, $\{0, 1, \dots, 1986\}$ kümesinden kendisine bir $r$ fonksiyonu verir.
 3. $r \circ r$'nin birim fonksiyon olduğunu ve $r$'nin bir sabit noktası olduğunu, yani $r(k) = k$ olan bir $k$ bulunduğunu ispatlayın.
 4. Sabit noktadan bir çelişki çıkarın.
-5. Hangi $m \geq 1$ sayıları için, her $n$ için $f(f(n)) = n + m$ koşulunu sağlayan bir $f \colon \mathbb{N} \to \mathbb{N}$ fonksiyonu vardır?
+5. Hangi $m \geq 1$ sayıları için, $f(f(n)) = n + m$ koşulunu her $n$ için sağlayan bir $f \colon \mathbb{N} \to \mathbb{N}$ fonksiyonu vardır?
 :::
 
 ## Konuşalım

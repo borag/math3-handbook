@@ -57,7 +57,7 @@ $\bullet \to \bullet \leftarrow \bullet$ biçimindeki bir diyagram üzerinde bir
 Önceki kısımlar @def:lim-limit tanımının özel durumlarıdır. Ayrık bir $(X_i)$ diyagramı üzerinde bir koni, koşulsuz bir $T \to X_i$ morfizmaları ailesidir. Bu yüzden bir limit bir çarpımdır (@def:lim-product). Paralel çift üzerinde bir koni, $f \circ t_0 = t_1$ ve $g \circ t_0 = t_1$ olan bir $t_0 \colon T \to X$, $t_1 \colon T \to Y$ çiftidir. Koniyi $t_0$ belirler ve $t_0$ için $f \circ t_0 = g \circ t_0$ olmalıdır, dolayısıyla bir limit bir eşitleyicidir (@def:lim-equalizer). Aynı biçimde bir kospanın limiti bir geri çekmedir ve boş diyagramın limiti bir son nesnedir. Bu biçimlerin kolimitleri koçarpımlar, koeşitleyiciler, ileri itmeler ve başlangıç nesneleridir.
 
 ::: theorem thm:lim-unique (Limitler tektir)
-$(L, p)$ ve $(L', p')$, aynı $D$ diyagramının limitleri olsun. Her $i$ için $p_i \circ m = p'_i$ olan tek bir $m \colon L' \to L$ morfizması vardır ve $m$ bir izomorfizmadır. Aynısı iki kolimit için de geçerlidir.
+$(L, p)$ ve $(L', p')$, aynı $D$ diyagramının limitleri olsun. $p_i \circ m = p'_i$ eşitliğini her $i$ için sağlayan tek bir $m \colon L' \to L$ morfizması vardır ve $m$ bir izomorfizmadır. Aynısı iki kolimit için de geçerlidir.
 :::
 
 ::: proof

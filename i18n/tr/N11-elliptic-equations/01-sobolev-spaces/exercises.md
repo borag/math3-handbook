@@ -34,7 +34,7 @@ $n \ge 2$ ve $B_1$ üzerinde $v(x) = \frac{x}{|x|}$ olsun. $|\nabla v|^2$ bütü
 :::
 
 ::: exercise exr:esb-interval {level=2}
-Sınırlı bir aralık üzerinde $u \in W^{1,p}(a, b)$ olsun. $u$'nun hemen her yerde $[a, b]$ üzerinde sürekli bir $\tilde u$ fonksiyonuyla aynı olduğunu, $\tilde u$'nun mutlak sürekli olduğunu ve $|\tilde u(x) - \tilde u(y)| \le |x - y|^{1 - 1/p} \, \lVert u' \rVert_{L^p(a, b)}$ olduğunu gösterin. Tersine, $w$, $w' \in L^p(a, b)$ ile $[a, b]$ üzerinde mutlak sürekli olsun. $w \in W^{1,p}(a, b)$ olduğunu gösterin.
+Sınırlı bir aralık üzerinde $u \in W^{1,p}(a, b)$ olsun. $u$'nun $[a, b]$ üzerinde sürekli bir $\tilde u$ fonksiyonuyla hemen her yerde aynı olduğunu, $\tilde u$'nun mutlak sürekli olduğunu ve $|\tilde u(x) - \tilde u(y)| \le |x - y|^{1 - 1/p} \, \lVert u' \rVert_{L^p(a, b)}$ olduğunu gösterin. Tersine, $w$, $w' \in L^p(a, b)$ ile $[a, b]$ üzerinde mutlak sürekli olsun. $w \in W^{1,p}(a, b)$ olduğunu gösterin.
 :::
 
 ::: exercise exr:esb-indicator {level=2}
@@ -46,7 +46,7 @@ $U$ sınırlı olsun. $1$ sabit fonksiyonunun $W_0^{1,p}(U)$'da olmadığını g
 :::
 
 ::: exercise exr:esb-lines {level=3}
-$u \in L^p(U)$ olsun. $u \in W^{1,p}(U)$ olmasının, ancak ve ancak $u$ hemen her yerde iki özelliği olan bir $\tilde u$ fonksiyonuyla aynıysa geçerli olduğunu gösterin. $\tilde u$, her bir eksene paralel hemen her doğru üzerinde, $U$'daki her kompakt aralıkta mutlak süreklidir ve klasik kısmi türevleri $L^p(U)$'dadır. $\lVert u_{j+1} - u_j \rVert_{W^{1,p}(U)} \le 2^{-j}$ olan pürüzsüz $u_j$'ler kullanın.
+$u \in L^p(U)$ olsun. $u \in W^{1,p}(U)$ olmasının, ancak ve ancak $u$, iki özelliği olan bir $\tilde u$ fonksiyonuyla hemen her yerde aynıysa geçerli olduğunu gösterin. $\tilde u$, her bir eksene paralel hemen her doğru üzerinde, $U$'daki her kompakt aralıkta mutlak süreklidir ve klasik kısmi türevleri $L^p(U)$'dadır. $\lVert u_{j+1} - u_j \rVert_{W^{1,p}(U)} \le 2^{-j}$ olan pürüzsüz $u_j$'ler kullanın.
 :::
 
 ::: exercise exr:esb-max {level=3}

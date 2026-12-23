@@ -55,7 +55,7 @@ $X$ bir düzgün uzay olsun. Bir $U$ dolayı için $U[x] \subseteq N$ olduğunda
 :::
 
 ::: exercise exr:cplt-nn-sigma-compact {level=3}
-1. Bir $K \subseteq \mathcal{N}$ kümesinin, ancak ve ancak kapalıysa ve her $x \in K$ ile her $n$ için $x_n \le b_n$ olacak şekilde bir $b \in \mathcal{N}$ varsa kompakt olduğunu gösterin.
+1. Bir $K \subseteq \mathcal{N}$ kümesinin, ancak ve ancak kapalıysa ve $x_n \le b_n$ eşitsizliğini her $x \in K$ ile her $n$ için sağlayan bir $b \in \mathcal{N}$ varsa kompakt olduğunu gösterin.
 2. $\mathcal{N}$'nin sayılabilir sayıda kompakt kümenin birleşimi olmadığını gösterin. (Bir kompakt kümenin içinin boş olduğunu gösterin ve @cor:cplt-baire sonucunu kullanın.)
 :::
 

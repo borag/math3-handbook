@@ -92,7 +92,7 @@ $u$, $B_1 \setminus \{0\}$'da sınırlı olsun, her $\varepsilon \in (0, 1)$ iç
 ::: exercise exr:edg-half-space {level=3}
 $H = \{ x_n > 0 \}$ olsun. $u \ge 0$, $\bar H$ üzerinde sürekli, $\partial H$ üzerinde $u = 0$ ve her $R$ için $u \in H^1(H \cap B_R)$ olsun ve $u$, $H$'de bir çözüm olsun. $M(r) = \max_{\bar H \cap \bar B_r} u$ olsun.
 
-1. Yalnızca $n$, $a_0$ ve $a_1$'e bağlı, bütün $r > 0$ için $M(\frac r4) \le (1 - \eta) M(r)$ olan bir $\eta \in (0, 1)$ olduğunu gösterin.
+1. Yalnızca $n$, $a_0$ ve $a_1$'e bağlı, $M(\frac r4) \le (1 - \eta) M(r)$ eşitsizliğini bütün $r > 0$ için sağlayan bir $\eta \in (0, 1)$ olduğunu gösterin.
 2. $u = 0$ olduğu ya da $c, \gamma > 0$ ile $r \ge 1$ için $M(r) \ge c \, r^\gamma$ olduğu sonucuna varın.
 3. Her $\alpha \in (0, 1)$ için düzlemde $M(r) = r^\alpha$ olan bir örnek bulun.
 :::

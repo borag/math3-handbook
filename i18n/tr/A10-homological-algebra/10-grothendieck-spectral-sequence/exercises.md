@@ -56,7 +56,7 @@ $X$ bir Hausdorff uzayı olsun ve $f\colon X \to Y$, kapalı kümeleri kapalı k
 ::: exercise exr:grss-transgression {level=3}
 @prop:grss-transgression önermesini şu adımlarla ispatlayın. $A \to I$, injektif bir $G$-modülüne bir mono olsun. $u(1) = 1$ olan bir $u\colon Q \to G$ kesiti seçin ve $f(x, y) = u(x)u(y)u(xy)^{-1} \in N$ olsun. $\varphi \in \operatorname{Hom}_Q(N, A)$ olsun.
 
-1. Her $n \in N$ için $ni - i = \varphi(n)$ olan bir $i \in I$ bulunduğunu ve her $x \in Q$ için $u(x)i - i \in I^N$ olduğunu gösterin.
+1. $ni - i = \varphi(n)$ eşitliğini her $n \in N$ için sağlayan bir $i \in I$ bulunduğunu ve her $x \in Q$ için $u(x)i - i \in I^N$ olduğunu gösterin.
 2. @prop:grss-edges içindeki birinci bağlantı morfizmasının $\varphi$'yi, $H^1(Q, I^N/A)$'da, değerleri $A$'ya göre alınan $x \mapsto u(x)i - i$'nin sınıfının eksi işaretlisine gönderdiğini gösterin. İşaret, $H^1(N, A)$'nın $(I/A)^N$'nin bir bölüm grubuyla özdeşleştirilmesinden gelir.
 3. İkincisini hesaplayın ve $-\varphi(f(x, y))$'yi bulun.
 :::

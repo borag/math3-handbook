@@ -19,7 +19,7 @@ Bu test, bu kitabın N9 Kısmi Diferansiyel Denklemler'den ve onun kapanışınd
 
 ## Fonksiyonel analiz
 
-5. $\mathbb{R}^2$ üzerinde $B(u, v) = u_1v_1 + u_2v_1 - u_1v_2 + u_2v_2$ olsun. $B$ simetrik midir? Bütün $u$'lar için $B(u, u) \ge \alpha|u|^2$ olan en büyük $\alpha$'yı bulun. Her $\ell \in \mathbb{R}^2$ için, bütün $v$'ler için $B(u, v) = \ell \cdot v$ olan tek bir $u$ bulunduğunu hangi teorem söyler ve bu teorem $|u|$ için hangi sınırı verir?
+5. $\mathbb{R}^2$ üzerinde $B(u, v) = u_1v_1 + u_2v_1 - u_1v_2 + u_2v_2$ olsun. $B$ simetrik midir? Bütün $u$'lar için $B(u, u) \ge \alpha|u|^2$ olan en büyük $\alpha$'yı bulun. Her $\ell \in \mathbb{R}^2$ için, $B(u, v) = \ell \cdot v$ eşitliğini bütün $v$'ler için sağlayan tek bir $u$ bulunduğunu hangi teorem söyler ve bu teorem $|u|$ için hangi sınırı verir?
 6. $e_1, e_2, \ldots$ bir $H$ Hilbert uzayında ortonormal bir dizi ve $T$, $H$ üzerinde kompakt bir operatör olsun. $e_k$ neden 0'a zayıf yakınsar? Bundan $Te_k$ için ne çıkar? $H$'nin birim dönüşümü neden kompakt değildir?
 7. $\ell^2$ üzerinde $T(a_1, a_2, a_3, \ldots) = (a_1, a_2/2, a_3/3, \ldots)$ olsun. $u - Tu = f$ denkleminin hangi $f \in \ell^2$ için bir çözümü vardır ve kaç çözümü vardır? $u - Tu = 0$'ın yalnızca 0 çözümü varsa Fredholm alternatifi kompakt bir $T$ operatörü için ne söyler?
 8. $\mathbb{R}$ üzerinde $|x|$'in distribüsyon olarak birinci ve ikinci türevini bulun. Bunların her biri bir fonksiyon mudur?

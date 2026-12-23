@@ -19,7 +19,7 @@ Toplamı 2 olan beş Bernoulli denemesinin on dizisi. Dolu bir kare 1'dir. Her d
 ::: definition def:pest-sufficient (Yeterli istatistik)
 $\{P_\theta : \theta \in \Theta\}$, $X$ verisi için bir model olsun. $T$ verildiğinde $X$'in koşullu dağılımı bütün $\theta$ değerleri için aynıysa, $T = t(X)$ istatistiğine $\theta$ için **yeterli** (sufficient) denir. Kesikli bir model için bu, $P_\theta(T = s) > 0$ olan bütün $x$ ve $s$ için şu demektir:
 $$ P_\theta(X = x \mid T = s) \quad \text{şuna bağlı değildir: } \theta , $$
-Genel olarak bu, her $B$ olayı için, her $\theta$ için $P_\theta(X \in B \mid T) = q_B(T)$ olacak şekilde tek bir $q_B$ fonksiyonunun bulunması demektir (@def:conditional-expectation).
+Genel olarak bu, her $B$ olayı için, $P_\theta(X \in B \mid T) = q_B(T)$ eşitliğini her $\theta$ için sağlayan tek bir $q_B$ fonksiyonunun bulunması demektir (@def:conditional-expectation).
 :::
 
 ::: lean def:pest-sufficient

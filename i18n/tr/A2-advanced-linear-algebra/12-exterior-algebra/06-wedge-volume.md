@@ -9,7 +9,7 @@ reviewed_by: ""
 Bu kısımda $V$, A1'deki gibi, sonlu $n$ boyutlu gerçek bir iç çarpım uzayıdır. Vektörlerin iç çarpımı $k$-vektörlerin bir iç çarpımını verir; bu iç çarpımda $v_1 \wedge \dots \wedge v_k$'nın uzunluğu, $v_i$'ler üzerine kurulan kutunun $k$ boyutlu hacmidir.
 
 ::: proposition prop:wedge-inner ($k$-vektörlerin iç çarpımı)
-$\Lambda^k V$ üzerinde, her $u_1, \dots, u_k, v_1, \dots, v_k \in V$ için şu koşulu sağlayan tek bir iç çarpım vardır:
+$\Lambda^k V$ üzerinde, şu koşulu her $u_1, \dots, u_k, v_1, \dots, v_k \in V$ için sağlayan tek bir iç çarpım vardır:
 $$ \langle u_1 \wedge \dots \wedge u_k , \, v_1 \wedge \dots \wedge v_k \rangle = \det \big[ \langle u_i, v_j \rangle \big]_{i, j = 1}^{k} $$ {#eq:wedge-inner}
 $e_1, \dots, e_n$, $V$'nin bir ortonormal tabanı ise $e_S$'ler $\Lambda^k V$'nin bir ortonormal tabanını oluşturur.
 :::

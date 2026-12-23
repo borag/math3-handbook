@@ -11,7 +11,7 @@ reviewed_by: ""
 $\partial U$ sınırı sıfır ölçülü bir kümedir, dolayısıyla $u \in L^p(U)$'nun onun üzerindeki değerlerinin hiçbir anlamı yoktur. $u \in W^{1,p}(U)$ için gradyan, sınıra giderken $u$'nun ne kadar hızlı değiştiğini denetler ve bu, $L^p(\partial U)$'da sınır değerleri için yeterlidir.
 
 ::: theorem thm:esb-trace (İz teoremi)
-$U$ bir Lipschitz bölgesi ve $1 \le p < \infty$ olsun. $\bar U$ üzerinde sürekli olan bütün $u \in W^{1,p}(U)$ için $Tu = u|_{\partial U}$ olan tek bir sınırlı doğrusal $T \colon W^{1,p}(U) \to L^p(\partial U)$ dönüşümü vardır; buna **iz operatörü** (trace operator) denir. Yalnızca $U$ ve $p$'ye bağlı öyle bir $C$ sabiti vardır ki bütün $u \in W^{1,p}(U)$ için şu geçerlidir:
+$U$ bir Lipschitz bölgesi ve $1 \le p < \infty$ olsun. $Tu = u|_{\partial U}$ eşitliğini $\bar U$ üzerinde sürekli olan bütün $u \in W^{1,p}(U)$ için sağlayan tek bir sınırlı doğrusal $T \colon W^{1,p}(U) \to L^p(\partial U)$ dönüşümü vardır; buna **iz operatörü** (trace operator) denir. Yalnızca $U$ ve $p$'ye bağlı öyle bir $C$ sabiti vardır ki bütün $u \in W^{1,p}(U)$ için şu geçerlidir:
 $$ \lVert Tu \rVert_{L^p(\partial U)}^p \le C \big( \lVert u \rVert_{L^p(U)}^p + \lVert u \rVert_{L^p(U)}^{p-1} \, \lVert \nabla u \rVert_{L^p(U)} \big) . $$ {#eq:esb-trace-bound}
 :::
 

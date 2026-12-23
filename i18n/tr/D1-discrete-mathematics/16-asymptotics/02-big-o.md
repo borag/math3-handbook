@@ -47,7 +47,7 @@ $f(n) = O(g(n))$ içindeki $=$ işareti bir gelenektir ve bir denklem değildir.
 Büyük O bir üst sınır verir. İki sembol daha, bir alt sınırı ve iki sınırı birlikte verir.
 
 ::: definition def:big-omega (Büyük Omega)
-Her $n \ge n_0$ için $|f(n)| \ge c \, |g(n)|$ koşulunu sağlayan bir $c > 0$ gerçek sayısı ve bir $n_0$ doğal sayısı varsa $f(n) = \Omega(g(n))$ yazarız ve $f$, $g$'nin **büyük Omega**'sıdır (big Omega) deriz.
+$|f(n)| \ge c \, |g(n)|$ koşulunu her $n \ge n_0$ için sağlayan bir $c > 0$ gerçek sayısı ve bir $n_0$ doğal sayısı varsa $f(n) = \Omega(g(n))$ yazarız ve $f$, $g$'nin **büyük Omega**'sıdır (big Omega) deriz.
 :::
 
 ::: lean def:big-omega

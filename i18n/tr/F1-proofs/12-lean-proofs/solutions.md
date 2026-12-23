@@ -50,7 +50,7 @@ reviewed_by: ""
 1. $a, b \in \mathbb{Z}$ ve $a \mid b$ olsun. O zaman $a^2 \mid b^2$ olur. Doğrudan ispat. İlk cümle: “$a \mid b$ olsun, yani $k \in \mathbb{Z}$ için $b = ak$.” Son cümle: “Demek ki $b^2 = a^2 k^2$ ve $a^2 \mid b^2$.”
 2. $f(x) = 3x - 7$ olsun. O zaman $f$ birebir ve örtendir. İki doğrudan ispat veya $g(y) = (y + 7)/3$ tersiyle tek bir ispat. İlk cümle: “$g(y) = (y + 7)/3$ fonksiyonunun $f$'nin tersi olduğunu gösteririz.” Son cümle: “Demek ki $f$'nin bir tersi vardır ve $f$ birebir örtendir.”
 3. $n \geq 1$ olsun. O zaman $1 + 3 + \dots + (2n - 1) = n^2$ olur. $n$ üzerinden tümevarım. İlk cümle: “$n = 1$'den başlayarak $n$ üzerinden tümevarım kullanırız.” Son cümle: “Tümevarımla, formül her $n \geq 1$ için geçerlidir.”
-4. Her çift $n$ için $m \geq n$ olan bir çift $m$ yoktur. Çelişkiyle ispat. İlk cümle: “$m$ en büyük çift sayı olsun.” Son cümle: “$m + 2$ çift ve daha büyük olduğundan bu, $m$'nin seçimiyle çelişir.”
+4. $m \geq n$ eşitsizliğini her çift $n$ için sağlayan bir çift $m$ yoktur. Çelişkiyle ispat. İlk cümle: “$m$ en büyük çift sayı olsun.” Son cümle: “$m + 2$ çift ve daha büyük olduğundan bu, $m$'nin seçimiyle çelişir.”
 :::
 
 ::: solution exr:lp-find-fault

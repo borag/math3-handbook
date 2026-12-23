@@ -15,7 +15,7 @@ Bir $R$ kümesi üzerinde bir toplama $(a, b) \mapsto a + b$ ve bir çarpma $(a,
 
 1. $(R, +)$ bir değişmeli gruptur; birim elemanı $0$'dır ve $a$'nın tersi $-a$'dır;
 2. çarpma birleşmelidir: her $a, b, c$ için $(ab)c = a(bc)$;
-3. her $a$ için $1a = a1 = a$ olan bir $1$ elemanı vardır;
+3. öyle bir $1$ elemanı vardır ki her $a$ için $1a = a1 = a$ olur;
 4. dağılma özellikleri sağlanır: her $a, b, c$ için $a(b + c) = ab + ac$ ve $(a + b)c = ac + bc$.
 :::
 

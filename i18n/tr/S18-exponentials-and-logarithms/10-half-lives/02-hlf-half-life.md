@@ -11,7 +11,7 @@ reviewed_by: ""
 ## Her başlangıçtan yarıya inmek
 
 ::: theorem thm:hlf-half-life (Yarı ömür)
-$Q(t) = a \cdot b^t$ olsun; burada $a > 0$ ve $0 < b < 1$ olsun. Her $t$ gerçek sayısı için $Q(t + H) = \frac12 Q(t)$ olacak biçimde tek bir $H > 0$ sayısı vardır. Bu sayı ve model için şu eşitlikler vardır:
+$Q(t) = a \cdot b^t$ olsun; burada $a > 0$ ve $0 < b < 1$ olsun. Öyle tek bir $H > 0$ sayısı vardır ki her $t$ gerçek sayısı için $Q(t + H) = \frac12 Q(t)$ olur. Bu sayı ve model için şu eşitlikler vardır:
 $$ H = \log_b \tfrac12 = \frac{\log 2}{\log \frac1b} = \frac{\ln 2}{\ln \frac1b}, \qquad \text{ve} \qquad Q(t) = a \left(\tfrac12\right)^{t/H}. $$
 :::
 

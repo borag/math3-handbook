@@ -66,7 +66,7 @@ $A \colon \mathbb{Q}^2 \to \mathbb{Q}^3$ doğrusal dönüşümü için $A'' \cir
 Sonlu boyutlu bir uzay kendi dualine de izomorftur ama hiçbir izomorfizma seçimi doğal değildir. $V$'yi $V^{*}$ ile karşılaştırmak için her birinden bir funktör gerekir ve $V \mapsto V^{*}$ kontravaryanttır. İzomorfizmalar üzerinde kovaryant bir biçim vardır: $T \colon V \to W$'yi $(T')^{-1} \colon V^{*} \to W^{*}$'ye gönderin. O zaman doğal bir $\theta_V \colon V \to V^{*}$ ailesi, her $T \colon V \to W$ izomorfizması için $\theta_W \circ T = (T')^{-1} \circ \theta_V$ eşitliğini, yani $T' \circ \theta_W \circ T = \theta_V$ eşitliğini sağlamalıdır.
 
 ::: theorem thm:fnt-no-natural-dual (Duale doğal izomorfizma yoktur)
-$\mathcal{V}$, $\mathbb{Q}$ üzerindeki sonlu boyutlu vektör uzaylarının ve izomorfizmalarının kategorisi olsun. $\mathcal{V}$'nin her $T \colon V \to W$ izomorfizması için $T' \circ \theta_W \circ T = \theta_V$ olan bir $\theta_V \colon V \to V^{*}$ izomorfizma ailesi yoktur.
+$\mathcal{V}$, $\mathbb{Q}$ üzerindeki sonlu boyutlu vektör uzaylarının ve izomorfizmalarının kategorisi olsun. $T' \circ \theta_W \circ T = \theta_V$ eşitliğini $\mathcal{V}$'nin her $T \colon V \to W$ izomorfizması için sağlayan bir $\theta_V \colon V \to V^{*}$ izomorfizma ailesi yoktur.
 :::
 
 ::: proof

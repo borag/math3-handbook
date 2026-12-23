@@ -45,7 +45,7 @@ $\lambda > 0$ olmak üzere $x \ge 0$ için $F(x) = 1 - e^{-\lambda x}$ olsun.
 $C$ değişkeni Cantor dağılımına sahip olsun ve dağılım fonksiyonu $G$ olsun.
 
 1. Her $\varepsilon > 0$ için, toplam uzunluğu $\varepsilon$'dan küçük olan ve Cantor dağılımı altında olasılığı $1$ olan sonlu bir aralıklar birleşimi bulun. @def:pspace-singular-law tanımından yararlanarak bu dağılımın mutlak sürekli olmadığını gösterin.
-2. $G(3^{-k}) = 2^{-k}$ olduğunu gösterin. Tüm $x, y$ için $|G(x) - G(y)| \le L |x - y|$ olacak şekilde bir $L$ sabiti bulunmadığı sonucuna varın. Böylece dağılımın sınırlı bir yoğunluğu yoktur.
+2. $G(3^{-k}) = 2^{-k}$ olduğunu gösterin. $|G(x) - G(y)| \le L |x - y|$ eşitsizliğini tüm $x, y$ için sağlayan bir $L$ sabiti bulunmadığı sonucuna varın. Böylece dağılımın sınırlı bir yoğunluğu yoktur.
 3. $G$'nin sürekliliğinden her $x$ için $\mathbb{P}(C = x) = 0$ olduğunu gösterin.
 :::
 
@@ -89,7 +89,7 @@ $\Omega = \{0, 1\}^{\mathbb{N}}$ olsun ve silindir kümelerinin ürettiği çarp
 :::
 
 ::: exercise exr:pspace-flip-vitali {level=3}
-$\Omega = \{0, 1\}^{\mathbb{N}}$ olsun. Sonlu bir $J \subseteq \mathbb{N}$ kümesi için $\phi_J$, $J$ içindeki koordinatlarda $0$ ile $1$'in yerini değiştirsin. Tüm $A$ ve tüm sonlu $J$ için $\mathbb{P}(\phi_J(A)) = \mathbb{P}(A)$ olacak şekilde $\Omega$'nın tüm alt kümeleri üzerinde tanımlı bir $\mathbb{P}$ olasılığının bulunmadığını gösterin. İpucu: sonlu sayıda yerde farklı olan iki diziye denk deyin ve P1, @thm:no-uniform-all-subsets içindeki Vitali argümanını izleyin.
+$\Omega = \{0, 1\}^{\mathbb{N}}$ olsun. Sonlu bir $J \subseteq \mathbb{N}$ kümesi için $\phi_J$, $J$ içindeki koordinatlarda $0$ ile $1$'in yerini değiştirsin. $\Omega$'nın tüm alt kümeleri üzerinde tanımlı ve $\mathbb{P}(\phi_J(A)) = \mathbb{P}(A)$ eşitliğini tüm $A$ ve tüm sonlu $J$ için sağlayan bir $\mathbb{P}$ olasılığının bulunmadığını gösterin. İpucu: sonlu sayıda yerde farklı olan iki diziye denk deyin ve P1, @thm:no-uniform-all-subsets içindeki Vitali argümanını izleyin.
 :::
 
 ::: exercise exr:pspace-kolmogorov-grundbegriffe {level=4 source=kolmogorov1933}

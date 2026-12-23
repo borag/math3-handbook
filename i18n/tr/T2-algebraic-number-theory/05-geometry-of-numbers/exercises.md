@@ -55,7 +55,7 @@ $\mathbb{R}^2$'deki her $\Lambda$ kafesinin, $\lvert v \rvert \leq \sqrt{4\opera
 :::
 
 ::: exercise exr:geon-circle {level=3}
-$\Lambda$, $\mathbb{R}^2$'de bir kafes ve $N(R)$, onun $\lvert x \rvert \leq R$ diskindeki noktalarının sayısı olsun. Bütün $R \geq 1$'ler için $\lvert N(R) - \pi R^2/\operatorname{covol}(\Lambda) \rvert \leq cR$ olan bir $c$ sabitinin var olduğunu gösterin.
+$\Lambda$, $\mathbb{R}^2$'de bir kafes ve $N(R)$, onun $\lvert x \rvert \leq R$ diskindeki noktalarının sayısı olsun. $\lvert N(R) - \pi R^2/\operatorname{covol}(\Lambda) \rvert \leq cR$ eşitsizliğini bütün $R \geq 1$'ler için sağlayan bir $c$ sabitinin var olduğunu gösterin.
 :::
 
 ::: exercise exr:geon-growth {level=3}

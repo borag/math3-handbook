@@ -76,7 +76,7 @@ $E$, mertebesi ve indeksi aralarında asal olan bir $N$ normal alt grubu bulunan
 :::
 
 ::: exercise exr:grco-periodic {level=3}
-Bütün $n \geq 1$ ve bütün $A$ için $H^n(G, A) \cong H^{n+d}(G, A)$ olacak biçimde bir $d > 0$ varsa sonlu bir $G$ grubunun *periyodik kohomolojisi* vardır.
+$H^n(G, A) \cong H^{n+d}(G, A)$ koşulunu bütün $n \geq 1$ ve bütün $A$ için sağlayan bir $d > 0$ varsa sonlu bir $G$ grubunun *periyodik kohomolojisi* vardır.
 
 1. Böyle bir grubun her alt grubunun periyodik kohomolojisi olduğunu gösterin.
 2. $\dim H^n(C_p \times C_p, \mathbb{F}_p) = n + 1$ olduğunu gösterin. (İpucu: @eq:grco-periodic çözülümünün iki kopyasının tensör çarpımını alın.)

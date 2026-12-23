@@ -70,7 +70,7 @@ bu imkânsızdır. Demek ki $(-1)^n$ ıraksaktır.
 
 ## Yakınsak dizi sınırlıdır
 
-Her $n$ için $|a_n| \le B$ olacak biçimde bir $B$ sayısı varsa dizi *sınırlıdır*. Böylece bütün noktaları eksen çevresindeki tek bir bandın içinde kalır.
+$|a_n| \le B$ eşitsizliğini her $n$ için sağlayan bir $B$ sayısı varsa dizi *sınırlıdır*. Böylece bütün noktaları eksen çevresindeki tek bir bandın içinde kalır.
 
 ::: proposition prop:sql-bounded (Yakınsak diziler sınırlıdır)
 Her yakınsak dizi sınırlıdır.

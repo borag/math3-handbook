@@ -52,7 +52,7 @@ Bu, **Liouville teoremi**dir (Liouville's theorem). Gerçek fonksiyonlar için g
 Aynı ispat daha büyük $n$ ile, polinom hızıyla büyüyen bir tam fonksiyonun polinom olduğunu gösterir.
 
 ::: proposition prop:cif-polynomial-growth (Polinom hızıyla büyüyen tam fonksiyonlar)
-$f$ tam fonksiyon olsun ve her $z$ için $|f(z)| \le A + B |z|^N$ olacak biçimde $A$, $B$ sabitleri ile bir $N \ge 0$ tam sayısı bulunsun. O zaman $f$, derecesi en çok $N$ olan bir polinomdur.
+$f$ tam fonksiyon olsun ve $|f(z)| \le A + B |z|^N$ eşitsizliğini her $z$ için sağlayan $A$, $B$ sabitleri ile bir $N \ge 0$ tam sayısı bulunsun. O zaman $f$, derecesi en çok $N$ olan bir polinomdur.
 :::
 
 ::: proof

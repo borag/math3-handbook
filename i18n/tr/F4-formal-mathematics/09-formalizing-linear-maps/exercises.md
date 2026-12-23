@@ -59,7 +59,7 @@ Kısım 9.2'deki `toLinearMap` dönüşümünün `LinMap.id` öğesini `LinearMa
 :::
 
 ::: exercise exr:fla-map-from-basis {level=3 lean=true}
-@prop:map-from-basis önermesini ispatlayın: bir `b : Module.Basis (Fin n) K V` tabanı ve `w : Fin n → W` vektörleri için, her `i` için `T (b i) = w i` olacak şekilde tek bir `T : V →ₗ[K] W` vardır. `Module.Basis.constr`, `Module.Basis.constr_basis` ve `Module.Basis.ext` kullanın.
+@prop:map-from-basis önermesini ispatlayın: bir `b : Module.Basis (Fin n) K V` tabanı ve `w : Fin n → W` vektörleri için, `T (b i) = w i` eşitliğini her `i` için sağlayan tek bir `T : V →ₗ[K] W` vardır. `Module.Basis.constr`, `Module.Basis.constr_basis` ve `Module.Basis.ext` kullanın.
 :::
 
 ::: exercise exr:fla-matrix-rank-nullity {level=3 lean=true}

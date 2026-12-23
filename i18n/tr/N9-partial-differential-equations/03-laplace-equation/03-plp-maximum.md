@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: theorem thm:plp-strong-maximum (Harmonik fonksiyonlar için güçlü maksimum ilkesi) {lean="none: Mathlib has the maximum principle only for complex differentiable functions, not for harmonic functions on R^n"}
 $U$ açık ve $u$, $U$ üzerinde harmonik olsun.
 
-1. $U$ bağlantılı olsun. Her $x \in U$ için $u(x_0) \ge u(x)$ olan bir $x_0 \in U$ noktası varsa $u$, $U$ üzerinde sabittir.
+1. $U$ bağlantılı olsun. $u(x_0) \ge u(x)$ eşitsizliğini her $x \in U$ için sağlayan bir $x_0 \in U$ noktası varsa $u$, $U$ üzerinde sabittir.
 2. $U$, bağlantılı olsun ya da olmasın, sınırlı ve boştan farklı olsun; $u$ da $\bar U$ üzerinde sürekli olsun. O zaman şu geçerlidir:
 $$ \max_{\bar U} u = \max_{\partial U} u . $$ {#eq:plp-weak-maximum}
 

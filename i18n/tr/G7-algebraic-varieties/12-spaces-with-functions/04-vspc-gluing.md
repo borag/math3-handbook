@@ -45,8 +45,8 @@ $$ \varphi_{ij}(U_{ij} \cap U_{il}) = U_{ji} \cap U_{jl} \quad \text{ve} \quad \
 @eq:vspc-inverse ve @eq:vspc-triple koşullarını sağlayan yapıştırma verileri verilsin.
 
 1. Bir $X$ ön varyetesi ve şu özelliklerdeki $\psi_i : X_i \to X$ dönüşümleri vardır: her $\psi_i$, $X$'in açık bir alt kümesi üzerine bir izomorfizmadır, $\psi_i(X_i)$ kümeleri $X$'i örter, $\psi_i(U_{ij}) = \psi_i(X_i) \cap \psi_j(X_j)$'dir ve $U_{ij}$ üzerinde $\psi_i = \psi_j \circ \varphi_{ij}$'dir.
-2. $Y$ bir fonksiyonlu uzay ve $\beta_i : X_i \to Y$, bütün $i, j$ için $U_{ij}$ üzerinde $\beta_i = \beta_j \circ \varphi_{ij}$ olan morfizmalar olsun. O zaman bütün $i$'ler için $\beta \circ \psi_i = \beta_i$ olan tam olarak bir $\beta : X \to Y$ morfizması vardır.
-3. $X'$ ve $\psi_i'$ dönüşümleri de 1. maddenin özelliklerini taşıyorsa bütün $i$'ler için $\theta \circ \psi_i = \psi_i'$ olan tam olarak bir $\theta : X \to X'$ izomorfizması vardır.
+2. $Y$ bir fonksiyonlu uzay ve $\beta_i : X_i \to Y$, bütün $i, j$ için $U_{ij}$ üzerinde $\beta_i = \beta_j \circ \varphi_{ij}$ olan morfizmalar olsun. O zaman $\beta \circ \psi_i = \beta_i$ eşitliğini bütün $i$'ler için sağlayan tam olarak bir $\beta : X \to Y$ morfizması vardır.
+3. $X'$ ve $\psi_i'$ dönüşümleri de 1. maddenin özelliklerini taşıyorsa $\theta \circ \psi_i = \psi_i'$ eşitliğini bütün $i$'ler için sağlayan tam olarak bir $\theta : X \to X'$ izomorfizması vardır.
 :::
 
 ::: proof

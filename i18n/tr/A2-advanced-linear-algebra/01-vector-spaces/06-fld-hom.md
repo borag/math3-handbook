@@ -26,7 +26,7 @@ Doğrusal dönüşümlerin toplamları ve katları doğrusaldır ve $v \mapsto 0
 A1, $F^n$ üzerindeki bir doğrusal dönüşümün taban vektörlerinin görüntüleriyle belirlendiğini ve bu görüntülerin istenildiği gibi seçilebileceğini gösterdi (@prop:map-from-basis). Aynısı her taban için geçerlidir.
 
 ::: theorem thm:fld-free-on-basis (Doğrusal dönüşüm taban üzerinde serbesttir)
-$(v_i)_{i \in I}$, $V$'nin bir tabanı olsun ve $(w_i)_{i \in I}$, $W$ içinde indis kümesi aynı olan herhangi bir aile olsun. Her $i$ için $Tv_i = w_i$ olacak şekilde tek bir $T \colon V \to W$ doğrusal dönüşümü vardır.
+$(v_i)_{i \in I}$, $V$'nin bir tabanı olsun ve $(w_i)_{i \in I}$, $W$ içinde indis kümesi aynı olan herhangi bir aile olsun. Öyle tek bir $T \colon V \to W$ doğrusal dönüşümü vardır ki her $i$ için $Tv_i = w_i$ olur.
 :::
 
 ::: proof

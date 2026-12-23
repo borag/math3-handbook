@@ -49,7 +49,7 @@ Bugün boşluk bir tam uzayla kapatılır. $U$, sınırı ne olursa olsun, sın�
 ::: theorem thm:pne-weak (En küçük enerji) {lean="none: Mathlib has no Sobolev space H^1_0 with the Riesz representation of the Dirichlet form"}
 $U$ sınırlı, açık ve boş olmayan bir küme ve $f \in L^2(U)$ olsun. $v \in V(U)$ için $J(v) = \frac12 D(v) - \int_U f v \, dx$ olsun.
 
-1. Bütün $v \in V(U)$ için $D(u, v) = \int_U f v \, dx$ olan tek bir $u \in V(U)$ vardır.
+1. Öyle tek bir $u \in V(U)$ vardır ki bütün $v \in V(U)$ için $D(u, v) = \int_U f v \, dx$ olur.
 2. Bütün $v \in V(U)$ için $J(v) = J(u) + \frac12 D(v - u)$'dur. Demek ki $J$'nin $V(U)$ üzerinde bir minimumu vardır ve ona ulaşan $u$'dan başka fonksiyon yoktur.
 3. $u$ fonksiyonu $-\Delta u = f$'yi şu anlamda çözer:
 $$ -\int_U u \, \Delta\psi \, dx = \int_U f \psi \, dx \qquad \text{şunların hepsi için: } \psi \in C_c^\infty(U) . $$ {#eq:pne-weak}
@@ -58,7 +58,7 @@ $$ -\int_U u \, \Delta\psi \, dx = \int_U f \psi \, dx \qquad \text{şunların h
 ::: proof
 Plan: $\int_U f v \, dx$'i bir Hilbert uzayı üzerinde bir fonksiyonel olarak okuyun ve onu temsil edin.
 
-*Madde 1.* $\ell(v) = \int_U f v \, dx$ dönüşümü $V(U)$ üzerinde doğrusaldır. $U$, aralarındaki uzaklık $d$ olan iki paralel düzlemin arasında olmak üzere, Cauchy-Schwarz eşitsizliği ve @eq:psv-poincare gereğince $|\ell(v)| \le \lVert f \rVert \lVert v \rVert \le \frac d\pi \lVert f \rVert D(v)^{1/2}$'dir. Demek ki $\ell$ sınırlıdır. Riesz-Fréchet teoremi (@thm:hilb-riesz-frechet) gereğince, bütün $v$'ler için $D(u, v) = \ell(v)$ olan tek bir $u \in V(U)$ vardır.
+*Madde 1.* $\ell(v) = \int_U f v \, dx$ dönüşümü $V(U)$ üzerinde doğrusaldır. $U$, aralarındaki uzaklık $d$ olan iki paralel düzlemin arasında olmak üzere, Cauchy-Schwarz eşitsizliği ve @eq:psv-poincare gereğince $|\ell(v)| \le \lVert f \rVert \lVert v \rVert \le \frac d\pi \lVert f \rVert D(v)^{1/2}$'dir. Demek ki $\ell$ sınırlıdır. Riesz-Fréchet teoremi (@thm:hilb-riesz-frechet) gereğince öyle tek bir $u \in V(U)$ vardır ki bütün $v$'ler için $D(u, v) = \ell(v)$ olur.
 
 *Madde 2.* $\varphi = v - u \in V(U)$ olsun. O zaman $J(u + \varphi) = J(u) + D(u, \varphi) - \ell(\varphi) + \frac12 D(\varphi)$'dir ve ortadaki iki terim birbirini götürür. $D(\varphi) = 0$ ise @eq:psv-poincare gereğince $\varphi = 0$'dır.
 

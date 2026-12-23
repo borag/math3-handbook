@@ -41,7 +41,7 @@ Ardından varyans gelir. Her $p$ için $\operatorname{Var} X_p \le \mathbb{E} X_
 $$ \operatorname{Cov}(X_p, X_q) \le \frac{1}{pq} - \Bigl(\frac{1}{p} - \frac{1}{N}\Bigr)\Bigl(\frac{1}{q} - \frac{1}{N}\Bigr) \le \frac{1}{N} \Bigl(\frac{1}{p} + \frac{1}{q}\Bigr) \le \frac{2}{N} . $$
 En çok $K^2$ tane $(p, q)$ sıralı ikilisi vardır, bu yüzden kovaryansların toplamı en çok $2K^2/N = 2N^{-4/5}$'tir. @thm:variance-of-sum gereğince $\operatorname{Var} X \le \sum_{p \le K} 1/p + 2 N^{-4/5} = L + O(1)$ olur.
 
-Yeterince büyük her $N$ için $\lvert \mathbb{E} X - L \rvert \le C$ olacak biçimde bir $C$ sabiti seçin. $g = g(N)$ olmak üzere $\lvert \omega(n) - L \rvert > g \sqrt{L}$ ise, yeterince büyük her $N$ için
+$\lvert \mathbb{E} X - L \rvert \le C$ eşitsizliğini yeterince büyük her $N$ için sağlayan bir $C$ sabiti seçin. $g = g(N)$ olmak üzere $\lvert \omega(n) - L \rvert > g \sqrt{L}$ ise, yeterince büyük her $N$ için
 $$ \lvert X - \mathbb{E} X \rvert \ge \lvert \omega(n) - L \rvert - 9 - C > g \sqrt{L} - 9 - C \ge \tfrac12 g \sqrt{L} $$
 olur. Chebyshev eşitsizliği bu olayın olasılığını $4 \operatorname{Var} X / (g^2 L) \le 4 (L + O(1)) / (g^2 L) \to 0$ ile sınırlar.
 

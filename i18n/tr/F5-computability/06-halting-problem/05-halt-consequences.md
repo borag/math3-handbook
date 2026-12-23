@@ -13,7 +13,7 @@ Bu kısımdaki her sonuç, @thm:halt-halting teoremine bir indirgemeyle ya da k�
 $e$ girdisinde duran bir program, belli sayıda adımdan sonra durur. Bu sayı önceden sınırlanabilseydi, evrensel programın yalnızca o kadar beklemesi yeterdi.
 
 ::: proposition prop:halt-time-bound (Süre için hesaplanabilir sınır yoktur)
-Her $e \in K$ için $P_e$ programının $e$ üzerindeki çalışması $b(e)$ adım içinde duracak biçimde bir tam hesaplanabilir $b$ fonksiyonu yoktur.
+“$P_e$ programının $e$ üzerindeki çalışması $b(e)$ adım içinde durur” koşulunu bütün $e \in K$ için sağlayan bir tam hesaplanabilir $b$ fonksiyonu yoktur.
 :::
 
 ::: proof
@@ -57,7 +57,7 @@ $n \le 5$ için $\Sigma(n)$ ve $S(n)$ meşgul kunduz fonksiyonları, $2^n$ ve $n
 Kısmi bir hesaplanabilir fonksiyon, esaslı bir biçimde tanımsız olabilir. Hiçbir tam hesaplanabilir genişlemesi olmayabilir.
 
 ::: theorem thm:halt-no-extension (Hesaplanabilir genişlemesi olmayan bir fonksiyon)
-$\psi(e) \simeq \varphi_e(e) + 1$ kısmi fonksiyonu kısmi hesaplanabilirdir, tanım kümesi $K$'dır ve her $e \in K$ için $g(e) = \psi(e)$ olacak biçimde bir tam hesaplanabilir $g$ fonksiyonu yoktur.
+$\psi(e) \simeq \varphi_e(e) + 1$ kısmi fonksiyonu kısmi hesaplanabilirdir, tanım kümesi $K$'dır ve $g(e) = \psi(e)$ eşitliğini her $e \in K$ için sağlayan bir tam hesaplanabilir $g$ fonksiyonu yoktur.
 :::
 
 ::: proof

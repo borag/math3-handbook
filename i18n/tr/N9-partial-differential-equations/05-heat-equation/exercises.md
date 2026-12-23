@@ -102,7 +102,7 @@ Widder'ın 1944 tarihli makalesi, hiçbir zaman negatif olmayan bir sıcaklığ�
 ::: exercise exr:pht-tychonoff-1935 {level=4 source=tychonoff1935b}
 Tychonoff'un 1935 tarihli makalesi, çözümün biricik olduğu en geniş fonksiyon sınıfını arar. $p > 1$, $t > 0$ için $\varphi_p(t) = e^{-1/t^p}$ ve $t \le 0$ için $\varphi_p(t) = 0$ olsun.
 
-1. Bütün $k \ge 0$ ve $t > 0$ için $|\varphi_p^{(k)}(t)| \le k! (\theta t)^{-k} e^{-1/(2t^p)}$ olan bir $\theta \in (0, 1)$ sayısının var olduğunu gösterin.
+1. $|\varphi_p^{(k)}(t)| \le k! (\theta t)^{-k} e^{-1/(2t^p)}$ eşitsizliğini bütün $k \ge 0$ ve $t > 0$ için sağlayan bir $\theta \in (0, 1)$ sayısının var olduğunu gösterin.
 2. $\varphi_p$ ile @eq:pht-tychonoff serisinin, $\mathbb{R}^2$ üzerinde $|u(x, t)| \le \exp\big( C|x|^{2p/(p-1)} \big)$ olan bir çözüm olduğunu gösterin.
 3. $\varepsilon > 0$ olsun. $|u| \le Be^{b|x|^{2 + \varepsilon}}$ olan çözümler sınıfında tekliğin bozulduğunu gösterin.
 4. Makale yarı doğruyu da ele alır. $u$, $x > 0$, $0 < t \le T$ için, $u_t$ ve $u_{xx}$ orada sürekli olmak üzere bir çözüm olsun; $x \ge 0$, $0 \le t \le T$ için sürekli olsun ve $u(x, 0) = 0$, $u(0, t) = 0$ ve $|u| \le Ae^{ax^2}$ olsun. $u = 0$ olduğunu gösterin.

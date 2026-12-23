@@ -11,7 +11,7 @@ reviewed_by: ""
 ## Bir bölümden çıkan dönüşümler
 
 ::: proposition prop:hom-universal (Bir bölümden çıkan dönüşümler)
-$N$, $G$'nin bir normal alt grubu olsun ve $\varphi : G \to H$, $N \subseteq \ker \varphi$ koşulunu sağlayan bir homomorfizma olsun. O zaman her $a$ için $\bar\varphi(aN) = \varphi(a)$ olacak biçimde, yani $\bar\varphi \circ \pi = \varphi$ olacak biçimde tek bir $\bar\varphi : G/N \to H$ homomorfizması vardır. Bu homomorfizmanın görüntüsü $\operatorname{im} \varphi$'dir ve çekirdeği $\{aN : a \in \ker \varphi\}$ kümesidir.
+$N$, $G$'nin bir normal alt grubu olsun ve $\varphi : G \to H$, $N \subseteq \ker \varphi$ koşulunu sağlayan bir homomorfizma olsun. O zaman $\bar\varphi(aN) = \varphi(a)$ eşitliği her $a$ için sağlanacak biçimde, yani $\bar\varphi \circ \pi = \varphi$ olacak biçimde tek bir $\bar\varphi : G/N \to H$ homomorfizması vardır. Bu homomorfizmanın görüntüsü $\operatorname{im} \varphi$'dir ve çekirdeği $\{aN : a \in \ker \varphi\}$ kümesidir.
 :::
 
 ::: proof

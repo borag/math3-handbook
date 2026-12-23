@@ -74,14 +74,14 @@ $V$, $\mathbb{R}$ ya da $\mathbb{C}$ üzerinde bir tam iç çarpım uzayı, $C \
 :::
 
 ::: exercise exr:hodg-weyl-functions {level=3}
-$U \subseteq \mathbb{C}$ açık ve $V$, $C^\infty_c(U)$'nun $\langle f, g \rangle = \int_U f \bar g \, dA$ iç çarpımına göre tamlaması olsun. $\xi \in V$, bütün $f \in C^\infty_c(U)$ için $\langle \xi, \Delta f \rangle = 0$ olan bir eleman olsun. $U$ üzerinde, bütün $\varphi \in C^\infty_c(U)$ için $\langle \xi, \varphi \rangle = \int_U u \bar\varphi \, dA$ olan harmonik bir $u$ fonksiyonu bulunduğunu gösterin.
+$U \subseteq \mathbb{C}$ açık ve $V$, $C^\infty_c(U)$'nun $\langle f, g \rangle = \int_U f \bar g \, dA$ iç çarpımına göre tamlaması olsun. $\xi \in V$, bütün $f \in C^\infty_c(U)$ için $\langle \xi, \Delta f \rangle = 0$ olan bir eleman olsun. $U$ üzerinde, $\langle \xi, \varphi \rangle = \int_U u \bar\varphi \, dA$ eşitliğini bütün $\varphi \in C^\infty_c(U)$ için sağlayan harmonik bir $u$ fonksiyonu bulunduğunu gösterin.
 :::
 
 ::: exercise exr:hodg-real-dimension {level=3}
 $X$, cinsi $g$ olan kompakt bir Riemann yüzeyi olsun.
 
 1. @prop:hodg-closed-split ve @exr:hodg-split ile $\dim_{\mathbb{R}} \Omega(X) = 2g$ olduğunu gösterin. Bu, $\dim_{\mathbb{C}} \Omega(X) = g$ olduğunun ikinci bir ispatıdır.
-2. $c_1, \dots, c_{2g}$, $H_1(X, \mathbb{Z})$'nin bir tabanı ve $r_1, \dots, r_{2g}$ gerçek sayılar olsun. Bütün $j$'ler için $\operatorname{Re} \int_{c_j} \alpha = r_j$ olan tek bir $\alpha \in \Omega(X)$ bulunduğunu gösterin.
+2. $c_1, \dots, c_{2g}$, $H_1(X, \mathbb{Z})$'nin bir tabanı ve $r_1, \dots, r_{2g}$ gerçek sayılar olsun. $\operatorname{Re} \int_{c_j} \alpha = r_j$ eşitliğini bütün $j$'ler için sağlayan tek bir $\alpha \in \Omega(X)$ bulunduğunu gösterin.
 :::
 
 ::: exercise exr:hodg-genus-zero {level=3}

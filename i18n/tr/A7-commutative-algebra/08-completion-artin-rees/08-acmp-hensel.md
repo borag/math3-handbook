@@ -21,7 +21,7 @@ O zaman $f(b) = 0$ ve $b \equiv a \pmod{\mathfrak{m}}$ olan tek bir $b \in A$ va
 ::: proof
 $a_0 = a$ ve $a_{n+1} = a_n - f(a_n)/f'(a_n)$ koyun. $a_n \equiv a \pmod{\mathfrak{m}}$ ve $f(a_n) \in \mathfrak{m}^{2^n}$ olduğunu tümevarımla gösteririz. Bu, $n = 0$ için geçerlidir. $n$ için geçerli olsun. O zaman $f'(a_n) \equiv f'(a) \not\equiv 0 \pmod{\mathfrak{m}}$, dolayısıyla $f'(a_n)$ tersinirdir ve $a_{n+1}$ tanımlıdır. $h = -f(a_n)/f'(a_n)$ adımı $\mathfrak{m}^{2^n}$ içindedir. Demek ki $a_{n+1} \equiv a \pmod{\mathfrak{m}}$ olur ve @eq:acmp-taylor gereğince
 $$ f(a_{n+1}) = f(a_n) + f'(a_n)h + gh^2 = gh^2 \in \mathfrak{m}^{2^{n+1}} . $$
-$a_{n+1} - a_n \in \mathfrak{m}^{2^n}$ ve $A$ tam olduğundan her $n$ için $b \equiv a_n \pmod{\mathfrak{m}^{2^n}}$ olan bir $b \in A$ vardır. O zaman her $n$ için $f(b) \equiv f(a_n) \equiv 0 \pmod{\mathfrak{m}^{2^n}}$, dolayısıyla $f(b) \in \bigcap \mathfrak{m}^n = 0$ olur.
+$a_{n+1} - a_n \in \mathfrak{m}^{2^n}$ ve $A$ tam olduğundan öyle bir $b \in A$ vardır ki her $n$ için $b \equiv a_n \pmod{\mathfrak{m}^{2^n}}$ olur. O zaman her $n$ için $f(b) \equiv f(a_n) \equiv 0 \pmod{\mathfrak{m}^{2^n}}$, dolayısıyla $f(b) \in \bigcap \mathfrak{m}^n = 0$ olur.
 
 Biriciklik için $b \equiv b' \equiv a \pmod{\mathfrak{m}}$ ile $f(b) = f(b') = 0$ olsun ve $h = b' - b \in \mathfrak{m}$ koyun. @eq:acmp-taylor gereğince $0 = h(f'(b) + gh)$ olur. İkinci çarpan $\mathfrak{m}$ içinde değildir, dolayısıyla tersinirdir ve $h = 0$ olur.
 :::

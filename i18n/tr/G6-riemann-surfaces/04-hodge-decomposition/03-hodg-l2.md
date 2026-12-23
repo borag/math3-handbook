@@ -63,7 +63,7 @@ Ana araç her tam iç çarpım uzayında geçerlidir (@fig:hodg-projection). Bir
 ::: theorem thm:hodg-projection (İzdüşüm teoremi)
 $V$, $\mathbb{R}$ ya da $\mathbb{C}$ üzerinde bir tam iç çarpım uzayı ve $K$ kapalı bir alt uzay olsun.
 
-1. Her $x \in V$ için, bütün $k' \in K$'ler için $\| x - k \| \le \| x - k' \|$ olan tek bir $k \in K$ vardır.
+1. Her $x \in V$ için, öyle tek bir $k \in K$ vardır ki bütün $k' \in K$'ler için $\| x - k \| \le \| x - k' \|$ olur.
 2. Bu $k$, $K$'nin $x - k \in K^\perp$ olan biricik elemanıdır. Demek ki $V = K \oplus K^\perp$'tir.
 :::
 

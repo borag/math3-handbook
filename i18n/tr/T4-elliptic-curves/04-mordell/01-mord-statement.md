@@ -42,8 +42,8 @@ Her eğrinin rankını hesaplayan bir algoritma bilinmemektedir. Bölüm 5, rank
 İspat iki bileşeni birleştirir. Birincisi bir *yükseklik*tir: bir noktadaki sayıların büyüklüğünü ölçen $h : E(\mathbb{Q}) \to \mathbb{R}$ fonksiyonu. Üç özelliği vardır:
 
 1. her $M$ için yüksekliği en çok $M$ olan nokta sayısı sonludur;
-2. her sabit $Q$ için, her $P$ için $h(P + Q) \leq 2h(P) + \kappa_Q$ olacak biçimde bir $\kappa_Q$ sabiti vardır;
-3. her $P$ için $h(2P) \geq 4h(P) - \kappa$ olacak biçimde bir $\kappa$ sabiti vardır.
+2. her sabit $Q$ için, öyle bir $\kappa_Q$ sabiti vardır ki her $P$ için $h(P + Q) \leq 2h(P) + \kappa_Q$ olur;
+3. öyle bir $\kappa$ sabiti vardır ki her $P$ için $h(2P) \geq 4h(P) - \kappa$ olur.
 
 İkinci bileşen, $E(\mathbb{Q})/2E(\mathbb{Q})$ bölüm grubunun sonlu olmasıdır. @sec:mord-descent, bu dört olgunun birlikte $E(\mathbb{Q})$ grubunun sonlu üreteçli olmasını gerektirdiğini ispatlar (@fig:mord-plan).
 

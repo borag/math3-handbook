@@ -59,7 +59,7 @@ Her grafiği $y = \sqrt x$ grafiğinden çizin. Tanım kümesini ve görüntü k
 :::
 
 ::: exercise exr:tr-reciprocal {level=2}
-(a) $x \ne 1$ olan her $x$ için $\frac{2x + 1}{x - 1} = k + \frac{a}{x - 1}$ olacak şekilde $a$ ve $k$ sayılarını bulun.
+(a) $\frac{2x + 1}{x - 1} = k + \frac{a}{x - 1}$ eşitliğini $x \ne 1$ olan her $x$ için sağlayan $a$ ve $k$ sayılarını bulun.
 
 (b) $y = \frac{2x + 1}{x - 1}$ grafiğini, $y = \frac1x$ grafiğinin hareketleri olarak anlatın.
 

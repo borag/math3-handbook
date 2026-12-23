@@ -156,7 +156,7 @@ func Power(k int) func(float64) float64 {
 $\bar{B}^n$, $\mathbb{R}^n$'nin kapalı birim yuvarı olsun; sınırı $S^{n-1}$ olan pürüzsüz bir manifolddur (@ex:smf-closed-ball). $\bar{B}^n$ üzerinde bir dönüşüm, Bölüm 1'deki gibi her noktanın yakınında pürüzsüz bir dönüşüme genişliyorsa pürüzsüzdür.
 
 ::: proposition prop:pou-no-retraction (Yuvarın retraksiyonu yoktur)
-$S^{n-1}$ üzerindeki her $\mathbf{x}$ için $r(\mathbf{x}) = \mathbf{x}$ olan pürüzsüz bir $r \colon \bar{B}^n \to S^{n-1}$ dönüşümü yoktur.
+$r(\mathbf{x}) = \mathbf{x}$ eşitliğini $S^{n-1}$ üzerindeki her $\mathbf{x}$ için sağlayan pürüzsüz bir $r \colon \bar{B}^n \to S^{n-1}$ dönüşümü yoktur.
 :::
 
 Bir uzayı bir alt kümesi üzerine gönderen ve alt kümenin her noktasını sabit bırakan dönüşüme **retraksiyon** (retraction) denir. Önerme, kürenin yuvarın pürüzsüz bir retraktı olmadığını söyler.

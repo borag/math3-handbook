@@ -43,7 +43,7 @@ $k$-inci kökü alıyor ve $k \to \infty$ yapıyoruz. O zaman $\sqrt[k]{k + 1} \
 $\lvert x \rvert$ bir mutlak değer ve $0 < s \leq 1$ ise $\lvert x \rvert^s$ de bir mutlak değerdir, çünkü $a, b \geq 0$ için $(a + b)^s \leq a^s + b^s$'dir. Arşimetçi olmayan bir mutlak değer için her $s > 0$ alınabilir. Bu kuvvetlerin yakınsak dizileri aynıdır, dolayısıyla onları ayrı ayrı saymak istemiyoruz.
 
 ::: definition def:padl-place (Denk mutlak değerler, yerler)
-$F$ üzerindeki iki mutlak değere, bütün $x \in F$ için $\lvert x \rvert_1 = \lvert x \rvert_2^s$ olan bir $s > 0$ varsa *denk* denir. $K$ bir sayı cismi olsun. $K$ üzerindeki aşikâr olmayan denk mutlak değerlerin bir sınıfına $K$'nin bir yeri, yani bir **sayı cisminin yeri** (place of a number field) denir.
+$F$ üzerindeki iki mutlak değere, $\lvert x \rvert_1 = \lvert x \rvert_2^s$ eşitliğini bütün $x \in F$ için sağlayan bir $s > 0$ varsa *denk* denir. $K$ bir sayı cismi olsun. $K$ üzerindeki aşikâr olmayan denk mutlak değerlerin bir sınıfına $K$'nin bir yeri, yani bir **sayı cisminin yeri** (place of a number field) denir.
 :::
 
 ::: pitfall pit:padl-square
@@ -66,7 +66,7 @@ Bir $F$ cismi üzerindeki, aşikâr olmayan $\lvert x \rvert_1$ ve $\lvert x \rv
 $\lvert x \rvert$, $\mathbb{Q}$ üzerinde aşikâr olmayan bir mutlak değer olsun. O zaman şunlardan tam olarak biri geçerlidir:
 
 1. $0 < s \leq 1$ olan ve bütün $x \in \mathbb{Q}$ için $\lvert x \rvert = \lvert x \rvert_\infty^s$ olan bir $s$ vardır;
-2. bütün $x \in \mathbb{Q}$ için $\lvert x \rvert = \lvert x \rvert_p^s$ olan tek bir $p$ asalı ve tek bir $s > 0$ vardır.
+2. öyle tek bir $p$ asalı ve tek bir $s > 0$ vardır ki bütün $x \in \mathbb{Q}$ için $\lvert x \rvert = \lvert x \rvert_p^s$ olur.
 
 Demek ki $\mathbb{Q}$'nun yerleri $\infty$ ve asallardır.
 :::

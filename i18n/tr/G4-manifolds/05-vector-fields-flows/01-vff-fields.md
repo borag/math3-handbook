@@ -80,7 +80,7 @@ Bir haritada @eq:vff-components ve $\partial/\partial x^i$'nin tanımı $Xf = \s
 $X$, $M$ üzerinde pürüzsüz bir vektör alanı olsun.
 
 1. $f \in C^\infty(M)$ için $Xf$ fonksiyonu pürüzsüzdür. $f \mapsto Xf$ dönüşümü $C^\infty(M)$ üzerinde doğrusaldır ve $X(fg) = f \, Xg + g \, Xf$ kuralına uyar.
-2. Tersine, $D \colon C^\infty(M) \to C^\infty(M)$ doğrusal olsun ve $D(fg) = f \, Dg + g \, Df$ olsun. O zaman her $f$ için $Xf = Df$ olan tek bir pürüzsüz $X$ vektör alanı vardır.
+2. Tersine, $D \colon C^\infty(M) \to C^\infty(M)$ doğrusal olsun ve $D(fg) = f \, Dg + g \, Df$ olsun. O zaman öyle tek bir pürüzsüz $X$ vektör alanı vardır ki her $f$ için $Xf = Df$ olur.
 :::
 
 ::: proof

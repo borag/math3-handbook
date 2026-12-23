@@ -100,7 +100,7 @@ Lean her satırda aynı fikirdedir: `True.rec`, `False.rec`, `Eq.rec`, `And.rec`
 ## Exists budanmıştır
 
 ::: proposition prop:univ-exists-truncated (Exists tanığını gizler)
-`α : Sort u`, `p : α → Prop` ve `β : Sort v` olsun. Her `f : (∃ x, p x) → β` fonksiyonu, tüm `h₁ h₂ : ∃ x, p x` için `f h₁ ≡ f h₂` koşulunu sağlar. Dolayısıyla `a ≠ b` iken `p a` ve `p b` geçerliyse, her `x` ve `h : p x` için `w ⟨x, h⟩ = x` sağlayan bir `w : (∃ x, p x) → α` fonksiyonu yoktur.
+`α : Sort u`, `p : α → Prop` ve `β : Sort v` olsun. Her `f : (∃ x, p x) → β` fonksiyonu, tüm `h₁ h₂ : ∃ x, p x` için `f h₁ ≡ f h₂` koşulunu sağlar. Dolayısıyla `a ≠ b` iken `p a` ve `p b` geçerliyse, `w ⟨x, h⟩ = x` eşitliğini her `x` ve `h : p x` için sağlayan bir `w : (∃ x, p x) → α` fonksiyonu yoktur.
 :::
 
 ::: proof

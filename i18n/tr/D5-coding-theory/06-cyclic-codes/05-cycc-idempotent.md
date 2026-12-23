@@ -31,7 +31,7 @@ $\gcd(n, q) > 1$ için önerme geçersizdir. Örneğin $\mathbb{F}_2$ üzerindek
 Bir halkanın bir [[idempotent-element|idempotenti]], $e^2 = e$ olan bir $e$ elemanıdır.
 
 ::: theorem thm:cycc-idempotent (Her devirli kodun tek bir birim elemanı vardır)
-$\gcd(n, q) = 1$ olsun ve $C$, $\mathbb{F}_q$ üzerinde uzunluğu $n$ olan devirli bir kod olsun. Her $c \in C$ için $ec = c$ olan tek bir $e \in C$ vardır. Bu $e$ idempotenttir ve $C$'yi bir ideal olarak üretir; başka hiçbir idempotent $C$'yi üretmez. Bir $c \in R_n$ kelimesi ancak ve ancak $ec = c$ ise $C$'dedir.
+$\gcd(n, q) = 1$ olsun ve $C$, $\mathbb{F}_q$ üzerinde uzunluğu $n$ olan devirli bir kod olsun. Öyle tek bir $e \in C$ vardır ki her $c \in C$ için $ec = c$ olur. Bu $e$ idempotenttir ve $C$'yi bir ideal olarak üretir; başka hiçbir idempotent $C$'yi üretmez. Bir $c \in R_n$ kelimesi ancak ve ancak $ec = c$ ise $C$'dedir.
 :::
 
 ::: proof

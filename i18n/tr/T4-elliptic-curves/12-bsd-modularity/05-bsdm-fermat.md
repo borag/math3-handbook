@@ -13,7 +13,7 @@ Kısım 12.4 bir eğriyi bir sivri formla eşleştirdi. Bu kısım her eğrinin 
 $\Gamma_0(N)$ grubu $\mathbb{H}$ üzerinde etki eder ve $\Gamma_0(N)\backslash\mathbb{H}$ bölüm uzayı, sivri uçları eklendiğinde, kompakt bir Riemann yüzeyidir. Bu, $\mathbb{Q}$ üzerinde tanımlı $X_0(N)$ modüler eğrisidir ve cinsi $\dim S_2(\Gamma_0(N))$'dir. Demek ki $X_0(11)$'in cinsi 1'dir ve 11a3'e izojen bir eliptik eğridir [@cremona1997].
 
 ::: theorem thm:bsdm-modularity (Modülerlik teoremi)
-$E$, $\mathbb{Q}$ üzerinde kondüktörü $N$ olan bir eliptik eğri olsun. $S_2(\Gamma_0(N))$ içinde, her $n \ge 1$ için $b_n = a_n$ olan bir $f = \sum b_n q^n$ yeni formu vardır. Dolayısıyla $L(E, s) = L(f, s)$ olur ve $X_0(N)$'den $E$ üzerine, $\mathbb{Q}$ üzerinde tanımlı, sabit olmayan bir dönüşüm vardır.
+$E$, $\mathbb{Q}$ üzerinde kondüktörü $N$ olan bir eliptik eğri olsun. $S_2(\Gamma_0(N))$ içinde öyle bir $f = \sum b_n q^n$ yeni formu vardır ki her $n \ge 1$ için $b_n = a_n$ olur. Dolayısıyla $L(E, s) = L(f, s)$ olur ve $X_0(N)$'den $E$ üzerine, $\mathbb{Q}$ üzerinde tanımlı, sabit olmayan bir dönüşüm vardır.
 :::
 
 Bu sonucu, yani **modülerlik teoremi**ni (modularity theorem), ispatsız ifade ediyoruz. Taniyama sorunun bir biçimini 1955'te sordu, Shimura onu kesinleştirdi. Weil 1967'de, $L(E, s)$'nin ve burgularının fonksiyonel denklemlerinin, düzey kondüktör olmak üzere, modülerliği gerektirdiğini ispatladı [@weil1967].

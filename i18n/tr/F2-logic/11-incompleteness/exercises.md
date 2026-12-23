@@ -82,7 +82,7 @@ $\mathrm{diag}$ fonksiyonunu serbest değişkenleri $x, z_1, \dots, z_j$ olan fo
 :::
 
 ::: exercise exr:inc-tarski-models {level=3}
-1. $\mathfrak{M}$, $\mathsf{Q}$ için bir model olsun. Her $\sigma$ cümlesi için $\mathfrak{M} \models \mathrm{True}(\overline{\ulcorner \sigma \urcorner})$ ancak ve ancak $\mathfrak{M} \models \sigma$ ise geçerli olacak şekilde bir $\mathrm{True}(y)$ formülünün bulunmadığını gösterin.
+1. $\mathfrak{M}$, $\mathsf{Q}$ için bir model olsun. “$\mathfrak{M} \models \mathrm{True}(\overline{\ulcorner \sigma \urcorner})$ ancak ve ancak $\mathfrak{M} \models \sigma$ ise geçerlidir” koşulunu bütün $\sigma$ cümleleri için birden sağlayan bir $\mathrm{True}(y)$ formülünün bulunmadığını gösterin.
 2. Her $\sigma$ cümlesi için $\mathsf{Q} \vdash \mathrm{True}(\overline{\ulcorner \sigma \urcorner}) \leftrightarrow \sigma$ koşulunu sağlayan hiçbir $\mathrm{True}(y)$ formülünün olmadığı sonucunu çıkarın.
 :::
 

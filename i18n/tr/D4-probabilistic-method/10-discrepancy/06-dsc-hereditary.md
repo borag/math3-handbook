@@ -37,7 +37,7 @@ $n, m \ge 1$ olmak üzere, $[n]$ üzerindeki her $\mathcal{S}$ küme sistemi iç
 :::
 
 ::: proof
-$H = \operatorname{herdisc}(\mathcal{S})$ olsun ve $x \in \{-1, 1\}^n$ ile $w \in [-1, 1]^n$ için $E(x, w) = \max_i \lvert \sum_{j \in S_i} (x_j - w_j) \rvert$ yazın. $D_k$, $[-1, 1]^n$'deki, bileşenleri $2^{-k}$'nin tam sayı katları olan vektörlerin kümesi olsun. $k$ üzerinden tümevarımla şunu ispatlarız: her $w \in D_k$ için $E(x, w) \le (2 - 2^{-k}) H$ olan bir $x$ vardır.
+$H = \operatorname{herdisc}(\mathcal{S})$ olsun ve $x \in \{-1, 1\}^n$ ile $w \in [-1, 1]^n$ için $E(x, w) = \max_i \lvert \sum_{j \in S_i} (x_j - w_j) \rvert$ yazın. $D_k$, $[-1, 1]^n$'deki, bileşenleri $2^{-k}$'nin tam sayı katları olan vektörlerin kümesi olsun. $k$ üzerinden tümevarımla şunu ispatlarız: öyle bir $x$ vardır ki her $w \in D_k$ için $E(x, w) \le (2 - 2^{-k}) H$ olur.
 
 $k = 0$ için $w$'nin bileşenleri $-1$, $0$ ya da $1$'dir. $w_j = \pm 1$ olan yerlerde $x_j = w_j$ olsun ve $J$, $w_j = 0$ olan $j$'lerin kümesi olsun. $J$ boşsa $E(x, w) = 0$'dır. Öteki durumda $J$'yi, $\mathcal{S}|_J$'nin diskrepansı en çok $H$ olan bir boyamasıyla boyayın. O zaman $\sum_{j \in S_i} (x_j - w_j) = x(S_i \cap J)$'dir, dolayısıyla $E(x, w) \le H$'dir.
 
@@ -71,7 +71,7 @@ $[64]$'ün düzgün dağılımlı rastgele bir boyaması (tohum 3); koyu hücrel
 Rastgele bir boyama burada gerçek değerden uzaktır. Roth, daha küçük mertebede bir alt sınır ispatladı.
 
 ::: proposition prop:dsc-roth (Roth) {lean="none: Roth's lower bound uses Fourier analysis; the proof is long"}
-Her $n \ge 1$ için $\operatorname{disc}(\mathcal{P}_n) \ge c \, n^{1/4}$ olacak biçimde bir $c > 0$ sabiti vardır.
+Öyle bir $c > 0$ sabiti vardır ki her $n \ge 1$ için $\operatorname{disc}(\mathcal{P}_n) \ge c \, n^{1/4}$ olur.
 :::
 
 Bu sonucu ispatsız veriyoruz [@roth1964]. Roth'un ispatı tam sayılar üzerinde Fourier analizi kullanır. Matoušek ve Spencer 1996'da, bir $C$ sabiti için $\operatorname{disc}(\mathcal{P}_n) \le C n^{1/4}$ olduğunu ispatladı [@matousekspencer1996]. İspatları, @sec:dsc-partial kısmındaki gibi kısmi boyamalar kullanır. Demek ki $\operatorname{disc}(\mathcal{P}_n)$, $n^{1/4}$ mertebesindedir.

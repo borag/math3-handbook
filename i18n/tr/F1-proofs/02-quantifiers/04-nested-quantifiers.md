@@ -36,7 +36,7 @@ $P(x, y)$ iki harfli bir yüklem olsun. $\exists y \, \forall x \, P(x, y)$ doğ
 :::
 
 ::: proof
-$\exists y \, \forall x \, P(x, y)$ önermesinin doğru olduğunu varsayalım. O zaman her $x$ için $P(x, b)$ doğru olacak şekilde bir $b$ nesnesi vardır. Şimdi $a$, $x$'in tanım kümesinden keyfî bir nesne olsun. O zaman $P(a, b)$ doğrudur, dolayısıyla $b$, $\exists y \, P(a, y)$ için bir tanıktır. $a$ keyfî olduğundan $\forall x \, \exists y \, P(x, y)$ doğrudur.
+$\exists y \, \forall x \, P(x, y)$ önermesinin doğru olduğunu varsayalım. O zaman öyle bir $b$ nesnesi vardır ki $P(x, b)$ her $x$ için doğrudur. Şimdi $a$, $x$'in tanım kümesinden keyfî bir nesne olsun. O zaman $P(a, b)$ doğrudur, dolayısıyla $b$, $\exists y \, P(a, y)$ için bir tanıktır. $a$ keyfî olduğundan $\forall x \, \exists y \, P(x, y)$ doğrudur.
 :::
 
 ::: lean prop:exists-forall-implies-forall-exists

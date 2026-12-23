@@ -43,7 +43,7 @@ $A = k$ ve $f = 0$ alın. Teorem, $\varepsilon(1) = 1$ ve $\varepsilon(\iota(x))
 ::: proposition prop:pbw-modules ($L$ üzerindeki ve $U(L)$ üzerindeki modüller)
 $V$ bir vektör uzayı olsun.
 
-1. $V$ üzerindeki her $L$-modül yapısı için $V$ üzerinde, bütün $x \in L$, $v \in V$ için $\iota(x)v = xv$ olan tek bir sol $U(L)$-modül yapısı vardır. $V$ üzerinde, $k$'nin skalerlerinin $V$ üzerinde etki ettikleri gibi etki ettiği her sol $U(L)$-modül yapısı bu yolla elde edilir.
+1. $V$ üzerindeki her $L$-modül yapısı için $V$ üzerinde öyle tek bir sol $U(L)$-modül yapısı vardır ki bütün $x \in L$, $v \in V$ için $\iota(x)v = xv$ olur. $V$ üzerinde, $k$'nin skalerlerinin $V$ üzerinde etki ettikleri gibi etki ettiği her sol $U(L)$-modül yapısı bu yolla elde edilir.
 2. $V$'nin $L$ üzerindeki ve $U(L)$ üzerindeki alt modülleri aynı alt uzaylardır. İki modül arasındaki bir doğrusal dönüşüm, ancak ve ancak $U(L)$ üzerinde bir homomorfizma ise $L$ üzerinde bir homomorfizmadır.
 :::
 

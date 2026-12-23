@@ -156,7 +156,7 @@ $\sum_n X_n$ toplamının yakınsak olduğu olay, sonlu sayıda terim değişti�
 ::: solution exr:indep-hewitt-savage-1955
 @thm:indep-hewitt-savage ispatı, olayı sonlu sayıda yerin bir olayıyla yaklaşıklar ve iki bloğu değiştirir. Bu kısa ispat, sonraki ders kitaplarındaki ispattır, örneğin [@durrett2019, Kısım 4.1]. Hewitt ve Savage başka bir yoldan, ölçülerin dışbükey kümeleri üzerinden ilerler. Çarpım uzayı üzerindeki simetrik dağılımlar dışbükey bir küme oluşturur ve uç noktaları tam olarak $\nu^{\mathbb{N}}$ çarpım dağılımlarıdır. $A$, $0 < \nu^{\mathbb{N}}(A) < 1$ olan simetrik bir küme olsun. Bu durumda $X$ değişkeninin $A$ ve $A^c$ verildiğindeki dağılımları simetriktir ve $\nu^{\mathbb{N}}$, bunların $\nu^{\mathbb{N}}(A)$ ve $\nu^{\mathbb{N}}(A^c)$ ağırlıklı bir karışımıdır. Bu iki dağılım farklıdır, dolayısıyla $\nu^{\mathbb{N}}$ uç nokta değildir ve bu yanlıştır. Böylece 0-1 yasası yapı teoreminden çıkar, yaklaşıklama ispatı ise yalnızca bağımsızlığı ve bütün terimlerin aynı dağılımlı olmasını kullanır.
 
-Bitler için, Hewitt ve Savage'ın genişlettiği de Finetti teoremi şöyledir. $X_1, X_2, \ldots$ değiştirilebilir bir bit dizisi ise $[0, 1]$ üzerinde, her $n$ ve her $x \in \{0, 1\}^n$ için şu eşitliği sağlayan bir $\mu$ dağılımı vardır:
+Bitler için, Hewitt ve Savage'ın genişlettiği de Finetti teoremi şöyledir. $X_1, X_2, \ldots$ değiştirilebilir bir bit dizisi ise $[0, 1]$ üzerinde, şu eşitliği her $n$ ve her $x \in \{0, 1\}^n$ için sağlayan bir $\mu$ dağılımı vardır:
 $$ \mathbb{P}(X_1 = x_1, \ldots, X_n = x_n) = \int_0^1 \theta^{s} (1 - \theta)^{n - s} \, \mu(d\theta), \quad s = x_1 + \cdots + x_n , $$
 Yani dizi, $\mu$ dağılımlı rastgele bir $\Theta$ parametresi verildiğinde bağımsız ve aynı dağılımlıdır.
 

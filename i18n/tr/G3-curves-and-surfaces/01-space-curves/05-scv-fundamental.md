@@ -69,7 +69,7 @@ Eğriliği $\kappa = 1$ ve burulmaları $0$, $0.3$, $0.7$, $1.2$ ve $2$ olan, ay
 Aynı fikir periyodik fonksiyonlara da uygulanır. $\kappa$ ve $\tau$ fonksiyonlarının periyodu $\ell$ ise, $s \mapsto \boldsymbol{\beta}(s + \ell)$ eğrisinin eğriliği ve burulması $\boldsymbol{\beta}$'nınkilerle aynıdır.
 
 ::: corollary cor:scv-periodic (Periyodik eğrilik ve burulma)
-$\kappa$ ve $\tau$, $\mathbb{R}$ üzerinde tanımlıysa ve periyotları $\ell > 0$ ise, her $s$ için $\boldsymbol{\beta}(s + \ell) = M(\boldsymbol{\beta}(s))$ olan bir $M$ yön koruyan rijit hareketi vardır. Eğri, ancak ve ancak $M$ birim dönüşüm ise $\ell$ periyoduyla kapalıdır.
+$\kappa$ ve $\tau$, $\mathbb{R}$ üzerinde tanımlıysa ve periyotları $\ell > 0$ ise, öyle bir $M$ yön koruyan rijit hareketi vardır ki her $s$ için $\boldsymbol{\beta}(s + \ell) = M(\boldsymbol{\beta}(s))$ olur. Eğri, ancak ve ancak $M$ birim dönüşüm ise $\ell$ periyoduyla kapalıdır.
 :::
 
 ::: proof

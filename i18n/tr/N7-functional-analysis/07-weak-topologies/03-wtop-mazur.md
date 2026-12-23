@@ -38,7 +38,7 @@ Solda: $\mathbb{R}^3$'ün $e_1$, $e_2$, $e_3$ birim vektörleri, onların dışb
 Bir $H$ Hilbert uzayında 2. maddenin dışbükey bileşimleri, bir alt dizinin düz ortalamaları olabilir. Bu, Banach ve Saks teoreminin Hilbert uzayı durumudur. $H$ içinde $x_n \rightharpoonup x$ olsun. Şu koşulu sağlayan $n_1 < n_2 < \cdots$ indislerini buluruz:
 $$ \Big\lVert \frac1m \sum_{k=1}^m x_{n_k} - x \Big\rVert \to 0 \quad (m \to \infty) . $$ {#eq:wtop-banach-saks}
 
-$x_n$ yerine $x_n - x$ alın. O zaman $x_n \rightharpoonup 0$ olur ve @prop:wtop-bounded gereğince bütün $n$'ler için $\lVert x_n \rVert \le M$ olan bir $M$ vardır. $n_1 = 1$ olsun. $n_1 < \dots < n_k$ seçildiğinde, $i \le k$ olan $k$ tane $\langle x_{n_i}, x_n \rangle$ sayısı $n \to \infty$ iken $0$'a yakınsar. Demek ki her $i \le k$ için $|\langle x_{n_i}, x_{n_{k+1}} \rangle| \le 1/k$ olan bir $n_{k+1} > n_k$ vardır.
+$x_n$ yerine $x_n - x$ alın. O zaman $x_n \rightharpoonup 0$ olur ve @prop:wtop-bounded gereğince öyle bir $M$ vardır ki bütün $n$'ler için $\lVert x_n \rVert \le M$ olur. $n_1 = 1$ olsun. $n_1 < \dots < n_k$ seçildiğinde, $i \le k$ olan $k$ tane $\langle x_{n_i}, x_n \rangle$ sayısı $n \to \infty$ iken $0$'a yakınsar. Demek ki öyle bir $n_{k+1} > n_k$ vardır ki her $i \le k$ için $|\langle x_{n_i}, x_{n_{k+1}} \rangle| \le 1/k$ olur.
 
 Şimdi toplamın normunun karesini açın. $m$ köşegen terimin her biri en çok $M^2$'dir. Her $k \ge 2$ için, $i < k$ olan $k - 1$ tane $\langle x_{n_i}, x_{n_k} \rangle$ teriminin her birinin mutlak değeri en çok $1/(k - 1)$'dir. Demek ki şu geçerlidir:
 $$ \Big\lVert \sum_{k=1}^m x_{n_k} \Big\rVert^2 \le m M^2 + 2 \sum_{k=2}^m (k - 1) \cdot \frac{1}{k - 1} \le m (M^2 + 2) . $$

@@ -13,9 +13,9 @@ $\Gamma$ bir değişmeli grup olsun ve $h : \Gamma \to \mathbb{R}$, her $P \in \
 
 (a) Her gerçek $B$ sayısı için $\{P \in \Gamma : h(P) \leq B\}$ kümesi sonludur.
 
-(b) Her $Q \in \Gamma$ için, her $P \in \Gamma$ için $h(P + Q) \leq 2h(P) + \kappa_Q$ olacak biçimde gerçek bir $\kappa_Q$ sayısı vardır.
+(b) Her $Q \in \Gamma$ için, öyle gerçek bir $\kappa_Q$ sayısı vardır ki her $P \in \Gamma$ için $h(P + Q) \leq 2h(P) + \kappa_Q$ olur.
 
-(c) Her $P \in \Gamma$ için $h(2P) \geq 4h(P) - \kappa$ olacak biçimde gerçek bir $\kappa$ sayısı vardır.
+(c) Öyle gerçek bir $\kappa$ sayısı vardır ki her $P \in \Gamma$ için $h(2P) \geq 4h(P) - \kappa$ olur.
 
 (d) $\Gamma/2\Gamma$ bölüm grubu sonludur.
 

@@ -47,7 +47,7 @@ $X$ ve $Y$ metrik uzaylar olsun ve $f_n \colon X \to Y$ dizisi $f$'ye düzgün y
 :::
 
 ::: proof
-$\varepsilon > 0$ olsun. Her $x \in X$ için $d(f_n(x), f(x)) < \varepsilon/3$ olacak şekilde bir $n$ seçin. $f_n$, $a$ noktasında sürekli olduğundan $d(x, a) < \delta$ iken $d(f_n(x), f_n(a)) < \varepsilon/3$ olacak şekilde bir $\delta > 0$ vardır. Böyle $x$ için üçgen eşitsizliği şunu verir:
+$\varepsilon > 0$ olsun. $d(f_n(x), f(x)) < \varepsilon/3$ eşitsizliğini her $x \in X$ için sağlayan bir $n$ seçin. $f_n$, $a$ noktasında sürekli olduğundan $d(x, a) < \delta$ iken $d(f_n(x), f_n(a)) < \varepsilon/3$ olacak şekilde bir $\delta > 0$ vardır. Böyle $x$ için üçgen eşitsizliği şunu verir:
 $$ d\big( f(x), f(a) \big) \le d\big( f(x), f_n(x) \big) + d\big( f_n(x), f_n(a) \big) + d\big( f_n(a), f(a) \big) < \varepsilon . $$
 :::
 

@@ -13,7 +13,7 @@ Bu kısım, kitap boyunca kullandığımız grafik özelliklerini bir araya topl
 $\sin x$ fonksiyonunun değerleri $y = -1$ ve $y = 1$ doğruları arasındaki bandın dışına hiç çıkmaz. $x^2$ fonksiyonunun değerleri ise ne kadar geniş olursa olsun her bandın dışına çıkar.
 
 ::: definition def:twf-bounded (Sınırlı fonksiyon)
-Tanım kümesindeki her $x$ için $f(x) \le M$ olacak biçimde bir $M$ sayısı varsa $f$ fonksiyonu üstten sınırlıdır. Tanım kümesindeki her $x$ için $f(x) \ge m$ olacak biçimde bir $m$ sayısı varsa $f$ fonksiyonu alttan sınırlıdır. Üstten ve alttan sınırlı olan, yani tanım kümesindeki her $x$ için $|f(x)| \le M$ olacak biçimde bir $M$ sayısı bulunan fonksiyona **sınırlı fonksiyon** denir.
+$f(x) \le M$ eşitsizliğini tanım kümesindeki her $x$ için sağlayan bir $M$ sayısı varsa $f$ fonksiyonu üstten sınırlıdır. $f(x) \ge m$ eşitsizliğini tanım kümesindeki her $x$ için sağlayan bir $m$ sayısı varsa $f$ fonksiyonu alttan sınırlıdır. Üstten ve alttan sınırlı olan, yani $|f(x)| \le M$ eşitsizliğini tanım kümesindeki her $x$ için sağlayan bir $M$ sayısı bulunan fonksiyona **sınırlı fonksiyon** denir.
 :::
 
 Sınırlı bir fonksiyonun grafiği, $y = -M$ ve $y = M$ doğruları arasındaki yatay bir bandın içinde kalır. @fig:twf-bounded iki sınırlı fonksiyonu ve sınırlı olmayan bir fonksiyonu gösteriyor.

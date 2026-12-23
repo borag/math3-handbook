@@ -14,7 +14,7 @@ Solda: $\mathbb{R}^2$ üzerindeki $f(x) = 3 x_1 + 4 x_2$ fonksiyoneli, $y = (3, 
 
 ## Teorem
 
-$\mathbb{K}$ üzerindeki bir $X$ normlu uzayı üzerinde bir doğrusal fonksiyonel, doğrusal bir $f : X \to \mathbb{K}$ dönüşümüdür (@def:dual-functional). Her $x$ için $|f(x)| \le A \lVert x \rVert$ olan bir $A$ sayısı varsa $f$ sınırlıdır. Böyle $A$ sayılarının en küçüğü $f$'nin normu $\lVert f \rVert$'dir. Her $y \in H$ için $x \mapsto \langle y, x \rangle$ fonksiyoneli doğrusaldır, çünkü iç çarpım ikinci yuvada doğrusaldır. Cauchy-Schwarz eşitsizliği gereğince bu fonksiyonel sınırlıdır ve normu en çok $\lVert y \rVert$'dir.
+$\mathbb{K}$ üzerindeki bir $X$ normlu uzayı üzerinde bir doğrusal fonksiyonel, doğrusal bir $f : X \to \mathbb{K}$ dönüşümüdür (@def:dual-functional). $|f(x)| \le A \lVert x \rVert$ eşitsizliğini her $x$ için sağlayan bir $A$ sayısı varsa $f$ sınırlıdır. Böyle $A$ sayılarının en küçüğü $f$'nin normu $\lVert f \rVert$'dir. Her $y \in H$ için $x \mapsto \langle y, x \rangle$ fonksiyoneli doğrusaldır, çünkü iç çarpım ikinci yuvada doğrusaldır. Cauchy-Schwarz eşitsizliği gereğince bu fonksiyonel sınırlıdır ve normu en çok $\lVert y \rVert$'dir.
 
 ::: theorem thm:hilb-riesz-frechet (Riesz-Fréchet teoremi)
 $H$, $\mathbb{K}$ üzerinde bir Hilbert uzayı ve $f : H \to \mathbb{K}$ sınırlı bir doğrusal fonksiyonel olsun. O zaman şu koşulu sağlayan tek bir $y \in H$ vardır:

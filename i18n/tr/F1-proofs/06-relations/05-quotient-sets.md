@@ -37,7 +37,7 @@ Denk temsilciler her zaman aynı değeri veriyorsa, bir bölüm kümesi üzerind
 ::: proposition prop:well-defined-quotient-map (Bölüm kümesi üzerinde fonksiyonlar)
 $\sim$, $A$ üzerinde bir denklik bağıntısı olsun ve $g \colon A \to B$ şu koşulu sağlayan bir fonksiyon olsun:
 $$ a \sim a' \implies g(a) = g(a') \qquad \text{şu değerlerin her biri için: } a, a' \in A . $$
-O zaman her $a \in A$ için $\bar g([a]) = g(a)$ olan tek bir $\bar g \colon A/{\sim} \to B$ fonksiyonu vardır. Başka bir deyişle, $\bar g \circ q = g$.
+O zaman öyle tek bir $\bar g \colon A/{\sim} \to B$ fonksiyonu vardır ki her $a \in A$ için $\bar g([a]) = g(a)$ olur. Başka bir deyişle, $\bar g \circ q = g$.
 :::
 
 ::: proof

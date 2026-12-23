@@ -37,7 +37,7 @@ Bir vektör uzayında her geren küme bir taban içerir ve her bağımsız küme
 Bir tabanın önemi, serbest bir modülden çıkan dönüşümlerin serbestçe kurulabilmesidir.
 
 ::: theorem thm:modh-free-universal (Serbest bir modülden çıkan dönüşümler)
-$M$, tabanı $(e_i)_{i \in I}$ olan serbest bir $R$-modül ve $N$ bir $R$-modül olsun. $N$'nin elemanlarından oluşan her $(n_i)_{i \in I}$ ailesi için, bütün $i$'ler için $\varphi(e_i) = n_i$ olan tek bir $\varphi: M \to N$ homomorfizması vardır.
+$M$, tabanı $(e_i)_{i \in I}$ olan serbest bir $R$-modül ve $N$ bir $R$-modül olsun. $N$'nin elemanlarından oluşan her $(n_i)_{i \in I}$ ailesi için, öyle tek bir $\varphi: M \to N$ homomorfizması vardır ki bütün $i$'ler için $\varphi(e_i) = n_i$ olur.
 :::
 
 ::: proof

@@ -13,7 +13,7 @@ Sistemin akışı $\varphi$'dir (@def:exu-flow). Bölüm 11, korunumlu sistemler
 ## Periyodik yörüngeler
 
 ::: definition def:pbt-periodic-orbit (Periyodik yörünge)
-@eq:pbt-system sisteminin bir $\mathbf{x}$ çözümü, $\mathbb{R}$ üzerinde tanımlıysa, sabit değilse ve her $t$ için $\mathbf{x}(t + T) = \mathbf{x}(t)$ olacak şekilde bir $T > 0$ varsa periyodiktir. Böyle $T$ sayılarının en küçüğü onun periyodudur ve yörüngesine **periyodik yörünge** (periodic orbit) ya da kapalı yörünge denir.
+@eq:pbt-system sisteminin bir $\mathbf{x}$ çözümü, $\mathbb{R}$ üzerinde tanımlıysa, sabit değilse ve $\mathbf{x}(t + T) = \mathbf{x}(t)$ eşitliğini her $t$ için sağlayan bir $T > 0$ varsa periyodiktir. Böyle $T$ sayılarının en küçüğü onun periyodudur ve yörüngesine **periyodik yörünge** (periodic orbit) ya da kapalı yörünge denir.
 :::
 
 ::: lean def:pbt-periodic-orbit

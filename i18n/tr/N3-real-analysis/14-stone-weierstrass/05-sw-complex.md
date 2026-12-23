@@ -47,7 +47,7 @@ $e^{ik\theta} = \cos k\theta + i \sin k\theta$ olduğundan bu fonksiyon $a_0 + \
 Her trigonometrik polinomun periyodu $2\pi$'dir. Periyodu $2\pi$ olan bir $f \colon \mathbb{R} \to \mathbb{C}$ fonksiyonu, çember üzerinde $F(e^{i\theta}) = f(\theta)$ ile bir $F$ fonksiyonu tanımlar. $f$ sürekliyse $F$ de süreklidir. Bunu görmek için $C$, $\mathbb{C}$'nin kapalı bir kümesi olsun. $F^{-1}(C)$ kümesi, $\{ \theta \in [0, 2\pi] : f(\theta) \in C \}$ kompakt kümesinin $\theta \mapsto e^{i\theta}$ sürekli dönüşümü altındaki görüntüsüdür. Bu yüzden @thm:mcont-compact-image gereğince kompakttır, dolayısıyla kapalıdır ve $F$ süreklidir.
 
 ::: corollary cor:sw-trigonometric (Trigonometrik polinomlar yoğundur)
-$f \colon \mathbb{R} \to \mathbb{C}$ periyodu $2\pi$ olan sürekli bir fonksiyon olsun. Her $\varepsilon > 0$ için tüm $\theta \in \mathbb{R}$ değerlerinde $|f(\theta) - P(\theta)| < \varepsilon$ olan bir $P$ trigonometrik polinomu vardır. $f$ gerçekse $P$ gerçek seçilebilir.
+$f \colon \mathbb{R} \to \mathbb{C}$ periyodu $2\pi$ olan sürekli bir fonksiyon olsun. Her $\varepsilon > 0$ için öyle bir $P$ trigonometrik polinomu vardır ki tüm $\theta \in \mathbb{R}$ değerlerinde $|f(\theta) - P(\theta)| < \varepsilon$ olur. $f$ gerçekse $P$ gerçek seçilebilir.
 :::
 
 ::: proof

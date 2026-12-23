@@ -113,7 +113,7 @@ $n \ne 0$ için $\hat f(n) = \frac{(-1)^n i}{n}$ ve $\hat f(0) = 0$'dır. Demek 
 :::
 
 ::: solution exr:ltwo-algebra
-1. @thm:fser-absolute-convergence gereğince $f$ ve $g$ hemen her yerde sürekli fonksiyonlara eşittir, dolayısıyla $L^2(\mathbb{T})$ içindedir. @exr:ltwo-polarized alıştırmasının 2. maddesi $\widehat{fg}(n) = \sum_m \hat f(m) \hat g(n - m)$ verir. Mutlak değerleri $n$ üzerinden toplamak ve negatif olmayan terimlerin toplamlarının sırasını değiştirmek $\sum_n |\widehat{fg}(n)| \le \sum_m |\hat f(m)| \sum_k |\hat g(k)|$ verir.
+1. @thm:fser-absolute-convergence gereğince $f$ ve $g$ sürekli fonksiyonlara hemen her yerde eşittir, dolayısıyla $L^2(\mathbb{T})$ içindedir. @exr:ltwo-polarized alıştırmasının 2. maddesi $\widehat{fg}(n) = \sum_m \hat f(m) \hat g(n - m)$ verir. Mutlak değerleri $n$ üzerinden toplamak ve negatif olmayan terimlerin toplamlarının sırasını değiştirmek $\sum_n |\widehat{fg}(n)| \le \sum_m |\hat f(m)| \sum_k |\hat g(k)|$ verir.
 2. $\sum_n |\hat f(n)| = \sum_k k^{-2} < \infty$. Ama $s > 0$ için $\lVert f \rVert_{H^s}^2 = \sum_k (1 + 4^k)^s k^{-4} \ge \sum_k 4^{ks} k^{-4} = \infty$ olur.
 :::
 

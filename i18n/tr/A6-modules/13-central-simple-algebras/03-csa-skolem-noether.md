@@ -11,7 +11,7 @@ Bir $A$ cebirinin bir $u$ tersinir elemanı için $x \mapsto uxu^{-1}$ dönüş�
 ## Teorem
 
 ::: theorem thm:csa-skolem-noether (Skolem-Noether teoremi)
-$A$, $k$ üzerinde merkezî basit bir cebir olsun, $B$, $k$ üzerinde sonlu boyutlu basit bir cebir olsun ve $f, g : B \to A$ cebir homomorfizmaları olsun. Her $b \in B$ için $g(b) = u f(b) u^{-1}$ olacak şekilde bir $u \in A$ tersinir elemanı vardır. Özel olarak, $A$'nın $k$ üzerindeki her otomorfizması iç otomorfizmadır.
+$A$, $k$ üzerinde merkezî basit bir cebir olsun, $B$, $k$ üzerinde sonlu boyutlu basit bir cebir olsun ve $f, g : B \to A$ cebir homomorfizmaları olsun. Öyle bir $u \in A$ tersinir elemanı vardır ki her $b \in B$ için $g(b) = u f(b) u^{-1}$ olur. Özel olarak, $A$'nın $k$ üzerindeki her otomorfizması iç otomorfizmadır.
 :::
 
 Skolem bunu 1927'de ispatladı [@skolem1927], Noether ise 1933'te [@noether1933], aşağıdaki ispatın kullandığı modül diliyle yeniden verdi. Bu teoreme **Skolem-Noether teoremi** (Skolem-Noether theorem) denir.

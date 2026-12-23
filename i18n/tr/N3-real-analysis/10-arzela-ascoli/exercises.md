@@ -104,7 +104,7 @@ $C[0, 1]$ üzerinde $(Vf)(x) = \int_0^x f(t) \, dt$ olsun.
 ::: exercise exr:asc-lp-compact {level=3}
 $1 \le p < \infty$ olsun.
 
-1. $A \subseteq \ell^p$ sınırlı olsun ve her $\varepsilon > 0$ için, bütün $x \in A$ için $\sum_{n > N} |x_n|^p < \varepsilon^p$ olacak şekilde bir $N$ bulunsun. $A$'nın tümüyle sınırlı olduğunu gösterin. $A$'nın göreli kompakt olduğu sonucuna varın.
+1. $A \subseteq \ell^p$ sınırlı olsun ve her $\varepsilon > 0$ için, $\sum_{n > N} |x_n|^p < \varepsilon^p$ eşitsizliğini bütün $x \in A$ için birden sağlayan bir $N$ bulunsun. $A$'nın tümüyle sınırlı olduğunu gösterin. $A$'nın göreli kompakt olduğu sonucuna varın.
 2. Karşıtını gösterin: göreli kompakt bir $A \subseteq \ell^p$ kümesi bu özelliğe sahiptir.
 3. $\sum_n n x_n^2 \le 1$ koşulunu sağlayan $x \in \ell^2$ elemanlarının kümesinin $\ell^2$ içinde kompakt olup olmadığına karar verin.
 :::

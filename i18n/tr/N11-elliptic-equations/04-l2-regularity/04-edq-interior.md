@@ -49,7 +49,7 @@ $k \ge 0$ bir tam sayı olsun. $a_{ij}$, $b_i$ ve $c$, $U$ üzerinde $C^{k+1}$ s
 $$ \int_U A \nabla w \cdot \nabla \varphi \, dx = \int_U g \varphi \, dx , \qquad g = \partial_l (f - b \cdot \nabla u - cu) + \operatorname{div} \big( (\partial_l A) \nabla u \big) . $$ {#eq:edq-differentiated}
 Burada $\partial_l f \in H^{k-1}$'dir. $u \in H^{k+1}$ olduğundan $b \cdot \nabla u + cu$ fonksiyonu $H^k$'dedir; $\partial_l A$, $C^k$ sınıfından olduğundan $(\partial_l A) \nabla u$ da oradadır. Bunların hepsi her $V \Subset U$ üzerinde geçerlidir. Demek ki $g \in H^{k-1}(V)$'dir ve $w$, $-\operatorname{div}(A \nabla w) = g$'nin bir zayıf çözümüdür. $k - 1$ için iddia gereğince $w \in H^{k+1}(V)$'dir. Bu, her $l$ için geçerlidir, dolayısıyla $u \in H^{k+2}(V)$'dir.
 
-*Pürüzsüz veriler.* Şimdi her $k$ ve her $B \Subset U$ yuvarı için $u \in H^k(B)$'dir. @thm:esm-embedding teoreminin 3. maddesi gereğince $u$, her $m$ için, hemen her yerde $C^m(\bar B)$'deki bir fonksiyona eşittir.
+*Pürüzsüz veriler.* Şimdi her $k$ ve her $B \Subset U$ yuvarı için $u \in H^k(B)$'dir. @thm:esm-embedding teoreminin 3. maddesi gereğince $u$, her $m$ için, $C^m(\bar B)$'deki bir fonksiyona hemen her yerde eşittir.
 :::
 
 Bu, **iç düzenlilik**tir (interior regularity): $U$'nun içinde çözümün, $L^2$'de ölçüldüğünde, katsayılar izin verdiği sürece $f$'den iki türevi fazladır. Tümevarıma adım adım düzenlilik artırma da denir (@fig:edq-bootstrap).

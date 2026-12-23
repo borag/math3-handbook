@@ -22,7 +22,7 @@ $\Phi$, $L$'nin $H$'ye göre köklerinin kümesi olsun.
 :::
 
 ::: proof
-1. $\Phi$, $H^*$'ı germiyorsa $H$'de, her $\alpha \in \Phi$ için $\alpha(h) = 0$ olan bir $h \neq 0$ vardır. O zaman $h$, $H$ ile ve her $L_\alpha$ ile değişmelidir, dolayısıyla $h$, $L$'nin merkezindedir. Yarı basit bir cebirin merkezi $0$'dır (@prop:nsol-no-abelian); bu bir çelişkidir.
+1. $\Phi$, $H^*$'ı germiyorsa $H$'de öyle bir $h \neq 0$ vardır ki her $\alpha \in \Phi$ için $\alpha(h) = 0$ olur. O zaman $h$, $H$ ile ve her $L_\alpha$ ile değişmelidir, dolayısıyla $h$, $L$'nin merkezindedir. Yarı basit bir cebirin merkezi $0$'dır (@prop:nsol-no-abelian); bu bir çelişkidir.
 
 2. @prop:rtsp-orthogonality gereğince $\dim L_{-\alpha} = \dim L_\alpha \neq 0$'dır.
 

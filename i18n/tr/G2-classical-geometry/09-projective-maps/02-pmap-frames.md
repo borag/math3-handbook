@@ -13,7 +13,7 @@ Herhangi $n + 1$ tanesi doğrusal bağımsız vektörlerce gerilen $n + 2$ nokta
 :::
 
 ::: theorem thm:pmap-frame (Çatılar projektif dönüşümleri belirler)
-$P_1, \dots, P_{n+2}$ ve $Q_1, \dots, Q_{n+2}$, $\mathbf{P}^n(F)$'nin iki projektif çatısı olsun. Her $i$ için $f(P_i) = Q_i$ olan tek bir $f$ projektif dönüşümü vardır.
+$P_1, \dots, P_{n+2}$ ve $Q_1, \dots, Q_{n+2}$, $\mathbf{P}^n(F)$'nin iki projektif çatısı olsun. Öyle tek bir $f$ projektif dönüşümü vardır ki her $i$ için $f(P_i) = Q_i$ olur.
 :::
 
 ::: proof

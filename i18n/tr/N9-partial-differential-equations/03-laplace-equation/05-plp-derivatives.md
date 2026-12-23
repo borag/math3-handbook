@@ -63,7 +63,7 @@ Demek ki bağlantılı bir $U$ kümesi üzerinde harmonik olan ve küçük bir y
 $u$, $\mathbb{R}^n$'nin tamamında harmonik olsun.
 
 1. $u$ sınırlıysa $u$ sabittir.
-2. Her $x$ için $|u(x)| \le C(1 + |x|)^k$ olan bir $C$ ve bir $k \ge 0$ tam sayısı varsa $u$, derecesi en çok $k$ olan bir polinomdur.
+2. $|u(x)| \le C(1 + |x|)^k$ eşitsizliğini her $x$ için sağlayan bir $C$ ve bir $k \ge 0$ tam sayısı varsa $u$, derecesi en çok $k$ olan bir polinomdur.
 :::
 
 ::: proof

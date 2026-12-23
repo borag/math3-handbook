@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım, @sec:ri-area içindeki basamaklı şekilleri kesin hâle getirir. Baştan sona $a < b$ ve $f$, $[a, b]$ üzerinde sınırlı bir fonksiyondur: her $x \in [a, b]$ için $|f(x)| \le B$ olacak biçimde bir $B$ sayısı vardır.
+Bu kısım, @sec:ri-area içindeki basamaklı şekilleri kesin hâle getirir. Baştan sona $a < b$ ve $f$, $[a, b]$ üzerinde sınırlı bir fonksiyondur: öyle bir $B$ sayısı vardır ki her $x \in [a, b]$ için $|f(x)| \le B$ olur.
 
 ::: definition def:ri-partition (Bir aralığın bölüntüsü)
 $[a, b]$ gibi bir **aralığın bölüntüsü** (partition of an interval), şu koşulu sağlayan noktalardan oluşan sonlu bir $P = \{x_0, x_1, \dots, x_n\}$ kümesidir:

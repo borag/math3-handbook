@@ -57,7 +57,7 @@ Olasılıktaki birçok dizi bağımsız değildir: bir rastgele yürüyüşün k
 ::: theorem thm:indep-kolmogorov-extension (Kolmogorov genişleme teoremi)
 Her $n \ge 1$ için $\nu_n$, Borel kümeleriyle donatılmış $\mathbb{R}^n$ üzerinde bir olasılık olsun. Ailenin tutarlı olduğunu varsayın: her $n$ için ve her Borel kümesi $B \subseteq \mathbb{R}^n$ için şu eşitlik geçerlidir:
 $$ \nu_{n+1}(B \times \mathbb{R}) = \nu_n(B) . $$
-O zaman, çarpım σ-cebiriyle donatılmış $\mathbb{R}^{\mathbb{N}}$ üzerinde, her $n$ ve her Borel kümesi $B \subseteq \mathbb{R}^n$ için $\nu(B \times \mathbb{R} \times \mathbb{R} \times \cdots) = \nu_n(B)$ olacak şekilde tek bir $\nu$ olasılığı vardır.
+O zaman, çarpım σ-cebiriyle donatılmış $\mathbb{R}^{\mathbb{N}}$ üzerinde öyle tek bir $\nu$ olasılığı vardır ki her $n$ ve her Borel kümesi $B \subseteq \mathbb{R}^n$ için $\nu(B \times \mathbb{R} \times \mathbb{R} \times \cdots) = \nu_n(B)$ olur.
 :::
 
 Teoremi burada ispatlamıyoruz. Teklik, $B \times \mathbb{R} \times \cdots$ silindirleri bir π-sistemi oluşturduğu için @thm:pspace-law-unique teoreminden çıkar. Varlık zor kısımdır: $\nu$ silindirler üzerinde teoremin formülüyle tanımlanır ve Carathéodory'nin genişleme teoremi (N6, Bölüm 3) silindirler üzerinde sayılabilir toplamsallığı ister. Bunun ispatı, $\mathbb{R}^n$ üzerindeki bir Borel olasılığının kompakt kümelerle içten düzenli olduğunu kullanır. P4, Bölüm 1 teoremi Polonya uzayları üzerindeki dağılımlar için ve $\mathbb{N}$'den başka indis kümeleri için ispatlar.

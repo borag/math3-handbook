@@ -80,7 +80,7 @@ $x^2 = 3x - 2$ denklemi $x = 1$ ve $x = 2$ için doğrudur. Burada katsayıları
 :::
 
 ::: check chk:rft-identity
-1. Her $x$ için $a(x - 2)^2 + b(x - 2) + c = x^2 - x + 1$ eşitliğini sağlayan $a$, $b$ ve $c$ sayılarını bulun.
+1. $a(x - 2)^2 + b(x - 2) + c = x^2 - x + 1$ eşitliğini her $x$ için sağlayan $a$, $b$ ve $c$ sayılarını bulun.
 2. En çok 4 dereceli iki polinom 0, 1, 2, 3 ve 4'te aynı değeri alıyor. Eşit midirler? Yalnızca 0, 1, 2 ve 3'te aynı değeri alsalardı ne olurdu?
 3. $\frac{3}{x(x + 3)} = \frac{A}{x} + \frac{B}{x + 3}$ eşitliğini sağlayan $A$ ve $B$ sayılarını bulun.
 :::

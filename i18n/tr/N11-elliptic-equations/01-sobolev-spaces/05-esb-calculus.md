@@ -65,7 +65,7 @@ $u \in H^1(U)$ ve $k \ge 0$ için $v = \min(u, k)$ ve $w = (u - k)_+$ olsun. O z
 
 ::: proposition prop:esb-lipschitz (Lipschitz fonksiyonları)
 1. $u$, $U$'nun her kompakt alt kümesi üzerinde Lipschitz olsun. O zaman $u$'nun bir zayıf gradyanı vardır ve hemen her yerde klasik gradyana eşittir. $U$ üzerinde $|u(x) - u(y)| \le L|x - y|$ ise hemen her yerde $|\nabla u| \le L$'dir.
-2. $B$ bir yuvar olsun. Bir $u \in L^\infty(B)$ fonksiyonunun $W^{1,\infty}(B)$'de olması, ancak ve ancak hemen her yerde bir Lipschitz fonksiyonuyla aynıysa geçerlidir. En küçük Lipschitz sabiti, sıfır ölçülü kümeler farkıyla, $|\nabla u|$'nun supremumudur.
+2. $B$ bir yuvar olsun. Bir $u \in L^\infty(B)$ fonksiyonunun $W^{1,\infty}(B)$'de olması, ancak ve ancak bir Lipschitz fonksiyonuyla hemen her yerde aynıysa geçerlidir. En küçük Lipschitz sabiti, sıfır ölçülü kümeler farkıyla, $|\nabla u|$'nun supremumudur.
 :::
 
 ::: proof
@@ -73,7 +73,7 @@ $u \in H^1(U)$ ve $k \ge 0$ için $v = \min(u, k)$ ve $w = (u - k)_+$ olsun. O z
 $$ \int \frac{u(x + he_i) - u(x)}{h} \, \varphi(x) \, dx = -\int u(x) \, \frac{\varphi(x) - \varphi(x - he_i)}{h} \, dx , $$
 ve $h \to 0$ için baskın yakınsaklık @eq:esb-weak-derivative eşitliğini verir. $u$'nun türevlenebilir olduğu bir noktada $|\nabla u|$, $\nabla u$ yönündeki eğimdir, dolayısıyla en çok $L$'dir.
 
-*Madde 2.* Bir yön 1. maddedir. $u \in W^{1,\infty}(B)$ olsun ve hemen her yerde $|\nabla u| \le L$ olsun. Aynı merkezli daha küçük bir yuvar üzerinde küçük $\varepsilon$'lar için $|\nabla (u * \rho_\varepsilon)| = |(\nabla u) * \rho_\varepsilon| \le L$'dir. Bir yuvar dışbükeydir, dolayısıyla orada $L$, $u * \rho_\varepsilon$'un bir Lipschitz sabitidir. $\varepsilon \to 0$ için, sıfır ölçülü bir kümenin dışındaki bütün $x, y$'ler için $|u(x) - u(y)| \le L|x - y|$ elde ederiz. Demek ki $u$, hemen her yerde bir Lipschitz fonksiyonuyla aynıdır.
+*Madde 2.* Bir yön 1. maddedir. $u \in W^{1,\infty}(B)$ olsun ve hemen her yerde $|\nabla u| \le L$ olsun. Aynı merkezli daha küçük bir yuvar üzerinde küçük $\varepsilon$'lar için $|\nabla (u * \rho_\varepsilon)| = |(\nabla u) * \rho_\varepsilon| \le L$'dir. Bir yuvar dışbükeydir, dolayısıyla orada $L$, $u * \rho_\varepsilon$'un bir Lipschitz sabitidir. $\varepsilon \to 0$ için, sıfır ölçülü bir kümenin dışındaki bütün $x, y$'ler için $|u(x) - u(y)| \le L|x - y|$ elde ederiz. Demek ki $u$, bir Lipschitz fonksiyonuyla hemen her yerde aynıdır.
 :::
 
 Yuvarın yerine herhangi bir dışbükey açık küme konabilir, ama önerme her açık küme için doğru değildir. @pit:esb-boundary-smooth kutusunun yarıklı diskinde $u$'nun gradyanı sınırlıdır ve yarığın yakınında $u$, bir tarafta $0$'a, öteki tarafta $2\pi$'ye yakındır.

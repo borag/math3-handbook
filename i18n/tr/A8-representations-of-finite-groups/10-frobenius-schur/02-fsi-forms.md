@@ -62,7 +62,7 @@ $V$, $G$'nin $\mathbb{C}$ üzerinde, karakteri gerçek değerli olan bir indirge
 :::
 
 ::: proof
-$v \in V$ için $w \mapsto B(v, w)$ dönüşümü doğrusaldır. Demek ki her $w$ için $\langle Jv, w \rangle = B(v, w)$ olan tek bir $Jv$ vektörü vardır. İç çarpım birinci değişkene göre eşlenik doğrusal olduğundan $J$ eşlenik doğrusaldır. İki form da değişmez olduğundan
+$v \in V$ için $w \mapsto B(v, w)$ dönüşümü doğrusaldır. Demek ki öyle tek bir $Jv$ vektörü vardır ki her $w$ için $\langle Jv, w \rangle = B(v, w)$ olur. İç çarpım birinci değişkene göre eşlenik doğrusal olduğundan $J$ eşlenik doğrusaldır. İki form da değişmez olduğundan
 $$ \langle J(gv), w \rangle = B(v, g^{-1}w) = \langle Jv, g^{-1}w \rangle = \langle gJv, w \rangle , $$
 yani $J$, $G$ ile değişmelidir. $B$ dejenere olmadığından $J$ birebirdir. $J^2$ dönüşümü doğrusaldır ve $G$ ile değişmelidir, dolayısıyla A6, @prop:ssm-schur-closed gereğince $J^2 = \lambda$ bir skalerdir.
 

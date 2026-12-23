@@ -37,7 +37,7 @@ $\mathrm{Fin}$ kümesi $\Sigma_2$-tamdır ve $\overline{\mathrm{Fin}}$ kümesi $
 ::: proof
 $A$ kümesi $\Sigma_2$ olsun; $x \in A \iff \exists y \, \forall z \, R(x, y, z)$ ve $R$ karar verilebilir olsun. s-m-n teoremi gereğince şu özelliğe sahip tam hesaplanabilir bir $g$ vardır: $P_{g(x)}$ programı $n$ girdisinde, $y = 0, 1, \dots, n$ için sırayla $\neg R(x, y, z)$ olan bir $z$ arar ve bütün aramalar bittiğinde durur. Böylece ancak ve ancak $\forall y \le n \, \exists z \, \neg R(x, y, z)$ ise $n \in W_{g(x)}$ olur.
 
-$x \in A$ ise $\forall z \, R(x, y_0, z)$ olan bir $y_0$ alın. $n \ge y_0$ için $y_0$ için yapılan arama hiç bitmez, dolayısıyla $W_{g(x)} \subseteq \{ 0, \dots, y_0 - 1 \}$ sonludur. $x \notin A$ ise her $y$ için $\neg R(x, y, z)$ olan bir $z$ vardır, bu yüzden $W_{g(x)} = \mathbb{N}$ olur. Sonuç olarak $x \in A \iff g(x) \in \mathrm{Fin}$ bulunur.
+$x \in A$ ise $\forall z \, R(x, y_0, z)$ olan bir $y_0$ alın. $n \ge y_0$ için $y_0$ için yapılan arama hiç bitmez, dolayısıyla $W_{g(x)} \subseteq \{ 0, \dots, y_0 - 1 \}$ sonludur. $x \notin A$ ise öyle bir $z$ vardır ki her $y$ için $\neg R(x, y, z)$ olur, bu yüzden $W_{g(x)} = \mathbb{N}$ olur. Sonuç olarak $x \in A \iff g(x) \in \mathrm{Fin}$ bulunur.
 :::
 
 ::: proposition prop:ahier-cof (Sonlu tümleyenlilik)

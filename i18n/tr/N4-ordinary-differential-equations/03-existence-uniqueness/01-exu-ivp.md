@@ -58,7 +58,7 @@ $(t_0, \mathbf{x}_0) \in U$ olsun. $U$ açık olduğu için, $V = [t_0 - a, t_0 
 Komşuluk yerel bir nesnedir. Sonraki kısımların ispatları daha büyük kümeler üzerinde bir sabite ihtiyaç duyar: yerel teoremin kutusunda ve bir çözümün terk edebileceği bir kompakt kümede.
 
 ::: lemma lem:exu-compact-lipschitz (Her kompakt küme üzerinde bir sabit)
-$\mathbf{f}$, $U$ üzerinde sürekli ve $\mathbf{x}$'e göre yerel Lipschitz olsun ve $K \subseteq U$ kompakt olsun. O zaman, $K$'deki her $(t, \mathbf{x}), (t, \mathbf{y})$ için $\lVert \mathbf{f}(t, \mathbf{x}) - \mathbf{f}(t, \mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$ olacak şekilde bir $L$ sayısı vardır.
+$\mathbf{f}$, $U$ üzerinde sürekli ve $\mathbf{x}$'e göre yerel Lipschitz olsun ve $K \subseteq U$ kompakt olsun. O zaman öyle bir $L$ sayısı vardır ki $K$'deki her $(t, \mathbf{x}), (t, \mathbf{y})$ için $\lVert \mathbf{f}(t, \mathbf{x}) - \mathbf{f}(t, \mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$ olur.
 :::
 
 ::: proof

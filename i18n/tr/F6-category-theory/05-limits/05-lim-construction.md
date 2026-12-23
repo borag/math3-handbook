@@ -35,7 +35,7 @@ $s$ ve $t$ morfizmaları, ikinci çarpımın özelliğinden, her seferinde bir b
 $p_i$ morfizmaları bir koni oluşturur. $u \colon i \to j$ için
 $$ D(u) \circ p_i = D(u) \circ \pi_i \circ e = \pi_u \circ t \circ e = \pi_u \circ s \circ e = \pi_j \circ e = p_j . $$
 
-$(T, q)$, $D$ üzerinde bir koni olsun. Birinci çarpımın özelliğinden, bütün $i$ için $\pi_i \circ h = q_i$ olan tek bir $h \colon T \to \prod_i D(i)$ vardır. Her $u \colon i \to j$ için
+$(T, q)$, $D$ üzerinde bir koni olsun. Birinci çarpımın özelliğinden, öyle tek bir $h \colon T \to \prod_i D(i)$ vardır ki bütün $i$ için $\pi_i \circ h = q_i$ olur. Her $u \colon i \to j$ için
 $$ \pi_u \circ s \circ h = q_j = D(u) \circ q_i = \pi_u \circ t \circ h . $$
 Bir çarpıma giden aynı bileşenli iki morfizma eşittir, dolayısıyla $s \circ h = t \circ h$. O hâlde $e \circ m = h$ olan tek bir $m \colon T \to L$ vardır ve $p_i \circ m = \pi_i \circ h = q_i$ olur.
 

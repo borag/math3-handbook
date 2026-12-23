@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Genel bir düzlem burulmuş kübikle $3$ noktada kesişir. $C$ burulmuş kübiği $[s^3 : s^2t : st^2 : t^3]$ noktalarının kümesidir. Yerine koyma, derecesi $m$ olan formları, iki değişkenli, derecesi $3m$ olan formların üzerine gönderir ve çekirdek $I(C)_m$'dir. Demek ki homojen koordinat halkasının parçalarının boyutları $1, 4, 7, 10, \dots$, yani $3m + 1$'dir. $m$'nin çarpanı, genel bir düzlemdeki noktaların sayısıdır. Bu yolla her projektif varyetenin derecesini tanımlar ve @thm:bzt-bezout gibi bir sayım ispatlarız.
 
-$S = k[x_0, \dots, x_n]$ olsun ve $X \subseteq \mathbb{P}^n$ boş olmayan, belki indirgenebilir bir projektif varyete olsun. $S(X) = S/I(X)$ homojen koordinat halkası dereceli bir halkadır. $\dim_k S(X)_m$ sayısı, derecesi $m$ olan formları, $X$ üzerinde sıfır olanlar farkıyla sayar. @thm:hsam-hilbert gereğince bütün büyük $m$'ler için $\dim_k S(X)_m = P_X(m)$ olan tek bir $P_X \in \mathbb{Q}[m]$ polinomu vardır.
+$S = k[x_0, \dots, x_n]$ olsun ve $X \subseteq \mathbb{P}^n$ boş olmayan, belki indirgenebilir bir projektif varyete olsun. $S(X) = S/I(X)$ homojen koordinat halkası dereceli bir halkadır. $\dim_k S(X)_m$ sayısı, derecesi $m$ olan formları, $X$ üzerinde sıfır olanlar farkıyla sayar. @thm:hsam-hilbert gereğince öyle tek bir $P_X \in \mathbb{Q}[m]$ polinomu vardır ki bütün büyük $m$'ler için $\dim_k S(X)_m = P_X(m)$ olur.
 
 ::: definition def:bzt-hilbert-polynomial (Hilbert polinomu)
 $P_X$ polinomuna, $X \subseteq \mathbb{P}^n$ için **projektif varyetenin Hilbert polinomu** (Hilbert polynomial of a projective variety) denir.

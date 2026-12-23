@@ -31,7 +31,7 @@ $X$ rastgele değişkeninin **olasılık kütle fonksiyonu** (probability mass f
 ::: proposition prop:pmf-sums-to-one (Bir pmf'nin toplamı birdir)
 $X$, sayılabilir bir $S$ kümesi için $\mathbb{P}(X \in S) = 1$ olan kesikli bir rastgele değişken olsun. O zaman $x \notin S$ için $p_X(x) = 0$ olur ve şu eşitlikler geçerlidir:
 $$ \sum_{x \in S} p_X(x) = 1, \qquad \text{ve} \qquad \mathbb{P}(X \in B) = \sum_{x \in B \cap S} p_X(x) \quad \text{şu Borel kümelerinin her biri için: } B . $$
-Tersine, $S$ sayılabilir bir küme ve $p : S \to [0, 1]$, $\sum_{x \in S} p(x) = 1$ olan bir fonksiyon olsun. O zaman her $x \in S$ için $p_X(x) = p(x)$ olan kesikli bir rastgele değişken $X$ vardır.
+Tersine, $S$ sayılabilir bir küme ve $p : S \to [0, 1]$, $\sum_{x \in S} p(x) = 1$ olan bir fonksiyon olsun. O zaman kesikli öyle bir rastgele değişken $X$ vardır ki her $x \in S$ için $p_X(x) = p(x)$ olur.
 :::
 
 ::: proof

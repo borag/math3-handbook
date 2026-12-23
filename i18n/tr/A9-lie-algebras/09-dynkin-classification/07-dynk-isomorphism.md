@@ -64,7 +64,7 @@ Teorem, sonlu tipte olmayan matrisler için geçersizdir. Satırları $(2, -2)$ 
 ## İzomorf kök sistemleri izomorf cebirler verir
 
 ::: theorem thm:dynk-isomorphism (İzomorfizma teoremi) {lean="none: Mathlib has no isomorphism theorem for semisimple Lie algebras"}
-$L$ ve $L'$, $\mathbb{C}$ üzerinde, maksimal toral alt cebirleri $H$ ve $H'$, kök sistemleri $\Phi$ ve $\Phi'$ olan yarı basit Lie cebirleri olsun. $\varphi$, $\Phi$'den $\Phi'$'ye bir izomorfizma olsun. O zaman $g(H) = H'$ ve her $\beta \in \Phi$ için $g(L_\beta) = L'_{\varphi(\beta)}$ olan bir $g \colon L \to L'$ Lie cebiri izomorfizması vardır.
+$L$ ve $L'$, $\mathbb{C}$ üzerinde, maksimal toral alt cebirleri $H$ ve $H'$, kök sistemleri $\Phi$ ve $\Phi'$ olan yarı basit Lie cebirleri olsun. $\varphi$, $\Phi$'den $\Phi'$'ye bir izomorfizma olsun. O zaman öyle bir $g \colon L \to L'$ Lie cebiri izomorfizması vardır ki $g(H) = H'$ ve her $\beta \in \Phi$ için $g(L_\beta) = L'_{\varphi(\beta)}$ olur.
 :::
 
 Bunu Serre teoreminden ispatlarız.

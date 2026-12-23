@@ -67,7 +67,7 @@ Son formül $h \circ (\psi \circ \varphi) = (h \circ \psi) \circ \varphi$'dir. $
 
 *Birebir.* $\varphi$'nin tanım bölgesi üzerindeki koordinatları $\varphi^*y_1, \dots, \varphi^*y_m$ rasyonel fonksiyonlarıdır. Demek ki $\varphi^*$, $\varphi$'yi belirler.
 
-*Örten.* $\alpha : k(Y) \to k(X)$, $k$-cebirlerinin bir homomorfizması olsun. Sonlu sayıdaki $\alpha(y_1), \dots, \alpha(y_m)$ rasyonel fonksiyonlarının her biri $X$'in boş olmayan bir açık alt kümesi üzerinde regülerdir. $U$ bu kümelerin kesişimi olsun. $X$ indirgenemez olduğundan $U$ boş değildir. $k[Y]$ cebiri $y_i$'lerle üretilir, dolayısıyla $\alpha$ onu $\mathcal{O}_X(U)$'ya gönderir. @prop:mrat-to-affine gereğince, bütün $g \in k[Y]$ için $\varphi^*g = \alpha(g)$ olan bir $\varphi : U \to Y$ morfizması vardır.
+*Örten.* $\alpha : k(Y) \to k(X)$, $k$-cebirlerinin bir homomorfizması olsun. Sonlu sayıdaki $\alpha(y_1), \dots, \alpha(y_m)$ rasyonel fonksiyonlarının her biri $X$'in boş olmayan bir açık alt kümesi üzerinde regülerdir. $U$ bu kümelerin kesişimi olsun. $X$ indirgenemez olduğundan $U$ boş değildir. $k[Y]$ cebiri $y_i$'lerle üretilir, dolayısıyla $\alpha$ onu $\mathcal{O}_X(U)$'ya gönderir. @prop:mrat-to-affine gereğince, $\varphi^*g = \alpha(g)$ eşitliğini bütün $g \in k[Y]$ için sağlayan bir $\varphi : U \to Y$ morfizması vardır.
 
 $\varphi$'nin baskın olduğunu gösterelim. Bir $g \in k[Y]$ fonksiyonu $\varphi(U)$ üzerinde sıfır ise $\alpha(g) = \varphi^*g = 0$ olur. $k(Y)$ bir cisim olduğundan $\alpha$ homomorfizması birebirdir. Demek ki $g = 0$'dır. Bu nedenle $Y$ dışında hiçbir kapalı küme $\varphi(U)$'yu içermez. Son olarak $\varphi^*$ ile $\alpha$, $k[Y]$ üzerinde, o zaman kesirler üzerinde de çakışır.
 :::

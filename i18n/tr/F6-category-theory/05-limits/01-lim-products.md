@@ -45,9 +45,9 @@ $f \colon T \to T'$ ve $g \colon T' \to T$ bu yönlerdeki tek morfizmalar olsun.
 İki kümenin çarpımı iki izdüşümüyle birlikte gelir ve ona giden bir fonksiyon bir fonksiyon çiftidir. Tanım bu özelliği korur ve elemanları bırakır.
 
 ::: definition def:lim-product (Çarpım ve koçarpım)
-$\mathcal{C}$ bir kategori olsun ve $(X_i)_{i \in I}$, bir $I$ kümesiyle indekslenmiş bir nesne ailesi olsun. Ailenin bir **kategorik çarpım**ı (categorical product), $p_i \colon P \to X_i$ morfizmalarıyla, yani izdüşümlerle birlikte bir $P$ nesnesidir ve şu özelliği taşır. Her $T$ nesnesi ve her $f_i \colon T \to X_i$ morfizma ailesi için, bütün $i$ değerlerinde $p_i \circ u = f_i$ olacak biçimde tek bir $u \colon T \to P$ morfizması vardır.
+$\mathcal{C}$ bir kategori olsun ve $(X_i)_{i \in I}$, bir $I$ kümesiyle indekslenmiş bir nesne ailesi olsun. Ailenin bir **kategorik çarpım**ı (categorical product), $p_i \colon P \to X_i$ morfizmalarıyla, yani izdüşümlerle birlikte bir $P$ nesnesidir ve şu özelliği taşır. Her $T$ nesnesi ve her $f_i \colon T \to X_i$ morfizma ailesi için, öyle tek bir $u \colon T \to P$ morfizması vardır ki bütün $i$ değerlerinde $p_i \circ u = f_i$ olur.
 
-Ailenin bir **koçarpım**ı (coproduct), $\iota_i \colon X_i \to S$ morfizmalarıyla, yani içermelerle birlikte bir $S$ nesnesidir ve şu özelliği taşır. Her $f_i \colon X_i \to T$ ailesi için, bütün $i$ değerlerinde $v \circ \iota_i = f_i$ olacak biçimde tek bir $v \colon S \to T$ vardır.
+Ailenin bir **koçarpım**ı (coproduct), $\iota_i \colon X_i \to S$ morfizmalarıyla, yani içermelerle birlikte bir $S$ nesnesidir ve şu özelliği taşır. Her $f_i \colon X_i \to T$ ailesi için, öyle tek bir $v \colon S \to T$ vardır ki bütün $i$ değerlerinde $v \circ \iota_i = f_i$ olur.
 :::
 
 ::: lean def:lim-product

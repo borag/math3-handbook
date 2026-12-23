@@ -106,7 +106,7 @@ Dolayısıyla $\beta = \sup_{x_1 \in C_1} \langle a, x_1 \rangle$ ile $\langle a
 :::
 
 ::: proof
-$C = C_1 - C_2$ kümesi dışbükeydir ve 0'ı içermez, bu yüzden 0, $C$'nin iç noktası değildir. @thm:cvxs-supporting gereğince her $z \in C$ için $\langle a, z \rangle \le 0$ olan bir $a \ne 0$ vardır, yani $\langle a, x_1 - x_2 \rangle \le 0$. Supremum $\beta$ sonludur, çünkü herhangi bir $x_2 \in C_2$ için en çok $\langle a, x_2 \rangle$ kadardır.
+$C = C_1 - C_2$ kümesi dışbükeydir ve 0'ı içermez, bu yüzden 0, $C$'nin iç noktası değildir. @thm:cvxs-supporting gereğince öyle bir $a \ne 0$ vardır ki her $z \in C$ için $\langle a, z \rangle \le 0$, yani $\langle a, x_1 - x_2 \rangle \le 0$. Supremum $\beta$ sonludur, çünkü herhangi bir $x_2 \in C_2$ için en çok $\langle a, x_2 \rangle$ kadardır.
 :::
 
 $\mathbb{R}^2$ içindeki $\{ y < 0 \}$ ve $\{ y > 0 \}$ açık yarı düzlemleri ayrık ve dışbükeydir. $x$ ekseni onları ayırır ve hiçbir doğru onları kesin olarak ayırmaz.

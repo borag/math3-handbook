@@ -29,7 +29,7 @@ $\mathbb{R}^2$ içinde üç normun $\lVert x \rVert \le 1$ birim yuvarları: 1-n
 
 Üç norm birbirine yakındır:
 $$ \lVert x \rVert_\infty \le \lVert x \rVert_2 \le \lVert x \rVert_1 \le n \lVert x \rVert_\infty . $$ {#eq:man-norm-compare}
-İlk eşitsizlik geçerlidir, çünkü bir kareler toplamının tek bir terimi en çok toplamın kendisi kadardır. İkincisi geçerlidir, çünkü $(\sum |x_i|)^2$ bütün $|x_i|^2$ terimlerini içerir. Üçüncüsü geçerlidir, çünkü her $|x_i|$ en çok en büyük terim kadardır. Daha fazlası doğrudur. Sonlu boyutlu bir uzayda herhangi iki norm denktir: her $x$ için $c \lVert x \rVert \le \lVert x \rVert' \le C \lVert x \rVert$ olacak şekilde $c, C > 0$ sabitleri vardır. N2, Bölüm 1 bunu kompaktlıkla ispatlar ve biz onu ispatsız kullanırız. Başlıca sonucu şudur: bir vektör dizisi bir normda ancak ve ancak her normda, yani eleman eleman yakınsıyorsa yakınsar. Aynısı matrisler için de geçerlidir, çünkü $m \times n$ matrisler $mn$ boyutlu bir uzay oluşturur.
+İlk eşitsizlik geçerlidir, çünkü bir kareler toplamının tek bir terimi en çok toplamın kendisi kadardır. İkincisi geçerlidir, çünkü $(\sum |x_i|)^2$ bütün $|x_i|^2$ terimlerini içerir. Üçüncüsü geçerlidir, çünkü her $|x_i|$ en çok en büyük terim kadardır. Daha fazlası doğrudur. Sonlu boyutlu bir uzayda herhangi iki norm denktir: öyle $c, C > 0$ sabitleri vardır ki her $x$ için $c \lVert x \rVert \le \lVert x \rVert' \le C \lVert x \rVert$ olur. N2, Bölüm 1 bunu kompaktlıkla ispatlar ve biz onu ispatsız kullanırız. Başlıca sonucu şudur: bir vektör dizisi bir normda ancak ve ancak her normda, yani eleman eleman yakınsıyorsa yakınsar. Aynısı matrisler için de geçerlidir, çünkü $m \times n$ matrisler $mn$ boyutlu bir uzay oluşturur.
 
 ## Operatör normları
 

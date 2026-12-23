@@ -53,7 +53,7 @@ $x^4 + 3x^2 - 4$ için $\left(x^2 - 1\right)\left(x^2 + 4\right)$ gibi bir cevap
 Bir üç terimlinin çarpanlarına ayrılmadığını nasıl biliriz? Başarısız bir arama, bütün durumları kapsamıyorsa bir ispat değildir. Tam sayılar için durumlar sonludur.
 
 ::: proposition prop:fac-no-integer-factors
-Her $x$ için $x^2 + x + 1 = (x + p)(x + q)$ olacak şekilde $p$ ve $q$ tam sayıları yoktur.
+$x^2 + x + 1 = (x + p)(x + q)$ eşitliğini her $x$ için sağlayan $p$ ve $q$ tam sayıları yoktur.
 :::
 
 ::: proof

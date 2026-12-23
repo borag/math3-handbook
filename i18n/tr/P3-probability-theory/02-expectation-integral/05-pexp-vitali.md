@@ -38,7 +38,7 @@ Bunlar sağlanıyorsa $\mathbb{E}[X_n] \to \mathbb{E}[X]$ olur.
 
 Önce $X$ integrallenebilirdir. N6'daki Riesz teoremine göre (@prop:lsp-riesz-subsequence) bir $X_{n_k}$ alt dizisi hemen hemen kesin olarak $X$'e yakınsar. Fatou lemması ile $\mathbb{E}|X| \le \liminf_k \mathbb{E}|X_{n_k}| \le \sup_n \mathbb{E}|X_n|$ olur ve bu değer, @prop:pexp-ui-forms gereğince sonludur.
 
-Sonra $\varepsilon > 0$ sabitleyin. $(X_n)$ ailesi ve tek başına $X$ düzgün integrallenebilirdir. Bu yüzden @prop:pexp-ui-forms önermesinin madde 2'si gereğince, her $n$ için ve $\mathbb{P}(A) < \delta$ olan her $A$ olayı için $\mathbb{E}[|X_n| \mathbf{1}_A] < \varepsilon$ ve $\mathbb{E}[|X| \mathbf{1}_A] < \varepsilon$ olacak biçimde bir $\delta > 0$ vardır. $A_n = \{|X_n - X| > \varepsilon\}$ olsun. O zaman
+Sonra $\varepsilon > 0$ sabitleyin. $(X_n)$ ailesi ve tek başına $X$ düzgün integrallenebilirdir. Bu yüzden @prop:pexp-ui-forms önermesinin madde 2'si gereğince, öyle bir $\delta > 0$ vardır ki her $n$ için ve $\mathbb{P}(A) < \delta$ olan her $A$ olayı için $\mathbb{E}[|X_n| \mathbf{1}_A] < \varepsilon$ ve $\mathbb{E}[|X| \mathbf{1}_A] < \varepsilon$ olur. $A_n = \{|X_n - X| > \varepsilon\}$ olsun. O zaman
 $$ \mathbb{E}|X_n - X| \le \varepsilon + \mathbb{E}\big[|X_n - X| \mathbf{1}_{A_n}\big] \le \varepsilon + \mathbb{E}\big[|X_n| \mathbf{1}_{A_n}\big] + \mathbb{E}\big[|X| \mathbf{1}_{A_n}\big] . $$
 Olasılıkta $X_n \to X$ olduğundan, yeterince büyük her $n$ için $\mathbb{P}(A_n) < \delta$ olur ve sağ taraf $3\varepsilon$'dan küçük kalır. Son olarak $|\mathbb{E}[X_n] - \mathbb{E}[X]| \le \mathbb{E}|X_n - X|$ olur.
 :::

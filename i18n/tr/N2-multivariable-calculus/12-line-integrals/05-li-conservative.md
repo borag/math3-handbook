@@ -116,7 +116,7 @@ ayrıca bu, $V$ üzerinde $\mathbf{x}$'in sürekli bir fonksiyonudur.
 :::
 
 ::: proof
-$\mathbf{x} \in V$ sabitleyin ve $\mathbf{x}$ merkezli $r$ yarıçaplı kapalı $\bar B$ yuvarı $V$ içinde kalacak biçimde $r > 0$ seçin. $K = [0, 1] \times \bar B$ kümesi $\mathbb{R}^{n+1}$ içinde kapalı ve sınırlıdır, dolayısıyla $\psi = \partial \varphi / \partial x_i$ fonksiyonu, @thm:uniform-continuity-rn gereğince $K$ üzerinde düzgün süreklidir. $\varepsilon > 0$ olsun. Her $t \in [0, 1]$ ve $\lVert \mathbf{y} - \mathbf{x} \rVert < \delta$ olan her $\mathbf{y}$ için $|\psi(t, \mathbf{y}) - \psi(t, \mathbf{x})| < \varepsilon$ olacak biçimde bir $\delta \in (0, r)$ vardır. Bu $\delta$, $t$'ye bağlı değildir.
+$\mathbf{x} \in V$ sabitleyin ve $\mathbf{x}$ merkezli $r$ yarıçaplı kapalı $\bar B$ yuvarı $V$ içinde kalacak biçimde $r > 0$ seçin. $K = [0, 1] \times \bar B$ kümesi $\mathbb{R}^{n+1}$ içinde kapalı ve sınırlıdır, dolayısıyla $\psi = \partial \varphi / \partial x_i$ fonksiyonu, @thm:uniform-continuity-rn gereğince $K$ üzerinde düzgün süreklidir. $\varepsilon > 0$ olsun. Öyle bir $\delta \in (0, r)$ vardır ki her $t \in [0, 1]$ ve $\lVert \mathbf{y} - \mathbf{x} \rVert < \delta$ olan her $\mathbf{y}$ için $|\psi(t, \mathbf{y}) - \psi(t, \mathbf{x})| < \varepsilon$ olur. Bu $\delta$, $t$'ye bağlı değildir.
 
 $0 < |s| < \delta$ olsun ve $t$'yi sabitleyin. $u \mapsto \varphi(t, \mathbf{x} + u \mathbf{e}_i)$ fonksiyonu, $0$ ve $s$'yi içeren bir aralıkta türevlenebilirdir ve türevi $\psi(t, \mathbf{x} + u \mathbf{e}_i)$'dir. Ortalama değer teoremi (@thm:mean-value) gereğince, 0 ile $s$ arasında şu eşitliği sağlayan bir $u$ sayısı vardır:
 $$ \frac{\varphi(t, \mathbf{x} + s\mathbf{e}_i) - \varphi(t, \mathbf{x})}{s} = \psi(t, \mathbf{x} + u \mathbf{e}_i) . $$

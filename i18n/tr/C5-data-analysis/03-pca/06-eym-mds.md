@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bazen veri noktalar değil uzaklıklardır: şehirler arasındaki yolculuk süreleri ya da insanların renk çiftleri arasında bildirdiği benzemezlikler. O zaman görev, $n$ tane $y_1, \dots, y_n$ noktasını $\mathbb{R}^k$ içine, uzaklıkları verilenlere uyacak biçimde yerleştirmektir. Bu ciltteki Bölüm 1, noktaların uzaklıklarının karelerinin merkezlenmiş noktaların Gram matrisini belirlediğini gösterdi. Bu kısım bu gözlemi bir yönteme dönüştürür ve yöntemin optimal olduğunu ispatlar.
 
-$D$, köşegeni sıfır ve elemanları $d_{ij} \ge 0$ olan simetrik bir $n \times n$ matris olsun; elemanlarını benzemezliklerin kareleri olarak okuruz. Bir $\mathbb{R}^k$ içinde bütün $i, j$ için $d_{ij} = \lVert y_i - y_j \rVert^2$ olan $y_1, \dots, y_n$ noktaları varsa $D$ bir Öklid uzaklık matrisidir. $J = I - \frac1n \mathbf{1} \mathbf{1}^{\mathsf T}$ merkezleme matrisi olsun; o zaman $J \mathbf{1} = 0$'dır ve $J y$, $y$ eksi onun ortalamasıdır.
+$D$, köşegeni sıfır ve elemanları $d_{ij} \ge 0$ olan simetrik bir $n \times n$ matris olsun; elemanlarını benzemezliklerin kareleri olarak okuruz. Bir $\mathbb{R}^k$ içinde $d_{ij} = \lVert y_i - y_j \rVert^2$ eşitliğini bütün $i, j$ için sağlayan $y_1, \dots, y_n$ noktaları varsa $D$ bir Öklid uzaklık matrisidir. $J = I - \frac1n \mathbf{1} \mathbf{1}^{\mathsf T}$ merkezleme matrisi olsun; o zaman $J \mathbf{1} = 0$'dır ve $J y$, $y$ eksi onun ortalamasıdır.
 
 ## Çift merkezleme
 

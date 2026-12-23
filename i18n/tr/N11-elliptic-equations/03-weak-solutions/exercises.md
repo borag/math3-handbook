@@ -35,7 +35,7 @@ $U$ sınırlı olsun ve $b$, $\bar U$ üzerinde $C^1$ sınıfından ve $U$'da $\
 ::: exercise exr:ewk-dual {level=2}
 $U$ sınırlı ve $\ell \in H^{-1}(U)$ olsun.
 
-1. @prop:ewk-dual önermesinin 3. maddesini ispatlayın: her $v \in H_0^1(U)$ için $\ell(v) = \int_U F \cdot \nabla v \, dx$ olan bir $F \in L^2(U; \mathbb{R}^n)$ vardır.
+1. @prop:ewk-dual önermesinin 3. maddesini ispatlayın: öyle bir $F \in L^2(U; \mathbb{R}^n)$ vardır ki her $v \in H_0^1(U)$ için $\ell(v) = \int_U F \cdot \nabla v \, dx$ olur.
 2. Böyle bütün $F$'ler arasında $L^2$'deki normu en küçük olanın $\nabla w$ alanı olduğunu gösterin; burada $-\Delta w = \ell$ ve $w \in H_0^1(U)$'dur.
 :::
 
@@ -50,8 +50,8 @@ $U$ sınırlı ve $N = \{0\}$ olsun. $L^2(U)$'da zayıf olarak $f_k \rightharpoo
 ::: exercise exr:ewk-mixed {level=2}
 $U$ bağlantılı bir Lipschitz bölgesi, $A$, @eq:ewk-elliptic içindeki gibi ve $\Gamma_0 \subset \partial U$'nun yüzey ölçüsü pozitif olsun. $V = \{ v \in H^1(U) : Tv = 0 \text{ hemen her yerde, şunun üzerinde: } \Gamma_0 \}$ olsun.
 
-1. Her $v \in V$ için $\lVert v \rVert \le C \lVert \nabla v \rVert$ olan bir $C$ sabitinin var olduğunu gösterin. Tersini varsayın ve kompaktlığı kullanın.
-2. $f \in L^2(U)$ ve $h \in L^2(\partial U)$ için, her $v \in V$ için $\int_U A \nabla u \cdot \nabla v \, dx = \int_U f v \, dx + \int_{\partial U} h v \, dS$ olan yalnız bir $u \in V$ olduğunu gösterin. $u$ pürüzsüzse hangi sınır koşullarını sağlar?
+1. $\lVert v \rVert \le C \lVert \nabla v \rVert$ eşitsizliğini her $v \in V$ için sağlayan bir $C$ sabitinin var olduğunu gösterin. Tersini varsayın ve kompaktlığı kullanın.
+2. $f \in L^2(U)$ ve $h \in L^2(\partial U)$ için, $\int_U A \nabla u \cdot \nabla v \, dx = \int_U f v \, dx + \int_{\partial U} h v \, dS$ eşitliğini her $v \in V$ için sağlayan yalnız bir $u \in V$ olduğunu gösterin. $u$ pürüzsüzse hangi sınır koşullarını sağlar?
 :::
 
 ::: exercise exr:ewk-robin {level=3}
@@ -72,7 +72,7 @@ $(0, 1)$ üzerinde $A_k(x) = 1 + \frac12 \sin(2\pi k x)$ olsun ve $u_k \in H_0^1
 $n \ge 3$ olsun, $U$ sınırlı, $b = 0$ ve $c \in L^{n/2}(U)$ olsun; $c$ sınırlı olmak zorunda değildir.
 
 1. $u, v \in H_0^1(U)$ için $\int_U |c u v| \, dx \le C \lVert c \rVert_{L^{n/2}(U)} \lVert \nabla u \rVert \, \lVert \nabla v \rVert$ olduğunu gösterin.
-2. Her $\varepsilon > 0$ için, $u \in H_0^1(U)$ için $\int_U |c| u^2 \, dx \le \varepsilon \lVert \nabla u \rVert^2 + C_\varepsilon \lVert u \rVert^2$ olan bir $C_\varepsilon$'un var olduğunu gösterin. @thm:ewk-fredholm teoreminin $L$ için geçerli olduğu sonucunu çıkarın.
+2. Her $\varepsilon > 0$ için, $\int_U |c| u^2 \, dx \le \varepsilon \lVert \nabla u \rVert^2 + C_\varepsilon \lVert u \rVert^2$ eşitsizliğini bütün $u \in H_0^1(U)$ için sağlayan bir $C_\varepsilon$'un var olduğunu gösterin. @thm:ewk-fredholm teoreminin $L$ için geçerli olduğu sonucunu çıkarın.
 3. $B_1$ üzerinde hangi $c(x) = -|x|^{-s}$ kuvvetlerine izin vardır?
 :::
 
@@ -98,7 +98,7 @@ Gårding eşitsizliği, @lem:ewk-energy lemmasının herhangi bir mertebeden den
 $$ a(u, v) = \sum_{\alpha, \gamma} \int_U a_{\alpha\gamma} \, \partial^\alpha u \, \partial^\gamma v \, dx , \qquad |u|_m^2 = \sum_{|\alpha| = m} \lVert \partial^\alpha u \rVert^2 . $$
 
 1. $a_{\alpha\gamma}$'lar sabit olsun. $u \in C_c^\infty(U)$ için $a(u, u) \ge a_0 |u|_m^2$ olduğunu Fourier dönüşümüyle gösterin.
-2. Desteği $r$ yarıçaplı bir yuvarın içinde olan her $u \in C_c^\infty(U)$ için $a(u, u) \ge \frac{a_0}{2} |u|_m^2$ olmasını sağlayan bir $r > 0$ olduğunu gösterin.
+2. $a(u, u) \ge \frac{a_0}{2} |u|_m^2$ eşitsizliğini, desteği $r$ yarıçaplı bir yuvarın içinde olan her $u \in C_c^\infty(U)$ için sağlayan bir $r > 0$ olduğunu gösterin.
 3. Her $\varepsilon > 0$ için, $u \in C_c^\infty(U)$ için $\lVert u \rVert_{H^{m-1}(U)}^2 \le \varepsilon |u|_m^2 + C_\varepsilon \lVert u \rVert^2$ olan bir $C_\varepsilon$ olduğunu gösterin.
 4. Her $u \in H_0^m(U)$ için $a(u, u) \ge \frac{a_0}{4} |u|_m^2 - C \lVert u \rVert^2$ olan bir $C$ sabiti olduğunu ispatlayın. Destekleri küçük olan ve $\bar U$ üzerinde $\sum_j \eta_j^2 = 1$ olan pürüzsüz $\eta_j$'ler alın.
 :::

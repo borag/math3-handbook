@@ -25,7 +25,7 @@ $R$'nin sıfırdan farklı $I$ ve $J$ kesirli idealleri için $I \oplus J \cong 
 :::
 
 ::: proof
-$J$'yi $R$'nin sıfırdan farklı bir elemanıyla çarpmak iki tarafı da yalnızca izomorfizmalarla değiştirir, bu yüzden $J \subseteq R$ olsun. @prop:dede-crt gereğince, $J$'yi bölen her $\mathfrak{p}$ asalı için $v_{\mathfrak{p}}(\lambda) = v_{\mathfrak{p}}(I^{-1})$ olan, sıfırdan farklı bir $\lambda \in I^{-1}$ vardır. O zaman $I' = \lambda I$, $R$'nin bir idealidir ve hiçbir asal $I'$ ile $J$'nin ikisini birden bölmez. Demek ki $I' + J = R$ olur.
+$J$'yi $R$'nin sıfırdan farklı bir elemanıyla çarpmak iki tarafı da yalnızca izomorfizmalarla değiştirir, bu yüzden $J \subseteq R$ olsun. @prop:dede-crt gereğince sıfırdan farklı öyle bir $\lambda \in I^{-1}$ vardır ki $J$'yi bölen her $\mathfrak{p}$ asalı için $v_{\mathfrak{p}}(\lambda) = v_{\mathfrak{p}}(I^{-1})$ olur. O zaman $I' = \lambda I$, $R$'nin bir idealidir ve hiçbir asal $I'$ ile $J$'nin ikisini birden bölmez. Demek ki $I' + J = R$ olur.
 $$ I' \oplus J \to R, \qquad (a, b) \mapsto a + b $$
 dönüşümü örtendir ve çekirdeği $\{(c, -c) : c \in I' \cap J\} \cong I' \cap J$'dir. İdealler aralarında asal olduğundan bu, $I'J$'dir. $R$ serbest olduğundan dizi parçalanır ve $I \oplus J \cong I' \oplus J \cong R \oplus I'J \cong R \oplus IJ$ olur.
 :::

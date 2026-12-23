@@ -48,7 +48,7 @@ Terimlerin birbirini götürmesi için binom teoremine gerek yoktur. $m \ge 1$ i
 Birçok problemde $A_J$'nin eleman sayısı yalnızca $J$ içindeki özelliklerin sayısına bağlıdır. O zaman $2^n$ terim $n + 1$ terime iner.
 
 ::: corollary cor:ie-symmetric (Simetrik durum)
-Her $J \subseteq [n]$ için $\lvert A_J \rvert = a_{\lvert J \rvert}$ olacak şekilde $a_0, a_1, \dots, a_n$ sayıları varsa, özelliklerin hiçbirine sahip olmayan elemanların sayısı şudur:
+$\lvert A_J \rvert = a_{\lvert J \rvert}$ eşitliğini her $J \subseteq [n]$ için sağlayan $a_0, a_1, \dots, a_n$ sayıları varsa, özelliklerin hiçbirine sahip olmayan elemanların sayısı şudur:
 $$ \sum_{j=0}^{n} (-1)^j \binom{n}{j} a_j . $$
 :::
 

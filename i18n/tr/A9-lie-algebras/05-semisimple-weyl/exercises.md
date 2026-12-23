@@ -100,7 +100,7 @@ Bu, $\mathfrak{sl}_2(\mathbb{C})$ için, ilk cebirsel ispatın fikridir. Kısım
 ::: exercise exr:ssla-weyl-su2 {level=4 source=weyl1925}
 $V$, $\mathfrak{sl}_2(\mathbb{C})$'nin bir modülü olsun. [@hall2015] kaynağından iki olguyu kullanın. $G = \operatorname{SU}(2)$'nin $V$ üzerinde, $x \in \mathfrak{su}_2$ için $\Phi(\exp x) = \exp(x_V)$ olan sürekli bir $\Phi$ temsili vardır. $G$ üzerindeki sürekli fonksiyonlar üzerinde, $F \ge 0$ için $\int F\,dg \ge 0$, $\int 1\,dg = 1$ ve $u \in G$ için $\int F(ug)\,dg = \int F(g)\,dg$ olan doğrusal bir integral vardır.
 
-1. $V$'nin, bütün $g \in G$ için $\langle \Phi(g)v, \Phi(g)w \rangle = \langle v, w \rangle$ olan bir Hermitsel iç çarpımı olduğunu gösterin.
+1. $V$'nin, $\langle \Phi(g)v, \Phi(g)w \rangle = \langle v, w \rangle$ eşitliğini bütün $g \in G$ için sağlayan bir Hermitsel iç çarpımı olduğunu gösterin.
 2. Her $x \in \mathfrak{su}_2$'nin çarpık Hermitsel bir operatörle etki ettiğini gösterin. $\mathfrak{sl}_2(\mathbb{C})$ için Weyl teoremini çıkarın.
 3. $h$'nin $V$ üzerinde köşegenleştirilebilir olduğunu ve özdeğerlerinin tam sayı olduğunu çıkarın.
 :::

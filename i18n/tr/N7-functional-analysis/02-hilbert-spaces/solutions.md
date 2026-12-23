@@ -121,7 +121,7 @@ $h = \frac13$ ile $d = 6 + \frac29 = \frac{56}{9}$ ve $e = -3 + \frac{1}{18} = -
 
 ::: solution exr:hilb-separable-converse
 1. Ortonormal bir ailenin iki vektörü arasındaki uzaklık $\sqrt2$'dir. Demek ki bu vektörlerin merkez olduğu, yarıçapı $\frac{\sqrt2}{2}$ olan açık yuvarlar ayrıktır. Sayılabilir yoğun bir $D$ kümesi her yuvarla kesişir. Her yuvarda $D$'nin bir noktasını seçmek, aileden $D$'ye birebir bir dönüşüm verir, dolayısıyla aile sayılabilirdir.
-2. $s_n' = \sqrt2 \cos n \pi x$, dolayısıyla @exr:hilb-cosine gereğince $\langle s_n, s_m \rangle = \int_0^1 2 \cos n \pi x \cos m \pi x = \delta_{nm}$ olur. Her $n$ için $\langle s_n, f \rangle = 0$ olan bir $f \in H_0^1$ alın. O zaman $f'$, $n \ge 1$ için $\cos n \pi x$'e ortogonaldir ve $\int_0^1 f' = f(1) - f(0) = 0$ olur. Demek ki $f'$, @exr:hilb-cosine alıştırmasındaki tam sisteme ortogonaldir ve $f' = 0$ olur. O zaman $f(x) = \int_0^x f' = 0$ olur.
+2. $s_n' = \sqrt2 \cos n \pi x$, dolayısıyla @exr:hilb-cosine gereğince $\langle s_n, s_m \rangle = \int_0^1 2 \cos n \pi x \cos m \pi x = \delta_{nm}$ olur. $\langle s_n, f \rangle = 0$ eşitliğini her $n$ için sağlayan bir $f \in H_0^1$ alın. O zaman $f'$, $n \ge 1$ için $\cos n \pi x$'e ortogonaldir ve $\int_0^1 f' = f(1) - f(0) = 0$ olur. Demek ki $f'$, @exr:hilb-cosine alıştırmasındaki tam sisteme ortogonaldir ve $f' = 0$ olur. O zaman $f(x) = \int_0^x f' = 0$ olur.
 :::
 
 ::: solution exr:hilb-lax-milgram-second
@@ -132,7 +132,7 @@ olur ve eşitlik ancak ve ancak $n \ge 2$ için $c_n = 0$ ise sağlanır; $u = \
 :::
 
 ::: solution exr:hilb-lax-milgram-proof
-Adım 1. Sabit bir $u$ için $v \mapsto a(u, v)$ dönüşümü doğrusal ve sınırlıdır, normu en çok $C \lVert u \rVert$'dir. @thm:hilb-riesz-frechet gereğince her $v$ için $a(u, v) = \langle A u, v \rangle$ olan tek bir $A u \in H$ vektörü vardır ve $\lVert A u \rVert \le C \lVert u \rVert$ olur. Teklik gereğince $A$ doğrusaldır. Aynı biçimde $w$, $\ell$'nin vektörü olsun, yani $\ell(v) = \langle w, v \rangle$ ve $\lVert w \rVert = \lVert \ell \rVert$ olsun. Her $v$ için $a(u, v) = \ell(v)$ denklemi $A u = w$ demektir.
+Adım 1. Sabit bir $u$ için $v \mapsto a(u, v)$ dönüşümü doğrusal ve sınırlıdır, normu en çok $C \lVert u \rVert$'dir. @thm:hilb-riesz-frechet gereğince öyle tek bir $A u \in H$ vektörü vardır ki her $v$ için $a(u, v) = \langle A u, v \rangle$ olur ve $\lVert A u \rVert \le C \lVert u \rVert$ olur. Teklik gereğince $A$ doğrusaldır. Aynı biçimde $w$, $\ell$'nin vektörü olsun, yani $\ell(v) = \langle w, v \rangle$ ve $\lVert w \rVert = \lVert \ell \rVert$ olsun. Her $v$ için $a(u, v) = \ell(v)$ denklemi $A u = w$ demektir.
 
 Adım 2. $\rho > 0$ sabitleyin ve $T u = u - \rho (A u - w)$ olsun. O zaman $T u = u$ ancak ve ancak $A u = w$ ise geçerlidir.
 

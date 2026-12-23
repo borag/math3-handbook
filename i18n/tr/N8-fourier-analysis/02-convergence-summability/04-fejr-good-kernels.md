@@ -12,7 +12,7 @@ reviewed_by: ""
 Çember üzerinde integrallenebilir fonksiyonların bir $(K_n)_{n \ge 0}$ dizisine, şu koşulları sağlıyorsa bir **yaklaşık birim** (approximate identity) ya da bir **iyi çekirdekler** (good kernels) dizisi denir:
 
 1. her $n$ için $\frac{1}{2\pi} \int_{-\pi}^{\pi} K_n(t) \, dt = 1$;
-2. her $n$ için $\frac{1}{2\pi} \int_{-\pi}^{\pi} |K_n(t)| \, dt \le A$ olacak biçimde bir $A$ sayısı vardır;
+2. öyle bir $A$ sayısı vardır ki her $n$ için $\frac{1}{2\pi} \int_{-\pi}^{\pi} |K_n(t)| \, dt \le A$ olur;
 3. her $\delta \in (0, \pi)$ için, $n \to \infty$ iken $\int_{\delta \le |t| \le \pi} |K_n(t)| \, dt \to 0$.
 
 Aynı sözler, $n \to \infty$ yerine $r \to 1$ ile, bir $(K_r)_{0 \le r < 1}$ ailesi için de kullanılır.

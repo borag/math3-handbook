@@ -16,7 +16,7 @@ Bir $U$ açık kümesinin bir [[open-cover|örtü]]sü, bir $I$ kümesiyle indis
 Bir $X$ uzayı üzerindeki bir $F$ ön demetine, her $U$ açık kümesi ve $U$'nun $U_i$ açık kümeleriyle her örtüsü için şu iki koşul sağlandığında **demet** (sheaf) denir:
 
 1. (yerellik) her $i$ için $s|_{U_i} = t|_{U_i}$ olan iki $s, t \in F(U)$ kesiti eşittir;
-2. (yapıştırma) her uyumlu $s_i \in F(U_i)$ ailesi için, her $i$'de $s|_{U_i} = s_i$ olan bir $s \in F(U)$ kesiti vardır.
+2. (yapıştırma) her uyumlu $s_i \in F(U_i)$ ailesi için, öyle bir $s \in F(U)$ kesiti vardır ki her $i$ için $s|_{U_i} = s_i$ olur.
 
 İkinci koşula **yapıştırma aksiyomu** (gluing axiom) denir. $X$ üzerindeki demetler, $\mathsf{PSh}(X)$'in $\mathsf{Sh}(X)$ tam alt kategorisini oluşturur. Bir değişmeli grup demeti, bir küme demeti olan bir değişmeli grup ön demetidir.
 :::

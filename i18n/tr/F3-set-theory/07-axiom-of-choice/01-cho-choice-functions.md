@@ -27,7 +27,7 @@ ZF üzerinde şu önermeler denktir.
 1. Boş olmayan kümelerden oluşan her kümenin bir seçim fonksiyonu vardır.
 2. Boş olmayan kümelerin her $(A_i)_{i \in I}$ ailesi için $\prod_{i \in I} A_i$ çarpımı boş değildir.
 3. Her $f \colon A \to B$ örten fonksiyonunun bir sağ tersi vardır: her $b \in B$ için $f(g(b)) = b$ olan bir $g \colon B \to A$ fonksiyonu.
-4. İkişer ikişer ayrık, boş olmayan kümelerden oluşan her $\mathcal{F}$ kümesi için, her $X \in \mathcal{F}$ için $S \cap X$ kümesinin tek bir elemanı olacak şekilde bir $S$ kümesi vardır.
+4. İkişer ikişer ayrık, boş olmayan kümelerden oluşan her $\mathcal{F}$ kümesi için, öyle bir $S$ kümesi vardır ki her $X \in \mathcal{F}$ için $S \cap X$ kümesinin tek bir elemanı olur.
 :::
 
 ::: proof

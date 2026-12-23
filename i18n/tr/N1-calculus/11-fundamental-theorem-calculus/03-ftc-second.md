@@ -34,7 +34,7 @@ $f(x) = x^2 - 1$ fonksiyonunun $[-2, 2]$ üzerindeki $F(x) + C$ ters türevleri;
 :::
 
 ::: proposition prop:antiderivatives-differ-by-constant (Ters türevler bir sabit kadar farklıdır)
-$G$ ve $H$, bir $I$ aralığında aynı $f$ fonksiyonunun ters türevleri olsun. O zaman her $x \in I$ için $G(x) = H(x) + C$ olacak şekilde bir $C$ sabiti vardır.
+$G$ ve $H$, bir $I$ aralığında aynı $f$ fonksiyonunun ters türevleri olsun. O zaman öyle bir $C$ sabiti vardır ki her $x \in I$ için $G(x) = H(x) + C$ olur.
 :::
 
 ::: proof

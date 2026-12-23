@@ -9,7 +9,7 @@ reviewed_by: ""
 $\Delta_2$ kümelerinin ikinci bir betimlemesi kâhine ihtiyaç duymaz: bir program tahmin yürütür ve fikrini yalnızca sonlu sayıda kez değiştirir.
 
 ::: definition def:ahier-limit-computable (Limitte hesaplanabilir)
-Bir $f \colon \mathbb{N} \to \mathbb{N}$ tam fonksiyonuna, her $x$ için $f(x) = \lim_{s \to \infty} g(x, s)$ olacak biçimde tam hesaplanabilir bir $g \colon \mathbb{N}^2 \to \mathbb{N}$ varsa **limitte hesaplanabilir** (limit computable) denir. Gösterge fonksiyonu limitte hesaplanabilir olan kümeye de limitte hesaplanabilir denir.
+Bir $f \colon \mathbb{N} \to \mathbb{N}$ tam fonksiyonuna, $f(x) = \lim_{s \to \infty} g(x, s)$ eşitliğini her $x$ için sağlayan tam hesaplanabilir bir $g \colon \mathbb{N}^2 \to \mathbb{N}$ varsa **limitte hesaplanabilir** (limit computable) denir. Gösterge fonksiyonu limitte hesaplanabilir olan kümeye de limitte hesaplanabilir denir.
 :::
 
 Durma kümesi limitte hesaplanabilirdir. $P_e$ programı $e$ girdisinde $s$ adım içinde duruyorsa $g(e, s) = 1$, aksi hâlde $g(e, s) = 0$ olsun. Tahmin en çok bir kez değişir ve limiti $\chi_K(e)$ olur.

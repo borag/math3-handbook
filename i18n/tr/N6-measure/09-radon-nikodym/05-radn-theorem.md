@@ -37,7 +37,7 @@ eşitliği sağlanır. Böyle iki fonksiyon $\mu$-hemen her yerde eşittir. $\nu
 ::: proof
 Önce $\mu$ ve $\nu$ sonlu olsun ve $\rho = \mu + \nu$ alın. $f \in L^2(\rho)$ için Hölder eşitsizliği (@thm:lsp-holder) şunu verir:
 $$ \Big| \int f \, d\nu \Big| \le \int |f| \, d\rho \le \rho(X)^{1/2} \Big( \int f^2 \, d\rho \Big)^{1/2} . $$
-$\rho$-sıfır olan her küme $\nu$-sıfırdır, bu yüzden $\Lambda f = \int f \, d\nu$, $L^2(\rho)$ üzerinde sınırlı bir doğrusal fonksiyoneldir. @prop:lsp-l2-functional gereğince her $f \in L^2(\rho)$ için $\int f \, d\nu = \int f h \, d\rho$ olacak şekilde bir $h \in L^2(\rho)$ vardır. $f = \mathbf{1}_A$ için bu, $0 \le \nu(A) = \int_A h \, d\rho \le \rho(A)$ demektir. $A = \{h < 0\}$ ve $A = \{h > 1\}$ alınca bu kümelerin $\rho$-sıfır olduğunu görürüz, dolayısıyla $0 \le h \le 1$ alabiliriz. $\rho = \mu + \nu$ olduğundan
+$\rho$-sıfır olan her küme $\nu$-sıfırdır, bu yüzden $\Lambda f = \int f \, d\nu$, $L^2(\rho)$ üzerinde sınırlı bir doğrusal fonksiyoneldir. @prop:lsp-l2-functional gereğince öyle bir $h \in L^2(\rho)$ vardır ki her $f \in L^2(\rho)$ için $\int f \, d\nu = \int f h \, d\rho$ olur. $f = \mathbf{1}_A$ için bu, $0 \le \nu(A) = \int_A h \, d\rho \le \rho(A)$ demektir. $A = \{h < 0\}$ ve $A = \{h > 1\}$ alınca bu kümelerin $\rho$-sıfır olduğunu görürüz, dolayısıyla $0 \le h \le 1$ alabiliriz. $\rho = \mu + \nu$ olduğundan
 $$ \int f (1 - h) \, d\nu = \int f h \, d\mu . $$ {#eq:radn-von-neumann}
 Bu, sınırlı ölçülebilir $f \ge 0$ için geçerlidir. @thm:mct-monotone teoremini $\min(f, j)$ fonksiyonlarına uygulayınca eşitlik her ölçülebilir $f \ge 0$ için de geçerli olur.
 

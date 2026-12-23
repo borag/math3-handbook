@@ -73,7 +73,7 @@ $C \subseteq \mathbb{P}^3$ burulmuş kübiğinin iki kuadratik formun ortak sıf
 ::: exercise exr:vdim-lang-weil {level=4 source=langweil1954}
 $k$, $\mathbb{F}_q$'nun bir cebirsel kapanışı ve $X \subseteq \mathbb{A}^n$, katsayıları $\mathbb{F}_q$ içinde olan polinomların, boş olmayan ve boyutu $r$ olan bir sıfır kümesi olsun.
 
-1. Bütün $m \ge 1$ için $\lvert X(\mathbb{F}_{q^m}) \rvert \le c\, q^{mr}$ olan bir $c$ sabitinin bulunduğunu ispatlayın.
+1. $\lvert X(\mathbb{F}_{q^m}) \rvert \le c\, q^{mr}$ eşitsizliğini bütün $m \ge 1$ için sağlayan bir $c$ sabitinin bulunduğunu ispatlayın.
 2. $X$'in her bileşeninin, katsayıları $\mathbb{F}_q$ içinde olan polinomların sıfır kümesi olduğunu ve tam olarak $l$ bileşenin boyutunun $r$ olduğunu varsayın. Lang ve Weil'in @eq:vdim-lang-weil teoremini, ispatlamadan, kullanarak bir $c'$ sabiti için $\lvert R_m \rvert \le c'\, q^{m(r - 1/2)}$ olmak üzere $\lvert X(\mathbb{F}_{q^m}) \rvert = l\,q^{mr} + R_m$ olduğunu gösterin.
 3. $q = 3$ ve $X = V(x^2 + y^2) \subseteq \mathbb{A}^2$ olsun. Her $m$ için $\lvert X(\mathbb{F}_{3^m}) \rvert$'yi bulun. $x^2 + y^2$, $\mathbb{F}_3$ üzerinde indirgenemez olduğu hâlde, @eq:vdim-lang-weil eşitsizliğinin hangi varsayımı sağlanmaz?
 :::

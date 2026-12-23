@@ -50,7 +50,7 @@ $(s, t]$'de büyüklüğü en çok $1$ olan sıçramaların sayısının dağıl
 Bir Lévy sürecinde bulunabileceklerin hepsi bir sürüklenme, bir Brown parçası ve sıçramalardır. Sıçramalar bir Poisson sürecinin noktalarıdır ve küçük sıçramaların sonlu bir toplamı olmadığında bir düzeltme gerekir.
 
 ::: proposition prop:ppp-levy-khintchine (Lévy-Khintchine formülü)
-$(X_t)$ bir Lévy süreci olsun. Bütün $t \ge 0$ ve gerçel $u$ için $\mathbb{E}[e^{iuX_t}] = e^{t \psi(u)}$ olacak biçimde biricik bir $b \in \mathbb{R}$, biricik bir $\sigma^2 \ge 0$ ve $\mathbb{R}$ üzerinde $\nu(\{0\}) = 0$ ile $\int \min(y^2, 1) \, \nu(dy) < \infty$ sağlayan biricik bir $\nu$ ölçüsü vardır; burada
+$(X_t)$ bir Lévy süreci olsun. $\mathbb{E}[e^{iuX_t}] = e^{t \psi(u)}$ eşitliğini bütün $t \ge 0$ ve gerçek $u$ için sağlayan biricik bir $b \in \mathbb{R}$, biricik bir $\sigma^2 \ge 0$ ve $\mathbb{R}$ üzerinde $\nu(\{0\}) = 0$ ile $\int \min(y^2, 1) \, \nu(dy) < \infty$ sağlayan biricik bir $\nu$ ölçüsü vardır; burada
 $$ \psi(u) = ibu - \frac{\sigma^2 u^2}{2} + \int \big(e^{iuy} - 1 - iuy \, \mathbf{1}\{\lvert y \rvert \le 1\}\big) \, \nu(dy) . $$ {#eq:ppp-levy-khintchine}
 Tersine, böyle her $(b, \sigma^2, \nu)$ üçlüsü bir Lévy sürecine aittir.
 :::

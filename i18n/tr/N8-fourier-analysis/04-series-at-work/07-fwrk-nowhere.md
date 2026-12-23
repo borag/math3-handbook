@@ -62,7 +62,7 @@ $g$'nin $\theta_0$'da türevi olduğunu varsayalım. $s_n = \sum_{k=0}^{n} a^k \
 $$ T_{b^n - 1} * g = s_n . $$
 Şimdi @prop:fwrk-vallee-poussin, $N + 1 = b^n$ ile, şu koşulları sağlayan bir $C$ sabiti verir:
 $$ |s_n(\theta_0) - g(\theta_0)| \le C \, \frac{\log(b^n + 1)}{b^n} , \qquad |s_n'(\theta_0)| \le C \log(b^n + 1) . $$
-$n \ge 1$ için $\log(b^n + 1) \le n \log(2b)$ olduğundan, bütün $n \ge 1$ için $|s_n(\theta_0) - g(\theta_0)| \le C_1 n b^{-n}$ ve $|s_n'(\theta_0)| \le C_1 n$ olan bir $C_1$ sabiti vardır. Ardışık iki kısmi toplamın farkı tek bir terimdir:
+$n \ge 1$ için $\log(b^n + 1) \le n \log(2b)$ olduğundan, öyle bir $C_1$ sabiti vardır ki bütün $n \ge 1$ için $|s_n(\theta_0) - g(\theta_0)| \le C_1 n b^{-n}$ ve $|s_n'(\theta_0)| \le C_1 n$ olur. Ardışık iki kısmi toplamın farkı tek bir terimdir:
 $$ a^n \cos(b^n \theta_0) = s_n(\theta_0) - s_{n-1}(\theta_0) , \qquad -(ab)^n \sin(b^n \theta_0) = s_n'(\theta_0) - s_{n-1}'(\theta_0) . $$
 $n \ge 2$ için birincisi $a^n |\cos(b^n \theta_0)| \le C_1 (n + b(n - 1)) b^{-n}$, dolayısıyla $|\cos(b^n \theta_0)| \le C_1 (1 + b) n (ab)^{-n}$ verir. İkincisi $|\sin(b^n \theta_0)| \le 2 C_1 n (ab)^{-n}$ verir. $ab > 1$ olduğundan $n \to \infty$ iken ikisi de $0$'a yakınsar ve bu, $\cos^2 + \sin^2 = 1$ ile çelişir.
 :::

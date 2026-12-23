@@ -76,7 +76,7 @@ Demek ki $C[0, 1]$, $\ell^1$ ve $c_0$ uzaylarının kapalı sınırlı kümeleri
 ::: check chk:nsp-finite-dim
 1. $\mathbb{R}^3$ üzerinde $a \lVert x \rVert_1 \le \lVert x \rVert_\infty \le b \lVert x \rVert_1$ koşulunu sağlayan en iyi $a$ ve $b$ sabitlerini bulun.
 2. $V$, $[0, 1]$ üzerinde derecesi en çok $2$ olan polinomlar olsun. $p \mapsto p'$ dönüşümü, sup normuyla $V$ üzerinde sınırlı mıdır?
-3. $\ell^\infty$ içinde $Y$, $x_1 = 0$ olan dizilerin alt uzayı olsun. Bütün $y \in Y$ için $\lVert x - y \rVert_\infty \ge 1$ olan bir $x$ birim vektörü bulun.
+3. $\ell^\infty$ içinde $Y$, $x_1 = 0$ olan dizilerin alt uzayı olsun. $\lVert x - y \rVert_\infty \ge 1$ eşitsizliğini bütün $y \in Y$ için sağlayan bir $x$ birim vektörü bulun.
 :::
 
 ## R^n üzerindeki normlar ve matrisler {#sec:nsp-link-n2 link=N2,A1}

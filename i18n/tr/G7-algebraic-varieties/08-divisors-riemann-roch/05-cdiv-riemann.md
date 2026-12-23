@@ -25,12 +25,12 @@ Kural 1, $l(0) = 1$'dir. Denk bölenlerin derecesi ve $l$ değeri aynıdır. Kur
 ::: theorem thm:cdiv-riemann (Riemann teoremi) {lean="none: Mathlib has no finiteness of l(D) and no bound by the degree, which Riemann's theorem needs"}
 $C$ pürüzsüz bir projektif eğri olsun.
 
-1. $C$ üzerindeki her $D$ böleni için $l(D) \ge \deg D + 1 - g$ olacak biçimde en küçük bir $g \ge 0$ tam sayısı vardır.
+1. $l(D) \ge \deg D + 1 - g$ eşitsizliğini $C$ üzerindeki her $D$ böleni için sağlayan en küçük bir $g \ge 0$ tam sayısı vardır.
 2. $\deg D \ge N$ olan her $D$ böleni için $l(D) = \deg D + 1 - g$ olacak biçimde bir $N$ tam sayısı vardır.
 :::
 
 ::: proof
-*Adım 1. Tek bir bölen ailesi.* $x \in k(C)$ sabit olmasın ve $n = [k(C) : k(x)]$ olsun. $P$, $x$'in kutuplarının böleni, yani $P = x^*[\infty]$ olsun. Derecesi $n$'dir (@cor:cdiv-degree-zero). $k(C)$'nin $k(x)$ üzerinde bir $w_1, \dots, w_n$ tabanını seçin. $w_j$'nin, $x(p) = a \ne \infty$ olan bir $p$ noktasında kutbu varsa $w_j$'yi $x - a$'nın bir kuvvetiyle çarpar ve bu kutbu kaldırırız. $x - a$ çarpanının kutupları yalnızca $P$'nin noktalarındadır. Sonlu sayıda adımdan sonra her $w_j$'nin kutupları yalnızca $P$'nin noktalarındadır ve $w_j$'ler hâlâ bir tabandır. Demek ki bütün $j$'ler için $w_j \in L(m_0P)$ olan bir $m_0 \ge 0$ vardır. $m \ge m_0$ için $L(mP)$ uzayı şu fonksiyonları içerir:
+*Adım 1. Tek bir bölen ailesi.* $x \in k(C)$ sabit olmasın ve $n = [k(C) : k(x)]$ olsun. $P$, $x$'in kutuplarının böleni, yani $P = x^*[\infty]$ olsun. Derecesi $n$'dir (@cor:cdiv-degree-zero). $k(C)$'nin $k(x)$ üzerinde bir $w_1, \dots, w_n$ tabanını seçin. $w_j$'nin, $x(p) = a \ne \infty$ olan bir $p$ noktasında kutbu varsa $w_j$'yi $x - a$'nın bir kuvvetiyle çarpar ve bu kutbu kaldırırız. $x - a$ çarpanının kutupları yalnızca $P$'nin noktalarındadır. Sonlu sayıda adımdan sonra her $w_j$'nin kutupları yalnızca $P$'nin noktalarındadır ve $w_j$'ler hâlâ bir tabandır. Demek ki öyle bir $m_0 \ge 0$ vardır ki bütün $j$'ler için $w_j \in L(m_0P)$ olur. $m \ge m_0$ için $L(mP)$ uzayı şu fonksiyonları içerir:
 $$ x^iw_j \qquad \text{burada } 0 \le i \le m - m_0 , \ 1 \le j \le n . $$ {#eq:cdiv-riemann-basis}
 Bunlar $k$ üzerinde doğrusal bağımsızdır. Demek ki $l(mP) \ge n(m - m_0 + 1)$'dir ve
 $$ s(mP) \le nm + 1 - n(m - m_0 + 1) = n(m_0 - 1) + 1 . $$ {#eq:cdiv-riemann-bound}

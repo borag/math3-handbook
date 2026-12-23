@@ -15,7 +15,7 @@ Bu kısımda ve sonraki kısımda, işe yaradığında $\mathbb{R}^2$ ile $\math
 $S^1$ üzerindeki bir noktanın açısı yalnızca $2\pi$'nin katları farkıyla belirlidir. Parçalı pürüzsüz eğriler için N2'deki @thm:winding-integer ispatı sürekli bir açıyı açı alanının eğrisel integrali olarak kurar. Biz bunu sürekli eğriler için istiyoruz ve ispat daha kısadır.
 
 ::: lemma lem:phpl-lift (Sürekli bir açı)
-$u \colon [0, 1] \to S^1$ sürekli olsun ve $\theta_0$, $u(0) = (\cos\theta_0, \sin\theta_0)$ olan bir sayı olsun. Her $s$ için $u(s) = (\cos\theta(s), \sin\theta(s))$ ve $\theta(0) = \theta_0$ olan tek bir sürekli $\theta \colon [0, 1] \to \mathbb{R}$ vardır.
+$u \colon [0, 1] \to S^1$ sürekli olsun ve $\theta_0$, $u(0) = (\cos\theta_0, \sin\theta_0)$ olan bir sayı olsun. Öyle tek bir sürekli $\theta \colon [0, 1] \to \mathbb{R}$ vardır ki $\theta(0) = \theta_0$ ve her $s$ için $u(s) = (\cos\theta(s), \sin\theta(s))$ olur.
 :::
 
 ::: proof

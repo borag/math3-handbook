@@ -113,7 +113,7 @@ Sonra listedeki her fonksiyonun kendinden öncekinden daha hızlı büyüdüğü
 :::
 
 ::: exercise exr:asy-master-all-n {level=2}
-@cor:asy-master-all-n sonucunu ispatlayın. $g$, sonucun fonksiyonu olsun ve $n \ge b$ için $g(bn) \le M g(n)$ olacak şekilde bir $M$ sabiti bulun. Sonra $b^k \le n < b^{k+1}$ olmak üzere $T(n)$'i $T(b^k)$ ve $T(b^{k+1})$ ile karşılaştırın.
+@cor:asy-master-all-n sonucunu ispatlayın. $g$, sonucun fonksiyonu olsun ve $g(bn) \le M g(n)$ eşitsizliğini bütün $n \ge b$ için sağlayan bir $M$ sabiti bulun. Sonra $b^k \le n < b^{k+1}$ olmak üzere $T(n)$'i $T(b^k)$ ve $T(b^{k+1})$ ile karşılaştırın.
 :::
 
 ::: exercise exr:asy-dijkstra-invariant {level=2}

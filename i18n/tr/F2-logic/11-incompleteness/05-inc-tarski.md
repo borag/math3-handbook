@@ -11,7 +11,7 @@ $$ \mathrm{Tr} = \{ \ulcorner \sigma \urcorner : \sigma \text{ bir } \mathcal{L}
 Soru, $\mathrm{Tr}$ kümesinin $\mathfrak{N}$ içinde tanımlanabilir bir küme olup olmadığıdır (@def:dfn-definable).
 
 ::: theorem thm:inc-tarski (Tarski teoremi)
-$\mathrm{Tr}$ kümesi $\mathfrak{N}$ içinde tanımlanamaz: her $n$ için $\mathfrak{N} \models \mathrm{True}[n]$ ancak ve ancak $n \in \mathrm{Tr}$ ise geçerli olacak şekilde bir $\mathrm{True}(y)$ $\mathcal{L}_A$ formülü yoktur.
+$\mathrm{Tr}$ kümesi $\mathfrak{N}$ içinde tanımlanamaz: “$\mathfrak{N} \models \mathrm{True}[n]$ ancak ve ancak $n \in \mathrm{Tr}$ ise geçerlidir” koşulunu bütün $n$ için birden sağlayan bir $\mathrm{True}(y)$ $\mathcal{L}_A$ formülü yoktur.
 :::
 
 ::: proof

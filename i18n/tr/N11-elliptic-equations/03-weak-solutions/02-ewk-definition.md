@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: definition def:ewk-elliptic (Diverjans biçiminde düzgün eliptik operatörler)
 $A \colon U \to \mathbb{R}^{n \times n}$, $b \colon U \to \mathbb{R}^n$ ve $c \colon U \to \mathbb{R}$ ölçülebilir ve sınırlı olsun. Şu operatör, $A$, $b$, $c$ katsayılarıyla **diverjans biçimi**ndedir (divergence form):
 $$ Lu = -\operatorname{div}(A \nabla u) + b \cdot \nabla u + c u $$ {#eq:ewk-operator}
-Hemen her $x \in U$ ve her $\xi \in \mathbb{R}^n$ için şunları sağlayan $0 < a_0 \le a_1$ sabitleri varsa bu operatöre **düzgün eliptik** (uniformly elliptic) denir:
+Şunları hemen her $x \in U$ ve her $\xi \in \mathbb{R}^n$ için sağlayan $0 < a_0 \le a_1$ sabitleri varsa bu operatöre **düzgün eliptik** (uniformly elliptic) denir:
 $$ A(x) \xi \cdot \xi \ge a_0 |\xi|^2 , \qquad |A(x) \xi| \le a_1 |\xi| . $$ {#eq:ewk-elliptic}
 :::
 

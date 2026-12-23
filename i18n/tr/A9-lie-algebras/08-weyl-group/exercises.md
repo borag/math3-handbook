@@ -34,7 +34,7 @@ Bu, @prop:wgrp-finite için ikinci bir ispattır. $w \in W$ olsun.
 :::
 
 ::: exercise exr:wgrp-simple-permutes {level=2}
-@lem:wgrp-simple-permutes lemmasını odalarla ispatlayın. Her $\beta \neq \alpha_i$ pozitif kökü için $(\gamma, \beta) > \langle\gamma, \alpha_i\rangle\,\lvert(\alpha_i, \beta)\rvert$ olan bir $\gamma \in C$ olduğunu gösterin. $\beta \in \Phi^+$ için $(s_i\gamma, \beta)$'nın işaretlerini bulun.
+@lem:wgrp-simple-permutes lemmasını odalarla ispatlayın. $(\gamma, \beta) > \langle\gamma, \alpha_i\rangle\,\lvert(\alpha_i, \beta)\rvert$ eşitsizliğini her $\beta \neq \alpha_i$ pozitif kökü için sağlayan bir $\gamma \in C$ olduğunu gösterin. $\beta \in \Phi^+$ için $(s_i\gamma, \beta)$'nın işaretlerini bulun.
 :::
 
 ::: exercise exr:wgrp-length-inversions {level=2}
@@ -84,7 +84,7 @@ example (ι R M N : Type*) [CommRing R] [AddCommGroup M] [Module R M]
 Bu, @thm:wgrp-generated teoreminin, @prop:rsys-add-simple olmadan bir ispatıdır. $W'$, $s_1, \dots, s_\ell$'nin ürettiği grup ve $\beta \in \Phi$ olsun.
 
 1. Her düzenli $\gamma'$ için $w\gamma' \in C$ olan bir $w \in W'$ olduğunu gösterin.
-2. Bütün $\delta \neq \pm\beta$ kökleri için $0 < (\gamma', \beta) < \lvert(\gamma', \delta)\rvert$ olan düzenli bir $\gamma'$ olduğunu gösterin.
+2. $0 < (\gamma', \beta) < \lvert(\gamma', \delta)\rvert$ eşitsizliğini bütün $\delta \neq \pm\beta$ kökleri için sağlayan düzenli bir $\gamma'$ olduğunu gösterin.
 3. $w\gamma' \in C$ olan $w \in W'$ alın ve $w\beta \in \Delta$ olduğunu gösterin. $W' = W$ sonucunu çıkarın.
 :::
 

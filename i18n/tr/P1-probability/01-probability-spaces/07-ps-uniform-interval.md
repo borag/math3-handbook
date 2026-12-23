@@ -28,7 +28,7 @@ Bu olasılıkla seçilen bir $\omega$ noktasına $[0, 1]$ aralığında düzgün
 Tanım, henüz kurmadığımız bir şeyi ister. Yalnızca aralıkların üzerindeki değerleri belirler ve bir Borel kümesi, aralıkların bir birleşiminden çok daha karmaşık olabilir. Böyle bir ölçü var mıdır ve tek midir? İki sorunun cevabı da evettir.
 
 ::: theorem thm:uniform-interval-exists (Düzgün olasılığın varlığı)
-$0 \le c \le d \le 1$ olan her $c, d$ için $\mathbb{P}([c, d]) = d - c$ koşulunu sağlayan, $([0, 1], \mathcal{B}([0, 1]))$ üzerinde tek bir $\mathbb{P}$ olasılık ölçüsü vardır.
+$\mathbb{P}([c, d]) = d - c$ koşulunu $0 \le c \le d \le 1$ olan her $c, d$ için sağlayan, $([0, 1], \mathcal{B}([0, 1]))$ üzerinde tek bir $\mathbb{P}$ olasılık ölçüsü vardır.
 :::
 
 ::: lean thm:uniform-interval-exists

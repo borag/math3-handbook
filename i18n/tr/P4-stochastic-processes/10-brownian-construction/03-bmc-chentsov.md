@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bir süreci dyadik anlarda bildiğimizi varsayın. Oradaki yolu düzgün sürekliyse bütün anlar üzerinde sürekli bir yola genişler. Dolayısıyla soru, dyadik ızgaralardaki adımların, bütün ızgaralar için birden, yeterince hızlı küçülüp küçülmediğidir. Buna artımların momentleri üzerindeki bir sınır karar verir.
 
-N3'ten anımsayın: bir $A \subseteq \mathbb{R}$ kümesi üzerindeki bir $f$ fonksiyonu, bütün $s, t \in A$ için $\lvert f(t) - f(s) \rvert \le L \lvert t - s \rvert^\gamma$ olan bir $L$ varsa $\gamma > 0$ mertebesinden Hölder süreklidir. Sınırlı bir küme üzerinde daha büyük bir $\gamma$ daha güçlü bir istektir. N3, $\gamma \le 1$ alır. Biz $\gamma > 1$'e de izin veririz, ama o zaman bir aralık üzerinde bu özellik yalnızca sabit fonksiyonlarda vardır.
+N3'ten anımsayın: bir $A \subseteq \mathbb{R}$ kümesi üzerindeki bir $f$ fonksiyonu, $\lvert f(t) - f(s) \rvert \le L \lvert t - s \rvert^\gamma$ eşitsizliğini bütün $s, t \in A$ için sağlayan bir $L$ varsa $\gamma > 0$ mertebesinden Hölder süreklidir. Sınırlı bir küme üzerinde daha büyük bir $\gamma$ daha güçlü bir istektir. N3, $\gamma \le 1$ alır. Biz $\gamma > 1$'e de izin veririz, ama o zaman bir aralık üzerinde bu özellik yalnızca sabit fonksiyonlarda vardır.
 
 ::: theorem thm:bmc-kolmogorov-chentsov (Kolmogorov-Chentsov teoremi)
 $(X_t)_{t \ge 0}$ gerçek bir süreç olsun. Öyle $\alpha, \beta > 0$ ve her $T > 0$ için öyle bir $C_T$ sabiti olduğunu varsayın ki

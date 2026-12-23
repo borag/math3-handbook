@@ -20,7 +20,7 @@ Demek ki tipin $\tau$ olması, tipin en çok $\tau$ olması demektir. $e^{i\tau 
 $f \in L^2(\mathbb{R})$ ve $M \ge 0$ olsun. Aşağıdakiler denktir.
 
 1. $|\xi| > M$ olan hemen her $\xi$ için $\hat f(\xi) = 0$'dır.
-2. Hemen her $x \in \mathbb{R}$ için $f(x) = F(x)$ olan, üstel tipi $2\pi M$ olan bir $F$ tam fonksiyonu vardır.
+2. $f(x) = F(x)$ eşitliğini hemen her $x \in \mathbb{R}$ için sağlayan, üstel tipi $2\pi M$ olan bir $F$ tam fonksiyonu vardır.
 
 Bu durumda bütün gerçek $x, y$'ler için $|F(x + iy)| \le \sqrt{2M} \, \lVert f \rVert \, e^{2\pi M |y|}$ olur.
 :::

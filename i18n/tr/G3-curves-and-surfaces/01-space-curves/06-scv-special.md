@@ -48,7 +48,7 @@ Yarıçapı $2$ olan küre üzerinde Viviani eğrisi. $t = 1.2$ noktasından $\r
 ## Genel helisler
 
 ::: definition def:scv-generalized-helix (Genel helis)
-Her noktada $\mathbf{T} \cdot \mathbf{u} = c$ olacak şekilde bir $\mathbf{u}$ birim vektörü ve bir $c$ sabiti varsa eğriye **genel helis** (generalized helix) denir: teğet, sabit bir yönle sabit açı yapar.
+$\mathbf{T} \cdot \mathbf{u} = c$ eşitliğini bütün noktalarda birden sağlayan bir $\mathbf{u}$ birim vektörü ve bir $c$ sabiti varsa eğriye **genel helis** (generalized helix) denir: teğet, sabit bir yönle sabit açı yapar.
 :::
 
 ::: lean def:scv-generalized-helix

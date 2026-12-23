@@ -87,7 +87,7 @@ Bu, @thm:ajac-abel teoremindeki gerekliğin ikinci bir ispatıdır. $f$, $\opera
 
 1. $u = f/\psi$'nin sıfırı olmayan pürüzsüz bir fonksiyona genişlediğini ve $du/u$'nun, bütün periyotları $2 \pi i \mathbb{Z}$'de olan kapalı bir form olduğunu gösterin.
 2. $\omega \in \Omega(X)$ için $\int_X \frac{du}{u} \wedge \omega = - 2 \pi i \sum_k \int_{\gamma_k} \omega$ olduğunu gösterin.
-3. Bütün $\omega \in \Omega(X)$ için $\int_X \frac{du}{u} \wedge \omega = 2 \pi i \int_c \omega$ olan bir $c \in H_1(X, \mathbb{Z})$ sınıfının bulunduğunu gösterin. Sonuca varın.
+3. $\int_X \frac{du}{u} \wedge \omega = 2 \pi i \int_c \omega$ eşitliğini bütün $\omega \in \Omega(X)$ için sağlayan bir $c \in H_1(X, \mathbb{Z})$ sınıfının bulunduğunu gösterin. Sonuca varın.
 :::
 
 ::: exercise exr:ajac-inversion-two {level=3}

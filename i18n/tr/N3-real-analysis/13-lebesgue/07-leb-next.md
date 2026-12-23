@@ -16,7 +16,7 @@ $$ \int_a^b f = \lim_{n \to \infty} \int_a^b f_n . $$
 :::
 
 ::: theorem thm:leb-dominated-convergence (Baskın yakınsaklık)
-$f_n$, $[a, b]$ üzerinde Lebesgue integrallenebilir fonksiyonlar olsun ve hemen her yerde $f_n \to f$ olsun. Her $n$ için hemen her yerde $|f_n| \le g$ olacak şekilde Lebesgue integrallenebilir bir $g$ fonksiyonu olduğunu varsayın. O zaman $f$ Lebesgue integrallenebilirdir ve şu eşitlik geçerlidir:
+$f_n$, $[a, b]$ üzerinde Lebesgue integrallenebilir fonksiyonlar olsun ve hemen her yerde $f_n \to f$ olsun. “hemen her yerde $|f_n| \le g$” koşulunu her $n$ için sağlayan, Lebesgue integrallenebilir bir $g$ fonksiyonu olduğunu varsayın. O zaman $f$ Lebesgue integrallenebilirdir ve şu eşitlik geçerlidir:
 $$ \int_a^b f = \lim_{n \to \infty} \int_a^b f_n . $$
 :::
 
@@ -60,6 +60,6 @@ $[0, 1]$ üzerindeki fonksiyon sınıfları: sürekli fonksiyonlar, Riemann inte
 
 ::: check chk:leb-next
 1. İntegrali hesaplamadan $\lim_{n \to \infty} \int_0^1 x^n \, dx$ değerini bulmak için @thm:leb-dominated-convergence teoremini kullanın.
-2. $f_n = n \mathbf 1_{(0, 1/n)}$ dizisi için her $n$'de $|f_n| \le g$ olan integrallenebilir bir $g$ fonksiyonu neden yoktur?
+2. $f_n = n \mathbf 1_{(0, 1/n)}$ dizisi için $|f_n| \le g$ eşitsizliğini her $n$ için sağlayan integrallenebilir bir $g$ fonksiyonu neden yoktur?
 3. $[0, 1]$ içindeki irrasyonel sayılar kümesinin $\lambda$ değeri nedir?
 :::

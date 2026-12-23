@@ -17,7 +17,7 @@ burada $L \colon \mathbb{R}^n \to \mathbb{R}$ kaybı, etiketler ya da yanıtlar 
 ::: theorem thm:krn-representer (Temsilci teoremi)
 $S$, $\mathcal{H}$ içinde $k(\cdot, x_1), \dots, k(\cdot, x_n)$'nin gerdiği uzay olsun.
 
-1. Her $f \in \mathcal{H}$ için, her $i$ için $f_S(x_i) = f(x_i)$ ve $J(f_S) \le J(f)$ olan bir $f_S \in S$ vardır. Dolayısıyla $J$'nin bir minimum noktası varsa $f = \sum_{i = 1}^n \alpha_i k(\cdot, x_i)$ biçiminde bir minimum noktası da vardır.
+1. Her $f \in \mathcal{H}$ için, öyle bir $f_S \in S$ vardır ki her $i$ için $f_S(x_i) = f(x_i)$ ve $J(f_S) \le J(f)$ olur. Dolayısıyla $J$'nin bir minimum noktası varsa $f = \sum_{i = 1}^n \alpha_i k(\cdot, x_i)$ biçiminde bir minimum noktası da vardır.
 2. $\Omega$ kesin artansa $J$'nin her minimum noktası $S$ içindedir.
 
 İki madde de, kayıp $L(f(x_1) + \beta, \dots, f(x_n) + \beta)$ olduğunda ve minimum $f$ ile bir $\beta \in \mathbb{R}$ sabit terimi üzerinden alındığında da geçerlidir.

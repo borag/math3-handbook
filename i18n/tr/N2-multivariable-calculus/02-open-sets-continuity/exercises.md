@@ -102,7 +102,7 @@ $F \subseteq \mathbb{R}^n$ kapalı ve boş olmayan bir küme olsun ve $d_F(\math
 1. $|d_F(\mathbf{x}) - d_F(\mathbf{z})| \le \lVert \mathbf{x} - \mathbf{z} \rVert$ olduğunu, dolayısıyla $d_F$ fonksiyonunun düzgün sürekli olduğunu ispatlayın.
 2. İnfimuma ulaşıldığını ispatlayın: $\lVert \mathbf{x} - \mathbf{y} \rVert = d_F(\mathbf{x})$ olacak biçimde bir $\mathbf{y} \in F$ vardır.
 3. Ancak ve ancak $\mathbf{x} \in F$ ise $d_F(\mathbf{x}) = 0$ olduğunu ispatlayın.
-4. $K$ kompakt, $F$ kapalı ve $K \cap F$ boş olsun. Her $\mathbf{x} \in K$ ve $\mathbf{y} \in F$ için $\lVert \mathbf{x} - \mathbf{y} \rVert \ge \delta$ olacak biçimde bir $\delta > 0$ bulunduğunu ispatlayın. Bunun iki ayrık kapalı küme için bozulabileceğini gösterin.
+4. $K$ kompakt, $F$ kapalı ve $K \cap F$ boş olsun. $\lVert \mathbf{x} - \mathbf{y} \rVert \ge \delta$ eşitsizliğini her $\mathbf{x} \in K$ ve $\mathbf{y} \in F$ için sağlayan bir $\delta > 0$ bulunduğunu ispatlayın. Bunun iki ayrık kapalı küme için bozulabileceğini gösterin.
 :::
 
 ::: exercise exr:top-open-connected {level=3}

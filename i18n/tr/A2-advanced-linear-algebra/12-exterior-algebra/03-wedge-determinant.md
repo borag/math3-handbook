@@ -23,7 +23,7 @@ $(v_1, \dots, v_k) \mapsto T v_1 \wedge \dots \wedge T v_k$ dönüşümü $k$-do
 
 ## En üst kuvvet
 
-$\dim V = n$ olsun. @thm:wedge-basis gereğince $\Lambda^n V$ uzayının boyutu $\binom{n}{n} = 1$'dir. Bir doğrudan kendisine giden bir doğrusal dönüşüm, bir sayıyla çarpmadır. Bu yüzden $V$ üzerindeki bir $T$ operatörü için, her $\omega \in \Lambda^n V$ için $\Lambda^n T(\omega) = d\, \omega$ olacak biçimde tek bir $d$ sayısı vardır ve bu sayının tanımında hiçbir taban kullanılmaz.
+$\dim V = n$ olsun. @thm:wedge-basis gereğince $\Lambda^n V$ uzayının boyutu $\binom{n}{n} = 1$'dir. Bir doğrudan kendisine giden bir doğrusal dönüşüm, bir sayıyla çarpmadır. Bu yüzden $V$ üzerindeki bir $T$ operatörü için, $\Lambda^n T(\omega) = d\, \omega$ eşitliğini her $\omega \in \Lambda^n V$ için sağlayan tek bir $d$ sayısı vardır ve bu sayının tanımında hiçbir taban kullanılmaz.
 
 ::: theorem thm:wedge-det-top (Determinant, en üst kuvvet üzerindeki etkidir)
 $T$, boyutu $n \ge 1$ olan bir $V$ uzayı üzerinde bir operatör, $A$ da $T$'nin bir $e_1, \dots, e_n$ tabanındaki matrisi olsun. Bu durumda şu geçerlidir:

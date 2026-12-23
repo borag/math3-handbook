@@ -9,7 +9,7 @@ reviewed_by: ""
 $V \ne 0$ üzerindeki nilpotent bir $x$ operatörü tek başına, sıfırdan farklı bir vektörü sıfırlar. $m$ en küçük olmak üzere $x^m = 0$ ise $x^{m-1} u \ne 0$ olan bir $u$ seçin; o zaman $v = x^{m-1} u$ için $xv = 0$ olur. İki nilpotent operatör ortak bir vektörü sıfırlamak zorunda değildir: $\mathfrak{gl}_2$'deki $E_{12}$ ve $E_{21}$'den birincisi yalnızca $e_1$'i, ikincisi yalnızca $e_2$'yi sıfırlar. Ama bunların $E_{11} - E_{22}$ parantezi nilpotent değildir, dolayısıyla nilpotent operatörlerden oluşan bir Lie cebirinin içinde bulunmazlar. Bulunduklarında, her cisim üzerinde ortak bir vektör vardır.
 
 ::: theorem thm:nsol-engel-common (Nilpotent operatörlerin sıfırladığı ortak bir vektör)
-$V \ne 0$, bir $k$ cismi üzerinde sonlu boyutlu bir vektör uzayı, $L$ de $\mathfrak{gl}(V)$'nin, bütün elemanları nilpotent operatörler olan bir alt cebiri olsun. O zaman $V$'de, her $x \in L$ için $xv = 0$ olan bir $v \ne 0$ vektörü vardır.
+$V \ne 0$, bir $k$ cismi üzerinde sonlu boyutlu bir vektör uzayı, $L$ de $\mathfrak{gl}(V)$'nin, bütün elemanları nilpotent operatörler olan bir alt cebiri olsun. O zaman $V$'de öyle bir $v \ne 0$ vektörü vardır ki her $x \in L$ için $xv = 0$ olur.
 :::
 
 İspat $\dim L$ üzerinden tümevarımla ilerler. Ana adımı, $L$'de koboyutu $1$ olan bir ideali, maksimal bir alt cebir olarak bulur (@fig:nsol-engel-induction).
@@ -39,7 +39,7 @@ $V = k^3$ üzerinde etki eden $L = \mathfrak{n}_3$'ü alın. $E_{23}$ ve $E_{13}
 :::
 
 ::: corollary cor:nsol-strict-triangular (Nilpotent operatörlerin aşağı indirdiği bir bayrak) {lean="none: the flag form of Engel's theorem; Mathlib states nilpotency, not a flag of subspaces"}
-$V$'nin boyutu $n \ge 1$ olsun ve $L \subseteq \mathfrak{gl}(V)$, @thm:nsol-engel-common teoremindeki gibi olsun. O zaman, her $x \in L$ ve her $i \ge 1$ için $x V_i \subseteq V_{i-1}$ olan bir $0 = V_0 \subset V_1 \subset \dots \subset V_n = V$ bayrağı (A2, @def:inv-flag) vardır. $V_i = \operatorname{span}(v_1, \dots, v_i)$ olan bir $v_1, \dots, v_n$ tabanında $L$'nin her elemanının matrisi kesin üst üçgendir. Özel olarak $L$ nilpotent bir Lie cebiridir.
+$V$'nin boyutu $n \ge 1$ olsun ve $L \subseteq \mathfrak{gl}(V)$, @thm:nsol-engel-common teoremindeki gibi olsun. O zaman, öyle bir $0 = V_0 \subset V_1 \subset \dots \subset V_n = V$ bayrağı (A2, @def:inv-flag) vardır ki her $x \in L$ ve her $i \ge 1$ için $x V_i \subseteq V_{i-1}$ olur. $V_i = \operatorname{span}(v_1, \dots, v_i)$ olan bir $v_1, \dots, v_n$ tabanında $L$'nin her elemanının matrisi kesin üst üçgendir. Özel olarak $L$ nilpotent bir Lie cebiridir.
 :::
 
 ::: proof
@@ -59,7 +59,7 @@ $L$, bir $k$ cismi üzerinde sonlu boyutlu bir Lie cebiri olsun. O zaman $L$, an
 :::
 
 ::: proof
-$L^n = 0$ ise @sec:nsol-nilpotent kısmındaki gibi bütün $x$ ve $y$ için $(\operatorname{ad} x)^n y \in L^n = 0$ olur. Karşıtı için $\dim L$ üzerinden tümevarım kullanırız. $L = 0$ ise ispatlanacak bir şey yoktur. $L \ne 0$ olsun ve her $\operatorname{ad} x$ nilpotent olsun. $\operatorname{ad} x$ dönüşümleri $\mathfrak{gl}(L)$'nin bir $\operatorname{ad} L$ alt cebirini, yani Bölüm 1'deki $\operatorname{ad}$ homomorfizmasının görüntüsünü oluşturur ve bu alt cebirin elemanları nilpotenttir. $V = L$ ile @thm:nsol-engel-common gereğince $L$'de, her $x$ için $[x, z] = 0$ olan bir $z \ne 0$ vardır. Demek ki $Z(L) \ne 0$'dır ve $L/Z(L)$'nin boyutu daha küçüktür. $x \in L$ için $L/Z(L)$ üzerindeki $\operatorname{ad}(x + Z(L))$ dönüşümünü $\operatorname{ad} x$ indükler, dolayısıyla bu dönüşüm nilpotenttir. Tümevarımla $L/Z(L)$ nilpotenttir ve @prop:nsol-center önermesinin 2. maddesi gereğince $L$ de nilpotenttir.
+$L^n = 0$ ise @sec:nsol-nilpotent kısmındaki gibi bütün $x$ ve $y$ için $(\operatorname{ad} x)^n y \in L^n = 0$ olur. Karşıtı için $\dim L$ üzerinden tümevarım kullanırız. $L = 0$ ise ispatlanacak bir şey yoktur. $L \ne 0$ olsun ve her $\operatorname{ad} x$ nilpotent olsun. $\operatorname{ad} x$ dönüşümleri $\mathfrak{gl}(L)$'nin bir $\operatorname{ad} L$ alt cebirini, yani Bölüm 1'deki $\operatorname{ad}$ homomorfizmasının görüntüsünü oluşturur ve bu alt cebirin elemanları nilpotenttir. $V = L$ ile @thm:nsol-engel-common gereğince $L$'de öyle bir $z \ne 0$ vardır ki her $x$ için $[x, z] = 0$ olur. Demek ki $Z(L) \ne 0$'dır ve $L/Z(L)$'nin boyutu daha küçüktür. $x \in L$ için $L/Z(L)$ üzerindeki $\operatorname{ad}(x + Z(L))$ dönüşümünü $\operatorname{ad} x$ indükler, dolayısıyla bu dönüşüm nilpotenttir. Tümevarımla $L/Z(L)$ nilpotenttir ve @prop:nsol-center önermesinin 2. maddesi gereğince $L$ de nilpotenttir.
 :::
 
 ::: pitfall

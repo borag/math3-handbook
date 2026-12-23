@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$f \colon \mathbb{R}^n \to \mathbb{R}$ dışbükey ve her yerde sonlu olsun, ama türevlenebilir olmayabilir. Her $x$ noktasında bir $g \in \partial f(x)$ alt gradyanı vardır (@thm:cvxf-subgradient-exists), yani her $y$ için $f(y) \ge f(x) + \langle g, y - x \rangle$ eşitsizliğini sağlayan bir vektör (@def:cvxf-subgradient). En basit yöntem, gradyanın yerine bir alt gradyan kullanır.
+$f \colon \mathbb{R}^n \to \mathbb{R}$ dışbükey ve her yerde sonlu olsun, ama türevlenebilir olmayabilir. Her $x$ noktasında bir $g \in \partial f(x)$ alt gradyanı vardır (@thm:cvxf-subgradient-exists), yani $f(y) \ge f(x) + \langle g, y - x \rangle$ eşitsizliğini her $y$ için sağlayan bir vektör (@def:cvxf-subgradient). En basit yöntem, gradyanın yerine bir alt gradyan kullanır.
 
 ## Yöntem
 

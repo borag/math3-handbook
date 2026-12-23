@@ -60,7 +60,7 @@ $$ \mathbb{P}\big( X \le (1 - t) \mu \big) \le \exp\Big( -\frac{t^2 \mu^2}{2 (\m
 :::
 
 ::: exercise exr:jsn-k4-extended {level=3}
-Bütün büyük $n$'ler ve $n^{-2/5} \le p \le 1$ için $\mathbb{P}(G(n, p) \text{ hiç } K_4 \text{ içermez}) \le e^{-c n^2 p}$ olacak biçimde bir $c > 0$ sabitinin var olduğunu gösterin. $p \le 1/2$ için üssün $n^2 p$ mertebesinin doğru olduğunu gösterin.
+$\mathbb{P}(G(n, p) \text{ hiç } K_4 \text{ içermez}) \le e^{-c n^2 p}$ eşitsizliğini bütün büyük $n$'ler ve $n^{-2/5} \le p \le 1$ için sağlayan bir $c > 0$ sabitinin var olduğunu gösterin. $p \le 1/2$ için üssün $n^2 p$ mertebesinin doğru olduğunu gösterin.
 :::
 
 ::: exercise exr:jsn-clique-p {level=3}

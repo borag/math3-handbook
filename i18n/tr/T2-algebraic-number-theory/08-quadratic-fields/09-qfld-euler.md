@@ -53,7 +53,7 @@ ve $-10\,000$'e kadar başka hiçbiri için $2$ değildir.
 $-1000 < d < 0$ olan $305$ temel diskriminantın $h(d)$ sınıf sayıları. Daha büyük noktalar, $h(d) = 1$ olan dokuz cisim ve $h(d) = 2$ olan on sekiz cisimdir. Eğri $\sqrt{\lvert d \rvert}$'dir.
 :::
 
-Resim, $h(d)$'nin, büyük sıçramalarla, $\sqrt{\lvert d \rvert}$ gibi büyüdüğünü düşündürür. Siegel bu türden bir ifade ispatladı [@siegel1935]. Her $\delta > 0$ için, bütün temel $d < 0$ diskriminantları için $h(d) > c\lvert d \rvert^{1/2 - \delta}$ olan bir $c > 0$ sabiti vardır. Demek ki her sınıf sayısı sonlu sayıda sanal cisme aittir. İspat $c$'yi hesaplamak için bir yol vermez.
+Resim, $h(d)$'nin, büyük sıçramalarla, $\sqrt{\lvert d \rvert}$ gibi büyüdüğünü düşündürür. Siegel bu türden bir ifade ispatladı [@siegel1935]. Her $\delta > 0$ için, öyle bir $c > 0$ sabiti vardır ki bütün temel $d < 0$ diskriminantları için $h(d) > c\lvert d \rvert^{1/2 - \delta}$ olur. Demek ki her sınıf sayısı sonlu sayıda sanal cisme aittir. İspat $c$'yi hesaplamak için bir yol vermez.
 
 Gerçek cisimler için resim farklıdır. $0 < d < 1000$ olan $302$ temel diskriminanttan $176$ tanesinin sınıf sayısı $1$'dir. Sınıf sayısı $1$ olan sonsuz sayıda gerçek kuadratik cisim olup olmadığı bilinmemektedir. Farkın nedeni, büyük olabilen $\varepsilon$ birimidir. Uzun bir devir birçok indirgenmiş formu tüketir.
 

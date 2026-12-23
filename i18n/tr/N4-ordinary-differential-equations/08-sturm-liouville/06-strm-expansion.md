@@ -21,7 +21,7 @@ O zaman şunlar geçerlidir:
 
 1. $y = K f$, @eq:strm-conditions koşullarıyla $L y = w f$ probleminin çözümüdür. Dolayısıyla $\mu \ne 0$ ve $\varphi \ne 0$ için $K \varphi = \mu \varphi$ eşitliği, ancak ve ancak $\varphi$, $1/\mu$ özdeğerine ait bir özfonksiyonsa geçerlidir ve $K f = 0$ yalnızca $f = 0$ için olur.
 2. $K$ simetriktir: $\langle K f, g \rangle_w = \langle f, K g \rangle_w$.
-3. Her $f$ için $\max |K f| \le M \| f \|_w$ olacak biçimde bir $M$ sabiti vardır ve $\| f_n \|_w \le 1$ olan her $f_n$ dizisinin, $K f_n$ dizisi $[a, b]$ üzerinde düzgün yakınsayan bir alt dizisi vardır.
+3. $\max |K f| \le M \| f \|_w$ eşitsizliğini her $f$ için sağlayan bir $M$ sabiti vardır ve $\| f_n \|_w \le 1$ olan her $f_n$ dizisinin, $K f_n$ dizisi $[a, b]$ üzerinde düzgün yakınsayan bir alt dizisi vardır.
 :::
 
 ::: proof

@@ -43,7 +43,7 @@ $H$, $k \ge 2$ olmak üzere $2^{k-1}$'den az ayrıtı olan $k$-düzgün bir hipe
 :::
 
 ::: exercise exr:drnd-small-sets {level=2}
-$S_1, \dots, S_m \subseteq [n]$ kümelerinin her birinin en çok $s \ge 1$ noktası olsun. @thm:drnd-set-balancing teoreminin ispatını, her $i$ için $\lvert \chi(S_i) \rvert < \sqrt{2 s \ln(2m)}$ olan bir boyama bulacak biçimde değiştirin.
+$S_1, \dots, S_m \subseteq [n]$ kümelerinin her birinin en çok $s \ge 1$ noktası olsun. @thm:drnd-set-balancing teoreminin ispatını, $\lvert \chi(S_i) \rvert < \sqrt{2 s \ln(2m)}$ eşitsizliğini her $i$ için sağlayan bir boyama bulacak biçimde değiştirin.
 :::
 
 ::: exercise exr:drnd-lean-step {level=2 lean=true}
@@ -71,7 +71,7 @@ $X_1, \dots, X_n$ sonlu bir uzay üzerinde bağımsız rastgele değişkenler ol
 :::
 
 ::: exercise exr:drnd-lattice {level=4 source=raghavan1988}
-$A$, elemanları $[0, 1]$ içinde olan $m \times n$ bir matris ve $p \in [0, 1]^n$ olsun. Bir kötümser kestiriciyle, her $i$ için $\lvert \sum_j a_{ij} (q_j - p_j) \rvert < \sqrt{n \ln(4m)/2}$ olan bir $q \in \{0, 1\}^n$ bulun. Hoeffding lemmasını kullanın: beklenen değeri 0 ve değerleri $[a, b]$ içinde olan $Z$ için $\mathbb{E} e^{\lambda Z} \le e^{\lambda^2 (b - a)^2/8}$ (@lem:lln-hoeffding-lemma).
+$A$, elemanları $[0, 1]$ içinde olan $m \times n$ bir matris ve $p \in [0, 1]^n$ olsun. Bir kötümser kestiriciyle, $\lvert \sum_j a_{ij} (q_j - p_j) \rvert < \sqrt{n \ln(4m)/2}$ eşitsizliğini her $i$ için sağlayan bir $q \in \{0, 1\}^n$ bulun. Hoeffding lemmasını kullanın: beklenen değeri 0 ve değerleri $[a, b]$ içinde olan $Z$ için $\mathbb{E} e^{\lambda Z} \le e^{\lambda^2 (b - a)^2/8}$ (@lem:lln-hoeffding-lemma).
 :::
 
 ::: exercise exr:drnd-cube-lines {level=4 source=erdosselfridge1973}

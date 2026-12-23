@@ -49,7 +49,7 @@ $x$ ve $y$ harflerinden kelimeler bir ağaç olarak: her $w$ kelimesinin çocukl
 ## Evrensel özellik
 
 ::: theorem thm:talg-universal (Tensör cebirinin evrensel özelliği)
-$M$ bir modül, $A$ bir $R$-cebiri ve $f: M \to A$ bir doğrusal dönüşüm olsun. Her $x \in M$ için $F(x) = f(x)$ olacak biçimde tek bir $R$-cebiri homomorfizması $F: T(M) \to A$ vardır. Bu homomorfizma şudur:
+$M$ bir modül, $A$ bir $R$-cebiri ve $f: M \to A$ bir doğrusal dönüşüm olsun. Öyle tek bir $R$-cebiri homomorfizması $F: T(M) \to A$ vardır ki her $x \in M$ için $F(x) = f(x)$ olur. Bu homomorfizma şudur:
 $$ F(x_1 \otimes \dots \otimes x_k) = f(x_1) f(x_2) \cdots f(x_k) . $$
 :::
 

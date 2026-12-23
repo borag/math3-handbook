@@ -72,7 +72,7 @@ $V$ sonsuz boyutluysa $E \colon V \to V^{**}$ değerlendirme dönüşümü örte
 ::: proof
 $(b_i)_{i \in I}$, $V$'nin bir tabanı olsun, $I$ sonsuz olsun ve $\varphi_i$ koordinat fonksiyonelleri olsun. $\sigma$, bütün koordinatların toplamı olsun: $\sigma(v) = \sum_i \varphi_i(v)$. Her $v$'nin yalnızca sonlu sayıda sıfırdan farklı koordinatı vardır, bu yüzden toplam sonludur ve $\sigma$ bir fonksiyoneldir. $\sigma$, $\varphi_i$'lerin gerdiği $U$ içinde değildir. $\varphi_i$'lerin sonlu bir doğrusal bileşimi, sonlu bir kümenin dışındaki her $b_j$ üzerinde 0'dır, oysa $\sigma(b_j) = 1$.
 
-Böylece $(\varphi_i)_{i \in I}$ ailesi $\sigma$ ile birlikte $V^{*}$ içinde bağımsızdır. Onu $V^{*}$'nin bir tabanına genişletin (@thm:fld-basis-exists). @thm:fld-free-on-basis gereğince, bütün $i$ için $\theta(\varphi_i) = 0$ ve $\theta(\sigma) = 1$ olan bir $\theta \in V^{**}$ vardır. $\theta = \operatorname{ev}_v$ olduğunu varsayın. O zaman bütün $i$ için $\varphi_i(v) = 0$ olur, yani $v$'nin bütün koordinatları 0'dır ve $v = 0$ bulunur. Ama $\operatorname{ev}_0(\sigma) = 0 \neq 1$. Demek ki $\theta$, $E$'nin görüntüsünde değildir.
+Böylece $(\varphi_i)_{i \in I}$ ailesi $\sigma$ ile birlikte $V^{*}$ içinde bağımsızdır. Onu $V^{*}$'nin bir tabanına genişletin (@thm:fld-basis-exists). @thm:fld-free-on-basis gereğince, öyle bir $\theta \in V^{**}$ vardır ki $\theta(\sigma) = 1$ ve bütün $i$ için $\theta(\varphi_i) = 0$ olur. $\theta = \operatorname{ev}_v$ olduğunu varsayın. O zaman bütün $i$ için $\varphi_i(v) = 0$ olur, yani $v$'nin bütün koordinatları 0'dır ve $v = 0$ bulunur. Ama $\operatorname{ev}_0(\sigma) = 0 \neq 1$. Demek ki $\theta$, $E$'nin görüntüsünde değildir.
 :::
 
 ::: lean prop:dual-double-dual-infinite

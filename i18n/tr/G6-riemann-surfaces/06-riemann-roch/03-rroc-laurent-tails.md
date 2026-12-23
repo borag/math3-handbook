@@ -38,7 +38,7 @@ $$ H^1(D) = \mathcal{R}/(\mathcal{R}(D) + \mathcal{M}(X)) , $$ {#eq:rroc-h1}
 bölüm uzayıdır, yani $\mathcal{T}(D)$'nin meromorf fonksiyonların kuyruklarına göre bölüm uzayıdır. Başlangıçta sonsuz olabilecek boyutu $h^1(D)$ ile gösterilir.
 :::
 
-$r$'nin $H^1(D)$'deki sınıfı, ancak ve ancak her $p$ için $\operatorname{ord}_p(r_p - f) \geq - D(p)$ olan bir $f \in \mathcal{M}(X)$ varsa $0$'dır.
+$r$'nin $H^1(D)$'deki sınıfı, ancak ve ancak $\operatorname{ord}_p(r_p - f) \geq - D(p)$ eşitsizliğini her $p$ için sağlayan bir $f \in \mathcal{M}(X)$ varsa $0$'dır.
 
 ::: example ex:rroc-h1-sphere (Küre)
 $X = \mathbb{P}^1$ olsun. $r \in \mathcal{R}$ olsun. $\mathbb{C}$'nin noktalarındaki esas kısımlarını ve $\infty$'daki esas kısım için bir polinomu toplayın. Toplam, bütün $r_p - f$'ler holomorf olacak biçimde bir $f$ rasyonel fonksiyonudur. Demek ki $H^1(0) = 0$'dır. Şimdi $D = -2 [0]$ olsun. $r_0 - f$'nin $0$'da $2$. mertebeden sıfır olması gerekir. $f$ fonksiyonu bir sabit farkıyla belirlidir, dolayısıyla $(r_0 - f)(0) = 0$'ı sağlayabiliriz. O zaman $r_0 - f$'deki $z$'nin katsayısı, $r$'ye doğrusal olarak bağlı bir sayıdır. Bu sayı ancak ve ancak $r \in \mathcal{R}(D) + \mathcal{M}(X)$ ise $0$'dır. Demek ki $h^1(-2 [0]) = 1$'dir. $r_0 = z$ ve $p \neq 0$ için $r_p = 0$ olan aile bir taban verir.

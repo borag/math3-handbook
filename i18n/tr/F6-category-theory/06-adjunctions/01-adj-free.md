@@ -14,7 +14,7 @@ $S$ bir küme olsun. Serbest grup $F(S)$, $s \in S$ için $s$ ve $s^{-1}$ harfle
 $$ \eta_S \colon S \to U(F(S)), \qquad s \mapsto s , $$
 burada $U \colon \mathsf{Grp} \to \mathsf{Set}$ unutkan funktördür. @ex:fnt-free gereğince $F$, $\mathsf{Set} \to \mathsf{Grp}$ yönünde bir funktördür: bir $u \colon S' \to S$ fonksiyonu, her $s'$ harfini $u(s')$ ile değiştirip indirgeyen $F(u)$ homomorfizmasını verir.
 
-A3, serbest grubun evrensel özelliğini ispatladı (@thm:pres-universal): bir $G$ grubu ve bir $f \colon S \to G$ fonksiyonu için, her $s \in S$ için $\bar f(s) = f(s)$ olacak şekilde tek bir $\bar f \colon F(S) \to G$ homomorfizması vardır. Şimdi bunu iki hom-kümesi hakkında bir ifade olarak okuyoruz. $\mathsf{Grp}(F(S), G)$ kümesi $F(S) \to G$ homomorfizmalarını, $\mathsf{Set}(S, U(G))$ kümesi ise $S$'den $G$'nin alttaki kümesine giden bütün fonksiyonları içerir.
+A3, serbest grubun evrensel özelliğini ispatladı (@thm:pres-universal): bir $G$ grubu ve bir $f \colon S \to G$ fonksiyonu için, öyle tek bir $\bar f \colon F(S) \to G$ homomorfizması vardır ki her $s \in S$ için $\bar f(s) = f(s)$ olur. Şimdi bunu iki hom-kümesi hakkında bir ifade olarak okuyoruz. $\mathsf{Grp}(F(S), G)$ kümesi $F(S) \to G$ homomorfizmalarını, $\mathsf{Set}(S, U(G))$ kümesi ise $S$'den $G$'nin alttaki kümesine giden bütün fonksiyonları içerir.
 
 ::: proposition prop:adj-free-group (Hom-kümeleri arasında birebir örten fonksiyon olarak serbest grup)
 Her $S$ kümesi ve her $G$ grubu için

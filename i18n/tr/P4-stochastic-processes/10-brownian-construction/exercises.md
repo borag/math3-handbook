@@ -115,7 +115,7 @@ $d \ge 2$ olsun, $U$, $[0, 1]^d$ üzerinde düzgün olsun ve $0 < r \le \sqrt d$
 ::: exercise exr:bmc-chentsov1956 {level=4 source=chentsov1956}
 Bu, bir bütün olarak alınan yolların dağılımda yakınsaması için bir moment ölçütüdür. $X, X^1, X^2, \ldots$, $[0, 1]$ üzerinde yolları sürekli olan süreçler olsun. $X^n$'nin sonlu boyutlu dağılımlarının $X$'inkilere zayıf yakınsadığını ve bütün $s, t$ ve $n$ için $\mathbb{E} \lvert X^n_t - X^n_s \rvert^\alpha \le C \lvert t - s \rvert^{1 + \beta}$ olan $\alpha, \beta, C > 0$ olduğunu varsayın.
 
-1. @exr:bmc-holder-moments alıştırmasını kullanarak her $\varepsilon > 0$ için, bütün $n$'lerde $\mathbb{P}(X^n \in F) \ge 1 - \varepsilon$ olan kompakt bir $F \subseteq C[0, 1]$ kümesi bulun.
+1. @exr:bmc-holder-moments alıştırmasını kullanarak her $\varepsilon > 0$ için, $\mathbb{P}(X^n \in F) \ge 1 - \varepsilon$ eşitsizliğini bütün $n$'ler için sağlayan kompakt bir $F \subseteq C[0, 1]$ kümesi bulun.
 2. $X^n$'nin $C[0, 1]$ üzerindeki dağılımlarının $X$'in dağılımına zayıf yakınsadığını gösterin.
 3. $\zeta_1, \zeta_2, \ldots$ bağımsız ve aynı dağılımlı, ortalamaları $0$, varyansları $1$ ve $\kappa = \mathbb{E}[\zeta_1^4] < \infty$ olsun. $X^n_{k/n} = n^{-1/2} (\zeta_1 + \cdots + \zeta_k)$ olsun ve bu noktaları doğru parçalarıyla birleştirin. $X^n$'nin $C[0, 1]$'de Brown hareketine zayıf yakınsadığını gösterin.
 :::

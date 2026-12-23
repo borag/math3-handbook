@@ -26,7 +26,7 @@ Gerçek katsayılı ikinci dereceden bir $x^2 + px + q$ polinomunun gerçek kök
 ::: theorem thm:partial-fractions (Basit kesirler)
 $P$ ve $Q$ gerçek katsayılı polinomlar olsun; $\deg P < \deg Q$ olsun ve $Q$'nun baş katsayısı 1 olsun. Şunu varsayalım:
 $$ Q(x) = (x - a_1)^{m_1} \cdots (x - a_r)^{m_r} \, (x^2 + p_1 x + q_1)^{n_1} \cdots (x^2 + p_s x + q_s)^{n_s} , $$
-burada $a_i$ birbirinden farklı gerçek sayılardır ve $x^2 + p_j x + q_j$ birbirinden farklı indirgenemez ikinci derece polinomlardır. O zaman, $Q(x) \ne 0$ olan her $x$ için şu eşitliği sağlayan $A_{ik}$, $B_{jk}$ ve $C_{jk}$ gerçek sayıları vardır:
+burada $a_i$ birbirinden farklı gerçek sayılardır ve $x^2 + p_j x + q_j$ birbirinden farklı indirgenemez ikinci derece polinomlardır. O zaman, şu eşitliği $Q(x) \ne 0$ olan her $x$ için sağlayan $A_{ik}$, $B_{jk}$ ve $C_{jk}$ gerçek sayıları vardır:
 $$ \frac{P(x)}{Q(x)} = \sum_{i=1}^{r} \sum_{k=1}^{m_i} \frac{A_{ik}}{(x - a_i)^k} + \sum_{j=1}^{s} \sum_{k=1}^{n_j} \frac{B_{jk} x + C_{jk}}{(x^2 + p_j x + q_j)^k} $$ {#eq:tech-partial-fractions}
 :::
 

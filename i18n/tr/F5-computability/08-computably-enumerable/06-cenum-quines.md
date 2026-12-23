@@ -9,7 +9,7 @@ reviewed_by: ""
 Bir program kendi metnini yazdırabilir mi? İlk deneme, metni bir yazdırma komutunun içine yazmaktır. Ama o zaman metin yazdırma komutunu içerir, komut da yine metni içerir. Özyineleme teoremi bu sonsuz gerilemeyi keser.
 
 ::: proposition prop:cenum-quine (Kendi numarasını çıktı veren program)
-Her $x$ için $\varphi_e(x) = e$ olacak şekilde bir $e$ vardır.
+Öyle bir $e$ vardır ki her $x$ için $\varphi_e(x) = e$ olur.
 :::
 
 ::: proof

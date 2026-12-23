@@ -37,7 +37,7 @@ $\operatorname{Hom}(f, g)$ dönüşümü, $h \colon X \to Y$'yi $g \circ h \circ
 ::: theorem thm:fnt-bifunctor (İki değişkenli funktörler)
 $\mathcal{C}$, $\mathcal{D}$ ve $\mathcal{E}$ birer kategori olsun. $\mathcal{C}$'nin her $X$ nesnesi için bir $L_X \colon \mathcal{D} \to \mathcal{E}$ funktörü, $\mathcal{D}$'nin her $Y$ nesnesi için bir $M_Y \colon \mathcal{C} \to \mathcal{E}$ funktörü olsun ve $L_X(Y) = M_Y(X)$ olsun. Her $f \colon X \to X'$ ve $g \colon Y \to Y'$ için şu eşitlik geçerli olsun:
 $$ L_{X'}(g) \circ M_Y(f) = M_{Y'}(f) \circ L_X(g) . $$
-O zaman, bütün $X$ ve $Y$ için $F(X, -) = L_X$ ve $F(-, Y) = M_Y$ olan tek bir $F \colon \mathcal{C} \times \mathcal{D} \to \mathcal{E}$ funktörü vardır. Bu funktör $F(f, g) = L_{X'}(g) \circ M_Y(f)$ ile verilir.
+O zaman, öyle tek bir $F \colon \mathcal{C} \times \mathcal{D} \to \mathcal{E}$ funktörü vardır ki bütün $X$ ve $Y$ için $F(X, -) = L_X$ ve $F(-, Y) = M_Y$ olur. Bu funktör $F(f, g) = L_{X'}(g) \circ M_Y(f)$ ile verilir.
 :::
 
 ::: proof

@@ -49,7 +49,7 @@ Yani $\langle r, s \mid r^4, s^2, (sr)^2 \rangle$ ile $\langle r, s \mid r^4 = s
 Sıradaki teorem, sunumla verilen bir grubu başka bir gruba nasıl göndereceğinizi söyler: üreteçleri istediğiniz yere gönderin, yeter ki her bağıntı sözcüğü $e$ elemanına gitsin.
 
 ::: theorem thm:pres-dyck (Von Dyck teoremi)
-$P = \langle S \mid R \rangle$ olsun, $G$ bir grup olsun ve $f : S \to G$ bir fonksiyon olsun. $\varphi : F(S) \to G$, $\varphi(s) = f(s)$ olan homomorfizma olsun. Her $r \in R$ için $\varphi(r) = e$ ise, her $s \in S$ için $\bar\varphi(s) = f(s)$ olan tek bir $\bar\varphi : P \to G$ homomorfizması vardır. $f(S)$, $G$ grubunu üretiyorsa $\bar\varphi$ örtendir ve $|P| \geq |G|$ olur.
+$P = \langle S \mid R \rangle$ olsun, $G$ bir grup olsun ve $f : S \to G$ bir fonksiyon olsun. $\varphi : F(S) \to G$, $\varphi(s) = f(s)$ olan homomorfizma olsun. Her $r \in R$ için $\varphi(r) = e$ ise, öyle tek bir $\bar\varphi : P \to G$ homomorfizması vardır ki her $s \in S$ için $\bar\varphi(s) = f(s)$ olur. $f(S)$, $G$ grubunu üretiyorsa $\bar\varphi$ örtendir ve $|P| \geq |G|$ olur.
 :::
 
 ::: proof

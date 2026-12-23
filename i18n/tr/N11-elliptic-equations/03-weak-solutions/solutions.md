@@ -93,7 +93,7 @@ $$ a(u, u) \ge a_0 \lVert \nabla u \rVert^2 + \int_U \big( c - \tfrac12 \operato
 :::
 
 ::: solution exr:ewk-dual
-*Madde 1.* Sınırlı $U$ için $D$ iç çarpımı, @eq:ewk-poincare gereğince, $H_0^1(U)$ üzerinde $H^1(U)$ normuna denk olan bir norm verir. Demek ki $H_0^1(U)$, $D$ ile bir Hilbert uzayıdır ve $\ell$ onun üzerinde sınırlıdır. @thm:hilb-riesz-frechet gereğince her $v$ için $\ell(v) = D(w, v)$ olan bir $w$ vardır. $F = \nabla w$ alın.
+*Madde 1.* Sınırlı $U$ için $D$ iç çarpımı, @eq:ewk-poincare gereğince, $H_0^1(U)$ üzerinde $H^1(U)$ normuna denk olan bir norm verir. Demek ki $H_0^1(U)$, $D$ ile bir Hilbert uzayıdır ve $\ell$ onun üzerinde sınırlıdır. @thm:hilb-riesz-frechet gereğince öyle bir $w$ vardır ki her $v$ için $\ell(v) = D(w, v)$ olur. $F = \nabla w$ alın.
 
 *Madde 2.* $\ell(v) = D(w, v)$ denklemi $-\Delta w = \ell$ olduğunu söyler. Başka herhangi bir $F$ için $\lVert \nabla w \rVert^2 = \ell(w) = \int_U F \cdot \nabla w \, dx \le \lVert F \rVert \, \lVert \nabla w \rVert$'dir. Demek ki $\lVert \nabla w \rVert \le \lVert F \rVert$'dir.
 :::

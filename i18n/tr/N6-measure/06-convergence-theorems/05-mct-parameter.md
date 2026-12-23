@@ -19,7 +19,7 @@ Bu kısımda $T$, $\mathbb{R}$'nin bir aralığı gibi bir metrik uzaydır ve $f
 ## Süreklilik
 
 ::: theorem thm:mct-parameter-continuity (Parametreli bir integralin sürekliliği)
-$t_0 \in T$ olsun. Hemen her $x$ için $t \mapsto f(t, x)$ fonksiyonunun $t_0$'da sürekli olduğunu ve her $t \in T$ ile hemen her $x$ için $|f(t, x)| \le g(x)$ olacak biçimde integrallenebilir bir $g$ bulunduğunu varsayın. O zaman $F(t) = \int f(t, x) \, d\mu(x)$ her $t$ için tanımlıdır ve $t_0$'da süreklidir.
+$t_0 \in T$ olsun. Hemen her $x$ için $t \mapsto f(t, x)$ fonksiyonunun $t_0$'da sürekli olduğunu ve $|f(t, x)| \le g(x)$ eşitsizliğini her $t \in T$ ile hemen her $x$ için sağlayan integrallenebilir bir $g$ bulunduğunu varsayın. O zaman $F(t) = \int f(t, x) \, d\mu(x)$ her $t$ için tanımlıdır ve $t_0$'da süreklidir.
 :::
 
 ::: proof
@@ -29,7 +29,7 @@ $|f(t, \cdot)| \le g$ olduğundan her $f(t, \cdot)$ integrallenebilirdir. $t_n \
 ## Türev alma
 
 ::: theorem thm:mct-parameter-derivative (İntegral işaretinin altında türev alma)
-$T$ açık bir aralık olsun ve her $t \in T$ için $f(t, \cdot)$ integrallenebilir olsun. Kısmi türev $\partial_t f(t, x)$ her $t \in T$ ve her $x$ için var olsun ve her $t$ ile $x$ için $|\partial_t f(t, x)| \le g(x)$ olacak biçimde integrallenebilir bir $g$ bulunsun. O zaman $F(t) = \int f(t, x) \, d\mu(x)$, $T$ üzerinde türevlenebilirdir ve
+$T$ açık bir aralık olsun ve her $t \in T$ için $f(t, \cdot)$ integrallenebilir olsun. Kısmi türev $\partial_t f(t, x)$ her $t \in T$ ve her $x$ için var olsun ve $|\partial_t f(t, x)| \le g(x)$ eşitsizliğini her $t$ ile $x$ için sağlayan integrallenebilir bir $g$ bulunsun. O zaman $F(t) = \int f(t, x) \, d\mu(x)$, $T$ üzerinde türevlenebilirdir ve
 $$ F'(t) = \int \partial_t f(t, x) \, d\mu(x) . $$ {#eq:mct-derivative}
 :::
 

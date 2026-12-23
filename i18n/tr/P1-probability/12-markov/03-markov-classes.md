@@ -120,7 +120,7 @@ $A$, toplamaya göre kapalı olan ve en büyük ortak böleni 1 olan pozitif tam
 :::
 
 ::: proposition prop:markov-positive-power (Pozitif kuvvetler)
-$P$, sonlu bir $S$ kümesi üzerinde indirgenemez ve aperiyodik bir zincirin geçiş matrisi olsun. O zaman bütün $i, j$ durumları ve bütün $n \ge n_0$ için $P^n(i, j) > 0$ olacak şekilde bir $n_0$ vardır.
+$P$, sonlu bir $S$ kümesi üzerinde indirgenemez ve aperiyodik bir zincirin geçiş matrisi olsun. O zaman öyle bir $n_0$ vardır ki bütün $i, j$ durumları ve bütün $n \ge n_0$ için $P^n(i, j) > 0$ olur.
 :::
 
 ::: proof

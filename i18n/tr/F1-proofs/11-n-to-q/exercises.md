@@ -120,7 +120,7 @@ $B = \{q \in \mathbb{Q} : q^2 < 3\}$ olsun.
 ::: exercise exr:nq-recursion-parameter {level=3}
 $X$ bir küme, $a \in X$ ve $h \colon \mathbb{N} \times X \to X$ bir fonksiyon olsun.
 
-1. Her $n$ için $f(0) = a$ ve $f(s(n)) = h(n, f(n))$ olacak şekilde tek bir $f \colon \mathbb{N} \to X$ fonksiyonu bulunduğunu ispatlayın. @thm:recursion-theorem teoremini $Y = \mathbb{N} \times X$ kümesine, $(0, a)$ başlangıcına ve $g(n, x) = (s(n), h(n, x))$ adımına uygulayın.
+1. $f(0) = a$ eşitliğini ve her $n$ için $f(s(n)) = h(n, f(n))$ eşitliğini sağlayan tek bir $f \colon \mathbb{N} \to X$ fonksiyonu bulunduğunu ispatlayın. @thm:recursion-theorem teoremini $Y = \mathbb{N} \times X$ kümesine, $(0, a)$ başlangıcına ve $g(n, x) = (s(n), h(n, x))$ adımına uygulayın.
 2. 1\. maddeyi kullanarak $n!$ sayısını tanımlayın.
 3. Fibonacci sayıları $F_0 = 0$, $F_1 = 1$ ve $F_{n + 2} = F_{n + 1} + F_n$ eşitliklerini sağlar. @thm:recursion-theorem teoreminin $(F_n, F_{n + 1})$ ikililerini vermesi için bir $Y$ kümesi, bir başlangıç ve bir adım seçin.
 :::

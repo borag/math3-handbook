@@ -49,7 +49,7 @@ $X(2)$'nin cinsinin $0$ olduğunu ve üç sivri ucu bulunduğunu, $\Gamma(2)$'ni
 $H/\Gamma$ kompakt olsun.
 
 1. $\Gamma$'nın parabolik elemanı olmadığını gösterin.
-2. $\Gamma$'nın eliptik elemanı olmasın. Bütün $z \in H$ ve $\Gamma$'daki $g \neq 1$ için $d(z, gz) \geq \delta$ olan bir $\delta > 0$ bulunduğunu gösterin.
+2. $\Gamma$'nın eliptik elemanı olmasın. $d(z, gz) \geq \delta$ eşitsizliğini bütün $z \in H$ ve $\Gamma$'daki $g \neq 1$ için sağlayan bir $\delta > 0$ bulunduğunu gösterin.
 :::
 
 ::: exercise exr:fuch-prove-dirichlet {level=3}

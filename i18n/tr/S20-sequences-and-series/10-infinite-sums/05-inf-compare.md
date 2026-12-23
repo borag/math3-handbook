@@ -13,7 +13,7 @@ Bir serinin bütün terimleri pozitif olduğunda kısmi toplamlar yalnızca arta
 Her $k$ için $a_k \ge 0$ ise $S_{n+1} = S_n + a_{n+1} \ge S_n$ olur. Yani kısmi toplamlar hiçbir zaman azalmaz: azalmayan bir dizi oluştururlar. Bu, @def:npt-monotone tanımındaki anlamıyla artan bir diziden daha zayıf bir özelliktir, çünkü $a_{n+1} = 0$ olan bir terim $S_{n+1} = S_n$ verir. Kısmi toplamlar @sec:inf-no-sum kısmındaki gibi sıçrayamaz.
 
 ::: theorem thm:inf-bounded (Sınırlı kısmi toplamlar)
-Her $k$ için $a_k \ge 0$ olsun. Her $n$ için $S_n \le M$ olacak biçimde bir $M$ sayısı varsa $a_1 + a_2 + \dots$ serisinin bir $S$ toplamı vardır ve $S \le M$ olur.
+Her $k$ için $a_k \ge 0$ olsun. $S_n \le M$ eşitsizliğini her $n$ için sağlayan bir $M$ sayısı varsa $a_1 + a_2 + \dots$ serisinin bir $S$ toplamı vardır ve $S \le M$ olur.
 :::
 
 ::: proof

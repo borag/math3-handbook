@@ -45,11 +45,11 @@ Demek ki $x$ bütün noktayı denetler. Naif yüksekliğin yalnızca $x$'e bakma
 ::: theorem thm:mord-height-lemmas (Yükseklik lemmaları)
 $E$, @eq:mord-integral eğrisi ve $h$ de naif yükseklik olsun.
 
-(a) Her $Q \in E(\mathbb{Q})$ için, her $P \in E(\mathbb{Q})$ için $h(P + Q) \leq 2h(P) + \kappa_Q$ olacak biçimde bir $\kappa_Q$ sabiti vardır.
+(a) Her $Q \in E(\mathbb{Q})$ için, öyle bir $\kappa_Q$ sabiti vardır ki her $P \in E(\mathbb{Q})$ için $h(P + Q) \leq 2h(P) + \kappa_Q$ olur.
 
-(b) Her $P \in E(\mathbb{Q})$ için $h(2P) \geq 4h(P) - \kappa$ olacak biçimde bir $\kappa$ sabiti vardır.
+(b) Öyle bir $\kappa$ sabiti vardır ki her $P \in E(\mathbb{Q})$ için $h(2P) \geq 4h(P) - \kappa$ olur.
 
-(c) Her $P \in E(\mathbb{Q})$ için $h(2P) \leq 4h(P) + \kappa''$ olacak biçimde bir $\kappa''$ sabiti vardır.
+(c) Öyle bir $\kappa''$ sabiti vardır ki her $P \in E(\mathbb{Q})$ için $h(2P) \leq 4h(P) + \kappa''$ olur.
 
 Sabitler $a$, $b$, $c$'ye bağlıdır; $\kappa_Q$ ayrıca $Q$'ya da bağlıdır. İspat açık değerler verir.
 :::

@@ -62,7 +62,7 @@ $L$'nin bir türetmesi, $\delta([x, y]) = [x, \delta(y)] - [y, \delta(x)]$ olan 
 ::: proposition prop:ssla-whitehead (Whitehead'in birinci lemması) {lean="none: Mathlib has no Lie algebra cohomology in degree one with the Casimir element"}
 $L$, $\mathbb{C}$ üzerinde yarı basit bir Lie cebiri ve $V$ sonlu boyutlu bir $L$-modülü olsun. $\delta : L \to V$, şu eşitliği sağlayan bir doğrusal dönüşüm olsun:
 $$ \delta([x, y]) = x\delta(y) - y\delta(x) \quad \text{şu elemanların her biri için: } x, y \in L . $$ {#eq:ssla-cocycle}
-O zaman, bütün $x \in L$ için $\delta(x) = xv$ olan bir $v \in V$ vektörü vardır.
+O zaman öyle bir $v \in V$ vektörü vardır ki bütün $x \in L$ için $\delta(x) = xv$ olur.
 :::
 
 ::: proof

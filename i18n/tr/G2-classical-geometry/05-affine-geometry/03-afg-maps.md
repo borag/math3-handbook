@@ -31,7 +31,7 @@ Tersine, $f$ afin bileşimleri korusun. Bir $O$ noktası seçin ve $L(v) = f(O +
 Demek ki bir afin dönüşüm bir doğruyu bir doğruya ya da bir noktaya gönderir, orta noktaları ve barisentrik koordinatları korur, $P + W$ kümesini $f(P) + L(W)$ kümesine gönderir. Bu da paralel alt uzayları paralel tutar.
 
 ::: theorem thm:afg-maps-basis (Afin dönüşümler ve tabanlar)
-$P_0, \dots, P_n$, $\mathcal{A}$'nın bir afin tabanı olsun ve $Q_0, \dots, Q_n$, $\mathcal{B}$'nin noktaları olsun. Her $i$ için $f(P_i) = Q_i$ olan tek bir $f$ afin dönüşümü vardır. Bu dönüşüm, barisentrik koordinatları $(\lambda_0, \dots, \lambda_n)$ olan noktayı $\lambda_0 Q_0 + \dots + \lambda_n Q_n$ noktasına gönderir. $\mathcal{B}$'nin boyutu $n$ ise $f$, ancak ve ancak $Q_0, \dots, Q_n$ listesi $\mathcal{B}$'nin bir afin tabanı ise birebir örtendir.
+$P_0, \dots, P_n$, $\mathcal{A}$'nın bir afin tabanı olsun ve $Q_0, \dots, Q_n$, $\mathcal{B}$'nin noktaları olsun. Öyle tek bir $f$ afin dönüşümü vardır ki her $i$ için $f(P_i) = Q_i$ olur. Bu dönüşüm, barisentrik koordinatları $(\lambda_0, \dots, \lambda_n)$ olan noktayı $\lambda_0 Q_0 + \dots + \lambda_n Q_n$ noktasına gönderir. $\mathcal{B}$'nin boyutu $n$ ise $f$, ancak ve ancak $Q_0, \dots, Q_n$ listesi $\mathcal{B}$'nin bir afin tabanı ise birebir örtendir.
 :::
 
 ::: proof

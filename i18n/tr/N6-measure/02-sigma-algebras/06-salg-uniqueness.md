@@ -50,7 +50,7 @@ $\mu$ ve $\nu$, $\mathcal{B}(\mathbb{R})$ üzerinde ölçüler olsun ve her $a <
 $a < b$ olan $(a, b]$ aralıkları ve $\emptyset$, $\mathcal{B}(\mathbb{R})$'yi üreten bir π-sistemi oluşturur (@prop:salg-borel-generators) ve $X_n = (-n, n]$ kümeleri $\mathbb{R}$'ye doğru artar. @prop:salg-sigma-finite-uniqueness önermesini uygulayın. İkinci iddia için yarı doğrular $\mathcal{B}(\mathbb{R})$'yi üreten bir π-sistemi oluşturur ve @thm:salg-continuity ile $\mu(\mathbb{R}) = \lim_n \mu((-\infty, n]) = \nu(\mathbb{R})$ olur. @thm:salg-uniqueness teoremini uygulayın.
 :::
 
-Demek ki $\mathcal{B}(\mathbb{R})$ üzerinde, her $a < b$ için $\mu((a, b]) = b - a$ olan en çok bir ölçü vardır. Bölüm 3, böyle bir ölçünün var olduğunu gösterir: Lebesgue ölçüsü. Daha genel olarak, artan ve sağdan sürekli her $F$ için $\mu((a, b]) = F(b) - F(a)$ olan tek bir ölçü vardır.
+Demek ki $\mathcal{B}(\mathbb{R})$ üzerinde, $\mu((a, b]) = b - a$ eşitliğini her $a < b$ için sağlayan en çok bir ölçü vardır. Bölüm 3, böyle bir ölçünün var olduğunu gösterir: Lebesgue ölçüsü. Daha genel olarak, artan ve sağdan sürekli her $F$ için $\mu((a, b]) = F(b) - F(a)$ olan tek bir ölçü vardır.
 
 @cor:salg-line içindeki sonluluk gereklidir. $\mu$, $\mathcal{B}(\mathbb{R})$ üzerinde sayma ölçüsü olsun ve $\nu = 2 \mu$ alın. $a < b$ olan her $(a, b]$ aralığı sonsuzdur, dolayısıyla $\mu((a, b]) = \nu((a, b]) = \infty$ olur. Ama $\mu(\{0\}) = 1$ ve $\nu(\{0\}) = 2$.
 

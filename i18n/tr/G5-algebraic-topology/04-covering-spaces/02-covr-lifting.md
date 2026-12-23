@@ -51,7 +51,7 @@ $y \in A$ ise $V_1 = V_2$ olur. $z \in N$ için $\tilde{f}_1(z)$ ve $\tilde{f}_2
 Bu kısmın ana teoremi, @prop:fgrp-homotopy-lifting önermesinin genel hâlidir ve ispatı aynıdır.
 
 ::: theorem thm:covr-homotopy-lifting (Homotopi yükseltme)
-$p \colon \tilde{X} \to X$ bir örtü dönüşümü, $F \colon Y \times I \to X$ bir dönüşüm ve $\tilde{f} \colon Y \to \tilde{X}$, $y \mapsto F(y, 0)$ dönüşümünün bir yükseltmesi olsun. $F$'nin, her $y \in Y$ için $\tilde{F}(y, 0) = \tilde{f}(y)$ olan tek bir $\tilde{F} \colon Y \times I \to \tilde{X}$ yükseltmesi vardır.
+$p \colon \tilde{X} \to X$ bir örtü dönüşümü, $F \colon Y \times I \to X$ bir dönüşüm ve $\tilde{f} \colon Y \to \tilde{X}$, $y \mapsto F(y, 0)$ dönüşümünün bir yükseltmesi olsun. $F$'nin öyle tek bir $\tilde{F} \colon Y \times I \to \tilde{X}$ yükseltmesi vardır ki her $y \in Y$ için $\tilde{F}(y, 0) = \tilde{f}(y)$ olur.
 :::
 
 ::: proof

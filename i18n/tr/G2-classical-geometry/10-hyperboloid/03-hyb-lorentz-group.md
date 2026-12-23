@@ -66,7 +66,7 @@ $x_2 = 0$ düzleminde $x = p(1.2)$ ve $y = p(-0.4)$ noktaları. Bunların yerler
 :::
 
 ::: theorem thm:hyb-isometries (Hiperbolik düzlemin izometrileri)
-Her $f$ hiperbolik izometrisi için, $\mathbf{H}^2$'deki bütün $x$ için $f(x) = A x$ olan tek bir $A \in \mathrm{O}^+(2,1)$ matrisi vardır. Yani izometriler, $\mathrm{O}^+(2,1)$'e izomorf bir grup oluşturur.
+Her $f$ hiperbolik izometrisi için, öyle tek bir $A \in \mathrm{O}^+(2,1)$ matrisi vardır ki $\mathbf{H}^2$'deki bütün $x$ için $f(x) = A x$ olur. Yani izometriler, $\mathrm{O}^+(2,1)$'e izomorf bir grup oluşturur.
 :::
 
 ::: proof

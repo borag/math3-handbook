@@ -78,7 +78,7 @@ $\mathbf{f} \colon \mathbb{R}^n \to \mathbb{R}^n$ yerel Lipschitz olsun. $\mathb
 :::
 
 ::: exercise exr:exu-periodic {level=3}
-$\mathbf{x}$, bir $t_1 < t_2$ için $\mathbf{x}(t_1) = \mathbf{x}(t_2)$ olan ve $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ denkleminin bir maksimal çözümü olsun. $T = t_2 - t_1$ olsun. $\mathbf{x}$ fonksiyonunun bütün $\mathbb{R}$ üzerinde tanımlı olduğunu, her $t$ için $\mathbf{x}(t + T) = \mathbf{x}(t)$ olduğunu ve yörüngenin $\mathbf{x}([t_1, t_2])$ kapalı eğrisi olduğunu gösterin. $\mathbf{x}$ sabit değilse, her $t$ için $\mathbf{x}(t + p) = \mathbf{x}(t)$ olacak şekilde en küçük bir $p > 0$ sayısının var olduğunu gösterin.
+$\mathbf{x}$, bir $t_1 < t_2$ için $\mathbf{x}(t_1) = \mathbf{x}(t_2)$ olan ve $\mathbf{x}' = \mathbf{f}(\mathbf{x})$ denkleminin bir maksimal çözümü olsun. $T = t_2 - t_1$ olsun. $\mathbf{x}$ fonksiyonunun bütün $\mathbb{R}$ üzerinde tanımlı olduğunu, her $t$ için $\mathbf{x}(t + T) = \mathbf{x}(t)$ olduğunu ve yörüngenin $\mathbf{x}([t_1, t_2])$ kapalı eğrisi olduğunu gösterin. $\mathbf{x}$ sabit değilse, $\mathbf{x}(t + p) = \mathbf{x}(t)$ eşitliğini her $t$ için sağlayan en küçük bir $p > 0$ sayısının var olduğunu gösterin.
 :::
 
 ::: exercise exr:exu-sublevel {level=3}

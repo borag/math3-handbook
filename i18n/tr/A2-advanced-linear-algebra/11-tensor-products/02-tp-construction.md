@@ -23,7 +23,7 @@ Bu, Bölüm 2'deki bölüm uzayında olduğu gibi evrensel bir özelliktir: uzay
 $V$ ve $W$, $F$ üzerinde vektör uzayları olsun.
 
 1. $V$ ile $W$'nin bir tensör çarpımı vardır.
-2. $(T, \otimes)$ ve $(T', \otimes')$, $V$ ile $W$'nin iki tensör çarpımı ise, her $v$ ve $w$ için $\varphi(v \otimes w) = v \otimes' w$ koşulunu sağlayan tek bir $\varphi : T \to T'$ doğrusal dönüşümü vardır ve $\varphi$ bir izomorfizmadır.
+2. $(T, \otimes)$ ve $(T', \otimes')$, $V$ ile $W$'nin iki tensör çarpımı ise, öyle tek bir $\varphi : T \to T'$ doğrusal dönüşümü vardır ki her $v$ ve $w$ için $\varphi(v \otimes w) = v \otimes' w$ olur ve $\varphi$ bir izomorfizmadır.
 :::
 
 ::: proof

@@ -80,7 +80,7 @@ $n = 1, \dots, 20$ için logaritmik ölçekte büyüme merdiveni. $2^n$ gibi bir
 
 ## Sınırı olan artan diziler
 
-Birçok dizinin limiti için bir formül yoktur. Bunlar için, limitin ne olduğunu söylemeden var olduğunu ispatlamanın bir yoluna ihtiyacımız var. Aşağıdaki teorem en yararlı olanıdır. S20'deki gibi, her $n$ için $a_n \le a_{n+1}$ ise dizi *artandır*. Her $n$ için $a_n \le B$ olacak şekilde bir $B$ sayısı varsa dizi *üstten sınırlıdır*.
+Birçok dizinin limiti için bir formül yoktur. Bunlar için, limitin ne olduğunu söylemeden var olduğunu ispatlamanın bir yoluna ihtiyacımız var. Aşağıdaki teorem en yararlı olanıdır. S20'deki gibi, her $n$ için $a_n \le a_{n+1}$ ise dizi *artandır*. $a_n \le B$ eşitsizliğini her $n$ için sağlayan bir $B$ sayısı varsa dizi *üstten sınırlıdır*.
 
 ::: theorem thm:sql-monotone (Artan ve sınırlı)
 Üstten sınırlı artan bir dizinin limiti vardır. Alttan sınırlı azalan bir dizinin limiti vardır.

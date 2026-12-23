@@ -45,7 +45,7 @@ $\Rightarrow A \vee B$ sekuenti LJ + Cut'ta türetilebiliyorsa, $\Rightarrow A$ 
 Alt formül özelliği formülleri sınırlar ama solda bir formülün kopya sayısını sınırlamaz. Ayrıca $\mathrm{L}{\to}$ kuralı esas formülünü sol öncülünde tutar. Bu yüzden @sec:cutel-sequents kısmındaki arama sonsuza kadar sürebilir ve @sec:cutel-g4ip kısmı aramanın sürdüğü bir sekuent gösterir. @sec:cutel-structural kısmındaki yapısal kurallar, aramamız gereken yüksekliğe bir sınır verir.
 
 ::: proposition prop:cutel-decidable (LJ karar verilebilirdir)
-Her sekuent için, onun LJ'de türetilebilir olup olmadığına karar veren bir algoritma vardır.
+Öyle bir algoritma vardır ki her sekuent için, onun LJ'de türetilebilir olup olmadığına karar verir.
 :::
 
 ::: proof

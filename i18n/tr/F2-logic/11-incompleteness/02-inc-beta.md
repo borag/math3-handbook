@@ -21,7 +21,7 @@ $$ w < S(S(i) \cdot d) \wedge \exists q < S(c) \; \bigl( c = q \cdot S(S(i) \cdo
 @prop:pa-delta-zero-absolute gereğince $\mathsf{Q}$, $B$ formülünün sayı terimleriyle verilen her örneğine karar verir.
 
 ::: theorem thm:inc-beta (β lemması)
-Doğal sayılardan oluşan her sonlu $a_0, a_1, \dots, a_k$ dizisi için, her $i \leq k$ için $\beta(c, d, i) = a_i$ olacak şekilde $c, d \in \mathbb{N}$ vardır.
+Doğal sayılardan oluşan her sonlu $a_0, a_1, \dots, a_k$ dizisi için, öyle $c, d \in \mathbb{N}$ vardır ki her $i \leq k$ için $\beta(c, d, i) = a_i$ olur.
 :::
 
 ::: proof
@@ -31,7 +31,7 @@ $s$, $k, a_0, \dots, a_k$ sayılarının en büyüğü olsun ve $d = s!$ alalım
 $$ (j + 1) m_i - (i + 1) m_j = (j + 1) - (i + 1) = j - i . $$
 Böylece $p \leq j - i \leq k \leq s$ olur ve $p$, $s! = d$ sayısını böler. Ama $p$, $m_i = 1 + (i + 1) d$ sayısını da böler, yani $p$, $1$'i böler. Bu yanlıştır.
 
-İkinci olarak, her $i$ için $a_i \leq s \leq d < m_i$ olur. Çin kalan teoremi (@thm:chinese-remainder) $k$ kez uygulandığında, her $i \leq k$ için $c \equiv a_i \pmod{m_i}$ olacak şekilde bir $c$ vardır. $0 \leq a_i < m_i$ olduğundan $c$ sayısının $m_i$ ile bölümünden kalan $a_i$'dir, yani $\beta(c, d, i) = a_i$.
+İkinci olarak, her $i$ için $a_i \leq s \leq d < m_i$ olur. Çin kalan teoremi (@thm:chinese-remainder) $k$ kez uygulandığında, öyle bir $c$ vardır ki her $i \leq k$ için $c \equiv a_i \pmod{m_i}$ olur. $0 \leq a_i < m_i$ olduğundan $c$ sayısının $m_i$ ile bölümünden kalan $a_i$'dir, yani $\beta(c, d, i) = a_i$.
 :::
 
 ::: lean thm:inc-beta

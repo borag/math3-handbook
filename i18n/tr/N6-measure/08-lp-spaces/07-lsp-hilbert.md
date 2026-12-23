@@ -53,7 +53,7 @@ Madde 3'te $y_0$, $x$'in $M$ üzerindeki ortogonal izdüşümüdür ve $x = y_0 
 Bir $g \in L^2$ sabitleyin. O zaman $\Lambda f = \langle f, g \rangle$, $f$'de doğrusaldır ve $|\Lambda f| \le \lVert g \rVert_2 \lVert f \rVert_2$ olur. Örneğin $L^2[0, 1]$ üzerinde $\Lambda f = \int_0^{1/2} f$ fonksiyoneli $g = \mathbf{1}_{[0, 1/2]}$ ile elde edilir. Sınırlı her doğrusal fonksiyonel bu biçimde ortaya çıkar.
 
 ::: proposition prop:lsp-l2-functional ($L^2$ üzerinde Riesz temsili)
-$H$ bir Hilbert uzayı olsun ve $\Lambda : H \to \mathbb{R}$, her $x$ için $|\Lambda x| \le A \lVert x \rVert$ olan doğrusal bir dönüşüm olsun. O zaman her $x \in H$ için $\Lambda x = \langle x, g \rangle$ koşulunu sağlayan tek bir $g \in H$ vardır. $H = L^2(\mu)$ için bu, $\Lambda f = \int f g \, d\mu$ demektir.
+$H$ bir Hilbert uzayı olsun ve $\Lambda : H \to \mathbb{R}$, her $x$ için $|\Lambda x| \le A \lVert x \rVert$ olan doğrusal bir dönüşüm olsun. O zaman öyle tek bir $g \in H$ vardır ki her $x \in H$ için $\Lambda x = \langle x, g \rangle$ olur. $H = L^2(\mu)$ için bu, $\Lambda f = \int f g \, d\mu$ demektir.
 :::
 
 ::: proof

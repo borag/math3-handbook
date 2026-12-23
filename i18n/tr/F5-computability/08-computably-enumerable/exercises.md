@@ -63,7 +63,7 @@ Post, $\overline{S}$ kümesi sonsuz olan ve hiçbir sonsuz h.s. küme içermeyen
 :::
 
 ::: exercise exr:cenum-kleene1938 {level=4 source=kleene1938}
-Kleene özyineleme teoremini şu biçimde ifade etti: her kısmi hesaplanabilir $\psi(z, x)$ için, her $x$ için $\varphi_e(x) \simeq \psi(e, x)$ olacak şekilde bir $e$ vardır. Bunu @thm:cenum-recursion teoreminden çıkarın ve @thm:cenum-recursion teoremini bundan çıkarın.
+Kleene özyineleme teoremini şu biçimde ifade etti: her kısmi hesaplanabilir $\psi(z, x)$ için, öyle bir $e$ vardır ki her $x$ için $\varphi_e(x) \simeq \psi(e, x)$ olur. Bunu @thm:cenum-recursion teoreminden çıkarın ve @thm:cenum-recursion teoremini bundan çıkarın.
 :::
 
 ::: exercise exr:cenum-thompson1984 {level=4 source=thompson1984}

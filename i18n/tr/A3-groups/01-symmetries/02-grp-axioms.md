@@ -20,7 +20,7 @@ Bir $G$ kümesi üzerinde **ikili işlem** (binary operation), $G \times G \to G
 Bir ikili işlemle birlikte verilen bir $G$ kümesi aşağıdaki özellikleri sağlıyorsa $G$'ye bir **grup** (group) denir:
 
 1. (birleşme) $G$ içindeki her $a, b, c$ için $(ab)c = a(bc)$;
-2. (birim eleman) $G$ içinde, $G$ içindeki her $a$ için $ea = a = ae$ olacak şekilde bir $e$ elemanı vardır;
+2. (birim eleman) $G$ içinde, öyle bir $e$ elemanı vardır ki $G$ içindeki her $a$ için $ea = a = ae$ olur;
 3. (ters elemanlar) $G$ içindeki her $a$ için, $G$ içinde $ab = e = ba$ olacak şekilde bir $b$ elemanı vardır.
 :::
 

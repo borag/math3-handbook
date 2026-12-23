@@ -30,7 +30,7 @@ Bir doğrusal dönüşümün izi doğrusaldır; $a$'yı $a$ ile çarpmaya gönde
 ## Her doğrusal fonksiyonel bir izdir
 
 ::: theorem thm:ffc-trace-functionals (Fonksiyoneller ve iz)
-Her $\mathbb{F}_q$-doğrusal $\lambda \colon F \to \mathbb{F}_q$ dönüşümü için, bütün $x \in F$'lerde $\lambda(x) = \operatorname{Tr}(ax)$ olan tek bir $a \in F$ vardır.
+Her $\mathbb{F}_q$-doğrusal $\lambda \colon F \to \mathbb{F}_q$ dönüşümü için, öyle tek bir $a \in F$ vardır ki bütün $x \in F$'ler için $\lambda(x) = \operatorname{Tr}(ax)$ olur.
 :::
 
 ::: proof

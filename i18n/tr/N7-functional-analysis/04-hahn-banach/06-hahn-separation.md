@@ -11,7 +11,7 @@ $X$ bir normlu uzay olsun. $f \ne 0$ olan $f \in X^*$ ve gerçek bir $c$ sayıs�
 ## Bir nokta ve açık bir dışbükey küme
 
 ::: lemma lem:hahn-point-open (Açık bir dışbükey kümenin dışındaki bir nokta)
-$C$, bir $X$ normlu uzayının boş olmayan açık ve dışbükey bir alt kümesi olsun ve $x_0 \in X$, $x_0 \notin C$ olsun. O zaman her $x \in C$ için $f(x) < f(x_0)$ olan bir $f \in X^*$ vardır.
+$C$, bir $X$ normlu uzayının boş olmayan açık ve dışbükey bir alt kümesi olsun ve $x_0 \in X$, $x_0 \notin C$ olsun. O zaman öyle bir $f \in X^*$ vardır ki her $x \in C$ için $f(x) < f(x_0)$ olur.
 :::
 
 ::: proof
@@ -28,7 +28,7 @@ $$ f(a) < c \le f(b) \qquad \text{şu elemanların hepsi için: } a \in A , \ b 
 :::
 
 ::: proof
-$C = A - B = \{ a - b : a \in A, \ b \in B \}$ olsun. $A$ ve $B$ dışbükey olduğundan $C$ dışbükeydir. $b \in B$ üzerinden $A - b$ açık kümelerinin birleşimi olduğundan açıktır. Boş değildir ve $A \cap B = \emptyset$ olduğundan $0 \notin C$ olur. $x_0 = 0$ ile @lem:hahn-point-open gereğince, bütün $a \in A$ ve $b \in B$ için $f(a - b) < 0$, yani $f(a) < f(b)$ olan bir $f \in X^*$ vardır.
+$C = A - B = \{ a - b : a \in A, \ b \in B \}$ olsun. $A$ ve $B$ dışbükey olduğundan $C$ dışbükeydir. $b \in B$ üzerinden $A - b$ açık kümelerinin birleşimi olduğundan açıktır. Boş değildir ve $A \cap B = \emptyset$ olduğundan $0 \notin C$ olur. $x_0 = 0$ ile @lem:hahn-point-open gereğince, öyle bir $f \in X^*$ vardır ki bütün $a \in A$ ve $b \in B$ için $f(a - b) < 0$, yani $f(a) < f(b)$ olur.
 
 $c = \sup_A f$ olsun. O zaman $c$ sonludur ve $f(a) \le c \le f(b)$ olur. Ayrıca $f \ne 0$'dır, dolayısıyla bir $z$ için $f(z) = 1$ olur. $A$ açık olduğundan, $a \in A$ için $a + s z$ noktası bir $s > 0$ için $A$ içindedir. Demek ki $f(a) < f(a) + s = f(a + s z) \le c$ olur.
 :::

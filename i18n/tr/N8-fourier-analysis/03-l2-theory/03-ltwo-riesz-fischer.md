@@ -9,7 +9,7 @@ reviewed_by: ""
 $\ell^2(\mathbb{Z})$, $\sum_n |c_n|^2 < \infty$ olan karmaşık $c = (c_n)_{n \in \mathbb{Z}}$ dizilerinin uzayı olsun. Bu, $\langle a, c \rangle = \sum_n \overline{a_n} c_n$ ile bir Hilbert uzayıdır: $\mathbb{Z}$ üzerindeki sayma ölçüsünün $L^2$ uzayıdır ve @thm:lsp-riesz-fischer gereğince tamdır. Bessel eşitsizliği gereğince $f \in L^2(\mathbb{T})$ fonksiyonunun katsayıları bir $\hat f \in \ell^2(\mathbb{Z})$ dizisi oluşturur. $\ell^2(\mathbb{Z})$'nin her dizisi bu yolla elde edilir mi?
 
 ::: theorem thm:ltwo-riesz-fischer (Çember için Riesz-Fischer teoremi)
-$c \in \ell^2(\mathbb{Z})$ olsun. Her $n$ için $\hat f(n) = c_n$ olan bir $f \in L^2(\mathbb{T})$ vardır ve hemen her yerde eşit olan fonksiyonlar bir sayılırsa böyle yalnız bir $f$ vardır. $\sum_{|n| \le N} c_n e_n$ kısmi toplamları $L^2(\mathbb{T})$ içinde $f$'ye yakınsar. $f \mapsto \hat f$ dönüşümü, $L^2(\mathbb{T})$'den $\ell^2(\mathbb{Z})$ üzerine üniter bir izomorfizmadır.
+$c \in \ell^2(\mathbb{Z})$ olsun. Öyle bir $f \in L^2(\mathbb{T})$ vardır ki her $n$ için $\hat f(n) = c_n$ olur; hemen her yerde eşit olan fonksiyonlar bir sayılırsa böyle yalnız bir $f$ vardır. $\sum_{|n| \le N} c_n e_n$ kısmi toplamları $L^2(\mathbb{T})$ içinde $f$'ye yakınsar. $f \mapsto \hat f$ dönüşümü, $L^2(\mathbb{T})$'den $\ell^2(\mathbb{Z})$ üzerine üniter bir izomorfizmadır.
 :::
 
 ::: proof

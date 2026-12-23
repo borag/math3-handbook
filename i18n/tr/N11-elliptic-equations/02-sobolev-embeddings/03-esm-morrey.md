@@ -52,7 +52,7 @@ $$ \lVert u \rVert_{C^{m,\gamma}(\bar U)} = \sum_{|\alpha| \le m} \sup_U |\parti
 $[u]_\gamma < \infty$ ise $u$ düzgün süreklidir. Demek ki $\bar U$'ya tek bir sürekli genişletmesi vardır ve gösterimdeki çizgi yerindedir.
 
 ::: theorem thm:esm-morrey (Morrey eşitsizliği)
-$n \ge 1$, $n < p < \infty$ ve $\gamma = 1 - \frac np$ olsun. Her $u \in W^{1,p}(\mathbb{R}^n)$, hemen her yerde sürekli bir fonksiyona eşittir; ona da $u$ deriz. Yalnızca $n$ ve $p$'ye bağlı $C$ sabitleriyle, $\mathbb{R}^n$'deki bütün $x \ne y$'ler için, **Morrey eşitsizliği** (Morrey's inequality) geçerlidir:
+$n \ge 1$, $n < p < \infty$ ve $\gamma = 1 - \frac np$ olsun. Her $u \in W^{1,p}(\mathbb{R}^n)$, sürekli bir fonksiyona hemen her yerde eşittir; ona da $u$ deriz. Yalnızca $n$ ve $p$'ye bağlı $C$ sabitleriyle, $\mathbb{R}^n$'deki bütün $x \ne y$'ler için, **Morrey eşitsizliği** (Morrey's inequality) geçerlidir:
 $$ |u(x) - u(y)| \le C \, |x - y|^\gamma \, \lVert \nabla u \rVert_{L^p(B)} , \qquad B = B_{2|x-y|}(x) , $$ {#eq:esm-morrey}
 ve $\sup |u| \le C \lVert u \rVert_{W^{1,p}(\mathbb{R}^n)}$'dir. Özellikle $u \in C^{0,\gamma}(\mathbb{R}^n)$'dir.
 :::

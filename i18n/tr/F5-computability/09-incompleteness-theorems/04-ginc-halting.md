@@ -17,7 +17,7 @@ $e \in K$ için $\kappa(\bar{e})$ cümleleri $\mathsf{Q}$'nun teoremleridir. Her
 $\kappa(\bar{e})$ cümlesi doğru olduğunda ispatlanabilir, ama yanlış olduğunda $\mathsf{Q}$ onu çürütmeyebilir. Rosser'ın yöntemi bunu iki ayrık h.s. küme için düzeltir: birinin tanığını ötekinin tanıklarıyla karşılaştırın ve küçük olan kazansın.
 
 ::: proposition prop:ginc-rosser (Rosser karşılaştırması)
-$A, B \subseteq \mathbb{N}$ iki ayrık h.s. küme olsun. Her $e \in A$ için $\mathsf{Q} \vdash \alpha(\bar{e})$ ve her $e \in B$ için $\mathsf{Q} \vdash \neg \alpha(\bar{e})$ olacak şekilde bir $\alpha(x)$ formülü vardır.
+$A, B \subseteq \mathbb{N}$ iki ayrık h.s. küme olsun. Öyle bir $\alpha(x)$ formülü vardır ki her $e \in A$ için $\mathsf{Q} \vdash \alpha(\bar{e})$ ve her $e \in B$ için $\mathsf{Q} \vdash \neg \alpha(\bar{e})$ olur.
 :::
 
 ::: proof

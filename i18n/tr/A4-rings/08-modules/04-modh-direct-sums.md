@@ -58,7 +58,7 @@ Bir cisim üzerinde her alt uzayın bir tümleyeni vardır (A2, Bölüm 4). Bir 
 Sıradaki önerme, bir direkt toplam terimini, kendi üzerine giden bir dönüşümle tanır.
 
 ::: proposition prop:modh-summand (Toplam terimleri ve izdüşümler)
-$M$'nin bir $N$ alt modülü ancak ve ancak her $n \in N$ için $p(n) = n$ olan bir $p: M \to N$ homomorfizması varsa $M$'nin bir direkt toplam terimidir. O zaman $M = N \oplus \ker p$ olur.
+$M$'nin bir $N$ alt modülü ancak ve ancak $p(n) = n$ eşitliğini her $n \in N$ için sağlayan bir $p: M \to N$ homomorfizması varsa $M$'nin bir direkt toplam terimidir. O zaman $M = N \oplus \ker p$ olur.
 :::
 
 ::: proof

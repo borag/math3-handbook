@@ -17,7 +17,7 @@ Bir kırmızı ve bir siyah topla başlayan Pólya torbasının çekirdekleri; k
 ::: theorem thm:kext-ionescu-tulcea (Polonya uzayları için Ionescu-Tulcea teoremi)
 $E$ bir Polonya uzayı, $\mu$, $E$ üzerinde bir dağılım ve her $n \ge 0$ için $P_n$, $E^{n+1}$'den $E$'ye bir olasılık çekirdeği olsun. $\mathbb{N} = \{0, 1, 2, \ldots\}$ olmak üzere $X_n$, $E^{\mathbb{N}}$'nin koordinatları ve $\mathcal{F}_n = \sigma(X_0, \ldots, X_n)$ olsun.
 
-1. $(E^{\mathbb{N}}, \mathcal{B}(E)^{\otimes \mathbb{N}})$ üzerinde, bütün $n$'ler ve bütün $B_0, \ldots, B_n$ Borel kümeleri için şu eşitliği sağlayan yalnız bir $\mathbb{P}$ olasılığı vardır:
+1. $(E^{\mathbb{N}}, \mathcal{B}(E)^{\otimes \mathbb{N}})$ üzerinde, şu eşitliği bütün $n$'ler ve bütün $B_0, \ldots, B_n$ Borel kümeleri için sağlayan yalnız bir $\mathbb{P}$ olasılığı vardır:
 $$ \mathbb{P}(X_0 \in B_0, \ldots, X_n \in B_n) = \int_{B_0} \mu(dx_0) \int_{B_1} P_0(x_0, dx_1) \cdots \int_{B_n} P_{n-1}(x_0, \ldots, x_{n-1}, dx_n) . $$ {#eq:kext-it-fdd}
 2. $\mathbb{P}$ altında $X_0$'ın dağılımı $\mu$'dür ve her $n$ ve her $B$ Borel kümesi için, hemen hemen kesin olarak, $\mathbb{P}(X_{n+1} \in B \mid \mathcal{F}_n) = P_n(X_0, \ldots, X_n, B)$'dir.
 3. $E$ üzerindeki bir $P$ Markov çekirdeği için $P_n(x_0, \ldots, x_n, \cdot) = P(x_n, \cdot)$ ise $\mathbb{P}$, kanonik zincirin $\mathbb{P}_\mu$ dağılımıdır (@def:mkv-canonical) ve $(X_n)$, çekirdeği $P$ ve başlangıç dağılımı $\mu$ olan bir Markov zinciridir.

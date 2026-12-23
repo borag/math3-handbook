@@ -24,7 +24,7 @@ Değerlerin yaklaşık $\%30$'u tam olarak $1$'dir. Başka hiçbir değer iki ke
 
 $F(x) = \mathbb{P}(X \le x)$ dağılım fonksiyonu bir rastgele değişkenin dağılımını belirler (P1, @thm:cdf-determines-distribution ve @thm:pspace-law-unique). N6 bunun karşıtını verir ve bu, fonksiyonlardan dağılım kurmamızı sağlar.
 
-Hatırlayalım (N6, @thm:omeas-stieltjes). $F \colon \mathbb{R} \to [0, 1]$ azalmayan ve sağdan sürekli olsun; $x \to -\infty$ için $F(x) \to 0$ ve $x \to \infty$ için $F(x) \to 1$ olsun. O zaman $\mathbb{R}$'nin Borel kümeleri üzerinde, her $x$ için $\mu((-\infty, x]) = F(x)$ olacak şekilde tek bir $\mu$ olasılığı vardır.
+Hatırlayalım (N6, @thm:omeas-stieltjes). $F \colon \mathbb{R} \to [0, 1]$ azalmayan ve sağdan sürekli olsun; $x \to -\infty$ için $F(x) \to 0$ ve $x \to \infty$ için $F(x) \to 1$ olsun. O zaman $\mathbb{R}$'nin Borel kümeleri üzerinde öyle tek bir $\mu$ olasılığı vardır ki her $x$ için $\mu((-\infty, x]) = F(x)$ olur.
 
 Demek ki $\mathbb{R}$ üzerindeki bir dağılım ile bir dağılım fonksiyonu aynı veridir. $F$'nin sıçramaları dağılımın atomlarıdır: olasılığın sürekliliğine göre (P1, @thm:continuity-of-probability) $\mu(\{x\}) = F(x) - F(x-)$ olur. Kütlesi $1/n$'den büyük en çok $n$ atom vardır, dolayısıyla atomlar sayılabilir bir küme oluşturur.
 
@@ -146,7 +146,7 @@ Parçaların var olduğunu ispatlıyoruz. Teklik @exr:pspace-decomposition-uniqu
 
 *Kesikli parça.* $A$, $\mu$'nün atomlarının sayılabilir kümesi olsun. $\mu_d(B) = \mu(B \cap A)$ ve $\nu = \mu - \mu_d$ alın; yani $\nu(B) = \mu(B \setminus A)$. O zaman $\mu_d$ kesiklidir ve $\nu$ atomu olmayan sonlu bir ölçüdür.
 
-*Daha büyük bir ölçüye göre yoğunluk.* $\gamma$, yoğunluğu $e^{-x^2/2} / \sqrt{2 \pi} > 0$ olan standart normal dağılım olsun. Bir $B$ Borel kümesi için ancak ve ancak $\lambda(B) = 0$ ise $\gamma(B) = 0$ olur. $\rho = \nu + \gamma$ alın; bu sonlu bir ölçüdür. $\rho(B) = 0$ ise $\nu(B) = 0$ olur. Bu yüzden Radon-Nikodym teoremi (N6, @thm:radn-radon-nikodym), her $B$ için $\nu(B) = \int_B h \, d\rho$ olacak şekilde bir Borel $h \ge 0$ verir. Her $B$ için $\nu(B) \le \rho(B)$ olduğundan $0 \le h \le 1$ alabiliriz.
+*Daha büyük bir ölçüye göre yoğunluk.* $\gamma$, yoğunluğu $e^{-x^2/2} / \sqrt{2 \pi} > 0$ olan standart normal dağılım olsun. Bir $B$ Borel kümesi için ancak ve ancak $\lambda(B) = 0$ ise $\gamma(B) = 0$ olur. $\rho = \nu + \gamma$ alın; bu sonlu bir ölçüdür. $\rho(B) = 0$ ise $\nu(B) = 0$ olur. Bu yüzden Radon-Nikodym teoremi (N6, @thm:radn-radon-nikodym), $\nu(B) = \int_B h \, d\rho$ eşitliğini her $B$ için sağlayan bir Borel $h \ge 0$ verir. Her $B$ için $\nu(B) \le \rho(B)$ olduğundan $0 \le h \le 1$ alabiliriz.
 
 *Tekil parça.* $S = \{ h = 1 \}$ olsun. O zaman $\nu(S) = \int_S h \, d\rho = \rho(S) = \nu(S) + \gamma(S)$, dolayısıyla $\gamma(S) = 0$ ve $\lambda(S) = 0$. $\mu_{sc}(B) = \nu(B \cap S)$ alın. $\nu$'nün atomu olmadığından bunun da atomu yoktur ve sıfır ölçülü $S$ kümesi üzerinde yaşar.
 

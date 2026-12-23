@@ -36,7 +36,7 @@ Bir oyunu simpleks yöntemiyle çözmek için önce bütün kazançlara bir $k$ 
 
 ::: algorithm alg:lpsx-game (Bir matris oyununu çözmek)
 Girdi: tam sayılardan oluşan $m \times n$ boyutlu bir $P$ matrisi.
-1. her $i, j$ için $P_{ij} + k \ge 1$ olacak şekilde bir $k$ seçin
+1. $P_{ij} + k \ge 1$ eşitsizliğini her $i, j$ için sağlayan bir $k$ seçin
 2. “$-\sum_j u_j$ ifadesini minimize edin; kısıtlar: $(P + k) u + w = \mathbf 1$, $u, w \ge 0$” problemini, $w$ tabanından başlayarak Bland kuralıyla @alg:lpsx-tableau ile çözün
 3. optimumda $\sigma = \sum_j u_j$ olsun ve $\pi$ son tabanın çarpanları olsun
 4. $1 / \sigma - k$ değerini, sütun oyuncusunun $x = u / \sigma$ stratejisini ve satır oyuncusunun $y = -\pi / \sigma$ stratejisini döndürün

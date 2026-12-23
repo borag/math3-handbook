@@ -44,7 +44,7 @@ $T = \lambda f n.\, n f (f c_1)$ olsun, böylece $\mathsf{ack} = \lambda m.\, m 
 :::
 
 ::: exercise exr:lcalc-eater {level=3}
-Her $N$ terimi için $M N =_\beta M$ olan bir $M$ terimi bulun ve $M$'nin β-normal biçimi olmadığını ispatlayın.
+$M N =_\beta M$ eşitliğini her $N$ terimi için sağlayan bir $M$ terimi bulun ve $M$'nin β-normal biçimi olmadığını ispatlayın.
 :::
 
 ::: exercise exr:lcalc-bracket-beta {level=3}

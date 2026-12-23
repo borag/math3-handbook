@@ -54,7 +54,7 @@ $$ \partial^\alpha u_\varepsilon(x) = \int_U u(y) \, (\partial^\alpha \rho_\vare
 Zayıf türevler hakkındaki olguların çoğu bu lemmadan gelir: onları pürüzsüz fonksiyonlar için ispatlayın ve $\varepsilon \to 0$ olsun.
 
 ::: proposition prop:esb-constant (Sıfır gradyan)
-$U$ bağlantılı olsun ve $u \in L^1_{\mathrm{loc}}(U)$'nun zayıf gradyanı $\nabla u = 0$ olsun. O zaman $U$ üzerinde hemen her yerde $u = c$ olan bir $c$ sabiti vardır.
+$U$ bağlantılı olsun ve $u \in L^1_{\mathrm{loc}}(U)$'nun zayıf gradyanı $\nabla u = 0$ olsun. O zaman öyle bir $c$ sabiti vardır ki $U$ üzerinde hemen her yerde $u = c$ olur.
 :::
 
 Bir $B \Subset U$ yuvarı üzerinde $u_\varepsilon$ pürüzsüz fonksiyonlarının gradyanı $0$'dır, dolayısıyla bunlar sabittir ve $L^1(B)$'de $u$'ya yakınsarlar. @exr:esb-constant ispatı tamamlar.
@@ -69,7 +69,7 @@ $(0, 1)$ üzerindeki $c$ Cantor fonksiyonu süreklidir, $0$'dan $1$'e artar ve C
 $c$'nin bir $g$ zayıf türevi olduğunu varsayalım. Çıkarılan her aralık üzerinde $c$ sabittir, dolayısıyla orada $g = 0$'dır. Buradan $(0, 1)$ üzerinde hemen her yerde $g = 0$'dır ve @prop:esb-constant gereğince $c$ sabittir. Bu yanlıştır. Demek ki $c$'nin zayıf türevi yoktur ve klasik türevi onun büyümesini betimlemez.
 :::
 
-$1$ boyutta N6'nın teorisi soruyu tam olarak cevaplar. Sınırlı bir aralık üzerindeki bir fonksiyonun $L^1$'de bir zayıf türevi olması, ancak ve ancak fonksiyon hemen her yerde mutlak sürekli bir fonksiyonla aynıysa geçerlidir (@thm:ldiff-ftc ve @exr:esb-interval). Daha yüksek boyutlarda, zayıf türevleri $L^p$'de olan bir fonksiyon, eksenlere paralel hemen her doğru üzerinde mutlak süreklidir (@exr:esb-lines). Ama sıradaki kısmın gösterdiği gibi, sürekli olmayabilir.
+$1$ boyutta N6'nın teorisi soruyu tam olarak cevaplar. Sınırlı bir aralık üzerindeki bir fonksiyonun $L^1$'de bir zayıf türevi olması, ancak ve ancak fonksiyon mutlak sürekli bir fonksiyonla hemen her yerde aynıysa geçerlidir (@thm:ldiff-ftc ve @exr:esb-interval). Daha yüksek boyutlarda, zayıf türevleri $L^p$'de olan bir fonksiyon, eksenlere paralel hemen her doğru üzerinde mutlak süreklidir (@exr:esb-lines). Ama sıradaki kısmın gösterdiği gibi, sürekli olmayabilir.
 
 ::: check chk:esb-weak
 1. $u(x) = |x|^{1/2}$'nin $(-1, 1)$ üzerinde bir zayıf türevi var mıdır? Ya $u(x) = |x|^{-1/2}$'nin?

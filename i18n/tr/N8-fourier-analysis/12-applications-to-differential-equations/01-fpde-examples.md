@@ -27,7 +27,7 @@ $c \in \mathbb{R}$ olsun ve doğru üzerinde $u(x, 0) = f(x)$ ile $u_t + c \, u_
 
 ## Çözüm nedir
 
-$f \in \mathcal{S}(\mathbb{R}^n)$ için denklemi klasik anlamda kontrol edeceğiz. Daha pürüzlü veriler için $u(t)$'nin her $t$ için bir ılımlı distribüsyon olmasına izin veririz. $t$ bir $J$ aralığında olmak üzere $u(t)$ ailesine, her $t \in J$ ve her $\psi \in \mathcal{S}(\mathbb{R}^n)$ için $|u(t)(\psi)| \le C q_N(\psi)$ olan $C$ ve $N$ varsa *sınırlı* deriz. Burada $q_N$, @eq:tdis-qn içindeki yarı normlar toplamıdır. $u'(t)$ türevi eşleşmeden sonra alınır: $u'(t)(\psi)$, $u(t)(\psi)$ sayısının türevidir.
+$f \in \mathcal{S}(\mathbb{R}^n)$ için denklemi klasik anlamda kontrol edeceğiz. Daha pürüzlü veriler için $u(t)$'nin her $t$ için bir ılımlı distribüsyon olmasına izin veririz. $t$ bir $J$ aralığında olmak üzere $u(t)$ ailesine, $|u(t)(\psi)| \le C q_N(\psi)$ eşitsizliğini her $t \in J$ ve her $\psi \in \mathcal{S}(\mathbb{R}^n)$ için sağlayan $C$ ve $N$ varsa *sınırlı* deriz. Burada $q_N$, @eq:tdis-qn içindeki yarı normlar toplamıdır. $u'(t)$ türevi eşleşmeden sonra alınır: $u'(t)(\psi)$, $u(t)(\psi)$ sayısının türevidir.
 
 ::: lemma lem:fpde-product (Bir çarpım kuralı) {lean="none: Mathlib has no differentiable families of tempered distributions"}
 $t \in J$ için $v(t) \in \mathcal{S}'(\mathbb{R}^n)$ sınırlı bir aile olsun. $t \mapsto v(t)(\psi)$, her $\psi \in \mathcal{S}(\mathbb{R}^n)$ için $J$ üzerinde sürekli ve $s \in J$'de, $v'(s)(\psi)$ türeviyle, türevlenebilir olsun. $\varphi_t \in \mathcal{S}(\mathbb{R}^n)$ ve $t \to s$ iken $\mathcal{S}(\mathbb{R}^n)$'de $\frac{\varphi_t - \varphi_s}{t - s} \to \varphi_s'$ olsun. O zaman $t \mapsto v(t)(\varphi_t)$'nin $s$'deki türevi $v'(s)(\varphi_s) + v(s)(\varphi_s')$'dür.

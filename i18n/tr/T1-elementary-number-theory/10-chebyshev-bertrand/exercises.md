@@ -39,7 +39,7 @@ $\pi(x) \log x / x \to 1$, $\theta(x)/x \to 1$ ve $\psi(x)/x \to 1$ önermelerin
 :::
 
 ::: exercise exr:cheb-nth-prime {level=3}
-$p_k$, $k$. asal olsun. @thm:cheb-bounds teoremini kullanarak her $k \geq 2$ için $a\, k \log k \leq p_k \leq b\, k \log k$ eşitsizliğini sağlayan $a, b > 0$ sabitlerinin var olduğunu gösterin.
+$p_k$, $k$. asal olsun. @thm:cheb-bounds teoremini kullanarak $a\, k \log k \leq p_k \leq b\, k \log k$ eşitsizliğini her $k \geq 2$ için sağlayan $a, b > 0$ sabitlerinin var olduğunu gösterin.
 :::
 
 ::: exercise exr:cheb-factorial-square {level=2}

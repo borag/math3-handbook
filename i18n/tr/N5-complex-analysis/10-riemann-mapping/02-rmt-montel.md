@@ -11,7 +11,7 @@ $\mathbb{C}$ içinde her sınırlı dizinin yakınsak bir alt dizisi vardır. $C
 ## Yerel sınırlı ve normal aileler
 
 ::: definition def:rmt-locally-bounded (Yerel sınırlı aile)
-$U$ açık olsun. $U$ üzerindeki fonksiyonlardan oluşan bir $\mathcal{F}$ ailesi, her kompakt $K \subseteq U$ için, her $f \in \mathcal{F}$ ve her $z \in K$ için $|f(z)| \le M_K$ olacak şekilde bir $M_K$ sayısı varsa **yerel sınırlı aile** (locally bounded family) olarak adlandırılır.
+$U$ açık olsun. $U$ üzerindeki fonksiyonlardan oluşan bir $\mathcal{F}$ ailesi, her kompakt $K \subseteq U$ için, $|f(z)| \le M_K$ eşitsizliğini her $f \in \mathcal{F}$ ve her $z \in K$ için sağlayan bir $M_K$ sayısı varsa **yerel sınırlı aile** (locally bounded family) olarak adlandırılır.
 :::
 
 ::: lean def:rmt-locally-bounded
@@ -39,7 +39,7 @@ $[0, 1.25]$ üzerinde $n = 1, 3, 8, 20, 50$ için $x^n$ fonksiyonları, $1.25$ y
 ## Cauchy kestirimlerinden eş süreklilik
 
 ::: proposition prop:rmt-equicontinuous (Yerel sınırlı aileler eş süreklidir)
-$\mathcal{F} \subseteq H(U)$ yerel sınırlı olsun ve $K \subseteq U$ kompakt olsun. O zaman, her $f \in \mathcal{F}$ ve $|z - w| < r$ olan her $z, w \in K$ için $|f(z) - f(w)| \le L |z - w|$ olacak şekilde bir $L$ sayısı vardır. Burada $r > 0$ yalnızca $K$ ve $U$'ya bağlıdır. Özellikle $\mathcal{F}$ üyelerinin $K$ üzerindeki kısıtlamaları eş sürekli bir aile oluşturur (@def:asc-equicontinuous).
+$\mathcal{F} \subseteq H(U)$ yerel sınırlı olsun ve $K \subseteq U$ kompakt olsun. O zaman, öyle bir $L$ sayısı vardır ki her $f \in \mathcal{F}$ ve $|z - w| < r$ olan her $z, w \in K$ için $|f(z) - f(w)| \le L |z - w|$ olur. Burada $r > 0$ yalnızca $K$ ve $U$'ya bağlıdır. Özellikle $\mathcal{F}$ üyelerinin $K$ üzerindeki kısıtlamaları eş sürekli bir aile oluşturur (@def:asc-equicontinuous).
 :::
 
 ::: proof

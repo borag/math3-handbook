@@ -51,7 +51,7 @@ $F$ dönüşümü, $L^1[-\pi, \pi]$'den $c_0$ içine birebir bir operatördür v
 
 *Birebir.* $F f = 0$ ve $G(x) = \int_{-\pi}^x f$ olsun. O zaman $G$ süreklidir ve $G(-\pi) = 0 = \pi a_0 = G(\pi)$ olur. Bir kısmi integrasyon, $k \ge 1$ için $G$'nin $a_k$ ve $b_k$ katsayılarının $0$ olduğunu gösterir. @thm:hilb-trig-complete gereğince $G$ sabittir, dolayısıyla $G = 0$ ve @thm:ldiff-lebesgue-differentiation gereğince hemen her yerde $f = G' = 0$ olur. Ayrıntıları @exr:omap-fourier-injective verir.
 
-*Örten değil.* $F$, $c_0$ üzerine örten olsaydı @thm:omap-bounded-inverse, her $f$ için $\lVert f \rVert_1 \le C \lVert F f \rVert_\infty$ olan bir $C$ sabiti verirdi. @eq:baire-dirichlet-kernel ile verilen $D_n = 1 + 2 \sum_{k=1}^n \cos k t$ Dirichlet çekirdeğinde $0 \le k \le n$ için $a_k = 2$'dir ve öteki bütün katsayılar $0$'dır. Demek ki $\lVert F D_n \rVert_\infty = 2$ olur, oysa @eq:baire-lebesgue-constants gereğince $\lVert D_n \rVert_1 = 2 \pi L_n \to \infty$'dur.
+*Örten değil.* $F$, $c_0$ üzerine örten olsaydı @thm:omap-bounded-inverse, $\lVert f \rVert_1 \le C \lVert F f \rVert_\infty$ eşitsizliğini her $f$ için sağlayan bir $C$ sabiti verirdi. @eq:baire-dirichlet-kernel ile verilen $D_n = 1 + 2 \sum_{k=1}^n \cos k t$ Dirichlet çekirdeğinde $0 \le k \le n$ için $a_k = 2$'dir ve öteki bütün katsayılar $0$'dır. Demek ki $\lVert F D_n \rVert_\infty = 2$ olur, oysa @eq:baire-lebesgue-constants gereğince $\lVert D_n \rVert_1 = 2 \pi L_n \to \infty$'dur.
 :::
 
 İlk kısım Riemann-Lebesgue lemmasıdır. $F$'nin örten olmadığının ispatı, $F$'nin görüntü kümesinin dışında belirli bir sıfır limitli dizi bulmaz. @fig:omap-fourier içindeki resmin gösterdiği gibi, $L^1$ fonksiyonlarının katsayıları $0$'a birçok farklı hızda yakınsar.

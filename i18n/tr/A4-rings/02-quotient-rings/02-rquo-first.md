@@ -11,7 +11,7 @@ Bir bölüm halkası sınıflarla tanımlanır ve sınıfları gözünüzün ön
 ## Bir bölüm halkasından çıkan dönüşümler
 
 ::: proposition prop:rquo-universal (Bölüm halkasından çıkan dönüşümler)
-$I$, $R$ halkasının bir ideali olsun ve $\varphi : R \to S$, $I \subseteq \ker \varphi$ olan bir halka homomorfizması olsun. O zaman $R$'deki her $a$ için $\bar\varphi(a + I) = \varphi(a)$ olan tek bir $\bar\varphi : R/I \to S$ halka homomorfizması vardır.
+$I$, $R$ halkasının bir ideali olsun ve $\varphi : R \to S$, $I \subseteq \ker \varphi$ olan bir halka homomorfizması olsun. O zaman öyle tek bir $\bar\varphi : R/I \to S$ halka homomorfizması vardır ki $R$'deki her $a$ için $\bar\varphi(a + I) = \varphi(a)$ olur.
 :::
 
 ::: proof

@@ -126,7 +126,7 @@ Tüm $m, n$ için:
 :::
 
 ::: theorem thm:prec-ackermann-dominates (Ackermann-Péter baskındır)
-Her ilkel özyinelemeli $f \colon \mathbb{N}^k \to \mathbb{N}$ fonksiyonu için, tüm $x \in \mathbb{N}^k$ değerlerinde $f(x) < A(m, \max x)$ olacak şekilde bir $m$ sayısı vardır.
+Her ilkel özyinelemeli $f \colon \mathbb{N}^k \to \mathbb{N}$ fonksiyonu için, öyle bir $m$ sayısı vardır ki tüm $x \in \mathbb{N}^k$ değerlerinde $f(x) < A(m, \max x)$ olur.
 :::
 
 ::: proof
@@ -160,7 +160,7 @@ $n \mapsto A(n, n)$ fonksiyonu ilkel özyinelemeli değildir, $A$ da değildir. 
 :::
 
 ::: proof
-$d(n) = A(n, n)$ fonksiyonunun ilkel özyinelemeli olduğunu varsayın. @thm:prec-ackermann-dominates teoremine göre tüm $n$ için $d(n) < A(m, n)$ olacak şekilde bir $m$ vardır. $n = m$ noktasında bu $A(m, m) < A(m, m)$ der ve bu yanlıştır. $A$ ilkel özyinelemeli olsaydı, $d = A \circ (\operatorname{proj}^1_1, \operatorname{proj}^1_1)$ de öyle olurdu. İkisi de @prop:prec-ackermann-computable önermesiyle hesaplanabilirdir.
+$d(n) = A(n, n)$ fonksiyonunun ilkel özyinelemeli olduğunu varsayın. @thm:prec-ackermann-dominates teoremine göre öyle bir $m$ vardır ki tüm $n$ için $d(n) < A(m, n)$ olur. $n = m$ noktasında bu $A(m, m) < A(m, m)$ der ve bu yanlıştır. $A$ ilkel özyinelemeli olsaydı, $d = A \circ (\operatorname{proj}^1_1, \operatorname{proj}^1_1)$ de öyle olurdu. İkisi de @prop:prec-ackermann-computable önermesiyle hesaplanabilirdir.
 :::
 
 Demek ki ilkel özyinelemeli fonksiyonlar, hesaplanabilir tam fonksiyonların hepsi değildir. @thm:prec-loop teoremine göre hiçbir LOOP programı, derinliği ne olursa olsun, $A$'yı hesaplamaz: @alg:prec-ackermann programı, başlarken kaç tur döneceği bilinmeyen bir döngüye ihtiyaç duyar.

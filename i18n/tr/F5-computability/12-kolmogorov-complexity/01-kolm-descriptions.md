@@ -41,7 +41,7 @@ Girdi: $n$ uzunluğunda bir $x$ dizgisi.
 Daha iyi bir makine daha çok örüntü bulur. $U$ makinesi, bir sabit farkıyla her makine kadar iyidir.
 
 ::: theorem thm:kolm-invariance (Değişmezlik teoremi)
-Her $M$ makinesi için, her $x$ dizgisinde $C(x) \le C_M(x) + c_M$ olacak şekilde bir $c_M$ sabiti vardır. $e$, $M$'nin bir indisi ise $c_M = |\hat{e}| = 2 \lfloor \log_2(e + 1) \rfloor + 1$ alınabilir.
+Her $M$ makinesi için, öyle bir $c_M$ sabiti vardır ki her $x$ dizgisi için $C(x) \le C_M(x) + c_M$ olur. $e$, $M$'nin bir indisi ise $c_M = |\hat{e}| = 2 \lfloor \log_2(e + 1) \rfloor + 1$ alınabilir.
 :::
 
 ::: proof
@@ -55,8 +55,8 @@ Değişmezlik teoreminin ispatı. $x$'in $M_e$ makinesi için bir $p$ betimlemes
 :::
 
 ::: proposition prop:kolm-upper (Üst sınırlar)
-1. Her $x$ için $C(x) \le |x| + c$ olacak şekilde bir $c$ sabiti vardır.
-2. Dizgilerden dizgilere giden her hesaplanabilir $f$ için, her $x$'te $C(f(x)) \le C(x) + c_f$ olacak şekilde bir $c_f$ sabiti vardır.
+1. Öyle bir $c$ sabiti vardır ki her $x$ için $C(x) \le |x| + c$ olur.
+2. Dizgilerden dizgilere giden her hesaplanabilir $f$ için, öyle bir $c_f$ sabiti vardır ki her $x$ için $C(f(x)) \le C(x) + c_f$ olur.
 :::
 
 ::: proof

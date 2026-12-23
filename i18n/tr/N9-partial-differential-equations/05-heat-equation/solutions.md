@@ -42,7 +42,7 @@ reviewed_by: ""
 ::: answer chk:pht-growth
 1. $\sigma = S - t$ olsun; o zaman $\Phi_S = \sigma^{-1/2} e^{x^2/(4\sigma)}$'dır. Buradan $\partial_t \Phi_S = \big( \frac{1}{2\sigma} + \frac{x^2}{4\sigma^2} \big) \Phi_S$'dir. Ayrıca $\partial_x \Phi_S = \frac{x}{2\sigma} \Phi_S$ ve $\partial_x^2 \Phi_S = \big( \frac{1}{2\sigma} + \frac{x^2}{4\sigma^2} \big) \Phi_S$'dir.
 2. Alttan sınıra, $u \ge -Ae^{a|x|^2}$'ye; bu, $-u$ için üstten sınırdır. Sağlanır, çünkü $u$ sınırlıdır.
-3. Evet. $4aT < 1$ olan bir $a > 0$ seçin. Bütün $x$'ler için $|x| \le Ae^{ax^2}$ olan bir $A$ sayısı vardır. Demek ki hem $u$ hem veriler sınırları sağlar ve @cor:pht-well-posed uygulanır.
+3. Evet. $4aT < 1$ olan bir $a > 0$ seçin. Öyle bir $A$ sayısı vardır ki bütün $x$'ler için $|x| \le Ae^{ax^2}$ olur. Demek ki hem $u$ hem veriler sınırları sağlar ve @cor:pht-well-posed uygulanır.
 :::
 
 ::: answer chk:pht-tychonoff

@@ -30,7 +30,7 @@ $L = 1$ ve $M = 2$ olan iki aday limit ve çevrelerinde yarı genişliği $\tfra
 ## Sınırlı diziler
 
 ::: definition def:bounded-sequence (Sınırlı dizi)
-Her $n$ için $\lvert a_n \rvert \le M$ olmasını sağlayan bir $M$ sayısı varsa $(a_n)$ dizisine **sınırlı dizi** (bounded sequence) denir. Her $n$ için $a_n \le B$ olmasını sağlayan bir $B$ varsa dizi üstten sınırlıdır. Her $n$ için $a_n \ge b$ olmasını sağlayan bir $b$ varsa dizi alttan sınırlıdır.
+$\lvert a_n \rvert \le M$ eşitsizliğini her $n$ için sağlayan bir $M$ sayısı varsa $(a_n)$ dizisine **sınırlı dizi** (bounded sequence) denir. $a_n \le B$ eşitsizliğini her $n$ için sağlayan bir $B$ varsa dizi üstten sınırlıdır. $a_n \ge b$ eşitsizliğini her $n$ için sağlayan bir $b$ varsa dizi alttan sınırlıdır.
 :::
 
 Yani $(a_n)$ dizisi ancak ve ancak değer kümesi @def:reals-bounded anlamında sınırlı bir küme ise sınırlıdır. $1/n$ ve $(-1)^n$ dizileri sınırlıdır; $M = 1$ alınabilir. $n^2$ dizisi 0 ile alttan sınırlıdır ama üstten sınırlı değildir.

@@ -83,13 +83,13 @@ $\mathbb{Z}[\sqrt{-5}]$ içinde $(6)$ için iki ağaç. Ortadaki $P, P, Q, Q'$ d
 ::: proposition prop:dede-crt (Önceden verilen kalan sınıfları ve değerlemeler)
 $A$ bir Dedekind bölgesi ve $\mathfrak{p}_1, \dots, \mathfrak{p}_r$ sıfırdan ve birbirinden farklı asallar olsun.
 
-1. $a_i \in A$ ve $n_i \ge 0$ tam sayıları için, her $i$ için $a \equiv a_i \pmod{\mathfrak{p}_i^{n_i}}$ olan bir $a \in A$ vardır.
-2. $I$ sıfırdan farklı bir kesirli ideal olsun. Her $i$ için $v_{\mathfrak{p}_i}(\alpha) = v_{\mathfrak{p}_i}(I)$ olan, sıfırdan farklı bir $\alpha \in I$ vardır.
+1. $a_i \in A$ ve $n_i \ge 0$ tam sayıları için, öyle bir $a \in A$ vardır ki her $i$ için $a \equiv a_i \pmod{\mathfrak{p}_i^{n_i}}$ olur.
+2. $I$ sıfırdan farklı bir kesirli ideal olsun. Sıfırdan farklı öyle bir $\alpha \in I$ vardır ki her $i$ için $v_{\mathfrak{p}_i}(\alpha) = v_{\mathfrak{p}_i}(I)$ olur.
 :::
 
 ::: proof
 1. $\mathfrak{p}_i$'ler farklı maksimal ideallerdir, dolayısıyla $\mathfrak{p}_i^{n_i}$ kuvvetleri ikişer ikişer aralarında asaldır (A4, @lem:rcrt-coprime-product). Çin kalan teoremini (A4, @thm:rcrt-crt) uygulayın.
-2. $I$'yı $A$'nın sıfırdan farklı bir elemanıyla çarptıktan sonra $I \subseteq A$ olduğunu varsayabiliriz. Listeye $I$'yı bölen asalları ekleyin ve $n_i = v_{\mathfrak{p}_i}(I)$ koyun. Liste boş ise $I = A$'dır ve $\alpha = 1$ işe yarar. Değilse $a_i \notin \mathfrak{p}_i^{n_i + 1}$ olan $a_i \in \mathfrak{p}_i^{n_i}$ seçin. Bu olanaklıdır, çünkü çarpanlara tek türlü ayrılış gereğince iki kuvvet farklıdır. 1. madde gereğince, her $i$ için $\alpha \equiv a_i \pmod{\mathfrak{p}_i^{n_i + 1}}$ olan bir $\alpha \in A$ vardır. O zaman $\alpha$, $\mathfrak{p}_i^{n_i}$ içindedir ve $\mathfrak{p}_i^{n_i + 1}$ içinde değildir, dolayısıyla $\alpha \ne 0$ ve $v_{\mathfrak{p}_i}(\alpha) = n_i$ olur. Öteki her asalda $v_{\mathfrak{p}}(\alpha) \ge 0 = v_{\mathfrak{p}}(I)$'dır. Demek ki $\alpha A \subseteq I$ olur.
+2. $I$'yı $A$'nın sıfırdan farklı bir elemanıyla çarptıktan sonra $I \subseteq A$ olduğunu varsayabiliriz. Listeye $I$'yı bölen asalları ekleyin ve $n_i = v_{\mathfrak{p}_i}(I)$ koyun. Liste boş ise $I = A$'dır ve $\alpha = 1$ işe yarar. Değilse $a_i \notin \mathfrak{p}_i^{n_i + 1}$ olan $a_i \in \mathfrak{p}_i^{n_i}$ seçin. Bu olanaklıdır, çünkü çarpanlara tek türlü ayrılış gereğince iki kuvvet farklıdır. 1. madde gereğince öyle bir $\alpha \in A$ vardır ki her $i$ için $\alpha \equiv a_i \pmod{\mathfrak{p}_i^{n_i + 1}}$ olur. O zaman $\alpha$, $\mathfrak{p}_i^{n_i}$ içindedir ve $\mathfrak{p}_i^{n_i + 1}$ içinde değildir, dolayısıyla $\alpha \ne 0$ ve $v_{\mathfrak{p}_i}(\alpha) = n_i$ olur. Öteki her asalda $v_{\mathfrak{p}}(\alpha) \ge 0 = v_{\mathfrak{p}}(I)$'dır. Demek ki $\alpha A \subseteq I$ olur.
 :::
 
 ::: proposition prop:dede-two-generators (İki üreteç)

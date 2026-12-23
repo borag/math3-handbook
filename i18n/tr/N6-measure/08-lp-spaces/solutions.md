@@ -177,5 +177,5 @@ $\delta > 0$ olsun ve $f_1, \dots, f_N$ merkezli $\delta$ yarıçaplı yuvarlar 
 
 1. $\lVert f \rVert_p < \max_i \lVert f_i \rVert_p + \delta$.
 2. @prop:lsp-translation gereğince, bütün $i$ ve $|h| < \eta$ için $\lVert \tau_h f_i - f_i \rVert_p < \delta$ olacak şekilde bir $\eta > 0$ vardır. $\tau_h$ normları koruduğundan $\lVert \tau_h f - f \rVert_p \le \lVert \tau_h (f - f_i) \rVert_p + \lVert \tau_h f_i - f_i \rVert_p + \lVert f_i - f \rVert_p < 3 \delta$.
-3. Her $i$ için $|f_i|^p \mathbf{1}_{\{|x| > R\}}$, $|f_i|^p$ sınırı altında $R \to \infty$ iken $0$'a yakınsar. Bu yüzden baskın yakınsaklık, bütün $i$ için $\lVert f_i \mathbf{1}_{\{|x| > R\}} \rVert_p < \delta$ olacak şekilde bir $R$ verir. O zaman $\lVert f \mathbf{1}_{\{|x| > R\}} \rVert_p < 2 \delta$.
+3. Her $i$ için $|f_i|^p \mathbf{1}_{\{|x| > R\}}$, $|f_i|^p$ sınırı altında $R \to \infty$ iken $0$'a yakınsar. Bu yüzden baskın yakınsaklık, $\lVert f_i \mathbf{1}_{\{|x| > R\}} \rVert_p < \delta$ eşitsizliğini bütün $i$ için sağlayan bir $R$ verir. O zaman $\lVert f \mathbf{1}_{\{|x| > R\}} \rVert_p < 2 \delta$.
 :::

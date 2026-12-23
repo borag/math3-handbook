@@ -74,7 +74,7 @@ $p$ bir asal sayı olsun.
 ::: exercise exr:idom-universal-localization {level=3}
 $R$ bir tamlık bölgesi olsun ve $S$, $0 \notin S$ olan bir çarpımsal küme olsun. $\varphi : R \to T$, bir değişmeli halka olan $T$'ye giden bir halka homomorfizması olsun ve $S$ içindeki her $s$ için $\varphi(s)$, $T$'nin bir tersinir elemanı olsun.
 
-1. $R$ içindeki bütün $a$ için $\Phi(a/1) = \varphi(a)$ koşulunu sağlayan tek bir $\Phi : S^{-1}R \to T$ halka homomorfizması olduğunu ve $\Phi(a/s) = \varphi(a)\varphi(s)^{-1}$ olduğunu gösterin.
+1. $\Phi(a/1) = \varphi(a)$ eşitliğini $R$ içindeki bütün $a$ için sağlayan tek bir $\Phi : S^{-1}R \to T$ halka homomorfizması olduğunu ve $\Phi(a/s) = \varphi(a)\varphi(s)^{-1}$ olduğunu gösterin.
 2. @thm:idom-universal teoreminin neden $S = R \setminus \{0\}$ durumu olduğunu açıklayın.
 3. $\mathbb{Z}[\tfrac12]$ halkasından $\mathbb{Z}/5$ halkasına giden halka homomorfizmalarını bulun ve $\mathbb{Z}[\tfrac12]$ halkasından $\mathbb{Z}/4$ halkasına giden hiçbir halka homomorfizması olmadığını gösterin.
 :::

@@ -41,7 +41,7 @@ $$ \sum_{j, k = 0}^{N} c_{j-k} \, z_j \, \overline{z_k} \ge 0 \qquad \text{şunl
 Demek ki her $(c_{j-k})_{j,k=0}^{N}$ Toeplitz matrisi pozitif yarı tanımlıdır. $N = 0$ ile $c_0 \ge 0$ elde ederiz. Form gerçek değerli olduğundan matrisler Hermitseldir, dolayısıyla $c_{-m} = \overline{c_m}$ olur. $0$ ve $m$ indislerinin $2 \times 2$ matrisinin determinantı $c_0^2 - |c_m|^2 \ge 0$'dır, dolayısıyla $|c_m| \le c_0$ olur.
 
 ::: theorem thm:ltwo-herglotz (Herglotz teoremi) {lean="none: Mathlib has no positive definite sequences and no Herglotz theorem"}
-Bir $(c_n)_{n \in \mathbb{Z}}$ dizisi, ancak ve ancak $\mathbb{T}$ üzerinde her $n$ için $\hat\mu(n) = c_n$ olan sonlu bir pozitif $\mu$ Borel ölçüsü varsa pozitif tanımlıdır. Böyle yalnız bir ölçü vardır ve $\mu(\mathbb{T}) = c_0$'dır.
+Bir $(c_n)_{n \in \mathbb{Z}}$ dizisi, ancak ve ancak $\mathbb{T}$ üzerinde, $\hat\mu(n) = c_n$ eşitliğini her $n$ için sağlayan sonlu bir pozitif $\mu$ Borel ölçüsü varsa pozitif tanımlıdır. Böyle yalnız bir ölçü vardır ve $\mu(\mathbb{T}) = c_0$'dır.
 :::
 
 Bu teoreme **Herglotz teoremi** (Herglotz's theorem) denir [@herglotz1911]. Yönlerden biri bir hesaptan ibarettir. Karşıtı, ölçüyü aşağıdaki pozitif $p_N$ yoğunluklarının bir limiti olarak kurar; bunlar, $\sum c_n e_n$ biçimsel serisinin Fejér ortalamalarıdır. Limit, $C(\mathbb{T})$ üzerinde pozitif bir fonksiyoneldir ve @thm:rmk-riesz onu bir ölçüye dönüştürür.

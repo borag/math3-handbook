@@ -19,7 +19,7 @@ $f : D \to \mathbb{R}$ ve $c \in D$ olsun. Her $x \in D$ için $f(x) \le f(c)$ i
 Değerler kümesinin supremumu bir değer olduğunda maksimum değer bu supremumdur. Aşağıdaki teorem, kapalı ve sınırlı bir aralıkta sürekli bir fonksiyonda bu üç aksaklıktan hiçbirinin olmadığını söyler. İspatın iki adımı vardır. İlk adım (a) kısmındaki aksaklığı dışarıda bırakır.
 
 ::: lemma lem:int-bounded (Kapalı aralıkta sürekli fonksiyonlar sınırlıdır)
-$f$ fonksiyonu $[a, b]$ üzerinde sürekli olsun. O zaman her $x \in [a, b]$ için $|f(x)| \le K$ olacak şekilde bir $K$ sayısı vardır.
+$f$ fonksiyonu $[a, b]$ üzerinde sürekli olsun. O zaman öyle bir $K$ sayısı vardır ki her $x \in [a, b]$ için $|f(x)| \le K$ olur.
 :::
 
 ::: proof

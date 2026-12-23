@@ -108,7 +108,7 @@ return eigenvectorIn(z, ws)
 ::: corollary cor:nsol-triangular (Çözülebilir cebirler üçgendir) {lean="none: the flag form of Lie's theorem; Mathlib gives a common eigenvector, not a full flag"}
 $V$'nin $\mathbb{C}$ üzerindeki boyutu $n \ge 1$ olsun.
 
-1. $L \subseteq \mathfrak{gl}(V)$ çözülebilirse, her $x \in L$ ve her $i$ için $x V_i \subseteq V_i$ olan bir $0 = V_0 \subset V_1 \subset \dots \subset V_n = V$ bayrağı vardır. Bayrağa uyarlanmış bir tabanda $L$'nin her elemanı üst üçgendir.
+1. $L \subseteq \mathfrak{gl}(V)$ çözülebilirse, öyle bir $0 = V_0 \subset V_1 \subset \dots \subset V_n = V$ bayrağı vardır ki her $x \in L$ ve her $i$ için $x V_i \subseteq V_i$ olur. Bayrağa uyarlanmış bir tabanda $L$'nin her elemanı üst üçgendir.
 2. $L$, $\mathbb{C}$ üzerinde $n$ boyutlu çözülebilir bir Lie cebiri ise $\dim L_i = i$ olan $0 = L_0 \subset L_1 \subset \dots \subset L_n = L$ idealleri vardır.
 :::
 

@@ -17,7 +17,7 @@ $$ \int_0^1 (u' v' + u v) = \int_0^1 f v \qquad \text{şu fonksiyonların her bi
 Problemin bu biçimi $u$'nun yalnızca, $L^2$ içinde olan bir türevini gerektirir. Sol tarafı $u$ ve $v$'ye göre bir çift doğrusal form, sağ tarafı $v$'nin sınırlı bir fonksiyonelidir.
 
 ::: definition def:hilb-coercive (Sınırlı ve koersif çift doğrusal formlar)
-$H$ gerçek bir Hilbert uzayı ve $a : H \times H \to \mathbb{R}$ bir [[bilinear-form|çift doğrusal form]] olsun. Her $u, v$ için $|a(u, v)| \le C \lVert u \rVert \lVert v \rVert$ olmasını sağlayan bir $C$ varsa $a$ formu sınırlıdır. Her $u \in H$ için $a(u, u) \ge \alpha \lVert u \rVert^2$ olmasını sağlayan bir $\alpha > 0$ varsa, sınırlı bir $a$ formuna **koersif çift doğrusal form** (coercive bilinear form) denir.
+$H$ gerçek bir Hilbert uzayı ve $a : H \times H \to \mathbb{R}$ bir [[bilinear-form|çift doğrusal form]] olsun. $|a(u, v)| \le C \lVert u \rVert \lVert v \rVert$ eşitsizliğini her $u, v$ için sağlayan bir $C$ varsa $a$ formu sınırlıdır. $a(u, u) \ge \alpha \lVert u \rVert^2$ eşitsizliğini her $u \in H$ için sağlayan bir $\alpha > 0$ varsa, sınırlı bir $a$ formuna **koersif çift doğrusal form** (coercive bilinear form) denir.
 :::
 
 Form simetrik olmak zorunda değildir. Bir iç çarpım, $\alpha = C = 1$ olan simetrik bir koersif formdur.
@@ -67,7 +67,7 @@ Teorem $u$ için bir formül vermez. Galerkin yöntemi, $H$'nin yerine sonlu boy
 ::: proposition prop:hilb-galerkin (Galerkin yöntemi)
 $H$, $a$ ve $\ell$, @thm:hilb-lax-milgram teoremindeki gibi ve $u$ çözüm olsun; $V \subseteq H$ sonlu boyutlu bir alt uzay olsun.
 
-1. Her $v \in V$ için $a(u_V, v) = \ell(v)$ olan tek bir $u_V \in V$ vardır.
+1. Öyle tek bir $u_V \in V$ vardır ki her $v \in V$ için $a(u_V, v) = \ell(v)$ olur.
 2. Her $v \in V$ için $a(u - u_V, v) = 0$ olur.
 3. $\lVert u - u_V \rVert \le \frac{C}{\alpha} \, \operatorname{dist}(u, V)$.
 :::

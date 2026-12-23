@@ -100,7 +100,7 @@ $f$, $D = D(c, R)$ diski üzerinde sürekli olsun ve kenarları eksenlere parale
 :::
 
 ::: exercise exr:cint-close-curves {level=3}
-$f$, $U$ açık kümesi üzerinde holomorf olsun ve $\gamma_0, \gamma_1 \colon [0, 1] \to U$ kapalı parçalı pürüzsüz eğriler olsun. Her $s$ için $D(\gamma_0(s), \delta) \subseteq U$ olacak şekilde bir $\delta > 0$ alın ve her $s$ için $|\gamma_0(s) - \gamma_1(s)| < \delta$ olduğunu varsayın.
+$f$, $U$ açık kümesi üzerinde holomorf olsun ve $\gamma_0, \gamma_1 \colon [0, 1] \to U$ kapalı parçalı pürüzsüz eğriler olsun. $D(\gamma_0(s), \delta) \subseteq U$ koşulunu her $s$ için sağlayan bir $\delta > 0$ alın ve her $s$ için $|\gamma_0(s) - \gamma_1(s)| < \delta$ olduğunu varsayın.
 
 1. $\eta = \delta - \max_s |\gamma_0(s) - \gamma_1(s)|$ olsun. Her iki eğri de her $[\frac{j}{n}, \frac{j + 1}{n}]$ aralığında $\eta / 2$'den az yer değiştirecek biçimde bir $n$ seçin. Her iki eğrinin bu aralıktaki parçalarının $D(\gamma_0(\frac{j}{n}), \delta)$ diskinde kaldığını gösterin.
 2. $f$ fonksiyonunun bu diskler üzerindeki ilkellerini kullanarak $\oint_{\gamma_0} f = \oint_{\gamma_1} f$ olduğunu gösterin.

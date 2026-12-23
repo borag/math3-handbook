@@ -47,7 +47,7 @@ Devirli grupların bir serbest çarpımı için normal biçim, A3'ün serbest gr
 Her adım, yığının ve ardından okunmamış harflerin belirttiği elemanı korur ve yığını indirgenmiş bir kelime olarak tutar. Sonunda yığın, girdinin elemanı için indirgenmiş bir kelimedir, dolayısıyla @prop:svk-reduced-words gereğince normal biçimdir. Bütün $n_j$'ler $0$ olduğunda bu, serbest grubun indirgenmiş kelimesidir. `examples/G5/freegroup/freegroup.go` dosyasındaki `NormalForm` fonksiyonu bu algoritmayı izler ve `Reduce`, serbest grup durumudur. Testler @chk:svk-free-product sorularının birincisini ve $\mathbb{Z}/2 \ast \mathbb{Z}/2$'de $(s t s)^2 = 1$ bağıntısını kontrol eder.
 
 ::: theorem thm:svk-free-product-universal (Evrensel özellik)
-$H$ bir grup olsun ve her $\alpha$ için $\varphi_\alpha \colon G_\alpha \to H$ bir homomorfizma olsun. Her $\alpha$ için $\varphi \circ \iota_\alpha = \varphi_\alpha$ olan tek bir $\varphi \colon \mathop{\ast}_{\alpha} G_\alpha \to H$ homomorfizması vardır.
+$H$ bir grup olsun ve her $\alpha$ için $\varphi_\alpha \colon G_\alpha \to H$ bir homomorfizma olsun. Öyle tek bir $\varphi \colon \mathop{\ast}_{\alpha} G_\alpha \to H$ homomorfizması vardır ki her $\alpha$ için $\varphi \circ \iota_\alpha = \varphi_\alpha$ olur.
 :::
 
 $G_\alpha$'lar ürettiğinden homomorfizma $\varphi(g_1 \cdots g_m) = \varphi_{\alpha_1}(g_1) \cdots \varphi_{\alpha_m}(g_m)$ olmak zorundadır. Bu formülün bir homomorfizma verdiğinin ispatı @exr:svk-universal-proof alıştırmasıdır. Demek ki serbest çarpım, F6'nın bir sunumla bulduğu gibi, gruplar kategorisinde $G_\alpha$'ların koçarpımıdır.

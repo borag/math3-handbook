@@ -13,7 +13,7 @@ Büyük bir cisimde bir kafesin kaç noktası bulunur? İlk tahmin, hacmin eş h
 Hata sınırdan gelir, dolayısıyla sınır fazla vahşi olmamalıdır. $x \in \mathbb{R}^n$ için $\lVert x \rVert$ Öklid uzunluğu olsun.
 
 ::: definition def:dzet-lipschitz-boundary (Lipschitz sınır)
-Sınırlı bir $D \subset \mathbb{R}^n$ kümesi için, görüntüleri birlikte $\partial D$ sınırını içeren sonlu sayıda $\varphi_1, \dots, \varphi_J \colon [0,1]^{n-1} \to \mathbb{R}^n$ dönüşümü varsa, $D$'nin sınırına **Lipschitz sınır** (Lipschitz boundary) denir. Dönüşümler Lipschitz dönüşümleri olmalıdır: bütün $j$'ler ve bütün $x, y$ için $\lVert \varphi_j(x) - \varphi_j(y) \rVert \leq L\lVert x - y \rVert$ olan bir $L$ sabiti vardır.
+Sınırlı bir $D \subset \mathbb{R}^n$ kümesi için, görüntüleri birlikte $\partial D$ sınırını içeren sonlu sayıda $\varphi_1, \dots, \varphi_J \colon [0,1]^{n-1} \to \mathbb{R}^n$ dönüşümü varsa, $D$'nin sınırına **Lipschitz sınır** (Lipschitz boundary) denir. Dönüşümler Lipschitz dönüşümleri olmalıdır: öyle bir $L$ sabiti vardır ki bütün $j$'ler ve bütün $x, y$ için $\lVert \varphi_j(x) - \varphi_j(y) \rVert \leq L\lVert x - y \rVert$ olur.
 :::
 
 $n = 1$ için $[0,1]^0$ küpü tek bir noktadır ve koşul, $\partial D$'nin sonlu olduğunu söyler. Bir diskin, $J = 1$ ve $\varphi_1(x) = (\cos 2\pi x, \sin 2\pi x)$ ile, bir Lipschitz sınırı vardır. Her kenar için bir dönüşümle, her çokgenin de vardır.

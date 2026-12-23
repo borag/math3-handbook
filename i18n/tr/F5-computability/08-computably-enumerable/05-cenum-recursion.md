@@ -63,7 +63,7 @@ Mathlib teoremi kendi kodları için `Nat.Partrec.Code.fixed_point` olarak ifade
 Sabit nokta bir parametreye göre düzgün biçimde de seçilebilir.
 
 ::: proposition prop:cenum-parameters (Parametreli özyineleme teoremi)
-Her tam hesaplanabilir $f \colon \mathbb{N}^2 \to \mathbb{N}$ için, her $y$ için $\varphi_{n(y)} = \varphi_{f(n(y), y)}$ olacak şekilde tam hesaplanabilir bir $n$ vardır.
+Her tam hesaplanabilir $f \colon \mathbb{N}^2 \to \mathbb{N}$ için, tam hesaplanabilir öyle bir $n$ vardır ki her $y$ için $\varphi_{n(y)} = \varphi_{f(n(y), y)}$ olur.
 :::
 
 ::: proof

@@ -43,7 +43,7 @@ $y_i = ax_i^2 + bx_i + c$ olsun. O zaman şu eşitlik vardır:
 $$ y_{i+1} - y_i = a(x_i + h)^2 + b(x_i + h) - ax_i^2 - bx_i = 2ah\,x_i + ah^2 + bh. $$
 Birinci farklar, $2ah\,x + ah^2 + bh$ doğrusal fonksiyonunun, adımları eşit ve $h$ olan $x_i$ noktalarındaki değerleridir. @prop:fit-linear gereğince bunların farkları sabittir ve $2ah \cdot h = 2ah^2$ olur. Yani bütün ikinci farklar $s = 2ah^2$ olur ve $s \ne 0$ olur.
 
-Tersine, bütün ikinci farklar $s$ olsun. S20'deki @thm:npt-second gereğince her $i$ için $y_i = \frac{s}{2}i^2 + qi + r$ olacak biçimde $q$ ve $r$ sayıları vardır. $i = \frac{x_i - x_1}{h} + 1$ yazın. O zaman $y_i$, $x_i$ cinsinden ikinci dereceden bir ifade olur ve $x_i^2$'nin katsayısı $\frac{s}{2} \cdot \frac{1}{h^2} = \frac{s}{2h^2}$ olur.
+Tersine, bütün ikinci farklar $s$ olsun. S20'deki @thm:npt-second gereğince öyle $q$ ve $r$ sayıları vardır ki her $i$ için $y_i = \frac{s}{2}i^2 + qi + r$ olur. $i = \frac{x_i - x_1}{h} + 1$ yazın. O zaman $y_i$, $x_i$ cinsinden ikinci dereceden bir ifade olur ve $x_i^2$'nin katsayısı $\frac{s}{2} \cdot \frac{1}{h^2} = \frac{s}{2h^2}$ olur.
 :::
 
 S20'deki ispat aynı zamanda bir yöntemdir. $a = \frac{s}{2h^2}$ değerini bulun, her $y_i$ değerinden $ax_i^2$ çıkarın ve geriye kalanlardan geçen doğruyu bulun.

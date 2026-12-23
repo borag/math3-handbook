@@ -49,7 +49,7 @@ Evet. @thm:oly-lte gereğince $v_3(2^{3^k} + 1) = 1 + k$ olur, dolayısıyla $n 
 :::
 
 ::: example ex:oly-imo2003 (IMO 2003, Problem 6)
-Her $p$ asalı için, her $n$ tam sayısında $q \nmid n^p - p$ olacak şekilde bir $q$ asalı olduğunu gösterin [@imo2003].
+Her $p$ asalı için, $q \nmid n^p - p$ koşulunu her $n$ tam sayısı için sağlayan bir $q$ asalı olduğunu gösterin [@imo2003].
 
 $S = 1 + p + \dots + p^{p-1} = (p^p - 1)/(p - 1)$ sayısı $p^2$ modülünde $1 + p$'ye denktir. Bu yüzden $S$'nin bir $q$ asal çarpanı için $q \not\equiv 1 \pmod{p^2}$ olur. $n^p \equiv p \pmod q$ olduğunu varsayalım. O zaman $n^{p^2} \equiv p^p \equiv 1 \pmod q$ olur ve Fermat'nın küçük teoremiyle $n^{q-1} \equiv 1$ bulunur. $n$'nin mertebesi $\gcd(p^2, q - 1)$'i böler, o da $p$'yi böler. Dolayısıyla $p \equiv n^p \equiv 1 \pmod q$ olur ve sonra $S \equiv p \equiv 1 \pmod q$ çıkar. Bu bir çelişkidir.
 :::

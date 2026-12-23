@@ -9,7 +9,7 @@ reviewed_by: ""
 $k$-doğrusal bir $f : V^k \to W$ dönüşümü, her $\sigma$ permütasyonu için $f(v_{\sigma(1)}, \dots, v_{\sigma(k)}) = f(v_1, \dots, v_k)$ ise simetriktir. $\mathbb{R}^n$ üzerindeki standart iç çarpım bir örnektir. Dış kuvvetin kuruluşu bu dönüşümler için de çalışır ve ortaya çıkan uzay bir polinomlar uzayıdır.
 
 ::: definition def:wedge-symmetric-power (Simetrik kuvvet)
-$V$, $F$ üzerinde bir vektör uzayı ve $k \ge 1$ olsun. $(v_1, \dots, v_k) \mapsto v_1 v_2 \cdots v_k$ biçiminde yazılan simetrik $k$-doğrusal bir $V^k \to S^k V$ dönüşümüyle birlikte verilen ve şu evrensel özelliği taşıyan bir $S^k V$ vektör uzayına **simetrik kuvvet** (symmetric power) denir: her $W$ vektör uzayı ve her simetrik $k$-doğrusal $f : V^k \to W$ dönüşümü için, her $v_1, \dots, v_k$ için $L(v_1 \cdots v_k) = f(v_1, \dots, v_k)$ olan tek bir $L : S^k V \to W$ doğrusal dönüşümü vardır. $S^0 V = F$ olarak tanımlarız.
+$V$, $F$ üzerinde bir vektör uzayı ve $k \ge 1$ olsun. $(v_1, \dots, v_k) \mapsto v_1 v_2 \cdots v_k$ biçiminde yazılan simetrik $k$-doğrusal bir $V^k \to S^k V$ dönüşümüyle birlikte verilen ve şu evrensel özelliği taşıyan bir $S^k V$ vektör uzayına **simetrik kuvvet** (symmetric power) denir: her $W$ vektör uzayı ve her simetrik $k$-doğrusal $f : V^k \to W$ dönüşümü için, öyle tek bir $L : S^k V \to W$ doğrusal dönüşümü vardır ki her $v_1, \dots, v_k$ için $L(v_1 \cdots v_k) = f(v_1, \dots, v_k)$ olur. $S^0 V = F$ olarak tanımlarız.
 :::
 
 ::: lean def:wedge-symmetric-power

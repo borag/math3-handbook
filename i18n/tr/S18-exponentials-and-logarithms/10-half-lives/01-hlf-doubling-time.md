@@ -13,7 +13,7 @@ Bölüm 1'de bir nicelik her adımda iki katına çıkıyordu: satranç tahtası
 $a > 0$ [[initial-value|başlangıç değeri]] ve $b > 1$ [[growth-factor|büyüme çarpanı]] ile bir [[exponential-model|üstel model]] $Q(t) = a \cdot b^t$ alın. Böylece $Q$ [[exponential-growth|üstel büyüme]] gösterir. Bir $t$ anında, $Q(t)$ miktarıyla başlayın. Ne kadar süre sonra miktar iki katına çıkar?
 
 ::: theorem thm:hlf-doubling (İkiye katlanma süresi)
-$a > 0$ ve $b > 1$ olmak üzere $Q(t) = a \cdot b^t$ olsun. Her $t$ gerçek sayısı için $Q(t + T) = 2\,Q(t)$ eşitliğini sağlayan tek bir $T > 0$ sayısı vardır. Bu sayı şudur:
+$a > 0$ ve $b > 1$ olmak üzere $Q(t) = a \cdot b^t$ olsun. Öyle tek bir $T > 0$ sayısı vardır ki her $t$ gerçek sayısı için $Q(t + T) = 2\,Q(t)$ olur. Bu sayı şudur:
 $$ T = \log_b 2 = \frac{\log 2}{\log b} = \frac{\ln 2}{\ln b}. $$
 :::
 

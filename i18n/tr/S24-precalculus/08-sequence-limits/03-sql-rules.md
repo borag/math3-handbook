@@ -27,7 +27,7 @@ Fark için de aynıdır, çünkü $-b_n \to -B$ olur ve bu, 2. maddenin $c = -1$
 
 3. Şunu yazın:
 $$ a_n b_n - AB = a_n(b_n - B) + B(a_n - A). $$
-@prop:sql-bounded gereğince her $n$ için $|a_n| \le K$ olacak bir $K > 0$ vardır. $\varepsilon > 0$ olsun. Belli bir indisten sonra $|b_n - B| < \frac{\varepsilon}{2K}$ ve $|a_n - A| < \frac{\varepsilon}{2(|B| + 1)}$ olur. O zaman
+@prop:sql-bounded gereğince öyle bir $K > 0$ vardır ki her $n$ için $|a_n| \le K$ olur. $\varepsilon > 0$ olsun. Belli bir indisten sonra $|b_n - B| < \frac{\varepsilon}{2K}$ ve $|a_n - A| < \frac{\varepsilon}{2(|B| + 1)}$ olur. O zaman
 $$ |a_n b_n - AB| \le K \cdot \frac{\varepsilon}{2K} + |B| \cdot \frac{\varepsilon}{2(|B| + 1)} < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon. $$
 
 4. Belli bir indisten sonra $|b_n - B| < \frac{|B|}{2}$ olur ve bu durumda $|b_n| \ge |B| - |B - b_n| > \frac{|B|}{2} > 0$ bulunur. Bu $n$ değerleri için

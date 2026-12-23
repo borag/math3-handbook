@@ -35,7 +35,7 @@ $F_2$'nin $a$ ve $b$ üreteçlerine göre Cayley çizgesini çizin (@def:cos-cay
 ## Evrensel özellik
 
 ::: theorem thm:pres-universal (Evrensel özellik)
-$G$ bir grup ve $f : S \to G$ herhangi bir fonksiyon olsun. Her $s \in S$ için $\varphi(s) = f(s)$ olacak şekilde tek bir $\varphi : F(S) \to G$ homomorfizması vardır.
+$G$ bir grup ve $f : S \to G$ herhangi bir fonksiyon olsun. Öyle tek bir $\varphi : F(S) \to G$ homomorfizması vardır ki her $s \in S$ için $\varphi(s) = f(s)$ olur.
 :::
 
 ::: proof

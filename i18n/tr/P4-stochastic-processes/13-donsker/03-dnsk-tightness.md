@@ -28,7 +28,7 @@ $$ \lim_{\delta \to 0} \limsup_{n \to \infty} \mu_n\{x : \omega_x(\delta) \ge \v
 ::: theorem thm:dnsk-tightness ($C[0, 1]$'de sıkılık)
 $C[0, 1]$ üzerindeki dağılımların bir $(\mu_n)$ dizisi, ancak ve ancak şu iki koşul sağlanıyorsa [[tight-family|sıkıdır]]:
 
-1. her $\eta > 0$ için, bütün $n$'ler için $\mu_n\{x : \lvert x(0) \rvert > a\} \le \eta$ olan bir $a$ vardır ve
+1. her $\eta > 0$ için, $\mu_n\{x : \lvert x(0) \rvert > a\} \le \eta$ eşitsizliğini bütün $n$'ler için sağlayan bir $a$ vardır ve
 2. dağılımların düzgün küçük bir modülü vardır.
 :::
 
@@ -39,7 +39,7 @@ $C[0, 1]$ üzerindeki dağılımların bir $(\mu_n)$ dizisi, ancak ve ancak şu 
 $$ \mu_n\{x : \omega_x(\delta) \ge \varepsilon\} \le \eta \qquad \text{şu değerlerin her biri için: } n . $$ {#eq:dnsk-all-n}
 2\. koşul gereğince, bunun $\delta = \delta_0$ ve bütün $n \ge n_0$ için geçerli olduğu $\delta_0$ ve $n_0$ vardır. Tek bir $n < n_0$ için $\{\omega_x(\delta) \ge \varepsilon\}$ olayları $\delta \downarrow 0$ iken azalarak boş kümeye yakınsar, çünkü her $x$ için $\omega_x(\delta) \to 0$ olur. Demek ki olasılıkları $0$'a yakınsar. Sonlu sayıdaki $n < n_0$ yalnızca daha küçük bir $\delta$ gerektirir ve daha küçük bir $\delta$, $n \ge n_0$ için sınırı korur.
 
-*Koşullar yeterlidir.* $\eta > 0$ olsun. Her $n$ için $\mu_n\{\lvert x(0) \rvert > a\} \le \frac\eta2$ olan bir $a$ seçin. @eq:dnsk-all-n gereğince $k \ge 1$ için, bütün $n$'ler için $\mu_n\{\omega_x(\delta_k) \ge \frac1k\} \le 2^{-k-1} \eta$ olan bir $\delta_k > 0$ seçin. Şu kümeyi alın:
+*Koşullar yeterlidir.* $\eta > 0$ olsun. $\mu_n\{\lvert x(0) \rvert > a\} \le \frac\eta2$ eşitsizliğini her $n$ için sağlayan bir $a$ seçin. @eq:dnsk-all-n gereğince $k \ge 1$ için, $\mu_n\{\omega_x(\delta_k) \ge \frac1k\} \le 2^{-k-1} \eta$ eşitsizliğini bütün $n$'ler için sağlayan bir $\delta_k > 0$ seçin. Şu kümeyi alın:
 $$ K = \big\{x : \lvert x(0) \rvert \le a , \ \omega_x(\delta_k) \le \tfrac1k \text{ şu değerlerin her biri için: } k \ge 1\big\} . $$
 O zaman her $n$ için $\mu_n(K) \ge 1 - \frac\eta2 - \sum_k 2^{-k-1} \eta = 1 - \eta$ olur. $K$ kümesi kapalıdır, çünkü $x(0)$ ve $\omega_x(\delta_k)$, $x$'e göre süreklidir. Eş süreklidir. Sınırlıdır: her $t$'ye $0$'dan, uzunluğu en çok $\delta_1$ olan en çok $\frac{1}{\delta_1} + 1$ adımda ulaşılır, dolayısıyla $\lvert x(t) \rvert \le a + \frac{1}{\delta_1} + 1$ olur. Arzelà-Ascoli teoremi gereğince $K$ kompakttır.
 :::

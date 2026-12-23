@@ -14,7 +14,7 @@ Bir $U \subseteq \mathbb{R}$ açık kümesi için $C(U)$, sürekli $U \to \mathb
 
 $U$, $U_i$ açık kümelerinin birleşimi olsun ve $f_i \in C(U_i)$ fonksiyonları şu koşulu sağlasın:
 $$ f_i|_{U_i \cap U_j} = f_j|_{U_i \cap U_j} \quad \text{şu değerlerin her biri için: } i, j . $$ {#eq:shv-compatible}
-O zaman her $i$ için $f|_{U_i} = f_i$ olan tek bir $f \in C(U)$ vardır. $x \in U$ için $x \in U_i$ olan bir $i$ seçer ve $f(x) = f_i(x)$ alırız; @eq:shv-compatible, $i$ seçiminin önemli olmadığını söyler. $f$ fonksiyonu süreklidir: bir $W \subseteq \mathbb{R}$ açık kümesi için $f^{-1}(W)$ ters görüntüsü $f_i^{-1}(W)$ kümelerinin birleşimidir ve bunların her biri $U_i$ içinde, dolayısıyla $\mathbb{R}$ içinde açıktır. Böyle tek fonksiyon odur, çünkü her noktadaki değeri bellidir.
+O zaman öyle tek bir $f \in C(U)$ vardır ki her $i$ için $f|_{U_i} = f_i$ olur. $x \in U$ için $x \in U_i$ olan bir $i$ seçer ve $f(x) = f_i(x)$ alırız; @eq:shv-compatible, $i$ seçiminin önemli olmadığını söyler. $f$ fonksiyonu süreklidir: bir $W \subseteq \mathbb{R}$ açık kümesi için $f^{-1}(W)$ ters görüntüsü $f_i^{-1}(W)$ kümelerinin birleşimidir ve bunların her biri $U_i$ içinde, dolayısıyla $\mathbb{R}$ içinde açıktır. Böyle tek fonksiyon odur, çünkü her noktadaki değeri bellidir.
 
 @fig:shv-opening içindeki resmin sol tarafı, $(-2, 1)$ üzerindeki $x^2$ fonksiyonunu ve $(-1, 2)$ üzerindeki bir $g$ fonksiyonunu gösterir; $g$, $1$'e kadar $x^2$, $1$'den sonra ise $2x - 1$ teğet doğrusudur. Bunlar $(-1, 1)$ üzerinde uyuşur, bu yüzden $(-2, 2)$ üzerinde tek bir sürekli fonksiyona yapışır.
 

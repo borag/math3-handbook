@@ -11,7 +11,7 @@ $\operatorname{Frac} \mathbb{Z}[i]$ cismi, ikili sınıflarından oluşan bir k�
 ## Bir homomorfizmayı genişletmek
 
 ::: theorem thm:idom-universal (Kesirler cisminin evrensel özelliği)
-$R$ bir tamlık bölgesi, $K$ bir cisim ve $\varphi : R \to K$ birebir bir halka homomorfizması olsun. O zaman $R$ içindeki her $a$ için $\Phi(a/1) = \varphi(a)$ olacak biçimde tek bir $\Phi : \operatorname{Frac} R \to K$ halka homomorfizması vardır. Bu homomorfizma
+$R$ bir tamlık bölgesi, $K$ bir cisim ve $\varphi : R \to K$ birebir bir halka homomorfizması olsun. O zaman öyle tek bir $\Phi : \operatorname{Frac} R \to K$ halka homomorfizması vardır ki $R$ içindeki her $a$ için $\Phi(a/1) = \varphi(a)$ olur. Bu homomorfizma
 $$ \Phi\Big(\frac{a}{b}\Big) = \varphi(a)\varphi(b)^{-1} , $$
 biçimindedir ve birebirdir.
 :::

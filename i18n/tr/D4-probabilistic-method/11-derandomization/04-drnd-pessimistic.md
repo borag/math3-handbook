@@ -36,7 +36,7 @@ Bu bölümün kestiricileri, $B$ üzerinde $Z \ge 1$ olan tek bir $Z \ge 0$ rast
 Bölüm 10 bir küme sistemini rastgele boyar ve Hoeffding eşitsizliği ile birleşim sınırı sayesinde küçük bir diskrepans elde eder (@thm:dsc-random). Bu iki adım bir kötümser kestirici verir.
 
 ::: theorem thm:drnd-set-balancing (Deterministik küme dengeleme) {lean="none: the statement is about an algorithm and its operation count, which are not modeled"}
-$n, m \ge 1$ olmak üzere $S_1, \dots, S_m$, $[n]$'nin alt kümeleri olsun ve $t = \sqrt{2 n \ln(2m)}$ olsun. Her $i$ için $\lvert \chi(S_i) \rvert < t$ olan bir $\chi \colon [n] \to \{-1, 1\}$ boyaması bulan deterministik bir algoritma vardır. Bu algoritma, gerçek sayılar üzerinde $O(nm)$ işlem kullanır.
+$n, m \ge 1$ olmak üzere $S_1, \dots, S_m$, $[n]$'nin alt kümeleri olsun ve $t = \sqrt{2 n \ln(2m)}$ olsun. $\lvert \chi(S_i) \rvert < t$ eşitsizliğini her $i$ için sağlayan bir $\chi \colon [n] \to \{-1, 1\}$ boyaması bulan deterministik bir algoritma vardır. Bu algoritma, gerçek sayılar üzerinde $O(nm)$ işlem kullanır.
 :::
 
 ::: proof

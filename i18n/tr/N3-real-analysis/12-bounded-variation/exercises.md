@@ -142,7 +142,7 @@ Helly seçim teoremini ispatlayın: her $n$ için $|f_n(a)| \le M$ ve $V_a^b(f_n
 ::: exercise exr:bv-riesz {level=4 source=riesz1909}
 Bu alıştırma, @thm:bv-riesz içindeki integratörü tek yapar. $\alpha \in BV[a, b]$ için $\alpha(a) = 0$ ise ve $\alpha$, $(a, b)$'nin her noktasında sağdan sürekli ise $\alpha$'ya normalleştirilmiş diyelim.
 
-1. Her $f \in C[a, b]$ için $\int_a^b f \, d\gamma = 0$ olan bir $\gamma \in BV[a, b]$ alın. $\gamma(b) = \gamma(a)$ olduğunu ve her $t \in [a, b)$ için $\gamma(t^+) = \gamma(a)$ olduğunu gösterin. İpucu: @eq:bv-parts eşitliğini @eq:bv-riesz-ramp içindeki $h_{t, n}$ fonksiyonlarına uygulayın ve $\int_a^b \gamma \, dh_{t, n} = -n \int_t^{t + 1/n} \gamma \, dx$ olduğunu gösterin.
+1. $\int_a^b f \, d\gamma = 0$ eşitliğini her $f \in C[a, b]$ için sağlayan bir $\gamma \in BV[a, b]$ alın. $\gamma(b) = \gamma(a)$ olduğunu ve her $t \in [a, b)$ için $\gamma(t^+) = \gamma(a)$ olduğunu gösterin. İpucu: @eq:bv-parts eşitliğini @eq:bv-riesz-ramp içindeki $h_{t, n}$ fonksiyonlarına uygulayın ve $\int_a^b \gamma \, dh_{t, n} = -n \int_t^{t + 1/n} \gamma \, dx$ olduğunu gösterin.
 2. Aynı fonksiyoneli veren iki normalleştirilmiş integratörün eşit olduğunu çıkarın.
 3. @prop:bv-riesz-positive içindeki $\alpha$ fonksiyonunun normalleştirilmiş olduğunu gösterin.
 4. $C[a, b]$ üzerindeki her sınırlı doğrusal fonksiyonel $\Lambda$ için tek bir normalleştirilmiş $\alpha$ integratörü bulunduğunu ve $V_a^b(\alpha) = \lVert \Lambda \rVert$ olduğunu çıkarın.

@@ -43,7 +43,7 @@ $A$, $M$ $n$-manifoldunun kompakt bir alt kümesi olsun.
 
 1. $k > n$ için $H_k(M \mid A; R) = 0$'dır.
 2. Bütün $x \in A$ için $\alpha_x = 0$ olan bir $\alpha \in H_n(M \mid A; R)$ sınıfı $0$'dır.
-3. $M$ üzerindeki her $s$ tutarlı ailesi için, bütün $x \in A$ için $\alpha_x = s(x)$ olan bir $\alpha \in H_n(M \mid A; R)$ sınıfı vardır. Madde 2 gereğince bu sınıf tektir.
+3. $M$ üzerindeki her $s$ tutarlı ailesi için, öyle bir $\alpha \in H_n(M \mid A; R)$ sınıfı vardır ki bütün $x \in A$ için $\alpha_x = s(x)$ olur. Madde 2 gereğince bu sınıf tektir.
 :::
 
 ::: proof

@@ -95,7 +95,7 @@ $$ \max_{|z| \le r} u - \min_{|z| \le r} u \le \frac{2r}{R + r} (M - m) . $$
 :::
 
 ::: exercise exr:plp-hopf-1952 {level=4 source=hopf1952}
-Hopf'un 1952 tarihli makalesi değişken katsayılı denklemleri ele alır. $U$ üzerindeki $a_{ij} = a_{ji}$ ve $b_i$ fonksiyonlarıyla $Lu = \sum_{i,j} a_{ij} u_{x_i x_j} + \sum_i b_i u_{x_i}$ olsun. Her $x \in U$ ve $\xi \in \mathbb{R}^n$ için $\lambda |\xi|^2 \le \sum a_{ij}(x) \xi_i \xi_j \le \Lambda |\xi|^2$ ve $|b(x)| \le \beta$ olan $0 < \lambda \le \Lambda$ ve $\beta \ge 0$ sabitlerinin var olduğunu varsayalım.
+Hopf'un 1952 tarihli makalesi değişken katsayılı denklemleri ele alır. $U$ üzerindeki $a_{ij} = a_{ji}$ ve $b_i$ fonksiyonlarıyla $Lu = \sum_{i,j} a_{ij} u_{x_i x_j} + \sum_i b_i u_{x_i}$ olsun. $\lambda |\xi|^2 \le \sum a_{ij}(x) \xi_i \xi_j \le \Lambda |\xi|^2$ ve $|b(x)| \le \beta$ eşitsizliklerini her $x \in U$ ve $\xi \in \mathbb{R}^n$ için sağlayan $0 < \lambda \le \Lambda$ ve $\beta \ge 0$ sabitlerinin var olduğunu varsayalım.
 
 1. $U$ üzerinde $Lw > 0$ olmasının, $w$'nin $U$'da yerel maksimumu olmasını olanaksız kıldığını gösterin.
 2. @eq:plp-barrier ile verilen $v$ fonksiyonu için, $\frac{R}{2} < |x| < R$ iken $Lv > 0$ olan bir $\alpha$ bulun. @thm:plp-hopf teoremini, $\Delta u \ge 0$ yerine $Lu \ge 0$ ile çıkarın.

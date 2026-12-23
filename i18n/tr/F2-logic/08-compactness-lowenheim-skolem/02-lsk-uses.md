@@ -72,7 +72,7 @@ $\operatorname{Th}(\mathfrak{N})$ kümesinin $\mathfrak{N}$ ile izomorf olmayan 
 :::
 
 ::: proposition prop:lsk-nonstandard-n (Standart olmayan modeller vardır)
-$\operatorname{Th}(\mathfrak{N})$ kümesinin, her $n \in \mathbb{N}$ için $\bar{n}^{\mathfrak{M}} <^{\mathfrak{M}} c$ olacak biçimde bir $c$ elemanı bulunan bir $\mathfrak{M}$ modeli vardır. Böyle her $\mathfrak{M}$ standart olmayan bir modeldir ve $\mathfrak{M}$ sayılabilir seçilebilir.
+$\operatorname{Th}(\mathfrak{N})$ kümesinin, $\bar{n}^{\mathfrak{M}} <^{\mathfrak{M}} c$ koşulunu her $n \in \mathbb{N}$ için sağlayan bir $c$ elemanı bulunan bir $\mathfrak{M}$ modeli vardır. Böyle her $\mathfrak{M}$ standart olmayan bir modeldir ve $\mathfrak{M}$ sayılabilir seçilebilir.
 :::
 
 ::: proof

@@ -38,7 +38,7 @@ Demek ki $V f = u$ denkleminin $u$ basamağı için çözümü yoktur; yakındak
 
 $M$'nin görüntü kümesi aynı nedenle yoğundur. $u \in L^2[0, 1]$, $[0, \delta]$ üzerinde $0$ ise $|u/x| \le |u|/\delta$ ile $u = M (u/x)$ olur. $\delta \to 0$ iken $\lVert u - u \, \mathbb{1}_{[\delta, 1]} \rVert \to 0$ olduğundan böyle $u$'lar yoğundur. Ama $1$ görüntü kümesinde değildir. Demek ki $M$'nin görüntü kümesi kapalı değildir. İki örnekte de birim vektörlerden oluşan bir dizi $0$'a yakın yerlere gönderilir. Sıradaki teorem, tek engelin bu olduğunu gösterir.
 
-Her $x \in X$ için $\lVert T x \rVert \ge c \lVert x \rVert$ olmasını sağlayan bir $c > 0$ varsa $T \in B(X, Y)$ operatörü alttan sınırlıdır. O zaman $T$ birebirdir.
+$\lVert T x \rVert \ge c \lVert x \rVert$ eşitsizliğini her $x \in X$ için sağlayan bir $c > 0$ varsa $T \in B(X, Y)$ operatörü alttan sınırlıdır. O zaman $T$ birebirdir.
 
 ::: theorem thm:bop-closed-range (Alttan sınırlı operatörün görüntü kümesi kapalıdır)
 $X$ bir Banach uzayı ve $T \in B(X, Y)$, $c$ sabitiyle alttan sınırlı olsun. O zaman $T$'nin görüntü kümesi $Y$ içinde kapalıdır; $T$ ise $X$'ten kendi görüntü kümesi üzerine tersinir bir operatördür ve $\lVert T^{-1} \rVert \le 1/c$ olur.

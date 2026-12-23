@@ -57,7 +57,7 @@ Teklik, gömmeler hakkındaki bir teoremden gelir. Bölüm 2, bir izomorfizmayı
 ::: theorem thm:aclo-uniqueness (Gömmelerin genişletilmesi ve teklik)
 $L/K$ cebirsel bir genişleme, $C$ cebirsel kapalı bir cisim ve $\sigma \colon K \to C$ bir cisim homomorfizması olsun.
 
-1. Her $c \in K$ için $\tau(c) = \sigma(c)$ olan bir $\tau \colon L \to C$ homomorfizması vardır.
+1. Öyle bir $\tau \colon L \to C$ homomorfizması vardır ki her $c \in K$ için $\tau(c) = \sigma(c)$ olur.
 2. Ayrıca $L$ cebirsel kapalıysa ve $C$, $\sigma(K)$ üzerinde cebirselse, böyle her $\tau$ bir izomorfizmadır.
 
 Özel olarak, $L$ ve $L'$, $K$'nin iki cebirsel kapanışıysa $K$ üzerinde birim dönüşüm olan bir $L \to L'$ izomorfizması vardır.

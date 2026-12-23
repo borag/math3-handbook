@@ -45,7 +45,7 @@ $n \ge 1$ olmak üzere, yalnızca $S_1 = [n]$ kümesinden oluşan sistem için $
 :::
 
 ::: exercise exr:dsc-lindisc-start {level=2}
-$H = \operatorname{herdisc}(\mathcal{S})$ olsun ve $w$'nin bileşenleri $\{-1, -1/2, 0, 1/2, 1\}$'de olsun. Önce $w_j = \pm 1/2$ olan noktaların, sonra hâlâ 0'da olan noktaların bir boyamasıyla, her $i$ için $\lvert \sum_{j \in S_i} (x_j - w_j) \rvert \le 3H/2$ olan bir $x \in \{-1, 1\}^n$ bulun.
+$H = \operatorname{herdisc}(\mathcal{S})$ olsun ve $w$'nin bileşenleri $\{-1, -1/2, 0, 1/2, 1\}$'de olsun. Önce $w_j = \pm 1/2$ olan noktaların, sonra hâlâ 0'da olan noktaların bir boyamasıyla, $\lvert \sum_{j \in S_i} (x_j - w_j) \rvert \le 3H/2$ eşitsizliğini her $i$ için sağlayan bir $x \in \{-1, 1\}^n$ bulun.
 :::
 
 ::: exercise exr:dsc-lean-choose {level=2 lean=true}
@@ -77,5 +77,5 @@ $\mathcal{S}$, $[n]$'nin aralıklarının sistemi olsun. $\operatorname{lindisc}
 :::
 
 ::: exercise exr:dsc-beck-fiala-matrix {level=4 source=beckfiala1981}
-$A$, sütunları $\sum_i \lvert a_{ij} \rvert \le 1$ eşitsizliğini sağlayan bir gerçek $m \times n$ matris olsun. Her $w \in [-1, 1]^n$ için, her $i$ için $\lvert (A (x - w))_i \rvert < 2$ olan bir $x \in \{-1, 1\}^n$ bulunduğunu ispatlayın. @thm:dsc-beck-fiala teoremini çıkarın.
+$A$, sütunları $\sum_i \lvert a_{ij} \rvert \le 1$ eşitsizliğini sağlayan bir gerçek $m \times n$ matris olsun. Her $w \in [-1, 1]^n$ için, $\lvert (A (x - w))_i \rvert < 2$ eşitsizliğini her $i$ için sağlayan bir $x \in \{-1, 1\}^n$ bulunduğunu ispatlayın. @thm:dsc-beck-fiala teoremini çıkarın.
 :::

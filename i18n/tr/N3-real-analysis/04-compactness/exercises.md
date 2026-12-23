@@ -87,7 +87,7 @@ $H$, @def:cpt-hilbert-cube tanımındaki Hilbert küpü olsun.
 :::
 
 ::: exercise exr:cpt-l2-tails {level=3}
-$K \subseteq \ell^2$ olsun. Her $\varepsilon > 0$ için, bütün $x \in K$ noktalarında $\sum_{n > N} x_n^2 < \varepsilon^2$ olmasını sağlayan bir $N$ varsa, $K$'nin kuyrukları düzgün olarak küçüktür diyelim.
+$K \subseteq \ell^2$ olsun. Her $\varepsilon > 0$ için, $\sum_{n > N} x_n^2 < \varepsilon^2$ eşitsizliğini bütün $x \in K$ noktalarında birden sağlayan bir $N$ varsa, $K$'nin kuyrukları düzgün olarak küçüktür diyelim.
 
 1. $K$ kapalı ve sınırlı ise ve kuyrukları düzgün olarak küçükse $K$ kümesinin kompakt olduğunu gösterin.
 2. $\ell^2$ uzayının kompakt bir kümesinin kuyruklarının düzgün olarak küçük olduğunu gösterin. Sonlu bir $\varepsilon$-ağı kullanın.

@@ -13,7 +13,7 @@ $D$ üzerinde $f_n \to f$ düzgün olsun ve her $f_n$, $a \in D$ noktasında sü
 :::
 
 ::: proof
-$\varepsilon > 0$ olsun. Her $x \in D$ için $|f_n(x) - f(x)| < \varepsilon/3$ olacak şekilde bir $n$ seçin. $f_n$, $a$ noktasında sürekli olduğundan (@def:continuous-at), $|x - a| < \delta$ olan her $x \in D$ için $|f_n(x) - f_n(a)| < \varepsilon/3$ olacak şekilde bir $\delta > 0$ vardır. Böyle $x$ için,
+$\varepsilon > 0$ olsun. $|f_n(x) - f(x)| < \varepsilon/3$ eşitsizliğini her $x \in D$ için sağlayan bir $n$ seçin. $f_n$, $a$ noktasında sürekli olduğundan (@def:continuous-at), $|x - a| < \delta$ olan her $x \in D$ için $|f_n(x) - f_n(a)| < \varepsilon/3$ olacak şekilde bir $\delta > 0$ vardır. Böyle $x$ için,
 $$ |f(x) - f(a)| \le |f(x) - f_n(x)| + |f_n(x) - f_n(a)| + |f_n(a) - f(a)| < \tfrac{\varepsilon}{3} + \tfrac{\varepsilon}{3} + \tfrac{\varepsilon}{3} = \varepsilon . $$
 :::
 
@@ -47,7 +47,7 @@ $f_n$ ve $f$, $[a, b]$ üzerinde sürekli olsun; her $n$ ve her $x \in [a, b]$ i
 :::
 
 ::: proof
-$g_n = f - f_n$ alın. Her $g_n$ süreklidir, $g_n \ge g_{n+1}$ ve her $x$ için $g_n(x) \to 0$ olur. Ayrıca $g_n \ge 0$: $m \ge n$ için $f_n(x) \le f_m(x)$ olur ve @prop:limit-preserves-le ile $m \to \infty$ iken $f_n(x) \le f(x)$ elde edilir. @thm:extreme-value ile her $g_n$ fonksiyonu, bir $x_n \in [a, b]$ noktasında $M_n = \lVert g_n \rVert$ maksimumuna sahiptir. $(M_n)$ dizisi azalandır, çünkü $g_{n+1} \le g_n$, ve 0 ile alttan sınırlıdır. $M_n \not\to 0$ olduğunu varsayın. O zaman her $n$ için $M_n \ge \varepsilon$ olacak şekilde bir $\varepsilon > 0$ vardır. @thm:bolzano-weierstrass ile bir $(x_{n_k})$ alt dizisi bir $c$ noktasına yakınsar ve @prop:limit-preserves-le ile $c \in [a, b]$ olur. $m$'yi sabitleyin. $n_k \ge m$ olan her $k$ için,
+$g_n = f - f_n$ alın. Her $g_n$ süreklidir, $g_n \ge g_{n+1}$ ve her $x$ için $g_n(x) \to 0$ olur. Ayrıca $g_n \ge 0$: $m \ge n$ için $f_n(x) \le f_m(x)$ olur ve @prop:limit-preserves-le ile $m \to \infty$ iken $f_n(x) \le f(x)$ elde edilir. @thm:extreme-value ile her $g_n$ fonksiyonu, bir $x_n \in [a, b]$ noktasında $M_n = \lVert g_n \rVert$ maksimumuna sahiptir. $(M_n)$ dizisi azalandır, çünkü $g_{n+1} \le g_n$, ve 0 ile alttan sınırlıdır. $M_n \not\to 0$ olduğunu varsayın. O zaman öyle bir $\varepsilon > 0$ vardır ki her $n$ için $M_n \ge \varepsilon$ olur. @thm:bolzano-weierstrass ile bir $(x_{n_k})$ alt dizisi bir $c$ noktasına yakınsar ve @prop:limit-preserves-le ile $c \in [a, b]$ olur. $m$'yi sabitleyin. $n_k \ge m$ olan her $k$ için,
 $$ g_m(x_{n_k}) \ge g_{n_k}(x_{n_k}) = M_{n_k} \ge \varepsilon . $$
 $k \to \infty$ olsun. $g_m$ sürekli olduğundan @cor:cont-sequential ile $g_m(x_{n_k}) \to g_m(c)$ olur, dolayısıyla $g_m(c) \ge \varepsilon$. Bu her $m$ için geçerlidir ve $g_m(c) \to 0$ ile çelişir. Demek ki $M_n \to 0$ ve yakınsaklık @prop:fs-uniform-norm ile düzgündür. Azalan bir dizi için bunu $-f_n$'ye uygulayın.
 :::

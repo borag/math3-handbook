@@ -61,7 +61,7 @@ example (h : ∃ n : Nat, n > 2) : ∃ n : Nat, n > 1 :=
 `Sigma` tipinin parçaları `Type u` ve `Type v` evrenlerindedir, `PSigma` tipinin parçaları herhangi bir sıradadır, `Subtype` bir terimi onunla ilgili bir ispatla eşler ve `Exists` kendisi bir önermedir. İlk üçü güçlü toplamdır. `Exists`, zayıf toplamdan da zayıftır: `Exists.elim` yalnızca önermelerin ispatlarını verir, yani tanık bile çıkmaz.
 
 ::: proposition prop:dept-exists (Exists tipinin birinci izdüşümü yoktur)
-Lean'de her `n : Nat` için `w ⟨n, trivial⟩ = n` olacak şekilde bir `w : (∃ n : Nat, True) → Nat` fonksiyonu yoktur.
+Lean'de `w ⟨n, trivial⟩ = n` eşitliğini her `n : Nat` için sağlayan bir `w : (∃ n : Nat, True) → Nat` fonksiyonu yoktur.
 :::
 
 ::: proof

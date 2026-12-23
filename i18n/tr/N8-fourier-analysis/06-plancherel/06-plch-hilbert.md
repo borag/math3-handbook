@@ -57,7 +57,7 @@ $$ H \mathbf{1}_{[-1, 1]}(x) = \frac{1}{\pi} \ln \Big| \frac{x + 1}{x - 1} \Big|
 $\mathbf{1}_{[-1, 1]}$ kutusu (kesikli çizgi) ve $\frac{1}{\pi} \ln \big| \frac{x + 1}{x - 1} \big|$ Hilbert dönüşümü. Dönüşüm tek fonksiyondur ve $\pm 1$'de logaritmik tepeleri vardır. $2$'de ve $\frac12$'de $\frac{\ln 3}{\pi} = 0.3497$ değerini alır ve $\frac{2}{\pi x}$ gibi azalır. Karesinin integrali, kutununki gibi, $2$'dir.
 :::
 
-Örnek, $L^2$ dışında neyin geçerli olmadığını gösterir. Kutu sınırlı ve integrallenebilirdir, ama Hilbert dönüşümü $\pm 1$ yakınında sınırsızdır ve sonsuzda $\frac{2}{\pi |x|}$ gibi davrandığından integrallenebilir de değildir. $1 < p < \infty$ için böyle bir aksama yoktur. M. Riesz 1928'de, $f \in L^2 \cap L^p$ için $\lVert H f \rVert_p \le C_p \lVert f \rVert_p$ olan bir $C_p$ sabitinin bulunduğunu, dolayısıyla $H$'nin $L^p$'nin sınırlı bir operatörüne genişlediğini ispatladı. Aynısı çember üzerindeki eşlenik fonksiyon için de geçerlidir [@riesz1928]. Bunu ispatsız ifade ediyoruz.
+Örnek, $L^2$ dışında neyin geçerli olmadığını gösterir. Kutu sınırlı ve integrallenebilirdir, ama Hilbert dönüşümü $\pm 1$ yakınında sınırsızdır ve sonsuzda $\frac{2}{\pi |x|}$ gibi davrandığından integrallenebilir de değildir. $1 < p < \infty$ için böyle bir aksama yoktur. M. Riesz 1928'de, $\lVert H f \rVert_p \le C_p \lVert f \rVert_p$ eşitsizliğini bütün $f \in L^2 \cap L^p$ için sağlayan bir $C_p$ sabitinin bulunduğunu, dolayısıyla $H$'nin $L^p$'nin sınırlı bir operatörüne genişlediğini ispatladı. Aynısı çember üzerindeki eşlenik fonksiyon için de geçerlidir [@riesz1928]. Bunu ispatsız ifade ediyoruz.
 
 ## Hilbert dönüşümünün hesaplanması
 

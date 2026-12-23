@@ -19,7 +19,7 @@ $[0, \omega_1]$ içinde $\omega_1$ noktası $[0, \omega_1)$'in kapanışındadı
 ::: proof
 $\omega_1$'i içeren bir açık küme, $\alpha < \omega_1$ olmak üzere bir $(\alpha, \omega_1]$ aralığı içerir. Bu aralıkta sayılabilir $\alpha + 1$ ordinali bulunur. Yani $\omega_1$'in her açık komşuluğu $[0, \omega_1)$ ile kesişir ve @prop:tsp-closure-limit-points gereğince $\omega_1$ kapanıştadır.
 
-$(\alpha_n)$ sayılabilir ordinallerden oluşan bir dizi olsun. $\omega_1 = \aleph_0^+$ kardinali @thm:cof-successor-regular gereğince düzenlidir ve $\{ \alpha_n : n \in \mathbb{N} \}$ kümesi sayılabilirdir. Bu yüzden @lem:cof-bounded, her $n$ için $\alpha_n < \gamma$ olacak şekilde bir $\gamma < \omega_1$ verir. $(\gamma, \omega_1]$ açık kümesi $\omega_1$'i içerir ve dizinin hiçbir terimini içermez. Yani dizi $\omega_1$'e yakınsamaz.
+$(\alpha_n)$ sayılabilir ordinallerden oluşan bir dizi olsun. $\omega_1 = \aleph_0^+$ kardinali @thm:cof-successor-regular gereğince düzenlidir ve $\{ \alpha_n : n \in \mathbb{N} \}$ kümesi sayılabilirdir. Bu yüzden @lem:cof-bounded, $\alpha_n < \gamma$ eşitsizliğini her $n$ için sağlayan bir $\gamma < \omega_1$ verir. $(\gamma, \omega_1]$ açık kümesi $\omega_1$'i içerir ve dizinin hiçbir terimini içermez. Yani dizi $\omega_1$'e yakınsamaz.
 :::
 
 @fig:fil-omega-one ispatı gösteriyor. Sayılabilir ordinallerden oluşan bir dizi, sayılabilir bir sınırın altında kalır. Sınırın üstündeki aralık, dizinin hiç girmediği, $\omega_1$'in bir komşuluğudur. Aynı sınır, $[0, \omega_1]$'in $\omega_1$ noktasında birinci sayılabilir olmadığını gösterir (@exr:sax-well-ordered-1c).

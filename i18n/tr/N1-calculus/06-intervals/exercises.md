@@ -48,7 +48,7 @@ $f, g : [0, 1] \to [0, 1]$ sürekli olsun ve $g$ örten olsun: her $y \in [0, 1]
 ::: exercise exr:int-sqrt-uniform {level=2}
 1. Bütün $x, y \ge 0$ için $|\sqrt x - \sqrt y| \le \sqrt{|x - y|}$ olduğunu ispatlayın.
 2. $\delta = \varepsilon^2$ alarak $\sqrt x$ fonksiyonunun $[0, \infty)$ üzerinde düzgün sürekli olduğunu çıkarın.
-3. Bütün $x, y \in [0, 1]$ için $|\sqrt x - \sqrt y| \le K|x - y|$ olacak şekilde bir $K$ bulunmadığını ispatlayın.
+3. $|\sqrt x - \sqrt y| \le K|x - y|$ eşitsizliğini bütün $x, y \in [0, 1]$ için sağlayan bir $K$ bulunmadığını ispatlayın.
 :::
 
 ::: exercise exr:int-bisection-cubic {level=2 compute=true}

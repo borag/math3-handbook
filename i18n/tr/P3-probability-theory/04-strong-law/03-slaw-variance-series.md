@@ -43,7 +43,7 @@ $\varepsilon_1, \varepsilon_2, \ldots$ bağımsız hilesiz işaretler olsun ve $
 ::: proof
 İlk kısım @thm:slaw-variance-series teoremidir, çünkü $\operatorname{Var}(\varepsilon_n a_n) = a_n^2$'dir.
 
-İkinci kısım için, serinin yakınsadığı $C$ olayı bir kuyruk olayıdır, dolayısıyla @thm:indep-kolmogorov-01 gereğince $\mathbb{P}(C)$, $0$ ya da $1$'dir. $\mathbb{P}(C) = 1$ olsun. Yakınsak bir serinin terimleri $0$'a yakınsar ve $|\varepsilon_n a_n| = |a_n|$ olduğundan $a_n \to 0$ olur. Bu yüzden her $n$ için $|a_n| \le c$ olacak biçimde bir $c$ vardır. Yakınsak bir serinin kısmi toplamları sınırlıdır, dolayısıyla hemen hemen kesin olarak $\sup_n |S_n| < \infty$ olur. $\mathbb{P}(\sup_n |S_n| \le \lambda) \ge \frac12$ olacak biçimde bir $\lambda$ seçin. Her $n$ için @lem:slaw-lower-maximal şunu verir:
+İkinci kısım için, serinin yakınsadığı $C$ olayı bir kuyruk olayıdır, dolayısıyla @thm:indep-kolmogorov-01 gereğince $\mathbb{P}(C)$, $0$ ya da $1$'dir. $\mathbb{P}(C) = 1$ olsun. Yakınsak bir serinin terimleri $0$'a yakınsar ve $|\varepsilon_n a_n| = |a_n|$ olduğundan $a_n \to 0$ olur. Bu yüzden öyle bir $c$ vardır ki her $n$ için $|a_n| \le c$ olur. Yakınsak bir serinin kısmi toplamları sınırlıdır, dolayısıyla hemen hemen kesin olarak $\sup_n |S_n| < \infty$ olur. $\mathbb{P}(\sup_n |S_n| \le \lambda) \ge \frac12$ olacak biçimde bir $\lambda$ seçin. Her $n$ için @lem:slaw-lower-maximal şunu verir:
 $$ \frac12 \le \mathbb{P}\Big( \max_{k \le n} |S_k| \le \lambda \Big) \le \frac{(\lambda + c)^2}{\sum_{k \le n} a_k^2} . $$
 $\sum_k a_k^2 = \infty$ olduğunda sağ taraf $0$'a yakınsar. Bu bir çelişkidir, dolayısıyla $\mathbb{P}(C) = 0$ olur.
 :::

@@ -131,7 +131,7 @@ $a_0 = 3$ ve $a_{n+1} = a_n^2 - 2$ olsun.
 ::: exercise exr:rec-pisano {level=4 source=wall1960}
 $m \ge 2$ olsun. Bu alıştırma, D. D. Wall'ın 1960'ta yaptığı gibi [@wall1960], Fibonacci sayılarının $m$'ye bölümünden kalanlarını inceler.
 
-1. $n \ge 0$ için $(F_n \bmod m, F_{n+1} \bmod m)$ ikililerinin en çok $m^2$ değer aldığını, dolayısıyla bunlardan ikisinin eşit olduğunu gösterin. Kuralı tersten, $F_{n-1} = F_{n+1} - F_n$ biçiminde kullanarak $(F_n \bmod m)$ dizisinin en baştan periyodik olduğunu gösterin: her $n$ için $F_{n+p} \equiv F_n \pmod m$ olan bir $p \ge 1$ vardır. Böyle en küçük $p$'ye $\pi(m)$ deyin.
+1. $n \ge 0$ için $(F_n \bmod m, F_{n+1} \bmod m)$ ikililerinin en çok $m^2$ değer aldığını, dolayısıyla bunlardan ikisinin eşit olduğunu gösterin. Kuralı tersten, $F_{n-1} = F_{n+1} - F_n$ biçiminde kullanarak $(F_n \bmod m)$ dizisinin en baştan periyodik olduğunu gösterin: öyle bir $p \ge 1$ vardır ki her $n$ için $F_{n+p} \equiv F_n \pmod m$ olur. Böyle en küçük $p$'ye $\pi(m)$ deyin.
 2. $\pi(2) = 3$ ve $\pi(5) = 20$ olduğunu gösterin.
 3. $\pi(10)$'un $\pi(2)$ ile $\pi(5)$'in en küçük ortak katı olduğunu gösterin ve $\pi(10) = 60$ sonucunu çıkarın. Yani Fibonacci sayılarının son basamakları 60 periyotla tekrar eder.
 4. $F_{\pi(m)} \equiv 0$ ve $F_{\pi(m)+1} \equiv 1 \pmod m$ olduğunu ve $\pi(m) \le m^2$ olduğunu gösterin.

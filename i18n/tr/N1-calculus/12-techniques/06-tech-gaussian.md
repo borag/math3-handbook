@@ -23,7 +23,7 @@ $J$ açık bir aralık olsun ve $h : J \times [a, b] \to \mathbb{R}$ olsun. Şun
 
 1. her $x \in [a, b]$ için $t \mapsto h(t, x)$ fonksiyonu $J$ üzerinde iki kez türevlenebilir;
 2. her $t \in J$ için $x \mapsto h(t, x)$ ve $x \mapsto \dot h(t, x)$ fonksiyonları $[a, b]$ üzerinde süreklidir;
-3. her $t \in J$ ve $x \in [a, b]$ için $\lvert \ddot h(t, x) \rvert \le M$ olacak şekilde bir $M$ sabiti vardır.
+3. öyle bir $M$ sabiti vardır ki her $t \in J$ ve $x \in [a, b]$ için $\lvert \ddot h(t, x) \rvert \le M$ olur.
 
 O zaman $H(t) = \int_a^b h(t, x) \, dx$ fonksiyonu $J$ üzerinde türevlenebilirdir ve $H'(t) = \int_a^b \dot h(t, x) \, dx$ olur.
 :::

@@ -49,7 +49,7 @@ Ayrıca $k \to \infty$ iken ancak ve ancak $\rho(A) < 1$ ise $A^k \to 0$ olur.
 :::
 
 ::: proof
-$\varepsilon > 0$ olsun ve $\lVert \cdot \rVert_N$, @lem:man-norm-near-rho içindeki operatör normu olsun. Matrisler üzerindeki iki norm denktir. Yani her $B$ için $c \lVert B \rVert_N \le \lVert B \rVert \le C \lVert B \rVert_N$ olacak biçimde $c, C > 0$ sabitleri vardır. $T^k$ üçgen biçimi gereğince $A^k$'nin özdeğerleri $\lambda^k$ sayılarıdır, dolayısıyla $\rho(A^k) = \rho(A)^k$ olur. @prop:man-rho-norm ve @prop:man-operator-norm-rules gereğince şunu elde ederiz:
+$\varepsilon > 0$ olsun ve $\lVert \cdot \rVert_N$, @lem:man-norm-near-rho içindeki operatör normu olsun. Matrisler üzerindeki iki norm denktir. Yani öyle $c, C > 0$ sabitleri vardır ki her $B$ için $c \lVert B \rVert_N \le \lVert B \rVert \le C \lVert B \rVert_N$ olur. $T^k$ üçgen biçimi gereğince $A^k$'nin özdeğerleri $\lambda^k$ sayılarıdır, dolayısıyla $\rho(A^k) = \rho(A)^k$ olur. @prop:man-rho-norm ve @prop:man-operator-norm-rules gereğince şunu elde ederiz:
 $$ c \, \rho(A)^k \le c \lVert A^k \rVert_N \le \lVert A^k \rVert \le C \lVert A \rVert_N^k \le C (\rho(A) + \varepsilon)^k . $$
 $k$. dereceden kökü alın. $c^{1/k} \to 1$ ve $C^{1/k} \to 1$ olduğundan, yeterince büyük $k$ için $\rho(A) - \varepsilon \le \lVert A^k \rVert^{1/k} \le \rho(A) + 2\varepsilon$ elde ederiz. Bu, @eq:man-gelfand bağıntısını ispatlar.
 

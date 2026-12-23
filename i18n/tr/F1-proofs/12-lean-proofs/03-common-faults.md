@@ -33,7 +33,7 @@ Durumlara ayırarak ispat bütün durumları kapsamalıdır. Hata çoğu zaman y
 Bölüm 2, $\forall x \, \exists y$ ile $\exists y \, \forall x$ ifadelerinin farklı şeyler söylediğini gösterdi. Her $x$ için bir $y$ bulan bir ispat birincisini ispatlamıştır. İkincisini ispatlamış olmaz, çünkü bulduğu $y$, $x$'e bağlıdır.
 
 ::: pitfall pit:lp-quantifier-order (Değişkene bağlı bir seçim)
-İddia: bütün $n$ için $m > n$ olan bir $m$ doğal sayısı vardır. Yanlış bir ispat: “$n \in \mathbb{N}$ olsun ve $m = n + 1$ alalım. O zaman $m > n$.” Bu, $\forall n \, \exists m \; m > n$ önermesini ispatlar. İddia ise $\exists m \, \forall n \; m > n$ önermesidir ve yanlıştır: $n = m$ bir karşı örnektir. İddianın bütün değerler için tek seferde var olduğunu söylediği bir nesnenin seçiminden önce gelen “her ... için” sözlerine dikkat edin.
+İddia: öyle bir $m$ doğal sayısı vardır ki bütün $n$ için $m > n$ olur. Yanlış bir ispat: “$n \in \mathbb{N}$ olsun ve $m = n + 1$ alalım. O zaman $m > n$.” Bu, $\forall n \, \exists m \; m > n$ önermesini ispatlar. İddia ise $\exists m \, \forall n \; m > n$ önermesidir ve yanlıştır: $n = m$ bir karşı örnektir. İddianın bütün değerler için tek seferde var olduğunu söylediği bir nesnenin seçiminden önce gelen “her ... için” sözlerine dikkat edin.
 :::
 
 ## Sıfıra bölme

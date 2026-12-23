@@ -84,7 +84,7 @@ Her $n$ için $\{|f| = \infty\} \subseteq \{|f| \ge n\}$ olduğundan, @prop:lint
 2. $N$, dışında $f = g$ olan sıfır ölçülü bir küme olsun. Önce $f, g \ge 0$ olsun. O zaman $f = f \mathbf{1}_{N^c} + f \mathbf{1}_N$ olur ve $f \mathbf{1}_N$, $N$ dışında $0$'dır, bu yüzden madde 1 gereğince integrali $0$'dır. @thm:lint-additive gereğince $\int f = \int f \mathbf{1}_{N^c} = \int g \mathbf{1}_{N^c} = \int g$ olur. Genel durumda $N$ dışında $f^\pm = g^\pm$ olur. Böylece $\int |g| = \int |f| < \infty$ olur ve ilk durumu pozitif ve negatif kısımlara uygularız.
 :::
 
-Böylece integrallenebilir bir fonksiyonu sıfır ölçülü bir küme üzerinde değiştirebiliriz ya da orada tanımsız bırakabiliriz ve integral değişmez. @prop:lint-finite-ae ile her integrallenebilir fonksiyon, hemen her yerde gerçek değerli bir fonksiyona eşittir ve @thm:lint-linear bunlara uygulanır. Özel olarak, ancak ve ancak hemen her yerde $f = 0$ ise $\int |f| \, d\mu = 0$ olur. Bölüm 8 bunu $L^1$ uzayına dönüştürür; bu uzayın elemanları, hemen her yerde birbirine eşit olan fonksiyonların sınıflarıdır.
+Böylece integrallenebilir bir fonksiyonu sıfır ölçülü bir küme üzerinde değiştirebiliriz ya da orada tanımsız bırakabiliriz ve integral değişmez. @prop:lint-finite-ae ile her integrallenebilir fonksiyon, gerçek değerli bir fonksiyona hemen her yerde eşittir ve @thm:lint-linear bunlara uygulanır. Özel olarak, ancak ve ancak hemen her yerde $f = 0$ ise $\int |f| \, d\mu = 0$ olur. Bölüm 8 bunu $L^1$ uzayına dönüştürür; bu uzayın elemanları, hemen her yerde birbirine eşit olan fonksiyonların sınıflarıdır.
 
 ::: check chk:lint-integrable
 1. $[-2, 2]$ üzerinde $f(x) = x^3 - x$ için $f^+$ ve $f^-$ fonksiyonlarını bulun.

@@ -26,7 +26,7 @@ $\mathbb{R}^m$ içindeki her kapalı sınırlı $K$ alt kümesi, $d_1$, $d_2$ ve
 :::
 
 ::: proof
-Üç metriğin yakınsak dizileri ve sınırlı kümeleri aynıdır, bu yüzden $d_\infty$ kullanırız. $(x_n)$, $K$ içinde bir dizi olsun ve koordinatları $x_n = (x_{n,1}, \dots, x_{n,m})$ olsun. $K$ sınırlı olduğundan, her $n$ ve $j$ için $|x_{n,j}| \le R$ olacak biçimde bir $R$ vardır.
+Üç metriğin yakınsak dizileri ve sınırlı kümeleri aynıdır, bu yüzden $d_\infty$ kullanırız. $(x_n)$, $K$ içinde bir dizi olsun ve koordinatları $x_n = (x_{n,1}, \dots, x_{n,m})$ olsun. $K$ sınırlı olduğundan, öyle bir $R$ vardır ki her $n$ ve $j$ için $|x_{n,j}| \le R$ olur.
 
 @thm:bolzano-weierstrass gereğince, ilk koordinatların $(x_{n,1})$ dizisinin yakınsak bir alt dizisi vardır. Bu alt diziye geçin. Onun ikinci koordinatları yine sınırlıdır, bu yüzden onların da yakınsak bir alt dizisi vardır ve bu alt diziye geçeriz. Yakınsak bir dizinin alt dizisi yine yakınsar, bu yüzden ilk koordinatlar yakınsamaya devam eder. $m$ adımdan sonra, her koordinatı yakınsayan bir $(x_{n_k})$ alt dizisi elde ederiz. Koordinatlar sırasıyla $y_j$'ye yakınsasın. O zaman $y = (y_1, \dots, y_m)$ için $d_\infty(x_{n_k}, y) \to 0$ olur, çünkü $0$'a yakınsayan $m$ niceliğin maksimumu $0$'a yakınsar. $K$ kapalı olduğundan, @thm:mtop-closed-sequential gereğince $y \in K$ olur.
 :::

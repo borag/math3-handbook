@@ -27,7 +27,7 @@ $U$ sınırlı, $L$ sınırlı katsayılı ve düzgün eliptik olsun.
 1. Ya her $\ell \in H^{-1}(U)$ için $Lu = \ell$'nin yalnız bir $u \in H_0^1(U)$ zayıf çözümü vardır ya da $N \ne \{0\}$'dır.
 2. $\dim N = \dim N^* < \infty$'dur.
 3. $Lu = \ell$ denkleminin, ancak ve ancak her $v \in N^*$ için $\ell(v) = 0$ ise bir $u \in H_0^1(U)$ zayıf çözümü vardır.
-4. $N = \{0\}$ ise her $u \in H_0^1(U)$ için $\lVert u \rVert_{H^1(U)} \le C \lVert Lu \rVert_{H^{-1}(U)}$ olan bir $C$ sabiti vardır. Bu sabit yalnızca $U$'ya ve $L$'nin katsayılarına bağlıdır.
+4. $N = \{0\}$ ise öyle bir $C$ sabiti vardır ki her $u \in H_0^1(U)$ için $\lVert u \rVert_{H^1(U)} \le C \lVert Lu \rVert_{H^{-1}(U)}$ olur. Bu sabit yalnızca $U$'ya ve $L$'nin katsayılarına bağlıdır.
 :::
 
 ::: proof

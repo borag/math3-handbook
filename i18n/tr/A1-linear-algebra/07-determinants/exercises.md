@@ -82,7 +82,7 @@ $n \times n$ bir $A$ matrisi için $\det(cA) = c^n \det A$ olduğunu üç kurald
 ::: exercise exr:vandermonde {level=3 lean=true}
 $x_1, \dots, x_n$ sayılarının [Vandermonde matrisi]{.idx}nin satırları $(1, x_i, x_i^2, \dots, x_i^{n-1})$'dir. Determinantının şu olduğunu ispatlayın:
 $$ \prod_{1 \le i < j \le n} (x_j - x_i) . $$
-$n$ tane farklı $x_i$ sayısı ve herhangi $y_i$ değerleri için, her $i$ için $p(x_i) = y_i$ olan, derecesi en çok $n - 1$ olan tek bir polinom bulunduğunu çıkarın.
+$n$ tane farklı $x_i$ sayısı ve herhangi $y_i$ değerleri için, $p(x_i) = y_i$ eşitliğini her $i$ için sağlayan, derecesi en çok $n - 1$ olan tek bir polinom bulunduğunu çıkarın.
 :::
 
 ::: exercise exr:skew-symmetric-odd {level=3 lean=true}

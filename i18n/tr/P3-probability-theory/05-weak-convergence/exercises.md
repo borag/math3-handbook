@@ -18,7 +18,7 @@ $x_n$ ve $x$, bir $S$ metrik uzayının noktaları olsun. @ex:wconv-point-masses
 :::
 
 ::: exercise exr:wconv-normal-tight {level=1}
-$M > 0$ ve $s_0 > 0$ olsun. $|m| \le M$ ve $0 < s \le s_0$ koşullarını sağlayan $N(m, s^2)$ normal dağılımlarının ailesinin sıkı olduğunu gösterin: $M$ ve $s_0$ cinsinden, hepsi için $N(m, s^2)([-a, a]) \ge 0.99$ olacak şekilde bir $[-a, a]$ aralığı bulun. $s > 0$ için $N(0, s^2)$ ailesi sıkı mıdır?
+$M > 0$ ve $s_0 > 0$ olsun. $|m| \le M$ ve $0 < s \le s_0$ koşullarını sağlayan $N(m, s^2)$ normal dağılımlarının ailesinin sıkı olduğunu gösterin: $M$ ve $s_0$ cinsinden, $N(m, s^2)([-a, a]) \ge 0.99$ eşitsizliğini hepsi için birden sağlayan bir $[-a, a]$ aralığı bulun. $s > 0$ için $N(0, s^2)$ ailesi sıkı mıdır?
 :::
 
 ::: exercise exr:wconv-closed-open {level=2}

@@ -35,7 +35,7 @@ Bu dönüşümlerin her biri çift doğrusaldır. Kontroller, dağılma özellik
 Çift doğrusal bir dönüşüm, ikililerin $V \times W$ uzayı üzerinde doğrusal bir dönüşüm değildir. $(v, w)$ ikilisi $(v, 0) + (0, w)$ toplamıdır ve $\beta(v, 0) = \beta(0, w) = 0$ olduğundan doğrusal bir dönüşüm $\beta(v, w) = 0$ verirdi. İki kavram yalnızca sıfır dönüşümde örtüşür. Yine de çift doğrusal bir dönüşüm, doğrusal bir dönüşüm gibi, sonlu bir değer tablosuyla anlatılabilir.
 
 ::: proposition prop:tp-bilinear-basis (Çift doğrusal dönüşüm, taban ikililerindeki değerleriyle belirlenir)
-$e_1, \dots, e_m$, $V$'nin bir tabanı ve $f_1, \dots, f_n$, $W$'nin bir tabanı olsun. $U$'daki herhangi $mn$ tane $u_{ij}$ vektörü için, her $i$ ve $j$ için $\beta(e_i, f_j) = u_{ij}$ olan tek bir $\beta : V \times W \to U$ çift doğrusal dönüşümü vardır. Bu dönüşüm şudur:
+$e_1, \dots, e_m$, $V$'nin bir tabanı ve $f_1, \dots, f_n$, $W$'nin bir tabanı olsun. $U$'daki herhangi $mn$ tane $u_{ij}$ vektörü için, öyle tek bir $\beta : V \times W \to U$ çift doğrusal dönüşümü vardır ki her $i$ ve $j$ için $\beta(e_i, f_j) = u_{ij}$ olur. Bu dönüşüm şudur:
 $$ \beta(v, w) = \sum_{i=1}^{m} \sum_{j=1}^{n} v_i w_j\, u_{ij}, \qquad v = \sum_i v_i e_i, \quad w = \sum_j w_j f_j. $$ {#eq:tp-bilinear-coordinates}
 :::
 

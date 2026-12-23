@@ -23,7 +23,7 @@ $P_0, \dots, P_{19}$ programları sayılarının sırasıyla ve her birinin hesa
 Numaralandırmayla ilgili iki olgu bu bölümü taşır. $e \mapsto P_e$ ve $P \mapsto$ sayısı dönüşümleri algoritmalarla hesaplanır: bunlar Bölüm 1'deki `ProgramOf` ve `ProgramCode` fonksiyonlarıdır. Ayrıca her hesaplanabilir fonksiyon listede sonsuz kez görünür.
 
 ::: proposition prop:halt-padding (Dolgu lemması)
-Her $e$ ve $k$ için $\varphi^{(k)}_{\operatorname{pad}(e)} = \varphi^{(k)}_e$ ve $\operatorname{pad}(e) > e$ olacak şekilde ilkel özyinelemeli bir $\operatorname{pad}$ fonksiyonu vardır. Böylece her hesaplanabilir fonksiyonun sonsuz sayıda indisi vardır: $e < \operatorname{pad}(e) < \operatorname{pad}(\operatorname{pad}(e)) < \cdots$.
+İlkel özyinelemeli öyle bir $\operatorname{pad}$ fonksiyonu vardır ki her $e$ ve $k$ için $\varphi^{(k)}_{\operatorname{pad}(e)} = \varphi^{(k)}_e$ ve $\operatorname{pad}(e) > e$ olur. Böylece her hesaplanabilir fonksiyonun sonsuz sayıda indisi vardır: $e < \operatorname{pad}(e) < \operatorname{pad}(\operatorname{pad}(e)) < \cdots$.
 :::
 
 ::: proof

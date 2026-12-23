@@ -24,7 +24,7 @@ $c_0$'a karşılık gelen $C(K)$ alt uzayı kapalıdır. Bu yüzden $c_0$'ın bi
 
 $c_n \ge 0$ ve $c_n \to 0$ olsun. Her $n$ için $|x_n| \le c_n$ olan $x \in c_0$ dizilerinin kümesi kapalıdır, $\max c_n$ ile sınırlıdır ve kuyrukları $\sup_{n > N} c_n$'den küçüktür. Dolayısıyla kompakttır. $\ell^2$ içinde aynı küme yalnızca $\sum c_n^2$ yakınsaksa kompakttır (@exr:cpt-l2-tails). $c_0$'ın $e_k$ birim vektörleri, kuyrukları küçük olmayan sınırlı bir küme oluşturur, çünkü $e_k$ dizisinin $k$. terimi $1$'dir. Bu, @cor:nsp-compact-ball ile uyumludur.
 
-$1 \le p < \infty$ için $\ell^p$ içinde, kuyruklar $\sum_{n > N} |x_n|^p$ ile ölçülürse aynı test geçerlidir. Bir $A \subseteq \ell^p$ kümesi, ancak ve ancak sınırlı ise ve her $\varepsilon > 0$ için bütün $x \in A$ için $\sum_{n > N} |x_n|^p < \varepsilon^p$ olacak biçimde bir $N$ varsa göreli kompakttır. Tümüyle sınırlılık yoluyla ispat @exr:asc-lp-compact alıştırmasındadır. $\ell^p$ uzayı bir $C(K)$ uzayı değildir, bu yüzden bu test Arzelà-Ascoli teoreminden çıkmaz.
+$1 \le p < \infty$ için $\ell^p$ içinde, kuyruklar $\sum_{n > N} |x_n|^p$ ile ölçülürse aynı test geçerlidir. Bir $A \subseteq \ell^p$ kümesi, ancak ve ancak sınırlı ise ve her $\varepsilon > 0$ için $\sum_{n > N} |x_n|^p < \varepsilon^p$ eşitsizliğini bütün $x \in A$ için birden sağlayan bir $N$ varsa göreli kompakttır. Tümüyle sınırlılık yoluyla ispat @exr:asc-lp-compact alıştırmasındadır. $\ell^p$ uzayı bir $C(K)$ uzayı değildir, bu yüzden bu test Arzelà-Ascoli teoreminden çıkmaz.
 
 ## Uzunluğu en küçük bir eğri
 

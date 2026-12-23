@@ -23,7 +23,7 @@ Aynı argüman, herhangi bir $[a, b]$ aralığı üzerinde $\mathbb{P}(B) = m(B)
 P1, bir $F$ dağılım fonksiyonunun artan ve sağdan sürekli olduğunu, $-\infty$'da $0$'a ve $\infty$'da $1$'e yakınsadığını ispatladı (@thm:cdf-properties). Karşıtı için bir ölçü gerekir.
 
 ::: corollary cor:omeas-cdf-exists
-$F : \mathbb{R} \to [0, 1]$ artan ve sağdan sürekli olsun; $x \to -\infty$ iken $F(x) \to 0$ ve $x \to \infty$ iken $F(x) \to 1$ olsun. O zaman her $x$ için $\mu((-\infty, x]) = F(x)$ olacak şekilde $\mathbb{R}$'nin Borel kümeleri üzerinde tek bir $\mu$ olasılığı vardır. Bu olasılık $\mu = \mu_F$'dir.
+$F : \mathbb{R} \to [0, 1]$ artan ve sağdan sürekli olsun; $x \to -\infty$ iken $F(x) \to 0$ ve $x \to \infty$ iken $F(x) \to 1$ olsun. O zaman $\mathbb{R}$'nin Borel kümeleri üzerinde öyle tek bir $\mu$ olasılığı vardır ki her $x$ için $\mu((-\infty, x]) = F(x)$ olur. Bu olasılık $\mu = \mu_F$'dir.
 :::
 
 ::: proof
