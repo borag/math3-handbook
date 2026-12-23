@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Faizi her saniye ekleyen bir banka bile faizi yine adım adım ekler. Bu sürecin sonunu düşünebiliriz: her an eklenen ve tutarı hiç adım olmadan büyüten faiz. Bu kısım böyle bir faiz için tutarı bulur.
 
-## $\%100$'den herhangi bir orana
+## %100'den herhangi bir orana
 
 Yıllık $r$ oranıyla ve $n$ parçayla, bir madenî para bir yılda $\left(1 + \frac{r}{n}\right)^n$ değerine büyür. $r = 0.05$ alın ve $m = 20n$ olsun. O zaman $\frac{r}{n} = \frac{0.05}{n} = \frac{1}{20n} = \frac1m$ ve $n = 0.05m$ olur. Kuvvetin kuvveti kuralına göre şu eşitlik vardır:
 $$ \left(1 + \frac{0.05}{n}\right)^n = \left(1 + \frac1m\right)^{0.05m} = \left(\left(1 + \frac1m\right)^m\right)^{0.05} = a_m^{0.05}. $$
