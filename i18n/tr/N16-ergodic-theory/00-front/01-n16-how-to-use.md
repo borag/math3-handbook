@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/N16-ergodic-theory/00-front/01-n16-how-to-use.md
-source_hash: "e0b89ebc"
+source_hash: "4dd9e687"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Her bölüm aynı parçalardan oluşur.
 9. Bir özet.
 10. Dört basamaklı bir merdiven üzerinde alıştırmalar. Bir yıldız (★), bir kısmın doğrudan kullanımıdır. İki yıldız (★★), bir yöntem seçimi ya da iki kısmın birlikte kullanımını gerektirir. Üç yıldız (★★★) bir fikir gerektirir ve bazılarında ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir; birçoğu özgün makalelerden alınmıştır. Her alıştırmanın, bölümünün sonunda bir çözümü ya da ipucu vardır.
 
-Birkaç teorem ispatsız verilir, çünkü ispatları başka araçlar ya da kendilerine ait bir kitap gerektirir. Host ve Kra'nın yakınsaklık teoremi ile ılımlı Følner dizileri için Lindenstrauss teoremi bunlardan ikisidir. Metin bunların her birini işaretler ve ispatının nerede bulunacağını söyler. Bölüm 9, Sinai ve Ornstein teoremlerini, kaynağıyla birlikte ifade edilen tek bir lemmadan ispatlar. Bölüm 5, 6 ve 11, başlığı “Bağlantı” ile başlayan bir kısımla biter. Bu kısım, bölümün başka bir kitapla nerede buluştuğunu gösterir: N10, T1 Temel Sayı Teorisi ve N43. Bu kitabın hiçbir sonraki kısmı bir Bağlantı kısmını kullanmaz.
+Birkaç teorem ispatsız verilir, çünkü ispatları başka araçlar ya da kendilerine ait bir kitap gerektirir. Host ve Kra'nın yakınsaklık teoremi ile ılımlı Følner dizileri için Lindenstrauss teoremi bunlardan ikisidir. Metin bunların her birini işaretler ve ispatının nerede bulunacağını söyler. Bölüm 9, Sinai ve Ornstein teoremlerini, kaynağıyla birlikte ifade edilen tek bir lemmadan ispatlar. Bölüm 5, 6, 8, 9, 11 ve 12, başlığı “Bağlantı” ile başlayan bir kısımla biter. Bu kısım, bölümün başka kitaplarla nerede buluştuğunu gösterir: N10, P3, T1 Temel Sayı Teorisi, D5 Kodlama Teorisi, N43 ve A3 Gruplar. Bu kitabın hiçbir sonraki kısmı bir Bağlantı kısmını kullanmaz.
 
 ## Nasıl okunmalı
 
@@ -114,14 +114,14 @@ Bölüm 12'den oluşan Kesim V, $\mathbb{Z}$ zamanının yerine bir grup koyar. 
 
 ## Okuma yolları
 
-Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır. Her yol, kısımlarının kullandığı her kısmı içerir ve @fig:n16-chapter-graph resmini çizen program bunu kısım kısım kontrol eder.
+Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır. Her yol, kısımlarındaki tanımların ve ispatların kullandığı her kısmı içerir ve @fig:n16-chapter-graph resmini çizen program bunu kısım kısım kontrol eder. Bazı uyarılar ve örnekler yolun dışındaki bir sonucu da anar. Bunları atlayabilirsiniz.
 
-- Dönüm noktası: Kısım 1.1-1.4, 1.6-1.8, 2.6, 3.2, 3.4, 3.5 ve 4.1-4.6. Sonra Kısım 10.1-10.4, 10.6, 10.8, 11.1-11.3 ve 11.5-11.8'i okuyun.
-- Sayılar: Kısım 1.1-1.8, 2.5, 3.1-3.6, 4.1-4.5 ve 5.1-5.6 ile Bölüm 6.
-- Entropi: Kısım 1.1-1.8, 2.2, 2.3, 3.1, 3.2, 3.4, 3.5, 3.7 ve 4.1-4.6. Sonra Kısım 5.2, 6.1-6.4 ve 7.2 ile Bölüm 8 ve 9'u okuyun.
+- Dönüm noktası: Kısım 1.1-1.4, 1.6-1.8, 2.6, 3.1, 3.2, 3.4, 3.5, 3.7 ve 4.1-4.6. Sonra Kısım 10.1-10.4, 10.6, 10.8, 11.1-11.3 ve 11.5-11.8'i okuyun.
+- Sayılar: Kısım 1.1-1.8, 2.2, 2.5, 3.1-3.6, 4.1-4.5 ve 5.1-5.6 ile Bölüm 6.
+- Entropi: Kısım 1.1-1.8, 2.2, 2.3, 3.1, 3.2, 3.4-3.7 ve 4.1-4.6. Sonra Kısım 5.2, 6.1-6.4 ve 7.2 ile Bölüm 8 ve 9'u okuyun.
 - N27 Pürüzsüz Dinamik Sistemler'e giden yol: Bölüm 1-6 ve 8 ile Kısım 10.1-10.5.
 - N43 Ergodik Ramsey Teorisi'ne giden yol: dönüm noktası, Kısım 5.1-5.6 ve 7.1-7.7, Bölüm 11'in geri kalanı ve Bölüm 12.
-- N37'ye giden yol: Bölüm 1 ve 3 ile Kısım 2.5, 4.1-4.5, 5.1-5.6 ve 7.1-7.5. Sonra Kısım 12.1-12.3, 12.6 ve 12.7'yi okuyun.
-- N45'e giden yol: Bölüm 1, 3, 4, 7, 10 ve 12 ile Kısım 2.5, 5.1-5.7, 8.1-8.4 ve 9.1-9.5.
-- N47'ye giden yol: Bölüm 1 ve 3 ile Kısım 2.5, 4.1-4.5, 5.1-5.4 ve 7.1-7.5.
-- Bir dönemlik ders: Bölüm 1 ile Kısım 2.1-2.5, 3.1-3.6, 4.1-4.5, 5.1-5.6 ve 8.1-8.5. Bölüm 6 proje olarak kullanılabilir.
+- N37'ye giden yol: Bölüm 1 ve 3 ile Kısım 2.2, 2.5, 4.1-4.5, 5.1-5.6 ve 7.1-7.5. Sonra Kısım 12.1-12.3, 12.6 ve 12.7'yi okuyun.
+- N45'e giden yol: Bölüm 1, 3, 4, 7, 10 ve 12 ile Kısım 2.2, 2.5, 5.1-5.7, 8.1-8.4 ve 9.1-9.5.
+- N47'ye giden yol: Bölüm 1 ve 3 ile Kısım 2.2, 2.5, 4.1-4.5, 5.1-5.4 ve 7.1-7.5.
+- Bir dönemlik ders: Bölüm 1 ile Kısım 2.1-2.5, 3.1-3.7, 4.1-4.5, 5.1-5.6 ve 8.1-8.5. Bölüm 6 proje olarak kullanılabilir.

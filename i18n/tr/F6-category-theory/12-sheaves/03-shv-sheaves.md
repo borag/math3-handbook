@@ -1,7 +1,7 @@
 ---
 title: "Demetler"
 source: content/F6-category-theory/12-sheaves/03-shv-sheaves.md
-source_hash: "286beff3"
+source_hash: "6a4047c1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Açık alt kümelerin $O$ ön demeti $C(-, S)$'ye izomorftur, bu yüzden bir dem
 
 $P_A(\varnothing)$, $|A| \ne 1$ olan $A$ olsaydı, boş örtü tek başına $P_A$'nın demet olmasını engellerdi. $\varnothing$ üzerinde bir nokta olan $P_A$'nın demet olup olmadığı, bağlantılı açık kümelere bağlıdır.
 
-::: proposition prop:shv-constant-connected (Sabit ön demet ne zaman bir demettir?)
+::: proposition prop:shv-constant-connected (Sabit ön demet ne zaman bir demettir?) {lean="none: the gluing of compatible constant families over a connected open set by a clopen argument and the converse with two disjoint open sets, with the constant presheaf as a functor on open sets, take over 150 lines"}
 $|A| \ge 2$ olsun. $X$ üzerindeki $P_A$ sabit ön demeti, ancak ve ancak $X$'in boş olmayan her açık kümesi [[top-connected-space|bağlantılı]] ise bir demettir.
 :::
 
@@ -87,7 +87,7 @@ Boş olmayan her açık kümenin bağlantılı olduğunu varsayalım ve $(a_i)$,
 
 Ayrık bir uzay üzerinde demet koşulu her şeyi noktalara indirger.
 
-::: proposition prop:shv-discrete (Ayrık bir uzay üzerinde demetler)
+::: proposition prop:shv-discrete (Ayrık bir uzay üzerinde demetler) {lean="none: the equivalence between sheaves on a discrete space and families of sets, with the product formula from unique gluing, is long"}
 $X$ ayrık bir uzay olsun. Tek noktalı kümelere kısıtlama, $\mathsf{Sh}(X)$'ten $(A_x)_{x \in X}$ küme ailelerinin $\mathsf{Set}^X$ kategorisine bir denklik verir ve bir demette $F(U) \cong \prod_{x \in U} F(\{x\})$ olur.
 :::
 
@@ -97,7 +97,7 @@ $U$'yu noktalarıyla örtün. Farklı noktaların kesişimi boştur ve $F(\varno
 
 Sierpiński uzayında $0$ noktası yalnızca $S$ açık kümesinin içindedir, bu yüzden $S$'nin her örtüsü $S$'yi içerir. $\{1\}$'in her örtüsü de $\{1\}$'i içerir. Kümenin tamamını içeren bir örtü hiçbir koşul getirmez, bu yüzden yalnızca $\varnothing$'nin boş örtüsü önemlidir.
 
-::: proposition prop:shv-sierpinski (Sierpiński uzayı üzerinde demetler)
+::: proposition prop:shv-sierpinski (Sierpiński uzayı üzerinde demetler) {lean="none: the sheaf condition on the Sierpiński space and the equivalence with the category of arrows between sets are long"}
 $S$ Sierpiński uzayı üzerindeki bir $F$ ön demeti, ancak ve ancak $F(\varnothing)$ bir nokta ise bir demettir. Bu yüzden $S$ üzerindeki bir demet, kümeler arasında bir $F(S) \to F(\{1\})$ fonksiyonudur ve $\mathsf{Sh}(S)$, morfizmaları değişmeli kareler olan, kümeler arasındaki fonksiyonların kategorisine denktir.
 :::
 
@@ -105,7 +105,7 @@ Program bunu doğrular. $S$ üzerinde, kümeleri $1$ ya da $2$ elemanlı olan $3
 
 Sonlu bir uzayda her $x$ noktasının en küçük bir $U_x$ açık kümesi vardır ve her $U$ açık kümesi $x \in U$ olan $U_x$ kümeleriyle örtülür. Bu örtü için demet koşulu $F(U)$'yu şimdiden belirler.
 
-::: proposition prop:shv-finite (Sonlu bir uzay üzerinde demetler)
+::: proposition prop:shv-finite (Sonlu bir uzay üzerinde demetler) {lean="none: sheaves on a finite space are functors on the least open sets of the points, and both directions and the extension are long"}
 $X$ sonlu bir uzay, $F$ de $X$ üzerinde bir demet olsun. Her $U$ açık kümesi için $s \mapsto (s|_{U_x})_{x \in U}$ fonksiyonu, $F(U)$'dan, $s_x \in F(U_x)$ ve her $y \in U_x$ için $s_x|_{U_y} = s_y$ olan $(s_x)_{x \in U}$ ailelerinin kümesine birebir örtendir. $U_x$ kümeleri ve kapsamaları üzerindeki her funktör bu yolla bir demete genişler.
 :::
 

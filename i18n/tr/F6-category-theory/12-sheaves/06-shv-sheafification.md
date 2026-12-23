@@ -1,7 +1,7 @@
 ---
 title: "Demetleştirme"
 source: content/F6-category-theory/12-sheaves/06-shv-sheafification.md
-source_hash: "09bea811"
+source_hash: "b7f81d77"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Sonlu bir uzayda $F_x = F(U_x)$'tir. $U$ üzerindeki sürekli bir $\sigma$ kesit
 $$ F^{\#}(U) = \{ (g_x)_{x \in U} : g_x \in F(U_x), \ g_x|_{U_y} = g_y \text{ şu değerlerin her biri için: } x \in U, \ y \in U_x \} , \qquad \eta_U(s) = (s|_{U_x})_{x \in U} . $$ {#eq:shv-finite-sheafify}
 Bu, @prop:shv-finite içindeki, değerleri $F(U_x)$ olan demettir. `Sheafify` fonksiyonu bu aileleri her seferinde bir nokta alarak listeler ve $\eta$ morfizmasını da döndürür.
 
-::: algorithm alg:shv-sheafify (Sonlu bir uzay üzerinde demetleştirme)
+::: algorithm alg:shv-sheafify (Sonlu bir uzay üzerinde demetleştirme) {lean="none: its spec is the description of sheaves on a finite space by families on the least open sets, which has no Lean form yet"}
 1. her $U$ açık kümesi için
 2. | $X$'in $x$ noktaları için sırayla, $U$ dışında $g_x = -1$ alın ve $U$ içinde her $g_x \in F(U_x)$ değerini deneyin
 3. | uygulanabildiği her önceki $y \in U$ noktası için $g_x|_{U_y} = g_y$ ya da $g_y|_{U_x} = g_x$ sağlanıyorsa $g_x$'i tutun
@@ -86,7 +86,7 @@ Span uzayı üzerindeki sabit ön demet ve demetleştirmesi. Solda: $U \ne \varn
 
 İlk iki örnek, her uzayda geçerli olan bir olgunun özel durumlarıdır.
 
-::: proposition prop:shv-constant (Sabit ön demetin demeti)
+::: proposition prop:shv-constant (Sabit ön demetin demeti) {lean="none: identifying the sheafification of the constant presheaf with the sheaf of locally constant maps needs the universal property of sheafification for this pair, which is long"}
 Her $A$ kümesi için $P_A$ sabit ön demetinin demetleştirmesi $\underline{A}$ sabit demetidir. $U$'nun $n$ bileşeni varsa ve her biri açıksa $\underline{A}(U) \cong A^n$ olur.
 :::
 
@@ -136,7 +136,7 @@ $\varphi$ bir monomorfizma olsun; o zaman çekirdeği $0$'dır. $F$'den $G \to \
 
 Koçekirdek demetleştirmeyi gerektirir: saplardaki her fonksiyon örten olsa bile bölüm ön demeti bir demet olmak zorunda değildir.
 
-::: proposition prop:shv-exponential (Üstel dönüşüm yalnızca yerel olarak örtendir)
+::: proposition prop:shv-exponential (Üstel dönüşüm yalnızca yerel olarak örtendir) {lean="none: local logarithms give exactness on stalks, but the proof that the identity of the punctured complex plane has no continuous logarithm needs a winding argument, which is long"}
 $X = \mathbb{C} \setminus \{0\}$ üzerinde, içerme ve $f \mapsto \exp \circ f$ ile değişmeli grup demetlerinin $0 \to \underline{2 \pi i \mathbb{Z}} \to C(-, \mathbb{C}) \to C(-, \mathbb{C}^\times) \to 0$ dizisi tamdır. $C(X, \mathbb{C}) \to C(X, \mathbb{C}^\times)$ fonksiyonu örten değildir.
 :::
 

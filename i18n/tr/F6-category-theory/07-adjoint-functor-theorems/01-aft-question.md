@@ -1,7 +1,7 @@
 ---
 title: Sol eşlenik ne zaman vardır?
 source: content/F6-category-theory/07-adjoint-functor-theorems/01-aft-question.md
-source_hash: "c5848251"
+source_hash: "606042d2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $\mathsf{CBA}$ kategorisi tamdır ve $U$ limitleri korur. Bir tam Boole cebirler
 
 $A$'nın bir tam alt cebiri, $A$ içinde tümleyenler, bütün en küçük üst sınırlar ve bütün en büyük alt sınırlar altında kapalı olan bir alt kümedir. Tam alt cebirlerin kesişimi bir tam alt cebirdir. Bu yüzden $A$'nın her $T$ alt kümesini içeren en küçük bir tam alt cebir vardır: $T$ ile üretilen tam alt cebir. Aşağıdaki teoremi 1964'te Gaifman ve Hales ispatladı [@gaifman1964; @hales1964]. İspatı uzundur ve burada vermiyoruz.
 
-::: theorem thm:aft-gaifman-hales (Gaifman ve Hales)
+::: theorem thm:aft-gaifman-hales (Gaifman ve Hales) {lean="none: Mathlib has no free complete Boolean algebras and no theorem of Gaifman and Hales"}
 Her $\kappa$ kardinali için, $\kappa$'dan fazla elemanı olan ve bir tam Boole cebiri olarak sayılabilir bir küme tarafından üretilen bir $B$ tam Boole cebiri vardır.
 :::
 

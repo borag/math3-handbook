@@ -1,7 +1,7 @@
 ---
 title: "Bilgisayarla Kan genişlemeleri"
 source: content/F6-category-theory/11-kan-extensions/07-kan-compute.md
-source_hash: "29c15e8e"
+source_hash: "3a2be990"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Algoritmanın 5. satırı iyi tanımlıdır: $(K \downarrow d)$'de $(c, a)$'dan 
 
 Bir $G$ permütasyon grubunun bir $H$ alt grubu için `Induced` fonksiyonu, @eq:kan-induced ile verilen $G \times_H X$'i kurar. $(g, x)$ ikilisini $g |X| + x$ ile numaralandırır ve sınıfları, @alg:lim-coeq algoritmasındaki gibi, bir birleştir-bul yapısıyla birleştirir.
 
-::: algorithm alg:kan-induced (İndüklenmiş G-kümesi)
+::: algorithm alg:kan-induced (İndüklenmiş G-kümesi) {lean="none: the output is the induced G-set of the theorem on induced G-sets, which has no Lean form yet"}
 1. $G \times X$ içindeki her $(g, x)$ ikilisi için bir sınıf oluşturun
 2. her $g \in G$, $h \in H$ ve $x \in X$ için:
 3. | $(g h, x)$ ve $(g, h \cdot x)$'in sınıflarını birleştirin

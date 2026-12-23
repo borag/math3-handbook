@@ -1,7 +1,7 @@
 ---
 title: "Monadın cebirleri"
 source: content/F6-category-theory/08-monads/03-mnd-algebras.md
-source_hash: "5a257be7"
+source_hash: "d6cab84f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Kuvvet kümesi monadı için bir $a \colon \mathcal{P}(X) \to X$ cebirinin birle
 $$ a\Bigl(\bigcup \mathcal{A}\Bigr) = a(\{a(A) : A \in \mathcal{A}\}) $$
 Birim yasası $a(\{x\}) = x$'tir.
 
-::: proposition prop:mnd-power-set-algebras (Kuvvet kümesi cebirleri tam kafeslerdir)
+::: proposition prop:mnd-power-set-algebras (Kuvvet kümesi cebirleri tam kafeslerdir) {lean="none: the order from the algebra map, the least upper bounds, the converse and the morphisms each need a separate argument with the associative law on families of sets, over 150 lines in all"}
 $(X, a)$, kuvvet kümesi monadının bir cebiri olsun. $a(\{x, y\}) = y$ olduğunda $x \le y$ yazalım. O zaman $\le$, $X$ üzerinde bir kısmi sıralamadır ve $a(A)$, $A$'nın en küçük üst sınırıdır, dolayısıyla $X$ bir tam kafestir. Tersine, $a(A) = \sup A$ ile her tam kafes bir cebirdir. Cebir morfizmaları, bütün en küçük üst sınırları koruyan fonksiyonlardır.
 :::
 

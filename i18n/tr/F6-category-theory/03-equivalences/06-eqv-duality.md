@@ -1,7 +1,7 @@
 ---
 title: Dualiteler
 source: content/F6-category-theory/03-equivalences/06-eqv-duality.md
-source_hash: "30adeb8d"
+source_hash: "c77085ff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -93,7 +93,7 @@ for S := range out {
 
 Sonlu bir değişmeli $A$ grubu için karakter grubu, @exr:fnt-character-dual içindeki gibi $\widehat{A} = \operatorname{Hom}(A, \mathbb{Q}/\mathbb{Z})$ grubudur.
 
-::: proposition prop:eqv-finite-abelian (Sonlu değişmeli gruplar kendilerine dualdir)
+::: proposition prop:eqv-finite-abelian (Sonlu değişmeli gruplar kendilerine dualdir) {lean="none: Mathlib gives the double dual bijection for one finite abelian group but has no category of finite abelian groups, no dual functor and no natural double dual isomorphism, and building these is long"}
 $A \mapsto \widehat{A}$ kontravaryant funktörü, sonlu değişmeli grupların kategorisinin kendisiyle dual denkliğidir.
 :::
 

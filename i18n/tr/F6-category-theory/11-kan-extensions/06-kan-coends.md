@@ -1,7 +1,7 @@
 ---
 title: "Uçlar ve kouçlar"
 source: content/F6-category-theory/11-kan-extensions/06-kan-coends.md
-source_hash: "8668d6e6"
+source_hash: "dfdbc710"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Ucun bir elemanı bir $\alpha_c \in \mathcal{D}(F(c), G(c))$ ailesidir. $f \colo
 
 ## Kouç olarak noktasal formül
 
-::: proposition prop:kan-coend-formula (Kouç olarak noktasal formül)
+::: proposition prop:kan-coend-formula (Kouç olarak noktasal formül) {lean="none: Mathlib has the coend as a colimit but no computation of it for sets and no link to the pointwise left Kan extension, and comparing the two colimits is long"}
 $\mathcal{C}$ küçük ve $\mathcal{D}$ yerel olarak küçük olmak üzere $K \colon \mathcal{C} \to \mathcal{D}$ ve $F \colon \mathcal{C} \to \mathsf{Set}$ funktörler olsun. O zaman
 $$ (\operatorname{Lan}_K F)(d) \cong \int^{c} \mathcal{D}(K(c), d) \times F(c) . $$ {#eq:kan-coend-formula}
 :::

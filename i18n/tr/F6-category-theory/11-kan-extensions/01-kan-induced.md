@@ -1,7 +1,7 @@
 ---
 title: "İndüklenmiş G-kümeleri"
 source: content/F6-category-theory/11-kan-extensions/01-kan-induced.md
-source_hash: "1df85ebe"
+source_hash: "cbf737bf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Koindüklenmiş $G$-kümesi şu fonksiyonlar kümesidir:
 $$ \operatorname{Hom}_H(G, X) = \{ \varphi \colon G \to X : \varphi(h g) = h \cdot \varphi(g) \text{ şu elemanların hepsi için: } h \in H, \ g \in G \} , $$
 etki ise $(g' \cdot \varphi)(g) = \varphi(g g')$'dir. $(g' \cdot \varphi)(h g) = \varphi(h g g') = h \cdot (g' \cdot \varphi)(g)$ olduğundan $g' \cdot \varphi$ fonksiyonu yine kümededir. $(g_1 \cdot (g_2 \cdot \varphi))(g) = \varphi(g g_1 g_2) = ((g_1 g_2) \cdot \varphi)(g)$ olduğundan kural bir sol etkidir.
 
-::: theorem thm:kan-induced (İndüklenmiş ve koindüklenmiş G-kümeleri)
+::: theorem thm:kan-induced (İndüklenmiş ve koindüklenmiş G-kümeleri) {lean="none: Mathlib has induced and coinduced linear representations but not induced and coinduced G-sets, and building the quotient set with its action, the coinduced set and the two natural bijections is long"}
 $H$, bir $G$ grubunun bir alt grubu olsun. Her $X$ $H$-kümesi ve her $Y$ $G$-kümesi için, $X$'te ve $Y$'de doğal olan şu birebir örten fonksiyonlar vardır:
 $$ \operatorname{Hom}_G(G \times_H X, Y) \cong \operatorname{Hom}_H(X, i^\ast Y) , \qquad \operatorname{Hom}_H(i^\ast Y, X) \cong \operatorname{Hom}_G(Y, \operatorname{Hom}_H(G, X)) , $$ {#eq:kan-frobenius}
 Demek ki $G \times_H -$, $i^\ast$'ın sol eşleniğidir ve $\operatorname{Hom}_H(G, -)$, $i^\ast$'ın sağ eşleniğidir.
@@ -44,7 +44,7 @@ Birinci birebir örten fonksiyon, eşdeğişken bir $f \colon G \times_H X \to Y
 
 ## Sayma
 
-::: proposition prop:kan-counts (İndüklenmiş ve koindüklenmiş G-kümelerinin eleman sayıları)
+::: proposition prop:kan-counts (İndüklenmiş ve koindüklenmiş G-kümelerinin eleman sayıları) {lean="none: the sets it counts are the induced and coinduced G-sets of the theorem before it, which have no Lean form yet"}
 $G$ sonlu bir grup, $H$ indeksi $[G : H]$ olan bir alt grup (@def:cos-index), $X$ de sonlu bir $H$-kümesi olsun. O zaman
 $$ |G \times_H X| = [G : H] \, |X| , \qquad |\operatorname{Hom}_H(G, X)| = |X|^{[G : H]} . $$ {#eq:kan-counts}
 :::

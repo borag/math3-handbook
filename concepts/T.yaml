@@ -2806,6 +2806,7 @@
   term:
     en: partial summation
     vi: phép lấy tổng từng phần
+    tr: kısmi toplama
   forms:
     en: [summation by parts]
     vi: [lấy tổng từng phần]
@@ -2816,6 +2817,7 @@
   term:
     en: abscissa of convergence
     vi: hoành độ hội tụ
+    tr: yakınsaklık apsisi
   forms:
     en: [abscissas of convergence]
     vi: [các hoành độ hội tụ]
@@ -2825,6 +2827,7 @@
   term:
     en: abscissa of absolute convergence
     vi: hoành độ hội tụ tuyệt đối
+    tr: mutlak yakınsaklık apsisi
   forms:
     en: [abscissas of absolute convergence]
     vi: [các hoành độ hội tụ tuyệt đối]
@@ -2835,6 +2838,7 @@
   term:
     en: Landau's lemma
     vi: bổ đề Landau
+    tr: Landau lemması
   forms:
     en: [lemma of Landau]
     vi: [bổ đề Landau về chuỗi Dirichlet]
@@ -2845,6 +2849,7 @@
   term:
     en: mean value of an arithmetic function
     vi: giá trị trung bình của hàm số học
+    tr: aritmetik fonksiyonun ortalama değeri
   forms:
     en: [mean values of arithmetic functions]
     vi: [các giá trị trung bình của hàm số học]
@@ -2854,6 +2859,7 @@
   term:
     en: Dirichlet divisor problem
     vi: bài toán ước số Dirichlet
+    tr: Dirichlet bölen problemi
   forms:
     en: [divisor problem of Dirichlet]
     vi: [bài toán ước số của Dirichlet]
@@ -2863,6 +2869,7 @@
   term:
     en: Gauss circle problem
     vi: bài toán đường tròn Gauss
+    tr: Gauss çember problemi
   forms:
     en: [circle problem of Gauss]
     vi: [bài toán đường tròn của Gauss]
@@ -2872,6 +2879,7 @@
   term:
     en: Mertens' theorems
     vi: các định lý Mertens
+    tr: Mertens teoremleri
   forms:
     en: [theorem of Mertens, theorems of Mertens]
     vi: [định lý Mertens, các định lý của Mertens]
@@ -2882,6 +2890,7 @@
   term:
     en: critical strip
     vi: dải tới hạn
+    tr: kritik şerit
   forms:
     en: [critical strips]
     vi: [các dải tới hạn]
@@ -2891,6 +2900,7 @@
   term:
     en: critical line
     vi: đường tới hạn
+    tr: kritik doğru
   forms:
     en: [critical line of the zeta function]
     vi: [đường tới hạn của hàm zeta]
@@ -2900,6 +2910,7 @@
   term:
     en: trivial zero
     vi: không điểm tầm thường
+    tr: aşikâr sıfır
   forms:
     en: [trivial zeros]
     vi: [các không điểm tầm thường]
@@ -2910,6 +2921,7 @@
   term:
     en: nontrivial zero
     vi: không điểm không tầm thường
+    tr: aşikâr olmayan sıfır
   forms:
     en: [nontrivial zeros]
     vi: [các không điểm không tầm thường]
@@ -2919,6 +2931,7 @@
   term:
     en: periodic Bernoulli function
     vi: hàm Bernoulli tuần hoàn
+    tr: periyodik Bernoulli fonksiyonu
   forms:
     en: [periodic Bernoulli functions]
     vi: [các hàm Bernoulli tuần hoàn]
@@ -2929,6 +2942,7 @@
   term:
     en: Stirling's formula in the plane
     vi: công thức Stirling trong mặt phẳng phức
+    tr: düzlemde Stirling formülü
   forms:
     en: [complex Stirling formula]
     vi: [công thức Stirling phức]
@@ -2938,6 +2952,7 @@
   term:
     en: Phragmén-Lindelöf theorem for a strip
     vi: định lý Phragmén-Lindelöf cho một dải
+    tr: şerit için Phragmén-Lindelöf teoremi
   forms:
     en: [Phragmén-Lindelöf theorem]
     vi: [định lý Phragmén-Lindelöf]
@@ -2948,6 +2963,7 @@
   term:
     en: convexity bound
     vi: cận theo tính lồi
+    tr: dışbükeylik sınırı
   forms:
     en: [convexity bounds]
     vi: [các cận theo tính lồi]
@@ -2957,6 +2973,7 @@
   term:
     en: Riemann's xi function
     vi: hàm xi Riemann
+    tr: Riemann ksi fonksiyonu
   forms:
     en: [xi function]
     vi: [hàm xi]
@@ -2967,6 +2984,7 @@
   term:
     en: logarithmic integral
     vi: tích phân lôgarit
+    tr: logaritmik integral
   forms:
     en: [logarithmic integrals]
     vi: [hàm tích phân lôgarit]
@@ -2976,6 +2994,7 @@
   term:
     en: Newman's Tauberian theorem
     vi: định lý Tauber của Newman
+    tr: "Newman'ın Tauber teoremi"
   forms:
     en: [Newman's analytic theorem, theorem of Newman]
     vi: [định lý giải tích của Newman]
@@ -2985,6 +3004,7 @@
   term:
     en: Wiener-Ikehara theorem
     vi: định lý Wiener-Ikehara
+    tr: Wiener-Ikehara teoremi
   forms:
     en: [theorem of Wiener and Ikehara]
     vi: [định lý của Wiener và Ikehara]
@@ -2995,6 +3015,7 @@
   term:
     en: Mertens function
     vi: hàm Mertens
+    tr: Mertens fonksiyonu
   forms:
     en: [Mertens functions, function of Mertens]
     vi: [hàm số Mertens]
@@ -3004,6 +3025,7 @@
   term:
     en: Selberg's symmetry formula
     vi: công thức đối xứng Selberg
+    tr: Selberg simetri formülü
   forms:
     en: [symmetry formula of Selberg, Selberg's formula]
     vi: [công thức đối xứng của Selberg]
@@ -3045,6 +3067,7 @@
   term:
     en: principal character
     vi: đặc trưng chính
+    tr: esas karakter
   forms:
     en: [principal characters]
     vi: [các đặc trưng chính]
@@ -3054,6 +3077,7 @@
   term:
     en: induced character modulo q
     vi: đặc trưng cảm sinh modulo q
+    tr: q modülüne göre indüklenmiş karakter
   forms:
     en: [induced characters modulo q]
     vi: [các đặc trưng cảm sinh modulo q]
@@ -3064,6 +3088,7 @@
   term:
     en: primitive character
     vi: đặc trưng nguyên thủy
+    tr: ilkel karakter
   forms:
     en: [primitive characters]
     vi: [các đặc trưng nguyên thủy]
@@ -3074,6 +3099,7 @@
   term:
     en: conductor of a character
     vi: dẫn tử của đặc trưng
+    tr: karakterin kondüktörü
   forms:
     en: [conductors of characters]
     vi: [các dẫn tử của đặc trưng]
@@ -3084,6 +3110,7 @@
   term:
     en: real character
     vi: đặc trưng thực
+    tr: gerçek karakter
   forms:
     en: [real characters]
     vi: [các đặc trưng thực]
@@ -3093,6 +3120,7 @@
   term:
     en: Gauss sum of a character
     vi: tổng Gauss của đặc trưng
+    tr: karakterin Gauss toplamı
   forms:
     en: [Gauss sums of characters]
     vi: [các tổng Gauss của đặc trưng]
@@ -3103,6 +3131,7 @@
   term:
     en: Pólya-Vinogradov inequality
     vi: bất đẳng thức Pólya-Vinogradov
+    tr: Pólya-Vinogradov eşitsizliği
   forms:
     en: [inequality of Pólya and Vinogradov]
     vi: [bất đẳng thức của Pólya và Vinogradov]
@@ -3112,6 +3141,7 @@
   term:
     en: Hurwitz zeta function
     vi: hàm zeta Hurwitz
+    tr: Hurwitz zeta fonksiyonu
   forms:
     en: [Hurwitz zeta functions]
     vi: [các hàm zeta Hurwitz]
@@ -3122,6 +3152,7 @@
   term:
     en: root number of a character
     vi: số gốc của đặc trưng
+    tr: karakterin kök sayısı
   forms:
     en: [root numbers of characters]
     vi: [các số gốc của đặc trưng]
@@ -3188,6 +3219,7 @@
   term:
     en: prime number theorem for arithmetic progressions
     vi: định lý số nguyên tố cho cấp số cộng
+    tr: aritmetik diziler için asal sayı teoremi
   forms:
     en: [prime number theorem in arithmetic progressions]
     vi: [định lý số nguyên tố trong cấp số cộng]
@@ -3198,6 +3230,7 @@
   term:
     en: prime number race
     vi: cuộc đua số nguyên tố
+    tr: asal sayı yarışı
   forms:
     en: [prime number races]
     vi: [các cuộc đua số nguyên tố]
@@ -3208,6 +3241,7 @@
   term:
     en: Borel-Carathéodory lemma
     vi: bổ đề Borel-Carathéodory
+    tr: Borel-Carathéodory lemması
   forms:
     en: [lemma of Borel and Carathéodory, inequality of Borel and Carathéodory]
     vi: [bổ đề của Borel và Carathéodory, bất đẳng thức của Borel và Carathéodory]
@@ -3218,6 +3252,7 @@
   term:
     en: zero-free region
     vi: miền không chứa không điểm
+    tr: sıfırsız bölge
   forms:
     en: [zero-free regions, region without zeros, regions without zeros]
     vi: [các miền không chứa không điểm]
@@ -3227,6 +3262,7 @@
   term:
     en: exceptional zero
     vi: không điểm ngoại lệ
+    tr: istisnai sıfır
   forms:
     en: [exceptional zeros, Siegel zero, Siegel zeros]
     vi: [các không điểm ngoại lệ, không điểm Siegel]
@@ -3236,6 +3272,7 @@
   term:
     en: generalized Riemann hypothesis
     vi: giả thuyết Riemann tổng quát
+    tr: genelleştirilmiş Riemann hipotezi
   home: T3/06-zero-free-regions/05-anzr-characters
   prerequisites: [riemann-hypothesis, dirichlet-l-function]
 # T3 Chapter 7 The explicit formula
@@ -3243,6 +3280,7 @@
   term:
     en: Perron's formula
     vi: công thức Perron
+    tr: Perron formülü
   forms:
     en: [Perron formula, formula of Perron]
     vi: [công thức của Perron]
@@ -3252,6 +3290,7 @@
   term:
     en: Mellin inversion
     vi: phép nghịch đảo Mellin
+    tr: Mellin ters dönüşümü
   forms:
     en: [Mellin inversion formula]
     vi: [công thức nghịch đảo Mellin]
@@ -3261,6 +3300,7 @@
   term:
     en: Riemann-von Mangoldt formula
     vi: công thức Riemann-von Mangoldt
+    tr: Riemann-von Mangoldt formülü
   forms:
     en: [formula of Riemann and von Mangoldt]
     vi: [công thức của Riemann và von Mangoldt]
@@ -3270,6 +3310,7 @@
   term:
     en: argument function
     vi: hàm acgumen
+    tr: argüman fonksiyonu
   forms:
     en: [argument function S(T)]
     vi: [hàm acgumen S(T)]
@@ -3279,6 +3320,7 @@
   term:
     en: Riemann's explicit formula
     vi: công thức tường minh Riemann
+    tr: Riemann açık formülü
   forms:
     en: [explicit formula for ψ, explicit formula of Riemann]
     vi: [công thức tường minh của Riemann]
@@ -3289,6 +3331,7 @@
   term:
     en: Siegel's theorem on L-functions
     vi: định lý Siegel về hàm L
+    tr: L-fonksiyonları üzerine Siegel teoremi
   forms:
     en: [Siegel's theorem on L(1, χ), Siegel's lower bound for L(1, χ)]
     vi: [định lý Siegel về L(1, χ), cận dưới của Siegel cho L(1, χ)]
@@ -3298,6 +3341,7 @@
   term:
     en: ineffective constant
     vi: hằng số không hữu hiệu
+    tr: etkin olmayan sabit
   forms:
     en: [ineffective constants]
     vi: [các hằng số không hữu hiệu]
@@ -3307,6 +3351,7 @@
   term:
     en: Siegel-Walfisz theorem
     vi: định lý Siegel-Walfisz
+    tr: Siegel-Walfisz teoremi
   forms:
     en: [theorem of Siegel and Walfisz]
     vi: [định lý Siegel và Walfisz]
@@ -3317,6 +3362,7 @@
   term:
     en: exponential sum
     vi: tổng mũ
+    tr: üstel toplam
   forms:
     en: [exponential sums]
     vi: [các tổng mũ]
@@ -3326,6 +3372,7 @@
   term:
     en: Kusmin-Landau inequality
     vi: bất đẳng thức Kusmin-Landau
+    tr: Kusmin-Landau eşitsizliği
   forms:
     en: [inequality of Kusmin and Landau]
     vi: [bất đẳng thức của Kusmin và Landau]
@@ -3335,6 +3382,7 @@
   term:
     en: Weyl differencing
     vi: phép lấy hiệu Weyl
+    tr: Weyl fark alma yöntemi
   forms:
     en: [method of Weyl]
     vi: [phương pháp Weyl]
@@ -3344,6 +3392,7 @@
   term:
     en: Weyl's inequality for exponential sums
     vi: bất đẳng thức Weyl cho tổng mũ
+    tr: üstel toplamlar için Weyl eşitsizliği
   forms:
     en: [Weyl inequality for exponential sums]
     vi: [bất đẳng thức của Weyl cho tổng mũ]
@@ -3353,6 +3402,7 @@
   term:
     en: van der Corput's inequality
     vi: bất đẳng thức van der Corput
+    tr: van der Corput eşitsizliği
   forms:
     en: [van der Corput inequality]
     vi: [bất đẳng thức của van der Corput]
@@ -3362,6 +3412,7 @@
   term:
     en: Vaughan's identity
     vi: đồng nhất thức Vaughan
+    tr: Vaughan özdeşliği
   forms:
     en: [Vaughan identity, identity of Vaughan]
     vi: [đồng nhất thức của Vaughan]
@@ -3371,6 +3422,7 @@
   term:
     en: type I sum
     vi: tổng loại I
+    tr: I. tip toplam
   forms:
     en: [type I sums, sum of type I, sums of type I]
     vi: [các tổng loại I]
@@ -3380,6 +3432,7 @@
   term:
     en: type II sum
     vi: tổng loại II
+    tr: II. tip toplam
   forms:
     en: [type II sums, sum of type II, sums of type II]
     vi: [các tổng loại II]
@@ -3389,6 +3442,7 @@
   term:
     en: Kloosterman sum
     vi: tổng Kloosterman
+    tr: Kloosterman toplamı
   forms:
     en: [Kloosterman sums]
     vi: [các tổng Kloosterman]
@@ -3399,6 +3453,7 @@
   term:
     en: large sieve inequality
     vi: bất đẳng thức sàng lớn
+    tr: büyük elek eşitsizliği
   forms:
     en: [large sieve inequalities, large sieve]
     vi: [các bất đẳng thức sàng lớn, sàng lớn]
@@ -3408,6 +3463,7 @@
   term:
     en: well-spaced points
     vi: các điểm tách nhau
+    tr: iyi aralıklı noktalar
   forms:
     en: [well-spaced]
     vi: [tách nhau]
@@ -3417,6 +3473,7 @@
   term:
     en: generalized Hilbert inequality
     vi: bất đẳng thức Hilbert tổng quát
+    tr: genelleştirilmiş Hilbert eşitsizliği
   forms:
     en: [Hilbert's inequality]
     vi: [bất đẳng thức Hilbert]
@@ -3426,6 +3483,7 @@
   term:
     en: Brun-Titchmarsh inequality
     vi: bất đẳng thức Brun-Titchmarsh
+    tr: Brun-Titchmarsh eşitsizliği
   forms:
     en: [inequality of Brun and Titchmarsh]
     vi: [bất đẳng thức của Brun và Titchmarsh]
@@ -3435,6 +3493,7 @@
   term:
     en: large sieve for characters
     vi: sàng lớn cho đặc trưng
+    tr: karakterler için büyük elek
   forms:
     en: [large sieve inequality for characters]
     vi: [bất đẳng thức sàng lớn cho đặc trưng]
@@ -3444,6 +3503,7 @@
   term:
     en: Dirichlet polynomial
     vi: đa thức Dirichlet
+    tr: Dirichlet polinomu
   forms:
     en: [Dirichlet polynomials]
     vi: [các đa thức Dirichlet]
@@ -3455,6 +3515,7 @@
   term:
     en: Bombieri-Vinogradov theorem
     vi: định lý Bombieri-Vinogradov
+    tr: Bombieri-Vinogradov teoremi
   forms:
     en: [theorem of Bombieri and Vinogradov]
     vi: [định lý của Bombieri và Vinogradov]
@@ -3464,6 +3525,7 @@
   term:
     en: Barban-Davenport-Halberstam theorem
     vi: định lý Barban-Davenport-Halberstam
+    tr: Barban-Davenport-Halberstam teoremi
   forms:
     en: ["theorem of Barban, Davenport and Halberstam"]
     vi: ["định lý của Barban, Davenport và Halberstam"]
@@ -3473,6 +3535,7 @@
   term:
     en: Titchmarsh divisor problem
     vi: bài toán ước số Titchmarsh
+    tr: Titchmarsh bölen problemi
   forms:
     en: [divisor problem of Titchmarsh]
     vi: [bài toán ước số của Titchmarsh]
@@ -3482,6 +3545,7 @@
   term:
     en: level of distribution
     vi: mức phân bố
+    tr: dağılım düzeyi
   forms:
     en: [levels of distribution]
     vi: [các mức phân bố]
@@ -3491,11 +3555,51 @@
   term:
     en: Elliott-Halberstam conjecture
     vi: giả thuyết Elliott-Halberstam
+    tr: Elliott-Halberstam sanısı
   forms:
     en: [conjecture of Elliott and Halberstam]
     vi: [giả thuyết của Elliott và Halberstam]
   home: T3/11-bombieri-vinogradov/08-anbv-level
   prerequisites: [level-of-distribution]
+
+# T3 Chapter 12 The Riemann hypothesis: what is known
+- id: zero-density-estimate
+  term:
+    en: zero density estimate
+    vi: ước lượng mật độ không điểm
+    tr: sıfır yoğunluğu kestirimi
+  forms:
+    en: [zero density estimates, density estimate, density estimates]
+    vi: [các ước lượng mật độ không điểm, ước lượng mật độ]
+  home: T3/12-riemann-hypothesis/04-anrh-density
+  prerequisites: [riemann-hypothesis, dirichlet-polynomial]
+- id: density-hypothesis
+  term:
+    en: density hypothesis
+    vi: giả thuyết mật độ
+    tr: yoğunluk hipotezi
+  home: T3/12-riemann-hypothesis/04-anrh-density
+  prerequisites: [zero-density-estimate]
+- id: lindelof-hypothesis
+  term:
+    en: Lindelöf hypothesis
+    vi: giả thuyết Lindelöf
+    tr: Lindelöf hipotezi
+  forms:
+    en: [hypothesis of Lindelöf]
+    vi: [giả thuyết của Lindelöf]
+  home: T3/12-riemann-hypothesis/06-anrh-lindelof
+  prerequisites: [riemann-hypothesis, convexity-bound]
+- id: gram-point
+  term:
+    en: Gram point
+    vi: điểm Gram
+    tr: Gram noktası
+  forms:
+    en: [Gram points]
+    vi: [các điểm Gram]
+  home: T3/12-riemann-hypothesis/07-anrh-turing
+  prerequisites: [critical-line-zeta]
 
 # T5 Local Fields, Chapter 1
 - id: valued-field

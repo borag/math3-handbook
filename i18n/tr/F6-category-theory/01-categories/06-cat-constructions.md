@@ -1,7 +1,7 @@
 ---
 title: Eskilerden yeni kategoriler
 source: content/F6-category-theory/01-categories/06-cat-constructions.md
-source_hash: "17f9d9a1"
+source_hash: "57e9064f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Kategoriler hakkında bir önerme, nesnelerden, morfizmalardan, kaynaklardan, he
 
 Bir $S$ önermesi, ancak ve ancak duali $\mathcal{C}$ içindeki $f$ için doğru ise $\mathcal{C}^{\mathrm{op}}$ içindeki bir $f^{\mathrm{op}}$ morfizması için doğrudur. Örneğin $f^{\mathrm{op}}$, ancak ve ancak $f$, $\mathcal{C}$'nin bir epimorfizması ise $\mathcal{C}^{\mathrm{op}}$'un bir monomorfizmasıdır, çünkü $f^{\mathrm{op}} \circ g^{\mathrm{op}} = f^{\mathrm{op}} \circ h^{\mathrm{op}}$ eşitliği $g \circ f = h \circ f$ demektir.
 
-::: theorem thm:cat-duality (Dualite ilkesi)
+::: theorem thm:cat-duality (Dualite ilkesi) {lean="none: the principle speaks about all statements in the language of categories, and Lean has no object for such statements, only the opposite category itself"}
 Kategoriler hakkında bir önerme her kategoride geçerliyse, onun dual önermesi de her kategoride geçerlidir.
 :::
 

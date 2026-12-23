@@ -1,7 +1,7 @@
 ---
 title: Özel eşlenik funktör teoremi
 source: content/F6-category-theory/07-adjoint-functor-theorems/06-aft-special.md
-source_hash: "15431222"
+source_hash: "ef04ba03"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Kompakt Hausdorff uzayları arasındaki iki dönüşümü ayıran, $[0, 1]$ içi
 
 Koayırıcı kümesi olmayan tam kategoriler de vardır.
 
-::: proposition prop:aft-grp-no-coseparator (Gruplar kategorisinin koayırıcı kümesi yoktur)
+::: proposition prop:aft-grp-no-coseparator (Gruplar kategorisinin koayırıcı kümesi yoktur) {lean="none: the proof needs simple groups of every large cardinality, and Mathlib proves that alternating groups are simple only on finite sets"}
 $\mathsf{Grp}$ kategorisinin bir koayırıcı kümesi yoktur.
 :::
 

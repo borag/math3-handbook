@@ -1,7 +1,7 @@
 ---
 title: "Diyagram takipleri"
 source: content/F6-category-theory/09-abelian-categories/06-abc-chase.md
-source_hash: "fd03b931"
+source_hash: "8985ec66"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -115,7 +115,7 @@ cls := coset(s.A.Dst, imA, s.A.Dst.Element(x)) // δ(z) = x + im a
 
 ## Üçe üç lemması
 
-::: lemma lem:abc-three-by-three (Üçe üç lemması)
+::: lemma lem:abc-three-by-three (Üçe üç lemması) {lean="none: the proof is three diagram chases on modules with nine objects and twelve maps, or the snake lemma moved over from modules, over 150 lines in all"}
 Üç satırı $0 \to A_1 \to A_2 \to A_3 \to 0$, $0 \to B_1 \to B_2 \to B_3 \to 0$ ve $0 \to C_1 \to C_2 \to C_3 \to 0$ olan, $j = 1, 2, 3$ için $0 \to A_j \to B_j \to C_j \to 0$ sütunları tam olan, $R$-modüllerinden oluşan değişmeli bir diyagramı ele alalım. İlk iki satır tam ise üçüncü satır tamdır.
 :::
 

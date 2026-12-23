@@ -1,7 +1,7 @@
 ---
 title: "Çekirdekler ve koçekirdekler"
 source: content/F6-category-theory/09-abelian-categories/03-abc-kernels.md
-source_hash: "c6c31502"
+source_hash: "5056be66"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Madde 2, ön toplamsal yapı olmadan geçerli değildir. $\mathsf{Set}_\ast$'da 
 
 $n \times k$ bir $A$ tam sayı matrisi bir $\mathbb{Z}^k \to \mathbb{Z}^n$ homomorfizmasıdır. $\mathsf{Ab}$'deki çekirdeği $\mathbb{Z}^k$'nin bir alt grubudur ve bu alt grup serbesttir (@thm:snf-submodule-free). Koçekirdeği $\mathbb{Z}^n / A \mathbb{Z}^k$ grubudur. $P A Q = D$ [[smith-normal-form|Smith normal biçimi]] (@thm:snf-smith) ikisini de bulur. Burada $P$ ve $Q$ tersinir tam sayı matrisleridir; $D$'nin köşegen elemanları, hepsi sıfırdan farklı olan $d_1 \mid d_2 \mid \dots \mid d_r$'dir ve başka her yerde sıfır vardır.
 
-::: algorithm alg:abc-kernel (Bir tam sayı matrisinin çekirdeği ve koçekirdeği)
+::: algorithm alg:abc-kernel (Bir tam sayı matrisinin çekirdeği ve koçekirdeği) {lean="none: Mathlib proves only that a Smith normal form exists and does not compute the two invertible matrices and the diagonal, and the other steps read off this form"}
 1. $P$, $Q$ ve $D = P A Q$'yu, rankı $r$ olan Smith normal biçiminde hesaplayın
 2. $K$, $Q$'nun $r + 1, \dots, k$ numaralı sütunlarından oluşan $k \times (k - r)$ matris olsun
 3. $T$, $d_i > 1$ olan $d_i$'lerin listesi olsun

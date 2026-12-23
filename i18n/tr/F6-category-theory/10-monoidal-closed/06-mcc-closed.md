@@ -1,7 +1,7 @@
 ---
 title: "Kapalı kategoriler"
 source: content/F6-category-theory/10-monoidal-closed/06-mcc-closed.md
-source_hash: "a5bb821d"
+source_hash: "4c05f0d4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -114,7 +114,7 @@ Yalnız bir nesnesi ve bir morfizması olan $\mathcal{C}$ için bu yine $\mathsf
 
 $\mathsf{Top}$ kategorisi Kartezyen kapalı değildir. İspat, tam sayıları tek bir $\ast$ noktasında toplayan $q \colon \mathbb{R} \to \mathbb{R}/\mathbb{Z}$ bölüm dönüşümünü kullanır. Bu, $\mathbb{Z} \to \mathbb{R}$ içermesinin ve $0$ sabit fonksiyonunun koeşitleyicisidir (@ex:lim-coequalizers).
 
-::: proposition prop:mcc-top-not-ccc (Uzaylar Kartezyen kapalı değildir)
+::: proposition prop:mcc-top-not-ccc (Uzaylar Kartezyen kapalı değildir) {lean="none: the proof that the product of the quotient map with the identity of the rationals is not a quotient map builds an explicit open set that is a union of fibres, which is long"}
 $- \times \mathbb{Q} \colon \mathsf{Top} \to \mathsf{Top}$ funktörünün sağ eşleniği yoktur, çünkü $q \times 1_{\mathbb{Q}}$ bir bölüm dönüşümü değildir.
 :::
 

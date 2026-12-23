@@ -1,7 +1,7 @@
 ---
 title: "Étalé uzayı"
 source: content/F6-category-theory/12-sheaves/05-shv-etale.md
-source_hash: "3e4d21a3"
+source_hash: "d0c00a06"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $\pi$ dönüşümü süreklidir ve bir *yerel homeomorfizmadır*: her filizin, b
 
 Bir $p \colon E \to X$ yerel homeomorfizması için $\Gamma(-, p)$ kesitleri @prop:shv-continuous gereğince bir demet oluşturur. Étalé uzayı öbür yönde gider ve iki inşa, demetler üzerinde birbirinin tersidir.
 
-::: theorem thm:shv-etale-equivalence (Demetler yerel homeomorfizmalardır)
+::: theorem thm:shv-etale-equivalence (Demetler yerel homeomorfizmalardır) {lean="none: Mathlib has the étalé space as a type but no topology on it, no proof that the projection is a local homeomorphism and no equivalence between sheaves and local homeomorphisms"}
 $X$ bir uzay olsun.
 
 1. $X$ üzerindeki bir $F$ ön demeti için $s \mapsto \hat{s}$ fonksiyonları bir $F \to \Gamma(-, \pi)$ morfizması oluşturur ve bu, ancak ve ancak $F$ bir demet ise bir izomorfizmadır.

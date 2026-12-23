@@ -1,7 +1,7 @@
 ---
 title: "Beck monadiklik teoremi"
 source: content/F6-category-theory/08-monads/05-mnd-beck.md
-source_hash: "392cb152"
+source_hash: "1ce1362f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Adım 3 gereğince bir $h \colon Y \to Y'$ için $k = h \circ \varepsilon_Y$ olu
 
 ## Cebirsel kategoriler monadiktir
 
-::: proposition prop:mnd-grp-monadic (Gruplar, halkalar ve modüller monadiktir)
+::: proposition prop:mnd-grp-monadic (Gruplar, halkalar ve modüller monadiktir) {lean="none: Mathlib has the theorem of Beck but not its hypotheses for groups, rings and modules, and each case needs the creation of split coequalizers, which is long"}
 $\mathsf{Grp}$, $\mathsf{CRing}$ ve $\mathsf{Mod}_R$'den $\mathsf{Set}$'e unutkan funktörler monadiktir.
 :::
 

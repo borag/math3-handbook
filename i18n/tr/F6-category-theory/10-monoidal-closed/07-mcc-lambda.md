@@ -1,7 +1,7 @@
 ---
 title: "Kartezyen kapalı kategoriler ve lambda hesabı"
 source: content/F6-category-theory/10-monoidal-closed/07-mcc-lambda.md
-source_hash: "91d6bfa4"
+source_hash: "f60535d2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Kartezyen kapalı bir kategorinin bir morfizması olarak $\lambda x. f(x, y)$ te
 
 Hesabın eşitlikleri her Kartezyen kapalı kategoride geçerlidir. İspat, $t$ üzerinde tümevarımla çıkan $[t[s / x]] = [t] \circ \langle 1_{[\Gamma]}, [s] \rangle$ yerine koyma kuralını kullanır.
 
-::: proposition prop:mcc-beta-eta ($\beta$ ve $\eta$ kuralları geçerlidir)
+::: proposition prop:mcc-beta-eta ($\beta$ ve $\eta$ kuralları geçerlidir) {lean="none: Mathlib has no simply typed lambda calculus, no substitution of terms and no interpretation of terms in a cartesian closed category"}
 $\Gamma, x : A \vdash t : B$, $\Gamma \vdash s : A$ ve $\Gamma \vdash g : A \to B$ olsun. O zaman $[(\lambda x. t) \, s] = [t[s / x]]$ ve $[\lambda x. g \, x] = [g]$ olur.
 :::
 
