@@ -19,6 +19,8 @@ $$C = \pi \times d = 2 \times \pi \times r.$$
 $\pi$ sayısı, çemberin uzunluğunun çapa bölümüdür. Bölme çarpmanın tersidir, bu yüzden çemberin uzunluğu, çapın $\pi$ katıdır: $C = \pi \times d$. @prop:circum-diameter gereği $d = 2 \times r$ olduğundan $C = \pi \times 2 \times r = 2 \times \pi \times r$ olur.
 :::
 
+$C$ ve $d$ harfleri İngilizce circumference (çemberin uzunluğu) ve diameter (çap) sözcüklerinden gelir. Okul kitabınızda çemberin uzunluğu Ç harfiyle gösterilebilir.
+
 Kuralı kullanmak için $\pi$ yerine 3.14 koyun ve S6'da yaptığınız gibi çarpın.
 
 ::: example ex:circum-r10 (Yarıçapı 10 cm olan bir çember)

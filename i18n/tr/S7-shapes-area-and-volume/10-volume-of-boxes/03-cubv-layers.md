@@ -30,6 +30,8 @@ $$V = l \times w \times h.$$
 Kutunun taban yüzünün alanı $l \times w$ olduğu için hacim, aynı zamanda taban alanı çarpı yüksekliktir.
 :::
 
+$l$, $w$ ve $h$ harfleri İngilizce length (uzunluk), width (genişlik) ve height (yükseklik) sözcüklerinden gelir. Okul kitabınızda $a$, $b$ ve $h$ harflerini görebilirsiniz.
+
 ::: proof (Neden işe yarar)
 Uzunlukları santimetre cinsinden doğal sayı alın. Uzunluk boyunca bir sırada 1 cm'lik $l$ küp vardır. Bir katmanda böyle $w$ sıra vardır, yani $l \times w$ küp vardır. Kutuda böyle $h$ katman vardır, yani $l \times w \times h$ küp vardır ve her küp $1\ \text{cm}^3$'tür. Uzunluklar ondalık gösterimse küpleri 1 mm'lik küpler gibi daha küçük küplere bölün ve aynı biçimde sayın. Kural değişmez.
 :::

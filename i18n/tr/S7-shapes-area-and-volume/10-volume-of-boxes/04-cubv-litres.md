@@ -1,5 +1,5 @@
 ---
-title: Litre ve sığa
+title: Litre ve kapasite
 source: content/S7-shapes-area-and-volume/10-volume-of-boxes/04-cubv-litres.md
 source_hash: "02fd4d73"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -10,7 +10,7 @@ Su ve içecekleri zaten [[litre|litre]] ve [[millilitre|mililitre]] ile ölçüy
 
 ## Bir kap ne kadar alır
 
-Bir sürahinin, bir akvaryumun ve bir kutunun içinde boşluk vardır. Bir kabın **sığa**sı, içindeki boşluğun hacmidir: kabın ne kadar su, kum ya da hava alabileceğidir. Sığayı çoğu zaman litre ya da mililitre ile veririz. Tuğla gibi katı bir cismin hacmini ise küp birimlerle veririz.
+Bir sürahinin, bir akvaryumun ve bir kutunun içinde boşluk vardır. Bir kabın **kapasite**si, içindeki boşluğun hacmidir: kabın ne kadar su, kum ya da hava alabileceğidir. Kapasiteyi çoğu zaman litre ya da mililitre ile veririz. Tuğla gibi katı bir cismin hacmini ise küp birimlerle veririz.
 
 ## Bir litre bir küptür
 
@@ -25,7 +25,7 @@ $$1\ \mathrm{L} = 1000\ \mathrm{cm}^3 \qquad 1\ \mathrm{mL} = 1\ \mathrm{cm}^3 \
 :::
 
 ::: proof (Neden işe yarar)
-Bir litre, ayrıtları 10 cm olan bir küpün sığasıdır ve bu küp $10 \times 10 \times 10 = 1000\ \text{cm}^3$ alır. Bir litre aynı zamanda 1000 mL'dir, bu yüzden 1000 mL ile $1000\ \text{cm}^3$ aynıdır ve $1\ \text{mL} = 1\ \text{cm}^3$ olur. 1 m'lik bir küpün ayrıtları 100 cm'dir ve 100 cm, 10 cm'nin 10 katıdır. Bu yüzden küpün içine ayrıtları 10 cm olan $10 \times 10 \times 10 = 1000$ küp sığar, bu da 1000 L eder.
+Bir litre, ayrıtları 10 cm olan bir küpün kapasitesidir ve bu küp $10 \times 10 \times 10 = 1000\ \text{cm}^3$ alır. Bir litre aynı zamanda 1000 mL'dir, bu yüzden 1000 mL ile $1000\ \text{cm}^3$ aynıdır ve $1\ \text{mL} = 1\ \text{cm}^3$ olur. 1 m'lik bir küpün ayrıtları 100 cm'dir ve 100 cm, 10 cm'nin 10 katıdır. Bu yüzden küpün içine ayrıtları 10 cm olan $10 \times 10 \times 10 = 1000$ küp sığar, bu da 1000 L eder.
 :::
 
 Demek ki 1 cm'lik küçük bir küp 1 mL su alır, bu da yaklaşık 20 damladır. Bir metreküp su, 1 litrelik 1000 şişeyi doldurur.
@@ -33,9 +33,9 @@ Demek ki 1 cm'lik küçük bir küp 1 mL su alır, bu da yaklaşık 20 damladır
 ## Bir akvaryum
 
 ::: example ex:cubv-tank (Bir akvaryum)
-Bir akvaryum, @fig:cubv-tank içindeki gibi 50 cm uzunluğunda, 40 cm genişliğinde ve 30 cm yüksekliğindedir. Sığası şudur:
+Bir akvaryum, @fig:cubv-tank içindeki gibi 50 cm uzunluğunda, 40 cm genişliğinde ve 30 cm yüksekliğindedir. Kapasitesi şudur:
 $$50 \times 40 \times 30 = 60\,000\ \text{cm}^3.$$
-Her litre $1000\ \text{cm}^3$ olduğu için sığa $60\,000 \div 1000 = 60$ L'dir. Akvaryumdaki suyun derinliği 20 cm'dir, bu yüzden su 50 cm × 40 cm × 20 cm'lik bir kutuyu doldurur: $50 \times 40 \times 20 = 40\,000\ \text{cm}^3$, yani 40 L.
+Her litre $1000\ \text{cm}^3$ olduğu için kapasite $60\,000 \div 1000 = 60$ L'dir. Akvaryumdaki suyun derinliği 20 cm'dir, bu yüzden su 50 cm × 40 cm × 20 cm'lik bir kutuyu doldurur: $50 \times 40 \times 20 = 40\,000\ \text{cm}^3$, yani 40 L.
 :::
 
 ::: figure fig:cubv-tank {fig=s7-cubv-tank width=0.45}
@@ -69,6 +69,6 @@ Bir havuz 25 m uzunluğunda ve 10 m genişliğindedir, içindeki suyun derinliğ
 ::: check chk:cubv-litres
 1. $3500\ \text{cm}^3$ hacmini litre cinsinden yazın ve 2 L'yi santimetreküp cinsinden yazın.
 2. Bir meyve suyu kutusunun içi 10 cm × 5 cm × 4 cm'dir. Kaç mililitre alır?
-3. Bir depo 1 m uzunluğunda, 50 cm genişliğinde ve 40 cm yüksekliğindedir. Sığasını litre cinsinden bulun.
+3. Bir depo 1 m uzunluğunda, 50 cm genişliğinde ve 40 cm yüksekliğindedir. Kapasitesini litre cinsinden bulun.
 4. Bir kabın tabanı 30 cm × 20 cm'dir. Kaptaki bir taş suyu 1 cm yükseltiyor. Taşın hacmi nedir?
 :::

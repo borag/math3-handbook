@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:cubv-litres
 1. $3500\ \text{cm}^3 = 3500 \div 1000 = 3.5$ L. Ayrıca $2\ \text{L} = 2000\ \text{cm}^3$.
 2. $10 \times 5 \times 4 = 200\ \text{cm}^3$, bu da 200 mL eder.
-3. 1 m 100 cm'dir, bu yüzden sığa $100 \times 50 \times 40 = 200\,000\ \text{cm}^3$'tür, bu da 200 L eder.
+3. 1 m 100 cm'dir, bu yüzden kapasite $100 \times 50 \times 40 = 200\,000\ \text{cm}^3$'tür, bu da 200 L eder.
 4. Yükselen su 30 cm × 20 cm × 1 cm'lik bir kutudur, bu yüzden taşın hacmi $30 \times 20 \times 1 = 600\ \text{cm}^3$'tür.
 :::
 

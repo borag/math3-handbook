@@ -10,7 +10,7 @@ Bir sayfadaki iki doğru kesişebilir ya da yan yana uzanıp hiç kesişmeyebili
 
 ## Dik açıyla kesişen doğrular
 
-İki doğru kesiştiğinde, kesiştikleri noktanın çevresinde dört açı oluşturur. İki doğru dik açıyla kesişiyorsa bu doğrular **dik**tir. Bir sayfanın kenarları diktir. Bir yol tabelasındaki artı işaretinin çizgileri de diktir. Kareli kâğıtta yatay ve düşey giden çizgiler de öyledir.
+İki doğru kesiştiğinde, kesiştikleri noktanın çevresinde dört açı oluşturur. İki doğru dik açıyla kesişiyorsa bu doğrular **dik**tir. Bir sayfanın komşu iki kenarı birbirine diktir. Bir yol tabelasındaki artı işaretinin çizgileri de diktir. Kareli kâğıtta yatay ve düşey giden çizgiler de öyledir.
 
 ::: proposition prop:pla-one-right-four (Bir dik açı dört dik açı verir)
 İki doğru kesiştiğinde dört açıdan biri dik açıysa, diğer üç açı da dik açıdır.

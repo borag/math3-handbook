@@ -12,7 +12,7 @@ Mai, bahçedeki bir tankı musluktan doldurur. 3 dakika sonra tankta 12 litre su
 Bir musluk bir tankı dolduruyor. 0, 1, 2 ve 3 dakika sonra tankta 0, 4, 8 ve 12 litre su var. Her dakika aynı 4 litre eklenir.
 :::
 
-Su ve zaman bir oran oluşturur: her 3 dakikada 12 litre. Ama bu oran, Bölüm 1'deki oranlara benzemez. Orada iki uzunluğu aynı birimle yazabiliyordunuz, örneğin santimetre cinsinden $50 : 200$. Burada niceliklerden biri litre cinsinden bir sığa, öbürü dakika cinsinden bir zamandır. Hiçbir birim ikisini birden ölçemez. Bu yüzden iki birimi de cümlede tutmanız gerekir: 3 dakikada 12 litre.
+Su ve zaman bir oran oluşturur: her 3 dakikada 12 litre. Ama bu oran, Bölüm 1'deki oranlara benzemez. Orada iki uzunluğu aynı birimle yazabiliyordunuz, örneğin santimetre cinsinden $50 : 200$. Burada niceliklerden biri litre cinsinden bir kapasite, öbürü dakika cinsinden bir zamandır. Hiçbir birim ikisini birden ölçemez. Bu yüzden iki birimi de cümlede tutmanız gerekir: 3 dakikada 12 litre.
 
 ## Birimli oran nedir
 

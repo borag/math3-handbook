@@ -43,7 +43,7 @@ Oyuncaklar için bir kutu 1.2 m uzunluğunda, 40 cm genişliğinde ve 50 cm yük
 :::
 
 ::: exercise exr:cubv-aquarium {level=2}
-Bir akvaryum 60 cm uzunluğunda, 30 cm genişliğinde ve 40 cm yüksekliğindedir. (a) Sığasını litre cinsinden bulun. (b) Kim akvaryumu 35 cm derinliğe kadar dolduruyor. Akvaryumda kaç litre su var? (c) Akvaryum dolmadan önce Kim daha kaç litre su dökebilir?
+Bir akvaryum 60 cm uzunluğunda, 30 cm genişliğinde ve 40 cm yüksekliğindedir. (a) Kapasitesini litre cinsinden bulun. (b) Kim akvaryumu 35 cm derinliğe kadar dolduruyor. Akvaryumda kaç litre su var? (c) Akvaryum dolmadan önce Kim daha kaç litre su dökebilir?
 :::
 
 ::: exercise exr:cubv-stone-rise {level=2}

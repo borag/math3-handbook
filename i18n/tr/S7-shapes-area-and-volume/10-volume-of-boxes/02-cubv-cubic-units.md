@@ -12,7 +12,7 @@ Eren'in küpleri ile Canan'ın küpleri aynı büyüklükte olmayabilir. O zaman
 
 Ayrıtları 1 cm olan bir küpün hacmine **santimetreküp** denir. Bunu $\text{cm}^3$ diye yazarız ve “santimetreküp” diye okuruz. Küçük 3, birimin 1 cm'lik üç uzunluğu olan bir küp olduğunu gösterir: uzunluk, genişlik ve yükseklik. Aynı biçimde $\text{cm}^2$ içindeki küçük 2 iki uzunluğu gösterir. Küçük sayısı olmayan $\text{cm}$ ise tek bir uzunluktur.
 
-Bir santimetreküp, küçük bir zarın ya da biraz daha küçük kesilmiş bir kesme şekerin büyüklüğündedir. Bir su bardağı yaklaşık 250 santimetreküptür. Elinizde tutabileceğiniz şeyler için santimetreküp kullanın.
+Bir santimetreküp, küçük bir zarın ya da biraz daha küçük kesilmiş bir kesme şekerin büyüklüğündedir. Bir su bardağı su yaklaşık 200 santimetreküptür. Elinizde tutabileceğiniz şeyler için santimetreküp kullanın.
 
 ::: example ex:cubv-ben-cm (Eren'in kutusu santimetreküp cinsinden)
 Eren'in küplerinin ayrıtları 1 cm'dir, bu yüzden her küp $1\ \text{cm}^3$'tür. Kutusunda bunlardan 24 tane var, bu yüzden hacmi $24\ \text{cm}^3$'tür. Canan'ın küpleri de aynıdır, bu yüzden onun kutusu $27\ \text{cm}^3$'tür.

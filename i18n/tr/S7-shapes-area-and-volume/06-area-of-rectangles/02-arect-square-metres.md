@@ -60,7 +60,7 @@ Alan birimleri ve her adımda çarpılacak ya da bölünecek sayı.
 
 Bir birimi değiştirmeden önce şunu sorun: sayı büyümeli mi, küçülmeli mi? Küçük bir birim daha çok kez sığar, bu yüzden sayı büyür. $3\ \text{m}^2$'lik bir alan $30\,000\ \text{cm}^2$ eder, $0.0003\ \text{cm}^2$ değil.
 
-::: pitfall pit:arect-100 (Kare birimler 10 ya da 100 ile geçmez)
+::: pitfall pit:arect-100 (Alan birimleri uzunluk birimleri gibi çevrilmez)
 Kim $4\ \text{m}^2 = 400\ \text{cm}^2$ yazıyor. Uzunluklar için olan adımı kullanmış: 1 m = 100 cm. Alanlarda adım $100 \times 100$ olur, yani $4\ \text{m}^2 = 40\,000\ \text{cm}^2$. Küçük karelere bölünmüş bir metrekare resmi hatayı hemen gösterir.
 :::
 

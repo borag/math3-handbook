@@ -67,7 +67,7 @@ Bir şeklin dönme simetrisinin mertebesi 3'tür ve en az bir simetri doğrusu v
 :::
 
 ::: exercise exr:symm-two-lines-angle {level=3}
-İki ayna bir masanın üzerinde dik duruyor ve $60^\circ$'lik bir açıyla birleşiyor. Aralarına bir madenî para koyun. Gerçek parayı da sayarsanız kaç para görürsünüz? $90^\circ$ ve $45^\circ$ gibi başka açılar deneyin. Bir kural bulun.
+İki ayna bir masanın üzerinde dik duruyor ve $60^\circ$'lik bir açıyla birleşiyor. Tam ortalarına, iki aynaya eşit uzaklıkta bir madenî para koyun. Gerçek parayı da sayarsanız kaç para görürsünüz? $90^\circ$ ve $45^\circ$ gibi başka açılar deneyin. Bir kural bulun.
 :::
 
 ::: exercise exr:symm-parallel-lines {level=3}

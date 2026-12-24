@@ -31,4 +31,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Bölüm 1'deki oranları ve eşit kutular yöntemini bilmeniz gerekir. Doğal sayıları ve ondalık gösterimleri, cevap ondalık gösterim olduğunda da bölebilmeniz (S6, Bölüm 6) ve bir ondalık gösterimi yuvarlayabilmeniz (S6, Bölüm 3) gerekir. Kütle, uzunluk, sığa ve zaman birimlerini bilmeniz gerekir: 1 kg'da 1000 g, 1 L'de 1000 mL, 1 saatte 60 dakika (S4, Bölüm 10 ve S6, Bölüm 8). Bölüm 2 oran tablosunu verir. Bu bölüm onu birkaç yerde kullanır ve tabloları Bölüm 2'yi okumadan da anlayabilirsiniz.
+Bölüm 1'deki oranları ve eşit kutular yöntemini bilmeniz gerekir. Doğal sayıları ve ondalık gösterimleri, cevap ondalık gösterim olduğunda da bölebilmeniz (S6, Bölüm 6) ve bir ondalık gösterimi yuvarlayabilmeniz (S6, Bölüm 3) gerekir. Kütle, uzunluk, kapasite ve zaman birimlerini bilmeniz gerekir: 1 kg'da 1000 g, 1 L'de 1000 mL, 1 saatte 60 dakika (S4, Bölüm 10 ve S6, Bölüm 8). Bölüm 2 oran tablosunu verir. Bu bölüm onu birkaç yerde kullanır ve tabloları Bölüm 2'yi okumadan da anlayabilirsiniz.
