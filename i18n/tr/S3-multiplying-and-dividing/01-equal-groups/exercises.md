@@ -47,7 +47,7 @@ Kim, 15 keki tabaklara koyuyor ve her tabağa 5 kek koyuyor. Kaç tabağa ihtiya
 :::
 
 ::: exercise exr:eqg-coins {level=2}
-Eren'in 10'luk 6 madenî parası var. Kaç parası var?
+Eren'in 10'luk 6 madenî parası var. Kaç lirası var?
 :::
 
 ::: exercise exr:eqg-bigger {level=2}

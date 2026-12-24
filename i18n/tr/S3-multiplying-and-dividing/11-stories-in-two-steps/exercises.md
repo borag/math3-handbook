@@ -35,7 +35,7 @@ Kim 8 yaşında. Büyükannesinin yaşı Kim'inkinin 8 katı. Büyükannesi kaç
 :::
 
 ::: exercise exr:tws-pens {level=2}
-Eren, tanesi 6 olan 5 kalem alır. 50'lik bir kâğıt para ile öder. Para üstü kaçtır? İki adımı yazın.
+Eren, tanesi 6 lira olan 5 kalem alıyor. 50'lik bir kâğıt parayla ödüyor. Para üstü kaç liradır? İki adımı yazın.
 :::
 
 ::: exercise exr:tws-graph {level=2}

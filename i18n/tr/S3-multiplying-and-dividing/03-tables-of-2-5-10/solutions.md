@@ -33,7 +33,7 @@ reviewed_by: ""
 ::: answer chk:tab-coins
 1. $8 \times 2 = 16$.
 2. $9 \times 10 = 90$.
-3. $3 \times 5 = 15$ ve $15 + 2 = 17$. 17 öder.
+3. $3 \times 5 = 15$ ve $15 + 2 = 17$. 17 lira öder.
 :::
 
 ::: solution exr:tab-pictures
@@ -73,7 +73,7 @@ $4 \times 10 = 40$, $3 \times 5 = 15$ ve $2 \times 2 = 4$. Hepsi birlikte $40 + 
 :::
 
 ::: solution exr:tab-compare
-$7 \times 5 = 35$ ve $4 \times 10 = 40$. 10'luk 4 madenî para daha fazladır, 5 fazla.
+$7 \times 5 = 35$ ve $4 \times 10 = 40$. 10'luk 4 madenî para daha fazladır, 5 lira fazla.
 :::
 
 ::: solution exr:tab-half
@@ -85,7 +85,7 @@ $4 \times 10 = 40$, yarısı 20. $8 \times 10 = 80$, yarısı 40. $10 \times 10 
 :::
 
 ::: solution exr:tab-pay-exact
-45'e kadar beşer beşer sayın: 9 adım, yani Eren 9 madenî parayla öder. Kim ödeyemez: 10'luk madenî paralar 40 ya da 50 eder, hiçbir zaman 45 etmez.
+45'e kadar beşer beşer sayın: 9 adım, yani Eren 9 madenî parayla öder. Kim ödeyemez: 10'luk madenî paralar 40 ya da 50 lira eder, hiçbir zaman 45 lira etmez.
 :::
 
 ::: solution exr:tab-legs
@@ -93,5 +93,5 @@ Tavuklar: $4 \times 2 = 8$ bacak. Köpekler: $3 \times 4 = 12$ bacak. Hepsi birl
 :::
 
 ::: solution exr:tab-ten-fives
-5'lik 10 madenî para 5 çift eder ve her çift 10 olduğu için toplam 50 eder. 10'luk 5 madenî para da 50 eder. İkisinin değeri de 50'dir.
+5'lik 10 madenî para 5 çift eder ve her çift 10 olduğu için toplam 50 lira eder. 10'luk 5 madenî para da 50 lira eder.
 :::

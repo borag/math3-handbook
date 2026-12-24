@@ -43,5 +43,5 @@ Hemen hemen hepsini doğru yaptıysanız hazırsınız. Bazılarını yanlış y
 9. 423. Çalışmak için @sec:carry-a-hundred kısmına bakın.
 10. 237. Bozulacak onluk yok, bu yüzden önce bir yüzlük bozun. Çalışmak için @sec:zeros-on-top kısmına bakın.
 11. 4:35 ya da 4'ü 35 dakika geçiyor. Yelkovan 7'yi gösteriyor. 7'ye kadar beşer sayın: 5, 10, 15, 20, 25, 30, 35. Çalışmak için @sec:minutes-and-hours kısmına bakın.
-12. 28. En büyük madenî paradan başlayarak sayın: 10, 20, 25, 27, 28. Çalışmak için @sec:count-money kısmına bakın.
+12. 28 lira. En büyük madenî paradan başlayarak sayın: 10, 20, 25, 27, 28. Çalışmak için @sec:count-money kısmına bakın.
 13. $48 - 19 = 29$ çıkartma. 48'lik şerit bütündür, 19 bir parçadır ve öbür parça eksiktir. Çalışmak için @sec:find-a-part kısmına bakın.

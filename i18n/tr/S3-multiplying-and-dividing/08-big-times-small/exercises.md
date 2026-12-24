@@ -27,7 +27,7 @@ Bir kolide 12 yumurta var. 3 kolide kaç yumurta vardır?
 :::
 
 ::: exercise exr:bts-tickets {level=1}
-Hayvanat bahçesinin bir bileti 20 tutuyor. 5 bilet ne kadar tutar?
+Hayvanat bahçesinin bir bileti 20 lira. 5 bilet kaç lira tutar?
 :::
 
 ::: exercise exr:bts-grids {level=1}

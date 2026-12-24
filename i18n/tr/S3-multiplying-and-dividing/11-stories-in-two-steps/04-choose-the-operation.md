@@ -30,14 +30,14 @@ Kim'in 12 deniz kabuğu var. Kim'in kabukları Eren'inkilerden 4 fazla. Eren'in 
 
 ## Oyun: Sınıf dükkânı
 
-İki oyunculu bir oyun. İki zar, kâğıt ve kurşun kalem gerekir. @fig:tws-game içindeki gibi, sınıf dükkânında bir kurşun kalem 4, bir silgi 3 tutuyor. Her oyuncunun harcayacak 30'u var. Sıra size geldiğinde iki zarı atın. Hangi zarın kurşun kalem sayısını, hangi zarın silgi sayısını vereceğini seçin. Tutarı bulun ve iki adımı yazın. Tutar 30'dan fazlaysa hiçbir şey alamazsınız. 30'a daha yakın harcayan oyuncu turu kazanır. 5 tur oynayın.
+İki oyunculu bir oyun. İki zar, kâğıt ve kurşun kalem gerekir. @fig:tws-game içindeki gibi, sınıf dükkânında bir kurşun kalem 4 lira, bir silgi 3 lira. Her oyuncunun harcayacak 30 lirası var. Sıra size geldiğinde iki zarı atın. Hangi zarın kurşun kalem sayısını, hangi zarın silgi sayısını vereceğini seçin. Tutarı bulun ve iki adımı yazın. Tutar 30 liradan fazlaysa hiçbir şey alamazsınız. 30 liraya daha yakın harcayan oyuncu turu kazanır. 5 tur oynayın.
 
 ::: figure fig:tws-game {fig=s3-tws-game width=0.8}
-Sınıf dükkânı: bir kurşun kalem 4, bir silgi 3 tutuyor. Canan 3 ile 5 atıyor.
+Sınıf dükkânı: bir kurşun kalem 4 lira, bir silgi 3 lira. Canan 3 ile 5 atıyor.
 :::
 
 ::: check chk:tws-choose
 1. Hangi işlemi kullanırsınız? (a) 6 torbanın her birinde 5 elma var. Kaç elma var? (b) 35 çocuk beşer kişilik takımlar kuruyor. Kaç takım olur? (c) 40 şeker var ve çocuklar 13 tanesini yiyor. Kaç şeker kalır?
-2. Her adım için bir şerit çizin ve çözün: Eren tanesi 9 olan 2 kitap alıyor. 20'lik kâğıt parayla ödüyor. Para üstü ne kadardır?
-3. Oyunda Canan 3 ile 5 atıyor. Seçebileceği iki tutarı bulun. Hangisi 30'a daha yakındır?
+2. Her adım için bir şerit çizin ve çözün: Eren tanesi 9 lira olan 2 kitap alıyor. 20'lik kâğıt parayla ödüyor. Para üstü ne kadardır?
+3. Oyunda Canan 3 ile 5 atıyor. Seçebileceği iki tutarı bulun. Hangisi 30 liraya daha yakındır?
 :::

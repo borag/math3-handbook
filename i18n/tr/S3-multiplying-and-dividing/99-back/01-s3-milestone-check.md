@@ -40,7 +40,7 @@ Kareli kâğıt üzerinde bir şekil.
 Bir okulun çocuklarının seçtiği sporlar.
 :::
 
-14. Eren 3 uçurtma alıyor. Her uçurtma 9 tutuyor. Eren 50'lik bir kâğıt parayla ödüyor. Ne kadar para üstü alır?
+14. Eren 3 uçurtma alıyor. Her uçurtma 9 lira. Eren 50'lik bir kâğıt parayla ödüyor. Ne kadar para üstü alır?
 15. Eren'in 7 bilyesi var. Kim'in bilye sayısı Eren'inkinin 4 katı. İkisinin birlikte kaç bilyesi var?
 
 ## Nasıl geçti?

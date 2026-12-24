@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim'in 10'luk 5 madenî parası var. Eren'in 5'lik 10 madenî parası var. @fig:trn-coins ikisini de gösteriyor. Hangisinin parası daha fazla? Kim'in madenî paraları 5 onluktur, bu da 50 eder. Eren'in madenî paraları 10 beşliktir, bu da 50 eder. İkisinin parası eşittir: $5 \times 10 = 10 \times 5$.
+Kim'in 10'luk 5 madenî parası var. Eren'in 5'lik 10 madenî parası var. @fig:trn-coins ikisini de gösteriyor. Hangisinin parası daha fazla? Kim'in madenî paraları 5 onluktur, bu da 50 lira eder. Eren'in madenî paraları 10 beşliktir, bu da 50 lira eder. İkisinin parası eşittir: $5 \times 10 = 10 \times 5$.
 
 ::: figure fig:trn-coins {fig=s3-trn-coins width=1}
-(a) Kim'in 10'luk 5 madenî parası. (b) Eren'in 5'lik 10 madenî parası. İkisi de 50 eder.
+(a) Kim'in 10'luk 5 madenî parası. (b) Eren'in 5'lik 10 madenî parası. İkisi de 50 lira eder.
 :::
 
 Bir çarpımı bulurken sizin için daha kolay olan sırayı seçebilirsiniz. Onar onar saymak, beşer beşer saymaktan kolaydır. 2 adım saymak da 9 adım saymaktan kolaydır.

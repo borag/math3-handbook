@@ -47,7 +47,7 @@ Her hikâye için bunun bir paylaştırma mı yoksa bir gruplama mı olduğunu s
 :::
 
 ::: exercise exr:shr-coins-of-five {level=2}
-Kim'in yalnızca 5'lik madenî paraları var ve hepsi birlikte 35 ediyor. Kim'in kaç madenî parası var?
+Kim'in yalnızca 5'lik madenî paraları var ve hepsi birlikte 35 lira ediyor. Kim'in kaç madenî parası var?
 :::
 
 ::: exercise exr:shr-fair-or-not {level=2}

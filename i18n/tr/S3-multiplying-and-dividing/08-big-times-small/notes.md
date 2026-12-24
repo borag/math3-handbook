@@ -16,4 +16,4 @@ Bölüm 9'da bir dikdörtgendeki karelerin sayısını bulmak için çarpma yapa
 
 ## Çocukla birlikte okuyan yetişkin için
 
-Bu bölümdeki parçalama, bütün yazılı çarpmaların temelidir. Çocuğun alt alta çarpmaya geçmeden önce birkaç hafta onluk taban blokları ve ızgarayı kullanmasına izin verin [@vandewalle2019]. Her seferinde rakamların neyi gösterdiğini sorun: $4 \times 26$ işleminde 2, 2 onluktur ve elde olarak taşınan 2 de 2 onluktur. İşten önce yapılan “80 ile 120 arasında” gibi bir tahmin, çocuğun 812 gibi bir cevabı fark etmesine yardım eder. Para iyi bir alıştırma sağlar: tanesi 25 olan 3 bilet ya da tanesi 18 olan 4 kitap.
+Bu bölümdeki parçalama, bütün yazılı çarpmaların temelidir. Çocuğun alt alta çarpmaya geçmeden önce birkaç hafta onluk taban blokları ve ızgarayı kullanmasına izin verin [@vandewalle2019]. Her seferinde rakamların neyi gösterdiğini sorun: $4 \times 26$ işleminde 2, 2 onluktur ve elde olarak taşınan 2 de 2 onluktur. İşten önce yapılan “80 ile 120 arasında” gibi bir tahmin, çocuğun 812 gibi bir cevabı fark etmesine yardım eder. Para iyi bir alıştırma sağlar: tanesi 25 lira olan 3 bilet ya da tanesi 18 lira olan 4 kitap.

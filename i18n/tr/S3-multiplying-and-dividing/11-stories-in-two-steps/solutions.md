@@ -26,8 +26,8 @@ reviewed_by: ""
 
 ::: answer chk:tws-choose
 1. (a) Çarpın: $6 \times 5 = 30$. (b) Bölün: $35 \div 5 = 7$. (c) Çıkarın: $40 - 13 = 27$.
-2. 1\. adım, her biri 9 olan 2 eşit parçalı bir şerit: $2 \times 9 = 18$. 2. adım, bir parçası 18 olan 20'lik bir şerit: $20 - 18 = 2$. Para üstü 2'dir.
-3. 3 kurşun kalemle 5 silgi $12 + 15 = 27$ tutar. 5 kurşun kalemle 3 silgi $20 + 9 = 29$ tutar. 29 tutarı 30'a daha yakındır.
+2. 1\. adım, her biri 9 olan 2 eşit parçalı bir şerit: $2 \times 9 = 18$. 2. adım, bir parçası 18 olan 20'lik bir şerit: $20 - 18 = 2$. Para üstü 2 liradır.
+3. 3 kurşun kalemle 5 silgi $12 + 15 = 27$ lira tutar. 5 kurşun kalemle 3 silgi $20 + 9 = 29$ lira tutar. 29 lira, 30 liraya daha yakındır.
 :::
 
 ::: answer chk:tws-check
@@ -61,7 +61,7 @@ $8 \times 8 = 64$ yıl.
 :::
 
 ::: solution exr:tws-pens
-1\. adım: $5 \times 6 = 30$. 2. adım: $50 - 30 = 20$. Para üstü 20'dir.
+1\. adım: $5 \times 6 = 30$. 2. adım: $50 - 30 = 20$. Para üstü 20 liradır.
 :::
 
 ::: solution exr:tws-graph

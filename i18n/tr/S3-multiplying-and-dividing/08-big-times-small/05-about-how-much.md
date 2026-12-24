@@ -21,7 +21,7 @@ Bir sayı iki onluğun arasındaysa, bu sayının küçük bir sayıyla çarpım
 :::
 
 ::: example ex:bts-books (Kitaplar)
-Bir kitap 28 tutuyor. Canan bunlardan 3 tane alıyor. Yaklaşık ne kadar öder? 28, 30'a yakındır ve $3 \times 30 = 90$ eder, yani ödeme 90'dan biraz azdır. Tam tutar $3 \times 28 = 60 + 24 = 84$'tür.
+Bir kitap 28 lira. Canan bunlardan 3 tane alıyor. Yaklaşık ne kadar öder? 28, 30'a yakındır ve $3 \times 30 = 90$ eder, yani ödeme 90 liradan biraz azdır. Tam tutar $3 \times 28 = 60 + 24 = 84$ liradır.
 :::
 
 ::: pitfall pit:bts-side-by-side (Doğru olamayacak kadar büyük)

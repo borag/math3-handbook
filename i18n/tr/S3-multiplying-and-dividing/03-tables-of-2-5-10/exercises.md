@@ -39,7 +39,7 @@ Avluda 8 bisiklet var. Bisikletlerin toplam kaç tekerleği var?
 :::
 
 ::: exercise exr:tab-coins-mix {level=2}
-Canan'ın 4 tane 10'luk, 3 tane 5'lik ve 2 tane 2'lik madenî parası var. Canan'ın kaç parası var?
+Canan'ın 4 tane 10'luk, 3 tane 5'lik ve 2 tane 2'lik madenî parası var. Canan'ın kaç lirası var?
 :::
 
 ::: exercise exr:tab-missing {level=2}
@@ -47,7 +47,7 @@ Eksik sayıyı bulun: $\square \times 5 = 35$, $\square \times 10 = 80$, $\squar
 :::
 
 ::: exercise exr:tab-compare {level=2}
-Hangisi daha fazla: 7 tane 5'lik madenî para mı, 4 tane 10'luk madenî para mı? Ne kadar fazla?
+Hangisi daha fazla: 7 tane 5'lik madenî para mı, 4 tane 10'luk madenî para mı? Kaç lira fazla?
 :::
 
 ::: exercise exr:tab-half {level=2}
@@ -59,7 +59,7 @@ Onluk çarpımlardan yararlanarak $4 \times 5$, $8 \times 5$ ve $10 \times 5$ ç
 :::
 
 ::: exercise exr:tab-pay-exact {level=3}
-Bir oyuncak 45 tutuyor. Eren'in yalnızca 5'lik madenî paraları var. Kaç madenî para öder? Kim'in yalnızca 10'luk madenî paraları var. Tam 45'i ödeyebilir mi?
+Bir oyuncak 45 lira. Eren'in yalnızca 5'lik madenî paraları var. Kaç madenî para öder? Kim'in yalnızca 10'luk madenî paraları var. Tam 45 lira ödeyebilir mi?
 :::
 
 ::: exercise exr:tab-legs {level=3}
