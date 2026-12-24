@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Canan, Eren ve Kim her gün bir şeyleri paylaşır. Elmaları, kâğıdı ve salıncakta geçirdikleri zamanı paylaşırlar. Bir şeyi ne zaman eşit paylaştırmış oluruz? Her kişi aynı miktarı alıyorsa.
 
-@fig:parts-opening içindeki Canan'ın kekine yeniden bakın. Canan keki aynı büyüklükte 4 parçaya kesti. Bu parçalara kekin **eşit parçalar**ı diyoruz. Eşit parçaların büyüklüğü aynıdır. Eren'in parçaları da kekin parçalarıdır ama eşit parçalar değildir. Bu yüzden Eren keki eşit paylaştırmamıştır.
+@fig:parts-opening içindeki Canan'ın kekine yeniden bakın. Canan keki aynı büyüklükte 4 parçaya kesti. Bu parçalara kekin **eşit parçalar**ı diyoruz. Eşit parçaların büyüklüğü aynıdır. Okulda bunlara “eş parçalar” da denir. Eren'in parçaları da kekin parçalarıdır ama eşit parçalar değildir. Bu yüzden Eren keki eşit paylaştırmamıştır.
 
 Bir bütünü eşit parçalara kestiğimizde ondan hiçbir şey kaybetmeyiz. Bütün parçalar birlikte yine bütünü oluşturur.
 
