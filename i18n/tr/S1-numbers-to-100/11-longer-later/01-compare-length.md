@@ -9,10 +9,10 @@ reviewed_by: ""
 Bir şeyin bir ucundan öbür ucuna kadar ne kadar uzun olduğuna **uzunluk** denir. İki şeyin uzunluğunu karşılaştırmak için uçlarını bir yanda hizalayın. Sonra öbür uçlara bakın. @fig:line-up-ends içindeki resme bakın.
 
 ::: figure fig:line-up-ends {fig=s1-line-up-ends width=0.99}
-Lan, Ben ve Kim'in kalemleri: (a) masanın üzerinde durdukları gibi, (b) sol uçları hizalanmış hâlde.
+Canan, Eren ve Kim'in kalemleri: (a) masanın üzerinde durdukları gibi, (b) sol uçları hizalanmış hâlde.
 :::
 
-@fig:line-up-ends içindeki (a) kısmında uçlar hizalı değil, bu yüzden hangi kalemin en uzun olduğunu söyleyemeyiz. (b) kısmında sol uçlar kesik çizgi üzerinde hizalanıyor. Şimdi ortadaki kalem en uzağa gidiyor, yani en uzun olan odur. Koyu renkli kalem en kısa olandır. Ben yanılmıştı.
+@fig:line-up-ends içindeki (a) kısmında uçlar hizalı değil, bu yüzden hangi kalemin en uzun olduğunu söyleyemeyiz. (b) kısmında sol uçlar kesik çizgi üzerinde hizalanıyor. Şimdi ortadaki kalem en uzağa gidiyor, yani en uzun olan odur. Koyu renkli kalem en kısa olandır. Eren yanılmıştı.
 
 Uçlar hizalandığında daha uzağa giden kalem **daha uzun**dur. Öbür kalem **daha kısa**dır. Ortadaki kalem koyu renkli kalemden daha uzundur, koyu renkli kalem de ortadaki kalemden daha kısadır.
 

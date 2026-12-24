@@ -21,7 +21,7 @@ Kitabın sonunda çocuk, 1000'e kadar olan herhangi iki sayıyı, elde ve onluk 
 - Her seferinde bir kısım okuyun. Her gün kısa bir çalışma, haftada bir uzun çalışmadan daha çok yarar sağlar.
 - Her yeni adım için blok ya da çubuk desteleri kullanın. Blokları hareket ettiren çocuk, yazılı yöntemi sonra anlar. Yalnızca yazılı kuralı öğrenen çocuk onu unutur ya da yanlış biçimde kullanır.
 - “Doğru mu?” diye sormaktan çok “Nereden biliyorsun?” diye sorun.
-- Lan'ın, Ben'in ve Kim'in hatalarını çocuğun bulmasına fırsat verin. Onların hataları bu yaştaki çocukların olağan hatalarıdır.
+- Canan'ın, Eren'in ve Kim'in hatalarını çocuğun bulmasına fırsat verin. Onların hataları bu yaştaki çocukların olağan hatalarıdır.
 - Çocuktan her cevabı kontrol etmesini isteyin. Bölüm 7 bunun nasıl yapılacağını gösterir ama alışkanlığa erkenden başlayabilirsiniz: “Geri ekle ve baştaki sayıyı bulup bulmadığına bak.”
 - Oyunları birden çok kez oynayın. Her tur alıştırma için yeni sayılar verir.
 

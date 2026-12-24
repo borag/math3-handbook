@@ -43,5 +43,5 @@ Bunlar, kitabın sonundaki dönüm noktası kontrolünün (@sec:s6-milestone-che
 11. 100 kutuluk bir hedef için 150 kutu, hedefin %150'sidir, yani 1.5 katıdır. Bkz. Bölüm 9.
 12. (a) 15 (b) 12 (c) 9. (b) için, 80'in %10'u 8, %5'i 4'tür, bu yüzden %15'i $8 + 4 = 12$'dir. Bkz. Bölüm 10.
 13. İndirim, 120'nin %20'sidir, yani 24'tür. Yeni fiyat $120 - 24 = 96$'dır. Bkz. Bölüm 10.
-14. Lan'ın puanı $\frac{17}{25} = \frac{68}{100} = \%68$'dir. Ben'in puanı $\frac{13}{20} = \frac{65}{100} = \%65$'tir. Lan daha başarılıdır. Bkz. Bölüm 10.
+14. Canan'ın puanı $\frac{17}{25} = \frac{68}{100} = \%68$'dir. Eren'in puanı $\frac{13}{20} = \frac{65}{100} = \%65$'tir. Canan daha başarılıdır. Bkz. Bölüm 10.
 15. (a) 19 °C (b) Saat 14'te, 25 °C ile. (c) Saat 14'ten saat 18'e kadar. Sıcaklık 25 °C'den 24 °C'ye, sonra 20 °C'ye düştü. Bkz. Bölüm 11.

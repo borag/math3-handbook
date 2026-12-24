@@ -86,7 +86,7 @@ Dört yerin deniz seviyesinden ölçülen yükseklikleri şöyledir: maden $-320
 :::
 
 ::: exercise exr:opp-marbles {level=2}
-Bir kavanozda 120 bilye var. Dört arkadaş tahminde bulunuyor: Mai 112, Leo 131, Kim 117, Ben 125. Her tahminin hatasını, tahmin eksi 120 olarak, işaretiyle birlikte bulun. Tahminleri en iyiden en kötüye doğru sıralayın.
+Bir kavanozda 120 bilye var. Dört arkadaş tahminde bulunuyor: Mai 112, Leo 131, Kim 117, Eren 125. Her tahminin hatasını, tahmin eksi 120 olarak, işaretiyle birlikte bulun. Tahminleri en iyiden en kötüye doğru sıralayın.
 :::
 
 ::: exercise exr:opp-room {level=2}

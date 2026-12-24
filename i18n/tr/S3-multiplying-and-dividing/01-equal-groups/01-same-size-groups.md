@@ -23,11 +23,11 @@ Bütün nesneler gruplardadır ve her grupta aynı sayıda nesne vardır. Bu yü
 :::
 
 ::: example ex:eqg-socks (Çorap çiftleri)
-Lan'ın 5 çift çorabı var. Bir çift, 2'lik bir gruptur. Yani 2'şerli 5 eşit grup var. Lan toplar: $2 + 2 + 2 + 2 + 2 = 10$. Lan'ın 10 çorabı var.
+Canan'ın 5 çift çorabı var. Bir çift, 2'lik bir gruptur. Yani 2'şerli 5 eşit grup var. Canan toplar: $2 + 2 + 2 + 2 + 2 = 10$. Canan'ın 10 çorabı var.
 :::
 
 ::: pitfall pit:eqg-not-equal (Grupların eşit olduğunu kontrol edin)
-Ben, @fig:eqg-equal içindeki (b) şeklindeki tabaklara bakıyor. Şöyle diyor: “3 tabak var ve ilk tabakta 2 kek var. O hâlde $2 + 2 + 2 = 6$ kek.” Ama tabaklarda aynı sayıda kek yok. Sayın: $2 + 4 + 3 = 9$. Aynı sayıyı tekrar toplamak için her grubun büyüklüğünün aynı olması gerekir.
+Eren, @fig:eqg-equal içindeki (b) şeklindeki tabaklara bakıyor. Şöyle diyor: “3 tabak var ve ilk tabakta 2 kek var. O hâlde $2 + 2 + 2 = 6$ kek.” Ama tabaklarda aynı sayıda kek yok. Sayın: $2 + 4 + 3 = 9$. Aynı sayıyı tekrar toplamak için her grubun büyüklüğünün aynı olması gerekir.
 :::
 
 ::: check chk:eqg-equal

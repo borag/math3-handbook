@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben ödevine 3:40'ta başlıyor ve 4:15'te bitiriyor. Ödevi ne kadar sürüyor? 415'ten 340'ı çıkaramazsınız, çünkü bir saatte 100 değil, 60 dakika vardır. Bunun yerine @fig:time-elapsed içindeki gibi bir zaman çizgisinde ileriye doğru sayın.
+Eren ödevine 3:40'ta başlıyor ve 4:15'te bitiriyor. Ödevi ne kadar sürüyor? 415'ten 340'ı çıkaramazsınız, çünkü bir saatte 100 değil, 60 dakika vardır. Bunun yerine @fig:time-elapsed içindeki gibi bir zaman çizgisinde ileriye doğru sayın.
 
 ::: figure fig:time-elapsed {fig=s2-time-elapsed width=0.8}
 3:40'tan 4:15'e: 4:00'a kadar 20 dakika, sonra 15 dakika daha. Toplam 35 dakika.
@@ -27,7 +27,7 @@ Bir kek 2:50'de fırına giriyor ve 25 dakika pişiyor. Ne zaman hazır olur? 2:
 :::
 
 ::: pitfall pit:time-not-100 (Bir saat 100 dakika değildir)
-Lan, 3:40 ile 4:15 arasındaki süreyi alt alta çıkarma ile buluyor: $415 - 340 = 75$. 75 dakika buluyor. Bu yanlıştır: doğrusu 35 dakikadır. Alt alta çıkarma, 100 dakikanın bir saat ettiğini varsayar. Bunun yerine tam saate kadar ileriye doğru sayın.
+Canan, 3:40 ile 4:15 arasındaki süreyi alt alta çıkarma ile buluyor: $415 - 340 = 75$. 75 dakika buluyor. Bu yanlıştır: doğrusu 35 dakikadır. Alt alta çıkarma, 100 dakikanın bir saat ettiğini varsayar. Bunun yerine tam saate kadar ileriye doğru sayın.
 :::
 
 ## Oyun: Biraz sonra

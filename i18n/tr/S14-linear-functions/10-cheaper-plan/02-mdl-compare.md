@@ -59,7 +59,7 @@ Adım 4. Cevaplayın ve kontrol edin. 5 girişe kadar girişe göre ödeyin, 7 y
 P ve R'nin kesişme noktası olan 7.5 cevabı değiştirmez, çünkü orada Q ikisinden de ucuzdur.
 
 ::: pitfall pit:mdl-one-number (Tek bir sayı cevap değildir)
-Hangi telefon tarifesinin daha ucuz olduğu sorulunca Lan $x = 20$ bulur ve “20 gigabayt” yazar. Bu, tarifelerin aynı tuttuğu yerdir, sorunun cevabı değildir. Cevap her girdi aralığı için bir tarife söyler: 20 gigabaytın altında A tarifesi, üstünde B tarifesi. Hangi tarafın hangisi olduğundan emin olmak için her iki taraftan birer girdi deneyin.
+Hangi telefon tarifesinin daha ucuz olduğu sorulunca Canan $x = 20$ bulur ve “20 gigabayt” yazar. Bu, tarifelerin aynı tuttuğu yerdir, sorunun cevabı değildir. Cevap her girdi aralığı için bir tarife söyler: 20 gigabaytın altında A tarifesi, üstünde B tarifesi. Hangi tarafın hangisi olduğundan emin olmak için her iki taraftan birer girdi deneyin.
 :::
 
 ::: check chk:mdl-compare

@@ -111,7 +111,7 @@ $ABCD$ paralelkenarında $A$'dan $D$'ye yürüyüş, $B$'den $C$'ye yürüyüşt
 :::
 
 ::: solution exr:ppl-error
-Eğimlerin çarpımı $4 \times (-4) = -16$'dır, $-1$ değildir. Lan eğimin işaretini değiştirmiş ama onun çarpmaya göre tersini almamıştır. Doğrusu $(2, 3)$ noktasından geçer. Doğru eğim $-\tfrac{1}{4}$'dir ve $y - 3 = -\tfrac{1}{4}(x - 2)$ ifadesinden $y = -\tfrac{1}{4}x + \tfrac{7}{2}$ bulunur.
+Eğimlerin çarpımı $4 \times (-4) = -16$'dır, $-1$ değildir. Canan eğimin işaretini değiştirmiş ama onun çarpmaya göre tersini almamıştır. Doğrusu $(2, 3)$ noktasından geçer. Doğru eğim $-\tfrac{1}{4}$'dir ve $y - 3 = -\tfrac{1}{4}(x - 2)$ ifadesinden $y = -\tfrac{1}{4}x + \tfrac{7}{2}$ bulunur.
 :::
 
 ::: solution exr:ppl-altitude

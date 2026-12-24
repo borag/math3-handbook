@@ -27,11 +27,11 @@ Makine “$\times 4$, sonra $+ 2$” ve çıktı 42. 2 çıkarın: 40. 4'e böl�
 :::
 
 ::: example ex:iro-back-step (Hangi adım?)
-Ben'in kibrit çöpleri $3n + 1$ kuralına uyuyor. Hangi kare sırası için 61 çöp gerekir? Makineyi tersten çalıştırın: $61 - 1 = 60$ ve $60 \div 3 = 20$. 20 karelik sıra için 61 çöp gerekir.
+Eren'in kibrit çöpleri $3n + 1$ kuralına uyuyor. Hangi kare sırası için 61 çöp gerekir? Makineyi tersten çalıştırın: $61 - 1 = 60$ ve $60 \div 3 = 20$. 20 karelik sıra için 61 çöp gerekir.
 :::
 
 ::: pitfall pit:iro-wrong-order (Yanlış sırayla geri almak)
-Ben, “$\times 3$, sonra $+ 1$” makinesinin 31 çıktısı için önce bölüyor: $31 \div 3 = 10$ kalan 1 oluyor ve Ben takılıp kalıyor. “$+ 1$” son adımdı, bu yüzden onu ilk önce geri alın.
+Eren, “$\times 3$, sonra $+ 1$” makinesinin 31 çıktısı için önce bölüyor: $31 \div 3 = 10$ kalan 1 oluyor ve Eren takılıp kalıyor. “$+ 1$” son adımdı, bu yüzden onu ilk önce geri alın.
 :::
 
 ::: check chk:iro-backwards

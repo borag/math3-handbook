@@ -26,7 +26,7 @@ Neredeyse hepsini doğru yaparsanız hazırsınız. Bazılarını yanlış yapar
 8. $15 - 7$ işlemini bulun.
 9. $9 + 9$ işlemini bulun. Sonra $18 - 9$ işlemini bulun.
 10. $40 + 30$ işlemini bulun. Sonra $46 + 20$ işlemini bulun.
-11. Lan'ın 9 deniz kabuğu var. Kim'in 13 deniz kabuğu var. Kim'in Lan'dan kaç kabuğu fazla?
+11. Canan'ın 9 deniz kabuğu var. Kim'in 13 deniz kabuğu var. Kim'in Canan'dan kaç kabuğu fazla?
 12. @fig:ready-pictures içindeki (b) resminde saat kaçı gösteriyor?
 13. @fig:ready-pictures içindeki (c) resminde kurşun kalem kaç ataç uzunluğunda?
 

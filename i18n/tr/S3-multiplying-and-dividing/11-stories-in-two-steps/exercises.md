@@ -11,7 +11,7 @@ reviewed_by: ""
 :::
 
 ::: figure fig:tws-practice {fig=s3-tws-practice width=1}
-Dört şerit. (a) Her biri 9 olan 4 eşit parça. (b) 6 eşit parçaya ayrılmış 42'lik bir bütün. (c) Ben'in 8'i var, Kim'in ise Ben'inkinin 4 katı kadarı var. (d) Her biri 7 olan 3 eşit parça ve 5'lik bir parça.
+Dört şerit. (a) Her biri 9 olan 4 eşit parça. (b) 6 eşit parçaya ayrılmış 42'lik bir bütün. (c) Eren'in 8'i var, Kim'in ise Eren'inkinin 4 katı kadarı var. (d) Her biri 7 olan 3 eşit parça ve 5'lik bir parça.
 :::
 
 ::: exercise exr:tws-cakes {level=1}
@@ -19,7 +19,7 @@ Bir fırıncı, her birinde 8 kek olan 6 kutu doldurur. Bir şerit çizin ve kek
 :::
 
 ::: exercise exr:tws-ribbon {level=1}
-Lan, 35 cm'lik bir kurdeleyi aynı uzunlukta 7 parçaya keser. Bir şerit çizin ve bir parçanın uzunluğunu bulun.
+Canan, 35 cm'lik bir kurdeleyi aynı uzunlukta 7 parçaya keser. Bir şerit çizin ve bir parçanın uzunluğunu bulun.
 :::
 
 ::: exercise exr:tws-sack {level=1}
@@ -27,7 +27,7 @@ Bir torba pirincin kütlesi 5 kg'dır. Bir çuval pirincin kütlesi torbanınkin
 :::
 
 ::: exercise exr:tws-which {level=1}
-Hangi işlemi kullanırsınız? Cevabı bulmayın. (a) Kim'in 16 boncuğu, Ben'in 9 boncuğu var. Kim'in kaç boncuğu fazla? (b) 7 arabanın her birinde 4 tekerlek var. Kaç tekerlek var? (c) 20 çocuk 4'er kişilik masalara oturuyor. Kaç masa gerekir? (d) Bir rafta 23 kitap var ve Lan rafa 8 kitap daha koyuyor. Şimdi rafta kaç kitap var?
+Hangi işlemi kullanırsınız? Cevabı bulmayın. (a) Kim'in 16 boncuğu, Eren'in 9 boncuğu var. Kim'in kaç boncuğu fazla? (b) 7 arabanın her birinde 4 tekerlek var. Kaç tekerlek var? (c) 20 çocuk 4'er kişilik masalara oturuyor. Kaç masa gerekir? (d) Bir rafta 23 kitap var ve Canan rafa 8 kitap daha koyuyor. Şimdi rafta kaç kitap var?
 :::
 
 ::: exercise exr:tws-grandmother {level=1}
@@ -35,7 +35,7 @@ Kim 8 yaşında. Büyükannesinin yaşı Kim'inkinin 8 katı. Büyükannesi kaç
 :::
 
 ::: exercise exr:tws-pens {level=2}
-Ben, tanesi 6 olan 5 kalem alır. 50'lik bir kâğıt para ile öder. Para üstü kaçtır? İki adımı yazın.
+Eren, tanesi 6 olan 5 kalem alır. 50'lik bir kâğıt para ile öder. Para üstü kaçtır? İki adımı yazın.
 :::
 
 ::: exercise exr:tws-graph {level=2}
@@ -55,7 +55,7 @@ Bir fırıncı 8'er çörekli 5 tepsi yapar ve 17 çörek satar. Kim, 23 çöre�
 :::
 
 ::: exercise exr:tws-three-children {level=3}
-Ben'in 7 çıkartması var. Lan'ın çıkartma sayısı Ben'inkinin 3 katı. Kim'in çıkartması Lan'ınkinden 5 az. Üç çocuğun birlikte kaç çıkartması var?
+Eren'in 7 çıkartması var. Canan'ın çıkartma sayısı Eren'inkinin 3 katı. Kim'in çıkartması Canan'ınkinden 5 az. Üç çocuğun birlikte kaç çıkartması var?
 :::
 
 ::: exercise exr:tws-make-story {level=3}
@@ -67,11 +67,11 @@ $4 \times 6 - 9$ için iki adımlı bir hikâye uydurun. Şeritlerini çizin ve 
 :::
 
 ::: exercise exr:tws-together {level=3}
-Kim'in kurdelesi, Ben'in kurdelesinin 3 katı uzunluğunda. İki kurdele birlikte 48 cm uzunluğunda. Her kurdele kaç cm uzunluğunda? İpucu: Ben'in şeridini 1 parça, Kim'in şeridini 3 parça olarak çizin.
+Kim'in kurdelesi, Eren'in kurdelesinin 3 katı uzunluğunda. İki kurdele birlikte 48 cm uzunluğunda. Her kurdele kaç cm uzunluğunda? İpucu: Eren'in şeridini 1 parça, Kim'in şeridini 3 parça olarak çizin.
 :::
 
 ## Konuşalım
 
 - Hesap yapmadan önce neden bir şerit çizmek iyi bir fikirdir?
 - Gününüzden iki adımlı bir hikâye anlatın, örneğin bir dükkâna gidişi.
-- Ben şöyle diyor: “Bir hikâyede sayıları geliş sırasına göre kullanırım.” Bu her zaman doğru mu? Bunun yanlış olduğu bir hikâye bulun.
+- Eren şöyle diyor: “Bir hikâyede sayıları geliş sırasına göre kullanırım.” Bu her zaman doğru mu? Bunun yanlış olduğu bir hikâye bulun.

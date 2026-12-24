@@ -36,18 +36,18 @@ Bir tabağın çapı 24 cm. Yarıçapı $24 \div 2 = 12$ cm'dir. O hâlde $12 \t
 :::
 
 ::: pitfall pit:disc-diameter (Önce çapı ikiye bölün)
-Ben, tabağın çapını kuralda kullanıyor: $3.14 \times 24 \times 24 = 1808.64\ \text{cm}^2$. Bu sonuç 4 kat fazladır. Kural yarıçapı ister. Bir soru size çapı verdiğinde, başlamadan önce “$r = \ldots$” yazın.
+Eren, tabağın çapını kuralda kullanıyor: $3.14 \times 24 \times 24 = 1808.64\ \text{cm}^2$. Bu sonuç 4 kat fazladır. Kural yarıçapı ister. Bir soru size çapı verdiğinde, başlamadan önce “$r = \ldots$” yazın.
 :::
 
 ::: pitfall pit:disc-times-two (r çarpı r, r çarpı 2 değildir)
-Lan, yarıçapı 3 cm olan bir dairenin alanını $3.14 \times 3 \times 2 = 18.84\ \text{cm}^2$ diye buluyor. Ama $r \times 2$ çaptır ve bir uzunluktur. Kural $r \times r$ ister, yani yarıçap karesinin alanını. @fig:disc-pitfall içindeki resme bakın. Yarıçap karesi 6 değil, $1\ \text{cm}^2$'lik $3 \times 3 = 9$ kare içerir. Alan $3.14 \times 9 = 28.26\ \text{cm}^2$'dir.
+Canan, yarıçapı 3 cm olan bir dairenin alanını $3.14 \times 3 \times 2 = 18.84\ \text{cm}^2$ diye buluyor. Ama $r \times 2$ çaptır ve bir uzunluktur. Kural $r \times r$ ister, yani yarıçap karesinin alanını. @fig:disc-pitfall içindeki resme bakın. Yarıçap karesi 6 değil, $1\ \text{cm}^2$'lik $3 \times 3 = 9$ kare içerir. Alan $3.14 \times 9 = 28.26\ \text{cm}^2$'dir.
 :::
 
 ::: figure fig:disc-pitfall {fig=s7-disc-pitfall width=0.6}
 (a) Yarıçapı 3 cm olan bir daire ve yarıçap karesi; kare, 1 santimetrekarelik 9 kareye bölünmüş. (b) Aynı daire ve çapı, $3 \times 2 = 6$ cm.
 :::
 
-Hızlı bir kontrol iki hatayı da yakalar. @prop:disc-trap uyarınca alan $2 \times r \times r$ ile $4 \times r \times r$ arasında olmalıdır. Yarıçapı 3 cm olan daire için bu 18 ile 36 arasıdır. Lan'ın bulduğu 18.84, 18'e çok yakın, bu yüzden yeniden kontrol edin. Ben'in tabak için bulduğu 1808.64 ise $4 \times 12 \times 12 = 576$'nın çok üstündedir.
+Hızlı bir kontrol iki hatayı da yakalar. @prop:disc-trap uyarınca alan $2 \times r \times r$ ile $4 \times r \times r$ arasında olmalıdır. Yarıçapı 3 cm olan daire için bu 18 ile 36 arasıdır. Canan'ın bulduğu 18.84, 18'e çok yakın, bu yüzden yeniden kontrol edin. Eren'in tabak için bulduğu 1808.64 ise $4 \times 12 \times 12 = 576$'nın çok üstündedir.
 
 ## Ondalık sayılar ve başka birimler
 

@@ -43,7 +43,7 @@ Yeni bir süreç 10 parça üretiyor ve hiçbiri bozuk çıkmıyor. Bozulma oran
 :::
 
 ::: exercise exr:cint-exponential-mean {level=2}
-Lan'ın toplamı 6.5 dakika olan beş bekleme süresi için (@ex:cint-exponential-rate), $\chi^2_{10, 0.05} = 18.307$ alarak ortalama bekleme süresi $\frac1\lambda$ için $\%95$'lik aralığı ve $\%95$'lik alt güven sınırını bulun.
+Canan'ın toplamı 6.5 dakika olan beş bekleme süresi için (@ex:cint-exponential-rate), $\chi^2_{10, 0.05} = 18.307$ alarak ortalama bekleme süresi $\frac1\lambda$ için $\%95$'lik aralığı ve $\%95$'lik alt güven sınırını bulun.
 :::
 
 ::: exercise exr:cint-coverage-curves {level=2 compute=true}
@@ -75,7 +75,7 @@ $X_1, \ldots, X_{n+1}$, hızı $\lambda$ olan b.a.d. üstel rastgele değişkenl
 
 1. $\frac{X_{n+1}}{\bar X_n}$ oranının $F(2, 2n)$ dağılımına sahip olduğunu, yani bir pivot olduğunu ispatlayın.
 2. $X_{n+1}$ için $1 - \alpha$ düzeyinde bir öngörü aralığı türetin.
-3. Lan'ın beş süresi için, $\bar x = 1.3$, $F_{2,10,0.025} = 5.456$ ve $F_{2,10,0.975} = 0.0254$ alarak hesaplayın.
+3. Canan'ın beş süresi için, $\bar x = 1.3$, $F_{2,10,0.025} = 5.456$ ve $F_{2,10,0.975} = 0.0254$ alarak hesaplayın.
 :::
 
 ::: exercise exr:cint-neyman {level=4 source=neyman1937}

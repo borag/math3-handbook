@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben bir çikolatanın $\frac{2}{5}$ kadarını yiyor. Kim, aynı büyüklükteki başka bir çikolatanın $\frac{4}{5}$ kadarını yiyor. Hangisi daha fazla çikolata yiyor?
+Eren bir çikolatanın $\frac{2}{5}$ kadarını yiyor. Kim, aynı büyüklükteki başka bir çikolatanın $\frac{4}{5}$ kadarını yiyor. Hangisi daha fazla çikolata yiyor?
 
-İki kesrin de paydası 5'tir. Yani iki çikolata da 5 eşit parçaya bölünmüştür ve bu parçaların hepsi aynı büyüklüktedir. Ben 2 parça yiyor. Kim aynı büyüklükte 4 parça yiyor. Demek ki Kim daha fazla yiyor. @fig:cmp-same-denominator içindeki resme bakın.
+İki kesrin de paydası 5'tir. Yani iki çikolata da 5 eşit parçaya bölünmüştür ve bu parçaların hepsi aynı büyüklüktedir. Eren 2 parça yiyor. Kim aynı büyüklükte 4 parça yiyor. Demek ki Kim daha fazla yiyor. @fig:cmp-same-denominator içindeki resme bakın.
 
 ::: figure fig:cmp-same-denominator {fig=s5-cmp-same-denominator width=0.95}
 Aynı uzunlukta, her biri 5 eşit parçaya bölünmüş iki şerit. Üstteki şerit $\frac{2}{5}$ kesrini, alttaki şerit $\frac{4}{5}$ kesrini gösterir.
@@ -35,7 +35,7 @@ Karşılaştırmayı sayı doğrusu üzerinde de yapabiliriz. @fig:cmp-sixths-li
 Sayı doğrusunda büyük olan sayı daha sağdadır. Bu, doğal sayılarda olduğu gibi kesirlerde de doğrudur. $\frac{5}{6}$ noktası $\frac{1}{6}$ noktasının sağındadır. Yani $\frac{5}{6} > \frac{1}{6}$.
 
 ::: example ex:cmp-pizza-eighths (Pizza dilimleri)
-Lan bir pizzanın $\frac{3}{8}$ kadarını yiyor. Ben, aynı büyüklükteki bir pizzanın $\frac{5}{8}$ kadarını yiyor. Hangisi daha fazla yiyor? İki pizza da sekizde birlere bölünmüştür, bu yüzden dilimler aynı büyüklüktedir. Ben 5 dilim, Lan 3 dilim yiyor. Yani $\frac{5}{8} > \frac{3}{8}$ ve Ben daha fazla yiyor. 2 dilim fazla yiyor; bu, bir pizzanın $\frac{2}{8}$ kadarıdır.
+Canan bir pizzanın $\frac{3}{8}$ kadarını yiyor. Eren, aynı büyüklükteki bir pizzanın $\frac{5}{8}$ kadarını yiyor. Hangisi daha fazla yiyor? İki pizza da sekizde birlere bölünmüştür, bu yüzden dilimler aynı büyüklüktedir. Eren 5 dilim, Canan 3 dilim yiyor. Yani $\frac{5}{8} > \frac{3}{8}$ ve Eren daha fazla yiyor. 2 dilim fazla yiyor; bu, bir pizzanın $\frac{2}{8}$ kadarıdır.
 :::
 
 ::: example ex:cmp-three-tenths (Üç kesir)

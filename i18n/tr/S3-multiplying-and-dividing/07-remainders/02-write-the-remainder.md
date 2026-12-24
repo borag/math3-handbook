@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben 14 çileği 4'erli torbalara koyuyor. 3 torbayı dolduruyor ve 2 çilek artıyor. @fig:rem-bags bunu gösteriyor. Şöyle yazarız:
+Eren 14 çileği 4'erli torbalara koyuyor. 3 torbayı dolduruyor ve 2 çilek artıyor. @fig:rem-bags bunu gösteriyor. Şöyle yazarız:
 
 $$14 \div 4 = 3 \text{ kalan } 2$$
 

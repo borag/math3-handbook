@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan, Bölüm 10'da $0.999\ldots = 1$ olduğunu öğrendi (@pit:inf-reach). Şimdi $0.9$, $0.99$ ve $0.999$ sayılarını bir sayı doğrusunda çiziyor, sonra 1'in yakınına on kat daha yakından bakıyor. Yeni resim eskisinin bir kopyası. Bunun nedeni ne? Başka hangi sonsuz toplamların resimleri böyle tekrarlanır?
+Canan, Bölüm 10'da $0.999\ldots = 1$ olduğunu öğrendi (@pit:inf-reach). Şimdi $0.9$, $0.99$ ve $0.999$ sayılarını bir sayı doğrusunda çiziyor, sonra 1'in yakınına on kat daha yakından bakıyor. Yeni resim eskisinin bir kopyası. Bunun nedeni ne? Başka hangi sonsuz toplamların resimleri böyle tekrarlanır?
 
 ::: figure fig:igs-opening {fig=s20-igs-opening width=0.9}
 (a) $0.8$ ile 1 arasındaki bir sayı doğrusunda $0.9$, $0.99$ ve $0.999$ sayıları. (b) $0.98$ ile 1 arasındaki parçanın on kat büyütülmüş hâli; üzerinde $0.99$, $0.999$ ve $0.9999$ var. Her doğrudaki açık renkli şerit, doğrunun son onda biridir ve (a) içindeki şerit, (b) resminin gösterdiği parçadır. Her seferinde on kat daha yakından baktığımızda resim aynıdır: 1'e olan uzaklık, bir önceki uzaklığın onda biridir.

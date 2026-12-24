@@ -10,9 +10,9 @@ Her hesap makinesi işlem önceliğine uymaz. Bu kısımda bir hesap makinesini 
 
 ## İki hesap makinesi
 
-Lan ile Kim'in birer hesap makinesi var. İkisi de aynı tuşlara basıyor: 5, $+$, 3, $\times$, 4 ve $=$. Lan'ın hesap makinesi 32 gösteriyor. Kim'in hesap makinesi 17 gösteriyor.
+Canan ile Kim'in birer hesap makinesi var. İkisi de aynı tuşlara basıyor: 5, $+$, 3, $\times$, 4 ve $=$. Canan'ın hesap makinesi 32 gösteriyor. Kim'in hesap makinesi 17 gösteriyor.
 
-Lan'ın hesap makinesi basit bir hesap makinesidir. Her işareti, bir sonraki işaretin tuşuna basınca hemen hesaplar. Lan $\times$ tuşuna bastığında $5 + 3 = 8$ bulur. $=$ tuşuna bastığında $8 \times 4 = 32$ bulur. Yani her zaman soldan sağa hesaplar, tıpkı Lan'ın bölümün başında yaptığı gibi.
+Canan'ın hesap makinesi basit bir hesap makinesidir. Her işareti, bir sonraki işaretin tuşuna basınca hemen hesaplar. Canan $\times$ tuşuna bastığında $5 + 3 = 8$ bulur. $=$ tuşuna bastığında $8 \times 4 = 32$ bulur. Yani her zaman soldan sağa hesaplar, tıpkı Canan'ın bölümün başında yaptığı gibi.
 
 Kim'in hesap makinesi bekler. $5 +$ kısmını belleğinde tutar, önce $3 \times 4 = 12$ işlemini yapar, sonra 5'i ekler. Yani işlem önceliğine uyar. Telefonlardaki ve bilgisayarlardaki birçok hesap makinesi işlem önceliğine uyar. Bazı küçük hesap makineleri uymaz.
 
@@ -29,7 +29,7 @@ $5 + 3 \times 4$ için basit bir hesap makinesini yine de kullanabilirsiniz. Tu�
 $50 - 3 \times 8$ için önce $3 \times 8 = 24$ işlemini yapın ve sonucu not edin. Sonra 50, $-$, 24 ve $=$ tuşlarına basın.
 
 ::: pitfall pit:ord-trust (Ekranı kontrol edin)
-Ben basit bir hesap makinesine $7 + 6 \times 5$ yazıyor ve 65 buluyor. Cevap olarak 65 yazıyor. Oysa değer $7 + 30 = 37$'dir. Hesap makinesi yalnızca sizin bastığınız tuşları yapar, fazlasını değil. Kullanmadan önce cevabı tahmin edin: $6 \times 5$, 30 eder ve 7 fazlası 40'tan azdır. O zaman 65 çok büyüktür ve bir şeylerin ters gittiğini anlarsınız.
+Eren basit bir hesap makinesine $7 + 6 \times 5$ yazıyor ve 65 buluyor. Cevap olarak 65 yazıyor. Oysa değer $7 + 30 = 37$'dir. Hesap makinesi yalnızca sizin bastığınız tuşları yapar, fazlasını değil. Kullanmadan önce cevabı tahmin edin: $6 \times 5$, 30 eder ve 7 fazlası 40'tan azdır. O zaman 65 çok büyüktür ve bir şeylerin ters gittiğini anlarsınız.
 :::
 
 ## Oyun: Üç zar

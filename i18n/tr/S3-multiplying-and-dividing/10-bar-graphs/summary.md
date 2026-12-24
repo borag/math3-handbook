@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başında Kim, sınıfının oyları için 26 meyve çizdi. Ben 4 sütun çizdi.
+- Bölümün başında Kim, sınıfının oyları için 26 meyve çizdi. Eren 4 sütun çizdi.
 - Bir sütun grafiğinde her sütun, sayısı kadar yüksektir. Bir sütunu okumak için tepesinden ölçeğe doğru yana gidin (@prop:bgr-height).
 - Kaç fazla olduğunu bulmak için küçük sayıyı büyük sayıdan çıkarın (@prop:bgr-compare).
 - İki işaretin tam ortasında biten bir sütun, bu iki işaretin arasındaki sayıyı gösterir (@prop:bgr-between).

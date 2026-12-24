@@ -27,7 +27,7 @@ reviewed_by: ""
 ::: answer chk:fdiv-invert
 1. $3 \times \frac{5}{3} = \frac{15}{3} = 5$.
 2. $\frac{5}{6} \times \frac{3}{1} = \frac{15}{6} = \frac{5}{2} = 2\frac{1}{2}$.
-3. Örneğin: “Ben'in 2 l suyu var. $\frac{1}{4}$ l'lik bardakları dolduruyor. Kaç bardak doldurur?” Cevap $2 \times 4 = 8$ bardaktır.
+3. Örneğin: “Eren'in 2 l suyu var. $\frac{1}{4}$ l'lik bardakları dolduruyor. Kaç bardak doldurur?” Cevap $2 \times 4 = 8$ bardaktır.
 :::
 
 ::: answer chk:fdiv-by-whole
@@ -93,11 +93,11 @@ $\frac{3}{4} \div 2 = \frac{3}{4} \times \frac{1}{2} = \frac{3}{8}$ kg. Bir kilo
 :::
 
 ::: hint exr:fdiv-error
-Ben hangi kesri ters çevirmelidir?
+Eren hangi kesri ters çevirmelidir?
 :::
 
 ::: solution exr:fdiv-error
-Ben birinci kesri ters çevirmiş. $\frac{3}{5}$'ü olduğu gibi tutmalı ve $\frac{2}{3}$'yi ters çevirmeli. Doğru cevap $\frac{3}{5} \times \frac{3}{2} = \frac{9}{10}$'dur. Kontrol edin: $\frac{9}{10} \times \frac{2}{3} = \frac{18}{30} = \frac{3}{5}$.
+Eren birinci kesri ters çevirmiş. $\frac{3}{5}$'ü olduğu gibi tutmalı ve $\frac{2}{3}$'yi ters çevirmeli. Doğru cevap $\frac{3}{5} \times \frac{3}{2} = \frac{9}{10}$'dur. Kontrol edin: $\frac{9}{10} \times \frac{2}{3} = \frac{18}{30} = \frac{3}{5}$.
 :::
 
 ::: hint exr:fdiv-missing

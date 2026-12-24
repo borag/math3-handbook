@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın 5 madenî parası var ve her hafta 3 madenî para ekliyor. “5'ten başlayın ve 3 ekleyin” adım kuralı 5, 8, 11, 14, ... sayılarını verir. 100. haftanın terimini bulmak için adım kuralı 99 toplama ister. Bir formül ise bunu tek satırda verir.
+Canan'ın 5 madenî parası var ve her hafta 3 madenî para ekliyor. “5'ten başlayın ve 3 ekleyin” adım kuralı 5, 8, 11, 14, ... sayılarını verir. 100. haftanın terimini bulmak için adım kuralı 99 toplama ister. Bir formül ise bunu tek satırda verir.
 
 ## Formüller
 
-Bir $a_n$ terimini $n$ indisinden veren formüle **genel terim** formülü denir. Lan'ın madenî paraları için $a_n = 3n + 2$ olur. Her adım 3 ekler ve $3 \cdot 1 + 2 = 5$ ilk terimdir. Böylece önceki terimlere hiç ihtiyaç duymadan $a_{100} = 302$ bulunur.
+Bir $a_n$ terimini $n$ indisinden veren formüle **genel terim** formülü denir. Canan'ın madenî paraları için $a_n = 3n + 2$ olur. Her adım 3 ekler ve $3 \cdot 1 + 2 = 5$ ilk terimdir. Böylece önceki terimlere hiç ihtiyaç duymadan $a_{100} = 302$ bulunur.
 
 Bir formül, S8'in [[general-rule]] kavramıdır ve $n$ indisiyle yazılır. İşte bazı formüller ve ilk terimleri.
 

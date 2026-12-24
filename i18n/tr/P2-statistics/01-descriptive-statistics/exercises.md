@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:desc-apples {level=1}
-Lan aynı ağaçtan sekiz elmayı gram olarak tartıyor: 152, 160, 148, 171, 155, 163, 149, 158. Ortalamayı, ortancayı, $s^2$ örneklem varyansını, $s$ örneklem standart sapmasını, S13'teki kurala göre çeyrekleri ve çeyrekler açıklığını bulun.
+Canan aynı ağaçtan sekiz elmayı gram olarak tartıyor: 152, 160, 148, 171, 155, 163, 149, 158. Ortalamayı, ortancayı, $s^2$ örneklem varyansını, $s$ örneklem standart sapmasını, S13'teki kurala göre çeyrekleri ve çeyrekler açıklığını bulun.
 :::
 
 ::: exercise exr:desc-sleep-box {level=1}

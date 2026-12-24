@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in boyu 1.32 m, 132 cm ya da 1320 mm'dir. Birimi değiştirdiğimizde uzunluk aynı kalır ama sayı değişir. Bu kısımda sayının nasıl değiştiğini ve nedenini öğreneceksiniz.
+Eren'in boyu 1.32 m, 132 cm ya da 1320 mm'dir. Birimi değiştirdiğimizde uzunluk aynı kalır ama sayı değişir. Bu kısımda sayının nasıl değiştiğini ve nedenini öğreneceksiniz.
 
 ## Küçük birim, daha çok sayıda
 
@@ -33,11 +33,11 @@ Bir basamak tablosu. İlk satır 2.45 m'dir. İkinci satır 245 cm'dir. 100 ile 
 Tabloda nokta yerinden oynamaz. Rakamlar kayar. Bu, Bölüm 2'deki 10, 100 ya da 1000 ile çarpma kuralıdır.
 
 ::: example ex:metric-km (Okula yürüyüş)
-Lan okula 1.4 km yürüyor. Bu kaç metredir? Metre kilometreden küçüktür, bu yüzden çarparız: $1.4 \times 1000 = 1400$. Lan 1400 m yürür.
+Canan okula 1.4 km yürüyor. Bu kaç metredir? Metre kilometreden küçüktür, bu yüzden çarparız: $1.4 \times 1000 = 1400$. Canan 1400 m yürür.
 :::
 
 ::: example ex:metric-cm-to-m (Uzun atlama)
-Ben 285 cm atlıyor. Uzunluğu metre cinsinden yazın. Metre santimetreden büyüktür, bu yüzden böleriz: $285 \div 100 = 2.85$. Ben 2.85 m atlar.
+Eren 285 cm atlıyor. Uzunluğu metre cinsinden yazın. Metre santimetreden büyüktür, bu yüzden böleriz: $285 \div 100 = 2.85$. Eren 2.85 m atlar.
 :::
 
 ::: example ex:metric-mm-to-cm (Bir vida)
@@ -59,5 +59,5 @@ Kilometreyi santimetreye çevirmek için iki basamak aşağı inin: önce 1000 i
 ::: check chk:metric-convert
 1. Santimetre cinsinden yazın: 3 m, 0.75 m, 4.2 m.
 2. Metre cinsinden yazın: 600 cm, 2500 mm, 3.6 km.
-3. Ben, 45 mm'nin 450 cm olduğunu söylüyor. Haklı mı? Merdiveni kullanarak açıklayın.
+3. Eren, 45 mm'nin 450 cm olduğunu söylüyor. Haklı mı? Merdiveni kullanarak açıklayın.
 :::

@@ -90,7 +90,7 @@ McAlister, normal eğrinin çeyreklerine “higher quartile” ve “lower quart
 
 ## Konuşalım
 
-1. “Lan puanların %80'ini aldı” ile “Lan 80. yüzdelikte” arasındaki farkı bir arkadaşınıza açıklayın. İkisinin de farklı öğrenciler için doğru olduğu bir test uydurun.
+1. “Canan puanların %80'ini aldı” ile “Canan 80. yüzdelikte” arasındaki farkı bir arkadaşınıza açıklayın. İkisinin de farklı öğrenciler için doğru olduğu bir test uydurun.
 2. z puanının neden birimi yoktur? Bir sürat koşusuyla bir uzun atlamayı karşılaştırırken bu neden işe yarar?
 3. Bir gazete, bir şehirdeki öğrencilerin yarısının ortalamanın altında olduğunu yazıyor. Bu ne zaman doğrudur? Cevabınızda ortalama, ortanca ve z puanı sözcüklerini kullanın.
 4. Proje. En az 30 değerli gerçek bir liste bulun, örneğin sınıfınızın boyları ya da ücretsiz OpenIntro kitabındaki bir veri kümesi [@diez2019]. Ortalamayı, standart sapmayı, ortancayı ve çeyrekleri bulun. Listenin normale yakın olup olmadığına karar vermek için çeyrekler testini ve bir normal yüzdelik grafiğini kullanın.

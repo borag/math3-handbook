@@ -20,7 +20,7 @@ Boyalı dikdörtgenin her biri 7 küçük kareden oluşan 3 sütunu vardır, yan
 
 Bu, herhangi iki onda bir için geçerli bir kuraldır. Genişliğin onda biri ile yüksekliğin onda biri bir küçük kare verir, bu da yüzde birdir. Yani onda bir çarpı onda bir, yüzde birdir. Onda birleri onda birlerle çarptığınızda yüzde birler elde edersiniz.
 
-Şimdi @fig:dmul-opening içindeki tarha dönün. Her biri 4 küçük kareden oluşan 6 sütunu var. Buna göre Lan'ın bulduğu gibi $0.6 \times 0.4 = 0.24$ olur.
+Şimdi @fig:dmul-opening içindeki tarha dönün. Her biri 4 küçük kareden oluşan 6 sütunu var. Buna göre Canan'ın bulduğu gibi $0.6 \times 0.4 = 0.24$ olur.
 
 ## 1'den büyük bir sayı
 

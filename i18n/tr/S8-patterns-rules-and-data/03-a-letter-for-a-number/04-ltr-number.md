@@ -19,11 +19,11 @@ Ayakların kuralında herhangi bir harf kullanılabilir: $4t$, $4n$ ya da $4k$. 
 :::
 
 ::: pitfall pit:ltr-thing (Nesne olarak harf)
-Bir dükkânda bir kalem 3 tutuyor. Ben “$3p$” yazıyor ve bunu “3 kalem” diye okuyor. Ama bir kuralda $p$ bir sayı olmalıdır. $p$ kalem sayısıysa $3p$ ödenecek paradır: $p = 4$ kalem için $3p = 12$. Harfin hangi sayının yerine geçtiğini her zaman söyleyin: “$p$, kalem sayısıdır”.
+Bir dükkânda bir kalem 3 tutuyor. Eren “$3p$” yazıyor ve bunu “3 kalem” diye okuyor. Ama bir kuralda $p$ bir sayı olmalıdır. $p$ kalem sayısıysa $3p$ ödenecek paradır: $p = 4$ kalem için $3p = 12$. Harfin hangi sayının yerine geçtiğini her zaman söyleyin: “$p$, kalem sayısıdır”.
 :::
 
 ::: example ex:ltr-two-letters (Birlikte değişen iki sayı)
-@fig:ltr-legs içinde masa sayısı ile ayak sayısı birlikte değişir. Lan, masa sayısı için $t$, ayak sayısı için $L$ yazıyor. O zaman kural $L = 4t$ olur. $t = 6$ için $L = 24$.
+@fig:ltr-legs içinde masa sayısı ile ayak sayısı birlikte değişir. Canan, masa sayısı için $t$, ayak sayısı için $L$ yazıyor. O zaman kural $L = 4t$ olur. $t = 6$ için $L = 24$.
 :::
 
 ::: example ex:ltr-chairs (Masaların çevresindeki sandalyeler)
@@ -33,5 +33,5 @@ Kare masalar yan yana bir sıra hâlinde duruyor. Her masanın üst kenarında b
 ::: check chk:ltr-number
 1. Bir örümceğin 8 bacağı var. $s$ örümceğin bacakları için bir kural yazın. 7 örümceğin kaç bacağı var?
 2. Bir kutuda 6 yumurta var. $b$ kutu sayısıysa $6b$ neyi gösterir? $b = 5$ için hesaplayın.
-3. Ben “$5c$, 5 kedi demektir” yazıyor. Yanlışın ne olduğunu açıklayın ve $5c$'nin ne anlama gelebileceğini yazın.
+3. Eren “$5c$, 5 kedi demektir” yazıyor. Yanlışın ne olduğunu açıklayın ve $5c$'nin ne anlama gelebileceğini yazın.
 :::

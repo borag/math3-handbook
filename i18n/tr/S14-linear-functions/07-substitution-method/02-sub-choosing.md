@@ -47,7 +47,7 @@ Kontrol: $3 \times 2 + (-1) = 5$ ve $2 \times 2 - 3 \times (-1) = 4 + 3 = 7$. Ç
 :::
 
 ::: pitfall pit:sub-brackets (Unutulan parantezler)
-@ex:sub-choose örneğinde Lan parantez kullanmadan $2x - 3 \times 5 - 3x = 7$ yazıyor. $-x - 15 = 7$ ve $x = -22$ buluyor. Oysa $y$'nin yerine $5 - 3x$ ifadesinin tamamı geçer, bu yüzden $-3$ her iki terimle de çarpılır: $-3(5 - 3x) = -15 + 9x$. Yerine koyduğunuz ifadeyi her zaman parantez içinde yazın, sonra açın. Her iki denklemde yapılan kontrol hatayı bulur: $x = -22$ ve $y = 5 - 3 \times (-22) = 71$ ile $2 \times (-22) - 3 \times 71 = -257$ çıkar, 7 değil.
+@ex:sub-choose örneğinde Canan parantez kullanmadan $2x - 3 \times 5 - 3x = 7$ yazıyor. $-x - 15 = 7$ ve $x = -22$ buluyor. Oysa $y$'nin yerine $5 - 3x$ ifadesinin tamamı geçer, bu yüzden $-3$ her iki terimle de çarpılır: $-3(5 - 3x) = -15 + 9x$. Yerine koyduğunuz ifadeyi her zaman parantez içinde yazın, sonra açın. Her iki denklemde yapılan kontrol hatayı bulur: $x = -22$ ve $y = 5 - 3 \times (-22) = 71$ ile $2 \times (-22) - 3 \times 71 = -257$ çıkar, 7 değil.
 :::
 
 ## Katsayısı 1 olan bilinmeyen yoksa

@@ -45,7 +45,7 @@ Her basamak, sağındaki basamağın 10 katı değerindedir. Bu yüzden bir basa
 :::
 
 ::: pitfall pit:tens4-zero-inside (Yeni 0 sona yazılır)
-Ben $407 \times 10 = 4700$ yazıyor. Yeni 0'ı yanlış yere koydu ve 407'nin 0'ının yeri değişti. Her rakam bir basamak kayar, bu yüzden rakamların sırası aynı kalır: 4, 0, 7. Yeni 0 birler basamağına yazılır: 4070.
+Eren $407 \times 10 = 4700$ yazıyor. Yeni 0'ı yanlış yere koydu ve 407'nin 0'ının yeri değişti. Her rakam bir basamak kayar, bu yüzden rakamların sırası aynı kalır: 4, 0, 7. Yeni 0 birler basamağına yazılır: 4070.
 :::
 
 Baştaki soru artık kolay. 10'ar kalemlik 36 kutuda $36 \times 10 = 360$ kalem vardır.

@@ -65,11 +65,11 @@ Bir sınıfın bir dönemde 100 kitap okuma hedefi var. A sınıfı 160 kitap, B
 :::
 
 ::: exercise exr:pcent-cards {level=2}
-Lan, Üçlü takım oyunu için yeni sayılarla kartlar hazırlıyor. Her kesir için ondalık gösterim kartını ve yüzde kartını yazın. (a) $\frac{1}{20}$ (b) $\frac{9}{10}$ (c) $\frac{6}{25}$
+Canan, Üçlü takım oyunu için yeni sayılarla kartlar hazırlıyor. Her kesir için ondalık gösterim kartını ve yüzde kartını yazın. (a) $\frac{1}{20}$ (b) $\frac{9}{10}$ (c) $\frac{6}{25}$
 :::
 
 ::: exercise exr:pcent-flag {level=3}
-Ben, yüzlük bir kare üzerine kırmızı, mavi ve beyaz üç renkli bir bayrak çiziyor. Beyaz, bayrağın %40'ıdır. Kırmızı, mavinin iki katıdır. Bayrağın yüzde kaçı kırmızı, yüzde kaçı mavidir? Böyle bir bayrak çizin.
+Eren, yüzlük bir kare üzerine kırmızı, mavi ve beyaz üç renkli bir bayrak çiziyor. Beyaz, bayrağın %40'ıdır. Kırmızı, mavinin iki katıdır. Bayrağın yüzde kaçı kırmızı, yüzde kaçı mavidir? Böyle bir bayrak çizin.
 :::
 
 ::: exercise exr:pcent-three-months {level=3}
@@ -90,4 +90,4 @@ Bir şerit 8 eşit parçaya kesiliyor ve 3 parça boyanıyor. Boyalı kısım %4
 - Okul bahçesini bir yetişkine anlatın. Yüzlük bir kare üzerinde %35, %20 ve %45'i gösterin ve bunların neden toplamda %100 ettiğini söyleyin.
 - Evde ya da bir dükkânda üç yüzde bulun. Her biri için bütünü söyleyin: neyin yüzdesi?
 - Bir sınıf hedefin %130'unu toplayabilir, ama domatesler bahçenin %130'una sahip olamaz. Neden?
-- Lan, $\frac{1}{4}$'in %4 olduğunu söylüyor. Doğru cevabı görmesine nasıl yardım edersiniz?
+- Canan, $\frac{1}{4}$'in %4 olduğunu söylüyor. Doğru cevabı görmesine nasıl yardım edersiniz?

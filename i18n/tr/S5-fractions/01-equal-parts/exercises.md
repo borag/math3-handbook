@@ -55,7 +55,7 @@ Bir kâğıt şerit 24 cm uzunluğundadır. Her parça kaç cm uzunluğundadır?
 :::
 
 ::: exercise exr:parts-counters {level=2}
-Lan'ın 10 pulu var. 3'ü kırmızı, 5'i mavi, geri kalanı yeşil. Pulların kesir olarak ne kadarı kırmızıdır? Ne kadarı mavidir? Ne kadarı yeşildir?
+Canan'ın 10 pulu var. 3'ü kırmızı, 5'i mavi, geri kalanı yeşil. Pulların kesir olarak ne kadarı kırmızıdır? Ne kadarı mavidir? Ne kadarı yeşildir?
 :::
 
 ::: exercise exr:parts-fold-square {level=2}
@@ -67,11 +67,11 @@ Bir saatte 60 dakika vardır. (a) yarım saatte (b) bir saatin dörtte birinde (
 :::
 
 ::: exercise exr:parts-lan-says {level=3}
-Ben bir sandviçi 2 parçaya keser ve “Şimdi iki yarımım var” der. Lan “Her zaman değil” der. Hangisi haklıdır? Cevabınızı göstermek için bir resim çizin.
+Eren bir sandviçi 2 parçaya keser ve “Şimdi iki yarımım var” der. Canan “Her zaman değil” der. Hangisi haklıdır? Cevabınızı göstermek için bir resim çizin.
 :::
 
 ::: exercise exr:parts-kim-ben-pizza {level=3}
-Kim bir pizzanın $\frac{1}{4}$'ini yer. Ben başka bir pizzanın $\frac{1}{2}$'ini yer. Kim “Yine de Ben'den daha fazla yemiş olabilirim” der. Kim haklı olabilir mi? Bir çizimle açıklayın.
+Kim bir pizzanın $\frac{1}{4}$'ini yer. Eren başka bir pizzanın $\frac{1}{2}$'ini yer. Kim “Yine de Eren'den daha fazla yemiş olabilirim” der. Kim haklı olabilir mi? Bir çizimle açıklayın.
 :::
 
 ::: exercise exr:parts-draw-quarter {level=3}
@@ -88,7 +88,7 @@ $\frac{3}{1}$ ne anlama gelir? Payın ve paydanın anlamını kullanın. Bir res
 
 ## Konuşalım
 
-- Bölümün başındaki Ben'in ince kek diliminin neden dörtte bir olmadığını bir yetişkine anlatın.
+- Bölümün başındaki Eren'in ince kek diliminin neden dörtte bir olmadığını bir yetişkine anlatın.
 - Bir yetişkine sorun: “Bir kekin altıda biri mi, sekizde biri mi daha fazladır?” Sekizde bir derse ona @fig:parts-unit-strips içindeki resmi gösterin.
 - Evde ya da dışarıda kesirler bulun: bir pizzanın dilimleri, bir çikolatanın kareleri, saat kadranında çeyrek saat. Her seferinde bütünün ne olduğunu söyleyin.
 - Bir şeyin yarısı her zaman aynı miktar mıdır? İki pizzanın yarımları üzerine konuşun.

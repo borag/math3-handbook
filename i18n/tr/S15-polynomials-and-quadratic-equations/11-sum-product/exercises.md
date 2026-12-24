@@ -69,7 +69,7 @@ Denklemi çözmeden, denklemin iki pozitif kökü mü, iki negatif kökü mü, i
 :::
 
 ::: exercise exr:vieta-error {level=2}
-Lan, $3x^2 - 10x + 3 = 0$ denklemini çözdü ve kökleri $3$ ile $\frac13$ yazdı. Minh, $x^2 + 4x - 21 = 0$ denklemini çözdü ve kökleri $7$ ile $-3$ yazdı. Her iki cevabı da Vieta formülleriyle kontrol edin ve yanlış olanı düzeltin.
+Canan, $3x^2 - 10x + 3 = 0$ denklemini çözdü ve kökleri $3$ ile $\frac13$ yazdı. Minh, $x^2 + 4x - 21 = 0$ denklemini çözdü ve kökleri $7$ ile $-3$ yazdı. Her iki cevabı da Vieta formülleriyle kontrol edin ve yanlış olanı düzeltin.
 :::
 
 ::: exercise exr:vieta-parameter-root {level=2}

@@ -23,11 +23,11 @@ Girdinin adını yatay çizginin altına yazın, örneğin “kare sayısı”. 
 :::
 
 ::: pitfall pit:drw-swap (Girdi yatay çizgiye yazılır)
-Ben, “3 kare, 10 çubuk” sütununu $(10, 3)$ noktasına çizer. Girdi birinci koordinattır, bu yüzden yatay gider. Çıktı yukarı doğru gider. Nokta $(3, 10)$'dur.
+Eren, “3 kare, 10 çubuk” sütununu $(10, 3)$ noktasına çizer. Girdi birinci koordinattır, bu yüzden yatay gider. Çıktı yukarı doğru gider. Nokta $(3, 10)$'dur.
 :::
 
 ::: pitfall pit:drw-uneven (Eşit olmayan aralıklar)
-Lan, düşey çizgiye eşit aralıklarla 0, 2, 4, 10, 16 yazar. O zaman bir kare bir yerde 2 çubuğu, başka bir yerde 6 çubuğu gösterir ve resim yanlış olur. Bir ölçeğin bütün aralıkları aynı sayıyı göstermelidir.
+Canan, düşey çizgiye eşit aralıklarla 0, 2, 4, 10, 16 yazar. O zaman bir kare bir yerde 2 çubuğu, başka bir yerde 6 çubuğu gösterir ve resim yanlış olur. Bir ölçeğin bütün aralıkları aynı sayıyı göstermelidir.
 :::
 
 ::: check chk:drw-table-to-points

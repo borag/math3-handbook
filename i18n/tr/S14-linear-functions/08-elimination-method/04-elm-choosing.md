@@ -28,7 +28,7 @@ Aynı biçimde, $bx + ay = \frac{(a + b)s - (a - b)t}{2} = \frac{(c + d) - (c - 
 ## Hikâyeler
 
 ::: example ex:elm-shop (Defterler ve kalemler)
-Lan üç defter ve iki kalem için 26 öder. Bao iki defter ve beş kalem için 32 öder. Bir defterin ve bir kalemin fiyatını bulun.
+Canan üç defter ve iki kalem için 26 öder. Bao iki defter ve beş kalem için 32 öder. Bir defterin ve bir kalemin fiyatını bulun.
 
 Adım 1. Bir defter $n$, bir kalem $p$ tutsun. O zaman $3n + 2p = 26$ ve $2n + 5p = 32$. Hiçbir katsayı 1 olmadığı için yok etmeyi kullanırız. Birinci denklemi 2 ile, ikinci denklemi 3 ile çarpın: $6n + 4p = 52$ ve $6n + 15p = 96$.
 

@@ -16,8 +16,8 @@ Bir toplamı ya da bir farkı tahmin etmek için her ondalık gösterimi, Bölü
 $3.67 + 2.85$ işlemini tahmin edin. 3.67 sayısı 4'e, 2.85 sayısı 3'e yakındır. Bu yüzden toplam $4 + 3 = 7$'ye yakındır. Kesin toplam 6.52'dir ve 7'ye yakındır. 5.52 ya da 65.2 gibi bir cevap 7'den uzak olurdu, bu yüzden yanlış olurdu.
 :::
 
-::: example ex:dadd-estimate-ribbon (Ben'in kurdelesi yeniden)
-Bölümün başındaki hikâyede Ben, $1.45 + 0.8 = 1.53$ buldu. Tahmin $1 + 1 = 2$'dir, çünkü 1.45 sayısı 1'e, 0.8 sayısı da 1'e yakındır. 1.53 cevabı 2'den çok uzaktır. Kesin toplam olan 2.25, 2'ye yakındır.
+::: example ex:dadd-estimate-ribbon (Eren'in kurdelesi yeniden)
+Bölümün başındaki hikâyede Eren, $1.45 + 0.8 = 1.53$ buldu. Tahmin $1 + 1 = 2$'dir, çünkü 1.45 sayısı 1'e, 0.8 sayısı da 1'e yakındır. 1.53 cevabı 2'den çok uzaktır. Kesin toplam olan 2.25, 2'ye yakındır.
 :::
 
 Bir tahmin size kesin cevabı söylemez. Cevabın yaklaşık ne kadar büyük olduğunu söyler. Cevabınızla tahmininiz birbirinden uzaksa işi yeniden yapın.
@@ -26,23 +26,23 @@ Bir tahmin size kesin cevabı söylemez. Cevabın yaklaşık ne kadar büyük ol
 
 S2 ve S5'teki şerit modeli ondalık gösterimlerle de işe yarar. Şeridi çizin, bildiğiniz sayıları yazın ve bulmak istediğiniz sayıyı bir soru işaretiyle gösterin.
 
-Kim uzun atlamada 2.85 m atlıyor. Ben, Kim'den 0.4 m daha az atlıyor. Ben kaç metre atlıyor? @fig:dadd-jumps içindeki resme bakın. Ben'in şeridi, Kim'in şeridinden 0.4 m'lik bir parça kesilerek elde edilir.
+Kim uzun atlamada 2.85 m atlıyor. Eren, Kim'den 0.4 m daha az atlıyor. Eren kaç metre atlıyor? @fig:dadd-jumps içindeki resme bakın. Eren'in şeridi, Kim'in şeridinden 0.4 m'lik bir parça kesilerek elde edilir.
 
 ::: figure fig:dadd-jumps {fig=s6-dadd-jumps width=0.8}
-İki şerit. Kim'in şeridi 2.85 m uzunluğundadır. Ben'in şeridi, taralı 0.4 m'lik bir parça kadar daha kısadır. Ben'in şeridinde bir soru işareti var.
+İki şerit. Kim'in şeridi 2.85 m uzunluğundadır. Eren'in şeridi, taralı 0.4 m'lik bir parça kadar daha kısadır. Eren'in şeridinde bir soru işareti var.
 :::
 
 ::: example ex:dadd-long-jump (Uzun atlama)
-Şerit modeli bir çıkarma işlemi gösterir. Ben $2.85 - 0.4 = 2.85 - 0.40 = 2.45$ m atlar. Tahmin: $3 - 0.5 = 2.5$ ve bu, 2.45'e yakındır. Kontrol: $2.45 + 0.4 = 2.85$.
+Şerit modeli bir çıkarma işlemi gösterir. Eren $2.85 - 0.4 = 2.85 - 0.40 = 2.45$ m atlar. Tahmin: $3 - 0.5 = 2.5$ ve bu, 2.45'e yakındır. Kontrol: $2.45 + 0.4 = 2.85$.
 :::
 
 ::: example ex:dadd-two-steps (İki adımlı bir hikâye)
-Bir torba pirincin kütlesi 2.5 kg. Lan'ın annesi pazartesi 0.75 kg, salı 1.2 kg kullanıyor. Ne kadar pirinç kaldı? Önce kullandıklarını toplayın: $0.75 + 1.20 = 1.95$ kg. Sonra çıkarın: $2.50 - 1.95 = 0.55$ kg. Kontrol: $0.55 + 1.95 = 2.50$. Geriye 0.55 kg pirinç kaldı.
+Bir torba pirincin kütlesi 2.5 kg. Canan'ın annesi pazartesi 0.75 kg, salı 1.2 kg kullanıyor. Ne kadar pirinç kaldı? Önce kullandıklarını toplayın: $0.75 + 1.20 = 1.95$ kg. Sonra çıkarın: $2.50 - 1.95 = 0.55$ kg. Kontrol: $0.55 + 1.95 = 2.50$. Geriye 0.55 kg pirinç kaldı.
 :::
 
 ::: check chk:dadd-estimate
 1. $5.8 + 3.15$ işlemini tahmin edin, sonra kesin toplamı bulun.
-2. Ben, $12.6 - 4.85 = 77.5$ olduğunu söylüyor. Onun yanlış olduğunu bir tahminle gösterin.
+2. Eren, $12.6 - 4.85 = 77.5$ olduğunu söylüyor. Onun yanlış olduğunu bir tahminle gösterin.
 3. Bir bitki 0.35 m boyunda. Bir ayda 0.18 m uzuyor. Şimdi boyu kaç metre? Bir şerit modeli çizin.
 :::
 

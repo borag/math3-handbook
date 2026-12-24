@@ -10,7 +10,7 @@ Ondalık gösterimleri çıkarmak için toplamadakiyle aynı planı kullanırız
 
 ## Bir bütünden çıkarmak
 
-Lan'ın 1 m kurdelesi var. Bir fiyonk için 0.37 m kesiyor. Geriye ne kadar kalır? @fig:dadd-one-minus içindeki resme bakın. Bütün kare 1 m'dir. İlk 37 hücre taralıdır: bu, Lan'ın kestiği parçadır.
+Canan'ın 1 m kurdelesi var. Bir fiyonk için 0.37 m kesiyor. Geriye ne kadar kalır? @fig:dadd-one-minus içindeki resme bakın. Bütün kare 1 m'dir. İlk 37 hücre taralıdır: bu, Canan'ın kestiği parçadır.
 
 ::: figure fig:dadd-one-minus {fig=s6-dadd-one-minus width=0.4}
 Bir yüzlük kare. İlk 37 hücre, yani 3 sütun ve 7 hücre taralıdır. Öbür 63 hücre boyalıdır.

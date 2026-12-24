@@ -63,7 +63,7 @@ Yeni kutunun boyutları $2l$, $2w$ ve $2h$'dir. Hacmi $2l \times 2w \times 2h = 
 @fig:cubv-base-height içindeki kutu $5 \times 4 \times 3 = 60\ \text{cm}^3$ eder. Ayrıtları iki katına çıkarılmış bir kutu $10 \times 8 \times 6 = 480\ \text{cm}^3$ eder ve $480 = 8 \times 60$'tır. Yalnızca yüksekliği iki katına çıkarırsanız hacim $5 \times 4 \times 6 = 120\ \text{cm}^3$ olur, yani yalnızca 2 katına çıkar.
 
 ::: pitfall pit:cubv-double-twice (Ayrıtlar iki katı, hacim iki katı değil)
-Lan, ayrıtları iki katına çıkarılmış bir kutunun iki katı kadar şey aldığını düşünüyor. Oysa 8 katı kadar alır. 2 cm'lik bir küp, 1 cm'lik 2 küp değildir. 1 cm'lik 8 küptür.
+Canan, ayrıtları iki katına çıkarılmış bir kutunun iki katı kadar şey aldığını düşünüyor. Oysa 8 katı kadar alır. 2 cm'lik bir küp, 1 cm'lik 2 küp değildir. 1 cm'lik 8 küptür.
 :::
 
 ::: check chk:cubv-solids

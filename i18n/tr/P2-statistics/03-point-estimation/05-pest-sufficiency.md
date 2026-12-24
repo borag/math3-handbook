@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan bir madenî parayı 5 kez atar ve 0, 1, 0, 0, 1 dizisini kaydeder. Burada 1 turayı gösterir. Sonuçların sırası ona $p$ hakkında bir şey söyler mi, yoksa tura sayısı yeterli midir? Dizinin olasılığı $p^2(1 - p)^3$'tür. İki turalı $\binom52 = 10$ dizinin her birinin olasılığı aynıdır ve @fig:pest-sufficiency içindeki resim hepsini gösterir. Yani iki tura geldiği bilindiğinde, $p$ ne olursa olsun, 10 dizinin her birinin koşullu olasılığı şudur:
+Canan bir madenî parayı 5 kez atar ve 0, 1, 0, 0, 1 dizisini kaydeder. Burada 1 turayı gösterir. Sonuçların sırası ona $p$ hakkında bir şey söyler mi, yoksa tura sayısı yeterli midir? Dizinin olasılığı $p^2(1 - p)^3$'tür. İki turalı $\binom52 = 10$ dizinin her birinin olasılığı aynıdır ve @fig:pest-sufficiency içindeki resim hepsini gösterir. Yani iki tura geldiği bilindiğinde, $p$ ne olursa olsun, 10 dizinin her birinin koşullu olasılığı şudur:
 $$ \frac{p^2 (1 - p)^3}{10 \, p^2 (1 - p)^3} = \frac{1}{10} , $$
-Lan sayıyı bildiği anda sıra, dağılımı bilinen saf bir rastlantıdır. $p$ hakkında bilgi taşıyamaz.
+Canan sayıyı bildiği anda sıra, dağılımı bilinen saf bir rastlantıdır. $p$ hakkında bilgi taşıyamaz.
 
 ::: figure fig:pest-sufficiency {fig=p2-pest-sufficiency width=0.75}
 Toplamı 2 olan beş Bernoulli denemesinin on dizisi. Dolu bir kare 1'dir. Her dizinin olasılığı $p^2(1 - p)^3$'tür, bu yüzden toplam verildiğinde on dizi her $p$ için eşit olasıdır.

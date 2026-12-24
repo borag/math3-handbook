@@ -55,7 +55,7 @@ Altı çocuk birer elini kaldırıyor. Kaç parmak gösterdiklerini beşer ritmi
 :::
 
 ::: exercise exr:closer-estimate {level=2}
-Bir kavanozda bir miktar bilye var. Ben 30 bilye tahmin ediyor, Lan ise 80 bilye tahmin ediyor. Bilyeleri sayıyorlar ve 42 buluyorlar. Kimin tahmini sayıma daha yakın?
+Bir kavanozda bir miktar bilye var. Eren 30 bilye tahmin ediyor, Canan ise 80 bilye tahmin ediyor. Bilyeleri sayıyorlar ve 42 buluyorlar. Kimin tahmini sayıma daha yakın?
 :::
 
 ::: exercise exr:chart-path {level=3}

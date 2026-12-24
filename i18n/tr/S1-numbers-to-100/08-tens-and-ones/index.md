@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in bir yığın çubuğu var. Kaç çubuk var? @fig:sticks-opening içindeki (a) resmine bakın. Çubukları saymak zordur ve bir çubuğu iki kez saymak kolaydır.
+Eren'in bir yığın çubuğu var. Kaç çubuk var? @fig:sticks-opening içindeki (a) resmine bakın. Çubukları saymak zordur ve bir çubuğu iki kez saymak kolaydır.
 
 ::: figure fig:sticks-opening {fig=s1-sticks-opening width=0.90}
 (a) Bir yığın çubuk. (b) Aynı çubuklar: onluk desteler ve birkaç çubuk daha.
 :::
 
-Ben on çubuktan desteler yapar ve her destenin çevresine bir lastik takar. 3 deste elde eder ve @fig:sticks-opening (b) içindeki gibi 4 çubuk artar. Şimdi saymak kolaydır: on, yirmi, otuz ve dört daha, otuz dört. Bu bölümde büyük grupları onar onar sayacağız ve bir sayının iki rakamının onlukları ve birlikleri nasıl gösterdiğini göreceğiz.
+Eren on çubuktan desteler yapar ve her destenin çevresine bir lastik takar. 3 deste elde eder ve @fig:sticks-opening (b) içindeki gibi 4 çubuk artar. Şimdi saymak kolaydır: on, yirmi, otuz ve dört daha, otuz dört. Bu bölümde büyük grupları onar onar sayacağız ve bir sayının iki rakamının onlukları ve birlikleri nasıl gösterdiğini göreceğiz.
 
 ## Hedefler
 

@@ -12,7 +12,7 @@ Kim'in bir partisi var. Babası aynı büyüklükte iki pizza alıyor ve her piz
 Aynı büyüklükte iki pizza, her biri 4 eşit dilimde. Birinci pizzanın bütün dilimleri ve ikinci pizzanın 3 dilimi yendi.
 :::
 
-Kim dilimleri sayıyor. “Her dilim dörtte bir. 7 dilim yedik, yani yedi tane dörtte bir yedik: $\frac{7}{4}$.” Ben kutulara bakıyor. “Bir kutu boş, öbür kutuda 1 dilim kalmış. Bir bütün pizza ve öbürünün dörtte üçünü yedik.” Lan şöyle diyor: “İkiniz de haklısınız. Aynı miktara iki ad verdiniz.”
+Kim dilimleri sayıyor. “Her dilim dörtte bir. 7 dilim yedik, yani yedi tane dörtte bir yedik: $\frac{7}{4}$.” Eren kutulara bakıyor. “Bir kutu boş, öbür kutuda 1 dilim kalmış. Bir bütün pizza ve öbürünün dörtte üçünü yedik.” Canan şöyle diyor: “İkiniz de haklısınız. Aynı miktara iki ad verdiniz.”
 
 Bu bölümde $\frac{7}{4}$ gibi, bir bütünden fazla olan kesirlerle tanışacaksınız. Onları ikinci bir biçimde, bir doğal sayı ve bir kesir olarak yazmayı öğreneceksiniz: $1\frac{3}{4}$. Bir adından ötekine geçmeyi, ikisini de sayı doğrusuna yerleştirmeyi, onları toplamayı ve çıkarmayı öğreneceksiniz.
 

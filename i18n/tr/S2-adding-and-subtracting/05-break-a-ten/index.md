@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın 52 çubuğu var: 5 onluk deste ve 2 tek çubuk. @fig:break-opening (a) içindeki resme bakın. Kim bir oyun için 17 çubuk istiyor. Lan, onluk için bir deste verebilir. Ama yalnızca 2 tek çubuğu var ve Kim'in 7 çubuğa daha ihtiyacı var.
+Canan'ın 52 çubuğu var: 5 onluk deste ve 2 tek çubuk. @fig:break-opening (a) içindeki resme bakın. Kim bir oyun için 17 çubuk istiyor. Canan, onluk için bir deste verebilir. Ama yalnızca 2 tek çubuğu var ve Kim'in 7 çubuğa daha ihtiyacı var.
 
 ::: figure fig:break-opening {fig=s2-break-opening width=1}
-(a) 52 çubuk: 5 onluk deste ve 2 tek çubuk. (b) Lan bir desteyi açar. Şimdi 4 destesi ve 12 tek çubuğu var (yeni tek çubuklar beyazdır).
+(a) 52 çubuk: 5 onluk deste ve 2 tek çubuk. (b) Canan bir desteyi açar. Şimdi 4 destesi ve 12 tek çubuğu var (yeni tek çubuklar beyazdır).
 :::
 
-Lan, @fig:break-opening (b) içindeki gibi bir destenin lastiğini çıkarır. Şimdi 4 destesi ve 12 tek çubuğu var. Hâlâ 52 çubuğu var. Artık Kim'e 1 deste ve 7 tek çubuk verebilir. 3 deste ve 5 tek çubuk, yani 35 çubuk kendisinde kalır. Bu bölümde bu yolla çıkarmayı öğreneceksiniz: birlikler yetmediğinde bir onluk bozarsınız.
+Canan, @fig:break-opening (b) içindeki gibi bir destenin lastiğini çıkarır. Şimdi 4 destesi ve 12 tek çubuğu var. Hâlâ 52 çubuğu var. Artık Kim'e 1 deste ve 7 tek çubuk verebilir. 3 deste ve 5 tek çubuk, yani 35 çubuk kendisinde kalır. Bu bölümde bu yolla çıkarmayı öğreneceksiniz: birlikler yetmediğinde bir onluk bozarsınız.
 
 ## Hedefler
 

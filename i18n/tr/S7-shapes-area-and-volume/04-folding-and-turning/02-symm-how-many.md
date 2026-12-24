@@ -19,7 +19,7 @@ Bir dikdörtgenin, bir [[square|karenin]], bir eşkenar üçgenin, bir ikizkenar
 Karenin hem dikdörtgenin iki doğrusu hem de iki doğrusu daha vardır: köşeden köşeye giden katlar. Bir eşkenar üçgenin üç doğrusu vardır. Her biri bir köşeden karşısındaki kenarın ortasına gider. Bir ikizkenar üçgenin yalnız bir doğrusu vardır, iki eşit kenarının arasındadır. Bir çeşitkenar üçgenin simetri doğrusu yoktur. Üç kenarının üç ayrı uzunluğu vardır, bu yüzden hiçbir kat bir kenarı aynı uzunlukta bir kenarın üzerine getiremez.
 
 ::: pitfall pit:symm-diagonal (Bir dikdörtgenin köşegeni)
-Lan şöyle diyor: “Köşeden köşeye giden doğru dikdörtgeni aynı büyüklükte iki üçgene ayırır. O hâlde bu bir simetri doğrusudur.” Dikdörtgeni bu doğru boyunca katlayın ve @fig:symm-rect-diagonal içindeki resme bakın. B köşesi dikdörtgenin dışında kalan $B'$ noktasına düşer. İki üçgenin büyüklüğü ve biçimi aynıdır ama kat birini ötekinin üzerine getirmez. Demek ki bu doğru bir simetri doğrusu değildir. Kare olmayan bir dikdörtgenin yalnızca iki simetri doğrusu vardır.
+Canan şöyle diyor: “Köşeden köşeye giden doğru dikdörtgeni aynı büyüklükte iki üçgene ayırır. O hâlde bu bir simetri doğrusudur.” Dikdörtgeni bu doğru boyunca katlayın ve @fig:symm-rect-diagonal içindeki resme bakın. B köşesi dikdörtgenin dışında kalan $B'$ noktasına düşer. İki üçgenin büyüklüğü ve biçimi aynıdır ama kat birini ötekinin üzerine getirmez. Demek ki bu doğru bir simetri doğrusu değildir. Kare olmayan bir dikdörtgenin yalnızca iki simetri doğrusu vardır.
 :::
 
 ::: figure fig:symm-rect-diagonal {fig=s7-symm-rect-diagonal width=0.45}

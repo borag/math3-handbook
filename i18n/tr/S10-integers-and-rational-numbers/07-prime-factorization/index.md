@@ -6,10 +6,10 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: ""
 ---
 
-Ana ve Ben 360 sayısını ayrı ayrı daha küçük çarpanlara ayırır. Ana $360 = 36 \times 10$ ile başlar. Ben $360 = 8 \times 45$ ile başlar. Hiçbir çarpan daha fazla ayrılamayana kadar her çarpanı iki daha küçük çarpana ayırmaya devam ederler. Çizdikleri iki resim, @fig:prm-opening içindeki gibi, birbirinden farklı görünür. Ama iki resmin de uçlarında aynı sayılar vardır: üç tane 2, iki tane 3 ve bir tane 5. Bu bir tesadüf mü? Üçüncü bir kişi, üçüncü bir ayırma yoluyla yine aynı sayıları bulur mu?
+Ana ve Eren 360 sayısını ayrı ayrı daha küçük çarpanlara ayırır. Ana $360 = 36 \times 10$ ile başlar. Eren $360 = 8 \times 45$ ile başlar. Hiçbir çarpan daha fazla ayrılamayana kadar her çarpanı iki daha küçük çarpana ayırmaya devam ederler. Çizdikleri iki resim, @fig:prm-opening içindeki gibi, birbirinden farklı görünür. Ama iki resmin de uçlarında aynı sayılar vardır: üç tane 2, iki tane 3 ve bir tane 5. Bu bir tesadüf mü? Üçüncü bir kişi, üçüncü bir ayırma yoluyla yine aynı sayıları bulur mu?
 
 ::: figure fig:prm-opening {fig=s10-prm-opening width=0.9}
-360'ı ayırmanın iki yolu. Ana'nın ağacı $36 \times 10$ ile, Ben'in ağacı $8 \times 45$ ile başlar. İkisi de 2, 2, 2, 3, 3 ve 5 asal sayılarıyla biter.
+360'ı ayırmanın iki yolu. Ana'nın ağacı $36 \times 10$ ile, Eren'in ağacı $8 \times 45$ ile başlar. İkisi de 2, 2, 2, 3, 3 ve 5 asal sayılarıyla biter.
 :::
 
 Cevap evettir ve bu, doğal sayıların en önemli özelliklerinden biridir. 1'den büyük her doğal sayı, asal sayıların çarpımı olarak yalnızca bir biçimde yazılabilir. Atomlar maddenin yapı taşları olduğu gibi, asal sayılar da doğal sayıların yapı taşlarıdır. Bu bölüm asal sayıları hatırlatır, bir sayının asal çarpanlarına nasıl ayrılacağını gösterir, sonucun neden her zaman aynı olduğunu açıklar ve bu sonucu bir sayının bütün bölenlerini bulmak için kullanır.

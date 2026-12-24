@@ -33,7 +33,7 @@ Bu kontrol, kitabın dönüm noktasını sınar. Eş olasılıklı çıktılarda
 12. Bir torbada 3 kırmızı ve 2 mavi top var. Geri koymadan, birbiri ardından iki top çekiyorsunuz. Bir ağaç şeması çizin ve iki topun da kırmızı olma olasılığını ve iki topun farklı renkte olma olasılığını bulun.
 13. Üç madenî para atıyorsunuz. Tam olarak iki tura gelme olasılığını bulun. Bir sınıf deneyinde üç madenî para 80 kez atılıyor ve tam olarak iki tura 33 kez geliyor. Deney cevabınızla uyuşuyor mu?
 14. Bir oyunda bir zar atıyorsunuz. Altı gelirse 12 madenî para kazanıyorsunuz, aksi hâlde hiçbir şey kazanmıyorsunuz. Kazancın beklenen değerini bulun. Oyunu oynamak 3 madenî paraya mal oluyorsa oyun adil midir? Uzun vadede ne olur?
-15. Ana ve Ben iki madenî para atıyor. İki para aynı yüzü gösterirse Ana, farklı yüzü gösterirse Ben kazanıyor. Oyun adil midir? Ben art arda beş oyun kaybetti ve şimdi kazanma olasılığının daha yüksek olduğunu söylüyor. Haklı mıdır?
+15. Ana ve Eren iki madenî para atıyor. İki para aynı yüzü gösterirse Ana, farklı yüzü gösterirse Eren kazanıyor. Oyun adil midir? Eren art arda beş oyun kaybetti ve şimdi kazanma olasılığının daha yüksek olduğunu söylüyor. Haklı mıdır?
 
 ## Nereden başlamalı
 

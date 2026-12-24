@@ -6,15 +6,15 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben ile Lan parkta uzun atlama yarışması yapıyor. Kim yere bir şerit metre seriyor. Şerit 2 m uzunluğunda. Her metrede uzun bir çizgi ve uzun çizgilerin arasında dokuz kısa çizgi var. Önce Ben atlıyor. Sonra Lan atlıyor. @fig:tenth-opening içindeki resme bakın.
+Eren ile Canan parkta uzun atlama yarışması yapıyor. Kim yere bir şerit metre seriyor. Şerit 2 m uzunluğunda. Her metrede uzun bir çizgi ve uzun çizgilerin arasında dokuz kısa çizgi var. Önce Eren atlıyor. Sonra Canan atlıyor. @fig:tenth-opening içindeki resme bakın.
 
 ::: figure fig:tenth-opening {fig=s6-tenth-opening width=0.95}
-0 ile 2 m arasında bir şerit. Her metre, kısa çizgilerle 10 eşit parçaya bölünmüş. Ben'in atlayışı 1 m'den sonraki üçüncü kısa çizgide bitiyor. Lan'ın atlayışı 1 m'den sonraki ikinci ve üçüncü kısa çizgilerin arasında bitiyor.
+0 ile 2 m arasında bir şerit. Her metre, kısa çizgilerle 10 eşit parçaya bölünmüş. Eren'in atlayışı 1 m'den sonraki üçüncü kısa çizgide bitiyor. Canan'ın atlayışı 1 m'den sonraki ikinci ve üçüncü kısa çizgilerin arasında bitiyor.
 :::
 
-“Atlayışım 1 m ve 3 kısa çizgi,” diyor Ben. Kim düşünüyor. “Her metrede 10 eşit parça var, bu yüzden her kısa çizgi $\frac{1}{10}$ m. Senin atlayışın $1\frac{3}{10}$ m.” Ben gülümsüyor. “Bir atlayış için uzun bir ad.”
+“Atlayışım 1 m ve 3 kısa çizgi,” diyor Eren. Kim düşünüyor. “Her metrede 10 eşit parça var, bu yüzden her kısa çizgi $\frac{1}{10}$ m. Senin atlayışın $1\frac{3}{10}$ m.” Eren gülümsüyor. “Bir atlayış için uzun bir ad.”
 
-Lan'ın atlayışı daha zor. İki çizginin arasında bitiyor, yani $1\frac{2}{10}$ m ve bir onda birin bir parçası kadar. Lan atlayışına nasıl ad verebilir? Bu bölümde $1\frac{3}{10}$ sayısını yazmanın kısa bir yolunu öğreneceksiniz: 1.3 yazarız. Ayrıca bir onda biri yeniden 10 eşit parçaya bölmeyi öğreneceksiniz. Böylece Lan da atlayışına ad verebilir.
+Canan'ın atlayışı daha zor. İki çizginin arasında bitiyor, yani $1\frac{2}{10}$ m ve bir onda birin bir parçası kadar. Canan atlayışına nasıl ad verebilir? Bu bölümde $1\frac{3}{10}$ sayısını yazmanın kısa bir yolunu öğreneceksiniz: 1.3 yazarız. Ayrıca bir onda biri yeniden 10 eşit parçaya bölmeyi öğreneceksiniz. Böylece Canan da atlayışına ad verebilir.
 
 ## Hedefler
 

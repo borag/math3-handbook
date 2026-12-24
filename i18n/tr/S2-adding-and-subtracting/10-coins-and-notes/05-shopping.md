@@ -29,11 +29,11 @@ Her şey kendi fiyatı kadar tutar, bu yüzden hepsi birlikte fiyatların toplam
 :::
 
 ::: example ex:money-estimate (Önce tahmin edin)
-Ben'in 100'ü var. Uçurtmayı ve şapkayı alabilir mi? Önce tahmin edin: 75, 80'e yakın, 29 da 30'a yakın, yani toplam 110'a yakın. Bu, 100'den fazla. Sonra tam olarak toplayın: $75 + 29 = 104$. Bu, 100'den fazla, yani Ben ikisini birden alamaz. Ben'e $104 - 100 = 4$ daha gerekiyor.
+Eren'in 100'ü var. Uçurtmayı ve şapkayı alabilir mi? Önce tahmin edin: 75, 80'e yakın, 29 da 30'a yakın, yani toplam 110'a yakın. Bu, 100'den fazla. Sonra tam olarak toplayın: $75 + 29 = 104$. Bu, 100'den fazla, yani Eren ikisini birden alamaz. Eren'e $104 - 100 = 4$ daha gerekiyor.
 :::
 
 ::: pitfall pit:money-enough-each (Her fiyat daha az ama toplam daha fazla)
-Lan'ın 70'i var. Şöyle diyor: “Top 46, şapka 29. Her biri 70'ten az, o hâlde ikisini de alabilirim.” Lan yanılıyor: $46 + 29 = 75$ ve bu, 70'ten fazla. Önce fiyatları toplayın, sonra paranızla karşılaştırın.
+Canan'ın 70'i var. Şöyle diyor: “Top 46, şapka 29. Her biri 70'ten az, o hâlde ikisini de alabilirim.” Canan yanılıyor: $46 + 29 = 75$ ve bu, 70'ten fazla. Önce fiyatları toplayın, sonra paranızla karşılaştırın.
 :::
 
 ## Oyun: Dükkân
@@ -46,6 +46,6 @@ Dükkân oyunu. Fiyat 23. Alıcı 50 öder. Para üstü 20, 5 ve 2'dir, bunlar 2
 
 ::: check chk:money-shop
 1. @fig:money-shop içindeki fiyatları kullanın. Kitap ve şapka birlikte ne kadar tutar?
-2. Ben'in 80'i var. Topu ve şapkayı alabilir mi? Geriye ne kadar kalır ya da daha ne kadar paraya ihtiyacı var?
-3. Lan uçurtmayı 100'lük bir kâğıt parayla alıyor. Para üstü ne kadardır?
+2. Eren'in 80'i var. Topu ve şapkayı alabilir mi? Geriye ne kadar kalır ya da daha ne kadar paraya ihtiyacı var?
+3. Canan uçurtmayı 100'lük bir kâğıt parayla alıyor. Para üstü ne kadardır?
 :::

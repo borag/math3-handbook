@@ -63,7 +63,7 @@ Her kesir 0'a mı, $\frac{1}{2}$'e mi, 1'e mi yakındır? (a) $\frac{1}{9}$ (b) 
 :::
 
 ::: exercise exr:line-ben-says {level=3}
-Ben, 0'dan 1'e giden bir doğru üzerinde $\frac{3}{4}$'ü işaretlemek istiyor. 0 ile 1 arasına 4 işaret çiziyor ve üçüncü işaretin yanına $\frac{3}{4}$ yazıyor. Lan, “O nokta $\frac{3}{4}$ değil.” diyor. Lan haklı mı? Bir çizimle açıklayın.
+Eren, 0'dan 1'e giden bir doğru üzerinde $\frac{3}{4}$'ü işaretlemek istiyor. 0 ile 1 arasına 4 işaret çiziyor ve üçüncü işaretin yanına $\frac{3}{4}$ yazıyor. Canan, “O nokta $\frac{3}{4}$ değil.” diyor. Canan haklı mı? Bir çizimle açıklayın.
 :::
 
 ::: exercise exr:line-where-is-one {level=3}

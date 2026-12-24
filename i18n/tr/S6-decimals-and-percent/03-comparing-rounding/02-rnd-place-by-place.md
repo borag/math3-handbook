@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Hangi balkabağı daha ağır: Lan'ın 2.3 kg'lık balkabağı mı, Ben'in 2.25 kg'lık balkabağı mı? İki sayıda da 2 birlik var. Bu yüzden noktadan sonraki kısımları karşılaştırırız: 0.3 ve 0.25.
+Hangi balkabağı daha ağır: Canan'ın 2.3 kg'lık balkabağı mı, Eren'in 2.25 kg'lık balkabağı mı? İki sayıda da 2 birlik var. Bu yüzden noktadan sonraki kısımları karşılaştırırız: 0.3 ve 0.25.
 
 ## Resimle karşılaştırın
 
-@fig:rnd-squares-compare içindeki resme bakın. (a) içinde 0.3, yüzlük karenin 3 tam sütunudur. (b) içinde 0.25, 2 tam sütun ve üçüncü sütunun 5 hücresidir. 3 tam sütun, 2 tam sütun ve bir sütunun bir parçasından daha fazladır. Yani $0.3 > 0.25$ ve $2.3 > 2.25$. Lan'ın balkabağı Ben'in balkabağından daha ağırdır.
+@fig:rnd-squares-compare içindeki resme bakın. (a) içinde 0.3, yüzlük karenin 3 tam sütunudur. (b) içinde 0.25, 2 tam sütun ve üçüncü sütunun 5 hücresidir. 3 tam sütun, 2 tam sütun ve bir sütunun bir parçasından daha fazladır. Yani $0.3 > 0.25$ ve $2.3 > 2.25$. Canan'ın balkabağı Eren'in balkabağından daha ağırdır.
 
 ::: figure fig:rnd-squares-compare {fig=s6-rnd-squares-compare width=0.75}
 İki yüzlük kare. (a) 0.3: 3 tam sütun boyalı. (b) 0.25: 2 tam sütun ve 5 hücre boyalı. (a) içindeki boyalı parça daha büyüktür.
@@ -23,10 +23,10 @@ Hücreleri de sayabiliriz. $0.3 = 0.30$ olduğu için 0.3, 30 hücredir. 0.25 is
 Resim çizmek zaman alır, bu yüzden basamak tablosu kullanırız. @fig:rnd-chart-compare içindeki tabloya bakın. Üç balkabağının kütleleri, noktalar alt alta gelecek biçimde tabloya yazılmıştır. 2.3 sayısında yüzde birler basamağı yoktur, bu yüzden bu basamağı gri bir 0 ile doldururuz. Artık her sayının iki ondalık basamağı var.
 
 ::: figure fig:rnd-chart-compare {fig=s6-rnd-chart-compare width=0.8}
-2.30 (Lan), 2.25 (Ben) ve 2.08 (Kim) kütlelerinin yazıldığı bir basamak tablosu. Gri 0, 2.3 sayısının boş yüzde birler basamağını doldurur. Çerçeve onda birler basamağını gösterir: soldan başlayarak rakamların ilk kez farklı olduğu basamak.
+2.30 (Canan), 2.25 (Eren) ve 2.08 (Kim) kütlelerinin yazıldığı bir basamak tablosu. Gri 0, 2.3 sayısının boş yüzde birler basamağını doldurur. Çerçeve onda birler basamağını gösterir: soldan başlayarak rakamların ilk kez farklı olduğu basamak.
 :::
 
-Tabloyu soldan okuyun. Birler basamağındaki rakamlar aynıdır: 2, 2 ve 2. Onda birler basamağında rakamlar 3, 2 ve 0'dır. Aynı değiller, bu yüzden onda birler basamağı karar verir: $2.30 > 2.25 > 2.08$. Yüzde birler basamağına bakmamız gerekmez. Lan'ın balkabağı en ağır, Kim'in balkabağı en hafiftir.
+Tabloyu soldan okuyun. Birler basamağındaki rakamlar aynıdır: 2, 2 ve 2. Onda birler basamağında rakamlar 3, 2 ve 0'dır. Aynı değiller, bu yüzden onda birler basamağı karar verir: $2.30 > 2.25 > 2.08$. Yüzde birler basamağına bakmamız gerekmez. Canan'ın balkabağı en ağır, Kim'in balkabağı en hafiftir.
 
 ::: proposition prop:rnd-first-difference (Basamak basamak karşılaştırma)
 İki ondalık gösterimi karşılaştırmak için onları aynı sayıda ondalık basamakla yazın. Sonra rakamları soldan başlayarak basamak basamak karşılaştırın. Rakamların ilk kez farklı olduğu basamakta, rakamı büyük olan sayı daha büyüktür.
@@ -45,7 +45,7 @@ Tabloyu soldan okuyun. Birler basamağındaki rakamlar aynıdır: 2, 2 ve 2. Ond
 :::
 
 ::: pitfall pit:rnd-longer-larger (Daha çok rakam daha büyük demek değildir)
-Ben, $25 > 3$ olduğu için $2.25 > 2.3$ dedi. Noktadan sonraki rakamları bir doğal sayı gibi okudu. Oysa 25, 25 yüzde birdir; 3 ise 3 onda birdir. Bunları karşılaştırmak için $2.3 = 2.30$ yazın. O zaman 30 yüzde bir, 25 yüzde birden fazladır.
+Eren, $25 > 3$ olduğu için $2.25 > 2.3$ dedi. Noktadan sonraki rakamları bir doğal sayı gibi okudu. Oysa 25, 25 yüzde birdir; 3 ise 3 onda birdir. Bunları karşılaştırmak için $2.3 = 2.30$ yazın. O zaman 30 yüzde bir, 25 yüzde birden fazladır.
 :::
 
 ::: pitfall pit:rnd-shorter-larger (Daha az rakam daha büyük demek değildir)

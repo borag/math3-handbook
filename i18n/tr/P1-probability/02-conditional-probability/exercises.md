@@ -54,10 +54,10 @@ Bir kumarbaz hilesiz bir madenî paraya bakıyor. Para art arda dört kez tura g
 :::
 
 ::: exercise exr:cp-alternate {level=2}
-Ana ile Ben sırayla hilesiz bir zar atıyor. Ana 6 atarsa, Ben 5 ya da 6 atarsa kazanıyor. Kazanan ilk oyuncu oyunu bitiriyor. Atışlar bağımsızdır.
+Ana ile Eren sırayla hilesiz bir zar atıyor. Ana 6 atarsa, Eren 5 ya da 6 atarsa kazanıyor. Kazanan ilk oyuncu oyunu bitiriyor. Atışlar bağımsızdır.
 
 1. Önce Ana atıyor. Ana'nın kazanma olasılığını bulun. @ex:cp-taking-turns içindeki yöntemi kullanın.
-2. Önce Ben atıyor. Ana'nın kazanma olasılığını bulun.
+2. Önce Eren atıyor. Ana'nın kazanma olasılığını bulun.
 3. Oyunun 1 olasılıkla bittiğini ispatlayın.
 :::
 

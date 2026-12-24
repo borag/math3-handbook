@@ -34,8 +34,8 @@ Adım 3. Bir sayı 001 ile 600 arasındaysa ve daha önce gelmediyse alın. Çok
 Adım 4. Alınan ilk 10 sayı 482, 056, 260, 391, 004, 127, 573, 238, 341 ve 519'dur. Bu numaralara sahip öğrenciler örneklemi oluşturur.
 :::
 
-::: example ex:smp-not-random (Örnek olmayan bir durum: Ben'in karşılaştığı kişiler)
-Ben teneffüste okul bahçesinde yürür ve karşılaştığı 40 öğrenciyi durdurur. Onları “rastgele” seçtiğini söyler. Ama kütüphanedeki, sınıflardaki ya da hasta olup evde olan öğrenciler hiçbir zaman seçilemez ve Ben güler yüzlü görünen öğrencileri durdurmuş olabilir. Plansız bir seçim rastgele örneklem değildir. Rastgele örneklem için kartlar ya da rastgele rakamlar gibi şansa dayalı bir yöntem gerekir.
+::: example ex:smp-not-random (Örnek olmayan bir durum: Eren'in karşılaştığı kişiler)
+Eren teneffüste okul bahçesinde yürür ve karşılaştığı 40 öğrenciyi durdurur. Onları “rastgele” seçtiğini söyler. Ama kütüphanedeki, sınıflardaki ya da hasta olup evde olan öğrenciler hiçbir zaman seçilemez ve Eren güler yüzlü görünen öğrencileri durdurmuş olabilir. Plansız bir seçim rastgele örneklem değildir. Rastgele örneklem için kartlar ya da rastgele rakamlar gibi şansa dayalı bir yöntem gerekir.
 :::
 
 ## Rastgele örneklemden tahminler

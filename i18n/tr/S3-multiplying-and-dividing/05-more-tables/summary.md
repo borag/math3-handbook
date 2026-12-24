@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başında Lan, $7 \times 4$ işlemini $7 \times 2$ işleminin iki katı olarak buldu: $14 + 14 = 28$.
+- Bölümün başında Canan, $7 \times 4$ işlemini $7 \times 2$ işleminin iki katı olarak buldu: $14 + 14 = 28$.
 - Bir sayının 4 katı, o sayının 2 katının iki katıdır (@prop:mt-fours).
 - Bir sayının 8 katı, o sayının 4 katının iki katıdır, yani üç kez ikiye katlarsınız (@prop:mt-eights).
 - Bir sayının 3 katı, o sayının 2 katı ile sayının kendisinin toplamıdır (@prop:mt-threes).

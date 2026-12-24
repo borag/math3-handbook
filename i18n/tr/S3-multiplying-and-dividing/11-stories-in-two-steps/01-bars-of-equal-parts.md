@@ -12,7 +12,7 @@ Kim 4 paket çıkartma alıyor. Her pakette 6 çıkartma var. Kim kaç çıkartm
 Eşit parçalardan oluşan iki şerit. (a) 6'şar çıkartmalı 4 paket: bütün bilinmiyor. (b) 5 eşit parçaya bölünen 30 cm'lik bir kurdele: bir parça bilinmiyor.
 :::
 
-Eşit parçalardan oluşan bir şerit ters yönde de işe yarar. Ben'in 30 cm uzunluğunda bir kurdelesi var. Onu aynı uzunlukta 5 parçaya kesiyor. Şimdi bütün biliniyor ama @fig:tws-equal (b) içindeki gibi bir parçanın büyüklüğü bilinmiyor. 5 parça 30 cm'yi adil biçimde paylaşır, bu yüzden her parça $30 \div 5 = 6$ cm uzunluğundadır.
+Eşit parçalardan oluşan bir şerit ters yönde de işe yarar. Eren'in 30 cm uzunluğunda bir kurdelesi var. Onu aynı uzunlukta 5 parçaya kesiyor. Şimdi bütün biliniyor ama @fig:tws-equal (b) içindeki gibi bir parçanın büyüklüğü bilinmiyor. 5 parça 30 cm'yi adil biçimde paylaşır, bu yüzden her parça $30 \div 5 = 6$ cm uzunluğundadır.
 
 ::: proposition prop:tws-equal-parts (Eşit parçalardan oluşan bir şerit)
 Bir şerit eşit parçalara bölündüğünde bütün, parça sayısı ile bir parçanın büyüklüğünün çarpımıdır. Bütünü ve parça sayısını biliyorsanız bir parçanın büyüklüğü, bütünün parça sayısına bölünmesiyle bulunur.
@@ -23,11 +23,11 @@ Bir şerit eşit parçalara bölündüğünde bütün, parça sayısı ile bir p
 :::
 
 ::: example ex:tws-bottles (Kaç parça?)
-Bir sürahide 12 litre meyve suyu var. Lan onu 2'şer litrelik şişelere dolduruyor. Kaç şişe dolduruyor? Burada bütün 12, bir parçanın büyüklüğü 2'dir ama parça sayısı bilinmiyor. Şunu sorun: 2'şer olan kaç grup 12 eder? $12 \div 2 = 6$ şişe. Şeritle kontrol edin: 2'şer olan 6 parça $6 \times 2 = 12$ eder.
+Bir sürahide 12 litre meyve suyu var. Canan onu 2'şer litrelik şişelere dolduruyor. Kaç şişe dolduruyor? Burada bütün 12, bir parçanın büyüklüğü 2'dir ama parça sayısı bilinmiyor. Şunu sorun: 2'şer olan kaç grup 12 eder? $12 \div 2 = 6$ şişe. Şeritle kontrol edin: 2'şer olan 6 parça $6 \times 2 = 12$ eder.
 :::
 
 ::: pitfall pit:tws-cuts (Kesikleri değil, parçaları sayın)
-Ben, 4 eşit parçalı bir şerit istiyor. Şeridin üzerine 4 çizgi çiziyor ve 5 parça elde ediyor. Bir şeridi 4 parçaya bölmek için içine 3 çizgi çizin. Şeridin iki ucu zaten vardır. Çizgileri çizdikten sonra parçaları sayın.
+Eren, 4 eşit parçalı bir şerit istiyor. Şeridin üzerine 4 çizgi çiziyor ve 5 parça elde ediyor. Bir şeridi 4 parçaya bölmek için içine 3 çizgi çizin. Şeridin iki ucu zaten vardır. Çizgileri çizdikten sonra parçaları sayın.
 :::
 
 ::: check chk:tws-equal

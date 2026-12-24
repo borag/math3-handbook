@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başındaki Lan'ın keki 4 eşit parçadan oluşuyor ve her parça dörtte birdir. Ben'in keki eşit olmayan 4 parçadan oluşuyor, bu yüzden onun ince parçası dörtte bir değildir.
+- Bölümün başındaki Canan'ın keki 4 eşit parçadan oluşuyor ve her parça dörtte birdir. Eren'in keki eşit olmayan 4 parçadan oluşuyor, bu yüzden onun ince parçası dörtte bir değildir.
 - Bir bütünün eşit parçaları aynı büyüklüktedir. Şekilleri farklı olabilir.
 - Yarım, bir bütünün 2 eşit parçasından biridir. İki yarım bütünü oluşturur.
 - $\frac{1}{4}$ gibi bir birim kesir, bir bütünün eşit parçalarından biridir. Çizginin altındaki sayı, bütünün kaç eşit parçadan oluştuğunu söyler.

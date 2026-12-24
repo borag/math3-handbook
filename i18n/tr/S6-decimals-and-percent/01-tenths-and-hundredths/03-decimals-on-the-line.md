@@ -26,15 +26,15 @@ Alttaki doğrunun uçlarına 0.30 ve 0.40 yazarız, böylece bütün etiketlerin
 *Cevap.* 0.68, 6 onda bir ve 8 yüzde birdir. Bu yüzden 0.6 ile 0.7 arasındadır. 0.6'dan 8 yüzde bir adım sonradır ve 0.7'den 2 yüzde bir adım öncedir, bu yüzden 0.7'ye daha yakındır.
 :::
 
-## Lan'ın atlayışı
+## Canan'ın atlayışı
 
-Şimdi Lan'ın atlayışına ad verebiliriz. @fig:tenth-metre, şeridin 1.2 m ile 1.3 m arasındaki parçasını 10 eşit parçaya bölünmüş olarak gösterir.
+Şimdi Canan'ın atlayışına ad verebiliriz. @fig:tenth-metre, şeridin 1.2 m ile 1.3 m arasındaki parçasını 10 eşit parçaya bölünmüş olarak gösterir.
 
 ::: figure fig:tenth-metre {fig=s6-tenth-metre width=0.95}
-Şeridin 1.2 m ile 1.3 m arasındaki bir parçası. Metrenin her onda biri 10 eşit parçaya bölünmüştür ve her parça metrenin yüzde biridir. Lan'ın atlayışı 1.25 m'de biter.
+Şeridin 1.2 m ile 1.3 m arasındaki bir parçası. Metrenin her onda biri 10 eşit parçaya bölünmüştür ve her parça metrenin yüzde biridir. Canan'ın atlayışı 1.25 m'de biter.
 :::
 
-Bir metre 100 cm'dir, bu yüzden metrenin yüzde biri 1 cm'dir. Küçük çentikler birbirinden 1 cm uzaktadır. Lan'ın atlayışı 1.2 m'den 5 çentik sonra biter, yani 1.25 m'dir. Bu, 1 m 25 cm eder. Ben'in atlayışı 1.3 m idi, bu da 1.30 m, yani 1 m 30 cm'dir. Demek ki Ben 5 cm farkla kazandı.
+Bir metre 100 cm'dir, bu yüzden metrenin yüzde biri 1 cm'dir. Küçük çentikler birbirinden 1 cm uzaktadır. Canan'ın atlayışı 1.2 m'den 5 çentik sonra biter, yani 1.25 m'dir. Bu, 1 m 25 cm eder. Eren'in atlayışı 1.3 m idi, bu da 1.30 m, yani 1 m 30 cm'dir. Demek ki Eren 5 cm farkla kazandı.
 
 ::: pitfall pit:tenth-tick-count (Çentikleri değil, adımları sayın)
 Bir noktayı bulmak için başlangıçtan itibaren çentikleri değil, adımları sayın. @fig:tenth-zoom içindeki alt doğruda 0.35 noktası soldan altıncı çentiktedir ama 0.30'dan 5 adım uzaktadır. İlk çentik 0.30'un kendisidir ve başlangıçtan 0 adım uzaktadır.
@@ -43,5 +43,5 @@ Bir noktayı bulmak için başlangıçtan itibaren çentikleri değil, adımlar�
 ::: check chk:tenth-line
 1. 0.42 hangi iki onda birin arasındadır? 3.7 hangi iki doğal sayının arasındadır?
 2. Bir doğru, yüzde birlerle 2.5'ten 2.6'ya gider. İlk dört çentikteki ondalık gösterimleri yazın.
-3. Ben'in fasulye fidanı 0.08 m boyundadır. Bu kaç santimetredir?
+3. Eren'in fasulye fidanı 0.08 m boyundadır. Bu kaç santimetredir?
 :::

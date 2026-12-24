@@ -23,7 +23,7 @@ Tutar, $50 + 20 + 10 + 10 + 5 + 2 + 1$ gibi bir toplamdır. Sayıları istediği
 :::
 
 ::: example ex:money-skip (Aynı madenî paraları sayın)
-Lan'ın 5'lik altı madenî parası var. Beşer beşer ritmik sayıyor: 5, 10, 15, 20, 25, 30. Lan'ın 30'u var. Ben'in 10'luk dört, 2'lik üç madenî parası var. Önce onar onar, sonra ikişer ikişer sayıyor: 10, 20, 30, 40, sonra 42, 44, 46. Ben'in 46'sı var.
+Canan'ın 5'lik altı madenî parası var. Beşer beşer ritmik sayıyor: 5, 10, 15, 20, 25, 30. Canan'ın 30'u var. Eren'in 10'luk dört, 2'lik üç madenî parası var. Önce onar onar, sonra ikişer ikişer sayıyor: 10, 20, 30, 40, sonra 42, 44, 46. Eren'in 46'sı var.
 :::
 
 ::: pitfall pit:money-mixed-order (Karışık sırayla saymayın)
@@ -33,5 +33,5 @@ Kim, madenî paralarını masanın üzerinde durdukları sırayla sayıyor: 2, s
 ::: check chk:money-count
 1. Sayın: 10, 10, 10, 5, 2.
 2. Sayın: 50, 20, 20, 5, 1, 1.
-3. Ben'in 100'lük bir kâğıt parası, 20'lik bir kâğıt parası ve 10'luk üç madenî parası var. Ben'in ne kadar parası var?
+3. Eren'in 100'lük bir kâğıt parası, 20'lik bir kâğıt parası ve 10'luk üç madenî parası var. Eren'in ne kadar parası var?
 :::

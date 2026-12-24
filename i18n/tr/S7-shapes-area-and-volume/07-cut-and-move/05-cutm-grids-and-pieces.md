@@ -44,7 +44,7 @@ Bir şekli parçalara keserken parçalar şeklin tamamını kaplamalıdır. İki
 
 ## Oyun: Altı kare
 
-İki oyunculu bir oyun. Noktalı kâğıt ve her oyuncu için bir kurşun kalem gerekir. Oyuncular sırayla oynar. Her turda bir oyuncu, köşeleri noktalarda olan ve alanı tam 6 kare olan bir şekil çizer. Öteki oyuncu alanı kontrol eder. Bir şekil yalnızca yeniyse sayılır: döndürülünce ya da ters çevrilince daha önceki bir şeklin üzerine tam oturmamalıdır. Yeni bir şekil çizemeyen ya da yanlış alanlı bir şekil çizen oyuncu kaybeder. @fig:cutm-game içindeki resim, Lan ile Ben arasındaki bir oyunun ilk dört turunu gösteriyor.
+İki oyunculu bir oyun. Noktalı kâğıt ve her oyuncu için bir kurşun kalem gerekir. Oyuncular sırayla oynar. Her turda bir oyuncu, köşeleri noktalarda olan ve alanı tam 6 kare olan bir şekil çizer. Öteki oyuncu alanı kontrol eder. Bir şekil yalnızca yeniyse sayılır: döndürülünce ya da ters çevrilince daha önceki bir şeklin üzerine tam oturmamalıdır. Yeni bir şekil çizemeyen ya da yanlış alanlı bir şekil çizen oyuncu kaybeder. @fig:cutm-game içindeki resim, Canan ile Eren arasındaki bir oyunun ilk dört turunu gösteriyor.
 
 ::: figure fig:cutm-game {fig=s7-cutm-game width=0.95}
 Oyunun ilk dört turu: bir dikdörtgen, bir paralelkenar, bir üçgen ve bir yamuk. Her birinin alanı 6 karedir.

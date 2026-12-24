@@ -25,7 +25,7 @@ $3 \times 45$ işlemini bulun. Birlikler: $3 \times 5 = 15$. 5'i yazın, 1'i eld
 :::
 
 ::: pitfall pit:bts-carry-last (Eldeyi çarptıktan sonra ekleyin)
-Lan eldeki 2'yi önce onlar basamağına ekler: $2 + 2 = 4$, sonra $4 \times 4 = 16$. 164 bulur. Ama elde, zaten çarpılmış onluklardır. Önce çarpın, $4 \times 2 = 8$, sonra eldeyi ekleyin: $8 + 2 = 10$.
+Canan eldeki 2'yi önce onlar basamağına ekler: $2 + 2 = 4$, sonra $4 \times 4 = 16$. 164 bulur. Ama elde, zaten çarpılmış onluklardır. Önce çarpın, $4 \times 2 = 8$, sonra eldeyi ekleyin: $8 + 2 = 10$.
 :::
 
 ## Oyun: 100'e en yakın
@@ -39,5 +39,5 @@ Lan eldeki 2'yi önce onlar basamağına ekler: $2 + 2 = 4$, sonra $4 \times 4 =
 ::: check chk:bts-carry
 1. $2 \times 37$ işlemini alt alta bulun.
 2. $5 \times 24$ ve $6 \times 18$ işlemlerini alt alta bulun.
-3. Oyunda Ben'in kartları 1, 4 ve 7. Çarpımlarını bulun: $7 \times 14$ ve $4 \times 17$. Hangisi 100'e daha yakın?
+3. Oyunda Eren'in kartları 1, 4 ve 7. Çarpımlarını bulun: $7 \times 14$ ve $4 \times 17$. Hangisi 100'e daha yakın?
 :::

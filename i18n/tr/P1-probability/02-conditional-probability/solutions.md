@@ -93,9 +93,9 @@ $$\mathbb{P}(D \mid T_1 \cap T_2) = \frac{0.98^2 \cdot 0.005}{0.98^2 \cdot 0.005
 :::
 
 ::: solution exr:cp-alternate
-1. Her tur, Ana'nın ve sonra Ben'in atışından oluşur. Ana ilk turda $1/6$ olasılıkla kazanır ve oyun $\frac{5}{6} \cdot \frac{2}{3} = \frac{5}{9}$ olasılıkla sonraki tura geçer. Turlar bağımsızdır, bu yüzden şu eşitlik geçerlidir:
+1. Her tur, Ana'nın ve sonra Eren'in atışından oluşur. Ana ilk turda $1/6$ olasılıkla kazanır ve oyun $\frac{5}{6} \cdot \frac{2}{3} = \frac{5}{9}$ olasılıkla sonraki tura geçer. Turlar bağımsızdır, bu yüzden şu eşitlik geçerlidir:
 $$\mathbb{P}(\text{Ana kazanır}) = \sum_{j=0}^{\infty} \left(\frac{5}{9}\right)^j \frac{1}{6} = \frac{1/6}{1 - 5/9} = \frac{3}{8}.$$
-2. Ben'in ilk atışında kazanmaması gerekir; bunun olasılığı $2/3$'tür. Sonra oyun 1. maddedeki oyun olur. Bu yüzden Ana $\frac{2}{3} \cdot \frac{3}{8} = \frac{1}{4}$ olasılıkla kazanır.
+2. Eren'in ilk atışında kazanmaması gerekir; bunun olasılığı $2/3$'tür. Sonra oyun 1. maddedeki oyun olur. Bu yüzden Ana $\frac{2}{3} \cdot \frac{3}{8} = \frac{1}{4}$ olasılıkla kazanır.
 3. Oyun $j$ turdan fazla $(5/9)^j$ olasılıkla sürer. Oyunun hiç bitmemesi olayı bu olayların her birinin içindedir, bu yüzden olasılığı her $j$ için en çok $(5/9)^j$'dir, yani $0$'dır.
 :::
 

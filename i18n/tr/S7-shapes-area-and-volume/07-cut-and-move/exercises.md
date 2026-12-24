@@ -78,6 +78,6 @@ Bir paralelkenarın kenarları 6 cm ve 4 cm'dir. Alanı en çok kaç olabilir? A
 
 - Kim'in A tarhını nasıl bir dikdörtgene çevirdiğini bir yetişkine anlatın. Alan neden değişmedi?
 - Üçgen için neden 2'ye böleriz ama paralelkenar için bölmeyiz? İki kâğıt üçgenle gösterin.
-- Ben, “Yükseklik her zaman şeklin içindedir” diyor. Onun yanıldığını gösteren bir şekil çizin.
+- Eren, “Yükseklik her zaman şeklin içindedir” diyor. Onun yanıldığını gösteren bir şekil çizin.
 - Yamuk için olan kuralı iki kâğıt yamukla açıklayın.
 - Evinizde üçgen ya da yamuk biçiminde bir şey bulun; örneğin bir çatı, bir tabela ya da bahçenin bir parçası. Onu ölçün ve alanını bulun.

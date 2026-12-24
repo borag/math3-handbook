@@ -26,19 +26,19 @@ A'dan D'ye dört pil kutusu. Her kutu soldan boyanmıştır. A kutusu ortaya kad
 Bir tahminin kesin olması gerekmez. İyi bir tahmin gerçek sayıya yakındır ve onu neden seçtiğinizi söyleyebilirsiniz.
 
 ::: example ex:pcent-strip (Bir kâğıt şerit)
-Ben, D kutusunu kontrol etmek istiyor. Kutu kadar uzun bir kâğıt şerit kesiyor. Şeridi kullanarak %50, %25 ve %75'i nasıl işaretleyebilir?
+Eren, D kutusunu kontrol etmek istiyor. Kutu kadar uzun bir kâğıt şerit kesiyor. Şeridi kullanarak %50, %25 ve %75'i nasıl işaretleyebilir?
 
 *Cevap.* Şeridi ikiye katlar. Kat yeri $\frac{1}{2}$ noktasındadır, yani %50. Şeridi bir kez daha ikiye katlar. Yeni kat yerleri $\frac{1}{4}$ ve $\frac{3}{4}$ noktalarındadır, yani %25 ve %75. Şeridi kutunun üzerine koyar ve boyalı kısmın %75 kat yerinden biraz önce bittiğini görür.
 :::
 
 ::: pitfall pit:pcent-fifth (Beşte bir, %5 değildir)
-Lan, 5 sayısı yüzünden bir kutunun $\frac{1}{5}$'inin %5 olduğunu söylüyor. Oysa $\frac{1}{5}$, 5 eşit parçadan 1'idir. %5 ise 100 eşit parçadan 5'idir. $\frac{1}{5} = \frac{20}{100}$ olduğu için beşte bir %20'dir. Aynı şekilde $\frac{1}{4}$, %4 değil %25'tir ve $\frac{1}{10}$, %10'dur. Kesrin paydası yüzde değildir.
+Canan, 5 sayısı yüzünden bir kutunun $\frac{1}{5}$'inin %5 olduğunu söylüyor. Oysa $\frac{1}{5}$, 5 eşit parçadan 1'idir. %5 ise 100 eşit parçadan 5'idir. $\frac{1}{5} = \frac{20}{100}$ olduğu için beşte bir %20'dir. Aynı şekilde $\frac{1}{4}$, %4 değil %25'tir ve $\frac{1}{10}$, %10'dur. Kesrin paydası yüzde değildir.
 :::
 
 ::: example ex:pcent-tank (Bir su deposu)
-Bir su deposu yarıdan biraz fazla dolu. Lan yaklaşık %55 olduğunu söylüyor. Ben yaklaşık %15 olduğunu söylüyor. Kimin tahmini daha iyi?
+Bir su deposu yarıdan biraz fazla dolu. Canan yaklaşık %55 olduğunu söylüyor. Eren yaklaşık %15 olduğunu söylüyor. Kimin tahmini daha iyi?
 
-*Cevap.* Yarım dolu %50'dir, yani yarıdan biraz fazla dolu olmak %50'den biraz fazla demektir. Lan'ın %55 tahmini buna yakındır. Ben'in %15 tahmini deponun beşte birinden azdır ve bu yarıdan çok daha azdır. Bu yüzden daha iyi tahmin Lan'ındır.
+*Cevap.* Yarım dolu %50'dir, yani yarıdan biraz fazla dolu olmak %50'den biraz fazla demektir. Canan'ın %55 tahmini buna yakındır. Eren'in %15 tahmini deponun beşte birinden azdır ve bu yarıdan çok daha azdır. Bu yüzden daha iyi tahmin Canan'ındır.
 :::
 
 ## Oyun: Üçlü takım

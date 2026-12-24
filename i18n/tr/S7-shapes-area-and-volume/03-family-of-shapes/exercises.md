@@ -47,7 +47,7 @@ Bir paralelkenarın bir açısı $70^\circ$'dir. Öbür üç açıyı bulun. @pr
 :::
 
 ::: exercise exr:shp-cut-square {level=2}
-Lan kare biçimindeki bir kâğıdı bir köşegeni boyunca kesiyor. (a) Kenarlarına ve açılarına göre nasıl üçgenler elde eder? (b) Her üçgenin açıları kaçtır? (c) Ben, kare olmayan bir dikdörtgeni bir köşegeni boyunca kesiyor. Nasıl üçgenler elde eder?
+Canan kare biçimindeki bir kâğıdı bir köşegeni boyunca kesiyor. (a) Kenarlarına ve açılarına göre nasıl üçgenler elde eder? (b) Her üçgenin açıları kaçtır? (c) Eren, kare olmayan bir dikdörtgeni bir köşegeni boyunca kesiyor. Nasıl üçgenler elde eder?
 :::
 
 ::: exercise exr:shp-ten-sides {level=2}
@@ -72,7 +72,7 @@ ABCD deltoidinde AB, AD'ye ve CB, CD'ye eşittir. B köşesindeki açının D k�
 
 ## Konuşalım
 
-- Lan'ın uçurtmasının neden eşkenar dörtgen olmadığını ve her eşkenar dörtgenin neden bir deltoit olduğunu bir yetişkine anlatın.
+- Canan'ın uçurtmasının neden eşkenar dörtgen olmadığını ve her eşkenar dörtgenin neden bir deltoit olduğunu bir yetişkine anlatın.
 - Bir eşkenar üçgenin neden hiçbir zaman dik açısı olmaz?
 - Evde ya da sokakta üç çokgen bulun. Her birini kenarlarına göre adlandırın ve düzgün olup olmadığını söyleyin.
 - Bazı kitaplar bir yamuğun tek bir çift paralel kenarı olduğunu söyler. Bu anlamı kullanırsanız soy ağacında ne değişir?

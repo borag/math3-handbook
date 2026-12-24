@@ -41,7 +41,7 @@ reviewed_by: ""
 1. $12 = 2^3 + 4$ olduğundan 12. satırın kırmızı dairesi $2 \cdot 4 + 1 = 9$. sıradadır.
 2. $k$ sayısı her üçgen için işlemelidir. Hiçbir yolda $\lfloor \log_2 n \rfloor + 1$'den fazla kırmızı daire bulunmayan tek bir üçgen, daha büyük bir $k$'nin başarısız olduğunu gösterir. Öbür eşitsizlik her üçgen hakkında bir önermedir ve tek bir örnek onu ispatlayamaz.
 3. $S_1 = 1$. 2. satırda $2, 1$ sayıları vardır, bu yüzden $S_2 = 3$. 3. satırda $2, 2, 2$ sayıları vardır, bu yüzden $S_3 = 6$. Sınır $1$, $1 \cdot 2 + 0 + 1 = 3$ ve $1 \cdot 3 + 2 + 1 = 6$ verir, yani eşitlikle sağlanır.
-4. Amy bir döngüdeki ilk kırmızı taşı koyduğunda Ben karşı yeri alır. Döngünün öbür iki yeri kırmızı taşa $\sqrt{5}$ uzaklıktadır, bu yüzden Amy onları hiçbir zaman kullanamaz.
+4. Amy bir döngüdeki ilk kırmızı taşı koyduğunda Eren karşı yeri alır. Döngünün öbür iki yeri kırmızı taşa $\sqrt{5}$ uzaklıktadır, bu yüzden Amy onları hiçbir zaman kullanamaz.
 :::
 
 ## Alıştırmalar
@@ -125,7 +125,7 @@ ikilileri birbirinden bir at hamlesi uzaklıktadır. Her ikili en çok bir at tu
 :::
 
 ::: solution exr:cons-stones-small
-Cevap $4m^2$'dir. @prop:cons-stones ispatı, sayılar değiştirilerek aynen işler. $x + y$ çift olan $8m^2$ yer vardır. Amy'nin $i$. hamlesinden önce oyuncular $2(i - 1)$ taş koymuştur ve bu, $i \le 4m^2$ için $8m^2$'den küçüktür, bu yüzden Amy en az $4m^2$ taş koyar. Tahta 4'e 4 yerlik $m^2$ bloğa, dolayısıyla $4m^2$ döngüye ayrılır. Ben'in stratejisiyle her döngüye en çok bir kırmızı taş düşer.
+Cevap $4m^2$'dir. @prop:cons-stones ispatı, sayılar değiştirilerek aynen işler. $x + y$ çift olan $8m^2$ yer vardır. Amy'nin $i$. hamlesinden önce oyuncular $2(i - 1)$ taş koymuştur ve bu, $i \le 4m^2$ için $8m^2$'den küçüktür, bu yüzden Amy en az $4m^2$ taş koyar. Tahta 4'e 4 yerlik $m^2$ bloğa, dolayısıyla $4m^2$ döngüye ayrılır. Eren'in stratejisiyle her döngüye en çok bir kırmızı taş düşer.
 :::
 
 ::: solution exr:cons-japanese-four

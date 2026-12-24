@@ -103,7 +103,7 @@ Güneş ışınları paraleldir ve sopa ile piramit dik durur, bu yüzden iki di
 :::
 
 ::: solution exr:simf-mirror
-Ayna $M$, Lan'ın ayakları $L$, gözleri $E$, ağacın dibi $F$ ve tepesi $T$ olsun. $L$ ve $F$ noktalarındaki açılar diktir. $EML$ ve $TMF$ açıları eşittir, çünkü ayna iki ışınla eşit açılar yapar. @thm:simf-aa ile $ELM \sim TFM$. Ölçek çarpanı $FM \div LM = 10 \div 2 = 5$'tir. Yani $FT = 5 \times 1.5 = 7.5$ m.
+Ayna $M$, Canan'ın ayakları $L$, gözleri $E$, ağacın dibi $F$ ve tepesi $T$ olsun. $L$ ve $F$ noktalarındaki açılar diktir. $EML$ ve $TMF$ açıları eşittir, çünkü ayna iki ışınla eşit açılar yapar. @thm:simf-aa ile $ELM \sim TFM$. Ölçek çarpanı $FM \div LM = 10 \div 2 = 5$'tir. Yani $FT = 5 \times 1.5 = 7.5$ m.
 :::
 
 ::: solution exr:simf-midpoints

@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim'in 12 kirazı var. Bunların $\frac{2}{3}$ kadarını Ben'e vermek istiyor. Kim, “Bu kaç tane eder? Bir kirazı üç parçaya kesemem.” diyor. Lan ona yardım ediyor. Kirazları her sırada aynı sayıda olacak şekilde 3 sıraya diziyor. @fig:of-opening içindeki resme bakın.
+Kim'in 12 kirazı var. Bunların $\frac{2}{3}$ kadarını Eren'e vermek istiyor. Kim, “Bu kaç tane eder? Bir kirazı üç parçaya kesemem.” diyor. Canan ona yardım ediyor. Kirazları her sırada aynı sayıda olacak şekilde 3 sıraya diziyor. @fig:of-opening içindeki resme bakın.
 
 ::: figure fig:of-opening {fig=s5-of-opening width=0.7}
-Kim'in 12 kirazı, her biri 4 kirazlı 3 eşit sırada. İlk iki sıradaki kirazlar Ben'in.
+Kim'in 12 kirazı, her biri 4 kirazlı 3 eşit sırada. İlk iki sıradaki kirazlar Eren'in.
 :::
 
-Her sırada 4 kiraz var. Her sıra kirazların üçte biridir. İki sıra üçte ikidir. Demek ki Kim, Ben'e 8 kiraz veriyor. Hiçbir kirazı kesmiyor. 12 kirazlık grubu 3 eşit gruba ayırıyor.
+Her sırada 4 kiraz var. Her sıra kirazların üçte biridir. İki sıra üçte ikidir. Demek ki Kim, Eren'e 8 kiraz veriyor. Hiçbir kirazı kesmiyor. 12 kirazlık grubu 3 eşit gruba ayırıyor.
 
 Bu bölümde bir sayının kesir kadarını bulacaksınız: 12'nin $\frac{1}{3}$ kadarı, 12'nin $\frac{2}{3}$ kadarı, bir metrenin $\frac{3}{4}$ kadarı, bir saatin $\frac{3}{4}$ kadarı. Ayrıca işlemi tersinden de yapacaksınız. Bir parçayı biliyorsanız bütünü bulabilirsiniz.
 

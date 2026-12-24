@@ -108,7 +108,7 @@ Her üçgenin açılarını bulun.
 :::
 
 ::: pitfall pit:asum-big-triangle (Daha büyük üçgenin açıları daha büyük değildir)
-Kim şöyle diyor: “Benim üçgenimin kenarları Ben'in üçgeninin kenarlarının iki katı uzunlukta, o hâlde açılarının toplamı $360^\circ$ eder.” @thm:asum-triangle-sum için verilen ispat hiçbir uzunluk kullanmadı. Büyük bir üçgenin de küçük bir üçgenin de iç açıları toplamı $180^\circ$'dir. Bir üçgenin kenarları iki katına çıkınca açıları aynı kalır.
+Kim şöyle diyor: “Benim üçgenimin kenarları Eren'in üçgeninin kenarlarının iki katı uzunlukta, o hâlde açılarının toplamı $360^\circ$ eder.” @thm:asum-triangle-sum için verilen ispat hiçbir uzunluk kullanmadı. Büyük bir üçgenin de küçük bir üçgenin de iç açıları toplamı $180^\circ$'dir. Bir üçgenin kenarları iki katına çıkınca açıları aynı kalır.
 :::
 
 ::: check chk:asum-proof

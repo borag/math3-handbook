@@ -40,7 +40,7 @@ reviewed_by: ""
 1. A3, A0'dan üç kez yarıya bölünmüş hâldedir, yani alanı $\frac18 \text{ m}^2$'dir. Kenarları $2^{-7/4} \approx 0.297$ m ve $2^{-5/4} \approx 0.420$ m'dir, yani 297 mm ile 420 mm.
 2. $2^{k/12} = 2^{1/3}$ denkleminden $k = 4$ yarım ton bulunur.
 3. $50\,000 \cdot 1.02^n$. Oranı 1.02 olan bir geometrik dizidir.
-4. Lan'ın $1000 + 50 \cdot 40 = 3000$ parası olur, Minh'in ise $1000 \cdot 1.05^{40} \approx 7039.99$.
+4. Canan'ın $1000 + 50 \cdot 40 = 3000$ parası olur, Minh'in ise $1000 \cdot 1.05^{40} \approx 7039.99$.
 :::
 
 ## Alıştırmalar

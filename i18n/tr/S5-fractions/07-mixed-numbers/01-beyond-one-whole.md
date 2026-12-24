@@ -31,7 +31,7 @@ $$\frac{7}{4} = 1\frac{3}{4}$$
 ve $1\frac{3}{4}$ sayısını “bir tam dörtte üç” diye okuruz. $1\frac{3}{4}$ gibi, bir doğal sayıyla bir basit kesrin birlikte yazıldığı sayıya **tam sayılı kesir** denir. Bu, doğal sayı artı kesir demektir: $1\frac{3}{4} = 1 + \frac{3}{4}$.
 
 ::: example ex:mixed-chocolate (Çikolatanın üçte birleri)
-Ben'in çikolatalarının her biri 3 eşit parçadan oluşuyor. 5 parça yiyor. Her parça bir çikolatanın $\frac{1}{3}$'idir, bu yüzden Ben çikolatanın $\frac{5}{3}$'ini yer. Üç parça bir bütün çikolata eder ve 2 parça artar. Yani Ben $1\frac{2}{3}$ çikolata yer.
+Eren'in çikolatalarının her biri 3 eşit parçadan oluşuyor. 5 parça yiyor. Her parça bir çikolatanın $\frac{1}{3}$'idir, bu yüzden Eren çikolatanın $\frac{5}{3}$'ini yer. Üç parça bir bütün çikolata eder ve 2 parça artar. Yani Eren $1\frac{2}{3}$ çikolata yer.
 :::
 
 ::: example ex:mixed-hours (Yarım saatler)
@@ -44,6 +44,6 @@ $1\frac{3}{4}$ tam sayılı kesri $1 + \frac{3}{4}$ demektir. $1 \times \frac{3}
 
 ::: check chk:beyond-one-whole
 1. Bu kesirlerden hangileri basit, hangileri bileşik kesirdir? $\frac{2}{3}$, $\frac{6}{5}$, $\frac{8}{8}$, $\frac{1}{10}$.
-2. İki turta, her biri 6 eşit dilime bölünüyor. Lan ve ailesi 9 dilim yiyor. Miktarı bir bileşik kesir ve bir tam sayılı kesir olarak yazın.
+2. İki turta, her biri 6 eşit dilime bölünüyor. Canan ve ailesi 9 dilim yiyor. Miktarı bir bileşik kesir ve bir tam sayılı kesir olarak yazın.
 3. $\frac{9}{10}$ bir bütünden fazla mıdır, az mıdır?
 :::

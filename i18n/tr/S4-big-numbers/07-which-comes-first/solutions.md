@@ -9,7 +9,7 @@ reviewed_by: ""
 ::: answer chk:ord-one-value
 1. $4 + 5 \times 2 = 4 + 10 = 14$ ve $30 - 4 \times 5 = 30 - 20 = 10$.
 2. $3 \times 3 + 4 \times 4 = 9 + 16 = 25$.
-3. Hayır. Önce bölün: $10 + 10 \div 2 = 10 + 5 = 15$. Lan önce topladı, sonra 20'yi 2'ye böldü.
+3. Hayır. Önce bölün: $10 + 10 \div 2 = 10 + 5 = 15$. Canan önce topladı, sonra 20'yi 2'ye böldü.
 :::
 
 ::: answer chk:ord-brackets
@@ -69,7 +69,7 @@ $50 - (4 \times 5 + 20) = 50 - (20 + 20) = 50 - 40 = 10$. Para üstü 10'dur. $5
 :::
 
 ::: solution exr:ord-ben-error
-Ben çıkarmadan önce $20 + 2$ işlemini yaptı. Çıkarma ve toplama aynı basamaktadır, bu yüzden soldan sağa hesaplayın: $30 - 20 + 2 = 10 + 2 = 12$.
+Eren çıkarmadan önce $20 + 2$ işlemini yaptı. Çıkarma ve toplama aynı basamaktadır, bu yüzden soldan sağa hesaplayın: $30 - 20 + 2 = 10 + 2 = 12$.
 :::
 
 ::: solution exr:ord-calc
@@ -97,7 +97,7 @@ Parantez olmadan değer, bir çarpım artı bir sayıdır: $2 \times 3 + 4 = 10$
 :::
 
 ::: solution exr:ord-take-back
-$50 - (20 - 5) = 50 - 15 = 35$ ama $50 - 20 - 5 = 30 - 5 = 25$. Lan haklı değil. Hikâye: Lan'ın 50'si var. Bir kitap için 20 ödüyor ve dükkân ona 5 geri veriyor. Elinde $50 - 20 + 5 = 35$ kalır.
+$50 - (20 - 5) = 50 - 15 = 35$ ama $50 - 20 - 5 = 30 - 5 = 25$. Canan haklı değil. Hikâye: Canan'ın 50'si var. Bir kitap için 20 ödüyor ve dükkân ona 5 geri veriyor. Elinde $50 - 20 + 5 = 35$ kalır.
 :::
 
 ::: hint exr:ord-many-values

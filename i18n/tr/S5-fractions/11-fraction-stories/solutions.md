@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ::: answer chk:fst-four-steps
 1. Şeritte 40 boncuk için 5 birim var, bu yüzden 1 birim 8 boncuktur. Üç birim $3 \times 8 = 24$ kırmızı boncuktur.
-2. Şeritte 6 m için 3 birim var, bu yüzden 1 birim 2 m'dir. Ben $2 \times 2 = 4$ m keser.
+2. Şeritte 6 m için 3 birim var, bu yüzden 1 birim 2 m'dir. Eren $2 \times 2 = 4$ m keser.
 3. Bir birim 8 boncuktur.
 :::
 
@@ -20,24 +20,24 @@ reviewed_by: ""
 
 ::: answer chk:fst-compare
 1. Kedinin 2 birimi, köpeğin 5 birimi var. Fark 3 birimdir ve bu 9 kg'dır, bu yüzden 1 birim 3 kg'dır. Kedi 6 kg, köpek 15 kg'dır.
-2. Kim'in 2 birimi, Ben'in 3 birimi var. Beş birim 45'tir, bu yüzden 1 birim 9'dur. Kim'in 18 kitabı, Ben'in 27 kitabı var.
-3. Kim'in 5 birimi, Ben'in 3 birimi var. Kim'in bilyeleri, Ben'in bilyelerinin $\frac{5}{3} = 1\frac{2}{3}$ katıdır.
+2. Kim'in 2 birimi, Eren'in 3 birimi var. Beş birim 45'tir, bu yüzden 1 birim 9'dur. Kim'in 18 kitabı, Eren'in 27 kitabı var.
+3. Kim'in 5 birimi, Eren'in 3 birimi var. Kim'in bilyeleri, Eren'in bilyelerinin $\frac{5}{3} = 1\frac{2}{3}$ katıdır.
 :::
 
 ::: answer chk:fst-before-after
-1. 30'un $\frac{1}{5}$'i 6'dır, bu yüzden 24 çıkartma kalır. 24'ün yarısı 12'dir. Lan'ın şimdi 12 çıkartması var.
+1. 30'un $\frac{1}{5}$'i 6'dır, bu yüzden 24 çıkartma kalır. 24'ün yarısı 12'dir. Canan'ın şimdi 12 çıkartması var.
 2. 4 birim çizin. Kitap 1 birimdir. Geri kalan 3 birimdir ve bunun $\frac{1}{3}$'i kalem için 1 birimdir. İki birim kalır ve bu 18 madenî paradır. Bu yüzden 1 birim 9 madenî paradır ve Kim'in başta $4 \times 9 = 36$ madenî parası vardı.
 3. Madenî paralarının $\frac{1}{3} \times \frac{3}{4} = \frac{1}{4}$'i.
 :::
 
 ::: answer chk:fst-units
-1. Lan'ın 2 birimi, Ben'in 3 birimi var, çünkü 2 birimin $\frac{1}{2}$'i ve 3 birimin $\frac{1}{3}$'i ikisi de 1 birimdir. Beş birim 60'tır, bu yüzden 1 birim 12'dir. Lan'ın 24 deniz kabuğu, Ben'in 36 deniz kabuğu var.
+1. Canan'ın 2 birimi, Eren'in 3 birimi var, çünkü 2 birimin $\frac{1}{2}$'i ve 3 birimin $\frac{1}{3}$'i ikisi de 1 birimdir. Beş birim 60'tır, bu yüzden 1 birim 12'dir. Canan'ın 24 deniz kabuğu, Eren'in 36 deniz kabuğu var.
 2. Kim'in 4 birimden 1'i vardı, yani bilyelerin $\frac{1}{4}$'i onundu.
 3. Eklenen pirinç kutunun $\frac{1}{3}$'ini doldurur, bu yüzden 3 birimin 1'i 200 g'dır. Dolu kutu 600 g alır.
 :::
 
 ::: solution exr:fst-read-bars
-Hikâyeler farklı olabilir. (a) Örneğin: “Ben'in 36 üzümü var. Üzümlerin $\frac{3}{4}$'ünü yiyor. Kaç üzüm yer?” Bir birim 9'dur, bu yüzden ? değeri 27'dir. (b) Örneğin: “Lan boncuklarının $\frac{2}{5}$'sini veriyor ve bu 10 boncuktur. Başta kaç boncuğu vardı?” Bir birim 5'tir, bu yüzden ? değeri 25'tir. (c) Örneğin: “A'nın sayısı B'ninkinin $\frac{2}{5}$'si kadardır ve B'nin 15 fazlası var.” Üç birim 15'tir, bu yüzden 1 birim 5'tir. A 10, B 25'tir.
+Hikâyeler farklı olabilir. (a) Örneğin: “Eren'in 36 üzümü var. Üzümlerin $\frac{3}{4}$'ünü yiyor. Kaç üzüm yer?” Bir birim 9'dur, bu yüzden ? değeri 27'dir. (b) Örneğin: “Canan boncuklarının $\frac{2}{5}$'sini veriyor ve bu 10 boncuktur. Başta kaç boncuğu vardı?” Bir birim 5'tir, bu yüzden ? değeri 25'tir. (c) Örneğin: “A'nın sayısı B'ninkinin $\frac{2}{5}$'si kadardır ve B'nin 15 fazlası var.” Üç birim 15'tir, bu yüzden 1 birim 5'tir. A 10, B 25'tir.
 :::
 
 ::: solution exr:fst-part
@@ -57,11 +57,11 @@ Kırmızı kurdelenin 2 birimi, mavi kurdelenin 3 birimi var. Fark 1 birimdir ve
 :::
 
 ::: solution exr:fst-sum
-Kim'in 1 birimi, Lan'ın 2 birimi var. Üç birim 45'tir, bu yüzden 1 birim 15'tir. Kim'in 15 deniz kabuğu, Lan'ın 30 deniz kabuğu var.
+Kim'in 1 birimi, Canan'ın 2 birimi var. Üç birim 45'tir, bu yüzden 1 birim 15'tir. Kim'in 15 deniz kabuğu, Canan'ın 30 deniz kabuğu var.
 :::
 
 ::: solution exr:fst-gave
-36'nın $\frac{1}{4}$'i 9'dur, Ben'e gider ve 27 bilye kalır. 27'nin $\frac{1}{3}$'i 9'dur, Lan'a gider. Kim'in şimdi $27 - 9 = 18$ bilyesi var.
+36'nın $\frac{1}{4}$'i 9'dur, Eren'e gider ve 27 bilye kalır. 27'nin $\frac{1}{3}$'i 9'dur, Canan'a gider. Kim'in şimdi $27 - 9 = 18$ bilyesi var.
 :::
 
 ::: solution exr:fst-tank
@@ -73,7 +73,7 @@ Kedinin 3 birimi, köpeğin 5 birimi var. Sekiz birim 24 kg'dır, bu yüzden 1 b
 :::
 
 ::: solution exr:fst-more
-Kim'in şeridinde 4 birim, Ben'in şeridinde 5 birim var. Beş birim 35'tir, bu yüzden 1 birim 7'dir. Kim'in $4 \times 7 = 28$ çıkartması var. Kontrol edin: 28'in $\frac{1}{4}$'i 7'dir ve $28 + 7 = 35$.
+Kim'in şeridinde 4 birim, Eren'in şeridinde 5 birim var. Beş birim 35'tir, bu yüzden 1 birim 7'dir. Kim'in $4 \times 7 = 28$ çıkartması var. Kontrol edin: 28'in $\frac{1}{4}$'i 7'dir ve $28 + 7 = 35$.
 :::
 
 ::: solution exr:fst-two-fractions
@@ -81,7 +81,7 @@ Kim'in şeridinde 4 birim, Ben'in şeridinde 5 birim var. Beş birim 35'tir, bu 
 :::
 
 ::: solution exr:fst-error
-Hikâyede 12 bütün değil, parçadır. Ben, 12'nin $\frac{2}{5}$'sini buldu ve bu 12'den azdır. Şeritte 5 birim var ve 2 birim 12 boncuktur. Bu yüzden 1 birim 6'dır ve kutuda 30 boncuk vardır.
+Hikâyede 12 bütün değil, parçadır. Eren, 12'nin $\frac{2}{5}$'sini buldu ve bu 12'den azdır. Şeritte 5 birim var ve 2 birim 12 boncuktur. Bu yüzden 1 birim 6'dır ve kutuda 30 boncuk vardır.
 :::
 
 ::: hint exr:fst-equal-parts
@@ -89,15 +89,15 @@ $\frac{1}{2}$ kesrini payı 3 olacak biçimde yazın.
 :::
 
 ::: solution exr:fst-equal-parts
-$\frac{1}{2} = \frac{3}{6}$. Bu yüzden Kim'in kartlarının $\frac{3}{4}$'ü, Ben'in kartlarının $\frac{3}{6}$'üdür. Kim'in 4 birimi, Ben'in aynı büyüklükte 6 birimi var. Fark 2 birimdir ve bu 20 karttır, bu yüzden 1 birim 10'dur. Kim'in 40 kartı, Ben'in 60 kartı var. Kontrol edin: 40'ın $\frac{3}{4}$'ü 30'dur ve 60'ın $\frac{1}{2}$'i 30'dur.
+$\frac{1}{2} = \frac{3}{6}$. Bu yüzden Kim'in kartlarının $\frac{3}{4}$'ü, Eren'in kartlarının $\frac{3}{6}$'üdür. Kim'in 4 birimi, Eren'in aynı büyüklükte 6 birimi var. Fark 2 birimdir ve bu 20 karttır, bu yüzden 1 birim 10'dur. Kim'in 40 kartı, Eren'in 60 kartı var. Kontrol edin: 40'ın $\frac{3}{4}$'ü 30'dur ve 60'ın $\frac{1}{2}$'i 30'dur.
 :::
 
 ::: hint exr:fst-transfer
-Lan'ın şeridini 4 birimle çizin. Kaç birim onda kalır?
+Canan'ın şeridini 4 birimle çizin. Kaç birim onda kalır?
 :::
 
 ::: solution exr:fst-transfer
-Lan'ın şeridinde 4 birim var. 1 birimi Ben'e verir, 3 birimi kendinde kalır. Üç birim 30 pul olduğundan 1 birim 10'dur. Lan'ın 40 pulu vardı. Ben 10 pul aldı ve sonra 30 pulu oldu, yani başta 20 pulu vardı.
+Canan'ın şeridinde 4 birim var. 1 birimi Eren'e verir, 3 birimi kendinde kalır. Üç birim 30 pul olduğundan 1 birim 10'dur. Canan'ın 40 pulu vardı. Eren 10 pul aldı ve sonra 30 pulu oldu, yani başta 20 pulu vardı.
 :::
 
 ::: hint exr:fst-three-days
@@ -113,7 +113,7 @@ $\frac{2}{5}$ kesrini onda birlerle yazın.
 :::
 
 ::: solution exr:fst-jug
-$\frac{2}{5} = \frac{4}{10}$. Ben sürahinin $\frac{7}{10} - \frac{4}{10} = \frac{3}{10}$'ünü ekler ve bu 450 ml'dir. Bu yüzden sürahinin $\frac{1}{10}$'i 150 ml'dir ve dolu sürahi 1500 ml, yani $1\frac{1}{2}$ l alır.
+$\frac{2}{5} = \frac{4}{10}$. Eren sürahinin $\frac{7}{10} - \frac{4}{10} = \frac{3}{10}$'ünü ekler ve bu 450 ml'dir. Bu yüzden sürahinin $\frac{1}{10}$'i 150 ml'dir ve dolu sürahi 1500 ml, yani $1\frac{1}{2}$ l alır.
 :::
 
 ::: hint exr:fst-polya

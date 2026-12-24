@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başında Ben, yedi madenî paranın 35 fiyatı için yetmeyeceğini düşündü. Ama madenî paraları 35 ediyordu. Parçaları değil, değerleri sayın.
+- Bölümün başında Eren, yedi madenî paranın 35 fiyatı için yetmeyeceğini düşündü. Ama madenî paraları 35 ediyordu. Parçaları değil, değerleri sayın.
 - Madenî para, küçük, yuvarlak bir metal parçasıdır. Kâğıt para ise kâğıttan ya da plastikten yapılmış bir parçadır. Bu kitaptaki madenî paralar 1, 2, 5 ve 10 değerindedir. Kâğıt paralar 20, 50 ve 100 değerindedir.
 - Parayı aynı değerdeki başka parayla değiştirebilirsiniz: 10 değerindeki bir madenî para, 5 değerindeki iki madenî parayla aynı değerdedir (@prop:money-value).
 - Parayı saymak için parçaları en büyükten en küçüğe doğru sıralayın ve ileriye doğru sayın (@prop:money-biggest-first).

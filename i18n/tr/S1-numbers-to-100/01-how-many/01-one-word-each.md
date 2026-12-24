@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan bir çitin üzerinde birkaç kuş görüyor. Orada kaç kuş var? Lan kuşları tek tek gösteriyor. Her kuş için bir sayı sözcüğü söylüyor. @fig:birds-one-word bunu nasıl yaptığını gösteriyor.
+Canan bir çitin üzerinde birkaç kuş görüyor. Orada kaç kuş var? Canan kuşları tek tek gösteriyor. Her kuş için bir sayı sözcüğü söylüyor. @fig:birds-one-word bunu nasıl yaptığını gösteriyor.
 
 ::: figure fig:birds-one-word {fig=s1-birds-one-word width=0.91}
-Lan her kuş için bir sözcük söylüyor: bir, iki, üç, dört, beş. Her kuşa bir sözcük düşer. Hiçbir kuşa iki sözcük düşmez.
+Canan her kuş için bir sözcük söylüyor: bir, iki, üç, dört, beş. Her kuşa bir sözcük düşer. Hiçbir kuşa iki sözcük düşmez.
 :::
 
 **Saymak** böyle yapılır. Sayı sözcüklerini sırayla söyleriz. Aynı anda nesneleri tek tek gösteririz. Her nesne için bir sözcük söyleriz. Hiçbir nesne için iki sözcük söylemeyiz. Hiçbir nesne dışarıda kalmaz.
@@ -30,6 +30,6 @@ Bazı çocuklar sözcükleri göstermekten daha hızlı söyler. O zaman bir ara
 
 ::: check chk:one-word-each
 1. Bir kuş için kaç sözcük söylersiniz?
-2. Ben bazı fincanları sayıyor: “bir, iki, üç, beş”. Ben neyi yanlış yaptı?
+2. Eren bazı fincanları sayıyor: “bir, iki, üç, beş”. Eren neyi yanlış yaptı?
 3. Bir elinizdeki parmakları sayın.
 :::

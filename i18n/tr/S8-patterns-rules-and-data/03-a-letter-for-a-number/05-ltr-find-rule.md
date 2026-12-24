@@ -40,7 +40,7 @@ Artılar 5, 9, 13, 17 listesini verir. Sıçrama 4'tür ve 5'ten bir sıçrama g
 :::
 
 ::: pitfall pit:ltr-start (İlk sayı aynı kalan parça değildir)
-Ben, 5, 9, 13 listesi için $4n + 5$ yazıyor. $n = 1$ ile kontrol edin: $4 + 5 = 9$ ama 1. adım 5'tir. Aynı kalan parça, 0. adımdaki sayıdır, yani ilk sayıdan bir sıçrama gerideki sayı: $5 - 4 = 1$. Kural $4n + 1$'dir.
+Eren, 5, 9, 13 listesi için $4n + 5$ yazıyor. $n = 1$ ile kontrol edin: $4 + 5 = 9$ ama 1. adım 5'tir. Aynı kalan parça, 0. adımdaki sayıdır, yani ilk sayıdan bir sıçrama gerideki sayı: $5 - 4 = 1$. Kural $4n + 1$'dir.
 :::
 
 Bir kuralı her zaman $n = 1$ ve $n = 2$ ile kontrol edin. Kural listenin ilk iki sayısını veriyorsa ve sıçramalar aynıysa bütün listeyi verir.

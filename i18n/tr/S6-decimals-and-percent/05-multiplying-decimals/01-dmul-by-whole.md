@@ -10,7 +10,7 @@ $4 \times 3$ işleminin $3 + 3 + 3 + 3$ olduğunu biliyorsunuz. Bir doğal sayı
 
 ## Sayı doğrusunda sıçramalar
 
-Ben bir sıraya 4 karo diziyor. Her karo 0.3 m uzunluğunda. Sıra ne kadar uzun? Uzunluk $0.3 + 0.3 + 0.3 + 0.3$ olur ve bunu $4 \times 0.3$ diye yazarız. @fig:dmul-hops içinde 0.3 uzunluğundaki 4 sıçrama 1.2'de biter.
+Eren bir sıraya 4 karo diziyor. Her karo 0.3 m uzunluğunda. Sıra ne kadar uzun? Uzunluk $0.3 + 0.3 + 0.3 + 0.3$ olur ve bunu $4 \times 0.3$ diye yazarız. @fig:dmul-hops içinde 0.3 uzunluğundaki 4 sıçrama 1.2'de biter.
 
 ::: figure fig:dmul-hops {fig=s6-dmul-hops width=0.95}
 Onda birlerle 0'dan 1.5'e kadar bir sayı doğrusu. 0.3 uzunluğundaki dört sıçrama 0'dan başlar ve 1.2'de biter.
@@ -43,7 +43,7 @@ Bir ondalık gösterimi bir doğal sayıyla çarpmak için nokta yokmuş gibi ç
 :::
 
 ::: example ex:dmul-boards (Bir raf için tahtalar)
-Lan'ın 6 tahtaya ihtiyacı var ve her tahta 0.75 m uzunluğunda. Toplam kaç metre tahta gerekir? Önce $6 \times 75 = 450$ işlemini yapın. 0.75'te noktadan sonra 2 rakam var, bu yüzden $6 \times 0.75 = 4.50$ olur. Noktadan sonra sondaki sıfır sayıyı değiştirmez, bu yüzden Lan'ın 4.5 m tahtaya ihtiyacı vardır.
+Canan'ın 6 tahtaya ihtiyacı var ve her tahta 0.75 m uzunluğunda. Toplam kaç metre tahta gerekir? Önce $6 \times 75 = 450$ işlemini yapın. 0.75'te noktadan sonra 2 rakam var, bu yüzden $6 \times 0.75 = 4.50$ olur. Noktadan sonra sondaki sıfır sayıyı değiştirmez, bu yüzden Canan'ın 4.5 m tahtaya ihtiyacı vardır.
 :::
 
 ::: pitfall pit:dmul-point-under (Noktaları alt alta getirmeyin)
@@ -53,5 +53,5 @@ Toplamada noktalar alt alta gelir. Çarpmada ise doğal sayı son rakamın altı
 ::: check chk:dmul-by-whole
 1. $5 \times 0.4$ işlemini sayı doğrusunda sıçramalarla bulun.
 2. $4 \times 1.25$ ve $7 \times 0.06$ işlemlerini yapın.
-3. Ben, $5 \times 0.8 = 0.40$ olduğunu söylüyor. Haklı mı? Onda birlerle açıklayın.
+3. Eren, $5 \times 0.8 = 0.40$ olduğunu söylüyor. Haklı mı? Onda birlerle açıklayın.
 :::

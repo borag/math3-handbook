@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başında Ben 5 tek çıkartma ve 4'lü 3 paket aldı. Toplam $5 + 3 \times 4 = 5 + 12 = 17$ olur, 32 değil.
+- Bölümün başında Eren 5 tek çıkartma ve 4'lü 3 paket aldı. Toplam $5 + 3 \times 4 = 5 + 12 = 17$ olur, 32 değil.
 - Bir ifadenin tek bir değeri olmalıdır. Bir çarpım tek bir miktardır, bu yüzden toplamadan ya da çıkarmadan önce çarpın (@prop:ord-times-first).
 - Parantez, önce gelen adımı gösterir: $(5 + 3) \times 4 = 32$ ve $3 \times (4 + 5) = 27$.
 - İşlem önceliği: önce parantezler, sonra soldan sağa çarpma ve bölme, sonra soldan sağa toplama ve çıkarma.

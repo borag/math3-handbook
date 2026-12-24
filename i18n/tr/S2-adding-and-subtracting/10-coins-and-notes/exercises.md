@@ -23,7 +23,7 @@ Parayı sayın. (a) 20, 10, 5, 5, 2, 1. (b) 100, 50, 10, 2, 2.
 :::
 
 ::: exercise exr:money-more {level=1}
-Kim'in 10'luk üç madenî parası var. Ben'in 5'lik beş madenî parası var. Hangisinin parası daha fazla ve ne kadar fazla?
+Kim'in 10'luk üç madenî parası var. Eren'in 5'lik beş madenî parası var. Hangisinin parası daha fazla ve ne kadar fazla?
 :::
 
 ::: exercise exr:money-change-easy {level=1}
@@ -43,11 +43,11 @@ Her tutarı en az parçayla oluşturun: 48, 95, 160.
 :::
 
 ::: exercise exr:money-enough {level=2}
-Lan'ın 60'ı var. 35'lik bir oyuncak ve 28'lik bir kitap almak istiyor. Parası yeter mi? Yetmezse daha ne kadar paraya ihtiyacı var?
+Canan'ın 60'ı var. 35'lik bir oyuncak ve 28'lik bir kitap almak istiyor. Parası yeter mi? Yetmezse daha ne kadar paraya ihtiyacı var?
 :::
 
 ::: exercise exr:money-wrong-change {level=2}
-Ben 47'lik bir fincan alıyor ve 50 ödüyor. Satıcı ona 13 veriyor. Para üstü doğru mu? Bir toplama işlemiyle kontrol edin.
+Eren 47'lik bir fincan alıyor ve 50 ödüyor. Satıcı ona 13 veriyor. Para üstü doğru mu? Bir toplama işlemiyle kontrol edin.
 :::
 
 ::: exercise exr:money-two-five {level=2}
@@ -55,7 +55,7 @@ Yalnızca 2'lik ve 5'lik madenî paralarla 10 oluşturmanın bütün yollarını
 :::
 
 ::: exercise exr:money-saving {level=3}
-Ben'in 35'i var. 90 tutan bir oyun almak istiyor. Her hafta 10 daha biriktiriyor. Kaç hafta sonra parası yeter?
+Eren'in 35'i var. 90 tutan bir oyun almak istiyor. Her hafta 10 daha biriktiriyor. Kaç hafta sonra parası yeter?
 :::
 
 ::: exercise exr:money-two-things {level=3}
@@ -63,15 +63,15 @@ Kim 38'lik bir kitap ve 29'luk bir şapka alıyor. 100'lük bir kâğıt parayla
 :::
 
 ::: exercise exr:money-mystery {level=3}
-Lan'ın dört madenî parası var ve birlikte değerleri 17. Bu paralar hangileri olabilir? İki cevap bulun.
+Canan'ın dört madenî parası var ve birlikte değerleri 17. Bu paralar hangileri olabilir? İki cevap bulun.
 :::
 
 ::: exercise exr:money-shop-plan {level=3}
-Ben'in 100'ü var. @fig:money-shop içindeki fiyatları kullanın. Birbirinden farklı hangi iki şeyi alabilir? Birbirinden farklı üç şey alabilir mi?
+Eren'in 100'ü var. @fig:money-shop içindeki fiyatları kullanın. Birbirinden farklı hangi iki şeyi alabilir? Birbirinden farklı üç şey alabilir mi?
 :::
 
 ## Konuşalım
 
 - İnsanlar neden yalnızca 1'lik madenî paralar değil de 1, 2, 5, 10, 20, 50 ve 100'lük madenî ve kâğıt paralar kullanır?
-- Ben'in Lan'dan daha çok madenî parası var ama parası daha az. Bu nasıl olabilir?
+- Eren'in Canan'dan daha çok madenî parası var ama parası daha az. Bu nasıl olabilir?
 - Satıcı para üstünü bulmak için ileriye doğru sayar, siz çıkarma da yapabilirsiniz. Hangi yolu seviyorsunuz ve neden?

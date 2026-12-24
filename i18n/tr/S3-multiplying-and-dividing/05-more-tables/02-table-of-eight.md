@@ -25,7 +25,7 @@ Bir ahtapotun 8 kolu var. 7 ahtapotun kaç kolu var? 7'yi ikiye katlayın, 14 ol
 :::
 
 ::: pitfall pit:mt-double-tens (Büyük bir sayıyı ikiye katlamak)
-Ben, 28'i ikiye katlıyor ve 416 yazıyor. 2 onluğun iki katı olan 4'ü ve 8 birliğin iki katı olan 16'yı yan yana yazmış. Oysa 4 onluk ve 16 birlik $40 + 16 = 56$ eder.
+Eren, 28'i ikiye katlıyor ve 416 yazıyor. 2 onluğun iki katı olan 4'ü ve 8 birliğin iki katı olan 16'yı yan yana yazmış. Oysa 4 onluk ve 16 birlik $40 + 16 = 56$ eder.
 :::
 
 ::: check chk:mt-eights

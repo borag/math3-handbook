@@ -21,7 +21,7 @@ Bir sayıya bölmek için, o sayının çarpım tablosunda, paylaştığınız s
 :::
 
 ::: example ex:rem-legs (Masa ayakları)
-Ben'in 30 masa ayağı var ve her masa için 4 ayak gerekiyor. $7 \times 4 = 28$ eder, $8 \times 4 = 32$ ise fazladır. Böylece $30 \div 4 = 7 \text{ kalan } 2$ olur: Ben 7 masa yapabilir ve 2 ayak artar.
+Eren'in 30 masa ayağı var ve her masa için 4 ayak gerekiyor. $7 \times 4 = 28$ eder, $8 \times 4 = 32$ ise fazladır. Böylece $30 \div 4 = 7 \text{ kalan } 2$ olur: Eren 7 masa yapabilir ve 2 ayak artar.
 :::
 
 ::: pitfall pit:rem-past-the-number (Sayıyı geçmeyin)
@@ -33,7 +33,7 @@ $29 \div 6$ için Kim $5 \times 6 = 30$ alıyor, çünkü 30, 29'a yakın. Ama 3
 Bir zar, 10 ile 30 arasındaki kartlardan oluşan bir deste ve 0'dan 15'e kadar bir yol ile iki kişinin oynadığı bir oyun. Her oyuncunun 0'da bir pulu var. Sıra size geldiğinde bir kart çekin ve zarı atın. Karttaki sayıyı zardaki sayıya bölün ve pulunuzu kalan kadar ilerletin. Zarda 1 gelirse kalan olmaz, bu yüzden sıranız boşa gider. 15'e ilk ulaşan oyuncu kazanır. @fig:rem-game bir turu gösteriyor.
 
 ::: figure fig:rem-game {fig=s3-rem-game width=0.95}
-Artan sayı yarışı: 23 kartı ve zardaki 4, $23 \div 4 = 5 \text{ kalan } 3$ verir, bu yüzden Lan 3 ilerler.
+Artan sayı yarışı: 23 kartı ve zardaki 4, $23 \div 4 = 5 \text{ kalan } 3$ verir, bu yüzden Canan 3 ilerler.
 :::
 
 ::: check chk:rem-tables

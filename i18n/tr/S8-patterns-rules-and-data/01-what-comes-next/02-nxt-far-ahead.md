@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim 40. boncuğun rengini bilmek istiyor. Ama önce 40 boncuğu dizmek istemiyor. Ben, @fig:nxt-groups içindeki gibi boncukları numaralandırıyor. Beyaz boncuklar 3, 6, 9, 12 numaralı boncuklardır ve böyle devam eder. Bunlar 3'ün çarpım tablosundaki sayılardır, çünkü her tekrar eden birim beyaz bir boncukla biter.
+Kim 40. boncuğun rengini bilmek istiyor. Ama önce 40 boncuğu dizmek istemiyor. Eren, @fig:nxt-groups içindeki gibi boncukları numaralandırıyor. Beyaz boncuklar 3, 6, 9, 12 numaralı boncuklardır ve böyle devam eder. Bunlar 3'ün çarpım tablosundaki sayılardır, çünkü her tekrar eden birim beyaz bir boncukla biter.
 
 ::: figure fig:nxt-groups {fig=s8-nxt-groups width=1}
 İlk 20 boncuk, numaralanmış ve 3'lü tekrar eden birimlere ayrılmış. 20. boncuk bir birimin ikinci boncuğudur, bu yüzden mordur.
@@ -43,7 +43,7 @@ Bugün pazartesi. 30 gün sonra hangi gün olur? $30 \div 7 = 4$ kalan 2. 4 tam 
 :::
 
 ::: pitfall pit:nxt-remainder-zero (Kalan 0)
-Lan 39. boncuğu buluyor: $39 \div 3 = 13$ kalan 0. “Kalan 0, demek ki boncuk yok” diyor. Ama 39. boncuk orada. 13. birimin son boncuğudur, bu yüzden beyazdır.
+Canan 39. boncuğu buluyor: $39 \div 3 = 13$ kalan 0. “Kalan 0, demek ki boncuk yok” diyor. Ama 39. boncuk orada. 13. birimin son boncuğudur, bu yüzden beyazdır.
 :::
 
 ## Oyun: 50. yerde ne var?

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başında Lan bir çikolatanın $\frac{1}{2}$'ini, Ben ise aynı büyüklükteki bir çikolatanın $\frac{2}{4}$'sini yiyor. Ben'in parçaları daha çok ama daha küçük ve ikisi de aynı miktarı yemiş oluyor.
+- Bölümün başında Canan bir çikolatanın $\frac{1}{2}$'ini, Eren ise aynı büyüklükteki bir çikolatanın $\frac{2}{4}$'sini yiyor. Eren'in parçaları daha çok ama daha küçük ve ikisi de aynı miktarı yemiş oluyor.
 - Denk kesirler aynı miktarı ya da sayı doğrusu üzerinde aynı noktayı gösterir: $\frac{1}{2} = \frac{2}{4} = \frac{3}{6} = \frac{4}{8}$.
 - Pay ile paydayı sıfırdan farklı aynı doğal sayıyla çarparsanız denk bir kesir elde edersiniz: $\frac{2}{3} = \frac{8}{12}$ (@prop:equiv-multiply). Bu işe yarar, çünkü her parça aynı sayıda eşit parçaya bölünmüş olur.
 - Pay ile paydayı ortak bir bölene bölerseniz daha küçük sayılarla yazılmış denk bir kesir elde edersiniz: $\frac{6}{8} = \frac{3}{4}$.

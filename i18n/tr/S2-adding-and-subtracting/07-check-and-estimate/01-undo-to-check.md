@@ -29,7 +29,7 @@ Fuarda $468 + 357 = 825$ bilet satıldı (@sec:add-in-columns). Kontrol: $825 - 
 :::
 
 ::: example ex:est-find-mistake (Bir kontrol hatayı bulur)
-Ben, $52 - 17 = 45$ diyor. Kontrol: $45 + 17 = 62$. Bu 52 değil, bu yüzden 45 yanlıştır. Ben yeniden bakıyor ve hatasını buluyor: birliklerde 7'den 2'yi çıkarmış. Doğru cevap 35'tir ve $35 + 17 = 52$.
+Eren, $52 - 17 = 45$ diyor. Kontrol: $45 + 17 = 62$. Bu 52 değil, bu yüzden 45 yanlıştır. Eren yeniden bakıyor ve hatasını buluyor: birliklerde 7'den 2'yi çıkarmış. Doğru cevap 35'tir ve $35 + 17 = 52$.
 :::
 
 ::: pitfall pit:est-check-wrong-number (Doğru sayıyı geri ekleyin)

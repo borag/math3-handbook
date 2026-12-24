@@ -107,7 +107,7 @@ Doğru $y = 1.5 \times x$'tir. $(2, 3)$, $(10, 15)$ ve $(1, 1.5)$ noktaları üz
 :::
 
 ::: solution exr:prp-leo-error
-$5 + 2 \times d$ taksi ücretinin grafiği bir doğrudur ama doğru orijinden değil, 5'ten başlar. Bu yüzden ücret yol ile doğru orantılı değildir. Ben'in yaşı, yani Leo'nun yaşı $+ 3$, başka bir örnektir.
+$5 + 2 \times d$ taksi ücretinin grafiği bir doğrudur ama doğru orijinden değil, 5'ten başlar. Bu yüzden ücret yol ile doğru orantılı değildir. Eren'in yaşı, yani Leo'nun yaşı $+ 3$, başka bir örnektir.
 :::
 
 ::: solution exr:prp-sum

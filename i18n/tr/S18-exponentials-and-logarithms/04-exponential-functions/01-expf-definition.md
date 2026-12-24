@@ -19,7 +19,7 @@ Bölüm 3'e göre, $b > 0$ iken $b^x$ kuvvetinin her gerçek $x$ için bir anlam
 Değişken üstedir. $2^x$ üstel fonksiyonu ile değişkenin taban olduğu $x^2$ karesi arasındaki fark budur.
 
 ::: pitfall pit:expf-power ($x$'in bir kuvveti üstel değildir)
-Ben, “üssü var” diyerek $y = x^3$ fonksiyonuna üstel fonksiyon diyor. Üstel değildir. $x^3$ ifadesinde üs sabittir ve taban değişir. $3^x$ ifadesinde taban sabittir ve üs değişir. İkisini de $x = 2$ ve $x = 4$ için deneyin: $x^3$, 8'den 64'e gider, $3^x$ ise 9'dan 81'e gider.
+Eren, “üssü var” diyerek $y = x^3$ fonksiyonuna üstel fonksiyon diyor. Üstel değildir. $x^3$ ifadesinde üs sabittir ve taban değişir. $3^x$ ifadesinde taban sabittir ve üs değişir. İkisini de $x = 2$ ve $x = 4$ için deneyin: $x^3$, 8'den 64'e gider, $3^x$ ise 9'dan 81'e gider.
 :::
 
 ## Tablodan eğriye

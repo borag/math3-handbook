@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan, bir parti için masaya bardakları koyuyor. Ben de pipetleri koyuyor. Lan @fig:cups-straws-opening içindeki resme bakıp şöyle diyor: “Pipetler bardaklardan fazla. Pipet sırası daha uzun.” Lan haklı mı? Her bardak için bir pipet var mı?
+Canan, bir parti için masaya bardakları koyuyor. Eren de pipetleri koyuyor. Canan @fig:cups-straws-opening içindeki resme bakıp şöyle diyor: “Pipetler bardaklardan fazla. Pipet sırası daha uzun.” Canan haklı mı? Her bardak için bir pipet var mı?
 
 ::: figure fig:cups-straws-opening {fig=s1-cups-straws-opening width=0.86}
 Bir bardak sırası ve bir pipet sırası. Pipet sırası daha uzun. Pipetler daha mı fazla?
 :::
 
-Lan haklı değil. 6 bardak ve 5 pipet var, yani bardaklar daha fazla. Pipetler birbirinden uzak durduğu için sıraları daha uzun, ama daha uzun bir sırada her zaman daha çok nesne olmaz. Bu bölümde hangi grupta daha fazla nesne olduğunu bulmak için iki iyi yol öğreneceğiz: nesneleri eşleştirmek ve saymak. Bulduğumuz sonucu yazmak için üç işaret de öğreneceğiz.
+Canan haklı değil. 6 bardak ve 5 pipet var, yani bardaklar daha fazla. Pipetler birbirinden uzak durduğu için sıraları daha uzun, ama daha uzun bir sırada her zaman daha çok nesne olmaz. Bu bölümde hangi grupta daha fazla nesne olduğunu bulmak için iki iyi yol öğreneceğiz: nesneleri eşleştirmek ve saymak. Bulduğumuz sonucu yazmak için üç işaret de öğreneceğiz.
 
 ## Hedefler
 

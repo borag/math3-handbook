@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan, mutfak masasının ne kadar uzun olduğunu öğrenmek istiyor. Masayı karışıyla ölçüyor, yani başparmağının ucundan serçe parmağının ucuna kadar olan uzaklıkla. Masa Lan'ın 6 karışı uzunluğunda. Sonra babası aynı masayı kendi karışıyla ölçüyor. Babası 4 karış buluyor. @fig:len-opening ile gösterilen resme bakın.
+Canan, mutfak masasının ne kadar uzun olduğunu öğrenmek istiyor. Masayı karışıyla ölçüyor, yani başparmağının ucundan serçe parmağının ucuna kadar olan uzaklıkla. Masa Canan'ın 6 karışı uzunluğunda. Sonra babası aynı masayı kendi karışıyla ölçüyor. Babası 4 karış buluyor. @fig:len-opening ile gösterilen resme bakın.
 
 ::: figure fig:len-opening {fig=s2-len-opening width=1}
-Lan ve babası aynı masayı karışlarıyla ölçüyor. Lan'a 6 karış, babasına 4 karış gerekiyor.
+Canan ve babası aynı masayı karışlarıyla ölçüyor. Canan'a 6 karış, babasına 4 karış gerekiyor.
 :::
 
 Masa değişmedi. Babasının eli daha büyük, bu yüzden ona daha az karış gerekiyor. Yani “6 karış” da “4 karış” da doğru, ama masa satan bir dükkâna bunlar yardımcı olmaz. İnsanların herkes için aynı olan bir birime ihtiyacı var. Bu bölümde böyle iki birimle tanışacaksınız: santimetre ve metre. Cetvelle ölçmeyi de öğreneceksiniz.

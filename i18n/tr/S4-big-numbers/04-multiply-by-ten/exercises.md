@@ -51,7 +51,7 @@ $50 \times 60$ ve $50 \times 400$ işlemlerinin sonuçlarını bulun. Her çarp�
 :::
 
 ::: exercise exr:tens4-mistake {level=2}
-Ben $4080 \div 10 = 48$ yazıyor. Ne yanlış yaptı? Doğru cevap nedir?
+Eren $4080 \div 10 = 48$ yazıyor. Ne yanlış yaptı? Doğru cevap nedir?
 :::
 
 ::: exercise exr:tens4-compare {level=2}
@@ -59,7 +59,7 @@ Hangisi daha büyük, yoksa ikisi aynı mı? (a) $45 \times 100$ ya da $450 \tim
 :::
 
 ::: exercise exr:tens4-same-product {level=3}
-Lan'ın 4, 6, 0 ve 00 kartları var. $40 \times 600$'ü yapıyor. Sıfır kartlarını rakam kartlarının arkasına koymanın iki başka yolunu ve her birinin çarpımını bulun. Çarpımlar neden aynıdır?
+Canan'ın 4, 6, 0 ve 00 kartları var. $40 \times 600$'ü yapıyor. Sıfır kartlarını rakam kartlarının arkasına koymanın iki başka yolunu ve her birinin çarpımını bulun. Çarpımlar neden aynıdır?
 :::
 
 ::: exercise exr:tens4-million {level=3}

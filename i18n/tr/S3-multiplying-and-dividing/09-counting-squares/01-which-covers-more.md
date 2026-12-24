@@ -27,7 +27,7 @@ Mutfağın zemininde 30 kare karo, banyonun zemininde aynı büyüklükte 24 kar
 :::
 
 ::: pitfall pit:csq-two-sizes (İki büyüklükte kareler)
-Ben bir kitabı büyük karelerle, başka bir kitabı küçük karelerle kaplıyor. 8 büyük kare ve 20 küçük kare sayıyor ve ikinci kitabın daha büyük olduğunu söylüyor. Bu adil bir deneme değildir. Küçük kare, büyük kareden daha az yer kaplar. İki kitap için de aynı büyüklükte kareler kullanın.
+Eren bir kitabı büyük karelerle, başka bir kitabı küçük karelerle kaplıyor. 8 büyük kare ve 20 küçük kare sayıyor ve ikinci kitabın daha büyük olduğunu söylüyor. Bu adil bir deneme değildir. Küçük kare, büyük kareden daha az yer kaplar. İki kitap için de aynı büyüklükte kareler kullanın.
 :::
 
 ::: check chk:csq-cover

@@ -14,7 +14,7 @@ reviewed_by: ""
 
 ::: answer chk:csq-same
 1. Örneğin 4 karelik bir satır, 2 satır 2'şer kare ve 3 karelik bir L ile ucunun altına bir kare daha.
-2. 6 kare. Lan bir kareyi yerinden oynatır ama kare eklemez, çıkarmaz da.
+2. 6 kare. Canan bir kareyi yerinden oynatır ama kare eklemez, çıkarmaz da.
 3. Evet. 4 karelik bir satırın da, 2 satır 2'şer kareden oluşan bir karenin de alanı 4 karedir.
 :::
 
@@ -61,7 +61,7 @@ $3 \times 6 = 18$ cm².
 :::
 
 ::: solution exr:csq-chocolate
-Her satırda $24 \div 3 = 8$ parça var. Lan bir satırı yedikten sonra 8'erlik 2 satır kalır: 16 parça.
+Her satırda $24 \div 3 = 8$ parça var. Canan bir satırı yedikten sonra 8'erlik 2 satır kalır: 16 parça.
 :::
 
 ::: solution exr:csq-tiles

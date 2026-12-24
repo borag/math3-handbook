@@ -85,7 +85,7 @@ A takımı: $90 \div 3 = 30$. B takımı: $124 \div 4 = 31$. B takımının arit
 :::
 
 ::: solution exr:fsh-wrong
-Ben'in toplamı $6 \times 7 = 42$ idi. Doğru toplam $42 - 3 + 9 = 48$'dir, bu yüzden doğru aritmetik ortalama $48 \div 6 = 8$'dir.
+Eren'in toplamı $6 \times 7 = 42$ idi. Doğru toplam $42 - 3 + 9 = 48$'dir, bu yüzden doğru aritmetik ortalama $48 \div 6 = 8$'dir.
 :::
 
 ::: solution exr:fsh-new-child

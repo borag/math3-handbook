@@ -47,7 +47,7 @@ Her sayı en az $s$'dir, bu yüzden toplamları en az $n \times s$'dir. $n$'ye b
 Demek ki ortalama noktası $(p, q)$, serpilme grafiğinin bütün noktalarını içeren dikdörtgenin içinde kalır. Yine de, $(162, 162)$ gibi, verinin içinde olmayan bir nokta olabilir.
 
 ::: pitfall pit:trd-mean-point (İkililerin aritmetik ortalaması)
-Lan, $(1, 5)$, $(2, 3)$ ve $(6, 4)$ ikililerinin ortalama noktasını istiyor. Altı sayının hepsini toplar, $1 + 5 + 2 + 3 + 6 + 4 = 21$, ve 6'ya böler. Ama birinci sayılar ile ikinci sayılar farklı şeyleri anlatır. İki ortalamayı ayrı alın: $(1 + 2 + 6) \div 3 = 3$ ve $(5 + 3 + 4) \div 3 = 4$. Ortalama noktası $(3, 4)$'tür.
+Canan, $(1, 5)$, $(2, 3)$ ve $(6, 4)$ ikililerinin ortalama noktasını istiyor. Altı sayının hepsini toplar, $1 + 5 + 2 + 3 + 6 + 4 = 21$, ve 6'ya böler. Ama birinci sayılar ile ikinci sayılar farklı şeyleri anlatır. İki ortalamayı ayrı alın: $(1 + 2 + 6) \div 3 = 3$ ve $(5 + 3 + 4) \div 3 = 4$. Ortalama noktası $(3, 4)$'tür.
 :::
 
 ::: check chk:trd-scatter

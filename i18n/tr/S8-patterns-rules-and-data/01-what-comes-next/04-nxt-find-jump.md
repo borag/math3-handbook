@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben yırtık bir sayfada bir liste buluyor: 12, 19, 26, 33. Kural nedir? @fig:nxt-gaps içindeki gibi komşu sayılar arasındaki farklara bakın. 12'den 19'a 7 var. 19'dan 26'ya 7 var, 26'dan 33'e de 7 var. Bütün farklar eşit, bu yüzden liste 7'şer 7'şer artıyor. Adım kuralı “12'den başlayın ve her seferinde 7 ekleyin” olur.
+Eren yırtık bir sayfada bir liste buluyor: 12, 19, 26, 33. Kural nedir? @fig:nxt-gaps içindeki gibi komşu sayılar arasındaki farklara bakın. 12'den 19'a 7 var. 19'dan 26'ya 7 var, 26'dan 33'e de 7 var. Bütün farklar eşit, bu yüzden liste 7'şer 7'şer artıyor. Adım kuralı “12'den başlayın ve her seferinde 7 ekleyin” olur.
 
 ::: figure fig:nxt-gaps {fig=s8-nxt-gaps width=1}
 Komşu sayılar arasındaki farklar altlarına yazılmış iki liste. (a) 12, 19, 26, 33 listesinin farklarının hepsi 7'dir. (b) 1, 3, 6, 10, 15 listesinin farkları 2, 3, 4 ve 5'tir, yani büyür.

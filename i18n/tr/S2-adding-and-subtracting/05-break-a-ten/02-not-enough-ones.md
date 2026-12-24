@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdi $52 - 17$ işlemini, Lan'ın çubuklarıyla yaptığı gibi bulun. 52'yi 5 çubuk ve 2 küçük küple kurun, @fig:break-ten-steps (a) içindeki gibi. 1 çubuğu ve 7 küçük küpü çıkarmanız gerekir. Bir çubuğu çıkarmak kolaydır. Ama yalnızca 2 küçük küp var ve 7 küp gerekiyor.
+Şimdi $52 - 17$ işlemini, Canan'ın çubuklarıyla yaptığı gibi bulun. 52'yi 5 çubuk ve 2 küçük küple kurun, @fig:break-ten-steps (a) içindeki gibi. 1 çubuğu ve 7 küçük küpü çıkarmanız gerekir. Bir çubuğu çıkarmak kolaydır. Ama yalnızca 2 küçük küp var ve 7 küp gerekiyor.
 
 ::: figure fig:break-ten-steps {fig=s2-break-ten-steps width=1}
 Bloklarla $52 - 17$. (a) 52, 5 çubuk ve 2 küçük küp olarak. (b) Bir çubuk artık on küçük küptür (beyaz): 4 çubuk ve 12 küçük küp. (c) 1 çubuğu ve 7 küçük küpü çıkarın.
@@ -45,11 +45,11 @@ $70 - 28$ kaçtır? 0 birlik var ve 8 gerekiyor. Bir onluk bozun: 70, 6 onluk ve
 :::
 
 ::: pitfall pit:brk-smaller-from-larger (Küçük rakamı büyük rakamdan çıkarmayın)
-Ben, @fig:break-pitfall (a) içindeki gibi $52 - 17 = 45$ yazıyor. Birler sütununda 2 ve 7'yi görüyor. 7'yi 2'den çıkaramıyor, bu yüzden 2'yi 7'den çıkarıyor ve 5 yazıyor. Ama 52'nin 2 birliği var ve onlardan 7 birlik çıkarmanız gerekir, 7'den 2 birlik değil. Ben'in cevabını @fig:break-pitfall (b) içindeki gibi bir toplamayla kontrol edin: $45 + 17 = 62$, 52 değil. Demek ki 45 yanlıştır. Her zaman alttaki rakamı üstteki rakamdan çıkarın. Üstteki rakam çok küçükse bir onluk bozun.
+Eren, @fig:break-pitfall (a) içindeki gibi $52 - 17 = 45$ yazıyor. Birler sütununda 2 ve 7'yi görüyor. 7'yi 2'den çıkaramıyor, bu yüzden 2'yi 7'den çıkarıyor ve 5 yazıyor. Ama 52'nin 2 birliği var ve onlardan 7 birlik çıkarmanız gerekir, 7'den 2 birlik değil. Eren'in cevabını @fig:break-pitfall (b) içindeki gibi bir toplamayla kontrol edin: $45 + 17 = 62$, 52 değil. Demek ki 45 yanlıştır. Her zaman alttaki rakamı üstteki rakamdan çıkarın. Üstteki rakam çok küçükse bir onluk bozun.
 :::
 
 ::: figure fig:break-pitfall {fig=s2-break-pitfall width=0.8}
-(a) Ben'in yanlış cevabı: birliklerde 2'yi 7'den çıkardı. (b) Kontrol: $45 + 17 = 62$ ve 62, 52 değildir.
+(a) Eren'in yanlış cevabı: birliklerde 2'yi 7'den çıkardı. (b) Kontrol: $45 + 17 = 62$ ve 62, 52 değildir.
 :::
 
 ::: check chk:brk-not-enough

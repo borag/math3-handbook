@@ -87,7 +87,7 @@ $$ \sum_{k=11}^{20} k^2 = P_{20} - P_{10} = 2870 - 385 = 2485. $$
 :::
 
 ::: example ex:sqc-pile-top (Tepesi olmayan bir yığın)
-Lan'ın bir portakal yığını var. Yığının en alt katı 12'ye 12'lik bir kare, en üst katı 5'e 5'lik bir kare. Piramidin tepesi, yani 1'e 1'likten 4'e 4'lüğe kadar olan katlar eksik. Yığında $P_{12} - P_4 = \frac{12 \cdot 13 \cdot 25}{6} - 30 = 650 - 30 = 620$ portakal var.
+Canan'ın bir portakal yığını var. Yığının en alt katı 12'ye 12'lik bir kare, en üst katı 5'e 5'lik bir kare. Piramidin tepesi, yani 1'e 1'likten 4'e 4'lüğe kadar olan katlar eksik. Yığında $P_{12} - P_4 = \frac{12 \cdot 13 \cdot 25}{6} - 30 = 650 - 30 = 620$ portakal var.
 :::
 
 ## Kare olan bir piramit

@@ -82,5 +82,5 @@ Bir kesen iki paralel doğruyu kesiyor. Her durumda $x$'i bulun.
 1. Bir kesen iki paralel doğruyu kesiyor ve sekiz açıdan biri $112^\circ$. Öbür yedi açının ölçüleri kaçtır?
 2. Paralel doğrular üzerindeki iki iç ters açı $(5x - 12)^\circ$ ve $(3x + 20)^\circ$'dir. $x$'i ve açıyı bulun.
 3. Paralel doğrular üzerindeki iki karşı durumlu açı $x^\circ$ ve $(x + 30)^\circ$'dir. İki açıyı da bulun.
-4. Ben, temel bilginin @thm:apl-alternate ile verilen teoremden de çıktığını söylüyor. Nasıl olduğunu gösterin: paralel doğrular üzerindeki yöndeş açıların eşit olduğunu @thm:apl-alternate ve @thm:apl-vertically-opposite kullanarak ispatlayın.
+4. Eren, temel bilginin @thm:apl-alternate ile verilen teoremden de çıktığını söylüyor. Nasıl olduğunu gösterin: paralel doğrular üzerindeki yöndeş açıların eşit olduğunu @thm:apl-alternate ve @thm:apl-vertically-opposite kullanarak ispatlayın.
 :::

@@ -65,7 +65,7 @@ Tabanı ve yüksekliği aynı olan üç üçgen. Her birinin alanı 6 santimetre
 :::
 
 ::: pitfall pit:cutm-half (2'ye bölmeyi unutmayın)
-Lan, B tarhının alanını $4 \times 3 = 12\ \text{m}^2$ diye buluyor. Bu, tarhın iki kopyasından oluşan paralelkenarın alanıdır. Üçgen onun yarısıdır, $6\ \text{m}^2$. Hızlı bir kontrol: tabanı ve yüksekliği üçgeninkiyle aynı olan bir dikdörtgenin içindeki üçgen, dikdörtgenden daha az yer kaplar, bu yüzden alanı daha küçük olmalıdır.
+Canan, B tarhının alanını $4 \times 3 = 12\ \text{m}^2$ diye buluyor. Bu, tarhın iki kopyasından oluşan paralelkenarın alanıdır. Üçgen onun yarısıdır, $6\ \text{m}^2$. Hızlı bir kontrol: tabanı ve yüksekliği üçgeninkiyle aynı olan bir dikdörtgenin içindeki üçgen, dikdörtgenden daha az yer kaplar, bu yüzden alanı daha küçük olmalıdır.
 :::
 
 ::: check chk:cutm-triangle

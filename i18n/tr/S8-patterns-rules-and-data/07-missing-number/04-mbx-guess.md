@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim bir sayı tutuyor. Sayıyı kendisiyle çarpıyor, sonra sonuca sayının kendisini ekliyor. 90 buluyor. Sayısı kaç? Denklem $\square \times \square + \square = 90$. Burada kutu üç yerde duruyor, bu yüzden geri alınacak tek bir adım yok. Ben başka bir yöntem kullanıyor: tahmin etme, kontrol etme ve düzeltme. Kutuya bir tahmin koyuyor ve sol tarafı hesaplıyor. Sonuç çok küçükse daha büyük bir sayı deniyor. Sonuç çok büyükse daha küçük bir sayı deniyor. @fig:mbx-guess içindeki resim Ben'in tahminlerini gösteriyor.
+Kim bir sayı tutuyor. Sayıyı kendisiyle çarpıyor, sonra sonuca sayının kendisini ekliyor. 90 buluyor. Sayısı kaç? Denklem $\square \times \square + \square = 90$. Burada kutu üç yerde duruyor, bu yüzden geri alınacak tek bir adım yok. Eren başka bir yöntem kullanıyor: tahmin etme, kontrol etme ve düzeltme. Kutuya bir tahmin koyuyor ve sol tarafı hesaplıyor. Sonuç çok küçükse daha büyük bir sayı deniyor. Sonuç çok büyükse daha küçük bir sayı deniyor. @fig:mbx-guess içindeki resim Eren'in tahminlerini gösteriyor.
 
 ::: figure fig:mbx-guess {fig=s8-mbx-guess width=1}
 $\square \times \square + \square = 90$ için tahmin, kontrol ve düzeltme. (a) Tahminlerin ve sonuçlarının tablosu. (b) Dört tahmin bir sayı doğrusu üzerinde: her tahmin 9'a biraz daha yaklaşıyor.
@@ -25,7 +25,7 @@ Kart için üç tahmin. Her dikdörtgenin uzunluğu genişliğinden 3 cm fazlad�
 :::
 
 ::: pitfall pit:mbx-wild (Plansız tahmin)
-Ben'in arkadaşı önce 3'ü, sonra 20'yi, sonra 7'yi deniyor ve sonuçlara hiç bakmıyor. Her kontrol size hangi yöne gitmeniz gerektiğini söyler. Bir sonraki tahmininizi, çok küçük çıkan son tahminle çok büyük çıkan son tahminin arasında tutun.
+Eren'in arkadaşı önce 3'ü, sonra 20'yi, sonra 7'yi deniyor ve sonuçlara hiç bakmıyor. Her kontrol size hangi yöne gitmeniz gerektiğini söyler. Bir sonraki tahmininizi, çok küçük çıkan son tahminle çok büyük çıkan son tahminin arasında tutun.
 :::
 
 ::: check chk:mbx-guess

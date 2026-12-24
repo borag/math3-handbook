@@ -41,7 +41,7 @@ Bir açıyı ölçmek için üç adımı izleyin.
 :::
 
 ::: pitfall pit:prot-wrong-ring (Yanlış halka)
-Ben, @fig:prot-read içindeki (a) resminde verilen açıyı ölçüyor ve $130^\circ$ diyor. Taban çizgisinin öbür ucundan başlayan dış halkayı okumuş. Cevabı doğru olamaz: açı bir dik açıdan küçüktür, yani dar açıdır ve dar açı $90^\circ$'den küçüktür. Okumadan önce her zaman “dar” ya da “geniş” deyin. O zaman yanlış halka, yanlış olduğunu görebileceğiniz bir cevap verir.
+Eren, @fig:prot-read içindeki (a) resminde verilen açıyı ölçüyor ve $130^\circ$ diyor. Taban çizgisinin öbür ucundan başlayan dış halkayı okumuş. Cevabı doğru olamaz: açı bir dik açıdan küçüktür, yani dar açıdır ve dar açı $90^\circ$'den küçüktür. Okumadan önce her zaman “dar” ya da “geniş” deyin. O zaman yanlış halka, yanlış olduğunu görebileceğiniz bir cevap verir.
 :::
 
 ## Kollar kısa olduğunda
@@ -63,5 +63,5 @@ Bir açı sayfada herhangi bir yöne bakabilir. O zaman taban çizgisi kollardan
 ::: check chk:prot-reading
 1. Bir açıölçerin bir çentiğinde dış halka 25 gösteriyor. İç halka ne gösterir?
 2. Bir kol taban çizgisinin üzerinde ve sola doğru uzanıyor. Hangi halkayı okursunuz?
-3. Lan, bir dik açıdan küçük bir açı için $140^\circ$ okuyor. Ne yanlış yapmış ve açı kaçtır?
+3. Canan, bir dik açıdan küçük bir açı için $140^\circ$ okuyor. Ne yanlış yapmış ve açı kaçtır?
 :::

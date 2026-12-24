@@ -47,7 +47,7 @@ Adım 4. Üst yarı 31, 33, 35, 37, 40, 44 değerleridir. Ortancası $(35 + 37) 
 Hesap makineleri, hesap tabloları ve başka kitaplar çeyrekler için biraz farklı kurallar kullanır. Örneğin bazıları $n$ tek sayı olduğunda ortancayı iki yarıya da katar. Küçük verilerde cevaplar biraz değişebilir. Büyük verilerde birbirine yakındır. Bu kitapta her zaman tanımdaki kuralı kullanırız.
 
 ::: example ex:spr-not-quarter-points (Örnek olmayan bir durum: açıklığın dörtte bir noktaları)
-Ben, ödev sürelerinin 20 ile 44 arasındaki açıklığını 26, 32 ve 38 noktalarından dört eşit parçaya böler. 26 ile 38'e çeyrekler der. Oysa çeyrekler değerleri sayar: verinin dörtte biri $Q_1$'in altındadır. Ben'in noktaları ise sayı doğrusu üzerindeki uzunlukları ölçer. Burada gerçek üst çeyrek 38 değil 36'dır, ortanca da 32 değil 30.5'tir.
+Eren, ödev sürelerinin 20 ile 44 arasındaki açıklığını 26, 32 ve 38 noktalarından dört eşit parçaya böler. 26 ile 38'e çeyrekler der. Oysa çeyrekler değerleri sayar: verinin dörtte biri $Q_1$'in altındadır. Eren'in noktaları ise sayı doğrusu üzerindeki uzunlukları ölçer. Burada gerçek üst çeyrek 38 değil 36'dır, ortanca da 32 değil 30.5'tir.
 :::
 
 ::: pitfall pit:spr-median-in-half (Yarının içindeki ortanca)

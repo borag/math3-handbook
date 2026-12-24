@@ -65,7 +65,7 @@ $8 + 6 + 3 + 5 = 22$ hayvan. Grafikteki her çocuğun bir hayvanı var, yani 22 
 :::
 
 ::: solution exr:bgr-scale-five
-Lan'ın sütunu $6 \times 5 = 30$, Ben'in sütunu $4 \times 5 = 20$ gösterir. Lan'ın sütunu $30 - 20 = 10$ fazla gösterir. $6 - 4 = 2$ kareyi de bulabilirsiniz ve $2 \times 5 = 10$.
+Canan'ın sütunu $6 \times 5 = 30$, Eren'in sütunu $4 \times 5 = 20$ gösterir. Canan'ın sütunu $30 - 20 = 10$ fazla gösterir. $6 - 4 = 2$ kareyi de bulabilirsiniz ve $2 \times 5 = 10$.
 :::
 
 ::: solution exr:bgr-missing

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan 10 numaralı artı için kaç karo gerektiğini bilmek istiyor. 4, 5, 6 numaralı artıları ve böyle 10'a kadar hepsini kurabilir. Ama daha hızlı bir yol var: her artının nasıl yapıldığına bakın. @fig:grw-stays içinde ortadaki karo koyu, kollar açık renkli.
+Canan 10 numaralı artı için kaç karo gerektiğini bilmek istiyor. 4, 5, 6 numaralı artıları ve böyle 10'a kadar hepsini kurabilir. Ama daha hızlı bir yol var: her artının nasıl yapıldığına bakın. @fig:grw-stays içinde ortadaki karo koyu, kollar açık renkli.
 
 ::: figure fig:grw-stays {fig=s8-grw-stays width=1}
 Aynı artılar, ortadaki karo koyu ve kollar açık renkli. Her artıda 1 orta karo ve 4 kol var.
@@ -15,7 +15,7 @@ Aynı artılar, ortadaki karo koyu ve kollar açık renkli. Her artıda 1 orta k
 Orta karo her artıda var. Aynı kalır. Kollar büyür: 1. adımda her kolda 1 karo, 2. adımda her kolda 2 karo, 3. adımda her kolda 3 karo var. Yani her adımda bir kolda adım numarası kadar karo var.
 
 ::: example ex:grw-cross-ten (10 numaralı artı)
-10 numaralı artıda 1 orta karo ve 10'ar karoluk 4 kol var. Bu, $1 + 4 \times 10 = 1 + 40 = 41$ karo eder. Lan'ın yalnızca 30 karosu var, bu yüzden bu artıyı kuramaz.
+10 numaralı artıda 1 orta karo ve 10'ar karoluk 4 kol var. Bu, $1 + 4 \times 10 = 1 + 40 = 41$ karo eder. Canan'ın yalnızca 30 karosu var, bu yüzden bu artıyı kuramaz.
 :::
 
 Bu bakış birçok büyüyen örüntüde işe yarar. Aynı kalan parçayı bulun. Sonra büyüyen parçaları bulun ve her adımda her parçada kaç öğe olduğunu söyleyin.
@@ -37,11 +37,11 @@ Bir artıda 1 orta karo ve 4 kol var. Artıda 61 karo varsa kollarda $61 - 1 = 6
 :::
 
 ::: pitfall pit:grw-forget-middle (Orta karoyu unutmak)
-Ben “10 numaralı artıda 10'ar karoluk 4 kol var. Yani 40 karo var” diyor. Orta karoyu unuttu. Aynı kalan parça her adımda vardır, bu yüzden onu hep ekleyin: $1 + 40 = 41$.
+Eren “10 numaralı artıda 10'ar karoluk 4 kol var. Yani 40 karo var” diyor. Orta karoyu unuttu. Aynı kalan parça her adımda vardır, bu yüzden onu hep ekleyin: $1 + 40 = 41$.
 :::
 
 ::: check chk:grw-what-changes
 1. 20 numaralı artıda kaç karo var?
 2. Kim'in 50 numaralı köşesinde kaç nokta var?
-3. Lan 30 karosuyla en büyük hangi artıyı kurabilir? Kaç karo artar?
+3. Canan 30 karosuyla en büyük hangi artıyı kurabilir? Kaç karo artar?
 :::

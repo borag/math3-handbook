@@ -24,14 +24,14 @@ Bir sayıya birlik eklemek için önce sizi bir sonraki onluğa ulaştıran birl
 Eklediğiniz birlikler, 5'in 2 ve 3 olması gibi, bir sayının iki parçasıdır. İki parçayı birbiri ardına eklerseniz sayının tamamını eklemiş olursunuz. Hiçbir kabuk kaybolmaz, yeni bir kabuk da gelmez.
 :::
 
-Aynısı yüzü geçerken de işe yarar. @fig:head-next-ten (b) içinde Ben $196 + 7$ işlemini yapıyor. 196'dan sonraki onluk 200'dür. 196'dan 200'e gitmek için 4 gerekir. Bu yüzden 7'yi 4 ve 3 diye ayırır: $196 + 4 = 200$ ve $200 + 3 = 203$.
+Aynısı yüzü geçerken de işe yarar. @fig:head-next-ten (b) içinde Eren $196 + 7$ işlemini yapıyor. 196'dan sonraki onluk 200'dür. 196'dan 200'e gitmek için 4 gerekir. Bu yüzden 7'yi 4 ve 3 diye ayırır: $196 + 4 = 200$ ve $200 + 3 = 203$.
 
 ::: example ex:head-fill-56 (Onluğu tamamlayın)
 $56 + 8$. Bir sonraki onluk 60'tır ve 56'dan 60'a 4 vardır. 8'i 4 ve 4 diye ayırın. $56 + 4 = 60$ ve $60 + 4 = 64$.
 :::
 
 ::: pitfall pit:head-forget-rest
-Lan $47 + 6$ işlemini yapıyor. “47 ile 3, 50 eder” diyor ve duruyor. Oysa 3 değil, 6 eklemesi gerekir. Kalan 3'ün de eklenmesi gerekir: $50 + 3 = 53$. İki parçanın, eklediğiniz sayıyı verdiğini kontrol edin.
+Canan $47 + 6$ işlemini yapıyor. “47 ile 3, 50 eder” diyor ve duruyor. Oysa 3 değil, 6 eklemesi gerekir. Kalan 3'ün de eklenmesi gerekir: $50 + 3 = 53$. İki parçanın, eklediğiniz sayıyı verdiğini kontrol edin.
 :::
 
 ## Tamamlayın ve çıkarın

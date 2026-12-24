@@ -24,18 +24,18 @@ Altı, üçlü iki sıradır. Yedi, bir zarın beşi ve iki tane dahadır. Sekiz
 
 ## Çetele çizgileri
 
-Bazen saydığınız şeyler yerinde durmaz. Ben, penceresinin önünden geçen arabaları sayıyor. Arabaları gösteremez, çünkü uzaklaşıp gidiyorlar. Bu yüzden her araba için bir çizgi çizer. Bu çizgilerin her birine **çetele çizgisi** denir. Dört çizgiyi yan yana çizin. Beşinci çizgiyi dördünün üzerinden çaprazlama çizin. Böylece her dolu grup beşi gösterir ve onu bir bakışta görebilirsiniz. @fig:tally-marks, 1'den 10'a kadar sayıların çetele çizgilerini gösteriyor.
+Bazen saydığınız şeyler yerinde durmaz. Eren, penceresinin önünden geçen arabaları sayıyor. Arabaları gösteremez, çünkü uzaklaşıp gidiyorlar. Bu yüzden her araba için bir çizgi çizer. Bu çizgilerin her birine **çetele çizgisi** denir. Dört çizgiyi yan yana çizin. Beşinci çizgiyi dördünün üzerinden çaprazlama çizin. Böylece her dolu grup beşi gösterir ve onu bir bakışta görebilirsiniz. @fig:tally-marks, 1'den 10'a kadar sayıların çetele çizgilerini gösteriyor.
 
 ::: figure fig:tally-marks {fig=s1-tally-marks width=0.91}
 1'den 10'a kadar sayılar için çetele çizgileri. Her grubun beşinci çizgisi ilk dördünün üzerinden geçer.
 :::
 
 ::: example ex:tally-cars (Geçen arabalar)
-@fig:tally-cars arabaları ve Ben'in çizgilerini gösteriyor. (b) içinde beşlik dolu bir grup ve üç çizgi daha var. Bütün çizgileri sayın: her çizgi için bir sözcük söyleyin. Son sözcük “sekiz” olur. Demek ki 8 araba geçmiş. Kontrol etmek için (a) içindeki arabaları sayın.
+@fig:tally-cars arabaları ve Eren'in çizgilerini gösteriyor. (b) içinde beşlik dolu bir grup ve üç çizgi daha var. Bütün çizgileri sayın: her çizgi için bir sözcük söyleyin. Son sözcük “sekiz” olur. Demek ki 8 araba geçmiş. Kontrol etmek için (a) içindeki arabaları sayın.
 :::
 
 ::: figure fig:tally-cars {fig=s1-tally-cars width=0.88}
-(a) Ben'in penceresinin önünden geçen arabalar. (b) Ben'in çetele çizgileri: her araba için bir çizgi.
+(a) Eren'in penceresinin önünden geçen arabalar. (b) Eren'in çetele çizgileri: her araba için bir çizgi.
 :::
 
 ## Oyun: Bir avuç, bir tahmin
@@ -51,7 +51,7 @@ Bazen saydığınız şeyler yerinde durmaz. Ben, penceresinin önünden geçen 
 @fig:grab-and-guess oyunun ortasındaki bir anı gösteriyor.
 
 ::: figure fig:grab-and-guess {fig=s1-grab-and-guess width=0.80}
-Bir avuç düğme ve puan kartı. Lan'ın 3, Ben'in 4 çetele çizgisi var.
+Bir avuç düğme ve puan kartı. Canan'ın 3, Eren'in 4 çetele çizgisi var.
 :::
 
 ::: check chk:see-at-once

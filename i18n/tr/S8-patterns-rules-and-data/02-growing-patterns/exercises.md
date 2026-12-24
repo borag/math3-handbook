@@ -43,7 +43,7 @@ Alıştırmalar için resimler. (a) Bir boşluğun çevresinde karolardan kare �
 :::
 
 ::: exercise exr:grw-ben-double {level=2}
-Ben “10 evlik bir sıra için 51 çöp gerekir. O hâlde 20 evlik bir sıra için $2 \times 51 = 102$ çöp gerekir” diyor. Haklı mı? Açıklayın.
+Eren “10 evlik bir sıra için 51 çöp gerekir. O hâlde 20 evlik bir sıra için $2 \times 51 = 102$ çöp gerekir” diyor. Haklı mı? Açıklayın.
 :::
 
 ::: exercise exr:grw-odd {level=2}
@@ -67,7 +67,7 @@ Kim kibrit çöpünden karelerle 2 satırlı bir merdiven yapıyor. Üst üste 1
 :::
 
 ::: exercise exr:grw-frame-ways {level=3}
-Ben $n$ numaralı çerçeveyi $n + 2$ karoluk $n + 2$ satırdan oluşan bir kare olarak görüyor. Bu karenin içinde $n$ karoluk $n$ satırdan oluşan kare bir boşluk var. Onun yolunu kullanarak 10. adımdaki karoları bulun. @exr:grw-frame-ten alıştırmasındaki sayının aynısını buluyor musunuz?
+Eren $n$ numaralı çerçeveyi $n + 2$ karoluk $n + 2$ satırdan oluşan bir kare olarak görüyor. Bu karenin içinde $n$ karoluk $n$ satırdan oluşan kare bir boşluk var. Onun yolunu kullanarak 10. adımdaki karoları bulun. @exr:grw-frame-ten alıştırmasındaki sayının aynısını buluyor musunuz?
 :::
 
 ::: exercise exr:grw-make {level=3}

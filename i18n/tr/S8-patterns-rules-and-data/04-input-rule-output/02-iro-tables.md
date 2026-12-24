@@ -29,7 +29,7 @@ Bir kurşun kalem 2 tutuyor. Makine “$\times 2$”dir: girdi kalem sayısı, �
 :::
 
 ::: pitfall pit:iro-rows (Satırları karıştırmak)
-Ben, “$\times 3$, sonra $+ 1$” makinesine 4'ü koyuyor ve üst satıra 13 yazıyor. Üst satır girdiler içindir. 13 çıktısı alt satıra, 4 girdisinin altına yazılır.
+Eren, “$\times 3$, sonra $+ 1$” makinesine 4'ü koyuyor ve üst satıra 13 yazıyor. Üst satır girdiler içindir. 13 çıktısı alt satıra, 4 girdisinin altına yazılır.
 :::
 
 ::: check chk:iro-tables

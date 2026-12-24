@@ -23,11 +23,11 @@ Her tam tur, her paya bir şey daha verir, bu yüzden paylar eşit kalır. Bir t
 :::
 
 ::: example ex:rem-marbles (Bilyeler)
-Ben 11 bilyeyi 2 arkadaşı arasında paylaştırıyor. 5 turdan sonra her arkadaşın 5 bilyesi oluyor ve 1 bilye kalıyor. Bu bilye kalandır.
+Eren 11 bilyeyi 2 arkadaşı arasında paylaştırıyor. 5 turdan sonra her arkadaşın 5 bilyesi oluyor ve 1 bilye kalıyor. Bu bilye kalandır.
 :::
 
 ::: pitfall pit:rem-one-more (Sonuncuyu tek bir paya vermeyin)
-Lan son çileği kendi tabağına koyuyor. O zaman onun tabağında 5, diğerlerinde 4 çilek olur. Bu adil değildir. Kalan, payların dışında kalır.
+Canan son çileği kendi tabağına koyuyor. O zaman onun tabağında 5, diğerlerinde 4 çilek olur. Bu adil değildir. Kalan, payların dışında kalır.
 :::
 
 ::: check chk:rem-left

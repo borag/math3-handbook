@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir dizilimin satırları vardır, sütunları da vardır. Aynı dizilimi iki yolla sayabilirsiniz. @fig:arr-count gösterideki sandalyeleri, 3 satır ve her satırda 5 olacak biçimde pullarla gösteriyor. (a) içinde Lan satırlara göre sayıyor: 5, 10, 15. (b) içinde Kim sütunlara göre sayıyor. Her sütunda 3 sandalye var ve 5 sütun var: 3, 6, 9, 12, 15.
+Bir dizilimin satırları vardır, sütunları da vardır. Aynı dizilimi iki yolla sayabilirsiniz. @fig:arr-count gösterideki sandalyeleri, 3 satır ve her satırda 5 olacak biçimde pullarla gösteriyor. (a) içinde Canan satırlara göre sayıyor: 5, 10, 15. (b) içinde Kim sütunlara göre sayıyor. Her sütunda 3 sandalye var ve 5 sütun var: 3, 6, 9, 12, 15.
 
 ::: figure fig:arr-count {fig=s3-arr-count width=1}
 Tek dizilim, iki sayma yolu. (a) Satırlara göre: her satırda 5 olan 3 satır. (b) Sütunlara göre: her sütunda 3 olan 5 sütun.
 :::
 
-İki kız da 15 sandalye buluyor. İkisi de aynı sandalyeleri sayıyor, bu yüzden aynı sayıyı bulmaları gerekir. Lan $3 \times 5 = 15$ yazıyor. Kim $5 \times 3 = 15$ yazıyor.
+İki kız da 15 sandalye buluyor. İkisi de aynı sandalyeleri sayıyor, bu yüzden aynı sayıyı bulmaları gerekir. Canan $3 \times 5 = 15$ yazıyor. Kim $5 \times 3 = 15$ yazıyor.
 
 ::: proposition prop:arr-columns (Satırlar ya da sütunlar)
 Her satırında 5 olan 3 satırlı bir dizilimin, her sütununda 3 olan 5 sütunu da vardır. Yani $3 \times 5$ ile $5 \times 3$ aynı şeyleri sayar ve $3 \times 5 = 5 \times 3$ olur.
@@ -29,7 +29,7 @@ Bir kek kalıbında her satırda 6 göz olan 2 satır var. Altışar sayın, 2 a
 :::
 
 ::: pitfall pit:arr-corner-twice (Her şeyi bir kez sayın)
-Ben, 3 satırlı ve her satırı 4 noktalı bir dizilimin üst satırındaki noktaları, sonra birinci sütundaki noktaları sayıyor: $4 + 3 = 7$. Ama köşedeki nokta ikisinde de var, diğer noktalar ise hiçbirinde yok. Ya bütün satırları ya da bütün sütunları sayın.
+Eren, 3 satırlı ve her satırı 4 noktalı bir dizilimin üst satırındaki noktaları, sonra birinci sütundaki noktaları sayıyor: $4 + 3 = 7$. Ama köşedeki nokta ikisinde de var, diğer noktalar ise hiçbirinde yok. Ya bütün satırları ya da bütün sütunları sayın.
 :::
 
 ::: check chk:arr-columns

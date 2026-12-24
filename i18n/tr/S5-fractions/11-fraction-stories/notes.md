@@ -12,7 +12,7 @@ George Pólya 1887'de Budapeşte'de doğdu ve 1985'te Kaliforniya'daki Palo Alto
 
 ## Buradan nereye
 
-S6'da aynı türden hikâyeleri ondalık gösterimler ve yüzdelerle çözersiniz: “çocukların $\frac{3}{5}$ kadarı” ifadesi “çocukların %60'ı” olur ve şerit modeli aynı biçimde işler. S9'da bu bölümdeki karşılaştırma hikâyeleri oran olur: “Ben'in bilye sayısı Kim'inkinin $\frac{3}{5}$'ü kadar” ifadesi $3 : 5$ oranıdır. S11'de hikâyeler için denklemler yazarsınız. Şeridin bir birimi bir harf olur: bir birim $u$ ise @fig:fst-compare içindeki hikâye $5u - 3u = 12$ der.
+S6'da aynı türden hikâyeleri ondalık gösterimler ve yüzdelerle çözersiniz: “çocukların $\frac{3}{5}$ kadarı” ifadesi “çocukların %60'ı” olur ve şerit modeli aynı biçimde işler. S9'da bu bölümdeki karşılaştırma hikâyeleri oran olur: “Eren'in bilye sayısı Kim'inkinin $\frac{3}{5}$'ü kadar” ifadesi $3 : 5$ oranıdır. S11'de hikâyeler için denklemler yazarsınız. Şeridin bir birimi bir harf olur: bir birim $u$ ise @fig:fst-compare içindeki hikâye $5u - 3u = 12$ der.
 
 ## Çocukla birlikte okuyan yetişkin için
 

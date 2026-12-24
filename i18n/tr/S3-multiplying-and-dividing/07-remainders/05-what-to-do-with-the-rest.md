@@ -23,11 +23,11 @@ Bölme yalnızca kaç dolu grup olduğunu ve kaç tanenin arttığını söyler.
 :::
 
 ::: example ex:rem-pages (Kalan cevaptır)
-Lan'ın 17 fotoğrafı var ve albümün her sayfasına 5 tane koyuyor. Dolu olmayan son sayfada kaç fotoğraf var? $17 \div 5 = 3 \text{ kalan } 2$, yani son sayfada 2 fotoğraf vardır.
+Canan'ın 17 fotoğrafı var ve albümün her sayfasına 5 tane koyuyor. Dolu olmayan son sayfada kaç fotoğraf var? $17 \div 5 = 3 \text{ kalan } 2$, yani son sayfada 2 fotoğraf vardır.
 :::
 
 ::: pitfall pit:rem-half-a-car (Yarım araba olmaz)
-Ben şöyle diyor: “3 kalan 2 araba gerekiyor.” Ama bir araba “3 kalan 2” olamaz. Soru, araba sayısını soruyor ve artan 2 çocuğun bütün bir arabaya ihtiyacı var. Cevap 4 arabadır.
+Eren şöyle diyor: “3 kalan 2 araba gerekiyor.” Ama bir araba “3 kalan 2” olamaz. Soru, araba sayısını soruyor ve artan 2 çocuğun bütün bir arabaya ihtiyacı var. Cevap 4 arabadır.
 :::
 
 ::: check chk:rem-story

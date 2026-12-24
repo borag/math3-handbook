@@ -15,7 +15,7 @@ Saymak için dört grup: (a) çiçekler, (b) balonlar, (c) yıldızlar, (d) kura
 :::
 
 ::: exercise exr:last-word-cookies {level=1}
-Lan bazı kurabiyeleri sayıyor: “bir, iki, üç, dört, beş, altı, yedi”. Kaç kurabiye var?
+Canan bazı kurabiyeleri sayıyor: “bir, iki, üç, dört, beş, altı, yedi”. Kaç kurabiye var?
 :::
 
 ::: exercise exr:read-dots-tallies {level=1}
@@ -39,15 +39,15 @@ Birden ona kadar sayı sözcüklerini söyleyin. Sonra dörtten başlayın ve on
 :::
 
 ::: exercise exr:who-is-wrong {level=2}
-Lan ve Ben aynı balonları sayıyor. Lan 9 diyor, Ben 8 diyor. İkisi de dikkatle yeniden sayıyor ve ikisi de 8 buluyor. Kim hata yaptı? Bu hangi hata olabilir?
+Canan ve Eren aynı balonları sayıyor. Canan 9 diyor, Eren 8 diyor. İkisi de dikkatle yeniden sayıyor ve ikisi de 8 buluyor. Kim hata yaptı? Bu hangi hata olabilir?
 :::
 
 ::: exercise exr:other-end {level=2}
-Ben, bir sıradaki 7 deniz kabuğunu sol uçtan sayıyor. Sonra onları sağ uçtan yeniden sayıyor. Bu kez son sözcüğü ne olur? Neden?
+Eren, bir sıradaki 7 deniz kabuğunu sol uçtan sayıyor. Sonra onları sağ uçtan yeniden sayıyor. Bu kez son sözcüğü ne olur? Neden?
 :::
 
 ::: exercise exr:skip-word {level=2}
-Lan bazı kalemleri sayıyor: “bir, iki, üç, beş, altı”. 5 kalem var. Ne yanlış gitti?
+Canan bazı kalemleri sayıyor: “bir, iki, üç, beş, altı”. 5 kalem var. Ne yanlış gitti?
 :::
 
 ::: exercise exr:see-six {level=2}
@@ -55,7 +55,7 @@ Altıyı saymadan bir bakışta görebileceğiniz biçimde 6 nokta çizin. Resmi
 :::
 
 ::: exercise exr:birds-and-cats {level=2}
-Parkta Lan, gördüğü kuşların ve kedilerin çetelesini tutuyor. Kuşlar için beşlik dolu bir grup ve 2 çizgi daha var. Kediler için 4 çizgi var. Lan kaç kuş gördü? Kaç kedi gördü? Lan'ın çetele çizgilerini çizin.
+Parkta Canan, gördüğü kuşların ve kedilerin çetelesini tutuyor. Kuşlar için beşlik dolu bir grup ve 2 çizgi daha var. Kediler için 4 çizgi var. Canan kaç kuş gördü? Kaç kedi gördü? Canan'ın çetele çizgilerini çizin.
 :::
 
 ::: exercise exr:count-chairs {level=3}
@@ -76,7 +76,7 @@ Bir arkadaşınızla oynayın. Arkadaşınız 1 ile 10 arasında bir sayıda el 
 
 ## Konuşalım
 
-- Lan'ın 7 elma için nasıl 8 bulduğunu ve Ben'in nasıl 6 bulduğunu bir yetişkine anlatın.
+- Canan'ın 7 elma için nasıl 8 bulduğunu ve Eren'in nasıl 6 bulduğunu bir yetişkine anlatın.
 - Bir yetişkine dağınık bir grubu nasıl saydığını sorun. Sonra ona kendi yönteminizi gösterin.
 - Daha küçük bir çocuğa ya da bir oyuncağa beş şeyi nasıl sayacağını öğretin. Her şey için bir sözcük kullanın.
 - Bir sayma kitabı için bir sayfa hazırlayın. Bir grup nesne çizin ve kaç tane olduğunu yazın. Ailenize gösterin ve saymalarına izin verin.

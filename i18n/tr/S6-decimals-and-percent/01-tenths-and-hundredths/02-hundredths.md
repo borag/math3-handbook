@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın atlayışı iki onda bir işaretinin arasında bitti. Onu adlandırmak için daha küçük parçalara ihtiyacımız var. Her onda biri yine 10 eşit parçaya böleriz.
+Canan'ın atlayışı iki onda bir işaretinin arasında bitti. Onu adlandırmak için daha küçük parçalara ihtiyacımız var. Her onda biri yine 10 eşit parçaya böleriz.
 
 ## Yüzlük kare
 
@@ -59,13 +59,13 @@ Bir yüzlük karede 6 tam sütun ve 4 hücre daha boyalıdır. Boyalı kısmı b
 :::
 
 ::: pitfall pit:tenth-seven (0.07, onda yedi değildir)
-Ben, 0.07 sayısını “onda yedi” diye okuyor. Ama 7, noktadan sonraki ikinci basamaktadır, bu yüzden yüzde birleri gösterir. 0.07 sayısı 7 yüzde birdir: 7 hücre. Onda yedi ise 0.7'dir: 7 sütun, yani 70 hücre. 0.07 içinde noktadan sonraki 0, “onda bir yok” der ve 7'yi yüzde birler basamağında tutar.
+Eren, 0.07 sayısını “onda yedi” diye okuyor. Ama 7, noktadan sonraki ikinci basamaktadır, bu yüzden yüzde birleri gösterir. 0.07 sayısı 7 yüzde birdir: 7 hücre. Onda yedi ise 0.7'dir: 7 sütun, yani 70 hücre. 0.07 içinde noktadan sonraki 0, “onda bir yok” der ve 7'yi yüzde birler basamağında tutar.
 :::
 
 ::: example ex:tenth-more-than-one (1'den büyük bir ondalık gösterim)
-Ben bir tam yüzlük kareyi ve ikinci bir karenin 25 hücresini boyuyor. Ondalık gösterimi yazın.
+Eren bir tam yüzlük kareyi ve ikinci bir karenin 25 hücresini boyuyor. Ondalık gösterimi yazın.
 
-*Cevap.* 1 bütünü ve 25 yüzde biri var, bu yüzden ondalık gösterim 1.25'tir. Tam sayılı kesir olarak bu $1\frac{25}{100}$ olur. Bu aynı zamanda Lan'ın atlayışının uzunluğudur, bunu sonraki kısımda göreceksiniz.
+*Cevap.* 1 bütünü ve 25 yüzde biri var, bu yüzden ondalık gösterim 1.25'tir. Tam sayılı kesir olarak bu $1\frac{25}{100}$ olur. Bu aynı zamanda Canan'ın atlayışının uzunluğudur, bunu sonraki kısımda göreceksiniz.
 :::
 
 ::: check chk:tenth-hundredths

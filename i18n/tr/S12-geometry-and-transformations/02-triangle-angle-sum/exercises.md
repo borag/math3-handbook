@@ -81,7 +81,7 @@ Bir dışbükey dörtgenin dört kopyasını kartondan kesin. Bu dört kopyayı,
 
 ## Konuşalım
 
-- Lan şöyle diyor: “100 üçgen ölçtüm ve toplam her zaman $180^\circ$ çıktı, o hâlde bu ispatlanmıştır.” Lan'a ne söylerdiniz?
+- Canan şöyle diyor: “100 üçgen ölçtüm ve toplam her zaman $180^\circ$ çıktı, o hâlde bu ispatlanmıştır.” Canan'a ne söylerdiniz?
 - Bir topun yüzeyinde bir üçgenin iç açıları toplamı $180^\circ$'den büyüktür. @thm:asum-triangle-sum teoreminin ispatında hangi adım top üzerinde geçerli olmaz?
 - Bir çokgenin dış açısı neden kenarların uzunluğuna bağlı değildir?
 - Küçük proje: kartondan, kenarları $4$ cm olan düzgün üçgenler, kareler, beşgenler, altıgenler ve sekizgenler kesin. Bir noktanın çevresindeki boşluğu iki ya da üç türden karoyla doldurmanın bütün yollarını bulun. Her yolu açılarla kontrol edin.

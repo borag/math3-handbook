@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başında Kim 6 gelince, Ben ise 1'den 5'e kadar bir sayı gelince kazanıyordu. Ben'in olabilirliği 6'da 5, Kim'in olabilirliği 6'da 1'di, bu yüzden oyun adil değildi.
+- Bölümün başında Kim 6 gelince, Eren ise 1'den 5'e kadar bir sayı gelince kazanıyordu. Eren'in olabilirliği 6'da 5, Kim'in olabilirliği 6'da 1'di, bu yüzden oyun adil değildi.
 - Bir şeyin olabilirliği, onun ne kadar olası olduğudur. İmkânsız, az olası, yarı yarıya, olası ve kesin sözcükleri bir olabilirlik çizgisine yerleştirilir.
 - Bütün yollar eş olasılıklı olduğunda olabilirlik, bütün yollar içinde o şeyin olduğu yolların sayısıdır (@prop:chc-count). İmkânsız olayın olabilirliği 0, kesin olayın olabilirliği 1'dir.
 - Her oyuncunun kazanma olabilirliği aynıysa oyun adildir.

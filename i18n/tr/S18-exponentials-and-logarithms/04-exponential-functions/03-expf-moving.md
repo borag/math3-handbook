@@ -62,7 +62,7 @@ Grafiği $y = 2^x$'ten üç hareketle kurun. Onu 1 birim sağa öteleyip $y = 2^
 :::
 
 ::: pitfall pit:expf-asymptote (Asimptot 0'da kalır)
-Lan $y = 2^x - 4$ grafiğini çiziyor ve eğriyi, $2^x$'te olduğu gibi solda $x$ eksenine yaklaştırıyor. Oysa her nokta 4 birim aşağı hareket etti ve asimptot da öyle: asimptot $y = -4$ doğrusudur. Eğri $x$ eksenini $2^x = 4$ olan $x = 2$'de keser. Asimptotu her zaman grafikle birlikte hareket ettirin.
+Canan $y = 2^x - 4$ grafiğini çiziyor ve eğriyi, $2^x$'te olduğu gibi solda $x$ eksenine yaklaştırıyor. Oysa her nokta 4 birim aşağı hareket etti ve asimptot da öyle: asimptot $y = -4$ doğrusudur. Eğri $x$ eksenini $2^x = 4$ olan $x = 2$'de keser. Asimptotu her zaman grafikle birlikte hareket ettirin.
 :::
 
 ## Yatay uzatmalar tabanı değiştirir

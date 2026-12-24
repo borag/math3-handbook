@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir grafik sayılarıyla doğruyu söyleyebilir ve yine de gözü aldatabilir. Kim, Ben ve Mai sınıf başkanı olmak istiyor. Kim 48 oy, Ben 50 oy, Mai 52 oy alıyor. Mai, @fig:wgr-cut içindeki iki sütun grafiğini çiziyor.
+Bir grafik sayılarıyla doğruyu söyleyebilir ve yine de gözü aldatabilir. Kim, Eren ve Mai sınıf başkanı olmak istiyor. Kim 48 oy, Eren 50 oy, Mai 52 oy alıyor. Mai, @fig:wgr-cut içindeki iki sütun grafiğini çiziyor.
 
 ::: figure fig:wgr-cut {fig=s8-wgr-cut width=1}
 Aynı oylar, 48, 50 ve 52, iki sütun grafiğinde. (a) Ölçek 0'dan başlıyor. (b) Ölçek 46'dan başlıyor, bu yüzden Mai'nin sütunu Kim'inkinin 3 katı yüksek görünüyor.
@@ -24,10 +24,10 @@ Adımlar 0'dan başlayarak eşitse, miktarın her birimi sütuna aynı uzunluğu
 
 Çizgi grafiği farklıdır. Çizgi grafiğini inişleri ve çıkışları için okursunuz, bu yüzden ölçeği ölçümlere yakın bir yerden başlayabilir. Bunu @sec:lgraph-scale kısmında gördünüz. Ölçeğin altındaki zikzak, okuyucuya bir parçanın kesildiğini söyler. Sütun grafiğinde okuyucu uzunlukları karşılaştırır, bu yüzden ölçeği 0'dan başlatın.
 
-İkinci hile resimleri kullanır. Ben'in sınıfı 10 kg, Mai'nin sınıfı 20 kg kâğıt topluyor. @fig:wgr-picture içindeki (a) grafiğinde Mai'nin kutusu Ben'in kutusundan iki kat yüksek ve aynı zamanda iki kat geniştir.
+İkinci hile resimleri kullanır. Eren'in sınıfı 10 kg, Mai'nin sınıfı 20 kg kâğıt topluyor. @fig:wgr-picture içindeki (a) grafiğinde Mai'nin kutusu Eren'in kutusundan iki kat yüksek ve aynı zamanda iki kat geniştir.
 
 ::: figure fig:wgr-picture {fig=s8-wgr-picture width=1}
-Ben'in sınıfı 10 kg, Mai'nin sınıfı 20 kg kâğıt topluyor. (a) Mai'nin kutusu iki kat yüksek ve iki kat geniş, bu yüzden 4 kat büyük görünüyor. (b) Adil bir şekil grafiği: her 10 kg için bir kutu.
+Eren'in sınıfı 10 kg, Mai'nin sınıfı 20 kg kâğıt topluyor. (a) Mai'nin kutusu iki kat yüksek ve iki kat geniş, bu yüzden 4 kat büyük görünüyor. (b) Adil bir şekil grafiği: her 10 kg için bir kutu.
 :::
 
 Bir dikdörtgenin alanı uzunluğu ile genişliğinin çarpımıdır (@sec:arect-length-times-width). İki kat yüksek ve iki kat geniş olunca alan $2 \times 2 = 4$ kat büyür. Böylece göz, iki kat değil 4 kat kâğıt görür. (b) grafiği adildir: her kutu 10 kg'dır ve Mai'nin 2 kutusu var.

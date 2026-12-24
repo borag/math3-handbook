@@ -43,7 +43,7 @@ Bir şişe 2 L su alıyor. Bu şişeden 200 mL'lik kaç kupa doldurabilirsiniz?
 :::
 
 ::: pitfall pit:kgl-tall-glass (Uzun olan her zaman daha fazla değildir)
-Ben'in uzun ince bir bardağı ve kısa geniş bir bardağı var. Su daha yüksek olduğu için uzun bardağın daha fazla aldığını söylüyor. Ama sığa yalnızca yüksekliğe bağlı değildir. Geniş bir bardak, daha alçak bir seviyeyle daha fazla alabilir. Karşılaştırmak için bir bardaktaki suyu bir ölçü kabına boşaltın, okuyun, sonra aynısını öbür bardakla yapın.
+Eren'in uzun ince bir bardağı ve kısa geniş bir bardağı var. Su daha yüksek olduğu için uzun bardağın daha fazla aldığını söylüyor. Ama sığa yalnızca yüksekliğe bağlı değildir. Geniş bir bardak, daha alçak bir seviyeyle daha fazla alabilir. Karşılaştırmak için bir bardaktaki suyu bir ölçü kabına boşaltın, okuyun, sonra aynısını öbür bardakla yapın.
 :::
 
 ::: check chk:kgl-litres

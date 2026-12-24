@@ -51,7 +51,7 @@ Her sayıda toplam kaç onluk vardır? (a) 400 (b) 520 (c) 999
 :::
 
 ::: exercise exr:hun-find-mistake {level=2}
-Ben “altı yüz otuz” sayısını 60030 diye yazıyor. Lan 408 sayısını “kırk sekiz” diye okuyor. Her seferinde neyin yanlış gittiğini söyleyin ve düzeltin.
+Eren “altı yüz otuz” sayısını 60030 diye yazıyor. Canan 408 sayısını “kırk sekiz” diye okuyor. Her seferinde neyin yanlış gittiğini söyleyin ve düzeltin.
 :::
 
 ::: exercise exr:hun-three-cards {level=3}
@@ -59,7 +59,7 @@ Ben “altı yüz otuz” sayısını 60030 diye yazıyor. Lan 408 sayısını �
 :::
 
 ::: exercise exr:hun-21-blocks {level=3}
-Lan 246 sayısını 2 plaka, 4 çubuk ve 6 küçük küple gösteriyor. Bu 12 blok eder. 246 sayısını tam 21 blokla gösterebilir misiniz? Değiştirmeleri kullanın.
+Canan 246 sayısını 2 plaka, 4 çubuk ve 6 küçük küple gösteriyor. Bu 12 blok eder. 246 sayısını tam 21 blokla gösterebilir misiniz? Değiştirmeleri kullanın.
 :::
 
 ::: exercise exr:hun-riddles {level=3}

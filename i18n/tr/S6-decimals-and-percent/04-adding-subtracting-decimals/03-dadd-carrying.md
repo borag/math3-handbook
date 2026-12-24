@@ -47,7 +47,7 @@ Noktadan sonra iki rakamı olan iki sayı alın, örneğin 3.67 ve 2.85. Yüzde 
 Demek ki eldeler için yeni bir kurala gerek yoktur. Boş basamakları sıfırlarla doldurun ki iki sayının da noktadan sonra aynı sayıda rakamı olsun. Sonra doğal sayılarda olduğu gibi toplayın ve noktayı yerine koyun.
 
 ::: example ex:dadd-race (İki koşu)
-Ben pistin çevresini 58.75 saniyede koşuyor. Sonra ikinci kez koşuyor ve bu koşu 61.4 saniye sürüyor. Toplam ne kadar süre koşar? $58.75 + 61.40$ yazın. Yüzde birler: $5 + 0 = 5$. Onda birler: $7 + 4 = 11$. 1 yazın, 1 elde var. Birler: $1 + 8 + 1 = 10$. 0 yazın, 1 elde var. Onlar: $1 + 5 + 6 = 12$. 12 yazın. Demek ki Ben toplam 120.15 saniye koşar.
+Eren pistin çevresini 58.75 saniyede koşuyor. Sonra ikinci kez koşuyor ve bu koşu 61.4 saniye sürüyor. Toplam ne kadar süre koşar? $58.75 + 61.40$ yazın. Yüzde birler: $5 + 0 = 5$. Onda birler: $7 + 4 = 11$. 1 yazın, 1 elde var. Birler: $1 + 8 + 1 = 10$. 0 yazın, 1 elde var. Onlar: $1 + 5 + 6 = 12$. 12 yazın. Demek ki Eren toplam 120.15 saniye koşar.
 :::
 
 ::: pitfall pit:dadd-carry-lost (Noktanın üzerinden geçen eldeyi unutmak kolaydır)

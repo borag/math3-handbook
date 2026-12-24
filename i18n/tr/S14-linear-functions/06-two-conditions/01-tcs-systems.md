@@ -77,7 +77,7 @@ Adım 5. İki denklemde de kontrol edin: $28 + 12 = 40$ ve $4 \times 28 + 7 \tim
 $a = b$ olduğunda önerme uygulanamaz. O zaman $x + y = s$ olan her ikili için $ax + by = a(x + y) = as$ olur. $c = as$ ise birinci doğrunun her ikilisi sistemi sağlar. $c \neq as$ ise hiçbir ikili sağlamaz. Bu iki durumu Kısım 3 inceler.
 
 ::: pitfall pit:tcs-one-test (Tek kontrol yetmez)
-Lan, $(1, 6)$ ikilisinin Mai'nin sistemini sağladığını söylüyor, çünkü $2 \times 1 + 5 \times 6 = 32$. Yalnızca ikinci denklemi kontrol etti. Birincisi tutmuyor: $1 + 6 = 7$, 10 değil. İkiliyi her zaman sistemin her denkleminde yerine koyun. Tek bir denklemi sağlayan ikili o denklemin çözümüdür, sistemin çözümü değildir.
+Canan, $(1, 6)$ ikilisinin Mai'nin sistemini sağladığını söylüyor, çünkü $2 \times 1 + 5 \times 6 = 32$. Yalnızca ikinci denklemi kontrol etti. Birincisi tutmuyor: $1 + 6 = 7$, 10 değil. İkiliyi her zaman sistemin her denkleminde yerine koyun. Tek bir denklemi sağlayan ikili o denklemin çözümüdür, sistemin çözümü değildir.
 :::
 
 ::: check chk:tcs-systems

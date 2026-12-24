@@ -25,7 +25,7 @@ Dört sınıfın kutularını bulmak için sütunları toplayın: $35 + 50 + 20 
 :::
 
 ::: pitfall pit:bgr-squares-not-cans (Kareler kutu değildir)
-Lan, sütunu 4 kare yüksekliğinde olduğu için 3C sınıfının 4 kutu topladığını söylüyor. Ama her kare 5 kutuyu gösterir. 3C sınıfı $4 \times 5 = 20$ kutu toplamıştır.
+Canan, sütunu 4 kare yüksekliğinde olduğu için 3C sınıfının 4 kutu topladığını söylüyor. Ama her kare 5 kutuyu gösterir. 3C sınıfı $4 \times 5 = 20$ kutu toplamıştır.
 :::
 
 ::: check chk:bgr-cans

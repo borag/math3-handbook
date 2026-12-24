@@ -6,15 +6,15 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben okul şenliğine gidiyor. 5 tane tek çıkartma alıyor. Sonra 3 paket çıkartma alıyor, her pakette 4 çıkartma var. @fig:s4-ord-opening içindeki resme bakın.
+Eren okul şenliğine gidiyor. 5 tane tek çıkartma alıyor. Sonra 3 paket çıkartma alıyor, her pakette 4 çıkartma var. @fig:s4-ord-opening içindeki resme bakın.
 
 ::: figure fig:s4-ord-opening {fig=s4-ord-opening width=1}
-Ben'in çıkartmaları. Solda 5 tek çıkartma var. Sağda 3 paket var, her pakette 4 çıkartma.
+Eren'in çıkartmaları. Solda 5 tek çıkartma var. Sağda 3 paket var, her pakette 4 çıkartma.
 :::
 
-Ben çıkartmalarının sayısını tek bir satırda yazıyor: $5 + 3 \times 4$. Lan bunu soldan sağa doğru hesaplıyor. “Beş ile üç sekiz eder, sekiz çarpı dört de 32 eder,” diyor. Kim ise resimdeki çıkartmaları sayıyor. “Ben 17 tane sayıyorum,” diyor. Sayılardan ve işaretlerden oluşan tek bir satır iki cevap veriyor. İki kız da haklı olamaz.
+Eren çıkartmalarının sayısını tek bir satırda yazıyor: $5 + 3 \times 4$. Canan bunu soldan sağa doğru hesaplıyor. “Beş ile üç sekiz eder, sekiz çarpı dört de 32 eder,” diyor. Kim ise resimdeki çıkartmaları sayıyor. “Ben 17 tane sayıyorum,” diyor. Sayılardan ve işaretlerden oluşan tek bir satır iki cevap veriyor. İki kız da haklı olamaz.
 
-Kim haklı: Ben'in 17 çıkartması var. Bu bölümde bunun nedenini ve parantezlerin işlem sırasını nasıl değiştirdiğini öğreneceksiniz.
+Kim haklı: Eren'in 17 çıkartması var. Bu bölümde bunun nedenini ve parantezlerin işlem sırasını nasıl değiştirdiğini öğreneceksiniz.
 
 ## Hedefler
 

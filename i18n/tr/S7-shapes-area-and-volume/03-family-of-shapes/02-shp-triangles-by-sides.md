@@ -59,7 +59,7 @@ Bir eşkenar üçgenin her açısı $60^\circ$'dir.
 Demek ki bir eşkenar üçgenin kenarları da açıları da eşittir. Bu, üç kenarlı düzgün çokgendir ve Kısım 1'deki tabloda yer alan düzgün üçgendir.
 
 ::: pitfall pit:shp-iso-turned (Eşit kenarlar herhangi bir yöne bakabilir)
-Lan, bir ikizkenar üçgenin tabanı üzerinde durması ve tepesinin yukarıda olması gerektiğini düşünüyor. Ama üçgeni sayfada döndürebilirsiniz ve kenarları uzunluklarını korur. Bir ikizkenar üçgen bacaklarından biri üzerinde yatabilir ya da aşağıya bakabilir. Tabanı bulmak için önce eşit olan iki kenarı arayın. Üçüncü kenar, nerede olursa olsun, tabandır.
+Canan, bir ikizkenar üçgenin tabanı üzerinde durması ve tepesinin yukarıda olması gerektiğini düşünüyor. Ama üçgeni sayfada döndürebilirsiniz ve kenarları uzunluklarını korur. Bir ikizkenar üçgen bacaklarından biri üzerinde yatabilir ya da aşağıya bakabilir. Tabanı bulmak için önce eşit olan iki kenarı arayın. Üçüncü kenar, nerede olursa olsun, tabandır.
 :::
 
 ::: check chk:shp-sides

@@ -39,7 +39,7 @@ Bir ölçek onar onar artıyor. Bir sütun, 0'dan sonraki dördüncü işarette 
 :::
 
 ::: exercise exr:bgr-scale-five {level=2}
-Bir sütun grafiğinin ölçeği beşer beşer artıyor. Lan'ın sütunu 6 kare, Ben'in sütunu 4 kare yüksekliğinde. Lan'ın sütunu, Ben'inkinden kaç fazla gösteriyor?
+Bir sütun grafiğinin ölçeği beşer beşer artıyor. Canan'ın sütunu 6 kare, Eren'in sütunu 4 kare yüksekliğinde. Canan'ın sütunu, Eren'inkinden kaç fazla gösteriyor?
 :::
 
 ::: exercise exr:bgr-missing {level=2}
@@ -55,7 +55,7 @@ Bir parktaki kuş sayıları için ikişer ikişer artan ölçekli bir sütun gr
 :::
 
 ::: exercise exr:bgr-wrong-graph {level=3}
-Ben, 4, 8 ve 12 olan 3 sayı için bir sütun grafiği çiziyor. 8'in sütununu 4'ün sütununun iki katı genişlikte çiziyor. Grafiği gözü neden yanıltır?
+Eren, 4, 8 ve 12 olan 3 sayı için bir sütun grafiği çiziyor. 8'in sütununu 4'ün sütununun iki katı genişlikte çiziyor. Grafiği gözü neden yanıltır?
 :::
 
 ::: exercise exr:bgr-find-scale {level=3}
@@ -67,7 +67,7 @@ Bir sütun grafiği için dört sayı uydurun: toplam 30 olsun, en uzun sütun e
 :::
 
 ::: exercise exr:bgr-fair-die {level=3}
-Ben bir zarı 60 kez atıyor. Grafiğindeki her sütunun yaklaşık ne kadar yüksek olacağını düşünüyorsunuz? Sütunların hepsi neden aynı olmayabilir?
+Eren bir zarı 60 kez atıyor. Grafiğindeki her sütunun yaklaşık ne kadar yüksek olacağını düşünüyorsunuz? Sütunların hepsi neden aynı olmayabilir?
 :::
 
 ## Konuşalım

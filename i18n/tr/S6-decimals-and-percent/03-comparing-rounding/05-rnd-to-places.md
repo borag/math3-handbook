@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben 60 m koşuyor ve Kim süreyi kronometreyle ölçüyor. Kronometre 9.47 saniyeyi gösteriyor. Kim süreyi, her süre için bir ondalık basamak bulunan bir tabloya yazıyor. En yakın tam saniye olan 9, 9.47'den çok uzak. Bu yüzden Kim süreyi bir ondalık basamağa, yani en yakın onda bire yuvarlıyor.
+Eren 60 m koşuyor ve Kim süreyi kronometreyle ölçüyor. Kronometre 9.47 saniyeyi gösteriyor. Kim süreyi, her süre için bir ondalık basamak bulunan bir tabloya yazıyor. En yakın tam saniye olan 9, 9.47'den çok uzak. Bu yüzden Kim süreyi bir ondalık basamağa, yani en yakın onda bire yuvarlıyor.
 
 ## Sonraki basamağa bakın
 
 Kural, doğal sayılardaki kuralla aynıdır. Bir ondalık basamağa yuvarlamak için yüzde birler basamağındaki rakama, yani hemen sağdaki basamağın rakamına bakın. İki ondalık basamağa yuvarlamak için binde birler basamağındaki rakama bakın. Bu rakam 5 ya da daha büyükse yukarı yuvarlayın. 4 ya da daha küçükse aşağı yuvarlayın.
 
-9.47 sayısında 7 yüzde bir var. 7, 5'ten büyük olduğu için yukarı yuvarlarız: $9.47 \approx 9.5$. Ben'in tablodaki süresi 9.5 saniyedir.
+9.47 sayısında 7 yüzde bir var. 7, 5'ten büyük olduğu için yukarı yuvarlarız: $9.47 \approx 9.5$. Eren'in tablodaki süresi 9.5 saniyedir.
 
 @fig:rnd-to-places (a) içindeki doğruya bakın. Doğru, yüzde birlerle 2.9'dan 3.0'a gider. 2.97 sayısı ortanın, yani 2.95'in ötesindedir. Bu yüzden bir ondalık basamağa 2.97 yukarı yuvarlanır ve 3.0 olur. 9 onda bir ile 1 onda bir daha 10 onda bir eder, bu da bir bütündür. $2.97 \approx 3.0$ yazarız. (b) içinde doğru, binde birlerle 0.34'ten 0.35'e gider. 0.348 sayısı ortanın, yani 0.345'in ötesindedir. Bu yüzden iki ondalık basamağa $0.348 \approx 0.35$ olur.
 
@@ -37,7 +37,7 @@ Bir ondalık basamağa yuvarlayın. 6.042 sayısında 4 yüzde bir var, bu yüzd
 :::
 
 ::: pitfall pit:rnd-keep-zero (Sıfırı koruyun)
-Ben 2.97'yi bir ondalık basamağa yuvarlıyor ve 3 yazıyor. 3 ve 3.0 sayıları eşittir. Ama soru bir ondalık basamak istiyor, bu yüzden cevapta noktadan sonra bir rakam olmalıdır. 3.0 içindeki 0, okuyan kişiye sayının en yakın onda bire göre doğru olduğunu söyler. $2.97 \approx 3.0$ yazın.
+Eren 2.97'yi bir ondalık basamağa yuvarlıyor ve 3 yazıyor. 3 ve 3.0 sayıları eşittir. Ama soru bir ondalık basamak istiyor, bu yüzden cevapta noktadan sonra bir rakam olmalıdır. 3.0 içindeki 0, okuyan kişiye sayının en yakın onda bire göre doğru olduğunu söyler. $2.97 \approx 3.0$ yazın.
 :::
 
 ::: check chk:rnd-places

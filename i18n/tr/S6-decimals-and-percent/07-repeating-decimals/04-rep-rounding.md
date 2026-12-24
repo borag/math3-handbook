@@ -33,7 +33,7 @@ Hesap makinesi de yuvarlar. Ekranında yalnızca birkaç rakama yer vardır. @fi
 $1 \div 3$ için hesap makinesi yedinci 3'ten sonraki rakamları keser. $2 \div 3$ için son rakamı yukarı yuvarlayarak 7 yapar. İki ekran da kesin değeri göstermez. Ekran rakamlarla dolduğunda şunu düşünün: bu bir devirli ondalık gösterim mi? Emin olmak için bu bölümdeki testi kesre uygulayın.
 
 ::: pitfall pit:rep-round-then-multiply (Yuvarlanmış sayı kesin değildir)
-Ben, $\frac{1}{3}$ sayısını 0.33 diye yuvarlıyor. Sonra 3 ile çarpıp $0.33 \times 3 = 0.99$ buluyor. Oysa $\frac{1}{3} \times 3 = 1$ eder. Yuvarlanmış 0.33 sayısı $\frac{1}{3}$'den biraz küçüktür, bu yüzden çarpımı da 1'den biraz küçüktür. Hesap yaparken $\frac{1}{3}$ kesrini mümkün olduğunca uzun süre koruyun ve yalnızca en sonda yuvarlayın.
+Eren, $\frac{1}{3}$ sayısını 0.33 diye yuvarlıyor. Sonra 3 ile çarpıp $0.33 \times 3 = 0.99$ buluyor. Oysa $\frac{1}{3} \times 3 = 1$ eder. Yuvarlanmış 0.33 sayısı $\frac{1}{3}$'den biraz küçüktür, bu yüzden çarpımı da 1'den biraz küçüktür. Hesap yaparken $\frac{1}{3}$ kesrini mümkün olduğunca uzun süre koruyun ve yalnızca en sonda yuvarlayın.
 :::
 
 ## Oyun: Biter mi, devreder mi?

@@ -41,7 +41,7 @@ Kutuyu doldurun: $\frac{3}{4} = \frac{\square}{20}$. Payda 4, 20 oldu. Şunu sor
 :::
 
 ::: pitfall pit:equiv-add-same (Aynı sayıyı eklemeyin)
-Lan, $\frac{1}{2}$ kesrinin payına ve paydasına 1 ekliyor ve $\frac{2}{3}$ buluyor. Ama $\frac{2}{3}$, $\frac{1}{2}$ kesrinden büyüktür. Üçte birlere bölünmüş bir doğruya bakın: $\frac{2}{3}$ ortanın sağındadır. Aynı sayıyı eklemek miktarı korumaz. Aynı sayıyla çarpmak korur, çünkü bu, her parçayı eşit parçalara kesmekle aynı şeydir.
+Canan, $\frac{1}{2}$ kesrinin payına ve paydasına 1 ekliyor ve $\frac{2}{3}$ buluyor. Ama $\frac{2}{3}$, $\frac{1}{2}$ kesrinden büyüktür. Üçte birlere bölünmüş bir doğruya bakın: $\frac{2}{3}$ ortanın sağındadır. Aynı sayıyı eklemek miktarı korumaz. Aynı sayıyla çarpmak korur, çünkü bu, her parçayı eşit parçalara kesmekle aynı şeydir.
 :::
 
 ::: check chk:equiv-multiply

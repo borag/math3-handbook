@@ -51,7 +51,7 @@ Hangi kare sırası için 61 çubuk gerekir? $3n + 1$ kuralını kullanın.
 :::
 
 ::: exercise exr:ltr-mistakes {level=2}
-Her birindeki hatayı bulun ve doğru sonucu yazın. (a) Ben $2n + 1$'i $n = 10$ için hesaplıyor ve 22 buluyor. (b) Lan $5n$'yi $n = 3$ için hesaplıyor ve 53 buluyor.
+Her birindeki hatayı bulun ve doğru sonucu yazın. (a) Eren $2n + 1$'i $n = 10$ için hesaplıyor ve 22 buluyor. (b) Canan $5n$'yi $n = 3$ için hesaplıyor ve 53 buluyor.
 :::
 
 ::: exercise exr:ltr-legs {level=2}
@@ -71,7 +71,7 @@ Kuralı $7n + 3$ olan listenin ilk 4 sayısını yazın. Hangi adım 73'ü verir
 :::
 
 ::: exercise exr:ltr-children {level=3}
-Bir okul gezisinde her yetişkine 8 çocuk düşüyor. Yetişkin sayısına $a$, çocuk sayısına $c$ deyin. Ben $a = 8c$ yazıyor. Onun kuralını 2 yetişkinle deneyin. Doğru kuralı yazın.
+Bir okul gezisinde her yetişkine 8 çocuk düşüyor. Yetişkin sayısına $a$, çocuk sayısına $c$ deyin. Eren $a = 8c$ yazıyor. Onun kuralını 2 yetişkinle deneyin. Doğru kuralı yazın.
 :::
 
 ## Konuşalım

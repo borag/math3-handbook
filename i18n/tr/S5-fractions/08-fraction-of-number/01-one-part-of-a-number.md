@@ -10,7 +10,7 @@ Bölüm 1'de 12 sayma pulundan oluşan bir grubu 4 eşit gruba ayırdınız. Bir
 
 ## Eşit gruplar
 
-12'nin $\frac{1}{3}$'ini bulmak için, Lan'ın kirazlarla yaptığı gibi 12'yi 3 eşit gruba ayırın. Sonra bir gruptaki nesneleri sayın. Her grupta 4 nesne var, çünkü $3 \times 4 = 12$. Demek ki 12'nin $\frac{1}{3}$'i 4'tür.
+12'nin $\frac{1}{3}$'ini bulmak için, Canan'ın kirazlarla yaptığı gibi 12'yi 3 eşit gruba ayırın. Sonra bir gruptaki nesneleri sayın. Her grupta 4 nesne var, çünkü $3 \times 4 = 12$. Demek ki 12'nin $\frac{1}{3}$'i 4'tür.
 
 Bu bir bölmedir. 12'yi 3 eşit gruba paylaştırırız, bu yüzden bir grup $12 \div 3 = 4$ olur.
 
@@ -39,7 +39,7 @@ Bir sayının $\frac{1}{n}$'ini bulmak için sayıyı $n$'ye bölün. Örneğin 
 :::
 
 ::: example ex:of-tenth-90 (90'ın onda biri)
-Ben'in 90 çıkartması var. Bunların $\frac{1}{10}$'ini Kim'e veriyor. Kim kaç çıkartma alır? 90'ın onda biri $90 \div 10 = 9$'dur. Kim 9 çıkartma alır.
+Eren'in 90 çıkartması var. Bunların $\frac{1}{10}$'ini Kim'e veriyor. Kim kaç çıkartma alır? 90'ın onda biri $90 \div 10 = 9$'dur. Kim 9 çıkartma alır.
 :::
 
 ::: pitfall pit:of-divide-by-denominator (Çizginin altındaki sayıya bölün)

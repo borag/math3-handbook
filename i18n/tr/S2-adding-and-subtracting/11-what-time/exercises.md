@@ -47,7 +47,7 @@ Okul servisi okula 8:20'de varıyor. Yolculuk 25 dakika sürüyor. Servis ne zam
 :::
 
 ::: exercise exr:time-wrong {level=2}
-Ben şöyle diyor: “2:50'den 3:10'a kadar 60 dakikadır, çünkü $310 - 250 = 60$.” Burada yanlış olan nedir? Gerçekte ne kadar sürer?
+Eren şöyle diyor: “2:50'den 3:10'a kadar 60 dakikadır, çünkü $310 - 250 = 60$.” Burada yanlış olan nedir? Gerçekte ne kadar sürer?
 :::
 
 ::: exercise exr:time-week-count {level=2}

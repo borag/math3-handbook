@@ -61,7 +61,7 @@ Leo, 10 öğrencinin çok az olduğunu düşünüyor ve gelecek hafta kütüphan
 :::
 
 ::: check chk:smp-bias
-1. Ben, okula nasıl gidildiğini öğrenmek için otobüs durağında bekleyen öğrencilere soruyor. Örneklem yanlı mı? Hangi yönde?
+1. Eren, okula nasıl gidildiğini öğrenmek için otobüs durağında bekleyen öğrencilere soruyor. Örneklem yanlı mı? Hangi yönde?
 2. Bir internet sitesi okurlarına soruyor: “Bu siteyi beğeniyor musunuz?” Cevapların örneklemi neden yanlıdır?
 3. Bir okulda satranç kulübünde 20 öğrenci var ve bunlar geceleri ortalama 8 saat uyuyor. Diğer 30 öğrenci ortalama 9 saat uyuyor. 50 öğrencinin tamamının aritmetik ortalamasını bulun.
 4. Leo'nun kütüphanede daha fazla öğrenciye sorması neden işe yaramaz?

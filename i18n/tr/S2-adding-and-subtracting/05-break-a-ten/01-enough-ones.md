@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in 58 çıkartması var. Kim'e 23 çıkartma veriyor. Ben'in kaç çıkartması kalır? $58 - 23$ işlemini onluk taban bloklarıyla bulalım.
+Eren'in 58 çıkartması var. Kim'e 23 çıkartma veriyor. Eren'in kaç çıkartması kalır? $58 - 23$ işlemini onluk taban bloklarıyla bulalım.
 
 58'i 5 çubuk ve 8 küçük küple kurun. Sonra 23'ü çıkarın: bu 2 çubuk ve 3 küçük küptür. @fig:break-enough (a) içinde çıkardığınız blokların üzerinde çarpı vardır.
 
@@ -14,7 +14,7 @@ Ben'in 58 çıkartması var. Kim'e 23 çıkartma veriyor. Ben'in kaç çıkartma
 $58 - 23$. (a) 58, 5 çubuk ve 8 küçük küp olarak. 2 çubuk ve 3 küçük küp çıkarılır. (b) Aynı çıkarma, alt alta.
 :::
 
-Kalanı sayın. 3 çubuk ve 5 küçük küp var. Bu 35'tir. Demek ki $58 - 23 = 35$ ve Ben'in 35 çıkartması kalır.
+Kalanı sayın. 3 çubuk ve 5 küçük küp var. Bu 35'tir. Demek ki $58 - 23 = 35$ ve Eren'in 35 çıkartması kalır.
 
 Blokları her seferinde çizmeniz gerekmez. Birlikleri birliklerden çıkarın: $8 - 3 = 5$. Sonra onlukları onluklardan çıkarın: $5 - 2 = 3$. Cevapta 3 onluk ve 5 birlik vardır. @fig:break-enough (b) içinde iki sayıyı alt alta yazarız: birlikler birliklerin, onluklar onlukların altına gelir. Çizgi bir eşittir işareti gibidir. Cevap onun altına yazılır. Bu yazma biçimini Bölüm 6 daha ayrıntılı anlatır.
 

@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Beş arkadaş, Ana, Ben, Chi, Dan ve Eva, bir yılbaşı çekilişi yapıyor. Her arkadaş bir karta bir isim yazar, beş kart bir şapkaya girer ve her arkadaş bir kart çeker. Sonra her arkadaş kartında adı yazan kişiye küçük bir hediye alır. Bir arkadaş kendi adını çekerse çekiliş başarısız olur. Kartları çekmenin $5! = 120$ yolu vardır. Bunlardan kaçı başarısız olmaz?
+Beş arkadaş, Ana, Eren, Chi, Dan ve Eva, bir yılbaşı çekilişi yapıyor. Her arkadaş bir karta bir isim yazar, beş kart bir şapkaya girer ve her arkadaş bir kart çeker. Sonra her arkadaş kartında adı yazan kişiye küçük bir hediye alır. Bir arkadaş kendi adını çekerse çekiliş başarısız olur. Kartları çekmenin $5! = 120$ yolu vardır. Bunlardan kaçı başarısız olmaz?
 
 ::: figure fig:inx-opening {fig=s21-inx-opening width=0.9}
 Bir yılbaşı çekilişi. Her arkadaştan çektiği karttaki isme bir ok gider. Bu çekilişte hiçbir arkadaş kendi adını çekmedi, bu yüzden çekiliş başarısız olmaz.
 :::
 
-Doğrudan saymak zordur. Ana'nın Ana'yı çekmediği, Ben'in Ben'i çekmediği ve beş arkadaşın hepsi için böyle sürdüğü çekilişleri istiyoruz. Her “değil” bazı çekilişleri eler ama elenen çekilişler birbiriyle çakışır. Bir çekiliş aynı anda hem Ana hem Ben için başarısız olabilir. Bu bölüm, böyle sayımlar için iki araç verir. Birinci araç, istemediğimiz durumları sayar ve bunları bütün durumlardan çıkarır. İkinci araç olan içerme-dışlama ilkesi, çakışan kümelerin birleşimini hiçbir durumu iki kez saymadan sayar. Bölümün sonunda iki araç birlikte cevabı verir: 120 çekilişin 44'ü başarısız olmaz.
+Doğrudan saymak zordur. Ana'nın Ana'yı çekmediği, Eren'in Eren'i çekmediği ve beş arkadaşın hepsi için böyle sürdüğü çekilişleri istiyoruz. Her “değil” bazı çekilişleri eler ama elenen çekilişler birbiriyle çakışır. Bir çekiliş aynı anda hem Ana hem Eren için başarısız olabilir. Bu bölüm, böyle sayımlar için iki araç verir. Birinci araç, istemediğimiz durumları sayar ve bunları bütün durumlardan çıkarır. İkinci araç olan içerme-dışlama ilkesi, çakışan kümelerin birleşimini hiçbir durumu iki kez saymadan sayar. Bölümün sonunda iki araç birlikte cevabı verir: 120 çekilişin 44'ü başarısız olmaz.
 
 ::: note {for=teachers}
 @sec:inx-complement bir kümenin tümleyenini sayar ve bunu bütünden çıkarır. Ayrıca iskambil elleriyle sık yapılan iki kez sayma hatasını ve bunun iki çaresini gösterir. @sec:inx-two Venn şemaları çizer ve iki kümenin birleşimi için kuralı ispatlar. @sec:inx-three üç küme için kuralı, her elemanın kaç kez sayıldığını sayarak ispatlar, sonra herhangi sayıda küme için içerme-dışlama ilkesini ifade eder ve ispatlar. @sec:inx-derange ilkeyi düzensiz sıralamaları, yani başarısız olmayan yılbaşı çekilişlerini saymak için kullanır. Bu bölümde sık yapılan hata, bir durumu iki kez saymaktır. Öğrencilerden, yöntemlerinin iki yolla verdiği bir nesneyi göstermelerini isteyin. Bulurlarsa yöntem fazla sayıyordur.

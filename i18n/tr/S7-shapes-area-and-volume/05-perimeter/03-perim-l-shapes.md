@@ -25,7 +25,7 @@ Artık altı kenarın hepsi biliniyor: 10 m, 3 m, 6 m, 4 m, 4 m ve 7 m. Çevresi
 :::
 
 ::: pitfall pit:perim-wrong-side (Doğru kenarları çıkarın)
-Lan, basamağın yatay kenarını $7 - 4 = 3$ m diye buluyor. Ama 7 m yukarı giden sol kenardır, basamak kenarı ise yatay gider. Bir kenarı yalnızca aynı yönde giden kenarlarla karşılaştırın: yatay kenarları yatay kenarlarla, düşey kenarları düşey kenarlarla. @fig:perim-l-shape içindeki (b) resminde olduğu gibi onları iki renge boyayın.
+Canan, basamağın yatay kenarını $7 - 4 = 3$ m diye buluyor. Ama 7 m yukarı giden sol kenardır, basamak kenarı ise yatay gider. Bir kenarı yalnızca aynı yönde giden kenarlarla karşılaştırın: yatay kenarları yatay kenarlarla, düşey kenarları düşey kenarlarla. @fig:perim-l-shape içindeki (b) resminde olduğu gibi onları iki renge boyayın.
 :::
 
 ## Merdiven hilesi

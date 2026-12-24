@@ -82,6 +82,6 @@ bir $t(9)$ değeridir. $T \sim t(9)$ için $|T| \ge 4.06$ olasılığı 0.0028'd
 
 ::: check chk:sdist-t
 1. $T \sim t(10)$ olsun. $t_{10,0.025} = 2.228$ değerini kullanarak $\mathbb{P}(-2.228 \le T \le 2.228)$ ve $\mathbb{P}(T < -2.228)$ değerlerini bulun.
-2. Lan 9 şişeyi ölçüyor: $\overline{x} = 502.1$ ml ve $s = 2.4$ ml. $\mu = 500$ için studentlaştırılmış ortalamayı hesaplayın ve $t_{8,0.025} = 2.306$ ile karşılaştırın.
+2. Canan 9 şişeyi ölçüyor: $\overline{x} = 502.1$ ml ve $s = 2.4$ ml. $\mu = 500$ için studentlaştırılmış ortalamayı hesaplayın ve $t_{8,0.025} = 2.306$ ile karşılaştırın.
 3. $t(2)$ dağılımının ortalaması olduğu hâlde varyansı neden yoktur?
 :::

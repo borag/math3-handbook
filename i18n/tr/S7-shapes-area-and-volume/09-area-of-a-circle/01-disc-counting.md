@@ -64,5 +64,5 @@ Bölüm 8'de çemberin uzunluğunun çapın $\pi$ katı olduğunu buldunuz ve $\
 ::: check chk:disc-count
 1. 1 cm'lik karelerin üzerindeki bir daire 45 tam kare kaplıyor. 24 kesilmiş kare var ve bunların 12'sinin yarıdan fazlası içeride. Dairenin alanını tahmin edin.
 2. Bir dairenin yarıçapı 4 cm. Alanı hangi iki alanın arasındadır?
-3. Lan, yarıçapı 6 cm olan bir dairenin alanının $150\ \text{cm}^2$ olduğunu söylüyor. @prop:disc-trap ile Lan'ın yanıldığını gösterin.
+3. Canan, yarıçapı 6 cm olan bir dairenin alanının $150\ \text{cm}^2$ olduğunu söylüyor. @prop:disc-trap ile Canan'ın yanıldığını gösterin.
 :::

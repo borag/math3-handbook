@@ -39,7 +39,7 @@ Aynı ızgara üzerinde iki çizgi grafiği: bir haftalık öğle sıcaklığı,
 :::
 
 ::: exercise exr:lgraph-candle {level=2}
-Lan bir mum yakıyor ve boyunu her 10 dakikada bir ölçüyor.
+Canan bir mum yakıyor ve boyunu her 10 dakikada bir ölçüyor.
 
 | dakika | 0 | 10 | 20 | 30 | 40 | 50 |
 |---|---|---|---|---|---|---|
@@ -69,7 +69,7 @@ Bu tablolardan hangileri için noktaları birleştirmelisiniz? (a) Bir çocuğun
 :::
 
 ::: exercise exr:lgraph-walk {level=3}
-Lan evinden 600 m uzaklıktaki bir dükkâna yürüyor. Yürüyüş 10 dakika sürüyor. Dükkânda 5 dakika kalıyor, sonra 10 dakikada eve yürüyor. Zamanı dakika olarak yatay eksene koyarak evden uzaklığının çizgi grafiğini çizin. Hangi parçalar yataydır?
+Canan evinden 600 m uzaklıktaki bir dükkâna yürüyor. Yürüyüş 10 dakika sürüyor. Dükkânda 5 dakika kalıyor, sonra 10 dakikada eve yürüyor. Zamanı dakika olarak yatay eksene koyarak evden uzaklığının çizgi grafiğini çizin. Hangi parçalar yataydır?
 :::
 
 ::: exercise exr:lgraph-puppy-between {level=3}
@@ -86,7 +86,7 @@ Kim'in annesi ateş grafiğini yeniden çiziyor; ölçek 0'dan 40'a kadar ve her
 
 ## Konuşalım
 
-- Lan'ın elinde zaten bir tablo varken neden bir grafik çizdiğini bir yetişkine anlatın.
+- Canan'ın elinde zaten bir tablo varken neden bir grafik çizdiğini bir yetişkine anlatın.
 - Bir gazetede, bir hava durumu raporunda ya da bir kitapta bir çizgi grafiği bulun. Neyi ölçüyor? Ölçeği 0'dan başlıyor mu?
 - Bir çizgi grafiği aşağı inebilir mi? Yatay bir parça ne anlama gelir?
 - Evde bir şeyi bir hafta boyunca günde bir kez ölçün ve grafiğini çizin. Çizginin gösterdiği hikâyeyi anlatın.

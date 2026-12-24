@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başında Lan'ın çikolatası 14, Ben'in çikolatası 16 parçaydı. Daha kısa olan çikolatada daha fazla çikolata vardı.
+- Bölümün başında Canan'ın çikolatası 14, Eren'in çikolatası 16 parçaydı. Daha kısa olan çikolatada daha fazla çikolata vardı.
 - İki şekli karşılaştırmak için ikisini de aynı büyüklükte karelerle, boşluk ve üst üste binme olmadan kaplayın ve sayın (@prop:csq-compare).
 - Bir şeklin alanı, onu kaplayan karelerin sayısıdır. Kareleri yerinden oynatmak alanı değiştirmez (@prop:csq-same).
 - Bir dikdörtgenin alanı, satır sayısı ile her satırdaki kare sayısının çarpımıdır (@prop:csq-rows).

@@ -12,7 +12,7 @@ Kim'in sınıfı bir gösteri hazırlıyor. Kim, veliler için 24 sandalye diziy
 Kim'in sahnenin önüne dizdiği 24 sandalye: 4 sıra ve her sırada 6 sandalye.
 :::
 
-Ben “5 eşit sıra yapabilir miyiz?” diye soruyor. Kim deniyor. Her biri 4 sandalyeli 5 sıra 20 sandalye eder ve 4 sandalye artar. Her biri 5 sandalyeli 5 sıra için 25 sandalye gerekir, Kim'in ise yalnızca 24 sandalyesi var. Demek ki 5 eşit sıra olmaz. Lan “3 sıra olur mu?” diye soruyor. Her biri 8 sandalyeli 3 sıra, 24 sandalyenin hepsini kullanır.
+Eren “5 eşit sıra yapabilir miyiz?” diye soruyor. Kim deniyor. Her biri 4 sandalyeli 5 sıra 20 sandalye eder ve 4 sandalye artar. Her biri 5 sandalyeli 5 sıra için 25 sandalye gerekir, Kim'in ise yalnızca 24 sandalyesi var. Demek ki 5 eşit sıra olmaz. Canan “3 sıra olur mu?” diye soruyor. Her biri 8 sandalyeli 3 sıra, 24 sandalyenin hepsini kullanır.
 
 24 sandalye için hangi sıra sayıları olur, hangileri olmaz? Bu bölümde bunu öğreneceksiniz. Olan sayılar 24'ün çarpanlarıdır. 6'şar sayarken vardığınız sayılar ise 6'nın katlarıdır. İkisini de bulmayı öğrenecek, birbirlerine nasıl bağlandıklarını göreceksiniz.
 

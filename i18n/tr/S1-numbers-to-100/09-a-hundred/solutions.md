@@ -84,7 +84,7 @@ Bir sayının altındaki sayı, ondan on fazladır. Sağındaki sayı ise bir fa
 :::
 
 ::: solution exr:closer-estimate
-Ben'in tahmini daha yakındır. 30, 42'den 12 azdır, 80 ise 42'den 38 fazladır.
+Eren'in tahmini daha yakındır. 30, 42'den 12 azdır, 80 ise 42'den 38 fazladır.
 :::
 
 ::: solution exr:chart-path

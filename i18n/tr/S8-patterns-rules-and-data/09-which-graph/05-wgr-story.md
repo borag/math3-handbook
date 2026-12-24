@@ -6,22 +6,22 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan, arkadaşlarının ne kadar okuduğunu öğrenmek istiyor. Beş adım izliyor.
+Canan, arkadaşlarının ne kadar okuduğunu öğrenmek istiyor. Beş adım izliyor.
 
 1. Bir soru sorar: “Hepimiz bu ay kaç kitap okuduk?”
-2. Veriyi toplar. Lan 5 arkadaşına sorar ve bir çetele tutar. Kim 4 kitap, Ben 7, Mai 2, Sam 5 ve Tom 7 kitap okumuş.
+2. Veriyi toplar. Canan 5 arkadaşına sorar ve bir çetele tutar. Kim 4 kitap, Eren 7, Mai 2, Sam 5 ve Tom 7 kitap okumuş.
 3. Grafiği seçer. Her arkadaşın miktarını karşılaştırdığı için bir sütun grafiği seçer.
 4. Grafiği çizer: bir başlık, her sütunun altında bir ad ve 0'dan başlayan, adımları eşit bir ölçek koyar.
 5. Grafiğin neyi gösterdiğini cümlelerle söyler.
 
-5\. adım için Lan, Bölüm 8'deki aritmetik ortalamayı bulur: $4 + 7 + 2 + 5 + 7 = 25$ ve $25 \div 5 = 5$. Sütun grafiğinin üzerine 5 hizasından kesikli bir çizgi çizer. Sonra şöyle yazar: “Ortalama olarak 5 kitap okuduk. Ben ve Tom ortalamadan fazla, Kim ve Mai ortalamadan az okudu. Sam tam ortalama kadar, yani 5 kitap okudu.”
+5\. adım için Canan, Bölüm 8'deki aritmetik ortalamayı bulur: $4 + 7 + 2 + 5 + 7 = 25$ ve $25 \div 5 = 5$. Sütun grafiğinin üzerine 5 hizasından kesikli bir çizgi çizer. Sonra şöyle yazar: “Ortalama olarak 5 kitap okuduk. Eren ve Tom ortalamadan fazla, Kim ve Mai ortalamadan az okudu. Sam tam ortalama kadar, yani 5 kitap okudu.”
 
 ::: example ex:wgr-sentences (Bir grafik hakkında iyi cümleler)
 Bir grafik hakkında iyi bir cümle bir sayı ve bir karşılaştırma verir. Örneğin, “Sınıfın yarısı yürüyerek geliyor: 24 çocuğun 12'si.” Zayıf bir cümle yalnızca bir sütunu okur, örneğin “12 çocuk yürüyor”. Okuyucunun neyi görmesi gerektiğini söyleyin.
 :::
 
 ::: pitfall pit:wgr-no-title (Adı olmayan bir grafik)
-Ben, üç sütunlu ama başlığı, adları ve ölçeği olmayan bir sütun grafiği gösteriyor. Kimse onu okuyamaz. Bir grafiğin bir başlığı, her sütun ya da dilim için bir adı ve ölçeğin sayıları olmalıdır. Sayıların yanında “cm” ya da “çocuk” gibi birim de yazılmalıdır.
+Eren, üç sütunlu ama başlığı, adları ve ölçeği olmayan bir sütun grafiği gösteriyor. Kimse onu okuyamaz. Bir grafiğin bir başlığı, her sütun ya da dilim için bir adı ve ölçeğin sayıları olmalıdır. Sayıların yanında “cm” ya da “çocuk” gibi birim de yazılmalıdır.
 :::
 
 ::: check chk:wgr-story

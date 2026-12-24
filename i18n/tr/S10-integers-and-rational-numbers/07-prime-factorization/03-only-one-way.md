@@ -6,7 +6,7 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: ""
 ---
 
-@fig:prm-opening içindeki Ana'nın ve Ben'in 360 için çarpan ağaçları sayıyı farklı yollarla parçalar. Ama ikisi de aynı asal sayılarla biter. Üçüncü bir yol deneyin: $360 = 2 \times 180 = 2 \times 12 \times 15 = 2 \times (2 \times 2 \times 3) \times (3 \times 5)$. Yine asal sayılar 2, 2, 2, 3, 3 ve 5'tir. Bu her zaman böyle midir? İspat, asal sayılarla ilgili tek bir özelliği kullanır. Onu burada belirtiyoruz ve örneklerle kontrol ediyoruz. Tam ispat sonraki bir kitapta verilecek.
+@fig:prm-opening içindeki Ana'nın ve Eren'in 360 için çarpan ağaçları sayıyı farklı yollarla parçalar. Ama ikisi de aynı asal sayılarla biter. Üçüncü bir yol deneyin: $360 = 2 \times 180 = 2 \times 12 \times 15 = 2 \times (2 \times 2 \times 3) \times (3 \times 5)$. Yine asal sayılar 2, 2, 2, 3, 3 ve 5'tir. Bu her zaman böyle midir? İspat, asal sayılarla ilgili tek bir özelliği kullanır. Onu burada belirtiyoruz ve örneklerle kontrol ediyoruz. Tam ispat sonraki bir kitapta verilecek.
 
 ::: proposition prop:prm-euclid (Bir çarpımı bölen asal sayı)
 Bir $p$ asal sayısı, iki doğal sayının $a \times b$ çarpımını bölüyorsa, $p$, $a$'yı ya da $b$'yi böler.

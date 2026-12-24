@@ -32,14 +32,14 @@ Kenji, her biri 10 fideden oluşan dört grup planlıyor. Etkilerin $(-1.5, -0.5
 
 ## Sabit ve rastgele etkiler
 
-Şimdiye kadarki modelde $\alpha_i$ etkileri sabit sayılardır: Lan dört gübresini kendisi seçti ve soru bu dört gübre hakkındadır. Bazen gruplar, büyük bir grup evreninden alınmış rastgele bir örneklemdir. Örneğin bir tedarikçinin sattığı pek çok tohum partisinden dördü gibi. O zaman soru, veride görünen dört parti hakkında değil, partilerin evreni hakkındadır.
+Şimdiye kadarki modelde $\alpha_i$ etkileri sabit sayılardır: Canan dört gübresini kendisi seçti ve soru bu dört gübre hakkındadır. Bazen gruplar, büyük bir grup evreninden alınmış rastgele bir örneklemdir. Örneğin bir tedarikçinin sattığı pek çok tohum partisinden dördü gibi. O zaman soru, veride görünen dört parti hakkında değil, partilerin evreni hakkındadır.
 
 Rastgele etkiler modeli $Y_{ij} = \mu + A_i + \varepsilon_{ij}$ alır. Burada $A_1, \dots, A_k$ bağımsız $\mathcal{N}(0, \sigma_A^2)$ değişkenleridir ve hatalardan bağımsızdır. Büyüklüğü $n$ olan eşit gruplarda, $\overline{Y}_{i\cdot} = \mu + A_i + \overline{\varepsilon}_{i\cdot}$ grup ortalamasının varyansı $\sigma_A^2 + \frac{\sigma^2}{n}$'dir ve $k$ grup ortalaması bağımsızdır. Grup ortalamalarının örneklem varyansı bu beklenen değere sahiptir ve $\operatorname{MSB}$ bu örneklem varyansının $n$ katıdır. Böylece şu eşitlikler geçerlidir:
 $$ \mathbb{E}[\operatorname{MSB}] = \sigma^2 + n\sigma_A^2 , \qquad \mathbb{E}[\operatorname{MSW}] = \sigma^2 . $$
 Sıfır hipotezi artık $\sigma_A^2 = 0$'dır ve bu hipotez altında $F$ oranı öncekiyle aynı $F_{k-1,N-k}$ dağılımına sahiptir. Test değişmez, anlamı değişir. $\operatorname{MSB} - \operatorname{MSW}$ farkının $n$'ye bölünmesi, $\sigma_A^2$ için yansız bir kestiricidir. Bu değer negatif olabilir ve bu, $\sigma_A^2$ değerinin küçük olduğu yönünde bir kanıttır.
 
 ::: example ex:anova-seed-lots (Partiler arası varyans)
-Lan'ın dört grubunun, rastgele çekilmiş dört tohum partisinden geldiğini varsayın. @ex:anova-lan-table içindeki gibi $\operatorname{MSB} = 28.33$ ve $\operatorname{MSW} = 3$ olsun. Partiler arası varyansın kestirimi $\frac{28.33 - 3}{5} = 5.07$'dir. Bir parselin varyansında partiden gelen pay $\frac{5.07}{5.07 + 3} = 0.63$'tür. Fisher bu paya sınıf içi korelasyon adını verdi, çünkü bu, aynı partiden iki parselin korelasyonudur.
+Canan'ın dört grubunun, rastgele çekilmiş dört tohum partisinden geldiğini varsayın. @ex:anova-lan-table içindeki gibi $\operatorname{MSB} = 28.33$ ve $\operatorname{MSW} = 3$ olsun. Partiler arası varyansın kestirimi $\frac{28.33 - 3}{5} = 5.07$'dir. Bir parselin varyansında partiden gelen pay $\frac{5.07}{5.07 + 3} = 0.63$'tür. Fisher bu paya sınıf içi korelasyon adını verdi, çünkü bu, aynı partiden iki parselin korelasyonudur.
 :::
 
 ## Güç

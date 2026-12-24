@@ -33,7 +33,7 @@ $3n + 1$ ifadesinin noktaları (dolu noktalar) bir doğru üzerindedir. Kare say
 :::
 
 ::: pitfall pit:drw-not-line (Bu biçimde olmayan bir kural)
-Ben $(1, 1)$, $(2, 4)$, $(3, 9)$ ve $(4, 16)$ noktalarını işaretler ve ilk ikisinden geçen bir doğru çizer. Diğer noktalar bu doğru üzerinde değildir. Önce basamaklara bakın: hepsi aynı değilse noktalar bir doğru üzerinde değildir.
+Eren $(1, 1)$, $(2, 4)$, $(3, 9)$ ve $(4, 16)$ noktalarını işaretler ve ilk ikisinden geçen bir doğru çizer. Diğer noktalar bu doğru üzerinde değildir. Önce basamaklara bakın: hepsi aynı değilse noktalar bir doğru üzerinde değildir.
 :::
 
 ::: check chk:drw-in-a-line

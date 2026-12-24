@@ -79,7 +79,7 @@ Harfleri hepsi farklı olacak biçimde adlandırın: $6! = 720$ sıralama vardı
 :::
 
 ::: solution exr:eql-round-table
-Önce Ana'yı oturtun. Ben diğer 7 sandalyeden birini tutar, her biri eş olasılıklıdır ve bunlardan 2'si Ana'nın yanındadır. Olasılık $\frac{2}{7} \approx 0.29$'dur. @ex:eql-seats içindeki 6 koltuklu sırada bu $\frac{1}{3}$ idi. 8 koltuklu bir sırada $\frac{7}{28} = \frac{1}{4}$ olur ve $\frac{2}{7}$'den küçüktür, çünkü yuvarlak bir masada her sandalyenin iki komşusu vardır, ama bir sırada iki uçtaki koltukların yalnızca bir komşusu vardır.
+Önce Ana'yı oturtun. Eren diğer 7 sandalyeden birini tutar, her biri eş olasılıklıdır ve bunlardan 2'si Ana'nın yanındadır. Olasılık $\frac{2}{7} \approx 0.29$'dur. @ex:eql-seats içindeki 6 koltuklu sırada bu $\frac{1}{3}$ idi. 8 koltuklu bir sırada $\frac{7}{28} = \frac{1}{4}$ olur ve $\frac{2}{7}$'den küçüktür, çünkü yuvarlak bir masada her sandalyenin iki komşusu vardır, ama bir sırada iki uçtaki koltukların yalnızca bir komşusu vardır.
 :::
 
 ::: solution exr:eql-months

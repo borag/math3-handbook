@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdi Lan ile Ben şenliğin biletleri için $468 + 357$ işlemini yapıyor. 357'yi 468'in altına, birlikleri birliklerin altına gelecek şekilde yazıyorlar. Sonra @fig:col-add-steps içindeki gibi sağdan başlayarak her seferinde bir basamağı topluyorlar.
+Şimdi Canan ile Eren şenliğin biletleri için $468 + 357$ işlemini yapıyor. 357'yi 468'in altına, birlikleri birliklerin altına gelecek şekilde yazıyorlar. Sonra @fig:col-add-steps içindeki gibi sağdan başlayarak her seferinde bir basamağı topluyorlar.
 
 ::: figure fig:col-add-steps {fig=s2-col-add-steps width=0.85}
 $468 + 357$, her seferinde bir basamak. Renkli sütun, üzerinde çalıştığınız basamaktır. (a) Birlikler: $8 + 7 = 15$. (b) Onluklar: $1 + 6 + 5 = 12$. (c) Yüzlükler: $1 + 4 + 3 = 8$.
@@ -33,7 +33,7 @@ $239 + 145$ kaç eder? Birlikler: $9 + 5 = 14$. 4 yazın ve 1'i elde olarak akta
 :::
 
 ::: pitfall pit:col-start-left (Birliklerden başlayın)
-Ben, $468 + 357$ işlemine soldan başlıyor. Yüzler basamağına $4 + 3 = 7$, onlar basamağına $6 + 5 = 11$ yazıyor. Şimdi elde edilen yüzlük için yeri kalmıyor, çünkü 7 zaten yazılmış. Birliklerden başlarsanız her elde, henüz işlem yapmadığınız bir basamağa gider. Alt alta toplama bu yüzden sağdan sola doğru yapılır.
+Eren, $468 + 357$ işlemine soldan başlıyor. Yüzler basamağına $4 + 3 = 7$, onlar basamağına $6 + 5 = 11$ yazıyor. Şimdi elde edilen yüzlük için yeri kalmıyor, çünkü 7 zaten yazılmış. Birliklerden başlarsanız her elde, henüz işlem yapmadığınız bir basamağa gider. Alt alta toplama bu yüzden sağdan sola doğru yapılır.
 :::
 
 ::: check chk:col-add-steps

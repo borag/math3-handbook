@@ -27,7 +27,7 @@ Kim'in sınıfında 21 çocuk var. @fig:pic-tally içindeki satırları toplayı
 :::
 
 ::: pitfall pit:pic-count-twice (Sayarken üstünü çizin)
-Ben, @fig:pic-opening içindeki tahtada karışık duran meyvelerden bir çetele tablosu yapıyor. Elmaları oradan buradan arıyor ve bir elmayı iki kez sayıyor. Tablosunda 22 çizgi var ama sınıfta 21 çocuk var. Tahtadaki her meyvenin çizgisini çizerken o meyvenin üstünü çizin. Böylece hiçbirini iki kez saymazsınız ve hiçbirini atlamazsınız.
+Eren, @fig:pic-opening içindeki tahtada karışık duran meyvelerden bir çetele tablosu yapıyor. Elmaları oradan buradan arıyor ve bir elmayı iki kez sayıyor. Tablosunda 22 çizgi var ama sınıfta 21 çocuk var. Tahtadaki her meyvenin çizgisini çizerken o meyvenin üstünü çizin. Böylece hiçbirini iki kez saymazsınız ve hiçbirini atlamazsınız.
 :::
 
 ::: check chk:pic-collect

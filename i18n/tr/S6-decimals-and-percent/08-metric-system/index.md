@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Okul hemşiresi sınıftaki her çocuğun boyunu ölçüyor. Ben duvardaki ölçeğe yaslanıyor ve hemşire bir çubuğu kaydırarak başının tepesine indiriyor. Ben, Kim ve Lan ölçeği okuyor. Sonra her biri Ben'in boyunu yazıyor. @fig:metric-opening içindeki resme bakın.
+Okul hemşiresi sınıftaki her çocuğun boyunu ölçüyor. Eren duvardaki ölçeğe yaslanıyor ve hemşire bir çubuğu kaydırarak başının tepesine indiriyor. Eren, Kim ve Canan ölçeği okuyor. Sonra her biri Eren'in boyunu yazıyor. @fig:metric-opening içindeki resme bakın.
 
 ::: figure fig:metric-opening {fig=s6-metric-opening width=0.9}
-Bir duvardaki boy ölçeği, 100 cm ile 150 cm arasında. Çubuk Ben'in başının tepesine değiyor. Ben 1.32 m, Kim 132 cm, Lan 1320 mm yazıyor.
+Bir duvardaki boy ölçeği, 100 cm ile 150 cm arasında. Çubuk Eren'in başının tepesine değiyor. Eren 1.32 m, Kim 132 cm, Canan 1320 mm yazıyor.
 :::
 
-Ben 1.32 m yazıyor. Kim 132 cm yazıyor. Lan 1320 mm yazıyor. “Hepimiz haklı olamayız,” diyor Kim. “Sayılar farklı.”
+Eren 1.32 m yazıyor. Kim 132 cm yazıyor. Canan 1320 mm yazıyor. “Hepimiz haklı olamayız,” diyor Kim. “Sayılar farklı.”
 
 Ama hepsi haklı. Üç sayı da aynı boyu üç farklı birimle söylüyor. Bu bölümde bunun nedenini göreceksiniz. Bir metre 100 santimetredir ve aynı zamanda 1000 milimetredir, bu yüzden 1, 3 ve 2 rakamları aynı kalır. Yalnızca noktanın yeri değişir. Bölüm 2'de 10, 100 ve 1000 ile çarparken de böyle olmuştu.
 

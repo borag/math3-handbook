@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Birçok nicelik, orantılı olmadan birlikte değişir. Bir taksi ücreti mesafeyle artar, bir karenin alanı kenarıyla artar, Ben'in yaşı da Leo'nun yaşıyla artar. Bunların hiçbiri orantılı değildir. Bu kısım, bunu söyleyen testleri bir araya getirir.
+Birçok nicelik, orantılı olmadan birlikte değişir. Bir taksi ücreti mesafeyle artar, bir karenin alanı kenarıyla artar, Eren'in yaşı da Leo'nun yaşıyla artar. Bunların hiçbiri orantılı değildir. Bu kısım, bunu söyleyen testleri bir araya getirir.
 
 ## Üç test
 
@@ -42,7 +42,7 @@ $d$ km için taksi ücreti $5 + 2 \times d$'dir. Grafiği bir doğrudur, çünk�
 
 ### Sabit bir fark
 
-Ben'in yaşı, Leo'nun yaşı $+ 3$'tür. Sabit kalan oran değil, farktır. Grafiği 3'ten başlayan bir doğrudur.
+Eren'in yaşı, Leo'nun yaşı $+ 3$'tür. Sabit kalan oran değil, farktır. Grafiği 3'ten başlayan bir doğrudur.
 
 ### Bir eğri
 

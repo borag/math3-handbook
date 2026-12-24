@@ -49,7 +49,7 @@ Dört harf birbirinden farklıdır, bu yüzden $4 \cdot 3 \cdot 2 \cdot 1 = 24$ 
 $n$ nesneli bir $S$ kümesinin bir sıralaması, @sec:mpr-words kısmındaki gibi, $S$'den alınan $n$ uzunluğunda bir dizgidir, ama özel bir dizgidir. Bir dizgide tekrar olabilir, bir sıralamada ise her nesne yalnızca bir kez kullanılır. $S = \{A, B, C\}$ için $3^3 = 27$ tane 3 uzunluğunda dizgi vardır ve bunların yalnızca 6 tanesi sıralamadır. $AAB$ ya da $CCC$ gibi diğer 21 dizgi bir harfi tekrar eder.
 
 ::: pitfall pit:pmn-repeats-allowed (Tekrara izin yoktur)
-Lan, üç konuğun üç sandalyedeki sıralarını her sandalye için 3 seçenek sayarak $3 \cdot 3 \cdot 3 = 27$ bulur. Oysa ilk sandalyeye oturan bir konuk ikinci sandalyeye de oturamaz. Her sandalyeden sonra seçenek sayısı bir azalır. Her adımda “kaç seçenek kaldı?” diye sorun.
+Canan, üç konuğun üç sandalyedeki sıralarını her sandalye için 3 seçenek sayarak $3 \cdot 3 \cdot 3 = 27$ bulur. Oysa ilk sandalyeye oturan bir konuk ikinci sandalyeye de oturamaz. Her sandalyeden sonra seçenek sayısı bir azalır. Her adımda “kaç seçenek kaldı?” diye sorun.
 :::
 
 ::: check chk:pmn-orders

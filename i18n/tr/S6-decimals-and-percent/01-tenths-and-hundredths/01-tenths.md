@@ -40,7 +40,7 @@ Onda birlerle sayın: 0.1, 0.2, 0.3 diye devam edin. 0.9'dan sonra 10 onda bir g
 
 0.7'deki nokta 0'dan 7 adım uzaktadır. 1.3'teki nokta 0'dan 13 adım uzaktadır: 1'e kadar 10 adım ve 3 adım daha. Yani 1.3, 1 bütün ve 3 onda birdir:
 $$1.3 = 1\tfrac{3}{10} = \tfrac{13}{10}.$$
-Bu, bölümün başındaki Ben'in atlayışıdır. Ben 1.3 m atladı.
+Bu, bölümün başındaki Eren'in atlayışıdır. Eren 1.3 m atladı.
 
 Ondalık gösterim, tam sayılı kesrin kısa bir yazılışıdır. Noktanın önündeki rakamlar tam kısımdır, noktadan sonraki rakam da onda birlerdir. Yani 4.6, $4\frac{6}{10}$ demektir, 12.5 ise $12\frac{5}{10}$ demektir.
 

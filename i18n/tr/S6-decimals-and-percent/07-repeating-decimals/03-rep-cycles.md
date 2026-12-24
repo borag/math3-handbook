@@ -62,7 +62,7 @@ $\frac{1}{11}$ değerini bulun. 10 onda bir bölü 11, 0 onda bir eder, kalan 10
 :::
 
 ::: pitfall pit:rep-stop-early (Çok erken durmayın)
-Ben, 1'i 7'ye böler ve 0.142 bulur. “Hiçbir rakam tekrar gelmedi, bu yüzden bu ondalık gösterim tekrar etmiyor” der. Ama üç adımdan sonra durmuştur. $\frac{1}{7}$ bloğunun altı rakamı vardır. Bloğu bulmak için rakamlara bakmayın. Kalanlara bakın ve bir kalan ikinci kez gelene kadar devam edin.
+Eren, 1'i 7'ye böler ve 0.142 bulur. “Hiçbir rakam tekrar gelmedi, bu yüzden bu ondalık gösterim tekrar etmiyor” der. Ama üç adımdan sonra durmuştur. $\frac{1}{7}$ bloğunun altı rakamı vardır. Bloğu bulmak için rakamlara bakmayın. Kalanlara bakın ve bir kalan ikinci kez gelene kadar devam edin.
 :::
 
 ::: check chk:rep-cycles

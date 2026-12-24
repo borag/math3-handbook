@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan, büyük bir sevkiyattan 16 torba pirinci tartıyor ve ortalama ağırlığı hesaplıyor. Bulduğu sayı, hangi 16 torbayı seçtiğine bağlıdır. Başka 16 torba başka bir ortalama verir. Lan tartmadan önce ortalama bir rastgele değişkendir ve bir dağılımı vardır. Bu dağılım Lan'a, kendi ortalamasının bütün sevkiyatın ortalamasından ne kadar uzak olabileceğini söyler.
+Canan, büyük bir sevkiyattan 16 torba pirinci tartıyor ve ortalama ağırlığı hesaplıyor. Bulduğu sayı, hangi 16 torbayı seçtiğine bağlıdır. Başka 16 torba başka bir ortalama verir. Canan tartmadan önce ortalama bir rastgele değişkendir ve bir dağılımı vardır. Bu dağılım Canan'a, kendi ortalamasının bütün sevkiyatın ortalamasından ne kadar uzak olabileceğini söyler.
 
 ## İstatistikler
 
@@ -53,7 +53,7 @@ $$ \operatorname{Var}(\overline{X}) = \frac{1}{n^2} \sum_{i=1}^n \operatorname{V
 ::: lean prop:sdist-mean-of-mean
 :::
 
-P1 bu sonuçla @ex:jd-sample-mean olarak karşılaşmıştı. $\overline{X}$'in standart sapması $\frac{\sigma}{\sqrt n}$'dir, yani ortalamanın standart hatasıdır. Standart hatayı yarıya indirmek için Lan'ın torba sayısını dört katına çıkarması gerekir.
+P1 bu sonuçla @ex:jd-sample-mean olarak karşılaşmıştı. $\overline{X}$'in standart sapması $\frac{\sigma}{\sqrt n}$'dir, yani ortalamanın standart hatasıdır. Standart hatayı yarıya indirmek için Canan'ın torba sayısını dört katına çıkarması gerekir.
 
 ::: proposition prop:sdist-unbiased-s2 (Örneklem varyansı yansızdır)
 $X_1, \ldots, X_n$ b.a.d. olsun, varyansları $\sigma^2 < \infty$ olsun ve $n \ge 2$ olsun. O zaman $\mathbb{E}[S^2] = \sigma^2$.

@@ -77,7 +77,7 @@ $61 - 1 = 60$ ve $60 \div 3 = 20$. Bu, 20 karelik sıradır.
 :::
 
 ::: solution exr:ltr-mistakes
-(a) Ben önce toplamış: $2 \times 11 = 22$. Doğru sonuç $2 \times 10 + 1 = 21$'dir. (b) Lan rakamları yan yana yazmış. $5n$, $5 \times 3 = 15$ demektir.
+(a) Eren önce toplamış: $2 \times 11 = 22$. Doğru sonuç $2 \times 10 + 1 = 21$'dir. (b) Canan rakamları yan yana yazmış. $5n$, $5 \times 3 = 15$ demektir.
 :::
 
 ::: solution exr:ltr-legs
@@ -97,5 +97,5 @@ $3n$ listesi 3, 6, 9, 12'dir. Listenin her sayısı 2 eksiktir, bu yüzden kural
 :::
 
 ::: solution exr:ltr-children
-2 yetişkin olduğunda 16 çocuk vardır, yani $a = 2$ ve $c = 16$. Ben'in kuralı $8c = 128$ yetişkin verir, 2 değil. Ben harfleri sözcükler gibi okumuş: “her yetişkine 8 çocuk”. Çocuk sayısı yetişkin sayısının 8 katıdır, bu yüzden doğru kural $c = 8a$'dır.
+2 yetişkin olduğunda 16 çocuk vardır, yani $a = 2$ ve $c = 16$. Eren'in kuralı $8c = 128$ yetişkin verir, 2 değil. Eren harfleri sözcükler gibi okumuş: “her yetişkine 8 çocuk”. Çocuk sayısı yetişkin sayısının 8 katıdır, bu yüzden doğru kural $c = 8a$'dır.
 :::

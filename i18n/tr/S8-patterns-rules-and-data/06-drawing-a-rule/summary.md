@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başında Kim, çubukların tablosunu, yani $3n + 1$ kuralını çizdi ve Ben noktaların bir doğru üzerinde durduğunu gördü.
+- Bölümün başında Kim, çubukların tablosunu, yani $3n + 1$ kuralını çizdi ve Eren noktaların bir doğru üzerinde durduğunu gördü.
 - Bir girdi-çıktı tablosunun her sütunu bir noktadır: girdi yatay çizgiye, çıktı düşey çizgiye göre yerleşir.
 - Bir ölçeğin aralıkları eşit olmalıdır. Çıktılar büyük olduğunda yukarı doğru 2, 5 ya da 10 gibi bir adım kullanın.
 - “$\times d$, sonra $+ c$” kuralında bir noktadan sonrakine geçerken 1 birim sağa gidilir ve $d$ birim yukarı çıkılır. Bu yüzden noktalar tek bir doğru üzerinde durur (@prop:drw-stairs). Doğru, düşey çizgiyi $c$'de keser.

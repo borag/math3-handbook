@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@fig:csq-opening içindeki gibi, Lan'ın da Ben'in de birer tablet çikolatası var. Lan'ın çikolatası uzun ve ince. Ben'in çikolatası kısa ve geniş. Lan, “Benim çikolatam daha uzun, bu yüzden daha çok çikolatam var” diyor. Ben, “Ama benimki daha geniş” diyor. Kimin çikolatası daha çok?
+@fig:csq-opening içindeki gibi, Canan'ın da Eren'in de birer tablet çikolatası var. Canan'ın çikolatası uzun ve ince. Eren'in çikolatası kısa ve geniş. Canan, “Benim çikolatam daha uzun, bu yüzden daha çok çikolatam var” diyor. Eren, “Ama benimki daha geniş” diyor. Kimin çikolatası daha çok?
 
 ::: figure fig:csq-opening {fig=s3-csq-opening width=0.9}
-İki çikolata: Lan'ın çikolatasında 7 parçalık 2 satır, Ben'in çikolatasında 4 parçalık 4 satır var.
+İki çikolata: Canan'ın çikolatasında 7 parçalık 2 satır, Eren'in çikolatasında 4 parçalık 4 satır var.
 :::
 
-Kim şöyle diyor: “Parçaları sayın. Bütün parçalar aynı büyüklükte karelerdir.” Lan'ın çikolatasında 7'şerli 2 satır var, yani $2 \times 7 = 14$ parça. Ben'in çikolatasında 4'erli 4 satır var, yani $4 \times 4 = 16$ parça. Ben'in çikolatası daha çok ama daha kısa. Bu bölümde bir şeklin kapladığı düz yerin ne kadar olduğunu karelerle ölçmeyi öğreneceksiniz.
+Kim şöyle diyor: “Parçaları sayın. Bütün parçalar aynı büyüklükte karelerdir.” Canan'ın çikolatasında 7'şerli 2 satır var, yani $2 \times 7 = 14$ parça. Eren'in çikolatasında 4'erli 4 satır var, yani $4 \times 4 = 16$ parça. Eren'in çikolatası daha çok ama daha kısa. Bu bölümde bir şeklin kapladığı düz yerin ne kadar olduğunu karelerle ölçmeyi öğreneceksiniz.
 
 ## Hedefler
 

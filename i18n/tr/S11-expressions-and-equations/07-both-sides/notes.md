@@ -20,7 +20,7 @@ Leonhard Euler, *Elements of Algebra* adlı kitabını Almanca yazdı ve kitap 1
 
 ## Buradan nereye
 
-Bu bölümdeki işlemlerle, tam olarak bir çözümü olan her birinci dereceden denklemi çözebilirsiniz. Bölüm 8'de taraflarda parantezler ve kesirler bulunur; önce bunları $ax + b = cx + d$ biçimine dönüştürürsünüz. Bölüm 9'da, Ana ve Ben örneğindeki gibi, sözel problemlerden bu tür denklemler yazarsınız. Bölüm 12, denklemin hiç çözümü olmadığı ya da her sayının çözüm olduğu $a = c$ durumunu inceler. @sec:tables-and-graphs içindeki kesişen doğrular, bu serinin sonraki bir cildinde iki bilinmeyenli iki denklemi çözerken yeniden karşınıza çıkar.
+Bu bölümdeki işlemlerle, tam olarak bir çözümü olan her birinci dereceden denklemi çözebilirsiniz. Bölüm 8'de taraflarda parantezler ve kesirler bulunur; önce bunları $ax + b = cx + d$ biçimine dönüştürürsünüz. Bölüm 9'da, Ana ve Eren örneğindeki gibi, sözel problemlerden bu tür denklemler yazarsınız. Bölüm 12, denklemin hiç çözümü olmadığı ya da her sayının çözüm olduğu $a = c$ durumunu inceler. @sec:tables-and-graphs içindeki kesişen doğrular, bu serinin sonraki bir cildinde iki bilinmeyenli iki denklemi çözerken yeniden karşınıza çıkar.
 
 ## Başka kitaplar
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başında Lan'ın kutuda 6, masada 4 boya kalemi var. Hepsi birlikte 10 eder.
+- Bölümün başında Canan'ın kutuda 6, masada 4 boya kalemi var. Hepsi birlikte 10 eder.
 - İki parça bir bütün oluşturur. Sayı bağı üstte bütünü, altında iki parçayı gösterir.
 - Bir sayıyı ayırmanın bütün yollarını bulmak için önce hepsini tek bir parçaya koyun, sonra birer birer öbür parçaya geçirin. 6 sayısı 7 yolla ayrılır.
 - Aynı iki parça ters sırayla da aynı bütünü oluşturur: 4 ile 2, 6 eder; 2 ile 4 de 6 eder.

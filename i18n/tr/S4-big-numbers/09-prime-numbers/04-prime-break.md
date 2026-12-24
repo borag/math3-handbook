@@ -61,11 +61,11 @@ $$
 :::
 
 ::: pitfall pit:prime-not-finished (Hepsi asal olana kadar ayırın)
-Ben, $60 = 2 \times 30$ yazıp duruyor. Ama 30 asal değildir: $30 = 2 \times 15$ ve $15 = 3 \times 5$. Ben, her sayı asal olana kadar devam etmelidir. Ayrıca çarpıma 1 yazmayın: 1 asal değildir ve $\times 1$ hiçbir şeyi değiştirmez.
+Eren, $60 = 2 \times 30$ yazıp duruyor. Ama 30 asal değildir: $30 = 2 \times 15$ ve $15 = 3 \times 5$. Eren, her sayı asal olana kadar devam etmelidir. Ayrıca çarpıma 1 yazmayın: 1 asal değildir ve $\times 1$ hiçbir şeyi değiştirmez.
 :::
 
 ::: check chk:prime-break
 1. 18'i asal sayılara ayırın.
 2. 100'ü asal sayılara ayırın.
-3. Lan, $48 = 6 \times 8$ yazıp işini bitirdiğini söylüyor. Bitirdi mi? Onun işini tamamlayın.
+3. Canan, $48 = 6 \times 8$ yazıp işini bitirdiğini söylüyor. Bitirdi mi? Onun işini tamamlayın.
 :::

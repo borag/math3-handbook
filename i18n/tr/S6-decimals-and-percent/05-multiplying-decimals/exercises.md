@@ -35,7 +35,7 @@ Her çarpımı bulun. Çarpımın gerektirdiği yerlere sıfır yazın. (a) $0.3
 :::
 
 ::: exercise exr:dmul-find-error {level=2}
-Ben $1.2 \times 0.3 = 3.6$ yazıyor. Lan $0.5 \times 0.6 = 0.3$ yazıyor. Kim $2.5 \times 1.2 = 0.03$ yazıyor. Hangi cevaplar yanlış? Hataları ve doğru cevapları bulun.
+Eren $1.2 \times 0.3 = 3.6$ yazıyor. Canan $0.5 \times 0.6 = 0.3$ yazıyor. Kim $2.5 \times 1.2 = 0.03$ yazıyor. Hangi cevaplar yanlış? Hataları ve doğru cevapları bulun.
 :::
 
 ::: exercise exr:dmul-estimate {level=2}
@@ -55,7 +55,7 @@ Bir odanın zemini 3.5 m uzunluğunda ve 2.4 m genişliğindedir. Alanı metreka
 :::
 
 ::: exercise exr:dmul-square-less {level=3}
-Lan şöyle diyor: “Bir sayının kendisiyle çarpımı her zaman o sayıdan büyüktür.” Bunun yanlış olduğu bir ondalık gösterim bulun. Hangi ondalık gösterimler için yanlıştır? Açıklayın.
+Canan şöyle diyor: “Bir sayının kendisiyle çarpımı her zaman o sayıdan büyüktür.” Bunun yanlış olduğu bir ondalık gösterim bulun. Hangi ondalık gösterimler için yanlıştır? Açıklayın.
 :::
 
 ::: exercise exr:dmul-missing {level=3}
@@ -63,7 +63,7 @@ Eksik sayıları bulun. (a) $\square \times 0.6 = 0.42$ (b) $0.\square \times 0.
 :::
 
 ::: exercise exr:dmul-double-half {level=3}
-Ben $2.5 \times 0.4$ işlemini şöyle buluyor: 2.5'in iki katını alıyor, 0.4'ün yarısını alıyor ve $5 \times 0.2 = 1$ buluyor. Çarpımın neden değişmediğini bir dikdörtgenle açıklayın. Sonra onun yöntemini $0.25 \times 0.8$ ve $3.5 \times 0.6$ için kullanın.
+Eren $2.5 \times 0.4$ işlemini şöyle buluyor: 2.5'in iki katını alıyor, 0.4'ün yarısını alıyor ve $5 \times 0.2 = 1$ buluyor. Çarpımın neden değişmediğini bir dikdörtgenle açıklayın. Sonra onun yöntemini $0.25 \times 0.8$ ve $3.5 \times 0.6$ için kullanın.
 :::
 
 ::: exercise exr:dmul-tiles {level=3}

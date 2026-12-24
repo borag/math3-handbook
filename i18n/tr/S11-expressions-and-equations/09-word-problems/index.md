@@ -6,13 +6,13 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: "Bora Gonul"
 ---
 
-Üç arkadaş 52 avroyu paylaşıyor. Ben, Ana'dan 4 avro fazla alıyor, Cleo'nun aldığı ise Ana'nınkinin iki katı. Her biri kaç avro alır? Tahmin edip deneyebilirsiniz ama bu yol uzun sürebilir. @fig:wor-opening üç payı şeritlerle gösteriyor. Ana'nın şeridi bilinmeyendir, diğer iki şerit de bundan oluşturulur.
+Üç arkadaş 52 avroyu paylaşıyor. Eren, Ana'dan 4 avro fazla alıyor, Cleo'nun aldığı ise Ana'nınkinin iki katı. Her biri kaç avro alır? Tahmin edip deneyebilirsiniz ama bu yol uzun sürebilir. @fig:wor-opening üç payı şeritlerle gösteriyor. Ana'nın şeridi bilinmeyendir, diğer iki şerit de bundan oluşturulur.
 
 ::: figure fig:wor-opening {fig=s11-wor-opening width=0.85}
-Ölçekli çizilen üç payın şeritlerle gösterimi. Ben'in şeridi, Ana'nın şeridine 4 eklenmesiyle oluşur; Cleo'nun şeridi, Ana'nın şeridinden iki tanedir. Üçü birlikte Ana'nın şeridinden dört tane ve 4 eder; bu da 52'dir.
+Ölçekli çizilen üç payın şeritlerle gösterimi. Eren'in şeridi, Ana'nın şeridine 4 eklenmesiyle oluşur; Cleo'nun şeridi, Ana'nın şeridinden iki tanedir. Üçü birlikte Ana'nın şeridinden dört tane ve 4 eder; bu da 52'dir.
 :::
 
-Resim, $a$ Ana'nın avro cinsinden payı olmak üzere, $a + (a + 4) + 2a = 52$ denklemini verir. Böylece $4a + 4 = 52$, $4a = 48$ ve $a = 12$ olur. Ana 12 avro, Ben 16 avro, Cleo 24 avro alır ve $12 + 16 + 24 = 52$. Bu bölümde bir hikâyeyi bu şekilde bir denkleme dönüştürmeyi, denklemi Bölüm 5 ile Bölüm 8 arasında verilen yöntemlerle çözmeyi ve cevabı hikâyeye göre kontrol etmeyi öğreneceksiniz.
+Resim, $a$ Ana'nın avro cinsinden payı olmak üzere, $a + (a + 4) + 2a = 52$ denklemini verir. Böylece $4a + 4 = 52$, $4a = 48$ ve $a = 12$ olur. Ana 12 avro, Eren 16 avro, Cleo 24 avro alır ve $12 + 16 + 24 = 52$. Bu bölümde bir hikâyeyi bu şekilde bir denkleme dönüştürmeyi, denklemi Bölüm 5 ile Bölüm 8 arasında verilen yöntemlerle çözmeyi ve cevabı hikâyeye göre kontrol etmeyi öğreneceksiniz.
 
 ::: note {for=teachers}
 Bu bölüm, hikâyeye dayalı problemleri çözmek için Bölüm 5'ten Bölüm 8'e kadar işlenen denklemleri kullanır. Öğrenci bilinmeyeni birimiyle birlikte adlandırır, bir denklem yazar, onu çözer ve soruyu sözcüklerle cevaplar. Sık görülen dört hataya dikkat edin. Öğrenci “$x$, Ana'nın avro cinsinden payıdır” yerine “$x$ = Ana” yazar. Öğrenci “3 katı yaşında” ifadesini yanlış yönde okur. Öğrenci aynı denklemde dakika ve saatleri karıştırır. Öğrenci 4.6 otobüs gibi bir cevap verir; bu cevap denklemi sağlar ama hikâyeye uymaz. Öğrenciden cevabı tam bir cümleyle söylemesini ve onu denklemle değil, hikâyedeki sayılarla kontrol etmesini isteyin. Wu [@wu2020], bu bölümün üçüncü adımı olan, tek bilinmeyenli birinci dereceden denklemler konusunda öğretmenler için yazar.

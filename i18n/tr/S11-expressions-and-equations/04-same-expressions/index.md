@@ -6,7 +6,7 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: "Bora Gonul"
 ---
 
-Üç arkadaşın her biri bir sayı makinesi yapar. Ana'nın A makinesi önce 3 ekler, sonra iki katına çıkarır. Ben'in B makinesi önce iki katına çıkarır, sonra 6 ekler. Cleo'nun C makinesi önce iki katına çıkarır, sonra 3 ekler. @fig:sam-opening içindeki gibi her makineye 5 sayısını koyarlar. A ve B makinelerinin ikisi de 16 verir, C makinesi ise 13 verir. Ana şöyle der: “Benim makinemle Ben'in makinesi aynı makinedir.” Her sayı için mi haklıdır, yoksa yalnızca 5 için mi?
+Üç arkadaşın her biri bir sayı makinesi yapar. Ana'nın A makinesi önce 3 ekler, sonra iki katına çıkarır. Eren'in B makinesi önce iki katına çıkarır, sonra 6 ekler. Cleo'nun C makinesi önce iki katına çıkarır, sonra 3 ekler. @fig:sam-opening içindeki gibi her makineye 5 sayısını koyarlar. A ve B makinelerinin ikisi de 16 verir, C makinesi ise 13 verir. Ana şöyle der: “Benim makinemle Eren'in makinesi aynı makinedir.” Her sayı için mi haklıdır, yoksa yalnızca 5 için mi?
 
 ::: figure fig:sam-opening {fig=s11-sam-opening width=0.7}
 Girdisi 5 olan üç makine. A ve B makineleri aynı çıktıyı verir: 16. C makinesi 13 verir. A ve B her girdi için aynı değeri verir mi?

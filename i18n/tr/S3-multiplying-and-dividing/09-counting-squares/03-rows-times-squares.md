@@ -25,7 +25,7 @@ Dikdörtgen karelerden oluşan bir dizilimdir, yani eşit gruplardır: her satı
 :::
 
 ::: pitfall pit:csq-edge (Kenarı değil, bütün kareleri sayın)
-Ben, dikdörtgenin kenarındaki kareleri sayıyor: üstte 5, altta 5 ve orta satırın her ucunda 1. 12 buluyor. Ama alan her kareyi sayar, ortadaki kareleri de. Dikdörtgenin 5 kareden oluşan 3 satırı var, yani 15 kare.
+Eren, dikdörtgenin kenarındaki kareleri sayıyor: üstte 5, altta 5 ve orta satırın her ucunda 1. 12 buluyor. Ama alan her kareyi sayar, ortadaki kareleri de. Dikdörtgenin 5 kareden oluşan 3 satırı var, yani 15 kare.
 :::
 
 ::: check chk:csq-rows

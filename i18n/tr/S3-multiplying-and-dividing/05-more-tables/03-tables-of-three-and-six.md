@@ -35,7 +35,7 @@ Bir uğur böceğinin 6 bacağı var. 7 uğur böceğinin kaç bacağı vardır?
 :::
 
 ::: pitfall pit:mt-six-sixes (Altı altılık on iki değildir)
-Lan $6 \times 6 = 12$ yazıyor. Ama 12, $6 + 6$ yani iki altılıktır. Altı altılık $6 \times 3 = 18$'in iki katıdır: $18 + 18 = 36$.
+Canan $6 \times 6 = 12$ yazıyor. Ama 12, $6 + 6$ yani iki altılıktır. Altı altılık $6 \times 3 = 18$'in iki katıdır: $18 + 18 = 36$.
 :::
 
 ::: check chk:mt-threes

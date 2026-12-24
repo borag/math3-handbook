@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Baştaki balkabakları: $2.3 = 2.30$, bu yüzden Lan'ın balkabağı en ağırdır: $2.08 < 2.25 < 2.3$. Ben, noktadan sonraki rakamları bir doğal sayı gibi okudu.
+- Baştaki balkabakları: $2.3 = 2.30$, bu yüzden Canan'ın balkabağı en ağırdır: $2.08 < 2.25 < 2.3$. Eren, noktadan sonraki rakamları bir doğal sayı gibi okudu.
 - Bir ondalık gösterimin sonunda, noktadan sonra gelen sıfır sayıyı değiştirmez: $0.3 = 0.30 = 0.300$ (@prop:rnd-end-zeros). Bunlar denk ondalık gösterimlerdir. Ortadaki sıfır ise sayıyı değiştirir: $0.305 \ne 0.35$.
 - İki ondalık gösterimi karşılaştırmak için ikisini de aynı sayıda ondalık basamakla yazın ve soldan başlayarak basamak basamak karşılaştırın. Rakamların ilk farklı olduğu basamak sonucu belirler (@prop:rnd-first-difference).
 - Daha uzun bir ondalık gösterim her zaman daha büyük değildir ($0.25 < 0.3$), daha kısa bir ondalık gösterim de her zaman daha büyük değildir ($0.4 < 0.45$).

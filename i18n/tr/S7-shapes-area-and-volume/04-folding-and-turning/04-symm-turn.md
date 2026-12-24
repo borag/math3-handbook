@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben kâğıttan bir rüzgâr gülü yapıyor. Onu merkezinden bir çubuğa iğneliyor ve üflüyor. Rüzgâr gülü dönüyor. “Durunca eskisiyle aynı görünüyor,” diyor. “Ama gerçekten aynı mı?” Bu kısımda dönüşlerin simetrisiyle tanışacaksınız.
+Eren kâğıttan bir rüzgâr gülü yapıyor. Onu merkezinden bir çubuğa iğneliyor ve üflüyor. Rüzgâr gülü dönüyor. “Durunca eskisiyle aynı görünüyor,” diyor. “Ama gerçekten aynı mı?” Bu kısımda dönüşlerin simetrisiyle tanışacaksınız.
 
 ## Kendi üzerine dönen bir şekil
 
-@fig:symm-pinwheel içindeki resme bakın. Ben bir kanadın üzerine bir nokta koyuyor. İğne etrafında çeyrek dönüşten sonra nokta yeni bir kanadın üzerinde olur. Ama rüzgâr gülü bir bütün olarak eskisiyle aynı yerde durur. Nokta olmasa hareket ettiğini anlayamazsınız.
+@fig:symm-pinwheel içindeki resme bakın. Eren bir kanadın üzerine bir nokta koyuyor. İğne etrafında çeyrek dönüşten sonra nokta yeni bir kanadın üzerinde olur. Ama rüzgâr gülü bir bütün olarak eskisiyle aynı yerde durur. Nokta olmasa hareket ettiğini anlayamazsınız.
 
 ::: figure fig:symm-pinwheel {fig=s7-symm-pinwheel width=0.85}
 (a) Bir kanadı işaretli bir rüzgâr gülü. (b) Çeyrek dönüşten sonra işaretli kanat üstte durur. Rüzgâr gülü aynı görünür.

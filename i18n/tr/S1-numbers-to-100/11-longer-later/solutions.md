@@ -79,7 +79,7 @@ Kim, akrebin geçtiği sayıyı değil, ondan sonraki sayıyı okuyor. Akrep 7'y
 :::
 
 ::: solution exr:compare-books
-Haklı değil. Bir pipet bir ataştan daha uzundur, bu yüzden 6 pipet 6 ataştan daha uzundur. Lan'ın kitabı daha uzundur.
+Haklı değil. Bir pipet bir ataştan daha uzundur, bu yüzden 6 pipet 6 ataştan daha uzundur. Canan'ın kitabı daha uzundur.
 :::
 
 ::: solution exr:my-height

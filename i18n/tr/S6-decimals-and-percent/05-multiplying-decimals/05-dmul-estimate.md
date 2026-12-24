@@ -36,7 +36,7 @@ Küçük bir somun ekmek için 0.35 kg un gerekir. Büyük bir somun için bunun
 
 ::: check chk:dmul-estimate
 1. $6.7 \times 2.3$ çarpımı hangi iki doğal sayı çarpımının arasındadır? Sonra çarpımı bulun.
-2. Ben, $0.9 \times 52 = 468$ olduğunu söylüyor. Tahmin edin ve onun hatasını bulun.
+2. Eren, $0.9 \times 52 = 468$ olduğunu söylüyor. Tahmin edin ve onun hatasını bulun.
 3. Bir tahta 2.4 m uzunluğunda. 5 tahta ne kadar uzundur? Tahtanın 0.5'i ne kadar uzundur?
 :::
 

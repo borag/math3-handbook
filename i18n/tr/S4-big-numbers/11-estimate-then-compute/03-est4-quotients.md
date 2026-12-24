@@ -32,7 +32,7 @@ Daha yakın bir tahmin için 936'ya yakın, 6 ile yapılan bir çarpım arayın.
 
 Bir tahmin, bölümün kaç basamaklı olduğunu söyler. Bu, uzun bölmede sık yapılan bir hatayı bulur.
 
-Ben $816 \div 8$ işlemini yapıyor ve 12 buluyor. Tahmin: $8 \times 100 = 800$ ve bu sayı 816'ya yakındır. Bölüm yaklaşık 100'dür. Bu bölüm 3 basamaklıdır, 12 ise yalnızca 2 basamaklı. Ben işlemine yeniden bakıyor. 8 yüzlükten sonra 1 onluğu kalmış ve 1 onluk 8'den küçüktür. Onlar basamağına 0 yazmamış. Demek ki $816 \div 8 = 102$'dir.
+Eren $816 \div 8$ işlemini yapıyor ve 12 buluyor. Tahmin: $8 \times 100 = 800$ ve bu sayı 816'ya yakındır. Bölüm yaklaşık 100'dür. Bu bölüm 3 basamaklıdır, 12 ise yalnızca 2 basamaklı. Eren işlemine yeniden bakıyor. 8 yüzlükten sonra 1 onluğu kalmış ve 1 onluk 8'den küçüktür. Onlar basamağına 0 yazmamış. Demek ki $816 \div 8 = 102$'dir.
 
 ::: pitfall pit:est4-lost-zero (Bölümde kaybolan sıfır)
 Uzun bölmenin bir adımı 0 verirse, 0'ı bölüme yazmalısınız. Yazmazsanız öbür rakamlar yanlış basamaklara kayar ve bölüm on kat küçük çıkar. Önce tahmin edin ve tahminin basamaklarını sayın.
@@ -40,6 +40,6 @@ Uzun bölmenin bir adımı 0 verirse, 0'ı bölüme yazmalısınız. Yazmazsanı
 
 ::: check chk:est4-quotients
 1. $872 \div 4$ bölümü hangi iki yüzlük arasındadır?
-2. $2416 \div 8$ işlemini tahmin edin. Ben 32 buluyor. Doğru mu?
+2. $2416 \div 8$ işlemini tahmin edin. Eren 32 buluyor. Doğru mu?
 3. $4940 \div 52$ işlemini tahmin edin.
 :::

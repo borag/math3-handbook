@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başında Lan on tane onluk çerçeveyi doldurur. On onluk bir yüzlüktür ve bunu 100 diye yazarız.
+- Bölümün başında Canan on tane onluk çerçeveyi doldurur. On onluk bir yüzlüktür ve bunu 100 diye yazarız.
 - 99'dan sonraki sayı 100'dür: 9 onluk, 9 birlik ve bir tane daha, on onluk eder.
 - Yüzlük tablo, 1'den 100'e kadar olan sayıları on satırda, her satırda on sayı olacak biçimde gösterir. Onlar basamağındaki rakam satırı, birler basamağındaki rakam satırdaki yeri söyler. Bu yüzden 13 ile 31 birbirinden uzaktır.
 - Ritmik saymak, aynı büyüklükteki gruplarla saymaktır: ikişer, beşer ya da onar.

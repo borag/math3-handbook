@@ -51,7 +51,7 @@ $3x - 2y = 6$ sınır doğrusu $(2, 0)$ ve $(0, -3)$ noktalarından geçer, $(0,
 :::
 
 ::: example ex:hpl-on-line (Örnek olmayan bir durum: doğrunun üzerinde bir deneme noktası)
-Lan, $x + y \leq 0$ eşitsizliğini $(0, 0)$ ile dener ve doğru olan $0 \leq 0$ sonucunu bulur. $(0, 0)$ noktasının tarafını boyar. Ama $(0, 0)$, $x + y = 0$ sınır doğrusunun üzerindedir. Bu yüzden iki taraftan hiçbirinde yer almaz ve deneme, taraflar hakkında bir şey söylemez. Doğrunun dışındaki bir nokta belirler: $(1, 0)$ için $1 \leq 0$ çıkar ve bu yanlıştır. Demek ki çözümler doğrunun $(1, 0)$ noktasını içermeyen tarafındadır, yani doğrunun altında ve solundadır.
+Canan, $x + y \leq 0$ eşitsizliğini $(0, 0)$ ile dener ve doğru olan $0 \leq 0$ sonucunu bulur. $(0, 0)$ noktasının tarafını boyar. Ama $(0, 0)$, $x + y = 0$ sınır doğrusunun üzerindedir. Bu yüzden iki taraftan hiçbirinde yer almaz ve deneme, taraflar hakkında bir şey söylemez. Doğrunun dışındaki bir nokta belirler: $(1, 0)$ için $1 \leq 0$ çıkar ve bu yanlıştır. Demek ki çözümler doğrunun $(1, 0)$ noktasını içermeyen tarafındadır, yani doğrunun altında ve solundadır.
 :::
 
 ::: example ex:hpl-budget (Kulübün bütçesi)

@@ -26,7 +26,7 @@ Yarıçap 10 cm olduğundan çap 20 cm'dir. Çemberin uzunluğu yaklaşık $3.14
 :::
 
 ::: example ex:circum-plate (Bir tabak)
-Bir tabağın çapı 24 cm'dir. Çemberinin uzunluğu yaklaşık $3.14 \times 24 = 75.36$ cm'dir. Lan bir iple 75.5 cm ölçtü. Bu iki sonuç birbirine yakındır.
+Bir tabağın çapı 24 cm'dir. Çemberinin uzunluğu yaklaşık $3.14 \times 24 = 75.36$ cm'dir. Canan bir iple 75.5 cm ölçtü. Bu iki sonuç birbirine yakındır.
 :::
 
 ::: example ex:circum-22-7 (22/7 ile)
@@ -34,7 +34,7 @@ Yuvarlak bir masanın çapı 140 cm'dir. $\pi \approx \frac{22}{7}$ alınırsa �
 :::
 
 ::: pitfall pit:circum-radius-for-d (Çap yerine yarıçap)
-Bir çemberin yarıçapı 5 cm'dir. Ben $C = 3.14 \times 5 = 15.7$ cm yazıyor. Bu yanlıştır: 3.14 çarpı yarıçap, çemberin uzunluğunun yalnızca yarısıdır. $C = \pi \times d$ kuralı çapı, yani 10 cm'yi ister ve cevap 31.4 cm olur. Yarıçaptan başlıyorsanız $2 \times \pi \times r$ kuralını kullanın.
+Bir çemberin yarıçapı 5 cm'dir. Eren $C = 3.14 \times 5 = 15.7$ cm yazıyor. Bu yanlıştır: 3.14 çarpı yarıçap, çemberin uzunluğunun yalnızca yarısıdır. $C = \pi \times d$ kuralı çapı, yani 10 cm'yi ister ve cevap 31.4 cm olur. Yarıçaptan başlıyorsanız $2 \times \pi \times r$ kuralını kullanın.
 :::
 
 ## Çemberin uzunluğundan çapa dönüş
@@ -58,8 +58,8 @@ Kaymadan yuvarlanan bir tekerlek her dönüşte bir çember uzunluğu kadar iler
 $$\text{yol} = \text{dönüş sayısı} \times C.$$
 :::
 
-::: example ex:circum-bike-100 (Ben'in tekerleğinin 100 dönüşü)
-Ben'in tekerleğinin çapı 50 cm'dir, bu yüzden çemberinin uzunluğu yaklaşık $3.14 \times 50 = 157$ cm'dir. 100 dönüşte $100 \times 157 = 15\,700$ cm, yani 157 m gider. Tekerlek 1 km'de kaç kez döner? Bir kilometre 100 000 cm'dir ve $100\,000 \div 157$ yaklaşık 636.9'dur. Demek ki tekerlek yaklaşık 637 kez döner.
+::: example ex:circum-bike-100 (Eren'in tekerleğinin 100 dönüşü)
+Eren'in tekerleğinin çapı 50 cm'dir, bu yüzden çemberinin uzunluğu yaklaşık $3.14 \times 50 = 157$ cm'dir. 100 dönüşte $100 \times 157 = 15\,700$ cm, yani 157 m gider. Tekerlek 1 km'de kaç kez döner? Bir kilometre 100 000 cm'dir ve $100\,000 \div 157$ yaklaşık 636.9'dur. Demek ki tekerlek yaklaşık 637 kez döner.
 :::
 
 Ölçüm tekerleği, uzun uzaklıkları ölçmek için bu fikri kullanır. @fig:circum-trundle içindeki resme bakın. Tekerleğin çapı 31.8 cm olduğundan çemberinin uzunluğu yaklaşık $3.14 \times 31.8 = 99.852$ cm'dir. Bu, 1 m'den 2 mm'den daha az kısadır. Tekerlek her dönüşte bir kez tık sesi çıkarır, bu yüzden her tık 1 m eder. Bir oyun alanının uzunluğunu ölçmek için tekerleği boyunca itin ve tıkları sayın.

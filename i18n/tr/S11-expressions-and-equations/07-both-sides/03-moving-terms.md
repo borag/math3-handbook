@@ -104,5 +104,5 @@ $5x - 3$ ve $2x + 9$ ifadelerinin değerleri. $x = 2$ için tarafların değerle
 ::: check chk:bot-moving
 1. $4x - 7 = x$ denkleminde $-7$ terimini diğer tarafa taşıyın ve denklemi çözün.
 2. $3x + 8 = 5x - 2$ denklemini çözün.
-3. Ben, $2x + 5 = x - 1$ denklemini $2x - x = -1 + 5$ olarak yazıyor. Hatasını bulun ve doğru cevabı verin.
+3. Eren, $2x + 5 = x - 1$ denklemini $2x - x = -1 + 5$ olarak yazıyor. Hatasını bulun ve doğru cevabı verin.
 :::

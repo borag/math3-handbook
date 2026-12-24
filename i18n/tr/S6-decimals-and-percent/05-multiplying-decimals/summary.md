@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başındaki tarhın alanı $0.6 \times 0.4 = 0.24\ \text{m}^2$'dir. Ben'in bulduğu 2.4 cevabında rakamlar doğruydu ama ondalık nokta yanlış yerdeydi.
+- Bölümün başındaki tarhın alanı $0.6 \times 0.4 = 0.24\ \text{m}^2$'dir. Eren'in bulduğu 2.4 cevabında rakamlar doğruydu ama ondalık nokta yanlış yerdeydi.
 - Bir ondalık gösterimle bir doğal sayının çarpımı tekrarlı toplamadır: $4 \times 0.3 = 1.2$. Sayıları doğal sayı gibi çarpın ve noktadan sonraki rakam sayısını koruyun (@prop:dmul-by-whole).
 - $0.5 \times 8$, 8'in yarısıdır. Bir sayı 1'den küçük bir sayıyla çarpılırsa çarpım ondan küçük olur; 1'den büyük bir sayıyla çarpılırsa çarpım ondan büyük olur (@prop:dmul-more-less).
 - Yüzlük karede onda bir çarpı onda bir, yüzde birdir: $0.3 \times 0.7 = 0.21$.

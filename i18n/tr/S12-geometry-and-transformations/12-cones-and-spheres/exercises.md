@@ -54,7 +54,7 @@ Bir tuz yığını, 1.2 m yüksekliğinde ve altta 4 m genişliğinde bir konidi
 :::
 
 ::: exercise exr:cone-quarter-hat {level=2}
-Lan, kartondan yarıçapı 20 cm olan bir dairenin dörtte birini keser ve üst üste binmeden bir koni biçiminde sarar. Koninin yarıçapını ve yüksekliğini bulun.
+Canan, kartondan yarıçapı 20 cm olan bir dairenin dörtte birini keser ve üst üste binmeden bir koni biçiminde sarar. Koninin yarıçapını ve yüksekliğini bulun.
 :::
 
 ::: exercise exr:cone-ball-radius {level=2}

@@ -27,7 +27,7 @@ Hangi çarpanlar 10 çarpımını verir? 1'den başlayarak sayıları deneyin: $
 :::
 
 ::: pitfall pit:trn-same-story (Aynı çarpım, farklı hikâye)
-Lan şöyle diyor: “7'şer şekerli 3 torba ile 3'er şekerli 7 torba aynı şeydir.” İkisinde de şeker sayısı aynı, 21. Ama ikisi aynı değildir: birinde 3 torba, ötekinde 7 torba var. Çarpım aynıdır, resim aynı değildir.
+Canan şöyle diyor: “7'şer şekerli 3 torba ile 3'er şekerli 7 torba aynı şeydir.” İkisinde de şeker sayısı aynı, 21. Ama ikisi aynı değildir: birinde 3 torba, ötekinde 7 torba var. Çarpım aynıdır, resim aynı değildir.
 :::
 
 ::: check chk:trn-factors

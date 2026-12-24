@@ -29,13 +29,13 @@ $7.00 \div 4 = 1.75$ uzun bölmesi.
 Böylece $7 \div 4 = 1.75$ olur ve her kurdele parçası 1.75 m uzunluğundadır. Kontrol edin: $4 \times 1.75 = 7$.
 
 ::: pitfall pit:ddiv-remainder-point (Kalan bir ondalık gösterim değildir)
-Ben, cevap “1 kalan 3” olduğu için $7 \div 4 = 1.3$ yazıyor. Bu yanlıştır. Kalan 3, henüz paylaşılmamış 3 birlik demektir. 3 onda bir demek değildir. Kontrol edin: $4 \times 1.3 = 5.2$, 7 değil. Kalanı paylaştırmak için onu onda birlere çevirin ve bölmeye devam edin.
+Eren, cevap “1 kalan 3” olduğu için $7 \div 4 = 1.3$ yazıyor. Bu yanlıştır. Kalan 3, henüz paylaşılmamış 3 birlik demektir. 3 onda bir demek değildir. Kontrol edin: $4 \times 1.3 = 5.2$, 7 değil. Kalanı paylaştırmak için onu onda birlere çevirin ve bölmeye devam edin.
 :::
 
 Noktadan sonra ihtiyacınız olduğu kadar sıfır ekleyebilirsiniz. Kalan 0 olunca durun. Bölüm 7'de bazı bölmelerde kalanın hiçbir zaman 0 olmadığını göreceksiniz.
 
 ::: example ex:ddiv-rice (9'u 8'e paylaştırın)
-Lan, 9 kg pirinci 8 eşit torbaya paylaştırıyor. 9'u 9.000 diye yazın. Sonra $9 \div 8$: 9 birlik 1 birlik verir, kalan 1. 10 onda bir 1 onda bir verir, kalan 2. 20 yüzde bir 2 yüzde bir verir, kalan 4. 40 binde bir 5 binde bir verir, kalan 0. Her torbada 1.125 kg pirinç vardır.
+Canan, 9 kg pirinci 8 eşit torbaya paylaştırıyor. 9'u 9.000 diye yazın. Sonra $9 \div 8$: 9 birlik 1 birlik verir, kalan 1. 10 onda bir 1 onda bir verir, kalan 2. 20 yüzde bir 2 yüzde bir verir, kalan 4. 40 binde bir 5 binde bir verir, kalan 0. Her torbada 1.125 kg pirinç vardır.
 :::
 
 ## Ondalık gösterim olarak kesirler
@@ -64,6 +64,6 @@ $\frac{1}{2}$, $\frac{1}{5}$ ve $\frac{7}{20}$ için ikinci bir yol vardır: S5,
 
 ::: check chk:ddiv-past-point
 1. $5 \div 4$ ve $3 \div 8$ işlemlerini bulun.
-2. Ben, $11 \div 2 = 5.1$ diyor. Hatasını ve doğru cevabı bulun.
+2. Eren, $11 \div 2 = 5.1$ diyor. Hatasını ve doğru cevabı bulun.
 3. $\frac{9}{20}$ ve $\frac{5}{8}$ kesirlerini ondalık gösterim olarak yazın.
 :::

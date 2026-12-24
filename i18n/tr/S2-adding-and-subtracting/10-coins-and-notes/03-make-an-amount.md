@@ -27,11 +27,11 @@ Büyük bir parça, iki ya da daha fazla küçük parçanın işini yapar. 10'lu
 :::
 
 ::: pitfall pit:money-too-big (Çok büyük bir parça)
-Ben, 40'ı en az parçayla oluşturmak istiyor. 50'lik bir kâğıt parayla başlıyor. Ama 50, 40'tan büyüktür: Ben fazla ödemiş olur. Tutardan büyük olmayan en büyük parçayı alın. 40 için bu 20'dir, sonra yine 20: $40 = 20 + 20$.
+Eren, 40'ı en az parçayla oluşturmak istiyor. 50'lik bir kâğıt parayla başlıyor. Ama 50, 40'tan büyüktür: Eren fazla ödemiş olur. Tutardan büyük olmayan en büyük parçayı alın. 40 için bu 20'dir, sonra yine 20: $40 = 20 + 20$.
 :::
 
 ::: check chk:money-make
 1. 30'u iki farklı yolla oluşturun.
 2. 64'ü en az parçayla oluşturun.
-3. Lan şöyle diyor: “9'u üç madenî parayla oluşturabilirim.” Hangi üç madenî para?
+3. Canan şöyle diyor: “9'u üç madenî parayla oluşturabilirim.” Hangi üç madenî para?
 :::

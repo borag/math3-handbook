@@ -34,7 +34,7 @@ Küçük bir ayna ikinci bir test sağlar. Aynayı sayfa üzerinde, sınamak ist
 ::: check chk:symm-fold
 1. Bir A4 kâğıdını kısa kenarlar buluşacak biçimde katlayın. Kat yeri kâğıdın bir simetri doğrusu mu? Bir simetri doğrusu olan ikinci bir kat yeri bulun.
 2. Büyük A harfini bir kâğıt parçasına büyük yazın. İki yarısı uyacak biçimde onu nereden katlayabilirsiniz?
-3. Ben şöyle diyor: “Bir şeklin ortasından geçen doğru her zaman bir simetri doğrusudur.” @fig:symm-fold-test içindeki L'ye bakın. Ben haklı mı?
+3. Eren şöyle diyor: “Bir şeklin ortasından geçen doğru her zaman bir simetri doğrusudur.” @fig:symm-fold-test içindeki L'ye bakın. Eren haklı mı?
 :::
 
 ## Bir nokta nereye gider?

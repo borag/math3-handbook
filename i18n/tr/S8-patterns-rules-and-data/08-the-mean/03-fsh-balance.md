@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@fig:fsh-gaps içindeki 7, 3, 6 ve 4 kulelerine ve ortalama 5'e bir kez daha bakın. Kim'in kulesi ortalamanın 2 üstünde, Mai'nin kulesi 1 üstünde. Birlikte ortalamanın 3 küp üstündedirler. Ben'in kulesi ortalamanın 2 altında, Sam'in kulesi 1 altında. Birlikte 3 küp altındadırlar. Ortalamanın üstündeki miktar, altındaki miktarla aynıdır.
+@fig:fsh-gaps içindeki 7, 3, 6 ve 4 kulelerine ve ortalama 5'e bir kez daha bakın. Kim'in kulesi ortalamanın 2 üstünde, Mai'nin kulesi 1 üstünde. Birlikte ortalamanın 3 küp üstündedirler. Eren'in kulesi ortalamanın 2 altında, Sam'in kulesi 1 altında. Birlikte 3 küp altındadırlar. Ortalamanın üstündeki miktar, altındaki miktarla aynıdır.
 
 ::: figure fig:fsh-gaps {fig=s8-fsh-gaps width=0.66}
 7, 3, 6 ve 4 kuleleri ve ortalamaları 5. Çizginin üstünde: $2 + 1 = 3$ küp. Çizginin altında, kesikli çizgiyle: $2 + 1 = 3$ boş yer.
@@ -33,7 +33,7 @@ Bu kural, ortalamanın hiçbir zaman en büyük sayıdan büyük, en küçük sa
 :::
 
 ::: pitfall pit:fsh-middle (Ortalama, en küçük ile en büyüğün ortası değildir)
-Ben, 1, 2, 3 ve 10 için ortalamanın 1 ile 10'un tam ortasında olduğunu, yani 5.5 olduğunu söylüyor. Ama toplam 16'dır ve $16 \div 4 = 4$. Yalnızca en küçük ve en büyük sayı değil, bütün sayılar hesaba katılır.
+Eren, 1, 2, 3 ve 10 için ortalamanın 1 ile 10'un tam ortasında olduğunu, yani 5.5 olduğunu söylüyor. Ama toplam 16'dır ve $16 \div 4 = 4$. Yalnızca en küçük ve en büyük sayı değil, bütün sayılar hesaba katılır.
 :::
 
 ::: check chk:fsh-balance

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın deneyini aynı yüklerle yineleyin: okumalar değişir, bu yüzden uydurulan doğru da değişir. @fig:ols-sampling bir modelin otuz uydurmasını gösteriyor. Doğrular gerçek doğrunun çevresinde dağılır, uçlarda ortadakinden daha fazla. Bu kısımda $\hat{\boldsymbol{\beta}}$ için ortalamayı ve kovaryans matrisini hesaplıyoruz ve $\sigma^2$ için yansız bir kestirici buluyoruz.
+Canan'ın deneyini aynı yüklerle yineleyin: okumalar değişir, bu yüzden uydurulan doğru da değişir. @fig:ols-sampling bir modelin otuz uydurmasını gösteriyor. Doğrular gerçek doğrunun çevresinde dağılır, uçlarda ortadakinden daha fazla. Bu kısımda $\hat{\boldsymbol{\beta}}$ için ortalamayı ve kovaryans matrisini hesaplıyoruz ve $\sigma^2$ için yansız bir kestirici buluyoruz.
 
 ## Ortalama ve kovaryans
 

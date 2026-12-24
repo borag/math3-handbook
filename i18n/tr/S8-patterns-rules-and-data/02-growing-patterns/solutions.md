@@ -19,7 +19,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:grw-matchsticks
-1. Ben'in yolu: $1 + 3 \times 6 = 19$. Lan'ın yolu: $4 + 3 \times 5 = 19$.
+1. Eren'in yolu: $1 + 3 \times 6 = 19$. Canan'ın yolu: $4 + 3 \times 5 = 19$.
 2. $1 + 3 \times 13 = 40$, yani 13 kare 40 çöpün hepsini kullanır. Hiç çöp artmaz.
 3. Bir çöp, sonra her üçgen için 2 çöp daha: $1 + 2 \times 10 = 21$ çöp.
 :::

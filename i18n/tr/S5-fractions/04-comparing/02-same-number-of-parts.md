@@ -6,15 +6,15 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdi paylar aynı. Kim'in bir şeridin $\frac{3}{4}$'ü var. Ben'in de aynı uzunlukta bir şeridin $\frac{3}{8}$'ü var. İkisinin de 3 parçası var. Hangisinde daha çok var?
+Şimdi paylar aynı. Kim'in bir şeridin $\frac{3}{4}$'ü var. Eren'in de aynı uzunlukta bir şeridin $\frac{3}{8}$'ü var. İkisinin de 3 parçası var. Hangisinde daha çok var?
 
-Bu kez parçalar aynı büyüklükte değil. Kim'in şeridi 4 eşit parçaya bölünmüş. Ben'in şeridi 8 eşit parçaya bölünmüş. Bölüm 1'de daha çok eşit parçanın daha küçük parçalar verdiğini gördünüz. Bu yüzden dörtte bir, sekizde birden büyüktür. @fig:cmp-same-numerator içindeki resme bakın.
+Bu kez parçalar aynı büyüklükte değil. Kim'in şeridi 4 eşit parçaya bölünmüş. Eren'in şeridi 8 eşit parçaya bölünmüş. Bölüm 1'de daha çok eşit parçanın daha küçük parçalar verdiğini gördünüz. Bu yüzden dörtte bir, sekizde birden büyüktür. @fig:cmp-same-numerator içindeki resme bakın.
 
 ::: figure fig:cmp-same-numerator {fig=s5-cmp-same-numerator width=0.95}
 Aynı uzunlukta iki şerit, her birinde 3 parça boyalı. Üstteki şerit dörtte birlere, alttaki şerit sekizde birlere bölünmüş.
 :::
 
-Kim'in 3 büyük parçası var. Ben'in 3 küçük parçası var. Demek ki Kim'in daha çok: $\frac{3}{4} > \frac{3}{8}$. Hatta Kim'in iki katı kadar var, çünkü dörtte bir, iki tane sekizde birdir.
+Kim'in 3 büyük parçası var. Eren'in 3 küçük parçası var. Demek ki Kim'in daha çok: $\frac{3}{4} > \frac{3}{8}$. Hatta Kim'in iki katı kadar var, çünkü dörtte bir, iki tane sekizde birdir.
 
 ::: proposition prop:cmp-same-numerator (Paylar aynıysa: paydası küçük olan kazanır)
 İki kesrin payları aynıysa, paydası küçük olan kesir daha büyüktür. Örneğin 4, 8'den küçük olduğu için $\frac{3}{4} > \frac{3}{8}$.
@@ -27,7 +27,7 @@ Payların aynı olması, parça sayısının aynı olması demektir. Payda her p
 Bu kural ilk bakışta tuhaf görünür. Doğal sayılarda 8, 4'ten büyüktür. Payları aynı olan kesirlerde ise sekizde birler dörtte birlerden küçüktür. Bir kesrin iki sayısının görevleri farklıdır, bu yüzden paydası büyük olan kesir büyük olmaz.
 
 ::: pitfall pit:cmp-bigger-numbers (Büyük sayılar büyük kesir yapmaz)
-Ben, “5, 3'ten büyük olduğu için $\frac{2}{5}$, $\frac{2}{3}$'den büyüktür” diyor. Bu doğru değil. Beşte birler üçte birlerden küçüktür, bu yüzden 2 tane beşte bir, 2 tane üçte birden azdır: $\frac{2}{5} < \frac{2}{3}$. Pek çok yetişkin de aynı hatayı yapar. Emin olmadığınızda aynı uzunlukta iki şerit çizin.
+Eren, “5, 3'ten büyük olduğu için $\frac{2}{5}$, $\frac{2}{3}$'den büyüktür” diyor. Bu doğru değil. Beşte birler üçte birlerden küçüktür, bu yüzden 2 tane beşte bir, 2 tane üçte birden azdır: $\frac{2}{5} < \frac{2}{3}$. Pek çok yetişkin de aynı hatayı yapar. Emin olmadığınızda aynı uzunlukta iki şerit çizin.
 :::
 
 ::: example ex:cmp-share-cake (Daha çok arkadaşla paylaşın)

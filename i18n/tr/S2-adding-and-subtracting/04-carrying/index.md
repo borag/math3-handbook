@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in 47 çubuğu var: 4 onluk deste ve 7 tek çubuk. Kim ona 26 çubuk veriyor: 2 deste ve 6 tek çubuk. Ben, @fig:carry-opening (a) içindeki gibi desteleri bir araya, tek çubukları da bir araya koyuyor. Şimdi 6 destesi ve 13 tek çubuğu var. Bu kaç çubuk eder?
+Eren'in 47 çubuğu var: 4 onluk deste ve 7 tek çubuk. Kim ona 26 çubuk veriyor: 2 deste ve 6 tek çubuk. Eren, @fig:carry-opening (a) içindeki gibi desteleri bir araya, tek çubukları da bir araya koyuyor. Şimdi 6 destesi ve 13 tek çubuğu var. Bu kaç çubuk eder?
 
 ::: figure fig:carry-opening {fig=s2-carry-opening width=1}
-(a) Bir araya konan 47 çubuk ve 26 çubuk: 6 deste ve 13 tek çubuk. (b) Ben on tek çubuğa bir lastik takıyor. Şimdi 7 destesi ve 3 tek çubuğu var (yeni deste beyazdır).
+(a) Bir araya konan 47 çubuk ve 26 çubuk: 6 deste ve 13 tek çubuk. (b) Eren on tek çubuğa bir lastik takıyor. Şimdi 7 destesi ve 3 tek çubuğu var (yeni deste beyazdır).
 :::
 
-On üç tek çubuk, bir bakışta görülemeyecek kadar çoktur. Bu yüzden Ben, @fig:carry-opening (b) içindeki gibi bunlardan onunu alıp onlara bir lastik takıyor. Şimdi 7 destesi ve 3 tek çubuğu var. Bu 73 çubuk eder, yani $47 + 26 = 73$. Bu bölümde bu yolla toplamayı öğreneceksiniz: on ya da daha fazla birlik olunca yeni bir onluk yapın.
+On üç tek çubuk, bir bakışta görülemeyecek kadar çoktur. Bu yüzden Eren, @fig:carry-opening (b) içindeki gibi bunlardan onunu alıp onlara bir lastik takıyor. Şimdi 7 destesi ve 3 tek çubuğu var. Bu 73 çubuk eder, yani $47 + 26 = 73$. Bu bölümde bu yolla toplamayı öğreneceksiniz: on ya da daha fazla birlik olunca yeni bir onluk yapın.
 
 ## Hedefler
 

@@ -9,7 +9,7 @@ reviewed_by: ""
 ::: answer chk:shr-deal
 1. Her tabakta 4.
 2. Her tabakta 5.
-3. Ben: paylarının hepsi eşit. Lan'ın payları olan 7 ve 5 eşit değil.
+3. Eren: paylarının hepsi eşit. Canan'ın payları olan 7 ve 5 eşit değil.
 :::
 
 ::: answer chk:shr-sign
@@ -89,9 +89,9 @@ $18 \div 3 = 6$, $36 \div 9 = 4$, $8 \div 8 = 1$. Eksik sayılar 18, 9 ve 8'dir.
 :::
 
 ::: solution exr:shr-chairs-in-rows
-Ben $48 \div 6 = 8$ sıra elde eder. Kim'in her sırasında 8 sandalye olur, çünkü onda da $48 \div 6 = 8$. İkisi de $6 \times 8 = 48$ işleminden gelir: 8'erli 6 sıra ya da 6'şarlı 8 sıra.
+Eren $48 \div 6 = 8$ sıra elde eder. Kim'in her sırasında 8 sandalye olur, çünkü onda da $48 \div 6 = 8$. İkisi de $6 \times 8 = 48$ işleminden gelir: 8'erli 6 sıra ya da 6'şarlı 8 sıra.
 :::
 
 ::: solution exr:shr-by-zero
-$5 \div 0$, 5'i hiç pay olmadan paylaştırmayı ister. Bu yapılamaz, yani cevap yoktur. Kim'in 0'ı da Ben'in 5'i de yanlıştır: $5 \div 0 = 0$ için $0 \times 0 = 5$ olmalı, $5 \div 0 = 5$ için de $0 \times 5 = 5$ olmalı.
+$5 \div 0$, 5'i hiç pay olmadan paylaştırmayı ister. Bu yapılamaz, yani cevap yoktur. Kim'in 0'ı da Eren'in 5'i de yanlıştır: $5 \div 0 = 0$ için $0 \times 0 = 5$ olmalı, $5 \div 0 = 5$ için de $0 \times 5 = 5$ olmalı.
 :::

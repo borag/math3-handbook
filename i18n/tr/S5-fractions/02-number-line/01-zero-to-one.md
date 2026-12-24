@@ -27,7 +27,7 @@ Her işaretin altına onun kesrini yazarız. 0'ın altına sıfır adım için $
 Boyalı kısım 0'da başlar. $\frac{3}{4}$ noktasında biter. Yani $\frac{3}{4}$ kesri aynı anda iki şeydir. Hem boyalı kısmın uzunluğudur hem de boyalı kısmın bittiği noktadır.
 
 ::: example ex:line-half-way (Yolun yarısı)
-Lan, düz bir patikada bir ağaçtan bir kapıya yürüyor. Ağaç 0'da, kapı 1'dedir. Lan yolun yarısında duruyor. Doğru üzerinde nerededir? Yolun yarısı, patikayı 2 eşit parçaya böler. Lan ağaçtan bu parçalardan biri kadar uzaktadır. Yani $\frac{1}{2}$ noktasındadır.
+Canan, düz bir patikada bir ağaçtan bir kapıya yürüyor. Ağaç 0'da, kapı 1'dedir. Canan yolun yarısında duruyor. Doğru üzerinde nerededir? Yolun yarısı, patikayı 2 eşit parçaya böler. Canan ağaçtan bu parçalardan biri kadar uzaktadır. Yani $\frac{1}{2}$ noktasındadır.
 :::
 
 ::: pitfall pit:line-whole-line (Bütün doğruyu değil, birim aralığı bölün)

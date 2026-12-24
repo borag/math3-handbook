@@ -30,15 +30,15 @@ Kim, $98\,765$ ile $102\,345$'i karşılaştırıyor. İlk rakamlara, 9 ile 1'e 
 
 ## Rakam sayısı aynıysa soldan karşılaştırın
 
-Lan ile Ben uzun bir yürüyüşte adımlarını sayıyor. Lan'ın $346\,012$ adımı, Ben'in $345\,678$ adımı var. İki sayının da altı rakamı var. @fig:s4-grp-compare içindeki gibi, onları aynı tabloya alt alta yazın.
+Canan ile Eren uzun bir yürüyüşte adımlarını sayıyor. Canan'ın $346\,012$ adımı, Eren'in $345\,678$ adımı var. İki sayının da altı rakamı var. @fig:s4-grp-compare içindeki gibi, onları aynı tabloya alt alta yazın.
 
 ::: figure fig:s4-grp-compare {fig=s4-grp-compare width=1}
-Lan'ın $346\,012$ sayısı, Ben'in $345\,678$ sayısının üstünde. Soldan bakınca yüz binlikler aynı, on binlikler de aynı. Aynı olmayan ilk basamak binliklerdir: 6, 5'ten büyüktür.
+Canan'ın $346\,012$ sayısı, Eren'in $345\,678$ sayısının üstünde. Soldan bakınca yüz binlikler aynı, on binlikler de aynı. Aynı olmayan ilk basamak binliklerdir: 6, 5'ten büyüktür.
 :::
 
-Soldan, en büyük basamaktan başlayın. Yüz binlikler 3 ve 3: aynı. On binlikler 4 ve 4: aynı. Binlikler 6 ve 5. Burada sayılar aynı değildir ve $6 > 5$. Demek ki $346\,012 > 345\,678$ ve Lan'ın adım sayısı daha fazladır.
+Soldan, en büyük basamaktan başlayın. Yüz binlikler 3 ve 3: aynı. On binlikler 4 ve 4: aynı. Binlikler 6 ve 5. Burada sayılar aynı değildir ve $6 > 5$. Demek ki $346\,012 > 345\,678$ ve Canan'ın adım sayısı daha fazladır.
 
-Öbür basamaklar neden önemli değil? Lan'ın en az $346\,000$ adımı var. Ben'in adımları $346\,000$'den azdır, çünkü onun ilk üç rakamı 345'tir. Sağdaki basamakların toplam değeri bin etmez.
+Öbür basamaklar neden önemli değil? Canan'ın en az $346\,000$ adımı var. Eren'in adımları $346\,000$'den azdır, çünkü onun ilk üç rakamı 345'tir. Sağdaki basamakların toplam değeri bin etmez.
 
 ::: example ex:grp-compare (Hangisi büyük?)
 $5\,090\,300$ ile $5\,089\,999$ arasına $>$ ya da $<$ koyun.

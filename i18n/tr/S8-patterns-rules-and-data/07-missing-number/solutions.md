@@ -32,8 +32,8 @@ reviewed_by: ""
 
 ::: answer chk:mbx-stories
 1. $20 - 5 \times \square = 5$. Çıkartmalar $20 - 5 = 15$ tutar, yani $5 \times \square = 15$ ve bir çıkartma 3 tutar. Kontrol: $20 - 15 = 5$.
-2. $29 + 3 = 32$ ve $32 \div 4 = 8$. Ben'in sayısı 8'di.
-3. $4 \times \square + 5 = 41$. Sonra $41 - 5 = 36$ ve $36 \div 4 = 9$. Ben 9 yaşındadır. Kontrol: $4 \times 9 + 5 = 41$.
+2. $29 + 3 = 32$ ve $32 \div 4 = 8$. Eren'in sayısı 8'di.
+3. $4 \times \square + 5 = 41$. Sonra $41 - 5 = 36$ ve $36 \div 4 = 9$. Eren 9 yaşındadır. Kontrol: $4 \times 9 + 5 = 41$.
 :::
 
 ::: solution exr:mbx-one
@@ -69,7 +69,7 @@ $6n - 2 = 70$. “$- 2$” adımını geri alın: $70 + 2 = 72$. “$\times 6$�
 :::
 
 ::: solution exr:mbx-order
-Kontrol: $2 \times 5 + 10 = 20$, 60 değil, yani 2 yanlıştır. Ben önce içteki “$\times 5$” adımını geri aldı. Önce dıştaki “$+ 10$” adımı geri alınmalıdır: $60 - 10 = 50$ ve $50 \div 5 = 10$. Kontrol: $10 \times 5 + 10 = 60$.
+Kontrol: $2 \times 5 + 10 = 20$, 60 değil, yani 2 yanlıştır. Eren önce içteki “$\times 5$” adımını geri aldı. Önce dıştaki “$+ 10$” adımı geri alınmalıdır: $60 - 10 = 50$ ve $50 \div 5 = 10$. Kontrol: $10 \times 5 + 10 = 60$.
 :::
 
 ::: solution exr:mbx-trip

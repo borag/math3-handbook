@@ -55,7 +55,7 @@ $7 + 49 + 343 + 2401 = 7 \cdot \frac{7^4 - 1}{6} = 2800$. Bu, $2801 - 1$ demekti
 :::
 
 ::: solution exr:gsm-annuity-values
-(a) $150 \cdot \frac{1.0035^{180} - 1}{0.0035} \approx 37\,523.42$. (b) $1.0035 \cdot 37\,523.42 \approx 37\,654.75$. Lan $180 \cdot 150 = 27\,000$ öder, bu yüzden (a) şıkkındaki 10 523.42 faizdir.
+(a) $150 \cdot \frac{1.0035^{180} - 1}{0.0035} \approx 37\,523.42$. (b) $1.0035 \cdot 37\,523.42 \approx 37\,654.75$. Canan $180 \cdot 150 = 27\,000$ öder, bu yüzden (a) şıkkındaki 10 523.42 faizdir.
 :::
 
 ::: solution exr:gsm-present-values

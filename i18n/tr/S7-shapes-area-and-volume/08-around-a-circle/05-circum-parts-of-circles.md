@@ -56,13 +56,13 @@ Bu yüzden bir yarışta 2. kulvardaki koşucu, 1. kulvardaki koşucudan yaklaş
 
 ## Birçok küçük yarım daire
 
-@fig:circum-arcs içindeki resme bakın. A ile B arası 8 cm'dir. Kim, A'dan B'ye tek bir büyük yarım daire boyunca gider. Lan, AB'yi 2 eşit parçaya böler ve her birinin üzerine bir yarım daire çizer. Ben, AB'yi 4 eşit parçaya böler. Hangi çocuğun yolu en kısadır?
+@fig:circum-arcs içindeki resme bakın. A ile B arası 8 cm'dir. Kim, A'dan B'ye tek bir büyük yarım daire boyunca gider. Canan, AB'yi 2 eşit parçaya böler ve her birinin üzerine bir yarım daire çizer. Eren, AB'yi 4 eşit parçaya böler. Hangi çocuğun yolu en kısadır?
 
 ::: figure fig:circum-arcs {fig=s7-circum-arcs width=0.8}
 A'dan B'ye, arası 8 cm olan üç yol: çapı 8 cm olan bir yarım daire, çapı 4 cm olan iki yarım daire ve çapı 2 cm olan dört yarım daire. Her yol yaklaşık 12.56 cm uzunluğundadır.
 :::
 
-Kim'in yolu yaklaşık $3.14 \times 8 \div 2 = 12.56$ cm'dir. Lan'ın yolu, çapı 4 cm olan iki yarım dairedir: $2 \times 3.14 \times 4 \div 2 = 12.56$ cm. Ben'in yolu, çapı 2 cm olan dört yarım dairedir: $4 \times 3.14 \times 2 \div 2 = 12.56$ cm. Üç yolun uzunluğu da aynıdır.
+Kim'in yolu yaklaşık $3.14 \times 8 \div 2 = 12.56$ cm'dir. Canan'ın yolu, çapı 4 cm olan iki yarım dairedir: $2 \times 3.14 \times 4 \div 2 = 12.56$ cm. Eren'in yolu, çapı 2 cm olan dört yarım dairedir: $4 \times 3.14 \times 2 \div 2 = 12.56$ cm. Üç yolun uzunluğu da aynıdır.
 
 ::: proposition prop:circum-equal-parts (Eşit parçalar üzerindeki yarım daireler)
 Bir AB doğru parçasını eşit parçalara bölün ve her parçanın üzerine bir yarım daire çizin. Eğri kenarların uzunlukları toplamı, AB üzerindeki tek bir yarım dairenin uzunluğuna, yani $\pi \times AB \div 2$'ye eşittir.

@@ -59,7 +59,7 @@ $9072 \div 36$. (a) $9 \times 36 = 324$ çarpımına kadar 36'nın çarpım tabl
 :::
 
 ::: pitfall pit:ldiv-guess-low (Bir tahmin çok küçük olabilir)
-Ben 187 onluğu 36'ya bölüyor. 36'yı yaklaşık 40 sayıyor. 187'yi 40'a paylaştırınca yaklaşık 4 düşer. 4 yazıyor: $4 \times 36 = 144$ ve $187 - 144 = 43$. Ama 43, 36'dan büyüktür, bu yüzden bir 36 daha sığar. Rakam 4 değil, 5'tir. Bir tahminden sonra artana her zaman bakın.
+Eren 187 onluğu 36'ya bölüyor. 36'yı yaklaşık 40 sayıyor. 187'yi 40'a paylaştırınca yaklaşık 4 düşer. 4 yazıyor: $4 \times 36 = 144$ ve $187 - 144 = 43$. Ama 43, 36'dan büyüktür, bu yüzden bir 36 daha sığar. Rakam 4 değil, 5'tir. Bir tahminden sonra artana her zaman bakın.
 :::
 
 Tahmin size ilk denemeyi verir. Artan da yukarı mı aşağı mı gideceğinizi söyler. Çarpım çok büyükse bir eksiğini deneyin. Artan bölen kadar büyükse bir fazlasını deneyin.

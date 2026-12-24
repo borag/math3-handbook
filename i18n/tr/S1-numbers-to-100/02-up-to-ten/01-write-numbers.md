@@ -15,7 +15,7 @@ Bir sayıyı bir işaretle yazabiliriz. 0, 1, 2, 3, 4, 5, 6, 7, 8 ve 9 işaretle
 On, iki rakama ihtiyaç duyan ilk sayıdır: bir 1 ve bir 0. Bunun nedenini Bölüm 8'de öğreneceksiniz.
 
 ::: example ex:read-seven (Bir sayıyı okuyun)
-Lan bir otobüste 7 işaretini görüyor. “Yedi” diyor. Sonra @fig:digits-and-dots içinde 7'nin kartını buluyor. Kartta beş noktalık dolu bir sıra ve iki nokta daha var.
+Canan bir otobüste 7 işaretini görüyor. “Yedi” diyor. Sonra @fig:digits-and-dots içinde 7'nin kartını buluyor. Kartta beş noktalık dolu bir sıra ve iki nokta daha var.
 :::
 
 ::: pitfall pit:mirror-digits (Ters yazılan rakamlar)

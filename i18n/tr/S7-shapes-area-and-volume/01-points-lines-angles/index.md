@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Açık bir akşamda Lan, Ben ve Kim bir deniz fenerinin yakınında kumda oturuyor. İlk yıldızlar çıkıyor. Kim dört parlak yıldızı gösteriyor ve parmağıyla aralarına düz yollar çiziyor. “Bir uçurtma,” diyor. Ben deniz fenerine bakıyor. Fenerin lambası gökyüzüne uzun bir ışık huzmesi gönderiyor. @fig:pla-opening içindeki resme bakın.
+Açık bir akşamda Canan, Eren ve Kim bir deniz fenerinin yakınında kumda oturuyor. İlk yıldızlar çıkıyor. Kim dört parlak yıldızı gösteriyor ve parmağıyla aralarına düz yollar çiziyor. “Bir uçurtma,” diyor. Eren deniz fenerine bakıyor. Fenerin lambası gökyüzüne uzun bir ışık huzmesi gönderiyor. @fig:pla-opening içindeki resme bakın.
 
 ::: figure fig:pla-opening {fig=s7-pla-opening width=0.95}
 Denizin üzerinde bir gece gökyüzü. Kim, A, B, C ve D yıldızlarını düz yollarla birleştirir ve bir uçurtma yapar. Deniz fenerinin lambası gökyüzüne düz bir ışık huzmesi gönderir. Denizin kıyısı resmin altı boyunca uzanır.
 :::
 
-“Senin yolların yıldızlarda bitiyor,” diyor Ben. “Huzme lambadan başlıyor ama bitmiyor. Gökyüzüne doğru devam ediyor.” Lan denizin kıyısına bakıyor. “Denizin ise ne başı var ne sonu. Sola ve sağa doğru uzanıp gidiyor.”
+“Senin yolların yıldızlarda bitiyor,” diyor Eren. “Huzme lambadan başlıyor ama bitmiyor. Gökyüzüne doğru devam ediyor.” Canan denizin kıyısına bakıyor. “Denizin ise ne başı var ne sonu. Sola ve sağa doğru uzanıp gidiyor.”
 
 Üç çocuk üç çeşit düz yol görüyor. Biri iki ucunda da bitiyor, biri bir ucunda bitiyor, biri hiç bitmiyor. Bu bölümde her çeşide bir ad vereceksiniz. Sonra iki yolun kesiştiği yerde ne olduğuna bakacaksınız. İki yol bir köşe oluşturur ve köşe sivri ya da geniş olabilir. Bu köşe bir açıdır. Açılar, bu kitaptaki bütün şekillerin başlangıcıdır.
 

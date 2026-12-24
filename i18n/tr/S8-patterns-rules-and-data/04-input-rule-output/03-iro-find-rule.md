@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdi Ben'in kutu makinesine geri dönün. Lan'ın elinde üç çift var: 3 girince 7, 10 girince 21, 4 girince 9 çıkıyor. Lan bir kural tahmin ediyor ve onu her çiftte deniyor.
+Şimdi Eren'in kutu makinesine geri dönün. Canan'ın elinde üç çift var: 3 girince 7, 10 girince 21, 4 girince 9 çıkıyor. Canan bir kural tahmin ediyor ve onu her çiftte deniyor.
 
 ::: example ex:iro-guess (Tahmin edin ve deneyin)
-Lan'ın ilk tahmini “$+ 4$”, çünkü $3 + 4 = 7$. Sonraki çiftte deneyin: $10 + 4 = 14$ ama çıktı 21. Demek ki “$+ 4$” yanlış. Sonraki tahmini “$\times 2$, sonra $+ 1$”. Deneme: $3 \times 2 + 1 = 7$, $10 \times 2 + 1 = 21$ ve $4 \times 2 + 1 = 9$. Üç çifte de uyuyor.
+Canan'ın ilk tahmini “$+ 4$”, çünkü $3 + 4 = 7$. Sonraki çiftte deneyin: $10 + 4 = 14$ ama çıktı 21. Demek ki “$+ 4$” yanlış. Sonraki tahmini “$\times 2$, sonra $+ 1$”. Deneme: $3 \times 2 + 1 = 7$, $10 \times 2 + 1 = 21$ ve $4 \times 2 + 1 = 9$. Üç çifte de uyuyor.
 :::
 
 Bir çift birçok kurala uyabilir. 3 ve 7 için “$+ 4$”, “$\times 2$, sonra $+ 1$” ve “$\times 3$, sonra $- 2$” kuralları uyar. Bu yüzden bir kuralı her zaman tablonun her çiftinde deneyin.
@@ -39,7 +39,7 @@ Bir tabloda girdiler 2, 4, 6 ve çıktılar 7, 13, 19. Girdiler 2'şer 2'şer, �
 :::
 
 ::: pitfall pit:iro-one-pair (Tek çifte uyan kural)
-@fig:iro-find içindeki tablo için Ben “1 girince 5 çıkıyor, o hâlde kural $+ 4$” diyor. Girdi 2'de deneyin: $2 + 4 = 6$ ama çıktı 9. Bir kural her çifte uymalıdır.
+@fig:iro-find içindeki tablo için Eren “1 girince 5 çıkıyor, o hâlde kural $+ 4$” diyor. Girdi 2'de deneyin: $2 + 4 = 6$ ama çıktı 9. Bir kural her çifte uymalıdır.
 :::
 
 ::: check chk:iro-find-rule

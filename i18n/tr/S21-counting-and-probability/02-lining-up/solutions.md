@@ -38,7 +38,7 @@ reviewed_by: ""
 
 ::: answer chk:pmn-circle
 1. $5! = 120$.
-2. Ana ile Ben'i tek bir blok olarak bağlayın. Blok ve diğer 3 kişi 4 birimdir ve masanın etrafına $3! = 6$ sırayla oturur. Bloğun içinde 2 sıra vardır. Böylece 12 oturma düzeni vardır.
+2. Ana ile Eren'i tek bir blok olarak bağlayın. Blok ve diğer 3 kişi 4 birimdir ve masanın etrafına $3! = 6$ sırayla oturur. Bloğun içinde 2 sıra vardır. Böylece 12 oturma düzeni vardır.
 3. Kolyenin çevresinde $5! = 120$ sıra vardır ve her kolye iki kez görünür, bu yüzden 60 kolye vardır.
 4. Sandalyeler numaralı olduğunda masanın döndürülmesi her kişiyi başka numaralı bir sandalyeye taşır, bu yüzden oturma düzeni değişir. 1 numaralı sandalyenin $n$, 2 numaralı sandalyenin $n - 1$ seçeneği vardır ve böyle devam eder. Bu da $n!$ verir.
 :::

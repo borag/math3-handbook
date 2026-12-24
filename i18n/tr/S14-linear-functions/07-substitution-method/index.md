@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan 7 m uzunluğundaki bir kurdeleyi iki parçaya kesiyor. Uzun parça, kısa parçanın iki katından 1 m daha uzun. Her parça kaç metre? Kısa parçaya $x$ m, uzun parçaya $y$ m deyin. Bilgilerden $y = 2x + 1$, $x + y = 7$ sistemi çıkar. @fig:sub-opening iki doğruyu ve kesiştikleri noktayı gösteriyor.
+Canan 7 m uzunluğundaki bir kurdeleyi iki parçaya kesiyor. Uzun parça, kısa parçanın iki katından 1 m daha uzun. Her parça kaç metre? Kısa parçaya $x$ m, uzun parçaya $y$ m deyin. Bilgilerden $y = 2x + 1$, $x + y = 7$ sistemi çıkar. @fig:sub-opening iki doğruyu ve kesiştikleri noktayı gösteriyor.
 
 ::: figure fig:sub-opening {fig=s14-sub-opening width=0.55}
 $y = 2x + 1$ ve $x + y = 7$ doğruları $(2, 5)$ noktasında kesişir. Yerine koyma yöntemi bu noktayı çizim yapmadan bulur: $y$ yerine $2x + 1$ yazın ve $x + (2x + 1) = 7$ denklemini çözün.

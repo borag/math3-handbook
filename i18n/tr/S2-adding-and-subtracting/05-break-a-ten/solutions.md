@@ -83,7 +83,7 @@ Onluk bozarak: 83, 7 onluk ve 13 birliktir, bu yüzden $13 - 7 = 6$ ve $7 - 4 = 
 :::
 
 ::: solution exr:brk-ben-says
-Ben haklı değil. Bir onluk bozunca birlikler 10 artar ama onluklar 1 azalır. Bu yüzden üstteki sayı aynı kalır: 4 onluk ve 12 birlik hâlâ 52'dir. Cevap değişmez. Bloklarla da, bloklar olmadan da $52 - 17 = 35$.
+Eren haklı değil. Bir onluk bozunca birlikler 10 artar ama onluklar 1 azalır. Bu yüzden üstteki sayı aynı kalır: 4 onluk ve 12 birlik hâlâ 52'dir. Cevap değişmez. Bloklarla da, bloklar olmadan da $52 - 17 = 35$.
 :::
 
 ::: solution exr:brk-four-cards

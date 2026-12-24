@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in 2 m uzunluğunda bir tahtası var. Tahtayı 0.4 m uzunluğunda raflara biçiyor. Kaç raf elde eder? Bu bir gruplama sorusudur: 2'nin içine kaç tane 0.4 sığar? Bunu $2 \div 0.4$ diye yazarız.
+Eren'in 2 m uzunluğunda bir tahtası var. Tahtayı 0.4 m uzunluğunda raflara biçiyor. Kaç raf elde eder? Bu bir gruplama sorusudur: 2'nin içine kaç tane 0.4 sığar? Bunu $2 \div 0.4$ diye yazarız.
 
 ## Sayı doğrusunda sıçramalar
 
@@ -16,7 +16,7 @@ Sayı doğrusunda 0'dan başlayın ve 2'ye ulaşana kadar 0.4'lük sıçramalar 
 0'dan 2'ye kadar onda birlere bölünmüş bir sayı doğrusu. 0.4'lük beş sıçrama 0'dan 2'ye gider.
 :::
 
-5 sıçrama var, bu yüzden $2 \div 0.4 = 5$ olur ve Ben 5 raf elde eder. Bir çarpmayla kontrol edin: $5 \times 0.4 = 2$.
+5 sıçrama var, bu yüzden $2 \div 0.4 = 5$ olur ve Eren 5 raf elde eder. Bir çarpmayla kontrol edin: $5 \times 0.4 = 2$.
 
 Bu, S5, Bölüm 10'daki sorunun aynısıdır: 3'ün içinde kaç tane yarım vardır? Orada da bir şeyden kaç tanesinin başka bir şeye sığdığını sormuştuk. Sayılar artık ondalık gösterim, ama soru aynıdır.
 

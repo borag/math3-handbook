@@ -30,7 +30,7 @@ Cetvelin 4 cm ile 5 cm arasındaki bölümü, onda birlere bölünmüş bir say�
 Bu yine Bölüm 1'deki sayı doğrusudur. Her milimetre bir santimetrenin onda biridir, bu yüzden cetvel, santimetrenin bütün olduğu, onda birlere bölünmüş bir sayı doğrusudur.
 
 ::: pitfall pit:metric-four-oh-six (İki birim arasındaki nokta)
-Ben 4 cm 6 mm'yi okuyor ve 4.06 cm yazıyor. Oysa 4.06 cm, 4 cm ve bir santimetrenin yüzde altısıdır. Bir milimetre bir santimetrenin onda biridir, bu yüzden 6, onda birler basamağına gider: 4.6 cm. Nokta, iki birimi birleştiren bir işaret değildir. Noktadan sonraki rakamlar, noktadan önceki birimin parçalarıdır.
+Eren 4 cm 6 mm'yi okuyor ve 4.06 cm yazıyor. Oysa 4.06 cm, 4 cm ve bir santimetrenin yüzde altısıdır. Bir milimetre bir santimetrenin onda biridir, bu yüzden 6, onda birler basamağına gider: 4.6 cm. Nokta, iki birimi birleştiren bir işaret değildir. Noktadan sonraki rakamlar, noktadan önceki birimin parçalarıdır.
 :::
 
 ## Nesne 0'dan başlamadığında
@@ -56,5 +56,5 @@ Her uzunluk için hangi birim iyidir: bir uğur böceği, bir ağacın yüksekli
 ::: check chk:metric-ruler
 1. Bir solucan 6 cm 3 mm uzunluğunda. Uzunluğu milimetre ve santimetre olarak yazın.
 2. Bir çubuk 3 cm çizgisinden başlıyor ve 9.4 cm çizgisinde bitiyor. Uzunluğu kaçtır?
-3. Lan, 7 cm 2 mm'yi 7.02 cm diye yazıyor. Haklı mı? Nedenini söyleyin.
+3. Canan, 7 cm 2 mm'yi 7.02 cm diye yazıyor. Haklı mı? Nedenini söyleyin.
 :::

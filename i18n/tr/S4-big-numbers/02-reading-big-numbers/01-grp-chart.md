@@ -36,7 +36,7 @@ Bir basamak tek bir büyüklükteki şeyleri sayar. Binler basamağı 1000'lik b
 :::
 
 ::: pitfall pit:grp-digit-or-value (Rakam ve değeri)
-Ben, “4752'deki 7'nin değeri 7'dir,” diyor. Ama 7 birler basamağında değil. Yüzler basamağında, bu yüzden değeri 7 yüzlük, yani 700'dür. Bir rakamın değerini söylemeden önce her zaman basamağına bakın.
+Eren, “4752'deki 7'nin değeri 7'dir,” diyor. Ama 7 birler basamağında değil. Yüzler basamağında, bu yüzden değeri 7 yüzlük, yani 700'dür. Bir rakamın değerini söylemeden önce her zaman basamağına bakın.
 :::
 
 ## Solda daha çok basamak

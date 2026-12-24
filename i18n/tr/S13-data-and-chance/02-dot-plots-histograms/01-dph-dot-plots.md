@@ -49,7 +49,7 @@ Kim, sınıfındaki öğrencilerin en sevdiği renklerin bir nokta grafiğini ç
 :::
 
 ::: pitfall pit:dph-uneven (Adımları eşit olmayan sütunlar)
-Ben, bazı sütunların noktalarını birbirine yakın, bazılarınınkini birbirinden uzak çiziyor. O zaman 4 noktalık bir sütun, 5 noktalık bir sütundan daha yüksek görünebilir. Sütunların yükseklikleri sıklıklar gibi karşılaştırılsın diye bir nokta grafiğinin her noktası yukarı doğru aynı adımı atmalıdır. Kareli kâğıt yardımcı olur: her kareye bir nokta.
+Eren, bazı sütunların noktalarını birbirine yakın, bazılarınınkini birbirinden uzak çiziyor. O zaman 4 noktalık bir sütun, 5 noktalık bir sütundan daha yüksek görünebilir. Sütunların yükseklikleri sıklıklar gibi karşılaştırılsın diye bir nokta grafiğinin her noktası yukarı doğru aynı adımı atmalıdır. Kareli kâğıt yardımcı olur: her kareye bir nokta.
 :::
 
 ::: check chk:dph-dot-plots

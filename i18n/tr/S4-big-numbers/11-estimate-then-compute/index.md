@@ -9,12 +9,12 @@ reviewed_by: ""
 Okul salonunda 38 sıra var ve her sırada 24 koltuk bulunuyor. Sınıf, salonda kaç koltuk olduğunu öğrenmek istiyor. @fig:est4-opening içindeki resme bakın.
 
 ::: figure fig:est4-opening {fig=s4-est4-opening width=0.95}
-Salonda 24 koltuklu 38 sıra var. Ben, $38 \times 24$ çarpımını kâğıt üzerinde yapıyor ve 912 buluyor. Lan hesap makinesi kullanıyor ve makine 9120 gösteriyor. Hangisi haklı?
+Salonda 24 koltuklu 38 sıra var. Eren, $38 \times 24$ çarpımını kâğıt üzerinde yapıyor ve 912 buluyor. Canan hesap makinesi kullanıyor ve makine 9120 gösteriyor. Hangisi haklı?
 :::
 
-Ben, $38 \times 24$ çarpımını kâğıt üzerinde yapıyor ve 912 buluyor. Lan hesap makinesi kullanıyor ve makine 9120 gösteriyor. Lan “Hesap makinesi her zaman doğru sonucu verir” diyor. Ben emin değil. Her adımı özenle yapmıştı.
+Eren, $38 \times 24$ çarpımını kâğıt üzerinde yapıyor ve 912 buluyor. Canan hesap makinesi kullanıyor ve makine 9120 gösteriyor. Canan “Hesap makinesi her zaman doğru sonucu verir” diyor. Eren emin değil. Her adımı özenle yapmıştı.
 
-Kim hiç çarpma yapmıyor. Şöyle diyor: “38, 40'a yakın. 24 de 20'ye yakın. $40 \times 20 = 800$. O hâlde salonda yaklaşık 800 koltuk var, 9000 civarı değil.” Kim cevabı bulmadı ama hangi cevabın doğru olabileceğini buldu. Lan hesap makinesine yeniden bakıyor. 38 yerine 380 yazmış.
+Kim hiç çarpma yapmıyor. Şöyle diyor: “38, 40'a yakın. 24 de 20'ye yakın. $40 \times 20 = 800$. O hâlde salonda yaklaşık 800 koltuk var, 9000 civarı değil.” Kim cevabı bulmadı ama hangi cevabın doğru olabileceğini buldu. Canan hesap makinesine yeniden bakıyor. 38 yerine 380 yazmış.
 
 Bu bölümde önce tahmin edecek, sonra hesaplayacaksınız. Tahmin, cevabın yaklaşık ne kadar büyük olduğunu söyler. Böylece yanlış bir cevabı kullanmadan önce görebilirsiniz.
 

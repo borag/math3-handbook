@@ -27,7 +27,7 @@ Bir kutuda 9 yumurta var. 8 kutuda kaç yumurta vardır? $8 \times 10 = 80$ ve $
 :::
 
 ::: pitfall pit:mt-take-one (1'i değil, sayıyı çıkarın)
-Ben $6 \times 9 = 59$ yazıyor. 60'tan 1 çıkarmış. Oysa 6 grubun her biri bir nesne kaybeder, bu yüzden 6 çıkarın: $60 - 6 = 54$.
+Eren $6 \times 9 = 59$ yazıyor. 60'tan 1 çıkarmış. Oysa 6 grubun her biri bir nesne kaybeder, bu yüzden 6 çıkarın: $60 - 6 = 54$.
 :::
 
 ## Oyun: Arka arkaya dört
@@ -35,7 +35,7 @@ Ben $6 \times 9 = 59$ yazıyor. 60'tan 1 çıkarmış. Oysa 6 grubun her biri bi
 İki oyunculu bir oyun. 4 satır ve 4 sütundan oluşan, çarpımlarla dolu bir tahta ile 3'ten 9'a kadar sayıların yazılı olduğu iki deste kart gerekir. Her oyuncunun bir türden pulları vardır. Her desteden bir kart çevirin ve sayıları çarpın. Çarpım tahtada varsa üzerine bir pul koyun. Bir satırda, bir sütunda ya da bir köşegende arka arkaya dört pulu ilk dizen oyuncu kazanır. @fig:mt-game, oyunun ortasındaki bir tahtayı gösteriyor.
 
 ::: figure fig:mt-game {fig=s3-mt-game width=0.6}
-Arka arkaya dört: Lan koyu pulları, Ben beyaz pulları oynuyor.
+Arka arkaya dört: Canan koyu pulları, Eren beyaz pulları oynuyor.
 :::
 
 ::: check chk:mt-nines

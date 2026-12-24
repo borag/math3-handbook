@@ -6,15 +6,15 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in sınıfında küçük küplerle dolu büyük bir kutu var. Bu küpleri S2'den tanıyorsunuz. Her küçük küpün bir kenarı 1 cm'dir. Ben bunlardan bin tane sayıyor ve büyük bir küp yapıyor. Küp avucuna sığıyor. @fig:mil-opening içindeki resme bakın.
+Eren'in sınıfında küçük küplerle dolu büyük bir kutu var. Bu küpleri S2'den tanıyorsunuz. Her küçük küpün bir kenarı 1 cm'dir. Eren bunlardan bin tane sayıyor ve büyük bir küp yapıyor. Küp avucuna sığıyor. @fig:mil-opening içindeki resme bakın.
 
 ::: figure fig:mil-opening {fig=s4-mil-opening width=0.95}
-Ben, bin küçük küpten yapılmış bir küp tutuyor. Küpün her kenarı 10 cm'dir. Yanında Kim'in kartondan yaptığı boş bir kutu var. Kutunun uzunluğu 1 m, genişliği 1 m, yüksekliği 1 m'dir. Lan kutunun yanında duruyor.
+Eren, bin küçük küpten yapılmış bir küp tutuyor. Küpün her kenarı 10 cm'dir. Yanında Kim'in kartondan yaptığı boş bir kutu var. Kutunun uzunluğu 1 m, genişliği 1 m, yüksekliği 1 m'dir. Canan kutunun yanında duruyor.
 :::
 
-“Bin o kadar da çok değil,” diyor Ben. “Avucuma sığıyor.” Kim, kartondan yaptığı boş bir kutu getiriyor. Kutunun uzunluğu 1 m, genişliği 1 m, yüksekliği 1 m. “Bir milyonun bin tane bin olduğunu okudum,” diyor. “Bir milyon küçük küp bu kutuya sığar mı?”
+“Bin o kadar da çok değil,” diyor Eren. “Avucuma sığıyor.” Kim, kartondan yaptığı boş bir kutu getiriyor. Kutunun uzunluğu 1 m, genişliği 1 m, yüksekliği 1 m. “Bir milyonun bin tane bin olduğunu okudum,” diyor. “Bir milyon küçük küp bu kutuya sığar mı?”
 
-Lan gülüyor. “Milyon çok büyük. Benden kısa bir kutuya sığamaz.” Hangisi haklı? Bu bölümde küçük küplerden daha büyük bloklar yapacaksınız. Üçüncü kısımda da Kim'in sorusunu cevaplayacaksınız.
+Canan gülüyor. “Milyon çok büyük. Benden kısa bir kutuya sığamaz.” Hangisi haklı? Bu bölümde küçük küplerden daha büyük bloklar yapacaksınız. Üçüncü kısımda da Kim'in sorusunu cevaplayacaksınız.
 
 ## Hedefler
 

@@ -65,7 +65,7 @@ Pek çok kişi 91'in asal olduğunu düşünür. Öyle mi?
 :::
 
 ::: pitfall pit:prime-cross-too-early (Daire içine alınan sayının üstünü çizmeyin)
-Lan 3'ün katlarının üstünü çizerken 3'ün de üstünü çiziyor. Ama 3 asaldır. Bir asal sayının katlarının üstünü çizerken asal sayının 2 katından başlayın, asal sayının kendisinden değil.
+Canan 3'ün katlarının üstünü çizerken 3'ün de üstünü çiziyor. Ama 3 asaldır. Bir asal sayının katlarının üstünü çizerken asal sayının 2 katından başlayın, asal sayının kendisinden değil.
 :::
 
 ::: check chk:prime-sieve

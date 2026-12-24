@@ -85,7 +85,7 @@ Her dörtte bir 2 cm'dir, çünkü $4 \times 2 = 8$. Yani $\frac{1}{4}$, 0'dan 2
 :::
 
 ::: solution exr:line-ben-says
-Lan haklıdır. 0 ile 1 arasındaki dört işaret birim aralığı 5 adıma böler, bu yüzden her adım $\frac{1}{5}$'dir ve üçüncü işaret $\frac{3}{5}$'tür. Dörtte birler için birim aralığın 4 eşit adıma ihtiyacı vardır, yani 0 ile 1 arasında 3 işaret bulunur. O zaman $\frac{3}{4}$, bu 3 işaretin üçüncüsündedir, 1'den bir adım öncedir.
+Canan haklıdır. 0 ile 1 arasındaki dört işaret birim aralığı 5 adıma böler, bu yüzden her adım $\frac{1}{5}$'dir ve üçüncü işaret $\frac{3}{5}$'tür. Dörtte birler için birim aralığın 4 eşit adıma ihtiyacı vardır, yani 0 ile 1 arasında 3 işaret bulunur. O zaman $\frac{3}{4}$, bu 3 işaretin üçüncüsündedir, 1'den bir adım öncedir.
 :::
 
 ::: solution exr:line-where-is-one

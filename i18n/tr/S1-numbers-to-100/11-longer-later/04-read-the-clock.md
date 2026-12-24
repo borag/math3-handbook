@@ -29,7 +29,7 @@ Saat 2 buçukta akrep 2 ile 3 arasındadır. Bazı çocuklar 3'ü okur ve “3 b
 :::
 
 ::: example ex:half-hour-earlier (Yarım saat önce)
-Okul saat 8'de başlar. Lan okula yarım saat önce varır. Yelkovan yolun yarısı kadar geri gidip 6'ya gelir, akrep de 7'ye giden yolun yarısı kadar geri gelir. Böylece Lan okula 7 buçukta varır.
+Okul saat 8'de başlar. Canan okula yarım saat önce varır. Yelkovan yolun yarısı kadar geri gidip 6'ya gelir, akrep de 7'ye giden yolun yarısı kadar geri gelir. Böylece Canan okula 7 buçukta varır.
 :::
 
 ::: check chk:read-clock

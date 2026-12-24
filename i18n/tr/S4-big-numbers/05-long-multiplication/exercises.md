@@ -51,7 +51,7 @@ Bir gösterinin bileti 125 tutuyor. Bir sınıf 36 bilet alıyor. Ne kadar öder
 :::
 
 ::: exercise exr:lmul-estimate {level=2}
-Ben üç çarpım yazıyor. Her çarpım için bir aralık bulun. Hangi cevap kendi aralığının dışında? Onun için doğru çarpımı bulun.
+Eren üç çarpım yazıyor. Her çarpım için bir aralık bulun. Hangi cevap kendi aralığının dışında? Onun için doğru çarpımı bulun.
 
 $39 \times 21 = 819$, $61 \times 33 = 2013$, $27 \times 34 = 1818$.
 :::

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Ben'in bölümün başındaki boyu 1.32 m, 132 cm ve 1320 mm'dir. Bu üç sayı aynı uzunluğu üç farklı birimle gösterir.
+- Eren'in bölümün başındaki boyu 1.32 m, 132 cm ve 1320 mm'dir. Bu üç sayı aynı uzunluğu üç farklı birimle gösterir.
 - Metrik sistemde her birim, başka bir birimin 10, 100 ya da 1000 katıdır. “Kilo” bin, “desi” onda bir, “santi” yüzde bir, “mili” ise binde bir demektir.
 - 1 km, 1000 m'dir. 1 m, 10 dm, 100 cm ya da 1000 mm'dir. 1 cm, 10 mm'dir.
 - 1 kg, 1000 g'dır. 1 L, 1000 mL'dir.

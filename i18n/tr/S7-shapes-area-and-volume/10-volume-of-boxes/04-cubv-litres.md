@@ -49,7 +49,7 @@ Tersinden de gidebilirsiniz. Kim boş tanka 30 L döküyor. Suyun derinliği ned
 Bir taşın düz ayrıtları yoktur, bu yüzden üç uzunluğu çarpamazsınız. Su yardımcı olabilir. Taşı su dolu bir tanka koyun. Taş yer kaplar, bu yüzden su yükselir. Yükselen suyun hacmi, taşın hacmiyle aynıdır.
 
 ::: example ex:cubv-stone (Tanktaki bir taş)
-Cam bir tank 20 cm uzunluğunda ve 15 cm genişliğindedir. İçindeki suyun derinliği 10 cm'dir. Ben içine bir taş koyuyor ve su, @fig:cubv-stone içindeki gibi 12 cm'ye yükseliyor. Su $12 - 10 = 2$ cm yükseldi. Suyun altındaki ek boşluk 20 cm × 15 cm × 2 cm'lik bir kutudur:
+Cam bir tank 20 cm uzunluğunda ve 15 cm genişliğindedir. İçindeki suyun derinliği 10 cm'dir. Eren içine bir taş koyuyor ve su, @fig:cubv-stone içindeki gibi 12 cm'ye yükseliyor. Su $12 - 10 = 2$ cm yükseldi. Suyun altındaki ek boşluk 20 cm × 15 cm × 2 cm'lik bir kutudur:
 $$20 \times 15 \times 2 = 600\ \text{cm}^3.$$
 Demek ki taşın hacmi $600\ \text{cm}^3$'tür.
 :::

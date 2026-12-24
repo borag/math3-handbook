@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in eski tartısı yalnızca tam kilogramları gösteriyor. Lan'ın 2.3 kg gelen balkabağı için 2 kg gösteriyor. Balkabağı 2 kg ile 3 kg arasındadır ve 2 kg'a daha yakındır. S2, Bölüm 7'de doğal sayıları en yakın onluğa yuvarlamıştınız. Şimdi ondalık gösterimleri en yakın doğal sayıya yuvarlayacağız.
+Eren'in eski tartısı yalnızca tam kilogramları gösteriyor. Canan'ın 2.3 kg gelen balkabağı için 2 kg gösteriyor. Balkabağı 2 kg ile 3 kg arasındadır ve 2 kg'a daha yakındır. S2, Bölüm 7'de doğal sayıları en yakın onluğa yuvarlamıştınız. Şimdi ondalık gösterimleri en yakın doğal sayıya yuvarlayacağız.
 
 ## Hangi doğal sayı daha yakın?
 
@@ -43,5 +43,5 @@ Kim, 2.47 sayısını en yakın doğal sayıya yuvarlıyor. Önce 2.5'e yuvarlı
 ::: check chk:rnd-whole
 1. En yakın doğal sayıya yuvarlayın: 5.6, 5.06, 19.5 ve 0.38.
 2. Yalnız bir ondalık basamağı olan hangi sayılar 8'e yuvarlanır?
-3. Lan, 9 yukarı yuvarlandığı için $3.49 \approx 4$ olduğunu söylüyor. Haklı mı? Açıklayın.
+3. Canan, 9 yukarı yuvarlandığı için $3.49 \approx 4$ olduğunu söylüyor. Haklı mı? Açıklayın.
 :::

@@ -31,7 +31,7 @@ Toplamak için paydaların çarpımını kullanın. (a) $\frac{1}{2} + \frac{1}{
 :::
 
 ::: exercise exr:common-ben-two-sevenths {level=1}
-Ben, $\frac{1}{3} + \frac{1}{4} = \frac{2}{7}$ yazıyor. @sec:not-tops-and-bottoms kısmındaki testle onun yanlış olduğunu gösterin. Sonra doğru toplamı bulun.
+Eren, $\frac{1}{3} + \frac{1}{4} = \frac{2}{7}$ yazıyor. @sec:not-tops-and-bottoms kısmındaki testle onun yanlış olduğunu gösterin. Sonra doğru toplamı bulun.
 :::
 
 ::: exercise exr:common-lcd-add {level=2}
@@ -43,7 +43,7 @@ En küçük ortak paydayla çıkarın. (a) $\frac{3}{4} - \frac{1}{6}$ (b) $\fra
 :::
 
 ::: exercise exr:common-ribbon-cut {level=2}
-Lan'ın $\frac{3}{4}$ m uzunluğunda bir kurdelesi var. Bir hediye için $\frac{2}{5}$ m keser. Kurdele şimdi ne kadar uzun?
+Canan'ın $\frac{3}{4}$ m uzunluğunda bir kurdelesi var. Bir hediye için $\frac{2}{5}$ m keser. Kurdele şimdi ne kadar uzun?
 :::
 
 ::: exercise exr:common-reading-time {level=2}
@@ -55,7 +55,7 @@ Kim okuldan önce $\frac{1}{2}$ saat, okuldan sonra $\frac{1}{3}$ saat kitap oku
 :::
 
 ::: exercise exr:common-two-jugs {level=2}
-Ben'in sürahisine $\frac{2}{3}$ litre su sığıyor. Lan'ın sürahisine $\frac{3}{5}$ litre sığıyor. Hangi sürahiye daha fazla su sığıyor ve ne kadar fazla?
+Eren'in sürahisine $\frac{2}{3}$ litre su sığıyor. Canan'ın sürahisine $\frac{3}{5}$ litre sığıyor. Hangi sürahiye daha fazla su sığıyor ve ne kadar fazla?
 :::
 
 ::: exercise exr:common-three-parts {level=3}
@@ -63,7 +63,7 @@ $\frac{1}{2} + \frac{1}{3} + \frac{1}{6}$ toplamını bulun. Cevabınızı göst
 :::
 
 ::: exercise exr:common-who-is-right {level=3}
-Lan, $\frac{1}{6} + \frac{1}{10}$ toplamını altmışta birlerle yapıyor ve $\frac{16}{60}$ buluyor. Kim ise otuzda birlerle yapıyor ve $\frac{8}{30}$ buluyor. Hangisi haklı? En küçük ortak payda kaçtır?
+Canan, $\frac{1}{6} + \frac{1}{10}$ toplamını altmışta birlerle yapıyor ve $\frac{16}{60}$ buluyor. Kim ise otuzda birlerle yapıyor ve $\frac{8}{30}$ buluyor. Hangisi haklı? En küçük ortak payda kaçtır?
 :::
 
 ::: exercise exr:common-missing-top {level=3}
@@ -80,7 +80,7 @@ $\frac{3}{4}$ kesrini iki farklı birim kesrin toplamı olarak yazın. Sonra ayn
 
 ## Konuşalım
 
-- Bir yetişkine sorun: “Yarım artı üçte bir kaç eder?” Beşte iki derse, ona bölümün başındaki Ben'in kurdelesini gösterin.
+- Bir yetişkine sorun: “Yarım artı üçte bir kaç eder?” Beşte iki derse, ona bölümün başındaki Eren'in kurdelesini gösterin.
 - Toplamadan önce parçaları neden aynı büyüklüğe getirmemiz gerektiğini bir yetişkine anlatın.
 - Bir saate bakın. Dakikaları kullanarak $\frac{1}{4}$ saat ile $\frac{1}{3}$ saatin neden $\frac{7}{12}$ saat ettiğini açıklayın.
 - En küçük ortak payda ne zaman iki paydanın çarpımı olur? Bazı çiftleri deneyin ve gördüklerinizi konuşun.

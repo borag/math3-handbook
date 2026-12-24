@@ -40,11 +40,11 @@ Kim bir hafta boyunca her gün yağmuru milimetre cinsinden ölçüyor. En büy�
 :::
 
 ::: example ex:lgraph-check-scale (Bir ölçeği kontrol edin)
-Lan ölçeğine 0, 2, 4, 6, 8 ve 10 sayılarını eşit aralıklarla yazıyor. Her sayıdan sonrakine adım 2'dir, bu yüzden ölçek iyidir.
+Canan ölçeğine 0, 2, 4, 6, 8 ve 10 sayılarını eşit aralıklarla yazıyor. Her sayıdan sonrakine adım 2'dir, bu yüzden ölçek iyidir.
 :::
 
 ::: pitfall pit:lgraph-uneven (Eşit aralıklar, eşit adımlar)
-Ben'in kâğıdında az yer var. 16 sığsın diye 0, 1, 2, 4, 8 ve 16 sayılarını eşit aralıklarla yazıyor. @fig:lgraph-bad-scale içindeki (a) grafiğine bakın. Bitki başta hızlı büyüyor, sonra duruyor gibi görünür. Bu doğru değildir. 8'den 16'ya aralık, 0'dan 1'e aralık kadar uzundur, bu yüzden noktalar yanlış yüksekliklerde durur. Bir ölçekte eşit aralıklar her zaman eşit adımları göstermelidir. (b) grafiği doğrudur.
+Eren'in kâğıdında az yer var. 16 sığsın diye 0, 1, 2, 4, 8 ve 16 sayılarını eşit aralıklarla yazıyor. @fig:lgraph-bad-scale içindeki (a) grafiğine bakın. Bitki başta hızlı büyüyor, sonra duruyor gibi görünür. Bu doğru değildir. 8'den 16'ya aralık, 0'dan 1'e aralık kadar uzundur, bu yüzden noktalar yanlış yüksekliklerde durur. Bir ölçekte eşit aralıklar her zaman eşit adımları göstermelidir. (b) grafiği doğrudur.
 :::
 
 ::: figure fig:lgraph-bad-scale {fig=s6-lgraph-bad-scale width=0.95}
@@ -57,6 +57,6 @@ Kim bitkisini 0, 1, 2, 4 ve 8. haftalarda ölçüyor. Bu beş haftayı eşit ara
 
 ::: check chk:lgraph-draw
 1. Bir tablodaki boylar 45 cm'ye kadar çıkıyor. Ölçek için en iyi adım hangisidir: 1 cm, 5 cm ya da 20 cm? Neden?
-2. Ben'in ölçeği eşit aralıklarla 0, 10, 20, 25, 30 gösteriyor. Yanlış olan ne?
+2. Eren'in ölçeği eşit aralıklarla 0, 10, 20, 25, 30 gösteriyor. Yanlış olan ne?
 3. Minh'in grafiğinde 5. hafta için nokta nerededir?
 :::

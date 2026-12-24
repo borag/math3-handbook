@@ -31,7 +31,7 @@ $D_7$ değerini bulmak için @thm:inx-derange teoremini kullanın. 7 nesnenin s�
 :::
 
 ::: exercise exr:inx-lan {level=2}
-@pit:inx-double içinde Lan 999 600 el buldu, doğru sayı ise 886 656'dır. Lan'ın yönteminin, tam olarak $k$ as içeren bir eli $k$ kez saydığını gösterin. 112 944 farkını açıklamak için @sec:inx-complement içindeki tabloyu kullanın.
+@pit:inx-double içinde Canan 999 600 el buldu, doğru sayı ise 886 656'dır. Canan'ın yönteminin, tam olarak $k$ as içeren bir eli $k$ kez saydığını gösterin. 112 944 farkını açıklamak için @sec:inx-complement içindeki tabloyu kullanın.
 :::
 
 ::: exercise exr:inx-dice {level=2}
@@ -83,7 +83,7 @@ Dört evli çift 8 sandalyelik bir sıraya oturuyor. Hiçbir koca eşinin yanın
 
 ## Konuşalım
 
-1. @pit:inx-double içindeki Lan'ın yöntemi doğal geliyor ve pek çok insan aynı hatayı yapıyor. “Önce bir as seçin” düşüncesi neden güvenli görünüyor? Bir sayma yöntemine güvenmeden önce onu nasıl kontrol edebilirsiniz?
+1. @pit:inx-double içindeki Canan'ın yöntemi doğal geliyor ve pek çok insan aynı hatayı yapıyor. “Önce bir as seçin” düşüncesi neden güvenli görünüyor? Bir sayma yöntemine güvenmeden önce onu nasıl kontrol edebilirsiniz?
 2. Tümleyen yoluyla sayma ne zaman doğrudan saymadan daha kolaydır? Daha kolay olmadığı bir problem bulun.
 3. @thm:inx-three ispatında her elemanın kaç kez sayıldığını sayarız. Bu fikri bir arkadaşınıza 1 ile 30 arasındaki sayılarla ve 2, 3 ve 5'in katlarından oluşan kümelerle anlatın.
 4. Proje. 5 kartla yılbaşı çekilişini çok kez yapın ya da 30 kişilik bir sınıfta herkesten numaralı 5 kartı karıştırıp bir sıraya dağıtmasını isteyin. Bir kartın kendi yerine düşüp düşmediğini kaydedin. Hiçbir kartın kendi yerine düşmediği dağıtımların oranını $\frac{44}{120} \approx 0.37$ ile karşılaştırın. Sonra aynısını 10 kartla yapın. Oran değişiyor mu?

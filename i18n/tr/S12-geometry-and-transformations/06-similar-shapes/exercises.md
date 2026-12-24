@@ -83,7 +83,7 @@ Bir fotoğraf 10 cm'ye 15 cm. Bir büyütmesinin kısa kenarı 25 cm uzunluğund
 :::
 
 ::: exercise exr:simf-mirror {level=2}
-Lan bir ağacın yüksekliğini bulmak için düz zemine, ağaçtan 10 m uzağa küçük bir ayna koyuyor. Aynadan 2 m uzakta, öbür tarafta duruyor ve aynada ağacın tepesini görüyor. Gözleri yerden 1.5 m yukarıda. Ayna, gelen ışınla ve giden ışınla eşit açılar yapar. Ağaç kaç metre yüksekliğinde?
+Canan bir ağacın yüksekliğini bulmak için düz zemine, ağaçtan 10 m uzağa küçük bir ayna koyuyor. Aynadan 2 m uzakta, öbür tarafta duruyor ve aynada ağacın tepesini görüyor. Gözleri yerden 1.5 m yukarıda. Ayna, gelen ışınla ve giden ışınla eşit açılar yapar. Ağaç kaç metre yüksekliğinde?
 :::
 
 ::: exercise exr:simf-midpoints {level=2}

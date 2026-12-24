@@ -92,7 +92,7 @@ Bir sarım $22 \div 10 = 2.2$ cm'dir. Bu, kalemin çemberinin uzunluğudur. Çap
 :::
 
 ::: solution exr:circum-arcs-unequal
-Kim'in yolu $3.14 \times 2 \div 2 + 3.14 \times 4 \div 2 + 3.14 \times 6 \div 2 = 3.14 + 6.28 + 9.42 = 18.84$ cm'dir. Lan'ın yolu $3.14 \times 12 \div 2 = 18.84$ cm'dir. İkisi aynıdır. Her küçük eğri kenar, $\pi$ çarpı kendi parçasının 2'ye bölümüdür. Bunları topladığınızda $\pi$ çarpı her parçayı toplamış olursunuz, bu da $\pi$ çarpı bütün parçaların toplamıdır. Parçalar birlikte, büyüklükleri ne olursa olsun, AB'yi oluşturur. Bu yüzden parçalar nasıl olursa olsun toplam $\pi \times AB \div 2$'dir.
+Kim'in yolu $3.14 \times 2 \div 2 + 3.14 \times 4 \div 2 + 3.14 \times 6 \div 2 = 3.14 + 6.28 + 9.42 = 18.84$ cm'dir. Canan'ın yolu $3.14 \times 12 \div 2 = 18.84$ cm'dir. İkisi aynıdır. Her küçük eğri kenar, $\pi$ çarpı kendi parçasının 2'ye bölümüdür. Bunları topladığınızda $\pi$ çarpı her parçayı toplamış olursunuz, bu da $\pi$ çarpı bütün parçaların toplamıdır. Parçalar birlikte, büyüklükleri ne olursa olsun, AB'yi oluşturur. Bu yüzden parçalar nasıl olursa olsun toplam $\pi \times AB \div 2$'dir.
 :::
 
 ::: solution exr:circum-rope

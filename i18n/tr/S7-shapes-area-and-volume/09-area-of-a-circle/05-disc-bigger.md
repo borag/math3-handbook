@@ -48,7 +48,7 @@ Yarıçap 2 cm olduğunda tablo 12.56 sayısını iki kez gösteriyor. Bu, çemb
 
 ## Aynı çitle en çok alan
 
-Ben'in keçileri için bir ağıl yapmaya yetecek 62.8 m çiti var. Keçilere en çok otu hangi şekil verir? @fig:disc-same-fence içindeki resme bakın.
+Eren'in keçileri için bir ağıl yapmaya yetecek 62.8 m çiti var. Keçilere en çok otu hangi şekil verir? @fig:disc-same-fence içindeki resme bakın.
 
 ::: figure fig:disc-same-fence {fig=s7-disc-same-fence width=0.85}
 Her birinin çiti 62.8 m olan üç ağıl, aynı ölçekle çizilmiş. (a) 21.4 m'ye 10 m'lik bir dikdörtgen. (b) Kenarları 15.7 m olan bir kare. (c) Yarıçapı 10 m olan bir daire.

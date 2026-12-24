@@ -65,7 +65,7 @@ $-2$ ile $2$ arasındaki $r = \frac{k}{4}$ değerleri için $(r, b^r)$ noktalar�
 :::
 
 ::: pitfall pit:rexp-larger-exponent (Daha büyük üs her zaman daha büyük kuvvet verir)
-Lan şöyle diyor: “$0.5^3$, $0.5^2$'den büyüktür, çünkü 3, 2'den büyüktür.” Ama $0.5^3 = 0.125$ ve $0.5^2 = 0.25$ olur. “Daha büyük üs, daha büyük kuvvet” kuralı, 1'den büyük bir taban ister. 0 ile 1 arasındaki bir tabanda daha büyük üs, daha küçük kuvvet verir.
+Canan şöyle diyor: “$0.5^3$, $0.5^2$'den büyüktür, çünkü 3, 2'den büyüktür.” Ama $0.5^3 = 0.125$ ve $0.5^2 = 0.25$ olur. “Daha büyük üs, daha büyük kuvvet” kuralı, 1'den büyük bir taban ister. 0 ile 1 arasındaki bir tabanda daha büyük üs, daha küçük kuvvet verir.
 :::
 
 ## Eşit kuvvetlerin üsleri eşittir

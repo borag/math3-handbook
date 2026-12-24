@@ -38,7 +38,7 @@ Adım kuralı “iki katını alın ve 1 ekleyin”dir. Her hamle sayısına 1 e
 :::
 
 ::: pitfall pit:pzr-add-two (Hamleler aynı sıçramayla artmaz)
-Lan 1, 3 sayılarını görüyor ve her seferinde 2 artarak 3 disk için 5 tahmin ediyor. Oysa sıçramalar 2, 4, 8, 16'dır: iki katına çıkar. “2 ekleyin” kuralını değil, “iki katını alın ve 1 ekleyin” kuralını kullanın.
+Canan 1, 3 sayılarını görüyor ve her seferinde 2 artarak 3 disk için 5 tahmin ediyor. Oysa sıçramalar 2, 4, 8, 16'dır: iki katına çıkar. “2 ekleyin” kuralını değil, “iki katını alın ve 1 ekleyin” kuralını kullanın.
 :::
 
 ::: check chk:pzr-towers

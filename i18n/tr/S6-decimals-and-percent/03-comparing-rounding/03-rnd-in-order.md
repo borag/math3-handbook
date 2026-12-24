@@ -10,11 +10,11 @@ Bir sayı doğrusunda sayılar soldan sağa doğru büyür. Yani sayı doğrusu 
 
 ## Doğru üzerinde sıralama
 
-@fig:rnd-order-line içindeki doğruya bakın. Doğru 2'den 2.5'e gider ve her yüzde birde bir çentik vardır. Üç balkabağı doğrunun üzerindedir: Kim'inki 2.08'de, Ben'inki 2.25'te ve Lan'ınki 2.3'te. Kim'in noktası soldan ilk noktadır, bu yüzden onun balkabağı en hafiftir. Sıralamayı $<$ işaretiyle yazarız:
+@fig:rnd-order-line içindeki doğruya bakın. Doğru 2'den 2.5'e gider ve her yüzde birde bir çentik vardır. Üç balkabağı doğrunun üzerindedir: Kim'inki 2.08'de, Eren'inki 2.25'te ve Canan'ınki 2.3'te. Kim'in noktası soldan ilk noktadır, bu yüzden onun balkabağı en hafiftir. Sıralamayı $<$ işaretiyle yazarız:
 $$2.08 < 2.25 < 2.3.$$
 
 ::: figure fig:rnd-order-line {fig=s6-rnd-order-line width=1}
-2'den 2.5'e giden ve her yüzde birde bir çentik olan bir sayı doğrusu. Noktalar soldan sağa şu sırayla 2.08 (Kim), 2.25 (Ben) ve 2.3 (Lan) üzerindedir.
+2'den 2.5'e giden ve her yüzde birde bir çentik olan bir sayı doğrusu. Noktalar soldan sağa şu sırayla 2.08 (Kim), 2.25 (Eren) ve 2.3 (Canan) üzerindedir.
 :::
 
 Daha çok sayıyı sıraya koymak için bir doğru çizmeniz gerekmez. Bütün sayıları aynı sayıda ondalık basamakla yazın. O zaman hepsi aynı parçaları sayar ve parça sayılarını sıraya koyabilirsiniz.
@@ -47,7 +47,7 @@ Eşit olmayan iki ondalık gösterimin arasında her zaman başka bir ondalık g
 :::
 
 ::: pitfall pit:rnd-neighbours (Ondalık gösterimlerin bir sonraki sayısı yoktur)
-Ben, 0.35 ile 0.36'nın yan yana olduğunu, bu yüzden aralarında hiçbir şey olmadığını söylüyor. Doğal sayılarda 35 ile 36 yan yanadır: 36, 35'ten sonraki sayıdır. Ama bir ondalık gösterimin bir sonraki sayısı yoktur. 0.35 ile 0.36 arasında 0.355 vardır, 0.35 ile 0.355 arasında 0.352 vardır ve böyle devam eder.
+Eren, 0.35 ile 0.36'nın yan yana olduğunu, bu yüzden aralarında hiçbir şey olmadığını söylüyor. Doğal sayılarda 35 ile 36 yan yanadır: 36, 35'ten sonraki sayıdır. Ama bir ondalık gösterimin bir sonraki sayısı yoktur. 0.35 ile 0.36 arasında 0.355 vardır, 0.35 ile 0.355 arasında 0.352 vardır ve böyle devam eder.
 :::
 
 ## Oyun: En büyük kazanır
@@ -55,7 +55,7 @@ Ben, 0.35 ile 0.36'nın yan yana olduğunu, bu yüzden aralarında hiçbir şey 
 İki ya da daha çok oyuncu için bir oyun. 20 rakam kartı yapın: 0'dan 9'a kadar her rakam için iki kart. Her oyuncu kâğıda bir tahta çizer: birler için bir kutu, bir nokta ve onda birler ile yüzde birler için iki kutu. @fig:rnd-game-cards bir turdan sonraki tahtaları gösteriyor.
 
 ::: figure fig:rnd-game-cards {fig=s6-rnd-game-cards width=0.8}
-Oyunun bir turu. 6, 2 ve 9 kartları açıldı. Lan tahtasına 6.92, Ben ise 2.69 yazdı.
+Oyunun bir turu. 6, 2 ve 9 kartları açıldı. Canan tahtasına 6.92, Eren ise 2.69 yazdı.
 :::
 
 1. Kartları karıştırın ve yüzleri aşağı bakacak biçimde üst üste koyun.
@@ -64,7 +64,7 @@ Oyunun bir turu. 6, 2 ve 9 kartları açıldı. Lan tahtasına 6.92, Ben ise 2.6
 4. Tahtalardaki sayıları karşılaştırın. Sayısı en büyük olan oyuncu 1 puan alır. Her oyuncu sayısının neden daha büyük ya da daha küçük olduğunu söylemelidir.
 5. 5 tur oynayın. En çok puanı olan oyuncu kazanır.
 
-@fig:rnd-game-cards içinde Ben, 6'yı onda birler kutusuna yazdı. Sonra 2 geldi ve onu birler kutusuna koydu. Lan, 6'yı birler kutusuna koydu. Lan'ın sayısı daha büyüktür: $6.92 > 2.69$. Büyük bir rakam nereye gitmelidir? Oyunu yeniden oynayın, bu kez en küçük sayı kazansın.
+@fig:rnd-game-cards içinde Eren, 6'yı onda birler kutusuna yazdı. Sonra 2 geldi ve onu birler kutusuna koydu. Canan, 6'yı birler kutusuna koydu. Canan'ın sayısı daha büyüktür: $6.92 > 2.69$. Büyük bir rakam nereye gitmelidir? Oyunu yeniden oynayın, bu kez en küçük sayı kazansın.
 
 ::: check chk:rnd-order
 1. En küçükten başlayarak sıraya koyun: 4.2, 4.02, 4.12, 4.21.

@@ -19,7 +19,7 @@ Chace'in 79 numaralı problemin yanında verdiği eski bir tekerlemede [@chace19
 :::
 
 ::: exercise exr:gsm-annuity-values {level=1}
-Lan, 15 yıl boyunca her ay bir plana 150 yatırıyor. Aylık faiz oranı %0.35. Planın 15 yıl sonraki değerini bulun: (a) her ayın sonunda yatırırsa, (b) her ayın başında yatırırsa. (a) şıkkındaki tutarın ne kadarı faizdir?
+Canan, 15 yıl boyunca her ay bir plana 150 yatırıyor. Aylık faiz oranı %0.35. Planın 15 yıl sonraki değerini bulun: (a) her ayın sonunda yatırırsa, (b) her ayın başında yatırırsa. (a) şıkkındaki tutarın ne kadarı faizdir?
 :::
 
 ::: exercise exr:gsm-present-values {level=1}

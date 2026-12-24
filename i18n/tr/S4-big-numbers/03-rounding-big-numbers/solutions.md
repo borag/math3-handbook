@@ -61,7 +61,7 @@ En yakın on binliğe yuvarlamak için binler basamağındaki rakama, yani 5'e b
 :::
 
 ::: solution exr:rnd4-ben-twice
-Ben iki kez yuvarladı. İlk adımda 6449'u tam ortaya, yani 6450'ye taşıdı. 6449'un kendisini yuvarlayın: onlar basamağındaki rakam 4'tür, bu yüzden aşağı yuvarlayın. Doğru cevap 6400'dür.
+Eren iki kez yuvarladı. İlk adımda 6449'u tam ortaya, yani 6450'ye taşıdı. 6449'un kendisini yuvarlayın: onlar basamağındaki rakam 4'tür, bu yüzden aşağı yuvarlayın. Doğru cevap 6400'dür.
 :::
 
 ::: solution exr:rnd4-four-places

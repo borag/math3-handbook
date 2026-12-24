@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in okulu yeni yıl için kurşun kalem alıyor. Kalemler 10'luk kutularda geliyor ve okul 36 kutu alıyor. Ben kutuları 10'arlı yığınlar hâlinde diziyor. @fig:tens4-opening içindeki resme bakın.
+Eren'in okulu yeni yıl için kurşun kalem alıyor. Kalemler 10'luk kutularda geliyor ve okul 36 kutu alıyor. Eren kutuları 10'arlı yığınlar hâlinde diziyor. @fig:tens4-opening içindeki resme bakın.
 
 ::: figure fig:tens4-opening {fig=s4-tens4-opening width=0.95}
-Ben ve Kim, kalem kutularından oluşan yığınların yanında. Her kutuda 10 kalem var. 10 kutuluk üç yığın ve 6 kutuluk bir yığın var: 36 kutu.
+Eren ve Kim, kalem kutularından oluşan yığınların yanında. Her kutuda 10 kalem var. 10 kutuluk üç yığın ve 6 kutuluk bir yığın var: 36 kutu.
 :::
 
-“Bu kaç kalem eder?” diye soruyor Kim. Ben şöyle diyor: “36 çarpı 10. 36'nın sonuna bir 0 yazıyorum, 360 oluyor.” Kim soruyor: “Bir 0 bunu nasıl yapıyor? Ayrıca dükkân 100'lük kalem paketleri de satıyor. 36 pakette kaç kalem var?”
+“Bu kaç kalem eder?” diye soruyor Kim. Eren şöyle diyor: “36 çarpı 10. 36'nın sonuna bir 0 yazıyorum, 360 oluyor.” Kim soruyor: “Bir 0 bunu nasıl yapıyor? Ayrıca dükkân 100'lük kalem paketleri de satıyor. 36 pakette kaç kalem var?”
 
 Bu bölümde 0'ın neden işe yaradığını öğreneceksiniz. 10, 100 ve 1000 ile çarpacak, bu sayılara böleceksiniz. Ayrıca 30 ve 400 gibi sayıları zihninizden çarpacaksınız.
 

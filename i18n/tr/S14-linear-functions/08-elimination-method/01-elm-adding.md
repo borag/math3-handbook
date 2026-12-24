@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan bir defter ve bir kalem alıyor ve 10 ödüyor. Bao bir defter ve iki kalem alıyor ve 13 ödüyor. Bao, Lan'dan bir kalem fazla aldı ve 3 fazla ödedi. Demek ki bir kalem 3, bir defter de 7 eder. Denklemlerle $n + p = 10$ ve $n + 2p = 13$ yazarız. Birinci denklemi ikinciden çıkardık: $(n + 2p) - (n + p) = 13 - 10$, yani $p = 3$. Bu kısımda böyle adımların her zaman geçerli olduğunu ispatlayacağız.
+Canan bir defter ve bir kalem alıyor ve 10 ödüyor. Bao bir defter ve iki kalem alıyor ve 13 ödüyor. Bao, Canan'dan bir kalem fazla aldı ve 3 fazla ödedi. Demek ki bir kalem 3, bir defter de 7 eder. Denklemlerle $n + p = 10$ ve $n + 2p = 13$ yazarız. Birinci denklemi ikinciden çıkardık: $(n + 2p) - (n + p) = 13 - 10$, yani $p = 3$. Bu kısımda böyle adımların her zaman geçerli olduğunu ispatlayacağız.
 
 ## İki eski denklemden yeni bir denklem
 

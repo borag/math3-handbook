@@ -55,11 +55,11 @@ Uygun bir sırayla toplayın. Hangi sayıları önce topladığınızı söyleyi
 :::
 
 ::: exercise exr:head-whose-way {level=3}
-Ben $65 - 38$ işlemini yapıyor. Şöyle diyor: “65'ten 40 çıkarırsam 25 kalır. 2 fazla çıkardım, o yüzden 2 daha çıkarırım. Cevap 23.” Ben haklı mı? Değilse neyin yanlış gittiğini söyleyin ve doğru cevabı bulun.
+Eren $65 - 38$ işlemini yapıyor. Şöyle diyor: “65'ten 40 çıkarırsam 25 kalır. 2 fazla çıkardım, o yüzden 2 daha çıkarırım. Cevap 23.” Eren haklı mı? Değilse neyin yanlış gittiğini söyleyin ve doğru cevabı bulun.
 :::
 
 ::: exercise exr:head-missing-hop {level=3}
-Lan 47'den bir sayıya sıçrıyor, sonra 8 daha sıçrayarak 93'e varıyor. İlk sıçraması ne kadar uzundu? Bunu bulmanın iki yolunu bulun.
+Canan 47'den bir sayıya sıçrıyor, sonra 8 daha sıçrayarak 93'e varıyor. İlk sıçraması ne kadar uzundu? Bunu bulmanın iki yolunu bulun.
 :::
 
 ::: exercise exr:head-closest {level=3}

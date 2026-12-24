@@ -67,7 +67,7 @@ Büyük küpü bir bütün sayarak onluk taban blokları ile $10 \times 0.03 = 0
 :::
 
 ::: exercise exr:dpl-two-cards {level=3}
-“Hangi kart?” oyununda Lan arka arkaya iki kart kullanıyor: önce $\times 1000$, sonra $\div 100$. (a) İki kartın işini yapan tek kart hangisidir? (b) Önce $\div 1000$, sonra $\times 10$ işini yapan tek kart hangisidir? Her rakamın kaç basamak kaydığını kullanarak açıklayın.
+“Hangi kart?” oyununda Canan arka arkaya iki kart kullanıyor: önce $\times 1000$, sonra $\div 100$. (a) İki kartın işini yapan tek kart hangisidir? (b) Önce $\div 1000$, sonra $\times 10$ işini yapan tek kart hangisidir? Her rakamın kaç basamak kaydığını kullanarak açıklayın.
 :::
 
 ::: exercise exr:dpl-digit-puzzle {level=3}
@@ -79,12 +79,12 @@ Bir karıncanın uzunluğu 4 mm. Bu karıncalardan bin tanesi, her biri bir önc
 :::
 
 ::: exercise exr:dpl-secret {level=3}
-Lan bir sayı tutuyor. Onu 100 ile çarpıyor. Sonra çıkan cevabı 1000'e bölüyor ve 0.45 buluyor. Sayısı neydi? Onu nasıl bulduğunuzu açıklayın.
+Canan bir sayı tutuyor. Onu 100 ile çarpıyor. Sonra çıkan cevabı 1000'e bölüyor ve 0.45 buluyor. Sayısı neydi? Onu nasıl bulduğunuzu açıklayın.
 :::
 
 ## Konuşalım
 
-- Lan'ın kâğıt desteleriyle ilgili hikâyeyi bir yetişkine anlatın. Kim'in sıfırları sayıyı neden değiştirmedi?
+- Canan'ın kâğıt desteleriyle ilgili hikâyeyi bir yetişkine anlatın. Kim'in sıfırları sayıyı neden değiştirmedi?
 - Bir yetişkine bir ondalık gösterimi 10 ile çarpmayı nasıl öğrendiğini sorun. “Noktayı kaydır” diye mi öğrendi? Ona rakamların neden kaydığını açıklayın.
 - Tabloda neden “oneths” (birde birler) diye bir basamak yok?
 - Bir blok bir resimde 1, başka bir resimde 0.001 olabilir. Bir bloğun değeri neye bağlıdır?

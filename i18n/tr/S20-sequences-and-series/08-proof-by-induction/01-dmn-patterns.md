@@ -58,5 +58,5 @@ Bir ispat, bütün doğal sayılarla sonlu sayıda adımda ilgilenmelidir. Bir s
 1. $p(n) = n^2 + n + 41$ ifadesini $n = 10$ ve $n = 11$ için hesaplayın.
 2. $p(41)$ sayısının 41'e bölünebildiğini gösterin.
 3. $2^{2^k} + 1$ ifadesini $k = 0, 1, 2, 3$ için hesaplayın.
-4. Lan şöyle diyor: “$n \ge 1$ olan her doğal sayı için $n^2 - n + 11$ asaldır.” Bir karşı örnek bulun.
+4. Canan şöyle diyor: “$n \ge 1$ olan her doğal sayı için $n^2 - n + 11$ asaldır.” Bir karşı örnek bulun.
 :::

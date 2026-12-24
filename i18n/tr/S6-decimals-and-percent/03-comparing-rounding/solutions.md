@@ -61,7 +61,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rnd-errors
-Ben, ondalık noktadan sonraki rakamları doğal sayı gibi okudu. Oysa 1.7, 1.70'tir ve 70 yüzde bir, 65 yüzde birden fazladır. Yani $1.7 > 1.65$. Kim yalnızca basamakların adlarına baktı. Oysa 0.85'in de 8 onda biri vardır ve üstüne 5 yüzde bir daha vardır. $0.8 = 0.80$ yazın. Yani $0.8 < 0.85$.
+Eren, ondalık noktadan sonraki rakamları doğal sayı gibi okudu. Oysa 1.7, 1.70'tir ve 70 yüzde bir, 65 yüzde birden fazladır. Yani $1.7 > 1.65$. Kim yalnızca basamakların adlarına baktı. Oysa 0.85'in de 8 onda biri vardır ve üstüne 5 yüzde bir daha vardır. $0.8 = 0.80$ yazın. Yani $0.8 < 0.85$.
 :::
 
 ::: solution exr:rnd-race
@@ -81,11 +81,11 @@ Süreleri iki ondalık basamakla yazın: 9.80, 10.10, 9.75 ve 9.08. Sıralarsak:
 :::
 
 ::: solution exr:rnd-scale
-(a) Lan'ın balkabağı için 2.3 kg. Ben'in balkabağı için 2.3 kg, çünkü 2.25'in yüzde birler basamağında 5 vardır ve yukarı yuvarlanır. Kim'in balkabağı için 2.1 kg, çünkü 2.08'in yüzde birler basamağında 8 vardır. (b) Hayır. Tartı iki balkabağı için de 2.3 kg gösterir. Yuvarlama 0.05 kg'lık farkı gizler.
+(a) Canan'ın balkabağı için 2.3 kg. Eren'in balkabağı için 2.3 kg, çünkü 2.25'in yüzde birler basamağında 5 vardır ve yukarı yuvarlanır. Kim'in balkabağı için 2.1 kg, çünkü 2.08'in yüzde birler basamağında 8 vardır. (b) Hayır. Tartı iki balkabağı için de 2.3 kg gösterir. Yuvarlama 0.05 kg'lık farkı gizler.
 :::
 
 ::: solution exr:rnd-apples
-$1.8 \approx 2$, $2.3 \approx 2$ ve $0.9 \approx 1$. O zaman $2 + 2 + 1 = 5$. Lan yaklaşık 5 kg elma alır.
+$1.8 \approx 2$, $2.3 \approx 2$ ve $0.9 \approx 1$. O zaman $2 + 2 + 1 = 5$. Canan yaklaşık 5 kg elma alır.
 :::
 
 ::: solution exr:rnd-how-many
@@ -97,7 +97,7 @@ Tahtalar 1.47, 1.74, 4.17, 4.71, 7.14 ve 7.41'dir. Birler basamağında 1 olunca
 :::
 
 ::: solution exr:rnd-twice
-Örneğin 0.249. Kim onu iki ondalık basamağa yuvarlar: $0.249 \approx 0.25$. Sonra 0.25'i bir ondalık basamağa yuvarlar ve 0.3 bulur. Ben 0.249'u tek adımda bir ondalık basamağa yuvarlar. Yüzde birler basamağındaki rakam 4'tür, bu yüzden 0.2 bulur. Ben haklıdır: 0.249, 0.25'ten küçüktür, bu yüzden 0.2'ye 0.3'ten daha yakındır.
+Örneğin 0.249. Kim onu iki ondalık basamağa yuvarlar: $0.249 \approx 0.25$. Sonra 0.25'i bir ondalık basamağa yuvarlar ve 0.3 bulur. Eren 0.249'u tek adımda bir ondalık basamağa yuvarlar. Yüzde birler basamağındaki rakam 4'tür, bu yüzden 0.2 bulur. Eren haklıdır: 0.249, 0.25'ten küçüktür, bu yüzden 0.2'ye 0.3'ten daha yakındır.
 :::
 
 ::: solution exr:rnd-secret

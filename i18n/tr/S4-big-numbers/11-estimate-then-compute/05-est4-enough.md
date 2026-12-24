@@ -59,7 +59,7 @@ Otobüsü 1900'e yuvarlayın. 28'i 30'a, 45'i 50'ye yuvarlayın, böylece biletl
 Sınıfın yalnızca 3300'ü olsaydı, 3400 fazla tahmini karar vermeye yetmezdi. O zaman daha yakın bir tahmine ya da kesin tutara ihtiyacınız olurdu. Burada kesin tutar 3110, 3300'ün de yettiğini gösterir.
 
 ::: pitfall pit:est4-wrong-round (Yanlış yöne yuvarlamak)
-Ben, tanesi 43 olan 12 kitap için 500'ün yetip yetmediğini soruyor. 43'ü aşağı, 40'a yuvarlıyor: $12 \times 40 = 480$ ve 480, 500'den azdır. Bu yüzden “yeter” diyor. Ama 480 bir eksik tahmindir, yani tutar 500'den fazla olabilir. Gerçekten de $12 \times 43 = 516$'dır ve 500 yetmez.
+Eren, tanesi 43 olan 12 kitap için 500'ün yetip yetmediğini soruyor. 43'ü aşağı, 40'a yuvarlıyor: $12 \times 40 = 480$ ve 480, 500'den azdır. Bu yüzden “yeter” diyor. Ama 480 bir eksik tahmindir, yani tutar 500'den fazla olabilir. Gerçekten de $12 \times 43 = 516$'dır ve 500 yetmez.
 :::
 
 ::: check chk:est4-enough

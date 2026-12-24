@@ -51,5 +51,5 @@ Bu bölümde yalnızca sonunda yeterince sıfır olan sayıları böleriz. Örne
 ::: check chk:tens4-dividing
 1. $870 \div 10$'u, $5600 \div 100$'ü ve $9000 \div 1000$'i bulun.
 2. Bir kutuya 10 yumurta sığıyor. 1200 yumurta kaç kutuyu doldurur?
-3. Ben $3080 \div 10 = 38$ yazıyor. Doğru cevap nedir?
+3. Eren $3080 \div 10 = 38$ yazıyor. Doğru cevap nedir?
 :::

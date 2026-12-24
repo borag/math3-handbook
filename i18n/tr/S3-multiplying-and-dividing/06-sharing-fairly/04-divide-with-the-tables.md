@@ -25,11 +25,11 @@ $6 \times 4 = 24$, 6 grubun her birinde 4 olduğunda toplamın 24 ettiğini söy
 :::
 
 ::: example ex:shr-legs-of-stools (Taburelerin ayakları)
-Lan, birkaç taburede toplam 27 ayak sayıyor. Her taburenin 3 ayağı var. Kaç tabure vardır? $27 \div 3$: 3'ün tablosundaki hangi işlem 27'yi verir? $9 \times 3 = 27$. Demek ki 9 tabure vardır.
+Canan, birkaç taburede toplam 27 ayak sayıyor. Her taburenin 3 ayağı var. Kaç tabure vardır? $27 \div 3$: 3'ün tablosundaki hangi işlem 27'yi verir? $9 \times 3 = 27$. Demek ki 9 tabure vardır.
 :::
 
 ::: pitfall pit:shr-wrong-table (Doğru tabloyu kullanın)
-Ben, $35 \div 5$ için $5 \times 5 = 25$ diye düşünür ve durur. Ama 25, 35 değildir. 5'in tablosunda devam edin: $6 \times 5 = 30$, $7 \times 5 = 35$. Demek ki $35 \div 5 = 7$.
+Eren, $35 \div 5$ için $5 \times 5 = 25$ diye düşünür ve durur. Ama 25, 35 değildir. 5'in tablosunda devam edin: $6 \times 5 = 30$, $7 \times 5 = 35$. Demek ki $35 \div 5 = 7$.
 :::
 
 ## Oyun: Bir köşeyi saklayın

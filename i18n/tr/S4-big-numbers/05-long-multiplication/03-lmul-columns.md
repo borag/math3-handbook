@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir ızgara, bir çarpımın neden işe yaradığını gösterir. Ama büyük sayılarda çok yer kaplar. Alt alta çarpma aynı kısmi çarpımları sütunlar hâlinde kısa bir biçimde yazar. Ben de bunu yapmaya çalıştı.
+Bir ızgara, bir çarpımın neden işe yaradığını gösterir. Ama büyük sayılarda çok yer kaplar. Alt alta çarpma aynı kısmi çarpımları sütunlar hâlinde kısa bir biçimde yazar. Eren de bunu yapmaya çalıştı.
 
 ## İki satır
 
@@ -41,16 +41,16 @@ $24 \times 15$'i bulun. Birlerle çarpın: $24 \times 5 = 120$. İkinci satırı
 $37 \times 46$'yı bulun. İlk satır: $37 \times 6$. Birler: $7 \times 6 = 42$, 2 yazın, 4 elde var. Onlar: $3 \times 6 = 18$ ve $18 + 4 = 22$. İlk satır 222 olur. İkinci satır: 0 yazın. Sonra $37 \times 4$: birler $7 \times 4 = 28$, 8 yazın, 2 elde var; onlar $3 \times 4 = 12$ ve $12 + 2 = 14$. İkinci satır 1480 olur. Toplayın: $222 + 1480 = 1702$. İkinci satıra başlamadan önce ilk satırın eldelerinin üstünü çizin, böylece onları iki kez eklemezsiniz.
 :::
 
-## Ben'in hatası
+## Eren'in hatası
 
-Şimdi bölümün başında Ben'in yaptığı işleme bakın. İlk satıra 230, ikinci satıra 92 yazdı, @fig:s4-lmul-ben-error içindeki (a) resminde olduğu gibi.
+Şimdi bölümün başında Eren'in yaptığı işleme bakın. İlk satıra 230, ikinci satıra 92 yazdı, @fig:s4-lmul-ben-error içindeki (a) resminde olduğu gibi.
 
 ::: figure fig:s4-lmul-ben-error {fig=s4-lmul-ben-error width=0.85}
-Ben'in hatası. (a) İkinci satırı 92, bu yüzden toplamı 322. (b) 46'ya 25 karoluk zemin. 92 karo yalnızca koyu renkli 2 satırı doldurur. İşlemin ikinci satırı 46'şarlık 20 satırı saymalıdır, bu da 920'dir.
+Eren'in hatası. (a) İkinci satırı 92, bu yüzden toplamı 322. (b) 46'ya 25 karoluk zemin. 92 karo yalnızca koyu renkli 2 satırı doldurur. İşlemin ikinci satırı 46'şarlık 20 satırı saymalıdır, bu da 920'dir.
 :::
 
 ::: pitfall pit:lmul-missing-zero (İkinci satır onluklardır)
-Ben ikinci satıra $46 \times 2 = 92$ yazdı. Ama 25'teki 2, 2 onluktur, bu yüzden ikinci satır $46 \times 20 = 920$ olmalıdır. @fig:s4-lmul-ben-error içindeki (b) resminde 92 karo zeminin yalnızca 2 satırını doldurur, oysa ikinci satır 20 satırı saymalıdır. 920 ile toplam $230 + 920 = 1150$ olur. İkinci bir satır yazmadan önce şunu sorun: “Bu rakamın değeri nedir?” Sonra önce 0'ı yazın.
+Eren ikinci satıra $46 \times 2 = 92$ yazdı. Ama 25'teki 2, 2 onluktur, bu yüzden ikinci satır $46 \times 20 = 920$ olmalıdır. @fig:s4-lmul-ben-error içindeki (b) resminde 92 karo zeminin yalnızca 2 satırını doldurur, oysa ikinci satır 20 satırı saymalıdır. 920 ile toplam $230 + 920 = 1150$ olur. İkinci bir satır yazmadan önce şunu sorun: “Bu rakamın değeri nedir?” Sonra önce 0'ı yazın.
 :::
 
 ::: check chk:lmul-columns

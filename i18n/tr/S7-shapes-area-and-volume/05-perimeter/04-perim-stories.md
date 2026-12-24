@@ -13,11 +13,11 @@ reviewed_by: ""
 Bir şeklin kenarları her zaman aynı birimde verilmez. Toplamadan önce bütün uzunlukları tek birimle yazın, S6, Bölüm 8'de yaptığınız gibi.
 
 ::: example ex:perim-desk (Bir masa)
-Ben'in masasının üstü 1.2 m uzunluğunda ve 60 cm genişliğinde. Ben kenarın çevresine, baştan sona bir şerit bant yapıştırmak istiyor. Ne kadar bant gerekir? İki kenarı da santimetre ile yazın: 1.2 m, 120 cm eder. Çevre uzunluğu $2 \times (120 + 60) = 2 \times 180 = 360$ cm, yani 3.6 m'dir.
+Eren'in masasının üstü 1.2 m uzunluğunda ve 60 cm genişliğinde. Eren kenarın çevresine, baştan sona bir şerit bant yapıştırmak istiyor. Ne kadar bant gerekir? İki kenarı da santimetre ile yazın: 1.2 m, 120 cm eder. Çevre uzunluğu $2 \times (120 + 60) = 2 \times 180 = 360$ cm, yani 3.6 m'dir.
 :::
 
 ::: pitfall pit:perim-mixed (Karışık birimler)
-Lan masanın çevre uzunluğunu $2 \times (1.2 + 60) = 122.4$ diye buluyor. Ama 1.2 metreyi, 60 santimetreyi sayar. Bu yüzden toplamın bir anlamı yoktur. Önce uzunluklardan birinin birimini değiştirin, sonra toplayın.
+Canan masanın çevre uzunluğunu $2 \times (1.2 + 60) = 122.4$ diye buluyor. Ama 1.2 metreyi, 60 santimetreyi sayar. Bu yüzden toplamın bir anlamı yoktur. Önce uzunluklardan birinin birimini değiştirin, sonra toplayın.
 :::
 
 ## Çit direkleri
@@ -33,7 +33,7 @@ Bir çit için direk gerekir. Direkler çit boyunca eşit aralıklarla duruyorsa
 :::
 
 ::: pitfall pit:perim-posts-line (Düz bir çit için bir direk fazla gerekir)
-Ben bir duvar boyunca 10 m'lik düz bir çit yapıyor ve her 2 m'ye bir direk koyuyor. “$10 \div 2 = 5$ direk” diyor. @fig:perim-posts içindeki (b) resminde sayın. 5 aralık var ama her aralığın iki ucunda da direk gerekir. Bu yüzden 6 direk vardır. Düz bir çit kapanmaz, bu yüzden aralıktan bir direk fazla gerekir. Bir şeklin çevresindeki çit kapanır, bu yüzden direk sayısı aralık sayısı kadardır.
+Eren bir duvar boyunca 10 m'lik düz bir çit yapıyor ve her 2 m'ye bir direk koyuyor. “$10 \div 2 = 5$ direk” diyor. @fig:perim-posts içindeki (b) resminde sayın. 5 aralık var ama her aralığın iki ucunda da direk gerekir. Bu yüzden 6 direk vardır. Düz bir çit kapanmaz, bu yüzden aralıktan bir direk fazla gerekir. Bir şeklin çevresindeki çit kapanır, bu yüzden direk sayısı aralık sayısı kadardır.
 :::
 
 ## Çerçeveler ve kenarlıklar
@@ -53,7 +53,7 @@ Kim, 20 cm uzunluğunda ve 15 cm yüksekliğinde bir fotoğrafı 2 cm genişliğ
 Bir çit, bir bant ya da bir kenarlığın her metresi aynı fiyata geliyorsa, önce çevre uzunluğunu bulun, sonra çarpın.
 
 ::: example ex:perim-cost (Ördek çiti)
-Açılış hikâyesindeki bahçe tarhının çiti 20 m uzunluğundadır. Çitin her metresi 5 tutar. Bu yüzden çit $20 \times 5 = 100$ tutar. Ben'in 10 m'si yalnızca 50 tutardı ama iki kenarı açık bırakırdı ve ördekler içeri girerdi.
+Açılış hikâyesindeki bahçe tarhının çiti 20 m uzunluğundadır. Çitin her metresi 5 tutar. Bu yüzden çit $20 \times 5 = 100$ tutar. Eren'in 10 m'si yalnızca 50 tutardı ama iki kenarı açık bırakırdı ve ördekler içeri girerdi.
 :::
 
 ::: check chk:perim-stories

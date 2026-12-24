@@ -14,22 +14,22 @@ Bir santimetre ne kadar uzundur? Onluk taban bloklarının küçük küpüne bak
 (a) Bir kurşun kalem, bir sıra küçük küpün üzerinde duruyor. Kalem 9 küp kadar uzundur, yani 9 cm uzunluğundadır. (b) Bir çubuk 10 küp uzunluğundadır: 10 cm.
 :::
 
-@fig:len-cubes içindeki (a) resmine bakın. Lan küçük küpleri boşluk bırakmadan uç uca diziyor. Kurşun kalem 9 küp kadar uzundur. Yani kurşun kalem 9 cm uzunluğundadır. Bu kalemi santimetreyle ölçen her çocuk, elinin büyüklüğü ne olursa olsun, 9 cm bulur.
+@fig:len-cubes içindeki (a) resmine bakın. Canan küçük küpleri boşluk bırakmadan uç uca diziyor. Kurşun kalem 9 küp kadar uzundur. Yani kurşun kalem 9 cm uzunluğundadır. Bu kalemi santimetreyle ölçen her çocuk, elinin büyüklüğü ne olursa olsun, 9 cm bulur.
 
 ::: proposition prop:len-same-unit (Aynı birim, aynı sayı)
 İki kişi aynı şeyi aynı birimle, boşluk ve üst üste binme olmadan ölçerse aynı sayıyı bulur. Birimler farklıysa sayılar farklı olabilir. Daha küçük bir birim daha büyük bir sayı verir.
 :::
 
 ::: proof (Neden işe yarar)
-Şeyin uzunluğu değişmez. Tek bir birimle ölçtüğümüzde sayı, birimin şeyin boyunca uç uca kaç kez sığdığını söyler. Aynı birim herkes için aynı sayıda kez sığar. Daha küçük bir birim aynı uzunluk boyunca daha çok kez sığar, bu yüzden sayısı daha büyüktür; Lan'ın küçük karışlarında ve babasının büyük karışlarında olduğu gibi.
+Şeyin uzunluğu değişmez. Tek bir birimle ölçtüğümüzde sayı, birimin şeyin boyunca uç uca kaç kez sığdığını söyler. Aynı birim herkes için aynı sayıda kez sığar. Daha küçük bir birim aynı uzunluk boyunca daha çok kez sığar, bu yüzden sayısı daha büyüktür; Canan'ın küçük karışlarında ve babasının büyük karışlarında olduğu gibi.
 :::
 
 ::: example ex:len-two-pencils (Sayılarla karşılaştırın)
-Ben'in kurşun kalemi 12 cm, Kim'in kurşun kalemi 15 cm uzunluğunda. Hangi kalem daha uzun, kaç santimetre daha uzun? İki uzunluk da santimetre cinsinden, bu yüzden sayıları karşılaştırabilirsiniz. 15, 12'den fazladır, bu yüzden Kim'in kalemi $15 - 12 = 3$ cm daha uzundur.
+Eren'in kurşun kalemi 12 cm, Kim'in kurşun kalemi 15 cm uzunluğunda. Hangi kalem daha uzun, kaç santimetre daha uzun? İki uzunluk da santimetre cinsinden, bu yüzden sayıları karşılaştırabilirsiniz. 15, 12'den fazladır, bu yüzden Kim'in kalemi $15 - 12 = 3$ cm daha uzundur.
 :::
 
 ::: pitfall pit:len-say-the-unit (Birimi söyleyin)
-Lan kitabını ölçüyor ve “20” diyor. Yirmi ne? 20 küp, 20 ataç ve 20 karış birbirinden farklı uzunluklardır. Sayının ardından birimi yazın: 20 cm. Birimi olmayan bir uzunluk bir cevap değildir.
+Canan kitabını ölçüyor ve “20” diyor. Yirmi ne? 20 küp, 20 ataç ve 20 karış birbirinden farklı uzunluklardır. Sayının ardından birimi yazın: 20 cm. Birimi olmayan bir uzunluk bir cevap değildir.
 :::
 
 ::: check chk:len-cm

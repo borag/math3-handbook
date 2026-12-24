@@ -67,7 +67,7 @@ $5 + 3$ gibi, 8 eden ve iki sayıdan oluşan bütün toplamları bulun. Hepsini 
 :::
 
 ::: exercise exr:count-on-wrong {level=3}
-Ben, $6 + 3$ işlemini ileriye doğru sayarak buluyor: “altı, yedi, sekiz”. Toplamın 8 olduğunu söylüyor. Ben neyi yanlış yaptı? Ona doğru yolu gösterin.
+Eren, $6 + 3$ işlemini ileriye doğru sayarak buluyor: “altı, yedi, sekiz”. Toplamın 8 olduğunu söylüyor. Eren neyi yanlış yaptı? Ona doğru yolu gösterin.
 :::
 
 ::: exercise exr:cover-play {level=3}

@@ -55,7 +55,7 @@ Soldaki bölükte bir, iki ya da üç rakam olabilir. Diğer bütün bölüklerd
 :::
 
 ::: pitfall pit:grp-from-left (Soldan ayırmayın)
-Ben 3040500'ü soldan ayırıyor: 304 0500. Şimdi son grupta dört rakam var ve 3, 3 yüzlük gibi görünüyor. Her zaman sağdan ayırın, çünkü birler basamağı sağdadır. O zaman soldaki bölük dışında her bölükte üç rakam olur.
+Eren 3040500'ü soldan ayırıyor: 304 0500. Şimdi son grupta dört rakam var ve 3, 3 yüzlük gibi görünüyor. Her zaman sağdan ayırın, çünkü birler basamağı sağdadır. O zaman soldaki bölük dışında her bölükte üç rakam olur.
 :::
 
 Birçok kitapta bölükleri bir virgül ayırır: 3,040,500. Bu kitapta, birçok bilim kitabında olduğu gibi, küçük bir boşluk kullanıyoruz.

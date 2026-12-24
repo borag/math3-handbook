@@ -31,7 +31,7 @@ Her küçük sıçramayı çizmek zorunda değiliz. $\frac{1}{8} + \frac{5}{8}$ 
 
 ## Sıra önemli değildir
 
-Ben $\frac{3}{7}$'ten başlar ve 2 tane yedide bir sıçrar. Kim $\frac{2}{7}$'den başlar ve 3 tane yedide bir sıçrar. İkisi de $\frac{5}{7}$'te biter. Doğal sayılarda $2 + 3 = 3 + 2$'dir. Paydaları eşit kesirlerin payları doğal sayılardır, bu yüzden aynısı paydaları eşit kesirler için de doğrudur:
+Eren $\frac{3}{7}$'ten başlar ve 2 tane yedide bir sıçrar. Kim $\frac{2}{7}$'den başlar ve 3 tane yedide bir sıçrar. İkisi de $\frac{5}{7}$'te biter. Doğal sayılarda $2 + 3 = 3 + 2$'dir. Paydaları eşit kesirlerin payları doğal sayılardır, bu yüzden aynısı paydaları eşit kesirler için de doğrudur:
 $$\frac{2}{7} + \frac{3}{7} = \frac{3}{7} + \frac{2}{7}.$$
 Bu, ileriye doğru saymaya yardım eder. Büyük kesirden başlayın, böylece daha az sıçrama yaparsınız. $\frac{1}{9} + \frac{6}{9}$ işlemini yapmak için $\frac{6}{9}$'dan başlayın ve bir sıçrama yapın: toplam $\frac{7}{9}$'dir.
 

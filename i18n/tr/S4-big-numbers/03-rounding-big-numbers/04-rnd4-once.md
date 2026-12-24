@@ -10,13 +10,13 @@ Yuvarlarken iki şey yanlış gidebilir: iki kez yuvarlamak ve 9'lar.
 
 ## Yalnızca bir kez yuvarlayın
 
-Ben'in 4349'u en yakın yüzlüğe yuvarlaması gerekiyor. Şöyle düşünüyor: “En yakın onluğa 4349, 4350 olur. 4350 de 4400'e yuvarlanır.” Neyin yanlış gittiğini görmek için @fig:s4-rnd4-twice içindeki resme bakın.
+Eren'in 4349'u en yakın yüzlüğe yuvarlaması gerekiyor. Şöyle düşünüyor: “En yakın onluğa 4349, 4350 olur. 4350 de 4400'e yuvarlanır.” Neyin yanlış gittiğini görmek için @fig:s4-rnd4-twice içindeki resme bakın.
 
 ::: figure fig:s4-rnd4-twice {fig=s4-rnd4-twice width=1}
 4349, 4300'e 49, 4400'e 51 uzaklıktadır. Ortadan öncedir, bu yüzden 4300'e yuvarlanır. Doğrunun üstündeki kesikli yol iki kez yuvarlar: önce 4350'ye, sonra 4400'e gider ve yanlış yüzlükte biter.
 :::
 
-4349, 4300'e 49, 4400'e 51 uzaklıktadır. Yani 4300 daha yakındır ve 4349, 4300'e yuvarlanır. Ben önce 4350'ye yuvarlayınca sayıyı tam ortaya taşıdı. Sonra ortadaki sayının kuralı onu yukarı taşıdı. İkinci adım 4349'dan değil, 4350'den başladı.
+4349, 4300'e 49, 4400'e 51 uzaklıktadır. Yani 4300 daha yakındır ve 4349, 4300'e yuvarlanır. Eren önce 4350'ye yuvarlayınca sayıyı tam ortaya taşıdı. Sonra ortadaki sayının kuralı onu yukarı taşıdı. İkinci adım 4349'dan değil, 4350'den başladı.
 
 ::: pitfall pit:rnd4-twice (İki kez yuvarlamayın)
 Bir basamağa yuvarlamak için sayının kendisini yalnızca bir kez yuvarlayın. Yalnızca yuvarlanan basamaktan hemen sonraki rakama bakın. 4349'da bu rakam onlar basamağındaki 4'tür, bu yüzden aşağı yuvarlayın: 4300. Birler basamağındaki 9'un önemi yoktur.

@@ -111,7 +111,7 @@ Diğer özel durum @fig:tpt-vertical içindeki resmin sağındadır. İkinci koo
 :::
 
 ::: pitfall pit:tpt-order (Eğimde karışık sıra)
-Lan, $(1, 2)$ ve $(3, 8)$ noktalarından geçen doğrunun eğimini $\frac{8 - 2}{1 - 3} = -3$ diye hesaplıyor. Düşey değişimi birinci noktadan ikinciye, yatay değişimi ise ikinci noktadan birinciye almış. Cevabın işareti yanlış. İki farkı da aynı sırayla alın: $\frac{8 - 2}{3 - 1}$ ya da $\frac{2 - 8}{1 - 3}$. İkisi de 3 verir. Resme bakmak da yardım eder: doğru sağa doğru yükseliyor, bu yüzden eğimi pozitif olmalı.
+Canan, $(1, 2)$ ve $(3, 8)$ noktalarından geçen doğrunun eğimini $\frac{8 - 2}{1 - 3} = -3$ diye hesaplıyor. Düşey değişimi birinci noktadan ikinciye, yatay değişimi ise ikinci noktadan birinciye almış. Cevabın işareti yanlış. İki farkı da aynı sırayla alın: $\frac{8 - 2}{3 - 1}$ ya da $\frac{2 - 8}{1 - 3}$. İkisi de 3 verir. Resme bakmak da yardım eder: doğru sağa doğru yükseliyor, bu yüzden eğimi pozitif olmalı.
 :::
 
 ::: check chk:tpt-two-points

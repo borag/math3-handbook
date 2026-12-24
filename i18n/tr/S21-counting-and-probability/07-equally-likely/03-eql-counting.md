@@ -51,11 +51,11 @@ $$ \frac{\binom{6}{3}\binom{43}{3}}{\binom{49}{6}} = \frac{20 \cdot 12\,341}{13\
 Bazı deneylerde sıra çıktının bir parçasıdır. O zaman örnek uzay listeleri sayar ve permütasyonları ve kuvvetleri kullanırız.
 
 ::: example ex:eql-seats (Sırada iki arkadaş)
-Aralarında Ana ve Ben'in de bulunduğu altı kişi, 6 koltuklu bir sıraya rastgele bir düzende oturuyor. Ana ile Ben'in yan yana oturma olasılığı kaçtır?
+Aralarında Ana ve Eren'in de bulunduğu altı kişi, 6 koltuklu bir sıraya rastgele bir düzende oturuyor. Ana ile Eren'in yan yana oturma olasılığı kaçtır?
 
-Örnek uzay, $6! = 720$ sıralamanın kümesidir. Ana ile Ben'i tek bir blokta birleştirin. Blok ve diğer 4 kişi, bir sırada 5 şey eder ve bunlar $5! = 120$ sıralamada dizilir, bloğun kendi içinde de 2 sıralama vardır. Böylece $|A| = 2 \cdot 120 = 240$ ve $P(A) = \frac{240}{720} = \frac{1}{3}$ olur.
+Örnek uzay, $6! = 720$ sıralamanın kümesidir. Ana ile Eren'i tek bir blokta birleştirin. Blok ve diğer 4 kişi, bir sırada 5 şey eder ve bunlar $5! = 120$ sıralamada dizilir, bloğun kendi içinde de 2 sıralama vardır. Böylece $|A| = 2 \cdot 120 = 240$ ve $P(A) = \frac{240}{720} = \frac{1}{3}$ olur.
 
-Daha kısa bir sayım aynı cevabı verir. Yalnızca Ana ile Ben'in iki koltuğu önemlidir. Eş olasılıklı $\binom{6}{2} = 15$ koltuk çifti vardır ve bunların 5'i yan yanadır. Böylece olasılık $\frac{5}{15} = \frac{1}{3}$ olur.
+Daha kısa bir sayım aynı cevabı verir. Yalnızca Ana ile Eren'in iki koltuğu önemlidir. Eş olasılıklı $\binom{6}{2} = 15$ koltuk çifti vardır ve bunların 5'i yan yanadır. Böylece olasılık $\frac{5}{15} = \frac{1}{3}$ olur.
 :::
 
 @ex:eql-seats içindeki iki sayım farklı örnek uzaylar kullanır: biri 720, biri 15 çıktılıdır. İkisi de doğrudur, çünkü her birinde çıktılar eş olasılıklıdır. Soruyu yine de cevaplayan en küçük örnek uzayı seçin.

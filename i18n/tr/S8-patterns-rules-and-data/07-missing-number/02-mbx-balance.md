@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Kim'in terazisi, eşittir işaretinin ne demek olduğunu gösterir. İki kefede aynı ağırlık varsa terazi dengededir. Bütün küpler aynı ağırlıktadır ve her torbada aynı sayıda gizli küp vardır. (Boş torbalar neredeyse hiçbir şey çekmez.)
 
-Şimdi Kim sol kefeye 3 torba ve 2 tek küp, sağ kefeye 14 küp koyuyor. Terazi, @fig:mbx-balance (a) içindeki gibi dengededir. Bir torbada $\square$ küp varsa $3 \times \square + 2 = 14$ olur. Ben, (b) resmindeki gibi her iki taraftan 2 küp alıyor. Her taraf 2 küp hafifler, bu yüzden terazi dengede kalır ve $3 \times \square = 12$ olur. Sonra her tarafı 3 eşit parçaya ayırıyor. (c) resminde görüldüğü gibi, bir torba 12 küpün üçte birine, yani 4 küpe denk gelir. Demek ki her torbada 4 küp var.
+Şimdi Kim sol kefeye 3 torba ve 2 tek küp, sağ kefeye 14 küp koyuyor. Terazi, @fig:mbx-balance (a) içindeki gibi dengededir. Bir torbada $\square$ küp varsa $3 \times \square + 2 = 14$ olur. Eren, (b) resmindeki gibi her iki taraftan 2 küp alıyor. Her taraf 2 küp hafifler, bu yüzden terazi dengede kalır ve $3 \times \square = 12$ olur. Sonra her tarafı 3 eşit parçaya ayırıyor. (c) resminde görüldüğü gibi, bir torba 12 küpün üçte birine, yani 4 küpe denk gelir. Demek ki her torbada 4 küp var.
 
 ::: figure fig:mbx-balance {fig=s8-mbx-balance width=1}
 Terazi ile çözüm. (a) 3 torba ve 2 küp, 14 küpe denk. (b) Her taraftan 2 küp alın: 3 torba, 12 küpe denk. (c) Her tarafı 3 eşit parçaya ayırın: 1 torba, 4 küpe denk.
@@ -36,11 +36,11 @@ Sol kefede 5 torba ve 1 küp var. Sağ kefede 2 torba ve 13 küp var. Terazi den
 :::
 
 ::: pitfall pit:mbx-one-side (Yalnızca bir tarafı değiştirmek)
-Ben, sol kefeden 2 küp alıyor ama sağ kefeden almıyor. Şimdi sağ kefe daha ağırdır ve terazi, @fig:mbx-tip içindeki gibi yana yatar. Taraflar artık eşit değildir. İki tarafa da her zaman aynı işlemi yapın.
+Eren, sol kefeden 2 küp alıyor ama sağ kefeden almıyor. Şimdi sağ kefe daha ağırdır ve terazi, @fig:mbx-tip içindeki gibi yana yatar. Taraflar artık eşit değildir. İki tarafa da her zaman aynı işlemi yapın.
 :::
 
 ::: figure fig:mbx-tip {fig=s8-mbx-tip width=0.56}
-Ben, 2 küpü yalnızca sol kefeden alıyor. Sağ kefe şimdi daha ağır ve terazi yana yatıyor.
+Eren, 2 küpü yalnızca sol kefeden alıyor. Sağ kefe şimdi daha ağır ve terazi yana yatıyor.
 :::
 
 ::: check chk:mbx-balance

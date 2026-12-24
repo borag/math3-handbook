@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben bir kutu düğmeyi tepsiye döküyor. @fig:estimate-buttons içindeki tepsiye bakın. Kaç düğme var? Saymadan önce yakın bir sayı söyleyin. Buna **tahmin** denir. Tahmin, kaç tane olduğunu iyi bir biçimde kestirmektir. Tahmini gördüklerinizden yaparsınız, sonra sayarak kontrol edersiniz.
+Eren bir kutu düğmeyi tepsiye döküyor. @fig:estimate-buttons içindeki tepsiye bakın. Kaç düğme var? Saymadan önce yakın bir sayı söyleyin. Buna **tahmin** denir. Tahmin, kaç tane olduğunu iyi bir biçimde kestirmektir. Tahmini gördüklerinizden yaparsınız, sonra sayarak kontrol edersiniz.
 
 ::: figure fig:estimate-buttons {fig=s1-estimate-buttons width=0.90}
 Bir tepsi düğme. Halka, 10 düğmelik bir grubu içine alıyor.
@@ -21,10 +21,10 @@ Tahmin kesin sayı olmak zorunda değildir. “Yaklaşık 50” deyip 47 sayarsa
 :::
 
 ::: example ex:estimate-jar (Bir kavanoz makarna)
-Lan'ın makarna parçalarıyla dolu bir kavanozu var. 10 parça çıkarıyor ve bunların kavanozun küçük bir kısmını doldurduğunu görüyor. Kavanozun geri kalanı, aynı büyüklükte yaklaşık iki kısım daha gibi duruyor. Bu yüzden yaklaşık 30 parça olduğunu tahmin ediyor. Sonra onar onar sayıyor: 34 parça var.
+Canan'ın makarna parçalarıyla dolu bir kavanozu var. 10 parça çıkarıyor ve bunların kavanozun küçük bir kısmını doldurduğunu görüyor. Kavanozun geri kalanı, aynı büyüklükte yaklaşık iki kısım daha gibi duruyor. Bu yüzden yaklaşık 30 parça olduğunu tahmin ediyor. Sonra onar onar sayıyor: 34 parça var.
 :::
 
 ::: check chk:estimate
-1. Ben 60 düğme tahmin ediyor ve 58 sayıyor. Tahmini yakın mı?
+1. Eren 60 düğme tahmin ediyor ve 58 sayıyor. Tahmini yakın mı?
 2. On düğmelik bir grup tahmin etmenize neden yardımcı olur?
 :::

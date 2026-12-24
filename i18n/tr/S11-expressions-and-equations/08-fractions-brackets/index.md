@@ -6,10 +6,10 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: "Bora Gonul"
 ---
 
-Üç arkadaş bir yemeğin hesabını paylaşıyor. Ana hesabın yarısını, Ben üçte birini ödüyor. Chris de kalan 10 avroyu ödüyor. Hesap kaç avro? @fig:fra-opening hesabı bir şerit olarak gösteriyor. Şeridin yarısı ile üçte birinin dışında kalan kısım, şeridin altıda biridir ve bu kısım 10 avrodur. Böylece hesap $6 \cdot 10 = 60$ avrodur.
+Üç arkadaş bir yemeğin hesabını paylaşıyor. Ana hesabın yarısını, Eren üçte birini ödüyor. Chris de kalan 10 avroyu ödüyor. Hesap kaç avro? @fig:fra-opening hesabı bir şerit olarak gösteriyor. Şeridin yarısı ile üçte birinin dışında kalan kısım, şeridin altıda biridir ve bu kısım 10 avrodur. Böylece hesap $6 \cdot 10 = 60$ avrodur.
 
 ::: figure fig:fra-opening {fig=s11-fra-opening width=0.85}
-Altı eşit parçadan oluşan bir şerit olarak $x$ avroluk hesap. Ana $\frac{x}{2}$, yani üç parça öder. Ben $\frac{x}{3}$, yani iki parça öder. Son parça Chris'in 10 avrosudur. Bu yüzden her parça 10 avro, hesap da 60 avrodur.
+Altı eşit parçadan oluşan bir şerit olarak $x$ avroluk hesap. Ana $\frac{x}{2}$, yani üç parça öder. Eren $\frac{x}{3}$, yani iki parça öder. Son parça Chris'in 10 avrosudur. Bu yüzden her parça 10 avro, hesap da 60 avrodur.
 :::
 
 Bir harf kullanınca hikâye $\frac{x}{2} + \frac{x}{3} + 10 = x$ denklemine dönüşür. Resim, şerit altı eşit parçadan oluştuğu için cevabı buldu. Bu bölümde aynısını denklem üzerinde yapmayı öğreneceksiniz: her terimi 6 ile çarptığınızda kesirler kaybolur. Ayrıca denklem içindeki parantezleri açmayı, ondalık sayılar ve yüzdelerle çalışmayı ve orantıları çözmeyi öğreneceksiniz. Sonunda bu türdeki her denklem için işe yarayan tek bir planınız olacak.

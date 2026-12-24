@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim'in @fig:shr-opening içindeki gibi 12 çilek dolu bir kutusu var. Çilekleri Lan ve Ben'le paylaşmak istiyor. Üç çocuğun her biri aynı sayıda çilek alacak. Ben “Her birimize kaç tane düşer?” diye soruyor. Kim henüz bilmiyor. Üç tabak koyuyor.
+Kim'in @fig:shr-opening içindeki gibi 12 çilek dolu bir kutusu var. Çilekleri Canan ve Eren'le paylaşmak istiyor. Üç çocuğun her biri aynı sayıda çilek alacak. Eren “Her birimize kaç tane düşer?” diye soruyor. Kim henüz bilmiyor. Üç tabak koyuyor.
 
 ::: figure fig:shr-opening {fig=s3-shr-opening width=0.8}
 Kim'in 12 çileği ve üç boş tabak.

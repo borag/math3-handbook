@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başındaki Ben'in yumurta kutusunda 6 yumurta var: 5 yumurtalık dolu bir sıra ve bir yumurta daha.
+- Bölümün başındaki Eren'in yumurta kutusunda 6 yumurta var: 5 yumurtalık dolu bir sıra ve bir yumurta daha.
 - Rakamlar 0, 1, 2, 3, 4, 5, 6, 7, 8 ve 9'dur. On, iki rakamla yazılır: 10.
 - Sıfır, boş bir gruptaki nesnelerin sayısıdır. Sıfır bir sayıdır ve 0 diye yazarız.
 - Bir sayıdan bir fazla, sayarken sonra gelen sayıdır. Bir eksik ise ondan önceki sayıdır (@prop:one-more-next).

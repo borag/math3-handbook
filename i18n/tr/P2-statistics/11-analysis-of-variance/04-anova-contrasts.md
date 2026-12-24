@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$F$ testi gübrelerin birbirinden farklı olduğunu söyler, hangilerinin farklı olduğunu söylemez. Lan'ın dört gübresi iki bileşenden oluşur: A'da hiçbiri yok, B'de azot var, C'de potas var, D'de ikisi de var. Lan azotun etkisini, potasın etkisini ve çiftler arasındaki altı farkı bilmek istiyor. Bunların her biri grup ortalamalarının bir doğrusal bileşimidir.
+$F$ testi gübrelerin birbirinden farklı olduğunu söyler, hangilerinin farklı olduğunu söylemez. Canan'ın dört gübresi iki bileşenden oluşur: A'da hiçbiri yok, B'de azot var, C'de potas var, D'de ikisi de var. Canan azotun etkisini, potasın etkisini ve çiftler arasındaki altı farkı bilmek istiyor. Bunların her biri grup ortalamalarının bir doğrusal bileşimidir.
 
 ## Kontrastlar
 
@@ -102,22 +102,22 @@ Burada $F^*$, $Y_{ij} - \mu_i$ verisinin $F$ istatistiğidir. Bu veri, bütün e
 $k = 3$ grup için Scheffé sınırı. Kontrastlar bir düzlem oluşturur ve her $\frac{\hat\psi_c - \psi_c}{\sigma\sqrt{\sum_i c_i^2/n_i}}$ istatistiği, tek bir $\mathbf{w}$ vektörünün $c$ yönü üzerindeki izdüşümüdür. Bütün izdüşümler en çok $\lVert\mathbf{w}\rVert$ kadardır ve $\lVert\mathbf{w}\rVert^2$, $\chi^2(2)$ dağılımına sahiptir. Yarıçapı $\sqrt{\chi^2_{2,0.05}} = 2.45$ olan çember bütün yönleri aynı anda sınırlar.
 :::
 
-::: example ex:anova-lan-pairs (Lan'ın altı farkı)
+::: example ex:anova-lan-pairs (Canan'ın altı farkı)
 Bir farkın standart hatası $s\sqrt{2/5} = 1.095$ kg'dır. $\%95$'lik aralıkların yarı genişlikleri şöyledir: düzeltmesiz tek bir aralık için $t_{16,0.025} \cdot 1.095 = 2.32$, $m = 6$ ile Bonferroni için $3.30$, Tukey için $\frac{4.046}{\sqrt2} \cdot 1.095 = 3.13$ ve Scheffé için $\sqrt{3 \cdot 3.239} \cdot 1.095 = 3.41$. $B - A = 4$, $D - A = 5$ ve $D - C = 4$ farkları bunların hepsini aşar. $B - C = 3$ yalnızca düzeltme yapılmazsa anlamlıdır (@fig:anova-contrasts).
 :::
 
 ::: figure fig:anova-contrasts {fig=p2-anova-contrasts width=1}
-Lan'ın ortalamalarının altı farkı ve $\%95$'lik aralıkları: düzeltmesiz $t$, Bonferroni, Tukey ve Scheffé, her grupta soldan sağa. Dikey çizgi 0'dır. Ortalama çiftleri için Tukey aralıkları, eşzamanlı üç yöntem arasında en kısa olanlardır.
+Canan'ın ortalamalarının altı farkı ve $\%95$'lik aralıkları: düzeltmesiz $t$, Bonferroni, Tukey ve Scheffé, her grupta soldan sağa. Dikey çizgi 0'dır. Ortalama çiftleri için Tukey aralıkları, eşzamanlı üç yöntem arasında en kısa olanlardır.
 :::
 
 Ortalama çiftleri için Tukey yöntemi üçünün en iyisidir. Önceden belirlenmiş birkaç kontrast için Bonferroni kazanır. Scheffé genelliğinin bedelini öder, ama üçü arasında, veriye bakıldıktan sonra seçilen kontrastlara izin veren tek yöntem odur.
 
 ::: example ex:anova-lan-holm (Altı çift üzerinde Holm yöntemi)
-Lan aralık değil test istiyorsa, @alg:hyt-holm içindeki [[holm-procedure|Holm yöntemi]] Bonferroni'den daha çok hipotez reddeder ve aile bazında hata düzeyini korur. 16 serbestlik derecesindeki altı $t$ istatistiğinin iki yönlü p-değerleri şöyledir: $D - A$ için 0.0003, $B - A$ ve $D - C$ için 0.0022, $B - C$ için 0.015, $C - A$ ve $D - B$ için 0.37. Holm bunları sırayla $\frac{0.05}{6}$, $\frac{0.05}{5}$, $\frac{0.05}{4}$, $\frac{0.05}{3}$ ve $\frac{0.05}{2}$ ile karşılaştırır. İlk dördü sınırlarının altındadır ve $0.37 > 0.025$ yöntemi durdurur. Böylece Holm, @ex:anova-lan-pairs aralıklarının kaçırdığı $B - C$ farkını da bulur. Bedeli, Holm'un her fark için bir aralık vermemesidir.
+Canan aralık değil test istiyorsa, @alg:hyt-holm içindeki [[holm-procedure|Holm yöntemi]] Bonferroni'den daha çok hipotez reddeder ve aile bazında hata düzeyini korur. 16 serbestlik derecesindeki altı $t$ istatistiğinin iki yönlü p-değerleri şöyledir: $D - A$ için 0.0003, $B - A$ ve $D - C$ için 0.0022, $B - C$ için 0.015, $C - A$ ve $D - B$ için 0.37. Holm bunları sırayla $\frac{0.05}{6}$, $\frac{0.05}{5}$, $\frac{0.05}{4}$, $\frac{0.05}{3}$ ve $\frac{0.05}{2}$ ile karşılaştırır. İlk dördü sınırlarının altındadır ve $0.37 > 0.025$ yöntemi durdurur. Böylece Holm, @ex:anova-lan-pairs aralıklarının kaçırdığı $B - C$ farkını da bulur. Bedeli, Holm'un her fark için bir aralık vermemesidir.
 :::
 
 ::: pitfall pit:anova-data-snooping (Veriye bakıldıktan sonra seçilen kontrastlar)
-Lan $B$ ve $D$'nin yüksek olduğunu görür ve $\frac12(\mu_B + \mu_D) - \frac12(\mu_A + \mu_C)$ kontrastını sade bir $t$ aralığıyla test eder. Kontrast büyük olduğu için seçildi, bu yüzden aralığının kapsaması belirtilenden düşüktür. Veride bulunan bir kontrast için Scheffé aralığını kullanın.
+Canan $B$ ve $D$'nin yüksek olduğunu görür ve $\frac12(\mu_B + \mu_D) - \frac12(\mu_A + \mu_C)$ kontrastını sade bir $t$ aralığıyla test eder. Kontrast büyük olduğu için seçildi, bu yüzden aralığının kapsaması belirtilenden düşüktür. Veride bulunan bir kontrast için Scheffé aralığını kullanın.
 :::
 
 ::: check chk:anova-contrasts

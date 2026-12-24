@@ -43,7 +43,7 @@ Bir nokta örüntüsünün kuralı $6n - 2$. Kaçıncı adımda 70 nokta vardır
 :::
 
 ::: exercise exr:mbx-order {level=2}
-Ben, $\square \times 5 + 10 = 60$ denklemini şöyle çözüyor: $60 \div 5 = 12$ ve $12 - 10 = 2$. Cevabını kontrol edin ve hatasını açıklayın. Sonra doğru cevabı bulun.
+Eren, $\square \times 5 + 10 = 60$ denklemini şöyle çözüyor: $60 \div 5 = 12$ ve $12 - 10 = 2$. Cevabını kontrol edin ve hatasını açıklayın. Sonra doğru cevabı bulun.
 :::
 
 ::: exercise exr:mbx-trip {level=2}

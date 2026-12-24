@@ -43,7 +43,7 @@ Bir çimenlik 8 m uzunluğunda ve 5 m genişliğindedir. @fig:arect-frame içind
 :::
 
 ::: pitfall pit:arect-path-corners (Köşeleri unutmayın)
-Ben yolun alanını başka biçimde buluyor: 8 m'ye 1 m'lik iki uzun parça ve 5 m'ye 1 m'lik iki kısa parça, toplam $8 + 8 + 5 + 5 = 26\ \text{m}^2$ eder. Ben, yolun her biri 1 m'ye 1 m olan dört köşesini unutmuş. Onlarla birlikte alan $26 + 4 = 30\ \text{m}^2$ olur. Parçaları resmin üzerine çizin. Böylece bütün yolu boşluksuz ve üst üste binmeden kapladıklarından emin olursunuz.
+Eren yolun alanını başka biçimde buluyor: 8 m'ye 1 m'lik iki uzun parça ve 5 m'ye 1 m'lik iki kısa parça, toplam $8 + 8 + 5 + 5 = 26\ \text{m}^2$ eder. Eren, yolun her biri 1 m'ye 1 m olan dört köşesini unutmuş. Onlarla birlikte alan $26 + 4 = 30\ \text{m}^2$ olur. Parçaları resmin üzerine çizin. Böylece bütün yolu boşluksuz ve üst üste binmeden kapladıklarından emin olursunuz.
 :::
 
 ## Eksik uzunluklar
@@ -57,11 +57,11 @@ U biçiminde bir bahçe tarhı. Uzunluklarından ikisi eksik.
 Üst kenar üç parçadan oluşur: 3 m, girinti ve 3 m. Üçü birlikte alt kenar kadar, yani 10 m uzunluğundadır. Bu yüzden girintinin genişliği $10 - 3 - 3 = 4$ m'dir. Sağ kenar sol kenar kadar, yani 6 m yüksekliğindedir, çünkü üstteki parçalar aynı yüksekliktedir. Şimdi girintiyi büyük dikdörtgenden çıkarın: alan $10 \times 6 - 4 \times 2 = 60 - 8 = 52\ \text{m}^2$ olur.
 
 ::: example ex:arect-plan (Bir kat planı)
-@fig:arect-plan içindeki resim, Ben'in evinin planıdır. Ev 10 m uzunluğunda ve 7 m genişliğindedir, bu yüzden zemini $70\ \text{m}^2$'dir. Odalar şunlardır: oturma odası $6 \times 4 = 24\ \text{m}^2$, mutfak $4 \times 4 = 16\ \text{m}^2$, yatak odası $5 \times 3 = 15\ \text{m}^2$, hol $3 \times 3 = 9\ \text{m}^2$ ve banyo $2 \times 3 = 6\ \text{m}^2$. Toplayın: $24 + 16 + 15 + 9 + 6 = 70\ \text{m}^2$. Odaların toplamı bütün zemine eşittir. Bu iyi bir kontroldür.
+@fig:arect-plan içindeki resim, Eren'in evinin planıdır. Ev 10 m uzunluğunda ve 7 m genişliğindedir, bu yüzden zemini $70\ \text{m}^2$'dir. Odalar şunlardır: oturma odası $6 \times 4 = 24\ \text{m}^2$, mutfak $4 \times 4 = 16\ \text{m}^2$, yatak odası $5 \times 3 = 15\ \text{m}^2$, hol $3 \times 3 = 9\ \text{m}^2$ ve banyo $2 \times 3 = 6\ \text{m}^2$. Toplayın: $24 + 16 + 15 + 9 + 6 = 70\ \text{m}^2$. Odaların toplamı bütün zemine eşittir. Bu iyi bir kontroldür.
 :::
 
 ::: figure fig:arect-plan {fig=s7-arect-plan width=0.55}
-Ben'in evinin planı, beş odasıyla.
+Eren'in evinin planı, beş odasıyla.
 :::
 
 ::: check chk:arect-composite

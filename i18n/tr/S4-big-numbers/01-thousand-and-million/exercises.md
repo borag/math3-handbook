@@ -59,7 +59,7 @@ $10\,000$ tabaka kâğıttan oluşan bir yığın yaklaşık 1 m yüksekliğinde
 :::
 
 ::: exercise exr:mil-cards {level=2}
-Lan'ın 7, 0, 3 ve 5 kartları var. Her kartı bir kez kullanarak dört basamaklı bir sayı yapıyor. Yapabileceği en büyük sayı kaçtır? En küçük sayı kaçtır?
+Canan'ın 7, 0, 3 ve 5 kartları var. Her kartı bir kez kullanarak dört basamaklı bir sayı yapıyor. Yapabileceği en büyük sayı kaçtır? En küçük sayı kaçtır?
 :::
 
 ::: exercise exr:mil-half-box {level=3}
@@ -75,7 +75,7 @@ Bir stadyumda $50\,000$ kişilik yer var. Bir milyon kişi kaç dolu stadyum ede
 :::
 
 ::: exercise exr:mil-seconds {level=3}
-Ben şöyle diyor: “Yaklaşık 3000 günlüğüm.” Bir gün $86\,400$ saniyedir. Ben'in yaşı bir milyon saniyeden fazla mı, az mı? Uzun bir çarpma yapmadan açıklayın.
+Eren şöyle diyor: “Yaklaşık 3000 günlüğüm.” Bir gün $86\,400$ saniyedir. Eren'in yaşı bir milyon saniyeden fazla mı, az mı? Uzun bir çarpma yapmadan açıklayın.
 :::
 
 ## Konuşalım

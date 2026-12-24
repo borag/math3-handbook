@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın 246 kapağı var. Öğretmeni ona on kapaklık bir bardak daha veriyor. Şimdi kaç kapağı var? Bloklarla bir onluk fazla, bir çubuk fazla demektir. @fig:count-ten-more içindeki resme bakın.
+Canan'ın 246 kapağı var. Öğretmeni ona on kapaklık bir bardak daha veriyor. Şimdi kaç kapağı var? Bloklarla bir onluk fazla, bir çubuk fazla demektir. @fig:count-ten-more içindeki resme bakın.
 
 ::: figure fig:count-ten-more {fig=s2-count-ten-more width=1}
 (a) 246. (b) Bir onluk fazla: bir çubuk daha 256 verir. (c) Bir yüzlük fazla: bir plaka daha 346 verir. Yeni bloklar beyazdır.
 :::
 
-Bir çubuk daha olunca Lan'ın 2 plakası, 5 çubuğu ve 6 küçük küpü olur. Bu 256 eder. Yalnızca onlar basamağındaki rakam değişti, 4'ten 5 oldu. Sonra Ben ona yüz kapaklık bir torba veriyor. Bu bir plaka daha demektir. Lan'ın 3 plakası, 4 çubuğu ve 6 küçük küpü olur: 346. Şimdi yalnızca yüzler basamağındaki rakam değişti.
+Bir çubuk daha olunca Canan'ın 2 plakası, 5 çubuğu ve 6 küçük küpü olur. Bu 256 eder. Yalnızca onlar basamağındaki rakam değişti, 4'ten 5 oldu. Sonra Eren ona yüz kapaklık bir torba veriyor. Bu bir plaka daha demektir. Canan'ın 3 plakası, 4 çubuğu ve 6 küçük küpü olur: 346. Şimdi yalnızca yüzler basamağındaki rakam değişti.
 
 Bir onluk eksik ve bir yüzlük eksik de aynı yolla bulunur. 246'dan bir çubuk alırsanız 236 elde edersiniz. Bir plaka alırsanız 146 elde edersiniz. 305'ten bir onluk eksik kaçtır? Alınacak bir çubuk yok. O hâlde önce bir plakayı on çubuğa bozun. Sonra bir çubuk alın. 2 plaka, 9 çubuk ve 5 küp elde edersiniz: 295.
 

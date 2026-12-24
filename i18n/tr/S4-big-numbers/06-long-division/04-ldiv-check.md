@@ -10,13 +10,13 @@ Bölme ile çarpma birbirini geri alır. S3'te $12 \div 3 = 4$ sonucunu $4 \time
 
 ## Bölüm çarpı bölen, artı kalan
 
-Lan $757 \div 4 = 189 \text{ kalan } 1$ buldu. Şimdi kontrol ediyor. @fig:s4-ldiv-check-bar içindeki gibi dört tepsinin her birinde 189 var ve 1 tanesi masada kalıyor. Demek ki 757'nin tamamı $4 \times 189$ ve 1 fazlası olmalı.
+Canan $757 \div 4 = 189 \text{ kalan } 1$ buldu. Şimdi kontrol ediyor. @fig:s4-ldiv-check-bar içindeki gibi dört tepsinin her birinde 189 var ve 1 tanesi masada kalıyor. Demek ki 757'nin tamamı $4 \times 189$ ve 1 fazlası olmalı.
 
 ::: figure fig:s4-ldiv-check-bar {fig=s4-ldiv-check-bar width=1}
 757, 189'luk 4 eşit parçadan ve 1 kalandan oluşur. Parçalar ölçekli çizilmedi.
 :::
 
-Lan çarpar: $189 \times 4 = 756$. Sonra kalanı ekler: $756 + 1 = 757$. Bu sayı bölünendir, yani bölme doğrudur.
+Canan çarpar: $189 \times 4 = 756$. Sonra kalanı ekler: $756 + 1 = 757$. Bu sayı bölünendir, yani bölme doğrudur.
 
 ::: proposition prop:ldiv-check (Çarpma ile kontrol)
 Kalanlı bir bölmede bölüm çarpı bölen, artı kalan, bölüneni verir. Kalan bölenden küçüktür. İkisi de doğruysa bölme doğrudur.
@@ -27,7 +27,7 @@ Kalanlı bir bölmede bölüm çarpı bölen, artı kalan, bölüneni verir. Kal
 :::
 
 ::: example ex:ldiv-check-935 (İşe yarayan bir kontrol)
-Ben $935 \div 4 = 233 \text{ kalan } 3$ buluyor. Kontrol: $233 \times 4 = 932$ ve $932 + 3 = 935$. Kalan 3, 4'ten küçüktür. Demek ki Ben haklı.
+Eren $935 \div 4 = 233 \text{ kalan } 3$ buluyor. Kontrol: $233 \times 4 = 932$ ve $932 + 3 = 935$. Kalan 3, 4'ten küçüktür. Demek ki Eren haklı.
 :::
 
 ::: example ex:ldiv-check-wrong (Hatayı bulan bir kontrol)
@@ -37,13 +37,13 @@ Kim $1236 \div 4 = 39$ buluyor. Kontrol: $39 \times 4 = 156$ ve 156, 1236 değil
 ## Kontrolün iki parçası
 
 ::: pitfall pit:ldiv-big-remainder (Fazla büyük bir kalan)
-Lan $757 \div 4 = 188 \text{ kalan } 5$ buluyor. Kontrol ediyor: $188 \times 4 = 752$ ve $752 + 5 = 757$. Toplam doğru. Ama kalan 5, bölen 4'ten büyüktür, yani her tepsiye bir tane daha konabilir. Doğru cevap $189 \text{ kalan } 1$ olur. İki parçayı da her zaman kontrol edin.
+Canan $757 \div 4 = 188 \text{ kalan } 5$ buluyor. Kontrol ediyor: $188 \times 4 = 752$ ve $752 + 5 = 757$. Toplam doğru. Ama kalan 5, bölen 4'ten büyüktür, yani her tepsiye bir tane daha konabilir. Doğru cevap $189 \text{ kalan } 1$ olur. İki parçayı da her zaman kontrol edin.
 :::
 
 Kontrol, başlamadan önce hızlı bir deneme de sağlar. Bölüm çarpı bölen, bölünene yakındır. Bu yüzden $816 \div 8$ işleminin sonucu 100'den biraz fazladır, çünkü $100 \times 8 = 800$. 12 cevabı çok küçüktür.
 
 ::: check chk:ldiv-check
 1. $695 \div 4 = 173 \text{ kalan } 3$ sonucunu çarparak kontrol edin.
-2. Ben $852 \div 6 = 141 \text{ kalan } 6$ diyor. Kontrolü tutuyor mu? Cevabı doğru mu?
+2. Eren $852 \div 6 = 141 \text{ kalan } 6$ diyor. Kontrolü tutuyor mu? Cevabı doğru mu?
 3. Bir sayı 7'ye bölününce bölüm 48, kalan 5 oluyor. Bu sayı kaçtır?
 :::

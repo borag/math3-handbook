@@ -25,7 +25,7 @@ Bir karıncanın 6 bacağı var. 14 karıncanın kaç bacağı var? Çarpanları
 :::
 
 ::: pitfall pit:bts-only-tens (Birlikleri de çarpın)
-Ben $3 \times 32 = 90 + 2 = 92$ yazıyor. Onlukları çarpmış ama birlikleri çarpmamış. Her otobüste 2 koltuk daha var, bu yüzden 3 otobüste 2 değil, $3 \times 2 = 6$ koltuk daha vardır.
+Eren $3 \times 32 = 90 + 2 = 92$ yazıyor. Onlukları çarpmış ama birlikleri çarpmamış. Her otobüste 2 koltuk daha var, bu yüzden 3 otobüste 2 değil, $3 \times 2 = 6$ koltuk daha vardır.
 :::
 
 ::: check chk:bts-split

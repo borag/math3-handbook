@@ -102,4 +102,4 @@ Her pozitif $n$ tam sayısı için Cape Town Bankası $\frac{1}{n}$ değerinde m
 
 - Bu bölümdeki birçok ispat bir algoritmadır. Bir arkadaşınızla bunlardan hangilerini bir bilgisayarda çalıştırabileceğinizi, hangilerinin çok uzun süreceğini ve yavaş bir algoritmanın nesnenin var olduğunu neden yine de ispatladığını konuşun.
 - 3\. mertebeden de Bruijn dizisini bir arkadaşınıza, masa üzerinde her biri 0 ya da 1 gösteren sekiz kartla öğretin. Arkadaşınızdan çember boyunca sekiz pencereyi okumasını, sonra $D_4$ çizgesinden 4. mertebeden bir dizi kurmasını isteyin.
-- Küçük bir proje: @prop:cons-stones içindeki taş oyununu, Ben'in stratejisi ve rastgele seçen bir Amy ile oynayan bir program yazın ve Amy'nin hiçbir zaman 100'den çok taş yerleştiremediğini kontrol edin.
+- Küçük bir proje: @prop:cons-stones içindeki taş oyununu, Eren'in stratejisi ve rastgele seçen bir Amy ile oynayan bir program yazın ve Amy'nin hiçbir zaman 100'den çok taş yerleştiremediğini kontrol edin.

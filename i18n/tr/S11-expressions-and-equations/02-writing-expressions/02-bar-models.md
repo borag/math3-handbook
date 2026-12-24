@@ -6,10 +6,10 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: "Bora Gonul"
 ---
 
-Ana'nın bir miktar bilyesi var. Ben'in bilye sayısı Ana'nınkinin üç katı, Cara'nın bilye sayısı ise Ana'nınkinden 5 fazla. Üç arkadaşın toplam kaç bilyesi var? Ana'nın bilye sayısına $n$ deyin. Sonra @fig:wri-bar-parts içindeki gibi her sayıyı bir şerit olarak çizebilirsiniz.
+Ana'nın bir miktar bilyesi var. Eren'in bilye sayısı Ana'nınkinin üç katı, Cara'nın bilye sayısı ise Ana'nınkinden 5 fazla. Üç arkadaşın toplam kaç bilyesi var? Ana'nın bilye sayısına $n$ deyin. Sonra @fig:wri-bar-parts içindeki gibi her sayıyı bir şerit olarak çizebilirsiniz.
 
 ::: figure fig:wri-bar-parts {fig=s11-wri-bar-parts width=0.7}
-Ana'nın $n$, Ben'in $3n$, Cara'nın $n + 5$ bilyesi var. Ben'in şeridi, Ana'nın şeridinin üç kopyasıdır. Cara'nın şeridi, Ana'nın şeridi ve uzunluğu 5 olan bir parçadan oluşur. Şeritler birlikte $n$'nin beş kopyasını ve 5 uzunluğundaki parçayı içerir.
+Ana'nın $n$, Eren'in $3n$, Cara'nın $n + 5$ bilyesi var. Eren'in şeridi, Ana'nın şeridinin üç kopyasıdır. Cara'nın şeridi, Ana'nın şeridi ve uzunluğu 5 olan bir parçadan oluşur. Şeritler birlikte $n$'nin beş kopyasını ve 5 uzunluğundaki parçayı içerir.
 :::
 
 Resimdeki parçaları sayın. Uzunluğu $n$ olan beş şerit ve uzunluğu 5 olan bir parça var. Böylece arkadaşların toplam $5n + 5$ bilyesi vardır. Ana'nın 6 bilyesi varsa, toplam $5 \cdot 6 + 5 = 35$ bilyeleri olur. Bunu hikâyedeki sayılarla kontrol edin: $6 + 18 + 11 = 35$.
@@ -61,7 +61,7 @@ Adım 4. Miktar. $x$ miktarı dört parçadır, yani $4 \cdot 3 = 12$. Kontrol: 
 Öğle vakti sıcaklık $t$ derecedir. Gece 10 derece daha düşüktür. İfade $t - 10$ olur. $t = 4$ ise gece sıcaklığı $4 - 10 = -6$ derecedir. Bir şerit bunu gösteremez, çünkü $-6$ için bir şeridin uzunluğunun negatif olması gerekirdi. Şerit modelleri bilye, kart ve uzunluk gibi miktarlar için işe yarar. Sıfırın altındaki sayılar için @fig:wri-less-than içindeki gibi bir sayı doğrusu kullanın.
 
 ::: pitfall pit:wri-bar-copies (Bir sayının üç katı için şerit)
-Bazı öğrenciler $3n$'yi herhangi bir uzunlukta tek bir uzun şerit olarak çizer. O zaman resim saymanıza yardımcı olamaz. $3n$'yi, @fig:wri-bar-parts içindeki Ben'in şeridi gibi, $n$ şeridinin yan yana üç kopyası olarak çizin. Aynı şekilde, $n - 7$ için bir şerit $n$ şeridinden daha kısa, $n + 5$ için bir şerit ise daha uzun olmalıdır.
+Bazı öğrenciler $3n$'yi herhangi bir uzunlukta tek bir uzun şerit olarak çizer. O zaman resim saymanıza yardımcı olamaz. $3n$'yi, @fig:wri-bar-parts içindeki Eren'in şeridi gibi, $n$ şeridinin yan yana üç kopyası olarak çizin. Aynı şekilde, $n - 7$ için bir şerit $n$ şeridinden daha kısa, $n + 5$ için bir şerit ise daha uzun olmalıdır.
 :::
 
 ::: check chk:wri-bars

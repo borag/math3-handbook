@@ -16,7 +16,7 @@ S2'de yüzlüklerden bir bin oluşturdunuz. Bu kısımda biner biner sayacaksın
 (a) 100'er küçük küpten oluşan on plaka, yan yana: 10 yüzlük. (b) Aynı 10 plaka arka arkaya konunca bir büyük küp olur: 1000 küçük küp.
 :::
 
-Büyük küpün ön yüzünde 10 küçük küpten oluşan 10 sıra var. Önden arkaya da bunun gibi 10 katman var. Yani büyük küpte 10 yüzlük, yani 1000 küçük küp vardır. Buna “bin” deriz. Büyük küpün her kenarı 10 küçük küp uzunluğundadır. Küçük küpün her kenarı 1 cm olduğu için büyük küpün her kenarı 10 cm'dir. Ben'in elindeki küp budur.
+Büyük küpün ön yüzünde 10 küçük küpten oluşan 10 sıra var. Önden arkaya da bunun gibi 10 katman var. Yani büyük küpte 10 yüzlük, yani 1000 küçük küp vardır. Buna “bin” deriz. Büyük küpün her kenarı 10 küçük küp uzunluğundadır. Küçük küpün her kenarı 1 cm olduğu için büyük küpün her kenarı 10 cm'dir. Eren'in elindeki küp budur.
 
 Şimdi büyük küpleri sayın. Bir büyük küp 1000'dir. İki büyük küp 2000'dir ve “iki bin” deriz. İleriye doğru sayın: 3000, 4000, 5000, 6000, 7000, 8000, 9000. Her adım bir büyük küp ekler, yani her adım 1000 ekler.
 
@@ -47,7 +47,7 @@ Her blok grubunun sayısını yazın. (a) 5 büyük küp, 1 plaka, 7 çubuk ve 2
 :::
 
 ::: pitfall pit:mil-zero-place (Sıfır basamağın yerini tutar)
-Ben “dört bin yedi” sözünü duyuyor ve 47 yazıyor. Lan 40007 yazıyor. İkisi de yanlış. 4 binlik, hiç yüzlük, hiç onluk ve 7 birlik var. Dört basamaklı bir sayının her basamağında bir rakam olmalıdır. Bu yüzden yüzlükler için bir 0, onluklar için bir 0 yazarız: 4007. Kontrol etmek için rakamlardan sayıyı geri okuyun: 4 binlik ve 7 birlik.
+Eren “dört bin yedi” sözünü duyuyor ve 47 yazıyor. Canan 40007 yazıyor. İkisi de yanlış. 4 binlik, hiç yüzlük, hiç onluk ve 7 birlik var. Dört basamaklı bir sayının her basamağında bir rakam olmalıdır. Bu yüzden yüzlükler için bir 0, onluklar için bir 0 yazarız: 4007. Kontrol etmek için rakamlardan sayıyı geri okuyun: 4 binlik ve 7 birlik.
 :::
 
 ::: check chk:mil-thousands

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim'in elinde çubuklardan yapılmış kare dizilerinin tablosu var: 1 kare için 4 çubuk, 2 kare için 7 çubuk, 3 kare için 10 çubuk gerekir ve böyle devam eder. Kim tablonun her sütununu ızgara üzerinde bir noktaya çevirir. 1 karenin noktası $(1, 4)$, 2 karenin noktası $(2, 7)$'dir. @fig:drw-opening Kim'in resmini gösteriyor. Ben, “Bakın, noktaların hepsi bir doğru üzerinde. Üzerlerine bir cetvel koyabilirim.” diyor.
+Kim'in elinde çubuklardan yapılmış kare dizilerinin tablosu var: 1 kare için 4 çubuk, 2 kare için 7 çubuk, 3 kare için 10 çubuk gerekir ve böyle devam eder. Kim tablonun her sütununu ızgara üzerinde bir noktaya çevirir. 1 karenin noktası $(1, 4)$, 2 karenin noktası $(2, 7)$'dir. @fig:drw-opening Kim'in resmini gösteriyor. Eren, “Bakın, noktaların hepsi bir doğru üzerinde. Üzerlerine bir cetvel koyabilirim.” diyor.
 
 ::: figure fig:drw-opening {fig=s8-drw-opening width=1}
 Solda: çubuklardan yapılmış 1, 2 ve 3 karelik diziler. Sağda: tablonun $(1, 4)$, $(2, 7)$, $(3, 10)$, $(4, 13)$ ve $(5, 16)$ noktaları. Bir cetvel hepsinin üzerinden geçiyor.

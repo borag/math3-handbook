@@ -56,7 +56,7 @@ Bir evrenin $N$ üyesi var ve bunlardan $n$ üyelik bir örneklemin $a$ üyesi b
 Mai'nin örneklemi için okuldaki bisikletli sayısı en az 6, en çok $600 - 40 + 6 = 566$'dır. Bu sınırlar kesindir ama neredeyse hiçbir şey söylemez. 90 tahmini çok daha yararlıdır ama kesin değildir. Örneklemin seçilme biçimi kadar iyidir. Sonraki iki kısım bu seçimle ilgilidir.
 
 ::: pitfall pit:smp-exact (Tahmin, kesin bir sayım değildir)
-Ben şöyle bildiriyor: “Okulumuzda tam 90 öğrenci bisikletle geliyor.” 90 sayısı bir örneklemden geldiği için bir tahmindir. 40 öğrencilik başka bir örneklemde 5 ya da 8 bisikletli çıkabilir ve tahmin 75 ya da 120 olabilir. “Yaklaşık 90” yazın ve gerçek sayının farklı olabileceğini unutmayın.
+Eren şöyle bildiriyor: “Okulumuzda tam 90 öğrenci bisikletle geliyor.” 90 sayısı bir örneklemden geldiği için bir tahmindir. 40 öğrencilik başka bir örneklemde 5 ya da 8 bisikletli çıkabilir ve tahmin 75 ya da 120 olabilir. “Yaklaşık 90” yazın ve gerçek sayının farklı olabileceğini unutmayın.
 :::
 
 ::: check chk:smp-population

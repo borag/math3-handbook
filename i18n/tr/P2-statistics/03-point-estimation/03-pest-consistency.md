@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Küçük bir örneklemden hesaplanan bir kestirici, kalitesi ne olursa olsun gerçek değerden uzak olabilir. Ama daha fazla veri yardımcı olmalıdır. Lan gözlem eklemeye devam ederse kestirim gerçek değerin yakınına yerleşmelidir ve gerçek değer ne olursa olsun bunu yapmalıdır. @fig:pest-consistency içindeki resim, varyansı 1 olan üstel veriler için $\hat\sigma_n^2$ varyans kestiricisinin üç ayrı gidişini gösterir. $n$ büyüdükçe bu gidişler, genişliği $\frac{1}{\sqrt n}$ ile orantılı bir huninin içinde 1'e yaklaşır.
+Küçük bir örneklemden hesaplanan bir kestirici, kalitesi ne olursa olsun gerçek değerden uzak olabilir. Ama daha fazla veri yardımcı olmalıdır. Canan gözlem eklemeye devam ederse kestirim gerçek değerin yakınına yerleşmelidir ve gerçek değer ne olursa olsun bunu yapmalıdır. @fig:pest-consistency içindeki resim, varyansı 1 olan üstel veriler için $\hat\sigma_n^2$ varyans kestiricisinin üç ayrı gidişini gösterir. $n$ büyüdükçe bu gidişler, genişliği $\frac{1}{\sqrt n}$ ile orantılı bir huninin içinde 1'e yaklaşır.
 
 ::: figure fig:pest-consistency {fig=p2-pest-consistency width=0.75}
 $n$ bölenli varyans $\hat\sigma_n^2$ kestiricisinin $n = 2, \dots, 1000$ için üç yolu. Gözlemler, hızı 1 olan bağımsız üstel gözlemlerdir, yani $\sigma^2 = 1$. $n = 50$'den başlayarak çizilen gri $1 \pm 2\sqrt{8/n}$ eğrileri yaklaşık iki standart hatayı gösterir, çünkü bu dağılım için $\operatorname{Var} \hat\sigma_n^2 \approx \frac{8}{n}$ olur.

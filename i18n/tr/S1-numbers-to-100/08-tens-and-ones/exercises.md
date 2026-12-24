@@ -59,11 +59,11 @@ Bir kutuda 10 kalem var. Bir sınıfın 7 kutusu ve 6 kalemi daha var. Sınıfı
 :::
 
 ::: exercise exr:thirty-four-wrong {level=3}
-Ben “otuz dört” için 304 yazıyor. Destelerle ona 34'ün neden doğru olduğunu gösterin.
+Eren “otuz dört” için 304 yazıyor. Destelerle ona 34'ün neden doğru olduğunu gösterin.
 :::
 
 ::: exercise exr:most-sticks {level=3}
-Lan şöyle diyor: “Benim 9 tek çubuğum var, senin yalnızca 1 tek çubuğun var, o hâlde bende daha fazla var.” Lan'ın 2 destesi, Ben'in 3 destesi var. Kimin daha fazla çubuğu var? Lan'a nedenini anlatın.
+Canan şöyle diyor: “Benim 9 tek çubuğum var, senin yalnızca 1 tek çubuğun var, o hâlde bende daha fazla var.” Canan'ın 2 destesi, Eren'in 3 destesi var. Kimin daha fazla çubuğu var? Canan'a nedenini anlatın.
 :::
 
 ::: exercise exr:grab-play {level=3}

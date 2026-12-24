@@ -10,15 +10,15 @@ reviewed_by: ""
 
 ## Ölçün ve toplayın
 
-Lan, Ben ve Kim birer üçgen çizip açılarını ölçüyor.
+Canan, Eren ve Kim birer üçgen çizip açılarını ölçüyor.
 
 | Çocuk | Açılar | Toplam |
 | --- | --- | --- |
-| Lan | $40^\circ$, $62^\circ$, $76^\circ$ | $178^\circ$ |
-| Ben | $90^\circ$, $35^\circ$, $56^\circ$ | $181^\circ$ |
+| Canan | $40^\circ$, $62^\circ$, $76^\circ$ | $178^\circ$ |
+| Eren | $90^\circ$, $35^\circ$, $56^\circ$ | $181^\circ$ |
 | Kim | $105^\circ$, $30^\circ$, $45^\circ$ | $180^\circ$ |
 
-Üç üçgen birbirinden farklı görünüyor ama üç toplam da $180^\circ$'ye yakın. Her ölçüm bir derece şaşabilir, bu yüzden Lan ve Ben küçük hatalar yapmış olabilir. Toplam her zaman $180^\circ$ mi? Birçok üçgeni ölçmek bunu kesin olarak söyleyemez. Bir gerekçeye ihtiyacımız var.
+Üç üçgen birbirinden farklı görünüyor ama üç toplam da $180^\circ$'ye yakın. Her ölçüm bir derece şaşabilir, bu yüzden Canan ve Eren küçük hatalar yapmış olabilir. Toplam her zaman $180^\circ$ mi? Birçok üçgeni ölçmek bunu kesin olarak söyleyemez. Bir gerekçeye ihtiyacımız var.
 
 ## Köşeleri koparın
 
@@ -55,7 +55,7 @@ Bir üçgenin bir açısı dik açı, ikinci açısı $34^\circ$. Öbür iki aç
 :::
 
 ::: pitfall pit:prot-two-obtuse (İki büyük açı sığmaz)
-Ben, iki geniş açısı olan, $100^\circ$ ve $95^\circ$'lik bir üçgen çizmeye çalışıyor. Başaramaz: iki açı $195^\circ$ eder, bu üç açının toplamından fazladır. Bir üçgenin en fazla bir dik açısı ya da geniş açısı olabilir. Öbür iki açı her zaman dar açıdır.
+Eren, iki geniş açısı olan, $100^\circ$ ve $95^\circ$'lik bir üçgen çizmeye çalışıyor. Başaramaz: iki açı $195^\circ$ eder, bu üç açının toplamından fazladır. Bir üçgenin en fazla bir dik açısı ya da geniş açısı olabilir. Öbür iki açı her zaman dar açıdır.
 :::
 
 ## Dört kenarlı ve daha fazla kenarlı şekiller

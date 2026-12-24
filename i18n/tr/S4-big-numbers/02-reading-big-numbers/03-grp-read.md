@@ -47,7 +47,7 @@ Rakamlarla yazın: “altı milyon yetmiş bin dokuz”.
 :::
 
 ::: pitfall pit:grp-lost-zeros (Sıfırları kaybetmeyin)
-Lan “beş milyon iki yüz yedi” sözünü duyuyor ve 5207 yazıyor. Ama 5207 on binden küçüktür, yani hiç milyonu yoktur. Bir milyonun yedi rakamı vardır, bu yüzden sayının da yedi rakamı olmalıdır. Binler bölüğü boştur ve 000 diye yazılmalıdır: $5\,000\,207$.
+Canan “beş milyon iki yüz yedi” sözünü duyuyor ve 5207 yazıyor. Ama 5207 on binden küçüktür, yani hiç milyonu yoktur. Bir milyonun yedi rakamı vardır, bu yüzden sayının da yedi rakamı olmalıdır. Binler bölüğü boştur ve 000 diye yazılmalıdır: $5\,000\,207$.
 :::
 
 ## Çözümlenmiş hâl

@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın sınıfı bir parti için meyve suyu hazırlıyor. Suyu aynı boyda iki sürahiye döküyorlar. A sürahisinde, yüksekliğinin her dörtte birinde bir işaret var. Meyve suyu üçüncü işarete kadar geliyor, yani sürahi $\frac{3}{4}$ dolu. B sürahisinde, yüksekliğinin her yedide birinde bir işaret var. Meyve suyu beşinci işarete kadar geliyor, yani sürahi $\frac{5}{7}$ dolu. @fig:cmp-opening içindeki sürahilere bakın. Hangi sürahide daha fazla meyve suyu var?
+Canan'ın sınıfı bir parti için meyve suyu hazırlıyor. Suyu aynı boyda iki sürahiye döküyorlar. A sürahisinde, yüksekliğinin her dörtte birinde bir işaret var. Meyve suyu üçüncü işarete kadar geliyor, yani sürahi $\frac{3}{4}$ dolu. B sürahisinde, yüksekliğinin her yedide birinde bir işaret var. Meyve suyu beşinci işarete kadar geliyor, yani sürahi $\frac{5}{7}$ dolu. @fig:cmp-opening içindeki sürahilere bakın. Hangi sürahide daha fazla meyve suyu var?
 
 ::: figure fig:cmp-opening {fig=s5-cmp-opening width=0.8}
 Aynı boyda iki sürahi. (a) A sürahisi 4 işaretin üçüncüsüne kadar dolu. (b) B sürahisi 7 işaretin beşincisine kadar dolu. Hangi sürahide daha fazla meyve suyu var?
 :::
 
-Ben sürahilere uzun uzun bakıyor. “İkisi de aynı görünüyor,” diyor. Kim, “5 ve 7, 3 ve 4'ten büyük, bu yüzden B sürahisinde daha fazla var,” diyor. Lan emin değil. Seviyeler birbirine yakın ve göz ayırt edemiyor.
+Eren sürahilere uzun uzun bakıyor. “İkisi de aynı görünüyor,” diyor. Kim, “5 ve 7, 3 ve 4'ten büyük, bu yüzden B sürahisinde daha fazla var,” diyor. Canan emin değil. Seviyeler birbirine yakın ve göz ayırt edemiyor.
 
 Bu bölümde iki kesri karşılaştırmanın yollarını öğreneceksiniz. Bazı yollar hızlıdır ve bazı çiftlerde işe yarar. Bir yol ise her çiftte işe yarar. @sec:common-denominator sonunda hangi sürahide daha fazla meyve suyu olduğunu ve ne kadar fazla olduğunu bulacaksınız.
 

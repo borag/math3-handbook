@@ -27,11 +27,11 @@ Bir zeminde 4'er karolu 5 satır kare karo var. Dörder sayın, 5 adım: 4, 8, 1
 :::
 
 ::: pitfall pit:arr-side-lines (Çizgileri değil, kareleri sayın)
-Ben satırları bulmak için dikdörtgenin kenarındaki çizgileri sayıyor ve 4 satır için 5 çizgi buluyor. Çizgi sayısı her zaman kare sayısından bir fazladır, çünkü her karenin her iki yanında bir çizgi vardır. Kareleri sayın.
+Eren satırları bulmak için dikdörtgenin kenarındaki çizgileri sayıyor ve 4 satır için 5 çizgi buluyor. Çizgi sayısı her zaman kare sayısından bir fazladır, çünkü her karenin her iki yanında bir çizgi vardır. Kareleri sayın.
 :::
 
 ::: check chk:arr-grid
 1. Kareli bir dikdörtgende 3'er karelik 3 satır var. Kaç kare var?
 2. 7'şer karelik 2 satırı olan bir kare dizilimi çizin. Çarpmasını yazın.
-3. Bir çikolatanın 5'er parçalık 4 satırı var. Ben bir satırı yiyor. Kaç parça kalır?
+3. Bir çikolatanın 5'er parçalık 4 satırı var. Eren bir satırı yiyor. Kaç parça kalır?
 :::

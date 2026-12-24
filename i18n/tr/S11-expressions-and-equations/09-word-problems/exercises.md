@@ -40,7 +40,7 @@ Bir babanın yaşı, oğlunun yaşının 4 katıdır. 20 yıl sonra babanın ya�
 :::
 
 ::: exercise exr:wor-more-than {level=2}
-Ana'nın Ben'den 5 avro fazla parası var ve ikisinin toplam 27 avrosu var. Ben'in avro cinsinden parasını $b$ ile gösteren modeli yazın ve her birinin ne kadar parası olduğunu bulun. Önce modelinizi küçük bir sayıyla deneyin.
+Ana'nın Eren'den 5 avro fazla parası var ve ikisinin toplam 27 avrosu var. Eren'in avro cinsinden parasını $b$ ile gösteren modeli yazın ve her birinin ne kadar parası olduğunu bulun. Önce modelinizi küçük bir sayıyla deneyin.
 :::
 
 ::: exercise exr:wor-buses-2 {level=2}

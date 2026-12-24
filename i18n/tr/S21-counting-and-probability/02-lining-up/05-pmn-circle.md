@@ -44,7 +44,7 @@ Bir kolyede beş farklı boncuk var. Kai $(5 - 1)! = 24$ kolye sayıyor. Ama bir
 
 ::: check chk:pmn-circle
 1. 6 kişi, 6 sandalyeli yuvarlak bir masaya kaç farklı biçimde oturabilir?
-2. Beş kişi, 5 sandalyeli yuvarlak bir masaya oturuyor ve Ana, Ben'in yanında oturuyor. Kaç oturma düzeni vardır?
+2. Beş kişi, 5 sandalyeli yuvarlak bir masaya oturuyor ve Ana, Eren'in yanında oturuyor. Kaç oturma düzeni vardır?
 3. 6 farklı boncukla kaç farklı kolye yapabilirsiniz?
 4. Yuvarlak bir masanın sandalyeleri 1'den $n$'ye kadar numaralandırılmış ve sandalyenin numarası önemli. Şimdi neden $n!$ oturma düzeni vardır?
 :::

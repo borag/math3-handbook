@@ -28,7 +28,7 @@ Hemen hemen hepsini doğru yaptıysanız hazırsınız. Bazılarını yanlış y
 10. $402 - 165$ işlemini alt alta çıkararak yapın.
 11. @fig:s3-ready içindeki (b) resminde saat kaçı gösteriyor?
 12. @fig:s3-ready içindeki (c) resminde ne kadar para var?
-13. Ben'in 48 çıkartması var. Kim'e 19 çıkartma veriyor. Ben'in şimdi kaç çıkartması var? Önce bir şerit çizin.
+13. Eren'in 48 çıkartması var. Kim'e 19 çıkartma veriyor. Eren'in şimdi kaç çıkartması var? Önce bir şerit çizin.
 
 ## Cevaplar
 

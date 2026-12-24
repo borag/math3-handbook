@@ -26,7 +26,7 @@ reviewed_by: ""
 
 ::: answer chk:len-guess
 1. Bir kaşık: cm. Bir bahçe: m. Bir kalem: cm. Bir tren: m.
-2. 2 cm, yaklaşık iki parmağın genişliğidir. Ben yanlış birimi kullandı. Bir kapı yaklaşık 2 m yüksekliğindedir.
+2. 2 cm, yaklaşık iki parmağın genişliğidir. Eren yanlış birimi kullandı. Bir kapı yaklaşık 2 m yüksekliğindedir.
 3. Yaklaşık 20 ile 30 cm arası.
 :::
 
@@ -69,7 +69,7 @@ $25 + 37 = 62$, yani 62 cm. $90 - 46 = 44$, yani 44 cm. $3 + 4 = 7$, yani 7 m.
 :::
 
 ::: solution exr:len-jump
-Ben $1 \text{ m } 18 \text{ cm} = 118 \text{ cm}$ atlıyor. Lan $136 - 118 = 18$ cm daha uzağa atlıyor.
+Eren $1 \text{ m } 18 \text{ cm} = 118 \text{ cm}$ atlıyor. Canan $136 - 118 = 18$ cm daha uzağa atlıyor.
 :::
 
 ::: solution exr:len-fence
@@ -89,7 +89,7 @@ Kutunun üstündeyken başının tepesi yerden $124 + 35 = 159$ cm yüksektedir.
 :::
 
 ::: solution exr:len-broken
-Ben uçtaki sayıyı okudu ama kalemi cetvelin 0'ından başlamıyor. Uzunluk $17 - 4 = 13$ cm'dir.
+Eren uçtaki sayıyı okudu ama kalemi cetvelin 0'ından başlamıyor. Uzunluk $17 - 4 = 13$ cm'dir.
 :::
 
 ::: solution exr:len-pond

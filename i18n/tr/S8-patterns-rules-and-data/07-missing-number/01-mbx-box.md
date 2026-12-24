@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in $\square + 7 = 15$ cümlesinde bir eşittir işareti var, yani iki şeyin aynı sayı olduğunu söylüyor. Böyle bir cümleye denklem denir. Kutu, henüz bilmediğiniz bir sayının yerine geçer: bilinmeyen. Denklemi çözmek için cümleyi doğru yapan sayıyı bulursunuz.
+Eren'in $\square + 7 = 15$ cümlesinde bir eşittir işareti var, yani iki şeyin aynı sayı olduğunu söylüyor. Böyle bir cümleye denklem denir. Kutu, henüz bilmediğiniz bir sayının yerine geçer: bilinmeyen. Denklemi çözmek için cümleyi doğru yapan sayıyı bulursunuz.
 
 Tek adımlı kutuları S1, S2 ve S3'ten tanıyorsunuz. Parçaları ve bütünü düşünün (@sec:find-a-part). $\square + 7 = 15$ denkleminde bütün 15, parçalardan biri 7'dir. O hâlde kutu diğer parçadır: $15 - 7 = 8$. @fig:mbx-box içindeki resim, tek adımlı dört kutu türünün her biri için bir şerit gösteriyor.
 
@@ -34,7 +34,7 @@ Kutu bir harf de olabilir (@sec:ltr-number). $n + 7 = 15$ denklemi $\square + 7 
 :::
 
 ::: pitfall pit:mbx-answer-sign (Eşittir işareti “cevap şudur” demek değildir)
-$8 + 4 = \square + 5$ için Ben kutuya 12 yazıyor. Ama eşittir işareti iki tarafın da aynı sayı olduğunu söyler. Sol taraf 12'dir, bu yüzden $\square + 5$ de 12 olmalıdır ve kutu 7'dir. @fig:mbx-equal içindeki iki şeridin uzunluğu aynıdır.
+$8 + 4 = \square + 5$ için Eren kutuya 12 yazıyor. Ama eşittir işareti iki tarafın da aynı sayı olduğunu söyler. Sol taraf 12'dir, bu yüzden $\square + 5$ de 12 olmalıdır ve kutu 7'dir. @fig:mbx-equal içindeki iki şeridin uzunluğu aynıdır.
 :::
 
 ::: figure fig:mbx-equal {fig=s8-mbx-equal width=0.58}

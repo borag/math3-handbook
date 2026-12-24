@@ -43,7 +43,7 @@ Bir çiftlik 800 m uzunluğunda ve 450 m genişliğinde bir dikdörtgendir. Alan
 :::
 
 ::: exercise exr:arect-flat-floor {level=2}
-@fig:arect-plan içindeki resimde Ben'in evinin planına bakın. Aile, oturma odasına ve mutfağa ahşap zemin döşetiyor. Ahşabın metrekaresi 50 madenî para. Ahşap kaç para tutar? Ahşap zemin bütün evin kaçta kaçına döşenir? Bunu bir kesir olarak yazın.
+@fig:arect-plan içindeki resimde Eren'in evinin planına bakın. Aile, oturma odasına ve mutfağa ahşap zemin döşetiyor. Ahşabın metrekaresi 50 madenî para. Ahşap kaç para tutar? Ahşap zemin bütün evin kaçta kaçına döşenir? Bunu bir kesir olarak yazın.
 :::
 
 ::: exercise exr:arect-fence-24 {level=2}
@@ -72,8 +72,8 @@ Kim bir dikdörtgeni 1 cm daha uzun ve 1 cm daha dar yapıyor. Alanın aynı kal
 
 ## Konuşalım
 
-- Ben'in büyükannesi odası için kaç halı karosu gerektiğini nasıl bulabilir? Bir yetişkine anlatın.
+- Eren'in büyükannesi odası için kaç halı karosu gerektiğini nasıl bulabilir? Bir yetişkine anlatın.
 - Bir metrekare neden $100\ \text{cm}^2$ değil de $10\,000\ \text{cm}^2$'dir? Bir çizimle gösterin.
 - Bir L şeklinin alanını bulmanın iki yolunu açıklayın. Hangi yolu daha çok beğeniyorsunuz ve neden?
-- Lan, “Alan ve çevre uzunluğu aynı şeydir” diyor. Ona bunun yanlış olduğunu nasıl gösterebilirsiniz?
+- Canan, “Alan ve çevre uzunluğu aynı şeydir” diyor. Ona bunun yanlış olduğunu nasıl gösterebilirsiniz?
 - Evde bir masanın, bir kapının ya da bir pencerenin alanını bulun. Hangi birimi kullandınız?

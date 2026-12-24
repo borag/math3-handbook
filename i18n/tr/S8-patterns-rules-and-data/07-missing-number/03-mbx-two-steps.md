@@ -35,11 +35,11 @@ Bir karo örüntüsünün kuralı $4n + 2$'dir. Kaçıncı adımda 50 karo vard�
 :::
 
 ::: pitfall pit:mbx-same-step (Aynı adımla geri almak)
-$\square - 8 = 12$ için Ben yine 8 çıkarır ve 4 bulur. Kontrol edin: $4 - 8$, 12 değildir, yani 4 yanlıştır. “8 çıkarma” adımını ters adımla, yani “8 ekleme” ile geri alın: $12 + 8 = 20$. Kontrol edin: $20 - 8 = 12$.
+$\square - 8 = 12$ için Eren yine 8 çıkarır ve 4 bulur. Kontrol edin: $4 - 8$, 12 değildir, yani 4 yanlıştır. “8 çıkarma” adımını ters adımla, yani “8 ekleme” ile geri alın: $12 + 8 = 20$. Kontrol edin: $20 - 8 = 12$.
 :::
 
 ::: check chk:mbx-two-steps
 1. Kutuyu bulun. (a) $5 \times \square + 3 = 38$ (b) $\square \times 6 - 4 = 32$ (c) $\square \div 3 + 2 = 9$
 2. $5n + 1$ örüntüsünün kaçıncı adımında 76 karo vardır?
-3. Ben, $3 \times \square + 4 = 19$ denkleminde kutuya hem 5'in hem 6'nın uyduğunu söylüyor. Haklı olabilir mi? Açıklayın.
+3. Eren, $3 \times \square + 4 = 19$ denkleminde kutuya hem 5'in hem 6'nın uyduğunu söylüyor. Haklı olabilir mi? Açıklayın.
 :::

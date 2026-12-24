@@ -75,7 +75,7 @@ Oğul 10, baba 40 yaşındadır. Kontrol: 20 yıl sonra 30 ve 60 yaşında olurl
 :::
 
 ::: solution exr:wor-more-than
-Ana'nın $b + 5$ avrosu var. Küçük bir sayıyla deneyin: Ben'in 1 avrosu varsa Ana'nın 6 avrosu olur, bu da 5 avro fazladır. Model $b + (b + 5) = 27$, buradan $2b = 22$ ve $b = 11$. Ben'in 11 avrosu, Ana'nın 16 avrosu var. Kontrol: $11 + 16 = 27$.
+Ana'nın $b + 5$ avrosu var. Küçük bir sayıyla deneyin: Eren'in 1 avrosu varsa Ana'nın 6 avrosu olur, bu da 5 avro fazladır. Model $b + (b + 5) = 27$, buradan $2b = 22$ ve $b = 11$. Eren'in 11 avrosu, Ana'nın 16 avrosu var. Kontrol: $11 + 16 = 27$.
 :::
 
 ::: solution exr:wor-buses-2

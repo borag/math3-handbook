@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başındaki Ben'in atlayışı $1\frac{3}{10}$ m'dir, yani 1.3 m. Lan'ın atlayışı 1.25 m'dir, yani 1 m 25 cm.
+- Bölümün başındaki Eren'in atlayışı $1\frac{3}{10}$ m'dir, yani 1.3 m. Canan'ın atlayışı 1.25 m'dir, yani 1 m 25 cm.
 - Onda bir, bir bütünün 10 eşit parçasından biridir: $\frac{1}{10} = 0.1$. Yüzde bir, 100 eşit parçadan biridir: $\frac{1}{100} = 0.01$.
 - Ondalık gösterim, ondalık nokta ile yazılan bir sayıdır. Noktadan sonraki ilk rakam onda birleri, ikinci rakam yüzde birleri verir.
 - Yüzlük karede bir sütun onda bir, bir hücre yüzde birdir.

@@ -76,7 +76,7 @@ Tabanın $n$ kenarı vardır ve her kenarda bir üçgen bulunur. Bu yüzden $n$ 
 :::
 
 ::: solution exr:nets-tank
-Taban $2 \times 1.5 = 3\ \text{m}^2$'dir. İki uzun yan yüz $2 \times 2 \times 1 = 4\ \text{m}^2$, iki kısa yan yüz $2 \times 1.5 \times 1 = 3\ \text{m}^2$'dir. Kapak olmadığı için Ben $3 + 4 + 3 = 10\ \text{m}^2$ boyar.
+Taban $2 \times 1.5 = 3\ \text{m}^2$'dir. İki uzun yan yüz $2 \times 2 \times 1 = 4\ \text{m}^2$, iki kısa yan yüz $2 \times 1.5 \times 1 = 3\ \text{m}^2$'dir. Kapak olmadığı için Eren $3 + 4 + 3 = 10\ \text{m}^2$ boyar.
 :::
 
 ::: solution exr:nets-l-cubes

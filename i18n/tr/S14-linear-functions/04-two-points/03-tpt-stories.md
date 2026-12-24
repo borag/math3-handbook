@@ -83,7 +83,7 @@ Bir ağaç 1 yıl sonra 3 m, 2 yıl sonra 5 m ve 4 yıl sonra 11 m boyundadır. 
 :::
 
 ::: pitfall pit:tpt-first-value (İlk değer başlangıç değeri değildir)
-Lan bisiklet tablosunu okuyor ve şöyle diyor: “Sabit ücret 9, çünkü ilk fiyat 9.” Ama 9, 0 saatin değil 1 saatin fiyatıdır. Sabit ücret $y$-kesişimidir, yani $x = 0$ iken değerdir ve burada 5'tir. Bir tablonun ilk sütunu çoğu zaman 0 için olan sütun değildir. $b$'yi denklemden bulun ya da tabloda bir adım geriye gidin: bir saat az, 4 eksik demektir.
+Canan bisiklet tablosunu okuyor ve şöyle diyor: “Sabit ücret 9, çünkü ilk fiyat 9.” Ama 9, 0 saatin değil 1 saatin fiyatıdır. Sabit ücret $y$-kesişimidir, yani $x = 0$ iken değerdir ve burada 5'tir. Bir tablonun ilk sütunu çoğu zaman 0 için olan sütun değildir. $b$'yi denklemden bulun ya da tabloda bir adım geriye gidin: bir saat az, 4 eksik demektir.
 :::
 
 ::: check chk:tpt-stories

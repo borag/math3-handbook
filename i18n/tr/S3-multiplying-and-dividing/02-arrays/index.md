@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sınıf, bir gösteri için sandalyeleri diziyor. Lan sandalyeleri satırlara koyuyor: @fig:arr-opening içindeki gibi 3 satır var ve her satırda 5 sandalye var. Ben soruyor: “Kaç sandalye var?” Lan sandalyeleri tek tek saymıyor. Satırlara bakıyor. “Her satır 5'lik bir grup. 3 satır var. O hâlde 5, 10, 15 sayarım.”
+Sınıf, bir gösteri için sandalyeleri diziyor. Canan sandalyeleri satırlara koyuyor: @fig:arr-opening içindeki gibi 3 satır var ve her satırda 5 sandalye var. Eren soruyor: “Kaç sandalye var?” Canan sandalyeleri tek tek saymıyor. Satırlara bakıyor. “Her satır 5'lik bir grup. 3 satır var. O hâlde 5, 10, 15 sayarım.”
 
 ::: figure fig:arr-opening {fig=s3-arr-opening width=0.8}
 Gösteri için sandalyeler: 5'er sandalyelik 3 satır.

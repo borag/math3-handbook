@@ -32,7 +32,7 @@ Her ölçüyü çevirin. (a) 6 kg'ı grama. (b) 9000 mL'yi litreye. (c) 40 km'yi
 
 ## Bir ölçüde iki birim
 
-Her uzaklık tam kilometre olmaz. Ben'in evinden göle yürüyüş 2 km 350 m'dir. Bunu, S2'de 1 m 50 cm yazdığınız gibi iki birimle 2 km 350 m diye yazarız. Kaç metre eder? @fig:kgl-mixed içindeki resme bakın.
+Her uzaklık tam kilometre olmaz. Eren'in evinden göle yürüyüş 2 km 350 m'dir. Bunu, S2'de 1 m 50 cm yazdığınız gibi iki birimle 2 km 350 m diye yazarız. Kaç metre eder? @fig:kgl-mixed içindeki resme bakın.
 
 ::: figure fig:kgl-mixed {fig=s4-kgl-mixed width=1}
 2 km 350 m için iki resim. (a) 1000 m, 1000 m ve 350 m'lik parçalara ayrılmış 2350 m'lik bir şerit. (b) 2350 sayısının rakamları bir basamak tablosunda: binler basamağındaki rakam kilometreleri, son üç rakam metreleri sayar.
@@ -57,7 +57,7 @@ $5260$ m'yi alın. Binler basamağındaki rakamı 5'tir, yani içinde 5 bin vard
 :::
 
 ::: pitfall pit:kgl-three-places (Küçük birim üç basamak ister)
-Ben 2 km 35 m'yi 235 m diye yazıyor. Ama 235 m, 1 km'den azdır. 2 km, 2000 m'dir, yani 2 km 35 m, $2000 + 35 = 2035$ m'dir. Tabloda 35 m üç basamağı doldurmalıdır, 035; yani yüzler basamağında bir 0 vardır. Cevabı kontrol edin: 2 km içeren bir ölçünün binler basamağında 2 olmalıdır.
+Eren 2 km 35 m'yi 235 m diye yazıyor. Ama 235 m, 1 km'den azdır. 2 km, 2000 m'dir, yani 2 km 35 m, $2000 + 35 = 2035$ m'dir. Tabloda 35 m üç basamağı doldurmalıdır, 035; yani yüzler basamağında bir 0 vardır. Cevabı kontrol edin: 2 km içeren bir ölçünün binler basamağında 2 olmalıdır.
 :::
 
 ## Hangisi daha fazla?

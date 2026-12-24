@@ -32,9 +32,9 @@ Kesirler (S5) kitabında bir kesri üç resimde görmeyi öğrendiniz. Bu kitap 
 
 Ondalık gösterimli ve yüzdeli hikâyeler için S5'teki şerit modelini de yeniden kullanırsınız.
 
-## Lan, Ben ve Kim ile tanışın
+## Canan, Eren ve Kim ile tanışın
 
-Lan, Ben ve Kim üç arkadaştır. Onlarla S5'te tanıştınız ve bu kitabın hemen her bölümünde yeniden karşılaşırsınız. Bitkileri ölçerler, yarışlarda süre tutarlar, alışverişe giderler ve oyunlarda puan tutarlar. Her zaman doğru cevabı bulamazlar. Biri bir hata yaptığında hatayı arayın. Neyin yanlış gittiğini söyleyin ve nasıl düzeltileceğini söyleyin. Bu kitaptaki pek çok hata gerçek öğrencilerin yaptığı hatalardır, bu yüzden onları tanımak işinize yarar.
+Canan, Eren ve Kim üç arkadaştır. Onlarla S5'te tanıştınız ve bu kitabın hemen her bölümünde yeniden karşılaşırsınız. Bitkileri ölçerler, yarışlarda süre tutarlar, alışverişe giderler ve oyunlarda puan tutarlar. Her zaman doğru cevabı bulamazlar. Biri bir hata yaptığında hatayı arayın. Neyin yanlış gittiğini söyleyin ve nasıl düzeltileceğini söyleyin. Bu kitaptaki pek çok hata gerçek öğrencilerin yaptığı hatalardır, bu yüzden onları tanımak işinize yarar.
 
 ## Elinizin altında bulunması gerekenler
 

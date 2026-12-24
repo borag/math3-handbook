@@ -10,13 +10,13 @@ reviewed_by: ""
 
 ## 6'şar sıçramalar
 
-Ben sayı doğrusunda 0'dan başlar ve 6'şar sıçrar. Vardığı yerleri @fig:s4-fmul-hops içindeki resimde görebilirsiniz.
+Eren sayı doğrusunda 0'dan başlar ve 6'şar sıçrar. Vardığı yerleri @fig:s4-fmul-hops içindeki resimde görebilirsiniz.
 
 ::: figure fig:s4-fmul-hops {fig=s4-fmul-hops width=0.9}
 0'dan başlayan 6'şar sıçramalar. 6, 12, 18, 24, 30 ve 36'ya varırlar.
 :::
 
-Ben $1 \times 6 = 6$, $2 \times 6 = 12$, $3 \times 6 = 18$, $4 \times 6 = 24$ ve $5 \times 6 = 30$ sayılarına varır. Bu sayılar 6'nın **kat**larıdır. 6'nın katı, 6'nın bir doğal sayıyla çarpımıdır. 6'nın ilk beş katı 6, 12, 18, 24 ve 30'dur. Liste burada durmaz: Ben her zaman bir sıçrama daha yapabilir.
+Eren $1 \times 6 = 6$, $2 \times 6 = 12$, $3 \times 6 = 18$, $4 \times 6 = 24$ ve $5 \times 6 = 30$ sayılarına varır. Bu sayılar 6'nın **kat**larıdır. 6'nın katı, 6'nın bir doğal sayıyla çarpımıdır. 6'nın ilk beş katı 6, 12, 18, 24 ve 30'dur. Liste burada durmaz: Eren her zaman bir sıçrama daha yapabilir.
 
 2'nin katları 2, 4, 6, 8, 10 ve böyle devam eder. Bunları çift sayılar olarak tanıyorsunuz. 10'un katları 10, 20, 30, 40 ve böyle devam eder.
 
@@ -38,7 +38,7 @@ Ben $1 \times 6 = 6$, $2 \times 6 = 12$, $3 \times 6 = 18$, $4 \times 6 = 24$ ve
 
 ## İki kat birlikte
 
-Kim'in 12, Lan'ın 18 çıkartması var. İki sayı da 6'nın katıdır. İkisinin birlikte 30 çıkartması var ve 30 da 6'nın katıdır. Bu her zaman böyledir.
+Kim'in 12, Canan'ın 18 çıkartması var. İki sayı da 6'nın katıdır. İkisinin birlikte 30 çıkartması var ve 30 da 6'nın katıdır. Bu her zaman böyledir.
 
 ::: proposition prop:fmul-add-multiples (İki katı toplamak)
 Bir sayının iki katını toplarsanız toplam da o sayının katıdır.
@@ -53,11 +53,11 @@ Bir sayının iki katını toplarsanız toplam da o sayının katıdır.
 :::
 
 ::: pitfall pit:fmul-smaller (Katlar daha küçük değildir)
-Ben, $6 \div 3 = 2$ olduğu için 2 ve 3'ün 6'nın katı olduğunu söylüyor. Oysa 6'nın katları, 6'şar sıçramaların vardığı sayılardır: 6, 12, 18 ve böyle devam eder. 6'nın hiçbir katı 6'dan küçük değildir. 6'nın en küçük katı 6'nın kendisidir, çünkü $1 \times 6 = 6$.
+Eren, $6 \div 3 = 2$ olduğu için 2 ve 3'ün 6'nın katı olduğunu söylüyor. Oysa 6'nın katları, 6'şar sıçramaların vardığı sayılardır: 6, 12, 18 ve böyle devam eder. 6'nın hiçbir katı 6'dan küçük değildir. 6'nın en küçük katı 6'nın kendisidir, çünkü $1 \times 6 = 6$.
 :::
 
 ::: check chk:fmul-multiples
 1. 7'nin ilk beş katını yazın.
 2. 45, 5'in katı mı? 6'nın katı mı?
-3. Kim'in 24, Lan'ın 16 kartı var. İki sayı da 8'in katıdır. Toplamadan, toplamlarının 8'in katı olup olmadığını söyleyin.
+3. Kim'in 24, Canan'ın 16 kartı var. İki sayı da 8'in katıdır. Toplamadan, toplamlarının 8'in katı olup olmadığını söyleyin.
 :::

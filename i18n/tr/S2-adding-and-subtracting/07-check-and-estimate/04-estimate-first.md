@@ -33,7 +33,7 @@ Bir sınıfın 500 çıkartması var. Bir oyun için 238, başka bir oyun için 
 :::
 
 ::: pitfall pit:est-not-answer (Tahmin cevap değildir)
-Ben'den $468 + 357$ toplamını bulması isteniyor ve Ben 830 yazıyor. Ama 830 bir tahmindir. Soru toplamı istiyor ve toplam 825'tir. Tahmini cevabınızı kontrol etmek için kullanın, cevabın yerine değil. Tahmin verirken “yaklaşık” deyin: “yaklaşık 830”.
+Eren'den $468 + 357$ toplamını bulması isteniyor ve Eren 830 yazıyor. Ama 830 bir tahmindir. Soru toplamı istiyor ve toplam 825'tir. Tahmini cevabınızı kontrol etmek için kullanın, cevabın yerine değil. Tahmin verirken “yaklaşık” deyin: “yaklaşık 830”.
 :::
 
 ::: check chk:est-first

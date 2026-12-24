@@ -81,7 +81,7 @@ Hayır. Farklar 2, 4 ve 8'dir, yani eşit değildir. Her sayı kendinden önceki
 :::
 
 ::: solution exr:nxt-week-20
-Lan: 8, 11, 14, 17, 20, 23, 26, 29, 32, 35, 38, 41, 44, 47, 50 ve böyle devam eder. Ben: 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46, 48, 50 ve böyle devam eder. 15. haftada ikisinin de 50 madenî parası olur. Ondan sonra Lan'ın madenî parası daha çoktur, çünkü onun sıçraması daha büyüktür.
+Canan: 8, 11, 14, 17, 20, 23, 26, 29, 32, 35, 38, 41, 44, 47, 50 ve böyle devam eder. Eren: 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46, 48, 50 ve böyle devam eder. 15. haftada ikisinin de 50 madenî parası olur. Ondan sonra Canan'ın madenî parası daha çoktur, çünkü onun sıçraması daha büyüktür.
 :::
 
 ::: solution exr:nxt-calendar-cross
@@ -97,5 +97,5 @@ Birçok cevap olabilir. 5 öğelik bir tekrar eden birim için $100 \div 5 = 20$
 :::
 
 ::: solution exr:nxt-more-than-one
-Ben'in kuralı: 1'den başlayın ve her seferinde iki katına çıkarın, yani 1, 2, 4, 8. Kim'in kuralı: 1'den başlayın ve önce 1, sonra 2, sonra 3 ekleyin, yani 1, 2, 4, 7. İki kural da 1, 2, 4'e uyar. Üç sayı kuralı belirlemez, bu yüzden bir liste yazan kişi kuralını da söylemelidir.
+Eren'in kuralı: 1'den başlayın ve her seferinde iki katına çıkarın, yani 1, 2, 4, 8. Kim'in kuralı: 1'den başlayın ve önce 1, sonra 2, sonra 3 ekleyin, yani 1, 2, 4, 7. İki kural da 1, 2, 4'e uyar. Üç sayı kuralı belirlemez, bu yüzden bir liste yazan kişi kuralını da söylemelidir.
 :::

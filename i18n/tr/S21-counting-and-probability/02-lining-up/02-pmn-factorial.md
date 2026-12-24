@@ -53,11 +53,11 @@ Aynı biçimde, her $n \ge 0$ doğal sayısı için $\frac{(n + 1)!}{n!} = n + 1
 ## Bir arada kalan nesneler
 
 ::: example ex:pmn-together (Yan yana oturan iki arkadaş)
-Altı arkadaş, 6 sandalyelik bir sıraya oturuyor. Ana ile Ben yan yana oturmak istiyor. Arkadaşlar kaç farklı sırayla oturabilir?
+Altı arkadaş, 6 sandalyelik bir sıraya oturuyor. Ana ile Eren yan yana oturmak istiyor. Arkadaşlar kaç farklı sırayla oturabilir?
 
-Ana ile Ben'i tek bir blok olarak bağlayın. O zaman sıralanacak 5 birim vardır: blok ve diğer 4 arkadaş. Bunların $5! = 120$ sıralaması vardır. Bu sıralamaların her biri için blok “Ana, Ben” ya da “Ben, Ana” olabilir. Böylece Ana'nın Ben'in yanında olduğu $2 \cdot 120 = 240$ sıralama vardır.
+Ana ile Eren'i tek bir blok olarak bağlayın. O zaman sıralanacak 5 birim vardır: blok ve diğer 4 arkadaş. Bunların $5! = 120$ sıralaması vardır. Bu sıralamaların her biri için blok “Ana, Eren” ya da “Eren, Ana” olabilir. Böylece Ana'nın Eren'in yanında olduğu $2 \cdot 120 = 240$ sıralama vardır.
 
-Bütün sıralamaların sayısı $6! = 720$'dir. Yani $720 - 240 = 480$ sıralamada Ana ile Ben yan yana oturmaz.
+Bütün sıralamaların sayısı $6! = 720$'dir. Yani $720 - 240 = 480$ sıralamada Ana ile Eren yan yana oturmaz.
 :::
 
 ::: pitfall pit:pmn-factorial-algebra (Faktöriyeller çarpımların kurallarına uymaz)

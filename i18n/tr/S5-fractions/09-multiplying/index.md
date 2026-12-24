@@ -6,15 +6,15 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim'in annesi bir kek yapar. Öğle yemeğinden sonra kekin $\frac{3}{4}$'ü kalır. Ben, kalan kekin $\frac{1}{2}$'ini yer. Kim sorar: “Ben bütün kekin kaçta kaçını yedi?” @fig:mul-opening içindeki resme bakın.
+Kim'in annesi bir kek yapar. Öğle yemeğinden sonra kekin $\frac{3}{4}$'ü kalır. Eren, kalan kekin $\frac{1}{2}$'ini yer. Kim sorar: “Eren bütün kekin kaçta kaçını yedi?” @fig:mul-opening içindeki resme bakın.
 
 ::: figure fig:mul-opening {fig=s5-mul-opening width=0.7}
-Kek 4 eşit sütuna kesilmiştir. Boyalı 3 sütun, kalan $\frac{3}{4}$'tür. Ortadan geçen bir kesik onları ikiye böler ve taralı üst yarı Ben'in parçasıdır.
+Kek 4 eşit sütuna kesilmiştir. Boyalı 3 sütun, kalan $\frac{3}{4}$'tür. Ortadan geçen bir kesik onları ikiye böler ve taralı üst yarı Eren'in parçasıdır.
 :::
 
-Kek 4 eşit sütuna kesilmiştir ve bunlardan 3'ü kalmıştır. Ben bu 3 sütunun yarısını yer, bu yüzden Kim keki ortadan keser. Şimdi kekte $4 \times 2 = 8$ eşit parça vardır. Ben bunlardan 3'ünü yer. Yani Ben bütün kekin $\frac{3}{8}$'ünü yemiştir.
+Kek 4 eşit sütuna kesilmiştir ve bunlardan 3'ü kalmıştır. Eren bu 3 sütunun yarısını yer, bu yüzden Kim keki ortadan keser. Şimdi kekte $4 \times 2 = 8$ eşit parça vardır. Eren bunlardan 3'ünü yer. Yani Eren bütün kekin $\frac{3}{8}$'ünü yemiştir.
 
-Ben bir parçanın parçasını yedi: $\frac{3}{4}$'ün $\frac{1}{2}$'ini. Bölüm 8'de bir doğal sayının kesir kadarını bulmuştunuz. Bu bölümde bir kesrin kesir kadarını bulacaksınız. Bunun bir çarpma olduğunu göreceksiniz: $\frac{1}{2} \times \frac{3}{4} = \frac{3}{8}$.
+Eren bir parçanın parçasını yedi: $\frac{3}{4}$'ün $\frac{1}{2}$'ini. Bölüm 8'de bir doğal sayının kesir kadarını bulmuştunuz. Bu bölümde bir kesrin kesir kadarını bulacaksınız. Bunun bir çarpma olduğunu göreceksiniz: $\frac{1}{2} \times \frac{3}{4} = \frac{3}{8}$.
 
 ## Hedefler
 

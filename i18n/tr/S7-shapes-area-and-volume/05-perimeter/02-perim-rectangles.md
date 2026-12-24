@@ -37,7 +37,7 @@ Bir doğum günü kartı 15 cm uzunluğunda ve 10 cm genişliğindedir. Çevre u
 :::
 
 ::: pitfall pit:perim-no-brackets (İki kenarın da iki katını alın)
-Ben, 8 cm'ye 5 cm olan dikdörtgenin çevre uzunluğunu bulmak istiyor. $2 \times 8 + 5 = 21$ cm yazıyor. Uzunluğun iki katını aldı ama genişliğin iki katını almadı, bu yüzden 5 cm'lik bir kenar eksik kaldı. Toplamın etrafına parantez koyun: $2 \times (8 + 5) = 26$ cm.
+Eren, 8 cm'ye 5 cm olan dikdörtgenin çevre uzunluğunu bulmak istiyor. $2 \times 8 + 5 = 21$ cm yazıyor. Uzunluğun iki katını aldı ama genişliğin iki katını almadı, bu yüzden 5 cm'lik bir kenar eksik kaldı. Toplamın etrafına parantez koyun: $2 \times (8 + 5) = 26$ cm.
 :::
 
 ## Kareler ve kenarları eşit öbür şekiller

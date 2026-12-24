@@ -89,7 +89,7 @@ Cumartesi günü: Seaside 24 °C, Hilltown 17 °C idi, bu yüzden fark $24 - 17 
 :::
 
 ::: solution exr:lgraph-walk
-Noktalar şunlardır: 0. dakikada 0 m, 10. dakikada 600 m, 15. dakikada 600 m ve 25. dakikada 0 m. 0'dan 600 m'ye 100 m'lik adımlarla bir ölçek uyar. Çizgi 10 dakika boyunca yükselir, Lan dükkândayken 10 ile 15. dakikalar arasında yataydır ve son 10 dakikada 0'a iner. Yalnızca 10 ile 15. dakikalar arasındaki parça yataydır.
+Noktalar şunlardır: 0. dakikada 0 m, 10. dakikada 600 m, 15. dakikada 600 m ve 25. dakikada 0 m. 0'dan 600 m'ye 100 m'lik adımlarla bir ölçek uyar. Çizgi 10 dakika boyunca yükselir, Canan dükkândayken 10 ile 15. dakikalar arasında yataydır ve son 10 dakikada 0'a iner. Yalnızca 10 ile 15. dakikalar arasındaki parça yataydır.
 :::
 
 ::: hint exr:lgraph-puppy-between

@@ -39,13 +39,13 @@ z puanı listedeki bir konumdur ve birim değişimi bir değeri kendi listesi i�
 
 İki listeden alınan iki değerin birimleri ya da yayılımları farklı olabilir. z puanları aynı ölçektedir, bu yüzden onları karşılaştırabiliriz.
 
-::: example ex:zsc-lan (Lan'ın iki sınavı)
-@fig:zsc-opening içinde matematik sınavının ortalaması 60, standart sapması 10, İngilizce sınavının ortalaması 72, standart sapması 4'tür. Lan matematikten 70, İngilizceden 80 aldı.
+::: example ex:zsc-lan (Canan'ın iki sınavı)
+@fig:zsc-opening içinde matematik sınavının ortalaması 60, standart sapması 10, İngilizce sınavının ortalaması 72, standart sapması 4'tür. Canan matematikten 70, İngilizceden 80 aldı.
 
-z puanları matematikte $\frac{70 - 60}{10} = 1$, İngilizcede $\frac{80 - 72}{4} = 2$ olur. Sınıfla karşılaştırınca Lan İngilizcede daha başarılıdır. Ortalamanın üstündeki ham fark daha küçüktü, 10 puana karşılık 8 puan, ama İngilizce puanları birbirine çok daha yakındı.
+z puanları matematikte $\frac{70 - 60}{10} = 1$, İngilizcede $\frac{80 - 72}{4} = 2$ olur. Sınıfla karşılaştırınca Canan İngilizcede daha başarılıdır. Ortalamanın üstündeki ham fark daha küçüktü, 10 puana karşılık 8 puan, ama İngilizce puanları birbirine çok daha yakındı.
 :::
 
-Bazı sınavlar her sonucu, ortalaması ve standart sapması sabit olan yeni bir ölçekte bildirir. Sık yapılan bir seçim ortalama 50 ve standart sapma 10'dur; bildirilen puan da $50 + 10z$ olur. @prop:zsc-change gereğince yeni listenin ortalaması 50, standart sapması 10 olur ve her z puanı aynı kalır. Bu ölçekte Lan'ın matematik puanı $50 + 10 \cdot 1 = 60$, İngilizce puanı $50 + 10 \cdot 2 = 70$ olur. Böyle bir ölçekteki puanlar doğrudan karşılaştırılır, çünkü bunlar yeni bir birimde z puanlarıdır.
+Bazı sınavlar her sonucu, ortalaması ve standart sapması sabit olan yeni bir ölçekte bildirir. Sık yapılan bir seçim ortalama 50 ve standart sapma 10'dur; bildirilen puan da $50 + 10z$ olur. @prop:zsc-change gereğince yeni listenin ortalaması 50, standart sapması 10 olur ve her z puanı aynı kalır. Bu ölçekte Canan'ın matematik puanı $50 + 10 \cdot 1 = 60$, İngilizce puanı $50 + 10 \cdot 2 = 70$ olur. Böyle bir ölçekteki puanlar doğrudan karşılaştırılır, çünkü bunlar yeni bir birimde z puanlarıdır.
 
 ::: pitfall pit:zsc-direction (Hangi yön daha iyi?)
 Bir yarışta kısa süre iyidir. 100 metrede z puanı $-2$ olan bir koşucu hızlıdır, uzun atlamada z puanı $2$ olan bir atlayıcı uzağa atlar. Karşılaştırmadan önce listeleri “daha iyi” aynı yöne baksın diye çevirin ya da z puanlarının büyüklüklerini dikkatle karşılaştırın.

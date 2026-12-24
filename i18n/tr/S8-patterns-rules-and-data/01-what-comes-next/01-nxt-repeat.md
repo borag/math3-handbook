@@ -15,7 +15,7 @@ Aynı 12 boncuk, 4 tekrar eden birime ayrılmış. Her birimde aynı sırayla 2 
 Her birim aynıdır. Tekrar eden birimi bildiğinizde örüntüyü istediğiniz kadar uzatabilirsiniz: birimi tekrar tekrar arka arkaya koyun.
 
 ::: example ex:nxt-claps (Seslerden bir örüntü)
-Ben el çırpıp ayağını yere vurarak bir örüntü yapıyor: alkış, alkış, ayak, alkış, alkış, ayak, alkış, alkış, ayak. Tekrar eden birim “alkış, alkış, ayak”tır. Bu birimde 3 ses var. Üçüncü ayak sesinden sonra bir alkış gelir, çünkü yeni bir birim başlar.
+Eren el çırpıp ayağını yere vurarak bir örüntü yapıyor: alkış, alkış, ayak, alkış, alkış, ayak, alkış, alkış, ayak. Tekrar eden birim “alkış, alkış, ayak”tır. Bu birimde 3 ses var. Üçüncü ayak sesinden sonra bir alkış gelir, çünkü yeni bir birim başlar.
 :::
 
 ::: example ex:nxt-week (Günlerden bir örüntü)
@@ -23,13 +23,13 @@ Haftanın günleri tekrarlayan bir örüntü oluşturur: pazartesi, salı, çar�
 :::
 
 ::: example ex:nxt-not-repeat (Tekrarlamayan bir örüntü)
-Lan karoları diziyor: 1 beyaz, 1 mor, 1 beyaz, 2 mor, 1 beyaz, 3 mor. Hiçbir parça aynı biçimde yeniden gelmiyor, çünkü mor grup her seferinde büyüyor. Bu bir örüntüdür ama tekrarlayan bir örüntü değildir. Bölüm 2 büyüyen örüntüler hakkındadır.
+Canan karoları diziyor: 1 beyaz, 1 mor, 1 beyaz, 2 mor, 1 beyaz, 3 mor. Hiçbir parça aynı biçimde yeniden gelmiyor, çünkü mor grup her seferinde büyüyor. Bu bir örüntüdür ama tekrarlayan bir örüntü değildir. Bölüm 2 büyüyen örüntüler hakkındadır.
 :::
 
 Tekrar eden birimi bulmak için ilk öğeden başlayın. Örüntünün başının yeniden geldiği ilk yeri arayın ve bütün örüntünün aynı biçimde devam ettiğini kontrol edin.
 
 ::: pitfall pit:nxt-short-core (Çok kısa bir birim)
-Ben şu boncuklara bakıyor: mor, mor, beyaz, mor, mor, beyaz. “Tekrar eden birim mor, mor” diyor. Ama iki mor boncuktan sonra mor değil, beyaz bir boncuk geliyor. Tekrar eden birim, tekrarlanan parçanın tamamı olmalıdır: mor, mor, beyaz.
+Eren şu boncuklara bakıyor: mor, mor, beyaz, mor, mor, beyaz. “Tekrar eden birim mor, mor” diyor. Ama iki mor boncuktan sonra mor değil, beyaz bir boncuk geliyor. Tekrar eden birim, tekrarlanan parçanın tamamı olmalıdır: mor, mor, beyaz.
 :::
 
 ::: check chk:nxt-repeat

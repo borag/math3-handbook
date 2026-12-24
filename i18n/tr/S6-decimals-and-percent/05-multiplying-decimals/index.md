@@ -6,15 +6,15 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan ile Ben, okul bahçesinin köşesine küçük bir tarh yapıyor. Tarh 0.6 m uzunluğunda ve 0.4 m genişliğinde. Tarh için toprak almak istiyorlar, bu yüzden alanını bilmeleri gerekiyor. @fig:dmul-opening, tarhı 1 m'ye 1 m'lik bir karenin içinde gösteriyor.
+Canan ile Eren, okul bahçesinin köşesine küçük bir tarh yapıyor. Tarh 0.6 m uzunluğunda ve 0.4 m genişliğinde. Tarh için toprak almak istiyorlar, bu yüzden alanını bilmeleri gerekiyor. @fig:dmul-opening, tarhı 1 m'ye 1 m'lik bir karenin içinde gösteriyor.
 
 ::: figure fig:dmul-opening {fig=s6-dmul-opening width=0.45}
 100 küçük kareye bölünmüş, 1 m'ye 1 m'lik bir kare. Köşedeki boyalı tarh 0.6 m uzunluğunda ve 0.4 m genişliğindedir.
 :::
 
-Ben iki uzunluğu çarpıyor. “$6 \times 4 = 24$” diyor, “yani alan 2.4 metrekare.” Lan resme bakıyor. “Bu doğru olamaz. Tarh, 1 m'ye 1 m'lik karenin içinde kalıyor ve o karenin alanı 1 metrekare. Demek ki tarhın alanı 1 metrekareden az.”
+Eren iki uzunluğu çarpıyor. “$6 \times 4 = 24$” diyor, “yani alan 2.4 metrekare.” Canan resme bakıyor. “Bu doğru olamaz. Tarh, 1 m'ye 1 m'lik karenin içinde kalıyor ve o karenin alanı 1 metrekare. Demek ki tarhın alanı 1 metrekareden az.”
 
-Lan tarhtaki küçük kareleri sayıyor: 4'er küçük karelik 6 sütun, yani 24 küçük kare. Her küçük kare, büyük karenin yüzde biridir. Bu yüzden alan bir metrekarenin 24 yüzde biri, yani $0.24\ \text{m}^2$ olur. Ben'in rakamları doğruydu ama noktayı yanlış yere koydu. Bu bölümde ondalık gösterimleri çarparken noktanın nereye gittiğini ve nedenini öğreneceksiniz.
+Canan tarhtaki küçük kareleri sayıyor: 4'er küçük karelik 6 sütun, yani 24 küçük kare. Her küçük kare, büyük karenin yüzde biridir. Bu yüzden alan bir metrekarenin 24 yüzde biri, yani $0.24\ \text{m}^2$ olur. Eren'in rakamları doğruydu ama noktayı yanlış yere koydu. Bu bölümde ondalık gösterimleri çarparken noktanın nereye gittiğini ve nedenini öğreneceksiniz.
 
 ## Hedefler
 

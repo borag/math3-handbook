@@ -77,5 +77,5 @@ Bir saat 60 dakikadır. Bir saatin dörtte biri, saatin 4 eşit parçasından bi
 ::: check chk:more-parts
 1. $\frac{4}{7}$ kesrinde hangi sayı paydır, hangisi paydadır?
 2. “Dokuzda beş” kesrini rakamlarla yazın.
-3. Bir pizzanın 8 eşit dilimi var. Ben 3 dilim yiyor. Pizzanın ne kadarı kaldı?
+3. Bir pizzanın 8 eşit dilimi var. Eren 3 dilim yiyor. Pizzanın ne kadarı kaldı?
 :::

@@ -107,11 +107,11 @@ Yükseklikler deniz seviyesinden ölçülür ve deniz seviyesinin altındaki der
 :::
 
 ::: exercise exr:isb-account {level=2}
-Lan birikimlerinin kaydını tutuyor. Borç, negatif bir bakiyedir.
+Canan birikimlerinin kaydını tutuyor. Borç, negatif bir bakiyedir.
 
 1. Bakiyesi $-40$'tan $-15$'e değişiyor. Değişimi bulun. Para mı biriktirdi, yoksa harcadı mı?
 2. Bakiyesi 30'dan $-20$'ye değişiyor. Değişimi bulun.
-3. Bakiyesi $-25$'tir. Erkek kardeşi, Lan'ın ona olan 10 birimlik borcunu geri ödemesine gerek olmadığını söylüyor. Böylece bu borç siliniyor. Yeni bakiyeyi bir fark olarak yazın ve farkı bulun.
+3. Bakiyesi $-25$'tir. Erkek kardeşi, Canan'ın ona olan 10 birimlik borcunu geri ödemesine gerek olmadığını söylüyor. Böylece bu borç siliniyor. Yeni bakiyeyi bir fark olarak yazın ve farkı bulun.
 :::
 
 ::: exercise exr:isb-errors {level=2}

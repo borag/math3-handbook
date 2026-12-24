@@ -54,7 +54,7 @@ reviewed_by: ""
 
 ::: solution exr:sel-seatings
 1. $6! = 720$.
-2. Ana ile Ben'i tek bir blok olarak birleştirin. 5 blok bir sırada $5! = 120$ yolla dizilir, bloktaki ikisi 2 sırayla oturur, toplam 240 yol.
+2. Ana ile Eren'i tek bir blok olarak birleştirin. 5 blok bir sırada $5! = 120$ yolla dizilir, bloktaki ikisi 2 sırayla oturur, toplam 240 yol.
 3. @prop:sel-round-table gereğince $5! = 120$.
 :::
 

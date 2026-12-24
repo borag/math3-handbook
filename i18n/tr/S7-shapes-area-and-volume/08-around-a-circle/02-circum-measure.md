@@ -32,7 +32,7 @@ Genişliği 2.5 cm olan bir madenî para cetvel boyunca bir tur yuvarlanır. İ�
 
 ## Yuvarlak nesneler tablosu
 
-Lan, Ben ve Kim beş yuvarlak nesneyi ölçüyor. Her birinin çapını cetvelle, merkezden geçecek biçimde bir yandan öbür yana ölçüyorlar. Çemberin uzunluğunu iple ya da yuvarlayarak ölçüyorlar. Sonra Lan'ın aklına bir fikir geliyor: “Her çemberin uzunluğunu kendi çapına bölelim.” Her cevabı 2 ondalık basamağa yuvarlıyorlar.
+Canan, Eren ve Kim beş yuvarlak nesneyi ölçüyor. Her birinin çapını cetvelle, merkezden geçecek biçimde bir yandan öbür yana ölçüyorlar. Çemberin uzunluğunu iple ya da yuvarlayarak ölçüyorlar. Sonra Canan'ın aklına bir fikir geliyor: “Her çemberin uzunluğunu kendi çapına bölelim.” Her cevabı 2 ondalık basamağa yuvarlıyorlar.
 
 | Nesne | Çap $d$ | Çemberin uzunluğu $C$ | $C \div d$ |
 |:--|--:|--:|--:|
@@ -44,7 +44,7 @@ Lan, Ben ve Kim beş yuvarlak nesneyi ölçüyor. Her birinin çapını cetvelle
 
 Nesnelerin bazıları küçük, bazıları büyük; ama son sütun hepsinde hemen hemen aynı. “Çemberin uzunluğu her zaman yaklaşık 3 çap ediyor” diyor Kim.
 
-Ben, genişliği 8 cm olan bir fincanı da ölçmüştü. Etrafını 26 cm bulmuştu ve $26 \div 8 = 3.25$. “Benim fincanım farklı!” diyor. Ama ipi eğri durmuştu. İkinci seferde 25.1 cm buluyor ve $25.1 \div 8$ yaklaşık 3.14 ediyor. Ötekilerden çok farklı bir sayı çoğu zaman bir ölçme hatasından gelir.
+Eren, genişliği 8 cm olan bir fincanı da ölçmüştü. Etrafını 26 cm bulmuştu ve $26 \div 8 = 3.25$. “Benim fincanım farklı!” diyor. Ama ipi eğri durmuştu. İkinci seferde 25.1 cm buluyor ve $25.1 \div 8$ yaklaşık 3.14 ediyor. Ötekilerden çok farklı bir sayı çoğu zaman bir ölçme hatasından gelir.
 
 @fig:circum-three-diameters içindeki resme bakın. Çemberi kesip düzleştirirseniz üzerine üç çap sığar.
 

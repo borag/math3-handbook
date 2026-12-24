@@ -36,7 +36,7 @@ Kim, çevre uzunluğu 30 cm ve uzunluğu 9 cm olan bir dikdörtgenin genişliği
 
 ## Yirmi santimetrelik çit
 
-Ben'in 20 cm uzunluğunda bir ipi var. İpi kareli kâğıda çizgiler boyunca bir dikdörtgen olarak koyuyor ve kenarlar tam santimetredir. Hangi dikdörtgenleri yapabilir? @prop:perim-half uyarınca uzunlukla genişliğin toplamı $20 \div 2 = 10$ cm'dir. Yani kenarlar, toplamı 10 olan iki doğal sayıdır. @fig:perim-same-twenty hepsini gösteriyor.
+Eren'in 20 cm uzunluğunda bir ipi var. İpi kareli kâğıda çizgiler boyunca bir dikdörtgen olarak koyuyor ve kenarlar tam santimetredir. Hangi dikdörtgenleri yapabilir? @prop:perim-half uyarınca uzunlukla genişliğin toplamı $20 \div 2 = 10$ cm'dir. Yani kenarlar, toplamı 10 olan iki doğal sayıdır. @fig:perim-same-twenty hepsini gösteriyor.
 
 ::: figure fig:perim-same-twenty {fig=s7-perim-same-twenty width=0.62}
 Kareli kâğıtta kenarları tam santimetre olan ve çevre uzunluğu 20 cm olan beş dikdörtgen: 9'a 1, 8'e 2, 7'ye 3, 6'ya 4 ve 5'e 5. Her dikdörtgenin içindeki sayı, karelerini sayar.
@@ -61,7 +61,7 @@ Her dikdörtgenin içinde 12 kare var. Çevre uzunlukları $2 \times (12 + 1) = 
 Demek ki çevre uzunluğu ile alan iki ayrı ölçüdür ve biri öbürünü söylemez.
 
 ::: pitfall pit:perim-not-area (Daha uzun çit, daha çok toprak mı?)
-Ben'in seçebileceği iki bahçe var. Birincisinin çiti 26 m, ikincisinin çiti 14 m. “Birincisi daha büyük,” diyor, “çünkü çiti daha uzun.” Ama santimetre yerine metre alarak @fig:perim-same-area içindeki resme bakın: iki bahçe de 1 m'lik aynı 12 kareyi alabilir. Çitleri değil, içerideki kareleri karşılaştırın. İnsanlar bu hatayı iki bin yıl önce de yaptı, bölümün sonundaki notlar bunu anlatır.
+Eren'in seçebileceği iki bahçe var. Birincisinin çiti 26 m, ikincisinin çiti 14 m. “Birincisi daha büyük,” diyor, “çünkü çiti daha uzun.” Ama santimetre yerine metre alarak @fig:perim-same-area içindeki resme bakın: iki bahçe de 1 m'lik aynı 12 kareyi alabilir. Çitleri değil, içerideki kareleri karşılaştırın. İnsanlar bu hatayı iki bin yıl önce de yaptı, bölümün sonundaki notlar bunu anlatır.
 :::
 
 ## Oyun: On iki çubuk

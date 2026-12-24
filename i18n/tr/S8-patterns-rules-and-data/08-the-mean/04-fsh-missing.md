@@ -17,7 +17,7 @@ Kim'in 6, 8 ve 5 puanları ve kayıp puan için kesik çizgili bir kule. Dört p
 Bunu, Bölüm 7'deki gibi bir kutulu denklem olarak yazabilirsiniz: $(6 + 8 + 5 + \square) \div 4 = 7$. Parantez, önce toplamanız gerektiğini söyler. “$\div 4$” adımını geri alın: $19 + \square = 28$. O zaman $\square = 9$.
 
 ::: example ex:fsh-next (Sıradaki sayı ne olmalı?)
-Ben'in 4 maç sonundaki aritmetik ortalaması 3 gol, yani toplam $4 \times 3 = 12$ golü var. 5 maç sonunda ortalamasının 4 gol olmasını istiyor. Bunun için toplam $5 \times 4 = 20$ gol gerekir. Bu yüzden 5. maçta $20 - 12 = 8$ gol atmalıdır.
+Eren'in 4 maç sonundaki aritmetik ortalaması 3 gol, yani toplam $4 \times 3 = 12$ golü var. 5 maç sonunda ortalamasının 4 gol olmasını istiyor. Bunun için toplam $5 \times 4 = 20$ gol gerekir. Bu yüzden 5. maçta $20 - 12 = 8$ gol atmalıdır.
 :::
 
 ::: example ex:fsh-add-one (Bir listeye sayı ekleyin)
@@ -25,7 +25,7 @@ Ben'in 4 maç sonundaki aritmetik ortalaması 3 gol, yani toplam $4 \times 3 = 1
 :::
 
 ::: pitfall pit:fsh-guess-missing (Eksik sayıyı aritmetik ortalamaya eşit almak)
-Ben, aritmetik ortalama 7 olduğu için Kim'in kayıp puanının 7 olması gerektiğini düşünüyor. Kontrol edin: $6 + 8 + 5 + 7 = 26$ ve $26 \div 4 = 6.5$, yani 7 değil. Eksik sayı diğerlerinin eksiğini tamamlamalıdır. Önce toplamı bulun.
+Eren, aritmetik ortalama 7 olduğu için Kim'in kayıp puanının 7 olması gerektiğini düşünüyor. Kontrol edin: $6 + 8 + 5 + 7 = 26$ ve $26 \div 4 = 6.5$, yani 7 değil. Eksik sayı diğerlerinin eksiğini tamamlamalıdır. Önce toplamı bulun.
 :::
 
 ::: check chk:fsh-missing

@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Okul şenliği bitti. Lan ve Ben, @fig:col-opening içindeki panoya bakıyor. Şenlik cumartesi günü 468 bilet, pazar günü de 357 bilet sattı. Toplam kaç bilet sattı?
+Okul şenliği bitti. Canan ve Eren, @fig:col-opening içindeki panoya bakıyor. Şenlik cumartesi günü 468 bilet, pazar günü de 357 bilet sattı. Toplam kaç bilet sattı?
 
 ::: figure fig:col-opening {fig=s2-col-opening width=0.75}
-Lan ve Ben, okul şenliğinin panosunu okuyor.
+Canan ve Eren, okul şenliğinin panosunu okuyor.
 :::
 
-Ben şöyle diyor: “Bunu zihnimden yapamam, çok büyük. Bloklara ihtiyacım var.” Lan şöyle diyor: “Bloklara ihtiyacımız yok. Sayıları alt alta yazabiliriz ve her basamağı sırayla toplayabiliriz.” Bu bölümde bunu 1000'e kadar her toplama ve her çıkarma için yapmayı öğreneceksiniz. Üstteki sayıda sıfır olduğunda ne yapacağınızı ve her işlem için iyi bir yolu nasıl seçeceğinizi de öğreneceksiniz.
+Eren şöyle diyor: “Bunu zihnimden yapamam, çok büyük. Bloklara ihtiyacım var.” Canan şöyle diyor: “Bloklara ihtiyacımız yok. Sayıları alt alta yazabiliriz ve her basamağı sırayla toplayabiliriz.” Bu bölümde bunu 1000'e kadar her toplama ve her çıkarma için yapmayı öğreneceksiniz. Üstteki sayıda sıfır olduğunda ne yapacağınızı ve her işlem için iyi bir yolu nasıl seçeceğinizi de öğreneceksiniz.
 
 ## Hedefler
 

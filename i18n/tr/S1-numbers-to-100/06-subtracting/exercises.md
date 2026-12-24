@@ -47,11 +47,11 @@ Her biri için geriye doğru mu yoksa ileriye doğru mu sayacağınızı söyley
 :::
 
 ::: exercise exr:story-balloons {level=2}
-Ben'in 7 balonu var. İki balon patlıyor. Hikâye için bir matematik cümlesi yazın ve cevabı bir cümleyle söyleyin.
+Eren'in 7 balonu var. İki balon patlıyor. Hikâye için bir matematik cümlesi yazın ve cevabı bir cümleyle söyleyin.
 :::
 
 ::: exercise exr:story-compare {level=2}
-Lan'ın 10 deniz kabuğu, Ben'in 6 deniz kabuğu var. Lan'ın kaç deniz kabuğu daha fazla? Bir matematik cümlesi yazın.
+Canan'ın 10 deniz kabuğu, Eren'in 6 deniz kabuğu var. Canan'ın kaç deniz kabuğu daha fazla? Bir matematik cümlesi yazın.
 :::
 
 ::: exercise exr:missing-in-difference {level=2}
@@ -59,11 +59,11 @@ Eksik sayıyı bulun. (a) $8 - \square = 5$ (b) $\square - 3 = 4$ (c) $6 - \squa
 :::
 
 ::: exercise exr:add-or-subtract {level=3}
-Her hikâye için $+$ ya da $-$ işaretini seçin ve cevabı bulun. (a) Bir gölette 4 ördek var ve 3 ördek daha geliyor. (b) Bir gölette 9 ördek var ve 3 ördek uçup gidiyor. (c) Lan'ın 8 kartı, Ben'in 5 kartı var. Lan'ın kaç kartı daha fazla?
+Her hikâye için $+$ ya da $-$ işaretini seçin ve cevabı bulun. (a) Bir gölette 4 ördek var ve 3 ördek daha geliyor. (b) Bir gölette 9 ördek var ve 3 ördek uçup gidiyor. (c) Canan'ın 8 kartı, Eren'in 5 kartı var. Canan'ın kaç kartı daha fazla?
 :::
 
 ::: exercise exr:count-back-wrong {level=3}
-Lan $8 - 3$ işlemini geriye doğru sayarak buluyor: “sekiz, yedi, altı”. Farkın 6 olduğunu söylüyor. Lan neyi yanlış yaptı? Ona doğru yolu gösterin.
+Canan $8 - 3$ işlemini geriye doğru sayarak buluyor: “sekiz, yedi, altı”. Farkın 6 olduğunu söylüyor. Canan neyi yanlış yaptı? Ona doğru yolu gösterin.
 :::
 
 ::: exercise exr:make-a-family {level=3}

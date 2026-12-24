@@ -51,7 +51,7 @@ Bir daire grafiği, bir bütünün %50'sini, %30'unu ve %20'sini gösteriyor. He
 :::
 
 ::: exercise exr:wgr-cut-b {level=2}
-Lan 30 kek, Tom 33 kek sattı. Tom, ölçeği 28'den başlayan bir sütun grafiği çiziyor. (a) Her sütun kaç adım yüksekliğinde? (b) Grafik ne söylüyor gibi görünüyor? (c) Gerçek hikâye nedir?
+Canan 30 kek, Tom 33 kek sattı. Tom, ölçeği 28'den başlayan bir sütun grafiği çiziyor. (a) Her sütun kaç adım yüksekliğinde? (b) Grafik ne söylüyor gibi görünüyor? (c) Gerçek hikâye nedir?
 :::
 
 ::: exercise exr:wgr-mean-line {level=2}
@@ -63,7 +63,7 @@ Bir afişte, 1 ton pirinç üreten A kasabası için bir torba pirinç, 3 ton ü
 :::
 
 ::: exercise exr:wgr-wrong-pie {level=3}
-Ben'in en sevilen meyveler için çizdiği daire grafiğinde dilimler şöyle: elma %40, muz %35 ve portakal %30. Yanlış olan nedir? Verileri toplarken ne olmuş olabilir?
+Eren'in en sevilen meyveler için çizdiği daire grafiğinde dilimler şöyle: elma %40, muz %35 ve portakal %30. Yanlış olan nedir? Verileri toplarken ne olmuş olabilir?
 :::
 
 ::: exercise exr:wgr-find-whole {level=3}

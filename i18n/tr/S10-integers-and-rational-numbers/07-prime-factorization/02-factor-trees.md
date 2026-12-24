@@ -72,5 +72,5 @@ Ucu 9, 15 ya da 51'de biten bir çarpan ağacı tamamlanmamıştır. Bütün dal
 1. 72'nin bir çarpan ağacını çizin ve 72'nin asal çarpanlara ayrılışını kuvvetlerle yazın.
 2. 210'u ve 243'ü asal çarpanlarına ayırın.
 3. Asal çarpanlara ayrılışı $2^3 \times 5^2$ olan sayıyı bulun.
-4. Ben'in 90 için çizdiği ağaç 2, 5 ve 9 ile bitiyor. Yanlış olan nedir? Düzeltin.
+4. Eren'in 90 için çizdiği ağaç 2, 5 ve 9 ile bitiyor. Yanlış olan nedir? Düzeltin.
 :::

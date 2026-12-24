@@ -11,9 +11,9 @@ Bir p-değeri, $H_0$ hipotezi altında hesaplanan bir olasılıktır. Bu yüzden
 ## Hipotez altında yeniden örnekleme
 
 ::: example ex:boot-two-sample (İki bekleme süresi)
-Lan ve Minh iki otobüs durağındaki bekleme sürelerini 10 dakikalık birimlerle ölçüyor. Lan'ın $m = 12$, Minh'in $n = 15$ değeri var. Değerler üstel dağılımlardan simüle edilmiştir (tohum 88):
+Canan ve Minh iki otobüs durağındaki bekleme sürelerini 10 dakikalık birimlerle ölçüyor. Canan'ın $m = 12$, Minh'in $n = 15$ değeri var. Değerler üstel dağılımlardan simüle edilmiştir (tohum 88):
 
-- Lan: 0.29, 2.66, 0.59, 0.11, 0.49, 0.02, 0.60, 0.21, 0.42, 0.05, 0.88, 1.09;
+- Canan: 0.29, 2.66, 0.59, 0.11, 0.49, 0.02, 0.60, 0.21, 0.42, 0.05, 0.88, 1.09;
 - Minh: 1.45, 0.38, 0.81, 0.46, 3.20, 1.10, 0.66, 2.16, 0.01, 6.39, 1.14, 3.66, 1.21, 0.12, 0.75.
 
 Ortalamalar $\bar x = 0.618$ ve $\bar y = 1.567$, standart sapmalar $s_x = 0.722$ ve $s_y = 1.699$'dur. Ortalama bekleme süresi iki durakta aynı mı? Şu istatistiğe bakalım:
@@ -50,7 +50,7 @@ $B = 999$ ve $\alpha = 0.05$ ile düzey tam olarak $\frac{50}{1000} = 0.05$ olur
 
 ## Bootstrap ve permütasyon testleri
 
-Bölüm 8 aynı verileri permütasyonlarla test eder: 27 değeri bir araya toplayın, onları rastgele 12 ve 15 büyüklüğünde gruplara ayırın ve $T$'yi yeniden hesaplayın. Otobüs verisi için 9999 rastgele ayırma 0.050 p-değerini verir. Permütasyon testi (@def:perm-permutation-test), $H_0$ altında iki örneklemin aynı dağılımdan geldiğini varsayar ve düzeyi tamdır. Bootstrap testi yalnızca ortalamaların eşit olduğunu varsayar ve düzeyi yaklaşıktır. Minh'in değerleri Lan'ınkilerden daha dağınıktır, bu yüzden ortalamalar hakkındaki bir soru için kullanılacak test bootstrap testidir.
+Bölüm 8 aynı verileri permütasyonlarla test eder: 27 değeri bir araya toplayın, onları rastgele 12 ve 15 büyüklüğünde gruplara ayırın ve $T$'yi yeniden hesaplayın. Otobüs verisi için 9999 rastgele ayırma 0.050 p-değerini verir. Permütasyon testi (@def:perm-permutation-test), $H_0$ altında iki örneklemin aynı dağılımdan geldiğini varsayar ve düzeyi tamdır. Bootstrap testi yalnızca ortalamaların eşit olduğunu varsayar ve düzeyi yaklaşıktır. Minh'in değerleri Canan'ınkilerden daha dağınıktır, bu yüzden ortalamalar hakkındaki bir soru için kullanılacak test bootstrap testidir.
 
 ::: check chk:boot-tests
 1. $B = 99$ ile $\hat p$'nin olası değerleri nelerdir ve $\hat p \le 0.05$ olduğunda reddeden testin tam düzeyi nedir?

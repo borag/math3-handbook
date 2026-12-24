@@ -113,7 +113,7 @@ $r$, $c$, $g$'nin her biri hücreler üzerinde sabittir ve $e$'nin her hücredek
 :::
 
 ::: solution exr:anova-fisher-z
-$F \mapsto \frac12\ln F$ dönüşümü artandır, bu yüzden $\mathbb{P}(z > \frac12\ln F_{m,n,\alpha}) = \mathbb{P}(F > F_{m,n,\alpha}) = \alpha$. Lan için $z = \frac12\ln 9.44 = 1.12$ ve nokta $\frac12\ln 3.239 = 0.59$'dur. $z$'nin dağılımı $F$'ninkinden daha çok normale yakındır ve noktaları serbestlik derecesiyle yavaş değişir. Bu yüzden enterpolasyonlu kısa bir tablo pek çok durumda işe yarar [@fisher1925].
+$F \mapsto \frac12\ln F$ dönüşümü artandır, bu yüzden $\mathbb{P}(z > \frac12\ln F_{m,n,\alpha}) = \mathbb{P}(F > F_{m,n,\alpha}) = \alpha$. Canan için $z = \frac12\ln 9.44 = 1.12$ ve nokta $\frac12\ln 3.239 = 0.59$'dur. $z$'nin dağılımı $F$'ninkinden daha çok normale yakındır ve noktaları serbestlik derecesiyle yavaş değişir. Bu yüzden enterpolasyonlu kısa bir tablo pek çok durumda işe yarar [@fisher1925].
 :::
 
 ::: solution exr:anova-scheffe-tukey

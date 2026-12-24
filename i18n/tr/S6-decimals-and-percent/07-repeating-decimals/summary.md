@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Ben'in bölümün başındaki sorusu: $1 \div 3 = 0.333\ldots$ sayısı bitmez, çünkü kalan her zaman 1'dir.
+- Eren'in bölümün başındaki sorusu: $1 \div 3 = 0.333\ldots$ sayısı bitmez, çünkü kalan her zaman 1'dir.
 - Sonlu ondalık gösterimin noktadan sonra son bir rakamı vardır, örneğin 0.75 ya da 0.375. Paydası 10, 100, 1000 gibi olan bir kesirdir.
 - Bir kesrin paydası yalnızca 2'lerin ve 5'lerin çarpımıysa ondalık gösterim biter (@prop:rep-ends). Paydayı 10'un bir kuvveti yapın: $\frac{3}{8} = \frac{375}{1000} = 0.375$.
 - Test: kesri en sade biçime getirin. Paydayı önce 2'ye, sonra 5'e, bölebildiğiniz kadar bölün. 1'e ulaşırsanız ondalık gösterim biter. Ulaşamazsanız devreder.

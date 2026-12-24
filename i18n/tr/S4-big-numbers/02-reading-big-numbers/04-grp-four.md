@@ -17,7 +17,7 @@ Bu sayı “ba triệu không trăm bốn mươi nghìn năm trăm” diye okunu
 Vietnam'da ondalık işareti virgüldür: 2,5, iki buçuk demektir. Ondalık gösterimle S6'da tanışacaksınız.
 
 ::: pitfall pit:grp-point (Bölüklerin arasındaki nokta)
-Ben, Vietnamca bir menüde 25.000 fiyatını görüyor. Bunun yirmi beş olduğunu sanıyor. Ama Vietnam'da nokta bölükleri ayırır, bu yüzden fiyat $25\,000$, yani yirmi beş bindir. Bir sayıyı okumadan önce ülkenin hangi işareti kullandığını sorun.
+Eren, Vietnamca bir menüde 25.000 fiyatını görüyor. Bunun yirmi beş olduğunu sanıyor. Ama Vietnam'da nokta bölükleri ayırır, bu yüzden fiyat $25\,000$, yani yirmi beş bindir. Bir sayıyı okumadan önce ülkenin hangi işareti kullandığını sorun.
 :::
 
 ## Çince ve Japonca: dörderli gruplar

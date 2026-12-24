@@ -31,9 +31,9 @@ Basamak değerinin iki resmi. (a) Onluk taban blokları: küçük küp 1'dir, ç
 
 S2 ve S3'teki sayı doğrusunu, dizilimleri ve şerit modelini de kullanırsınız.
 
-## Lan, Ben ve Kim ile yeniden buluşun
+## Canan, Eren ve Kim ile yeniden buluşun
 
-Lan, Ben ve Kim üç arkadaş. Onlarla S2'de ve S3'te tanıştınız. Bu kitabın hemen her bölümünde onlarla yeniden buluşursunuz. Bir stadyumdaki koltukları sayarlar, okul fuarı için kutuları paketlerler, uzun bir yürüyüşü ölçerler ve kartlarla oyun oynarlar. Her zaman doğru cevabı bulamazlar. Biri hata yaptığında hatayı arayın. Neyin yanlış gittiğini söyleyin ve nasıl düzeltileceğini söyleyin. Bu kitaptaki pek çok hata gerçek öğrencilerin yaptığı hatalardır. Bu yüzden onları tanımak işinize yarar.
+Canan, Eren ve Kim üç arkadaş. Onlarla S2'de ve S3'te tanıştınız. Bu kitabın hemen her bölümünde onlarla yeniden buluşursunuz. Bir stadyumdaki koltukları sayarlar, okul fuarı için kutuları paketlerler, uzun bir yürüyüşü ölçerler ve kartlarla oyun oynarlar. Her zaman doğru cevabı bulamazlar. Biri hata yaptığında hatayı arayın. Neyin yanlış gittiğini söyleyin ve nasıl düzeltileceğini söyleyin. Bu kitaptaki pek çok hata gerçek öğrencilerin yaptığı hatalardır. Bu yüzden onları tanımak işinize yarar.
 
 ## Elinizin altında bulunması gerekenler
 

@@ -87,7 +87,7 @@ Altı sayının toplamı $6 \times 10 = 60$'tır. 17 ile toplam 77 olur ve yeni 
 :::
 
 ::: solution exr:mid-two-classes
-A sınıfının notları toplam $20 \times 70 = 1400$, B sınıfınınkiler $30 \times 60 = 1800$ eder. 50 öğrencinin tamamının aritmetik ortalaması $3200 \div 50 = 64$'tür. Ben, iki sınıfı aynı büyüklükteymiş gibi ele alıyor. B sınıfı daha büyüktür, bu yüzden onun aritmetik ortalaması daha çok sayılır.
+A sınıfının notları toplam $20 \times 70 = 1400$, B sınıfınınkiler $30 \times 60 = 1800$ eder. 50 öğrencinin tamamının aritmetik ortalaması $3200 \div 50 = 64$'tür. Eren, iki sınıfı aynı büyüklükteymiş gibi ele alıyor. B sınıfı daha büyüktür, bu yüzden onun aritmetik ortalaması daha çok sayılır.
 :::
 
 ::: solution exr:mid-which

@@ -39,7 +39,7 @@ Her cümleyi sesli okuyun. Cümle doğru mu? (a) $6 > 2$ (b) $3 < 1$ (c) $7 = 7$
 :::
 
 ::: exercise exr:plates-forks {level=2}
-Masada 7 tabak var. Ben her tabağa bir çatal koyuyor. Elinde 2 çatal kalıyor. Çatallar mı daha fazla, tabaklar mı? Kaç çatal var?
+Masada 7 tabak var. Eren her tabağa bir çatal koyuyor. Elinde 2 çatal kalıyor. Çatallar mı daha fazla, tabaklar mı? Kaç çatal var?
 :::
 
 ::: exercise exr:fill-sign {level=2}
@@ -47,7 +47,7 @@ Sayıların arasına $>$, $<$ ya da $=$ yazın. (a) 4 ve 9 (b) 8 ve 8 (c) 10 ve 
 :::
 
 ::: exercise exr:two-ways {level=2}
-Lan $8 > 3$ yazıyor. Aynı şeyi $<$ işaretiyle yazın.
+Canan $8 > 3$ yazıyor. Aynı şeyi $<$ işaretiyle yazın.
 :::
 
 ::: exercise exr:between-numbers {level=2}
@@ -55,15 +55,15 @@ Lan $8 > 3$ yazıyor. Aynı şeyi $<$ işaretiyle yazın.
 :::
 
 ::: exercise exr:fifth-in-line {level=2}
-On çocuk sırada duruyor. Lan önden beşinci. Lan'ın önünde kaç çocuk var? Arkasında kaç çocuk var?
+On çocuk sırada duruyor. Canan önden beşinci. Canan'ın önünde kaç çocuk var? Arkasında kaç çocuk var?
 :::
 
 ::: exercise exr:same-or-not {level=3}
-Lan'ın kısa bir sıra hâlinde 6 düğmesi var. Ben'in uzun bir sıra hâlinde 6 düğmesi var. Ben, “Benim daha fazla.” diyor. Ben'e saymadan nasıl kontrol edeceğini söyleyin. Sonra ona sayarak nasıl kontrol edeceğini söyleyin.
+Canan'ın kısa bir sıra hâlinde 6 düğmesi var. Eren'in uzun bir sıra hâlinde 6 düğmesi var. Eren, “Benim daha fazla.” diyor. Eren'e saymadan nasıl kontrol edeceğini söyleyin. Sonra ona sayarak nasıl kontrol edeceğini söyleyin.
 :::
 
 ::: exercise exr:make-equal {level=3}
-Ben'in 9 bilyesi, Lan'ın 5 bilyesi var. Lan, “Bana biraz ver, eşit olalım.” diyor. Ben, Lan'a kaç bilye vermeli? Bulmak için sayma pulları kullanın.
+Eren'in 9 bilyesi, Canan'ın 5 bilyesi var. Canan, “Bana biraz ver, eşit olalım.” diyor. Eren, Canan'a kaç bilye vermeli? Bulmak için sayma pulları kullanın.
 :::
 
 ::: exercise exr:sign-hunt {level=3}

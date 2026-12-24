@@ -31,5 +31,5 @@ Kim soruyor: “$6 \div 0$ kaçtır?” Bu, 6 elmayı hiç pay olmadan paylaşt�
 ::: check chk:shr-ones
 1. $8 \div 1$, $8 \div 8$ ve $0 \div 8$ işlemlerini bulun.
 2. 4 çocuk 4 armudu paylaşıyor. Her çocuk kaç armut alır?
-3. Ben $3 \div 3 = 0$ diyor. Haklı mı?
+3. Eren $3 \div 3 = 0$ diyor. Haklı mı?
 :::

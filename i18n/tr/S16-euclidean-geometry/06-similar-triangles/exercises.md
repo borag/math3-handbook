@@ -91,7 +91,7 @@ Bir öğrenci şöyle yazıyor: “$ABC$ ve $DEF$ üçgenlerinde $AB = 4$, $BC =
 :::
 
 ::: exercise exr:smr-mirror {level=2}
-Lan, bir ağacın yüksekliğini bulmak için küçük bir aynayı ağacın dibinden 12 m uzaktaki yere düz olarak koyar. Aynadan, ağaçtan uzaklaşacak yönde geri geri yürür ve ağacın tepesini aynada gördüğünde aynadan 1.6 m uzaktadır. Gözleri yerden 1.5 m yüksektedir. Ayna ışığı, gelen ve yansıyan ışınlar aynayla eşit açı yapacak biçimde yansıtır. Bir şekil çizin, benzer üçgenleri adlandırın ve ağacın yüksekliğini bulun.
+Canan, bir ağacın yüksekliğini bulmak için küçük bir aynayı ağacın dibinden 12 m uzaktaki yere düz olarak koyar. Aynadan, ağaçtan uzaklaşacak yönde geri geri yürür ve ağacın tepesini aynada gördüğünde aynadan 1.6 m uzaktadır. Gözleri yerden 1.5 m yüksektedir. Ayna ışığı, gelen ve yansıyan ışınlar aynayla eşit açı yapacak biçimde yansıtır. Bir şekil çizin, benzer üçgenleri adlandırın ve ağacın yüksekliğini bulun.
 :::
 
 ::: exercise exr:smr-half-area {level=2}

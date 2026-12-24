@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan ile Ben'in bir kase elması var. Lan elmaları sayıyor ve “sekiz” diyor. Ben sayıyor ve “altı” diyor. İkisi birden doğru olamaz. @fig:apples-opening içindeki elmalara bakın. Parmağınızla sayın.
+Canan ile Eren'in bir kase elması var. Canan elmaları sayıyor ve “sekiz” diyor. Eren sayıyor ve “altı” diyor. İkisi birden doğru olamaz. @fig:apples-opening içindeki elmalara bakın. Parmağınızla sayın.
 
 ::: figure fig:apples-opening {fig=s1-apples-opening width=0.86}
-Lan 8 elma olduğunu söylüyor. Ben 6 olduğunu söylüyor. Elmaları kendiniz sayın. Kim haklı?
+Canan 8 elma olduğunu söylüyor. Eren 6 olduğunu söylüyor. Elmaları kendiniz sayın. Kim haklı?
 :::
 
-7 elma var. Demek ki Lan da Ben de yanılıyor. Bu bölümde neyin yanlış gittiğini bulacağız. Her seferinde doğru sayıyı bulmak için nasıl sayacağımızı da öğreneceğiz.
+7 elma var. Demek ki Canan da Eren de yanılıyor. Bu bölümde neyin yanlış gittiğini bulacağız. Her seferinde doğru sayıyı bulmak için nasıl sayacağımızı da öğreneceğiz.
 
 ## Hedefler
 

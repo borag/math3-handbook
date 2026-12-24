@@ -39,7 +39,7 @@ Daha küçük birime çevirin. (a) Bir metrenin $\frac{1}{4}$ kadarı, santimetr
 :::
 
 ::: exercise exr:of-stickers {level=2}
-Lan'ın 24 çıkartması var. Bunların $\frac{3}{8}$ kadarını Ben'e veriyor. Kaç çıkartması kalır? Bir şerit modeli çizin.
+Canan'ın 24 çıkartması var. Bunların $\frac{3}{8}$ kadarını Eren'e veriyor. Kaç çıkartması kalır? Bir şerit modeli çizin.
 :::
 
 ::: exercise exr:of-compare {level=2}
@@ -63,11 +63,11 @@ Bir şişede 2 litre meyve suyu var. Kim, meyve suyunun $\frac{3}{8}$ kadarını
 :::
 
 ::: exercise exr:of-two-days {level=3}
-Ben'in 40 tane 1'lik madenî parası var. Pazartesi günü paralarının $\frac{1}{4}$ kadarını harcıyor. Salı günü kalan paraların $\frac{1}{2}$ kadarını harcıyor. Sonunda kaç madenî parası kalır?
+Eren'in 40 tane 1'lik madenî parası var. Pazartesi günü paralarının $\frac{1}{4}$ kadarını harcıyor. Salı günü kalan paraların $\frac{1}{2}$ kadarını harcıyor. Sonunda kaç madenî parası kalır?
 :::
 
 ::: exercise exr:of-order {level=3}
-Kim, 24'ün $\frac{1}{3}$ kadarının $\frac{1}{2}$ kadarını buluyor. Lan, 24'ün $\frac{1}{2}$ kadarının $\frac{1}{3}$ kadarını buluyor. İki cevabı da bulun. Neden aynıdırlar?
+Kim, 24'ün $\frac{1}{3}$ kadarının $\frac{1}{2}$ kadarını buluyor. Canan, 24'ün $\frac{1}{2}$ kadarının $\frac{1}{3}$ kadarını buluyor. İki cevabı da bulun. Neden aynıdırlar?
 :::
 
 ::: exercise exr:of-which-numbers {level=3}
@@ -75,7 +75,7 @@ Kim, 24'ün $\frac{1}{3}$ kadarının $\frac{1}{2}$ kadarını buluyor. Lan, 24'
 :::
 
 ::: exercise exr:of-money-left {level=3}
-Lan, madenî paralarının $\frac{3}{5}$ kadarını harcıyor. Elinde 18 madenî para kalıyor. Başlangıçta kaç madenî parası vardı? Bir şerit modeli çizin.
+Canan, madenî paralarının $\frac{3}{5}$ kadarını harcıyor. Elinde 18 madenî para kalıyor. Başlangıçta kaç madenî parası vardı? Bir şerit modeli çizin.
 :::
 
 ::: exercise exr:of-ahmes {level=3}

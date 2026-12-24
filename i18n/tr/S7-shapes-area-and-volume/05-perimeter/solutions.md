@@ -30,7 +30,7 @@ reviewed_by: ""
 1. $2 \times (2.5 + 1.5) = 8$ m.
 2. Çit $4 \times 40 = 160$ m'dir ve $160 \div 5 = 32$ aralığı vardır, yani 32 direk gerekir.
 3. Dış kısım 36 cm'ye 26 cm'dir, bu yüzden çevre uzunluğu $2 \times (36 + 26) = 124$ cm'dir.
-4. Bant 3.6 m'dir, bu yüzden Ben 4 m alır. Bunun maliyeti $4 \times 2 = 8$'dir.
+4. Bant 3.6 m'dir, bu yüzden Eren 4 m alır. Bunun maliyeti $4 \times 2 = 8$'dir.
 :::
 
 ::: answer chk:perim-same

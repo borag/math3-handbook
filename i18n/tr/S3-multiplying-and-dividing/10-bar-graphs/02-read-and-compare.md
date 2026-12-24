@@ -27,7 +27,7 @@ Bisikletle gelen çocuklar arabayla gelenlerden kaç az? $3 - 2 = 1$. Bisikletle
 :::
 
 ::: pitfall pit:bgr-add-not-subtract (Fazla, hepsi demek değildir)
-Ben, “Yürüyerek gelen çocuklar arabayla gelenlerden kaç fazla?” sorusunu okuyor ve $8 + 3 = 11$ diye topluyor. Ama 11, yürüyerek ya da arabayla gelen çocukların sayısıdır. Soru farkı soruyor: $8 - 3 = 5$.
+Eren, “Yürüyerek gelen çocuklar arabayla gelenlerden kaç fazla?” sorusunu okuyor ve $8 + 3 = 11$ diye topluyor. Ama 11, yürüyerek ya da arabayla gelen çocukların sayısıdır. Soru farkı soruyor: $8 - 3 = 5$.
 :::
 
 ::: check chk:bgr-school

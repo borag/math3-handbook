@@ -49,7 +49,7 @@ Bir metrekarenin içindeki dikdörtgenler. (a) $\frac{1}{2}$ m'ye $\frac{1}{3}$ 
 \(b) resminde kare 4 sütuna ve 3 satıra, yani 12 eşit parçaya bölünmüştür. Boyalı dikdörtgen $\frac{3}{4}$ m uzunluğunda ve $\frac{2}{3}$ m genişliğindedir. 3'er parçalık 2 satırı, yani 12 parçadan 6'sını kaplar ve alanı $\frac{6}{12} = \frac{1}{2}\ \text{m}^2$'dir. Uzunluk çarpı genişlik de $\frac{3}{4} \times \frac{2}{3} = \frac{6}{12} = \frac{1}{2}$ verir, yani aynı cevabı. Bu, S5, Bölüm 9'daki “bir parçanın bir parçası” resmidir.
 
 ::: pitfall pit:arect-units (İki kenar için de aynı birimi kullanın)
-Bir kumaş parçası 2 m uzunluğunda ve 50 cm genişliğindedir. Ben $2 \times 50 = 100$ yazıyor. Ama 100 ne? İki uzunluk farklı birimlerdedir. 50 cm'yi 0.5 m'ye çevirin: alan $2 \times 0.5 = 1\ \text{m}^2$'dir. Ya da 2 m'yi 200 cm'ye çevirin: alan $200 \times 50 = 10\,000\ \text{cm}^2$'dir. İki cevap da doğrudur. Bunların neden aynı alan olduğunu Kısım 2 gösterir.
+Bir kumaş parçası 2 m uzunluğunda ve 50 cm genişliğindedir. Eren $2 \times 50 = 100$ yazıyor. Ama 100 ne? İki uzunluk farklı birimlerdedir. 50 cm'yi 0.5 m'ye çevirin: alan $2 \times 0.5 = 1\ \text{m}^2$'dir. Ya da 2 m'yi 200 cm'ye çevirin: alan $200 \times 50 = 10\,000\ \text{cm}^2$'dir. İki cevap da doğrudur. Bunların neden aynı alan olduğunu Kısım 2 gösterir.
 :::
 
 ::: check chk:arect-formula

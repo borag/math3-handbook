@@ -89,6 +89,6 @@ $n \ge N$ olan her $n$ doğal sayısı için $1.5^n > n^2$ olacak biçimde bir $
 
 ## Konuşalım
 
-1. Ben şöyle diyor: “$2^x$ grafiği, sola doğru çok yaklaştığı için $x$ eksenine bir yerde değmek zorunda.” Değmediğine onu nasıl ikna edersiniz?
+1. Eren şöyle diyor: “$2^x$ grafiği, sola doğru çok yaklaştığı için $x$ eksenine bir yerde değmek zorunda.” Değmediğine onu nasıl ikna edersiniz?
 2. Bir gazete, ev fiyatlarının “üstel olarak arttığını” yazıyor. Bu iddiayı kontrol etmek için hangi verilere ihtiyacınız olur? Aynı verilerde doğrusal bir artış nasıl görünürdü?
 3. Proje. Bir bardağa sıcak su dökün ve 30 dakika boyunca her 2 dakikada bir sıcaklığını ölçün. Her değerden oda sıcaklığını çıkarın. Farklar bir üstel modele uyuyor mu? 2 dakika için azalma çarpanını bulun.

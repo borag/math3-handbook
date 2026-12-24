@@ -31,7 +31,7 @@ Adlar büyüklüğü söyler. “Desi” onda biri, “santi” yüzde biri, “
 | birlikler | onda birler | yüzde birler | binde birler |
 | 1 m | 0.1 m | 0.01 m | 0.001 m |
 
-Şimdi Ben'in boyuna yeniden bakın. Ölçek 1 m, 3 dm ve 2 cm gösteriyor, fazladan milimetre yok. Tabloda bu, 1 birlik, 3 onda bir, 2 yüzde bir ve 0 binde bir metredir. Yani Ben'in boyu 1.32 m'dir. Aynı rakamlar santimetre cinsinden 132 cm eder, çünkü 1 m, 100 cm'dir ve 3 dm, 30 cm'dir. Milimetre cinsinden 1320 mm eder.
+Şimdi Eren'in boyuna yeniden bakın. Ölçek 1 m, 3 dm ve 2 cm gösteriyor, fazladan milimetre yok. Tabloda bu, 1 birlik, 3 onda bir, 2 yüzde bir ve 0 binde bir metredir. Yani Eren'in boyu 1.32 m'dir. Aynı rakamlar santimetre cinsinden 132 cm eder, çünkü 1 m, 100 cm'dir ve 3 dm, 30 cm'dir. Milimetre cinsinden 1320 mm eder.
 
 ::: example ex:metric-door (Bir kapı)
 Bir kapı 2 m, 0 dm, 5 cm ve 0 mm yüksekliğindedir. Yüksekliği metre cinsinden yazın. Tabloda rakamlar 2, 0, 5 ve 0'dır. Yani kapı 2.050 m yüksekliğindedir, bu da 2.05 m'dir. Bölüm 2'deki gibi sondaki 0'ı yazmayabiliriz.
@@ -52,5 +52,5 @@ Tahmin etmek iyi bir alışkanlıktır. Yanlış bir okumayı görmenize yardım
 ::: check chk:metric-tens
 1. Boşlukları doldurun. 1 m, ___ dm'dir. 1 dm, ___ cm'dir. 1 m, ___ mm'dir.
 2. Bir tahta 2 m, 4 dm ve 6 cm uzunluğundadır. Uzunluğu metre cinsinden yazın.
-3. Lan, 3 m ve 5 cm'yi 3.5 m diye yazıyor. Neresi yanlış? Doğru uzunluğu yazın.
+3. Canan, 3 m ve 5 cm'yi 3.5 m diye yazıyor. Neresi yanlış? Doğru uzunluğu yazın.
 :::

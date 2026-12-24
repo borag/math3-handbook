@@ -58,7 +58,7 @@ $757 \div 4$ işlemini @fig:s4-ldiv-steps (b) içindeki gibi kâğıt üzerinde 
 :::
 
 ::: pitfall pit:ldiv-rest-too-big (Artan, bölenden küçük olmalıdır)
-Lan $757 \div 4$ işlemini yapıyor. 35 onluk için 7 yazıyor, çünkü $4 \times 7 = 28$. Sonra $35 - 28 = 7$ buluyor. Ama 7 onluk, 4 tepsinin her birine bir onluk daha vermeye yeter. Bir çıkarmadan sonra artan sayı bölene eşit ya da bölenden büyükse üstteki rakam çok küçüktür. Burada rakam 8 olmalıdır.
+Canan $757 \div 4$ işlemini yapıyor. 35 onluk için 7 yazıyor, çünkü $4 \times 7 = 28$. Sonra $35 - 28 = 7$ buluyor. Ama 7 onluk, 4 tepsinin her birine bir onluk daha vermeye yeter. Bir çıkarmadan sonra artan sayı bölene eşit ya da bölenden büyükse üstteki rakam çok küçüktür. Burada rakam 8 olmalıdır.
 :::
 
 ::: check chk:ldiv-written

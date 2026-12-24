@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben, $286 + 315$ işlemini alt alta topluyor. @fig:est-opening (a) içindeki gibi 5911 buluyor. Lan onun işlemine bakıyor ve şöyle diyor: “Bu doğru olamaz.” Lan toplamı hesaplamadı. Bunu nereden biliyor?
+Eren, $286 + 315$ işlemini alt alta topluyor. @fig:est-opening (a) içindeki gibi 5911 buluyor. Canan onun işlemine bakıyor ve şöyle diyor: “Bu doğru olamaz.” Canan toplamı hesaplamadı. Bunu nereden biliyor?
 
 ::: figure fig:est-opening {fig=s2-est-opening width=1}
-(a) Ben'in $286 + 315$ için yaptığı işlem. (b) Lan'ın tahmini: 286 yaklaşık 300, 315 de yaklaşık 300, bu yüzden toplam yaklaşık 600.
+(a) Eren'in $286 + 315$ için yaptığı işlem. (b) Canan'ın tahmini: 286 yaklaşık 300, 315 de yaklaşık 300, bu yüzden toplam yaklaşık 600.
 :::
 
-Lan şöyle düşünüyor: “286 yaklaşık 300, 315 de yaklaşık 300. Demek ki toplam yaklaşık 600.” @fig:est-opening (b) ile gösterilen resme bakın. Ben'in bulduğu 5911, 600'den çok daha büyük. 1000'e kadar giden doğruya bile sığmıyor. Ben yeniden bakıyor. İki eldeyi de unutmuş ve birliklerin altına 11 yazmış. Doğru cevap 601 ve bu, 600'e yakın. Bu bölümde bir cevabın doğru olup olmadığını görmenin iki yolunu öğreneceksiniz: işlemi geri almak ve başlamadan önce tahmin etmek.
+Canan şöyle düşünüyor: “286 yaklaşık 300, 315 de yaklaşık 300. Demek ki toplam yaklaşık 600.” @fig:est-opening (b) ile gösterilen resme bakın. Eren'in bulduğu 5911, 600'den çok daha büyük. 1000'e kadar giden doğruya bile sığmıyor. Eren yeniden bakıyor. İki eldeyi de unutmuş ve birliklerin altına 11 yazmış. Doğru cevap 601 ve bu, 600'e yakın. Bu bölümde bir cevabın doğru olup olmadığını görmenin iki yolunu öğreneceksiniz: işlemi geri almak ve başlamadan önce tahmin etmek.
 
 ## Hedefler
 

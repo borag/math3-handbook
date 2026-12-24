@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan ile Ben'in aynı büyüklükte iki çikolatası var. Lan çikolatasını 2 eşit parçaya bölüp 1 parçasını yiyor. Ben çikolatasını 4 eşit parçaya bölüp 2 parçasını yiyor. Ben, “2 parça yedim, sen yalnızca 1 parça yedin. Daha çok yedim.” diyor. @fig:equiv-opening içindeki resme bakın. Ben haklı mı?
+Canan ile Eren'in aynı büyüklükte iki çikolatası var. Canan çikolatasını 2 eşit parçaya bölüp 1 parçasını yiyor. Eren çikolatasını 4 eşit parçaya bölüp 2 parçasını yiyor. Eren, “2 parça yedim, sen yalnızca 1 parça yedin. Daha çok yedim.” diyor. @fig:equiv-opening içindeki resme bakın. Eren haklı mı?
 
 ::: figure fig:equiv-opening {fig=s5-equiv-opening width=0.95}
-Aynı büyüklükte iki çikolata. Lan'ın çikolatası 2 eşit parçaya bölünmüş ve o 1 parçasını yiyor. Ben'in çikolatası 4 eşit parçaya bölünmüş ve o 2 parçasını yiyor. Kesik çizgi, yenen kısımların nerede bittiğini gösterir.
+Aynı büyüklükte iki çikolata. Canan'ın çikolatası 2 eşit parçaya bölünmüş ve o 1 parçasını yiyor. Eren'in çikolatası 4 eşit parçaya bölünmüş ve o 2 parçasını yiyor. Kesik çizgi, yenen kısımların nerede bittiğini gösterir.
 :::
 
-Ben daha çok parça yedi ama parçaları daha küçük. Onun her parçası, Lan'ın bir parçasının yarısı kadar. Onun 2 parçası birlikte, Lan'ın 1 parçası kadar uzun. Yenen kısımlar aynı yerde, çikolatanın ortasında bitiyor. Yani ikisi de aynı miktarda çikolata yedi: Lan çikolatanın $\frac{1}{2}$'ini, Ben de $\frac{2}{4}$'sini yedi.
+Eren daha çok parça yedi ama parçaları daha küçük. Onun her parçası, Canan'ın bir parçasının yarısı kadar. Onun 2 parçası birlikte, Canan'ın 1 parçası kadar uzun. Yenen kısımlar aynı yerde, çikolatanın ortasında bitiyor. Yani ikisi de aynı miktarda çikolata yedi: Canan çikolatanın $\frac{1}{2}$'ini, Eren de $\frac{2}{4}$'sini yedi.
 
 İki kesrin sayıları farklı ama aynı miktarı gösteriyor. Bu bölümde bunun nedenini, bir miktar için çok sayıda ad bulmayı ve en sade adı bulmayı göreceksiniz.
 

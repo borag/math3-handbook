@@ -60,5 +60,5 @@ Bir metrede 1000 milimetre vardır, bu yüzden 1 mm bir metrenin binde biridir. 
 ::: check chk:dpl-thousandths
 1. Bir onda birde kaç binde bir vardır? Bir bütünde kaç tane vardır?
 2. 0.209'u kesir olarak yazın ve sözcüklerle söyleyin.
-3. Ben, “binde bir” sözcüğü “yüzde bir” sözcüğünden daha büyük olduğu için 0.005'in 0.05'ten fazla olduğunu söylüyor. Haklı mı? Nedenini söyleyin.
+3. Eren, “binde bir” sözcüğü “yüzde bir” sözcüğünden daha büyük olduğu için 0.005'in 0.05'ten fazla olduğunu söylüyor. Haklı mı? Nedenini söyleyin.
 :::

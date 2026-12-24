@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başında Lan'ın 52 kartı vardı, bu Ben'inkinden 17 fazlaydı. Şeritler Ben'in daha az kartı olduğunu gösterdi: $52 - 17 = 35$.
+- Bölümün başında Canan'ın 52 kartı vardı, bu Eren'inkinden 17 fazlaydı. Şeritler Eren'in daha az kartı olduğunu gösterdi: $52 - 17 = 35$.
 - Şerit modeli, bir hikâyedeki her sayıyı bir şerit ya da şeridin bir parçası olarak gösterir. Daha büyük sayının şeridi daha uzundur. Soru işareti eksik sayıyı gösterir.
 - Bütün eksikse parçaları toplayın (@prop:bar-whole). Bir parça eksikse bilinen parçayı bütünden çıkarın (@prop:bar-part).
 - İki sayıyı karşılaştırmak için aynı yerden başlayan iki şerit çizin. Uzun şerit, kısa şeritle farkın toplamıdır (@prop:bar-compare).

@@ -28,13 +28,13 @@ $y \div x$ değerleri $5 \div 2 = 2.5$, $10 \div 4 = 2.5$, $15 \div 6 = 2.5$ ve 
 
 ## Örnek olmayan bir durum
 
-Leo 5 yaşında, ağabeyi Ben 8 yaşında. Leo 10 yaşında olunca Ben 13 yaşında olur. Leo 20 yaşında olunca Ben 23 yaşında olur. İki yaş da artıyor. Orantılılar mı? @fig:prp-not-table içindeki resim bunu kontrol ediyor.
+Leo 5 yaşında, ağabeyi Eren 8 yaşında. Leo 10 yaşında olunca Eren 13 yaşında olur. Leo 20 yaşında olunca Eren 23 yaşında olur. İki yaş da artıyor. Orantılılar mı? @fig:prp-not-table içindeki resim bunu kontrol ediyor.
 
 ::: figure fig:prp-not-table {fig=s9-prp-not-table width=1}
-Leo ile Ben'in yaşları. Ben'in yaşı bölü Leo'nun yaşı değerleri 1.6, 1.3 ve 1.15'tir. Eşit değiller, bu yüzden yaşlar orantılı değildir. Aynı kalan şey farktır: Ben her zaman 3 yaş büyüktür.
+Leo ile Eren'in yaşları. Eren'in yaşı bölü Leo'nun yaşı değerleri 1.6, 1.3 ve 1.15'tir. Eşit değiller, bu yüzden yaşlar orantılı değildir. Aynı kalan şey farktır: Eren her zaman 3 yaş büyüktür.
 :::
 
-Değerler eşit değildir, bu yüzden yaşlar orantılı değildir. İki yaş da artar ama tek bir oranda artmaz. Leo'nun yaşı 5'ten 10'a iki katına çıkınca Ben'in yaşı iki katına çıkmaz: 8'den 13'e geçer. Demek ki “ikisi de artıyor” doğru orantı için yeterli değildir.
+Değerler eşit değildir, bu yüzden yaşlar orantılı değildir. İki yaş da artar ama tek bir oranda artmaz. Leo'nun yaşı 5'ten 10'a iki katına çıkınca Eren'in yaşı iki katına çıkmaz: 8'den 13'e geçer. Demek ki “ikisi de artıyor” doğru orantı için yeterli değildir.
 
 ## Birini çarpınca öbürü de çarpılır
 
@@ -46,7 +46,7 @@ $y$, $x$ ile orantılı olsun ve değerler 0 olmasın. $x$'in bir değeri 0'dan 
 $(x_1, y_1)$ bir ikili, $(n \times x_1, y_2)$ de birinci değeri $n \times x_1$ olan ikili olsun. @prop:eqr-same-mix uyarınca $y_1 : x_1$ oranı $n \times y_1 : n \times x_1$ oranına denktir. İlişki orantılıdır, bu yüzden $y_2 : n \times x_1$ oranı da $y_1 : x_1$ oranına denktir. İkinci terimi aynı, yani $n \times x_1$ olan iki denk oranın birinci terimleri de aynıdır, çünkü değerleri olan $\tfrac{y_2}{n \times x_1}$ ve $\tfrac{n \times y_1}{n \times x_1}$ eşittir (@prop:eqr-values). Böylece $y_2 = n \times y_1$ olur.
 :::
 
-Bu, hızlı bir kontrol yolu verir. Bir niceliği iki katına çıkardığınızda öbürü iki katına çıkmıyorsa, ikisi orantılı değildir. Leo'nun yaşı 5'ten 10'a iki katına çıkar ama Ben'in yaşı 8'den 16'ya değil, 13'e geçer.
+Bu, hızlı bir kontrol yolu verir. Bir niceliği iki katına çıkardığınızda öbürü iki katına çıkmıyorsa, ikisi orantılı değildir. Leo'nun yaşı 5'ten 10'a iki katına çıkar ama Eren'in yaşı 8'den 16'ya değil, 13'e geçer.
 
 ::: pitfall pit:prp-both-grow (İkisinin de artması orantılı olmak demek değildir)
 Bir taksi açılış için 5, her kilometre için 2 alıyor. Leo şöyle diyor: “Yolculuk uzadıkça daha çok öderim, yani fiyat mesafeyle orantılıdır.” Ama 1 km 7, 2 km 9 tutar. Mesafe iki katına çıkıyor, fiyat çıkmıyor. Fiyat mesafeyle orantılı değildir.

@@ -23,7 +23,7 @@ $65^\circ$ büyüklüğünde bir açıyı çizmenin üç adımı. (1) Bir kolu �
 Son olarak açınızı kontrol edin. Açı dar olmalı: dik açıdan biraz küçük, onun yarısından büyük. Geniş bir açı görüyorsanız yanlış halkayı izlemişsiniz demektir.
 
 ::: example ex:prot-draw-140 (Geniş bir açı çizin)
-Ben $140^\circ$ büyüklüğünde bir açı çiziyor. Kolu V'nin soluna çiziyor, bu yüzden koldaki 0 dış halkaya aittir. Dış halkayı 140'a kadar izliyor, bir nokta yapıyor ve onu V ile birleştiriyor. Açı geniştir, dik açıdan büyüktür. $140^\circ$'lik bir açının olması gerektiği gibi geniş açıdır.
+Eren $140^\circ$ büyüklüğünde bir açı çiziyor. Kolu V'nin soluna çiziyor, bu yüzden koldaki 0 dış halkaya aittir. Dış halkayı 140'a kadar izliyor, bir nokta yapıyor ve onu V ile birleştiriyor. Açı geniştir, dik açıdan büyüktür. $140^\circ$'lik bir açının olması gerektiği gibi geniş açıdır.
 :::
 
 ## Önce tahmin edin
@@ -51,7 +51,7 @@ Aynı noktadan çıkan iki kol iki açı oluşturur: içeride küçük bir açı
 Açıölçer yalnızca $180^\circ$'ye kadar gider. Bu yüzden içbükey bir açıyı ölçmek için iç açıyı ölçün ve onu $360^\circ$'den çıkarın. İçbükey bir açı çizmek için önce onu $360^\circ$'den çıkarın ve iç açıyı çizin.
 
 ::: example ex:prot-draw-250 (İçbükey bir açı çizin)
-Lan $250^\circ$ büyüklüğünde bir açı istiyor. $360 - 250 = 110$ işlemini yapıyor. $110^\circ$ büyüklüğünde bir açı çiziyor ve dış açıyı, @fig:prot-reflex içindeki (b) resminde olduğu gibi büyük bir yayla işaretliyor. Büyük yay, $250^\circ$ büyüklüğündeki açıdır.
+Canan $250^\circ$ büyüklüğünde bir açı istiyor. $360 - 250 = 110$ işlemini yapıyor. $110^\circ$ büyüklüğünde bir açı çiziyor ve dış açıyı, @fig:prot-reflex içindeki (b) resminde olduğu gibi büyük bir yayla işaretliyor. Büyük yay, $250^\circ$ büyüklüğündeki açıdır.
 :::
 
 ::: pitfall pit:prot-which-arc (İki açıdan hangisi?)

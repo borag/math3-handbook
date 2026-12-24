@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Okulun üç tarhlı yeni bir bahçesi var. Lan, Ben ve Kim bu tarhlar için kompost almalı. Bir torba kompost bir metrekarelik yeri kaplar, bu yüzden her tarhın alanını bilmeleri gerekir. Kareli kâğıda bir plan çizerler ve her metrekare için bir kare ayırırlar. @fig:cutm-opening içindeki resme bakın.
+Okulun üç tarhlı yeni bir bahçesi var. Canan, Eren ve Kim bu tarhlar için kompost almalı. Bir torba kompost bir metrekarelik yeri kaplar, bu yüzden her tarhın alanını bilmeleri gerekir. Kareli kâğıda bir plan çizerler ve her metrekare için bir kare ayırırlar. @fig:cutm-opening içindeki resme bakın.
 
 ::: figure fig:cutm-opening {fig=s7-cutm-opening width=0.95}
 Üç tarhın planı. Her kare 1 m'ye 1 m'dir. A tarhı bir paralelkenar, B tarhı bir üçgen, C tarhı bir yamuktur.
 :::
 
-Ben, “Kareleri sayalım,” diyor. Ama eğik kenarlar birçok kareyi parçalara bölüyor. Parçalar yarım kareler, üçte birler ve tuhaf şekiller. Bunları toplamak zor. Kim'in başka bir fikri var. A tarhını kâğıt plandan kesiyor. Sonra sol ucundaki küçük üçgeni kesip sağ ucuna koyuyor. İki kenar birbirine oturuyor ve şekil artık 4 m'ye 3 m'lik bir dikdörtgen. Kim, “Bunda $4 \times 3 = 12$ kare var,” diyor, “yani A tarhı için 12 torba gerekir.”
+Eren, “Kareleri sayalım,” diyor. Ama eğik kenarlar birçok kareyi parçalara bölüyor. Parçalar yarım kareler, üçte birler ve tuhaf şekiller. Bunları toplamak zor. Kim'in başka bir fikri var. A tarhını kâğıt plandan kesiyor. Sonra sol ucundaki küçük üçgeni kesip sağ ucuna koyuyor. İki kenar birbirine oturuyor ve şekil artık 4 m'ye 3 m'lik bir dikdörtgen. Kim, “Bunda $4 \times 3 = 12$ kare var,” diyor, “yani A tarhı için 12 torba gerekir.”
 
 Kesmek alanı değiştirmez, taşımak da değiştirmez. Böylece Kim, eğik bir şeklin alanını Bölüm 6'daki dikdörtgen kuralıyla buldu. Bu bölümde bu fikri tekrar tekrar kullanacaksınız. Bir şekli keseceksiniz, parçaları taşıyacaksınız ve alanını bildiğiniz bir şekil elde edeceksiniz. Sonra kısa bir kural yazacaksınız. Böylece bir dahaki sefere alanı makas kullanmadan bulabileceksiniz.
 

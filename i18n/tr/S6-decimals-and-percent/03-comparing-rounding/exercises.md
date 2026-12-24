@@ -39,7 +39,7 @@ Bir ondalık basamağa yuvarlayın. (a) 3.84 (b) 3.85 (c) 0.719 (d) 5.96 (e) 12.
 :::
 
 ::: exercise exr:rnd-errors {level=2}
-Ben, $7 < 65$ olduğu için $1.7 < 1.65$ olduğunu söylüyor. Kim, onda birler yüzde birlerden büyük olduğu için $0.8 > 0.85$ olduğunu söylüyor. Her çocuğun hatasını açıklayın. Sonra her çift için doğru işareti yazın.
+Eren, $7 < 65$ olduğu için $1.7 < 1.65$ olduğunu söylüyor. Kim, onda birler yüzde birlerden büyük olduğu için $0.8 > 0.85$ olduğunu söylüyor. Her çocuğun hatasını açıklayın. Sonra her çift için doğru işareti yazın.
 :::
 
 ::: exercise exr:rnd-race {level=2}
@@ -59,15 +59,15 @@ Bu sayılardan hangileri en yakın doğal sayıya yuvarlanınca 6 olur? 5.5, 5.4
 :::
 
 ::: exercise exr:rnd-scale {level=2}
-Lan'ın evdeki tartısı kütleyi bir ondalık basamakla gösteriyor. (a) 2.3 kg, 2.25 kg ve 2.08 kg olan balkabakları için tartı ne gösterir? (b) Lan'ın tartısı, kendi balkabağının mı yoksa Ben'in balkabağının mı daha ağır olduğunu gösterebilir mi? Açıklayın.
+Canan'ın evdeki tartısı kütleyi bir ondalık basamakla gösteriyor. (a) 2.3 kg, 2.25 kg ve 2.08 kg olan balkabakları için tartı ne gösterir? (b) Canan'ın tartısı, kendi balkabağının mı yoksa Eren'in balkabağının mı daha ağır olduğunu gösterebilir mi? Açıklayın.
 :::
 
 ::: exercise exr:rnd-apples {level=2}
-Lan üç torba elma alıyor. Kütleleri 1.8 kg, 2.3 kg ve 0.9 kg. Her kütleyi en yakın tam kilograma yuvarlayın. Yuvarlanmış kütleleri toplayın. Lan yaklaşık kaç kilogram elma alıyor?
+Canan üç torba elma alıyor. Kütleleri 1.8 kg, 2.3 kg ve 0.9 kg. Her kütleyi en yakın tam kilograma yuvarlayın. Yuvarlanmış kütleleri toplayın. Canan yaklaşık kaç kilogram elma alıyor?
 :::
 
 ::: exercise exr:rnd-how-many {level=3}
-Ben, iki ondalık basamaklı bir sayı tutuyor. Bir ondalık basamağa yuvarlandığında sayı 2.5 oluyor. Ben'in sayısı ne olabilir? Bütün sayıları yazın ve sayın.
+Eren, iki ondalık basamaklı bir sayı tutuyor. Bir ondalık basamağa yuvarlandığında sayı 2.5 oluyor. Eren'in sayısı ne olabilir? Bütün sayıları yazın ve sayın.
 :::
 
 ::: exercise exr:rnd-closest {level=3}
@@ -75,7 +75,7 @@ Ben, iki ondalık basamaklı bir sayı tutuyor. Bir ondalık basamağa yuvarland
 :::
 
 ::: exercise exr:rnd-twice {level=3}
-Kim, üç ondalık basamaklı bir sayıyı iki basamağa yuvarlıyor. Sonra cevabını bir basamağa yuvarlıyor. Ben aynı sayıyı tek adımda bir basamağa yuvarlıyor. Farklı cevaplar buluyorlar. Bunu yapan bir sayı bulun. Kim mi haklı, Ben mi?
+Kim, üç ondalık basamaklı bir sayıyı iki basamağa yuvarlıyor. Sonra cevabını bir basamağa yuvarlıyor. Eren aynı sayıyı tek adımda bir basamağa yuvarlıyor. Farklı cevaplar buluyorlar. Bunu yapan bir sayı bulun. Kim mi haklı, Eren mi?
 :::
 
 ::: exercise exr:rnd-secret {level=3}
@@ -84,7 +84,7 @@ Gizli sayıyı bulun. İki ondalık basamağı var ve 4 ile 5 arasında. En yak�
 
 ## Konuşalım
 
-- Balkabaklarının hikâyesini bir yetişkine anlatın. Ben neden yanıldı? Kim neden yanıldı?
+- Balkabaklarının hikâyesini bir yetişkine anlatın. Eren neden yanıldı? Kim neden yanıldı?
 - Bir yetişkine yuvarlanmış sayıları nerede gördüğünü sorun: bir tartıda, bir termometrede, bir kronometrede ya da bir haritada. Ekrandaki sayı kesin midir?
 - 0.35'ten hemen sonra gelen bir ondalık gösterim var mı? Bir sayı doğrusuyla açıklayın.
 - 3 ve 3.0 sayıları eşittir. 0 size ne zaman bir şey söyler?

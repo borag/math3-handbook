@@ -73,5 +73,5 @@ Bir öğrenci şekilde bir Z görür ve iki açının eşit olduğunu yazar. Z, 
 ::: check chk:apl-transversal
 1. @fig:apl-eight içinde $6$ numaralı açının yöndeşi hangi açıdır? $4$ numaralı açının iç tersi hangi açıdır?
 2. Çiftin adını söyleyin: $3$ ile $6$ numaralı açılar; $5$ ile $1$ numaralı açılar; $5$ ile $7$ numaralı açılar.
-3. Lan şöyle diyor: “@fig:apl-eight içindeki $3$ ve $5$ numaralı açılar iç ters açılardır, bu yüzden eşittir.” Lan haklı mı?
+3. Canan şöyle diyor: “@fig:apl-eight içindeki $3$ ve $5$ numaralı açılar iç ters açılardır, bu yüzden eşittir.” Canan haklı mı?
 :::

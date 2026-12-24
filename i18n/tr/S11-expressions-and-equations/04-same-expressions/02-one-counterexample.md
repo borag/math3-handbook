@@ -35,7 +35,7 @@ Her iddia yanlıştır. Birer karşı örnek verip kontrol ediyoruz.
 :::
 
 ::: example ex:sam-not-counter (Karşı örnek değil)
-İddia: $(2x)^2 = 4x^2$. Ben $x = 3$ deniyor. Sol taraf $6^2 = 36$. Sağ taraf $4 \cdot 9 = 36$. Değerler aynıdır, bu yüzden $x = 3$ bir karşı örnek değildir. İddia doğrudur, çünkü $(2x)^2 = 2x \cdot 2x = 4 \cdot x \cdot x$.
+İddia: $(2x)^2 = 4x^2$. Eren $x = 3$ deniyor. Sol taraf $6^2 = 36$. Sağ taraf $4 \cdot 9 = 36$. Değerler aynıdır, bu yüzden $x = 3$ bir karşı örnek değildir. İddia doğrudur, çünkü $(2x)^2 = 2x \cdot 2x = 4 \cdot x \cdot x$.
 :::
 
 ## Karşı örnek nasıl aranır

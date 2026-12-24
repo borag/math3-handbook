@@ -58,7 +58,7 @@ Veriler 12, 15, 16, 18, 19, 21, 22, 25'tir.
 :::
 
 ::: exercise exr:spr-players {level=2}
-Kim beş oyunda 8, 10, 12, 10, 10 puan, Ben ise 2, 18, 6, 14, 10 puan aldı. Her oyuncunun aritmetik ortalamasını ve ortalama mutlak sapmasını bulun. Hangi oyuncu daha güvenilirdir?
+Kim beş oyunda 8, 10, 12, 10, 10 puan, Eren ise 2, 18, 6, 14, 10 puan aldı. Her oyuncunun aritmetik ortalamasını ve ortalama mutlak sapmasını bulun. Hangi oyuncu daha güvenilirdir?
 :::
 
 ::: exercise exr:spr-five {level=2}

@@ -37,7 +37,7 @@ Bir ölçekte 0'da ve 1'de birer sayı var ve aralarında 10 aralık var. Her ad
 :::
 
 ::: pitfall pit:lgraph-tenth-step (Her adım 0.1 değildir)
-Ben, saat 10'daki noktayı okuyor. Nokta 38'in iki çizgi üstündedir, bu yüzden 38.2 °C diyor. Her çizginin onda bir olduğunu düşünüyor. Önce 37 ile 38 arasındaki aralıkları sayın: 5 tanedir, yani her çizgi 0.2'dir ve ölçüm 38.4 °C'dir.
+Eren, saat 10'daki noktayı okuyor. Nokta 38'in iki çizgi üstündedir, bu yüzden 38.2 °C diyor. Her çizginin onda bir olduğunu düşünüyor. Önce 37 ile 38 arasındaki aralıkları sayın: 5 tanedir, yani her çizgi 0.2'dir ve ölçüm 38.4 °C'dir.
 :::
 
 ::: pitfall pit:lgraph-break (Zikzağa bakın)

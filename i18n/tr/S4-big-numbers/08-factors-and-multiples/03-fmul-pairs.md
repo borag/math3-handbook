@@ -47,7 +47,7 @@ Bu yüzden yalnızca küçük çarpanları denemeniz yeter. Denediğiniz sayı e
 :::
 
 ::: pitfall pit:fmul-stop-early (Çok erken durmayın)
-Ben, 36'nın çarpanlarını buluyor: 1 ve 36, 2 ve 18, 3 ve 12, 4 ve 9. Sonra 5'i deniyor. 5, 36'yı bölmediği için duruyor. 6 ile 6 çiftini kaçırdı. Bir sayının bölmemesi durmak için bir neden değildir. Yalnızca sıradaki sayı zaten bir çiftin içindeyse durun.
+Eren, 36'nın çarpanlarını buluyor: 1 ve 36, 2 ve 18, 3 ve 12, 4 ve 9. Sonra 5'i deniyor. 5, 36'yı bölmediği için duruyor. 6 ile 6 çiftini kaçırdı. Bir sayının bölmemesi durmak için bir neden değildir. Yalnızca sıradaki sayı zaten bir çiftin içindeyse durun.
 :::
 
 ::: check chk:fmul-pairs

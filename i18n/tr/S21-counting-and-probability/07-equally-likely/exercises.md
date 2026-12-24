@@ -47,7 +47,7 @@ LETTER sözcüğünün altı harfi rastgele bir sırayla yan yana diziliyor. İk
 :::
 
 ::: exercise exr:eql-round-table {level=2}
-Aralarında Ana ve Ben'in de bulunduğu sekiz kişi, 8 sandalyeli yuvarlak bir masaya rastgele bir sırayla oturuyor. Ana ile Ben'in yan yana oturma olasılığını bulun. @ex:eql-seats içindeki sıra ile karşılaştırın.
+Aralarında Ana ve Eren'in de bulunduğu sekiz kişi, 8 sandalyeli yuvarlak bir masaya rastgele bir sırayla oturuyor. Ana ile Eren'in yan yana oturma olasılığını bulun. @ex:eql-seats içindeki sıra ile karşılaştırın.
 :::
 
 ::: exercise exr:eql-months {level=2}

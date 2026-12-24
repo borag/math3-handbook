@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in 7 pulu var. Beş pul koyu, iki pul beyaz. Hepsi birlikte 7 eder. Koyu pullar bir **parça**, beyaz pullar öbür parçadır. 7 pulun hepsi birlikte **bütün**dür. İki parça bütünü oluşturur: 5 ile 2, 7 eder.
+Eren'in 7 pulu var. Beş pul koyu, iki pul beyaz. Hepsi birlikte 7 eder. Koyu pullar bir **parça**, beyaz pullar öbür parçadır. 7 pulun hepsi birlikte **bütün**dür. İki parça bütünü oluşturur: 5 ile 2, 7 eder.
 
 Bunu bir **sayı bağı** olarak çizebiliriz. Sayı bağında üç daire vardır. Bütün üstteki dairede, iki parça onun altındaki dairelerdedir. Çizgiler her parçayı bütüne bağlar. @fig:bond-seven içinde 7 için pullar ve sayı bağı gösteriliyor.
 
@@ -17,7 +17,7 @@ Bunu bir **sayı bağı** olarak çizebiliriz. Sayı bağında üç daire vardı
 Sayı bağı iki yönde okunur. Parçalardan bütüne okuyun: 5 ile 2, 7 eder. Bütünden parçalara okuyun: 7, 5 ile 2'dir. İki okuma da doğrudur.
 
 ::: example ex:bond-crayons (Boya kalemleri için bir sayı bağı)
-@fig:crayons-opening içindeki Lan'ın boya kalemleri bir sayı bağı oluşturur. Bütün 10'dur. Bir parça kutudaki 6 boya kalemidir. Öbür parça masadaki 4 boya kalemidir. Yani 10, 6 ile 4'tür.
+@fig:crayons-opening içindeki Canan'ın boya kalemleri bir sayı bağı oluşturur. Bütün 10'dur. Bir parça kutudaki 6 boya kalemidir. Öbür parça masadaki 4 boya kalemidir. Yani 10, 6 ile 4'tür.
 :::
 
 ::: pitfall pit:whole-on-top (Hiçbir parça bütünden büyük değildir)

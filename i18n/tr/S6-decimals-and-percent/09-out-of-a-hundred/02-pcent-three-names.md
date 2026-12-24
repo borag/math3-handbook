@@ -35,7 +35,7 @@ Bir ondalık gösterimi yüzde olarak yazmak için yüzde birlerini sayın. Bir 
 :::
 
 ::: pitfall pit:pcent-eight (%8 değeri 0.8 değildir)
-Lan %8 değerini 0.8 diye yazıyor. Ama 0.8, 8 tane onda birdir; bu da 80 tane yüzde bir, yani %80 eder. %8 sayısı 8 tane yüzde birdir, bu yüzden 8 rakamı yüzde birler basamağına yazılmalıdır: %8 = 0.08. Aynı şekilde 0.4, %40'tır, %4 değil. Emin değilseniz sayıyı yüzlük bir karede boyayın: %8, 8 hücredir; 0.8 ise 8 sütundur.
+Canan %8 değerini 0.8 diye yazıyor. Ama 0.8, 8 tane onda birdir; bu da 80 tane yüzde bir, yani %80 eder. %8 sayısı 8 tane yüzde birdir, bu yüzden 8 rakamı yüzde birler basamağına yazılmalıdır: %8 = 0.08. Aynı şekilde 0.4, %40'tır, %4 değil. Emin değilseniz sayıyı yüzlük bir karede boyayın: %8, 8 hücredir; 0.8 ise 8 sütundur.
 :::
 
 ## Temel yüzdeler

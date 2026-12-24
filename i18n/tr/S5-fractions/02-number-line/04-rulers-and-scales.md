@@ -21,7 +21,7 @@ Sayı doğrularını her gün görürsünüz. Bir cetvel bir sayı doğrusudur. 
 Her santimetrenin orta çizgisi biraz daha uzundur. Santimetrenin başından 5 mm uzaktadır. 10 küçük adımın beşi santimetrenin yarısıdır. Yani 5 mm, $\frac{5}{10}$ cm'dir ve aynı zamanda $\frac{1}{2}$ cm'dir. İkinci ok 2 cm'yi ve üstüne yarım santimetreyi gösterir.
 
 ::: example ex:line-pencil (Kurşun kalem ne kadar uzun?)
-Ben kısa bir kurşun kalemi cetvelin üzerine koyar. Bir ucu 0'dadır. Öbür ucu 4 cm'den 3 küçük adım sonradır. Kalemin uzunluğu ne kadardır? 4 cm ve 3 mm uzunluğundadır. 3 mm, bir santimetrenin $\frac{3}{10}$'üdür. Yani kalem 4 cm ve $\frac{3}{10}$ cm uzunluğundadır.
+Eren kısa bir kurşun kalemi cetvelin üzerine koyar. Bir ucu 0'dadır. Öbür ucu 4 cm'den 3 küçük adım sonradır. Kalemin uzunluğu ne kadardır? 4 cm ve 3 mm uzunluğundadır. 3 mm, bir santimetrenin $\frac{3}{10}$'üdür. Yani kalem 4 cm ve $\frac{3}{10}$ cm uzunluğundadır.
 :::
 
 ::: pitfall pit:line-ruler-zero (0'dan başlayın)

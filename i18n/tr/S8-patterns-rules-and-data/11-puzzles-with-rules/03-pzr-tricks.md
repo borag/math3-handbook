@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim, Ben'e bir sayı numarası gösteriyor. “Bir sayı tut. 5 ekle. İki katını al. 4 çıkar. Yarıya böl. İlk tuttuğun sayıyı çıkar.” Sonra “Cevabın 3.” diyor. Kim haklı ve her sayıyla haklı.
+Kim, Eren'e bir sayı numarası gösteriyor. “Bir sayı tut. 5 ekle. İki katını al. 4 çıkar. Yarıya böl. İlk tuttuğun sayıyı çıkar.” Sonra “Cevabın 3.” diyor. Kim haklı ve her sayıyla haklı.
 
 7 ile deneyin: $7 + 5 = 12$, sonra 24, sonra 20, sonra 10 ve $10 - 7 = 3$. 50 ile deneyin: yine 3 bulursunuz. Ama birkaç deneme, numaranın her sayı için işe yaradığını göstermez. Bir harf bunu gösterebilir.
 
@@ -29,7 +29,7 @@ Bir sayı tutun. Onu 3 ile çarpın. 6 ekleyin. 3'e bölün. 2 çıkarın. Bir h
 :::
 
 ::: pitfall pit:pzr-few-tries (Birkaç deneme bir kuralı ispatlamaz)
-Ben bir numarayı 1, 2 ve 3 ile deniyor ve her seferinde işe yarıyor. “Her zaman işe yarar.” diyor. Ama bir numara küçük sayılar için işe yarayıp başka sayılar için yanlış olabilir. Adımları bir harfle yazın: o zaman her sayı için işe yaradığını görebilirsiniz.
+Eren bir numarayı 1, 2 ve 3 ile deniyor ve her seferinde işe yarıyor. “Her zaman işe yarar.” diyor. Ama bir numara küçük sayılar için işe yarayıp başka sayılar için yanlış olabilir. Adımları bir harfle yazın: o zaman her sayı için işe yaradığını görebilirsiniz.
 :::
 
 ::: check chk:pzr-tricks

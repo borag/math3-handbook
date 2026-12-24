@@ -47,7 +47,7 @@ Kim, 15 keki tabaklara koyuyor ve her tabağa 5 kek koyuyor. Kaç tabağa ihtiya
 :::
 
 ::: exercise exr:eqg-coins {level=2}
-Ben'in 10'luk 6 madenî parası var. Kaç parası var?
+Eren'in 10'luk 6 madenî parası var. Kaç parası var?
 :::
 
 ::: exercise exr:eqg-bigger {level=2}
@@ -59,7 +59,7 @@ $4 \times 5$ ile $5 \times 3$ işlemlerinden hangisi daha fazla? Ne kadar fazla?
 :::
 
 ::: exercise exr:eqg-boxes-and-more {level=3}
-Bir kutuya 6 yumurta sığıyor. Lan'ın 2 dolu kutusu ve 4 yumurtası daha var. Kaç yumurtası var?
+Bir kutuya 6 yumurta sığıyor. Canan'ın 2 dolu kutusu ve 4 yumurtası daha var. Kaç yumurtası var?
 :::
 
 ::: exercise exr:eqg-two-stories {level=3}

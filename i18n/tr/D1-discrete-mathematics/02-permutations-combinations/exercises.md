@@ -18,7 +18,7 @@ Bir kulübün 12 üyesi var.
 Altı arkadaş sinemaya gidiyor.
 
 1. 6 koltuklu bir sırada kaç yolla oturabilirler?
-2. Ana ile Ben yan yana oturmak zorundaysa kaç yolla oturabilirler?
+2. Ana ile Eren yan yana oturmak zorundaysa kaç yolla oturabilirler?
 3. Birbirinden döndürmeyle elde edilen düzenler aynı sayılırsa yuvarlak bir masada kaç yolla oturabilirler?
 :::
 

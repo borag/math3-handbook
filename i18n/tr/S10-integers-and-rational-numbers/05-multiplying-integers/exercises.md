@@ -111,7 +111,7 @@ Soğuk bir gecede sıcaklık sabit bir hızla her saat 2 derece düşüyor. Gece
 :::
 
 ::: exercise exr:imu-account {level=2}
-Lan her hafta birikimlerinden 15 harcıyor ve hiç para biriktirmiyor.
+Canan her hafta birikimlerinden 15 harcıyor ve hiç para biriktirmiyor.
 
 1. Birikimlerinin bir haftadaki değişimini işaretli bir sayı olarak yazın.
 2. 6 haftadaki değişimi bulun.

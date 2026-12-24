@@ -27,20 +27,20 @@ Milimetre küçük bir birimdir. Bir madenî para yaklaşık 2 mm kalınlığın
 Milimetre sayısı, santimetre sayısının on katıdır. Yani 6 cm, 60 mm; 12 cm, 120 mm'dir. Ters yönde, 70 mm, $70 \div 10 = 7$ cm'dir.
 
 ::: pitfall pit:kgl-count-marks (Çizgileri değil, aralıkları sayın)
-Ben bir boncuğu ölçüyor. Boncuk 0'da başlıyor ve 0'dan sonraki beşinci küçük çizgide bitiyor. Ben çizgileri 0 çizgisinden başlayarak sayıyor ve 6 mm diyor. Ama bir milimetre, iki çizgi arasındaki bir aralıktır, bir çizgi değil. 0 çizgisinden beşinci çizgiye kadar 5 aralık vardır, bu yüzden boncuk 5 mm uzunluğundadır. S2, Bölüm 9'daki gibi aralıkları sayın.
+Eren bir boncuğu ölçüyor. Boncuk 0'da başlıyor ve 0'dan sonraki beşinci küçük çizgide bitiyor. Eren çizgileri 0 çizgisinden başlayarak sayıyor ve 6 mm diyor. Ama bir milimetre, iki çizgi arasındaki bir aralıktır, bir çizgi değil. 0 çizgisinden beşinci çizgiye kadar 5 aralık vardır, bu yüzden boncuk 5 mm uzunluğundadır. S2, Bölüm 9'daki gibi aralıkları sayın.
 :::
 
 ## Büyük bir birim: kilometre
 
 Bir kasabadan sonraki kasabaya giden yol binlerce metre uzunluğundadır. Uzun mesafeler için daha büyük bir birim kullanırız. Bir **kilometre**, 1000 metredir. Bunu km diye yazarız. Yani 1 km, 1000 m'dir.
 
-Lan'ın okulu evinden 1 km uzaktadır. Yürüyüş yolunda her 100 m'de bir lamba direği var. @fig:kgl-km-line içindeki resme bakın.
+Canan'ın okulu evinden 1 km uzaktadır. Yürüyüş yolunda her 100 m'de bir lamba direği var. @fig:kgl-km-line içindeki resme bakın.
 
 ::: figure fig:kgl-km-line {fig=s4-kgl-km-line width=1}
-Lan'ın okula giden yolu, metre cinsinden bir sayı doğrusu üzerinde. Her 100 m'de bir çizgi var. 100 m'lik on sıçrama 1000 m eder, bu da 1 km'dir.
+Canan'ın okula giden yolu, metre cinsinden bir sayı doğrusu üzerinde. Her 100 m'de bir çizgi var. 100 m'lik on sıçrama 1000 m eder, bu da 1 km'dir.
 :::
 
-Lan 10 lamba direğinin yanından geçer. Bir direkten sonraki direğe her adım 100 m'dir ve $10 \times 100 = 1000$. Yani yürüyüş 1000 m'dir, bu da 1 km'dir.
+Canan 10 lamba direğinin yanından geçer. Bir direkten sonraki direğe her adım 100 m'dir ve $10 \times 100 = 1000$. Yani yürüyüş 1000 m'dir, bu da 1 km'dir.
 
 ::: example ex:kgl-km-farm (Çiftliğe üç kilometre)
 @fig:kgl-opening içindeki tabela 3 km diyor. Bu kaç metredir? Kim'in evinden okula olan 600 m'den fazla mı, az mı?

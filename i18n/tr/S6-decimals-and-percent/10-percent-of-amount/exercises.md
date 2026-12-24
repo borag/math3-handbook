@@ -47,7 +47,7 @@ A dükkânı bir oyuncağı 120'ye %25 indirimle satıyor. B dükkânı aynı oy
 :::
 
 ::: exercise exr:pcof-quiz-order {level=2}
-Ben 25 üzerinden 18, Lan 20 üzerinden 14, Kim 50 üzerinden 36 alıyor. Her puanı yüzde olarak yazın. Üç çocuğu en yüksek yüzdeden en düşüğe doğru sıralayın.
+Eren 25 üzerinden 18, Canan 20 üzerinden 14, Kim 50 üzerinden 36 alıyor. Her puanı yüzde olarak yazın. Üç çocuğu en yüksek yüzdeden en düşüğe doğru sıralayın.
 :::
 
 ::: exercise exr:pcof-class {level=2}
@@ -55,7 +55,7 @@ Bir sınıfta 25 çocuk var. Bunların %40'ı okula yürüyerek, %20'si otobüsl
 :::
 
 ::: exercise exr:pcof-check {level=2}
-Lan, 300'ün %48'ini buluyor ve 1440 elde ediyor. Ben ise 144 buluyor. Bir tahmin kullanarak kimin haklı olduğunu söyleyin. Öbür çocuk nerede yanlış yaptı?
+Canan, 300'ün %48'ini buluyor ve 1440 elde ediyor. Eren ise 144 buluyor. Bir tahmin kullanarak kimin haklı olduğunu söyleyin. Öbür çocuk nerede yanlış yaptı?
 :::
 
 ::: exercise exr:pcof-game-tie {level=3}
@@ -63,7 +63,7 @@ Lan, 300'ün %48'ini buluyor ve 1440 elde ediyor. Ben ise 144 buluyor. Bir tahmi
 :::
 
 ::: exercise exr:pcof-quiz-target {level=3}
-(a) Bir sınavda 20 soru var. Kaç doğru cevap en az %80 verir? (b) Başka bir sınavda 25 soru var. Lan en az %90 istiyor. 22 doğru cevap yeterli mi? Yeterli olan en küçük doğru cevap sayısı kaçtır?
+(a) Bir sınavda 20 soru var. Kaç doğru cevap en az %80 verir? (b) Başka bir sınavda 25 soru var. Canan en az %90 istiyor. 22 doğru cevap yeterli mi? Yeterli olan en küçük doğru cevap sayısı kaçtır?
 :::
 
 ::: exercise exr:pcof-flour {level=3}

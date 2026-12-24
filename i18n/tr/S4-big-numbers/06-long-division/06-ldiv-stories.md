@@ -25,7 +25,7 @@ Kim'in 100 tane 1'lik madenî parası var. Bunları 8 arkadaşına, her birine a
 :::
 
 ::: pitfall pit:ldiv-half-bus (Otobüsün bir parçası olmaz)
-Ben şöyle yazıyor: “Bize 4 kalan 22 otobüs gerekir.” Ama kimse “4 kalan 22” otobüs kiralayamaz. Soru otobüs sayısını soruyor ve artan 22 çocuğa koca bir otobüs gerekir. Cevabı hikâyenin sözcükleriyle yazın: 5 otobüs.
+Eren şöyle yazıyor: “Bize 4 kalan 22 otobüs gerekir.” Ama kimse “4 kalan 22” otobüs kiralayamaz. Soru otobüs sayısını soruyor ve artan 22 çocuğa koca bir otobüs gerekir. Cevabı hikâyenin sözcükleriyle yazın: 5 otobüs.
 :::
 
 ## Oyun: Büyük kalan

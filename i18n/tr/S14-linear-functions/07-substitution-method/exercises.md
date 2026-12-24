@@ -40,7 +40,7 @@ Her sistemin ilk denklemi $y = 4x + 1$'dir. Sistemi yerine koyma yöntemiyle ç�
 :::
 
 ::: exercise exr:sub-check-pair {level=1}
-Lan, $(2, 3)$ ikilisinin $x + 2y = 8$, $3x - y = 3$ sisteminin çözümü olduğunu söylüyor. İddiasını her iki denklemde kontrol edin. Sonra sistemi yerine koyma yöntemiyle çözün. Sistemin ikinci bir çözümü olabilir mi?
+Canan, $(2, 3)$ ikilisinin $x + 2y = 8$, $3x - y = 3$ sisteminin çözümü olduğunu söylüyor. İddiasını her iki denklemde kontrol edin. Sonra sistemi yerine koyma yöntemiyle çözün. Sistemin ikinci bir çözümü olabilir mi?
 :::
 
 ::: exercise exr:sub-share {level=1}

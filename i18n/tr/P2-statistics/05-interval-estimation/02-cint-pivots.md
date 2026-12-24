@@ -85,8 +85,8 @@ Solda: kütlesi 0.025 olan kuyrukları 2.700 ve 19.023 noktalarında kesilmiş $
 
 Aynı yöntem normal modelin dışında da işler. $X_1, \ldots, X_n$ hızı $\lambda$ olan üstel değişkenlerse $\lambda X_i$ hızı 1 olan üstel değişkendir ve $2\lambda X_i$ değişkeni $\chi^2(2)$ dağılımına sahiptir, çünkü $\chi^2(2)$ ortalaması 2 olan üstel dağılımdır. @prop:sdist-chi-squared-additive gereğince $2 \lambda \sum_i X_i$ pivotu $\chi^2(2n)$ dağılımına sahiptir.
 
-::: example ex:cint-exponential-rate (Lan'ın bekleme süreleri)
-Lan'ın Bölüm 4'teki beş bekleme süresinin toplamı $\sum x_i = 6.5$ dakikadır (@ex:mle-exponential-likelihood); en çok olabilirlik kestirimi $\hat\lambda = \frac{5}{6.5} = 0.769$'dur. $\chi^2_{10, 0.975} = 3.247$ ve $\chi^2_{10, 0.025} = 20.483$ ile $3.247 \le 2\lambda \cdot 6.5 \le 20.483$ olayı, dakika başına hız için $\%95$'lik şu aralığı verir:
+::: example ex:cint-exponential-rate (Canan'ın bekleme süreleri)
+Canan'ın Bölüm 4'teki beş bekleme süresinin toplamı $\sum x_i = 6.5$ dakikadır (@ex:mle-exponential-likelihood); en çok olabilirlik kestirimi $\hat\lambda = \frac{5}{6.5} = 0.769$'dur. $\chi^2_{10, 0.975} = 3.247$ ve $\chi^2_{10, 0.025} = 20.483$ ile $3.247 \le 2\lambda \cdot 6.5 \le 20.483$ olayı, dakika başına hız için $\%95$'lik şu aralığı verir:
 $$ \Bigl[ \frac{3.247}{13}, \frac{20.483}{13} \Bigr] = [0.250, 1.576] $$
 Beş değer, hızı altı kattan fazla bir çarpanla belirsiz bırakır.
 :::

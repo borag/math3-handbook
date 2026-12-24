@@ -6,13 +6,13 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: "Bora Gonul"
 ---
 
-Ana'nın kumbarasında 4 avro var ve her hafta 3 avro biriktiriyor. Ben'in 10 avrosu var ve her hafta 1 avro biriktiriyor. $x$ hafta sonra Ana'nın $3x + 4$ avrosu, Ben'in $x + 10$ avrosu olur. Ne zaman aynı miktarda paraları olur? Bu, yine $3x + 4 = x + 10$ sorusudur, Mia'nın bilyelerinin denklemi. @fig:bot-table bu soruyu bir [[table-of-values|değer tablosu]] ile cevaplar.
+Ana'nın kumbarasında 4 avro var ve her hafta 3 avro biriktiriyor. Eren'in 10 avrosu var ve her hafta 1 avro biriktiriyor. $x$ hafta sonra Ana'nın $3x + 4$ avrosu, Eren'in $x + 10$ avrosu olur. Ne zaman aynı miktarda paraları olur? Bu, yine $3x + 4 = x + 10$ sorusudur, Mia'nın bilyelerinin denklemi. @fig:bot-table bu soruyu bir [[table-of-values|değer tablosu]] ile cevaplar.
 
 ::: figure fig:bot-table {fig=s11-bot-table width=0.85}
-Ana ve Ben'in hafta hafta birikimleri. 3. haftada ikisinin de 13 avrosu var. Son satır, Ana'nın parasının Ben'inkinden farkını gösterir: fark her hafta 2 artar, bu yüzden yalnızca 3. haftada 0 olur.
+Ana ve Eren'in hafta hafta birikimleri. 3. haftada ikisinin de 13 avrosu var. Son satır, Ana'nın parasının Eren'inkinden farkını gösterir: fark her hafta 2 artar, bu yüzden yalnızca 3. haftada 0 olur.
 :::
 
-Tabloyu soldan sağa okuyun. Başlangıçta Ben'in 6 avro fazlası var. Ana her hafta Ben'den 2 avro daha fazla biriktirdiği için fark 2 azalır. 3 hafta sonra fark 0 olur ve ikisinin de 13 avrosu olur. Ondan sonra Ana'nın daha fazla parası olur. Böylece $x = 3$ çözümdür ve son satır başka bir çözüm olmadığını gösterir.
+Tabloyu soldan sağa okuyun. Başlangıçta Eren'in 6 avro fazlası var. Ana her hafta Eren'den 2 avro daha fazla biriktirdiği için fark 2 azalır. 3 hafta sonra fark 0 olur ve ikisinin de 13 avrosu olur. Ondan sonra Ana'nın daha fazla parası olur. Böylece $x = 3$ çözümdür ve son satır başka bir çözüm olmadığını gösterir.
 
 ## Tablo yöntemi
 
@@ -30,7 +30,7 @@ Adım 3. Satırlar arasındaki farka bakın. Fark, bir sütundan sonrakine geçe
 
 ## Grafik yöntemi
 
-$3x + 4 = x + 10$ denkleminin her iki tarafını da birer doğru olarak çizebiliriz. Ana için $(x, 3x + 4)$ noktalarını, Ben için $(x, x + 10)$ noktalarını alın. Her nokta kümesi, @fig:bot-graph içindeki gibi bir doğru üzerinde durur. İki doğru tek bir noktada kesişir.
+$3x + 4 = x + 10$ denkleminin her iki tarafını da birer doğru olarak çizebiliriz. Ana için $(x, 3x + 4)$ noktalarını, Eren için $(x, x + 10)$ noktalarını alın. Her nokta kümesi, @fig:bot-graph içindeki gibi bir doğru üzerinde durur. İki doğru tek bir noktada kesişir.
 
 ::: figure fig:bot-graph {fig=s11-bot-graph width=0.7}
 $y = 3x + 4$ ve $y = x + 10$ doğruları $(3, 13)$ noktasında kesişir. $x = 3$ çözümünü okumak için kesişme noktasından $x$ eksenine bir doğru indirin.
@@ -42,7 +42,7 @@ Kesişme noktasında iki doğrunun da yüksekliği aynıdır. Bu yüzden kesişm
 Bir $s$ sayısı, $y = A$ ve $y = B$ grafikleri birinci koordinatı $s$ olan bir noktada kesiştiğinde ve yalnızca bu durumda $A = B$ denkleminin bir çözümüdür. Birinci dereceden denklem için grafikler doğrulardır. Eğimleri farklı iki doğru tam olarak bir noktada kesişir. Bu, @prop:bot-one-solution ile örtüşür.
 :::
 
-Bir doğrunun eğimi, $x$'in katsayısıdır. Ana'nın doğrusu sağa doğru her 1 adımda 3 yükselir, Ben'in doğrusu ise 1 yükselir. Bölüm 12 ve sonraki ciltler eğimi daha ayrıntılı anlatır.
+Bir doğrunun eğimi, $x$'in katsayısıdır. Ana'nın doğrusu sağa doğru her 1 adımda 3 yükselir, Eren'in doğrusu ise 1 yükselir. Bölüm 12 ve sonraki ciltler eğimi daha ayrıntılı anlatır.
 
 ## Tablo cevabı kaçırdığında
 

@@ -127,7 +127,7 @@ $A$ açısı $AB$ ve $AC$ kenarları arasındadır, ama $ABC$'nin verilen kenarl
 :::
 
 ::: solution exr:smr-mirror
-$T$ ağacın ayağı, $P$ tepesi, $M$ ayna, $L$ ise Lan'ın gözlerinin ($E$) tam altındaki zemin noktası olsun. $PM$ ve $ME$ ışınları zeminle eşit açılar yapar, bu yüzden $\angle PMT = \angle EML$ olur. Ağaç ve Lan dik durur, bu yüzden $T$ ve $L$'deki açılar dik açıdır. AA gereğince $\triangle PTM \sim \triangle ELM$ ve $PT / EL = TM / LM$. Yani $PT = 1.5 \cdot \tfrac{12}{1.6} = 11.25$ m.
+$T$ ağacın ayağı, $P$ tepesi, $M$ ayna, $L$ ise Canan'ın gözlerinin ($E$) tam altındaki zemin noktası olsun. $PM$ ve $ME$ ışınları zeminle eşit açılar yapar, bu yüzden $\angle PMT = \angle EML$ olur. Ağaç ve Canan dik durur, bu yüzden $T$ ve $L$'deki açılar dik açıdır. AA gereğince $\triangle PTM \sim \triangle ELM$ ve $PT / EL = TM / LM$. Yani $PT = 1.5 \cdot \tfrac{12}{1.6} = 11.25$ m.
 :::
 
 ::: solution exr:smr-half-area

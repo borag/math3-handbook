@@ -85,7 +85,7 @@ $D = 8 > 0$, $S = 4$, $P = 2$. (a) Toplam $S + 2 = 6$, çarpım $P + S + 1 = 7$:
 :::
 
 ::: solution exr:vieta-error
-Lan: $3 + \frac13 = \frac{10}{3}$ toplamı ve $1$ çarpımı, $\frac{10}{3}$ ve $\frac33$ ile uyuşuyor. Lan haklıdır. Minh: $-21$ çarpımı doğrudur, ama $7 - 3 = 4$ toplamı $-4$ olmalıdır. Kökler $-7$ ve $3$'tür.
+Canan: $3 + \frac13 = \frac{10}{3}$ toplamı ve $1$ çarpımı, $\frac{10}{3}$ ve $\frac33$ ile uyuşuyor. Canan haklıdır. Minh: $-21$ çarpımı doğrudur, ama $7 - 3 = 4$ toplamı $-4$ olmalıdır. Kökler $-7$ ve $3$'tür.
 :::
 
 ::: solution exr:vieta-parameter-root

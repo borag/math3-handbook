@@ -6,17 +6,17 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan, Ben ve Kim kasabalarındaki bir futbol maçına gidiyor. Maçın sonunda stadyumun büyük panosu kaç kişinin geldiğini gösteriyor. @fig:s4-rnd4-opening içindeki resme bakın.
+Canan, Eren ve Kim kasabalarındaki bir futbol maçına gidiyor. Maçın sonunda stadyumun büyük panosu kaç kişinin geldiğini gösteriyor. @fig:s4-rnd4-opening içindeki resme bakın.
 
 ::: figure fig:s4-rnd4-opening {fig=s4-rnd4-opening width=1}
 Stadyumun panosu kesin kişi sayısını gösteriyor: $24\,873$. Ertesi gün kasaba gazetesi “Maçta yaklaşık $25\,000$ kişi vardı” diye yazıyor.
 :::
 
-Ertesi gün Ben kasaba gazetesini okuyor. “Yaklaşık $25\,000$ kişi geldiğini yazıyor,” diyor. “Ama pano $24\,873$ gösteriyordu. Gazete yanlış mı yazmış?”
+Ertesi gün Eren kasaba gazetesini okuyor. “Yaklaşık $25\,000$ kişi geldiğini yazıyor,” diyor. “Ama pano $24\,873$ gösteriyordu. Gazete yanlış mı yazmış?”
 
 “Yanlış yazmamış,” diyor Kim. “Yaklaşık diyor. $25\,000$'i akılda tutmak kolay ve $24\,873$'e yakın.”
 
-“Ne kadar yakın?” diye soruyor Lan. $24\,873$'ten ileriye doğru sayıyor: 127 daha $25\,000$ eder. “Bu kadar çok kişi için yakın bir sayı,” diyor.
+“Ne kadar yakın?” diye soruyor Canan. $24\,873$'ten ileriye doğru sayıyor: 127 daha $25\,000$ eder. “Bu kadar çok kişi için yakın bir sayı,” diyor.
 
 Gazete sayıyı yuvarladı. S2'de sayıları en yakın onluğa ve en yakın yüzlüğe yuvarladınız. Bu bölümde büyük sayıları en yakın binliğe, on binliğe, yüz binliğe ve milyona yuvarlayacaksınız.
 

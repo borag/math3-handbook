@@ -27,7 +27,7 @@ Birlikleri toplayın. Birler basamağına ne yazarsınız ve ne elde edersiniz? 
 :::
 
 ::: exercise exr:carry-stickers {level=1}
-Lan'ın 38 çıkartması var. Teyzesi ona 45 çıkartma daha veriyor. Lan'ın şimdi kaç çıkartması var?
+Canan'ın 38 çıkartması var. Teyzesi ona 45 çıkartma daha veriyor. Canan'ın şimdi kaç çıkartması var?
 :::
 
 ::: exercise exr:carry-three-digit {level=2}
@@ -35,11 +35,11 @@ Bulun: (a) $345 + 128$ (b) $263 + 154$ (c) $476 + 251$ (d) $589 + 237$. Her sefe
 :::
 
 ::: exercise exr:carry-check-ben {level=2}
-Ben, @fig:carry-practice içindeki üç toplamı yaptı. Hangi cevaplar doğru? Yanlış olan her cevap için neyin yanlış gittiğini söyleyin ve doğru cevabı bulun.
+Eren, @fig:carry-practice içindeki üç toplamı yaptı. Hangi cevaplar doğru? Yanlış olan her cevap için neyin yanlış gittiğini söyleyin ve doğru cevabı bulun.
 :::
 
 ::: figure fig:carry-practice {fig=s2-carry-practice width=0.8}
-Ben'in çalışması. (a) $56 + 37$ (b) $148 + 235$ (c) $264 + 158$.
+Eren'in çalışması. (a) $56 + 37$ (b) $148 + 235$ (c) $264 + 158$.
 :::
 
 ::: exercise exr:carry-farm {level=2}
@@ -67,7 +67,7 @@ Dört kartınız var: 3, 5, 7 ve 8. Her kartı bir kez kullanarak iki tane iki b
 :::
 
 ::: exercise exr:carry-all-change {level=3}
-Ben, üç basamaklı bir sayıya 1 ekliyor. Cevap da üç basamaklı ve üç rakamın hepsi değişiyor. Ben'in sayısı ne olabilir? Bütün sayıları bulun.
+Eren, üç basamaklı bir sayıya 1 ekliyor. Cevap da üç basamaklı ve üç rakamın hepsi değişiyor. Eren'in sayısı ne olabilir? Bütün sayıları bulun.
 :::
 
 ## Konuşalım

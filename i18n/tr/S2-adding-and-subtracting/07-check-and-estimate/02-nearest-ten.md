@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın 47 bilyesi var. Arkadaşı kaç bilyesi olduğunu soruyor ve Lan “yaklaşık 50” diyor. Neden 40 değil de 50? @fig:est-round-ten içindeki sayı doğrusuna bakın. 47, 40 ile 50 arasındadır. 47'den 50'ye 3 adım vardır. 47'den geriye 40'a 7 adım vardır. Demek ki 50 daha yakın olan onluktur.
+Canan'ın 47 bilyesi var. Arkadaşı kaç bilyesi olduğunu soruyor ve Canan “yaklaşık 50” diyor. Neden 40 değil de 50? @fig:est-round-ten içindeki sayı doğrusuna bakın. 47, 40 ile 50 arasındadır. 47'den 50'ye 3 adım vardır. 47'den geriye 40'a 7 adım vardır. Demek ki 50 daha yakın olan onluktur.
 
 ::: figure fig:est-round-ten {fig=s2-est-round-ten width=0.8}
 40'tan 50'ye kadar olan sayılar. 43, 40'a daha yakındır, 47 ise 50'ye daha yakındır. Kesikli çizgi ortadaki 45'i gösterir.
@@ -29,7 +29,7 @@ En yakın onluğa yuvarlayın. 62'nin birliği 2'dir, bu yüzden aşağı yuvarl
 :::
 
 ::: pitfall pit:est-tens-digit-only (Yalnızca onluklara değil, birliklere bakın)
-Ben, “38'in 3 onluğu var” diyerek 38'i 30'a yuvarlıyor. Oysa 38, 40'a 2 adım, 30'a 8 adım uzaktadır. En yakın onluk 40'tır. Yuvarlamak, birlikleri atmak değildir. Aşağıdaki onluk ile yukarıdaki onluk arasında seçim yapmak için birler basamağındaki rakama bakın.
+Eren, “38'in 3 onluğu var” diyerek 38'i 30'a yuvarlıyor. Oysa 38, 40'a 2 adım, 30'a 8 adım uzaktadır. En yakın onluk 40'tır. Yuvarlamak, birlikleri atmak değildir. Aşağıdaki onluk ile yukarıdaki onluk arasında seçim yapmak için birler basamağındaki rakama bakın.
 :::
 
 ::: check chk:est-round-ten

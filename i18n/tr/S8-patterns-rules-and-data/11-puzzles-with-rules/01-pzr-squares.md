@@ -31,7 +31,7 @@ Bir karenin sağ üstünde 2, sol üstünde 4, ortasında 5 var. Kareyi tamamlay
 :::
 
 ::: pitfall pit:pzr-diagonal (Köşegenleri unutmak)
-Lan'ın karesinde her satırın ve her sütunun toplamı 15'tir. Ama bir köşegenin toplamı 12'dir. 8 çizginin hepsini kontrol edin ve 2 köşegeni unutmayın.
+Canan'ın karesinde her satırın ve her sütunun toplamı 15'tir. Ama bir köşegenin toplamı 12'dir. 8 çizginin hepsini kontrol edin ve 2 köşegeni unutmayın.
 :::
 
 ::: check chk:pzr-squares

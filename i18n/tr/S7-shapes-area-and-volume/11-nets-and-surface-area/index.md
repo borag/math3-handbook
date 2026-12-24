@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın elinde boş bir mısır gevreği kutusu var. Kutunun bazı ayrıtlarını makasla kesiyor ve kutuyu masanın üzerinde düz bir biçimde açıyor. @fig:nets-opening içindeki resme bakın.
+Canan'ın elinde boş bir mısır gevreği kutusu var. Kutunun bazı ayrıtlarını makasla kesiyor ve kutuyu masanın üzerinde düz bir biçimde açıyor. @fig:nets-opening içindeki resme bakın.
 
 ::: figure fig:nets-opening {fig=s7-nets-opening width=0.85}
 (a) Bir mısır gevreği kutusu. (b) Aynı kutu yedi ayrıtından kesilip düz bir biçimde açılmış. Altı yüz, öbür beş ayrıt boyunca birbirine bağlı kalır.
 :::
 
-“Şimdi bütün kartonu ölçebilirim,” diyor Lan. “Altı dikdörtgen var ve dikdörtgenin alanını nasıl bulacağımı biliyorum.” Ben düz parçaya bakıyor. “Bunu yeniden katlayıp kutu yapabilir misin?” diye soruyor. “Kutuyu başka bir biçimde keserek farklı bir düz şekil de elde edebilir misin?”
+“Şimdi bütün kartonu ölçebilirim,” diyor Canan. “Altı dikdörtgen var ve dikdörtgenin alanını nasıl bulacağımı biliyorum.” Eren düz parçaya bakıyor. “Bunu yeniden katlayıp kutu yapabilir misin?” diye soruyor. “Kutuyu başka bir biçimde keserek farklı bir düz şekil de elde edebilir misin?”
 
 ## Hedefler
 

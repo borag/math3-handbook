@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölümün başında Lan, bir kâğıt 0.1 mm kalınlığındaysa 10 kâğıtlık destenin ne kadar yüksek olduğunu sormuştu. Şimdi onun sorusunu her ondalık gösterim için cevaplıyoruz.
+Bölümün başında Canan, bir kâğıt 0.1 mm kalınlığındaysa 10 kâğıtlık destenin ne kadar yüksek olduğunu sormuştu. Şimdi onun sorusunu her ondalık gösterim için cevaplıyoruz.
 
 ## Bir parçanın on kopyası
 
@@ -36,7 +36,7 @@ Bir ondalık gösterimi 10 ile çarpmak için her rakamı bir basamak sola kayd�
 
 Birçok kişinin kullandığı ifadeyle “nokta sağa kayar”. Cevap aynıdır, ama yerini değiştiren rakamlardır. Nokta her zaman birler basamağından hemen sonra gelir.
 
-::: example ex:dpl-paper-stack (Lan'ın kâğıt desteleri)
+::: example ex:dpl-paper-stack (Canan'ın kâğıt desteleri)
 Bir kâğıt 0.1 mm kalınlığındadır.
 
 - 10 kâğıt: $10 \times 0.1 = 1$. 1 rakamı onda birler basamağından birler basamağına geçer. Deste 1 mm yüksekliğindedir.

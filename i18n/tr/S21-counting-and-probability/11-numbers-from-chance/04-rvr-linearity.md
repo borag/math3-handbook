@@ -63,7 +63,7 @@ Doğrusallık, toplamlar için bir kuraldır. Çarpım için $E(XY) = E(X)E(Y)$ 
 
 ::: check chk:rvr-linearity
 1. 4 zarın üzerindeki sayıların beklenen toplamını bulun.
-2. Bir testte 20 soru var ve her birinde seçilecek 4 cevap var. Lan her cevabı rastgele tahmin ediyor. Doğru cevapların beklenen sayısını bulun.
+2. Bir testte 20 soru var ve her birinde seçilecek 4 cevap var. Canan her cevabı rastgele tahmin ediyor. Doğru cevapların beklenen sayısını bulun.
 3. Bir madenî parayı 10 kez atın. “Değişim”, bir atışın kendinden önceki atıştan farklı olduğu yerdir. Beklenen değişim sayısını bulun.
 4. Altı arkadaş bir yılbaşı çekilişi yapıyor. Kimsenin kendi adını almama olasılığını bulmak için Bölüm 6'daki $D_6 = 265$ sayısını kullanın. Kendi adını alan arkadaşların beklenen sayısı kaçtır?
 :::

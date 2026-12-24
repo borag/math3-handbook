@@ -42,7 +42,7 @@ Bir asal sayıya bakalım. Bu asalın $a$'daki üssü $i$, $b$'deki üssü $j$ o
 :::
 
 ::: example ex:gcl-exponents-non (Örnek olmayan bir durum)
-Ben, $\gcd(12, 18)$ değerini büyük üslerle buluyor: $2^2 \times 3^2 = 36$. Ama 36, 12'yi bölmez, bu yüzden ortak bölen olamaz. Büyük üsler en küçük ortak katı verir. En büyük ortak bölen küçük üsleri kullanır.
+Eren, $\gcd(12, 18)$ değerini büyük üslerle buluyor: $2^2 \times 3^2 = 36$. Ama 36, 12'yi bölmez, bu yüzden ortak bölen olamaz. Büyük üsler en küçük ortak katı verir. En büyük ortak bölen küçük üsleri kullanır.
 :::
 
 ## Asal çarpanlarla bir yöntem

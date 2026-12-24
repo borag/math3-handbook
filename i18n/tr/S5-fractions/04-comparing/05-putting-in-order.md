@@ -36,7 +36,7 @@ $\frac{2}{3}$, $\frac{1}{4}$, $\frac{5}{4}$, $\frac{1}{6}$ ve $\frac{5}{6}$ kesi
 :::
 
 ::: example ex:cmp-race (Bir yarış)
-Üç çocuk 1 km'lik bir yarışta koşuyor. Beş dakika sonra Lan yarışın $\frac{4}{5}$ kadarını, Ben $\frac{7}{10}$ kadarını, Kim de $\frac{3}{4}$ kadarını koşmuş. Hangi çocuk önde? 5'in, 10'un ve 4'ün katı olan 20'yi kullanın. Lan: $\frac{4}{5} = \frac{16}{20}$. Ben: $\frac{7}{10} = \frac{14}{20}$. Kim: $\frac{3}{4} = \frac{15}{20}$. Demek ki önde Lan var, sonra Kim, sonra Ben.
+Üç çocuk 1 km'lik bir yarışta koşuyor. Beş dakika sonra Canan yarışın $\frac{4}{5}$ kadarını, Eren $\frac{7}{10}$ kadarını, Kim de $\frac{3}{4}$ kadarını koşmuş. Hangi çocuk önde? 5'in, 10'un ve 4'ün katı olan 20'yi kullanın. Canan: $\frac{4}{5} = \frac{16}{20}$. Eren: $\frac{7}{10} = \frac{14}{20}$. Kim: $\frac{3}{4} = \frac{15}{20}$. Demek ki önde Canan var, sonra Kim, sonra Eren.
 :::
 
 ## Oyun: Kesir savaşı
@@ -58,5 +58,5 @@ Kesir savaşının iki turu. 1. turda kartlar $\frac{2}{3}$ ve $\frac{3}{5}$. 2.
 ::: check chk:cmp-putting-in-order
 1. $\frac{1}{2}$, $\frac{1}{3}$ ve $\frac{1}{8}$ kesirlerini en küçükten başlayarak sıralayın.
 2. $\frac{3}{5}$, $\frac{1}{2}$ ve $\frac{7}{10}$ kesirlerini en küçükten başlayarak sıralayın.
-3. Kesir savaşında Ben $\frac{4}{6}$, Kim $\frac{2}{3}$ çeviriyor. Ne olur?
+3. Kesir savaşında Eren $\frac{4}{6}$, Kim $\frac{2}{3}$ çeviriyor. Ne olur?
 :::

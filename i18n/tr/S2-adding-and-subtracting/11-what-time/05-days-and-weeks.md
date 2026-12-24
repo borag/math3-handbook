@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bir gün 24 saat sürer, bir gece yarısından diğerine kadar. Günün büyük bölümünde uyanık olursunuz, geceleri uyursunuz. Bir **hafta** 7 gündür: pazartesi, salı, çarşamba, perşembe, cuma, cumartesi ve pazar. Pazar gününden sonra yeni bir hafta yine pazartesi ile başlar.
 
-Bugün salı. Lan'ın doğum günü 10 gün sonra. Haftanın hangi gününe denk geliyor? @fig:time-week içindeki gibi iki haftalık bir takvim şeridi yardımcı olur.
+Bugün salı. Canan'ın doğum günü 10 gün sonra. Haftanın hangi gününe denk geliyor? @fig:time-week içindeki gibi iki haftalık bir takvim şeridi yardımcı olur.
 
 ::: figure fig:time-week {fig=s2-time-week width=1}
 İki hafta. Bugün salı. 7 günlük bir sıçrama yine salıya varır, 3 gün daha da cumaya varır.
@@ -29,7 +29,7 @@ Okul bir cuma günü bitiyor. Gezi iki hafta sonra. İki hafta $7 + 7 = 14$ gün
 :::
 
 ::: pitfall pit:time-count-today (Bugünü saymayın)
-Bugün pazartesi. “3 gün sonra” hangi gündür? Ben sayıyor: “Pazartesi, salı, çarşamba” ve çarşamba diyor. Ama pazartesi bugündür ve beklenecek günlerden biri değildir. Bugünden sonraki günleri sayın: salı 1, çarşamba 2, perşembe 3. Yani 3 gün sonra perşembedir. Bu, sayı doğrusunda sıçramaları saymaya benzer.
+Bugün pazartesi. “3 gün sonra” hangi gündür? Eren sayıyor: “Pazartesi, salı, çarşamba” ve çarşamba diyor. Ama pazartesi bugündür ve beklenecek günlerden biri değildir. Bugünden sonraki günleri sayın: salı 1, çarşamba 2, perşembe 3. Yani 3 gün sonra perşembedir. Bu, sayı doğrusunda sıçramaları saymaya benzer.
 :::
 
 ::: check chk:time-week

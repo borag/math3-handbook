@@ -31,7 +31,7 @@ En yakın yüzlüğe yuvarlamak için 4372'nin arasında olduğu iki yüzlüğü
 :::
 
 ::: pitfall pit:rnd4-cut-off (Yuvarlamak, kesip atmak değildir)
-Ben, 4372'yi en yakın yüzlüğe yuvarlıyor. 43 yüzlüğü tutuyor ve 4300 yazıyor. Ama 4372, 4300'e 72, 4400'e yalnızca 28 uzaklıktadır. Yuvarlamak rakamları kesip atmaz. İki yüzlükten daha yakın olanı bulur.
+Eren, 4372'yi en yakın yüzlüğe yuvarlıyor. 43 yüzlüğü tutuyor ve 4300 yazıyor. Ama 4372, 4300'e 72, 4400'e yalnızca 28 uzaklıktadır. Yuvarlamak rakamları kesip atmaz. İki yüzlükten daha yakın olanı bulur.
 :::
 
 ::: check chk:rnd4-recall

@@ -43,7 +43,7 @@ Kim tanesi 5 olan 4 kalem ve fiyatı 20 olan bir kitap alıyor. 50'lik bir kâğ
 :::
 
 ::: exercise exr:ord-ben-error {level=2}
-Ben şunu yazıyor. Hatasını bulun ve doğru değeri bulun.
+Eren şunu yazıyor. Hatasını bulun ve doğru değeri bulun.
 $$
 30 - 4 \times 5 + 2 = 30 - 20 + 2 = 30 - 22 = 8
 $$
@@ -62,7 +62,7 @@ Dört tane 4'ü, $+$, $-$, $\times$, $\div$ işaretlerini ve parantezleri kullan
 :::
 
 ::: exercise exr:ord-take-back {level=3}
-Lan şöyle diyor: “$50 - (20 - 5)$ ile $50 - 20 - 5$ aynıdır.” İki değeri bulun. Lan haklı mı? Parayla ilgili bir hikâyeyle açıklayın.
+Canan şöyle diyor: “$50 - (20 - 5)$ ile $50 - 20 - 5$ aynıdır.” İki değeri bulun. Canan haklı mı? Parayla ilgili bir hikâyeyle açıklayın.
 :::
 
 ::: exercise exr:ord-many-values {level=3}

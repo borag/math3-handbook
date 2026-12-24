@@ -30,7 +30,7 @@ Denklemlerden birini bir sayıyla çarpın ve sistemi yok etme yöntemiyle çöz
 :::
 
 ::: exercise exr:elm-error {level=1}
-Lan, $2x + 3y = 13$, $2x - y = 1$ sisteminde ikinci denklemi birinciden çıkarıyor ve $2y = 12$ yazıyor. Hatasını bulun ve sistemi çözün.
+Canan, $2x + 3y = 13$, $2x - y = 1$ sisteminde ikinci denklemi birinciden çıkarıyor ve $2y = 12$ yazıyor. Hatasını bulun ve sistemi çözün.
 :::
 
 ::: exercise exr:elm-cases1 {level=1}

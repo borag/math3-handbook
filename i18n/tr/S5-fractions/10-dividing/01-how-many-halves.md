@@ -41,7 +41,7 @@ Bir şişede 4 litre meyve suyu var. Bir bardak $\frac{1}{5}$ litre alıyor. Kim
 :::
 
 ::: example ex:fdiv-ribbon-quarters (Kurdele parçaları)
-Ben'in 6 m kurdelesi var. Kurdeleyi $\frac{1}{4}$ m'lik parçalara kesiyor. Kaç parça elde eder? Her metrede dörtte bir 4 tanedir, bu yüzden $6 \div \frac{1}{4} = 6 \times 4 = 24$ parça elde eder.
+Eren'in 6 m kurdelesi var. Kurdeleyi $\frac{1}{4}$ m'lik parçalara kesiyor. Kaç parça elde eder? Her metrede dörtte bir 4 tanedir, bu yüzden $6 \div \frac{1}{4} = 6 \times 4 = 24$ parça elde eder.
 :::
 
 ## Bir bölme daha büyük bir sayı verebilir

@@ -13,7 +13,7 @@ reviewed_by: ""
 ::: answer chk:chc-count
 1. 4'ten büyük sayılar 5 ve 6'dır: 6 yoldan 2'si, bu da $\frac{2}{6} = \frac{1}{3}$ eder.
 2. 5 yoldan 2'si, bu da $\frac{2}{5}$ eder.
-3. Evet. Lan ve Tom'un her biri 6 yoldan 2'sinde kazanır. 3 ya da 4 gelmesi oyunculardan hiçbirine yardım etmez.
+3. Evet. Canan ve Tom'un her biri 6 yoldan 2'sinde kazanır. 3 ya da 4 gelmesi oyunculardan hiçbirine yardım etmez.
 :::
 
 ::: answer chk:chc-compare
@@ -51,7 +51,7 @@ Torbada 12 pul var. Kırmızı: $\frac{4}{12} = \frac{1}{3}$. Mavi: $\frac{6}{12
 :::
 
 ::: solution exr:chc-fair
-(a) Adil: her birinin 3 yolu var. (b) Adil değil: Kim'in 2 yolu, Ben'in 4 yolu var. (c) Adil: her birinin 1 yolu var ve öbür atışlar sayılmaz.
+(a) Adil: her birinin 3 yolu var. (b) Adil değil: Kim'in 2 yolu, Eren'in 4 yolu var. (c) Adil: her birinin 1 yolu var ve öbür atışlar sayılmaz.
 :::
 
 ::: solution exr:chc-colour
@@ -95,5 +95,5 @@ Fişlerin üçte biri mavidir: $12 \div 3 = 4$ mavi. Diğer 8 pul kırmızıdır
 :::
 
 ::: solution exr:chc-fair-two
-Kim'in 6, 7 ve 8 toplamlarının $5 + 6 + 5 = 16$ yolu vardır. Ben'in toplamlarının diğer $36 - 16 = 20$ yolu vardır. Oyun adil değildir ve Ben'in kazanması daha olasıdır. Kim yolları değil, toplamları saymıştır (@pit:chc-eleven).
+Kim'in 6, 7 ve 8 toplamlarının $5 + 6 + 5 = 16$ yolu vardır. Eren'in toplamlarının diğer $36 - 16 = 20$ yolu vardır. Oyun adil değildir ve Eren'in kazanması daha olasıdır. Kim yolları değil, toplamları saymıştır (@pit:chc-eleven).
 :::

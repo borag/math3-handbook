@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim ile Ben öğle yemeğinde pizza yiyor. Kim'in pizzası küçük. Ben'in pizzası büyük. İkisi de kendi pizzasının yarısını yiyor. Kim, “Aynı miktarı yedik, çünkü ikimiz de $\frac{1}{2}$ yedik” diyor. Kim haklı mı? @fig:parts-two-pizzas içindeki resme bakın.
+Kim ile Eren öğle yemeğinde pizza yiyor. Kim'in pizzası küçük. Eren'in pizzası büyük. İkisi de kendi pizzasının yarısını yiyor. Kim, “Aynı miktarı yedik, çünkü ikimiz de $\frac{1}{2}$ yedik” diyor. Kim haklı mı? @fig:parts-two-pizzas içindeki resme bakın.
 
 ::: figure fig:parts-two-pizzas {fig=s5-parts-two-pizzas width=0.9}
-Aynı ölçekte çizilmiş iki pizza. (a) Kim'in küçük pizzası. (b) Ben'in büyük pizzası. Her pizzanın yarısı boyalıdır.
+Aynı ölçekte çizilmiş iki pizza. (a) Kim'in küçük pizzası. (b) Eren'in büyük pizzası. Her pizzanın yarısı boyalıdır.
 :::
 
-Kim haklı değil. Ben'in yarısı Kim'in yarısından çok daha büyük. İkisi de yarımdır ama farklı bütünlerin yarımlarıdır.
+Kim haklı değil. Eren'in yarısı Kim'in yarısından çok daha büyük. İkisi de yarımdır ama farklı bütünlerin yarımlarıdır.
 
 Bir kesir, bir bütünün ne kadarının sizde olduğunu söyler. Bütünün ne kadar büyük olduğunu söylemez. Bu yüzden her zaman şunu sormalıyız: “Neyin kesri?”
 
@@ -21,7 +21,7 @@ Bir kesir, bir bütünün ne kadarının sizde olduğunu söyler. Bütünün ne 
 :::
 
 ::: example ex:parts-ribbons (İki kurdele)
-Lan'ın 40 cm'lik bir kurdelesi var. Ben'in 20 cm'lik bir kurdelesi var. İkisi de kendi kurdelesinin yarısını kesiyor. Lan'ın yarısı 20 cm uzunluğundadır, çünkü $20 + 20 = 40$. Ben'in yarısı 10 cm uzunluğundadır, çünkü $10 + 10 = 20$. İkisi de yarısını kesti ama Lan'ın yarısı daha uzun. Bütünler farklıdır.
+Canan'ın 40 cm'lik bir kurdelesi var. Eren'in 20 cm'lik bir kurdelesi var. İkisi de kendi kurdelesinin yarısını kesiyor. Canan'ın yarısı 20 cm uzunluğundadır, çünkü $20 + 20 = 40$. Eren'in yarısı 10 cm uzunluğundadır, çünkü $10 + 10 = 20$. İkisi de yarısını kesti ama Canan'ın yarısı daha uzun. Bütünler farklıdır.
 :::
 
 ## Aynı büyüklük, farklı biçim
@@ -39,11 +39,11 @@ Aynı büyüklükte dört kare, her birinin yarısı boyalı. (a) Sol yarı. (b)
 Yani dört boyalı kısmın biçimi farklıdır ama her biri aynı karenin yarısıdır. Hepsinin büyüklüğü aynıdır. Yarım, ne kadar olduğuyla ilgilidir, biçimle ilgili değildir.
 
 ::: example ex:parts-triangle-rectangle (Bir üçgen ve bir dikdörtgen)
-Ben, “(c) resmindeki üçgen yarım değil, çünkü (a) resmindeki yarım gibi bir dikdörtgen değil” diyor. Lan üçgeni iki küçük üçgene kesiyor ve onları yerlerini değiştiriyor. Üçgenler (a) resmindeki dikdörtgeni tam olarak kaplıyor. Yani üçgen ile dikdörtgenin büyüklüğü aynıdır. İkisi de karenin yarısıdır.
+Eren, “(c) resmindeki üçgen yarım değil, çünkü (a) resmindeki yarım gibi bir dikdörtgen değil” diyor. Canan üçgeni iki küçük üçgene kesiyor ve onları yerlerini değiştiriyor. Üçgenler (a) resmindeki dikdörtgeni tam olarak kaplıyor. Yani üçgen ile dikdörtgenin büyüklüğü aynıdır. İkisi de karenin yarısıdır.
 :::
 
 ::: check chk:same-whole
-1. Lan küçük bir kekin $\frac{1}{2}$'ini yiyor. Kim büyük bir kekin $\frac{1}{2}$'ini yiyor. Hangi çocuk daha çok kek yer?
+1. Canan küçük bir kekin $\frac{1}{2}$'ini yiyor. Kim büyük bir kekin $\frac{1}{2}$'ini yiyor. Hangi çocuk daha çok kek yer?
 2. Bir kare aynı büyüklükte 4 küçük kareye kesiliyor. Bunlardan ikisi boyalı. Boyalı kısım karenin yarısı mıdır?
-3. Ben'in 30 cm'lik bir şeridi, Kim'in 12 cm'lik bir şeridi var. İkisi de şeridini üçte birlere kesiyor. Hangi çocuğun üçte biri daha uzundur?
+3. Eren'in 30 cm'lik bir şeridi, Kim'in 12 cm'lik bir şeridi var. İkisi de şeridini üçte birlere kesiyor. Hangi çocuğun üçte biri daha uzundur?
 :::

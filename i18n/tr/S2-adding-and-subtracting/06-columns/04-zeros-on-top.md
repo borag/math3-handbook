@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın kitabı 403 sayfa. Bunun 168 sayfasını okudu. Daha kaç sayfa okuması gerekiyor? $403 - 168$ işlemini yapalım.
+Canan'ın kitabı 403 sayfa. Bunun 168 sayfasını okudu. Daha kaç sayfa okuması gerekiyor? $403 - 168$ işlemini yapalım.
 
 Önce birliklere bakın. 3 birlik var ve 8 çıkarmanız gerekiyor. Bu yüzden bir onluk bozmanız gerekir. Ama 403'te 0 onluk var. Bozulacak onluk yok.
 
@@ -16,7 +16,7 @@ O hâlde bir basamak daha sola gidin. 403'ü @fig:col-zero-blocks (a) içindeki 
 168'i çıkarmadan önce 403. (a) 4 plaka, hiç çubuk yok ve 3 küçük küp. (b) Bir plaka artık on çubuktur (beyaz). (c) Bir çubuk artık on küçük küptür (beyaz): 3 plaka, 9 çubuk ve 13 küçük küp.
 :::
 
-Şimdi her basamakta yetecek kadar var. Birlikler: $13 - 8 = 5$. Onluklar: $9 - 6 = 3$. Yüzlükler: $3 - 1 = 2$. Böylece $403 - 168 = 235$ olur ve Lan'ın okuyacak 235 sayfası vardır.
+Şimdi her basamakta yetecek kadar var. Birlikler: $13 - 8 = 5$. Onluklar: $9 - 6 = 3$. Yüzlükler: $3 - 1 = 2$. Böylece $403 - 168 = 235$ olur ve Canan'ın okuyacak 235 sayfası vardır.
 
 @fig:col-zero-written (a) aynı adımları alt alta gösteriyor. 4'ün üstü çizilip 3 yazılır. 0'ın üstü çizilip 9 yazılır, çünkü 10 onluk olmuş ve sonra birliklere bir onluk vermiştir. 3'ün üstü çizilip 13 yazılır.
 

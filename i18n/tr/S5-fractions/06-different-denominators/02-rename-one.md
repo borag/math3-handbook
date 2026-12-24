@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bazen çözüm hızlıdır. Lan'ın bir çikolatanın $\frac{1}{2}$'i var ve Kim ona aynı büyüklükteki bir çikolatanın $\frac{1}{4}$'ini veriyor. Lan'ın şimdi ne kadar çikolatası var?
+Bazen çözüm hızlıdır. Canan'ın bir çikolatanın $\frac{1}{2}$'i var ve Kim ona aynı büyüklükteki bir çikolatanın $\frac{1}{4}$'ini veriyor. Canan'ın şimdi ne kadar çikolatası var?
 
 Yarımlar ve dörtte birler farklı büyüklüktedir. Ama her yarımı 2 eşit parçaya kesebiliriz. O zaman her parça dörtte bir olur. Yani bir yarım, iki dörtte birdir: $\frac{1}{2} = \frac{2}{4}$. Şimdi iki kesir de dörtte birlerle yazıldı ve sayabiliriz. @fig:common-half-quarter içindeki resme bakın.
 
@@ -16,7 +16,7 @@ Aynı uzunlukta üç şerit. Üstte: bir yarım. Ortada: bir yarımla aynı uzun
 
 $$\frac{1}{2} + \frac{1}{4} = \frac{2}{4} + \frac{1}{4} = \frac{3}{4}$$
 
-Lan'ın bir çikolatanın $\frac{3}{4}$'ü kadar çikolatası var. Çikolata miktarını değiştirmedik. Yalnızca yarıma yeni bir ad verdik: iki dörtte bir. Bölüm 3'te $\frac{1}{2}$ ve $\frac{2}{4}$ kesirlerinin sayı doğrusunda aynı noktayı gösterdiğini öğrendiniz.
+Canan'ın bir çikolatanın $\frac{3}{4}$'ü kadar çikolatası var. Çikolata miktarını değiştirmedik. Yalnızca yarıma yeni bir ad verdik: iki dörtte bir. Bölüm 3'te $\frac{1}{2}$ ve $\frac{2}{4}$ kesirlerinin sayı doğrusunda aynı noktayı gösterdiğini öğrendiniz.
 
 ## Bu ne zaman işe yarar?
 
@@ -35,7 +35,7 @@ $\frac{1}{3} + \frac{1}{6}$ toplamını bulun. Burada 6, 3'ün katıdır, çünk
 :::
 
 ::: example ex:common-eighths (Dörtte birler ve sekizde birler)
-Ben pazartesi $\frac{3}{4}$ km, salı $\frac{1}{8}$ km koşuyor. Toplam ne kadar koşuyor? Burada 8, 4'ün katıdır, çünkü $4 \times 2 = 8$. Dörtte birleri yeniden adlandırın: $\frac{3}{4} = \frac{3 \times 2}{4 \times 2} = \frac{6}{8}$. Sonra $\frac{6}{8} + \frac{1}{8} = \frac{7}{8}$ olur. Ben $\frac{7}{8}$ km koşuyor. Kontrol edin: toplam $\frac{3}{4}$'ten büyük ve 1'den küçük.
+Eren pazartesi $\frac{3}{4}$ km, salı $\frac{1}{8}$ km koşuyor. Toplam ne kadar koşuyor? Burada 8, 4'ün katıdır, çünkü $4 \times 2 = 8$. Dörtte birleri yeniden adlandırın: $\frac{3}{4} = \frac{3 \times 2}{4 \times 2} = \frac{6}{8}$. Sonra $\frac{6}{8} + \frac{1}{8} = \frac{7}{8}$ olur. Eren $\frac{7}{8}$ km koşuyor. Kontrol edin: toplam $\frac{3}{4}$'ten büyük ve 1'den küçük.
 :::
 
 ::: example ex:common-tenths (Yarımlar ve onda birler)

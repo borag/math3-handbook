@@ -39,11 +39,11 @@ Her çarpımı daha kolay olan sırayla bulun. (a) $2 \times 8$ (b) $5 \times 6$
 :::
 
 ::: exercise exr:trn-cars {level=2}
-Bir otoparkta 9'ar arabalık 4 satır var. Ben dörder dörder sayıyor. Kaç adım atar? Kaç araba vardır? $9 \times 4$ işlemini kullanın.
+Bir otoparkta 9'ar arabalık 4 satır var. Eren dörder dörder sayıyor. Kaç adım atar? Kaç araba vardır? $9 \times 4$ işlemini kullanın.
 :::
 
 ::: exercise exr:trn-same-money {level=2}
-Kim'in her birinde 2 bilye olan 7 torbası var. Lan'ın her birinde 7 bilye olan 2 torbası var. Kimin bilyesi daha fazla? Yer değiştirme kuralıyla açıklayın.
+Kim'in her birinde 2 bilye olan 7 torbası var. Canan'ın her birinde 7 bilye olan 2 torbası var. Kimin bilyesi daha fazla? Yer değiştirme kuralıyla açıklayın.
 :::
 
 ::: exercise exr:trn-how-many {level=2}
@@ -63,7 +63,7 @@ $4 \times 6$ için bir hikâye, $6 \times 4$ için de bir hikâye yazın. Hikây
 :::
 
 ::: exercise exr:trn-why {level=3}
-Ben şöyle diyor: “$3 \times 7 = 7 \times 3$, çünkü kontrol ettim.” Lan şöyle diyor: “Bu bütün sayılar için doğrudur.” Lan bunun yalnızca 3 ve 7 için değil, bütün sayılar için doğru olduğunu nasıl gösterebilir?
+Eren şöyle diyor: “$3 \times 7 = 7 \times 3$, çünkü kontrol ettim.” Canan şöyle diyor: “Bu bütün sayılar için doğrudur.” Canan bunun yalnızca 3 ve 7 için değil, bütün sayılar için doğru olduğunu nasıl gösterebilir?
 :::
 
 ## Konuşalım

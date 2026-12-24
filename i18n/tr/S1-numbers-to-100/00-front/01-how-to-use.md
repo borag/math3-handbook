@@ -14,15 +14,15 @@ Gördüğünüz her şeyi saymayı, 100'e kadar olan sayıları okumayı ve yazm
 
 Kitabı bitirdiğinizde 100'e kadar her sayıyı sayabilir, okuyabilir, yazabilir ve karşılaştırabilirsiniz. 20'ye kadar her toplamı ve her farkı parmaklarınızla saymadan bilirsiniz.
 
-## Lan, Ben ve Kim ile tanışın
+## Canan, Eren ve Kim ile tanışın
 
-Lan ve Ben iki arkadaştır. @fig:meet-friends onları gösteriyor. Onlarla hemen her bölümde karşılaşırsınız. Sayarlar, toplarlar ve oyun oynarlar. Arkadaşları Kim son bölümde gelir.
+Canan ve Eren iki arkadaştır. @fig:meet-friends onları gösteriyor. Onlarla hemen her bölümde karşılaşırsınız. Sayarlar, toplarlar ve oyun oynarlar. Arkadaşları Kim son bölümde gelir.
 
 ::: figure fig:meet-friends {fig=s1-meet-friends width=0.60}
-Lan, Ben ve Kim.
+Canan, Eren ve Kim.
 :::
 
-Lan ve Ben her zaman doğru cevabı bulamaz. Biri hata yaptığında hatayı arayın. Neyin yanlış gittiğini söyleyin ve nasıl düzeltileceğini söyleyin. Öğrenmenin iyi bir yolu budur.
+Canan ve Eren her zaman doğru cevabı bulamaz. Biri hata yaptığında hatayı arayın. Neyin yanlış gittiğini söyleyin ve nasıl düzeltileceğini söyleyin. Öğrenmenin iyi bir yolu budur.
 
 ## Elinizin altında bulunması gerekenler
 

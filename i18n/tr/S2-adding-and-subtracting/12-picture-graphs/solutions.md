@@ -37,11 +37,11 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pic-stickers
-Yıldızları ikişer sayın, yarım yıldız için 1 ekleyin. Lan'ın 4 yıldızı var: 8 çıkartma. Ben'in 5 yıldızı ve bir yarım yıldızı var: $10 + 1 = 11$. Kim'in 2 yıldızı var: 4. Tom'un 4 yıldızı ve bir yarım yıldızı var: $8 + 1 = 9$.
+Yıldızları ikişer sayın, yarım yıldız için 1 ekleyin. Canan'ın 4 yıldızı var: 8 çıkartma. Eren'in 5 yıldızı ve bir yarım yıldızı var: $10 + 1 = 11$. Kim'in 2 yıldızı var: 4. Tom'un 4 yıldızı ve bir yarım yıldızı var: $8 + 1 = 9$.
 :::
 
 ::: solution exr:pic-most-stickers
-En çok çıkartma 11 ile Ben'de. En az çıkartma 4 ile Kim'de.
+En çok çıkartma 11 ile Eren'de. En az çıkartma 4 ile Kim'de.
 :::
 
 ::: solution exr:pic-draw-tally
@@ -65,7 +65,7 @@ $8 + 11 + 4 + 9$. Önce $11 + 9 = 20$ yapın, sonra $8 + 4 = 12$ yapın ve $20 +
 :::
 
 ::: solution exr:pic-stickers-more
-Ben'in çıkartması Kim'inkinden $11 - 4 = 7$ fazla. Tom'un çıkartması Lan'ınkinden $9 - 8 = 1$ fazla.
+Eren'in çıkartması Kim'inkinden $11 - 4 = 7$ fazla. Tom'un çıkartması Canan'ınkinden $9 - 8 = 1$ fazla.
 :::
 
 ::: solution exr:pic-new-stars

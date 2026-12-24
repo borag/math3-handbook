@@ -18,8 +18,8 @@ Bir cismin kapladığı yerin miktarına cismin **hacim**i denir. Bir alanı öl
 
 Ayrıtları 1 birim uzunluğunda olan küpe **birim küp** denir. Birim 1 cm, 1 m ya da seçtiğiniz herhangi bir uzunluk olabilir. Aynı türden bütün birim küpler birbirinin aynısıdır, bu yüzden aralarında boşluk kalmadan birbirine oturur. Küplerden oluşan bir sıra dümdüzdür, bir katman da yassıdır. Bir cismin hacmi, onu dolduran birim küplerin sayısıdır.
 
-::: example ex:cubv-opening (Ben'in kutusu ve Lan'ın kutusu)
-@fig:cubv-opening içindeki küpleri sayın. Ben'in kutusunda bir katmanda 3'lük 4 sıra, yani 12 küp var. 2 katman olduğu için kutuya $12 + 12 = 24$ küp sığar. Lan'ın kutusunda bir katmanda $3 \times 3 = 9$ küp var ve 3 katman var: $9 + 9 + 9 = 27$ küp. Lan'ın kutusunda 3 küp daha fazla var. Ben'in kutusu daha uzun olsa da Lan'ın kutusunun hacmi daha büyüktür.
+::: example ex:cubv-opening (Eren'in kutusu ve Canan'ın kutusu)
+@fig:cubv-opening içindeki küpleri sayın. Eren'in kutusunda bir katmanda 3'lük 4 sıra, yani 12 küp var. 2 katman olduğu için kutuya $12 + 12 = 24$ küp sığar. Canan'ın kutusunda bir katmanda $3 \times 3 = 9$ küp var ve 3 katman var: $9 + 9 + 9 = 27$ küp. Canan'ın kutusunda 3 küp daha fazla var. Eren'in kutusu daha uzun olsa da Canan'ın kutusunun hacmi daha büyüktür.
 :::
 
 ## Göremediğiniz küpler
@@ -39,12 +39,12 @@ A'da 7 küp görebilirsiniz. Ama alt katmanda 4 küp, üst katmanda 4 küp vard�
 D cisminde 2 katman vardır ve her katmanda $3 \times 2 = 6$ küp bulunur. Yani D'de 12 küp vardır ve bunların 2'si görünmez.
 
 ::: pitfall pit:cubv-only-in-view (Yalnızca görünen küpleri saymayın)
-Ben, D cisminde gördüğü küpleri sayar ve 10 bulur. Bu yanlıştır: alt katmanın arkasındaki iki küp gizlidir. Küplerden yapılmış bir cismin, resim aksini söylemedikçe içinde boşluk yoktur. Katman katman ya da sıra sıra sayın, yüzlerin resminden saymayın.
+Eren, D cisminde gördüğü küpleri sayar ve 10 bulur. Bu yanlıştır: alt katmanın arkasındaki iki küp gizlidir. Küplerden yapılmış bir cismin, resim aksini söylemedikçe içinde boşluk yoktur. Katman katman ya da sıra sıra sayın, yüzlerin resminden saymayın.
 :::
 
 ## Aynı küpler, yeni bir biçimde
 
-Bir cismin küplerini ayırın ve hepsiyle yeni bir cisim yapın. @fig:cubv-same-cubes içindeki resme bakın. Lan, aynı 6 küple bir sıra, bir duvar ve bir merdiven yapar.
+Bir cismin küplerini ayırın ve hepsiyle yeni bir cisim yapın. @fig:cubv-same-cubes içindeki resme bakın. Canan, aynı 6 küple bir sıra, bir duvar ve bir merdiven yapar.
 
 ::: figure fig:cubv-same-cubes {fig=s7-cubv-same-cubes width=0.8}
 Aynı 6 küp (a) bir sıra, (b) 3 uzunluğunda ve 2 yüksekliğinde bir duvar ve (c) bir merdiven yapar.

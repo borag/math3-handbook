@@ -51,7 +51,7 @@ Noktaları birleştirir misiniz, birleştirmez misiniz? Her cevabı açıklayın
 :::
 
 ::: exercise exr:drw-down {level=2}
-Bir şişede 12 bardak meyve suyu var. Ben her gün 2 bardak içiyor. 0'dan 6'ya kadar her gün sonunda kalan bardak sayıları için bir tablo yapın ve çizin. Doğru hangi yöne gider? Noktaları birleştirmeli misiniz?
+Bir şişede 12 bardak meyve suyu var. Eren her gün 2 bardak içiyor. 0'dan 6'ya kadar her gün sonunda kalan bardak sayıları için bir tablo yapın ve çizin. Doğru hangi yöne gider? Noktaları birleştirmeli misiniz?
 :::
 
 ::: exercise exr:drw-phone {level=2}

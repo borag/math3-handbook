@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan ile Ben, @fig:trn-opening içindeki gibi aynı boya kalemi kutusuna bakıyor. Kalemler 7'şerli 3 satır hâlinde duruyor. Lan şöyle diyor: “Bu $3 \times 7$.” Ben masanın ucunda duruyor, bu yüzden ona göre kalemler 3'erli 7 satır hâlinde duruyor. Ben şöyle diyor: “Hayır, bu $7 \times 3$.” Kim haklı?
+Canan ile Eren, @fig:trn-opening içindeki gibi aynı boya kalemi kutusuna bakıyor. Kalemler 7'şerli 3 satır hâlinde duruyor. Canan şöyle diyor: “Bu $3 \times 7$.” Eren masanın ucunda duruyor, bu yüzden ona göre kalemler 3'erli 7 satır hâlinde duruyor. Eren şöyle diyor: “Hayır, bu $7 \times 3$.” Kim haklı?
 
 ::: figure fig:trn-opening {fig=s3-trn-opening width=0.75}
-Bir kutu boya kalemi: Lan 7'şerli 3 satır görüyor, Ben ise 3'erli 7 satır görüyor.
+Bir kutu boya kalemi: Canan 7'şerli 3 satır görüyor, Eren ise 3'erli 7 satır görüyor.
 :::
 
 İkisi de haklı. İkisi de aynı kalemlere bakıyor, bu yüzden kalem sayısı aynıdır: 21. Bu bölümde iki sayının sırasının çarpımı neden hiç değiştirmediğini ve bunun öğrenmeniz gereken işlemleri nasıl yarıya indirdiğini öğreneceksiniz.

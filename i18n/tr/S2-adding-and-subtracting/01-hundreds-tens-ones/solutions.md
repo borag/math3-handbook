@@ -27,7 +27,7 @@ reviewed_by: ""
 ::: answer chk:hundreds-plus-tens
 1. $734 = 700 + 30 + 4$.
 2. 609.
-3. 223. 12 çubuk, 1 yüzlük ve 2 onluk eder. Böylece Ben'in 2 yüzlüğü, 2 onluğu ve 3 birliği var.
+3. 223. 12 çubuk, 1 yüzlük ve 2 onluk eder. Böylece Eren'in 2 yüzlüğü, 2 onluğu ve 3 birliği var.
 :::
 
 ::: solution exr:hun-read-blocks
@@ -71,7 +71,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:hun-find-mistake
-Ben önce 600, sonra 30 yazdı. Ama 3 onluk, 600 sayısının onlar basamağına, sıfırın yerine yazılır. “Altı yüz otuz” 630'dur. Lan sıfırı görmedi. 408 üç rakamlıdır, bu yüzden 4 yüzlüğü vardır. “Dört yüz sekiz” diye okunur.
+Eren önce 600, sonra 30 yazdı. Ama 3 onluk, 600 sayısının onlar basamağına, sıfırın yerine yazılır. “Altı yüz otuz” 630'dur. Canan sıfırı görmedi. 408 üç rakamlıdır, bu yüzden 4 yüzlüğü vardır. “Dört yüz sekiz” diye okunur.
 :::
 
 ::: solution exr:hun-three-cards

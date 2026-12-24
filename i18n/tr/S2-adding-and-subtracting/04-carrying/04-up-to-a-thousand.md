@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in 85 bilyesi, Lan'ın 47 bilyesi var. Bilyeleri tek bir büyük kavanoza koyuyorlar. Kavanozda kaç bilye var? @fig:carry-new-place (a) içindeki gibi $85 + 47$ işlemini yaparız.
+Eren'in 85 bilyesi, Canan'ın 47 bilyesi var. Bilyeleri tek bir büyük kavanoza koyuyorlar. Kavanozda kaç bilye var? @fig:carry-new-place (a) içindeki gibi $85 + 47$ işlemini yaparız.
 
 Birlikler: $5 + 7 = 12$. 2 yazın, 1'i onluklara elde olarak aktarın. Onluklar: $1 + 8 + 4 = 13$. Bu 13 onluktur ve 10 onluk bir yüzlük eder. Onlar basamağına 3 yazın, 1'i yüzlüklere elde olarak aktarın. Şimdi yüzlüklere bakın. 85'in de 47'nin de yüzlüğü yoktur, bu yüzden orada yalnızca elde olarak gelen 1 vardır. Yüzler basamağına 1 yazın. Demek ki $85 + 47 = 132$. İki basamaklı iki sayı, üç basamaklı bir sayı verebilir.
 
@@ -29,17 +29,17 @@ $650 + 350$ kaç eder? Birlikler: $0 + 0 = 0$. Onluklar: $5 + 5 = 10$. 0 yazın,
 :::
 
 ::: pitfall pit:carry-last-carry (Son eldeyi yazın)
-Ben, $85 + 47$ işlemini yapıyor. Birliklere 2, onluklara 3 yazıyor ve 32'de duruyor. Oysa yüzlüklerin üstündeki elde 1, gerçek bir yüzlüktür. 85 de 47 de 40'tan büyüktür, bu yüzden toplam 80'den büyük olmalıdır. Sona geldiğinizde hâlâ bir elde varsa, onu bir sonraki rakam olarak yazın. Demek ki $85 + 47 = 132$.
+Eren, $85 + 47$ işlemini yapıyor. Birliklere 2, onluklara 3 yazıyor ve 32'de duruyor. Oysa yüzlüklerin üstündeki elde 1, gerçek bir yüzlüktür. 85 de 47 de 40'tan büyüktür, bu yüzden toplam 80'den büyük olmalıdır. Sona geldiğinizde hâlâ bir elde varsa, onu bir sonraki rakam olarak yazın. Demek ki $85 + 47 = 132$.
 :::
 
 ## Oyun: Zar atın, elde edin
 
 Her oyuncu için onluk taban blokları (ya da çubuklar ve lastikler), iki zar ve bir basamak tablosu gerekir. Sırayla oynayın. İki zarı da atın, noktaları toplayın ve o kadar küçük küp alın. Küpleri tablonuzun birler sütununa koyun. On ya da daha fazla küçük küpünüz olunca elde yapmanız gerekir: on küçük küpü bir çubukla değiştirin ve çubuğu onlar sütununa koyun. Sonra sayınızı söyleyin.
 
-@fig:carry-game içinde Lan'ın 38'i var. 5 ve 4 atıyor, bu yüzden 9 küçük küp alıyor. Şimdi 3 onluğu ve 17 birliği var. On küçük küpü bir çubukla değiştiriyor ve “47” diyor. On çubuğa ilk ulaşan oyuncu onları bir plakayla değiştirir ve kazanır: bu oyuncu 100'e ulaşmıştır.
+@fig:carry-game içinde Canan'ın 38'i var. 5 ve 4 atıyor, bu yüzden 9 küçük küp alıyor. Şimdi 3 onluğu ve 17 birliği var. On küçük küpü bir çubukla değiştiriyor ve “47” diyor. On çubuğa ilk ulaşan oyuncu onları bir plakayla değiştirir ve kazanır: bu oyuncu 100'e ulaşmıştır.
 
 ::: figure fig:carry-game {fig=s2-carry-game width=1}
-Zar atın, elde edin. (a) Lan'ın 38'i var ve 5 ile 4 atıyor. (b) 9 küçük küp (beyaz) alıyor: 3 onluk ve 17 birlik. (c) Elde yapıyor: on küçük küp bir çubuk oluyor. Şimdi 47'si var.
+Zar atın, elde edin. (a) Canan'ın 38'i var ve 5 ile 4 atıyor. (b) 9 küçük küp (beyaz) alıyor: 3 onluk ve 17 birlik. (c) Elde yapıyor: on küçük küp bir çubuk oluyor. Şimdi 47'si var.
 :::
 
 ::: check chk:carry-new-place

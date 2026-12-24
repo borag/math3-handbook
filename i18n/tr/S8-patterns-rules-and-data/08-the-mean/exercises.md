@@ -59,7 +59,7 @@ A takımında 30, 25 ve 35 sayı atan üç oyuncu var. B takımında 28, 33, 27 
 :::
 
 ::: exercise exr:fsh-wrong {level=3}
-Ben, altı sayının aritmetik ortalamasını 7 buluyor. Sonra bir 9'u 3 diye okuduğunu görüyor. Doğru aritmetik ortalama kaçtır?
+Eren, altı sayının aritmetik ortalamasını 7 buluyor. Sonra bir 9'u 3 diye okuduğunu görüyor. Doğru aritmetik ortalama kaçtır?
 :::
 
 ::: exercise exr:fsh-new-child {level=3}

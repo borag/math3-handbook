@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir taksi şirketi her yolculuk için sabit bir ücret ve her kilometre için aynı tutarı alıyor. Lan, 3 km'lik bir yolculuk için 14 ödüyor. Gelecek hafta 7 km'lik bir yolculuk için 22 ödüyor. Fiyatın kuralını bulmak istiyor, böylece 12 km'lik bir yolculuğu planlayabilecek. @fig:tpt-opening iki yolculuğunu iki nokta olarak gösteriyor. Fiyatın kuralı doğrusal bir fonksiyondur, bu yüzden grafiği bir doğrudur ve bu doğru iki noktadan da geçer.
+Bir taksi şirketi her yolculuk için sabit bir ücret ve her kilometre için aynı tutarı alıyor. Canan, 3 km'lik bir yolculuk için 14 ödüyor. Gelecek hafta 7 km'lik bir yolculuk için 22 ödüyor. Fiyatın kuralını bulmak istiyor, böylece 12 km'lik bir yolculuğu planlayabilecek. @fig:tpt-opening iki yolculuğunu iki nokta olarak gösteriyor. Fiyatın kuralı doğrusal bir fonksiyondur, bu yüzden grafiği bir doğrudur ve bu doğru iki noktadan da geçer.
 
 ::: figure fig:tpt-opening {fig=s14-tpt-opening width=0.6}
 İki taksi yolculuğu: 3 km için 14 ve 7 km için 22. İki noktadan geçen doğru, fiyatın kuralının grafiğidir. Bir yolculuktan ötekine uzaklık 4 km artar ve fiyat 8 artar, bu yüzden her kilometre 2 tutar.
@@ -14,7 +14,7 @@ Bir taksi şirketi her yolculuk için sabit bir ücret ve her kilometre için ay
 
 İki nokta yeter. İlk yolculuktan ikincisine uzaklık 4 km artar ve fiyat 8 artar. O hâlde her kilometre $8 \div 4 = 2$ tutar ve bu, eğimdir. 3 km'lik bir yolculuk 14 tutar ve 3 km'nin ücreti $3 \times 2 = 6$ eder, bu yüzden sabit ücret $14 - 6 = 8$ olur. Kural $y = 2x + 8$ biçimindedir ve 12 km'lik bir yolculuk $2 \times 12 + 8 = 32$ tutar.
 
-Bölüm 3'te bir doğrunun eğimini ve düşey ekseni kestiği noktayı bildiğimizde doğrunun denklemini yazmıştık. Uygulamada bu noktayı nadiren biliriz. Lan'ın durumundaki gibi iki noktayı ya da bir noktayı ve eğimi biliriz. Bu bölüm her durumda doğrunun denklemini bulur ve doğrunun hangi noktalarını kullanırsak kullanalım denklemin hep aynı olduğunu ispatlar. Sonra iki noktadan geçen doğruyu, bu noktaların arasındaki değerleri tahmin etmek için kullanır.
+Bölüm 3'te bir doğrunun eğimini ve düşey ekseni kestiği noktayı bildiğimizde doğrunun denklemini yazmıştık. Uygulamada bu noktayı nadiren biliriz. Canan'ın durumundaki gibi iki noktayı ya da bir noktayı ve eğimi biliriz. Bu bölüm her durumda doğrunun denklemini bulur ve doğrunun hangi noktalarını kullanırsak kullanalım denklemin hep aynı olduğunu ispatlar. Sonra iki noktadan geçen doğruyu, bu noktaların arasındaki değerleri tahmin etmek için kullanır.
 
 ::: note {for=teachers}
 Bölüm, eğimi verilen bir noktadan geçen doğrunun $y - y_1 = m(x - x_1)$ nokta-eğim biçimini ispatlar. Sonra birinci koordinatları farklı iki noktadan, düşey olmayan tam olarak bir doğru geçtiğini ispatlar ve bu doğrunun eğimini ve $y$-kesişimini verir. Tekliğin ispatı salt cebirdir: iki denklemi taraf tarafa çıkarırız. Üçüncü kısım bir hikâyenin iki bilgisini doğrusal bir kurala çevirir. Son kısım, bilinen iki değer arasındaki bir değerin tahmini olan doğrusal interpolasyonu ele alır ve verinin çok dışındaki bir tahmine karşı uyarır. Sık yapılan hatalar şunlardır: $y - (-3)$ içinde kaybedilen bir işaret, düşey ve yatay değişimin farklı sırayla alındığı bir eğim ve 0'a bölen bir düşey doğru formülü. Öğrenciler ayrıca verinin çok dışındaki bir tahmine de güvenir.

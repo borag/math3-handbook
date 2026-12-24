@@ -82,7 +82,7 @@ Veri 5, 5, 5, 5, 5, 5, 5, 9 olsun. Beş sayı özetini ve sınırları bulun. Ha
 :::
 
 ::: exercise exr:box-metres {level=2}
-Ben, bu bölümdeki 7A sınıfının atlayışlarını santimetre yerine metre ile ölçüyor. Beş sayı özetini ve sınırları metre cinsinden verin. Hangi atlayışlar aykırı değerdir?
+Eren, bu bölümdeki 7A sınıfının atlayışlarını santimetre yerine metre ile ölçüyor. Beş sayı özetini ve sınırları metre cinsinden verin. Hangi atlayışlar aykırı değerdir?
 :::
 
 ::: exercise exr:box-five-unique {level=3}

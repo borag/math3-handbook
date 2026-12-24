@@ -53,7 +53,7 @@ $g \ne i$ olduğu için $q \ne 1$'dir ve @thm:gsm-sum, $A = D(1 + i)^{n-1} \cdot
 :::
 
 ::: example ex:gsm-growing (Yılda %3 büyüyen bir plan)
-Lan ilk yılın sonunda 1200 biriktiriyor ve her yıl bir önceki yıldan %3 fazla biriktiriyor. Hesabı yılda %5 faiz ödüyor. 20 yıl sonra parası şu olur:
+Canan ilk yılın sonunda 1200 biriktiriyor ve her yıl bir önceki yıldan %3 fazla biriktiriyor. Hesabı yılda %5 faiz ödüyor. 20 yıl sonra parası şu olur:
 $$ 1200 \cdot \frac{1.05^{20} - 1.03^{20}}{0.05 - 0.03} \approx 50\,831.19. $$
 Yatırdığı toplam, @thm:gsm-sum uyarınca $1200 \cdot \frac{1.03^{20} - 1}{0.03} \approx 32\,244.45$'tir. Her yıl artırmadan 1200 yatırsaydı yalnızca 39 679.14 parası olurdu.
 :::

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim, okul bahçesinde küçük bir hazine kutusu saklıyor. Kareli kâğıda bir harita çiziyor ve haritayı şu notla birlikte Ben'e veriyor: “Kapıdan başla. Çit boyunca 4 kare yürü. Sonra haritada dümdüz yukarı doğru 3 kare yürü.” @fig:pog-opening haritayı gösteriyor. Ben notu izliyor ve kutuyu elma ağacının altında buluyor.
+Kim, okul bahçesinde küçük bir hazine kutusu saklıyor. Kareli kâğıda bir harita çiziyor ve haritayı şu notla birlikte Eren'e veriyor: “Kapıdan başla. Çit boyunca 4 kare yürü. Sonra haritada dümdüz yukarı doğru 3 kare yürü.” @fig:pog-opening haritayı gösteriyor. Eren notu izliyor ve kutuyu elma ağacının altında buluyor.
 
 ::: figure fig:pog-opening {fig=s8-pog-opening width=1}
 Kim'in kareli kâğıda çizdiği okul bahçesi haritası. Kapıdan başlayan yol, çit boyunca 4 kare, sonra 3 kare yukarı giderek elma ağacının altındaki hazineye ulaşır.

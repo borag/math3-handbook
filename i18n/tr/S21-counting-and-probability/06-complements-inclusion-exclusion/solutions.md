@@ -63,7 +63,7 @@ $D_7 = 5040 - 5040 + 2520 - 840 + 210 - 42 + 7 - 1 = 1854$. Kesir $\frac{1854}{5
 :::
 
 ::: solution exr:inx-lan
-Tam olarak $k$ ası olan bir el alın. Lan'ın ilk adımı bir as seçer ve diğer 4 kart elin geri kalanıdır. Elin $k$ asından her biri ilk as olabilir ve her seçim eli bir kez verir, bu yüzden yöntem eli $k$ kez oluşturur. O hâlde Lan'ın saydığı sayı şudur:
+Tam olarak $k$ ası olan bir el alın. Canan'ın ilk adımı bir as seçer ve diğer 4 kart elin geri kalanıdır. Elin $k$ asından her biri ilk as olabilir ve her seçim eli bir kez verir, bu yüzden yöntem eli $k$ kez oluşturur. O hâlde Canan'ın saydığı sayı şudur:
 $$ 1 \cdot 778\,320 + 2 \cdot 103\,776 + 3 \cdot 4512 + 4 \cdot 48 = 999\,600. $$
 Doğru sayım her eli bir kez alır. Fark $1 \cdot 103\,776 + 2 \cdot 4512 + 3 \cdot 48 = 112\,944$'tür; bu, 2, 3 ve 4 aslı ellerin fazladan kopyalarıdır.
 :::

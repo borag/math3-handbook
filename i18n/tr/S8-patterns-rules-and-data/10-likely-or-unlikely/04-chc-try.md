@@ -24,6 +24,6 @@ Tom bir madenî parayı atıyor ve art arda 5 tura getiriyor. “Şimdi yazı ge
 
 ::: check chk:chc-try
 1. Bir zarı 120 kez atıyorsunuz. Yaklaşık kaç kez 4 gelmesini beklersiniz?
-2. Bir madenî parayı 50 kez atıyorsunuz. Ben, tam 25 tura gelmesi gerektiğini söylüyor. Haklı mı?
+2. Bir madenî parayı 50 kez atıyorsunuz. Eren, tam 25 tura gelmesi gerektiğini söylüyor. Haklı mı?
 3. 4 eşit parçalı bir çarkın 1 parçası mavi. Kim çarkı 40 kez çeviriyor. Yaklaşık kaç kez mavi gelmesini beklersiniz?
 :::

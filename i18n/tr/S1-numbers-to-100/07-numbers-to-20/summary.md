@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başında Lan'ın 10 yumurtalık bir kutusu ve 3 yumurtası daha var: 13 yumurta.
+- Bölümün başında Canan'ın 10 yumurtalık bir kutusu ve 3 yumurtası daha var: 13 yumurta.
 - 11'den 19'a kadar olan onlu sayıların her biri bir onluk ve birkaç tane daha demektir. 13'te 1 onluğu, 3 ise fazladan olan 3 birliği gösterir. Yirmi, iki onluktur.
 - On üç, 31 değildir. Önce onluk için 1'i yazın, diğer rakamı önce duysanız bile.
 - 0'dan 20'ye kadar olan sayı doğrusunda sağdaki sayı daha büyüktür.

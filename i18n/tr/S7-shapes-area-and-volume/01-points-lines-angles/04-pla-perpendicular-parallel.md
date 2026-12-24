@@ -33,7 +33,7 @@ Bir demir yolunun rayları yan yana uzanır. Hiç kesişmezler ve aralarındaki 
 Defter kâğıdındaki çizgiler paraleldir. Bir kapının üst kenarı ile alt kenarı da paraleldir. Uzun, düz bir yolun iki yanı da öyledir.
 
 ::: pitfall pit:pla-not-meet-yet (Sayfada kesişmiyorlar)
-Lan birbirine değmeyen iki kısa doğru parçası çiziyor. “Bunlar paralel,” diyor. Ama @fig:pla-meet-or-not içindeki (c) resminde olduğu gibi daha uzun çizerseniz kesişirler. Doğrular ancak ne kadar uzatırsak uzatalım hiç kesişmiyorsa paraleldir. Bu yüzden aralarındaki uzaklığa bakın. Bir yönde küçülüyorsa doğrular paralel değildir.
+Canan birbirine değmeyen iki kısa doğru parçası çiziyor. “Bunlar paralel,” diyor. Ama @fig:pla-meet-or-not içindeki (c) resminde olduğu gibi daha uzun çizerseniz kesişirler. Doğrular ancak ne kadar uzatırsak uzatalım hiç kesişmiyorsa paraleldir. Bu yüzden aralarındaki uzaklığa bakın. Bir yönde küçülüyorsa doğrular paralel değildir.
 :::
 
 ## Gönye ile çizin

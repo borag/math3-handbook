@@ -27,7 +27,7 @@ Bir kutuda 9 çift eldiven var. Kaç eldiven var? $9 \times 2$, 9'un iki katıd�
 :::
 
 ::: pitfall pit:tab-plus-two (İkiyle çarpmak, 2 eklemek değildir)
-Ben şöyle diyor: “$8 \times 2 = 10$.” 8'e 2 eklemiş. Oysa $8 \times 2$, 8 çift demektir, yani 8'in iki katıdır: $8 + 8 = 16$.
+Eren şöyle diyor: “$8 \times 2 = 10$.” 8'e 2 eklemiş. Oysa $8 \times 2$, 8 çift demektir, yani 8'in iki katıdır: $8 + 8 = 16$.
 :::
 
 ::: check chk:tab-twos

@@ -63,6 +63,6 @@ Mai eğilim doğrusunu, her doğru oradan başlıyormuş gibi $(0, 0)$ noktasın
 ::: check chk:trd-line
 1. $(1, 2)$, $(2, 4)$, $(3, 3)$, $(4, 6)$, $(5, 6)$ ve $(6, 9)$ noktalarının eğilim doğrusunu iki grup yöntemiyle bulun.
 2. 1\. soruda bulduğunuz doğrunun, altı noktanın ortalama noktasından geçtiğini kontrol edin.
-3. Lan, öğrencilerin sekiz noktasının hepsi üstünde kalacak bir doğru çiziyor. Bu bir eğilim doğrusu mudur? Açıklayın.
+3. Canan, öğrencilerin sekiz noktasının hepsi üstünde kalacak bir doğru çiziyor. Bu bir eğilim doğrusu mudur? Açıklayın.
 4. Bir veri kümesinin iki grubunun ortalama noktaları $(2, 10)$ ve $(8, 4)$'tür. Eğilim doğrusunu bulun ve $x = 5$ için $y$'yi tahmin etmekte kullanın.
 :::

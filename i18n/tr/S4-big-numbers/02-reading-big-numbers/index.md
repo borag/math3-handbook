@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan, Ben ve Kim belediye binasının önünden geçiyor. Büyük bir tabela şehirde kaç kişinin yaşadığını gösteriyor. @fig:s4-grp-opening içindeki resme bakın.
+Canan, Eren ve Kim belediye binasının önünden geçiyor. Büyük bir tabela şehirde kaç kişinin yaşadığını gösteriyor. @fig:s4-grp-opening içindeki resme bakın.
 
 ::: figure fig:s4-grp-opening {fig=s4-grp-opening width=1}
 Tabela şehirdeki kişi sayısını boşluksuz gösteriyor: 3040500. Kim altına aynı sayıyı yazıyor. Sağdan başlayarak her üç rakamdan sonra bir boşluk bırakıyor ve gruplara ad veriyor: milyonlar, binler ve birler.
 :::
 
-Ben tabelayı okumaya çalışıyor. “Üç, sıfır, dört, sıfır, beş, sıfır, sıfır,” diyor. “Ama bu kaç kişi eder?” Lan rakamları sayıyor. Yedi rakam var. “Bu bir milyondan fazla,” diyor, “çünkü bir milyonun da yedi rakamı var.”
+Eren tabelayı okumaya çalışıyor. “Üç, sıfır, dört, sıfır, beş, sıfır, sıfır,” diyor. “Ama bu kaç kişi eder?” Canan rakamları sayıyor. Yedi rakam var. “Bu bir milyondan fazla,” diyor, “çünkü bir milyonun da yedi rakamı var.”
 
 Kim bir kalem alıyor. Sayının sağ ucundan başlıyor ve üç rakam sayıyor. Bir boşluk bırakıyor. Üç rakam daha sayıyor ve yine bir boşluk bırakıyor. Şimdi sayı $3\,040\,500$ diye görünüyor. “Şimdi okuyabiliyorum,” diyor Kim. “Üç milyon kırk bin beş yüz.”
 

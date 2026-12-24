@@ -73,7 +73,7 @@ Yarın pazardır. Dün cumaydı. 7 gün sonra yine cumartesidir.
 :::
 
 ::: solution exr:time-wrong
-Ben, bir saatte 100 dakika varmış gibi çıkarma yaptı. 2:50'den 3:00'a 10 dakika, 3:00'dan 3:10'a 10 dakika vardır. Yani 20 dakika.
+Eren, bir saatte 100 dakika varmış gibi çıkarma yaptı. 2:50'den 3:00'a 10 dakika, 3:00'dan 3:10'a 10 dakika vardır. Yani 20 dakika.
 :::
 
 ::: solution exr:time-week-count

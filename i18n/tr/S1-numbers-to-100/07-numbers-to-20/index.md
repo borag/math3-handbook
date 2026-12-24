@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın dolu bir yumurta kutusu ve bir kasede birkaç yumurtası daha var. Kaç yumurtası var? @fig:teen-opening içindeki resme bakın.
+Canan'ın dolu bir yumurta kutusu ve bir kasede birkaç yumurtası daha var. Kaç yumurtası var? @fig:teen-opening içindeki resme bakın.
 
 ::: figure fig:teen-opening {fig=s1-teen-opening width=0.65}
 Dolu bir yumurta kutusu ve bir kasede birkaç yumurta daha. Kaç yumurta var?
 :::
 
-Kutuda 10 yumurta var ve her yumurtayı saymadan kutunun dolu olduğunu biliyorsunuz. O hâlde ondan başlayarak ileriye doğru sayın: on bir, on iki, on üç. Lan'ın 13 yumurtası var. Bu bölümde 11'den 20'ye kadar olan sayıları tanıyacağız. Bunların her biri bir onluk ve birkaç tane daha demektir. Bu onluğu, hızlı toplamak ve hızlı çıkarmak için kullanacağız.
+Kutuda 10 yumurta var ve her yumurtayı saymadan kutunun dolu olduğunu biliyorsunuz. O hâlde ondan başlayarak ileriye doğru sayın: on bir, on iki, on üç. Canan'ın 13 yumurtası var. Bu bölümde 11'den 20'ye kadar olan sayıları tanıyacağız. Bunların her biri bir onluk ve birkaç tane daha demektir. Bu onluğu, hızlı toplamak ve hızlı çıkarmak için kullanacağız.
 
 ## Hedefler
 

@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın $\frac{1}{2}$ m uzunluğunda bir kurdelesi var. Kim'in $\frac{1}{3}$ m uzunluğunda bir kurdelesi var. İki kurdeleyi uç uca bağlıyorlar. Yeni kurdele ne kadar uzun? Ben hızlı düşünür. “Payları toplayın, paydaları da toplayın,” der. “$1 + 1 = 2$ ve $2 + 3 = 5$. Demek ki kurdele $\frac{2}{5}$ m uzunluğunda.” @fig:common-opening içindeki resme bakın. Ben haklı mı?
+Canan'ın $\frac{1}{2}$ m uzunluğunda bir kurdelesi var. Kim'in $\frac{1}{3}$ m uzunluğunda bir kurdelesi var. İki kurdeleyi uç uca bağlıyorlar. Yeni kurdele ne kadar uzun? Eren hızlı düşünür. “Payları toplayın, paydaları da toplayın,” der. “$1 + 1 = 2$ ve $2 + 3 = 5$. Demek ki kurdele $\frac{2}{5}$ m uzunluğunda.” @fig:common-opening içindeki resme bakın. Eren haklı mı?
 
 ::: figure fig:common-opening {fig=s5-common-opening width=0.95}
-Üstte: bir metre. Ortada: Lan'ın $\frac{1}{2}$ m'lik kurdelesi ile Kim'in $\frac{1}{3}$ m'lik kurdelesi, uç uca. Altta: Ben'in cevabı olan $\frac{2}{5}$ m'lik bir kurdele. Kesik çizgi Lan'ın kurdelesinin bittiği yeri gösterir.
+Üstte: bir metre. Ortada: Canan'ın $\frac{1}{2}$ m'lik kurdelesi ile Kim'in $\frac{1}{3}$ m'lik kurdelesi, uç uca. Altta: Eren'in cevabı olan $\frac{2}{5}$ m'lik bir kurdele. Kesik çizgi Canan'ın kurdelesinin bittiği yeri gösterir.
 :::
 
-Ben haklı değil. $\frac{2}{5}$ m'lik kurdelesi, Lan'ın kurdelesinden daha kısa. İki kurdele birlikte, bunlardan birinden daha kısa olamaz. Yeni kurdele $\frac{5}{6}$ m uzunluğundadır. Bu bölümde bu cevabı nasıl bulacağınızı ve neden doğru olduğunu öğreneceksiniz.
+Eren haklı değil. $\frac{2}{5}$ m'lik kurdelesi, Canan'ın kurdelesinden daha kısa. İki kurdele birlikte, bunlardan birinden daha kısa olamaz. Yeni kurdele $\frac{5}{6}$ m uzunluğundadır. Bu bölümde bu cevabı nasıl bulacağınızı ve neden doğru olduğunu öğreneceksiniz.
 
 Bölüm 5'te $\frac{2}{7} + \frac{3}{7}$ gibi paydaları eşit kesirleri topladınız. Parçalar aynı büyüklükteydi, bu yüzden onları saydınız. Burada parçaların büyüklükleri farklı: yarımlar ve üçte birler. Plan, önce iki kesri de aynı büyüklükte parçalara bölmektir. Sonra yeniden sayarız.
 

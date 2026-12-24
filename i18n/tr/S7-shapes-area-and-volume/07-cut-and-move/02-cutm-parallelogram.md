@@ -65,7 +65,7 @@ Kenarları 6 cm ve 5 cm olan bir çerçeve. (a) Dik durduğunda alanı 30 santim
 Demek ki bir paralelkenarın dört kenarı alanını söylemez. Çerçevenin [[perimeter|çevre uzunluğu]] 22 cm olarak kalır ama alan değişir. Çerçeve neredeyse düz yattığında alan neredeyse sıfırdır.
 
 ::: pitfall pit:cutm-slant-times (Kenarları çarpmayın)
-Ben, @fig:cutm-para-lean içindeki (b) resminde görülen çerçevenin alanını $6 \times 5 = 30\ \text{cm}^2$ diye buluyor. Ama 5 cm eğik kenardır, yükseklik değildir. Alan $6 \times 4 = 24\ \text{cm}^2$'dir. Tabanı yükseklikle çarpın, öbür kenarla değil.
+Eren, @fig:cutm-para-lean içindeki (b) resminde görülen çerçevenin alanını $6 \times 5 = 30\ \text{cm}^2$ diye buluyor. Ama 5 cm eğik kenardır, yükseklik değildir. Alan $6 \times 4 = 24\ \text{cm}^2$'dir. Tabanı yükseklikle çarpın, öbür kenarla değil.
 :::
 
 ::: check chk:cutm-para

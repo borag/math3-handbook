@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın 1.5 L meyve suyu olan bir sürahisi var. Önce suyu Ben ve Kim'le adil bir biçimde paylaşmak istiyor. Sonra aklına ikinci bir fikir geliyor: suyu bir parti için 0.25 L'lik küçük bardaklara doldurmak istiyor. @fig:ddiv-opening içindeki resme bakın.
+Canan'ın 1.5 L meyve suyu olan bir sürahisi var. Önce suyu Eren ve Kim'le adil bir biçimde paylaşmak istiyor. Sonra aklına ikinci bir fikir geliyor: suyu bir parti için 0.25 L'lik küçük bardaklara doldurmak istiyor. @fig:ddiv-opening içindeki resme bakın.
 
 ::: figure fig:ddiv-opening {fig=s6-ddiv-opening width=0.85}
 Tek bir 1.5 L sürahi hakkında iki soru. (a) Üç arkadaş suyu adil paylaşıyor. Her arkadaşa 0.5 L düşüyor. (b) Her biri 0.25 L olan bardaklar. Su 6 bardağı dolduruyor.

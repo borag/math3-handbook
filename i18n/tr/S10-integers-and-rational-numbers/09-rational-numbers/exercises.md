@@ -134,7 +134,7 @@ $\tfrac{a}{b}$ en sade hâlde bir kesir olsun ve $b$'nin asal çarpanlara ayrıl
 
 ## Konuşalım
 
-- Ana $-\tfrac{3}{4}$, Ben $\tfrac{-3}{4}$ ve Chen $\tfrac{3}{-4}$ yazar. Hangi biçimi okumak size en kolay gelir? Kesirleri toplarken hangi biçim en çok yardımcı olur?
+- Ana $-\tfrac{3}{4}$, Eren $\tfrac{-3}{4}$ ve Chen $\tfrac{3}{-4}$ yazar. Hangi biçimi okumak size en kolay gelir? Kesirleri toplarken hangi biçim en çok yardımcı olur?
 - Negatif sayıları sıralamak neden pozitif sayıları sıralamaktan daha zordur? Hangi resim size yardımcı olur?
 - @fig:rq-add içindeki hareketleri kullanarak, tam sayılar için işaret kurallarının neden kesirler ve ondalık sayılar için de geçerli olduğunu bir arkadaşınıza öğretin.
 - Küçük proje: gelgit tablosu, hava durumu raporu ya da bir gölün derinlikleri gibi negatif ondalık sayıların ölçüldüğü bir yer bulun. On değer toplayın, bunları sıralayın ve ortalamalarını bulun.

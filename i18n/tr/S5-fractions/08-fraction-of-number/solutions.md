@@ -97,7 +97,7 @@ Pazartesi günü 40'ın $\frac{1}{4}$ kadarını, yani 10 tanesini harcar. 30 ta
 :::
 
 ::: solution exr:of-order
-Kim: 24'ün $\frac{1}{3}$ kadarı 8'dir ve 8'in $\frac{1}{2}$ kadarı 4'tür. Lan: 24'ün $\frac{1}{2}$ kadarı 12'dir ve 12'nin $\frac{1}{3}$ kadarı 4'tür. İki cevap da 4'tür. İki yolda da 24'ü $2 \times 3 = 6$ eşit gruba böleriz ve bir grubu alırız. Yani iki cevap da 24'ün $\frac{1}{6}$ kadarıdır. Bölüm 9 bunu herhangi iki kesir için gösterir.
+Kim: 24'ün $\frac{1}{3}$ kadarı 8'dir ve 8'in $\frac{1}{2}$ kadarı 4'tür. Canan: 24'ün $\frac{1}{2}$ kadarı 12'dir ve 12'nin $\frac{1}{3}$ kadarı 4'tür. İki cevap da 4'tür. İki yolda da 24'ü $2 \times 3 = 6$ eşit gruba böleriz ve bir grubu alırız. Yani iki cevap da 24'ün $\frac{1}{6}$ kadarıdır. Bölüm 9 bunu herhangi iki kesir için gösterir.
 :::
 
 ::: hint exr:of-which-numbers

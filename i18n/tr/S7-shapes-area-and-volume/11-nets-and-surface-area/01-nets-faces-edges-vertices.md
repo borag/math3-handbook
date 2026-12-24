@@ -25,7 +25,7 @@ Bir küpün 6 yüzü vardır: üst, alt, ön, arka, sol ve sağ. Üstte 4, altta
 Bir kutunun parçaları da küpünkilerle aynıdır. Yüzleri dikdörtgendir ve hepsinin kare olması gerekmez. Bir kutunun da 6 yüzü, 8 köşesi ve 12 ayrıtı vardır.
 
 ::: pitfall pit:nets-count-twice (Bir ayrıtı iki kez saymayın)
-Ben, küpün ayrıtlarını yüz yüz sayıyor. Her yüzün 4 ayrıtı var ve $6 \times 4 = 24$. Ama her ayrıt iki yüzün üzerindedir, bu yüzden her ayrıtı iki kez sayıyor. Doğru sayı $24 \div 2 = 12$'dir. Ayrıtları saymak için önce üst çevreyi, sonra alt çevreyi, sonra yanlardan yukarı çıkanları sayın.
+Eren, küpün ayrıtlarını yüz yüz sayıyor. Her yüzün 4 ayrıtı var ve $6 \times 4 = 24$. Ama her ayrıt iki yüzün üzerindedir, bu yüzden her ayrıtı iki kez sayıyor. Doğru sayı $24 \div 2 = 12$'dir. Ayrıtları saymak için önce üst çevreyi, sonra alt çevreyi, sonra yanlardan yukarı çıkanları sayın.
 :::
 
 ## Prizmalar ve piramitler

@@ -59,7 +59,7 @@ Bir saat 60 dakikadır. (a) Bir saatin $\frac{1}{4}$'i kaç dakikadır, bir saat
 :::
 
 ::: exercise exr:equiv-pizza-party {level=2}
-Lan bir pizzayı 8 eşit dilime böler ve 2 dilim yer. Ben, aynı büyüklükteki bir pizzayı 12 eşit dilime böler. Ben'in Lan'la aynı miktarı yemesi için kaç dilim yemesi gerekir?
+Canan bir pizzayı 8 eşit dilime böler ve 2 dilim yer. Eren, aynı büyüklükteki bir pizzayı 12 eşit dilime böler. Eren'in Canan'la aynı miktarı yemesi için kaç dilim yemesi gerekir?
 :::
 
 ::: exercise exr:equiv-add-one {level=3}
@@ -80,6 +80,6 @@ $\frac{2}{3}$ kesrine eşit olan ve payı ile paydasının toplamı 20 olan bir 
 
 ## Konuşalım
 
-- Bölümün başında Ben ile Lan'ın neden aynı miktarda çikolata yediğini bir yetişkine anlatın.
+- Bölümün başında Eren ile Canan'ın neden aynı miktarda çikolata yediğini bir yetişkine anlatın.
 - Bir yetişkine sorun: “$\frac{1}{2}$ ile $\frac{2}{3}$ aynı mı? Paya da paydaya da 1 ekledim.” Sonra altıda birlere bölünmüş bir doğru üzerinde bunun neden aynı olmadığını ona gösterin.
 - Bir kâğıdı ortadan katlayın, sonra yine ortadan, sonra bir daha. Her katlamadan sonra kaç parça olduğunu ve hangi kesirlerin yarıya eşit olduğunu söyleyin.

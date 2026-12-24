@@ -11,9 +11,9 @@ Bu kontrol, kitabın son testidir. Kontrolde 15 soru var, her bölümden bir ya 
 ## Sorular
 
 1. $a = 4$ ve $b = -1$ iken $3a - 2b$ ifadesinin değerini bulun.
-2. Ana'nın $n$ çıkartması var. Ben'in çıkartma sayısı, Ana'nınkinin iki katından 5 fazladır. Ben'in çıkartma sayısı için bir ifade yazın. Sonra en küçüğü $k$ olan üç ardışık tam sayının toplamı için bir ifade yazın ve onu olabildiğince kısa yazın.
+2. Ana'nın $n$ çıkartması var. Eren'in çıkartma sayısı, Ana'nınkinin iki katından 5 fazladır. Eren'in çıkartma sayısı için bir ifade yazın. Sonra en küçüğü $k$ olan üç ardışık tam sayının toplamı için bir ifade yazın ve onu olabildiğince kısa yazın.
 3. $4(2x - 3) - 3(x - 5)$ ifadesini sadeleştirin. Sonra $6x + 15$ ifadesini bir sayı ile bir parantezin çarpımı olarak yazın.
-4. Ben, $2(x + 3)$ ile $2x + 3$ ifadelerinin aynı ifade olduğunu söylüyor. Haklı mı? Bir gerekçe gösterin.
+4. Eren, $2(x + 3)$ ile $2x + 3$ ifadelerinin aynı ifade olduğunu söylüyor. Haklı mı? Bir gerekçe gösterin.
 5. $-2$, $1$ ve $3$ sayılarından hangileri $x^2 = x + 6$ denkleminin çözümüdür?
 6. $5x - 7 = 18$ denklemini çözün.
 7. @fig:s11-mile-balance içinde her torbada aynı sayıda, $x$ tane bilye var ve her küçük kare bir bilyedir. Kefeler dengededir. Terazinin denklemini yazın ve çözün.

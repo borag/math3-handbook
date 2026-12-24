@@ -38,9 +38,9 @@ Bir tabloda iki seçime yer vardır. Üç ya da daha fazla seçim için S13'te o
 Ağaç, sonraki seçimler öncekilere bağlı olduğunda da işe yarar. Mai'nin sayılarında ikinci kart, birinci karta bağlıdır. 1'den sonra dallar 2 ve 3'tür, 2'den sonra 1 ve 3'tür, 3'ten sonra 1 ve 2'dir. Dalların adları değişir ama sayıları her zaman 2'dir.
 
 ::: example ex:mpr-games (Üç oyunluk bir maç)
-Anna ve Ben, biri iki oyun kazanana kadar oyun oynuyor. Hiçbir oyun berabere bitmiyor. Maç hangi sonuçlarla bitebilir?
+Anna ve Berk, biri iki oyun kazanana kadar oyun oynuyor. Hiçbir oyun berabere bitmiyor. Maç hangi sonuçlarla bitebilir?
 
-Anna bir oyunu kazandığında A, Ben kazandığında B yazın. AA ya da BB olduktan sonra maç biter. AB ya da BA olduktan sonra üçüncü bir oyun oynanır. Ağaç şu listeyi verir:
+Anna bir oyunu kazandığında A, Berk kazandığında B yazın. AA ya da BB olduktan sonra maç biter. AB ya da BA olduktan sonra üçüncü bir oyun oynanır. Ağaç şu listeyi verir:
 $$ \text{AA}, \ \text{ABA}, \ \text{ABB}, \ \text{BAA}, \ \text{BAB}, \ \text{BB}. $$
 6 sonuç vardır. Burada ağacın her yerinde aynı sayıda dal yoktur, bu yüzden sayım basit bir çarpım değildir. Güvenli yol listedir.
 :::

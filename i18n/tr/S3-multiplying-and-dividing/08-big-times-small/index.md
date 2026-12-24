@@ -12,7 +12,7 @@ Bütün okul denize gidiyor. @fig:bts-opening içindeki gibi, kapıda üç otob�
 Her birinde 32 koltuk olan üç otobüs.
 :::
 
-Ben şöyle diyor: “32, 3 onluk ve 2 birliktir. Üç otobüste 9 onluk koltuk ve 6 koltuk daha var. Bu da 96 koltuk eder.” Demek ki her çocuğa bir koltuk var ve bir koltuk da artıyor. Bu bölümde onluklardan ve birliklerden oluşan bir sayıyı küçük bir sayıyla Ben'in yaptığı gibi çarpmayı öğreneceksiniz.
+Eren şöyle diyor: “32, 3 onluk ve 2 birliktir. Üç otobüste 9 onluk koltuk ve 6 koltuk daha var. Bu da 96 koltuk eder.” Demek ki her çocuğa bir koltuk var ve bir koltuk da artıyor. Bu bölümde onluklardan ve birliklerden oluşan bir sayıyı küçük bir sayıyla Eren'in yaptığı gibi çarpmayı öğreneceksiniz.
 
 ## Hedefler
 

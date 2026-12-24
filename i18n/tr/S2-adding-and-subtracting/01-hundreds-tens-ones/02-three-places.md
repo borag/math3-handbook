@@ -44,11 +44,11 @@ Bu tablo bir **basamak tablosu**dur. Yüzlükler için bir sütunu, onluklar iç
 :::
 
 ::: example ex:hto-573 (Bloklardan sayıya)
-Ben'in 5 plakası, 7 çubuğu ve 3 küçük küpü var. Bu, 5 yüzlük, 7 onluk ve 3 birliktir. Yüzler basamağına 5, onlar basamağına 7, birler basamağına 3 yazar: 573. “Beş yüz yetmiş üç” der.
+Eren'in 5 plakası, 7 çubuğu ve 3 küçük küpü var. Bu, 5 yüzlük, 7 onluk ve 3 birliktir. Yüzler basamağına 5, onlar basamağına 7, birler basamağına 3 yazar: 573. “Beş yüz yetmiş üç” der.
 :::
 
 ::: example ex:hto-861 (Sayıdan bloklara)
-Lan 861 sayısını göstermeli. 8 rakamı 8 yüzlüğü gösterir, bu yüzden 8 plaka alır. 6 rakamı 6 onluğu gösterir, bu yüzden 6 çubuk alır. 1 rakamı 1 birliği gösterir, bu yüzden 1 küçük küp alır.
+Canan 861 sayısını göstermeli. 8 rakamı 8 yüzlüğü gösterir, bu yüzden 8 plaka alır. 6 rakamı 6 onluğu gösterir, bu yüzden 6 çubuk alır. 1 rakamı 1 birliği gösterir, bu yüzden 1 küçük küp alır.
 :::
 
 ::: check chk:three-places

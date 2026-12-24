@@ -49,7 +49,7 @@ $$ S_n = \sum_{k=1}^{n} a_k. $$
 @prop:gau-first-n önermesinin sonucu, yeni gösterimle $\sum_{k=1}^{n} k = \frac{n(n + 1)}{2}$ biçiminde okunur.
 
 ::: pitfall pit:sig-letters (İndis ve sınır farklı harflerdir)
-Lan, $\sum_{k=1}^{n} n = 1 + 2 + \dots + n$ yazıyor. Bu yanlıştır. $n$ terimi $k$ indisini içermez, bu yüzden $n$ terimin hepsi $n$'ye eşittir ve toplam $n \cdot n = n^2$ olur. $1 + 2 + \dots + n$ toplamı $\sum_{k=1}^{n} k$'dir. Terime bakın: terimden terime değişen harf indis olmalıdır.
+Canan, $\sum_{k=1}^{n} n = 1 + 2 + \dots + n$ yazıyor. Bu yanlıştır. $n$ terimi $k$ indisini içermez, bu yüzden $n$ terimin hepsi $n$'ye eşittir ve toplam $n \cdot n = n^2$ olur. $1 + 2 + \dots + n$ toplamı $\sum_{k=1}^{n} k$'dir. Terime bakın: terimden terime değişen harf indis olmalıdır.
 :::
 
 ## Üç noktadan işarete
