@@ -6527,6 +6527,7 @@
   term:
     en: Turán density of a hypergraph
     vi: mật độ Turán của siêu đồ thị
+    tr: hiperçizgenin Turán yoğunluğu
   forms:
     en: [Turán densities of hypergraphs]
     vi: [các mật độ Turán của siêu đồ thị]
@@ -6536,12 +6537,14 @@
   term:
     en: supersaturation
     vi: siêu bão hòa
+    tr: aşırı doygunluk
   home: D7/02-erdos-stone-simonovits/02-esst-density
   prerequisites: [hypergraph-turan-density]
 - id: complete-partite-hypergraph
   term:
     en: complete k-partite hypergraph
     vi: siêu đồ thị k-phần đầy đủ
+    tr: tam k-parçalı hiperçizge
   forms:
     en: [complete k-partite hypergraphs]
     vi: [các siêu đồ thị k-phần đầy đủ]
@@ -6551,12 +6554,14 @@
   term:
     en: Erdős-Stone theorem
     vi: định lý Erdős-Stone
+    tr: Erdős-Stone teoremi
   home: D7/02-erdos-stone-simonovits/04-esst-blowup
   prerequisites: [supersaturation, complete-partite-hypergraph, turan-graph]
 - id: hypergraph-jump
   term:
     en: jump
     vi: điểm nhảy
+    tr: sıçrama
   forms:
     en: [jumps]
     vi: [các điểm nhảy]
@@ -6567,30 +6572,35 @@
   term:
     en: supersaturation of cliques
     vi: siêu bão hòa clique
+    tr: kliklerin aşırı doygunluğu
   home: D7/01-turan-stability/02-tstb-supersaturation
   prerequisites: [complete-graph, turan-graph]
 - id: degree-majorization
   term:
     en: degree majorization
     vi: tính trội về bậc
+    tr: derece majorizasyonu
   home: D7/01-turan-stability/03-tstb-majorization
   prerequisites: [vertex-degree]
 - id: edit-distance-graphs
   term:
     en: edit distance of graphs
     vi: khoảng cách chỉnh sửa của đồ thị
+    tr: çizgelerin düzenleme uzaklığı
   home: D7/01-turan-stability/05-tstb-stability
   prerequisites: [simple-graph]
 - id: turan-stability-theorem
   term:
     en: stability theorem
     vi: định lý ổn định
+    tr: kararlılık teoremi
   home: D7/01-turan-stability/05-tstb-stability
   prerequisites: [turan-graph, edit-distance-graphs]
 - id: andrasfai-erdos-sos-theorem
   term:
     en: Andrásfai-Erdős-Sós theorem
     vi: định lý Andrásfai-Erdős-Sós
+    tr: Andrásfai-Erdős-Sós teoremi
   home: D7/01-turan-stability/06-tstb-minimum-degree
   prerequisites: [vertex-degree, chromatic-number]
 # Chapter 3 Bipartite Turán problems
@@ -6598,18 +6608,21 @@
   term:
     en: Zarankiewicz function
     vi: hàm Zarankiewicz
+    tr: Zarankiewicz fonksiyonu
   home: D7/03-bipartite-turan/01-zara-opening
   prerequisites: [complete-bipartite-graph, bipartite-graph]
 - id: kovari-sos-turan-theorem
   term:
     en: Kővári-Sós-Turán theorem
     vi: định lý Kővári-Sós-Turán
+    tr: Kővári-Sós-Turán teoremi
   home: D7/03-bipartite-turan/02-zara-matrix
   prerequisites: [zarankiewicz-function, extremal-number]
 - id: norm-graph
   term:
     en: norm graph
     vi: đồ thị chuẩn
+    tr: norm çizgesi
   forms:
     en: [norm graphs]
     vi: [các đồ thị chuẩn]
@@ -6619,6 +6632,7 @@
   term:
     en: theta graph
     vi: đồ thị theta
+    tr: teta çizgesi
   forms:
     en: [theta graphs]
     vi: [các đồ thị theta]
@@ -6628,6 +6642,7 @@
   term:
     en: unit distance graph
     vi: đồ thị khoảng cách đơn vị
+    tr: birim uzaklık çizgesi
   forms:
     en: [unit distance graphs]
     vi: [các đồ thị khoảng cách đơn vị]
@@ -6638,12 +6653,14 @@
   term:
     en: edge density
     vi: mật độ cạnh
+    tr: ayrıt yoğunluğu
   home: D7/04-regularity-lemma/02-szrl-regular-pairs
   prerequisites: [simple-graph]
 - id: epsilon-regular-pair
   term:
     en: ε-regular pair
     vi: cặp ε-chính quy
+    tr: ε-düzenli ikili
   forms:
     en: [ε-regular pairs]
   home: D7/04-regularity-lemma/02-szrl-regular-pairs
@@ -6652,12 +6669,14 @@
   term:
     en: energy of a partition
     vi: năng lượng của phân hoạch
+    tr: bölüntünün enerjisi
   home: D7/04-regularity-lemma/03-szrl-energy
   prerequisites: [edge-density, partition]
 - id: regular-partition
   term:
     en: regular partition
     vi: phân hoạch chính quy
+    tr: düzenli bölüntü
   forms:
     en: [regular partitions]
   home: D7/04-regularity-lemma/03-szrl-energy
@@ -6666,12 +6685,14 @@
   term:
     en: Szemerédi's regularity lemma
     vi: bổ đề chính quy Szemerédi
+    tr: Szemerédi düzenlilik lemması
   home: D7/04-regularity-lemma/04-szrl-regularity
   prerequisites: [regular-partition, partition-energy]
 - id: equitable-partition
   term:
     en: equitable partition
     vi: phân hoạch cân bằng
+    tr: dengeli bölüntü
   forms:
     en: [equitable partitions]
   home: D7/04-regularity-lemma/04-szrl-regularity
@@ -6680,6 +6701,7 @@
   term:
     en: reduced graph
     vi: đồ thị rút gọn
+    tr: indirgenmiş çizge
   forms:
     en: [reduced graphs]
   home: D7/04-regularity-lemma/04-szrl-regularity
@@ -6688,6 +6710,7 @@
   term:
     en: half graph
     vi: đồ thị nửa
+    tr: yarı çizge
   forms:
     en: [half graphs]
   home: D7/04-regularity-lemma/05-szrl-bounds
@@ -6696,12 +6719,14 @@
   term:
     en: weak regularity lemma
     vi: bổ đề chính quy yếu
+    tr: zayıf düzenlilik lemması
   home: D7/04-regularity-lemma/06-szrl-weak
   prerequisites: [edge-density, partition-energy]
 - id: quasirandom-graph
   term:
     en: quasirandom graph
     vi: đồ thị tựa ngẫu nhiên
+    tr: kuazi rastgele çizge
   forms:
     en: [quasirandom graphs]
   home: D7/04-regularity-lemma/07-szrl-quasirandom
@@ -6711,42 +6736,49 @@
   term:
     en: triangle removal lemma
     vi: bổ đề xóa bỏ tam giác
+    tr: üçgen çıkarma lemması
   home: D7/05-counting-removal/02-rmvl-triangle-removal
   prerequisites: [szemeredi-regularity-lemma, edit-distance-graphs]
 - id: ruzsa-szemeredi-theorem
   term:
     en: Ruzsa-Szemerédi theorem
     vi: định lý Ruzsa-Szemerédi
+    tr: Ruzsa-Szemerédi teoremi
   home: D7/05-counting-removal/03-rmvl-ruzsa-szemeredi
   prerequisites: [triangle-removal-lemma, uniform-hypergraph]
 - id: corners-theorem
   term:
     en: corners theorem
     vi: định lý về các góc
+    tr: köşeler teoremi
   home: D7/05-counting-removal/04-rmvl-corners
   prerequisites: [triangle-removal-lemma]
 - id: embedding-lemma
   term:
     en: embedding lemma
     vi: bổ đề nhúng
+    tr: gömme lemması
   home: D7/05-counting-removal/05-rmvl-graph-removal
   prerequisites: [reduced-graph, complete-multipartite-graph]
 - id: counting-lemma
   term:
     en: counting lemma
     vi: bổ đề đếm
+    tr: sayma lemması
   home: D7/05-counting-removal/05-rmvl-graph-removal
   prerequisites: [embedding-lemma]
 - id: graph-removal-lemma
   term:
     en: graph removal lemma
     vi: bổ đề xóa bỏ đồ thị
+    tr: çizge çıkarma lemması
   home: D7/05-counting-removal/05-rmvl-graph-removal
   prerequisites: [counting-lemma, triangle-removal-lemma]
 - id: color-critical-graph
   term:
     en: color-critical graph
     vi: đồ thị có cạnh tới hạn
+    tr: renk kritik çizge
   forms:
     en: [color-critical graphs]
     vi: [các đồ thị có cạnh tới hạn]
@@ -6756,6 +6788,7 @@
   term:
     en: property testing
     vi: kiểm tra tính chất
+    tr: özellik testi
   home: D7/05-counting-removal/08-rmvl-testing
   prerequisites: [randomized-algorithm, edit-distance-graphs, triangle-removal-lemma]
 # D7 Chapter 6 Set systems
@@ -6763,6 +6796,7 @@
   term:
     en: Sperner family
     vi: họ Sperner
+    tr: Sperner ailesi
   forms:
     en: [Sperner families]
     vi: [các họ Sperner]
@@ -6772,18 +6806,21 @@
   term:
     en: LYM inequality
     vi: bất đẳng thức LYM
+    tr: LYM eşitsizliği
   home: D7/06-set-systems/02-sset-sperner
   prerequisites: [sperner-family, binomial-coefficient]
 - id: sperner-theorem
   term:
     en: Sperner's theorem
     vi: định lý Sperner
+    tr: Sperner teoremi
   home: D7/06-set-systems/02-sset-sperner
   prerequisites: [sperner-family, lym-inequality]
 - id: symmetric-chain-decomposition
   term:
     en: symmetric chain decomposition
     vi: phân tích thành xích đối xứng
+    tr: simetrik zincir ayrışımı
   forms:
     en: [symmetric chain decompositions]
     vi: [các phân tích thành xích đối xứng]
@@ -6793,6 +6830,7 @@
   term:
     en: intersecting family
     vi: họ giao nhau
+    tr: kesişen aile
   forms:
     en: [intersecting families]
     vi: [các họ giao nhau]
@@ -6802,12 +6840,14 @@
   term:
     en: Erdős-Ko-Rado theorem
     vi: định lý Erdős-Ko-Rado
+    tr: Erdős-Ko-Rado teoremi
   home: D7/06-set-systems/04-sset-intersecting
   prerequisites: [intersecting-family]
 - id: compression-set-family
   term:
     en: compression
     vi: phép nén
+    tr: sıkıştırma
   forms:
     en: [compressions]
     vi: [các phép nén]
@@ -6817,6 +6857,7 @@
   term:
     en: shadow
     vi: bóng
+    tr: gölge
   forms:
     en: [shadows]
     vi: [các bóng]
@@ -6826,12 +6867,14 @@
   term:
     en: colexicographic order
     vi: thứ tự đối từ điển
+    tr: kolleksikografik sıralama
   home: D7/06-set-systems/06-sset-shadows
   prerequisites: [total-order]
 - id: cascade-representation
   term:
     en: cascade representation
     vi: biểu diễn thác
+    tr: kaskat gösterimi
   forms:
     en: [cascade representations]
     vi: [các biểu diễn thác]
@@ -6841,6 +6884,7 @@
   term:
     en: Kruskal-Katona theorem
     vi: định lý Kruskal-Katona
+    tr: Kruskal-Katona teoremi
   home: D7/06-set-systems/07-sset-kruskal-katona
   prerequisites: [shadow-set-family, colexicographic-order, compression-set-family]
 # D7 Chapter 7 Sunflowers
@@ -6848,12 +6892,14 @@
   term:
     en: delta-system method
     vi: phương pháp hệ delta
+    tr: delta sistemi yöntemi
   home: D7/07-sunflowers/05-sunf-delta-systems
   prerequisites: [sunflower]
 - id: union-closed-family
   term:
     en: union-closed family
     vi: họ đóng với phép hợp
+    tr: birleşime kapalı aile
   forms:
     en: [union-closed families]
     vi: [các họ đóng với phép hợp]
@@ -6863,6 +6909,7 @@
   term:
     en: union-closed sets conjecture
     vi: giả thuyết về họ đóng với phép hợp
+    tr: birleşime kapalı kümeler sanısı
   home: D7/07-sunflowers/08-sunf-union-closed
   prerequisites: [union-closed-family]
 # D7 Chapter 8 The linear algebra method
@@ -6870,24 +6917,28 @@
   term:
     en: Oddtown
     vi: thị trấn lẻ
+    tr: Oddtown
   home: D7/08-linear-algebra-method/02-ldim-oddtown
   prerequisites: [prime-field, linear-independence]
 - id: nonuniform-fisher-inequality
   term:
     en: nonuniform Fisher inequality
     vi: bất đẳng thức Fisher không đều
+    tr: düzgün olmayan Fisher eşitsizliği
   home: D7/08-linear-algebra-method/02-ldim-oddtown
   prerequisites: [incidence-matrix, linear-independence]
 - id: graham-pollak-theorem
   term:
     en: Graham-Pollak theorem
     vi: định lý Graham-Pollak
+    tr: Graham-Pollak teoremi
   home: D7/08-linear-algebra-method/03-ldim-graham-pollak
   prerequisites: [complete-graph, complete-bipartite-graph]
 - id: two-distance-set
   term:
     en: two-distance set
     vi: tập hai khoảng cách
+    tr: iki uzaklıklı küme
   forms:
     en: [two-distance sets]
     vi: [các tập hai khoảng cách]
@@ -6897,30 +6948,35 @@
   term:
     en: Ray-Chaudhuri-Wilson theorem
     vi: định lý Ray-Chaudhuri-Wilson
+    tr: Ray-Chaudhuri-Wilson teoremi
   home: D7/08-linear-algebra-method/05-ldim-intersections
   prerequisites: [rank-of-matrix, intersecting-family]
 - id: frankl-wilson-theorem
   term:
     en: Frankl-Wilson theorem
     vi: định lý Frankl-Wilson
+    tr: Frankl-Wilson teoremi
   home: D7/08-linear-algebra-method/05-ldim-intersections
   prerequisites: [ray-chaudhuri-wilson-theorem, prime-field]
 - id: borsuk-problem
   term:
     en: Borsuk's problem
     vi: bài toán Borsuk
+    tr: Borsuk problemi
   home: D7/08-linear-algebra-method/07-ldim-borsuk
   prerequisites: [set-diameter]
 - id: skew-set-pairs-theorem
   term:
     en: skew set-pairs theorem
     vi: định lý cặp tập lệch
+    tr: çarpık küme ikilileri teoremi
   home: D7/08-linear-algebra-method/08-ldim-skew-pairs
   prerequisites: [determinant]
 - id: weakly-saturated-graph
   term:
     en: weakly saturated graph
     vi: đồ thị bão hòa yếu
+    tr: zayıf doygun çizge
   forms:
     en: [weakly saturated graphs]
     vi: [các đồ thị bão hòa yếu]
@@ -6931,6 +6987,7 @@
   term:
     en: cap set
     vi: tập mũ
+    tr: cap kümesi
   forms:
     en: [cap sets]
     vi: [các tập mũ]
@@ -6940,12 +6997,14 @@
   term:
     en: Combinatorial Nullstellensatz
     vi: Nullstellensatz tổ hợp
+    tr: Kombinatorik Nullstellensatz
   home: D7/09-polynomial-method/02-capm-nullstellensatz
   prerequisites: [field]
 - id: slice-rank
   term:
     en: slice rank
     vi: hạng lát
+    tr: dilim rankı
   forms:
     en: [slice ranks]
     vi: [các hạng lát]
@@ -6955,6 +7014,7 @@
   term:
     en: Croot-Lev-Pach lemma
     vi: bổ đề Croot-Lev-Pach
+    tr: Croot-Lev-Pach lemması
   home: D7/09-polynomial-method/05-capm-cap-sets
   prerequisites: [rank-of-matrix]
 # D7 Chapter 10 Flag algebras
@@ -6962,6 +7022,7 @@
   term:
     en: flag of a type
     vi: cờ của một kiểu
+    tr: bir tipin bayrağı
   forms:
     en: [flags of a type]
     vi: [các cờ của một kiểu]
@@ -6971,6 +7032,7 @@
   term:
     en: flag density
     vi: mật độ cờ
+    tr: bayrak yoğunluğu
   forms:
     en: [flag densities]
     vi: [các mật độ cờ]
@@ -6980,6 +7042,7 @@
   term:
     en: flag algebra
     vi: đại số cờ
+    tr: bayrak cebiri
   forms:
     en: [flag algebras]
     vi: [các đại số cờ]
@@ -6989,6 +7052,7 @@
   term:
     en: positive homomorphism
     vi: đồng cấu dương
+    tr: pozitif homomorfizma
   forms:
     en: [positive homomorphisms]
     vi: [các đồng cấu dương]
@@ -6998,12 +7062,14 @@
   term:
     en: Goodman's theorem
     vi: định lý Goodman
+    tr: Goodman teoremi
   home: D7/10-flag-algebras/04-flga-averaging
   prerequisites: [flag-algebra]
 - id: semidefinite-method
   term:
     en: semidefinite method
     vi: phương pháp nửa xác định
+    tr: yarı tanımlı yöntem
   home: D7/10-flag-algebras/05-flga-semidefinite
   prerequisites: [flag-algebra, positive-semidefinite]
 
@@ -7013,18 +7079,21 @@
   term:
     en: class DTIME
     vi: lớp DTIME
+    tr: DTIME sınıfı
   home: D14/01-time-hierarchy/02-tihi-machines
   prerequisites: [multitape-turing-machine, time-complexity]
 - id: linear-speedup-theorem
   term:
     en: linear speedup theorem
     vi: định lý tăng tốc tuyến tính
+    tr: doğrusal hızlanma teoremi
   home: D14/01-time-hierarchy/02-tihi-machines
   prerequisites: [multitape-time-class]
 - id: time-constructible-function
   term:
     en: time-constructible function
     vi: hàm dựng được theo thời gian
+    tr: zaman kurulabilir fonksiyon
   forms:
     en: [time-constructible, time-constructible functions]
     vi: [dựng được theo thời gian, các hàm dựng được theo thời gian]
@@ -7034,6 +7103,7 @@
   term:
     en: oblivious Turing machine
     vi: máy Turing có đầu đọc không phụ thuộc đầu vào
+    tr: habersiz Turing makinesi
   forms:
     en: [oblivious machine, oblivious machines, oblivious Turing machines]
     vi: [máy lãng quên, các máy lãng quên]
@@ -7043,29 +7113,34 @@
   term:
     en: time hierarchy theorem
     vi: định lý phân cấp thời gian
+    tr: zaman hiyerarşisi teoremi
   home: D14/01-time-hierarchy/05-tihi-hierarchy
   prerequisites: [time-constructible-function, universal-turing-machine, diagonal-argument]
 - id: complexity-class-exp
   term:
     en: class EXP
     vi: lớp EXP
+    tr: EXP sınıfı
   home: D14/01-time-hierarchy/05-tihi-hierarchy
   prerequisites: [multitape-time-class]
 - id: ntime-class
   term:
     en: class NTIME
     vi: lớp NTIME
+    tr: NTIME sınıfı
   home: D14/01-time-hierarchy/06-tihi-ntime
   prerequisites: [multitape-time-class, complexity-class-np]
 - id: gap-theorem-complexity
   term:
     en: gap theorem of Borodin
     vi: định lý khoảng trống của Borodin
+    tr: Borodin aralık teoremi
   home: D14/01-time-hierarchy/07-tihi-gap
   prerequisites: [multitape-time-class, computable-function]
 - id: padding-argument
   term:
     en: padding argument
     vi: phương pháp chèn thêm ký hiệu
+    tr: dolgu argümanı
   home: D14/01-time-hierarchy/08-tihi-padding
   prerequisites: [ntime-class, complexity-class-exp]

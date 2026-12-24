@@ -15386,6 +15386,7 @@
   term:
     en: spherical Hausdorff measure
     vi: độ đo Hausdorff cầu
+    tr: küresel Hausdorff ölçüsü
   forms:
     en: [spherical measure, spherical Hausdorff measures]
     vi: [độ đo cầu]
@@ -15396,6 +15397,7 @@
   term:
     en: Steiner symmetrization
     vi: phép đối xứng hóa Steiner
+    tr: Steiner simetrizasyonu
   forms:
     en: [Steiner symmetrizations]
     vi: [các phép đối xứng hóa Steiner]
@@ -15406,6 +15408,7 @@
   term:
     en: isodiametric inequality
     vi: bất đẳng thức đẳng kính
+    tr: izodiyametrik eşitsizlik
   forms:
     en: []
     vi: []
@@ -15416,6 +15419,7 @@
   term:
     en: derivative of a measure
     vi: đạo hàm của độ đo
+    tr: ölçünün türevi
   forms:
     en: [derivatives of measures, derivative of the measure]
     vi: [đạo hàm của một độ đo]
@@ -15426,6 +15430,7 @@
   term:
     en: density of a measure
     vi: mật độ của độ đo
+    tr: ölçünün yoğunluğu
   forms:
     en: [densities of a measure, densities of measures, upper density of a measure, lower density of a measure]
     vi: [mật độ của một độ đo]
@@ -15436,6 +15441,7 @@
   term:
     en: vector Radon measure
     vi: độ đo Radon vectơ
+    tr: vektör Radon ölçüsü
   forms:
     en: [vector Radon measures]
     vi: [các độ đo Radon vectơ]
@@ -15446,6 +15452,7 @@
   term:
     en: weak-star convergence of measures
     vi: hội tụ yếu-sao của các độ đo
+    tr: ölçülerin zayıf yıldız yakınsaması
   forms:
     en: []
     vi: [hội tụ yếu-sao của độ đo]
@@ -15456,6 +15463,7 @@
   term:
     en: McShane extension
     vi: mở rộng McShane
+    tr: McShane genişlemesi
   forms:
     en: [McShane extensions]
     vi: []
@@ -15466,6 +15474,7 @@
   term:
     en: Kirszbraun's theorem
     vi: định lý Kirszbraun
+    tr: Kirszbraun teoremi
   forms:
     en: [theorem of Kirszbraun]
     vi: []
@@ -15476,6 +15485,7 @@
   term:
     en: Rademacher's theorem
     vi: định lý Rademacher
+    tr: Rademacher teoremi
   forms:
     en: [theorem of Rademacher]
     vi: []
@@ -15486,6 +15496,7 @@
   term:
     en: Stepanov's theorem
     vi: định lý Stepanov
+    tr: Stepanov teoremi
   forms:
     en: [theorem of Stepanov]
     vi: []
@@ -15496,6 +15507,7 @@
   term:
     en: Whitney cubes
     vi: các hình lập phương Whitney
+    tr: Whitney küpleri
   forms:
     en: [cubes of Whitney]
     vi: []
@@ -15506,6 +15518,7 @@
   term:
     en: Whitney extension theorem
     vi: định lý mở rộng Whitney
+    tr: Whitney genişleme teoremi
   forms:
     en: [Whitney's extension theorem, theorem of Whitney]
     vi: []
@@ -15516,6 +15529,7 @@
   term:
     en: Lusin approximation
     vi: xấp xỉ Lusin
+    tr: Lusin yaklaşımı
   forms:
     en: [Lusin approximations]
     vi: []
@@ -15638,6 +15652,7 @@
   term:
     en: Jacobian of a Lipschitz map
     vi: Jacobi của một ánh xạ Lipschitz
+    tr: Lipschitz dönüşümünün Jacobi determinantı
   forms:
     en: [Jacobians of Lipschitz maps]
     vi: []
@@ -15648,6 +15663,7 @@
   term:
     en: area formula
     vi: công thức diện tích
+    tr: alan formülü
   forms:
     en: [area formulas]
     vi: []
@@ -15658,6 +15674,7 @@
   term:
     en: Eilenberg's inequality
     vi: bất đẳng thức Eilenberg
+    tr: Eilenberg eşitsizliği
   forms:
     en: [inequality of Eilenberg]
     vi: []
@@ -15668,6 +15685,7 @@
   term:
     en: coarea formula
     vi: công thức đối diện tích
+    tr: koalan formülü
   forms:
     en: [coarea formulas]
     vi: []
@@ -15678,6 +15696,7 @@
   term:
     en: Cauchy's surface area formula
     vi: công thức diện tích mặt của Cauchy
+    tr: Cauchy yüzey alanı formülü
   forms:
     en: [surface area formula of Cauchy]
     vi: []
@@ -15689,6 +15708,7 @@
   term:
     en: rectifiable set
     vi: tập khả trường
+    tr: doğrultulabilir küme
   forms:
     en: [rectifiable sets]
     vi: []
@@ -15699,6 +15719,7 @@
   term:
     en: approximate tangent plane
     vi: mặt phẳng tiếp xúc xấp xỉ
+    tr: yaklaşık teğet düzlem
   forms:
     en: [approximate tangent planes]
     vi: []
@@ -15709,6 +15730,7 @@
   term:
     en: purely unrectifiable set
     vi: tập thuần túy không khả trường
+    tr: tamamen doğrultulamaz küme
   forms:
     en: [purely unrectifiable sets]
     vi: []
@@ -15719,6 +15741,7 @@
   term:
     en: four-corner Cantor set
     vi: tập Cantor bốn góc
+    tr: dört köşeli Cantor kümesi
   forms:
     en: [four-corner set]
     vi: []
@@ -15729,6 +15752,7 @@
   term:
     en: Besicovitch-Federer projection theorem
     vi: định lý phép chiếu Besicovitch-Federer
+    tr: Besicovitch-Federer izdüşüm teoremi
   forms:
     en: [projection theorem of Besicovitch and Federer]
     vi: []
@@ -15739,6 +15763,7 @@
   term:
     en: beta number
     vi: số beta
+    tr: beta sayısı
   forms:
     en: [beta numbers]
     vi: []
@@ -15749,6 +15774,7 @@
   term:
     en: Gołąb's theorem
     vi: định lý Gołąb
+    tr: Gołąb teoremi
   forms:
     en: [theorem of Gołąb]
     vi: []
@@ -15760,6 +15786,7 @@
   term:
     en: tangent measure
     vi: độ đo tiếp xúc
+    tr: teğet ölçü
   forms:
     en: [tangent measures]
     vi: []
@@ -15770,6 +15797,7 @@
   term:
     en: uniformly distributed measure
     vi: độ đo phân bố đều
+    tr: düzgün dağılımlı ölçü
   forms:
     en: [uniformly distributed measures]
     vi: []
@@ -15780,6 +15808,7 @@
   term:
     en: Marstrand's density theorem
     vi: định lý mật độ Marstrand
+    tr: Marstrand yoğunluk teoremi
   forms:
     en: []
     vi: []
@@ -15790,6 +15819,7 @@
   term:
     en: Preiss's theorem
     vi: định lý Preiss
+    tr: Preiss teoremi
   forms:
     en: [theorem of Preiss]
     vi: []
@@ -15800,6 +15830,7 @@
   term:
     en: energy of a measure
     vi: năng lượng của độ đo
+    tr: ölçünün enerjisi
   forms:
     en: [energies of measures]
     vi: []
@@ -15810,6 +15841,7 @@
   term:
     en: Frostman's lemma
     vi: bổ đề Frostman
+    tr: Frostman lemması
   forms:
     en: []
     vi: []
@@ -15820,6 +15852,7 @@
   term:
     en: Marstrand's projection theorem
     vi: định lý phép chiếu Marstrand
+    tr: Marstrand izdüşüm teoremi
   forms:
     en: []
     vi: []
@@ -15830,6 +15863,7 @@
   term:
     en: Furstenberg set
     vi: tập Furstenberg
+    tr: Furstenberg kümesi
   forms:
     en: [Furstenberg sets]
     vi: []
@@ -15918,6 +15952,7 @@
   term:
     en: BV function on a domain
     vi: hàm BV trên một miền
+    tr: bölge üzerinde BV fonksiyonu
   forms:
     en: [BV functions on a domain, BV function, BV functions]
     vi: []
@@ -15928,6 +15963,7 @@
   term:
     en: set of finite perimeter
     vi: tập có chu vi hữu hạn
+    tr: sonlu çevreli küme
   forms:
     en: [sets of finite perimeter]
     vi: []
@@ -15938,6 +15974,7 @@
   term:
     en: relative isoperimetric inequality
     vi: bất đẳng thức đẳng chu tương đối
+    tr: göreli izoperimetrik eşitsizlik
   forms:
     en: []
     vi: []
@@ -15948,6 +15985,7 @@
   term:
     en: reduced boundary
     vi: biên rút gọn
+    tr: indirgenmiş sınır
   forms:
     en: []
     vi: []
@@ -15958,6 +15996,7 @@
   term:
     en: De Giorgi's structure theorem
     vi: định lý cấu trúc De Giorgi
+    tr: De Giorgi yapı teoremi
   forms:
     en: [structure theorem of De Giorgi]
     vi: []
@@ -15968,6 +16007,7 @@
   term:
     en: essential boundary
     vi: biên cốt yếu
+    tr: esas sınır
   forms:
     en: []
     vi: []
@@ -15978,6 +16018,7 @@
   term:
     en: Gauss-Green formula
     vi: công thức Gauss-Green
+    tr: Gauss-Green formülü
   forms:
     en: []
     vi: []
@@ -15988,6 +16029,7 @@
   term:
     en: comass
     vi: đối khối lượng
+    tr: kokütle
   forms:
     en: [comass norm]
     vi: []
@@ -15998,6 +16040,7 @@
   term:
     en: current
     vi: dòng
+    tr: akım
   forms:
     en: [currents]
     vi: []
@@ -16008,6 +16051,7 @@
   term:
     en: mass of a current
     vi: khối lượng của dòng
+    tr: akımın kütlesi
   forms:
     en: [masses of currents]
     vi: []
@@ -16018,6 +16062,7 @@
   term:
     en: normal current
     vi: dòng chuẩn tắc
+    tr: normal akım
   forms:
     en: [normal currents]
     vi: []
@@ -16028,6 +16073,7 @@
   term:
     en: constancy theorem
     vi: định lý hằng số
+    tr: sabitlik teoremi
   forms:
     en: []
     vi: []
@@ -16038,6 +16084,7 @@
   term:
     en: integral current
     vi: dòng nguyên
+    tr: integral akım
   forms:
     en: [integral currents]
     vi: []
@@ -16048,6 +16095,7 @@
   term:
     en: slice of a current
     vi: lát cắt của dòng
+    tr: akımın dilimi
   forms:
     en: [slices of a current, slices of currents]
     vi: []
@@ -16058,6 +16106,7 @@
   term:
     en: flat norm
     vi: chuẩn phẳng
+    tr: düz norm
   forms:
     en: [flat norms]
     vi: []

@@ -6969,6 +6969,7 @@
   term:
     en: relativization
     vi: sự tương đối hóa
+    tr: görelileştirme
   forms:
     en: [relativizations, relativized, relativize]
     vi: [tương đối hóa]
@@ -6978,6 +6979,7 @@
   term:
     en: inner model
     vi: mô hình trong
+    tr: iç model
   forms:
     en: [inner models]
     vi: [các mô hình trong]
@@ -6987,6 +6989,7 @@
   term:
     en: hereditary cardinality
     vi: bản số di truyền
+    tr: kalıtsal kardinalite
   forms:
     en: [hereditarily countable]
     vi: [đếm được di truyền]
@@ -6996,6 +6999,7 @@
   term:
     en: absolute formula
     vi: công thức tuyệt đối
+    tr: mutlak formül
   forms:
     en: [absolute formulas, absoluteness, upward absolute, downward absolute]
     vi: [tính tuyệt đối, tuyệt đối đi lên, tuyệt đối đi xuống]
@@ -7005,6 +7009,7 @@
   term:
     en: Δ₀ formula of set theory
     vi: công thức Δ₀ của lý thuyết tập hợp
+    tr: kümeler kuramının Δ₀ formülü
   forms:
     en: [$\Delta_0$ formulas of set theory, $\Delta_0$ formula of set theory, Δ₀ formulas of set theory]
     vi: [công thức $\Delta_0$ của lý thuyết tập hợp]
@@ -7014,6 +7019,7 @@
   term:
     en: countable transitive model
     vi: mô hình bắc cầu đếm được
+    tr: sayılabilir geçişken model
   forms:
     en: [countable transitive models]
     vi: [các mô hình bắc cầu đếm được]
@@ -7024,6 +7030,7 @@
   term:
     en: definable power set
     vi: tập lũy thừa định nghĩa được
+    tr: tanımlanabilir kuvvet kümesi
   forms:
     en: [definable power sets]
     vi: [các tập lũy thừa định nghĩa được]
@@ -7033,6 +7040,7 @@
   term:
     en: constructible universe
     vi: vũ trụ xây dựng được
+    tr: inşa edilebilir evren
   forms:
     en: [constructible hierarchy, constructible in the sense of Gödel]
     vi: [phân cấp xây dựng được, xây dựng được theo nghĩa Gödel]
@@ -7042,6 +7050,7 @@
   term:
     en: axiom of constructibility
     vi: tiên đề về tính xây dựng được
+    tr: inşa edilebilirlik aksiyomu
   forms:
     en: ['$\mathbf{V} = \mathbf{L}$']
     vi: ['$\mathbf{V} = \mathbf{L}$']
@@ -7051,6 +7060,7 @@
   term:
     en: relative constructibility
     vi: tính xây dựng được tương đối
+    tr: göreli inşa edilebilirlik
   forms:
     en: [constructible relative to a set]
     vi: [xây dựng được tương đối với một tập]
@@ -7060,6 +7070,7 @@
   term:
     en: ordinal definable set
     vi: tập định nghĩa được từ số thứ tự
+    tr: ordinal tanımlanabilir küme
   forms:
     en: [ordinal definable, ordinal definable sets, definable from ordinals]
     vi: [định nghĩa được từ số thứ tự, các tập định nghĩa được từ số thứ tự]
@@ -7069,6 +7080,7 @@
   term:
     en: hereditarily ordinal definable set
     vi: tập định nghĩa được di truyền từ số thứ tự
+    tr: kalıtsal ordinal tanımlanabilir küme
   forms:
     en: [hereditarily ordinal definable, hereditarily ordinal definable sets]
     vi: [định nghĩa được di truyền từ số thứ tự]
@@ -7079,6 +7091,7 @@
   term:
     en: canonical well-order of L
     vi: thứ tự tốt chính tắc của L
+    tr: "L'nin kanonik iyi sıralaması"
   forms:
     en: ['canonical well-order of $\mathbf{L}$']
     vi: ['thứ tự tốt chính tắc của $\mathbf{L}$']
@@ -7088,6 +7101,7 @@
   term:
     en: condensation lemma
     vi: bổ đề cô đặc
+    tr: yoğunlaşma lemması
   forms:
     en: [condensation]
     vi: [sự cô đặc]
@@ -7097,6 +7111,7 @@
   term:
     en: diamond principle
     vi: nguyên lý kim cương
+    tr: elmas ilkesi
   forms:
     en: [diamond sequence, diamond sequences, Jensen's principle]
     vi: [dãy kim cương]
@@ -7106,6 +7121,7 @@
   term:
     en: Suslin line
     vi: đường thẳng Suslin
+    tr: Suslin doğrusu
   forms:
     en: [Suslin lines]
     vi: [các đường thẳng Suslin]
@@ -7115,6 +7131,7 @@
   term:
     en: Suslin's hypothesis
     vi: giả thuyết Suslin
+    tr: Suslin hipotezi
   forms:
     en: [SH]
     vi: [SH]
@@ -7124,6 +7141,7 @@
   term:
     en: tree in set theory
     vi: cây trong lý thuyết tập hợp
+    tr: kümeler kuramında ağaç
   forms:
     en: [trees in set theory]
     vi: [các cây trong lý thuyết tập hợp]
@@ -7133,6 +7151,7 @@
   term:
     en: Aronszajn tree
     vi: cây Aronszajn
+    tr: Aronszajn ağacı
   forms:
     en: [Aronszajn trees]
     vi: [các cây Aronszajn]
@@ -7142,6 +7161,7 @@
   term:
     en: Suslin tree
     vi: cây Suslin
+    tr: Suslin ağacı
   forms:
     en: [Suslin trees]
     vi: [các cây Suslin]
@@ -7152,6 +7172,7 @@
   term:
     en: forcing poset
     vi: poset forcing
+    tr: zorlama kısmi sıralı kümesi
   forms:
     en: [forcing posets]
     vi: [các poset forcing]
@@ -7161,6 +7182,7 @@
   term:
     en: compatible conditions
     vi: các điều kiện tương thích
+    tr: bağdaşan koşullar
   forms:
     en: [incompatible conditions]
     vi: [các điều kiện không tương thích]
@@ -7170,6 +7192,7 @@
   term:
     en: dense subset of a poset
     vi: tập con trù mật của poset
+    tr: kısmi sıralı kümenin yoğun alt kümesi
   forms:
     en: [dense subset of the poset, dense subsets of a poset, open dense set of conditions, predense set]
     vi: [tập con trù mật của một poset, tập điều kiện mở trù mật, tập tiền trù mật]
@@ -7179,6 +7202,7 @@
   term:
     en: generic filter
     vi: bộ lọc generic
+    tr: jenerik filtre
   forms:
     en: [generic filters]
     vi: [các bộ lọc generic]
@@ -7188,6 +7212,7 @@
   term:
     en: Rasiowa-Sikorski lemma
     vi: bổ đề Rasiowa-Sikorski
+    tr: Rasiowa-Sikorski lemması
   forms:
     en: [lemma of Rasiowa and Sikorski]
     vi: [bổ đề của Rasiowa và Sikorski]
@@ -7197,6 +7222,7 @@
   term:
     en: complete Boolean algebra
     vi: đại số Boole đầy đủ
+    tr: tam Boole cebiri
   forms:
     en: [complete Boolean algebras]
     vi: [các đại số Boole đầy đủ]
@@ -7206,6 +7232,7 @@
   term:
     en: separative poset
     vi: poset phân tách
+    tr: ayırıcı kısmi sıralı küme
   forms:
     en: [separative posets]
     vi: [các poset phân tách]
@@ -7215,6 +7242,7 @@
   term:
     en: regular open set
     vi: tập mở chính quy
+    tr: düzenli açık küme
   forms:
     en: [regular open sets, regular open]
     vi: [các tập mở chính quy]
@@ -7224,6 +7252,7 @@
   term:
     en: Boolean completion
     vi: bổ sung đầy đủ Boole
+    tr: Boole tamlaması
   forms:
     en: [completion of a poset, Boolean completions]
     vi: [bổ sung đầy đủ của một poset]
@@ -7233,6 +7262,7 @@
   term:
     en: dense embedding
     vi: phép nhúng trù mật
+    tr: yoğun gömme
   forms:
     en: [dense embeddings]
     vi: [các phép nhúng trù mật]
@@ -7242,6 +7272,7 @@
   term:
     en: weakly homogeneous poset
     vi: poset thuần nhất yếu
+    tr: zayıf homojen kısmi sıralı küme
   forms:
     en: [weakly homogeneous posets, weakly homogeneous]
     vi: [các poset thuần nhất yếu, thuần nhất yếu]
@@ -7252,6 +7283,7 @@
   term:
     en: name in forcing
     vi: tên trong forcing
+    tr: zorlama adı
   forms:
     en: [names in forcing]
     vi: [các tên trong forcing]
@@ -7261,6 +7293,7 @@
   term:
     en: canonical name
     vi: tên chính tắc
+    tr: kanonik ad
   forms:
     en: [canonical names]
     vi: [các tên chính tắc]
@@ -7270,6 +7303,7 @@
   term:
     en: generic extension
     vi: mở rộng generic
+    tr: jenerik genişleme
   forms:
     en: [generic extensions]
     vi: [các mở rộng generic]
@@ -7279,6 +7313,7 @@
   term:
     en: forcing relation
     vi: quan hệ cưỡng bức
+    tr: zorlama bağıntısı
   forms:
     en: [forcing relations]
     vi: [các quan hệ cưỡng bức]
@@ -7288,18 +7323,21 @@
   term:
     en: forcing theorem
     vi: định lý forcing
+    tr: zorlama teoremi
   home: F9/05-forcing-theorem/05-fnam-theorem
   prerequisites: [forcing-relation]
 - id: maximum-principle-forcing
   term:
     en: maximum principle of forcing
     vi: nguyên lý cực đại của forcing
+    tr: zorlamanın maksimum ilkesi
   home: F9/05-forcing-theorem/07-fnam-working
   prerequisites: [forcing-theorem]
 - id: nice-name
   term:
     en: nice name
     vi: tên đẹp
+    tr: güzel ad
   forms:
     en: [nice names]
     vi: [các tên đẹp]
@@ -7309,6 +7347,7 @@
   term:
     en: Boolean value
     vi: giá trị Boole
+    tr: Boole değeri
   forms:
     en: [Boolean values]
     vi: [các giá trị Boole]
@@ -7319,6 +7358,7 @@
   term:
     en: Δ-system
     vi: hệ Δ
+    tr: Δ-sistemi
   forms:
     en: [Δ-systems]
     vi: [các hệ Δ]
@@ -7328,12 +7368,14 @@
   term:
     en: Δ-system lemma
     vi: bổ đề hệ Δ
+    tr: Δ-sistemi lemması
   home: F9/06-independence-of-ch/02-cnch-delta-system
   prerequisites: [delta-system, uncountable-set]
 - id: countable-chain-condition
   term:
     en: countable chain condition
     vi: điều kiện xích đếm được
+    tr: sayılabilir zincir koşulu
   forms:
     en: [ccc]
     vi: [ccc]
@@ -7343,12 +7385,14 @@
   term:
     en: independence of the continuum hypothesis
     vi: tính độc lập của giả thuyết continuum
+    tr: süreklilik hipotezinin bağımsızlığı
   home: F9/06-independence-of-ch/04-cnch-theorem
   prerequisites: [continuum-hypothesis, forcing-theorem, countable-chain-condition]
 - id: cohen-real
   term:
     en: Cohen real
     vi: số thực Cohen
+    tr: Cohen gerçek sayısı
   forms:
     en: [Cohen reals]
     vi: [các số thực Cohen]
@@ -7358,12 +7402,14 @@
   term:
     en: Cohen forcing
     vi: forcing Cohen
+    tr: Cohen zorlaması
   home: F9/06-independence-of-ch/07-cnch-cohen-reals
   prerequisites: [forcing-poset, generic-filter]
 - id: hereditarily-symmetric-name
   term:
     en: hereditarily symmetric name
     vi: tên đối xứng di truyền
+    tr: kalıtsal simetrik ad
   forms:
     en: [hereditarily symmetric names]
     vi: [các tên đối xứng di truyền]
@@ -7373,6 +7419,7 @@
   term:
     en: symmetric submodel
     vi: mô hình con đối xứng
+    tr: simetrik alt model
   forms:
     en: [symmetric submodels]
     vi: [các mô hình con đối xứng]
@@ -7382,6 +7429,7 @@
   term:
     en: Dedekind-finite set
     vi: tập hữu hạn Dedekind
+    tr: Dedekind sonlu küme
   forms:
     en: [Dedekind-finite sets, Dedekind-finite]
     vi: [các tập hữu hạn Dedekind]
