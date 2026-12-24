@@ -12,6 +12,9 @@ $$ e^\mu e^\nu = e^{\mu + \nu} . $$
 With it $\mathbb{Z}[\Lambda]$ is a commutative ring with $1 = e^0$, the group ring of $\Lambda$.
 :::
 
+::: lean def:wchf-group-ring
+:::
+
 Here $e^\mu$ is a symbol, not a value of the exponential function. Let $x_i = e^{\omega_i}$. The fundamental weights are a basis of $\Lambda$ (@prop:hwm-lattice-basis). So $e^\mu$ with $\mu = \sum p_i\omega_i$ is the monomial $x_1^{p_1} \cdots x_\ell^{p_\ell}$. Therefore $\mathbb{Z}[\Lambda]$ is the ring of the polynomials in $x_1, \dots, x_\ell$ and their inverses. It lies in the field of rational functions, so it is an integral domain.
 
 The Weyl group acts on this ring by $w(e^\mu) = e^{w\mu}$. Each $w$ is an automorphism of the ring, because $w(\mu + \nu) = w\mu + w\nu$.
@@ -24,9 +27,12 @@ $$ \operatorname{ch} V = \sum_{\mu \in \Lambda} (\dim V_\mu)\, e^\mu \in \mathbb
 For $\lambda \in \Lambda^+$ and $\mu \in \Lambda$ we write $m_\lambda(\mu) = \dim L(\lambda)_\mu$.
 :::
 
+::: lean def:wchf-formal-character
+:::
+
 By @prop:hwm-weights-integral all weights of $V$ are in $\Lambda$, so no weight is lost. The sum of the coefficients of $\operatorname{ch} V$ is $\dim V$.
 
-::: proposition prop:wchf-character-ring (Rules for characters)
+::: proposition prop:wchf-character-ring (Rules for characters) {lean="none: needs characters of modules of finite dimension, which Mathlib does not have for Lie algebras"}
 Let $V$ and $V'$ be $\mathfrak{g}$-modules of finite dimension, and let $w \in W$.
 
 1. $\operatorname{ch}(V \oplus V') = \operatorname{ch} V + \operatorname{ch} V'$. If $U$ is a submodule of $V$, then $\operatorname{ch} V = \operatorname{ch} U + \operatorname{ch}(V/U)$.
@@ -46,7 +52,7 @@ $$ \operatorname{ch}(V \otimes V') = \sum_{i,j} e^{\mu_i + \nu_j} = \Bigl(\sum_i
 4. In the basis of $V^*$ dual to $(v_i)$, the element $h$ acts on the $i$-th vector as $-\mu_i(h)$.
 :::
 
-::: proposition prop:wchf-character-determines (The character determines the module)
+::: proposition prop:wchf-character-determines (The character determines the module) {lean="none: needs Weyl's theorem and the theorem of the highest weight, which Mathlib does not have"}
 Let $V$ and $V'$ be $\mathfrak{g}$-modules of finite dimension. If $\operatorname{ch} V = \operatorname{ch} V'$, then $V \cong V'$.
 :::
 

@@ -32,6 +32,9 @@ Since $[C, C] \subseteq C$, step 3 gives $[C, C] = 0$.
 So for each $x \in C$ we have $x = x_s$, and $x_s \in H$ by step 2.
 :::
 
+::: lean thm:rtsp-centralizer
+:::
+
 ::: corollary cor:rtsp-form-on-h (The form on $H$)
 Let $H$ be a maximal toral subalgebra of $L$. The restriction of $\kappa$ to $H$ is nondegenerate. So for each $\lambda \in H^*$ there is exactly one $t_\lambda \in H$ with
 $$ \lambda(h) = \kappa(t_\lambda, h) \qquad \text{for all } h \in H, $$ {#eq:rtsp-t-lambda}
@@ -40,6 +43,9 @@ and $\lambda \mapsto t_\lambda$ is an isomorphism $H^* \to H$ of vector spaces.
 
 ::: proof
 By @thm:rtsp-centralizer, $H = L_0$, and $\kappa$ is nondegenerate on $L_0$ (@prop:rtsp-orthogonality). So the linear map $H \to H^*$, $t \mapsto \kappa(t, \,\cdot\,)$, is injective. Both spaces have the same dimension, so it is an isomorphism. Its inverse is $\lambda \mapsto t_\lambda$.
+:::
+
+::: lean cor:rtsp-form-on-h
 :::
 
 ::: example ex:rtsp-t-sl3 (The elements $t_\lambda$ in $\mathfrak{sl}_3$)
@@ -56,7 +62,10 @@ It is a subalgebra that contains $K$, and $K$ is an ideal of it.
 Let $L$ be a Lie algebra of finite dimension over $\mathbb{C}$. A **Cartan subalgebra** of $L$ is a [[nilpotent-lie-algebra|nilpotent]] subalgebra $K$ with $N_L(K) = K$.
 :::
 
-::: proposition prop:rtsp-toral-cartan (Maximal toral subalgebras are Cartan subalgebras)
+::: lean def:rtsp-cartan
+:::
+
+::: proposition prop:rtsp-toral-cartan (Maximal toral subalgebras are Cartan subalgebras) {lean="none: needs toral subalgebras, which Mathlib does not have"}
 Let $H$ be a maximal toral subalgebra of the semisimple Lie algebra $L$. Then $H$ is a Cartan subalgebra of $L$. So every semisimple Lie algebra over $\mathbb{C}$ has a nonzero Cartan subalgebra.
 :::
 
@@ -76,7 +85,7 @@ The third example shows that a Cartan subalgebra need not be abelian in general.
 
 Two maximal toral subalgebras of $L$ can be different. In $\mathfrak{sl}_2$ the lines $\mathbb{C}h$ and $\mathbb{C}(e + f)$ are both maximal. Does the choice matter for what follows? The answer is a theorem of Chevalley. We state it without a proof. The products in it are automorphisms of $L$: if $\operatorname{ad} x$ is nilpotent, then $\exp(\operatorname{ad} x)$ is an automorphism of $L$. Indeed $D = \operatorname{ad} x$ is a derivation, so $\frac{D^n}{n!}[y, z] = \sum_{i + j = n} [\frac{D^i}{i!}y, \frac{D^j}{j!}z]$. The sums over $n$ are finite since $D$ is nilpotent, and $\exp(-D)$ is the inverse of $\exp D$.
 
-::: theorem thm:rtsp-conjugacy (Chevalley's conjugacy theorem, without proof)
+::: theorem thm:rtsp-conjugacy (Chevalley's conjugacy theorem, without proof) {lean="none: Mathlib has no conjugacy theorem for Cartan subalgebras"}
 Let $L$ be a semisimple Lie algebra over $\mathbb{C}$, and let $K$ and $K'$ be Cartan subalgebras of $L$. Then there are ad-nilpotent elements $x_1, \dots, x_r \in L$ such that the automorphism $g = \exp(\operatorname{ad} x_1) \cdots \exp(\operatorname{ad} x_r)$ satisfies $g(K) = K'$.
 :::
 

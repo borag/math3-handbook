@@ -1,7 +1,7 @@
 ---
 title: "Giá trị tuyệt đối trên một trường"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/02-padl-absolute-values.md
-source_hash: "eca9a060"
+source_hash: "2d520d59"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $F$ là một trường. Ta gọi **giá trị tuyệt đối trên một tr
 Nó là *tầm thường* nếu $\lvert x \rvert = 1$ với mọi $x \neq 0$. Nó là một **giá trị tuyệt đối phi Archimedes** nếu nó thỏa mãn quy tắc mạnh hơn $\lvert x + y \rvert \leq \max(\lvert x \rvert, \lvert y \rvert)$. Nếu không, nó là *Archimedes*.
 :::
 
+::: lean def:padl-absolute-value
+:::
+
 Quy tắc 2 cho $\lvert 1 \rvert = 1$ và $\lvert {-1} \rvert = 1$, nên $\lvert x - y \rvert$ là một khoảng cách trên $F$. Với một giá trị tuyệt đối phi Archimedes, khoảng cách này là một [[ultrametric|siêu mêtric]]. Ta luôn dùng một sự kiện về nó (N3, @prop:ms-p-adic-rules):
 $$ \lvert x + y \rvert = \max(\lvert x \rvert, \lvert y \rvert) \quad \text{nếu } \lvert x \rvert \neq \lvert y \rvert . $$ {#eq:padl-isosceles}
 Thật vậy, cho $\lvert x \rvert > \lvert y \rvert$. Khi đó $\lvert x \rvert = \lvert (x + y) - y \rvert \leq \max(\lvert x + y \rvert, \lvert y \rvert)$, và giá trị lớn nhất không thể là $\lvert y \rvert$. Vậy trong mọi tam giác, hai cạnh dài nhất bằng nhau, như trong @fig:padl-triangles. Trong một tổng có đúng một số hạng lớn nhất, số hạng này quyết định độ lớn.
@@ -28,7 +31,7 @@ Thật vậy, cho $\lvert x \rvert > \lvert y \rvert$. Khi đó $\lvert x \rvert
 Ba tam giác có các đỉnh trong $\mathbb{Q}$ và độ dài các cạnh của chúng theo khoảng cách $5$-adic. Trong mỗi tam giác, hai cạnh dài nhất bằng nhau.
 :::
 
-::: proposition prop:padl-nonarchimedean (Một phép thử trên các số nguyên)
+::: proposition prop:padl-nonarchimedean (Một phép thử trên các số nguyên) {lean="none: Mathlib không có bổ đề rằng một giá trị tuyệt đối bị chặn bởi 1 trên các số nguyên thỏa mãn bất đẳng thức siêu metric, và chứng minh là một ước lượng nhị thức"}
 Một giá trị tuyệt đối trên $F$ là phi Archimedes khi và chỉ khi $\lvert n \rvert \leq 1$ với mọi số nguyên $n$. Ở đây $n$ thay cho phần tử $n \cdot 1$ của $F$.
 :::
 
@@ -46,6 +49,9 @@ Nếu $\lvert x \rvert$ là một giá trị tuyệt đối và $0 < s \leq 1$ t
 Hai giá trị tuyệt đối trên $F$ là *tương đương* nếu có $s > 0$ với $\lvert x \rvert_1 = \lvert x \rvert_2^s$ với mọi $x \in F$. Cho $K$ là một trường số. Ta gọi **chỗ của một trường số** $K$ là một lớp các giá trị tuyệt đối không tầm thường tương đương với nhau trên $K$.
 :::
 
+::: lean def:padl-place
+:::
+
 ::: pitfall pit:padl-square
 Không phải mọi lũy thừa của một giá trị tuyệt đối là một giá trị tuyệt đối. Bình phương của giá trị tuyệt đối thông thường không thỏa mãn quy tắc 3, vì $\lvert 1 + 1 \rvert^2 = 4 > 1 + 1$. Ta sẽ gặp bình phương này trong @sec:padl-places.
 :::
@@ -56,6 +62,9 @@ Với hai giá trị tuyệt đối không tầm thường $\lvert x \rvert_1$ v
 1. chúng tương đương;
 2. một dãy trong $F$ hội tụ tới $0$ theo giá trị thứ nhất khi và chỉ khi nó hội tụ tới $0$ theo giá trị thứ hai;
 3. với mọi $x \in F$ có $\lvert x \rvert_1 < 1$, ta có $\lvert x \rvert_2 < 1$.
+:::
+
+::: lean prop:padl-equivalent
 :::
 
 Bước từ 1 tới 2 suy ra từ định nghĩa. Bước từ 2 tới 3 dùng dãy $x, x^2, x^3, \dots$. Bước từ 3 tới 1 là @exr:padl-equivalent.
@@ -69,6 +78,9 @@ Cho $\lvert x \rvert$ là một giá trị tuyệt đối không tầm thường
 2. có một số nguyên tố $p$ và một $s > 0$ với $\lvert x \rvert = \lvert x \rvert_p^s$ với mọi $x \in \mathbb{Q}$.
 
 Vậy các chỗ của $\mathbb{Q}$ là $\infty$ và các số nguyên tố.
+:::
+
+::: lean thm:padl-ostrowski
 :::
 
 Đây là **định lý Ostrowski**. Theo quy tắc 2, chỉ cần tìm $\lvert n \rvert$ với các số nguyên dương $n$. Chứng minh có hai trường hợp, được @prop:padl-nonarchimedean tách ra.
@@ -92,12 +104,15 @@ $$ \lvert x \rvert_2 = \tfrac14 , \quad \lvert x \rvert_3 = \tfrac13 , \quad \lv
 và mọi $\lvert x \rvert_p$ khác là $1$. Tích của các số này là $\frac{1}{12} \cdot 35 \cdot \frac{12}{35} = 1$.
 
 ::: figure fig:padl-product {fig=t2-padl-product width=0.95}
-Số $\frac{12}{35}$ tại các chỗ của $\mathbb{Q}$, trên một thang logarit. Các thanh về bên phải và các thanh về bên trái có cùng tổng độ dài.
+Số $\frac{12}{35}$ tại các chỗ của $\mathbb{Q}$, trên một thang lôgarit. Các thanh về bên phải và các thanh về bên trái có cùng tổng độ dài.
 :::
 
 ::: proposition prop:padl-product (Công thức tích)
 Cho $x$ là một số hữu tỉ khác không. Khi đó $\lvert x \rvert_p = 1$ với mọi số nguyên tố $p$ trừ hữu hạn số, và
 $$ \lvert x \rvert_\infty \cdot \prod_p \lvert x \rvert_p = 1 . $$ {#eq:padl-product}
+:::
+
+::: lean prop:padl-product
 :::
 
 Đây là **công thức tích**. Nó là sự phân tích duy nhất của $x$ ở một dạng khác (@exr:padl-product). Nó nói rằng một số hữu tỉ không thể nhỏ tại mọi chỗ. Đây là lý do của các lũy thừa đúng là $\lvert p \rvert_p = p^{-1}$: nếu ta giữ giá trị tuyệt đối thông thường tại $\infty$ thì mọi cách chọn khác của các số mũ $s$ làm hỏng công thức.

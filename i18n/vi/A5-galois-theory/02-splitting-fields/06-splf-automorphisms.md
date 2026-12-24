@@ -1,7 +1,7 @@
 ---
 title: Tự đẳng cấu của một mở rộng
 source: content/A5-galois-theory/02-splitting-fields/06-splf-automorphisms.md
-source_hash: "ccff3be8"
+source_hash: "5b739ec3"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,10 +51,10 @@ Bốn tự đẳng cấu của $\mathbb{Q}(\sqrt 2, \sqrt 3)$ trên $\mathbb{Q}$
 :::
 
 ::: example ex:splf-cbrt2-trivial (Một trường không có tự đẳng cấu nào ngoài ánh xạ đồng nhất)
-Cho $L = \mathbb{Q}(\theta)$ với $\theta = \sqrt[3]{2}$. Một $\mathbb{Q}$-tự đẳng cấu gửi $\theta$ tới một căn bậc ba của 2 trong $L$. Trường $L$ nằm trong $\mathbb{R}$, và $\theta$ là căn bậc ba thực duy nhất của 2. Vậy $\sigma(\theta) = \theta$, và $\operatorname{Aut}(L/\mathbb{Q})$ là tầm thường, dù $[L : \mathbb{Q}] = 3$. Cận của @thm:splf-aut-bound không áp dụng được ở đây vì $L$ không phải là một trường phân rã.
+Cho $L = \mathbb{Q}(\theta)$ với $\theta = \sqrt[3]{2}$. Một $\mathbb{Q}$-tự đẳng cấu gửi $\theta$ tới một căn bậc ba của 2 trong $L$. Trường $L$ nằm trong $\mathbb{R}$, và $\theta$ là căn bậc ba thực duy nhất của 2. Vậy $\sigma(\theta) = \theta$, và $\operatorname{Aut}(L/\mathbb{Q})$ là tầm thường, dù $[L : \mathbb{Q}] = 3$. Đẳng thức của @thm:splf-aut-bound không xảy ra ở đây, vì $L$ không phải là một trường phân rã.
 :::
 
-::: proposition prop:splf-cbrt2-s3 (Các tự đẳng cấu của Q(∛2, ω))
+::: proposition prop:splf-cbrt2-s3 (Các tự đẳng cấu của Q(∛2, ω)) {lean="none: phát biểu là một phép tính trong trường phân rã của x^3 - 2 trên Q, mà Mathlib không thực hiện"}
 Cho $L = \mathbb{Q}(\theta, \omega)$, trường phân rã của $x^3 - 2$. Phép thu hẹp lên ba nghiệm $\theta, \omega\theta, \omega^2\theta$ là một đẳng cấu từ $\operatorname{Aut}(L/\mathbb{Q})$ tới nhóm $S_3$ của mọi hoán vị của các nghiệm. Nhóm này sinh bởi
 $$ \rho \colon \theta \mapsto \omega\theta, \ \omega \mapsto \omega \qquad\text{và}\qquad \kappa \colon \theta \mapsto \theta, \ \omega \mapsto \omega^2 , $$
 trong đó $\rho$ có cấp 3 và $\kappa$ là phép liên hợp phức.

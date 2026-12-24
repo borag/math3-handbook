@@ -1,7 +1,7 @@
 ---
 title: "Pha tuyến tính"
 source: content/C6-signal-processing/04-filters/03-fltr-linear-phase.md
-source_hash: "551e036c"
+source_hash: "eb3d10ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $h$ là một tín hiệu thực với $h[n] = 0$ ngoài $0 \le n \le M$. B�
 | phản đối xứng | loại III | loại IV |
 :::
 
+::: lean def:fltr-linear-phase
+:::
+
 Hãy đưa thừa số $e^{-i\omega M/2}$ ra ngoài đáp ứng. Với các hệ số đối xứng, các số hạng $n$ và $M - n$ ghép lại thành côsin, và với các hệ số phản đối xứng thì thành sin:
 $$ \hat h(\omega) = e^{-i\omega M/2} A(\omega), \quad A(\omega) = \sum_{n=0}^{M} h[n] \cos \big( (n - \tfrac M2)\, \omega \big) \qquad \text{(đối xứng)}, $$ {#eq:fltr-symmetric}
 $$ \hat h(\omega) = i\, e^{-i\omega M/2} A(\omega), \quad A(\omega) = \sum_{n=0}^{M} h[n] \sin \big( (\tfrac M2 - n)\, \omega \big) \qquad \text{(phản đối xứng)}. $$ {#eq:fltr-antisymmetric}
@@ -26,7 +29,7 @@ Cho $h$ thuộc loại I, cho $\hat x = 0$ ngoài dải thông, và cho $\lvert 
 $$ \lVert h * x - S^{M/2} x \rVert_2 \le \delta_p\, \lVert x \rVert_2 . $$ {#eq:fltr-delay-error}
 Đầu ra là đầu vào, muộn hơn $\frac M2$ bước, với sai số tương đối không quá $\delta_p$.
 
-::: proposition prop:fltr-four-types (Bốn loại và các không điểm của chúng)
+::: proposition prop:fltr-four-types (Bốn loại và các không điểm của chúng) {lean="none: the four types of linear-phase filters with their polynomials in cos and their forced zeros need trigonometric identities and the Chebyshev polynomials in a form that Mathlib does not give as a short proof"}
 Cho $h$ là một bộ lọc pha tuyến tính với $M + 1$ hệ số và biên độ $A$. Có một đa thức thực $p$ với các tính chất sau.
 
 (a) Loại I: $A(\omega) = p(\cos \omega)$ với $\deg p \le \frac M2$. Mọi $p$ như vậy đều xuất hiện.

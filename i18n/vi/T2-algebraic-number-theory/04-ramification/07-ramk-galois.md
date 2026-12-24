@@ -1,7 +1,7 @@
 ---
 title: "Các mở rộng Galois"
 source: content/T2-algebraic-number-theory/04-ramification/07-ramk-galois.md
-source_hash: "1723ffe3"
+source_hash: "c7a5b5a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Trong một trường bậc hai, mọi nguyên tố trên $p$ có cùng $e$ và 
 Cho $L/K$ là một mở rộng Galois của các trường số với nhóm $G$. Với $\sigma \in G$ ta có $\sigma(\mathcal{O}_L) = \mathcal{O}_L$, vì $\sigma$ giữ nguyên các đa thức monic trên $\mathbb{Z}$. Nếu $\mathfrak{P}$ là một nguyên tố của $L$ trên $\mathfrak{p}$ thì $\sigma\mathfrak{P}$ cũng vậy, vì $\sigma$ cố định các phần tử của $\mathfrak{p}$.
 
 ::: theorem thm:ramk-transitive (Các nguyên tố trên một nguyên tố là liên hợp)
-Cho $L/K$ là một mở rộng Galois với nhóm $G$, và cho $\mathfrak{p}$ là một nguyên tố của $K$. Với hai nguyên tố $\mathfrak{P}$ và $\mathfrak{P}'$ bất kỳ của $L$ trên $\mathfrak{p}$ có $\sigma \in G$ với $\sigma\mathfrak{P} = \mathfrak{P}'$. Mọi nguyên tố trên $\mathfrak{p}$ có cùng chỉ số rẽ nhánh $e$ và cùng bậc thặng dư $f$. Nếu số các nguyên tố này là $g$ thì
+Cho $L/K$ là một mở rộng Galois với nhóm $G$, và cho $\mathfrak{p}$ là một nguyên tố của $K$. Với hai nguyên tố $\mathfrak{P}$ và $\mathfrak{P}'$ bất kỳ của $L$ trên $\mathfrak{p}$ có $\sigma \in G$ với $\sigma\mathfrak{P} = \mathfrak{P}'$. Mọi nguyên tố trên $\mathfrak{p}$ có cùng chỉ số phân nhánh $e$ và cùng bậc thặng dư $f$. Nếu số các nguyên tố này là $g$ thì
 $$ efg = [L : K] . $$ {#eq:ramk-efg}
 :::
 
@@ -21,6 +21,9 @@ $$ efg = [L : K] . $$ {#eq:ramk-efg}
 Giả sử $\mathfrak{P}'$ không phải là nguyên tố nào trong các $\sigma\mathfrak{P}$. Theo định lý phần dư Trung Hoa có $x \in \mathcal{O}_L$ với $x \equiv 0$ modulo $\mathfrak{P}'$ và $x \equiv 1$ modulo mỗi $\sigma\mathfrak{P}$. Chuẩn $y = \prod_{\sigma \in G}\sigma(x)$ thuộc $\mathcal{O}_K$, và nó là một bội của $x$. Vậy $y \in \mathfrak{P}' \cap \mathcal{O}_K = \mathfrak{p} \subseteq \mathfrak{P}$. Vì $\mathfrak{P}$ là một iđêan nguyên tố, có một $\sigma(x)$ thuộc $\mathfrak{P}$. Khi đó $x \in \sigma^{-1}\mathfrak{P}$, mâu thuẫn với $x \equiv 1$.
 
 Bây giờ cho $\sigma\mathfrak{P} = \mathfrak{P}'$. Ta áp dụng $\sigma$ vào phân tích của $\mathfrak{p}\mathcal{O}_L$. Iđêan $\mathfrak{p}\mathcal{O}_L$ không đổi, nên $\mathfrak{P}$ và $\mathfrak{P}'$ có cùng số mũ. Hơn nữa $\sigma$ cảm sinh một đẳng cấu $\mathcal{O}_L/\mathfrak{P} \cong \mathcal{O}_L/\mathfrak{P}'$ cố định $\mathcal{O}_K/\mathfrak{p}$. Vậy các bậc thặng dư bằng nhau. Khi đó @eq:ramk-fundamental là $gef = [L : K]$.
+:::
+
+::: lean thm:ramk-transitive
 :::
 
 Vậy một nguyên tố trên $5$ với $f = 1$ bên cạnh một nguyên tố với $f = 2$ chứng minh rằng $\mathbb{Q}(\sqrt[3]{2})$ không phải là Galois trên $\mathbb{Q}$.
@@ -34,6 +37,9 @@ Ta gọi **nhóm quán tính của một số nguyên tố** $\mathfrak{P}$ là
 $$ I(\mathfrak{P}) = \{\sigma \in G : \sigma(x) \equiv x \pmod{\mathfrak{P}} \text{ với mọi } x \in \mathcal{O}_L\} . $$
 :::
 
+::: lean def:ramk-decomposition
+:::
+
 Một phần tử của $I(\mathfrak{P})$ gửi $\mathfrak{P}$ tới $\mathfrak{P}$, nên $I(\mathfrak{P}) \subseteq D(\mathfrak{P})$. Theo @thm:ramk-transitive quỹ đạo của $\mathfrak{P}$ có $g$ phần tử, nên $\lvert D(\mathfrak{P}) \rvert = \lvert G \rvert/g = ef$. Với $\tau \in G$ các định nghĩa cho
 $$ D(\tau\mathfrak{P}) = \tau D(\mathfrak{P})\tau^{-1} , \qquad I(\tau\mathfrak{P}) = \tau I(\mathfrak{P})\tau^{-1} . $$ {#eq:ramk-conjugate-groups}
 Vậy nguyên tố $\mathfrak{p}$ chỉ xác định các nhóm này sai khác một phép liên hợp. Trong một mở rộng abel, chúng chỉ phụ thuộc vào $\mathfrak{p}$.
@@ -44,11 +50,14 @@ Cho $k = \mathcal{O}_K/\mathfrak{p}$ và $\ell = \mathcal{O}_L/\mathfrak{P}$. M�
 Cho $D = D(\mathfrak{P})$ và $I = I(\mathfrak{P})$, và cho $e$ và $f$ là các số của $\mathfrak{P}$ trên $\mathfrak{p}$.
 
 1. Đồng cấu $D \to \operatorname{Gal}(\ell/k)$ là toàn ánh. Vậy $\lvert D \rvert = ef$, $\lvert I \rvert = e$, và $D/I$ là cyclic cấp $f$.
-2. Nguyên tố $\mathfrak{P} \cap L^D$ có chỉ số rẽ nhánh $1$ và bậc thặng dư $1$ trên $\mathfrak{p}$, và $\mathfrak{P}$ là nguyên tố duy nhất của $L$ trên nó.
-3. Nguyên tố $\mathfrak{P} \cap L^D$ quán tính trong $L^I$, với bậc thặng dư $f$, và $\mathfrak{P} \cap L^I$ rẽ nhánh hoàn toàn trong $L$, với chỉ số rẽ nhánh $e$.
+2. Nguyên tố $\mathfrak{P} \cap L^D$ có chỉ số phân nhánh $1$ và bậc thặng dư $1$ trên $\mathfrak{p}$, và $\mathfrak{P}$ là nguyên tố duy nhất của $L$ trên nó.
+3. Nguyên tố $\mathfrak{P} \cap L^D$ trơ trong $L^I$, với bậc thặng dư $f$, và $\mathfrak{P} \cap L^I$ phân nhánh hoàn toàn trong $L$, với chỉ số phân nhánh $e$.
 :::
 
-Chứng minh là @exr:ramk-decomposition, với lời giải đầy đủ. @fig:ramk-tower cho thấy kết quả. Trên đường đi lên từ $K$ tới $L$, nguyên tố $\mathfrak{P}$ nhận ba số của nó lần lượt từng số một. Trước hết là số các nguyên tố, sau đó là bậc thặng dư, rồi đến sự rẽ nhánh.
+::: lean prop:ramk-decomposition
+:::
+
+Chứng minh là @exr:ramk-decomposition, với lời giải đầy đủ. @fig:ramk-tower cho thấy kết quả. Trên đường đi lên từ $K$ tới $L$, nguyên tố $\mathfrak{P}$ nhận ba số của nó lần lượt từng số một. Trước hết là số các nguyên tố, sau đó là bậc thặng dư, rồi đến sự phân nhánh.
 
 ::: figure fig:ramk-tower {fig=t2-ramk-tower width=0.95}
 Bên trái: tháp của trường cố định của nhóm phân rã và của nhóm quán tính của $\mathfrak{P}$, với $e$ và $f$ của mỗi bậc. Bên phải: nguyên tố trên $2$ trong trường phân rã của $x^3 - 2$. Ở đây $g = 1$, $f = 2$ và $e = 3$.
@@ -79,7 +88,7 @@ Cho $\theta = \sqrt[3]{2}$, $\omega = \zeta_3$ và $L = \mathbb{Q}(\theta, \omeg
 
 Các nhóm phân rã cũng cho biết dạng phân rã trong các trường không phải là Galois. Điều này có ích với một trường $E$ nằm trong bao đóng Galois của nó.
 
-::: proposition prop:ramk-split-subfield (Phân rã hoàn toàn trong một trường con)
+::: proposition prop:ramk-split-subfield (Phân rã hoàn toàn trong một trường con) {lean="none: tiêu chuẩn cho một trường con cần một phép đếm các nguyên tố theo các lớp kép của nhóm Galois, mà Mathlib không có"}
 Cho $L/K$ là Galois với nhóm $G$, cho $K \subseteq E \subseteq L$, và cho $H = \operatorname{Gal}(L/E)$. Một nguyên tố $\mathfrak{p}$ của $K$ phân rã hoàn toàn trong $E$ khi và chỉ khi $D(\mathfrak{P}) \subseteq H$ với mọi nguyên tố $\mathfrak{P}$ của $L$ trên $\mathfrak{p}$. Nếu $L$ là bao đóng Galois của $E$ trên $K$ thì $\mathfrak{p}$ phân rã hoàn toàn trong $E$ khi và chỉ khi nó phân rã hoàn toàn trong $L$.
 :::
 
@@ -92,7 +101,7 @@ Theo @eq:ramk-conjugate-groups, điều kiện với mọi $\mathfrak{P}$ nói r
 :::
 
 ::: check chk:ramk-galois
-1. Một mở rộng Galois của $\mathbb{Q}$ có bậc $6$, và $p$ rẽ nhánh trong đó. Liệt kê các bộ ba $(e, f, g)$ mà @eq:ramk-efg cho phép.
+1. Một mở rộng Galois của $\mathbb{Q}$ có bậc $6$, và $p$ phân nhánh trong đó. Liệt kê các bộ ba $(e, f, g)$ mà @eq:ramk-efg cho phép.
 2. Cho $L = \mathbb{Q}(i, \sqrt5)$. Tìm $D$ và $I$ với các nguyên tố trên $2$ và trên $5$.
 3. Với $p = 7$ trong @ex:ramk-s3, $L^D$ là gì, và $7$ phân tích như thế nào trong đó?
 :::

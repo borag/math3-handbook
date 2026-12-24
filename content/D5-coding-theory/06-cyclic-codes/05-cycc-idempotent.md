@@ -16,6 +16,9 @@ and the factor $i$ is a field with $q^{\deg f_i}$ elements. A cyclic code with t
 For $i \ne j$ the polynomials $f_i$ and $f_j$ have gcd 1, so the ideals $(f_i)$ are pairwise coprime (@prop:ufd-pid-bezout). Their intersection consists of the common multiples, so it is $(x^n - 1)$. The [[ring-chinese-remainder|Chinese remainder theorem]] gives the isomorphism (@thm:rcrt-crt). Each factor is a field, because $f_i$ is irreducible (@prop:rquo-irreducible-maximal). A word $c$ lies in $C$ exactly when $g$ divides $c(x)$. Since $g$ is a product of distinct $f_i$, this holds exactly when each of them divides $c(x)$.
 :::
 
+::: lean prop:cycc-crt
+:::
+
 For $\gcd(n, q) > 1$ the proposition fails. For example, $1 + x$ is not 0 in $R_2$ over $\mathbb{F}_2$, but its square $1 + x^2$ is 0. This cannot happen in a product of fields. For $n = 7$ and $q = 2$ see @fig:cycc-crt.
 
 ::: figure fig:cycc-crt {fig=d5-cycc-crt width=0.95}
@@ -39,10 +42,16 @@ If $e'$ has the same property, then $e = e' e$, because $e \in C$, and $e e' = e
 With $c = e$ we get $e^2 = e$. Each $c \in C$ is $ec$, so $C$ lies in the ideal of $e$, and this ideal lies in $C$. If $ec = c$, then $c \in C$ as a multiple of $e$. Last, let $f$ be an idempotent that generates $C$. Each $c \in C$ is $uf$ for some $u$, so $fc = uf^2 = uf = c$. By the uniqueness, $f = e$.
 :::
 
+::: lean thm:cycc-idempotent
+:::
+
 For the zero code $e = 0$, and for the full space $e = 1$.
 
 ::: definition def:cycc-idempotent (Generating idempotent)
 Let $\gcd(n, q) = 1$. The **generating idempotent** of a cyclic code $C$ is the idempotent $e$ of @thm:cycc-idempotent.
+:::
+
+::: lean def:cycc-idempotent
 :::
 
 ::: algorithm alg:cycc-idempotent (Generating idempotent)
@@ -50,6 +59,9 @@ Let $\gcd(n, q) = 1$. The **generating idempotent** of a cyclic code $C$ is the 
 2. $h \leftarrow (x^n - 1)/g$
 3. find $a$ and $b$ with $ag + bh = 1$ by Euclid's algorithm (@alg:ffc-poly)
 4. return $ag \bmod (x^n - 1)$
+:::
+
+::: lean alg:cycc-idempotent
 :::
 
 ::: example ex:cycc-idempotent-seven (The idempotent of the code of length 7)

@@ -1,7 +1,7 @@
 ---
 title: Các môđun xạ ảnh không tự do
 source: content/A6-modules/03-projective-modules/03-proj-examples.md
-source_hash: "43cbc4f0"
+source_hash: "0237201c"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Trong $R$, ta có $3^2 = 9 = 3$, $4^2 = 16 = 4$, $3 + 4 = 1$ và $3 \cdot 4 = 0$
 
 Cho $S = M_n(k)$ với $k$ là một trường và $n \geq 2$, và cho $e_{ii}$ là các ma trận đơn vị cơ sở trên đường chéo. Chúng là các lũy đẳng với $e_{11} + \cdots + e_{nn} = 1$ và $e_{ii}e_{jj} = 0$ khi $i \neq j$. Với một ma trận $a$, tích $ae_{jj}$ giữ lại cột $j$ của $a$ và biến các cột khác thành $0$.
 
-::: proposition prop:proj-columns (Các cột của một vành ma trận)
+::: proposition prop:proj-columns (Các cột của một vành ma trận) {lean="none: chứng minh cần một phép đếm hạng cho các môđun trên một vành ma trận, một lập luận dài mà Lean chưa có"}
 $S$-môđun trái $V = k^n$ gồm các cột là xạ ảnh và không tự do trên $S = M_n(k)$, và $S \cong V^n$.
 :::
 
@@ -38,11 +38,11 @@ $S$-môđun trái $V = k^n$ gồm các cột là xạ ảnh và không tự do t
 Mỗi ma trận là tổng các cột của nó, $a = ae_{11} + \cdots + ae_{nn}$, và tổng này là trực tiếp, vì $ae_{jj}$ bằng $0$ ngoài cột $j$. Vậy $S = Se_{11} \oplus \cdots \oplus Se_{nn}$ như các $S$-môđun trái. Môđun $Se_{jj}$ là tập các ma trận bằng $0$ ngoài cột $j$, và $ae_{jj} \mapsto ae_j$, ánh xạ gửi ma trận đến cột $j$ của nó, là một đẳng cấu $Se_{jj} \to V$ của các $S$-môđun trái, vì $b(ae_{jj})e_j = b(ae_j)$. Vậy $S \cong V^n$, và $V$ là một hạng tử trực tiếp của môđun tự do $S$. Nó xạ ảnh theo @thm:proj-equivalent. Một $S$-môđun tự do hạng $m$ có số chiều $mn^2$ trên $k$, còn $V$ có số chiều $n$, không phải là bội của $n^2$. Vậy $V$ không tự do.
 :::
 
+@fig:proj-columns vẽ trường hợp $n = 2$. Chương 10 chứng minh rằng mọi môđun trên $M_n(k)$ là một tổng trực tiếp các bản sao của $V$. Chương 14 chỉ ra rằng các $M_n(k)$-môđun và các $k$-môđun hành xử như nhau, với $V$ ở vị trí của $k$; tính tự do là một trong số ít điều mà phép trao đổi này làm mất.
+
 ::: figure fig:proj-columns {fig=a6-proj-columns width=0.9}
 Mỗi ma trận là tổng của hai cột của nó, $A = Ae_{11} + Ae_{22}$. Vậy $M_2(k) = M_2(k)e_{11} \oplus M_2(k)e_{22}$ như các môđun trái. Mỗi hạng tử là môđun $k^2$ các vectơ cột, môđun này xạ ảnh nhưng không tự do trên $M_2(k)$.
 :::
-
-@fig:proj-columns vẽ trường hợp $n = 2$. Chương 10 chứng minh rằng mọi môđun trên $M_n(k)$ là một tổng trực tiếp các bản sao của $V$. Chương 14 chỉ ra rằng các $M_n(k)$-môđun và các $k$-môđun hành xử như nhau, với $V$ ở vị trí của $k$; tính tự do là một trong số ít điều mà phép trao đổi này làm mất.
 
 ## Trên một miền iđêan chính
 

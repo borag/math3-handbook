@@ -1,7 +1,7 @@
 ---
 title: "Vectơ trọng cao nhất"
 source: content/A9-lie-algebras/11-highest-weight-modules/03-hwm-highest.md
-source_hash: "dba546c0"
+source_hash: "e991fcc1"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,10 +18,13 @@ $$ \mathfrak{n}^+ = \bigoplus_{\alpha \in \Phi^+} L_\alpha, \qquad \mathfrak{n}^
 Không gian $\mathfrak{b}$ là đại số con Borel của $\mathfrak{g}$ đối với $H$ và $\Delta$.
 :::
 
+::: lean def:hwm-borel
+:::
+
 Mọi nghiệm đều dương hoặc âm, nên phân tích không gian nghiệm @eq:rtsp-decomposition trở thành
 $$ \mathfrak{g} = \mathfrak{n}^- \oplus H \oplus \mathfrak{n}^+ = \mathfrak{n}^- \oplus \mathfrak{b} . $$ {#eq:hwm-triangular}
 
-::: lemma lem:hwm-triangular (Các phần là các đại số con)
+::: lemma lem:hwm-triangular (Các phần là các đại số con) {lean="none: needs the triangular decomposition of a semisimple Lie algebra, which Mathlib does not have"}
 Các không gian $\mathfrak{n}^+$, $\mathfrak{n}^-$ và $\mathfrak{b}$ là các đại số con của $\mathfrak{g}$, và $[\mathfrak{b}, \mathfrak{b}] \subseteq \mathfrak{n}^+$.
 :::
 
@@ -35,7 +38,7 @@ Trong $\mathfrak{sl}_n$ đại số $\mathfrak{n}^+$ gồm các ma trận tam gi
 
 Trong một môđun vô hạn chiều $H$ không nhất thiết có một vectơ riêng.
 
-::: lemma lem:hwm-weights (Không gian trọng và môđun con)
+::: lemma lem:hwm-weights (Không gian trọng và môđun con) {lean="none: needs weight spaces of modules of infinite dimension in the book form; Mathlib does not state it"}
 Cho $V$ là một $\mathfrak{g}$-môđun có số chiều bất kỳ.
 
 1. $L_\alpha V_\mu \subseteq V_{\mu + \alpha}$ với $\alpha \in \Phi$ và $\mu \in H^*$.
@@ -59,10 +62,16 @@ Nó bằng $1$ tại $c_i$ và bằng $0$ tại các $c_j$ khác. Toán tử $P_
 Cho $V$ là một $\mathfrak{g}$-môđun và $\lambda \in H^*$. Một **vectơ trọng cao nhất** có trọng $\lambda$ trong $V$ là một vectơ khác không $v \in V_\lambda$ sao cho $xv = 0$ với mọi $x \in \mathfrak{n}^+$. Nó còn được gọi là vectơ tối đại.
 :::
 
+::: lean def:hwm-maximal-vector
+:::
+
 Với $\mathfrak{sl}_2$ có $\Delta = \{\alpha\}$ và $\mathfrak{n}^+ = \mathbb{C}e$ đây là các vectơ nguyên thủy của @def:sltw-primitive.
 
 ::: definition def:hwm-highest-weight-module (Môđun trọng cao nhất)
 Một $\mathfrak{g}$-môđun $V$ là một **môđun trọng cao nhất** với trọng cao nhất $\lambda$ nếu nó chứa một vectơ trọng cao nhất $v$ có trọng $\lambda$ với $V = U(\mathfrak{g})v$.
+:::
+
+::: lean def:hwm-highest-weight-module
 :::
 
 Theo @exr:pbw-modules, $U(\mathfrak{g})v$ là môđun con nhỏ nhất chứa $v$. Vậy $v$ sinh ra $V$.
@@ -79,7 +88,7 @@ Các nghiệm đơn độc lập tuyến tính. Vậy nếu $\gamma$ và $-\gamm
 
 Đánh số các nghiệm dương là $\beta_1, \dots, \beta_N$. Chọn các vectơ khác không $x_j \in L_{\beta_j}$ và $y_j \in L_{-\beta_j}$. Các không gian nghiệm là các đường thẳng (@thm:rtsp-dim-one), nên các $y_j$ là một cơ sở của $\mathfrak{n}^-$, và các $x_j$ là một cơ sở của $\mathfrak{n}^+$.
 
-::: theorem thm:hwm-structure (Môđun trọng cao nhất)
+::: theorem thm:hwm-structure (Môđun trọng cao nhất) {lean="none: needs the enveloping algebra and the PBW theorem, which Mathlib does not have"}
 Cho $V$ là một môđun trọng cao nhất với trọng cao nhất $\lambda$, sinh bởi vectơ trọng cao nhất $v$.
 
 1. Các vectơ $y_1^{a_1} \cdots y_N^{a_N}v$ với các số nguyên $a_j \geq 0$ sinh ra không gian $V$. Vậy $V = U(\mathfrak{n}^-)v$.
@@ -110,7 +119,7 @@ Theo các khẳng định 2 và 3 trọng cao nhất của $V$ là trọng lớn
 
 Trong số chiều hữu hạn, định lý Weyl cho nhiều hơn.
 
-::: corollary cor:hwm-irreducible (Số chiều hữu hạn)
+::: corollary cor:hwm-irreducible (Số chiều hữu hạn) {lean="none: needs the structure theorem for highest weight modules, which Mathlib does not have"}
 Một môđun trọng cao nhất hữu hạn chiều là bất khả quy.
 :::
 

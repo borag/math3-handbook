@@ -1,7 +1,7 @@
 ---
 title: "Dấu và thặng dư của biệt thức"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/07-nrmd-stickelberger.md
-source_hash: "27e9f993"
+source_hash: "c200dfa4"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $r_1$ là số phép nhúng thực của $K$ và $r_2$ là số cặp phép 
 Với mọi cơ sở $w_1, \dots, w_n$ của $K$ trên $\mathbb{Q}$, dấu của $\operatorname{disc}(w_1, \dots, w_n)$ là $(-1)^{r_2}$. Nói riêng, đây là dấu của $d_K$.
 :::
 
+::: lean prop:nrmd-sign
+:::
+
 @exr:nrmd-sign yêu cầu chứng minh điều này. Ý tưởng nằm trong @prop:nrmd-square: phép liên hợp phức hoán vị các hàng của ma trận $(\sigma_i(w_j))$, và nó đổi chỗ hai hàng của mỗi cặp phức.
 
 Vậy biệt thức cho thông tin về các nghiệm. Với một đa thức monic bất khả quy $f(x)$ có một nghiệm $a$, các số $\operatorname{disc} f$ và $d_K$ có cùng dấu, vì thương của chúng là một bình phương. Một trường bậc ba có biệt thức âm có một phép nhúng thực, và một trường có biệt thức dương có ba. Đa thức $x^5 - x - 1$ có biệt thức $2869 > 0$, nên $r_2$ là chẵn. Nó có một nghiệm thực, nên $r_2 = 2$.
@@ -24,7 +27,7 @@ Vậy biệt thức cho thông tin về các nghiệm. Với một đa thức mo
 
 Với một trường bậc hai, $d_K \equiv 0$ hoặc $1 \pmod 4$ theo @eq:nrmd-quadratic. Điều này đúng ở mọi bậc.
 
-::: theorem thm:nrmd-stickelberger (Định lý Stickelberger về biệt thức)
+::: theorem thm:nrmd-stickelberger (Định lý Stickelberger về biệt thức) {lean="none: Mathlib không có định lý Stickelberger rằng một biệt thức đồng dư với 0 hoặc 1 modulo 4, mà chứng minh tách định thức thành các hoán vị chẵn và lẻ"}
 Cho $w_1, \dots, w_n$ là một cơ sở của $K$ trên $\mathbb{Q}$ gồm các số nguyên của $K$. Khi đó
 $$ \operatorname{disc}(w_1, \dots, w_n) \equiv 0 \text{ hoặc } 1 \pmod 4 . $$
 Nói riêng, $d_K \equiv 0$ hoặc $1 \pmod 4$.

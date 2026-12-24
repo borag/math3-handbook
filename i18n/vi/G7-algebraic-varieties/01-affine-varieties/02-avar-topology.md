@@ -1,7 +1,7 @@
 ---
 title: "Các tập đóng"
 source: content/G7-algebraic-varieties/01-affine-varieties/02-avar-topology.md
-source_hash: "5cb1af14"
+source_hash: "045af898"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Trên $\mathbb{R}^2$ và $\mathbb{C}^2$ có khoảng cách. Trên bao đóng đ�
 Với $n \geq 0$, **không gian afin $n$ chiều** trên $k$ là tập $\mathbb{A}^n = k^n$ các điểm $a = (a_1, \dots, a_n)$ với $a_i \in k$. Các đa thức $f \in k[x_1, \dots, x_n]$ là các hàm của nó, với giá trị $f(a)$ tại điểm $a$. Ta gọi $\mathbb{A}^1$ là đường thẳng afin và $\mathbb{A}^2$ là mặt phẳng afin.
 :::
 
+::: lean def:avar-affine-space
+:::
+
 Hãy nhớ lại từ A4, @def:noeth-variety, tập không điểm $V(S)$ của một tập $S$ các đa thức và iđêan $I(X)$ của một tập $X$ các điểm. Một đa tạp afin là một tập $V(S)$, và nó có thể rỗng hoặc có nhiều mảnh. Trong chương này “đa tạp” nghĩa là “đa tạp afin”.
 
 ::: definition def:avar-topology (Tôpô Zariski của một đa tạp)
 Tôpô Zariski của $\mathbb{A}^n$ là tôpô trong đó các tập đóng là các đa tạp afin trong $\mathbb{A}^n$. Một đa tạp $X \subseteq \mathbb{A}^n$ mang tôpô của một không gian con, và đó là **tôpô Zariski của đa tạp**. Một tập con đóng của $X$ được gọi là một đa tạp con đóng của $X$, hay một đa tạp con.
+:::
+
+::: lean def:avar-topology
 :::
 
 Đây là một tôpô. Các tập $\emptyset = V(1)$ và $\mathbb{A}^n = V(0)$ là đóng. Hợp của hai tập đóng là đóng, vì $V(J) \cup V(J') = V(JJ')$ (A4, @prop:noeth-variety-operations). Giao của một họ bất kỳ là đóng: một điểm nằm trong mọi $V(J_i)$ khi và chỉ khi nó là không điểm của mọi đa thức trong tất cả các $J_i$. Vì chính $X$ là đóng, các tập con đóng của nó là các đa tạp nằm trong $X$.
@@ -32,7 +38,7 @@ Cho $V(J) \subseteq \mathbb{A}^1$. Iđêan $J$ của $k[x]$ được sinh bởi 
 
 Trong mặt phẳng, ngoài các tập hữu hạn còn có các đường cong, và không còn gì khác (@fig:avar-closed-sets).
 
-::: proposition prop:avar-plane-closed (Các tập đóng của mặt phẳng)
+::: proposition prop:avar-plane-closed (Các tập đóng của mặt phẳng) {lean="none: Mathlib has no finiteness of V(f, g) for coprime f, g in k[x, y], which needs resultants or Bezout for plane curves"}
 1. Cho $f, g \in k[x, y]$ không có nhân tử chung nào ngoài các hằng số. Khi đó $V(f, g)$ là một tập hữu hạn.
 2. Mọi tập đóng trong $\mathbb{A}^2$ khác $\mathbb{A}^2$ là hợp của một tập hữu hạn và một tập $V(d)$ với $d \in k[x, y]$, $d \neq 0$.
 :::
@@ -57,9 +63,12 @@ Vì thế các tập đóng là nhỏ, còn các tập mở là lớn. Trên đ�
 Một đa tạp afin $X$ là một **đa tạp bất khả quy** nếu nó là một không gian tôpô bất khả quy: $X \neq \emptyset$, và $X$ không là hợp của hai tập con đóng đều khác $X$.
 :::
 
+::: lean def:avar-irreducible
+:::
+
 Đây là A7, @def:prsp-irreducible, cho tôpô Zariski. Một đường thẳng là bất khả quy, còn hai trục $V(xy) = V(x) \cup V(y)$ thì không.
 
-::: proposition prop:avar-dense (Các tập mở là trù mật)
+::: proposition prop:avar-dense (Các tập mở là trù mật) {lean="none: the Lean files state the Zariski topology, but Mathlib has no irreducibility of k^n in it as a set of points, nor the density of open sets in an irreducible variety in this form"}
 1. $\mathbb{A}^n$ là bất khả quy với mọi $n \geq 0$.
 2. Cho $X$ là một đa tạp bất khả quy và $U \subseteq X$ mở và khác rỗng. Khi đó $U$ trù mật trong $X$, và $U$ là bất khả quy. Hai tập con mở khác rỗng bất kỳ của $X$ cắt nhau.
 3. Cho $X$ và $U$ như trong phần 2. Một đa thức triệt tiêu trên $U$ thì triệt tiêu trên $X$.

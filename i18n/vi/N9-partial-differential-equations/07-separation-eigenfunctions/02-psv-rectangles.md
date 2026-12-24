@@ -1,7 +1,7 @@
 ---
 title: "Hình chữ nhật"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/02-psv-rectangles.md
-source_hash: "fe381422"
+source_hash: "5b360aa2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $Q = (0, a_1) \times \dots \times (0, a_n)$ là một hộp trong $\mathbb{R
 $$ s_m(x) = \prod_{i=1}^n \sin \frac{m_i \pi x_i}{a_i} , \qquad \lambda_m = \pi^2 \sum_{i=1}^n \frac{m_i^2}{a_i^2} . $$ {#eq:psv-box}
 Chúng có đủ nhiều không? @sec:psv-weyl cũng cần các hàm côsin, nên ta chứng minh nhiều hơn một chút. Với mỗi biến, ta chọn một trong hai danh sách: tất cả các $\sin \frac{m_i \pi x_i}{a_i}$ với $m_i \ge 1$, hoặc tất cả các $\cos \frac{m_i \pi x_i}{a_i}$ với $m_i \ge 0$.
 
-::: proposition prop:psv-rectangle (Các tích trên một hộp)
+::: proposition prop:psv-rectangle (Các tích trên một hộp) {lean="none: Mathlib has no completeness of products of sine functions in L2 of a box"}
 Chọn một trong hai danh sách cho mỗi biến $x_i$. Các tích gồm một hàm từ mỗi danh sách trực giao với nhau trong $L^2(Q)$, và không tích nào bằng $0$. Nếu $f \in L^2(Q)$ trực giao với tất cả các tích đó thì $f = 0$ hầu khắp nơi. Vậy sau khi chia cho chuẩn của chúng, các tích này lập thành một hệ trực chuẩn đầy đủ của $L^2(Q)$. Mỗi tích thỏa mãn $-\Delta u = \lambda_m u$ với $\lambda_m$ của @eq:psv-box.
 :::
 
@@ -21,7 +21,7 @@ Tích phân của tích hai hàm trong số này là tích của $n$ tích phân
 
 *Một biến.* Cho $f \in L^2(0, a)$ trực giao với mọi hàm sin. Thác triển lẻ của nó lên $(-a, a)$ trực giao với mọi hàm côsin vì nó lẻ, và trực giao với mọi hàm sin theo giả thiết. Vậy mọi hệ số Fourier của nó bằng $0$, và $f = 0$ hầu khắp nơi theo @thm:hilb-trig-complete, sau khi đổi thang từ $[-\pi, \pi]$ sang $[-a, a]$. Với các hàm côsin, ta dùng thác triển chẵn.
 
-*Từ $n - 1$ sang $n$ biến.* Viết $x = (x', x_n)$. Cho $f$ trực giao với mọi tích $p(x') q(x_n)$. Với mỗi $p$, đặt $F_p(x_n) = \int f(x', x_n) p(x') \, dx'$. Theo định lý Fubini và bất đẳng thức Cauchy-Schwarz, $F_p$ xác định với hầu hết $x_n$ và nằm trong $L^2(0, a_n)$. Hàm này trực giao với mọi $q$, nên $F_p = 0$ hầu khắp nơi theo trường hợp một biến. Chỉ có đếm được các $p$. Vậy với hầu hết $x_n$, mọi số $F_p(x_n)$ đều bằng $0$ và $f(\cdot, x_n)$ khả tích bình phương. Theo trường hợp $n - 1$ biến, $f(\cdot, x_n) = 0$ hầu khắp nơi. Do đó $f = 0$ hầu khắp nơi trên $Q$.
+*Từ $n - 1$ sang $n$ biến.* Viết $x = (x', x_n)$. Cho $f$ trực giao với mọi tích $p(x') q(x_n)$. Với mỗi $p$, đặt $F_p(x_n) = \int f(x', x_n) p(x') \, dx'$. Theo định lý Fubini và bất đẳng thức Cauchy-Schwarz, $F_p$ xác định với hầu hết $x_n$ và nằm trong $L^2(0, a_n)$. Hàm này trực giao với mọi $q$, nên $F_p = 0$ hầu khắp nơi theo trường hợp một biến. Chỉ có đếm được các $p$. Vậy với hầu hết $x_n$, mọi số $F_p(x_n)$ đều bằng $0$ và $f(\cdot, x_n)$ bình phương khả tích. Theo trường hợp $n - 1$ biến, $f(\cdot, x_n) = 0$ hầu khắp nơi. Do đó $f = 0$ hầu khắp nơi trên $Q$.
 :::
 
 Khi dùng hàm sin cho mọi biến, mỗi tích triệt tiêu trên $\partial Q$. Khi dùng hàm côsin cho mọi biến, đạo hàm theo hướng pháp tuyến bằng $0$ trên mỗi mặt bên.
@@ -34,6 +34,9 @@ Hai thừa số đầu dương ở bên trong. Vậy màng đứng yên tại n�
 
 ::: definition def:psv-nodal (Tập nút)
 **Tập nút** của một hàm liên tục $u$ trên một tập mở $U$ là tập các điểm $x \in U$ có $u(x) = 0$.
+:::
+
+::: lean def:psv-nodal
 :::
 
 @fig:psv-square-modes cho thấy bốn thành viên của họ này. Tất cả chúng phát ra cùng một âm, nên âm không xác định tập nút. Cát trên một tấm đang rung tụ lại trên những đường như vậy.

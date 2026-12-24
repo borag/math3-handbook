@@ -1,7 +1,7 @@
 ---
 title: "Biệt thức của một đa thức"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/04-nrmd-polynomial.md
-source_hash: "dafb02eb"
+source_hash: "672d2e04"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Các phép nhúng được cho bởi $\sigma_i(a) = a_i$ (@prop:nfld-embeddings)
 Với đẳng thức cuối cùng, $f(x) = \prod_j (x - a_j)$ cho $f'(a_i) = \prod_{j \ne i}(a_i - a_j)$. Theo @eq:nrmd-absolute, $\operatorname{N}(f'(a)) = \prod_i f'(a_i)$ là tích của $a_i - a_j$ trên mọi cặp có thứ tự $i \neq j$. Hai thứ tự của một cặp cho $-(a_i - a_j)^2$, và có $n(n-1)/2$ cặp.
 :::
 
+::: lean prop:nrmd-power-basis
+:::
+
 Với $n = 2$ và $f(x) = x^2 + bx + c$ biệt thức là $b^2 - 4c$ quen thuộc. Với $n = 3$ và $x^3 + ax^2 + bx + c$, A5, @prop:cgal-cubic-formula, cho $a^2b^2 - 4b^3 - 4a^3c - 27c^2 + 18abc$.
 
 ::: example ex:nrmd-minus-23 (Các hiệu của ba nghiệm)
@@ -39,7 +42,7 @@ Tính toán cuối cùng dùng một sự kiện giúp tiết kiệm công sức
 $$ \operatorname{N}(u - va) = \prod_i (u - va_i) = v^n f(u/v) . $$ {#eq:nrmd-norm-linear}
 Vậy chuẩn của các biểu thức bậc nhất theo $a$ là các giá trị của $f(x)$. Cùng phương pháp đó cho biệt thức của mọi tam thức có dạng sau.
 
-::: proposition prop:nrmd-trinomial (Biệt thức của một tam thức)
+::: proposition prop:nrmd-trinomial (Biệt thức của một tam thức) {lean="none: Mathlib không có công thức đóng cho biệt thức của một tam thức, và chứng minh qua chuẩn của đạo hàm tại một nghiệm thì dài"}
 Với $n \ge 2$,
 $$ \operatorname{disc}(x^n + ax + b) = (-1)^{n(n-1)/2}\bigl( n^n b^{n-1} + (-1)^{n-1}(n-1)^{n-1}a^n \bigr) . $$ {#eq:nrmd-trinomial}
 :::
@@ -52,7 +55,7 @@ $$ \operatorname{disc}(x^5 - x - 1) = 5^5 - 4^4 = 3125 - 256 = 2869 = 19 \cdot 1
 Tính bằng các vết sẽ cần một định thức cỡ 5.
 :::
 
-Cả hai biệt thức của mục này, $-23$ và $2869$, đều không có nhân tử bình phương. Trong mục tiếp theo, điều này làm cho hai vành $\mathbb{Z}[a]$ bằng $\mathcal{O}_K$.
+Cả hai biệt thức của mục này, $-23$ và $2869$, đều không có ước chính phương. Trong mục tiếp theo, điều này làm cho hai vành $\mathbb{Z}[a]$ bằng $\mathcal{O}_K$.
 
 ## Tính biệt thức bằng một chương trình
 
@@ -71,6 +74,9 @@ for i := range w {
 }
 return Det(m)
 ```
+:::
+
+::: lean alg:nrmd-discriminant
 :::
 
 Vết của một phần tử $c_0 + c_1a + \dots + c_{n-1}a^{n-1}$ là $\sum_i c_i\operatorname{Tr}(a^i)$, nên chương trình tính $n$ vết của các lũy thừa một lần. Các phép thử cho $-23$, $2869$ và các biệt thức khác của chương này.

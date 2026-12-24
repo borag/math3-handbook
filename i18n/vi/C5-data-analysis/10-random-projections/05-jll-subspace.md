@@ -1,7 +1,7 @@
 ---
 title: "Phép nhúng không gian con"
 source: content/C5-data-analysis/10-random-projections/05-jll-subspace.md
-source_hash: "9c75e79a"
+source_hash: "b2ebc8bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ $$ \lvert T \rvert \, c_d \Big( \frac{\rho}{2} \Big)^d \le c_d \Big( 1 + \frac{\
 Thêm lần lượt từng điểm của mặt cầu trong khi tập vẫn tách rời. Theo cận này, quá trình này dừng, với một tập tách rời $T$ mà không thể thêm điểm nào vào. Khi đó mỗi $y \in S^{d-1}$ có $\lVert y - t \rVert < \rho$ với một $t \in T$ nào đó, nên $T$ là một $\rho$-lưới.
 :::
 
+::: lean thm:jll-net
+:::
+
 @fig:jll-net cho thấy một lưới của đường tròn.
 
 ::: figure fig:jll-net {fig=c5-jll-net width=0.9}
@@ -58,9 +61,12 @@ $$ y^{\mathsf T} A y - t^{\mathsf T} A t = (y - t)^{\mathsf T} A y + t^{\mathsf 
 và mỗi số hạng có giá trị tuyệt đối không quá $\lVert y - t \rVert \, \lVert A \rVert \le \frac14 \lVert A \rVert$. Vậy $\lVert A \rVert = \lvert y^{\mathsf T} A y \rvert \le \lvert t^{\mathsf T} A t \rvert + \frac12 \lVert A \rVert$, và từ đó ta có cận cần chứng minh.
 :::
 
+::: lean lem:jll-net-norm
+:::
+
 ## Ma trận ngẫu nhiên nhúng các không gian con
 
-::: theorem thm:jll-subspace (Phép nhúng không gian con Gauss)
+::: theorem thm:jll-subspace (Phép nhúng không gian con Gauss) {lean="none: chứng minh áp dụng cận đuôi khi bình phương thm:jll-chi-squared tại mỗi điểm của một lưới, và Mathlib không có phân phối khi bình phương"}
 Cho $V$ là một không gian con của $\mathbb{R}^n$ có số chiều $d$, cho $0 < \varepsilon < 1$ và $0 < \delta < 1$, và cho
 $$ m \ge \frac{24}{\varepsilon^2} \Big( d \ln 9 + \ln \frac{2}{\delta} \Big) . $$ {#eq:jll-subspace-rows}
 Cho $G$ là một ma trận $m \times n$ có các phần tử độc lập theo phân phối chuẩn tắc, và cho $S = G/\sqrt{m}$. Khi đó với xác suất ít nhất $1 - \delta$, $S$ là một $\varepsilon$-phép nhúng không gian con cho $V$.

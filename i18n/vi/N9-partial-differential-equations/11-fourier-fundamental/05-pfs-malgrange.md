@@ -1,7 +1,7 @@
 ---
 title: "Mọi phương trình với hệ số hằng"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/05-pfs-malgrange.md
-source_hash: "482a3048"
+source_hash: "157b3842"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,9 +20,12 @@ Cho $\lambda_0, \dots, \lambda_m$ là các số thực khác nhau và $a_j = \pr
 Cho $Q$ là một đa thức bậc không quá $m$. Khi đó $Q(\lambda) = \sum_j Q(\lambda_j) \prod_{l \ne j} \frac{\lambda - \lambda_l}{\lambda_j - \lambda_l}$, vì cả hai vế có bậc không quá $m$ và bằng nhau tại $m + 1$ điểm. Hệ số của $\lambda^m$ ở vế phải là $\sum_j a_j Q(\lambda_j)$. Lấy $Q(\lambda) = \lambda^q$.
 :::
 
+::: lean lem:pfs-weights
+:::
+
 ## Định lý
 
-::: theorem thm:pfs-malgrange (Định lý Malgrange-Ehrenpreis)
+::: theorem thm:pfs-malgrange (Định lý Malgrange-Ehrenpreis) {lean="none: Mathlib has no Malgrange-Ehrenpreis theorem and no operator P(D) on distributions"}
 Cho $P$ là một đa thức $n$ biến với hệ số phức, khác đa thức không. Khi đó $P(\partial)$ có một nghiệm cơ bản $E \in \mathcal{D}'(\mathbb{R}^n)$.
 
 Gọi $m$ là bậc của $P$ và $P_m = \sum_{|\alpha| = m} a_\alpha z^\alpha$. Chọn $\eta \in \mathbb{R}^n$ với $P_m(\eta) \ne 0$, các số thực khác nhau $\lambda_0, \dots, \lambda_m$, và các trọng số $a_j$ của @lem:pfs-weights. Khi đó

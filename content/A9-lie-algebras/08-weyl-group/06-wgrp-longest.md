@@ -4,7 +4,7 @@ title: The longest element
 
 By the length formula no element of $W$ is longer than $N = \lvert\Phi^+\rvert$. Exactly one element has this length.
 
-::: proposition prop:wgrp-longest (The longest element)
+::: proposition prop:wgrp-longest (The longest element) {lean="none: the existence and uniqueness of the longest element need Weyl chambers, which Mathlib does not have"}
 
 1. There is exactly one $w_0 \in W$ with $w_0(\Phi^+) = \Phi^-$.
 2. $\ell(w_0) = N$, and every other element of $W$ is shorter.
@@ -21,6 +21,9 @@ By the length formula no element of $W$ is longer than $N = \lvert\Phi^+\rvert$.
 
 ::: definition def:wgrp-longest (Longest element)
 The **longest element of the Weyl group** with respect to $\Delta$ is the element $w_0$ of @prop:wgrp-longest.
+:::
+
+::: lean def:wgrp-longest
 :::
 
 It sends the fundamental chamber $C$ to the opposite chamber $-C$. So all $N$ mirrors separate $C$ from $w_0C$, and a gallery of a shortest word of $w_0$ crosses each mirror once.

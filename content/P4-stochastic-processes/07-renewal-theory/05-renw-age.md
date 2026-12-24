@@ -29,7 +29,10 @@ func Simulate(rng *rand.Rand, gap Law, t float64) (times []float64, age, residua
 ```
 :::
 
-::: proposition prop:renw-age-limit (Limit laws of age and residual life)
+::: lean alg:renw-simulate
+:::
+
+::: proposition prop:renw-age-limit (Limit laws of age and residual life) {lean="none: the proof rests on the key renewal theorem, which is not in Lean yet"}
 Let the law of $X$ be non-arithmetic with $\mu < \infty$.
 
 1. For $a, r \ge 0$,

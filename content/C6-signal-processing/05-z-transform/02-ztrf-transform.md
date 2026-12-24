@@ -12,6 +12,9 @@ $$ X(z) = \sum_{n \in \mathbb{Z}} x[n]\, z^{-n} , $$ {#eq:ztrf-transform}
 defined at each $z \in \mathbb{C} \setminus \{0\}$ at which the sum converges absolutely. The **region of convergence** of $x$ is the largest open subset of $\mathbb{C} \setminus \{0\}$ on which it converges absolutely.
 :::
 
+::: lean def:ztrf-z-transform
+:::
+
 The signal $x = (3, 0, 1)$ at the times $-1, 0, 1$ has $X(z) = 3z + \frac1z$. The region of every finite signal is $\mathbb{C} \setminus \{0\}$.
 
 On the unit circle, $X(e^{i\omega}) = \sum_n x[n] e^{-in\omega} = \hat x(\omega)$. So the transform $\hat x$ of @def:ltis-frequency-response is the z-transform on the unit circle. And $X(\rho e^{i\omega})$ is the transform $\hat x$ of the signal $x[n] \rho^{-n}$.
@@ -19,7 +22,7 @@ On the unit circle, $X(e^{i\omega}) = \sum_n x[n] e^{-in\omega} = \hat x(\omega)
 Absolute convergence at $z$ depends only on $|z|$, so the region is a union of circles around $0$. Two numbers $r, R \in [0, \infty]$ describe it:
 $$ r = \limsup_{n \to \infty} |x[n]|^{1/n} , \qquad \frac1R = \limsup_{n \to \infty} |x[-n]|^{1/n} . $$ {#eq:ztrf-radii}
 
-::: proposition prop:ztrf-region (The region is an annulus)
+::: proposition prop:ztrf-region (The region is an annulus) {lean="none: the annulus of convergence needs the root test for two sided Laurent series with the radii of eq:ztrf-radii, which Mathlib does not have"}
 Let $x$ be a signal, and let $r$ and $R$ be the numbers of @eq:ztrf-radii.
 
 (a) The sum @eq:ztrf-transform converges absolutely for $r < |z| < R$. It does not converge absolutely for $0 < |z| < r$, and not for $|z| > R$.
@@ -83,13 +86,16 @@ $$ \sum_n \sum_k |x[k]\, y[n-k]|\, |z|^{-n} = \Big( \sum_k |x[k]| |z|^{-k} \Big)
 So the inner sum is finite for each $n$, and the same change of order without the bars gives $X(z) Y(z)$.
 :::
 
+::: lean prop:ztrf-rules
+:::
+
 Part (e) turns a convolution into a product, as @eq:ltis-product-rule does on the circle, but it also works for signals that grow.
 
 The regions in (d) and (e) can be larger than the intersection. Let $x[n] = 2^n$ for $n \ge 0$, with the region $|z| > 2$, and let $y = \delta - 2S\delta$. Then $X(z) Y(z) = \frac{1}{1 - 2/z} \cdot \big( 1 - \frac2z \big) = 1$, so $x * y = \delta$, and its region is all of $\mathbb{C} \setminus \{0\}$. The zero of $Y$ has removed the pole of $X$.
 
 ## Back to the signal
 
-::: theorem thm:ztrf-inversion (Inversion of the z-transform)
+::: theorem thm:ztrf-inversion (Inversion of the z-transform) {lean="none: the inversion formula needs the circle integral of a Laurent series on an annulus term by term, which Mathlib does not give in this form"}
 Let $x$ have a nonempty region of convergence $A$. Let $\rho$ be a radius with $\{ |z| = \rho \} \subset A$, and let the circle $|z| = \rho$ run once counterclockwise. Then for every $n \in \mathbb{Z}$
 $$ x[n] = \frac{1}{2\pi i} \oint_{|z| = \rho} X(z)\, z^{n-1}\, dz . $$ {#eq:ztrf-inversion}
 If $X$ extends to a function on an open set that contains the disc $|z| \le \rho$, holomorphic except at finitely many points, then

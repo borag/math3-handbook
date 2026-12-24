@@ -12,10 +12,16 @@ $$ D = \sum_{p \in X} n_p \, p , \qquad n_p = D(p) . $$
 Divisors are added point by point, and they form an abelian group $\operatorname{Div}(X)$. The divisor $D$ is an **effective divisor**, written $D \geq 0$, if all $n_p \geq 0$. We write $D \geq E$ if $D - E \geq 0$.
 :::
 
+::: lean def:divl-divisor
+:::
+
 So a divisor is a finite combination of points with integer coefficients, and a point $p$ is itself a divisor, with $n_p = 1$. The group $\operatorname{Div}(X)$ is the free abelian group on the set $X$. Unlike the groups of @def:fab-free-abelian its basis is infinite, but each element uses finitely many basis elements.
 
 ::: definition def:divl-degree (Degree of a divisor)
 The **degree of a divisor** $D = \sum_p n_p \, p$ is $\deg D = \sum_p n_p$.
+:::
+
+::: lean def:divl-degree
 :::
 
 The degree is a homomorphism $\operatorname{Div}(X) \to \mathbb{Z}$. An effective divisor of degree $d$ is a list of $d$ points, repetitions allowed and without order.
@@ -26,11 +32,14 @@ $$ \operatorname{div} f = \sum_{p \in X} (\operatorname{ord}_p f) \, p . $$ {#eq
 A divisor of this form is a **principal divisor**.
 :::
 
+::: lean def:divl-principal
+:::
+
 The sum is finite, since the zeros and poles of $f$ have no limit point by @prop:rsurf-identity and $X$ is compact. From $\operatorname{ord}_p(fg) = \operatorname{ord}_p f + \operatorname{ord}_p g$ we get
 $$ \operatorname{div}(fg) = \operatorname{div} f + \operatorname{div} g , \qquad \operatorname{div}(1/f) = - \operatorname{div} f . $$ {#eq:divl-div-product}
 So the principal divisors form a subgroup of $\operatorname{Div}(X)$.
 
-::: theorem thm:divl-principal-degree (Principal divisors have degree 0)
+::: theorem thm:divl-principal-degree (Principal divisors have degree 0) {lean="none: the proof uses the degree of a holomorphic map between compact surfaces, which Mathlib does not have"}
 Let $f$ and $g$ be nonzero meromorphic functions on the compact Riemann surface $X$.
 
 1. $\deg(\operatorname{div} f) = 0$.
@@ -52,17 +61,23 @@ $$ \operatorname{Cl}(X) = \operatorname{Div}(X) / \{ \operatorname{div} f \} $$ 
 of the classes is the **divisor class group** of $X$.
 :::
 
+::: lean def:divl-linear-equivalence
+:::
+
 By @thm:divl-principal-degree equivalent divisors have the same degree. So the degree is a homomorphism $\operatorname{Cl}(X) \to \mathbb{Z}$, onto since a point has degree $1$. Its kernel is the group $\operatorname{Cl}^0(X)$ of the classes of degree $0$. To know which divisors are principal is to know $\operatorname{Cl}^0(X)$. The group $\operatorname{Cl}(X)$ is also called the Picard group of $X$, for a reason that Section 5.4 gives.
 
 ::: definition def:divl-canonical (Canonical divisor)
 The divisor of a nonzero meromorphic differential $\omega$ on $X$ is $\operatorname{div} \omega = \sum_p (\operatorname{ord}_p \omega) \, p$. A divisor of this form is a **canonical divisor**. We write $K$ for a canonical divisor.
 :::
 
+::: lean def:divl-canonical
+:::
+
 By @thm:hodg-functions-exist there is a nonconstant meromorphic function $f$ on $X$, and $df$ is then a nonzero meromorphic differential. So canonical divisors exist. If $\omega$ and $\eta$ are nonzero meromorphic differentials, then $\omega = \varphi \eta$ with a meromorphic function $\varphi$, and $\operatorname{div} \omega = \operatorname{div} \varphi + \operatorname{div} \eta$ (@prop:sdf-quotient). Conversely $\operatorname{div} \varphi + \operatorname{div} \eta$ is the divisor of $\varphi \eta$. So the canonical divisors form exactly one class in $\operatorname{Cl}(X)$. Its degree is $2g - 2$ by @thm:sdf-degree, where $g$ is the genus of $X$. On $\mathbb{P}^1$ the differential $dz$ gives $K = - 2 \infty$ by @eq:sdf-sphere-dz. On $\mathbb{C}/\Lambda$, $dz$ gives $K = 0$. On $y^2 = x^5 - 1$ we may take $K = 2 \infty$ by @eq:divl-dx.
 
 ## The classes on the sphere
 
-::: proposition prop:divl-sphere-classes (Divisor classes on the sphere)
+::: proposition prop:divl-sphere-classes (Divisor classes on the sphere) {lean="none: divisors on the Riemann sphere need the sphere as a complex manifold, which Mathlib does not have"}
 Two divisors on $\mathbb{P}^1$ are linearly equivalent if and only if they have the same degree. So the degree is an isomorphism $\operatorname{Cl}(\mathbb{P}^1) \to \mathbb{Z}$.
 :::
 
@@ -76,7 +91,7 @@ So each divisor of degree $d$ on $\mathbb{P}^1$ is equivalent to $d \, \infty$. 
 
 On $X = \mathbb{C}/\Lambda$ points can be added. The sum of a divisor $D = \sum_a n_a \, [a]$ is the point $S(D) = \sum_a n_a a$ of $\mathbb{C}/\Lambda$.
 
-::: proposition prop:divl-torus-classes (Divisor classes on a torus)
+::: proposition prop:divl-torus-classes (Divisor classes on a torus) {lean="none: the proof needs the sum of the zeros minus the poles of an elliptic function, which Mathlib does not have"}
 A divisor $D$ on $\mathbb{C}/\Lambda$ is principal if and only if $\deg D = 0$ and $S(D) = 0$ in $\mathbb{C}/\Lambda$. The map
 $$ \mathbb{C}/\Lambda \to \operatorname{Cl}^0(\mathbb{C}/\Lambda) , \qquad a \mapsto \text{class of } [a] - [0] , $$ {#eq:divl-torus-classes}
 is an isomorphism of groups.

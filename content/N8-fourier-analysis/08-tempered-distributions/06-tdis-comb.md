@@ -12,6 +12,9 @@ $$ \delta_L = \sum_{v \in L} \delta_v , \qquad \delta_L(\varphi) = \sum_{v \in L
 For $L = \mathbb{Z}$ it is the comb of the integers.
 :::
 
+::: lean def:tdis-comb
+:::
+
 The comb is tempered. By @eq:tdis-weight, $|\varphi(v)| \le C_n (1 + |v|^2)^{-n} q_{2n}(\varphi)$. The sum of $(1 + |v|^2)^{-n}$ over $L$ is finite, because $L = B\mathbb{Z}^n$ with $B$ invertible, and $|Bk| \ge c|k|$ for some $c > 0$. The partial sums over the $v$ with $|v| \le R$ tend to $\delta_L$ in $\mathcal{S}'(\mathbb{R}^n)$.
 
 ::: theorem thm:tdis-comb (The transform of the comb)
@@ -25,6 +28,9 @@ $$ \sum_{k \in \mathbb{Z}} e^{2\pi i k x} = \sum_{k \in \mathbb{Z}} \delta_k . $
 Let $\varphi \in \mathcal{S}(\mathbb{R}^n)$. Apply @thm:psum-lattice at $x = 0$ to $f = \hat \varphi$, which lies in $\mathcal{S}(\mathbb{R}^n)$ and has $\hat f(w) = \varphi(-w)$. This gives
 $$ \hat \delta_L(\varphi) = \sum_{v \in L} \hat \varphi(v) = \frac{1}{\operatorname{vol}(L)} \sum_{w \in L^*} \varphi(-w) = \frac{1}{\operatorname{vol}(L)} \, \delta_{L^*}(\varphi) , $$
 since $-L^* = L^*$. The lattice $\mathbb{Z}$ has volume $1$ and is its own dual. By part 1 of @prop:tdis-delta-transform the transform of $\sum_{|k| \le N} \delta_k$ is $\sum_{|k| \le N} e^{2\pi i k \xi}$. By part 2 of @thm:tdis-isomorphism these transforms tend to $\hat \delta_{\mathbb{Z}} = \delta_{\mathbb{Z}}$.
+:::
+
+::: lean thm:tdis-comb
 :::
 
 @fig:tdis-comb shows a case with $\operatorname{vol}(L) = 2$.
@@ -62,7 +68,7 @@ For $\varphi(x) = e^{-\pi x^2}$ and $a = 1$ both sides are $\vartheta(1) = 1.086
 
 ## Periodic distributions
 
-::: definition def:tdis-periodic (Periodic distribution)
+::: definition def:tdis-periodic (Periodic distribution) {lean="none: Mathlib has no translations of tempered distributions"}
 A **periodic distribution** on $\mathbb{R}$ is a distribution $T \in \mathcal{D}'(\mathbb{R})$ with $T(\varphi(\cdot + 1)) = T(\varphi)$ for every $\varphi \in C_c^\infty(\mathbb{R})$.
 :::
 
@@ -72,7 +78,7 @@ We define the coefficients of $T$ by
 $$ c_n(T) = T\big( \eta(x) \, e^{-2\pi i n x} \big) , \qquad n \in \mathbb{Z} . $$ {#eq:tdis-coefficients}
 For a function $F$ this is $\int_{\mathbb{R}} F \eta e^{-2\pi i n x} \, dx = \int_0^1 F(x) \, e^{-2\pi i n x} \sum_k \eta(x + k) \, dx$, the usual coefficient.
 
-::: proposition prop:tdis-periodic (Fourier series of periodic distributions)
+::: proposition prop:tdis-periodic (Fourier series of periodic distributions) {lean="none: Mathlib has no periodic distributions and no Fourier series of distributions"}
 1. Let $T$ be a periodic distribution. Then $T$ is tempered, the numbers $c_n(T)$ do not depend on the choice of $\eta$, and there are $C$ and $m$ with $|c_n(T)| \le C (1 + |n|)^m$ for all $n$. In $\mathcal{S}'(\mathbb{R})$,
 $$ T = \sum_{n \in \mathbb{Z}} c_n(T) \, e^{2\pi i n x} , \qquad \hat T = \sum_{n \in \mathbb{Z}} c_n(T) \, \delta_n . $$ {#eq:tdis-periodic-series}
 2. Let $(c_n)$ be numbers with $|c_n| \le C (1 + |n|)^m$ for some $C$ and $m$. Then $\sum_n c_n e^{2\pi i n x}$ converges in $\mathcal{S}'(\mathbb{R})$ to a periodic distribution with the coefficients $c_n$.

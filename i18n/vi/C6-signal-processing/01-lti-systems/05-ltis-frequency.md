@@ -1,7 +1,7 @@
 ---
 title: "Đáp ứng tần số"
 source: content/C6-signal-processing/01-lti-systems/05-ltis-frequency.md
-source_hash: "0c783418"
+source_hash: "ed2453f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Mục này tính số mà một bộ lọc nhân vào một âm.
 [Biến đổi của tín hiệu]{.idx} $x \in \ell^1$ là hàm
 $$ \hat x(\omega) = \sum_{n \in \mathbb{Z}} x[n]\, e^{-in\omega}, \qquad \omega \in \mathbb{R} . $$ {#eq:ltis-transform}
 Với $x \in \ell^2$ ta dùng cùng công thức đó, trong đó tổng là giới hạn trong $L^2$ trên một chu kỳ của các tổng lấy theo $\lvert n \rvert \le N$. Khi đó $\hat x$ chỉ được xác định ở ngoài một tập có độ đo không. **Đáp ứng tần số** của một bộ lọc với đáp ứng xung $h \in \ell^1$ hoặc $h \in \ell^2$ là hàm $\hat h$.
+:::
+
+::: lean def:ltis-frequency-response
 :::
 
 Với $x \in \ell^1$ chuỗi hội tụ đều theo tiêu chuẩn M (@thm:weierstrass-m-test), nên $\hat x$ liên tục, và $\lvert \hat x(\omega) \rvert \le \lVert x \rVert_1$. Hàm này có chu kỳ $2\pi$, nên đoạn $[-\pi, \pi]$ chứa mọi thông tin, và âm nhanh nhất có $\omega = \pi$.
@@ -38,6 +41,9 @@ Với $\omega \in \mathbb{R}$, đặt $e_\omega[n] = e^{i\omega n}$, và cho $h 
 (c) Nếu $h$ thực thì $\hat h(-\omega) = \overline{\hat h(\omega)}$. Viết $\hat h(\omega) = \lvert \hat h(\omega) \rvert\, e^{i\theta}$. Đầu vào $\cos \omega n$ cho đầu ra $\lvert \hat h(\omega) \rvert \cos(\omega n + \theta)$.
 :::
 
+::: lean prop:ltis-eigenvectors
+:::
+
 Phần (a) chỉ cần một dòng: $\sum_k h[k]\, e^{i\omega(n-k)} = e^{i\omega n} \sum_k h[k]\, e^{-ik\omega}$. @exr:ltis-eigenvectors yêu cầu chứng minh hai phần còn lại. Vậy mọi bộ lọc ổn định có chung các vectơ riêng là các âm, và các trị riêng tạo thành đáp ứng tần số. Trường hợp hữu hạn là @prop:fagr-circulant. Trên $\ell^2$ phép dời không có vectơ riêng, vì $e_\omega$ có năng lượng vô hạn.
 
 ::: example ex:ltis-recursion-response (Bộ làm trơn đệ quy)
@@ -52,7 +58,7 @@ tại những chỗ mẫu số khác $0$.
 
 Một bộ lọc ổn định nhân $\hat x$ với một hàm liên tục. Có thể gặp những hàm nào khi ta chỉ đòi hỏi một hệ bị chặn trên $\ell^2$? Một hàm thuộc $L^\infty$ của đường tròn nếu nó đo được, có chu kỳ $2\pi$, và bị chặn ở ngoài một tập có độ đo không. Chuẩn $\lVert m \rVert_\infty$ của nó là [[essential-supremum]] của $\lvert m \rvert$.
 
-::: theorem thm:ltis-multiplier (Các hệ LTI trên $\ell^2$ là các phép nhân)
+::: theorem thm:ltis-multiplier (Các hệ LTI trên $\ell^2$ là các phép nhân) {lean="none: Mathlib has the Fourier basis of L^2 of the circle, but not the bounded LTI systems on l^2 as multipliers by L^infinity functions with the equality of norms"}
 (a) Cho $m \in L^\infty$ của đường tròn. Với $x \in \ell^2$, cho $T_m x$ là tín hiệu có biến đổi $m\, \hat x$. Khi đó $T_m$ là một hệ LTI bị chặn trên $\ell^2$, và $\lVert T_m \rVert = \lVert m \rVert_\infty$.
 
 (b) Mỗi hệ LTI bị chặn $T$ trên $\ell^2$ là $T_m$ với đúng một $m \in L^\infty$, đó là $m = \hat h$ với $h = T\delta$.
@@ -78,7 +84,7 @@ Với $h \in \ell^1$, chuẩn của bộ lọc trên $\ell^2$ là $\max_\omega \
 
 Theo @thm:ltis-multiplier ta được chọn bất kỳ $m$ bị chặn nào, kể cả một hàm có bước nhảy. Khi đó $h \notin \ell^1$, vì biến đổi của một tín hiệu trong $\ell^1$ là hàm liên tục.
 
-::: proposition prop:ltis-hilbert-filter (Bộ lọc Hilbert rời rạc)
+::: proposition prop:ltis-hilbert-filter (Bộ lọc Hilbert rời rạc) {lean="none: the Fourier series of the discrete Hilbert filter and its norm as a system on l^2 need a computation with Fourier coefficients on the circle that Mathlib does not give as a short proof"}
 Cho $h[n] = \frac{2}{\pi n}$ với $n$ lẻ và $h[n] = 0$ với $n$ chẵn. Khi đó $h \in \ell^2$, và $\hat h(\omega) = -i$ khi $0 < \omega < \pi$ và $\hat h(\omega) = i$ khi $-\pi < \omega < 0$. Hệ $x \mapsto x * h$ trên $\ell^2$ bị chặn với chuẩn $1$. Nó giữ nguyên năng lượng của mọi tín hiệu, và áp dụng hai lần nó cho $-x$. Nó không ổn định.
 :::
 

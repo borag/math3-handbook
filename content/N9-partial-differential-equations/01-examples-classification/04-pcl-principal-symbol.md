@@ -13,6 +13,9 @@ Let $L = \sum_{|\alpha| \le m} a_\alpha(x) D^\alpha$ be a linear operator of ord
 $$ \sigma(x, \xi) = \sum_{|\alpha| = m} a_\alpha(x) \xi^\alpha , \qquad x \in U , \ \xi \in \mathbb{R}^n , \quad \xi^\alpha = \xi_1^{\alpha_1} \cdots \xi_n^{\alpha_n} . $$
 :::
 
+::: lean def:pcl-symbol
+:::
+
 The symbol replaces $\partial_{x_j}$ by the number $\xi_j$ in the terms of the highest order. Some books use $i \xi_j$, which multiplies $\sigma$ by $i^m$. For @eq:pcl-linear-n the symbol is the quadratic form $\sigma(x, \xi) = \sum a_{ij}(x) \xi_i \xi_j$ with the matrix $M(x) = (a_{ij}(x))$. Since $M(x)$ is real and symmetric, its eigenvalues are real.
 
 ::: definition def:pcl-types-n (Types in $n$ variables)
@@ -23,13 +26,16 @@ Let $n \ge 2$. At a point $x$ let $n_+$, $n_-$ and $n_0$ be the numbers of posit
 3. parabolic at $x$ if $n_0 = 1$ and the other $n - 1$ eigenvalues have the same sign.
 :::
 
+::: lean def:pcl-types-n
+:::
+
 For $n = 2$ the product of the two eigenvalues is $\det M = ac - b^2$, so the definition agrees with @def:pcl-types. For $n \ge 3$ there are equations of none of the three types, for example with the signs $(+, +, -, -)$. An operator of any order $m$ is called elliptic at $x$ if $\sigma(x, \xi) \ne 0$ for all real $\xi \ne 0$. For $m = 2$ and $n \ge 2$ this is again part 1, since a quadratic form without real zeros except $0$ has one sign.
 
 ::: remark rem:pcl-parabolic (The term of order 1 in the parabolic case)
 The heat equation $k \Delta u - u_t = 0$ has the eigenvalues $k, \dots, k, 0$. The equation $u_{xx} = 0$ in the variables $(x, t)$ also has the signs $(+, 0)$. To exclude it, many books ask in addition that the derivative of order $1$ in the direction of the zero eigenvalue occurs.
 :::
 
-::: proposition prop:pcl-sylvester (The numbers of signs, and normal forms)
+::: proposition prop:pcl-sylvester (The numbers of signs, and normal forms) {lean="none: Mathlib has no Sylvester law of inertia for real quadratic forms with the numbers of positive and negative eigenvalues"}
 1. A change of variables $y = y(x)$ of class $C^2$ with an invertible Jacobian matrix does not change $n_+$, $n_-$ and $n_0$ at a point.
 2. If the $a_{ij}$ are constant, there is an invertible linear change of variables that brings @eq:pcl-linear-n to the form
 $$ v_{y_1 y_1} + \dots + v_{y_p y_p} - v_{y_{p+1} y_{p+1}} - \dots - v_{y_{p+q} y_{p+q}} + \text{terms of order at most } 1 = f , $$
@@ -58,6 +64,9 @@ Let $S = \{ x \in U : \varphi(x) = 0 \}$ with $\varphi \in C^2(U)$ and $\nabla \
 Let $L$ be a linear operator of order $m$ with the principal symbol $\sigma$. The surface $S$ is characteristic for $L$ at a point $x \in S$ if $\sigma(x, \nabla \varphi(x)) = 0$. It is a **characteristic surface** if this holds at every point of $S$, and noncharacteristic if it holds at no point.
 :::
 
+::: lean def:pcl-characteristic-surface
+:::
+
 Since $\sigma(x, s\xi) = s^m \sigma(x, \xi)$, only the direction of the normal matters, and not the function $\varphi$.
 
 ::: example ex:pcl-characteristic-models (The model equations)
@@ -66,7 +75,7 @@ An elliptic operator has no characteristic surface, by definition. For the heat 
 
 The Cauchy data of $u$ on $S$ are $u$ and its normal derivative $\partial_\nu u = \nabla u \cdot \nu$ on $S$. Do they and the equation give the second derivatives of $u$ on $S$?
 
-::: proposition prop:pcl-cauchy-data (Cauchy data and second derivatives)
+::: proposition prop:pcl-cauchy-data (Cauchy data and second derivatives) {lean="none: Mathlib has no Cauchy data on a hypersurface and no computation of second derivatives from them"}
 Let the coefficients of @eq:pcl-linear-n and $f$ be continuous near a point $P$ of $S$.
 
 1. Let $S$ be not characteristic at $P$, and let $u$ and $w$ be solutions of class $C^2$ near $P$ with the same Cauchy data on $S$. Then all their second derivatives at $P$ are equal.

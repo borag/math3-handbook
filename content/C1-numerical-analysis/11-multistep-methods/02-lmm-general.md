@@ -56,7 +56,7 @@ The pair $\rho, \sigma$ determines the method, so we can speak of the method $(\
 The order of a method is a property of its coefficients. Expand $L[y, h](t)$ by Taylor's theorem in powers of $h$. With $0^{0} = 1$, let
 $$ C_0 = \sum_{j = 0}^{k} \alpha_j , \qquad C_q = \sum_{j = 0}^{k} \Big( \frac{j^{q}}{q!} \alpha_j - \frac{j^{q - 1}}{(q - 1)!} \beta_j \Big) \quad (q \ge 1) . $$ {#eq:lmm-constants}
 
-::: theorem thm:lmm-order-conditions (Order conditions)
+::: theorem thm:lmm-order-conditions (Order conditions) {lean="none: the proof needs Taylor expansions with a remainder of y and y' at k + 1 points, and it is long"}
 Let $y \in C^{p + 2}$. Then
 $$ L[y, h](t) = C_0 y(t) + C_1 h y'(t) + \dots + C_{p + 1} h^{p + 1} y^{(p + 1)}(t) + O(h^{p + 2}) . $$ {#eq:lmm-expansion}
 The method @eq:lmm-method has order $p$ if and only if $C_0 = C_1 = \dots = C_p = 0$. In this case $\tau_{n + k} = C_{p + 1} h^{p + 1} y^{(p + 1)}(t_n) + O(h^{p + 2})$.
@@ -93,7 +93,7 @@ return C
 ```
 
 For the Milne-Simpson method, $\alpha = (-1, 0, 1)$ and $\beta = (\frac{1}{3}, \frac{4}{3}, \frac{1}{3})$:
-$$ C_0 = 0 , \quad C_1 = 2 - 2 = 0 , \quad C_2 = 2 - 2 = 0 , \quad C_3 = \tfrac{8}{6} - \tfrac{4}{3} = 0 , \quad C_4 = \tfrac{16}{24} - \tfrac{2}{3} = 0 , \quad C_5 = \tfrac{32}{120} - \tfrac{5}{18} = -\tfrac{1}{90} . $$
+$$ \begin{gathered} C_0 = 0 , \quad C_1 = 2 - 2 = 0 , \quad C_2 = 2 - 2 = 0 , \\ C_3 = \tfrac{8}{6} - \tfrac{4}{3} = 0 , \quad C_4 = \tfrac{16}{24} - \tfrac{2}{3} = 0 , \quad C_5 = \tfrac{32}{120} - \tfrac{5}{18} = -\tfrac{1}{90} . \end{gathered} $$
 So it has order 4 with only two steps. For the method of @fig:lmm-opening, $C_0 = C_1 = C_2 = C_3 = 0$ and $C_4 = \frac{1}{6}$, so it has order 3.
 
 ## The error constant

@@ -1,7 +1,7 @@
 ---
 title: "Hàm chính quy"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/02-mrat-regular.md
-source_hash: "1a7d09b7"
+source_hash: "ab69f502"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 Một **đa tạp tựa xạ ảnh** là một tập con mở $X$ của một đa tạp xạ ảnh $Z \subseteq \mathbb{P}^n$, với tôpô Zariski mà nó có với tư cách một tập con của $\mathbb{P}^n$.
 :::
 
+::: lean def:mrat-quasi-projective
+:::
+
 Các đa tạp xạ ảnh là tựa xạ ảnh. Ta coi $\mathbb{A}^n$ là mảnh afin chuẩn $U_0$ của $\mathbb{P}^n$. Khi đó một đa tạp $X \subseteq \mathbb{A}^n$ là tập con mở $\overline{X} \cap U_0$ của bao đóng xạ ảnh của nó, nên nó là tựa xạ ảnh. Một tập con mở của một đa tạp tựa xạ ảnh là tựa xạ ảnh, và một tập con đóng cũng vậy. Như trong Chương 1, các đa tạp có thể khả quy. Khi một mệnh đề cần một đa tạp bất khả quy, chúng tôi nói rõ điều đó.
 
 Thương $G/H$ của hai dạng cùng bậc có một giá trị tại mỗi điểm $p = [a]$ với $H(a) \ne 0$, vì một nhân tử $\lambda$ trong các tọa độ được giản ước. Đó là những hàm mà ta cho phép, gần mỗi điểm.
@@ -22,11 +25,14 @@ Thương $G/H$ của hai dạng cùng bậc có một giá trị tại mỗi đi
 Cho $X \subseteq \mathbb{P}^n$ là một đa tạp tựa xạ ảnh. Một hàm $f : X \to k$ là một **hàm chính quy** nếu điều sau đúng với mỗi $p \in X$. Có một lân cận mở $U \subseteq X$ của $p$ và hai dạng $G$ và $H$ cùng bậc sao cho $H$ không có không điểm nào trong $U$ và $f = G/H$ trên $U$. Các hàm chính quy trên một tập mở $U \subseteq X$ lập thành tập $\mathcal{O}_X(U)$.
 :::
 
+::: lean def:mrat-regular
+:::
+
 Tổng và tích của các hàm chính quy là chính quy, nên $\mathcal{O}_X(U)$ là một $k$-đại số. Nếu một hàm chính quy $f$ không có không điểm nào thì $1/f = H/G$ là chính quy. Định nghĩa mang tính địa phương: một hàm là chính quy trên $U$ ngay khi nó chính quy trên mỗi tập của một phủ mở của $U$.
 
 Trên một tập con của $\mathbb{A}^n = U_0$ ta có thể dùng các đa thức thay cho các dạng. Ở đó $G/H$ có giá trị của thương $G(1, x_1, \dots, x_n)/H(1, x_1, \dots, x_n)$. Ngược lại, một thương $g/h$ của các đa thức trở thành một thương của các dạng cùng bậc khi ta thuần nhất hóa và nhân với một lũy thừa của $x_0$. Điều tương tự đúng trong các mảnh khác $U_i$.
 
-::: lemma lem:mrat-continuous (Không điểm và sự bằng nhau của các hàm chính quy)
+::: lemma lem:mrat-continuous (Không điểm và sự bằng nhau của các hàm chính quy) {lean="none: Mathlib has no regular functions on quasi-projective varieties, so their zero sets and their equality on dense sets have no statement there"}
 Cho $X$ là một đa tạp tựa xạ ảnh và $f, g \in \mathcal{O}_X(X)$. Tập không điểm của $f$ là đóng trong $X$. Nếu $f = g$ trên một tập con trù mật của $X$ thì $f = g$.
 :::
 
@@ -38,7 +44,7 @@ Một tập con của $X$ là đóng nếu giao của nó với mỗi tập củ
 
 Với một đa tạp afin $X$ bây giờ ta có hai loại hàm: các hàm đa thức của Chương 1, lập thành $k[X]$, và các hàm chính quy. Định nghĩa của một hàm chính quy cho phép nhiều thương khác nhau. Định lý tiếp theo nói rằng cộng lại chúng không cho điều gì mới.
 
-::: theorem thm:mrat-affine-regular (Hàm chính quy trên một đa tạp afin)
+::: theorem thm:mrat-affine-regular (Hàm chính quy trên một đa tạp afin) {lean="none: Mathlib has no regular functions on a principal open set of an affine variety as sets of points, so their description by b/a^m is not there"}
 Cho $X \subseteq \mathbb{A}^n$ là một đa tạp afin và $a \in k[X]$. Một hàm trên tập mở chính $D(a)$ là chính quy khi và chỉ khi nó có dạng $b/a^m$ với $b \in k[X]$ và $m \ge 0$. Vậy $\mathcal{O}_X(D(a)) = k[X]_a$, và nói riêng $\mathcal{O}_X(X) = k[X]$.
 :::
 
@@ -80,7 +86,7 @@ Hàm $f$ của @ex:mrat-two-formulas. Trên $D(y)$ nó là $x/y$, trên $D(w)$ n
 
 Đôi khi chỉ dáng điệu gần một điểm là quan trọng. Hai hàm chính quy, mỗi hàm được cho trên một lân cận mở của $p$, là *bằng nhau gần $p$* nếu chúng trùng nhau trên một lân cận nào đó của $p$. Các lớp của các hàm gần $p$ lập thành một vành $\mathcal{O}_{X,p}$. Các lớp có giá trị $0$ tại $p$ lập thành một iđêan $\mathfrak{m}_p$. Mọi lớp ngoài $\mathfrak{m}_p$ là một phần tử khả nghịch, vì $1/f$ là chính quy ở nơi $f \ne 0$. Vậy $\mathcal{O}_{X,p}$ là một [[local-ring|vành địa phương]] với iđêan tối đại $\mathfrak{m}_p$, và phép lấy giá trị tại $p$ cho $\mathcal{O}_{X,p}/\mathfrak{m}_p \cong k$. Ta gọi nó là *vành địa phương* của $X$ tại $p$. Nó không thay đổi khi ta thay $X$ bằng một lân cận mở của $p$.
 
-::: proposition prop:mrat-local-ring (Vành địa phương của một đa tạp afin)
+::: proposition prop:mrat-local-ring (Vành địa phương của một đa tạp afin) {lean="none: Mathlib has no local ring of a variety at a point as germs of regular functions, so its identification with the localization is not there"}
 Cho $X$ là một đa tạp afin, $p \in X$, và $M \subseteq k[X]$ là iđêan tối đại gồm các hàm triệt tiêu tại $p$. Khi đó $\mathcal{O}_{X,p}$ là địa phương hóa $k[X]_M$ của A7, @def:lclz-at-prime.
 :::
 

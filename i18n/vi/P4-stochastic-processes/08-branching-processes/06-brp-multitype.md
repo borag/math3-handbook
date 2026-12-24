@@ -1,7 +1,7 @@
 ---
 title: Nhiều loại
 source: content/P4-stochastic-processes/08-branching-processes/06-brp-multitype.md
-source_hash: "086d033d"
+source_hash: "d2ed4d1a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,13 +12,16 @@ Thường thì không phải mọi cá thể đều giống nhau. Một đứa t
 Một **quá trình phân nhánh nhiều loại** với các loại $1, \ldots, d$ có, với mỗi loại $i$, một phân phối của một vectơ ngẫu nhiên $\xi^{(i)} = (\xi^{(i)}_1, \ldots, \xi^{(i)}_d)$ gồm các số nguyên không âm. Một cá thể loại $i$ có $\xi^{(i)}_j$ con loại $j$, độc lập với mọi cá thể khác. Vectơ hàng $Z_n \in \{0, 1, \ldots\}^d$ đếm số thành viên của mỗi loại trong thế hệ $n$. Ma trận trung bình $M$ có các phần tử $M_{ij} = \mathbb{E}[\xi^{(i)}_j]$, mà ta giả sử là hữu hạn.
 :::
 
+::: lean def:brp-multitype
+:::
+
 Khi biết $Z_n = z$, trung bình của $Z_{n+1}$ là $zM$, nên $\mathbb{E}[Z_n] = Z_0 M^n$ với một điểm xuất phát cố định. Gọi $q_i$ là xác suất tuyệt chủng xuất phát từ một cá thể loại $i$, và
 $$ f_i(s) = \mathbb{E}\Big[ \prod_{j=1}^d s_j^{\xi^{(i)}_j} \Big] , \qquad s \in [0, 1]^d . $$
 Thế hệ thứ nhất cho $\mathbb{P}(Z_{n+1} = 0 \mid Z_0 = e_i) = f_i(s)$, trong đó $s_j = \mathbb{P}(Z_n = 0 \mid Z_0 = e_j)$ và $e_i$ là một cá thể loại $i$. Vậy với $f = (f_1, \ldots, f_d)$, các phép lặp $f_n(0)$ tăng tới $q = (q_1, \ldots, q_d)$, như trường hợp một loại.
 
 Có hai điều có thể hỏng. Thứ nhất, có thể có một loại không bao giờ xuất hiện trong con cháu của một loại khác. Ta loại trừ điều này bằng điều kiện $M$ là ma trận nguyên thủy: một lũy thừa $M^k$ nào đó chỉ có các phần tử dương. Thứ hai, mỗi cá thể có thể có đúng một con, hầu chắc chắn. Khi đó dòng không bao giờ tuyệt chủng. Ta gọi một quá trình như vậy là suy biến.
 
-::: lemma lem:brp-perron (Trị riêng lớn nhất)
+::: lemma lem:brp-perron (Trị riêng lớn nhất) {lean="none: định lý Perron-Frobenius không có trong Mathlib, nơi chỉ có định nghĩa Matrix.IsPrimitive"}
 Cho $M$ là một ma trận nguyên thủy với các phần tử không âm. Tồn tại $\rho > 0$ và một vectơ $u$ với các phần tử dương sao cho $Mu = \rho u$. Mọi trị riêng $\lambda$ của $M$ thỏa mãn $\lvert \lambda \rvert \le \rho$.
 :::
 
@@ -28,7 +31,7 @@ Viết $x \ge y$ nếu bất đẳng thức đúng ở từng phần tử. Gọi
 
 Đây là một phần của định lý Perron-Frobenius [@seneta2006, Chapter 1]. Số $\rho$ đóng vai trò của $m$, và $u_i$ là một giá trị cho một cá thể loại $i$. Giá trị tổng $Z_n \cdot u = \sum_i Z_{n,i} u_i$ tăng theo thừa số $\rho$ tính trung bình.
 
-::: proposition prop:brp-multitype (Tuyệt chủng với nhiều loại)
+::: proposition prop:brp-multitype (Tuyệt chủng với nhiều loại) {lean="none: chứng minh dựa vào định lý Perron-Frobenius, mà Lean chưa có"}
 Cho $M$ là ma trận nguyên thủy, và giả sử quá trình không suy biến. Nếu $\rho \le 1$ thì $q_i = 1$ với mọi loại $i$. Nếu $\rho > 1$ thì $q_i < 1$ với mọi loại $i$.
 :::
 
@@ -47,7 +50,7 @@ Tập $H$ gồm các $z$ với $z \cdot u = c$ là hữu hạn. Từ mỗi $z \i
 ::: example ex:brp-two-types (Hai nhóm lây nhiễm cho nhau)
 Giả sử số con là các biến Poisson độc lập với các trung bình
 $$ M = \begin{pmatrix} 0.9 & 0.6 \\ 0.2 & 0.5 \end{pmatrix} . $$
-Chẳng hạn, số người mà một người loại 1 lây nhiễm có phân phối Poisson với trung bình $1.5$. Mỗi người trong số đó thuộc loại 1 với xác suất $0.6$, một cách độc lập (P1, @exr:dl-poisson-thinning). Đa thức đặc trưng là $\lambda^2 - 1.4 \lambda + 0.33$, với các nghiệm $1.1$ và $0.3$. Vậy $\rho = 1.1 > 1$, và $u = (3, 1)$. Mỗi loại tự nó sẽ tuyệt chủng, vì $0.9 < 1$ và $0.5 < 1$, nhưng cùng nhau chúng có thể sống sót. Một cá thể loại 2 trung bình chỉ có $0.7$ con, vậy mà nó vẫn có thể khởi đầu một dòng vô hạn. Phép lặp cho $q_1 = 0.7909$ và $q_2 = 0.9227$. Về lâu dài, hai loại xuất hiện thường xuyên như nhau, vì $(1, 1) M = 1.1 \, (1, 1)$.
+Chẳng hạn, số người mà một người loại 1 lây nhiễm có phân phối Poisson với trung bình $1.5$. Mỗi người trong số đó thuộc loại 1 với xác suất $0.6$, một cách độc lập (@exr:dl-poisson-thinning). Đa thức đặc trưng là $\lambda^2 - 1.4 \lambda + 0.33$, với các nghiệm $1.1$ và $0.3$. Vậy $\rho = 1.1 > 1$, và $u = (3, 1)$. Mỗi loại tự nó sẽ tuyệt chủng, vì $0.9 < 1$ và $0.5 < 1$, nhưng cùng nhau chúng có thể sống sót. Một cá thể loại 2 trung bình chỉ có $0.7$ con, vậy mà nó vẫn có thể khởi đầu một dòng vô hạn. Phép lặp cho $q_1 = 0.7909$ và $q_2 = 0.9227$. Về lâu dài, hai loại xuất hiện thường xuyên như nhau, vì $(1, 1) M = 1.1 \, (1, 1)$.
 :::
 
 Câu cuối cùng dùng nửa còn lại của lý thuyết. Nếu $\rho > 1$, $M$ là ma trận nguyên thủy và $v > 0$ là vectơ hàng với $vM = \rho v$ và $v \cdot u = 1$, thì $Z_n / \rho^n \to W v$ hầu chắc chắn với một số ngẫu nhiên $W \ge 0$. Kesten và Stigum đã chứng minh rằng $\mathbb{P}(W > 0) > 0$ khi và chỉ khi $\mathbb{E}[\xi^{(i)}_j \log^+ \xi^{(i)}_j] < \infty$ với mọi $i, j$ [@kestenstigum1966]. Ta không chứng minh điều này.

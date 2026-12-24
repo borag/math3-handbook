@@ -1,7 +1,7 @@
 ---
 title: "Nhóm lớp iđêan"
 source: content/A7-commutative-algebra/10-valuations-dedekind/06-dede-class-group.md
-source_hash: "7effd6fa"
+source_hash: "bc85e6a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mỗi số khác không cho một iđêan chính, và iđêan $P$ của $\mathbb
 Cho $A$ là một miền Dedekind có trường các thương $K$. **Nhóm lớp iđêan** $\operatorname{Cl}(A)$ là nhóm các iđêan phân khác không của $A$ chia theo nhóm con gồm các iđêan phân chính $\alpha A$ với $\alpha \in K^\times$. Ta viết $[I]$ cho lớp của $I$.
 :::
 
+::: lean def:dede-class-group
+:::
+
 Vậy $[I] = [J]$ đúng khi $J = \alpha I$ với một $\alpha \in K^\times$ nào đó. Nhân với một mẫu số chung, ta thấy mọi lớp đều chứa một iđêan của $A$.
 
 ::: proposition prop:dede-class-trivial (Nhóm lớp tầm thường)
@@ -20,6 +23,9 @@ Với một miền Dedekind $A$, các điều sau là tương đương: $\operat
 
 ::: proof
 Hai điều đầu trùng nhau, vì mọi iđêan khác không là iđêan chính đúng khi mọi iđêan phân khác không là iđêan phân chính. Một miền iđêan chính là một miền phân tích duy nhất (A4, @thm:ufd-pid-ufd). Cho $A$ là một miền phân tích duy nhất và $\mathfrak{p}$ là một iđêan nguyên tố khác không. Một phần tử khác không của $\mathfrak{p}$ là một tích các phần tử nguyên tố, nên một phần tử $\pi$ trong số đó nằm trong $\mathfrak{p}$. Iđêan $(\pi)$ là một iđêan nguyên tố khác không, nên nó tối đại, và $\mathfrak{p} = (\pi)$. Theo @thm:dede-factorization, mọi iđêan khác không là một tích các iđêan chính.
+:::
+
+::: lean prop:dede-class-trivial
 :::
 
 Mọi trường, $\mathbb{Z}$, $\mathbb{Z}[i]$, $k[x]$ và mọi DVR đều có nhóm lớp tầm thường. Đích tiếp theo là nhóm lớp của $\mathbb{Z}[\sqrt{-5}]$.
@@ -38,10 +44,13 @@ Với một iđêan khác không $I$ của một miền Dedekind $A$, cho $N(I)$
 2. Với $\alpha = a + b\sqrt d$, phép nhân với $\alpha$ gửi các phần tử cơ sở $1$, $\sqrt d$ tới $a + b\sqrt d$ và $bd + a\sqrt d$. Định thức là $a^2 - db^2 = N(\alpha)$. Chỉ số của ảnh của một ma trận nguyên là giá trị tuyệt đối của định thức của nó, khi số này khác $0$, theo dạng chuẩn Smith (A4, @thm:snf-smith).
 :::
 
+::: lean lem:dede-norm
+:::
+
 Nếu $N(I) = n$, thì $n \cdot 1 = 0$ trong $A/I$, nên $n \in I$ và $I$ chia hết $(n)$. Vậy để tìm các iđêan có chuẩn nhỏ, ta phân tích các số nguyên tố.
 
 ::: proposition prop:dede-quadratic-primes (Các số nguyên tố trong $\mathbb{Z}[\sqrt d]$)
-Cho $d \ne 0, 1$ không có nhân tử bình phương với $d \equiv 2, 3 \pmod 4$, cho $A = \mathbb{Z}[\sqrt d]$, và cho $p$ là một số nguyên tố.
+Cho $d \ne 0, 1$ không có ước chính phương với $d \equiv 2, 3 \pmod 4$, cho $A = \mathbb{Z}[\sqrt d]$, và cho $p$ là một số nguyên tố.
 
 1. Nếu $r^2 \equiv d \pmod p$ với một số nguyên $r$, thì $\mathfrak{p} = (p, \sqrt d - r)$ và $\mathfrak{p}' = (p, \sqrt d + r)$ là các iđêan nguyên tố có chuẩn $p$, và $(p) = \mathfrak{p}\mathfrak{p}'$. Chúng bằng nhau đúng khi $p \mid 2r$.
 2. Nếu $d$ không phải là một số chính phương modulo $p$, thì $(p)$ là một iđêan nguyên tố có chuẩn $p^2$.
@@ -54,8 +63,11 @@ Theo @prop:intx-quadratic, $A$ đóng nguyên, nên nó là một miền Dedekin
 2. Đa thức $x^2 - d$ bất khả quy trên $\mathbb{F}_p$, nên $A/(p)$ là một trường có $p^2$ phần tử.
 :::
 
+::: lean prop:dede-quadratic-primes
+:::
+
 ::: algorithm alg:dede-factor (Các nhân tử nguyên tố của $(p)$ trong $\mathbb{Z}[\sqrt d]$)
-Đầu vào: một số nguyên tố $p$ và một số $d \ne 0, 1$ không có nhân tử bình phương. Đầu ra: các nhân tử nguyên tố của $(p)$ kể cả lặp lại, hoặc một lỗi nếu $\mathbb{Z}[\sqrt d]$ không đóng nguyên.
+Đầu vào: một số nguyên tố $p$ và một số $d \ne 0, 1$ không có ước chính phương. Đầu ra: các nhân tử nguyên tố của $(p)$ kể cả lặp lại, hoặc một lỗi nếu $\mathbb{Z}[\sqrt d]$ không đóng nguyên.
 
 ```go file=examples/A7/dedekind/dedekind.go region=factor
 if mod(d, 4) == 1 {
@@ -76,10 +88,10 @@ Với $d \equiv 1 \pmod 4$, vành $\mathbb{Z}[\sqrt d]$ không phải là một 
 
 ## Nhóm lớp của $\mathbb{Z}[\sqrt{-5}]$
 
-Xem $\mathbb{Z}[\sqrt{-5}]$ trong mặt phẳng phức. Một iđêan khác không $I$ là một lưới, và bình phương giá trị tuyệt đối của $\alpha$ là $N(\alpha)$. Trong $\mathbb{Z}[\sqrt d]$ với $d > 0$, chuẩn không phải là bình phương của một giá trị tuyệt đối, nên lập luận dưới đây chỉ áp dụng cho $d < 0$. *Diện tích* của một lưới là diện tích của hình bình hành dựng trên một cơ sở. Với cả vành, diện tích này là $\sqrt 5$, còn với $I$ nó là $\sqrt 5\,N(I)$.
+Xem $\mathbb{Z}[\sqrt{-5}]$ trong mặt phẳng phức. Một iđêan khác không $I$ là một dàn, và bình phương giá trị tuyệt đối của $\alpha$ là $N(\alpha)$. Trong $\mathbb{Z}[\sqrt d]$ với $d > 0$, chuẩn không phải là bình phương của một giá trị tuyệt đối, nên lập luận dưới đây chỉ áp dụng cho $d < 0$. *Diện tích* của một dàn là diện tích của hình bình hành dựng trên một cơ sở. Với cả vành, diện tích này là $\sqrt 5$, còn với $I$ nó là $\sqrt 5\,N(I)$.
 
-::: lemma lem:dede-short-vector (Một vectơ ngắn trong một lưới)
-Cho $\Lambda = \mathbb{Z}\alpha_1 + \mathbb{Z}\alpha_2 \subset \mathbb{C}$ là một lưới có diện tích $\Delta > 0$. Một $\alpha \in \Lambda$ khác không có giá trị tuyệt đối nhỏ nhất thỏa $|\alpha|^2 \le \frac{2}{\sqrt 3}\Delta$.
+::: lemma lem:dede-short-vector (Một vectơ ngắn trong một dàn)
+Cho $\Lambda = \mathbb{Z}\alpha_1 + \mathbb{Z}\alpha_2 \subset \mathbb{C}$ là một dàn có diện tích $\Delta > 0$. Một $\alpha \in \Lambda$ khác không có giá trị tuyệt đối nhỏ nhất thỏa $|\alpha|^2 \le \frac{2}{\sqrt 3}\Delta$.
 :::
 
 ::: proof
@@ -88,12 +100,15 @@ $$ |\alpha|^2 \le |\beta|^2 \le \tfrac14|\alpha|^2 + h^2 , $$
 nên $h \ge \frac{\sqrt 3}{2}|\alpha|$, và $\Delta = |\alpha|h \ge \frac{\sqrt 3}{2}|\alpha|^2$.
 :::
 
+::: lean lem:dede-short-vector
+:::
+
 Vậy mọi iđêan khác không $I$ của $\mathbb{Z}[\sqrt{-5}]$ chứa một $\alpha$ khác không với
 $$ N(\alpha) \le \frac{2}{\sqrt 3}\sqrt 5\,N(I) < 3N(I) , $$ {#eq:dede-short-bound}
 vì $2\sqrt 5/\sqrt 3 = \sqrt{20/3} < 3$. @fig:dede-lattice-bound cho thấy trường hợp $I = Q$.
 
 ::: figure fig:dede-lattice-bound {fig=a7-dede-lattice-bound width=0.62}
-Iđêan $Q$ dưới dạng một lưới, với hình tròn bán kính $r$ quanh $0$, trong đó $r^2 = \sqrt{20/3} \cdot N(Q)$ vào khoảng $7.75$. Cận này bảo đảm một điểm khác không của $Q$ nằm trong hình tròn. Các điểm ngắn nhất là $\pm(1 + \sqrt{-5})$, có chuẩn $6$.
+Iđêan $Q$ dưới dạng một dàn, với hình tròn bán kính $r$ quanh $0$, trong đó $r^2 = \sqrt{20/3} \cdot N(Q)$ vào khoảng $7.75$. Cận này bảo đảm một điểm khác không của $Q$ nằm trong hình tròn. Các điểm ngắn nhất là $\pm(1 + \sqrt{-5})$, có chuẩn $6$.
 :::
 
 ::: proposition prop:dede-class-z-sqrt-5 (Nhóm lớp của $\mathbb{Z}[\sqrt{-5}]$)
@@ -104,6 +119,9 @@ Nhóm lớp của $\mathbb{Z}[\sqrt{-5}]$ có cấp $2$. Nó được sinh bởi
 Cho $A = \mathbb{Z}[\sqrt{-5}]$, và lấy một lớp. Cho $I$ là một iđêan của $A$ trong lớp nghịch đảo. Chọn $\alpha \in I$ như trong @eq:dede-short-bound, và đặt $J = \alpha I^{-1}$. Đây là một iđêan của $A$, vì $\alpha A \subseteq I$, và nó nằm trong lớp đã cho. Từ $IJ = \alpha A$ và @lem:dede-norm, ta được $N(J) = N(\alpha)/N(I) < 3$. Nếu $N(J) = 1$, thì $J = A$. Nếu $N(J) = 2$, thì $J$ chia hết $(2) = P^2$, nên $J = P$. Vậy mọi lớp là $[A]$ hoặc $[P]$.
 
 Hai lớp này khác nhau. Một phần tử sinh của $P$ sẽ có chuẩn $2$, mà phương trình $a^2 + 5b^2 = 2$ không có nghiệm nguyên.
+:::
+
+::: lean prop:dede-class-z-sqrt-5
 :::
 
 Chứng minh này là một phương pháp: @fig:dede-class-group xếp loại các iđêan có chuẩn nhỏ bằng nó. Nếu $I$ và $J$ không phải là iđêan chính, thì $IJ$ là iđêan chính. Trong @eq:dede-four-products, mọi iđêan chính có một số chẵn nhân tử thuộc lớp của $P$. Một số bất khả quy của $\mathbb{Z}[\sqrt{-5}]$ cho hoặc một iđêan nguyên tố chính, hoặc một tích của hai iđêan nguyên tố không phải là iđêan chính.
@@ -129,7 +147,7 @@ return Elem{}, false
 ```
 :::
 
-Các phép thử tìm được các phần tử sinh $\sqrt{-5}$ với $p = 5$ và $3 + 2\sqrt{-5}$ với $p = 29$, và không tìm được phần tử nào với $2$, $3$, $7$ và $23$. Định lý Minkowski về các điểm lưới mở rộng lập luận này cho mọi trường số, và chỉ ra rằng nhóm lớp của $\mathcal{O}_L$ luôn hữu hạn. Đây là một định lý của T2 Algebraic Number Theory. Với các miền Dedekind khác, nhóm lớp có thể vô hạn.
+Các phép thử tìm được các phần tử sinh $\sqrt{-5}$ với $p = 5$ và $3 + 2\sqrt{-5}$ với $p = 29$, và không tìm được phần tử nào với $2$, $3$, $7$ và $23$. Định lý Minkowski về các điểm dàn mở rộng lập luận này cho mọi trường số, và chỉ ra rằng nhóm lớp của $\mathcal{O}_L$ luôn hữu hạn. Đây là một định lý của T2 Algebraic Number Theory. Với các miền Dedekind khác, nhóm lớp có thể vô hạn.
 
 ::: check chk:dede-class-group
 1. Iđêan $PQ$ có phải là iđêan chính không? Còn $PQQ'$ thì sao?

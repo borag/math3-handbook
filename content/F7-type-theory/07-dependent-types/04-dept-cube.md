@@ -9,7 +9,7 @@ A **pure type system** is given by a set $\mathcal{S}$ of sorts, a set $\mathcal
 $$ t ::= x \mid s \mid \Pi x{:}t.t \mid \lambda x{:}t.t \mid t\,t $$
 with the β-rule $(\lambda x{:}A.b)\,a \to_\beta b[x := a]$ and the β-equality $=_\beta$ of @def:ulc-beta-eta. Its typing rules are
 $$ \dfrac{}{\vdash s_1 : s_2}\ \mathrm{axiom}\ (s_1 : s_2 \in \mathcal{A}) \qquad \dfrac{\Gamma \vdash A : s}{\Gamma, x : A \vdash x : A}\ \mathrm{start} \qquad \dfrac{\Gamma \vdash t : C \quad \Gamma \vdash A : s}{\Gamma, x : A \vdash t : C}\ \mathrm{weakening} $$
-$$ \dfrac{\Gamma \vdash A : s_1 \quad \Gamma, x : A \vdash B : s_2}{\Gamma \vdash \Pi x{:}A.B : s_3}\ \mathrm{product}\ ((s_1, s_2, s_3) \in \mathcal{R}) \qquad \dfrac{\Gamma, x : A \vdash b : B \quad \Gamma \vdash \Pi x{:}A.B : s}{\Gamma \vdash \lambda x{:}A.b : \Pi x{:}A.B}\ \mathrm{abstraction} $$
+$$ \begin{gathered} \dfrac{\Gamma \vdash A : s_1 \quad \Gamma, x : A \vdash B : s_2}{\Gamma \vdash \Pi x{:}A.B : s_3}\ \mathrm{product}\ ((s_1, s_2, s_3) \in \mathcal{R}) \\[8pt] \dfrac{\Gamma, x : A \vdash b : B \quad \Gamma \vdash \Pi x{:}A.B : s}{\Gamma \vdash \lambda x{:}A.b : \Pi x{:}A.B}\ \mathrm{abstraction} \end{gathered} $$
 $$ \dfrac{\Gamma \vdash f : \Pi x{:}A.B \quad \Gamma \vdash a : A}{\Gamma \vdash f\,a : B[x := a]}\ \mathrm{application} \qquad \dfrac{\Gamma \vdash t : A \quad \Gamma \vdash B : s \quad A =_\beta B}{\Gamma \vdash t : B}\ \mathrm{conversion} $$
 where $s, s_1, s_2, s_3 \in \mathcal{S}$, and in start and weakening the variable $x$ is not declared in $\Gamma$. A rule $(s_1, s_2)$ stands for $(s_1, s_2, s_2)$.
 :::
@@ -51,7 +51,7 @@ For part 4, the Church-Rosser theorem (@thm:ulc-church-rosser) holds with the sa
 ::: lean lem:dept-pts-basic
 :::
 
-::: theorem thm:dept-subject-reduction (Subject reduction)
+::: theorem thm:dept-subject-reduction (Subject reduction) {lean="none: the proof needs the injectivity of Pi types, which needs the confluence of beta reduction, and the proof is long"}
 In every pure type system, if $\Gamma \vdash t : C$ and $t \to_\beta t'$, then $\Gamma \vdash t' : C$.
 :::
 
@@ -121,7 +121,7 @@ rule  (*,*) (□,*) (*,□) (□,□)
 
 In $\lambda{\to}$ the polymorphic identity fails at step 3 with `no rule (□, *)`.
 
-::: proposition prop:dept-system-f (System F is λ2)
+::: proposition prop:dept-system-f (System F is λ2) {lean="none: the translation needs one sequence of indices for the type variables and the term variables of System F, and the proof is long"}
 Translate the types and terms of System F (@def:sysf-typing) by $\forall X.A \mapsto \Pi X{:}*.A$, $A \to B \mapsto \Pi y{:}A.B$ with $y$ new, $\Lambda X.M \mapsto \lambda X{:}*.M$ and $M\,[A] \mapsto M\,A$, and write $M'$ for the translation of $M$. If $\Gamma \vdash M : A$ in System F, then $\Theta \vdash M' : A'$ in $\lambda 2$ for each context $\Theta$ that lists $\Gamma'$ and a declaration $X : *$ for each type variable free in $\Gamma$, $M$ or $A$, each before its first use.
 :::
 

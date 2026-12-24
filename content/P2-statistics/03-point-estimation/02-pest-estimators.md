@@ -92,6 +92,9 @@ $$ 2(n - 1)u^2 + \big( (n - 1)u - 1 \big)^2 = (n^2 - 1) u^2 - 2(n - 1) u + 1 , $
 a quadratic in $u$ with the minimum at $u = \frac{n-1}{n^2 - 1} = \frac{1}{n+1}$. Its value there is $1 - \frac{n-1}{n+1} = \frac{2}{n+1}$. Finally $\frac{2n-1}{n^2} < \frac{2}{n-1}$, because $(2n - 1)(n - 1) = 2n^2 - 3n + 1 < 2n^2$.
 :::
 
+::: lean prop:pest-s2-mse
+:::
+
 With $n = 5$ and $\sigma^2 = 4$, the sample variance has the mean squared error $\frac{2 \cdot 16}{4} = 8$, and $\hat\sigma_5^2$ has $\frac{9 \cdot 16}{25} = 5.76$. The biased estimator is better by about 28 percent. It gives up a little bias, and in return its variance falls by the factor $\big(\frac{n-1}{n}\big)^2$. @fig:pest-s2-mse shows the three errors for $n$ from 2 to 20.
 
 ::: figure fig:pest-s2-mse {fig=p2-pest-s2-mse width=0.75}
@@ -102,7 +105,7 @@ The mean squared errors of $W/(n-1)$, $W/n$ and $W/(n+1)$ as estimators of $\sig
 
 We return to Sara's machines. In the serial number model, the $n$ numbers are drawn without replacement from $1, \dots, N$. Let $M$ be the largest number seen and $\bar X$ the mean of the numbers.
 
-::: proposition prop:pest-uniform-max (Estimators from the maximum)
+::: proposition prop:pest-uniform-max (Estimators from the maximum) {lean="none: needs the law of the maximum of a sample and of a sample without replacement; the proof is long"}
 1. In the uniform model on $(0, \theta)$, the estimator $\frac{n+1}{n} M_n$ is unbiased with the mean squared error $\frac{\theta^2}{n(n+2)}$, and $2 \bar X_n$ is unbiased with the mean squared error $\frac{\theta^2}{3n}$.
 2. In the serial number model, $(1 + \frac1n) M - 1$ and $2 \bar X - 1$ are unbiased estimators of $N$, with the variances
 $$ \frac{(N - n)(N + 1)}{n(n + 2)} \qquad \text{and} \qquad \frac{(N - n)(N + 1)}{3n} . $$

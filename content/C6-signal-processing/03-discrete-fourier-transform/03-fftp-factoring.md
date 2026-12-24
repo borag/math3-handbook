@@ -20,6 +20,9 @@ $$ nk = (n_1 + N_1 n_2)(k_2 + N_2 k_1) = n_1 k_2 + N_2 n_1 k_1 + N_1 n_2 k_2 + N
 Divide by $N$. The last term becomes an integer and contributes the factor 1. The other three give $\frac{n_1 k_2}{N}$, $\frac{n_1 k_1}{N_1}$ and $\frac{n_2 k_2}{N_2}$. Insert this in @eq:fftp-dft and sum over $n_2$ first. For each $n_1$ the inner sum is a transform of length $N_2$ in $k_2$. For each $k_2$ the outer sum is a transform of length $N_1$ in $k_1$.
 :::
 
+::: lean thm:fftp-cooley-tukey
+:::
+
 The factors $e^{-2\pi i n_1 k_2/N}$ are the [twiddle factors]{.idx}. The theorem does not ask that $N_1$ and $N_2$ have no common divisor, so it splits $1024$ and $9$ as well as $12$. Forget the twiddle factors, and you get two sets of transforms with no relation between them: the result is wrong for all $N_1, N_2 \ge 2$. @thm:fagr-fft is the case $N_1 = 2$. @fig:fftp-factoring shows the two orders for $N = 12$.
 
 ::: figure fig:fftp-factoring {fig=c6-fftp-factoring width=0.95}
@@ -88,7 +91,7 @@ The number of additions is $N \sum_i (p_i - 1)$ by the same recursion. So the co
 
 A real record has half as many numbers as a complex one, and the work can be halved too.
 
-::: proposition prop:fftp-real (Real signals)
+::: proposition prop:fftp-real (Real signals) {lean="none: the two half-length transforms for a real signal need the discrete Fourier transform on Fin N with a split into even and odd indices, which Mathlib does not have in this form"}
 Let $N$ be even and $x$ real. Put $z[n] = x[2n] + i\, x[2n+1]$ for $0 \le n < \frac N2$, with the transform $Z$ of length $\frac N2$, and $Z[\frac N2] = Z[0]$. For $0 \le k < \frac N2$ let
 $$ E[k] = \tfrac12 \big( Z[k] + \overline{Z[\tfrac N2 - k]} \big) , \qquad O[k] = \tfrac{1}{2i} \big( Z[k] - \overline{Z[\tfrac N2 - k]} \big) . $$
 Then $X[k] = E[k] + e^{-2\pi i k/N}\, O[k]$ and $X[k + \frac N2] = E[k] - e^{-2\pi i k/N}\, O[k]$.

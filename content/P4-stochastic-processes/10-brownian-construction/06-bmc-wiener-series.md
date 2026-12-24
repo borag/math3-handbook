@@ -4,7 +4,7 @@ title: Wiener's series
 
 Fix the end point first. For a Brownian motion $B$ on $[0, 1]$ the variable $\xi_0 = B_1$ is normal, and $B_t - t B_1$ starts and ends at $0$. Such a path is a string with fixed ends, and we expand it in the sines $\sin(k \pi t)$. We now go the other way. We start from independent normal coefficients and show that the sum is a Brownian motion.
 
-::: theorem thm:bmc-wiener-series (Wiener's series)
+::: theorem thm:bmc-wiener-series (Wiener's series) {lean="none: uniform convergence of the random series needs a chaining bound, which is not in Lean yet"}
 Let $\xi_0, \xi_1, \xi_2, \ldots$ be independent $N(0, 1)$ variables. Almost surely the series
 $$ B_t = \xi_0 t + \sqrt2 \sum_{k=1}^{\infty} \xi_k \, \frac{\sin(k \pi t)}{k \pi} $$ {#eq:bmc-wiener-series}
 converges uniformly in $t \in [0, 1]$. Its sum, with $B_t = 0$ for all $t$ where the convergence fails, is a Brownian motion on $[0, 1]$ with every path continuous.
@@ -12,12 +12,12 @@ converges uniformly in $t \in [0, 1]$. Its sum, with $B_t = 0$ for all $t$ where
 
 The sum @eq:bmc-wiener-series is the **Wiener series**. Its coefficients have the size $1/k$, and $\sum 1/k = \infty$. So the M-test does not apply, and the proof must use that the terms are random and cancel.
 
-::: lemma lem:bmc-sine-complete (Sines see every continuous function)
+::: lemma lem:bmc-sine-complete (Sines see every continuous function) {lean="none: the proof needs that the sine system is complete, by odd extension from the Fourier basis on AddCircle, which is not in Lean yet"}
 Let $f$ be continuous on $[0, 1]$ with $f(0) = f(1) = 0$. If $\int_0^1 f(t) \sin(k \pi t) \, dt = 0$ for all $k \ge 1$, then $f = 0$.
 :::
 
 ::: proof
-Extend $f$ to an odd function on $[-1, 1]$ and then to $\mathbb{R}$ with the period $2$. The result is continuous, since $f(0) = f(1) = 0$. It is orthogonal on $[-1, 1]$ to each $\sin(k \pi t)$ by assumption, and to the constant and each $\cos(k \pi t)$ since it is odd. So $\int_{-1}^1 f p \, dt = 0$ for each trigonometric polynomial $p$ of period $2$. By N3, @cor:sw-trigonometric with $\theta = \pi t$ there are such real $p_n$ with $p_n \to f$ uniformly. Hence $\int_{-1}^1 f^2 \, dt = \lim_n \int_{-1}^1 f p_n \, dt = 0$, and $f = 0$.
+Extend $f$ to an odd function on $[-1, 1]$ and then to $\mathbb{R}$ with the period $2$. The result is continuous, since $f(0) = f(1) = 0$. It is orthogonal on $[-1, 1]$ to each $\sin(k \pi t)$ by assumption, and to the constant and each $\cos(k \pi t)$ since it is odd. So $\int_{-1}^1 f p \, dt = 0$ for each trigonometric polynomial $p$ of period $2$. By @cor:sw-trigonometric with $\theta = \pi t$ there are such real $p_n$ with $p_n \to f$ uniformly. Hence $\int_{-1}^1 f^2 \, dt = \lim_n \int_{-1}^1 f p_n \, dt = 0$, and $f = 0$.
 :::
 
 ::: lemma lem:bmc-sine-covariance (The covariance as a sine series)
@@ -31,6 +31,9 @@ $$ \int_0^1 g(t) \sin(k \pi t) \, dt = \frac{1}{k \pi} \int_0^1 g'(t) \cos(k \pi
 The series $h(t) = 2 \sum_k \sin(k \pi s) \sin(k \pi t) / (k \pi)^2$ converges uniformly by the M-test, so $h$ is continuous, with $h(0) = h(1) = 0$. We may integrate it term by term. Since $\int_0^1 \sin(j \pi t) \sin(k \pi t) \, dt$ is $\frac12$ for $j = k$ and $0$ otherwise, $h$ has the same integrals against the sines as $g$. By @lem:bmc-sine-complete $g = h$.
 :::
 
+::: lean lem:bmc-sine-covariance
+:::
+
 ::: proof (Proof of @thm:bmc-wiener-series)
 *Step 1: blocks.* For $m$ with $2^n \le m < 2^{n+1}$ let
 $$ P_{n,m}(t) = \sqrt2 \sum_{k = 2^n}^{m} \xi_k \, \frac{\sin(k \pi t)}{k \pi} , \qquad \lVert P_{n,m} \rVert = \sup_{0 \le t \le 1} \lvert P_{n,m}(t) \rvert . $$
@@ -40,15 +43,15 @@ Then the partial sums form a uniform Cauchy sequence, and the limit is continuou
 
 *Step 2: a maximum over a grid.* Let $G_n = \{j 4^{-n} : 0 \le j \le 4^n\}$. The variable $P_{n,m}(t)$ is normal with the mean $0$ and the variance
 $$ 2 \sum_{k=2^n}^m \frac{\sin^2(k \pi t)}{k^2 \pi^2} \le 2 \cdot 2^n \cdot \frac{1}{4^n \pi^2} \le \frac{2^{-n}}{4} . $$
-So $P_{n,m}(t) = \sigma Z$ with a standard normal $Z$ and $\sigma \le 2^{-n/2}/2$. For $x \ge 1$ the Gaussian tail bound (P3, @prop:brown-gaussian-tail) gives $\mathbb{P}(\lvert Z \rvert \ge x) \le e^{-x^2/2}$. With the level $2^{-n/4}$ we have $x \ge 2 \cdot 2^{n/4}$, so $\mathbb{P}(\lvert P_{n,m}(t) \rvert \ge 2^{-n/4}) \le e^{-2 \cdot 2^{n/2}}$. There are $2^n$ values of $m$ and $4^n + 1$ grid points, so
+So $P_{n,m}(t) = \sigma Z$ with a standard normal $Z$ and $\sigma \le 2^{-n/2}/2$. For $x \ge 1$ the Gaussian tail bound (@prop:brown-gaussian-tail) gives $\mathbb{P}(\lvert Z \rvert \ge x) \le e^{-x^2/2}$. With the level $2^{-n/4}$ we have $x \ge 2 \cdot 2^{n/4}$, so $\mathbb{P}(\lvert P_{n,m}(t) \rvert \ge 2^{-n/4}) \le e^{-2 \cdot 2^{n/2}}$. There are $2^n$ values of $m$ and $4^n + 1$ grid points, so
 $$ \mathbb{P}\Big( \max_m \max_{t \in G_n} \lvert P_{n,m}(t) \rvert \ge 2^{-n/4} \Big) \le 2^n (4^n + 1) \, e^{-2 \cdot 2^{n/2}} . $$ {#eq:bmc-block-tail}
-These numbers have a finite sum. By the first Borel-Cantelli lemma (P1, @thm:borel-cantelli-first), almost surely the maximum in @eq:bmc-block-tail is below $2^{-n/4}$ for all large $n$.
+These numbers have a finite sum. By the first Borel-Cantelli lemma (@thm:borel-cantelli-first), almost surely the maximum in @eq:bmc-block-tail is below $2^{-n/4}$ for all large $n$.
 
 *Step 3: between the grid points.* The derivative of $P_{n,m}$ is $\sqrt2 \sum_k \xi_k \cos(k \pi t)$. So $\lvert P_{n,m}' \rvert \le R_n = \sqrt2 \sum_{k = 2^n}^{2^{n+1} - 1} \lvert \xi_k \rvert$ for all $m$ and $t$. Each $t$ has a grid point within $4^{-n}$, hence
 $$ \max_m \lVert P_{n,m} \rVert \le \max_m \max_{t \in G_n} \lvert P_{n,m}(t) \rvert + 4^{-n} R_n . $$
 Since $\mathbb{E} \lvert \xi_k \rvert \le 1$, $\mathbb{E}[4^{-n} R_n] \le \sqrt2 \cdot 2^{-n}$. So $\sum_n 4^{-n} R_n$ has a finite mean, and it is finite almost surely. With Step 2 this proves @eq:bmc-blocks.
 
-*Step 4: the law.* The set where the partial sums $S_n$ of the series converge uniformly is an event, since the supremum over $t$ of a continuous function is a supremum over the rational $t$. So $B_t$ is a random variable. Let $t_1, \ldots, t_l \in [0, 1]$ and $a_1, \ldots, a_l \in \mathbb{R}$. The variable $\sum_i a_i S_n(t_i)$ is normal or constant with the mean $0$, and its variance tends to $v = \sum_{i,j} a_i a_j \min(t_i, t_j)$ by @lem:bmc-sine-covariance. So its characteristic function at $u$ tends to $e^{-v u^2/2}$. The variable itself converges almost surely to $\sum_i a_i B_{t_i}$, which therefore has the law $N(0, v)$. By P3, @prop:lind-gaussian-linear the vector $(B_{t_1}, \ldots, B_{t_l})$ is Gaussian, and its covariance is $\min(t_i, t_j)$.
+*Step 4: the law.* The set where the partial sums $S_n$ of the series converge uniformly is an event, since the supremum over $t$ of a continuous function is a supremum over the rational $t$. So $B_t$ is a random variable. Let $t_1, \ldots, t_l \in [0, 1]$ and $a_1, \ldots, a_l \in \mathbb{R}$. The variable $\sum_i a_i S_n(t_i)$ is normal or constant with the mean $0$, and its variance tends to $v = \sum_{i,j} a_i a_j \min(t_i, t_j)$ by @lem:bmc-sine-covariance. So its characteristic function at $u$ tends to $e^{-v u^2/2}$. The variable itself converges almost surely to $\sum_i a_i B_{t_i}$, which therefore has the law $N(0, v)$. By @prop:lind-gaussian-linear the vector $(B_{t_1}, \ldots, B_{t_l})$ is Gaussian, and its covariance is $\min(t_i, t_j)$.
 :::
 
 The proof used no theorem on the existence of Brownian motion. So this is a third construction, on $[0, 1]$. Independent copies, set one after the other, give the motion on $[0, \infty)$, as in P3.
@@ -80,6 +83,9 @@ func WienerPath(xi []float64, m int) []float64 {
     return b
 }
 ```
+:::
+
+::: lean alg:bmc-wiener
 :::
 
 ::: example ex:bmc-half-variance (The variance that is still missing)

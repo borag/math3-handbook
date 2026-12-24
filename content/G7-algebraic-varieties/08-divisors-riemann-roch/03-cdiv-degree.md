@@ -12,6 +12,9 @@ $$ \operatorname{div} f = \sum_{p \in C} (\operatorname{ord}_p f) \, p . $$ {#eq
 A divisor of this form is *principal*.
 :::
 
+::: lean def:cdiv-divisor
+:::
+
 The sum in @eq:cdiv-div is finite by @lem:cdiv-finite. The divisors form a free abelian group with the points as a basis, and the degree is a homomorphism to $\mathbb{Z}$. We write $n_p(D)$ for the coefficient of $p$ in $D$. For points of $\mathbb{P}^1$ that are given by numbers we use brackets: $2[0] - [\infty]$ is a divisor on the line, not a number. By @eq:cdiv-order-rules
 $$ \operatorname{div}(fg) = \operatorname{div} f + \operatorname{div} g , \qquad \operatorname{div}(1/f) = -\operatorname{div} f . $$ {#eq:cdiv-div-product}
 If $\operatorname{div} f \ge 0$, then $f$ is regular everywhere, so $f$ is constant (@cor:mrat-constant). Hence two functions with the same divisor differ by a constant factor.
@@ -26,7 +29,7 @@ There are no other zeros, since $x = 0$ only at $(0, 0)$ and $y = 0$ only at thr
 
 Let $\varphi : C \to C'$ be a morphism of curves that is not constant. It is surjective, and $\varphi^*$ makes $k(C)$ an extension of $k(C')$ (@cor:cdiv-fields). Both fields are finitely generated with transcendence degree $1$ over $k$, so this extension is finite.
 
-::: definition def:cdiv-morphism-degree (Degree and ramification index)
+::: definition def:cdiv-morphism-degree (Degree and ramification index) {lean="none: Mathlib has no morphisms of smooth projective curves with pullbacks of functions, so their degree and ramification indices have no statement there"}
 The **degree of a morphism of curves** $\varphi : C \to C'$ that is not constant is $\deg \varphi = [k(C) : \varphi^*k(C')]$. The *ramification index* of $\varphi$ at $p \in C$ is $e_p = \operatorname{ord}_p(\varphi^*u)$, where $u$ is a uniformizer at $\varphi(p)$. If $e_p > 1$, then $\varphi$ is *ramified* at $p$, and $\varphi(p)$ is a *branch point*.
 :::
 
@@ -39,7 +42,7 @@ Look at the polynomial $t^3 - 3t$ as a morphism $\mathbb{P}^1 \to \mathbb{P}^1$ 
 Four fibres of $\varphi(t) = t^3 - 3t$, with $\operatorname{char} k \ne 2, 3$. The large numbers are the ramification indices, and the small ones are the values of $t$. For example $t^3 - 3t - 2 = (t + 1)^2(t - 2)$. Every fibre has the sum $3$.
 :::
 
-::: theorem thm:cdiv-degree (Points in the fibres)
+::: theorem thm:cdiv-degree (Points in the fibres) {lean="none: Mathlib has the fundamental identity for Dedekind domains, but not for morphisms of smooth projective curves with the points of a fibre"}
 Let $\varphi : C \to C'$ be a nonconstant morphism of smooth projective curves. For every $q \in C'$
 $$ \sum_{p \in \varphi^{-1}(q)} e_p = \deg \varphi . $$ {#eq:cdiv-fibre-sum}
 :::
@@ -61,7 +64,7 @@ In the theorem $k(C)$ need not be separable over $k(C')$.
 Let $\operatorname{char} k = p > 0$, and let $\varphi : \mathbb{P}^1 \to \mathbb{P}^1$ be $t \mapsto t^p$. Then $\varphi^*k(t) = k(t^p)$, and $\deg\varphi = p$. An element of $k$ has exactly one $p$-th root, so $\varphi$ is bijective. Since $t^p - a^p = (t - a)^p$, each ramification index is $p$. So every fibre is one point that counts $p$ times. The map $\varphi$ is a bijective morphism that is no isomorphism.
 :::
 
-::: corollary cor:cdiv-degree-zero (As many zeros as poles)
+::: corollary cor:cdiv-degree-zero (As many zeros as poles) {lean="none: Mathlib has no morphism to P^1 from a function on a curve, so the count of zeros and poles by [k(C) : k(f)] has no statement there"}
 Let $f \in k(C)$ be not constant. The number of zeros of $f$ and the number of poles of $f$, counted with their orders, are both equal to $[k(C) : k(f)]$. For every nonzero $f \in k(C)$ we have $\deg \operatorname{div} f = 0$.
 :::
 
@@ -69,7 +72,7 @@ Let $f \in k(C)$ be not constant. The number of zeros of $f$ and the number of p
 Consider $f$ as a morphism $C \to \mathbb{P}^1$ (@prop:cdiv-extend). It has degree $[k(C) : k(f)]$. The coordinate $t$ of the line is a uniformizer at $0$, and its pullback is $f$. So at a zero $p$ of $f$ we have $e_p = \operatorname{ord}_p f$. At a pole we have $e_p = \operatorname{ord}_p(1/f) = -\operatorname{ord}_p f$. We apply @thm:cdiv-degree to the fibres of $0$ and $\infty$.
 :::
 
-::: corollary cor:cdiv-one-pole (One simple pole)
+::: corollary cor:cdiv-one-pole (One simple pole) {lean="none: Mathlib has no morphism to P^1 from a function on a curve and no degree of morphisms of curves, so this corollary has no statement there"}
 If some $f \in k(C)$ has exactly one pole and this pole has order $1$, then $f : C \to \mathbb{P}^1$ is an isomorphism.
 :::
 
@@ -98,9 +101,12 @@ $$ \operatorname{div} \lambda = p + q + r - 3 \, O . $$ {#eq:cdiv-three-points}
 Two divisors $D$ and $E$ on $C$ are *linearly equivalent*, $D \sim E$, if $D - E$ is principal. The **divisor class group of a curve** $C$ is the group $\operatorname{Cl}(C)$ of all divisors modulo the principal divisors. The classes of degree $0$ form the subgroup $\operatorname{Cl}^0(C)$.
 :::
 
+::: lean def:cdiv-class-group
+:::
+
 By @cor:cdiv-degree-zero equivalent divisors have the same degree. So the degree is a surjective homomorphism $\operatorname{Cl}(C) \to \mathbb{Z}$ with kernel $\operatorname{Cl}^0(C)$. By @eq:cdiv-form-quotient all hyperplane sections of $C \subseteq \mathbb{P}^n$ are in one class, and $\operatorname{div} G \sim eH$ for a form of degree $e$.
 
-::: proposition prop:cdiv-line-classes (Classes on the line)
+::: proposition prop:cdiv-line-classes (Classes on the line) {lean="none: Mathlib has no isomorphisms of smooth projective curves with P^1 and no degree map on the class group of P^1 as a curve"}
 For a smooth projective curve $C$ we have $\operatorname{Cl}^0(C) = 0$ if and only if $C \cong \mathbb{P}^1$. So $\deg : \operatorname{Cl}(\mathbb{P}^1) \to \mathbb{Z}$ is an isomorphism.
 :::
 

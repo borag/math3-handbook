@@ -1,7 +1,7 @@
 ---
 title: Phương pháp Taylor
 source: content/C1-numerical-analysis/10-one-step-methods/03-osm-taylor.md
-source_hash: "f95a1ae3"
+source_hash: "1a09fe3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$ \Phi(t, y; h) = \sum_{k = 1}^{p} \frac{h^{k - 1}}{k!} f^{[k - 1]}(t, y) , \qq
 ::: lean def:osm-taylor
 :::
 
-::: proposition prop:osm-taylor-order (Bậc của phương pháp Taylor)
+::: proposition prop:osm-taylor-order (Bậc của phương pháp Taylor) {lean="none: chứng minh cần các đạo hàm toàn phần của f dọc theo một nghiệm đến bậc p, mà Mathlib không có ở dạng này"}
 Nếu $f$ có các đạo hàm riêng liên tục mọi cấp đến $p$ trên $[t_0, T] \times \mathbb{R}^{n}$, thì phương pháp Taylor bậc $p$ có bậc $p$.
 :::
 
@@ -42,7 +42,7 @@ Từ $y_0 = 1$ với $h = 0.1$, phương pháp bậc 2 cho $y_1 = 1.11$ và phư
 
 Với phương trình vô hướng, đạo hàm tiếp theo đã dài:
 $$ f^{[2]} = f_{tt} + 2 f_{ty} f + f_{yy} f^{2} + f_y (f_t + f_y f) . $$
-Số số hạng tăng nhanh theo $k$, và với một hệ, mỗi số hạng là một vectơ được dựng từ các ma trận Jacobi và các tenxơ đạo hàm cấp cao của $f$. Vì vậy một chương trình cho phương pháp Taylor bậc cao cần mã cho các đạo hàm này. Nó không làm việc được với một hộp đen chỉ trả về $f(t, y)$, mà đó lại là thứ phần lớn các chương trình cung cấp.
+Số số hạng tăng nhanh theo $k$, và với một hệ, mỗi số hạng là một vectơ được dựng từ các ma trận Jacobi và các tensor đạo hàm cấp cao của $f$. Vì vậy một chương trình cho phương pháp Taylor bậc cao cần mã cho các đạo hàm này. Nó không làm việc được với một hộp đen chỉ trả về $f(t, y)$, mà đó lại là thứ phần lớn các chương trình cung cấp.
 
 [Vi phân tự động]{.idx} tính các hệ số Taylor của $y(t_n + s) = \sum_{k} a_k s^{k}$ trực tiếp từ chương trình tính $f$, bằng các quy tắc cho tổng, tích và các hàm thông dụng [@griewank2008]. Với $y' = y^{2}$, quy tắc cho tích cho
 $$ (k + 1) \, a_{k + 1} = \sum_{j = 0}^{k} a_j a_{k - j} , \qquad a_0 = y_n , $$

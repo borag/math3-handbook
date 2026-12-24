@@ -1,7 +1,7 @@
 ---
 title: Toán tử Laplace và hàm điều hòa
 source: content/N2-multivariable-calculus/06-higher-derivatives/06-hder-laplacian.md
-source_hash: "9e86acfb"
+source_hash: "10cad31b"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \Delta f = \frac{\partial^2 f}{\partial x_1^2} + \dots + \frac{\partial^2 f}{
 
 ::: definition def:harmonic (Hàm điều hòa)
 Một hàm $u$ thuộc lớp $C^2$ trên một tập mở $U \subseteq \mathbb{R}^n$ là **điều hòa** trên $U$ khi $\Delta u = 0$ trên $U$.
+:::
+
+::: lean def:harmonic
 :::
 
 Phương trình $\Delta u = 0$ là phương trình Laplace. Nó mô tả nhiệt độ trong một vật đã đạt trạng thái cân bằng, thế của điện trường trong một miền không có điện tích, và thế hấp dẫn bên ngoài các khối lượng sinh ra nó.
@@ -41,7 +44,7 @@ Phương trình $\Delta u = 0$ cho biết gì về các giá trị của $u$? L�
 Sơ đồ năm điểm trên một lưới bước $h$. Giá trị tại tâm nhận trọng số $-4$ và mỗi điểm trong bốn điểm lân cận nhận trọng số $1$; tổng có trọng số chia cho $h^2$ xấp xỉ toán tử Laplace tại tâm. Với một hàm điều hòa, giá trị tại tâm gần với trung bình của bốn điểm lân cận.
 :::
 
-::: proposition prop:hder-five-point (Công thức năm điểm)
+::: proposition prop:hder-five-point (Công thức năm điểm) {lean="none: chứng minh cần công thức Taylor cấp ba dọc theo mỗi trục, và chứng minh này dài"}
 Cho $u$ thuộc lớp $C^4$ trên một tập mở $U \subseteq \mathbb{R}^2$ chứa hình vuông tâm $\mathbf{a}$ và nửa cạnh $h$. Cho $M$ là một cận của $|u_{xxxx}|$ và $|u_{yyyy}|$ trên hình vuông này. Khi đó
 $$ \Big| \frac{u(\mathbf{a} + h\mathbf{e}_1) + u(\mathbf{a} - h\mathbf{e}_1) + u(\mathbf{a} + h\mathbf{e}_2) + u(\mathbf{a} - h\mathbf{e}_2) - 4u(\mathbf{a})}{h^2} - \Delta u(\mathbf{a}) \Big| \le \frac{M h^2}{6} . $$
 :::
@@ -69,7 +72,10 @@ Cho $U \subseteq \mathbb{R}^n$ mở và $u$ thuộc lớp $C^2$ trên $U$ với 
 :::
 
 ::: proof
-Giả sử $u$ có một cực đại địa phương tại $\mathbf{a} \in U$. Với mỗi $i$, hàm một biến $g(t) = u(\mathbf{a} + t\mathbf{e}_i)$ có cực đại địa phương tại $t = 0$, nên $g'(0) = 0$ (@thm:fermat-extremum). Nếu $g''(0) > 0$, thì $g$ có cực tiểu địa phương chặt tại $0$ theo @thm:second-derivative-test, nên $g(t) > g(0)$ với mọi $t \ne 0$ nhỏ, mâu thuẫn với cực đại. Vậy $g''(0) = \partial_i \partial_i u(\mathbf{a}) \le 0$ với mỗi $i$, và lấy tổng ta được $\Delta u(\mathbf{a}) \le 0$, trái với giả thiết.
+Giả sử $u$ có một cực đại địa phương tại $\mathbf{a} \in U$. Với mỗi $i$, hàm một biến $g(t) = u(\mathbf{a} + t\mathbf{e}_i)$ có cực đại địa phương tại $t = 0$, nên $g'(0) = 0$ (@thm:fermat-extremum). Nếu $g''(0) > 0$, thì $g$ có cực tiểu địa phương ngặt tại $0$ theo @thm:second-derivative-test, nên $g(t) > g(0)$ với mọi $t \ne 0$ nhỏ, mâu thuẫn với cực đại. Vậy $g''(0) = \partial_i \partial_i u(\mathbf{a}) \le 0$ với mỗi $i$, và lấy tổng ta được $\Delta u(\mathbf{a}) \le 0$, trái với giả thiết.
+:::
+
+::: lean prop:hder-no-interior-max
 :::
 
 Một hàm điều hòa có $\Delta u = 0$, chứ không phải $\Delta u > 0$, nên mệnh đề không áp dụng trực tiếp cho nó. Nhưng $u + \varepsilon \lVert \mathbf{x} \rVert^2$ có toán tử Laplace bằng $2n\varepsilon > 0$, và với mẹo này @exr:hder-maximum-principle chứng minh rằng một hàm điều hòa trên một tập mở bị chặn đạt giá trị lớn nhất trên biên. @fig:hder-harmonic vẽ một ví dụ.

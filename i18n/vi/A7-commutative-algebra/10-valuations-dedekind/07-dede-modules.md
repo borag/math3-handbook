@@ -1,7 +1,7 @@
 ---
 title: "Môđun trên một miền Dedekind"
 source: content/A7-commutative-algebra/10-valuations-dedekind/07-dede-modules.md
-source_hash: "11d215b9"
+source_hash: "3457fa2e"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Vì $M$ không xoắn, ánh xạ $M \to K \otimes_R M \cong K^n$ vào địa ph�
 Một môđun xạ ảnh là một môđun con của một môđun tự do, và $R$ là một miền nguyên, nên nó không xoắn.
 :::
 
+::: lean prop:dede-torsion-free
+:::
+
 ::: proposition prop:dede-sum (Tổng của hai iđêan)
 Với các iđêan phân khác không $I$ và $J$ của $R$, ta có $I \oplus J \cong R \oplus IJ$.
 :::
@@ -30,10 +33,13 @@ $$ I' \oplus J \to R, \qquad (a, b) \mapsto a + b $$
 là toàn ánh, và hạt nhân của nó là $\{(c, -c) : c \in I' \cap J\} \cong I' \cap J$. Đây là $I'J$, vì hai iđêan nguyên tố cùng nhau. Vì $R$ tự do, dãy này chẻ ra, và $I \oplus J \cong I' \oplus J \cong R \oplus I'J \cong R \oplus IJ$.
 :::
 
+::: lean prop:dede-sum
+:::
+
 @fig:dede-steinitz cho thấy trường hợp $P \oplus Q$. Với $I = J = P$, ta được $P \oplus P \cong R \oplus P^2 = R \oplus 2R \cong R^2$, điều mà A6 đã tìm ra bằng tay (A6, @thm:proj-ideal-not-free).
 
 ::: figure fig:dede-steinitz {fig=a7-dede-steinitz width=0.95}
-Hai cặp lưới có tổng đẳng cấu, với $R = \mathbb{Z}[\sqrt{-5}]$: $P \oplus Q \cong R \oplus PQ$, trong đó $PQ = (1 + \sqrt{-5})$. Các điểm tô đặc thuộc về iđêan, và các điểm rỗng là phần còn lại của $R$. Các chỉ số là $2$ và $3$ trong cặp thứ nhất, và là $1$ và $6$ trong cặp thứ hai, có cùng một tích.
+Hai cặp dàn có tổng đẳng cấu, với $R = \mathbb{Z}[\sqrt{-5}]$: $P \oplus Q \cong R \oplus PQ$, trong đó $PQ = (1 + \sqrt{-5})$. Các điểm tô đặc thuộc về iđêan, và các điểm rỗng là phần còn lại của $R$. Các chỉ số là $2$ và $3$ trong cặp thứ nhất, và là $1$ và $6$ trong cặp thứ hai, có cùng một tích.
 :::
 
 ::: theorem thm:dede-steinitz (Steinitz)
@@ -48,6 +54,9 @@ Cho $R$ là một miền Dedekind có trường các thương $K$.
 Phần 1 là một trường hợp của @prop:dede-sum, và từ @prop:dede-torsion-free nó cho phần 2 bằng quy nạp theo hạng.
 
 Với phần 3, phép nhân với $\lambda$ là một đẳng cấu $J \cong \lambda J$, và điều này cho một chiều. Ngược lại, cho $f \colon M \to M'$ là một đẳng cấu, với $M = R^{n-1} \oplus J \subset K^n$ và $M' = R^{m-1} \oplus J' \subset K^m$. Các hạng là $n$ và $m$, nên $n = m$. Ánh xạ $f$ mở rộng thành một đẳng cấu $K$-tuyến tính $K^n \to K^n$, có ma trận $U$ và $\det U \ne 0$. Với một môđun con $M$ của $K^n$, cho $D(M)$ là $R$-môđun con của $K$ sinh bởi mọi $\det(m_1, \dots, m_n)$ với các cột $m_i \in M$. Với $M = R^{n-1} \oplus J$, ta có $D(M) = J$. Thật vậy, mỗi hạng tử của định thức có đúng một nhân tử từ hàng cuối, nằm trong $J$, còn các nhân tử khác nằm trong $R$. Ngoài ra $\det(e_1, \dots, e_{n-1}, ce_n) = c$ với $c \in J$. Tương tự, $D(M') = J'$. Vì $\det(Um_1, \dots, Um_n) = \det U \cdot \det(m_1, \dots, m_n)$ và $f(M) = M'$, ta được $J' = \det U \cdot J$.
+:::
+
+::: lean thm:dede-steinitz
 :::
 
 Vậy một môđun hữu hạn sinh không xoắn $M \ne 0$ được xác định bởi hạng của nó và một lớp trong $\operatorname{Cl}(R)$, gọi là *lớp Steinitz* của nó. Môđun này tự do đúng khi lớp đó tầm thường. Mọi cặp gồm một hạng $n \ge 1$ và một lớp đều xuất hiện. Định lý này giữ lời hứa của A6: vành các số nguyên của một trường số là một miền Dedekind theo @prop:dede-closure, nên @thm:proj-steinitz là trường hợp $R = \mathcal{O}_L$.

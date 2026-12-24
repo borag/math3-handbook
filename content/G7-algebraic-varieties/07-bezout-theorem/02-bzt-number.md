@@ -16,13 +16,16 @@ $$ i_p(F, G) = \dim_k \mathcal{O}_p/(F, G)_p , $$
 an integer $\ge 0$ or $\infty$. For nonzero polynomials $f, g \in k[x, y]$ and $p \in \mathbb{A}^2$ we put $i_p(f, g) = \dim_k \mathcal{O}_{\mathbb{A}^2, p}/(f, g)$.
 :::
 
+::: lean def:bzt-number
+:::
+
 The two versions agree. If $p = [a : b : 1]$, take $L = z$. Then $\mathcal{O}_p$ is the localization of $k[x, y]$ at the maximal ideal of $(a, b)$ (@prop:mrat-local-ring), and $F/z^d$ is the dehomogenization $f = F(x, y, 1)$. So $i_p(F, G) = i_{(a, b)}(f, g)$, and the same holds in the other affine parts. A change of coordinates $T$ of $\mathbb{P}^2$ gives an isomorphism $\mathcal{O}_{T(p)} \to \mathcal{O}_p$, $u \mapsto u \circ T$. It carries $(F, G)_{T(p)}$ to $(F \circ T, G \circ T)_p$. So the number does not depend on coordinates.
 
 For a line we know the number already. Let $f = y$ and $p = (a, 0)$. Then $\mathcal{O}_p/(y, g)$ is the quotient of $k[x]_{(x - a)}$ by $g(x, 0)$, and therefore
 $$ i_{(a, 0)}(y, g) = \text{the order of the zero of } g(x, 0) \text{ at } x = a , $$ {#eq:bzt-line}
 which is $\infty$ if $g(x, 0) = 0$. After a change of coordinates this is the number of @prop:pcrv-lines for an arbitrary line.
 
-::: proposition prop:bzt-finite (When the number is zero or infinite)
+::: proposition prop:bzt-finite (When the number is zero or infinite) {lean="none: the Lean files define the intersection number as a dimension over k, but its finiteness needs the Nullstellensatz for the ideal (f, g) in the local ring, which Mathlib does not give as a short proof"}
 Let $F$ and $G$ be nonzero forms in $k[x, y, z]$ and $p \in \mathbb{P}^2$.
 
 1. $i_p(F, G) = 0$ if and only if $F(p) \ne 0$ or $G(p) \ne 0$.

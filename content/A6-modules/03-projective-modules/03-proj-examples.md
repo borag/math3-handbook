@@ -26,7 +26,7 @@ The map $n \mapsto (n \bmod 2, n \bmod 3)$ identifies $\mathbb{Z}/6$ with $\math
 
 Let $S = M_n(k)$ with $k$ a field and $n \geq 2$, and let $e_{ii}$ be the matrix units on the diagonal. They are idempotents with $e_{11} + \cdots + e_{nn} = 1$ and $e_{ii}e_{jj} = 0$ for $i \neq j$. For a matrix $a$, the product $ae_{jj}$ keeps column $j$ of $a$ and makes the other columns $0$.
 
-::: proposition prop:proj-columns (The columns of a matrix ring)
+::: proposition prop:proj-columns (The columns of a matrix ring) {lean="none: the proof needs a rank count for modules over a matrix ring, a long argument that is not in Lean yet"}
 The left $S$-module $V = k^n$ of columns is projective and not free over $S = M_n(k)$, and $S \cong V^n$.
 :::
 
@@ -34,11 +34,11 @@ The left $S$-module $V = k^n$ of columns is projective and not free over $S = M_
 Every matrix is the sum of its columns, $a = ae_{11} + \cdots + ae_{nn}$, and the sum is direct, since $ae_{jj}$ is $0$ outside column $j$. So $S = Se_{11} \oplus \cdots \oplus Se_{nn}$ as left $S$-modules. The module $Se_{jj}$ is the set of matrices that are $0$ outside column $j$, and $ae_{jj} \mapsto ae_j$, which sends the matrix to its column $j$, is an isomorphism $Se_{jj} \to V$ of left $S$-modules, since $b(ae_{jj})e_j = b(ae_j)$. So $S \cong V^n$, and $V$ is a direct summand of the free module $S$. It is projective by @thm:proj-equivalent. A free $S$-module of rank $m$ has dimension $mn^2$ over $k$, and $V$ has dimension $n$, which is not a multiple of $n^2$. So $V$ is not free.
 :::
 
+@fig:proj-columns draws the case $n = 2$. Chapter 10 proves that every module over $M_n(k)$ is a direct sum of copies of $V$. Chapter 14 shows that $M_n(k)$-modules and $k$-modules behave in the same way, with $V$ in the place of $k$; freeness is one of the few things that this exchange loses.
+
 ::: figure fig:proj-columns {fig=a6-proj-columns width=0.9}
 Each matrix is the sum of its two columns, $A = Ae_{11} + Ae_{22}$. So $M_2(k) = M_2(k)e_{11} \oplus M_2(k)e_{22}$ as left modules. Each summand is the module $k^2$ of column vectors, which is projective but not free over $M_2(k)$.
 :::
-
-@fig:proj-columns draws the case $n = 2$. Chapter 10 proves that every module over $M_n(k)$ is a direct sum of copies of $V$. Chapter 14 shows that $M_n(k)$-modules and $k$-modules behave in the same way, with $V$ in the place of $k$; freeness is one of the few things that this exchange loses.
 
 ## Over a principal ideal domain
 

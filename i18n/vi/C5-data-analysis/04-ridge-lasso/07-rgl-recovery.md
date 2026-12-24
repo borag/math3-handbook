@@ -1,7 +1,7 @@
 ---
 title: "Khi lasso tìm ra sự thật"
 source: content/C5-data-analysis/04-ridge-lasso/07-rgl-recovery.md
-source_hash: "f41bdb3f"
+source_hash: "b6d399d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ $$ \max_{j \notin S} \big\lVert (X_S^{\mathsf T} X_S)^{-1} X_S^{\mathsf T} x_j \
 
 Vectơ $(X_S^{\mathsf T} X_S)^{-1} X_S^{\mathsf T} x_j$ chứa các hệ số bình phương tối thiểu của cột $j$ theo các cột của $S$. Điều kiện này đòi hỏi mỗi vectơ như vậy có chuẩn 1 nhỏ hơn 1.
 
-::: theorem thm:rgl-support (Khôi phục giá)
+::: theorem thm:rgl-support (Khôi phục giá) {lean="none: Mathlib có các đuôi dưới Gauss, nhưng không có lasso, điều kiện tối ưu của nó hay lập luận nhân chứng gốc-đối ngẫu của chứng minh"}
 Cho $y = X\beta^* + \varepsilon$ với $\varepsilon \sim N(0, \sigma^2 I)$ và $\lVert x_j \rVert^2 \le n$ với mỗi $j$. Cho trị riêng nhỏ nhất của $X_S^{\mathsf T} X_S / n$ ít nhất bằng $c > 0$, và cho $X$ thỏa mãn điều kiện không biểu diễn được trên $S$ với hằng số $\gamma$. Cho $\lambda \ge (8\sigma/\gamma) \sqrt{\ln p / n}$. Có các hằng số $c_1, c_2 > 0$ sao cho, với xác suất ít nhất $1 - c_1 e^{-c_2 n \lambda^2}$, lasso có điểm cực tiểu duy nhất, giá của điểm cực tiểu đó nằm trong $S$, và
 $$ \max_{j \in S} \lvert \hat\beta_{\lambda, j} - \beta^*_j \rvert \le \lambda \Big( \frac{4\sigma}{\sqrt{c}} + \big\lVert (X_S^{\mathsf T} X_S / n)^{-1} \big\rVert_\infty \Big) . $$
 Nếu mọi $\lvert \beta^*_j \rvert$ với $j \in S$ đều lớn hơn cận này, thì giá của $\hat\beta_\lambda$ là $S$, với các dấu của $\beta^*$.
@@ -104,7 +104,7 @@ $$ \frac{1}{2n} \lVert y - Xb \rVert^2 + \lambda \Big( \alpha \lVert b \rVert_1 
 ::: lean def:rgl-elastic-net
 :::
 
-Với $\alpha = 1$ nó là lasso, và với $\alpha = 0$ nó là hồi quy ridge với trọng số $n\lambda$. Với $\alpha < 1$ hàm mục tiêu lồi chặt, nên điểm cực tiểu là duy nhất, và các cột bằng nhau nhận các hệ số bằng nhau. @fig:rgl-elastic cho thấy quả cầu của nó: quả cầu này giữ các góc của quả cầu chuẩn 1, vốn cho các số 0, và các cạnh của nó phình ra ngoài như các cạnh của quả cầu tròn. Hạ theo tọa độ chỉ cần một thay đổi, trong @exr:rgl-elastic-update.
+Với $\alpha = 1$ nó là lasso, và với $\alpha = 0$ nó là hồi quy ridge với trọng số $n\lambda$. Với $\alpha < 1$ hàm mục tiêu lồi ngặt, nên điểm cực tiểu là duy nhất, và các cột bằng nhau nhận các hệ số bằng nhau. @fig:rgl-elastic cho thấy quả cầu của nó: quả cầu này giữ các góc của quả cầu chuẩn 1, vốn cho các số 0, và các cạnh của nó phình ra ngoài như các cạnh của quả cầu tròn. Hạ theo tọa độ chỉ cần một thay đổi, trong @exr:rgl-elastic-update.
 
 ::: figure fig:rgl-elastic {fig=c5-rgl-elastic width=0.55}
 Ba quả cầu đi qua các điểm $(\pm 1, 0)$ và $(0, \pm 1)$: quả cầu chuẩn 1 (nét liền), quả cầu lưới đàn hồi với $\alpha = \frac12$ (nét đứt), và quả cầu tròn (chấm chấm). Quả cầu lưới đàn hồi cắt đường chéo tại $(0.581, 0.581)$.

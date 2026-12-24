@@ -1,7 +1,7 @@
 ---
 title: "Định lý lấy mẫu"
 source: content/N8-fourier-analysis/07-poisson-summation/06-psum-sampling.md
-source_hash: "a257f56e"
+source_hash: "83cba95f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trong mục này $f \in L^2(\mathbb{R})$, và $\hat f$ là biến đổi $\mathc
 
 ::: definition def:psum-band-limited (Hàm có băng tần giới hạn)
 Cho $W > 0$. Một hàm $f \in L^2(\mathbb{R})$ là **hàm có băng tần giới hạn** trong $[-\frac W2, \frac W2]$ nếu $\hat f(\xi) = 0$ với hầu hết mọi $\xi$ có $|\xi| > \frac W2$. Tốc độ gọi là **tốc độ Nyquist** của $f$ là số $W \ge 0$ nhỏ nhất có tính chất này.
+:::
+
+::: lean def:psum-band-limited
 :::
 
 Tốc độ Nyquist bằng hai lần tần số cao nhất trong $f$, và nó đếm số mẫu trên một đơn vị thời gian. Ta dùng cùng từ này cho một tổng hữu hạn các sóng $\cos 2\pi\nu x$ và $\sin 2\pi\nu x$. Một tổng như vậy không nằm trong $L^2(\mathbb{R})$, nhưng có thể đọc ra các tần số của nó, và tốc độ Nyquist của nó bằng hai lần tần số lớn nhất.
@@ -30,7 +33,7 @@ Viết
 $$ \operatorname{sinc}(u) = \frac{\sin \pi u}{\pi u}, \qquad \operatorname{sinc}(0) = 1 . $$
 Nó là $1$ tại $0$ và $0$ tại mọi số nguyên khác. Theo @ex:ftr-four và @thm:plch-plancherel, $\operatorname{sinc}$ có biến đổi $\mathbf{1}_{[-1/2, 1/2]}$ trong $L^2(\mathbb{R})$.
 
-::: theorem thm:psum-sampling (Định lý lấy mẫu)
+::: theorem thm:psum-sampling (Định lý lấy mẫu) {lean="none: Mathlib has no band-limited functions and no sampling theorem"}
 Cho $f \in L^2(\mathbb{R})$ có băng tần giới hạn trong $[-\frac W2, \frac W2]$ và liên tục. Khi đó
 $$ f(x) = \sum_{n \in \mathbb{Z}} f\Big( \frac nW \Big) \operatorname{sinc}(Wx - n) \qquad (x \in \mathbb{R}) . $$ {#eq:psum-sampling}
 Chuỗi hội tụ tuyệt đối tại mọi $x$, và các tổng riêng của nó trên $|n| \le N$ hội tụ tới $f$ đều trên $\mathbb{R}$ và trong $L^2(\mathbb{R})$. Hơn nữa
@@ -89,14 +92,14 @@ Cho $f(x) = \frac12 \operatorname{sinc}(\frac x2)^2$. Hàm tam giác $\Lambda$ v
 @fig:psum-truncation cho thấy sai số giảm chậm khi các mẫu giảm chậm. Nếu $W$ lớn hơn tốc độ Nyquist, khoảng trống trong phổ cho phép dùng một nhân giảm nhanh hơn $\operatorname{sinc}$ (@exr:psum-oversampling).
 
 ::: figure fig:psum-truncation {fig=n8-psum-truncation width=0.85}
-Sai số lớn nhất $|f(x) - f_N(x)|$ trên một lưới có bước $0.05$ (các chấm) và cận @eq:psum-truncation (các đường) theo $N$, trên các thang logarit, với $W = 1$. Cặp trên: $f(x) = \operatorname{sinc}(x - \frac12)$, có các mẫu giảm như $\frac1n$. Cặp dưới: $f(x) = \frac12 \operatorname{sinc}(\frac x2)^2$, có các mẫu giảm như $\frac{1}{n^2}$. Các cận giảm như $N^{-1/2}$ và $N^{-3/2}$.
+Sai số lớn nhất $|f(x) - f_N(x)|$ trên một lưới có bước $0.05$ (các chấm) và cận @eq:psum-truncation (các đường) theo $N$, trên các thang lôgarit, với $W = 1$. Cặp trên: $f(x) = \operatorname{sinc}(x - \frac12)$, có các mẫu giảm như $\frac1n$. Cặp dưới: $f(x) = \frac12 \operatorname{sinc}(\frac x2)^2$, có các mẫu giảm như $\frac{1}{n^2}$. Các cận giảm như $N^{-1/2}$ và $N^{-3/2}$.
 :::
 
 ## Lấy mẫu quá chậm
 
 Khi $f$ không có băng tần giới hạn, hoặc $W$ quá nhỏ, công thức tổng Poisson cho biết các mẫu chứa gì.
 
-::: corollary cor:psum-aliasing (Sự gập các tần số)
+::: corollary cor:psum-aliasing (Sự gập các tần số) {lean="none: Mathlib has Poisson summation for Schwartz functions but not under the decay hypotheses of the book"}
 Cho $f$ thỏa mãn các giả thiết của @thm:psum-poisson, và cho $W > 0$. Khi đó với mọi $\xi$ thực
 $$ \sum_{k \in \mathbb{Z}} \hat f(\xi + kW) = \frac1W \sum_{n \in \mathbb{Z}} f\Big( \frac nW \Big) e^{-2\pi i n\xi/W} . $$ {#eq:psum-folding}
 Chuỗi lấy mẫu $Sf(x) = \sum_n f(\frac nW) \operatorname{sinc}(Wx - n)$ thỏa mãn

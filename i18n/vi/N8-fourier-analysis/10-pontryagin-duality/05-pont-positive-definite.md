@@ -1,7 +1,7 @@
 ---
 title: "Hàm xác định dương"
 source: content/N8-fourier-analysis/10-pontryagin-duality/05-pont-positive-definite.md
-source_hash: "54ea7d04"
+source_hash: "d4abb9c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,12 +13,15 @@ Cho $G$ là một nhóm abel. Một hàm $\varphi \colon G \to \mathbb{C}$ là m
 $$ \sum_{j, k = 1}^{m} \varphi(x_j - x_k) \, z_j \, \overline{z_k} \ge 0 \qquad \text{với mọi } m \ge 1 , \; x_1, \dots, x_m \in G , \; z_1, \dots, z_m \in \mathbb{C} . $$ {#eq:pont-positive-definite}
 :::
 
+::: lean def:pont-positive-definite
+:::
+
 Với $m = 1$ điều này cho $\varphi(0) \ge 0$. Các ma trận ứng với các điểm $x, 0$ là Hermite với định thức ít nhất là $0$, nên
 $$ \varphi(-x) = \overline{\varphi(x)} , \qquad |\varphi(x)| \le \varphi(0) . $$ {#eq:pont-positive-bound}
 Mọi đặc trưng là xác định dương, vì tổng này là $\big| \sum_j z_j \chi(x_j) \big|^2$. Các tổng và các bội dương của những hàm xác định dương là xác định dương, và các giới hạn điểm cũng vậy. Với $f \in C_c(G)$ hàm $f * f^*$ là xác định dương, vì
 $$ \sum_{j, k} (f * f^*)(x_j - x_k) \, z_j \overline{z_k} = \int_G \Big| \sum_j z_j f(x_j + y) \Big|^2 dy . $$ {#eq:pont-square}
 
-::: proposition prop:pont-positive-measure (Biến đổi của các độ đo dương)
+::: proposition prop:pont-positive-measure (Biến đổi của các độ đo dương) {lean="none: Mathlib has no Fourier-Stieltjes transform of measures on a group"}
 Cho $G$ là một nhóm LCA và $\nu$ một độ đo Radon dương hữu hạn trên $\hat G$. Khi đó
 $$ \varphi(x) = \int_{\hat G} \chi(x) \, d\nu(\chi) $$ {#eq:pont-measure}
 là một hàm xác định dương liên tục trên $G$ với $\varphi(0) = \nu(\hat G)$.
@@ -44,7 +47,7 @@ Trên: hàm lều $\max(0, 1 - |x|)$ và biến đổi $\big( \frac{\sin \pi\xi}
 
 Với $G = \mathbb{Z}$ chiều ngược lại của @prop:pont-positive-measure là định lý Herglotz (@thm:ltwo-herglotz). Ở đó $c_n = \int_{\mathbb{T}} e^{-in\theta} d\mu(\theta)$, nên $\nu$ là ảnh của $\mu$ qua $\theta \mapsto -\theta$. Với $\mathbb{R}^n$ chiều ngược lại là của Bochner [@bochner1932].
 
-::: theorem thm:pont-bochner (Định lý Bochner)
+::: theorem thm:pont-bochner (Định lý Bochner) {lean="none: Mathlib has no Bochner theorem"}
 Cho $\varphi$ là một hàm liên tục trên $\mathbb{R}^n$. Khi đó $\varphi$ là xác định dương khi và chỉ khi có một độ đo Borel dương hữu hạn $\nu$ trên $\mathbb{R}^n$ với
 $$ \varphi(x) = \int_{\mathbb{R}^n} e^{2\pi i x \cdot \xi} \, d\nu(\xi) \qquad \text{với mọi } x \in \mathbb{R}^n . $$ {#eq:pont-bochner}
 Độ đo này là duy nhất, và $\nu(\mathbb{R}^n) = \varphi(0)$.

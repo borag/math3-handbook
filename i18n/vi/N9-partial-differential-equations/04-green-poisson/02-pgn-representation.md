@@ -1,7 +1,7 @@
 ---
 title: "Các đồng nhất thức Green và hàm Green"
 source: content/N9-partial-differential-equations/04-green-poisson/02-pgn-representation.md
-source_hash: "bb08da00"
+source_hash: "c3b4339e"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Trong một chiều, đồng nhất thức thứ hai là $\int_a^b (v u'' - u v'
 
 Ta đặt $v(y) = \Phi(y - x)$ vào đồng nhất thức thứ hai. Hàm $v$ này điều hòa trừ tại $y = x$. Vì vậy ta bỏ đi một hình cầu nhỏ quanh $x$, như trong @fig:pgn-excised. Biên của hình cầu này cho giá trị $u(x)$.
 
-::: theorem thm:pgn-representation (Công thức biểu diễn)
+::: theorem thm:pgn-representation (Công thức biểu diễn) {lean="none: needs the Green identities on a bounded domain with a C1 boundary, which Mathlib does not have"}
 Cho $U$ là một tập mở bị chặn trong $\mathbb{R}^n$ có biên trơn, và cho $u$ thuộc lớp $C^2$ trên một tập mở chứa $\bar U$. Khi đó với mỗi $x \in U$
 $$ u(x) = \int_U \Phi(y - x) \big( {-\Delta u}(y) \big) \, dy + \int_{\partial U} \Big( \Phi(y - x) \, \partial_\nu u(y) - u(y) \, \partial_\nu \Phi(y - x) \Big) \, dS(y) . $$ {#eq:pgn-representation}
 Ở đây $\partial_\nu \Phi(y - x)$ là đạo hàm theo pháp tuyến đối với biến $y$.
@@ -33,7 +33,7 @@ Miền $U$ đã bỏ đi một hình cầu nhỏ quanh $x$. Trên mặt cầu nh
 *Bước 1: bỏ đi một hình cầu.* Cho $\bar B(x, \varepsilon) \subset U$ và $V_\varepsilon = U \setminus \bar B(x, \varepsilon)$. Tập này có biên trơn, gồm $\partial U$ và mặt cầu nhỏ. Trên một tập mở chứa $\bar V_\varepsilon$, hàm $v(y) = \Phi(y - x)$ thuộc lớp $C^2$, và $\Delta v = 0$. Đồng nhất thức thứ hai trên $V_\varepsilon$ cho
 $$ \int_{V_\varepsilon} v \Delta u \, dy = \int_{\partial U} (v \, \partial_\nu u - u \, \partial_\nu v) \, dS + \int_{\partial B(x, \varepsilon)} (v \, \partial_\nu u - u \, \partial_\nu v) \, dS . $$
 
-*Bước 2: mặt cầu nhỏ.* Gọi $M$ là một chặn của $|\nabla u|$ trên $\bar U$. Vì $v$ là hằng trên mặt cầu, số hạng thứ nhất ở đó có giá trị tuyệt đối không vượt quá $M |\Phi(\varepsilon e_1)| \, n\omega_n \varepsilon^{n-1}$. Số này dần tới $0$, như trong chứng minh của @thm:pgn-newtonian. Trong số hạng thứ hai, $\nu$ hướng về $x$, nên $\partial_\nu v = \frac{1}{n\omega_n \varepsilon^{n-1}}$ theo @eq:pgn-gradient. Vậy số hạng thứ hai bằng $-M_u(x, \varepsilon)$, và nó dần tới $-u(x)$.
+*Bước 2: mặt cầu nhỏ.* Gọi $M$ là một cận của $|\nabla u|$ trên $\bar U$. Vì $v$ là hằng trên mặt cầu, số hạng thứ nhất ở đó có giá trị tuyệt đối không vượt quá $M |\Phi(\varepsilon e_1)| \, n\omega_n \varepsilon^{n-1}$. Số này dần tới $0$, như trong chứng minh của @thm:pgn-newtonian. Trong số hạng thứ hai, $\nu$ hướng về $x$, nên $\partial_\nu v = \frac{1}{n\omega_n \varepsilon^{n-1}}$ theo @eq:pgn-gradient. Vậy số hạng thứ hai bằng $-M_u(x, \varepsilon)$, và nó dần tới $-u(x)$.
 
 *Bước 3: tích phân khối.* Hàm $\Delta u$ bị chặn trên $\bar U$, và $v$ khả tích trên $U$. Theo định lý hội tụ bị trội, tích phân trên $V_\varepsilon$ dần tới tích phân trên $U$. Vậy
 $$ \int_U v \Delta u \, dy = \int_{\partial U} (v \, \partial_\nu u - u \, \partial_\nu v) \, dS - u(x) , $$
@@ -55,6 +55,9 @@ Cho $U$ là một tập mở bị chặn. Giả sử với mỗi $x \in U$ có m
 $$ G(x, y) = \Phi(y - x) - h_x(y) , \qquad x \in U , \ y \in \bar U , \ y \ne x . $$ {#eq:pgn-green}
 :::
 
+::: lean def:pgn-green
+:::
+
 Nói chính xác, đây là hàm Green của $-\Delta$ với giá trị $0$ trên biên. Nó là nhiệt độ tại $y$ do một nguồn đơn vị tại $x$ gây ra, khi biên được giữ ở nhiệt độ $0$. Trong điện học, $\partial U$ là một vật dẫn có thế điện $0$, và $-h_x$ là thế của điện tích mà $x$ hút lên vật dẫn đó. Với mỗi $x$, hàm $h_x$ giải một bài toán Dirichlet với dữ kiện liên tục. Vậy $U$ có hàm Green ngay khi bài toán Dirichlet trên $U$ giải được với mọi dữ kiện liên tục. Ta tìm $G$ cho một hình cầu trong @sec:pgn-ball. @sec:pgn-perron xét các tập tổng quát, và @cor:pgn-green-exists cho điều kiện ở đó.
 
 ::: example ex:pgn-interval (Một chiều)
@@ -70,7 +73,7 @@ $$ u(x) = \int_U G(x, y) f(y) \, dy - \int_{\partial U} g(y) \, \partial_\nu G(x
 
 Công thức này cho biết $u$ phải bằng gì, nếu có một nghiệm $u$ thuộc lớp $C^2$ trên một tập mở quanh $\bar U$. Nó không chứng minh rằng nghiệm đó tồn tại. Với một hình cầu và $f = 0$, ta sẽ chứng minh rằng tích phân thứ hai là một nghiệm với mỗi $g$ liên tục.
 
-::: proposition prop:pgn-symmetry (Các tính chất của hàm Green)
+::: proposition prop:pgn-symmetry (Các tính chất của hàm Green) {lean="none: needs the Green identities on a bounded domain with a C1 boundary, which Mathlib does not have"}
 Cho $U$ là một tập mở bị chặn có hàm Green $G$.
 
 1. Tập $U$ chỉ có một hàm Green.

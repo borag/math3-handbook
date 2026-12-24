@@ -1,7 +1,7 @@
 ---
 title: Một dòng tới hạn tuyệt chủng nhanh đến mức nào
 source: content/P4-stochastic-processes/08-branching-processes/03-brp-critical.md
-source_hash: "46edcb39"
+source_hash: "e3b021b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Vì $\mathbb{E}[Z_n] = 1$ nên kích thước trung bình của một dòng còn
 
 Ví dụ trở nên đơn giản khi ta nhìn vào $1/(1 - f_n(0)) = n + 1$. Đại lượng này tăng thêm 1 sau mỗi bước. Với một phân phối tới hạn tổng quát, $1/(1 - f_n(s))$ tăng thêm khoảng $\sigma^2/2$ sau mỗi bước.
 
-::: lemma lem:brp-iterates (Các phép lặp của một phân phối tới hạn)
+::: lemma lem:brp-iterates (Các phép lặp của một phân phối tới hạn) {lean="none: chứng minh cần một ước lượng Taylor của các phép lặp của hàm sinh gần 1, một ước lượng dài mà Lean chưa có"}
 Cho $m = 1$ và $0 < \sigma^2 < \infty$. Khi đó, đều theo $s \in [0, 1)$,
 $$ \frac1n \Big( \frac{1}{1 - f_n(s)} - \frac{1}{1 - s} \Big) \to \frac{\sigma^2}{2} \qquad (n \to \infty) . $$
 :::
@@ -24,7 +24,7 @@ $$ \frac1n \Big( \frac{1}{1 - f_n(s)} - \frac{1}{1 - s} \Big) \to \frac{\sigma^2
 ::: proof
 *Một bước.* Với $s < 1$ đặt
 $$ g(s) = \frac{1}{1 - f(s)} - \frac{1}{1 - s} = \frac{f(s) - s}{(1 - s)(1 - f(s))} . $$
-Khi $s \uparrow 1$, theo định lý hội tụ đơn điệu, $f'(s) \uparrow \mathbb{E}[\xi] = 1$ và $f''(s) \uparrow \mathbb{E}[\xi(\xi - 1)] = \sigma^2$. Đặt $f(s) = s + \frac{\sigma^2}{2} (1 - s)^2$ với $s > 1$. Khi đó $f$ có đạo hàm cấp hai liên tục trên $(0, \infty)$. Định lý Taylor tại điểm 1 (N1, @thm:taylor-lagrange) cho, với $0 < s < 1$, $f(s) = s + \frac12 f''(\theta) (1 - s)^2$ với $s < \theta < 1$. Khi đó
+Khi $s \uparrow 1$, theo định lý hội tụ đơn điệu, $f'(s) \uparrow \mathbb{E}[\xi] = 1$ và $f''(s) \uparrow \mathbb{E}[\xi(\xi - 1)] = \sigma^2$. Đặt $f(s) = s + \frac{\sigma^2}{2} (1 - s)^2$ với $s > 1$. Khi đó $f$ có đạo hàm cấp hai liên tục trên $(0, \infty)$. Định lý Taylor tại điểm 1 (@thm:taylor-lagrange) cho, với $0 < s < 1$, $f(s) = s + \frac12 f''(\theta) (1 - s)^2$ với $s < \theta < 1$. Khi đó
 $$ g(s) = \tfrac12 f''(\theta) \, \frac{1 - s}{1 - f(s)} \to \tfrac12 \sigma^2 \qquad (s \uparrow 1) , $$
 vì $\frac{1 - f(s)}{1 - s} \to f'(1) = 1$. Hàm $g$ liên tục trên $[0, 1)$ và có giới hạn hữu hạn tại 1, nên nó bị chặn.
 
@@ -35,7 +35,7 @@ Cho $\varepsilon > 0$. Vì $f_j(s) \ge f_j(0) \to q = 1$ nên có một $J$ vớ
 
 Với $s = 0$, bổ đề là một định lý của Kolmogorov.
 
-::: theorem thm:brp-kolmogorov-critical (Sự sống sót của một dòng tới hạn)
+::: theorem thm:brp-kolmogorov-critical (Sự sống sót của một dòng tới hạn) {lean="none: chứng minh dựa vào ước lượng cho các phép lặp của một phân phối tới hạn, mà Lean chưa có"}
 Cho $m = 1$ và $0 < \sigma^2 < \infty$. Khi đó
 $$ n \, \mathbb{P}(Z_n > 0) \to \frac{2}{\sigma^2} , \qquad \text{và do đó} \qquad \frac1n \, \mathbb{E}[Z_n \mid Z_n > 0] \to \frac{\sigma^2}{2} . $$
 :::
@@ -54,7 +54,7 @@ Trong ô (b), $407$ trong số 20 000 dòng mô phỏng còn sống tại $n = 1
 
 Bổ đề đúng với mọi $s$, không chỉ với $s = 0$, nên nó cho nhiều hơn trung bình. Nó cho phân phối giới hạn của kích thước.
 
-::: proposition prop:brp-yaglom (Định luật Yaglom)
+::: proposition prop:brp-yaglom (Định luật Yaglom) {lean="none: chứng minh dựa vào ước lượng cho các phép lặp của một phân phối tới hạn, mà Lean chưa có"}
 Cho $m = 1$ và $0 < \sigma^2 < \infty$. Khi đó với mỗi $x \ge 0$
 $$ \mathbb{P}\Big( \frac{Z_n}{n} > x \;\Big|\; Z_n > 0 \Big) \to e^{-2x/\sigma^2} : $$
 khi biết dòng sống sót đến thời điểm $n$, kích thước co giãn $Z_n/n$ có giới hạn là phân phối mũ với trung bình $\frac{\sigma^2}{2}$.
@@ -65,7 +65,7 @@ khi biết dòng sống sót đến thời điểm $n$, kích thước co giãn 
 $$ \mathbb{E}\big[ e^{-u Z_n/n} \,\big|\, Z_n > 0 \big] = \frac{f_n(s_n) - f_n(0)}{1 - f_n(0)} = 1 - \frac{1 - f_n(s_n)}{1 - f_n(0)} \to 1 - \frac{a}{1/u + a} = \frac{1}{1 + a u} . $$
 Đây là $\mathbb{E}[e^{-uY}]$ với một biến mũ $Y$ có trung bình $a$.
 
-Còn phải đi từ các trung bình này đến các xác suất. Cho $Y_n$ có phân phối của $Z_n/n$ khi biết $Z_n > 0$. Ta biết $\mathbb{E}[h(e^{-Y_n})] \to \mathbb{E}[h(e^{-Y})]$ với $h(y) = y^k$, $k = 0, 1, 2, \ldots$, nên điều này đúng với mọi đa thức $h$. Mỗi hàm liên tục $h$ trên $[0, 1]$ là giới hạn đều của các đa thức (N3, @thm:sw-weierstrass), nên sự hội tụ cũng đúng với nó. Với $x > 0$ và $0 < \delta < x$, lấy một hàm liên tục $h$ có giá trị trong $[0, 1]$, bằng 1 trên $[0, e^{-x}]$ và bằng $0$ trên $[e^{-(x - \delta)}, 1]$. Khi đó
+Còn phải đi từ các trung bình này đến các xác suất. Cho $Y_n$ có phân phối của $Z_n/n$ khi biết $Z_n > 0$. Ta biết $\mathbb{E}[h(e^{-Y_n})] \to \mathbb{E}[h(e^{-Y})]$ với $h(y) = y^k$, $k = 0, 1, 2, \ldots$, nên điều này đúng với mọi đa thức $h$. Mỗi hàm liên tục $h$ trên $[0, 1]$ là giới hạn đều của các đa thức (@thm:sw-weierstrass), nên sự hội tụ cũng đúng với nó. Với $x > 0$ và $0 < \delta < x$, lấy một hàm liên tục $h$ có giá trị trong $[0, 1]$, bằng 1 trên $[0, e^{-x}]$ và bằng $0$ trên $[e^{-(x - \delta)}, 1]$. Khi đó
 $$ \limsup_n \mathbb{P}(Y_n > x) \le \lim_n \mathbb{E}[h(e^{-Y_n})] = \mathbb{E}[h(e^{-Y})] \le \mathbb{P}(Y \ge x - \delta) . $$
 Tương tự, $\liminf_n \mathbb{P}(Y_n > x) \ge \mathbb{P}(Y > x + \delta)$. Cho $\delta \to 0$: phân phối của $Y$ không có nguyên tử. Với $x = 0$, cả hai vế đều bằng 1.
 :::

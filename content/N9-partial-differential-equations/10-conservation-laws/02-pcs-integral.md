@@ -10,11 +10,14 @@ $$ \iint \big( u\psi_t + f(u)\psi_x \big) \, dx \, dt + \int_{-\infty}^\infty g(
 for every $C^1$ function $\psi$ on $\mathbb{R} \times [0, \infty)$ with compact support.
 :::
 
+::: lean def:pcs-integral-solution
+:::
+
 Many books say *weak solution*. The definition ignores changes of $u$ on a set of measure $0$. An integral solution of class $C^1$ on an open set solves the equation there: for test functions $\psi$ on this set, @eq:pcs-integral gives $\iint (u_t + f(u)_x)\psi = 0$, so the continuous function $u_t + f(u)_x$ is $0$.
 
 In practice we check the equation for $t > 0$ and the data separately. For a function $w(t)$ we write $w(t) \to c$ as $t \to 0$ *for almost all $t$* if there is a set $N \subset (0, \infty)$ of measure $0$ such that $w(t) \to c$ as $t \to 0$ with $t \notin N$.
 
-::: lemma lem:pcs-start (The data)
+::: lemma lem:pcs-start (The data) {lean="none: needs a cutoff in time with integrals of the data over bounded intervals, a computation not done here"}
 Let $u$ be bounded and measurable, let $\iint (u\psi_t + f(u)\psi_x) \, dx \, dt = 0$ for all test functions $\psi$ on $\mathbb{R} \times (0, \infty)$, and let
 $$ \int_{-R}^R |u(x, t) - g(x)| \, dx \to 0 \quad \text{as } t \to 0 \text{ for almost all } t , \text{ for each } R > 0 . $$ {#eq:pcs-data}
 Then $u$ is an integral solution of @eq:pcs-law.
@@ -39,7 +42,7 @@ The jump may be $0$: we allow $u_- = u_+$. For a quantity $q$ we write $[q] = q_
 A curve $x = \sigma(t)$ in the $(x, t)$ plane, with the limits $u_-$ on the left and $u_+$ on the right. The vector $(1, -\sigma'(t))$ is normal to the curve. The disc is the support of a test function.
 :::
 
-::: theorem thm:pcs-rankine-hugoniot (The speed of a jump)
+::: theorem thm:pcs-rankine-hugoniot (The speed of a jump) {lean="none: needs the divergence theorem on the two sides of a C1 curve in the plane, which Mathlib does not have"}
 Let $f \in C^1(\mathbb{R})$ and let $u$ have a jump along the curve $x = \sigma(t)$ in $D$. Then
 $$ \iint \big( u\psi_t + f(u)\psi_x \big) \, dx \, dt = \int_I \big( \sigma'(t) \, [u] - [f(u)] \big) \, \psi(\sigma(t), t) \, dt $$ {#eq:pcs-jump-integral}
 for each test function $\psi$ on $D$. So the left side is $0$ for all these $\psi$ if and only if

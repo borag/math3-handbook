@@ -54,7 +54,7 @@ The Go function `Strassen` in `examples/A2/strassen/strassen.go` follows these s
 
 Count the operations for $n = 2^k$ and the cutoff $c = 1$. Let $T(n)$ be the number of additions, subtractions and multiplications of numbers. Step 5 makes 10 sums of blocks and step 6 makes 8, each of $(n/2)^2$ entries, so
 $$ T(1) = 1, \qquad T(n) = 7\,T(n/2) + 18 \left(\frac{n}{2}\right)^{2}. $$
-The solution is $T(n) = 7 n^{\log_2 7} - 6 n^2$. Since $\log_2 7 \approx 2.807$, this is $O(n^{2.81})$, against $2n^3 - n^2$ for the school method. The extra additions make Strassen's count the smaller one only above $n = 1024$, so a better plan is to stop at a cutoff. One step of Strassen's method with the school method below it takes $7\bigl(2(n/2)^3 - (n/2)^2\bigr) + 18(n/2)^2 = \tfrac74 n^3 + \tfrac{11}{4} n^2$ operations, fewer than $2n^3 - n^2$ as soon as $n > 15$.
+The solution is $T(n) = 7 n^{\log_2 7} - 6 n^2$. Since $\log_2 7 \approx 2.807$, this is $O(n^{2.81})$, against $2n^3 - n^2$ for the school method. The extra additions make Strassen's count the smaller one only from $n = 1024$ on, so a better plan is to stop at a cutoff. One step of Strassen's method with the school method below it takes $7\bigl(2(n/2)^3 - (n/2)^2\bigr) + 18(n/2)^2 = \tfrac74 n^3 + \tfrac{11}{4} n^2$ operations, fewer than $2n^3 - n^2$ as soon as $n > 15$.
 
 The count of operations is not the time. @fig:tp-strassen-speed shows the times of the two Go functions on one core, with the cutoff 64. Strassen's product is faster from $n = 1536$, and at $n = 2048$ it is 1.51 times faster, while the count of multiplications predicts $(8/7)^5 \approx 1.95$. Each sum of blocks in `Strassen` allocates a new matrix, and libraries that use the method do the sums in place.
 
@@ -64,13 +64,13 @@ Times of the school product `Plain` and of `Strassen` with the cutoff 64, from t
 
 ## The exponent of matrix multiplication
 
-::: definition def:tp-omega (Exponent of matrix multiplication)
+::: definition def:tp-omega (Exponent of matrix multiplication) {lean="none: the definition counts the arithmetic operations of an algorithm, and Mathlib has no model of algebraic algorithms and their cost"}
 The **exponent of matrix multiplication** over a field $F$ is the infimum $\omega$ of all $\tau$ such that two $n \times n$ matrices over $F$ can be multiplied with $O(n^{\tau})$ additions, subtractions and multiplications in $F$.
 :::
 
 The product has $n^2$ entries and each needs at least one operation, so $2 \le \omega \le 3$. Strassen's algorithm gives $\omega \le \log_2 7$. The same proof works for every bilinear algorithm.
 
-::: theorem thm:tp-rank-omega (Rank bounds the exponent)
+::: theorem thm:tp-rank-omega (Rank bounds the exponent) {lean="none: the statement uses the exponent of matrix multiplication, which needs a model of algorithms and their cost that Mathlib does not have"}
 If the tensor $\langle m, m, m \rangle$ has rank at most $r$, then $\omega \le \log_m r$.
 :::
 

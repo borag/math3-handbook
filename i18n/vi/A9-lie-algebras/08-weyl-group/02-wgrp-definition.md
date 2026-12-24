@@ -1,7 +1,7 @@
 ---
 title: "Nhóm Weyl"
 source: content/A9-lie-algebras/08-weyl-group/02-wgrp-definition.md
-source_hash: "68289829"
+source_hash: "faf83c10"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các phép phản xạ của một hệ nghiệm bất kỳ sinh ra một nhóm.
 
 ::: definition def:wgrp-weyl-group (Nhóm Weyl)
 Theo định nghĩa, **nhóm Weyl** $W = W(\Phi)$ của một hệ nghiệm $\Phi$ trong $E$ là nhóm các ánh xạ tuyến tính của $E$ được sinh bởi các phép phản xạ $s_\alpha$ với $\alpha \in \Phi$.
+:::
+
+::: lean def:wgrp-weyl-group
 :::
 
 Vì $s_\alpha^{-1} = s_\alpha$, các phần tử của $W$ là các tích $s_{\beta_1}s_{\beta_2}\cdots s_{\beta_k}$ với $\beta_1, \dots, \beta_k \in \Phi$. Tích rỗng là $e$. Với hệ nghiệm của một đại số Lie nửa đơn, $W$ được gọi là nhóm Weyl của đại số đó.
@@ -34,6 +37,9 @@ $$ ws_\alpha w^{-1}(v) = w\bigl(w^{-1}v - \langle w^{-1}v, \alpha\rangle\alpha\b
 trong đó phần 1 cho $\langle w^{-1}v, \alpha\rangle = \langle v, w\alpha\rangle$.
 :::
 
+::: lean prop:wgrp-finite
+:::
+
 Phần 3 nói rằng $w$ mang gương của $\alpha$ đến gương của $w\alpha$. Ta dùng công thức này trong gần như mọi chứng minh dưới đây.
 
 ## Các phần trực giao
@@ -46,7 +52,7 @@ Theo @prop:rsys-decomposition mọi nhóm Weyl là một tích trực tiếp c�
 
 Ta dùng các hệ nghiệm của @prop:rsys-classical. Một hoán vị có dấu của $\mathbb{R}^n$ là một ánh xạ tuyến tính với $w\varepsilon_i = c_i\varepsilon_{\sigma(i)}$, trong đó $\sigma$ là một hoán vị và mỗi $c_i$ là $1$ hoặc $-1$. Ta nói rằng $w$ có một lần đổi dấu tại $i$ nếu $c_i = -1$.
 
-::: proposition prop:wgrp-classical (Các nhóm Weyl của các kiểu cổ điển)
+::: proposition prop:wgrp-classical (Các nhóm Weyl của các kiểu cổ điển) {lean="none: Mathlib does not compute the Weyl groups of the classical types"}
 
 1. $W(A_n)$ đẳng cấu với $S_{n+1}$. Nó gồm các ánh xạ $\varepsilon_i \mapsto \varepsilon_{w(i)}$ với $w \in S_{n+1}$, thu hẹp xuống các vectơ có tổng tọa độ $0$. Cấp của nó là $(n + 1)!$.
 2. $W(B_n) = W(C_n)$ là nhóm mọi hoán vị có dấu của $\mathbb{R}^n$. Cấp của nó là $2^nn!$.

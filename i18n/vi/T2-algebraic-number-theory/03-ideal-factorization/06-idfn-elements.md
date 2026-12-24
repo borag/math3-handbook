@@ -1,7 +1,7 @@
 ---
 title: "Những gì còn đúng với các phần tử"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/06-idfn-elements.md
-source_hash: "b9959451"
+source_hash: "cfa5dd1d"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,9 +30,12 @@ Trong $\mathbb{Z}[\sqrt{-5}]$ các số $6$ và $2\alpha = 2 + 2\sqrt{-5}$ có c
 Ta gọi một miền nguyên là **miền nửa giai thừa** nếu nó có hai tính chất. Mọi phần tử khác không và không khả nghịch là một tích của các phần tử bất khả quy. Hai cách phân tích bất kỳ như vậy của cùng một phần tử có cùng số nhân tử.
 :::
 
+::: lean def:idfn-half-factorial
+:::
+
 Các phần tử khả nghịch không được đếm là nhân tử. Mọi miền phân tích duy nhất đều là nửa giai thừa. Số các nhân tử là độ dài của cách phân tích.
 
-::: theorem thm:idfn-carlitz (Nhiều nhất hai lớp)
+::: theorem thm:idfn-carlitz (Nhiều nhất hai lớp) {lean="none: định lý Carlitz cần một phép đếm đầy đủ các nhân tử bất khả quy qua nhóm lớp, mà Mathlib không có"}
 Nếu $\operatorname{Cl}(K)$ có nhiều nhất hai phần tử, thì $\mathcal{O}_K$ là một miền nửa giai thừa. Nếu nhóm lớp có cấp $2$, và nếu cách phân tích @eq:idfn-element có $a$ nguyên tố là iđêan chính và $b$ nguyên tố không phải là iđêan chính, đếm cả số mũ, thì mọi cách phân tích của $\alpha$ có độ dài $a + b/2$.
 :::
 

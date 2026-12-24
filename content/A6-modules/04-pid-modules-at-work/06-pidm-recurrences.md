@@ -47,6 +47,8 @@ The theorem holds with $\lambda_i$ in an extension field when $f$ does not split
 The recurrence $a_{n+2} = 4a_{n+1} - 4a_n$ of @ex:eig-repeated-root has $f = x^2 - 4x + 4 = (x - 2)^2$. By the theorem its solutions are $a_n = (c_0 + c_1n)2^n$. The start $a_0 = 1$, $a_1 = 4$ gives $c_0 = 1$ and $2(1 + c_1) = 4$, so $a_n = (1 + n)2^n$: $1, 4, 12, 32, 80, \dots$ The start $a_0 = 0$, $a_1 = 2$ gives $a_n = n2^n$, twice the solution $n2^{n-1}$ found there.
 :::
 
+@fig:pidm-recurrence draws both solutions after the division by $2^n$.
+
 ::: figure fig:pidm-recurrence {fig=a6-pidm-recurrence width=0.9}
 The terms of $a_{n+2} = 4a_{n+1} - 4a_n$ for $n = 0, \dots, 8$, divided by $2^n$, for the starts $(1, 4)$ and $(0, 2)$. The quotients $1 + n$ and $n$ lie on lines: in $a_n = p(n)2^n$ the polynomial $p$ has degree less than $2$, the exponent of the root $2$.
 :::
@@ -55,7 +57,7 @@ The terms of $a_{n+2} = 4a_{n+1} - 4a_n$ for $n = 0, \dots, 8$, divided by $2^n$
 
 The same argument works for functions. Let $C^\infty$ be the space of smooth functions $\mathbb{R} \to \mathbb{C}$, a $\mathbb{C}[x]$-module with $x \cdot g = g'$, the derivative, which we write $D$.
 
-::: proposition prop:pidm-exp-jordan (The solutions of $(D - \lambda)^m g = 0$)
+::: proposition prop:pidm-exp-jordan (The solutions of $(D - \lambda)^m g = 0$) {lean="none: the proof needs the Jordan normal form, which Mathlib does not have"}
 For $\lambda \in \mathbb{C}$ and $m \geq 1$,
 $$ \{ g \in C^\infty : (D - \lambda)^m g = 0 \} = \{ p(t)e^{\lambda t} : p \in \mathbb{C}[t], \ \deg p < m \} . $$
 So for monic $f = \prod (x - \lambda_i)^{m_i}$ with distinct $\lambda_i$, the solutions of $f(D)g = 0$ have the basis $t^je^{\lambda_it}$, $0 \leq j < m_i$, and form a space of dimension $\deg f$.

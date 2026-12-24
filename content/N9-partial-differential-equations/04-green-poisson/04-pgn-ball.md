@@ -33,6 +33,9 @@ The **Poisson kernel for the ball** $B(0, r)$ is
 $$ K(x, y) = \frac{r^2 - |x|^2}{n\omega_n r \, |x - y|^n} , \qquad |x| < r , \ |y| = r . $$ {#eq:pgn-kernel}
 :::
 
+::: lean def:pgn-poisson-ball
+:::
+
 For $n = 2$ and $r = 1$ this is $\frac{1}{2\pi} \, \frac{1 - |x|^2}{|x - y|^2}$, the [[poisson-kernel]] of the disc. For $x = 0$ the kernel is $\frac{1}{n\omega_n r^{n-1}}$, and then the integral is the mean over the sphere. When $x$ comes close to the sphere, the kernel gathers its mass near the point $\frac{r}{|x|} x$ (@fig:pgn-kernel).
 
 ::: figure fig:pgn-kernel {fig=n9-pgn-kernel width=0.8}
@@ -41,7 +44,7 @@ The Poisson kernel of the unit ball in $\mathbb{R}^3$, times the area $4\pi$, ag
 
 ## Existence for continuous data
 
-::: theorem thm:pgn-poisson-ball (Poisson's formula for the ball)
+::: theorem thm:pgn-poisson-ball (Poisson's formula for the ball) {lean="none: Mathlib has no Poisson formula for a ball in R^n and no surface integrals on a sphere with the normal derivative"}
 Let $g$ be continuous on the sphere $\partial B(0, r)$ in $\mathbb{R}^n$, $n \ge 2$. Let
 $$ u(x) = \int_{\partial B(0, r)} K(x, y) \, g(y) \, dS(y) \ \ (|x| < r) , \qquad u(x) = g(x) \ \ (|x| = r) . $$ {#eq:pgn-poisson-ball}
 Then $u$ is harmonic on $B(0, r)$ and continuous on $\bar B(0, r)$.
@@ -63,7 +66,7 @@ In the last integral $|x - y| \ge \frac{\delta}{2}$. So it is at most $\frac{r^2
 
 The proof uses no subharmonic function. This matters, since the harmonic lift of @prop:plp-lift needs a solution of the Dirichlet problem in a ball. So the lift exists for each ball $\bar B \subset U$.
 
-::: theorem thm:pgn-dirichlet-ball (The Dirichlet problem in a ball)
+::: theorem thm:pgn-dirichlet-ball (The Dirichlet problem in a ball) {lean="none: Mathlib has no Poisson integral for a ball in R^n and no boundary limits of it"}
 Let $B = B(a, r)$ be a ball in $\mathbb{R}^n$, $n \ge 2$, and let $g$ be continuous on $\partial B$.
 
 1. There is exactly one function $u$ that is continuous on $\bar B$, harmonic on $B$, and equal to $g$ on $\partial B$. It is

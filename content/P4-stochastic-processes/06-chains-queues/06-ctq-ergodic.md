@@ -6,7 +6,7 @@ P3 saw the stationary law of the M/M/1 queue as fractions of time in a long simu
 
 For a set $A$ of pairs $(x, y)$ with $x \ne y$ let $N_T(A)$ be the number of jumps up to $T$ that go from some $x$ to some $y$ with $(x, y) \in A$. Let $d_{TV}$ be the [[total-variation-distance|total variation distance]].
 
-::: theorem thm:ctq-ergodic (Ergodic theorem in continuous time)
+::: theorem thm:ctq-ergodic (Ergodic theorem in continuous time) {lean="none: the proof rests on the ergodic theorem for Markov chains, which is not in Lean yet"}
 Let $Q$ be irreducible, and let the chain be positive recurrent with the stationary law $\pi$. Then for each initial law $\mu$ the following hold.
 
 1. If $\sum_x \pi(x) |f(x)| < \infty$, then $\frac1T \int_0^T f(X_s) \, ds \to \sum_x \pi(x) f(x)$ almost surely as $T \to \infty$. In particular the fraction of time in $x$ tends to $\pi(x)$.
@@ -15,7 +15,7 @@ Let $Q$ be irreducible, and let the chain be positive recurrent with the station
 :::
 
 ::: proof
-Fix a state $z$, and let $H^0 < H^1 < H^2 < \cdots$ be the successive times at which the chain enters $z$, with $H^0 = 0$ if $X_0 = z$. The jump chain is irreducible and recurrent, so it reaches $z$ almost surely (@prop:cmc-recurrent-closed), and the chain does not explode. So all $H^k$ are finite. By the restart at jump times, the pieces of the path between $H^{k-1}$ and $H^k$, for $k \ge 1$, are i.i.d. with the law of the path from $z$ up to $H_z$. The first piece up to $H^0$ is finite, and it changes no limit below. The strong law for i.i.d. variables with a finite mean (P3, @prop:slaw-iid-truncation) gives $H^k / k \to m_z$.
+Fix a state $z$, and let $H^0 < H^1 < H^2 < \cdots$ be the successive times at which the chain enters $z$, with $H^0 = 0$ if $X_0 = z$. The jump chain is irreducible and recurrent, so it reaches $z$ almost surely (@prop:cmc-recurrent-closed), and the chain does not explode. So all $H^k$ are finite. By the restart at jump times, the pieces of the path between $H^{k-1}$ and $H^k$, for $k \ge 1$, are i.i.d. with the law of the path from $z$ up to $H_z$. The first piece up to $H^0$ is finite, and it changes no limit below. The strong law for i.i.d. variables with a finite mean (@prop:slaw-iid-truncation) gives $H^k / k \to m_z$.
 
 (1) It is enough to take $f \ge 0$. The integral of $f(X_s)$ over one piece has the mean $\sum_x \lambda_z(x) f(x) = m_z \sum_x \pi(x) f(x)$, by @eq:ctq-occupation and $\lambda_z = m_z \pi$. By the strong law, the integral up to $H^k$ divided by $k$ tends to this mean. For $H^k \le T < H^{k+1}$ the integral up to $T$ lies between the integrals up to $H^k$ and up to $H^{k+1}$, and $H^{k+1}/H^k \to 1$. So the limit of the ratio is $m_z \sum_x \pi(x) f(x) / m_z$.
 

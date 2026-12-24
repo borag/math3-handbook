@@ -4,7 +4,7 @@ title: Marking and Campbell's theorem
 
 An earthquake has a time and a magnitude, and a claim to an insurer has a time and a size. Attach to each point $X_i$ a random mark $Y_i$ in a second Polish space $M$. The law of the mark may depend on the place of the point, through a probability kernel $K$ from $S$ to $M$ (@def:cexp-kernel).
 
-::: theorem thm:ppp-marking (Marking theorem)
+::: theorem thm:ppp-marking (Marking theorem) {lean="none: the marking theorem needs the Laplace functional of a Poisson process, which is not in Lean yet"}
 Let $N$ be a Poisson point process on $S$ with the points $X_i$ and the intensity $\Lambda$. Suppose that, given $\kappa, X_1, X_2, \ldots$, the marks $Y_1, Y_2, \ldots$ are conditionally independent and $Y_i$ has the law $K(X_i, \cdot)$. Then the pairs $(X_i, Y_i)$ form a Poisson point process on $S \times M$ with the intensity $\hat\Lambda$ given by
 $$ \hat\Lambda(A \times B) = \int_A K(x, B) \, \Lambda(dx) . $$ {#eq:ppp-marked-intensity}
 If $K(x, \cdot) = \nu$ for each $x$, then $\hat\Lambda = \Lambda \otimes \nu$.
@@ -16,7 +16,7 @@ For a Borel set $C \subseteq S \times M$ let $\hat\Lambda(C) = \int K(x, \{y : (
 Let $\hat N$ be the point process of the pairs, and put $e^{-F(x)} = \int e^{-g(x, y)} \, K(x, dy) \in [0, 1]$, with $F(x) = \infty$ when the integral is $0$. Given the points, the marks are independent, so
 $$ \mathbb{E}\Big[\exp\Big(-\int g \, d\hat N\Big) \Bigm| \kappa, X_1, X_2, \ldots\Big] = \prod_{i=1}^{\kappa} e^{-F(X_i)} = \exp\Big(-\int F \, dN\Big) . $$
 For $\kappa = \infty$ use the finite products and dominated convergence. By @eq:ppp-laplace,
-$$ L_{\hat N}(g) = \exp\Big(-\int (1 - e^{-F(x)}) \, \Lambda(dx)\Big) = \exp\Big(-\int \int (1 - e^{-g(x, y)}) \, K(x, dy) \, \Lambda(dx)\Big) = \exp\Big(-\int (1 - e^{-g}) \, d\hat\Lambda\Big) . $$
+$$ \begin{aligned} L_{\hat N}(g) &= \exp\Big(-\int (1 - e^{-F(x)}) \, \Lambda(dx)\Big) \\ &= \exp\Big(-\int \int (1 - e^{-g(x, y)}) \, K(x, dy) \, \Lambda(dx)\Big) \\ &= \exp\Big(-\int (1 - e^{-g}) \, d\hat\Lambda\Big) . \end{aligned} $$
 By @prop:ppp-laplace, $\hat N$ is a Poisson point process with the intensity $\hat\Lambda$.
 :::
 
@@ -59,6 +59,9 @@ Part 4 is @prop:ppp-laplace.
 *Part 3, convergence.* Let $W = \sum_i \lvert f(X_i) \rvert \in [0, \infty]$. As $\theta \downarrow 0$ we have $e^{-\theta W} \to \mathbf{1}\{W < \infty\}$, so by @eq:ppp-laplace and dominated convergence $\mathbb{P}(W < \infty) = \lim_{\theta \downarrow 0} \exp(-\int (1 - e^{-\theta \lvert f \rvert}) \, d\Lambda)$. For $0 < \theta \le 1$ and $a \ge 0$ we have $1 - e^{-\theta a} \le \min(a, 1)$. If $\int \min(\lvert f \rvert, 1) \, d\Lambda < \infty$, dominated convergence gives the limit $e^0 = 1$. On the other hand $1 - e^{-\theta a} \ge (1 - e^{-\theta}) \min(a, 1)$: for $a \ge 1$ this is clear, and for $a \le 1$ the left side is concave in $a$, with equality at $a = 0$ and $a = 1$. So if $\int \min(\lvert f \rvert, 1) \, d\Lambda = \infty$, the right side is $0$ for each $\theta$.
 
 *Part 3, the characteristic function.* Let $f = \sum_j a_j \mathbf{1}_{A_j}$ be simple with disjoint $A_j$ of finite mass. By @prop:chf-table and independence, the left side of @eq:ppp-campbell-chf is $\prod_j \exp(\Lambda(A_j)(e^{i \theta a_j} - 1))$, which is the right side. For a general $f$ take simple $f_n \to f$ with $\lvert f_n \rvert \le \lvert f \rvert$. The sets where $f_n$ takes a nonzero value have finite mass, since $\int \min(\lvert f_n \rvert, 1) \, d\Lambda < \infty$. On the event $W < \infty$, $\sum_i f_n(X_i) \to \sum_i f(X_i)$ by dominated convergence for sums. So the left sides converge. On the right, $\lvert e^{i \theta f_n} - 1 \rvert \le \min(2, \lvert \theta f_n \rvert) \le (2 + \lvert \theta \rvert) \min(\lvert f \rvert, 1)$, and dominated convergence applies again.
+:::
+
+::: lean thm:ppp-campbell
 :::
 
 ::: example ex:ppp-shot-noise (Shot noise)

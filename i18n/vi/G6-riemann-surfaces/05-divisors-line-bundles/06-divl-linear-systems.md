@@ -1,7 +1,7 @@
 ---
 title: "Hệ tuyến tính và ánh xạ vào không gian xạ ảnh"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/06-divl-linear-systems.md
-source_hash: "ef6920aa"
+source_hash: "ba3cd0dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ |D| = \{ E \in \operatorname{Div}(X) : E \geq 0 , \ E \sim D \} . $$ {#eq:div
 Một điểm $p \in X$ là một **điểm cơ sở của hệ tuyến tính** $|D|$ nếu $E \geq p$ với mọi $E \in |D|$. Ta nói hệ không có điểm cơ sở nếu nó khác rỗng và không có điểm cơ sở nào.
 :::
 
+::: lean def:divl-linear-system
+:::
+
 Nếu $f \in L(D)$ khác $0$ thì $\operatorname{div} f + D$ là ước hữu hiệu và tương đương với $D$, và mỗi phần tử của $|D|$ đều có dạng này. Theo @thm:divl-principal-degree, hai hàm cho cùng một ước khi và chỉ khi chúng sai khác nhau một thừa số hằng. Vậy
 $$ (L(D) \setminus \{ 0 \})/(\mathbb{C} \setminus \{ 0 \}) \to |D| , \qquad f \mapsto \operatorname{div} f + D , $$ {#eq:divl-projective-system}
 là một song ánh. Nó biến $|D|$ thành một không gian xạ ảnh có số chiều $l(D) - 1$, và $|D|$ rỗng nếu $l(D) = 0$. Một không gian con xạ ảnh của một $|D|$ nào đó là một **hệ tuyến tính các ước**. Ta chỉ dùng các hệ đầy đủ.
@@ -28,7 +31,7 @@ Chẳng hạn, trên $y^2 = x^5 - 1$ ta có $L(3 \infty) = L(2 \infty)$ theo @eq
 
 Không gian $\mathbb{P}^n$ là tập các đường thẳng qua $0$ trong $\mathbb{C}^{n + 1}$, với các tọa độ thuần nhất $(X_0 : \dots : X_n)$. Đó chính là $\mathbb{C}P^n$ của G5. Một ánh xạ $\varphi \colon X \to \mathbb{P}^n$ là chỉnh hình nếu gần mỗi điểm nó có dạng $(F_0 : \dots : F_n)$ với các hàm chỉnh hình $F_j$ không có không điểm chung. Nó là một phép dìm tại $p$ nếu, với một chỉ số $k$ có $F_k(p) \neq 0$, một trong các thương $F_j/F_k$ có đạo hàm khác không tại $p$ trong một bản đồ. Một ánh xạ chỉnh hình là đơn ánh và là phép dìm tại mọi điểm được gọi là một phép nhúng.
 
-::: theorem thm:divl-linear-system-map (Ánh xạ của một hệ tuyến tính)
+::: theorem thm:divl-linear-system-map (Ánh xạ của một hệ tuyến tính) {lean="none: Mathlib không có cấu trúc đa tạp phức trên không gian xạ ảnh"}
 Cho $D$ là một ước trên mặt Riemann compact $X$ với $l(D) = n + 1 \geq 1$, và cho $f_0, \dots, f_n$ là một cơ sở của $L(D)$.
 
 1. Có đúng một ánh xạ chỉnh hình $\varphi_D \colon X \to \mathbb{P}^n$ với $\varphi_D(p) = (f_0(p) : \dots : f_n(p))$ tại mỗi điểm $p$ không là cực điểm của một $f_j$ nào và không là không điểm chung của các $f_j$.
@@ -47,10 +50,10 @@ Nếu $p$ là một điểm cơ sở của $|D|$ thì $L(D - p) = L(D)$ và $\va
 
 ## Các ví dụ
 
-::: example ex:divl-rational-normal-curve (Các đường cong chuẩn tắc hữu tỉ)
+::: example ex:divl-rational-normal-curve (Các đường cong hữu tỉ chuẩn tắc)
 Trên $\mathbb{P}^1$, cơ sở $1, z, \dots, z^n$ của $L(n \infty)$ với $n \geq 1$ cho
 $$ \varphi(z) = (1 : z : z^2 : \dots : z^n) , \qquad \varphi(\infty) = (0 : \dots : 0 : 1) , $$ {#eq:divl-rational-normal-curve}
-vì gần $\infty$ ánh xạ có dạng $(w^n : \dots : w : 1)$ với $w = 1/z$. Thương của hai tọa độ đầu là $z$, và thương của hai tọa độ cuối tại $\infty$ là $w$. Vậy $\varphi$ là một phép nhúng. Ảnh là *đường cong chuẩn tắc hữu tỉ* bậc $n$: một siêu phẳng cắt nó tại $n$ không điểm của một đa thức bậc không quá $n$, trong đó các không điểm bị thiếu nằm tại $\infty$. Với $n = 2$, đó là đường cônic $X_0 X_2 = X_1^2$, và với $n = 3$, đó là *đường bậc ba xoắn* trong $\mathbb{P}^3$ (@fig:divl-twisted-cubic).
+vì gần $\infty$ ánh xạ có dạng $(w^n : \dots : w : 1)$ với $w = 1/z$. Thương của hai tọa độ đầu là $z$, và thương của hai tọa độ cuối tại $\infty$ là $w$. Vậy $\varphi$ là một phép nhúng. Ảnh là *đường cong hữu tỉ chuẩn tắc* bậc $n$: một siêu phẳng cắt nó tại $n$ không điểm của một đa thức bậc không quá $n$, trong đó các không điểm bị thiếu nằm tại $\infty$. Với $n = 2$, đó là đường cônic $X_0 X_2 = X_1^2$, và với $n = 3$, đó là *đường bậc ba xoắn* trong $\mathbb{P}^3$ (@fig:divl-twisted-cubic).
 :::
 
 ::: figure fig:divl-twisted-cubic {fig=g6-divl-twisted-cubic width=0.62}
@@ -83,10 +86,13 @@ $$ \varphi(z) = \Big( \frac{\wp}{\wp'} : 1 : \frac{1}{\wp'} \Big) , \qquad \frac
 *Tính trơn.* Đặt $F = Y^2 Z - 4 X^3 + g_2 X Z^2 + g_3 Z^3$. Tại $(0 : 1 : 0)$ ta có $F_Z = Y^2 = 1$. Tại một điểm có $Z = 1$ và $F_X = F_Y = 0$, ta sẽ có $y = 0$ và $12 x^2 = g_2$, nên $x$ sẽ là một nghiệm bội của $4x^3 - g_2 x - g_3$. Đa thức này có các nghiệm phân biệt theo @prop:ell-distinct-roots. Vậy $E$ trơn. Là ảnh của $X$, nó liên thông, nên nó là một mặt Riemann compact theo @thm:rsurf-projective-curve. Trên $E$, gần mỗi điểm có một thương các tọa độ là một bản đồ. Vậy $\varphi \colon X \to E$ chỉnh hình, và một ánh xạ chỉnh hình song ánh có ánh xạ ngược chỉnh hình theo @thm:rsurf-local-normal-form.
 :::
 
+::: lean prop:divl-torus-cubic
+:::
+
 Ở đây các siêu phẳng là các đường thẳng. Theo phần 3 của @thm:divl-linear-system-map, đường thẳng $\alpha X + \beta Y + \gamma Z = 0$ cắt $E$ tại ba điểm của một ước hữu hiệu $[a] + [b] + [c] \sim 3 [0]$, các điểm có thể lặp lại. Theo @prop:divl-torus-classes, điều này nghĩa là $a + b + c = 0$. Vậy ba điểm của $E$ nằm trên một đường thẳng khi và chỉ khi tổng của chúng trên xuyến bằng $0$ (@fig:divl-cubic). Đây là phép dựng bằng dây cung cho luật nhóm trong N5, giờ được đọc ra từ một hệ tuyến tính. Một đường thẳng qua $(0 : 1 : 0)$ khác $Z = 0$ là đường thẳng đứng, và đó là trường hợp $c = 0$, $b = -a$. Đường thẳng $Z = 0$ là trường hợp $a = b = c = 0$.
 
 ::: figure fig:divl-cubic {fig=g6-divl-cubic width=0.62}
-Các điểm thực của đường bậc ba $y^2 = 4x^3 - 4x$ trong bản đồ $Z = 1$. Đường liền cắt nó tại ảnh của ba điểm $a$, $b$, $c$ của xuyến với $a + b + c = 0$. Đường thẳng đứng nét đứt cắt nó tại ảnh của $c$ và $-c$, và tại điểm $(0 : 1 : 0)$ ở vô cùng, là ảnh của $0$.
+Các điểm thực của đường bậc ba $y^2 = 4x^3 - 4x$ trong bản đồ $Z = 1$. Đường liền cắt nó tại ảnh của ba điểm $a$, $b$, $c$ của xuyến với $a + b + c = 0$. Đường thẳng đứng nét đứt cắt nó tại ảnh của $c$ và $-c$, và tại điểm $(0 : 1 : 0)$ ở vô cực, là ảnh của $0$.
 :::
 
 ::: check chk:divl-linear-systems

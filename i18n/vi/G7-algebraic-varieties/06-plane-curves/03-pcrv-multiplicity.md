@@ -1,7 +1,7 @@
 ---
 title: "Bội và tiếp tuyến"
 source: content/G7-algebraic-varieties/06-plane-curves/03-pcrv-multiplicity.md
-source_hash: "749745a0"
+source_hash: "d0445c7c"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,12 +21,18 @@ trong đó $f_j$ là $0$ hoặc là một dạng bậc $j$. Số $m_p(f) = m$ l�
 Cho $F$ là một dạng khác không trong $k[x, y, z]$ và $p \in \mathbb{P}^2$. Khi đó $m_p(F)$ và các tiếp tuyến của $F$ tại $p$ là bội và các tiếp tuyến của một khử thuần nhất hóa của $F$ trong một phần afin chứa $p$.
 :::
 
+::: lean def:pcrv-multiplicity
+:::
+
 Phân tích của $f_m$ tồn tại vì $k$ đóng đại số (@prop:pvar-line-hypersurface). Định nghĩa có nghĩa với mọi $f$ khác không, kể cả khi có nhân tử bội. Ta có $m_p(f) = 0$ khi và chỉ khi $f(p) \ne 0$. Phần thứ hai cần một chứng minh, vì $p$ nằm trong nhiều hơn một phần afin (@prop:pcrv-invariant).
 
 Một điểm có $m_p(F) = 1$, $2$, $3$ được gọi là một điểm *đơn*, một điểm *kép*, một điểm *bội ba*. Một điểm đơn có một tiếp tuyến.
 
 ::: definition def:pcrv-ordinary (Điểm bội thường)
 Cho $m \ge 2$. Một điểm $p$ với $m_p(F) = m$ là một **điểm bội thường** của $F$ nếu $F$ có $m$ tiếp tuyến khác nhau tại $p$. Một điểm kép thường còn được gọi là một *điểm nút*.
+:::
+
+::: lean def:pcrv-ordinary
 :::
 
 ::: example ex:pcrv-lemniscate (Đường lemniscate)
@@ -47,7 +53,7 @@ Gốc tọa độ là một điểm bội ba thường với các tiếp tuyến
 
 ## Tính độc lập với tọa độ
 
-::: proposition prop:pcrv-invariant (Bội và tọa độ)
+::: proposition prop:pcrv-invariant (Bội và tọa độ) {lean="none: the Lean files state the multiplicity in one affine piece, but the independence of the piece and of the coordinates needs the multiplicity under linear changes of variables, which Mathlib does not have"}
 Cho $F \in S$ là một dạng khác không và $p \in \mathbb{P}^2$.
 
 1. Số $m_p(F)$ và các tiếp tuyến tại $p$ cùng với bội của chúng không phụ thuộc vào phần afin được dùng để tính chúng.
@@ -71,7 +77,7 @@ Với phần thứ hai, $w \mapsto F(Aa + Aw)$ là hàm của $F$ tại $T(p) = 
 
 Vành địa phương cho một chứng minh thứ hai rằng bội không phụ thuộc vào tọa độ.
 
-::: proposition prop:pcrv-local-ring (Bội của vành địa phương)
+::: proposition prop:pcrv-local-ring (Bội của vành địa phương) {lean="none: Mathlib has no Hilbert-Samuel multiplicity of a local ring, so the multiplicity e(A) has no statement there"}
 Cho $f \in k[x, y]$ khác không với $f(p) = 0$. Khi đó $m_p(f)$ là bội $e(A)$ của vành địa phương $A = \mathcal{O}_{\mathbb{A}^2, p}/(f)$. Nếu $f$ không có nhân tử bội thì $A$ là vành địa phương của đa tạp $V(f)$ tại $p$.
 :::
 
@@ -81,7 +87,7 @@ Dời $p$ về gốc tọa độ. Theo @prop:mrat-local-ring $\mathcal{O}_{\math
 
 Theo @lem:hsam-lowest-form vành phân bậc liên kết của $A$ là $k[x, y]/(f_m)$. Vậy vành địa phương cũng biết các tiếp tuyến.
 
-::: proposition prop:pcrv-simple (Điểm đơn và điểm trơn)
+::: proposition prop:pcrv-simple (Điểm đơn và điểm trơn) {lean="none: Mathlib has no local ring of a plane curve at a point and no components through a point, so the equivalence of the three conditions has no statement there"}
 Cho $F$ là một đường cong bậc $d$ và $p \in V(F)$. Các điều sau tương đương.
 
 1. $m_p(F) = 1$.

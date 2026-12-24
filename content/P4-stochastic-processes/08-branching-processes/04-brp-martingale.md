@@ -2,9 +2,9 @@
 title: The martingale limit
 ---
 
-A supercritical line that survives tends to infinity. Is its size at time $n$ of the order $m^n$? Let $1 < m < \infty$. By P3, @prop:mconv-branching, the ratios $W_n = Z_n / m^n$ are a nonnegative martingale, so they converge almost surely to a limit $W$ with $\mathbb{E}[W] \le 1$. If the limit is positive, the size is $Z_n \approx W m^n$. A random factor from the first generations is left, and all later growth is regular.
+A supercritical line that survives tends to infinity. Is its size at time $n$ of the order $m^n$? Let $1 < m < \infty$. By @prop:mconv-branching, the ratios $W_n = Z_n / m^n$ are a nonnegative martingale, so they converge almost surely to a limit $W$ with $\mathbb{E}[W] \le 1$. If the limit is positive, the size is $Z_n \approx W m^n$. A random factor from the first generations is left, and all later growth is regular.
 
-@fig:brp-martingale shows this for Lotka's law. If $\sigma^2 < \infty$, then $\mathbb{E}[W] = 1$ and $\operatorname{Var}(W) = \sigma^2/(m(m - 1))$ (P3, @exr:mconv-branching-l2). For Lotka's law the variance is $15.3$. A line survives with probability $0.1203$, so given survival the mean of $W$ is $1/0.1203 = 8.31$. A surviving name is on average eight times larger than $m^n$.
+@fig:brp-martingale shows this for Lotka's law. If $\sigma^2 < \infty$, then $\mathbb{E}[W] = 1$ and $\operatorname{Var}(W) = \sigma^2/(m(m - 1))$ (@exr:mconv-branching-l2). For Lotka's law the variance is $15.3$. A line survives with probability $0.1203$, so given survival the mean of $W$ is $1/0.1203 = 8.31$. A surviving name is on average eight times larger than $m^n$.
 
 ::: figure fig:brp-martingale {fig=p4-brp-martingale width=1.0}
 The ratios $W_n = Z_n / m^n$ for 60 simulated lines with Lotka's law. The lines that are alive after 60 generations are in colour, and the others in grey. The coloured paths move strongly at first. After generation 40 each of them is nearly level, at its own height.
@@ -24,7 +24,7 @@ The last fraction belongs to the exponential law with the mean $\frac1a$. These 
 
 But for other laws the limit can be $0$ on survival. Then $m^n$ is the wrong measure of the size. The theorem of this section says exactly when. Its condition is a little stronger than a finite mean.
 
-::: theorem thm:brp-kesten-stigum (Kesten-Stigum theorem)
+::: theorem thm:brp-kesten-stigum (Kesten-Stigum theorem) {lean="none: the Kesten-Stigum theorem is not in Mathlib and needs the spine method"}
 Let $1 < m < \infty$, and let $\log^+ x = \max(\log x, 0)$ with $\log^+ 0 = 0$.
 
 1. If $\mathbb{E}[\xi \log^+ \xi] < \infty$, then $\mathbb{E}[W] = 1$, and almost surely $W > 0$ if the line survives.
@@ -36,6 +36,9 @@ The **Kesten-Stigum theorem** is from 1966 [@kestenstigum1966]. We follow the pr
 ::: definition def:brp-size-biased (Size-biased law)
 Let $0 < m < \infty$. The **size-biased law** of the offspring distribution $(p_k)$ is
 $$ \hat p_k = \frac{k p_k}{m} , \qquad k = 1, 2, \ldots $$
+:::
+
+::: lean def:brp-size-biased
 :::
 
 For Lotka's law $\hat p_1 = 0.184$ and $\hat p_2 = 0.222$. The mean of the size-biased law is $\mathbb{E}[\xi^2]/m = 3.37$. So if you pick a son at random from all sons, his father has on average $3.37$ sons, and not $1.15$.
@@ -54,7 +57,7 @@ Since $\hat p_0 = 0$, the spine never ends. Let $\mathbb{Q}$ be the law of the s
 A tree with a spine, up to generation 4. The spine $v_0, v_1, \ldots, v_4$ is in colour. The individuals $v_0, \ldots, v_3$ have $\hat p$-many children, and the grey subtrees that hang from the spine are ordinary branching trees.
 :::
 
-::: lemma lem:brp-spine (Change of law)
+::: lemma lem:brp-spine (Change of law) {lean="none: the proof needs the Galton-Watson tree and a change of measure on it, which Mathlib does not have"}
 For each $n$, $\mathbb{Q}(A) = \mathbb{E}[W_n ; A]$ for $A \in \mathcal{F}_n$. Moreover
 $$ \mathbb{E}[W] = \mathbb{Q}\big( \liminf_n W_n < \infty \big) . $$
 :::
@@ -66,7 +69,7 @@ since $\hat p_k / k = p_k / m$. There are $Z_n(t)$ choices of $v_n$, so $\mathbb
 
 *Convergence under $\mathbb{Q}$.* By the first part, $W_n > 0$ almost surely under $\mathbb{Q}$. For $A \in \mathcal{F}_n$,
 $$ \mathbb{E}_{\mathbb{Q}}[1/W_{n+1} ; A] = \mathbb{P}(A \cap \{Z_{n+1} > 0\}) \le \mathbb{P}(A \cap \{Z_n > 0\}) = \mathbb{E}_{\mathbb{Q}}[1/W_n ; A] . $$
-So $1/W_n$ is a nonnegative supermartingale under $\mathbb{Q}$, and it converges (P3, @prop:mconv-supermartingale). Hence $W_n$ converges in $(0, \infty]$, and $\liminf_n W_n < \infty$ is the same as $\sup_n W_n < \infty$, up to a null set of $\mathbb{Q}$.
+So $1/W_n$ is a nonnegative supermartingale under $\mathbb{Q}$, and it converges (@prop:mconv-supermartingale). Hence $W_n$ converges in $(0, \infty]$, and $\liminf_n W_n < \infty$ is the same as $\sup_n W_n < \infty$, up to a null set of $\mathbb{Q}$.
 
 *The mean.* Let $K > 0$ and $B_n = \{W_j \le K \text{ for } j \le n\} \in \mathcal{F}_n$. Then $\mathbb{E}[W_n ; B_n] = \mathbb{Q}(B_n)$. The variables $W_n \mathbf{1}_{B_n}$ are bounded by $K$. Under $\mathbb{P}$ they converge to $W \mathbf{1}_{B}$ with $B = \{\sup_j W_j \le K\}$. So $\mathbb{E}[W ; \sup_j W_j \le K] = \mathbb{Q}(\sup_j W_j \le K)$. Let $K \to \infty$. Under $\mathbb{P}$ the supremum is finite almost surely, and the left side tends to $\mathbb{E}[W]$.
 :::
@@ -78,7 +81,7 @@ So the question "is $W = 0$ under $\mathbb{P}$?" becomes "is $W_n$ unbounded und
 ::: proof (Proof of @thm:brp-kesten-stigum)
 Let $X_j$ be the number of children of $v_{j-1}$. Under $\mathbb{Q}$ the $X_1, X_2, \ldots$ are i.i.d. with the law $\hat p$, and
 $$ \mathbb{E}_{\mathbb{Q}}[\log X_1] = \sum_{k \ge 1} \frac{k p_k}{m} \log k = \frac1m \, \mathbb{E}[\xi \log^+ \xi] . $$
-For $c > 0$ the tail formula (P1, @prop:tail-formula), applied to the integer part of $(\log X_1)/c$, shows that $\sum_n \mathbb{Q}(\log X_n > cn)$ is finite if this mean is finite, and infinite if not. By the two lemmas of Borel and Cantelli, $\log X_n > cn$ then happens for finitely many $n$ only, or for infinitely many, almost surely.
+For $c > 0$ the tail formula (@prop:tail-formula), applied to the integer part of $(\log X_1)/c$, shows that $\sum_n \mathbb{Q}(\log X_n > cn)$ is finite if this mean is finite, and infinite if not. By the two lemmas of Borel and Cantelli, $\log X_n > cn$ then happens for finitely many $n$ only, or for infinitely many, almost surely.
 
 *Part 2.* The mean is infinite. Generation $n$ contains all children of $v_{n-1}$, so $W_n \ge X_n / m^n$. For each $c$ there are infinitely many $n$ with $X_n > e^{cn}$, and with $c > \log m$ this gives $\sup_n W_n = \infty$ almost surely under $\mathbb{Q}$. The lemma gives $\mathbb{E}[W] = 0$.
 

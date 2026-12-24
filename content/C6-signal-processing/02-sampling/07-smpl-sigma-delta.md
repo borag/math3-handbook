@@ -13,6 +13,9 @@ Let $x$ be a real signal with $|x[n]| \le 1$. **Sigma-delta modulation** produce
 $$ q[n] = \begin{cases} 1 & \text{if } u[n-1] + x[n] \ge 0 , \\ -1 & \text{if } u[n-1] + x[n] < 0 , \end{cases} \qquad u[n] = u[n-1] + x[n] - q[n] . $$ {#eq:smpl-sigma-delta}
 :::
 
+::: lean def:smpl-sigma-delta
+:::
+
 ::: example ex:smpl-sigma-delta-constant (The constant 0.4)
 Let $x[n] = 0.4$ for all $n$, with the state $u[0] = 0$. The first ten steps are
 
@@ -33,13 +36,16 @@ Let $|x[n]| \le 1$ for all integers $n$, and let $|u[0]| \le 1$.
 2. There are bits $q[n]$ and states $u[n]$ for all $n \le 0$ too, with $|u[n]| \le 1$ and $u[n] = u[n-1] + x[n] - q[n]$.
 :::
 
+::: lean lem:smpl-sigma-delta-state
+:::
+
 If $0 \le u[n-1] + x[n] \le 2$, we subtract $1$, and if $-2 \le u[n-1] + x[n] < 0$, we add $1$. Both land in $[-1, 1]$. For part 2 we run the rule backward in time. @exr:smpl-sigma-delta-state asks for the proof.
 
 ## Filtering the bits
 
 Add the differences $x[n] - q[n] = u[n] - u[n-1]$ over a block of $L$ samples. The states cancel in pairs, and the sum has a size of at most $2$. So the mean of the bits differs from the mean of the signal by at most $\frac2L$. A lowpass filter is a smooth mean and does the same. The next theorem uses a kernel as in @prop:smpl-fast-kernel.
 
-::: theorem thm:smpl-sigma-delta (Error of the filtered bits)
+::: theorem thm:smpl-sigma-delta (Error of the filtered bits) {lean="none: the error bound for the filtered bits needs the sampling formula with a smooth kernel and a summation by parts against the bounded state, which has no short proof from Mathlib"}
 Let $g_1$ be a continuously differentiable function on $\mathbb{R}$ such that $g_1$ and $g_1'$ are integrable, $\hat g_1(\xi) = 1$ for $|\xi| \le \frac12$ and $\hat g_1(\xi) = 0$ for $|\xi| \ge \frac32$. Let $f$ be real, continuous and band-limited to $[-\frac W2, \frac W2]$, and let $F = \lambda W$ with $\lambda \ge 2$. Let the samples $x[n] = f(\frac nF)$ satisfy $|x[n]| \le 1$, with bits $q[n]$ and states $u[n]$ for all $n \in \mathbb{Z}$ as in @lem:smpl-sigma-delta-state. Then for every real $t$
 $$ \Big| f(t) - \frac1\lambda \sum_n q[n]\, g_1\Big( Wt - \frac n\lambda \Big) \Big| \le \frac C\lambda \quad \text{with } C = \int_{-\infty}^{\infty} |g_1'(s)| \, ds . $$ {#eq:smpl-sigma-delta-error}
 :::

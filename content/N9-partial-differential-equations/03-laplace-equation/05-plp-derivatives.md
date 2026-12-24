@@ -6,7 +6,7 @@ title: Derivatives
 
 A harmonic function is a mean of its values. If we move the ball a little, the mean changes only a little. This bounds the derivatives by the size of the function.
 
-::: proposition prop:plp-gradient (Bounds for the derivatives)
+::: proposition prop:plp-gradient (Bounds for the derivatives) {lean="none: needs the mean value property for harmonic functions on balls of R^n, which Mathlib has only in the plane"}
 Let $u$ be harmonic on $U$ and let $\bar B(x, r) \subseteq U$.
 
 1. $\displaystyle |\nabla u(x)| \le \frac{2 \omega_{n-1}}{\omega_n r} \max_{\partial B(x, r)} |u| \le \frac{n}{r} \max_{\partial B(x, r)} |u|$.
@@ -51,6 +51,9 @@ $$ q = \frac{e n^{3/2} |h|}{s} = \frac{2 e n^{3/2} |h|}{r} < 1 . $$
 With $y = x_0$ this shows that the series converges absolutely. By Taylor's formula (part 1 of @thm:taylor-higher-order-rn) the difference between $u(x_0 + h)$ and the terms with $|\alpha| < k$ is a sum of the same form, with some $y$ on the segment. It is at most $M q^k$, which tends to $0$.
 :::
 
+::: lean prop:plp-analytic
+:::
+
 So a harmonic function on a connected set $U$ that is $0$ on a small ball is $0$ on all of $U$. To see this, let $E$ be the set of points of $U$ at which all $D^\alpha u$ are $0$. It is closed in $U$. By @eq:plp-taylor it is open. It is not empty, so $E = U$.
 
 ## Liouville's theorem
@@ -66,11 +69,14 @@ Let $u$ be harmonic on all of $\mathbb{R}^n$.
 Let $|u| \le M$. By @prop:plp-gradient, $|\nabla u(x)| \le \frac{nM}{r}$ for each $r > 0$. Let $r \to \infty$. Then $\nabla u = 0$, and $u$ is constant by @prop:zero-derivative-constant-rn. Part 2 uses the derivatives of order $k + 1$ in the same way, and @exr:plp-polynomial asks for it.
 :::
 
+::: lean cor:plp-liouville
+:::
+
 The polynomial $x_1^2 - x_2^2$ shows that part 2 is sharp for $k = 2$. A bound on one side is enough for part 1 (@exr:plp-positive).
 
 ## Limits
 
-::: proposition prop:plp-limits (Limits of harmonic functions)
+::: proposition prop:plp-limits (Limits of harmonic functions) {lean="none: Mathlib has no theorem that a locally uniform limit of harmonic functions on R^n is harmonic"}
 Let $u_1, u_2, \dots$ be harmonic on $U$, and let $u_k \to u$ uniformly on each compact subset of $U$. Then $u$ is harmonic on $U$, and $D^\alpha u_k \to D^\alpha u$ uniformly on each compact subset of $U$, for each $\alpha$.
 :::
 

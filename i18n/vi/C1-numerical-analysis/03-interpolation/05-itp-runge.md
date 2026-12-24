@@ -1,7 +1,7 @@
 ---
 title: Hiện tượng Runge và các điểm Chebyshev
 source: content/C1-numerical-analysis/03-interpolation/05-itp-runge.md
-source_hash: "5a9fe2c4"
+source_hash: "63f611fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Chúng là hình chiếu xuống trục của $n + 1$ điểm cách đều trên
 Các điểm Chebyshev với $n = 10$. Mười một điểm chia nửa trên đường tròn thành các cung $\pi/10$; các hình chiếu của chúng (màu nhấn) dồn về phía $\pm 1$.
 :::
 
-::: proposition prop:itp-weights-chebyshev (Đa thức nút và trọng số của các điểm Chebyshev)
+::: proposition prop:itp-weights-chebyshev (Đa thức nút và trọng số của các điểm Chebyshev) {lean="none: phát biểu dùng các trọng số trọng tâm của các điểm Chebyshev, mà thư viện này chưa phát biểu"}
 Với các điểm Chebyshev bậc $n \ge 1$ và $x = \cos \theta$,
 $$ \ell(x) = -2^{1 - n} \sin \theta \, \sin n \theta , $$
 nên $\lvert \ell(x) \rvert \le 2^{1 - n}$ trên $[-1, 1]$. Các trọng số trọng tâm tỉ lệ với $(-1)^{j} \delta_j$, với $\delta_0 = \delta_n = \frac{1}{2}$ và $\delta_j = 1$ trong các trường hợp khác.
@@ -82,7 +82,7 @@ $$ \ell'(x) = 2^{1 - n} \, \frac{\cos \theta \, \sin n \theta + n \sin \theta \c
 Tại $\theta_j = j \pi/n$ với $0 < j < n$, ta có $\sin n \theta_j = 0$ và $\cos n \theta_j = (-1)^{j}$, nên $\ell'(x_j) = 2^{1 - n} n (-1)^{j}$. Khi $\theta \to 0$, phân thức tiến đến $2n$, và khi $\theta \to \pi$ nó tiến đến $2n (-1)^{n}$. Vì $w_j = 1/\ell'(x_j)$, mọi trọng số bằng $2^{n - 1}/n$ nhân với $(-1)^{j} \delta_j$.
 :::
 
-Thừa số chung bị giản ước trong công thức trọng tâm thứ hai @eq:itp-bary, nên các trọng số $(-1)^{j} \delta_j$ không tốn công tính và không bao giờ bị tràn số. Cận $2^{1 - n}$ là độ cao của các vòm trong @fig:itp-node-polynomial. Chương trình tạo các điểm từ 1 xuống $-1$; `ChebyshevWeights` trả về $(-1)^{j} \delta_j$.
+Thừa số chung bị giản ước trong công thức trọng tâm thứ hai @eq:itp-bary, nên các trọng số $(-1)^{j} \delta_j$ không tốn công tính và không bao giờ bị tràn số. Cận $2^{1 - n}$ là độ cao của vòm Chebyshev cao nhất trong @fig:itp-node-polynomial. Chương trình tạo các điểm từ 1 xuống $-1$; `ChebyshevWeights` trả về $(-1)^{j} \delta_j$.
 
 ```go file=examples/C1/interp/interp.go region=chebyshev-points
 x := make([]float64, n+1)
@@ -94,7 +94,7 @@ return x
 
 Các trọng số cũng cho một chứng minh rằng $\Lambda_n$ chỉ tăng như $\log n$.
 
-::: proposition prop:itp-chebyshev-log (Một cận lôgarit)
+::: proposition prop:itp-chebyshev-log (Một cận lôgarit) {lean="none: chứng minh cần chặn một tổng các côtang bởi một lôgarit, và nó dài"}
 Với các điểm Chebyshev bậc $n \ge 1$, $\Lambda_n \le 2 \log n + 2 + 2\pi$.
 :::
 

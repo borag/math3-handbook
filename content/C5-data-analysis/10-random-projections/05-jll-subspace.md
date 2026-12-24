@@ -33,6 +33,9 @@ $$ \lvert T \rvert \, c_d \Big( \frac{\rho}{2} \Big)^d \le c_d \Big( 1 + \frac{\
 Add points of the sphere one at a time while the set stays separated. By the bound this stops, with a separated set $T$ to which no point can be added. Then each $y \in S^{d-1}$ has $\lVert y - t \rVert < \rho$ for some $t \in T$, so $T$ is a $\rho$-net.
 :::
 
+::: lean thm:jll-net
+:::
+
 @fig:jll-net shows a net of the circle.
 
 ::: figure fig:jll-net {fig=c5-jll-net width=0.9}
@@ -54,9 +57,12 @@ $$ y^{\mathsf T} A y - t^{\mathsf T} A t = (y - t)^{\mathsf T} A y + t^{\mathsf 
 and each term has the absolute value at most $\lVert y - t \rVert \, \lVert A \rVert \le \frac14 \lVert A \rVert$. So $\lVert A \rVert = \lvert y^{\mathsf T} A y \rvert \le \lvert t^{\mathsf T} A t \rvert + \frac12 \lVert A \rVert$, which gives the bound.
 :::
 
+::: lean lem:jll-net-norm
+:::
+
 ## Random matrices embed subspaces
 
-::: theorem thm:jll-subspace (Gaussian subspace embeddings)
+::: theorem thm:jll-subspace (Gaussian subspace embeddings) {lean="none: the proof applies the chi-squared tail bound thm:jll-chi-squared at each point of a net, and Mathlib has no chi-squared law"}
 Let $V$ be a subspace of $\mathbb{R}^n$ of dimension $d$, let $0 < \varepsilon < 1$ and $0 < \delta < 1$, and let
 $$ m \ge \frac{24}{\varepsilon^2} \Big( d \ln 9 + \ln \frac{2}{\delta} \Big) . $$ {#eq:jll-subspace-rows}
 Let $G$ be an $m \times n$ matrix of independent standard normal entries, and let $S = G/\sqrt{m}$. Then with probability at least $1 - \delta$, $S$ is an $\varepsilon$-subspace embedding for $V$.

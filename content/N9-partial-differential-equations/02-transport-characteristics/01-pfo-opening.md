@@ -9,6 +9,9 @@ $$ u_t + b \cdot \nabla u = 0 , \qquad x \in \mathbb{R}^n , \; t > 0 . $$ {#eq:p
 Let $b$ be a vector field on $\mathbb{R}^n$. The equation $u_t + b(x) \cdot \nabla u = 0$ for a function $u(x, t)$ is the **transport equation** with the velocity $b$.
 :::
 
+::: lean def:pfo-transport
+:::
+
 @sec:pcl-models derives @eq:pfo-constant from a balance law. Here is what it says. The left side of @eq:pfo-constant is the [[directional-derivative]] of $u$ in the direction $(b, 1)$ of $\mathbb{R}^{n+1}$ (@prop:directional-from-gradient). So the equation says that $u$ does not change along the lines with this direction. An observer who starts at $\xi$ and moves with the velocity $b$ is at $\xi + bt$ at the time $t$, and always reads the value $u(\xi, 0)$.
 
 ::: proposition prop:pfo-constant (Constant velocity)
@@ -22,6 +25,9 @@ $$ \frac{d}{dt} u(\xi + bt, t) = b \cdot \nabla u(\xi + bt, t) + u_t(\xi + bt, t
 So $u(\xi + bt, t) = u(\xi, 0) = g(\xi)$ for all $t \ge 0$. With $\xi = x - bt$ this is @eq:pfo-shift. Conversely, let $u(x, t) = g(x - bt)$. Then $u$ is of class $C^1$, $u(x, 0) = g(x)$, $\nabla u = \nabla g(x - bt)$ and $u_t = -b \cdot \nabla g(x - bt)$, so @eq:pfo-constant holds.
 :::
 
+::: lean prop:pfo-constant
+:::
+
 An ordinary differential equation of the first order has one free constant in its solution. Here the solution has a free function $g$, one constant for each line.
 
 ## Damping and a source
@@ -31,7 +37,7 @@ $$ u_t + b \cdot \nabla u + cu = f(x, t) . $$ {#eq:pfo-source}
 Along the line $x = \xi + bt$ the function $z(t) = u(\xi + bt, t)$ satisfies the linear equation $z' = -cz + f(\xi + bt, t)$. Its solution is
 $$ z(t) = e^{-ct} g(\xi) + \int_0^t e^{-c(t - s)} f(\xi + bs, s) \, ds . $$
 
-::: proposition prop:pfo-source (Source and damping)
+::: proposition prop:pfo-source (Source and damping) {lean="none: Mathlib has no uniqueness for the transport equation with a source along the lines x + bt, and no differentiation of the parameter integral with the moving argument"}
 Let $b \in \mathbb{R}^n$, $c \in \mathbb{R}$ and $g \in C^1(\mathbb{R}^n)$. Let $f$ be continuous on $\mathbb{R}^n \times [0, \infty)$, with derivatives $\partial f/\partial x_i$ that are continuous there. Then @eq:pfo-source has exactly one solution of class $C^1$ on $\mathbb{R}^n \times [0, \infty)$ with $u(x, 0) = g(x)$:
 $$ u(x, t) = e^{-ct} g(x - bt) + \int_0^t e^{-c(t - s)} f\big( x - b(t - s), s \big) \, ds . $$ {#eq:pfo-source-solution}
 :::

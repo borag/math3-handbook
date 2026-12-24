@@ -1,7 +1,7 @@
 ---
 title: "Hoa hướng dương"
 source: content/D4-probabilistic-method/12-thresholds/06-kkc-sunflowers.md
-source_hash: "0523b7f4"
+source_hash: "b95c59ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:kkc-sunflower (Hoa hướng dương)
 Cho $r \ge 1$. Một họ gồm $r$ tập khác nhau $S_1, \dots, S_r$ là một **hoa hướng dương** có $r$ cánh hoa khi mọi giao từng đôi $S_i \cap S_j$ với $i \ne j$ đều là cùng một tập $K$. Tập $K$ là *lõi*, và các tập $S_i \setminus K$ là các *cánh hoa*.
+:::
+
+::: lean def:kkc-sunflower
 :::
 
 Các cánh hoa của một hoa hướng dương rời nhau từng đôi, vì một điểm nằm trong hai cánh hoa sẽ nằm trong một giao, và do đó nằm trong $K$. Ngược lại, các tập khác nhau cùng chứa $K$ và có các phần ngoài $K$ rời nhau từng đôi tạo thành một hoa hướng dương. Các tập rời nhau từng đôi tạo thành một hoa hướng dương có lõi rỗng. Một tập là một hoa hướng dương có một cánh hoa, và hai tập khác nhau bất kỳ tạo thành một hoa hướng dương có hai cánh hoa. @fig:kkc-sunflower cho một ví dụ.
@@ -32,7 +35,10 @@ $$ \frac{w! \, (r - 1)^w}{w (r - 1)} = (w - 1)! \, (r - 1)^{w-1} $$
 phần tử của $\mathcal{A}$. Bỏ $x$ khỏi các phần tử này. Kết quả là các tập khác nhau có kích thước $w - 1$, gồm nhiều hơn $(w - 1)! (r - 1)^{w-1}$ tập. Theo giả thiết quy nạp, $r$ tập trong số đó tạo thành một hoa hướng dương có lõi $K$ nào đó. Thêm $x$ trở lại, ta được $r$ phần tử khác nhau của $\mathcal{A}$ có mọi giao từng đôi bằng $K \cup \{x\}$.
 :::
 
-Cận không thể giảm xuống dưới $(r - 1)^w$. Lấy $w$ khối rời nhau, mỗi khối có $r - 1$ điểm, và $(r - 1)^w$ tập có một điểm trong mỗi khối. Giả sử $r$ tập trong số đó tạo thành một hoa hướng dương. Chúng khác nhau, nên có một khối $B$ mà trong đó chúng không cùng chọn một điểm. Nếu hai tập trong số đó chọn cùng một điểm của $B$, điểm đó sẽ nằm trong lõi, và khi đó mọi tập đều chọn nó. Vậy $r$ tập chọn $r$ điểm khác nhau của $B$, trong khi khối này chỉ có $r - 1$ điểm. Vậy họ này không có hoa hướng dương nào có $r$ cánh hoa. Erdős và Rado đưa ra giả thuyết rằng $C_r^w$ tập là đủ, với một hằng số $C_r$ chỉ phụ thuộc vào $r$ [@erdosrado1960]. Đây là *giả thuyết hoa hướng dương*. Một bản tiền ấn phẩm của OpenAI, đề ngày 24 tháng 11 năm 2026, công bố một chứng minh, kèm theo một chứng minh hình thức bằng Lean cho phát biểu nêu ở đây [@openai2026b]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó. Bản tiền ấn phẩm để ngỏ câu hỏi liệu $C_r$ có thể có cấp $r$ hay không.
+::: lean thm:kkc-erdos-rado
+:::
+
+Cận không thể giảm xuống dưới $(r - 1)^w$. Lấy $w$ khối rời nhau, mỗi khối có $r - 1$ điểm, và $(r - 1)^w$ tập có một điểm trong mỗi khối. Giả sử $r$ tập trong số đó tạo thành một hoa hướng dương. Chúng khác nhau, nên có một khối $B$ mà trong đó chúng không cùng chọn một điểm. Nếu hai tập trong số đó chọn cùng một điểm của $B$, điểm đó sẽ nằm trong lõi, và khi đó mọi tập đều chọn nó. Vậy $r$ tập chọn $r$ điểm khác nhau của $B$, trong khi khối này chỉ có $r - 1$ điểm. Vậy họ này không có hoa hướng dương nào có $r$ cánh hoa. Erdős và Rado đưa ra giả thuyết rằng $C_r^w$ tập là đủ, với một hằng số $C_r$ chỉ phụ thuộc vào $r$ [@erdosrado1960]. Đây là *giả thuyết hoa hướng dương*. Một bản thảo của OpenAI, đề ngày 24 tháng 11 năm 2026, công bố một chứng minh, kèm theo một chứng minh hình thức bằng Lean cho phát biểu nêu ở đây [@openai2026b]. Vào lúc viết sách, bản này chưa được bình duyệt, và chương này không dùng đến nó. Bản thảo để ngỏ câu hỏi liệu $C_r$ có thể có cấp $r$ hay không.
 
 ## Tìm một hoa hướng dương
 

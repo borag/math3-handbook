@@ -1,7 +1,7 @@
 ---
 title: "Nén một bức ảnh"
 source: content/C6-signal-processing/08-image-processing/07-imgp-jpeg.md
-source_hash: "1cd3f087"
+source_hash: "90b76389"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ c_k[n] = \alpha_k \cos \Big( \frac{\pi k}{N} \Big( n + \frac12 \Big) \Big) , 
 là một vectơ riêng của $T$ với trị riêng $2 - 2 \cos \frac{\pi k}{N}$. Các vectơ $c_0, \dots, c_{N-1}$ là một cơ sở trực chuẩn của $\mathbb{R}^N$.
 :::
 
+::: lean prop:imgp-dct
+:::
+
 Quy tắc ở hai đầu lấy đối xứng gương của hàng, và các côsin có phép đối xứng này. Các trị riêng khác nhau từng đôi và $T$ đối xứng, nên các vectơ trực giao với nhau (@exr:imgp-dct).
 
 Ánh xạ từ $x$ đến các số $\langle c_k, x \rangle$ là **biến đổi côsin rời rạc loại II**. [[discrete-cosine-transform|Biến đổi côsin rời rạc]] của C1, Chương 5, là loại I: nó lấy mẫu các côsin tại các điểm $\frac{\pi j}{n}$ kể cả hai đầu, và lấy một nửa các số hạng ở hai đầu.
@@ -32,7 +35,7 @@ $64$ khối $c_k c_l^{\mathsf T}$, với $k$ từ trên xuống dưới và $l$ 
 
 Ta muốn phần lớn năng lượng của một khối ngẫu nhiên nằm trong ít hệ số.
 
-::: theorem thm:imgp-karhunen-loeve (Cơ sở tốt nhất tính theo trung bình)
+::: theorem thm:imgp-karhunen-loeve (Cơ sở tốt nhất tính theo trung bình) {lean="none: the best basis on average needs the Ky Fan maximum principle for the eigenvalues of a covariance matrix, which Mathlib does not have"}
 Cho $X$ là một vectơ ngẫu nhiên trong $\mathbb{R}^N$ có kỳ vọng $0$ và mômen cấp hai hữu hạn. Cho ma trận hiệp phương sai $\Sigma$ của nó có các trị riêng $\lambda_1 \ge \dots \ge \lambda_N$ với các vectơ riêng trực chuẩn $e_1, \dots, e_N$. Với mọi cơ sở trực chuẩn $g_1, \dots, g_N$ và mọi $k \le N$,
 $$ \sum_{i=1}^{k} \mathbb{E} \langle g_i, X \rangle^2 \le \lambda_1 + \dots + \lambda_k , $$ {#eq:imgp-kl}
 với dấu bằng cho mọi $k$ nếu $g_i = e_i$ với mọi $i$.

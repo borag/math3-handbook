@@ -13,6 +13,9 @@ Let $X \subseteq \mathbb{A}^n$ be an affine variety and $p \in X$. The **Zariski
 $$ T_pX = \{ v \in k^n : d_pf(v) = 0 \text{ for all } f \in I(X) \} . $$
 :::
 
+::: lean def:tspc-tangent
+:::
+
 So $v \in T_pX$ says that every equation of $X$ has at least a double zero at $t = 0$ on the line $p + tv$. We draw $T_pX$ as the affine subspace $p + T_pX$, but it is a vector space with the origin at $p$. We say *tangent space* for short.
 
 Let $f_1, \dots, f_m$ generate $I(X)$. For $f = \sum_j g_jf_j$ the product rule gives $d_pf = \sum_j g_j(p) \, d_pf_j$, since $f_j(p) = 0$. So the equations $d_pf_j(v) = 0$ of the generators are enough, and
@@ -40,7 +43,7 @@ Level lines near $p$ on a curve $X$ in the plane. Left: a function in $\mathfrak
 
 A *derivation at $p$* is a $k$-linear map $D : \mathcal{O}_{X,p} \to k$ with $D(fg) = f(p)D(g) + g(p)D(f)$. Derivations at $p$ form a vector space. An example is the derivative in a direction $v$.
 
-::: theorem thm:tspc-cotangent (Tangent vectors without coordinates)
+::: theorem thm:tspc-cotangent (Tangent vectors without coordinates) {lean="none: Mathlib has the cotangent space of a local ring, but no local ring of a variety at a point to compare with the tangent space of the Lean files"}
 Let $X \subseteq \mathbb{A}^n$ be an affine variety, $p \in X$, and let $\mathfrak{m}_p$ be the maximal ideal of $\mathcal{O}_{X,p}$.
 
 1. The linear parts define an isomorphism $\mathfrak{m}_p/\mathfrak{m}_p^2 \to (T_pX)^*$, $g/h \mapsto d_pg/h(p)$. In particular $\dim T_pX = \dim \mathfrak{m}_p/\mathfrak{m}_p^2$, the embedding dimension $\operatorname{edim} \mathcal{O}_{X,p}$ of A7 (@def:rlr-edim).

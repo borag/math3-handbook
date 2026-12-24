@@ -2,33 +2,33 @@
 title: Optional stopping
 ---
 
-In discrete time a martingale stopped at two bounded stopping times is still a martingale (P3, @thm:mart-optional-stopping). The approximation of @lem:ctm-dyadic carries this over.
+In discrete time a martingale stopped at two bounded stopping times is still a martingale (@thm:mart-optional-stopping). The approximation of @lem:ctm-dyadic carries this over.
 
-::: theorem thm:ctm-optional-stopping (Optional stopping)
+::: theorem thm:ctm-optional-stopping (Optional stopping) {lean="none: the proof needs the limit of the dyadic stopping times and uniform integrability, a long argument that is not in Lean yet"}
 Let $M$ be a martingale, let all its paths be right-continuous, and let $\sigma \le \tau \le N$ be stopping times for $(\mathcal{F}_{t+})$ with a constant $N$. Then $M_\sigma$ and $M_\tau$ are integrable, and $\mathbb{E}[M_\tau \mid \mathcal{F}_{\sigma+}] = M_\sigma$ almost surely. If $\sigma$ is a stopping time for $(\mathcal{F}_t)$, then also $\mathbb{E}[M_\tau \mid \mathcal{F}_\sigma] = M_\sigma$ almost surely.
 :::
 
 ::: proof
-Let $N$ be an integer, and take $\sigma_n \le \tau_n \le N + 1$ from @lem:ctm-dyadic. They are stopping times of the discrete martingale $(M_{k 2^{-n}})_{k \ge 0}$ up to $N + 1$. By P3, @thm:mart-optional-stopping, almost surely
+Let $N$ be an integer, and take $\sigma_n \le \tau_n \le N + 1$ from @lem:ctm-dyadic. They are stopping times of the discrete martingale $(M_{k 2^{-n}})_{k \ge 0}$ up to $N + 1$. By @thm:mart-optional-stopping, almost surely
 $$ \mathbb{E}[M_{\tau_n} \mid \mathcal{F}_{\sigma_n}] = M_{\sigma_n} , \qquad M_{\tau_n} = \mathbb{E}[M_{N+1} \mid \mathcal{F}_{\tau_n}] , \qquad M_{\sigma_n} = \mathbb{E}[M_{N+1} \mid \mathcal{F}_{\sigma_n}] . $$ {#eq:ctm-dyadic-stopping}
-So $(M_{\tau_n})$ and $(M_{\sigma_n})$ are uniformly integrable by P3, @prop:mconv-cexp-ui. They converge to $M_\tau$ and $M_\sigma$ by right-continuity, and hence also in $L^1$ by N6, @thm:mct-vitali. Let $A \in \mathcal{F}_{\sigma+}$. Then $A \in \mathcal{F}_{\sigma_n}$ for all $n$, so $\mathbb{E}[M_{\tau_n} ; A] = \mathbb{E}[M_{\sigma_n} ; A]$, and in the limit $\mathbb{E}[M_\tau ; A] = \mathbb{E}[M_\sigma ; A]$. Since $M_\sigma$ is $\mathcal{F}_{\sigma+}$-measurable, this is the first claim. In the second case $M_\sigma$ is $\mathcal{F}_\sigma$-measurable and $\mathcal{F}_\sigma \subseteq \mathcal{F}_{\sigma+}$, so the tower rule gives the claim.
+So $(M_{\tau_n})$ and $(M_{\sigma_n})$ are uniformly integrable by @prop:mconv-cexp-ui. They converge to $M_\tau$ and $M_\sigma$ by right-continuity, and hence also in $L^1$ by @thm:mct-vitali. Let $A \in \mathcal{F}_{\sigma+}$. Then $A \in \mathcal{F}_{\sigma_n}$ for all $n$, so $\mathbb{E}[M_{\tau_n} ; A] = \mathbb{E}[M_{\sigma_n} ; A]$, and in the limit $\mathbb{E}[M_\tau ; A] = \mathbb{E}[M_\sigma ; A]$. Since $M_\sigma$ is $\mathcal{F}_{\sigma+}$-measurable, this is the first claim. In the second case $M_\sigma$ is $\mathcal{F}_\sigma$-measurable and $\mathcal{F}_\sigma \subseteq \mathcal{F}_{\sigma+}$, so the tower rule gives the claim.
 :::
 
 The bound $N$ cannot go. For $\tau = \inf\{t : B_t = 1\}$ we have $B_\tau = 1$, but $\mathbb{E}[B_0] = 0$. The next corollary is the form that we use most.
 
-::: corollary cor:ctm-unbounded (A stopping time without a bound)
+::: corollary cor:ctm-unbounded (A stopping time without a bound) {lean="none: the proof rests on optional stopping in continuous time, which is not in Lean yet"}
 Let $M$ be a martingale, let all its paths be right-continuous, and let $\tau$ be a stopping time for $(\mathcal{F}_{t+})$. Then $\mathbb{E}[M_{\tau \wedge t}] = \mathbb{E}[M_0]$ for all $t \ge 0$. If $\tau < \infty$ almost surely and the family $(M_{\tau \wedge t})_{t \ge 0}$ is uniformly integrable, for example bounded, then $\mathbb{E}[M_\tau] = \mathbb{E}[M_0]$.
 :::
 
 ::: proof
-Use the theorem for $0 \le \tau \wedge t \le t$. As $t \to \infty$, almost surely $M_{\tau \wedge t} \to M_\tau$, since the two are equal for $t \ge \tau$. By N6, @thm:mct-vitali the means converge.
+Use the theorem for $0 \le \tau \wedge t \le t$. As $t \to \infty$, almost surely $M_{\tau \wedge t} \to M_\tau$, since the two are equal for $t \ge \tau$. By @thm:mct-vitali the means converge.
 :::
 
 ## Exit with a drift
 
-For $\mu = 0$ the martingale $B_t$ gives the exit probability, and $B_t^2 - t$ gives the mean time (P3, @prop:brown-exit). With a drift the exponential martingale takes the first task, and $B_t$ the second.
+For $\mu = 0$ the martingale $B_t$ gives the exit probability, and $B_t^2 - t$ gives the mean time (@prop:brown-exit). With a drift the exponential martingale takes the first task, and $B_t$ the second.
 
-::: proposition prop:ctm-wald (Exit of Brownian motion with drift)
+::: proposition prop:ctm-wald (Exit of Brownian motion with drift) {lean="none: the proof rests on optional stopping in continuous time, which is not in Lean yet"}
 Let $a, b > 0$ and $\mu \ne 0$, and let $X$ and $\tau$ be as in @eq:ctm-opening. Then $\mathbb{E}[\tau] < \infty$, and
 $$ \mathbb{P}(X_\tau = a) = \frac{e^{2 \mu b} - 1}{e^{2 \mu b} - e^{-2 \mu a}} , \qquad \mathbb{E}[\tau] = \frac{(a + b) \, \mathbb{P}(X_\tau = a) - b}{\mu} . $$ {#eq:ctm-drift-exit}
 For $\mu \to 0$ the two values tend to $\frac{b}{a+b}$ and $ab$.

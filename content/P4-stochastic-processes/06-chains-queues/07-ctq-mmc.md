@@ -18,12 +18,15 @@ where $1/\pi(0) = \sum_{k=0}^{c-1} a^k/k! + \frac{a^c}{c! \, (1 - \rho)}$. If $\
 :::
 
 ::: proof
-After $n$ jumps the state is at most $Y_0 + n$, so $q(Y_n) \le \lambda + \mu (Y_0 + n)$ and $R = \sum_n 1/q(Y_n) = \infty$. By @thm:ctq-explosion there is no explosion. The chain is irreducible, so by @thm:ctq-invariant it is positive recurrent exactly when there is a law with $\pi Q = 0$. By P3, @prop:mkv-birth-death-stationary such a law has $\pi(k) = \pi(0) \prod_{j=1}^{k} \lambda / \mu_j$, and it exists exactly when these products have a finite sum.
+After $n$ jumps the state is at most $Y_0 + n$, so $q(Y_n) \le \lambda + \mu (Y_0 + n)$ and $R = \sum_n 1/q(Y_n) = \infty$. By @thm:ctq-explosion there is no explosion. The chain is irreducible, so by @thm:ctq-invariant it is positive recurrent exactly when there is a law with $\pi Q = 0$. By @prop:mkv-birth-death-stationary such a law has $\pi(k) = \pi(0) \prod_{j=1}^{k} \lambda / \mu_j$, and it exists exactly when these products have a finite sum.
 
 For $k \le c$ the product is $a^k / k!$. For $c < \infty$ each further factor is $\lambda / (c \mu) = \rho$, so the sum from $k = c$ on is $\frac{a^c}{c!} \sum_{i \ge 0} \rho^i$. It is finite exactly when $\rho < 1$, and then it is $\frac{a^c}{c! (1 - \rho)}$. For $c = \infty$ the sum of all $a^k/k!$ is $e^a$, so $\pi(k) = e^{-a} a^k / k!$.
 :::
 
-For the help desk $a = 2$, $c = 3$ and $\rho = \frac23$. So $1/\pi(0) = 1 + 2 + 2 + \frac{8}{6} \cdot 3 = 9$, and $\pi = \frac19 (1, 2, 2, \frac43, \frac89, \ldots)$ (@fig:ctq-mmc). For $c = 1$ the proposition gives the geometric law of P3, @thm:mkv-mm1.
+::: lean prop:ctq-mmc
+:::
+
+For the help desk $a = 2$, $c = 3$ and $\rho = \frac23$. So $1/\pi(0) = 1 + 2 + 2 + \frac{8}{6} \cdot 3 = 9$, and $\pi = \frac19 (1, 2, 2, \frac43, \frac89, \ldots)$ (@fig:ctq-mmc). For $c = 1$ the proposition gives the geometric law of @thm:mkv-mm1.
 
 ::: figure fig:ctq-mmc {fig=p4-ctq-mmc width=1.0 panels=3}
 The stationary law of the M/M/3 queue for three loads: (a) $\rho = 0.5$, (b) $\rho = \frac23$, the help desk, (c) $\rho = 0.9$. The darker bars are the states in which all three servers are busy, with their total probability.
@@ -56,6 +59,9 @@ $$ \frac{1}{C(c, a)} = 1 + (1 - \rho) \frac{G_{c-1}}{a^c / c!} = 1 + (1 - \rho) 
 which is the claim.
 :::
 
+::: lean prop:ctq-erlang-c
+:::
+
 In the recursion $B_k$ stays in $(0, 1]$. The powers and factorials of @eq:ctq-erlang-c would overflow for a few hundred servers.
 
 ::: algorithm alg:ctq-erlang (Erlang's formula and the number of agents)
@@ -79,6 +85,9 @@ func Agents(a, p float64) int {
     return c
 }
 ```
+:::
+
+::: lean alg:ctq-erlang
 :::
 
 For the help desk $B_1 = \frac23$, $B_2 = \frac25$ and $B_3 = \frac{4}{19}$, and so $C(3, 2) = \frac{4/19}{9/19} = \frac49$. The simulation of Section 6.1 gave $0.4441$. The mean wait is $\frac49 / (1 - \frac23) = \frac43$ minutes, and the long simulation gave $1.330$. The probability to wait for more than $5$ minutes is $\frac49 e^{-5/3} \approx 0.0839$, and the simulation gave $0.0834$.

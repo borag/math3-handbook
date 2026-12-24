@@ -13,11 +13,17 @@ Let $(X_t)$ be a chain with respect to $(\mathcal{F}_t)$ from the start $x$. A [
 $$ \mathbb{P}_x(\tau = t, \, X_t = y) = \mathbb{P}_x(\tau = t) \, \pi(y) \qquad \text{for all } t \ge 0 \text{ and } y \in S . $$ {#eq:mixt-sst}
 :::
 
+::: lean def:mixt-sst
+:::
+
 The condition says two things: the state $X_\tau$ has the law $\pi$, and it is independent of $\tau$. Both are needed. The bound comes in a stronger form than for couplings, with a new distance.
 
 ::: definition def:mixt-separation (Separation distance)
 The **separation distance** of the chain at the time $t$ is
 $$ s(t) = \max_{x, y \in S} \Big( 1 - \frac{P^t(x, y)}{\pi(y)} \Big) . $$
+:::
+
+::: lean def:mixt-separation
 :::
 
 So $s(t) \le \varepsilon$ means that $P^t(x, y) \ge (1 - \varepsilon) \pi(y)$ for all $x$ and $y$. No state has much less than its share. Separation is a stricter measure than total variation: if one state cannot be reached in $t$ steps, then $s(t) = 1$, although $d(t)$ may be small.
@@ -39,6 +45,9 @@ $$ d_{TV}(P^t(x, \cdot), \pi) = \sum_y \pi(y) \Big( 1 - \frac{P^t(x, y)}{\pi(y)}
 since $s(t) \ge 0$: the numbers $P^t(x, y)$ and $\pi(y)$ have the same sum over $y$, so some ratio is at most 1.
 :::
 
+::: lean thm:mixt-sst-bound
+:::
+
 ::: example ex:mixt-cube-sst (The hypercube again)
 Let $\tau$ be the time when all coordinates of the lazy walk on $\{0, 1\}^n$ have been picked. Given all the choices of coordinates, $\tau$ is fixed, and the last bits put into the $n$ places are independent and fair. So the state at $\tau$ is uniform, given $\tau$. This is @eq:mixt-sst, and @thm:mixt-sst-bound gives $s(t) \le n(1 - \frac1n)^t$. The bound of @prop:mixt-hypercube holds for the separation distance too.
 :::
@@ -51,7 +60,7 @@ On the cycle let $U$ be a uniform state, drawn at the time $0$ and independent o
 
 Take the top card of a deck of $n$ cards and put it back at a uniformly chosen one of the $n$ places, the top included. This top-to-random shuffle is a chain on the $n!$ orders. Each order can be reached, and each order stays with probability $\frac1n$, so the chain is irreducible and aperiodic. The matrix also has column sums 1: an order can come from exactly $n$ orders, one for each place of its last moved card. So the uniform law is stationary.
 
-::: proposition prop:mixt-top-to-random (The top-to-random shuffle)
+::: proposition prop:mixt-top-to-random (The top-to-random shuffle) {lean="none: the proof needs the mixing bound by a strong stationary time, which is not in Lean yet"}
 Let $B$ be the card that starts at the bottom, and let $\tau$ be one step after the first time that $B$ is on the top. Then $\tau$ is a strong stationary time, with the law of the coupon collector's time for $n$ kinds. Hence
 $$ d(t) \le s(t) \le n \Big( 1 - \frac1n \Big)^t \le n e^{-t/n} \qquad \text{and} \qquad t_{\mathrm{mix}}(\varepsilon) \le \Big\lceil n \log n + n \log \frac1\varepsilon \Big\rceil . $$
 For $n \ge 4$ also $t_{\mathrm{mix}}(\frac14) > n \log n - 2.4 \, n$.

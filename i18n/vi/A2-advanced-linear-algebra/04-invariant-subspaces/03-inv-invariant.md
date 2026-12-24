@@ -1,7 +1,7 @@
 ---
 title: Không gian con bất biến
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/03-inv-invariant.md
-source_hash: "be00cfef"
+source_hash: "dd291c40"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Cho $v \neq 0$. Đường thẳng $\operatorname{span}(v)$ bất biến dưới 
 
 Một vectơ $v$ không phải là vectơ riêng thì rời khỏi đường thẳng của nó. Khi đó mỗi không gian con bất biến chứa $v$ cũng chứa $Tv$, rồi $T^2 v$, và cứ thế. Mệnh đề tiếp theo tìm không gian con nhỏ nhất như vậy.
 
-::: proposition prop:inv-smallest-invariant (Không gian con bất biến của một vectơ)
+::: proposition prop:inv-smallest-invariant (Không gian con bất biến của một vectơ) {lean="none: thư viện này chưa phát biểu kết quả này: chứng minh cần chỉ số đầu tiên d của một phụ thuộc tuyến tính giữa các vectơ T mũ j tác động lên v"}
 Cho $V$ hữu hạn chiều, cho $v \neq 0$, và cho $d$ là chỉ số đầu tiên mà $T^d v$ thuộc $\operatorname{span}(v, Tv, \dots, T^{d-1} v)$. Khi đó $U = \operatorname{span}(v, Tv, \dots, T^{d-1} v)$ bất biến dưới $T$, có số chiều $d$, và nằm trong mọi không gian con bất biến của $T$ chứa $v$.
 :::
 
@@ -46,7 +46,7 @@ Cho $V$ hữu hạn chiều, cho $v \neq 0$, và cho $d$ là chỉ số đầu t
 Chỉ số $d$ tồn tại, vì $V$ không có danh sách độc lập nào dài hơn $\dim V$. Theo cách chọn $d$, các vectơ $v, \dots, T^{d-1} v$ độc lập tuyến tính (A1, @prop:add-vector), nên $\dim U = d$. Toán tử $T$ gửi $T^i v$ tới $T^{i+1} v$. Với $i < d - 1$, đây là một trong các vectơ sinh ra $U$, và với $i = d - 1$ nó thuộc $U$ theo cách chọn $d$. Vậy $U$ là bất biến. Nếu $W$ bất biến và chứa $v$, thì theo quy nạp nó chứa mỗi $T^i v$, nên nó chứa $U$.
 :::
 
-Chương 7 gọi $U$ là không gian con xyclic của $v$ và xây dựng dạng chính tắc hữu tỉ từ những không gian con như vậy. Với một vectơ riêng, $d = 1$ và $U$ là đường thẳng của nó.
+Chương 7 gọi $U$ là không gian con cyclic của $v$ và xây dựng dạng chính tắc hữu tỉ từ những không gian con như vậy. Với một vectơ riêng, $d = 1$ và $U$ là đường thẳng của nó.
 
 ::: definition def:inv-restriction (Thu hẹp)
 Cho $U$ bất biến dưới $T$. **Thu hẹp** của $T$ lên $U$ là toán tử $T|_U \colon U \to U$ cho bởi $T|_U(u) = Tu$.

@@ -1,7 +1,7 @@
 ---
 title: "Số giao"
 source: content/G7-algebraic-varieties/07-bezout-theorem/02-bzt-number.md
-source_hash: "3309aa22"
+source_hash: "4a2fa237"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,13 +21,16 @@ $$ i_p(F, G) = \dim_k \mathcal{O}_p/(F, G)_p , $$
 một số nguyên $\ge 0$ hoặc $\infty$. Với các đa thức khác không $f, g \in k[x, y]$ và $p \in \mathbb{A}^2$ ta đặt $i_p(f, g) = \dim_k \mathcal{O}_{\mathbb{A}^2, p}/(f, g)$.
 :::
 
+::: lean def:bzt-number
+:::
+
 Hai cách định nghĩa khớp nhau. Nếu $p = [a : b : 1]$, lấy $L = z$. Khi đó $\mathcal{O}_p$ là địa phương hóa của $k[x, y]$ tại iđêan tối đại của $(a, b)$ (@prop:mrat-local-ring), và $F/z^d$ là khử thuần nhất hóa $f = F(x, y, 1)$. Vậy $i_p(F, G) = i_{(a, b)}(f, g)$, và điều tương tự đúng trong các phần afin khác. Một phép đổi tọa độ $T$ của $\mathbb{P}^2$ cho một đẳng cấu $\mathcal{O}_{T(p)} \to \mathcal{O}_p$, $u \mapsto u \circ T$. Nó đưa $(F, G)_{T(p)}$ đến $(F \circ T, G \circ T)_p$. Vậy số này không phụ thuộc vào tọa độ.
 
 Với một đường thẳng ta đã biết số này. Cho $f = y$ và $p = (a, 0)$. Khi đó $\mathcal{O}_p/(y, g)$ là thương của $k[x]_{(x - a)}$ theo $g(x, 0)$, và do đó
 $$ i_{(a, 0)}(y, g) = \text{cấp của không điểm của } g(x, 0) \text{ tại } x = a , $$ {#eq:bzt-line}
 bằng $\infty$ nếu $g(x, 0) = 0$. Sau một phép đổi tọa độ, đây là số của @prop:pcrv-lines cho một đường thẳng bất kỳ.
 
-::: proposition prop:bzt-finite (Khi nào số giao bằng không hoặc vô hạn)
+::: proposition prop:bzt-finite (Khi nào số giao bằng không hoặc vô hạn) {lean="none: the Lean files define the intersection number as a dimension over k, but its finiteness needs the Nullstellensatz for the ideal (f, g) in the local ring, which Mathlib does not give as a short proof"}
 Cho $F$ và $G$ là các dạng khác không trong $k[x, y, z]$ và $p \in \mathbb{P}^2$.
 
 1. $i_p(F, G) = 0$ khi và chỉ khi $F(p) \ne 0$ hoặc $G(p) \ne 0$.
@@ -39,11 +42,11 @@ Cho $p$ là gốc tọa độ của một phần afin, với $f$ và $g$ là cá
 
 *Phần 1.* Vành thương bằng $0$ khi và chỉ khi $(f, g) = \mathcal{O}$. Trong một vành địa phương điều này nghĩa là $f$ hoặc $g$ khả nghịch, tức là khác $0$ tại gốc tọa độ.
 
-*Phần 2, có một nhân tử chung.* Cho $h$ là một nhân tử bất khả quy chung với $h(0, 0) = 0$, và giả sử $\mathcal{O}/(f, g)$ có số chiều hữu hạn $N$. Khi đó vành thương $M = \mathcal{O}/(h)$ của nó có số chiều nhiều nhất $N$. Theo bổ đề Nakayama (@thm:jrad-nakayama) xích $M \supseteq \mathfrak{m}M \supseteq \mathfrak{m}^2M \supseteq \cdots$ là chặt cho đến khi nó đạt tới $0$. Vậy $\mathfrak{m}^NM = 0$, và $x^N$ và $y^N$ nằm trong $h\mathcal{O}$. Nhân với một mẫu chung: $ux^N = ha$ với các đa thức $u$ và $a$, và $u(0, 0) \ne 0$. Đa thức bất khả quy $h$ không chia hết $u$, vậy nó chia hết $x$. Tương tự nó chia hết $y$. Điều này không thể xảy ra.
+*Phần 2, có một nhân tử chung.* Cho $h$ là một nhân tử bất khả quy chung với $h(0, 0) = 0$, và giả sử $\mathcal{O}/(f, g)$ có số chiều hữu hạn $N$. Khi đó vành thương $M = \mathcal{O}/(h)$ của nó có số chiều nhiều nhất $N$. Theo bổ đề Nakayama (@thm:jrad-nakayama) xích $M \supseteq \mathfrak{m}M \supseteq \mathfrak{m}^2M \supseteq \cdots$ là ngặt cho đến khi nó đạt tới $0$. Vậy $\mathfrak{m}^NM = 0$, và $x^N$ và $y^N$ nằm trong $h\mathcal{O}$. Nhân với một mẫu chung: $ux^N = ha$ với các đa thức $u$ và $a$, và $u(0, 0) \ne 0$. Đa thức bất khả quy $h$ không chia hết $u$, vậy nó chia hết $x$. Tương tự nó chia hết $y$. Điều này không thể xảy ra.
 
 *Phần 2, không có nhân tử chung.* Viết $f = cf_1$ và $g = cg_1$, trong đó $c$ là một ước chung lớn nhất của $f$ và $g$. Theo giả thiết $c(0, 0) \neq 0$. Vậy $c$ khả nghịch trong $\mathcal{O}$ và $(f, g)\mathcal{O} = (f_1, g_1)\mathcal{O}$. Tập $V(f_1, g_1)$ hữu hạn (@prop:avar-plane-closed). Chọn một đa thức $u$ với $u(0, 0) \neq 0$ triệt tiêu tại các điểm của $V(f_1, g_1)$ khác gốc tọa độ. Khi đó $ux$ và $uy$ triệt tiêu trên $V(f_1, g_1)$. Theo Nullstellensatz (@thm:avar-dictionary) có $N$ với $(ux)^N, (uy)^N \in (f_1, g_1)$. Vì $u$ khả nghịch trong $\mathcal{O}$, cả $x^N$ và $y^N$ đều nằm trong $(f, g)\mathcal{O}$.
 
-Vậy $\mathcal{O}/(f, g)$ là một vành thương của $\mathcal{O}/(x^N, y^N)$. Trong $k[x, y]/(x^N, y^N)$ mỗi đa thức có số hạng hằng khác không đều khả nghịch, vì nó là một hằng số cộng với một phần tử lũy linh. Do đó vành này đã là $\mathcal{O}/(x^N, y^N)$. Số chiều của nó là $N^2$.
+Vậy $\mathcal{O}/(f, g)$ là một vành thương của $\mathcal{O}/(x^N, y^N)$. Trong $k[x, y]/(x^N, y^N)$ mỗi đa thức có hạng tử tự do khác không đều khả nghịch, vì nó là một hằng số cộng với một phần tử lũy linh. Do đó vành này đã là $\mathcal{O}/(x^N, y^N)$. Số chiều của nó là $N^2$.
 :::
 
 ## Đếm các đơn thức

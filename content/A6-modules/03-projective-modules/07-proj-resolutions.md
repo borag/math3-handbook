@@ -54,7 +54,7 @@ The tests resolve $\mathbb{Z}^2/A\mathbb{Z}^2 \cong \mathbb{Z}/2 \oplus \mathbb{
 
 Over $R = k[x, y]$ the module $k = R/(x, y)$, on which $x$ and $y$ act as $0$, needs a longer resolution.
 
-::: theorem thm:proj-koszul (The Koszul resolution)
+::: theorem thm:proj-koszul (The Koszul resolution) {lean="none: exactness of the Koszul complex needs the complex and a long homotopy argument, which are not in Lean yet"}
 Let $R = k[x, y]$ with $k$ a field, and let $\varepsilon: R \to k$ send a polynomial to its constant term. The sequence
 $$ 0 \to R \xrightarrow{d_2} R^2 \xrightarrow{d_1} R \xrightarrow{\varepsilon} k \to 0, \qquad d_2(r) = \begin{pmatrix} -yr \\ xr \end{pmatrix}, \quad d_1\begin{pmatrix} a \\ b \end{pmatrix} = xa + yb , $$ {#eq:proj-koszul}
 is exact. So it is a free resolution of $k$ of length $2$.
@@ -74,7 +74,7 @@ The resolution @eq:proj-koszul is the case $n = 2$ of a general construction. Fo
 $$ d(e_{i_1} \wedge \cdots \wedge e_{i_p}) = \sum_{j = 1}^{p} (-1)^{j + 1} x_{i_j} \, e_{i_1} \wedge \cdots \wedge \widehat{e_{i_j}} \wedge \cdots \wedge e_{i_p} , $$
 where the hat marks the factor that is left out. For $n = 2$ it sends $e_1 \wedge e_2$ to $x_1e_2 - x_2e_1$ and $e_i$ to $x_i$, which is @eq:proj-koszul. For $R = k[x_1, \dots, x_n]$ the Koszul complex of $x_1, \dots, x_n$ is a free resolution of $k$ of length $n$. Hilbert proved that no module needs more [@hilbert1890].
 
-::: theorem thm:proj-syzygy (Hilbert's syzygy theorem)
+::: theorem thm:proj-syzygy (Hilbert's syzygy theorem) {lean="none: the Hilbert syzygy theorem is not in Mathlib"}
 Let $k$ be a field. Every finitely generated module over $k[x_1, \dots, x_n]$ has a free resolution of length at most $n$ by finitely generated free modules.
 :::
 
@@ -82,7 +82,7 @@ We state it without proof; A10 proves it.
 
 ## A resolution that never stops
 
-::: proposition prop:proj-periodic (A periodic resolution)
+::: proposition prop:proj-periodic (A periodic resolution) {lean="none: the periodic resolution needs an infinite complex and a proof that it is exact, which are not in Lean yet"}
 Let $k$ be a field, $R = k[x]/(x^2)$, and $\varepsilon: R \to k$, $a + bx \mapsto a$.
 
 1. The sequence $\cdots \xrightarrow{x} R \xrightarrow{x} R \xrightarrow{x} R \xrightarrow{\varepsilon} k \to 0$, with every map after $\varepsilon$ the multiplication by $x$, is a free resolution of $k$.
@@ -95,11 +95,11 @@ Let $k$ be a field, $R = k[x]/(x^2)$, and $\varepsilon: R \to k$, $a + bx \mapst
 2. Suppose $0 \to R^{n_t} \to \cdots \to R^{n_0} \to k \to 0$ is exact. Each term is a vector space over $k$ of finite dimension, and $\dim_k R^{n_i} = 2n_i$. The alternating sum of the dimensions in an exact sequence is $0$ (@exr:exsq-alternating), so $1 = \dim_k k = 2n_0 - 2n_1 + 2n_2 - \cdots \pm 2n_t$. The right side is even, which is impossible.
 :::
 
+@fig:proj-periodic draws the resolution. The ring $k[x]/(x^2)$ is not a polynomial ring, and Hilbert's theorem fails for it. The ring $R$ is local (@exr:proj-kaplansky, part 4), so every finitely generated projective $R$-module is free by @exr:proj-kaplansky, so part 2 also rules out finite projective resolutions by finitely generated modules. A10 measures this with the projective dimension: $k$ has projective dimension $1$ over $k[x]$, $2$ over $k[x, y]$, and infinite projective dimension over $k[x]/(x^2)$.
+
 ::: figure fig:proj-periodic {fig=a6-proj-periodic width=0.95}
 Over $R = k[x]/(x^2)$, multiplication by $x$ sends $1 \mapsto x$ and $x \mapsto 0$. Its kernel and its image are both the line $kx$, which is also the kernel of the augmentation $\varepsilon: R \to k$. So $\cdots \to R \xrightarrow{x} R \xrightarrow{x} R \xrightarrow{\varepsilon} k \to 0$ is a free resolution of $k$ that never stops.
 :::
-
-@fig:proj-periodic draws the resolution. The ring $k[x]/(x^2)$ is not a polynomial ring, and Hilbert's theorem fails for it. The ring $R$ is local (@exr:proj-kaplansky, part 4), so every finitely generated projective $R$-module is free by @exr:proj-kaplansky, so part 2 also rules out finite projective resolutions by finitely generated modules. A10 measures this with the projective dimension: $k$ has projective dimension $1$ over $k[x]$, $2$ over $k[x, y]$, and infinite projective dimension over $k[x]/(x^2)$.
 
 ::: check chk:proj-resolutions
 1. Write a free resolution of $\mathbb{Z}/4 \oplus \mathbb{Z}/6$ over $\mathbb{Z}$.

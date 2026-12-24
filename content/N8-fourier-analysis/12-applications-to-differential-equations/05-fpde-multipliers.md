@@ -13,6 +13,9 @@ Let $m$ be a function on $\mathbb{R}^n$. The operator $T_m$ takes $u$ to the inv
 The function $m$ is a **Fourier multiplier**, and $T_m$ is the operator with the multiplier $m$.
 :::
 
+::: lean def:fpde-multiplier
+:::
+
 If both cases apply to $m$, they agree on $L^2(\mathbb{R}^n)$ by @thm:tdis-l2-restriction. In both cases $T_m T_k = T_{mk}$, so these operators commute. In the second case Plancherel's theorem gives $\lVert T_m f \rVert_2 \le \lVert m \rVert_\infty \lVert f \rVert_2$, and @exr:fpde-multiplier-norm shows that $\lVert m \rVert_\infty$ is the norm of $T_m$.
 
 The heat, wave and Schrödinger factors are in case 1. The factor $e^{-2\pi y|\xi|}$ of the half-plane and the multiplier $-i \operatorname{sgn}(\xi)$ of the Hilbert transform are only in case 2. @fig:fpde-multiplier compares three of them.
@@ -30,11 +33,14 @@ Three multipliers on the line at the time $0.1$: heat, $e^{-4\pi^2 t \xi^2}$, th
 Part 2 is the rule for derivatives (@prop:tdis-rules), and part 1 is the case $\sum_j (2\pi i \xi_j)^2 = -4\pi^2 |\xi|^2$.
 :::
 
+::: lean prop:fpde-laplacian-multiplier
+:::
+
 ## An elliptic equation
 
 To solve $u - \Delta u = f$ we divide by $1 + 4\pi^2 |\xi|^2$, which has no zero. An operator like $1 - \Delta$, whose multiplier is in absolute value at least a constant times $|\xi|^2$ for large $|\xi|$, is called *elliptic*. The next theorem gives $u$ two derivatives more than $f$.
 
-::: theorem thm:fpde-elliptic (Two derivatives gained)
+::: theorem thm:fpde-elliptic (Two derivatives gained) {lean="none: Mathlib has Bessel potentials and Sobolev spaces for the operator 1 minus (2 pi) to the power -2 times the Laplacian, but not the solution of u minus the Laplacian of u equal to f with these bounds"}
 Let $f \in \mathcal{S}'(\mathbb{R}^n)$. There is exactly one $u \in \mathcal{S}'(\mathbb{R}^n)$ with $u - \Delta u = f$. It is given by $\hat u = \frac{\hat f}{1 + 4\pi^2 |\xi|^2}$. If $f \in H^s(\mathbb{R}^n)$ for some $s \in \mathbb{R}$, then $u \in H^{s + 2}(\mathbb{R}^n)$ and
 $$ \lVert u \rVert_{H^{s + 2}} \le \lVert f \rVert_{H^s} \le 4\pi^2 \lVert u \rVert_{H^{s + 2}} . $$ {#eq:fpde-elliptic}
 If $f \in \mathcal{S}(\mathbb{R}^n)$, then $u \in \mathcal{S}(\mathbb{R}^n)$.

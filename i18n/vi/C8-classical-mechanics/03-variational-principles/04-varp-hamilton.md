@@ -1,7 +1,7 @@
 ---
 title: "Nguyên lý Hamilton"
 source: content/C8-classical-mechanics/03-variational-principles/04-varp-hamilton.md
-source_hash: "e332652b"
+source_hash: "5fda990b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $(Q, L)$ là một hệ Lagrange của Chương 2, với $L$ trơn trên $TQ
 Một **phiếm hàm tác dụng** của $(Q, L)$ cho mỗi đường cong trơn $\gamma \colon [a, b] \to Q$ số
 $$ S(\gamma) = \int_a^b L(\gamma(t), \gamma'(t), t) \, dt , $$ {#eq:varp-action}
 là tác dụng của nó. Một biến phân của $\gamma$ với hai đầu cố định là một ánh xạ trơn $(-\varepsilon, \varepsilon) \times [a, b] \to Q$, $(s, t) \mapsto \gamma_s(t)$, với $\gamma_0 = \gamma$, $\gamma_s(a) = \gamma(a)$ và $\gamma_s(b) = \gamma(b)$. Đường cong $\gamma$ là dừng đối với $S$ nếu $S(\gamma_s)$ có đạo hàm $0$ tại $s = 0$ với mỗi biến phân ấy.
+:::
+
+::: lean def:varp-action
 :::
 
 Với một hệ tự nhiên, $L = T - U$. Tác dụng là tích phân của động năng trừ thế năng, không phải của năng lượng toàn phần. Hai đầu và các thời điểm $a$, $b$ được giữ cố định, và các đường cong được biến đổi không cần có năng lượng của $\gamma$.
@@ -38,6 +41,9 @@ Cho $h$ chạy qua các hàm $C^1$ trên $[0, T]$ có $h(0) = h(T) = 0$.
 3. Nếu $T > \pi$, thì $I$ nhận cả giá trị âm và giá trị dương. Chuyển động không làm cho tác dụng nhỏ nhất, cũng không làm cho nó lớn nhất.
 :::
 
+::: lean prop:varp-short-minimum
+:::
+
 Chứng minh là @exr:varp-short-minimum. Trường hợp $T = \pi$ còn đặc biệt theo một cách nữa. Mọi chuyển động có $x(0) = 0$ đều có $x(\pi) = 0$. Vậy có vô số chuyển động nối $0$ với $0$ trong thời gian $\pi$, và không chuyển động nào nối $0$ với $1$.
 
 ::: example ex:varp-oscillator (Các thời gian 1 và 4)
@@ -60,7 +66,7 @@ Nguyên lý Hamilton cũng cho một phương pháp số. Cho $L = \frac12 v^2 -
 $$ S_h(q_1, \dots, q_{n-1}) = \sum_{j=0}^{n-1} \Big( \frac{(q_{j+1} - q_j)^2}{2h} - h\,\frac{U(q_j) + U(q_{j+1})}{2} \Big) . $$ {#eq:varp-discrete-action}
 Nó là một hàm của $n - 1$ số, và
 $$ \frac{\partial S_h}{\partial q_j} = -\frac{q_{j+1} - 2q_j + q_{j-1}}{h} - h\,U'(q_j) . $$ {#eq:varp-discrete-gradient}
-Một không điểm của gradien là nghiệm của $(q_{j+1} - 2q_j + q_{j-1})/h^2 = -U'(q_j)$. Đây là phương trình Newton với đạo hàm cấp hai được thay bằng một tỉ sai phân. Ma trận Hesse của $S_h$ là ba đường chéo, với $2/h - hU''(q_j)$ trên đường chéo và $-1/h$ bên cạnh nó. Phương pháp Newton giải một hệ ba đường chéo trong mỗi vòng, bằng phép khử như trong @alg:bvp-tridiagonal.
+Một không điểm của gradient là nghiệm của $(q_{j+1} - 2q_j + q_{j-1})/h^2 = -U'(q_j)$. Đây là phương trình Newton với đạo hàm cấp hai được thay bằng một tỉ sai phân. Ma trận Hesse của $S_h$ là ba đường chéo, với $2/h - hU''(q_j)$ trên đường chéo và $-1/h$ bên cạnh nó. Phương pháp Newton giải một hệ ba đường chéo trong mỗi vòng, bằng phép khử như trong @alg:bvp-tridiagonal.
 
 ::: algorithm alg:varp-discrete-action (Một điểm dừng của tác dụng rời rạc)
 1. đầu vào: $U'$, $U''$, hai đầu $q_a$, $q_b$, thời gian $T > 0$, số bước $n \ge 2$, một sai số cho phép $\varepsilon > 0$

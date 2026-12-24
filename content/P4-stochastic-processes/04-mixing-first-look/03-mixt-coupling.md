@@ -15,11 +15,14 @@ $$ d(t) \le \bar d(t) \le \max_{x, y \in S} \mathbb{P}(T_{x, y} > t) . $$
 The pair $(X_t, Y_t)$ is a coupling of the laws $P^t(x, \cdot)$ and $P^t(y, \cdot)$. The coupling inequality of P1 (@lem:coupling-inequality) gives $d_{TV}(P^t(x, \cdot), P^t(y, \cdot)) \le \mathbb{P}(X_t \ne Y_t)$. If $X_t \ne Y_t$, then $T_{x, y} > t$. Take the maximum over $x$ and $y$, and use $d(t) \le \bar d(t)$.
 :::
 
+::: lean thm:mixt-coupling-bound
+:::
+
 A coupling is usually built step by step: a rule moves the pair, and each of the two moves by $P$ if we look at it by itself. The rule may let the two walks move together once they have met. Then $T_{x, y}$ is the first time with $X_t = Y_t$. The theorem turns the analysis of a matrix into the design of a rule, and a good rule makes the two copies meet fast.
 
 ## The cycle
 
-::: proposition prop:mixt-cycle (The lazy walk on the cycle)
+::: proposition prop:mixt-cycle (The lazy walk on the cycle) {lean="none: the lower and upper bounds for the cycle need the coupling time of two walks, which is not in Lean yet"}
 Let $n \ge 3$. The lazy walk on $\mathbb{Z}_n$ has $d(t) \le \frac{n^2}{4t}$ for each $t \ge 1$, and so $t_{\mathrm{mix}}(\frac14) \le n^2$. For $n \ge 5$ also $t_{\mathrm{mix}}(\frac14) > \frac{n^2}{64}$.
 :::
 
@@ -28,7 +31,7 @@ Plan: in the coupling exactly one walk moves in each step (@fig:mixt-cycle-coupl
 
 *Upper bound.* Let the walks be at different states. A fair coin chooses the walk that moves, and a second fair coin its direction. The other walk stays. Each walk moves with probability $\frac12$ and then in each direction with probability $\frac12$, so each is a lazy walk. After the first meeting they move together.
 
-Let $k \in \{1, \ldots, n - 1\}$ be the distance from $x$ to $y$ counted in the positive direction. The difference $D_t$ of the two walks changes by $+1$ or $-1$ in each step, with probability $\frac12$ each, and they meet when it reaches $0$ or $n$. So $T_{x, y}$ is the length of the fair gambler's game from $k$ with the ends $0$ and $n$. Its mean is $k(n - k) \le \frac{n^2}{4}$ (P1, @prop:gamblers-ruin). Markov's inequality gives $\mathbb{P}(T_{x, y} > t) \le \frac{n^2}{4t}$, and @thm:mixt-coupling-bound applies. For $t = n^2$ the bound is $\frac14$.
+Let $k \in \{1, \ldots, n - 1\}$ be the distance from $x$ to $y$ counted in the positive direction. The difference $D_t$ of the two walks changes by $+1$ or $-1$ in each step, with probability $\frac12$ each, and they meet when it reaches $0$ or $n$. So $T_{x, y}$ is the length of the fair gambler's game from $k$ with the ends $0$ and $n$. Its mean is $k(n - k) \le \frac{n^2}{4}$ (@prop:gamblers-ruin). Markov's inequality gives $\mathbb{P}(T_{x, y} > t) \le \frac{n^2}{4t}$, and @thm:mixt-coupling-bound applies. For $t = n^2$ the bound is $\frac14$.
 
 *Lower bound.* Write $X_t = S_t \bmod n$ with a lazy walk $S_t$ on $\mathbb{Z}$ from $0$. Its steps have the mean $0$ and the variance $\frac12$, so $\operatorname{Var}(S_t) = \frac t2$. Let $A$ be the set of the states $y \bmod n$ with $|y| < \frac n4$. A check of $n = 4m + r$ for $r = 0, 1, 2, 3$ shows that $A$ has at most $\frac{n + 1}{2}$ elements. If $X_t \notin A$, then $|S_t| \ge \frac n4$, and by Chebyshev's inequality
 $$ \mathbb{P}_0(X_t \notin A) \le \frac{t/2}{(n/4)^2} = \frac{8t}{n^2} . $$
@@ -51,7 +54,7 @@ The lazy walk on the hypercube $\{0, 1\}^n$ stays with probability $\frac12$ and
 
 The new bit differs from the old one with probability $\frac12$, so each neighbour is reached with probability $\frac{1}{2n}$. The stationary law is uniform on the $2^n$ states.
 
-::: proposition prop:mixt-hypercube (The lazy walk on the hypercube)
+::: proposition prop:mixt-hypercube (The lazy walk on the hypercube) {lean="none: the proof needs a coupling of the walk on the hypercube with the coupon collector time, which is not in Lean yet"}
 For the lazy walk on $\{0, 1\}^n$ and $t \ge 0$,
 $$ d(t) \le n \Big( 1 - \frac1n \Big)^t \le n e^{-t/n} . $$
 So $t_{\mathrm{mix}}(\varepsilon) \le \lceil n \log n + n \log \frac1\varepsilon \rceil$.

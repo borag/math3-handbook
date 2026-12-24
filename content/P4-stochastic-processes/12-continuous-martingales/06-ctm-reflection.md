@@ -4,7 +4,7 @@ title: The reflection principle
 
 In this section $d = 1$. Let $\tau$ be a stopping time. Follow the path up to $\tau$, and reflect the rest at the level $B_\tau$ (@fig:ctm-reflection). The motion after $\tau$ is symmetric and does not depend on the past, so the new path has the same law. D1 does this for paths of a walk (@thm:reflection-principle) and P3 for a random walk (@thm:brown-walk-reflection).
 
-::: theorem thm:ctm-reflection (Reflection principle for Brownian motion)
+::: theorem thm:ctm-reflection (Reflection principle for Brownian motion) {lean="none: the proof rests on the strong Markov property of Brownian motion, which is not in Lean yet"}
 Let $\tau$ be a stopping time for $(\mathcal{F}_{t+})$. Then the reflected process
 $$ \widetilde{B}_t = \begin{cases} B_t & \text{if } t \le \tau , \\ 2 B_\tau - B_t & \text{if } t > \tau \end{cases} $$ {#eq:ctm-reflected}
 is a Brownian motion. This is the **reflection principle for Brownian motion**.
@@ -13,7 +13,7 @@ is a Brownian motion. This is the **reflection principle for Brownian motion**.
 ::: proof
 First let $\tau < \infty$ almost surely. Let $Y_t = B_{\tau \wedge t}$ and $W_t = B_{\tau + t} - B_\tau$. Then
 $$ B_t = Y_t + W_{\max(t - \tau, 0)} , \qquad \widetilde{B}_t = Y_t - W_{\max(t - \tau, 0)} . $$
-The time $\tau$ and all $Y_t$ are $\mathcal{F}_{\tau+}$-measurable. By @thm:ctm-strong-markov, $W$ is a Brownian motion independent of $(\tau, Y)$, and so is $-W$ (P3, @thm:brown-invariance). Hence $(\tau, Y, W)$ and $(\tau, Y, -W)$ have the same law. The value $W_{\max(t - \tau, 0)}$ is the limit of $W_{\lceil n \max(t - \tau, 0) \rceil / n}$, so it is a measurable function of $\tau$ and countably many $W_r$. So $B$ and $\widetilde{B}$ are the images of these two triples under one measurable map, and they have the same finite-dimensional laws. The paths of $\widetilde{B}$ are continuous.
+The time $\tau$ and all $Y_t$ are $\mathcal{F}_{\tau+}$-measurable. By @thm:ctm-strong-markov, $W$ is a Brownian motion independent of $(\tau, Y)$, and so is $-W$ (@thm:brown-invariance). Hence $(\tau, Y, W)$ and $(\tau, Y, -W)$ have the same law. The value $W_{\max(t - \tau, 0)}$ is the limit of $W_{\lceil n \max(t - \tau, 0) \rceil / n}$, so it is a measurable function of $\tau$ and countably many $W_r$. So $B$ and $\widetilde{B}$ are the images of these two triples under one measurable map, and they have the same finite-dimensional laws. The paths of $\widetilde{B}$ are continuous.
 
 For a general $\tau$ let $T > 0$, and use this result for $\tau \wedge T$. The path reflected at $\tau \wedge T$ agrees with $\widetilde{B}$ on $[0, T]$. So $\widetilde{B}$ has the finite-dimensional laws of $B$ on each $[0, T]$.
 :::
@@ -26,7 +26,7 @@ A simulated path from numpy seed $32$ and its reflection after the first time $T
 
 Let $M_t = \max_{s \le t} B_s$, and let $T_a = \inf\{t \ge 0 : B_t = a\}$. For $a \ge 0$ the events $\{M_t \ge a\}$ and $\{T_a \le t\}$ are equal.
 
-::: corollary cor:ctm-maximum (The maximum and the end value)
+::: corollary cor:ctm-maximum (The maximum and the end value) {lean="none: the proof rests on the reflection principle for Brownian motion, which is not in Lean yet"}
 Let $t > 0$.
 
 1. For $a \ge 0$ and $x \le a$ we have $\mathbb{P}(M_t \ge a, \, B_t \le x) = \mathbb{P}(B_t \ge 2a - x)$.
@@ -74,11 +74,14 @@ func Passage(rng *rand.Rand, a, h float64, n int, bridge bool) int {
 ```
 :::
 
+::: lean alg:ctm-passage
+:::
+
 With $10^5$ paths and seed $3$, the fraction with $M_1 \ge 1$ is $0.3163$ for $50$ steps. Without the bridge step it is $0.2821$. For a single step it is $0.3157$ with the bridge step and $0.1598$ without it.
 
 ## Passage times
 
-::: proposition prop:ctm-first-passage (Passage times)
+::: proposition prop:ctm-first-passage (Passage times) {lean="none: the proof rests on the joint law of the maximum and the final value, which is not in Lean yet"}
 1. For $a > 0$ the time $T_a$ is finite almost surely and has the law of $a^2 / B_1^2$. Its density is $\frac{a}{\sqrt{2 \pi t^3}} \, e^{-a^2/(2t)}$ for $t > 0$, and $\mathbb{E}[T_a] = \infty$.
 2. For $a \ge 0$ and $\lambda \ge 0$ we have $\mathbb{E}[e^{-\lambda T_a}] = e^{-a \sqrt{2 \lambda}}$.
 3. The process $(T_a)_{a \ge 0}$ has independent increments, $T_b - T_a$ has the law of $T_{b-a}$ for $a < b$, and its paths are increasing and left-continuous. The process $T_{a+} = \inf\{t : B_t > a\}$ is a modification of it that is a [[levy-process|Lévy process]].
@@ -104,7 +107,7 @@ So $K_t$ has the law of $\big\lfloor \tfrac12 \lvert B_t \rvert \big\rfloor$. Th
 
 ## The last zero
 
-::: proposition prop:ctm-arcsine-last-zero (Arcsine law for the last zero)
+::: proposition prop:ctm-arcsine-last-zero (Arcsine law for the last zero) {lean="none: the proof rests on the joint law of the maximum and the final value, which is not in Lean yet"}
 Let $g = \sup\{t \le 1 : B_t = 0\}$. For $0 \le s \le 1$,
 $$ \mathbb{P}(g \le s) = \frac2\pi \arcsin \sqrt s . $$ {#eq:ctm-arcsine}
 The law with this distribution function is the **arcsine law**. Its density is $\frac{1}{\pi \sqrt{s (1 - s)}}$ on $(0, 1)$, its mean is $\frac12$ and its variance is $\frac18$.
@@ -141,6 +144,9 @@ func LastZero(rng *rand.Rand, n int) (last int) {
     return last
 }
 ```
+:::
+
+::: lean alg:ctm-last-zero
 :::
 
 ::: check chk:ctm-reflection

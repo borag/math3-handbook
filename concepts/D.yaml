@@ -198,10 +198,10 @@
 - id: derangement
   term:
     en: derangement
-    vi: hoán vị không điểm cố định
+    vi: hoán vị không điểm bất động
   forms:
     en: [derangements]
-    vi: [các hoán vị không điểm cố định]
+    vi: [các hoán vị không điểm bất động]
   home: D1/05-inclusion-exclusion/03-derangements
   prerequisites: [permutation, inclusion-exclusion]
   mathlib: derangements
@@ -362,6 +362,7 @@
     vi: đồ thị đơn
   forms:
     en: [simple graphs, graph, graphs]
+    vi: [đồ thị]
   home: D1/09-graphs/02-simple-graphs
   prerequisites: [set, subset]
   mathlib: SimpleGraph
@@ -516,6 +517,7 @@
     vi: đẳng cấu đồ thị
   forms:
     en: [isomorphism, isomorphic, isomorphisms]
+    vi: [đẳng cấu]
   home: D1/09-graphs/06-isomorphism
   prerequisites: [simple-graph, bijective]
   mathlib: SimpleGraph.Iso
@@ -587,6 +589,7 @@
     vi: thành phần liên thông
   forms:
     en: [connected components, component, components]
+    vi: [thành phần]
   home: D1/10-connectivity/02-connected-components
   prerequisites: [connected-graph, equivalence-class]
   mathlib: SimpleGraph.ConnectedComponent
@@ -775,6 +778,7 @@
     vi: clique
   forms:
     en: [cliques, clique number]
+    vi: [số clique]
   home: D1/13-colorings-planar/01-vertex-colorings
   prerequisites: [simple-graph, complete-graph, subset]
   mathlib: SimpleGraph.IsClique
@@ -784,6 +788,7 @@
     vi: tập độc lập
   forms:
     en: [independent sets, independence number]
+    vi: [số độc lập]
   home: D1/13-colorings-planar/01-vertex-colorings
   prerequisites: [simple-graph, adjacent-vertices, subset]
   mathlib: SimpleGraph.IsIndepSet
@@ -4436,10 +4441,10 @@
 - id: strictly-balanced-graph
   term:
     en: strictly balanced graph
-    vi: đồ thị cân bằng chặt
+    vi: đồ thị cân bằng ngặt
   forms:
     en: [strictly balanced graphs]
-    vi: [các đồ thị cân bằng chặt]
+    vi: [các đồ thị cân bằng ngặt]
   home: D4/04-random-graphs/03-gnp-subgraphs
   prerequisites: [balanced-graph]
 - id: giant-component
@@ -4547,10 +4552,10 @@
 - id: certifiable-function
   term:
     en: certifiable function
-    vi: hàm có chứng nhận
+    vi: hàm có chứng chỉ
   forms:
     en: [certifiable functions]
-    vi: [các hàm có chứng nhận]
+    vi: [các hàm có chứng chỉ]
   home: D4/07-exposure-martingales/05-expo-talagrand
   prerequisites: [talagrand-inequality, median]
 - id: up-set
@@ -5333,10 +5338,10 @@
 - id: error-evaluator-polynomial
   term:
     en: error evaluator polynomial
-    vi: đa thức định giá lỗi
+    vi: đa thức tính giá trị lỗi
   forms:
     en: [error evaluator polynomials, error evaluator]
-    vi: [các đa thức định giá lỗi]
+    vi: [các đa thức tính giá trị lỗi]
   home: D5/08-berlekamp-welch/03-bwd-syndromes
   prerequisites: [error-locator-polynomial]
 - id: key-equation
@@ -5638,3 +5643,408 @@
     vi: thuật toán Guruswami-Sudan
   home: D5/13-list-decoding/06-ldec-gs
   prerequisites: [sudan-algorithm, point-multiplicity]
+# D7 Extremal Combinatorics
+# Chapter 2 The Erdős-Stone-Simonovits theorem
+- id: hypergraph-turan-density
+  term:
+    en: Turán density of a hypergraph
+    vi: mật độ Turán của siêu đồ thị
+  forms:
+    en: [Turán densities of hypergraphs]
+    vi: [các mật độ Turán của siêu đồ thị]
+  home: D7/02-erdos-stone-simonovits/02-esst-density
+  prerequisites: [turan-density, uniform-hypergraph]
+- id: supersaturation
+  term:
+    en: supersaturation
+    vi: siêu bão hòa
+  home: D7/02-erdos-stone-simonovits/02-esst-density
+  prerequisites: [hypergraph-turan-density]
+- id: complete-partite-hypergraph
+  term:
+    en: complete k-partite hypergraph
+    vi: siêu đồ thị k-phần đầy đủ
+  forms:
+    en: [complete k-partite hypergraphs]
+    vi: [các siêu đồ thị k-phần đầy đủ]
+  home: D7/02-erdos-stone-simonovits/03-esst-partite
+  prerequisites: [uniform-hypergraph, complete-multipartite-graph]
+- id: erdos-stone-theorem
+  term:
+    en: Erdős-Stone theorem
+    vi: định lý Erdős-Stone
+  home: D7/02-erdos-stone-simonovits/04-esst-blowup
+  prerequisites: [supersaturation, complete-partite-hypergraph, turan-graph]
+- id: hypergraph-jump
+  term:
+    en: jump
+    vi: điểm nhảy
+  forms:
+    en: [jumps]
+    vi: [các điểm nhảy]
+  home: D7/02-erdos-stone-simonovits/08-esst-jumps
+  prerequisites: [hypergraph-turan-density]
+# Chapter 1 Stability and the removal of edges
+- id: clique-supersaturation
+  term:
+    en: supersaturation of cliques
+    vi: siêu bão hòa clique
+  home: D7/01-turan-stability/02-tstb-supersaturation
+  prerequisites: [complete-graph, turan-graph]
+- id: degree-majorization
+  term:
+    en: degree majorization
+    vi: tính trội về bậc
+  home: D7/01-turan-stability/03-tstb-majorization
+  prerequisites: [vertex-degree]
+- id: edit-distance-graphs
+  term:
+    en: edit distance of graphs
+    vi: khoảng cách chỉnh sửa của đồ thị
+  home: D7/01-turan-stability/05-tstb-stability
+  prerequisites: [simple-graph]
+- id: turan-stability-theorem
+  term:
+    en: stability theorem
+    vi: định lý ổn định
+  home: D7/01-turan-stability/05-tstb-stability
+  prerequisites: [turan-graph, edit-distance-graphs]
+- id: andrasfai-erdos-sos-theorem
+  term:
+    en: Andrásfai-Erdős-Sós theorem
+    vi: định lý Andrásfai-Erdős-Sós
+  home: D7/01-turan-stability/06-tstb-minimum-degree
+  prerequisites: [vertex-degree, chromatic-number]
+# Chapter 3 Bipartite Turán problems
+- id: zarankiewicz-function
+  term:
+    en: Zarankiewicz function
+    vi: hàm Zarankiewicz
+  home: D7/03-bipartite-turan/01-zara-opening
+  prerequisites: [complete-bipartite-graph, bipartite-graph]
+- id: kovari-sos-turan-theorem
+  term:
+    en: Kővári-Sós-Turán theorem
+    vi: định lý Kővári-Sós-Turán
+  home: D7/03-bipartite-turan/02-zara-matrix
+  prerequisites: [zarankiewicz-function, extremal-number]
+- id: norm-graph
+  term:
+    en: norm graph
+    vi: đồ thị chuẩn
+  forms:
+    en: [norm graphs]
+    vi: [các đồ thị chuẩn]
+  home: D7/03-bipartite-turan/04-zara-norm-graph
+  prerequisites: [simple-graph]
+- id: theta-graph
+  term:
+    en: theta graph
+    vi: đồ thị theta
+  forms:
+    en: [theta graphs]
+    vi: [các đồ thị theta]
+  home: D7/03-bipartite-turan/05-zara-even-cycles
+  prerequisites: [cycle-graph]
+- id: unit-distance-graph
+  term:
+    en: unit distance graph
+    vi: đồ thị khoảng cách đơn vị
+  forms:
+    en: [unit distance graphs]
+    vi: [các đồ thị khoảng cách đơn vị]
+  home: D7/03-bipartite-turan/08-zara-unit-distances
+  prerequisites: [simple-graph]
+# Chapter 4 Szemerédi's regularity lemma
+- id: edge-density
+  term:
+    en: edge density
+    vi: mật độ cạnh
+  home: D7/04-regularity-lemma/02-szrl-regular-pairs
+  prerequisites: [simple-graph]
+- id: epsilon-regular-pair
+  term:
+    en: ε-regular pair
+    vi: cặp ε-chính quy
+  forms:
+    en: [ε-regular pairs]
+  home: D7/04-regularity-lemma/02-szrl-regular-pairs
+  prerequisites: [edge-density]
+- id: partition-energy
+  term:
+    en: energy of a partition
+    vi: năng lượng của phân hoạch
+  home: D7/04-regularity-lemma/03-szrl-energy
+  prerequisites: [edge-density, partition]
+- id: regular-partition
+  term:
+    en: regular partition
+    vi: phân hoạch chính quy
+  forms:
+    en: [regular partitions]
+  home: D7/04-regularity-lemma/03-szrl-energy
+  prerequisites: [epsilon-regular-pair, partition]
+- id: szemeredi-regularity-lemma
+  term:
+    en: Szemerédi's regularity lemma
+    vi: bổ đề chính quy Szemerédi
+  home: D7/04-regularity-lemma/04-szrl-regularity
+  prerequisites: [regular-partition, partition-energy]
+- id: equitable-partition
+  term:
+    en: equitable partition
+    vi: phân hoạch cân bằng
+  forms:
+    en: [equitable partitions]
+  home: D7/04-regularity-lemma/04-szrl-regularity
+  prerequisites: [partition]
+- id: reduced-graph
+  term:
+    en: reduced graph
+    vi: đồ thị rút gọn
+  forms:
+    en: [reduced graphs]
+  home: D7/04-regularity-lemma/04-szrl-regularity
+  prerequisites: [regular-partition]
+- id: half-graph
+  term:
+    en: half graph
+    vi: đồ thị nửa
+  forms:
+    en: [half graphs]
+  home: D7/04-regularity-lemma/05-szrl-bounds
+  prerequisites: [bipartite-graph]
+- id: weak-regularity-lemma
+  term:
+    en: weak regularity lemma
+    vi: bổ đề chính quy yếu
+  home: D7/04-regularity-lemma/06-szrl-weak
+  prerequisites: [edge-density, partition-energy]
+- id: quasirandom-graph
+  term:
+    en: quasirandom graph
+    vi: đồ thị tựa ngẫu nhiên
+  forms:
+    en: [quasirandom graphs]
+  home: D7/04-regularity-lemma/07-szrl-quasirandom
+  prerequisites: [edge-density, graph-spectrum]
+# Chapter 5 Counting and removal lemmas
+- id: triangle-removal-lemma
+  term:
+    en: triangle removal lemma
+    vi: bổ đề xóa bỏ tam giác
+  home: D7/05-counting-removal/02-rmvl-triangle-removal
+  prerequisites: [szemeredi-regularity-lemma, edit-distance-graphs]
+- id: ruzsa-szemeredi-theorem
+  term:
+    en: Ruzsa-Szemerédi theorem
+    vi: định lý Ruzsa-Szemerédi
+  home: D7/05-counting-removal/03-rmvl-ruzsa-szemeredi
+  prerequisites: [triangle-removal-lemma, uniform-hypergraph]
+- id: corners-theorem
+  term:
+    en: corners theorem
+    vi: định lý về các góc
+  home: D7/05-counting-removal/04-rmvl-corners
+  prerequisites: [triangle-removal-lemma]
+- id: embedding-lemma
+  term:
+    en: embedding lemma
+    vi: bổ đề nhúng
+  home: D7/05-counting-removal/05-rmvl-graph-removal
+  prerequisites: [reduced-graph, complete-multipartite-graph]
+- id: counting-lemma
+  term:
+    en: counting lemma
+    vi: bổ đề đếm
+  home: D7/05-counting-removal/05-rmvl-graph-removal
+  prerequisites: [embedding-lemma]
+- id: graph-removal-lemma
+  term:
+    en: graph removal lemma
+    vi: bổ đề xóa bỏ đồ thị
+  home: D7/05-counting-removal/05-rmvl-graph-removal
+  prerequisites: [counting-lemma, triangle-removal-lemma]
+- id: color-critical-graph
+  term:
+    en: color-critical graph
+    vi: đồ thị có cạnh tới hạn
+  forms:
+    en: [color-critical graphs]
+    vi: [các đồ thị có cạnh tới hạn]
+  home: D7/05-counting-removal/07-rmvl-critical
+  prerequisites: [chromatic-number, turan-stability-theorem]
+- id: property-testing
+  term:
+    en: property testing
+    vi: kiểm tra tính chất
+  home: D7/05-counting-removal/08-rmvl-testing
+  prerequisites: [randomized-algorithm, edit-distance-graphs, triangle-removal-lemma]
+# D7 Chapter 6 Set systems
+- id: sperner-family
+  term:
+    en: Sperner family
+    vi: họ Sperner
+  forms:
+    en: [Sperner families]
+    vi: [các họ Sperner]
+  home: D7/06-set-systems/02-sset-sperner
+  prerequisites: [power-set]
+- id: lym-inequality
+  term:
+    en: LYM inequality
+    vi: bất đẳng thức LYM
+  home: D7/06-set-systems/02-sset-sperner
+  prerequisites: [sperner-family, binomial-coefficient]
+- id: sperner-theorem
+  term:
+    en: Sperner's theorem
+    vi: định lý Sperner
+  home: D7/06-set-systems/02-sset-sperner
+  prerequisites: [sperner-family, lym-inequality]
+- id: symmetric-chain-decomposition
+  term:
+    en: symmetric chain decomposition
+    vi: phân tích thành xích đối xứng
+  forms:
+    en: [symmetric chain decompositions]
+    vi: [các phân tích thành xích đối xứng]
+  home: D7/06-set-systems/03-sset-symmetric-chains
+  prerequisites: [power-set, binomial-coefficient]
+- id: intersecting-family
+  term:
+    en: intersecting family
+    vi: họ giao nhau
+  forms:
+    en: [intersecting families]
+    vi: [các họ giao nhau]
+  home: D7/06-set-systems/04-sset-intersecting
+  prerequisites: [power-set]
+- id: erdos-ko-rado-theorem
+  term:
+    en: Erdős-Ko-Rado theorem
+    vi: định lý Erdős-Ko-Rado
+  home: D7/06-set-systems/04-sset-intersecting
+  prerequisites: [intersecting-family]
+- id: compression-set-family
+  term:
+    en: compression
+    vi: phép nén
+  forms:
+    en: [compressions]
+    vi: [các phép nén]
+  home: D7/06-set-systems/04-sset-intersecting
+  prerequisites: [power-set]
+- id: shadow-set-family
+  term:
+    en: shadow
+    vi: bóng
+  forms:
+    en: [shadows]
+    vi: [các bóng]
+  home: D7/06-set-systems/06-sset-shadows
+  prerequisites: [power-set]
+- id: colexicographic-order
+  term:
+    en: colexicographic order
+    vi: thứ tự đối từ điển
+  home: D7/06-set-systems/06-sset-shadows
+  prerequisites: [total-order]
+- id: cascade-representation
+  term:
+    en: cascade representation
+    vi: biểu diễn thác
+  forms:
+    en: [cascade representations]
+    vi: [các biểu diễn thác]
+  home: D7/06-set-systems/06-sset-shadows
+  prerequisites: [binomial-coefficient, colexicographic-order]
+- id: kruskal-katona-theorem
+  term:
+    en: Kruskal-Katona theorem
+    vi: định lý Kruskal-Katona
+  home: D7/06-set-systems/07-sset-kruskal-katona
+  prerequisites: [shadow-set-family, colexicographic-order, compression-set-family]
+# D7 Chapter 7 Sunflowers
+- id: delta-system-method
+  term:
+    en: delta-system method
+    vi: phương pháp hệ delta
+  home: D7/07-sunflowers/05-sunf-delta-systems
+  prerequisites: [sunflower]
+- id: union-closed-family
+  term:
+    en: union-closed family
+    vi: họ đóng với phép hợp
+  forms:
+    en: [union-closed families]
+    vi: [các họ đóng với phép hợp]
+  home: D7/07-sunflowers/08-sunf-union-closed
+  prerequisites: [power-set]
+- id: union-closed-conjecture
+  term:
+    en: union-closed sets conjecture
+    vi: giả thuyết về họ đóng với phép hợp
+  home: D7/07-sunflowers/08-sunf-union-closed
+  prerequisites: [union-closed-family]
+# D7 Chapter 8 The linear algebra method
+- id: oddtown
+  term:
+    en: Oddtown
+    vi: thị trấn lẻ
+  home: D7/08-linear-algebra-method/02-ldim-oddtown
+  prerequisites: [prime-field, linear-independence]
+- id: nonuniform-fisher-inequality
+  term:
+    en: nonuniform Fisher inequality
+    vi: bất đẳng thức Fisher không đều
+  home: D7/08-linear-algebra-method/02-ldim-oddtown
+  prerequisites: [incidence-matrix, linear-independence]
+- id: graham-pollak-theorem
+  term:
+    en: Graham-Pollak theorem
+    vi: định lý Graham-Pollak
+  home: D7/08-linear-algebra-method/03-ldim-graham-pollak
+  prerequisites: [complete-graph, complete-bipartite-graph]
+- id: two-distance-set
+  term:
+    en: two-distance set
+    vi: tập hai khoảng cách
+  forms:
+    en: [two-distance sets]
+    vi: [các tập hai khoảng cách]
+  home: D7/08-linear-algebra-method/04-ldim-two-distance
+  prerequisites: [linear-independence]
+- id: ray-chaudhuri-wilson-theorem
+  term:
+    en: Ray-Chaudhuri-Wilson theorem
+    vi: định lý Ray-Chaudhuri-Wilson
+  home: D7/08-linear-algebra-method/05-ldim-intersections
+  prerequisites: [rank-of-matrix, intersecting-family]
+- id: frankl-wilson-theorem
+  term:
+    en: Frankl-Wilson theorem
+    vi: định lý Frankl-Wilson
+  home: D7/08-linear-algebra-method/05-ldim-intersections
+  prerequisites: [ray-chaudhuri-wilson-theorem, prime-field]
+- id: borsuk-problem
+  term:
+    en: Borsuk's problem
+    vi: bài toán Borsuk
+  home: D7/08-linear-algebra-method/07-ldim-borsuk
+  prerequisites: [set-diameter]
+- id: skew-set-pairs-theorem
+  term:
+    en: skew set-pairs theorem
+    vi: định lý cặp tập lệch
+  home: D7/08-linear-algebra-method/08-ldim-skew-pairs
+  prerequisites: [determinant]
+- id: weakly-saturated-graph
+  term:
+    en: weakly saturated graph
+    vi: đồ thị bão hòa yếu
+  forms:
+    en: [weakly saturated graphs]
+    vi: [các đồ thị bão hòa yếu]
+  home: D7/08-linear-algebra-method/08-ldim-skew-pairs
+  prerequisites: [complete-graph]

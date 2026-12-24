@@ -8,13 +8,16 @@ Often not all individuals are alike. A child is not an adult, and a person in a 
 A **multitype branching process** with the types $1, \ldots, d$ has for each type $i$ a law of a random vector $\xi^{(i)} = (\xi^{(i)}_1, \ldots, \xi^{(i)}_d)$ of nonnegative integers. An individual of type $i$ has $\xi^{(i)}_j$ children of type $j$, independently of all other individuals. The row vector $Z_n \in \{0, 1, \ldots\}^d$ counts the members of each type in generation $n$. The mean matrix $M$ has the entries $M_{ij} = \mathbb{E}[\xi^{(i)}_j]$, which we assume to be finite.
 :::
 
+::: lean def:brp-multitype
+:::
+
 Given $Z_n = z$, the mean of $Z_{n+1}$ is $zM$, so $\mathbb{E}[Z_n] = Z_0 M^n$ for a fixed start. Let $q_i$ be the extinction probability from one individual of type $i$, and
 $$ f_i(s) = \mathbb{E}\Big[ \prod_{j=1}^d s_j^{\xi^{(i)}_j} \Big] , \qquad s \in [0, 1]^d . $$
 The first generation gives $\mathbb{P}(Z_{n+1} = 0 \mid Z_0 = e_i) = f_i(s)$, where $s_j = \mathbb{P}(Z_n = 0 \mid Z_0 = e_j)$ and $e_i$ is one individual of type $i$. So with $f = (f_1, \ldots, f_d)$ the iterates $f_n(0)$ increase to $q = (q_1, \ldots, q_d)$, as for one type.
 
 Two things can go wrong. First, some type may never appear among the descendants of another type. We exclude this by the condition that $M$ is primitive: some power $M^k$ has only positive entries. Second, each individual may have exactly one child, almost surely. Then the line never dies out. We call such a process singular.
 
-::: lemma lem:brp-perron (The largest eigenvalue)
+::: lemma lem:brp-perron (The largest eigenvalue) {lean="none: the Perron-Frobenius theorem is not in Mathlib, which has only the definition Matrix.IsPrimitive"}
 Let $M$ be a primitive matrix with nonnegative entries. There are $\rho > 0$ and a vector $u$ with positive entries such that $Mu = \rho u$. Each eigenvalue $\lambda$ of $M$ has $\lvert \lambda \rvert \le \rho$.
 :::
 
@@ -24,7 +27,7 @@ Write $x \ge y$ if this holds in each entry. Let $\rho$ be the largest number $r
 
 This is a part of the theorem of Perron and Frobenius [@seneta2006, Chapter 1]. The number $\rho$ takes the place of $m$, and $u_i$ is a value for one individual of type $i$. The total value $Z_n \cdot u = \sum_i Z_{n,i} u_i$ grows by the factor $\rho$ on average.
 
-::: proposition prop:brp-multitype (Extinction with several types)
+::: proposition prop:brp-multitype (Extinction with several types) {lean="none: the proof rests on the Perron-Frobenius theorem, which is not in Lean yet"}
 Let $M$ be primitive, and let the process not be singular. If $\rho \le 1$, then $q_i = 1$ for each type $i$. If $\rho > 1$, then $q_i < 1$ for each type $i$.
 :::
 
@@ -43,7 +46,7 @@ The set $H$ of the $z$ with $z \cdot u = c$ is finite. From each $z \in H$ a typ
 ::: example ex:brp-two-types (Two groups that infect each other)
 Let the numbers of children be independent Poisson variables with the means
 $$ M = \begin{pmatrix} 0.9 & 0.6 \\ 0.2 & 0.5 \end{pmatrix} . $$
-For example, a person of type 1 infects a Poisson number of people with the mean $1.5$, and each of them is of type 1 with probability $0.6$, independently (P1, @exr:dl-poisson-thinning). The characteristic polynomial is $\lambda^2 - 1.4 \lambda + 0.33$, with the roots $1.1$ and $0.3$. So $\rho = 1.1 > 1$, and $u = (3, 1)$. Each type by itself would die out, since $0.9 < 1$ and $0.5 < 1$, but together they can survive. An individual of type 2 has only $0.7$ children on average, and still it can found an infinite line. The iteration gives $q_1 = 0.7909$ and $q_2 = 0.9227$. In the long run both types are equally frequent, because $(1, 1) M = 1.1 \, (1, 1)$.
+For example, a person of type 1 infects a Poisson number of people with the mean $1.5$, and each of them is of type 1 with probability $0.6$, independently (@exr:dl-poisson-thinning). The characteristic polynomial is $\lambda^2 - 1.4 \lambda + 0.33$, with the roots $1.1$ and $0.3$. So $\rho = 1.1 > 1$, and $u = (3, 1)$. Each type by itself would die out, since $0.9 < 1$ and $0.5 < 1$, but together they can survive. An individual of type 2 has only $0.7$ children on average, and still it can found an infinite line. The iteration gives $q_1 = 0.7909$ and $q_2 = 0.9227$. In the long run both types are equally frequent, because $(1, 1) M = 1.1 \, (1, 1)$.
 :::
 
 The last sentence uses the other half of the theory. If $\rho > 1$, $M$ is primitive and $v > 0$ is the row vector with $vM = \rho v$ and $v \cdot u = 1$, then $Z_n / \rho^n \to W v$ almost surely with one random number $W \ge 0$. Kesten and Stigum proved that $\mathbb{P}(W > 0) > 0$ if and only if $\mathbb{E}[\xi^{(i)}_j \log^+ \xi^{(i)}_j] < \infty$ for all $i, j$ [@kestenstigum1966]. We do not prove this.

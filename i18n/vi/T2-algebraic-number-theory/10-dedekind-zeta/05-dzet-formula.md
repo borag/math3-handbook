@@ -1,7 +1,7 @@
 ---
 title: "Công thức số lớp"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/05-dzet-formula.md
-source_hash: "30021786"
+source_hash: "9a22a39d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,9 +16,12 @@ $$ \zeta_K(s) = \sum_{\mathfrak{a}} \frac{1}{(\operatorname{N}\mathfrak{a})^s} =
 trong đó $\mathfrak{a}$ chạy qua các iđêan khác không của $\mathcal{O}_K$ và $a_m$ là số các iđêan có chuẩn $m$.
 :::
 
+::: lean def:dzet-zeta
+:::
+
 Theo @thm:dzet-ideal-count, ta có $a_1 + \dots + a_m = I_K(m) \leq C'm$ với một hằng số $C'$ nào đó. Vậy chuỗi hội tụ với $\operatorname{Re} s > 1$, và nó hội tụ tuyệt đối, vì $a_m \geq 0$. Với $K = \mathbb{Q}$, nó là hàm zeta $\zeta(s)$.
 
-::: proposition prop:dzet-euler (Tích Euler)
+::: proposition prop:dzet-euler (Tích Euler) {lean="none: Mathlib không có tích Euler trên các iđêan nguyên tố cho hàm zeta Dedekind, và chứng minh thì dài"}
 Với $\operatorname{Re} s > 1$
 $$ \zeta_K(s) = \prod_{\mathfrak{p}} \frac{1}{1 - (\operatorname{N}\mathfrak{p})^{-s}} , $$
 trong đó $\mathfrak{p}$ chạy qua các iđêan nguyên tố khác không của $\mathcal{O}_K$. Tích hội tụ tuyệt đối, và $\zeta_K(s) \neq 0$.
@@ -40,6 +43,9 @@ $$ \lim_{s \to 1}\,(s - 1)\zeta_K(s) = \frac{2^{r_1}(2\pi)^{r_2}h_KR_K}{w_K\sqrt
 Tổng của $m$ hệ số đầu tiên của $\zeta_K$ là $I_K(m)$. Theo @thm:dzet-ideal-count, có một hằng số $C$ với
 $$ \lvert I_K(m) - h_K\kappa_Km\rvert \leq C\,m^{1-1/n} \qquad \text{với mọi } m \geq 1 . $$
 Ở đây $0 \leq 1 - \frac1n < 1$. Vậy @thm:dzet-tauberian-easy áp dụng được với $c = h_K\kappa_K$ và $b = 1 - \frac1n$. Số $h_K\kappa_K$ là dương, và nó là vế phải của @eq:dzet-class-number-formula.
+:::
+
+::: lean thm:dzet-class-number-formula
 :::
 
 @fig:dzet-parts cho thấy mỗi nhân tử đến từ đâu. Vế trái được dựng từ các iđêan nguyên tố. Vế phải chứa các bất biến của trường từ các Chương 1 đến 7.

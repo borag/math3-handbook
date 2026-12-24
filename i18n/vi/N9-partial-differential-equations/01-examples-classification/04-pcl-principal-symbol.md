@@ -1,7 +1,7 @@
 ---
 title: Nhiều biến hơn
 source: content/N9-partial-differential-equations/01-examples-classification/04-pcl-principal-symbol.md
-source_hash: "ef1989e1"
+source_hash: "e1b96fd0"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $L = \sum_{|\alpha| \le m} a_\alpha(x) D^\alpha$ là một toán tử tuyế
 $$ \sigma(x, \xi) = \sum_{|\alpha| = m} a_\alpha(x) \xi^\alpha , \qquad x \in U , \ \xi \in \mathbb{R}^n , \quad \xi^\alpha = \xi_1^{\alpha_1} \cdots \xi_n^{\alpha_n} . $$
 :::
 
+::: lean def:pcl-symbol
+:::
+
 Ký hiệu thay $\partial_{x_j}$ bằng số $\xi_j$ trong các số hạng cấp cao nhất. Một số sách dùng $i \xi_j$, điều này nhân $\sigma$ với $i^m$. Với @eq:pcl-linear-n, ký hiệu là dạng toàn phương $\sigma(x, \xi) = \sum a_{ij}(x) \xi_i \xi_j$ với ma trận $M(x) = (a_{ij}(x))$. Vì $M(x)$ là ma trận thực đối xứng, các trị riêng của nó là thực.
 
 ::: definition def:pcl-types-n (Các loại khi có $n$ biến)
@@ -27,13 +30,16 @@ Cho $n \ge 2$. Tại một điểm $x$, gọi $n_+$, $n_-$ và $n_0$ là số c�
 3. parabolic tại $x$ nếu $n_0 = 1$ và $n - 1$ trị riêng còn lại cùng dấu.
 :::
 
+::: lean def:pcl-types-n
+:::
+
 Với $n = 2$, tích của hai trị riêng là $\det M = ac - b^2$, nên định nghĩa này khớp với @def:pcl-types. Với $n \ge 3$, có những phương trình không thuộc loại nào trong ba loại, chẳng hạn với các dấu $(+, +, -, -)$. Một toán tử cấp $m$ bất kỳ được gọi là eliptic tại $x$ nếu $\sigma(x, \xi) \ne 0$ với mọi $\xi \ne 0$ thực. Với $m = 2$ và $n \ge 2$, đây lại là phần 1, vì một dạng toàn phương không có không điểm thực nào ngoài $0$ thì có một dấu.
 
 ::: remark rem:pcl-parabolic (Số hạng cấp 1 trong trường hợp parabolic)
 Phương trình truyền nhiệt $k \Delta u - u_t = 0$ có các trị riêng $k, \dots, k, 0$. Phương trình $u_{xx} = 0$ theo các biến $(x, t)$ cũng có các dấu $(+, 0)$. Để loại trừ nó, nhiều sách đòi hỏi thêm rằng đạo hàm cấp $1$ theo hướng của trị riêng bằng không phải có mặt.
 :::
 
-::: proposition prop:pcl-sylvester (Số các dấu, và các dạng chuẩn tắc)
+::: proposition prop:pcl-sylvester (Số các dấu, và các dạng chuẩn tắc) {lean="none: Mathlib has no Sylvester law of inertia for real quadratic forms with the numbers of positive and negative eigenvalues"}
 1. Một phép đổi biến $y = y(x)$ thuộc lớp $C^2$ với ma trận Jacobi khả nghịch không làm thay đổi $n_+$, $n_-$ và $n_0$ tại một điểm.
 2. Nếu các $a_{ij}$ là hằng, có một phép đổi biến tuyến tính khả nghịch đưa @eq:pcl-linear-n về dạng
 $$ v_{y_1 y_1} + \dots + v_{y_p y_p} - v_{y_{p+1} y_{p+1}} - \dots - v_{y_{p+q} y_{p+q}} + \text{các số hạng cấp không quá } 1 = f , $$
@@ -62,6 +68,9 @@ Cho $S = \{ x \in U : \varphi(x) = 0 \}$ với $\varphi \in C^2(U)$ và $\nabla 
 Cho $L$ là một toán tử tuyến tính cấp $m$ với ký hiệu chính $\sigma$. Mặt $S$ là đặc trưng đối với $L$ tại một điểm $x \in S$ nếu $\sigma(x, \nabla \varphi(x)) = 0$. Nó là một **mặt đặc trưng** nếu điều này đúng tại mọi điểm của $S$, và là không đặc trưng nếu điều này không đúng tại điểm nào.
 :::
 
+::: lean def:pcl-characteristic-surface
+:::
+
 Vì $\sigma(x, s\xi) = s^m \sigma(x, \xi)$, chỉ có hướng của pháp tuyến là quan trọng, chứ không phải hàm $\varphi$.
 
 ::: example ex:pcl-characteristic-models (Các phương trình mẫu)
@@ -70,7 +79,7 @@ Theo định nghĩa, một toán tử eliptic không có mặt đặc trưng nà
 
 Dữ kiện Cauchy của $u$ trên $S$ là $u$ và đạo hàm theo pháp tuyến $\partial_\nu u = \nabla u \cdot \nu$ của nó trên $S$. Chúng cùng với phương trình có xác định các đạo hàm cấp hai của $u$ trên $S$ không?
 
-::: proposition prop:pcl-cauchy-data (Dữ kiện Cauchy và đạo hàm cấp hai)
+::: proposition prop:pcl-cauchy-data (Dữ kiện Cauchy và đạo hàm cấp hai) {lean="none: Mathlib has no Cauchy data on a hypersurface and no computation of second derivatives from them"}
 Cho các hệ số của @eq:pcl-linear-n và $f$ liên tục gần một điểm $P$ của $S$.
 
 1. Cho $S$ không đặc trưng tại $P$, và cho $u$ và $w$ là các nghiệm thuộc lớp $C^2$ gần $P$ có cùng dữ kiện Cauchy trên $S$. Khi đó mọi đạo hàm cấp hai của chúng tại $P$ bằng nhau.

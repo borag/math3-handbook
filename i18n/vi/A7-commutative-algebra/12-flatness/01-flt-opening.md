@@ -1,7 +1,7 @@
 ---
 title: "Những họ không nhảy"
 source: content/A7-commutative-algebra/12-flatness/01-flt-opening.md
-source_hash: "7b11d316"
+source_hash: "47d6cd3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong suốt chương này các vành là giao hoán có $1$, và $k$ là một 
 
 ::: definition def:flt-flat-hom (Đồng cấu vành phẳng)
 Một đồng cấu vành $\varphi : A \to B$ là một **đồng cấu vành phẳng** khi $B$, với $ab = \varphi(a)b$, là một $A$-môđun phẳng. Ta cũng nói rằng $B$ phẳng trên $A$.
+:::
+
+::: lean def:flt-flat-hom
 :::
 
 Các địa phương hóa $A \to S^{-1}A$ là phẳng (A6, @prop:injf-localization-exact). Đồng cấu $A \to A[x_1, \dots, x_n]$ cũng vậy, vì các đơn thức tạo thành một cơ sở và các môđun tự do là phẳng (A6, @prop:injf-projective-flat).
@@ -33,7 +36,7 @@ là khớp: nếu $xf = -yg$ thì $y$ chia hết $f$ theo tính phân tích duy 
 @fig:flt-map cho thấy các khái niệm của chương liên hệ với nhau như thế nào.
 
 ::: figure fig:flt-map {fig=a7-flt-map width=0.95}
-Các phép kéo theo mà chương này chứng minh. Hàng trên: với một môđun có biểu diễn hữu hạn, xạ ảnh, tự do địa phương và phẳng là như nhau. Hàng dưới: một đồng cấu vành phẳng trung thành là phẳng, và một đồng cấu phẳng có tính đi xuống. Với các vành địa phương Noether, tính đi xuống cho công thức chiều. Một đồng cấu địa phương phẳng là phẳng trung thành.
+Các phép kéo theo mà chương này chứng minh. Hàng trên: với một môđun có trình bày hữu hạn, xạ ảnh, tự do địa phương và phẳng là như nhau. Hàng dưới: một đồng cấu vành phẳng trung thành là phẳng, và một đồng cấu phẳng có tính đi xuống. Với các vành địa phương Noether, tính đi xuống cho công thức chiều. Một đồng cấu địa phương phẳng là phẳng trung thành.
 :::
 
 ::: check chk:flt-opening

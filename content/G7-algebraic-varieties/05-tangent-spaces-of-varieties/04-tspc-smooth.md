@@ -10,6 +10,9 @@ By @eq:tspc-dim-bound the tangent space at $p$ has at least the dimension of $X$
 Let $X$ be a quasi-projective variety. A point $p \in X$ is a **smooth point of a variety** $X$ if $\dim T_pX = \dim_p X$. Otherwise $p$ is *singular*. The set of the singular points is the **singular locus** $\operatorname{Sing} X$. If it is empty, $X$ is a **smooth variety**.
 :::
 
+::: lean def:tspc-smooth
+:::
+
 Here $\dim_p X$ is the largest dimension of a component through $p$. For a plane together with a line that does not meet it, the points of the line are smooth, since $\dim_p X = 1$ there.
 
 By @thm:tspc-cotangent, $p$ is smooth exactly when $\operatorname{edim} \mathcal{O}_{X,p} = \dim \mathcal{O}_{X,p}$. This says that $\mathcal{O}_{X,p}$ is a [[regular-local-ring|regular local ring]] (A7, @def:rlr-regular-local). For $X \subseteq \mathbb{A}^n$ and generators $f_1, \dots, f_m$ of $I(X)$, @eq:tspc-kernel gives the Jacobian criterion again:
@@ -33,7 +36,7 @@ Three surfaces and their singular loci: the vertex of the cone $xz = y^2$, the c
 
 At a point where two components cross, there are too many directions. This is a theorem (@fig:tspc-singular, middle).
 
-::: proposition prop:tspc-one-component (One component)
+::: proposition prop:tspc-one-component (One component) {lean="none: Mathlib has no regular local rings of varieties at points and no components through a point, so this statement is not there"}
 A smooth point of $X$ lies on only one component of $X$.
 :::
 
@@ -45,7 +48,7 @@ The converse fails. The cusp $y^2 = x^3$ is irreducible, and its origin is singu
 
 ## Most points are smooth
 
-::: theorem thm:tspc-smooth-dense (Smooth points are dense)
+::: theorem thm:tspc-smooth-dense (Smooth points are dense) {lean="none: Mathlib has no Jacobian criterion over a variety, so the openness and density of the smooth points have no statement there"}
 Let $X$ be a nonempty quasi-projective variety. The set of the smooth points of $X$ is open and dense in $X$. In particular $\operatorname{Sing} X$ is a closed set.
 :::
 

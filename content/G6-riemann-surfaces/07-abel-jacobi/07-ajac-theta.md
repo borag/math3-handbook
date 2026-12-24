@@ -11,6 +11,9 @@ Let $Z$ be a complex symmetric $g \times g$ matrix whose imaginary part is posit
 $$ \theta(z, Z) = \sum_{n \in \mathbb{Z}^g} \exp\big( \pi i \, n^{\mathsf T} Z n + 2 \pi i \, n^{\mathsf T} z \big) \qquad (z \in \mathbb{C}^g) . $$ {#eq:ajac-theta}
 :::
 
+::: lean def:ajac-theta
+:::
+
 By @prop:ajac-symmetric and @prop:ajac-positive each period matrix of a surface of genus $g \geq 1$ is allowed. For $g = 1$, $Z = (\tau)$ and $z = 0$ we get $\theta(0, \tau) = \sum_n e^{\pi i n^2 \tau}$. The theta function of N5 (@def:gz-theta) has a real argument $t > 0$ and is the value on the imaginary axis: $\sum_n e^{- \pi n^2 t} = \theta(0, it)$. So $t$ there is $-i\tau$ here.
 
 ::: proposition prop:ajac-theta-converges (Convergence)
@@ -21,11 +24,14 @@ The series @eq:ajac-theta converges absolutely and uniformly on each compact sub
 Let $\lambda > 0$ be the smallest eigenvalue of $\operatorname{Im} Z$, and let $|\operatorname{Im} z_i| \leq \eta$ for all $i$. The absolute value of a term is $\exp( - \pi \, n^{\mathsf T} (\operatorname{Im} Z) \, n - 2 \pi \, n^{\mathsf T} \operatorname{Im} z )$. It is at most $\prod_{i=1}^g t(|n_i|)$ with $t(m) = e^{- \pi \lambda m^2 + 2 \pi \eta m}$, since $n^{\mathsf T} (\operatorname{Im} Z) \, n \geq \lambda \sum_i n_i^2$. The quotient $t(m + 1)/t(m) = e^{- \pi \lambda (2m + 1) + 2 \pi \eta}$ tends to $0$, so $\sum_m t(m)$ converges. The sum of the products over $n \in \mathbb{Z}^g$ is $\big( \sum_{m \in \mathbb{Z}} t(|m|) \big)^g < \infty$. This bound does not depend on $z$, and the uniform limit of holomorphic functions is holomorphic in each variable and continuous.
 :::
 
+::: lean prop:ajac-theta-converges
+:::
+
 The proof also bounds the error of a finite sum. The terms with some $|n_i| > N$ have a sum of absolute value at most
 $$ 2 g \, T \Big( 1 + 2 \sum_{m=1}^N t(m) + 2T \Big)^{g-1} , \qquad T = \frac{t(N+1)}{1 - r} , \quad r = \frac{t(N+2)}{t(N+1)} , $$ {#eq:ajac-theta-tail}
 if $r < 1$. Indeed, the quotients $t(m+1)/t(m)$ decrease, so $\sum_{m > N} t(m) \leq T$. There are $g$ choices for an index $i$ with $|n_i| > N$, and the factor $2$ counts the two signs of $n_i$.
 
-::: algorithm alg:ajac-theta (Truncated theta series)
+::: algorithm alg:ajac-theta (Truncated theta series) {lean="none: the error bound for the truncated sum needs a Gaussian tail bound in terms of the least eigenvalue of the imaginary part of the period matrix, which Mathlib does not have"}
 Input: $Z$ and $z$ as in @eq:ajac-theta, a number $\lambda > 0$ that is not larger than the smallest eigenvalue of $\operatorname{Im} Z$, and $N \geq 0$.
 
 Output: the sum over $|n_i| \leq N$, and a bound for its distance from $\theta(z, Z)$, or $\infty$ if $N$ is too small for the bound.
@@ -49,11 +55,14 @@ The function $\theta(\cdot, Z)$ is not identically $0$.
 Replace $n$ by $-n$ for the first formula. The second holds since $e^{2 \pi i \, n^{\mathsf T} m} = 1$. For the third, the symmetry of $Z$ gives $n^{\mathsf T} Z n + 2 n^{\mathsf T} (z + Zm) = (n + m)^{\mathsf T} Z (n + m) + 2 (n + m)^{\mathsf T} z - m^{\mathsf T} Z m - 2 m^{\mathsf T} z$. Multiply by $\pi i$, take the exponential and sum over $n + m$ in place of $n$. For the last statement, integrate @eq:ajac-theta term by term over $z \in [0, 1]^g$. Only the term $n = 0$ remains, and the integral is $1$.
 :::
 
+::: lean prop:ajac-theta-periodicity
+:::
+
 The factor in @eq:ajac-quasi-periodicity is never $0$. So the set of the zeros of $\theta(\cdot, Z)$ is invariant under $\Lambda = \mathbb{Z}^g + Z\mathbb{Z}^g$, and it is well defined in $\mathbb{C}^g/\Lambda$.
 
 ## Genus 1
 
-::: proposition prop:ajac-theta-zero (The zero in genus 1)
+::: proposition prop:ajac-theta-zero (The zero in genus 1) {lean="none: the proof needs the argument principle on a period parallelogram, which Mathlib does not have"}
 Let $\operatorname{Im} \tau > 0$. The zeros of $\theta(z, \tau)$ are the points of $\frac{1}{2}(1 + \tau) + \mathbb{Z} + \tau\mathbb{Z}$, and they are simple.
 :::
 

@@ -2,7 +2,7 @@
 title: "Vành phân bậc"
 label: sec:rlr-graded
 source: content/A7-commutative-algebra/11-regular-local-rings/05-rlr-graded.md
-source_hash: "990142d9"
+source_hash: "64d365bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,9 +24,12 @@ Ngược lại, cho $\mathfrak{m} = (x_1, \dots, x_d)$ và $S = k[X_1, \dots, X_
 
 Với $d = 0$, cả hai vành đều là $k$. Cho $d \ge 1$, và giả sử $\varphi$ không đơn ánh. Hạt nhân của nó là một iđêan phân bậc, nên chứa một dạng khác không $g$. Dạng này có bậc $s$ ít nhất là $1$, vì $\varphi$ là ánh xạ đồng nhất trên các hằng số $k$. Hạt nhân chứa $gS$, và phép nhân với $g$ là đơn ánh trên $S$. Các dạng bậc $i$ trong $S$ tạo thành không gian có số chiều $\binom{i+d-1}{d-1}$. Vậy với $i \ge s$
 $$ \dim_k \mathfrak{m}^i/\mathfrak{m}^{i+1} \le \binom{i+d-1}{d-1} - \binom{i-s+d-1}{d-1} , $$
-và với $i < s$ số hạng thứ nhất là một chặn. Lấy tổng theo $i < n$, như trong @prop:hsam-hypersurface-lengths. Với $n \ge s$
+và với $i < s$ số hạng thứ nhất là một cận. Lấy tổng theo $i < n$, như trong @prop:hsam-hypersurface-lengths. Với $n \ge s$
 $$ \ell(A/\mathfrak{m}^n) \le \binom{n+d-1}{d} - \binom{n-s+d-1}{d} . $$ {#eq:rlr-too-small}
 Cả hai hệ số nhị thức đều là đa thức theo $n$ với số hạng bậc cao nhất $n^d/d!$, nên vế phải là một đa thức bậc không quá $d - 1$. Do đó bậc $d(A)$ của đa thức Hilbert-Samuel của $A$ (Chương 9) không quá $d - 1$, trái với $d(A) = \dim A = d$ (@thm:hsam-dimension). Vậy $\varphi$ là một đẳng cấu.
+:::
+
+::: lean thm:rlr-graded
 :::
 
 Chứng minh này không dùng @thm:rlr-domain. Thật ra nó dẫn tới một chứng minh thứ hai của định lý ấy, vì trong một vành đa thức các dạng đầu nhân với nhau (@exr:rlr-domain).
@@ -37,6 +40,9 @@ Cho $(A, \mathfrak{m}, k)$ là một vành địa phương chính quy có chiề
 
 ::: proof
 Tầng $\mathfrak{m}^i/\mathfrak{m}^{i+1}$ có số chiều $\binom{i+d-1}{d-1}$ của không gian các dạng bậc $i$. Lấy tổng theo $i < n$ ta được độ dài, với số hạng bậc cao nhất $n^d/d!$. Với $d = 0$ độ dài là $1$.
+:::
+
+::: lean cor:rlr-lengths
 :::
 
 Vậy các độ dài nhìn một vành địa phương chính quy có chiều $d$ như không gian afin $d$ chiều, dù vành ấy là vành nào. Với $\mathbb{Z}[x]_{(p, x)}$ và $\mathbb{F}_p[x, y]_{(x, y)}$, chúng trùng nhau. Điều ngược lại của khẳng định thứ hai không đúng. Vành địa phương của $k[x, y]/(x^2, xy)$ có bội $1$ và không chính quy.

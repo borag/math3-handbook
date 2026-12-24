@@ -1,7 +1,7 @@
 ---
 title: Quá trình Ornstein-Uhlenbeck
 source: content/P4-stochastic-processes/09-gaussian-processes/04-gpr-ou.md
-source_hash: "1e8a59a1"
+source_hash: "1bd3a677"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Một hạt nhỏ trong chất lưu bị các phân tử va chạm từ mọi ph
 ::: definition def:gpr-ou (Quá trình Ornstein-Uhlenbeck)
 Cho $\sigma > 0$ và $\lambda > 0$, và cho $T$ là $[0, \infty)$ hoặc $\mathbb{R}$. Một **quá trình Ornstein-Uhlenbeck** với phương sai $\sigma^2$ và tốc độ $\lambda$ là một quá trình Gauss quy tâm $(X_t)_{t \in T}$ với
 $$ \operatorname{Cov}(X_s, X_t) = \sigma^2 e^{-\lambda |s - t|} . $$ {#eq:gpr-ou}
+:::
+
+::: lean def:gpr-ou
 :::
 
 Quá trình này là quá trình dừng theo @prop:gpr-stationary. Nhiều sách cũng cho quá trình xuất phát tại một điểm cố định $x_0$, và khi đó nó không dừng. Trong mục này, $\mathcal{F}_s = \sigma(X_u : u \in T, u \le s)$ là quá khứ của $X$ tại thời điểm $s$. Quá trình có tính chất Markov khi với mọi $s < t$ trong $T$, phân phối có điều kiện của $X_t$ khi biết $\mathcal{F}_s$ bằng phân phối có điều kiện khi biết $X_s$.
@@ -34,6 +37,9 @@ Với $u_1, \ldots, u_n \le s$, vectơ $(W, X_{u_1}, \ldots, X_{u_n})$ là vect�
 Vì $X_s$ đo được theo $\mathcal{F}_s$ và $W$ độc lập với $\mathcal{F}_s$, phân phối có điều kiện của $X_{s+h}$ khi biết $\mathcal{F}_s$ là $\mathcal{N}(e^{-\lambda h} X_s, \sigma^2(1 - e^{-2 \lambda h}))$.
 :::
 
+::: lean prop:gpr-ou-time-change
+:::
+
 Chứng minh của phần 2 dùng việc các biến không tương quan thì độc lập. Điều này đúng vì mọi biến đều là tọa độ của cùng một vectơ Gauss. Nó sai với các biến chuẩn không có phân phối Gauss đồng thời.
 
 Hệ thức truy hồi @eq:gpr-ou-step cho một phép mô phỏng chính xác trên một lưới, không có sai số nào do độ dài $h$ của bước. Nó cũng mô tả quá trình xuất phát từ một điểm cố định. Nếu $X_0 = x_0$ và các biến $W$ như trước, thì $X_t \sim \mathcal{N}(e^{-\lambda t} x_0, \sigma^2 (1 - e^{-2 \lambda t}))$. Phân phối này tiến đến $\mathcal{N}(0, \sigma^2)$ (@fig:gpr-ou). Một điểm xuất phát có phân phối $\mathcal{N}(0, \sigma^2)$, độc lập với các biến $W$ về sau, cho quá trình dừng của @def:gpr-ou.
@@ -46,7 +52,7 @@ Ba quỹ đạo mô phỏng của @eq:gpr-ou-step với $\sigma = \lambda = 1$, 
 
 Các hàm mũ là những hàm liên tục duy nhất, ngoài hàm $0$, thỏa mãn $\rho(a + b) = \rho(a) \rho(b)$, và tính chất Markov buộc phương trình này phải đúng. Một quá trình $X$ liên tục theo xác suất khi $\mathbb{P}(|X_{t+h} - X_t| > \varepsilon) \to 0$ khi $h \to 0$, với mỗi $t$ và mỗi $\varepsilon > 0$.
 
-::: proposition prop:gpr-doob (Các quá trình Gauss dừng có tính chất Markov)
+::: proposition prop:gpr-doob (Các quá trình Gauss dừng có tính chất Markov) {lean="none: phương trình hàm cho hàm tương quan cần một lập luận về các nghiệm đo được, mà Lean chưa có"}
 Cho $(X_t)_{t \ge 0}$ là một quá trình Gauss dừng, có tính chất Markov và liên tục theo xác suất. Khi đó có $\sigma \ge 0$ và $\lambda \ge 0$ với $\operatorname{Cov}(X_s, X_t) = \sigma^2 e^{-\lambda |s - t|}$ với mọi $s, t \ge 0$.
 :::
 

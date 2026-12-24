@@ -8,6 +8,9 @@ The beta prior worked for binomial data because the likelihood $p^k(1-p)^{n-k}$ 
 Let $\mathcal{P}$ be a family of priors on $\Theta$ for the model $f(x \mid \theta)$. The family is conjugate for the model if, for every prior in $\mathcal{P}$ and all data $x$ with $m(x) > 0$, the posterior is again in $\mathcal{P}$. A member of such a family is a **conjugate prior**.
 :::
 
+::: lean def:conj-conjugate
+:::
+
 The family of all laws on $\Theta$ is conjugate for every model, so the definition is useful only for small families with few parameters. Then the update is a map from the old parameters and the data to the new parameters. @thm:conj-beta-binomial says that the beta laws are conjugate for binomial data, with the map $(a, b) \mapsto (a + k, b + n - k)$.
 
 ## Gamma priors for rates
@@ -22,6 +25,9 @@ Let $\lambda \sim \operatorname{Gamma}(a, b)$ with the shape $a$ and the rate $b
 ::: proof
 1. $\pi(\lambda \mid x) \propto \lambda^{a-1}e^{-b\lambda} \prod_i e^{-\lambda} \lambda^{x_i} \propto \lambda^{a+s-1}e^{-(b+n)\lambda}$, the gamma density with the shape $a + s$ and the rate $b + n$ up to a constant.
 2. $\pi(\lambda \mid x) \propto \lambda^{a-1}e^{-b\lambda} \prod_i \lambda e^{-\lambda x_i} = \lambda^{a+n-1}e^{-(b+s)\lambda}$.
+:::
+
+::: lean prop:conj-gamma-poisson
 :::
 
 For Poisson data the shape counts events and the rate counts units of exposure. The posterior mean is $\frac{a+s}{b+n} = w_n \bar x + (1 - w_n)\frac ab$ with $w_n = \frac{n}{b+n}$, again a weighted mean of the prior mean and the maximum likelihood estimate.
@@ -53,6 +59,9 @@ $$ \pi(\mu \mid x) \propto \exp\Big( -\frac{(\mu - \mu_0)^2}{2\tau_0^2} - \frac{
 The exponent is $-\frac12$ times a quadratic in $\mu$ with the leading coefficient $\frac{1}{\tau_0^2} + \frac{n}{\sigma^2} = \frac{1}{\tau_n^2}$ and the linear coefficient $-2\big(\frac{\mu_0}{\tau_0^2} + \frac{n\bar x}{\sigma^2}\big) = -\frac{2\mu_n}{\tau_n^2}$. Completing the square gives $-\frac{(\mu - \mu_n)^2}{2\tau_n^2}$ plus a constant. This is the exponent of the $\operatorname{N}(\mu_n, \tau_n^2)$ density.
 :::
 
+::: lean thm:conj-normal-normal
+:::
+
 The inverse of a variance is a precision. The theorem says that the precisions add: the posterior precision is the prior precision plus the precision $\frac{n}{\sigma^2}$ of $\bar x$. The posterior mean is the mean of $\mu_0$ and $\bar x$ weighted by their precisions.
 
 ::: example ex:conj-rice (Bags of rice)
@@ -75,6 +84,9 @@ The pairs above are all instances of one theorem. Write the model as an exponent
 For $\nu \in \mathbb{R}^k$ and $n_0 > 0$ with $c(\nu, n_0) = \int \exp(\eta \cdot \nu - n_0 A(\eta)) \, d\eta < \infty$, let
 $$ \pi(\eta \mid \nu, n_0) = \frac{\exp(\eta \cdot \nu - n_0 A(\eta))}{c(\nu, n_0)} . $$
 Given independent $x_1, \dots, x_n$ from the model, the posterior is $\pi(\eta \mid \nu + \sum_i T(x_i), \, n_0 + n)$. So this family is conjugate.
+:::
+
+::: lean thm:conj-expfam-conjugate
 :::
 
 The proof is @exr:conj-expfam. The prior acts like $n_0$ earlier observations with the total $\nu$ of the sufficient statistic. The data enter the posterior only through $\sum_i T(x_i)$, the sufficient statistic of @prop:pest-expfam-sufficient. For a Bernoulli model in the parameter $p$, the prior of the theorem becomes a beta law (@exr:conj-expfam).

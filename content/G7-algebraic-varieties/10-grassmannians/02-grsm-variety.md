@@ -32,8 +32,14 @@ Choose a basis $v_1, \dots, v_n$ of $V$ whose first $m$ vectors are a basis of $
 So $\omega$ is decomposable if and only if $\dim \ker \mu_\omega \ge r$, that is, if and only if the rank of $\mu_\omega$ is at most $n - r$. The entries of the matrix of $\mu_\omega$ are $0$ or the coordinates of $\omega$ up to sign. The condition on the rank says that all minors of size $n - r + 1$ of this matrix are $0$. These minors are forms in the coordinates of $\omega$, so the image is a projective variety.
 :::
 
+::: lean thm:grsm-embedding
+:::
+
 ::: definition def:grsm-variety (Grassmannian variety)
 Let $0 < r < n$. The image of the map @eq:grsm-embedding is the **Grassmannian variety** $\mathrm{Gr}(r, n)$, a projective variety in $\mathbb{P}^N$. The map itself is the **Plücker embedding**.
+:::
+
+::: lean def:grsm-variety
 :::
 
 From now on we do not distinguish a subspace $W$ and its point $[p_I(W)]$. Another basis of $k^n$ changes the coordinates $p_I$ by an invertible linear map of $\Lambda^r k^n$. So it changes the variety only by a projective map of $\mathbb{P}^N$, and every matrix $g \in \mathrm{GL}_n(k)$ gives an automorphism $W \mapsto g(W)$ of the variety $\mathrm{Gr}(r, n)$. We often use this to put a subspace into a good position.
@@ -52,7 +58,7 @@ So $a, b, c, d$ are coordinates on the set $p_{01} \ne 0$, and every point of $\
 The charts $p_{01} \ne 0$ and $p_{13} \ne 0$ of $\mathrm{Gr}(2, 4)$. The shaded columns hold the unit matrix, and the four other entries are free. A line whose two minors $p_{01}$ and $p_{13}$ are not $0$ has a matrix of each form.
 :::
 
-::: proposition prop:grsm-charts (Charts of the Grassmannian)
+::: proposition prop:grsm-charts (Charts of the Grassmannian) {lean="none: Mathlib has no Grassmannian as a projective variety with its charts, so the isomorphism of G_I with affine space has no statement there"}
 Let $0 < r < n$. For a set $I \subset \{ 0, \dots, n - 1 \}$ with $r$ elements let $G_I$ be the set of all $W \in \mathrm{Gr}(r, n)$ with $p_I(W) \ne 0$.
 
 1. The sets $G_I$ are open and cover $\mathrm{Gr}(r, n)$, and each $G_I$ is isomorphic to $\mathbb{A}^{r(n - r)}$.

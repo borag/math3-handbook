@@ -1,7 +1,7 @@
 ---
 title: "Các tập mở chính"
 source: content/G7-algebraic-varieties/01-affine-varieties/07-avar-principal.md
-source_hash: "3fb6c562"
+source_hash: "211fdb09"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:avar-principal (Tập mở chính)
 Cho $X$ là một đa tạp afin và $f \in k[X]$. Tập $D(f) = \{ p \in X : f(p) \neq 0 \} = X \setminus V(f)$ là **tập mở chính** của $f$.
+:::
+
+::: lean def:avar-principal
 :::
 
 A7 dùng cùng ký hiệu đó cho tập iđêan nguyên tố tương ứng, và các điểm của $D(f)$ của ta là các điểm đóng của tập ấy. Ta có $D(f) \cap D(g) = D(fg)$. Mọi tập mở $X \setminus V(f_1, \dots, f_r)$ là hợp của các tập $D(f_1), \dots, D(f_r)$. Vậy các tập mở chính tạo thành một cơ sở của tôpô, và với mỗi tập mở chỉ cần hữu hạn tập trong số đó.
@@ -21,7 +24,7 @@ $$ X_f = \{ (p, s) \in X \times \mathbb{A}^1 : s\,f(p) = 1 \} \subseteq \mathbb{
 Các điểm thực của hypebol $xs = 1$ trên đường thẳng. Mỗi điểm $x \neq 0$ của đường thẳng có đúng một điểm của đường cong ở trên hoặc ở dưới nó, tại độ cao $s = 1/x$. Không có điểm nào của đường cong nằm trên $0$.
 :::
 
-::: proposition prop:avar-principal (Một tập mở chính là một đa tạp afin)
+::: proposition prop:avar-principal (Một tập mở chính là một đa tạp afin) {lean="none: Mathlib has no affine variety X_f in k^(n + 1) for a principal open set, nor the isomorphism of its coordinate ring with the localization"}
 Cho $X$ là một đa tạp afin và $f \in k[X]$. Tập $X_f$ là một đa tạp afin, và phép chiếu $\pi : X_f \to X$, $(p, s) \mapsto p$, là một phép đồng phôi từ $X_f$ lên $D(f)$. Vành tọa độ $k[X_f]$ đẳng cấu với địa phương hóa $k[X]_f$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Nhân tử Fourier và phương trình eliptic"
 source: content/N8-fourier-analysis/12-applications-to-differential-equations/05-fpde-multipliers.md
-source_hash: "fc3ea7a2"
+source_hash: "6ea1e187"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $m$ là một hàm trên $\mathbb{R}^n$. Toán tử $T_m$ đưa $u$ đến b
 2. Nếu $m$ bị chặn và đo được, thì $T_m$ tác động trên $L^2(\mathbb{R}^n)$, với phép biến đổi $\mathcal{F}$.
 
 Hàm $m$ là một **nhân tử Fourier**, và $T_m$ là toán tử với nhân tử $m$.
+:::
+
+::: lean def:fpde-multiplier
 :::
 
 Nếu cả hai trường hợp áp dụng được cho $m$, chúng trùng nhau trên $L^2(\mathbb{R}^n)$ theo @thm:tdis-l2-restriction. Trong cả hai trường hợp $T_m T_k = T_{mk}$, nên các toán tử này giao hoán. Trong trường hợp thứ hai định lý Plancherel cho $\lVert T_m f \rVert_2 \le \lVert m \rVert_\infty \lVert f \rVert_2$, và @exr:fpde-multiplier-norm chứng tỏ rằng $\lVert m \rVert_\infty$ là chuẩn của $T_m$.
@@ -34,11 +37,14 @@ Ba nhân tử trên đường thẳng tại thời điểm $0.1$: nhiệt, $e^{-
 Phần 2 là quy tắc cho các đạo hàm (@prop:tdis-rules), và phần 1 là trường hợp $\sum_j (2\pi i \xi_j)^2 = -4\pi^2 |\xi|^2$.
 :::
 
+::: lean prop:fpde-laplacian-multiplier
+:::
+
 ## Một phương trình eliptic
 
 Để giải $u - \Delta u = f$ ta chia cho $1 + 4\pi^2 |\xi|^2$, và hàm này không có không điểm. Một toán tử như $1 - \Delta$, có nhân tử với giá trị tuyệt đối ít nhất là một hằng số nhân với $|\xi|^2$ khi $|\xi|$ lớn, được gọi là *eliptic*. Định lý tiếp theo cho $u$ nhiều hơn $f$ hai đạo hàm.
 
-::: theorem thm:fpde-elliptic (Được thêm hai đạo hàm)
+::: theorem thm:fpde-elliptic (Được thêm hai đạo hàm) {lean="none: Mathlib has Bessel potentials and Sobolev spaces for the operator 1 minus (2 pi) to the power -2 times the Laplacian, but not the solution of u minus the Laplacian of u equal to f with these bounds"}
 Cho $f \in \mathcal{S}'(\mathbb{R}^n)$. Có đúng một $u \in \mathcal{S}'(\mathbb{R}^n)$ với $u - \Delta u = f$. Nó được cho bởi $\hat u = \frac{\hat f}{1 + 4\pi^2 |\xi|^2}$. Nếu $f \in H^s(\mathbb{R}^n)$ với một $s \in \mathbb{R}$ nào đó, thì $u \in H^{s + 2}(\mathbb{R}^n)$ và
 $$ \lVert u \rVert_{H^{s + 2}} \le \lVert f \rVert_{H^s} \le 4\pi^2 \lVert u \rVert_{H^{s + 2}} . $$ {#eq:fpde-elliptic}
 Nếu $f \in \mathcal{S}(\mathbb{R}^n)$, thì $u \in \mathcal{S}(\mathbb{R}^n)$.

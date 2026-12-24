@@ -1,7 +1,7 @@
 ---
 title: "Sóng trên một tập bị chặn"
 source: content/N9-partial-differential-equations/08-energy-methods/04-pne-waves.md
-source_hash: "beb67566"
+source_hash: "a6297d79"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,13 @@ $$ E(t) = \frac12 \int_U \big( u_t^2 + c^2 |\nabla u|^2 \big) \, dx . $$ {#eq:pn
 Phần thứ nhất là *động năng* và phần thứ hai là *thế năng*.
 :::
 
+::: lean def:pne-wave-energy
+:::
+
 Ta đặt $c = 1$, vì $v(x, s) = u(x, \frac sc)$ có tốc độ $1$ (@eq:pwv-scale). Cho $T > 0$. Bài toán là
 $$ u_{tt} - \Delta u = f \ \text{ trong } U \times (0, T] , \qquad u = b \ \text{ trên } \partial U \times [0, T] , \qquad u = g , \ u_t = h \ \text{ tại } t = 0 . $$ {#eq:pne-wave-problem}
 
-::: theorem thm:pne-wave-uniqueness (Sóng trên một tập bị chặn)
+::: theorem thm:pne-wave-uniqueness (Sóng trên một tập bị chặn) {lean="none: needs the divergence theorem on a bounded domain for the energy identity, which Mathlib does not have"}
 Cho $U$ bị chặn với biên trơn, và cho $u$ thuộc lớp $C^2$ trên $\bar U \times [0, T]$.
 
 1. Cho $u_{tt} = \Delta u$. Nếu $u_t = 0$ trên $\partial U \times [0, T]$, hoặc $\partial_\nu u = 0$ ở đó, thì $E$ là hằng số.
@@ -36,7 +39,7 @@ $$ E'(t) = \int_U u_t \, u_{tt} \, dx - \int_U u_t \, \Delta u \, dx + \int_{\pa
 
 *Phần 2.* Hiệu $w$ của hai nghiệm có $w_{tt} = \Delta w$ và $w = w_t = 0$ tại $t = 0$. Trong trường hợp thứ nhất, $w = 0$ trên $\partial U$ với mọi $t$, nên $w_t = 0$ ở đó. Trong trường hợp thứ hai, $\partial_\nu w = 0$. Theo phần 1, năng lượng của $w$ là hằng số, và nó bằng $0$ tại $t = 0$. Vậy $w_t = 0$ trong $U \times [0, T]$, và $w(x, t) = w(x, 0) = 0$.
 
-*Phần 3.* Với $b = 0$ ta có $u_t = 0$ trên $\partial U$, nên $E' = \int_U u_t f \, dx \le \sqrt{2E} \, \lVert f \rVert$. Cho $\varepsilon > 0$. Hàm $\sqrt{2E + \varepsilon}$ khả vi, kể cả tại những chỗ $E = 0$, và đạo hàm của nó là $E' (2E + \varepsilon)^{-1/2} \le \lVert f \rVert$. Lấy tích phân rồi cho $\varepsilon \to 0$. Với chặn thứ hai, ta xử lý $\sqrt{\lVert u \rVert^2 + \varepsilon}$ theo cùng cách, với $\frac{d}{dt} \lVert u \rVert^2 = 2 \int_U u \, u_t \, dx \le 2 \lVert u \rVert \sqrt{2E}$.
+*Phần 3.* Với $b = 0$ ta có $u_t = 0$ trên $\partial U$, nên $E' = \int_U u_t f \, dx \le \sqrt{2E} \, \lVert f \rVert$. Cho $\varepsilon > 0$. Hàm $\sqrt{2E + \varepsilon}$ khả vi, kể cả tại những chỗ $E = 0$, và đạo hàm của nó là $E' (2E + \varepsilon)^{-1/2} \le \lVert f \rVert$. Lấy tích phân rồi cho $\varepsilon \to 0$. Với cận thứ hai, ta xử lý $\sqrt{\lVert u \rVert^2 + \varepsilon}$ theo cùng cách, với $\frac{d}{dt} \lVert u \rVert^2 = 2 \int_U u \, u_t \, dx \le 2 \lVert u \rVert \sqrt{2E}$.
 :::
 
 Phần 3 là sự phụ thuộc vào dữ kiện. Những thay đổi nhỏ theo trung bình bình phương của $g$, $\nabla g$, $h$ và $f$ cho những thay đổi nhỏ theo trung bình bình phương của $u$, $\nabla u$ và $u_t$. Sự tồn tại là một chuyện khác. Một nghiệm thuộc lớp này cần những điều kiện tại nơi mép của $U$ gặp $t = 0$, chẳng hạn $g = b$ và $h = b_t$ trên $\partial U$ (so sánh với @prop:pwv-reflection). Với $b = f = 0$, Chương 7 xây dựng nghiệm từ các hàm riêng.

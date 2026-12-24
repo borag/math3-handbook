@@ -1,7 +1,7 @@
 ---
 title: Các điểm tăng
 source: content/P4-stochastic-processes/11-brownian-paths/06-bpth-increase.md
-source_hash: "0563b0e7"
+source_hash: "f3a3c4c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,13 +13,16 @@ Một thời điểm $t > 0$ là một **điểm tăng** của hàm $f \colon [0
 $$ f(u) \le f(t) \text{ với } u \in [t - \varepsilon, t] \qquad \text{và} \qquad f(t) \le f(v) \text{ với } v \in [t, t + \varepsilon] . $$
 :::
 
+::: lean def:bpth-point-of-increase
+:::
+
 Hầu chắc chắn một thời điểm cố định $t > 0$ không phải là điểm tăng của $B$, vì các giá trị nhỏ hơn $B_t$ xuất hiện ngay sau $t$. Như trong @ex:bpth-exceptional, điều này không loại trừ các điểm tăng ngẫu nhiên. Mục trước cũng không loại trừ chúng.
 
 ::: example ex:bpth-one-point (Không đâu đơn điệu nhưng có một điểm tăng)
 Lấy một quỹ đạo của $B$ như trong @prop:bpth-nowhere-monotone, và đặt $f(1 + t) = \lvert B_t \rvert$ với $t \ge 0$ và $f(1 - t) = - \lvert B_t \rvert$ với $0 \le t \le 1$. Hàm $f$ liên tục, và $1$ là một điểm tăng. Nhưng $f$ không đơn điệu trên bất kỳ khoảng nào: mỗi khoảng chứa một khoảng nhỏ hơn trên đó $B$ không có không điểm, và ở đó $\lvert B \rvert$ bằng $B$ hoặc $-B$. Vậy một chứng minh phải dùng nhiều hơn việc không có khoảng đơn điệu.
 :::
 
-::: proposition prop:bpth-no-increase (Không có điểm tăng)
+::: proposition prop:bpth-no-increase (Không có điểm tăng) {lean="none: chứng minh của Dvoretzky, Erdős và Kakutani là dài và Lean chưa có"}
 Hầu chắc chắn quỹ đạo của một chuyển động Brown không có điểm tăng nào.
 :::
 
@@ -27,7 +30,7 @@ Hầu chắc chắn quỹ đạo của một chuyển động Brown không có �
 
 Trên một lưới gồm $n$ bước, xét các giá trị $S_k = B_{k/n}$. Gọi $k$ là một điểm tăng của $S_0, \ldots, S_n$ nếu $S_i \le S_k$ với mọi $i \le k$ và $S_k \le S_j$ với mọi $j \ge k$. Ý tưởng đầu tiên là đếm trung bình số điểm này. Trung bình đó không dần về $0$.
 
-::: lemma lem:bpth-one-on-average (Trung bình một điểm tăng)
+::: lemma lem:bpth-one-on-average (Trung bình một điểm tăng) {lean="none: chứng minh cần một bổ đề tổ hợp cho các bước đi khả hoán, mà Lean chưa có"}
 Cho $S_0 = 0$ và cho $S_k$ là tổng của $k$ bước độc lập có phân phối $N(0, \sigma^2)$, $\sigma > 0$. Với mỗi $n$, kỳ vọng của số điểm tăng của $S_0, \ldots, S_n$ bằng $1$.
 :::
 
@@ -59,6 +62,9 @@ func PointsOfIncrease(b []float64) []int {
     return keep
 }
 ```
+:::
+
+::: lean alg:bpth-increase
 :::
 
 ::: example ex:bpth-increase-count (Bước ngẫu nhiên có điểm tăng hiếm đến mức nào?)

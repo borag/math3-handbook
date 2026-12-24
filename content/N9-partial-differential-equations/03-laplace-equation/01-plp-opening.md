@@ -33,7 +33,7 @@ The zero sets on the unit sphere of three harmonic polynomials. (a) $x^2 - y^2$:
 Which harmonic functions depend only on the distance from the origin? Let $u(x) = \varphi(r)$ with $r = |x|$ and $\varphi$ of class $C^2$. From $r^2 = \sum x_j^2$ we get $\partial r/\partial x_j = x_j/r$, and two applications of the chain rule give
 $$ \Delta u = \varphi''(r) + \frac{n - 1}{r} \, \varphi'(r) , \qquad r > 0 . $$ {#eq:plp-radial-laplacian}
 
-::: proposition prop:plp-radial (Radial harmonic functions)
+::: proposition prop:plp-radial (Radial harmonic functions) {lean="none: Mathlib has no Laplacian of a radial function in R^n in terms of r"}
 Let $0 \le a < b \le \infty$ and let $\varphi$ be of class $C^2$ on $(a, b)$. The function $u(x) = \varphi(|x|)$ is harmonic on the shell $a < |x| < b$ if and only if there are constants $A$ and $B$ with
 $$ \varphi(r) = A \log r + B \ \ (n = 2) , \qquad \varphi(r) = A r^{2 - n} + B \ \ (n \ge 3) . $$ {#eq:plp-radial}
 :::
@@ -52,6 +52,9 @@ In particular, if $u$ is harmonic, then $v$ is harmonic.
 
 ::: proof
 Let $H$ be the matrix of second derivatives of $u$ at the point $\lambda R x + b$. By the chain rule (@thm:chain-rule-rn), used twice, the matrix of second derivatives of $v$ at $x$ is $\lambda^2 R^{\mathsf T} H R$. Its trace is $\Delta v(x)$. The trace of $R^{\mathsf T} H R$ is the trace of $H R R^{\mathsf T} = H$, which is $(\Delta u)(\lambda R x + b)$.
+:::
+
+::: lean prop:plp-rotation
 :::
 
 So we can move a point to the origin and turn a direction into the first axis. Not each linear change of variables is allowed. For $u = x^2 - y^2$ the function $u(2x, y) = 4x^2 - y^2$ has the Laplacian $6$.

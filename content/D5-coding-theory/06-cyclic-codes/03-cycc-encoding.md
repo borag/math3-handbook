@@ -16,6 +16,9 @@ is the only codeword whose last $k$ letters are $m_0, \dots, m_{k-1}$.
 Let $\rho = x^r m \bmod g$ (@thm:pring-division). Then $g$ divides $x^r m - \rho$, whose degree is less than $n$, so $c$ is a codeword. The polynomial $\rho$ is 0 or has degree less than $r$. So the positions $r, \dots, n - 1$ hold the message. The difference of two codewords with the same last $k$ letters has degree less than $r$ or is 0. Since $g$ divides it, it is 0.
 :::
 
+::: lean prop:cycc-encoding
+:::
+
 ::: example ex:cycc-encode (A message of four bits)
 Let $g = 1 + x + x^3$ and let the message be $1011$, so $m = 1 + x^2 + x^3$. Modulo $g$ we have $x^3 = 1 + x$, $x^5 = 1 + x + x^2$ and $x^6 = 1 + x^2$. So $x^3 m = x^3 + x^5 + x^6$ has the remainder 1, and the codeword is $1001011$.
 :::
@@ -57,13 +60,16 @@ A scratch on a disk changes letters that are close together.
 Let $e \ne 0$ be a word of length $n$, with its positions on a circle. The length of $e$ as a **burst of errors** is the least $b$ such that some $b$ consecutive positions $i, i + 1, \dots, i + b - 1$, read modulo $n$, contain all nonzero letters of $e$.
 :::
 
+::: lean def:cycc-burst
+:::
+
 When the positions pass from $n - 1$ to 0, we also call it a cyclic burst (@fig:cycc-burst).
 
 ::: figure fig:cycc-burst {fig=d5-cycc-burst width=0.6}
 A word of length 15 with nonzero letters at the positions 13, 14 and 2. It is a burst of length 5, on the positions 13, 14, 0, 1, 2. The binary code with $g = 1 + x + x^4$ detects every burst of length at most 4.
 :::
 
-::: proposition prop:cycc-burst (Cyclic codes detect bursts)
+::: proposition prop:cycc-burst (Cyclic codes detect bursts) {lean="none: needs the cyclic shifts that move a burst to the front together with the degree of the generator polynomial; the proof is long"}
 Let $C$ be a cyclic $[n, k]_q$ code. No nonzero codeword is a burst of length at most $n - k$. So $C$ detects every burst of errors of length at most $n - k$. If $1 \le k < n$, some codeword is a burst of length $n - k + 1$.
 :::
 

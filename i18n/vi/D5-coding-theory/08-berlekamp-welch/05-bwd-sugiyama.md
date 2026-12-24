@@ -1,14 +1,14 @@
 ---
 title: "Thuật toán Euclid của Sugiyama"
 source: content/D5-coding-theory/08-berlekamp-welch/05-bwd-sugiyama.md
-source_hash: "d1280513"
+source_hash: "3ff0ad81"
 translator: agent
 reviewed_by: ""
 ---
 
 Thuật toán Euclid cho $a$ và $b$ sinh ra các đa thức $r_i$ và $t_i$ có bậc nhỏ với $r_i \equiv t_i b \pmod a$ (@prop:ffc-euclid-degrees). Với $a = x^{2t}$ và $b = S$, đây là một nghiệm của phương trình khóa, một khi các bậc đủ nhỏ.
 
-::: proposition prop:bwd-sugiyama-unique (Mọi nghiệm của phương trình khóa)
+::: proposition prop:bwd-sugiyama-unique (Mọi nghiệm của phương trình khóa) {lean="none: rests on thm:bwd-key-equation"}
 Cho $w \le t$. Các nghiệm của phương trình khóa @eq:bwd-key là các cặp
 $$ (A, B) = (h\Lambda, h\Omega) , \qquad h \in \mathbb{F}_q[x] , \quad h \ne 0 , \quad \deg h \le t - w . $$
 Vậy các nghiệm có $\deg A$ nhỏ nhất là các bội hằng của $(\Lambda, \Omega)$.
@@ -18,7 +18,7 @@ Vậy các nghiệm có $\deg A$ nhỏ nhất là các bội hằng của $(\Lam
 Các cặp này là nghiệm, vì $\deg(h\Lambda) \le t$ và $\deg(h\Omega) < t$. Ngược lại, cho $(A, B)$ là một nghiệm. Khi đó $A\Omega \equiv A \Lambda S \equiv \Lambda B \pmod{x^{2t}}$. Cả $A\Omega$ và $\Lambda B$ đều có bậc nhỏ hơn $t + w \le 2t$, nên $A\Omega = \Lambda B$. Theo @thm:bwd-key-equation, $\Lambda$ và $\Omega$ nguyên tố cùng nhau, nên $\Lambda$ là ước của $A$. Viết $A = h\Lambda$. Khi đó $B = h\Omega$, và $\deg h = \deg A - w \le t - w$.
 :::
 
-::: theorem thm:bwd-sugiyama (Sugiyama, Kasahara, Hirasawa và Namekawa)
+::: theorem thm:bwd-sugiyama (Sugiyama, Kasahara, Hirasawa và Namekawa) {lean="none: rests on prop:ffc-euclid-degrees"}
 Cho $w \le t$ và $S \ne 0$. Chạy thuật toán Euclid @eq:ffc-euclid với $r_0 = x^{2t}$ và $r_1 = S$, và dừng tại chỉ số $i$ đầu tiên có $\deg r_i < t$. Khi đó $t_i = h\Lambda$ và $r_i = h\Omega$ với một hằng số $h \ne 0$.
 :::
 
@@ -34,7 +34,7 @@ Nếu $S = 0$ và $w \le t$ thì $w = 0$ theo @thm:bwd-pgz, và chương trình 
 Thuật toán Euclid cho một từ của $\operatorname{RS}_{32}[31, 15]$ với $t = 8$ và 6 lỗi. Các thanh đậm là bậc của các số dư $r_i$, còn các thanh nhạt là bậc của các $t_i$. Thuật toán dừng tại số dư đầu tiên nằm dưới đường thẳng ở mức 8. Tại đó, $\deg t_i = 6$ chính là số lỗi.
 :::
 
-::: algorithm alg:bwd-sugiyama (Đa thức định vị và đa thức định giá bằng thuật toán Euclid)
+::: algorithm alg:bwd-sugiyama (Đa thức định vị và đa thức tính giá trị bằng thuật toán Euclid)
 1. đầu vào: $S \ne 0$, với $\deg S < 2t$
 2. $(r, u) \leftarrow (x^{2t}, 0)$ và $(r', u') \leftarrow (S, 1)$
 3. trong khi $\deg r' \ge t$: chia $r = Q r' + \rho$, và thay $(r, u), (r', u')$ bằng $(r', u'), (\rho, u - Q u')$

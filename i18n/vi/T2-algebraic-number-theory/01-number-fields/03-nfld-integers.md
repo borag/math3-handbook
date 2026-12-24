@@ -1,7 +1,7 @@
 ---
 title: "Vành các số nguyên"
 source: content/T2-algebraic-number-theory/01-number-fields/03-nfld-integers.md
-source_hash: "1dc82b00"
+source_hash: "532c5429"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các số nguyên của $\mathbb{Q}$ là các nghiệm hữu tỉ của các đa
 
 ::: definition def:nfld-ring-of-integers (Vành các số nguyên)
 Cho $K$ là một trường số. Khi đó **vành các số nguyên** $\mathcal{O}_K$ của $K$ là [[integral-closure|bao đóng nguyên]] của $\mathbb{Z}$ trong $K$. Các phần tử của nó là các $\alpha \in K$ với $g(\alpha) = 0$ cho một đa thức monic $g \in \mathbb{Z}[x]$ nào đó. Ta gọi chúng là các số nguyên của $K$.
+:::
+
+::: lean def:nfld-ring-of-integers
 :::
 
 Một số phức là nghiệm của một đa thức monic trong $\mathbb{Z}[x]$ thường được gọi là một số nguyên đại số. Vậy $\sqrt 2$, $i$, $\zeta_5$ và $\sqrt 2 + \sqrt 3$ là các số nguyên đại số, nhờ các đa thức của mục trước. Tính chất này của $\alpha$ không phụ thuộc vào trường $K$ chứa nó. Để tránh nhầm lẫn, các phần tử của $\mathbb{Z}$ còn được gọi là các số nguyên hữu tỉ.
@@ -26,6 +29,9 @@ Một phần tử $\alpha$ của một trường số $K$ thuộc $\mathcal{O}_K
 
 ::: proof
 Nếu $m_\alpha \in \mathbb{Z}[x]$, thì $m_\alpha$ là một đa thức monic có hệ số nguyên và có nghiệm $\alpha$, nên $\alpha \in \mathcal{O}_K$. Ngược lại, $\mathbb{Z}$ là một miền phân tích duy nhất, nên nó đóng nguyên (A7, @prop:intx-ufd-normal). Khi đó A7, @lem:intx-minpoly, nói rằng đa thức tối tiểu của một phần tử nguyên trên $\mathbb{Z}$ nằm trong $\mathbb{Z}[x]$.
+:::
+
+::: lean prop:nfld-minimal-polynomial
 :::
 
 @exr:nfld-minpoly chứng minh nửa thứ hai từ bổ đề Gauss, không dùng A7. Mệnh đề cho một phép thử mà một chương trình có thể chạy: tìm $m_\alpha$ bằng @alg:nfld-arithmetic, và nhìn các mẫu số của nó. Với $\alpha = \sqrt 2/2$ đa thức tối tiểu là $x^2 - \tfrac12$, nên $\alpha$ không phải là một số nguyên.
@@ -46,6 +52,9 @@ Cho $K$ là một trường số.
 4. Cho $\beta \neq 0$ thuộc iđêan $I$, với đa thức tối tiểu $x^d + a_1x^{d-1} + \dots + a_d$. Mọi $a_i$ thuộc $\mathbb{Z}$, và $a_d \neq 0$, vì đa thức bất khả quy và $\beta \neq 0$. Khi đó $a_d = -\beta(\beta^{d-1} + a_1\beta^{d-2} + \dots + a_{d-1})$ nằm trong $\beta\mathcal{O}_K \subseteq I$, và $\lvert a_d \rvert$ cũng vậy.
 :::
 
+::: lean prop:nfld-fractions
+:::
+
 ::: pitfall pit:nfld-monic (Hãy nhìn đa thức tối tiểu, đừng nhìn độ lớn của các mẫu số)
 Số $(1 + \sqrt 5)/2$ là một số nguyên, dù dạng viết của nó có mẫu số. Số $(1 + \sqrt 3)/2$ không phải là một số nguyên, dù nó trông giống hệt. Một đa thức có hệ số nguyên mà không monic thì không chứng minh được gì: $\tfrac12$ là một nghiệm của $2x - 1$. Và một đa thức monic có một hệ số là phân số không chứng minh rằng $\alpha$ không phải là số nguyên. Số $1$ là một nghiệm của $(x - 1)(x - \tfrac12)$. Chỉ đa thức tối tiểu mới quyết định.
 :::
@@ -54,10 +63,10 @@ Phần 1 của mệnh đề là lý do của từ số nguyên: một số hữu
 
 ## Các trường bậc hai
 
-Mọi trường bậc hai là $\mathbb{Q}(\sqrt d)$ với một số nguyên $d \neq 0, 1$ không có nhân tử bình phương. A7, @prop:intx-quadratic, đã tìm các số nguyên.
+Mọi trường bậc hai là $\mathbb{Q}(\sqrt d)$ với một số nguyên $d \neq 0, 1$ không có ước chính phương. A7, @prop:intx-quadratic, đã tìm các số nguyên.
 
 ::: example ex:nfld-quadratic (Số nguyên của các trường bậc hai)
-Cho $d \neq 0, 1$ không có nhân tử bình phương. Vành các số nguyên của $\mathbb{Q}(\sqrt d)$ là $\mathbb{Z} + \mathbb{Z}\omega$ với
+Cho $d \neq 0, 1$ không có ước chính phương. Vành các số nguyên của $\mathbb{Q}(\sqrt d)$ là $\mathbb{Z} + \mathbb{Z}\omega$ với
 $$ \omega = \begin{cases} \sqrt d & \text{nếu } d \equiv 2, 3 \pmod 4, \\ (1 + \sqrt d)/2 & \text{nếu } d \equiv 1 \pmod 4. \end{cases} $$ {#eq:nfld-omega}
 Vậy $\mathbb{Z}[i]$, $\mathbb{Z}[\sqrt{-2}]$, $\mathbb{Z}[\sqrt{-5}]$ và $\mathbb{Z}[\sqrt{10}]$ là các vành số nguyên. Vì $-26 \equiv 2 \pmod 4$, $\mathbb{Z}[\sqrt{-26}]$ cũng vậy, và điều này trả lời câu hỏi thứ nhất của @sec:nfld-opening. Với $d = -23 \equiv 1 \pmod 4$ các số nguyên là $a + b(1 + \sqrt{-23})/2$, và $\omega$ là một nghiệm của $x^2 - x + 6$.
 :::

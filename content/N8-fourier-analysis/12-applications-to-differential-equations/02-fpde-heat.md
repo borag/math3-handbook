@@ -9,6 +9,9 @@ The **heat kernel** on $\mathbb{R}^n$ is the family of functions
 $$ K_t(x) = \frac{1}{(4\pi t)^{n/2}} \, e^{-|x|^2/(4t)} , \qquad t > 0 , \qquad \text{with } \hat K_t(\xi) = e^{-4\pi^2 t |\xi|^2} . $$ {#eq:fpde-heat-kernel}
 :::
 
+::: lean def:fpde-heat-kernel
+:::
+
 ::: proposition prop:fpde-heat-good-kernel (The heat kernel is a good kernel)
 1. $K_t > 0$ and $\int_{\mathbb{R}^n} K_t = 1$ for each $t > 0$.
 2. For each $\delta > 0$, $\int_{|x| \ge \delta} K_t(x) \, dx \to 0$ as $t \to 0$.
@@ -20,6 +23,9 @@ $$ K_t(x) = \frac{1}{(4\pi t)^{n/2}} \, e^{-|x|^2/(4t)} , \qquad t > 0 , \qquad 
 The integral is $\hat K_t(0) = 1$. In part 2 the substitution $x = \sqrt t \, z$ gives $\int_{|z| \ge \delta/\sqrt t} K_1(z) \, dz$, the tail of an integrable function. For part 3, both sides have the transform $e^{-4\pi^2 (s + t) |\xi|^2}$ by @thm:ftr-convolution, and both sides are continuous, so @cor:ftr-injective gives equality everywhere. For part 4, $\partial_j^2 K_t = \big( \frac{x_j^2}{4t^2} - \frac{1}{2t} \big) K_t$, and the sum over $j$ is $\big( \frac{|x|^2}{4t^2} - \frac{n}{2t} \big) K_t = \partial_t K_t$.
 :::
 
+::: lean prop:fpde-heat-good-kernel
+:::
+
 @fig:fpde-heat shows the kernel on the line. The width grows like $\sqrt t$.
 
 ::: figure fig:fpde-heat {fig=n8-fpde-heat width=0.8}
@@ -28,7 +34,7 @@ The heat kernel on $\mathbb{R}$ at the times $t = 0.01$, $0.1$ and $1$. The heig
 
 The next lemma extends @prop:lsp-mollify to kernels without compact support. It serves here with $K = K_1$ and $\varepsilon = \sqrt t$, since $K_t(x) = \varepsilon^{-n} K_1(x/\varepsilon)$.
 
-::: lemma lem:fpde-means (Means with a positive kernel)
+::: lemma lem:fpde-means (Means with a positive kernel) {lean="none: Mathlib has no Lp and uniform convergence of means with a general positive kernel"}
 Let $K \ge 0$ on $\mathbb{R}^n$ with $\int K = 1$, and let $K_\varepsilon(x) = \varepsilon^{-n} K(x/\varepsilon)$ for $\varepsilon > 0$.
 
 1. Let $f \in L^p(\mathbb{R}^n)$ with $1 \le p < \infty$. Then $\lVert K_\varepsilon * f \rVert_p \le \lVert f \rVert_p$, and $K_\varepsilon * f \to f$ in $L^p$ as $\varepsilon \to 0$.
@@ -45,7 +51,7 @@ Part 2. We have $|(K_\varepsilon * f)(x) - f(x_0)| \le \int K(z) \, |f(x - \vare
 
 For $f \in \mathcal{S}'(\mathbb{R}^n)$ the convolution $K_t * f$ is the function $x \mapsto f(K_t(x - \cdot))$ of Chapter 8. If $f \in L^p$, it is the integral $\int K_t(x - y) f(y) \, dy$.
 
-::: theorem thm:fpde-heat (The heat equation on the whole space)
+::: theorem thm:fpde-heat (The heat equation on the whole space) {lean="none: Mathlib has no heat equation and no convolution of a tempered distribution with the heat kernel"}
 Let $f \in \mathcal{S}'(\mathbb{R}^n)$ and $u(\cdot, t) = K_t * f$ for $t > 0$.
 
 1. The function $u$ has derivatives of all orders on $\mathbb{R}^n \times (0, \infty)$, $u_t = \Delta u$, and $u(\cdot, t)$ has the transform $e^{-4\pi^2 t |\xi|^2} \hat f$.
@@ -66,7 +72,7 @@ Parts 3 and 4 are @lem:fpde-means with $K = K_1$ and $\varepsilon = \sqrt t$. A 
 
 Part 3 fails for $p = \infty$. Every $u(\cdot, t)$ is continuous, and a uniform limit of continuous functions is continuous. So the indicator of $[-1, 1]$ is not the limit of its $u(\cdot, t)$ in $L^\infty$.
 
-::: corollary cor:fpde-heat-smoothing (Smoothing)
+::: corollary cor:fpde-heat-smoothing (Smoothing) {lean="none: Mathlib has no convolution of a tempered distribution with the heat kernel"}
 Let $t > 0$.
 
 1. For every $f \in \mathcal{S}'(\mathbb{R}^n)$, $K_t * f$ is a function of temperate growth, with derivatives of all orders.
@@ -90,7 +96,7 @@ The temperature that starts as the indicator of $[-1, 1]$ (thin), at $t = 0.01$,
 
 ## Uniqueness
 
-::: proposition prop:fpde-heat-uniqueness (Uniqueness for polynomial growth)
+::: proposition prop:fpde-heat-uniqueness (Uniqueness for polynomial growth) {lean="none: Mathlib has no heat equation and no uniqueness for it"}
 Let $T > 0$, and let $u$ be continuous on $\mathbb{R}^n \times [0, T]$. Let $u_t$ and the derivatives of $u$ in $x$ up to order $2$ be continuous on $\mathbb{R}^n \times (0, T)$, with $u_t = \Delta u$ there. Suppose that
 $$ |u(x, t)| \le C (1 + |x|)^N \qquad \text{for all } x \in \mathbb{R}^n , \ 0 \le t \le T . $$ {#eq:fpde-growth}
 Then $u(\cdot, t) = K_t * f$ for $0 < t \le T$, where $f = u(\cdot, 0)$.

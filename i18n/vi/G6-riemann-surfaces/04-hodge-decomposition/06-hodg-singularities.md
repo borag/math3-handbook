@@ -1,7 +1,7 @@
 ---
 title: "Vi phân có các kỳ dị cho trước"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/06-hodg-singularities.md
-source_hash: "85f5460b"
+source_hash: "90037765"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cách dựng với $n = 1$ trên xuyến vuông, dọc theo một đường nằ
 
 ## Cực điểm không có thặng dư
 
-::: theorem thm:hodg-singularities (Vi phân có các kỳ dị cho trước)
+::: theorem thm:hodg-singularities (Vi phân có các kỳ dị cho trước) {lean="none: chứng minh cần phân tích Hodge trên một mặt và bổ đề về thế vị lôgarit, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann, compact hoặc không.
 
 1. Cho $p \in X$, cho $z$ là một bản đồ tại $p$ với $z(p) = 0$, và cho $n \ge 1$. Có một hàm trơn $v$ trên $X \setminus \{ p \}$ sao cho $\tau = dv$ là một vi phân điều hòa, $\tau - d(z^{-n})$ thác triển được thành một vi phân điều hòa gần $p$, và $\tau$ có chuẩn hữu hạn bên ngoài mỗi lân cận của $p$.
@@ -44,8 +44,14 @@ Phần thực $\operatorname{Re} v$ trong phần 1 với $n = 1$ là một hàm 
 Một **vi phân loại hai** trên một mặt Riemann là một vi phân phân hình có ít nhất một cực điểm và mọi thặng dư của nó đều bằng $0$.
 :::
 
+::: lean def:hodg-second-kind
+:::
+
 ::: definition def:hodg-third-kind (Vi phân loại ba)
 Một **vi phân loại ba** trên một mặt Riemann là một vi phân phân hình có ít nhất một thặng dư khác $0$.
+:::
+
+::: lean def:hodg-third-kind
 :::
 
 Các vi phân chỉnh hình là loại một (@exr:sdf-three-kinds). Với mỗi $p$ và $n \ge 1$, định lý cho ta một vi phân loại hai có phần chính $dz/z^{n+1}$ tại $p$, cụ thể là $- \sigma / n$. Trên một mặt compact, hai vi phân có cùng các cực điểm và cùng các phần chính sai khác nhau một phần tử của $\Omega(X)$. Vậy mỗi vi phân như vậy là duy nhất, sai khác $g$ tham số.
@@ -59,7 +65,7 @@ Cho $\Lambda = \mathbb{Z} + i \mathbb{Z}$, $n = 1$ và $p = 0$. Chuỗi
 
 $$ \zeta(z) = \frac{1}{z} + \sum_{\lambda \in \Lambda, \; \lambda \ne 0} \Big( \frac{1}{z - \lambda} + \frac{1}{\lambda} + \frac{z}{\lambda^2} \Big) $$
 
-hội tụ đều trên các tập compact ngoài $\Lambda$ và thỏa $\zeta' = - \wp$. Vì $\wp$ tuần hoàn nên $\zeta(z + 1) - \zeta(z) = c_1$ và $\zeta(z + i) - \zeta(z) = c_2$ là các hằng số. Lấy tích phân $\zeta$ quanh hình vuông đơn vị tâm $0$. Cực điểm duy nhất bên trong là $0$, với thặng dư $1$, và các cặp cạnh đối diện cho $c_1 i - c_2 = 2 \pi i$. Lưới đối xứng dưới phép nhân với $i$, và đẳng thức $\zeta(iz) = - i \zeta(z)$ cho $c_2 = - i c_1$. Vậy $c_1 = \pi$ và $c_2 = - i \pi$. Do đó
+hội tụ đều trên các tập compact ngoài $\Lambda$ và thỏa $\zeta' = - \wp$. Vì $\wp$ tuần hoàn nên $\zeta(z + 1) - \zeta(z) = c_1$ và $\zeta(z + i) - \zeta(z) = c_2$ là các hằng số. Lấy tích phân $\zeta$ quanh hình vuông đơn vị tâm $0$. Cực điểm duy nhất bên trong là $0$, với thặng dư $1$, và các cặp cạnh đối diện cho $c_1 i - c_2 = 2 \pi i$. Dàn đối xứng dưới phép nhân với $i$, và đẳng thức $\zeta(iz) = - i \zeta(z)$ cho $c_2 = - i c_1$. Vậy $c_1 = \pi$ và $c_2 = - i \pi$. Do đó
 
 $$ v(z) = \zeta(z) - \pi \bar z $$
 

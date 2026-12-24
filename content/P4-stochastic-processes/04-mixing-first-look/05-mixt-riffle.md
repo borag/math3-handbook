@@ -8,6 +8,9 @@ A riffle shuffle cuts the deck into two packets and lets them fall into each oth
 A **riffle shuffle** of $n$ cards gives each place of the new deck a fair bit, independently. If $M$ of the bits are $0$, the top $M$ cards of the old deck are the first packet. They go to the places with the bit $0$, and the other $n - M$ cards go to the places with the bit $1$. Inside each packet the order does not change.
 :::
 
+::: lean def:mixt-riffle
+:::
+
 So the size of the top packet has the binomial law with the parameters $n$ and $\frac12$, and given this size all ways to interleave the packets are equally likely (@fig:mixt-riffle). Each of the $2^n$ lists of bits has the probability $2^{-n}$. The chain on the $n!$ orders is irreducible, since one shuffle can exchange any two neighbours and leave the rest. It is aperiodic, since the bits $0 \cdots 0 1 \cdots 1$ change nothing. It is a random walk on the group of permutations, so the uniform law is stationary.
 
 ::: figure fig:mixt-riffle {fig=p4-mixt-riffle width=1.0}
@@ -26,9 +29,12 @@ Let $g_1, g_2, \ldots$ be independent random permutations with the same law. The
 The second product is the inverse of $h = g_t \cdots g_2 g_1$. As the $g_i$ are independent with the same law, $h$ has the law of $g_1 g_2 \cdots g_t$. So the second product has the law of $(g_1 \cdots g_t)^{-1}$. The map $g \mapsto g^{-1}$ is a bijection of the $n!$ permutations. It permutes the terms $|\mu(g) - \frac{1}{n!}|$ of the total variation distance, and the ratios $n! \, \mu(g)$ of the separation. So neither distance changes.
 :::
 
+::: lean lem:mixt-inverse
+:::
+
 A shuffle applies a random permutation of the places to the deck. After $t$ shuffles the deck is the first deck, moved by a product of $t$ independent permutations with the same law. The order in which we multiply does not matter for the law. From another start the products are multiplied by a fixed permutation, and this is again a bijection. So $d(t)$ and $s(t)$ are the distances in the lemma, for the riffle and for its inverse.
 
-::: proposition prop:mixt-riffle-sst (Riffle shuffles of $n$ cards)
+::: proposition prop:mixt-riffle-sst (Riffle shuffles of $n$ cards) {lean="none: the proof needs the full mixing bound by a strong stationary time, which is not in Lean yet"}
 Write the bits that a card gets in the inverse shuffles $1, \ldots, t$ as a string of length $t$. Let $\tau$ be the first time at which the $n$ strings are different. Then $\tau$ is a strong stationary time for the inverse shuffle. For the riffle shuffle and for its inverse, and for $n \ge 2$,
 $$ d(t) \le s(t) = \mathbb{P}(\tau > t) = 1 - \prod_{k = 1}^{n - 1} \Big( 1 - \frac{k}{2^t} \Big)^+ \le \binom n2 2^{-t} . $$
 :::
@@ -55,7 +61,7 @@ Why do the first four shuffles seem to do nothing? A rising sequence of a deck i
 
 One riffle at most doubles the number of rising sequences, because it cuts each of them into at most two. So after 4 shuffles there are at most 16. But in a uniform deck of 52 cards the numbers $c$ and $c + 1$ are in the wrong order with probability $\frac12$, so there are $26.5$ rising sequences on average. The share of the orders with at most 16 is $4.67 \cdot 10^{-7}$. Hence $d(4) > 0.999999$. The number of rising sequences is a full record of what the shuffles have done:
 
-::: proposition prop:mixt-bayer-diaconis (Bayer and Diaconis)
+::: proposition prop:mixt-bayer-diaconis (Bayer and Diaconis) {lean="none: the Bayer-Diaconis formula needs the count of orders by rising sequences, a long combinatorial proof that is not in Lean yet"}
 After $k$ riffle shuffles of $n$ cards, each order with $r$ rising sequences has the probability
 $$ \frac{1}{2^{nk}} \binom{2^k + n - r}{n} . $$
 If $a(n, r)$ is the number of orders of $n$ cards with $r$ rising sequences, then
@@ -109,6 +115,9 @@ func RiffleTV(n, k int) *big.Rat {
     return sum.Mul(sum, big.NewRat(1, 2))
 }
 ```
+:::
+
+::: lean alg:mixt-riffle
 :::
 
 With $n = 52$ this gives the table of Section 4.1. Its test compares the function with the full matrices of the shuffles of 4 and of 5 cards, for the forward and the inverse shuffle. The abstract of the paper says that $\frac32 \log_2 n + \theta$ shuffles are necessary and sufficient to mix up $n$ cards [@bayerdiaconis1992]. For $n = 52$ the first term is $8.55$. So for large $n$ the distance stays near 1 before this time and falls to near 0 in a window of bounded width around it. Such a sudden drop has a theory of its own, and P14 continues with it.

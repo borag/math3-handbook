@@ -7,6 +7,9 @@ Let $G$ be an LCA group with the Haar measure $dx$, and let $f \in L^1(G)$. The 
 $$ \hat f(\chi) = \int_G f(x) \, \overline{\chi(x)} \, dx , \qquad \chi \in \hat G . $$ {#eq:pont-fourier}
 :::
 
+::: lean def:pont-fourier
+:::
+
 With the coordinates of @thm:pont-dual-examples this is the last column of the table in Section 10.1. We write $\hat f(\xi)$ or $\hat f(n)$ for the value at the character with that coordinate. By @prop:pont-gelfand, $\hat f(\chi) = \varphi_\chi(f)$. So $f \mapsto \hat f$ is the [[gelfand-transform|Gelfand transform]] of $L^1(G)$ (@def:gelf-transform), and its algebraic properties hold for every group:
 $$ \widehat{f * g} = \hat f \, \hat g , \qquad \widehat{\tau_h f}(\chi) = \overline{\chi(h)} \, \hat f(\chi) , \qquad \widehat{\psi f}(\chi) = \hat f(\chi \overline{\psi}) , \qquad \widehat{f^*} = \overline{\hat f} , $$ {#eq:pont-rules}
 where $\psi \in \hat G$ and $f^*(x) = \overline{f(-x)}$. The first is @eq:pont-multiplicative, and the others follow from the definition and the invariance of the measure.
@@ -17,6 +20,9 @@ Let $f \in L^1(G)$. Then $\hat f$ is continuous on $\hat G$ with $|\hat f| \le \
 
 ::: proof
 The bound holds since $|\chi| = 1$, and continuity is part 2 of @prop:pont-gelfand. Let $D = \hat G \cup \{0\}$ be the weak-star compact set in the proof of part 3. On it $\varphi \mapsto \varphi(f)$ is continuous, with the value $0$ at $\varphi = 0$. So $\{\varphi \in D : |\varphi(f)| \ge \varepsilon\}$ is closed in $D$, hence compact, and it lies in $\hat G$.
+:::
+
+::: lean prop:pont-riemann-lebesgue
 :::
 
 On $\mathbb{R}^n$ and on $\mathbb{T}$ this is the lemma of Chapters 5 and 1, proved here without smooth functions. On $\mathbb{Z}$ it says only that $\hat f$ is continuous, since $\hat{\mathbb{Z}}$ is compact.
@@ -37,13 +43,16 @@ Let $G$ be an LCA group.
 2. The compact subsets of a discrete group are finite, so $\hat G$ has the topology of pointwise convergence. It is the subspace of the maps $\chi$ in the product $\mathbb{T}^G$ with $\chi(x + y) = \chi(x) \chi(y)$ for all $x, y$. These conditions are closed, and $\mathbb{T}^G$ is compact by Tychonoff's theorem (@thm:tych-tychonoff).
 :::
 
+::: lean thm:pont-compact-discrete
+:::
+
 On a compact group the characters are orthogonal. Let the Haar measure have total mass $1$. If $\chi \ne 1$, choose $h$ with $\chi(h) \ne 1$. By invariance $\int \chi(x) \, dx = \chi(h) \int \chi(x) \, dx$, so
 $$ \int_G \chi(x) \, \overline{\psi(x)} \, dx = \begin{cases} 1 , & \chi = \psi , \\ 0 , & \chi \ne \psi . \end{cases} $$ {#eq:pont-orthogonal}
 This gives the orthonormal system $e_n$ on $\mathbb{T}$ and the orthogonality relations of @thm:fagr-orthogonality.
 
 ## Products
 
-::: proposition prop:pont-dual-product (The dual of a product)
+::: proposition prop:pont-dual-product (The dual of a product) {lean="none: Mathlib has no dual of a product of locally compact abelian groups"}
 Let $G$ and $H$ be LCA groups. For $\chi \in \hat G$ and $\psi \in \hat H$ let $(\chi \otimes \psi)(x, y) = \chi(x) \psi(y)$. Then $(\chi, \psi) \mapsto \chi \otimes \psi$ is an isomorphism of topological groups $\hat G \times \hat H \cong \widehat{G \times H}$.
 :::
 

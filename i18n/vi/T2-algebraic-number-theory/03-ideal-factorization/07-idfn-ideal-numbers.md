@@ -1,7 +1,7 @@
 ---
 title: "Các số lý tưởng"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/07-idfn-ideal-numbers.md
-source_hash: "3638ea5a"
+source_hash: "91eebd30"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $K \subseteq L$ là các trường số. Một iđêan $\mathfrak{a}$ của 
 Cho $K \subseteq L$ là các trường số và $\mathfrak{a}$ là một iđêan phân khác không của $\mathcal{O}_K$. Khi đó $\mathfrak{a}\mathcal{O}_L \cap K = \mathfrak{a}$. Vậy các iđêan khác nhau của $\mathcal{O}_K$ sinh ra các iđêan khác nhau của $\mathcal{O}_L$.
 :::
 
+::: lean lem:idfn-extension
+:::
+
 Chứng minh là @exr:idfn-extension. Với một mở rộng vành bất kỳ bổ đề này sai: mọi iđêan khác không của $\mathbb{Z}$ sinh ra toàn bộ vành $\mathbb{Q}$.
 
 ## Một số cho mỗi iđêan
@@ -24,7 +27,10 @@ Chứng minh là @exr:idfn-extension. Với một mở rộng vành bất kỳ b
 Cho $\mathfrak{a}$ là một iđêan khác không của $\mathcal{O}_K$. Một **số lý tưởng** của $\mathfrak{a}$ là một số nguyên $\beta$ của một trường số $L$ chứa $K$, sao cho $\mathfrak{a}\mathcal{O}_L = \beta\mathcal{O}_L$.
 :::
 
-::: theorem thm:idfn-ideal-numbers (Các iđêan trở thành các số)
+::: lean def:idfn-ideal-number
+:::
+
+::: theorem thm:idfn-ideal-numbers (Các iđêan trở thành các số) {lean="none: chứng minh ghép thêm một căn bậc m của một phần tử, chặn bậc của mở rộng và phân tích iđêan trong vành các số nguyên lớn hơn, một lập luận dài mà Mathlib không có"}
 Cho $\mathfrak{a}$ là một iđêan khác không của $\mathcal{O}_K$ và cho $\mathfrak{a}^m = \alpha\mathcal{O}_K$ với $m \geq 1$. Cho $\beta$ là một nghiệm của $x^m - \alpha$ trong một mở rộng của $K$, và cho $L = K(\beta)$. Khi đó $[L : K] \leq m$, và $\beta$ là một số lý tưởng của $\mathfrak{a}$. Hơn nữa
 $$ \mathfrak{a} = \{x \in \mathcal{O}_K : \beta \text{ chia hết } x \text{ trong } \mathcal{O}_L\} . $$ {#eq:idfn-divisible}
 :::

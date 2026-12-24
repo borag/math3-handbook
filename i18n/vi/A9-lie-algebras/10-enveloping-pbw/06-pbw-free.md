@@ -1,7 +1,7 @@
 ---
 title: "Đại số Lie tự do"
 source: content/A9-lie-algebras/10-enveloping-pbw/06-pbw-free.md
-source_hash: "e36129c5"
+source_hash: "dea8268e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một đại số Lie tự do trên một tập hợp $X$ chứa các móc của
 Cho $R$ là không gian con của $N(X)$ sinh bởi mọi phần tử có được từ
 $$ a \cdot a , \qquad a \cdot (b \cdot c) + b \cdot (c \cdot a) + c \cdot (a \cdot b) \qquad (a, b, c \in N(X)) $$ {#eq:pbw-free-relators}
 bằng một số bất kỳ phép nhân từ bên trái hoặc bên phải với các phần tử của $N(X)$. Khi đó **đại số Lie tự do** trên $X$ là thương $\mathcal{L}(X) = N(X)/R$, với móc $[a + R, b + R] = a \cdot b + R$.
+:::
+
+::: lean def:pbw-free
 :::
 
 Móc được xác định tốt, vì $R$ đóng dưới phép nhân với $N(X)$. Nó thay phiên và thỏa mãn đồng nhất thức Jacobi, vì các phần tử @eq:pbw-free-relators nằm trong $R$. Vậy $\mathcal{L}(X)$ là một đại số Lie, và nó sinh bởi các lớp của các phần tử của $X$.
@@ -34,6 +37,9 @@ Cho $M$ là một đại số Lie và $g \colon X \to M$ là một ánh xạ b�
 Định nghĩa $G$ trên các cây bằng $G(x) = g(x)$ và $G((u, v)) = [G(u), G(v)]$, theo quy nạp trên số lá, và mở rộng nó một cách tuyến tính ra $N(X)$. Khi đó $G(a \cdot b) = [G(a), G(b)]$. Các tiên đề của $M$ nói rằng $G$ đưa các phần tử @eq:pbw-free-relators đến $0$. Vậy nó đưa toàn bộ $R$ đến $0$, và nó cho một đồng cấu trên $\mathcal{L}(X)$. Nó là đồng cấu duy nhất, vì $X$ sinh ra $\mathcal{L}(X)$.
 :::
 
+::: lean prop:pbw-free-universal
+:::
+
 ## Bên trong đại số kết hợp tự do
 
 Trong định nghĩa này khó thấy khi nào một phần tử bằng $0$. Định lý PBW cho một hình ảnh tốt hơn. Trong đại số tự do $k\langle X \rangle$ (@def:talg-free-algebra) các từ lập thành một cơ sở, nên ở đó ta tính toán được.
@@ -48,6 +54,9 @@ Trong định nghĩa này khó thấy khi nào một phần tử bằng $0$. Đ�
 2. Ta có $j = F \circ \iota$. Ở đây $\iota$ là đơn ánh theo @cor:pbw-injective, và $F$ là song ánh. Vậy $j$ là đơn ánh. Ảnh của nó là đại số con sinh bởi $X$.
 :::
 
+::: lean thm:pbw-free-envelope
+:::
+
 Vậy ta có thể đọc $[x, [x, y]]$ là phần tử $xxy - 2xyx + yxx$ của $k\langle x, y \rangle$.
 
 ::: example ex:pbw-degree-four (Bậc bốn với hai chữ cái)
@@ -60,7 +69,7 @@ Vậy $\mathcal{L}_4$ sinh bởi $[x, [x, w]]$, $[y, [x, w]]$ và $[y, [y, w]]$:
 
 Cho $X$ có $n$ phần tử, và cho $\ell_m = \dim \mathcal{L}_m(X)$. Việc đếm các đơn thức có thứ tự cho mọi $\ell_m$. Hàm Möbius $\mu(d)$ là $(-1)^s$ khi $d$ là tích của $s$ số nguyên tố khác nhau, nên $\mu(1) = 1$, và là $0$ khi bình phương của một số nguyên tố chia hết $d$.
 
-::: proposition prop:pbw-witt (Công thức Witt)
+::: proposition prop:pbw-witt (Công thức Witt) {lean="none: needs the PBW theorem for free Lie algebras and Möbius inversion; Mathlib does not state Witt's formula"}
 Cho $X$ có $n \ge 1$ phần tử, trên một trường $k$ bất kỳ. Trong các chuỗi lũy thừa với hệ số nguyên
 $$ \prod_{d \ge 1} \frac{1}{(1 - t^d)^{\ell_d}} = \frac{1}{1 - nt} . $$ {#eq:pbw-witt-product}
 Với mỗi $m \ge 1$

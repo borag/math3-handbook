@@ -1,7 +1,7 @@
 ---
 title: "Vectơ thưa và xấp xỉ tốt nhất"
 source: content/C6-signal-processing/09-sparse-representations/01-sprs-opening.md
-source_hash: "27c8195d"
+source_hash: "b7c5862b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ \sigma_k(x) = \min \{ \lVert x - z \rVert : \lVert z \rVert_0 \le k \} . $$ {
 Với sai số theo chuẩn 1 ta viết $\sigma_k(x)_1 = \min \{ \lVert x - z \rVert_1 : \lVert z \rVert_0 \le k \}$.
 :::
 
+::: lean def:sprs-sparse
+:::
+
 Số $\lVert x \rVert_0$ không phải là một chuẩn, dù nó được viết giống một chuẩn: $\lVert 2x \rVert_0 = \lVert x \rVert_0$. Nhưng $\lVert x + z \rVert_0 \le \lVert x \rVert_0 + \lVert z \rVert_0$.
 
 Để tìm một xấp xỉ tốt nhất, trước hết hãy chọn tập $S$ chứa giá của nó. Vectơ $z$ tốt nhất có giá trong $S$ có $z_j = x_j$ với $j \in S$, và bình phương sai số là $\sum_{j \notin S} |x_j|^2$. Vậy ta giữ $k$ thành phần có độ lớn lớn nhất và đặt các thành phần khác bằng $0$. Khi hai thành phần có cùng độ lớn, có thể có nhiều hơn một xấp xỉ tốt nhất. Tập ấy cũng là tốt nhất đối với chuẩn 1.
@@ -24,7 +27,7 @@ Cho $f = \sum_j x_j g_j$ với một cơ sở trực chuẩn $g_1, \dots, g_N$. 
 
 Sai số nhỏ khi các thành phần giảm nhanh. Tổng các độ lớn đo sự giảm này.
 
-::: theorem thm:sprs-stechkin (Cận Stechkin)
+::: theorem thm:sprs-stechkin (Cận Stechkin) {lean="none: the bound needs the k largest entries of a vector and a comparison of their tail with the 1-norm, which has no short proof from Mathlib"}
 Cho $x \in \mathbb{K}^N$ và $1 \le k \le N$. Khi đó
 $$ \sigma_k(x) \le \frac{\lVert x \rVert_1}{2 \sqrt k} . $$ {#eq:sprs-stechkin}
 :::

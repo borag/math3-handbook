@@ -1,7 +1,7 @@
 ---
 title: Ghép cặp hai bản sao
 source: content/P4-stochastic-processes/04-mixing-first-look/03-mixt-coupling.md
-source_hash: "3c7ce085"
+source_hash: "696925d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,11 +19,14 @@ $$ d(t) \le \bar d(t) \le \max_{x, y \in S} \mathbb{P}(T_{x, y} > t) . $$
 Cặp $(X_t, Y_t)$ là một phép ghép cặp của các phân phối $P^t(x, \cdot)$ và $P^t(y, \cdot)$. Bất đẳng thức ghép cặp của P1 (@lem:coupling-inequality) cho $d_{TV}(P^t(x, \cdot), P^t(y, \cdot)) \le \mathbb{P}(X_t \ne Y_t)$. Nếu $X_t \ne Y_t$ thì $T_{x, y} > t$. Lấy cực đại theo $x$ và $y$, rồi dùng $d(t) \le \bar d(t)$.
 :::
 
+::: lean thm:mixt-coupling-bound
+:::
+
 Một phép ghép cặp thường được dựng từng bước: một quy tắc di chuyển cặp, và mỗi thành phần của cặp, khi xét riêng, di chuyển theo $P$. Quy tắc có thể cho hai bước đi di chuyển cùng nhau một khi chúng đã gặp nhau. Khi đó $T_{x, y}$ là thời điểm đầu tiên với $X_t = Y_t$. Định lý biến việc phân tích một ma trận thành việc thiết kế một quy tắc, và một quy tắc tốt làm hai bản sao gặp nhau nhanh.
 
 ## Chu trình
 
-::: proposition prop:mixt-cycle (Bước đi lười trên chu trình)
+::: proposition prop:mixt-cycle (Bước đi lười trên chu trình) {lean="none: cận dưới và cận trên cho chu trình cần thời gian ghép cặp của hai bước đi, mà Lean chưa có"}
 Cho $n \ge 3$. Bước đi lười trên $\mathbb{Z}_n$ có $d(t) \le \frac{n^2}{4t}$ với mỗi $t \ge 1$, và do đó $t_{\mathrm{mix}}(\frac14) \le n^2$. Với $n \ge 5$ ta còn có $t_{\mathrm{mix}}(\frac14) > \frac{n^2}{64}$.
 :::
 
@@ -32,7 +35,7 @@ Hướng chứng minh: trong phép ghép cặp, ở mỗi bước có đúng m�
 
 *Cận trên.* Giả sử hai bước đi đang ở hai trạng thái khác nhau. Một đồng xu cân đối chọn bước đi sẽ di chuyển, và một đồng xu cân đối thứ hai chọn hướng của nó. Bước đi kia đứng yên. Mỗi bước đi di chuyển với xác suất $\frac12$, và khi đó đi theo mỗi hướng với xác suất $\frac12$, nên mỗi bước đi là một bước đi lười. Sau lần gặp nhau đầu tiên, chúng di chuyển cùng nhau.
 
-Cho $k \in \{1, \ldots, n - 1\}$ là khoảng cách từ $x$ đến $y$ tính theo chiều dương. Hiệu $D_t$ của hai bước đi thay đổi $+1$ hoặc $-1$ ở mỗi bước, mỗi khả năng với xác suất $\frac12$, và chúng gặp nhau khi hiệu này chạm $0$ hoặc $n$. Vậy $T_{x, y}$ là độ dài của ván chơi công bằng trong bài toán phá sản của con bạc, xuất phát từ $k$ với hai đầu mút $0$ và $n$. Trung bình của nó là $k(n - k) \le \frac{n^2}{4}$ (P1, @prop:gamblers-ruin). Bất đẳng thức Markov cho $\mathbb{P}(T_{x, y} > t) \le \frac{n^2}{4t}$, và @thm:mixt-coupling-bound áp dụng được. Với $t = n^2$, cận này bằng $\frac14$.
+Cho $k \in \{1, \ldots, n - 1\}$ là khoảng cách từ $x$ đến $y$ tính theo chiều dương. Hiệu $D_t$ của hai bước đi thay đổi $+1$ hoặc $-1$ ở mỗi bước, mỗi khả năng với xác suất $\frac12$, và chúng gặp nhau khi hiệu này chạm $0$ hoặc $n$. Vậy $T_{x, y}$ là độ dài của ván chơi công bằng trong bài toán phá sản của con bạc, xuất phát từ $k$ với hai đầu mút $0$ và $n$. Trung bình của nó là $k(n - k) \le \frac{n^2}{4}$ (@prop:gamblers-ruin). Bất đẳng thức Markov cho $\mathbb{P}(T_{x, y} > t) \le \frac{n^2}{4t}$, và @thm:mixt-coupling-bound áp dụng được. Với $t = n^2$, cận này bằng $\frac14$.
 
 *Cận dưới.* Viết $X_t = S_t \bmod n$ với $S_t$ là một bước đi lười trên $\mathbb{Z}$ xuất phát từ $0$. Các bước của nó có trung bình $0$ và phương sai $\frac12$, nên $\operatorname{Var}(S_t) = \frac t2$. Cho $A$ là tập các trạng thái $y \bmod n$ với $|y| < \frac n4$. Kiểm tra các trường hợp $n = 4m + r$ với $r = 0, 1, 2, 3$ cho thấy $A$ có nhiều nhất $\frac{n + 1}{2}$ phần tử. Nếu $X_t \notin A$ thì $|S_t| \ge \frac n4$, và theo bất đẳng thức Chebyshev
 $$ \mathbb{P}_0(X_t \notin A) \le \frac{t/2}{(n/4)^2} = \frac{8t}{n^2} . $$
@@ -55,7 +58,7 @@ Bước đi lười trên siêu lập phương $\{0, 1\}^n$ đứng yên với x
 
 Bit mới khác bit cũ với xác suất $\frac12$, nên mỗi đỉnh kề được tới với xác suất $\frac{1}{2n}$. Phân phối dừng là phân phối đều trên $2^n$ trạng thái.
 
-::: proposition prop:mixt-hypercube (Bước đi lười trên siêu lập phương)
+::: proposition prop:mixt-hypercube (Bước đi lười trên siêu lập phương) {lean="none: chứng minh cần một phép ghép cặp của bước đi trên siêu lập phương với thời gian của bài toán người sưu tầm phiếu, mà Lean chưa có"}
 Với bước đi lười trên $\{0, 1\}^n$ và $t \ge 0$,
 $$ d(t) \le n \Big( 1 - \frac1n \Big)^t \le n e^{-t/n} . $$
 Vậy $t_{\mathrm{mix}}(\varepsilon) \le \lceil n \log n + n \log \frac1\varepsilon \rceil$.

@@ -12,6 +12,9 @@ $$ \hat x(\omega) = \sum_{n \in \mathbb{Z}} x[n]\, e^{-in\omega}, \qquad \omega 
 For $x \in \ell^2$ we use the same formula, where the sum is the limit in $L^2$ over a period of the sums over $\lvert n \rvert \le N$. Then $\hat x$ is determined only outside a null set. The **frequency response** of a filter with the impulse response $h \in \ell^1$ or $h \in \ell^2$ is the function $\hat h$.
 :::
 
+::: lean def:ltis-frequency-response
+:::
+
 For $x \in \ell^1$ the series converges uniformly by the M-test (@thm:weierstrass-m-test), so $\hat x$ is continuous, and $\lvert \hat x(\omega) \rvert \le \lVert x \rVert_1$. The function has the period $2\pi$, so the interval $[-\pi, \pi]$ contains everything, and the fastest tone has $\omega = \pi$.
 
 The transform is the Fourier series of N8 with the sign of the exponent reversed: $x[n]$ is the [[fourier-coefficient]] of $\hat x$ with the index $-n$. So
@@ -34,6 +37,9 @@ For $\omega \in \mathbb{R}$ let $e_\omega[n] = e^{i\omega n}$, and let $h \in \e
 (c) If $h$ is real, then $\hat h(-\omega) = \overline{\hat h(\omega)}$. Write $\hat h(\omega) = \lvert \hat h(\omega) \rvert\, e^{i\theta}$. The input $\cos \omega n$ gives the output $\lvert \hat h(\omega) \rvert \cos(\omega n + \theta)$.
 :::
 
+::: lean prop:ltis-eigenvectors
+:::
+
 Part (a) is one line: $\sum_k h[k]\, e^{i\omega(n-k)} = e^{i\omega n} \sum_k h[k]\, e^{-ik\omega}$. @exr:ltis-eigenvectors asks for the other two parts. So all stable filters share the tones as eigenvectors, and the eigenvalues form the frequency response. The finite case is @prop:fagr-circulant. On $\ell^2$ the shift has no eigenvectors, because $e_\omega$ has infinite energy.
 
 ::: example ex:ltis-recursion-response (The recursive smoother)
@@ -48,7 +54,7 @@ wherever the denominator is not $0$.
 
 A stable filter multiplies $\hat x$ by a continuous function. Which functions are possible when we ask only for a bounded system on $\ell^2$? A function is in $L^\infty$ of the circle if it is measurable, has the period $2\pi$, and is bounded outside a null set. Its norm $\lVert m \rVert_\infty$ is the [[essential-supremum]] of $\lvert m \rvert$.
 
-::: theorem thm:ltis-multiplier (LTI systems on $\ell^2$ are multiplications)
+::: theorem thm:ltis-multiplier (LTI systems on $\ell^2$ are multiplications) {lean="none: Mathlib has the Fourier basis of L^2 of the circle, but not the bounded LTI systems on l^2 as multipliers by L^infinity functions with the equality of norms"}
 (a) Let $m \in L^\infty$ of the circle. For $x \in \ell^2$ let $T_m x$ be the signal with the transform $m\, \hat x$. Then $T_m$ is a bounded LTI system on $\ell^2$, and $\lVert T_m \rVert = \lVert m \rVert_\infty$.
 
 (b) Every bounded LTI system $T$ on $\ell^2$ is $T_m$ for exactly one $m \in L^\infty$, namely $m = \hat h$ with $h = T\delta$.
@@ -74,7 +80,7 @@ For $h \in \ell^1$, the norm of the filter on $\ell^2$ is $\max_\omega \lvert \h
 
 By @thm:ltis-multiplier we may choose any bounded $m$, even one with a jump. Then $h \notin \ell^1$, because the transform of a signal in $\ell^1$ is continuous.
 
-::: proposition prop:ltis-hilbert-filter (The discrete Hilbert filter)
+::: proposition prop:ltis-hilbert-filter (The discrete Hilbert filter) {lean="none: the Fourier series of the discrete Hilbert filter and its norm as a system on l^2 need a computation with Fourier coefficients on the circle that Mathlib does not give as a short proof"}
 Let $h[n] = \frac{2}{\pi n}$ for odd $n$ and $h[n] = 0$ for even $n$. Then $h \in \ell^2$, and $\hat h(\omega) = -i$ for $0 < \omega < \pi$ and $\hat h(\omega) = i$ for $-\pi < \omega < 0$. The system $x \mapsto x * h$ on $\ell^2$ is bounded with the norm $1$. It keeps the energy of every signal, and applied twice it gives $-x$. It is not stable.
 :::
 

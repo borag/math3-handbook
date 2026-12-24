@@ -1,7 +1,7 @@
 ---
 title: "Tần số tại một thời điểm"
 source: content/C6-signal-processing/06-time-frequency/08-tfrq-chirp.md
-source_hash: "88ac5acb"
+source_hash: "80ad51a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Tiếng huýt sáo đi lên có tần số $500 + 1000 t$ tại thời điểm $
 
 Với một tín hiệu phức $A(t) e^{i\theta(t)}$ có $A > 0$, tốc độ của pha, $\frac{\theta'(t)}{2\pi}$, là một ứng viên tự nhiên. Một tín hiệu thực $f$ không có dạng $A \cos \theta$ duy nhất. Nhưng biến đổi của một tín hiệu thực thỏa mãn $\hat f(-\xi) = \overline{\hat f(\xi)}$, nên các tần số dương xác định nó. Ta chỉ giữ lại các tần số này.
 
-::: definition def:tfrq-analytic-signal (Tín hiệu giải tích)
+::: definition def:tfrq-analytic-signal (Tín hiệu giải tích) {lean="none: Mathlib has no Hilbert transform on L^2 of the line, so the analytic signal has no definition there"}
 **Tín hiệu giải tích** của một hàm thực $f \in L^2(\mathbb{R})$ là $f_+ = f + i H f$, trong đó $H$ là biến đổi Hilbert (@def:plch-hilbert).
 :::
 
@@ -43,6 +43,9 @@ Cho $f(t) = e^{\pi i c t^2}$.
 $$ \frac{1}{16\pi^2\sigma^2} + c^2 \sigma^2 . $$ {#eq:tfrq-ridge}
 :::
 
+::: lean prop:tfrq-chirp
+:::
+
 Vậy với một cửa sổ Gauss, giá trị lớn nhất tại mỗi thời điểm nằm trên đường thẳng $\xi = cx$ của tần số của tín hiệu chirp. Đây là lý do của phần 1. Với $t = x + s$ số mũ trở thành $\pi c t^2 - 2\pi t \xi = (\pi c x^2 - 2\pi x \xi) + \pi c s^2 - 2\pi s (\xi - cx)$, nên
 $$ |V_g f(x, \xi)| = \Big| \int_{\mathbb{R}} e^{\pi i c s^2} \, \overline{g(s)} \, e^{-2\pi i s (\xi - cx)} \, ds \Big| . $$ {#eq:tfrq-chirp-stft}
 @exr:tfrq-chirp yêu cầu chứng minh phần 2, với biến đổi của một hàm Gauss phức.
@@ -63,9 +66,12 @@ Phổ đồ phụ thuộc vào cửa sổ. Chính tín hiệu có thể làm c�
 $$ W_f(x, \xi) = \int_{\mathbb{R}} f\big( x + \tfrac s2 \big) \, \overline{f\big( x - \tfrac s2 \big)} \, e^{-2\pi i s \xi} \, ds . $$ {#eq:tfrq-wigner}
 :::
 
+::: lean def:tfrq-wigner
+:::
+
 Theo bất đẳng thức Cauchy-Schwarz tích phân hội tụ, và $|W_f(x, \xi)| \le 2 \lVert f \rVert^2$. Phép thế $s \to -s$ cho số phức liên hợp, nên $W_f$ là thực. Với tín hiệu chirp, xét một cách hình thức, tích dưới dấu tích phân là $e^{2\pi i c x s}$, và $W_f$ là hàm delta trên đường thẳng $\xi = cx$. Kết quả này hoàn toàn sắc nét, mà không cần cửa sổ nào.
 
-::: proposition prop:tfrq-wigner (Phân phối biên và số hạng chéo)
+::: proposition prop:tfrq-wigner (Phân phối biên và số hạng chéo) {lean="none: the marginals of the Wigner distribution need Fourier inversion for Schwartz functions inside a double integral, which Mathlib does not give as a short proof"}
 1. Với $f \in \mathcal{S}(\mathbb{R})$ và mọi $x, \xi \in \mathbb{R}$,
 $$ \int_{\mathbb{R}} W_f(x, \eta) \, d\eta = |f(x)|^2 , \qquad \int_{\mathbb{R}} W_f(y, \xi) \, dy = |\hat f(\xi)|^2 . $$ {#eq:tfrq-marginals}
 2. Cho $h(t) = 2^{1/4} e^{-\pi t^2}$, $d > 0$ và $f(t) = h(t - d) + h(t + d)$. Khi đó $W_h(x, \xi) = 2 e^{-2\pi (x^2 + \xi^2)}$ và

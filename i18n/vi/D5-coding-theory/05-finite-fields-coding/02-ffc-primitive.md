@@ -1,7 +1,7 @@
 ---
 title: "Đa thức nguyên thủy và lôgarit"
 source: content/D5-coding-theory/05-finite-fields-coding/02-ffc-primitive.md
-source_hash: "83980a83"
+source_hash: "41ddb070"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trong cả hai trường của @ex:ffc-bytes, byte $\texttt{02}$ là lớp của
 Một **đa thức nguyên thủy trên trường hữu hạn** $\mathbb{F}_q$, bậc $m \ge 1$, là đa thức tối tiểu trên $\mathbb{F}_q$ của một phần tử sinh của nhóm $\mathbb{F}_{q^m}^\times$.
 :::
 
+::: lean def:ffc-primitive-polynomial
+:::
+
 Một đa thức $f$ như vậy là monic và bất khả quy, và $f(0) \ne 0$. Bậc của nó là $m$, vì các lũy thừa của một phần tử sinh $g$ lấp đầy $\mathbb{F}_{q^m}^\times$. Lớp của $x$ trong $\mathbb{F}_q[x]/(f)$ là một [[multiplicative-generator|phần tử sinh của nhóm nhân]], vì $x \mapsto g$ cho một đẳng cấu với $\mathbb{F}_{q^m}$. (Khái niệm này khác với đa thức nguyên bản của A4, tức đa thức có nội dung 1.)
 
 ::: theorem thm:ffc-primitive-count (Số đa thức nguyên thủy)
@@ -22,6 +25,9 @@ Có $\varphi(q^m - 1)/m$ đa thức nguyên thủy bậc $m$ trên $\mathbb{F}_q
 
 ::: proof
 Gọi $g$ là một phần tử sinh. Theo @eq:ffc-minpoly, các nghiệm của đa thức tối tiểu của nó là $m$ liên hợp phân biệt $g^{q^i}$. Vì $\gcd(q^i, q^m - 1) = 1$, mỗi liên hợp đó là một phần tử sinh. Vậy $\varphi(q^m - 1)$ phần tử sinh chia thành các lớp gồm $m$ liên hợp, mỗi lớp ứng với một đa thức nguyên thủy bậc $m$.
+:::
+
+::: lean thm:ffc-primitive-count
 :::
 
 Với $q = 2$ và $m = 1$, đa thức nguyên thủy duy nhất là $x + 1$. Với các byte, $\varphi(255) = 2 \cdot 4 \cdot 16 = 128$, nên 16 trong số 30 đa thức bất khả quy bậc 8 trên $\mathbb{F}_2$ là nguyên thủy (@fig:ffc-primitive).
@@ -41,6 +47,9 @@ Cho $f \in \mathbb{F}_q[x]$ monic bậc $m \ge 1$, và đặt $N = q^m - 1$. Khi
 Nếu $f$ nguyên thủy thì lớp của $x$ trong $\mathbb{F}_q[x]/(f)$ là một phần tử sinh, có cấp $N$, và cả hai điều kiện đều đúng.
 
 Ngược lại, giả sử các điều kiện đúng, và đặt $R = \mathbb{F}_q[x]/(f)$. Lớp của $x$ là một phần tử khả nghịch của $R$ có cấp chia hết $N$ nhưng không chia hết bất kỳ $N/\ell$ nào. Vậy cấp đó là $N$, và $1, x, \dots, x^{N-1}$ là $N$ phần tử khả nghịch phân biệt. Vì $R$ có $q^m = N + 1$ phần tử, mọi phần tử khác không của $R$ đều khả nghịch. Vậy $R$ là một trường có $q^m$ phần tử, $f$ bất khả quy, và $f$ là đa thức tối tiểu của phần tử sinh $x$.
+:::
+
+::: lean prop:ffc-primitive-test
 :::
 
 Phép thử không giả thiết rằng $f$ bất khả quy. Nó chứng minh điều đó. Điều kiện 1 không thỏa khi $f(0) = 0$, vì khi đó $x$ không khả nghịch modulo $f$.
@@ -73,6 +82,9 @@ Cho $g$ là một phần tử sinh của $\mathbb{F}_q^\times$. Với $a \ne 0$,
 6. tích của $a$ và $b$ bằng $0$ nếu $a = 0$ hoặc $b = 0$, và bằng $\mathrm{exp}[\mathrm{log}[a] + \mathrm{log}[b]]$ trong trường hợp còn lại
 :::
 
+::: lean alg:ffc-tables
+:::
+
 ```go file=examples/D5/gf/gf.go region=tables
 f.log[0] = -1 // 0 has no logarithm
 a := 1
@@ -93,6 +105,9 @@ Nếu các phần tử được lưu bằng lôgarit của chúng, thêm một b
 Cho $g$ là một phần tử sinh của $\mathbb{F}_q^\times$, và cho $i$ là một thặng dư modulo $q - 1$ với $g^i \ne -1$. **Lôgarit Zech** $Z(i)$ là thặng dư modulo $q - 1$ với $g^{Z(i)} = 1 + g^i$.
 :::
 
+::: lean def:ffc-zech
+:::
+
 Có đúng một thặng dư không có lôgarit Zech. Khi $q$ lẻ, đó là $(q - 1)/2$, vì $-1$ là phần tử cấp 2. Khi $q$ chẵn, đó là $0$, vì $-1 = 1$. Với $g^j \ne -g^i$, ta được
 $$ g^i + g^j = g^i (1 + g^{j-i}) = g^{i + Z(j - i)} . $$ {#eq:ffc-zech-sum}
 
@@ -104,7 +119,7 @@ Cho $g^3 = g + 1$ trong $\mathbb{F}_8$. Khi đó $Z(1), \dots, Z(6)$ lần lư�
 
 A5 đã định nghĩa thanh ghi của một đa thức trên $\mathbb{F}_2$. Trên $\mathbb{F}_q$, thanh ghi của $f = x^m + f_{m-1} x^{m-1} + \dots + f_0$ có $m$ ô chứa các phần tử của $\mathbb{F}_q$. Như trong @def:ffld-lfsr, một trạng thái $(s_0, \dots, s_{m-1})$ là lớp của $s_0 + s_1 x + \dots + s_{m-1} x^{m-1}$ modulo $f$. Một bước nhân nó với $x$. Vậy ô $0$ mới là $-f_0 s_{m-1}$, và ô $i \ge 1$ mới là $s_{i-1} - f_i s_{m-1}$. Chu kỳ của một trạng thái là số bước nhỏ nhất, ít nhất là 1, đưa nó trở về chính nó. @fig:ffc-lfsr cho thấy một thanh ghi và chu trình dài nhất của nó.
 
-::: theorem thm:ffc-lfsr-primitive (Thanh ghi có chu kỳ dài nhất)
+::: theorem thm:ffc-lfsr-primitive (Thanh ghi có chu kỳ dài nhất) {lean="none: chứng minh cần cấp của một đa thức như chu kỳ của mọi trạng thái của thanh ghi; chứng minh dài"}
 Cho $f \in \mathbb{F}_q[x]$ monic bậc $m \ge 1$ với $f(0) \ne 0$. Các điều sau tương đương:
 
 1. đa thức $f$ nguyên thủy;

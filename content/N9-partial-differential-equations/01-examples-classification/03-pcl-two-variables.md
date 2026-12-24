@@ -16,6 +16,9 @@ At a point of $U$ the equation @eq:pcl-second-order is
 It has a type on $U$ if it has this type at each point of $U$.
 :::
 
+::: lean def:pcl-types
+:::
+
 With $y = t$ the wave equation $c^2 u_{xx} - u_{tt} = 0$ has $b^2 - ac = c^2 > 0$: it is hyperbolic. The heat equation $k u_{xx} - u_t = 0$ has $b = c = 0$: it is parabolic. The Laplace equation has $b^2 - ac = -1$: it is elliptic.
 
 The names come from conic sections. With numbers $p$ and $q$ in place of $\partial_x$ and $\partial_y$ the terms of order $2$ give the [[quadratic-form]]
@@ -42,6 +45,9 @@ With @eq:pcl-new-coefficients, $B^2 - AC = (\det J)^2 (b^2 - ac)$. So a change o
 Let $M$ be the matrix of $Q$ in @eq:pcl-form. The rows of $J$ are $\nabla \xi$ and $\nabla \eta$, so @eq:pcl-new-coefficients says that the new matrix is $J M J^{\mathsf T}$. Its determinant is $AC - B^2 = (\det J)^2 (ac - b^2)$, and $(\det J)^2 > 0$.
 :::
 
+::: lean prop:pcl-invariant
+:::
+
 @exr:pcl-invariant asks for a second proof, without matrices.
 
 ::: example ex:pcl-wave-variables (The wave equation in the variables $x + ct$ and $x - ct$)
@@ -66,7 +72,7 @@ The solutions of this ordinary equation are called the characteristics of @eq:pc
 The equation for $y'$ has $-2b$. For $u_{xx} + 2 u_{xy} - 3 u_{yy} = 0$ the slopes solve $y'^2 - 2y' - 3 = 0$, so they are $3$ and $-1$, not $-3$ and $1$. To check, $\varphi = y - 3x$ has $\nabla \varphi = (-3, 1)$ and $Q(-3, 1) = 9 - 6 - 3 = 0$.
 :::
 
-::: lemma lem:pcl-first-integral (A function that is constant on the solution curves)
+::: lemma lem:pcl-first-integral (A function that is constant on the solution curves) {lean="none: Mathlib has no solution curves of a first-order linear equation in two variables and no first integrals"}
 Let $\lambda$ be a real function of class $C^\infty$ near $(x_0, y_0)$. Then there is a function $\varphi$ of class $C^\infty$ near $(x_0, y_0)$ with $\varphi_x + \lambda \varphi_y = 0$ and $\varphi_y \ne 0$.
 :::
 
@@ -78,7 +84,7 @@ Let $Y(x; s)$ be the solution of $y' = \lambda(x, y)$ with $y(x_0) = s$. By @thm
 
 A real function is real analytic near a point if it is the sum of a power series in $x - x_0$ and $y - y_0$ that converges near the point. In the next theorem "lower terms" means a function of $\xi$, $\eta$, $v$, $v_\xi$ and $v_\eta$.
 
-::: theorem thm:pcl-canonical (Canonical forms)
+::: theorem thm:pcl-canonical (Canonical forms) {lean="none: needs local characteristic coordinates from the inverse function theorem and the change of variables in a second-order operator, which Mathlib does not have"}
 Let $a$, $b$, $c$ be of class $C^\infty$ near a point $P$ with $(a, b, c) \ne (0, 0, 0)$ at $P$. Suppose that @eq:pcl-second-order has the same type at all points near $P$. Then there is a change of variables of class $C^\infty$ near $P$ such that, after a division by a function without zeros, the equation becomes:
 
 1. $v_{\xi\eta} + \text{lower terms} = 0$ in the hyperbolic case;

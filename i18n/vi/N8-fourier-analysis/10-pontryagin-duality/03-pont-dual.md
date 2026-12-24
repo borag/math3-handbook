@@ -1,7 +1,7 @@
 ---
 title: "Nhóm đối ngẫu"
 source: content/N8-fourier-analysis/10-pontryagin-duality/03-pont-dual.md
-source_hash: "c2f727d0"
+source_hash: "b46868c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 Một đặc trưng của một nhóm LCA $G$ là một đồng cấu liên tục $\chi \colon G \to \mathbb{T}$. Khi xem là một hàm có giá trị phức, nó liên tục và thỏa mãn @eq:pont-wave.
 :::
 
+::: lean def:pont-character
+:::
+
 Trên một nhóm hữu hạn mọi đồng cấu đều liên tục, và đây là các đặc trưng của A5 và của @def:fagr-character. Nhóm $\mathbb{R}$ còn có những đồng cấu vào $\mathbb{T}$ không liên tục (@exr:pont-dual-examples).
 
 Tích $(\chi \psi)(x) = \chi(x) \psi(x)$ của hai đặc trưng là một đặc trưng. Hàm hằng $1$ là phần tử trung hòa, và nghịch đảo của $\chi$ là $\overline{\chi}$. Vậy các đặc trưng lập thành một nhóm abel, và ta cho nó một tôpô. Với một tập compact $K \subseteq G$ và $\varepsilon > 0$ cho
@@ -19,6 +22,9 @@ $$ W(K, \varepsilon) = \{ \chi : |\chi(x) - 1| < \varepsilon \text{ với mọi 
 
 ::: definition def:pont-dual (Nhóm đối ngẫu)
 Ta gọi **đối ngẫu Pontryagin** $\hat G$ của một nhóm LCA $G$ là nhóm các đặc trưng của nó với [[compact-open-topology|tôpô compact-mở]] (@def:fsp-compact-open).
+:::
+
+::: lean def:pont-dual
 :::
 
 Theo @thm:fsp-compact-open-metric đây là tôpô của sự hội tụ đều trên các tập compact. Các tập $\chi \, W(K, \varepsilon)$ lập thành một cơ sở lân cận của $\chi$, vì $|\chi \psi - \chi| = |\psi - 1|$. Các phép toán của nhóm liên tục, vì $|\chi \psi - \chi' \psi'| \le |\chi - \chi'| + |\psi - \psi'|$ và $|\overline{\chi} - \overline{\chi'}| = |\chi - \chi'|$. Vậy $\hat G$ là một nhóm tôpô, và nó là Hausdorff theo @prop:fsp-hausdorff.
@@ -31,7 +37,7 @@ Lân cận $W(K, \varepsilon)$ của đặc trưng tầm thường của $\mathb
 
 ## Đối ngẫu của đường thẳng, đường tròn và các số nguyên
 
-::: theorem thm:pont-dual-examples (Bốn đối ngẫu)
+::: theorem thm:pont-dual-examples (Bốn đối ngẫu) {lean="none: Mathlib has no identification of the duals of R, Z, the circle and Z/n as topological groups"}
 1. Các đặc trưng của $\mathbb{R}$ là $\chi_\xi(x) = e^{2\pi i x\xi}$, $\xi \in \mathbb{R}$, và $\xi \mapsto \chi_\xi$ là một đẳng cấu nhóm tôpô $\mathbb{R} \cong \hat{\mathbb{R}}$.
 2. Các đặc trưng của $\mathbb{T}$ là $e_n(\theta) = e^{in\theta}$, $n \in \mathbb{Z}$, và $n \mapsto e_n$ là một đẳng cấu nhóm tôpô $\mathbb{Z} \cong \hat{\mathbb{T}}$.
 3. Các đặc trưng của $\mathbb{Z}$ là $n \mapsto e^{in\theta}$, $\theta \in \mathbb{T}$, và điều này cho một đẳng cấu nhóm tôpô $\mathbb{T} \cong \hat{\mathbb{Z}}$.
@@ -57,7 +63,7 @@ Bốn nhóm và các đối ngẫu của chúng. Một mũi tên đi từ một 
 
 Với $\ell^1(\mathbb{Z})$, N7 đã tìm ra rằng các đặc trưng của đại số Banach này là các điểm của đường tròn (@prop:gelf-l1-characters). Đường tròn có mặt ở đó với tư cách đối ngẫu của $\mathbb{Z}$, và điều tương tự đúng cho mỗi $G$. Ta gọi một phiếm hàm tuyến tính $\varphi \ne 0$ trên $L^1(G)$ với $\varphi(f * g) = \varphi(f) \varphi(g)$ là một [[banach-algebra-character|đặc trưng của đại số]] $L^1(G)$. N7 giả thiết có đơn vị ở đây. Ta chỉ có đơn vị khi $G$ rời rạc, nên ta chứng minh trực tiếp những gì cần dùng.
 
-::: proposition prop:pont-gelfand (Các đặc trưng của $G$ và của $L^1(G)$)
+::: proposition prop:pont-gelfand (Các đặc trưng của $G$ và của $L^1(G)$) {lean="none: Mathlib has no characters of the algebra L1 of a group and no Gelfand transform for it"}
 1. Với $\chi \in \hat G$ ánh xạ $\varphi_\chi(f) = \int_G f(x) \overline{\chi(x)} \, dx$ là một đặc trưng của đại số $L^1(G)$. Mỗi đặc trưng của $L^1(G)$ là $\varphi_\chi$ với đúng một $\chi \in \hat G$.
 2. Tôpô compact-mở của $\hat G$ là tôpô yếu-sao của các phiếm hàm $\varphi_\chi$.
 3. Đối ngẫu $\hat G$ là một nhóm LCA.

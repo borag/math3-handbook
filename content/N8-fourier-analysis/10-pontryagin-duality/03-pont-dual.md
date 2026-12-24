@@ -8,6 +8,9 @@ title: The dual group
 A character of an LCA group $G$ is a continuous homomorphism $\chi \colon G \to \mathbb{T}$. As a function with complex values it is continuous and satisfies @eq:pont-wave.
 :::
 
+::: lean def:pont-character
+:::
+
 On a finite group every homomorphism is continuous, and these are the characters of A5 and of @def:fagr-character. The group $\mathbb{R}$ also has homomorphisms into $\mathbb{T}$ that are not continuous (@exr:pont-dual-examples).
 
 The product $(\chi \psi)(x) = \chi(x) \psi(x)$ of two characters is a character. The constant function $1$ is the neutral element, and the inverse of $\chi$ is $\overline{\chi}$. So the characters form an abelian group, and we give it a topology. For a compact set $K \subseteq G$ and $\varepsilon > 0$ let
@@ -15,6 +18,9 @@ $$ W(K, \varepsilon) = \{ \chi : |\chi(x) - 1| < \varepsilon \text{ for all } x 
 
 ::: definition def:pont-dual (Dual group)
 The **Pontryagin dual** $\hat G$ of an LCA group $G$ is the group of its characters with the [[compact-open-topology|compact-open topology]] (@def:fsp-compact-open).
+:::
+
+::: lean def:pont-dual
 :::
 
 By @thm:fsp-compact-open-metric this is the topology of uniform convergence on compact sets. The sets $\chi \, W(K, \varepsilon)$ form a base of neighbourhoods of $\chi$, since $|\chi \psi - \chi| = |\psi - 1|$. The group operations are continuous, because $|\chi \psi - \chi' \psi'| \le |\chi - \chi'| + |\psi - \psi'|$ and $|\overline{\chi} - \overline{\chi'}| = |\chi - \chi'|$. So $\hat G$ is a topological group, and it is Hausdorff by @prop:fsp-hausdorff.
@@ -27,7 +33,7 @@ The neighbourhood $W(K, \varepsilon)$ of the trivial character of $\mathbb{R}$ f
 
 ## The duals of the line, the circle and the integers
 
-::: theorem thm:pont-dual-examples (Four duals)
+::: theorem thm:pont-dual-examples (Four duals) {lean="none: Mathlib has no identification of the duals of R, Z, the circle and Z/n as topological groups"}
 1. The characters of $\mathbb{R}$ are $\chi_\xi(x) = e^{2\pi i x\xi}$, $\xi \in \mathbb{R}$, and $\xi \mapsto \chi_\xi$ is an isomorphism of topological groups $\mathbb{R} \cong \hat{\mathbb{R}}$.
 2. The characters of $\mathbb{T}$ are $e_n(\theta) = e^{in\theta}$, $n \in \mathbb{Z}$, and $n \mapsto e_n$ is an isomorphism of topological groups $\mathbb{Z} \cong \hat{\mathbb{T}}$.
 3. The characters of $\mathbb{Z}$ are $n \mapsto e^{in\theta}$, $\theta \in \mathbb{T}$, and this gives an isomorphism of topological groups $\mathbb{T} \cong \hat{\mathbb{Z}}$.
@@ -53,7 +59,7 @@ The four groups and their duals. An arrow leads from a group to its dual. Compac
 
 For $\ell^1(\mathbb{Z})$ N7 found that the characters of the Banach algebra are the points of the circle (@prop:gelf-l1-characters). The circle is there as the dual of $\mathbb{Z}$, and the same holds for each $G$. We call a linear functional $\varphi \ne 0$ on $L^1(G)$ with $\varphi(f * g) = \varphi(f) \varphi(g)$ a [[banach-algebra-character|character of the algebra]] $L^1(G)$. N7 assumes a unit here. We have one only for discrete $G$, so we prove what we need directly.
 
-::: proposition prop:pont-gelfand (Characters of $G$ and of $L^1(G)$)
+::: proposition prop:pont-gelfand (Characters of $G$ and of $L^1(G)$) {lean="none: Mathlib has no characters of the algebra L1 of a group and no Gelfand transform for it"}
 1. For $\chi \in \hat G$ the map $\varphi_\chi(f) = \int_G f(x) \overline{\chi(x)} \, dx$ is a character of the algebra $L^1(G)$. Each character of $L^1(G)$ is $\varphi_\chi$ for exactly one $\chi \in \hat G$.
 2. The compact-open topology of $\hat G$ is the weak-star topology of the functionals $\varphi_\chi$.
 3. The dual $\hat G$ is an LCA group.

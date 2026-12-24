@@ -1,7 +1,7 @@
 ---
 title: "Các phương trình Laplace và Helmholtz"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/04-pfs-helmholtz.md
-source_hash: "b1ed2531"
+source_hash: "e67932b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một nguồn phát ra một đơn vị nhiệt trong mỗi đơn vị thời gian dẫn đến một nhiệt độ dừng nếu nhiệt có thể thoát đi. Ta cộng các tác động $K_{t-s}$ của mọi chớp nhiệt từ quá khứ.
 
-::: proposition prop:pfs-laplace (Toán tử Laplace trong ba chiều trở lên)
+::: proposition prop:pfs-laplace (Toán tử Laplace trong ba chiều trở lên) {lean="none: Mathlib has no fundamental solution of the Laplacian as a distribution and no time integral of the heat kernel"}
 Cho $n \ge 3$.
 
 1. Với $x \ne 0$, tích phân của nhân nhiệt theo thời gian là hàm $\Phi$ của @def:pgn-phi:
@@ -37,6 +37,9 @@ trên một tập mở của $\mathbb{R}^3$ là **phương trình Helmholtz** v�
 $$ r \Big( \frac{\partial u}{\partial r}(x) - ik \, u(x) \Big) \to 0 \qquad \text{khi } r \to \infty , \text{ đều theo hướng } \frac{x}{r} . $$ {#eq:pfs-sommerfeld}
 :::
 
+::: lean def:pfs-helmholtz
+:::
+
 Ký hiệu $4\pi^2|\xi|^2 - k^2$ triệt tiêu trên một mặt cầu. Với dấu ngược lại, trong phương trình $-\Delta u + a^2 u = \delta$ với $a > 0$, ký hiệu không có không điểm, và N8 đã tìm ra nghiệm ôn hòa duy nhất $\frac{e^{-a|x|}}{4\pi|x|}$ (@prop:tdis-helmholtz). Nếu đặt $a = \mp ik$, ta được hai ứng viên:
 $$ E_k(x) = \frac{e^{ik|x|}}{4\pi|x|} , \qquad \overline{E_k}(x) = \frac{e^{-ik|x|}}{4\pi|x|} . $$ {#eq:pfs-outgoing}
 Với thừa số $e^{-ikt}$, hàm thứ nhất là $\frac{e^{ik(|x| - t)}}{4\pi|x|}$. Các đỉnh sóng của nó đi xa khỏi $0$ với tốc độ $1$ (@fig:pfs-helmholtz). Hàm thứ hai cho $e^{-ik(|x| + t)}$, có các đỉnh sóng đi về phía tâm. Một chiếc loa phát sóng ra ngoài. Với $E_k$ ta có $\partial_r E_k - ikE_k = -\frac1r E_k$, có độ lớn cỡ $\frac{1}{r^2}$. Với $\overline{E_k}$, cùng biểu thức đó xấp xỉ $-2ik\overline{E_k}$, có độ lớn cỡ $\frac1r$. Điều kiện @eq:pfs-sommerfeld giữ lại hàm thứ nhất và loại bỏ hàm thứ hai.
@@ -45,7 +48,7 @@ Với thừa số $e^{-ikt}$, hàm thứ nhất là $\frac{e^{ik(|x| - t)}}{4\pi
 Sóng đi ra với $k = 2\pi$, nên bước sóng là $1$. (a) Các giá trị $r \operatorname{Re} \big( E_k e^{-ikt} \big) = \frac{1}{4\pi} \cos k(r - t)$ tại các thời điểm $0$, $\frac18$ và $\frac14$: các đỉnh sóng đi ra ngoài. (b) Các giá trị $r|\partial_r u - iku|$ với $u = E_k$ và với $u = \overline{E_k}$. Giá trị thứ nhất là $\frac{1}{4\pi r}$ và dần tới $0$. Giá trị thứ hai dần tới $\frac{2k}{4\pi} = 1$.
 :::
 
-::: proposition prop:pfs-helmholtz (Nghiệm đi ra)
+::: proposition prop:pfs-helmholtz (Nghiệm đi ra) {lean="none: Mathlib has no fundamental solution of the Helmholtz operator and no Green identity on balls for the radiation condition"}
 Cho $k > 0$.
 
 1. Ta có $-\Delta E_k - k^2 E_k = \delta$ trên $\mathbb{R}^3$.

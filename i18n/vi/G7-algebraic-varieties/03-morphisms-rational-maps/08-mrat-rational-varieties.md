@@ -1,14 +1,14 @@
 ---
 title: "Đa tạp hữu tỉ"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/08-mrat-rational-varieties.md
-source_hash: "eda78f17"
+source_hash: "157ba0c0"
 translator: agent
 reviewed_by: ""
 ---
 
 Các điểm của $\mathbb{P}^n$ dễ liệt kê. Nếu một đa tạp là song hữu tỉ với $\mathbb{P}^n$ thì gần như mọi điểm của nó có thể được liệt kê bằng $n$ tham số tự do, như với đường tròn.
 
-::: definition def:mrat-rational-variety (Đa tạp hữu tỉ)
+::: definition def:mrat-rational-variety (Đa tạp hữu tỉ) {lean="none: Mathlib has no birational equivalence of quasi-projective varieties, so rational varieties have no statement there"}
 Một đa tạp tựa xạ ảnh bất khả quy $X$ là một **đa tạp hữu tỉ** nếu nó song hữu tỉ với $\mathbb{P}^n$ với một $n \ge 0$ nào đó. Theo @cor:mrat-birational điều này có nghĩa là $k(X)$ là một mở rộng siêu việt thuần túy $k(t_1, \dots, t_n)$ của $k$.
 :::
 
@@ -16,7 +16,7 @@ Một đa tạp tựa xạ ảnh bất khả quy $X$ là một **đa tạp hữu
 
 Các đường thẳng đi qua một điểm của một đường tròn tìm ra mọi điểm khác. Với một mặt bậc hai trong không gian ta làm như vậy (@fig:mrat-projection).
 
-::: proposition prop:mrat-quadric (Mặt bậc hai bất khả quy là hữu tỉ)
+::: proposition prop:mrat-quadric (Mặt bậc hai bất khả quy là hữu tỉ) {lean="none: Mathlib has no birational equivalence of quasi-projective varieties, so the rationality of a quadric has no statement there"}
 Cho $\operatorname{char} k \ne 2$, và cho $X \subseteq \mathbb{P}^n$ là một mặt bậc hai hạng $r \ge 3$. Khi đó $X$ bất khả quy, và nó song hữu tỉ với $\mathbb{P}^{n - 1}$.
 :::
 
@@ -79,6 +79,9 @@ Nếu $xyz \ne 0$ thì $\kappa([x : y : z]) = [\tfrac1x : \tfrac1y : \tfrac1z]$.
 Giả sử $\kappa$ xác định tại $[0 : 0 : 1]$. Gần điểm này nó được cho bởi ba dạng $F_0, F_1, F_2$ cùng bậc, không cùng bằng $0$ tại điểm đó. Cả hai công thức cho cùng một ánh xạ, nên $F_0 \cdot xz = F_1 \cdot yz$ và $F_0 \cdot xy = F_2 \cdot yz$ với tư cách các dạng. Do đó $xF_0 = yF_1$ và $xF_0 = zF_2$. Vậy $F_0$ chia hết cho $y$ và cho $z$, $F_1$ cho $x$, và $F_2$ cho $x$. Cả ba bằng $0$ tại $[0 : 0 : 1]$, mâu thuẫn. Các đỉnh khác suy ra theo tính đối xứng.
 :::
 
+::: lean prop:mrat-cremona
+:::
+
 Ánh xạ $\kappa$ là **phép biến đổi Cremona bậc hai**. Nó chuyển mỗi cạnh của tam giác $xyz = 0$, bỏ đi các đỉnh của cạnh, thành đỉnh đối diện. Một đường thẳng $ax + by + cz = 0$ với $abc \ne 0$ được chuyển thành đường conic $ayz + bxz + cxy = 0$ đi qua ba đỉnh (@fig:mrat-cremona). Với một đường thẳng đi qua một đỉnh thì đường conic này tách ra, và chỉ một phần của nó là ảnh (@exr:mrat-cremona-line).
 
 ::: figure fig:mrat-cremona {fig=g7-mrat-cremona width=0.95}
@@ -116,7 +119,7 @@ Với $\mathbb{P}^n$ câu trả lời quyết định miền xác định: vì $
 
 Một đa tạp $X$ là *đơn hữu tỉ* nếu có một ánh xạ hữu tỉ trội $\mathbb{P}^n \dashrightarrow X$ với một $n$ nào đó. Với $n = 1$ điều này không tổng quát hơn hữu tỉ.
 
-::: corollary cor:mrat-luroth (Các đường cong có một ánh xạ từ đường thẳng)
+::: corollary cor:mrat-luroth (Các đường cong có một ánh xạ từ đường thẳng) {lean="none: Mathlib has Luroth's theorem only for fields, not for rational maps from P^1 to a variety"}
 Cho $X$ là một đa tạp tựa xạ ảnh bất khả quy không là một điểm. Nếu có một ánh xạ hữu tỉ trội $\mathbb{P}^1 \dashrightarrow X$ thì $X$ song hữu tỉ với $\mathbb{P}^1$.
 :::
 
@@ -128,13 +131,13 @@ Theo @thm:mrat-function-fields có một đồng cấu $k(X) \to k(\mathbb{P}^1)
 
 Đường bậc ba có điểm nút $y^2 = x^3 + x^2$ có phép tham số hóa $(t^2 - 1, t^3 - t)$ (@prop:avar-node-points). Đường cong $y^2 = x^3 - x$ trông tương tự, nhưng nó không có phép tham số hóa nào.
 
-::: proposition prop:mrat-cubic-not-rational (Một đường bậc ba không hữu tỉ)
+::: proposition prop:mrat-cubic-not-rational (Một đường bậc ba không hữu tỉ) {lean="none: Mathlib has no rational maps to a curve, and the proof needs the four squares lemma for polynomials, which is not there either"}
 Cho $\operatorname{char} k \ne 2$. Đường cong $X = V(y^2 - x^3 + x) \subseteq \mathbb{A}^2$ bất khả quy, và nó không hữu tỉ.
 :::
 
 Chứng minh là phép xuống thang của Fermat. Nó tạo ra các nghiệm nhỏ hơn của một phương trình từ các nghiệm lớn hơn, với các đa thức thay cho các số nguyên. Bậc đo độ lớn.
 
-::: lemma lem:mrat-four-squares (Bốn bình phương trong một chùm)
+::: lemma lem:mrat-four-squares (Bốn bình phương trong một chùm) {lean="none: the descent argument with square roots in k[t] and the degrees of p and q is a long proof that Mathlib does not give"}
 Cho $\operatorname{char} k \ne 2$, và cho $p, q \in k[t]$ nguyên tố cùng nhau. Giả sử $\lambda p + \mu q$ là một bình phương trong $k[t]$ với bốn điểm khác nhau $[\lambda : \mu] \in \mathbb{P}^1$. Khi đó $p$ và $q$ là hằng.
 :::
 

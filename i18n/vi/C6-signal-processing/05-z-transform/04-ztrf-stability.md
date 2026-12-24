@@ -1,7 +1,7 @@
 ---
 title: "Xét tính ổn định mà không cần nghiệm"
 source: content/C6-signal-processing/05-z-transform/04-ztrf-stability.md
-source_hash: "5c7ec685"
+source_hash: "b44912d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bộ lọc đệ quy $y[n] = 1.2\, y[n-1] - 0.8\, y[n-2] + 0.3\, y[n-3] + x[n]$ 
 
 ## Cực điểm bên trong đường tròn đơn vị
 
-::: theorem thm:ztrf-stability (Tính ổn định của một bộ lọc đệ quy)
+::: theorem thm:ztrf-stability (Tính ổn định của một bộ lọc đệ quy) {lean="none: the stability criterion needs the impulse responses of thm:ztrf-rational and the absolute summability of polynomials times powers, which the Lean files do not state"}
 Cho bộ lọc đệ quy @eq:ztrf-recursion với quá khứ bằng không có hàm truyền $H = B/A$ ở dạng tối giản. Nó ổn định khi và chỉ khi mọi cực điểm $p \ne 0$ của $H$ có $|p| < 1$.
 :::
 
@@ -56,6 +56,9 @@ Theo định lý Rouché (@thm:argp-rouche), trong hình tròn mở $G$ có số
 Bây giờ giả sử mọi nghiệm của $Q$ nằm trong hình tròn mở. Khi đó $G$ có $N$ không điểm ở đó và không có không điểm nào trên đường tròn. Nếu $P(z_0) = 0$ tại một điểm của đường tròn thì $|P^*(z_0)| = |P(z_0)| = 0$ và $G(z_0) = 0$, mâu thuẫn. Vậy $P \ne 0$ trên đường tròn, @eq:ztrf-rouche đúng ở đó, và $P$ có $N$ không điểm trong hình tròn mở theo cùng định lý ấy.
 
 (c) Nếu quá trình đi tới $P_0 = 1$, đa thức không có nghiệm nào, thì theo (b) mọi nghiệm của $P_1, P_2, \dots, P_N$ nằm trong hình tròn mở. Nếu quá trình dừng tại $P_n$ với $|\gamma_n| \ge 1$ thì $P_n$ có một nghiệm ở ngoài hình tròn mở theo (a). Theo (b), $P_{n+1}, \dots, P_N$ cũng vậy.
+:::
+
+::: lean thm:ztrf-schur-cohn
 :::
 
 Các số $\gamma_N, \dots, \gamma_1$ là các số thử của **phép thử Schur-Cohn**. Với hệ số thực thì chúng là số thực. Việc dừng lại cho biết có một nghiệm nằm trên hoặc ngoài đường tròn đơn vị, và không cho biết gì hơn. Chẳng hạn $z - 1$ và $z - 2$ đều dừng ngay, và $z^2 + \frac52 z + 1$ dừng với $\gamma_2 = 1$, dù các nghiệm của nó là $-\frac12$ và $-2$.

@@ -1,7 +1,7 @@
 ---
 title: Tổng số con cháu
 source: content/P4-stochastic-processes/08-branching-processes/05-brp-progeny.md
-source_hash: "81dc6e8d"
+source_hash: "fe0ee930"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Một dòng tuyệt chủng có tổng cộng hữu hạn thành viên. Số nà
 ::: definition def:brp-progeny (Tổng số con cháu)
 Ta gọi số sau là **tổng số con cháu** của một quá trình phân nhánh:
 $$ N = Z_0 + Z_1 + Z_2 + \cdots \in \{1, 2, \ldots\} \cup \{\infty\} . $$
+:::
+
+::: lean def:brp-progeny
 :::
 
 Vì các $Z_n$ là số nguyên nên $N < \infty$ đúng khi và chỉ khi dòng tuyệt chủng, do đó $\mathbb{P}(N < \infty) = q$. Với $m < 1$, trung bình là $\mathbb{E}[N] = \sum_n m^n = \frac{1}{1 - m}$.
@@ -35,11 +38,14 @@ Cho $x_1, \ldots, x_n$ là các số nguyên với $x_i \ge -1$ và $x_1 + \cdot
 Đặt $h_i = x_1 + \cdots + x_i$ với $0 \le i \le n$, và $h_{n + i} = h_i - 1$, sao cho các $h_i$ tiếp tục bước ngẫu nhiên thêm một vòng thứ hai. Phép dịch theo $r$ có các tổng riêng $h_{r + i} - h_r$ với $1 \le i \le n$. Nó có tính chất trên đúng khi $h_{r+i} \ge h_r$ với $1 \le i < n$. Với $r < r + i < n$, điều này nói rằng $h_r$ không vượt quá mọi giá trị về sau của vòng thứ nhất. Với $r + i = n + l$ và $0 \le l < r$, nó nói rằng $h_l - 1 \ge h_r$, nên $h_r$ nhỏ hơn mọi giá trị trước đó. Cả hai cùng đúng khi và chỉ khi $r$ là vị trí đầu tiên mà $h_0, \ldots, h_{n-1}$ đạt giá trị nhỏ nhất.
 :::
 
+::: lean lem:brp-cycle
+:::
+
 ::: pitfall pit:brp-cycle-steps (Các bước đi xuống nhiều hơn một)
 Điều kiện $x_i \ge -1$ là cần thiết. Các số $(-2, 1)$ có tổng $-1$. Cả hai phép dịch, $(-2, 1)$ và $(1, -2)$, đều đạt $-1$ lần đầu tại $n = 2$. Trong chứng minh, một bước $-2$ có thể nhảy qua $-1$, nên “chưa bao giờ ở $-1$ trước $n$” không giống với “chưa bao giờ ở dưới $0$ trước $n$”.
 :::
 
-::: proposition prop:brp-dwass (Công thức Dwass)
+::: proposition prop:brp-dwass (Công thức Dwass) {lean="none: chứng minh cần phép mã hóa cây bằng một bước đi, mà Lean chưa có"}
 Với mọi phân phối số con và mọi $n \ge 1$,
 $$ \mathbb{P}(N = n) = \frac1n \, \mathbb{P}(S_n = n - 1) . $$
 :::
@@ -56,17 +62,17 @@ $$ \mathbb{P}(N = 2k + 1) = \frac{1}{2k + 1} \binom{2k + 1}{k} p^k (1 - p)^{k + 
 Thừa số $\frac{1}{2k + 1} \binom{2k + 1}{k} = 1, 1, 2, 5, 14, \ldots$ đếm các cây gia đình với $k$ cặp con, trong đó con lớn và con nhỏ được phân biệt. Mỗi cây như vậy có xác suất $p^k (1 - p)^{k+1}$. Với $p = \frac34$, bốn xác suất đầu tiên là $0.2500$, $0.0469$, $0.0176$ và $0.0082$. Tổng $0.3227$ của chúng đã gần $q = \frac13$: một dòng tuyệt chủng thì tuyệt chủng sớm.
 :::
 
-::: corollary cor:brp-borel (Phân phối Borel)
+::: corollary cor:brp-borel (Phân phối Borel) {lean="none: chứng minh dựa vào công thức Dwass, mà Lean chưa có"}
 Với số con có phân phối Poisson với trung bình $m > 0$,
 $$ \mathbb{P}(N = n) = e^{-mn} \, \frac{(mn)^{n-1}}{n!} , \qquad n = 1, 2, \ldots $$
 Tổng của các số này là $q$, bằng 1 với $m \le 1$. Với $m < 1$, trung bình của $N$ là $\frac{1}{1 - m}$.
 :::
 
 ::: proof
-Biến $S_n$ có phân phối Poisson với trung bình $mn$ (P1, @thm:jd-poisson-sum), nên $\frac1n \mathbb{P}(S_n = n - 1) = \frac1n e^{-mn} \frac{(mn)^{n-1}}{(n-1)!}$. Các khẳng định còn lại đúng với tổng số con cháu nói chung.
+Biến $S_n$ có phân phối Poisson với trung bình $mn$ (@thm:jd-poisson-sum), nên $\frac1n \mathbb{P}(S_n = n - 1) = \frac1n e^{-mn} \frac{(mn)^{n-1}}{(n-1)!}$. Các khẳng định còn lại đúng với tổng số con cháu nói chung.
 :::
 
-@fig:brp-borel so sánh phân phối này với các gia đình mô phỏng. Tại $m = 1$ đuôi là đuôi nặng. Công thức Stirling (N1, @thm:stirling) cho $\mathbb{P}(N = n) \approx \frac{1}{\sqrt{2\pi}} n^{-3/2}$ với $n$ lớn. Vậy $N$ hữu hạn hầu chắc chắn, nhưng trung bình của nó vô hạn, và $\mathbb{P}(N > 1000) = 0.0252$.
+@fig:brp-borel so sánh phân phối này với các gia đình mô phỏng. Tại $m = 1$ đuôi là đuôi nặng. Công thức Stirling (@thm:stirling) cho $\mathbb{P}(N = n) \approx \frac{1}{\sqrt{2\pi}} n^{-3/2}$ với $n$ lớn. Vậy $N$ hữu hạn hầu chắc chắn, nhưng trung bình của nó vô hạn, và $\mathbb{P}(N > 1000) = 0.0252$.
 
 ::: figure fig:brp-borel {fig=p4-brp-borel width=1.0 panels=2}
 Phân phối Borel. (a) Với $m = 0.5$: các xác suất của $N = 1, \ldots, 8$ (các thanh) và các tỉ lệ trong 10 000 gia đình mô phỏng (các chấm). (b) Các đuôi $\mathbb{P}(N > n)$ trên các thang lôgarit. Với $m = 0.5$ và $0.9$, các đường cong uốn xuống. Với $m = 1$, đường cong gần như là một đường thẳng có hệ số góc $-\frac12$. Với $m = 1.2$, nó nằm ngang tại $1 - q = 0.314$.

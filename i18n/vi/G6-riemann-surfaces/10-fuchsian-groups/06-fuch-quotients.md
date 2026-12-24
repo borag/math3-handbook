@@ -1,7 +1,7 @@
 ---
 title: "Không gian thương và đường cong modula"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/06-fuch-quotients.md
-source_hash: "05c98aed"
+source_hash: "0c2ed965"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bây giờ ta biến $H/\Gamma$ thành một mặt Riemann, kể cả tại các
 
 Cho $\Gamma \subset \operatorname{PSL}(2, \mathbb{Z})$ là một nhóm con có chỉ số hữu hạn. Các phần tử parabolic của $\operatorname{PSL}(2, \mathbb{Z})$ cố định các điểm của $\mathbb{P}^1(\mathbb{Q}) = \mathbb{Q} \cup \{ \infty \}$, theo phương trình bậc hai trong chứng minh của @prop:fuch-trace-types. Mỗi điểm như vậy có dạng $\sigma \infty$ với $\sigma \in \operatorname{PSL}(2, \mathbb{Z})$, vì phân số tối giản $\frac{a}{c}$ là ảnh của $\infty$ qua một ma trận có cột thứ nhất là $(a, c)$. Một lũy thừa nào đó của $\sigma T \sigma^{-1}$ nằm trong $\Gamma$. Vậy $\mathbb{P}^1(\mathbb{Q})$ là tập các điểm nhọn của $\Gamma$. Số $h \geq 1$ nhỏ nhất với $\sigma T^h \sigma^{-1} \in \Gamma$ là *bề rộng* của điểm nhọn $\sigma \infty$. Đặt $X(\Gamma) = (H \cup \mathbb{P}^1(\mathbb{Q}))/\Gamma$. Với $U_A = \{ \operatorname{Im} z > A \}$, các tập $\sigma(U_A) \cup \{ \sigma \infty \}$, $A \geq 1$, là các lân cận cơ sở của $\sigma \infty$ trong $H \cup \mathbb{P}^1(\mathbb{Q})$, và $X(\Gamma)$ mang tôpô thương.
 
-::: theorem thm:fuch-quotient (Không gian thương của nửa mặt phẳng)
+::: theorem thm:fuch-quotient (Không gian thương của nửa mặt phẳng) {lean="none: Mathlib không có cấu trúc phức trên một thương của nửa mặt phẳng trên tại các điểm eliptic và tại các điểm nhọn"}
 1. Cho $\Gamma$ là một nhóm Fuchs. Khi đó $H/\Gamma$ là một mặt Riemann và $q \colon H \to H/\Gamma$ là chỉnh hình. Nếu $|\Gamma_p| = m$ và $w$ là một tọa độ đĩa với $w(p) = 0$ thì $w^m$ là một bản đồ tại $q(p)$, và $q$ có chỉ số phân nhánh $m$ tại $p$.
 2. Giả sử $\Gamma$ có chỉ số hữu hạn trong $\operatorname{PSL}(2, \mathbb{Z})$. Khi đó $X(\Gamma)$ là một mặt Riemann compact chứa $H/\Gamma$. Tại một điểm nhọn $\sigma \infty$ có bề rộng $h$, hàm $e^{2 \pi i \sigma^{-1}(z)/h}$ là một bản đồ.
 :::
@@ -29,27 +29,27 @@ Vậy $M U_1 \cap U_1 = \varnothing$ trừ khi $M \infty = \infty$, và khi đó
 
 Vậy các nhóm Fuchs không có phần tử eliptic cho mọi mặt hyperbolic, như Mục 10.2 đã hứa.
 
-::: definition def:fuch-modular-curve (Đường cong modula)
+::: definition def:fuch-modular-curve (Đường cong modula) {lean="none: định nghĩa dùng cấu trúc phức trên một thương của nửa mặt phẳng trên tại các điểm eliptic và tại các điểm nhọn, mà Mathlib không có"}
 Cho $\Gamma \subset \operatorname{PSL}(2, \mathbb{Z})$ là một nhóm con chứa ảnh của $\Gamma(N)$ với một $N$ nào đó. Mặt Riemann compact $X(\Gamma)$ là **đường cong modula** của $\Gamma$. Với $\Gamma(1)$, $\Gamma_0(N)$ và $\Gamma(N)$, ta viết $X(1)$, $X_0(N)$ và $X(N)$.
 :::
 
-::: proposition prop:fuch-j-invariant (Đường cong $X(1)$)
+::: proposition prop:fuch-j-invariant (Đường cong $X(1)$) {lean="none: phát biểu dùng đường cong modula và mặt cầu Riemann như các đa tạp phức, mà Mathlib không có"}
 Hàm $j$ của @def:ell-j-invariant cho một ánh xạ song chỉnh hình $X(1) \to \mathbb{P}^1$ với $j(i) = 1728$, $j(\rho) = 0$ và $j(\infty) = \infty$.
 :::
 
 ::: proof
-N5 chứng minh rằng $j$ chỉnh hình và bất biến, và tìm các giá trị tại $i$ và $\rho$. *Hàm $j$ đơn ánh trên $H/\operatorname{PSL}(2, \mathbb{Z})$.* Giả sử $j(\Lambda) = j(\Lambda')$. Bất biến $g_2$ triệt tiêu đúng khi $j = 0$, và $g_3$ triệt tiêu đúng khi $j = 1728$. Vậy theo @eq:ell-scaling, ta có thể co dãn $\Lambda'$ sao cho hai lưới có cùng $g_2$ và $g_3$. Nếu $g_2 \neq 0$, trước hết ta làm cho $g_2$ bằng nhau. Khi đó $g_3^2$ bằng nhau, vì $j$ bằng nhau, và thừa số $c = i$ đổi dấu $g_3$ mà không làm thay đổi $g_2$. Nếu $g_2 = 0$ thì nó bằng $0$ với cả hai lưới, và ta làm cho $g_3$ bằng nhau. Theo @prop:ell-wp-laurent, chuỗi là $\wp(z) = z^{-2} + \sum_{n \geq 1} a_n z^{2n}$, với $a_1 = \frac{g_2}{20}$ và $a_2 = \frac{g_3}{28}$. Hệ số của $z^{2n - 2}$ trong $\wp'' = 6 \wp^2 - \frac{1}{2} g_2$ (@eq:ell-wp-second) cho, với $n \geq 3$,
+N5 chứng minh rằng $j$ chỉnh hình và bất biến, và tìm các giá trị tại $i$ và $\rho$. *Hàm $j$ đơn ánh trên $H/\operatorname{PSL}(2, \mathbb{Z})$.* Giả sử $j(\Lambda) = j(\Lambda')$. Bất biến $g_2$ triệt tiêu đúng khi $j = 0$, và $g_3$ triệt tiêu đúng khi $j = 1728$. Vậy theo @eq:ell-scaling, ta có thể co dãn $\Lambda'$ sao cho hai dàn có cùng $g_2$ và $g_3$. Nếu $g_2 \neq 0$, trước hết ta làm cho $g_2$ bằng nhau. Khi đó $g_3^2$ bằng nhau, vì $j$ bằng nhau, và thừa số $c = i$ đổi dấu $g_3$ mà không làm thay đổi $g_2$. Nếu $g_2 = 0$ thì nó bằng $0$ với cả hai dàn, và ta làm cho $g_3$ bằng nhau. Theo @prop:ell-wp-laurent, chuỗi là $\wp(z) = z^{-2} + \sum_{n \geq 1} a_n z^{2n}$, với $a_1 = \frac{g_2}{20}$ và $a_2 = \frac{g_3}{28}$. Hệ số của $z^{2n - 2}$ trong $\wp'' = 6 \wp^2 - \frac{1}{2} g_2$ (@eq:ell-wp-second) cho, với $n \geq 3$,
 $$ \big( 2n (2n - 1) - 12 \big) a_n = 6 \sum_{k = 1}^{n - 2} a_k a_{n - 1 - k} . $$
 Vậy $g_2$ và $g_3$ xác định mọi $a_n$. Hai hàm $\wp$ trùng nhau gần $0$, do đó trùng nhau khắp nơi, và chúng có cùng các cực điểm. Vậy $\Lambda = \Lambda'$ sau phép co dãn. Theo @prop:ell-similar-lattices, các điểm nằm trên cùng một quỹ đạo.
 
-*Điểm nhọn.* Trong bản đồ tại $\infty$, hàm $j$ đơn ánh trên một đĩa thủng $D^*$. Ở đó nó bỏ qua các giá trị mà nó nhận trên một tập mở của $H/\operatorname{PSL}(2, \mathbb{Z})$ nằm xa $D^*$. Theo @thm:laur-casorati-weierstrass, điểm bất thường không phải là cốt yếu. Vậy $j$ là một ánh xạ chỉnh hình $X(1) \to \mathbb{P}^1$. Mỗi giá trị khác $j(\infty)$ được nhận nhiều nhất một lần, và một giá trị như vậy mà không là điểm rẽ nhánh có số tạo ảnh bằng bậc. Vậy bậc là $1$ (@thm:brc-degree), và $j$ là song chỉnh hình. Nó hữu hạn trên $H$ và nhận giá trị $\infty$, nên $j(\infty) = \infty$.
+*Điểm nhọn.* Trong bản đồ tại $\infty$, hàm $j$ đơn ánh trên một đĩa thủng $D^*$. Ở đó nó bỏ qua các giá trị mà nó nhận trên một tập mở của $H/\operatorname{PSL}(2, \mathbb{Z})$ nằm xa $D^*$. Theo @thm:laur-casorati-weierstrass, điểm kỳ dị không phải là cốt yếu. Vậy $j$ là một ánh xạ chỉnh hình $X(1) \to \mathbb{P}^1$. Mỗi giá trị khác $j(\infty)$ được nhận nhiều nhất một lần, và một giá trị như vậy mà không là điểm rẽ nhánh có số nghịch ảnh bằng bậc. Vậy bậc là $1$ (@thm:brc-degree), và $j$ là song chỉnh hình. Nó hữu hạn trên $H$ và nhận giá trị $\infty$, nên $j(\infty) = \infty$.
 :::
 
 Điều này cũng chứng minh điều mà @thm:ell-uniformization phát biểu không chứng minh, rằng $j$ ánh xạ $H$ lên $\mathbb{C}$ và tách các quỹ đạo.
 
 ## Giống
 
-::: theorem thm:fuch-genus-formula (Giống của một đường cong modula)
+::: theorem thm:fuch-genus-formula (Giống của một đường cong modula) {lean="none: chứng minh dùng công thức Riemann-Hurwitz và đường cong modula như một mặt, mà Mathlib không có"}
 Giả sử $\Gamma$ có chỉ số hữu hạn $\mu$ trong $\operatorname{PSL}(2, \mathbb{Z})$. Cho $\nu_2$ và $\nu_3$ là số điểm của $H/\Gamma$ đến từ các điểm eliptic cấp $2$ và $3$, và $\nu_\infty$ là số điểm của $X(\Gamma)$ đến từ các điểm nhọn. Giống của $X(\Gamma)$ là
 $$ g = 1 + \frac{\mu}{12} - \frac{\nu_2}{4} - \frac{\nu_3}{3} - \frac{\nu_\infty}{2} . $$ {#eq:fuch-genus}
 :::
@@ -65,7 +65,7 @@ Với $\Gamma(7)$, ta có $\mu = 168$ và không có điểm eliptic. Nhóm này
 
 Với $\Gamma_0(N)$, các số có thể được đếm trong một tập hữu hạn. Cho $\mathbb{P}^1(\mathbb{Z}/N)$ là tập các lớp $(c : d)$ của các cặp $c, d \in \mathbb{Z}/N$ với $\gcd(c, d, N) = 1$, trong đó $(uc : ud) = (c : d)$ với các phần tử khả nghịch $u$ của $\mathbb{Z}/N$.
 
-::: proposition prop:fuch-x011 (Các đường cong $X_0(N)$)
+::: proposition prop:fuch-x011 (Các đường cong $X_0(N)$) {lean="none: phát biểu dùng các đường cong modula X0(N) như các mặt compact, mà Mathlib không có"}
 1. Ánh xạ gửi $M$ tới hàng thứ hai $(c : d)$ của nó cho một song ánh từ các lớp kề $\Gamma_0(N) M$ lên $\mathbb{P}^1(\mathbb{Z}/N)$. Số $\nu_2$ là số điểm với $(d : -c) = (c : d)$, và $\nu_3$ là số điểm với $(d : d - c) = (c : d)$. Số $\nu_\infty$ là số chu trình của $(c : d) \mapsto (c : c + d)$, và độ dài của chúng là các bề rộng.
 2. Cho $N = p$ là số nguyên tố. Khi đó $\mu = p + 1$ và $\nu_\infty = 2$, với điểm nhọn $\infty$ có bề rộng $1$ và điểm nhọn $0$ có bề rộng $p$. Các số $\nu_2$ và $\nu_3$ là số nghiệm của $x^2 + 1 = 0$ và $x^2 - x + 1 = 0$ trong $\mathbb{F}_p$.
 3. Đường cong $X_0(11)$ có $\mu = 12$, $\nu_2 = \nu_3 = 0$, $\nu_\infty = 2$ và giống $1$.
@@ -95,6 +95,9 @@ Theo [@cremona1997], đường cong $X_0(11)$ có phương trình $y^2 + y = x^3
 2. Cho $\nu_2$ và $\nu_3$ là số điểm với $(d : -c) = (c : d)$ và với $(d : d - c) = (c : d)$.
 3. Cho $\nu_\infty$ là số chu trình của $(c : d) \mapsto (c : c + d)$.
 4. Trả về các số này và $g$ từ @eq:fuch-genus.
+:::
+
+::: lean alg:fuch-genus
 :::
 
 Thuật toán cho giống $0$ với $N = 1$ tới $10$, $12$, $13$, $16$, $18$ và $25$, và giống $1$ với $N = 11$, $14$, $15$, $17$, $19$, $20$, $21$, $24$, $27$, $32$, $36$ và $49$. Với mọi $N \leq 100$ khác, giống ít nhất là $2$, chẳng hạn bằng $2$ với $N = 37$. Các số đếm có công thức tường minh [@diamond2005, Chapter 3], chẳng hạn $\mu = N \prod_{p \mid N} (1 + \frac{1}{p})$. Các phép kiểm thử so sánh chúng với chương trình với $N \leq 100$.

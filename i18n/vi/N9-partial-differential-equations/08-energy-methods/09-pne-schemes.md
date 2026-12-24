@@ -1,7 +1,7 @@
 ---
 title: "Các lược đồ bảo toàn một năng lượng"
 source: content/N9-partial-differential-equations/08-energy-methods/09-pne-schemes.md
-source_hash: "1f85e4c3"
+source_hash: "892d22a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ \langle AV, W \rangle = -\langle DV, DW \rangle . $$ {#eq:pne-sum-parts}
 Đặt $\mu = \frac{\tau}{\delta^2}$. Lược đồ hiện lấy sai phân cấp hai tại thời điểm cũ, còn lược đồ ẩn lấy nó tại thời điểm mới (@alg:pht-schemes). Còn **lược đồ Crank-Nicolson** lấy trung bình của cả hai [@cranknicolson1947]:
 $$ U^{k+1} - U^k = \frac\mu2 \big( A U^{k+1} + A U^k \big) . $$ {#eq:pne-crank}
 
-::: proposition prop:pne-crank (Chuẩn giảm sau mỗi bước)
+::: proposition prop:pne-crank (Chuẩn giảm sau mỗi bước) {lean="none: needs the invertibility of the Crank-Nicolson matrix and Taylor bounds for the scheme, a long computation not done here"}
 1. Với mọi $\mu > 0$ và mọi hàng $U^k$, phương trình @eq:pne-crank có đúng một nghiệm $U^{k+1}$. Nghiệm này thỏa mãn
 $$ \lVert U^{k+1} \rVert^2 = \lVert U^k \rVert^2 - \frac\mu2 \, \lVert D (U^{k+1} + U^k) \rVert^2 , $$ {#eq:pne-crank-energy}
 và $\lVert U^{k+1} \rVert < \lVert U^k \rVert$ nếu $U^k \ne 0$.
@@ -61,7 +61,7 @@ Hai bước với $N = 20$ và $\mu = 10$, với giá trị ban đầu bằng $1
 Với $u_{tt} = c^2 u_{xx}$, lược đồ nhảy cóc @eq:pwv-leapfrog có dạng $U^{k+1} - 2U^k + U^{k-1} = \lambda^2 A U^k$ với số Courant $\lambda = \frac{c\tau}{\delta}$. Năng lượng của nó gắn với hai hàng cùng lúc:
 $$ E^{k+1/2} = \frac12 \Big\lVert \frac{U^{k+1} - U^k}{\tau} \Big\rVert^2 + \frac{c^2}{2\delta^2} \, \langle D U^{k+1} , D U^k \rangle . $$ {#eq:pne-leapfrog-energy}
 
-::: proposition prop:pne-leapfrog (Lược đồ nhảy cóc bảo toàn một năng lượng)
+::: proposition prop:pne-leapfrog (Lược đồ nhảy cóc bảo toàn một năng lượng) {lean="none: needs the summation by parts for the leapfrog scheme with the boundary values, a long computation not done here"}
 1. Với mỗi $\lambda > 0$, năng lượng $E^{k+1/2}$ của một nghiệm của lược đồ nhảy cóc không phụ thuộc vào $k$.
 2. Với trung bình $M^k = \frac12 (U^{k+1} + U^k)$
 $$ E^{k+1/2} \ge \frac{1 - \lambda^2}{2} \Big\lVert \frac{U^{k+1} - U^k}{\tau} \Big\rVert^2 + \frac{c^2}{2\delta^2} \lVert D M^k \rVert^2 . $$ {#eq:pne-leapfrog-positive}
@@ -76,7 +76,7 @@ và đây chính là $E^{k+1/2} = E^{k-1/2}$.
 *Phần 2.* Đặt $V = U^{k+1} - U^k$. Khi đó $DU^{k+1}$ và $DU^k$ là $DM^k \pm \frac12 DV$, nên tích của chúng là $\lVert DM^k \rVert^2 - \frac14 \lVert DV \rVert^2$. Từ $(V_{j+1} - V_j)^2 \le 2V_{j+1}^2 + 2V_j^2$ ta được $\lVert DV \rVert^2 \le 4 \lVert V \rVert^2$. Điều này cho @eq:pne-leapfrog-positive. Nếu vế phải bằng $0$ thì $V = 0$ và $M^k = 0$. Cuối cùng, theo bất đẳng thức Cauchy-Schwarz, $|M_j^k| \le \sum_i |(DM^k)_i| \le \frac1\delta \lVert DM^k \rVert \le \frac{\sqrt{2E}}{c}$.
 :::
 
-Điều này nói nhiều hơn những gì @prop:pwv-leapfrog khẳng định. Ở đó chặn @eq:pwv-stable tăng như $k$. Ở đây, giữa hai đầu cố định và với $\lambda < 1$, trung bình của hai hàng bị chặn với mọi thời gian.
+Điều này nói nhiều hơn những gì @prop:pwv-leapfrog khẳng định. Ở đó cận @eq:pwv-stable tăng như $k$. Ở đây, giữa hai đầu cố định và với $\lambda < 1$, trung bình của hai hàng bị chặn với mọi thời gian.
 
 ::: algorithm alg:pne-energy (Năng lượng của lược đồ nhảy cóc)
 Đầu vào: các hàng $U^k$ và $U^{k+1}$ và các số $c$, $\delta$, $\tau$. Đầu ra: năng lượng $E^{k+1/2}$. Cộng các số $\big( \frac{U_j^{k+1} - U_j^k}{\tau} \big)^2 + \frac{c^2}{\delta^2} (DU^{k+1})_j (DU^k)_j$ với $j = 0, \dots, N - 1$, rồi nhân tổng với $\frac\delta2$.

@@ -1,7 +1,7 @@
 ---
 title: "Công thức Hopf-Lax"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/07-phj-hopf-lax.md
-source_hash: "c7822885"
+source_hash: "69787a46"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Một đường đi với vận tốc không đổi từ điểm $y$ tại thờ
 Trong mục này $H$ lồi và siêu tuyến tính, $L$ là Lagrangian @eq:phj-lagrangian của nó, và $g$ là Lipschitz với hằng số $K$. **Công thức Hopf-Lax** là
 $$ u(x, t) = \min_{y \in \mathbb{R}^n} \Big\{ tL\Big( \frac{x - y}{t} \Big) + g(y) \Big\} \quad (t > 0) , \qquad u(x, 0) = g(x) . $$ {#eq:phj-hopf-lax}
 
-::: theorem thm:phj-hopf-lax (Công thức Hopf-Lax)
+::: theorem thm:phj-hopf-lax (Công thức Hopf-Lax) {lean="none: Mathlib has no Hopf-Lax formula and no Legendre transform"}
 Cho $H \colon \mathbb{R}^n \to \mathbb{R}$ lồi và siêu tuyến tính, cho $g$ là Lipschitz với hằng số $K$, và cho $u$ được định nghĩa bởi @eq:phj-hopf-lax.
 
 1. Có một số $R$ chỉ phụ thuộc vào $H$ và $K$ sao cho cực tiểu tồn tại và mọi điểm cực tiểu $y$ thỏa mãn $|x - y| \le Rt$.
@@ -36,9 +36,9 @@ và $L$ lồi nên $tL\big( \frac{x - w}{t} \big) \le (t - s)L\big( \frac{x - y}
 $$ u(x, t) \le (t - s)L\Big( \frac{x - y}{t - s} \Big) + u(y, s) . $$ {#eq:phj-below}
 Bây giờ cho $w$ là một điểm cực tiểu của $u(x, t)$, đặt $q = \frac{x - w}{t}$, và lấy điểm $y = w + sq$ trên đường đi. Khi đó $\frac{x - y}{t - s} = \frac{y - w}{s} = q$. Vậy vế phải của @eq:phj-below không vượt quá $(t - s)L(q) + sL(q) + g(w) = u(x, t)$. Do đó cực tiểu tồn tại và dấu bằng xảy ra.
 
-Phần 3. Cho $t > 0$ và cho $y$ là một điểm cực tiểu của $u(x', t)$. Ta tịnh tiến toàn bộ đường đi một đoạn $x - x'$, tức là ta dùng $y + x - x'$ cho $u(x, t)$. Khi đó $u(x, t) \le tL\big( \frac{x' - y}{t} \big) + g(y + x - x') \le u(x', t) + K|x - x'|$. Đổi vai trò của $x$ và $x'$, ta được chặn thứ nhất.
+Phần 3. Cho $t > 0$ và cho $y$ là một điểm cực tiểu của $u(x', t)$. Ta tịnh tiến toàn bộ đường đi một đoạn $x - x'$, tức là ta dùng $y + x - x'$ cho $u(x, t)$. Khi đó $u(x, t) \le tL\big( \frac{x' - y}{t} \big) + g(y + x - x') \le u(x', t) + K|x - x'|$. Đổi vai trò của $x$ và $x'$, ta được cận thứ nhất.
 
-Cho $0 \le s < t$. Với $y = x$ trong @eq:phj-steps, $u(x, t) \le u(x, s) + (t - s)L(0)$. Cho chiều ngược lại, ta dùng $u(y, s) \ge u(x, s) - K|x - y|$ trong @eq:phj-steps. Điều này cho $u(x, t) \ge u(x, s) + (t - s) \min_q (L(q) - K|q|)$. Ở đây $K|q| = \max_{|p| \le K} p \cdot q$, nên $L(q) - K|q| \ge -\max_{|p| \le K} H(p)$ theo @eq:phj-young. Hai chặn này cùng nhau cho hằng số $C$.
+Cho $0 \le s < t$. Với $y = x$ trong @eq:phj-steps, $u(x, t) \le u(x, s) + (t - s)L(0)$. Cho chiều ngược lại, ta dùng $u(y, s) \ge u(x, s) - K|x - y|$ trong @eq:phj-steps. Điều này cho $u(x, t) \ge u(x, s) + (t - s) \min_q (L(q) - K|q|)$. Ở đây $K|q| = \max_{|p| \le K} p \cdot q$, nên $L(q) - K|q| \ge -\max_{|p| \le K} H(p)$ theo @eq:phj-young. Hai cận này cùng nhau cho hằng số $C$.
 
 Phần 4. Cho $q \in \mathbb{R}^n$ và $h > 0$. Theo @eq:phj-below cho các thời điểm $t$ và $t + h$, $u(x + hq, t + h) \le hL(q) + u(x, t)$. Ta chia cho $h$ và cho $h \to 0$. Vì $u$ khả vi tại $(x, t)$ nên
 $$ u_t + q \cdot \nabla u \le L(q) \qquad \text{với mọi } q . $$
@@ -75,6 +75,9 @@ $$ \int D_vf \, \varphi \, dx = -\sum_i v_i \int f \varphi_{x_i} \, dx = \int v 
 Vậy $w = D_vf - v \cdot \nabla f$ bị chặn và $\int w\varphi = 0$ với mọi $\varphi$ như vậy. Với $\varphi$ là một hàm làm trơn quanh $x$, điều này nói rằng $w * \varphi_\varepsilon = 0$. Vì $w$ khả tích địa phương nên $w * \varphi_\varepsilon \to w$ hầu khắp nơi (@prop:ldiff-approximate-identity), do đó $w = 0$ hầu khắp nơi.
 
 Bước 3: mọi hướng cùng một lúc. Cho $v_1, v_2, \dots$ là một dãy trù mật trên mặt cầu đơn vị. Với hầu hết mọi $x$, gradient tồn tại và $D_{v_k}f(x) = v_k \cdot \nabla f(x)$ với mọi $k$. Ta chứng minh rằng $f$ khả vi tại một điểm $x$ như vậy. Đặt $Q(v, h) = \frac1h (f(x + hv) - f(x)) - v \cdot \nabla f(x)$. Khi đó $|Q(v, h) - Q(v', h)| \le (K + |\nabla f(x)|)|v - v'|$. Cho $\varepsilon > 0$. Vì mặt cầu compact, có hữu hạn vectơ $v_k$ sao cho mỗi vectơ đơn vị $v$ có một trong số chúng ở khoảng cách không quá $\varepsilon$. Với hữu hạn chỉ số $k$ này, ta có $|Q(v_k, h)| < \varepsilon$ nếu $0 < |h| < \delta$. Do đó $|Q(v, h)| \le (1 + K + |\nabla f(x)|)\varepsilon$ với mọi vectơ đơn vị $v$ và $0 < |h| < \delta$. Đây chính là tính khả vi tại $x$.
+:::
+
+::: lean prop:phj-rademacher
 :::
 
 Ta mở rộng hàm $u$ của @thm:phj-hopf-lax cho $t < 0$ bởi $u(x, -t) = u(x, t)$. Theo phần 3, hàm này là Lipschitz trên $\mathbb{R}^{n+1}$. Vậy $u$ khả vi tại hầu hết mọi điểm của $\mathbb{R}^n \times (0, \infty)$, và phương trình đúng tại các điểm đó.

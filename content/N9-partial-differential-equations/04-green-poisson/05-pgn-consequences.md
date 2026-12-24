@@ -6,7 +6,7 @@ title: What the formula gives
 
 @thm:plp-harnack compares the values of a positive harmonic function. Poisson's formula gives the best constants for a ball.
 
-::: proposition prop:pgn-harnack (Harnack's inequality in a ball)
+::: proposition prop:pgn-harnack (Harnack's inequality in a ball) {lean="none: needs the Poisson formula for a ball in R^n, which Mathlib does not have"}
 Let $u \ge 0$ be harmonic on $B(a, R)$ in $\mathbb{R}^n$, and let $|x - a| = \rho < R$. Then
 $$ \frac{R^{n-2} (R - \rho)}{(R + \rho)^{n-1}} \, u(a) \le u(x) \le \frac{R^{n-2} (R + \rho)}{(R - \rho)^{n-1}} \, u(a) . $$ {#eq:pgn-harnack}
 For each $\rho$ there are positive harmonic functions with equality on the left and on the right.
@@ -24,7 +24,7 @@ For $n = 2$ the constants are $\frac{R - \rho}{R + \rho}$ and $\frac{R + \rho}{R
 
 ## Reflection
 
-::: proposition prop:pgn-reflection (Reflection principle in $\mathbb{R}^n$)
+::: proposition prop:pgn-reflection (Reflection principle in $\mathbb{R}^n$) {lean="none: needs the converse of the mean value property in R^n, which Mathlib does not have"}
 Let $W$ be an open set in $\mathbb{R}^n$ that is symmetric under $x \mapsto x^*$, the reflection in the plane $x_n = 0$. Let $W^+$ be its part with $x_n > 0$ and $I$ its part with $x_n = 0$. Let $v$ be continuous on $W^+ \cup I$, harmonic on $W^+$ and $0$ on $I$. Then the function
 $$ V(x) = v(x) \ \text{ on } W^+ \cup I , \qquad V(x) = -v(x^*) \ \text{ for } x \in W , \ x_n < 0 , $$ {#eq:pgn-reflection}
 is harmonic on $W$.
@@ -47,10 +47,16 @@ Let $u$ be a function on an open set $U \subseteq \mathbb{R}^n \setminus \{0\}$,
 $$ \mathcal{K}u(x) = |x|^{2 - n} \, u\Big( \frac{x}{|x|^2} \Big) , \qquad x \in U^\circ . $$ {#eq:pgn-kelvin}
 :::
 
+::: lean def:pgn-kelvin
+:::
+
 ::: proposition prop:pgn-kelvin (The Laplacian of a Kelvin transform)
 If $u$ is of class $C^2$ on $U$, then on $U^\circ$
 $$ \Delta(\mathcal{K}u)(x) = |x|^{-n-2} \, (\Delta u)\Big( \frac{x}{|x|^2} \Big) . $$ {#eq:pgn-kelvin-laplacian}
 So $\mathcal{K}u$ is harmonic if and only if $u$ is harmonic. Moreover $\mathcal{K}(\mathcal{K}u) = u$.
+:::
+
+::: lean prop:pgn-kelvin
 :::
 
 @exr:pgn-kelvin asks for the proof. For example, the Kelvin transform of the constant $1$ is $|x|^{2-n}$. The transform of $x_1$ is $\frac{x_1}{|x|^n}$, which up to a factor is a derivative of $\Phi$. Each homogeneous harmonic polynomial of degree $k$ gives in this way a harmonic function that decays like $|x|^{2-n-k}$.

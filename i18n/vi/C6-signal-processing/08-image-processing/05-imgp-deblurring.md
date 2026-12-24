@@ -1,7 +1,7 @@
 ---
 title: "Khử độ nhòe"
 source: content/C6-signal-processing/08-image-processing/05-imgp-deblurring.md
-source_hash: "88c53945"
+source_hash: "ef9d2c1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ g = h * f + w , \qquad (h * f)[i, j] = \sum_{k=0}^{M-1} \sum_{l=0}^{N-1} h[k,
 trong đó $f$ là ảnh nét, $h$ là một mặt nạ thực đã biết, gọi là *độ nhòe*, và $w$ là nhiễu. Các chỉ số quay vòng.
 :::
 
+::: lean def:imgp-blur
+:::
+
 Áp dụng cho cả hai chỉ số, định lý tích chập (@thm:tgi-convolution) biến đẳng thức này thành $\hat g = \hat h \hat f + \hat w$, một phương trình cho mỗi tần số. **Giải chập** là bài toán tìm $f$ từ $g$ và $h$. Ý tưởng đầu tiên là chia cho $\hat h$. Kết quả là $\hat f + \hat w / \hat h$. Với nhiễu trắng có độ lệch chuẩn $\sigma$, kỳ vọng của bình phương sai số là
 $$ \sigma^2 \cdot \frac{1}{MN} \sum_{k, l} \frac{1}{|\hat h[k, l]|^2} $$ {#eq:imgp-plain-error}
 trên mỗi điểm ảnh, nếu không có $\hat h[k, l]$ nào bằng $0$.
@@ -29,7 +32,7 @@ Như trong @sec:fltr-wiener, ta mô tả ảnh và nhiễu qua tính chất trun
 $$ \mathbb{E} \, f[i, j] \, f[i + k, \, j + l] = r_f[k, l] \qquad \text{với mọi } i, j , $$ {#eq:imgp-stationary}
 và $w$ cũng vậy, với $r_w$. Cũng giả sử mọi phần tử của $f$ không tương quan với mọi phần tử của $w$. Các biến đổi $S_f = \hat r_f$ và $S_w = \hat r_w$ là các *phổ công suất*. Chúng là số thực và ít nhất bằng $0$, vì $\mathbb{E} |\hat f[k, l]|^2 = MN \, S_f[k, l]$. Với nhiễu trắng, $S_w = \sigma^2$.
 
-::: proposition prop:imgp-wiener-deconvolution (Giải chập bằng bộ lọc Wiener)
+::: proposition prop:imgp-wiener-deconvolution (Giải chập bằng bộ lọc Wiener) {lean="none: the least mean error among linear maps needs the two-dimensional discrete Fourier transform of random images with the power spectra of the model, which Mathlib does not combine"}
 Trong mô hình này, cho $S_w[k, l] > 0$ với mọi $k, l$. Trong mọi ánh xạ tuyến tính $B \colon \mathbb{R}^{M \times N} \to \mathbb{R}^{M \times N}$, sai số trung bình $\mathbb{E} \lVert Bg - f \rVert^2$ nhỏ nhất với đúng một ánh xạ, là tích chập với mặt nạ $v$ có
 $$ \hat v = \frac{\overline{\hat h} \, S_f}{|\hat h|^2 S_f + S_w} . $$ {#eq:imgp-wiener}
 Sai số trung bình nhỏ nhất trên mỗi điểm ảnh là $\displaystyle \frac{1}{MN} \sum_{k, l} \frac{S_f S_w}{|\hat h|^2 S_f + S_w}$.

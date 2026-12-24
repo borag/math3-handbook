@@ -16,6 +16,9 @@ Then $\mathcal{R}(D) \cap \mathcal{M}(X) = L(D)$. The larger space $\mathcal{R}(
 Let $D$ be a divisor on $X$. A **Laurent tail divisor** for $D$ is an element of the quotient space $\mathcal{T}(D) = \mathcal{R}/\mathcal{R}(D)$.
 :::
 
+::: lean def:rroc-laurent-tail
+:::
+
 Choose a chart $z_p$ centred at each $p$. Removing the terms of order at least $-D(p)$ from the germ $r_p$ does not change the class of $r$. So each element of $\mathcal{T}(D)$ is given by exactly one family of finite sums
 $$ \sum_{j < - D(p)} c_{p, j} \, z_p^{\, j} , $$ {#eq:rroc-tail}
 of which all but finitely many are $0$ (@fig:rroc-tails). For $D = 0$ these are the principal parts of the $r_p$. For $D(p) > 0$ the first terms of a pole are not recorded, and for $D(p) < 0$ also some terms of the regular part are.
@@ -34,6 +37,9 @@ $$ H^1(D) = \mathcal{R}/(\mathcal{R}(D) + \mathcal{M}(X)) , $$ {#eq:rroc-h1}
 that is, $\mathcal{T}(D)$ modulo the tails of the meromorphic functions. Its dimension, which may at first be infinite, is written $h^1(D)$.
 :::
 
+::: lean def:rroc-h1
+:::
+
 The class of $r$ in $H^1(D)$ is $0$ exactly when there is $f \in \mathcal{M}(X)$ with $\operatorname{ord}_p(r_p - f) \geq - D(p)$ for each $p$.
 
 ::: example ex:rroc-h1-sphere (The sphere)
@@ -42,7 +48,7 @@ Let $X = \mathbb{P}^1$. Let $r \in \mathcal{R}$. Add its principal parts at the 
 
 ## Two divisors
 
-::: lemma lem:rroc-add-point (Comparing two divisors)
+::: lemma lem:rroc-add-point (Comparing two divisors) {lean="none: the proof needs that l(D) is finite, which rests on the degree of a holomorphic map that Mathlib does not have"}
 Let $D \leq E$ be divisors on $X$. The natural map $H^1(D) \to H^1(E)$ is onto, and its kernel has the dimension
 $$ (\deg E - \deg D) - (l(E) - l(D)) . $$ {#eq:rroc-kernel}
 So $h^1(D)$ is finite if and only if $h^1(E)$ is, and then
@@ -69,7 +75,7 @@ The lemma does not say that any $h^1(D)$ is finite. For this we need one divisor
 
 For $r \in \mathcal{R}$ and $\omega \in \Omega(X)$ the residue $\operatorname{Res}_p(r_p \omega)$ is $0$ at each $p$ where $r_p$ is holomorphic. So the sum of these residues over $X$ is finite.
 
-::: proposition prop:rroc-h1-zero (The first cohomology of 0)
+::: proposition prop:rroc-h1-zero (The first cohomology of 0) {lean="none: the proof needs the residue theorem on a compact surface and differentials with given singularities, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface of genus $g$, and let $r \in \mathcal{R}$. The class of $r$ in $H^1(0)$ is $0$ if and only if
 $$ \sum_{p \in X} \operatorname{Res}_p(r_p \, \omega) = 0 \qquad \text{for each } \omega \in \Omega(X) . $$ {#eq:rroc-mittag-leffler}
 The space $H^1(0)$ is dual to $\Omega(X)$ by this pairing, and $h^1(0) = g$.
@@ -93,7 +99,7 @@ where the circles in the third term run counterclockwise.
 
 This settles the Mittag-Leffler problem for principal parts, and it keeps a promise of Section 3.6.
 
-::: corollary cor:rroc-mittag-leffler (Principal parts on a compact surface)
+::: corollary cor:rroc-mittag-leffler (Principal parts on a compact surface) {lean="none: the proof uses that the first cohomology of the divisor 0 is zero, which needs the residue theorem on a compact surface that Mathlib does not have"}
 Let principal parts be given at finitely many points $p_1, \dots, p_k$ of $X$, by germs $r_1, \dots, r_k$. There is a meromorphic function on $X$ with these principal parts, and with no other poles, if and only if $\sum_i \operatorname{Res}_{p_i}(r_i \, \omega) = 0$ for each $\omega \in \Omega(X)$. It is unique up to an additive constant.
 :::
 
@@ -105,7 +111,7 @@ So $g$ linear conditions on the principal parts are necessary and sufficient. On
 
 ## The first form
 
-::: theorem thm:rroc-first-form (Riemann-Roch, first form)
+::: theorem thm:rroc-first-form (Riemann-Roch, first form) {lean="none: the proof uses that the first cohomology of the divisor 0 is zero, which needs the residue theorem on a compact surface that Mathlib does not have"}
 Let $D$ be a divisor on a compact Riemann surface $X$ of genus $g$. Then $h^1(D)$ is finite, and
 $$ l(D) - h^1(D) = \deg D + 1 - g . $$ {#eq:rroc-first-form}
 :::

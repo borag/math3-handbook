@@ -1,7 +1,7 @@
 ---
 title: "Min-max và so sánh"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/07-psv-minmax.md
-source_hash: "b73a4dfd"
+source_hash: "ecc4a69f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Số $\frac{D(u, u)}{\lVert u \rVert^2}$ là [[rayleigh-quotient|thương Rayleigh]] của $u \in V(U)$, $u \ne 0$. Giá trị nhỏ nhất của nó là $\lambda_1$ (@sec:psv-general). Các trị riêng khác có một công thức tương tự, không nhắc đến hàm riêng nào. Cho $U$ bị chặn, mở và khác rỗng.
 
-::: theorem thm:psv-minmax (Công thức min-max của Courant)
+::: theorem thm:psv-minmax (Công thức min-max của Courant) {lean="none: needs the Dirichlet eigenfunctions of a bounded open set, which Mathlib does not have"}
 Với mỗi $k \ge 1$
 $$ \lambda_k = \min_{\dim E = k} \ \max_{u \in E, \, u \ne 0} \frac{D(u, u)}{\lVert u \rVert^2} , $$ {#eq:psv-minmax}
 trong đó $E$ chạy trên các không gian con có số chiều $k$ của $V(U)$. Giá trị nhỏ nhất đạt được tại không gian sinh bởi $\varphi_1, \dots, \varphi_k$.
@@ -26,7 +26,7 @@ Cho $N(\lambda)$, hay $N_U(\lambda)$, là số các $\lambda_k$ không vượt q
 
 ## Tập lớn hơn có âm trầm hơn
 
-::: corollary cor:psv-monotone (Tính đơn điệu theo miền)
+::: corollary cor:psv-monotone (Tính đơn điệu theo miền) {lean="none: needs the min-max formula for the Dirichlet eigenvalues, which Mathlib does not have"}
 Cho $U$ và $U'$ bị chặn, mở và khác rỗng.
 
 1. Nếu $U \subseteq U'$ thì $\lambda_k(U') \le \lambda_k(U)$ với mọi $k$.
@@ -41,9 +41,9 @@ Cho $U$ và $U'$ bị chặn, mở và khác rỗng.
 (a) Hình vuông đơn vị nằm giữa hình tròn nội tiếp bán kính $\frac12$ và hình tròn ngoại tiếp bán kính $\frac{1}{\sqrt2}$ của nó. (b) Bốn trị riêng đầu tiên của ba tập, từ trên xuống dưới là của hình tròn nội tiếp, hình vuông và hình tròn ngoại tiếp. Ở mỗi vị trí $k$, tập lớn nhất có giá trị thấp nhất.
 :::
 
-## Chặn trên từ các hàm thử nghiệm
+## Cận trên từ các hàm thử nghiệm
 
-Mỗi $u \in V(U)$ cho $\lambda_1 \le \frac{D(u, u)}{\lVert u \rVert^2}$. Một phỏng đoán tốt cho một chặn tốt.
+Mỗi $u \in V(U)$ cho $\lambda_1 \le \frac{D(u, u)}{\lVert u \rVert^2}$. Một phỏng đoán tốt cho một cận tốt.
 
 ::: example ex:psv-trial (Cái trống không cần hàm Bessel)
 Trên hình tròn đơn vị, đặt $u = 1 - r^2$. Hàm này thuộc $V(B)$ theo @prop:psv-classical. Khi đó $|\nabla u|^2 = 4r^2$, nên
@@ -52,7 +52,7 @@ Vậy $\lambda_1 \le 6$. Giá trị đúng là $j_{0,1}^2 = 5.7832$, thấp hơn
 :::
 
 ::: check chk:psv-minmax
-1. Miền hình chữ L của @fig:psv-general nằm giữa một hình vuông cạnh $2$ và một hình chữ nhật $(0, 2) \times (0, 1)$. Từ đó suy ra những chặn nào cho $\lambda_1$?
+1. Miền hình chữ L của @fig:psv-general nằm giữa một hình vuông cạnh $2$ và một hình chữ nhật $(0, 2) \times (0, 1)$. Từ đó suy ra những cận nào cho $\lambda_1$?
 2. Vì sao @eq:psv-minmax sai nếu “min” và “max” đổi chỗ cho nhau?
-3. Một hàm thử nghiệm có thể cho một chặn dưới của $\lambda_1$ không?
+3. Một hàm thử nghiệm có thể cho một cận dưới của $\lambda_1$ không?
 :::

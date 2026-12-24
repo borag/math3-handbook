@@ -1,7 +1,7 @@
 ---
 title: "Hệ nghiệm bất khả quy"
 source: content/A9-lie-algebras/07-root-systems/08-rsys-irreducible.md
-source_hash: "22024619"
+source_hash: "57d6b5e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,11 +14,14 @@ Hình của $A_1 \times A_1$ gồm hai đường thẳng không biết gì về 
 Một hệ nghiệm $\Phi$ là một **hệ nghiệm bất khả quy** nếu nó không phải là hợp của hai tập con khác rỗng $\Phi_1$ và $\Phi_2$ với $(\alpha, \beta) = 0$ với mọi $\alpha \in \Phi_1$ và $\beta \in \Phi_2$. Nếu không thì nó khả quy.
 :::
 
+::: lean def:rsys-irreducible
+:::
+
 Hai tập con như vậy không có phần tử chung $\alpha$, vì $(\alpha, \alpha) \neq 0$. Cho $E_i$ là không gian sinh của $\Phi_i$. Khi đó $E = E_1 \oplus E_2$, và hai không gian trực giao với nhau. Ta có $\Phi \cap E_1 = \Phi_1$, vì một nghiệm trong $\Phi_2 \cap E_1$ sẽ trực giao với chính nó. Với $\alpha, \beta \in \Phi_1$ nghiệm $s_\alpha(\beta)$ thuộc $E_1$, nên nó thuộc $\Phi_1$. Vậy $\Phi_1$ là một hệ nghiệm trong $E_1$, và theo cùng một cách $\Phi_2$ là một hệ nghiệm trong $E_2$. Ta gọi $\Phi$ là hợp trực giao của $\Phi_1$ và $\Phi_2$. Cách nói này cũng dùng cho nhiều hơn hai phần.
 
 Theo chiều ngược lại, cho $\Phi_1$ và $\Phi_2$ là các hệ nghiệm trong $E_1$ và $E_2$. Khi đó $\Phi_1 \cup \Phi_2$ là một hệ nghiệm trong tổng trực giao $E_1 \oplus E_2$. Một phép phản xạ theo một nghiệm của một phần giữ cố định phần kia, và các phép ghép cặp mới là $0$. Điều này giải thích tên $A_1 \times A_1$.
 
-::: proposition prop:rsys-decomposition (Phân tích thành các phần bất khả quy)
+::: proposition prop:rsys-decomposition (Phân tích thành các phần bất khả quy) {lean="none: Mathlib has no decomposition of a root system into irreducible parts"}
 Mọi hệ nghiệm $\Phi$ là hợp trực giao của các hệ nghiệm bất khả quy $\Phi_1, \dots, \Phi_m$. Các tập con này của $\Phi$ là duy nhất sai khác thứ tự của chúng.
 :::
 
@@ -34,7 +37,7 @@ Với $\alpha, \beta \in \Phi$ ta viết $\alpha \sim \beta$ nếu có một chu
 
 Để kiểm tra một hệ nghiệm lớn, chỉ cần nhìn vào $\ell$ vectơ.
 
-::: proposition prop:rsys-irreducible-base (Tính bất khả quy từ một cơ sở nghiệm)
+::: proposition prop:rsys-irreducible-base (Tính bất khả quy từ một cơ sở nghiệm) {lean="none: Mathlib does not state irreducibility of a root system in terms of a base"}
 Cho $\Delta$ là một cơ sở nghiệm của $\Phi$. Khi đó $\Phi$ khả quy khi và chỉ khi $\Delta$ là hợp của hai tập con khác rỗng trực giao với nhau.
 :::
 
@@ -75,6 +78,9 @@ Vậy $I$ là một iđêan. Nó khác $0$, vì $\Phi_1$ khác rỗng. Nó khác
 *Hai tập này trực giao.* Cho $\alpha \in \Phi_I$ và $\beta \in \Phi_J$. Đối nghiệm $h_\alpha$ thuộc $[L_\alpha, L_{-\alpha}] \subseteq I$, vì $L_\alpha \subseteq I$ và $I$ là một iđêan. Vậy $[h_\alpha, L_\beta] \subseteq [I, J] = 0$. Nhưng $h_\alpha$ tác động lên $L_\beta$ như $\beta(h_\alpha) = \langle\beta, \alpha\rangle$. Vậy $(\beta, \alpha) = 0$.
 
 *Hai tập này khác rỗng.* Giả sử $\Phi_I$ rỗng. Khi đó $I \subseteq H$, và mọi $L_\beta$ nằm trong $J$. Với $x \in I$ ta được $\beta(x)L_\beta = [x, L_\beta] \subseteq [I, J] = 0$ với mọi $\beta \in \Phi$. Các nghiệm sinh ra $H^*$, nên $x = 0$ và $I = 0$, mâu thuẫn. Theo cùng một cách $\Phi_J$ khác rỗng. Vậy $\Phi$ khả quy.
+:::
+
+::: lean thm:rsys-simple-irreducible
 :::
 
 Iđêan của @eq:rsys-ideal chứa $L_\alpha$ thì cũng chứa $L_{-\alpha}$ và $h_\alpha$, nên nó chứa cả đại số $S_\alpha \cong \mathfrak{sl}_2$ của @thm:rtsp-sl2-of-root. Tổng quát, các iđêan đơn của $L$ tương ứng với các phần bất khả quy của $\Phi$ (@exr:rsys-simple-irreducible).

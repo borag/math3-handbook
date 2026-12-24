@@ -1,7 +1,7 @@
 ---
 title: "Các quy tắc"
 source: content/F7-type-theory/05-system-f/02-sysf-rules.md
-source_hash: "7f083a68"
+source_hash: "1295439c"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,12 +109,12 @@ Quy nạp theo bước rút gọn, đồng thời cho mọi $\Gamma$ và $A$. M�
 
 Phép kiểm thử `TestArithmetic` của gói kiểm tra định lý dọc theo mỗi dãy rút gọn mà nó thực hiện: mọi hạng thức của dãy rút gọn đều nhận kiểu của hạng thức đầu tiên.
 
-::: theorem thm:sysf-church-rosser (Church-Rosser cho Hệ F)
+::: theorem thm:sysf-church-rosser (Church-Rosser cho Hệ F) {lean="none: chứng minh cần phép rút gọn song song cho các hạng thức và kiểu của System F cùng các bổ đề về hai loại phép thế, một việc dài"}
 Nếu $M \twoheadrightarrow_\beta N_1$ và $M \twoheadrightarrow_\beta N_2$ thì $N_1 \twoheadrightarrow_\beta P$ và $N_2 \twoheadrightarrow_\beta P$ với một $P$ nào đó.
 :::
 
 ::: proof
-Chứng minh của @thm:ulc-church-rosser vẫn đi qua được. Thêm vào phép rút gọn song song của @def:ulc-parallel các quy tắc: $\Lambda X.M \Rightarrow \Lambda X.M'$ và $M\,[B] \Rightarrow M'\,[B]$ nếu $M \Rightarrow M'$, và $(\Lambda X.M)\,[B] \Rightarrow M'[X := B]$ nếu $M \Rightarrow M'$. Thêm vào khai triển đầy đủ các mệnh đề $(\Lambda X.M)^* = \Lambda X.M^*$, $((\Lambda X.M)\,[B])^* = M^*[X := B]$, và $(M\,[B])^* = M^*\,[B]$ khi $M$ không phải là một $\Lambda$. @lem:ulc-parallel đúng với thêm một phần, rằng $M \Rightarrow M'$ cho $M[X := B] \Rightarrow M'[X := B]$, được chứng minh bằng quy nạp theo các quy tắc của $\Rightarrow$; các kiểu không bị rút gọn, nên một phép thế trong các kiểu không làm thay đổi các redex. Trong chứng minh của @thm:ulc-triangle, trường hợp mới $M = (\Lambda X.P)\,[B]$ là trường hợp 4 với phần này thay cho phần 3 của @lem:ulc-parallel. Phần còn lại của chứng minh giữ nguyên.
+Chứng minh của @thm:ulc-church-rosser vẫn đi qua được. Thêm vào phép rút gọn song song của @def:ulc-parallel các quy tắc: $\Lambda X.M \Rightarrow \Lambda X.M'$ và $M\,[B] \Rightarrow M'\,[B]$ nếu $M \Rightarrow M'$, và $(\Lambda X.M)\,[B] \Rightarrow M'[X := B]$ nếu $M \Rightarrow M'$. Thêm vào khai triển đầy đủ các mục $(\Lambda X.M)^* = \Lambda X.M^*$, $((\Lambda X.M)\,[B])^* = M^*[X := B]$, và $(M\,[B])^* = M^*\,[B]$ khi $M$ không phải là một $\Lambda$. @lem:ulc-parallel đúng với thêm một phần, rằng $M \Rightarrow M'$ cho $M[X := B] \Rightarrow M'[X := B]$, được chứng minh bằng quy nạp theo các quy tắc của $\Rightarrow$; các kiểu không bị rút gọn, nên một phép thế trong các kiểu không làm thay đổi các redex. Trong chứng minh của @thm:ulc-triangle, trường hợp mới $M = (\Lambda X.P)\,[B]$ là trường hợp 4 với phần này thay cho phần 3 của @lem:ulc-parallel. Phần còn lại của chứng minh giữ nguyên.
 :::
 
 ## Phong cách Church và phong cách Curry
@@ -125,7 +125,7 @@ Theo phong cách Curry, các hạng thức là các λ-hạng thức thuần, v�
 $$ \dfrac{\Gamma \vdash M : A}{\Gamma \vdash M : \forall X.A}\ (X \notin \operatorname{FTV}(\Gamma)) \qquad \dfrac{\Gamma \vdash M : \forall X.A}{\Gamma \vdash M : A[X := B]} $$
 Quy nạp theo các phép suy dẫn, $\Gamma \vdash M : A$ đúng theo phong cách Curry đúng khi $M = |M'|$ với một hạng thức phong cách Church $M'$ có $\Gamma \vdash M' : A$, trong đó các biến hạng thức trong $\Gamma$ mang cùng các kiểu. Các quy tắc của phong cách Curry không được dẫn dắt bởi cú pháp: không có gì trong $M$ cho thấy hai quy tắc mới được dùng ở đâu, hay với $B$ nào. Với các kiểu đơn giản, Chương 2 đã tìm các kiểu chính bằng phép hợp nhất. Với Hệ F, không có thuật toán như vậy.
 
-::: theorem thm:sysf-wells (Wells)
+::: theorem thm:sysf-wells (Wells) {lean="none: chứng minh cần một phép quy dẫn từ bài toán bán hợp nhất, một việc dài"}
 Với các λ-hạng thức thuần $M$, việc có tồn tại $\Gamma$ và $A$ với $\Gamma \vdash M : A$ trong Hệ F phong cách Curry hay không là không quyết định được. Với $\Gamma$, $M$ và $A$ cho trước, việc $\Gamma \vdash M : A$ có đúng hay không cũng không quyết định được.
 :::
 

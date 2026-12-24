@@ -1,7 +1,7 @@
 ---
 title: "Nguyên lý cực đại"
 source: content/N9-partial-differential-equations/05-heat-equation/05-pht-maximum.md
-source_hash: "0507112a"
+source_hash: "1a47f49f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,9 +14,15 @@ Một tấm phẳng có hình dạng $U$. Tại mép và tại thời điểm ba
 Cho $U \subset \mathbb{R}^n$ mở và bị chặn, và cho $T > 0$. **Hình trụ không-thời gian** trên $U$ là tập $U_T = U \times (0, T]$. Bao đóng của nó là $\overline U \times [0, T]$.
 :::
 
+::: lean def:pht-cylinder
+:::
+
 ::: definition def:pht-parabolic-boundary (Biên parabolic)
 **Biên parabolic** của $U_T$ là
 $$ \Gamma_T = \overline{U_T} \setminus U_T = \big( \overline U \times \{0\} \big) \cup \big( \partial U \times [0, T] \big) . $$ {#eq:pht-parabolic-boundary}
+:::
+
+::: lean def:pht-parabolic-boundary
 :::
 
 Mặt trên $U \times \{T\}$ thuộc $U_T$: tại thời điểm cuối cùng, phương trình vẫn còn đúng (@fig:pht-boundary).
@@ -25,21 +31,21 @@ Mặt trên $U \times \{T\}$ thuộc $U_T$: tại thời điểm cuối cùng, p
 Hình trụ không-thời gian $U_T$ trên khoảng $U = (0, 1)$, với $T = 1$. Biên parabolic $\Gamma_T$ là đường đậm: mặt đáy và hai cạnh bên. Mặt trên mở, vẽ nét đứt, thuộc $U_T$. Tại một điểm giá trị lớn nhất $P$ bên trong hình trụ ta có $u_t = 0$, và tại một điểm giá trị lớn nhất $Q$ trên mặt trên ta có $u_t \ge 0$.
 :::
 
-::: theorem thm:pht-maximum (Nguyên lý cực đại yếu)
+::: theorem thm:pht-maximum (Nguyên lý cực đại yếu) {lean="none: Mathlib has no weak maximum principle for the heat equation on a cylinder"}
 Cho $U$ bị chặn và mở, và cho $u$ liên tục trên $\overline{U_T}$. Giả sử $u_t$, $u_{x_i}$ và $u_{x_i x_j}$ tồn tại và liên tục trên $U_T$, trong đó $u_t$ trên mặt trên $t = T$ là đạo hàm bên trái. Nếu $u_t \le \Delta u$ trên $U_T$ thì
 $$ \max_{\overline{U_T}} u = \max_{\Gamma_T} u . $$ {#eq:pht-maximum}
 Nếu $u_t \ge \Delta u$ thì điều tương tự đúng với cực tiểu thay cho cực đại.
 :::
 
 ::: proof
-Cả hai giá trị lớn nhất đều tồn tại, vì $\overline{U_T}$ và $\Gamma_T$ compact. Kế hoạch: làm cho bất đẳng thức trở thành chặt bằng một thay đổi nhỏ của $u$, xét một điểm lớn nhất, rồi bỏ thay đổi đó đi.
+Cả hai giá trị lớn nhất đều tồn tại, vì $\overline{U_T}$ và $\Gamma_T$ compact. Kế hoạch: làm cho bất đẳng thức trở thành ngặt bằng một thay đổi nhỏ của $u$, xét một điểm lớn nhất, rồi bỏ thay đổi đó đi.
 
 Cho $\varepsilon > 0$ và $v(x, t) = u(x, t) - \varepsilon t$. Khi đó $v_t - \Delta v = u_t - \Delta u - \varepsilon < 0$ trên $U_T$. Giả sử $v$ đạt giá trị lớn nhất trên $\overline{U_T}$ tại một điểm $(x_0, t_0) \in U_T$. Hàm $v(\cdot, t_0)$ đạt cực đại trên tập mở $U$ tại $x_0$, nên mỗi $v_{x_i x_i}(x_0, t_0) \le 0$, và $\Delta v(x_0, t_0) \le 0$. Với $t < t_0$ ta có $v(x_0, t) \le v(x_0, t_0)$, nên các tỉ sai phân bên trái đều $\ge 0$, và $v_t(x_0, t_0) \ge 0$. Gộp lại, $v_t - \Delta v \ge 0$ tại điểm này, mâu thuẫn.
 
 Vậy $v$ đạt giá trị lớn nhất trên $\Gamma_T$. Trên $\overline{U_T}$ ta được $u \le v + \varepsilon T \le \max_{\Gamma_T} v + \varepsilon T \le \max_{\Gamma_T} u + \varepsilon T$. Cho $\varepsilon \to 0$. Điều này cho chiều $\le$ trong @eq:pht-maximum, còn chiều $\ge$ là hiển nhiên. Với cực tiểu, hãy dùng $-u$.
 :::
 
-::: corollary cor:pht-uniqueness-bounded (Tính duy nhất và tính ổn định trên một tập bị chặn)
+::: corollary cor:pht-uniqueness-bounded (Tính duy nhất và tính ổn định trên một tập bị chặn) {lean="none: needs the weak maximum principle for the heat equation, which Mathlib does not have"}
 Cho $u_1, u_2$ có độ chính quy như trong @thm:pht-maximum. Giả sử $\partial_t u_i = \Delta u_i + f_i$ trên $U_T$, và $u_i = g_i$ trên $\Gamma_T$, với $|f_1 - f_2| \le F$.
 
 1. $\displaystyle \max_{\overline{U_T}} |u_1 - u_2| \le \max_{\Gamma_T} |g_1 - g_2| + T F$.

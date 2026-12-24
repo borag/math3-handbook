@@ -19,6 +19,9 @@ $$ \max_j \big| U_j^k - u(jh, t_k) \big| \le t_k M \Big( \frac\tau2 + \frac{h^2}
 3. On the whole line, with $j \in \mathbb{Z}$, the scheme with the data $U_j^0 = (-1)^j$ gives $U_j^k = (1 - 4\lambda)^k (-1)^j$. For $\lambda > \frac12$ these values are unbounded as $k \to \infty$.
 :::
 
+::: lean prop:pht-explicit
+:::
+
 @exr:pht-explicit asks for the proof. The exact solution satisfies the scheme up to a small error in each step, and by the maximum principle these errors only add up.
 
 Since $u_{tt} = u_{xxxx}$, one bound $M$ serves for both. With $\tau = \lambda h^2$ the error is of the order $h^2$, for solutions that are smooth up to the start.
@@ -43,7 +46,7 @@ The step in time becomes free if the second difference is taken at the new time 
 $$ -\lambda U_{j-1}^{k+1} + (1 + 2\lambda) U_j^{k+1} - \lambda U_{j+1}^{k+1} = U_j^k , \qquad 0 < j < N , $$ {#eq:pht-implicit}
 with $U_0^{k+1} = U_N^{k+1} = 0$. This is the *implicit scheme*. Each step now solves $N - 1$ linear equations.
 
-::: proposition prop:pht-implicit (The implicit scheme)
+::: proposition prop:pht-implicit (The implicit scheme) {lean="none: needs the invertibility of the tridiagonal matrix of the implicit scheme and the error bound of the scheme, a long computation not done here"}
 For every $\lambda > 0$ the equations @eq:pht-implicit have exactly one solution, and parts 1 and 2 of @prop:pht-explicit hold for the implicit scheme, with the same bound @eq:pht-scheme-error.
 :::
 

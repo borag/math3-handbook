@@ -18,7 +18,7 @@ An **incidence variety** is a closed subset of a product of varieties whose poin
 
 For $d \ge 1$ let $S_d$ be the space of the forms of degree $d$ in $S = k[x_0, \dots, x_{n - 1}]$. The hypersurfaces of degree $d$ in $\mathbb{P}^{n - 1}$ are given by the points $[F]$ of the projective space $\mathbb{P}(S_d)$ of dimension $\binom{n - 1 + d}{d} - 1$. We allow all nonzero forms, also those with multiple factors.
 
-::: proposition prop:grsm-incidence (Two incidence varieties)
+::: proposition prop:grsm-incidence (Two incidence varieties) {lean="none: Mathlib has no products of Grassmannians with projective spaces as varieties and no theorem on the dimension of fibres, so these incidence varieties have no statement there"}
 Let $0 < r < n$ and $d \ge 1$.
 
 1. The set $\{ (x, W) \in \mathbb{P}^{n - 1} \times \mathrm{Gr}(r, n) : x \in W \}$ is closed and irreducible, of dimension $r(n - r) + r - 1$.
@@ -38,7 +38,7 @@ In part 2 the number $\binom{r - 1 + d}{d}$ is the number of conditions: this is
 
 ## Lines that meet a variety
 
-::: proposition prop:grsm-meeting (Lines that meet a variety)
+::: proposition prop:grsm-meeting (Lines that meet a variety) {lean="none: Mathlib has no Grassmannian as a variety and no theorem on the dimension of fibres, so the variety of lines that meet X has no statement there"}
 Let $X \subsetneq \mathbb{P}^{n - 1}$ be an irreducible projective variety of dimension $m$, with $n \ge 3$. The set of the lines that meet $X$ is a closed irreducible subset of $\mathrm{Gr}(2, n)$ of dimension $m + n - 2$.
 :::
 
@@ -58,6 +58,9 @@ A point on a line in a plane is a *flag* in $\mathbb{P}^3$. In A2 a flag has a s
 Let $0 < r_1 < r_2 < \dots < r_m < n$. The **flag variety** $\mathrm{Fl}(r_1, \dots, r_m; n)$ is the set of the chains
 $$ W_1 \subset W_2 \subset \dots \subset W_m \subset k^n , \qquad \dim W_i = r_i , $$
 as a subset of $\mathrm{Gr}(r_1, n) \times \dots \times \mathrm{Gr}(r_m, n)$.
+:::
+
+::: lean def:grsm-flag
 :::
 
 This set is closed, so it is a projective variety. To see it, let $\omega$ be the wedge of a basis of $W_2$. The condition $W_1 \subset W_2$ says that $w \wedge \omega = 0$ for the basis vectors $w$ of $W_1$. On a chart $G_I$ of $\mathrm{Gr}(r_1, n)$ these vectors are the rows of the matrix $X$ of @prop:grsm-charts. So the condition is given by polynomials in the coordinates of the chart and in $\omega$, linear in $\omega$. By @prop:mrat-product this is a closed set over each chart. The charts are an open cover, so the condition is closed. The conditions for the other steps are the same.

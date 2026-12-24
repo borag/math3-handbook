@@ -1,7 +1,7 @@
 ---
 title: "Tìm một hình dạng đã biết trong nhiễu"
 source: content/C6-signal-processing/01-lti-systems/07-ltis-matched.md
-source_hash: "e1baa0a3"
+source_hash: "15fb7a5d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một máy radar phát một tín hiệu ngắn rồi chờ sóng dội của n�
 Cho $x, y \in \ell^2$. **Tương quan chéo** của $x$ và $y$ là tín hiệu
 $$ r_{xy}[k] = \sum_{n \in \mathbb{Z}} x[n+k]\, \overline{y[n]} . $$ {#eq:ltis-correlation}
 **Tự tương quan** của $x$ là $r_x = r_{xx}$.
+:::
+
+::: lean def:ltis-correlation
 :::
 
 Tổng hội tụ tuyệt đối theo bất đẳng thức Cauchy-Schwarz, và $\lvert r_{xy}[k] \rvert \le \lVert x \rVert_2 \lVert y \rVert_2$. Viết theo tích trong, $r_{xy}[k] = \langle S^k y, x \rangle$: dời $y$ đi $k$ bước rồi so sánh nó với $x$.
@@ -30,6 +33,9 @@ Cho $x \in \ell^2$.
 (c) $\lvert r_x[k] \rvert \le r_x[0]$. Nếu $x \ne 0$ thì bất đẳng thức là ngặt với mọi $k \ne 0$.
 :::
 
+::: lean prop:ltis-autocorrelation
+:::
+
 @exr:ltis-autocorrelation yêu cầu chứng minh. Mệnh đề tương ứng trên đường thẳng là @prop:plch-autocorrelation. Theo (c), một tín hiệu khớp với chính nó nhất khi dời đi $0$ bước. Khớp hơn bao nhiêu thì tùy vào tín hiệu.
 
 ## Nhiễu trắng
@@ -37,6 +43,9 @@ Cho $x \in \ell^2$.
 ::: definition def:ltis-white-noise (Nhiễu trắng)
 **Nhiễu trắng** với phương sai $\sigma^2 > 0$ là một họ biến ngẫu nhiên $(w[n])_{n \in \mathbb{Z}}$, thực hoặc phức, với $\mathbb{E}\, \lvert w[n] \rvert^2 = \sigma^2$, $\mathbb{E}\, w[n] = 0$, và
 $$ \mathbb{E}\big[ w[n]\, \overline{w[k]} \big] = 0 \quad \text{với } n \ne k . $$ {#eq:ltis-white}
+:::
+
+::: lean def:ltis-white-noise
 :::
 
 Với các biến thực, @eq:ltis-white nói rằng $w[n]$ và $w[k]$ [[uncorrelated|không tương quan]] (@def:covariance). Các biến độc lập có trung bình $0$ và cùng phương sai là một ví dụ.
@@ -49,7 +58,7 @@ Với $h \in \ell^2$, các tổng riêng lấy theo $\lvert k \rvert \le K$ là 
 
 Cho bản ghi là $s + w$, một tín hiệu đã biết cộng nhiễu trắng. Trong đầu ra $h * s + h * w$ ta muốn phần tín hiệu tại thời điểm $0$ lớn so với nhiễu.
 
-::: theorem thm:ltis-matched-filter (Bộ lọc phối hợp)
+::: theorem thm:ltis-matched-filter (Bộ lọc phối hợp) {lean="none: Mathlib has no white noise as a family of random variables with the expectation of a convolution, so the bound and its case of equality have no statement there"}
 Cho $s \in \ell^2$ với $s \ne 0$, và cho $w$ là nhiễu trắng với phương sai $\sigma^2$. Với mọi $h \in \ell^2$ mà $h \ne 0$,
 $$ \frac{\lvert (h * s)[0] \rvert^2}{\mathbb{E}\, \lvert (h * w)[0] \rvert^2} \le \frac{\lVert s \rVert_2^2}{\sigma^2} . $$ {#eq:ltis-matched-bound}
 Đẳng thức xảy ra khi và chỉ khi $h[n] = c\, \overline{s[-n]}$ với mọi $n$, với một hằng số $c \ne 0$.

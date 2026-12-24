@@ -1,7 +1,7 @@
 ---
 title: "Phân tích độ dài thành thừa số"
 source: content/C6-signal-processing/03-discrete-fourier-transform/03-fftp-factoring.md
-source_hash: "e57abb65"
+source_hash: "b2108cf9"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Vậy một biến đổi độ dài $N$ gồm $N_1$ biến đổi độ dài $N
 Tích của hai chỉ số là
 $$ nk = (n_1 + N_1 n_2)(k_2 + N_2 k_1) = n_1 k_2 + N_2 n_1 k_1 + N_1 n_2 k_2 + N n_2 k_1 . $$
 Chia cho $N$. Số hạng cuối trở thành một số nguyên và đóng góp thừa số 1. Ba số hạng kia cho $\frac{n_1 k_2}{N}$, $\frac{n_1 k_1}{N_1}$ và $\frac{n_2 k_2}{N_2}$. Thế vào @eq:fftp-dft và lấy tổng theo $n_2$ trước. Với mỗi $n_1$, tổng bên trong là một biến đổi độ dài $N_2$ theo $k_2$. Với mỗi $k_2$, tổng bên ngoài là một biến đổi độ dài $N_1$ theo $k_1$.
+:::
+
+::: lean thm:fftp-cooley-tukey
 :::
 
 Các thừa số $e^{-2\pi i n_1 k_2/N}$ là các [hệ số xoay]{.idx}. Định lý không đòi hỏi $N_1$ và $N_2$ không có ước chung, nên nó tách được $1024$ và $9$ cũng như $12$. Nếu bạn quên các hệ số xoay, bạn được hai nhóm biến đổi không liên quan gì với nhau: kết quả sai với mọi $N_1, N_2 \ge 2$. @thm:fagr-fft là trường hợp $N_1 = 2$. @fig:fftp-factoring cho thấy hai thứ tự với $N = 12$.
@@ -92,7 +95,7 @@ Cũng theo phép đệ quy đó, số phép cộng là $N \sum_i (p_i - 1)$. V�
 
 Một bản ghi thực chứa số số thực bằng nửa một bản ghi phức, và lượng tính toán cũng có thể giảm một nửa.
 
-::: proposition prop:fftp-real (Tín hiệu thực)
+::: proposition prop:fftp-real (Tín hiệu thực) {lean="none: the two half-length transforms for a real signal need the discrete Fourier transform on Fin N with a split into even and odd indices, which Mathlib does not have in this form"}
 Cho $N$ chẵn và $x$ thực. Đặt $z[n] = x[2n] + i\, x[2n+1]$ với $0 \le n < \frac N2$, có biến đổi $Z$ độ dài $\frac N2$, và $Z[\frac N2] = Z[0]$. Với $0 \le k < \frac N2$, cho
 $$ E[k] = \tfrac12 \big( Z[k] + \overline{Z[\tfrac N2 - k]} \big) , \qquad O[k] = \tfrac{1}{2i} \big( Z[k] - \overline{Z[\tfrac N2 - k]} \big) . $$
 Khi đó $X[k] = E[k] + e^{-2\pi i k/N}\, O[k]$ và $X[k + \frac N2] = E[k] - e^{-2\pi i k/N}\, O[k]$.

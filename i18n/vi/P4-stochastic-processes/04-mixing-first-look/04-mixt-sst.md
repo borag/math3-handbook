@@ -1,7 +1,7 @@
 ---
 title: Thời điểm đạt phân phối dừng mạnh
 source: content/P4-stochastic-processes/04-mixing-first-look/04-mixt-sst.md
-source_hash: "4dc8f9f5"
+source_hash: "5a58cf0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,11 +17,17 @@ Cho $(X_t)$ là một xích đối với $(\mathcal{F}_t)$ xuất phát từ $x$
 $$ \mathbb{P}_x(\tau = t, \, X_t = y) = \mathbb{P}_x(\tau = t) \, \pi(y) \qquad \text{với mọi } t \ge 0 \text{ và } y \in S . $$ {#eq:mixt-sst}
 :::
 
+::: lean def:mixt-sst
+:::
+
 Điều kiện này nói hai điều: trạng thái $X_\tau$ có phân phối $\pi$, và nó độc lập với $\tau$. Cả hai đều cần thiết. Cận nhận được có dạng mạnh hơn so với cận cho ghép cặp, với một khoảng cách mới.
 
 ::: definition def:mixt-separation (Khoảng cách tách)
 **Khoảng cách tách** của xích tại thời điểm $t$ là
 $$ s(t) = \max_{x, y \in S} \Big( 1 - \frac{P^t(x, y)}{\pi(y)} \Big) . $$
+:::
+
+::: lean def:mixt-separation
 :::
 
 Vậy $s(t) \le \varepsilon$ có nghĩa là $P^t(x, y) \ge (1 - \varepsilon) \pi(y)$ với mọi $x$ và $y$. Không trạng thái nào nhận ít hơn nhiều so với phần của nó. Khoảng cách tách là một thước đo khắt khe hơn biến phân toàn phần: nếu một trạng thái không thể tới được trong $t$ bước thì $s(t) = 1$, dù $d(t)$ có thể nhỏ.
@@ -43,6 +49,9 @@ $$ d_{TV}(P^t(x, \cdot), \pi) = \sum_y \pi(y) \Big( 1 - \frac{P^t(x, y)}{\pi(y)}
 vì $s(t) \ge 0$: các số $P^t(x, y)$ và $\pi(y)$ có cùng tổng theo $y$, nên có một tỉ số không vượt quá 1.
 :::
 
+::: lean thm:mixt-sst-bound
+:::
+
 ::: example ex:mixt-cube-sst (Lại là siêu lập phương)
 Cho $\tau$ là thời điểm mà mọi tọa độ của bước đi lười trên $\{0, 1\}^n$ đều đã được chọn. Khi biết mọi lựa chọn tọa độ, $\tau$ được xác định, và các bit cuối cùng đặt vào $n$ vị trí là độc lập và cân đối. Vậy khi biết $\tau$, trạng thái tại $\tau$ có phân phối đều. Đây chính là @eq:mixt-sst, và @thm:mixt-sst-bound cho $s(t) \le n(1 - \frac1n)^t$. Cận của @prop:mixt-hypercube cũng đúng cho khoảng cách tách.
 :::
@@ -55,7 +64,7 @@ Trên chu trình, cho $U$ là một trạng thái có phân phối đều, đư�
 
 Lấy lá bài trên cùng của một bộ $n$ lá và đặt nó trở lại vào một trong $n$ vị trí, chọn đều, kể cả vị trí trên cùng. Phép xáo từ trên xuống ngẫu nhiên này là một xích trên $n!$ thứ tự. Mỗi thứ tự đều tới được, và mỗi thứ tự đứng yên với xác suất $\frac1n$, nên xích tối giản và không tuần hoàn. Ma trận cũng có tổng mỗi cột bằng 1: một thứ tự có thể đến từ đúng $n$ thứ tự, mỗi thứ tự ứng với một vị trí của lá bài được di chuyển cuối cùng. Vậy phân phối đều là dừng.
 
-::: proposition prop:mixt-top-to-random (Phép xáo từ trên xuống ngẫu nhiên)
+::: proposition prop:mixt-top-to-random (Phép xáo từ trên xuống ngẫu nhiên) {lean="none: chứng minh cần cận thời gian trộn theo một thời điểm đạt phân phối dừng mạnh, mà Lean chưa có"}
 Cho $B$ là lá bài ban đầu nằm dưới đáy, và cho $\tau$ là thời điểm một bước sau lần đầu tiên $B$ nằm trên cùng. Khi đó $\tau$ là một thời điểm đạt phân phối dừng mạnh, có phân phối của thời gian người sưu tầm phiếu với $n$ loại. Do đó
 $$ d(t) \le s(t) \le n \Big( 1 - \frac1n \Big)^t \le n e^{-t/n} \qquad \text{và} \qquad t_{\mathrm{mix}}(\varepsilon) \le \Big\lceil n \log n + n \log \frac1\varepsilon \Big\rceil . $$
 Với $n \ge 4$ ta còn có $t_{\mathrm{mix}}(\frac14) > n \log n - 2.4 \, n$.

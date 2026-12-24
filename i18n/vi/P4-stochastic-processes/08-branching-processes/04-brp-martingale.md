@@ -1,14 +1,14 @@
 ---
 title: Giới hạn martingale
 source: content/P4-stochastic-processes/08-branching-processes/04-brp-martingale.md
-source_hash: "71d7229a"
+source_hash: "d8bd5a9a"
 translator: agent
 reviewed_by: ""
 ---
 
-Một dòng trên tới hạn sống sót thì tiến ra vô cùng. Kích thước của nó tại thời điểm $n$ có cỡ $m^n$ không? Cho $1 < m < \infty$. Theo P3, @prop:mconv-branching, các tỉ số $W_n = Z_n / m^n$ là một martingale không âm, nên chúng hội tụ hầu chắc chắn tới một giới hạn $W$ với $\mathbb{E}[W] \le 1$. Nếu giới hạn dương thì kích thước là $Z_n \approx W m^n$. Còn lại một thừa số ngẫu nhiên từ các thế hệ đầu, và mọi sự tăng trưởng về sau đều đều đặn.
+Một dòng trên tới hạn sống sót thì tiến ra vô cùng. Kích thước của nó tại thời điểm $n$ có cỡ $m^n$ không? Cho $1 < m < \infty$. Theo @prop:mconv-branching, các tỉ số $W_n = Z_n / m^n$ là một martingale không âm, nên chúng hội tụ hầu chắc chắn tới một giới hạn $W$ với $\mathbb{E}[W] \le 1$. Nếu giới hạn dương thì kích thước là $Z_n \approx W m^n$. Còn lại một thừa số ngẫu nhiên từ các thế hệ đầu, và mọi sự tăng trưởng về sau đều đều đặn.
 
-@fig:brp-martingale cho thấy điều này với phân phối Lotka. Nếu $\sigma^2 < \infty$ thì $\mathbb{E}[W] = 1$ và $\operatorname{Var}(W) = \sigma^2/(m(m - 1))$ (P3, @exr:mconv-branching-l2). Với phân phối Lotka, phương sai là $15.3$. Một dòng sống sót với xác suất $0.1203$, nên khi biết dòng sống sót, trung bình của $W$ là $1/0.1203 = 8.31$. Tính trung bình, một dòng họ sống sót lớn hơn $m^n$ tám lần.
+@fig:brp-martingale cho thấy điều này với phân phối Lotka. Nếu $\sigma^2 < \infty$ thì $\mathbb{E}[W] = 1$ và $\operatorname{Var}(W) = \sigma^2/(m(m - 1))$ (@exr:mconv-branching-l2). Với phân phối Lotka, phương sai là $15.3$. Một dòng sống sót với xác suất $0.1203$, nên khi biết dòng sống sót, trung bình của $W$ là $1/0.1203 = 8.31$. Tính trung bình, một dòng họ sống sót lớn hơn $m^n$ tám lần.
 
 ::: figure fig:brp-martingale {fig=p4-brp-martingale width=1.0}
 Các tỉ số $W_n = Z_n / m^n$ với 60 dòng mô phỏng theo phân phối Lotka. Các dòng còn sống sau 60 thế hệ được tô màu, các dòng khác màu xám. Lúc đầu các quỹ đạo có màu dao động mạnh. Sau thế hệ 40, mỗi quỹ đạo gần như nằm ngang, ở độ cao riêng của nó.
@@ -28,7 +28,7 @@ Phân số cuối thuộc về phân phối mũ với trung bình $\frac1a$. Cá
 
 Nhưng với các phân phối khác, giới hạn có thể bằng $0$ trên biến cố sống sót. Khi đó $m^n$ là thước đo sai cho kích thước. Định lý của mục này nói chính xác khi nào điều đó xảy ra. Điều kiện của nó mạnh hơn một chút so với trung bình hữu hạn.
 
-::: theorem thm:brp-kesten-stigum (Định lý Kesten-Stigum)
+::: theorem thm:brp-kesten-stigum (Định lý Kesten-Stigum) {lean="none: định lý Kesten-Stigum không có trong Mathlib và cần phương pháp xương sống"}
 Cho $1 < m < \infty$, và cho $\log^+ x = \max(\log x, 0)$ với $\log^+ 0 = 0$.
 
 1. Nếu $\mathbb{E}[\xi \log^+ \xi] < \infty$ thì $\mathbb{E}[W] = 1$, và hầu chắc chắn $W > 0$ nếu dòng sống sót.
@@ -40,6 +40,9 @@ Kesten và Stigum công bố **định lý Kesten-Stigum** vào năm 1966 [@kest
 ::: definition def:brp-size-biased (Phân phối thiên lệch theo kích thước)
 Cho $0 < m < \infty$. Ta gọi phân phối sau là **phân phối thiên lệch theo kích thước** của phân phối số con $(p_k)$:
 $$ \hat p_k = \frac{k p_k}{m} , \qquad k = 1, 2, \ldots $$
+:::
+
+::: lean def:brp-size-biased
 :::
 
 Với phân phối Lotka, $\hat p_1 = 0.184$ và $\hat p_2 = 0.222$. Trung bình của phân phối thiên lệch theo kích thước là $\mathbb{E}[\xi^2]/m = 3.37$. Vậy nếu bạn chọn ngẫu nhiên một người con trai trong tất cả các con trai, thì cha của anh ta có trung bình $3.37$ con trai, chứ không phải $1.15$.
@@ -58,7 +61,7 @@ Vì $\hat p_0 = 0$ nên xương sống không bao giờ kết thúc. Gọi $\mat
 Một cây có xương sống, đến thế hệ 4. Xương sống $v_0, v_1, \ldots, v_4$ được tô màu. Các cá thể $v_0, \ldots, v_3$ có số con theo $\hat p$, và các cây con màu xám treo trên xương sống là các cây phân nhánh thông thường.
 :::
 
-::: lemma lem:brp-spine (Phép đổi phân phối)
+::: lemma lem:brp-spine (Phép đổi phân phối) {lean="none: chứng minh cần cây Galton-Watson và một phép đổi độ đo trên cây đó, mà Mathlib không có"}
 Với mỗi $n$, $\mathbb{Q}(A) = \mathbb{E}[W_n ; A]$ với $A \in \mathcal{F}_n$. Hơn nữa
 $$ \mathbb{E}[W] = \mathbb{Q}\big( \liminf_n W_n < \infty \big) . $$
 :::
@@ -70,7 +73,7 @@ vì $\hat p_k / k = p_k / m$. Có $Z_n(t)$ cách chọn $v_n$, nên $\mathbb{Q}(
 
 *Sự hội tụ dưới $\mathbb{Q}$.* Theo phần thứ nhất, $W_n > 0$ hầu chắc chắn dưới $\mathbb{Q}$. Với $A \in \mathcal{F}_n$,
 $$ \mathbb{E}_{\mathbb{Q}}[1/W_{n+1} ; A] = \mathbb{P}(A \cap \{Z_{n+1} > 0\}) \le \mathbb{P}(A \cap \{Z_n > 0\}) = \mathbb{E}_{\mathbb{Q}}[1/W_n ; A] . $$
-Vậy $1/W_n$ là một martingale trên không âm dưới $\mathbb{Q}$, và nó hội tụ (P3, @prop:mconv-supermartingale). Do đó $W_n$ hội tụ trong $(0, \infty]$, và $\liminf_n W_n < \infty$ cũng là $\sup_n W_n < \infty$, sai khác một tập có độ đo không của $\mathbb{Q}$.
+Vậy $1/W_n$ là một martingale trên không âm dưới $\mathbb{Q}$, và nó hội tụ (@prop:mconv-supermartingale). Do đó $W_n$ hội tụ trong $(0, \infty]$, và $\liminf_n W_n < \infty$ cũng là $\sup_n W_n < \infty$, sai khác một tập có độ đo không của $\mathbb{Q}$.
 
 *Trung bình.* Cho $K > 0$ và $B_n = \{W_j \le K \text{ với } j \le n\} \in \mathcal{F}_n$. Khi đó $\mathbb{E}[W_n ; B_n] = \mathbb{Q}(B_n)$. Các biến $W_n \mathbf{1}_{B_n}$ bị chặn bởi $K$. Dưới $\mathbb{P}$ chúng hội tụ tới $W \mathbf{1}_{B}$ với $B = \{\sup_j W_j \le K\}$. Vậy $\mathbb{E}[W ; \sup_j W_j \le K] = \mathbb{Q}(\sup_j W_j \le K)$. Cho $K \to \infty$. Dưới $\mathbb{P}$ cận trên đúng hữu hạn hầu chắc chắn, và vế trái tiến tới $\mathbb{E}[W]$.
 :::
@@ -82,7 +85,7 @@ Vậy câu hỏi “$W = 0$ dưới $\mathbb{P}$ không?” trở thành câu h�
 ::: proof (Chứng minh @thm:brp-kesten-stigum)
 Gọi $X_j$ là số con của $v_{j-1}$. Dưới $\mathbb{Q}$, các $X_1, X_2, \ldots$ độc lập cùng phân phối với phân phối $\hat p$, và
 $$ \mathbb{E}_{\mathbb{Q}}[\log X_1] = \sum_{k \ge 1} \frac{k p_k}{m} \log k = \frac1m \, \mathbb{E}[\xi \log^+ \xi] . $$
-Với $c > 0$, công thức đuôi (P1, @prop:tail-formula), áp dụng cho phần nguyên của $(\log X_1)/c$, cho thấy $\sum_n \mathbb{Q}(\log X_n > cn)$ hữu hạn nếu trung bình này hữu hạn, và vô hạn nếu không. Theo hai bổ đề của Borel và Cantelli, khi đó hầu chắc chắn $\log X_n > cn$ chỉ xảy ra với hữu hạn $n$, hoặc với vô số giá trị, tương ứng.
+Với $c > 0$, công thức đuôi (@prop:tail-formula), áp dụng cho phần nguyên của $(\log X_1)/c$, cho thấy $\sum_n \mathbb{Q}(\log X_n > cn)$ hữu hạn nếu trung bình này hữu hạn, và vô hạn nếu không. Theo hai bổ đề của Borel và Cantelli, khi đó hầu chắc chắn $\log X_n > cn$ chỉ xảy ra với hữu hạn $n$, hoặc với vô số giá trị, tương ứng.
 
 *Phần 2.* Trung bình vô hạn. Thế hệ $n$ chứa mọi con của $v_{n-1}$, nên $W_n \ge X_n / m^n$. Với mỗi $c$ có vô hạn $n$ với $X_n > e^{cn}$, và với $c > \log m$ điều này cho $\sup_n W_n = \infty$ hầu chắc chắn dưới $\mathbb{Q}$. Bổ đề cho $\mathbb{E}[W] = 0$.
 
@@ -90,7 +93,7 @@ Với $c > 0$, công thức đuôi (P1, @prop:tail-formula), áp dụng cho ph�
 $$ \mathbb{E}_{\mathbb{Q}}[W_n \mid X_1, X_2, \ldots] = m^{-n} + \sum_{j=1}^{n} (X_j - 1) \, m^{-j} \le B = 1 + \sum_{j=1}^{\infty} X_j \, m^{-j} . $$
 Lấy $0 < c < \log m$. Hầu chắc chắn $X_j \le e^{cj}$ với mọi $j$ đủ lớn, nên $B < \infty$. Với $b > 0$, bổ đề Fatou cho $\mathbb{E}_{\mathbb{Q}}[\liminf_n W_n ; B \le b] \le b$. Vậy $\liminf_n W_n < \infty$ hầu chắc chắn trên $\{B \le b\}$ với mỗi $b$, và do đó hầu chắc chắn. Bổ đề cho $\mathbb{E}[W] = 1$.
 
-*Dương trên biến cố sống sót.* Đặt $r = \mathbb{P}(W = 0)$. Theo @eq:brp-property với $j = 1$, khi biết $Z_1 = k$, giới hạn $W$ bằng $\frac1m$ nhân với tổng của $k$ bản sao độc lập của $W$. Nó bằng $0$ đúng khi mọi bản sao bằng $0$, nên $r = \sum_k p_k r^k = f(r)$. Vì $m > 1$ nên có một $p_k$ với $k \ge 2$ là dương, $f$ lồi chặt, và $f(s) = s$ có nhiều nhất hai nghiệm $q$ và $1$ trong $[0, 1]$. Trong phần 1, $\mathbb{E}[W] = 1$ loại trừ $r = 1$. Vậy $r = q$. Sự tuyệt chủng kéo theo $W = 0$ và có cùng xác suất $q$, nên hai biến cố bằng nhau sai khác một tập có độ đo không.
+*Dương trên biến cố sống sót.* Đặt $r = \mathbb{P}(W = 0)$. Theo @eq:brp-property với $j = 1$, khi biết $Z_1 = k$, giới hạn $W$ bằng $\frac1m$ nhân với tổng của $k$ bản sao độc lập của $W$. Nó bằng $0$ đúng khi mọi bản sao bằng $0$, nên $r = \sum_k p_k r^k = f(r)$. Vì $m > 1$ nên có một $p_k$ với $k \ge 2$ là dương, $f$ lồi ngặt, và $f(s) = s$ có nhiều nhất hai nghiệm $q$ và $1$ trong $[0, 1]$. Trong phần 1, $\mathbb{E}[W] = 1$ loại trừ $r = 1$. Vậy $r = q$. Sự tuyệt chủng kéo theo $W = 0$ và có cùng xác suất $q$, nên hai biến cố bằng nhau sai khác một tập có độ đo không.
 :::
 
 ::: example ex:brp-log-heavy (Trung bình hữu hạn là chưa đủ)

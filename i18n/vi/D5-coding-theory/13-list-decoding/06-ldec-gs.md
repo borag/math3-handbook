@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán Guruswami-Sudan"
 source: content/D5-coding-theory/13-list-decoding/06-ldec-gs.md
-source_hash: "2213ff14"
+source_hash: "e4ec693c"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bây giờ ta đặt một không điểm bội $r$ tại mỗi điểm nhận �
 2. $D \leftarrow 0$; khi $N_k(D) \le n r(r + 1)/2$: $D \leftarrow D + 1$
 3. $t \leftarrow \lfloor D/r \rfloor + 1$, số nguyên nhỏ nhất với $rt > D$
 4. đầu ra: $D$, $t$ và bán kính $n - t$
+:::
+
+::: lean alg:ldec-parameters
 :::
 
 Bán kính không bao giờ âm. Với $D' = rn - 1$, ta có $\ell \ge r$ trong @eq:ldec-count, và các số hạng $j \le r$ cho ít nhất
@@ -28,7 +31,7 @@ Vậy $D \le rn - 1$ và $t \le n$.
 
 Theo @prop:ldec-hasse-conditions, có $nr(r + 1)/2$ phương trình, và số ẩn nhiều hơn số đó. Vậy có một nghiệm $Q \ne 0$ theo @thm:rank-nullity-maps.
 
-::: definition def:ldec-gs (Thuật toán Guruswami-Sudan)
+::: definition def:ldec-gs (Thuật toán Guruswami-Sudan) {lean="none: định nghĩa dùng đạo hàm Hasse của đa thức hai biến, mà Mathlib không có"}
 Cho $2 \le k \le n$ và $r \ge 1$. **Thuật toán Guruswami-Sudan** với bội $r$ cho $\operatorname{RS}_q[n, k]$ là @alg:ldec-gs.
 :::
 
@@ -53,7 +56,10 @@ Viết $a = k - 1$. Số nguyên $t^2 - na$ ít nhất bằng 1, nên $1 \le r \
 $$ N_k(D) > \frac{(rt)^2}{2a} \ge \frac{r \cdot na(r + 1)}{2a} = \frac{nr(r + 1)}{2} . $$
 :::
 
-::: theorem thm:ldec-guruswami-sudan (Guruswami và Sudan)
+::: lean prop:ldec-parameters
+:::
+
+::: theorem thm:ldec-guruswami-sudan (Guruswami và Sudan) {lean="none: dựa trên prop:ldec-hasse-conditions"}
 Cho $2 \le k \le n \le q$.
 
 1. Với mọi $r \ge 1$ và $y \in \mathbb{F}_q^n$, thuật toán Guruswami-Sudan trả về đúng các đa thức $f$ bậc nhỏ hơn $k$ mà $f(\alpha_i) \ne y_i$ với nhiều nhất $n - t$ chỉ số $i$. Có nhiều nhất $\deg_y Q \le D/(k - 1)$ đa thức như vậy.
@@ -72,7 +78,7 @@ Cho $2 \le k \le n \le q$.
 Định lý này là cột mốc của cuốn sách. Bán kính ở đây chính là bán kính trong @prop:ldec-rs-johnson, nơi ta chỉ đếm các từ mã. Thuật toán thì tìm ra chúng. Nếu chỉ cần các từ có nhiều nhất $e$ lỗi, hãy dùng $n - e$ thay cho $t$ ở bước 5. Chia cho $n$, bán kính lớn hơn $1 - \sqrt{R}$ một chút, với tốc độ $R = k/n$. Số này lớn hơn $(1 - R)/2$ với mọi $R < 1$, vì hiệu của chúng là $(1 - \sqrt{R})^2/2$. Trong @fig:ldec-gs-radius, ta thấy bán kính tăng theo $r$ như thế nào.
 
 ::: figure fig:ldec-gs-radius {fig=d5-ldec-gs-radius width=0.8}
-Bán kính cho $\operatorname{RS}_{256}[255, 32]$ theo bội $r$, trên thang logarit. Giải mã duy nhất sửa được 111 lỗi. Bán kính là 144 với $r = 1$, là 165 với $r = 27$ và là 166 với $r = 322$. Đường phía trên là $255 - \sqrt{7905} \approx 166.09$.
+Bán kính cho $\operatorname{RS}_{256}[255, 32]$ theo bội $r$, trên thang lôgarit. Giải mã duy nhất sửa được 111 lỗi. Bán kính là 144 với $r = 1$, là 165 với $r = 27$ và là 166 với $r = 322$. Đường phía trên là $255 - \sqrt{7905} \approx 166.09$.
 :::
 
 ::: example ex:ldec-gs-eleven (Mười một lỗi trong mười sáu chữ cái)

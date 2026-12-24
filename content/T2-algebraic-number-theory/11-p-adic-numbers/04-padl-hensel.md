@@ -14,6 +14,9 @@ $$ a_0 = a , \qquad a_{n + 1} = a_n - \frac{f(a_n)}{f'(a_n)} $$ {#eq:padl-newton
 is defined, and $\lvert \xi - a_n \rvert_p \leq \lvert f'(a) \rvert_p\, t^{2^n}$ for all $n$.
 :::
 
+::: lean thm:padl-hensel
+:::
+
 This is **Hensel's lemma for p-adic integers**. The most common case is $\lvert f'(a) \rvert_p = 1$. Then the hypothesis says that $a$ is a root modulo $p$ and $f'(a) \not\equiv 0 \pmod p$ (N3, @exr:cmpl-hensel-lemma).
 
 ::: proof
@@ -38,7 +41,7 @@ For $f(x) = x^2 - 2$ and $a = 3$ in $\mathbb{Z}_7$ we have $d = 1$ and $t = \fra
 The base $7$ digits of the first Newton approximations to $\sqrt2 \in \mathbb{Z}_7$, with the lowest digit on the left. The filled cells are the digits before the first error. Their number is $1$, $2$, $4$, $8$.
 :::
 
-::: algorithm alg:padl-newton (A root in $\mathbb{Z}_p$ by Newton's method)
+::: algorithm alg:padl-newton (A root in $\mathbb{Z}_p$ by Newton's method) {lean="none: the specification of the iteration of Newton is its quadratic convergence modulo powers of p, and the Hensel lemma of Mathlib gives only the root"}
 Input: a polynomial $f(x)$ with integer coefficients, an integer $a$ with @eq:padl-hensel, and $n$. Output: the root $\xi$ of @thm:padl-hensel modulo $p^n$.
 
 ```go file=examples/T2/padic/padic.go region=newton
@@ -69,7 +72,7 @@ The program must divide by $f'(a_k)$, which can be divisible by $p^c$ with $c = 
 
 ## Squares
 
-::: proposition prop:padl-squares (Squares in $\mathbb{Q}_p$)
+::: proposition prop:padl-squares (Squares in $\mathbb{Q}_p$) {lean="none: the square classes of the p-adic numbers need the lemma of Hensel with case work at 2, a long proof that Mathlib does not have"}
 Let $x = p^ku$ with $k \in \mathbb{Z}$ and a unit $u \in \mathbb{Z}_p$.
 
 1. For odd $p$, $x$ is a square in $\mathbb{Q}_p$ exactly when $k$ is even and $u$ is a square modulo $p$.
@@ -92,7 +95,7 @@ A solution modulo $p$ is not enough when the derivative vanishes. The congruence
 
 ## Roots of unity
 
-::: proposition prop:padl-roots-of-unity (The $(p - 1)$-th roots of unity)
+::: proposition prop:padl-roots-of-unity (The $(p - 1)$-th roots of unity) {lean="none: Mathlib has no Teichmüller lift into the p-adic integers, and the count of the roots of unity of order p minus 1 through the lemma of Hensel is long"}
 The equation $x^{p - 1} = 1$ has exactly $p - 1$ solutions in $\mathbb{Q}_p$. They are units, and there is exactly one in each nonzero class modulo $p$.
 :::
 

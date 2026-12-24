@@ -14,6 +14,9 @@ So every $[n, k, d]_q$ code with $k \ge 1$ has $k + d \le n + 1$. This is the **
 Let $C$ be a code of length $n$ in which any two words have distance at least $d$. Delete the last $d - 1$ coordinates of every codeword (@fig:cbd-singleton). If two different codewords became equal, they would differ only in the $d - 1$ deleted coordinates, and their distance would be less than $d$. So the shortened words are distinct words of length $n - d + 1$, and there are at most $q^{n - d + 1}$ of them. A linear code has $q^k$ words, so $k \le n - d + 1$.
 :::
 
+::: lean thm:cbd-singleton
+:::
+
 ::: figure fig:cbd-singleton {fig=d5-cbd-singleton width=1}
 The nine words of the tetracode, a $[4, 2, 3]_3$ code, as columns. After we delete $d - 1 = 2$ coordinates, the words are still distinct. Here every pair over $\mathbb{F}_3$ appears once, so the code meets the bound.
 :::
@@ -26,9 +29,12 @@ The Hamming code of A1 has $k + d = 4 + 3 = 7$, and the bound allows 8. For bina
 An $(n, M, d)_q$ code with $M = q^{n - d + 1}$ is a **maximum distance separable code**, or MDS code. A linear $[n, k, d]_q$ code with $k \ge 1$ is MDS exactly when $d = n - k + 1$.
 :::
 
+::: lean def:cbd-mds
+:::
+
 The whole space $\mathbb{F}_q^n$ with $d = 1$ is MDS. So is the repetition code $[n, 1, n]_q$. For $n \ge 2$ the words with coordinate sum 0 form an MDS code $[n, n - 1, 2]_q$. These three families exist for every $q$, and we call them the trivial MDS codes. The tetracode is another example. In Chapter 7 the Reed-Solomon codes give MDS codes of length up to $q$ for every dimension.
 
-::: proposition prop:cbd-mds-columns (MDS codes and columns)
+::: proposition prop:cbd-mds-columns (MDS codes and columns) {lean="none: the four conditions on columns, information sets and the check matrix need a long chain of equivalences"}
 Let $C$ be an $[n, k]_q$ code with $1 \le k \le n$ and generator matrix $G$. The following are equivalent.
 
 1. $C$ is an MDS code.
@@ -50,7 +56,7 @@ By @thm:lcod-columns, $d$ is the least number of dependent columns of $H$. So $d
 
 So any $k$ symbols of a codeword of an MDS code determine the other $n - k$. If $n - k$ symbols are erased, in any positions, we can compute them again. Storage systems use this property.
 
-::: proposition prop:cbd-mds-dual (The dual of an MDS code)
+::: proposition prop:cbd-mds-dual (The dual of an MDS code) {lean="none: rests on prop:cbd-mds-columns"}
 Let $1 \le k \le n - 1$. An $[n, k]_q$ code $C$ is MDS if and only if $C^{\perp}$ is MDS.
 :::
 
@@ -60,7 +66,7 @@ The dual is an $[n, n - k]_q$ code, and $1 \le n - k \le n - 1$. A check matrix 
 
 The condition on $k$ is needed, because for $k = n$ the dual is $\{0\}$, which has no minimum distance.
 
-::: proposition prop:cbd-binary-mds (Binary MDS codes)
+::: proposition prop:cbd-binary-mds (Binary MDS codes) {lean="none: rests on thm:lcod-systematic"}
 Let $n \ge 1$. The binary linear MDS codes of length $n$ are the repetition code $[n, 1, n]$, the whole space $[n, n, 1]$ and, for $n \ge 2$, the even weight code $[n, n - 1, 2]$.
 :::
 
@@ -76,7 +82,7 @@ For $n = 2$ the repetition code and the even weight code are the same code $\{00
 
 For a fixed $q$ and $k$ the length of an MDS code is limited. The MDS conjecture goes back to a question of B. Segre in 1955. It says that a linear MDS code over $\mathbb{F}_q$ with $2 \le k \le q$ has length at most $q + 1$, except when $q$ is even and $k = 3$ or $k = q - 1$. In the exceptional cases the length is at most $q + 2$. For $k = 1$ there is no limit, because of the repetition codes. A large part of the conjecture is a theorem of S. Ball.
 
-::: proposition prop:cbd-ball-mds (Ball's theorem, stated)
+::: proposition prop:cbd-ball-mds (Ball's theorem, stated) {lean="none: the theorem of Ball on MDS codes is not in Mathlib; the proof is long"}
 Let $q = p^h$ with $p$ prime and $h \ge 1$, and let $2 \le k \le p$. Every linear MDS code of dimension $k$ over $\mathbb{F}_q$ has length at most $q + 1$.
 :::
 

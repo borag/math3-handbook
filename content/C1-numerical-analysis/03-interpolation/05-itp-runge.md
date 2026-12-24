@@ -66,7 +66,7 @@ They are the projections onto the axis of $n + 1$ equally spaced points on the u
 The Chebyshev points for $n = 10$. Eleven points divide the upper half circle into arcs of $\pi/10$; their projections (accent) crowd toward $\pm 1$.
 :::
 
-::: proposition prop:itp-weights-chebyshev (Node polynomial and weights of Chebyshev points)
+::: proposition prop:itp-weights-chebyshev (Node polynomial and weights of Chebyshev points) {lean="none: the statement uses the barycentric weights of the Chebyshev points, which this library has not stated yet"}
 For the Chebyshev points of degree $n \ge 1$ and $x = \cos \theta$,
 $$ \ell(x) = -2^{1 - n} \sin \theta \, \sin n \theta , $$
 so $\lvert \ell(x) \rvert \le 2^{1 - n}$ on $[-1, 1]$. The barycentric weights are proportional to $(-1)^{j} \delta_j$, with $\delta_0 = \delta_n = \frac{1}{2}$ and $\delta_j = 1$ otherwise.
@@ -78,7 +78,7 @@ $$ \ell'(x) = 2^{1 - n} \, \frac{\cos \theta \, \sin n \theta + n \sin \theta \c
 At $\theta_j = j \pi/n$ with $0 < j < n$ we have $\sin n \theta_j = 0$ and $\cos n \theta_j = (-1)^{j}$, so $\ell'(x_j) = 2^{1 - n} n (-1)^{j}$. As $\theta \to 0$ the fraction tends to $2n$, and as $\theta \to \pi$ it tends to $2n (-1)^{n}$. Since $w_j = 1/\ell'(x_j)$, all weights are $2^{n - 1}/n$ times $(-1)^{j} \delta_j$.
 :::
 
-The common factor cancels in the second barycentric formula @eq:itp-bary, so the weights $(-1)^{j} \delta_j$ cost nothing to compute and never overflow. The bound $2^{1 - n}$ is the arch height of @fig:itp-node-polynomial. The program makes the points from 1 down to $-1$; `ChebyshevWeights` returns $(-1)^{j} \delta_j$.
+The common factor cancels in the second barycentric formula @eq:itp-bary, so the weights $(-1)^{j} \delta_j$ cost nothing to compute and never overflow. The bound $2^{1 - n}$ is the height of the highest Chebyshev arch in @fig:itp-node-polynomial. The program makes the points from 1 down to $-1$; `ChebyshevWeights` returns $(-1)^{j} \delta_j$.
 
 ```go file=examples/C1/interp/interp.go region=chebyshev-points
 x := make([]float64, n+1)
@@ -90,7 +90,7 @@ return x
 
 The weights also give a proof that $\Lambda_n$ grows only like $\log n$.
 
-::: proposition prop:itp-chebyshev-log (A logarithmic bound)
+::: proposition prop:itp-chebyshev-log (A logarithmic bound) {lean="none: the proof needs a bound of a sum of cotangents by a logarithm, and it is long"}
 For the Chebyshev points of degree $n \ge 1$, $\Lambda_n \le 2 \log n + 2 + 2\pi$.
 :::
 

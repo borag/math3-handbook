@@ -1,7 +1,7 @@
 ---
 title: Định lý Blackwell và định lý đổi mới then chốt
 source: content/P4-stochastic-processes/07-renewal-theory/04-renw-key.md
-source_hash: "2092ae7f"
+source_hash: "a542166d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,9 +12,12 @@ reviewed_by: ""
 Phân phối của $X > 0$ là một *phân phối có dạng lưới* nếu $\mathbb{P}(X \in \{d, 2d, 3d, \ldots\}) = 1$ với một $d > 0$ nào đó. Số $d$ lớn nhất như vậy là *bước* của phân phối. Trong trường hợp ngược lại, phân phối *không có dạng lưới*.
 :::
 
+::: lean def:renw-arithmetic
+:::
+
 Số $d$ lớn nhất tồn tại: nếu $\mathbb{P}(X = x_0) > 0$ thì mỗi số $d$ như vậy là một trong các số $x_0, \frac{x_0}{2}, \frac{x_0}{3}, \ldots$. Chỉ có hữu hạn số trong chúng không nhỏ hơn một số dương cho trước. Một phân phối có hàm mật độ thì không có dạng lưới.
 
-::: theorem thm:renw-blackwell (Định lý đổi mới Blackwell)
+::: theorem thm:renw-blackwell (Định lý đổi mới Blackwell) {lean="none: định lý đổi mới Blackwell không có trong Mathlib và cần một chứng minh ghép cặp dài"}
 1. Cho phân phối của $X$ có dạng lưới với bước $d$. Khi đó $\mathbb{P}(nd \text{ là một thời điểm đổi mới}) \to \dfrac{d}{\mu}$ khi $n \to \infty$ chạy qua các số nguyên.
 2. Cho phân phối của $X$ không có dạng lưới. Khi đó $U(t + h) - U(t) \to \dfrac h\mu$ khi $t \to \infty$, với mỗi $h > 0$.
 
@@ -48,6 +51,9 @@ Với $z : [0, \infty) \to \mathbb{R}$ và $\delta > 0$, gọi $\overline z_k$ v
 $$ \delta \sum_{k=0}^{\infty} (\overline z_k - \underline z_k) \to 0 \quad \text{khi } \delta \to 0 . $$ {#eq:renw-dri}
 :::
 
+::: lean def:renw-dri
+:::
+
 Khi đó tổng trên $\delta \sum_k \overline z_k$ và tổng dưới $\delta \sum_k \underline z_k$ có cùng giới hạn $\int_0^\infty z(s) \, ds$. Tổng và bội của các hàm như vậy là khả tích Riemann trực tiếp. Điều kiện này chặt hơn việc có tích phân hữu hạn. Chẳng hạn, xét hàm nhận giá trị $1$ trên $[n, n + 4^{-n})$ với mỗi số nguyên $n \ge 1$, và $0$ ở những chỗ khác. Hàm này có tích phân $\frac13$, nhưng mọi tổng trên của nó đều vô hạn.
 
 ::: lemma lem:renw-dri-monotone (Các hàm giảm)
@@ -58,9 +64,12 @@ Cho $z \ge 0$ là hàm giảm với $z(0) < \infty$ và $\int_0^\infty z(s) \, d
 Ở đây $\overline z_k = z(k \delta)$ và $\underline z_k \ge z((k + 1) \delta)$. Vì $\delta \, z((k+1) \delta) \le \int_{k \delta}^{(k+1) \delta} z(s) \, ds$ nên tổng $\delta \sum_k \overline z_k$ không vượt quá $\delta z(0) + \int_0^\infty z(s) \, ds < \infty$. Các hiệu tạo thành một tổng thu gọn: $\delta \sum_k (\overline z_k - \underline z_k) \le \delta \sum_k \big( z(k \delta) - z((k+1) \delta) \big) \le \delta z(0) \to 0$.
 :::
 
+::: lean lem:renw-dri-monotone
+:::
+
 ## Định lý đổi mới then chốt
 
-::: theorem thm:renw-key (Định lý đổi mới then chốt)
+::: theorem thm:renw-key (Định lý đổi mới then chốt) {lean="none: chứng minh dựa vào định lý đổi mới Blackwell, mà Lean chưa có"}
 Cho $Z$ là nghiệm @eq:renw-solution của phương trình đổi mới ứng với $z$.
 
 1. Nếu phân phối của $X$ không có dạng lưới và $z$ đo được, khả tích Riemann trực tiếp, thì

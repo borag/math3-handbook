@@ -20,6 +20,9 @@ The map $\varphi$ sends $k$ onto $C$. A point $(a, b) \in C$ with $a \neq 0$ com
 The point $\varphi(t)$ lies on $C$, since $(t^3 - t)^2 = t^2(t^2 - 1)^2$ and $x^3 + x^2 = x^2(x + 1) = (t^2 - 1)^2t^2$ at $x = t^2 - 1$. Let $(a, b) \in C$ with $a \neq 0$, and put $t = b/a$. Dividing $b^2 = a^3 + a^2$ by $a^2$ gives $t^2 = a + 1$. So $a = t^2 - 1$ and $b = ta = t^3 - t$, which is $\varphi(t) = (a, b)$. Conversely, $\varphi(s) = (a, b)$ with $a \neq 0$ gives $s = b/a$. If $a = 0$, then $b^2 = 0$, so $b = 0$, and $\varphi(t) = (0, 0)$ exactly when $t^2 = 1$.
 :::
 
+::: lean prop:avar-node-points
+:::
+
 If the characteristic of $k$ is not $2$, then $1 \neq -1$, and the curve passes through the origin twice. In characteristic $2$ we have $1 = -1$, and $\varphi$ is a bijection. Then the equation reads $(y + x)^2 = x^3$, so the coordinates $x$ and $y + x$ turn $C$ into the cuspidal cubic of @sec:avar-maps. A statement about "the node" needs characteristic different from $2$.
 
 Over $\mathbb{C}$ the value $t = i$ gives the point $(-2, -2i)$, which the real picture does not show.
@@ -28,7 +31,7 @@ Over $\mathbb{C}$ the value $t = i$ gives the point $(-2, -2i)$, which the real 
 
 A polynomial $f \in k[x, y]$ gives a function $C \to k$. Which polynomials give the function $0$? The multiples of $F = y^2 - x^3 - x^2$ do. We show that there are no others, and we find the ring of all these functions.
 
-::: proposition prop:avar-node-ring (The functions on the nodal cubic)
+::: proposition prop:avar-node-ring (The functions on the nodal cubic) {lean="none: the ideal of the nodal cubic and the image ring k[t^2 - 1, t^3 - t] need a computation with polynomial ideals and subrings that Mathlib does not give as a short proof"}
 1. The ideal of all polynomials that vanish on $C$ is $(F)$.
 2. The map $f \mapsto f(t^2 - 1, t^3 - t)$ induces an isomorphism from $k[x, y]/(F)$ to the subring $R = k[t^2 - 1, \, t^3 - t]$ of $k[t]$.
 3. $R$ consists of the polynomials $u(t^2) + t\,w(t^2)$ with $u, w \in k[z]$ and $w(1) = 0$.

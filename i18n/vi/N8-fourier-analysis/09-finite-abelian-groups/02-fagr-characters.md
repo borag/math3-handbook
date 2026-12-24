@@ -1,7 +1,7 @@
 ---
 title: "Các đặc trưng"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/02-fagr-characters.md
-source_hash: "2124f20a"
+source_hash: "beeeb9e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Một đồng cấu là một ánh xạ giữa các nhóm tôn trọng hai phép
 ::: definition def:fagr-character (Đặc trưng)
 Một **đặc trưng của nhóm abel hữu hạn** $G$ là một hàm $\chi : G \to \mathbb{C}$ với $|\chi(x)| = 1$ và
 $$ \chi(x + y) = \chi(x) \chi(y) \quad \text{với mọi } x, y \in G . $$ {#eq:fagr-character}
+:::
+
+::: lean def:fagr-character
 :::
 
 Vậy một [[finite-abelian-character|đặc trưng]] là một đồng cấu từ $G$ tới các số có môđun $1$ với phép nhân. Từ @eq:fagr-character ta được $\chi(0) = \chi(0)^2$, nên $\chi(0) = 1$, và khi đó $\chi(-x) = \chi(x)^{-1} = \overline{\chi(x)}$. Hàm có giá trị $1$ ở mọi nơi là một đặc trưng. Ta viết nó là $\chi_0$ và gọi nó là tầm thường.
@@ -35,6 +38,9 @@ Giá trị $e^{2\pi i jk/N}$ không đổi khi $j$ hoặc $k$ thay đổi một 
 Cho $\chi$ là một đặc trưng bất kỳ và $z = \chi(1)$. Khi đó $z^N = \chi(N) = \chi(0) = 1$. Các căn bậc $N$ của đơn vị là các số $e^{2\pi i k/N}$, nên $z = e^{2\pi i k/N}$ với một $k$ nào đó, và $\chi(j) = \chi(1)^j = e^{2\pi i jk/N} = \chi_k(j)$.
 :::
 
+::: lean prop:fagr-cyclic-characters
+:::
+
 Phần thực của bốn đặc trưng của $\mathbb{Z}/16\mathbb{Z}$ được vẽ trong @fig:fagr-characters. Một đặc trưng với $k$ lớn không phải là một sóng nhanh: $\chi_{13} = \chi_{-3} = \overline{\chi_3}$, và tại các điểm $j$ phần thực của nó bằng phần thực của $\chi_3$. Sóng nhanh nhất là $\chi_8(j) = (-1)^j$.
 
 ::: figure fig:fagr-characters {fig=n8-fagr-characters width=1.0}
@@ -43,7 +49,7 @@ Các số $\operatorname{Re} \chi_k(j) = \cos \frac{2\pi jk}{16}$ với $j = 0, 
 
 ## Tích của các nhóm
 
-::: proposition prop:fagr-product (Các đặc trưng của một tích)
+::: proposition prop:fagr-product (Các đặc trưng của một tích) {lean="none: Mathlib has no description of the characters of a product of finite abelian groups"}
 Cho $G$ và $H$ là các nhóm abel hữu hạn. Nếu $\chi$ và $\psi$ là các đặc trưng của $G$ và $H$, thì
 $$ (\chi \otimes \psi)(x, y) = \chi(x) \psi(y) $$ {#eq:fagr-product}
 là một đặc trưng của $G \times H$. Mỗi đặc trưng của $G \times H$ có dạng này với đúng một cặp $(\chi, \psi)$.
@@ -79,6 +85,9 @@ $$ S = \sum_x \chi(x + a) = \chi(a) \sum_x \chi(x) = \chi(a) S , $$
 và $(1 - \chi(a)) S = 0$ cho $S = 0$.
 
 Với hai đặc trưng $\chi$ và $\psi$, hàm $\overline{\chi} \psi$ là một đặc trưng, và $\langle \chi, \psi \rangle$ là trung bình của nó. Nó tầm thường khi và chỉ khi $\psi(x) = \overline{\chi(x)}^{-1} = \chi(x)$ với mọi $x$.
+:::
+
+::: lean thm:fagr-orthogonality
 :::
 
 Với $G = \mathbb{Z}/N\mathbb{Z}$ và $\chi = \chi_m$, quy tắc tổng @eq:fagr-sum-rule nói rằng $\sum_j \omega^{jm} = N$ nếu $N$ chia hết $m$, và bằng $0$ nếu không, với $\omega = e^{2\pi i/N}$. Đây là tổng các lũy thừa của S23 (@prop:uni-power-sums), và trường hợp $m = 1$ nói rằng, với $N \ge 2$, các căn bậc $N$ của đơn vị có tổng bằng không (@thm:uni-sum-zero). S23, Chương 10 đã nói rằng quy tắc này là nền tảng của biến đổi rời rạc. Mục tiếp theo cho thấy vì sao.

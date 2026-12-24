@@ -1,7 +1,7 @@
 ---
 title: "Phương trình sai phân"
 source: content/C6-signal-processing/05-z-transform/03-ztrf-difference.md
-source_hash: "d96f23fc"
+source_hash: "5e3b6557"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ y[n] = \sum_{k=0}^{M} b_k\, x[n-k] + \sum_{j=1}^{N} a_j\, y[n-j] \qquad (n \i
 Cho một hệ LTI có đáp ứng xung $h$ với miền hội tụ khác rỗng. **Hàm truyền** của nó là biến đổi z $H(z) = \sum_n h[n]\, z^{-n}$ của $h$, cùng với miền hội tụ.
 :::
 
+::: lean def:ztrf-transfer-function
+:::
+
 Với hệ thức truy hồi, đặt $x = \delta$ trong @eq:ztrf-recursion rồi lấy biến đổi. Một phép làm trễ $j$ bước là một thừa số $z^{-j}$, nên
 $$ H(z) = \frac{B(z)}{A(z)} , \qquad B(z) = \sum_{k=0}^{M} b_k\, z^{-k} , \qquad A(z) = 1 - \sum_{j=1}^{N} a_j\, z^{-j} . $$ {#eq:ztrf-quotient}
 Các hệ số của đầu vào đứng ở tử, và các đầu ra cũ đứng ở mẫu với dấu ngược lại. Trên đường tròn đơn vị đó là @eq:ltis-rational. Bộ lọc đệ quy ở đầu mục này có $H(z) = \frac{1}{1 - 1/z + 1/(4z^2)} = \frac{1}{(1 - 0.5/z)^2}$, và điều này giải thích các số trên.
@@ -30,7 +33,7 @@ Cả $A$ và $B$ đều là đa thức theo $w = \frac1z$. Ta nói rằng $H = B
 $$ A(z) = \prod_{i=1}^{\ell} \Big( 1 - \frac{p_i}{z} \Big)^{m_i} , \qquad m_1 + \dots + m_\ell = N , $$ {#eq:ztrf-factored}
 với các số $p_i \ne 0$ đôi một khác nhau. Ta luôn gọi một cực điểm theo vị trí $p_i$ của nó trong mặt phẳng của $z$, không theo không điểm $\frac{1}{p_i}$ của $A$ theo biến $w$.
 
-::: theorem thm:ztrf-rational (Đáp ứng xung của các bộ lọc đệ quy)
+::: theorem thm:ztrf-rational (Đáp ứng xung của các bộ lọc đệ quy) {lean="none: the impulse responses of a recursion as sums of polynomials times powers of the poles need partial fractions for rational functions, which Mathlib does not have in this form"}
 Cho $H = B/A$ ở dạng tối giản, với $A$ như trong @eq:ztrf-factored, và cho $h$ là đáp ứng xung của bộ lọc đệ quy @eq:ztrf-recursion với quá khứ bằng không.
 
 (a) Có các đa thức $q_1, \dots, q_\ell$, trong đó $q_i$ có bậc đúng bằng $m_i - 1$, sao cho

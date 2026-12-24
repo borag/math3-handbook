@@ -1,7 +1,7 @@
 ---
 title: "Phép biến đổi trên $L^2$"
 source: content/N8-fourier-analysis/06-plancherel/03-plch-extension.md
-source_hash: "c26ff670"
+source_hash: "46c3c7d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một ánh xạ tuyến tính giữ nguyên chuẩn trên một không gian con 
 
 ::: definition def:plch-transform-l2 (Biến đổi Fourier-Plancherel)
 Ánh xạ gọi là **biến đổi Fourier-Plancherel** là ánh xạ liên tục $\mathcal{F} \colon L^2(\mathbb{R}^n) \to L^2(\mathbb{R}^n)$ với $\mathcal{F} f = \hat f$ cho $f \in \mathcal{S}(\mathbb{R}^n)$. Nếu $f_k \in \mathcal{S}(\mathbb{R}^n)$ và $\lVert f_k - f \rVert_2 \to 0$, thì $\mathcal{F} f$ là giới hạn trong $L^2$ của $\hat f_k$.
+:::
+
+::: lean def:plch-transform-l2
 :::
 
 ::: figure fig:plch-extension {fig=n8-plch-extension width=0.85}
@@ -33,6 +36,9 @@ Phần 2. Cho $f \in L^1 \cap L^2$. Theo sự hội tụ bị trội (@thm:mct-d
 Bây giờ $|\hat f_k(\xi) - \hat f(\xi)| \le \lVert f_k - f \rVert_1$ với mọi $\xi$, nên $\hat f_k \to \hat f$ tại mọi điểm. Ngoài ra $\hat f_k \to \mathcal{F} f$ trong $L^2$. Theo @prop:lsp-modes và @prop:lsp-riesz-subsequence, một dãy con của $(\hat f_k)$ hội tụ tới $\mathcal{F} f$ hầu khắp nơi. Do đó $\mathcal{F} f = \hat f$ hầu khắp nơi.
 :::
 
+::: lean thm:plch-plancherel
+:::
+
 Đây là **định lý Plancherel**. Theo phần 1, $\mathcal{F}$ là một [[unitary-operator|toán tử unita]] theo nghĩa của A2, nay trên một không gian vô hạn chiều. Phần 1 giữ lời hứa của N7 rằng N8 sẽ chứng minh điều này. Theo phần 2 ta có thể viết $\hat f$ cho $\mathcal{F} f$ mà không gây nhầm lẫn, và ta thường làm như vậy.
 
 Phần 2 không phải là hiển nhiên. Biến đổi $\mathcal{F} f$ là một lớp các hàm bằng nhau hầu khắp nơi, không có giá trị tại một điểm, và phần 2 nói rằng lớp này chứa hàm liên tục $\hat f$.
@@ -41,7 +47,7 @@ Phần 2 không phải là hiển nhiên. Biến đổi $\mathcal{F} f$ là mộ
 
 Với $f \in L^2$ tích phân $\int f(x) e^{-2\pi i x \cdot \xi} \, dx$ có thể phân kỳ, nhưng các tích phân bị cắt của nó hội tụ trong $L^2$.
 
-::: proposition prop:plch-limit (Phép biến đổi như một giới hạn của các tích phân)
+::: proposition prop:plch-limit (Phép biến đổi như một giới hạn của các tích phân) {lean="none: Mathlib defines the transform on L2 by density from Schwartz functions and has no truncated integrals converging to it"}
 Cho $f \in L^2(\mathbb{R}^n)$, và với $R > 0$ đặt
 $$ F_R(\xi) = \int_{|x| \le R} f(x) \, e^{-2\pi i x \cdot \xi} \, dx . $$
 Khi đó $F_R(\xi)$ được xác định với mọi $\xi$, và $\lVert F_R - \mathcal{F} f \rVert_2 \to 0$ khi $R \to \infty$.

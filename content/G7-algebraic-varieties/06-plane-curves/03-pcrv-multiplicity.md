@@ -16,12 +16,18 @@ where $f_j$ is $0$ or a form of degree $j$. The number $m_p(f) = m$ is the **mul
 Let $F$ be a nonzero form in $k[x, y, z]$ and $p \in \mathbb{P}^2$. Then $m_p(F)$ and the tangent lines of $F$ at $p$ are those of a dehomogenization of $F$ in an affine part that contains $p$.
 :::
 
+::: lean def:pcrv-multiplicity
+:::
+
 The factorization of $f_m$ exists because $k$ is algebraically closed (@prop:pvar-line-hypersurface). The definition holds for every nonzero $f$, also with repeated factors. We have $m_p(f) = 0$ exactly when $f(p) \ne 0$. The second part needs a proof, since $p$ lies in more than one affine part (@prop:pcrv-invariant).
 
 A point with $m_p(F) = 1$, $2$, $3$ is called a *simple*, a *double*, a *triple* point. A simple point has one tangent line.
 
 ::: definition def:pcrv-ordinary (Ordinary multiple point)
 Let $m \ge 2$. A point $p$ with $m_p(F) = m$ is an **ordinary multiple point** of $F$ if $F$ has $m$ different tangent lines at $p$. An ordinary double point is also called a *node*.
+:::
+
+::: lean def:pcrv-ordinary
 :::
 
 ::: example ex:pcrv-lemniscate (The lemniscate)
@@ -42,7 +48,7 @@ The curve $(x^2 + y^2)^2 + 3x^2y = y^3$ and its three tangent lines at the tripl
 
 ## Independence of the coordinates
 
-::: proposition prop:pcrv-invariant (Multiplicity and coordinates)
+::: proposition prop:pcrv-invariant (Multiplicity and coordinates) {lean="none: the Lean files state the multiplicity in one affine piece, but the independence of the piece and of the coordinates needs the multiplicity under linear changes of variables, which Mathlib does not have"}
 Let $F \in S$ be a nonzero form and $p \in \mathbb{P}^2$.
 
 1. The number $m_p(F)$ and the tangent lines at $p$ with their multiplicities do not depend on the affine part that is used to compute them.
@@ -66,7 +72,7 @@ For the second part, $w \mapsto F(Aa + Aw)$ is the function of $F$ at $T(p) = [A
 
 The local ring gives a second proof that the multiplicity does not depend on coordinates.
 
-::: proposition prop:pcrv-local-ring (The multiplicity of the local ring)
+::: proposition prop:pcrv-local-ring (The multiplicity of the local ring) {lean="none: Mathlib has no Hilbert-Samuel multiplicity of a local ring, so the multiplicity e(A) has no statement there"}
 Let $f \in k[x, y]$ be nonzero with $f(p) = 0$. Then $m_p(f)$ is the multiplicity $e(A)$ of the local ring $A = \mathcal{O}_{\mathbb{A}^2, p}/(f)$. If $f$ has no repeated factors, then $A$ is the local ring of the variety $V(f)$ at $p$.
 :::
 
@@ -76,7 +82,7 @@ Move $p$ to the origin. By @prop:mrat-local-ring $\mathcal{O}_{\mathbb{A}^2, p}$
 
 By @lem:hsam-lowest-form the associated graded ring of $A$ is $k[x, y]/(f_m)$. So the local ring also knows the tangent lines.
 
-::: proposition prop:pcrv-simple (Simple and smooth points)
+::: proposition prop:pcrv-simple (Simple and smooth points) {lean="none: Mathlib has no local ring of a plane curve at a point and no components through a point, so the equivalence of the three conditions has no statement there"}
 Let $F$ be a curve of degree $d$ and $p \in V(F)$. The following are equivalent.
 
 1. $m_p(F) = 1$.

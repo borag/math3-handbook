@@ -1,7 +1,7 @@
 ---
 title: "Không gian các phân bố ôn hòa"
 source: content/N8-fourier-analysis/08-tempered-distributions/02-tdis-definition.md
-source_hash: "cde689c8"
+source_hash: "6103a32d"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,13 +21,16 @@ $$ |T(\varphi)| \le C \, q_N(\varphi) \qquad \text{với mọi } \varphi \in \ma
 Các phân bố ôn hòa trên $\mathbb{R}^n$ tạo thành không gian vectơ $\mathcal{S}'(\mathbb{R}^n)$.
 :::
 
+::: lean def:tdis-tempered
+:::
+
 Cận này cũng chính là tính liên tục: một phiếm hàm tuyến tính $T$ trên $\mathcal{S}(\mathbb{R}^n)$ là ôn hòa khi và chỉ khi $\varphi_k \to \varphi$ trong $\mathcal{S}(\mathbb{R}^n)$ kéo theo $T(\varphi_k) \to T(\varphi)$. Nếu @eq:tdis-bound đúng, thì $|T(\varphi_k) - T(\varphi)| \le C q_N(\varphi_k - \varphi) \to 0$. Nếu nó sai với mọi cặp $C = N = k$, thì có các $\varphi_k$ với $|T(\varphi_k)| > k \, q_k(\varphi_k)$. Khi đó $q_k(\varphi_k) > 0$, và $\theta_k = \varphi_k / (k \, q_k(\varphi_k))$ có $q_N(\theta_k) \le \frac1k$ với $k \ge N$. Vậy $\theta_k \to 0$, trong khi $|T(\theta_k)| > 1$.
 
 ## Phân bố ôn hòa là phân bố
 
 Một phân bố trên $\mathbb{R}^n$, theo nghĩa của @def:lcvx-distribution, là một phiếm hàm tuyến tính $u$ trên $C_c^\infty(\mathbb{R}^n)$ với một cận trên mỗi tập compact $K$. Với các $\varphi$ có giá trong $K$, $|u(\varphi)|$ không vượt quá một hằng số nhân với một chuẩn $p_m(\varphi) = \max_{|\beta| \le m} \sup |\partial^\beta \varphi|$. Ở đây hằng số và $m$ có thể phụ thuộc vào $K$.
 
-::: lemma lem:tdis-dense (Các hàm thử trù mật)
+::: lemma lem:tdis-dense (Các hàm thử trù mật) {lean="none: Mathlib has no density of test functions in the Schwartz space"}
 Cho $\chi \in C_c^\infty(\mathbb{R}^n)$ với $\chi = 1$ trên hình cầu đơn vị, và cho $\varphi \in \mathcal{S}(\mathbb{R}^n)$. Khi đó $\varphi_R(x) = \chi(x/R) \, \varphi(x)$ dần tới $\varphi$ trong $\mathcal{S}(\mathbb{R}^n)$ khi $R \to \infty$.
 :::
 
@@ -62,11 +65,17 @@ Cho $T_{g_1} = T_{g_2}$ và $g = g_1 - g_2$. Khi đó $g$ khả tích trên mỗ
 Phần 3. Hai tích phân trên $x \ge \varepsilon$ và $x \le -\varepsilon$ cộng lại thành $\int_\varepsilon^\infty \frac{\varphi(x) - \varphi(-x)}{x} \, dx$. Theo định lý giá trị trung bình, áp dụng cho phần thực và phần ảo, hàm dưới dấu tích phân không vượt quá $4 \sup |\varphi'|$ về giá trị tuyệt đối. Với $x \ge 1$ nó không vượt quá $\frac{2}{x^2} \sup |y \varphi(y)|$. Vậy giới hạn tồn tại, và giá trị tuyệt đối của nó không vượt quá $4 \sup |\varphi'| + 2 \sup |y \varphi(y)| \le 4 q_1(\varphi)$.
 :::
 
+::: lean prop:tdis-examples
+:::
+
 Theo phần 1 ta có thể viết $g$ thay cho $T_g$, và từ đây trở đi ta làm như vậy. Hàm $\frac1x$ không khả tích gần $0$, nên giá trị chính thế chỗ nó.
 
 ::: definition def:tdis-temperate-growth (Độ tăng ôn hòa)
 Một **hàm tăng ôn hòa** trên $\mathbb{R}^n$ là một hàm $g : \mathbb{R}^n \to \mathbb{C}$ có đạo hàm mọi cấp sao cho với mỗi đa chỉ số $\beta$ có $C$ và $m$ với
 $$ |\partial^\beta g(x)| \le C \, (1 + |x|^2)^m \qquad \text{với mọi } x . $$ {#eq:tdis-temperate}
+:::
+
+::: lean def:tdis-temperate-growth
 :::
 
 Các số $C$ và $m$ có thể phụ thuộc vào $\beta$. Các đa thức là hàm tăng ôn hòa, và $e^{2\pi i a \cdot x}$ và $(1 + |x|^2)^{s/2}$ với $s$ thực cũng vậy. Hàm $e^{i\pi |x|^2}$ cũng thế, dù các đạo hàm cấp $k$ của nó tăng như $|x|^k$. Hàm $\sin(e^x)$ trên $\mathbb{R}$ trơn và bị chặn, nhưng đạo hàm $e^x \cos(e^x)$ của nó không bị chặn bởi một đa thức nào. Vậy nó không phải là hàm tăng ôn hòa. Mỗi hàm tăng ôn hòa là một phân bố ôn hòa, theo phần 1 của @prop:tdis-examples.

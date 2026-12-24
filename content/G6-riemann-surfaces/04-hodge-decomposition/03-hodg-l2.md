@@ -6,7 +6,7 @@ Let $X$ be a Riemann surface, compact or not. Write $A^1_c(X)$ for the complex v
 
 ## The completion
 
-::: definition def:hodg-square-integrable (Square integrable 1-forms)
+::: definition def:hodg-square-integrable (Square integrable 1-forms) {lean="none: Mathlib has no space of square integrable 1-forms on a surface"}
 The space $L^2(X)$ is the completion of $A^1_c(X)$ in the metric $\| \omega - \eta \|$ (@def:cmpl-completion). Its elements are the **square integrable 1-forms** on $X$.
 :::
 
@@ -30,7 +30,7 @@ $$ \| \omega \|^2 = \sup_\chi \int_X \chi \; \omega \wedge \star \bar\omega \in 
 
 over all smooth $\chi \colon X \to [0, 1]$ with compact support. For $\omega \in A^1_c(X)$ this is the old norm.
 
-::: lemma lem:hodg-embed (Smooth forms of finite norm)
+::: lemma lem:hodg-embed (Smooth forms of finite norm) {lean="none: the statement uses the space of square integrable 1-forms on a surface, which Mathlib does not have"}
 Let $\omega$ be a smooth $1$-form on $X$ with $\| \omega \| < \infty$. There is exactly one $\xi \in L^2(X)$ with
 
 $$ \langle \xi, \varphi \rangle = \int_X \omega \wedge \star \bar\varphi \qquad \text{for all } \varphi \in A^1_c(X) . $$ {#eq:hodg-represents}
@@ -74,6 +74,9 @@ $$ \delta^2 \le \| z - c k' \|^2 = \| z \|^2 - \frac{| \langle z, k' \rangle |^2
 so $\langle z, k' \rangle = 0$. Thus $x = k + z$ with $z \in K^\perp$. If also $x = k_1 + z_1$ of this kind, then $k - k_1 = z_1 - z$ lies in $K$ and in $K^\perp$. So it is orthogonal to itself, and it is $0$.
 :::
 
+::: lean thm:hodg-projection
+:::
+
 ::: figure fig:hodg-projection {fig=g6-hodg-projection width=0.9}
 The proof of the projection theorem. (a) The nearest point $k$ of $K$ to $x$ is the foot of the perpendicular, and $k'$ is another point of $K$. (b) Two points $k_n$ and $k_m$ of $K$ that are almost nearest. The parallelogram with the sides $x - k_n$ and $x - k_m$ has the diagonals $2(x - b)$ and $k_n - k_m$, where $b$ is the midpoint of $k_n$ and $k_m$. Since $\| x - b \| \ge \delta$, the second diagonal is short.
 :::
@@ -84,13 +87,13 @@ Completeness is used once, for the limit of $(k_n)$, the step that Riemann's arg
 
 Write $C^\infty_c(X)$ for the smooth functions $f \colon X \to \mathbb{C}$ with compact support.
 
-::: definition def:hodg-exact-closure (The spaces E and E⋆)
+::: definition def:hodg-exact-closure (The spaces E and E⋆) {lean="none: the definition uses the space of square integrable 1-forms on a surface, which Mathlib does not have"}
 The space $E \subseteq L^2(X)$ is the closure of $\{ df : f \in C^\infty_c(X) \}$, and $E^\star$ is the closure of $\{ \star df : f \in C^\infty_c(X) \}$.
 :::
 
 Both are closed subspaces, and $\star E = E^\star$, $\star E^\star = E$. The next formulas say what it means for a smooth form to be orthogonal to them.
 
-::: proposition prop:hodg-orthogonal (Orthogonality)
+::: proposition prop:hodg-orthogonal (Orthogonality) {lean="none: the statement uses closures of spaces of exact forms among the square integrable 1-forms on a surface, which Mathlib does not have"}
 1. $E$ and $E^\star$ are orthogonal.
 2. Let $\omega$ be a smooth $1$-form on an open set $U \subseteq X$, and let $f \in C^\infty_c(U)$. Then
 $$ \int_U \omega \wedge \star \overline{df} = - \int_U \bar f \, d \star \omega , \qquad \int_U \omega \wedge \star \overline{\star df} = - \int_U \bar f \, d\omega . $$ {#eq:hodg-by-parts}

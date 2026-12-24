@@ -1,7 +1,7 @@
 ---
 title: Phương pháp đa bước tuyến tính
 source: content/C1-numerical-analysis/11-multistep-methods/02-lmm-general.md
-source_hash: "526908cb"
+source_hash: "b4e801c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Cặp $\rho, \sigma$ xác định phương pháp, nên ta có thể nói về ph
 Bậc của một phương pháp là một tính chất của các hệ số của nó. Khai triển $L[y, h](t)$ theo định lý Taylor thành các lũy thừa của $h$. Với $0^{0} = 1$, đặt
 $$ C_0 = \sum_{j = 0}^{k} \alpha_j , \qquad C_q = \sum_{j = 0}^{k} \Big( \frac{j^{q}}{q!} \alpha_j - \frac{j^{q - 1}}{(q - 1)!} \beta_j \Big) \quad (q \ge 1) . $$ {#eq:lmm-constants}
 
-::: theorem thm:lmm-order-conditions (Các điều kiện bậc)
+::: theorem thm:lmm-order-conditions (Các điều kiện bậc) {lean="none: chứng minh cần các khai triển Taylor với phần dư của y và y' tại k + 1 điểm, và nó dài"}
 Cho $y \in C^{p + 2}$. Khi đó
 $$ L[y, h](t) = C_0 y(t) + C_1 h y'(t) + \dots + C_{p + 1} h^{p + 1} y^{(p + 1)}(t) + O(h^{p + 2}) . $$ {#eq:lmm-expansion}
 Phương pháp @eq:lmm-method có bậc $p$ khi và chỉ khi $C_0 = C_1 = \dots = C_p = 0$. Khi đó $\tau_{n + k} = C_{p + 1} h^{p + 1} y^{(p + 1)}(t_n) + O(h^{p + 2})$.
@@ -97,7 +97,7 @@ return C
 ```
 
 Với phương pháp Milne-Simpson, $\alpha = (-1, 0, 1)$ và $\beta = (\frac{1}{3}, \frac{4}{3}, \frac{1}{3})$:
-$$ C_0 = 0 , \quad C_1 = 2 - 2 = 0 , \quad C_2 = 2 - 2 = 0 , \quad C_3 = \tfrac{8}{6} - \tfrac{4}{3} = 0 , \quad C_4 = \tfrac{16}{24} - \tfrac{2}{3} = 0 , \quad C_5 = \tfrac{32}{120} - \tfrac{5}{18} = -\tfrac{1}{90} . $$
+$$ \begin{gathered} C_0 = 0 , \quad C_1 = 2 - 2 = 0 , \quad C_2 = 2 - 2 = 0 , \\ C_3 = \tfrac{8}{6} - \tfrac{4}{3} = 0 , \quad C_4 = \tfrac{16}{24} - \tfrac{2}{3} = 0 , \quad C_5 = \tfrac{32}{120} - \tfrac{5}{18} = -\tfrac{1}{90} . \end{gathered} $$
 Vậy nó có bậc 4 chỉ với hai bước. Với phương pháp của @fig:lmm-opening, $C_0 = C_1 = C_2 = C_3 = 0$ và $C_4 = \frac{1}{6}$, nên nó có bậc 3.
 
 ## Hằng số sai số

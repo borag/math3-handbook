@@ -12,6 +12,9 @@ $$ u = \zeta\,\varepsilon_1^{k_1}\cdots\varepsilon_r^{k_r}, \qquad \zeta \in \mu
 Units $\varepsilon_1, \dots, \varepsilon_r$ have this property exactly when $\operatorname{Log}_K(\varepsilon_1), \dots, \operatorname{Log}_K(\varepsilon_r)$ generate $\Lambda_K$.
 :::
 
+::: lean cor:unth-fundamental
+:::
+
 The proof is @exr:unth-fundamental. Such units form a **system of fundamental units** of $K$. For $r = 1$ and a field with a real embedding there are exactly four choices, $\pm\varepsilon$ and $\pm\varepsilon^{-1}$. We take a fixed real embedding and call the one that is larger than $1$ *the* fundamental unit. It is the smallest unit larger than $1$. For $r \geq 2$ there are infinitely many systems: with $\varepsilon_1, \varepsilon_2$ also $\varepsilon_1\varepsilon_2^k, \varepsilon_2$ is a system.
 
 So we look for a number that all systems share. For a lattice this is the volume of a cell (@prop:geon-bases). Here the lattice lies in $H$ and not in $\mathbb{R}^r$, so we leave out one coordinate. The next statement says that it does not matter which one.
@@ -24,10 +27,16 @@ Let $r \geq 1$, let $\varepsilon_1, \dots, \varepsilon_r$ be units of $K$, and l
 3. It is $1/\sqrt{r+1}$ times the volume of the cell of $\operatorname{Log}_K(\varepsilon_1), \dots, \operatorname{Log}_K(\varepsilon_r)$ in the Euclidean space $H$.
 :::
 
+::: lean prop:unth-regulator
+:::
+
 The proof is @exr:unth-regulator. Part 1 uses only that the rows add to $0$. @fig:unth-regulator shows part 2.
 
 ::: definition def:unth-regulator (Regulator)
 The **regulator of a number field** $K$, written $R_K$, is the number of part 2 of @prop:unth-regulator for a system of fundamental units. For $r = 0$ we put $R_K = 1$.
+:::
+
+::: lean def:unth-regulator
 :::
 
 ::: figure fig:unth-regulator {fig=t2-unth-regulator width=0.72}
@@ -88,6 +97,9 @@ func Regulator(f []int64, units ...[]int64) float64 {
 ```
 :::
 
+::: lean alg:unth-regulator
+:::
+
 The program leaves out the last embedding. It uses the roots $a_1, \dots, a_{r_1}$ of $f$ that are real, and then one root from each pair of complex ones.
 
 ## A cubic field with two fundamental units
@@ -108,7 +120,7 @@ They are fundamental, and the symmetry gives a proof. The automorphism $\sigma$ 
 The unit lattice of the cubic field of discriminant $49$ in the plane $H$. A rotation by $120^\circ$ maps it to itself. The six shortest vectors belong to $\pm a$, $\pm(1 + a)$, $\pm a(1 + a)^{-1}$ and their inverses. The shaded cell has the area $\sqrt3R_K$ with $R_K = 0.525\ldots$.
 :::
 
-::: proposition prop:unth-real-cubic (The units $a$ and $1 + a$ are fundamental)
+::: proposition prop:unth-real-cubic (The units $a$ and $1 + a$ are fundamental) {lean="none: the proof that the two units are fundamental needs the bound of Artin and explicit numerics, which Mathlib does not have"}
 Every unit of the field $K$ of @ex:unth-real-cubic is $\pm a^k(1 + a)^l$ with $k, l \in \mathbb{Z}$. So $R_K = 0.525\ldots$.
 :::
 

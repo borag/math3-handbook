@@ -1,7 +1,7 @@
 ---
 title: "Các đầu của một dây"
 source: content/N9-partial-differential-equations/06-wave-equation/03-pwv-reflection.md
-source_hash: "780238ce"
+source_hash: "8528f42f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một dây trên nửa đường thẳng $x \ge 0$ có một đầu cố định tại $x = 0$. Khi $x \ge ct$, công thức d'Alembert dùng dữ kiện trên $[x - ct, x + ct] \subseteq [0, \infty)$ và cho nghiệm. Khi $x < ct$, công thức đòi giá trị của $g$ và $h$ tại các điểm âm, nơi không có dây. Ta thác triển dữ kiện sao cho đầu dây đứng yên nhờ tính đối xứng. Một hàm $\varphi$ trên $\mathbb{R}$ với $\varphi(-x) = -\varphi(x)$ là hàm lẻ, và nghiệm ứng với dữ kiện lẻ là lẻ theo $x$. Vậy nghiệm bằng $0$ tại $x = 0$.
 
-::: proposition prop:pwv-reflection (Các đầu cố định)
+::: proposition prop:pwv-reflection (Các đầu cố định) {lean="none: needs the uniqueness of the solution of the wave equation with fixed ends, which Mathlib does not have"}
 Cho $c > 0$.
 
 1. Cho $g$ lớp $C^2$ và $h$ lớp $C^1$ trên $[0, \infty)$. Bài toán
@@ -60,7 +60,7 @@ Tại $t = 2$, dây lại có hình dạng ban đầu. Tại $t = 1$, dây có h
 
 Góc của $g$ tách thành hai góc có độ mạnh bằng một nửa, chạy xa nhau với tốc độ $1$. Giữa chúng, độ dốc là trung bình của $4$ và $-\frac43$, tức là $\frac43$. Đây là đoạn thẳng ở giữa trong @fig:pwv-opening. Khi một góc tới một đầu dây, nó quay ngược lại.
 
-Chu kỳ $\frac{2L}{c}$ như nhau với mọi hình dạng và mọi độ mạnh của cú kéo. Vậy dây có một cao độ duy nhất, và hình dạng $g$ chỉ quyết định âm sắc. Chương 7 viết $u$ thành tổng của các sóng đứng $\sin \frac{m\pi x}{L} \cos \frac{m\pi ct}{L}$ với $m = 1, 2, \dots$ và tìm độ mạnh của chúng từ $g$.
+Chu kỳ $\frac{2L}{c}$ như nhau với mọi hình dạng và mọi độ mạnh của cú kéo. Vậy dây có một cao độ duy nhất, và hình dạng $g$ chỉ quyết định âm sắc. Chương 7 viết $u$ thành tổng của các sóng dừng $\sin \frac{m\pi x}{L} \cos \frac{m\pi ct}{L}$ với $m = 1, 2, \dots$ và tìm độ mạnh của chúng từ $g$.
 
 ::: check chk:pwv-reflection
 1. Hàm $g(x) = \sin x$, $h(x) = \cos x$ trên $[0, \infty)$ vi phạm điều kiện nào trong @eq:pwv-corner? Vì sao không thể có nghiệm lớp $C^2$?

@@ -1,7 +1,7 @@
 ---
 title: "Các điểm Weierstrass"
 source: content/G6-riemann-surfaces/06-riemann-roch/06-rroc-weierstrass.md
-source_hash: "4b39e819"
+source_hash: "08b639fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,13 +14,16 @@ Với $n$ lớn, có một hàm chỉ có một cực điểm tại $p$, với c
 Cho $p \in X$. Một số nguyên $n \geq 1$ là một **khoảng trống Weierstrass** tại $p$ nếu $l(np) = l((n - 1)p)$. Nói cách khác, không có hàm phân hình nào trên $X$ có cực điểm cấp đúng bằng $n$ tại $p$ mà không có cực điểm nào khác. Danh sách tăng dần các khoảng trống tại $p$ là **dãy khoảng trống** tại $p$.
 :::
 
+::: lean def:rroc-gap
+:::
+
 Tích của hai hàm có cực điểm cấp $m$ và $n$ tại $p$ có cực điểm cấp $m + n$ tại đó. Vậy các số $n \geq 0$ không phải khoảng trống đóng kín với phép cộng. Chúng lập thành *nửa nhóm các cấp cực điểm* tại $p$. Tại $\infty$ trên $y^2 = x^5 - 1$, nửa nhóm này được sinh bởi $2$ và $5$, là các cấp cực điểm của $x$ và $y$ (@fig:rroc-semigroup).
 
 ::: figure fig:rroc-semigroup {fig=g6-rroc-semigroup width=0.85}
 Các cấp cực điểm tại $\infty$ của các hàm trên $y^2 = x^5 - 1$ không có cực điểm nào khác. Các chấm đặc là các cấp xuất hiện, kèm một hàm cho mỗi cấp. Hai chấm rỗng là các khoảng trống $1$ và $3$.
 :::
 
-::: proposition prop:rroc-gaps (Khoảng trống và vi phân)
+::: proposition prop:rroc-gaps (Khoảng trống và vi phân) {lean="none: chứng minh dùng định lý Riemann-Roch, mà Mathlib không có"}
 Cho $p \in X$.
 
 1. Một số nguyên $n \geq 1$ là một khoảng trống tại $p$ khi và chỉ khi có một vi phân chỉnh hình trên $X$ có cấp $n - 1$ tại $p$.
@@ -38,7 +41,7 @@ Chẳng hạn, tại $\infty$ trên $y^2 = x^5 - 1$, vi phân $x \, dx/y$ có c�
 
 Danh sách khoảng trống thường gặp là $1, 2, \dots, g$.
 
-::: definition def:rroc-weierstrass-point (Điểm Weierstrass)
+::: definition def:rroc-weierstrass-point (Điểm Weierstrass) {lean="none: định nghĩa so sánh các khoảng trống với các số từ 1 đến g, với g là giống, mà Mathlib không có"}
 Một điểm $p \in X$ là một **điểm Weierstrass** nếu các khoảng trống của nó không phải là các số $1, 2, \dots, g$.
 :::
 
@@ -47,11 +50,14 @@ Cho $n_1 < n_2 < \dots < n_g$ là các khoảng trống tại $p$. *Trọng số
 $$ w(p) = \sum_{i = 1}^{g} (n_i - i) = \sum_{i = 1}^{g} n_i - \frac{g(g + 1)}{2} . $$ {#eq:rroc-weight}
 :::
 
+::: lean def:rroc-weight
+:::
+
 Vì $n_i \geq i$ nên $w(p) \geq 0$, và $w(p) > 0$ khi và chỉ khi $p$ là một điểm Weierstrass. Với $g = 0$ không có khoảng trống nào, và với $g = 1$ khoảng trống duy nhất là $1$. Vậy các mặt giống $0$ và $1$ không có điểm Weierstrass. Với $g \geq 2$, điểm $p$ là một điểm Weierstrass đúng khi $l(gp) \geq 2$, nghĩa là khi có một hàm khác hằng chỉ có một cực điểm tại $p$, với cấp nhiều nhất là $g$. Tại mọi điểm khác, cấp $g + 1$ của @thm:hodg-functions-exist là tốt nhất có thể.
 
 ## Tổng trọng số
 
-::: theorem thm:rroc-weierstrass-weight (Tổng trọng số của các điểm Weierstrass)
+::: theorem thm:rroc-weierstrass-weight (Tổng trọng số của các điểm Weierstrass) {lean="none: chứng minh dùng định lý Riemann-Roch và một định thức Wronski của các vi phân chỉnh hình, mà Mathlib không có"}
 Trên một mặt Riemann compact $X$ giống $g$, chỉ có hữu hạn điểm là điểm Weierstrass, và
 $$ \sum_{p \in X} w(p) = g^3 - g . $$ {#eq:rroc-total-weight}
 Đặc biệt, mỗi mặt giống $g \geq 2$ đều có một điểm Weierstrass.
@@ -82,7 +88,7 @@ Theo ngôn ngữ của Chương 5, $W$ là một lát cắt chỉnh hình của 
 
 ## Các mặt siêu eliptic
 
-::: proposition prop:rroc-genus-two (Giống 2)
+::: proposition prop:rroc-genus-two (Giống 2) {lean="none: chứng minh dùng định lý Riemann-Roch và phương trình siêu eliptic của một mặt giống 2, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact giống $2$, với một cơ sở $\omega_1, \omega_2$ của $\Omega(X)$. Hàm phân hình $f = \omega_1/\omega_2$ là một ánh xạ chỉnh hình $X \to \mathbb{P}^1$ bậc $2$. Vậy $X$ là siêu eliptic. Ánh xạ $f$ có sáu điểm phân nhánh. Chúng là các điểm Weierstrass của $X$, mỗi điểm có các khoảng trống $1, 3$ và trọng số $1$. Tại các điểm này, $f$ nhận sáu giá trị khác nhau, đó là các điểm rẽ nhánh của nó.
 :::
 
@@ -96,7 +102,7 @@ Cho $X$ là một mặt Riemann compact giống $2$, với một cơ sở $\omeg
 Ánh xạ $f = \omega_1/\omega_2$ từ một mặt giống $2$ vào $\mathbb{P}^1$. Nó đồng nhất các điểm mà phép quay nửa vòng quanh trục đứt nét hoán đổi. Sáu điểm bất động trên trục (phía trên) là các điểm phân nhánh của $f$, và chúng là các điểm Weierstrass. Ảnh của chúng (phía dưới) là sáu điểm rẽ nhánh.
 :::
 
-::: proposition prop:rroc-hyperelliptic-weierstrass (Các điểm Weierstrass của một mặt siêu eliptic)
+::: proposition prop:rroc-hyperelliptic-weierstrass (Các điểm Weierstrass của một mặt siêu eliptic) {lean="none: chứng minh dùng định lý Riemann-Roch và cơ sở của các hàm trên y² = h(x) chỉ có cực điểm ở vô cực, mà Mathlib không có"}
 Cho $f \colon X \to \mathbb{P}^1$ là một ánh xạ chỉnh hình bậc $2$ từ một mặt giống $g \geq 2$. Các điểm Weierstrass của $X$ là $2g + 2$ điểm phân nhánh của $f$. Tại mỗi điểm đó, các khoảng trống là $1, 3, 5, \dots, 2g - 1$, và trọng số là $g(g - 1)/2$.
 :::
 
@@ -142,6 +148,9 @@ Các điểm thực của đường bậc bốn Klein trong mặt phẳng $x + y
 3. Cho $g$ là số khoảng trống. Trọng số bằng tổng của chúng trừ đi $g(g + 1)/2$.
 :::
 
+::: lean alg:rroc-semigroup
+:::
+
 Bước 2 đúng, vì mọi số lớn hơn đều bằng một trong các số liên tiếp đó cộng với một bội của $\min_i s_i$. Với $2$ và $5$, đầu ra là $1, 3$ và trọng số $1$.
 
 ::: algorithm alg:rroc-table (Bảng của định lý)
@@ -152,6 +161,9 @@ Bước 2 đúng, vì mọi số lớn hơn đều bằng một trong các số 
 1. Tìm các khoảng trống của nửa nhóm sinh bởi $2$ và $2g + 1$ bằng @alg:rroc-semigroup.
 2. Với $m \geq 0$, cho $l(m)$ là số các số nguyên từ $0$ đến $m$ không phải khoảng trống. Với $m < 0$, đặt $l(m) = 0$.
 3. Với mỗi $n$, xuất ra $l(n)$, $l(2g - 2 - n)$ và $n + 1 - g$.
+:::
+
+::: lean alg:rroc-table
 :::
 
 Bước 3 dùng $K = (2g - 2) \infty$, ước của $dx/y$. Với $g = 0$, các phần tử sinh là $2$ và $1$, và $x$, $y$ là các hàm trên $\mathbb{P}^1$ có các cấp cực điểm này. Các hàm `Gaps` và `Table` của gói Go `riemannroch` thực hiện điều này.

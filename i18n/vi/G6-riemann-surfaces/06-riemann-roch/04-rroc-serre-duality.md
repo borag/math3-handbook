@@ -1,7 +1,7 @@
 ---
 title: "Đối ngẫu Serre và định lý"
 source: content/G6-riemann-surfaces/06-riemann-roch/04-rroc-serre-duality.md
-source_hash: "7442630a"
+source_hash: "c0e21089"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,11 +21,14 @@ $$ \langle r, \omega \rangle = \sum_{p \in X} \operatorname{Res}_p(r_p \, \omega
 *Phép ghép cặp thặng dư* của $H^1(D)$ và $\Omega(D)$ là ánh xạ song tuyến tính gửi lớp của $r$ và $\omega \in \Omega(D)$ tới $\langle r, \omega \rangle$.
 :::
 
+::: lean def:rroc-residue-pairing
+:::
+
 Tổng này hữu hạn, vì cả $r_p$ lẫn $\omega$ đều chỉnh hình tại mọi điểm trừ hữu hạn điểm. Phép ghép cặp được xác định tốt trên các lớp. Cho $\omega \in \Omega(D)$. Nếu $r \in \mathcal{R}(D)$ thì $r_p \omega$ có cấp ít nhất $- D(p) + D(p) = 0$ tại $p$, nên nó không có thặng dư. Nếu $r = f \in \mathcal{M}(X)$ thì $\langle f, \omega \rangle$ là tổng mọi thặng dư của vi phân phân hình $f \omega$, và tổng đó bằng $0$ theo @thm:sdf-residue-theorem.
 
 Có một họ được dùng đi dùng lại. Cho $\omega \neq 0$, đặt $k = \operatorname{ord}_p \omega$, và cho $z$ là một bản đồ có tâm tại $p$. *Họ thử* của $\omega$ tại $p$ có mầm $z^{-k - 1}$ tại $p$ và bằng $0$ ở những nơi khác. Vì $\omega = (a z^k + \cdots) \, dz$ với $a \neq 0$, phép ghép cặp của họ này với $\omega$ bằng $a \neq 0$.
 
-::: example ex:rroc-pairing (Phép ghép cặp tại vô cùng ở giống 2)
+::: example ex:rroc-pairing (Phép ghép cặp ở vô cực ở giống 2)
 Trên $y^2 = x^5 - 1$, dùng bản đồ $v$ tại $\infty$ với $x = 1/u$, $y = v/u^3$ và $v^2 = u - u^6$. Khi đó $u = v^2 + O(v^{12})$, và
 $$ \frac{dx}{y} = - \frac{u \, du}{v} = - 2 v^2 \big( 1 + O(v^{10}) \big) \, dv , \qquad \frac{x \, dx}{y} = - \frac{du}{v} = - 2 \big( 1 + O(v^{10}) \big) \, dv . $$
 @fig:rroc-pairing cho các giá trị ghép cặp với các họ có mầm $v^{-n}$ tại $\infty$ và bằng $0$ ở những nơi khác, với $n = 1, \dots, 5$. Chỉ có hai giá trị khác $0$. Vậy $v^{-1}$ và $v^{-3}$ biểu diễn một cơ sở của $H^1(0)$. Các lớp của $v^{-2}$, $v^{-4}$ và $v^{-5}$ bằng $0$, và quả thật $x$, $x^2$ và $y$ có các phần chính này tại $\infty$.
@@ -37,7 +40,7 @@ Các số $\operatorname{Res}_\infty(v^{-n} \omega)$ trên $y^2 = x^5 - 1$ với
 
 ## Đối ngẫu Serre
 
-::: theorem thm:rroc-serre-duality (Đối ngẫu Serre)
+::: theorem thm:rroc-serre-duality (Đối ngẫu Serre) {lean="none: chứng minh cần định lý thặng dư trên một mặt compact cho cặp thặng dư, mà Mathlib không có"}
 Cho $D$ là một ước trên một mặt Riemann compact $X$. Phép ghép cặp thặng dư cho một đẳng cấu từ $\Omega(D)$ lên không gian đối ngẫu của $H^1(D)$. Đặc biệt
 $$ h^1(D) = l(K - D) . $$ {#eq:rroc-serre-dimension}
 :::
@@ -46,7 +49,7 @@ $$ h^1(D) = l(K - D) . $$ {#eq:rroc-serre-dimension}
 $$ (f \varphi)(r) = \varphi(f r) , \qquad r \in \mathcal{R} . $$
 Nếu $f \in L(A)$ và $r \in \mathcal{R}(D - A)$ thì $f r \in \mathcal{R}(D)$, vì $-A(p) - (D(p) - A(p)) = -D(p)$. Vậy $f \varphi$ bằng $0$ trên $\mathcal{R}(D - A)$ và trên $\mathcal{M}(X)$: nó là một phiếm hàm trên $H^1(D - A)$. Với phiếm hàm $\varphi_\omega(r) = \langle r, \omega \rangle$ của một vi phân, ta có $f \varphi_\omega = \varphi_{f \omega}$.
 
-::: lemma lem:rroc-functionals (Hai phiếm hàm sai khác một hàm)
+::: lemma lem:rroc-functionals (Hai phiếm hàm sai khác một hàm) {lean="none: chứng minh dùng dạng thứ nhất của định lý Riemann-Roch, mà Mathlib không có"}
 Cho $\varphi_1$ và $\varphi_2$ là các phiếm hàm khác không trên $H^1(D)$. Có các hàm khác không $f_1, f_2 \in \mathcal{M}(X)$ với $f_1 \varphi_1 = f_2 \varphi_2$.
 :::
 
@@ -75,7 +78,7 @@ Bước 1 là nửa dễ. Nó cho $l(K - D) \leq h^1(D)$. Nửa còn lại nói 
 
 ## Định lý
 
-::: theorem thm:rroc-riemann-roch (Định lý Riemann-Roch)
+::: theorem thm:rroc-riemann-roch (Định lý Riemann-Roch) {lean="none: Mathlib không có định lý Riemann-Roch cho các mặt Riemann compact"}
 Cho $D$ là một ước và $K$ là một ước chính tắc trên một mặt Riemann compact $X$ giống $g$. Khi đó
 $$ l(D) - l(K - D) = \deg D + 1 - g . $$ {#eq:rroc-riemann-roch}
 :::

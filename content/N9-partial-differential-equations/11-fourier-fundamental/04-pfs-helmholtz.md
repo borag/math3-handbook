@@ -6,7 +6,7 @@ title: The equations of Laplace and Helmholtz
 
 A source that gives one unit of heat in each unit of time leads to a steady temperature if the heat can escape. We add up the effects $K_{t-s}$ of all flashes from the past.
 
-::: proposition prop:pfs-laplace (The Laplacian in three or more dimensions)
+::: proposition prop:pfs-laplace (The Laplacian in three or more dimensions) {lean="none: Mathlib has no fundamental solution of the Laplacian as a distribution and no time integral of the heat kernel"}
 Let $n \ge 3$.
 
 1. For $x \ne 0$ the integral of the heat kernel over the time is the function $\Phi$ of @def:pgn-phi:
@@ -33,6 +33,9 @@ on an open set of $\mathbb{R}^3$ is the **Helmholtz equation** with the wave num
 $$ r \Big( \frac{\partial u}{\partial r}(x) - ik \, u(x) \Big) \to 0 \qquad \text{as } r \to \infty , \text{ uniformly in the direction } \frac{x}{r} . $$ {#eq:pfs-sommerfeld}
 :::
 
+::: lean def:pfs-helmholtz
+:::
+
 The symbol $4\pi^2|\xi|^2 - k^2$ vanishes on a sphere. The opposite sign, $-\Delta u + a^2 u = \delta$ with $a > 0$, had no zero, and N8 found the one tempered solution $\frac{e^{-a|x|}}{4\pi|x|}$ (@prop:tdis-helmholtz). If we put $a = \mp ik$, we get two candidates:
 $$ E_k(x) = \frac{e^{ik|x|}}{4\pi|x|} , \qquad \overline{E_k}(x) = \frac{e^{-ik|x|}}{4\pi|x|} . $$ {#eq:pfs-outgoing}
 With the factor $e^{-ikt}$ the first is $\frac{e^{ik(|x| - t)}}{4\pi|x|}$. Its crests move away from $0$ with the speed $1$ (@fig:pfs-helmholtz). The second gives $e^{-ik(|x| + t)}$, whose crests move to the center. A loudspeaker sends waves out. For $E_k$ we have $\partial_r E_k - ikE_k = -\frac1r E_k$, of the size $\frac{1}{r^2}$. For $\overline{E_k}$ the same expression is about $-2ik\overline{E_k}$, of the size $\frac1r$. The condition @eq:pfs-sommerfeld keeps the first and rejects the second.
@@ -41,7 +44,7 @@ With the factor $e^{-ikt}$ the first is $\frac{e^{ik(|x| - t)}}{4\pi|x|}$. Its c
 The outgoing wave for $k = 2\pi$, so that the wave length is $1$. (a) The values $r \operatorname{Re} \big( E_k e^{-ikt} \big) = \frac{1}{4\pi} \cos k(r - t)$ at the times $0$, $\frac18$ and $\frac14$: the crests move out. (b) The values $r|\partial_r u - iku|$ for $u = E_k$ and for $u = \overline{E_k}$. The first is $\frac{1}{4\pi r}$ and tends to $0$. The second tends to $\frac{2k}{4\pi} = 1$.
 :::
 
-::: proposition prop:pfs-helmholtz (The outgoing solution)
+::: proposition prop:pfs-helmholtz (The outgoing solution) {lean="none: Mathlib has no fundamental solution of the Helmholtz operator and no Green identity on balls for the radiation condition"}
 Let $k > 0$.
 
 1. $-\Delta E_k - k^2 E_k = \delta$ on $\mathbb{R}^3$.

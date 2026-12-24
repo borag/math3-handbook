@@ -1,7 +1,7 @@
 ---
 title: "Đặc trưng hình thức"
 source: content/A9-lie-algebras/12-weyl-character-formula/02-wchf-characters.md
-source_hash: "6f97e537"
+source_hash: "b24435f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ e^\mu e^\nu = e^{\mu + \nu} . $$
 Với tích này $\mathbb{Z}[\Lambda]$ là một vành giao hoán với $1 = e^0$, vành nhóm của $\Lambda$.
 :::
 
+::: lean def:wchf-group-ring
+:::
+
 Ở đây $e^\mu$ là một ký hiệu, không phải là một giá trị của hàm mũ. Cho $x_i = e^{\omega_i}$. Các trọng cơ bản là một cơ sở của $\Lambda$ (@prop:hwm-lattice-basis). Vậy $e^\mu$ với $\mu = \sum p_i\omega_i$ là đơn thức $x_1^{p_1} \cdots x_\ell^{p_\ell}$. Do đó $\mathbb{Z}[\Lambda]$ là vành các đa thức theo $x_1, \dots, x_\ell$ và các nghịch đảo của chúng. Nó nằm trong trường các hàm hữu tỉ, nên nó là một miền nguyên.
 
 Nhóm Weyl tác động lên vành này bởi $w(e^\mu) = e^{w\mu}$. Mỗi $w$ là một tự đẳng cấu của vành, vì $w(\mu + \nu) = w\mu + w\nu$.
@@ -28,9 +31,12 @@ $$ \operatorname{ch} V = \sum_{\mu \in \Lambda} (\dim V_\mu)\, e^\mu \in \mathbb
 Với $\lambda \in \Lambda^+$ và $\mu \in \Lambda$ ta viết $m_\lambda(\mu) = \dim L(\lambda)_\mu$.
 :::
 
+::: lean def:wchf-formal-character
+:::
+
 Theo @prop:hwm-weights-integral mọi trọng của $V$ đều thuộc $\Lambda$, nên không trọng nào bị mất. Tổng các hệ số của $\operatorname{ch} V$ là $\dim V$.
 
-::: proposition prop:wchf-character-ring (Các quy tắc cho đặc trưng)
+::: proposition prop:wchf-character-ring (Các quy tắc cho đặc trưng) {lean="none: needs characters of modules of finite dimension, which Mathlib does not have for Lie algebras"}
 Cho $V$ và $V'$ là các $\mathfrak{g}$-môđun hữu hạn chiều, và cho $w \in W$.
 
 1. $\operatorname{ch}(V \oplus V') = \operatorname{ch} V + \operatorname{ch} V'$. Nếu $U$ là một môđun con của $V$, thì $\operatorname{ch} V = \operatorname{ch} U + \operatorname{ch}(V/U)$.
@@ -50,7 +56,7 @@ $$ \operatorname{ch}(V \otimes V') = \sum_{i,j} e^{\mu_i + \nu_j} = \Bigl(\sum_i
 4. Trong cơ sở của $V^*$ đối ngẫu với $(v_i)$, phần tử $h$ tác động lên vectơ thứ $i$ như $-\mu_i(h)$.
 :::
 
-::: proposition prop:wchf-character-determines (Đặc trưng xác định môđun)
+::: proposition prop:wchf-character-determines (Đặc trưng xác định môđun) {lean="none: needs Weyl's theorem and the theorem of the highest weight, which Mathlib does not have"}
 Cho $V$ và $V'$ là các $\mathfrak{g}$-môđun hữu hạn chiều. Nếu $\operatorname{ch} V = \operatorname{ch} V'$, thì $V \cong V'$.
 :::
 

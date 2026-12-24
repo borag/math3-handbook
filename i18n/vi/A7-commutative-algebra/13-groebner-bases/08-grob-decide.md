@@ -1,7 +1,7 @@
 ---
 title: "Cơ sở Gröbner quyết định được gì"
 source: content/A7-commutative-algebra/13-groebner-bases/08-grob-decide.md
-source_hash: "71984f99"
+source_hash: "e43fe383"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,13 +20,16 @@ Cho $I = (f_1, \dots, f_s)$ là một iđêan của $P$, cho $f \in P$, và cho 
 Theo thủ thuật Rabinowitsch (@lem:nlst-rabinowitsch), $f \in \operatorname{rad}(I)$ đúng khi $1$ nằm trong iđêan $(f_1, \dots, f_s, 1 - tf)$ của $P[t]$. Một iđêan là cả vành đúng khi cơ sở Gröbner rút gọn của nó là $\{1\}$.
 :::
 
+::: lean prop:grob-radical-membership
+:::
+
 Mệnh đề này đúng trên mọi trường. Nó quyết định $f$ có triệt tiêu trên mọi không điểm chung của $f_1, \dots, f_s$ trên $\overline{k}$ hay không.
 
 *Chứng chỉ.* Nếu cơ sở là $\{1\}$, thì có các $g_i$ với $1 = \sum_i g_i f_i$. Để tìm chúng, hãy ghi lại, với mỗi phần tử mới, cách nó được tạo ra từ các phần tử sinh. Lấy $f_1 = x^2$ và $f_2 = 1 - xy$ theo lex. Hai bước đầu là
 $$ S(f_1, f_2) = y f_1 + x f_2 = x , \qquad S(x, f_2) = y \cdot x + f_2 = 1 . $$
 Thế đẳng thức thứ nhất vào đẳng thức thứ hai:
 $$ 1 = y^2 f_1 + (1 + xy) f_2 . $$
-Đây là chứng chỉ của @ex:nlst-degree với $d = 2$. Ta không cần chặn nào cho bậc, nên phương pháp này thay thế việc tìm kiếm của @alg:nlst-certificate. Hãy xem $y$ là biến mới $t$. Khi đó cùng tính toán ấy cho thấy $x \in \operatorname{rad}((x^2))$.
+Đây là chứng chỉ của @ex:nlst-degree với $d = 2$. Ta không cần cận nào cho bậc, nên phương pháp này thay thế việc tìm kiếm của @alg:nlst-certificate. Hãy xem $y$ là biến mới $t$. Khi đó cùng tính toán ấy cho thấy $x \in \operatorname{rad}((x^2))$.
 
 ## Giao và thương
 
@@ -40,13 +43,16 @@ Cho $f \in I \cap J$. Khi đó $tf$ và $(1 - t)f$ nằm trong $U$, và tổng $
 Ngược lại, cho $f \in U \cap P$. Khi đó $f = \sum_i a_i t f_i + \sum_j b_j (1 - t) h_j$ với $a_i, b_j \in P[t]$. Vì $f$ không chứa $t$, ta có thể thế giá trị bất kỳ cho $t$. Với $t = 1$ ta được $f = \sum_i a_i(1) f_i \in I$, và với $t = 0$ ta được $f = \sum_j b_j(0) h_j \in J$.
 :::
 
+::: lean prop:grob-intersection
+:::
+
 Vậy một cơ sở Gröbner của $U$ theo lex với $t$ là biến lớn nhất cho một cơ sở Gröbner của $I \cap J$, theo @thm:grob-elimination. Với $I = (x)$ và $J = (x^2, y)$ trong $k[x, y]$, cơ sở rút gọn của $U = (tx, (1 - t)x^2, (1 - t)y)$ theo lex với $t > x > y$ là
 $$ tx, \qquad ty - y, \qquad x^2, \qquad xy . $$
 Vậy $(x) \cap (x^2, y) = (x^2, xy)$, một phân tích nguyên sơ của Chương 4. Với $f \ne 0$, thương $(I : f)$ được tìm từ $I \cap (f)$, bằng cách chia các phần tử sinh cho $f$ (@exr:grob-quotient).
 
 ## Chi phí
 
-Khẳng định của @thm:grob-algorithm không cho chặn nào cho số bước, và cơ sở có thể lớn hơn nhiều so với dữ liệu vào. Theo lex, @exr:grob-mayr-meyer có các phần tử sinh bậc $d$ mà cơ sở của chúng có một phần tử bậc $d^{n - 1}$. Chặn tổng quát của Hermann cho tính thuộc iđêan là hàm mũ kép theo $n$. Ta đã thấy nó cho các chứng chỉ trong @eq:nlst-hermann.
+Khẳng định của @thm:grob-algorithm không cho cận nào cho số bước, và cơ sở có thể lớn hơn nhiều so với dữ liệu vào. Theo lex, @exr:grob-mayr-meyer có các phần tử sinh bậc $d$ mà cơ sở của chúng có một phần tử bậc $d^{n - 1}$. Cận tổng quát của Hermann cho tính thuộc iđêan là hàm mũ kép theo $n$. Ta đã thấy nó cho các chứng chỉ trong @eq:nlst-hermann.
 
 Một phương pháp tốt hơn có thể tránh được điều này không? Mayr và Meyer được ghi nhận là những người đưa ra câu trả lời phủ định [@mayrmeyer1982]. Với các số nguyên $n, d \ge 2$, họ đưa ra một iđêan có các phần tử sinh bậc không quá $cd$ với không quá $cn$ biến, trong đó $c$ là một hằng số. Có một phần tử của iđêan mà mọi cách viết nó thành tổ hợp của các phần tử sinh đều cần hệ số có bậc là hàm mũ kép theo $n$. Ta phát biểu điều này như [@swanson2003] thuật lại, và không chứng minh nó. Vậy tính thuộc iđêan quyết định được, nhưng không có thuật toán nhanh nào viết ra được các hệ số trong mọi trường hợp. Nhiều iđêan dùng trong thực tế còn xa trường hợp xấu nhất này. Chọn thứ tự tốt sẽ có ích, và grevlex thường cho các cơ sở nhỏ.
 

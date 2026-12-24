@@ -4,7 +4,7 @@ title: Dynkin's formula and recurrence
 
 For a chain in continuous time with the Q-matrix $Q$ and a function $f$ that is $1$ at one state and $0$ elsewhere, the mean of $f(X_t)$ has the derivative $\mathbb{E}[(Qf)(X_t)]$. This is the forward equation of Chapter 6. For Brownian motion the operator $\frac12 \Delta$ plays the part of $Q$, where $\Delta f = \sum_i \partial_i^2 f$. P6 has the general theory. Here we need one formula.
 
-::: theorem thm:ctm-dynkin (Dynkin's formula)
+::: theorem thm:ctm-dynkin (Dynkin's formula) {lean="none: the proof needs the heat semigroup and martingales in continuous time, which are not in Lean yet"}
 Let $f \in C^2(\mathbb{R}^d)$ have compact support, and let $B$ start at $x$. Then
 $$ N_t = f(B_t) - \int_0^t \tfrac12 \Delta f(B_s) \, ds $$ {#eq:ctm-dynkin-martingale}
 is a martingale for $(\mathcal{F}_t)$. If $\tau$ is a stopping time for $(\mathcal{F}_{t+})$ with $\mathbb{E}_x[\tau] < \infty$, then **Dynkin's formula** holds:
@@ -14,7 +14,7 @@ $$ \mathbb{E}_x[f(B_\tau)] = f(x) + \mathbb{E}_x \int_0^\tau \tfrac12 \Delta f(B
 ::: proof
 *Fixed times.* The density of $B_t$ for the start $x$ is $p_t(y - x)$ with $p_t(z) = (2 \pi t)^{-d/2} e^{-\lvert z \rvert^2/(2t)}$. For $t > 0$ it solves the heat equation:
 $$ \partial_t p_t(z) = \Big(\frac{\lvert z \rvert^2}{2 t^2} - \frac{d}{2t}\Big) p_t(z) = \tfrac12 \Delta p_t(z) . $$
-On $[\varepsilon, T]$ with $\varepsilon > 0$ this derivative is bounded, and $f$ has compact support. So we may differentiate under the integral (N6, @thm:mct-parameter-derivative) and then integrate by parts twice in each coordinate, with no boundary terms:
+On $[\varepsilon, T]$ with $\varepsilon > 0$ this derivative is bounded, and $f$ has compact support. So we may differentiate under the integral (@thm:mct-parameter-derivative) and then integrate by parts twice in each coordinate, with no boundary terms:
 $$ \frac{d}{dt} \mathbb{E}_x[f(B_t)] = \int \tfrac12 \Delta p_t(y - x) \, f(y) \, dy = \int p_t(y - x) \, \tfrac12 \Delta f(y) \, dy = \mathbb{E}_x\big[\tfrac12 \Delta f(B_t)\big] . $$
 Integrate from $\varepsilon$ to $t$, and let $\varepsilon \downarrow 0$. Since $f$ and $\Delta f$ are bounded and continuous and $B_\varepsilon \to x$, dominated convergence gives
 $$ \mathbb{E}_x[f(B_t)] = f(x) + \int_0^t \mathbb{E}_x\big[\tfrac12 \Delta f(B_s)\big] \, ds . $$ {#eq:ctm-dynkin-fixed}
@@ -27,7 +27,7 @@ $$ \mathbb{E}_x[f(B_t)] = f(x) + \int_0^t \mathbb{E}_x\big[\tfrac12 \Delta f(B_s
 If $\Delta f = 0$ up to the time $\tau$, then $f(B_\tau)$ has the mean $f(x)$. We use this between two spheres. A function of $\rho = \lvert y \rvert$ has $\Delta h = h'' + \frac{d-1}{\rho} h'$ for $y \ne 0$, so the following functions have $\Delta h = 0$ away from $0$:
 $$ h(y) = \lvert y \rvert \;\; (d = 1) , \qquad h(y) = \ln \lvert y \rvert \;\; (d = 2) , \qquad h(y) = \lvert y \rvert^{2 - d} \;\; (d \ge 3) . $$ {#eq:ctm-radial}
 
-::: proposition prop:ctm-recurrence (Recurrence and transience)
+::: proposition prop:ctm-recurrence (Recurrence and transience) {lean="none: the proof rests on Dynkin's formula, which is not in Lean yet"}
 Let $S_\rho = \inf\{t \ge 0 : \lvert B_t \rvert = \rho\}$, and let $0 < r < \lvert x \rvert < R$.
 
 1. With $h$ from @eq:ctm-radial, written as a function of $\lvert y \rvert$, $\displaystyle \mathbb{P}_x(S_r < S_R) = \frac{h(R) - h(\lvert x \rvert)}{h(R) - h(r)}$.
@@ -37,7 +37,7 @@ Let $S_\rho = \inf\{t \ge 0 : \lvert B_t \rvert = \rho\}$, and let $0 < r < \lve
 :::
 
 ::: proof
-1. Let $\tau = S_r \wedge S_R$. It is at most the exit time of the first coordinate from $(-R, R)$, which has a finite mean by P3, @prop:brown-exit. The function $h$ is not defined at $0$, so multiply it by a $C^2$ function that is $1$ for $r \le \lvert y \rvert \le R$ and $0$ for $\lvert y \rvert \le \frac r2$ and $\lvert y \rvert \ge 2R$. The product $f$ is in $C^2$ with compact support, and $\Delta f(B_s) = 0$ for $s \le \tau$. By @thm:ctm-dynkin, $h(\lvert x \rvert) = q \, h(r) + (1 - q) \, h(R)$ with $q = \mathbb{P}_x(S_r < S_R)$.
+1. Let $\tau = S_r \wedge S_R$. It is at most the exit time of the first coordinate from $(-R, R)$, which has a finite mean by @prop:brown-exit. The function $h$ is not defined at $0$, so multiply it by a $C^2$ function that is $1$ for $r \le \lvert y \rvert \le R$ and $0$ for $\lvert y \rvert \le \frac r2$ and $\lvert y \rvert \ge 2R$. The product $f$ is in $C^2$ with compact support, and $\Delta f(B_s) = 0$ for $s \le \tau$. By @thm:ctm-dynkin, $h(\lvert x \rvert) = q \, h(r) + (1 - q) \, h(R)$ with $q = \mathbb{P}_x(S_r < S_R)$.
 2. Let $R \to \infty$. Then $h(R) \to \infty$, and $S_R \to \infty$ since the path is bounded on bounded intervals. So $\mathbb{P}_x(S_r < \infty) = 1$ for $\lvert x \rvert > r$. For $n \in \mathbb{N}$ the path after $n$ is a Brownian motion with the start $B_n$. So almost surely it is in the ball $\{\lvert y \rvert \le r\}$ at some time $t \ge n$, and this holds for all $n$ together. The same is true for the ball with another centre. Each nonempty open set contains one of the countably many balls with a rational centre and a rational radius.
 3. We may take $y = 0$. First let the start be $x \ne 0$ and $d = 2$. A path that visits $0$ before $S_R$ crosses each sphere of radius $r < \lvert x \rvert$ before, so $\mathbb{P}_x(S_0 < S_R) \le \frac{\ln R - \ln \lvert x \rvert}{\ln R - \ln r} \to 0$ for $r \to 0$. Let $R \to \infty$: $\mathbb{P}_x(S_0 < \infty) = 0$. For any start, $B_{1/n} \ne 0$ almost surely, so the path after $\frac1n$ almost surely does not visit $0$. Take the union over $n$. For $d \ge 3$ look at the first two coordinates.
 4. In part 1 let $R \to \infty$: $\mathbb{P}_x(S_r < \infty) = (r/\lvert x \rvert)^{d-2}$ for $\lvert x \rvert > r$. For $R > \max(r, \lvert x \rvert)$ the time $S_R$ is finite, and by the strong Markov property the path after $S_R$ visits $\{\lvert y \rvert \le r\}$ with the probability $(r/R)^{d-2}$. So the probability that $B$ is in this ball at arbitrarily large times is at most $(r/R)^{d-2}$ for all these $R$, hence it is $0$. Take $r = 1, 2, \ldots$.

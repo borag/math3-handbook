@@ -1,14 +1,14 @@
 ---
 title: Phép đánh dấu và định lý Campbell
 source: content/P4-stochastic-processes/05-poisson-processes/05-ppp-campbell.md
-source_hash: "deaecae2"
+source_hash: "2bd6f680"
 translator: agent
 reviewed_by: ""
 ---
 
 Một trận động đất có một thời điểm và một độ lớn, và một khoản bồi thường gửi tới công ty bảo hiểm có một thời điểm và một số tiền. Ta gắn cho mỗi điểm $X_i$ một dấu ngẫu nhiên $Y_i$ trong một không gian Ba Lan thứ hai $M$. Phân phối của dấu có thể phụ thuộc vào vị trí của điểm, thông qua một hạch xác suất $K$ từ $S$ tới $M$ (@def:cexp-kernel).
 
-::: theorem thm:ppp-marking (Định lý đánh dấu)
+::: theorem thm:ppp-marking (Định lý đánh dấu) {lean="none: định lý đánh dấu cần phiếm hàm Laplace của một quá trình Poisson, mà Lean chưa có"}
 Cho $N$ là một quá trình điểm Poisson trên $S$ với các điểm $X_i$ và cường độ $\Lambda$. Giả sử rằng, khi biết $\kappa, X_1, X_2, \ldots$, các dấu $Y_1, Y_2, \ldots$ độc lập có điều kiện và $Y_i$ có phân phối $K(X_i, \cdot)$. Khi đó các cặp $(X_i, Y_i)$ tạo thành một quá trình điểm Poisson trên $S \times M$ với cường độ $\hat\Lambda$ cho bởi
 $$ \hat\Lambda(A \times B) = \int_A K(x, B) \, \Lambda(dx) . $$ {#eq:ppp-marked-intensity}
 Nếu $K(x, \cdot) = \nu$ với mỗi $x$ thì $\hat\Lambda = \Lambda \otimes \nu$.
@@ -20,7 +20,7 @@ Với một tập Borel $C \subseteq S \times M$, đặt $\hat\Lambda(C) = \int 
 Gọi $\hat N$ là quá trình điểm của các cặp, và đặt $e^{-F(x)} = \int e^{-g(x, y)} \, K(x, dy) \in [0, 1]$, với $F(x) = \infty$ khi tích phân bằng $0$. Khi đã biết các điểm, các dấu là độc lập, nên
 $$ \mathbb{E}\Big[\exp\Big(-\int g \, d\hat N\Big) \Bigm| \kappa, X_1, X_2, \ldots\Big] = \prod_{i=1}^{\kappa} e^{-F(X_i)} = \exp\Big(-\int F \, dN\Big) . $$
 Với $\kappa = \infty$, ta dùng các tích hữu hạn và định lý hội tụ bị trội. Theo @eq:ppp-laplace,
-$$ L_{\hat N}(g) = \exp\Big(-\int (1 - e^{-F(x)}) \, \Lambda(dx)\Big) = \exp\Big(-\int \int (1 - e^{-g(x, y)}) \, K(x, dy) \, \Lambda(dx)\Big) = \exp\Big(-\int (1 - e^{-g}) \, d\hat\Lambda\Big) . $$
+$$ \begin{aligned} L_{\hat N}(g) &= \exp\Big(-\int (1 - e^{-F(x)}) \, \Lambda(dx)\Big) \\ &= \exp\Big(-\int \int (1 - e^{-g(x, y)}) \, K(x, dy) \, \Lambda(dx)\Big) \\ &= \exp\Big(-\int (1 - e^{-g}) \, d\hat\Lambda\Big) . \end{aligned} $$
 Theo @prop:ppp-laplace, $\hat N$ là một quá trình điểm Poisson với cường độ $\hat\Lambda$.
 :::
 
@@ -63,6 +63,9 @@ Phần 4 là @prop:ppp-laplace.
 *Phần 3, sự hội tụ.* Đặt $W = \sum_i \lvert f(X_i) \rvert \in [0, \infty]$. Khi $\theta \downarrow 0$ ta có $e^{-\theta W} \to \mathbf{1}\{W < \infty\}$, nên theo @eq:ppp-laplace và định lý hội tụ bị trội, $\mathbb{P}(W < \infty) = \lim_{\theta \downarrow 0} \exp(-\int (1 - e^{-\theta \lvert f \rvert}) \, d\Lambda)$. Với $0 < \theta \le 1$ và $a \ge 0$, ta có $1 - e^{-\theta a} \le \min(a, 1)$. Nếu $\int \min(\lvert f \rvert, 1) \, d\Lambda < \infty$ thì định lý hội tụ bị trội cho giới hạn $e^0 = 1$. Mặt khác $1 - e^{-\theta a} \ge (1 - e^{-\theta}) \min(a, 1)$: với $a \ge 1$ điều này là rõ ràng, và với $a \le 1$ thì vế trái lõm theo $a$, với dấu bằng tại $a = 0$ và $a = 1$. Vậy nếu $\int \min(\lvert f \rvert, 1) \, d\Lambda = \infty$ thì vế phải bằng $0$ với mỗi $\theta$.
 
 *Phần 3, hàm đặc trưng.* Cho $f = \sum_j a_j \mathbf{1}_{A_j}$ là hàm đơn giản với các $A_j$ rời nhau có khối lượng hữu hạn. Theo @prop:chf-table và tính độc lập, vế trái của @eq:ppp-campbell-chf là $\prod_j \exp(\Lambda(A_j)(e^{i \theta a_j} - 1))$, chính là vế phải. Với một hàm $f$ tổng quát, lấy các hàm đơn giản $f_n \to f$ với $\lvert f_n \rvert \le \lvert f \rvert$. Các tập trên đó $f_n$ nhận một giá trị khác không có khối lượng hữu hạn, vì $\int \min(\lvert f_n \rvert, 1) \, d\Lambda < \infty$. Trên biến cố $W < \infty$, ta có $\sum_i f_n(X_i) \to \sum_i f(X_i)$ theo định lý hội tụ bị trội cho tổng. Vậy các vế trái hội tụ. Ở vế phải, $\lvert e^{i \theta f_n} - 1 \rvert \le \min(2, \lvert \theta f_n \rvert) \le (2 + \lvert \theta \rvert) \min(\lvert f \rvert, 1)$, và định lý hội tụ bị trội lại áp dụng được.
+:::
+
+::: lean thm:ppp-campbell
 :::
 
 ::: example ex:ppp-shot-noise (Nhiễu bắn)

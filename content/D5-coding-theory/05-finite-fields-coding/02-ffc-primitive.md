@@ -10,6 +10,9 @@ In both fields of @ex:ffc-bytes the byte $\texttt{02}$ is the class of $x$. It h
 A **primitive polynomial over a finite field** $\mathbb{F}_q$, of degree $m \ge 1$, is the minimal polynomial over $\mathbb{F}_q$ of a generator of the group $\mathbb{F}_{q^m}^\times$.
 :::
 
+::: lean def:ffc-primitive-polynomial
+:::
+
 Such a polynomial $f$ is monic and irreducible, and $f(0) \ne 0$. Its degree is $m$, since the powers of a generator $g$ fill $\mathbb{F}_{q^m}^\times$. The class of $x$ in $\mathbb{F}_q[x]/(f)$ is a [[multiplicative-generator|generator]], because $x \mapsto g$ gives an isomorphism with $\mathbb{F}_{q^m}$. (In A4, primitive means content 1, which is another notion.)
 
 ::: theorem thm:ffc-primitive-count (The number of primitive polynomials)
@@ -18,6 +21,9 @@ There are $\varphi(q^m - 1)/m$ primitive polynomials of degree $m$ over $\mathbb
 
 ::: proof
 Let $g$ be a generator. By @eq:ffc-minpoly the roots of its minimal polynomial are its $m$ distinct conjugates $g^{q^i}$. Since $\gcd(q^i, q^m - 1) = 1$, each of them is a generator. So the $\varphi(q^m - 1)$ generators fall into classes of $m$ conjugates, one class for each primitive polynomial of degree $m$.
+:::
+
+::: lean thm:ffc-primitive-count
 :::
 
 For $q = 2$ and $m = 1$ the only primitive polynomial is $x + 1$. For bytes, $\varphi(255) = 2 \cdot 4 \cdot 16 = 128$, so 16 of the 30 irreducible polynomials of degree 8 over $\mathbb{F}_2$ are primitive (@fig:ffc-primitive).
@@ -37,6 +43,9 @@ Let $f \in \mathbb{F}_q[x]$ be monic of degree $m \ge 1$, and let $N = q^m - 1$.
 If $f$ is primitive, the class of $x$ in $\mathbb{F}_q[x]/(f)$ is a generator, of order $N$, and both conditions hold.
 
 Conversely, let the conditions hold, and let $R = \mathbb{F}_q[x]/(f)$. The class of $x$ is a unit of $R$ whose order divides $N$ but divides no $N/\ell$. So the order is $N$, and $1, x, \dots, x^{N-1}$ are $N$ distinct units. Since $R$ has $q^m = N + 1$ elements, every nonzero element of $R$ is a unit. So $R$ is a field with $q^m$ elements, $f$ is irreducible, and $f$ is the minimal polynomial of the generator $x$.
+:::
+
+::: lean prop:ffc-primitive-test
 :::
 
 The test does not assume that $f$ is irreducible. It proves it. Condition 1 fails when $f(0) = 0$, because then $x$ is not a unit modulo $f$.
@@ -69,6 +78,9 @@ Let $g$ be a generator of $\mathbb{F}_q^\times$. For $a \ne 0$ the [[discrete-lo
 6. the product of $a$ and $b$ is $0$ if $a = 0$ or $b = 0$, and else $\mathrm{exp}[\mathrm{log}[a] + \mathrm{log}[b]]$
 :::
 
+::: lean alg:ffc-tables
+:::
+
 ```go file=examples/D5/gf/gf.go region=tables
 f.log[0] = -1 // 0 has no logarithm
 a := 1
@@ -89,6 +101,9 @@ If elements are stored by their logarithms, one more table gives sums.
 Let $g$ be a generator of $\mathbb{F}_q^\times$, and let $i$ be a residue modulo $q - 1$ with $g^i \ne -1$. The **Zech logarithm** $Z(i)$ is the residue modulo $q - 1$ with $g^{Z(i)} = 1 + g^i$.
 :::
 
+::: lean def:ffc-zech
+:::
+
 Exactly one residue has no Zech logarithm. It is $(q - 1)/2$ for odd $q$, since $-1$ is the element of order 2. For even $q$ it is $0$, since $-1 = 1$. For $g^j \ne -g^i$ we get
 $$ g^i + g^j = g^i (1 + g^{j-i}) = g^{i + Z(j - i)} . $$ {#eq:ffc-zech-sum}
 
@@ -100,7 +115,7 @@ Let $g^3 = g + 1$ in $\mathbb{F}_8$. Then $Z(1), \dots, Z(6)$ are $3, 6, 1, 5, 4
 
 A5 defined the register of a polynomial over $\mathbb{F}_2$. Over $\mathbb{F}_q$ the register of $f = x^m + f_{m-1} x^{m-1} + \dots + f_0$ has $m$ cells with elements of $\mathbb{F}_q$. As in @def:ffld-lfsr, a state $(s_0, \dots, s_{m-1})$ is the class of $s_0 + s_1 x + \dots + s_{m-1} x^{m-1}$ modulo $f$. One step multiplies it by $x$. So the new cell $0$ is $-f_0 s_{m-1}$, and the new cell $i \ge 1$ is $s_{i-1} - f_i s_{m-1}$. The period of a state is the least number of steps, at least 1, that brings it back. @fig:ffc-lfsr shows a register and its longest cycle.
 
-::: theorem thm:ffc-lfsr-primitive (Registers with the longest period)
+::: theorem thm:ffc-lfsr-primitive (Registers with the longest period) {lean="none: needs the order of a polynomial as the period of every state of its register; the proof is long"}
 Let $f \in \mathbb{F}_q[x]$ be monic of degree $m \ge 1$ with $f(0) \ne 0$. The following are equivalent:
 
 1. $f$ is primitive;

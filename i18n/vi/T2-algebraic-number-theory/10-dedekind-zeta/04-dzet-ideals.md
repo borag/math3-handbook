@@ -1,7 +1,7 @@
 ---
 title: "Đếm các iđêan"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/04-dzet-ideals.md
-source_hash: "cdf251ee"
+source_hash: "4157e1c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ $$ v(F_\eta) = v(\Phi_\eta(W)) = \int_W \pi^{r_2}nR_K\rho^{n-1} = \pi^{r_2}R_K .
 Có $2^{r_1}$ cách chọn các dấu.
 :::
 
+::: lean lem:dzet-cone
+:::
+
 Tập $F_1$ đến gần $0$, nơi lôgarit không phải là một ánh xạ Lipschitz. Tọa độ $\rho$ tránh được điều đó, vì $\Phi_\eta$ trơn cả tại $\rho = 0$.
 
 ::: example ex:dzet-cones (Ba nón)
@@ -65,6 +68,9 @@ Nón $F$ cho $\mathbb{Q}(\sqrt2)$ và dàn $j_K(\mathbb{Z}[\sqrt2])$. Phần đ�
 
 ::: definition def:dzet-counting-function (Hàm đếm iđêan)
 Với một trường số $K$ và một số thực $X > 0$, cho $I_K(X)$ là số các iđêan khác không $\mathfrak{a}$ của $\mathcal{O}_K$ với $\operatorname{N}\mathfrak{a} \leq X$. Hàm $I_K$ là **hàm đếm iđêan** của $K$. Với một lớp iđêan $C$, cho $I_C(X)$ là số các iđêan như vậy nằm trong $C$.
+:::
+
+::: lean def:dzet-counting-function
 :::
 
 Các số này hữu hạn theo @prop:idfn-finite. Ta đặt
@@ -86,6 +92,9 @@ $$ \frac{2^{r_1}\pi^{r_2}R_K}{2^{-r_2}\sqrt{\lvert d_K\rvert}\operatorname{N}\ma
 Sai số nhiều nhất là một hằng số nhân $t^{n-1} = (X\operatorname{N}\mathfrak{b})^{1-1/n}$. Ta chia cho $w_K$. Có hữu hạn lớp (@thm:fcls-finite), nên một hằng số $A$ là đủ cho tất cả. Khẳng định cuối là tổng theo $h_K$ lớp.
 :::
 
+::: lean thm:dzet-ideal-count
+:::
+
 Số hạng chính không phụ thuộc vào lớp. Vậy trong giới hạn, mỗi lớp trong $h_K$ lớp chứa cùng một phần các iđêan.
 
 ::: example ex:dzet-cbrt2-count (Các iđêan của $\mathbb{Z}[\sqrt[3]2]$)
@@ -105,7 +114,7 @@ Số các iđêan của $\mathbb{Z}[\sqrt[3]2]$ có chuẩn nhiều nhất là $
 
 Phép đếm không cần một danh sách các iđêan. Một phép sàng đưa vào lần lượt từng iđêan nguyên tố tìm được số $a_m$ các iđêan có chuẩn $m$ cho mọi $m \leq X$ cùng một lúc.
 
-::: algorithm alg:dzet-ideal-count (Số các iđêan có mỗi chuẩn)
+::: algorithm alg:dzet-ideal-count (Số các iđêan có mỗi chuẩn) {lean="none: đặc tả của thuật toán là phép đếm các iđêan có chuẩn bị chặn cùng với số hạng sai số, và phát biểu Lean bỏ qua số hạng sai số"}
 Đầu vào: một đa thức monic bất khả quy $f \in \mathbb{Z}[x]$ có một nghiệm $a$ sao cho $\mathbb{Z}[a]$ là vành các số nguyên của $K = \mathbb{Q}(a)$, và một số nguyên $X \geq 1$. Đầu ra: các số $a_1, \dots, a_X$ các iđêan có chuẩn $1, \dots, X$.
 
 ```go file=examples/T2/zeta/zeta.go region=ideals

@@ -1,7 +1,7 @@
 ---
 title: "Lũy đẳng"
 source: content/D5-coding-theory/06-cyclic-codes/05-cycc-idempotent.md
-source_hash: "11124f08"
+source_hash: "04981bd8"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ và nhân tử thứ $i$ là một trường có $q^{\deg f_i}$ phần tử. M�
 
 ::: proof
 Với $i \ne j$, các đa thức $f_i$ và $f_j$ có ước chung lớn nhất bằng 1, nên các iđêan $(f_i)$ đôi một nguyên tố cùng nhau (@prop:ufd-pid-bezout). Giao của chúng gồm các bội chung, nên nó bằng $(x^n - 1)$. [[ring-chinese-remainder|Định lý phần dư Trung Hoa cho vành]] cho đẳng cấu này (@thm:rcrt-crt). Mỗi nhân tử là một trường, vì $f_i$ bất khả quy (@prop:rquo-irreducible-maximal). Một từ $c$ thuộc $C$ đúng khi $g$ chia hết $c(x)$. Vì $g$ là tích của các $f_i$ phân biệt, điều này xảy ra đúng khi mỗi đa thức đó chia hết $c(x)$.
+:::
+
+::: lean prop:cycc-crt
 :::
 
 Với $\gcd(n, q) > 1$, mệnh đề không còn đúng. Chẳng hạn, $1 + x$ khác 0 trong $R_2$ trên $\mathbb{F}_2$, nhưng bình phương $1 + x^2$ của nó bằng 0. Điều này không thể xảy ra trong một tích các trường. Với $n = 7$ và $q = 2$, xem @fig:cycc-crt.
@@ -43,10 +46,16 @@ Nếu $e'$ có cùng tính chất thì $e = e' e$, vì $e \in C$, và $e e' = e'
 Với $c = e$, ta được $e^2 = e$. Mỗi $c \in C$ bằng $ec$, nên $C$ nằm trong iđêan của $e$, và iđêan này nằm trong $C$. Nếu $ec = c$ thì $c \in C$, vì nó là một bội của $e$. Cuối cùng, cho $f$ là một lũy đẳng sinh ra $C$. Mỗi $c \in C$ bằng $uf$ với một $u$ nào đó, nên $fc = uf^2 = uf = c$. Theo tính duy nhất, $f = e$.
 :::
 
+::: lean thm:cycc-idempotent
+:::
+
 Với mã không, $e = 0$, và với toàn không gian, $e = 1$.
 
 ::: definition def:cycc-idempotent (Lũy đẳng sinh)
 Cho $\gcd(n, q) = 1$. **Lũy đẳng sinh** của một mã cyclic $C$ là lũy đẳng $e$ trong @thm:cycc-idempotent.
+:::
+
+::: lean def:cycc-idempotent
 :::
 
 ::: algorithm alg:cycc-idempotent (Lũy đẳng sinh)
@@ -54,6 +63,9 @@ Cho $\gcd(n, q) = 1$. **Lũy đẳng sinh** của một mã cyclic $C$ là lũy 
 2. $h \leftarrow (x^n - 1)/g$
 3. tìm $a$ và $b$ với $ag + bh = 1$ bằng thuật toán Euclid (@alg:ffc-poly)
 4. trả về $ag \bmod (x^n - 1)$
+:::
+
+::: lean alg:cycc-idempotent
 :::
 
 ::: example ex:cycc-idempotent-seven (Lũy đẳng của mã độ dài 7)

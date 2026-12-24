@@ -4,7 +4,7 @@ title: Fields and other processes
 
 The time can be replaced by a point of a square or a cube. A family $(X_t)$ indexed by $t \in [0, 1]^d$ is often called a random field. One path is then a random surface over $[0, 1]^d$. The chaining is the same, but a grid of the mesh $2^{-n}$ now has about $2^{nd}$ steps, and the moment condition must pay for all of them.
 
-::: theorem thm:bmc-chentsov-fields (Kolmogorov-Chentsov theorem on the cube)
+::: theorem thm:bmc-chentsov-fields (Kolmogorov-Chentsov theorem on the cube) {lean="none: the Kolmogorov-Chentsov theorem on the cube is not in Mathlib"}
 Let $(X_t)_{t \in [0, 1]^d}$ be a family of real random variables, and suppose that there are $\alpha, \beta, C > 0$ with
 $$ \mathbb{E} \lvert X_t - X_s \rvert^\alpha \le C \lvert t - s \rvert^{d + \beta} \qquad \text{for all } s, t \in [0, 1]^d . $$ {#eq:bmc-field-moment}
 Then $X$ has a modification $\tilde X$ such that every path $t \mapsto \tilde X_t$ is Hölder continuous on $[0, 1]^d$ of each order $\gamma \in (0, \beta/\alpha)$.
@@ -24,7 +24,7 @@ because $2^{-m} \le 2r \le 2 \lvert t - s \rvert$. If $r = 1$, go through the mi
 
 The space of parameters enters through the number $d$ only. A large $d$ asks for high moments. Gaussian processes have all moments, and for them a bound on the variance of the increments is enough.
 
-::: corollary cor:bmc-continuous-examples (Continuous Gaussian processes)
+::: corollary cor:bmc-continuous-examples (Continuous Gaussian processes) {lean="none: the proof rests on the Kolmogorov-Chentsov theorem on the cube, which is not in Lean yet"}
 1. Let $(X_t)_{t \in [0, 1]^d}$ be a Gaussian process with the mean $0$, and suppose that $\mathbb{E}(X_t - X_s)^2 \le c \, \lvert t - s \rvert^{2H}$ for all $s, t$, with constants $c > 0$ and $H \in (0, 1]$. Then $X$ has a modification whose paths are Hölder continuous of each order below $H$.
 2. The Brownian sheet, the Gaussian process on $[0, 1]^d$ with the mean $0$ and the covariance $\prod_i \min(s_i, t_i)$, has a modification with Hölder continuous paths of each order below $\frac12$.
 3. The stationary Ornstein-Uhlenbeck process, the Gaussian process on $[0, \infty)$ with the mean $0$ and the covariance $e^{-\lambda \lvert t - s \rvert}$, $\lambda > 0$, has a modification with Hölder continuous paths on each $[0, T]$ of each order below $\frac12$.
@@ -36,7 +36,7 @@ The space of parameters enters through the number $d$ only. A large $d$ asks for
 $$ \mathbb{E} \lvert X_t - X_s \rvert^{2m} = (2m - 1)!! \, \big(\mathbb{E} (X_t - X_s)^2\big)^m \le (2m - 1)!! \, c^m \, \lvert t - s \rvert^{2mH} . $$ {#eq:bmc-gauss-moment}
 For $2mH > d$ this is @eq:bmc-field-moment with $\alpha = 2m$ and $\beta = 2mH - d$. The theorem gives the orders below $\beta/\alpha = H - \frac{d}{2m}$, and this tends to $H$ as $m \to \infty$. The modifications for different $m$ are continuous, so they are indistinguishable. Outside one null set all of them agree, and there we have all orders below $H$. On the null set put the path equal to $0$.
 
-2. Let $R_t = [0, t_1] \times \cdots \times [0, t_d]$, and let $\lvert A \rvert$ be the volume of $A$. The covariance is $\lvert R_s \cap R_t \rvert = \int \mathbf{1}_{R_s} \mathbf{1}_{R_t}$, so it is positive semidefinite as in P3, @eq:brown-min-psd, and the process exists by @cor:kext-existence. Its increments have
+2. Let $R_t = [0, t_1] \times \cdots \times [0, t_d]$, and let $\lvert A \rvert$ be the volume of $A$. The covariance is $\lvert R_s \cap R_t \rvert = \int \mathbf{1}_{R_s} \mathbf{1}_{R_t}$, so it is positive semidefinite as in @eq:brown-min-psd, and the process exists by @cor:kext-existence. Its increments have
 $$ \mathbb{E} (X_t - X_s)^2 = \lvert R_t \rvert + \lvert R_s \rvert - 2 \lvert R_s \cap R_t \rvert = \lvert R_s \setminus R_t \rvert + \lvert R_t \setminus R_s \rvert \le \sum_{i=1}^d \lvert t_i - s_i \rvert \le \sqrt d \, \lvert t - s \rvert . $$ {#eq:bmc-sheet-increment}
 Indeed, a point $u$ in one of the two boxes and not in the other has some $u_i$ between $s_i$ and $t_i$, and the slab of these points in $[0, 1]^d$ has the volume $\lvert t_i - s_i \rvert$. So part 1 applies with $H = \frac12$.
 

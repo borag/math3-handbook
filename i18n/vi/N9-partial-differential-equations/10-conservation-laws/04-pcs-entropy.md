@@ -1,7 +1,7 @@
 ---
 title: "Các nghiệm entropy của Kruzkov"
 source: content/N9-partial-differential-equations/10-conservation-laws/04-pcs-entropy.md
-source_hash: "3dfe4c5f"
+source_hash: "2511a498"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $$ \iint \big( |u - k| \, \psi_t + Q(u, k) \, \psi_x \big) \, dx \, dt \ge 0 ; $
 2. với mỗi $R > 0$, $\int_{-R}^R |u(x, t) - g(x)| \, dx \to 0$ khi $t \to 0$ với hầu hết $t$.
 :::
 
+::: lean def:pcs-entropy-solution
+:::
+
 Phần 2 nói dữ kiện được nhận theo nghĩa nào. Phần 1 chứa phương trình. Nếu $|u| \le B$ và $k = B$ thì $|u - k| = B - u$ và $Q(u, k) = f(B) - f(u)$. Các hằng số cho tích phân bằng $0$, và @eq:pcs-entropy trở thành $\iint (u\psi_t + f(u)\psi_x) \le 0$. Với $k = -B$, ta được $\ge 0$. Vậy đẳng thức đúng với $\psi \ge 0$. Mỗi hàm thử là hiệu của hai hàm như vậy: nếu $0 \le \omega \in C^1$ có giá compact và $\omega \ge |\psi|$ thì $\psi = (\psi + \omega) - \omega$. Theo @lem:pcs-start, mọi nghiệm entropy đều là một nghiệm tích phân.
 
 Các hằng số là nghiệm entropy, theo phép lấy tích phân từng phần. Hai công thức ngắn sẽ có ích. Với $\max$ và $\min$ của hai số,
@@ -40,7 +43,7 @@ $$ |u - k| = \max(u, k) - \min(u, k) , \qquad Q(u, k) = f(\max(u, k)) - f(\min(u
 
 ## Những bước nhảy nào là nghiệm entropy
 
-::: proposition prop:pcs-entropy-jump (Các bước nhảy trong một nghiệm entropy)
+::: proposition prop:pcs-entropy-jump (Các bước nhảy trong một nghiệm entropy) {lean="none: needs the divergence theorem on the two sides of a C1 curve in the plane, which Mathlib does not have"}
 Cho $f \in C^1(\mathbb{R})$, và cho $u$ có một bước nhảy dọc theo đường cong $x = \sigma(t)$ trong $D$. Khi đó @eq:pcs-entropy đúng với mọi $k$ và mọi hàm thử $\psi \ge 0$ trên $D$ khi và chỉ khi hai điều kiện đúng tại mỗi điểm của đường cong trong $D$. Điều kiện thứ nhất là điều kiện Rankine-Hugoniot. Điều kiện thứ hai là, với mọi $k$ nằm giữa $u_-$ và $u_+$,
 $$ f(k) \le f(u_-) + \sigma'(k - u_-) \ \text{ nếu } u_- > u_+ , \qquad f(k) \ge f(u_-) + \sigma'(k - u_-) \ \text{ nếu } u_- < u_+ . $$ {#eq:pcs-chord}
 :::

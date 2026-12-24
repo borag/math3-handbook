@@ -1,7 +1,7 @@
 ---
 title: "Bài toán Riemann và thời gian dài"
 source: content/N9-partial-differential-equations/10-conservation-laws/07-pcs-riemann.md
-source_hash: "c0c901f8"
+source_hash: "b07bcfa9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bài toán @eq:pcs-law với dữ kiện
 $$ g(x) = u_- \ \text{ khi } x < 0 , \qquad g(x) = u_+ \ \text{ khi } x > 0 $$ {#eq:pcs-riemann-data}
 với hai số $u_-$ và $u_+$ là **bài toán Riemann**. Dữ kiện trông giống nhau ở mọi tỉ lệ, nên nghiệm chỉ phụ thuộc vào $\frac xt$. Đó là viên gạch để xây dựng các nghiệm dài hơn và phương pháp số trong @sec:pcs-godunov.
 
-::: theorem thm:pcs-riemann (Bài toán Riemann)
+::: theorem thm:pcs-riemann (Bài toán Riemann) {lean="none: needs the entropy solution theory with jumps and fans, which Mathlib does not have"}
 Cho $f \in C^1(\mathbb{R})$ lồi ngặt. Nghiệm entropy với dữ kiện @eq:pcs-riemann-data là
 
 1. hằng số, nếu $u_- = u_+$;
@@ -68,12 +68,12 @@ Với $t > 1$, phương trình này có đúng một nghiệm $z \in (0, \pi)$, 
 
 Trong @ex:pcs-box, độ cao giảm như $\frac{1}{\sqrt t}$. Đây là một sự kiện tổng quát.
 
-::: proposition prop:pcs-decay (Sự suy giảm)
+::: proposition prop:pcs-decay (Sự suy giảm) {lean="none: needs the Lax-Oleinik formula, which Mathlib does not have"}
 Cho $f \in C^2(\mathbb{R})$ với $f'' \ge \theta > 0$, cho $g$ bị chặn và khả tích, và cho $u$ là nghiệm @eq:pcs-lax-oleinik. Khi đó với mọi $t > 0$ và $x \notin N_t$
 $$ |u(x, t)| \le \Big( \frac{2}{\theta t} \int_{-\infty}^\infty |g(y)| \, dy \Big)^{1/2} . $$ {#eq:pcs-decay}
 :::
 
-Ý tưởng của chứng minh: nếu $u(x, t) = w > 0$ thì theo @eq:pcs-one-sided, $u$ không thể nhỏ ngay bên trái $x$. Các giá trị ở đó tạo thành ít nhất một tam giác với chiều cao $w$ và đáy $\theta tw$. Diện tích $\frac12 \theta tw^2$ của nó không vượt quá $\int |u(y, t)| \, dy \le \int |g| \, dy$. @exr:pcs-decay-proof yêu cầu các chi tiết. Với dữ kiện $1$ trên $[0, 1]$, chặn này là $\sqrt{2/t}$, nên hằng số là tốt nhất.
+Ý tưởng của chứng minh: nếu $u(x, t) = w > 0$ thì theo @eq:pcs-one-sided, $u$ không thể nhỏ ngay bên trái $x$. Các giá trị ở đó tạo thành ít nhất một tam giác với chiều cao $w$ và đáy $\theta tw$. Diện tích $\frac12 \theta tw^2$ của nó không vượt quá $\int |u(y, t)| \, dy \le \int |g| \, dy$. @exr:pcs-decay-proof yêu cầu các chi tiết. Với dữ kiện $1$ trên $[0, 1]$, cận này là $\sqrt{2/t}$, nên hằng số là tốt nhất.
 
 Với dữ kiện có giá compact, sau một thời gian dài, nghiệm của phương trình Burgers gần bằng $\frac xt$ giữa hai sóng xung kích, và bằng $0$ ở bên ngoài. Đồ thị trông giống chữ N, và hàm này được gọi là một [sóng N]{.idx}. @fig:pcs-n-wave cho một ví dụ, và trong @exr:pcs-lax1957 bạn sẽ chứng minh điều đó. Chỉ có hai con số của dữ kiện còn tồn tại.
 

@@ -12,7 +12,7 @@ is a nonarchimedean absolute value on $K$. Let $K_{\mathfrak{p}}$ be the complet
 
 For $x \in \mathbb{Q}$ we have $v_{\mathfrak{p}}(x) = e\,v_p(x)$ and $\operatorname{N}\mathfrak{p} = p^f$, so $\lvert x \rvert_{\mathfrak{p}} = \lvert x \rvert_p^{ef}$. Hence the closure of $\mathbb{Q}$ in $K_{\mathfrak{p}}$ is $\mathbb{Q}_p$.
 
-::: theorem thm:padl-local-degree (The local degree)
+::: theorem thm:padl-local-degree (The local degree) {lean="none: the local degree as e times f needs the completion at a prime as a field extension of the p-adic numbers, and Mathlib has the adic completion but not this degree"}
 The field $K_{\mathfrak{p}}$ is an extension of $\mathbb{Q}_p$ of degree $ef$. The ring $\mathcal{O}_{\mathfrak{p}}$ is a free $\mathbb{Z}_p$-module of rank $ef$, and it is the integral closure of $\mathbb{Z}_p$ in $K_{\mathfrak{p}}$.
 :::
 
@@ -30,7 +30,7 @@ The field $K_{\mathfrak{p}}$ is an extension of $\mathbb{Q}_p$ of degree $ef$. T
 
 The theorem of Kummer and Dedekind factors a polynomial modulo $p$, and it leaves out the primes that divide the index. Over $\mathbb{Q}_p$ there is no exception.
 
-::: theorem thm:padl-factors (Primes as factors)
+::: theorem thm:padl-factors (Primes as factors) {lean="none: the proof uses the formula for the local degree, which Mathlib does not have"}
 Let $K = \mathbb{Q}(a)$, let $h(x)$ be the minimal polynomial of $a$ over $\mathbb{Q}$, and let $p$ be a prime number. For each prime $\mathfrak{p}$ of $K$ over $p$ let $h_{\mathfrak{p}}(x)$ be the minimal polynomial of $a \in K_{\mathfrak{p}}$ over $\mathbb{Q}_p$. Then
 $$ h(x) = \prod_{\mathfrak{p} \mid p} h_{\mathfrak{p}}(x) . $$ {#eq:padl-factors}
 The factors are different and irreducible, and $h_{\mathfrak{p}}(x)$ has the degree $e(\mathfrak{p}/p)f(\mathfrak{p}/p)$.
@@ -65,6 +65,9 @@ An embedding $\sigma \colon K \to \mathbb{C}$ gives the absolute value $\lvert \
 
     *Uniqueness.* Let $\lvert \sigma(x) \rvert = \lvert \tau(x) \rvert^s$ for all $x \in K$. With $x = 2$ we get $s = 1$. We compare $\lvert \sigma(a + 1) \rvert^2$ and $\lvert \tau(a + 1) \rvert^2$ and see that $\sigma(a)$ and $\tau(a)$ have the same real part. So they are equal or conjugate.
 2. It is enough to take $x \in \mathcal{O}_K$, since every element of $K^\times$ is a quotient of such elements. Only the primes that divide $(x)$ have $\lvert x \rvert_{\mathfrak{p}} \neq 1$. The norm of ideals is multiplicative (@thm:idfn-norm-multiplicative). So the product over all primes is $1/\operatorname{N}(x\mathcal{O}_K)$, and this is $1/\lvert \operatorname{N}(x) \rvert$ by @prop:idfn-norm-principal. The product over the embeddings is $\lvert \operatorname{N}(x) \rvert$ by @prop:nrmd-embeddings.
+:::
+
+::: lean thm:padl-places
 :::
 
 So the places of $K$ lie over the places of $\mathbb{Q}$, and over each of them the local degrees have the sum $n$ (@fig:padl-places). For $\infty$ this is $r_1 + 2r_2 = n$ with $r_1$ real embeddings and $r_2$ pairs of complex ones.

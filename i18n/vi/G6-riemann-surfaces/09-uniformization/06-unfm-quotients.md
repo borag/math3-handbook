@@ -1,7 +1,7 @@
 ---
 title: "Thương của ba mô hình"
 source: content/G6-riemann-surfaces/09-uniformization/06-unfm-quotients.md
-source_hash: "3878cd5a"
+source_hash: "6fb8fc97"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một mặt Riemann không đơn liên có một không gian phủ đơn liên, 
 
 ## Phủ bởi một mô hình
 
-::: lemma lem:unfm-cover (Các phủ của mặt Riemann)
+::: lemma lem:unfm-cover (Các phủ của mặt Riemann) {lean="none: Mathlib có ánh xạ phủ nhưng không nâng cấu trúc đa tạp phức dọc theo chúng"}
 Cho $X$ là một mặt Riemann và $\pi \colon Y \to X$ là một ánh xạ phủ với $Y$ liên thông. Khi đó $Y$ có đúng một cấu trúc phức làm cho $\pi$ chỉnh hình. Với cấu trúc đó, $Y$ là một mặt Riemann, $\pi$ song chỉnh hình địa phương, và mỗi phép nâng liên tục lên $Y$ của một ánh xạ chỉnh hình vào $X$ đều chỉnh hình.
 :::
 
@@ -20,7 +20,7 @@ Cho $U_1, U_2, \dots$ là đếm được các đĩa tọa độ được phủ 
 Hai điểm của $Y$ có ảnh khác nhau có các lân cận rời nhau, vì $X$ Hausdorff, còn hai điểm có cùng ảnh nằm trên các lá rời nhau. Còn phải tìm một cơ sở đếm được. Mỗi lá có một cơ sở như vậy, nên chỉ cần chứng minh rằng chỉ có đếm được lá. Một lá cho trước $V$ giao nhiều nhất đếm được lá nằm trên $U_m$, vì chúng cắt ra từ $V$ các tập mở rời nhau. Vậy các lá có thể đạt tới từ một lá bằng một chuỗi hữu hạn, trong đó hai lá kề nhau thì giao nhau, chỉ có đếm được. Hợp của chúng là tập mở, và hợp của các lá còn lại cũng vậy. Vì $Y$ liên thông nên không có lá nào còn lại.
 :::
 
-::: theorem thm:unfm-quotients (Mặt Riemann như các thương)
+::: theorem thm:unfm-quotients (Mặt Riemann như các thương) {lean="none: chứng minh dùng định lý đơn trị hóa và cấu trúc được nâng lên một phủ, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann.
 1. Có một ánh xạ phủ chỉnh hình $\pi \colon M \to X$, trong đó $M$ là một trong ba mặt $\mathbb{P}^1$, $\mathbb{C}$ và $\mathbb{D}$. Mô hình $M$ được xác định bởi $X$.
 2. Cho $\Gamma$ là nhóm các tự đẳng cấu $g$ của $M$ với $\pi \circ g = \pi$. Nhóm này tác động bằng một tác động phủ, nên không có $g \neq 1$ nào trong $\Gamma$ có điểm bất động. Ánh xạ $\pi$ cho một phép đồng phôi $M/\Gamma \to X$, và $\Gamma \cong \pi_1(X)$.
@@ -37,9 +37,12 @@ Cho $X$ là một mặt Riemann.
 Một **mặt Riemann hyperbolic** là một mặt Riemann có không gian phủ đơn liên song chỉnh hình với $\mathbb{D}$.
 :::
 
+::: lean def:unfm-hyperbolic-surface
+:::
+
 ## Danh sách
 
-::: proposition prop:unfm-list (Danh sách các mặt Riemann)
+::: proposition prop:unfm-list (Danh sách các mặt Riemann) {lean="none: chứng minh dùng sự kiện mỗi mặt Riemann là thương của phủ phổ dụng của nó, điều này dựa trên định lý đơn trị hóa mà Mathlib không có"}
 Cho $X$ là một mặt Riemann.
 1. Nếu $X$ không hyperbolic thì nó song chỉnh hình với $\mathbb{P}^1$, với $\mathbb{C}$, với $\mathbb{C} \setminus \{ 0 \}$ hoặc với một xuyến $\mathbb{C}/\Lambda$.
 2. Nếu $X$ hyperbolic và $\pi_1(X)$ abel thì $\pi_1(X)$ tầm thường hoặc là nhóm cyclic vô hạn.
@@ -50,7 +53,7 @@ Cho $X$ là một mặt Riemann.
 ::: proof
 Ta dùng $\pi \colon M \to X$ và $\Gamma$ từ @thm:unfm-quotients.
 
-1. Nếu $M = \mathbb{P}^1$ thì $\Gamma$ tầm thường theo @prop:unfm-models, và $X \cong \mathbb{P}^1$. Cho $M = \mathbb{C}$. Theo cùng mệnh đề đó, $\Gamma$ gồm các phép tịnh tiến $z \mapsto z + b$. Các số $b$ tạo thành một nhóm con của $\mathbb{C}$. Vì $\Gamma$ tác động bằng một tác động phủ nên không có $b \neq 0$ nào gần $0$, và nhóm con là rời rạc. Nó là $\{ 0 \}$, một nhóm $\mathbb{Z} b$, hoặc một lưới $\Lambda$ (@exr:ell-period-group). Trong trường hợp thứ nhất, $X \cong \mathbb{C}$. Trong trường hợp thứ hai, ánh xạ $z \mapsto e^{2 \pi i z / b}$ cho $X \cong \mathbb{C} \setminus \{ 0 \}$, như trong @ex:rsurf-cylinder. Trong trường hợp thứ ba, $X \cong \mathbb{C}/\Lambda$.
+1. Nếu $M = \mathbb{P}^1$ thì $\Gamma$ tầm thường theo @prop:unfm-models, và $X \cong \mathbb{P}^1$. Cho $M = \mathbb{C}$. Theo cùng mệnh đề đó, $\Gamma$ gồm các phép tịnh tiến $z \mapsto z + b$. Các số $b$ tạo thành một nhóm con của $\mathbb{C}$. Vì $\Gamma$ tác động bằng một tác động phủ nên không có $b \neq 0$ nào gần $0$, và nhóm con là rời rạc. Nó là $\{ 0 \}$, một nhóm $\mathbb{Z} b$, hoặc một dàn $\Lambda$ (@exr:ell-period-group). Trong trường hợp thứ nhất, $X \cong \mathbb{C}$. Trong trường hợp thứ hai, ánh xạ $z \mapsto e^{2 \pi i z / b}$ cho $X \cong \mathbb{C} \setminus \{ 0 \}$, như trong @ex:rsurf-cylinder. Trong trường hợp thứ ba, $X \cong \mathbb{C}/\Lambda$.
 2. Lấy $H$ thay cho $\mathbb{D}$. Theo @prop:conf-half-plane-automorphisms, các phần tử của $\Gamma$ là $T(z) = \frac{az + b}{cz + d}$ với các hệ số thực và $ad - bc = 1$. Cho $T \in \Gamma$, $T \neq 1$. Một điểm bất động thỏa mãn $c z^2 + (d - a) z - b = 0$. Phương trình này không có nghiệm trong $H$, nên nó không có hai nghiệm liên hợp. Vậy $T$ có một hoặc hai điểm bất động trên $\mathbb{R} \cup \{ \infty \}$ và không có điểm bất động nào khác. Sau một phép liên hợp trong $\operatorname{Aut}(H)$, các điểm này là $\infty$, hoặc $0$ và $\infty$. Mỗi $S \in \Gamma$ giao hoán với $T$, nên nó hoán vị các điểm bất động của $T$.
 
    Nếu $T$ chỉ cố định $\infty$ thì $T(z) = z + b$ với $b \neq 0$ thực, và $S(z) = \lambda z + \mu$ với $\lambda > 0$. Từ $ST = TS$ ta được $\lambda b = b$, nên $S$ là một phép tịnh tiến thực. Nếu $T$ cố định $0$ và $\infty$ thì $T(z) = \kappa z$ với $\kappa > 0$ và $\kappa \neq 1$. Nếu $S$ đổi chỗ $0$ và $\infty$ thì nó có dạng $- \mu / z$ với $\mu > 0$ và cố định $i \sqrt{\mu}$. Vậy $S(z) = \mu z$ với $\mu > 0$. Trong cả hai trường hợp, $\Gamma$ đẳng cấu với một nhóm con của $\mathbb{R}$, qua $\mu \mapsto \log \mu$ trong trường hợp thứ hai. Nhóm con này rời rạc, vì $\Gamma$ tác động bằng một tác động phủ. Vậy nó là $\mathbb{Z} b$ (@exr:ell-period-group).

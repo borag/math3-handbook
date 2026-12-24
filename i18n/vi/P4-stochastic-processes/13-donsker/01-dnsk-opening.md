@@ -1,7 +1,7 @@
 ---
 title: "Bước ngẫu nhiên nhìn từ rất xa"
 source: content/P4-stochastic-processes/13-donsker/01-dnsk-opening.md
-source_hash: "2fc1d9a2"
+source_hash: "5591727f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Sau mười ván, bạn có thể nhìn đồ thị của tổng tiền lãi mà
 Cho $\xi_1, \xi_2, \ldots$ độc lập cùng phân phối với trung bình $0$ và phương sai $\sigma^2 \in (0, \infty)$, và đặt $S_k = \xi_1 + \cdots + \xi_k$, $S_0 = 0$. Bước ngẫu nhiên co giãn $\widetilde{W}_n$ là hàm liên tục trên $[0, 1]$ với
 $$ \widetilde{W}_n\big(\tfrac kn\big) = \frac{S_k}{\sigma \sqrt n} , \qquad k = 0, 1, \ldots, n , $$ {#eq:dnsk-rescaled}
 và tuyến tính trên mỗi khoảng $[\frac{k-1}{n}, \frac kn]$. Ta gọi các $\xi_k$ là các bước và $S$ là bước ngẫu nhiên.
+:::
+
+::: lean def:dnsk-rescaled-walk
 :::
 
 Thời gian co lại $n$ lần và độ cao co lại $\sigma \sqrt n$ lần. Vậy $\widetilde{W}_n(1)$ có phương sai $1$ với mọi $n$, và định lý giới hạn trung tâm nói rằng phân phối của nó tiến tới $N(0, 1)$.
@@ -35,6 +38,9 @@ func Rescale(steps []float64, sigma float64) []float64 {
 ```
 :::
 
+::: lean alg:dnsk-rescale
+:::
+
 ## Hai câu hỏi về quỹ đạo
 
 Khả năng tổng tiền lãi đạt tới $\sigma \sqrt n$ tại một thời điểm nào đó không muộn hơn $n$ là bao nhiêu? Và khả năng $\widetilde{W}_n$ ở trên $0$ trong nhiều nhất một phần mười thời gian là bao nhiêu? Cả hai câu hỏi đều nói về toàn bộ quỹ đạo. Định lý giới hạn trung tâm tại một thời điểm không trả lời được chúng. Bảng sau cho các tỉ lệ trong $20000$ trò chơi mô phỏng, từ hạt giống $1$ cho các bước $\pm 1$ và hạt giống $2$ cho các bước $E - 1$.
@@ -48,9 +54,9 @@ Khả năng tổng tiền lãi đạt tới $\sigma \sqrt n$ tại một thời 
 
 Hàng cuối thuộc về một [[brownian-motion|chuyển động Brown]] $B$ trên $[0, 1]$. Số thứ nhất của hàng này là $\mathbb{P}(\max_{t \le 1} B_t \ge 1)$ theo @cor:ctm-maximum. Số thứ hai đến từ [[arcsine-law|luật arcsin]] tại $\frac1{10}$, theo @prop:dnsk-arcsine ở dưới. Các hàng tiến gần tới hàng cuối, với cả hai trò chơi.
 
-Với các bước $\pm 1$, P3 đã chứng minh rằng các giá trị tại hữu hạn thời điểm hội tụ (P3, @prop:brown-walk-fdd). P3 cũng phát biểu mà không chứng minh rằng toàn bộ quỹ đạo hội tụ, với mọi bước có phương sai hữu hạn (P3, @prop:brown-donsker). Chương này chứng minh phát biểu đó và sử dụng nó. Giới hạn không phụ thuộc vào phân phối của các bước, nên ta có thể tính nó với loại bước nào dễ tính nhất.
+Với các bước $\pm 1$, P3 đã chứng minh rằng các giá trị tại hữu hạn thời điểm hội tụ (@prop:brown-walk-fdd). P3 cũng phát biểu mà không chứng minh rằng toàn bộ quỹ đạo hội tụ, với mọi bước có phương sai hữu hạn (@prop:brown-donsker). Chương này chứng minh phát biểu đó và sử dụng nó. Giới hạn không phụ thuộc vào phân phối của các bước, nên ta có thể tính nó với loại bước nào dễ tính nhất.
 
-Có hai con đường đến định lý. Con đường thứ nhất làm việc với các phân phối. Nó cần một không gian các quỹ đạo (@sec:dnsk-space), một điều kiện để có tính compact ở đó (@sec:dnsk-tightness), và định lý giới hạn trung tâm (@sec:dnsk-donsker). Sau đó @sec:dnsk-uses tìm các phân phối giới hạn của cực đại, của thời gian ở trên $0$ và của không điểm cuối cùng. Con đường thứ hai tìm thấy bước ngẫu nhiên bên trong quỹ đạo Brown (@sec:dnsk-skorokhod). Nó còn chuyển được cả những phát biểu đúng hầu chắc chắn, chẳng hạn luật logarit lặp (@sec:dnsk-lil).
+Có hai con đường đến định lý. Con đường thứ nhất làm việc với các phân phối. Nó cần một không gian các quỹ đạo (@sec:dnsk-space), một điều kiện để có tính compact ở đó (@sec:dnsk-tightness), và định lý giới hạn trung tâm (@sec:dnsk-donsker). Sau đó @sec:dnsk-uses tìm các phân phối giới hạn của cực đại, của thời gian ở trên $0$ và của không điểm cuối cùng. Con đường thứ hai tìm thấy bước ngẫu nhiên bên trong quỹ đạo Brown (@sec:dnsk-skorokhod). Nó còn chuyển được cả những phát biểu đúng hầu chắc chắn, chẳng hạn luật lôgarit lặp (@sec:dnsk-lil).
 
 ::: check chk:dnsk-opening
 1. Độ dốc của $\widetilde{W}_n$ trên $[\frac{k-1}{n}, \frac kn]$ là bao nhiêu? Một độ dốc điển hình thay đổi ra sao khi $n \to \infty$?

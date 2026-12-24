@@ -13,16 +13,16 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G5 | Algebraic Topology | undergraduate | 3 | G1, A4 | 500 |
 | G6 | Riemann Surfaces | undergraduate | 4 | N5, G4, G5 | 400 |
 | G7 | Algebraic Varieties | undergraduate | 4 | A7, G1 | 450 |
-| G8 | Riemannian Geometry | graduate | | G3, G4 | 450 |
+| G8 | Riemannian Geometry | graduate | | G3, G4, G5 | 450 |
 | G9 | Differential Topology | graduate | | G4, G5 | 400 |
 | G10 | Homotopy Theory | graduate | | G5, A10 | 450 |
 | G11 | Characteristic Classes | graduate | | G5, G8 | 400 |
-| G12 | Lie Groups | graduate | | G4, A9 | 450 |
+| G12 | Lie Groups | graduate | | G4, G5, A9, N7 | 450 |
 | G13 | Schemes | graduate | | G7, F6 | 500 |
 | G14 | Cohomology of Schemes | graduate | | G13, A10 | 450 |
 | G15 | Complex Geometry | graduate | | G6, G11, N11 | 450 |
 | G16 | Symplectic Geometry | graduate | | G4, G5 | 450 |
-| G17 | Geometric Group Theory | graduate | | G5 | 400 |
+| G17 | Geometric Group Theory | graduate | | G3, G5, N7 | 400 |
 | G18 | Low-Dimensional Topology | graduate | | G9, G17 | 450 |
 | G19 | Étale Cohomology | graduate | | G14 | 450 |
 | G20 | Geometric Flows | research | | G8, N11 | 450 |
@@ -266,10 +266,10 @@ code: G8
 title: Riemannian Geometry
 slug: riemannian-geometry
 level: graduate
-prereqs: [G3, G4]
+prereqs: [G3, G4, G5]
 pages: 450
 msc: [53C]
-status: planned
+status: writing
 ```
 
 **Why read it.** Riemannian geometry measures lengths and angles on a manifold, and from them curvature. This volume shows you how curvature controls the shape of a space: positive Ricci curvature forces a complete manifold to close up, and nonpositive sectional curvature makes its universal cover a copy of R^n.
@@ -282,7 +282,7 @@ status: planned
 
 **Sources.** do Carmo, Riemannian Geometry (1992); Petersen, Riemannian Geometry (2016); Lee, Introduction to Riemannian Manifolds (2018).
 
-**Mathlib.** `Mathlib/Geometry/Manifold/Riemannian` (`Basic.lean`, `PathELength.lean`), `Mathlib/Geometry/Manifold/VectorBundle` (`Riemannian.lean`, `CovariantDerivative`). There is no Levi-Civita connection and no curvature tensor yet.
+**Mathlib.** `Mathlib/Geometry/Manifold/Riemannian` (`Basic.lean`, `PathELength.lean`), `Mathlib/Geometry/Manifold/VectorBundle` (`Riemannian.lean`, `CovariantDerivative`). `CovariantDerivative/LeviCivita.lean` constructs the Levi-Civita connection. There is no curvature tensor yet.
 
 ### G9 Differential Topology
 
@@ -294,7 +294,7 @@ level: graduate
 prereqs: [G4, G5]
 pages: 400
 msc: [57R, 58E]
-status: planned
+status: writing
 ```
 
 **Why read it.** How many smooth structures can a sphere carry? This volume gives you the tools that answer such questions: transversality, Morse functions, handles and cobordism. You will see the h-cobordism theorem prove the Poincaré conjecture in high dimensions, and Milnor's exotic 7-spheres.
@@ -366,10 +366,10 @@ code: G12
 title: Lie Groups
 slug: lie-groups
 level: graduate
-prereqs: [G4, A9]
+prereqs: [G4, G5, A9, N7]
 pages: 450
 msc: [22E, 22C, 17B]
-status: planned
+status: writing
 ```
 
 **Why read it.** The symmetries of space form groups that are also manifolds: rotations, Lorentz transformations, unitary matrices. This volume shows you how the Lie algebra codes a whole Lie group, and how the compact Lie groups are classified and represented.
@@ -382,7 +382,7 @@ status: planned
 
 **Sources.** Bröcker and tom Dieck, Representations of Compact Lie Groups (1985); Knapp, Lie Groups Beyond an Introduction (2002); Hall, Lie Groups, Lie Algebras, and Representations (2015).
 
-**Mathlib.** `Mathlib/Geometry/Manifold/Algebra/LieGroup.lean`, `Mathlib/Geometry/Manifold/GroupLieAlgebra.lean`, `Mathlib/MeasureTheory/Measure/Haar`, `Mathlib/Topology/Algebra/Group`, `Mathlib/RepresentationTheory`. There is no Peter-Weyl theorem and no classification.
+**Mathlib.** `Mathlib/Geometry/Manifold/Algebra/LieGroup.lean`, `Mathlib/Geometry/Manifold/GroupLieAlgebra.lean`, `Mathlib/MeasureTheory/Measure/Haar`, `Mathlib/MeasureTheory/Group/ModularCharacter.lean`, `Mathlib/Topology/Algebra/Group`, `Mathlib/LinearAlgebra/RootSystem`, `Mathlib/RepresentationTheory`. There is no exponential map of a Lie group, no closed subgroup theorem, no Peter-Weyl theorem and no classification.
 
 ### G13 Schemes
 
@@ -394,7 +394,7 @@ level: graduate
 prereqs: [G7, F6]
 pages: 500
 msc: [14A]
-status: planned
+status: writing
 ```
 
 **Why read it.** Schemes put number theory and geometry in one language: the ring of integers and a plane curve become spaces of the same kind. This volume teaches you that language, so that you can read modern algebraic geometry and arithmetic geometry.
@@ -491,10 +491,10 @@ code: G17
 title: Geometric Group Theory
 slug: geometric-group-theory
 level: graduate
-prereqs: [G5]
+prereqs: [G3, G5, N7]
 pages: 400
 msc: [20F, 57M]
-status: planned
+status: writing
 ```
 
 **Why read it.** A finitely generated group is also a metric space, and its geometry at large scale tells you algebraic facts about it. This volume teaches you to see groups this way, and you will prove that a group of polynomial growth has a nilpotent subgroup of finite index.
@@ -1117,7 +1117,7 @@ status: planned
 
 **Chapters.** 1 Concentration on the sphere and Dvoretzky's theorem; 2 The Banach-Mazur distance and positions of convex bodies; 3 Isotropic position and the slicing problem; 4 Log-concave measures and the Prékopa-Leindler inequality; 5 Paouris's inequality and the thin shell; 6 The central limit theorem for convex sets; 7 The KLS conjecture and the Cheeger constant; 8 Stochastic localization; 9 From polylogarithmic bounds to the solution of the slicing problem; 10 Mahler's conjecture and the volume product; 11 Gaussian inequalities: Ehrhard and the Gaussian correlation inequality; 12 Open problems.
 
-**Concept homes.** Concentration of measure on the sphere and in Gauss space has its home in P8 (chapter 10); chapter 1 starts from it. John's theorem and the Blaschke-Santaló inequality come from G26.
+**Concept homes.** Concentration of measure on the sphere and in Gauss space has its home in P8 (chapter 3); chapter 1 starts from it. John's theorem and the Blaschke-Santaló inequality come from G26.
 
 **Recent research.** A central limit theorem for convex sets (Klartag, 2007). Stochastic localization and the reduction of KLS to the thin-shell problem up to polylogarithmic factors (Eldan, 2013), with Lee and Vempala (2017). An almost constant bound in the KLS conjecture (Chen, 2021). Polylogarithmic bounds for slicing and KLS (Klartag and Lehec, 2022) and the bound of order √(log n) (Klartag, 2023). Guan's bound (2024) and the solution of the slicing problem (Klartag and Lehec, 2024). The Gaussian correlation inequality (Royen, 2014). Mahler's conjecture for symmetric bodies in dimension 3 (Iriyeh and Shibata, 2020). Open, at the time of writing: the KLS conjecture with an absolute constant, and Mahler's conjecture in dimension 4 and above.
 
@@ -1169,7 +1169,7 @@ status: planned
 
 **Chapters.** 1 The Weierstrass representation and the classical minimal surfaces; 2 Bernstein's theorem in R^3; 3 Stability and Schoen's curvature estimate; 4 Embedded minimal surfaces in R^3: the theory of Colding and Minicozzi, in outline; 5 Min-max for area: the Almgren-Pitts theory applied, and the width; 6 The Willmore conjecture; 7 The volume spectrum and Yau's conjecture; 8 Lawson's conjecture (Brendle); 9 Scalar curvature and stable minimal hypersurfaces (Schoen and Yau); 10 The positive mass theorem; 11 The Yamabe problem; 12 μ-bubbles and the topology of manifolds of positive scalar curvature.
 
-**Concept homes.** Varifolds, currents and the Almgren-Pitts min-max theory have their home in N20; chapter 5 starts from them. This volume is the home of the positive mass theorem and the Yamabe problem, which were in G20 in the first roadmap.
+**Concept homes.** Varifolds and currents have their home in N20, and chapter 5 starts from them. The Almgren-Pitts min-max theory is not in N20. N34 has it in its chapter 4, and N34 is not in the closure of this volume, so the plan of this volume must take N34 as a prerequisite or settle the home of this theory. This volume is the home of the positive mass theorem and the Yamabe problem, which were in G20 in the first roadmap.
 
 **Recent research.** The Willmore conjecture (Marques and Neves, 2014). Embedded minimal tori in S^3 are Clifford tori (Brendle, 2013). The Weyl law for the volume spectrum (Liokumovich, Marques and Neves, 2018), density of minimal hypersurfaces for generic metrics (Irie, Marques and Neves, 2018) and their equidistribution (Marques, Neves and Song, 2019). Infinitely many minimal hypersurfaces in every closed manifold of dimension 3 to 7, Yau's conjecture (Song, 2023). The multiplicity one conjecture of min-max theory (Zhou, 2020) and the Allen-Cahn approach in dimension 3 (Chodosh and Mantoulidis, 2020). Generalized soap bubbles and the topology of manifolds with positive scalar curvature (Chodosh and Li, 2024), and the stable Bernstein theorem in R^4 (Chodosh and Li). Open: Gromov's conjectures on scalar curvature, for example the conjectured bounds on the width of bands.
 
@@ -1202,11 +1202,11 @@ Class 22 is shared with shelf A, which covers representation theory of Lie group
 - G2 Classical Geometry: the classical theorems on triangles and circles (old chapter 3) move to G24, and convex polytopes and Euler's formula (old chapter 10) move to G26. New chapters on the finite subgroups of SO(3), frieze and wallpaper groups, and the hyperboloid model. G24 is a new prerequisite, for inversion and the cross ratio. A2 is a new prerequisite too ([29_g2.md](../29_g2.md)), for the signature of a form, Sylvester's law of inertia and the Lorentz form of the hyperboloid model.
 - G3 Curves and Surfaces: old chapters 1 and 2 merge into one chapter that recalls the curvature and Frenet frame of N2 (chapter 3), where they have their home now.
 - G4 Manifolds: N2 is a new prerequisite ([32_g4.md](../32_g4.md)), because the change of variables, the forms on open sets of R^n and Stokes' theorem for cubes, on which G4 builds, have their home in N2. Chapters 3 and 4 swap, since the Whitney embedding theorem needs immersions and Sard's theorem; chapter 7 adds Riemannian metrics.
-- G8 Riemannian Geometry: the Gauss-Bonnet-Chern theorem moves to G11, after Chern-Weil theory; the first look at the Ricci flow moves to G20; Bochner's method comes from old G20; the second variation gets its own chapter, with the Bonnet-Myers theorem as the milestone.
+- G8 Riemannian Geometry: the Gauss-Bonnet-Chern theorem moves to G11, after Chern-Weil theory; the first look at the Ricci flow moves to G20; Bochner's method comes from old G20; the second variation gets its own chapter, with the Bonnet-Myers theorem as the milestone. G5 is a new prerequisite ([62_g8.md](../62_g8.md)), because the fundamental group, covering maps and the universal cover have their home there, and the milestone is about a fundamental group.
 - G11 Characteristic Classes: chapter 6 adds the Gauss-Bonnet-Chern theorem.
-- G12 Lie Groups: chapter 12 stops at first examples of lattices and Mahler's criterion; the theory of lattices is G30.
+- G12 Lie Groups: chapter 12 stops at first examples of lattices and Mahler's criterion; the theory of lattices is G30. G5 and N7 are new prerequisites ([67_g12.md](../67_g12.md)). The fundamental group and the universal cover have their home in G5, and the classification of compact groups rests on them. The Peter-Weyl theorem rests on the spectral theorem for compact operators of N7, which also brings the measures of N6.
 - G16 Symplectic Geometry: Hamiltonian and Lagrangian Floer homology (old chapters 10 and 11) move to the new G36. New chapters on capacities and the Hofer metric, on the convexity theorem, and on generating functions with the Arnold conjecture for the torus.
-- G17 Geometric Group Theory: Agol's virtual Haken theorem moves to G31; chapter 11 keeps special cube complexes.
+- G17 Geometric Group Theory: Agol's virtual Haken theorem moves to G31; chapter 11 keeps special cube complexes. G3 and N7 are new prerequisites ([71_g17.md](../71_g17.md)). The hyperbolic plane, its trigonometry and its isometries have their home in G3, and the hyperbolic groups and the surface groups rest on them. The mean ergodic theorem, weak convergence and the spectrum of a bounded operator have their home in N7, and property (T) and Kesten's criterion rest on them.
 - G18 Low-Dimensional Topology: Khovanov homology (old chapter 11) moves to G32; a new chapter on fibred 3-manifolds and the Thurston norm prepares G31.
 - G20: renamed from Geometric Analysis to Geometric Flows. Minimal surfaces, the Yamabe problem and the positive mass theorem move to the new G44; Bochner's method moves to G8. New chapters on curve shortening, Huisken's theorems, self-shrinkers, pinching, κ-solutions and flows through singularities.
 - G21 Gauge Theory: new chapters on Pin(2)-equivariant Floer homology and on families and exotic diffeomorphisms.

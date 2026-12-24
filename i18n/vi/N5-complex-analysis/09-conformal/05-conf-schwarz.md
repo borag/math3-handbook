@@ -1,12 +1,12 @@
 ---
 title: Bổ đề Schwarz
 source: content/N5-complex-analysis/09-conformal/05-conf-schwarz.md
-source_hash: "e2754a35"
+source_hash: "9bb693a0"
 translator: agent
 reviewed_by: ""
 ---
 
-Nguyên lý môđun cực đại chặn một hàm bên trong một miền bằng các giá trị của nó trên biên. Với các ánh xạ từ đĩa vào chính nó giữ cố định $0$, chặn này có một dạng sắc. Nó có chứng minh ngắn, và có nhiều ứng dụng.
+Nguyên lý môđun cực đại chặn một hàm bên trong một miền bằng các giá trị của nó trên biên. Với các ánh xạ từ đĩa vào chính nó giữ cố định $0$, cận này có một dạng sắc. Nó có chứng minh ngắn, và có nhiều ứng dụng.
 
 ::: theorem thm:conf-schwarz-lemma (Bổ đề Schwarz)
 Cho $f \colon \mathbb{D} \to \mathbb{D}$ chỉnh hình với $f(0) = 0$. Khi đó
@@ -15,7 +15,7 @@ Nếu $|f(z_0)| = |z_0|$ với một $z_0 \ne 0$, hoặc nếu $|f'(0)| = 1$, th
 :::
 
 ::: proof
-Theo @thm:cif-analytic, $f(z) = \sum_{n \ge 1} c_n z^n$ trên $\mathbb{D}$, không có số hạng tự do vì $f(0) = 0$. Vậy $g(z) = \sum_{n \ge 1} c_n z^{n-1}$ chỉnh hình trên $\mathbb{D}$, với $g(z) = \frac{f(z)}{z}$ khi $z \ne 0$ và $g(0) = c_1 = f'(0)$. Cho $0 < r < 1$. Trên đường tròn $|z| = r$ ta có $|g(z)| < \frac{1}{r}$, vì $|f| < 1$. Theo @cor:cif-maximum-boundary, cùng chặn đó đúng trên đĩa đóng $|z| \le r$. Cố định $z$ và cho $r \to 1$: khi đó $|g(z)| \le 1$, đó chính là @eq:conf-schwarz.
+Theo @thm:cif-analytic, $f(z) = \sum_{n \ge 1} c_n z^n$ trên $\mathbb{D}$, không có số hạng tự do vì $f(0) = 0$. Vậy $g(z) = \sum_{n \ge 1} c_n z^{n-1}$ chỉnh hình trên $\mathbb{D}$, với $g(z) = \frac{f(z)}{z}$ khi $z \ne 0$ và $g(0) = c_1 = f'(0)$. Cho $0 < r < 1$. Trên đường tròn $|z| = r$ ta có $|g(z)| < \frac{1}{r}$, vì $|f| < 1$. Theo @cor:cif-maximum-boundary, cùng cận đó đúng trên đĩa đóng $|z| \le r$. Cố định $z$ và cho $r \to 1$: khi đó $|g(z)| \le 1$, đó chính là @eq:conf-schwarz.
 
 Nếu $|f(z_0)| = |z_0|$ với $z_0 \ne 0$, hoặc $|f'(0)| = 1$, thì $|g|$ đạt giá trị lớn nhất $1$ tại một điểm của $\mathbb{D}$. Theo nguyên lý môđun cực đại (@thm:cif-maximum-modulus), $g$ là một hằng số có môđun $1$, nên $g = e^{i\theta}$ và $f(z) = e^{i\theta} z$.
 :::
@@ -31,7 +31,7 @@ Các đường tròn $|z| = 0.3, 0.6, 0.9$ (nét đứt) và ảnh của chúng 
 
 ## Các tự đẳng cấu của đĩa
 
-::: theorem thm:conf-disc-automorphisms (Tự đẳng cấu của đĩa)
+::: theorem thm:conf-disc-automorphisms (Tự đẳng cấu của đĩa) {lean="none: needs the lemma of Schwarz for a map and for its inverse and the case of equality; the proof is long"}
 Các tự đẳng cấu của $\mathbb{D}$ là các ánh xạ
 $$ f(z) = e^{i\theta} \frac{z - a}{1 - \bar a z} , \qquad a \in \mathbb{D}, \quad \theta \in \mathbb{R} . $$ {#eq:conf-disc-automorphisms}
 Nói riêng, mọi tự đẳng cấu của $\mathbb{D}$ đều là một ánh xạ Möbius, và một tự đẳng cấu giữ cố định $0$ là một phép quay.

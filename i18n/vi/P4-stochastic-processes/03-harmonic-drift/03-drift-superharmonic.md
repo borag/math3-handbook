@@ -1,7 +1,7 @@
 ---
 title: Hàm siêu điều hòa và tính hồi quy
 source: content/P4-stochastic-processes/03-harmonic-drift/03-drift-superharmonic.md
-source_hash: "f9ea9d1e"
+source_hash: "fc4cd027"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,34 +12,37 @@ Trong @thm:drift-minimal-solution, một bất đẳng thức là đủ. Bây gi
 Cho $D \subseteq S$. Một hàm $f : S \to \mathbb{R}$ là siêu điều hòa trên $D$ nếu $\sum_y P(x, y) |f(y)| < \infty$ và $Pf(x) \le f(x)$ với mỗi $x \in D$. Nếu $D = S$ thì $f$ là một **hàm siêu điều hòa của xích** với ma trận $P$.
 :::
 
+::: lean def:drift-superharmonic
+:::
+
 Với mỗi $A \subseteq S$, xác suất chạm $h(x) = \mathbb{P}_x(\tau_A < \infty)$ là siêu điều hòa: nó điều hòa ngoài $A$, và trên $A$ ta có $Ph \le 1 = h$.
 
-::: lemma lem:drift-supermartingale (Hàm siêu điều hòa dọc theo một quỹ đạo)
+::: lemma lem:drift-supermartingale (Hàm siêu điều hòa dọc theo một quỹ đạo) {lean="none: chứng minh cần tính Markov của phân phối quỹ đạo của một xích ở dạng dùng được, mà Mathlib không có"}
 Cho $F \subseteq S$, và cho $V : S \to [0, \infty)$ siêu điều hòa trên $S \setminus F$. Dưới mỗi $\mathbb{P}_x$, quá trình $V(X_{n \wedge \tau_F})$ là một martingale trên không âm. Nó hội tụ hầu chắc chắn đến một giới hạn hữu hạn, và
 $$ \mathbb{E}_x\big[ V(X_{\tau_F}) \mathbf{1}_{\{\tau_F < \infty\}} \big] \le V(x) . $$ {#eq:drift-stopped}
 :::
 
 ::: proof
-Đặt $M_n = V(X_{n \wedge \tau_F})$. Trên $\{\tau_F \le n\}$ ta có $M_{n+1} = M_n$. Trên $\{\tau_F > n\}$, trạng thái $X_n$ không thuộc $F$, nên tính Markov cho $\mathbb{E}_x[M_{n+1} \mid \mathcal{F}_n] = PV(X_n) \le V(X_n) = M_n$. Vậy $\mathbb{E}_x[M_{n+1}] \le \mathbb{E}_x[M_n] \le V(x)$ theo quy nạp. Mỗi $M_n$ khả tích, và $M$ là một martingale trên. Theo P3, @prop:mconv-supermartingale, nó hội tụ hầu chắc chắn đến một giới hạn có trung bình không vượt quá $V(x)$, nên giới hạn đó hữu hạn. Trên $\{\tau_F < \infty\}$, giới hạn là $V(X_{\tau_F})$.
+Đặt $M_n = V(X_{n \wedge \tau_F})$. Trên $\{\tau_F \le n\}$ ta có $M_{n+1} = M_n$. Trên $\{\tau_F > n\}$, trạng thái $X_n$ không thuộc $F$, nên tính Markov cho $\mathbb{E}_x[M_{n+1} \mid \mathcal{F}_n] = PV(X_n) \le V(X_n) = M_n$. Vậy $\mathbb{E}_x[M_{n+1}] \le \mathbb{E}_x[M_n] \le V(x)$ theo quy nạp. Mỗi $M_n$ khả tích, và $M$ là một martingale trên. Theo @prop:mconv-supermartingale, nó hội tụ hầu chắc chắn đến một giới hạn có trung bình không vượt quá $V(x)$, nên giới hạn đó hữu hạn. Trên $\{\tau_F < \infty\}$, giới hạn là $V(X_{\tau_F})$.
 :::
 
-Với $F = \emptyset$, bổ đề nói rằng $V(X_n)$ hội tụ với mỗi hàm siêu điều hòa không âm $V$ của xích. Chứng minh trong P3 dựa trên định lý hội tụ Doob (P3, @thm:mconv-doob). Một xích hồi quy thăm mỗi trạng thái hết lần này đến lần khác, và điều này không để lại cho $V$ một lựa chọn nào.
+Với $F = \emptyset$, bổ đề nói rằng $V(X_n)$ hội tụ với mỗi hàm siêu điều hòa không âm $V$ của xích. Chứng minh trong P3 dựa trên định lý hội tụ Doob (@thm:mconv-doob). Một xích hồi quy thăm mỗi trạng thái hết lần này đến lần khác, và điều này không để lại cho $V$ một lựa chọn nào.
 
-::: theorem thm:drift-recurrence-superharmonic (Tính hồi quy và hàm siêu điều hòa)
+::: theorem thm:drift-recurrence-superharmonic (Tính hồi quy và hàm siêu điều hòa) {lean="none: chứng minh dựa vào hàm siêu điều hòa dọc theo một quỹ đạo và lý thuyết hồi quy cho xích, mà Lean chưa có"}
 Cho $P$ tối giản. Khi đó $P$ hồi quy khi và chỉ khi mọi hàm siêu điều hòa không âm của $P$ đều là hằng.
 :::
 
 ::: proof
 Cho $P$ hồi quy, và cho $f \ge 0$ siêu điều hòa. Cố định $x$ và $y$. Dưới $\mathbb{P}_x$, dãy $f(X_n)$ hội tụ hầu chắc chắn, theo @lem:drift-supermartingale. Xích thăm $x$ và $y$ vô hạn lần (@prop:cmc-recurrent-closed). Vậy giới hạn bằng $f(x)$, và nó cũng bằng $f(y)$. Do đó $f(x) = f(y)$.
 
-Ngược lại, giả sử mọi hàm siêu điều hòa không âm đều là hằng. Cố định một trạng thái $a$. Hàm $f(x) = \mathbb{P}_x(\tau_a < \infty)$ siêu điều hòa với $f(a) = 1$, nên $f = 1$. Khi đó $\mathbb{P}_a(\tau_a^+ < \infty) = Pf(a) = 1$. Vậy $a$ hồi quy, và theo P1, @prop:markov-recurrence-class mọi trạng thái đều hồi quy.
+Ngược lại, giả sử mọi hàm siêu điều hòa không âm đều là hằng. Cố định một trạng thái $a$. Hàm $f(x) = \mathbb{P}_x(\tau_a < \infty)$ siêu điều hòa với $f(a) = 1$, nên $f = 1$. Khi đó $\mathbb{P}_a(\tau_a^+ < \infty) = Pf(a) = 1$. Vậy $a$ hồi quy, và theo @prop:markov-recurrence-class mọi trạng thái đều hồi quy.
 :::
 
 Với bước ngẫu nhiên đơn giản trên $\mathbb{Z}$, vốn hồi quy, định lý này nói rằng một hàm với $f(x) \ge \frac12 (f(x + 1) + f(x - 1))$ với mọi $x$ là hằng nếu nó không âm. Một hàm như vậy là lõm, và một hàm lõm trên $\mathbb{Z}$ không phải hằng thì tiến đến $-\infty$ về một phía.
 
 ## Hàm điều hòa bị chặn
 
-::: proposition prop:drift-liouville (Hàm điều hòa bị chặn của một xích hồi quy)
+::: proposition prop:drift-liouville (Hàm điều hòa bị chặn của một xích hồi quy) {lean="none: chứng minh dựa vào mối liên hệ giữa tính hồi quy và hàm siêu điều hòa, mà Lean chưa có"}
 Cho $P$ tối giản và hồi quy. Khi đó mọi hàm điều hòa bị chặn của $P$ đều là hằng.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Mã Golay nhị phân"
 source: content/D5-coding-theory/03-hamming-golay/05-hgol-golay.md
-source_hash: "8166002a"
+source_hash: "aa0776cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Gọi $B$ là ma trận cỡ $12 \times 12$ trên $\mathbb{F}_2$ có các hàng 
 **Mã Golay mở rộng** $\mathcal{G}_{24}$ là mã nhị phân có ma trận sinh $[\, I_{12} \mid B \,]$. **Mã Golay nhị phân** $\mathcal{G}_{23}$ là mã thu được từ $\mathcal{G}_{24}$ bằng cách đục lỗ tại vị trí 24.
 :::
 
+::: lean def:hgol-golay
+:::
+
 Các hàng $1, \dots, 11$ của $B$, khi bỏ cột đầu tiên, là các dịch chuyển của một hàng, nên phần này của $B$ là một ma trận tuần hoàn (@fig:hgol-golay-matrix).
 
 ::: figure fig:hgol-golay-matrix {fig=d5-hgol-golay-matrix width=1}
@@ -38,6 +41,9 @@ Ma trận sinh $[\, I_{12} \mid B \,]$ của $\mathcal{G}_{24}$. Một ô tô đ
 4. | với $j = 0, \dots, 11$
 5. | | nếu đúng một trong hai số $i$, $j$ bằng 0, đặt một chữ số 1 tại vị trí $13 + j$ của $g_i$
 6. | | nếu $i, j \ge 1$ và $j - i$ modulo 11 đã được đánh dấu, đặt một chữ số 1 tại vị trí $13 + j$ của $g_i$
+:::
+
+::: lean alg:hgol-golay
 :::
 
 ```go file=examples/D5/golay/golay.go region=golay
@@ -79,6 +85,9 @@ Số chữ số 1 chung của hai hàng trong ma trận tuần hoàn phụ thu�
 *Phần 3.* Ma trận $G = [\, I \mid B \,]$ có hạng 12 và $G G^{\mathsf T} = I + B B^{\mathsf T} = I + I = 0$. Vậy mã là tự trực giao với $k = 12 = 24/2$, và nó tự đối ngẫu. Hàng 0 của $G$ có trọng số $1 + 11 = 12$, còn các hàng khác có trọng số $1 + 7 = 8$. Các số này chia hết cho 4, nên mọi trọng số đều chia hết cho 4, theo @prop:lcod-even-weights.
 :::
 
+::: lean prop:hgol-golay-self-dual
+:::
+
 ## Không có từ trọng số 4
 
 Còn phải loại trừ trọng số 4. Viết một từ độ dài 24 dưới dạng $(u, v)$ với hai nửa $u, v \in \mathbb{F}_2^{12}$. Các từ mã là các từ $(u, uB)$. Có một cách mô tả thứ hai, trong đó vai trò của hai nửa được đổi cho nhau. Ma trận $B$ vuông và $B B^{\mathsf T} = I$, nên cũng có $B^{\mathsf T} B = I$. Do đó $B^{\mathsf T} \, [\, I \mid B \,] = [\, B^{\mathsf T} \mid I \,]$. Vì $B^{\mathsf T}$ khả nghịch, $[\, B^{\mathsf T} \mid I \,]$ là một ma trận sinh của cùng mã đó. Các từ mã cũng là các từ $(v B^{\mathsf T}, v)$. Các hàng của $B^{\mathsf T}$ là các cột của $B$. Cột 0 có trọng số 11, còn các cột khác có trọng số 7. Vậy các hàng của ma trận thứ hai cũng có các trọng số 12 và 8.
@@ -99,12 +108,18 @@ Giả sử $c = (u, v)$ là một từ mã trọng số 4, tức là $\operatorn
 Mỗi trường hợp đều mâu thuẫn với $\operatorname{wt}(c) = 4$.
 :::
 
+::: lean prop:hgol-no-weight-4
+:::
+
 ::: theorem thm:hgol-golay24 (Mã Golay mở rộng)
 Mã $\mathcal{G}_{24}$ là một mã $[24, 12, 8]$ tự đối ngẫu, và các trọng số của nó nằm trong các số $0, 8, 12, 16, 24$.
 :::
 
 ::: proof
 Mọi trọng số đều chia hết cho 4, và trọng số 4 không xuất hiện. Vậy $d \ge 8$, và hàng 1 của ma trận sinh có trọng số 8. Mã chứa từ $11 \dots 1$ (@exr:lcod-self-dual-ones). Nếu $c$ có trọng số 20 thì $c + 11 \dots 1$ sẽ là một từ mã trọng số 4. Vậy trọng số 20 không xuất hiện.
+:::
+
+::: lean thm:hgol-golay24
 :::
 
 ## Mã hoàn hảo độ dài 23
@@ -115,6 +130,9 @@ Mã $\mathcal{G}_{23}$ là một mã $[23, 12, 7]$, và nó hoàn hảo với b�
 
 ::: proof
 Hàng $i = 11$ của ma trận sinh có trọng số 8, và phần tử cuối cùng của nó là $b_{11, 11} = 1$, vì $0 \in D$. Vậy @prop:hgol-modify cho một mã $[23, 12, 7]$. Theo @eq:hgol-ball-23, ta có $2^{12} \cdot V_2(23, 3) = 2^{12} \cdot 2^{11} = 2^{23}$, chính là @eq:hgol-perfect-count với $t = 3$.
+:::
+
+::: lean thm:hgol-golay23-perfect
 :::
 
 Vị trí cuối cùng không có gì đặc biệt. Với mỗi vị trí, có một hàng trọng số 8 trong một trong hai ma trận sinh có chữ số 1 tại vị trí đó. Vậy đục lỗ $\mathcal{G}_{24}$ tại một vị trí bất kỳ đều cho một mã hoàn hảo $[23, 12, 7]$. Theo chiều ngược lại, mọi từ của $\mathcal{G}_{24}$ đều có trọng số chẵn, nên chữ cái cuối cùng là bit chẵn lẻ của các chữ cái còn lại. Vậy $\mathcal{G}_{24}$ là mã mở rộng của $\mathcal{G}_{23}$.

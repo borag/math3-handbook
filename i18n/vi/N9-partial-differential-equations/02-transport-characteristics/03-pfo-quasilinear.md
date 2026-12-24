@@ -1,7 +1,7 @@
 ---
 title: "Phương trình tựa tuyến tính"
 source: content/N9-partial-differential-equations/02-transport-characteristics/03-pfo-quasilinear.md
-source_hash: "9ca69fbd"
+source_hash: "dd0e1ad2"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,12 +18,18 @@ $$ x' = a(x, z) , \qquad z' = c(x, z) $$ {#eq:pfo-system}
 cho $(x(s), z(s)) \in W$.
 :::
 
+::: lean def:pfo-characteristic-system
+:::
+
 ::: lemma lem:pfo-graph (Nghiệm được tạo nên từ các đường đặc trưng)
 Cho $u$ là một nghiệm $C^1$ của @eq:pfo-quasilinear trên một tập mở $N \subseteq \mathbb{R}^n$, và cho $x(s)$ là một nghiệm của $x' = a(x, u(x))$ trong $N$. Khi đó $(x(s), u(x(s)))$ là nghiệm của hệ đặc trưng.
 :::
 
 ::: proof
 Đặt $z(s) = u(x(s))$. Khi đó $x' = a(x, z)$, và $z' = \sum_i u_{x_i}(x) \, a_i(x, u(x)) = c(x, u(x)) = c(x, z)$.
+:::
+
+::: lean lem:pfo-graph
 :::
 
 Về mặt hình học, vectơ $(a, c)$ trong $\mathbb{R}^{n+1}$ tiếp xúc với đồ thị của $u$ tại mỗi điểm của nó. Đồ thị là một mặt được dệt từ các nghiệm của hệ. Để dựng nó, hãy lấy một đường cong gồm các điểm đã biết và để hệ mang nó đi, như trong @fig:pfo-characteristics-3d.
@@ -44,6 +50,9 @@ $$ \frac{\partial \gamma}{\partial y_1}(y_0) , \; \dots , \; \frac{\partial \gam
 là khả nghịch.
 :::
 
+::: lean def:pfo-noncharacteristic
+:::
+
 Như vậy $n - 1$ cột đầu sinh ra không gian tiếp xúc của mặt, và hướng $a$ chỉ ra ngoài không gian đó. Giá trị $g(y_0)$ là một phần của điều kiện, vì $a$ phụ thuộc vào nó. Với một phương trình tuyến tính cấp một, một mặt đặc trưng theo nghĩa của @def:pcl-characteristic-surface là một mặt mà mọi không gian tiếp xúc của nó đều chứa $a$.
 
 @fig:pfo-noncharacteristic cho thấy điều gì có thể hỏng với $u_x + \frac12 u_y = 0$, phương trình có các nghiệm là hằng trên các đường thẳng hệ số góc $\frac12$. Một đường cong cắt ngang các đường thẳng này cho mỗi đường thẳng một giá trị. Một đường cong chạy dọc một trong các đường thẳng đó cho một đường thẳng nhiều giá trị, và không cho các đường thẳng khác giá trị nào.
@@ -52,7 +61,7 @@ Như vậy $n - 1$ cột đầu sinh ra không gian tiếp xúc của mặt, và
 Các đường thẳng đặc trưng của $u_x + \frac12 u_y = 0$. (a) Đường cong đậm cắt mỗi đường thẳng mà nó gặp đúng một lần, theo một hướng khác với hướng của đường thẳng. Vậy các giá trị của nó xác định $u$ trên các đường thẳng này. (b) Đường cong đậm là một trong các đường thẳng. Các giá trị của nó phải là hằng, và chúng không nói gì về $u$ trên các đường thẳng khác.
 :::
 
-::: theorem thm:pfo-local (Sự tồn tại và tính duy nhất địa phương)
+::: theorem thm:pfo-local (Sự tồn tại và tính duy nhất địa phương) {lean="none: Mathlib has no method of characteristics for a quasilinear first-order equation"}
 Cho $n \ge 2$, cho $a$ và $c$ thuộc lớp $C^1$ trên tập mở $W \subseteq \mathbb{R}^n \times \mathbb{R}$, và cho $\gamma \colon V \to \mathbb{R}^n$ và $g \colon V \to \mathbb{R}$ thuộc lớp $C^1$ trên tập mở $V \subseteq \mathbb{R}^{n-1}$, với $(\gamma(y), g(y)) \in W$ khi $y \in V$. Cho dữ kiện không đặc trưng tại $y_0 \in V$. Khi đó có một tập mở $V_0 \subseteq V$ với $y_0 \in V_0$ và một tập mở $N \subseteq \mathbb{R}^n$ với $\gamma(V_0) \subseteq N$ có tính chất sau. Có đúng một hàm $C^1$ $u \colon N \to \mathbb{R}$ thỏa mãn @eq:pfo-quasilinear trong $N$, với $(x, u(x)) \in W$, và $u(\gamma(y)) = g(y)$ với mọi $y \in V_0$.
 :::
 

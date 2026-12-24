@@ -14,6 +14,9 @@ $$ c_k[n] = \alpha_k \cos \Big( \frac{\pi k}{N} \Big( n + \frac12 \Big) \Big) , 
 is an eigenvector of $T$ with the eigenvalue $2 - 2 \cos \frac{\pi k}{N}$. The vectors $c_0, \dots, c_{N-1}$ are an orthonormal basis of $\mathbb{R}^N$.
 :::
 
+::: lean prop:imgp-dct
+:::
+
 The rule at the ends mirrors the row, and the cosines have this symmetry. The eigenvalues are distinct and $T$ is symmetric, so the vectors are orthogonal (@exr:imgp-dct).
 
 The map from $x$ to the numbers $\langle c_k, x \rangle$ is the **discrete cosine transform of type II**. The [[discrete-cosine-transform|discrete cosine transform]] of C1, Chapter 5, is the type I: it samples the cosines at the points $\frac{\pi j}{n}$ with both ends, and halves the terms at the ends.
@@ -28,7 +31,7 @@ The $64$ blocks $c_k c_l^{\mathsf T}$, with $k$ from top to bottom and $l$ from 
 
 We want most of the energy of a random block in few coefficients.
 
-::: theorem thm:imgp-karhunen-loeve (The best basis on average)
+::: theorem thm:imgp-karhunen-loeve (The best basis on average) {lean="none: the best basis on average needs the Ky Fan maximum principle for the eigenvalues of a covariance matrix, which Mathlib does not have"}
 Let $X$ be a random vector in $\mathbb{R}^N$ with mean $0$ and finite second moments. Let its covariance matrix $\Sigma$ have the eigenvalues $\lambda_1 \ge \dots \ge \lambda_N$ with orthonormal eigenvectors $e_1, \dots, e_N$. For every orthonormal basis $g_1, \dots, g_N$ and every $k \le N$,
 $$ \sum_{i=1}^{k} \mathbb{E} \langle g_i, X \rangle^2 \le \lambda_1 + \dots + \lambda_k , $$ {#eq:imgp-kl}
 with equality for all $k$ if $g_i = e_i$ for all $i$.

@@ -12,10 +12,16 @@ Let a codeword of $\operatorname{RS}_q[n, k]$ be sent, let $s$ letters be erased
 Without the erased positions the sent word is a codeword of $\operatorname{RS}_q[n - s, k]$ with the remaining points. We have $n - s \ge k + 2e \ge k$, so this is a Reed-Solomon code. The $n - s$ letters contain $e \le (n - s - k)/2$ errors, and @thm:bwd-welch applies.
 :::
 
+::: lean prop:bwd-erasures
+:::
+
 ::: algorithm alg:bwd-erasures (Errors and erasures)
 1. input: points, $k$, a word $y$ and the set of the erased positions
 2. delete the erased positions from the points and from $y$; if fewer than $k$ letters are left, report a failure
 3. run @alg:bwd-welch on the rest, and compute the $n$ values of the polynomial that it returns
+:::
+
+::: lean alg:bwd-erasures
 :::
 
 This agrees with the count for any code (@prop:chan-erasures). For $s = n - k$ no error is allowed, and the algorithm is interpolation through $k$ letters (@fig:bwd-erasures).
@@ -30,7 +36,7 @@ The shorter code is in general not cyclic. To keep the decoders with syndromes, 
 
 The zeros of a BCH code over $\mathbb{F}_q$ lie in an extension field, and so do its syndromes.
 
-::: proposition prop:bwd-bch-decode (Decoding BCH codes)
+::: proposition prop:bwd-bch-decode (Decoding BCH codes) {lean="none: rests on thm:bwd-pgz, thm:bwd-sugiyama and thm:bwd-massey"}
 Let $C$ be the BCH code of length $n$ over $\mathbb{F}_q$ with the designed distance $\delta \ge 3$ and the start $b = 1$, let $\alpha$ be the element of order $n$ in its definition, and let $t = \lfloor (\delta - 1)/2 \rfloor$. If $y = c + e$ with $c \in C$ and $\operatorname{wt}(e) \le t$, then the decoders of Sections 8.4 to 8.6 find $e$ from $S_j = y(\alpha^j)$, $1 \le j \le 2t$.
 :::
 

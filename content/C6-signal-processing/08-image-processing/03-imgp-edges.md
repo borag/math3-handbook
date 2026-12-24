@@ -10,13 +10,16 @@ $$ d_x = \tfrac12 \big( f[i, j+1] - f[i, j-1] \big) , \qquad d_y = \tfrac12 \big
 with the nearest pixel for an index outside the image. Its size is $|\nabla f[i,j]| = \sqrt{d_x^2 + d_y^2}$.
 :::
 
+::: lean def:imgp-gradient
+:::
+
 ## A derivative needs smoothing first
 
 Let the image have white noise with standard deviation $\sigma$. A central difference then has the standard deviation $\frac{\sigma}{\sqrt 2}$. By @eq:ltis-noise-gain a filter multiplies the variance by the sum of its squared weights. We smooth first, with a Gaussian of width $s$. The difference of the smoothed noise is close to the noise filtered with $\frac{\partial G_s}{\partial x}$, and
 $$ \int_{\mathbb{R}^2} \Big( \frac{\partial G_s}{\partial x} \Big)^2 dx \, dy = \int_{\mathbb{R}^2} \frac{x^2}{s^4} \, G_s^2 \, dx \, dy = \frac{1}{8\pi s^4} . $$ {#eq:imgp-derivative-noise}
 So the noise falls to about $\frac{\sigma}{s^2 \sqrt{8\pi}}$. For $s = 2$ this is $0.0499 \, \sigma$, and the filter on the grid has $0.0470 \, \sigma$. The slope of an edge falls too, but more slowly.
 
-::: proposition prop:imgp-edge (A smoothed step)
+::: proposition prop:imgp-edge (A smoothed step) {lean="none: the gradient of a smoothed step needs the convolution of a half plane indicator with the Gaussian and its derivative, which has no short proof from Mathlib"}
 Let $\nu \in \mathbb{R}^2$ be a unit vector, $d \in \mathbb{R}$ and $A > 0$. Let $f(x) = b + A$ where $\langle x, \nu \rangle > d$, and $f(x) = b$ elsewhere. Then $u = G_s * f$ has
 $$ \nabla u(x) = \frac{A}{s \sqrt{2\pi}} \, e^{-r^2/(2s^2)} \, \nu , \qquad \Delta u(x) = -\frac{A \, r}{s^3 \sqrt{2\pi}} \, e^{-r^2/(2s^2)} , \qquad r = \langle x, \nu \rangle - d . $$ {#eq:imgp-edge}
 So $|\nabla u|$ is largest exactly on the edge line $r = 0$, the gradient points across the edge toward the bright side, and the Laplacian changes its sign on the line.

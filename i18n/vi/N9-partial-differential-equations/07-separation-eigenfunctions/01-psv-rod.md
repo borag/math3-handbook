@@ -1,7 +1,7 @@
 ---
 title: "Thanh và dây"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/01-psv-rod.md
-source_hash: "8ae2210c"
+source_hash: "4b85af8a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Vế trái không phụ thuộc vào $x$ và vế phải không phụ thuộc v�
 $$ \lambda = \Big( \frac{k\pi}{L} \Big)^2 , \qquad X(x) = \sin \frac{k\pi x}{L} , \qquad k = 1, 2, 3, \dots , $$ {#eq:psv-rod-modes}
 sai khác một hằng số nhân, và $T = e^{-\lambda t}$.
 
-::: definition def:psv-separation (Phương pháp tách biến)
+::: definition def:psv-separation (Phương pháp tách biến) {lean="none: an informal description of a method, not a definition to state"}
 **Phương pháp tách biến** cho một phương trình tuyến tính với các điều kiện biên thuần nhất gồm hai phần. Trước hết, tìm mọi nghiệm là tích của các hàm có ít biến hơn. Sau đó, viết một nghiệm tổng quát thành một tổng, hữu hạn hay vô hạn, của các tích này.
 :::
 
@@ -33,7 +33,7 @@ Các hệ số sin của $g$ và chuỗi các tích là
 $$ b_k = \frac2L \int_0^L g(x) \sin \frac{k\pi x}{L} \, dx , \qquad u(x, t) = \sum_{k=1}^\infty b_k \, e^{-(k\pi/L)^2 t} \sin \frac{k\pi x}{L} \quad (t > 0) . $$ {#eq:psv-rod-series}
 Có một khó khăn tại $t = 0$. Chuỗi $\sum_k b_k \sin \frac{k\pi x}{L}$ của một hàm liên tục không nhất thiết hội tụ tại mọi điểm. Vậy ta không thể đặt $t = 0$ vào công thức. Nguyên lý cực đại giúp ta ở đây.
 
-::: theorem thm:psv-rod (Nhiệt trong một thanh)
+::: theorem thm:psv-rod (Nhiệt trong một thanh) {lean="none: Mathlib has no solution of the heat equation on an interval by a Fourier sine series with differentiation term by term"}
 Cho $g$ liên tục trên $[0, L]$ với $g(0) = g(L) = 0$, và cho $u$ được xác định bởi @eq:psv-rod-series khi $t > 0$ và bởi $u(x, 0) = g(x)$.
 
 1. Hàm $u$ có các đạo hàm liên tục mọi cấp trên $[0, L] \times (0, \infty)$. Các đạo hàm này có thể lấy từng số hạng, và $u_t = u_{xx}$. Ngoài ra $u = 0$ khi $x = 0$ và $x = L$.
@@ -52,7 +52,7 @@ Tổng hữu hạn $v_N(x, t) = \sum_{k \le N} \big( 1 - \frac{k}{N+1} \big) b_k
 
 *Phần 2, chuyển sang các thời điểm sau.* Với mỗi $T > 0$, nguyên lý cực đại (@thm:pht-maximum) cho $v_N - v_M$ và $v_M - v_N$ cho ta
 $$ \max_{[0, L] \times [0, T]} |v_N - v_M| \le \max_{[0, L]} |g_N - g_M| . $$
-Vế phải dần tới $0$ khi $N, M \to \infty$. Vậy $v_N$ hội tụ đều trên $[0, L] \times [0, T]$, và giới hạn $v$ liên tục, với $v(x, 0) = \lim g_N(x) = g(x)$. Cố định $t > 0$ và $x$. Số hạng thứ $k$ của $v_N(x, t)$ dần tới số hạng thứ $k$ của @eq:psv-rod-series khi $N \to \infty$, và nó không vượt quá $2M e^{-(k\pi/L)^2 t}$ với mọi $N$. Tổng các chặn này hữu hạn, nên có thể lấy giới hạn từng số hạng, và $v(x, t) = u(x, t)$. Do đó $u = v$ liên tục.
+Vế phải dần tới $0$ khi $N, M \to \infty$. Vậy $v_N$ hội tụ đều trên $[0, L] \times [0, T]$, và giới hạn $v$ liên tục, với $v(x, 0) = \lim g_N(x) = g(x)$. Cố định $t > 0$ và $x$. Số hạng thứ $k$ của $v_N(x, t)$ dần tới số hạng thứ $k$ của @eq:psv-rod-series khi $N \to \infty$, và nó không vượt quá $2M e^{-(k\pi/L)^2 t}$ với mọi $N$. Tổng các cận này hữu hạn, nên có thể lấy giới hạn từng số hạng, và $v(x, t) = u(x, t)$. Do đó $u = v$ liên tục.
 
 *Phần 3.* Đây là @cor:pht-uniqueness-bounded với $U = (0, L)$, áp dụng cho $u_1$ và $u_2$. Cực đại ở vế trái ít nhất bằng cực đại ở vế phải, vì $t = 0$ cũng được tính.
 :::
@@ -60,7 +60,7 @@ Vế phải dần tới $0$ khi $N, M \to \infty$. Vậy $v_N$ hội tụ đều
 ::: example ex:psv-ice (Một thanh có hai đầu trong nước đá)
 Cho $L = 1$ và $g(x) = 4x(1 - x)$, sao cho nhiệt độ lớn nhất lúc đầu bằng $1$. Hai lần tích phân từng phần cho $b_k = \frac{32}{(k\pi)^3}$ với $k$ lẻ và $b_k = 0$ với $k$ chẵn. Nhiệt độ ở chính giữa là
 $$ u\big( \tfrac12, t \big) = \frac{32}{\pi^3} \Big( e^{-\pi^2 t} - \frac{1}{27} e^{-9\pi^2 t} + \frac{1}{125} e^{-25\pi^2 t} - \cdots \Big) . $$
-Tại $t = 0.1$, số hạng đầu bằng $0.38465$ và số hạng thứ hai vào khoảng $-5 \cdot 10^{-6}$. Vậy chỉ số hạng đầu là đáng kể, và điểm giữa đã nguội tới $0.01$ khi $e^{-\pi^2 t} = 0.01 \cdot \frac{\pi^3}{32}$, tức là tại $t = 0.470$. Trong @ex:pht-rod, nguyên lý cực đại cho chặn an toàn $t \ge 2.01$ mà không cần chuỗi. Với một thanh sắt dài $1$ m có hệ số khuếch tán $2.3 \cdot 10^{-5}$ m²/s, thời gian $0.470$ nghĩa là $0.470 / (2.3 \cdot 10^{-5}) = 20400$ giây, hay $5.7$ giờ.
+Tại $t = 0.1$, số hạng đầu bằng $0.38465$ và số hạng thứ hai vào khoảng $-5 \cdot 10^{-6}$. Vậy chỉ số hạng đầu là đáng kể, và điểm giữa đã nguội tới $0.01$ khi $e^{-\pi^2 t} = 0.01 \cdot \frac{\pi^3}{32}$, tức là tại $t = 0.470$. Trong @ex:pht-rod, nguyên lý cực đại cho cận an toàn $t \ge 2.01$ mà không cần chuỗi. Với một thanh sắt dài $1$ m có hệ số khuếch tán $2.3 \cdot 10^{-5}$ m²/s, thời gian $0.470$ nghĩa là $0.470 / (2.3 \cdot 10^{-5}) = 20400$ giây, hay $5.7$ giờ.
 :::
 
 ## Dây
@@ -69,7 +69,7 @@ Một dây có độ dài $L$ được giữ cố định ở cả hai đầu. N
 $$ u_{tt} = c^2 u_{xx} , \qquad u(0, t) = u(L, t) = 0 , \qquad u(x, 0) = g(x) , \quad u_t(x, 0) = h(x) . $$ {#eq:psv-string}
 Ở đây không có thừa số nào làm các số hạng nhỏ đi khi $k$ lớn, nên tính trơn phải đến từ dữ kiện.
 
-::: proposition prop:psv-string (Dây với dữ kiện trơn)
+::: proposition prop:psv-string (Dây với dữ kiện trơn) {lean="none: Mathlib has no solution of the wave equation on an interval by a Fourier sine series with differentiation term by term"}
 Cho $g$ thuộc lớp $C^2$ và $h$ thuộc lớp $C^1$ trên $[0, L]$, với các điều kiện góc $g = g'' = h = 0$ tại $x = 0$ và $x = L$. Cho $a_k$ và $b_k$ là các hệ số sin của $g$ và $h$, và $\omega_k = \frac{ck\pi}{L}$. Khi đó chuỗi
 $$ u(x, t) = \sum_{k=1}^\infty \Big( a_k \cos \omega_k t + \frac{b_k}{\omega_k} \sin \omega_k t \Big) \sin \frac{k\pi x}{L} $$ {#eq:psv-string-series}
 hội tụ tuyệt đối và đều trên $[0, L] \times \mathbb{R}$, thuộc lớp $C^2$ ở đó, và giải @eq:psv-string.

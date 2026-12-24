@@ -1,7 +1,7 @@
 ---
 title: Lấy điều kiện và hồi quy
 source: content/P4-stochastic-processes/09-gaussian-processes/07-gpr-regression.md
-source_hash: "0ea4255e"
+source_hash: "3e2a8d1d"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,13 +11,13 @@ $$ Y_i = X_{t_i} + \varepsilon_i , \qquad i = 1, \ldots, n , $$ {#eq:gpr-observa
 trong đó các $\varepsilon_i$ độc lập, có phân phối chuẩn với kỳ vọng $0$ và phương sai $\sigma^2 \ge 0$, và độc lập với $X$. Viết $Y = (Y_1, \ldots, Y_n)$, $m_n = (m(t_i))_i$, $k(s) = (K(s, t_i))_i$ và
 $$ A = \big( K(t_i, t_j) \big)_{i, j} + \sigma^2 I . $$
 
-::: theorem thm:gpr-posterior (Quá trình Gauss khi biết các giá trị có nhiễu)
+::: theorem thm:gpr-posterior (Quá trình Gauss khi biết các giá trị có nhiễu) {lean="none: phân phối có điều kiện và công thức mật độ Gauss là dài và Lean chưa có"}
 Cho $A$ khả nghịch. Điều này đúng nếu $\sigma^2 > 0$. Với $y \in \mathbb{R}^n$ và $s, t \in T$, đặt
 $$ \hat m_y(s) = m(s) + \langle k(s), A^{-1} (y - m_n) \rangle , \qquad \hat K(s, t) = K(s, t) - \langle k(s), A^{-1} k(t) \rangle . $$ {#eq:gpr-posterior}
 
 1. Ta có $X_s = \hat m_Y(s) + R_s$ với mọi $s$, trong đó $R$ là một quá trình Gauss quy tâm với hiệp phương sai $\hat K$, độc lập với $Y$.
 2. Các phân phối của các quỹ đạo $\hat m_y + R$ là một phân phối có điều kiện chính quy của $X$ khi biết $Y = y$. Vậy khi biết $Y = y$, quá trình là quá trình Gauss với kỳ vọng $\hat m_y$ và hiệp phương sai $\hat K$.
-3. Vectơ $Y$ có một mật độ trên $\mathbb{R}^n$, và logarit của mật độ đó tại $y$ là
+3. Vectơ $Y$ có một mật độ trên $\mathbb{R}^n$, và lôgarit của mật độ đó tại $y$ là
 $$ -\tfrac12 \langle y - m_n, A^{-1} (y - m_n) \rangle - \tfrac12 \ln \det A - \tfrac{n}{2} \ln(2\pi) . $$ {#eq:gpr-marginal}
 :::
 
@@ -59,6 +59,9 @@ func (p *Posterior) At(s float64) (mean, variance float64) {
 ```
 :::
 
+::: lean alg:gpr-posterior
+:::
+
 ::: example ex:gpr-toy (Năm quan sát)
 Lấy $m = 0$, $K(s, t) = e^{-(s - t)^2/2}$ và $\sigma = 0.1$. Dữ liệu bịa ra là các giá trị $0.6$, $1.1$, $0.2$, $-0.7$, $-0.5$ tại các thời điểm $0.5$, $1.2$, $2.5$, $3.2$, $4$ (@fig:gpr-posterior). Tại điểm dữ liệu $1.2$, kỳ vọng là $1.09$ và độ lệch chuẩn là $0.10$. Giữa hai điểm, tại $1.85$, chúng là $1.00$ và $0.17$. Tại thời điểm $6$, xa dữ liệu, chúng là $0.08$ và $0.98$, gần bằng các giá trị $0$ và $1$ của quá trình khi không có dữ liệu.
 :::
@@ -69,7 +72,7 @@ Kỳ vọng $\hat m_y$ của @ex:gpr-toy (nét liền) với dải $1.96$ lần 
 
 ## Chọn hiệp phương sai
 
-Hiệp phương sai có các tham số $\theta$, chẳng hạn một phương sai và một độ dài. Cách chọn thông thường là cực đại hóa logarit của mật độ, tức @eq:gpr-marginal với $A = A_\theta$, tại dữ liệu $y$. Ta gọi nó là hàm log hợp lý của $\theta$. Số hạng thứ nhất thưởng cho một hiệp phương sai giải thích được dữ liệu. Số hạng $-\frac12 \ln \det A$ phạt một hiệp phương sai có thể giải thích mọi thứ. Trong @ex:gpr-toy, hàm log hợp lý bằng $-4.23$ với độ dài $1$, $-5.78$ với $0.1$ và $-34.54$ với $10$.
+Hiệp phương sai có các tham số $\theta$, chẳng hạn một phương sai và một độ dài. Cách chọn thông thường là cực đại hóa lôgarit của mật độ, tức @eq:gpr-marginal với $A = A_\theta$, tại dữ liệu $y$. Ta gọi nó là hàm log hợp lý của $\theta$. Số hạng thứ nhất thưởng cho một hiệp phương sai giải thích được dữ liệu. Số hạng $-\frac12 \ln \det A$ phạt một hiệp phương sai có thể giải thích mọi thứ. Trong @ex:gpr-toy, hàm log hợp lý bằng $-4.23$ với độ dài $1$, $-5.78$ với $0.1$ và $-34.54$ với $10$.
 
 ::: algorithm alg:gpr-fit (Khớp các tham số bằng hàm hợp lý)
 Hàm log hợp lý có thể có nhiều cực đại địa phương, nên hàm tìm kiếm từ nhiều điểm xuất phát. `Minimize` là một phương pháp giảm tựa Newton cho $-l$, trong đó $l$ là hàm log hợp lý. Cực đại tốt nhất tìm được không nhất thiết là cực đại toàn cục.
@@ -88,6 +91,9 @@ Hàm log hợp lý có thể có nhiều cực đại địa phương, nên hàm
         }
     }
 ```
+:::
+
+::: lean alg:gpr-fit
 :::
 
 ## Chuỗi số liệu Mauna Loa

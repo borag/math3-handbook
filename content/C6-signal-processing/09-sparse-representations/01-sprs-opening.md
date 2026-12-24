@@ -10,6 +10,9 @@ $$ \sigma_k(x) = \min \{ \lVert x - z \rVert : \lVert z \rVert_0 \le k \} . $$ {
 For the error in the 1-norm we write $\sigma_k(x)_1 = \min \{ \lVert x - z \rVert_1 : \lVert z \rVert_0 \le k \}$.
 :::
 
+::: lean def:sprs-sparse
+:::
+
 The number $\lVert x \rVert_0$ is not a norm, although it is written like one: $\lVert 2x \rVert_0 = \lVert x \rVert_0$. But $\lVert x + z \rVert_0 \le \lVert x \rVert_0 + \lVert z \rVert_0$.
 
 To find a best approximation, choose the set $S$ of its support first. The best $z$ with support in $S$ has $z_j = x_j$ for $j \in S$, and the squared error is $\sum_{j \notin S} |x_j|^2$. So we keep the $k$ entries of largest size and set the others to $0$. When two entries have the same size, there can be more than one best approximation. The same set is best for the 1-norm.
@@ -20,7 +23,7 @@ Let $f = \sum_j x_j g_j$ with an orthonormal basis $g_1, \dots, g_N$. By Parseva
 
 The error is small when the entries decay. The sum of the sizes measures this decay.
 
-::: theorem thm:sprs-stechkin (Stechkin's bound)
+::: theorem thm:sprs-stechkin (Stechkin's bound) {lean="none: the bound needs the k largest entries of a vector and a comparison of their tail with the 1-norm, which has no short proof from Mathlib"}
 Let $x \in \mathbb{K}^N$ and $1 \le k \le N$. Then
 $$ \sigma_k(x) \le \frac{\lVert x \rVert_1}{2 \sqrt k} . $$ {#eq:sprs-stechkin}
 :::

@@ -11,6 +11,9 @@ The first one is $0$ in the last column and the second one is $0$ in the last ro
 $$ \operatorname{TV}(u) = \sum_{i=0}^{M-1} \sum_{j=0}^{N-1} |(Du)[i, j]| . $$ {#eq:imgp-tv}
 :::
 
+::: lean def:imgp-total-variation
+:::
+
 For one row this is the sum of the $|u[j+1] - u[j]|$, as in @def:bv-variation. A step of height $h$ has the variation $h$, and so has every monotone ramp between the same ends. So this measure does not favor the ramp. A sum of squares would favor it: a ramp of $n$ equal parts has $n \cdot (\frac hn)^2 = \frac{h^2}{n}$.
 
 **Total variation denoising** of $f$ with the parameter $\lambda > 0$ is the problem
@@ -19,7 +22,7 @@ Rudin, Osher and Fatemi proposed it in 1992, in a form with a constraint [@rudin
 
 Let $D^{\mathsf T}$ be the transpose of the linear map $D \colon \mathbb{R}^{M \times N} \to (\mathbb{R}^2)^{M \times N}$. We call a field $p$ of vectors $p[i,j] \in \mathbb{R}^2$ *admissible* if $|p[i, j]| \le 1$ for all $i, j$.
 
-::: theorem thm:imgp-chambolle (The dual of total variation denoising)
+::: theorem thm:imgp-chambolle (The dual of total variation denoising) {lean="none: the dual of total variation denoising needs convex duality for a problem in finite dimension with the projection onto a product of discs, which Mathlib does not give in this form"}
 Let $f$ be an image and $\lambda > 0$.
 
 1. The problem @eq:imgp-rof has exactly one solution $u^*$. It is $u^* = f - \lambda D^{\mathsf T} p^*$, where $p^*$ is any admissible field with the least value of

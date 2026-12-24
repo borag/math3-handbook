@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi của một bản ghi"
 source: content/C6-signal-processing/06-time-frequency/03-tfrq-discrete.md
-source_hash: "d1685a4c"
+source_hash: "d61fda35"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Một máy tính có một bản ghi $x[n]$ gồm các số, và nó cắt ra c�
 ::: definition def:tfrq-discrete-stft (Biến đổi thời gian ngắn của một bản ghi)
 Cho $w[0], \dots, w[N-1]$ là một cửa sổ, và cho $1 \le H \le N$. Biến đổi thời gian ngắn của $x$ với bước dịch $H$ là bảng
 $$ X_m[k] = \sum_{n = 0}^{N - 1} x[n + mH] \, w[n] \, e^{-2\pi i k n / N} , \qquad m \in \mathbb{Z}, \quad 0 \le k < N . $$ {#eq:tfrq-discrete-stft}
+:::
+
+::: lean def:tfrq-discrete-stft
 :::
 
 Các số $x[n + mH] \, w[n]$, $0 \le n < N$, là đoạn thứ $m$. Hàng $X_m$ là biến đổi rời rạc của đoạn này. Một biến đổi nhanh cho mỗi đoạn tính được bảng với số phép tính là một bội của $N \log_2 N$ cho mỗi bước dịch.
@@ -32,7 +35,7 @@ Biến đổi ngược của mỗi hàng trả lại đoạn tương ứng. Bây
 
 Ta cho phép dùng một cửa sổ thứ hai $v$ trên đường về, như trong @thm:tfrq-orthogonality.
 
-::: proposition prop:tfrq-overlap-add (Cộng chồng)
+::: proposition prop:tfrq-overlap-add (Cộng chồng) {lean="none: the overlap-add reconstruction is a bookkeeping of finite sums of windowed records with no short proof from Mathlib"}
 Cho $w$ và $v$ là các cửa sổ có độ dài $N$, được nối dài bằng các số không, và cho $x_m[n] = \frac1N \sum_{k=0}^{N-1} X_m[k] \, e^{2\pi i k n/N}$ với $0 \le n < N$, được nối dài bằng các số không. Nếu có một hằng số $C \ne 0$ với
 $$ \sum_{m \in \mathbb{Z}} w[n - mH] \, v[n - mH] = C \quad \text{với mọi } n \in \mathbb{Z} , $$ {#eq:tfrq-cola}
 thì $x[n] = \frac1C \sum_{m \in \mathbb{Z}} v[n - mH] \, x_m[n - mH]$ với mọi $n$.
@@ -95,7 +98,7 @@ for i := 0; ; i++ {
 }
 ```
 
-::: proposition prop:tfrq-griffin-lim (Sai số không bao giờ tăng)
+::: proposition prop:tfrq-griffin-lim (Sai số không bao giờ tăng) {lean="none: the monotone error of the Griffin-Lim algorithm needs the projections onto the consistent spectrograms and the set of given magnitudes, which is not a convex set, and has no short proof from Mathlib"}
 Cho $x_0, x_1, x_2, \dots$ là các bản ghi của @alg:tfrq-griffin-lim, và cho $Y_i = \Phi x_i$. Khi đó $d(x_{i+1}) \le d(x_i)$ với mọi $i$, và $\sum_{i \ge 0} \lVert Y_{i+1} - Y_i \rVert^2 \le d(x_0)^2$.
 :::
 

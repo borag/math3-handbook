@@ -1,14 +1,14 @@
 ---
 title: "Phần tử dài nhất"
 source: content/A9-lie-algebras/08-weyl-group/06-wgrp-longest.md
-source_hash: "b3661b1c"
+source_hash: "0a0d07b4"
 translator: agent
 reviewed_by: ""
 ---
 
 Theo công thức độ dài không phần tử nào của $W$ dài hơn $N = \lvert\Phi^+\rvert$. Đúng một phần tử có độ dài này.
 
-::: proposition prop:wgrp-longest (Phần tử dài nhất)
+::: proposition prop:wgrp-longest (Phần tử dài nhất) {lean="none: the existence and uniqueness of the longest element need Weyl chambers, which Mathlib does not have"}
 
 1. Có đúng một $w_0 \in W$ với $w_0(\Phi^+) = \Phi^-$.
 2. $\ell(w_0) = N$, và mọi phần tử khác của $W$ ngắn hơn.
@@ -25,6 +25,9 @@ Theo công thức độ dài không phần tử nào của $W$ dài hơn $N = \l
 
 ::: definition def:wgrp-longest (Phần tử dài nhất)
 Theo định nghĩa, **phần tử dài nhất của nhóm Weyl** đối với $\Delta$ là phần tử $w_0$ của @prop:wgrp-longest.
+:::
+
+::: lean def:wgrp-longest
 :::
 
 Nó gửi buồng cơ bản $C$ đến buồng đối diện $-C$. Vậy cả $N$ gương ngăn cách $C$ với $w_0C$, và một hành lang của một từ ngắn nhất của $w_0$ vượt qua mỗi gương một lần.

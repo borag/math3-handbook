@@ -1,7 +1,7 @@
 ---
 title: "Một đường cong và các hàm trên nó"
 source: content/G7-algebraic-varieties/01-affine-varieties/01-avar-opening.md
-source_hash: "96fcc928"
+source_hash: "f7f8ec59"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Với $t = 2$ đó là $(3, 6)$, và $36 = 27 + 9$.
 Điểm $\varphi(t)$ nằm trên $C$, vì $(t^3 - t)^2 = t^2(t^2 - 1)^2$ và $x^3 + x^2 = x^2(x + 1) = (t^2 - 1)^2t^2$ tại $x = t^2 - 1$. Cho $(a, b) \in C$ với $a \neq 0$, và đặt $t = b/a$. Chia $b^2 = a^3 + a^2$ cho $a^2$, ta được $t^2 = a + 1$. Vậy $a = t^2 - 1$ và $b = ta = t^3 - t$, nghĩa là $\varphi(t) = (a, b)$. Ngược lại, $\varphi(s) = (a, b)$ với $a \neq 0$ cho $s = b/a$. Nếu $a = 0$ thì $b^2 = 0$, nên $b = 0$, và $\varphi(t) = (0, 0)$ khi và chỉ khi $t^2 = 1$.
 :::
 
+::: lean prop:avar-node-points
+:::
+
 Nếu đặc số của $k$ khác $2$ thì $1 \neq -1$, và đường cong đi qua gốc tọa độ hai lần. Với đặc số $2$ ta có $1 = -1$, và $\varphi$ là một song ánh. Khi đó phương trình là $(y + x)^2 = x^3$, nên các tọa độ $x$ và $y + x$ biến $C$ thành đường bậc ba có điểm lùi của @sec:avar-maps. Một phát biểu về “điểm nút” cần đặc số khác $2$.
 
 Trên $\mathbb{C}$ giá trị $t = i$ cho điểm $(-2, -2i)$, mà hình vẽ thực không cho thấy.
@@ -32,7 +35,7 @@ Trên $\mathbb{C}$ giá trị $t = i$ cho điểm $(-2, -2i)$, mà hình vẽ th
 
 Một đa thức $f \in k[x, y]$ cho một hàm $C \to k$. Những đa thức nào cho hàm $0$? Các bội của $F = y^2 - x^3 - x^2$ thì có. Ta chứng tỏ rằng không còn đa thức nào khác, và ta tìm vành của mọi hàm này.
 
-::: proposition prop:avar-node-ring (Các hàm trên đường bậc ba có điểm nút)
+::: proposition prop:avar-node-ring (Các hàm trên đường bậc ba có điểm nút) {lean="none: the ideal of the nodal cubic and the image ring k[t^2 - 1, t^3 - t] need a computation with polynomial ideals and subrings that Mathlib does not give as a short proof"}
 1. Iđêan của mọi đa thức triệt tiêu trên $C$ là $(F)$.
 2. Ánh xạ $f \mapsto f(t^2 - 1, t^3 - t)$ cảm sinh một đẳng cấu từ $k[x, y]/(F)$ đến vành con $R = k[t^2 - 1, \, t^3 - t]$ của $k[t]$.
 3. $R$ gồm các đa thức $u(t^2) + t\,w(t^2)$ với $u, w \in k[z]$ và $w(1) = 0$.

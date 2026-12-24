@@ -1,7 +1,7 @@
 ---
 title: "Lược đồ ngược gió"
 source: content/N9-partial-differential-equations/02-transport-characteristics/08-pfo-upwind.md
-source_hash: "ced6149a"
+source_hash: "e3d2b1af"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Số $\lambda = \frac{b\tau}{h}$ là **số Courant**. **Lược đồ ngược 
 $$ U_j^{k+1} = (1 - \lambda) U_j^k + \lambda U_{j-1}^k , \qquad U_j^0 = g(jh) \qquad (j \in \mathbb{Z}, \; k \ge 0) . $$ {#eq:pfo-upwind}
 :::
 
+::: lean def:pfo-upwind
+:::
+
 Số Courant là quãng đường gió đi được trong một bước thời gian, đo bằng số ô có độ dài $h$. Với $0 \le \lambda \le 1$, giá trị mới là trung bình của hai giá trị cũ, với các trọng số $1 - \lambda$ và $\lambda$. Có một lý do hình học cho điều này. Nghiệm chính xác lấy giá trị tại $jh$ từ điểm $jh - b\tau = (j - \lambda)h$ ở thời điểm cũ. Với $0 \le \lambda \le 1$, điểm này nằm giữa hai điểm lưới, và lược đồ đọc giá trị ở đó bằng nội suy tuyến tính.
 
 ::: theorem thm:pfo-upwind (Sự hội tụ của lược đồ ngược gió)
@@ -28,7 +31,7 @@ Vậy tại các thời điểm $t_k \le t_{\max}$, sai số không vượt quá
 :::
 
 ::: proof
-Kế hoạch: ta chứng minh các chặn bằng quy nạp, rồi tìm sai số mà một bước gây ra trên nghiệm chính xác, rồi cộng các sai số này lại.
+Kế hoạch: ta chứng minh các cận bằng quy nạp, rồi tìm sai số mà một bước gây ra trên nghiệm chính xác, rồi cộng các sai số này lại.
 
 Bước 1, nguyên lý cực đại. Nếu $m \le U_j^k \le m'$ với mọi $j$ thì trung bình $U_j^{k+1}$ của hai giá trị như vậy nằm trong $[m, m']$. Quy nạp theo $k$ với $m = \inf g$ và $m' = \sup g$ cho phần 1. Tương tự, nếu các số $E_j^k$ thỏa mãn $E_j^{k+1} = (1 - \lambda)E_j^k + \lambda E_{j-1}^k + r_j^k$ với $|r_j^k| \le r$ thì
 $$ \sup_j |E_j^{k+1}| \le \sup_j |E_j^k| + r . $$ {#eq:pfo-stability}
@@ -38,7 +41,10 @@ $$ \begin{aligned} g(y) &= g(z) + \lambda h g'(z) + \tfrac12 \lambda^2 h^2 g''(z
 Nhân hai đẳng thức với $1 - \lambda$ và $\lambda$ rồi cộng lại. Các số hạng chứa $g'(z)$ triệt tiêu, và
 $$ \big| (1 - \lambda) u_j^k + \lambda u_{j-1}^k - u_j^{k+1} \big| \le \tfrac12 \lambda (1 - \lambda) \big( \lambda + (1 - \lambda) \big) h^2 M = \tfrac12 \lambda (1 - \lambda) h^2 M . $$
 
-Bước 3, phép cộng. Sai số $E_j^k = U_j^k - u_j^k$ thỏa mãn hệ thức truy hồi của Bước 1 với $r = \frac12 \lambda(1 - \lambda)h^2 M$, và $E_j^0 = 0$. Theo @eq:pfo-stability, $\sup_j |E_j^k| \le kr$. Vì $k\lambda h = kb\tau = bt_k$, đây chính là @eq:pfo-upwind-error. Vì $1 - \lambda \le 1$ và $h \le \tau + h$, chặn với hằng số $C$ suy ra từ đó.
+Bước 3, phép cộng. Sai số $E_j^k = U_j^k - u_j^k$ thỏa mãn hệ thức truy hồi của Bước 1 với $r = \frac12 \lambda(1 - \lambda)h^2 M$, và $E_j^0 = 0$. Theo @eq:pfo-stability, $\sup_j |E_j^k| \le kr$. Vì $k\lambda h = kb\tau = bt_k$, đây chính là @eq:pfo-upwind-error. Vì $1 - \lambda \le 1$ và $h \le \tau + h$, cận với hằng số $C$ suy ra từ đó.
+:::
+
+::: lean thm:pfo-upwind
 :::
 
 Chứng minh có hai phần, và hai phần này trở lại trong mọi chứng minh hội tụ của một phương pháp lưới. Lược đồ gần như đúng với nghiệm chính xác (Bước 2), và nó không làm sai số lớn lên (Bước 1). Phần thứ hai là tính ổn định của lược đồ, và đó là chỗ đã dùng $\lambda \le 1$.
@@ -58,6 +64,9 @@ Với dữ kiện bị chặn $U_j^0 = \cos \frac{j\pi}{2}$, các giá trị th�
 
 ::: proof
 Với $U_j = e^{ij\theta}$, ta có $U_{j+1} - U_{j-1} = (e^{i\theta} - e^{-i\theta}) U_j = 2i \sin \theta \, U_j$. Vậy một bước nhân với $1 - i\lambda \sin \theta$, số có môđun $(1 + \lambda^2 \sin^2 \theta)^{1/2}$. Lược đồ tuyến tính với hệ số thực, nên với phần thực và $\theta = \frac\pi2$ ta được $U_j^k = \operatorname{Re} \big( (1 - i\lambda)^k i^j \big)$. Với $j = 0$ và $j = 1$, đây là phần thực và phần ảo của $(1 - i\lambda)^k$, sai khác dấu. Số lớn hơn trong hai số này ít nhất bằng $\frac{1}{\sqrt2} |1 - i\lambda|^k$.
+:::
+
+::: lean prop:pfo-centered
 :::
 
 Vậy không có số Courant cố định nào giúp được: mọi sóng với $\sin \theta \ne 0$ đều tăng, và với một thời điểm cố định, số bước $k = \frac{t}{\tau}$ tiến ra vô cùng khi $h \to 0$. Một xấp xỉ tốt hơn của đạo hàm đã cho một lược đồ vô dụng. @fig:pfo-upwind cho thấy cả hai lược đồ trên một hàm bậc thang.
@@ -83,7 +92,7 @@ for k := 0; k < steps; k++ {
 return v
 ```
 
-Với cái bướu $g(x) = e^{-4x^2}$, ta có $M = 8$. Với $b = 1$, $\lambda = 0.8$ và $t = 1$, các sai số lớn nhất ứng với $h = \frac{1}{20}, \frac{1}{40}, \frac{1}{80}$ là $0.0377$, $0.0194$ và $0.0099$. Các chặn @eq:pfo-upwind-error là $0.04$, $0.02$ và $0.01$. Sai số giảm một nửa cùng với $h$: lược đồ có cấp $1$.
+Với cái bướu $g(x) = e^{-4x^2}$, ta có $M = 8$. Với $b = 1$, $\lambda = 0.8$ và $t = 1$, các sai số lớn nhất ứng với $h = \frac{1}{20}, \frac{1}{40}, \frac{1}{80}$ là $0.0377$, $0.0194$ và $0.0099$. Các cận @eq:pfo-upwind-error là $0.04$, $0.02$ và $0.01$. Sai số giảm một nửa cùng với $h$: lược đồ có cấp $1$.
 
 ## Số Courant và phần dữ kiện mà một giá trị nhìn thấy
 

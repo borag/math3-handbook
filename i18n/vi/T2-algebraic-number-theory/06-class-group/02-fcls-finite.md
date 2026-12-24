@@ -1,7 +1,7 @@
 ---
 title: "Nhóm lớp là hữu hạn"
 source: content/T2-algebraic-number-theory/06-class-group/02-fcls-finite.md
-source_hash: "91771f66"
+source_hash: "c33c2191"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,10 +27,16 @@ Cho $c$ là một lớp. Mỗi lớp chứa một iđêan của $\mathcal{O}_K$,
 Vậy mỗi lớp chứa một trong các iđêan có chuẩn nhiều nhất là $M_K$. Chỉ có hữu hạn iđêan như vậy (@prop:idfn-finite), và mỗi iđêan trong số đó nằm trong đúng một lớp. Vậy chỉ có hữu hạn lớp.
 :::
 
+::: lean thm:fcls-finite
+:::
+
 Kết quả này là **tính hữu hạn của nhóm lớp**. Nó giữ lời hứa của Chương 3, nơi chỉ chứng minh điều này cho các trường bậc hai ảo (@prop:idfn-class-bound). Chứng minh còn cho một cách tính. Các iđêan có chuẩn nhiều nhất là $M_K$ tạo thành một danh sách hữu hạn, và mỗi lớp có một phần tử trong danh sách. Điều mà định lý không nói là những iđêan nào của danh sách nằm trong cùng một lớp. Đó là công việc của hai mục tiếp theo.
 
 ::: definition def:fcls-class-number (Số lớp)
 Cấp của $\operatorname{Cl}(K)$ là **số lớp** của $K$, ký hiệu $h_K$.
+:::
+
+::: lean def:fcls-class-number
 :::
 
 Vậy $h_K = 1$ khi và chỉ khi mọi iđêan của $\mathcal{O}_K$ là iđêan chính, và khi đó $\mathcal{O}_K$ có tính phân tích duy nhất (@prop:dede-class-trivial). Với một trường bậc hai thực, $h_K$ là cấp của nhóm lớp của Chương 3, không phải cấp của nhóm lớp hẹp của Chương 8.
@@ -44,7 +50,7 @@ $$ \tfrac12\sqrt8 = 1.414\ldots, \qquad \tfrac12\sqrt{12} = 1.732\ldots, \qquad 
 Các trường ảo $\mathbb{Q}(i)$, $\mathbb{Q}(\sqrt{-2})$ và $\mathbb{Q}(\sqrt{-3})$ có $r_2 = 1$ và các cận $\frac2\pi\sqrt{\lvert d_K\rvert}$, tức là $1.273\ldots$, $1.800\ldots$ và $1.102\ldots$. Vậy cả sáu vành các số nguyên đều là miền iđêan chính, và chúng có tính phân tích duy nhất. Với $\mathbb{Z}[i]$ và $\mathbb{Z}[\sqrt{-2}]$, lý thuyết của T1 đã chứng minh điều này bằng một phép chia có dư.
 
 ::: example ex:fcls-minus-5 (Trường $\mathbb{Q}(\sqrt{-5})$ một lần nữa)
-Ở đây $d_K = -20$ và $M_K = \frac2\pi\sqrt{20} = 2.847\ldots$. Các iđêan có chuẩn nhiều nhất là $2$ là $\mathcal{O}_K$ và các iđêan có chuẩn $2$. Vì $2$ rẽ nhánh, $(2) = \mathfrak{p}_2^2$ với $\mathfrak{p}_2 = (2, 1 + \sqrt{-5})$, và $\mathfrak{p}_2$ là iđêan duy nhất có chuẩn $2$. Vậy $h_K \leq 2$. Một phần tử $a + b\sqrt{-5}$ có chuẩn $2$ sẽ giải $a^2 + 5b^2 = 2$, một phương trình không có nghiệm nguyên. Vậy $\mathfrak{p}_2$ không phải là iđêan chính, và $h_K = 2$. Điều này khớp với A7 (@prop:dede-class-z-sqrt-5), nơi chứng minh nó tốn nhiều công hơn.
+Ở đây $d_K = -20$ và $M_K = \frac2\pi\sqrt{20} = 2.847\ldots$. Các iđêan có chuẩn nhiều nhất là $2$ là $\mathcal{O}_K$ và các iđêan có chuẩn $2$. Vì $2$ phân nhánh, $(2) = \mathfrak{p}_2^2$ với $\mathfrak{p}_2 = (2, 1 + \sqrt{-5})$, và $\mathfrak{p}_2$ là iđêan duy nhất có chuẩn $2$. Vậy $h_K \leq 2$. Một phần tử $a + b\sqrt{-5}$ có chuẩn $2$ sẽ giải $a^2 + 5b^2 = 2$, một phương trình không có nghiệm nguyên. Vậy $\mathfrak{p}_2$ không phải là iđêan chính, và $h_K = 2$. Điều này khớp với A7 (@prop:dede-class-z-sqrt-5), nơi chứng minh nó tốn nhiều công hơn.
 :::
 
 Cận của @prop:idfn-class-bound cho các trường bậc hai ảo là $\sqrt{\lvert d_K\rvert/3} = 0.577\ldots\sqrt{\lvert d_K\rvert}$. Nó nhỏ hơn $M_K = 0.636\ldots\sqrt{\lvert d_K\rvert}$, vì vectơ ngắn nhất của một dàn phẳng là một công cụ sắc hơn một vật lồi. Khi tính toán, cận nhỏ hơn thì tốt hơn. Điểm chính của @thm:fcls-finite là nó đúng với mọi bậc.

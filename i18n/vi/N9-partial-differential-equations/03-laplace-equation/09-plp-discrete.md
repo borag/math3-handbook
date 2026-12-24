@@ -1,7 +1,7 @@
 ---
 title: "Phương trình Laplace rời rạc"
 source: content/N9-partial-differential-equations/03-laplace-equation/09-plp-discrete.md
-source_hash: "f996eacf"
+source_hash: "e429cebd"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,11 +20,14 @@ Giả sử $\Delta_h W \ge 0$ tại mọi điểm trong. Khi đó giá trị l�
 Gọi $M$ là giá trị lớn nhất, và giả sử nó đạt được tại một điểm trong $P$. Khi đó $M = W(P)$ không vượt quá trung bình các giá trị tại bốn điểm láng giềng, và không giá trị nào trong số đó vượt quá $M$. Vậy cả bốn giá trị đều bằng $M$. Đi từ $P$ về phía tây và lặp lại lập luận. Sau không quá $N - 1$ bước, ta tới một điểm biên có giá trị $M$.
 :::
 
+::: lean lem:plp-discrete-maximum
+:::
+
 Các phương trình năm điểm cho $-\Delta u = f$ trên $Q$, $u = g$ trên $\partial Q$, là
 $$ -\Delta_h U = f \ \text{ tại các điểm trong} , \qquad U = g \ \text{ tại các điểm biên} . $$ {#eq:plp-five-point}
 Đây là $(N - 1)^2$ phương trình tuyến tính với $(N - 1)^2$ ẩn. Nếu $f = 0$ và $g = 0$ thì bổ đề áp dụng cho $U$ và $-U$ cho $U = 0$. Một hệ tuyến tính vuông mà hệ thuần nhất tương ứng chỉ có nghiệm $0$ thì có đúng một nghiệm với mọi dữ kiện. Trên lưới, tính duy nhất cho ngay sự tồn tại.
 
-::: proposition prop:plp-five-point (Sai số của các phương trình năm điểm)
+::: proposition prop:plp-five-point (Sai số của các phương trình năm điểm) {lean="none: needs the discrete maximum principle with a comparison function and Taylor bounds for the five-point stencil, a long computation not done here"}
 Cho $u$ lớp $C^4$ trên một tập mở chứa $\bar Q$, cho $-\Delta u = f$ trên $Q$, và cho $U$ là nghiệm của @eq:plp-five-point với $g = u$. Giả sử $|u_{xxxx}| \le M$ và $|u_{yyyy}| \le M$ trên $\bar Q$. Khi đó tại mọi điểm trong và điểm biên
 $$ |U - u| \le \frac{M h^2}{48} . $$ {#eq:plp-five-point-error}
 :::
@@ -37,7 +40,7 @@ Theo @prop:hder-five-point, tại các điểm trong ta có $|\Delta_h u - \Delt
 
 Đây là dạng rời rạc của @prop:plp-bound, với cùng hàm bậc hai. Với $u = \sin(\pi x) \sinh(\pi y) / \sinh \pi$ ta có $M = \pi^4$. Chương trình tìm được các sai số sau:
 
-| $N$ | Sai số lớn nhất | Chặn $\pi^4 h^2/48$ | Thừa số |
+| $N$ | Sai số lớn nhất | Cận $\pi^4 h^2/48$ | Thừa số |
 | --- | --- | --- | --- |
 | $8$ | $4.32 \cdot 10^{-3}$ | $3.17 \cdot 10^{-2}$ | |
 | $16$ | $1.11 \cdot 10^{-3}$ | $7.93 \cdot 10^{-3}$ | $3.90$ |
@@ -83,7 +86,7 @@ func Sweep(u Grid, f func(x, y float64) float64, omega float64) float64 {
 }
 ```
 
-::: proposition prop:plp-relax (Phương pháp giảm dư hội tụ)
+::: proposition prop:plp-relax (Phương pháp giảm dư hội tụ) {lean="none: Mathlib has no convergence of the Jacobi or Gauss-Seidel relaxation for the discrete Laplacian"}
 Với mỗi $\omega$ thỏa mãn $0 < \omega < 2$ và mỗi giá trị xuất phát, các giá trị của @alg:plp-relax, khi bỏ quy tắc dừng, hội tụ tới nghiệm của @eq:plp-five-point.
 :::
 

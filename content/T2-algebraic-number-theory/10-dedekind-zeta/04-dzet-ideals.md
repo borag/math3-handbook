@@ -45,6 +45,9 @@ $$ v(F_\eta) = v(\Phi_\eta(W)) = \int_W \pi^{r_2}nR_K\rho^{n-1} = \pi^{r_2}R_K .
 There are $2^{r_1}$ choices of the signs.
 :::
 
+::: lean lem:dzet-cone
+:::
+
 The set $F_1$ comes close to $0$, where the logarithm is not a Lipschitz map. The coordinate $\rho$ avoids it, since $\Phi_\eta$ is smooth also at $\rho = 0$.
 
 ::: example ex:dzet-cones (Three cones)
@@ -61,6 +64,9 @@ The cone $F$ for $\mathbb{Q}(\sqrt2)$ and the lattice $j_K(\mathbb{Z}[\sqrt2])$.
 
 ::: definition def:dzet-counting-function (Ideal counting function)
 For a number field $K$ and a real number $X > 0$ let $I_K(X)$ be the number of nonzero ideals $\mathfrak{a}$ of $\mathcal{O}_K$ with $\operatorname{N}\mathfrak{a} \leq X$. The function $I_K$ is the **ideal counting function** of $K$. For an ideal class $C$ let $I_C(X)$ be the number of those that lie in $C$.
+:::
+
+::: lean def:dzet-counting-function
 :::
 
 These numbers are finite by @prop:idfn-finite. We put
@@ -82,6 +88,9 @@ $$ \frac{2^{r_1}\pi^{r_2}R_K}{2^{-r_2}\sqrt{\lvert d_K\rvert}\operatorname{N}\ma
 The error is at most a constant times $t^{n-1} = (X\operatorname{N}\mathfrak{b})^{1-1/n}$. We divide by $w_K$. There are finitely many classes (@thm:fcls-finite), so one constant $A$ is enough for all of them. The last statement is the sum over the $h_K$ classes.
 :::
 
+::: lean thm:dzet-ideal-count
+:::
+
 The main term does not depend on the class. So in the limit each of the $h_K$ classes contains the same share of the ideals.
 
 ::: example ex:dzet-cbrt2-count (The ideals of $\mathbb{Z}[\sqrt[3]2]$)
@@ -101,7 +110,7 @@ The number of ideals of $\mathbb{Z}[\sqrt[3]2]$ with norm at most $X$, for $X \l
 
 The count needs no list of ideals. A sieve that puts in one prime ideal after the other finds the number $a_m$ of ideals of norm $m$ for all $m \leq X$ at once.
 
-::: algorithm alg:dzet-ideal-count (The number of ideals of each norm)
+::: algorithm alg:dzet-ideal-count (The number of ideals of each norm) {lean="none: the specification of the algorithm is the count of the ideals of bounded norm with its error term, and the Lean statement leaves the error term out"}
 Input: a monic irreducible polynomial $f \in \mathbb{Z}[x]$ with a root $a$ such that $\mathbb{Z}[a]$ is the ring of integers of $K = \mathbb{Q}(a)$, and an integer $X \geq 1$. Output: the numbers $a_1, \dots, a_X$ of ideals of norm $1, \dots, X$.
 
 ```go file=examples/T2/zeta/zeta.go region=ideals

@@ -10,6 +10,9 @@ We need the degree of $Q(x, f(x))$. If $\deg f < k$, the monomial $x^i y^j$ beco
 Let $k \ge 2$. The $(1, k - 1)$-**weighted degree** of the monomial $x^i y^j$ is $i + (k - 1)j$. The $(1, k - 1)$-weighted degree of a polynomial $Q(x, y) \ne 0$ is the largest weighted degree of a monomial in $Q$. We write $N_k(D)$ for the number of monomials of weighted degree at most $D$.
 :::
 
+::: lean def:ldec-weighted-degree
+:::
+
 ::: figure fig:ldec-monomials {fig=d5-ldec-monomials width=0.72}
 The monomials $x^i y^j$ with $i + 3j \le 12$, for $k = 4$. There are $N_4(12) = 35$ of them. This is more than 32, so a polynomial $Q$ with these monomials exists for $\operatorname{RS}_{32}[32, 4]$.
 :::
@@ -28,6 +31,9 @@ For part 1, let $a = k - 1$. For each $j$ with $0 \le j \le \ell$ there are $D +
 For part 2, the unknowns are the $N_k(D)$ coefficients of $Q$. Each condition $Q(\alpha_i, y_i) = 0$ is one linear equation without a constant term. The linear map from the coefficients to the $n$ values has rank at most $n$. By @thm:rank-nullity-maps its kernel has dimension at least $N_k(D) - n > 0$.
 :::
 
+::: lean prop:ldec-interpolation
+:::
+
 ::: proposition prop:ldec-divides (Many agreements give a factor)
 Let $k \ge 2$, and let $Q \ne 0$ have weighted degree at most $D$ and $Q(\alpha_i, y_i) = 0$ for all $i$. If $\deg f < k$ and $f(\alpha_i) = y_i$ for more than $D$ indices $i$, then $y - f(x)$ divides $Q(x, y)$.
 :::
@@ -38,8 +44,14 @@ The polynomial $g(x) = Q(x, f(x))$ has degree at most $D$, or it is 0. For each 
 View $Q$ as a polynomial in $y$ with coefficients in the ring $\mathbb{F}_q[x]$. The polynomial $y - f$ is monic in $y$, so @thm:pring-division gives $Q = (y - f)P + g_0$ with $g_0 \in \mathbb{F}_q[x]$. Put $y = f(x)$. Then $g_0 = Q(x, f(x)) = 0$.
 :::
 
+::: lean prop:ldec-divides
+:::
+
 ::: definition def:ldec-sudan (Sudan's algorithm)
 Let $2 \le k \le n$, and let $D$ be the least number with $N_k(D) > n$. **Sudan's algorithm** for $\operatorname{RS}_q[n, k]$ is @alg:ldec-sudan.
+:::
+
+::: lean def:ldec-sudan
 :::
 
 ::: algorithm alg:ldec-sudan (Sudan)
@@ -61,6 +73,9 @@ By @prop:ldec-interpolation a polynomial $Q$ exists. Let $f$ disagree with $y$ i
 If $y - f_1, \dots, y - f_m$ divide $Q$ for distinct $f_i$, then the $f_i$ are $m$ roots of $Q$, seen as a polynomial in $y$ over the domain $\mathbb{F}_q[x]$. By @thm:pring-roots, $m \le \deg_y Q \le D/(k - 1)$.
 
 For the radius, let $D \ge 1$. By the choice of $D$ we have $N_k(D - 1) \le n$, and @eq:ldec-count gives $D^2 < 2(k - 1)n$. So $D < \sqrt{2n(k - 1)}$, and $D + 1 \le \lceil \sqrt{2n(k - 1)} \, \rceil$, since $D$ is an integer. For $D = 0$ the last inequality is true as well.
+:::
+
+::: lean thm:ldec-sudan
 :::
 
 ::: example ex:ldec-sudan-hand (Two codewords for one word)

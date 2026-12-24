@@ -10,13 +10,16 @@ We now have all parts: the list of diagrams, a root system for each of them, and
 An **exceptional Lie algebra** is a simple Lie algebra over $\mathbb{C}$ of finite dimension whose root system has the type $E_6$, $E_7$, $E_8$, $F_4$ or $G_2$. For these types we write $\mathfrak{e}_6$, $\mathfrak{e}_7$, $\mathfrak{e}_8$, $\mathfrak{f}_4$ and $\mathfrak{g}_2$ for the algebra $L(C)$ of the Cartan matrix $C$.
 :::
 
+::: lean def:dynk-exceptional
+:::
+
 By @thm:dynk-serre the five algebras $L(C)$ are semisimple with the given irreducible root system. By @thm:rsys-simple-irreducible they are simple. So exceptional Lie algebras exist, and in this book their existence rests on Serre's theorem.
 
 ## The theorem
 
 The next theorem is the **classification of simple Lie algebras** over $\mathbb{C}$. It is the milestone of this volume.
 
-::: theorem thm:dynk-classification (The classification of simple Lie algebras)
+::: theorem thm:dynk-classification (The classification of simple Lie algebras) {lean="none: Mathlib has no classification of the simple Lie algebras over ℂ"}
 Every simple Lie algebra over $\mathbb{C}$ of finite dimension is isomorphic to exactly one algebra of the following list.
 
 - $\mathfrak{sl}_{n+1}$ with $n \geq 1$, of type $A_n$;
@@ -69,7 +72,7 @@ By @thm:kill-simple-ideals a semisimple Lie algebra is a direct sum of simple id
 
 The list starts $B_n$ at $n = 2$, $C_n$ at $n = 3$ and $D_n$ at $n = 4$. What happens before?
 
-::: proposition prop:dynk-low-rank (Isomorphisms in small rank)
+::: proposition prop:dynk-low-rank (Isomorphisms in small rank) {lean="none: isomorphisms of classical Lie algebras of small rank; Mathlib does not have them"}
 Over $\mathbb{C}$ we have
 $$ \mathfrak{so}_3 \cong \mathfrak{sp}_2 = \mathfrak{sl}_2, \qquad \mathfrak{so}_5 \cong \mathfrak{sp}_4, \qquad \mathfrak{so}_4 \cong \mathfrak{sl}_2 \times \mathfrak{sl}_2, \qquad \mathfrak{so}_6 \cong \mathfrak{sl}_4 . $$
 :::

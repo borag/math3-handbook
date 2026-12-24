@@ -1,14 +1,14 @@
 ---
 title: Tính tạm thời qua hàm thử
 source: content/P4-stochastic-processes/03-harmonic-drift/04-drift-transience.md
-source_hash: "1af7625b"
+source_hash: "363104c2"
 translator: agent
 reviewed_by: ""
 ---
 
 Để chứng minh tính tạm thời bằng @thm:drift-recurrence-superharmonic, ta cần một hàm siêu điều hòa tại mọi trạng thái. Sẽ dễ hơn nếu chỉ kiểm tra một bất đẳng thức ở xa và bỏ qua một tập hữu hạn các trạng thái gần gốc. Mục này chứng tỏ rằng một tập hữu hạn không gây hại gì.
 
-::: proposition prop:drift-transience-criterion (Tính tạm thời qua một hàm thử)
+::: proposition prop:drift-transience-criterion (Tính tạm thời qua một hàm thử) {lean="none: chứng minh dựa vào hàm siêu điều hòa dọc theo một quỹ đạo, mà Lean chưa có"}
 Cho $P$ tối giản. Xích này tạm thời khi và chỉ khi có một tập hữu hạn khác rỗng $F \subseteq S$ và một hàm bị chặn $f : S \to \mathbb{R}$ siêu điều hòa trên $S \setminus F$, với $f(x_0) < \min_F f$ tại một $x_0 \notin F$ nào đó.
 :::
 
@@ -25,7 +25,7 @@ $$ \mathbb{P}_x(\tau_F < \infty) \le \frac{f(x)}{\min_F f} . $$ {#eq:drift-escap
 
 ## Bước ngẫu nhiên trong không gian
 
-P1 đã chứng minh rằng bước ngẫu nhiên đơn giản trên $\mathbb{Z}^3$ là tạm thời, bằng các cận cho số đường đi với mỗi độ dài (P1, @thm:polya-recurrence). Trong @fig:drift-zd, tỉ lệ các bước ngẫu nhiên mô phỏng đã quay lại $0$ chững lại khi $d = 3$. Một hàm thử chứng minh điều này mà không cần đếm, và cho mọi số chiều $d \ge 3$ cùng một lúc.
+P1 đã chứng minh rằng bước ngẫu nhiên đơn giản trên $\mathbb{Z}^3$ là tạm thời, bằng các cận cho số đường đi với mỗi độ dài (@thm:polya-recurrence). Trong @fig:drift-zd, tỉ lệ các bước ngẫu nhiên mô phỏng đã quay lại $0$ chững lại khi $d = 3$. Một hàm thử chứng minh điều này mà không cần đếm, và cho mọi số chiều $d \ge 3$ cùng một lúc.
 
 ::: figure fig:drift-zd {fig=p4-drift-zd width=1.0}
 Tỉ lệ trong $20\,000$ bước ngẫu nhiên đơn giản trên $\mathbb{Z}^d$ từ $0$ đã quay lại $0$ tính đến thời điểm $n$, với $d = 1$, $2$ và $3$, từ hạt giống numpy $11$. Tại $n = 10^4$, các tỉ lệ là $0.99$, $0.74$ và $0.34$. Đường nét đứt là xác suất quay lại $0.3405$ trong không gian (P1, Mục 12.5).
@@ -37,7 +37,7 @@ trong đó $e_1, \ldots, e_d$ là các vectơ đơn vị. Mỗi số hạng là 
 $$ \partial_i^2 g(z) = -\alpha |z|^{-\alpha - 2} + \alpha (\alpha + 2) z_i^2 |z|^{-\alpha - 4} , \qquad \sum_{i=1}^{d} \partial_i^2 g(z) = \alpha (\alpha + 2 - d) |z|^{-\alpha - 2} . $$ {#eq:drift-power-laplacian}
 Với $0 < \alpha < d - 2$, tổng này âm, và còn chỗ cho sai số của phép xấp xỉ.
 
-::: proposition prop:drift-zd (Bước ngẫu nhiên đơn giản trên lưới)
+::: proposition prop:drift-zd (Bước ngẫu nhiên đơn giản trên lưới) {lean="none: chứng minh cần một ước lượng Taylor của một lũy thừa của chuẩn dọc theo bước ngẫu nhiên đơn giản trên lưới, một ước lượng dài mà Lean chưa có"}
 Cho $d \ge 3$ và $0 < \alpha < d - 2$, chẳng hạn $\alpha = (d - 2)/2$. Đặt $f(x) = |x|^{-\alpha}$ với $x \in \mathbb{Z}^d$, $x \ne 0$, và $f(0) = 1$. Có một số $R$ sao cho $f$ siêu điều hòa trên $\{x : |x| \ge R\}$ đối với bước ngẫu nhiên đơn giản. Nói riêng, bước ngẫu nhiên này là tạm thời.
 :::
 

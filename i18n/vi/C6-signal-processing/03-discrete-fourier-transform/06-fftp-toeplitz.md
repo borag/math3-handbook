@@ -1,7 +1,7 @@
 ---
 title: "Các hệ Toeplitz"
 source: content/C6-signal-processing/03-discrete-fourier-transform/06-fftp-toeplitz.md
-source_hash: "98b37010"
+source_hash: "4c1c317e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Phép lọc là một tích ma trận, $y = Tx$, trong đó phần tử của $T
 Các hàng và các cột của một ma trận $N \times N$ được đánh số từ $0$ đến $N - 1$. Một **ma trận Toeplitz** có các phần tử $T_{jk} = t[j - k]$ chỉ phụ thuộc vào $j - k$. Một **ma trận tuần hoàn** có các phần tử $C_{jk} = c[(j - k) \bmod N]$ với một tín hiệu $c$ độ dài $N$, chính là cột đầu tiên của nó.
 :::
 
+::: lean def:fftp-toeplitz
+:::
+
 Một ma trận Toeplitz không đổi dọc theo mỗi đường chéo. Trong một ma trận tuần hoàn, mỗi cột là cột đứng trước nó dời xuống một chỗ theo vòng tròn. Với $N = 3$:
 $$ T = \begin{pmatrix} t[0] & t[-1] & t[-2] \\ t[1] & t[0] & t[-1] \\ t[2] & t[1] & t[0] \end{pmatrix} , \qquad C = \begin{pmatrix} c[0] & c[2] & c[1] \\ c[1] & c[0] & c[2] \\ c[2] & c[1] & c[0] \end{pmatrix} . $$
 
@@ -19,6 +22,9 @@ $$ T = \begin{pmatrix} t[0] & t[-1] & t[-2] \\ t[1] & t[0] & t[-1] \\ t[2] & t[1
 (a) Một ma trận tuần hoàn có cột đầu tiên $c$ thỏa mãn $Cx = c \circledast x$. Với mỗi $k$, vectơ có các phần tử $e^{2\pi i jk/N}$, $0 \le j < N$, là một vectơ riêng của $C$, và trị riêng là phần tử $k$ của biến đổi của $c$.
 
 (b) Cho $T$ là một ma trận Toeplitz có các phần tử $t[j - k]$, và cho $L \ge 2N - 1$. Đặt $c[n] = t[n]$ và $c[L - n] = t[-n]$ ở các chỗ $0 \le n < N$ và $1 \le n < N$, và $0$ ở các chỗ khác. Khi đó $T$ là khối $N \times N$ phía trên bên trái của ma trận tuần hoàn của $c$, và $Tx$ gồm $N$ phần tử đầu tiên của $c \circledast (x, 0)$.
+:::
+
+::: lean prop:fftp-toeplitz-product
 :::
 
 Chứng minh là @exr:fftp-toeplitz-product, và (a) cũng là một trường hợp của @prop:fagr-circulant. Vậy tích $Cx$ tốn hai phép biến đổi nếu các trị riêng được lưu sẵn, và nghiệm của $Cz = r$ cũng vậy: chia cho các trị riêng thay vì nhân. Với $Tx$, ta lấy một lũy thừa của 2 có $L \ge 2N - 1$. Một tích tốn một số phép toán cỡ $N \log N$, và ta không bao giờ phải lưu ma trận.
@@ -35,7 +41,7 @@ Số này có thể lớn. Năm 1986, Strang đề xuất dùng làm [[precondit
 $$ c_N[n] = \begin{cases} t[n] & \text{nếu } 0 \le n \le \frac N2 , \\ t[N - n] & \text{nếu } \frac N2 < n < N . \end{cases} $$ {#eq:fftp-strang}
 Một **tiền điều kiện tuần hoàn** là một ma trận tuần hoàn $C$ gần $T$ được dùng trong @alg:pcd-pcg. Khi đó mỗi bước tốn hai biến đổi độ dài $L \ge 2N - 1$ cho $T$, hai biến đổi độ dài $N$ cho $C$, và một số phép cộng. Định lý tiếp theo cho biết ma trận của Strang gần đến mức nào.
 
-::: theorem thm:fftp-circulant-preconditioner (Tiền điều kiện của Strang)
+::: theorem thm:fftp-circulant-preconditioner (Tiền điều kiện của Strang) {lean="none: Mathlib has no clustering of the eigenvalues of a product of a Toeplitz matrix and the inverse of a circulant one, nor the Wielandt or Weyl bounds in this form"}
 Cho $t$ thực với $t[-k] = t[k]$, $\sum_k \lvert t[k] \rvert < \infty$ và $\hat t(\omega) > 0$ với mọi $\omega$. Cho $m$ và $M$ là giá trị nhỏ nhất và giá trị lớn nhất của $\hat t$. Cho $0 < \varepsilon \le \frac12$, và chọn $K$ đủ lớn để
 $$ \sum_{\lvert k \rvert > K} \lvert t[k] \rvert \le \varepsilon m . $$ {#eq:fftp-tail}
 Khi đó với mọi $N > 2K$:

@@ -1,7 +1,7 @@
 ---
 title: "Bài toán Cauchy"
 source: content/N9-partial-differential-equations/05-heat-equation/02-pht-cauchy.md
-source_hash: "cfab5df7"
+source_hash: "7cf0b50b"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Tích phân có nghĩa với $g$ bị chặn, và cả với dữ kiện tăng, 
 $$ |g(x)| \le A e^{a|x|^2} \qquad (x \in \mathbb{R}^n) . $$ {#eq:pht-growth}
 Nhân chứa $e^{-|y|^2/(4t)}$, nên ta cần $\frac{1}{4t} > a$. Đặt $T_a = \frac{1}{4a}$ khi $a > 0$ và $T_a = \infty$ khi $a = 0$.
 
-::: lemma lem:pht-gaussian-data (Dữ kiện Gauss)
+::: lemma lem:pht-gaussian-data (Dữ kiện Gauss) {lean="none: Mathlib has the Gaussian integrals, but the completion of the square for the heat kernel against e^(c|y|^2) in R^n is a long computation not done here"}
 Cho $c \in \mathbb{R}$ và $t > 0$ với $4ct < 1$. Khi đó
 $$ \int_{\mathbb{R}^n} K_t(x - y) \, e^{c|y|^2} \, dy = (1 - 4ct)^{-n/2} \exp\Big( \frac{c|x|^2}{1 - 4ct} \Big) . $$ {#eq:pht-gaussian-data}
 :::
@@ -27,7 +27,7 @@ $$ -\frac{|x - y|^2}{4t} + c|y|^2 = -\frac{q}{4t} \Big| y - \frac xq \Big|^2 + \
 Tích phân của $(4\pi t)^{-n/2} e^{-q|y - x/q|^2/(4t)}$ theo $y$ bằng $q^{-n/2}$, vì $K_{t/q}$ có tích phân bằng $1$.
 :::
 
-::: theorem thm:pht-cauchy (Nghiệm của bài toán Cauchy)
+::: theorem thm:pht-cauchy (Nghiệm của bài toán Cauchy) {lean="none: Mathlib has no differentiation under the integral for the convolution with the heat kernel and no boundary limits of it"}
 Cho $g$ là một hàm đo được trên $\mathbb{R}^n$ với $|g(x)| \le A e^{a|x|^2}$ với mọi $x$, và cho $u$ xác định bởi @eq:pht-solution với $0 < t < T_a$. Một hàm $g$ bị chặn ứng với trường hợp $a = 0$, khi đó $T_a = \infty$.
 
 1. Hàm $u$ có các đạo hàm riêng liên tục mọi cấp trên $\mathbb{R}^n \times (0, T_a)$. Mỗi đạo hàm đó là tích phân của cùng đạo hàm ấy của $K_t(x - y)$ với $g(y) \, dy$, và $u_t = \Delta u$.
@@ -54,9 +54,9 @@ Theo phần 3 của @prop:pht-kernel, số hạng cuối dần tới $0$ khi $t 
 
 Cho $g$ liên tục khắp nơi, và cho $R > 0$. Khi đó $g$ liên tục đều trên hình cầu đóng bán kính $R + 1$. Vậy có một số $\delta \le 1$ chung sao cho $|g(x - z) - g(x)| \le \varepsilon$ với mọi $|x| \le R$ và $|z| \le \delta$. Như trên, $|u(x, t) - g(x)| \le \varepsilon + 2A \int_{|z| > \delta} K_t \, dz$ với mọi $|x| \le R$, nên giới hạn là đều trên tập đó. Tính liên tục của $u$ tại các điểm $(x_0, 0)$ suy ra từ phần 2 và tính liên tục của $g$, còn phần 1 cho tính liên tục khi $t > 0$.
 
-Bước 3. Cho $a > 0$. Chỉ có tích phân trên $|z| > \delta$ cần một chặn mới. Với $|x| \le R$, trong đó $R \ge |x_0| + \delta$, ta có $|x - z|^2 \le 2R^2 + 2|z|^2$. Vậy $|g(x - z) - g(x_0)| \le 2A e^{2aR^2 + 2a|z|^2}$, và cùng chặn đó đúng khi thay $g(x_0)$ bằng $g(x)$. Cho $t \le \frac{1}{16a}$. Khi đó $2a|z|^2 \le \frac{|z|^2}{8t}$, và $K_t(z) e^{2a|z|^2} \le (4\pi t)^{-n/2} e^{-|z|^2/(8t)} = 2^{n/2} K_{2t}(z)$. Tích phân trên $|z| > \delta$ không vượt quá $2A e^{2aR^2} \, 2^{n/2} \int_{|z| > \delta} K_{2t}(z) \, dz$, và số này dần tới $0$ khi $t \to 0$, đều theo $|x| \le R$. Phần còn lại như ở Bước 2.
+Bước 3. Cho $a > 0$. Chỉ có tích phân trên $|z| > \delta$ cần một cận mới. Với $|x| \le R$, trong đó $R \ge |x_0| + \delta$, ta có $|x - z|^2 \le 2R^2 + 2|z|^2$. Vậy $|g(x - z) - g(x_0)| \le 2A e^{2aR^2 + 2a|z|^2}$, và cùng cận đó đúng khi thay $g(x_0)$ bằng $g(x)$. Cho $t \le \frac{1}{16a}$. Khi đó $2a|z|^2 \le \frac{|z|^2}{8t}$, và $K_t(z) e^{2a|z|^2} \le (4\pi t)^{-n/2} e^{-|z|^2/(8t)} = 2^{n/2} K_{2t}(z)$. Tích phân trên $|z| > \delta$ không vượt quá $2A e^{2aR^2} \, 2^{n/2} \int_{|z| > \delta} K_{2t}(z) \, dz$, và số này dần tới $0$ khi $t \to 0$, đều theo $|x| \le R$. Phần còn lại như ở Bước 2.
 
-Bước 4. Nếu $m \le g \le M$ thì $u - m = K_t * (g - m) \ge 0$ và $M - u \ge 0$, vì nhân dương và có tích phân bằng $1$. Chặn @eq:pht-solution-growth chính là @lem:pht-gaussian-data với $c = a$.
+Bước 4. Nếu $m \le g \le M$ thì $u - m = K_t * (g - m) \ge 0$ và $M - u \ge 0$, vì nhân dương và có tích phân bằng $1$. Cận @eq:pht-solution-growth chính là @lem:pht-gaussian-data với $c = a$.
 :::
 
 Định lý không nói rằng $u$ là nghiệm duy nhất. Câu hỏi này phải chờ đến @sec:pht-growth.
@@ -74,7 +74,7 @@ Với $g(x) = x^2$ ta có $u(x, t) = \int K_t(z) (x - z)^2 \, dz = x^2 + 2t$, th
 :::
 
 ::: pitfall pit:pht-blow-up (Dữ kiện trơn, và một nghiệm chấm dứt)
-Với $g(x) = e^{ax^2}$ và $a > 0$, @lem:pht-gaussian-data cho $u(0, t) = (1 - 4at)^{-1/2}$. Số này dần tới $\infty$ khi $t \to T_a = \frac{1}{4a}$. Vậy chặn cho $t$ trong @thm:pht-cauchy là cần thiết.
+Với $g(x) = e^{ax^2}$ và $a > 0$, @lem:pht-gaussian-data cho $u(0, t) = (1 - 4at)^{-1/2}$. Số này dần tới $\infty$ khi $t \to T_a = \frac{1}{4a}$. Vậy cận cho $t$ trong @thm:pht-cauchy là cần thiết.
 :::
 
 Giá trị ban đầu tiếp theo không liên tục. Nghiệm ứng với nó dùng hàm sai số
@@ -95,7 +95,7 @@ Lớp nóng @eq:pht-layer tại $t = 0.1$, $1$ và $10$, cùng với giá trị 
 
 ## Tốc độ vô hạn
 
-::: definition def:pht-infinite-speed (Tốc độ lan truyền vô hạn)
+::: definition def:pht-infinite-speed (Tốc độ lan truyền vô hạn) {lean="none: an informal name for the fact that the solution is positive everywhere for t > 0, not a definition to state"}
 Xét một phương trình tiến hóa và một giá trị ban đầu bằng $0$ ở ngoài một tập bị chặn. Nếu tại mỗi thời điểm về sau, nghiệm có thể khác $0$ tại những điểm xa tùy ý, thì phương trình có **tốc độ lan truyền vô hạn**.
 :::
 
@@ -105,7 +105,7 @@ Không nhiệt kế nào thấy được hiệu ứng này. Trong lớp nóng, $
 
 ## Sự suy giảm
 
-::: proposition prop:pht-decay (Sự suy giảm với dữ kiện khả tích)
+::: proposition prop:pht-decay (Sự suy giảm với dữ kiện khả tích) {lean="none: needs the solution formula of the Cauchy problem for the heat equation, which Mathlib does not have"}
 Cho $g$ bị chặn và khả tích trên $\mathbb{R}^n$, cho $m = \int g \, dx$, và cho $u = K_t * g$. Với mọi $t > 0$:
 
 1. ta có $|u(x, t)| \le (4\pi t)^{-n/2} \int |g| \, dy$ với mọi $x$;

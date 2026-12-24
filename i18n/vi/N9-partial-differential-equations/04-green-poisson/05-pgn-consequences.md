@@ -1,7 +1,7 @@
 ---
 title: "Công thức cho ta những gì"
 source: content/N9-partial-differential-equations/04-green-poisson/05-pgn-consequences.md
-source_hash: "1124d6f0"
+source_hash: "9f3d2d1d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 @thm:plp-harnack so sánh các giá trị của một hàm điều hòa dương. Công thức Poisson cho các hằng số tốt nhất trên một hình cầu.
 
-::: proposition prop:pgn-harnack (Bất đẳng thức Harnack trong một hình cầu)
+::: proposition prop:pgn-harnack (Bất đẳng thức Harnack trong một hình cầu) {lean="none: needs the Poisson formula for a ball in R^n, which Mathlib does not have"}
 Cho $u \ge 0$ điều hòa trên $B(a, R)$ trong $\mathbb{R}^n$, và cho $|x - a| = \rho < R$. Khi đó
 $$ \frac{R^{n-2} (R - \rho)}{(R + \rho)^{n-1}} \, u(a) \le u(x) \le \frac{R^{n-2} (R + \rho)}{(R - \rho)^{n-1}} \, u(a) . $$ {#eq:pgn-harnack}
 Với mỗi $\rho$, có các hàm điều hòa dương đạt dấu bằng ở vế trái và ở vế phải.
@@ -24,11 +24,11 @@ Nhân với $u(y) \ge 0$ rồi lấy tích phân. Tích phân của $u$ trên m�
 Để có dấu bằng, lấy $u(x) = K(x, y)$ với một điểm cố định $|y| = R$. Theo bước 1 của chứng minh @thm:pgn-poisson-ball, hàm này điều hòa và dương trên $B(0, R)$. Tại $x = \frac{\rho}{R} y$, khoảng cách là $|x - y| = R - \rho$, và vế phải đạt được. Tại $x = -\frac{\rho}{R} y$, vế trái đạt được.
 :::
 
-Với $n = 2$, các hằng số là $\frac{R - \rho}{R + \rho}$ và $\frac{R + \rho}{R - \rho}$, như trong N5 (@thm:harm-harnack). Trong $\mathbb{R}^3$, ở nửa đường tới biên, tức là $\rho = \frac{R}{2}$, chúng bằng $\frac29$ và $6$. Trong số chiều cao, các chặn yếu hơn. Với $n = 10$ và $\rho = \frac{R}{2}$, hằng số trên bằng $\frac32 \cdot 2^9 = 768$.
+Với $n = 2$, các hằng số là $\frac{R - \rho}{R + \rho}$ và $\frac{R + \rho}{R - \rho}$, như trong N5 (@thm:harm-harnack). Trong $\mathbb{R}^3$, ở nửa đường tới biên, tức là $\rho = \frac{R}{2}$, chúng bằng $\frac29$ và $6$. Trong số chiều cao, các cận yếu hơn. Với $n = 10$ và $\rho = \frac{R}{2}$, hằng số trên bằng $\frac32 \cdot 2^9 = 768$.
 
 ## Phép phản xạ
 
-::: proposition prop:pgn-reflection (Nguyên lý phản xạ trong $\mathbb{R}^n$)
+::: proposition prop:pgn-reflection (Nguyên lý phản xạ trong $\mathbb{R}^n$) {lean="none: needs the converse of the mean value property in R^n, which Mathlib does not have"}
 Cho $W$ là một tập mở trong $\mathbb{R}^n$ đối xứng qua $x \mapsto x^*$, phép phản xạ qua mặt phẳng $x_n = 0$. Gọi $W^+$ là phần của nó với $x_n > 0$ và $I$ là phần của nó với $x_n = 0$. Cho $v$ liên tục trên $W^+ \cup I$, điều hòa trên $W^+$ và bằng $0$ trên $I$. Khi đó hàm
 $$ V(x) = v(x) \ \text{ trên } W^+ \cup I , \qquad V(x) = -v(x^*) \ \text{ với } x \in W , \ x_n < 0 , $$ {#eq:pgn-reflection}
 điều hòa trên $W$.
@@ -51,10 +51,16 @@ Cho $u$ là một hàm trên một tập mở $U \subseteq \mathbb{R}^n \setminu
 $$ \mathcal{K}u(x) = |x|^{2 - n} \, u\Big( \frac{x}{|x|^2} \Big) , \qquad x \in U^\circ . $$ {#eq:pgn-kelvin}
 :::
 
+::: lean def:pgn-kelvin
+:::
+
 ::: proposition prop:pgn-kelvin (Toán tử Laplace của một biến đổi Kelvin)
 Nếu $u$ thuộc lớp $C^2$ trên $U$ thì trên $U^\circ$
 $$ \Delta(\mathcal{K}u)(x) = |x|^{-n-2} \, (\Delta u)\Big( \frac{x}{|x|^2} \Big) . $$ {#eq:pgn-kelvin-laplacian}
 Vậy $\mathcal{K}u$ điều hòa khi và chỉ khi $u$ điều hòa. Hơn nữa $\mathcal{K}(\mathcal{K}u) = u$.
+:::
+
+::: lean prop:pgn-kelvin
 :::
 
 @exr:pgn-kelvin yêu cầu chứng minh mệnh đề này. Chẳng hạn, biến đổi Kelvin của hằng số $1$ là $|x|^{2-n}$. Biến đổi của $x_1$ là $\frac{x_1}{|x|^n}$, sai khác một thừa số thì đó là một đạo hàm của $\Phi$. Theo cách này, mỗi đa thức điều hòa thuần nhất bậc $k$ cho một hàm điều hòa giảm như $|x|^{2-n-k}$.

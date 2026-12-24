@@ -1,7 +1,7 @@
 ---
 title: "Mặt cầu và hình cầu"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/04-psv-sphere.md
-source_hash: "7c1be546"
+source_hash: "00532b19"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,9 +14,12 @@ Cho $S$ là mặt cầu đơn vị trong $\mathbb{R}^3$ và $r = |x|$. Trong m�
 Một **hàm điều hòa cầu** bậc $l$ là thu hẹp lên $S$ của một đa thức $p \in \mathcal{H}_l$.
 :::
 
+::: lean def:psv-spherical-harmonic
+:::
+
 Vì $p(x) = r^l p(x/r)$ nên đa thức và thu hẹp của nó xác định lẫn nhau. Với $l = 2$, có năm hàm độc lập (@ex:plp-degree-two).
 
-::: proposition prop:psv-dimension (Số chiều, trị riêng, tính trực giao)
+::: proposition prop:psv-dimension (Số chiều, trị riêng, tính trực giao) {lean="none: Mathlib has no spaces of spherical harmonics with their dimension and the eigenvalue of the Laplacian on the sphere"}
 Cho $l \ge 0$ là một số nguyên, và đặt $\mathcal{P}_{-1} = \mathcal{P}_{-2} = 0$.
 
 1. Mỗi $p \in \mathcal{P}_l$ có đúng một cách viết $p = q + r^2 s$ với $q \in \mathcal{H}_l$ và $s \in \mathcal{P}_{l-2}$. Số chiều của $\mathcal{H}_l$ là $2l + 1$.
@@ -26,7 +29,7 @@ Cho $l \ge 0$ là một số nguyên, và đặt $\mathcal{P}_{-1} = \mathcal{P}
 
 @exr:psv-dimension yêu cầu chứng minh mệnh đề này.
 
-::: theorem thm:psv-spherical-harmonics (Tính đầy đủ trên mặt cầu)
+::: theorem thm:psv-spherical-harmonics (Tính đầy đủ trên mặt cầu) {lean="none: Mathlib has no completeness of spherical harmonics in L2 of the sphere"}
 1. Với mỗi hàm liên tục $g$ trên $S$ và mỗi $\varepsilon > 0$, có một tổng hữu hạn $Y$ các hàm điều hòa cầu với $|g - Y| < \varepsilon$ trên $S$.
 2. Với mỗi bậc $l = 0, 1, 2, \dots$, chọn một cơ sở trực chuẩn của các hàm điều hòa cầu bậc đó. Tất cả các hàm này gộp lại lập thành một hệ trực chuẩn đầy đủ của $L^2(S)$.
 :::
@@ -34,7 +37,7 @@ Cho $l \ge 0$ là một số nguyên, và đặt $\mathcal{P}_{-1} = \mathcal{P}
 ::: proof
 *Phần 1.* Theo @cor:sw-several-variables, hệ quả của định lý Stone-Weierstrass, có một đa thức $p$ với $|g - p| < \varepsilon$ trên $S$. Tách $p$ thành các phần thuần nhất. Phần 1 của @prop:psv-dimension, dùng đi dùng lại, viết một phần bậc $l$ thành $q_l + r^2 q_{l-2} + r^4 q_{l-4} + \cdots$ với $q_i \in \mathcal{H}_i$. Trên $S$ ta có $r = 1$, nên ở đó phần này bằng $q_l + q_{l-2} + \cdots$, một tổng các hàm điều hòa cầu.
 
-*Phần 2.* Hệ này trực chuẩn theo phần 3 của @prop:psv-dimension. Theo phần 1, nó đầy đủ nếu các hàm liên tục trù mật trong $L^2(S)$. Cho $f \in L^2(S)$ và đặt $F(x) = f(x/r)$ trên vỏ cầu $1 < r < 2$. Khi đó $F$ khả tích bình phương. Theo @thm:lsp-dense, có một hàm liên tục $h$ với
+*Phần 2.* Hệ này trực chuẩn theo phần 3 của @prop:psv-dimension. Theo phần 1, nó đầy đủ nếu các hàm liên tục trù mật trong $L^2(S)$. Cho $f \in L^2(S)$ và đặt $F(x) = f(x/r)$ trên vỏ cầu $1 < r < 2$. Khi đó $F$ bình phương khả tích. Theo @thm:lsp-dense, có một hàm liên tục $h$ với
 $$ \varepsilon > \int_{1 < r < 2} |F - h|^2 \, dx = \int_1^2 r^2 \int_S |f(\omega) - h(r\omega)|^2 \, dS(\omega) \, dr . $$
 Vậy với một $r \in (1, 2)$ nào đó, tích phân bên trong nhỏ hơn $\varepsilon$, và $h(r\omega)$ là một hàm liên tục gần $f$.
 :::
@@ -45,7 +48,7 @@ Những hàm điều hòa cầu nào chỉ phụ thuộc vào độ cao? Cho $c 
 $$ \Delta u = u_{rr} + \frac2r u_r + \frac{1}{r^2} \big( (1 - c^2) u_c \big)_c . $$ {#eq:psv-axial}
 Tích $u = r^l P(c)$ điều hòa khi và chỉ khi $\big( (1 - c^2) P' \big)' + l(l+1) P = 0$. Đây là phương trình Legendre @eq:frob-legendre với $\lambda = l(l+1)$. Nghiệm đa thức của nó có giá trị $1$ tại $c = 1$ là đa thức Legendre $P_l$ (@def:frob-legendre-poly).
 
-::: lemma lem:psv-legendre (Khai triển của thế vị)
+::: lemma lem:psv-legendre (Khai triển của thế vị) {lean="none: Mathlib has no Legendre polynomials as coefficients of the generating function of the potential"}
 Cho $y \in S$, $0 < r = |x| < 1$ và $c = \frac{x \cdot y}{r}$. Khi đó $|P_l(c)| \le 1$ với mọi $l$, và
 $$ \frac{1}{|x - y|} = \sum_{l=0}^\infty r^l P_l(c) , \qquad \frac{1 - r^2}{|x - y|^3} = \sum_{l=0}^\infty (2l + 1) \, r^l P_l(c) . $$ {#eq:psv-generating}
 Với $y$ cố định, hàm $r^l P_l(c)$ của $x$ là một đa thức trong $\mathcal{H}_l$.
@@ -54,9 +57,9 @@ Với $y$ cố định, hàm $r^l P_l(c)$ của $x$ là một đa thức trong $
 ::: proof
 Ta có $|x - y|^{-1} = \big( 1 - (2 x \cdot y - r^2) \big)^{-1/2}$. Khi $|x| < \sqrt2 - 1$, chuỗi nhị thức hội tụ tuyệt đối, kể cả sau khi khai triển hết mọi tích. Gom các số hạng cùng bậc theo $x$. Phần bậc $l$ là một đa thức $p_l(x) = r^l Q_l(c)$ với một đa thức $Q_l$, vì nó chỉ chứa các tích $(2x \cdot y)^i r^{2j}$ với $i + 2j = l$. Hàm $|x - y|^{-1}$ điều hòa khi $x \ne y$. Một chuỗi lũy thừa có thể lấy đạo hàm từng số hạng, và $\Delta p_l$ thuần nhất bậc $l - 2$. Vậy $\Delta p_l = 0$ với mỗi $l$. Theo @eq:psv-axial, với $y$ làm trục, $Q_l$ giải phương trình Legendre. Với $x = ry$, chuỗi bằng $\frac{1}{1 - r} = \sum r^l$, nên $Q_l(1) = 1$, và $Q_l = P_l$.
 
-Để có chặn, đặt $c = \cos\varphi$. Khi đó $|x - y|^2 = (1 - r e^{i\varphi})(1 - r e^{-i\varphi})$. Chuỗi $(1 - z)^{-1/2} = \sum \alpha_j z^j$ có các hệ số dương và hội tụ khi $|z| < 1$. Nhân hai chuỗi với nhau:
+Để có cận, đặt $c = \cos\varphi$. Khi đó $|x - y|^2 = (1 - r e^{i\varphi})(1 - r e^{-i\varphi})$. Chuỗi $(1 - z)^{-1/2} = \sum \alpha_j z^j$ có các hệ số dương và hội tụ khi $|z| < 1$. Nhân hai chuỗi với nhau:
 $$ \frac{1}{|x - y|} = \sum_{l=0}^\infty r^l \sum_{j + k = l} \alpha_j \alpha_k \cos (j - k)\varphi \qquad (r < 1) . $$
-Vậy tổng bên trong bằng $P_l(\cos\varphi)$. Giá trị tuyệt đối của nó lớn nhất khi $\varphi = 0$, và tại đó nó bằng $P_l(1) = 1$. Điều này chứng minh chặn, và chứng minh chuỗi thứ nhất với mọi $r < 1$. Với chuỗi thứ hai, áp dụng $1 + 2r \frac{\partial}{\partial r}$ cho cả hai vế. Với $w = 1 - 2rc + r^2$, vế trái trở thành $w^{-1/2} + 2r(c - r) w^{-3/2} = (1 - r^2) w^{-3/2}$.
+Vậy tổng bên trong bằng $P_l(\cos\varphi)$. Giá trị tuyệt đối của nó lớn nhất khi $\varphi = 0$, và tại đó nó bằng $P_l(1) = 1$. Điều này chứng minh cận, và chứng minh chuỗi thứ nhất với mọi $r < 1$. Với chuỗi thứ hai, áp dụng $1 + 2r \frac{\partial}{\partial r}$ cho cả hai vế. Với $w = 1 - 2rc + r^2$, vế trái trở thành $w^{-1/2} + 2r(c - r) w^{-3/2} = (1 - r^2) w^{-3/2}$.
 :::
 
 Toàn bộ $2l + 1$ hàm điều hòa là $r^{l-m} P_l^{(m)}(c)$ nhân với phần thực hoặc phần ảo của $(x_1 + i x_2)^m$, với $0 \le m \le l$. Để kiểm tra rằng chúng điều hòa, hãy lấy đạo hàm phương trình Legendre $m$ lần. @fig:psv-harmonics cho thấy các hàm này khi $l \le 3$.
@@ -67,7 +70,7 @@ Các hàm điều hòa cầu $P_l^{(m)}(x_3) \, \mathrm{Re} \, (x_1 + i x_2)^m$ 
 
 ## Chuỗi Laplace
 
-::: proposition prop:psv-laplace-series (Chuỗi Laplace)
+::: proposition prop:psv-laplace-series (Chuỗi Laplace) {lean="none: needs the completeness of spherical harmonics on the sphere, which Mathlib does not have"}
 Cho $g$ bị chặn và đo được trên $S$, và cho $u$ là tích phân Poisson @eq:pgn-poisson-general của nó trên hình cầu đơn vị. Khi đó
 $$ u(r\omega) = \sum_{l=0}^\infty r^l Y_l(\omega) , \qquad Y_l(\omega) = \frac{2l+1}{4\pi} \int_S P_l(\omega \cdot y) \, g(y) \, dS(y) \qquad (\omega \in S, \ r < 1) , $$ {#eq:psv-laplace-series}
 và sự hội tụ là đều khi $r \le \rho$, với mỗi $\rho < 1$. Ở đây $Y_l$ là hình chiếu trực giao của $g$ lên các hàm điều hòa cầu bậc $l$. Nếu $g(y) = G(y_3)$ chỉ phụ thuộc vào độ cao thì $Y_l(\omega) = a_l P_l(\omega_3)$ với $a_l = \frac{2l+1}{2} \int_{-1}^1 G P_l \, dt$.

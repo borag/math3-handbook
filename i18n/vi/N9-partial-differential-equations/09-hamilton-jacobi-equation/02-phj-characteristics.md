@@ -1,7 +1,7 @@
 ---
 title: "Các đường đặc trưng mang theo độ dốc"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/02-phj-characteristics.md
-source_hash: "0e39dfb4"
+source_hash: "e5a25307"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Với một phương trình tựa tuyến tính, các hệ số cho ta một hư
 $$ \sum_{j=1}^n F_{p_j} u_{x_j x_i} + F_z u_{x_i} + F_{x_i} = 0 . $$ {#eq:phj-differentiated}
 Phương trình này tuyến tính theo các đạo hàm cấp hai, và nó là một phương trình vận chuyển cho $u_{x_i}$ với hướng $D_pF$. Vậy ta đi theo hướng này.
 
-::: proposition prop:phj-characteristics (Hệ đặc trưng)
+::: proposition prop:phj-characteristics (Hệ đặc trưng) {lean="none: needs the symmetry of the second derivatives along a curve with the chain rule for F(Du, u, x), a long computation not done here"}
 Cho $u$ là một nghiệm $C^2$ của @eq:phj-general trên một tập mở $N \subseteq \mathbb{R}^n$, và cho $x(s)$ là một nghiệm trong $N$ của $x' = D_pF(\nabla u(x), u(x), x)$. Khi đó $z(s) = u(x(s))$ và $p(s) = \nabla u(x(s))$, cùng với $x(s)$, thỏa mãn
 $$ x' = D_pF , \qquad z' = p \cdot D_pF , \qquad p' = -D_xF - pF_z , $$ {#eq:phj-system}
 trong đó các đạo hàm của $F$ được lấy tại $(p(s), z(s), x(s))$.
@@ -31,6 +31,9 @@ $$ \frac{d}{ds} F(p, z, x) = D_pF \cdot (-D_xF - pF_z) + F_z \, p \cdot D_pF + D
 Một nghiệm $(x(s), z(s), p(s))$ của @eq:phj-system với $F(p(s), z(s), x(s)) = 0$ là một **dải đặc trưng** của phương trình @eq:phj-general.
 :::
 
+::: lean def:phj-strip
+:::
+
 Điểm $(x(s), z(s))$ chạy dọc một đường cong trong $\mathbb{R}^{n+1}$, còn $p(s)$ là độ dốc của một mảnh mặt phẳng nhỏ đi qua điểm này. Phương trình $z' = p \cdot x'$ nói rằng đường cong tiếp xúc với các mảnh mặt phẳng đó. Vậy các mảnh ghép lại với nhau thành một dải hẹp của một mặt, như trong @fig:phj-strip.
 
 ::: figure fig:phj-strip {fig=n9-phj-strip width=0.8}
@@ -43,7 +46,7 @@ Như ở @sec:pfo-quasilinear, dữ kiện được cho trên một mặt $x = \
 $$ q(y) \cdot \frac{\partial \gamma}{\partial y_j}(y) = \frac{\partial g}{\partial y_j}(y) \quad (1 \le j \le n - 1) , \qquad F(q(y), g(y), \gamma(y)) = 0 . $$ {#eq:phj-admissible}
 Hệ $n$ phương trình này cho $n$ thành phần của $q(y)$ có thể vô nghiệm hoặc có nhiều nghiệm. Với $|\nabla u| = 1$ và $u = 0$ trên một đường thẳng, có hai nghiệm, đó là hai pháp tuyến đơn vị: mặt sóng có thể đi về phía nào cũng được. Vậy độ dốc tại một điểm $y_0$ là một phần của dữ kiện.
 
-::: theorem thm:phj-local (Sự tồn tại và tính duy nhất địa phương)
+::: theorem thm:phj-local (Sự tồn tại và tính duy nhất địa phương) {lean="none: Mathlib has no method of characteristics for a fully nonlinear first-order equation"}
 Cho $n \ge 2$, cho $F$ thuộc lớp $C^2$ trên $W$, và cho $\gamma \colon V \to \mathbb{R}^n$ và $g \colon V \to \mathbb{R}$ thuộc lớp $C^2$ trên tập mở $V \subseteq \mathbb{R}^{n-1}$. Cho $y_0 \in V$, và cho $p_0 \in \mathbb{R}^n$ thỏa mãn @eq:phj-admissible tại $y_0$ ở vị trí của $q(y_0)$, với $(p_0, g(y_0), \gamma(y_0)) \in W$. Giả sử ma trận cỡ $n \times n$ có các cột
 $$ \frac{\partial \gamma}{\partial y_1}(y_0) , \; \dots , \; \frac{\partial \gamma}{\partial y_{n-1}}(y_0) , \; D_pF\big( p_0, g(y_0), \gamma(y_0) \big) $$ {#eq:phj-noncharacteristic}
 là khả nghịch. Khi đó có các tập mở $V_0 \subseteq V$ với $y_0 \in V_0$ và $N \subseteq \mathbb{R}^n$ với $\gamma(V_0) \subseteq N$ sao cho có đúng một hàm $C^2$ $u \colon N \to \mathbb{R}$ thỏa mãn @eq:phj-general trong $N$, $u(\gamma(y)) = g(y)$ với $y \in V_0$, và $\nabla u(\gamma(y_0)) = p_0$.

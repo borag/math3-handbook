@@ -1,7 +1,7 @@
 ---
 title: "Giữ lại các cạnh"
 source: content/C6-signal-processing/08-image-processing/06-imgp-total-variation.md
-source_hash: "ef562e57"
+source_hash: "2b1faccc"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Sai phân thứ nhất là $0$ ở cột cuối và sai phân thứ hai là $0$ 
 $$ \operatorname{TV}(u) = \sum_{i=0}^{M-1} \sum_{j=0}^{N-1} |(Du)[i, j]| . $$ {#eq:imgp-tv}
 :::
 
+::: lean def:imgp-total-variation
+:::
+
 Với một hàng, đây là tổng của các số $|u[j+1] - u[j]|$, như trong @def:bv-variation. Một bước nhảy có độ cao $h$ có biến phân $h$, và mọi đoạn dốc đơn điệu giữa hai đầu ấy cũng vậy. Vì thế thước đo này không ưu tiên đoạn dốc. Một tổng các bình phương thì ưu tiên nó: một đoạn dốc gồm $n$ phần bằng nhau có $n \cdot (\frac hn)^2 = \frac{h^2}{n}$.
 
 **Khử nhiễu bằng biến phân toàn phần** cho $f$ với tham số $\lambda > 0$ là bài toán
@@ -23,7 +26,7 @@ Rudin, Osher và Fatemi đề xuất nó năm 1992, ở dạng có một ràng b
 
 Cho $D^{\mathsf T}$ là chuyển vị của ánh xạ tuyến tính $D \colon \mathbb{R}^{M \times N} \to (\mathbb{R}^2)^{M \times N}$. Ta gọi một trường $p$ gồm các vectơ $p[i,j] \in \mathbb{R}^2$ là *chấp nhận được* nếu $|p[i, j]| \le 1$ với mọi $i, j$.
 
-::: theorem thm:imgp-chambolle (Đối ngẫu của khử nhiễu bằng biến phân toàn phần)
+::: theorem thm:imgp-chambolle (Đối ngẫu của khử nhiễu bằng biến phân toàn phần) {lean="none: the dual of total variation denoising needs convex duality for a problem in finite dimension with the projection onto a product of discs, which Mathlib does not give in this form"}
 Cho $f$ là một ảnh và $\lambda > 0$.
 
 1. Bài toán @eq:imgp-rof có đúng một nghiệm $u^*$. Nghiệm đó là $u^* = f - \lambda D^{\mathsf T} p^*$, trong đó $p^*$ là một trường chấp nhận được bất kỳ có giá trị nhỏ nhất của

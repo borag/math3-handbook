@@ -1,7 +1,7 @@
 ---
 title: "Bộ lọc tốt nhất chống nhiễu"
 source: content/C6-signal-processing/04-filters/07-fltr-wiener.md
-source_hash: "b7d9bfb5"
+source_hash: "87d2fd36"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ c_x[k] = \mathbb{E}\big[ (x[n+k] - m)\, \overline{(x[n] - m)} \big] $$ {#eq:f
 không phụ thuộc vào $n$ với mọi $k \in \mathbb{Z}$. Tín hiệu $c_x$ là [tự hiệp phương sai]{.idx} của nó.
 :::
 
+::: lean def:fltr-wide-sense
+:::
+
 Từ đây trở đi, mọi trung bình bằng $0$. Khi đó $c_x[k] = \mathbb{E}\big[ x[n+k]\, \overline{x[n]} \big]$, và $c_x[0]$ là công suất trung bình. Theo bất đẳng thức Cauchy-Schwarz, $\lvert c_x[k] \rvert \le c_x[0]$, và $c_x[-k] = \overline{c_x[k]}$.
 
 Nhiễu trắng với phương sai $\sigma^2$ có $c_w = \sigma^2 \delta$. Ví dụ thứ hai của ta là tín hiệu của bản ghi có nhiễu trong phần đầu sách. Cho $w$ là nhiễu trắng với phương sai $1$, và cho
@@ -25,6 +28,9 @@ Khi đó $c_x[k] = 0.19 \sum_{j \ge 0} 0.9^{j}\, 0.9^{j+k} = 0.9^k$ với $k \ge
 ::: definition def:fltr-power-spectrum (Mật độ phổ công suất)
 Cho $x$ dừng theo nghĩa rộng với $c_x \in \ell^1$. **Mật độ phổ công suất** của nó là hàm liên tục
 $$ S_x(\omega) = \hat c_x(\omega) = \sum_{k \in \mathbb{Z}} c_x[k]\, e^{-ik\omega} . $$ {#eq:fltr-density}
+:::
+
+::: lean def:fltr-power-spectrum
 :::
 
 Tên gọi này có ba lý do. Thứ nhất, $S_x \ge 0$: với trung bình $0$, ta có
@@ -42,7 +48,7 @@ giảm từ $19$ tại $\omega = 0$ đến $\frac{1}{19}$ tại $\omega = \pi$.
 
 Ta quan sát một dãy $y$, và ta muốn biết một số khác $d[n]$. Chẳng hạn, $y = x + w$ là một bản ghi có nhiễu và $d = x$ là tín hiệu, hoặc $d[n] = y[n+1]$ là giá trị tiếp theo. Ta cho phép một tập hữu hạn $F$ các hệ số và ước lượng $d[n]$ bằng $\sum_{k \in F} h[k]\, y[n-k]$.
 
-::: theorem thm:fltr-wiener (Bộ lọc tốt nhất với các hệ số cho trước)
+::: theorem thm:fltr-wiener (Bộ lọc tốt nhất với các hệ số cho trước) {lean="none: the Wiener-Hopf equations need wide-sense stationary processes with their correlations and the orthogonality principle in L^2 of a probability space, which Mathlib does not combine"}
 Cho $y$ dừng theo nghĩa rộng, cho $\mathbb{E}\, \lvert d[n] \rvert^2 = P < \infty$, và giả sử $g[k] = \mathbb{E}\big[ d[n]\, \overline{y[n-k]} \big]$ không phụ thuộc vào $n$. Mọi trung bình bằng $0$. Cho $F \subset \mathbb{Z}$ hữu hạn. Các hệ số $h[k]$, $k \in F$, làm cho sai số $\mathbb{E}\, \big\lvert d[n] - \sum_{k \in F} h[k]\, y[n-k] \big\rvert^2$ nhỏ nhất có thể khi và chỉ khi
 $$ \sum_{j \in F} c_y[k - j]\, h[j] = g[k] \qquad \text{với mọi } k \in F . $$ {#eq:fltr-wiener}
 Các hệ số như vậy tồn tại, và sai số nhỏ nhất là $P - \sum_{k \in F} h[k]\, \overline{g[k]}$. Các hệ số là duy nhất nếu ma trận $(c_y[k-j])_{k, j \in F}$ xác định dương.
@@ -85,7 +91,7 @@ Phép dự báo dùng cùng định lý này. Với tín hiệu @eq:fltr-signal 
 
 Với mọi $k \in \mathbb{Z}$, các phương trình @eq:fltr-wiener trở thành một tích chập, $c_y * h = c_x$. Đối với các biến đổi, đây là một tích, và ta giải được nó tại từng tần số.
 
-::: proposition prop:fltr-wiener-infinite (Bộ lọc Wiener với mọi hệ số)
+::: proposition prop:fltr-wiener-infinite (Bộ lọc Wiener với mọi hệ số) {lean="none: the Wiener filter with all taps needs the power spectra of two stationary processes and the Fourier series of their correlations, which Mathlib does not have"}
 Cho $x$ và $w$ dừng theo nghĩa rộng với trung bình $0$, $c_x, c_w \in \ell^1$, và $\mathbb{E}\big[ x[n]\, \overline{w[k]} \big] = 0$ với mọi $n, k$. Cho $S_x + S_w > 0$ tại mọi tần số, và cho $y = x + w$. Có đúng một $h \in \ell^1$ với sai số $\mathbb{E}\, \lvert x[n] - (h * y)[n] \rvert^2$ nhỏ nhất. Đáp ứng và sai số của nó là
 $$ \hat h = \frac{S_x}{S_x + S_w} , \qquad \frac{1}{2\pi} \int_{-\pi}^{\pi} \frac{S_x\, S_w}{S_x + S_w}\, d\omega . $$ {#eq:fltr-wiener-response}
 :::
@@ -103,7 +109,7 @@ $$ \hat h(\omega) = \frac{0.19}{2 - 1.8 \cos \omega} , \qquad h[k] = 0.217945 \c
 :::
 
 ::: figure fig:fltr-wiener {fig=c6-fltr-wiener width=1}
-(a) 150 mẫu của bản ghi có nhiễu và tín hiệu (đường mảnh sẫm màu). (b) Đầu ra của bộ lọc với 21 hệ số và tín hiệu. (c) Các mật độ của tín hiệu và của nhiễu, và đáp ứng của bộ lọc với mọi hệ số, trên thang logarit.
+(a) 150 mẫu của bản ghi có nhiễu và tín hiệu (đường mảnh sẫm màu). (b) Đầu ra của bộ lọc với 21 hệ số và tín hiệu. (c) Các mật độ của tín hiệu và của nhiễu, và đáp ứng của bộ lọc với mọi hệ số, trên thang lôgarit.
 :::
 
 Với một bộ lọc nhân quả dùng mọi mẫu trong quá khứ, các tần số không còn tách rời nhau. Wiener đã giải bài toán này bằng cách phân tích phổ thành thừa số. Chương 5 phân tích thành thừa số một phổ có hữu hạn hiệp phương sai.

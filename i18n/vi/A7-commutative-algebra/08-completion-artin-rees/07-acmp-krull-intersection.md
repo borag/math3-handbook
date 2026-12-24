@@ -1,7 +1,7 @@
 ---
 title: "Định lý giao Krull"
 source: content/A7-commutative-algebra/08-completion-artin-rees/07-acmp-krull-intersection.md
-source_hash: "bb4c6cf4"
+source_hash: "6399a7cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Môđun $N$ hữu hạn sinh, theo A4, @prop:noeth-fg-module. Áp dụng mẹo �
 3. Lấy $M = A$. Trong phần 1, $1 - r \neq 0$ vì $1 \notin I$. Trong một miền nguyên, $(1 - r)N = 0$ khi đó cho $N = 0$.
 :::
 
+::: lean thm:acmp-krull-intersection
+:::
+
 Phần 2 là phát biểu thường được gọi là **định lý giao Krull**. Phần 3 có cùng chứng minh cho một môđun $M$ trên một miền nguyên mà trong đó $ax = 0$ kéo theo $a = 0$ hoặc $x = 0$. Cần có một điều kiện nào đó trên $I$. Trong $\mathbb{Z}/6$ với $I = (3)$, giao là $N = (3)$, và $r = 3$ thỏa mãn $(1 - 3) \cdot 3 = -6 = 0$. Đầy đủ hóa của $\mathbb{Z}/6$ theo $(3)$ là $\mathbb{Z}/3$, nên nó quên mất $N$.
 
 ::: corollary cor:acmp-embeds (Một vành địa phương Noether nhúng vào đầy đủ hóa của nó)
@@ -39,12 +42,15 @@ Cho $A$ là một vành địa phương Noether với iđêan tối đại $\mat
 Phần 1 là phần 2 của định lý, vì hạt nhân là $\bigcap \mathfrak{m}^nM$. Với phần 2, áp dụng định lý cho $M/N$, môđun có môđun con $\mathfrak{m}^n(M/N)$ bằng $(N + \mathfrak{m}^nM)/N$. Với phần 3, cho $a \in J\hat{A} \cap A$. Ánh xạ $\hat{A} \to A/\mathfrak{m}^n$ gửi $J\hat{A}$ vào $(J + \mathfrak{m}^n)/\mathfrak{m}^n$. Vậy $a \in J + \mathfrak{m}^n$ với mọi $n$, và $a \in J$ theo phần 2.
 :::
 
+::: lean cor:acmp-embeds
+:::
+
 Nhờ phần 3, ta có thể quyết định trong $\hat{A}$ xem một phần tử của $A$ có nằm trong một iđêan hay không, và ở đó có thể tính toán với chuỗi lũy thừa.
 
 ## Khi định lý không đúng
 
 ::: example ex:acmp-roots-of-x (Một miền địa phương với $\mathfrak{m}^2 = \mathfrak{m}$)
-Gọi $B$ là vành các đa thức trên $k$ theo $x, x^{1/2}, x^{1/4}, x^{1/8}, \dots$. Nó là hợp của các vành đa thức $k[x^{1/2^j}]$, nên nó là một miền nguyên. Gọi $\mathfrak{n}$ là iđêan các phần tử có hạng tử hằng bằng $0$, một iđêan tối đại, và đặt $A = B_{\mathfrak{n}}$. Mỗi phần tử sinh $x^{1/2^j}$ là bình phương của $x^{1/2^{j+1}}$, nên $\mathfrak{n}^2 = \mathfrak{n}$, và iđêan tối đại $\mathfrak{m} = \mathfrak{n}A$ của $A$ thỏa mãn $\mathfrak{m}^2 = \mathfrak{m}$. Vậy $\bigcap \mathfrak{m}^n = \mathfrak{m} \neq 0$ trong một miền địa phương, và $\hat{A} = A/\mathfrak{m} = k$. Theo định lý, $A$ không là Noether. Dãy $(x) \subsetneq (x^{1/2}) \subsetneq (x^{1/4}) \subsetneq \cdots$ cho thấy điều này một cách trực tiếp. Bổ đề Artin-Rees cũng không đúng. Với $N = (x)$, ta có $N \cap \mathfrak{m}^n = N$ với mọi $n$. Một bộ lọc ổn định sẽ cho $\mathfrak{m}N = N$, nên $x = bx$ với $b \in \mathfrak{m}$, điều không thể xảy ra trong một miền nguyên.
+Gọi $B$ là vành các đa thức trên $k$ theo $x, x^{1/2}, x^{1/4}, x^{1/8}, \dots$. Nó là hợp của các vành đa thức $k[x^{1/2^j}]$, nên nó là một miền nguyên. Gọi $\mathfrak{n}$ là iđêan các phần tử có hạng tử tự do bằng $0$, một iđêan tối đại, và đặt $A = B_{\mathfrak{n}}$. Mỗi phần tử sinh $x^{1/2^j}$ là bình phương của $x^{1/2^{j+1}}$, nên $\mathfrak{n}^2 = \mathfrak{n}$, và iđêan tối đại $\mathfrak{m} = \mathfrak{n}A$ của $A$ thỏa mãn $\mathfrak{m}^2 = \mathfrak{m}$. Vậy $\bigcap \mathfrak{m}^n = \mathfrak{m} \neq 0$ trong một miền địa phương, và $\hat{A} = A/\mathfrak{m} = k$. Theo định lý, $A$ không là Noether. Dãy $(x) \subsetneq (x^{1/2}) \subsetneq (x^{1/4}) \subsetneq \cdots$ cho thấy điều này một cách trực tiếp. Bổ đề Artin-Rees cũng không đúng. Với $N = (x)$, ta có $N \cap \mathfrak{m}^n = N$ với mọi $n$. Một bộ lọc ổn định sẽ cho $\mathfrak{m}N = N$, nên $x = bx$ với $b \in \mathfrak{m}$, điều không thể xảy ra trong một miền nguyên.
 :::
 
 @fig:acmp-krull so sánh vành này với $\mathbb{Z}$.

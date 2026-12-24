@@ -1,7 +1,7 @@
 ---
 title: "Mã cyclic là iđêan"
 source: content/D5-coding-theory/06-cyclic-codes/02-cycc-ideals.md
-source_hash: "8056db7b"
+source_hash: "5ab5fd74"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $C$ là một mã cyclic và $c \in C$. Theo @eq:cycc-shift, $xc \in C$, và
 Ngược lại, một iđêan đóng với phép cộng và với phép nhân với các hằng số trong $\mathbb{F}_q$, nên nó là một không gian con. Nó đóng với phép nhân với $x$, tức là phép dịch vòng.
 :::
 
+::: lean thm:cycc-ideals
+:::
+
 ## Mỗi mã một đa thức
 
 Vành $\mathbb{F}_q[x]$ là một [[principal-ideal-domain|miền iđêan chính]] (@thm:ufd-euclidean-pid). Vành thương $R_n$ của nó nói chung không phải là một miền nguyên.
@@ -28,8 +31,14 @@ Với mỗi iđêan $C$ của $R_n$, có đúng một ước monic $g$ của $x^
 Gọi $J$ là tập các $f \in \mathbb{F}_q[x]$ có lớp nằm trong $C$. Theo @thm:rquo-correspondence, quy tắc $C \mapsto J$ là một song ánh từ các iđêan của $R_n$ lên các iđêan của $\mathbb{F}_q[x]$ chứa $x^n - 1$. Mỗi $J$ như vậy được sinh bởi một đa thức $g \ne 0$, mà ta có thể chọn là monic, và $g$ chia hết $x^n - 1$. Hai đa thức monic cùng sinh ra $J$ thì chia hết cho nhau, nên chúng bằng nhau. Ngược lại, mỗi ước monic $g$ của $x^n - 1$ cho iđêan $(g)$, và iđêan này chứa $x^n - 1$.
 :::
 
+::: lean prop:cycc-principal
+:::
+
 ::: definition def:cycc-generator (Đa thức sinh)
 **Đa thức sinh** của một mã cyclic $C$ độ dài $n$ là ước monic $g$ của $x^n - 1$ sinh ra $C$ như một iđêan của $R_n$.
+:::
+
+::: lean def:cycc-generator
 :::
 
 Những phần tử khác cũng sinh ra cùng [[principal-ideal|iđêan chính]] đó, chẳng hạn $xg$, vì $x$ là phần tử khả nghịch. Chỉ có $g$ là monic và chia hết $x^n - 1$.
@@ -48,6 +57,9 @@ Cho $C$ là một mã cyclic độ dài $n$ với đa thức sinh $g = g_0 + \do
 3. Nếu $C \ne \{0\}$ thì $r < n$ và $g$ là một từ mã. Theo phần 1, một từ mã khác không có bậc ít nhất là $r$. Nếu nó có bậc $r$ và là monic thì nó bằng $g$.
 :::
 
+::: lean thm:cycc-generator
+:::
+
 Toàn không gian có $g = 1$. Mã không có $g = x^n - 1$, bằng 0 trong $R_n$, và phần 3 loại trường hợp này ra.
 
 Với mã trong @ex:cycc-seven, $g = 1 + x + x^3$. Đây là một từ mã, vì $1 + \alpha + \alpha^3 = 0$, và bậc của nó khớp với $\dim C = 4$. Ma trận sinh là
@@ -59,9 +71,12 @@ $$ G = \begin{bmatrix} 1 & 1 & 0 & 1 & 0 & 0 & 0 \\ 0 & 1 & 1 & 0 & 1 & 0 & 0 \\
 Cho $C$ là một mã cyclic độ dài $n$ với đa thức sinh $g$. **Đa thức kiểm tra** của $C$ là $h = (x^n - 1)/g$.
 :::
 
+::: lean def:cycc-check
+:::
+
 Đa thức này monic và có bậc $n - \deg g = \dim C$. Một từ $c$ thuộc $C$ đúng khi $c(x) h(x) = 0$ trong $R_n$. Thật vậy, đẳng thức này nói rằng $gh$ chia hết $ch$ trong $\mathbb{F}_q[x]$, tức là $g$ chia hết $c$.
 
-::: theorem thm:cycc-dual (Mã đối ngẫu của một mã cyclic)
+::: theorem thm:cycc-dual (Mã đối ngẫu của một mã cyclic) {lean="none: chứng minh cần đa thức kiểm tra viết ngược và tích của các phép dịch của nó với mọi từ mã; chứng minh dài"}
 Cho $C$ là một mã cyclic độ dài $n$ và số chiều $k$ với đa thức kiểm tra $h = h_0 + h_1 x + \dots + h_k x^k$. Đặt
 $$ h^*(x) = x^k h(1/x) = h_k + h_{k-1} x + \dots + h_0 x^k . $$
 Khi đó $h_0 \ne 0$, và mã đối ngẫu $C^{\perp}$ là mã cyclic với đa thức sinh $h_0^{-1} h^*(x)$. Với $k < n$, các từ $h^*, x h^*, \dots, x^{n-k-1} h^*$ là các hàng của một ma trận kiểm tra chẵn lẻ của $C$.
@@ -81,7 +96,7 @@ Với $g = 1 + x + x^3$, ta có $h = (x + 1)(x^3 + x^2 + 1) = 1 + x + x^2 + x^4$
 
 ## Mọi mã cyclic có cùng một độ dài
 
-::: proposition prop:cycc-count (Số các mã cyclic)
+::: proposition prop:cycc-count (Số các mã cyclic) {lean="none: dựa trên thm:ffc-xn-factor"}
 Cho $\gcd(n, q) = 1$, và gọi $s$ là số lớp kề chia đường tròn của $q$ modulo $n$. Khi đó có $2^s$ mã cyclic độ dài $n$ trên $\mathbb{F}_q$.
 :::
 

@@ -4,20 +4,20 @@ title: The law of the iterated logarithm
 
 Now fix the starting point and let the time grow. Put
 $$ \psi(t) = \sqrt{2 t \log \log t} , \qquad t > e . $$ {#eq:bpth-psi}
-For one fixed time $t$ the probability that $B_t$ exceeds $\psi(t)$ is small, but the path has many chances. P3 states the answer for sums of i.i.d. variables without a proof (P3, @prop:slaw-lil). We prove it for Brownian motion. First we need the maximum over an interval of time.
+For one fixed time $t$ the probability that $B_t$ exceeds $\psi(t)$ is small, but the path has many chances. P3 states the answer for sums of i.i.d. variables without a proof (@prop:slaw-lil). We prove it for Brownian motion. First we need the maximum over an interval of time.
 
-::: lemma lem:bpth-maximal (Lévy's inequality for the path)
+::: lemma lem:bpth-maximal (Lévy's inequality for the path) {lean="none: the proof needs the reflection principle or Doob's inequality in continuous time, which are not in Lean yet"}
 For $T > 0$ and $\lambda > 0$,
 $$ \mathbb{P}\Big( \sup_{0 \le s \le T} B_s \ge \lambda \Big) \le 2 \, \mathbb{P}(B_T \ge \lambda) . $$
 :::
 
 ::: proof
-Let $0 < \mu < \lambda$. The grid values $B(kT 2^{-j})$, $1 \le k \le 2^j$, are sums of independent symmetric variables. By P3, @prop:slaw-levy-inequality, their maximum is at least $\mu$ with a probability of at most $2 \, \mathbb{P}(B_T \ge \mu)$. By the continuity of the path, the events that the maximum over the grid $j$ is larger than $\mu$ increase to the event $\{\sup_{s \le T} B_s > \mu\}$ as $j \to \infty$. So
+Let $0 < \mu < \lambda$. The grid values $B(kT 2^{-j})$, $1 \le k \le 2^j$, are sums of independent symmetric variables. By @prop:slaw-levy-inequality, their maximum is at least $\mu$ with a probability of at most $2 \, \mathbb{P}(B_T \ge \mu)$. By the continuity of the path, the events that the maximum over the grid $j$ is larger than $\mu$ increase to the event $\{\sup_{s \le T} B_s > \mu\}$ as $j \to \infty$. So
 $$ \mathbb{P}\Big( \sup_{s \le T} B_s \ge \lambda \Big) \le \mathbb{P}\Big( \sup_{s \le T} B_s > \mu \Big) \le 2 \, \mathbb{P}(B_T \ge \mu) , $$
 and the right side tends to $2 \, \mathbb{P}(B_T \ge \lambda)$ as $\mu \uparrow \lambda$.
 :::
 
-::: theorem thm:bpth-lil (Law of the iterated logarithm for Brownian motion)
+::: theorem thm:bpth-lil (Law of the iterated logarithm for Brownian motion) {lean="none: the law of the iterated logarithm for Brownian motion has a long proof that is not in Lean yet"}
 Almost surely
 $$ \limsup_{t \to \infty} \frac{B_t}{\sqrt{2 t \log \log t}} = 1 \qquad \text{and} \qquad \liminf_{t \to \infty} \frac{B_t}{\sqrt{2 t \log \log t}} = -1 . $$
 :::
@@ -29,20 +29,20 @@ The exponent is less than $-1$, so these numbers have a finite sum. By the first
 
 *The lower bound.* Let $q \ge 2$ be a whole number, and let $D_n = B_{q^n} - B_{q^{n-1}}$. These increments are independent, and $D_n \sim N(0, \theta^2 q^n)$ with $\theta = \sqrt{1 - 1/q}$. Put $x_n = \sqrt{2 \log(n \log q)}$. For all large $n$, @lem:bpth-tails gives
 $$ \mathbb{P}\big( D_n \ge \theta \, \psi(q^n) \big) = \mathbb{P}(Z \ge x_n) \ge \frac{\varphi(x_n)}{2 x_n} = \frac{1}{2 \sqrt{2\pi} \, x_n \, n \log q} . $$
-The sum of $1 / (n \sqrt{\log n})$ is infinite, so by the second Borel-Cantelli lemma (P1, @thm:borel-cantelli-second), almost surely $D_n \ge \theta \psi(q^n)$ for infinitely many $n$. The upper bound for the Brownian motion $-B$ gives $B_{q^{n-1}} \ge -2 \psi(q^{n-1}) \ge -2 \psi(q^n) / \sqrt q$ for all large $n$, almost surely. So for infinitely many $n$
+The sum of $1 / (n \sqrt{\log n})$ is infinite, so by the second Borel-Cantelli lemma (@thm:borel-cantelli-second), almost surely $D_n \ge \theta \psi(q^n)$ for infinitely many $n$. The upper bound for the Brownian motion $-B$ gives $B_{q^{n-1}} \ge -2 \psi(q^{n-1}) \ge -2 \psi(q^n) / \sqrt q$ for all large $n$, almost surely. So for infinitely many $n$
 $$ B_{q^n} = D_n + B_{q^{n-1}} \ge \Big( \sqrt{1 - \tfrac1q} - \tfrac{2}{\sqrt q} \Big) \psi(q^n) . $$
 Almost surely this holds for every whole $q \ge 2$, and the bracket tends to $1$ as $q \to \infty$. So the upper limit is at least $1$. The statement on the lower limit is the one on the upper limit for $-B$.
 :::
 
 The times $q^n$ are far apart. This makes the increments $D_n$ almost as large as the values $B_{q^n}$, so the values behave like independent trials. At the time $q^n$ there have been $n$ trials, and $\log n$ is about $\log \log q^n$. This is where the double logarithm comes from.
 
-::: corollary cor:bpth-local-lil (The law at time 0)
+::: corollary cor:bpth-local-lil (The law at time 0) {lean="none: the proof rests on the law of the iterated logarithm for Brownian motion, which is not in Lean yet"}
 Let $s \ge 0$. Almost surely
 $$ \limsup_{h \downarrow 0} \frac{B_{s+h} - B_s}{\sqrt{2 h \log \log(1/h)}} = 1 \qquad \text{and} \qquad \liminf_{h \downarrow 0} \frac{B_{s+h} - B_s}{\sqrt{2 h \log \log(1/h)}} = -1 . $$
 :::
 
 ::: proof
-By the shift of P3, @thm:brown-invariance, we may take $s = 0$. By time inversion $X_0 = 0$, $X_t = t B_{1/t}$ is a Brownian motion. With $t = 1/h$ we have $X_{1/h} = B_h / h$, and
+By the shift of @thm:brown-invariance, we may take $s = 0$. By time inversion $X_0 = 0$, $X_t = t B_{1/t}$ is a Brownian motion. With $t = 1/h$ we have $X_{1/h} = B_h / h$, and
 $$ \frac{X_{1/h}}{\psi(1/h)} = \frac{B_h}{h \sqrt{(2/h) \log \log(1/h)}} = \frac{B_h}{\sqrt{2 h \log \log(1/h)}} . $$
 As $h \downarrow 0$, @thm:bpth-lil for $X$ gives both limits.
 :::
@@ -89,6 +89,9 @@ func Peaks(x []float64, d float64) []float64 {
     return out
 }
 ```
+:::
+
+::: lean alg:bpth-lil
 :::
 
 With $d = \frac1{16}$ and $2^{21}$ steps the clock reaches $\log t = 2^{17}$. The largest quotients $B_t / \psi(t)$ over the blocks $2^j \le \log t < 2^{j+1}$ are, from the Go seed $1$, for $j = 4, 8, 12$ and $16$:

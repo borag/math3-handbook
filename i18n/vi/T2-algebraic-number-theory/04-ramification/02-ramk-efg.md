@@ -1,21 +1,24 @@
 ---
 title: "Các nguyên tố trên một nguyên tố"
 source: content/T2-algebraic-number-theory/04-ramification/02-ramk-efg.md
-source_hash: "a207617e"
+source_hash: "1ed17ab5"
 translator: agent
 reviewed_by: ""
 ---
 
 Cho $K \subseteq L$ là các trường số. Một nguyên tố $\mathfrak{p}$ của $K$ sinh ra iđêan $\mathfrak{p}\mathcal{O}_L$ của $\mathcal{O}_L$, và iđêan này là tích của các nguyên tố của $L$. Trong mục này ta đặt tên cho các số mô tả tích đó, và chứng minh hệ thức duy nhất luôn đúng giữa chúng.
 
-## Chỉ số rẽ nhánh và bậc thặng dư
+## Chỉ số phân nhánh và bậc thặng dư
 
 Theo @lem:idfn-extension, $\mathfrak{p}\mathcal{O}_L \cap K = \mathfrak{p}$, nên $\mathfrak{p}\mathcal{O}_L \neq \mathcal{O}_L$. Do đó có ít nhất một nhân tử nguyên tố. Một nguyên tố $\mathfrak{P}$ của $L$ là một nhân tử của $\mathfrak{p}\mathcal{O}_L$ khi và chỉ khi $\mathfrak{P} \cap \mathcal{O}_K = \mathfrak{p}$. Nếu $\mathfrak{P}$ chia hết $\mathfrak{p}\mathcal{O}_L$ thì $\mathfrak{P} \cap \mathcal{O}_K$ là một iđêan nguyên tố chứa iđêan tối đại $\mathfrak{p}$, nên nó là $\mathfrak{p}$. Chiều ngược lại đúng vì chứa là chia hết (@prop:idfn-divides). Trong trường hợp này ta nói rằng $\mathfrak{P}$ *nằm trên* $\mathfrak{p}$. Khi đó phép nhúng $\mathcal{O}_K \subseteq \mathcal{O}_L$ cho một phép nhúng các trường hữu hạn $\mathcal{O}_K/\mathfrak{p} \to \mathcal{O}_L/\mathfrak{P}$, tức các trường thặng dư.
 
-::: definition def:ramk-ef (Chỉ số rẽ nhánh và bậc thặng dư)
-Cho nguyên tố $\mathfrak{P}$ của $L$ nằm trên nguyên tố $\mathfrak{p}$ của $K$. Khi đó **chỉ số rẽ nhánh của iđêan nguyên tố** $\mathfrak{P}$ trên $\mathfrak{p}$ là số mũ
+::: definition def:ramk-ef (Chỉ số phân nhánh và bậc thặng dư)
+Cho nguyên tố $\mathfrak{P}$ của $L$ nằm trên nguyên tố $\mathfrak{p}$ của $K$. Khi đó **chỉ số phân nhánh của iđêan nguyên tố** $\mathfrak{P}$ trên $\mathfrak{p}$ là số mũ
 $$ e(\mathfrak{P}/\mathfrak{p}) = v_{\mathfrak{P}}(\mathfrak{p}\mathcal{O}_L) \geq 1 . $$ {#eq:ramk-e}
 Còn **bậc thặng dư** của $\mathfrak{P}$ trên $\mathfrak{p}$ là bậc $f(\mathfrak{P}/\mathfrak{p}) = [\mathcal{O}_L/\mathfrak{P} : \mathcal{O}_K/\mathfrak{p}]$.
+:::
+
+::: lean def:ramk-ef
 :::
 
 Vậy $\operatorname{N}\mathfrak{P} = (\operatorname{N}\mathfrak{p})^{f(\mathfrak{P}/\mathfrak{p})}$. Với $K = \mathbb{Q}$ và $\mathfrak{p} = p\mathbb{Z}$, ta nói rằng $\mathfrak{P}$ nằm trên $p$, và $f$ là số mũ trong $\operatorname{N}\mathfrak{P} = p^f$. Ta viết $e$ và $f$ khi các nguyên tố đã rõ. Bậc thặng dư $f$ không liên quan gì tới một đa thức $f(x)$, vì đa thức luôn được viết kèm biến của nó.
@@ -29,6 +32,9 @@ Với $f$, đây là công thức tháp cho bậc của các trường. Với $e
 ::: theorem thm:ramk-fundamental (Các bậc trên một nguyên tố cộng lại)
 Cho $K \subseteq L$ là các trường số và $\mathfrak{p}$ là một nguyên tố của $K$. Cho $\mathfrak{P}_1, \dots, \mathfrak{P}_g$ là các nguyên tố của $L$ trên $\mathfrak{p}$, với $e_i = e(\mathfrak{P}_i/\mathfrak{p})$ và $f_i = f(\mathfrak{P}_i/\mathfrak{p})$. Khi đó
 $$ \sum_{i=1}^{g} e_if_i = [L : K] . $$ {#eq:ramk-fundamental}
+:::
+
+::: lean thm:ramk-fundamental
 :::
 
 Với $K = \mathbb{Q}$, chuẩn cho một chứng minh trong một dòng: $p^n = \operatorname{N}(p\mathcal{O}_L) = \prod \operatorname{N}\mathfrak{P}_i^{e_i} = p^{\sum e_if_i}$. Trong trường hợp tổng quát, ta muốn đếm như vậy cho vành $\mathcal{O}_L/\mathfrak{p}\mathcal{O}_L$ như một không gian vectơ trên $k = \mathcal{O}_K/\mathfrak{p}$. Khó khăn là $\mathcal{O}_L$ không nhất thiết có một cơ sở trên $\mathcal{O}_K$ (so sánh với A7, @thm:dede-steinitz). Sau khi địa phương hóa tại $\mathfrak{p}$ thì nó có.
@@ -56,35 +62,41 @@ Cho $\mathfrak{a}$ là một iđêan khác không của $\mathcal{O}_K$. Khi đ�
 Cả hai vế có tính nhân theo $\mathfrak{a}$ (@thm:idfn-norm-multiplicative), nên cho $\mathfrak{a} = \mathfrak{p}$ là một nguyên tố. Khi đó vế trái là $\prod \operatorname{N}\mathfrak{P}_i^{e_i} = \prod (\operatorname{N}\mathfrak{p})^{e_if_i}$. Hãy dùng @eq:ramk-fundamental.
 :::
 
+::: lean cor:ramk-norm-extension
+:::
+
 ## Tên của các dạng
 
-::: definition def:ramk-splitting (Phân rã, quán tính, rẽ nhánh)
+::: definition def:ramk-splitting (Phân rã, trơ, phân nhánh)
 Cho $\mathfrak{p}$ là một nguyên tố của $K$, và cho $e_i$, $f_i$ và $g$ như trong @thm:ramk-fundamental.
 
 1. $\mathfrak{p}$ là một **số nguyên tố phân rã hoàn toàn** trong $L$ nếu $g = [L : K]$. Khi đó mọi $e_i$ và $f_i$ đều là $1$.
-2. $\mathfrak{p}$ là một **số nguyên tố quán tính** trong $L$ nếu $\mathfrak{p}\mathcal{O}_L$ là một nguyên tố của $L$. Khi đó $g = 1$, $e_1 = 1$ và $f_1 = [L : K]$.
-3. $\mathfrak{p}$ là một **số nguyên tố rẽ nhánh** trong $L$ nếu có $e_i$ lớn hơn $1$, và nó *không rẽ nhánh* trong $L$ nếu mọi $e_i$ đều là $1$.
-4. $\mathfrak{p}$ *rẽ nhánh hoàn toàn* trong $L$ nếu $g = 1$ và $e_1 = [L : K]$. Khi đó $f_1 = 1$.
+2. $\mathfrak{p}$ là một **số nguyên tố trơ** trong $L$ nếu $\mathfrak{p}\mathcal{O}_L$ là một nguyên tố của $L$. Khi đó $g = 1$, $e_1 = 1$ và $f_1 = [L : K]$.
+3. $\mathfrak{p}$ là một **số nguyên tố phân nhánh** trong $L$ nếu có $e_i$ lớn hơn $1$, và nó *không phân nhánh* trong $L$ nếu mọi $e_i$ đều là $1$.
+4. $\mathfrak{p}$ *phân nhánh hoàn toàn* trong $L$ nếu $g = 1$ và $e_1 = [L : K]$. Khi đó $f_1 = 1$.
 :::
 
-Trong một trường bậc hai, các trường hợp này bao gồm mọi $p$. Tổng của các $e_if_i$ là $2$, nên $p$ phân rã hoàn toàn, quán tính, hoặc rẽ nhánh hoàn toàn. Quy tắc cho $\mathbb{Z}[\sqrt{-5}]$ trong A7, @prop:dede-quadratic-primes, bây giờ đọc là: $2$ và $5$ rẽ nhánh, $3$ và $7$ phân rã hoàn toàn, còn $11$ quán tính (@fig:ramk-spec).
+::: lean def:ramk-splitting
+:::
+
+Trong một trường bậc hai, các trường hợp này bao gồm mọi $p$. Tổng của các $e_if_i$ là $2$, nên $p$ phân rã hoàn toàn, trơ, hoặc phân nhánh hoàn toàn. Quy tắc cho $\mathbb{Z}[\sqrt{-5}]$ trong A7, @prop:dede-quadratic-primes, bây giờ đọc là: $2$ và $5$ phân nhánh, $3$ và $7$ phân rã hoàn toàn, còn $11$ trơ (@fig:ramk-spec).
 
 ::: figure fig:ramk-spec {fig=t2-ramk-spec width=0.95}
 Các nguyên tố của $\mathbb{Z}[\sqrt{-5}]$ trên $2$, $3$, $5$, $7$ và $11$. Trên $2$ và $5$ hai lá chạm nhau, và có một nguyên tố với $e = 2$. Trên $3$ và $7$ có hai nguyên tố với $e = f = 1$. Trên $11$ hai lá cũng nhập lại, trong một điểm lớn, nhưng ở đó $e = 1$: đó là nguyên tố $(11)$ với $f = 2$.
 :::
 
-Một trường bậc $3$ có nhiều dạng hơn, và ba dạng trong số đó nằm trong @fig:ramk-efg. Mục tiếp theo cho biết cách tìm chúng. Trên $5$ có hai nguyên tố với bậc thặng dư khác nhau. Vậy $5$ không quán tính và cũng không phân rã hoàn toàn.
+Một trường bậc $3$ có nhiều dạng hơn, và ba dạng trong số đó nằm trong @fig:ramk-efg. Mục tiếp theo cho biết cách tìm chúng. Trên $5$ có hai nguyên tố với bậc thặng dư khác nhau. Vậy $5$ không trơ và cũng không phân rã hoàn toàn.
 
 ::: figure fig:ramk-efg {fig=t2-ramk-efg width=0.95}
-Các nguyên tố trên $5$, $7$ và $31$ trong $K = \mathbb{Q}(\sqrt[3]{2})$. Tất cả đều không rẽ nhánh, và mỗi nhánh mang bậc thặng dư $f$. Trong mỗi cây, các số $f$ có tổng là $[K : \mathbb{Q}] = 3$.
+Các nguyên tố trên $5$, $7$ và $31$ trong $K = \mathbb{Q}(\sqrt[3]{2})$. Tất cả đều không phân nhánh, và mỗi nhánh mang bậc thặng dư $f$. Trong mỗi cây, các số $f$ có tổng là $[K : \mathbb{Q}] = 3$.
 :::
 
 ::: pitfall pit:ramk-relative
-Các từ này thuộc về một mở rộng chứ không thuộc về một số nguyên tố. Số nguyên tố $2$ quán tính trong $\mathbb{Q}(\sqrt5)$, nó phân rã hoàn toàn trong $\mathbb{Q}(\sqrt{-7})$, và nó rẽ nhánh trong $\mathbb{Q}(i)$. Ngoài ra, một số nguyên tố rẽ nhánh không nhất thiết rẽ nhánh hoàn toàn. Trên một $p$ rẽ nhánh có thể có một nguyên tố với $e = 2$ bên cạnh một nguyên tố với $e = 1$, như ta sẽ thấy với $p = 503$ trong @sec:ramk-discriminant.
+Các từ này thuộc về một mở rộng chứ không thuộc về một số nguyên tố. Số nguyên tố $2$ trơ trong $\mathbb{Q}(\sqrt5)$, nó phân rã hoàn toàn trong $\mathbb{Q}(\sqrt{-7})$, và nó phân nhánh trong $\mathbb{Q}(i)$. Ngoài ra, một số nguyên tố phân nhánh không nhất thiết phân nhánh hoàn toàn. Trên một $p$ phân nhánh có thể có một nguyên tố với $e = 2$ bên cạnh một nguyên tố với $e = 1$, như ta sẽ thấy với $p = 503$ trong @sec:ramk-discriminant.
 :::
 
 ::: check chk:ramk-efg
-1. Một nguyên tố $\mathfrak{p}$ không rẽ nhánh trong một mở rộng bậc $4$. Liệt kê các bậc thặng dư $f_1 \leq \dots \leq f_g$ có thể có.
-2. Cho $[L : K] = 5$ và cho $\mathfrak{p}$ có đúng hai nguyên tố trên nó, với $f_1 = f_2 = 1$. Các cặp $(e_1, e_2)$ có thể có là gì? $\mathfrak{p}$ có rẽ nhánh không?
+1. Một nguyên tố $\mathfrak{p}$ không phân nhánh trong một mở rộng bậc $4$. Liệt kê các bậc thặng dư $f_1 \leq \dots \leq f_g$ có thể có.
+2. Cho $[L : K] = 5$ và cho $\mathfrak{p}$ có đúng hai nguyên tố trên nó, với $f_1 = f_2 = 1$. Các cặp $(e_1, e_2)$ có thể có là gì? $\mathfrak{p}$ có phân nhánh không?
 3. Cho $p$ phân rã hoàn toàn trong $L$, và cho $K \subseteq L$. Dùng @eq:ramk-tower-ef để chứng tỏ rằng $p$ phân rã hoàn toàn trong $K$.
 :::

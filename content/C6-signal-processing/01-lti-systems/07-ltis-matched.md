@@ -12,6 +12,9 @@ $$ r_{xy}[k] = \sum_{n \in \mathbb{Z}} x[n+k]\, \overline{y[n]} . $$ {#eq:ltis-c
 The **autocorrelation** of $x$ is $r_x = r_{xx}$.
 :::
 
+::: lean def:ltis-correlation
+:::
+
 The sum converges absolutely by the Cauchy-Schwarz inequality, and $\lvert r_{xy}[k] \rvert \le \lVert x \rVert_2 \lVert y \rVert_2$. In terms of the inner product, $r_{xy}[k] = \langle S^k y, x \rangle$: move $y$ by $k$ steps and compare it with $x$.
 
 A correlation is a convolution with one signal reversed: with $\tilde y[n] = \overline{y[-n]}$ we have $r_{xy} = x * \tilde y$. The transform of $\tilde y$ is $\overline{\hat y}$.
@@ -26,6 +29,9 @@ Let $x \in \ell^2$.
 (c) $\lvert r_x[k] \rvert \le r_x[0]$. If $x \ne 0$, the inequality is strict for every $k \ne 0$.
 :::
 
+::: lean prop:ltis-autocorrelation
+:::
+
 @exr:ltis-autocorrelation asks for the proof. The statement on the line is @prop:plch-autocorrelation. By (c), a signal agrees best with itself at the shift $0$. How much better depends on the signal.
 
 ## White noise
@@ -33,6 +39,9 @@ Let $x \in \ell^2$.
 ::: definition def:ltis-white-noise (White noise)
 **White noise** with the variance $\sigma^2 > 0$ is a family of random variables $(w[n])_{n \in \mathbb{Z}}$, real or complex, with $\mathbb{E}\, \lvert w[n] \rvert^2 = \sigma^2$, $\mathbb{E}\, w[n] = 0$, and
 $$ \mathbb{E}\big[ w[n]\, \overline{w[k]} \big] = 0 \quad \text{for } n \ne k . $$ {#eq:ltis-white}
+:::
+
+::: lean def:ltis-white-noise
 :::
 
 For real variables, @eq:ltis-white says that $w[n]$ and $w[k]$ are [[uncorrelated]] (@def:covariance). Independent variables with mean $0$ and the same variance are an example.
@@ -45,7 +54,7 @@ For $h \in \ell^2$ the partial sums over $\lvert k \rvert \le K$ are a Cauchy se
 
 Let the record be $s + w$, a known signal and white noise. In the output $h * s + h * w$ we want the signal part at the time $0$ to be large compared with the noise.
 
-::: theorem thm:ltis-matched-filter (Matched filter)
+::: theorem thm:ltis-matched-filter (Matched filter) {lean="none: Mathlib has no white noise as a family of random variables with the expectation of a convolution, so the bound and its case of equality have no statement there"}
 Let $s \in \ell^2$ with $s \ne 0$, and let $w$ be white noise with the variance $\sigma^2$. For every $h \in \ell^2$ with $h \ne 0$,
 $$ \frac{\lvert (h * s)[0] \rvert^2}{\mathbb{E}\, \lvert (h * w)[0] \rvert^2} \le \frac{\lVert s \rVert_2^2}{\sigma^2} . $$ {#eq:ltis-matched-bound}
 Equality holds if and only if $h[n] = c\, \overline{s[-n]}$ for all $n$, with a constant $c \ne 0$.

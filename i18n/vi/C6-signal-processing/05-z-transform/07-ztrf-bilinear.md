@@ -1,7 +1,7 @@
 ---
 title: "Từ mạch điện đến bộ lọc đệ quy"
 source: content/C6-signal-processing/05-z-transform/07-ztrf-bilinear.md
-source_hash: "32fdb9ed"
+source_hash: "e14b8662"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,10 @@ Trong thời gian liên tục, một bộ lọc ghép từ hữu hạn cuộn d�
 $$ |G(i\Omega)|^2 = \frac{1}{1 + (\Omega/\Omega_c)^{2N}} \qquad (\Omega \in \mathbb{R}) . $$ {#eq:ztrf-butterworth}
 :::
 
-::: proposition prop:ztrf-butterworth (Các cực điểm của bộ lọc Butterworth)
+::: lean def:ztrf-butterworth
+:::
+
+::: proposition prop:ztrf-butterworth (Các cực điểm của bộ lọc Butterworth) {lean="none: the poles of the Butterworth filter come from the roots of 1 + (s / i Omega)^(2N) and the factorization of its left half plane part, which Mathlib does not give as a short proof"}
 (a) Có đúng một hàm $G$ như vậy. Với $\theta_k = \frac{(2k-1)\pi}{2N}$, các cực điểm của nó là
 $$ s_k = \Omega_c\, (-\sin\theta_k + i\cos\theta_k) , \qquad k = 1, \dots, N , $$ {#eq:ztrf-butterworth-poles}
 đó là $N$ điểm cách đều nhau một góc $\frac{\pi}{N}$ trên nửa bên trái của đường tròn $|s| = \Omega_c$.
@@ -39,6 +42,9 @@ Cho $\beta(z) = \dfrac{z - 1}{z + 1}$ với $z \ne -1$.
 (b) $\beta(e^{i\omega}) = i\tan\frac\omega2$ với $|\omega| < \pi$.
 
 (c) Cho $G = P/Q$ là một hàm hữu tỉ với $\deg P \le \deg Q = N$ và mọi cực điểm nằm trong $\operatorname{Re} s < 0$. Khi đó $H(z) = G(\beta(z))$ là hàm truyền của một bộ lọc đệ quy ổn định dùng nhiều nhất $N + 1$ hệ số của đầu vào và nhiều nhất $N$ đầu ra cũ, và $\hat h(\omega) = G(i\tan\frac\omega2)$ với $|\omega| < \pi$.
+:::
+
+::: lean prop:ztrf-bilinear
 :::
 
 Chứng minh là @exr:ztrf-bilinear. Nó bắt đầu từ $\operatorname{Re}\beta(z) = \frac{|z|^2 - 1}{|z + 1|^2}$. Vậy tính ổn định được giữ nguyên, và bậc không tăng. Toàn bộ trục $-\infty < \Omega < \infty$ được đưa vào $-\pi < \omega < \pi$, mỗi điểm đúng một lần, nhưng nó bị uốn theo $\Omega = \tan\frac\omega2$ (@fig:ztrf-bilinear). Điểm $\Omega = \infty$ được đưa đến $\omega = \pi$. Vậy muốn có tần số cắt $\omega_c$, hãy thiết kế $G$ với $\Omega_c = \tan\frac{\omega_c}{2}$.

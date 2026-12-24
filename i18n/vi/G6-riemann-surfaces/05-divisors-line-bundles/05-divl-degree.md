@@ -1,7 +1,7 @@
 ---
 title: "Bậc của một phân thớ đường"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/05-divl-degree.md
-source_hash: "c5b535fe"
+source_hash: "0831ae81"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bậc của một phân thớ đường đếm số không điểm trừ số c�
 
 ## Bậc
 
-::: definition def:divl-bundle-degree (Bậc của một phân thớ đường)
+::: definition def:divl-bundle-degree (Bậc của một phân thớ đường) {lean="none: định nghĩa cần một lát cắt phân hình của phân thớ, và Mathlib không có định lý rằng lát cắt đó tồn tại"}
 Cho $L$ là một phân thớ đường chỉnh hình trên một mặt Riemann compact $X$, và cho $s$ là một lát cắt phân hình khác không của $L$. Số $\deg L = \deg(\operatorname{div} s)$ là **bậc của phân thớ đường** $L$.
 :::
 
@@ -28,7 +28,7 @@ Phương trình thứ hai suy ra từ $s_i = g_{ij} s_j$. Mọi $L$ đều có m
 $$ \Theta = \bar{\partial} \partial \log h_i . $$ {#eq:divl-curvature}
 Nó không phụ thuộc vào $i$. Đặt $g = g_{ij}$, một hàm chỉnh hình không có không điểm. Về mặt địa phương, $\log |g|^2 = \log g + \log \bar{g}$, nên $\partial \log |g|^2 = dg/g$ chỉnh hình, và $\bar{\partial}$ của nó bằng $0$. Do đó $\bar{\partial} \partial \log h_j = \bar{\partial} \partial \log h_i$ trên phần giao, và $\Theta$ là một $2$-dạng trơn trên toàn $X$. Trong một bản đồ $z = x + iy$, @eq:sdf-laplace và $\bar{\partial} \partial = - \partial \bar{\partial}$ cho $\Theta = \frac{i}{2} (\Delta \log h_i) \, dx \wedge dy$.
 
-::: theorem thm:divl-degree-curvature (Bậc như một tích phân)
+::: theorem thm:divl-degree-curvature (Bậc như một tích phân) {lean="none: Mathlib không có dạng độ cong và không có tích phân các dạng trên một mặt"}
 Cho $L$ là một phân thớ đường chỉnh hình có một mêtric Hermite trên một mặt Riemann compact $X$, và có một lát cắt phân hình khác không. Khi đó
 $$ \deg L = \frac{i}{2 \pi} \int_X \Theta . $$ {#eq:divl-degree-curvature}
 Đặc biệt, tích phân này là cùng một số nguyên với mọi mêtric trên $L$.
@@ -60,6 +60,9 @@ $$ \partial \log h_0 = - \frac{\bar{z} \, dz}{1 + z \bar{z}} , \qquad \Theta = -
 với $\frac{\partial}{\partial \bar{z}} \frac{\bar{z}}{1 + z \bar{z}} = \frac{1}{(1 + z \bar{z})^2}$ và @eq:sdf-area. Nhân với $i/(2 \pi)$, ta được công thức thứ nhất. Trong tọa độ cực, tích phân trên đĩa $|z| < R$ là
 $$ \frac{1}{\pi} \int_0^{2 \pi} \int_0^R \frac{r \, dr \, d\theta}{(1 + r^2)^2} = \Big[ - \frac{1}{1 + r^2} \Big]_0^R = \frac{R^2}{1 + R^2} , $$ {#eq:divl-fs-disc}
 và nó dần tới $1$ khi $R \to \infty$.
+:::
+
+::: lean prop:divl-fubini-study
 :::
 
 Vậy $\deg O(1) = 1$, đúng như @eq:divl-degree-od nói. Mêtric này là tự nhiên: trên phân thớ tự nhiên $O(-1)$, vectơ $(z, 1)$ có bình phương độ dài $|z|^2 + 1$ trong $\mathbb{C}^2$, và mêtric đối ngẫu là $h_0$. Mật độ trong @eq:divl-fubini-study là diện tích của mặt cầu đơn vị qua phép chiếu nổi, chia cho tổng diện tích $4 \pi$. @fig:divl-fubini-study vẽ mật độ đó. Mêtric $h_0^n$ trên $O(n)$ có độ cong gấp $n$ lần, nên tích phân của nó bằng $n$.

@@ -1,7 +1,7 @@
 ---
 title: "Một đám mây trong gió"
 source: content/N9-partial-differential-equations/02-transport-characteristics/01-pfo-opening.md
-source_hash: "faa25105"
+source_hash: "4dc60f68"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ $$ u_t + b \cdot \nabla u = 0 , \qquad x \in \mathbb{R}^n , \; t > 0 . $$ {#eq:p
 
 ::: definition def:pfo-transport (Phương trình vận chuyển)
 Cho $b$ là một trường vectơ trên $\mathbb{R}^n$. Phương trình $u_t + b(x) \cdot \nabla u = 0$ cho một hàm $u(x, t)$ là **phương trình vận chuyển** với vận tốc $b$.
+:::
+
+::: lean def:pfo-transport
 :::
 
 @sec:pcl-models rút ra @eq:pfo-constant từ một định luật cân bằng. Đây là điều phương trình nói. Vế trái của @eq:pfo-constant là [[directional-derivative|đạo hàm theo hướng]] của $u$ theo hướng $(b, 1)$ của $\mathbb{R}^{n+1}$ (@prop:directional-from-gradient). Vậy phương trình nói rằng $u$ không thay đổi dọc theo các đường thẳng có hướng này. Một người quan sát xuất phát tại $\xi$ và đi với vận tốc $b$ sẽ ở tại $\xi + bt$ vào thời điểm $t$, và luôn đọc được giá trị $u(\xi, 0)$.
@@ -26,6 +29,9 @@ $$ \frac{d}{dt} u(\xi + bt, t) = b \cdot \nabla u(\xi + bt, t) + u_t(\xi + bt, t
 Vậy $u(\xi + bt, t) = u(\xi, 0) = g(\xi)$ với mọi $t \ge 0$. Với $\xi = x - bt$, đây chính là @eq:pfo-shift. Ngược lại, cho $u(x, t) = g(x - bt)$. Khi đó $u$ thuộc lớp $C^1$, $u(x, 0) = g(x)$, $\nabla u = \nabla g(x - bt)$ và $u_t = -b \cdot \nabla g(x - bt)$, nên @eq:pfo-constant đúng.
 :::
 
+::: lean prop:pfo-constant
+:::
+
 Nghiệm của một phương trình vi phân thường cấp một có một hằng số tự do. Ở đây nghiệm có một hàm tự do $g$, tức là một hằng số cho mỗi đường thẳng.
 
 ## Tắt dần và nguồn
@@ -35,7 +41,7 @@ $$ u_t + b \cdot \nabla u + cu = f(x, t) . $$ {#eq:pfo-source}
 Dọc theo đường thẳng $x = \xi + bt$, hàm $z(t) = u(\xi + bt, t)$ thỏa mãn phương trình tuyến tính $z' = -cz + f(\xi + bt, t)$. Nghiệm của nó là
 $$ z(t) = e^{-ct} g(\xi) + \int_0^t e^{-c(t - s)} f(\xi + bs, s) \, ds . $$
 
-::: proposition prop:pfo-source (Nguồn và tắt dần)
+::: proposition prop:pfo-source (Nguồn và tắt dần) {lean="none: Mathlib has no uniqueness for the transport equation with a source along the lines x + bt, and no differentiation of the parameter integral with the moving argument"}
 Cho $b \in \mathbb{R}^n$, $c \in \mathbb{R}$ và $g \in C^1(\mathbb{R}^n)$. Cho $f$ liên tục trên $\mathbb{R}^n \times [0, \infty)$, với các đạo hàm $\partial f/\partial x_i$ liên tục ở đó. Khi đó @eq:pfo-source có đúng một nghiệm lớp $C^1$ trên $\mathbb{R}^n \times [0, \infty)$ với $u(x, 0) = g(x)$:
 $$ u(x, t) = e^{-ct} g(x - bt) + \int_0^t e^{-c(t - s)} f\big( x - b(t - s), s \big) \, ds . $$ {#eq:pfo-source-solution}
 :::

@@ -19,6 +19,9 @@ Let $B$ be the $12 \times 12$ matrix over $\mathbb{F}_2$ with rows and columns n
 The **extended Golay code** $\mathcal{G}_{24}$ is the binary code with the generator matrix $[\, I_{12} \mid B \,]$. The **binary Golay code** $\mathcal{G}_{23}$ is $\mathcal{G}_{24}$ punctured at position 24.
 :::
 
+::: lean def:hgol-golay
+:::
+
 The rows $1, \dots, 11$ of $B$ without the first column are the shifts of one row, so this part of $B$ is a circulant (@fig:hgol-golay-matrix).
 
 ::: figure fig:hgol-golay-matrix {fig=d5-hgol-golay-matrix width=1}
@@ -34,6 +37,9 @@ Output: the rows $g_0, \dots, g_{11}$ of $[\, I_{12} \mid B \,]$.
 4. | for $j = 0, \dots, 11$
 5. | | if exactly one of $i$, $j$ is 0, put a 1 at position $13 + j$ of $g_i$
 6. | | if $i, j \ge 1$ and $j - i$ modulo 11 is marked, put a 1 at position $13 + j$ of $g_i$
+:::
+
+::: lean alg:hgol-golay
 :::
 
 ```go file=examples/D5/golay/golay.go region=golay
@@ -75,6 +81,9 @@ The number of 1s that two rows of the circulant share depends on the differences
 *Part 3.* The matrix $G = [\, I \mid B \,]$ has rank 12 and $G G^{\mathsf T} = I + B B^{\mathsf T} = I + I = 0$. So the code is self-orthogonal with $k = 12 = 24/2$, and it is self-dual. Row 0 of $G$ has weight $1 + 11 = 12$, and the other rows have weight $1 + 7 = 8$. These are divisible by 4, so all weights are, by @prop:lcod-even-weights.
 :::
 
+::: lean prop:hgol-golay-self-dual
+:::
+
 ## No word of weight 4
 
 It remains to exclude the weight 4. Write a word of length 24 as $(u, v)$ with two halves $u, v \in \mathbb{F}_2^{12}$. The codewords are the words $(u, uB)$. There is a second description, with the roles of the halves exchanged. The matrix $B$ is square and $B B^{\mathsf T} = I$, so also $B^{\mathsf T} B = I$. So $B^{\mathsf T} \, [\, I \mid B \,] = [\, B^{\mathsf T} \mid I \,]$. Since $B^{\mathsf T}$ is invertible, $[\, B^{\mathsf T} \mid I \,]$ is a generator matrix of the same code. The codewords are also the words $(v B^{\mathsf T}, v)$. The rows of $B^{\mathsf T}$ are the columns of $B$. Column 0 has weight 11, and the others have weight 7. So the rows of the second matrix have the weights 12 and 8 too.
@@ -95,12 +104,18 @@ Let $c = (u, v)$ be a codeword of weight 4, so $\operatorname{wt}(u) + \operator
 Each case contradicts $\operatorname{wt}(c) = 4$.
 :::
 
+::: lean prop:hgol-no-weight-4
+:::
+
 ::: theorem thm:hgol-golay24 (The extended Golay code)
 $\mathcal{G}_{24}$ is a self-dual $[24, 12, 8]$ code, and its weights are among $0, 8, 12, 16, 24$.
 :::
 
 ::: proof
 All weights are divisible by 4, and 4 does not occur. So $d \ge 8$, and row 1 of the generator matrix has weight 8. The code contains the word $11 \dots 1$ (@exr:lcod-self-dual-ones). If $c$ had weight 20, then $c + 11 \dots 1$ would be a codeword of weight 4. So 20 does not occur.
+:::
+
+::: lean thm:hgol-golay24
 :::
 
 ## The perfect code of length 23
@@ -111,6 +126,9 @@ $\mathcal{G}_{23}$ is a $[23, 12, 7]$ code, and it is perfect with radius 3.
 
 ::: proof
 Row $i = 11$ of the generator matrix has weight 8, and its last entry is $b_{11, 11} = 1$, since $0 \in D$. So @prop:hgol-modify gives a $[23, 12, 7]$ code. By @eq:hgol-ball-23, $2^{12} \cdot V_2(23, 3) = 2^{12} \cdot 2^{11} = 2^{23}$, which is @eq:hgol-perfect-count with $t = 3$.
+:::
+
+::: lean thm:hgol-golay23-perfect
 :::
 
 The last position is not special. For each position there is a row of weight 8 in one of the two generator matrices with a 1 there. So puncturing $\mathcal{G}_{24}$ at any position gives a perfect $[23, 12, 7]$ code. In the other direction, all words of $\mathcal{G}_{24}$ have even weight, so its last letter is the parity bit of the others. So $\mathcal{G}_{24}$ is the extended code of $\mathcal{G}_{23}$.

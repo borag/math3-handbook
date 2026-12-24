@@ -1,7 +1,7 @@
 ---
 title: "Các đường cong có bội"
 source: content/G7-algebraic-varieties/06-plane-curves/02-pcrv-curves.md
-source_hash: "42176490"
+source_hash: "6388df55"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,13 +17,16 @@ Ta viết $[x : y : z]$ cho các điểm của $\mathbb{P}^2$ và $S = k[x, y, z
 Cho $d \ge 1$. Một **đường cong phẳng đại số** bậc $d$ là một dạng khác không $F \in S_d$ sai khác một nhân tử hằng: $F$ và $cF$ với $c \ne 0$ trong $k$ là cùng một đường cong. Các *điểm* của nó là các điểm của $V(F) \subseteq \mathbb{P}^2$. Cho $F = cF_1^{e_1} \cdots F_r^{e_r}$ với các dạng bất khả quy $F_i$, không có hai dạng nào tỉ lệ với nhau. Các đường cong $F_i$ là các *thành phần* của đường cong, và $e_i$ là *bội của thành phần* $F_i$. Nếu $e_i \ge 2$, ta gọi $F_i$ là một *thành phần bội* và cũng gọi là một nhân tử bội.
 :::
 
+::: lean def:pcrv-curve
+:::
+
 Ta nói “đường cong $F$” hoặc “đường cong $y^2z = x^3$”. Một phương trình afin $f(x, y) = 0$ với $f$ khác hằng thay cho đường cong cho bởi dạng thuần nhất hóa $f^{\mathrm{h}}$. Theo chiều ngược lại $f(x, y) = F(x, y, 1)$ là khử thuần nhất hóa. Nó chỉ làm mất các nhân tử $z$ của $F$ (@lem:pvar-homogenization). Một đường cong bậc $1$, $2$, $3$, $4$ là một đường thẳng, một đường conic, một đường bậc ba, một đường bậc bốn.
 
 Khi nào tập $V(F)$ xác định đường cong? Theo @prop:avar-hypersurface, áp dụng trong $\mathbb{A}^3$ cho nón afin, iđêan của $V(F)$ là
 $$ I(V(F)) = (F_1F_2 \cdots F_r) . $$ {#eq:pcrv-ideal}
 Vậy một đường cong không có nhân tử bội được xác định bởi các điểm của nó, và $V(F)$ có các thành phần $V(F_1), \dots, V(F_r)$. Mỗi thành phần có số chiều $1$ (@thm:vdim-hypersurface).
 
-::: proposition prop:pcrv-finite-singular (Có ít điểm kỳ dị)
+::: proposition prop:pcrv-finite-singular (Có ít điểm kỳ dị) {lean="none: Mathlib has no finiteness of the common zeros of two coprime plane curves, which needs resultants or Bezout's theorem"}
 Cho $F$ là một đường cong không có nhân tử bội. Khi đó $V(F)$ chỉ có hữu hạn điểm kỳ dị.
 :::
 

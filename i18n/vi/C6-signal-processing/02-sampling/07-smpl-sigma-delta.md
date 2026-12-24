@@ -1,7 +1,7 @@
 ---
 title: "Một bit là đủ"
 source: content/C6-signal-processing/02-sampling/07-smpl-sigma-delta.md
-source_hash: "f4b258c7"
+source_hash: "84e58715"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Mỗi ngày bạn nợ một người bạn thêm $0.4$ đồng xu, mà bạn ch
 ::: definition def:smpl-sigma-delta (Bộ chuyển đổi sigma-delta)
 Cho $x$ là một tín hiệu thực với $|x[n]| \le 1$. **Điều chế sigma-delta** tạo ra từ nó các bit $q[n] \in \{1, -1\}$ cùng một sai số dồn $u[n]$, gọi là trạng thái, theo quy tắc
 $$ q[n] = \begin{cases} 1 & \text{nếu } u[n-1] + x[n] \ge 0 , \\ -1 & \text{nếu } u[n-1] + x[n] < 0 , \end{cases} \qquad u[n] = u[n-1] + x[n] - q[n] . $$ {#eq:smpl-sigma-delta}
+:::
+
+::: lean def:smpl-sigma-delta
 :::
 
 ::: example ex:smpl-sigma-delta-constant (Hằng số 0.4)
@@ -37,13 +40,16 @@ Cho $|x[n]| \le 1$ với mọi số nguyên $n$, và cho $|u[0]| \le 1$.
 2. Cũng có các bit $q[n]$ và các trạng thái $u[n]$ với mọi $n \le 0$, sao cho $|u[n]| \le 1$ và $u[n] = u[n-1] + x[n] - q[n]$.
 :::
 
+::: lean lem:smpl-sigma-delta-state
+:::
+
 Nếu $0 \le u[n-1] + x[n] \le 2$ thì ta trừ $1$, và nếu $-2 \le u[n-1] + x[n] < 0$ thì ta cộng $1$. Cả hai trường hợp đều cho kết quả trong $[-1, 1]$. Với phần 2, ta chạy quy tắc ngược theo thời gian. @exr:smpl-sigma-delta-state yêu cầu chứng minh.
 
 ## Lọc các bit
 
 Cộng các hiệu $x[n] - q[n] = u[n] - u[n-1]$ trên một khối $L$ mẫu. Các trạng thái triệt tiêu từng cặp, và tổng có độ lớn không quá $2$. Vậy trung bình của các bit sai khác trung bình của tín hiệu không quá $\frac2L$. Một bộ lọc thông thấp là một phép lấy trung bình trơn và làm được đúng như vậy. Định lý tiếp theo dùng một nhân như trong @prop:smpl-fast-kernel.
 
-::: theorem thm:smpl-sigma-delta (Sai số của các bit sau khi lọc)
+::: theorem thm:smpl-sigma-delta (Sai số của các bit sau khi lọc) {lean="none: the error bound for the filtered bits needs the sampling formula with a smooth kernel and a summation by parts against the bounded state, which has no short proof from Mathlib"}
 Cho $g_1$ là một hàm khả vi liên tục trên $\mathbb{R}$ sao cho $g_1$ và $g_1'$ khả tích, $\hat g_1(\xi) = 1$ khi $|\xi| \le \frac12$ và $\hat g_1(\xi) = 0$ khi $|\xi| \ge \frac32$. Cho $f$ thực, liên tục và có băng tần giới hạn trong $[-\frac W2, \frac W2]$, và cho $F = \lambda W$ với $\lambda \ge 2$. Cho các mẫu $x[n] = f(\frac nF)$ thỏa mãn $|x[n]| \le 1$, với các bit $q[n]$ và các trạng thái $u[n]$ cho mọi $n \in \mathbb{Z}$ như trong @lem:smpl-sigma-delta-state. Khi đó với mọi $t$ thực
 $$ \Big| f(t) - \frac1\lambda \sum_n q[n]\, g_1\Big( Wt - \frac n\lambda \Big) \Big| \le \frac C\lambda \quad \text{với } C = \int_{-\infty}^{\infty} |g_1'(s)| \, ds . $$ {#eq:smpl-sigma-delta-error}
 :::

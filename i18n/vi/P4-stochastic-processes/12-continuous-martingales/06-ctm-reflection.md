@@ -1,14 +1,14 @@
 ---
 title: "Nguyên lý phản xạ"
 source: content/P4-stochastic-processes/12-continuous-martingales/06-ctm-reflection.md
-source_hash: "a50fad76"
+source_hash: "f586d414"
 translator: agent
 reviewed_by: ""
 ---
 
 Trong mục này $d = 1$. Cho $\tau$ là một thời điểm dừng. Ta đi theo quỹ đạo cho đến $\tau$, rồi phản xạ phần còn lại qua mức $B_\tau$ (@fig:ctm-reflection). Chuyển động sau $\tau$ có tính đối xứng và không phụ thuộc vào quá khứ, nên quỹ đạo mới có cùng phân phối. D1 làm điều này cho các quỹ đạo của một bước đi (@thm:reflection-principle), còn P3 làm điều đó cho một bước ngẫu nhiên (@thm:brown-walk-reflection).
 
-::: theorem thm:ctm-reflection (Nguyên lý phản xạ cho chuyển động Brown)
+::: theorem thm:ctm-reflection (Nguyên lý phản xạ cho chuyển động Brown) {lean="none: chứng minh dựa vào tính Markov mạnh của chuyển động Brown, mà Lean chưa có"}
 Cho $\tau$ là một thời điểm dừng đối với $(\mathcal{F}_{t+})$. Khi đó quá trình phản xạ
 $$ \widetilde{B}_t = \begin{cases} B_t & \text{nếu } t \le \tau , \\ 2 B_\tau - B_t & \text{nếu } t > \tau \end{cases} $$ {#eq:ctm-reflected}
 là một chuyển động Brown. Đây là **nguyên lý phản xạ cho chuyển động Brown**.
@@ -17,7 +17,7 @@ là một chuyển động Brown. Đây là **nguyên lý phản xạ cho chuy�
 ::: proof
 Trước hết, giả sử $\tau < \infty$ hầu chắc chắn. Đặt $Y_t = B_{\tau \wedge t}$ và $W_t = B_{\tau + t} - B_\tau$. Khi đó
 $$ B_t = Y_t + W_{\max(t - \tau, 0)} , \qquad \widetilde{B}_t = Y_t - W_{\max(t - \tau, 0)} . $$
-Thời điểm $\tau$ và mọi $Y_t$ đều $\mathcal{F}_{\tau+}$-đo được. Theo @thm:ctm-strong-markov, $W$ là một chuyển động Brown độc lập với $(\tau, Y)$, và $-W$ cũng vậy (P3, @thm:brown-invariance). Do đó $(\tau, Y, W)$ và $(\tau, Y, -W)$ có cùng phân phối. Giá trị $W_{\max(t - \tau, 0)}$ là giới hạn của $W_{\lceil n \max(t - \tau, 0) \rceil / n}$, nên nó là một hàm đo được của $\tau$ và của đếm được biến $W_r$. Vậy $B$ và $\widetilde{B}$ là ảnh của hai bộ ba này qua cùng một ánh xạ đo được, và chúng có cùng các phân phối hữu hạn chiều. Các quỹ đạo của $\widetilde{B}$ liên tục.
+Thời điểm $\tau$ và mọi $Y_t$ đều $\mathcal{F}_{\tau+}$-đo được. Theo @thm:ctm-strong-markov, $W$ là một chuyển động Brown độc lập với $(\tau, Y)$, và $-W$ cũng vậy (@thm:brown-invariance). Do đó $(\tau, Y, W)$ và $(\tau, Y, -W)$ có cùng phân phối. Giá trị $W_{\max(t - \tau, 0)}$ là giới hạn của $W_{\lceil n \max(t - \tau, 0) \rceil / n}$, nên nó là một hàm đo được của $\tau$ và của đếm được biến $W_r$. Vậy $B$ và $\widetilde{B}$ là ảnh của hai bộ ba này qua cùng một ánh xạ đo được, và chúng có cùng các phân phối hữu hạn chiều. Các quỹ đạo của $\widetilde{B}$ liên tục.
 
 Với $\tau$ tổng quát, lấy $T > 0$ và áp dụng kết quả này cho $\tau \wedge T$. Quỹ đạo phản xạ tại $\tau \wedge T$ trùng với $\widetilde{B}$ trên $[0, T]$. Vậy $\widetilde{B}$ có các phân phối hữu hạn chiều của $B$ trên mỗi $[0, T]$.
 :::
@@ -30,7 +30,7 @@ Một quỹ đạo mô phỏng từ hạt giống numpy $32$ và quỹ đạo ph
 
 Đặt $M_t = \max_{s \le t} B_s$ và $T_a = \inf\{t \ge 0 : B_t = a\}$. Với $a \ge 0$, hai biến cố $\{M_t \ge a\}$ và $\{T_a \le t\}$ bằng nhau.
 
-::: corollary cor:ctm-maximum (Cực đại và giá trị cuối)
+::: corollary cor:ctm-maximum (Cực đại và giá trị cuối) {lean="none: chứng minh dựa vào nguyên lý phản xạ cho chuyển động Brown, mà Lean chưa có"}
 Cho $t > 0$.
 
 1. Với $a \ge 0$ và $x \le a$, ta có $\mathbb{P}(M_t \ge a, \, B_t \le x) = \mathbb{P}(B_t \ge 2a - x)$.
@@ -78,11 +78,14 @@ func Passage(rng *rand.Rand, a, h float64, n int, bridge bool) int {
 ```
 :::
 
+::: lean alg:ctm-passage
+:::
+
 Với $10^5$ quỹ đạo và hạt giống $3$, tỉ lệ các quỹ đạo có $M_1 \ge 1$ là $0.3163$ khi dùng $50$ bước. Không có bước cầu, tỉ lệ này là $0.2821$. Với chỉ một bước, nó là $0.3157$ khi có bước cầu và $0.1598$ khi không có.
 
 ## Các thời điểm chạm mức
 
-::: proposition prop:ctm-first-passage (Các thời điểm chạm mức)
+::: proposition prop:ctm-first-passage (Các thời điểm chạm mức) {lean="none: chứng minh dựa vào phân phối đồng thời của cực đại và giá trị cuối, mà Lean chưa có"}
 1. Với $a > 0$, thời điểm $T_a$ hữu hạn hầu chắc chắn và có phân phối của $a^2 / B_1^2$. Mật độ của nó là $\frac{a}{\sqrt{2 \pi t^3}} \, e^{-a^2/(2t)}$ với $t > 0$, và $\mathbb{E}[T_a] = \infty$.
 2. Với $a \ge 0$ và $\lambda \ge 0$, ta có $\mathbb{E}[e^{-\lambda T_a}] = e^{-a \sqrt{2 \lambda}}$.
 3. Quá trình $(T_a)_{a \ge 0}$ có số gia độc lập, $T_b - T_a$ có phân phối của $T_{b-a}$ với $a < b$, và các quỹ đạo của nó tăng và liên tục trái. Quá trình $T_{a+} = \inf\{t : B_t > a\}$ là một bản sửa đổi của nó, và bản sửa đổi này là một [[levy-process|quá trình Lévy]].
@@ -108,7 +111,7 @@ Vậy $K_t$ có phân phối của $\big\lfloor \tfrac12 \lvert B_t \rvert \big\
 
 ## Không điểm cuối cùng
 
-::: proposition prop:ctm-arcsine-last-zero (Luật arcsin cho không điểm cuối cùng)
+::: proposition prop:ctm-arcsine-last-zero (Luật arcsin cho không điểm cuối cùng) {lean="none: chứng minh dựa vào phân phối đồng thời của cực đại và giá trị cuối, mà Lean chưa có"}
 Đặt $g = \sup\{t \le 1 : B_t = 0\}$. Với $0 \le s \le 1$,
 $$ \mathbb{P}(g \le s) = \frac2\pi \arcsin \sqrt s . $$ {#eq:ctm-arcsine}
 Phân phối có hàm phân phối này là **luật arcsin**. Mật độ của nó là $\frac{1}{\pi \sqrt{s (1 - s)}}$ trên $(0, 1)$, trung bình của nó là $\frac12$ và phương sai của nó là $\frac18$.
@@ -145,6 +148,9 @@ func LastZero(rng *rand.Rand, n int) (last int) {
     return last
 }
 ```
+:::
+
+::: lean alg:ctm-last-zero
 :::
 
 ::: check chk:ctm-reflection

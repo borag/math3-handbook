@@ -1,7 +1,7 @@
 ---
 title: "Đếm điểm"
 source: content/G7-algebraic-varieties/02-projective-varieties/08-pvar-computing.md
-source_hash: "993fcc17"
+source_hash: "ed3fdf42"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Ta đếm hai lần. Thứ nhất, có $q^{n + 1} - 1$ vectơ khác không trong
 Thứ hai, như trong @eq:pvar-cells, không gian xạ ảnh là hợp rời của các không gian afin có các số chiều $n, n - 1, \dots, 0$. Các điểm của mảnh có số chiều $m$ là $[0 : \dots : 0 : 1 : a_1 : \dots : a_m]$ với $a_i$ trong $\mathbb{F}_q$, và có $q^m$ điểm như vậy. Điều này cho tổng ở vế trái.
 :::
 
+::: lean prop:pvar-count-space
+:::
+
 Với $q = 2$ mặt phẳng có $7$ điểm. Nó cũng có $7$ đường thẳng, vì một đường thẳng được cho bởi các hệ số $[a : b : c]$ của phương trình của nó, sai khác một thừa số. Mỗi đường thẳng có $3$ điểm, và ba đường thẳng đi qua mỗi điểm (@fig:pvar-fano).
 
 ::: figure fig:pvar-fano {fig=g7-pvar-fano width=0.5}
@@ -34,7 +37,7 @@ Hình này được gọi là *mặt phẳng Fano*. Đường tròn là đườn
 
 Một đường conic trên $\mathbb{F}_q$ có bao nhiêu điểm? Đường conic $xz = y^2$ có $q + 1$ điểm, vì @prop:pvar-conic-line đúng trên mọi trường. @thm:pvar-quadrics không chuyển con số này sang các đường conic hạng $3$ khác trên $\mathbb{F}_q$, vì chứng minh của nó lấy các căn bậc hai.
 
-::: proposition prop:pvar-count-conic (Các điểm của một đường conic hạng 3)
+::: proposition prop:pvar-count-conic (Các điểm của một đường conic hạng 3) {lean="none: Mathlib has the number of solutions of quadratic equations over finite fields only through Gauss sums, not the q + 1 points of a conic in P^2"}
 Cho $q$ lẻ, và cho $Q(x, y, z)$ là một dạng bậc $2$ và hạng $3$ trên $\mathbb{F}_q$. Khi đó đường conic $Q = 0$ có đúng $q + 1$ điểm trong $\mathbb{P}^2(\mathbb{F}_q)$.
 :::
 

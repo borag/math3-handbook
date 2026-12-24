@@ -1,7 +1,7 @@
 ---
 title: "Điểm uốn và đường cong Hesse"
 source: content/G7-algebraic-varieties/06-plane-curves/06-pcrv-hessian.md
-source_hash: "0cc9b03e"
+source_hash: "55533963"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,11 +22,14 @@ $$ H(F) = \left( \frac{\partial^2 F}{\partial x_i\,\partial x_j} \right)_{1 \le 
 Cho $F$ là một đường cong bậc $d \ge 2$. Đa thức $h_F$ là $0$ hoặc là một dạng bậc $3(d - 2)$. Nếu nó khác hằng, nó xác định **đường cong Hesse** của $F$.
 :::
 
+::: lean def:pcrv-hessian
+:::
+
 Dưới một phép đổi tọa độ $A$ quy tắc dây chuyền cho $H(F \circ A) = A^{\mathsf{T}}\,(H(F) \circ A)\,A$. Vậy
 $$ h_{F \circ A} = (\det A)^2 \; h_F \circ A , $$ {#eq:pcrv-hessian-change}
 và đường cong Hesse di chuyển cùng với $F$.
 
-::: theorem thm:pcrv-hessian (Điểm uốn và Hesse)
+::: theorem thm:pcrv-hessian (Điểm uốn và Hesse) {lean="none: Mathlib has the Euler identity, but not the flexes of a plane curve as points where the tangent meets with order at least 3, so their relation to the Hessian has no statement there"}
 Cho $F$ là một đường cong bậc $d \ge 2$, và cho $2(d - 1) \ne 0$ trong $k$. Điều này đúng nếu $\operatorname{char} k = 0$ hoặc $\operatorname{char} k > d$.
 
 1. Một điểm trơn $p$ của $F$ là một điểm uốn khi và chỉ khi $h_F(p) = 0$.
@@ -47,7 +50,7 @@ $$ F(a + tv_0) = F(a) + t\,\nabla F \cdot v_0 + \tfrac{1}{2}t^2\,v_0^{\mathsf{T}
 Do đó $\gamma = 0$ nghĩa là $F$ triệt tiêu trên tiếp tuyến tại $p$ với cấp ít nhất $3$, hoặc triệt tiêu đồng nhất.
 :::
 
-::: corollary cor:pcrv-flex (Sự tồn tại của điểm uốn)
+::: corollary cor:pcrv-flex (Sự tồn tại của điểm uốn) {lean="none: Mathlib has no flexes of plane curves and no Bezout's theorem, which the existence of a flex needs"}
 Cho $F$ là một đường cong trơn bậc $d \ge 3$, và cho $2(d - 1) \ne 0$ trong $k$. Khi đó $F$ có một điểm uốn.
 :::
 

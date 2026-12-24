@@ -6,7 +6,7 @@ Suppose that we know a process at the dyadic times. If its path there is uniform
 
 Recall from N3 that a function $f$ on a set $A \subseteq \mathbb{R}$ is Hölder continuous of order $\gamma > 0$ if there is an $L$ with $\lvert f(t) - f(s) \rvert \le L \lvert t - s \rvert^\gamma$ for all $s, t \in A$. On a bounded set a larger $\gamma$ is a stronger demand. N3 takes $\gamma \le 1$. We allow $\gamma > 1$ too, but then only the constant functions on an interval have the property.
 
-::: theorem thm:bmc-kolmogorov-chentsov (Kolmogorov-Chentsov theorem)
+::: theorem thm:bmc-kolmogorov-chentsov (Kolmogorov-Chentsov theorem) {lean="none: Mathlib has the moment condition IsKolmogorovProcess but not the Kolmogorov-Chentsov theorem"}
 Let $(X_t)_{t \ge 0}$ be a real process. Suppose that there are $\alpha, \beta > 0$, and for each $T > 0$ a constant $C_T$, such that
 $$ \mathbb{E} \lvert X_t - X_s \rvert^\alpha \le C_T \lvert t - s \rvert^{1 + \beta} \qquad \text{for all } s, t \in [0, T] . $$ {#eq:bmc-moment}
 Then $X$ has a modification $\tilde X$ such that every path of $\tilde X$ is continuous, and for each $\gamma \in (0, \beta/\alpha)$ and each $T > 0$ every path is Hölder continuous of order $\gamma$ on $[0, T]$.
@@ -38,7 +38,7 @@ In the last step $2^{-m} \le 2 (t - s)$. If $t - s \ge 1$, cut $[s, t]$ at the p
 
 *Step 3: the modification.* Let $\Omega_0$ be the set of all $\omega$ such that for each whole $N \ge 1$ and each rational $\gamma \in (0, \beta/\alpha)$ the quotients $\lvert X_t - X_s \rvert / \lvert t - s \rvert^\gamma$ are bounded over the pairs $s \ne t$ in $D \cap [0, N]$. These are countably many conditions on countably many variables. So $\Omega_0$ is an event, and $\mathbb{P}(\Omega_0) = 1$ by the first two steps.
 
-For $\omega \in \Omega_0$ the path on $D \cap [0, N]$ is uniformly continuous for each $N$. So by N3, @thm:cmpl-extension it has a unique continuous extension $t \mapsto \tilde X_t(\omega)$ to $[0, \infty)$. For $\omega \notin \Omega_0$ let $\tilde X_t(\omega) = 0$ for all $t$. The bounds on the quotients pass to the limit, and a bound for one order on $[0, N]$ gives a bound for each smaller order. So every path of $\tilde X$ has the claimed properties. Let $\tau_n(t)$ be the largest point of $D_n$ in $[0, t]$. Then $\tilde X_t = \lim_n X_{\tau_n(t)} \mathbf{1}_{\Omega_0}$, a limit of random variables, so $\tilde X_t$ is a random variable.
+For $\omega \in \Omega_0$ the path on $D \cap [0, N]$ is uniformly continuous for each $N$. So by @thm:cmpl-extension it has a unique continuous extension $t \mapsto \tilde X_t(\omega)$ to $[0, \infty)$. For $\omega \notin \Omega_0$ let $\tilde X_t(\omega) = 0$ for all $t$. The bounds on the quotients pass to the limit, and a bound for one order on $[0, N]$ gives a bound for each smaller order. So every path of $\tilde X$ has the claimed properties. Let $\tau_n(t)$ be the largest point of $D_n$ in $[0, t]$. Then $\tilde X_t = \lim_n X_{\tau_n(t)} \mathbf{1}_{\Omega_0}$, a limit of random variables, so $\tilde X_t$ is a random variable.
 
 *Step 4: it is a modification.* Fix $t$. By Markov's inequality and @eq:bmc-moment, for $\varepsilon > 0$ and $T \ge t$,
 $$ \mathbb{P}\big(\lvert X_{\tau_n(t)} - X_t \rvert > \varepsilon\big) \le \varepsilon^{-\alpha} \, C_T \, 2^{-n (1 + \beta)} \to 0 . $$

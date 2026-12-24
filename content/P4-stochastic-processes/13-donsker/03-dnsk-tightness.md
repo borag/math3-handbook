@@ -10,7 +10,7 @@ The modulus of continuity of a path $x \in C[0, 1]$ is
 $$ \omega_x(\delta) = \max\{\lvert x(s) - x(t) \rvert : s, t \in [0, 1], \ \lvert s - t \rvert \le \delta\} , \qquad \delta > 0 . $$ {#eq:dnsk-modulus}
 A continuous function on $[0, 1]$ is uniformly continuous, so $\omega_x(\delta) \to 0$ as $\delta \to 0$, for each path $x$. By the triangle inequality $\lvert \omega_x(\delta) - \omega_y(\delta) \rvert \le 2 \lVert x - y \rVert_\infty$, so $x \mapsto \omega_x(\delta)$ is continuous for fixed $\delta$.
 
-By the theorem of Arzelà and Ascoli (N3, @thm:asc-arzela-ascoli) a set $F \subseteq C[0, 1]$ has a compact closure if and only if it is bounded and equicontinuous. Equicontinuous means that $\sup_{x \in F} \omega_x(\delta) \to 0$ as $\delta \to 0$: one modulus serves all paths of $F$ (@fig:dnsk-compact).
+By the theorem of Arzelà and Ascoli (@thm:asc-arzela-ascoli) a set $F \subseteq C[0, 1]$ has a compact closure if and only if it is bounded and equicontinuous. Equicontinuous means that $\sup_{x \in F} \omega_x(\delta) \to 0$ as $\delta \to 0$: one modulus serves all paths of $F$ (@fig:dnsk-compact).
 
 ::: figure fig:dnsk-compact {fig=p4-dnsk-compact width=1.0 panels=2}
 (a) Four paths from $0$ with $\omega_x(\delta) \le \sqrt\delta$ for all $\delta$. They stay in the grey region $\lvert x(t) \rvert \le \sqrt t$, and all paths from $0$ with this common modulus form a compact set. (b) The tents of @ex:dnsk-tent for $n = 2, 4, 8, 16$. They are bounded, but no modulus serves all of them.
@@ -21,7 +21,10 @@ Let $\mu_1, \mu_2, \ldots$ be laws on $C[0, 1]$. They have a uniformly small mod
 $$ \lim_{\delta \to 0} \limsup_{n \to \infty} \mu_n\{x : \omega_x(\delta) \ge \varepsilon\} = 0 . $$ {#eq:dnsk-small-modulus}
 :::
 
-::: theorem thm:dnsk-tightness (Tightness in $C[0, 1]$)
+::: lean def:dnsk-modulus-tight
+:::
+
+::: theorem thm:dnsk-tightness (Tightness in $C[0, 1]$) {lean="none: the proof joins the Arzelà-Ascoli theorem with a long estimate on the modulus of continuity, which is not in Lean yet"}
 A sequence $(\mu_n)$ of laws on $C[0, 1]$ is [[tight-family|tight]] if and only if
 
 1. for each $\eta > 0$ there is an $a$ with $\mu_n\{x : \lvert x(0) \rvert > a\} \le \eta$ for all $n$, and
@@ -56,6 +59,9 @@ Let $m$ be the double maximum, and let $s < t \le s + \delta$. If $s$ and $t$ li
 $$ \lvert x(s) - x(t) \rvert \le \lvert x(s) - x(t_{j-1}) \rvert + \lvert x(t_{j-1}) - x(t_j) \rvert + \lvert x(t_j) - x(t) \rvert \le 3m . $$
 :::
 
+::: lean lem:dnsk-blocks
+:::
+
 The last block may be shorter than $\delta$. For laws, the lemma and the union bound give
 $$ \mu\{\omega_x(\delta) \ge \varepsilon\} \le \sum_{j=1}^r \mu\Big\{ \max_{t_{j-1} \le s \le t_j} \lvert x(s) - x(t_{j-1}) \rvert \ge \tfrac\varepsilon3 \Big\} . $$ {#eq:dnsk-block-bound}
 There are about $\frac1\delta$ blocks. So condition 2 holds if the oscillation in one block of the length $\delta$ exceeds $\frac\varepsilon3$ with a probability that is small compared with $\delta$. For the rescaled walks the modulus settles as $n$ grows (@fig:dnsk-modulus).
@@ -66,12 +72,12 @@ The median of $\omega_x(\delta)$ over $400$ simulated paths from numpy seed $5$,
 
 ## From points to paths
 
-::: proposition prop:dnsk-fdd-tight (Finite-dimensional laws and tightness)
+::: proposition prop:dnsk-fdd-tight (Finite-dimensional laws and tightness) {lean="none: the proof needs Prokhorov's theorem through isCompact_closure_of_isTightMeasureSet and the fact that the finite-dimensional laws fix a law on the continuous functions on the unit interval, which is not in Lean yet"}
 Let $(\mu_n)$ be a tight sequence of laws on $C[0, 1]$. Suppose that for all $t_1, \ldots, t_m \in [0, 1]$ the images of $\mu_n$ under $x \mapsto (x(t_1), \ldots, x(t_m))$ converge weakly to a law on $\mathbb{R}^m$. Then there is a law $\mu$ on $C[0, 1]$ with these limits as finite-dimensional laws, and $\mu_n \Rightarrow \mu$.
 :::
 
 ::: proof
-By Prokhorov's theorem (P3, @thm:wconv-prokhorov) each subsequence of $(\mu_n)$ has a further subsequence that converges weakly to some law on $C[0, 1]$. The map $x \mapsto (x(t_1), \ldots, x(t_m))$ is continuous. So by the mapping theorem each such limit law has the given finite-dimensional laws. By @sec:dnsk-space they fix the law, so all these limits are one law $\mu$.
+By Prokhorov's theorem (@thm:wconv-prokhorov) each subsequence of $(\mu_n)$ has a further subsequence that converges weakly to some law on $C[0, 1]$. The map $x \mapsto (x(t_1), \ldots, x(t_m))$ is continuous. So by the mapping theorem each such limit law has the given finite-dimensional laws. By @sec:dnsk-space they fix the law, so all these limits are one law $\mu$.
 
 Suppose that $\int f \, d\mu_n \not\to \int f \, d\mu$ for some bounded continuous $f$. Then there are an $\varepsilon > 0$ and a subsequence along which the two integrals differ by at least $\varepsilon$. A further subsequence converges weakly to $\mu$, which is a contradiction.
 :::

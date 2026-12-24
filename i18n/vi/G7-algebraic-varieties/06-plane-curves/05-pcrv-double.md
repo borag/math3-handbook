@@ -1,7 +1,7 @@
 ---
 title: "Điểm kép"
 source: content/G7-algebraic-varieties/06-plane-curves/05-pcrv-double.md
-source_hash: "23034faa"
+source_hash: "8d7514c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,25 +17,28 @@ reviewed_by: ""
 Cho $f$ và $g$ là các đa thức khác không với $f(p) = 0$ và $g(q) = 0$. Dời $p$ và $q$ về gốc tọa độ. Các điểm $p$ của $f$ và $q$ của $g$ là **các kỳ dị tương đương hình thức** nếu có một phép đổi tọa độ hình thức $\varphi$ và một phần tử khả nghịch $u \in k[[x, y]]$ với $\varphi(f) = ug$.
 :::
 
+::: lean def:pcrv-equivalent
+:::
+
 Đây là một quan hệ tương đương, vì các phép đổi tọa độ hình thức có thể được hợp thành và lấy nghịch đảo. Theo @prop:pcrv-invariant các điểm tương đương hình thức có cùng bội, và các phần thấp nhất sai khác một phép đổi tuyến tính và một nhân tử hằng. Vậy chúng có số tiếp tuyến bằng nhau.
 
 ## Bổ sung thành bình phương
 
 Cho $\operatorname{char} k \ne 2$, và cho $f$ có bội $2$ tại gốc tọa độ. Trong $y^2 + by + c$ phép thế $y = u - b/2$ làm mất số hạng tuyến tính, và $-b/2$ là không điểm của đạo hàm. Ta làm điều tương tự với các hệ số trong $k[[x]]$.
 
-::: lemma lem:pcrv-square (Bổ sung thành bình phương)
+::: lemma lem:pcrv-square (Bổ sung thành bình phương) {lean="none: the solution a of f_y(x, a(x)) = 0 needs the implicit function theorem for formal power series, which Mathlib does not have"}
 Cho $\operatorname{char} k \ne 2$, và cho $f \in k[x, y]$ có bội $2$ tại gốc tọa độ, với một số hạng $cy^2$, $c \ne 0$. Có đúng một $a \in k[[x]]$ với $a(0) = 0$ và $f_y(x, a(x)) = 0$, trong đó $f_y = \partial f/\partial y$. Với $a$ này,
 $$ f(x, a(x) + u) = g(x) + e(x, u)\,u^2 , \qquad g(x) = f(x, a(x)) , $$ {#eq:pcrv-square}
 trong đó $g \in k[[x]]$ là $0$ hoặc có cấp ít nhất $2$, và $e$ là một phần tử khả nghịch của $k[[x, u]]$.
 :::
 
 ::: proof
-Vành $A = k[[x]]$ là một vành địa phương đầy đủ với iđêan tối đại $(x)$ (@prop:acmp-power-series và @prop:acmp-local). Xem $f_y$ như một đa thức theo $y$ trên $A$. Vì $f$ có bội $2$, đạo hàm $f_y$ của nó không có số hạng hằng, vậy $f_y(x, 0) \in (x)$. Đạo hàm của $f_y$ theo $y$ có tại gốc tọa độ giá trị $2c \ne 0$. Vậy @prop:acmp-hensel cho đúng một $a \in A$ với $f_y(x, a) = 0$ và $a \in (x)$.
+Vành $A = k[[x]]$ là một vành địa phương đầy đủ với iđêan tối đại $(x)$ (@prop:acmp-power-series và @prop:acmp-local). Xem $f_y$ như một đa thức theo $y$ trên $A$. Vì $f$ có bội $2$, đạo hàm $f_y$ của nó không có hạng tử tự do, vậy $f_y(x, 0) \in (x)$. Đạo hàm của $f_y$ theo $y$ có tại gốc tọa độ giá trị $2c \ne 0$. Vậy @prop:acmp-hensel cho đúng một $a \in A$ với $f_y(x, a) = 0$ và $a \in (x)$.
 
-Khai triển đa thức $f(x, a + u) \in A[u]$ theo các lũy thừa của $u$. Số hạng hằng là $g = f(x, a)$ và hệ số của $u$ là $f_y(x, a) = 0$. Vậy @eq:pcrv-square đúng với $e \in A[u]$. Mọi số hạng của $f$ có bậc ít nhất $2$, và $a \in (x)$, vậy $g \in (x^2)$. Modulo $x$ ta có $a = 0$, vậy $f(0, u) = g(0) + e(0, u)u^2$, và hệ số của $u^2$ cho $e(0, 0) = c$. Vậy $e$ khả nghịch.
+Khai triển đa thức $f(x, a + u) \in A[u]$ theo các lũy thừa của $u$. Hạng tử tự do là $g = f(x, a)$ và hệ số của $u$ là $f_y(x, a) = 0$. Vậy @eq:pcrv-square đúng với $e \in A[u]$. Mọi số hạng của $f$ có bậc ít nhất $2$, và $a \in (x)$, vậy $g \in (x^2)$. Modulo $x$ ta có $a = 0$, vậy $f(0, u) = g(0) + e(0, u)u^2$, và hệ số của $u^2$ cho $e(0, 0) = c$. Vậy $e$ khả nghịch.
 :::
 
-::: theorem thm:pcrv-double-points (Điểm kép)
+::: theorem thm:pcrv-double-points (Điểm kép) {lean="none: Mathlib has no formal implicit function theorem and no Weierstrass preparation in two variables, which the normal forms of double points need"}
 Cho $\operatorname{char} k \ne 2$, cho $f \in k[x, y]$ khác không, và cho $p$ là một điểm với $m_p(f) = 2$.
 
 1. Nếu không nhân tử bội nào của $f$ triệt tiêu tại $p$ thì có đúng một $n \ge 1$ sao cho $p$ tương đương hình thức với gốc tọa độ trên $y^2 = x^{n + 1}$.
@@ -44,6 +47,9 @@ Cho $\operatorname{char} k \ne 2$, cho $f \in k[x, y]$ khác không, và cho $p$
 
 ::: definition def:pcrv-type (Các kiểu $A_n$)
 Trong trường hợp thứ nhất của định lý $p$ là một **điểm kép kiểu $A_n$**, hay một điểm $A_n$ của $f$. Một điểm kiểu $A_2$ được gọi là một *điểm lùi*, và một điểm kiểu $A_3$ là một *điểm tự tiếp xúc*.
+:::
+
+::: lean def:pcrv-type
 :::
 
 @fig:pcrv-double cho thấy bốn kiểu đầu tiên.

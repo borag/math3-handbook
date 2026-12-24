@@ -1,7 +1,7 @@
 ---
 title: Sự xảy ra rời nhau
 source: content/D4-probabilistic-method/08-correlation-inequalities/06-corr-bk.md
-source_hash: "aa9efc20"
+source_hash: "907dd23f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Hai biến cố tăng cùng xảy ra với khả năng ít nhất bằng tích c
 
 ::: definition def:corr-disjoint-occurrence (Sự xảy ra rời nhau)
 Cho $n \ge 0$, và cho $\mathcal{A}, \mathcal{B}$ là các họ tập con của $[n]$. Một tập $S \subseteq [n]$ thuộc $\mathcal{A} \square \mathcal{B}$ khi có các tập rời nhau $K, L \subseteq [n]$ sao cho mọi $T$ với $T \cap K = S \cap K$ đều thuộc $\mathcal{A}$, và mọi $T$ với $T \cap L = S \cap L$ đều thuộc $\mathcal{B}$. Họ $\mathcal{A} \square \mathcal{B}$ là *sự xảy ra rời nhau* của $\mathcal{A}$ và $\mathcal{B}$.
+:::
+
+::: lean def:corr-disjoint-occurrence
 :::
 
 Các điểm của $K$ chứng nhận rằng $S$ thuộc $\mathcal{A}$, bất kể các điểm khác ra sao, và các điểm của $L$ chứng nhận $\mathcal{B}$. Ta luôn có $\mathcal{A} \square \mathcal{B} \subseteq \mathcal{A} \cap \mathcal{B}$; chỉ cần lấy $T = S$. Nếu $\mathcal{A} = \mathcal{P}([n])$ thì $K = \emptyset$ thỏa mãn, và $\mathcal{A} \square \mathcal{B} = \mathcal{B}$.
@@ -37,7 +40,7 @@ Hai tác giả đã hỏi liệu @eq:corr-bk có đúng với mọi họ, không
 
 P3 mở mỗi cạnh của một lưới $L \times L$ điểm với xác suất $p$ và hỏi xem có một đường mở nào băng qua từ cạnh trái sang cạnh phải hay không (@ex:indep-percolation). Với hạt giống $8$ và $400$ mẫu, nó tìm được tỉ lệ băng qua $0.527$ với $p = 1/2$ và $L = 10$.
 
-Gọi $H$ là biến cố có một đường mở băng qua. Biến cố này tăng theo tập các cạnh mở, và $H \square H$ là biến cố có hai đường băng qua không có cạnh chung. Theo @thm:corr-bk, xác suất có hai đường mở băng qua không chung cạnh nhiều nhất là $\mathbb{P}(H)^2$. Để vẽ @fig:corr-bk, một chương trình tìm số lớn nhất các đường mở băng qua đôi một không chung cạnh như một luồng cực đại, bằng các đường tăng luồng với khả năng thông qua $1$ trên mỗi cạnh mở.
+Gọi $H$ là biến cố có một đường mở băng qua. Biến cố này tăng theo tập các cạnh mở, và $H \square H$ là biến cố có hai đường băng qua không có cạnh chung. Theo @thm:corr-bk, xác suất có hai đường mở băng qua không chung cạnh nhiều nhất là $\mathbb{P}(H)^2$. Để vẽ @fig:corr-bk, một chương trình tìm số lớn nhất các đường mở băng qua đôi một không chung cạnh như một luồng cực đại, bằng các đường tăng với khả năng thông qua $1$ trên mỗi cạnh mở.
 
 ::: figure fig:corr-bk {fig=d4-corr-bk width=1}
 Một mẫu của mô hình thấm cạnh trên lưới $10 \times 10$ điểm với $p = 1/2$ (hạt giống 13); các cạnh mở có màu xám. Hai đường mở băng qua từ cạnh trái sang cạnh phải, vẽ bằng hai màu, không có cạnh chung. Trong $1000$ mẫu (hạt giống 5), có $541$ mẫu có một đường mở băng qua và $111$ mẫu có hai đường như vậy không chung cạnh, và $0.111 \le 0.541^2 \approx 0.293$, đúng như @thm:corr-bk khẳng định.

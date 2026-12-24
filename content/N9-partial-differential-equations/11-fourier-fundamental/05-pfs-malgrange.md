@@ -16,9 +16,12 @@ Let $\lambda_0, \dots, \lambda_m$ be different real numbers and $a_j = \prod_{l 
 Let $Q$ be a polynomial of degree at most $m$. Then $Q(\lambda) = \sum_j Q(\lambda_j) \prod_{l \ne j} \frac{\lambda - \lambda_l}{\lambda_j - \lambda_l}$, because both sides have degree at most $m$ and agree at $m + 1$ points. The coefficient of $\lambda^m$ on the right is $\sum_j a_j Q(\lambda_j)$. Take $Q(\lambda) = \lambda^q$.
 :::
 
+::: lean lem:pfs-weights
+:::
+
 ## The theorem
 
-::: theorem thm:pfs-malgrange (Malgrange-Ehrenpreis theorem)
+::: theorem thm:pfs-malgrange (Malgrange-Ehrenpreis theorem) {lean="none: Mathlib has no Malgrange-Ehrenpreis theorem and no operator P(D) on distributions"}
 Let $P$ be a polynomial in $n$ variables with complex coefficients, not the zero polynomial. Then $P(\partial)$ has a fundamental solution $E \in \mathcal{D}'(\mathbb{R}^n)$.
 
 Let $m$ be the degree of $P$ and $P_m = \sum_{|\alpha| = m} a_\alpha z^\alpha$. Choose $\eta \in \mathbb{R}^n$ with $P_m(\eta) \ne 0$, different real numbers $\lambda_0, \dots, \lambda_m$, and the weights $a_j$ of @lem:pfs-weights. Then

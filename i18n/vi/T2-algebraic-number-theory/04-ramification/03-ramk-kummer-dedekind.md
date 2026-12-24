@@ -1,7 +1,7 @@
 ---
 title: "Phân tích một đa thức thay cho iđêan"
 source: content/T2-algebraic-number-theory/04-ramification/03-ramk-kummer-dedekind.md
-source_hash: "87eaf1ee"
+source_hash: "2f3e787f"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,9 +15,12 @@ Cho $R$ là một thứ tự trong trường số $K$. Ta gọi **dẫn tử c�
 $$ \mathfrak{f} = \{x \in \mathcal{O}_K : x\mathcal{O}_K \subseteq R\} . $$ {#eq:ramk-conductor}
 :::
 
+::: lean def:ramk-conductor
+:::
+
 Dẫn tử là một iđêan của $\mathcal{O}_K$ và nó nằm trong $R$, vì $1 \in \mathcal{O}_K$. Mọi iđêan của $\mathcal{O}_K$ nằm trong $R$ đều nằm trong $\mathfrak{f}$. Vậy $\mathfrak{f}$ là iđêan lớn nhất như thế. Nó chứa chỉ số $[\mathcal{O}_K : R]$, nên nó khác $0$. Với $R = \mathbb{Z} + m\mathcal{O}_K$ trong một trường bậc hai, dẫn tử là $m\mathcal{O}_K$. Dẫn tử gom lại các nguyên tố mà tại đó $R$ và $\mathcal{O}_K$ khác nhau, như bổ đề tiếp theo nói.
 
-::: lemma lem:ramk-conductor (Bên ngoài dẫn tử)
+::: lemma lem:ramk-conductor (Bên ngoài dẫn tử) {lean="none: sự tương đương cho các nguyên tố nằm ngoài dẫn tử cần một lập luận địa phương hóa mà Mathlib không có"}
 Cho $R$ là một thứ tự trong $K$ với chỉ số $m = [\mathcal{O}_K : R]$, và cho $p$ là một số nguyên tố. Các điều sau tương đương:
 
 1. $p$ không chia hết $m$;
@@ -41,8 +44,11 @@ $$ \bar f(x) = \bar h_1(x)^{e_1} \cdots \bar h_r(x)^{e_r} , \qquad \bar h_i(x) \
 ::: theorem thm:ramk-kummer-dedekind (Kummer và Dedekind)
 Giả sử $p$ không chia hết chỉ số $[\mathcal{O}_K : \mathbb{Z}[a]]$. Khi đó các iđêan
 $$ \mathfrak{p}_i = (p, h_i(a)) , \qquad i = 1, \dots, r , $$ {#eq:ramk-kd-primes}
-là các nguyên tố của $K$ trên $p$, và chúng khác nhau. Chỉ số rẽ nhánh của $\mathfrak{p}_i$ là $e_i$, và bậc thặng dư của nó là bậc của $h_i(x)$. Vậy
+là các nguyên tố của $K$ trên $p$, và chúng khác nhau. Chỉ số phân nhánh của $\mathfrak{p}_i$ là $e_i$, và bậc thặng dư của nó là bậc của $h_i(x)$. Vậy
 $$ p\mathcal{O}_K = \mathfrak{p}_1^{e_1} \cdots \mathfrak{p}_r^{e_r} , \qquad \operatorname{N}\mathfrak{p}_i = p^{\deg h_i} . $$ {#eq:ramk-kd}
+:::
+
+::: lean thm:ramk-kummer-dedekind
 :::
 
 Đây là **định lý Kummer-Dedekind**. Chứng minh đọc các nguyên tố từ một đẳng cấu và đọc các số mũ từ một phép đếm.
@@ -60,18 +66,18 @@ Tại $x = a$ vế trái là $0$. Vậy tích của các số $h_i(a)^{e_i}$ thu
 :::
 
 ::: pitfall pit:ramk-index
-Giả thiết về chỉ số là cần thiết. Modulo $2$ ta có $x^2 - 5 \equiv (x + 1)^2$, nhưng $2$ không rẽ nhánh trong $K = \mathbb{Q}(\sqrt5)$. Chỉ số của $\sqrt5$ là $2$. Số $\omega = (1 + \sqrt5)/2$ có chỉ số $1$, và đa thức $x^2 - x - 1$ của nó bất khả quy modulo $2$. Vậy $2$ quán tính.
+Giả thiết về chỉ số là cần thiết. Modulo $2$ ta có $x^2 - 5 \equiv (x + 1)^2$, nhưng $2$ không phân nhánh trong $K = \mathbb{Q}(\sqrt5)$. Chỉ số của $\sqrt5$ là $2$. Số $\omega = (1 + \sqrt5)/2$ có chỉ số $1$, và đa thức $x^2 - x - 1$ của nó bất khả quy modulo $2$. Vậy $2$ trơ.
 :::
 
 Với các trường $K \subseteq L = K(a)$, cùng chứng minh đó vẫn đúng khi $\mathcal{O}_K$ thay cho $\mathbb{Z}$ và một nguyên tố $\mathfrak{p}$ thay cho $p$, nếu không nguyên tố nào trên $\mathfrak{p}$ chia hết dẫn tử của $\mathcal{O}_K[a]$ trong $\mathcal{O}_L$. Ta không cần tới dạng này.
 
 ## Các trường bậc hai
 
-::: proposition prop:ramk-quadratic (Các nguyên tố trong một trường bậc hai)
-Cho $d \neq 0, 1$ không có nhân tử bình phương, $K = \mathbb{Q}(\sqrt d)$ và $p$ là một số nguyên tố. Khi đó $p$ rẽ nhánh trong $K$ khi và chỉ khi $p$ chia hết $d_K$. Nếu $p$ không chia hết $d_K$ thì:
+::: proposition prop:ramk-quadratic (Các nguyên tố trong một trường bậc hai) {lean="none: Mathlib không có phép tính biệt thức của một trường bậc hai và không có luật phân rã trong một trường như vậy"}
+Cho $d \neq 0, 1$ không có ước chính phương, $K = \mathbb{Q}(\sqrt d)$ và $p$ là một số nguyên tố. Khi đó $p$ phân nhánh trong $K$ khi và chỉ khi $p$ chia hết $d_K$. Nếu $p$ không chia hết $d_K$ thì:
 
-1. một $p$ lẻ phân rã hoàn toàn khi $d$ là một bình phương modulo $p$, và nó quán tính khi $d$ không là một bình phương modulo $p$;
-2. $p = 2$ phân rã hoàn toàn khi $d \equiv 1 \pmod 8$, và nó quán tính khi $d \equiv 5 \pmod 8$.
+1. một $p$ lẻ phân rã hoàn toàn khi $d$ là một bình phương modulo $p$, và nó trơ khi $d$ không là một bình phương modulo $p$;
+2. $p = 2$ phân rã hoàn toàn khi $d \equiv 1 \pmod 8$, và nó trơ khi $d \equiv 5 \pmod 8$.
 :::
 
 ::: proof
@@ -84,9 +90,9 @@ Chỉ số của $\sqrt d$ là $1$ hoặc $2$ (@ex:nfld-quadratic). Với $p$ l�
 Cho $\theta = \sqrt[3]{2}$ và $K = \mathbb{Q}(\theta)$, nên $\mathcal{O}_K = \mathbb{Z}[\theta]$ (@ex:nrmd-cube-root-10). Định lý áp dụng được cho mọi $p$.
 
 - Modulo $5$, $x^3 - 2 \equiv (x + 2)(x^2 + 3x + 4)$, và nhân tử thứ hai không có nghiệm. Vậy $(5) = \mathfrak{p}\mathfrak{q}$ với $\mathfrak{p} = (5, \theta + 2)$ có chuẩn $5$ và $\mathfrak{q} = (5, \theta^2 + 3\theta + 4)$ có chuẩn $25$.
-- Modulo $7$, các lập phương là $0, 1, 6$. Vậy $x^3 - 2$ không có nghiệm, và một đa thức bậc ba không có nghiệm thì bất khả quy. Do đó $7$ quán tính, và $(7)$ có chuẩn $343$.
+- Modulo $7$, các lập phương là $0, 1, 6$. Vậy $x^3 - 2$ không có nghiệm, và một đa thức bậc ba không có nghiệm thì bất khả quy. Do đó $7$ trơ, và $(7)$ có chuẩn $343$.
 - Modulo $31$, số $2$ là một lập phương, vì $4^3 = 64 \equiv 2$. Các nghiệm là $4$, $7$ và $20$, nên $31$ phân rã hoàn toàn.
-- Modulo $2$ đa thức là $x^3$, và modulo $3$ nó là $(x + 1)^3$. Vậy $2$ và $3$ rẽ nhánh hoàn toàn: $(2) = (\theta)^3$ và $(3) = (3, \theta + 1)^3$. Số $\theta + 1$ có chuẩn $3$, nên $(3) = (\theta + 1)^3$.
+- Modulo $2$ đa thức là $x^3$, và modulo $3$ nó là $(x + 1)^3$. Vậy $2$ và $3$ phân nhánh hoàn toàn: $(2) = (\theta)^3$ và $(3) = (3, \theta + 1)^3$. Số $\theta + 1$ có chuẩn $3$, nên $(3) = (\theta + 1)^3$.
 
 @fig:ramk-factors cho thấy ba số nguyên tố đầu tiên. Iđêan $\mathfrak{p}$ có một phần tử sinh, vì $\operatorname{N}(1 + \theta^2) = 1 + 4 = 5$ và chỉ có một iđêan có chuẩn $5$.
 :::
@@ -98,8 +104,8 @@ Bên trái: các nhân tử của $x^3 - 2$ modulo $5$, $7$ và $31$. Bên phả
 ::: example ex:ramk-zeta5 (Các căn bậc năm của đơn vị)
 Cho $\zeta = \zeta_5$ và $K = \mathbb{Q}(\zeta)$, với $\mathcal{O}_K = \mathbb{Z}[\zeta]$ (@ex:nrmd-cyclotomic). Ta phân tích $\Phi_5(x) = x^4 + x^3 + x^2 + x + 1$.
 
-- Modulo $2$, $3$ và $7$ nó bất khả quy, nên các số nguyên tố này quán tính, với $f = 4$.
-- Modulo $5$ nó là $(x - 1)^4$, vì $x^5 - 1 \equiv (x - 1)^5$. Vậy $5$ rẽ nhánh hoàn toàn, $(5) = (5, \zeta - 1)^4$.
+- Modulo $2$, $3$ và $7$ nó bất khả quy, nên các số nguyên tố này trơ, với $f = 4$.
+- Modulo $5$ nó là $(x - 1)^4$, vì $x^5 - 1 \equiv (x - 1)^5$. Vậy $5$ phân nhánh hoàn toàn, $(5) = (5, \zeta - 1)^4$.
 - Modulo $11$ các nghiệm của nó là $3$, $4$, $5$ và $9$, các phần tử cấp $5$ trong $\mathbb{F}_{11}^\times$. Vậy $11$ phân rã hoàn toàn.
 - Modulo $19$ nó là $(x^2 + 5x + 1)(x^2 + 15x + 1)$, nên có hai nguyên tố với $f = 2$.
 
@@ -110,7 +116,7 @@ Cấp của $p$ modulo $5$ là $4$ với $p = 2, 3, 7$, là $1$ với $p = 11$, 
 
 Chương trình cần một phép thử trước khi nó có thể tin vào các nhân tử, và mục tiếp theo chứng minh phép thử đó (@thm:ramk-criterion). Nó dùng đa thức $u(x)$ của @eq:ramk-remainder.
 
-::: algorithm alg:ramk-factor (Các nguyên tố trên một số nguyên tố)
+::: algorithm alg:ramk-factor (Các nguyên tố trên một số nguyên tố) {lean="none: Mathlib không có phép phân tích đa thức chạy được trên các số nguyên modulo p"}
 Đầu vào: đa thức tối tiểu $f(x)$ của một số nguyên $a$ với $K = \mathbb{Q}(a)$, và một số nguyên tố $p$. Đầu ra: các cặp $h_i(x), e_i$ của @thm:ramk-kummer-dedekind, hoặc câu trả lời rằng $p$ chia hết chỉ số của $a$.
 
 ```go file=examples/T2/splitting/splitting.go region=factor
@@ -142,7 +148,7 @@ func Over(f Poly, p int64) (list []Factor, ok bool) {
 Hàm `Factorize` lần lượt chia cho các đa thức monic bậc $1, 2, \dots$, và như vậy là đủ nhanh với $p$ nhỏ và bậc nhỏ. Với $p$ lớn, người ta dùng các lũy thừa của $x$ modulo $f(x)$, như trong A5, @alg:cgal-patterns.
 
 ::: check chk:ramk-kummer-dedekind
-1. Trong các số nguyên tố $2, 3, 5, 7, 11$, những số nào phân rã hoàn toàn trong $\mathbb{Q}(\sqrt{-7})$, những số nào quán tính và những số nào rẽ nhánh?
+1. Trong các số nguyên tố $2, 3, 5, 7, 11$, những số nào phân rã hoàn toàn trong $\mathbb{Q}(\sqrt{-7})$, những số nào trơ và những số nào phân nhánh?
 2. Chứng tỏ rằng $x^3 - 2 \equiv (x + 4)(x^2 + 7x + 5) \pmod{11}$, và cho biết các nguyên tố của $\mathbb{Q}(\sqrt[3]{2})$ trên $11$ cùng với chuẩn của chúng.
 3. Dẫn tử của $\mathbb{Z}[2i]$ trong $\mathbb{Z}[i]$ là gì?
 :::

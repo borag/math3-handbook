@@ -1,7 +1,7 @@
 ---
 title: "Đa tạp đại số Grassmann"
 source: content/G7-algebraic-varieties/10-grassmannians/02-grsm-variety.md
-source_hash: "041a64fa"
+source_hash: "c86bbb2c"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,8 +36,14 @@ Chọn một cơ sở $v_1, \dots, v_n$ của $V$ có $m$ vectơ đầu là mộ
 Vậy $\omega$ khả phân khi và chỉ khi $\dim \ker \mu_\omega \ge r$, tức là khi và chỉ khi hạng của $\mu_\omega$ nhiều nhất là $n - r$. Các phần tử của ma trận của $\mu_\omega$ là $0$ hoặc là các tọa độ của $\omega$, sai khác dấu. Điều kiện về hạng nói rằng mọi định thức con cỡ $n - r + 1$ của ma trận này bằng $0$. Các định thức con này là các dạng theo các tọa độ của $\omega$, nên ảnh là một đa tạp xạ ảnh.
 :::
 
+::: lean thm:grsm-embedding
+:::
+
 ::: definition def:grsm-variety (Đa tạp đại số Grassmann)
 Cho $0 < r < n$. Ảnh của ánh xạ @eq:grsm-embedding là **đa tạp đại số Grassmann** $\mathrm{Gr}(r, n)$, một đa tạp xạ ảnh trong $\mathbb{P}^N$. Bản thân ánh xạ là **phép nhúng Plücker**.
+:::
+
+::: lean def:grsm-variety
 :::
 
 Từ bây giờ ta không phân biệt một không gian con $W$ và điểm $[p_I(W)]$ của nó. Một cơ sở khác của $k^n$ làm các tọa độ $p_I$ thay đổi theo một ánh xạ tuyến tính khả nghịch của $\Lambda^r k^n$. Vậy nó chỉ làm đa tạp thay đổi theo một ánh xạ xạ ảnh của $\mathbb{P}^N$, và mọi ma trận $g \in \mathrm{GL}_n(k)$ cho một tự đẳng cấu $W \mapsto g(W)$ của đa tạp $\mathrm{Gr}(r, n)$. Ta thường dùng điều này để đưa một không gian con về một vị trí tốt.
@@ -56,7 +62,7 @@ Vậy $a, b, c, d$ là các tọa độ trên tập $p_{01} \ne 0$, và mọi đ
 Các bản đồ $p_{01} \ne 0$ và $p_{13} \ne 0$ của $\mathrm{Gr}(2, 4)$. Các cột tô màu chứa ma trận đơn vị, và bốn phần tử còn lại là tự do. Một đường thẳng có cả hai định thức con $p_{01}$ và $p_{13}$ khác $0$ thì có một ma trận thuộc mỗi dạng.
 :::
 
-::: proposition prop:grsm-charts (Các bản đồ của đa tạp Grassmann)
+::: proposition prop:grsm-charts (Các bản đồ của đa tạp Grassmann) {lean="none: Mathlib has no Grassmannian as a projective variety with its charts, so the isomorphism of G_I with affine space has no statement there"}
 Cho $0 < r < n$. Với một tập $I \subset \{ 0, \dots, n - 1 \}$ có $r$ phần tử, gọi $G_I$ là tập mọi $W \in \mathrm{Gr}(r, n)$ với $p_I(W) \ne 0$.
 
 1. Các tập $G_I$ là mở và phủ $\mathrm{Gr}(r, n)$, và mỗi $G_I$ đẳng cấu với $\mathbb{A}^{r(n - r)}$.

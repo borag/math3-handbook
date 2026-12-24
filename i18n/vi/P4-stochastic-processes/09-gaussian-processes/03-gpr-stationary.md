@@ -1,7 +1,7 @@
 ---
 title: Quá trình dừng
 source: content/P4-stochastic-processes/09-gaussian-processes/03-gpr-stationary.md
-source_hash: "fb58d67a"
+source_hash: "8b1d833d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Trong mục này, tập $T$ là $\mathbb{R}$, $[0, \infty)$ hoặc $\mathbb{Z}$.
 Một quá trình $(X_t)_{t \in T}$ là một **quá trình dừng** nếu với mọi $n$, mọi $t_1, \ldots, t_n \in T$ và mọi $h$ sao cho $t_i + h \in T$ với mỗi $i$, hai vectơ $(X_{t_1 + h}, \ldots, X_{t_n + h})$ và $(X_{t_1}, \ldots, X_{t_n})$ có cùng phân phối. Quá trình như vậy cũng được gọi là dừng ngặt.
 :::
 
+::: lean def:gpr-stationary
+:::
+
 ::: definition def:gpr-weakly-stationary (Quá trình dừng yếu)
 Một quá trình thực $(X_t)_{t \in T}$ là một **quá trình dừng yếu** nếu $\mathbb{E}[X_t^2] < \infty$ với mọi $t$, kỳ vọng $\mathbb{E}[X_t]$ không phụ thuộc vào $t$, và $\operatorname{Cov}(X_s, X_t) = r(t - s)$ với một hàm $r$ của hiệu.
+:::
+
+::: lean def:gpr-weakly-stationary
 :::
 
 Hàm $r$ cũng được gọi là hiệp phương sai của $X$. Nó là hàm chẵn, $r(0)$ là phương sai của mỗi $X_t$, và $|r(h)| \le r(0)$ theo bất đẳng thức Cauchy-Schwarz.
@@ -28,13 +34,16 @@ Hàm $r$ cũng được gọi là hiệp phương sai của $X$. Nó là hàm ch
 2. Các vectơ $(X_{t_i + h})_i$ và $(X_{t_i})_i$ là vectơ Gauss. Chúng có cùng vectơ kỳ vọng, và cùng ma trận hiệp phương sai với các phần tử $r(t_j - t_i)$. Vậy chúng có cùng phân phối (@def:lind-gaussian-vector).
 :::
 
+::: lean prop:gpr-stationary
+:::
+
 Phần 2 cần giả thiết Gauss. Cho các biến $X_t$, $t \in \mathbb{Z}$, độc lập, với phân phối $\mathcal{N}(0, 1)$ khi $t$ chẵn, và nhận các giá trị $\pm 1$ với xác suất $\frac12$ mỗi giá trị khi $t$ lẻ. Kỳ vọng bằng $0$ và $r(h) = \mathbf{1}\{h = 0\}$, nhưng $X_0$ và $X_1$ có phân phối khác nhau.
 
 ## Độ đo phổ
 
 Các hàm liên tục $r$ có thể có trên $\mathbb{R}$ được suy ra từ định lý Bochner của P3. Một độ đo $\mu$ trên $\mathbb{R}$ được gọi là đối xứng khi $\mu(-A) = \mu(A)$ với mọi tập Borel $A$.
 
-::: theorem thm:gpr-spectral (Biểu diễn phổ của một hiệp phương sai dừng)
+::: theorem thm:gpr-spectral (Biểu diễn phổ của một hiệp phương sai dừng) {lean="none: định lý Bochner không có trong Mathlib"}
 Cho $r \colon \mathbb{R} \to \mathbb{R}$ liên tục. Khi đó $r$ là hiệp phương sai của một quá trình dừng yếu trên $\mathbb{R}$ khi và chỉ khi có một độ đo Borel đối xứng hữu hạn $\mu$ trên $\mathbb{R}$ với
 $$ r(t) = \int_{\mathbb{R}} \cos(tx) \, \mu(dx) \qquad (t \in \mathbb{R}) . $$ {#eq:gpr-spectral}
 Độ đo $\mu$ là duy nhất, và $\mu(\mathbb{R}) = r(0)$. Nếu thêm vào đó $\int_{\mathbb{R}} |r(t)| \, dt < \infty$, thì $\mu$ có mật độ liên tục bị chặn
@@ -55,6 +64,9 @@ Về tính duy nhất, mỗi $\mu$ thỏa mãn @eq:gpr-spectral có tổng khố
 
 ::: definition def:gpr-spectral-measure (Độ đo phổ)
 Cho $X$ là một quá trình dừng yếu trên $\mathbb{R}$ với hiệp phương sai liên tục $r$. **Độ đo phổ của quá trình dừng** $X$ thuộc loại này là độ đo $\mu$ của @thm:gpr-spectral. Nếu độ đo này có mật độ $f$ thì $f$ là mật độ phổ của $X$.
+:::
+
+::: lean def:gpr-spectral-measure
 :::
 
 ::: example ex:gpr-spectral-pairs (Ba độ đo phổ)

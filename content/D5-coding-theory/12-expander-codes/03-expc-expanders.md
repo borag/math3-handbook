@@ -9,12 +9,18 @@ Let $c \ge 1$, $0 < \gamma \le 1$ and $0 < \alpha < 1$. A bipartite graph with $
 $$ |N(S)| > \alpha c |S| \quad \text{for every nonempty set } S \text{ of at most } \gamma n \text{ positions.} $$ {#eq:expc-expansion}
 :::
 
+::: lean def:expc-expander
+:::
+
 For a single position this holds, since $|N(S)| = c$. For $\gamma n < 1$ the condition is empty. It cannot hold for large sets, because $|N(S)| \le m$. If $\alpha$ is near 1, almost no two edges from a small set meet.
 
 ## Unique neighbours
 
 ::: definition def:expc-unique-neighbour (Unique neighbour)
 Let $S$ be a set of positions. A **unique neighbour** of $S$ is a check that is joined to exactly one position of $S$.
+:::
+
+::: lean def:expc-unique-neighbour
 :::
 
 ::: theorem thm:expc-unique (Expansion gives unique neighbours)
@@ -25,6 +31,9 @@ Let $G$ be a $(c, \gamma, \alpha)$ bipartite expander with $\alpha \ge 1/2$. The
 Let $u$ be the number of unique neighbours of $S$ (@fig:expc-expansion shows a set with $u = 6$). The other $|N(S)| - u$ checks of $N(S)$ have at least two edges to $S$. There are $c|S|$ edges at $S$, so
 $$ c|S| \ge u + 2(|N(S)| - u) = 2|N(S)| - u . $$
 So $u \ge 2|N(S)| - c|S| > (2\alpha - 1)c|S|$ by @eq:expc-expansion. For $\alpha \ge 1/2$ this is at least 0, so $u > 0$.
+:::
+
+::: lean thm:expc-unique
 :::
 
 ::: figure fig:expc-expansion {fig=d5-expc-expansion width=0.72}
@@ -91,7 +100,7 @@ Upper bounds for the least ratio $|N(S)|/(c|S|)$ among the sets of one size, in 
 
 Small sets can have bad luck, as the pair in $G_{1000}$ shows. For large $n$ and $c \ge 5$ this happens with small probability, even for $\alpha = 3/4$.
 
-::: theorem thm:expc-random (Random graphs are expanders)
+::: theorem thm:expc-random (Random graphs are expanders) {lean="none: a union bound over all sets of positions in a random bipartite graph with limits; the proof is long"}
 Let $c \ge 2$, $\beta > 0$ and $0 < \alpha < 1 - 1/c$. There is a $\gamma \in (0, 1]$ with the following property. Let $m = \lceil \beta n \rceil$, and join each of $n$ positions to $c$ different checks among $m$, uniformly and independently. For $n \to \infty$ the probability that this graph is a $(c, \gamma, \alpha)$ bipartite expander tends to 1.
 :::
 
@@ -112,7 +121,7 @@ The condition $\alpha < 1 - 1/c$ is needed, at least for regular graphs (@exr:ex
 
 The theorem does not give one particular graph, and no fast test of the property @eq:expc-expansion is part of it. Explicit graphs are known. The next statement is a theorem of M. Capalbo, O. Reingold, S. Vadhan and A. Wigderson, which we do not prove.
 
-::: proposition prop:expc-capalbo (Explicit expanders, stated)
+::: proposition prop:expc-capalbo (Explicit expanders, stated) {lean="none: the construction of Capalbo, Reingold, Vadhan and Wigderson is not in Mathlib; the book gives no proof"}
 Let $0 < \varepsilon < 1$ and $0 < \beta \le 1$. There are $c$ and $\gamma > 0$, and an algorithm that builds, for infinitely many $n$, a $(c, \gamma, 1 - \varepsilon)$ bipartite expander with $n$ positions and at most $\beta n$ checks. Its running time is polynomial in $n$.
 :::
 

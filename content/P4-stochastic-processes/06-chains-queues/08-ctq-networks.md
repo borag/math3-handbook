@@ -12,6 +12,9 @@ $$ \hat q(x, y) = \frac{\pi(y) \, q(y, x)}{\pi(x)} \quad (x, y \in S) . $$
 Let $X_0 \sim \pi$ and $T > 0$. The **time reversal of the chain** on $[0, T]$ is the process $\hat X_t = \lim_{s \uparrow T - t} X_s$ for $0 \le t < T$, with $\hat X_T = X_0$.
 :::
 
+::: lean def:ctq-reversal
+:::
+
 The left limits make the path of $\hat X$ continuous from the right. At a fixed time $t$ they change nothing, since the probability of a jump at a fixed time is $0$.
 
 ::: proposition prop:ctq-reversal (The reversed chain)
@@ -26,7 +29,10 @@ $$ \pi(y_0) \prod_{k=1}^{n} q(y_{k-1}, y_k) \, \exp\Big( -\sum_{k=0}^{n} q(y_k) 
 The path of $\hat X$ then visits $y_n, \ldots, y_0$ with jumps at $T - t_n < \cdots < T - t_1$. The chain with the matrix $\hat Q$ from the law $\pi$ gives this reversed path the density with $\pi(y_n) \prod_k \hat q(y_k, y_{k-1})$ in place of $\pi(y_0) \prod_k q(y_{k-1}, y_k)$ and the same exponential, since $\hat q(x) = q(x)$. By definition $\pi(y_k) \hat q(y_k, y_{k-1}) = \pi(y_{k-1}) q(y_{k-1}, y_k)$. We use this for $k = n, n - 1, \ldots, 1$, and the two densities are equal. So $\hat X$ and the chain with the matrix $\hat Q$ give the same probability to each event with finitely many jumps up to $T$. For $\hat X$ these probabilities add to $1$, since $X$ does not explode. So they add to $1$ for the other chain, and it does not explode before $T$ from the law $\pi$. Here $\pi > 0$ and $T$ is arbitrary, so $\hat Q$ is non-explosive.
 :::
 
-A birth and death chain with a stationary law satisfies detailed balance (P3, @eq:mkv-detailed-balance). So a stationary M/M/c queue looks the same in both directions of time. @fig:ctq-reversal shows this for one server.
+::: lean prop:ctq-reversal
+:::
+
+A birth and death chain with a stationary law satisfies detailed balance (@eq:mkv-detailed-balance). So a stationary M/M/c queue looks the same in both directions of time. @fig:ctq-reversal shows this for one server.
 
 ::: figure fig:ctq-reversal {fig=p4-ctq-reversal width=1.0 panels=2}
 (a) A path of the stationary M/M/1 queue with $\lambda = 2$ and $\mu = 3$ on $[0, 10]$, from numpy seed $5$, with its departures marked on the axis. (b) The same path in reversed time. The marks are now the arrivals.
@@ -34,15 +40,15 @@ A birth and death chain with a stationary law satisfies detailed balance (P3, @e
 
 ## Burke's theorem {#sec:ctq-burke}
 
-::: lemma lem:ctq-arrivals (Arrivals in a queue)
+::: lemma lem:ctq-arrivals (Arrivals in a queue) {lean="none: the proof needs the fact that Poisson arrivals see time averages in continuous time, which is not in Lean yet"}
 Let $X$ be a birth and death chain that does not explode, with the same birth rate $\lambda_k = \lambda > 0$ in all states. Then the times of its upward jumps form a Poisson process of rate $\lambda$ that is independent of $X_0$.
 :::
 
 ::: proof
-Build the chain with two kinds of clocks. One clock rings for births, with independent gaps of the law $\operatorname{Exp}(\lambda)$, and it does not depend on $X_0$. When the chain enters a state $k \ge 1$, a new clock with the law $\operatorname{Exp}(\mu_k)$ starts for a death. The chain jumps when the first of the two rings. By the memoryless property, at each jump time the rest of the birth clock has the law $\operatorname{Exp}(\lambda)$ and is independent of the past. So the holding time in $k$ is the minimum of independent variables with the laws $\operatorname{Exp}(\lambda)$ and $\operatorname{Exp}(\mu_k)$. It exceeds $s$, and then ends with a birth, with the probability $\int_s^\infty \lambda e^{-(\lambda + \mu_k) u} \, du = e^{-(\lambda + \mu_k) s} \frac{\lambda}{\lambda + \mu_k}$. So the holding time has the law $\operatorname{Exp}(\lambda + \mu_k)$, and it is independent of the direction of the jump. These are the rules of the minimal chain. The births come from the birth clock, which is a Poisson process (P3, @thm:mkv-poisson-increments).
+Build the chain with two kinds of clocks. One clock rings for births, with independent gaps of the law $\operatorname{Exp}(\lambda)$, and it does not depend on $X_0$. When the chain enters a state $k \ge 1$, a new clock with the law $\operatorname{Exp}(\mu_k)$ starts for a death. The chain jumps when the first of the two rings. By the memoryless property, at each jump time the rest of the birth clock has the law $\operatorname{Exp}(\lambda)$ and is independent of the past. So the holding time in $k$ is the minimum of independent variables with the laws $\operatorname{Exp}(\lambda)$ and $\operatorname{Exp}(\mu_k)$. It exceeds $s$, and then ends with a birth, with the probability $\int_s^\infty \lambda e^{-(\lambda + \mu_k) u} \, du = e^{-(\lambda + \mu_k) s} \frac{\lambda}{\lambda + \mu_k}$. So the holding time has the law $\operatorname{Exp}(\lambda + \mu_k)$, and it is independent of the direction of the jump. These are the rules of the minimal chain. The births come from the birth clock, which is a Poisson process (@thm:mkv-poisson-increments).
 :::
 
-::: theorem thm:ctq-burke (Burke's theorem)
+::: theorem thm:ctq-burke (Burke's theorem) {lean="none: the proof needs the Markov property of the minimal chain, which is not in Lean yet"}
 Let $X$ be a stationary M/M/c queue with the arrival rate $\lambda$, where $\rho < 1$ or $c = \infty$. Let $D_t$ be the number of departures in $(0, t]$. Then $(D_t)$ is a Poisson process of rate $\lambda$, and for each $t$ the departures $(D_s)_{s \le t}$ up to $t$ are independent of $X_t$.
 :::
 
@@ -66,13 +72,16 @@ In a network (@fig:ctq-jackson) customers can also come back to an earlier stati
 A **Jackson network** has stations $1, \ldots, N$. Station $i$ has $c_i$ servers with the service rate $\mu_i$, and it gets customers from outside as a Poisson process of rate $\alpha_i \ge 0$. A customer who is done at $i$ goes to station $j \ne i$ with the probability $r_{ij}$, and leaves the network with the probability $r_{i0} = 1 - \sum_j r_{ij}$. All arrivals, services and routes are independent. The network is open if a customer can leave from each station, perhaps after several moves.
 :::
 
+::: lean def:ctq-jackson
+:::
+
 The state is $x = (x_1, \ldots, x_N)$, the numbers of customers at the stations. We set $r_{ii} = 0$ and write $\mu_i(k) = \mu_i \min(k, c_i)$ and $e_i$ for the $i$-th unit vector. The rates are
 $$ q(x, x + e_i) = \alpha_i, \quad q(x, x - e_i + e_j) = \mu_i(x_i) r_{ij}, \quad q(x, x - e_i) = \mu_i(x_i) r_{i0} . $$ {#eq:ctq-jackson-rates}
 If the network is in balance, customers pass through station $i$ at a rate $\lambda_i$ with
 $$ \lambda_j = \alpha_j + \sum_{i=1}^{N} \lambda_i r_{ij} \quad (j = 1, \ldots, N) . $$ {#eq:ctq-traffic}
 These are the traffic equations. In an open network they have exactly one solution. Indeed, let $R = (r_{ij})$. From each station a customer has left after $N$ moves with a positive probability. So the row sums of $R^N$ are below $1$, and $R^n \to 0$ at a geometric rate. Then $I - R$ is invertible, and $\lambda = \alpha (I - R)^{-1} = \alpha \sum_n R^n \ge 0$.
 
-::: proposition prop:ctq-jackson (Product form)
+::: proposition prop:ctq-jackson (Product form) {lean="none: the product form needs the traffic equations and a long check of the balance equations, which are not in Lean yet"}
 Let a Jackson network be open, and let the solution of @eq:ctq-traffic satisfy $0 < \lambda_i < c_i \mu_i$ for each $i$. Then the chain with the rates @eq:ctq-jackson-rates is irreducible, non-explosive and positive recurrent. Its stationary law is
 $$ \pi(x) = \prod_{i=1}^{N} \pi_i(x_i) , $$
 where $\pi_i$ is the stationary law of the M/M/$c_i$ queue with the arrival rate $\lambda_i$ and the service rate $\mu_i$.
@@ -92,7 +101,7 @@ By @eq:ctq-mmc-law, $\pi_i(k) \mu_i(k) = \lambda_i \pi_i(k - 1)$ for $k \ge 1$. 
 The total rates out of $x$ also agree. They are $\sum_i \alpha_i + \sum_i \mu_i(x_i)$ for $q$ and $\sum_i \lambda_i r_{i0} + \sum_i \mu_i(x_i)$ for $\hat q$, and the sum of @eq:ctq-traffic over $j$ gives $\sum_i \lambda_i r_{i0} = \sum_i \alpha_i$. The sum of @eq:ctq-kelly over $x \ne y$ gives $\sum_{x \ne y} \pi(x) q(x, y) = \pi(y) \hat q(y) = \pi(y) q(y)$, which is $\pi Q = 0$.
 :::
 
-::: algorithm alg:ctq-jackson (Traffic equations and product form)
+::: algorithm alg:ctq-jackson (Traffic equations and product form) {lean="none: the proof that the solver is correct needs the traffic equations and matrix inverses, which are not in Lean yet"}
 ```go file=examples/P4/queues/queues.go region=jackson
 // Traffic solves the traffic equations l[j] = alpha[j] + sum over i of l[i] r[i][j] of an open network by iteration.
 func Traffic(alpha []float64, r [][]float64) []float64 {

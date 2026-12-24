@@ -1,7 +1,7 @@
 ---
 title: "Số nguyên tố chính quy"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/05-cyfd-regular.md
-source_hash: "8702f293"
+source_hash: "55815636"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Hai iđêan thuộc cùng một lớp nếu iđêan này là một bội của i
 Ta gọi một số nguyên tố lẻ $p$ là một **số nguyên tố chính quy** nếu nhóm lớp iđêan của $\mathbb{Q}(\zeta_p)$ không có phần tử nào cấp $p$. Nếu không, nó là một số nguyên tố không chính quy.
 :::
 
+::: lean def:cyfd-regular
+:::
+
 ::: lemma lem:cyfd-regular
 Cho $p$ chính quy, và cho $\mathfrak{a}$ là một iđêan khác không của $\mathbb{Z}[\zeta]$ sao cho $\mathfrak{a}^p$ là iđêan chính. Khi đó $\mathfrak{a}$ là iđêan chính.
 :::
 
 ::: proof
 Ta có $[\mathfrak{a}]^p = 1$, nên cấp của $[\mathfrak{a}]$ chia hết số nguyên tố $p$. Cấp $p$ không xuất hiện, nên $[\mathfrak{a}] = 1$.
+:::
+
+::: lean lem:cyfd-regular
 :::
 
 ::: remark rem:cyfd-class-number
@@ -40,6 +46,9 @@ Vậy $\mathbb{Z}[\zeta_p]$ là một miền Euclid, mọi iđêan của nó là
 Chuẩn có tính nhân. Vậy chỉ cần tìm cho mỗi $x \in \mathbb{Q}(\zeta_p)$ một phần tử $\kappa$ của $\mathbb{Z}[\zeta_p]$ với $\lvert\operatorname{N}(x - \kappa)\rvert < 1$, rồi dùng nó cho $x = \alpha/\beta$. Với $p = 3$, chuẩn của $x$ là $\lvert x \rvert^2$. Các số của $\mathbb{Z}[\zeta_3]$ là các đỉnh của những tam giác đều cạnh $1$ phủ mặt phẳng (@fig:cyfd-hexagonal). Điểm của một tam giác xa các đỉnh nhất là tâm, ở khoảng cách $\frac{1}{\sqrt3}$. Vậy có $\kappa$ với $\operatorname{N}(x - \kappa) \leq \frac13$. Với $p = 5$, vành này không phải một dàn trong mặt phẳng, và ta làm việc với tổng các bình phương $\lvert\sigma(x)\rvert^2$ trên mọi liên hợp. @exr:cyfd-euclidean-five yêu cầu chứng minh này. Một miền Euclid là một miền iđêan chính (A4, @thm:ufd-euclidean-pid), nên chỉ có một lớp iđêan.
 :::
 
+::: lean prop:cyfd-euclidean
+:::
+
 ::: figure fig:cyfd-hexagonal {fig=t2-cyfd-hexagonal width=0.8}
 Vành $\mathbb{Z}[\zeta_3]$ trong mặt phẳng, với các phần tử nguyên tố có chuẩn $3$, $4$, $7$, $13$, $19$ và $25$. Mỗi phần tử nguyên tố đi cùng sáu phần tử liên kết của nó, là các đỉnh của một lục giác. Một điểm của mặt phẳng cách một điểm của vành nhiều nhất là $\frac{1}{\sqrt3}$.
 :::
@@ -50,7 +59,7 @@ Vậy bước 2 của Lamé đúng với các số mũ $3$ và $5$ khi thêm nh�
 
 Số $2$ có hai nhân tử nguyên tố trong $\mathbb{Z}[\zeta_{23}]$ theo @ex:ramk-zeta23. Bây giờ ta chứng tỏ rằng không nhân tử nào có một phần tử sinh, nên không số nào của vành có chuẩn $2^{11}$.
 
-::: proposition prop:cyfd-twenty-three (Tính phân tích duy nhất không còn)
+::: proposition prop:cyfd-twenty-three (Tính phân tích duy nhất không còn) {lean="none: chứng minh tính tường minh các iđêan trên 2 trong trường các căn bậc 23 của đơn vị, điều mà Mathlib không làm"}
 Trong $\mathbb{Z}[\zeta_{23}]$, hai nguyên tố trên $2$ không phải iđêan chính, và lớp của chúng có cấp $3$. Vậy $\mathbb{Z}[\zeta_{23}]$ không có tính phân tích duy nhất.
 :::
 
@@ -59,7 +68,7 @@ Cho $L = \mathbb{Q}(\zeta_{23})$ và $K = \mathbb{Q}(\sqrt{-23})$. Vì $-23 \equ
 
 *Trong $K$.* Ta có $-23 \equiv 1 \pmod 8$, nên $(2) = \mathfrak{p}\mathfrak{p}'$ với hai nguyên tố có chuẩn $2$ (@prop:ramk-quadratic). Một số nguyên của $K$ là $\frac{a + b\sqrt{-23}}{2}$ với các số nguyên $a \equiv b \pmod 2$. Nếu $\mathfrak{p}$ được sinh bởi nó thì $a^2 + 23b^2 = 8$. Phương trình này vô nghiệm, vì $b = 0$ cho $a^2 = 8$ và $b \neq 0$ cho vế trái ít nhất là $23$. Vậy $\mathfrak{p}$ không phải iđêan chính. Bây giờ cho $\delta = \frac{3 + \sqrt{-23}}{2}$. Chuẩn của nó là $\frac{9 + 23}{4} = 8$, và $2 \nmid \delta$ vì $\frac{\delta}{2} = \frac{3 + \sqrt{-23}}{4}$ không phải một số nguyên. Vậy $(\delta)$ là một tích của ba nguyên tố có chuẩn $2$, và $\mathfrak{p}$ và $\mathfrak{p}'$ không cùng xuất hiện. Do đó $(\delta)$ là $\mathfrak{p}^3$ hoặc $\mathfrak{p}'^3$. Lập phương kia được sinh bởi $\bar\delta$. Vậy lớp của $\mathfrak{p}$ có cấp $3$.
 
-*Trong $L$.* Số nguyên tố $2$ có $g = 2$ trong $L$ và cả trong $K$, và nó không rẽ nhánh. Vậy trên $\mathfrak{p}$ có một nguyên tố $\mathfrak{P}$ của $L$, và $\mathfrak{p}\mathcal{O}_L = \mathfrak{P}$. Lập phương của nó được sinh bởi $\delta$ hoặc $\bar\delta$. Vậy cấp của $[\mathfrak{P}]$ là $1$ hoặc $3$.
+*Trong $L$.* Số nguyên tố $2$ có $g = 2$ trong $L$ và cả trong $K$, và nó không phân nhánh. Vậy trên $\mathfrak{p}$ có một nguyên tố $\mathfrak{P}$ của $L$, và $\mathfrak{p}\mathcal{O}_L = \mathfrak{P}$. Lập phương của nó được sinh bởi $\delta$ hoặc $\bar\delta$. Vậy cấp của $[\mathfrak{P}]$ là $1$ hoặc $3$.
 
 Giả sử $\mathfrak{P} = (\alpha)$. Cho $H = \operatorname{Gal}(L/K)$, một nhóm cấp $11$, và cho $\beta = \prod_{\sigma \in H}\sigma(\alpha)$. Đây là một số nguyên của $K$. Mỗi $\sigma \in H$ giữ cố định $\mathfrak{p}$, nên $\sigma(\mathfrak{P}) = \mathfrak{P}$, và $\beta\mathcal{O}_L = \mathfrak{P}^{11} = \mathfrak{p}^{11}\mathcal{O}_L$. Các iđêan khác nhau của $K$ mở rộng thành các iđêan khác nhau của $L$ (@lem:idfn-extension). Vậy $\mathfrak{p}^{11} = (\beta)$ trong $K$, và $11$ là một bội của cấp $3$ của $[\mathfrak{p}]$. Điều này sai. Vậy $\mathfrak{P}$ không phải iđêan chính, và lớp của nó có cấp $3$. Điều này cũng đúng với nguyên tố kia, là $\bar{\mathfrak{P}}$. Một miền Dedekind có một iđêan không chính thì không có tính phân tích duy nhất (A7, @prop:dede-class-trivial).
 :::

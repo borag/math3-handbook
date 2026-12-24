@@ -26,7 +26,7 @@ Let $R = k[x, y]$ and $\mathfrak{m} = (x, y)$.
 3. By part 2, a direct sum of cyclic modules equal to $\mathfrak{m}$ has one nonzero summand, so $\mathfrak{m}$ would be cyclic, $\mathfrak{m} = Rc$. Part 1 showed that this fails.
 :::
 
-The proof uses only that $R$ is a domain and that the ideal is not principal. So every ideal of a domain that is not principal is indecomposable and not free. The ideal $I = (2, 1 + \sqrt{-5})$ of $\mathbb{Z}[\sqrt{-5}]$ is an example, and @thm:proj-ideal-not-free showed that it is projective. The ideal $\mathfrak{m}$ is not even projective (@exr:proj-not-projective-m).
+The proof uses only that $R$ is a domain and that the ideal is not principal. So every ideal of a domain that is not principal is indecomposable and not free. The ideal $I = (2, 1 + \sqrt{-5})$ of $\mathbb{Z}[\sqrt{-5}]$ is an example, and @thm:proj-ideal-not-free showed that it is projective. The ideal $\mathfrak{m}$ is not even projective (@exr:proj-not-projective-m). @fig:pidm-xy shows why the two generators $x$ and $y$ of $\mathfrak{m}$ are not a basis.
 
 ::: figure fig:pidm-xy {fig=a6-pidm-xy width=0.8}
 The monomials $x^iy^j$ with $i, j \leq 4$ as points. The ideal $(x, y)$ holds all of them except $1$. The multiples of $x$ fill the columns $i \geq 1$, the multiples of $y$ fill the rows $j \geq 1$, and the two regions overlap in the multiples of $xy$. The overlap is the relation $y \cdot x - x \cdot y = 0$, and it is why the two generators are not a basis.
@@ -38,7 +38,7 @@ Over $\mathbb{Z}$ the second hypothesis matters. The rationals have no torsion, 
 
 The product $\mathbb{Z}^{\mathbb{N}}$ of countably many copies of $\mathbb{Z}$ is the group of all integer sequences, with the sum taken term by term. It has no torsion, and it contains the direct sum $\mathbb{Z}^{(\mathbb{N})}$ of the sequences with finitely many nonzero terms, which is free with the basis $e_0, e_1, e_2, \dots$ The product itself is not free. We state this without proof.
 
-::: theorem thm:pidm-baer-specker (Baer and Specker)
+::: theorem thm:pidm-baer-specker (Baer and Specker) {lean="none: the Baer-Specker theorem is not in Mathlib"}
 1. The group $\mathbb{Z}^{\mathbb{N}}$ is not a free abelian group [@baer1937].
 2. Every countable subgroup of $\mathbb{Z}^{\mathbb{N}}$ is free [@specker1950].
 3. Every homomorphism $\mathbb{Z}^{\mathbb{N}} \to \mathbb{Z}$ is zero on the sequences that start with $N$ zeros, for some $N$. So $\operatorname{Hom}(\mathbb{Z}^{\mathbb{N}}, \mathbb{Z}) \cong \mathbb{Z}^{(\mathbb{N})}$, by restriction to the $e_n$ [@specker1950].

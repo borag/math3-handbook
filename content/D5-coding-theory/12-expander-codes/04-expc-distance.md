@@ -12,10 +12,16 @@ Let $H$ be a matrix over $\mathbb{F}_q$ whose Tanner graph is a $(c, \gamma, \al
 Let $x \in C$ be nonzero, and let $S$ be the set of positions with $x_i \ne 0$. Suppose that $|S| \le \gamma n$. By @thm:expc-unique the set $S$ has a unique neighbour $j$, joined to $i \in S$ only. In the sum $\sum_k h_{jk} x_k = 0$ only the term $h_{ji} x_i$ is not 0. This is a contradiction. The claim on $d(C)$ follows from @thm:lcod-min-weight.
 :::
 
+::: lean thm:expc-distance
+:::
+
 The proof does not look at the entries of $H$. Any nonzero numbers on the edges give the same bound.
 
 ::: definition def:expc-expander-code (Expander code)
 Let $G$ be a $(c, \gamma, \alpha)$ bipartite expander with $\alpha \ge 1/2$ and with checks of degree at most $d$. The binary code $C(G)$ is an **expander code** of $G$.
+:::
+
+::: lean def:expc-expander-code
 :::
 
 The bound $d$ matters for the decoder: it limits the work at one check. For the distance it plays no role.
@@ -28,7 +34,7 @@ The graph of @ex:expc-lines gives a binary code of length 169 and dimension 36, 
 
 In the random graph of @thm:expc-random a check can have a large degree. We split such checks.
 
-::: proposition prop:expc-good (Expander codes are asymptotically good)
+::: proposition prop:expc-good (Expander codes are asymptotically good) {lean="none: rests on thm:expc-random"}
 Let $0 < R < 1$. There are $\gamma > 0$ and $d$ with the following property. For all large $n$ there is a $(5, \gamma, 3/4)$ bipartite expander $G$ with $n$ positions and checks of degree at most $d$, and $C(G)$ has rate at least $R$. These codes form an asymptotically good family.
 :::
 

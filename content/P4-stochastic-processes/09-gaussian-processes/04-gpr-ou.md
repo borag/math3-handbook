@@ -9,6 +9,9 @@ Let $\sigma > 0$ and $\lambda > 0$, and let $T$ be $[0, \infty)$ or $\mathbb{R}$
 $$ \operatorname{Cov}(X_s, X_t) = \sigma^2 e^{-\lambda |s - t|} . $$ {#eq:gpr-ou}
 :::
 
+::: lean def:gpr-ou
+:::
+
 It is stationary by @prop:gpr-stationary. Many books also let the process start at a fixed point $x_0$, and then it is not stationary. In this section $\mathcal{F}_s = \sigma(X_u : u \in T, u \le s)$ is the past of $X$ at the time $s$. The process has the Markov property when for all $s < t$ in $T$ the conditional law of $X_t$ given $\mathcal{F}_s$ is the one given $X_s$.
 
 ::: proposition prop:gpr-ou-time-change (Two descriptions)
@@ -30,6 +33,9 @@ For $u_1, \ldots, u_n \le s$ the vector $(W, X_{u_1}, \ldots, X_{u_n})$ is Gauss
 As $X_s$ is $\mathcal{F}_s$-measurable and $W$ is independent of $\mathcal{F}_s$, the conditional law of $X_{s+h}$ given $\mathcal{F}_s$ is $\mathcal{N}(e^{-\lambda h} X_s, \sigma^2(1 - e^{-2 \lambda h}))$.
 :::
 
+::: lean prop:gpr-ou-time-change
+:::
+
 The proof of part 2 uses that uncorrelated variables are independent. This holds because all variables are coordinates of one Gaussian vector. It is false for normal variables that are not jointly Gaussian.
 
 The recursion @eq:gpr-ou-step gives an exact simulation on a grid, with no error from the size $h$ of the step. It also describes the process from a fixed start. If $X_0 = x_0$ and the variables $W$ are as before, then $X_t \sim \mathcal{N}(e^{-\lambda t} x_0, \sigma^2 (1 - e^{-2 \lambda t}))$. The law tends to $\mathcal{N}(0, \sigma^2)$ (@fig:gpr-ou). A start with the law $\mathcal{N}(0, \sigma^2)$, independent of the later $W$, gives the stationary process of @def:gpr-ou.
@@ -42,7 +48,7 @@ Three simulated paths of @eq:gpr-ou-step with $\sigma = \lambda = 1$, started at
 
 Exponential functions are the only continuous functions, other than $0$, with $\rho(a + b) = \rho(a) \rho(b)$, and the Markov property forces this equation. A process $X$ is continuous in probability when $\mathbb{P}(|X_{t+h} - X_t| > \varepsilon) \to 0$ as $h \to 0$, for each $t$ and each $\varepsilon > 0$.
 
-::: proposition prop:gpr-doob (Stationary Gaussian Markov processes)
+::: proposition prop:gpr-doob (Stationary Gaussian Markov processes) {lean="none: the functional equation for the correlation needs an argument on measurable solutions, which is not in Lean yet"}
 Let $(X_t)_{t \ge 0}$ be a stationary Gaussian process that has the Markov property and is continuous in probability. Then there are $\sigma \ge 0$ and $\lambda \ge 0$ with $\operatorname{Cov}(X_s, X_t) = \sigma^2 e^{-\lambda |s - t|}$ for all $s, t \ge 0$.
 :::
 

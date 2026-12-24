@@ -12,12 +12,18 @@ Two ideals are in the same class if one is a multiple of the other by a nonzero 
 An odd prime $p$ is a **regular prime** if the ideal class group of $\mathbb{Q}(\zeta_p)$ has no element of order $p$. Otherwise it is an irregular prime.
 :::
 
+::: lean def:cyfd-regular
+:::
+
 ::: lemma lem:cyfd-regular
 Let $p$ be regular, and let $\mathfrak{a}$ be a nonzero ideal of $\mathbb{Z}[\zeta]$ such that $\mathfrak{a}^p$ is principal. Then $\mathfrak{a}$ is principal.
 :::
 
 ::: proof
 We have $[\mathfrak{a}]^p = 1$, so the order of $[\mathfrak{a}]$ divides the prime $p$. The order $p$ does not occur, so $[\mathfrak{a}] = 1$.
+:::
+
+::: lean lem:cyfd-regular
 :::
 
 ::: remark rem:cyfd-class-number
@@ -36,6 +42,9 @@ So $\mathbb{Z}[\zeta_p]$ is a Euclidean domain, every ideal of it is principal, 
 The norm is multiplicative. So it is enough to find for each $x \in \mathbb{Q}(\zeta_p)$ an element $\kappa$ of $\mathbb{Z}[\zeta_p]$ with $\lvert\operatorname{N}(x - \kappa)\rvert < 1$, and to use it for $x = \alpha/\beta$. For $p = 3$ the norm of $x$ is $\lvert x \rvert^2$. The numbers $\mathbb{Z}[\zeta_3]$ are the corners of equilateral triangles of side $1$ that cover the plane (@fig:cyfd-hexagonal). The point of a triangle that is farthest from the corners is the center, at the distance $\frac{1}{\sqrt3}$. So there is $\kappa$ with $\operatorname{N}(x - \kappa) \leq \frac13$. For $p = 5$ the ring is not a lattice in the plane, and one works with the sum of the squares $\lvert\sigma(x)\rvert^2$ over all conjugates. @exr:cyfd-euclidean-five asks for this proof. A Euclidean domain is a principal ideal domain (A4, @thm:ufd-euclidean-pid), so there is only one ideal class.
 :::
 
+::: lean prop:cyfd-euclidean
+:::
+
 ::: figure fig:cyfd-hexagonal {fig=t2-cyfd-hexagonal width=0.8}
 The ring $\mathbb{Z}[\zeta_3]$ in the plane, with the prime elements of norm $3$, $4$, $7$, $13$, $19$ and $25$. Each prime element stands with its six associates, the corners of a hexagon. A point of the plane is at most $\frac{1}{\sqrt3}$ from a point of the ring.
 :::
@@ -46,7 +55,7 @@ So Lamé's step 2 is correct for the exponents $3$ and $5$ with the unit factor 
 
 The number $2$ has two prime factors in $\mathbb{Z}[\zeta_{23}]$ by @ex:ramk-zeta23. Now we show that neither of them has a generator, so no number of the ring has the norm $2^{11}$.
 
-::: proposition prop:cyfd-twenty-three (Unique factorization fails)
+::: proposition prop:cyfd-twenty-three (Unique factorization fails) {lean="none: the proof computes the ideals over 2 in the field of the 23rd roots of unity explicitly, which Mathlib does not do"}
 In $\mathbb{Z}[\zeta_{23}]$ the two primes over $2$ are not principal, and their classes have order $3$. So $\mathbb{Z}[\zeta_{23}]$ does not have unique factorization.
 :::
 

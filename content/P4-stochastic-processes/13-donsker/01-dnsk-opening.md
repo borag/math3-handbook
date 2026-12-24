@@ -12,6 +12,9 @@ $$ \widetilde{W}_n\big(\tfrac kn\big) = \frac{S_k}{\sigma \sqrt n} , \qquad k = 
 that is linear on each interval $[\frac{k-1}{n}, \frac kn]$. We call $\xi_k$ the steps and $S$ the walk.
 :::
 
+::: lean def:dnsk-rescaled-walk
+:::
+
 The time shrinks by the factor $n$ and the height by $\sigma \sqrt n$. So $\widetilde{W}_n(1)$ has the variance $1$ for every $n$, and the central limit theorem says that its law tends to $N(0, 1)$.
 
 ::: algorithm alg:dnsk-rescale (Rescaling a walk)
@@ -31,6 +34,9 @@ func Rescale(steps []float64, sigma float64) []float64 {
 ```
 :::
 
+::: lean alg:dnsk-rescale
+:::
+
 ## Two questions about the path
 
 How likely is it that the total gain reaches $\sigma \sqrt n$ at some time up to $n$? And how likely is it that $\widetilde{W}_n$ is above $0$ for at most a tenth of the time? Both questions are about the whole path. The central limit theorem at one time does not answer them. The table gives the fractions in $20000$ simulated games, from seed $1$ for the steps $\pm 1$ and seed $2$ for the steps $E - 1$.
@@ -44,7 +50,7 @@ How likely is it that the total gain reaches $\sigma \sqrt n$ at some time up to
 
 The last row belongs to a [[brownian-motion|Brownian motion]] $B$ on $[0, 1]$. Its first number is $\mathbb{P}(\max_{t \le 1} B_t \ge 1)$ from @cor:ctm-maximum. Its second number comes from the [[arcsine-law|arcsine law]] at $\frac1{10}$, by @prop:dnsk-arcsine below. The rows come closer to it, for both games.
 
-P3 proved for the steps $\pm 1$ that the values at finitely many times converge (P3, @prop:brown-walk-fdd). It stated without a proof that the whole path converges, for all steps with a finite variance (P3, @prop:brown-donsker). This chapter proves the statement and uses it. The limit does not depend on the law of the steps, so we may compute it with the steps for which it is easiest.
+P3 proved for the steps $\pm 1$ that the values at finitely many times converge (@prop:brown-walk-fdd). It stated without a proof that the whole path converges, for all steps with a finite variance (@prop:brown-donsker). This chapter proves the statement and uses it. The limit does not depend on the law of the steps, so we may compute it with the steps for which it is easiest.
 
 There are two ways to the theorem. The first one works with laws. It needs a space of paths (@sec:dnsk-space), a condition for compactness there (@sec:dnsk-tightness), and the central limit theorem (@sec:dnsk-donsker). Then @sec:dnsk-uses finds the limit laws of the maximum, of the time above $0$ and of the last zero. The second way finds the walk inside the Brownian path (@sec:dnsk-skorokhod). It also carries over statements that hold almost surely, such as the law of the iterated logarithm (@sec:dnsk-lil).
 

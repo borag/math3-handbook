@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm dương và chiều cao"
 source: content/A9-lie-algebras/07-root-systems/07-rsys-heights.md
-source_hash: "1eed399e"
+source_hash: "5e4bb852"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Viết $\beta = \sum_{\alpha \in \Delta} k_\alpha\alpha$ với các số nguyên
 2. Ta quy nạp theo số nguyên $n = \sum k_\alpha \geq 1$. Nếu $\beta \in \Delta$, tổng có một số hạng. Điều này bao gồm trường hợp $n = 1$. Nếu không thì phần 1 cho một nghiệm dương $\beta - \alpha$ có tổng các hệ số là $n - 1$. Theo giả thiết quy nạp nó là một tổng của các nghiệm đơn với mọi tổng riêng thuộc $\Phi$. Ta thêm $\alpha$ làm số hạng cuối.
 
 3. Ta dùng cùng phép quy nạp đó. Nếu $\beta \in \Delta$, lấy $p = 0$. Nếu không thì chọn $\alpha$ như trong phần 1. Nghiệm dương $s_\alpha(\beta)$ có tổng các hệ số nhỏ hơn, vì $\langle\beta, \alpha\rangle > 0$. Theo giả thiết quy nạp nó là $s_{\alpha'_1} \cdots s_{\alpha'_p}(\alpha'')$ với các nghiệm đơn. Áp dụng $s_\alpha$ vào cả hai vế.
+:::
+
+::: lean prop:rsys-add-simple
 :::
 
 Phần 1 cần (R2) hai lần: cho hiệu và cho hệ số dương thứ hai.
@@ -60,10 +63,16 @@ for i := 0; i < len(roots); i++ {
 Cho $\beta = \sum_{\alpha \in \Delta} k_\alpha\alpha$ là một nghiệm. Đại lượng **chiều cao của nghiệm** $\beta$ đối với $\Delta$ là $\operatorname{ht}(\beta) = \sum_{\alpha \in \Delta} k_\alpha$.
 :::
 
+::: lean def:rsys-height
+:::
+
 Chiều cao là một số nguyên khác không. Nó dương khi và chỉ khi nghiệm dương. Các nghiệm đơn có chiều cao $1$, và không nghiệm nào khác có chiều cao này: một nghiệm dương có tổng các hệ số là $1$ là nghiệm đơn. Theo phần 2 của @prop:rsys-add-simple, một nghiệm có chiều cao $k$ có được từ một nghiệm có chiều cao $k - 1$ bằng cách cộng một nghiệm đơn. Vậy mỗi chiều cao từ $1$ đến chiều cao lớn nhất đều xuất hiện.
 
 ::: definition def:rsys-root-lattice (Dàn nghiệm)
 Ta gọi **dàn nghiệm** $Q$ của $\Phi$ là tập mọi tổng $\sum_{\beta \in \Phi} n_\beta\beta$ với các số nguyên $n_\beta$.
+:::
+
+::: lean def:rsys-root-lattice
 :::
 
 Nó là một nhóm con của $E$. Theo (B2) mọi phần tử của $Q$ là một tổ hợp của $\Delta$ với hệ số nguyên, và theo (B1) các hệ số này là duy nhất. Vậy $Q$ gồm các điểm nguyên trong các tọa độ của một cơ sở nghiệm bất kỳ. Chiều cao mở rộng thành một đồng cấu $Q \to \mathbb{Z}$. Với $\mu \in Q$ và $\alpha \in \Phi$ ta có $\langle\mu, \alpha\rangle \in \mathbb{Z}$, vì nó tuyến tính theo $\mu$. Vậy $s_\alpha(Q) = Q$. Với một đại số Lie, $Q$ chứa các trọng của môđun phụ hợp.
@@ -97,7 +106,7 @@ Phép tính chỉ dùng hai số nguyên. Các bước đó cũng dùng được
 
 ## Thứ tự của các nghiệm dương
 
-Với $\beta, \beta' \in \Phi^+$ ta viết $\beta \preceq \beta'$ nếu ta có thể đi đến $\beta'$ từ $\beta$ bằng cách cộng các nghiệm đơn, mỗi lần một nghiệm, với một nghiệm ở mỗi bước. Số bước được phép bằng không. Đây là một [[partial-order|thứ tự bộ phận]] trên $\Phi^+$. Nó phản xạ và bắc cầu theo định nghĩa, và nó phản xứng vì mỗi bước làm chiều cao tăng thêm $1$. Vì cùng lý do đó $\beta'$ phủ $\beta$ khi và chỉ khi $\beta' - \beta \in \Delta$. Vậy biểu đồ Hasse (@def:hasse-diagram) có các chiều cao làm các tầng, và phần 2 của @prop:rsys-add-simple nói rằng mọi nghiệm nằm trên một nghiệm đơn. @fig:rsys-heights-g2 vẽ biểu đồ này cho $G_2$.
+Với $\beta, \beta' \in \Phi^+$ ta viết $\beta \preceq \beta'$ nếu ta có thể đi đến $\beta'$ từ $\beta$ bằng cách cộng các nghiệm đơn, mỗi lần một nghiệm, với một nghiệm ở mỗi bước. Số bước được phép bằng không. Đây là một [[partial-order|thứ tự bộ phận]] trên $\Phi^+$. Nó phản xạ và bắc cầu theo định nghĩa, và nó phản đối xứng vì mỗi bước làm chiều cao tăng thêm $1$. Vì cùng lý do đó $\beta'$ phủ $\beta$ khi và chỉ khi $\beta' - \beta \in \Delta$. Vậy biểu đồ Hasse (@def:hasse-diagram) có các chiều cao làm các tầng, và phần 2 của @prop:rsys-add-simple nói rằng mọi nghiệm nằm trên một nghiệm đơn. @fig:rsys-heights-g2 vẽ biểu đồ này cho $G_2$.
 
 ::: figure fig:rsys-heights-g2 {fig=a9-rsys-heights-g2 width=0.5}
 Biểu đồ Hasse của các nghiệm dương của $G_2$, với chiều cao ở bên trái. Mỗi đường được ghi nghiệm đơn được cộng vào.

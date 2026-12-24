@@ -1,7 +1,7 @@
 ---
 title: Công thức là kiểu
 source: content/F7-type-theory/03-curry-howard/02-cuho-correspondence.md
-source_hash: "c0de6096"
+source_hash: "f48ea155"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Mục này ghép các phép suy dẫn của suy diễn tự nhiên với các h�
 ## Hai hệ đặt cạnh nhau
 
 Đây là các quy tắc cho phép kéo theo trong F2 và các quy tắc định kiểu cho $\lambda$ và phép áp dụng trong Chương 2:
-$$ \dfrac{\begin{matrix} [A]^{n} \\ \vdots \\ B \end{matrix}}{A \to B}\ {\to}\mathrm{I}^{n} \qquad \dfrac{A \to B \quad A}{B}\ {\to}\mathrm{E} \qquad\qquad \dfrac{\Gamma, x : A \vdash M : B}{\Gamma \vdash \lambda x{:}A.M : A \to B}\ {\to}\mathrm{I} \qquad \dfrac{\Gamma \vdash M : A \to B \quad \Gamma \vdash N : A}{\Gamma \vdash M N : B}\ {\to}\mathrm{E} $$
+$$ \begin{gathered} \dfrac{\begin{matrix} [A]^{n} \\ \vdots \\ B \end{matrix}}{A \to B}\ {\to}\mathrm{I}^{n} \qquad \dfrac{A \to B \quad A}{B}\ {\to}\mathrm{E} \\[8pt] \dfrac{\Gamma, x : A \vdash M : B}{\Gamma \vdash \lambda x{:}A.M : A \to B}\ {\to}\mathrm{I} \qquad \dfrac{\Gamma \vdash M : A \to B \quad \Gamma \vdash N : A}{\Gamma \vdash M N : B}\ {\to}\mathrm{E} \end{gathered} $$
 Nếu ta xóa các hạng thức và các ngữ cảnh khỏi các quy tắc định kiểu, ta được các quy tắc của logic. Các hạng thức ghi lại điều mà phép suy dẫn làm. Một biến $x$ trong ngữ cảnh là một giả thiết, và quy tắc var, quy tắc suy dẫn ra $\Gamma \vdash x : A$ khi $x : A$ nằm trong $\Gamma$, là lá $A$ của một phép suy dẫn. Quy tắc ${\to}\mathrm{I}$ bỏ $x$ khỏi ngữ cảnh, và $\lambda$ ràng buộc nó: đây là việc rút bỏ các giả thiết có nhãn $n$. Quy tắc ${\to}\mathrm{E}$ là modus ponens, và phép áp dụng $M N$ ghi lại phép suy dẫn nào của $A \to B$ và phép suy dẫn nào của $A$ mà nó kết hợp.
 
 Tên của một biến đóng vai trò của một nhãn. Hai giả thiết của cùng một công thức với các nhãn khác nhau có thể được rút bỏ bởi các quy tắc khác nhau, và các biến giữ chúng tách biệt. Công thức $p \to p \to p$ có hai phép suy dẫn chỉ khác nhau ở các nhãn: trong một phép, quy tắc ${\to}\mathrm{I}^{1}$ ở dưới cùng rút bỏ lá $p$; trong phép kia, quy tắc ${\to}\mathrm{I}^{2}$ ở trên rút bỏ nó. Chúng là các hạng thức $\lambda x{:}p.\lambda y{:}p.x$ và $\lambda x{:}p.\lambda y{:}p.y$, là hai hàm khác nhau.
@@ -20,7 +20,7 @@ Tên của một biến đóng vai trò của một nhãn. Hai giả thiết c�
 
 ::: definition def:cuho-proof-term (Hạng thức chứng minh)
 Một [[proof-term|hạng thức chứng minh]] là một hạng thức theo phong cách Church của Chương 2 có các kiểu là các công thức, dựng bằng văn phạm
-$$ M ::= x \mid \lambda x{:}A.M \mid M N \mid \langle M, N \rangle \mid \operatorname{fst} M \mid \operatorname{snd} M \mid \operatorname{inl}_B M \mid \operatorname{inr}_A M \mid \operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 \mid \operatorname{abort}_A M. $$
+$$ \begin{aligned} M ::= {} & x \mid \lambda x{:}A.M \mid M N \mid \langle M, N \rangle \mid \operatorname{fst} M \mid \operatorname{snd} M \mid \operatorname{inl}_B M \mid \operatorname{inr}_A M \\ &\mid \operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 \mid \operatorname{abort}_A M. \end{aligned} $$
 Các quy tắc định kiểu là var, ${\to}\mathrm{I}$ và ${\to}\mathrm{E}$ của @def:stlc-typing, các quy tắc của @sec:stlc-rules cho các tích và các tổng với $A \wedge B$ viết thay cho $A \times B$ và $A \vee B$ thay cho $A + B$, và một quy tắc cho $\bot$:
 $$ \dfrac{\Gamma \vdash M : \bot}{\Gamma \vdash \operatorname{abort}_A M : A}\ {\bot}\mathrm{E} $$
 Một hạng thức chứng minh của $A$ trong ngữ cảnh $\Gamma$ là một hạng thức $M$ với $\Gamma \vdash M : A$.
@@ -35,7 +35,7 @@ Ngữ cảnh $\Gamma$ là một danh sách các biến khác nhau với các cô
 
 Ánh xạ từ các phép suy dẫn tới các hạng thức đọc phép suy dẫn từ kết luận đi lên. Mỗi giả thiết có nhãn $n$ trở thành biến $x_n$; một giả thiết mà không quy tắc nào rút bỏ giữ biến của nó trong ngữ cảnh.
 
-::: algorithm alg:cuho-extract (Hạng thức chứng minh của các phép suy dẫn)
+::: algorithm alg:cuho-extract (Hạng thức chứng minh của các phép suy dẫn) {lean="none: đầu vào là một suy diễn theo định dạng của một tập khác, mà Lean không định nghĩa"}
 Đầu vào: một phép suy dẫn trực giác $D$ theo định dạng của @alg:pnd-check. Đầu ra: một hạng thức chứng minh $M$ và một ngữ cảnh $\Delta$ của các giả thiết mở với $\Delta \vdash M : A$, trong đó $A$ là kết luận của $D$.
 
 1. Nếu $D$ là một giả thiết của $B$ có nhãn $n$, thì $M = x_n$. Nếu không quy tắc nào ở dưới rút bỏ nhãn $n$, thêm $x_n : B$ vào $\Delta$, trừ khi nó đã có ở đó. Nếu $n = 0$, hoặc nếu $x_n$ nằm trong $\Delta$ với một công thức khác, dùng một biến mới $u_k$ cho $B$ thay cho $x_n$, mỗi công thức một biến.

@@ -1,7 +1,7 @@
 ---
 title: "Tính chất phổ dụng"
 source: content/A9-lie-algebras/10-enveloping-pbw/02-pbw-universal.md
-source_hash: "1b8cf151"
+source_hash: "1386bb9c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ U(L) = T(L)/J . $$
 Ánh xạ $\iota \colon L \to U(L)$ đưa $x$ đến lớp của $x$.
 :::
 
+::: lean def:pbw-enveloping
+:::
+
 Ánh xạ $\iota$ là tuyến tính, và theo cách chọn $J$
 $$ \iota([x, y]) = \iota(x)\iota(y) - \iota(y)\iota(x) . $$ {#eq:pbw-iota}
 Vậy $\iota$ là một đồng cấu từ $L$ đến đại số Lie $U(L)$ với hoán tử làm móc. Các phần tử $\iota(x)$ sinh ra đại số $U(L)$, vì $L$ sinh ra $T(L)$. Ta chưa biết rằng $\iota$ là đơn ánh.
@@ -24,6 +27,9 @@ Cho $A$ là một đại số, và cho $f \colon L \to A$ là một ánh xạ tu
 
 ::: proof
 Theo @thm:talg-universal có một đồng cấu đại số $\tilde f \colon T(L) \to A$ trùng với $f$ trên $L$. Nó đưa $x \otimes y - y \otimes x - [x, y]$ đến $f(x)f(y) - f(y)f(x) - f([x, y]) = 0$. Hạt nhân của $\tilde f$ là một iđêan hai phía, nên nó chứa $J$. Vậy $\tilde f$ cho một đồng cấu $F \colon U(L) \to A$ với $F(\iota(x)) = f(x)$. Nó là đồng cấu duy nhất, vì các phần tử $\iota(x)$ sinh ra $U(L)$.
+:::
+
+::: lean thm:pbw-universal
 :::
 
 @fig:pbw-universal cho thấy tam giác của định lý. Như với mọi tính chất phổ dụng, cặp $(U(L), \iota)$ được xác định sai khác một đẳng cấu duy nhất.
@@ -52,13 +58,16 @@ Cho $V$ là một không gian vectơ.
 2. Các phần tử $\iota(x)$ sinh ra $U(L)$. Vậy một không gian con $W$ với $xW \subseteq W$ với mọi $x \in L$ thỏa mãn $uW \subseteq W$ với mọi $u \in U(L)$. Tương tự, một ánh xạ tuyến tính $T$ với $T(xv) = xT(v)$ với mọi $x \in L$ thỏa mãn $T(uv) = uT(v)$ với mọi $u \in U(L)$. Các chiều ngược lại có được khi lấy $u = \iota(x)$.
 :::
 
+::: lean prop:pbw-modules
+:::
+
 Vậy lý thuyết môđun trên $L$ là một phần của lý thuyết môđun trên vành. Nói riêng, chính $U(L)$ là một môđun của $L$, trên đó $x$ tác động bằng phép nhân trái với $\iota(x)$. Với $v$ trong một môđun $V$, ánh xạ $u \mapsto uv$ là một đồng cấu $U(L) \to V$. Nếu $V$ bất khả quy và $v \neq 0$, thì nó là toàn ánh. Vậy mọi môđun bất khả quy của $L$ là một thương $U(L)/I$ theo một iđêan trái $I$. Chương 11 bắt đầu từ nhận xét này.
 
 ## Tích và phép đổi dấu
 
 Tích $L \times M$ của hai đại số Lie có móc $[(x, y), (x', y')] = ([x, x'], [y, y'])$. Tích tensor của hai đại số $A \otimes B$ có tích $(a \otimes b)(a' \otimes b') = aa' \otimes bb'$ (@thm:tnsm-algebra).
 
-::: proposition prop:pbw-products (Tích và phản tự đẳng cấu)
+::: proposition prop:pbw-products (Tích và phản tự đẳng cấu) {lean="none: needs the antiautomorphism of the enveloping algebra, which Mathlib does not have"}
 1. Có một đẳng cấu đại số $U(L \times M) \cong U(L) \otimes U(M)$ với $\iota(x, y) \mapsto \iota(x) \otimes 1 + 1 \otimes \iota(y)$.
 2. Có đúng một song ánh tuyến tính $S \colon U(L) \to U(L)$ với $S(1) = 1$, $S(\iota(x)) = -\iota(x)$ và $S(uv) = S(v)S(u)$. Nó thỏa mãn $S \circ S = \mathrm{id}$.
 :::

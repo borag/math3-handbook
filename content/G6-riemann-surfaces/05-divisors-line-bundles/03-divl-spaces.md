@@ -12,9 +12,12 @@ $$ L(D) = \{ f : f \text{ is a nonzero meromorphic function on } X \text{ with }
 Its dimension as a complex vector space is written $l(D)$.
 :::
 
+::: lean def:divl-space
+:::
+
 Let $D = \sum_p n_p \, p$. A function $f \neq 0$ lies in $L(D)$ if $\operatorname{ord}_p f \geq - n_p$ for each $p$. Where $n_p > 0$, a pole of order at most $n_p$ is allowed. Where $n_p < 0$, a zero of order at least $- n_p$ is required. At all other points $f$ must be holomorphic. Since $\operatorname{ord}_p(f + g) \geq \min(\operatorname{ord}_p f, \operatorname{ord}_p g)$ when $f$, $g$ and $f + g$ are not $0$, $L(D)$ is a vector space. If $D \leq E$, then $L(D) \subseteq L(E)$. For $D = 0$ it consists of the holomorphic functions, so $L(0) = \mathbb{C}$ and $l(0) = 1$.
 
-::: theorem thm:divl-dimension-bound (First bounds for l(D))
+::: theorem thm:divl-dimension-bound (First bounds for l(D)) {lean="none: the proof needs that a principal divisor has degree 0, which rests on the degree of a holomorphic map that Mathlib does not have"}
 Let $D$ and $E$ be divisors on the compact Riemann surface $X$.
 
 1. If $D \sim E$, then $l(D) = l(E)$.
@@ -34,7 +37,7 @@ So $l(D)$ depends only on the class of $D$. The bound in part 4 is reached on th
 
 ## The sphere
 
-::: proposition prop:divl-sphere-spaces (The spaces on the sphere)
+::: proposition prop:divl-sphere-spaces (The spaces on the sphere) {lean="none: the spaces L(D) on the Riemann sphere need the sphere as a complex manifold, which Mathlib does not have"}
 For $n \geq 0$ the space $L(n \infty)$ on $\mathbb{P}^1$ consists of the polynomials of degree at most $n$. For each divisor $D$ on $\mathbb{P}^1$ of degree $d \geq 0$, $l(D) = d + 1$.
 :::
 
@@ -44,7 +47,7 @@ A function in $L(n \infty)$ is rational without poles in $\mathbb{C}$, so it is 
 
 ## The torus
 
-::: proposition prop:divl-torus-spaces (The spaces on a torus)
+::: proposition prop:divl-torus-spaces (The spaces on a torus) {lean="none: the proof needs the count of the zeros and the poles of an elliptic function, which Mathlib does not have"}
 Let $X = \mathbb{C}/\Lambda$.
 
 1. $L(0) = L([0]) = \mathbb{C}$. For $n \geq 2$ the functions $1, \wp, \wp', \dots, \wp^{(n - 2)}$ form a basis of $L(n [0])$. So $l(n [0]) = n$ for $n \geq 1$.
@@ -63,7 +66,7 @@ On the torus $l(D) = \deg D$ for positive degree, one less than on the sphere.
 Let $h$ be a polynomial of degree $2g + 1$ with distinct roots, $g \geq 1$, and let $X$ be the compact surface $y^2 = h(x)$ of genus $g$. It has one point $\infty$ over $x = \infty$. In the charts @eq:sdf-hyperelliptic-charts the function $v$ is a chart there, $u = 1/x$ has order $2$ and $y = v/u^{g + 1}$ has order $1 - 2(g + 1)$. So
 $$ \operatorname{ord}_\infty x = -2 , \qquad \operatorname{ord}_\infty y = -(2g + 1) . $$ {#eq:divl-hyperelliptic-orders}
 
-::: proposition prop:divl-hyperelliptic-basis (Functions with poles only at infinity)
+::: proposition prop:divl-hyperelliptic-basis (Functions with poles only at infinity) {lean="none: the proof needs the orders of x and y at the points of y² = h(x), read in charts that Mathlib does not have"}
 Let $X$ be the surface $y^2 = h(x)$ with $\deg h = 2g + 1$. The meromorphic functions on $X$ without poles outside $\infty$ are the functions $a(x) + b(x) \, y$ with polynomials $a$ and $b$. For $n \geq 0$ the functions
 $$ x^i y^j , \qquad i \geq 0 , \quad j \in \{ 0, 1 \} , \quad 2i + (2g + 1) j \leq n , $$ {#eq:divl-hyperelliptic-basis}
 form a basis of $L(n \infty)$.
@@ -95,6 +98,9 @@ Output: the pairs $(i, j)$ for which the functions $x^i y^j$ form a basis of $L(
 
 1. For $m = 0, 1, \dots, n$: if $m$ is even, output $(m/2, 0)$.
 2. If $m$ is odd and $m \geq 2g + 1$, output $((m - 2g - 1)/2, 1)$.
+:::
+
+::: lean alg:divl-basis
 :::
 
 In step 2 no pair is output for the odd $m < 2g + 1$. These are the $g$ numbers $1, 3, \dots, 2g - 1$, the gaps in the list of pole orders. The function `Basis` of the Go package `divisors` carries this out.
@@ -135,6 +141,9 @@ Output: the divisor, as a list of points with orders.
 3. For each root $r$ of $G$ of multiplicity $m$: if $h(r) \neq 0$, add $m$ to the orders at both points $(r, \pm \sqrt{h(r)})$. If $h(r) = 0$, add $2m$ to the order at $(r, 0)$.
 4. For each root $r$ of $N_1 = a_1^2 - b_1^2 h$ of multiplicity $k$: add $k$ to the order at $(r, - a_1(r)/b_1(r))$.
 5. Output the points of steps 3 and 4 with their orders, and $\infty$ with the order $- \max(2 \deg a, \, 2 \deg b + 2g + 1)$, where a zero polynomial is left out of the maximum.
+:::
+
+::: lean alg:divl-divisor
 :::
 
 The program computes the greatest common divisors and the multiplicities exactly, and only the roots numerically. For example, $f = x - 1 + y$ on $y^2 = x^5 - 1$ has the norm

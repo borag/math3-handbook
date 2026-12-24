@@ -22,6 +22,9 @@ we see that this number is at most $M^2 - M^2/q = \theta M^2$. Over the $n$ coor
 So $M(M - 1) d \le \theta n M^2$. Divide by $M$ to get $M(d - \theta n) \le d$. Since $d - \theta n > 0$, we have $M \le d/(d - \theta n)$. As $M$ is an integer, we may round the right side down.
 :::
 
+::: lean thm:cbd-plotkin
+:::
+
 ::: figure fig:cbd-plotkin {fig=d5-cbd-plotkin width=0.85}
 Four words of length 6 with all distances 4. Each column has two zeros and two ones, so it separates $2 \cdot 2 = 4$ pairs of rows. The sum over the 6 columns is 24, and so is the sum of the 6 distances.
 :::
@@ -32,7 +35,7 @@ For the code in the figure, $n/2 = 3$ and the bound is $4/(4 - 3) = 4$. So the c
 For $n = 9$ and $d = 5$ the theorem gives $5/(5 - 4.5) = 10$. By @lem:cbd-change-length we have $A_2(9, 5) = A_2(10, 6)$, and now the theorem gives $6/(6 - 5) = 6$. This is the true value. For $n = 10$ and $d = 5$ the theorem does not apply, because $d = n/2$. The next proposition covers this case, and it gives $A_2(10, 5) \le 12$, the true value, in place of 18.
 :::
 
-::: proposition prop:cbd-plotkin-2d (Distance half the length)
+::: proposition prop:cbd-plotkin-2d (Distance half the length) {lean="none: rests on lem:cbd-change-length"}
 For every $d \ge 1$ we have $A_2(2d, d) \le 4d$. If $d$ is odd, then $A_2(2d, d) \le 2d + 2$.
 :::
 
@@ -52,7 +55,7 @@ The simplex code of Chapter 3 has length $n = (q^r - 1)/(q - 1)$ and $q^r$ words
 
 For $d \le \theta n$ the theorem says nothing about the whole code. But we can fix some coordinates and apply it to a shorter code.
 
-::: proposition prop:cbd-plotkin-asymptotic (The Plotkin bound for long codes)
+::: proposition prop:cbd-plotkin-asymptotic (The Plotkin bound for long codes) {lean="none: rests on lem:cbd-change-length"}
 Let $1 \le d \le n$ with $(d - 1)/\theta \le n$, and put $m = \lfloor (d - 1)/\theta \rfloor$. Then
 $$ A_q(n, d) \le d \, q^{n - m} . $$ {#eq:cbd-plotkin-short}
 So a code of length $n$ with relative distance $\delta \le \theta$ has the rate

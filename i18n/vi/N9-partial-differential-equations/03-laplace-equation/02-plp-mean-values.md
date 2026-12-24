@@ -1,7 +1,7 @@
 ---
 title: "Giá trị trung bình"
 source: content/N9-partial-differential-equations/03-laplace-equation/02-plp-mean-values.md
-source_hash: "535e2e5e"
+source_hash: "ce4c959e"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,9 +24,12 @@ $$ M_u(x, r) = \frac{1}{n \omega_n} \int_{S^{n-1}} u(x + r\xi) \, d\sigma(\xi) =
 Nếu $u$ xác định tại $x$, ta đặt $M_u(x, 0) = u(x)$.
 :::
 
+::: lean def:plp-spherical-mean
+:::
+
 Nếu $u$ liên tục trên $\bar B(x, R)$ thì $M_u(x, r)$ là một hàm liên tục của $r \in [0, R]$. Thật vậy, $u$ liên tục đều trên hình cầu compact này. Vậy khi $r$ thay đổi ít hơn một số $\delta$ nào đó, $u(x + r\xi)$ thay đổi ít hơn $\varepsilon$, đồng thời với mọi $\xi$.
 
-::: lemma lem:plp-mean-derivative (Đạo hàm của trung bình)
+::: lemma lem:plp-mean-derivative (Đạo hàm của trung bình) {lean="none: Mathlib has no derivative of the spherical mean in the radius and no Gauss divergence theorem on a ball"}
 Cho $u$ lớp $C^2$ trên một tập mở chứa $\bar B(x, R)$. Với $0 < r < R$,
 $$ \frac{\partial}{\partial r} M_u(x, r) = \frac{1}{n \omega_n r^{n-1}} \int_{B(x, r)} \Delta u \, dy . $$ {#eq:plp-mean-derivative}
 :::
@@ -56,6 +59,9 @@ $$ \int_{B(x, r)} u \, dy = \int_0^r n \omega_n s^{n-1} M_u(x, s) \, ds = u(x) \
 *Phần 2.* Giả sử $\Delta u(x) > 0$ tại một điểm $x \in U$ nào đó. Do tính liên tục, $\Delta u > 0$ trên một hình cầu $B(x, R)$ với $\bar B(x, R) \subseteq U$. Theo @lem:plp-mean-derivative, trung bình $M_u(x, r)$ tăng ngặt khi $0 < r < R$. Nhưng theo giả thiết nó có giá trị hằng $u(x)$. Đây là một mâu thuẫn. Nếu $\Delta u(x) < 0$, ta dùng $-u$.
 :::
 
+::: lean thm:plp-mean-value
+:::
+
 Trong mặt phẳng, công thức thứ nhất là @thm:harm-mean-value. @fig:plp-mean-value cho thấy một ví dụ.
 
 ::: figure fig:plp-mean-value {fig=n9-plp-mean-value width=0.95}
@@ -82,7 +88,7 @@ Trung bình của $1/|x - a|$ trên mặt cầu $|x| = r$ trong $\mathbb{R}^3$, 
 
 Phần 2 của định lý giả thiết rằng $u$ có các đạo hàm cấp hai. Bây giờ ta bỏ giả thiết này.
 
-::: theorem thm:plp-converse (Đảo của tính chất giá trị trung bình)
+::: theorem thm:plp-converse (Đảo của tính chất giá trị trung bình) {lean="none: Mathlib has no converse of the mean value property in R^n"}
 Cho $u$ liên tục trên $U$, và cho $u(x) = M_u(x, r)$ với mỗi hình cầu đóng $\bar B(x, r) \subseteq U$. Khi đó $u$ có các đạo hàm liên tục mọi cấp trên $U$, và $u$ điều hòa.
 :::
 
@@ -104,6 +110,9 @@ Một hàm điều hòa trên $U$ có các đạo hàm liên tục mọi cấp t
 
 ::: proof
 Theo phần 1 của @thm:plp-mean-value, một hàm điều hòa thỏa mãn giả thiết của @thm:plp-converse. Các đạo hàm riêng giao hoán với nhau (@thm:schwarz), nên $\Delta (D^\alpha u) = D^\alpha (\Delta u) = 0$.
+:::
+
+::: lean cor:plp-smooth
 :::
 
 Với phương trình sóng, điều này sai: hàm $u(x, t) = F(x - ct)$ không trơn hơn $F$.

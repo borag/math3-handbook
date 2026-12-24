@@ -1,7 +1,7 @@
 ---
 title: Kiểu đồng nhất
 source: content/F7-type-theory/11-identity-types/02-idty-rules.md
-source_hash: "75dd1918"
+source_hash: "be4faca2"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Quy tắc khử nói cách dùng một đường. Động cơ của nó là mộ
 Cho $\Gamma, x : A, y : A, p : \mathrm{Id}_A(x, y) \vdash C : \mathrm{Type}$, và cho $\Gamma, x : A \vdash c : C[x, y, p := x, x, \mathrm{refl}_x]$. Khi đó
 $$ \dfrac{\Gamma \vdash a : A \quad \Gamma \vdash b : A \quad \Gamma \vdash q : \mathrm{Id}_A(a, b)}{\Gamma \vdash \mathrm{J}_C(c, a, b, q) : C[x, y, p := a, b, q]}\ \mathrm{IdE} $$
 với quy tắc tính toán $\mathrm{J}_C(c, a, a, \mathrm{refl}_a) \to c[x := a]$. Viết thành một hằng,
-$$ \mathrm{J} : \Pi A{:}\mathrm{Type}.\,\Pi C{:}(\Pi x\,y{:}A.\,\mathrm{Id}_A(x, y) \to \mathrm{Type}).\,(\Pi x{:}A.\,C\,x\,x\,\mathrm{refl}_x) \to \Pi x\,y{:}A.\,\Pi p{:}\mathrm{Id}_A(x, y).\,C\,x\,y\,p. $$
+$$ \begin{aligned} \mathrm{J} : {} & \Pi A{:}\mathrm{Type}.\,\Pi C{:}(\Pi x\,y{:}A.\,\mathrm{Id}_A(x, y) \to \mathrm{Type}). \\ &(\Pi x{:}A.\,C\,x\,x\,\mathrm{refl}_x) \to \Pi x\,y{:}A.\,\Pi p{:}\mathrm{Id}_A(x, y).\,C\,x\,y\,p. \end{aligned} $$
 :::
 
 ::: lean def:idty-j
@@ -49,7 +49,7 @@ Cho $D\,x\,y\,p$ là kiểu $\Pi C{:}(\Pi z{:}A.\,\mathrm{Id}_A(x, z) \to \mathr
 
 Nhân kiểm tra của Chương 9 đã chấp nhận khai báo của `Id` ở trên. Hàm đệ quy nguyên thủy `Id.rec.{1}` của nó là quy nạp đường có gốc với động cơ vào `Type`, và mọi phép toán trên đường của chương này là các định nghĩa dựng trên nó.
 
-::: algorithm alg:idty-j (Kiểu đồng nhất và J trong nhân kiểm tra)
+::: algorithm alg:idty-j (Kiểu đồng nhất và J trong nhân kiểm tra) {lean="none: nhân của Chương 9 không có khai báo quy nạp, nên Id và hàm đệ quy của nó không kiểm tra được bằng nhân này"}
 Đầu vào: môi trường của @alg:cic-kernel với `Nat` và `Bool`. Đầu ra: môi trường với `Id`, hàm đệ quy nguyên thủy của nó và định nghĩa `J`, mỗi cái đều đã được kiểm tra.
 
 1. Thêm khai báo của `Id`. Nhân kiểm tra xét năm điều kiện của @def:cic-inductive và tạo ra hàm tạo kiểu, hàm tạo `Id.refl` và hàm đệ quy nguyên thủy `Id.rec.{u}`.

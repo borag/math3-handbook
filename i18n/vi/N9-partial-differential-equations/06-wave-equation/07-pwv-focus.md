@@ -1,7 +1,7 @@
 ---
 title: "Tiêu điểm và sự suy giảm"
 source: content/N9-partial-differential-equations/06-wave-equation/07-pwv-focus.md
-source_hash: "b2457735"
+source_hash: "4bcc0e58"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ $$ u(x, t) = \frac{(r + t) \gamma(r + t) + (r - t) \gamma(r - t)}{2r} + \frac{1}
 
 Ở xa gốc tọa độ, đây là tổng của hai sóng với thừa số $\frac1r$. Sóng chạy về tâm lớn lên như $\frac1r$.
 
-::: proposition prop:pwv-focus (Mất một đạo hàm tại tiêu điểm)
+::: proposition prop:pwv-focus (Mất một đạo hàm tại tiêu điểm) {lean="none: needs Kirchhoff's formula with radial data, which Mathlib does not have"}
 Xét $u_{tt} = \Delta u$ trong $\mathbb{R}^3$ với dữ kiện xuyên tâm.
 
 1. Nếu $g(x) = \gamma(|x|)$ thuộc lớp $C^3$ và $h(x) = \eta(|x|)$ thuộc lớp $C^2$ thì $u(0, t) = \gamma(t) + t \gamma'(t) + t \eta(t)$ với $t \ge 0$.
@@ -31,7 +31,7 @@ $$ u(0, t) = v_r(0, t) = \frac{d}{dt} \big( t \gamma(t) \big) = \frac{d}{dt} \Bi
 Khi $t \to 1$, đạo hàm cấp hai của vế phải có dáng điệu như $-15 (1 - t^2)^{-1/2}$ và không bị chặn. Điều này mâu thuẫn với $u \in C^2(\mathbb{R}^3 \times [0, 1])$.
 :::
 
-Theo phần 2, không có chặn nào dạng $\sup_x |u(x, t)| \le C(t) \sup |g|$ đúng được trong $\mathbb{R}^3$. Số hạng $t \sup|\nabla g|$ trong @eq:pwv-kirchhoff-bound là cần thiết. Trên một đường thẳng, $\sup |g|$ là đủ, theo @eq:pwv-stability. Phần 3 chỉ ra rằng không thể thay lớp $C^3$ trong @thm:pwv-kirchhoff bằng $C^2$. Ở xa tâm, @eq:pwv-radial không chứa đạo hàm nào của dữ kiện: sự mất mát xảy ra tại nơi sóng gặp chính nó.
+Theo phần 2, không có cận nào dạng $\sup_x |u(x, t)| \le C(t) \sup |g|$ đúng được trong $\mathbb{R}^3$. Số hạng $t \sup|\nabla g|$ trong @eq:pwv-kirchhoff-bound là cần thiết. Trên một đường thẳng, $\sup |g|$ là đủ, theo @eq:pwv-stability. Phần 3 chỉ ra rằng không thể thay lớp $C^3$ trong @thm:pwv-kirchhoff bằng $C^2$. Ở xa tâm, @eq:pwv-radial không chứa đạo hàm nào của dữ kiện: sự mất mát xảy ra tại nơi sóng gặp chính nó.
 
 ::: example ex:pwv-focus (Một vỏ cầu chạy về tâm)
 Cho $h = 0$, và cho $\gamma(s) = \big( 1 - (s - 3)^2 \big)^4$ khi $2 \le s \le 4$ và $\gamma = 0$ tại các $s \ge 0$ khác. Dữ kiện là một vỏ cầu bán kính $3$ với giá trị lớn nhất bằng $1$. Dữ kiện này thuộc lớp $C^3$, vì $\gamma$ và ba đạo hàm đầu của nó bằng $0$ tại $s = 2$ và $s = 4$. Vỏ cầu tách thành hai nửa, một nửa chạy ra ngoài và một nửa chạy vào trong.
@@ -49,7 +49,7 @@ Sóng xuyên tâm của @ex:pwv-focus theo khoảng cách $r$ đến tâm, (a) t
 
 Sau tiêu điểm, sóng trải ra trên những mặt cầu ngày càng lớn. Năng lượng của nó là tích phân của $\frac12 (u_t^2 + |\nabla u|^2)$, và Chương 8 chỉ ra rằng năng lượng này không thay đổi. Năng lượng nằm trong một vỏ cầu có bề dày cố định và diện tích xấp xỉ $4\pi t^2$. Vậy ta chờ đợi rằng $u$ giảm như $\frac1t$. Công thức Kirchhoff chứng minh điều đó, kèm theo một hằng số.
 
-::: proposition prop:pwv-decay (Sự suy giảm trong ba chiều)
+::: proposition prop:pwv-decay (Sự suy giảm trong ba chiều) {lean="none: needs Kirchhoff's formula and surface integrals on spheres, which Mathlib does not have"}
 Cho $g \in C^3(\mathbb{R}^3)$ và $h \in C^2(\mathbb{R}^3)$ bằng $0$ bên ngoài hình cầu $B(0, a)$. Cho $|g| \le A$, $|\nabla g| \le A_1$ và $|h| \le B$ trên $\mathbb{R}^3$. Khi đó với mọi $x \in \mathbb{R}^3$ và $t > 0$
 $$ |u(x, t)| \le \frac at \big( A + aA_1 + aB \big) . $$ {#eq:pwv-decay}
 Lũy thừa của $t$ là tốt nhất: nếu $g = 0$ và $h(x) = \eta(|x|) \ge 0$ không đồng nhất bằng $0$ thì $u(x, t) = \frac{1}{2t} \int_0^a s \, \eta(s) \, ds > 0$ khi $|x| = t \ge \frac a2$.
@@ -57,10 +57,10 @@ Lũy thừa của $t$ là tốt nhất: nếu $g = 0$ và $h(x) = \eta(|x|) \ge 
 
 Ý tưởng là phần nằm trong hình cầu $B(0, a)$ của một mặt cầu bán kính bất kỳ có diện tích không quá $4\pi a^2$. Trong @eq:pwv-kirchhoff-surface, diện tích này được chia cho $4\pi t^2$, và một thừa số $t$ quay lại cùng với $\nabla g$ và $h$. @exr:pwv-decay yêu cầu chứng minh.
 
-Chặn này dành cho giá trị lớn nhất trên mọi $x$. Tại một điểm cố định $x$, nghiệm bằng $0$ sau thời điểm $|x| + a$, theo nguyên lý Huygens.
+Cận này dành cho giá trị lớn nhất trên mọi $x$. Tại một điểm cố định $x$, nghiệm bằng $0$ sau thời điểm $|x| + a$, theo nguyên lý Huygens.
 
 ::: check chk:pwv-focus
 1. Cho $g = 0$ và $h(x) = |x|^2$. Hãy tìm $u(x, t)$ từ @eq:pwv-radial.
 2. Trong @ex:pwv-focus, vì sao $u(0, t) = 0$ khi $t \ge 4$?
-3. Dùng @prop:pwv-decay cho dữ kiện với $a = 1$, $A = 0$ và $B = 1$. Hãy so sánh chặn tại $t = 5$ với giá trị trong @ex:pwv-sound.
+3. Dùng @prop:pwv-decay cho dữ kiện với $a = 1$, $A = 0$ và $B = 1$. Hãy so sánh cận tại $t = 5$ với giá trị trong @ex:pwv-sound.
 :::

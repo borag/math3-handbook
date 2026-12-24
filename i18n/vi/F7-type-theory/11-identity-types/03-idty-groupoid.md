@@ -1,7 +1,7 @@
 ---
 title: Các đường lập thành một grupoit
 source: content/F7-type-theory/11-identity-types/03-idty-groupoid.md
-source_hash: "295c140f"
+source_hash: "e2cc8f23"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,7 +93,9 @@ Với $u : P\,x$, $p : \mathrm{Id}_A(x, y)$ và $q : \mathrm{Id}_A(y, z)$:
 
 1. $\mathrm{transport}^P(\mathrm{refl}_x, u) \equiv u$;
 2. có một đường $\mathrm{transport}^P(\mathrm{trans}(p, q), u) = \mathrm{transport}^P(q, \mathrm{transport}^P(p, u))$;
-3. có các đường $\mathrm{transport}^P(\mathrm{sym}(p), \mathrm{transport}^P(p, u)) = u$ và $\mathrm{transport}^P(p, \mathrm{transport}^P(\mathrm{sym}(p), v)) = v$ với $v : P\,y$, nên $\mathrm{transport}^P(p, {-})$ có một nghịch đảo sai khác các đường.
+3. có các đường
+   $$ \begin{aligned} \mathrm{transport}^P(\mathrm{sym}(p), \mathrm{transport}^P(p, u)) &= u, \\ \mathrm{transport}^P(p, \mathrm{transport}^P(\mathrm{sym}(p), v)) &= v \end{aligned} $$
+   với $v : P\,y$, nên $\mathrm{transport}^P(p, {-})$ có một nghịch đảo sai khác các đường.
 :::
 
 ::: proof
@@ -113,7 +115,7 @@ Phép vận chuyển trong một họ. Bên dưới, kiểu cơ sở $A$ với m
 
 Các phép toán và các luật là các hạng thức, nên nhân kiểm tra của Chương 9 xét được chúng. Gói `examples/F7/idty` chứa chúng trong ký hiệu của nhân kiểm tra.
 
-::: algorithm alg:idty-paths (Các phép toán grupoit như các hạng thức đã kiểm tra)
+::: algorithm alg:idty-paths (Các phép toán grupoit như các hạng thức đã kiểm tra) {lean="none: nhân của Chương 9 không có khai báo quy nạp, nên các hạng thức không kiểm tra được bằng nhân này"}
 Đầu vào: môi trường của @alg:idty-j. Đầu ra: các định nghĩa `sym`, `trans`, `ap` và `transport`, cùng một chứng minh đã kiểm tra cho mỗi luật của @thm:idty-groupoid và cho đường thứ nhất của @prop:idty-ap.
 
 1. Định nghĩa mỗi phép toán bằng một lần dùng `Id.rec.{1}`, với động cơ và trường hợp cơ sở trong chứng minh của nó ở trên, và kiểm tra thân với kiểu của nó.

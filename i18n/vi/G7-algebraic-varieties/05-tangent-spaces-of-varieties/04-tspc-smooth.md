@@ -1,7 +1,7 @@
 ---
 title: "Các điểm trơn"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/04-tspc-smooth.md
-source_hash: "1a887b53"
+source_hash: "a38e8292"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Theo @eq:tspc-dim-bound không gian tiếp xúc tại $p$ có số chiều ít n
 
 ::: definition def:tspc-smooth (Điểm trơn)
 Cho $X$ là một đa tạp tựa xạ ảnh. Một điểm $p \in X$ là một **điểm trơn của một đa tạp** $X$ nếu $\dim T_pX = \dim_p X$. Nếu không thì $p$ là *kỳ dị*. Tập các điểm này là **tập các điểm kỳ dị** $\operatorname{Sing} X$. Nếu nó rỗng thì $X$ là một **đa tạp đại số trơn**.
+:::
+
+::: lean def:tspc-smooth
 :::
 
 Ở đây $\dim_p X$ là số chiều lớn nhất của một thành phần đi qua $p$. Với một mặt phẳng cùng với một đường thẳng không gặp nó, các điểm của đường thẳng là trơn, vì ở đó $\dim_p X = 1$.
@@ -38,7 +41,7 @@ Ba mặt và các tập điểm kỳ dị của chúng: đỉnh của mặt nón
 
 Tại một điểm mà hai thành phần cắt nhau có quá nhiều hướng. Đó là một định lý (@fig:tspc-singular, ở giữa).
 
-::: proposition prop:tspc-one-component (Một thành phần)
+::: proposition prop:tspc-one-component (Một thành phần) {lean="none: Mathlib has no regular local rings of varieties at points and no components through a point, so this statement is not there"}
 Một điểm trơn của $X$ chỉ nằm trên một thành phần của $X$.
 :::
 
@@ -50,7 +53,7 @@ Mệnh đề đảo không đúng. Đường cong có điểm lùi $y^2 = x^3$ l
 
 ## Hầu hết các điểm là trơn
 
-::: theorem thm:tspc-smooth-dense (Các điểm trơn là trù mật)
+::: theorem thm:tspc-smooth-dense (Các điểm trơn là trù mật) {lean="none: Mathlib has no Jacobian criterion over a variety, so the openness and density of the smooth points have no statement there"}
 Cho $X$ là một đa tạp tựa xạ ảnh khác rỗng. Tập các điểm trơn của $X$ là mở và trù mật trong $X$. Nói riêng $\operatorname{Sing} X$ là một tập đóng.
 :::
 

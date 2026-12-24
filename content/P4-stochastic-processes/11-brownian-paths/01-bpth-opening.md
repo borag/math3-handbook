@@ -2,7 +2,7 @@
 title: How rough is a path
 ---
 
-Let $B$ be a Brownian motion as in P3, @def:brown-brownian. For $0 < h \le 1$ look at the largest increment over a time $h$ in the unit interval,
+Let $B$ be a Brownian motion as in @def:brown-brownian. For $0 < h \le 1$ look at the largest increment over a time $h$ in the unit interval,
 $$ M(h) = \max_{0 \le t \le 1 - h} \lvert B_{t+h} - B_t \rvert . $$
 One fixed increment has the law $N(0, h)$, so its size is $\sqrt h$. The maximum runs over many increments and is larger. @alg:bpth-modulus finds it on the grid of a simulated path.
 
@@ -31,6 +31,9 @@ func LargestIncrements(b []float64) []float64 {
 // Levy returns sqrt(2 h log(1/h)).
 func Levy(h float64) float64 { return math.Sqrt(2 * h * math.Log(1/h)) }
 ```
+:::
+
+::: lean alg:bpth-modulus
 :::
 
 The table shows one simulated path with $2^{20}$ steps, from the Go seed $1$. The maximum is over the grid times $t$ only.

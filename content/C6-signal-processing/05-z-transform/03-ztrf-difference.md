@@ -16,6 +16,9 @@ Its impulse response $h$ grows at most geometrically. Put $L = \max(1, \sum_j |a
 Let an LTI system have the impulse response $h$ with a nonempty region of convergence. Its **transfer function** is the z-transform $H(z) = \sum_n h[n]\, z^{-n}$ of $h$, together with the region of convergence.
 :::
 
+::: lean def:ztrf-transfer-function
+:::
+
 For the recursion, put $x = \delta$ in @eq:ztrf-recursion and take transforms. A delay by $j$ steps is a factor $z^{-j}$, so
 $$ H(z) = \frac{B(z)}{A(z)} , \qquad B(z) = \sum_{k=0}^{M} b_k\, z^{-k} , \qquad A(z) = 1 - \sum_{j=1}^{N} a_j\, z^{-j} . $$ {#eq:ztrf-quotient}
 The taps stand in the numerator, and the old outputs in the denominator with the opposite sign. On the unit circle it is @eq:ltis-rational. The recursion at the start of this section has $H(z) = \frac{1}{1 - 1/z + 1/(4z^2)} = \frac{1}{(1 - 0.5/z)^2}$, which explains the numbers.
@@ -26,7 +29,7 @@ Both $A$ and $B$ are polynomials in $w = \frac1z$. We say that $H = B/A$ is in l
 $$ A(z) = \prod_{i=1}^{\ell} \Big( 1 - \frac{p_i}{z} \Big)^{m_i} , \qquad m_1 + \dots + m_\ell = N , $$ {#eq:ztrf-factored}
 with distinct numbers $p_i \ne 0$. We always name a pole by its place $p_i$ in the plane of $z$, not by the zero $\frac{1}{p_i}$ of $A$ in $w$.
 
-::: theorem thm:ztrf-rational (Impulse responses of recursions)
+::: theorem thm:ztrf-rational (Impulse responses of recursions) {lean="none: the impulse responses of a recursion as sums of polynomials times powers of the poles need partial fractions for rational functions, which Mathlib does not have in this form"}
 Let $H = B/A$ be in lowest terms, with $A$ as in @eq:ztrf-factored, and let $h$ be the impulse response of the recursion @eq:ztrf-recursion with a zero past.
 
 (a) There are polynomials $q_1, \dots, q_\ell$, where $q_i$ has exactly the degree $m_i - 1$, such that

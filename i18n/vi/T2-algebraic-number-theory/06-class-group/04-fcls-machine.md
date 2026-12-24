@@ -1,7 +1,7 @@
 ---
 title: "Tính nhóm lớp bằng máy"
 source: content/T2-algebraic-number-theory/06-class-group/04-fcls-machine.md
-source_hash: "883fbc63"
+source_hash: "64c5f0a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ là một đồng cấu toàn ánh. Gọi $\Lambda$ là hạt nhân của nó. C
 Một **ma trận quan hệ của nhóm lớp** $\operatorname{Cl}(K)$ là một ma trận nguyên có $k$ cột mà các hàng của nó sinh ra nhóm $\Lambda$ của mọi quan hệ giữa các phần tử sinh $[\mathfrak{p}_1], \dots, [\mathfrak{p}_k]$.
 :::
 
+::: lean def:fcls-relation-matrix
+:::
+
 Tập A3 tính thương của $\mathbb{Z}^k$ theo các hàng của một ma trận. Nếu $D$ là dạng chuẩn Smith của ma trận đó với các phần tử trên đường chéo $d_1 \mid d_2 \mid \dots \mid d_k$, thì thương là $\mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_k$ (@thm:fab-smith, @alg:fab-structure). Với $\mathbb{Q}(\sqrt{-30})$ và các iđêan nguyên tố $\mathfrak{p}_2$, $\mathfrak{p}_3$, $\mathfrak{p}_5$, các quan hệ của @ex:fcls-minus-30 cho
 $$ A = \begin{pmatrix} 2 & 0 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 2 \\ 1 & 1 & 1 \end{pmatrix}, \qquad D = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 2 \\ 0 & 0 & 0 \end{pmatrix}, $$
 và nhóm là $\mathbb{Z}/2 \times \mathbb{Z}/2$, như trong @fig:fcls-relations.
@@ -31,7 +34,7 @@ Từ các phần tử tới nhóm với $\mathbb{Q}(\sqrt{-30})$. Mỗi phần t
 
 Một chương trình tìm các quan hệ theo cùng cách như ta làm. Nó duyệt qua các phần tử $\alpha$ có tọa độ nhỏ, và giữ lại những phần tử mà $(\alpha)$ là một tích của các $\mathfrak{p}_i$. Nhưng các quan hệ tìm được theo cách này sinh ra một nhóm con $\Lambda'$ của $\Lambda$, và không có gì trong phép tìm cho ta biết rằng $\Lambda' = \Lambda$.
 
-::: proposition prop:fcls-search (Các quan hệ từ một phép tìm)
+::: proposition prop:fcls-search (Các quan hệ từ một phép tìm) {lean="none: mệnh đề làm việc với dàn các quan hệ của nhóm lớp, mà Mathlib không có"}
 Cho $\Lambda' \subseteq \Lambda$ là một nhóm con được sinh bởi các quan hệ mà ta biết, và cho $G = \mathbb{Z}^k/\Lambda'$.
 
 1. Nhóm $\operatorname{Cl}(K)$ là một nhóm thương của $G$. Nếu $G$ hữu hạn, thì $h_K$ chia hết $\lvert G \rvert$.
@@ -44,7 +47,7 @@ Cho $\Lambda' \subseteq \Lambda$ là một nhóm con được sinh bởi các qu
 
 Vậy phép tìm cho nửa trên của công việc, và phần thứ hai cho ta biết chính xác điều gì còn lại cho nửa dưới. Với $\mathbb{Q}(\sqrt{-14})$, các quan hệ đã biết cho một nhóm cyclic cấp $4$, và phần tử duy nhất có cấp nguyên tố của nó là $2c$ theo ký hiệu cộng. Đây là lý do mà việc kiểm tra một iđêan là đủ trong @ex:fcls-minus-14. Với $\mathbb{Z}/2 \times \mathbb{Z}/2$ có ba phần tử cấp $2$, và ta đã kiểm tra ba iđêan.
 
-::: algorithm alg:fcls-class-group (Một nhóm có toàn ánh lên nhóm lớp)
+::: algorithm alg:fcls-class-group (Một nhóm có toàn ánh lên nhóm lớp) {lean="none: thuật toán dựa trên các phần tử sinh và dàn các quan hệ của nhóm lớp, mà Mathlib không có"}
 Đầu vào: vành $\mathcal{O}_K$, cho dưới dạng $\mathbb{Z}[x]/(F)$, một cận sao cho các iđêan nguyên tố có chuẩn nhiều nhất là cận này sinh ra $\operatorname{Cl}(K)$, và một cỡ tìm kiếm $s$. Đầu ra: các iđêan nguyên tố, các quan hệ từ các phần tử có tọa độ trong $\{-s, \dots, s\}$, cùng hạng và các nhân tử bất biến của nhóm thương $G$.
 
 ```go file=examples/T2/classgroup/classgroup.go region=group
@@ -84,7 +87,7 @@ Câu trả lời của @alg:fcls-class-group là một cận trên: nếu hạng
 
 Có hai cách chứng minh rằng một iđêan $\mathfrak{a}$ có chuẩn $n$ không phải là iđêan chính. Cách thứ nhất là một đồng dư loại trừ các chuẩn $\pm n$, như với $\mathbb{Q}(\sqrt{10})$ và $\mathbb{Q}(\sqrt[3]{7})$. Cách này ngắn, nhưng không nhất thiết có một đồng dư như vậy. Cách thứ hai là kiểm tra mọi phần tử có kích thước bị chặn, và cách này luôn làm được. Với một trường bậc hai ảo, chuẩn là một dạng dương, nên chỉ có hữu hạn phần tử có chuẩn $n$. Một trường bậc hai thực có một phần tử khả nghịch lớn hơn $1$, vì phương trình Pell có nghiệm (@thm:pell-existence), và một phần tử khả nghịch như vậy giúp ta.
 
-::: lemma lem:fcls-real-generator (Một phần tử sinh có kích thước bị chặn)
+::: lemma lem:fcls-real-generator (Một phần tử sinh có kích thước bị chặn) {lean="none: Mathlib không có cận cho một phần tử sinh của một iđêan chính trong một trường bậc hai thực qua phần tử khả nghịch cơ bản"}
 Cho $K \subset \mathbb{R}$ là một trường bậc hai thực, cho $\varepsilon > 1$ là một phần tử khả nghịch của $\mathcal{O}_K$, và cho $\mathfrak{a}$ là một iđêan chính có chuẩn $n$. Khi đó $\mathfrak{a}$ có một phần tử sinh $\gamma$ với $\lvert \gamma \rvert < \sqrt{n\varepsilon}$ và $\lvert \gamma' \rvert \leq \sqrt{n\varepsilon}$, trong đó $\gamma'$ là liên hợp của nó. Nói riêng $\lvert \gamma - \gamma' \rvert < 2\sqrt{n\varepsilon}$.
 :::
 
@@ -106,7 +109,7 @@ Với $243$ trường bậc hai có $\lvert d \rvert \leq 200$, cỡ $2$ là đ�
 Các số lớp của các trường bậc hai ảo với $-1000 < d_K < 0$ theo $\sqrt{\lvert d_K \rvert}$. Các chấm đậm là $84$ trường có $3 \mid h_K$. Đường thẳng là $h = \sqrt{\lvert d_K\rvert}$. Chấm cuối cùng ở độ cao $1$ là $d_K = -163$.
 :::
 
-Phương pháp của ta chậm với các biệt thức lớn, vì số các iđêan nguyên tố dưới $M_K$ tăng như $\sqrt{\lvert d_K\rvert}$, sai khác một lôgarit. Nếu giả thuyết Riemann suy rộng là đúng, thì các iđêan nguyên tố có chuẩn nhiều nhất là $12(\log\lvert d_K\rvert)^2$ sinh ra $\operatorname{Cl}(K)$ [@bach1990]. Các chương trình cho các trường lớn dùng một cận nhỏ hơn như vậy và các quan hệ ngẫu nhiên, và chúng tính các phần tử khả nghịch cùng một lúc [@cohen1993, Section 6.5]. Câu trả lời của chúng phụ thuộc vào giả thuyết cho đến khi một phép kiểm tra riêng gỡ bỏ sự phụ thuộc này.
+Phương pháp của ta chậm với các biệt thức lớn, vì số các iđêan nguyên tố dưới $M_K$ tăng như $\sqrt{\lvert d_K\rvert}$, sai khác một lôgarit. Nếu giả thuyết Riemann tổng quát là đúng, thì các iđêan nguyên tố có chuẩn nhiều nhất là $12(\log\lvert d_K\rvert)^2$ sinh ra $\operatorname{Cl}(K)$ [@bach1990]. Các chương trình cho các trường lớn dùng một cận nhỏ hơn như vậy và các quan hệ ngẫu nhiên, và chúng tính các phần tử khả nghịch cùng một lúc [@cohen1993, Section 6.5]. Câu trả lời của chúng phụ thuộc vào giả thuyết cho đến khi một phép kiểm tra riêng gỡ bỏ sự phụ thuộc này.
 
 ::: check chk:fcls-machine
 1. Cho hai phần tử sinh có các quan hệ $(2, 1)$ và $(0, 3)$, và không biết quan hệ nào khác. Tính $G$. Phải kiểm tra những iđêan nào để chứng minh $G \cong \operatorname{Cl}(K)$?

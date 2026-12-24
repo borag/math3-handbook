@@ -10,6 +10,9 @@ $$ (1 - \delta) \lVert x \rVert^2 \le \lVert Ax \rVert^2 \le (1 + \delta) \lVert
 We say that $A$ has the **restricted isometry property** of order $k$ when $\delta_k$ is less than a bound that the context gives.
 :::
 
+::: lean def:cpsr-isometry
+:::
+
 A linear map with $\delta = 0$ in @eq:cpsr-isometry for all $x$ is an isometry. It has a null space $\{0\}$, so this is impossible for $m < N$. The condition is only for sparse $x$, hence the word *restricted*. The constants do not fall when the order grows: $\delta_1 \le \delta_2 \le \dots \le \delta_N$. The first one, $\delta_1$, compares the squared norms of the columns with $1$. If $\delta_{2k} < 1$, then two different $k$-sparse vectors never have the same data (@exr:cpsr-injective).
 
 For a set $S$ of $k$ indices let $A_S$ hold the columns with indices in $S$. For nonzero vectors $x$ with support in $S$ the quotient $\frac{\lVert A x \rVert^2}{\lVert x \rVert^2}$ is the Rayleigh quotient of the matrix $A_S^* A_S$. So it runs from the smallest to the largest eigenvalue of this matrix (@thm:rayleigh for real matrices, and @eq:man-rayleigh-average for complex ones). Therefore $\delta_k$ is the largest distance from $1$ of an eigenvalue of the matrices $A_S^* A_S$ with $|S| = k$.
@@ -24,7 +27,7 @@ For $s = 2$ they are $\frac23$ and $\frac43$, so $\delta_2 = \frac13$. For $s = 
 
 In the example $\delta_k = (k - 1)\mu$. In general this number is an upper bound.
 
-::: proposition prop:cpsr-coherence (Isometry constants and coherence)
+::: proposition prop:cpsr-coherence (Isometry constants and coherence) {lean="none: the bound on the isometry constant needs the Gershgorin bound for the Gram matrix of the columns on a support, which Mathlib does not give in this form"}
 Let the columns of $A$ have norm $1$, and let $\mu$ be the largest $|\langle a_i, a_j \rangle|$ with $i \ne j$. Then $\delta_k \le (k - 1) \mu$.
 :::
 
@@ -36,7 +39,7 @@ By the Welch bound (@prop:sprs-welch) the coherence is at least of order $\frac{
 
 An isometry keeps the inner products as well as the lengths. A matrix with a small isometry constant nearly keeps the products of sparse vectors.
 
-::: lemma lem:cpsr-disjoint (Products of sparse vectors)
+::: lemma lem:cpsr-disjoint (Products of sparse vectors) {lean="none: the bound for products of sparse vectors needs the polarization identity with the isometry constant on the union of the supports, which has no short proof from Mathlib"}
 Let $u, v \in \mathbb{K}^N$, and suppose that $\operatorname{supp} u \cup \operatorname{supp} v$ has at most $t$ elements. Then
 $$ |\langle Au, Av \rangle - \langle u, v \rangle| \le \delta_t \lVert u \rVert \lVert v \rVert . $$ {#eq:cpsr-products}
 In particular, if $u$ and $v$ have disjoint supports with $r$ and $s$ elements, then $|\langle Au, Av \rangle| \le \delta_{r+s} \lVert u \rVert \lVert v \rVert$.

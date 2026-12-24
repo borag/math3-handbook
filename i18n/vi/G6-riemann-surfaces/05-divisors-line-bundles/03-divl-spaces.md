@@ -1,7 +1,7 @@
 ---
 title: "Không gian L(D)"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/03-divl-spaces.md
-source_hash: "b9814928"
+source_hash: "2021ab8d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,9 +16,12 @@ $$ L(D) = \{ f : f \text{ là một hàm phân hình khác không trên } X \tex
 Số chiều của nó như một không gian vectơ phức được ký hiệu là $l(D)$.
 :::
 
+::: lean def:divl-space
+:::
+
 Cho $D = \sum_p n_p \, p$. Một hàm $f \neq 0$ nằm trong $L(D)$ nếu $\operatorname{ord}_p f \geq - n_p$ với mỗi $p$. Tại nơi $n_p > 0$, ta cho phép một cực điểm cấp không quá $n_p$. Tại nơi $n_p < 0$, ta đòi một không điểm cấp ít nhất $- n_p$. Tại mọi điểm khác, $f$ phải chỉnh hình. Vì $\operatorname{ord}_p(f + g) \geq \min(\operatorname{ord}_p f, \operatorname{ord}_p g)$ khi $f$, $g$ và $f + g$ khác $0$, nên $L(D)$ là một không gian vectơ. Nếu $D \leq E$ thì $L(D) \subseteq L(E)$. Với $D = 0$, nó gồm các hàm chỉnh hình, nên $L(0) = \mathbb{C}$ và $l(0) = 1$.
 
-::: theorem thm:divl-dimension-bound (Các chặn đầu tiên cho l(D))
+::: theorem thm:divl-dimension-bound (Các cận đầu tiên cho l(D)) {lean="none: chứng minh cần sự kiện một ước chính có bậc 0, điều này dựa trên bậc của một ánh xạ chỉnh hình mà Mathlib không có"}
 Cho $D$ và $E$ là các ước trên mặt Riemann compact $X$.
 
 1. Nếu $D \sim E$ thì $l(D) = l(E)$.
@@ -34,11 +37,11 @@ Cho $D$ và $E$ là các ước trên mặt Riemann compact $X$.
 4. Đặt $d = \deg D$, và chọn một điểm $p$ bất kỳ. Theo phần 2, $L(D - (d + 1) p) = 0$. Theo phần 3, mỗi bước trong $d + 1$ bước đi từ $D - (d + 1) p$ đến $D$ làm số chiều tăng thêm không quá $1$. Vậy $l(D) \leq d + 1$, và đặc biệt $L(D)$ có số chiều hữu hạn.
 :::
 
-Vậy $l(D)$ chỉ phụ thuộc vào lớp của $D$. Chặn trong phần 4 đạt được trên mặt cầu. Theo @exr:divl-dimension-equality, trên mọi mặt khác, không có ước bậc dương nào đạt chặn đó.
+Vậy $l(D)$ chỉ phụ thuộc vào lớp của $D$. Cận trong phần 4 đạt được trên mặt cầu. Theo @exr:divl-dimension-equality, trên mọi mặt khác, không có ước bậc dương nào đạt cận đó.
 
 ## Mặt cầu
 
-::: proposition prop:divl-sphere-spaces (Các không gian trên mặt cầu)
+::: proposition prop:divl-sphere-spaces (Các không gian trên mặt cầu) {lean="none: các không gian L(D) trên mặt cầu Riemann cần mặt cầu như một đa tạp phức, mà Mathlib không có"}
 Với $n \geq 0$, không gian $L(n \infty)$ trên $\mathbb{P}^1$ gồm các đa thức bậc không quá $n$. Với mỗi ước $D$ trên $\mathbb{P}^1$ có bậc $d \geq 0$, ta có $l(D) = d + 1$.
 :::
 
@@ -48,7 +51,7 @@ Một hàm trong $L(n \infty)$ là hàm hữu tỉ không có cực điểm tron
 
 ## Xuyến
 
-::: proposition prop:divl-torus-spaces (Các không gian trên một xuyến)
+::: proposition prop:divl-torus-spaces (Các không gian trên một xuyến) {lean="none: chứng minh cần phép đếm các không điểm và các cực điểm của một hàm eliptic, mà Mathlib không có"}
 Cho $X = \mathbb{C}/\Lambda$.
 
 1. Ta có $L(0) = L([0]) = \mathbb{C}$. Với $n \geq 2$, các hàm $1, \wp, \wp', \dots, \wp^{(n - 2)}$ lập thành một cơ sở của $L(n [0])$. Vậy $l(n [0]) = n$ với $n \geq 1$.
@@ -67,7 +70,7 @@ Trên xuyến, $l(D) = \deg D$ khi bậc dương, ít hơn một so với trên 
 Cho $h$ là một đa thức bậc $2g + 1$ có các nghiệm phân biệt, với $g \geq 1$, và cho $X$ là mặt compact $y^2 = h(x)$ giống $g$. Mặt này có một điểm $\infty$ duy nhất nằm trên $x = \infty$. Trong các bản đồ @eq:sdf-hyperelliptic-charts, hàm $v$ là một bản đồ tại đó, $u = 1/x$ có cấp $2$ và $y = v/u^{g + 1}$ có cấp $1 - 2(g + 1)$. Vậy
 $$ \operatorname{ord}_\infty x = -2 , \qquad \operatorname{ord}_\infty y = -(2g + 1) . $$ {#eq:divl-hyperelliptic-orders}
 
-::: proposition prop:divl-hyperelliptic-basis (Các hàm chỉ có cực điểm tại vô cùng)
+::: proposition prop:divl-hyperelliptic-basis (Các hàm chỉ có cực điểm ở vô cực) {lean="none: chứng minh cần cấp của x và y tại các điểm của y² = h(x), đọc trong các bản đồ mà Mathlib không có"}
 Cho $X$ là mặt $y^2 = h(x)$ với $\deg h = 2g + 1$. Các hàm phân hình trên $X$ không có cực điểm ngoài $\infty$ là các hàm $a(x) + b(x) \, y$ với $a$ và $b$ là đa thức. Với $n \geq 0$, các hàm
 $$ x^i y^j , \qquad i \geq 0 , \quad j \in \{ 0, 1 \} , \quad 2i + (2g + 1) j \leq n , $$ {#eq:divl-hyperelliptic-basis}
 lập thành một cơ sở của $L(n \infty)$.
@@ -76,7 +79,7 @@ lập thành một cơ sở của $L(n \infty)$.
 ::: proof
 Đặt $\sigma(x, y) = (x, -y)$, ánh xạ này mở rộng thành một ánh xạ song chỉnh hình của $X$ với $\sigma(\infty) = \infty$. Cho $f$ là một hàm phân hình không có cực điểm ngoài $\infty$. Khi đó $A = \frac{1}{2} (f + f \circ \sigma)$ và $B = \frac{1}{2} (f - f \circ \sigma)$ không có cực điểm ngoài $\infty$, và $f = A + B$, $A \circ \sigma = A$, $B \circ \sigma = - B$.
 
-*Phần $A$ là một đa thức theo $x$.* Với $t \in \mathbb{C}$, các điểm có $x = t$ được $\sigma$ hoán đổi, nên $A$ nhận cùng một giá trị $a(t)$ tại các điểm đó. Tại nơi $h(t) \neq 0$, hàm $x$ là một bản đồ, nên $a$ chỉnh hình gần $t$. Gần một nghiệm $t_0$ của $h$, hàm $a$ bị chặn. Lý do là $A$ liên tục tại điểm nằm trên $t_0$, và $x$ là một phủ rẽ nhánh, nên các điểm nằm trên $t$ dần tới điểm đó khi $t \to t_0$. Theo định lý Riemann về điểm bất thường bỏ được, $a$ chỉnh hình trên $\mathbb{C}$. Vì $A$ có nhiều nhất một cực điểm tại $\infty$, ta có $|a(t)| \leq C |t|^m$ khi $|t|$ lớn, với một $C$ và một $m$ nào đó. Vậy $a$ là một đa thức, theo các ước lượng Cauchy.
+*Phần $A$ là một đa thức theo $x$.* Với $t \in \mathbb{C}$, các điểm có $x = t$ được $\sigma$ hoán đổi, nên $A$ nhận cùng một giá trị $a(t)$ tại các điểm đó. Tại nơi $h(t) \neq 0$, hàm $x$ là một bản đồ, nên $a$ chỉnh hình gần $t$. Gần một nghiệm $t_0$ của $h$, hàm $a$ bị chặn. Lý do là $A$ liên tục tại điểm nằm trên $t_0$, và $x$ là một phủ rẽ nhánh, nên các điểm nằm trên $t$ dần tới điểm đó khi $t \to t_0$. Theo định lý Riemann về điểm kỳ dị bỏ được, $a$ chỉnh hình trên $\mathbb{C}$. Vì $A$ có nhiều nhất một cực điểm tại $\infty$, ta có $|a(t)| \leq C |t|^m$ khi $|t|$ lớn, với một $C$ và một $m$ nào đó. Vậy $a$ là một đa thức, theo các ước lượng Cauchy.
 
 *Phần $B$ bằng $b(x) \, y$.* Tại một điểm có $y = 0$ ta có $B = B \circ \sigma = - B$, nên $B$ triệt tiêu ở đó, còn $y$ có một không điểm đơn. Vậy $B/y$ không có cực điểm ngoài $\infty$. Hàm này bất biến dưới $\sigma$, nên theo phần đầu nó là một đa thức $b(x)$.
 
@@ -90,7 +93,7 @@ $$ l(n \infty) = 1, 1, 2, 2, 3, 4, 5 \qquad \text{với } n = 0, 1, \dots, 6 . $
 Các hàm $x^i y^j$ trên $y^2 = x^5 - 1$ được vẽ thành các điểm $(i, j)$, bên cạnh mỗi điểm là cấp $2i + 5j$ của cực điểm tại $\infty$. Đường xiên là $2i + 5j = 7$. Sáu điểm nằm trên đường đó và bên trái nó là cơ sở $1, x, x^2, x^3, y, xy$ của $L(7 \infty)$.
 :::
 
-Với $n = 3$, chặn của @thm:divl-dimension-bound là $4$, nhưng $l(3 \infty) = 2$. Với $n \geq 2g - 1$, cơ sở @eq:divl-hyperelliptic-basis có $n + 1 - g$ phần tử, nên chặn kia lớn hơn đúng $g$. @exr:divl-compute kiểm tra điều này với $g = 2$, và Chương 6 giải thích nó trên mọi mặt compact.
+Với $n = 3$, cận của @thm:divl-dimension-bound là $4$, nhưng $l(3 \infty) = 2$. Với $n \geq 2g - 1$, cơ sở @eq:divl-hyperelliptic-basis có $n + 1 - g$ phần tử, nên cận kia lớn hơn đúng $g$. @exr:divl-compute kiểm tra điều này với $g = 2$, và Chương 6 giải thích nó trên mọi mặt compact.
 
 ::: algorithm alg:divl-basis (Một cơ sở của $L(n \infty)$ trên $y^2 = h(x)$)
 Đầu vào: giống $g \geq 1$ của mặt $y^2 = h(x)$ với $\deg h = 2g + 1$, và một số nguyên $n$.
@@ -99,6 +102,9 @@ Với $n = 3$, chặn của @thm:divl-dimension-bound là $4$, nhưng $l(3 \inft
 
 1. Với $m = 0, 1, \dots, n$: nếu $m$ chẵn, xuất $(m/2, 0)$.
 2. Nếu $m$ lẻ và $m \geq 2g + 1$, xuất $((m - 2g - 1)/2, 1)$.
+:::
+
+::: lean alg:divl-basis
 :::
 
 Ở bước 2, không có cặp nào được xuất với các số lẻ $m < 2g + 1$. Đó là $g$ số $1, 3, \dots, 2g - 1$, các khoảng trống trong danh sách các cấp cực điểm. Hàm `Basis` của gói Go `divisors` thực hiện thuật toán này.
@@ -139,6 +145,9 @@ Với một hàm $f = a(x) + b(x) \, y \neq 0$, chuẩn $N = f \cdot (f \circ \s
 3. Với mỗi nghiệm $r$ bội $m$ của $G$: nếu $h(r) \neq 0$, cộng $m$ vào cấp tại cả hai điểm $(r, \pm \sqrt{h(r)})$. Nếu $h(r) = 0$, cộng $2m$ vào cấp tại $(r, 0)$.
 4. Với mỗi nghiệm $r$ bội $k$ của $N_1 = a_1^2 - b_1^2 h$: cộng $k$ vào cấp tại $(r, - a_1(r)/b_1(r))$.
 5. Xuất các điểm của bước 3 và bước 4 kèm cấp của chúng, và $\infty$ kèm cấp $- \max(2 \deg a, \, 2 \deg b + 2g + 1)$, trong đó đa thức nào bằng không thì được bỏ ra khỏi phép lấy cực đại.
+:::
+
+::: lean alg:divl-divisor
 :::
 
 Chương trình tính các ước chung lớn nhất và các bội một cách chính xác, và chỉ tính các nghiệm bằng số. Chẳng hạn, hàm $f = x - 1 + y$ trên $y^2 = x^5 - 1$ có chuẩn

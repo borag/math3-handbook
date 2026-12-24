@@ -1,14 +1,14 @@
 ---
 title: "Đường bậc ba trơn"
 source: content/G6-riemann-surfaces/08-algebraic-curves/07-acrv-cubics.md
-source_hash: "3fb71cd1"
+source_hash: "e069a85c"
 translator: agent
 reviewed_by: ""
 ---
 
 Ở giống $1$, một mặt compact vừa là một xuyến, vừa là một đường bậc ba phẳng, vừa là một nhóm abel.
 
-::: proposition prop:acrv-cubic (Giống 1 và các đường bậc ba trơn)
+::: proposition prop:acrv-cubic (Giống 1 và các đường bậc ba trơn) {lean="none: chứng minh dùng định lý rằng một mặt giống 1 là một xuyến và mô hình bậc ba suy từ định lý Riemann-Roch, mà Mathlib không có"}
 Một mặt Riemann compact có giống $1$ khi và chỉ khi nó song chỉnh hình với một đường cong phẳng xạ ảnh trơn bậc $3$. Khi đó nó song chỉnh hình với một xuyến $\mathbb{C}/\Lambda$.
 :::
 
@@ -22,7 +22,7 @@ Vậy một đường bậc ba phẳng trơn $C$ không có tham số hóa nào 
 
 Cho $C$ là một đường bậc ba phẳng trơn. Theo @prop:acrv-plane-genus, ước của một đường thẳng trên $C$ có bậc $3$. Ta nói một đường thẳng cắt $C$ tại $P, Q, R$ nếu ước của nó là $P + Q + R$. Hai trong các điểm đó trùng nhau nếu đường thẳng là một tiếp tuyến. Một *điểm uốn* là một điểm $O$ sao cho $3O$ là ước của một đường thẳng.
 
-::: proposition prop:acrv-group-law (Ba điểm trên một đường thẳng)
+::: proposition prop:acrv-group-law (Ba điểm trên một đường thẳng) {lean="none: chứng minh dùng định lý Abel và định lý rằng một mặt giống 1 là một xuyến, mà Mathlib không có"}
 Cho $C$ là một đường bậc ba phẳng trơn, cho $O \in C$, và cho $A \colon C \to \mathbb{C}/\Lambda$ là ánh xạ song chỉnh hình của @thm:ajac-genus-one với điểm gốc $O$. Có một $s \in \mathbb{C}/\Lambda$ sao cho với mọi $P, Q, R \in C$
 $$ P + Q + R \text{ là ước của một đường thẳng} \iff A(P) + A(Q) + A(R) = s . $$ {#eq:acrv-group-law}
 Ta có $s = 0$ khi và chỉ khi $O$ là một điểm uốn. Đường bậc ba $C$ có đúng $9$ điểm uốn.
@@ -43,7 +43,7 @@ Chọn một điểm uốn $O$, và chuyển phép cộng của $\mathbb{C}/\Lam
 Với $P = O$ hoặc $P = Q$, đường thẳng là tiếp tuyến. Đây là quy tắc dây cung và tiếp tuyến (@fig:acrv-chord). Quy tắc này có tính kết hợp, vì phép cộng trong $\mathbb{C}/\Lambda$ có tính kết hợp. Cách chọn điểm uốn là quan trọng: với một gốc khác, ba điểm trên một đường thẳng có tổng là hằng số $s$, và quy tắc thay đổi (@exr:acrv-origin). Trên $Y^2 Z = 4 X^3 - g_2 X Z^2 - g_3 Z^3$, điểm $(0 : 1 : 0)$ là một điểm uốn, vì $Z = 0$ cho $X^3 = 0$, và ta được quy tắc của @prop:divl-torus-cubic. Viết theo tọa độ, đó là @thm:ell-addition.
 
 ::: figure fig:acrv-chord {fig=g6-acrv-chord width=0.95}
-Phép cộng trên một đường bậc ba và trên một xuyến. (a) Các điểm thực của $y^2 = x^3 + 1$ với đường thẳng đi qua $P$, $Q$ và $R$. Đường thẳng đứng nét đứt đi qua $O$ tại vô cùng và đưa $R$ tới $P + Q$. (b) Xuyến như một hình bình hành có các cạnh được dán, với các điểm $0, u, \dots, 5u$ cho một phần tử $u$ cấp $6$. Ba điểm tô đặc ứng với $P$, $Q$ và $R$, và tổng của chúng bằng $0$. Điểm rỗng ứng với $P + Q$.
+Phép cộng trên một đường bậc ba và trên một xuyến. (a) Các điểm thực của $y^2 = x^3 + 1$ với đường thẳng đi qua $P$, $Q$ và $R$. Đường thẳng đứng nét đứt đi qua $O$ ở vô cực và đưa $R$ tới $P + Q$. (b) Xuyến như một hình bình hành có các cạnh được dán, với các điểm $0, u, \dots, 5u$ cho một phần tử $u$ cấp $6$. Ba điểm tô đặc ứng với $P$, $Q$ và $R$, và tổng của chúng bằng $0$. Điểm rỗng ứng với $P + Q$.
 :::
 
 ::: example ex:acrv-chord (Một nhóm con cấp 6)

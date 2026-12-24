@@ -12,6 +12,9 @@ A word is a finite sequence $(i_1, \dots, i_k)$ of indices from $1$ to $\ell$. I
 The **length in the Weyl group** of $w \in W$ is the smallest $k$ such that $w$ is a product of $k$ simple reflections. We write $\ell(w)$. A shortest word of $w$ is a word with $\ell(w)$ letters and the product $w$.
 :::
 
+::: lean def:wgrp-length
+:::
+
 The length depends on the base. We have $\ell(w) = 0$ only for $w = e$, and $\ell(w) = 1$ exactly for the simple reflections. The word in the opposite order gives $w^{-1}$, so $\ell(w^{-1}) = \ell(w)$.
 
 Each reflection has the determinant $-1$. So $\det w = (-1)^k$ for every word of $w$ with $k$ letters, and the lengths of all words of $w$ have the same parity. Multiplication by one simple reflection changes $\ell$ by at most $1$ and changes the parity. So $\ell(ws_i)$ is $\ell(w) + 1$ or $\ell(w) - 1$.
@@ -38,7 +41,7 @@ In the first case $\operatorname{Inv}(ws_i) = s_i\operatorname{Inv}(w) \cup \{\a
 
 ## Deleting letters
 
-::: lemma lem:wgrp-deletion (The deletion condition)
+::: lemma lem:wgrp-deletion (The deletion condition) {lean="none: Mathlib has Coxeter systems, but does not make the Weyl group of a root system one"}
 Let $w = s_{i_1}s_{i_2}\cdots s_{i_k}$.
 
 1. If $w\alpha_j \in \Phi^-$ for a simple root $\alpha_j$, then $ws_j$ is the product of the word $(i_1, \dots, i_k)$ with one letter omitted.
@@ -61,7 +64,7 @@ In $A_2$ take the word $s_2s_1s_2s_1$. Follow $n$ with @eq:wgrp-step. We have $s
 
 ## The length formula
 
-::: proposition prop:wgrp-length-inversions (Length and inversions)
+::: proposition prop:wgrp-length-inversions (Length and inversions) {lean="none: needs the Weyl group as a Coxeter system with its length, which Mathlib does not give for root systems"}
 Let $w \in W$.
 
 1. $\ell(w) = n(w)$: the length is the number of positive roots that $w$ sends to negative roots.
@@ -96,11 +99,11 @@ for _, b := range pos {
 
 In $A_n$ the formula is about permutations. The positive roots are $\varepsilon_i - \varepsilon_j$ with $i < j$, and $w(\varepsilon_i - \varepsilon_j) = \varepsilon_{w(i)} - \varepsilon_{w(j)}$. So $\ell(w)$ is the number of pairs $i < j$ with $w(i) > w(j)$, the inversions of the permutation. For the permutation $3142$ the pairs of values in the wrong order are $31$, $32$ and $42$, so the length is $3$.
 
+@fig:wgrp-length-a3 shows the numbers $1, 3, 5, 6, 5, 3, 1$ of elements of each length in $W(A_3)$. To count them in another type, run @alg:wgrp-orbit from the point with $p_j = 1$ for all $j$. The next section shows that this orbit has one point for each element of $W$. The number of steps to the point $wv$ is $\ell(w)$.
+
 ::: figure fig:wgrp-length-a3 {fig=a9-wgrp-length-a3 width=1}
 The $24$ elements of $W(A_3) = S_4$ in rows by length, each written as the list $w(1)w(2)w(3)w(4)$. The length is on the left, and the number of elements of this length is on the right. The $36$ lines join $w$ and $ws_i$, which exchanges two neighboring places of the list.
 :::
-
-@fig:wgrp-length-a3 shows the numbers $1, 3, 5, 6, 5, 3, 1$ of elements of each length. To count them in another type, run @alg:wgrp-orbit from the point with $p_j = 1$ for all $j$. The next section shows that this orbit has one point for each element of $W$. The number of steps to the point $wv$ is $\ell(w)$.
 
 ::: check chk:wgrp-length
 1. Find the length of $s_1s_2s_1s_2s_1$ in $W(B_2)$ and in $W(A_2)$.

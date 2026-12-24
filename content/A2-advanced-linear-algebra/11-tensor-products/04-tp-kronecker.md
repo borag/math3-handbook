@@ -48,6 +48,9 @@ $$ (S \otimes T)(e_j \otimes f_l) = Se_j \otimes Tf_l = \sum_{i=1}^{m} \sum_{k=1
 The basis vector $e_j \otimes f_l$ is number $(j - 1)q + l$ in the order of $V \otimes W$, and $e'_i \otimes f'_k$ is number $(i - 1)p + k$ in the order of $V' \otimes W'$. So the matrix has the entry $a_{ij} b_{kl}$ in row $(i - 1)p + k$ and column $(j - 1)q + l$, which is the entry of $A \otimes B$.
 :::
 
+::: lean thm:tp-kronecker-matrix
+:::
+
 With @prop:tp-map-product, the theorem turns rules for maps into rules for matrices.
 
 ::: proposition prop:tp-kronecker-rules (Rules of the Kronecker product)
@@ -72,7 +75,7 @@ The Go function `Kron` in `examples/A2/tensor/kron.go` fills in the entries $a_{
 
 ## Eigenvalues and determinant
 
-::: proposition prop:tp-kronecker-eigen (Eigenvalues of $A \otimes B$)
+::: proposition prop:tp-kronecker-eigen (Eigenvalues of $A \otimes B$) {lean="none: the proof needs the triangular form of A and B over C and the Kronecker product of two triangular matrices, and it is long"}
 Let $A$ be a complex $n \times n$ matrix with eigenvalues $\lambda_1, \dots, \lambda_n$ and $B$ a complex $m \times m$ matrix with eigenvalues $\mu_1, \dots, \mu_m$, each list with algebraic multiplicities. Then the $nm$ eigenvalues of $A \otimes B$ are the products $\lambda_i \mu_k$, and those of $A \otimes I_m + I_n \otimes B$ are the sums $\lambda_i + \mu_k$.
 :::
 
@@ -135,7 +138,7 @@ The equation $AX + XB = C$, with $A$ of size $m \times m$, $B$ of size $n \times
 $$ (I_n \otimes A + B^{\mathsf T} \otimes I_m) \operatorname{vec} X = \operatorname{vec} C $$ {#eq:tp-sylvester}
 of size $mn$.
 
-::: corollary cor:tp-sylvester (When the Sylvester equation has one solution)
+::: corollary cor:tp-sylvester (When the Sylvester equation has one solution) {lean="none: the proof needs the eigenvalues of the Kronecker sum, which this library has not stated yet"}
 Let $A$ and $B$ be complex square matrices. The equation $AX + XB = C$ has exactly one solution $X$ for every $C$ if and only if no eigenvalue $\lambda$ of $A$ and eigenvalue $\mu$ of $B$ satisfy $\lambda + \mu = 0$. Equivalently, $A$ and $-B$ have no common eigenvalue.
 :::
 

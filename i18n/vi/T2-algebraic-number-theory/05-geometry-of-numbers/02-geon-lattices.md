@@ -1,7 +1,7 @@
 ---
 title: "Dàn"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/02-geon-lattices.md
-source_hash: "e60ce1f7"
+source_hash: "bc769158"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,9 +14,12 @@ $$ \Lambda = \mathbb{Z}v_1 + \dots + \mathbb{Z}v_n = \{ a_1v_1 + \dots + a_nv_n 
 là một **dàn Euclid**, nói gọn là một dàn trong $\mathbb{R}^n$. Các vectơ $v_1, \dots, v_n$ là một *cơ sở của dàn* $\Lambda$.
 :::
 
+::: lean def:geon-lattice
+:::
+
 Cho $B$ là ma trận có các cột $v_1, \dots, v_n$. Khi đó $\det B \neq 0$ và $\Lambda = B\mathbb{Z}^n$. Vậy mọi dàn là ảnh của dàn chuẩn $\mathbb{Z}^n$ qua một ánh xạ tuyến tính khả nghịch. Một dàn có nhiều cơ sở.
 
-::: proposition prop:geon-bases (Hai cơ sở của một dàn)
+::: proposition prop:geon-bases (Hai cơ sở của một dàn) {lean="none: Mathlib không có bổ đề rằng hai cơ sở cho cùng một dàn khi và chỉ khi chúng sai khác một ma trận nguyên có định thức 1 hoặc -1"}
 Cho $B$ và $B'$ là các ma trận thực $n \times n$ khả nghịch. Khi đó $B\mathbb{Z}^n = B'\mathbb{Z}^n$ khi và chỉ khi $B' = BU$ với một ma trận nguyên $U$ có $\det U = \pm1$. Vậy $\lvert\det B\rvert$ là cùng một số đối với mọi cơ sở của một dàn.
 :::
 
@@ -24,6 +27,9 @@ Chứng minh là @exr:geon-bases. Theo mệnh đề, định nghĩa tiếp theo 
 
 ::: definition def:geon-covolume (Đối thể tích)
 Ta gọi **đối thể tích của dàn** $\Lambda = B\mathbb{Z}^n$ là số $\operatorname{covol}(\Lambda) = \lvert\det B\rvert$.
+:::
+
+::: lean def:geon-covolume
 :::
 
 Đối thể tích có một ý nghĩa hình học. *Ô* của một cơ sở $v_1, \dots, v_n$ là hình hộp
@@ -56,13 +62,16 @@ Các vectơ $v_1, \dots, v_r$ độc lập, vì $s_0 \neq 0$. Ta chứng tỏ ch
 Với câu cuối, $r = n$ xảy ra khi và chỉ khi $\Gamma$ sinh ra $\mathbb{R}^n$.
 :::
 
+::: lean thm:geon-discrete
+:::
+
 ::: example ex:geon-not-discrete (Một nhóm trù mật)
 Nhóm $\mathbb{Z} + \mathbb{Z}\sqrt2$ trong $\mathbb{R}$ được sinh bởi hai vectơ không độc lập tuyến tính trên $\mathbb{R}$. Nó không rời rạc. Các lũy thừa của $\sqrt2 - 1 = 0.41\ldots$ nằm trong nhóm, và chúng tiến tới $0$. Đây là phần trên của @fig:nfld-real-dense.
 :::
 
 ## Các dàn con
 
-::: proposition prop:geon-index (Đối thể tích của một dàn con)
+::: proposition prop:geon-index (Đối thể tích của một dàn con) {lean="none: Mathlib không có bổ đề rằng đối thể tích của một dàn con bằng chỉ số nhân với đối thể tích của dàn, và chứng minh qua một phép đổi cơ sở thì dài"}
 Cho $\Lambda$ là một dàn trong $\mathbb{R}^n$ và cho $\Lambda'$ là một nhóm con của $\Lambda$ có chỉ số hữu hạn $m$. Khi đó $\Lambda'$ là một dàn, và
 $$ \operatorname{covol}(\Lambda') = m \operatorname{covol}(\Lambda) . $$
 Ngược lại, nếu $\Lambda' \subseteq \Lambda$ là các dàn thì chỉ số là hữu hạn.

@@ -1,7 +1,7 @@
 ---
 title: Tích tensor của các ánh xạ và tích Kronecker
 source: content/A2-advanced-linear-algebra/11-tensor-products/04-tp-kronecker.md
-source_hash: "9cad189f"
+source_hash: "e9f5f318"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ $$ (S \otimes T)(e_j \otimes f_l) = Se_j \otimes Tf_l = \sum_{i=1}^{m} \sum_{k=1
 Vectơ cơ sở $e_j \otimes f_l$ có số thứ tự $(j - 1)q + l$ trong thứ tự của $V \otimes W$, và $e'_i \otimes f'_k$ có số thứ tự $(i - 1)p + k$ trong thứ tự của $V' \otimes W'$. Vậy ma trận có phần tử $a_{ij} b_{kl}$ ở hàng $(i - 1)p + k$ và cột $(j - 1)q + l$, đó chính là phần tử của $A \otimes B$.
 :::
 
+::: lean thm:tp-kronecker-matrix
+:::
+
 Cùng với @prop:tp-map-product, định lý này biến các quy tắc cho ánh xạ thành các quy tắc cho ma trận.
 
 ::: proposition prop:tp-kronecker-rules (Các quy tắc của tích Kronecker)
@@ -76,7 +79,7 @@ Hàm Go `Kron` trong `examples/A2/tensor/kron.go` điền các phần tử $a_{i
 
 ## Trị riêng và định thức
 
-::: proposition prop:tp-kronecker-eigen (Các trị riêng của $A \otimes B$)
+::: proposition prop:tp-kronecker-eigen (Các trị riêng của $A \otimes B$) {lean="none: chứng minh cần dạng tam giác của A và B trên C và tích Kronecker của hai ma trận tam giác, và nó dài"}
 Cho $A$ là một ma trận phức $n \times n$ với các trị riêng $\lambda_1, \dots, \lambda_n$ và $B$ là một ma trận phức $m \times m$ với các trị riêng $\mu_1, \dots, \mu_m$, mỗi danh sách tính cả bội đại số. Khi đó $nm$ trị riêng của $A \otimes B$ là các tích $\lambda_i \mu_k$, và các trị riêng của $A \otimes I_m + I_n \otimes B$ là các tổng $\lambda_i + \mu_k$.
 :::
 
@@ -139,7 +142,7 @@ Phương trình $AX + XB = C$, với $A$ cỡ $m \times m$, $B$ cỡ $n \times n
 $$ (I_n \otimes A + B^{\mathsf T} \otimes I_m) \operatorname{vec} X = \operatorname{vec} C $$ {#eq:tp-sylvester}
 cỡ $mn$.
 
-::: corollary cor:tp-sylvester (Khi nào phương trình Sylvester có một nghiệm duy nhất)
+::: corollary cor:tp-sylvester (Khi nào phương trình Sylvester có một nghiệm duy nhất) {lean="none: chứng minh cần các trị riêng của tổng Kronecker, mà thư viện này chưa phát biểu"}
 Cho $A$ và $B$ là các ma trận vuông phức. Phương trình $AX + XB = C$ có đúng một nghiệm $X$ với mọi $C$ khi và chỉ khi không có trị riêng $\lambda$ nào của $A$ và trị riêng $\mu$ nào của $B$ thỏa mãn $\lambda + \mu = 0$. Một cách tương đương, $A$ và $-B$ không có trị riêng chung.
 :::
 

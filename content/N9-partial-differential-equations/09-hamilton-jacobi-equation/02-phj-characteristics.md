@@ -10,7 +10,7 @@ For a quasilinear equation the coefficients give a direction. Here a direction i
 $$ \sum_{j=1}^n F_{p_j} u_{x_j x_i} + F_z u_{x_i} + F_{x_i} = 0 . $$ {#eq:phj-differentiated}
 This equation is linear in the second derivatives, and it is a transport equation for $u_{x_i}$ with the direction $D_pF$. So we follow this direction.
 
-::: proposition prop:phj-characteristics (The characteristic system)
+::: proposition prop:phj-characteristics (The characteristic system) {lean="none: needs the symmetry of the second derivatives along a curve with the chain rule for F(Du, u, x), a long computation not done here"}
 Let $u$ be a $C^2$ solution of @eq:phj-general on an open set $N \subseteq \mathbb{R}^n$, and let $x(s)$ be a solution in $N$ of $x' = D_pF(\nabla u(x), u(x), x)$. Then $z(s) = u(x(s))$ and $p(s) = \nabla u(x(s))$ satisfy, together with $x(s)$,
 $$ x' = D_pF , \qquad z' = p \cdot D_pF , \qquad p' = -D_xF - pF_z , $$ {#eq:phj-system}
 where the derivatives of $F$ are taken at $(p(s), z(s), x(s))$.
@@ -27,6 +27,9 @@ $$ \frac{d}{ds} F(p, z, x) = D_pF \cdot (-D_xF - pF_z) + F_z \, p \cdot D_pF + D
 A solution $(x(s), z(s), p(s))$ of @eq:phj-system with $F(p(s), z(s), x(s)) = 0$ is a **characteristic strip** of the equation @eq:phj-general.
 :::
 
+::: lean def:phj-strip
+:::
+
 The point $(x(s), z(s))$ runs along a curve in $\mathbb{R}^{n+1}$, and $p(s)$ is the slope of a small piece of a plane through this point. The equation $z' = p \cdot x'$ says that the curve is tangent to these planes. So the pieces fit together to a narrow strip of a surface, as in @fig:phj-strip.
 
 ::: figure fig:phj-strip {fig=n9-phj-strip width=0.8}
@@ -39,7 +42,7 @@ As in @sec:pfo-quasilinear the data are given on a surface $x = \gamma(y)$, $y \
 $$ q(y) \cdot \frac{\partial \gamma}{\partial y_j}(y) = \frac{\partial g}{\partial y_j}(y) \quad (1 \le j \le n - 1) , \qquad F(q(y), g(y), \gamma(y)) = 0 . $$ {#eq:phj-admissible}
 These $n$ equations for the $n$ components of $q(y)$ may have no solution or several ones. For $|\nabla u| = 1$ and $u = 0$ on a line there are two, the two unit normals: the front may move to either side. So the slope at one point $y_0$ belongs to the data.
 
-::: theorem thm:phj-local (Local existence and uniqueness)
+::: theorem thm:phj-local (Local existence and uniqueness) {lean="none: Mathlib has no method of characteristics for a fully nonlinear first-order equation"}
 Let $n \ge 2$, let $F$ be of class $C^2$ on $W$, and let $\gamma \colon V \to \mathbb{R}^n$ and $g \colon V \to \mathbb{R}$ be of class $C^2$ on the open set $V \subseteq \mathbb{R}^{n-1}$. Let $y_0 \in V$, and let $p_0 \in \mathbb{R}^n$ satisfy @eq:phj-admissible at $y_0$ in the place of $q(y_0)$, with $(p_0, g(y_0), \gamma(y_0)) \in W$. Suppose that the $n \times n$ matrix with the columns
 $$ \frac{\partial \gamma}{\partial y_1}(y_0) , \; \dots , \; \frac{\partial \gamma}{\partial y_{n-1}}(y_0) , \; D_pF\big( p_0, g(y_0), \gamma(y_0) \big) $$ {#eq:phj-noncharacteristic}
 is invertible. Then there are open sets $V_0 \subseteq V$ with $y_0 \in V_0$ and $N \subseteq \mathbb{R}^n$ with $\gamma(V_0) \subseteq N$ such that exactly one $C^2$ function $u \colon N \to \mathbb{R}$ satisfies @eq:phj-general in $N$, $u(\gamma(y)) = g(y)$ for $y \in V_0$, and $\nabla u(\gamma(y_0)) = p_0$.

@@ -4,7 +4,7 @@ title: The elementary renewal theorem
 
 Almost sure convergence of $N_t / t$ does not by itself give the limit of the means $U(t)/t$. Wald's identity does.
 
-::: theorem thm:renw-elementary (Elementary renewal theorem)
+::: theorem thm:renw-elementary (Elementary renewal theorem) {lean="none: the proof joins the strong law with Wald's identity and the case of infinite mean, a long argument that is not in Lean yet"}
 For each renewal process, $\dfrac{U(t)}{t} \to \dfrac1\mu$ as $t \to \infty$. This is the **elementary renewal theorem**, and it holds for $\mu = \infty$ too.
 :::
 
@@ -24,7 +24,7 @@ Many other means satisfy such an equation. A **renewal equation** for a given fu
 $$ Z(t) = z(t) + \mathbb{E}\big[Z(t - X) \, \mathbf{1}_{\{X \le t\}}\big] \quad (t \ge 0) . $$ {#eq:renw-equation}
 The unknown is the function $Z$. A function on $[0, \infty)$ is *locally bounded* if it is bounded on each interval $[0, t]$.
 
-::: proposition prop:renw-equation (The renewal equation)
+::: proposition prop:renw-equation (The renewal equation) {lean="none: uniqueness for the renewal equation needs the convolution powers of the gap law, which are not in Lean yet"}
 Let $z$ be measurable and locally bounded. Then @eq:renw-equation has exactly one measurable, locally bounded solution, and it is
 $$ Z(t) = \mathbb{E}\Big[\sum_{n=0}^{N_t} z(t - S_n)\Big] . $$ {#eq:renw-solution}
 :::
@@ -63,13 +63,16 @@ func Equation(z, f func(float64) float64, h float64, n int) []float64 {
 ```
 :::
 
+::: lean alg:renw-equation
+:::
+
 For exponential gaps of mean $1$ the solution is $U(t) = t$. With the step $h = 0.0025$ the program is right to within $4 \cdot 10^{-5}$ on $[0, 10]$. For the lamp the errors for $h = 0.1$, $0.05$ and $0.01$ are $0.0124$, $0.0031$ and $0.00012$, so they fall like $h^2$.
 
 ## Fluctuations of the count
 
 The central limit theorem for $S_n$ gives one for $N_t$ by @eq:renw-inverse.
 
-::: corollary cor:renw-clt-counts (Central limit theorem for renewal counts)
+::: corollary cor:renw-clt-counts (Central limit theorem for renewal counts) {lean="none: the passage from the central limit theorem for the renewal times to the counts is long and is not in Lean yet"}
 Let $0 < \sigma^2 = \operatorname{Var}(X) < \infty$. Then as $t \to \infty$,
 $$ \frac{N_t - t/\mu}{\sqrt{\sigma^2 t / \mu^3}} \to N(0, 1) \quad \text{in law.} $$
 :::
@@ -77,7 +80,7 @@ $$ \frac{N_t - t/\mu}{\sqrt{\sigma^2 t / \mu^3}} \to N(0, 1) \quad \text{in law.
 ::: proof
 Fix $u \in \mathbb{R}$, and let $n = n(t)$ be the least whole number with $n \ge t/\mu + u \sqrt{\sigma^2 t / \mu^3}$. For large $t$ it is positive. The ratio of the corollary is less than $u$ exactly if $N_t < n$, that is $S_n > t$, since $N_t$ is a whole number. Now $n = t/\mu + u \sqrt{\sigma^2 t/\mu^3} + O(1)$, so $n \sim t/\mu$ and
 $$ \frac{t - n \mu}{\sigma \sqrt n} = \frac{- u \, \sigma \sqrt{t/\mu} + O(1)}{\sigma \sqrt n} \to -u . $$
-By the central limit theorem (P1, @thm:clt) the distribution functions of $(S_n - n \mu)/(\sigma \sqrt n)$ converge to that of $N(0, 1)$. They converge uniformly, since the limit $\Phi$ is continuous. So
+By the central limit theorem (@thm:clt) the distribution functions of $(S_n - n \mu)/(\sigma \sqrt n)$ converge to that of $N(0, 1)$. They converge uniformly, since the limit $\Phi$ is continuous. So
 $$ \mathbb{P}(S_n > t) = \mathbb{P}\Big( \frac{S_n - n \mu}{\sigma \sqrt n} > \frac{t - n \mu}{\sigma \sqrt n} \Big) \to 1 - \Phi(-u) = \Phi(u) . $$
 This is convergence of $\mathbb{P}(\text{ratio} < u)$ for each $u$. Since $\Phi$ is continuous, convergence in law follows.
 :::

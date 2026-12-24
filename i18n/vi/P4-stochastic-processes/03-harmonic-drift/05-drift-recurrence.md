@@ -1,7 +1,7 @@
 ---
 title: Tính hồi quy qua độ trôi
 source: content/P4-stochastic-processes/03-harmonic-drift/05-drift-recurrence.md
-source_hash: "c13b620e"
+source_hash: "4da0c0c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Một hàm thử bị chặn nhỏ hơn ở xa chứng minh tính tạm thời. 
 ::: definition def:drift-drift (Độ trôi của hàm)
 Cho $V : S \to [0, \infty)$ và $x \in S$ với $PV(x) < \infty$. **Độ trôi của hàm** $V$ tại $x$ là
 $$ PV(x) - V(x) = \mathbb{E}_x\big[ V(X_1) - V(X_0) \big] . $$ {#eq:drift-def}
+:::
+
+::: lean def:drift-drift
 :::
 
 Một hàm $V \ge 0$ siêu điều hòa trên $D$ khi và chỉ khi độ trôi của nó không vượt quá $0$ trên $D$. Thuật toán tiếp theo tính một độ trôi từ hàng của $P$ tại một trạng thái, cho một xích trên một tập $S$ bất kỳ.
@@ -35,16 +38,19 @@ func Drift[S any](row func(x S) []Move[S], V func(x S) float64, x S) float64 {
 ```
 :::
 
+::: lean alg:drift-check
+:::
+
 Ta nói rằng $V$ tiến ra vô cùng trên $S$ nếu tập $\{x : V(x) \le M\}$ hữu hạn với mỗi số $M$.
 
-::: proposition prop:drift-recurrence-criterion (Tính hồi quy qua độ trôi)
+::: proposition prop:drift-recurrence-criterion (Tính hồi quy qua độ trôi) {lean="none: chứng minh dựa vào mối liên hệ giữa tính hồi quy và hàm siêu điều hòa, mà Lean chưa có"}
 Cho $P$ tối giản. Cho $V : S \to [0, \infty)$ tiến ra vô cùng trên $S$, và giả sử độ trôi của $V$ không vượt quá $0$ tại mỗi trạng thái nằm ngoài một tập hữu hạn $F$. Khi đó $P$ hồi quy.
 :::
 
 ::: proof
 Kế hoạch: một xích tạm thời có thể tránh $F$, và khi đó $V(X_n)$ vừa tiến ra vô cùng vừa tiến đến một giới hạn hữu hạn.
 
-Ta có thể thêm trạng thái vào $F$, nên giả sử $F \ne \emptyset$. Giả sử $P$ tạm thời. Khi đó, từ mỗi điểm xuất phát, hầu chắc chắn xích chỉ thăm mỗi trạng thái hữu hạn lần (P1, @prop:markov-returns-geometric cùng với tính Markov mạnh). Trước hết giả sử $\mathbb{P}_y(\tau_F < \infty) = 1$ với mọi $y \in S$. Theo tính Markov tại các thời điểm $1, 2, \ldots$, xích sẽ thăm $F$ vô hạn lần. Vì $F$ hữu hạn, với một xác suất dương xích sẽ thăm một trạng thái nào đó vô hạn lần, một mâu thuẫn. Vậy có một $y$ với $\mathbb{P}_y(\tau_F = \infty) > 0$.
+Ta có thể thêm trạng thái vào $F$, nên giả sử $F \ne \emptyset$. Giả sử $P$ tạm thời. Khi đó, từ mỗi điểm xuất phát, hầu chắc chắn xích chỉ thăm mỗi trạng thái hữu hạn lần (@prop:markov-returns-geometric cùng với tính Markov mạnh). Trước hết giả sử $\mathbb{P}_y(\tau_F < \infty) = 1$ với mọi $y \in S$. Theo tính Markov tại các thời điểm $1, 2, \ldots$, xích sẽ thăm $F$ vô hạn lần. Vì $F$ hữu hạn, với một xác suất dương xích sẽ thăm một trạng thái nào đó vô hạn lần, một mâu thuẫn. Vậy có một $y$ với $\mathbb{P}_y(\tau_F = \infty) > 0$.
 
 Theo @lem:drift-supermartingale, dãy $V(X_n)$ hội tụ hầu chắc chắn đến một giới hạn hữu hạn trên $\{\tau_F = \infty\}$. Vậy dãy bị chặn bởi một số $M$ nào đó, phụ thuộc vào quỹ đạo, và quỹ đạo ở lại trong tập hữu hạn $\{V \le M\}$. Khi đó nó thăm một trạng thái nào đó vô hạn lần. Biến cố này có xác suất $0$, một mâu thuẫn.
 :::
@@ -66,7 +72,7 @@ Bước ngẫu nhiên phản xạ là hồi quy khi $p = \frac12$ và tạm th�
 $$ p_x = \frac12 + \frac{c}{x} $$ {#eq:drift-near-half}
 và xuống với xác suất $1 - p_x$. Quy tắc này vô nghĩa tại $x = 0$, và với $x$ nhỏ nó có thể hỏng theo một cách khác. Với $c = \frac12$, nó cho $p_1 = 1$, nên bước ngẫu nhiên không bao giờ có thể quay lại từ $1$ về $0$ và sẽ không tối giản. Vì vậy ta chỉ đòi hỏi @eq:drift-near-half từ một trạng thái $x_0$ nào đó trở đi. Trong các hình và trong Go, ta dùng $p_x = \min(\frac12 + \frac{c}{x}, \frac34)$ với $x \ge 1$. Kết quả tiếp theo không phụ thuộc vào lựa chọn này.
 
-::: proposition prop:drift-birth-death (Một bước ngẫu nhiên với lực đẩy cấp 1/x)
+::: proposition prop:drift-birth-death (Một bước ngẫu nhiên với lực đẩy cấp 1/x) {lean="none: chứng minh dựa vào các tiêu chuẩn độ trôi cho tính hồi quy và tính tạm thời trong chương này, mà Lean chưa có"}
 Cho $c \in \mathbb{R}$ và $x_0 > 2|c|$. Một xích trên $\mathbb{N}$ bước từ $0$ đến $1$, và từ $x \ge 1$ bước lên với xác suất $p_x \in (0, 1)$ và bước xuống với xác suất $1 - p_x$, trong đó $p_x = \frac12 + \frac{c}{x}$ với mọi $x \ge x_0$. Xích này hồi quy nếu $c \le \frac14$ và tạm thời nếu $c > \frac14$.
 :::
 
@@ -90,7 +96,7 @@ Tỉ lệ trong $20\,000$ bước ngẫu nhiên đã quay lại $0$ tính đến
 :::
 
 ::: example ex:drift-half-exact (Xác suất quay lại khi c = 1/2)
-Cho $c = \frac12$ với quy tắc của @fig:drift-birth-death. Khi đó $p_1 = \frac34$ và $p_x = \frac{x + 1}{2x}$ với $x \ge 2$. Hàm $w(x) = \frac{2}{5x}$ với $x \ge 1$, cùng với $w(0) = 1$, thỏa mãn hệ phương trình cho $h(x) = \mathbb{P}_x(\tau_0 < \infty)$. Tại $x \ge 2$ ta có $\frac{x + 1}{2x} \cdot \frac{1}{x + 1} + \frac{x - 1}{2x} \cdot \frac{1}{x - 1} = \frac1x$, và tại $1$ ta có $\frac34 \cdot \frac15 + \frac14 = \frac25$. Vậy $h \le w$, và $h$ tiến đến $0$. Hiệu $w - h$ bị chặn, điều hòa ngoài $0$ và bằng $0$ tại $0$. Theo P3, @prop:mkv-harmonic-hitting, với phép dừng tại $\tau_0 \wedge \tau_n$, hiệu này không vượt quá $\max(w(n), h(n))$ với mỗi $n$. Vậy $h = w$, và bước ngẫu nhiên quay lại $0$ với xác suất $h(1) = \frac25$.
+Cho $c = \frac12$ với quy tắc của @fig:drift-birth-death. Khi đó $p_1 = \frac34$ và $p_x = \frac{x + 1}{2x}$ với $x \ge 2$. Hàm $w(x) = \frac{2}{5x}$ với $x \ge 1$, cùng với $w(0) = 1$, thỏa mãn hệ phương trình cho $h(x) = \mathbb{P}_x(\tau_0 < \infty)$. Tại $x \ge 2$ ta có $\frac{x + 1}{2x} \cdot \frac{1}{x + 1} + \frac{x - 1}{2x} \cdot \frac{1}{x - 1} = \frac1x$, và tại $1$ ta có $\frac34 \cdot \frac15 + \frac14 = \frac25$. Vậy $h \le w$, và $h$ tiến đến $0$. Hiệu $w - h$ bị chặn, điều hòa ngoài $0$ và bằng $0$ tại $0$. Theo @prop:mkv-harmonic-hitting, với phép dừng tại $\tau_0 \wedge \tau_n$, hiệu này không vượt quá $\max(w(n), h(n))$ với mỗi $n$. Vậy $h = w$, và bước ngẫu nhiên quay lại $0$ với xác suất $h(1) = \frac25$.
 :::
 
 ::: check chk:drift-recurrence

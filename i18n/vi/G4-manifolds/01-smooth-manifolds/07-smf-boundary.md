@@ -1,7 +1,7 @@
 ---
 title: Đa tạp có biên
 source: content/G4-manifolds/01-smooth-manifolds/07-smf-boundary.md
-source_hash: "c9560dd5"
+source_hash: "0e2673bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Một ánh xạ $F$ từ một tập $A \subseteq \mathbb{R}^n$ vào $\mathbb{R}
 Về mặt tôpô, một **đa tạp có biên** có số chiều $n$ là một không gian Hausdorff, đếm được thứ hai $M$ trông giống $\mathbb{H}^n$ về mặt địa phương. Nghĩa là, mỗi điểm của $M$ có một lân cận mở $U$ với một phép đồng phôi $\varphi$ từ $U$ lên một tập mở của $\mathbb{H}^n$. Một cặp $(U, \varphi)$ như vậy là một bản đồ của $M$. Một tập bản đồ trơn của $M$ là một họ các bản đồ phủ $M$, với các ánh xạ chuyển trơn theo nghĩa trên. Một đa tạp trơn có biên là một không gian như vậy cùng với một tập bản đồ trơn cực đại.
 :::
 
-Mỗi điểm của một $n$-đa tạp có một bản đồ lên một quả cầu mở của $\mathbb{R}^n$, và một phép tịnh tiến đưa quả cầu vào tập mở $x^n > 0$ của $\mathbb{H}^n$. Vậy mỗi đa tạp là một đa tạp có biên. Các kết quả của @sec:smf-atlases vẫn đúng với cùng chứng minh: mỗi tập bản đồ trơn nằm trong đúng một tập bản đồ cực đại.
+Mỗi điểm của một $n$-đa tạp có một bản đồ lên một quả cầu mở của $\mathbb{R}^n$, và một phép tịnh tiến đưa quả cầu vào tập mở $x^n > 0$ của $\mathbb{H}^n$. Vậy mỗi đa tạp là một đa tạp có biên. Các kết quả của @sec:smf-atlases vẫn đúng với cùng chứng minh: mỗi tập bản đồ trơn nằm trong đúng một tập bản đồ tối đại.
 
 ::: definition def:smf-boundary (Biên và phần trong)
 Cho $M$ là một đa tạp có biên. Một điểm $p \in M$ là một điểm trong nếu có một bản đồ tại $p$ đưa nó vào phần trong $x^n > 0$ của $\mathbb{H}^n$, và là một điểm biên nếu có một bản đồ đưa nó vào $\partial \mathbb{H}^n$. **Biên của đa tạp** $M$ là tập $\partial M$ các điểm biên của nó. **Phần trong của đa tạp** $M$ là tập $\operatorname{Int} M$ các điểm trong của nó.
@@ -36,7 +36,7 @@ Các từ này khác với biên và phần trong của một tập con trong t�
 
 Một điểm có thể vừa là điểm trong vừa là điểm biên không? Khi đó một bản đồ sẽ đưa nó vào $x^n > 0$ và một bản đồ thứ hai đưa nó vào $\partial \mathbb{H}^n$. Ánh xạ chuyển sẽ là một phép đồng phôi từ một tập mở của $\mathbb{R}^n$ lên một lân cận trong $\mathbb{H}^n$ của một điểm thuộc $\partial \mathbb{H}^n$. Điều này không thể xảy ra. Với đa tạp trơn, Chương 2 chứng minh điều đó bằng định lý hàm ngược, và với đa tạp tôpô, G5 chứng minh nó bằng các công cụ của tính bất biến của số chiều. Ta dùng nó ngay bây giờ.
 
-::: theorem thm:smf-boundary-manifold (Biên là một đa tạp)
+::: theorem thm:smf-boundary-manifold (Biên là một đa tạp) {lean="none: Mathlib có phần trong và biên của một đa tạp, nhưng không có cấu trúc trơn của biên"}
 Cho $M$ là một $n$-đa tạp trơn có biên, $n \ge 2$. Khi đó $M = \operatorname{Int} M \cup \partial M$, một hợp rời. Phần trong $\operatorname{Int} M$ mở trong $M$, và nó là một $n$-đa tạp trơn. Biên $\partial M$ đóng trong $M$, và nó là một đa tạp trơn không có biên với số chiều $n - 1$, với các bản đồ
 $$ \big( U \cap \partial M, \ \varphi|_{U \cap \partial M} \big) $$
 với $(U, \varphi)$ chạy qua các bản đồ của $M$, trong đó ta đọc $\varphi(U \cap \partial M) \subseteq \partial \mathbb{H}^n = \mathbb{R}^{n-1}$.

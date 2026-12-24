@@ -1,7 +1,7 @@
 ---
 title: "Bốn vi phân"
 source: content/G6-riemann-surfaces/03-forms-on-surfaces/01-sdf-examples.md
-source_hash: "5a9efcdf"
+source_hash: "3015544f"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Mục 3.3 làm điều này chính xác bằng các dạng của G4. Thừa số
 
 ## Xuyến và mặt cầu
 
-Cho $\Lambda \subset \mathbb{C}$ là một lưới. Các bản đồ của $\mathbb{C}/\Lambda$ là các nghịch đảo địa phương của ánh xạ thương, và hai bản đồ như vậy sai khác nhau một hằng số $\lambda \in \Lambda$ trên mỗi thành phần liên thông của phần giao (@ex:rsurf-torus). Vì $d(z + \lambda) = dz$, biểu thức $dz$ là như nhau trong mọi bản đồ này.
+Cho $\Lambda \subset \mathbb{C}$ là một dàn. Các bản đồ của $\mathbb{C}/\Lambda$ là các nghịch đảo địa phương của ánh xạ thương, và hai bản đồ như vậy sai khác nhau một hằng số $\lambda \in \Lambda$ trên mỗi thành phần liên thông của phần giao (@ex:rsurf-torus). Vì $d(z + \lambda) = dz$, biểu thức $dz$ là như nhau trong mọi bản đồ này.
 
 ::: proposition prop:sdf-torus-dz (Vi phân $dz$ trên xuyến)
 Vi phân $dz$ trên $\mathbb{C}$ cảm sinh một vi phân trên $\mathbb{C}/\Lambda$ không có không điểm và không có cực điểm. Mỗi vi phân trên $\mathbb{C}/\Lambda$ không có cực điểm đều có dạng $c \, dz$ với một hằng số $c \in \mathbb{C}$.
@@ -24,6 +24,9 @@ Vi phân $dz$ trên $\mathbb{C}$ cảm sinh một vi phân trên $\mathbb{C}/\La
 
 ::: proof
 Khẳng định thứ nhất là nhận xét ở trên. Cho $\omega$ là một vi phân không có cực điểm. Trong các bản đồ của xuyến ta có $\omega = f \, dz$, và @eq:sdf-substitution với $dz/dw = 1$ nói rằng các hàm $f$ khớp nhau trên các phần giao. Vậy $f$ là một hàm chỉnh hình trên $\mathbb{C}/\Lambda$, và nó là hằng số theo @thm:rsurf-compact-constant.
+:::
+
+::: lean prop:sdf-torus-dz
 :::
 
 Trên mặt cầu, cùng biểu thức đó lại có cách hành xử khác.
@@ -36,6 +39,9 @@ nên nó không có không điểm, và cực điểm duy nhất của nó là m
 
 ::: proof
 Từ $z = 1/w$ ta được $dz/dw = -1/w^2$, đó là @eq:sdf-sphere-dz. Giả sử $f(z) \, dz$ không có cực điểm trên $\mathbb{P}^1$. Khi đó $f$ là hàm nguyên, và $-f(1/w)/w^2$ chỉnh hình gần $w = 0$. Vậy $|f(1/w)| \le C |w|^2$ gần $0$, tức là $|f(z)| \le C/|z|^2$ khi $|z|$ lớn. Theo định lý Liouville (@thm:cif-liouville), $f$ là hằng số, và hằng số đó bằng $0$.
+:::
+
+::: lean prop:sdf-sphere-dz
 :::
 
 ::: figure fig:sdf-sphere-pole {fig=g6-sdf-sphere-pole width=0.85}

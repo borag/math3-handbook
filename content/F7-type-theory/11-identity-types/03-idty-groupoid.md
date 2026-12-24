@@ -89,7 +89,9 @@ For $u : P\,x$, $p : \mathrm{Id}_A(x, y)$ and $q : \mathrm{Id}_A(y, z)$:
 
 1. $\mathrm{transport}^P(\mathrm{refl}_x, u) \equiv u$;
 2. there is a path $\mathrm{transport}^P(\mathrm{trans}(p, q), u) = \mathrm{transport}^P(q, \mathrm{transport}^P(p, u))$;
-3. there are paths $\mathrm{transport}^P(\mathrm{sym}(p), \mathrm{transport}^P(p, u)) = u$ and $\mathrm{transport}^P(p, \mathrm{transport}^P(\mathrm{sym}(p), v)) = v$ for $v : P\,y$, so $\mathrm{transport}^P(p, {-})$ has an inverse up to paths.
+3. there are paths
+   $$ \begin{aligned} \mathrm{transport}^P(\mathrm{sym}(p), \mathrm{transport}^P(p, u)) &= u, \\ \mathrm{transport}^P(p, \mathrm{transport}^P(\mathrm{sym}(p), v)) &= v \end{aligned} $$
+   for $v : P\,y$, so $\mathrm{transport}^P(p, {-})$ has an inverse up to paths.
 :::
 
 ::: proof
@@ -109,7 +111,7 @@ Transport in a family. Below, the base type $A$ with a path $p$ from $x$ to $y$.
 
 The operations and the laws are terms, so the kernel of Chapter 9 checks them. The package `examples/F7/idty` holds them in the notation of the kernel.
 
-::: algorithm alg:idty-paths (The groupoid operations as checked terms)
+::: algorithm alg:idty-paths (The groupoid operations as checked terms) {lean="none: the kernel of Chapter 9 has no inductive declarations, so the terms cannot be checked by it"}
 Input: the environment of @alg:idty-j. Output: the definitions `sym`, `trans`, `ap` and `transport`, and a checked proof of each law of @thm:idty-groupoid and of the first path of @prop:idty-ap.
 
 1. Define each operation by one use of `Id.rec.{1}`, with the motive and the base case of its proof above, and check the body against its type.

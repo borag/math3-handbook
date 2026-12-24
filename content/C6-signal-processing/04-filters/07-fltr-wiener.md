@@ -12,6 +12,9 @@ $$ c_x[k] = \mathbb{E}\big[ (x[n+k] - m)\, \overline{(x[n] - m)} \big] $$ {#eq:f
 does not depend on $n$ for any $k \in \mathbb{Z}$. The signal $c_x$ is its [autocovariance]{.idx}.
 :::
 
+::: lean def:fltr-wide-sense
+:::
+
 From now on all means are $0$. Then $c_x[k] = \mathbb{E}\big[ x[n+k]\, \overline{x[n]} \big]$, and $c_x[0]$ is the mean power. By the Cauchy-Schwarz inequality $\lvert c_x[k] \rvert \le c_x[0]$, and $c_x[-k] = \overline{c_x[k]}$.
 
 White noise with the variance $\sigma^2$ has $c_w = \sigma^2 \delta$. Our second example is the signal of the noisy record from the front matter. Let $w$ be white noise with the variance $1$, and let
@@ -21,6 +24,9 @@ Then $c_x[k] = 0.19 \sum_{j \ge 0} 0.9^{j}\, 0.9^{j+k} = 0.9^k$ for $k \ge 0$, s
 ::: definition def:fltr-power-spectrum (Power spectral density)
 Let $x$ be wide-sense stationary with $c_x \in \ell^1$. Its **power spectral density** is the continuous function
 $$ S_x(\omega) = \hat c_x(\omega) = \sum_{k \in \mathbb{Z}} c_x[k]\, e^{-ik\omega} . $$ {#eq:fltr-density}
+:::
+
+::: lean def:fltr-power-spectrum
 :::
 
 The name has three reasons. First, $S_x \ge 0$: for the mean $0$ we have
@@ -38,7 +44,7 @@ which falls from $19$ at $\omega = 0$ to $\frac{1}{19}$ at $\omega = \pi$.
 
 We observe a sequence $y$, and we want to know another number $d[n]$. For example, $y = x + w$ is a noisy record and $d = x$ is the signal, or $d[n] = y[n+1]$ is the next value. We allow a finite set $F$ of taps and estimate $d[n]$ by $\sum_{k \in F} h[k]\, y[n-k]$.
 
-::: theorem thm:fltr-wiener (The best filter with given taps)
+::: theorem thm:fltr-wiener (The best filter with given taps) {lean="none: the Wiener-Hopf equations need wide-sense stationary processes with their correlations and the orthogonality principle in L^2 of a probability space, which Mathlib does not combine"}
 Let $y$ be wide-sense stationary, let $\mathbb{E}\, \lvert d[n] \rvert^2 = P < \infty$, and suppose that $g[k] = \mathbb{E}\big[ d[n]\, \overline{y[n-k]} \big]$ does not depend on $n$. All means are $0$. Let $F \subset \mathbb{Z}$ be finite. The taps $h[k]$, $k \in F$, make the error $\mathbb{E}\, \big\lvert d[n] - \sum_{k \in F} h[k]\, y[n-k] \big\rvert^2$ as small as possible if and only if
 $$ \sum_{j \in F} c_y[k - j]\, h[j] = g[k] \qquad \text{for all } k \in F . $$ {#eq:fltr-wiener}
 Such taps exist, and the smallest error is $P - \sum_{k \in F} h[k]\, \overline{g[k]}$. The taps are unique if the matrix $(c_y[k-j])_{k, j \in F}$ is positive definite.
@@ -81,7 +87,7 @@ A prediction uses the same theorem. For the signal @eq:fltr-signal without noise
 
 With all $k \in \mathbb{Z}$ the equations @eq:fltr-wiener become a convolution, $c_y * h = c_x$. For the transforms this is a product, and we can solve it at each frequency.
 
-::: proposition prop:fltr-wiener-infinite (The Wiener filter with all taps)
+::: proposition prop:fltr-wiener-infinite (The Wiener filter with all taps) {lean="none: the Wiener filter with all taps needs the power spectra of two stationary processes and the Fourier series of their correlations, which Mathlib does not have"}
 Let $x$ and $w$ be wide-sense stationary with mean $0$, $c_x, c_w \in \ell^1$, and $\mathbb{E}\big[ x[n]\, \overline{w[k]} \big] = 0$ for all $n, k$. Let $S_x + S_w > 0$ at every frequency, and let $y = x + w$. There is exactly one $h \in \ell^1$ with the smallest error $\mathbb{E}\, \lvert x[n] - (h * y)[n] \rvert^2$. Its response and its error are
 $$ \hat h = \frac{S_x}{S_x + S_w} , \qquad \frac{1}{2\pi} \int_{-\pi}^{\pi} \frac{S_x\, S_w}{S_x + S_w}\, d\omega . $$ {#eq:fltr-wiener-response}
 :::

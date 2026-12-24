@@ -1,20 +1,23 @@
 ---
 title: "Độ lệch di truyền"
 source: content/D4-probabilistic-method/10-discrepancy/06-dsc-hereditary.md
-source_hash: "c5a56d18"
+source_hash: "be6c643a"
 translator: agent
 reviewed_by: ""
 ---
 
 Một hệ có thể có độ lệch 0 vì một lý do dễ bị phá vỡ. Lấy một hệ bất kỳ $(T_1, \dots, T_m)$ trên $[n]$, và đặt $S_i = T_i \cup \{j + n : j \in T_i\}$ trên $[2n]$. Cho bản sao $j + n$ của mỗi điểm màu ngược lại; khi đó mọi tổng đều bằng 0. Nếu ta xóa các bản sao, hệ cũ trở lại, với độ lệch riêng của nó.
 
-Với một hệ $\mathcal{S} = (S_1, \dots, S_m)$ trên $X$ và một tập khác rỗng $J \subseteq X$, hạn chế $\mathcal{S}|_J$ là hệ $(S_1 \cap J, \dots, S_m \cap J)$ trên $J$.
+Với một hệ $\mathcal{S} = (S_1, \dots, S_m)$ trên $X$ và một tập khác rỗng $J \subseteq X$, thu hẹp $\mathcal{S}|_J$ là hệ $(S_1 \cap J, \dots, S_m \cap J)$ trên $J$.
 
 ::: definition def:dsc-hereditary (Độ lệch di truyền và độ lệch tuyến tính)
 Cho $\mathcal{S} = (S_1, \dots, S_m)$ là một hệ tập trên $[n]$, với $n, m \ge 1$. Ta gọi số sau là **độ lệch di truyền** của $\mathcal{S}$:
 $$ \operatorname{herdisc}(\mathcal{S}) = \max_{J} \operatorname{disc}(\mathcal{S}|_J) , $$
 cực đại lấy trên mọi tập khác rỗng $J \subseteq [n]$. Ta gọi số sau là **độ lệch tuyến tính** của $\mathcal{S}$:
 $$ \operatorname{lindisc}(\mathcal{S}) = \max_{w \in [-1, 1]^n} \; \min_{x \in \{-1, 1\}^n} \; \max_i \Bigl\lvert \sum_{j \in S_i} (x_j - w_j) \Bigr\rvert . $$ {#eq:dsc-lindisc}
+:::
+
+::: lean def:dsc-hereditary
 :::
 
 Cực đại theo $w$ tồn tại: cực tiểu trên hữu hạn vectơ $x$ là một hàm liên tục của $w$ trên hình lập phương đóng $[-1, 1]^n$.

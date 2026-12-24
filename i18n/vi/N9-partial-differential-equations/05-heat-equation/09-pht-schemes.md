@@ -1,7 +1,7 @@
 ---
 title: "Tính nghiệm"
 source: content/N9-partial-differential-equations/05-heat-equation/09-pht-schemes.md
-source_hash: "e2e08af9"
+source_hash: "3bd64644"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,9 +23,12 @@ $$ \max_j \big| U_j^k - u(jh, t_k) \big| \le t_k M \Big( \frac\tau2 + \frac{h^2}
 3. Trên cả đường thẳng, với $j \in \mathbb{Z}$, lược đồ với dữ kiện $U_j^0 = (-1)^j$ cho $U_j^k = (1 - 4\lambda)^k (-1)^j$. Với $\lambda > \frac12$, các giá trị này không bị chặn khi $k \to \infty$.
 :::
 
+::: lean prop:pht-explicit
+:::
+
 @exr:pht-explicit yêu cầu chứng minh mệnh đề này. Nghiệm chính xác thỏa mãn lược đồ với một sai số nhỏ ở mỗi bước, và theo nguyên lý cực đại, các sai số này chỉ cộng dồn lại.
 
-Vì $u_{tt} = u_{xxxx}$ nên một chặn $M$ dùng được cho cả hai. Với $\tau = \lambda h^2$, sai số có cấp $h^2$, đối với các nghiệm trơn đến tận thời điểm ban đầu.
+Vì $u_{tt} = u_{xxxx}$ nên một cận $M$ dùng được cho cả hai. Với $\tau = \lambda h^2$, sai số có cấp $h^2$, đối với các nghiệm trơn đến tận thời điểm ban đầu.
 
 Điều kiện
 $$ \tau \le \frac{h^2}{2} $$ {#eq:pht-parabolic-condition}
@@ -47,8 +50,8 @@ Bước thời gian trở nên tự do nếu sai phân cấp hai được lấy 
 $$ -\lambda U_{j-1}^{k+1} + (1 + 2\lambda) U_j^{k+1} - \lambda U_{j+1}^{k+1} = U_j^k , \qquad 0 < j < N , $$ {#eq:pht-implicit}
 với $U_0^{k+1} = U_N^{k+1} = 0$. Đây là *lược đồ ẩn*. Giờ đây mỗi bước phải giải $N - 1$ phương trình tuyến tính.
 
-::: proposition prop:pht-implicit (Lược đồ ẩn)
-Với mọi $\lambda > 0$, hệ phương trình @eq:pht-implicit có đúng một nghiệm, và các phần 1 và 2 của @prop:pht-explicit đúng cho lược đồ ẩn, với cùng chặn @eq:pht-scheme-error.
+::: proposition prop:pht-implicit (Lược đồ ẩn) {lean="none: needs the invertibility of the tridiagonal matrix of the implicit scheme and the error bound of the scheme, a long computation not done here"}
+Với mọi $\lambda > 0$, hệ phương trình @eq:pht-implicit có đúng một nghiệm, và các phần 1 và 2 của @prop:pht-explicit đúng cho lược đồ ẩn, với cùng cận @eq:pht-scheme-error.
 :::
 
 ::: proof
@@ -56,7 +59,7 @@ Cho $W_0, \dots, W_N$ là các số với $W_0 = W_N = 0$ và
 $$ -\lambda W_{j-1} + (1 + 2\lambda) W_j - \lambda W_{j+1} = r_j \qquad (0 < j < N) . $$
 Gọi $W_i$ là số lớn nhất trong các số $W_j$. Nếu $0 < i < N$ thì $(1 + 2\lambda) W_i = r_i + \lambda W_{i-1} + \lambda W_{i+1} \le r_i + 2\lambda W_i$, nên $W_i \le r_i$. Do đó
 $$ \max_j W_j \le \max(0, \max_j r_j) , \qquad \max_j |W_j| \le \max_j |r_j| , $$ {#eq:pht-implicit-maximum}
-trong đó chặn thứ hai suy ra từ chặn thứ nhất áp dụng cho $W$ và $-W$. Nếu mọi $r_j = 0$ thì $W = 0$. Vậy hệ tuyến tính vuông này chỉ có nghiệm $0$ khi vế phải bằng $0$, và nó có đúng một nghiệm với mỗi vế phải. Chặn thứ nhất cho $W = U^{k+1}$, $r = U^k$, cùng với chặn tương tự cho $-W$, cho phần 1 bằng quy nạp theo $k$.
+trong đó cận thứ hai suy ra từ cận thứ nhất áp dụng cho $W$ và $-W$. Nếu mọi $r_j = 0$ thì $W = 0$. Vậy hệ tuyến tính vuông này chỉ có nghiệm $0$ khi vế phải bằng $0$, và nó có đúng một nghiệm với mỗi vế phải. Cận thứ nhất cho $W = U^{k+1}$, $r = U^k$, cùng với cận tương tự cho $-W$, cho phần 1 bằng quy nạp theo $k$.
 
 Với sai số, đặt $u_j^k = u(jh, t_k)$. Theo công thức Taylor, có các số $|\varrho_j| \le M \big( \frac\tau2 + \frac{h^2}{12} \big)$ sao cho
 $$ \frac{u_j^{k+1} - u_j^k}{\tau} = \frac{u_{j-1}^{k+1} - 2u_j^{k+1} + u_{j+1}^{k+1}}{h^2} + \varrho_j . $$

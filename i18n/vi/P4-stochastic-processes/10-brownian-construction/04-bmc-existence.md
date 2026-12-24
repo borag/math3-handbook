@@ -1,7 +1,7 @@
 ---
 title: Chuyển động Brown từ định lý Kolmogorov
 source: content/P4-stochastic-processes/10-brownian-construction/04-bmc-existence.md
-source_hash: "05c7fca8"
+source_hash: "77c4aa1f"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,12 +11,12 @@ $$ \mathbb{E}[Z^{2m}] = (2m - 1)!! = 1 \cdot 3 \cdot 5 \cdots (2m - 1) . $$ {#eq
 Nếu $X_t - X_s \sim N(0, \lvert t - s \rvert)$, thì số gia có phân phối của $\lvert t - s \rvert^{1/2} Z$, và
 $$ \mathbb{E} \lvert X_t - X_s \rvert^{2m} = (2m - 1)!! \, \lvert t - s \rvert^m . $$ {#eq:bmc-increment-moments}
 
-::: theorem thm:bmc-existence (Sự tồn tại của chuyển động Brown)
+::: theorem thm:bmc-existence (Sự tồn tại của chuyển động Brown) {lean="none: một chuyển động Brown liên tục cần định lý Kolmogorov-Chentsov, và Mathlib có IsBrownianReal nhưng không có cách dựng"}
 Có một không gian xác suất với một chuyển động Brown $(B_t)_{t \ge 0}$ sao cho $B_0 = 0$ và mọi quỹ đạo đều liên tục.
 :::
 
 ::: proof
-Hàm $\min(s, t)$ nửa xác định dương trên $[0, \infty)$ (P3, @eq:brown-min-psd). Vậy theo @cor:kext-existence có một quá trình Gauss $X$ với kỳ vọng $0$ và hiệp phương sai $\min(s, t)$. Các số gia của nó thỏa mãn $\operatorname{Var}(X_t - X_s) = t + s - 2 \min(s, t) = \lvert t - s \rvert$. Theo @eq:bmc-increment-moments với $m = 2$,
+Hàm $\min(s, t)$ nửa xác định dương trên $[0, \infty)$ (@eq:brown-min-psd). Vậy theo @cor:kext-existence có một quá trình Gauss $X$ với kỳ vọng $0$ và hiệp phương sai $\min(s, t)$. Các số gia của nó thỏa mãn $\operatorname{Var}(X_t - X_s) = t + s - 2 \min(s, t) = \lvert t - s \rvert$. Theo @eq:bmc-increment-moments với $m = 2$,
 $$ \mathbb{E} \lvert X_t - X_s \rvert^4 = 3 \lvert t - s \rvert^2 . $$ {#eq:bmc-fourth}
 Đây là @eq:bmc-moment với $\alpha = 4$, $\beta = 1$ và $C_T = 3$. Vậy @thm:bmc-kolmogorov-chentsov cho một bản sửa đổi $\tilde X$ có mọi quỹ đạo liên tục. Nó có cùng các phân phối hữu hạn chiều với $X$, nên nó là một chuyển động Brown. Đặc biệt $\tilde X_0 = 0$ hầu chắc chắn. Đặt $B_t = \tilde X_t - \tilde X_0$. Quá trình này không phân biệt được với $\tilde X$, nó bắt đầu tại $0$, và mọi quỹ đạo của nó đều liên tục.
 :::
@@ -25,7 +25,7 @@ Mômen bậc hai là không đủ: $\mathbb{E} \lvert X_t - X_s \rvert^2 = \lver
 
 Với $\alpha = 4$ và $\beta = 1$, các quỹ đạo có các bậc Hölder nhỏ hơn $\frac14$. Các mômen bậc cao hơn cho kết quả tốt hơn.
 
-::: corollary cor:bmc-holder (Các bậc Hölder nhỏ hơn 1/2)
+::: corollary cor:bmc-holder (Các bậc Hölder nhỏ hơn 1/2) {lean="none: chứng minh dựa vào định lý Kolmogorov-Chentsov, mà Lean chưa có"}
 Cho $B$ là một chuyển động Brown. Hầu chắc chắn, với mỗi $\gamma \in (0, \frac12)$ và mỗi $T > 0$, quỹ đạo của $B$ liên tục Hölder bậc $\gamma$ trên $[0, T]$.
 :::
 
@@ -67,7 +67,10 @@ func LevyPath(rng *rand.Rand, n int) []float64 {
 ```
 :::
 
-Cách dựng của mục này không cho một công thức như vậy. Bù lại, nó chỉ cần các phân phối và một cận mômen, nên nó dùng được cho mọi quá trình của Mục 10.8. Hai quá trình có cùng phân phối trên không gian các hàm liên tục, vì một phân phối ở đó được xác định bởi các phân phối hữu hạn chiều của nó. Phân phối này là độ đo Wiener (P3, @def:brown-wiener-measure).
+::: lean alg:bmc-levy
+:::
+
+Cách dựng của mục này không cho một công thức như vậy. Bù lại, nó chỉ cần các phân phối và một cận mômen, nên nó dùng được cho mọi quá trình của Mục 10.8. Hai quá trình có cùng phân phối trên không gian các hàm liên tục, vì một phân phối ở đó được xác định bởi các phân phối hữu hạn chiều của nó. Phân phối này là độ đo Wiener (@def:brown-wiener-measure).
 
 ::: check chk:bmc-existence
 1. Hãy tìm $\mathbb{E} \lvert B_t - B_s \rvert^6$, và các bậc Hölder mà nó cho.

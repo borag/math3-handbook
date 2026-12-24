@@ -1,7 +1,7 @@
 ---
 title: "Công thức tổng Poisson"
 source: content/N8-fourier-analysis/07-poisson-summation/03-psum-formula.md
-source_hash: "12e97d3f"
+source_hash: "e575987a"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,9 +24,12 @@ Cận thứ nhất làm cho $f$ khả tích. Theo @prop:psum-periodization-coeff
 Nếu $f \in \mathcal{S}(\mathbb{R})$, thì $\hat f \in \mathcal{S}(\mathbb{R})$ theo @thm:ftr-schwartz-invariant, và cả hai hàm thỏa mãn @eq:psum-decay với $\delta = 1$.
 :::
 
+::: lean thm:psum-poisson
+:::
+
 Đẳng thức @eq:psum-poisson là **công thức tổng Poisson**. Trường hợp hàm Gauss là sự kiện mà N5 đã phát biểu cho hàm theta của nó, và Mục 7.4 trở lại với nó.
 
-::: proposition prop:psum-coth (Một tổng của Mục 3.4)
+::: proposition prop:psum-coth (Một tổng của Mục 3.4) {lean="none: Mathlib has the series of the cotangent but not this sum in terms of coth"}
 $$ \sum_{n \in \mathbb{Z}} \frac{1}{1 + n^2} = \pi \coth \pi = 3.1533481\ldots $$ {#eq:psum-coth}
 Vậy hằng số $C_1$ của @thm:ltwo-sobolev-embedding với $s = 1$ là $(\pi \coth \pi)^{1/2} = 1.7757669\ldots$
 :::
@@ -62,6 +65,9 @@ Cho $L$ là một dàn trong $\mathbb{R}^n$. Dàn gọi là **dàn đối ngẫu
 $$ L^* = \{ w \in \mathbb{R}^n : w \cdot v \in \mathbb{Z} \text{ với mọi } v \in L \} . $$ {#eq:psum-lattice-dual}
 :::
 
+::: lean def:psum-lattice-dual
+:::
+
 Với $L = A\mathbb{Z}^n$ điều kiện đặt lên $w$ là $w \cdot Am = (A^{\mathsf T} w) \cdot m \in \mathbb{Z}$ với mọi $m \in \mathbb{Z}^n$. Điều này nói rằng $A^{\mathsf T} w \in \mathbb{Z}^n$. Vậy
 $$ L^* = A^{-\mathsf T} \mathbb{Z}^n, \qquad \operatorname{vol}(L^*) = \frac{1}{\operatorname{vol}(L)}, \qquad (L^*)^* = L . $$ {#eq:psum-dual-matrix}
 Các vectơ $w \in L^*$ là các tần số mà sóng $e^{2\pi i w \cdot x}$ không đổi dưới mọi phép tịnh tiến trong $L$.
@@ -74,7 +80,7 @@ Cho $L$ được sinh bởi $(1, 0)$ và $(\frac12, \frac{\sqrt3}{2})$, nên $\o
 (a) Dàn lục giác $L$ với một ô có diện tích $0.8660$. (b) Đối ngẫu $L^*$ của nó với một ô có diện tích $1.1547$. Các vectơ ngắn nhất của $L^*$ vuông góc với các hàng của $L$, và độ dài $1.1547$ của chúng là nghịch đảo của khoảng cách $0.8660$ giữa các hàng.
 :::
 
-::: theorem thm:psum-lattice (Công thức tổng Poisson cho một dàn)
+::: theorem thm:psum-lattice (Công thức tổng Poisson cho một dàn) {lean="none: Mathlib has Poisson summation on the line only, not for a lattice in Rn"}
 Cho $L$ là một dàn trong $\mathbb{R}^n$. Cho $f$ liên tục trên $\mathbb{R}^n$ với $|f(x)| \le C (1 + |x|)^{-n-\delta}$ và $|\hat f(\xi)| \le C (1 + |\xi|)^{-n-\delta}$ với các $C, \delta > 0$ nào đó. Khi đó với mọi $x \in \mathbb{R}^n$
 $$ \sum_{v \in L} f(x + v) = \frac{1}{\operatorname{vol}(L)} \sum_{w \in L^*} \hat f(w) \, e^{2\pi i w \cdot x} , $$ {#eq:psum-lattice}
 và cả hai chuỗi hội tụ tuyệt đối. Điều này đúng với mọi $f \in \mathcal{S}(\mathbb{R}^n)$.

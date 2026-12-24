@@ -7,7 +7,7 @@ A path from the point $y$ at the time $0$ to the point $x$ at the time $t$ with 
 In this section $H$ is convex and superlinear, $L$ is its Lagrangian @eq:phj-lagrangian, and $g$ is Lipschitz with the constant $K$. The **Hopf-Lax formula** is
 $$ u(x, t) = \min_{y \in \mathbb{R}^n} \Big\{ tL\Big( \frac{x - y}{t} \Big) + g(y) \Big\} \quad (t > 0) , \qquad u(x, 0) = g(x) . $$ {#eq:phj-hopf-lax}
 
-::: theorem thm:phj-hopf-lax (The Hopf-Lax formula)
+::: theorem thm:phj-hopf-lax (The Hopf-Lax formula) {lean="none: Mathlib has no Hopf-Lax formula and no Legendre transform"}
 Let $H \colon \mathbb{R}^n \to \mathbb{R}$ be convex and superlinear, let $g$ be Lipschitz with the constant $K$, and let $u$ be defined by @eq:phj-hopf-lax.
 
 1. There is a number $R$ that depends only on $H$ and $K$ such that the minimum exists and every minimum point $y$ satisfies $|x - y| \le Rt$.
@@ -71,6 +71,9 @@ $$ \int D_vf \, \varphi \, dx = -\sum_i v_i \int f \varphi_{x_i} \, dx = \int v 
 So $w = D_vf - v \cdot \nabla f$ is bounded and $\int w\varphi = 0$ for every such $\varphi$. With $\varphi$ a mollifier around $x$ this says $w * \varphi_\varepsilon = 0$. Since $w$ is locally integrable, $w * \varphi_\varepsilon \to w$ almost everywhere (@prop:ldiff-approximate-identity), so $w = 0$ almost everywhere.
 
 Step 3: all directions at once. Let $v_1, v_2, \dots$ be a dense sequence on the unit sphere. For almost every $x$ the gradient exists and $D_{v_k}f(x) = v_k \cdot \nabla f(x)$ for all $k$. We show that $f$ is differentiable at such an $x$. Let $Q(v, h) = \frac1h (f(x + hv) - f(x)) - v \cdot \nabla f(x)$. Then $|Q(v, h) - Q(v', h)| \le (K + |\nabla f(x)|)|v - v'|$. Let $\varepsilon > 0$. Since the sphere is compact, finitely many of the $v_k$ are such that each unit vector $v$ has one of them within the distance $\varepsilon$. For these finitely many $k$ we have $|Q(v_k, h)| < \varepsilon$ if $0 < |h| < \delta$. Hence $|Q(v, h)| \le (1 + K + |\nabla f(x)|)\varepsilon$ for all unit vectors $v$ and $0 < |h| < \delta$. This is differentiability at $x$.
+:::
+
+::: lean prop:phj-rademacher
 :::
 
 We extend the function $u$ of @thm:phj-hopf-lax to $t < 0$ by $u(x, -t) = u(x, t)$. By part 3 it is Lipschitz on $\mathbb{R}^{n+1}$. So $u$ is differentiable at almost every point of $\mathbb{R}^n \times (0, \infty)$, and the equation holds there.

@@ -1,7 +1,7 @@
 ---
 title: "Không gian xạ ảnh n chiều"
 source: content/G7-algebraic-varieties/02-projective-varieties/02-pvar-space.md
-source_hash: "4d557c49"
+source_hash: "9f04546a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các đường thẳng đi qua $0$ của Mục 1 có nghĩa với mọi số chi
 
 ::: definition def:pvar-space (Không gian xạ ảnh)
 Ta gọi là **không gian xạ ảnh n chiều** $\mathbb{P}^n$ trên $k$ tập các không gian con một chiều của $k^{n + 1}$. Với $a = (a_0, \dots, a_n) \ne 0$ trong $k^{n + 1}$ ta viết $[a]$ hoặc $[a_0 : \dots : a_n]$ cho đường thẳng sinh bởi $a$. Các số $a_0, \dots, a_n$ là các tọa độ thuần nhất của điểm $[a]$.
+:::
+
+::: lean def:pvar-space
 :::
 
 Vậy một điểm có nhiều vectơ tọa độ. Theo định nghĩa
@@ -26,6 +29,9 @@ Cố định một chỉ số $i$. Nếu $a_i \ne 0$, hãy chia cho nó. Khi đ�
 Với $i = 0, \dots, n$, ta gọi là **mảnh afin chuẩn** $U_i$ tập các điểm $[a] \in \mathbb{P}^n$ với $a_i \ne 0$. Ánh xạ
 $$ \varphi_i : U_i \to \mathbb{A}^n , \qquad [a_0 : \dots : a_n] \longmapsto \left( \frac{a_0}{a_i}, \dots, \frac{a_{i - 1}}{a_i}, \frac{a_{i + 1}}{a_i}, \dots, \frac{a_n}{a_i} \right) , $$
 là một song ánh. Ánh xạ ngược của nó đặt số $1$ vào vị trí $i$.
+:::
+
+::: lean def:pvar-piece
 :::
 
 Mỗi điểm có một tọa độ khác không nào đó, nên $\mathbb{P}^n = U_0 \cup \dots \cup U_n$. Một mảnh bỏ sót những gì? Các điểm với $a_i = 0$. Chúng là các đường thẳng đi qua $0$ trong một không gian $n$ chiều, nên chúng tạo thành một bản sao của $\mathbb{P}^{n - 1}$. Trừ khi nói khác, ta đồng nhất $\mathbb{A}^n$ với $U_0$ bởi
@@ -46,7 +52,7 @@ Phương trình $x^2 = yz$ không đổi tính đúng sai khi ta nhân $x$, $y$ 
 
 Với một không gian con $W$ của $k^{n + 1}$ có số chiều $r + 1$, các điểm của $\mathbb{P}^n$ nằm trong $W$ tạo thành một *không gian con tuyến tính* của $\mathbb{P}^n$ có số chiều $r$. Ta viết $\mathbb{P}(W)$ cho nó. Nó là một bản sao của $\mathbb{P}^r$: một cơ sở của $W$ cho các tọa độ thuần nhất. Với $r = 0, 1, 2$ nó là một điểm, một đường thẳng và một mặt phẳng, và với $r = n - 1$ nó là một siêu phẳng, tức tập không điểm của một dạng tuyến tính khác không. Tập rỗng là $\mathbb{P}(0)$, có số chiều $-1$. Hai điểm khác nhau $[a]$ và $[b]$ nằm trên đúng một đường thẳng, là đường thẳng $\mathbb{P}(\operatorname{span}(a, b))$. Các điểm của nó là $[sa + tb]$ với $(s, t) \ne (0, 0)$.
 
-::: proposition prop:pvar-linear (Các không gian con tuyến tính gặp nhau)
+::: proposition prop:pvar-linear (Các không gian con tuyến tính gặp nhau) {lean="none: Mathlib has the dimension formula for subspaces, but no linear subspaces of P^n with the projective dimension and the line through a point that meets two of them"}
 Cho $L$ và $M$ là các không gian con tuyến tính của $\mathbb{P}^n$ có các số chiều $r$ và $s$.
 
 1. Nếu $r + s \ge n$ thì $L \cap M$ là một không gian con tuyến tính có số chiều ít nhất $r + s - n$. Nói riêng, nó khác rỗng.

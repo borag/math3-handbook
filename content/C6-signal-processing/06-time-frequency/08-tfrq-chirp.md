@@ -8,7 +8,7 @@ The rising whistle has the frequency $500 + 1000 t$ at the time $t$. The spectro
 
 For a complex signal $A(t) e^{i\theta(t)}$ with $A > 0$ the speed of the phase, $\frac{\theta'(t)}{2\pi}$, is a natural candidate. A real signal $f$ has no unique form $A \cos \theta$. But the transform of a real signal satisfies $\hat f(-\xi) = \overline{\hat f(\xi)}$, so the positive frequencies determine it. We keep only these.
 
-::: definition def:tfrq-analytic-signal (Analytic signal)
+::: definition def:tfrq-analytic-signal (Analytic signal) {lean="none: Mathlib has no Hilbert transform on L^2 of the line, so the analytic signal has no definition there"}
 The **analytic signal** of a real $f \in L^2(\mathbb{R})$ is $f_+ = f + i H f$, where $H$ is the Hilbert transform (@def:plch-hilbert).
 :::
 
@@ -39,6 +39,9 @@ Let $f(t) = e^{\pi i c t^2}$.
 $$ \frac{1}{16\pi^2\sigma^2} + c^2 \sigma^2 . $$ {#eq:tfrq-ridge}
 :::
 
+::: lean prop:tfrq-chirp
+:::
+
 So for a Gaussian window the largest value at each time lies on the line $\xi = cx$ of the frequency of the chirp. Here is the reason for part 1. With $t = x + s$ the exponent becomes $\pi c t^2 - 2\pi t \xi = (\pi c x^2 - 2\pi x \xi) + \pi c s^2 - 2\pi s (\xi - cx)$, so
 $$ |V_g f(x, \xi)| = \Big| \int_{\mathbb{R}} e^{\pi i c s^2} \, \overline{g(s)} \, e^{-2\pi i s (\xi - cx)} \, ds \Big| . $$ {#eq:tfrq-chirp-stft}
 @exr:tfrq-chirp asks for part 2, with the transform of a complex Gaussian.
@@ -59,9 +62,12 @@ The **Wigner distribution** of $f \in L^2(\mathbb{R})$ is
 $$ W_f(x, \xi) = \int_{\mathbb{R}} f\big( x + \tfrac s2 \big) \, \overline{f\big( x - \tfrac s2 \big)} \, e^{-2\pi i s \xi} \, ds . $$ {#eq:tfrq-wigner}
 :::
 
+::: lean def:tfrq-wigner
+:::
+
 By the Cauchy-Schwarz inequality the integral converges, and $|W_f(x, \xi)| \le 2 \lVert f \rVert^2$. The substitution $s \to -s$ gives the conjugate, so $W_f$ is real. For the chirp, formally, the product under the integral is $e^{2\pi i c x s}$, and $W_f$ is the delta on the line $\xi = cx$. This is perfectly sharp, with no window at all.
 
-::: proposition prop:tfrq-wigner (Marginals and cross terms)
+::: proposition prop:tfrq-wigner (Marginals and cross terms) {lean="none: the marginals of the Wigner distribution need Fourier inversion for Schwartz functions inside a double integral, which Mathlib does not give as a short proof"}
 1. For $f \in \mathcal{S}(\mathbb{R})$ and all $x, \xi \in \mathbb{R}$,
 $$ \int_{\mathbb{R}} W_f(x, \eta) \, d\eta = |f(x)|^2 , \qquad \int_{\mathbb{R}} W_f(y, \xi) \, dy = |\hat f(\xi)|^2 . $$ {#eq:tfrq-marginals}
 2. Let $h(t) = 2^{1/4} e^{-\pi t^2}$, $d > 0$ and $f(t) = h(t - d) + h(t + d)$. Then $W_h(x, \xi) = 2 e^{-2\pi (x^2 + \xi^2)}$ and

@@ -1,7 +1,7 @@
 ---
 title: "Phân bố tuần hoàn và lược Dirac"
 source: content/N8-fourier-analysis/08-tempered-distributions/06-tdis-comb.md
-source_hash: "6c5ad545"
+source_hash: "a6b71fc5"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 Cho $L$ là một dàn trong $\mathbb{R}^n$. Ta gọi **lược Dirac** của $L$ là phân bố ôn hòa
 $$ \delta_L = \sum_{v \in L} \delta_v , \qquad \delta_L(\varphi) = \sum_{v \in L} \varphi(v) . $$ {#eq:tdis-comb}
 Với $L = \mathbb{Z}$ nó là lược của các số nguyên.
+:::
+
+::: lean def:tdis-comb
 :::
 
 Lược là ôn hòa. Theo @eq:tdis-weight, $|\varphi(v)| \le C_n (1 + |v|^2)^{-n} q_{2n}(\varphi)$. Tổng của $(1 + |v|^2)^{-n}$ trên $L$ hữu hạn, vì $L = B\mathbb{Z}^n$ với $B$ khả nghịch, và $|Bk| \ge c|k|$ với một $c > 0$ nào đó. Các tổng riêng trên các $v$ với $|v| \le R$ dần tới $\delta_L$ trong $\mathcal{S}'(\mathbb{R}^n)$.
@@ -29,6 +32,9 @@ $$ \sum_{k \in \mathbb{Z}} e^{2\pi i k x} = \sum_{k \in \mathbb{Z}} \delta_k . $
 Cho $\varphi \in \mathcal{S}(\mathbb{R}^n)$. Áp dụng @thm:psum-lattice tại $x = 0$ cho $f = \hat \varphi$, một hàm nằm trong $\mathcal{S}(\mathbb{R}^n)$ và có $\hat f(w) = \varphi(-w)$. Điều này cho
 $$ \hat \delta_L(\varphi) = \sum_{v \in L} \hat \varphi(v) = \frac{1}{\operatorname{vol}(L)} \sum_{w \in L^*} \varphi(-w) = \frac{1}{\operatorname{vol}(L)} \, \delta_{L^*}(\varphi) , $$
 vì $-L^* = L^*$. Dàn $\mathbb{Z}$ có thể tích $1$ và là đối ngẫu của chính nó. Theo phần 1 của @prop:tdis-delta-transform, biến đổi của $\sum_{|k| \le N} \delta_k$ là $\sum_{|k| \le N} e^{2\pi i k \xi}$. Theo phần 2 của @thm:tdis-isomorphism, các biến đổi này dần tới $\hat \delta_{\mathbb{Z}} = \delta_{\mathbb{Z}}$.
+:::
+
+::: lean thm:tdis-comb
 :::
 
 @fig:tdis-comb vẽ một trường hợp với $\operatorname{vol}(L) = 2$.
@@ -66,7 +72,7 @@ Với $\varphi(x) = e^{-\pi x^2}$ và $a = 1$, cả hai vế là $\vartheta(1) =
 
 ## Phân bố tuần hoàn
 
-::: definition def:tdis-periodic (Phân bố tuần hoàn)
+::: definition def:tdis-periodic (Phân bố tuần hoàn) {lean="none: Mathlib has no translations of tempered distributions"}
 Một **phân bố tuần hoàn** trên $\mathbb{R}$ là một phân bố $T \in \mathcal{D}'(\mathbb{R})$ với $T(\varphi(\cdot + 1)) = T(\varphi)$ cho mọi $\varphi \in C_c^\infty(\mathbb{R})$.
 :::
 
@@ -76,7 +82,7 @@ Ta định nghĩa các hệ số của $T$ bởi
 $$ c_n(T) = T\big( \eta(x) \, e^{-2\pi i n x} \big) , \qquad n \in \mathbb{Z} . $$ {#eq:tdis-coefficients}
 Với một hàm $F$, đây là $\int_{\mathbb{R}} F \eta e^{-2\pi i n x} \, dx = \int_0^1 F(x) \, e^{-2\pi i n x} \sum_k \eta(x + k) \, dx$, tức hệ số thông thường.
 
-::: proposition prop:tdis-periodic (Chuỗi Fourier của phân bố tuần hoàn)
+::: proposition prop:tdis-periodic (Chuỗi Fourier của phân bố tuần hoàn) {lean="none: Mathlib has no periodic distributions and no Fourier series of distributions"}
 1. Cho $T$ là một phân bố tuần hoàn. Khi đó $T$ ôn hòa, các số $c_n(T)$ không phụ thuộc vào cách chọn $\eta$, và có $C$ và $m$ với $|c_n(T)| \le C (1 + |n|)^m$ với mọi $n$. Trong $\mathcal{S}'(\mathbb{R})$,
 $$ T = \sum_{n \in \mathbb{Z}} c_n(T) \, e^{2\pi i n x} , \qquad \hat T = \sum_{n \in \mathbb{Z}} c_n(T) \, \delta_n . $$ {#eq:tdis-periodic-series}
 2. Cho $(c_n)$ là các số với $|c_n| \le C (1 + |n|)^m$ với $C$ và $m$ nào đó. Khi đó $\sum_n c_n e^{2\pi i n x}$ hội tụ trong $\mathcal{S}'(\mathbb{R})$ tới một phân bố tuần hoàn có các hệ số $c_n$.

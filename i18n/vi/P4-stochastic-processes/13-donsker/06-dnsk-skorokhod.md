@@ -1,7 +1,7 @@
 ---
 title: "Bước ngẫu nhiên bên trong một quỹ đạo Brown"
 source: content/P4-stochastic-processes/13-donsker/06-dnsk-skorokhod.md
-source_hash: "a5558778"
+source_hash: "c7ca3631"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,11 +12,11 @@ Sự hội tụ theo phân phối không nói gì về một bước ngẫu nhi�
 
 Nếu không thêm điều kiện nào thì câu trả lời rất đơn giản. Trước hết ta lấy ngẫu nhiên $\xi$, độc lập với $B$, rồi chờ đến khi $B$ đạt tới mức $\xi$. Nhưng theo @prop:ctm-first-passage, thời điểm này có trung bình vô hạn nếu $\xi \ne 0$, và nó không dùng được cho một bước ngẫu nhiên. Ta muốn một thời điểm có trung bình $\mathbb{E}[\xi^2]$.
 
-Nếu $\xi$ chỉ có hai giá trị $u < 0 < v$ và có trung bình $0$, thời điểm thoát khỏi $(u, v)$ giải được bài toán. Theo P3, @prop:brown-exit,
+Nếu $\xi$ chỉ có hai giá trị $u < 0 < v$ và có trung bình $0$, thời điểm thoát khỏi $(u, v)$ giải được bài toán. Theo @prop:brown-exit,
 $$ \mathbb{P}(B_\tau = u) = \frac{v}{v - u} , \qquad \mathbb{P}(B_\tau = v) = \frac{-u}{v - u} , \qquad \mathbb{E}[\tau] = -uv . $$ {#eq:dnsk-two-levels}
 Với một phân phối tổng quát, ta lấy hai mức một cách ngẫu nhiên.
 
-::: theorem thm:dnsk-skorokhod-embedding (Phép nhúng Skorokhod)
+::: theorem thm:dnsk-skorokhod-embedding (Phép nhúng Skorokhod) {lean="none: chứng minh dựa vào định lý dừng tùy chọn và tính Markov mạnh cho chuyển động Brown, mà Lean chưa có"}
 Cho $\mu$ là một phân phối trên $\mathbb{R}$ với trung bình $0$ và phương sai $\sigma^2 \in (0, \infty)$.
 
 1. Có một cặp biến ngẫu nhiên $(U, V)$, với $U < 0 < V$ hoặc $U = V = 0$, sao cho điều sau đúng. Cho $B$ là một chuyển động Brown độc lập với $(U, V)$, và đặt $\tau = \inf\{t \ge 0 : B_t \notin (U, V)\}$. Khi đó $B_\tau$ có phân phối $\mu$, và $\mathbb{E}[\tau] = \sigma^2$.
@@ -97,17 +97,20 @@ func Embed(rng *rand.Rand, u, v, h float64) (t, level float64) {
 ```
 :::
 
+::: lean alg:dnsk-embed
+:::
+
 Trong $20000$ lần chạy với bước thời gian $0.01$ và hạt giống $3$, các giá trị $-1, 0, 2$ xuất hiện với các tỉ lệ 0.4013, 0.4009 và 0.1977, và trung bình của $\tau$ là 1.199. Chương trình lấy điểm cuối của bước thời gian làm $\tau$, tức là muộn hơn một chút.
 
 ## Bước ngẫu nhiên được nhúng gần với quỹ đạo
 
-::: proposition prop:dnsk-donsker-embedding (Định lý Donsker qua phép nhúng)
+::: proposition prop:dnsk-donsker-embedding (Định lý Donsker qua phép nhúng) {lean="none: chứng minh dựa vào phép nhúng Skorokhod, mà Lean chưa có"}
 Cho $\sigma^2 = 1$, và cho $B$ và $\tau_k$ như trong phần 2 của @thm:dnsk-skorokhod-embedding. Gọi $\widetilde{W}_n$ là bước ngẫu nhiên co giãn của $S_k = B_{\tau_k}$, và đặt $B^{(n)}_t = B_{nt} / \sqrt n$. Khi đó mỗi $B^{(n)}$ là một chuyển động Brown, và
 $$ \max_{0 \le t \le 1} \lvert \widetilde{W}_n(t) - B^{(n)}_t \rvert \to 0 \qquad \text{theo xác suất.} $$
 :::
 
 ::: proof
-Khẳng định đầu tiên là quy tắc co giãn (P3, @thm:brown-invariance). Thời điểm $\tau_k$ là một tổng của $k$ biến độc lập cùng phân phối có trung bình $1$. Theo luật mạnh (P3, @prop:slaw-iid-truncation), $\frac{\tau_k}{k} \to 1$ hầu chắc chắn, và do đó
+Khẳng định đầu tiên là quy tắc co giãn (@thm:brown-invariance). Thời điểm $\tau_k$ là một tổng của $k$ biến độc lập cùng phân phối có trung bình $1$. Theo luật mạnh (@prop:slaw-iid-truncation), $\frac{\tau_k}{k} \to 1$ hầu chắc chắn, và do đó
 $$ \frac1n \max_{k \le n} \lvert \tau_k - k \rvert \to 0 \qquad \text{hầu chắc chắn.} $$ {#eq:dnsk-times}
 Cho $0 < \delta \le \frac12$ và $n \ge \frac1\delta$, và giả sử cực đại trong @eq:dnsk-times không vượt quá $\delta n$. Cho $\frac{k-1}{n} \le t \le \frac kn$. Giá trị $\widetilde{W}_n(t)$ nằm giữa các giá trị tại hai đầu của khoảng. Đó là các giá trị của $B^{(n)}$ tại các thời điểm $\frac{\tau_{k-1}}{n}$ và $\frac{\tau_k}{n}$. Cả hai thời điểm đều nằm trong $[0, 2]$, và khoảng cách từ chúng đến $t$ không vượt quá $\delta + \frac1n \le 2 \delta$. Vậy $\lvert \widetilde{W}_n(t) - B^{(n)}_t \rvert$ không vượt quá môđun liên tục của $B^{(n)}$ trên $[0, 2]$ tại $2 \delta$. Phân phối của môđun này là như nhau với mọi $n$. Do đó
 $$ \limsup_{n \to \infty} \mathbb{P}\big(\lVert \widetilde{W}_n - B^{(n)} \rVert_\infty > \varepsilon\big) \le \mathbb{P}\big(\max\{\lvert B_s - B_t \rvert : s, t \le 2, \ \lvert s - t \rvert \le 2 \delta\} > \varepsilon\big) , $$

@@ -10,7 +10,7 @@ A family of nonnegative numbers $u_t(x, y)$ is a solution of the **Kolmogorov ba
 $$ \frac{d}{dt} u_t(x, y) = \sum_{z \in S} q(x, z) \, u_t(z, y) \quad (t \ge 0) , $$ {#eq:ctq-backward}
 where the sums converge. The equation looks at the start of the path (@fig:ctq-backward), and the column $y$ is fixed.
 
-::: theorem thm:ctq-backward (Backward equation)
+::: theorem thm:ctq-backward (Backward equation) {lean="none: the backward equations need the decomposition at the first jump in continuous time, which is not in Lean yet"}
 The transition matrices $P_t$ of the minimal chain solve the backward equation @eq:ctq-backward. They are its minimal nonnegative solution: each nonnegative solution $u$ has $u_t(x, y) \ge P_t(x, y)$ for all $t$, $x$ and $y$.
 :::
 
@@ -43,7 +43,7 @@ Let $y_0, y_1, \ldots, y_n$ be states with $y_{k-1} \ne y_k$. The probability th
 $$ a_t(y_0, \ldots, y_n) = \prod_{k=1}^{n} q(y_{k-1}, y_k) \int \exp\Big( -\sum_{k=0}^{n} q(y_k) (t_{k+1} - t_k) \Big) \, dt_1 \cdots dt_n , $$ {#eq:ctq-path-weight}
 where the integral is over $0 = t_0 < t_1 < \cdots < t_n < t_{n+1} = t$. Indeed the holding time in $y_{k-1}$ and the jump to $y_k$ give the factor $q(y_{k-1}) e^{-q(y_{k-1}) s} \cdot \Pi(y_{k-1}, y_k)$, and the holding time in $y_n$ exceeds $t - t_n$.
 
-::: proposition prop:ctq-forward (Forward equation)
+::: proposition prop:ctq-forward (Forward equation) {lean="none: the proof rests on the backward equations, which are not in Lean yet"}
 The transition matrices $P_t$ of the minimal chain are also the minimal nonnegative solution of the forward equation @eq:ctq-forward.
 :::
 
@@ -60,7 +60,7 @@ Step 3. Let $u$ be a nonnegative solution. As in the proof of @thm:ctq-backward,
 
 See also [@norris1997, Theorem 2.8.6].
 
-::: proposition prop:ctq-uniqueness (Uniqueness without explosion)
+::: proposition prop:ctq-uniqueness (Uniqueness without explosion) {lean="none: the proof rests on the backward equations, which are not in Lean yet"}
 Let $Q$ be non-explosive. Then $(P_t)$ is the only solution of the backward equation, and the only solution of the forward equation, among the families of nonnegative matrices with all row sums at most $1$.
 :::
 
@@ -68,7 +68,7 @@ Let $Q$ be non-explosive. Then $(P_t)$ is the only solution of the backward equa
 Let $u$ be such a solution of one of the equations. Then $u_t(x, y) \ge P_t(x, y)$ for all $y$. By @eq:ctq-row-sum the row $x$ of $P_t$ has the sum $1$, and the row $x$ of $u_t$ has a sum of at most $1$. So equality holds for each $y$.
 :::
 
-For a finite set the backward equation is a linear system of ordinary differential equations with the only solution $e^{tQ}$. So @thm:ctq-backward contains $P_t = e^{tQ}$ (P3, @thm:mkv-matrix-exponential). With explosion the uniqueness fails for the backward equation. It then has other solutions, even with all row sums equal to $1$ (@exr:ctq-backward-many, @exr:ctq-feller). The forward equation can still have only one solution. For a pure birth chain it is solved one column after the other.
+For a finite set the backward equation is a linear system of ordinary differential equations with the only solution $e^{tQ}$. So @thm:ctq-backward contains $P_t = e^{tQ}$ (@thm:mkv-matrix-exponential). With explosion the uniqueness fails for the backward equation. It then has other solutions, even with all row sums equal to $1$ (@exr:ctq-backward-many, @exr:ctq-feller). The forward equation can still have only one solution. For a pure birth chain it is solved one column after the other.
 
 ## Uniformization {#sec:ctq-uniformization}
 
@@ -83,6 +83,9 @@ $$ P_t = \sum_{n=0}^{\infty} e^{-\theta t} \frac{(\theta t)^n}{n!} K^n . $$ {#eq
 The entries $K(x, x) = 1 - q(x)/\theta$ and $K(x, y) = q(x, y)/\theta$ are nonnegative, and the rows of $K$ have the sum $1$. Let $u_t$ be the right side of @eq:ctq-uniformization. It is nonnegative, with row sums $1$ and $u_0 = I$. The entries of $K^n$ are at most $1$, so we can differentiate the power series term by term:
 $$ \frac{d}{dt} u_t = -\theta u_t + \theta \sum_{n=1}^{\infty} e^{-\theta t} \frac{(\theta t)^{n-1}}{(n-1)!} K^n = \theta (K - I) u_t = Q u_t . $$
 Bounded rates exclude explosion by @prop:ctq-nonexplosion. So $u_t = P_t$ by @prop:ctq-uniqueness.
+:::
+
+::: lean prop:ctq-uniformization
 :::
 
 The chain in discrete time with the matrix $K$ is the **uniformized chain**. If $N$ is an independent Poisson process of rate $\theta$, then this chain after $N_t$ steps has the law of $X_t$. The formula is also good for computing: the terms are nonnegative, so nothing cancels. If we stop the sum after $n$ terms, the error in each row is at most the probability of $n$ or more rings.

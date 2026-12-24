@@ -11,6 +11,9 @@ Let $\Lambda$ be a σ-finite measure on the Borel sets of a Polish space $S$. A 
 2. $N(A_1), \ldots, N(A_k)$ are independent for all disjoint $A_1, \ldots, A_k \in \mathcal{B}(S)$.
 :::
 
+::: lean def:ppp-poisson
+:::
+
 The mean of $\operatorname{Poisson}(m)$ is $m$, so $\Lambda$ is the intensity measure of $N$. On $\mathbb{R}^d$ the process with $\Lambda = \lambda \cdot \text{Lebesgue measure}$ is the homogeneous Poisson process of rate $\lambda$.
 
 ::: lemma lem:ppp-poisson-sum (Sums of independent Poisson variables)
@@ -21,9 +24,12 @@ Let $Z_1, Z_2, \ldots$ be independent with $Z_j \sim \operatorname{Poisson}(m_j)
 If some $m_j = \infty$, both sides are infinite. So let all $m_j$ be finite, and put $T_n = Z_1 + \cdots + Z_n$ and $M_n = m_1 + \cdots + m_n$. By @prop:chf-sum and @prop:chf-table, $T_n$ has the characteristic function $\prod_{j \le n} \exp(m_j(e^{it} - 1)) = \exp(M_n(e^{it} - 1))$. This is the one of $\operatorname{Poisson}(M_n)$, so $T_n \sim \operatorname{Poisson}(M_n)$ by @thm:chf-uniqueness. The events $\{T_n \le k\}$ decrease to $\{\sum_j Z_j \le k\}$, so $\mathbb{P}(\sum_j Z_j \le k) = \lim_n \sum_{i=0}^{k} e^{-M_n} M_n^i / i!$. Let $M = \lim M_n$. If $M < \infty$, the limit is the sum with $M$ in place of $M_n$. If $M = \infty$, it is $0$ for each $k$, so $\sum_j Z_j = \infty$ almost surely.
 :::
 
+::: lean lem:ppp-poisson-sum
+:::
+
 ## Existence and uniqueness
 
-::: theorem thm:ppp-existence (Existence of Poisson point processes)
+::: theorem thm:ppp-existence (Existence of Poisson point processes) {lean="none: the construction as a sum of independent mixed binomial processes is long and is not in Lean yet"}
 Let $\Lambda$ be a σ-finite measure on the Borel sets of a nonempty Polish space $S$.
 
 1. There is a Poisson point process with the intensity $\Lambda$.
@@ -33,7 +39,7 @@ Let $\Lambda$ be a σ-finite measure on the Borel sets of a nonempty Polish spac
 
 ::: proof
 *Step 1: one piece of finite mass.* Let $B$ be a Borel set with $0 < \Lambda(B) < \infty$, and let $\mu = \Lambda(\cdot \cap B) / \Lambda(B)$. Let $\kappa \sim \operatorname{Poisson}(\Lambda(B))$, and let $X_1, X_2, \ldots$ have the law $\mu$, all independent. They exist by part 1 of @cor:kext-existence. Let $N_B(A)$ count the $i \le \kappa$ with $X_i \in A$. Let $A_1, \ldots, A_k$ be disjoint with the union $B$, and let $n = n_1 + \cdots + n_k$. By @eq:ppp-multinomial,
-$$ \mathbb{P}(N_B(A_1) = n_1, \ldots, N_B(A_k) = n_k) = e^{-\Lambda(B)} \frac{\Lambda(B)^n}{n!} \cdot \frac{n!}{n_1! \cdots n_k!} \prod_{j=1}^{k} \Big(\frac{\Lambda(A_j)}{\Lambda(B)}\Big)^{n_j} = \prod_{j=1}^{k} e^{-\Lambda(A_j)} \frac{\Lambda(A_j)^{n_j}}{n_j!} . $$ {#eq:ppp-split}
+$$ \begin{aligned} \mathbb{P}(N_B(A_1) = n_1, \ldots, N_B(A_k) = n_k) &= e^{-\Lambda(B)} \frac{\Lambda(B)^n}{n!} \cdot \frac{n!}{n_1! \cdots n_k!} \prod_{j=1}^{k} \Big(\frac{\Lambda(A_j)}{\Lambda(B)}\Big)^{n_j} \\ &= \prod_{j=1}^{k} e^{-\Lambda(A_j)} \frac{\Lambda(A_j)^{n_j}}{n_j!} . \end{aligned} $$ {#eq:ppp-split}
 The factors $\Lambda(B)^n$ and $n!$ cancel, and $\Lambda(B) = \sum_j \Lambda(A_j)$. So the counts $N_B(A_j)$ are independent with the laws $\operatorname{Poisson}(\Lambda(A_j))$. A list of disjoint sets that do not fill $B$ becomes one that does when we add the rest of $B$. Hence $N_B$ is a Poisson point process with the intensity $\Lambda(\cdot \cap B)$.
 
 *Step 2: all pieces together.* Since $\Lambda$ is σ-finite, $S$ is the union of disjoint Borel sets $B_1, B_2, \ldots$ of finite mass. For each $j$ with $\Lambda(B_j) > 0$ make $N_{B_j}$ as in Step 1, with all the variables for all $j$ independent. This is again @cor:kext-existence, for a countable index set. If $\Lambda(B_j) = 0$, let $N_{B_j} = 0$. Put $N = \sum_j N_{B_j}$. Its points are the points of all the pieces. The pairs of a piece $j$ and a number $i$ up to the count of the piece are countable, so we can list the points in one sequence. Also $N(B_1 \cup \cdots \cup B_n) < \infty$ almost surely. So $N$ is a point process.
@@ -47,7 +53,7 @@ By @lem:ppp-poisson-sum, $N(A) = \sum_j N_{B_j}(A)$ has the law $\operatorname{P
 
 Step 1 is also an algorithm. The function `PoissonNumber` draws from the Poisson law by inversion.
 
-::: algorithm alg:ppp-sample (Sampling a Poisson point process of finite mass)
+::: algorithm alg:ppp-sample (Sampling a Poisson point process of finite mass) {lean="none: the proof that the method is correct rests on the existence of Poisson point processes, which is not in Lean yet"}
 ```go file=examples/P4/pointproc/pointproc.go region=sample
 // Sample returns the points of a Poisson point process with an intensity
 // measure of finite total mass m: a Poisson number of independent points,
@@ -72,7 +78,7 @@ Model the hits on London as a homogeneous Poisson process in the plane with the 
 
 ## Given the number of points
 
-::: proposition prop:ppp-conditional (The points given their number)
+::: proposition prop:ppp-conditional (The points given their number) {lean="none: the law of the points given their number needs the existence construction, which is not in Lean yet"}
 Let $N$ be a Poisson point process with the intensity $\Lambda$, let $0 < \Lambda(B) < \infty$ and $n \ge 1$. Given $N(B) = n$, the restriction $A \mapsto N(A \cap B)$ has the law of the process of $n$ independent points with the law $\Lambda(\cdot \cap B) / \Lambda(B)$.
 :::
 
@@ -92,7 +98,7 @@ Conversely, let $(N_t)$ be a Poisson process of rate $\lambda$ as in P3, with th
 
 The next formula turns statements about Poisson processes into short computations.
 
-::: proposition prop:ppp-laplace (Laplace functional of a Poisson process)
+::: proposition prop:ppp-laplace (Laplace functional of a Poisson process) {lean="none: the Laplace functional needs the existence construction and monotone limits, which are not in Lean yet"}
 A point process $N$ is a Poisson point process with the σ-finite intensity $\Lambda$ if and only if, for each measurable $f \colon S \to [0, \infty]$,
 $$ \mathbb{E}\Big[\exp\Big(-\int f \, dN\Big)\Big] = \exp\Big(-\int (1 - e^{-f}) \, d\Lambda\Big) . $$ {#eq:ppp-laplace}
 :::

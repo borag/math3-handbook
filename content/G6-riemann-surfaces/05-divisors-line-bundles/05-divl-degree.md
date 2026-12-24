@@ -6,7 +6,7 @@ The degree of a line bundle counts zeros minus poles of a section. This section 
 
 ## Degree
 
-::: definition def:divl-bundle-degree (Degree of a line bundle)
+::: definition def:divl-bundle-degree (Degree of a line bundle) {lean="none: the definition needs a meromorphic section of the bundle, and Mathlib has no theorem that one exists"}
 Let $L$ be a holomorphic line bundle on a compact Riemann surface $X$, and let $s$ be a nonzero meromorphic section of $L$. The **degree of a line bundle** $L$ is $\deg L = \deg(\operatorname{div} s)$.
 :::
 
@@ -24,7 +24,7 @@ The curvature of the metric is the $2$-form
 $$ \Theta = \bar{\partial} \partial \log h_i . $$ {#eq:divl-curvature}
 It does not depend on $i$. Let $g = g_{ij}$, a holomorphic function without zeros. Locally $\log |g|^2 = \log g + \log \bar{g}$, so $\partial \log |g|^2 = dg/g$ is holomorphic, and $\bar{\partial}$ of it is $0$. Hence $\bar{\partial} \partial \log h_j = \bar{\partial} \partial \log h_i$ on the overlap, and $\Theta$ is a smooth $2$-form on all of $X$. In a chart $z = x + iy$, @eq:sdf-laplace and $\bar{\partial} \partial = - \partial \bar{\partial}$ give $\Theta = \frac{i}{2} (\Delta \log h_i) \, dx \wedge dy$.
 
-::: theorem thm:divl-degree-curvature (The degree as an integral)
+::: theorem thm:divl-degree-curvature (The degree as an integral) {lean="none: Mathlib has no curvature forms and no integration of forms over a surface"}
 Let $L$ be a holomorphic line bundle with a hermitian metric on a compact Riemann surface $X$, with a nonzero meromorphic section. Then
 $$ \deg L = \frac{i}{2 \pi} \int_X \Theta . $$ {#eq:divl-degree-curvature}
 In particular the integral is the same integer for all metrics on $L$.
@@ -56,6 +56,9 @@ $$ \partial \log h_0 = - \frac{\bar{z} \, dz}{1 + z \bar{z}} , \qquad \Theta = -
 with $\frac{\partial}{\partial \bar{z}} \frac{\bar{z}}{1 + z \bar{z}} = \frac{1}{(1 + z \bar{z})^2}$ and @eq:sdf-area. Multiplication by $i/(2 \pi)$ gives the first formula. In polar coordinates the integral over the disc $|z| < R$ is
 $$ \frac{1}{\pi} \int_0^{2 \pi} \int_0^R \frac{r \, dr \, d\theta}{(1 + r^2)^2} = \Big[ - \frac{1}{1 + r^2} \Big]_0^R = \frac{R^2}{1 + R^2} , $$ {#eq:divl-fs-disc}
 which tends to $1$ for $R \to \infty$.
+:::
+
+::: lean prop:divl-fubini-study
 :::
 
 So $\deg O(1) = 1$, as @eq:divl-degree-od says. The metric is natural: on the tautological bundle $O(-1)$ the vector $(z, 1)$ has the squared length $|z|^2 + 1$ in $\mathbb{C}^2$, and the dual metric is $h_0$. The density in @eq:divl-fubini-study is the area of the unit sphere under stereographic projection, divided by its total $4 \pi$. @fig:divl-fubini-study shows it. The metric $h_0^n$ on $O(n)$ has $n$ times the curvature, so its integral is $n$.

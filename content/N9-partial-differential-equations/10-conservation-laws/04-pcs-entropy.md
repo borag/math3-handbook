@@ -28,6 +28,9 @@ $$ \iint \big( |u - k| \, \psi_t + Q(u, k) \, \psi_x \big) \, dx \, dt \ge 0 ; $
 2. for each $R > 0$, $\int_{-R}^R |u(x, t) - g(x)| \, dx \to 0$ as $t \to 0$ for almost all $t$.
 :::
 
+::: lean def:pcs-entropy-solution
+:::
+
 Part 2 says in which sense the data are taken. Part 1 contains the equation. If $|u| \le B$ and $k = B$, then $|u - k| = B - u$ and $Q(u, k) = f(B) - f(u)$. The constants give the integral $0$, and @eq:pcs-entropy becomes $\iint (u\psi_t + f(u)\psi_x) \le 0$. For $k = -B$ we get $\ge 0$. So equality holds for $\psi \ge 0$. Each test function is a difference of two such functions: if $0 \le \omega \in C^1$ has compact support and $\omega \ge |\psi|$, then $\psi = (\psi + \omega) - \omega$. By @lem:pcs-start every entropy solution is an integral solution.
 
 Constants are entropy solutions, by integration by parts. Two short formulas will help. With $\max$ and $\min$ of two numbers,
@@ -36,7 +39,7 @@ In particular $Q$ is symmetric. If $|u|, |k| \le B$, then $|Q(u, k)| \le M|u - k
 
 ## Which jumps are entropy solutions
 
-::: proposition prop:pcs-entropy-jump (Jumps in an entropy solution)
+::: proposition prop:pcs-entropy-jump (Jumps in an entropy solution) {lean="none: needs the divergence theorem on the two sides of a C1 curve in the plane, which Mathlib does not have"}
 Let $f \in C^1(\mathbb{R})$, and let $u$ have a jump along the curve $x = \sigma(t)$ in $D$. Then @eq:pcs-entropy holds for all $k$ and all test functions $\psi \ge 0$ on $D$ if and only if two conditions hold at each point of the curve in $D$. The first one is the Rankine-Hugoniot condition. The second one is, for every $k$ between $u_-$ and $u_+$,
 $$ f(k) \le f(u_-) + \sigma'(k - u_-) \ \text{ if } u_- > u_+ , \qquad f(k) \ge f(u_-) + \sigma'(k - u_-) \ \text{ if } u_- < u_+ . $$ {#eq:pcs-chord}
 :::

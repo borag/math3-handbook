@@ -7,7 +7,7 @@ $$ Y_i = X_{t_i} + \varepsilon_i , \qquad i = 1, \ldots, n , $$ {#eq:gpr-observa
 where the $\varepsilon_i$ are independent, normal with the mean $0$ and the variance $\sigma^2 \ge 0$, and independent of $X$. Write $Y = (Y_1, \ldots, Y_n)$, $m_n = (m(t_i))_i$, $k(s) = (K(s, t_i))_i$ and
 $$ A = \big( K(t_i, t_j) \big)_{i, j} + \sigma^2 I . $$
 
-::: theorem thm:gpr-posterior (Gaussian process given noisy values)
+::: theorem thm:gpr-posterior (Gaussian process given noisy values) {lean="none: the conditional law and the formula for the Gaussian density are long and are not in Lean yet"}
 Let $A$ be invertible. This holds if $\sigma^2 > 0$. For $y \in \mathbb{R}^n$ and $s, t \in T$ let
 $$ \hat m_y(s) = m(s) + \langle k(s), A^{-1} (y - m_n) \rangle , \qquad \hat K(s, t) = K(s, t) - \langle k(s), A^{-1} k(t) \rangle . $$ {#eq:gpr-posterior}
 
@@ -55,6 +55,9 @@ func (p *Posterior) At(s float64) (mean, variance float64) {
 ```
 :::
 
+::: lean alg:gpr-posterior
+:::
+
 ::: example ex:gpr-toy (Five observations)
 Take $m = 0$, $K(s, t) = e^{-(s - t)^2/2}$ and $\sigma = 0.1$. The invented data are the values $0.6$, $1.1$, $0.2$, $-0.7$, $-0.5$ at the times $0.5$, $1.2$, $2.5$, $3.2$, $4$ (@fig:gpr-posterior). At the data point $1.2$ the mean is $1.09$ and the standard deviation $0.10$. Between two points, at $1.85$, they are $1.00$ and $0.17$. At the time $6$, far from the data, they are $0.08$ and $0.98$, almost the values $0$ and $1$ of the process without data.
 :::
@@ -84,6 +87,9 @@ The log likelihood can have several local maxima, so the function searches from 
         }
     }
 ```
+:::
+
+::: lean alg:gpr-fit
 :::
 
 ## The record of Mauna Loa

@@ -12,6 +12,9 @@ For $\lambda \in H^*$ and $\alpha \in \Phi$ we write $\langle\lambda, \alpha\ran
 The **weight lattice** of $\Phi$ is $\Lambda = \{\lambda \in H^* : \langle\lambda, \alpha\rangle \in \mathbb{Z} \text{ for all } \alpha \in \Phi\}$.
 :::
 
+::: lean def:hwm-weight-lattice
+:::
+
 $\Lambda$ is a subgroup of $H^*$. It contains the [[root-lattice|root lattice]] $Q$ (@thm:rtsp-euclidean).
 
 The coroots $h_{\alpha_1}, \dots, h_{\alpha_\ell}$ of the simple roots form a basis of $H$. For the isomorphism $H \cong H^*$ of the Killing form sends $h_{\alpha_i}$ to $2\alpha_i/(\alpha_i, \alpha_i)$, and $\Delta$ is a basis of $H^*$. So the dual basis exists.
@@ -20,7 +23,10 @@ The coroots $h_{\alpha_1}, \dots, h_{\alpha_\ell}$ of the simple roots form a ba
 The **fundamental weights** $\omega_1, \dots, \omega_\ell \in H^*$ are the elements with $\langle\omega_i, \alpha_j\rangle = \delta_{ij}$ for $1 \leq i, j \leq \ell$.
 :::
 
-::: proposition prop:hwm-lattice-basis (A basis of the weight lattice)
+::: lean def:hwm-fundamental-weight
+:::
+
+::: proposition prop:hwm-lattice-basis (A basis of the weight lattice) {lean="none: needs the existence of the fundamental weights, which Mathlib does not give"}
 An element $\lambda \in H^*$ is in $\Lambda$ if and only if $\langle\lambda, \alpha_i\rangle \in \mathbb{Z}$ for all $i$. So $\Lambda$ is a free abelian group with the basis $\omega_1, \dots, \omega_\ell$. It is contained in $E$, and $W$ maps it onto itself.
 :::
 
@@ -32,7 +38,7 @@ If $\lambda \in \Lambda'$, then $s_i\lambda = \lambda - \langle\lambda, \alpha_i
 
 So a point of $\Lambda$ is a list of $\ell$ integers $p_i = \langle\lambda, \alpha_i\rangle$. We often write $(p_1, \dots, p_\ell)$ for $p_1\omega_1 + \dots + p_\ell\omega_\ell$. In $\mathfrak{sl}_n$ we have $\langle\varepsilon_k, \alpha_i\rangle = \delta_{ki} - \delta_{k,i+1}$, so $\omega_k = \varepsilon_1 + \dots + \varepsilon_k$ for $1 \leq k \leq n - 1$.
 
-::: proposition prop:hwm-index (The index of the root lattice)
+::: proposition prop:hwm-index (The index of the root lattice) {lean="none: the index of the root lattice in the weight lattice is a determinant; Mathlib does not state it"}
 Let $A = (\langle\alpha_i, \alpha_j\rangle)$. Then $\Lambda/Q$ is a finite group of order $\det A$.
 :::
 
@@ -58,7 +64,7 @@ The roots and the fundamental weights of $B_2$. The shaded region is the fundame
 
 ## Weights of modules of finite dimension
 
-::: proposition prop:hwm-weights-integral (Weights of finite-dimensional modules)
+::: proposition prop:hwm-weights-integral (Weights of finite-dimensional modules) {lean="none: needs Weyl's theorem and the modules of sl2, which Mathlib does not have"}
 Let $V$ be a $\mathfrak{g}$-module of finite dimension, $\mu$ a weight of $V$ and $\alpha \in \Phi$.
 
 1. $\mu \in \Lambda$.
@@ -74,6 +80,9 @@ By @prop:sltw-symmetric, $m$ is an integer, which proves part 1. The weights $m$
 
 ::: definition def:hwm-dominant (Dominant weights)
 A **dominant weight**, also called a dominant integral weight, is a $\lambda \in \Lambda$ with $\langle\lambda, \alpha_i\rangle \geq 0$ for $1 \leq i \leq \ell$. The set of the dominant weights is $\Lambda^+$.
+:::
+
+::: lean def:hwm-dominant
 :::
 
 So the dominant weights are the points of $\Lambda$ in the closed [[weyl-chamber|fundamental chamber]] $\overline{C}$ of @eq:wgrp-closed-chamber.

@@ -58,7 +58,7 @@ So $\mathbb{P}(X_2 > X_1) = \mathbb{P}(\mathcal{N}(5, 100) > 0) = \Phi(0.5) \app
 
 When $\Sigma$ is singular, $\mathbf{X}$ lives on a proper affine subspace of $\mathbb{R}^p$, and it has no density. When $\Sigma$ is positive definite, it has one.
 
-::: proposition prop:sdist-mvn-density (The density of a normal vector)
+::: proposition prop:sdist-mvn-density (The density of a normal vector) {lean="none: Mathlib has no density of the multivariate Gaussian law; the change of variables by a square root of the covariance matrix is long"}
 Let $\mathbf{X} \sim \mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$ with $\Sigma$ positive definite. Then $\mathbf{X}$ has the density
 $$ f(\mathbf{x}) = \frac{1}{(2\pi)^{p/2} \sqrt{\det \Sigma}} \exp\Big(-\frac12 (\mathbf{x} - \boldsymbol{\mu})^{\mathsf T}\Sigma^{-1}(\mathbf{x} - \boldsymbol{\mu})\Big) , \qquad \mathbf{x} \in \mathbb{R}^p . $$ {#eq:sdist-mvn-density}
 :::
@@ -87,6 +87,9 @@ Let $\mathbf{X} \sim \mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$, and split $\mathb
 If the blocks are independent, the covariance of a component of one block with a component of the other is 0 (@thm:expectation-product-independent). Conversely, let $\Sigma_{12} = 0$; then $\Sigma_{21} = \Sigma_{12}^{\mathsf T} = 0$. Split $\mathbf{t}$ into $\mathbf{t}_1$ and $\mathbf{t}_2$. The quadratic form in @eq:sdist-mvn-mgf has no cross terms: $\mathbf{t}^{\mathsf T}\Sigma\mathbf{t} = \mathbf{t}_1^{\mathsf T}\Sigma_{11}\mathbf{t}_1 + \mathbf{t}_2^{\mathsf T}\Sigma_{22}\mathbf{t}_2$. So
 $$ M_{\mathbf{X}}(\mathbf{t}) = \exp\Big(\mathbf{t}_1^{\mathsf T}\boldsymbol{\mu}_1 + \frac12 \mathbf{t}_1^{\mathsf T}\Sigma_{11}\mathbf{t}_1\Big) \exp\Big(\mathbf{t}_2^{\mathsf T}\boldsymbol{\mu}_2 + \frac12 \mathbf{t}_2^{\mathsf T}\Sigma_{22}\mathbf{t}_2\Big) . $$
 By @thm:sdist-mvn-affine, $\mathbf{X}_1 \sim \mathcal{N}_{p_1}(\boldsymbol{\mu}_1, \Sigma_{11})$ and $\mathbf{X}_2 \sim \mathcal{N}_{p_2}(\boldsymbol{\mu}_2, \Sigma_{22})$. Let $\mathbf{Y}_1$ and $\mathbf{Y}_2$ be independent vectors with these two laws. The mgf of the pair $(\mathbf{Y}_1, \mathbf{Y}_2)$ is the product of their mgfs, which is the right side above. By uniqueness, the two blocks of $\mathbf{X}$ are independent.
+:::
+
+::: lean thm:sdist-mvn-independence
 :::
 
 The theorem needs the joint law to be normal: two normal variables with the covariance 0 need not be independent.

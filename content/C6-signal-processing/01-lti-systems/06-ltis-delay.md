@@ -23,9 +23,12 @@ Let $\sum_n \lvert n\, h[n] \rvert < \infty$ and $\hat h(\omega) \ne 0$. The **g
 $$ \tau(\omega) = \operatorname{Re} \frac{i\, \hat h'(\omega)}{\hat h(\omega)} = \operatorname{Re} \frac{\sum_n n\, h[n]\, e^{-in\omega}}{\hat h(\omega)} . $$ {#eq:ltis-group-delay}
 :::
 
+::: lean def:ltis-group-delay
+:::
+
 The condition on $h$ allows us to differentiate the series term by term, which gives the second form. Near $\omega$ we have $\hat h = g\, e^{i\theta}$ with differentiable $g > 0$ and $\theta$. Then $\frac{i\hat h'}{\hat h} = \frac{i g'}{g} - \theta'$. So $\tau = -\theta'$, and the imaginary part is $0$ exactly where $g'(\omega) = 0$.
 
-::: proposition prop:ltis-group-delay (The filter delays the envelope)
+::: proposition prop:ltis-group-delay (The filter delays the envelope) {lean="none: the envelope bound needs a Taylor expansion of the frequency response and of a twice differentiable envelope inside the convolution sum, which has no short proof from Mathlib"}
 Let $\sum_n n^2 \lvert h[n] \rvert < \infty$, $\hat h(\omega_0) \ne 0$ and $\lvert \hat h \rvert'(\omega_0) = 0$. Let $a \colon \mathbb{R} \to \mathbb{C}$ be twice continuously differentiable with $\lvert a'' \rvert \le M$, and let $\varepsilon > 0$. The input $x[n] = a(\varepsilon n)\, e^{i\omega_0 n}$ gives an output $y$ with
 $$ \Big\lvert y[n] - \hat h(\omega_0)\, e^{i\omega_0 n}\, a\big( \varepsilon (n - \tau(\omega_0)) \big) \Big\rvert \le \frac{\varepsilon^2 M}{2} \Big( \sum_k k^2 \lvert h[k] \rvert + \lvert \hat h(\omega_0) \rvert\, \tau(\omega_0)^2 \Big) $$ {#eq:ltis-envelope-error}
 for all $n \in \mathbb{Z}$.

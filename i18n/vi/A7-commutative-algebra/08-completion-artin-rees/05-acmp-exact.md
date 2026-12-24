@@ -1,7 +1,7 @@
 ---
 title: "Tính khớp của phép đầy đủ hóa"
 source: content/A7-commutative-algebra/08-completion-artin-rees/05-acmp-exact.md
-source_hash: "89c7782c"
+source_hash: "5c7a0c27"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ là khớp.
 Ta có thể giả sử $P_n \subseteq Q_n$. Hạt nhân của $\varprojlim Q_n \to \varprojlim R_n$ gồm các dãy $(q_n)$ với $q_n \in P_n$ với mọi $n$, nên nó là $\varprojlim P_n$. Về tính toàn ánh, cho $(r_n) \in \varprojlim R_n$. Ta dựng từng bước các $q_n \in Q_n$ nằm trên $r_n$. Lấy một $q_0$ bất kỳ nằm trên $r_0$. Khi đã có $q_n$, chọn một $q' \in Q_{n+1}$ bất kỳ nằm trên $r_{n+1}$. Ảnh của nó trong $Q_n$ nằm trên $r_n$, nên nó sai khác $q_n$ một phần tử $p \in P_n$. Nâng $p$ thành $p' \in P_{n+1}$ và hiệu chỉnh $q'$ bởi $p'$. Phần tử mới $q_{n+1}$ nằm trên $r_{n+1}$ và có ảnh là $q_n$.
 :::
 
+::: lean lem:acmp-limit
+:::
+
 ::: theorem thm:acmp-exact (Phép đầy đủ hóa là khớp)
 Cho $I$ là một iđêan của một vành $A$ và $0 \to N \to M \to L \to 0$ là một dãy khớp các $A$-môđun.
 
@@ -31,6 +34,9 @@ $$ 0 \to N/(N \cap I^nM) \to M/I^nM \to L/I^nL \to 0 $$ {#eq:acmp-level-n}
 là khớp. Các ánh xạ $N/(N \cap I^{n+1}M) \to N/(N \cap I^nM)$ là toàn ánh, nên @lem:acmp-limit áp dụng được. Ánh xạ cuối của nó là $\hat{M} \to \hat{L}$, điều này chứng minh phần 1. Hạt nhân của ánh xạ này là $\varprojlim N/(N \cap I^nM)$.
 
 Với phần 2, bộ lọc $(N \cap I^nM)$ của $N$ ổn định theo @thm:acmp-artin-rees. Theo @prop:acmp-same-topology, nó khác $(I^nN)$ bởi một độ dịch bị chặn, nên theo @lem:acmp-compare ánh xạ tự nhiên $\hat{N} \to \varprojlim N/(N \cap I^nM)$ là một đẳng cấu.
+:::
+
+::: lean thm:acmp-exact
 :::
 
 Một dãy khớp $N \to M \to L$ các môđun hữu hạn sinh trên một vành Noether cũng vẫn khớp sau khi đầy đủ hóa. Hãy cắt nó thành các dãy khớp ngắn tại ảnh của $N$ trong $M$ và ảnh của $M$ trong $L$.
@@ -54,8 +60,11 @@ với các ánh xạ dọc là $\alpha_K$, $\alpha_F$ và $\alpha_M$. Biểu đ�
 Cho $A$ là Noether. Khi đó $K$ hữu hạn sinh, nên $\alpha_K$ là toàn ánh theo phần đầu. Hàng trên khớp theo A6, @thm:tnsm-right-exact, và hàng dưới khớp theo @thm:acmp-exact. Cho $z \in \hat{A} \otimes M$ với $\alpha_M(z) = 0$, và nâng $z$ thành $w \in \hat{A} \otimes F$. Khi đó $\alpha_F(w)$ có ảnh $0$ trong $\hat{M}$, nên nó là ảnh của một phần tử của $\hat{K}$. Phần tử này là $\alpha_K(u)$ với một $u \in \hat{A} \otimes K$ nào đó. Ảnh $w'$ của $u$ trong $\hat{A} \otimes F$ thỏa mãn $\alpha_F(w') = \alpha_F(w)$, nên $w' = w$. Khi đó $z$ là ảnh của $u$ qua hai ánh xạ liên tiếp của một dãy khớp, và $z = 0$.
 :::
 
+::: lean prop:acmp-tensor
+:::
+
 ::: example ex:acmp-quotient (Đầy đủ hóa một vành thương)
-Cho $A$ là Noether và $J$ là một iđêan của $A$. Với $M = A/J$, mệnh đề cho $\widehat{A/J} \cong \hat{A} \otimes_A A/J \cong \hat{A}/J\hat{A}$, theo A6, @thm:tnsm-quotient. Lấy $A = k[x, y]$, $I = (x, y)$ và $J = (y^2 - x^2(1 + x))$, tức điểm nút. Theo @prop:acmp-power-series, đầy đủ hóa của nó tại gốc tọa độ là $k[[x, y]]/(y^2 - x^2(1 + x))$. Giả sử $2 \neq 0$ trong $k$. Theo @sec:acmp-hensel, vành $k[[x]]$ chứa một chuỗi lũy thừa $w$ với $w^2 = 1 + x$ và hạng tử hằng $1$. Vậy
+Cho $A$ là Noether và $J$ là một iđêan của $A$. Với $M = A/J$, mệnh đề cho $\widehat{A/J} \cong \hat{A} \otimes_A A/J \cong \hat{A}/J\hat{A}$, theo A6, @thm:tnsm-quotient. Lấy $A = k[x, y]$, $I = (x, y)$ và $J = (y^2 - x^2(1 + x))$, tức điểm nút. Theo @prop:acmp-power-series, đầy đủ hóa của nó tại gốc tọa độ là $k[[x, y]]/(y^2 - x^2(1 + x))$. Giả sử $2 \neq 0$ trong $k$. Theo @sec:acmp-hensel, vành $k[[x]]$ chứa một chuỗi lũy thừa $w$ với $w^2 = 1 + x$ và số hạng tự do $1$. Vậy
 $$ y^2 - x^2(1 + x) = (y - xw)(y + xw) $$
 trong $k[[x, y]]$. Không nhân tử nào nằm trong iđêan, vì mỗi nhân tử có cấp $1$, còn các phần tử khác không của iđêan có cấp ít nhất $2$. Điểm nút là một đường cong duy nhất, và $k[x, y]/J$ là một miền nguyên. Đầy đủ hóa của nó không phải miền nguyên, vì nó thấy được hai nhánh tại gốc tọa độ.
 :::

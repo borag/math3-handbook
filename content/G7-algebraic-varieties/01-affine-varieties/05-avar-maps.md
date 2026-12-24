@@ -12,6 +12,9 @@ $$ \varphi(p) = (f_1(p), \dots, f_m(p)) , \qquad f_1, \dots, f_m \in k[X] , $$
 such that $\varphi(p) \in Y$ for all $p \in X$. For $g \in k[Y]$ the function $\varphi^*g = g \circ \varphi$ on $X$ is the **pullback of functions** along $\varphi$. A polynomial map is an isomorphism if it has an inverse map that is a polynomial map too.
 :::
 
+::: lean def:avar-polynomial-map
+:::
+
 The function $\varphi^*g$ is $p \mapsto g(f_1(p), \dots, f_m(p))$, a polynomial in the $f_i$, so it lies in $k[X]$. The map $\varphi^* : k[Y] \to k[X]$ is a homomorphism of $k$-algebras, since sums and products of functions are formed at each point. It goes in the other direction (@fig:avar-pullback): the map $\varphi$ carries points from $X$ to $Y$, and $\varphi^*$ carries functions from $Y$ to $X$. The coordinate functions $y_1, \dots, y_m$ of $Y$ have the pullbacks $\varphi^*y_i = f_i$. For a second polynomial map $\psi : Y \to Z$,
 $$ (\psi \circ \varphi)^* = \varphi^* \circ \psi^* . $$ {#eq:avar-composition}
 
@@ -31,7 +34,7 @@ As a consequence, the closure of $\varphi(X)$ is irreducible when $X$ is irreduc
 
 ## Maps are homomorphisms
 
-::: theorem thm:avar-pullback (Polynomial maps and homomorphisms)
+::: theorem thm:avar-pullback (Polynomial maps and homomorphisms) {lean="none: Mathlib has no polynomial maps between affine varieties as sets of points, so the bijection with the homomorphisms of coordinate rings has no statement there"}
 Let $X$ and $Y$ be affine varieties. The map $\varphi \mapsto \varphi^*$ is a bijection from the polynomial maps $X \to Y$ to the homomorphisms of $k$-algebras $k[Y] \to k[X]$. A polynomial map $\varphi$ is an isomorphism exactly when $\varphi^*$ is an isomorphism.
 :::
 
@@ -57,7 +60,7 @@ So isomorphic varieties have isomorphic coordinate rings, for all embeddings in 
 
 A polynomial map $\varphi : X \to Y$ is called dominant if $\varphi(X)$ is dense in $Y$. The projection of the hyperbola to the line is dominant and not surjective.
 
-::: proposition prop:avar-pullback-properties (Injective and surjective pullbacks)
+::: proposition prop:avar-pullback-properties (Injective and surjective pullbacks) {lean="none: Mathlib has no polynomial maps between affine varieties as sets of points, so the closure of the image and closed embeddings have no statement there"}
 Let $\varphi : X \to Y$ be a polynomial map of affine varieties.
 
 1. The closure of $\varphi(X)$ in $Y$ is $V(\ker \varphi^*)$. So $\varphi$ is dominant exactly when $\varphi^*$ is injective.

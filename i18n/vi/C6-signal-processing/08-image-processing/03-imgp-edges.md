@@ -1,7 +1,7 @@
 ---
 title: "Các cạnh"
 source: content/C6-signal-processing/08-image-processing/03-imgp-edges.md
-source_hash: "3e58a4ca"
+source_hash: "801c0a90"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,13 +14,16 @@ $$ d_x = \tfrac12 \big( f[i, j+1] - f[i, j-1] \big) , \qquad d_y = \tfrac12 \big
 với điểm ảnh gần nhất khi một chỉ số nằm ngoài ảnh. Độ lớn của nó là $|\nabla f[i,j]| = \sqrt{d_x^2 + d_y^2}$.
 :::
 
+::: lean def:imgp-gradient
+:::
+
 ## Phải làm trơn trước khi lấy đạo hàm
 
 Cho ảnh có nhiễu trắng với độ lệch chuẩn $\sigma$. Khi đó một sai phân trung tâm có độ lệch chuẩn $\frac{\sigma}{\sqrt 2}$. Theo @eq:ltis-noise-gain, một bộ lọc nhân phương sai với tổng bình phương các trọng số của nó. Ta làm trơn trước, bằng một hàm Gauss có độ rộng $s$. Sai phân của nhiễu đã làm trơn gần với nhiễu được lọc bằng $\frac{\partial G_s}{\partial x}$, và
 $$ \int_{\mathbb{R}^2} \Big( \frac{\partial G_s}{\partial x} \Big)^2 dx \, dy = \int_{\mathbb{R}^2} \frac{x^2}{s^4} \, G_s^2 \, dx \, dy = \frac{1}{8\pi s^4} . $$ {#eq:imgp-derivative-noise}
 Vậy nhiễu giảm xuống còn khoảng $\frac{\sigma}{s^2 \sqrt{8\pi}}$. Với $s = 2$ đó là $0.0499 \, \sigma$, còn bộ lọc trên lưới cho $0.0470 \, \sigma$. Độ dốc của một cạnh cũng giảm, nhưng chậm hơn.
 
-::: proposition prop:imgp-edge (Một bước nhảy đã làm trơn)
+::: proposition prop:imgp-edge (Một bước nhảy đã làm trơn) {lean="none: the gradient of a smoothed step needs the convolution of a half plane indicator with the Gaussian and its derivative, which has no short proof from Mathlib"}
 Cho $\nu \in \mathbb{R}^2$ là một vectơ đơn vị, $d \in \mathbb{R}$ và $A > 0$. Cho $f(x) = b + A$ ở nơi $\langle x, \nu \rangle > d$, và $f(x) = b$ ở những nơi khác. Khi đó $u = G_s * f$ có
 $$ \nabla u(x) = \frac{A}{s \sqrt{2\pi}} \, e^{-r^2/(2s^2)} \, \nu , \qquad \Delta u(x) = -\frac{A \, r}{s^3 \sqrt{2\pi}} \, e^{-r^2/(2s^2)} , \qquad r = \langle x, \nu \rangle - d . $$ {#eq:imgp-edge}
 Vậy $|\nabla u|$ lớn nhất đúng trên đường thẳng $r = 0$ của cạnh, gradient hướng ngang qua cạnh về phía sáng, và toán tử Laplace đổi dấu trên đường thẳng này.

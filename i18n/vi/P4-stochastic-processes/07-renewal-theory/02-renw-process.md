@@ -1,7 +1,7 @@
 ---
 title: Quá trình đổi mới
 source: content/P4-stochastic-processes/07-renewal-theory/02-renw-process.md
-source_hash: "ec32b7b8"
+source_hash: "39c8ba64"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,11 +11,14 @@ Cho $X_1, X_2, \ldots$ là các biến ngẫu nhiên độc lập cùng phân ph
 $$ N_t = \max\{n \ge 0 : S_n \le t\} \quad (t \ge 0) . $$ {#eq:renw-count}
 :::
 
+::: lean def:renw-process
+:::
+
 Trong chương này $(S_n)$ luôn là một quá trình như vậy, $X$ là một biến có phân phối của các khoảng cách, và $1/\infty = 0$. Các thời điểm và các số đếm liên hệ với nhau qua
 $$ \{N_t \ge n\} = \{S_n \le t\} . $$ {#eq:renw-inverse}
 Theo luật mạnh, $S_n \to \infty$ hầu chắc chắn, nên $N_t$ hữu hạn đồng thời với mọi $t$. Với các khoảng cách có phân phối mũ, quá trình đếm chính là quá trình Poisson.
 
-P3 đã chứng minh rằng $N_t / t \to 1 / \mu$ hầu chắc chắn khi $\mu$ hữu hạn. Chứng minh ở đó cũng đúng cho $\mu = \infty$, với P3, @prop:slaw-infinite-mean thay cho luật mạnh với kỳ vọng hữu hạn. Vậy
+P3 đã chứng minh rằng $N_t / t \to 1 / \mu$ hầu chắc chắn khi $\mu$ hữu hạn. Chứng minh ở đó cũng đúng cho $\mu = \infty$, với @prop:slaw-infinite-mean thay cho luật mạnh với kỳ vọng hữu hạn. Vậy
 $$ \frac{N_t}{t} \to \frac1\mu \quad \text{hầu chắc chắn, với mỗi } \mu \in (0, \infty] . $$ {#eq:renw-rate}
 @fig:renw-counting cho thấy năm quỹ đạo.
 
@@ -27,6 +30,9 @@ Tỉ số $N_t / t$ cho năm chiếc đèn mô phỏng với tuổi thọ gamma 
 
 ::: definition def:renw-function (Hàm đổi mới)
 **Hàm đổi mới** là $U(t) = \mathbb{E}[N_t]$ với $t \ge 0$.
+:::
+
+::: lean def:renw-function
 :::
 
 Thời điểm bắt đầu $0$ không được đếm. Những cuốn sách có đếm nó thì có hàm $1 + U$. Theo @eq:renw-inverse và công thức đuôi,
@@ -45,11 +51,14 @@ Vì $X > 0$ hầu chắc chắn nên $e^{-X} < 1$ hầu chắc chắn, và $q < 
 Với @eq:renw-window, đặt $M = N_s + 1$, sao cho $S_M$ là thời điểm đổi mới đầu tiên sau $s$. Nếu $S_M > s + h$ thì không có lần đổi mới nào trong $(s, s + h]$. Nếu $S_M \le s + h$ thì các lần đổi mới trong $(s, s + h]$ là chính $S_M$ và một số $S_{M + k}$ với $S_{M+k} - S_M \le h$. Với mỗi $m$, biến cố $\{M = m\}$ được quyết định bởi $X_1, \ldots, X_m$, nên khi biết $M = m$, các khoảng cách $X_{m+1}, X_{m+2}, \ldots$ lại độc lập cùng phân phối với phân phối của $X$. Vậy số trung bình các chỉ số $k \ge 1$ như thế là $U(h)$, và tổng cộng không vượt quá $1 + U(h)$.
 :::
 
+::: lean prop:renw-finite
+:::
+
 Theo @eq:renw-window, không có cửa sổ nào với độ dài cho trước có thể kỳ vọng quá nhiều lần đổi mới, dù nó nằm ở đâu. Mục 7.4 cần cận này.
 
 ## Đẳng thức Wald tại lần đổi mới kế tiếp
 
-Gọi $\mathcal{F}_n$ là $\sigma$-đại số của $X_1, \ldots, X_n$. Chứng minh trên đã dùng việc $N_t + 1$, chỉ số của lần đổi mới đầu tiên sau $t$, là một [[stopping-time|thời điểm dừng]], vì $\{N_t + 1 \le n\} = \{S_n > t\} \in \mathcal{F}_n$. Kỳ vọng $U(t) + 1$ của nó hữu hạn. Vậy khi $\mu < \infty$, đẳng thức Wald (P3, @thm:mart-wald) cho
+Gọi $\mathcal{F}_n$ là $\sigma$-đại số của $X_1, \ldots, X_n$. Chứng minh trên đã dùng việc $N_t + 1$, chỉ số của lần đổi mới đầu tiên sau $t$, là một [[stopping-time|thời điểm dừng]], vì $\{N_t + 1 \le n\} = \{S_n > t\} \in \mathcal{F}_n$. Kỳ vọng $U(t) + 1$ của nó hữu hạn. Vậy khi $\mu < \infty$, đẳng thức Wald (@thm:mart-wald) cho
 $$ \mathbb{E}[S_{N_t + 1}] = \mu \, (U(t) + 1) . $$ {#eq:renw-wald}
 
 Thời điểm $S_{N_t + 1}$ bằng $t$ cộng với thời gian chờ $R_t = S_{N_t + 1} - t$ đến lần đổi mới kế tiếp. Vậy @eq:renw-wald tương đương với

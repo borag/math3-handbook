@@ -1,7 +1,7 @@
 ---
 title: "Đa thức trong thực hành"
 source: content/D5-coding-theory/05-finite-fields-coding/06-ffc-polynomials.md
-source_hash: "a25e3d1b"
+source_hash: "03fb742d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,14 +16,17 @@ $$ r_{i-1} = Q_i r_i + r_{i+1} , \qquad s_{i+1} = s_{i-1} - Q_i s_i , \qquad t_{
 
 ::: algorithm alg:ffc-poly (Phép chia và thuật toán Euclid)
 1. chia $a$ cho $b \ne 0$: $r \leftarrow a$, $Q \leftarrow 0$
-2. | trong khi $r \ne 0$ và $\deg r \ge \deg b$: trừ đi bội $c x^e b$ khử số hạng cao nhất của $r$, và cộng $c x^e$ vào $Q$
+2. | trong khi $r \ne 0$ và $\deg r \ge \deg b$: trừ đi bội $c x^e b$ khử hạng tử cao nhất của $r$, và cộng $c x^e$ vào $Q$
 3. | trả về $Q$ và $r$
 4. Euclid: viết các hàng $(a, 1, 0)$ và $(b, 0, 1)$
 5. | trong khi hàng cuối $(r, s, t)$ có $r \ne 0$: chia $r$ của hàng trước nó cho $r$, và thêm vào cuối hàng trước nó trừ $Q$ lần hàng cuối
 6. | trả về các hàng
 :::
 
-::: proposition prop:ffc-euclid-degrees (Các bậc trong thuật toán Euclid)
+::: lean alg:ffc-poly
+:::
+
+::: proposition prop:ffc-euclid-degrees (Các bậc trong thuật toán Euclid) {lean="none: chứng minh cần một bất biến qua các bước của thuật toán Euclid mở rộng cho bậc của các hệ số nhân; Mathlib không có phát biểu này"}
 Cho $b \ne 0$. Khi đó $r_i = s_i a + t_i b$ với $0 \le i \le h + 1$. Nếu thêm $a \ne 0$ và $\deg a \ge \deg b$ thì
 $$ \deg t_i + \deg r_{i-1} = \deg a \qquad \text{với } 1 \le i \le h + 1 . $$
 :::
@@ -31,7 +34,7 @@ $$ \deg t_i + \deg r_{i-1} = \deg a \qquad \text{với } 1 \le i \le h + 1 . $$
 ::: proof
 Khẳng định thứ nhất đúng với $i = 0, 1$, và @eq:ffc-euclid chuyển nó từ $i - 1$ và $i$ sang $i + 1$.
 
-Với khẳng định thứ hai, trường hợp $i = 1$ là rõ ràng, vì $t_1 = 1$ và $r_0 = a$. So sánh các số hạng cao nhất trong phép chia cho $\deg Q_i = \deg r_{i-1} - \deg r_i$. Ta khẳng định rằng $\deg t_{i+1} = \deg t_i + \deg Q_i$ với $1 \le i \le h$. Với $i = 1$ điều này đúng, vì $t_2 = -Q_1$. Cho $i \ge 2$. Khi đó $\deg Q_i \ge 1$, và theo quy nạp $\deg t_{i-1} \le \deg t_i$. Vậy $Q_i t_i$ có bậc lớn hơn $t_{i-1}$, và nó quyết định bậc của $t_{i+1}$. Do đó $\deg t_{i+1} + \deg r_i = \deg t_i + \deg r_{i-1}$, và mọi tổng này đều bằng $\deg a$.
+Với khẳng định thứ hai, trường hợp $i = 1$ là rõ ràng, vì $t_1 = 1$ và $r_0 = a$. So sánh các hạng tử cao nhất trong phép chia cho $\deg Q_i = \deg r_{i-1} - \deg r_i$. Ta khẳng định rằng $\deg t_{i+1} = \deg t_i + \deg Q_i$ với $1 \le i \le h$. Với $i = 1$ điều này đúng, vì $t_2 = -Q_1$. Cho $i \ge 2$. Khi đó $\deg Q_i \ge 1$, và theo quy nạp $\deg t_{i-1} \le \deg t_i$. Vậy $Q_i t_i$ có bậc lớn hơn $t_{i-1}$, và nó quyết định bậc của $t_{i+1}$. Do đó $\deg t_{i+1} + \deg r_i = \deg t_i + \deg r_{i-1}$, và mọi tổng này đều bằng $\deg a$.
 :::
 
 Nếu $\deg b > \deg a$ với $a \ne 0$, bước đầu tiên chỉ đổi chỗ $a$ và $b$. Khi đó $t_2 = 0$, và đẳng thức sai với $i = 2$.
@@ -74,6 +77,9 @@ Một bộ giải mã tìm một đa thức mà các nghiệm của nó chỉ ra
 3. với $k = 0, \dots, q - 2$:
 4. | nếu $w_0 + w_1 + \dots + w_d = 0$: xuất nghiệm $g^k$
 5. | $w_i \leftarrow w_i g^i$ với $i = 1, \dots, d$
+:::
+
+::: lean alg:ffc-roots
 :::
 
 Đây là phép **tìm kiếm Chien**. Ở bước $k$ ta có $w_i = f_i g^{ik}$, nên tổng bằng $f(g^k)$. Mỗi phần tử tốn $d$ phép nhân và $d$ phép cộng, như với quy tắc Horner. Cái lợi nằm ở phần cứng, vì ô $i$ luôn nhân với cùng một hằng số $g^i$. Phép tìm kiếm không thử phần tử 0, và phần tử này là nghiệm đúng khi $f_0 = 0$.

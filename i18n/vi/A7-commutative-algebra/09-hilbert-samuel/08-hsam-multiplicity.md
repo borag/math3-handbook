@@ -1,7 +1,7 @@
 ---
 title: "Bội"
 source: content/A7-commutative-algebra/09-hilbert-samuel/08-hsam-multiplicity.md
-source_hash: "94e905f2"
+source_hash: "a410f342"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bậc của đa thức Hilbert-Samuel là số chiều. Hệ số cao nhất c�
 
 ::: definition def:hsam-multiplicity (Bội)
 Cho $(A, \mathfrak{m}, k)$ là một vành địa phương Noether có số chiều $d$, $\mathfrak{q}$ là một iđêan định nghĩa và $M$ là một $A$-môđun hữu hạn sinh. Bội $e(\mathfrak{q}, M)$ là $d!$ nhân với hệ số của $n^d$ trong $\chi_{\mathfrak{q}, M}(n)$. Số $e(A) = e(\mathfrak{m}, A)$ là **bội của vành địa phương** $A$.
+:::
+
+::: lean def:hsam-multiplicity
 :::
 
 Vậy $e(\mathfrak{q}, M) = \lim_{n \to \infty} d!\,\ell(M/\mathfrak{q}^nM)/n^d$, trong đó giới hạn tồn tại vì $d(M) \le d$ theo @cor:hsam-module-dimension. Nhân tử này dùng $d = \dim A$ chứ không dùng $d(M)$, và điều đó làm cho bội có tính cộng tính. Theo @cor:hsam-completion, $e(\hat{A}) = e(A)$.
@@ -28,6 +31,9 @@ Cho $A$, $\mathfrak{q}$, $M$ và $d$ như trong @def:hsam-multiplicity.
 3. Ở đây $\mathfrak{q}^nM \subseteq \mathfrak{q}'^nM$, nên $\ell(M/\mathfrak{q}^nM) \ge \ell(M/\mathfrak{q}'^nM)$. Chia cho $n^d$ và cho $n$ tăng.
 :::
 
+::: lean prop:hsam-multiplicity-rules
+:::
+
 Trong số chiều $0$, đa thức là hằng số $\ell(M)$, vì $\mathfrak{q}^n = 0$ với $n$ đủ lớn. Vậy $e(A) = \ell(A)$ với một vành địa phương Artin. Đây là trường hợp mà A6 đã gặp trong chương về độ dài. Vành địa phương của $k[x]/(f)$ tại một nghiệm $\alpha$ của $f$ là $k[x]/((x - \alpha)^m)$, với $m$ là bội của nghiệm này, và độ dài của nó là $m$.
 
 ## Siêu mặt và đường cong phẳng
@@ -40,6 +46,9 @@ Cho $R = k[x_1, \dots, x_r]_{(x_1, \dots, x_r)}$ với $r \ge 1$, và cho $f \in
 Theo @prop:hsam-hypersurface-lengths, đa thức của $R$ là $\binom{n + r - 1}{r}$, với hạng tử cao nhất $n^r/r!$. Vì $\dim R = r$, ta được $e(R) = 1$. Theo quy tắc Pascal, dùng $s$ lần, đa thức của $A$ là
 $$ \binom{n + r - 1}{r} - \binom{n - s + r - 1}{r} = \sum_{j = 1}^{s} \binom{n - j + r - 1}{r - 1} . $$
 Mỗi hạng tử trong $s$ hạng tử này có hạng tử cao nhất $n^{r - 1}/(r - 1)!$. Vậy $\dim A = d(A) = r - 1$, và $e(A) = s$.
+:::
+
+::: lean prop:hsam-plane-curve
 :::
 
 Vậy một đường cong phẳng $f = 0$ có bội $1$ tại gốc tọa độ đúng khi $f$ có một hạng tử tuyến tính khác không, tức là khi gốc tọa độ là một điểm trơn. Đường cong nút $y^2 = x^2 + x^3$ và đường cong lùi $y^2 = x^3$ có bội $2$, và đỉnh của mặt nón $xz = y^2$ cũng vậy. Con số này không phân biệt được một điểm nút với một điểm lùi. Nón tiếp xúc của chúng thì phân biệt được.
@@ -60,7 +69,7 @@ Một đường thẳng $y = ax$ đi qua điểm nút của $y^2 = x^2 + x^3$. N
 $$ \ell(A/u^nA) = n\,\ell(A/(u)) , \qquad e((u), A) = \ell(A/(u)) \ge e(A) . $$ {#eq:hsam-one-parameter}
 Trên đường cong nút, tham số $x$ cho $2 = e(A)$, còn tiếp tuyến $y - x$ cho $3$.
 
-*Điều mà bội bỏ sót.* Vành địa phương của $k[x, y]/(x^2, xy)$ tại gốc tọa độ có các tầng $1, 2, 1, 1, \dots$, nên $\ell(A/\mathfrak{m}^n) = n + 1$ với $n \ge 2$. Số chiều của nó là $1$ và $e(A) = 1$, dù vành này không phải là một miền nguyên. Phần tử thừa ra $x$ chỉ làm thay đổi hạng tử hằng.
+*Điều mà bội bỏ sót.* Vành địa phương của $k[x, y]/(x^2, xy)$ tại gốc tọa độ có các tầng $1, 2, 1, 1, \dots$, nên $\ell(A/\mathfrak{m}^n) = n + 1$ với $n \ge 2$. Số chiều của nó là $1$ và $e(A) = 1$, dù vành này không phải là một miền nguyên. Phần tử thừa ra $x$ chỉ làm thay đổi hạng tử tự do.
 
 *Một mặt phẳng và một đường thẳng.* Cho $A$ là vành địa phương của $k[x, y, z]/(xy, xz)$ tại gốc tọa độ, một mặt phẳng và một đường thẳng gặp nhau tại một điểm. Các đơn thức bậc $n \ge 1$ nằm ngoài $(xy, xz)$ là $x^n$ và $n + 1$ đơn thức theo $y, z$. Theo @lem:hsam-vertex, các tầng là $1, 3, 4, 5, \dots$, và $\ell(A/\mathfrak{m}^n) = \binom{n + 1}{2} + n - 1$ với $n \ge 1$. Số chiều là $2$ và $e(A) = 1$. Đường thẳng chỉ làm thay đổi các hạng tử bậc thấp hơn.
 

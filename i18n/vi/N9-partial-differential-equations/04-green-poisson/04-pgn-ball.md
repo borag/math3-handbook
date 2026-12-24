@@ -1,7 +1,7 @@
 ---
 title: "Hình cầu"
 source: content/N9-partial-differential-equations/04-green-poisson/04-pgn-ball.md
-source_hash: "7d80312b"
+source_hash: "5251eb7a"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ vì $\lambda |y - \tilde x| = |y - x|$ và $\lambda^2 \tilde x = x$. Tử số b
 $$ K(x, y) = \frac{r^2 - |x|^2}{n\omega_n r \, |x - y|^n} , \qquad |x| < r , \ |y| = r . $$ {#eq:pgn-kernel}
 :::
 
+::: lean def:pgn-poisson-ball
+:::
+
 Với $n = 2$ và $r = 1$, nhân này bằng $\frac{1}{2\pi} \, \frac{1 - |x|^2}{|x - y|^2}$, tức là [[poisson-kernel|nhân Poisson]] của hình tròn. Với $x = 0$, nhân bằng $\frac{1}{n\omega_n r^{n-1}}$, và khi đó tích phân là trung bình trên mặt cầu. Khi $x$ tiến gần mặt cầu, nhân dồn khối lượng của nó về gần điểm $\frac{r}{|x|} x$ (@fig:pgn-kernel).
 
 ::: figure fig:pgn-kernel {fig=n9-pgn-kernel width=0.8}
@@ -45,7 +48,7 @@ Nhân Poisson của hình cầu đơn vị trong $\mathbb{R}^3$, nhân với di�
 
 ## Sự tồn tại với dữ kiện liên tục
 
-::: theorem thm:pgn-poisson-ball (Công thức Poisson cho hình cầu)
+::: theorem thm:pgn-poisson-ball (Công thức Poisson cho hình cầu) {lean="none: Mathlib has no Poisson formula for a ball in R^n and no surface integrals on a sphere with the normal derivative"}
 Cho $g$ liên tục trên mặt cầu $\partial B(0, r)$ trong $\mathbb{R}^n$, $n \ge 2$. Đặt
 $$ u(x) = \int_{\partial B(0, r)} K(x, y) \, g(y) \, dS(y) \ \ (|x| < r) , \qquad u(x) = g(x) \ \ (|x| = r) . $$ {#eq:pgn-poisson-ball}
 Khi đó $u$ điều hòa trên $B(0, r)$ và liên tục trên $\bar B(0, r)$.
@@ -58,7 +61,7 @@ Hàm $|z|^{2-n}$ điều hòa khi $z \ne 0$, và nó là hằng nếu $n = 2$. T
 
 *Bước 2: khối lượng bằng $1$.* Đặt $m(x) = \int_{\partial B(0, r)} K(x, y) \, dS(y)$. Với $|x| \le \rho < r$ và $|y| = r$ ta có $|x - y| \ge r - \rho$. Vậy ở đó $K$ và mọi đạo hàm của nó theo $x$ đều bị chặn, và độ đo $dS$ hữu hạn. Theo @thm:mct-parameter-derivative, ta có thể lấy đạo hàm hai lần dưới dấu tích phân, và các đạo hàm thu được liên tục. Theo bước 1, $m$ điều hòa. Nếu $R$ là một ma trận trực giao thì $K(Rx, Ry) = K(x, y)$, và $dS$ bất biến qua $R$ (@thm:cvar-polar). Vậy $m(Rx) = m(x)$, và $m$ là hằng trên mỗi mặt cầu tâm $0$. Theo tính chất giá trị trung bình, hằng số này bằng $m(0)$. Vì $K(0, y) = \frac{1}{n\omega_n r^{n-1}}$, ta có $m(0) = 1$.
 
-*Bước 3: $u$ điều hòa.* Đặt $M = \max |g|$. Các đạo hàm của $K(x, y) g(y)$ theo $x$ bị chặn bởi các chặn ở bước 2 nhân với $M$. Vậy ta lại có thể lấy đạo hàm dưới dấu tích phân, và $\Delta u(x) = \int \Delta_x K(x, y) g(y) \, dS(y) = 0$.
+*Bước 3: $u$ điều hòa.* Đặt $M = \max |g|$. Các đạo hàm của $K(x, y) g(y)$ theo $x$ bị chặn bởi các cận ở bước 2 nhân với $M$. Vậy ta lại có thể lấy đạo hàm dưới dấu tích phân, và $\Delta u(x) = \int \Delta_x K(x, y) g(y) \, dS(y) = 0$.
 
 *Bước 4: các giá trị biên.* Cho $|x_0| = r$ và $\varepsilon > 0$. Chọn $\delta > 0$ sao cho $|g(y) - g(x_0)| \le \varepsilon$ khi $|y| = r$, $|y - x_0| < \delta$. Cho $|x| < r$ và $|x - x_0| < \frac{\delta}{2}$. Theo bước 2,
 $$ |u(x) - g(x_0)| = \Big| \int K(x, y) \big( g(y) - g(x_0) \big) \, dS(y) \Big| \le \varepsilon + 2M \int_{|y - x_0| \ge \delta} K(x, y) \, dS(y) . $$ {#eq:pgn-near-boundary}
@@ -67,7 +70,7 @@ Trong tích phân cuối, $|x - y| \ge \frac{\delta}{2}$. Vậy tích phân này
 
 Chứng minh không dùng hàm điều hòa dưới nào. Điều này quan trọng, vì nâng điều hòa của @prop:plp-lift cần một nghiệm của bài toán Dirichlet trong một hình cầu. Vậy phép nâng tồn tại với mỗi hình cầu $\bar B \subset U$.
 
-::: theorem thm:pgn-dirichlet-ball (Bài toán Dirichlet trong một hình cầu)
+::: theorem thm:pgn-dirichlet-ball (Bài toán Dirichlet trong một hình cầu) {lean="none: Mathlib has no Poisson integral for a ball in R^n and no boundary limits of it"}
 Cho $B = B(a, r)$ là một hình cầu trong $\mathbb{R}^n$, $n \ge 2$, và cho $g$ liên tục trên $\partial B$.
 
 1. Có đúng một hàm $u$ liên tục trên $\bar B$, điều hòa trên $B$, và bằng $g$ trên $\partial B$. Hàm đó là

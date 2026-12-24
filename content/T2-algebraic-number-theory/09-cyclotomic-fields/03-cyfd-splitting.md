@@ -16,6 +16,9 @@ and all $\mathfrak{P}_i$ are different with residue degree $f$.
 The field $L = \mathbb{Q}(\zeta_n)$ is Galois over $\mathbb{Q}$, so all primes over $p$ have the same $e$ and the same $f$. We call them $e_L$ and $f_L$, and $g_L$ is their number, so $e_L f_L g_L = \varphi(n) = \varphi(p^a)\varphi(m)$. The field contains $\mathbb{Q}(\zeta_{p^a})$, where $p$ has the ramification index $\varphi(p^a)$ by @lem:cyfd-lambda (for $p^a \leq 2$ this index is $1$). It also contains $\mathbb{Q}(\zeta_m)$, where $p$ has the residue degree $f$ and $g$ primes by @thm:ramk-cyclotomic. The numbers $e$ and $f$ are multiplicative in towers (@eq:ramk-tower-ef), and over each prime of the smaller field there is a prime of the larger field. Hence $e_L \geq \varphi(p^a)$, $f_L \geq f$ and $g_L \geq g$. The product of the three lower bounds is $\varphi(p^a)fg = \varphi(n)$. So all three are equalities.
 :::
 
+::: lean prop:cyfd-splitting
+:::
+
 ::: example ex:cyfd-splitting (Primes that divide $n$)
 - In $\mathbb{Q}(\zeta_{12})$ the prime $2$ has $n = 2^2 \cdot 3$. So $e = \varphi(4) = 2$, and $f = 2$ is the order of $2$ modulo $3$, and $g = 1$. The prime $3$ has $e = \varphi(3) = 2$, $f = 2$ and $g = 1$. The prime $5$ is unramified with $f = 2$ and $g = 2$, because $5^2 = 25 \equiv 1 \pmod{12}$.
 - In $\mathbb{Q}(\zeta_{15})$ we have for $p = 3$ the values $e = 2$, $f = 4$, $g = 1$, and for $p = 5$ the values $e = 4$, $f = 2$, $g = 1$.
@@ -36,13 +39,16 @@ Let $\mathfrak{P}$ be a prime of $\mathbb{Q}(\zeta_n)$ that does not contain $n$
 The norm is $p^f$, where $f$ is the order of $p$ modulo $n$.
 :::
 
+::: lean cor:cyfd-norms
+:::
+
 So the prime factors of a norm from $\mathbb{Z}[\zeta_5]$ are $5$, primes $p \equiv 1 \pmod 5$, and other primes with exponent at least $2$. For example the norm of $3 + \zeta_5$ is $\frac{3^5 + 1}{4} = 61$, the norm of $4 + \zeta_5$ is $\frac{4^5 + 1}{5} = 205 = 5 \cdot 41$, and $61$ and $41$ are $1$ modulo $5$.
 
 ## Subfields
 
 Let $G = (\mathbb{Z}/n\mathbb{Z})^\times$. By the Galois correspondence each subfield $E$ of $\mathbb{Q}(\zeta_n)$ belongs to a subgroup $H$ of $G$, and $\operatorname{Gal}(E/\mathbb{Q}) = G/H$. The splitting of $p \nmid n$ in $E$ is a computation in this quotient.
 
-::: proposition prop:cyfd-subfield (Splitting in a subfield)
+::: proposition prop:cyfd-subfield (Splitting in a subfield) {lean="none: the residue degrees in the subfield fixed by a subgroup need the decomposition group in the cyclotomic field, which Mathlib does not have"}
 Let $E$ be the subfield of $\mathbb{Q}(\zeta_n)$ that is fixed by $H$, and let $p \nmid n$. Then the residue degree of $p$ in $E$ is the smallest $j \geq 1$ with $p^j \in H$, where $p$ stands for its class modulo $n$.
 :::
 
@@ -66,7 +72,7 @@ Let $p$ be odd. The group $(\mathbb{Z}/p\mathbb{Z})^\times$ is cyclic, so $\math
 
 For $d \mid p - 1$ let $H$ be the subgroup of order $f = (p-1)/d$. The Gauss period $\eta = \sum_{h \in H}\zeta_p^h$ generates the subfield of degree $d$, and its conjugates are the sums over the cosets of $H$ (A5, @prop:cycl-periods-fixed). Kummer used them to define his ideal prime factors, for the following reason.
 
-::: proposition prop:cyfd-periods (Periods modulo a prime)
+::: proposition prop:cyfd-periods (Periods modulo a prime) {lean="none: Mathlib does not have the congruence of Kummer for Gauss periods, and the proof is a long computation"}
 Let $\ell \neq p$ be a prime number, let $f$ be its order modulo $p$, and let $\eta$ be a Gauss period of $f$ terms. For each prime $\mathfrak{P}$ of $\mathbb{Q}(\zeta_p)$ over $\ell$ there is an integer $u$ with $\eta \equiv u \pmod{\mathfrak{P}}$.
 :::
 

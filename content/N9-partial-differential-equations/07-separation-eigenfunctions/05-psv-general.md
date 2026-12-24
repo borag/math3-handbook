@@ -10,13 +10,16 @@ For an L-shaped plate, or for a plate with a rough rim, no formula gives the eig
 The **energy space** $V(U)$ is the set of all $u \in L^2(U)$ for which there are functions $v_j \in C_c^\infty(U)$ such that $v_j \to u$ in $L^2(U)$ and each sequence $\partial_i v_j$, $1 \le i \le n$, converges in $L^2(U)$. The limits form the vector $\nabla u$. For $u, v \in V(U)$ let $D(u, v) = \int_U \nabla u \cdot \nabla v \, dx$.
 :::
 
+::: lean def:psv-energy
+:::
+
 The vector $\nabla u$ does not depend on the sequence. Let $F_i$ be the limit of $\partial_i v_j$, and let $\psi \in C_c^\infty(U)$. Integration by parts for $v_j$ and the limit $j \to \infty$, which is allowed by the Cauchy-Schwarz inequality, give
 $$ \int_U F_i \, \psi \, dx = -\int_U u \, \partial_i \psi \, dx . $$ {#eq:psv-gradient}
 The right side contains only $u$, and the test functions are dense in $L^2(U)$ (@thm:lcvx-mollifier-density). So $u$ determines $F_i$.
 
 The functions of $V(U)$ are limits of functions that vanish near $\partial U$. This is our meaning of the value $0$ on the boundary. It needs no value at any single boundary point. N11 studies this space under the name $H_0^1(U)$.
 
-::: proposition prop:psv-poincare (Poincaré's inequality for zero boundary values)
+::: proposition prop:psv-poincare (Poincaré's inequality for zero boundary values) {lean="none: Mathlib has no Poincare inequality for functions with zero boundary values"}
 Let $U$ lie between two parallel planes at the distance $d$. Then
 $$ \int_U u^2 \, dx \le \Big( \frac d\pi \Big)^2 D(u, u) \qquad \text{for all } u \in V(U) , $$ {#eq:psv-poincare}
 and $V(U)$ with the inner product $D$ is a Hilbert space.
@@ -30,9 +33,12 @@ $$ D(u, v) = \lambda \int_U u v \, dx \qquad \text{for all } v \in V(U) . $$ {#e
 Such a $u$ is an eigenfunction for $\lambda$.
 :::
 
+::: lean def:psv-eigenvalue
+:::
+
 The choice $v = u$ gives $\lambda > 0$. If $u$ and $v$ are eigenfunctions for $\lambda \ne \mu$, then $\lambda \langle u, v \rangle = D(u, v) = \mu \langle u, v \rangle$, so they are orthogonal in $L^2(U)$.
 
-::: proposition prop:psv-classical (Classical eigenfunctions)
+::: proposition prop:psv-classical (Classical eigenfunctions) {lean="none: needs the Green identity on a bounded domain and elliptic regularity, which Mathlib does not have"}
 Let $u$ be continuous on $\overline U$ and of class $C^2$ in $U$, with $u = 0$ on $\partial U$ and $\int_U |\nabla u|^2 \, dx < \infty$. Then $u \in V(U)$, with the usual gradient. If also $-\Delta u = \lambda u$ in $U$ and $u \ne 0$, then $u$ is an eigenfunction for the Dirichlet eigenvalue $\lambda$.
 :::
 
@@ -46,7 +52,7 @@ So the products of @prop:psv-rectangle with sines and those of @thm:psv-disc are
 
 ## Existence
 
-::: theorem thm:psv-eigenfunctions (Eigenfunctions of a bounded open set)
+::: theorem thm:psv-eigenfunctions (Eigenfunctions of a bounded open set) {lean="none: Mathlib has no Sobolev space H^1_0 of a bounded open set and no Rellich compactness theorem"}
 Let $U \subset \mathbb{R}^n$ be bounded, open and not empty.
 
 1. The Dirichlet eigenvalues form a sequence $0 < \lambda_1 \le \lambda_2 \le \cdots$ with $\lambda_k \to \infty$, in which each one stands as many times as the finite dimension of its eigenspace. There are eigenfunctions $\varphi_k$ for $\lambda_k$ that form a complete orthonormal system of $L^2(U)$.
@@ -89,7 +95,7 @@ From now on $\varphi_k$ is the smooth function of part 2. We do not claim that $
 
 By part 3, $D(u, u) = \sum \lambda_k c_k^2 \ge \lambda_1 \sum c_k^2 = \lambda_1 \lVert u \rVert^2$ for $u \in V(U)$. Equality holds only for the eigenfunctions of $\lambda_1$ and for $u = 0$. So $\frac{1}{\lambda_1}$ is the best constant in Poincaré's inequality.
 
-::: proposition prop:psv-first (The first eigenfunction)
+::: proposition prop:psv-first (The first eigenfunction) {lean="none: needs the Dirichlet eigenfunctions and the Harnack inequality, which Mathlib does not have"}
 Let $U$ also be connected. Then the eigenvalue $\lambda_1$ is simple, that is, $\lambda_1 < \lambda_2$, and $\varphi_1$ has no zero in $U$. Each eigenfunction for another eigenvalue takes both signs.
 :::
 

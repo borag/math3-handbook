@@ -12,6 +12,9 @@ $$ A \lVert f \rVert^2 \le \sum_{n \in I} |\langle \varphi_n, f \rangle|^2 \le B
 The numbers $A$ and $B$ are frame bounds. If $A = B$ is possible, the frame is a **tight frame**.
 :::
 
+::: lean def:tfrq-frame
+:::
+
 An orthonormal basis is a tight frame with $A = 1$. The three vectors above are a tight frame with $A = \frac32$. The table of @def:tfrq-discrete-stft, for a record of period $L$, holds the inner products $\langle \varphi_{m, k}, x \rangle$ with $\varphi_{m, k}[n] = \overline{w[n - mH]} \, e^{2\pi i k (n - mH)/N}$. With the numbers $c[n]$ of @sec:tfrq-discrete these vectors have the bounds $N \min c$ and $N \max c$. The family $e_1, \frac12 e_2, \frac13 e_3, \dots$ in $\ell^2$ is not a frame, although only $0$ is orthogonal to all of it: the coefficient of $e_n$ has the square $\frac{1}{n^2}$, so no $A > 0$ works.
 
 ## The frame operator
@@ -22,7 +25,7 @@ Since $\Phi^*$ is bounded, the first sum converges for all $c \in \ell^2(I)$, in
 
 The frame operator is invertible. By the Cauchy-Schwarz inequality $\lVert \Phi^* \Phi f \rVert \ge A \lVert f \rVert$, so it is injective and its image is closed (@thm:bop-closed-range). A vector orthogonal to the image is in the kernel of $(\Phi^* \Phi)^* = \Phi^* \Phi$, so it is $0$. Hence the image is $\mathcal{H}$, and the inverse has a norm of at most $\frac1A$.
 
-::: theorem thm:tfrq-dual-frame (The dual frame)
+::: theorem thm:tfrq-dual-frame (The dual frame) {lean="none: Mathlib has no frame operator with its inverse and the dual frame in a Hilbert space"}
 Let $(\varphi_n)$ be a frame with the bounds $A$, $B$, and let $\tilde\varphi_n = (\Phi^* \Phi)^{-1} \varphi_n$.
 
 1. $(\tilde\varphi_n)$ is a frame with the bounds $\frac1B$, $\frac1A$, and for all $f \in \mathcal{H}$
@@ -86,7 +89,7 @@ for n, p := range phi {
 return u, c
 ```
 
-::: proposition prop:tfrq-frame-algorithm (The rate)
+::: proposition prop:tfrq-frame-algorithm (The rate) {lean="none: the rate of the frame algorithm needs the frame operator and the spectral bound of a self-adjoint operator between A and B, which Mathlib does not combine in this form"}
 Let $u_K$ be the result of @alg:tfrq-frame, and let $u$ be the solution of $\Phi^* \Phi u = h$. Then
 $$ \lVert u - u_K \rVert \le \Big( \frac{B - A}{B + A} \Big)^K \lVert u \rVert . $$ {#eq:tfrq-frame-rate}
 :::

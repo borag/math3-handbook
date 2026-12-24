@@ -1,7 +1,7 @@
 ---
 title: "Các trường ảo có phép chia"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/03-qfld-norm-euclidean.md
-source_hash: "439f1a3e"
+source_hash: "dd028431"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Với $d < 0$ có ít phần tử khả nghịch. Một phần tử khả nghị
 Một trường bậc hai $K$ là một **trường Euclid theo chuẩn** nếu với mọi $\alpha, \beta \in \mathcal{O}_K$ mà $\beta \neq 0$ thì có $\kappa, \rho \in \mathcal{O}_K$ với $\alpha = \kappa\beta + \rho$ và $\lvert \operatorname{N}(\rho) \rvert < \lvert \operatorname{N}(\beta) \rvert$.
 :::
 
+::: lean def:qfld-norm-euclidean
+:::
+
 Ta chia cho $\beta$. Điều kiện nói rằng mọi $\xi \in K$ có một số nguyên $\kappa$ của trường với $\lvert \operatorname{N}(\xi - \kappa) \rvert < 1$. Trong một trường Euclid theo chuẩn, mọi iđêan đều là iđêan chính, vì một phần tử khác không có $\lvert \operatorname{N} \rvert$ nhỏ nhất trong iđêan chia hết các phần tử còn lại.
 
 Cho $d < 0$. Khi đó $\operatorname{N}(\xi - \kappa) = \lvert \xi - \kappa \rvert^2$ là bình phương của một khoảng cách trong mặt phẳng. Vậy $K$ là Euclid theo chuẩn khi và chỉ khi các đĩa đơn vị mở quanh các số nguyên của trường phủ mọi điểm của $K$. @fig:qfld-euclidean cho thấy một trường mà chúng phủ được và một trường mà chúng không phủ được.
@@ -26,7 +29,7 @@ Cho $d < 0$. Khi đó $\operatorname{N}(\xi - \kappa) = \lvert \xi - \kappa \rve
 Các số nguyên của $\mathbb{Q}(\sqrt{-11})$ ở bên trái và của $\mathbb{Q}(\sqrt{-15})$ ở bên phải, với các đĩa đơn vị quanh chúng. Ở bên trái các đĩa phủ mặt phẳng. Ở bên phải còn lại những khe nhỏ, và điểm được đánh dấu của trường nằm trong một khe như vậy.
 :::
 
-::: theorem thm:qfld-norm-euclidean (Các trường ảo Euclid theo chuẩn)
+::: theorem thm:qfld-norm-euclidean (Các trường ảo Euclid theo chuẩn) {lean="none: năm trường bậc hai ảo Euclid theo chuẩn cần một lập luận phủ cho mỗi trường và một phản ví dụ cho mọi trường khác, mà Mathlib không có"}
 Một trường bậc hai ảo là Euclid theo chuẩn khi và chỉ khi biệt thức của nó là $-3$, $-4$, $-7$, $-8$ hoặc $-11$.
 :::
 

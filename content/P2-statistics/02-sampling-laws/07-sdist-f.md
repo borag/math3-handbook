@@ -17,7 +17,7 @@ is the **F distribution** with $m$ and $n$ degrees of freedom. We write $F \sim 
 
 The order of $m$ and $n$ matters: $m$ belongs to the numerator and $n$ to the denominator. Each of $\frac Um$ and $\frac Vn$ has the mean 1, so $F$ is near 1 when $m$ and $n$ are large.
 
-::: proposition prop:sdist-f-density (The density of the $F$ law and its link with the beta law)
+::: proposition prop:sdist-f-density (The density of the $F$ law and its link with the beta law) {lean="none: Mathlib has no F law and no density of a quotient of independent variables; the proof is long"}
 Let $F \sim F(m, n)$. Then $F$ has the density
 $$ f_{m,n}(x) = \frac{(m/n)^{m/2}}{\mathrm{B}(\frac m2, \frac n2)} \, x^{m/2 - 1} \Big(1 + \frac{m}{n}x\Big)^{-(m+n)/2} , \qquad x > 0 , $$ {#eq:sdist-f-density}
 and the variable $Y = \frac{mF}{mF + n}$ has the law $\operatorname{Beta}(\frac m2, \frac n2)$.
@@ -29,7 +29,7 @@ $$ f_{m,n}(x) = \frac{(m/n)^{m/2} x^{m/2 - 1}}{2^{(m+n)/2} \Gamma(\frac m2)\Gamm
 The gamma integral gives $\Gamma(\frac{m+n}{2}) \, 2^{(m+n)/2} (1 + \frac mn x)^{-(m+n)/2}$, and $\mathrm{B}(a, b) = \frac{\Gamma(a)\Gamma(b)}{\Gamma(a + b)}$ (@eq:cl-beta-gamma) gives @eq:sdist-f-density.
 
 For the beta law, note that $Y = \frac{mF}{mF + n} = \frac{U}{U + V}$. The map $x \mapsto y = \frac{mx}{mx + n}$ is increasing from $(0, \infty)$ onto $(0, 1)$, with the inverse $x = \frac nm \frac{y}{1 - y}$ and $\frac{dx}{dy} = \frac nm \frac{1}{(1 - y)^2}$. Also $1 + \frac mn x = \frac{1}{1 - y}$. So $Y$ has the density
-$$ f_{m,n}\Big(\frac nm \frac{y}{1 - y}\Big) \frac nm \frac{1}{(1 - y)^2} = \frac{1}{\mathrm{B}(\frac m2, \frac n2)} \Big(\frac{y}{1 - y}\Big)^{m/2 - 1} (1 - y)^{(m+n)/2} \frac{1}{(1 - y)^2} = \frac{y^{m/2 - 1}(1 - y)^{n/2 - 1}}{\mathrm{B}(\frac m2, \frac n2)} , $$
+$$ \begin{aligned} f_{m,n}\Big(\frac nm \frac{y}{1 - y}\Big) \frac nm \frac{1}{(1 - y)^2} &= \frac{1}{\mathrm{B}(\frac m2, \frac n2)} \Big(\frac{y}{1 - y}\Big)^{m/2 - 1} (1 - y)^{(m+n)/2} \frac{1}{(1 - y)^2} \\ &= \frac{y^{m/2 - 1}(1 - y)^{n/2 - 1}}{\mathrm{B}(\frac m2, \frac n2)} , \end{aligned} $$
 which is the density of $\operatorname{Beta}(\frac m2, \frac n2)$ (@def:beta-law).
 :::
 

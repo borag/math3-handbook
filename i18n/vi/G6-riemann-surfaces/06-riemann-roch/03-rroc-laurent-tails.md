@@ -1,7 +1,7 @@
 ---
 title: "Đuôi Laurent và dạng thứ nhất"
 source: content/G6-riemann-surfaces/06-riemann-roch/03-rroc-laurent-tails.md
-source_hash: "6486b622"
+source_hash: "6f346cd6"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Khi đó $\mathcal{R}(D) \cap \mathcal{M}(X) = L(D)$. Không gian lớn hơn $\m
 
 ::: definition def:rroc-laurent-tail (Ước đuôi Laurent)
 Cho $D$ là một ước trên $X$. Một **ước đuôi Laurent** cho $D$ là một phần tử của không gian thương $\mathcal{T}(D) = \mathcal{R}/\mathcal{R}(D)$.
+:::
+
+::: lean def:rroc-laurent-tail
 :::
 
 Chọn một bản đồ $z_p$ có tâm tại mỗi $p$. Bỏ đi các số hạng cấp ít nhất $-D(p)$ khỏi mầm $r_p$ không làm thay đổi lớp của $r$. Vậy mỗi phần tử của $\mathcal{T}(D)$ được cho bởi đúng một họ các tổng hữu hạn
@@ -38,6 +41,9 @@ $$ H^1(D) = \mathcal{R}/(\mathcal{R}(D) + \mathcal{M}(X)) , $$ {#eq:rroc-h1}
 tức là $\mathcal{T}(D)$ modulo các đuôi của các hàm phân hình. Số chiều của nó, mà thoạt đầu có thể vô hạn, được ký hiệu là $h^1(D)$.
 :::
 
+::: lean def:rroc-h1
+:::
+
 Lớp của $r$ trong $H^1(D)$ bằng $0$ khi và chỉ khi có $f \in \mathcal{M}(X)$ với $\operatorname{ord}_p(r_p - f) \geq - D(p)$ với mỗi $p$.
 
 ::: example ex:rroc-h1-sphere (Mặt cầu)
@@ -46,7 +52,7 @@ Cho $X = \mathbb{P}^1$. Cho $r \in \mathcal{R}$. Cộng các phần chính của
 
 ## Hai ước
 
-::: lemma lem:rroc-add-point (So sánh hai ước)
+::: lemma lem:rroc-add-point (So sánh hai ước) {lean="none: chứng minh cần l(D) hữu hạn, điều này dựa trên bậc của một ánh xạ chỉnh hình mà Mathlib không có"}
 Cho $D \leq E$ là các ước trên $X$. Ánh xạ tự nhiên $H^1(D) \to H^1(E)$ là toàn ánh, và hạt nhân của nó có số chiều
 $$ (\deg E - \deg D) - (l(E) - l(D)) . $$ {#eq:rroc-kernel}
 Vậy $h^1(D)$ hữu hạn khi và chỉ khi $h^1(E)$ hữu hạn, và khi đó
@@ -73,7 +79,7 @@ Bổ đề không nói rằng có một $h^1(D)$ nào đó hữu hạn. Để c�
 
 Với $r \in \mathcal{R}$ và $\omega \in \Omega(X)$, thặng dư $\operatorname{Res}_p(r_p \omega)$ bằng $0$ tại mỗi $p$ mà ở đó $r_p$ chỉnh hình. Vậy tổng của các thặng dư này trên $X$ là một tổng hữu hạn.
 
-::: proposition prop:rroc-h1-zero (Đối đồng điều thứ nhất của 0)
+::: proposition prop:rroc-h1-zero (Đối đồng điều thứ nhất của 0) {lean="none: chứng minh cần định lý thặng dư trên một mặt compact và các vi phân có kỳ dị cho trước, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact giống $g$, và cho $r \in \mathcal{R}$. Lớp của $r$ trong $H^1(0)$ bằng $0$ khi và chỉ khi
 $$ \sum_{p \in X} \operatorname{Res}_p(r_p \, \omega) = 0 \qquad \text{với mỗi } \omega \in \Omega(X) . $$ {#eq:rroc-mittag-leffler}
 Không gian $H^1(0)$ đối ngẫu với $\Omega(X)$ qua phép ghép cặp này, và $h^1(0) = g$.
@@ -97,7 +103,7 @@ trong đó các đường tròn trong số hạng thứ ba có chiều ngược 
 
 Điều này giải quyết bài toán Mittag-Leffler cho các phần chính, và thực hiện một lời hứa của Mục 3.6.
 
-::: corollary cor:rroc-mittag-leffler (Các phần chính trên một mặt compact)
+::: corollary cor:rroc-mittag-leffler (Các phần chính trên một mặt compact) {lean="none: chứng minh dùng sự kiện đối đồng điều thứ nhất của ước 0 bằng không, điều này cần định lý thặng dư trên một mặt compact mà Mathlib không có"}
 Cho các phần chính tại hữu hạn điểm $p_1, \dots, p_k$ của $X$, bởi các mầm $r_1, \dots, r_k$. Có một hàm phân hình trên $X$ với các phần chính này và không có cực điểm nào khác khi và chỉ khi $\sum_i \operatorname{Res}_{p_i}(r_i \, \omega) = 0$ với mỗi $\omega \in \Omega(X)$. Hàm đó duy nhất sai khác một hằng số cộng.
 :::
 
@@ -109,7 +115,7 @@ Vậy $g$ điều kiện tuyến tính trên các phần chính là cần và đ
 
 ## Dạng thứ nhất
 
-::: theorem thm:rroc-first-form (Riemann-Roch, dạng thứ nhất)
+::: theorem thm:rroc-first-form (Riemann-Roch, dạng thứ nhất) {lean="none: chứng minh dùng sự kiện đối đồng điều thứ nhất của ước 0 bằng không, điều này cần định lý thặng dư trên một mặt compact mà Mathlib không có"}
 Cho $D$ là một ước trên một mặt Riemann compact $X$ giống $g$. Khi đó $h^1(D)$ hữu hạn, và
 $$ l(D) - h^1(D) = \deg D + 1 - g . $$ {#eq:rroc-first-form}
 :::

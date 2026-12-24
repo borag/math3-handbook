@@ -1,7 +1,7 @@
 ---
 title: "Các đa tạp xạ ảnh"
 source: content/G7-algebraic-varieties/02-projective-varieties/03-pvar-varieties.md
-source_hash: "539ff07f"
+source_hash: "aab06d06"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Nếu $J$ là một iđêan thuần nhất của $S$ thì $\operatorname{rad}(J)
 Cho $f \in \operatorname{rad}(J)$ khác không, với $f^m \in J$, và cho $f_d$ là phần thuần nhất có bậc cao nhất của nó. Phần bậc $dm$ của $f^m$ là $f_d^m$, nên $f_d^m \in J$ và $f_d \in \operatorname{rad}(J)$. Khi đó $f - f_d$ nằm trong $\operatorname{rad}(J)$ và có ít phần khác không hơn. Lặp lại cho đến khi không còn gì.
 :::
 
+::: lean lem:pvar-radical
+:::
+
 ## Các tập không điểm
 
 ::: definition def:pvar-variety (Đa tạp xạ ảnh)
@@ -31,6 +34,9 @@ Với một tập $T$ các dạng trong $S$, cho
 $$ V(T) = \{ p \in \mathbb{P}^n : F(p) = 0 \text{ với mọi } F \in T \} . $$
 Với một iđêan thuần nhất $J$, cho $V(J)$ là tập không điểm của mọi dạng trong $J$. Một **đa tạp xạ ảnh** trong $\mathbb{P}^n$ là một tập có dạng $V(T)$. Một **siêu mặt xạ ảnh** là một tập $V(F)$ với một dạng $F$ có bậc ít nhất $1$, khác $0$. Với một tập $X \subseteq \mathbb{P}^n$ cho
 $$ I(X) = \{ f \in S : f(a) = 0 \text{ với mọi } a \ne 0 \text{ trong } k^{n + 1} \text{ với } [a] \in X \} . $$
+:::
+
+::: lean def:pvar-variety
 :::
 
 Nếu $J$ là iđêan sinh bởi $T$ thì $V(T) = V(J)$, như trong A4. Theo định lý cơ sở (A4, @cor:noeth-polynomials) chỉ cần hữu hạn dạng là đủ. Với $n = 2$ và một dạng bậc $1$, $2$ hoặc $3$, siêu mặt $V(F)$ là một đường thẳng, một *đường conic* hoặc một *đường cong bậc ba*. Một siêu mặt $V(Q)$ bậc $2$ là một *mặt bậc hai*. Một đa tạp có thể khả quy, như trong @def:avar-irreducible, và ta viết “bất khả quy” khi ta cần điều đó.
@@ -50,20 +56,23 @@ Cho $X$ là một đa tạp xạ ảnh trong $\mathbb{P}^n$. Ta gọi là **nón
 $$ C(X) = \{ 0 \} \cup \{ a \in \mathbb{A}^{n + 1} : a \ne 0 \text{ và } [a] \in X \} . $$
 :::
 
+::: lean def:pvar-cone
+:::
+
 ::: figure fig:pvar-cone {fig=g7-pvar-cone width=0.72}
 Đường cong $y^2 = x^3 - x$ trong mặt phẳng $z = 1$ và các đường thẳng nối các điểm của nó với $0$. Cùng với đường thẳng $x = z = 0$, là điểm ở vô cực của đường cong, chúng tạo thành nón afin $y^2z = x^3 - xz^2$. Hình vẽ dừng ở độ cao $z = 1$ và cho thấy một nửa của các đường thẳng.
 :::
 
 Các nón biến một câu hỏi về $\mathbb{P}^n$ thành một câu hỏi về $\mathbb{A}^{n + 1}$, mà @thm:avar-dictionary có thể trả lời.
 
-::: proposition prop:pvar-cone (Iđêan và nón)
+::: proposition prop:pvar-cone (Iđêan và nón) {lean="none: the cone of V(J) and the ideal of a cone need the homogeneous parts of the elements of a homogeneous ideal, which Mathlib does not connect with zero sets in k^(n + 1)"}
 1. Nếu $J \ne S$ là một iđêan thuần nhất thì $V_{\mathrm{aff}}(J) = C(V(J))$.
 2. Nếu $X$ là một đa tạp xạ ảnh khác rỗng thì $I(X)$ là iđêan của đa tạp afin $C(X)$.
 :::
 
 ::: proof
-1. Một hằng số khác không trong $J$ cho $J = S$. Vậy mọi phần tử của $J$ có số hạng hằng $0$, vì $J$ là thuần nhất, và $0 \in V_{\mathrm{aff}}(J)$. Với $a \ne 0$, mọi phần tử của $J$ triệt tiêu tại $a$ khi và chỉ khi mọi dạng trong $J$ triệt tiêu tại đó, nghĩa là $[a] \in V(J)$.
-2. Cho $J$ là iđêan của một tập các dạng xác định $X$. Vì $X \ne \emptyset$, $J \ne S$, và theo phần 1 $C(X)$ là một đa tạp afin. Các đa thức trong $I(X)$ là các đa thức triệt tiêu trên $C(X)$ bỏ đi $0$. Ta phải thấy rằng chúng cũng triệt tiêu tại $0$. Cho $f \in I(X)$. Vì $I(X)$ là thuần nhất, nó chứa số hạng hằng của $f$. Một hằng số triệt tiêu tại một điểm của $X$ thì bằng $0$, và $X$ có một điểm. Vậy $f(0) = 0$.
+1. Một hằng số khác không trong $J$ cho $J = S$. Vậy mọi phần tử của $J$ có hạng tử tự do $0$, vì $J$ là thuần nhất, và $0 \in V_{\mathrm{aff}}(J)$. Với $a \ne 0$, mọi phần tử của $J$ triệt tiêu tại $a$ khi và chỉ khi mọi dạng trong $J$ triệt tiêu tại đó, nghĩa là $[a] \in V(J)$.
+2. Cho $J$ là iđêan của một tập các dạng xác định $X$. Vì $X \ne \emptyset$, $J \ne S$, và theo phần 1 $C(X)$ là một đa tạp afin. Các đa thức trong $I(X)$ là các đa thức triệt tiêu trên $C(X)$ bỏ đi $0$. Ta phải thấy rằng chúng cũng triệt tiêu tại $0$. Cho $f \in I(X)$. Vì $I(X)$ là thuần nhất, nó chứa hạng tử tự do của $f$. Một hằng số triệt tiêu tại một điểm của $X$ thì bằng $0$, và $X$ có một điểm. Vậy $f(0) = 0$.
 :::
 
 ## Tôpô
@@ -72,11 +81,14 @@ Các nón biến một câu hỏi về $\mathbb{P}^n$ thành một câu hỏi v�
 Các tập đóng của $\mathbb{P}^n$ là các đa tạp xạ ảnh. Một đa tạp xạ ảnh mang tôpô của một tập con của $\mathbb{P}^n$.
 :::
 
+::: lean def:pvar-topology
+:::
+
 Các tập này thỏa mãn các quy tắc cho các tập đóng. Ta có $V(1) = \emptyset$ và $V(0) = \mathbb{P}^n$. Một không điểm chung của các dạng trong $J_1$ và trong $J_2$ là một không điểm của $J_1 + J_2$, và điều này đúng với mọi họ iđêan. Và $V(J_1) \cup V(J_2) = V(J_1J_2)$, với chứng minh của A4, @prop:noeth-variety-operations. Một dãy giảm các tập đóng cho một dãy tăng các iđêan $I(X)$, và $X = V(I(X))$, vì $X = V(T)$ với $T \subseteq I(X)$. Vậy dãy đó dừng. Do đó $\mathbb{P}^n$ là một không gian Noether, và mỗi đa tạp xạ ảnh là hợp của hữu hạn thành phần bất khả quy (A7, @thm:prsp-components). Theo @exr:pvar-irreducible-cone, một $X$ khác rỗng là bất khả quy khi và chỉ khi $C(X)$ là bất khả quy, và khi và chỉ khi $I(X)$ là một iđêan nguyên tố.
 
 Mỗi mảnh $U_i$ bây giờ có hai tôpô: tôpô của một tập con của $\mathbb{P}^n$, và tôpô của $\mathbb{A}^n$ qua $\varphi_i$. Chúng là một.
 
-::: proposition prop:pvar-pieces (Các mảnh là các không gian afin)
+::: proposition prop:pvar-pieces (Các mảnh là các không gian afin) {lean="none: Mathlib has no proof that the standard affine pieces of P^n are open in the Zariski topology and homeomorphic to k^n"}
 Mảnh afin chuẩn $U_i$ là mở trong $\mathbb{P}^n$, và $\varphi_i : U_i \to \mathbb{A}^n$ là một đồng phôi đối với các tôpô Zariski.
 :::
 

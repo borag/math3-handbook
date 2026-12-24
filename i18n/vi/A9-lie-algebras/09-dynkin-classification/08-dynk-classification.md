@@ -1,7 +1,7 @@
 ---
 title: "Định lý phân loại"
 source: content/A9-lie-algebras/09-dynkin-classification/08-dynk-classification.md
-source_hash: "c8c946b7"
+source_hash: "6a9ff8f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,13 +15,16 @@ Bây giờ ta có mọi phần: danh sách các sơ đồ, một hệ nghiệm c
 Một **đại số Lie ngoại lệ** là một đại số Lie đơn hữu hạn chiều trên $\mathbb{C}$ có hệ nghiệm thuộc kiểu $E_6$, $E_7$, $E_8$, $F_4$ hoặc $G_2$. Với các kiểu này ta viết $\mathfrak{e}_6$, $\mathfrak{e}_7$, $\mathfrak{e}_8$, $\mathfrak{f}_4$ và $\mathfrak{g}_2$ cho đại số $L(C)$ của ma trận Cartan $C$.
 :::
 
+::: lean def:dynk-exceptional
+:::
+
 Theo @thm:dynk-serre năm đại số $L(C)$ là các đại số nửa đơn với hệ nghiệm bất khả quy đã cho. Theo @thm:rsys-simple-irreducible chúng là các đại số đơn. Vậy các đại số Lie ngoại lệ tồn tại, và trong cuốn sách này sự tồn tại của chúng dựa vào định lý Serre.
 
 ## Định lý
 
 Định lý tiếp theo là **phép phân loại các đại số Lie đơn** trên $\mathbb{C}$. Nó là cột mốc của tập này.
 
-::: theorem thm:dynk-classification (Phép phân loại các đại số Lie đơn)
+::: theorem thm:dynk-classification (Phép phân loại các đại số Lie đơn) {lean="none: Mathlib has no classification of the simple Lie algebras over ℂ"}
 Mọi đại số Lie đơn hữu hạn chiều trên $\mathbb{C}$ đẳng cấu với đúng một đại số trong danh sách sau.
 
 - $\mathfrak{sl}_{n+1}$ với $n \geq 1$, thuộc kiểu $A_n$;
@@ -74,7 +77,7 @@ Theo @thm:kill-simple-ideals một đại số Lie nửa đơn là một tổng 
 
 Danh sách bắt đầu $B_n$ ở $n = 2$, $C_n$ ở $n = 3$ và $D_n$ ở $n = 4$. Điều gì xảy ra trước đó?
 
-::: proposition prop:dynk-low-rank (Các đẳng cấu trong hạng nhỏ)
+::: proposition prop:dynk-low-rank (Các đẳng cấu trong hạng nhỏ) {lean="none: isomorphisms of classical Lie algebras of small rank; Mathlib does not have them"}
 Trên $\mathbb{C}$ ta có
 $$ \mathfrak{so}_3 \cong \mathfrak{sp}_2 = \mathfrak{sl}_2, \qquad \mathfrak{so}_5 \cong \mathfrak{sp}_4, \qquad \mathfrak{so}_4 \cong \mathfrak{sl}_2 \times \mathfrak{sl}_2, \qquad \mathfrak{so}_6 \cong \mathfrak{sl}_4 . $$
 :::

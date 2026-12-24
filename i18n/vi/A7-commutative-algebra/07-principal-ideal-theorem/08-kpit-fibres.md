@@ -1,7 +1,7 @@
 ---
 title: "Thớ"
 source: content/A7-commutative-algebra/07-principal-ideal-theorem/08-kpit-fibres.md
-source_hash: "389da546"
+source_hash: "88ab8352"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ \mathfrak{n}^{tr} \subseteq (\mathfrak{m}B + (y_1, \dots, y_e))^r \subseteq \
 Vậy $\mathfrak{n}$ là iđêan nguyên tố duy nhất chứa $K$, và $K$ có $d + e$ phần tử sinh. Theo @thm:kpit-height, $\dim B = \operatorname{ht}(\mathfrak{n}) \le d + e$.
 :::
 
+::: lean prop:kpit-fibre-dimension
+:::
+
 ::: example ex:kpit-blow-up (Một thớ quá lớn)
 Cho $A$ là $k[x, y]$ địa phương hóa tại $(x, y)$, và $B$ là $k[x, u]$ địa phương hóa tại $(x, u)$. Cho $\varphi$ gửi $x$ thành $x$ và $y$ thành $xu$. Khi đó $\mathfrak{m}B = (x, xu) = (x)$, và $B/\mathfrak{m}B$ là $k[u]$ địa phương hóa tại $(u)$, có chiều $1$. Vậy @eq:kpit-fibre trở thành $2 \le 2 + 1$, một bất đẳng thức ngặt. Ánh xạ $(x, u) \mapsto (x, xu)$ ép cả đường thẳng $x = 0$ về gốc tọa độ (@fig:kpit-fibre).
 :::
@@ -32,7 +35,7 @@ Cho $A$ là $k[x, y]$ địa phương hóa tại $(x, y)$, và $B$ là $k[x, u]$
 @fig:kpit-map tổng hợp các kết quả của chương.
 
 ::: figure fig:kpit-map {fig=a7-kpit-map width=0.95}
-Toàn bộ chương trong một hình. Định lý iđêan chính cho tiêu chuẩn phân tích duy nhất và định lý độ cao, và định lý độ cao cho tính hữu hạn của chiều các vành địa phương. Tính tránh nguyên tố và định lý độ cao cho định lý đảo. Từ định lý đảo suy ra chiều của $A[x]$, và cùng với kết quả địa phương, suy ra chặn cho các thớ.
+Toàn bộ chương trong một hình. Định lý iđêan chính cho tiêu chuẩn phân tích duy nhất và định lý độ cao, và định lý độ cao cho tính hữu hạn của chiều các vành địa phương. Tính tránh nguyên tố và định lý độ cao cho định lý đảo. Từ định lý đảo suy ra chiều của $A[x]$, và cùng với kết quả địa phương, suy ra cận cho các thớ.
 :::
 
 ::: check chk:kpit-fibres

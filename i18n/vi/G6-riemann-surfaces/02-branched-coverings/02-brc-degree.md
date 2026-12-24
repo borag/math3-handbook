@@ -1,12 +1,12 @@
 ---
 title: Bậc
 source: content/G6-riemann-surfaces/02-branched-coverings/02-brc-degree.md
-source_hash: "e3695b5b"
+source_hash: "fd6dd464"
 translator: agent
 reviewed_by: ""
 ---
 
-Bốn ánh xạ của Mục 2.1 nhận hầu hết các giá trị cùng một số lần. Mục này chứng tỏ rằng điều đó đúng với mọi ánh xạ chỉnh hình khác hằng giữa các mặt compact, một khi các tạo ảnh được đếm cả bội.
+Bốn ánh xạ của Mục 2.1 nhận hầu hết các giá trị cùng một số lần. Mục này chứng tỏ rằng điều đó đúng với mọi ánh xạ chỉnh hình khác hằng giữa các mặt compact, một khi các nghịch ảnh được đếm cả bội.
 
 ## Bội
 
@@ -16,6 +16,9 @@ Trong mục này, $X$ và $Y$ là các mặt Riemann và $f \colon X \to Y$ là 
 Cho $p \in X$, và cho $z$ và $w$ là các bản đồ tại $p$ và tại $f(p)$, triệt tiêu tại các điểm đó. Cấp $k \ge 1$ của không điểm của $w \circ f$ tại $p$, viết trong bản đồ $z$, là bội của $f$ tại $p$. Nó được ký hiệu là $e_p$, hoặc $e_p(f)$, và còn được gọi là **chỉ số phân nhánh** của $f$ tại $p$.
 :::
 
+::: lean def:brc-multiplicity
+:::
+
 Cấp này không phụ thuộc vào các bản đồ. Một bản đồ khác tại $p$ có dạng $\varphi(z)$ với $\varphi(0) = 0$ và $\varphi'(0) \ne 0$, và một bản đồ khác tại $f(p)$ có dạng $\psi(w)$ với $\psi(0) = 0$ và $\psi'(0) \ne 0$. Không phép đổi nào trong hai phép này làm thay đổi cấp của một không điểm. Cho $f$ là một hàm phân hình trên $X$, xem như một ánh xạ vào $\mathbb{P}^1$ như trong @prop:rsurf-meromorphic-maps. Khi đó $e_p$ là cấp của không điểm của $f - f(p)$ tại $p$ khi $f(p) \ne \infty$, và là cấp của cực điểm khi $f(p) = \infty$. Nếu $g \colon Y \to Z$ là một ánh xạ chỉnh hình khác hằng nữa thì cấp của các không điểm nhân với nhau qua phép hợp thành, nên
 $$ e_p(g \circ f) = e_{f(p)}(g) \, e_p(f) . $$ {#eq:brc-multiplicity-chain}
 
@@ -23,11 +26,14 @@ $$ e_p(g \circ f) = e_{f(p)}(g) \, e_p(f) . $$ {#eq:brc-multiplicity-chain}
 Một điểm $p \in X$ với $e_p \ge 2$ là một **điểm phân nhánh** của $f$, và ảnh $f(p)$ của nó là một **điểm rẽ nhánh** của $f$.
 :::
 
+::: lean def:brc-branch-point
+:::
+
 Trong dạng chuẩn tắc $w = z^k$, đạo hàm $k z^{k-1}$ khác $0$ khi $z \ne 0$, nên mỗi điểm gần $p$ khác $p$ có bội $1$. Do đó các điểm phân nhánh lập thành một tập rời rạc đóng, và một mặt compact $X$ chỉ có hữu hạn điểm như vậy.
 
 ## Bậc của một ánh xạ
 
-::: theorem thm:brc-degree (Bậc)
+::: theorem thm:brc-degree (Bậc) {lean="none: Mathlib không có dạng chuẩn tắc địa phương của một ánh xạ chỉnh hình giữa các mặt Riemann, cũng không có bậc của một ánh xạ như vậy"}
 Cho $X$ và $Y$ là các mặt Riemann compact và cho $f \colon X \to Y$ là một ánh xạ chỉnh hình khác hằng.
 
 1. Với mỗi $q \in Y$, thớ $f^{-1}(q)$ hữu hạn, và số
@@ -51,6 +57,9 @@ $$ \sum_{q \in g^{-1}(s)} \sum_{p \in f^{-1}(q)} e_q(g) \, e_p(f) = \sum_{q \in 
 Số $d_q$ của @thm:brc-degree là **bậc của ánh xạ chỉnh hình** $f$, ký hiệu là $\deg f$.
 :::
 
+::: lean def:brc-degree
+:::
+
 Vậy $f$ nhận mỗi giá trị của $Y$ đúng $\deg f$ lần, tính cả bội, và nó nhận mỗi giá trị không phải là điểm rẽ nhánh tại đúng $\deg f$ điểm (@fig:brc-fibre-count). Với một hàm phân hình $f$ trên một mặt compact $X$, thớ phía trên $\infty$ cho thấy $\deg f$ là số cực điểm, tính cả cấp. Thớ phía trên $0$ cho số không điểm, nên một hàm phân hình khác hằng trên một mặt compact có số không điểm bằng số cực điểm.
 
 ::: figure fig:brc-fibre-count {fig=g6-brc-fibre-count width=0.7}
@@ -59,7 +68,7 @@ Một ánh xạ bậc $3$, vẽ với $X$ nằm trên $Y$. Phía trên hầu h�
 
 Các ánh xạ của Mục 2.1 có các bậc $n$, $2$, $2$ và $d$, và có các điểm phân nhánh đã tìm thấy ở đó.
 
-::: corollary cor:brc-simple-pole (Một cực điểm đơn)
+::: corollary cor:brc-simple-pole (Một cực điểm đơn) {lean="none: phát biểu nói về một ánh xạ vào mặt cầu Riemann, mà Mathlib không xem là một đa tạp phức"}
 Cho $X$ là một mặt Riemann compact có một hàm phân hình $f$ với đúng một cực điểm, cực điểm đó có cấp $1$. Khi đó $f \colon X \to \mathbb{P}^1$ là một ánh xạ song chỉnh hình.
 :::
 
@@ -73,7 +82,7 @@ Vậy một mặt compact giống $g \ge 1$ không có hàm phân hình nào v�
 
 Theo @prop:rsurf-sphere-functions, các hàm phân hình trên $\mathbb{P}^1$ là các hàm hữu tỉ. Ta viết $f = p/q$ với các đa thức $p$ và $q$ không có nghiệm chung, $q \ne 0$.
 
-::: proposition prop:brc-rational-degree (Bậc của một hàm hữu tỉ)
+::: proposition prop:brc-rational-degree (Bậc của một hàm hữu tỉ) {lean="none: một hàm hữu tỉ là một ánh xạ từ mặt cầu Riemann vào chính nó, và Mathlib không xem mặt cầu là một đa tạp phức"}
 Cho $f = p/q$ là một hàm hữu tỉ khác hằng ở dạng tối giản. Khi đó $f \colon \mathbb{P}^1 \to \mathbb{P}^1$ có bậc $\max(\deg p, \deg q)$.
 :::
 

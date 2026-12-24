@@ -10,6 +10,9 @@ $$ K_k(X) = \sum_{j=0}^{k} (-1)^j (q - 1)^{k-j} \binom{X}{j} \binom{n - X}{k - j
 where $\binom{X}{j} = X(X - 1) \cdots (X - j + 1)/j!$.
 :::
 
+::: lean def:macw-krawtchouk
+:::
+
 The symbol does not show $n$ and $q$. The leading coefficient of $K_k$ is $(-q)^k/k!$. For an integer $i$ with $0 \le i \le n$ the binomial theorem gives
 $$ \sum_{k=0}^{n} K_k(i) \, z^k = \bigl( 1 + (q - 1)z \bigr)^{n-i} (1 - z)^i . $$ {#eq:macw-generating}
 
@@ -20,6 +23,9 @@ $$ A'_k = \frac{1}{|C|} \sum_{i=0}^{n} A_i K_k(i) \qquad (0 \le k \le n) . $$ {#
 
 ::: proof
 Put $x = 1$ and $y = z$ in @eq:macw-identity. The right side is $|C|^{-1} \sum_i A_i (1 + (q - 1)z)^{n-i} (1 - z)^i$. Compare the coefficients of $z^k$ and use @eq:macw-generating.
+:::
+
+::: lean thm:macw-krawtchouk
 :::
 
 The same comparison in @eq:macw-word-transform, for one word $u$ of weight $i$, gives
@@ -38,7 +44,10 @@ We have $K_0 = 1$, $K_1(X) = (q - 1)n - qX$ and $K_k(0) = \binom{n}{k} (q - 1)^k
 For $k = 1$ the definition gives $(q - 1)(n - X) - X$. For $X = 0$ only the term $j = 0$ is not 0.
 :::
 
-::: proposition prop:macw-orthogonality (Orthogonality and recurrence)
+::: lean prop:macw-k1
+:::
+
+::: proposition prop:macw-orthogonality (Orthogonality and recurrence) {lean="none: needs the generating function of the Krawtchouk polynomials in two variables; the proof is long"}
 1. For $0 \le k, l \le n$,
 $$ \sum_{i=0}^{n} \binom{n}{i} (q - 1)^i K_k(i) K_l(i) = \begin{cases} q^n \binom{n}{k} (q - 1)^k & \text{if } k = l , \\ 0 & \text{if } k \ne l . \end{cases} $$ {#eq:macw-orthogonality}
 2. For $1 \le k \le n - 1$ and $0 \le i \le n$,
@@ -89,7 +98,7 @@ Section 3.7 used a polynomial of S. P. Lloyd to exclude perfect codes. It is $L_
 
 The parameters $n$, $k$ and $q$ determine all weights of an MDS code.
 
-::: theorem thm:macw-mds-weights (The weights of an MDS code)
+::: theorem thm:macw-mds-weights (The weights of an MDS code) {lean="none: needs the number of codewords that vanish on each set of positions and an inversion of the binomial sums; the proof is long"}
 Let $C$ be a linear MDS code of length $n$ and dimension $k \ge 1$ over $\mathbb{F}_q$, and let $d = n - k + 1$. For $d \le w \le n$,
 $$ A_w = \binom{n}{w} \sum_{j=0}^{w-d} (-1)^j \binom{w}{j} \bigl( q^{w-d+1-j} - 1 \bigr) . $$ {#eq:macw-mds}
 :::
@@ -116,7 +125,7 @@ The weight distribution of $\operatorname{RS}_{16}[15, 5]$. The points show the 
 
 For small $r$ the sum $\sum_i i^r A_i$ depends on only a few words of the dual code.
 
-::: proposition prop:macw-pless (Power moments)
+::: proposition prop:macw-pless (Power moments) {lean="none: needs an exchange of binomial sums of both weight distributions; the proof is long"}
 With $C$, $(A_i)$ and $(A'_j)$ as in @thm:macw-krawtchouk, for $0 \le r \le n$,
 $$ \sum_{i=0}^{n} \binom{i}{r} A_i = \frac{|C|}{q^r} \sum_{j=0}^{r} (-1)^j \binom{n - j}{r - j} (q - 1)^{r-j} A'_j . $$ {#eq:macw-binomial-moments}
 In particular, for $n \ge 2$,

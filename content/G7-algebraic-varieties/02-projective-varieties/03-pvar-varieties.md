@@ -20,6 +20,9 @@ If $J$ is a homogeneous ideal of $S$, then $\operatorname{rad}(J)$ is homogeneou
 Let $f \in \operatorname{rad}(J)$ be nonzero, with $f^m \in J$, and let $f_d$ be its homogeneous part of highest degree. The part of degree $dm$ of $f^m$ is $f_d^m$, so $f_d^m \in J$ and $f_d \in \operatorname{rad}(J)$. Then $f - f_d$ is in $\operatorname{rad}(J)$ and has fewer nonzero parts. Repeat until nothing is left.
 :::
 
+::: lean lem:pvar-radical
+:::
+
 ## Zero sets
 
 ::: definition def:pvar-variety (Projective variety)
@@ -27,6 +30,9 @@ For a set $T$ of forms in $S$, let
 $$ V(T) = \{ p \in \mathbb{P}^n : F(p) = 0 \text{ for every } F \in T \} . $$
 For a homogeneous ideal $J$, let $V(J)$ be the zero set of all forms in $J$. A **projective variety** in $\mathbb{P}^n$ is a set of the form $V(T)$. A **projective hypersurface** is a set $V(F)$ with one form $F$ of degree at least $1$, which is not $0$. For a set $X \subseteq \mathbb{P}^n$ let
 $$ I(X) = \{ f \in S : f(a) = 0 \text{ for every } a \ne 0 \text{ in } k^{n + 1} \text{ with } [a] \in X \} . $$
+:::
+
+::: lean def:pvar-variety
 :::
 
 If $J$ is the ideal that $T$ generates, then $V(T) = V(J)$, as in A4. By the basis theorem (A4, @cor:noeth-polynomials) finitely many forms are enough. For $n = 2$ and a form of degree $1$, $2$ or $3$, the hypersurface $V(F)$ is a line, a *conic* or a *cubic curve*. A hypersurface $V(Q)$ of degree $2$ is a *quadric*. A variety can be reducible, as in @def:avar-irreducible, and we write "irreducible" when we need it.
@@ -46,13 +52,16 @@ Let $X$ be a projective variety in $\mathbb{P}^n$. The **affine cone over a proj
 $$ C(X) = \{ 0 \} \cup \{ a \in \mathbb{A}^{n + 1} : a \ne 0 \text{ and } [a] \in X \} . $$
 :::
 
+::: lean def:pvar-cone
+:::
+
 ::: figure fig:pvar-cone {fig=g7-pvar-cone width=0.72}
 The curve $y^2 = x^3 - x$ in the plane $z = 1$ and the lines that join its points to $0$. Together with the line $x = z = 0$, the point at infinity of the curve, they form the affine cone $y^2z = x^3 - xz^2$. The drawing stops at the height $z = 1$ and shows one half of the lines.
 :::
 
 Cones turn a question about $\mathbb{P}^n$ into a question about $\mathbb{A}^{n + 1}$, which @thm:avar-dictionary can answer.
 
-::: proposition prop:pvar-cone (Ideals and cones)
+::: proposition prop:pvar-cone (Ideals and cones) {lean="none: the cone of V(J) and the ideal of a cone need the homogeneous parts of the elements of a homogeneous ideal, which Mathlib does not connect with zero sets in k^(n + 1)"}
 1. If $J \ne S$ is a homogeneous ideal, then $V_{\mathrm{aff}}(J) = C(V(J))$.
 2. If $X$ is a nonempty projective variety, then $I(X)$ is the ideal of the affine variety $C(X)$.
 :::
@@ -68,11 +77,14 @@ Cones turn a question about $\mathbb{P}^n$ into a question about $\mathbb{A}^{n 
 The closed sets of $\mathbb{P}^n$ are the projective varieties. A projective variety carries the topology of a subset of $\mathbb{P}^n$.
 :::
 
+::: lean def:pvar-topology
+:::
+
 These sets satisfy the rules for closed sets. We have $V(1) = \emptyset$ and $V(0) = \mathbb{P}^n$. A common zero of the forms in $J_1$ and in $J_2$ is a zero of $J_1 + J_2$, and this holds for any family of ideals. And $V(J_1) \cup V(J_2) = V(J_1J_2)$, with the proof of A4, @prop:noeth-variety-operations. A falling chain of closed sets gives a rising chain of ideals $I(X)$, and $X = V(I(X))$, because $X = V(T)$ with $T \subseteq I(X)$. So the chain stops. Thus $\mathbb{P}^n$ is a Noetherian space, and each projective variety is a union of finitely many irreducible components (A7, @thm:prsp-components). By @exr:pvar-irreducible-cone, a nonempty $X$ is irreducible exactly when $C(X)$ is, and exactly when $I(X)$ is a prime ideal.
 
 Each piece $U_i$ now has two topologies: that of a subset of $\mathbb{P}^n$, and that of $\mathbb{A}^n$ through $\varphi_i$. They are the same.
 
-::: proposition prop:pvar-pieces (The pieces are affine spaces)
+::: proposition prop:pvar-pieces (The pieces are affine spaces) {lean="none: Mathlib has no proof that the standard affine pieces of P^n are open in the Zariski topology and homeomorphic to k^n"}
 The standard affine piece $U_i$ is open in $\mathbb{P}^n$, and $\varphi_i : U_i \to \mathbb{A}^n$ is a homeomorphism for the Zariski topologies.
 :::
 

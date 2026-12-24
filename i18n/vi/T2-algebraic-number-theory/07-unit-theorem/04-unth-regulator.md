@@ -1,7 +1,7 @@
 ---
 title: "Các phần tử khả nghịch cơ bản và số điều chỉnh"
 source: content/T2-algebraic-number-theory/07-unit-theorem/04-unth-regulator.md
-source_hash: "a75e4b7f"
+source_hash: "62b608d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ u = \zeta\,\varepsilon_1^{k_1}\cdots\varepsilon_r^{k_r}, \qquad \zeta \in \mu
 Các phần tử khả nghịch $\varepsilon_1, \dots, \varepsilon_r$ có tính chất này khi và chỉ khi $\operatorname{Log}_K(\varepsilon_1), \dots, \operatorname{Log}_K(\varepsilon_r)$ sinh ra $\Lambda_K$.
 :::
 
+::: lean cor:unth-fundamental
+:::
+
 Chứng minh là @exr:unth-fundamental. Những phần tử khả nghịch như vậy tạo thành một **hệ phần tử khả nghịch cơ bản** của $K$. Với $r = 1$ và một trường có một phép nhúng thực, có đúng bốn cách chọn, $\pm\varepsilon$ và $\pm\varepsilon^{-1}$. Ta lấy một phép nhúng thực cố định và gọi phần tử lớn hơn $1$ là *phần tử khả nghịch cơ bản* của trường. Nó là phần tử khả nghịch nhỏ nhất lớn hơn $1$. Với $r \geq 2$ có vô hạn hệ: cùng với $\varepsilon_1, \varepsilon_2$ thì $\varepsilon_1\varepsilon_2^k, \varepsilon_2$ cũng là một hệ.
 
 Vậy ta tìm một số mà mọi hệ đều có chung. Với một dàn, đó là thể tích của một ô (@prop:geon-bases). Ở đây dàn nằm trong $H$ chứ không trong $\mathbb{R}^r$, nên ta bỏ đi một tọa độ. Phát biểu tiếp theo nói rằng bỏ tọa độ nào cũng như nhau.
@@ -28,10 +31,16 @@ Cho $r \geq 1$, cho $\varepsilon_1, \dots, \varepsilon_r$ là các phần tử k
 3. Nó bằng $1/\sqrt{r+1}$ nhân thể tích của ô của $\operatorname{Log}_K(\varepsilon_1), \dots, \operatorname{Log}_K(\varepsilon_r)$ trong không gian Euclid $H$.
 :::
 
+::: lean prop:unth-regulator
+:::
+
 Chứng minh là @exr:unth-regulator. Phần 1 chỉ dùng việc các hàng có tổng bằng $0$. @fig:unth-regulator cho thấy phần 2.
 
 ::: definition def:unth-regulator (Số điều chỉnh)
 Ta gọi **số điều chỉnh của một trường số** $K$, viết là $R_K$, là số của phần 2 của @prop:unth-regulator đối với một hệ phần tử khả nghịch cơ bản. Với $r = 0$ ta đặt $R_K = 1$.
+:::
+
+::: lean def:unth-regulator
 :::
 
 ::: figure fig:unth-regulator {fig=t2-unth-regulator width=0.72}
@@ -92,6 +101,9 @@ func Regulator(f []int64, units ...[]int64) float64 {
 ```
 :::
 
+::: lean alg:unth-regulator
+:::
+
 Chương trình bỏ đi phép nhúng cuối. Nó dùng các nghiệm $a_1, \dots, a_{r_1}$ của $f$ là số thực, và sau đó một nghiệm từ mỗi cặp nghiệm phức.
 
 ## Một trường bậc ba có hai phần tử khả nghịch cơ bản
@@ -112,7 +124,7 @@ Chúng là cơ bản, và tính đối xứng cho một chứng minh. Tự đẳ
 Dàn các phần tử khả nghịch của trường bậc ba có biệt thức $49$ trong mặt phẳng $H$. Một phép quay góc $120^\circ$ biến nó thành chính nó. Sáu vectơ ngắn nhất ứng với $\pm a$, $\pm(1 + a)$, $\pm a(1 + a)^{-1}$ và các nghịch đảo của chúng. Ô được tô có diện tích $\sqrt3R_K$ với $R_K = 0.525\ldots$.
 :::
 
-::: proposition prop:unth-real-cubic (Các phần tử khả nghịch $a$ và $1 + a$ là cơ bản)
+::: proposition prop:unth-real-cubic (Các phần tử khả nghịch $a$ và $1 + a$ là cơ bản) {lean="none: chứng minh rằng hai phần tử khả nghịch là cơ bản cần cận Artin và các phép tính số tường minh, mà Mathlib không có"}
 Mọi phần tử khả nghịch của trường $K$ trong @ex:unth-real-cubic là $\pm a^k(1 + a)^l$ với $k, l \in \mathbb{Z}$. Vậy $R_K = 0.525\ldots$.
 :::
 

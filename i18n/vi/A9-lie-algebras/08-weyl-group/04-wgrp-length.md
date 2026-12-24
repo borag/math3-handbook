@@ -1,7 +1,7 @@
 ---
 title: "Độ dài"
 source: content/A9-lie-algebras/08-weyl-group/04-wgrp-length.md
-source_hash: "97f62cbe"
+source_hash: "680b0b6d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một từ là một dãy hữu hạn $(i_1, \dots, i_k)$ các chỉ số từ $
 
 ::: definition def:wgrp-length (Độ dài)
 Theo định nghĩa, **độ dài trong nhóm Weyl** của $w \in W$ là số $k$ nhỏ nhất sao cho $w$ là một tích của $k$ phép phản xạ đơn. Ta viết $\ell(w)$. Một từ ngắn nhất của $w$ là một từ với $\ell(w)$ chữ cái và với tích $w$.
+:::
+
+::: lean def:wgrp-length
 :::
 
 Độ dài phụ thuộc vào cơ sở nghiệm. Ta có $\ell(w) = 0$ chỉ với $w = e$, và $\ell(w) = 1$ đúng với các phép phản xạ đơn. Từ theo thứ tự ngược lại cho $w^{-1}$, nên $\ell(w^{-1}) = \ell(w)$.
@@ -42,7 +45,7 @@ Trong trường hợp thứ nhất $\operatorname{Inv}(ws_i) = s_i\operatorname{
 
 ## Xóa các chữ cái
 
-::: lemma lem:wgrp-deletion (Điều kiện xóa)
+::: lemma lem:wgrp-deletion (Điều kiện xóa) {lean="none: Mathlib has Coxeter systems, but does not make the Weyl group of a root system one"}
 Cho $w = s_{i_1}s_{i_2}\cdots s_{i_k}$.
 
 1. Nếu $w\alpha_j \in \Phi^-$ với một nghiệm đơn $\alpha_j$, thì $ws_j$ là tích của từ $(i_1, \dots, i_k)$ sau khi bỏ đi một chữ cái.
@@ -65,7 +68,7 @@ Trong $A_2$ lấy từ $s_2s_1s_2s_1$. Theo dõi $n$ bằng @eq:wgrp-step. Ta c�
 
 ## Công thức độ dài
 
-::: proposition prop:wgrp-length-inversions (Độ dài và nghịch thế)
+::: proposition prop:wgrp-length-inversions (Độ dài và nghịch thế) {lean="none: needs the Weyl group as a Coxeter system with its length, which Mathlib does not give for root systems"}
 Cho $w \in W$.
 
 1. $\ell(w) = n(w)$: độ dài là số các nghiệm dương mà $w$ gửi đến các nghiệm âm.
@@ -100,11 +103,11 @@ for _, b := range pos {
 
 Trong $A_n$ công thức nói về các hoán vị. Các nghiệm dương là $\varepsilon_i - \varepsilon_j$ với $i < j$, và $w(\varepsilon_i - \varepsilon_j) = \varepsilon_{w(i)} - \varepsilon_{w(j)}$. Vậy $\ell(w)$ là số các cặp $i < j$ với $w(i) > w(j)$, tức là các nghịch thế của hoán vị. Với hoán vị $3142$ các cặp giá trị sai thứ tự là $31$, $32$ và $42$, nên độ dài là $3$.
 
+@fig:wgrp-length-a3 cho thấy các số $1, 3, 5, 6, 5, 3, 1$ phần tử ứng với mỗi độ dài trong $W(A_3)$. Để đếm chúng trong một kiểu khác, hãy chạy @alg:wgrp-orbit từ điểm có $p_j = 1$ với mọi $j$. Mục tiếp theo chứng tỏ rằng quỹ đạo này có một điểm cho mỗi phần tử của $W$. Số bước đến điểm $wv$ là $\ell(w)$.
+
 ::: figure fig:wgrp-length-a3 {fig=a9-wgrp-length-a3 width=1}
 $24$ phần tử của $W(A_3) = S_4$ xếp thành hàng theo độ dài, mỗi phần tử viết thành danh sách $w(1)w(2)w(3)w(4)$. Độ dài ở bên trái, và số các phần tử có độ dài này ở bên phải. $36$ đường nối $w$ và $ws_i$; bước này đổi chỗ hai vị trí kề nhau của danh sách.
 :::
-
-@fig:wgrp-length-a3 cho thấy các số $1, 3, 5, 6, 5, 3, 1$ phần tử ứng với mỗi độ dài. Để đếm chúng trong một kiểu khác, hãy chạy @alg:wgrp-orbit từ điểm có $p_j = 1$ với mọi $j$. Mục tiếp theo chứng tỏ rằng quỹ đạo này có một điểm cho mỗi phần tử của $W$. Số bước đến điểm $wv$ là $\ell(w)$.
 
 ::: check chk:wgrp-length
 1. Tìm độ dài của $s_1s_2s_1s_2s_1$ trong $W(B_2)$ và trong $W(A_2)$.

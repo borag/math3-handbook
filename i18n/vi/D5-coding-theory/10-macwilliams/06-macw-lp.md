@@ -1,7 +1,7 @@
 ---
 title: "Cận quy hoạch tuyến tính"
 source: content/D5-coding-theory/10-macwilliams/06-macw-lp.md
-source_hash: "d683ffe8"
+source_hash: "06a550d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một mã độ dài $n$ với khoảng cách tối thiểu $d$ có thể lớn 
 
 ::: definition def:macw-distance-distribution (Phân bố khoảng cách)
 Cho $C$ là một tập khác rỗng gồm các từ độ dài $n$ trên một bảng chữ cái có $q \ge 2$ chữ cái. Phân bố khoảng cách của nó là $(A_0, \dots, A_n)$, trong đó $A_i$ bằng $1/|C|$ nhân với số cặp $(u, u') \in C \times C$ có $d(u, u') = i$.
+:::
+
+::: lean def:macw-distance-distribution
 :::
 
 Lại có $A_0 = 1$ và $\sum_i A_i = |C|$. Các số $A_i$ là các giá trị trung bình, nên chúng không nhất thiết là số nguyên. Với một mã tuyến tính, $d(u, u') = \operatorname{wt}(u - u')$, và mỗi từ mã là một hiệu theo đúng $|C|$ cách. Vậy phân bố khoảng cách chính là phân bố trọng số. Một mã không tuyến tính không có mã đối ngẫu, nhưng phép biến đổi vẫn có nghĩa.
@@ -23,9 +26,12 @@ Cho $(A_i)$ là phân bố khoảng cách của một mã khác rỗng độ dà
 $$ |C| \sum_{i} A_i K_k(i) = \sum_{u, u' \in C} \; \sum_{\operatorname{wt}(v) = k} \omega^{(u - u') \cdot v} = \sum_{\operatorname{wt}(v) = k} \Bigl| \sum_{u \in C} \omega^{u \cdot v} \Bigr|^2 \ge 0 . $$ {#eq:macw-square}
 :::
 
+::: lean prop:macw-lp-nonnegative
+:::
+
 Như vậy các số chưa biết $A_d, \dots, A_n$ thỏa các bất đẳng thức tuyến tính. Một bài toán quy hoạch tuyến tính cực đại hóa một hàm tuyến tính, ở đây là tổng của chúng, dưới các ràng buộc là bất đẳng thức tuyến tính.
 
-::: theorem thm:macw-lp (Cận quy hoạch tuyến tính của Delsarte)
+::: theorem thm:macw-lp (Cận quy hoạch tuyến tính của Delsarte) {lean="none: dựa trên prop:macw-orthogonality"}
 Cho $q \ge 2$ và $1 \le d \le n$.
 
 1. Số $A_q(n, d)$ không vượt quá giá trị lớn nhất của $1 + x_d + \dots + x_n$, lấy trên mọi bộ số thực $x_i \ge 0$ thỏa
@@ -45,7 +51,7 @@ $$ |C| = \sum_i A_i K_0(i) \le \sum_i A_i \beta(i) = \beta(0) + \sum_{i=d}^{n} A
 3. Theo @lem:cbd-change-length, ta có $A_2(n, d) = A_2(n - 1, d - 1)$. Thêm một bit chẵn lẻ vào mỗi từ của một mã lớn nhất độ dài $n - 1$. Mã mới có $A_2(n, d)$ từ trọng số chẵn, nên mọi khoảng cách của nó đều chẵn, và chúng đều ít nhất là $d$. Dùng mã này trong cả hai chứng minh.
 :::
 
-Đa thức $\beta$ là một chứng nhận. Một chương trình có thể tìm ra nó bằng bất kỳ cách nào, rồi một chương trình thứ hai kiểm tra các dấu.
+Đa thức $\beta$ là một chứng chỉ. Một chương trình có thể tìm ra nó bằng bất kỳ cách nào, rồi một chương trình thứ hai kiểm tra các dấu.
 
 ::: example ex:macw-plotkin (Cận Plotkin)
 Cho $qd > (q - 1)n$, và lấy $\beta = 1 + K_1/(qd - (q - 1)n)$. Vì $K_1(i) = (q - 1)n - qi$ giảm, ta có $\beta(i) \le \beta(d) = 0$ với $i \ge d$. Với $\theta = 1 - 1/q$, cận là $\beta(0) = d/(d - \theta n)$. Ta lại thu được @thm:cbd-plotkin theo cách này.
@@ -58,7 +64,7 @@ Cho $qd > (q - 1)n$, và lấy $\beta = 1 + K_1/(qd - (q - 1)n)$. Vì $K_1(i) = 
 4. đầu ra: giá trị, và các số $\beta_k$ từ dạng cuối cùng của tổng
 :::
 
-Đây là phương pháp đơn hình với phân số chính xác. Cách luôn lấy biến đầu tiên, kể cả khi nhiều biến cùng trở thành 0, là quy tắc Bland. Nó ngăn được vòng lặp vô tận. Đoạn mã tiếp theo kiểm tra chứng nhận, với `y[k]` cho $\beta_k$ và `at(i)` cho $\beta(i)$.
+Đây là phương pháp đơn hình với phân số chính xác. Cách luôn lấy biến đầu tiên, kể cả khi nhiều biến cùng trở thành 0, là quy tắc Bland. Nó ngăn được vòng lặp vô tận. Đoạn mã tiếp theo kiểm tra chứng chỉ, với `y[k]` cho $\beta_k$ và `at(i)` cho $\beta(i)$.
 
 ```go file=examples/D5/weights/weights.go region=certify
 at := func(i int) *big.Rat {
@@ -90,7 +96,7 @@ Với $(24, 8)$, cận bằng kích thước của $\mathcal{G}_{24}$, nên khô
 
 Một cách chọn $\beta$ cho mọi $n$ cho ta một đường cong. R. J. McEliece và các đồng tác giả đã tìm ra hai đường cong như vậy với $q = 2$. Đường thứ nhất là @prop:cbd-mrrw, và đường thứ hai tốt ít nhất bằng đường thứ nhất.
 
-::: proposition prop:macw-mrrw (Cận thứ hai của McEliece, Rodemich, Rumsey và Welch, chỉ phát biểu)
+::: proposition prop:macw-mrrw (Cận thứ hai của McEliece, Rodemich, Rumsey và Welch, chỉ phát biểu) {lean="none: Mathlib không có cận quy hoạch tuyến tính thứ hai của McEliece, Rodemich, Rumsey và Welch; sách không chứng minh kết quả này"}
 Đặt $g(s) = h\bigl( \frac{1}{2} (1 - \sqrt{1 - s}) \bigr)$ với $0 \le s \le 1$, trong đó $h$ là hàm entropy nhị phân. Với $0 < \delta < 1/2$,
 $$ \alpha_2(\delta) \le \min_{0 \le u \le 1 - 2\delta} \bigl( 1 + g(u^2) - g(u^2 + 2\delta u + 2\delta) \bigr) . $$ {#eq:macw-mrrw}
 :::

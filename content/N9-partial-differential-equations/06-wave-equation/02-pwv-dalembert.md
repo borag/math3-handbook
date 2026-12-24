@@ -16,6 +16,9 @@ $$ u(x, t) = \frac{g(x + ct) + g(x - ct)}{2} + \frac{1}{2c} \int_{x - ct}^{x + c
 $$ |u(x, t) - \tilde u(x, t)| \le \sup_{\mathbb{R}} |g - \tilde g| + T \sup_{\mathbb{R}} |h - \tilde h| . $$ {#eq:pwv-stability}
 :::
 
+::: lean thm:pwv-dalembert
+:::
+
 @eq:pwv-dalembert is **d'Alembert's formula**. N8 has the formula for $c = 1$ (@prop:fpde-dalembert). New here are the estimate on $[0, T]$ and, below, data that are only continuous.
 
 ::: proof
@@ -40,7 +43,7 @@ For instance $u(3, 2) = 0$, $u(3, 3) = \frac12$ and $u(3, 4) = 1$. The string at
 
 The speed $h$ in this example jumps, and the shape of a plucked string has a corner. The theorem does not cover such data. In which sense does the formula give a solution for them?
 
-::: proposition prop:pwv-generalized (Continuous data)
+::: proposition prop:pwv-generalized (Continuous data) {lean="none: Mathlib has no weak or generalized solutions of the wave equation with continuous data"}
 Let $g$ and $h$ be continuous on $\mathbb{R}$, and let $u$ be given by @eq:pwv-dalembert for $t \ge 0$.
 
 1. Let $g_k \in C^2(\mathbb{R})$ and $h_k \in C^1(\mathbb{R})$ with $g_k \to g$ and $h_k \to h$, uniformly on each bounded interval. Then the solutions $u_k$ for these data tend to $u$, uniformly on each bounded subset of $\mathbb{R} \times [0, \infty)$.
@@ -59,6 +62,9 @@ So $u$ is a limit of solutions, and it does not depend on how the data are made 
 Let $t > 0$. The **domain of dependence** of the point $(x, t)$ is the interval $[x - ct, x + ct]$ of the line $t = 0$. The **range of influence** of a set $K \subseteq \mathbb{R}$ of the line $t = 0$ is the set of all $(x, t)$ with $t \ge 0$ and $|x - y| \le ct$ for some $y \in K$.
 :::
 
+::: lean def:pwv-domains
+:::
+
 @fig:pwv-domains shows both. The value $u(x, t)$ depends only on the data in the domain of dependence. If $g$ and $h$ are $0$ outside $K$, then $u = 0$ outside the range of influence of $K$. So no signal is faster than $c$.
 
 ::: figure fig:pwv-domains {fig=n9-pwv-domains width=0.95}
@@ -69,7 +75,7 @@ The triangle in part (a) belongs to the point $(3, 2)$ in a stronger sense. For 
 
 ## The parallelogram rule
 
-::: proposition prop:pwv-parallelogram (Parallelogram rule)
+::: proposition prop:pwv-parallelogram (Parallelogram rule) {lean="none: needs the general solution F(x + ct) + G(x - ct) of the wave equation on an open set, which Mathlib does not have"}
 Let $W \subseteq \mathbb{R}^2$ be open and $u \in C^2(W)$. Then $u$ solves $u_{tt} = c^2 u_{xx}$ on $W$ if and only if
 $$ u(x, t) + u\big( x + c(\alpha - \beta), \, t + \alpha + \beta \big) = u(x + c\alpha, \, t + \alpha) + u(x - c\beta, \, t + \beta) $$ {#eq:pwv-parallelogram}
 for all $\alpha, \beta > 0$ and $(x, t)$ for which the closed parallelogram with these four corners lies in $W$.

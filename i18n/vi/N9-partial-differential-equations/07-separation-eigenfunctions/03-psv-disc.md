@@ -1,7 +1,7 @@
 ---
 title: "Hình tròn và cái trống"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/03-psv-disc.md
-source_hash: "2408d615"
+source_hash: "3fb7a025"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Với $\lambda > 0$ và $x = \sqrt\lambda \, r$, đây là phương trình Besse
 Các hàm Bessel $J_0$, $J_1$ và $J_2$ trên $[0, 12]$ cùng các không điểm của chúng. Các không điểm đầu tiên là $j_{0,1} = 2.40483$, $j_{1,1} = 3.83171$ và $j_{2,1} = 5.13562$.
 :::
 
-::: theorem thm:psv-disc (Các hàm riêng của hình tròn)
+::: theorem thm:psv-disc (Các hàm riêng của hình tròn) {lean="none: Mathlib has no Bessel functions and no zeros of them"}
 1. Với mỗi số nguyên $m \ge 0$, các hàm $R_{m,k}(r) = J_m(j_{m,k} r)$, $k \ge 1$, trực giao và đầy đủ trong không gian $H$ gồm các hàm $f$ trên $(0, 1)$ có $\int_0^1 f^2 \, r \, dr < \infty$, với tích vô hướng $\int_0^1 f g \, r \, dr$. Hơn nữa
 $$ \int_0^1 J_m(j_{m,k} r)^2 \, r \, dr = \tfrac12 J_{m+1}(j_{m,k})^2 . $$ {#eq:psv-bessel-norm}
 2. Các hàm $J_m(j_{m,k} r) \cos m\theta$ với $m \ge 0$ và $J_m(j_{m,k} r) \sin m\theta$ với $m \ge 1$, trong đó $k \ge 1$, trực giao và đầy đủ trong $L^2(B)$.
@@ -44,7 +44,7 @@ $$ (r u')' = \frac{m^2}{r} u - r f , \qquad u(1) = 0 . $$ {#eq:psv-disc-ode}
 
 *Dáng điệu tại $0$.* Hàm $u$ bị chặn. Khi $m \ge 1$, tích phân thứ nhất trong @eq:psv-disc-solve không vượt quá $r^{m+1} \lVert f \rVert$. Tích phân thứ hai không vượt quá $\big( \int_r^1 s^{1-2m} ds \big)^{1/2} \lVert f \rVert$. Đại lượng này không vượt quá $r^{1-m} \lVert f \rVert$ khi $m \ge 2$ và $|\log r|^{1/2} \lVert f \rVert$ khi $m = 1$. Khi $m = 0$, ta dùng $r |\log r| \le 1$ và $\int_0^1 s \log^2 s \, ds < \infty$.
 
-*Bước 2.* Ta có $0 \le G_m \le \frac{1}{2m}$ khi $m \ge 1$, và $\int_0^1 \int_0^1 \log^2 (\max(r, s)) \, r s \, dr \, ds < \infty$. Ánh xạ $f \mapsto \sqrt r f$ biến $H$ lên $L^2(0, 1)$ và bảo toàn chuẩn. Nó biến $A_m$ thành toán tử tích phân với nhân $\sqrt{rs} \, G_m(r, s)$, một nhân khả tích bình phương, thực và đối xứng. Vậy $A_m$ tự liên hợp, và nó compact theo @thm:cst-hilbert-schmidt-kernel và @prop:cst-hs-compact. Nếu $A_m f = 0$ thì @eq:psv-disc-ode cho $r f = 0$ hầu khắp nơi, nên $f = 0$. Do đó $A_m$ đơn ánh.
+*Bước 2.* Ta có $0 \le G_m \le \frac{1}{2m}$ khi $m \ge 1$, và $\int_0^1 \int_0^1 \log^2 (\max(r, s)) \, r s \, dr \, ds < \infty$. Ánh xạ $f \mapsto \sqrt r f$ biến $H$ lên $L^2(0, 1)$ và bảo toàn chuẩn. Nó biến $A_m$ thành toán tử tích phân với nhân $\sqrt{rs} \, G_m(r, s)$, một nhân bình phương khả tích, thực và đối xứng. Vậy $A_m$ tự liên hợp, và nó compact theo @thm:cst-hilbert-schmidt-kernel và @prop:cst-hs-compact. Nếu $A_m f = 0$ thì @eq:psv-disc-ode cho $r f = 0$ hầu khắp nơi, nên $f = 0$. Do đó $A_m$ đơn ánh.
 
 *Bước 3, mỗi hàm riêng là một $R_{m,k}$ nào đó.* Cho $A_m f = \mu f$ với $f \ne 0$. Khi đó $\mu \ne 0$, và $f = \frac1\mu A_m f$ bị chặn và liên tục. Theo @eq:psv-disc-ode, hàm này thuộc lớp $C^2$ trên $(0, 1]$ và giải @eq:psv-radial với $\lambda = \frac1\mu$, và $f(1) = 0$. Một nghiệm của @eq:psv-radial là chuỗi lũy thừa
 $$ f_1(r) = r^m \sum_{i=0}^\infty \frac{m!}{i! \, (i + m)!} \Big( -\frac{\lambda r^2}{4} \Big)^i . $$ {#eq:psv-regular-solution}
