@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir çalışma nadiren tek bir aralık bildirir. Ana üç pil markasını ikişer ikişer karşılaştırabilir, bir anket yirmi bölgenin her biri için bir oran verebilir, bir modelin de birkaç parametresi olabilir. @ex:cint-hundred, birçok $\%95$'lik aralık arasında bazılarının ıskaladığını gösterdi. Bu kısım birlikte doğru olan aralıklar verir.
+Bir çalışma nadiren tek bir aralık bildirir. Ayşe üç pil markasını ikişer ikişer karşılaştırabilir, bir anket yirmi bölgenin her biri için bir oran verebilir, bir modelin de birkaç parametresi olabilir. @ex:cint-hundred, birçok $\%95$'lik aralık arasında bazılarının ıskaladığını gösterdi. Bu kısım birlikte doğru olan aralıklar verir.
 
 $\theta_1, \ldots, \theta_k$ parametreler olsun ve $C_1, \ldots, C_k$ aynı veriden hesaplanan kümeler olsun. Bütün kümelerin aynı anda kendi parametrelerini kapsama olasılığına ailenin **eşzamanlı kapsama** (simultaneous coverage) olasılığı denir:
 $$ P_\theta(\theta_1 \in C_1, \ldots, \theta_k \in C_k) , $$

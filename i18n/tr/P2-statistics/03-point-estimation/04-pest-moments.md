@@ -66,7 +66,7 @@ Gama modelinde, ortalama ve varyans cinsinden moment dönüşümü $(0, \infty)^
 Teorem hatanın büyüklüğü hakkında bir şey söylemez. Düzgün modelde hem $2\bar X_n$ hem $\frac{n+1}{n} M_n$ tutarlıdır, ama ilkinin hatası $\frac{1}{\sqrt n}$, ikincinin hatası $\frac1n$ mertebesindedir.
 
 ::: pitfall pit:pest-moments-outside (Bir moment kestirimi veriyle çelişebilir)
-$(0, \theta)$ üzerinde düzgün modelde Ana 0.2, 0.3 ve 2.0 değerlerini gözlüyor. Momentler yöntemi $\hat\theta = 2\bar X_3 = 2 \cdot \frac{2.5}{3} \approx 1.67$ verir. Ama gözlemlerden biri 2.0'dır, bu yüzden kesinlikle $\theta \ge 2$'dir. Bu kestirim, model altında olanaksızdır. Yöntem ortalamaları eşleştirir ve dağılımın desteğini yok sayar. Bir kestirimin parametrenin olası bir değeri olduğunu ve veriyle tutarlı olduğunu her zaman kontrol edin.
+$(0, \theta)$ üzerinde düzgün modelde Ayşe 0.2, 0.3 ve 2.0 değerlerini gözlüyor. Momentler yöntemi $\hat\theta = 2\bar X_3 = 2 \cdot \frac{2.5}{3} \approx 1.67$ verir. Ama gözlemlerden biri 2.0'dır, bu yüzden kesinlikle $\theta \ge 2$'dir. Bu kestirim, model altında olanaksızdır. Yöntem ortalamaları eşleştirir ve dağılımın desteğini yok sayar. Bir kestirimin parametrenin olası bir değeri olduğunu ve veriyle tutarlı olduğunu her zaman kontrol edin.
 :::
 
 Yöntem ayrıca moment dönüşümünün birebir olmasını ister. $\Theta = (0, 1) \times \mathbb{R}^2$ olan Tom'un karışımı için dönüşüm birebir değildir, çünkü etiketler yer değiştirebilir.

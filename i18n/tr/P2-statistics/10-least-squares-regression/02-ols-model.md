@@ -53,7 +53,7 @@ Anscombe'un ikinci veri kümesi. (a) Veri, en küçük kareler doğrusu ve en k�
 Bir regresör bir grubu işaretleyebilir. Bir gruptaki gözlemler için elemanı 1, diğerleri için 0 olan sütuna **gösterge regresörü** (indicator regressor) denir. Katsayısı, diğer regresörler sabit tutulduğunda grubun ortalaması ile diğerlerinin ortalaması arasındaki farktır.
 
 ::: example ex:ols-indicator (İki grup bir regresyon olarak)
-Ana altı fide yetiştiriyor: üçü gübresiz, boyları 4, 5 ve 6 cm. Üçü gübreli, boyları 7, 8 ve 9 cm. Gübreli fide için $d_i = 1$, diğerleri için $d_i = 0$ olsun ve $Y_i = \beta_0 + \beta_1 d_i + \varepsilon_i$ modelini uydurun. $n = 6$ bitkiden $n_1 = 3$ tanesi gübreli olduğu için şu bulunur:
+Ayşe altı fide yetiştiriyor: üçü gübresiz, boyları 4, 5 ve 6 cm. Üçü gübreli, boyları 7, 8 ve 9 cm. Gübreli fide için $d_i = 1$, diğerleri için $d_i = 0$ olsun ve $Y_i = \beta_0 + \beta_1 d_i + \varepsilon_i$ modelini uydurun. $n = 6$ bitkiden $n_1 = 3$ tanesi gübreli olduğu için şu bulunur:
 $$ X^{\mathsf T}X = \begin{bmatrix} 6 & 3 \\ 3 & 3 \end{bmatrix} , \qquad X^{\mathsf T}\mathbf{y} = \begin{bmatrix} 39 \\ 24 \end{bmatrix} , $$
 Normal denklemler $\hat\beta_0 = 5$ ve $\hat\beta_1 = 3$ verir. Sabit terim gübresiz bitkilerin ortalamasıdır, eğim ise iki ortalamanın farkıdır. Tek göstergeli bir regresyon iki grubu karşılaştırır.
 :::

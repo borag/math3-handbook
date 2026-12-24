@@ -9,7 +9,7 @@ reviewed_by: ""
 Birçok çalışma iki grubu karşılaştırır: yeni bir işlem ile eski bir işlem, iki makine, iki marka. İlgilenilen parametre, ortalamaların farkı $\mu_1 - \mu_2$ ya da varyansların oranıdır. Tasarım önemlidir. Bağımsız iki örneklem için bir aralık, eşleştirilmiş veriler için başka bir aralık gerekir.
 
 ::: example ex:cint-batteries (İki marka pil)
-Ana, iki markanın şarj edilebilir pillerini aynı fotoğraf makinesinde bitene kadar çalıştırır ve saatleri kaydeder. Değerler, sabit bir tohumla normal dağılımlardan simüle edilmiştir. A markası, $m = 8$ pil:
+Ayşe, iki markanın şarj edilebilir pillerini aynı fotoğraf makinesinde bitene kadar çalıştırır ve saatleri kaydeder. Değerler, sabit bir tohumla normal dağılımlardan simüle edilmiştir. A markası, $m = 8$ pil:
 $$ 18.4, \; 20.5, \; 16.2, \; 22.8, \; 21.3, \; 19.4, \; 19.4, \; 20.6 . $$
 B markası, $n = 10$ pil:
 $$ 16.7, \; 16.8, \; 19.7, \; 19.0, \; 17.3, \; 17.2, \; 18.0, \; 15.7, \; 16.3, \; 19.1 . $$
@@ -17,7 +17,7 @@ Ortalamalar $\bar x = 19.825$ ve $\bar y = 17.580$, örneklem varyansları $s_1^
 :::
 
 ::: figure fig:cint-two-sample {fig=p2-cint-two-sample width=1}
-Ana'nın pil saatleri nokta grafikleri olarak: üstte A markası, altta B markası; iki ortalama kısa dikey çubuklarla gösterilmiştir. Bunların altında, $\mu_1 - \mu_2$ için $\%95$'lik birleştirilmiş aralık $[0.59, 3.90]$ ve Welch aralığı $[0.46, 4.03]$, 2.245 kestirimiyle birlikte verilmiştir.
+Ayşe'nin pil saatleri nokta grafikleri olarak: üstte A markası, altta B markası; iki ortalama kısa dikey çubuklarla gösterilmiştir. Bunların altında, $\mu_1 - \mu_2$ için $\%95$'lik birleştirilmiş aralık $[0.59, 3.90]$ ve Welch aralığı $[0.46, 4.03]$, 2.245 kestirimiyle birlikte verilmiştir.
 :::
 
 ## Eşit varyanslar
@@ -39,7 +39,7 @@ Bu, $\mu_1 - \mu_2$'ye göre azalan bir pivottur ve aralığı @thm:cint-pivot-i
 ::: lean thm:cint-two-sample-t
 :::
 
-Ana'nın verileri için $s_p^2 = \frac{7 \cdot 3.945 + 9 \cdot 1.753}{16} = 2.712$ olur. Buradan $s_p = 1.647$ ve standart hata $1.647 \sqrt{\frac18 + \frac1{10}} = 0.781$ bulunur. $t_{16, 0.025} = 2.120$ ile aralık $2.245 \pm 1.656 = [0.59, 3.90]$ saattir. A markası daha uzun dayanıyor; fark yarım saat ile dört saat arasında bir yerde.
+Ayşe'nin verileri için $s_p^2 = \frac{7 \cdot 3.945 + 9 \cdot 1.753}{16} = 2.712$ olur. Buradan $s_p = 1.647$ ve standart hata $1.647 \sqrt{\frac18 + \frac1{10}} = 0.781$ bulunur. $t_{16, 0.025} = 2.120$ ile aralık $2.245 \pm 1.656 = [0.59, 3.90]$ saattir. A markası daha uzun dayanıyor; fark yarım saat ile dört saat arasında bir yerde.
 
 ## Eşit olmayan varyanslar
 
@@ -51,13 +51,13 @@ $$ \nu = \frac{W^4}{\frac{(S_1^2/m)^2}{m - 1} + \frac{(S_2^2/n)^2}{n - 1}} . $$
 $\frac{\bar X - \bar Y - (\mu_1 - \mu_2)}{W}$ değişkeninin dağılımı $t(\nu)$'ye yakındır ve $\bar X - \bar Y \pm t_{\nu, \alpha/2} W$ aralığının düzeyi $1 - \alpha$'ya yakındır.
 :::
 
-Bunu ispatsız veriyoruz. Fikir, $W^2$'nin ortalamasını ve varyansını bir $\chi^2(\nu)$ değişkeninin bir katının ortalaması ve varyansına eşitlemektir. Kaynaklar notlarda verilmiştir. $\nu$ sayısının tam sayı olması gerekmez ve $\min(m, n) - 1$ ile $m + n - 2$ arasında yer alır. Bu aralığa **Welch aralığı** (Welch interval) denir. Ana'nın verileri için $w = 0.818$ ve $\nu = 11.7$ olur. Böylece $t_{\nu, 0.025} = 2.185$ ve aralık $[0.46, 4.03]$ bulunur. Birleştirilmiş aralıktan biraz daha geniştir, çünkü A markasının varyansı daha büyük, örneklemi daha küçüktür. Birçok program Welch aralığını varsayılan olarak kullanır. Varyanslar eşitken az şey kaybettirir, eşit değilken daha güvenlidir.
+Bunu ispatsız veriyoruz. Fikir, $W^2$'nin ortalamasını ve varyansını bir $\chi^2(\nu)$ değişkeninin bir katının ortalaması ve varyansına eşitlemektir. Kaynaklar notlarda verilmiştir. $\nu$ sayısının tam sayı olması gerekmez ve $\min(m, n) - 1$ ile $m + n - 2$ arasında yer alır. Bu aralığa **Welch aralığı** (Welch interval) denir. Ayşe'nin verileri için $w = 0.818$ ve $\nu = 11.7$ olur. Böylece $t_{\nu, 0.025} = 2.185$ ve aralık $[0.46, 4.03]$ bulunur. Birleştirilmiş aralıktan biraz daha geniştir, çünkü A markasının varyansı daha büyük, örneklemi daha küçüktür. Birçok program Welch aralığını varsayılan olarak kullanır. Varyanslar eşitken az şey kaybettirir, eşit değilken daha güvenlidir.
 
 ## İki varyansın oranı
 
 Yayılımları karşılaştırmak için $\frac{S_1^2 / \sigma_1^2}{S_2^2 / \sigma_2^2}$ pivotu kullanılır; @def:sdist-f gereğince bu pivotun dağılımı $F(m - 1, n - 1)$'dir. Bu pivot, $\frac{\sigma_1^2}{\sigma_2^2}$ için şu aralığı verir:
 $$ \Bigl[ \frac{S_1^2}{S_2^2} \frac{1}{F_{m-1, n-1, \alpha/2}}, \; \frac{S_1^2}{S_2^2} F_{n-1, m-1, \alpha/2} \Bigr] $$
-Sağ uçta $\frac{1}{F_{m-1,n-1,1-\alpha/2}} = F_{n-1,m-1,\alpha/2}$ eşitliği kullanılmıştır (@prop:sdist-t-squared-f). Ana'nın verilerinde oran $\frac{3.945}{1.753} = 2.25$, $F_{7,9,0.025} = 4.197$ ve $F_{9,7,0.025} = 4.823$ değerleri $[0.54, 10.85]$ aralığını verir. Aralık 1'i içerir, bu yüzden bu küçük örneklemler yayılımların farklı olup olmadığını ayırt edemez. $\sigma^2$ için olan aralık gibi bu aralık da normalliğe güçlü biçimde bağlıdır.
+Sağ uçta $\frac{1}{F_{m-1,n-1,1-\alpha/2}} = F_{n-1,m-1,\alpha/2}$ eşitliği kullanılmıştır (@prop:sdist-t-squared-f). Ayşe'nin verilerinde oran $\frac{3.945}{1.753} = 2.25$, $F_{7,9,0.025} = 4.197$ ve $F_{9,7,0.025} = 4.823$ değerleri $[0.54, 10.85]$ aralığını verir. Aralık 1'i içerir, bu yüzden bu küçük örneklemler yayılımların farklı olup olmadığını ayırt edemez. $\sigma^2$ için olan aralık gibi bu aralık da normalliğe güçlü biçimde bağlıdır.
 
 ## Eşleştirilmiş veriler
 

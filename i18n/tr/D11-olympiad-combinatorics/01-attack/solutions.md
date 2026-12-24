@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:atk-read
 1. On kişi var. Bir kişi kendi elini ya da eşinin elini sıkmaz, bu yüzden en çok $10 - 2 = 8$ el kalır. 9 el sıkmak için bir kişinin eşinin elini sıkması gerekirdi.
 2. Bayan Smith 3 el sıkmıştır, @prop:atk-handshake ile $n = 3$ için. Cevaplar $0, 1, \dots, 6$'dır. İspattaki gibi, 6 ile 0 eştir. Onlar eve gidince 5 ile 1, daha küçük partinin 4'ü ve 0'ı olur, yani onlar da eştir. Böylece 6'nın eşi 0, 5'in eşi 1'dir.
-3. Hayır. Davetli tek bir çift olan Ana ve Bob varsa ve eşlerle ilgili bir kural yoksa, her kişi en çok 3 el sıkabilir. Ana, Bob'un ve Bay Smith'in elini sıkarsa Bayan Smith, Ana ve Bob'un cevapları $0, 2, 1$ olur. Bunun yerine herkes herkesin elini sıkarsa, yalnızca Ana ile Bob sıkmaz ve Bay Smith Bob'un elini sıkmazsa cevaplar $3, 2, 1$ olur. Bayan Smith ilk partide 0, ikinci partide 3 demiştir, bu yüzden sorunun tek bir cevabı yoktur. Eşlerle ilgili kural ispatta “8 ile 0 eştir” adımında kullanılır.
+3. Hayır. Davetli tek bir çift olan Ayşe ve Bob varsa ve eşlerle ilgili bir kural yoksa, her kişi en çok 3 el sıkabilir. Ayşe, Bob'un ve Bay Smith'in elini sıkarsa Bayan Smith, Ayşe ve Bob'un cevapları $0, 2, 1$ olur. Bunun yerine herkes herkesin elini sıkarsa, yalnızca Ayşe ile Bob sıkmaz ve Bay Smith Bob'un elini sıkmazsa cevaplar $3, 2, 1$ olur. Bayan Smith ilk partide 0, ikinci partide 3 demiştir, bu yüzden sorunun tek bir cevabı yoktur. Eşlerle ilgili kural ispatta “8 ile 0 eştir” adımında kullanılır.
 :::
 
 ::: answer chk:atk-small-cases

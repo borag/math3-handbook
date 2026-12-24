@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ana, eğri bir madenî parayı 10 kez atıyor ve 3 tura geliyor. Tura gelme olasılığı $p$ için en iyi tahmini nedir? $\frac{3}{10}$ kesri ilk cevaptır. Laplace kuralı bir tura ve bir yazı ekler ve $\frac{4}{12}$ verir. Üçüncü bir kural $\frac{3 + \sqrt{10}/2}{10 + \sqrt{10}} \approx 0.348$ verir. Her kural verinin bir fonksiyonudur ve her biri hata yapar, çünkü veri rastgeledir. @fig:pest-opening içindeki resim, her kuralın hata kareler ortalamasını gerçek $p$'nin bir fonksiyonu olarak gösterir. $p$, 0'a ya da 1'e yakınken en iyi kural kesirdir. $p$, $\frac12$'ye yakınken en iyi kural üçüncü kuraldır. Her $p$ için en iyi olan bir kural yoktur.
+Ayşe, eğri bir madenî parayı 10 kez atıyor ve 3 tura geliyor. Tura gelme olasılığı $p$ için en iyi tahmini nedir? $\frac{3}{10}$ kesri ilk cevaptır. Laplace kuralı bir tura ve bir yazı ekler ve $\frac{4}{12}$ verir. Üçüncü bir kural $\frac{3 + \sqrt{10}/2}{10 + \sqrt{10}} \approx 0.348$ verir. Her kural verinin bir fonksiyonudur ve her biri hata yapar, çünkü veri rastgeledir. @fig:pest-opening içindeki resim, her kuralın hata kareler ortalamasını gerçek $p$'nin bir fonksiyonu olarak gösterir. $p$, 0'a ya da 1'e yakınken en iyi kural kesirdir. $p$, $\frac12$'ye yakınken en iyi kural üçüncü kuraldır. Her $p$ için en iyi olan bir kural yoktur.
 
 ::: figure fig:pest-opening {fig=p2-pest-opening width=1}
 $n = 10$ atışta $X$ tura gelmesine göre $p$'nin üç kestiricisinin hata kareler ortalamaları, gerçek $p$'ye karşı. Dikey eksen hatanın 100 katını gösterir. Eğriler kesişir: her kestirici bazı $p$ değerleri için en iyisidir.

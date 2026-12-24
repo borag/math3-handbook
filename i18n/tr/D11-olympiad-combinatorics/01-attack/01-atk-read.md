@@ -46,9 +46,9 @@ Dönüm noktası budur. Uç cevaplar olan 8 ile 0 bize en çok şeyi söylüyor 
 
 ## Önce daha küçük bir partiyi çözün
 
-On kişiyle devam etmeden önce aynı problemi daha küçük bir parti için çözelim. Bay ve Bayan Smith bir çifti, Ana ile Bob'u davet ediyor ve Bay Smith dışındaki üç kişi üç farklı cevap veriyor. Her kişi en çok $4 - 2 = 2$ el sıkabilir, yani cevaplar $0$, $1$ ve $2$'dir.
+On kişiyle devam etmeden önce aynı problemi daha küçük bir parti için çözelim. Bay ve Bayan Smith bir çifti, Ayşe ile Bob'u davet ediyor ve Bay Smith dışındaki üç kişi üç farklı cevap veriyor. Her kişi en çok $4 - 2 = 2$ el sıkabilir, yani cevaplar $0$, $1$ ve $2$'dir.
 
-Yukarıdaki argümana göre 2 diyen kişi ile 0 diyen kişi eştir. Bayan Smith'in eşi cevap vermeyen Bay Smith'tir, bu yüzden Bayan Smith ne 2'dir ne de 0. O hâlde Ana ile Bob 2 ve 0 demiştir, Bayan Smith 1 demiştir. Böyle bir partinin var olduğunu kontrol edin: Ana, Bay ve Bayan Smith'in elini sıksın. O zaman Ana 2, Bob 0, Bayan Smith 1 ve Bay Smith 1 el sıkmış olur.
+Yukarıdaki argümana göre 2 diyen kişi ile 0 diyen kişi eştir. Bayan Smith'in eşi cevap vermeyen Bay Smith'tir, bu yüzden Bayan Smith ne 2'dir ne de 0. O hâlde Ayşe ile Bob 2 ve 0 demiştir, Bayan Smith 1 demiştir. Böyle bir partinin var olduğunu kontrol edin: Ayşe, Bay ve Bayan Smith'in elini sıksın. O zaman Ayşe 2, Bob 0, Bayan Smith 1 ve Bay Smith 1 el sıkmış olur.
 
 Davet edilen iki çiftle cevaplar $0, 1, 2, 3, 4$ olur. 4 ile 0 eştir ve ikisi de Bayan Smith değildir. Şimdi ikinci fikir geliyor. 4 diyen kişi, eşi olan 0 dışında herkesin elini sıkmıştır. Bu çifti eve gönderirsek kalan herkes tam olarak bir el sıkışma kaybeder: 4 diyenle olanı. Kalanlardan hiçbiri 0 ile el sıkışmamıştı. Kalan ve sorulan üç kişinin cevapları $1, 2, 3$ idi ve bunlar $0, 1, 2$ olur. Bu, tek bir çiftin davet edildiği ve çözdüğümüz partidir: Bayan Smith küçük partide 1 el sıkmıştı, o hâlde iki çiftli partide 2 el sıkmıştır.
 

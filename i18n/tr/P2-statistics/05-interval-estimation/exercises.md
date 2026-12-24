@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:cint-t-data {level=1}
-@ex:cint-batteries içindeki Ana'nın on pilinden B markasının ortalama ömrü için $\%95$'lik $t$ aralığını bulun. Bu aralığı A markasının $t$ aralığıyla karşılaştırın. Böyle iki aralık üst üste biniyorsa, ortalamaların eşit olabileceği sonucu çıkar mı?
+@ex:cint-batteries içindeki Ayşe'nin on pilinden B markasının ortalama ömrü için $\%95$'lik $t$ aralığını bulun. Bu aralığı A markasının $t$ aralığıyla karşılaştırın. Böyle iki aralık üst üste biniyorsa, ortalamaların eşit olabileceği sonucu çıkar mı?
 :::
 
 ::: exercise exr:cint-variance {level=1}

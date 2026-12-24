@@ -50,7 +50,7 @@ istatistiği $t(m+n-2)$ dağılımına sahiptir. $|T| > t_{m+n-2, \alpha/2}$ old
 ::: lean prop:hyt-two-sample
 :::
 
-Buna **iki örneklem t testi** (two-sample t test) denir. Ana'nın pilleri için (@ex:cint-batteries) ortalamalar 19.825 ve 17.580 saattir ve $s_p^2 = \frac{7 \cdot 3.945 + 9 \cdot 1.753}{16} = 2.712$ bulunur. Böylece şu elde edilir:
+Buna **iki örneklem t testi** (two-sample t test) denir. Ayşe'nin pilleri için (@ex:cint-batteries) ortalamalar 19.825 ve 17.580 saattir ve $s_p^2 = \frac{7 \cdot 3.945 + 9 \cdot 1.753}{16} = 2.712$ bulunur. Böylece şu elde edilir:
 $$ t = \frac{2.245}{\sqrt{2.712 \cdot (\frac18 + \frac1{10})}} = 2.874 , $$
 Serbestlik derecesi 16, p-değeri 0.0110'dur. 0.05 düzeyinde A markası daha uzun dayanır.
 

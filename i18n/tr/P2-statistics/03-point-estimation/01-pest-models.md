@@ -33,7 +33,7 @@ $X$, $P_\theta$ dağılımına sahip olduğunda bir olasılığı $P_\theta(X \i
 Bu modeller bölümde birçok kez geri gelir.
 
 1. Normal model. $X = (X_1, \dots, X_n)$ ve $X_i$'ler $\mathcal{N}(\mu, \sigma^2)$ dağılımıyla (@def:normal-law) bağımsızdır. Parametre $\theta = (\mu, \sigma^2)$ ve $\Theta = \mathbb{R} \times (0, \infty)$'dur.
-2. Bernoulli modeli. $X_i$'ler $\operatorname{Bernoulli}(p)$ dağılımıyla (@def:bernoulli) bağımsızdır ve $\Theta = [0, 1]$'dir. Ana'nın madenî parası, $n = 10$ ile bu modeldir.
+2. Bernoulli modeli. $X_i$'ler $\operatorname{Bernoulli}(p)$ dağılımıyla (@def:bernoulli) bağımsızdır ve $\Theta = [0, 1]$'dir. Ayşe'nin madenî parası, $n = 10$ ile bu modeldir.
 3. Poisson ve üstel modeller. $X_i$'ler $\operatorname{Poisson}(\lambda)$ dağılımıyla (@def:poisson) ya da $\lambda$ hızlı üstel dağılımla (@def:exponential-law) bağımsızdır. İkisinde de $\Theta = (0, \infty)$'dur.
 4. Düzgün model. $X_i$'ler bağımsızdır ve $(0, \theta)$ üzerinde düzgündür (@def:uniform-law), $\Theta = (0, \infty)$'dur.
 5. Seri numarası modeli. Bir fabrika makinelerine $1, 2, \dots, N$ numaralarını veriyor. Geri koymadan, rastgele seçilmiş $n$ numara görüyoruz. Parametre $N$'dir ve $\Theta = \{n, n + 1, \dots\}$'dir.

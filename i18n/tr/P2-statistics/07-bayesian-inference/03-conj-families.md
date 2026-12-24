@@ -69,11 +69,11 @@ $$ \pi(\mu \mid x) \propto \exp\Big( -\frac{(\mu - \mu_0)^2}{2\tau_0^2} - \frac{
 Bir varyansın çarpmaya göre tersine kesinlik denir. Teorem kesinliklerin toplandığını söyler: sonsal kesinlik, önsel kesinlik ile $\bar x$'in $\frac{n}{\sigma^2}$ kesinliğinin toplamıdır. Sonsal ortalama, $\mu_0$ ile $\bar x$'in kesinlikleriyle ağırlıklandırılmış ortalamasıdır.
 
 ::: example ex:conj-rice (Pirinç torbaları)
-Bir makine pirinç torbalarını doldurur ve bir torbanın ağırlığı, standart sapması $\sigma = 4$ g olarak bilinen normal bir dağılıma sahiptir. Ana'nın $\mu$ ortalaması için önseli $\operatorname{N}(1000, 3^2)$ g'dir. Dokuz torbanın ortalama ağırlığı $\bar x = 1004.2$ g'dir. Kesinlikler $\frac19 = 0.111$ ve $\frac{9}{16} = 0.5625$'tir; toplamları $0.674$'tür. Böylece $\tau_n^2 = 1.485$, $\tau_n = 1.22$ g ve $\mu_n = 0.165 \cdot 1000 + 0.835 \cdot 1004.2 = 1003.51$ g olur (@fig:conj-normal-normal).
+Bir makine pirinç torbalarını doldurur ve bir torbanın ağırlığı, standart sapması $\sigma = 4$ g olarak bilinen normal bir dağılıma sahiptir. Ayşe'nin $\mu$ ortalaması için önseli $\operatorname{N}(1000, 3^2)$ g'dir. Dokuz torbanın ortalama ağırlığı $\bar x = 1004.2$ g'dir. Kesinlikler $\frac19 = 0.111$ ve $\frac{9}{16} = 0.5625$'tir; toplamları $0.674$'tür. Böylece $\tau_n^2 = 1.485$, $\tau_n = 1.22$ g ve $\mu_n = 0.165 \cdot 1000 + 0.835 \cdot 1004.2 = 1003.51$ g olur (@fig:conj-normal-normal).
 :::
 
 ::: figure fig:conj-normal-normal {fig=p2-conj-normal-normal width=0.8}
-Ana'nın pirinç torbaları. $\operatorname{N}(1000, 9)$ önseli (kesikli çizgi), dokuz torbadan $\mu$ için olabilirlik fonksiyonu, yani $\operatorname{N}(1004.2, \frac{16}{9})$ yoğunluğu (noktalı çizgi) ve $\operatorname{N}(1003.51, 1.485)$ sonsal dağılımı (sürekli çizgi). Kesinlikler toplandığı için sonsal dağılım ikisinden de daha dardır.
+Ayşe'nin pirinç torbaları. $\operatorname{N}(1000, 9)$ önseli (kesikli çizgi), dokuz torbadan $\mu$ için olabilirlik fonksiyonu, yani $\operatorname{N}(1004.2, \frac{16}{9})$ yoğunluğu (noktalı çizgi) ve $\operatorname{N}(1003.51, 1.485)$ sonsal dağılımı (sürekli çizgi). Kesinlikler toplandığı için sonsal dağılım ikisinden de daha dardır.
 :::
 
 ## Birkaç kategori

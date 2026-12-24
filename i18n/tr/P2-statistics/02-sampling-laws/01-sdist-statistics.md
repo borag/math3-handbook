@@ -89,7 +89,7 @@ Ortalaması 1 olan üstel dağılımdan, $n = 1, 4, 16$ büyüklüğünde 20 000
 Bu olgulardan ikisi her dağılım için geçerlidir: $\overline{X}$'in ortalaması $\mu$'da kalır ve standart sapması $\frac{\sigma}{\sqrt n}$'dir. Biçim ise farklıdır. Merkezî limit teoremi (@thm:clt) gereğince normal biçime yaklaşır, ama her sabit $n$ için örneklemin dağılımına bağlıdır. Bir dağılım ailesi için biçim her $n$ için kesin olarak bilinir: $X_i$ değişkenleri normalse $\overline{X}$ de normaldir. Bölümün geri kalanı normal örneklemler için kesin dağılımları bulur, sonra @sec:sdist-large-samples kısmında herhangi bir dağılımdan gelen büyük örneklemlere döner.
 
 ::: check chk:sdist-statistics
-1. Ana'nın sınıfındaki boyların bilinmeyen ortalaması $\mu$'dur. Şunlardan hangileri istatistiktir: $\overline{X}$, $\overline{X} - \mu$, $\max_i X_i - \min_i X_i$, $\frac{\overline{X}}{S}$?
+1. Ayşe'nin sınıfındaki boyların bilinmeyen ortalaması $\mu$'dur. Şunlardan hangileri istatistiktir: $\overline{X}$, $\overline{X} - \mu$, $\max_i X_i - \min_i X_i$, $\frac{\overline{X}}{S}$?
 2. Bir dağılımda $\sigma = 12$'dir. $\overline{X}$'in standart hatasının en çok 1.5 olması için $n$ ne kadar büyük olmalıdır?
 3. Tom, $\sigma^2 = 10$ olan bir dağılımdan alınan 5 büyüklüğündeki örneklemler için $\frac1n \sum_i (X_i - \overline{X})^2$ değerini hesaplıyor. İstatistiğinin ortalaması nedir?
 :::

@@ -34,10 +34,10 @@ $E \bar R_i = \frac{N+1}{2}$ olduğundan bu, $E(\bar R_i - \frac{N+1}{2})^2$ de�
 :::
 
 ::: example ex:perm-three-groups (Üç gübre)
-Tom, Ana ve Kenji domates tarhlarında birer gübre deniyor ve her tarhın ürününü kilogram olarak kaydediyor (simülasyon, tohum 81):
+Tom, Ayşe ve Kenji domates tarhlarında birer gübre deniyor ve her tarhın ürününü kilogram olarak kaydediyor (simülasyon, tohum 81):
 
 - Tom: 21.1, 21.6, 18.6, 21.0, 22.5, 20.1;
-- Ana: 24.7, 24.3, 21.5, 23.3, 23.2;
+- Ayşe: 24.7, 24.3, 21.5, 23.3, 23.2;
 - Kenji: 26.2, 24.1, 19.9, 24.3, 24.9, 23.9.
 
 İki 24.3 değeri 13.5 ortalama rankını paylaşır. Rank toplamları 28, 53.5 ve 71.5'tir; bu yüzden rank ortalamaları, genel ortalama olan 9'a karşı 4.67, 10.70 ve 11.92'dir (@fig:perm-kruskal). Buradan $H = 6.99$ bulunur ve $\chi^2(2)$ dağılımı $e^{-H/2} = 0.030$ p-değerini verir. Rankların $B = 9999$ ile bir Monte Carlo permütasyon testi (tohum 82) 0.021 verir.

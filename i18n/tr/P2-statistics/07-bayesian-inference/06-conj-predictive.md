@@ -47,7 +47,7 @@ Sonsal dağılım $\operatorname{Beta}(16, 8)$ iken, 10 yeni tohumdaki çimlenme
 
 @thm:conj-normal-normal teoreminde yeni değer $Y = \mu + \varepsilon$ olsun; burada $\varepsilon \sim \operatorname{N}(0, \sigma^2)$, $\mu$'den ve verilerden bağımsızdır. Veriler verildiğinde $\mu \sim \operatorname{N}(\mu_n, \tau_n^2)$ olur ve iki bağımsız normal değişkenin toplamı normaldir. Böylece
 $$ Y \mid x \sim \operatorname{N}(\mu_n, \, \sigma^2 + \tau_n^2) . $$
-İki varyans toplanır: $\sigma^2$ yeni değerin gürültüsü için, $\tau_n^2$ ise $\mu$ hakkındaki belirsizlik için. Ana'nın bir sonraki pirinç torbası için (@ex:conj-rice) öngörü standart sapması $\sqrt{16 + 1.485} = 4.18$ g'dır ve $1003.51 \pm 8.20$ g aralığı, bir sonraki torbayı 0.95 olasılıkla içerir. Bu, Bayesçi bir [[prediction-interval|öngörü aralığı]]dır. $n \to \infty$ olduğunda $\tau_n^2 \to 0$ olur ve aralık $\mu \pm 1.96\sigma$'ya yakınsar.
+İki varyans toplanır: $\sigma^2$ yeni değerin gürültüsü için, $\tau_n^2$ ise $\mu$ hakkındaki belirsizlik için. Ayşe'nin bir sonraki pirinç torbası için (@ex:conj-rice) öngörü standart sapması $\sqrt{16 + 1.485} = 4.18$ g'dır ve $1003.51 \pm 8.20$ g aralığı, bir sonraki torbayı 0.95 olasılıkla içerir. Bu, Bayesçi bir [[prediction-interval|öngörü aralığı]]dır. $n \to \infty$ olduğunda $\tau_n^2 \to 0$ olur ve aralık $\mu \pm 1.96\sigma$'ya yakınsar.
 
 ## Üstel öngörü
 

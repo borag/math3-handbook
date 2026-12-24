@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:sdist-die-sample {level=1}
-Ana hilesiz bir zarı $n = 4$ kez atıyor. Dört sonucun ortalaması $\overline{X}$, örneklem varyansı $S^2$ olsun.
+Ayşe hilesiz bir zarı $n = 4$ kez atıyor. Dört sonucun ortalaması $\overline{X}$, örneklem varyansı $S^2$ olsun.
 
 1. $\mathbb{E}[\overline{X}]$, $\operatorname{Var}(\overline{X})$ ve $\mathbb{E}[S^2]$ değerlerini verin.
 2. $S^2$'nin alabileceği en büyük değer nedir ve bu değer hangi sonuçlar için elde edilir?

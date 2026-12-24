@@ -56,5 +56,5 @@ Normal veri için $\kappa = 0$'dır ve bu, @eq:sdist-var-s2 eşitliğidir. Üste
 ::: check chk:sdist-normal-sample
 1. $X_1, \ldots, X_{16}$ b.a.d. $\mathcal{N}(50, 64)$ olsun. $\overline{X}$ ve $\frac{15S^2}{64}$ değişkenlerinin dağılımlarını yazın. $\mathbb{E}[S^2]$ ve $\operatorname{Var}(S^2)$ nedir?
 2. İspatta sapmaları veren izdüşüm matrisi hangisidir ve izi nedir?
-3. Ana şöyle diyor: “Her örneklemde ortalama ile varyans, farklı şeyleri ölçtükleri için korelasyonsuzdur.” Onun yanıldığı bir dağılım verin.
+3. Ayşe şöyle diyor: “Her örneklemde ortalama ile varyans, farklı şeyleri ölçtükleri için korelasyonsuzdur.” Onun yanıldığı bir dağılım verin.
 :::

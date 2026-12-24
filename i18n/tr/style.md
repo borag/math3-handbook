@@ -91,7 +91,7 @@ Decided while fixing S1 to S6 (with S10 and S11), approved 2026-12-20. Use them 
   can:" is "Bu bölümün sonunda şunları yapabileceksiniz:"; then "-mak/-mek" items. A chapter of the book: "Bölüm 4'te", "(Bölüm 4)", "Bölüm 4 ve 5'te",
   never "4. bölümde". A figure: "@fig:x içindeki resme bakın", never "@fig:x şekline bakın". Game names are noun
   phrases ("Toplamı kapatma"), not imperatives.
-- **Names.** Ana and Ann are Ayşe in the school books ("Ana" means mother), Lan is Canan and Ben is Eren ("lan" is rude in Turkish and "ben" means "I"); also in the labels of pictures.
+- **Names.** Ana and Ann are Ayşe in all books ("Ana" means mother), Lan is Canan and Ben is Eren ("lan" is rude in Turkish and "ben" means "I"); also in the labels of pictures.
   In S21, @ex:mpr-games, Ben is Berk, because the letter B stands for the name. Not changed: real people (Ben Green, G. Lan), Ben-Or and the operator $\operatorname{Lan}$. Where the character Kim appears, do not use "kim/kimin" as a question word: "hangi çocuk",
   "hangisi".
 - **Place value.** Places: "birler / onlar / yüzler / binler basamağı", "onda birler / yüzde birler / binde birler

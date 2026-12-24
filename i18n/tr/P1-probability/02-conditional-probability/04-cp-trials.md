@@ -42,9 +42,9 @@ $W_1, W_2, \dots$ olayları ayrıktır ve geometrik seriye göre $\sum_{n \ge 1}
 $$\mathbb{P}(\text{hiç tura gelmemesi}) = \lim_{n \to \infty} (1 - p)^n = 0.$$
 
 ::: example ex:cp-taking-turns (Sırayla atmak)
-Ana ve Eren, $\mathbb{P}(\text{tura}) = p$ olan bir madenî parayı sırayla atıyor. Önce Ana atıyor ve ilk tura atan kazanıyor. Ana, ilk tura tek numaralı bir atışta gelirse kazanır. Bu yüzden şu eşitlik geçerlidir:
-$$\mathbb{P}(\text{Ana kazanır}) = \sum_{j=0}^{\infty} \mathbb{P}(W_{2j+1}) = \sum_{j=0}^{\infty} (1-p)^{2j} p = \frac{p}{1 - (1 - p)^2} = \frac{1}{2 - p}.$$
-Hilesiz bir madenî para için Ana $2/3$ olasılıkla kazanır. İlk atmak büyük bir avantajdır. $p$, $0$'a doğru azaldıkça oyun uzar, Ana'nın kazanma şansı $1/2$'ye doğru azalır ve ilk atmanın avantajı 0'a iner.
+Ayşe ve Eren, $\mathbb{P}(\text{tura}) = p$ olan bir madenî parayı sırayla atıyor. Önce Ayşe atıyor ve ilk tura atan kazanıyor. Ayşe, ilk tura tek numaralı bir atışta gelirse kazanır. Bu yüzden şu eşitlik geçerlidir:
+$$\mathbb{P}(\text{Ayşe kazanır}) = \sum_{j=0}^{\infty} \mathbb{P}(W_{2j+1}) = \sum_{j=0}^{\infty} (1-p)^{2j} p = \frac{p}{1 - (1 - p)^2} = \frac{1}{2 - p}.$$
+Hilesiz bir madenî para için Ayşe $2/3$ olasılıkla kazanır. İlk atmak büyük bir avantajdır. $p$, $0$'a doğru azaldıkça oyun uzar, Ayşe'nin kazanma şansı $1/2$'ye doğru azalır ve ilk atmanın avantajı 0'a iner.
 :::
 
 ## Başka denemeler {#sec:cp-other-trials}

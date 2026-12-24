@@ -90,7 +90,7 @@ Paket $\psi$ ve $\psi'$ fonksiyonlarını $x \ge 10$ olana kadar $\psi(x) = \psi
 ## Birkaç yerel maksimum
 
 ::: example ex:mle-cauchy
-Ana'nın, merkezi bilinmeyen $\theta$ ve ölçeği 1 olan bir [[cauchy-distribution|Cauchy dağılımından]] (@def:cauchy-law) altı ölçümü var: $-5.1$, $-4.3$, $0.2$, $0.9$, $6.4$ ve $7.0$. Bir sabit farkıyla log-olabilirlik şudur:
+Ayşe'nin, merkezi bilinmeyen $\theta$ ve ölçeği 1 olan bir [[cauchy-distribution|Cauchy dağılımından]] (@def:cauchy-law) altı ölçümü var: $-5.1$, $-4.3$, $0.2$, $0.9$, $6.4$ ve $7.0$. Bir sabit farkıyla log-olabilirlik şudur:
 $$ \ell(\theta) = -\sum_{i=1}^6 \ln\big(1 + (x_i - \theta)^2\big) . $$
 @fig:mle-cauchy içindeki resimde, her çiftin yakınında birer tane olmak üzere, $-4.21$, $0.509$ ve $6.343$ yakınında üç yerel maksimum görülür. Ortadaki global maksimumdur ve orada $\ell = -14.24$'tür. $\theta_0 = 9$ noktasından başlatılan Newton yöntemi, $\ell = -17.06$ olan $6.343$ noktasında durur. $I_6 = 6 \cdot \frac12 = 3$ ile Fisher skorlama da öyle. Örneklem ortancası $0.55$ noktasından başlatılırsa ikisi de $0.509$ değerine ulaşır.
 :::
