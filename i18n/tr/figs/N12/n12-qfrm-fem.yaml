@@ -1,0 +1,5 @@
+# The labels of figs/N12/n12-qfrm-fem.py in Turkish.
+'(a)~mesh $\ell = \frac14$': '(a)~ağ, $\ell = \frac14$'
+'(b)~error $\lambda_\ell - \lambda_1$': '(b)~hata $\lambda_\ell - \lambda_1$'
+'$\text{L-shape}$': '$\text{L bölgesi}$'
+'$\text{square}$': '$\text{kare}$'

@@ -11881,6 +11881,7 @@
   forms:
     en: [deficiency index, deficiency subspace, deficiency subspaces]
     vi: [không gian con khuyết]
+    tr: [eksiklik indeksi, eksiklik alt uzayı, eksiklik alt uzayları]
   home: N12/02-self-adjointness/05-sadj-deficiency
   prerequisites: [symmetric-operator, adjoint-unbounded]
   mathlib: none
@@ -14317,6 +14318,7 @@
   forms:
     en: [strongly continuous unitary groups, one-parameter unitary group, one-parameter unitary groups]
     vi: [các nhóm unita liên tục mạnh, nhóm unita một tham số]
+    tr: [tek parametreli üniter grup]
   home: N12/05-stone-theorem/03-ston-groups
   prerequisites: [unitary-operator]
   mathlib: none
@@ -14834,6 +14836,7 @@
   forms:
     en: [relative bound, relative bounds]
     vi: [cận tương đối]
+    tr: [göreli sınır]
   home: N12/07-perturbation-theory/02-krel-relative
   prerequisites: [unbounded-operator, graph-norm]
   mathlib: none
@@ -14889,6 +14892,7 @@
   forms:
     en: [point interactions, delta potential]
     vi: [thế delta]
+    tr: [delta potansiyeli]
   home: N12/07-perturbation-theory/04-krel-klmn
   prerequisites: [klmn-theorem, sobolev-space]
   mathlib: none
@@ -15109,6 +15113,7 @@
   forms:
     en: [singular Weyl sequence, Weyl sequences]
     vi: [dãy Weyl kỳ dị]
+    tr: [tekil Weyl dizisi]
   home: N12/08-essential-spectrum/03-essp-weyl-sequences
   prerequisites: [essential-spectrum, orthonormal]
   mathlib: none
@@ -15839,6 +15844,7 @@
   forms:
     en: [Schatten classes, trace ideal, trace ideals]
     vi: [các lớp Schatten, iđêan vết, các iđêan vết]
+    tr: [iz ideali, iz idealleri]
   home: N12/11-trace-ideals-weyl-law/02-trid-schatten
   prerequisites: [singular-value, compact-operator, schatten-norm, trace-class-operator, hilbert-schmidt-operator]
   mathlib: none
@@ -16099,6 +16105,7 @@
   forms:
     en: [scattering operators, scattering matrix, scattering matrices]
     vi: [ma trận tán xạ]
+    tr: [saçılma matrisi]
   home: N12/12-scattering/05-scat-scattering-operator
   prerequisites: [wave-operator, unitary-operator, unbounded-spectral-theorem]
   mathlib: none

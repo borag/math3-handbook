@@ -4477,6 +4477,7 @@
   forms:
     en: [isotropic random vectors, isotropic vector, isotropic vectors]
     vi: [vectơ đẳng hướng]
+    tr: [izotrop vektör]
   home: P8/02-random-vectors/03-rvd-isotropic
   prerequisites: [random-vector, covariance, positive-semidefinite]
 - id: sub-gaussian-vector
@@ -4487,6 +4488,7 @@
   forms:
     en: [sub-Gaussian vectors, sub-Gaussian random vector, sub-Gaussian random vectors]
     vi: [vectơ ngẫu nhiên dưới Gauss]
+    tr: [alt Gauss rastgele vektör]
   home: P8/02-random-vectors/05-rvd-sub-gaussian
   prerequisites: [sub-gaussian-norm, random-vector]
 - id: poincare-maxwell-borel-theorem
@@ -4567,6 +4569,7 @@
   forms:
     en: [Gaussian concentration]
     vi: [tập trung Gauss]
+    tr: [Gauss yoğunlaşması]
   home: P8/03-concentration/03-cms-gauss
   prerequisites: [gaussian-random-vector, lipschitz-map]
 - id: gaussian-isoperimetric-inequality
@@ -4577,6 +4580,7 @@
   forms:
     en: [Gaussian isoperimetry]
     vi: []
+    tr: [Gauss izoperimetrisi]
   home: P8/03-concentration/05-cms-isoperimetry
   prerequisites: [gaussian-random-vector, borel-set]
 - id: efron-stein-inequality
@@ -4627,6 +4631,7 @@
   forms:
     en: [logarithmic Sobolev inequalities, log-Sobolev inequality, log-Sobolev inequalities]
     vi: [bất đẳng thức log-Sobolev]
+    tr: [log-Sobolev eşitsizliği]
   home: P8/05-entropy-method/05-lsi-gross
   prerequisites: [entropy-functional, gradient, gaussian-random-vector]
 - id: herbst-argument
@@ -4687,6 +4692,7 @@
   forms:
     en: [operator monotone functions, operator monotone]
     vi: []
+    tr: [operatör monoton]
   home: P8/07-matrix-concentration/02-mci-order
   prerequisites: [loewner-order]
 - id: golden-thompson-inequality
@@ -4707,6 +4713,7 @@
   forms:
     en: [Lieb's theorem]
     vi: [định lý Lieb]
+    tr: [Lieb teoremi]
   home: P8/07-matrix-concentration/05-mci-lieb
   prerequisites: [concave-function, matrix-exponential, positive-definite, trace]
 - id: matrix-bernstein-inequality
@@ -4747,6 +4754,7 @@
   forms:
     en: [effective ranks, intrinsic dimension of a matrix]
     vi: []
+    tr: [matrisin içsel boyutu]
   home: P8/07-matrix-concentration/07-mci-logarithm
   prerequisites: [positive-semidefinite, trace, spectral-norm]
 - id: covering-number
@@ -4807,6 +4815,7 @@
   forms:
     en: [block model]
     vi: [mô hình khối]
+    tr: [blok modeli]
   home: P8/06-random-matrices/06-rmn-communities
   prerequisites: [independent-random-variables]
 - id: canonical-metric-process
@@ -4817,6 +4826,7 @@
   forms:
     en: [canonical metric]
     vi: [mêtric chính tắc]
+    tr: [kanonik metrik]
   home: P8/08-gaussian-comparison/01-gcp-opening
   prerequisites: [gaussian-process, metric-space]
 - id: gaussian-integration-by-parts
@@ -4907,6 +4917,7 @@
   forms:
     en: [escape theorem]
     vi: []
+    tr: [kaçış teoremi]
   home: P8/08-gaussian-comparison/08-gcp-width
   prerequisites: [gordon-inequality, gaussian-width]
 - id: empirical-measure

@@ -12697,6 +12697,7 @@
   forms:
     en: [stable classes of maps, stable class]
     vi: [các lớp ánh xạ ổn định, lớp ổn định]
+    tr: [kararlı sınıf]
   home: G9/02-transversality/06-trnv-stability
   prerequisites: [smooth-map-of-manifolds]
 - id: strong-c1-topology
@@ -12714,6 +12715,7 @@
   forms:
     en: [jets of maps, jet, jets]
     vi: [các jet của ánh xạ, jet]
+    tr: [jet]
   home: G9/02-transversality/07-trnv-jets
   prerequisites: [smooth-map-of-manifolds]
 - id: jet-transversality-theorem
@@ -12731,6 +12733,7 @@
   forms:
     en: [fold points, fold, folds]
     vi: [các điểm gấp]
+    tr: [katlanma]
   home: G9/02-transversality/08-trnv-generic
   prerequisites: [jet-of-map, critical-point-smooth-map]
 - id: cusp-point
@@ -12912,6 +12915,7 @@
   forms:
     en: [geodesic metric spaces, geodesic space, geodesic spaces]
     vi: [không gian trắc địa]
+    tr: [jeodezik uzay]
   home: G17/01-cayley-graphs/03-wmet-graph
   prerequisites: [metric-space, isometry]
   mathlib: none
@@ -12934,6 +12938,7 @@
   forms:
     en: [finitely presented groups, finitely presented]
     vi: [có trình bày hữu hạn]
+    tr: [sonlu sunumlu]
   home: G17/01-cayley-graphs/04-wmet-loops
   prerequisites: [group-presentation]
   mathlib: Group.IsFinitelyPresented
@@ -12967,6 +12972,7 @@
   forms:
     en: [commensurable group, commensurable]
     vi: [thông ước với nhau]
+    tr: [ortak ölçülebilir]
   home: G17/01-cayley-graphs/06-wmet-index
   prerequisites: [group-index]
   mathlib: none
@@ -12977,6 +12983,7 @@
     tr: sanal olarak
   forms:
     en: [virtually free, virtually abelian, virtually nilpotent]
+    tr: [sanal serbest, sanal değişmeli, sanal nilpotent]
   home: G17/01-cayley-graphs/06-wmet-index
   prerequisites: [group-index]
   mathlib: none
@@ -13020,6 +13027,7 @@
   forms:
     en: [distorted subgroup, distorted subgroups, undistorted subgroup, undistorted subgroups]
     vi: [nhóm con bị méo]
+    tr: [bozulmuş alt grup, bozulmamış alt grup]
   home: G17/01-cayley-graphs/07-wmet-gallery
   prerequisites: [word-length]
   mathlib: none
@@ -13031,6 +13039,7 @@
   forms:
     en: [residually finite groups, residually finite]
     vi: [hữu hạn thặng dư]
+    tr: [rezidüel sonlu]
   home: G17/01-cayley-graphs/08-wmet-residual
   prerequisites: [group-index, quotient-group]
   mathlib: Group.ResiduallyFinite
@@ -13042,6 +13051,7 @@
   forms:
     en: [Hopfian groups, Hopfian]
     vi: [các nhóm Hopfian]
+    tr: [Hopf özellikli]
   home: G17/01-cayley-graphs/08-wmet-residual
   prerequisites: [quotient-group]
   mathlib: none
@@ -13065,6 +13075,7 @@
   forms:
     en: [quasi-isometries, quasi-isometric]
     vi: [các tựa đẳng cự, phép tựa đẳng cự]
+    tr: [kuazi izometrik]
   home: G17/02-quasi-isometries/02-qiso-definition
   prerequisites: [quasi-isometric-embedding]
   mathlib: none
@@ -13098,6 +13109,7 @@
   forms:
     en: [geometric actions, acts geometrically]
     vi: [các tác động hình học, tác động một cách hình học]
+    tr: [geometrik olarak etki eder]
   home: G17/02-quasi-isometries/03-qiso-svarc-milnor
   prerequisites: [group-action, isometry, proper-metric-space]
   mathlib: none
@@ -13154,6 +13166,7 @@
   forms:
     en: [growth functions of groups, growth function]
     vi: [các hàm tăng trưởng của các nhóm, hàm tăng trưởng]
+    tr: [büyüme fonksiyonu]
   home: G17/03-growth/02-grow-functions
   prerequisites: [word-metric]
   mathlib: none
@@ -13165,6 +13178,7 @@
   forms:
     en: [groups of polynomial growth, polynomial growth]
     vi: [các nhóm có tăng trưởng đa thức, tăng trưởng đa thức]
+    tr: [polinom büyüme]
   home: G17/03-growth/02-grow-functions
   prerequisites: [growth-function-group]
   mathlib: none
@@ -13187,6 +13201,7 @@
   forms:
     en: [virtually nilpotent groups, virtually nilpotent]
     vi: [các nhóm lũy linh ảo, lũy linh ảo]
+    tr: [sanal nilpotent]
   home: G17/03-growth/03-grow-nilpotent
   prerequisites: [nilpotent-group, group-index]
   mathlib: Group.IsVirtuallyNilpotent
@@ -13198,6 +13213,7 @@
   forms:
     en: [polycyclic groups, polycyclic]
     vi: [các nhóm đa cyclic, đa cyclic]
+    tr: [polisiklik]
   home: G17/03-growth/04-grow-solvable
   prerequisites: [solvable-group]
   mathlib: none
@@ -13242,6 +13258,7 @@
   forms:
     en: [group of intermediate growth, groups of intermediate growth]
     vi: [nhóm có tăng trưởng trung gian, các nhóm có tăng trưởng trung gian]
+    tr: [ara büyümeli grup]
   home: G17/03-growth/09-grow-intermediate
   prerequisites: [polynomial-growth-group, exponential-growth-group]
   mathlib: none
@@ -13353,6 +13370,7 @@
   forms:
     en: [end of a graph, space of ends]
     vi: [các đầu của một đồ thị, không gian các đầu]
+    tr: [uçlar uzayı]
   home: G17/05-ends-of-groups/02-gend-graph
   prerequisites: [topological-graph, connected-component]
   mathlib: SimpleGraph.end
@@ -13513,6 +13531,7 @@
   forms:
     en: [nondegenerate critical points, Morse function, Morse functions]
     vi: [các điểm tới hạn không suy biến, hàm Morse, các hàm Morse]
+    tr: [Morse fonksiyonu]
   home: G9/06-morse-theory/02-mrse-lemma
   prerequisites: [critical-point, hessian-matrix, smooth-manifold]
 - id: index-of-critical-point
@@ -13540,6 +13559,7 @@
   forms:
     en: [gradient-like vector fields, gradient-like field, gradient-like fields]
     vi: [các trường vectơ kiểu gradient, trường kiểu gradient, các trường kiểu gradient]
+    tr: [gradyan benzeri alan]
   home: G9/06-morse-theory/04-mrse-regular
   prerequisites: [morse-lemma, vector-field-on-manifold]
 - id: sublevel-set-of-morse-function
@@ -13825,6 +13845,7 @@
   forms:
     en: [property (T)]
     vi: [tính chất (T)]
+    tr: ["(T) özelliği"]
   home: G17/08-property-t/02-kazh-pairs
   prerequisites: [kazhdan-pair]
   mathlib: none
@@ -14069,6 +14090,7 @@
   forms:
     en: [isotopies of curves, isotopic curves]
     vi: [các phép đẳng luân của các đường cong]
+    tr: [izotop eğriler]
   home: G17/10-mapping-class-groups/02-mcgs-curves
   prerequisites: [homotopy, ambient-isotopy]
   mathlib: none
@@ -14165,6 +14187,7 @@
   forms:
     en: [pseudo-Anosov mapping classes, pseudo-Anosov, pseudo-Anosov class, pseudo-Anosov classes]
     vi: [các lớp ánh xạ giả Anosov, giả Anosov]
+    tr: [sözde Anosov, sözde Anosov sınıf]
   home: G17/10-mapping-class-groups/09-mcgs-classification
   prerequisites: [mapping-class-group]
   mathlib: none
@@ -14355,6 +14378,7 @@
   forms:
     en: [h-cobordisms, h-cobordant]
     vi: [các h-cobordism, h-cobordant]
+    tr: [h-kobordant]
   home: G9/09-h-cobordism-theorem/02-hcob-statement
   prerequisites: [cobordism, homotopy-equivalence]
   mathlib: none
@@ -14486,6 +14510,7 @@
   forms:
     en: [regular homotopies, regularly homotopic]
     vi: [đồng luân chính quy với nhau]
+    tr: [düzenli homotop]
   home: G9/11-immersions-h-principle/02-hpri-regular
   prerequisites: [immersion, smooth-homotopy]
 - id: whitney-graustein-theorem
