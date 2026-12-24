@@ -59,7 +59,7 @@ Toplamı 300 olan ama en yakın yüzlüklerden yapılan tahmini 400 olan iki say
 :::
 
 ::: exercise exr:est-mystery {level=3}
-(a) Ana bir sayı tutuyor. Sayıyı en yakın onluğa yuvarlayınca 70 oluyor. Sayının onlar basamağındaki rakam ile birler basamağındaki rakam aynı. Ana'nın sayısı nedir? (b) Eren bir sayı tutuyor. Sayıyı en yakın onluğa yuvarlayınca 250, en yakın yüzlüğe yuvarlayınca 300 oluyor. Bu sayı hangi sayılar olabilir?
+(a) Ayşe bir sayı tutuyor. Sayıyı en yakın onluğa yuvarlayınca 70 oluyor. Sayının onlar basamağındaki rakam ile birler basamağındaki rakam aynı. Ayşe'nin sayısı nedir? (b) Eren bir sayı tutuyor. Sayıyı en yakın onluğa yuvarlayınca 250, en yakın yüzlüğe yuvarlayınca 300 oluyor. Bu sayı hangi sayılar olabilir?
 :::
 
 ::: exercise exr:est-round-twice {level=3}

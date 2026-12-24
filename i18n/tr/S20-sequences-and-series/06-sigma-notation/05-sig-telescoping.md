@@ -68,7 +68,7 @@ $r - 1$'e bölün, @prop:cmpd-sum önermesini yeniden elde edersiniz. S18'deki �
 :::
 
 ::: pitfall pit:sig-gap-two (İki uca da bakın)
-Ana, $\sum_{k=1}^{n} \left(\frac1k - \frac{1}{k + 2}\right)$ toplamını hesaplıyor ve $1 - \frac{1}{n + 2}$ yazıyor. Oysa terimler iki adım uzaktan birbirini götürür. Hepsini yazın: $\left(1 - \frac13\right) + \left(\frac12 - \frac14\right) + \left(\frac13 - \frac15\right) + \dots$. Başta iki terim kalır, $1 + \frac12$, sonda da iki terim kalır, $-\frac{1}{n + 1} - \frac{1}{n + 2}$. Sadeleştirmeden önce ilk üç terimi ve son üç terimi yazın.
+Ayşe, $\sum_{k=1}^{n} \left(\frac1k - \frac{1}{k + 2}\right)$ toplamını hesaplıyor ve $1 - \frac{1}{n + 2}$ yazıyor. Oysa terimler iki adım uzaktan birbirini götürür. Hepsini yazın: $\left(1 - \frac13\right) + \left(\frac12 - \frac14\right) + \left(\frac13 - \frac15\right) + \dots$. Başta iki terim kalır, $1 + \frac12$, sonda da iki terim kalır, $-\frac{1}{n + 1} - \frac{1}{n + 2}$. Sadeleştirmeden önce ilk üç terimi ve son üç terimi yazın.
 :::
 
 ## Toplamlar farkları geri alır

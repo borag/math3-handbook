@@ -55,7 +55,7 @@ $6 + 15n = 117$ denklemi, forma hikâyesinin bir modeli değildir. Bu bir denkle
 ## İki yaygın hata
 
 ::: pitfall pit:wor-name (Bilinmeyeni bir sayı olarak adlandırın)
-“$x$ = Ana” ya da “$t$ = zaman” yazmayın. Ana bir kişidir, harf ise bir sayının yerine geçer. “$x$, Ana'nın avro cinsinden payıdır” ya da “$t$, saat cinsinden zamandır” yazın. Birim, cevabı nasıl okuyacağınızı söyler. $t$ saat cinsinden bir zaman ise $t = 0.5$, yarım saattir. Birimi adlandırmadıysanız bunun yarım saat mi yoksa yarım dakika mı olduğunu söyleyemezsiniz.
+“$x$ = Ayşe” ya da “$t$ = zaman” yazmayın. Ayşe bir kişidir, harf ise bir sayının yerine geçer. “$x$, Ayşe'nin avro cinsinden payıdır” ya da “$t$, saat cinsinden zamandır” yazın. Birim, cevabı nasıl okuyacağınızı söyler. $t$ saat cinsinden bir zaman ise $t = 0.5$, yarım saattir. Birimi adlandırmadıysanız bunun yarım saat mi yoksa yarım dakika mı olduğunu söyleyemezsiniz.
 :::
 
 Bazen denklemin çözümü vardır ama hikâye bu çözümü kabul etmez. 230 kişilik bir gezide her biri 50 koltuklu otobüsler kullanılıyor. Kaç otobüs gerekir? Otobüs sayısına $b$ deyin. Her koltuk doluysa $50b = 230$ ve $b = 4.6$ olur. Ama 4.6 otobüs diye bir şey yoktur. @fig:wor-buses cevabı gösteriyor.

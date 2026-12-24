@@ -83,4 +83,4 @@ Faiz oranı $i > 0$ iken $n$ tane $P$ ödemesinin bugünkü değerinin $n$ ile a
 ## Konuşalım
 
 1. 79 numaralı problemin yazmanı evleri, kedileri, fareleri ve tahılı topluyor. Farklı şeylerin toplamı işe yarar mı? Günlük hayatta insanlar farklı şeylerin miktarlarını nerede toplar?
-2. Ana 10 yıl, Tom 30 yıl biriktiriyor ve ikisi de neredeyse aynı tutara ulaşıyor (@fig:gsm-early). Bu, erken biriktirme hakkında ne söylüyor? Gençlerin erken biriktirmesini ne engelleyebilir?
+2. Ayşe 10 yıl, Tom 30 yıl biriktiriyor ve ikisi de neredeyse aynı tutara ulaşıyor (@fig:gsm-early). Bu, erken biriktirme hakkında ne söylüyor? Gençlerin erken biriktirmesini ne engelleyebilir?

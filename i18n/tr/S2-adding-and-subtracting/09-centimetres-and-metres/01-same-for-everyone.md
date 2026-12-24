@@ -35,5 +35,5 @@ Canan kitabını ölçüyor ve “20” diyor. Yirmi ne? 20 küp, 20 ataş ve 20
 ::: check chk:len-cm
 1. Bir boya kalemi 8 küçük küp kadar uzun. Santimetre cinsinden uzunluğu kaçtır?
 2. Onluk taban bloklarının 3 çubuğu uç uca konunca kaç santimetre uzunluğunda olur?
-3. Ana bir masayı karışlarıyla ölçüyor ve 7 buluyor. Tom aynı masayı santimetreyle ölçüyor ve 105 buluyor. Sayılar neden bu kadar farklı?
+3. Ayşe bir masayı karışlarıyla ölçüyor ve 7 buluyor. Tom aynı masayı santimetreyle ölçüyor ve 105 buluyor. Sayılar neden bu kadar farklı?
 :::

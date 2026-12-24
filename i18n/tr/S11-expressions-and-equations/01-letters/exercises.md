@@ -43,7 +43,7 @@ $3n - 2$ ifadesinin $n = 1$ ile $5$ arasındaki değer tablosunu yapın. Bir sü
 :::
 
 ::: exercise exr:let-age {level=1}
-Ana $a$ yaşında. Ağabeyi ondan 3 yaş büyük, annesi de Ana'nın 4 katı yaşında. Ağabeyin ve annenin yaşlarını yazın. Bunları $a = 9$ için bulun.
+Ayşe $a$ yaşında. Ağabeyi ondan 3 yaş büyük, annesi de Ayşe'nin 4 katı yaşında. Ağabeyin ve annenin yaşlarını yazın. Bunları $a = 9$ için bulun.
 :::
 
 ::: exercise exr:let-two-letters {level=2}

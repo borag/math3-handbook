@@ -12,7 +12,7 @@ reviewed_by: ""
 1. İçinde 0 ve 1 olmayan kodlarda her rakam için 8 seçenek vardır, bu yüzden bunlardan $8^4 = 4096$ tane vardır. O hâlde $10\,000 - 4096 = 5904$ kodda 0 ya da 1 vardır.
 2. $26^5 - 21^5 = 11\,881\,376 - 4\,084\,101 = 7\,797\,275$.
 3. $\binom{22}{5} - \binom{10}{5} = 26\,334 - 252 = 26\,082$.
-4. İki kızdan ve bir erkekten oluşan bir takım, örneğin Ana, Bea ve Cal, iki kez sayılır: bir kez ilk kız Ana iken, bir kez de ilk kız Bea iken. Üç kızdan oluşan bir takım üç kez sayılır. Doğru cevap $\binom{10}{3} - \binom{5}{3} = 120 - 10 = 110$'dur.
+4. İki kızdan ve bir erkekten oluşan bir takım, örneğin Ayşe, Bea ve Cal, iki kez sayılır: bir kez ilk kız Ayşe iken, bir kez de ilk kız Bea iken. Üç kızdan oluşan bir takım üç kez sayılır. Doğru cevap $\binom{10}{3} - \binom{5}{3} = 120 - 10 = 110$'dur.
 :::
 
 ::: answer chk:inx-two
@@ -73,7 +73,7 @@ Doğru sayım her eli bir kez alır. Fark $1 \cdot 103\,776 + 2 \cdot 4512 + 3 \
 :::
 
 ::: solution exr:inx-row
-Toplam $6! = 720$ yol vardır. (a) Ana ve Bao yan yana oturuyorsa onları tek bir blok sayın. Blok ve diğer 4 kişi $5! = 120$ yolla sıralanabilir, blok da 2 sırayla durabilir, bu yüzden böyle 240 yol vardır. O hâlde $720 - 240 = 480$ yol onları ayrı tutar. (b) Ana $5! = 120$ yolla ilk sandalyededir, Bao 120 yolla son sandalyededir ve ikisi birden $4! = 24$ yolla olur. O hâlde $120 + 120 - 24 = 216$ yol istenmez ve $720 - 216 = 504$ yol istenir.
+Toplam $6! = 720$ yol vardır. (a) Ayşe ve Bao yan yana oturuyorsa onları tek bir blok sayın. Blok ve diğer 4 kişi $5! = 120$ yolla sıralanabilir, blok da 2 sırayla durabilir, bu yüzden böyle 240 yol vardır. O hâlde $720 - 240 = 480$ yol onları ayrı tutar. (b) Ayşe $5! = 120$ yolla ilk sandalyededir, Bao 120 yolla son sandalyededir ve ikisi birden $4! = 24$ yolla olur. O hâlde $120 + 120 - 24 = 216$ yol istenmez ve $720 - 216 = 504$ yol istenir.
 :::
 
 ::: solution exr:inx-bits

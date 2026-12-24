@@ -6,13 +6,13 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: "Bora Gonul"
 ---
 
-Ana'nın bir miktar bilyesi var. Eren'in bilye sayısı Ana'nınkinin üç katı, Cara'nın bilye sayısı ise Ana'nınkinden 5 fazla. Üç arkadaşın toplam kaç bilyesi var? Ana'nın bilye sayısına $n$ deyin. Sonra @fig:wri-bar-parts içindeki gibi her sayıyı bir şerit olarak çizebilirsiniz.
+Ayşe'nin bir miktar bilyesi var. Eren'in bilye sayısı Ayşe'ninkinin üç katı, Cara'nın bilye sayısı ise Ayşe'ninkinden 5 fazla. Üç arkadaşın toplam kaç bilyesi var? Ayşe'nin bilye sayısına $n$ deyin. Sonra @fig:wri-bar-parts içindeki gibi her sayıyı bir şerit olarak çizebilirsiniz.
 
 ::: figure fig:wri-bar-parts {fig=s11-wri-bar-parts width=0.7}
-Ana'nın $n$, Eren'in $3n$, Cara'nın $n + 5$ bilyesi var. Eren'in şeridi, Ana'nın şeridinin üç kopyasıdır. Cara'nın şeridi, Ana'nın şeridi ve uzunluğu 5 olan bir parçadan oluşur. Şeritler birlikte $n$'nin beş kopyasını ve 5 uzunluğundaki parçayı içerir.
+Ayşe'nin $n$, Eren'in $3n$, Cara'nın $n + 5$ bilyesi var. Eren'in şeridi, Ayşe'nin şeridinin üç kopyasıdır. Cara'nın şeridi, Ayşe'nin şeridi ve uzunluğu 5 olan bir parçadan oluşur. Şeritler birlikte $n$'nin beş kopyasını ve 5 uzunluğundaki parçayı içerir.
 :::
 
-Resimdeki parçaları sayın. Uzunluğu $n$ olan beş şerit ve uzunluğu 5 olan bir parça var. Böylece arkadaşların toplam $5n + 5$ bilyesi vardır. Ana'nın 6 bilyesi varsa, toplam $5 \cdot 6 + 5 = 35$ bilyeleri olur. Bunu hikâyedeki sayılarla kontrol edin: $6 + 18 + 11 = 35$.
+Resimdeki parçaları sayın. Uzunluğu $n$ olan beş şerit ve uzunluğu 5 olan bir parça var. Böylece arkadaşların toplam $5n + 5$ bilyesi vardır. Ayşe'nin 6 bilyesi varsa, toplam $5 \cdot 6 + 5 = 35$ bilyeleri olur. Bunu hikâyedeki sayılarla kontrol edin: $6 + 18 + 11 = 35$.
 
 ## Sayılar için şeritler
 

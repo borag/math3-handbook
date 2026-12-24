@@ -74,7 +74,7 @@ Aynı şekilde, 7'nin iki basamaklı katları $14, 21, \dots, 98$'dir. Bunlar $\
 :::
 
 ::: pitfall pit:gau-steps (Adımlar terim değildir)
-Ana şöyle yazıyor: “3'er 3'er 5'ten 95'e kadar $\frac{95 - 5}{3} = 30$ terim vardır, bu yüzden toplam $\frac{30 \cdot 100}{2} = 1500$ olur.” O terimleri değil, adımları saydı. 30 aralığı olan bir çitte 31 direk vardır. Kuralı kısa bir örnekte deneyin: 3'er 3'er 5'ten 11'e kadar 5, 8, 11 olmak üzere 3 terim vardır, ama yalnızca 2 adım vardır.
+Ayşe şöyle yazıyor: “3'er 3'er 5'ten 95'e kadar $\frac{95 - 5}{3} = 30$ terim vardır, bu yüzden toplam $\frac{30 \cdot 100}{2} = 1500$ olur.” O terimleri değil, adımları saydı. 30 aralığı olan bir çitte 31 direk vardır. Kuralı kısa bir örnekte deneyin: 3'er 3'er 5'ten 11'e kadar 5, 8, 11 olmak üzere 3 terim vardır, ama yalnızca 2 adım vardır.
 :::
 
 ## Toplamlar ikinci dereceden bir kuralı izler

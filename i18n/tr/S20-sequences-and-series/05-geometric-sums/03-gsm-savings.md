@@ -60,12 +60,12 @@ Yatırdığı toplam, @thm:gsm-sum uyarınca $1200 \cdot \frac{1.03^{20} - 1}{0.
 
 ## Erken başlayın
 
-Zaman, ödemelerden daha çok iş görür. Ana, 25 yaşından 34 yaşına kadar her yılın sonunda 2000 biriktiriyor, sonra duruyor ve parayı hesapta bırakıyor. Tom 35 yaşında başlıyor ve 64 yaşına kadar her yılın sonunda 2000 biriktiriyor. İkisinin hesabı da yılda %6 faiz kazanıyor. 65 yaşında kimin parası daha çok?
+Zaman, ödemelerden daha çok iş görür. Ayşe, 25 yaşından 34 yaşına kadar her yılın sonunda 2000 biriktiriyor, sonra duruyor ve parayı hesapta bırakıyor. Tom 35 yaşında başlıyor ve 64 yaşına kadar her yılın sonunda 2000 biriktiriyor. İkisinin hesabı da yılda %6 faiz kazanıyor. 65 yaşında kimin parası daha çok?
 
-Ana 10 ödeme yapar ve @thm:gsm-annuity uyarınca bunlar 35 yaşında $2000 \cdot \frac{1.06^{10} - 1}{0.06} \approx 26\,361.59$ eder. Bu tutar 30 yıl daha büyüyerek $26\,361.59 \cdot 1.06^{30} \approx 151\,407.56$ olur. Tom 30 ödeme yapar ve bunlar 65 yaşında $2000 \cdot \frac{1.06^{30} - 1}{0.06} \approx 158\,116.37$ eder. Ana 20 000, Tom 60 000 yatırdı ama @fig:gsm-early içindeki resmin gösterdiği gibi sonunda neredeyse aynı paraları olur.
+Ayşe 10 ödeme yapar ve @thm:gsm-annuity uyarınca bunlar 35 yaşında $2000 \cdot \frac{1.06^{10} - 1}{0.06} \approx 26\,361.59$ eder. Bu tutar 30 yıl daha büyüyerek $26\,361.59 \cdot 1.06^{30} \approx 151\,407.56$ olur. Tom 30 ödeme yapar ve bunlar 65 yaşında $2000 \cdot \frac{1.06^{30} - 1}{0.06} \approx 158\,116.37$ eder. Ayşe 20 000, Tom 60 000 yatırdı ama @fig:gsm-early içindeki resmin gösterdiği gibi sonunda neredeyse aynı paraları olur.
 
 ::: figure fig:gsm-early {fig=s20-gsm-early width=0.9}
-Ana ve Tom'un 25 yaşından 65 yaşına kadar hesapları, yılda %6 faizle; her yıl için bir nokta. Ana 10 yıl boyunca yılda 2000 yatırır, sonra durur. Tom 30 yıl boyunca yılda 2000 yatırır. 65 yaşında Ana'nın 151 407.56, Tom'un 158 116.37 parası var.
+Ayşe ve Tom'un 25 yaşından 65 yaşına kadar hesapları, yılda %6 faizle; her yıl için bir nokta. Ayşe 10 yıl boyunca yılda 2000 yatırır, sonra durur. Tom 30 yıl boyunca yılda 2000 yatırır. 65 yaşında Ayşe'nin 151 407.56, Tom'un 158 116.37 parası var.
 :::
 
 ::: check chk:gsm-savings

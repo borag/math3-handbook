@@ -6,7 +6,7 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: ""
 ---
 
-Ana'nın 12 negatif pulu var. Bunları 3 eşit gruba ayırıyor. Her gruba 4 negatif pul düşüyor, böylece @fig:idv-share içindeki gibi her grubun değeri $-4$ olur. $-4$ değerindeki üç grup $-12$ eder. Demek ki $-12$'yi 3 eşit parçaya paylaştırmak $-4$ verir.
+Ayşe'nin 12 negatif pulu var. Bunları 3 eşit gruba ayırıyor. Her gruba 4 negatif pul düşüyor, böylece @fig:idv-share içindeki gibi her grubun değeri $-4$ olur. $-4$ değerindeki üç grup $-12$ eder. Demek ki $-12$'yi 3 eşit parçaya paylaştırmak $-4$ verir.
 
 ::: figure fig:idv-share {fig=s10-idv-share width=0.7}
 On iki negatif pulun 3 eşit gruba paylaştırılması. Her grubun değeri $-4$ olduğu için $(-12) \div 3 = -4$ olur.

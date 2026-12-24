@@ -39,7 +39,7 @@ Sayımın iki biçiminin kullanım yerleri farklıdır. Hesap için çarpım dah
 ::: example ex:pmn-officers (Bir kulübün yöneticileri)
 20 üyeli bir kulüp bir başkan, bir sekreter ve bir sayman seçiyor. Bunlar üç farklı kişidir. Kulüp bu üç görevi kaç farklı biçimde doldurabilir?
 
-Bir sonuç, farklı 3 üyenin listesidir: önce başkan, sonra sekreter, sonra sayman. Sıra önemlidir, çünkü Ana başkan ve Bo sekreter olduğunda çıkan sonuç, Bo başkan ve Ana sekreter olduğunda çıkan sonuçla aynı değildir. @thm:pmn-some ile $20 \cdot 19 \cdot 18 = 6840$ sonuç vardır.
+Bir sonuç, farklı 3 üyenin listesidir: önce başkan, sonra sekreter, sonra sayman. Sıra önemlidir, çünkü Ayşe başkan ve Bo sekreter olduğunda çıkan sonuç, Bo başkan ve Ayşe sekreter olduğunda çıkan sonuçla aynı değildir. @thm:pmn-some ile $20 \cdot 19 \cdot 18 = 6840$ sonuç vardır.
 :::
 
 ::: example ex:pmn-digits (Rakamları farklı sayılar)

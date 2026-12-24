@@ -29,7 +29,7 @@ Aynı kontrol bir fark için de işe yarar. $52 - 17$ işleminde cevabın birler
 Büyüklüğü hiç tahmin yapmadan da kontrol edebilirsiniz. İki sayıyı topladığınızda toplam her birinden büyüktür. Bir sayıdan çıkardığınızda cevap, başladığınız sayıdan küçüktür. Eren'in $286 + 315$ için bulduğu 5911 cevabı (bu bölümün başındaki hikâyede) 1000'den büyük. Oysa iki sayı da 400'den küçük, bu yüzden toplam 800'den küçüktür. Cevabı doğru olamaz.
 
 ::: example ex:est-catch (Hangi cevaplar mantıklı?)
-Üç çocuk toplama yapıyor. Ana $58 + 34 = 72$ yazıyor. Son rakam kontrolü: $8 + 4 = 12$, yani toplam 2 ile bitmeli. Bu kontrol geçiyor. Tahmin: $60 + 30 = 90$. 72, 90'dan 18 uzakta. Ama en yakın onluklardan yapılan bir tahmin toplamdan en çok 10 uzaktadır (@prop:est-near). Yani 72 doğru olamaz. Toplam 92'dir. Tom $305 + 190 = 495$ yazıyor. 5 ile bitiyor ve $300 + 200 = 500$ yakın. İki kontrol de geçiyor ve 495 doğrudur. Mai $640 - 270 = 470$ yazıyor. Çıkarmak daha küçük bir sayı verir ve 470, 640'tan küçüktür. Ama $640 - 270$ yaklaşık $600 - 300 = 300$ eder ve 470 bundan çok uzaktır. Cevap 370'tir.
+Üç çocuk toplama yapıyor. Ayşe $58 + 34 = 72$ yazıyor. Son rakam kontrolü: $8 + 4 = 12$, yani toplam 2 ile bitmeli. Bu kontrol geçiyor. Tahmin: $60 + 30 = 90$. 72, 90'dan 18 uzakta. Ama en yakın onluklardan yapılan bir tahmin toplamdan en çok 10 uzaktadır (@prop:est-near). Yani 72 doğru olamaz. Toplam 92'dir. Tom $305 + 190 = 495$ yazıyor. 5 ile bitiyor ve $300 + 200 = 500$ yakın. İki kontrol de geçiyor ve 495 doğrudur. Mai $640 - 270 = 470$ yazıyor. Çıkarmak daha küçük bir sayı verir ve 470, 640'tan küçüktür. Ama $640 - 270$ yaklaşık $600 - 300 = 300$ eder ve 470 bundan çok uzaktır. Cevap 370'tir.
 :::
 
 ::: pitfall pit:est-checks-pass (Geçen bir kontrol cevabı ispatlamaz)

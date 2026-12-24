@@ -43,7 +43,7 @@ $3^{x + 1} = 5^x$ denklemini çözün. Kesin cevabı ve ondalık bir yaklaşım�
 :::
 
 ::: exercise exr:xeq-find-error {level=2}
-Ana, $\log_2 (x + 1) + \log_2 (x - 1) = 3$ denklemini çözüyor. $x^2 - 1 = 8$ yazıyor, buradan $x = 3$ ya da $x = -3$ buluyor ve cevap olarak iki sayıyı da veriyor. Hatayı bulun ve doğru cevabı verin.
+Ayşe, $\log_2 (x + 1) + \log_2 (x - 1) = 3$ denklemini çözüyor. $x^2 - 1 = 8$ yazıyor, buradan $x = 3$ ya da $x = -3$ buluyor ve cevap olarak iki sayıyı da veriyor. Hatayı bulun ve doğru cevabı verin.
 :::
 
 ::: exercise exr:xeq-half-life {level=2}

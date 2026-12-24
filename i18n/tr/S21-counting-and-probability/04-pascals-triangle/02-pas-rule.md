@@ -30,8 +30,8 @@ $$ \binom{n - 1}{k - 1} + \binom{n - 1}{k} = \frac{(n - 1)! \cdot (k + n - k)}{k
 
 Sayarak yapılan ispat kuralın neden doğru olduğunu söyler. Cebirle yapılan ispat kuralı formülle kontrol eder.
 
-::: example ex:pas-committee (Ana'lı ya da Ana'sız bir kurul)
-Bir kulübün 10 üyesi var ve Ana bunlardan biri. 4 üyeli bir kurul ya Ana'yı içerir ya da içermez. Ana'lı kurulda diğer 9 üyeden 3 üye daha seçeriz ve bunu $\binom{9}{3} = 84$ yolla yaparız. Ana'sız kurulda 4 üyenin hepsini diğer 9 üyeden seçeriz ve bunu $\binom{9}{4} = 126$ yolla yaparız. Böylece $84 + 126 = 210$ kurul vardır ve gerçekten $\binom{10}{4} = 210$ olur.
+::: example ex:pas-committee (Ayşe'li ya da Ayşe'siz bir kurul)
+Bir kulübün 10 üyesi var ve Ayşe bunlardan biri. 4 üyeli bir kurul ya Ayşe'yi içerir ya da içermez. Ayşe'li kurulda diğer 9 üyeden 3 üye daha seçeriz ve bunu $\binom{9}{3} = 84$ yolla yaparız. Ayşe'siz kurulda 4 üyenin hepsini diğer 9 üyeden seçeriz ve bunu $\binom{9}{4} = 126$ yolla yaparız. Böylece $84 + 126 = 210$ kurul vardır ve gerçekten $\binom{10}{4} = 210$ olur.
 :::
 
 ## Toplamlar üçgeni

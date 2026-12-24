@@ -79,7 +79,7 @@ Harfleri hepsi farklı olacak biçimde adlandırın: $6! = 720$ sıralama vardı
 :::
 
 ::: solution exr:eql-round-table
-Önce Ana'yı oturtun. Eren diğer 7 sandalyeden birini tutar, her biri eş olasılıklıdır ve bunlardan 2'si Ana'nın yanındadır. Olasılık $\frac{2}{7} \approx 0.29$'dur. @ex:eql-seats içindeki 6 koltuklu sırada bu $\frac{1}{3}$ idi. 8 koltuklu bir sırada $\frac{7}{28} = \frac{1}{4}$ olur ve $\frac{2}{7}$'den küçüktür, çünkü yuvarlak bir masada her sandalyenin iki komşusu vardır, ama bir sırada iki uçtaki koltukların yalnızca bir komşusu vardır.
+Önce Ayşe'yi oturtun. Eren diğer 7 sandalyeden birini tutar, her biri eş olasılıklıdır ve bunlardan 2'si Ayşe'nin yanındadır. Olasılık $\frac{2}{7} \approx 0.29$'dur. @ex:eql-seats içindeki 6 koltuklu sırada bu $\frac{1}{3}$ idi. 8 koltuklu bir sırada $\frac{7}{28} = \frac{1}{4}$ olur ve $\frac{2}{7}$'den küçüktür, çünkü yuvarlak bir masada her sandalyenin iki komşusu vardır, ama bir sırada iki uçtaki koltukların yalnızca bir komşusu vardır.
 :::
 
 ::: solution exr:eql-months
@@ -119,9 +119,9 @@ $1 - \left(\frac{364}{365}\right)^n > \frac{1}{2}$ olmalıdır, yani $\left(\fra
 :::
 
 ::: hint exr:eql-more-heads
-Ana'nın Bob'dan bir madenî parası fazladır. “Ana'nın tura sayısı Bob'unkinden fazla” ve “Ana'nın yazı sayısı Bob'unkinden fazla” olaylarından tam birinin gerçekleştiğini gösterin. Sonra bütün madenî paralarda yazı ile turayı değiştirin.
+Ayşe'nin Bob'dan bir madenî parası fazladır. “Ayşe'nin tura sayısı Bob'unkinden fazla” ve “Ayşe'nin yazı sayısı Bob'unkinden fazla” olaylarından tam birinin gerçekleştiğini gösterin. Sonra bütün madenî paralarda yazı ile turayı değiştirin.
 :::
 
 ::: solution exr:eql-more-heads
-Ana'nın $a$, Bob'un $b$ turası olsun. O zaman Ana'nın $n + 1 - a$, Bob'un $n - b$ yazısı vardır. Ana'nın yazısı ancak ve ancak $n + 1 - a > n - b$ olduğunda, yani $a \le b$ olduğunda daha fazladır. Bu yüzden “daha çok tura” ($a > b$) ve “daha çok yazı” ($a \le b$) birbirinin tümleyenidir: tam biri gerçekleşir. Şimdi $2n + 1$ madenî paranın hepsinde her turayı yazıyla, her yazıyı turayla değiştirin. Bu, çıktıları birebir eşleştirir ve madenî paralar adil olduğundan eşleşen çıktıların olasılıkları aynıdır. Ana'nın daha çok tura attığı her çıktıyı daha çok yazı attığı bir çıktıya götürür ve tersini de yapar. Bu yüzden iki olayın olasılığı aynıdır ve olaylar tümleyen olduğundan her birinin olasılığı $\frac{1}{2}$ olur.
+Ayşe'nin $a$, Bob'un $b$ turası olsun. O zaman Ayşe'nin $n + 1 - a$, Bob'un $n - b$ yazısı vardır. Ayşe'nin yazısı ancak ve ancak $n + 1 - a > n - b$ olduğunda, yani $a \le b$ olduğunda daha fazladır. Bu yüzden “daha çok tura” ($a > b$) ve “daha çok yazı” ($a \le b$) birbirinin tümleyenidir: tam biri gerçekleşir. Şimdi $2n + 1$ madenî paranın hepsinde her turayı yazıyla, her yazıyı turayla değiştirin. Bu, çıktıları birebir eşleştirir ve madenî paralar adil olduğundan eşleşen çıktıların olasılıkları aynıdır. Ayşe'nin daha çok tura attığı her çıktıyı daha çok yazı attığı bir çıktıya götürür ve tersini de yapar. Bu yüzden iki olayın olasılığı aynıdır ve olaylar tümleyen olduğundan her birinin olasılığı $\frac{1}{2}$ olur.
 :::

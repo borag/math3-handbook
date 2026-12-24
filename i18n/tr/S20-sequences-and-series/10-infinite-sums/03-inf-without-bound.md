@@ -100,5 +100,5 @@ Bunu burada ispatlamıyoruz. Logaritma her sayıyı aşacak kadar büyür, ama y
 1. $2 + 2 + 2 + \dots$ serisinin kısmi toplamlarını yazın. Serinin neden toplamı olmadığını @prop:inf-beyond ile açıklayın.
 2. $5 + 8 + 11 + \dots$ serisinin kısmi toplamları için bir formül bulun. Kısmi toplamlar hangi $n$'den başlayarak 1000'den büyüktür?
 3. @thm:inf-oresme teoremini kullanarak $H_n > 6$ olan bir $n$ doğal sayısı verin.
-4. Ana şöyle diyor: “Harmonik serinin terimleri 0'a gidiyor, bu yüzden serinin toplamı vardır.” Ana haklı mı? Bir gerekçe verin.
+4. Ayşe şöyle diyor: “Harmonik serinin terimleri 0'a gidiyor, bu yüzden serinin toplamı vardır.” Ayşe haklı mı? Bir gerekçe verin.
 :::

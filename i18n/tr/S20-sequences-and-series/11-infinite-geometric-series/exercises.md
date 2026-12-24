@@ -31,7 +31,7 @@ Sonsuza dek her yıl ödenen 1200'ün bugünkü değerini yıllık $\%3$ ve yıl
 :::
 
 ::: exercise exr:igs-dose {level=1}
-Ana her 12 saatte bir 200 mg ilaç alıyor ve 12 saat sonra vücudundaki ilacın $\%30$'u kalıyor. Dozdan hemen sonraki ve dozdan hemen önceki miktarlar hangi düzeylere yaklaşır?
+Ayşe her 12 saatte bir 200 mg ilaç alıyor ve 12 saat sonra vücudundaki ilacın $\%30$'u kalıyor. Dozdan hemen sonraki ve dozdan hemen önceki miktarlar hangi düzeylere yaklaşır?
 :::
 
 ::: exercise exr:igs-nested {level=2}

@@ -21,7 +21,7 @@ Bu kontrol, kitabın dönüm noktasını ölçer: bir oran ya da bir ortalama i�
 ## Normal eğri
 
 5. Bir ülkedeki yetişkin kadınların boylarının, ortalaması 163 cm ve standart sapması 7 cm olan normal eğriyi izlediğini varsayın. Kadınların yüzde kaçının boyu 156 cm ile 177 cm arasındadır? Cevabı hem 68-95-99.7 kuralından hem de $\Phi$ tablosundan verin.
-6. Ana, ortalaması 70 ve standart sapması 8 olan bir sınavdan 82 alıyor. Binh, ortalaması 60 ve standart sapması 10 olan başka bir sınavdan 74 alıyor. Diğer öğrencilerle karşılaştırıldığında hangi sonuç daha iyidir? Üçüncü bir sınavda puanlar, ortalaması 500 ve standart sapması 100 olan normal eğriyi izliyor. 90. yüzdelikteki puanı bulun.
+6. Ayşe, ortalaması 70 ve standart sapması 8 olan bir sınavdan 82 alıyor. Binh, ortalaması 60 ve standart sapması 10 olan başka bir sınavdan 74 alıyor. Diğer öğrencilerle karşılaştırıldığında hangi sonuç daha iyidir? Üçüncü bir sınavda puanlar, ortalaması 500 ve standart sapması 100 olan normal eğriyi izliyor. 90. yüzdelikteki puanı bulun.
 
 ## İki değişken
 

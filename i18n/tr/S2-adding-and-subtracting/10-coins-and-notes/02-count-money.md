@@ -12,7 +12,7 @@ Bir kesede ne kadar para var? Bütün parçaları çıkarın. En büyük parçay
 En büyük parçadan başlayarak sayın. Her parçanın altında o ana kadarki tutar yazıyor: 50, 70, 80, 90, 95, 97, 98.
 :::
 
-50'lik kâğıt parayla başlayın. 20 ileri sayın: 70. Sonra onar onar ileriye doğru sayın: 80, 90. Sonra 5 daha: 95. Sonra 2 daha: 97. Sonra 1 daha: 98. Kesede 98 var.
+50'lik kâğıt parayla başlayın. 20 ileri sayın: 70. Sonra onar onar ileriye doğru sayın: 80, 90. Sonra 5 daha: 95. Sonra 2 daha: 97. Sonra 1 daha: 98. Kesede 98 lira var.
 
 ::: proposition prop:money-biggest-first (En büyükten sayın)
 Paranın tutarı, bütün parçaların değerlerinin toplamıdır. Değerleri istediğiniz sırayla toplayabilirsiniz. En büyük parçalarla başlarsanız önce büyük adımlarla, sonra küçük adımlarla ileriye doğru sayarsınız.
@@ -23,7 +23,7 @@ Tutar, $50 + 20 + 10 + 10 + 5 + 2 + 1$ gibi bir toplamdır. Sayıları istediği
 :::
 
 ::: example ex:money-skip (Aynı madenî paraları sayın)
-Canan'ın 5'lik altı madenî parası var. Beşer beşer ritmik sayıyor: 5, 10, 15, 20, 25, 30. Canan'ın 30'u var. Eren'in 10'luk dört, 2'lik üç madenî parası var. Önce onar onar, sonra ikişer ikişer sayıyor: 10, 20, 30, 40, sonra 42, 44, 46. Eren'in 46'sı var.
+Canan'ın 5'lik altı madenî parası var. Beşer beşer ritmik sayıyor: 5, 10, 15, 20, 25, 30. Canan'ın 30 lirası var. Eren'in 10'luk dört, 2'lik üç madenî parası var. Önce onar onar, sonra ikişer ikişer sayıyor: 10, 20, 30, 40, sonra 42, 44, 46. Eren'in 46 lirası var.
 :::
 
 ::: pitfall pit:money-mixed-order (Karışık sırayla saymayın)

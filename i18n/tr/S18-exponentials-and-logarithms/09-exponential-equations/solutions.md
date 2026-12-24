@@ -82,7 +82,7 @@ $(x + 1) \log 3 = x \log 5$, bu yüzden $x = \frac{\log 3}{\log 5 - \log 3} = \f
 :::
 
 ::: solution exr:xeq-find-error
-Ana tanım kümesini kontrol etmedi. Logaritmalar için $x > 1$ gerekir, bu yüzden $x = -3$ yanlış bir köktür: $\log_2 (-2)$ tanımlı değildir. Tek çözüm $x = 3$'tür ve $\log_2 4 + \log_2 2 = 3$.
+Ayşe tanım kümesini kontrol etmedi. Logaritmalar için $x > 1$ gerekir, bu yüzden $x = -3$ yanlış bir köktür: $\log_2 (-2)$ tanımlı değildir. Tek çözüm $x = 3$'tür ve $\log_2 4 + \log_2 2 = 3$.
 :::
 
 ::: solution exr:xeq-half-life

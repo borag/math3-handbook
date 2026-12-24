@@ -54,7 +54,7 @@ Daha kısa bir yol var. Bütün kurulların sayısı $\binom{10}{4} = 210$'dur v
 :::
 
 ::: pitfall pit:cmb-double-count (Birini seçin, sonra gerisini)
-@ex:cmb-at-least için Rui şöyle diyor: “Bir kadın olduğundan emin olmak için bir kadın seçin, 6 yol. Sonra diğer 3 üyeyi geriye kalan 9 kişiden seçin, $\binom{9}{3} = 84$ yol. Yani $6 \cdot 84 = 504$ kurul var.” Kadınlar Ana ile Bea, erkekler Cy ile Dan olan kurulu alın. Rui bunu iki kez sayıyor: bir kez ilk seçilen kadın Ana iken, bir kez de Bea iken. Cevap 209 olmalıdır ve bu, 210 kurulun tamamından azdır. Her nesnenin tek bir yolla elde edildiğini kontrol edin.
+@ex:cmb-at-least için Rui şöyle diyor: “Bir kadın olduğundan emin olmak için bir kadın seçin, 6 yol. Sonra diğer 3 üyeyi geriye kalan 9 kişiden seçin, $\binom{9}{3} = 84$ yol. Yani $6 \cdot 84 = 504$ kurul var.” Kadınlar Ayşe ile Bea, erkekler Cy ile Dan olan kurulu alın. Rui bunu iki kez sayıyor: bir kez ilk seçilen kadın Ayşe iken, bir kez de Bea iken. Cevap 209 olmalıdır ve bu, 210 kurulun tamamından azdır. Her nesnenin tek bir yolla elde edildiğini kontrol edin.
 :::
 
 ::: check chk:cmb-mixed

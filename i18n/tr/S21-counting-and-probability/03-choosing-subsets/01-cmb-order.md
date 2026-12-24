@@ -26,7 +26,7 @@ Testi her sayıma uygulayın.
 | 5 karttan oluşan eller | aynı 5 kart, başka bir sırayla alınmış | evet | hayır |
 | 4 rakamlı şifreler | 1234 ve 4321 | hayır | evet |
 | 3 malzemeli pizzalar | jambon, zeytin, mantar ile mantar, jambon, zeytin | evet | hayır |
-| 8 kişilik bir yarışta madalyalar | altın Ana'ya, gümüş Bo'ya ve bunun tersi | hayır | evet |
+| 8 kişilik bir yarışta madalyalar | altın Ayşe'ye, gümüş Bo'ya ve bunun tersi | hayır | evet |
 | 12 oyuncudan 5 kişilik takımlar | aynı 5 oyuncu, başka bir sırayla sayılmış | evet | hayır |
 | 4 harfli kelimeler | STOP ve POTS | hayır | evet |
 :::
@@ -36,7 +36,7 @@ Test, nesneleri sorgular, onları seçme biçiminizi değil. Bir elin kartların
 ::: example ex:cmb-pairs (El sıkışmaları)
 Altı kişi buluşuyor ve her kişi diğer her kişiyle bir kez el sıkışıyor. Kaç el sıkışma olur?
 
-Testi uygulayın. Ana'nın Bo ile el sıkışması, Bo'nun Ana ile el sıkışmasıyla aynıdır. Yani sıra önemli değildir. Önce listeleri sayın: ilk kişi için 6, ikinci kişi için 5 seçenek vardır. Bu, $6 \cdot 5 = 30$ liste verir. Her el sıkışma bunların içinde iki kez geçer, bu yüzden $\frac{30}{2} = 15$ el sıkışma vardır.
+Testi uygulayın. Ayşe'nin Bo ile el sıkışması, Bo'nun Ayşe ile el sıkışmasıyla aynıdır. Yani sıra önemli değildir. Önce listeleri sayın: ilk kişi için 6, ikinci kişi için 5 seçenek vardır. Bu, $6 \cdot 5 = 30$ liste verir. Her el sıkışma bunların içinde iki kez geçer, bu yüzden $\frac{30}{2} = 15$ el sıkışma vardır.
 :::
 
 ::: pitfall pit:cmb-lock (Bir “kombinasyon kilidi”)

@@ -6,13 +6,13 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: "Bora Gonul"
 ---
 
-Ana ve Eren, $3(x + 2) - 2(x - 1)$ ifadesini daha kısa bir biçimde yazıyor. Ana $x + 8$ buluyor. Eren $x + 4$ buluyor. Kim haklı? @fig:lik-check-table içindeki değer tablolarını yapıyorlar. Ana'nın ifadesi, tablodaki her sayı için başlangıçtaki ifadeyle aynı değeri veriyor. Eren'in ifadesi ise her sayı için farklı değer veriyor, demek ki Eren bir hata yapmış.
+Ayşe ve Eren, $3(x + 2) - 2(x - 1)$ ifadesini daha kısa bir biçimde yazıyor. Ayşe $x + 8$ buluyor. Eren $x + 4$ buluyor. Kim haklı? @fig:lik-check-table içindeki değer tablolarını yapıyorlar. Ayşe'nin ifadesi, tablodaki her sayı için başlangıçtaki ifadeyle aynı değeri veriyor. Eren'in ifadesi ise her sayı için farklı değer veriyor, demek ki Eren bir hata yapmış.
 
 ::: figure fig:lik-check-table {fig=s11-lik-check-table width=0.6}
 Değer tablosuyla iki kontrol. (a)'da $3(x + 2) - 2(x - 1)$ ve $x + 8$ ifadelerinin değerleri her sütunda aynıdır. (b)'de $3(x + 2) - 2(x - 1)$ ve $x + 4$ ifadelerinin değerleri her sütunda farklıdır.
 :::
 
-Eren, $-2(x - 1)$ ifadesini $-2x - 2$ olarak açmış. $-2$ çarpanının $-1$ terimiyle çarpımı $+2$'dir, bu yüzden doğru sonuç $-2x + 2$ olur. Böylece, Ana'nın bulduğu gibi, $3x + 6 - 2x + 2 = x + 8$ elde edilir.
+Eren, $-2(x - 1)$ ifadesini $-2x - 2$ olarak açmış. $-2$ çarpanının $-1$ terimiyle çarpımı $+2$'dir, bu yüzden doğru sonuç $-2x + 2$ olur. Böylece, Ayşe'nin bulduğu gibi, $3x + 6 - 2x + 2 = x + 8$ elde edilir.
 
 ## Birinci dereceden ifadeler
 

@@ -9,7 +9,7 @@ reviewed_by: ""
 ::: answer chk:len-cm
 1. 8 cm.
 2. $10 + 10 + 10 = 30$, yani 30 cm.
-3. Farklı birimler kullanıyorlar. Ana'nın karışı 1 cm'den çok daha uzundur, bu yüzden masanın boyunca daha az kez sığar.
+3. Farklı birimler kullanıyorlar. Ayşe'nin karışı 1 cm'den çok daha uzundur, bu yüzden masanın boyunca daha az kez sığar.
 :::
 
 ::: answer chk:len-ruler

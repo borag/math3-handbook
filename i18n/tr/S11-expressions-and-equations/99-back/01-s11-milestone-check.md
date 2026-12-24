@@ -11,7 +11,7 @@ Bu kontrol, kitabın son testidir. Kontrolde 15 soru var, her bölümden bir ya 
 ## Sorular
 
 1. $a = 4$ ve $b = -1$ iken $3a - 2b$ ifadesinin değerini bulun.
-2. Ana'nın $n$ çıkartması var. Eren'in çıkartma sayısı, Ana'nınkinin iki katından 5 fazladır. Eren'in çıkartma sayısı için bir ifade yazın. Sonra en küçüğü $k$ olan üç ardışık tam sayının toplamı için bir ifade yazın ve onu olabildiğince kısa yazın.
+2. Ayşe'nin $n$ çıkartması var. Eren'in çıkartma sayısı, Ayşe'ninkinin iki katından 5 fazladır. Eren'in çıkartma sayısı için bir ifade yazın. Sonra en küçüğü $k$ olan üç ardışık tam sayının toplamı için bir ifade yazın ve onu olabildiğince kısa yazın.
 3. $4(2x - 3) - 3(x - 5)$ ifadesini sadeleştirin. Sonra $6x + 15$ ifadesini bir sayı ile bir parantezin çarpımı olarak yazın.
 4. Eren, $2(x + 3)$ ile $2x + 3$ ifadelerinin aynı ifade olduğunu söylüyor. Haklı mı? Bir gerekçe gösterin.
 5. $-2$, $1$ ve $3$ sayılarından hangileri $x^2 = x + 6$ denkleminin çözümüdür?

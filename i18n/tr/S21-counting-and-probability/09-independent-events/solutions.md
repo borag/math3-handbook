@@ -100,13 +100,13 @@ Sistem 1: her zincir $0.9^2 = 0.81$ olasılıkla çalışır, bu yüzden sistem 
 :::
 
 ::: hint exr:idp-first-six
-Cevaba $a$ deyin. İlk turda iki oyuncu da altı atmazsa oyun yeniden başlar ve ilk atış yine Ana'dadır.
+Cevaba $a$ deyin. İlk turda iki oyuncu da altı atmazsa oyun yeniden başlar ve ilk atış yine Ayşe'dedir.
 :::
 
 ::: solution exr:idp-first-six
-Ana ilk atışta $\frac{1}{6}$ olasılıkla kazanır. İlk turda ikisi de $\frac{5}{6} \cdot \frac{5}{6} = \frac{25}{36}$ olasılıkla kaçırır ve bağımsızlık gereğince oyun başlangıçtaki gibi olur. Böylece şu denklem çıkar:
+Ayşe ilk atışta $\frac{1}{6}$ olasılıkla kazanır. İlk turda ikisi de $\frac{5}{6} \cdot \frac{5}{6} = \frac{25}{36}$ olasılıkla kaçırır ve bağımsızlık gereğince oyun başlangıçtaki gibi olur. Böylece şu denklem çıkar:
 $$ a = \frac{1}{6} + \frac{25}{36} a, \quad \text{yani} \quad \frac{11}{36} a = \frac{6}{36}, \quad a = \frac{6}{11} \approx 0.545. $$
-İlk atışı yaptığı için Ana'nın avantajı vardır.
+İlk atışı yaptığı için Ayşe'nin avantajı vardır.
 :::
 
 ::: hint exr:idp-best-of-five

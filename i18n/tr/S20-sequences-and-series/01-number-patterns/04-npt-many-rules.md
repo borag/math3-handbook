@@ -6,17 +6,17 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir bilmece soruyor: $1, 2, 4, \dots$ dizisinin sonraki terimi nedir? Ana 8 diyor, çünkü her terim kendinden önceki terimin iki katıdır. Minh 7 diyor, çünkü adımlar $+1$ ve $+2$, bu yüzden sonraki adım $+3$ olur. Hangisi haklı?
+Bir bilmece soruyor: $1, 2, 4, \dots$ dizisinin sonraki terimi nedir? Ayşe 8 diyor, çünkü her terim kendinden önceki terimin iki katıdır. Minh 7 diyor, çünkü adımlar $+1$ ve $+2$, bu yüzden sonraki adım $+3$ olur. Hangisi haklı?
 
 ## Bir bilmeceye iki cevap
 
-İki kural da iyi kuraldır. Ana'nın kuralı $a_n = 2^{n-1}$ olur. Bu kural $1, 2, 4, 8, 16, 32$ diye sürer. Minh'in kuralı sırayla $1, 2, 3, \dots$ ekler. İkinci farkların hepsi 1 olduğu için @thm:npt-second gereğince formülü ikinci derecedendir ve ilk üç terimden $b_n = \frac{n^2 - n + 2}{2}$ buluruz. Bu kural $1, 2, 4, 7, 11, 16$ diye sürer. İki kural $n = 1, 2, 3$ için aynı değeri verir, sonra ayrılır (@fig:npt-forks).
+İki kural da iyi kuraldır. Ayşe'nin kuralı $a_n = 2^{n-1}$ olur. Bu kural $1, 2, 4, 8, 16, 32$ diye sürer. Minh'in kuralı sırayla $1, 2, 3, \dots$ ekler. İkinci farkların hepsi 1 olduğu için @thm:npt-second gereğince formülü ikinci derecedendir ve ilk üç terimden $b_n = \frac{n^2 - n + 2}{2}$ buluruz. Bu kural $1, 2, 4, 7, 11, 16$ diye sürer. İki kural $n = 1, 2, 3$ için aynı değeri verir, sonra ayrılır (@fig:npt-forks).
 
 ::: figure fig:npt-forks {fig=s20-npt-forks width=0.62}
 İlk üç terimi aynı olan iki kural: $1, 2, 4$. İkiyle çarpma 8, 16 ve 32 ile sürer. $1, 2, 3, \dots$ eklemek 7, 11 ve 16 ile sürer.
 :::
 
-Üç terim, Ana ile Minh arasında karar vermez. Bilmecenin birden fazla cevabı vardır, hatta istediğimiz kadar cevabı vardır.
+Üç terim, Ayşe ile Minh arasında karar vermez. Bilmecenin birden fazla cevabı vardır, hatta istediğimiz kadar cevabı vardır.
 
 ## Sonraki terim herhangi bir sayı olabilir
 

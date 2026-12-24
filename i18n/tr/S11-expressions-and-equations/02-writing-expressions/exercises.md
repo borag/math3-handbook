@@ -50,7 +50,7 @@ Lina $a$ yaşında. Babasının yaşı, onun yaşının 4 katından 2 eksiktir; 
 :::
 
 ::: exercise exr:wri-bar-share {level=2}
-Ana ve Eren'in toplam 40 bilyesi var. Eren'in bilye sayısı Ana'nınkinin üç katı. Bir şerit modeli çizin ve her birinin kaç bilyesi olduğunu bulun.
+Ayşe ve Eren'in toplam 40 bilyesi var. Eren'in bilye sayısı Ayşe'ninkinin üç katı. Bir şerit modeli çizin ve her birinin kaç bilyesi olduğunu bulun.
 :::
 
 ::: exercise exr:wri-bar-fewer {level=2}
@@ -104,5 +104,5 @@ Ardışık üç çift sayının toplamının 6'nın katı olduğunu ispatlayın.
 ## Konuşalım
 
 - Arkadaşınız “$n$'den 5 eksik”, “$n$ eksi 5” ve “$n$'nin 5 azaltılması” söz öbeklerinin hepsinin aynı sayıyı adlandırdığını söylüyor. Bu doğru mu? $5 - n$ için bir söz öbeği bulun ve hangi söz öbeklerinin sayıları ifadedeki sıraya göre yerleştirdiğini konuşun.
-- Çıkartmaların hikâyesi için sizden küçük bir öğrenciye şerit modeli çizmeyi öğretin. Tom'un Ana'dan 3 çıkartma fazlası var ve ikisinin toplam 25 çıkartması var. Şeritleri onun çizmesini sağlayın ve Ana'nın çıkartma sayısını resimden bulmasını isteyin.
+- Çıkartmaların hikâyesi için sizden küçük bir öğrenciye şerit modeli çizmeyi öğretin. Tom'un Ayşe'den 3 çıkartma fazlası var ve ikisinin toplam 25 çıkartması var. Şeritleri onun çizmesini sağlayın ve Ayşe'nin çıkartma sayısını resimden bulmasını isteyin.
 - Küçük proje: ardışık tam sayılarla, örneğin dört ya da beş sayıyla, kendi sayı oyununuzu yapın. Bunu beş arkadaşınıza uygulayın. Sonra oyunun neden her zaman işe yaradığını gösteren, harflerle yazılmış bir ispat yazın.

@@ -85,7 +85,7 @@ $150 + 150 = 300$ alın. Her 150, 200'e yukarı yuvarlanır, bu yüzden tahmin $
 :::
 
 ::: solution exr:est-mystery
-(a) 70'e yuvarlanan sayılar 65 ile 74 arasındadır. Yalnızca 66'nın iki rakamı aynıdır. Ana'nın sayısı 66'dır. (b) 250'ye yuvarlanan sayılar 245 ile 254 arasındadır. 300'e yuvarlanan sayılar 250 ile 349 arasındadır. İki listede de bulunan sayılar 250, 251, 252, 253 ve 254'tür.
+(a) 70'e yuvarlanan sayılar 65 ile 74 arasındadır. Yalnızca 66'nın iki rakamı aynıdır. Ayşe'nin sayısı 66'dır. (b) 250'ye yuvarlanan sayılar 245 ile 254 arasındadır. 300'e yuvarlanan sayılar 250 ile 349 arasındadır. İki listede de bulunan sayılar 250, 251, 252, 253 ve 254'tür.
 :::
 
 ::: solution exr:est-round-twice

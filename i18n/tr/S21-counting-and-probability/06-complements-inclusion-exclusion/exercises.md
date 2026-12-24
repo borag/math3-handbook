@@ -39,7 +39,7 @@ Kırmızı, beyaz ve mavi üç zar atılıyor. $6^3 = 216$ çıktıdan kaçında
 :::
 
 ::: exercise exr:inx-row {level=2}
-Ana ve Bao'nun da aralarında bulunduğu altı kişi, 6 sandalyelik bir sıraya oturuyor. Kaç farklı biçimde (a) Ana ile Bao yan yana oturmaz, (b) Ana ilk sandalyede, Bao da son sandalyede oturmaz?
+Ayşe ve Bao'nun da aralarında bulunduğu altı kişi, 6 sandalyelik bir sıraya oturuyor. Kaç farklı biçimde (a) Ayşe ile Bao yan yana oturmaz, (b) Ayşe ilk sandalyede, Bao da son sandalyede oturmaz?
 :::
 
 ::: exercise exr:inx-bits {level=2}

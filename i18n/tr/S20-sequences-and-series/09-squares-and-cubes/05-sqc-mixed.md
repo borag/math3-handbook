@@ -61,7 +61,7 @@ Her terim, iki komşu sayının çarpımının yarısıdır: $T_k = \frac12 k(k 
 :::
 
 ::: example ex:sqc-tetra-pile (12 katlı bir yığın)
-Ana, portakallardan 12 katlı bir üçgen yığın yapıyor. En alt katta $T_{12} = 78$ portakal var ve yığında $\mathrm{Te}_{12} = \frac{12 \cdot 13 \cdot 14}{6} = 364$ portakal var. 12 katlı bir kare piramitte ise $P_{12} = 650$ portakal vardır.
+Ayşe, portakallardan 12 katlı bir üçgen yığın yapıyor. En alt katta $T_{12} = 78$ portakal var ve yığında $\mathrm{Te}_{12} = \frac{12 \cdot 13 \cdot 14}{6} = 364$ portakal var. 12 katlı bir kare piramitte ise $P_{12} = 650$ portakal vardır.
 :::
 
 ## Üçgen yığınlardan kare yığınlar

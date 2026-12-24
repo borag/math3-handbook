@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:cmb-order
 1. Hayır. 4 öğrencilik bir grup, sıra ne olursa olsun aynı gruptur.
-2. Evet. Ana'nın başkan, Bo'nun başkan yardımcısı olması, Bo'nun başkan, Ana'nın başkan yardımcısı olmasından farklıdır.
+2. Evet. Ayşe'nin başkan, Bo'nun başkan yardımcısı olması, Bo'nun başkan, Ayşe'nin başkan yardımcısı olmasından farklıdır.
 3. Hayır. Öğrenci aynı 3 soruluk kümeyi cevaplar.
 4. Evet. Ziyaretler birbiri ardına yapılır, bu yüzden iki farklı sıra iki farklı plandır.
 :::

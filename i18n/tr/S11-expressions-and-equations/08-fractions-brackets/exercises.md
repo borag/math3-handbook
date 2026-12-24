@@ -80,7 +80,7 @@ Rhind papirüsündeki 24. problem şöyle der: Bir miktar ile o miktarın dörtt
 :::
 
 ::: exercise exr:fra-bill {level=2}
-Üç arkadaş bir hesabı paylaşıyor. Ana dörtte birini, Eren üçte birini ödüyor. Chris de 25 avro olan geri kalanı ödüyor. Bir denklem yazın ve hesabın tutarını bulun. Her arkadaş ne kadar ödüyor?
+Üç arkadaş bir hesabı paylaşıyor. Ayşe dörtte birini, Eren üçte birini ödüyor. Chris de 25 avro olan geri kalanı ödüyor. Bir denklem yazın ve hesabın tutarını bulun. Her arkadaş ne kadar ödüyor?
 :::
 
 ::: exercise exr:fra-class {level=2}

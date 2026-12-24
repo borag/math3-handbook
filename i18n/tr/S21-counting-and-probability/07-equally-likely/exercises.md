@@ -47,7 +47,7 @@ LETTER sözcüğünün altı harfi rastgele bir sırayla yan yana diziliyor. İk
 :::
 
 ::: exercise exr:eql-round-table {level=2}
-Aralarında Ana ve Eren'in de bulunduğu sekiz kişi, 8 sandalyeli yuvarlak bir masaya rastgele bir sırayla oturuyor. Ana ile Eren'in yan yana oturma olasılığını bulun. @ex:eql-seats içindeki sıra ile karşılaştırın.
+Aralarında Ayşe ve Eren'in de bulunduğu sekiz kişi, 8 sandalyeli yuvarlak bir masaya rastgele bir sırayla oturuyor. Ayşe ile Eren'in yan yana oturma olasılığını bulun. @ex:eql-seats içindeki sıra ile karşılaştırın.
 :::
 
 ::: exercise exr:eql-months {level=2}
@@ -75,7 +75,7 @@ Bir odada başka kaç kişi olmalıdır ki en az birinin sizinle aynı gün doğ
 :::
 
 ::: exercise exr:eql-more-heads {level=4}
-Ana $n + 1$ adil madenî para atıyor, Bob ise $n$ adil madenî para atıyor. Ana'nın Bob'dan daha fazla tura atma olasılığının tam olarak $\frac{1}{2}$ olduğunu ispatlayın.
+Ayşe $n + 1$ adil madenî para atıyor, Bob ise $n$ adil madenî para atıyor. Ayşe'nin Bob'dan daha fazla tura atma olasılığının tam olarak $\frac{1}{2}$ olduğunu ispatlayın.
 :::
 
 ## Konuşalım

@@ -60,7 +60,7 @@ Bir zemin 360 cm'ye 504 cm boyutlarındadır. Zemin, kesme yapılmadan aynı bü
 :::
 
 ::: exercise exr:gcl-bags {level=2}
-Ana'nın 48 kurşun kalemi ve 60 silgisi var. Her torbanın içindekiler aynı olacak şekilde hepsini torbalara koyuyor. En fazla kaç torba yapabilir? Her torbada ne var?
+Ayşe'nin 48 kurşun kalemi ve 60 silgisi var. Her torbanın içindekiler aynı olacak şekilde hepsini torbalara koyuyor. En fazla kaç torba yapabilir? Her torbada ne var?
 :::
 
 ::: exercise exr:gcl-gears {level=2}

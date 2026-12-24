@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ana bir sayı tutuyor. Sayıyı 3 ile çarpıp 4 ekliyor ve sayıya 10 eklediğinde bulduğu sonucun aynısını buluyor. Sayı kaçtır? Bir sayıdan sonra başka bir sayı deneyerek tahmin edebilir ve kontrol edebilirsiniz. Şansınız varsa sayıyı bulursunuz. Bu kitap şansa gerek duymayan bir yol öğretir. Soruyu $3x + 4 = x + 10$ denklemi olarak yazarsınız ve her zaman işe yarayan üç kısa adımda çözersiniz.
+Ayşe bir sayı tutuyor. Sayıyı 3 ile çarpıp 4 ekliyor ve sayıya 10 eklediğinde bulduğu sonucun aynısını buluyor. Sayı kaçtır? Bir sayıdan sonra başka bir sayı deneyerek tahmin edebilir ve kontrol edebilirsiniz. Şansınız varsa sayıyı bulursunuz. Bu kitap şansa gerek duymayan bir yol öğretir. Soruyu $3x + 4 = x + 10$ denklemi olarak yazarsınız ve her zaman işe yarayan üç kısa adımda çözersiniz.
 
 ## Neden okumalı
 

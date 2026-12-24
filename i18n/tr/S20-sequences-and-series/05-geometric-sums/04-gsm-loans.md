@@ -88,7 +88,7 @@ Bu sonuçla @prop:gsm-payment önermesini kontrol edebiliriz. @thm:gsm-sum gere�
 
 ## Uzun vadeli krediler
 
-Uzun vadeli bir kredide ilk ödemelerin büyük kısmını faiz alır. Ana ve Tom, yıllık %4 faizle 25 yıllığına 200 000 kredi çekerek bir daire alıyor. Yıllık ödemeleri $\frac{200\,000 \cdot 0.04}{1 - 1.04^{-25}} \approx 12\,802.39$'dur. İlk yılın faizi 8000'dir, bu yüzden ilk ödemenin yalnızca 4802.39'u borcu kapatır. Toplamda $25 \cdot 12\,802.39 \approx 320\,060$ öderler, bu da krediden 120 060 fazladır. @fig:gsm-split her ödemenin nasıl bölündüğünü gösteriyor. Borç başta yavaş düşer: 25 yılın 15'inden sonra hâlâ 103 838.87 borç vardır, bu da kredinin yarısından fazladır.
+Uzun vadeli bir kredide ilk ödemelerin büyük kısmını faiz alır. Ayşe ve Tom, yıllık %4 faizle 25 yıllığına 200 000 kredi çekerek bir daire alıyor. Yıllık ödemeleri $\frac{200\,000 \cdot 0.04}{1 - 1.04^{-25}} \approx 12\,802.39$'dur. İlk yılın faizi 8000'dir, bu yüzden ilk ödemenin yalnızca 4802.39'u borcu kapatır. Toplamda $25 \cdot 12\,802.39 \approx 320\,060$ öderler, bu da krediden 120 060 fazladır. @fig:gsm-split her ödemenin nasıl bölündüğünü gösteriyor. Borç başta yavaş düşer: 25 yılın 15'inden sonra hâlâ 103 838.87 borç vardır, bu da kredinin yarısından fazladır.
 
 ::: figure fig:gsm-split {fig=s20-gsm-split width=0.9}
 200 000'lik, yıllık %4 faizli bir kredinin 12 802.39'luk 25 yıllık taksidi. Her sütunun koyu kısmı faizdir, açık kısmı borcu kapatır. Açık kısımlar her yıl 1.04 çarpanıyla büyür, 4802.39'dan yaklaşık 12 310'a çıkar.

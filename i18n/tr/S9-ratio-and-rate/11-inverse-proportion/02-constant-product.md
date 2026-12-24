@@ -33,7 +33,7 @@ Sabit çarpım $5 \times 12 = 60$ pompa-saattir. Bu, havuzun gerektirdiği işti
 :::
 
 ::: example ex:ivp-not-inverse (Örnek olmayan bir durum: iki kız kardeşin yaşları)
-Ana 4 yaşında, kız kardeşi 10 yaşında. Gelecek yıl 5 ve 11, ondan sonraki yıl 6 ve 12 yaşında olacaklar. Çarpımlar $4 \times 10 = 40$, $5 \times 11 = 55$ ve $6 \times 12 = 72$'dir. Bunlar aynı değildir, bu yüzden yaşlar ters orantılı değildir. Burada fark sabit kalır: kız kardeş her zaman 6 yaş büyüktür. İki yaş da artar, yani bu bir “biri artınca öteki azalır” hikâyesi bile değildir.
+Ayşe 4 yaşında, kız kardeşi 10 yaşında. Gelecek yıl 5 ve 11, ondan sonraki yıl 6 ve 12 yaşında olacaklar. Çarpımlar $4 \times 10 = 40$, $5 \times 11 = 55$ ve $6 \times 12 = 72$'dir. Bunlar aynı değildir, bu yüzden yaşlar ters orantılı değildir. Burada fark sabit kalır: kız kardeş her zaman 6 yaş büyüktür. İki yaş da artar, yani bu bir “biri artınca öteki azalır” hikâyesi bile değildir.
 :::
 
 ## İki katına çıkınca yarıya iner

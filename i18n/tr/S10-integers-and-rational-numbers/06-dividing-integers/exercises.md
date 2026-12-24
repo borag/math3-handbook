@@ -127,7 +127,7 @@ Her satırda bir hata var. Hatayı bulun ve doğru sonucu yazın.
 :::
 
 ::: exercise exr:idv-savings {level=2}
-Altı ayda Ana'nın kumbarasındaki paranın toplam değişimi $-90$ oldu. Bazı aylarda kumbaraya bozuk para koydu, bazı aylarda kumbaradan bozuk para çıkardı.
+Altı ayda Ayşe'nin kumbarasındaki paranın toplam değişimi $-90$ oldu. Bazı aylarda kumbaraya bozuk para koydu, bazı aylarda kumbaradan bozuk para çıkardı.
 
 1. Aylık ortalama değişimi bulun.
 2. Beş aydaki değişimler $20$, $-50$, $-10$, $30$ ve $-40$ oldu. Altıncı aydaki değişimi bulun.
@@ -138,7 +138,7 @@ $a$, $b$ ve $c$ sayılar olsun; $b$ ve $c$ sıfırdan farklı olsun. $(a \div b)
 :::
 
 ::: exercise exr:idv-zero-over-zero {level=3}
-Ana şöyle diyor: “$0 \div 0$ bölümü 1'dir, çünkü bir sayının kendisine bölümü 1'dir.” Eren şöyle diyor: “$0 \div 0$ bölümü 0'dır, çünkü 0'ın herhangi bir sayıya bölümü 0'dır.” Her bir savdaki yanlışı açıklayın. Bölümün tanımını kullanın.
+Ayşe şöyle diyor: “$0 \div 0$ bölümü 1'dir, çünkü bir sayının kendisine bölümü 1'dir.” Eren şöyle diyor: “$0 \div 0$ bölümü 0'dır, çünkü 0'ın herhangi bir sayıya bölümü 0'dır.” Her bir savdaki yanlışı açıklayın. Bölümün tanımını kullanın.
 :::
 
 ::: exercise exr:idv-shift {level=3}

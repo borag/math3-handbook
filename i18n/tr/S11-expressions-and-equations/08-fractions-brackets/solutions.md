@@ -98,7 +98,7 @@ Denklem $x + \frac{x}{4} = 15$. 4 ile çarpın: $4x + x = 60$, buradan $5x = 60$
 :::
 
 ::: solution exr:fra-bill
-$\frac{x}{4} + \frac{x}{3} + 25 = x$. 12 ile çarpın: $3x + 4x + 300 = 12x$, buradan $5x = 300$ ve $x = 60$. Ana 15 avro, Eren 20, Chris de 25 avro öder. Kontrol: $15 + 20 + 25 = 60$.
+$\frac{x}{4} + \frac{x}{3} + 25 = x$. 12 ile çarpın: $3x + 4x + 300 = 12x$, buradan $5x = 300$ ve $x = 60$. Ayşe 15 avro, Eren 20, Chris de 25 avro öder. Kontrol: $15 + 20 + 25 = 60$.
 :::
 
 ::: solution exr:fra-class
