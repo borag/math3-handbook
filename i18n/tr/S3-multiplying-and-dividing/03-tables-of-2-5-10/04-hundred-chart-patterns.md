@@ -25,7 +25,7 @@ Yüzlük tablonun her satırında 10 kare vardır. Bu yüzden 10'luk bir adım t
 :::
 
 ::: pitfall pit:tab-first-digit (Son rakama bakın)
-Ben şöyle diyor: “27, 2 ile başlıyor, bu yüzden 2'nin tablosunda.” Ama ilk rakam bunu söylemez. Son rakama bakın: 27, 7 ile biter, bu yüzden ikişer ritmik sayarken onu atlarsınız: 24, 26, 28.
+Eren şöyle diyor: “27, 2 ile başlıyor, bu yüzden 2'nin tablosunda.” Ama ilk rakam bunu söylemez. Son rakama bakın: 27, 7 ile biter, bu yüzden ikişer ritmik sayarken onu atlarsınız: 24, 26, 28.
 :::
 
 ## Oyun: Tablo bingosu
@@ -33,7 +33,7 @@ Ben şöyle diyor: “27, 2 ile başlıyor, bu yüzden 2'nin tablosunda.” Ama 
 İki ya da daha fazla oyuncu için bir oyun. Her oyuncu 3 satır ve 3 sütunluk bir kart çizer ve içine 2, 5 ve 10'un tablolarından 9 farklı sayı yazar. İki zar atın. İlk zar adım sayısıdır. İkinci zar tabloyu seçer: 1 ya da 2 gelirse 2, 3 ya da 4 gelirse 5, 5 ya da 6 gelirse 10. Çarpımı söyleyin. Kartında o sayı olan oyuncu onu çizer. Önce tam bir satırı dolduran oyuncu kazanır. @fig:tab-game bir kartı ve bir atışı gösteriyor.
 
 ::: figure fig:tab-game {fig=s3-tab-game width=1}
-Tablo bingosu: (a) 3 ve 5 atışı $3 \times 10 = 30$ demektir; (b) Lan'ın kartı, 30 çizilmiş.
+Tablo bingosu: (a) 3 ve 5 atışı $3 \times 10 = 30$ demektir; (b) Canan'ın kartı, 30 çizilmiş.
 :::
 
 ::: check chk:tab-patterns

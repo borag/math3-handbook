@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başında Ben, Kim'in hazinesini iki sayıyla buldu: çit boyunca 4 ve yukarı 3. Hazine $(4, 3)$ noktasındadır.
+- Bölümün başında Eren, Kim'in hazinesini iki sayıyla buldu: çit boyunca 4 ve yukarı 3. Hazine $(4, 3)$ noktasındadır.
 - Orijin, bir ızgaranın iki sayı doğrusunun kesiştiği köşedir. $(0, 0)$ noktasıdır.
 - Bir noktanın iki koordinatı vardır. Birincisi orijinden ne kadar sağa, ikincisi ne kadar yukarı gideceğinizi söyler. Önce sağa, sonra yukarı.
 - Sıra önemlidir: $(1, 4)$ ve $(4, 1)$ farklı noktalardır. Her noktanın tek bir koordinat çifti vardır (@prop:pog-one-pair).

@@ -39,7 +39,7 @@ Kim, $3486 + 2719$ işlemini yapıyor ve 5105 buluyor. En yakın yüzlüğe yuva
 :::
 
 ::: exercise exr:est4-check-quotient {level=2}
-Ben, $4224 \div 4$ işlemini yapıyor ve 156 buluyor. Bir tahminle hata yaptığını gösterin. Neyi unutmuş?
+Eren, $4224 \div 4$ işlemini yapıyor ve 156 buluyor. Bir tahminle hata yaptığını gösterin. Neyi unutmuş?
 :::
 
 ::: exercise exr:est4-big-product {level=2}
@@ -59,7 +59,7 @@ Bir bahçede her sırada 58 bitki olan 9 sıra var. 450'den fazla bitki var mı?
 :::
 
 ::: exercise exr:est4-typed {level=2}
-Lan'ın hesap makinesi $49 \times 5$ için 2450 gösteriyor. $49 \times 5$ işlemini tahmin edin. Lan hangi sayıyı yanlış yazmış?
+Canan'ın hesap makinesi $49 \times 5$ için 2450 gösteriyor. $49 \times 5$ işlemini tahmin edin. Canan hangi sayıyı yanlış yazmış?
 :::
 
 ::: exercise exr:est4-cannot-tell {level=3}
@@ -81,5 +81,5 @@ $50 \times 20$ ile $46 \times 25$ işlemlerini karşılaştırın. Sonra $40 \ti
 ## Konuşalım
 
 1. Ne zaman yalnızca bir tahmine, ne zaman kesin cevaba ihtiyacınız olur? Her biri için bir örnek verin.
-2. Kim şöyle diyor: “Tahmin, rastgele bir sayı söylemektir.” Ben şöyle diyor: “Tahmin, yuvarlak sayılarla yapılan bir hesaptır.” Hangisi haklı?
+2. Kim şöyle diyor: “Tahmin, rastgele bir sayı söylemektir.” Eren şöyle diyor: “Tahmin, yuvarlak sayılarla yapılan bir hesaptır.” Hangisi haklı?
 3. Cevabınız tahmine yakın. Bu, cevabın doğru olduğunu gösterir mi?

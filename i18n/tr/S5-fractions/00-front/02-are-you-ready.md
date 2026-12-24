@@ -17,7 +17,7 @@ Cevaplar kitabın sonundadır (@sec:answers-tests). Her cevabın yanında, o kon
 3. $47 \div 5$ işlemini yapın. Bölümü ve kalanı yazın.
 4. Üç çocuk 18 kirazı eşit olarak paylaşıyor. Her çocuğa kaç kiraz düşer?
 5. Bir dikdörtgen 4 kare uzunluğunda ve 3 kare genişliğindedir. Onu kaç kare kaplar?
-6. Ben'in 24 çıkartması var. Lan'ın çıkartma sayısı Ben'inkinden 9 az. İkisinin birlikte kaç çıkartması var? Bir şerit modeli çizin.
+6. Eren'in 24 çıkartması var. Canan'ın çıkartma sayısı Eren'inkinden 9 az. İkisinin birlikte kaç çıkartması var? Bir şerit modeli çizin.
 7. @fig:ready-line içindeki sayı doğrusuna bakın. Nokta hangi sayının üzerindedir?
 8. $3 \times 4 + 5$ ve $3 \times (4 + 5)$ işlemlerini yapın.
 9. 6'nın ilk beş katını yazın.

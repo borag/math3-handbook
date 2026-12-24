@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in sınıfında 389 kapak var. Lan'ın sınıfında 412 kapak var. Hangi sınıfta daha fazla kapak var? @fig:count-compare içindeki bloklara bakın.
+Eren'in sınıfında 389 kapak var. Canan'ın sınıfında 412 kapak var. Hangi sınıfta daha fazla kapak var? @fig:count-compare içindeki bloklara bakın.
 
 ::: figure fig:count-compare {fig=s2-count-compare width=1}
 (a) 389, 3 yüzlük, 8 onluk ve 9 birliktir. (b) 412, 4 yüzlük, 1 onluk ve 2 birliktir.
 :::
 
-Lan'ın sınıfının 4 plakası var. Ben'in sınıfının yalnızca 3 plakası var. Ben'in bütün çubukları ve küpleri bir araya gelse bile bir plaka daha etmez. Yani 412, 389'dan büyüktür. Bunu $412 > 389$ ya da $389 < 412$ diye yazarız.
+Canan'ın sınıfının 4 plakası var. Eren'in sınıfının yalnızca 3 plakası var. Eren'in bütün çubukları ve küpleri bir araya gelse bile bir plaka daha etmez. Yani 412, 389'dan büyüktür. Bunu $412 > 389$ ya da $389 < 412$ diye yazarız.
 
 ::: proposition prop:thou-compare (Üç basamaklı sayıları karşılaştırma)
 İki üç basamaklı sayıyı karşılaştırmak için önce yüzlüklere bakın. Yüzlüğü fazla olan sayı büyüktür. Yüzlükler aynıysa onluklara bakın. Onluklar da aynıysa birliklere bakın.
@@ -31,7 +31,7 @@ Bir sayıda en çok 9 onluk ve 9 birlik olabilir. Bu 99 eder ve 99, bir yüzlük
 :::
 
 ::: pitfall pit:thou-big-digits
-Ben şöyle diyor: “389, 412'den büyüktür, çünkü 3, 8 ve 9 büyük rakamlardır.” Bu yanlıştır. Önce yüzlüklere bakın. 412'de 4 yüzlük var, 389'da ise yalnızca 3. Burada onluklardaki ve birliklerdeki rakamların önemi yoktur.
+Eren şöyle diyor: “389, 412'den büyüktür, çünkü 3, 8 ve 9 büyük rakamlardır.” Bu yanlıştır. Önce yüzlüklere bakın. 412'de 4 yüzlük var, 389'da ise yalnızca 3. Burada onluklardaki ve birliklerdeki rakamların önemi yoktur.
 :::
 
 Üç basamaklı bir sayı, bir ya da iki basamaklı her sayıdan büyüktür. Yani $102 > 98$. 102'de bir yüzlük var, 98'de hiç yok.

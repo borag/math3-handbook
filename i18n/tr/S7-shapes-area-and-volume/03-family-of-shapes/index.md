@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Rüzgârlı bir öğleden sonra Lan, yeni uçurtmasını parkta uçuruyor. Ben ile Kim çimlerin üzerinde oturup uçurtmayı izliyor. Uçurtmanın dört düz kenarı var. İki çapraz çubuk onu açık tutuyor. Parkın arkasında üçgen çatılı, kare pencereli ve dikdörtgen kapılı küçük bir ev var. @fig:shp-opening içindeki resme bakın.
+Rüzgârlı bir öğleden sonra Canan, yeni uçurtmasını parkta uçuruyor. Eren ile Kim çimlerin üzerinde oturup uçurtmayı izliyor. Uçurtmanın dört düz kenarı var. İki çapraz çubuk onu açık tutuyor. Parkın arkasında üçgen çatılı, kare pencereli ve dikdörtgen kapılı küçük bir ev var. @fig:shp-opening içindeki resme bakın.
 
 ::: figure fig:shp-opening {fig=s7-shp-opening width=0.7}
-Lan'ın uçurtması küçük bir evin üzerinde uçuyor. Uçurtmanın dört kenarı ve iki çapraz çubuğu var. Evin üçgen bir çatısı, kare bir penceresi ve dikdörtgen bir kapısı var.
+Canan'ın uçurtması küçük bir evin üzerinde uçuyor. Uçurtmanın dört kenarı ve iki çapraz çubuğu var. Evin üçgen bir çatısı, kare bir penceresi ve dikdörtgen bir kapısı var.
 :::
 
-Ben, “Senin uçurtman uzatılmış bir kare,” diyor. Kim, “Hayır,” diyor. “Karenin dört kenarı eşittir. Uçurtmanın üstteki iki kenarı kısa, alttaki iki kenarı uzun.” Lan ipi çekiyor. “O zaman bu ne? Kare değil, dikdörtgen de değil. Hiç dik açısı yok.”
+Eren, “Senin uçurtman uzatılmış bir kare,” diyor. Kim, “Hayır,” diyor. “Karenin dört kenarı eşittir. Uçurtmanın üstteki iki kenarı kısa, alttaki iki kenarı uzun.” Canan ipi çekiyor. “O zaman bu ne? Kare değil, dikdörtgen de değil. Hiç dik açısı yok.”
 
 Çocuklar birkaç şeklin adını biliyor: [[triangle|üçgen]], [[square|kare]] ve [[rectangle|dikdörtgen]]. Ama düz kenarlı daha pek çok şekil var. Bu bölümde onlara ad verecek ve onları kenarlarına ve açılarına göre sınıflayacaksınız. Sonra bazı şekillerin birden fazla aileye ait olduğunu göreceksiniz. Her kare aynı zamanda bir dikdörtgendir ve her kare aynı zamanda bir deltoittir. Sonunda şekillerin birbiriyle nasıl ilişkili olduğunu gösteren bir soy ağacı çizeceksiniz.
 

@@ -73,7 +73,7 @@ Karşısındaki açı da $70^\circ$'dir (@prop:shp-para-opposite). Öbür iki a�
 :::
 
 ::: solution exr:shp-cut-square
-(a) Her üçgenin iki eşit kenarı, yani karenin kenarları, ve bir dik açısı vardır. Bu yüzden her biri ikizkenar dik üçgendir. (b) Dik açı $90^\circ$'dir. Öbür iki açı eşittir ve birlikte $90^\circ$ eder, bu yüzden her biri $45^\circ$'dir. (c) Her üçgenin bir dik açısı vardır ama iki kısa kenarı farklıdır. Bu yüzden Ben iki çeşitkenar dik üçgen elde eder.
+(a) Her üçgenin iki eşit kenarı, yani karenin kenarları, ve bir dik açısı vardır. Bu yüzden her biri ikizkenar dik üçgendir. (b) Dik açı $90^\circ$'dir. Öbür iki açı eşittir ve birlikte $90^\circ$ eder, bu yüzden her biri $45^\circ$'dir. (c) Her üçgenin bir dik açısı vardır ama iki kısa kenarı farklıdır. Bu yüzden Eren iki çeşitkenar dik üçgen elde eder.
 :::
 
 ::: solution exr:shp-ten-sides

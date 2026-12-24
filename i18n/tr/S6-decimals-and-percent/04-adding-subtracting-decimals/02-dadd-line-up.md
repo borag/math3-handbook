@@ -10,7 +10,7 @@ Doğal sayılarla işlem yaparken sayıları sütunlara yazarız: birler birleri
 
 ## Basamak tablosunu kullanın
 
-Lan'ın ailesi markete 2.35 km, havuza 1.4 km gidiyor. Toplam kaç kilometre gidiyorlar? İki sayıyı @fig:dadd-place-chart içindeki gibi bir basamak tablosuna yazın. 2.35 sayısındaki 2 ile 1.4 sayısındaki 1 birler sütununa girer. 3 ile 4 onda birler sütununa girer. 5 yüzde birler sütununa girer. 1.4 sayısında yüzde bir yoktur, bu yüzden onun yüzde birler hücresi boştur.
+Canan'ın ailesi markete 2.35 km, havuza 1.4 km gidiyor. Toplam kaç kilometre gidiyorlar? İki sayıyı @fig:dadd-place-chart içindeki gibi bir basamak tablosuna yazın. 2.35 sayısındaki 2 ile 1.4 sayısındaki 1 birler sütununa girer. 3 ile 4 onda birler sütununa girer. 5 yüzde birler sütununa girer. 1.4 sayısında yüzde bir yoktur, bu yüzden onun yüzde birler hücresi boştur.
 
 ::: figure fig:dadd-place-chart {fig=s6-dadd-place-chart width=0.6}
 Birler, onda birler ve yüzde birler sütunlarından oluşan bir basamak tablosu. Satırlar 2.35 ve 1.4 sayılarını gösteriyor. Kalın çizginin altında 3.75 toplamı var. Her satırda birlerden sonra bir nokta duruyor.
@@ -20,7 +20,7 @@ Birler, onda birler ve yüzde birler sütunlarından oluşan bir basamak tablosu
 
 ## Sayıları sütunlara yazın
 
-Kâğıt üzerinde tabloyu çizmeyiz ama sütunlarını koruruz. @fig:dadd-line-up, $2.35 + 1.4$ işlemini yazmanın iki yolunu gösteriyor. (a) içinde son rakamlar alt alta gelir; Ben kurdelelerde böyle yapmıştı. (b) içinde noktalar alt alta gelir.
+Kâğıt üzerinde tabloyu çizmeyiz ama sütunlarını koruruz. @fig:dadd-line-up, $2.35 + 1.4$ işlemini yazmanın iki yolunu gösteriyor. (a) içinde son rakamlar alt alta gelir; Eren kurdelelerde böyle yapmıştı. (b) içinde noktalar alt alta gelir.
 
 ::: figure fig:dadd-line-up {fig=s6-dadd-line-up width=0.75}
 2.35 + 1.4 işlemini sütunlara yazmanın iki yolu. (a) Son rakamlar alt alta ve toplam 2.49. Bu yanlış. (b) Noktalar alt alta, 1.4 sayısı 1.40 diye yazılmış ve toplam 3.75.
@@ -59,5 +59,5 @@ Doğal sayılarda son rakam her zaman birler basamağındadır, bu yüzden sağ 
 ::: check chk:dadd-line-up
 1. $3.6 + 2.15$ işlemini noktaları alt alta getirerek sütunlara yazın ve toplamı bulun.
 2. $5 + 1.25$ ve $0.8 + 0.08$ işlemlerini yapın.
-3. Ben $4.5 + 1.25 = 1.70$ yazıyor. Hatasını bulun ve doğru toplamı bulun.
+3. Eren $4.5 + 1.25 = 1.70$ yazıyor. Hatasını bulun ve doğru toplamı bulun.
 :::

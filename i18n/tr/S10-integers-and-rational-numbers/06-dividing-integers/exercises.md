@@ -138,7 +138,7 @@ $a$, $b$ ve $c$ sayılar olsun; $b$ ve $c$ sıfırdan farklı olsun. $(a \div b)
 :::
 
 ::: exercise exr:idv-zero-over-zero {level=3}
-Ana şöyle diyor: “$0 \div 0$ bölümü 1'dir, çünkü bir sayının kendisine bölümü 1'dir.” Ben şöyle diyor: “$0 \div 0$ bölümü 0'dır, çünkü 0'ın herhangi bir sayıya bölümü 0'dır.” Her bir savdaki yanlışı açıklayın. Bölümün tanımını kullanın.
+Ana şöyle diyor: “$0 \div 0$ bölümü 1'dir, çünkü bir sayının kendisine bölümü 1'dir.” Eren şöyle diyor: “$0 \div 0$ bölümü 0'dır, çünkü 0'ın herhangi bir sayıya bölümü 0'dır.” Her bir savdaki yanlışı açıklayın. Bölümün tanımını kullanın.
 :::
 
 ::: exercise exr:idv-shift {level=3}

@@ -25,7 +25,7 @@ En büyük sayı 14'tür. Birer birer artan bir ölçek 14 adım ister ve grafik
 :::
 
 ::: pitfall pit:bgr-uneven (Aynı uzunlukta adımlar)
-Ben ölçeğine, aralarındaki uzaklık aynı olacak şekilde 0, 2, 4, 10, 20 yazıyor. O zaman 20'nin sütunu 4'ün sütununun beş katı olmaz ve grafik sayıları doğru göstermez. Her adım aynı sayıyı eklemelidir.
+Eren ölçeğine, aralarındaki uzaklık aynı olacak şekilde 0, 2, 4, 10, 20 yazıyor. O zaman 20'nin sütunu 4'ün sütununun beş katı olmaz ve grafik sayıları doğru göstermez. Her adım aynı sayıyı eklemelidir.
 :::
 
 ## Oyun: Zar at ve grafiğe dök

@@ -54,16 +54,16 @@ Fiyat artışı da aynı şekilde işler. $\%10$'luk bir artıştan sonra bir bi
 
 ## Para biriktirme
 
-Ana'nın 40 avrosu var ve her hafta 6 avro biriktiriyor. Ben'in 70 avrosu var ve her hafta 4 avro harcıyor. Kaç hafta sonra paraları eşit olur? @fig:wor-savings ilk haftalar için bir değer tablosu gösteriyor.
+Ana'nın 40 avrosu var ve her hafta 6 avro biriktiriyor. Eren'in 70 avrosu var ve her hafta 4 avro harcıyor. Kaç hafta sonra paraları eşit olur? @fig:wor-savings ilk haftalar için bir değer tablosu gösteriyor.
 
 ::: figure fig:wor-savings {fig=s11-wor-savings width=0.8}
-0'dan 6'ya kadar olan haftalarda Ana'nın ve Ben'in parası. İki satırın değeri yalnızca 3. haftada aynıdır; bu haftada ikisinin de 58 avrosu vardır.
+0'dan 6'ya kadar olan haftalarda Ana'nın ve Eren'in parası. İki satırın değeri yalnızca 3. haftada aynıdır; bu haftada ikisinin de 58 avrosu vardır.
 :::
 
-::: example ex:wor-savings (Ana ve Ben'in birikimleri)
+::: example ex:wor-savings (Ana ve Eren'in birikimleri)
 Adım 1. Hafta sayısına $w$ deyin.
 
-Adım 2. $w$ hafta sonra Ana'nın $40 + 6w$ avrosu, Ben'in $70 - 4w$ avrosu olur. Model $40 + 6w = 70 - 4w$ denklemidir.
+Adım 2. $w$ hafta sonra Ana'nın $40 + 6w$ avrosu, Eren'in $70 - 4w$ avrosu olur. Model $40 + 6w = 70 - 4w$ denklemidir.
 
 Adım 3. İki tarafa da $4w$ ekleyin: $40 + 10w = 70$. 40 çıkarın: $10w = 30$. 10'a bölün: $w = 3$.
 

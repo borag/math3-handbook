@@ -21,11 +21,11 @@ Bir sayı iki onluğun arasındaysa, bu sayının küçük bir sayıyla çarpım
 :::
 
 ::: example ex:bts-books (Kitaplar)
-Bir kitap 28 tutuyor. Lan bunlardan 3 tane alıyor. Yaklaşık ne kadar öder? 28, 30'a yakındır ve $3 \times 30 = 90$ eder, yani ödeme 90'dan biraz azdır. Tam tutar $3 \times 28 = 60 + 24 = 84$'tür.
+Bir kitap 28 tutuyor. Canan bunlardan 3 tane alıyor. Yaklaşık ne kadar öder? 28, 30'a yakındır ve $3 \times 30 = 90$ eder, yani ödeme 90'dan biraz azdır. Tam tutar $3 \times 28 = 60 + 24 = 84$'tür.
 :::
 
 ::: pitfall pit:bts-side-by-side (Doğru olamayacak kadar büyük)
-Ben, $4 \times 23 = 812$ yazıyor. 8 ile 12'yi yan yana yazmış. Bir tahmin hatayı gösterir: çarpım 80 ile 120 arasında olmalıdır ve 812 bundan çok daha büyüktür. Parçaları toplayın: $80 + 12 = 92$.
+Eren, $4 \times 23 = 812$ yazıyor. 8 ile 12'yi yan yana yazmış. Bir tahmin hatayı gösterir: çarpım 80 ile 120 arasında olmalıdır ve 812 bundan çok daha büyüktür. Parçaları toplayın: $80 + 12 = 92$.
 :::
 
 ::: check chk:bts-between

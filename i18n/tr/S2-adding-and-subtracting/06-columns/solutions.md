@@ -9,7 +9,7 @@ reviewed_by: ""
 ::: answer chk:col-line-up
 1. 73'ü 506'nın 06'sının altına yazın. Birlikler: $6 + 3 = 9$. Onluklar: $0 + 7 = 7$. Yüzlükler: 5. Toplam 579'dur.
 2. 8'i 9'un altına yazın. Birlikler: $9 - 8 = 1$. Onluklar ve yüzlükler olduğu gibi kalır. Fark 641'dir.
-3. Ben'in 25'i 250 sayılıyor, bu yüzden $312 + 250 = 562$ buluyor. Doğru toplam $312 + 25 = 337$'dir.
+3. Eren'in 25'i 250 sayılıyor, bu yüzden $312 + 250 = 562$ buluyor. Doğru toplam $312 + 25 = 337$'dir.
 :::
 
 ::: answer chk:col-add-steps
@@ -69,7 +69,7 @@ $600 - 235 = 365$ ve $365 + 148 = 513$. Kütüphanede şimdi 513 kitap var.
 :::
 
 ::: solution exr:col-check-sum
-$465 + 357 = 822$, 812 değil. Yani Ben haklı değil. Doğru cevap $812 - 357 = 455$'tir. Kontrol: $455 + 357 = 812$.
+$465 + 357 = 822$, 812 değil. Yani Eren haklı değil. Doğru cevap $812 - 357 = 455$'tir. Kontrol: $455 + 357 = 812$.
 :::
 
 ::: solution exr:col-thousand
@@ -89,7 +89,7 @@ En büyük fark $654 - 123 = 531$'dir: en büyük sayı üstte, en küçük say�
 :::
 
 ::: solution exr:col-ben-cards
-Yüzlüklere toplamı 9 olan kartları koyun, örneğin 2 ve 7, ve geri kalanı 100'e yakın yapın. Örneğin $214 + 796 = 1010$ ve $216 + 794 = 1010$. Bunlar 1000'den yalnızca 10 uzaktadır. Ben'in kartlarıyla elde edilen hiçbir toplam daha yakın değildir.
+Yüzlüklere toplamı 9 olan kartları koyun, örneğin 2 ve 7, ve geri kalanı 100'e yakın yapın. Örneğin $214 + 796 = 1010$ ve $216 + 794 = 1010$. Bunlar 1000'den yalnızca 10 uzaktadır. Eren'in kartlarıyla elde edilen hiçbir toplam daha yakın değildir.
 :::
 
 ::: solution exr:col-no-break

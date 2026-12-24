@@ -60,7 +60,7 @@ $y = 2^{x^2 - 3x}$ eğrisi ve $y = \frac{1}{4}$ doğrusu. $x = 1$ ve $x = 2$ nok
 :::
 
 ::: pitfall pit:xeq-different-bases (Farklı tabanların üsleri)
-Lan, $4^{x + 1} = 8^x$ denklemini şöyle çözer: “İki yan eşit, o hâlde üsler eşit: $x + 1 = x$. Bu yanlış, yani denklemin çözümü yok.” Ama @prop:xeq-compare iki yanda aynı tabanı ister. 4 ve 8 tabanları farklıdır ve $4^3 = 8^2$ eşitliği, eşit olmayan üslerin eşit kuvvetler verebileceğini gösterir. Önce @ex:xeq-four-eight içindeki gibi iki yanı da 2 tabanıyla yazın.
+Canan, $4^{x + 1} = 8^x$ denklemini şöyle çözer: “İki yan eşit, o hâlde üsler eşit: $x + 1 = x$. Bu yanlış, yani denklemin çözümü yok.” Ama @prop:xeq-compare iki yanda aynı tabanı ister. 4 ve 8 tabanları farklıdır ve $4^3 = 8^2$ eşitliği, eşit olmayan üslerin eşit kuvvetler verebileceğini gösterir. Önce @ex:xeq-four-eight içindeki gibi iki yanı da 2 tabanıyla yazın.
 :::
 
 ## Kuvvetlerin çarpımları ve toplamları

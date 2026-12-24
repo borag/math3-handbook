@@ -83,7 +83,7 @@ yani yarım litreden biraz az.
 :::
 
 ::: pitfall pit:cone-cube-radius (Yarıçapın küpünü alın)
-Ben, yarıçapı 3 cm olan topun hacmini $\frac{4}{3}\pi \times 3^2 = 12\pi$ diye buluyor. Yarıçapın küpünü almak yerine karesini alıyor. Bir hacim için üç uzunluk gerekir, bu yüzden yarıçap üç kez yer alır: $r^3 = r \times r \times r$. Ayrıca bir problem topun çapını veriyorsa önce onu ikiye bölün.
+Eren, yarıçapı 3 cm olan topun hacmini $\frac{4}{3}\pi \times 3^2 = 12\pi$ diye buluyor. Yarıçapın küpünü almak yerine karesini alıyor. Bir hacim için üç uzunluk gerekir, bu yüzden yarıçap üç kez yer alır: $r^3 = r \times r \times r$. Ayrıca bir problem topun çapını veriyorsa önce onu ikiye bölün.
 :::
 
 ::: check chk:cone-sphere-volume

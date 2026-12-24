@@ -51,7 +51,7 @@ Kim'in 5 çubuğu ve 5 küçük küpü var. Bunlar 55'i gösterir. Bu, 4 çubuk 
 :::
 
 ::: solution exr:carry-stickers
-$38 + 45 = 83$. Birlikler: $8 + 5 = 13$. 3 yazın ve 1'i elde olarak aktarın. Onluklar: $1 + 3 + 4 = 8$. Lan'ın 83 çıkartması var.
+$38 + 45 = 83$. Birlikler: $8 + 5 = 13$. 3 yazın ve 1'i elde olarak aktarın. Onluklar: $1 + 3 + 4 = 8$. Canan'ın 83 çıkartması var.
 :::
 
 ::: solution exr:carry-three-digit
@@ -59,7 +59,7 @@ $38 + 45 = 83$. Birlikler: $8 + 5 = 13$. 3 yazın ve 1'i elde olarak aktarın. O
 :::
 
 ::: solution exr:carry-check-ben
-(a) Yanlış. Ben, 13'ün tamamını çizginin altına yazmış. Doğru cevap 93'tür: 3 yazın, 1'i elde olarak aktarın ve $1 + 5 + 3 = 9$. (b) Yanlış. Ben, $8 + 5 = 13$ işleminden elde edilen onluğu unutmuş. Doğru cevap 383'tür. (c) Doğru. İki elde var: $4 + 8 = 12$, sonra $1 + 6 + 5 = 12$, sonra $1 + 2 + 1 = 4$.
+(a) Yanlış. Eren, 13'ün tamamını çizginin altına yazmış. Doğru cevap 93'tür: 3 yazın, 1'i elde olarak aktarın ve $1 + 5 + 3 = 9$. (b) Yanlış. Eren, $8 + 5 = 13$ işleminden elde edilen onluğu unutmuş. Doğru cevap 383'tür. (c) Doğru. İki elde var: $4 + 8 = 12$, sonra $1 + 6 + 5 = 12$, sonra $1 + 2 + 1 = 4$.
 :::
 
 ::: solution exr:carry-farm

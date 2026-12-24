@@ -72,7 +72,7 @@ Bir dik açının kollarından birinin sayfada düz durması gerekmez. Masanın 
 :::
 
 ::: pitfall pit:pla-tilted (Bir dik açı herhangi bir yönü gösterebilir)
-Ben, @fig:pla-tilted içindeki (b) resminde döndürülmüş kareye bakıp şöyle diyor: “Bu bir kare değil. Düz duran bir köşesi yok.” Ama bir açının büyüklüğü onu döndürdüğümüzde değişmez. Denetleyicinizi sayfayla birlikte döndürün, her köşeye uyar. Demek ki döndürülmüş şekil hâlâ dört dik açılı bir karedir.
+Eren, @fig:pla-tilted içindeki (b) resminde döndürülmüş kareye bakıp şöyle diyor: “Bu bir kare değil. Düz duran bir köşesi yok.” Ama bir açının büyüklüğü onu döndürdüğümüzde değişmez. Denetleyicinizi sayfayla birlikte döndürün, her köşeye uyar. Demek ki döndürülmüş şekil hâlâ dört dik açılı bir karedir.
 :::
 
 ::: check chk:pla-right

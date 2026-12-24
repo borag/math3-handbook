@@ -31,7 +31,7 @@ Bunlar, kitabın başındaki @sec:s11-are-you-ready sorularının cevaplarıdır
 Bunlar, @sec:s11-milestone-check sorularının cevaplarıdır. Her cevabın ardından parantez içinde, yeniden okumanız gereken kısım yazılıdır. Tam bir çözümde kontrol de bulunur, bu yüzden denklemler için kontrolü burada veriyoruz.
 
 1. $3 \cdot 4 - 2 \cdot (-1) = 12 + 2 = 14$. (@sec:value-of-an-expression.)
-2. Ben'in $2n + 5$ çıkartması var. Üç tam sayı $k$, $k + 1$ ve $k + 2$'dir ve toplamları $k + (k + 1) + (k + 2) = 3k + 3$'tür. (@sec:from-words-to-symbols ve @sec:even-odd-consecutive.)
+2. Eren'in $2n + 5$ çıkartması var. Üç tam sayı $k$, $k + 1$ ve $k + 2$'dir ve toplamları $k + (k + 1) + (k + 2) = 3k + 3$'tür. (@sec:from-words-to-symbols ve @sec:even-odd-consecutive.)
 3. $4(2x - 3) - 3(x - 5) = 8x - 12 - 3x + 15 = 5x + 3$. İkinci parantezde dikkatli olun: $-3 \cdot (-5) = +15$. Sonra $6x + 15 = 3(2x + 5)$. (@sec:distributive-law ve @sec:taking-out-a-factor.)
 4. Hayır. İki ifadenin birbirini tutmadığı tek bir $x$ değeri yeterlidir. $x = 0$ olduğunda $2(x + 3) = 6$ ama $2x + 3 = 3$. Aslında $2(x + 3) = 2x + 6$ ve bu, her $x$ için $2x + 3$'ten 3 fazladır. (@sec:one-counterexample.)
 5. $-2$ ve $3$. $x = -2$ olduğunda iki taraf da 4'tür. $x = 3$ olduğunda iki taraf da 9'dur. $x = 1$ olduğunda sol taraf 1, sağ taraf 7'dir. (@sec:solution-sets.)

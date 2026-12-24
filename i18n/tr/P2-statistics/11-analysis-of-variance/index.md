@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan, 20 parselik bir tarlada dört gübreyi deniyor. Her gübre, rastgele seçilen 5 parsele veriliyor ve her parselin hasadı kilogram cinsinden tartılıyor. @fig:anova-opening Lan'ın verilerini gösteriyor. Dört grubun ortalaması birbirinden farklı: 21, 25, 22 ve 26 kg. Ama bir grubun içindeki parseller de birbirinden birkaç kilogram farklı. Ortalamalar arasındaki farklar, grupların içindeki saçılımın rastlantıyla yaratacağı farklardan daha büyük mü?
+Canan, 20 parselik bir tarlada dört gübreyi deniyor. Her gübre, rastgele seçilen 5 parsele veriliyor ve her parselin hasadı kilogram cinsinden tartılıyor. @fig:anova-opening Canan'ın verilerini gösteriyor. Dört grubun ortalaması birbirinden farklı: 21, 25, 22 ve 26 kg. Ama bir grubun içindeki parseller de birbirinden birkaç kilogram farklı. Ortalamalar arasındaki farklar, grupların içindeki saçılımın rastlantıyla yaratacağı farklardan daha büyük mü?
 
 ::: figure fig:anova-opening {fig=p2-anova-opening width=1}
-Lan'ın A'dan D'ye gübreler için hasatları, kg cinsinden, her gübrede 5 parsel. Kısa çubuklar grup ortalamalarını, kesikli doğru ise genel ortalama olan 23.5'i gösterir. D grubunda işaretli parsel için $29 - 23.5 = 5.5$ sapması, gruplar arasındaki $26 - 23.5 = 2.5$ parçasına ve grubun içindeki $29 - 26 = 3$ parçasına ayrılır.
+Canan'ın A'dan D'ye gübreler için hasatları, kg cinsinden, her gübrede 5 parsel. Kısa çubuklar grup ortalamalarını, kesikli doğru ise genel ortalama olan 23.5'i gösterir. D grubunda işaretli parsel için $29 - 23.5 = 5.5$ sapması, gruplar arasındaki $26 - 23.5 = 2.5$ parçasına ve grubun içindeki $29 - 26 = 3$ parçasına ayrılır.
 :::
 
 Bölüm 6'da iki ortalamayı bir $t$ testiyle karşılaştırdık. Dört grupta altı çift vardır ve 0.05 düzeyindeki altı test, doğru bir hipotezi zamanın $\%5$'inden çok daha sık reddeder. Varyans analizi soruyu tek bir testle yanıtlar. Verinin değişimini gruplar arasındaki bir parçaya ve grupların içindeki bir parçaya ayırır, sonra bu ikisini Bölüm 2'deki $F$ dağılımıyla karşılaştırır. Aynı ayrıştırma, daha çok parçayla, iki faktörü birden ve bloklu tasarımları da çözer.

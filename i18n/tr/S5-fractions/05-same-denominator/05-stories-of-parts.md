@@ -10,10 +10,10 @@ Birçok hikâye bizden parçaları toplamamızı ya da çıkarmamızı ister. Ö
 
 ## Bir şerit modeli çizin
 
-Lan'ın $\frac{9}{10}$ m uzunluğunda bir kurdelesi var. Fiyonk için $\frac{4}{10}$ m keser. Kurdelenin kalanı kaç metredir? Kurdeleyi, @fig:same-story-bar içindeki gibi 9 tane onda birden oluşan bir şerit olarak çizeriz. Kestiği parça 4 tane onda birdir. Kalan, soru işareti olan parçadır.
+Canan'ın $\frac{9}{10}$ m uzunluğunda bir kurdelesi var. Fiyonk için $\frac{4}{10}$ m keser. Kurdelenin kalanı kaç metredir? Kurdeleyi, @fig:same-story-bar içindeki gibi 9 tane onda birden oluşan bir şerit olarak çizeriz. Kestiği parça 4 tane onda birdir. Kalan, soru işareti olan parçadır.
 
 ::: figure fig:same-story-bar {fig=s5-same-story-bar width=0.95}
-Kurdelenin şerit modeli: her biri $\frac{1}{10}$ m olan 9 eşit birim. İlk 4 birim, Lan'ın kestiği parçadır. Kalan kısım soru işaretiyle gösterilir.
+Kurdelenin şerit modeli: her biri $\frac{1}{10}$ m olan 9 eşit birim. İlk 4 birim, Canan'ın kestiği parçadır. Kalan kısım soru işaretiyle gösterilir.
 :::
 
 Bütünü ve bir parçayı biliyoruz, diğer parçayı arıyoruz. O hâlde çıkarırız:
@@ -21,7 +21,7 @@ $$\frac{9}{10} - \frac{4}{10} = \frac{5}{10}.$$
 Kurdelenin kalanı $\frac{5}{10}$ m uzunluğundadır. Kontrol edin: $\frac{4}{10} + \frac{5}{10} = \frac{9}{10}$.
 
 ::: example ex:same-juice-story (Sabah ve öğlen meyve suyu)
-Ben, bir şişe meyve suyunun sabah $\frac{2}{6}$ kadarını, öğlen de $\frac{3}{6}$ kadarını içer. Toplam ne kadar içer? Ne kadarı kalır? Şişenin $\frac{2}{6} + \frac{3}{6} = \frac{5}{6}$ kadarını içer. Dolu şişe $\frac{6}{6}$'dır, bu yüzden $\frac{6}{6} - \frac{5}{6} = \frac{1}{6}$ kalır.
+Eren, bir şişe meyve suyunun sabah $\frac{2}{6}$ kadarını, öğlen de $\frac{3}{6}$ kadarını içer. Toplam ne kadar içer? Ne kadarı kalır? Şişenin $\frac{2}{6} + \frac{3}{6} = \frac{5}{6}$ kadarını içer. Dolu şişe $\frac{6}{6}$'dır, bu yüzden $\frac{6}{6} - \frac{5}{6} = \frac{1}{6}$ kalır.
 :::
 
 ::: example ex:same-walk-story (İki yürüyüş)
@@ -29,7 +29,7 @@ Kim okula $\frac{3}{4}$ km, eve de $\frac{3}{4}$ km yürür. Toplam ne kadar yü
 :::
 
 ::: example ex:same-compare-story (Ne kadar fazla?)
-Lan, bir kitabın pazartesi $\frac{5}{12}$ kadarını, salı günü $\frac{2}{12}$ kadarını okur. Pazartesi ne kadar fazla okur? İki parçayı karşılaştırıyoruz, bu yüzden çıkarırız: kitabın $\frac{5}{12} - \frac{2}{12} = \frac{3}{12}$ kadarı.
+Canan, bir kitabın pazartesi $\frac{5}{12}$ kadarını, salı günü $\frac{2}{12}$ kadarını okur. Pazartesi ne kadar fazla okur? İki parçayı karşılaştırıyoruz, bu yüzden çıkarırız: kitabın $\frac{5}{12} - \frac{2}{12} = \frac{3}{12}$ kadarı.
 :::
 
 ::: pitfall pit:same-same-whole (Aynı bütün)
@@ -53,7 +53,7 @@ Bu oyun iki oyunculudur. Bir zara, iki pula ve @fig:same-race-track içindeki gi
 2'ye yaklaştığınızda zarı atmadan önce düşünün. $\frac{9}{6}$'dayken hangi sayıyı atmanız gerekir? $2 = \frac{12}{6}$ ve $\frac{12}{6} - \frac{9}{6} = \frac{3}{6}$, bu yüzden 3 atmanız gerekir. Daha uzun bir oyun için 0'dan 3'e giden bir doğru kullanın. Daha zor bir oyun için çıkarın: 2'den başlayın ve 0'a doğru yarışın.
 
 ::: check chk:same-stories-of-parts
-1. Bir deponun $\frac{7}{10}$ kadarı dolu. Lan, bahçeyi sulamak için deponun $\frac{3}{10}$ kadarını kullanır. Depo şimdi ne kadar doludur?
+1. Bir deponun $\frac{7}{10}$ kadarı dolu. Canan, bahçeyi sulamak için deponun $\frac{3}{10}$ kadarını kullanır. Depo şimdi ne kadar doludur?
 2. 2'ye yarış oyununda pulunuz $\frac{10}{6}$'da. Hangi sayıyı atmanız gerekir?
-3. Ben, $\frac{2}{5}$ km koşar, sonra $\frac{4}{5}$ km yürür. Toplam ne kadar yol gider?
+3. Eren, $\frac{2}{5}$ km koşar, sonra $\frac{4}{5}$ km yürür. Toplam ne kadar yol gider?
 :::

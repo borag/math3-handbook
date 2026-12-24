@@ -55,7 +55,7 @@ Mai'nin arkadaşları sürelerini 12, 15, 9, 20, 14, 11, 18 sırasıyla söyledi
 :::
 
 ::: pitfall pit:mid-median-rows (Tablonun orta satırı)
-Ben, gol tablosunun ortancasını orta satırı, yani 2 gollük satırı alarak buluyor. Burada şanslı. Satırları 0: 10 maç, 1: 2 maç ve 2: 1 maç olan bir tabloda orta satır 1'dir. Ama ortanca 0'dır, çünkü 13 değerin 10'u 0'dır. Satırları değil, değerlerin sıralarını sayın.
+Eren, gol tablosunun ortancasını orta satırı, yani 2 gollük satırı alarak buluyor. Burada şanslı. Satırları 0: 10 maç, 1: 2 maç ve 2: 1 maç olan bir tabloda orta satır 1'dir. Ama ortanca 0'dır, çünkü 13 değerin 10'u 0'dır. Satırları değil, değerlerin sıralarını sayın.
 :::
 
 ::: check chk:mid-median

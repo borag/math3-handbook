@@ -28,15 +28,15 @@ Bütünü üç parçalı bir şerit olarak çizin: çıkardığınız ilk sayı,
 :::
 
 ::: example ex:bar-more-together (Daha fazla, sonra birlikte)
-Lan'ın 36 deniz kabuğu var. Ben'in deniz kabuğu Lan'ınkinden 18 fazla. İkisinin birlikte kaç deniz kabuğu var? @fig:bar-more-together içindeki gibi Lan için bir şerit, onun altına da Ben için bir şerit çizin. Ben'in şeridi Lan'ın şeridinden 18 daha uzundur. Adım 1: Ben'in $36 + 18 = 54$ deniz kabuğu var. Adım 2: ikisinin birlikte $36 + 54 = 90$ deniz kabuğu var.
+Canan'ın 36 deniz kabuğu var. Eren'in deniz kabuğu Canan'ınkinden 18 fazla. İkisinin birlikte kaç deniz kabuğu var? @fig:bar-more-together içindeki gibi Canan için bir şerit, onun altına da Eren için bir şerit çizin. Eren'in şeridi Canan'ın şeridinden 18 daha uzundur. Adım 1: Eren'in $36 + 18 = 54$ deniz kabuğu var. Adım 2: ikisinin birlikte $36 + 54 = 90$ deniz kabuğu var.
 :::
 
 ::: figure fig:bar-more-together {fig=s2-bar-more-together width=0.75}
-Lan'ın 36 deniz kabuğu var. Ben'in deniz kabuğu Lan'ınkinden 18 fazla. Sağdaki küme parantezi iki çocuğun bütün deniz kabuklarını gösterir.
+Canan'ın 36 deniz kabuğu var. Eren'in deniz kabuğu Canan'ınkinden 18 fazla. Sağdaki küme parantezi iki çocuğun bütün deniz kabuklarını gösterir.
 :::
 
 ::: pitfall pit:bar-first-step-only (Hikâyenin sorduğu soruyu cevaplayın)
-Kim deniz kabuğu hikâyesini çözüyor. Ben'in 54 deniz kabuğu olduğunu buluyor ve cevap olarak 54 yazıyor. Oysa hikâye iki çocuğun birlikte kaç deniz kabuğu olduğunu soruyor. Her adımdan sonra soruyu yeniden okuyun. Bulduğunuz sayı hikâyenin sorduğu sayı mı? Burada değil: cevap 90'dır.
+Kim deniz kabuğu hikâyesini çözüyor. Eren'in 54 deniz kabuğu olduğunu buluyor ve cevap olarak 54 yazıyor. Oysa hikâye iki çocuğun birlikte kaç deniz kabuğu olduğunu soruyor. Her adımdan sonra soruyu yeniden okuyun. Bulduğunuz sayı hikâyenin sorduğu sayı mı? Burada değil: cevap 90'dır.
 :::
 
 ::: example ex:bar-train (İnenler ve binenler)
@@ -44,7 +44,7 @@ Bir trende 254 kişi var. Bir istasyonda 86 kişi iniyor, 139 kişi biniyor. Şi
 :::
 
 ::: check chk:bar-two-steps
-1. Ben'in 500 puanı var. Önce 150 puan, sonra 220 puan kaybediyor. Şimdi kaç puanı var? Cevabı iki yolla bulun.
+1. Eren'in 500 puanı var. Önce 150 puan, sonra 220 puan kaybediyor. Şimdi kaç puanı var? Cevabı iki yolla bulun.
 2. Bir çiftlikte 128 tavuk var. Ördek sayısı tavuk sayısından 45 fazla. Çiftlikte tavuk ve ördek birlikte kaç tane var?
-3. Bir rafta 63 kitap var. Lan 18 kitap alıyor, sonra 27 kitap geri koyuyor. Şimdi rafta kaç kitap var?
+3. Bir rafta 63 kitap var. Canan 18 kitap alıyor, sonra 27 kitap geri koyuyor. Şimdi rafta kaç kitap var?
 :::

@@ -78,7 +78,7 @@ $t$ kesen doğrusu, $l$ ve $m$ paralel doğrularını $A$ ve $B$ noktalarında k
 :::
 
 ::: exercise exr:apl-circular-proof {level=3}
-Ben, paralel doğrular için testin (@thm:apl-parallel-test) iki ispatını yazıyor. Her birindeki hatayı bulun.
+Eren, paralel doğrular için testin (@thm:apl-parallel-test) iki ispatını yazıyor. Her birindeki hatayı bulun.
 
 1. “Doğrular paraleldir, bu yüzden iç ters açılar @thm:apl-alternate gereği eşittir. Testin söylediği de budur.”
 2. “Doğruların kesiştiğini varsayalım. O zaman paralel değillerdir, bu yüzden @thm:apl-alternate geçerli olmaz ve iç ters açılar eşit olmaz. Bu mümkün değildir, bu yüzden doğrular paraleldir.”

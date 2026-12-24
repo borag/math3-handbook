@@ -14,12 +14,12 @@ Büyük sayıları kâğıt üzerinde, adım adım toplayacak ve çıkaracaksın
 
 Kitabı bitirdiğinizde 1000'e kadar olan herhangi iki sayıyı toplayabilir ve çıkarabilirsiniz. Sayıları alt alta yazarsınız ve her cevabı ters işlemle kontrol edersiniz.
 
-## Lan, Ben ve Kim ile yeniden buluşun
+## Canan, Eren ve Kim ile yeniden buluşun
 
-Lan, Ben ve Kim'i ilk kitaptan tanıyorsunuz. Artık bir yaş daha büyükler. @fig:three-friends onları gösteriyor. Bloklarla sayılar kurarlar, dükkâna giderler ve oyunlar oynarlar.
+Canan, Eren ve Kim'i ilk kitaptan tanıyorsunuz. Artık bir yaş daha büyükler. @fig:three-friends onları gösteriyor. Bloklarla sayılar kurarlar, dükkâna giderler ve oyunlar oynarlar.
 
 ::: figure fig:three-friends {fig=s2-meet-friends width=0.57}
-Lan, Ben ve Kim.
+Canan, Eren ve Kim.
 :::
 
 Üç arkadaş her zaman doğru cevabı bulamaz. Onlardan biri hata yaptığında hatayı arayın. Neyin yanlış gittiğini ve nasıl düzeltileceğini söyleyin.

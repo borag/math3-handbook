@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in okulu şişe kapağı topluyor. Çocuklar duvarda büyük bir resim yapmak için bin kapak istiyor. Her torbaya yüz kapak, her bardağa on kapak koyuyorlar. @fig:count-opening (a) içindeki resme bakın. 7 torba, 3 bardak ve 5 tek kapak var. Yani okulun 735 kapağı var.
+Eren'in okulu şişe kapağı topluyor. Çocuklar duvarda büyük bir resim yapmak için bin kapak istiyor. Her torbaya yüz kapak, her bardağa on kapak koyuyorlar. @fig:count-opening (a) içindeki resme bakın. 7 torba, 3 bardak ve 5 tek kapak var. Yani okulun 735 kapağı var.
 
 ::: figure fig:count-opening {fig=s2-count-opening width=1}
-(a) Ben'in okulunun kapakları: yüzer kapaklık 7 torba, onar kapaklık 3 bardak ve 5 tek kapak. (b) 0'dan 1000'e kadar bir sayı doğrusu, okulun ne kadar yol aldığını gösterir.
+(a) Eren'in okulunun kapakları: yüzer kapaklık 7 torba, onar kapaklık 3 bardak ve 5 tek kapak. (b) 0'dan 1000'e kadar bir sayı doğrusu, okulun ne kadar yol aldığını gösterir.
 :::
 
 735 bine yakın mı? @fig:count-opening (b) içindeki sayı doğrusu yardımcı olur. Doğru 0'dan başlar ve 1000'de biter. 735 yolun yarısını geçmiştir ama henüz sonda değildir. Bu bölümde yüzü geçerek ileriye doğru saymayı, onar onar ve yüzer yüzer ilerlemeyi ve 1000'e kadar bir sayı doğrusunda bir sayıyı bulmayı öğreneceksiniz. İki sayıdan hangisinin büyük olduğunu da öğreneceksiniz.

@@ -29,14 +29,14 @@ Bir sayı doğrusunda adımlar eşit olmalıdır. 0 ile 100 arasındaki uzaklık
 Bu oyun iki kişiyle oynanır. Kâğıt ve kalem gerekir.
 
 1. Kim, 0 ile 1000 arasında bir sayı tutar. Sayıyı yazar ve saklar.
-2. Ben bir sayı tahmin eder. Kim'in sayısı daha büyükse Kim “çok”, daha küçükse “az” der.
-3. Ben her tahmini 0'dan 1000'e kadar giden bir sayı doğrusunda işaretler. İşaretler ona sayının hâlâ nerede olabileceğini gösterir.
-4. Ben, sayıyı bulana kadar yeniden tahmin eder. Sonra oyuncular rol değiştirir.
+2. Eren bir sayı tahmin eder. Kim'in sayısı daha büyükse Kim “çok”, daha küçükse “az” der.
+3. Eren her tahmini 0'dan 1000'e kadar giden bir sayı doğrusunda işaretler. İşaretler ona sayının hâlâ nerede olabileceğini gösterir.
+4. Eren, sayıyı bulana kadar yeniden tahmin eder. Sonra oyuncular rol değiştirir.
 
-Sayıyı daha az tahminle bulan oyuncu kazanır. @fig:count-guess-game bir oyunu gösteriyor. Ben, orta nokta olan 500 ile başlar. Her cevaptan sonra, geriye kalan bölümün ortasına yakın bir sayı tahmin eder.
+Sayıyı daha az tahminle bulan oyuncu kazanır. @fig:count-guess-game bir oyunu gösteriyor. Eren, orta nokta olan 500 ile başlar. Her cevaptan sonra, geriye kalan bölümün ortasına yakın bir sayı tahmin eder.
 
 ::: figure fig:count-guess-game {fig=s2-count-guess-game width=1}
-Ben'in tahminleri: 500 (az), 250 (çok), 380 (az), 320 (çok), 350 (az), 335 (çok), 340. Kim'in sayısı 340'tır. Her cevap, doğrunun geriye kalan bölümünü küçültür.
+Eren'in tahminleri: 500 (az), 250 (çok), 380 (az), 320 (çok), 350 (az), 335 (çok), 340. Kim'in sayısı 340'tır. Her cevap, doğrunun geriye kalan bölümünü küçültür.
 :::
 
 ::: check chk:thou-line

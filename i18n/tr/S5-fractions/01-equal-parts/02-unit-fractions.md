@@ -29,7 +29,7 @@ Bir bütün eşit parçalara bölündüğünde, parçalardan birinin bir adı va
 Sayıyı nasıl yazdığımıza bakın. Kısa bir çizgi var. Çizginin altına bütünün kaç eşit parçadan oluştuğunu yazarız. Çizginin üstüne bir parça için 1 yazarız. Çizginin üstünde 1 olan böyle bir sayıya **birim kesir** denir. “Birim” sözcüğü “bir” demektir.
 
 ::: example ex:parts-name-unit (Parçanın adını söyleyin)
-Bir çikolatanın 12 eşit karesi var. Ben bir kare yiyor. Çikolatanın hangi parçasını yiyor? Çikolatanın 12 eşit parçası var. Ben bunlardan birini yiyor. Yani çikolatanın on ikide birini yiyor, $\frac{1}{12}$.
+Bir çikolatanın 12 eşit karesi var. Eren bir kare yiyor. Çikolatanın hangi parçasını yiyor? Çikolatanın 12 eşit parçası var. Eren bunlardan birini yiyor. Yani çikolatanın on ikide birini yiyor, $\frac{1}{12}$.
 :::
 
 ::: example ex:parts-third-of-strip (Bir şeridin üçte biri)
@@ -69,7 +69,7 @@ Bazı okurlar 8, 6'dan büyük olduğu için $\frac{1}{8}$'in $\frac{1}{6}$'den 
 :::
 
 ::: example ex:parts-which-more (Hangi dilim daha büyük?)
-Lan, bir kekin $\frac{1}{3}$'ini ya da aynı kekin $\frac{1}{5}$'ini alabilir. Hangi dilim daha büyüktür? 3 eşit parçaya bölünmüş kekin parçaları, 5 eşit parçaya bölünmüş kekin parçalarından büyüktür. Yani kekin $\frac{1}{3}$'i, $\frac{1}{5}$'inden büyüktür.
+Canan, bir kekin $\frac{1}{3}$'ini ya da aynı kekin $\frac{1}{5}$'ini alabilir. Hangi dilim daha büyüktür? 3 eşit parçaya bölünmüş kekin parçaları, 5 eşit parçaya bölünmüş kekin parçalarından büyüktür. Yani kekin $\frac{1}{3}$'i, $\frac{1}{5}$'inden büyüktür.
 :::
 
 ::: check chk:unit-fractions

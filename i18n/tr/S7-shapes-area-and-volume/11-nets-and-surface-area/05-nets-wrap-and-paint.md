@@ -23,7 +23,7 @@ Uzunluğu 5 m, genişliği 4 m, yüksekliği 2.5 m olan bir odanın açınımı.
 :::
 
 ::: example ex:nets-room (Bir odayı boyayın)
-Ben, @fig:nets-room içindeki odanın dört duvarını ve tavanını boyamak istiyor, ama kapıyı, pencereyi ve tabanı boyamayacak. Uzun duvarların her biri $5 \times 2.5 = 12.5\ \text{m}^2$, kısa duvarların her biri $4 \times 2.5 = 10\ \text{m}^2$ eder. Dört duvar $2 \times 12.5 + 2 \times 10 = 45\ \text{m}^2$ eder. Tavan $5 \times 4 = 20\ \text{m}^2$ eder. Kapının alanını ($2 \times 1 = 2\ \text{m}^2$) ve pencerenin alanını ($1.5 \times 1 = 1.5\ \text{m}^2$) çıkarın. Ben $45 + 20 - 2 - 1.5 = 61.5\ \text{m}^2$ boyar. Bir kutu boya $10\ \text{m}^2$ kaplar, bu yüzden 6 kutu yetmez. 7 kutuya ihtiyacı vardır.
+Eren, @fig:nets-room içindeki odanın dört duvarını ve tavanını boyamak istiyor, ama kapıyı, pencereyi ve tabanı boyamayacak. Uzun duvarların her biri $5 \times 2.5 = 12.5\ \text{m}^2$, kısa duvarların her biri $4 \times 2.5 = 10\ \text{m}^2$ eder. Dört duvar $2 \times 12.5 + 2 \times 10 = 45\ \text{m}^2$ eder. Tavan $5 \times 4 = 20\ \text{m}^2$ eder. Kapının alanını ($2 \times 1 = 2\ \text{m}^2$) ve pencerenin alanını ($1.5 \times 1 = 1.5\ \text{m}^2$) çıkarın. Eren $45 + 20 - 2 - 1.5 = 61.5\ \text{m}^2$ boyar. Bir kutu boya $10\ \text{m}^2$ kaplar, bu yüzden 6 kutu yetmez. 7 kutuya ihtiyacı vardır.
 :::
 
 ## Bir hediyeyi sarmak

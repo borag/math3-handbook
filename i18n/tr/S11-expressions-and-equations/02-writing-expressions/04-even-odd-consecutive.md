@@ -91,5 +91,5 @@ Adım 3. Toplam. Toplam $2m + 2m + m = 5m$ olur; bu, ortadaki sayının 5 katıd
 1. $2n$'den önceki çift sayıyı ve $2n + 1$'den önceki tek sayıyı yazın.
 2. Üç ardışık tam sayının toplamı 51'dir. Bu sayıları bulun.
 3. $n$ ile başlayan dört ardışık tam sayı yazın. $n$'nin kopyalarını ve birimleri sayarak toplamlarını yazın.
-4. Ben, “$(2n + 1) + (2n + 1) = 4n + 2$, yani iki tek sayının toplamı çifttir” diye yazıyor. İspatında ne eksiktir?
+4. Eren, “$(2n + 1) + (2n + 1) = 4n + 2$, yani iki tek sayının toplamı çifttir” diye yazıyor. İspatında ne eksiktir?
 :::

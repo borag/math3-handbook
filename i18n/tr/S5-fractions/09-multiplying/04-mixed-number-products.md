@@ -41,7 +41,7 @@ $2\frac{1}{2} \times 2\frac{1}{2}$ dört parçada: 4, 1 olan iki taralı parça 
 
 ## Bir doğal sayı ile bir tam sayılı kesrin çarpımı
 
-Ben 3 gün boyunca her gün $2\frac{1}{4}$ km yürüyor. Toplam kaç kilometre yürür? @fig:mul-whole-mixed içindeki resme bakın. $2\frac{1}{4}$ uzunluğundaki üç sıçrama $6\frac{3}{4}$'e iner.
+Eren 3 gün boyunca her gün $2\frac{1}{4}$ km yürüyor. Toplam kaç kilometre yürür? @fig:mul-whole-mixed içindeki resme bakın. $2\frac{1}{4}$ uzunluğundaki üç sıçrama $6\frac{3}{4}$'e iner.
 
 ::: figure fig:mul-whole-mixed {fig=s5-mul-whole-mixed width=0.95}
 Dörtte birlere bölünmüş bir sayı doğrusunda $2\frac{1}{4}$ uzunluğunda üç sıçrama. Sıçramalar $2\frac{1}{4}$, $4\frac{1}{2}$ ve $6\frac{3}{4}$ noktalarına iner.

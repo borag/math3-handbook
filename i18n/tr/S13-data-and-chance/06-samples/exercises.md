@@ -53,7 +53,7 @@ Bir okulda 6. ve 7. sınıfların 240 öğrencisinin boylarının aritmetik orta
 ::: exercise exr:smp-direction {level=2}
 Her örneklem yanlıdır. Cevabı büyük olasılıkla fazla mı çıkar, eksik mi?
 
-1. Ben, bir kasabanın insanlarının haftada kaç saat spor yaptığını öğrenmek için bir spor salonundaki insanlara soruyor.
+1. Eren, bir kasabanın insanlarının haftada kaç saat spor yaptığını öğrenmek için bir spor salonundaki insanlara soruyor.
 2. Yetişkinlerin haftada kaç saat çalıştığını öğrenmek için bir anket, hafta içi sabah saat 11'de evleri arıyor.
 3. Kim, öğrencilerin okul yemeğini sevip sevmediğini öğrenmek için yemeği her gün yiyen öğrencilere soruyor.
 :::

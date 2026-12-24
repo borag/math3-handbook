@@ -35,7 +35,7 @@ Her sayıyı en yakın yüzlüğe yuvarlayın. (a) 2350 (b) 2450 (c) 9950
 :::
 
 ::: exercise exr:rnd4-ben-twice {level=2}
-Ben, 6449'u en yakın yüzlüğe yuvarlıyor. Şöyle yazıyor: “6449 en yakın onluğa 6450 olur, 6450 de en yakın yüzlüğe 6500 olur.” Ne yanlış yaptı? Doğru cevap nedir?
+Eren, 6449'u en yakın yüzlüğe yuvarlıyor. Şöyle yazıyor: “6449 en yakın onluğa 6450 olur, 6450 de en yakın yüzlüğe 6500 olur.” Ne yanlış yaptı? Doğru cevap nedir?
 :::
 
 ::: exercise exr:rnd4-four-places {level=2}

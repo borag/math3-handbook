@@ -54,11 +54,11 @@ Kısmi çarpımları istediğiniz sırayla toplayabilirsiniz. Çoğu zaman önce
 :::
 
 ::: pitfall pit:lmul-two-parts (İki parça değil, dört parça)
-Lan $24 \times 15$'i şöyle buluyor: “$20 \times 10 = 200$ ve $4 \times 5 = 20$, yani cevap 220.” Onluklarla onlukları, birliklerle birlikleri çarptı. Ama @fig:s4-lmul-rect içindeki resme bakın: yalnızca büyük parçayı ve küçük parçayı saydı. Diğer iki parça, 40 ve 100, eksik. Onlarla birlikte cevap 360 olur.
+Canan $24 \times 15$'i şöyle buluyor: “$20 \times 10 = 200$ ve $4 \times 5 = 20$, yani cevap 220.” Onluklarla onlukları, birliklerle birlikleri çarptı. Ama @fig:s4-lmul-rect içindeki resme bakın: yalnızca büyük parçayı ve küçük parçayı saydı. Diğer iki parça, 40 ve 100, eksik. Onlarla birlikte cevap 360 olur.
 :::
 
 ::: check chk:lmul-area
 1. $23 \times 16$ için bir ızgara çizin. Dört kısmi çarpımı yazın ve çarpımı bulun.
 2. $35 \times 12$'yi bir ızgarayla bulun.
-3. Lan $31 \times 22 = 600 + 2 = 602$ yazıyor. Hangi kısmi çarpımları unuttu? Doğru cevabı bulun.
+3. Canan $31 \times 22 = 600 + 2 = 602$ yazıyor. Hangi kısmi çarpımları unuttu? Doğru cevabı bulun.
 :::

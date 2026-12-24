@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Ortak katlar
 
-Lan bardakları 4'lü paketlerle, tabakları 6'lı paketlerle alıyor. Bardak ve tabak sayısının aynı olmasını istiyor. Alabileceği en küçük sayı kaçtır?
+Canan bardakları 4'lü paketlerle, tabakları 6'lı paketlerle alıyor. Bardak ve tabak sayısının aynı olmasını istiyor. Alabileceği en küçük sayı kaçtır?
 
 Bardak sayıları 4'ün katlarıdır: 4, 8, 12, 16, 20, 24 ve böyle devam eder. Tabak sayıları 6'nın katlarıdır: 6, 12, 18, 24 ve böyle devam eder. @fig:s4-fmul-two-lines içindeki resme bakın. 4'erlik sıçramalar da 6'şarlık sıçramalar da 12'ye ve 24'e varır.
 
@@ -18,16 +18,16 @@ Bardak sayıları 4'ün katlarıdır: 4, 8, 12, 16, 20, 24 ve böyle devam eder.
 Üstteki doğruda 4'erlik, alttaki doğruda 6'şarlık sıçramalar. İkisi de 12'ye ve 24'e varır.
 :::
 
-Her iki listede de bulunan bir sayıya 4 ile 6'nın **ortak kat**ı denir. 4 ile 6'nın ortak katları 12, 24, 36 ve böyle devam eder. İlki 12'dir. Böylece Lan 12 bardak ve 12 tabak alır: 3 paket bardak ve 2 paket tabak.
+Her iki listede de bulunan bir sayıya 4 ile 6'nın **ortak kat**ı denir. 4 ile 6'nın ortak katları 12, 24, 36 ve böyle devam eder. İlki 12'dir. Böylece Canan 12 bardak ve 12 tabak alır: 3 paket bardak ve 2 paket tabak.
 
 ::: example ex:fmul-six-eight (6'lı ve 8'li paketler)
-Ekmekler 6'lı paketlerle, sosisler 8'li paketlerle satılıyor. Ben, ekmek ve sosis sayısının aynı olmasını istiyor. En küçük sayıyı bulun.
+Ekmekler 6'lı paketlerle, sosisler 8'li paketlerle satılıyor. Eren, ekmek ve sosis sayısının aynı olmasını istiyor. En küçük sayıyı bulun.
 
 *Cevap.* 8'in katları 8, 16, 24, 32 ve böyle devam eder. Her birini 6'nın katları listesinde kontrol edin: 8 değil, 16 değil, 24 evet, çünkü $4 \times 6 = 24$. Demek ki en küçük ortak kat 24'tür: 4 paket ekmek ve 3 paket sosis.
 :::
 
 ::: pitfall pit:fmul-product (Her zaman çarpım değil)
-Ben, 4 ile 6'nın ilk ortak katının $4 \times 6 = 24$ olduğunu söylüyor. 24 bir ortak kattır ama ilki değildir: ondan önce 12 gelir. İki sayının çarpımı her zaman bir ortak kattır, ama daha küçük bir ortak kat olabilir.
+Eren, 4 ile 6'nın ilk ortak katının $4 \times 6 = 24$ olduğunu söylüyor. 24 bir ortak kattır ama ilki değildir: ondan önce 12 gelir. İki sayının çarpımı her zaman bir ortak kattır, ama daha küçük bir ortak kat olabilir.
 :::
 
 ## Ortak bölenler

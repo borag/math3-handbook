@@ -21,7 +21,7 @@ reviewed_by: ""
 ::: answer chk:ldiv-zeros
 1. $6 \div 6 = 1$. 1 onluk çok azdır, bu yüzden 0 yazın. $18 \div 6 = 3$. Yani $618 \div 6 = 103$.
 2. 24 yüzlükle başlayın: $24 \div 4 = 6$. 3 onluk çok azdır, bu yüzden 0 yazın. $36 \div 4 = 9$. Yani $2436 \div 4 = 609$ olur ve bölüm üç basamaklıdır.
-3. $8 \div 7 = 1$ ve 1 artar. $14 \div 7 = 2$. Sonra 0 birlik için $0 \div 7 = 0$ olur ve Ben bu son 0'ı unuttu. Doğru bölüm 120'dir. Kontrol: $120 \times 7 = 840$.
+3. $8 \div 7 = 1$ ve 1 artar. $14 \div 7 = 2$. Sonra 0 birlik için $0 \div 7 = 0$ olur ve Eren bu son 0'ı unuttu. Doğru bölüm 120'dir. Kontrol: $120 \times 7 = 840$.
 :::
 
 ::: answer chk:ldiv-check
@@ -67,7 +67,7 @@ $99 \times 9 = 891$, yani ilk bölme doğrudur. $122 \times 5 = 610$ ve $610 + 3
 :::
 
 ::: solution exr:ldiv-ben
-$16 \times 7 = 112$, bu da 742'den çok uzaktır. Ben 4 onluğu atladı. Yüzlüklerden sonra hiçbir şey artmaz ve 4 onluk 7 için çok azdır, bu yüzden onlar basamağındaki rakam 0'dır. Sonra $42 \div 7 = 6$. Doğru bölüm 106'dır ve $106 \times 7 = 742$.
+$16 \times 7 = 112$, bu da 742'den çok uzaktır. Eren 4 onluğu atladı. Yüzlüklerden sonra hiçbir şey artmaz ve 4 onluk 7 için çok azdır, bu yüzden onlar basamağındaki rakam 0'dır. Sonra $42 \div 7 = 6$. Doğru bölüm 106'dır ve $106 \times 7 = 742$.
 :::
 
 ::: solution exr:ldiv-two-digit

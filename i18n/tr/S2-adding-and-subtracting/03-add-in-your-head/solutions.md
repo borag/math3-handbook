@@ -81,7 +81,7 @@ A, $34 + 20 = 54$ ve B, $54 + 5 = 59$'dur. C, $72 - 30 = 42$ ve D, $42 - 4 = 38$
 :::
 
 ::: solution exr:head-whose-way
-Ben haklı değil. 40 çıkardı ve bu, 38'den 2 fazladır. Bu yüzden 2'yi geri vermelidir, 2 tane daha çıkarmamalıdır. $25 + 2 = 27$. Yani $65 - 38 = 27$.
+Eren haklı değil. 40 çıkardı ve bu, 38'den 2 fazladır. Bu yüzden 2'yi geri vermelidir, 2 tane daha çıkarmamalıdır. $25 + 2 = 27$. Yani $65 - 38 = 27$.
 :::
 
 ::: solution exr:head-missing-hop

@@ -20,7 +20,7 @@ reviewed_by: ""
 
 ::: answer chk:how-many-more
 1. 2 küp daha fazla.
-2. Lan'ın 3 bilyesi daha fazla.
+2. Canan'ın 3 bilyesi daha fazla.
 3. $6 - 4 = 2$.
 :::
 
@@ -63,11 +63,11 @@ reviewed_by: ""
 :::
 
 ::: solution exr:story-balloons
-$7 - 2 = 5$. Ben'in şimdi 5 balonu var.
+$7 - 2 = 5$. Eren'in şimdi 5 balonu var.
 :::
 
 ::: solution exr:story-compare
-$10 - 6 = 4$. Lan'ın Ben'den 4 deniz kabuğu fazla.
+$10 - 6 = 4$. Canan'ın Eren'den 4 deniz kabuğu fazla.
 :::
 
 ::: solution exr:missing-in-difference
@@ -79,7 +79,7 @@ $10 - 6 = 4$. Lan'ın Ben'den 4 deniz kabuğu fazla.
 :::
 
 ::: solution exr:count-back-wrong
-Lan ilk sıçrama için “sekiz” dedi, ama 8 başladığı yerdir. Sekizden sonraki sözcüklerle geriye doğru saymalı: yedi, altı, beş. Yani $8 - 3 = 5$.
+Canan ilk sıçrama için “sekiz” dedi, ama 8 başladığı yerdir. Sekizden sonraki sözcüklerle geriye doğru saymalı: yedi, altı, beş. Yani $8 - 3 = 5$.
 :::
 
 ::: hint exr:make-a-family

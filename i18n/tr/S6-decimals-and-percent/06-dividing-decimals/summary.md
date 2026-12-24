@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başındaki Lan'ın iki sorusu: 1.5 L'yi 3 arkadaş paylaşırsa her birine $1.5 \div 3 = 0.5$ L düşer. 1.5 L'yi 0.25 L'lik bardaklara doldurursak $1.5 \div 0.25 = 6$ bardak dolar.
+- Bölümün başındaki Canan'ın iki sorusu: 1.5 L'yi 3 arkadaş paylaşırsa her birine $1.5 \div 3 = 0.5$ L düşer. 1.5 L'yi 0.25 L'lik bardaklara doldurursak $1.5 \div 0.25 = 6$ bardak dolar.
 - Onda birleri paylaştırmak için onda bir sayısını paylaştırın: $0.6 \div 3 = 0.2$ (@prop:ddiv-share-tenths). Birlikler eşit paylaşılmıyorsa 1 birliği 10 onda bire bozun.
 - Uzun bölmede bölümün noktası, bölünenin noktasının tam üstüne gelir. Bölümdeki sıfırları koruyun: $8.12 \div 4 = 2.03$.
 - Kalan işlemin sonu değildir. Noktadan sonra sıfırlar yazın ve devam edin: $7 \div 4 = 1.75$. Kalan 3, 0.3 demek değildir.

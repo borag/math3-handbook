@@ -53,7 +53,7 @@ Adımların sırası, varsayım için önemlidir. @ex:cnt-distinct-digits örne�
 Çarpma ilkesi ve tümleyen birlikte iyi çalışır. 100'den 999'a kadar kaç tam sayı en az bir 7 basamağı içerir? Bu aralıkta $900$ tam sayı vardır. 7 içermeyenlerin ilk basamağı, 7 dışında $1, \dots, 9$ olan 8 seçenekten gelir. Diğer iki basamak 7 içermeyen 9 seçenekten gelir, yani $8 \cdot 9 \cdot 9 = 648$. @cor:cnt-complement gereğince $900 - 648 = 252$ tam sayı 7 içerir. İlk 7'nin yerine göre doğrudan saymak mümkündür ama daha uzundur.
 
 ::: pitfall pit:cnt-order-matters (Sıra var mı, yok mu)
-Bir kulüp 5 kişi arasından bir başkan ve bir sekreter seçiyor. Çarpma ilkesi $5 \cdot 4 = 20$ seçim verir, çünkü (Ana, Ben) listesi ile (Ben, Ana) listesi farklı görevler verir. Kulüp bir görev için yalnızca iki kişi seçiyorsa Ana ve Ben tek bir seçimdir ve sayı $20/2 = 10$ olur. Çarpma ilkesi listeleri sayar. Bölüm 2, listeleri sayıp bölerek kümeleri sayar.
+Bir kulüp 5 kişi arasından bir başkan ve bir sekreter seçiyor. Çarpma ilkesi $5 \cdot 4 = 20$ seçim verir, çünkü (Ana, Eren) listesi ile (Eren, Ana) listesi farklı görevler verir. Kulüp bir görev için yalnızca iki kişi seçiyorsa Ana ve Eren tek bir seçimdir ve sayı $20/2 = 10$ olur. Çarpma ilkesi listeleri sayar. Bölüm 2, listeleri sayıp bölerek kümeleri sayar.
 :::
 
 ::: pitfall pit:cnt-varying-options (Sayısı değişen seçenekler)

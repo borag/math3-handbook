@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan dört nokta işaretliyor: $(1, 1)$, $(5, 1)$, $(5, 3)$ ve $(1, 3)$. Noktaları bu sırayla birleştiriyor, sonra son noktayı birinciyle birleştiriyor. @fig:pog-shapes (a) içindeki gibi bir dikdörtgen elde ediyor.
+Canan dört nokta işaretliyor: $(1, 1)$, $(5, 1)$, $(5, 3)$ ve $(1, 3)$. Noktaları bu sırayla birleştiriyor, sonra son noktayı birinciyle birleştiriyor. @fig:pog-shapes (a) içindeki gibi bir dikdörtgen elde ediyor.
 
 ::: figure fig:pog-shapes {fig=s8-pog-shapes width=1}
 (a) Köşeleri $(1, 1)$, $(5, 1)$, $(5, 3)$ ve $(1, 3)$ olan dikdörtgen. Alt kenarının uzunluğu $5 - 1 = 4$, sol kenarının uzunluğu $3 - 1 = 2$'dir. (b) Bir karenin üç köşesi. Dördüncü köşe nerede?
@@ -23,7 +23,7 @@ Alt kenar ne kadar uzun? Uçlarının, $(1, 1)$ ve $(5, 1)$'in, ikinci koordinat
 :::
 
 ::: example ex:pog-area (Dikdörtgenin alanı)
-Lan'ın dikdörtgeni 4 kare uzunluğunda ve 2 kare yüksekliğindedir. Alanı $4 \times 2 = 8$ karedir, çevre uzunluğu ise $4 + 2 + 4 + 2 = 12$ birimdir.
+Canan'ın dikdörtgeni 4 kare uzunluğunda ve 2 kare yüksekliğindedir. Alanı $4 \times 2 = 8$ karedir, çevre uzunluğu ise $4 + 2 + 4 + 2 = 12$ birimdir.
 :::
 
 ::: example ex:pog-fourth (Dördüncü köşe)
@@ -31,7 +31,7 @@ Lan'ın dikdörtgeni 4 kare uzunluğunda ve 2 kare yüksekliğindedir. Alanı $4
 :::
 
 ::: pitfall pit:pog-count-points (Noktaları değil, kareleri sayın)
-Ben $(1, 1)$'den $(5, 1)$'e kadar noktaları 1, 2, 3, 4, 5 diye sayıyor ve kenarın 5 uzunluğunda olduğunu söylüyor. 5 nokta var ama aralarında yalnızca 4 kare var. Kareleri sayın ya da çıkarın: $5 - 1 = 4$.
+Eren $(1, 1)$'den $(5, 1)$'e kadar noktaları 1, 2, 3, 4, 5 diye sayıyor ve kenarın 5 uzunluğunda olduğunu söylüyor. 5 nokta var ama aralarında yalnızca 4 kare var. Kareleri sayın ya da çıkarın: $5 - 1 = 4$.
 :::
 
 ::: check chk:pog-shapes

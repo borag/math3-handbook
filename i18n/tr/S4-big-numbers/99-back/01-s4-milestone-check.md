@@ -35,5 +35,5 @@ Her biri 12 kareden oluşan üç dikdörtgen: 12 karelik bir satır, 6'şar kare
 11. Bu sayılardan hangileri asaldır? 21, 23, 27, 29, 31, 33
 12. 60'ı asal sayıların çarpımı olarak yazın.
 13. (a) 3 kg'ı gram olarak yazın. (b) 2500 mL'yi litre ve mililitre olarak yazın. (c) 4 km 250 m'yi metre olarak yazın.
-14. Ben, $52 \times 39 = 20\,280$ diye buluyor. Çarpımı tahmin edin. Ben haklı mı?
+14. Eren, $52 \times 39 = 20\,280$ diye buluyor. Çarpımı tahmin edin. Eren haklı mı?
 15. Bir konser bileti 49 tutuyor. 38 bilet için 2000 yeter mi? Bir tahmin kullanın ve nasıl yuvarladığınızı söyleyin.

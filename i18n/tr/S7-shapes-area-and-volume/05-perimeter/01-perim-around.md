@@ -31,7 +31,7 @@ Ev şeklinin beş kenarı vardır: 4 cm, 2 cm, 2.5 cm, 2.5 cm ve 2 cm. Onları y
 :::
 
 ::: pitfall pit:perim-forgot-side (Unutulan bir kenar)
-Lan ev şeklinin çevre uzunluğunu bulmaya çalışıyor. $4 + 2 + 2.5 + 2.5 = 11$ cm buluyor. Başlangıcı işaretlemediği için 2 cm'lik sol kenarı unuttu. Karıncanın yaptığı gibi başlangıca bir nokta koyun. Her kenarı eklerken işaretleyin ve noktaya geri döndüğünüzde durun. Çevre uzunluğu 13 cm'dir.
+Canan ev şeklinin çevre uzunluğunu bulmaya çalışıyor. $4 + 2 + 2.5 + 2.5 = 11$ cm buluyor. Başlangıcı işaretlemediği için 2 cm'lik sol kenarı unuttu. Karıncanın yaptığı gibi başlangıca bir nokta koyun. Her kenarı eklerken işaretleyin ve noktaya geri döndüğünüzde durun. Çevre uzunluğu 13 cm'dir.
 :::
 
 ## Eğri şekiller ve bir ip
@@ -51,7 +51,7 @@ Bir tabağın, bir madenî paranın ya da bir kutunun çevre uzunluğunu da ayn�
 Kareleri 1 cm olan kareli kâğıtta her karenin kenarı 1 cm uzunluğundadır. Bu yüzden bir şekil kâğıdın çizgilerini izliyorsa çevre uzunluğunu sayabilirsiniz. Şeklin sınırında bulunan kare kenarlarını sayın, her santimetre için bir kenar. @fig:perim-edges içindeki (a) resmine bakın.
 
 ::: figure fig:perim-edges {fig=s7-perim-edges width=0.9}
-Kareleri 1 cm olan kareli kâğıtta 4 kareye 3 karelik bir dikdörtgen. (a) Çevresindeki 14 kenar, 1'den 14'e numaralanmış. (b) Ben bunun yerine sınır boyundaki 10 kareyi numaralandırıyor.
+Kareleri 1 cm olan kareli kâğıtta 4 kareye 3 karelik bir dikdörtgen. (a) Çevresindeki 14 kenar, 1'den 14'e numaralanmış. (b) Eren bunun yerine sınır boyundaki 10 kareyi numaralandırıyor.
 :::
 
 ::: example ex:perim-count-edges (Kenarları sayın)
@@ -59,7 +59,7 @@ Kareleri 1 cm olan kareli kâğıtta 4 kareye 3 karelik bir dikdörtgen. (a) Çe
 :::
 
 ::: pitfall pit:perim-count-squares (Kareleri değil, kenarları sayın)
-Ben, @fig:perim-edges içindeki (b) resminde olduğu gibi dikdörtgenin sınırı boyundaki kareleri sayıyor ve 10 buluyor. Ama çevre uzunluğu bir uzunluktur, bu yüzden kareleri değil, 1 cm'lik uzunlukları sayarız. Bir köşedeki karenin sınırda iki kenarı vardır, köşenin her yanında bir tane. Ben her köşe karesini bir kez saydı, bu yüzden 4 kenar eksik kaldı: $10 + 4 = 14$.
+Eren, @fig:perim-edges içindeki (b) resminde olduğu gibi dikdörtgenin sınırı boyundaki kareleri sayıyor ve 10 buluyor. Ama çevre uzunluğu bir uzunluktur, bu yüzden kareleri değil, 1 cm'lik uzunlukları sayarız. Bir köşedeki karenin sınırda iki kenarı vardır, köşenin her yanında bir tane. Eren her köşe karesini bir kez saydı, bu yüzden 4 kenar eksik kaldı: $10 + 4 = 14$.
 :::
 
 ::: check chk:perim-around

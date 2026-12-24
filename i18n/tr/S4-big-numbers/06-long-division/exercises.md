@@ -11,7 +11,7 @@ reviewed_by: ""
 :::
 
 ::: figure fig:s4-ldiv-practice {fig=s4-ldiv-practice width=1}
-Bitirilecek iki sayfa. (a) Onluk taban bloklarıyla 252 ve 4 boş tepsi. (b) Ben'in 742'yi 7'ye uzun bölmeyle bölmesi.
+Bitirilecek iki sayfa. (a) Onluk taban bloklarıyla 252 ve 4 boş tepsi. (b) Eren'in 742'yi 7'ye uzun bölmeyle bölmesi.
 :::
 
 ::: exercise exr:ldiv-one {level=1}
@@ -35,7 +35,7 @@ Uzun bölmeyle bulun: $412 \div 4$, $3624 \div 6$ ve $8150 \div 5$. Sıfırlara 
 :::
 
 ::: exercise exr:ldiv-ben {level=2}
-@fig:s4-ldiv-practice (b) içindeki Ben'in çalışmasına bakın. Bölümünü çarparak kontrol edin. Hatasını bulun ve doğru bölümü bulun.
+@fig:s4-ldiv-practice (b) içindeki Eren'in çalışmasına bakın. Bölümünü çarparak kontrol edin. Hatasını bulun ve doğru bölümü bulun.
 :::
 
 ::: exercise exr:ldiv-two-digit {level=2}

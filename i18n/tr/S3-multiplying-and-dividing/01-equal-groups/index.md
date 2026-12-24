@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in doğum günü. Annesi parti için kekleri tabaklara koyuyor. @fig:eqg-opening içindeki gibi 4 tabak var ve her tabakta 3 kek var. Kaç kek var? Lan onları tek tek sayıyor: 1, 2, 3, 12'ye kadar. Kim şöyle diyor: “Ben daha hızlı yapabilirim. Her tabakta 3 kek var. O hâlde 3, 6, 9, 12 diye sayarım.”
+Eren'in doğum günü. Annesi parti için kekleri tabaklara koyuyor. @fig:eqg-opening içindeki gibi 4 tabak var ve her tabakta 3 kek var. Kaç kek var? Canan onları tek tek sayıyor: 1, 2, 3, 12'ye kadar. Kim şöyle diyor: “Ben daha hızlı yapabilirim. Her tabakta 3 kek var. O hâlde 3, 6, 9, 12 diye sayarım.”
 
 ::: figure fig:eqg-opening {fig=s3-eqg-opening width=0.9}
-Ben'in doğum günü: her tabakta 3 kek olan 4 tabak.
+Eren'in doğum günü: her tabakta 3 kek olan 4 tabak.
 :::
 
 Kim her keki saymadı. Tabakları saydı, her seferinde üç kek. Bu bölümde aynı büyüklükteki grupları görmeyi ve onları yeni bir işaretle, çarpı işaretiyle kısa yazmayı öğreneceksiniz.

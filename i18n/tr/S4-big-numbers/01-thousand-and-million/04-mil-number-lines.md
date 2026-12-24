@@ -37,7 +37,7 @@ Bir sayı doğrusu 0'dan $50\,000$'e kadar gidiyor. 10 eşit adımı var. (a) Bi
 Geriye doğru saymak için her seferinde bir bin çıkarın: 6250, 5250, 4250, 3250.
 
 ::: pitfall pit:mil-wrong-digit (Doğru rakamı değiştirin)
-Ben 9400'e 1000 ekliyor ve 9500 yazıyor. Yüzler basamağındaki rakamı değiştirdi, yani yalnızca 100 ekledi. 1000'deki 1'in basamağına bakın: binler basamağındadır. Bu yüzden binlikler 1 artar: 9 binlik ve 1 binlik 10 binliktir. Cevap $10\,400$'dür.
+Eren 9400'e 1000 ekliyor ve 9500 yazıyor. Yüzler basamağındaki rakamı değiştirdi, yani yalnızca 100 ekledi. 1000'deki 1'in basamağına bakın: binler basamağındadır. Bu yüzden binlikler 1 artar: 9 binlik ve 1 binlik 10 binliktir. Cevap $10\,400$'dür.
 :::
 
 ## Oyun: Tam on bine varma
@@ -45,7 +45,7 @@ Ben 9400'e 1000 ekliyor ve 9500 yazıyor. Yüzler basamağındaki rakamı deği�
 Oyuncu sayısı: 2. Bir zar, bir kurşun kalem ve 0'dan $10\,000$'e kadar bir sayı doğrusu gerekir. Doğruda her binde uzun bir çentik ve her yüzde kısa bir çentik olmalıdır. Her oyuncunun bir pulu vardır. @fig:mil-game içindeki resme bakın.
 
 ::: figure fig:mil-game {fig=s4-mil-game width=1}
-0'dan $10\,000$'e kadar bir yol. Ben'in pulu 3500'de, Kim'in pulu 6200'de. Zar 4'ü gösteriyor.
+0'dan $10\,000$'e kadar bir yol. Eren'in pulu 3500'de, Kim'in pulu 6200'de. Zar 4'ü gösteriyor.
 :::
 
 1. İki pul da 0'dan başlar.

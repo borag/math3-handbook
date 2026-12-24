@@ -43,5 +43,5 @@ Bunlar, kitabın sonundaki dönüm noktası kontrolünün (@sec:s4-milestone-che
 11. 23, 29 ve 31 asaldır. $21 = 3 \times 7$, $27 = 3 \times 9$ ve $33 = 3 \times 11$ asal değildir. Bölüm 9'a bakın.
 12. $60 = 2 \times 2 \times 3 \times 5$. Örneğin $60 = 6 \times 10$, sonra $6 = 2 \times 3$ ve $10 = 2 \times 5$. Bölüm 9'a bakın.
 13. (a) 3000 g (b) 2 L ve 500 mL (c) 4250 m. Bölüm 10'a bakın.
-14. $50 \times 40 = 2000$, yani çarpım yaklaşık 2000'dir. Ben'in cevabı yaklaşık on kat büyük. Kesin çarpım $52 \times 39 = 2028$'dir. Bölüm 11'e bakın.
+14. $50 \times 40 = 2000$, yani çarpım yaklaşık 2000'dir. Eren'in cevabı yaklaşık on kat büyük. Kesin çarpım $52 \times 39 = 2028$'dir. Bölüm 11'e bakın.
 15. Evet. İki sayıyı da yukarı yuvarlayın: $40 \times 50 = 2000$. Bu bir fazla tahmindir, yani biletler en çok 2000 tutar. Kesin tutar $38 \times 49 = 1862$'dir. Bölüm 11'e bakın.

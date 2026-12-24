@@ -55,7 +55,7 @@ Bir denklem yazın ve çözün.
 :::
 
 ::: exercise exr:fra-every-term {level=2}
-Ben, $\frac{x}{4} + 2 = 5$ denklemini çözüyor. 4 ile çarpıp $x + 2 = 20$ yazıyor. Hatasını bulun ve denklemi doğru biçimde çözün. Onun cevabını ve kendi cevabınızı kontrol edin.
+Eren, $\frac{x}{4} + 2 = 5$ denklemini çözüyor. 4 ile çarpıp $x + 2 = 20$ yazıyor. Hatasını bulun ve denklemi doğru biçimde çözün. Onun cevabını ve kendi cevabınızı kontrol edin.
 :::
 
 ::: exercise exr:fra-minus-bracket {level=2}
@@ -80,7 +80,7 @@ Rhind papirüsündeki 24. problem şöyle der: Bir miktar ile o miktarın dörtt
 :::
 
 ::: exercise exr:fra-bill {level=2}
-Üç arkadaş bir hesabı paylaşıyor. Ana dörtte birini, Ben üçte birini ödüyor. Chris de 25 avro olan geri kalanı ödüyor. Bir denklem yazın ve hesabın tutarını bulun. Her arkadaş ne kadar ödüyor?
+Üç arkadaş bir hesabı paylaşıyor. Ana dörtte birini, Eren üçte birini ödüyor. Chris de 25 avro olan geri kalanı ödüyor. Bir denklem yazın ve hesabın tutarını bulun. Her arkadaş ne kadar ödüyor?
 :::
 
 ::: exercise exr:fra-class {level=2}

@@ -51,11 +51,11 @@ Bu kesirleri en küçüğünden başlayarak sıraya koyun: $\frac{5}{6}$, $\frac
 :::
 
 ::: exercise exr:cmp-pizza-story {level=2}
-Lan bir pizzanın $\frac{3}{8}$'ünü yiyor. Ben aynı büyüklükteki bir pizzanın $\frac{1}{3}$'ini yiyor. Hangisi daha fazla yiyor? Bir pizzanın kesri olarak ne kadar fazla yiyor?
+Canan bir pizzanın $\frac{3}{8}$'ünü yiyor. Eren aynı büyüklükteki bir pizzanın $\frac{1}{3}$'ini yiyor. Hangisi daha fazla yiyor? Bir pizzanın kesri olarak ne kadar fazla yiyor?
 :::
 
 ::: exercise exr:cmp-ribbons {level=2}
-Kim'in $\frac{2}{5}$ m uzunluğunda bir kurdelesi var. Lan'ın $\frac{3}{8}$ m uzunluğunda bir kurdelesi var. Hangi çocuğun kurdelesi daha uzun? Kontrol etmek için iki uzunluğu santimetre olarak yazın.
+Kim'in $\frac{2}{5}$ m uzunluğunda bir kurdelesi var. Canan'ın $\frac{3}{8}$ m uzunluğunda bir kurdelesi var. Hangi çocuğun kurdelesi daha uzun? Kontrol etmek için iki uzunluğu santimetre olarak yazın.
 :::
 
 ::: exercise exr:cmp-between {level=2}

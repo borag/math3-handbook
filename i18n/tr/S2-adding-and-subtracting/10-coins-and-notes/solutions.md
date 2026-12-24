@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ::: answer chk:money-coins
 1. 2'lik beş madenî para, çünkü $2 + 2 + 2 + 2 + 2 = 10$.
-2. Ben'in $5 + 5 + 5 = 15$'i var, Kim'in ise 20'si var. Kim'in parası daha fazla.
+2. Eren'in $5 + 5 + 5 = 15$'i var, Kim'in ise 20'si var. Kim'in parası daha fazla.
 3. Örneğin 20'lik iki kâğıt para ve 10'luk bir madenî para ya da 10'luk beş madenî para.
 :::
 
@@ -49,7 +49,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:money-more
-Kim'in $10 + 10 + 10 = 30$'u var. Ben'in $5 + 5 + 5 + 5 + 5 = 25$'i var. Kim'in parası $30 - 25 = 5$ daha fazla.
+Kim'in $10 + 10 + 10 = 30$'u var. Eren'in $5 + 5 + 5 + 5 + 5 = 25$'i var. Kim'in parası $30 - 25 = 5$ daha fazla.
 :::
 
 ::: solution exr:money-change-easy
@@ -69,7 +69,7 @@ $48 = 20 + 20 + 5 + 2 + 1$: beş parça. $95 = 50 + 20 + 20 + 5$: dört parça. 
 :::
 
 ::: solution exr:money-enough
-Toplam $35 + 28 = 63$'tür. Bu, 60'tan büyüktür, bu yüzden parası yetmez. Lan'a $63 - 60 = 3$ daha gerekir.
+Toplam $35 + 28 = 63$'tür. Bu, 60'tan büyüktür, bu yüzden parası yetmez. Canan'a $63 - 60 = 3$ daha gerekir.
 :::
 
 ::: solution exr:money-wrong-change
@@ -81,7 +81,7 @@ Kontrol edin: $47 + 13 = 60$, 50 değil. Para üstü yanlış. Doğru para üst�
 :::
 
 ::: solution exr:money-saving
-Ben'e $90 - 35 = 55$ daha gerekir. 5 hafta sonra $35 + 50 = 85$'i olur, bu yetmez. 6 hafta sonra 95'i olur, bu yeter. Yani 6 hafta sonra.
+Eren'e $90 - 35 = 55$ daha gerekir. 5 hafta sonra $35 + 50 = 85$'i olur, bu yetmez. 6 hafta sonra 95'i olur, bu yeter. Yani 6 hafta sonra.
 :::
 
 ::: solution exr:money-two-things

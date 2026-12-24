@@ -89,7 +89,7 @@ $8 + 0$, $7 + 1$, $6 + 2$, $5 + 3$, $4 + 4$, $3 + 5$, $2 + 6$, $1 + 7$ ve $0 + 8
 :::
 
 ::: solution exr:count-on-wrong
-Ben yine “altı” dedi, ama altı ilk gruptur. Altıdan sonraki sözcükten ileriye doğru saymalıdır: yedi, sekiz, dokuz. Yani $6 + 3 = 9$.
+Eren yine “altı” dedi, ama altı ilk gruptur. Altıdan sonraki sözcükten ileriye doğru saymalıdır: yedi, sekiz, dokuz. Yani $6 + 3 = 9$.
 :::
 
 ::: hint exr:cover-play

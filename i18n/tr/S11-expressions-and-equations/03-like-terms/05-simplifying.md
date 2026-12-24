@@ -6,13 +6,13 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: "Bora Gonul"
 ---
 
-Ana ve Ben, $3(x + 2) - 2(x - 1)$ ifadesini daha kısa bir biçimde yazıyor. Ana $x + 8$ buluyor. Ben $x + 4$ buluyor. Kim haklı? @fig:lik-check-table içindeki değer tablolarını yapıyorlar. Ana'nın ifadesi, tablodaki her sayı için başlangıçtaki ifadeyle aynı değeri veriyor. Ben'in ifadesi ise her sayı için farklı değer veriyor, demek ki Ben bir hata yapmış.
+Ana ve Eren, $3(x + 2) - 2(x - 1)$ ifadesini daha kısa bir biçimde yazıyor. Ana $x + 8$ buluyor. Eren $x + 4$ buluyor. Kim haklı? @fig:lik-check-table içindeki değer tablolarını yapıyorlar. Ana'nın ifadesi, tablodaki her sayı için başlangıçtaki ifadeyle aynı değeri veriyor. Eren'in ifadesi ise her sayı için farklı değer veriyor, demek ki Eren bir hata yapmış.
 
 ::: figure fig:lik-check-table {fig=s11-lik-check-table width=0.6}
 Değer tablosuyla iki kontrol. (a)'da $3(x + 2) - 2(x - 1)$ ve $x + 8$ ifadelerinin değerleri her sütunda aynıdır. (b)'de $3(x + 2) - 2(x - 1)$ ve $x + 4$ ifadelerinin değerleri her sütunda farklıdır.
 :::
 
-Ben, $-2(x - 1)$ ifadesini $-2x - 2$ olarak açmış. $-2$ çarpanının $-1$ terimiyle çarpımı $+2$'dir, bu yüzden doğru sonuç $-2x + 2$ olur. Böylece, Ana'nın bulduğu gibi, $3x + 6 - 2x + 2 = x + 8$ elde edilir.
+Eren, $-2(x - 1)$ ifadesini $-2x - 2$ olarak açmış. $-2$ çarpanının $-1$ terimiyle çarpımı $+2$'dir, bu yüzden doğru sonuç $-2x + 2$ olur. Böylece, Ana'nın bulduğu gibi, $3x + 6 - 2x + 2 = x + 8$ elde edilir.
 
 ## Birinci dereceden ifadeler
 
@@ -56,7 +56,7 @@ Kontrol için $1$, $2$ ya da $3$ gibi bir sayı kullanın. $0$ sayısı, $x$'li 
 
 ## Bir kontrol ne gösterebilir
 
-Sayılarla yapılan bir kontrol bir hatayı bulabilir. Değerler bir sayı için farklıysa, Ben'in durumunda olduğu gibi, iki ifade birbirinden farklıdır. Değerler bazı sayılar için aynıysa sonuç muhtemelen doğrudur, ama tablo bunu ispatlamaz: sonraki sayı farklı değerler verebilir. Çalışmanın adımları bunu ispatlar, çünkü her adım bütün sayılar için doğru olan bir özellik kullanır. Bölüm 4'te, birinci dereceden ifadeler için iki sayının yeterli olduğunu öğreneceksiniz.
+Sayılarla yapılan bir kontrol bir hatayı bulabilir. Değerler bir sayı için farklıysa, Eren'in durumunda olduğu gibi, iki ifade birbirinden farklıdır. Değerler bazı sayılar için aynıysa sonuç muhtemelen doğrudur, ama tablo bunu ispatlamaz: sonraki sayı farklı değerler verebilir. Çalışmanın adımları bunu ispatlar, çünkü her adım bütün sayılar için doğru olan bir özellik kullanır. Bölüm 4'te, birinci dereceden ifadeler için iki sayının yeterli olduğunu öğreneceksiniz.
 
 ::: pitfall pit:lik-check-zero (0 ile yapılan kontrol bir hatayı gözden kaçırabilir)
 Lina, $4(x + 1) - x$ ifadesini $5x + 4$ biçiminde sadeleştiriyor. $x = 0$ için ikisi de $4$ olur, bu yüzden kontrol bir yanlışlık ortaya çıkarmaz. $x = 1$ için başlangıçtaki ifade $8 - 1 = 7$ olur, ama $5x + 4 = 9$ olur. Doğru sonuç $3x + 4$'tür.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan onluk çerçeveleri sayma pullarıyla dolduruyor. Dolu her çerçevede on pul var. Bir çerçeveyi dolduruyor, sonra bir sonrakini, sonra bir sonrakini. @fig:hundred-opening içindeki resme bakın. Şimdi kaç pul var?
+Canan onluk çerçeveleri sayma pullarıyla dolduruyor. Dolu her çerçevede on pul var. Bir çerçeveyi dolduruyor, sonra bir sonrakini, sonra bir sonrakini. @fig:hundred-opening içindeki resme bakın. Şimdi kaç pul var?
 
 ::: figure fig:hundred-opening {fig=s1-hundred-opening width=0.88}
 On tane dolu onluk çerçeve.

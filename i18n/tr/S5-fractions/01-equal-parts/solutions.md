@@ -27,7 +27,7 @@ reviewed_by: ""
 ::: answer chk:same-whole
 1. Kim daha fazla yer, çünkü onun yarısı daha büyük bir bütünün yarısıdır.
 2. Evet. 4 küçük kare eşittir ve 4 eşit parçadan 2'si, diğer 2'si ile aynı miktardır. Bu yüzden boyalı kısım yarımdır.
-3. Ben'in üçte biri daha uzundur: 10 cm'dir, Kim'in üçte biri ise 4 cm'dir.
+3. Eren'in üçte biri daha uzundur: 10 cm'dir, Kim'in üçte biri ise 4 cm'dir.
 :::
 
 ::: answer chk:parts-of-a-set
@@ -89,11 +89,11 @@ Bir yol: kareyi ortadan katlayın, sonra aynı yönde bir kez daha ortadan katla
 :::
 
 ::: solution exr:parts-lan-says
-Lan haklıdır. İki parça ancak aynı büyüklükte olduklarında yarımdır. Bir ucuna yakın kesilmiş bir sandviçin resmi, yarım olmayan iki parça gösterir (@pit:two-parts-not-halves).
+Canan haklıdır. İki parça ancak aynı büyüklükte olduklarında yarımdır. Bir ucuna yakın kesilmiş bir sandviçin resmi, yarım olmayan iki parça gösterir (@pit:two-parts-not-halves).
 :::
 
 ::: solution exr:parts-kim-ben-pizza
-Kim'in pizzası Ben'in pizzasından çok daha büyükse Kim haklı olabilir. Dörtte biri boyalı büyük bir pizza ve yarısı boyalı küçük bir pizza çizin. Büyük pizzanın dörtte biri, küçük pizzanın yarısından daha büyük olabilir. Kesirler, miktarları ancak bütünler aynı olduğunda karşılaştırır (@pit:different-wholes).
+Kim'in pizzası Eren'in pizzasından çok daha büyükse Kim haklı olabilir. Dörtte biri boyalı büyük bir pizza ve yarısı boyalı küçük bir pizza çizin. Büyük pizzanın dörtte biri, küçük pizzanın yarısından daha büyük olabilir. Kesirler, miktarları ancak bütünler aynı olduğunda karşılaştırır (@pit:different-wholes).
 :::
 
 ::: solution exr:parts-draw-quarter

@@ -39,7 +39,7 @@ Kim'in 24 saatlik günü. Her saat $15^\circ$'lik bir dilimdir.
 :::
 
 ::: pitfall pit:wgr-not-whole (360 etmeyen bir toplam)
-Ben'in verisinde 20 çocuk var ve Ben her çocuğa $10^\circ$ veriyor. Dilimleri yalnızca $200^\circ$ eder ve dairenin bir parçası boş kalır. Her biri için açı her zaman $360^\circ$'nin bütüne bölünmesiyle bulunur: burada $360^\circ \div 20 = 18^\circ$.
+Eren'in verisinde 20 çocuk var ve Eren her çocuğa $10^\circ$ veriyor. Dilimleri yalnızca $200^\circ$ eder ve dairenin bir parçası boş kalır. Her biri için açı her zaman $360^\circ$'nin bütüne bölünmesiyle bulunur: burada $360^\circ \div 20 = 18^\circ$.
 :::
 
 ::: check chk:wgr-draw

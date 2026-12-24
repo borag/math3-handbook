@@ -89,7 +89,7 @@ $4\frac{1}{2}$ genişliğinde ve $2\frac{1}{2}$ yüksekliğinde bir dikdörtgen 
 :::
 
 ::: solution exr:mul-error
-Alan modelinde dört parça vardır: $2 \times 4 = 8$, $2 \times \frac{1}{2} = 1$, $\frac{1}{2} \times 4 = 2$ ve $\frac{1}{2} \times \frac{1}{2} = \frac{1}{4}$. Ben, 1 ve 2 parçalarını unuttu. Doğru cevap $11\frac{1}{4}$'dir. Kontrol edin: $\frac{5}{2} \times \frac{9}{2} = \frac{45}{4} = 11\frac{1}{4}$.
+Alan modelinde dört parça vardır: $2 \times 4 = 8$, $2 \times \frac{1}{2} = 1$, $\frac{1}{2} \times 4 = 2$ ve $\frac{1}{2} \times \frac{1}{2} = \frac{1}{4}$. Eren, 1 ve 2 parçalarını unuttu. Doğru cevap $11\frac{1}{4}$'dir. Kontrol edin: $\frac{5}{2} \times \frac{9}{2} = \frac{45}{4} = 11\frac{1}{4}$.
 :::
 
 ::: hint exr:mul-missing

@@ -59,7 +59,7 @@ Her ondalık gösterimi en sade biçimde bir kesir ya da tam sayılı kesir olar
 :::
 
 ::: exercise exr:tenth-ben-errors {level=2}
-Ben “üç tam yüzde dört” ifadesini 3.4 diye yazıyor. Ayrıca 0.05'i “onda beş” diye okuyor. Her seferinde neyin yanlış gittiğini söyleyin ve düzeltin. Size yardımcı olması için bir yüzlük kare çizin.
+Eren “üç tam yüzde dört” ifadesini 3.4 diye yazıyor. Ayrıca 0.05'i “onda beş” diye okuyor. Her seferinde neyin yanlış gittiğini söyleyin ve düzeltin. Size yardımcı olması için bir yüzlük kare çizin.
 :::
 
 ::: exercise exr:tenth-between {level=3}
@@ -71,7 +71,7 @@ Kim'in üç kartı var: 2, 5 ve 0. Noktadan önce bir, sonra iki rakam olan onda
 :::
 
 ::: exercise exr:tenth-game-end {level=3}
-Kareyi doldurma oyununda Lan 0.94'ü boyamış. Zarın hangi sayıları gelirse sonraki turunda oyunu bitirebilir? Hangi sayılar gelirse sırasını kaçırır? Karenin hücreleriyle açıklayın.
+Kareyi doldurma oyununda Canan 0.94'ü boyamış. Zarın hangi sayıları gelirse sonraki turunda oyunu bitirebilir? Hangi sayılar gelirse sırasını kaçırır? Karenin hücreleriyle açıklayın.
 :::
 
 ::: exercise exr:tenth-which-fractions {level=3}
@@ -79,12 +79,12 @@ $\frac{1}{2}$, $\frac{1}{3}$, $\frac{1}{4}$, $\frac{1}{5}$, $\frac{1}{6}$, $\fra
 :::
 
 ::: exercise exr:tenth-juice {level=3}
-Kim'in 1 L meyve suyu var. Ben için 0.4 L, Lan için 0.35 L döküyor. İki miktarı da tek bir yüzlük karede iki renkle boyayın. Ne kadar meyve suyu kalır? Bunu bir ondalık gösterim olarak ve en sade biçimde bir kesir olarak yazın.
+Kim'in 1 L meyve suyu var. Eren için 0.4 L, Canan için 0.35 L döküyor. İki miktarı da tek bir yüzlük karede iki renkle boyayın. Ne kadar meyve suyu kalır? Bunu bir ondalık gösterim olarak ve en sade biçimde bir kesir olarak yazın.
 :::
 
 ## Konuşalım
 
-- Ben'in ve Lan'ın atlayışlarının hikâyesini bir yetişkine anlatın. Atlayışları bir şerit üzerinde gösterin ve kimin kazandığını, farkın ne kadar olduğunu söyleyin.
+- Eren'in ve Canan'ın atlayışlarının hikâyesini bir yetişkine anlatın. Atlayışları bir şerit üzerinde gösterin ve kimin kazandığını, farkın ne kadar olduğunu söyleyin.
 - 0.07'yi neden noktadan sonra 0 ile yazıyoruz? Onsuz ne olurdu?
 - Evde ya da bir dükkânda ondalık gösterimleri nerede görüyorsunuz? Üçünü iki yolla sesli okuyun.
 - 0.30, 0.3 ile aynı sayı mıdır? Bir yüzlük karede gösterin.

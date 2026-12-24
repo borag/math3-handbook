@@ -58,7 +58,7 @@ Bir yüzdeyi bulmak için onu bildiğiniz adımların toplamı olarak yazın, he
 :::
 
 ::: pitfall pit:pcof-add-percents (Her adım miktarın bir parçasıdır)
-Lan, 400'ün %35'ini buluyor. %30'un 120 olduğunu buluyor, sonra 125 bulmak için 5 ekliyor. Ama 400'ün %5'i 5 değildir. 40'ın yarısıdır, yani 20'dir. Her adım miktarın bir parçası olmalıdır. Yani 400'ün %35'i $120 + 20 = 140$'tır.
+Canan, 400'ün %35'ini buluyor. %30'un 120 olduğunu buluyor, sonra 125 bulmak için 5 ekliyor. Ama 400'ün %5'i 5 değildir. 40'ın yarısıdır, yani 20'dir. Her adım miktarın bir parçası olmalıdır. Yani 400'ün %35'i $120 + 20 = 140$'tır.
 :::
 
 ## Ondalık gösterimle

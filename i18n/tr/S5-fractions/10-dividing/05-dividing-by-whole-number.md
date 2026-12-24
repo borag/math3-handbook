@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Parçaları paylaştırın
 
-Kim, Ben ve Lan bir kekin $\frac{3}{4}$ kadarını eşit olarak paylaşıyor. Her çocuk kekin ne kadarını alır? @fig:fdiv-share-strip içindeki resme bakın. 3 çocuk için 3 dörtte bir var, bu yüzden her çocuk 1 dörtte bir alır.
+Kim, Eren ve Canan bir kekin $\frac{3}{4}$ kadarını eşit olarak paylaşıyor. Her çocuk kekin ne kadarını alır? @fig:fdiv-share-strip içindeki resme bakın. 3 çocuk için 3 dörtte bir var, bu yüzden her çocuk 1 dörtte bir alır.
 
 ::: figure fig:fdiv-share-strip {fig=s5-div-share-strip width=0.85}
 3 çocuğa paylaştırılan üç dörtte bir. Her çocuk $\frac{1}{4}$ alır.
@@ -29,11 +29,11 @@ Demek ki $\frac{3}{4} \div 3 = \frac{1}{4}$. Pay doğal sayıya bölünüyorsa p
 Demek ki $\frac{2}{3} \div 4 = \frac{2}{12} = \frac{1}{6}$. 4 kişiye paylaştırmak, parçanın $\frac{1}{4}$ kadarını almaktır, bu yüzden $\frac{2}{3} \div 4 = \frac{1}{4} \times \frac{2}{3}$. Bu, @sec:multiply-by-reciprocal kısmındaki kuralın yine kendisidir: 4'ün çarpmaya göre tersi $\frac{1}{4}$'dir.
 
 ::: example ex:fdiv-ribbon-shared (İkiye kesilen kurdele)
-Lan'ın $\frac{3}{5}$ m kurdelesi var. Kurdeleyi 2 eşit parçaya kesiyor. Her parça kaç metre uzunluğundadır? $\frac{3}{5} \div 2 = \frac{3}{5} \times \frac{1}{2} = \frac{3}{10}$ m. Bu 30 cm eder, çünkü $\frac{1}{10}$ m 10 cm'dir.
+Canan'ın $\frac{3}{5}$ m kurdelesi var. Kurdeleyi 2 eşit parçaya kesiyor. Her parça kaç metre uzunluğundadır? $\frac{3}{5} \div 2 = \frac{3}{5} \times \frac{1}{2} = \frac{3}{10}$ m. Bu 30 cm eder, çünkü $\frac{1}{10}$ m 10 cm'dir.
 :::
 
 ::: example ex:fdiv-share-mixed (3 çocuk için pizza)
-Ben, $2\frac{1}{4}$ pizzayı 3 çocuğa eşit olarak paylaştırıyor. $2\frac{1}{4} = \frac{9}{4}$ yazın. 3 çocuk için 9 dörtte bir var, bu yüzden her çocuk 3 dörtte bir alır: $\frac{9}{4} \div 3 = \frac{3}{4}$ pizza. Kontrol edin: $3 \times \frac{3}{4} = \frac{9}{4} = 2\frac{1}{4}$.
+Eren, $2\frac{1}{4}$ pizzayı 3 çocuğa eşit olarak paylaştırıyor. $2\frac{1}{4} = \frac{9}{4}$ yazın. 3 çocuk için 9 dörtte bir var, bu yüzden her çocuk 3 dörtte bir alır: $\frac{9}{4} \div 3 = \frac{3}{4}$ pizza. Kontrol edin: $3 \times \frac{3}{4} = \frac{9}{4} = 2\frac{1}{4}$.
 :::
 
 ::: pitfall pit:fdiv-divide-denominator (Parça sayısını değil, parçaların büyüklüğünü bölün)
@@ -43,7 +43,7 @@ Bazı okurlar $\frac{2}{3} \div 4$ işlemini $\frac{2}{3 \div 4}$ ya da $\frac{8
 ::: check chk:fdiv-by-whole
 1. $\frac{4}{5} \div 2$ bölümünü bulun.
 2. $\frac{1}{2} \div 3$ bölümünü bulun. Bir alan modeli çizin.
-3. Ben, $\frac{3}{4}$ l sütü 6 bardağa eşit olarak paylaştırıyor. Her bardakta ne kadar süt var?
+3. Eren, $\frac{3}{4}$ l sütü 6 bardağa eşit olarak paylaştırıyor. Her bardakta ne kadar süt var?
 :::
 
 ## Oyun: Kaç tane sığar?

@@ -29,11 +29,11 @@ Kim'in 10 değerinde bir madenî parası var. Otobüs bileti 5 ediyor ve şoför
 :::
 
 ::: pitfall pit:money-count-pieces (Daha çok madenî para, her zaman daha çok para demek değildir)
-Ben'in 1 değerinde dört madenî parası var. Lan'ın 5 değerinde bir madenî parası var. Ben şöyle diyor: “Benim daha çok param var, çünkü daha çok madenî param var.” Ben yanılıyor. Ben'in $1 + 1 + 1 + 1 = 4$ parası var, Lan'ın ise 5. Parçaları değil, değerleri sayın.
+Eren'in 1 değerinde dört madenî parası var. Canan'ın 5 değerinde bir madenî parası var. Eren şöyle diyor: “Benim daha çok param var, çünkü daha çok madenî param var.” Eren yanılıyor. Eren'in $1 + 1 + 1 + 1 = 4$ parası var, Canan'ın ise 5. Parçaları değil, değerleri sayın.
 :::
 
 ::: check chk:money-coins
 1. 2 değerindeki kaç madenî para 10 eder?
-2. Kim'in 20 değerinde bir kâğıt parası var. Ben'in 5 değerinde üç madenî parası var. Hangisinin parası daha fazla?
+2. Kim'in 20 değerinde bir kâğıt parası var. Eren'in 5 değerinde üç madenî parası var. Hangisinin parası daha fazla?
 3. 50 değerindeki bir kâğıt parayla neleri değiştirebilirsiniz? İki cevap verin.
 :::

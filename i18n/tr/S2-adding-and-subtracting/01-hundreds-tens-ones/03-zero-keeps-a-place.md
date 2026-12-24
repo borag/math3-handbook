@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in 3 plakası ve 5 küçük küpü var. Hiç çubuğu yok. Sayısını nasıl yazar? @fig:zero-place (a) içindeki resme bakın. Onlar sütunu boştur, yani 0 onluk vardır. Ben önce 3, sonra 0, sonra 5 yazar: 305. “Üç yüz beş” der.
+Eren'in 3 plakası ve 5 küçük küpü var. Hiç çubuğu yok. Sayısını nasıl yazar? @fig:zero-place (a) içindeki resme bakın. Onlar sütunu boştur, yani 0 onluk vardır. Eren önce 3, sonra 0, sonra 5 yazar: 305. “Üç yüz beş” der.
 
 ::: figure fig:zero-place {fig=s2-zero-place width=1}
 (a) 305 sayısında onluk yoktur. (b) 350 sayısında birlik yoktur. (c) 35 sayısında yüzlük yoktur.
@@ -14,7 +14,7 @@ Ben'in 3 plakası ve 5 küçük küpü var. Hiç çubuğu yok. Sayısını nası
 
 305 sayısındaki 0, onlar basamağını korur. Sıfır olmasa 3 ile 5 yan yana gelir ve 35 olur. Ama 35, @fig:zero-place (c) içinde olduğu gibi yalnızca 3 onluk ve 5 birliktir. Hiç plakası yoktur.
 
-@fig:zero-place (b) içinde Lan'ın 3 plakası ve 5 çubuğu var, hiç küçük küpü yok. Sayısı 350'dir, “üç yüz elli”. Burada 0, birler basamağını korur.
+@fig:zero-place (b) içinde Canan'ın 3 plakası ve 5 çubuğu var, hiç küçük küpü yok. Sayısı 350'dir, “üç yüz elli”. Burada 0, birler basamağını korur.
 
 Demek ki 305, 350 ve 35 birbirinden farklı üç sayıdır. Sıfır “burada hiç yok” der ve öteki rakamları doğru basamaklarında tutar.
 

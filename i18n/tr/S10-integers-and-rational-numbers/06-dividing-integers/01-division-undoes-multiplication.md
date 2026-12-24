@@ -45,7 +45,7 @@ Bir eşitlik ailesi. Üstteki $-12$ çarpımı, alttaki sayılardan birine böl�
 :::
 
 ::: example ex:idv-quotient-non (Örnek olmayan bir durum)
-Ben, $12 \div 3 = 4$ olduğu için $(-12) \div 3 = 4$ yazıyor. Geri çarparak kontrol ediyor: $4 \times 3 = 12$. Ama onun $-12$'yi bulması gerekir, 12'yi değil. Demek ki 4 bölüm değildir. Doğru bölüm $-4$'tür ve $(-4) \times 3 = -12$ olur.
+Eren, $12 \div 3 = 4$ olduğu için $(-12) \div 3 = 4$ yazıyor. Geri çarparak kontrol ediyor: $4 \times 3 = 12$. Ama onun $-12$'yi bulması gerekir, 12'yi değil. Demek ki 4 bölüm değildir. Doğru bölüm $-4$'tür ve $(-4) \times 3 = -12$ olur.
 :::
 
 ## Bir yöntem: çarpma sorusunu sorun

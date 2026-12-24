@@ -21,7 +21,7 @@ Bir hikâyenin matematik cümlesini yazmak için:
 3. Cümleyi yazın ve toplamı bulun: $3 + 4 = 7$.
 4. Cevabı hikâyeden bir cümleyle söyleyin: “Otoparkta şimdi 7 araba var.”
 
-Ters yoldan da gidebilirsiniz. $2 + 6 = 8$ gibi bir matematik cümlesiyle başlayın ve ona bir hikâye anlatın. “Lan'ın 2 çıkartması var. Arkadaşı ona 6 çıkartma daha veriyor. Şimdi Lan'ın 8 çıkartması var.”
+Ters yoldan da gidebilirsiniz. $2 + 6 = 8$ gibi bir matematik cümlesiyle başlayın ve ona bir hikâye anlatın. “Canan'ın 2 çıkartması var. Arkadaşı ona 6 çıkartma daha veriyor. Şimdi Canan'ın 8 çıkartması var.”
 
 ::: pitfall pit:equal-not-answer (Eşittir işareti “cevap sonra gelir” demek değildir)
 Eşittir işareti, iki tarafın aynı sayı olduğunu söyler. Bu yüzden $7 = 3 + 4$ de doğru bir matematik cümlesidir. 7'nin, 3 ile 4'ün toplamıyla aynı olduğunu söyler. Bazı çocuklar cevabın her zaman $=$ işaretinin sağında olması gerektiğini düşünür. İki yöne de okuyun: “üç artı dört eşittir yedi” ve “yedi eşittir üç artı dört”.

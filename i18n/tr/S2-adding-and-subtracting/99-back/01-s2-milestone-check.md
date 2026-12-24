@@ -19,12 +19,12 @@ Her soruyu okuyun ya da yetişkinin sesli okumasını isteyin. Kâğıt ve kurş
 5. Aklınızdan çıkarın. (a) $72 - 8$ (b) $90 - 36$
 6. Alt alta toplayın. (a) $346 + 238$ (b) $475 + 368$
 7. Alt alta çıkarın. (a) $652 - 318$ (b) $503 - 267$
-8. Ben, $524 - 186 = 348$ olduğunu söylüyor. Cevabını bir toplama işlemiyle kontrol edin. Ben haklı mı? Haklı değilse doğru cevabı bulun.
+8. Eren, $524 - 186 = 348$ olduğunu söylüyor. Cevabını bir toplama işlemiyle kontrol edin. Eren haklı mı? Haklı değilse doğru cevabı bulun.
 9. Her sayıyı en yakın yüzlüğe yuvarlayın ve $298 + 413$ toplamını tahmin edin. Kim 611 buluyor. Kim'in cevabı mantıklı mı?
 10. Bir dükkânda 245 elma var. Dükkân bir miktar elma satıyor ve 160 elma kalıyor. Dükkân kaç elma satıyor? Önce bir şerit çizin.
-11. Lan'ın 132 pulu var. Kim'in pulu Lan'ınkinden 75 fazla. İkisinin birlikte kaç pulu var?
+11. Canan'ın 132 pulu var. Kim'in pulu Canan'ınkinden 75 fazla. İkisinin birlikte kaç pulu var?
 12. (a) 1 metrede kaç santimetre vardır? (b) Bir kurdele 85 cm uzunluğunda. Tom kurdeleden 38 cm kesiyor. Kurdele şimdi kaç santimetre uzunluğundadır?
-13. @fig:s2-mile-money içindeki keseye bakın. (a) Kesede ne kadar para var? (b) Ben bir oyuncak için 100'lük bir kâğıt para veriyor. Oyuncağın fiyatı, kesedeki para kadar. Ben ne kadar para üstü alır?
+13. @fig:s2-mile-money içindeki keseye bakın. (a) Kesede ne kadar para var? (b) Eren bir oyuncak için 100'lük bir kâğıt para veriyor. Oyuncağın fiyatı, kesedeki para kadar. Eren ne kadar para üstü alır?
 
 ::: figure fig:s2-mile-money {fig=s2-mile-money width=0.85}
 Bir kese: iki kâğıt para ve dört madenî para.

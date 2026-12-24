@@ -27,7 +27,7 @@ Yaya satırında 4 yüz var. İkişer sayın: 2, 4, 6, 8. Yani 8 çocuk okula y�
 :::
 
 ::: pitfall pit:pic-each-one (Grafiğin altındaki satırı okuyun)
-Lan, yaya satırındaki yüzleri sayıyor ve “4 çocuk yürüyor” diyor. Ama her yüz 2 çocuktur, yani 8 çocuk yürüyor. Bir şekil grafiğini okumadan önce, bir resmin neyi gösterdiğini söyleyen satırı okuyun.
+Canan, yaya satırındaki yüzleri sayıyor ve “4 çocuk yürüyor” diyor. Ama her yüz 2 çocuktur, yani 8 çocuk yürüyor. Bir şekil grafiğini okumadan önce, bir resmin neyi gösterdiğini söyleyen satırı okuyun.
 :::
 
 ::: check chk:pic-two

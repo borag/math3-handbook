@@ -74,5 +74,5 @@ Bir yığında 10 pul var. İki oyuncu sırayla 1 ya da 2 pul alıyor. Son pulu 
 
 - Bu bölümdeki bilmecelardan en çok hangisini sevdiniz? Kuralı neydi?
 - On deneme bir numaranın işe yaradığını göstermezken, bir harf neden gösterir?
-- Ben, “5 sayı denedim, o hâlde kural doğru.” diyor. Ona ne söylerdiniz?
+- Eren, “5 sayı denedim, o hâlde kural doğru.” diyor. Ona ne söylerdiniz?
 - “21'i söyleme” oyununu evde birine öğretin. Kazandıran sayıları bulabiliyor mu?

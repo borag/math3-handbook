@@ -37,11 +37,11 @@ Denk kesirler 1'den büyük de olabilir. Yarımlara bölünmüş bir doğruda $\
 :::
 
 ::: pitfall pit:equiv-bigger-numbers (Büyük sayılar, büyük miktar demek değildir)
-Ben, 4 ve 8 sayıları 1 ve 2'den büyük olduğu için $\frac{4}{8}$ kesrinin $\frac{1}{2}$ kesrinden fazla olduğunu düşünüyor. Ama $\frac{4}{8}$ kesrinin parçaları daha küçüktür. Sayıların büyüklüğüne değil, doğruya ya da pizzaya bakın. İki kesir aynı miktardır.
+Eren, 4 ve 8 sayıları 1 ve 2'den büyük olduğu için $\frac{4}{8}$ kesrinin $\frac{1}{2}$ kesrinden fazla olduğunu düşünüyor. Ama $\frac{4}{8}$ kesrinin parçaları daha küçüktür. Sayıların büyüklüğüne değil, doğruya ya da pizzaya bakın. İki kesir aynı miktardır.
 :::
 
 ::: check chk:equiv-same-point
 1. Onda birlere bölünmüş bir doğruda, hangi kesir $\frac{1}{2}$ ile aynı noktadadır?
-2. Kim bir kekin $\frac{3}{6}$'ünü yiyor, Lan da aynı boyutta bir kekin $\frac{1}{2}$'ini yiyor. Hangisi daha çok yiyor?
+2. Kim bir kekin $\frac{3}{6}$'ünü yiyor, Canan da aynı boyutta bir kekin $\frac{1}{2}$'ini yiyor. Hangisi daha çok yiyor?
 3. Dörtte birlere bölünmüş bir doğru ile sekizde birlere bölünmüş bir doğru kullanın. Hangi sekizde birler $\frac{3}{4}$ ile aynı noktadadır?
 :::

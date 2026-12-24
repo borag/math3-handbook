@@ -45,7 +45,7 @@ Haberler ve kitaplar çoğu zaman yuvarlanmış sayılar verir. @fig:s4-rnd4-new
 Yuvarlanmış bir sayı okurken şunu sorun: hangi basamağa yuvarlanmış? “Yaklaşık 3 milyon” en yakın milyona yuvarlanmıştır. Bu yüzden şehirde $2\,500\,000$ kişiden $3\,499\,999$ kişiye kadar insan vardır. “Yaklaşık 1200 m” en yakın yüzlüğe yuvarlanmıştır, bu yüzden köprü 1150 m ile 1249 m arasında bir uzunluktadır.
 
 ::: pitfall pit:rnd4-exact (Yuvarlanmış sayı kesin değildir)
-Lan “yaklaşık $25\,000$ kişi” diye okuyor ve $25\,000$ kişinin geldiğini söylüyor. Oysa “yaklaşık” sözü sayının yuvarlandığını söyler. Panoya göre $24\,873$ kişi geldi. Yuvarlanmış bir sayı, kesin sayının hangi sayılar olabileceğini söyler, kesin sayıyı söylemez.
+Canan “yaklaşık $25\,000$ kişi” diye okuyor ve $25\,000$ kişinin geldiğini söylüyor. Oysa “yaklaşık” sözü sayının yuvarlandığını söyler. Panoya göre $24\,873$ kişi geldi. Yuvarlanmış bir sayı, kesin sayının hangi sayılar olabileceğini söyler, kesin sayıyı söylemez.
 :::
 
 ## Oyun: Hedefe yuvarlama

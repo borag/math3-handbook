@@ -29,7 +29,7 @@ Mai'nin sınıfıyla kontrol edin: $\frac{1}{2} + \frac{1}{4} + \frac{1}{6} + \f
 :::
 
 ::: pitfall pit:wgr-two-wholes (Bütünleri farklı iki daire grafiğini karşılaştırmak)
-@fig:wgr-two-pies içindeki resimde Kim'in sınıfının futbol dilimi dairenin yarısı, bütün okulunki ise yalnızca dörtte biridir. Ben, “Kim'in sınıfında futbolu daha çok çocuk seviyor.” diyor. Ama 30'un yarısı 15, 400'ün dörtte biri ise 100'dür. Daire grafiği miktarları değil, parçaları gösterir. İki daire grafiğini karşılaştırmadan önce sayıları bulun.
+@fig:wgr-two-pies içindeki resimde Kim'in sınıfının futbol dilimi dairenin yarısı, bütün okulunki ise yalnızca dörtte biridir. Eren, “Kim'in sınıfında futbolu daha çok çocuk seviyor.” diyor. Ama 30'un yarısı 15, 400'ün dörtte biri ise 100'dür. Daire grafiği miktarları değil, parçaları gösterir. İki daire grafiğini karşılaştırmadan önce sayıları bulun.
 :::
 
 ::: figure fig:wgr-two-pies {fig=s8-wgr-two-pies width=0.72}

@@ -25,10 +25,10 @@ $n + n + n$, $n$'er pullu üç bardaktır, bu yüzden $n + n + n = 3n$. Aynı bi
 :::
 
 ::: pitfall pit:ltr-digits (3n iki basamaklı bir sayı değildir)
-$n = 5$ iken Ben $3n$'yi 35 diye okuyor. Ama $3n$, $3 \times n$ demektir, yani $3n$, $3 \times 5 = 15$'tir. 35'in iki rakamı 3 onluğu ve 5 birliği gösterir. $3n$'de ise 3 ile $n$ çarpılır.
+$n = 5$ iken Eren $3n$'yi 35 diye okuyor. Ama $3n$, $3 \times n$ demektir, yani $3n$, $3 \times 5 = 15$'tir. 35'in iki rakamı 3 onluğu ve 5 birliği gösterir. $3n$'de ise 3 ile $n$ çarpılır.
 :::
 
-Bir toplamın parçalarının sırası toplamı değiştirmez. Bu yüzden $3n + 1$ ile $1 + 3n$ aynı kuraldır. Ben'in çubukları görme biçimi, “bir çubuk ve her kare için 3 çubuk”, $1 + 3n$'dir ve ikisi de 100. adımda 301 verir.
+Bir toplamın parçalarının sırası toplamı değiştirmez. Bu yüzden $3n + 1$ ile $1 + 3n$ aynı kuraldır. Eren'in çubukları görme biçimi, “bir çubuk ve her kare için 3 çubuk”, $1 + 3n$'dir ve ikisi de 100. adımda 301 verir.
 
 ::: check chk:ltr-short
 1. Kısa yazımla yazın: $8 \times n + 1$, $n \times 4$, $n + n + n + n$.

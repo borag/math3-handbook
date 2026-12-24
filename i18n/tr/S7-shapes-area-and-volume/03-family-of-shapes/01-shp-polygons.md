@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir üçgenin, bir karenin ve Lan'ın uçurtmasının kenarlarının hepsi düzdür. Bu kısımda bu şekillerin ortak yanını bulacak ve her birine kenar sayısına göre bir ad vereceksiniz.
+Bir üçgenin, bir karenin ve Canan'ın uçurtmasının kenarlarının hepsi düzdür. Bu kısımda bu şekillerin ortak yanını bulacak ve her birine kenar sayısına göre bir ad vereceksiniz.
 
 ## Çokgen nedir?
 
@@ -58,7 +58,7 @@ Bazı çokgenler özeldir, çünkü bütün parçaları aynıdır. **Düzgün ç
 :::
 
 ::: pitfall pit:shp-two-things (Düzgün çokgen için iki şey gerekir)
-Ben, @fig:shp-regular içindeki (b) resminde yer alan altıgene bakıp şöyle diyor: “Bütün kenarları eşit, o hâlde düzgündür.” Ama iki açısı öbür dördünden küçüktür. Düzgün çokgenin kenarlarının eşit olması ve açılarının da eşit olması gerekir. (c) resmindeki dikdörtgende ise öbür kusur vardır: dört açısı eşittir ama kenarları eşit değildir. İki şekil de düzgün çokgen değildir.
+Eren, @fig:shp-regular içindeki (b) resminde yer alan altıgene bakıp şöyle diyor: “Bütün kenarları eşit, o hâlde düzgündür.” Ama iki açısı öbür dördünden küçüktür. Düzgün çokgenin kenarlarının eşit olması ve açılarının da eşit olması gerekir. (c) resmindeki dikdörtgende ise öbür kusur vardır: dört açısı eşittir ama kenarları eşit değildir. İki şekil de düzgün çokgen değildir.
 :::
 
 ## Düzgün bir çokgenin açıları

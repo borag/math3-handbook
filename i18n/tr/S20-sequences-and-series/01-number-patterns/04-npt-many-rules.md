@@ -65,7 +65,7 @@ $$ r_n = \frac{n^4 - 6n^3 + 23n^2 - 18n + 24}{24}. $$
 $n = 1, \dots, 6$ için değerleri $1, 2, 4, 8, 16, 31$ olur. Bu, $n$ cinsinden 4. dereceden bir polinomdur ve beş konumda $2^{n-1}$ ile aynı değerleri alır. @thm:rft-interpolation gereğince bu, @pit:rft-next-term içindeki polinomdur ve orada $x$ yerine $n - 1$ vardır. Bölüm 8 bu türden örüntülere geri döner.
 
 ::: pitfall pit:npt-few-terms (Bir tablo ispat değildir)
-Lan bir kuralı ilk beş terim için kontrol ediyor ve kural her seferinde uyuyor. “Demek ki kural her $n$ için geçerli” diye yazıyor. Bu bir ispat değildir. İlk terimler pek çok kurala uyar ve çember, bir kuralın beş terime uyup altıncıda bozulabileceğini gösterir. Bir ispat, her $n$ için geçerli bir gerekçe ister. @sec:npt-differences kısmındaki satranç tahtası renklerinin karolar için verdiği gerekçe böyledir.
+Canan bir kuralı ilk beş terim için kontrol ediyor ve kural her seferinde uyuyor. “Demek ki kural her $n$ için geçerli” diye yazıyor. Bu bir ispat değildir. İlk terimler pek çok kurala uyar ve çember, bir kuralın beş terime uyup altıncıda bozulabileceğini gösterir. Bir ispat, her $n$ için geçerli bir gerekçe ister. @sec:npt-differences kısmındaki satranç tahtası renklerinin karolar için verdiği gerekçe böyledir.
 :::
 
 ::: check chk:npt-many-rules

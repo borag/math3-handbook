@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Eşleştirme, nesneler önünüzdeki masadaysa iyi işe yarar. Ama gruplar büyükse yavaştır ve başka bir odadaki bir grubu eşleştiremezsiniz. Saymak yardımcı olur. Her grubu sayın, sonra iki sayıyı karşılaştırın.
 
-Ben, @fig:towers-compare içinde küplerden iki kule yapıyor. Bir kulede 6 küp var. Öbüründe 8 küp var. Kuleleri yan yana koyun. Her kulenin ilk 6 küpü eşleşir. 8 küplü kulenin 2 küpü daha fazladır. Yani 8, 6'dan fazladır.
+Eren, @fig:towers-compare içinde küplerden iki kule yapıyor. Bir kulede 6 küp var. Öbüründe 8 küp var. Kuleleri yan yana koyun. Her kulenin ilk 6 küpü eşleşir. 8 küplü kulenin 2 küpü daha fazladır. Yani 8, 6'dan fazladır.
 
 ::: figure fig:towers-compare {fig=s1-towers-compare width=0.23}
 6 küplü bir kule ve 8 küplü bir kule. Kesikli çizgi 6 küplü kulenin tepesindedir. Onun üstünde 8 küplü kulenin 2 küpü daha vardır.
@@ -43,7 +43,7 @@ Sayı doğrusunda 6 ve 8. 8, 6'nın 2 adım sağındadır. Ok, fazla olana giden
 5. Bir oyuncu bütün kartları alana kadar ya da süre bitene kadar oynayın. Daha çok kartı olan oyuncu kazanır.
 
 ::: figure fig:number-war {fig=s1-number-war width=0.66}
-Sayı savaşının bir turu. Lan'ın kartında 7, Ben'in kartında 5 var. Kartları kim alır?
+Sayı savaşının bir turu. Canan'ın kartında 7, Eren'in kartında 5 var. Kartları kim alır?
 :::
 
 ::: check chk:compare-numbers

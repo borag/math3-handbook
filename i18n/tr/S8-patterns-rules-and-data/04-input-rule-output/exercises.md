@@ -71,7 +71,7 @@ A makinesi “$\times 2$, sonra $+ 6$”. B makinesi “$+ 3$, sonra $\times 2$�
 :::
 
 ::: exercise exr:iro-squares {level=3}
-Lan'ın makinesi 1'i 1'e, 2'yi 4'e, 3'ü 9'a ve 4'ü 16'ya çeviriyor. Kuralı “$\times d$, sonra $+ c$” biçiminde mi? Kuralını ve 10 için çıktıyı bulun.
+Canan'ın makinesi 1'i 1'e, 2'yi 4'e, 3'ü 9'a ve 4'ü 16'ya çeviriyor. Kuralı “$\times d$, sonra $+ c$” biçiminde mi? Kuralını ve 10 için çıktıyı bulun.
 :::
 
 ## Konuşalım

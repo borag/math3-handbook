@@ -43,7 +43,7 @@ Her sayının on çiftini bulun. (a) 9 (b) 5 (c) 2 (d) 0
 :::
 
 ::: exercise exr:apples-bag {level=2}
-Ben'in 9 elması var. 4 elma masanın üstünde, diğerleri bir torbanın içinde. Torbada kaç elma var?
+Eren'in 9 elması var. 4 elma masanın üstünde, diğerleri bir torbanın içinde. Torbada kaç elma var?
 :::
 
 ::: exercise exr:pairs-check {level=2}

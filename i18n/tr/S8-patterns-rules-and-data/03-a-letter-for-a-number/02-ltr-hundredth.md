@@ -31,15 +31,15 @@ $3 \times n + 1$ kuralının sırası. Adım numarası girer, 3 ile çarpılır,
 :::
 
 ::: pitfall pit:ltr-order (Önce toplamak)
-Ben $n = 100$ için $3 \times n + 1$'i $3 \times 101 = 303$ diye hesaplıyor. Önce toplamış. Önce çarpın: $3 \times 100 = 300$, sonra $300 + 1 = 301$. Sayabileceğiniz küçük bir adımla kontrol edin: $n = 1$ için kural 6 değil, 4 çubuk vermelidir.
+Eren $n = 100$ için $3 \times n + 1$'i $3 \times 101 = 303$ diye hesaplıyor. Önce toplamış. Önce çarpın: $3 \times 100 = 300$, sonra $300 + 1 = 301$. Sayabileceğiniz küçük bir adımla kontrol edin: $n = 1$ için kural 6 değil, 4 çubuk vermelidir.
 :::
 
 ::: example ex:ltr-two-sizes (İki kural, bir adım)
-100\. adımda Kim'in köşelerinde $2 \times 100 + 1 = 201$ nokta, Lan'ın artılarında $4 \times 100 + 1 = 401$ karo var. Artılar daha hızlı büyür, çünkü artıların 4 kolu, köşelerin 2 kolu var.
+100\. adımda Kim'in köşelerinde $2 \times 100 + 1 = 201$ nokta, Canan'ın artılarında $4 \times 100 + 1 = 401$ karo var. Artılar daha hızlı büyür, çünkü artıların 4 kolu, köşelerin 2 kolu var.
 :::
 
 ::: check chk:ltr-hundredth
 1. $6 \times n + 3$ kuralını $n = 10$ ve $n = 100$ için hesaplayın.
 2. $2 \times n + 5$ kuralını $n = 1$, 2, 3 ve 4 için hesaplayın. Listenin sıçraması kaçtır?
-3. Lan $4 \times n + 1$ kuralını $n = 20$ için hesaplıyor ve 84 buluyor. Neyi yanlış yaptı? Doğru sonuç kaçtır?
+3. Canan $4 \times n + 1$ kuralını $n = 20$ için hesaplıyor ve 84 buluyor. Neyi yanlış yaptı? Doğru sonuç kaçtır?
 :::

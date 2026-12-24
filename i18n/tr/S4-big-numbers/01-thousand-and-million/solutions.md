@@ -113,5 +113,5 @@ Bir milyon saniye kaç gündür? “Bir milyona kadar saymak” kısmına bakın
 :::
 
 ::: solution exr:mil-seconds
-Bir milyon saniye 12 günden azdır. Ben yaklaşık 3000 günlük ve bu 12 günden çok daha fazladır. Yani Ben'in yaşı bir milyon saniyeden çok daha fazladır.
+Bir milyon saniye 12 günden azdır. Eren yaklaşık 3000 günlük ve bu 12 günden çok daha fazladır. Yani Eren'in yaşı bir milyon saniyeden çok daha fazladır.
 :::

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdi Lan ile Kim'in kurdelelerine dönelim: $\frac{1}{2} + \frac{1}{3}$. Burada 3, 2'nin katı değildir, bu yüzden yarımları üçte birlere bölemeyiz. Üçte birleri de yarımlara bölemeyiz. İkisine de sığan üçüncü bir parça büyüklüğüne ihtiyacımız var. Alan modeli bunu bizim için bulur.
+Şimdi Canan ile Kim'in kurdelelerine dönelim: $\frac{1}{2} + \frac{1}{3}$. Burada 3, 2'nin katı değildir, bu yüzden yarımları üçte birlere bölemeyiz. Üçte birleri de yarımlara bölemeyiz. İkisine de sığan üçüncü bir parça büyüklüğüne ihtiyacımız var. Alan modeli bunu bizim için bulur.
 
 ## Bir kareyi iki yolla kesin
 
@@ -20,7 +20,7 @@ Boyalı yarım 3 hücreyi kaplar, bu yüzden $\frac{1}{2} = \frac{3}{6}$. Üst s
 
 $$\frac{1}{2} + \frac{1}{3} = \frac{3}{6} + \frac{2}{6} = \frac{5}{6}$$
 
-Lan ile Kim'in kurdelesi $\frac{5}{6}$ m uzunluğundadır. Bu, olması gerektiği gibi $\frac{1}{2}$ m'den fazladır. Altıda birler, yarımların ve üçte birlerin bir [[common-denominator|ortak payda]]sıdır: hem yarımlar hem üçte birler altıda birlere bölünebilir.
+Canan ile Kim'in kurdelesi $\frac{5}{6}$ m uzunluğundadır. Bu, olması gerektiği gibi $\frac{1}{2}$ m'den fazladır. Altıda birler, yarımların ve üçte birlerin bir [[common-denominator|ortak payda]]sıdır: hem yarımlar hem üçte birler altıda birlere bölünebilir.
 
 ## Çarpım neden her zaman işe yarar
 

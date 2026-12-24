@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bazen bir parçayı biliriz ve bütünü bulmak isteriz. Ben şöyle diyor: “Madenî paralarımın $\frac{2}{3}$ kadarını harcadım. Bu 10 madenî para etti. Kaç madenî param vardı?”
+Bazen bir parçayı biliriz ve bütünü bulmak isteriz. Eren şöyle diyor: “Madenî paralarımın $\frac{2}{3}$ kadarını harcadım. Bu 10 madenî para etti. Kaç madenî param vardı?”
 
 ## Şeritten geriye doğru çalışın
 
@@ -21,7 +21,7 @@ Bütün için bir şerit çizin. Bütünü bilmiyoruz, bu yüzden şeridin üst�
 1. 2 birim 10 eder. O hâlde 1 birim $10 \div 2 = 5$ eder.
 2. Bütün 3 birimdir. O hâlde bütün $3 \times 5 = 15$ eder.
 
-Ben'in 15 madenî parası vardı. Kontrol edin: 15'in $\frac{2}{3}$ kadarı $(15 \div 3) \times 2 = 10$ eder. Bu doğrudur. @fig:of-find-whole (b) şeridi sayılarla gösteriyor.
+Eren'in 15 madenî parası vardı. Kontrol edin: 15'in $\frac{2}{3}$ kadarı $(15 \div 3) \times 2 = 10$ eder. Bu doğrudur. @fig:of-find-whole (b) şeridi sayılarla gösteriyor.
 
 Bu, birim yöntemidir. Önce bir birimin büyüklüğünü bulursunuz. Sonra istediğiniz sayıda birimin değerini bulursunuz.
 
@@ -34,7 +34,7 @@ Kim'in sınıfında çocukların $\frac{3}{4}$ kadarı okula yürüyerek gidiyor
 :::
 
 ::: example ex:of-ribbon-whole (Bir parça kurdele)
-Lan bir kurdelenin $\frac{1}{5}$ kadarını kesiyor. Parça 12 cm uzunluğunda. Kurdele ne kadar uzundu? Bir birim 12 cm'dir. Kurdele 5 birimdir, yani $5 \times 12 = 60$ cm'dir.
+Canan bir kurdelenin $\frac{1}{5}$ kadarını kesiyor. Parça 12 cm uzunluğunda. Kurdele ne kadar uzundu? Bir birim 12 cm'dir. Kurdele 5 birimdir, yani $5 \times 12 = 60$ cm'dir.
 :::
 
 ::: example ex:of-left-over (Geriye kalan)

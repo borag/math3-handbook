@@ -66,7 +66,7 @@ Lina $a$ yaşında, babası $4a - 2$ ve kardeşi $a - 3$ yaşındadır. Yaşlar�
 :::
 
 ::: solution exr:wri-bar-share
-Ana'nın şeridi bir parça, Ben'in şeridi ise aynı parçadan üç tanedir. Dört parça 40 eder, bu yüzden bir parça 10'dur. Ana'nın 10, Ben'in 30 bilyesi vardır. Kontrol: $10 + 30 = 40$ ve $30 = 3 \cdot 10$.
+Ana'nın şeridi bir parça, Eren'in şeridi ise aynı parçadan üç tanedir. Dört parça 40 eder, bu yüzden bir parça 10'dur. Ana'nın 10, Eren'in 30 bilyesi vardır. Kontrol: $10 + 30 = 40$ ve $30 = 3 \cdot 10$.
 :::
 
 ::: solution exr:wri-bar-fewer

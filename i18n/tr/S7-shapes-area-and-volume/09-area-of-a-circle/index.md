@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sınıf, okul bahçesine bir oyun dairesi çizmek istiyor. Kim daireyi bir ip ve bir parça tebeşirle çiziyor. İpin bir ucunu ortada tutuyor, Ben de ipin öbür ucundaki tebeşirle çevresinde yürüyor. İp 3 m uzunluğunda, bu yüzden dairenin kenarındaki her nokta ortaya 3 m uzaklıkta. Şimdi dairenin içini boyamaları gerekiyor. @fig:disc-opening içindeki resme bakın.
+Sınıf, okul bahçesine bir oyun dairesi çizmek istiyor. Kim daireyi bir ip ve bir parça tebeşirle çiziyor. İpin bir ucunu ortada tutuyor, Eren de ipin öbür ucundaki tebeşirle çevresinde yürüyor. İp 3 m uzunluğunda, bu yüzden dairenin kenarındaki her nokta ortaya 3 m uzaklıkta. Şimdi dairenin içini boyamaları gerekiyor. @fig:disc-opening içindeki resme bakın.
 
 ::: figure fig:disc-opening {fig=s7-disc-opening width=0.7}
 Bahçedeki oyun dairesi. Ortadan kenara uzaklık 3 m'dir. Bir kutu boya 5 metrekare yeri boyar.
 :::
 
-“Bir kutu $5\ \text{m}^2$ boyuyor” diyor Lan. “O hâlde dairenin alanını bulmamız gerekiyor.” Ben dikdörtgenin, paralelkenarın ve üçgenin alanını bulmayı biliyor. Ama dairenin düz kenarı, tabanı ve köşesi yok. “Uzunluk çarpı genişlik kuralını kullanamayız” diyor. “Ortada ne uzunluk var ne genişlik.”
+“Bir kutu $5\ \text{m}^2$ boyuyor” diyor Canan. “O hâlde dairenin alanını bulmamız gerekiyor.” Eren dikdörtgenin, paralelkenarın ve üçgenin alanını bulmayı biliyor. Ama dairenin düz kenarı, tabanı ve köşesi yok. “Uzunluk çarpı genişlik kuralını kullanamayız” diyor. “Ortada ne uzunluk var ne genişlik.”
 
 Bu bölümde önce kareleri sayacaksınız. Sonra daireyi bir kek gibi ince dilimlere kesip dilimleri yan yana dizeceksiniz. Dilimler neredeyse bir paralelkenar olan bir şekil oluşturur ve Bölüm 7'deki kural bu şeklin alanını verir.
 

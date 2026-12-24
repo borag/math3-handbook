@@ -25,7 +25,7 @@ Bir dikdörtgende 13 kareden oluşan 4 satır var. @sec:split-tens-and-ones kıs
 :::
 
 ::: pitfall pit:csq-overlap (Bir parçayı iki kez saymayın)
-Ben, @fig:csq-split içindeki L'yi 3 kareden oluşan 4 satırlı yüksek bir parçaya ve 6 kareden oluşan 2 satırlı geniş bir parçaya ayırıyor. $12 + 12 = 24$ buluyor. Ama iki parça üst üste biniyor: sol altta bulunan 3 karelik 2 satır ikisinin de içinde. Şekli, her kare yalnızca bir parçada olacak biçimde kesin.
+Eren, @fig:csq-split içindeki L'yi 3 kareden oluşan 4 satırlı yüksek bir parçaya ve 6 kareden oluşan 2 satırlı geniş bir parçaya ayırıyor. $12 + 12 = 24$ buluyor. Ama iki parça üst üste biniyor: sol altta bulunan 3 karelik 2 satır ikisinin de içinde. Şekli, her kare yalnızca bir parçada olacak biçimde kesin.
 :::
 
 ## Oyun: Izgarayı doldurun
@@ -33,11 +33,11 @@ Ben, @fig:csq-split içindeki L'yi 3 kareden oluşan 4 satırlı yüksek bir par
 İki oyunculu bir oyun. İki zar, 10 satırdan oluşan ve her satırda 10 kare bulunan bir ızgara ve her oyuncu için bir kurşun kalem gerekir. İki zarı atın. Bir zar satır sayısını, öbür zar her satırdaki kare sayısını verir. Bu dikdörtgeni ızgara üzerinde, kullanılmış kare olmayan bir yere çizin ve alanını içine yazın. Bu büyüklükte bir dikdörtgen sığmazsa sıranız boşa gider. Hiçbir oyuncu çizemeyince her oyuncu dikdörtgenlerinin alanlarını toplar. Toplamı büyük olan kazanır. @fig:csq-game dört turdan sonraki bir oyunu gösteriyor.
 
 ::: figure fig:csq-game {fig=s3-csq-game width=0.6}
-Izgarayı doldurun oyunu, dört turdan sonra: Lan 3'e 4 ve 2'ye 5 çizdi, Ben ise 6'ya 1 ve 4'e 4 çizdi.
+Izgarayı doldurun oyunu, dört turdan sonra: Canan 3'e 4 ve 2'ye 5 çizdi, Eren ise 6'ya 1 ve 4'e 4 çizdi.
 :::
 
 ::: check chk:csq-split
 1. Bir şekil, 4 kareden oluşan 3 satırlı bir dikdörtgenden ve 2 kareden oluşan 2 satırlı bir dikdörtgenden meydana geliyor. Alanını bulun.
 2. 12 kareden oluşan 3 satırlı bir dikdörtgenin alanını bulun. Onu onluklara ve birliklere ayırın.
-3. Oyunda Ben 5 ve 6 atıyor. Dikdörtgenin içine hangi alanı yazar?
+3. Oyunda Eren 5 ve 6 atıyor. Dikdörtgenin içine hangi alanı yazar?
 :::

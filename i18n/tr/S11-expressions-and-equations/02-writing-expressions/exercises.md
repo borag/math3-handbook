@@ -50,7 +50,7 @@ Lina $a$ yaşında. Babasının yaşı, onun yaşının 4 katından 2 eksiktir; 
 :::
 
 ::: exercise exr:wri-bar-share {level=2}
-Ana ve Ben'in toplam 40 bilyesi var. Ben'in bilye sayısı Ana'nınkinin üç katı. Bir şerit modeli çizin ve her birinin kaç bilyesi olduğunu bulun.
+Ana ve Eren'in toplam 40 bilyesi var. Eren'in bilye sayısı Ana'nınkinin üç katı. Bir şerit modeli çizin ve her birinin kaç bilyesi olduğunu bulun.
 :::
 
 ::: exercise exr:wri-bar-fewer {level=2}

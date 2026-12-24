@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başındaki Kim'in yolunda ev 0'da, okul 1'dedir. Lamba direkleri yolu 4 eşit adıma böler ve Ben $\frac{3}{4}$ noktasında bekler.
+- Bölümün başındaki Kim'in yolunda ev 0'da, okul 1'dedir. Lamba direkleri yolu 4 eşit adıma böler ve Eren $\frac{3}{4}$ noktasında bekler.
 - Birim aralık, sayı doğrusunun 0'dan 1'e kadar olan parçasıdır. Bütün odur.
 - Paydası $n$ olan kesirleri doğru üzerine yerleştirmek için her birimi $n$ eşit adıma bölün. Her adımın uzunluğu $\frac{1}{n}$'dir.
 - Bir kesir bir noktadır: $\frac{k}{n}$, 0'dan başlayarak $\frac{1}{n}$ uzunluğunda $k$ adım ilerideki noktadır (@prop:line-steps).

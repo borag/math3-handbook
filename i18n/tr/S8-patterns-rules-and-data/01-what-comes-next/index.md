@@ -12,7 +12,7 @@ Kim, kız kardeşi için bir kolye yapıyor. İpe önce iki mor boncuk, sonra bi
 Kim'in kolyesi: ipteki ilk 11 boncuk ve sıradaki boncuğun yeri.
 :::
 
-Lan, “40 boncuğun hepsini diz ve bak” diyor. Ben, “Daha hızlı bir yol var. Boncuklar bir kurala uyuyor” diyor. Bu bölümde bir örüntünün kuralını bulacak ve tek tek saymadan çok ilerisini görmek için bu kuralı kullanacaksınız.
+Canan, “40 boncuğun hepsini diz ve bak” diyor. Eren, “Daha hızlı bir yol var. Boncuklar bir kurala uyuyor” diyor. Bu bölümde bir örüntünün kuralını bulacak ve tek tek saymadan çok ilerisini görmek için bu kuralı kullanacaksınız.
 
 ## Hedefler
 

@@ -51,7 +51,7 @@ Sayıları en büyükten en küçüğe doğru sıralayın: 643, 436, 634, 364, 4
 :::
 
 ::: exercise exr:thou-find-mistake {level=2}
-Her hatayı bulun ve düzeltin. (a) Ben onar onar sayıyor: 470, 480, 490, 4100. (b) Lan bini 100 diye yazıyor. (c) Kim, 709'un 790'dan büyük olduğunu söylüyor, çünkü 9, 0'dan büyüktür.
+Her hatayı bulun ve düzeltin. (a) Eren onar onar sayıyor: 470, 480, 490, 4100. (b) Canan bini 100 diye yazıyor. (c) Kim, 709'un 790'dan büyük olduğunu söylüyor, çünkü 9, 0'dan büyüktür.
 :::
 
 ::: exercise exr:thou-three-cards {level=3}
@@ -63,7 +63,7 @@ Ben kimim? (a) 600 ile 700 arasındayım. Onlar basamağım 5. Birler basamağı
 :::
 
 ::: exercise exr:thou-guess-next {level=3}
-Kim ve Ben “Sayımı tahmin edin” oyununu oynuyor. Ben 500 tahmin ediyor ve Kim “çok” diyor. Ben 750 tahmin ediyor ve Kim “az” diyor. Ben 620 tahmin ediyor ve Kim “çok” diyor. Kim'in sayısı şimdi hangi iki sayının arasındadır? Bir sonraki tahmin için iyi bir sayı hangisidir?
+Kim ve Eren “Sayımı tahmin edin” oyununu oynuyor. Eren 500 tahmin ediyor ve Kim “çok” diyor. Eren 750 tahmin ediyor ve Kim “az” diyor. Eren 620 tahmin ediyor ve Kim “çok” diyor. Kim'in sayısı şimdi hangi iki sayının arasındadır? Bir sonraki tahmin için iyi bir sayı hangisidir?
 :::
 
 ::: exercise exr:thou-how-many {level=3}

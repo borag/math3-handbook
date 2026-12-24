@@ -27,7 +27,7 @@ $2 \times 9$ kaçtır? Dokuzar dokuzar 2 adım mı sayacaksınız? Bu zor. Yerle
 :::
 
 ::: pitfall pit:trn-not-for-minus (Yalnızca çarpma ve toplama için)
-Ben şöyle diyor: “Her işlemin sırasını değiştirebilirim.” $+$ ve $\times$ için sıra cevabı değiştirmez. Ama $7 - 3 = 4$, $3 - 7$ ise 4 değildir: 3 puldan 7 pul çıkaramazsınız. Yer değiştirme kuralı çarpma ve toplama içindir.
+Eren şöyle diyor: “Her işlemin sırasını değiştirebilirim.” $+$ ve $\times$ için sıra cevabı değiştirmez. Ama $7 - 3 = 4$, $3 - 7$ ise 4 değildir: 3 puldan 7 pul çıkaramazsınız. Yer değiştirme kuralı çarpma ve toplama içindir.
 :::
 
 ::: check chk:trn-turn

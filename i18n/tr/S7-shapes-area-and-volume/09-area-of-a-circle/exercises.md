@@ -21,7 +21,7 @@ Her dairenin alanını bulun. (a) Yarıçap 10 cm. (b) Yarıçap 0.5 m, metrekar
 :::
 
 ::: exercise exr:disc-wrong {level=1}
-Bir dairenin çapı 10 cm. Lan $3.14 \times 10 \times 10 = 314\ \text{cm}^2$ yazıyor. Burada ne yanlış? Doğru alan kaçtır?
+Bir dairenin çapı 10 cm. Canan $3.14 \times 10 \times 10 = 314\ \text{cm}^2$ yazıyor. Burada ne yanlış? Doğru alan kaçtır?
 :::
 
 ::: exercise exr:disc-between {level=1}
@@ -49,7 +49,7 @@ Bir bahçe, kenarları 12 m ve 8 m olan bir dikdörtgen. Bahçede yarıçapı 2 
 :::
 
 ::: exercise exr:disc-varnish {level=2}
-Yuvarlak bir masa tablasının çapı 1.2 m. Ben tablaya iki kat vernik sürüyor. Bir kutu vernik $2\ \text{m}^2$ alanı kaplıyor. Ben kaç kutu almalı?
+Yuvarlak bir masa tablasının çapı 1.2 m. Eren tablaya iki kat vernik sürüyor. Bir kutu vernik $2\ \text{m}^2$ alanı kaplıyor. Eren kaç kutu almalı?
 :::
 
 ::: exercise exr:disc-radius-back {level=2}
@@ -65,11 +65,11 @@ Yuvarlak bir kekin yarıçapı 15 cm. Kim keki birbirinin aynısı 6 dilime kesi
 :::
 
 ::: exercise exr:disc-triple {level=3}
-Bir dairenin yarıçapı 4 cm. (a) Yarıçapı bunun 3 katı olan dairenin alanını iki yolla bulun. (b) Ben, “Yarıçapı yarı kadar olan dairenin alanı da yarı kadardır” diyor. Haklı mı? (c) Alanı 100 katı olan bir daire için yarıçap kaç olmalıdır?
+Bir dairenin yarıçapı 4 cm. (a) Yarıçapı bunun 3 katı olan dairenin alanını iki yolla bulun. (b) Eren, “Yarıçapı yarı kadar olan dairenin alanı da yarı kadardır” diyor. Haklı mı? (c) Alanı 100 katı olan bir daire için yarıçap kaç olmalıdır?
 :::
 
 ::: exercise exr:disc-coasters {level=3}
-Lan'ın kenarları 20 cm olan kare biçiminde bir mantar levhası var. Bundan yarıçapı 10 cm olan bir yuvarlak bardak altlığı ya da yarıçapı 5 cm olan dört yuvarlak bardak altlığı kesebilir. Hangi durumda daha az mantar boşa gider? Yarıçapı 2.5 cm olan 16 bardak altlığı olursa ne olur?
+Canan'ın kenarları 20 cm olan kare biçiminde bir mantar levhası var. Bundan yarıçapı 10 cm olan bir yuvarlak bardak altlığı ya da yarıçapı 5 cm olan dört yuvarlak bardak altlığı kesebilir. Hangi durumda daha az mantar boşa gider? Yarıçapı 2.5 cm olan 16 bardak altlığı olursa ne olur?
 :::
 
 ::: exercise exr:disc-goat {level=3}

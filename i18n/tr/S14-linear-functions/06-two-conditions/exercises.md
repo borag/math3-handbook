@@ -76,7 +76,7 @@ $3x - y = 4$ denkleminin, $6x - 2y = 8$, $6x - 2y = 5$ ve $x + y = 4$ denklemler
 :::
 
 ::: exercise exr:tcs-saving {level=2}
-Tuan'ın 20'si var ve her hafta 5 biriktiriyor. Lan'ın 12'si var ve her hafta 7 biriktiriyor. Kaç hafta sonra ikisinin parası eşit olur ve o zaman her birinin ne kadar parası olur? Lan her hafta bunun yerine 5 biriktirirse ne olur?
+Tuan'ın 20'si var ve her hafta 5 biriktiriyor. Canan'ın 12'si var ve her hafta 7 biriktiriyor. Kaç hafta sonra ikisinin parası eşit olur ve o zaman her birinin ne kadar parası olur? Canan her hafta bunun yerine 5 biriktirirse ne olur?
 :::
 
 ::: exercise exr:tcs-nine {level=2}

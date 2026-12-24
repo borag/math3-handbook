@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim, Ben, Mai ve Sam bir bahçede elma topluyor. @fig:fsh-opening içindeki (a) resminde görüldüğü gibi Kim 7, Ben 3, Mai 6 ve Sam 4 elma topluyor. Mai “Elmaları adil paylaşalım” diyor. 20 elmayı bir araya koyuyorlar ve her çocuğa aynı sayıda elma veriyorlar. (b) resmindeki gibi her çocuk 5 elma alıyor.
+Kim, Eren, Mai ve Sam bir bahçede elma topluyor. @fig:fsh-opening içindeki (a) resminde görüldüğü gibi Kim 7, Eren 3, Mai 6 ve Sam 4 elma topluyor. Mai “Elmaları adil paylaşalım” diyor. 20 elmayı bir araya koyuyorlar ve her çocuğa aynı sayıda elma veriyorlar. (b) resmindeki gibi her çocuk 5 elma alıyor.
 
 ::: figure fig:fsh-opening {fig=s8-fsh-opening width=1}
 (a) Her çocuğun topladığı elmalar: 7, 3, 6 ve 4. (b) Aynı 20 elmanın adil paylaşılması: her çocuğa 5 elma.

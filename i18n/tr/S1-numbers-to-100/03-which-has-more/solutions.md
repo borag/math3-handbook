@@ -51,7 +51,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:place-in-line
-Kapıdan başlayarak sayın. Dördüncü çocuk, Ben'den sonraki çocuktur. Birinci çocuk, kapının yanındaki çocuktur.
+Kapıdan başlayarak sayın. Dördüncü çocuk, Eren'den sonraki çocuktur. Birinci çocuk, kapının yanındaki çocuktur.
 :::
 
 ::: solution exr:plates-forks
@@ -71,19 +71,19 @@ $3 < 8$.
 :::
 
 ::: solution exr:fifth-in-line
-Lan'ın önünde dört çocuk var. Lan beşinci, bu yüzden o ve önündeki 4 çocuk 5 eder. Diğer 5 çocuk onun arkasındadır.
+Canan'ın önünde dört çocuk var. Canan beşinci, bu yüzden o ve önündeki 4 çocuk 5 eder. Diğer 5 çocuk onun arkasındadır.
 :::
 
 ::: solution exr:same-or-not
-Saymadan: Ben'in her düğmesini Lan'ın bir düğmesinin yanına koyun. Artan kalmaz, bu yüzden sıralar eşittir. Sayarak: Lan'ın 6, Ben'in 6 düğmesi var, yani $6 = 6$. Ben'in sırası yalnızca düğmeleri birbirinden uzak olduğu için daha uzundur.
+Saymadan: Eren'in her düğmesini Canan'ın bir düğmesinin yanına koyun. Artan kalmaz, bu yüzden sıralar eşittir. Sayarak: Canan'ın 6, Eren'in 6 düğmesi var, yani $6 = 6$. Eren'in sırası yalnızca düğmeleri birbirinden uzak olduğu için daha uzundur.
 :::
 
 ::: hint exr:make-equal
-Ben'in 9 sayma pulunu bir sıraya, Lan'ın 5 sayma pulunu da altlarına koyun ve eşleştirin. Ben'in 4 pulu artar. Ben'den Lan'a her seferinde bir pul taşıyın ve her taşımadan sonra yeniden eşleştirin.
+Eren'in 9 sayma pulunu bir sıraya, Canan'ın 5 sayma pulunu da altlarına koyun ve eşleştirin. Eren'in 4 pulu artar. Eren'den Canan'a her seferinde bir pul taşıyın ve her taşımadan sonra yeniden eşleştirin.
 :::
 
 ::: solution exr:make-equal
-Ben 2 bilye verir. O zaman Ben'in 7, Lan'ın 7 bilyesi olur. Ben 4 bilye verirse Lan'ın 9, Ben'in 5 bilyesi olur, yani bu çok fazladır.
+Eren 2 bilye verir. O zaman Eren'in 7, Canan'ın 7 bilyesi olur. Eren 4 bilye verirse Canan'ın 9, Eren'in 5 bilyesi olur, yani bu çok fazladır.
 :::
 
 ::: solution exr:sign-hunt

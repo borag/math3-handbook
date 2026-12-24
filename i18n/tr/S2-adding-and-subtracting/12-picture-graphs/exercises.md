@@ -11,7 +11,7 @@ reviewed_by: ""
 :::
 
 ::: figure fig:pic-practice {fig=s2-graph-practice width=0.75}
-Lan, Ben, Kim ve Tom'un çıkartmaları. Bir yıldız 2 çıkartma, yarım yıldız 1 çıkartma demektir.
+Canan, Eren, Kim ve Tom'un çıkartmaları. Bir yıldız 2 çıkartma, yarım yıldız 1 çıkartma demektir.
 :::
 
 ::: exercise exr:pic-most-stickers {level=1}
@@ -39,7 +39,7 @@ Bir yıldız 2 çıkartma demektir. 3 yıldız kaç çıkartma gösterir? 5 yıl
 :::
 
 ::: exercise exr:pic-stickers-more {level=2}
-@fig:pic-practice içinde Ben'in Kim'den kaç çıkartma fazlası var? Tom'un Lan'dan kaç çıkartma fazlası var?
+@fig:pic-practice içinde Eren'in Kim'den kaç çıkartma fazlası var? Tom'un Canan'dan kaç çıkartma fazlası var?
 :::
 
 ::: exercise exr:pic-new-stars {level=2}

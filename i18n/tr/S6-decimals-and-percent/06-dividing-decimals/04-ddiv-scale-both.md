@@ -10,7 +10,7 @@ Sayı doğrusu üzerindeki sıçramalar kolay sayılarda iyi işler. Peki $4.2 \
 
 ## Birimi değiştirin
 
-Lan'ın 1.2 m uzunluğunda bir kurdelesi var. Kurdeleyi 0.3 m'lik parçalara kesiyor. Kaç parça elde eder? @fig:ddiv-units içindeki resme bakın. Kurdelenin üstündeki ölçek metre cinsindendir. Kurdelenin altındaki ölçek santimetre cinsindendir.
+Canan'ın 1.2 m uzunluğunda bir kurdelesi var. Kurdeleyi 0.3 m'lik parçalara kesiyor. Kaç parça elde eder? @fig:ddiv-units içindeki resme bakın. Kurdelenin üstündeki ölçek metre cinsindendir. Kurdelenin altındaki ölçek santimetre cinsindendir.
 
 ::: figure fig:ddiv-units {fig=s6-ddiv-units width=1}
 1.2 m'lik bir kurdele, 0.3 m'lik parçalara kesiliyor. Üstündeki ölçek metre, altındaki ölçek santimetre cinsindendir.
@@ -59,7 +59,7 @@ $3 \div 0.25$ işlemini bulun. İki sayıyı da 100 ile çarpın: $300 \div 25 =
 :::
 
 ::: pitfall pit:ddiv-scale-one (İki sayıyı da çarpın)
-Ben $4.2 \div 0.06$ işlemini şöyle buluyor: “0.06 çarpı 100 eşittir 6 ve $4.2 \div 6 = 0.7$.” Yalnızca bir sayıyı çarptı. O zaman soru değişir: 0.06'dan 100 kat büyük olan 6'ya böldü, bu yüzden cevabı olması gerekenden 100 kat küçük çıktı. Kontrol edin: $0.7 \times 0.06 = 0.042$, 4.2 değil. İki sayıyı da her zaman aynı sayıyla çarpın.
+Eren $4.2 \div 0.06$ işlemini şöyle buluyor: “0.06 çarpı 100 eşittir 6 ve $4.2 \div 6 = 0.7$.” Yalnızca bir sayıyı çarptı. O zaman soru değişir: 0.06'dan 100 kat büyük olan 6'ya böldü, bu yüzden cevabı olması gerekenden 100 kat küçük çıktı. Kontrol edin: $0.7 \times 0.06 = 0.042$, 4.2 değil. İki sayıyı da her zaman aynı sayıyla çarpın.
 :::
 
 ::: check chk:ddiv-scale-both

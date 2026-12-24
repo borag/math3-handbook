@@ -36,7 +36,7 @@ Son örnek genel bir kuralı gösterir. $\theta$'ya bağlı olmayan bir çarpan,
 Bir yoğunluk için $f(x; \theta)$ bir olasılık değildir. Bir ölçüm aygıtı bir değeri ancak belli bir $\delta$ duyarlığıyla kaydeder. Bu yüzden gözlenen olay, $X$'in $x$ çevresindeki küçük bir aralıkta olmasıdır. $f$, $x$'te sürekliyse bu olayın olasılığı yaklaşık $f(x; \theta) \, \delta$'dır. $\delta$ çarpanı $\theta$'ya bağlı değildir, bu yüzden bu olasılıkların oranları yoğunlukların oranlarıdır. Tanımda yoğunluğun kütle fonksiyonunun yerini almasının nedeni budur.
 
 ::: example ex:mle-exponential-likelihood
-Lan, bir yardım masasına gelen beş çağrı arasındaki süreleri dakika olarak ölçer: 1.2, 0.4, 2.3, 0.9 ve 1.7. $\lambda > 0$ hızlı üstel modelde (@def:exponential-law) yoğunluk, $t \ge 0$ için $\lambda e^{-\lambda t}$'dir. Sürelerin toplamı $6.5$'tir, bu yüzden
+Canan, bir yardım masasına gelen beş çağrı arasındaki süreleri dakika olarak ölçer: 1.2, 0.4, 2.3, 0.9 ve 1.7. $\lambda > 0$ hızlı üstel modelde (@def:exponential-law) yoğunluk, $t \ge 0$ için $\lambda e^{-\lambda t}$'dir. Sürelerin toplamı $6.5$'tir, bu yüzden
 $$ L_5(\lambda) = \prod_{i=1}^5 \lambda e^{-\lambda t_i} = \lambda^5 e^{-6.5 \lambda} , \qquad \ell_5(\lambda) = 5 \ln \lambda - 6.5 \lambda . $$
 Olabilirlik veriye yalnızca 5 sayısı ve 6.5 toplamı üzerinden bağlıdır.
 :::

@@ -74,5 +74,5 @@ Uygulamada kimse bir kâğıdı yaklaşık on iki kezden fazla katlamaz, çünk�
 1. Tahtanın 10. karesinde kaç tane var? 1. kareden 10. kareye kadar hepsinde birlikte kaç tane var?
 2. İki katına çıkan toplamı kullanarak $1 + 2 + 4 + \dots + 1024$ toplamını hesaplayın.
 3. $2^{10} \approx 10^3$ ile $2^{30}$ sayısını tahmin edin. Gerçek değer tahminden büyük mü, küçük mü?
-4. Lan, 1. gün 1 madenî para, 2. gün 2 madenî para, 3. gün 4 madenî para biriktiriyor ve böyle sürüyor. Toplamı ilk kez hangi gün 1000 madenî parayı geçer?
+4. Canan, 1. gün 1 madenî para, 2. gün 2 madenî para, 3. gün 4 madenî para biriktiriyor ve böyle sürüyor. Toplamı ilk kez hangi gün 1000 madenî parayı geçer?
 :::

@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim ve Ben yeni bir oyun oynuyor. Bir torbadan bakmadan bir pul çekiyorsunuz ve pul kırmızıysa kazanıyorsunuz. @fig:chc-bags iki torbayı gösteriyor. Hangi torba size daha iyi bir olabilirlik verir?
+Kim ve Eren yeni bir oyun oynuyor. Bir torbadan bakmadan bir pul çekiyorsunuz ve pul kırmızıysa kazanıyorsunuz. @fig:chc-bags iki torbayı gösteriyor. Hangi torba size daha iyi bir olabilirlik verir?
 
 ::: figure fig:chc-bags {fig=s8-chc-bags width=0.8}
 İki pul torbası. (a) A torbasında 2 kırmızı ve 3 mavi pul var. (b) B torbasında 3 kırmızı ve 7 mavi pul var.
 :::
 
-Ben, daha çok kırmızı pul olduğu için B torbasını seçiyor. Ama B torbasında mavi pul de çok daha fazla. Her pul bir yoldur ve bütün yollar eş olasılıklıdır. A torbasında kırmızı çekme olabilirliği 5'te 2, B torbasında 10'da 3'tür.
+Eren, daha çok kırmızı pul olduğu için B torbasını seçiyor. Ama B torbasında mavi pul de çok daha fazla. Her pul bir yoldur ve bütün yollar eş olasılıklıdır. A torbasında kırmızı çekme olabilirliği 5'te 2, B torbasında 10'da 3'tür.
 
 $\frac{2}{5}$ ile $\frac{3}{10}$ kesirlerini karşılaştırmak için onları @sec:common-denominator kısmında yaptığımız gibi aynı paydayla yazın: $\frac{2}{5} = \frac{4}{10}$. Şimdi $\frac{4}{10}$, $\frac{3}{10}$'ten büyüktür, bu yüzden A torbası daha iyi bir olabilirlik verir.
 

@@ -14,7 +14,7 @@ $N$ yanıtı $\mathbf{Y}$ içinde alt alta dizin. Her $i$ grubu için $\mathbf{x
 
 Yazılımlar çoğu zaman sabit terimi ve $k - 1$ göstergeyi kullanır; bir grup taban grup olur. Sütun uzayı aynıdır, bu yüzden uyum da aynıdır. Ancak her katsayı artık taban grupla arasındaki farktır.
 
-::: example ex:anova-lan-coding (Lan'ın verisi, taban grupla)
+::: example ex:anova-lan-coding (Canan'ın verisi, taban grupla)
 A'yı taban grup alın: sütunlar $\mathbf{1}$ ile B, C ve D'nin göstergeleridir. En küçük kareler katsayıları $21$, $4$, $1$ ve $5$'tir: A'nın ortalaması ile B, C ve D'nin ondan farkları. Her birinin standart hatası $\sqrt{3 \cdot \frac25} = 1.10$'dur ve $t$ istatistikleri 16 serbestlik derecesinde 3.65, 0.91 ve 4.56'dır. Bunlar, @ex:anova-lan-pairs içindeki altı çiftin üçüdür ve düzeltme yapılmamıştır.
 :::
 
@@ -34,7 +34,7 @@ $\mathbf{Z} = \frac{\mathbf{Y} - \boldsymbol\mu}{\sigma}$ olsun. $\boldsymbol\mu
 ::: lean prop:anova-nested-models
 :::
 
-Tek yönlü model için $V_1$, göstergelerin gerdiği uzaydır ve $V_0$, $\mathbf{1}$ doğrusudur; bu, $H_0$'ın modelidir. O zaman $\operatorname{RSS}_1 = \operatorname{SSW}$, $\operatorname{RSS}_0 = \operatorname{SST}$ olur ve istatistik, @thm:anova-f-null içindeki $F$'dir. $\frac{\operatorname{SSB}}{\operatorname{SST}}$ payı, @prop:ols-r2-decomposition içindeki $R^2$'dir: Lan'ın verisi için $\frac{85}{133} = 0.64$.
+Tek yönlü model için $V_1$, göstergelerin gerdiği uzaydır ve $V_0$, $\mathbf{1}$ doğrusudur; bu, $H_0$'ın modelidir. O zaman $\operatorname{RSS}_1 = \operatorname{SSW}$, $\operatorname{RSS}_0 = \operatorname{SST}$ olur ve istatistik, @thm:anova-f-null içindeki $F$'dir. $\frac{\operatorname{SSB}}{\operatorname{SST}}$ payı, @prop:ols-r2-decomposition içindeki $R^2$'dir: Canan'ın verisi için $\frac{85}{133} = 0.64$.
 
 ::: example ex:anova-minh-nested (Etkileşim bir model karşılaştırması olarak)
 Minh'in $2 \times 3$ tasarımı için hücre ortalamaları modelinin altı gösterge sütunu vardır ve $\operatorname{RSS}_1 = 12$, serbestlik derecesi $12 - 6 = 6$'dır. $\mu + \alpha_i + \beta_j$ toplamsal modelinin tasarım matrisinin rankı $1 + 1 + 2 = 4$ ve $\operatorname{RSS}_0 = 26$'dır. O zaman şu bulunur:

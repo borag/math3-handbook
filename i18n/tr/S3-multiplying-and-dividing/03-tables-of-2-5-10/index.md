@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Çocuklar ayakkabılarını sınıfın kapısının yanına bırakıyor. Ben, @fig:tab-opening içindeki gibi 6 çift ayakkabı görüyor. Lan soruyor: “Bu kaç ayakkabı eder?” Ben ikişer sayıyor: 2, 4, 6, 8, 10, 12. Kim şöyle diyor: “6 tane ikinin 12 olduğunu biliyorum. Saymam gerekmiyor.”
+Çocuklar ayakkabılarını sınıfın kapısının yanına bırakıyor. Eren, @fig:tab-opening içindeki gibi 6 çift ayakkabı görüyor. Canan soruyor: “Bu kaç ayakkabı eder?” Eren ikişer sayıyor: 2, 4, 6, 8, 10, 12. Kim şöyle diyor: “6 tane ikinin 12 olduğunu biliyorum. Saymam gerekmiyor.”
 
 ::: figure fig:tab-opening {fig=s3-tab-opening width=0.8}
 Kapının yanında altı çift ayakkabı.

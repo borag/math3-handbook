@@ -12,7 +12,7 @@ Biliyor musunuz? Yaklaşık 2500 yıl önce Yunan matematikçiler sayıları şe
 
 ## Buradan nereye
 
-Bölüm 3'te bir örüntüyü gördüğünüz biçimi bir harfle yazarsınız: Ben'in kibrit çöpleri $1 + 3 \times n$ olur. Bölüm 6'da bir örüntünün tablosunu bir ızgara üzerinde noktalar olarak çizersiniz. Sonraki kitaplar kare sayılara geri döner: karelerin alanları olarak ve karekökü olan sayılar olarak.
+Bölüm 3'te bir örüntüyü gördüğünüz biçimi bir harfle yazarsınız: Eren'in kibrit çöpleri $1 + 3 \times n$ olur. Bölüm 6'da bir örüntünün tablosunu bir ızgara üzerinde noktalar olarak çizersiniz. Sonraki kitaplar kare sayılara geri döner: karelerin alanları olarak ve karekökü olan sayılar olarak.
 
 ## Çocukla birlikte okuyan yetişkin için
 

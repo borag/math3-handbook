@@ -19,7 +19,7 @@ S5'te 20'nin $\frac{3}{4}$'ü, 20'nin dörtte üçü demekti. Aynı şekilde $0.
 @prop:dmul-by-whole kuralını da kullanabilirsiniz. $3 \times 20 = 60$ ve 0.3'ün noktadan sonra bir rakamı var, bu yüzden $0.3 \times 20 = 6.0$ olur, yani 6. İki yol da aynı cevabı verir.
 
 ::: example ex:dmul-quarter (Bir ipin dörtte biri)
-Bir ip 12 m uzunluğunda. Lan ipin 0.25'ini kesiyor. Kesilen parça kaç metredir? 0.25 dörtte birdir ve 12'nin dörtte biri 3'tür. Kuralla kontrol edin: $25 \times 12 = 300$ ve 0.25'in noktadan sonra iki rakamı var, bu yüzden $0.25 \times 12 = 3.00$ olur. Parça 3 m uzunluğundadır.
+Bir ip 12 m uzunluğunda. Canan ipin 0.25'ini kesiyor. Kesilen parça kaç metredir? 0.25 dörtte birdir ve 12'nin dörtte biri 3'tür. Kuralla kontrol edin: $25 \times 12 = 300$ ve 0.25'in noktadan sonra iki rakamı var, bu yüzden $0.25 \times 12 = 3.00$ olur. Parça 3 m uzunluğundadır.
 :::
 
 ## Daha fazla mı, daha az mı?

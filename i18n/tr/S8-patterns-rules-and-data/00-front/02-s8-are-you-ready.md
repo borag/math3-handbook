@@ -30,7 +30,7 @@ Test için resimler. (a) Bir sınıfın evcil hayvanlarını gösteren sütun gr
 12. 80'in $\%25$'ini ve 350'nin $\%10$'unu bulun.
 13. @fig:s8-ready (c) içindeki dikdörtgene bakın. Her karenin kenarı 1 cm. Dikdörtgenin çevre uzunluğunu ve alanını bulun.
 14. $3.6 + 2.75$ ve $5 - 1.4$ işlemlerini yapın.
-15. Lan 12'lik 4 kutu yumurta alıyor. 5 yumurtayı düşürüyor. Şimdi kaç yumurtası var? Önce bir şerit çizin.
+15. Canan 12'lik 4 kutu yumurta alıyor. 5 yumurtayı düşürüyor. Şimdi kaç yumurtası var? Önce bir şerit çizin.
 
 ## Cevaplar
 

@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim ve Ben uzun atlama yapıyor. Kim 3 kez atlıyor: 105, 115 ve 110 cm. Ben 4 kez atlıyor: 100, 110, 95 ve 115 cm. Hangi çocuk daha iyi atlıyor? Ben'in toplamı olan 420 cm, Kim'in toplamı olan 330 cm'den fazla ama Ben daha çok atlayış yaptı. Adil olmak için @fig:fsh-jumps içindeki gibi aritmetik ortalamaları karşılaştırın.
+Kim ve Eren uzun atlama yapıyor. Kim 3 kez atlıyor: 105, 115 ve 110 cm. Eren 4 kez atlıyor: 100, 110, 95 ve 115 cm. Hangi çocuk daha iyi atlıyor? Eren'in toplamı olan 420 cm, Kim'in toplamı olan 330 cm'den fazla ama Eren daha çok atlayış yaptı. Adil olmak için @fig:fsh-jumps içindeki gibi aritmetik ortalamaları karşılaştırın.
 
 ::: figure fig:fsh-jumps {fig=s8-fsh-jumps width=1}
-Kim'in 3 atlayışı ve Ben'in 4 atlayışı, cm cinsinden. Her nokta bir atlayıştır ve üçgen işaret aritmetik ortalamayı gösterir. Kim'in aritmetik ortalaması 110 cm, Ben'in aritmetik ortalaması 105 cm'dir.
+Kim'in 3 atlayışı ve Eren'in 4 atlayışı, cm cinsinden. Her nokta bir atlayıştır ve üçgen işaret aritmetik ortalamayı gösterir. Kim'in aritmetik ortalaması 110 cm, Eren'in aritmetik ortalaması 105 cm'dir.
 :::
 
-Kim'in aritmetik ortalaması $330 \div 3 = 110$ cm'dir. Ben'in aritmetik ortalaması $420 \div 4 = 105$ cm'dir. Ortalama atlayışta Kim 5 cm daha uzağa atlıyor. Aritmetik ortalama, her bir kişiye ne kadar düştüğünü söylediği için farklı büyüklükteki grupları karşılaştırmanızı sağlar.
+Kim'in aritmetik ortalaması $330 \div 3 = 110$ cm'dir. Eren'in aritmetik ortalaması $420 \div 4 = 105$ cm'dir. Ortalama atlayışta Kim 5 cm daha uzağa atlıyor. Aritmetik ortalama, her bir kişiye ne kadar düştüğünü söylediği için farklı büyüklükteki grupları karşılaştırmanızı sağlar.
 
 ::: example ex:fsh-classes (İki sınıf)
 A sınıfında 25 çocuk var ve bu dönem 150 kitap okudular. B sınıfında 30 çocuk var ve 165 kitap okudular. B sınıfı daha çok kitap okudu ama çocuk başına A sınıfı $150 \div 25 = 6$ kitap, B sınıfı $165 \div 30 = 5.5$ kitap okudu.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-İki zar atın ve gelen sayıları toplayın. Toplam 2'den 12'ye kadar herhangi bir sayı olabilir. Bütün toplamlar eş olasılıklı mı? Ben öyle düşünüyor: “11 toplam var, bu yüzden her birinin olabilirliği 11'de 1.”
+İki zar atın ve gelen sayıları toplayın. Toplam 2'den 12'ye kadar herhangi bir sayı olabilir. Bütün toplamlar eş olasılıklı mı? Eren öyle düşünüyor: “11 toplam var, bu yüzden her birinin olabilirliği 11'de 1.”
 
 Bunu öğrenmek için iki zarın düşebileceği yolları sayın. İlk zarın 6 yolu var ve bunların her biri için ikinci zarın da 6 yolu var. Böylece $6 \times 6 = 36$ yol vardır ve bunların hepsi eş olasılıklıdır. @fig:chc-table bu 36 yolun hepsini toplamlarıyla gösteriyor.
 
@@ -21,7 +21,7 @@ Bunu öğrenmek için iki zarın düşebileceği yolları sayın. İlk zarın 6 
 | Yol sayısı | 1 | 2 | 3 | 4 | 5 | 6 | 5 | 4 | 3 | 2 | 1 |
 
 ::: pitfall pit:chc-eleven (On bir toplam eş olasılıklı değildir)
-Ben, zarların düşme yollarını değil, toplamları saydı. 11 toplam eş olasılıklı değildir, bu yüzden olabilirliği bulmak için onları sayamazsınız. İki zarın 36 yolunu sayın. $3 + 4$ ile $4 + 3$ iki farklı yoldur: ilk zar 3 gösterebilir ya da 4 gösterebilir.
+Eren, zarların düşme yollarını değil, toplamları saydı. 11 toplam eş olasılıklı değildir, bu yüzden olabilirliği bulmak için onları sayamazsınız. İki zarın 36 yolunu sayın. $3 + 4$ ile $4 + 3$ iki farklı yoldur: ilk zar 3 gösterebilir ya da 4 gösterebilir.
 :::
 
 ::: check chk:chc-two-dice

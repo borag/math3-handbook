@@ -26,7 +26,7 @@ Bir çarpımdaki iki sayıyı da küçültürseniz çarpım küçülür. İki sa
 Bir çarpım, S3, Bölüm 9'daki gibi, bir dikdörtgendeki karelerin sayısıdır. @fig:est4-between içinde 30'a 20'lik dikdörtgen, 38'e 24'lük dikdörtgenin içine sığar, bu yüzden daha az karesi vardır. 38'e 24'lük dikdörtgen de 40'a 30'luk dikdörtgenin içine sığar, bu yüzden ondan daha az karesi vardır. Biri ötekinden hem daha dar hem daha alçak olan her iki dikdörtgen için aynısı geçerlidir.
 :::
 
-600 ve 1200 çarpımları kesindir ama birbirinden uzaktır. Ben'in cevabı olan 912 bu ikisinin arasındadır. Lan'ın cevabı olan 9120 arasında değildir, bu yüzden yanlıştır.
+600 ve 1200 çarpımları kesindir ama birbirinden uzaktır. Eren'in cevabı olan 912 bu ikisinin arasındadır. Canan'ın cevabı olan 9120 arasında değildir, bu yüzden yanlıştır.
 
 ## Her sayıyı yuvarlayın
 
@@ -43,7 +43,7 @@ Bir kamyon 27 kutu taşıyor. Her kutuda 4836 çivi var. Kamyon yaklaşık kaç 
 Tahmin, son rakamlarında kesin çarpıma yakın değildir. Ama cevabın 6 basamaklı olduğunu ve $100\,000$ civarında olduğunu gösterir. Cevap $13\,000$ değildir ve bir milyon da değildir.
 
 ::: pitfall pit:est4-count-zeros (Bütün sıfırları sayın)
-Ben $5000 \times 30$ çarpımını tahmin ediyor. $5 \times 3 = 15$ buluyor ve $15\,000$ yazıyor. Ama 5000'in üç sıfırı, 30'un bir sıfırı var. Bu yüzden 15'in dört sıfırı olmalı: $5000 \times 30 = 150\,000$. Sıfırların sayısı yanlış olursa tahmin on kat fazla ya da on kat az çıkar.
+Eren $5000 \times 30$ çarpımını tahmin ediyor. $5 \times 3 = 15$ buluyor ve $15\,000$ yazıyor. Ama 5000'in üç sıfırı, 30'un bir sıfırı var. Bu yüzden 15'in dört sıfırı olmalı: $5000 \times 30 = 150\,000$. Sıfırların sayısı yanlış olursa tahmin on kat fazla ya da on kat az çıkar.
 :::
 
 ::: check chk:est4-products

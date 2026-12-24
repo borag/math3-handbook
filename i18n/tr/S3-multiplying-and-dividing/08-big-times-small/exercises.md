@@ -39,7 +39,7 @@ Alt alta çarparak bulun: $3 \times 25$, $4 \times 18$, $5 \times 17$, $6 \times
 :::
 
 ::: exercise exr:bts-find-the-error {level=2}
-Ben $5 \times 23 = 103$ yazıyor. Bir tahmin yapın, sonra doğru çarpımı bulun.
+Eren $5 \times 23 = 103$ yazıyor. Bir tahmin yapın, sonra doğru çarpımı bulun.
 :::
 
 ::: exercise exr:bts-between {level=2}

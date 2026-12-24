@@ -52,9 +52,9 @@ Kural şunu söyler: $s$'yi $a + b$ eşit parçaya bölün, $x$'e $a$ parça, $y
 :::
 
 ::: example ex:sub-ratio (Bilyeler)
-Lan ile Bao 40 bilyeyi $3 : 5$ oranında paylaşıyor. Her biri kaç bilye alır?
+Canan ile Bao 40 bilyeyi $3 : 5$ oranında paylaşıyor. Her biri kaç bilye alır?
 
-Adım 1. Lan'ın aldığına $x$, Bao'nun aldığına $y$ deyin. O zaman $x + y = 40$ ve $5x = 3y$ olur, yani $y = \frac{5x}{3}$.
+Adım 1. Canan'ın aldığına $x$, Bao'nun aldığına $y$ deyin. O zaman $x + y = 40$ ve $5x = 3y$ olur, yani $y = \frac{5x}{3}$.
 
 Adım 2. Yerine koyun: $x + \frac{5x}{3} = 40$.
 

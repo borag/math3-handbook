@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 4'teki Lan'ın taksisinde açılış 3, her kilometre 2 tutar. Kuralı $2k + 3$'tür. Lan, 0 ile 8 km arası için ücretleri işaretler ve noktalardan geçen doğruyu çizer. @fig:drw-read onun grafiğini gösteriyor. Bir kuralın bunun gibi bir resmi, kuralın grafiğidir.
+Bölüm 4'teki Canan'ın taksisinde açılış 3, her kilometre 2 tutar. Kuralı $2k + 3$'tür. Canan, 0 ile 8 km arası için ücretleri işaretler ve noktalardan geçen doğruyu çizer. @fig:drw-read onun grafiğini gösteriyor. Bir kuralın bunun gibi bir resmi, kuralın grafiğidir.
 
 ::: figure fig:drw-read {fig=s8-drw-read width=0.9}
 Taksi ücretlerinin grafiği, $2k + 3$. İleri doğru (düz kılavuz): 6 km 15 tutar. Geriye doğru (kesikli kılavuz): 11'lik ücret 4 km'lik bir yolculuktur.
@@ -21,11 +21,11 @@ Taksiler uzaklığı kilometrenin onda birleriyle ölçer. 2.5 km'lik bir yolcul
 :::
 
 ::: example ex:drw-read-far (Tablodan daha uzağa)
-Grafiğin doğrusu son noktanın ötesine de devam edebilir. Lan cetvelini noktaların üzerine koyar ve doğruyu uzatır. 10 km'de 23'ü okur. Kural da bununla uyuşur: $2 \times 10 + 3 = 23$.
+Grafiğin doğrusu son noktanın ötesine de devam edebilir. Canan cetvelini noktaların üzerine koyar ve doğruyu uzatır. 10 km'de 23'ü okur. Kural da bununla uyuşur: $2 \times 10 + 3 = 23$.
 :::
 
 ::: pitfall pit:drw-read-scale (Ölçeği okuyun)
-Düşey çizginin adımı 2'dir. Ben kareleri sayar ve nokta 7.5 kare yukarıda olduğu için 6 km'nin 7.5 tuttuğunu söyler. Karelerin sayısını değil, ölçekteki sayıyı okuyun.
+Düşey çizginin adımı 2'dir. Eren kareleri sayar ve nokta 7.5 kare yukarıda olduğu için 6 km'nin 7.5 tuttuğunu söyler. Karelerin sayısını değil, ölçekteki sayıyı okuyun.
 :::
 
 ::: check chk:drw-read

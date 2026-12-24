@@ -25,7 +25,7 @@ Bir kutuda 10 kalem var. Sınıfın 8 kutusu var. $8 \times 10 = 80$, yani 80 ka
 :::
 
 ::: pitfall pit:tab-ten-plus (10 ile çarpmak, 10 eklemek değildir)
-Lan $6 \times 10 = 16$ yazıyor. Ama 16, $6 + 10$'dur: bir onluk ve 6 birlik. $6 \times 10$ çarpımı 6 onluktur: 60.
+Canan $6 \times 10 = 16$ yazıyor. Ama 16, $6 + 10$'dur: bir onluk ve 6 birlik. $6 \times 10$ çarpımı 6 onluktur: 60.
 :::
 
 ::: check chk:tab-tens

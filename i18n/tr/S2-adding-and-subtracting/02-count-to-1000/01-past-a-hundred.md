@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben bazı kapakları tek tek sayıyor. 194'ten başlıyor: “yüz doksan dört, doksan beş, doksan altı”. Çok geçmeden 199'a geliyor. Sırada ne var? @fig:count-track-200 içindeki sayı yoluna bakın.
+Eren bazı kapakları tek tek sayıyor. 194'ten başlıyor: “yüz doksan dört, doksan beş, doksan altı”. Çok geçmeden 199'a geliyor. Sırada ne var? @fig:count-track-200 içindeki sayı yoluna bakın.
 
 ::: figure fig:count-track-200 {fig=s2-count-track-200 width=1}
 194'ten 206'ya bir sayı yolu. 199'dan sonra 200 gelir.
@@ -16,13 +16,13 @@ Ben bazı kapakları tek tek sayıyor. 194'ten başlıyor: “yüz doksan dört,
 
 ## 199'dan sonra neden 200 gelir
 
-Lan, 199'u onluk taban bloklarıyla gösteriyor: 1 plaka, 9 çubuk ve 9 küçük küp. Bir fazlası, bir küçük küp daha demektir. @fig:count-199-to-200 içindeki resme bakın.
+Canan, 199'u onluk taban bloklarıyla gösteriyor: 1 plaka, 9 çubuk ve 9 küçük küp. Bir fazlası, bir küçük küp daha demektir. @fig:count-199-to-200 içindeki resme bakın.
 
 ::: figure fig:count-199-to-200 {fig=s2-count-199-to-200 width=1}
 (a) 199 ve bir küp daha. (b) On küp yeni bir çubuk yapar. (c) On çubuk yeni bir plaka yapar. Yeni bloklar beyazdır.
 :::
 
-Şimdi 10 küçük küp var. On birlik bir onluk yapar, bu yüzden Lan onları bir çubukla değiştiriyor. Şimdi 10 çubuk var. On onluk bir yüzlük yapar, bu yüzden onları bir plakala değiştiriyor. Elinde 2 plaka var, başka bir şey yok. Bu, 2 yüzlük, 0 onluk ve 0 birlik demektir: 200.
+Şimdi 10 küçük küp var. On birlik bir onluk yapar, bu yüzden Canan onları bir çubukla değiştiriyor. Şimdi 10 çubuk var. On onluk bir yüzlük yapar, bu yüzden onları bir plakala değiştiriyor. Elinde 2 plaka var, başka bir şey yok. Bu, 2 yüzlük, 0 onluk ve 0 birlik demektir: 200.
 
 ::: proposition prop:thou-one-more (Bir fazla)
 Bir sayının bir fazlasını bulmak için birliklere bir ekleyin. Birler basamağındaki rakam 9 ise 0 olur ve onluklar bir artar. Onlar basamağındaki rakam da 9 ise 0 olur ve yüzlükler bir artar.

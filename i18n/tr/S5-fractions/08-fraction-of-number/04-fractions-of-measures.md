@@ -10,14 +10,14 @@ reviewed_by: ""
 
 ## Uzunluk
 
-Lan'ın 1 m kurdelesi var. Kurdelenin $\frac{3}{4}$ kadarını kullanıyor. Bu ne kadar uzunluk eder? Bir metre 100 cm'dir. @fig:of-metre içindeki resme bakın. 100 cm'nin dörtte biri $100 \div 4 = 25$ cm'dir. Dörtte üçü $3 \times 25 = 75$ cm'dir.
+Canan'ın 1 m kurdelesi var. Kurdelenin $\frac{3}{4}$ kadarını kullanıyor. Bu ne kadar uzunluk eder? Bir metre 100 cm'dir. @fig:of-metre içindeki resme bakın. 100 cm'nin dörtte biri $100 \div 4 = 25$ cm'dir. Dörtte üçü $3 \times 25 = 75$ cm'dir.
 
 ::: figure fig:of-metre {fig=s5-of-metre width=0.95}
 25 cm'lik 4 eşit parçaya bölünmüş bir metre. Üç parça 75 cm eder.
 :::
 
 ::: example ex:of-two-fifths-km (Bir kilometrenin beşte ikisi)
-Ben okula bir kilometrenin $\frac{2}{5}$ kadarını yürüyor. Bu kaç metre eder? Bir kilometre 1000 m'dir. 1000 m'nin beşte biri $1000 \div 5 = 200$ m'dir. Beşte ikisi $2 \times 200 = 400$ m'dir.
+Eren okula bir kilometrenin $\frac{2}{5}$ kadarını yürüyor. Bu kaç metre eder? Bir kilometre 1000 m'dir. 1000 m'nin beşte biri $1000 \div 5 = 200$ m'dir. Beşte ikisi $2 \times 200 = 400$ m'dir.
 :::
 
 ## Zaman
@@ -46,10 +46,10 @@ Bir kek için bir kilogramın $\frac{3}{5}$ kadarı un gerekiyor. Bu kaç gram e
 
 ## Para
 
-Lan'ın 50 tane 1'lik madenî parası var. Bunların $\frac{3}{10}$ kadarını harcıyor. 50'nin onda biri $50 \div 10 = 5$'tir. Onda üçü $3 \times 5 = 15$'tir. Lan 15 madenî para harcıyor ve $50 - 15 = 35$ madenî parası kalıyor.
+Canan'ın 50 tane 1'lik madenî parası var. Bunların $\frac{3}{10}$ kadarını harcıyor. 50'nin onda biri $50 \div 10 = 5$'tir. Onda üçü $3 \times 5 = 15$'tir. Canan 15 madenî para harcıyor ve $50 - 15 = 35$ madenî parası kalıyor.
 
 ::: example ex:of-two-thirds-of-90 (Uzun bir film)
-Bir film 90 dakika sürüyor. Ben filmin $\frac{2}{3}$ kadarını izledi. Kaç dakika kaldı? 90'ın üçte biri $90 \div 3 = 30$'dur. Ben $2 \times 30 = 60$ dakika izledi. Geriye $90 - 60 = 30$ dakika kaldı. Bu, filmin $\frac{1}{3}$ kadarıdır, çünkü $\frac{3}{3} - \frac{2}{3} = \frac{1}{3}$.
+Bir film 90 dakika sürüyor. Eren filmin $\frac{2}{3}$ kadarını izledi. Kaç dakika kaldı? 90'ın üçte biri $90 \div 3 = 30$'dur. Eren $2 \times 30 = 60$ dakika izledi. Geriye $90 - 60 = 30$ dakika kaldı. Bu, filmin $\frac{1}{3}$ kadarıdır, çünkü $\frac{3}{3} - \frac{2}{3} = \frac{1}{3}$.
 :::
 
 ::: pitfall pit:of-mixed-units (Tek bir birim kullanın)

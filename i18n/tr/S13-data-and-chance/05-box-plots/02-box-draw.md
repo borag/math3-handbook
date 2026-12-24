@@ -59,7 +59,7 @@ A verisinin ve B verisinin nokta grafikleri farklıdır ama beş sayı özetleri
 A verisi eşit biçimde dağılmıştır, B verisi ise 2'de ve 8'de olmak üzere iki yığın oluşturur. Kutu grafiği bunu göremez. Biçim önemliyse bir nokta grafiği ya da bir histogram da çizin.
 
 ::: pitfall pit:box-long-part (Daha uzun bir parça daha çok değer içermez)
-Ben, kitapların uzun sağ bıyığını görüyor ve “Çoğu öğrenci 12 ile 21 arasında kitap okudu.” diyor. Bu yanlıştır. Dört parçanın her biri, uzunluğu ne olursa olsun, öğrencilerin yaklaşık dörtte birini içerir. Uzun bir parça değerlerinin yayılmış olduğunu, kısa bir parça ise değerlerin birbirine yakın olduğunu gösterir.
+Eren, kitapların uzun sağ bıyığını görüyor ve “Çoğu öğrenci 12 ile 21 arasında kitap okudu.” diyor. Bu yanlıştır. Dört parçanın her biri, uzunluğu ne olursa olsun, öğrencilerin yaklaşık dörtte birini içerir. Uzun bir parça değerlerinin yayılmış olduğunu, kısa bir parça ise değerlerin birbirine yakın olduğunu gösterir.
 :::
 
 ::: check chk:box-plots

@@ -51,11 +51,11 @@ Kim'in 3 l meyve suyu var. Onu $\frac{1}{4}$ l'lik bardaklara dolduruyor. Kaç b
 :::
 
 ::: exercise exr:fdiv-ribbon {level=2}
-Ben'in $4\frac{1}{2}$ m kurdelesi var. Kurdeleden $\frac{3}{4}$ m'lik parçalar kesiyor. Kaç parça elde eder?
+Eren'in $4\frac{1}{2}$ m kurdelesi var. Kurdeleden $\frac{3}{4}$ m'lik parçalar kesiyor. Kaç parça elde eder?
 :::
 
 ::: exercise exr:fdiv-rice {level=2}
-Lan, $\frac{3}{4}$ kg pirinci 2 torbaya koyuyor. Her torbanın kütlesi aynı. Her torbada ne kadar pirinç var? Cevabı kilogramın bir kesri olarak ve gram cinsinden yazın.
+Canan, $\frac{3}{4}$ kg pirinci 2 torbaya koyuyor. Her torbanın kütlesi aynı. Her torbada ne kadar pirinç var? Cevabı kilogramın bir kesri olarak ve gram cinsinden yazın.
 :::
 
 ::: exercise exr:fdiv-compare {level=2}
@@ -67,7 +67,7 @@ $2\frac{1}{4} \div \frac{3}{4}$ için bir hikâye ve $2\frac{1}{4} \div 3$ için
 :::
 
 ::: exercise exr:fdiv-error {level=3}
-Ben, $\frac{3}{5} \div \frac{2}{3} = \frac{5}{3} \times \frac{2}{3} = \frac{10}{9}$ yazıyor. Hatasını bulun. Sonra doğru cevabı bulun ve bir çarpmayla kontrol edin.
+Eren, $\frac{3}{5} \div \frac{2}{3} = \frac{5}{3} \times \frac{2}{3} = \frac{10}{9}$ yazıyor. Hatasını bulun. Sonra doğru cevabı bulun ve bir çarpmayla kontrol edin.
 :::
 
 ::: exercise exr:fdiv-missing {level=3}
@@ -84,7 +84,7 @@ Tarih notunu okuyun. $6 \div 0$ işleminin neden cevabı olmadığını bir çar
 
 ## Konuşalım
 
-- Bölümün başındaki Lan'ın hikâyesini bir yetişkine anlatın. 3 pizzanın nasıl 6 yarım verdiğini gösterin.
+- Bölümün başındaki Canan'ın hikâyesini bir yetişkine anlatın. 3 pizzanın nasıl 6 yarım verdiğini gösterin.
 - Bir yetişkinden $1\frac{3}{4} \div \frac{1}{2}$ için bir hikâye uydurmasını isteyin. Hikâye “$1\frac{3}{4}$ içinde kaç yarım var” hakkında mı, yoksa 2 kişi arasında paylaşma hakkında mı?
 - $3 \div \frac{1}{2}$ işlemi neden 3'ten büyük bir sayı verir? “Kaç tane sığar” sözlerini kullanın.
 - “Çarpmaya göre tersiyle çarpın” kuralını @fig:fdiv-two-steps içindeki iki adımla açıklayın.

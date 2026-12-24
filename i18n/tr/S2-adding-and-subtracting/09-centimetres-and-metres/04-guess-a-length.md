@@ -34,14 +34,14 @@ Kim şöyle yazıyor: “Kalemim 15 m uzunluğunda.” Bir kurşun kalem bir ya 
 
 ## Oyun: Uzunluğu tahmin edin
 
-Bu oyun iki ya da daha fazla oyuncu içindir. Bir cetvele ve ölçülecek birkaç şeye ihtiyacınız var. Bir oyuncu bir şey seçer, örneğin bir kurşun kalem, bir kaşık ya da bir kitap. Her oyuncu santimetre cinsinden bir tahmin yazar. Sonra o şeyi cetvelle ölçün. Tahmini en yakın olan oyuncular bir puan alır. @fig:len-game içindeki resme bakın. Kurşun kalem 14 cm uzunluğundadır. Lan 12 cm tahmin etti, Ben 16 cm tahmin etti. İkisi de 2 cm uzakta, bu yüzden ikisi de bir puan alır.
+Bu oyun iki ya da daha fazla oyuncu içindir. Bir cetvele ve ölçülecek birkaç şeye ihtiyacınız var. Bir oyuncu bir şey seçer, örneğin bir kurşun kalem, bir kaşık ya da bir kitap. Her oyuncu santimetre cinsinden bir tahmin yazar. Sonra o şeyi cetvelle ölçün. Tahmini en yakın olan oyuncular bir puan alır. @fig:len-game içindeki resme bakın. Kurşun kalem 14 cm uzunluğundadır. Canan 12 cm tahmin etti, Eren 16 cm tahmin etti. İkisi de 2 cm uzakta, bu yüzden ikisi de bir puan alır.
 
 ::: figure fig:len-game {fig=s2-len-game width=0.8}
-Uzunluğu tahmin edin oyunu. Lan 12 cm tahmin ediyor, Ben 16 cm tahmin ediyor. Kurşun kalem 14 cm uzunluğundadır.
+Uzunluğu tahmin edin oyunu. Canan 12 cm tahmin ediyor, Eren 16 cm tahmin ediyor. Kurşun kalem 14 cm uzunluğundadır.
 :::
 
 ::: check chk:len-guess
 1. cm ya da m seçin: bir kaşık, bir bahçe, bir kalem, bir tren.
-2. Ben sınıfının kapısının 2 cm yüksekliğinde olduğunu söylüyor. Ne yanlış gitti? Bir kapı yaklaşık ne kadar yüksektir?
+2. Eren sınıfının kapısının 2 cm yüksekliğinde olduğunu söylüyor. Ne yanlış gitti? Bir kapı yaklaşık ne kadar yüksektir?
 3. Bir kitap yaklaşık iki karış uzunluğundadır. Kitap yaklaşık kaç santimetre uzunluğundadır?
 :::

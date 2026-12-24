@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben, bir oyuncak ev için masalar yapıyor. Her masanın 4 ayağı var ve @fig:mt-opening içindeki gibi 7 masa yapıyor. “Kaç ayak kesmem gerekiyor?” diye soruyor. $7 \times 4$ işlemini henüz bilmiyor. Lan şöyle diyor: “Önce ön ayaklara bak. Her masanın önünde 2 ayak var, yani $7 \times 2 = 14$ eder. Arka ayaklar da 14. O hâlde $14 + 14 = 28$.”
+Eren, bir oyuncak ev için masalar yapıyor. Her masanın 4 ayağı var ve @fig:mt-opening içindeki gibi 7 masa yapıyor. “Kaç ayak kesmem gerekiyor?” diye soruyor. $7 \times 4$ işlemini henüz bilmiyor. Canan şöyle diyor: “Önce ön ayaklara bak. Her masanın önünde 2 ayak var, yani $7 \times 2 = 14$ eder. Arka ayaklar da 14. O hâlde $14 + 14 = 28$.”
 
 ::: figure fig:mt-opening {fig=s3-mt-opening width=0.85}
 Bir oyuncak ev için yedi masa, her birinin 4 ayağı var.
 :::
 
-Lan 28 ayağın hepsini saymadı. Bildiği bir işlemi, yani 2'nin çarpım tablosunu kullandı ve onu ikiye katladı. Bu bölümde diğer çarpım tablolarını aynı yolla, zaten bildiğiniz işlemlerden kuracaksınız.
+Canan 28 ayağın hepsini saymadı. Bildiği bir işlemi, yani 2'nin çarpım tablosunu kullandı ve onu ikiye katladı. Bu bölümde diğer çarpım tablolarını aynı yolla, zaten bildiğiniz işlemlerden kuracaksınız.
 
 ## Hedefler
 

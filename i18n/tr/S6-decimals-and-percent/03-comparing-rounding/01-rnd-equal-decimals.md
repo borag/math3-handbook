@@ -43,7 +43,7 @@ Bir un paketinin etiketinde 1.5 kg yazıyor. Kim paketi bir teraziye koyuyor ve 
 :::
 
 ::: pitfall pit:rnd-middle-zero (Yalnızca sondaki sıfır)
-Ben, “sıfır sayıyı değiştirmez” diyerek 0.35 ve 0.305 sayılarının denk ondalık gösterimler olduğunu söylüyor. Ama 0.305 içindeki sıfır sonda değildir. Yüzde birler basamağındadır ve 5'i binde birler basamağına iter. $0.35 = 0.350$, 350 binde birdir. 0.305 ise 305 binde birdir. Ayrıca bir doğal sayının sonundaki sıfır sayıyı değiştirir: 3 ve 30 eşit değildir. Sayıyı aynı tutan yalnızca noktadan sonra, sondaki sıfırdır.
+Eren, “sıfır sayıyı değiştirmez” diyerek 0.35 ve 0.305 sayılarının denk ondalık gösterimler olduğunu söylüyor. Ama 0.305 içindeki sıfır sonda değildir. Yüzde birler basamağındadır ve 5'i binde birler basamağına iter. $0.35 = 0.350$, 350 binde birdir. 0.305 ise 305 binde birdir. Ayrıca bir doğal sayının sonundaki sıfır sayıyı değiştirir: 3 ve 30 eşit değildir. Sayıyı aynı tutan yalnızca noktadan sonra, sondaki sıfırdır.
 :::
 
 ::: check chk:rnd-equal

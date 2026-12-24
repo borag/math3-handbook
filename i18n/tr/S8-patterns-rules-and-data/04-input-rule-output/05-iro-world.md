@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Birçok fiyat iki adımlı bir kurala uyar. Lan'ın kasabasında taksiye binmek 3 tutuyor ve her kilometre için 2 ekleniyor. @fig:iro-taxi ücretleri gösteriyor.
+Birçok fiyat iki adımlı bir kurala uyar. Canan'ın kasabasında taksiye binmek 3 tutuyor ve her kilometre için 2 ekleniyor. @fig:iro-taxi ücretleri gösteriyor.
 
 ::: figure fig:iro-taxi {fig=s8-iro-taxi width=1}
 Taksinin ücretleri: binişte 3, her kilometre için 2. Girdi kilometre sayısıdır, çıktı ise ücrettir.
@@ -23,7 +23,7 @@ Bir tarif “Tavuğu her kilogram için 40 dakika, sonra 20 dakika daha pişirin
 :::
 
 ::: pitfall pit:iro-start (Biniş ücretini unutmak)
-Ben “1 km 2 tutuyor, o hâlde 5 km 10 tutar” diyor. Binişteki 3'ü unuttu. 5 km'lik bir yolculuk $10 + 3 = 13$ tutar.
+Eren “1 km 2 tutuyor, o hâlde 5 km 10 tutar” diyor. Binişteki 3'ü unuttu. 5 km'lik bir yolculuk $10 + 3 = 13$ tutar.
 :::
 
 ## Oyun: Kuralı tahmin etme
@@ -43,5 +43,5 @@ Kâğıt, kalem ve iki oyuncu ya da iki takım gerekir.
 ::: check chk:iro-world
 1. @fig:iro-game içindeki oyunda kural nedir? 10 için çıktı nedir?
 2. Bir spor salonuna üye olmak 10 tutuyor, her gidiş de 5 tutuyor. Kuralı yazın ve 6 gidişin ne tuttuğunu bulun.
-3. Lan'ın taksisinde bir yolculuk 27 tuttu. Yolculuk kaç kilometreydi?
+3. Canan'ın taksisinde bir yolculuk 27 tuttu. Yolculuk kaç kilometreydi?
 :::

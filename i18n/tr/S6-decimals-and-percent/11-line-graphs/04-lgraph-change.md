@@ -33,7 +33,7 @@ Her parça, zaman ekseninde bir aralık kadar yol alır. Aralıklar eşittir, bu
 :::
 
 ::: example ex:lgraph-temp-change (Sıcak bir sabah)
-Lan'ın sıcaklık grafiğinde okuma saat 6'da 12 °C, saat 14'te 26 °C idi. Yani sıcaklık $26 - 12 = 14$ derece yükseldi. Saat 14'ten 18'e kadar 26 °C'den 18 °C'ye düştü, bu da $26 - 18 = 8$ derece eder.
+Canan'ın sıcaklık grafiğinde okuma saat 6'da 12 °C, saat 14'te 26 °C idi. Yani sıcaklık $26 - 12 = 14$ derece yükseldi. Saat 14'ten 18'e kadar 26 °C'den 18 °C'ye düştü, bu da $26 - 18 = 8$ derece eder.
 :::
 
 ::: example ex:lgraph-fever-change (Ateş düşüyor)
@@ -41,11 +41,11 @@ Kim'in sıcaklığı saat 12'de 38.8 °C, saat 18'de 37.0 °C idi. $38.8 - 37.0 
 :::
 
 ::: example ex:lgraph-fastest (En hızlı düşüş)
-Lan'ın grafiğinde iki parça aşağı iner: saat 14'ten 16'ya ve saat 16'dan 18'e. Birincisi $26 - 21 = 5$ derece, ikincisi $21 - 18 = 3$ derece düşer. Birinci parça daha diktir ve sıcaklık en hızlı saat 14'ten 16'ya kadar düştü.
+Canan'ın grafiğinde iki parça aşağı iner: saat 14'ten 16'ya ve saat 16'dan 18'e. Birincisi $26 - 21 = 5$ derece, ikincisi $21 - 18 = 3$ derece düşer. Birinci parça daha diktir ve sıcaklık en hızlı saat 14'ten 16'ya kadar düştü.
 :::
 
 ::: pitfall pit:lgraph-high-steep (En yüksek, en dik demek değildir)
-Ben, Minh'in bitkisinin en çok 6. haftada uzadığını söylüyor, çünkü 6. haftanın noktası en yüksektir. Bitki 6. haftada en uzun boydaydı. Ama o hafta yalnızca $14 - 13.5 = 0.5$ cm uzadı. Uzamayı bir parçanın ne kadar dik olduğu gösterir, bir noktanın ne kadar yüksek olduğu değil.
+Eren, Minh'in bitkisinin en çok 6. haftada uzadığını söylüyor, çünkü 6. haftanın noktası en yüksektir. Bitki 6. haftada en uzun boydaydı. Ama o hafta yalnızca $14 - 13.5 = 0.5$ cm uzadı. Uzamayı bir parçanın ne kadar dik olduğu gösterir, bir noktanın ne kadar yüksek olduğu değil.
 :::
 
 ::: pitfall pit:lgraph-unequal-times (Eşit zamanlarla karşılaştırın)

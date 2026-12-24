@@ -15,11 +15,11 @@ Bir kavanozda 250 şeker var. 136 şeker kırmızı, kalanlar sarı. Bir şerit 
 :::
 
 ::: exercise exr:bar-compare {level=1}
-Lan bir oyunda 84 puan, Ben 59 puan alıyor. İki şerit çizin. Lan, Ben'den kaç puan fazla alıyor?
+Canan bir oyunda 84 puan, Eren 59 puan alıyor. İki şerit çizin. Canan, Eren'den kaç puan fazla alıyor?
 :::
 
 ::: exercise exr:bar-match {level=1}
-Her hikâyeyi @fig:bar-practice içindeki bir şeritle eşleştirin. Sonra eksik sayıyı bulun. (a) Bir okulda 600 çocuk var ve 275'i kız. Kaç erkek var? (b) Bir dükkân pazartesi günü 248, salı günü 315 fincan satıyor. Dükkân kaç fincan satıyor? (c) Lan'ın kitabı 410 sayfa, Ben'in kitabı 285 sayfa. Lan'ın kitabının Ben'inkinden kaç sayfası fazla?
+Her hikâyeyi @fig:bar-practice içindeki bir şeritle eşleştirin. Sonra eksik sayıyı bulun. (a) Bir okulda 600 çocuk var ve 275'i kız. Kaç erkek var? (b) Bir dükkân pazartesi günü 248, salı günü 315 fincan satıyor. Dükkân kaç fincan satıyor? (c) Canan'ın kitabı 410 sayfa, Eren'in kitabı 285 sayfa. Canan'ın kitabının Eren'inkinden kaç sayfası fazla?
 :::
 
 ::: figure fig:bar-practice {fig=s2-bar-practice width=1}
@@ -27,7 +27,7 @@ Her hikâyeyi @fig:bar-practice içindeki bir şeritle eşleştirin. Sonra eksik
 :::
 
 ::: exercise exr:bar-add-or-take {level=1}
-Bir şerit modeli çizin. Toplar mısınız, çıkarır mısınız? Cevabı bulun. (a) Ben'in 70 çıkartması vardı. Bir kısmını Kim'e verdi ve şimdi 42 çıkartması var. Kim'e kaç çıkartma verdi? (b) Kim'in 38 boncuğu var. Lan'ın boncukları Kim'inkinden 25 fazla. Lan'ın kaç boncuğu var?
+Bir şerit modeli çizin. Toplar mısınız, çıkarır mısınız? Cevabı bulun. (a) Eren'in 70 çıkartması vardı. Bir kısmını Kim'e verdi ve şimdi 42 çıkartması var. Kim'e kaç çıkartma verdi? (b) Kim'in 38 boncuğu var. Canan'ın boncukları Kim'inkinden 25 fazla. Canan'ın kaç boncuğu var?
 :::
 
 ::: exercise exr:bar-facts {level=1}
@@ -47,7 +47,7 @@ Bir kütüphanede 520 kitap var. Pazartesi günü 135 kitap ödünç veriliyor, 
 :::
 
 ::: exercise exr:bar-together {level=2}
-Lan'ın 145 çıkartması var. Kim'in çıkartmaları Lan'ınkinden 60 az. İkisinin birlikte kaç çıkartması var?
+Canan'ın 145 çıkartması var. Kim'in çıkartmaları Canan'ınkinden 60 az. İkisinin birlikte kaç çıkartması var?
 :::
 
 ::: exercise exr:bar-own-story {level=2}
@@ -55,7 +55,7 @@ Lan'ın 145 çıkartması var. Kim'in çıkartmaları Lan'ınkinden 60 az. İkis
 :::
 
 ::: exercise exr:bar-three-children {level=3}
-Lan, Ben ve Kim'in birlikte 150 bilyesi var. Lan'ın 62 bilyesi var. Ben'in bilyeleri Lan'ınkinden 15 az. Kim'in kaç bilyesi var?
+Canan, Eren ve Kim'in birlikte 150 bilyesi var. Canan'ın 62 bilyesi var. Eren'in bilyeleri Canan'ınkinden 15 az. Kim'in kaç bilyesi var?
 :::
 
 ::: exercise exr:bar-two-numbers {level=3}
@@ -63,7 +63,7 @@ Lan, Ben ve Kim'in birlikte 150 bilyesi var. Lan'ın 62 bilyesi var. Ben'in bily
 :::
 
 ::: exercise exr:bar-fix-ben {level=3}
-Ben şu hikâyeyi çözüyor. “Kim'in 75 kartı var. Kim'in kartları Lan'ınkinden 28 fazla. Lan'ın kaç kartı var?” Ben $75 + 28 = 103$ yazıyor. Şeritleri çizin. Ne yanlış gitti? Doğru cevabı bulun.
+Eren şu hikâyeyi çözüyor. “Kim'in 75 kartı var. Kim'in kartları Canan'ınkinden 28 fazla. Canan'ın kaç kartı var?” Eren $75 + 28 = 103$ yazıyor. Şeritleri çizin. Ne yanlış gitti? Doğru cevabı bulun.
 :::
 
 ::: exercise exr:bar-start-missing {level=3}
@@ -72,6 +72,6 @@ Bir otobüste birkaç kişi var. İlk durakta 24 kişi iniyor. İkinci durakta 3
 
 ## Konuşalım
 
-- Ben şöyle diyor: “‘Fazla’ sözcüğünü görünce toplarım.” Bu bölümde, onun kuralının yanlış cevap verdiği bir hikâye bulun.
+- Eren şöyle diyor: “‘Fazla’ sözcüğünü görünce toplarım.” Bu bölümde, onun kuralının yanlış cevap verdiği bir hikâye bulun.
 - Karşılaştıran bir hikâyenin iki şeridi neden aynı yerden başlar?
 - Bir şeridin uzunluğunun doğru olması gerekmez. Uzunluk ne zaman yine de size yardım eder?

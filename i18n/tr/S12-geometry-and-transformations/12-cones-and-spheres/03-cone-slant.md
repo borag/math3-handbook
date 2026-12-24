@@ -66,7 +66,7 @@ $$\pi \times 6 \times 10 = 60\pi \approx 188.5\ \text{m}^2.$$
 :::
 
 ::: example ex:cone-hat (Bir parti şapkası)
-Lan, kartondan yarıçapı 20 cm olan bir yarım daire keser ve onu kıvırarak bir şapka yapar. Ana doğru $l = 20$ cm'dir. Yayın uzunluğu $2\pi \times 20$'nin yarısı, yani $20\pi$ cm'dir. Bu uzunluk şapkanın taban çemberi olur, bu yüzden $2\pi r = 20\pi$ ve $r = 10$ cm'dir. Şapkanın yüksekliği
+Canan, kartondan yarıçapı 20 cm olan bir yarım daire keser ve onu kıvırarak bir şapka yapar. Ana doğru $l = 20$ cm'dir. Yayın uzunluğu $2\pi \times 20$'nin yarısı, yani $20\pi$ cm'dir. Bu uzunluk şapkanın taban çemberi olur, bu yüzden $2\pi r = 20\pi$ ve $r = 10$ cm'dir. Şapkanın yüksekliği
 $$h = \sqrt{20^2 - 10^2} = \sqrt{300} \approx 17.3\ \text{cm}.$$
 :::
 

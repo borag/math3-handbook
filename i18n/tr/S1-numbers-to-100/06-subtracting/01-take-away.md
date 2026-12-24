@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir gruptan bazı nesneleri alıp geriye kaç tane kaldığını bulmaya **çıkarmak** denir. Geriye kalan sayıya **fark** denir. Lan'ın 8 kurabiyesi vardı ve 3 tanesini verdi. Lan 8'den 3'ü çıkarır. Fark 5'tir.
+Bir gruptan bazı nesneleri alıp geriye kaç tane kaldığını bulmaya **çıkarmak** denir. Geriye kalan sayıya **fark** denir. Canan'ın 8 kurabiyesi vardı ve 3 tanesini verdi. Canan 8'den 3'ü çıkarır. Fark 5'tir.
 
 Bunu şöyle yazarız:
 

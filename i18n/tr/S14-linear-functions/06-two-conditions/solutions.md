@@ -103,7 +103,7 @@ Birinci denklem $y = 3x - 4$'tür. $6x - 2y = 8$ ile, yani $y = 3x - 4$ ile sons
 :::
 
 ::: solution exr:tcs-saving
-$x$ hafta sonra Tuan'ın $5x + 20$, Lan'ın $7x + 12$ parası olur. $5x + 20 = 7x + 12$ denkleminden $2x = 8$ ve $x = 4$ bulunur. 4 hafta sonra ikisinin de 40 parası olur. Lan her hafta 5 biriktirirse $y = 5x + 12$ doğrusu Tuan'ın doğrusuna paralel olur. İkisinin parası hiçbir zaman eşit olmaz: Tuan hep 8 önde kalır.
+$x$ hafta sonra Tuan'ın $5x + 20$, Canan'ın $7x + 12$ parası olur. $5x + 20 = 7x + 12$ denkleminden $2x = 8$ ve $x = 4$ bulunur. 4 hafta sonra ikisinin de 40 parası olur. Canan her hafta 5 biriktirirse $y = 5x + 12$ doğrusu Tuan'ın doğrusuna paralel olur. İkisinin parası hiçbir zaman eşit olmaz: Tuan hep 8 önde kalır.
 :::
 
 ::: solution exr:tcs-nine

@@ -46,7 +46,7 @@ Bir tekerlekli sandalyenin tekerleği 70 cm genişliğindedir. (a) Tekerlek bir 
 :::
 
 ::: exercise exr:circum-tree {level=2}
-Lan bir ağaç gövdesinin çevresine şerit metre sarıyor. Ölçü 2.2 m çıkıyor. Gövdenin kalınlığı yaklaşık ne kadardır? Cevabı en yakın santimetreye göre verin.
+Canan bir ağaç gövdesinin çevresine şerit metre sarıyor. Ölçü 2.2 m çıkıyor. Gövdenin kalınlığı yaklaşık ne kadardır? Cevabı en yakın santimetreye göre verin.
 :::
 
 ::: exercise exr:circum-clock-tip {level=2}
@@ -58,11 +58,11 @@ Bir duvar saatinin yelkovanı 10 cm uzunluğundadır. Ucu bir saatte ne kadar yo
 :::
 
 ::: exercise exr:circum-pencil {level=2}
-Ben ince bir ipi bir kurşun kalemin çevresine 10 kez, sıkı ve yan yana sarıyor. Sonra ipi açıp düz seriyor: uzunluğu 22 cm. Kalemin kalınlığı yaklaşık ne kadardır? $\pi$ yerine $\frac{22}{7}$ kullanın.
+Eren ince bir ipi bir kurşun kalemin çevresine 10 kez, sıkı ve yan yana sarıyor. Sonra ipi açıp düz seriyor: uzunluğu 22 cm. Kalemin kalınlığı yaklaşık ne kadardır? $\pi$ yerine $\frac{22}{7}$ kullanın.
 :::
 
 ::: exercise exr:circum-arcs-unequal {level=3}
-A ve B noktaları birbirinden 12 cm uzaktadır. Kim, AB doğru parçasını 2 cm, 4 cm ve 6 cm'lik üç parçaya ayırıyor ve her parçanın üzerine bir yarım daire çiziyor. Lan ise AB üzerine tek bir yarım daire çiziyor. İki eğri yolun uzunluğunu da bulun. Sonra @prop:circum-equal-parts önermesinde parçaların neden eşit olmasının gerekmediğini açıklayın.
+A ve B noktaları birbirinden 12 cm uzaktadır. Kim, AB doğru parçasını 2 cm, 4 cm ve 6 cm'lik üç parçaya ayırıyor ve her parçanın üzerine bir yarım daire çiziyor. Canan ise AB üzerine tek bir yarım daire çiziyor. İki eğri yolun uzunluğunu da bulun. Sonra @prop:circum-equal-parts önermesinde parçaların neden eşit olmasının gerekmediğini açıklayın.
 :::
 
 ::: exercise exr:circum-rope {level=3}
@@ -70,7 +70,7 @@ Bir ip bir kutunun çevresini sıkıca sarıyor. Sonra ipi 6.28 m uzatıyorsunuz
 :::
 
 ::: exercise exr:circum-square-vs-circle {level=3}
-Bir ipin uzunluğu 31.4 cm'dir. (a) Kim onunla bir çember yapıyor. Çapı kaç cm'dir? (b) Lan onunla bir kare yapıyor. Bir kenarı kaç cm'dir? (c) Ben onunla bir düzgün altıgen yapıyor. Her kenar kaç cm'dir? Bir köşeden karşı köşeye uzaklık kaç cm'dir?
+Bir ipin uzunluğu 31.4 cm'dir. (a) Kim onunla bir çember yapıyor. Çapı kaç cm'dir? (b) Canan onunla bir kare yapıyor. Bir kenarı kaç cm'dir? (c) Eren onunla bir düzgün altıgen yapıyor. Her kenar kaç cm'dir? Bir köşeden karşı köşeye uzaklık kaç cm'dir?
 :::
 
 ::: exercise exr:circum-tricycle {level=3}
@@ -79,6 +79,6 @@ Bir üç tekerlekli bisikletin ön tekerleğinin genişliği 40 cm, arka tekerle
 
 ## Konuşalım
 
-- Lan şöyle diyor: “Karenin olduğu gibi dairenin de çevre uzunluğu vardır.” Ben şöyle diyor: “Hayır, onun çemberinin uzunluğu vardır.” Hangisi haklı? İkisi de haklı olabilir mi?
+- Canan şöyle diyor: “Karenin olduğu gibi dairenin de çevre uzunluğu vardır.” Eren şöyle diyor: “Hayır, onun çemberinin uzunluğu vardır.” Hangisi haklı? İkisi de haklı olabilir mi?
 - Bir ağacın etrafını ölçmek, genişliğini ölçmekten neden daha kolaydır? Hangi işler $d = C \div \pi$ kuralını kullanır?
 - $\pi$ sayısının basamakları hiç bitmez. Yine de bir çemberin uzunluğunu bulabilir misiniz? Bir bisiklet, bir koşu pisti ya da bir yüzük için cevap ne kadar kesin olmalıdır?

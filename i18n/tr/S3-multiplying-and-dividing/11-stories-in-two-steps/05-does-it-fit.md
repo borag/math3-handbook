@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@sec:find-the-hidden-number kısmında Lan'ın annesi her birinde 6 yumurta olan 3 kutu aldı, 7 yumurta kullandı ve 11 yumurta kaldı. 11 doğru mu? Cevaptan geriye doğru çalışın. Önce son adımı geri alın: 7 yumurta kullanıldı, o hâlde onları geri koyun, $11 + 7 = 18$. Sonra ilk adımı geri alın: 3 kutudaki 18 yumurta, her kutuda $18 \div 3 = 6$ yumurta eder. @fig:tws-check içinde gösterildiği gibi, hikâyedeki 6 yumurtaya geri dönersiniz. Cevap uyuyor.
+@sec:find-the-hidden-number kısmında Canan'ın annesi her birinde 6 yumurta olan 3 kutu aldı, 7 yumurta kullandı ve 11 yumurta kaldı. 11 doğru mu? Cevaptan geriye doğru çalışın. Önce son adımı geri alın: 7 yumurta kullanıldı, o hâlde onları geri koyun, $11 + 7 = 18$. Sonra ilk adımı geri alın: 3 kutudaki 18 yumurta, her kutuda $18 \div 3 = 6$ yumurta eder. @fig:tws-check içinde gösterildiği gibi, hikâyedeki 6 yumurtaya geri dönersiniz. Cevap uyuyor.
 
 ::: figure fig:tws-check {fig=s3-tws-check width=1}
 Kontrol için geriye doğru çalışın. Üst satır ileri gider: 6 yumurta, 3 ile çarpınca 18, 7 çıkarınca 11. Alt satır ters işlemlerle geri gider: 11, 7 ekleyince 18, 3'e bölünce 6.
@@ -25,11 +25,11 @@ Bir okul her birinde 19 top olan 4 kutu alıyor. 15 top sönük. Okulun kaç sa�
 :::
 
 ::: pitfall pit:tws-cannot-be (Doğru olamayacak bir cevap)
-Bir torbada 24 şeker var. 4 çocuk onları eşit olarak paylaşıyor. Ben çarpıyor: $24 \times 4 = 96$ ve her çocuğun 96 şeker aldığını söylüyor. Ama bir torbadan düşen pay, bütün torbadan büyük olamaz. Cevabınızı hikâyenin içinde okuyun. Mantıklı mı? Burada mantıklı değil: her çocuk $24 \div 4 = 6$ şeker alır.
+Bir torbada 24 şeker var. 4 çocuk onları eşit olarak paylaşıyor. Eren çarpıyor: $24 \times 4 = 96$ ve her çocuğun 96 şeker aldığını söylüyor. Ama bir torbadan düşen pay, bütün torbadan büyük olamaz. Cevabınızı hikâyenin içinde okuyun. Mantıklı mı? Burada mantıklı değil: her çocuk $24 \div 4 = 6$ şeker alır.
 :::
 
 ::: check chk:tws-check
 1. Kim, her birinde 8 portakal olan 3 torbadan 5 çürük portakal çıkarınca 19 sağlam portakal kaldığını söylüyor. Cevabını geriye doğru çalışarak kontrol edin.
 2. Önce tahmin edin, sonra cevabı bulun: bir sinemada her birinde 21 koltuk olan 6 sıra var ve 30 koltuk boş. Sinemada kaç kişi oturuyor?
-3. Ben şöyle diyor: “4 arkadaş 36 çıkartmayı paylaşıyor, bu yüzden her arkadaş 40 alır.” İşlem yapmadan, cevabının neden doğru olamayacağını açıklayın.
+3. Eren şöyle diyor: “4 arkadaş 36 çıkartmayı paylaşıyor, bu yüzden her arkadaş 40 alır.” İşlem yapmadan, cevabının neden doğru olamayacağını açıklayın.
 :::

@@ -6,15 +6,15 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben, büyükbabasıyla bahçe çitini boyuyor. Çitte aynı büyüklükte 7 tahta var. Cumartesi günü Ben 2 tahtayı boyuyor. Pazar günü 3 tahta daha boyuyor. @fig:same-opening içindeki çite bakın.
+Eren, büyükbabasıyla bahçe çitini boyuyor. Çitte aynı büyüklükte 7 tahta var. Cumartesi günü Eren 2 tahtayı boyuyor. Pazar günü 3 tahta daha boyuyor. @fig:same-opening içindeki çite bakın.
 
 ::: figure fig:same-opening {fig=s5-same-opening width=0.8}
-7 eşit tahtadan oluşan bir çit. Ben cumartesi 2 tahtayı (boyalı), pazar 3 tahtayı (taralı) boyuyor. Son 2 tahta henüz boyanmadı.
+7 eşit tahtadan oluşan bir çit. Eren cumartesi 2 tahtayı (boyalı), pazar 3 tahtayı (taralı) boyuyor. Son 2 tahta henüz boyanmadı.
 :::
 
-Cumartesi günü Ben çitin $\frac{2}{7}$ kadarını boyuyor. Pazar günü çitin $\frac{3}{7}$ kadarını boyuyor. Şimdi çitin ne kadarı boyalı?
+Cumartesi günü Eren çitin $\frac{2}{7}$ kadarını boyuyor. Pazar günü çitin $\frac{3}{7}$ kadarını boyuyor. Şimdi çitin ne kadarı boyalı?
 
-Kim toplamı bir kâğıda yazıyor. “Üstteki sayıları toplayın: 2 ile 3, 5 eder. Alttaki sayıları toplayın: 7 ile 7, 14 eder. Demek ki Ben çitin $\frac{5}{14}$ kadarını boyuyor.” Lan tahtaları sayıyor. “7 tahtadan 5'inin boyalı olduğunu sayıyorum. Bu $\frac{5}{7}$ eder, $\frac{5}{14}$ değil.” Kim mi haklı, Lan mı? Bu bölümde bunu öğreneceksiniz ve nedenini anlayacaksınız.
+Kim toplamı bir kâğıda yazıyor. “Üstteki sayıları toplayın: 2 ile 3, 5 eder. Alttaki sayıları toplayın: 7 ile 7, 14 eder. Demek ki Eren çitin $\frac{5}{14}$ kadarını boyuyor.” Canan tahtaları sayıyor. “7 tahtadan 5'inin boyalı olduğunu sayıyorum. Bu $\frac{5}{7}$ eder, $\frac{5}{14}$ değil.” Kim mi haklı, Canan mı? Bu bölümde bunu öğreneceksiniz ve nedenini anlayacaksınız.
 
 ## Hedefler
 

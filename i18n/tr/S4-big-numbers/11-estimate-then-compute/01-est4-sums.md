@@ -37,7 +37,7 @@ Kaba bir tahmin hızlıdır. Daha ince bir tahmin daha yakındır ama daha çok 
 - Bir cevabın yaklaşık doğru olup olmadığını görmek için çoğu zaman en yakın binlik yeterlidir.
 - Birbirine yakın iki toplamı karşılaştırmak için en yakın yüzlüğe yuvarlayın.
 
-Örneğin Ben, $4872 + 3195$ işleminin 8000'den fazla mı, az mı olduğunu soruyor. 8000 tahmini ona bunu söyleyemez. 8100 tahmini daha yakındır ve “8000'den biraz fazla” der.
+Örneğin Eren, $4872 + 3195$ işleminin 8000'den fazla mı, az mı olduğunu soruyor. 8000 tahmini ona bunu söyleyemez. 8100 tahmini daha yakındır ve “8000'den biraz fazla” der.
 
 ## Aralarında ne kadar fark var?
 
@@ -54,5 +54,5 @@ Kim, $4872 + 3195$ işlemini toplayıp 8077 buluyor. Bu sayı 8000 tahminine yak
 ::: check chk:est4-sums
 1. $3870 + 4215$ işlemini önce en yakın binliğe, sonra en yakın yüzlüğe yuvarlayarak tahmin edin.
 2. $8104 - 5960$ işlemini en yakın binliğe yuvarlayarak tahmin edin.
-3. Lan, $2489 + 3507$ işleminin yaklaşık 6000 olduğunu söylüyor. Tahmini iyi mi? Kesin toplamı bulun.
+3. Canan, $2489 + 3507$ işleminin yaklaşık 6000 olduğunu söylüyor. Tahmini iyi mi? Kesin toplamı bulun.
 :::

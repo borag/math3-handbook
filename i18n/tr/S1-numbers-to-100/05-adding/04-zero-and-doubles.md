@@ -37,7 +37,7 @@ $1 + 1$'den $5 + 5$'e kadar ikiz toplamalar. Her sırada koyu yanda ve beyaz yan
 Bir ikiz toplama, yanındaki toplamaya yardım eder. $4 + 4 = 8$ ise $4 + 5$ bir fazladır: 9.
 
 ::: example ex:egg-box-double (Yumurta kutusunda bir ikiz toplama)
-Ben'in Bölüm 2'deki yumurta kutusunda 5'er yerlik iki sıra var. İki sıra da doluyken $5 + 5 = 10$ yumurta vardır. Her sırada 2 yumurta varken $2 + 2 = 4$ yumurta vardır.
+Eren'in Bölüm 2'deki yumurta kutusunda 5'er yerlik iki sıra var. İki sıra da doluyken $5 + 5 = 10$ yumurta vardır. Her sırada 2 yumurta varken $2 + 2 = 4$ yumurta vardır.
 :::
 
 ::: check chk:zero-and-doubles

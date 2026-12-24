@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim'in Ben için bir bilmecesi var. Bir terazinin bir kefesine içinde küpler olan kapalı bir torba ve yanına 7 tek küp koyuyor. Öbür kefeye 15 küp koyuyor. Terazi, @fig:mbx-opening içindeki gibi dengede. “Torbada kaç küp var?” diye soruyor. Ben $\square + 7 = 15$ yazıyor ve “8 küp var” diyor.
+Kim'in Eren için bir bilmecesi var. Bir terazinin bir kefesine içinde küpler olan kapalı bir torba ve yanına 7 tek küp koyuyor. Öbür kefeye 15 küp koyuyor. Terazi, @fig:mbx-opening içindeki gibi dengede. “Torbada kaç küp var?” diye soruyor. Eren $\square + 7 = 15$ yazıyor ve “8 küp var” diyor.
 
 ::: figure fig:mbx-opening {fig=s8-mbx-opening width=1}
-Dengede bir terazi. Sol kefede: içinde gizli sayıda küp olan bir torba ve 7 küp. Sağ kefede: 15 küp. Ben $\square + 7 = 15$ cümlesini yazıyor.
+Dengede bir terazi. Sol kefede: içinde gizli sayıda küp olan bir torba ve 7 küp. Sağ kefede: 15 küp. Eren $\square + 7 = 15$ cümlesini yazıyor.
 :::
 
 S1'den beri bunun gibi kutuları dolduruyorsunuz. Bu bölümde kutular zorlaşıyor. Bir terazi size eşittir işaretinin ne dediğini gösterir. İki adımı doğru sırayla geri alırsınız. Geri alamayacağınız bir kutuyu da tahmin edip düzelterek bulursunuz. Son olarak hikâyeleri kutulu cümlelere çevirir ve çözersiniz.

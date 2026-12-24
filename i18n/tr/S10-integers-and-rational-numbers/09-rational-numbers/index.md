@@ -12,7 +12,7 @@ Bir gölde bir direk duruyor. Direğin üzerinde bir işaret var. Her gün bir k
 Pazartesi günkü seviye $-\tfrac{3}{4}$ metredir, yani $-0.75$ metredir. Seviye, 0'ın dörtte üç birim solundadır. 0'a uzaklığı, $\tfrac{3}{4}$'ün 0'a uzaklığıyla aynıdır.
 :::
 
-Dört korucu seviyeyi defterlerine yazar. Ana $-\tfrac{3}{4}$ yazar. Ben $\tfrac{-3}{4}$ yazar. Chen $\tfrac{3}{-4}$ yazar. Dina $-0.75$ yazar. Kim haklı? Hepsi haklı: bu dört yazım aynı sayıyı gösterir. Bu bölüm nedenini gösterir.
+Dört korucu seviyeyi defterlerine yazar. Ana $-\tfrac{3}{4}$ yazar. Eren $\tfrac{-3}{4}$ yazar. Chen $\tfrac{3}{-4}$ yazar. Dina $-0.75$ yazar. Kim haklı? Hepsi haklı: bu dört yazım aynı sayıyı gösterir. Bu bölüm nedenini gösterir.
 
 İlk bölümlerdeki tam sayılar göl için yeterli değildir. Seviye $-1$ ile 0 arasındadır, bu yüzden bir tam sayı değildir. Negatif kesirlere ve negatif ondalık sayılara ihtiyacımız var. Bunlar, tam sayılar ve önceki kitaplardaki kesirlerle birlikte rasyonel sayıları oluşturur. Bu bölüm onları sayı doğrusuna yerleştirir, karşılaştırır ve onlarla dört işlem yapar. Kurallar, önceki bölümlerdeki işaret kurallarıdır. Yeni bir şeye gerek yoktur ve bölümün ana mesajı budur.
 

@@ -51,7 +51,7 @@ En yakın onluğa yuvarlayınca 50 olan bütün sayıları yazın. Kaç tane var
 :::
 
 ::: exercise exr:est-two-checks {level=2}
-Lan $532 - 267 = 265$ buluyor. Cevabını bir toplamla kontrol edin. Sonra en yakın onluklardan yaptığınız bir tahminle kontrol edin.
+Canan $532 - 267 = 265$ buluyor. Cevabını bir toplamla kontrol edin. Sonra en yakın onluklardan yaptığınız bir tahminle kontrol edin.
 :::
 
 ::: exercise exr:est-how-far {level=3}
@@ -59,7 +59,7 @@ Toplamı 300 olan ama en yakın yüzlüklerden yapılan tahmini 400 olan iki say
 :::
 
 ::: exercise exr:est-mystery {level=3}
-(a) Ana bir sayı tutuyor. Sayıyı en yakın onluğa yuvarlayınca 70 oluyor. Sayının onlar basamağındaki rakam ile birler basamağındaki rakam aynı. Ana'nın sayısı nedir? (b) Ben bir sayı tutuyor. Sayıyı en yakın onluğa yuvarlayınca 250, en yakın yüzlüğe yuvarlayınca 300 oluyor. Bu sayı hangi sayılar olabilir?
+(a) Ana bir sayı tutuyor. Sayıyı en yakın onluğa yuvarlayınca 70 oluyor. Sayının onlar basamağındaki rakam ile birler basamağındaki rakam aynı. Ana'nın sayısı nedir? (b) Eren bir sayı tutuyor. Sayıyı en yakın onluğa yuvarlayınca 250, en yakın yüzlüğe yuvarlayınca 300 oluyor. Bu sayı hangi sayılar olabilir?
 :::
 
 ::: exercise exr:est-round-twice {level=3}
@@ -72,6 +72,6 @@ Kim 46 ile iki basamaklı bir sayıyı topluyor. Toplam 0 ile bitiyor. İki say�
 
 ## Konuşalım
 
-- Lan şöyle diyor: “Her zaman önce tahmin ederim, bu yüzden hiç hata yapmam.” Haklı mı? Tahmin neyi yakalar, neyi gözden kaçırabilir?
+- Canan şöyle diyor: “Her zaman önce tahmin ederim, bu yüzden hiç hata yapmam.” Haklı mı? Tahmin neyi yakalar, neyi gözden kaçırabilir?
 - Ne zaman en yakın onluğa, ne zaman en yakın yüzlüğe yuvarlarsınız?
 - İnsanlar 45'in 50'ye yukarı yuvarlanmasında neden anlaşmıştır? Aşağı yuvarlanmasında da anlaşabilirler miydi? Ne değişirdi?

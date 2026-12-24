@@ -38,7 +38,7 @@ Burada $n = 4$ olduğundan her üç ayda $\frac{0.04}{4} = 0.01$ oranında faiz 
 :::
 
 ::: pitfall pit:cmpd-rate-per-period (Dönem başına oran)
-Ben, 1000'i yıllık $\%6$ oranla, faiz aylık eklenmek üzere yatırıyor ve bir yıl sonra $1000 \cdot 1.06^{12} \approx 2012.20$ hesaplıyor. Her ay için yıllık oranı kullanmış. Aylık oran $\frac{0.06}{12} = 0.005$ ve tutar $1000 \cdot 1.005^{12} \approx 1061.68$ olur. Cevabın büyüklüğünü kontrol edin: 1000'in $\%6$'sı 60'tır, bu yüzden bir yıl sonraki tutar 1060'a yakın olmalıdır.
+Eren, 1000'i yıllık $\%6$ oranla, faiz aylık eklenmek üzere yatırıyor ve bir yıl sonra $1000 \cdot 1.06^{12} \approx 2012.20$ hesaplıyor. Her ay için yıllık oranı kullanmış. Aylık oran $\frac{0.06}{12} = 0.005$ ve tutar $1000 \cdot 1.005^{12} \approx 1061.68$ olur. Cevabın büyüklüğünü kontrol edin: 1000'in $\%6$'sı 60'tır, bu yüzden bir yıl sonraki tutar 1060'a yakın olmalıdır.
 :::
 
 ## Dönem sayısı arttıkça kazanç artar

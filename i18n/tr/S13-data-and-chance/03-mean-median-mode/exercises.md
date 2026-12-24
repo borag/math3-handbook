@@ -59,7 +59,7 @@ Küçük bir firmada haftada 300 madenî para kazanan 9 işçi ve haftada 2700 m
 :::
 
 ::: exercise exr:mid-two-classes {level=2}
-A sınıfında 20 öğrenci var ve aritmetik ortalama not 70. B sınıfında 30 öğrenci var ve aritmetik ortalama not 60. Ben, 50 öğrencinin tamamının aritmetik ortalamasının $(70 + 60) \div 2 = 65$ olduğunu söylüyor. Doğru aritmetik ortalamayı bulun ve Ben'in hatasını açıklayın.
+A sınıfında 20 öğrenci var ve aritmetik ortalama not 70. B sınıfında 30 öğrenci var ve aritmetik ortalama not 60. Eren, 50 öğrencinin tamamının aritmetik ortalamasının $(70 + 60) \div 2 = 65$ olduğunu söylüyor. Doğru aritmetik ortalamayı bulun ve Eren'in hatasını açıklayın.
 :::
 
 ::: exercise exr:mid-which {level=2}

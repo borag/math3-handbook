@@ -27,11 +27,11 @@ Alan, karelerin sayısıdır. Kareleri taşıdığınızda kaç tane oldukların
 :::
 
 ::: pitfall pit:csq-count-twice (Her kareyi bir kez sayın)
-Lan bir şeklin karelerini önce satır satır sayıyor, sonra ilk sütun boyunca aşağı doğru sayıyor. Köşedeki kareyi iki kez sayıyor ve bir fazla buluyor. Saydığınız her karenin içine bir nokta koyun. Böylece hangi kareleri saydığınızı görürsünüz.
+Canan bir şeklin karelerini önce satır satır sayıyor, sonra ilk sütun boyunca aşağı doğru sayıyor. Köşedeki kareyi iki kez sayıyor ve bir fazla buluyor. Saydığınız her karenin içine bir nokta koyun. Böylece hangi kareleri saydığınızı görürsünüz.
 :::
 
 ::: check chk:csq-same
 1. Alanı 4 kare olan üç farklı şekil çizin.
-2. Bir şekil 2'şer kareden oluşan 3 satırdan oluşuyor. Lan bir kareyi bir satırın sonuna taşıyor. Yeni şeklin alanı kaçtır?
+2. Bir şekil 2'şer kareden oluşan 3 satırdan oluşuyor. Canan bir kareyi bir satırın sonuna taşıyor. Yeni şeklin alanı kaçtır?
 3. Uzun ve ince bir şekil ile bir karenin alanı aynı olabilir mi? Bir örnek verin.
 :::

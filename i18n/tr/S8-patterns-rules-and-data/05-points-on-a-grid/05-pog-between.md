@@ -19,7 +19,7 @@ $(1, 4)$ ve $(5, 4)$ noktaları aynı yatay çizgi üzerindedir. 1 ile 5'in tam 
 :::
 
 ::: pitfall pit:pog-half-square (Yarım yanlış tarafta)
-Ben $(2.5, 1)$'i 2 sağa ve 1.5 yukarıya işaretliyor. Yarım birinci koordinatındır, bu yüzden sağa doğru gidilir. Nokta, sağa doğru 2 ile 3'ün tam ortasında, 1 yukarıdaki çizginin üzerindedir.
+Eren $(2.5, 1)$'i 2 sağa ve 1.5 yukarıya işaretliyor. Yarım birinci koordinatındır, bu yüzden sağa doğru gidilir. Nokta, sağa doğru 2 ile 3'ün tam ortasında, 1 yukarıdaki çizginin üzerindedir.
 :::
 
 ## Oyun: Gizli gemiler
@@ -33,7 +33,7 @@ Her oyuncuya kareli kâğıt ve kalem gerekir. Oyun iki kişiyle oynanır.
 5. Öbür oyuncunun gemilerinin her noktasını ilk vuran oyuncu kazanır.
 
 ::: figure fig:pog-ships {fig=s8-pog-ships width=1}
-Devam eden bir “Gizli gemiler” oyunu. (a) Kim'in kendi gemileri. (b) Kim'in Ben'in gemilerine atışları; isabetler çarpı, ıskalar halka ile gösterilmiş.
+Devam eden bir “Gizli gemiler” oyunu. (a) Kim'in kendi gemileri. (b) Kim'in Eren'in gemilerine atışları; isabetler çarpı, ıskalar halka ile gösterilmiş.
 :::
 
 ::: check chk:pog-between

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben bazı tabaklardaki kurabiyeleri yiyor. @fig:plates-zero tabakları gösteriyor. İlk tabakta 3 kurabiye var. İkinci tabakta 1 kurabiye var. Son tabakta hiç kurabiye yok.
+Eren bazı tabaklardaki kurabiyeleri yiyor. @fig:plates-zero tabakları gösteriyor. İlk tabakta 3 kurabiye var. İkinci tabakta 1 kurabiye var. Son tabakta hiç kurabiye yok.
 
 ::: figure fig:plates-zero {fig=s1-plates-zero width=0.91}
 Üç tabak. Tabaklarda 3 kurabiye, 1 kurabiye ve 0 kurabiye var.
@@ -25,7 +25,7 @@ Bazı çocuklar sıfırın “cevap yok” demek olduğunu düşünür. Öyle de
 :::
 
 ::: check chk:zero-is-none
-1. Lan'ın 2 balonu var. İki balon da uçup gidiyor. Şimdi kaç balonu var?
+1. Canan'ın 2 balonu var. İki balon da uçup gidiyor. Şimdi kaç balonu var?
 2. Sıfırın rakamını yazın.
 3. Odanızda sıfır tane olan bir şeyin adını söyleyin.
 :::

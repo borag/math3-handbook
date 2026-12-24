@@ -91,7 +91,7 @@ $14$, $9$, $0.05$, $\tfrac{3}{7}$ ve $0$.
 :::
 
 ::: solution exr:opp-marbles
-Hatalar Mai için $-8$, Leo için $+11$, Kim için $-3$ ve Ben için $+5$'tir. Mutlak değerleri 8, 11, 3 ve 5'tir. En iyiden en kötüye: Kim, Ben, Mai, Leo.
+Hatalar Mai için $-8$, Leo için $+11$, Kim için $-3$ ve Eren için $+5$'tir. Mutlak değerleri 8, 11, 3 ve 5'tir. En iyiden en kötüye: Kim, Eren, Mai, Leo.
 :::
 
 ::: solution exr:opp-room

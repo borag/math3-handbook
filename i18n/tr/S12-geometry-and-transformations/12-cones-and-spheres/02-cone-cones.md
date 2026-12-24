@@ -54,7 +54,7 @@ Bir koninin yüksekliği 6 cm, hacmi $50\pi\ \text{cm}^3$. O zaman $\frac{1}{3}\
 :::
 
 ::: pitfall pit:cone-third (Üçte birini unutmayın)
-Ben, @ex:cone-sand-pile içindeki kum yığınının hacmini $\pi \times 2^2 \times 1.5 = 6\pi \approx 18.8\ \text{m}^3$ olarak buluyor. $\frac{1}{3}$ çarpanını unutuyor ve bir silindirin hacmini buluyor. Bu, olması gerekenin üç katıdır. Koni ve piramit tepe noktasına doğru daraldığı için aynı tabana sahip silindirden veya prizmadan daha az alır.
+Eren, @ex:cone-sand-pile içindeki kum yığınının hacmini $\pi \times 2^2 \times 1.5 = 6\pi \approx 18.8\ \text{m}^3$ olarak buluyor. $\frac{1}{3}$ çarpanını unutuyor ve bir silindirin hacmini buluyor. Bu, olması gerekenin üç katıdır. Koni ve piramit tepe noktasına doğru daraldığı için aynı tabana sahip silindirden veya prizmadan daha az alır.
 :::
 
 @pit:cyl-diameter içindeki çap tuzağı burada da vardır. Bir problem koninin genişliğini veriyorsa, karesini almadan önce yarıçapı bulmak için onu ikiye bölün.

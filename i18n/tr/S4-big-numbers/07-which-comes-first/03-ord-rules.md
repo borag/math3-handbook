@@ -26,15 +26,15 @@ Bir merdiven olarak işlem önceliği. Birinci basamak parantezdir. İkinci basa
 
 ## Çıkarın, sonra yine çıkarın
 
-Ben'in 20 kartı var. Lan'a 5 kart, sonra Kim'e 3 kart veriyor. Şimdi kaç kartı var? İfade $20 - 5 - 3$ olur. Soldan sağa doğru hesaplayın:
+Eren'in 20 kartı var. Canan'a 5 kart, sonra Kim'e 3 kart veriyor. Şimdi kaç kartı var? İfade $20 - 5 - 3$ olur. Soldan sağa doğru hesaplayın:
 $$20 - 5 - 3 = 15 - 3 = 12.$$
-Ben'in 12 kartı var. @fig:s4-ord-hops içindeki resme bakın. Ben 20'den 5 geri gidiyor ve 15'e varıyor. Sonra 3 geri gidiyor ve 12'ye varıyor.
+Eren'in 12 kartı var. @fig:s4-ord-hops içindeki resme bakın. Eren 20'den 5 geri gidiyor ve 15'e varıyor. Sonra 3 geri gidiyor ve 12'ye varıyor.
 
 ::: figure fig:s4-ord-hops {fig=s4-ord-hops width=0.85}
 20'den geriye iki sıçrama: 5'lik bir sıçramayla 15'e, sonra 3'lük bir sıçramayla 12'ye. 20'den geriye 8'lik tek bir uzun sıçrama da 12'ye varır.
 :::
 
-@fig:s4-ord-hops içindeki uzun sıçrama bir şey daha gösteriyor. Ben toplam $5 + 3 = 8$ kart veriyor ve $20 - 8$ de 12 eder. Bu her zaman böyledir.
+@fig:s4-ord-hops içindeki uzun sıçrama bir şey daha gösteriyor. Eren toplam $5 + 3 = 8$ kart veriyor ve $20 - 8$ de 12 eder. Bu her zaman böyledir.
 
 ::: proposition prop:ord-take-two (İki sayıyı çıkarmak)
 Bir sayıyı çıkarıp sonra bir başkasını çıkarmak, ikisinin toplamını çıkarmakla aynıdır:
@@ -47,16 +47,16 @@ $$a - b - c = a - (b + c).$$
 :::
 
 ::: pitfall pit:ord-add-first (Önce toplamayın)
-Lan $20 - 5 - 3$ işlemini şöyle yapıyor: “$5 - 3 = 2$ ve $20 - 2 = 18$.” Ama onun adımları $20 - (5 - 3)$ ifadesini bulur. Bu başka bir ifadedir. Ben önce 5 kart, sonra 3 kart daha veriyor. 5 kart verip 3 kart geri almıyor. @prop:ord-take-two ile değer $20 - (5 + 3) = 12$ olur. Aynı şekilde $20 - 5 + 3 = 15 + 3 = 18$ olur, $20 - 8 = 12$ olmaz.
+Canan $20 - 5 - 3$ işlemini şöyle yapıyor: “$5 - 3 = 2$ ve $20 - 2 = 18$.” Ama onun adımları $20 - (5 - 3)$ ifadesini bulur. Bu başka bir ifadedir. Eren önce 5 kart, sonra 3 kart daha veriyor. 5 kart verip 3 kart geri almıyor. @prop:ord-take-two ile değer $20 - (5 + 3) = 12$ olur. Aynı şekilde $20 - 5 + 3 = 15 + 3 = 18$ olur, $20 - 8 = 12$ olmaz.
 :::
 
 ## Bölün, sonra çarpın
 
-Aynı kural $\times$ ve $\div$ için de geçerlidir. Ben'in 4 eşit kutuda 24 yumurtası var. 2 kutu alıyor. Kaç yumurta alıyor? İfade $24 \div 4 \times 2$ olur. Soldan sağa doğru hesaplayın:
+Aynı kural $\times$ ve $\div$ için de geçerlidir. Eren'in 4 eşit kutuda 24 yumurtası var. 2 kutu alıyor. Kaç yumurta alıyor? İfade $24 \div 4 \times 2$ olur. Soldan sağa doğru hesaplayın:
 $$24 \div 4 \times 2 = 6 \times 2 = 12.$$
 Her kutuda $24 \div 4 = 6$ yumurta var ve 2 kutuda 12 yumurta var.
 
-Önce çarparsanız $4 \times 2 = 8$ ve $24 \div 8 = 3$ bulursunuz. Bu, başka bir ifade olan $24 \div (4 \times 2)$ ifadesinin değeridir. Bu, hikâyeye uymaz: Ben 3'ten fazla yumurta alıyor.
+Önce çarparsanız $4 \times 2 = 8$ ve $24 \div 8 = 3$ bulursunuz. Bu, başka bir ifade olan $24 \div (4 \times 2)$ ifadesinin değeridir. Bu, hikâyeye uymaz: Eren 3'ten fazla yumurta alıyor.
 
 ::: example ex:ord-same-step (Aynı basamaktaki işaretler)
 Her ifadenin değerini bulun.

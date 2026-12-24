@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan, bir duvardan 1 m uzakta duruyor. Mesafenin yarısını, yani $\frac12$ m yürüyor. Sonra kalan mesafenin yarısını, yani $\frac14$ m yürüyor, sonra yine kalanın yarısını yürüyor ve bu böyle sürüp gidiyor. Her adımdan sonra bir boşluk kalıyor, bu yüzden adımların listesi hiç bitmiyor. Lan toplam ne kadar yürür? Her adım pozitif bir uzunluk ekler ve sonsuz sayıda adım vardır. Toplam sonlu bir sayı olabilir mi?
+Canan, bir duvardan 1 m uzakta duruyor. Mesafenin yarısını, yani $\frac12$ m yürüyor. Sonra kalan mesafenin yarısını, yani $\frac14$ m yürüyor, sonra yine kalanın yarısını yürüyor ve bu böyle sürüp gidiyor. Her adımdan sonra bir boşluk kalıyor, bu yüzden adımların listesi hiç bitmiyor. Canan toplam ne kadar yürür? Her adım pozitif bir uzunluk ekler ve sonsuz sayıda adım vardır. Toplam sonlu bir sayı olabilir mi?
 
 ::: figure fig:inf-opening {fig=s20-inf-opening width=0.38}
 Alanı 1 olan bir kare. Karenin yarısı koyu, sonra kalanın yarısı, sonra yine kalanın yarısı. $\frac12, \frac14, \frac18, \dots$ parçaları karenin gitgide daha büyük bir kısmını doldurur ve her seferinde daha küçük bir boşluk kalır.

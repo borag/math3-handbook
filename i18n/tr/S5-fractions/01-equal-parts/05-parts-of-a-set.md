@@ -23,11 +23,11 @@ Bir kesir, bir nesne grubunun bir parçasını da adlandırabilir. @fig:parts-se
 Bir nesne grubunda eşit parçalardaki nesne sayısı aynıdır. Büyüklüğü ölçmek yerine nesneleri sayarız.
 
 ::: example ex:parts-class (Bir sınıfın bir parçası)
-Ben'in sınıfında 10 çocuk var. Bunların 7'si okula yürüyerek gidiyor, 3'ü otobüsle geliyor. Sınıfın kesir olarak ne kadarı okula yürüyerek gidiyor? Bütün, 10 çocuklu sınıftır. Her çocuk sınıfın $\frac{1}{10}$'idir. 7 çocuk yürüyerek gidiyor, yani sınıfın $\frac{7}{10}$'si okula yürüyerek gidiyor. Sınıfın geri kalan $\frac{3}{10}$'ü otobüsle geliyor.
+Eren'in sınıfında 10 çocuk var. Bunların 7'si okula yürüyerek gidiyor, 3'ü otobüsle geliyor. Sınıfın kesir olarak ne kadarı okula yürüyerek gidiyor? Bütün, 10 çocuklu sınıftır. Her çocuk sınıfın $\frac{1}{10}$'idir. 7 çocuk yürüyerek gidiyor, yani sınıfın $\frac{7}{10}$'si okula yürüyerek gidiyor. Sınıfın geri kalan $\frac{3}{10}$'ü otobüsle geliyor.
 :::
 
 ::: example ex:parts-apples (Aynı sayı, farklı büyüklük)
-Kim'in 2 büyük ve 2 küçük elması var. Lan'a 2 elma veriyor. Elmaların yarısını mı vermiş oldu? 4 elmanın 2'sini verdi, yani sayıya göre elmaların $\frac{2}{4}$'sini verdi. Ama 2 büyük elmayı verdiyse, Lan yiyecek meyvenin yarısından fazlasını almış olur. “Elmaların yarısı” dediğimizde elmaları sayarız. “Meyvenin yarısı” dediğimizde meyvenin miktarını ölçeriz. Bütünün ne olduğunu her zaman söyleyin.
+Kim'in 2 büyük ve 2 küçük elması var. Canan'a 2 elma veriyor. Elmaların yarısını mı vermiş oldu? 4 elmanın 2'sini verdi, yani sayıya göre elmaların $\frac{2}{4}$'sini verdi. Ama 2 büyük elmayı verdiyse, Canan yiyecek meyvenin yarısından fazlasını almış olur. “Elmaların yarısı” dediğimizde elmaları sayarız. “Meyvenin yarısı” dediğimizde meyvenin miktarını ölçeriz. Bütünün ne olduğunu her zaman söyleyin.
 :::
 
 ::: pitfall pit:set-not-equal-groups (Önce eşit gruplar yapın)

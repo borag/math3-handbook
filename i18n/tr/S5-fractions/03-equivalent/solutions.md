@@ -81,7 +81,7 @@ $\frac{9}{12}$. En sade biçimde $\frac{3}{4}$'tür. Diğerlerinin hepsi $\frac{
 :::
 
 ::: solution exr:equiv-pizza-party
-Lan, bir pizzanın $\frac{2}{8} = \frac{1}{4}$ kadarını yer. On ikide birlerle $\frac{1}{4} = \frac{3}{12}$ olur. Yani Ben'in 3 dilim yemesi gerekir.
+Canan, bir pizzanın $\frac{2}{8} = \frac{1}{4}$ kadarını yer. On ikide birlerle $\frac{1}{4} = \frac{3}{12}$ olur. Yani Eren'in 3 dilim yemesi gerekir.
 :::
 
 ::: solution exr:equiv-add-one

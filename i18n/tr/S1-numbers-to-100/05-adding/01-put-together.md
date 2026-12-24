@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-İki grubu bir araya getirip hepsinin kaç tane olduğunu bulmaya **toplamak** denir. Hepsindeki nesnelerin sayısına **toplam** denir. Lan ile Ben elmalarını bir araya getirdiğinde 4 ile 3'ü toplarlar. Toplam 7'dir.
+İki grubu bir araya getirip hepsinin kaç tane olduğunu bulmaya **toplamak** denir. Hepsindeki nesnelerin sayısına **toplam** denir. Canan ile Eren elmalarını bir araya getirdiğinde 4 ile 3'ü toplarlar. Toplam 7'dir.
 
 Bunu şöyle yazarız:
 
@@ -21,7 +21,7 @@ Bunu “dört artı üç eşittir yedi” diye okuruz. $+$ işareti **artı işa
 :::
 
 ::: example ex:add-two-and-five (İki ile beş)
-Ben'in 2 kırmızı arabası ve 5 mavi arabası var. Kaç arabası var? Bir onluk çerçeveye 2 pul ile 5 pul koyun. Üst sıra dolar ve 2 pul daha kalır: bu 7 eder. Demek ki $2 + 5 = 7$.
+Eren'in 2 kırmızı arabası ve 5 mavi arabası var. Kaç arabası var? Bir onluk çerçeveye 2 pul ile 5 pul koyun. Üst sıra dolar ve 2 pul daha kalır: bu 7 eder. Demek ki $2 + 5 = 7$.
 :::
 
 ::: check chk:put-together

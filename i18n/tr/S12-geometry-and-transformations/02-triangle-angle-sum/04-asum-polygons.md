@@ -71,7 +71,7 @@ Aynı denklem $180n - 360 = 100n$ verir, yani $80n = 360$ ve $n = 4.5$ olur. Bir
 :::
 
 ::: pitfall pit:asum-n-triangles (Çok fazla üçgen)
-Ben, altıgenin 6 köşesi olduğunu, bu yüzden 6 üçgene ayrıldığını söylüyor. O zaman açılarının toplamı $6 \times 180^\circ = 1080^\circ$ olurmuş. Bu yanlıştır. Bir köşeden çıkan köşegenler yalnızca $6 - 2 = 4$ üçgen yapar, çünkü köşenin kendisine ve iki komşusuna köşegen gitmez. İçerideki bir noktadan keserseniz gerçekten 6 üçgen elde edersiniz. Ama bu noktanın çevresindeki açıların toplamı $360^\circ$ eder ve bunlar altıgenin açıları değildir. İki yol da $720^\circ$ verir.
+Eren, altıgenin 6 köşesi olduğunu, bu yüzden 6 üçgene ayrıldığını söylüyor. O zaman açılarının toplamı $6 \times 180^\circ = 1080^\circ$ olurmuş. Bu yanlıştır. Bir köşeden çıkan köşegenler yalnızca $6 - 2 = 4$ üçgen yapar, çünkü köşenin kendisine ve iki komşusuna köşegen gitmez. İçerideki bir noktadan keserseniz gerçekten 6 üçgen elde edersiniz. Ama bu noktanın çevresindeki açıların toplamı $360^\circ$ eder ve bunlar altıgenin açıları değildir. İki yol da $720^\circ$ verir.
 :::
 
 ## İçe doğru bakan bir köşe

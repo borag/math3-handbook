@@ -64,7 +64,7 @@ Tuan, $x + 2y = 7$, $3x - y = 7$ sisteminden $x$'i yok etmek istiyor. İkinci de
 :::
 
 ::: pitfall pit:elm-both-sides (İki tarafı da çarpın)
-Lan, $3x - y = 7$ denklemini 2 ile çarpıyor ve $6x - 2y = 7$ yazıyor. Sol tarafı çarptı ama sağ tarafı çarpmadı. Yeni denklem $6x - 2y = 14$ olmalıdır. Denklemin her terimini, iki tarafta da çarpın.
+Canan, $3x - y = 7$ denklemini 2 ile çarpıyor ve $6x - 2y = 7$ yazıyor. Sol tarafı çarptı ama sağ tarafı çarpmadı. Yeni denklem $6x - 2y = 14$ olmalıdır. Denklemin her terimini, iki tarafta da çarpın.
 :::
 
 ::: check chk:elm-multiply

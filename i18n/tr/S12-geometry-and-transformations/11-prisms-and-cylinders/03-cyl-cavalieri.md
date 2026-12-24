@@ -53,7 +53,7 @@ Bir tahta blok eğik bir prizmadır. Her ucu 4 cm × 3 cm bir dikdörtgendir ve 
 :::
 
 ::: pitfall pit:cyl-slant-length (Eğik ayrıt yükseklik değildir)
-@ex:cyl-leaning-block içinde Ben, $12 \times 10 = 120\ \text{cm}^3$ hesaplar. Eğik bir ayrıtın uzunluğunu yükseklik olarak kullanır. Oysa blok, her biri $12\ \text{cm}^2$ olan ince dikdörtgenlerden oluşan itilmiş bir destedir ve deste yalnızca 8 cm yüksekliğindedir. Hacim $96\ \text{cm}^3$'tür.
+@ex:cyl-leaning-block içinde Eren, $12 \times 10 = 120\ \text{cm}^3$ hesaplar. Eğik bir ayrıtın uzunluğunu yükseklik olarak kullanır. Oysa blok, her biri $12\ \text{cm}^2$ olan ince dikdörtgenlerden oluşan itilmiş bir destedir ve deste yalnızca 8 cm yüksekliğindedir. Hacim $96\ \text{cm}^3$'tür.
 :::
 
 İlke, her yükseklikte eşit alan ister. Eşit tabanlar ve eşit yükseklikler yetmez.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın uçurtmasının, bir kitap sayfasının ve uzun bir tepsiden kesilmiş bir dilim kekin dört kenarı vardır. Bu kısımda dört kenarlı şekillere ad vereceksiniz. Onları paralel kenarlarına ve eşit kenarlarına göre ayıracaksınız.
+Canan'ın uçurtmasının, bir kitap sayfasının ve uzun bir tepsiden kesilmiş bir dilim kekin dört kenarı vardır. Bu kısımda dört kenarlı şekillere ad vereceksiniz. Onları paralel kenarlarına ve eşit kenarlarına göre ayıracaksınız.
 
 ## Dört kenar
 
@@ -46,7 +46,7 @@ AC doğru parçasını çizin. Paralelkenarı ABC ve CDA üçgenlerine böler. A
 - **Eşkenar dörtgen**, dört kenarı eşit olan bir dörtgendir.
 - **Deltoit**, iki çift eşit kenarı olan ve her çiftin iki kenarının yan yana olduğu bir dörtgendir.
 
-Lan'ın @fig:shp-opening içindeki uçurtmasının üstte yan yana iki kısa kenarı, altta yan yana iki uzun kenarı vardır. Bu yüzden bir deltoittir. İngilizcede deltoidin adı “kite”, yani uçurtmadır: oyuncak adını bu şekilden alır. Eşkenar dörtgen, yana doğru itilmiş bir kareye benzer.
+Canan'ın @fig:shp-opening içindeki uçurtmasının üstte yan yana iki kısa kenarı, altta yan yana iki uzun kenarı vardır. Bu yüzden bir deltoittir. İngilizcede deltoidin adı “kite”, yani uçurtmadır: oyuncak adını bu şekilden alır. Eşkenar dörtgen, yana doğru itilmiş bir kareye benzer.
 
 ::: example ex:shp-name-the-shape (Şekle ad verin)
 Bir karonun dört kenarı 3 cm'dir ve açılarından hiçbiri dik açı değildir. Dört kenarı da eşit olduğu için karo bir eşkenar dörtgendir. Kare değildir, çünkü kare için dik açılar gerekir.

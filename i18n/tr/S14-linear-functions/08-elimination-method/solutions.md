@@ -52,7 +52,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:elm-error
-Lan $3y - y$ yazdı, ama $-y$'yi çıkarıyor, bu yüzden sonuç $3y - (-y) = 4y$ olur. Doğru denklem $4y = 12$'dir, yani $y = 3$. Sonra $2x - 3 = 1$, yani $x = 2$. Kontrol: $4 + 9 = 13$.
+Canan $3y - y$ yazdı, ama $-y$'yi çıkarıyor, bu yüzden sonuç $3y - (-y) = 4y$ olur. Doğru denklem $4y = 12$'dir, yani $y = 3$. Sonra $2x - 3 = 1$, yani $x = 2$. Kontrol: $4 + 9 = 13$.
 :::
 
 ::: solution exr:elm-cases1

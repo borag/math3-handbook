@@ -150,9 +150,9 @@ Kontrol: $((-48) \div 6) \div (-2) = (-8) \div (-2) = 4$. Ayrıca $6 \times (-2)
 :::
 
 ::: solution exr:idv-zero-over-zero
-Ana, $a \div a = 1$ kuralını kullanıyor. Bu kural yalnızca $a$ 0 olmadığında geçerlidir, çünkü o zaman $1 \times a = a$ olur ve başka hiçbir sayı uymaz. Ben, $0 \div b = 0$ kuralını kullanıyor; bu kural da yalnızca $b$ 0 olmadığında geçerlidir.
+Ana, $a \div a = 1$ kuralını kullanıyor. Bu kural yalnızca $a$ 0 olmadığında geçerlidir, çünkü o zaman $1 \times a = a$ olur ve başka hiçbir sayı uymaz. Eren, $0 \div b = 0$ kuralını kullanıyor; bu kural da yalnızca $b$ 0 olmadığında geçerlidir.
 
-$0 \div 0$ için “hangi sayının 0 ile çarpımı 0 eder?” diye sorun. 1 sayısı kontrolü geçer, çünkü $1 \times 0 = 0$. 0 da geçer. 7 de, diğer her sayı da geçer. Bir bölüm, kontrolü geçen tek sayı olmalıdır. Burada ise kontrolü geçen sayı tek değildir, bu yüzden $0 \div 0$ işleminin değeri yoktur. Ana ile Ben, kontrolü geçen birçok sayıdan birini seçiyor, ama bu sayıyı öbürlerine tercih etmek için bir nedenleri yok.
+$0 \div 0$ için “hangi sayının 0 ile çarpımı 0 eder?” diye sorun. 1 sayısı kontrolü geçer, çünkü $1 \times 0 = 0$. 0 da geçer. 7 de, diğer her sayı da geçer. Bir bölüm, kontrolü geçen tek sayı olmalıdır. Burada ise kontrolü geçen sayı tek değildir, bu yüzden $0 \div 0$ işleminin değeri yoktur. Ana ile Eren, kontrolü geçen birçok sayıdan birini seçiyor, ama bu sayıyı öbürlerine tercih etmek için bir nedenleri yok.
 :::
 
 ::: hint exr:idv-shift

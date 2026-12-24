@@ -20,12 +20,12 @@ reviewed_by: ""
 
 ::: answer chk:bar-compare
 1. Kırmızı trenin şeridi daha uzundur. Fark $94 - 58 = 36$ koltuktur.
-2. Lan'ın daha çok pulu var, bu yüzden onun şeridi daha uzundur: $230 + 45 = 275$ pul.
-3. Kim'in puanı daha çok, bu yüzden Ben'in şeridi daha kısadır: $512 - 87 = 425$ puan.
+2. Canan'ın daha çok pulu var, bu yüzden onun şeridi daha uzundur: $230 + 45 = 275$ pul.
+3. Kim'in puanı daha çok, bu yüzden Eren'in şeridi daha kısadır: $512 - 87 = 425$ puan.
 :::
 
 ::: answer chk:bar-two-steps
-1. Teker teker: $500 - 150 = 350$ ve $350 - 220 = 130$. İkisi birlikte: $150 + 220 = 370$ ve $500 - 370 = 130$. Ben'in 130 puanı var.
+1. Teker teker: $500 - 150 = 350$ ve $350 - 220 = 130$. İkisi birlikte: $150 + 220 = 370$ ve $500 - 370 = 130$. Eren'in 130 puanı var.
 2. Adım 1: çiftlikte $128 + 45 = 173$ ördek var. Adım 2: çiftlikte toplam $128 + 173 = 301$ tavuk ve ördek var.
 3. Adım 1: $63 - 18 = 45$ kitap. Adım 2: $45 + 27 = 72$ kitap.
 :::
@@ -45,7 +45,7 @@ Bütün 250, bir parça 136 ve sarı parça eksik. $250 - 136 = 114$ sarı şeke
 :::
 
 ::: solution exr:bar-compare
-Lan'ın şeridi daha uzundur. Fark $84 - 59 = 25$ puandır.
+Canan'ın şeridi daha uzundur. Fark $84 - 59 = 25$ puandır.
 :::
 
 ::: solution exr:bar-match
@@ -53,7 +53,7 @@ Lan'ın şeridi daha uzundur. Fark $84 - 59 = 25$ puandır.
 :::
 
 ::: solution exr:bar-add-or-take
-(a) Çıkarın. Bütün 70, bir parça Ben'in elinde tuttuğu 42 çıkartma ve verdiği parça eksik: $70 - 42 = 28$. (b) Toplayın. Lan'ın şeridi, Kim'in 38 boncuğu ve 25 fazlasıdır: $38 + 25 = 63$.
+(a) Çıkarın. Bütün 70, bir parça Eren'in elinde tuttuğu 42 çıkartma ve verdiği parça eksik: $70 - 42 = 28$. (b) Toplayın. Canan'ın şeridi, Kim'in 38 boncuğu ve 25 fazlasıdır: $38 + 25 = 63$.
 :::
 
 ::: solution exr:bar-facts
@@ -77,11 +77,11 @@ Adım 1: Kim'in $145 - 60 = 85$ çıkartması var. Adım 2: ikisinin birlikte $1
 :::
 
 ::: solution exr:bar-own-story
-Birçok hikâye uyar. (a) Örneğin: “Bir ağaçta 90 elma var. 35'i yeşil, kalanı kırmızı. Kaçı kırmızı?” Cevap $90 - 35 = 55$. (b) Örneğin: “Ben kapıya 70 adım uzakta, Kim 45 adım uzakta. Ben'in kaç adım daha atması gerekir?” Cevap $70 - 45 = 25$. (c) Örneğin: “Lan'ın birkaç kalemi var. Ben ona 25 kalem daha veriyor ve şimdi 60 kalemi oluyor. Başta kaç kalemi vardı?” Cevap $60 - 25 = 35$.
+Birçok hikâye uyar. (a) Örneğin: “Bir ağaçta 90 elma var. 35'i yeşil, kalanı kırmızı. Kaçı kırmızı?” Cevap $90 - 35 = 55$. (b) Örneğin: “Eren kapıya 70 adım uzakta, Kim 45 adım uzakta. Eren'in kaç adım daha atması gerekir?” Cevap $70 - 45 = 25$. (c) Örneğin: “Canan'ın birkaç kalemi var. Eren ona 25 kalem daha veriyor ve şimdi 60 kalemi oluyor. Başta kaç kalemi vardı?” Cevap $60 - 25 = 35$.
 :::
 
 ::: solution exr:bar-three-children
-Adım 1: Ben'in $62 - 15 = 47$ bilyesi var. Adım 2: Lan ve Ben'in birlikte $62 + 47 = 109$ bilyesi var. Adım 3: bütün 150, bu yüzden Kim'in $150 - 109 = 41$ bilyesi var. Kontrol edin: $62 + 47 + 41 = 150$.
+Adım 1: Eren'in $62 - 15 = 47$ bilyesi var. Adım 2: Canan ve Eren'in birlikte $62 + 47 = 109$ bilyesi var. Adım 3: bütün 150, bu yüzden Kim'in $150 - 109 = 41$ bilyesi var. Kontrol edin: $62 + 47 + 41 = 150$.
 :::
 
 ::: solution exr:bar-two-numbers
@@ -89,7 +89,7 @@ Küçük sayı için bir şerit çizin. Büyük sayının şeridi, küçük say�
 :::
 
 ::: solution exr:bar-fix-ben
-Kim'in daha çok kartı var, bu yüzden Kim'in şeridi daha uzundur: Lan'ın sayısı ve 28 fazlası. Ben topladı, ama Lan'ın sayısı daha kısa şerittir. Doğru cevap $75 - 28 = 47$ karttır. Kontrol edin: $47 + 28 = 75$.
+Kim'in daha çok kartı var, bu yüzden Kim'in şeridi daha uzundur: Canan'ın sayısı ve 28 fazlası. Eren topladı, ama Canan'ın sayısı daha kısa şerittir. Doğru cevap $75 - 28 = 47$ karttır. Kontrol edin: $47 + 28 = 75$.
 :::
 
 ::: solution exr:bar-start-missing

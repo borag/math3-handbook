@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan kare karolarla artı şekilleri yapıyor. Her artının ortasında bir karo ve dört kolu var. @fig:grw-opening Lan'ın ilk üç artısını gösteriyor. Lan, “Her artı kendinden öncekinden daha büyük” diyor. “10 numaralı artı için kaç karo gerekir? Benim yalnızca 30 karom var.”
+Canan kare karolarla artı şekilleri yapıyor. Her artının ortasında bir karo ve dört kolu var. @fig:grw-opening Canan'ın ilk üç artısını gösteriyor. Canan, “Her artı kendinden öncekinden daha büyük” diyor. “10 numaralı artı için kaç karo gerekir? Benim yalnızca 30 karom var.”
 
 ::: figure fig:grw-opening {fig=s8-grw-opening width=1}
-Lan'ın karolardan artıları: 1. adım, 2. adım ve 3. adım. 10. adım nasıl görünür?
+Canan'ın karolardan artıları: 1. adım, 2. adım ve 3. adım. 10. adım nasıl görünür?
 :::
 
 Bölüm 1'deki örüntüler tekrarlıyordu. Bu örüntüler ise büyüyor: her adımda kendinden önceki adımdan daha çok karo var. Bu bölümde büyüyen örüntüler kuracak ve her adımın nasıl yapıldığını görmeyi öğreneceksiniz. Sonra 10. adımı ya da 50. adımı kurmadan bulabileceksiniz.

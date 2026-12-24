@@ -58,7 +58,7 @@ Aralarında $1^\circ$ açı olan 10 cm'lik iki kol. Sağdaki daire uzak uçları
 :::
 
 ::: pitfall pit:prot-long-arms (Uzun kollar büyük açı yapmaz)
-Ben, açılış hikâyesindeki A açısının kolları daha uzun olduğu için daha büyük olduğunu söylüyor. Ama bir açının kollarını istediğimiz kadar uzun yapabiliriz. Aralarındaki dönüş aynı kalır. A açısı $35^\circ$, B açısı $60^\circ$'dir, bu yüzden büyük olan B açısıdır. $60 - 35 = 25$ derece daha büyüktür.
+Eren, açılış hikâyesindeki A açısının kolları daha uzun olduğu için daha büyük olduğunu söylüyor. Ama bir açının kollarını istediğimiz kadar uzun yapabiliriz. Aralarındaki dönüş aynı kalır. A açısı $35^\circ$, B açısı $60^\circ$'dir, bu yüzden büyük olan B açısıdır. $60 - 35 = 25$ derece daha büyüktür.
 :::
 
 ::: check chk:prot-degrees

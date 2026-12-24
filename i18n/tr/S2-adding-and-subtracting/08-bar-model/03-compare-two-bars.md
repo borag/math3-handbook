@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın 132 kartı var, Ben'in 87 kartı var. Lan'ın kartı Ben'inkinden kaç fazla? Bu hikâyede bütün yok. Karşılaştırılacak iki sayı var. O hâlde @fig:bar-compare içindeki gibi, biri diğerinin altında olacak şekilde iki şerit çizin ve ikisini de aynı yerden başlatın. Lan'ın şeridi daha uzundur. Lan'ın şeridinin, Ben'in şeridinin sonundan taşan kısmı farktır.
+Canan'ın 132 kartı var, Eren'in 87 kartı var. Canan'ın kartı Eren'inkinden kaç fazla? Bu hikâyede bütün yok. Karşılaştırılacak iki sayı var. O hâlde @fig:bar-compare içindeki gibi, biri diğerinin altında olacak şekilde iki şerit çizin ve ikisini de aynı yerden başlatın. Canan'ın şeridi daha uzundur. Canan'ın şeridinin, Eren'in şeridinin sonundan taşan kısmı farktır.
 
 ::: figure fig:bar-compare {fig=s2-bar-compare width=0.8}
-Lan'ın 132 kartı, Ben'in 87 kartı var. İki şerit aynı yerden başlar. Kesikli parça, Lan'ın kaç kartının fazla olduğunu gösterir.
+Canan'ın 132 kartı, Eren'in 87 kartı var. İki şerit aynı yerden başlar. Kesikli parça, Canan'ın kaç kartının fazla olduğunu gösterir.
 :::
 
-Lan'ın şeridine bakın. Şerit iki parçadan oluşur: Ben'in şeridi kadar uzun bir parça, yani 87, ve fark. Demek ki fark eksik bir parçadır ve çıkarırsınız: $132 - 87 = 45$. Lan'ın Ben'den 45 kartı fazladır. Ben'in Lan'dan 45 kartı az olduğunu da söyleyebilirsiniz.
+Canan'ın şeridine bakın. Şerit iki parçadan oluşur: Eren'in şeridi kadar uzun bir parça, yani 87, ve fark. Demek ki fark eksik bir parçadır ve çıkarırsınız: $132 - 87 = 45$. Canan'ın Eren'den 45 kartı fazladır. Eren'in Canan'dan 45 kartı az olduğunu da söyleyebilirsiniz.
 
 ::: proposition prop:bar-compare (İki şerit)
 İki şerit; büyük bir sayıyı, küçük bir sayıyı ve bunların farkını gösterir. Küçük sayı ile fark birlikte büyük sayıyı oluşturur. O hâlde:
@@ -26,14 +26,14 @@ Lan'ın şeridine bakın. Şerit iki parçadan oluşur: Ben'in şeridi kadar uzu
 Uzun şeridi kısa şeridin bittiği yerden kesin. İlk parça kısa şerit kadar uzundur, ikinci parça ise farktır. Böylece uzun şerit, iki parçalı bir bütündür: küçük sayı ve fark. O zaman bu üç kural, bütün ile eksik parça kurallarıdır (@prop:bar-whole, @prop:bar-part).
 :::
 
-Bu bölümün başındaki hikâye, iki şeritli bir hikâyedir. Lan'ın 52 kartı var ve fark 17. Lan'ın kartı daha fazla, yani 52 büyük sayıdır. Ben'in sayısı küçük sayıdır: $52 - 17 = 35$.
+Bu bölümün başındaki hikâye, iki şeritli bir hikâyedir. Canan'ın 52 kartı var ve fark 17. Canan'ın kartı daha fazla, yani 52 büyük sayıdır. Eren'in sayısı küçük sayıdır: $52 - 17 = 35$.
 
 ::: pitfall pit:bar-fewer-add (“Az” sözcüğü çıkarmak demek değildir)
-İşte bir hikâye. “Kim'in kartı Ben'inkinden 25 az. Kim'in 60 kartı var. Ben'in kaç kartı var?” Ben “az” sözcüğünü görüyor ve çıkarıyor: $60 - 25 = 35$. Ama Kim'in kartı daha az, yani Ben'in kartı Kim'inkinden fazladır. @fig:bar-fewer içindeki gibi şeritleri çizin. Ben'in şeridi daha uzundur. Kim'in 60 kartı ile 25 kart birlikte bu şeridi oluşturur. Demek ki Ben'in $60 + 25 = 85$ kartı var.
+İşte bir hikâye. “Kim'in kartı Eren'inkinden 25 az. Kim'in 60 kartı var. Eren'in kaç kartı var?” Eren “az” sözcüğünü görüyor ve çıkarıyor: $60 - 25 = 35$. Ama Kim'in kartı daha az, yani Eren'in kartı Kim'inkinden fazladır. @fig:bar-fewer içindeki gibi şeritleri çizin. Eren'in şeridi daha uzundur. Kim'in 60 kartı ile 25 kart birlikte bu şeridi oluşturur. Demek ki Eren'in $60 + 25 = 85$ kartı var.
 :::
 
 ::: figure fig:bar-fewer {fig=s2-bar-fewer width=0.8}
-Kim'in kartı Ben'inkinden 25 az ve Kim'in 60 kartı var. Ben'in şeridi 25 daha uzundur.
+Kim'in kartı Eren'inkinden 25 az ve Kim'in 60 kartı var. Eren'in şeridi 25 daha uzundur.
 :::
 
 ::: example ex:bar-old-trees (Kaç yıl daha yaşlı?)
@@ -44,6 +44,6 @@ Farkı bulmak için küçük sayıdan ileriye doğru da sayabilirsiniz (@sec:cou
 
 ::: check chk:bar-compare
 1. Kırmızı trenin 94 koltuğu, mavi trenin 58 koltuğu var. İki şerit çizin. Kırmızı trenin kaç koltuğu fazla?
-2. Ben'in 230 pulu var. Lan'ın pulu Ben'inkinden 45 fazla. Lan'ın kaç pulu var?
-3. Kim 512 puan alıyor. Bu, Ben'in puanından 87 fazla. Ben kaç puan alıyor?
+2. Eren'in 230 pulu var. Canan'ın pulu Eren'inkinden 45 fazla. Canan'ın kaç pulu var?
+3. Kim 512 puan alıyor. Bu, Eren'in puanından 87 fazla. Eren kaç puan alıyor?
 :::

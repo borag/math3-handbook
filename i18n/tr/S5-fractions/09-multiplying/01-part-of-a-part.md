@@ -6,17 +6,17 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın bir çikolatanın yarısı var. Parçasının yarısını Ben'e veriyor. Ben, bütün çikolatanın ne kadarını alır?
+Canan'ın bir çikolatanın yarısı var. Parçasının yarısını Eren'e veriyor. Eren, bütün çikolatanın ne kadarını alır?
 
 ## Yarının yarısı
 
-@fig:mul-half-of-half içindeki resme bakın. (a)'da çikolata 2 eşit parçaya bölünmüş ve Lan'ın bunlardan biri var. (b)'de Lan kendi yarısını 2 eşit parçaya bölüyor. Şimdi çikolata 4 eşit parçadan oluşuyor ve Ben'in parçası bunlardan biri.
+@fig:mul-half-of-half içindeki resme bakın. (a)'da çikolata 2 eşit parçaya bölünmüş ve Canan'ın bunlardan biri var. (b)'de Canan kendi yarısını 2 eşit parçaya bölüyor. Şimdi çikolata 4 eşit parçadan oluşuyor ve Eren'in parçası bunlardan biri.
 
 ::: figure fig:mul-half-of-half {fig=s5-mul-half-of-half width=0.95}
 (a) İkiye bölünmüş bir çikolata. Bir yarısı boyalı. (b) Boyalı yarı 2 eşit parçaya bölünmüş. Bunlardan biri taralı. Bu, çikolatanın $\frac{1}{4}$'idir.
 :::
 
-Demek ki $\frac{1}{2}$'in $\frac{1}{2}$'i $\frac{1}{4}$'dir. Ben çikolatanın dörtte birini alır.
+Demek ki $\frac{1}{2}$'in $\frac{1}{2}$'i $\frac{1}{4}$'dir. Eren çikolatanın dörtte birini alır.
 
 ## Üçte birin yarısı
 

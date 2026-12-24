@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başında Ben, kalemleri bir uçtan karşılaştırıyor ve yanılıyor.
+- Bölümün başında Eren, kalemleri bir uçtan karşılaştırıyor ve yanılıyor.
 - Uzunlukları karşılaştırmak için uçları bir yanda hizalayın. Daha ileri giden şey daha uzundur.
 - Bir şey ikinci bir şeyden daha uzunsa ve ikinci şey üçüncü bir şeyden daha uzunsa, birinci şey üçüncü şeyden daha uzundur (@prop:longer-chain).
 - Bir uzunluğu ölçmek için birimleri uç uca, boşluk bırakmadan ve üst üste bindirmeden dizin ve sayın. İki uzunluğu aynı birimle karşılaştırın.

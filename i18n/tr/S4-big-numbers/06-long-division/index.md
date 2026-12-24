@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Okul kütüphanesine 936 yeni kitap geldi. Kitaplar okulun 6 sınıfına gidecek ve her sınıf aynı sayıda kitap alacak. Lan, “Her sınıf kaç kitap alır?” diye soruyor.
+Okul kütüphanesine 936 yeni kitap geldi. Kitaplar okulun 6 sınıfına gidecek ve her sınıf aynı sayıda kitap alacak. Canan, “Her sınıf kaç kitap alır?” diye soruyor.
 
-Ben hızlı düşünüyor. “Her sınıf 100 kitap alır,” diyor. “Bu 600 kitap eder ve 336 kitap kalır.” Şimdiye kadar haklı ama 336 kitapla ne yapacağını bilmiyor.
+Eren hızlı düşünüyor. “Her sınıf 100 kitap alır,” diyor. “Bu 600 kitap eder ve 336 kitap kalır.” Şimdiye kadar haklı ama 336 kitapla ne yapacağını bilmiyor.
 
 Kim onluk taban blokları alıyor: 9 yüzlük, 3 onluk ve 6 birlik. Her sınıf için bir tane olmak üzere 6 tepsi koyuyor ve blokları paylaştırıyor. Sonunda her tepside 1 yüzlük, 5 onluk ve 6 birlik oluyor, @fig:s4-ldiv-opening içindeki gibi. “Her sınıf 156 kitap alır,” diyor.
 
@@ -16,9 +16,9 @@ Kim onluk taban blokları alıyor: 9 yüzlük, 3 onluk ve 6 birlik. Her sınıf 
 6 tepsiye paylaştırılan, onluk taban bloklarıyla gösterilmiş 936. Her tepside 1 yüzlük, 5 onluk ve 6 birlik var, bu da 156 eder.
 :::
 
-Lan cevabı Bölüm 5'teki alt alta çarpmayla kontrol ediyor: $156 \times 6 = 936$. Demek ki eksik de yok, artan da yok.
+Canan cevabı Bölüm 5'teki alt alta çarpmayla kontrol ediyor: $156 \times 6 = 936$. Demek ki eksik de yok, artan da yok.
 
-Ben'in yolu iyi bir başlangıçtı. Her sınıfa 100 kitap verdi, sonra 50 kitap daha, sonra 6 kitap daha verebildi. Kim'in blokları da aynı işi yapıyor, her seferinde bir basamak. Bu bölümde Kim'in paylaştırmasını kâğıda yazmayı öğreneceksiniz. Bu yazılı yol 936 kitap için de işe yarar, $9072$ kitap için de.
+Eren'in yolu iyi bir başlangıçtı. Her sınıfa 100 kitap verdi, sonra 50 kitap daha, sonra 6 kitap daha verebildi. Kim'in blokları da aynı işi yapıyor, her seferinde bir basamak. Bu bölümde Kim'in paylaştırmasını kâğıda yazmayı öğreneceksiniz. Bu yazılı yol 936 kitap için de işe yarar, $9072$ kitap için de.
 
 ## Hedefler
 

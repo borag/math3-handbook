@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başında Lan'ın 52 çubuğu var ve Kim'e 17 çubuk veriyor. Bir deste açıyor, böylece 4 destesi ve 12 tek çubuğu oluyor. Sonra 1 deste ve 7 çubuk veriyor, geriye 35 çubuk kalıyor.
+- Bölümün başında Canan'ın 52 çubuğu var ve Kim'e 17 çubuk veriyor. Bir deste açıyor, böylece 4 destesi ve 12 tek çubuğu oluyor. Sonra 1 deste ve 7 çubuk veriyor, geriye 35 çubuk kalıyor.
 - Üstteki sayının her rakamı yeterince büyükse basamak basamak çıkarın: birlikleri birliklerden, onlukları onluklardan ve yüzlükleri yüzlüklerden (@prop:brk-place-by-place).
 - Önce birliklere bakın. Birlikler yetmiyorsa bir onluğu on birliğe bozun. Üstteki sayı aynı kalır (@prop:brk-break-ten-to-subtract).
 - Onluk bozmaya eskiden “komşudan onluk almak” da denirdi. Ama hiçbir şey geri verilmez.

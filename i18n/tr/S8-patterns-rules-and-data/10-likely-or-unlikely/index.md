@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim ile Ben zarla bir oyun oynuyor. Kim şöyle diyor: “Zar 6 gelirse kazanırım. Zar 1, 2, 3, 4 ya da 5 gelirse sen kazanırsın.” @fig:chc-opening içindeki resme bakın. Bu oyun adil mi?
+Kim ile Eren zarla bir oyun oynuyor. Kim şöyle diyor: “Zar 6 gelirse kazanırım. Zar 1, 2, 3, 4 ya da 5 gelirse sen kazanırsın.” @fig:chc-opening içindeki resme bakın. Bu oyun adil mi?
 
 ::: figure fig:chc-opening {fig=s8-chc-opening width=0.9}
-Bir zarın altı yüzü. Ben, 1, 2, 3, 4 ya da 5 gelince kazanır. Kim, 6 gelince kazanır.
+Bir zarın altı yüzü. Eren, 1, 2, 3, 4 ya da 5 gelince kazanır. Kim, 6 gelince kazanır.
 :::
 
-Bir sonraki atışı hangi çocuğun kazanacağını kimse söyleyemez. Ama Ben 5 yüzde kazanıyor, Kim ise yalnızca 1 yüzde kazanıyor. Bu yüzden Ben'in kazanma olabilirliği çok daha yüksek. Bu bölümde bir şeyin ne kadar olası olduğunu önce sözcüklerle, sonra sayılarla söylemeyi öğreneceksiniz. Sayıları gerçek zarlarla da kontrol edeceksiniz. Ayrıca bazı atların ötekilerden daha hızlı olduğu bir yarış oynayacaksınız.
+Bir sonraki atışı hangi çocuğun kazanacağını kimse söyleyemez. Ama Eren 5 yüzde kazanıyor, Kim ise yalnızca 1 yüzde kazanıyor. Bu yüzden Eren'in kazanma olabilirliği çok daha yüksek. Bu bölümde bir şeyin ne kadar olası olduğunu önce sözcüklerle, sonra sayılarla söylemeyi öğreneceksiniz. Sayıları gerçek zarlarla da kontrol edeceksiniz. Ayrıca bazı atların ötekilerden daha hızlı olduğu bir yarış oynayacaksınız.
 
 ## Hedefler
 

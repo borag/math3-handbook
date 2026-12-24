@@ -39,7 +39,7 @@ Dört fiyat etiketi. A: 60, %50 indirim. B: 80, %25 indirim. C: 120, %10 indirim
 30'luk bir fiyatta %10 indirim 3'tür. 300'lük bir fiyatta %10 indirim 30'dur. Yüzde aynıdır ama indirim aynı değildir. Yüzde, kendi bütününün bir parçasıdır ve burada bütün fiyattır.
 
 ::: pitfall pit:pcof-not-minus (%20 indirim, 20 eksik demek değildir)
-Ben, 150 tutan ve %20 indirimli bir çanta görüyor. “$150 - 20 = 130$ öderim” diyor. Ama 20 bir yüzdedir, bir para miktarı değil. İndirim 150'nin %20'sidir, yani $150 \div 5 = 30$. Ben $150 - 30 = 120$ öder.
+Eren, 150 tutan ve %20 indirimli bir çanta görüyor. “$150 - 20 = 130$ öderim” diyor. Ama 20 bir yüzdedir, bir para miktarı değil. İndirim 150'nin %20'sidir, yani $150 \div 5 = 30$. Eren $150 - 30 = 120$ öder.
 :::
 
 ::: example ex:pcof-two-shops (İki dükkân)
@@ -61,15 +61,15 @@ Oyuncu sayısı: 2'den 4'e kadar. 20, 40, 60, 80, 100 ve 200 yazan 6 fiyat kart�
 @fig:pcof-game bir turu gösteriyor.
 
 ::: figure fig:pcof-game {fig=s6-pcof-game width=0.75}
-İndirim günü oyunundan bir tur. Ben'de 80 fiyat kartı ve %25 yüzde kartı var. Lan'da 200 fiyat kartı ve %10 yüzde kartı var.
+İndirim günü oyunundan bir tur. Eren'de 80 fiyat kartı ve %25 yüzde kartı var. Canan'da 200 fiyat kartı ve %10 yüzde kartı var.
 :::
 
-Ben'in indirimi 80'in dörtte biridir, yani 20. Lan'ın indirimi 200'ün %10'udur, bu da 20'dir. Berabere kaldılar ve ikisi de bir puan alır.
+Eren'in indirimi 80'in dörtte biridir, yani 20. Canan'ın indirimi 200'ün %10'udur, bu da 20'dir. Berabere kaldılar ve ikisi de bir puan alır.
 
 Oyun hakkında konuşun. Küçük bir fiyatta %75, büyük bir fiyatta %10'dan daha mı iyidir? Hangi kart çiftleri en büyük indirimi verir?
 
 ::: check chk:pcof-discounts
 1. Bir oyun 40 tutuyor ve %25 indirimli. İndirimi ve ödenecek fiyatı bulun.
 2. Bir bisiklet 200 tutuyor ve %10 indirimli. Fiyatın yüzde kaçını ödersiniz? Bu ne kadar eder?
-3. Lan, %10 indirimli 90'lık bir gömleğin 80 tuttuğunu söylüyor. Haklı mı? Nedenini söyleyin.
+3. Canan, %10 indirimli 90'lık bir gömleğin 80 tuttuğunu söylüyor. Haklı mı? Nedenini söyleyin.
 :::

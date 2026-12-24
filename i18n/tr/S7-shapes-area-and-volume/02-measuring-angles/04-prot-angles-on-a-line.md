@@ -49,7 +49,7 @@ Açılar tam dönüşü boşluk ve çakışma olmadan doldurur. Tam dönüş $36
 :::
 
 ::: pitfall pit:prot-180-or-360 (180 mi, 360 mı?)
-Ben, bir noktanın çevresindeki açılar için 180 kullanıyor ve dördüncü açıyı $180 - 250$ buluyor, bu da 0'dan küçüktür. Önce şunu sorun: açılar yarım dönüşü mü dolduruyor, tam dönüşü mü? Bir doğrunun bir tarafındaki açılar yarım dönüşü doldurur, yani $180^\circ$. Bir noktanın çevresini tamamen saran açılar tam dönüşü doldurur, yani $360^\circ$.
+Eren, bir noktanın çevresindeki açılar için 180 kullanıyor ve dördüncü açıyı $180 - 250$ buluyor, bu da 0'dan küçüktür. Önce şunu sorun: açılar yarım dönüşü mü dolduruyor, tam dönüşü mü? Bir doğrunun bir tarafındaki açılar yarım dönüşü doldurur, yani $180^\circ$. Bir noktanın çevresini tamamen saran açılar tam dönüşü doldurur, yani $360^\circ$.
 :::
 
 ## Ters açılar
@@ -69,7 +69,7 @@ a ve b açıları bir doğru üzerinde yan yana durur, bu yüzden $a + b = 180^\
 :::
 
 ::: example ex:prot-scissors (Makas)
-Lan makasını, bıçaklar $40^\circ$ açı yapacak şekilde açıyor. O zaman sapların arasındaki ters açı da $40^\circ$ olur. Öbür iki açının her biri $180 - 40 = 140$ derecedir. Kontrol edin: $40 + 140 + 40 + 140 = 360$, bir noktanın çevresindeki açıların olması gerektiği gibi.
+Canan makasını, bıçaklar $40^\circ$ açı yapacak şekilde açıyor. O zaman sapların arasındaki ters açı da $40^\circ$ olur. Öbür iki açının her biri $180 - 40 = 140$ derecedir. Kontrol edin: $40 + 140 + 40 + 140 = 360$, bir noktanın çevresindeki açıların olması gerektiği gibi.
 :::
 
 ::: check chk:prot-line

@@ -69,7 +69,7 @@ Kendi yerlerinde kalan $k$ nesneyi $\binom{n}{k}$ yolla seçin. Öbür $n - k$ n
 5 arkadaş için tam olarak 0, 1, 2, 3, 4 ve 5 kendi adını çeken çekilişlerin sayıları 44, 45, 20, 10, 0 ve 1'dir. Toplamları 120'dir, olması gerektiği gibi. Hiçbir çekiliş tam olarak 4 arkadaşa kendi adını vermez: 4 arkadaşın kendi adı varsa son kart beşinci arkadaşın adıdır.
 
 ::: pitfall pit:inx-each-avoids (Her arkadaş bir karttan kaçınır)
-Ben şöyle diyor: “5 arkadaşın her biri bir karttan kaçınmalı, yani her birinin 4 seçeneği var ve $4^5 = 1024$ iyi çekiliş var.” Bu sayı 120 çekilişin tümünden fazladır. Seçimler serbest değildir: arkadaşlar aynı beş karttan çeker ve her kart tam olarak bir arkadaşa gider. Çarpma yoluyla sayma ilkesi, öncesinde ne olursa olsun her adımda aynı sayıda seçenek ister. Burada ise kalan seçenekler önceki çekilişlere bağlıdır.
+Eren şöyle diyor: “5 arkadaşın her biri bir karttan kaçınmalı, yani her birinin 4 seçeneği var ve $4^5 = 1024$ iyi çekiliş var.” Bu sayı 120 çekilişin tümünden fazladır. Seçimler serbest değildir: arkadaşlar aynı beş karttan çeker ve her kart tam olarak bir arkadaşa gider. Çarpma yoluyla sayma ilkesi, öncesinde ne olursa olsun her adımda aynı sayıda seçenek ister. Burada ise kalan seçenekler önceki çekilişlere bağlıdır.
 :::
 
 ::: check chk:inx-derange

@@ -24,7 +24,7 @@ Kitabın sonunda çocuk $10 \times 10$'a kadar çarpım tablolarını bilir, kal
 - Her yeni fikir için sayma pulları ve tabaklar kullanın. 3'er kekten oluşan 4 tabak hazırlayan çocuk, $4 \times 3$'ün ne demek olduğunu bilir.
 - Çarpım tablolarını her gün biraz çalışın, yüksek sesle ve oyunlarla. Çocuğun anladığı ve sık söylediği bir tablo akılda kalır.
 - “Doğru mu?” diye sormaktan çok “Nereden biliyorsun?” diye sorun.
-- Çocuğun Lan'ın, Ben'in ve Kim'in hatalarını bulmasına izin verin. Onların hataları, bu yaştaki çocukların olağan hatalarıdır.
+- Çocuğun Canan'ın, Eren'in ve Kim'in hatalarını bulmasına izin verin. Onların hataları, bu yaştaki çocukların olağan hatalarıdır.
 - Oyunları birden fazla kez oynayın. Her tur çalışmak için yeni sayılar verir.
 
 Her bölüm, “Aileler için” başlığı altında sizin için yazılmış bir notla başlar. Notta bölümün amacı, olağan hatalar ve nasıl yardım edeceğiniz yer alır. Her bölümün sonundaki notlar fikirlerin kaynaklarını verir.

@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Yağmurlu bir öğleden sonra Lan, Ben ve Kim mutfak masasında resim yapıyor. Kim bir kâğıdı ortadan katlıyor ve yeniden açıyor. Sağ yarıya, kat yerine yakın bir damla ıslak boya koyuyor. Sonra kâğıdı katlıyor, eliyle bastırıp düzleştiriyor ve açıyor. @fig:symm-opening içindeki resme bakın.
+Yağmurlu bir öğleden sonra Canan, Eren ve Kim mutfak masasında resim yapıyor. Kim bir kâğıdı ortadan katlıyor ve yeniden açıyor. Sağ yarıya, kat yerine yakın bir damla ıslak boya koyuyor. Sonra kâğıdı katlıyor, eliyle bastırıp düzleştiriyor ve açıyor. @fig:symm-opening içindeki resme bakın.
 
 ::: figure fig:symm-opening {fig=s7-symm-opening width=0.9}
 (a) Kim kâğıdın bir yarısına ıslak boya koyuyor. (b) Kâğıdı katlıyor, bastırıyor ve açıyor. Boya öbür yarıya bir kopya basıyor ve bir kelebek ortaya çıkıyor.
 :::
 
-“Bir kelebek!” diyor Ben. “Ama sen yalnızca bir kanat boyadın.” Lan dikkatle bakıyor. “Boya ikinci kanadı basmış. Sol kanattaki her leke, sağ kanattaki bir lekenin karşısında. Kat yeri de ikisinin tam ortasında.” Kim yeni bir damlayla ikinci bir kelebek yapıyor. Bu kelebeğin biçimi yeni ama yine iki kanadı birbirine uyuyor.
+“Bir kelebek!” diyor Eren. “Ama sen yalnızca bir kanat boyadın.” Canan dikkatle bakıyor. “Boya ikinci kanadı basmış. Sol kanattaki her leke, sağ kanattaki bir lekenin karşısında. Kat yeri de ikisinin tam ortasında.” Kim yeni bir damlayla ikinci bir kelebek yapıyor. Bu kelebeğin biçimi yeni ama yine iki kanadı birbirine uyuyor.
 
 Kelebeğin ortasındaki kat çizgisi bir simetri doğrusudur. Bu bölümde simetri doğrularını katlamalarla ve aynalarla bulacak, sayacaksınız. Kareli kâğıt üzerinde resimleri, bir simetri doğrusu olacak biçimde tamamlayacaksınız. Sonra ikinci bir simetri türüyle tanışacaksınız: bu simetri bir katlamadan değil, bir dönmeden gelir. Sonunda her iki türü de yapraklarda, çiçeklerde, kar tanelerinde ve harflerde arayacaksınız.
 

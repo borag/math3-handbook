@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Başlangıçtaki Lan'ın sorusu: bir kâğıdın kalınlığı 0.1 mm, bu yüzden 10 kâğıt 1 mm, 100 kâğıt 10 mm ve 1000 kâğıt 100 mm eder. Kim'in sondaki sıfırları sayıyı değiştirmedi.
+- Başlangıçtaki Canan'ın sorusu: bir kâğıdın kalınlığı 0.1 mm, bu yüzden 10 kâğıt 1 mm, 100 kâğıt 10 mm ve 1000 kâğıt 100 mm eder. Kim'in sondaki sıfırları sayıyı değiştirmedi.
 - Bir yüzde biri 10 eşit parçaya bölersek binde birler elde ederiz. Bir binde bir $\frac{1}{1000} = 0.001$ olur.
 - 10 binde bir, bir yüzde bir eder; 10 yüzde bir, bir onda bir eder; 10 onda bir de bir bütün eder (@prop:dpl-ten-of-each).
 - Basamak tablosunda her basamak, sağındaki basamağın 10 katı değerindedir. Bu, ondalık noktadan önce de sonra da geçerlidir (@prop:dpl-place-worth).

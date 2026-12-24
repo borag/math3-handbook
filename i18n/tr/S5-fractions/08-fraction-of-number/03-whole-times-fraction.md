@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben her gün $\frac{2}{5}$ litre süt içiyor. 3 günde ne kadar süt içer? $\frac{2}{5}$ litreyi üç kez içer. Bunu $3 \times \frac{2}{5}$ diye yazarız.
+Eren her gün $\frac{2}{5}$ litre süt içiyor. 3 günde ne kadar süt içer? $\frac{2}{5}$ litreyi üç kez içer. Bunu $3 \times \frac{2}{5}$ diye yazarız.
 
 ## Sayı doğrusunda sıçramalar
 
@@ -16,7 +16,7 @@ S3'te $3 \times 4$ işleminin sayı doğrusunda 4'lük üç sıçrama olduğunu 
 0'dan başlayan $\frac{2}{5}$'lik üç sıçrama. $\frac{2}{5}$, $\frac{4}{5}$ ve $\frac{6}{5}$ noktalarına inerler.
 :::
 
-Her sıçrama 2 beşte birdir. Üç sıçrama $3 \times 2 = 6$ beşte bir eder. Yani $3 \times \frac{2}{5} = \frac{6}{5}$. Ben 3 günde $\frac{6}{5}$ litre süt içer. Bu bir litreden fazladır, çünkü $\frac{5}{5}$ bir litredir.
+Her sıçrama 2 beşte birdir. Üç sıçrama $3 \times 2 = 6$ beşte bir eder. Yani $3 \times \frac{2}{5} = \frac{6}{5}$. Eren 3 günde $\frac{6}{5}$ litre süt içer. Bu bir litreden fazladır, çünkü $\frac{5}{5}$ bir litredir.
 
 Bir doğal sayıyı bir kesirle çarpmak için payı doğal sayıyla çarpın. Paydayı aynen yazın. Payda parçaların büyüklüğünü söyler ve büyüklük değişmez. Yalnızca parçaların sayısı değişir.
 

@@ -30,10 +30,10 @@ $26 + 30$ kaçtır? 26'dan başlayın. Üç satır aşağı inin: 36, 46, 56. De
 
 ## Oyun: 100'e yarış
 
-Bir arkadaşınızla oynayın. Bir zara, bir kutu çubuğa ve birkaç lastiğe ihtiyacınız var. Sırayla oynayın. Zarı atın ve zarın gösterdiği kadar çubuk alın. On tane tek çubuğunuz olunca çevrelerine bir lastik takıp bir deste yapın. Her turdan sonra sayınızı onluk ve birlik olarak söyleyin. @fig:race-to-100 içinde Ben'in 47 çubuğu var. Zarı atıyor, 5 geliyor ve 5 çubuk daha alıyor. Şimdi 12 tek çubuğu var, bu yüzden yeni bir deste yapıyor ve 52 çubuğu oluyor. On desteye, yani yüz çubuğa ilk ulaşan oyuncu kazanır.
+Bir arkadaşınızla oynayın. Bir zara, bir kutu çubuğa ve birkaç lastiğe ihtiyacınız var. Sırayla oynayın. Zarı atın ve zarın gösterdiği kadar çubuk alın. On tane tek çubuğunuz olunca çevrelerine bir lastik takıp bir deste yapın. Her turdan sonra sayınızı onluk ve birlik olarak söyleyin. @fig:race-to-100 içinde Eren'in 47 çubuğu var. Zarı atıyor, 5 geliyor ve 5 çubuk daha alıyor. Şimdi 12 tek çubuğu var, bu yüzden yeni bir deste yapıyor ve 52 çubuğu oluyor. On desteye, yani yüz çubuğa ilk ulaşan oyuncu kazanır.
 
 ::: figure fig:race-to-100 {fig=s1-race-to-100 width=0.96}
-Ben'in 47 çubuğu var, zarı atıyor, 5 geliyor ve yeni bir deste yapıyor: 52.
+Eren'in 47 çubuğu var, zarı atıyor, 5 geliyor ve yeni bir deste yapıyor: 52.
 :::
 
 ::: check chk:add-ten

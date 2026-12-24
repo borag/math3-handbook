@@ -36,7 +36,7 @@ Sam şunu soruyor: “Okula gelmek için kaç dakikaya ihtiyacınız var?” Se�
 :::
 
 ::: example ex:ask-bad-options (Örnek olmayan bir durum: çakışan seçenekler)
-Ben şu seçenekleri veriyor: “0 ile 10 dakika arası”, “10 ile 20 dakika arası” ve “20 ile 30 dakika arası”. 10 dakikaya ihtiyacı olan bir öğrenci iki seçeneğe uyar, 35 dakikaya ihtiyacı olan bir öğrenci ise hiçbirine uymaz. Bu yüzden bazı öğrenciler iki kutuyu işaretler, bazıları hiçbirini işaretlemez ve Ben'in tablosunun toplamı öğrenci sayısına eşit olmaz.
+Eren şu seçenekleri veriyor: “0 ile 10 dakika arası”, “10 ile 20 dakika arası” ve “20 ile 30 dakika arası”. 10 dakikaya ihtiyacı olan bir öğrenci iki seçeneğe uyar, 35 dakikaya ihtiyacı olan bir öğrenci ise hiçbirine uymaz. Bu yüzden bazı öğrenciler iki kutuyu işaretler, bazıları hiçbirini işaretlemez ve Eren'in tablosunun toplamı öğrenci sayısına eşit olmaz.
 :::
 
 Sorunun sözcükleri de önemlidir. “Okul gününün çok uzun olduğuna katılmıyor musunuz?” sorusu insanları “evet” cevabına doğru iter. Adil bir soru bir cevabı akla getirmez: “Okul günü çok uzun mu, çok kısa mı, yoksa tam kararında mı?” Bir sorunun tek bir anlamı da olmalıdır. “Sık sık spor yapıyor musunuz?” sorusu farklı kişiler için farklı anlama gelir. “Geçen hafta kaç saat spor yaptınız?” sorusunun tek bir anlamı vardır.

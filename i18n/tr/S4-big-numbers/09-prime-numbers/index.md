@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan ile Ben, öğretmenlerine sınıftaki masalara kare karolar döşemekte yardım ediyor. Her masa üstü, boşluk olmadan ve artan karo kalmadan tam bir dikdörtgen olmalı. Lan 12 karo alıyor. Karoları 4'erlik 3 satır hâlinde diziyor, sonra 6'şarlık 2 satır deniyor. İkisi de oluyor. Ben 7 karo alıyor. 2 satır deniyor, ama bir karo artıyor. 3 satır deniyor, yine bir karo artıyor. @fig:prime-opening içindeki resme bakın.
+Canan ile Eren, öğretmenlerine sınıftaki masalara kare karolar döşemekte yardım ediyor. Her masa üstü, boşluk olmadan ve artan karo kalmadan tam bir dikdörtgen olmalı. Canan 12 karo alıyor. Karoları 4'erlik 3 satır hâlinde diziyor, sonra 6'şarlık 2 satır deniyor. İkisi de oluyor. Eren 7 karo alıyor. 2 satır deniyor, ama bir karo artıyor. 3 satır deniyor, yine bir karo artıyor. @fig:prime-opening içindeki resme bakın.
 
 ::: figure fig:prime-opening {fig=s4-prime-opening width=1}
-İki karo takımı. (a) Lan'ın 12 karosu 4'erlik 3 satır yapar, 6'şarlık 2 satır da yapar. (b) Ben'in 7 karosu 7'lik tek bir uzun satır yapar. 3'erlik 2 satırda bir karo artar.
+İki karo takımı. (a) Canan'ın 12 karosu 4'erlik 3 satır yapar, 6'şarlık 2 satır da yapar. (b) Eren'in 7 karosu 7'lik tek bir uzun satır yapar. 3'erlik 2 satırda bir karo artar.
 :::
 
-“Yedi inatçı bir sayı,” diyor Ben. “Yalnızca tek bir uzun satır yapıyor.” Kim parmaklarıyla sayıyor. “O hâlde 5 de inatçı, 11 de. Ama 12 değil.” Hangi sayılar inatçı ve neden? Bu bölümde bunu öğreneceksiniz. Bu sayıların bir adı var: asal sayılar. Bölümün sonunda göreceğiniz gibi, bütün öbür sayıların yapı taşlarıdırlar.
+“Yedi inatçı bir sayı,” diyor Eren. “Yalnızca tek bir uzun satır yapıyor.” Kim parmaklarıyla sayıyor. “O hâlde 5 de inatçı, 11 de. Ama 12 değil.” Hangi sayılar inatçı ve neden? Bu bölümde bunu öğreneceksiniz. Bu sayıların bir adı var: asal sayılar. Bölümün sonunda göreceğiniz gibi, bütün öbür sayıların yapı taşlarıdırlar.
 
 ## Hedefler
 

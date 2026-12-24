@@ -15,7 +15,7 @@ Onluk bozmanız gerekir mi? Evet ya da hayır deyin. (a) $54 - 21$ (b) $54 - 26$
 :::
 
 ::: exercise exr:brk-swap-rod {level=1}
-Ben'in 3 çubuğu ve 4 küçük küpü var. Bir çubuğu on küçük küple değiştiriyor. Şimdi kaç çubuğu ve kaç küçük küpü var? Bunlar hangi sayıyı gösteriyor?
+Eren'in 3 çubuğu ve 4 küçük küpü var. Bir çubuğu on küçük küple değiştiriyor. Şimdi kaç çubuğu ve kaç küçük küpü var? Bunlar hangi sayıyı gösteriyor?
 :::
 
 ::: exercise exr:brk-two-digit {level=1}
@@ -27,7 +27,7 @@ Onluk bozun, sonra çıkarın. (a) $42 - 15$ (b) $63 - 27$ (c) $91 - 58$ (d) $50
 :::
 
 ::: exercise exr:brk-loose-sticks {level=1}
-Lan'ın onar çubuklu 4 destesi ve 5 tek çubuğu var. Ben'e 8 çubuk veriyor. Önce ne yapmalı? Kaç çubuğu kalır?
+Canan'ın onar çubuklu 4 destesi ve 5 tek çubuğu var. Eren'e 8 çubuk veriyor. Önce ne yapmalı? Kaç çubuğu kalır?
 :::
 
 ::: exercise exr:brk-three-digit {level=2}
@@ -63,7 +63,7 @@ Her çıkarmada kaç bozma gerekir: hiç, bir ya da iki? Sonra cevapları bulun.
 :::
 
 ::: exercise exr:brk-ben-says {level=3}
-Ben şöyle diyor: “Bir onluk bozunca birlikler 10 artıyor. O zaman cevap da 10 artar.” Ben haklı mı? Açıklamak için $52 - 17$ işlemini kullanın.
+Eren şöyle diyor: “Bir onluk bozunca birlikler 10 artıyor. O zaman cevap da 10 artar.” Eren haklı mı? Açıklamak için $52 - 17$ işlemini kullanın.
 :::
 
 ::: exercise exr:brk-four-cards {level=3}

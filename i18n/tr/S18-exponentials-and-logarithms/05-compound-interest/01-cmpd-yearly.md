@@ -56,7 +56,7 @@ $$ P = \frac{10\,000}{1.05^5} = 10\,000 \cdot 1.05^{-5} \approx 7835.26. $$
 $P$ sayısı, 5 yıl sonraki 10 000'in bugünkü değeridir. Genel olarak $t$ yıl sonraki $A$ tutarının bugünkü değeri $P = A(1 + r)^{-t}$ olur. Negatif üs, @sec:dbl-back-in-time kısmında olduğu gibi saati geriye çalıştırır.
 
 ::: example ex:cmpd-present (Hangi hediye daha değerli?)
-Lan şimdi 5000 ya da 4 yıl sonra 6000 alabilir. Banka yıllık $\%4$ öder. Hangi hediye daha değerlidir?
+Canan şimdi 5000 ya da 4 yıl sonra 6000 alabilir. Banka yıllık $\%4$ öder. Hangi hediye daha değerlidir?
 
 4 yıl sonraki 6000'in bugünkü değeri $6000 \cdot 1.04^{-4} \approx 5128.83$'tür. Bu 5000'den fazladır, yani sonra gelen hediye daha değerlidir. Başka bir deyişle, şimdi biriktirilen 5000, 4 yılda yalnızca $5000 \cdot 1.04^4 \approx 5849.29$ olur.
 :::

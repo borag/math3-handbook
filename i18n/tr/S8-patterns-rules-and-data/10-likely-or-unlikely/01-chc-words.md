@@ -25,7 +25,7 @@ Mai'nin sınıfında 28 öğrenci var. “Öğretmen bir şapkadan bir ad çeker
 :::
 
 ::: pitfall pit:chc-unlikely (Az olası, imkânsız demek değildir)
-Ben art arda iki kez 6 atar ve “Bu imkânsızdı!” der. Bu az olasıydı ama olabilirdi ve oldu. İmkânsız, ne yaparsanız yapın hiçbir zaman olamaz demektir.
+Eren art arda iki kez 6 atar ve “Bu imkânsızdı!” der. Bu az olasıydı ama olabilirdi ve oldu. İmkânsız, ne yaparsanız yapın hiçbir zaman olamaz demektir.
 :::
 
 ::: check chk:chc-words

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın yalnızca 0 ve 1 yazılı bir sayı doğrusu var. $\frac{3}{5}$ kesrini doğrunun üzerine yerleştirmek istiyor. @fig:line-place-three-fifths içindeki üç adıma bakın.
+Canan'ın yalnızca 0 ve 1 yazılı bir sayı doğrusu var. $\frac{3}{5}$ kesrini doğrunun üzerine yerleştirmek istiyor. @fig:line-place-three-fifths içindeki üç adıma bakın.
 
 ::: figure fig:line-place-three-fifths {fig=s5-line-place-three-fifths width=0.95}
 $\frac{3}{5}$ kesrini bir doğru üzerine yerleştirmek için üç adım. 1. Doğruda yalnızca 0 ve 1 var. 2. Birim aralık 5 eşit adıma bölünür. 3. 0'dan başlayarak 3 adım sayın ve noktayı işaretleyin.

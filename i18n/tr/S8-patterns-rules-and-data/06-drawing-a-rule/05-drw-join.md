@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Çubuk örüntüsündeki noktalar bir doğru üzerindedir. Ama Kim onları birleştirmez. Çubuklarla 2.5 kare yapamazsınız, bu yüzden $(2, 7)$ ile $(3, 10)$ arasında bir nokta yoktur. Kural yalnızca bütün kareler için anlamlıdır.
 
-Taksi farklıdır. Bir yolculuk 2.5 km uzunluğunda olabilir ve bunun bir ücreti vardır. Bu yüzden noktaların arasındaki doğrunun her noktasının bir anlamı vardır. Taksi için Lan noktaları bir doğruyla birleştirir.
+Taksi farklıdır. Bir yolculuk 2.5 km uzunluğunda olabilir ve bunun bir ücreti vardır. Bu yüzden noktaların arasındaki doğrunun her noktasının bir anlamı vardır. Taksi için Canan noktaları bir doğruyla birleştirir.
 
 ::: example ex:drw-candle (Bir mum yanıp kısalıyor)
 Bir mum 20 cm boyundadır. Yandığı her saatte 2 cm kısalır. $h$ saat sonra boyu $20 - 2h$ cm olur. Her basamak 1 sağa ve 2 aşağı gider, bu yüzden doğru sağa doğru aşağı iner. Mum her an yanar ve 1.5 saat sonra boyu 17 cm olur. Bu yüzden noktalar, @fig:drw-join içindeki (b) resminde olduğu gibi birleştirilir.
@@ -21,7 +21,7 @@ Bir mum 20 cm boyundadır. Yandığı her saatte 2 cm kısalır. $h$ saat sonra 
 Şunu sorun: “İki girdi arasındaki bir sayı anlamlı mı?” Anlamlıysa noktaları birleştirin. Kişi, bilet ya da kare sayısı gibi yalnızca doğal sayılar anlamlıysa noktaları ayrı bırakın.
 
 ::: pitfall pit:drw-join-all (Her seferinde birleştirmek)
-Ben otobüs bileti fiyatının noktalarını birleştirir: 1 bilet 3, 2 bilet 6 tutar. Onun doğrusu 1.5 biletin 4.5 tuttuğunu söyler. Kimse yarım bilet satmaz. Noktaları ayrı bırakın.
+Eren otobüs bileti fiyatının noktalarını birleştirir: 1 bilet 3, 2 bilet 6 tutar. Onun doğrusu 1.5 biletin 4.5 tuttuğunu söyler. Kimse yarım bilet satmaz. Noktaları ayrı bırakın.
 :::
 
 ## Oyun: Doğrumun kuralı

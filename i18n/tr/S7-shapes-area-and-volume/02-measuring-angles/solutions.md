@@ -73,7 +73,7 @@ $300^\circ$ için içteki açıyı $360 - 300 = 60$ derece olarak çizin ve dı�
 :::
 
 ::: solution exr:prot-ben-reads
-Açı dar açıdır, bu yüzden $90^\circ$'den küçüktür. Ben yanlış halkayı okumuş. Aynı çentikte öbür halka $180 - 145 = 35$ gösterir, bu yüzden açı $35^\circ$'dir.
+Açı dar açıdır, bu yüzden $90^\circ$'den küçüktür. Eren yanlış halkayı okumuş. Aynı çentikte öbür halka $180 - 145 = 35$ gösterir, bu yüzden açı $35^\circ$'dir.
 :::
 
 ::: solution exr:prot-compass
@@ -85,7 +85,7 @@ $80 + 95 + 110 = 285$, bu yüzden dördüncü açı $360 - 285 = 75$ derecedir.
 :::
 
 ::: solution exr:prot-impossible
-Hayır. Üç açının toplamı $100 + 50 + 40 = 190$ derece eder, oysa her üçgenin açılarının toplamı $180^\circ$'dir (@prop:prot-triangle-sum). Lan ölçerken hata yapmış.
+Hayır. Üç açının toplamı $100 + 50 + 40 = 190$ derece eder, oysa her üçgenin açılarının toplamı $180^\circ$'dir (@prop:prot-triangle-sum). Canan ölçerken hata yapmış.
 :::
 
 ::: hint exr:prot-six-sides

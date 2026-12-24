@@ -12,7 +12,7 @@ reviewed_by: ""
 Kim'in 3A sınıfının meyve oylarını gösteren şekil grafiği. Mangoları daha büyük olduğu için 4 mangonun satırı 6 elmanın satırı kadar uzun görünüyor.
 :::
 
-Ben şöyle diyor: “Her meyve için bir sütun çiz. Her sütunu oy sayısı kadar yüksek yap.” Bu bölümde sütun grafiklerini okumayı ve çizmeyi, bunları toplama, çıkarma ve çarpma ile sorulara cevap vermek için kullanmayı öğreneceksiniz.
+Eren şöyle diyor: “Her meyve için bir sütun çiz. Her sütunu oy sayısı kadar yüksek yap.” Bu bölümde sütun grafiklerini okumayı ve çizmeyi, bunları toplama, çıkarma ve çarpma ile sorulara cevap vermek için kullanmayı öğreneceksiniz.
 
 ## Hedefler
 

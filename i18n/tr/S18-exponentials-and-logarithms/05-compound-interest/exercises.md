@@ -47,7 +47,7 @@ A teklifi yıllık $\%7$ öder, faiz yılda bir kez eklenir. B teklifi yıllık 
 :::
 
 ::: exercise exr:cmpd-monthly-plan {level=2}
-Ben, 5 yıl boyunca her ayın sonunda bir hesaba 100 yatırıyor. Hesap yıllık $\%6$ öder ve faiz aylık eklenir. Son ödemeden sonra ne kadar parası olur? Bunun ne kadarı faizdir?
+Eren, 5 yıl boyunca her ayın sonunda bir hesaba 100 yatırıyor. Hesap yıllık $\%6$ öder ve faiz aylık eklenir. Son ödemeden sonra ne kadar parası olur? Bunun ne kadarı faizdir?
 :::
 
 ::: exercise exr:cmpd-car-loan {level=2}
@@ -63,7 +63,7 @@ Bir araba her yıl değerinin $\%15$'ini kaybediyor. Kaç tam yıl sonra değeri
 :::
 
 ::: exercise exr:cmpd-start-of-year {level=2}
-Lan, $n$ yıl boyunca her yılın başında $r$ oranıyla bir hesaba $D$ yatırıyor. $n$. yılın sonunda $D(1 + r) \cdot \frac{(1 + r)^n - 1}{r}$ parası olduğunu gösterin. @prop:cmpd-savings önermesiyle karşılaştırın.
+Canan, $n$ yıl boyunca her yılın başında $r$ oranıyla bir hesaba $D$ yatırıyor. $n$. yılın sonunda $D(1 + r) \cdot \frac{(1 + r)^n - 1}{r}$ parası olduğunu gösterin. @prop:cmpd-savings önermesiyle karşılaştırın.
 :::
 
 ::: exercise exr:cmpd-two-accounts {level=2}

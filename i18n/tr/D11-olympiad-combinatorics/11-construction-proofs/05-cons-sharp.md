@@ -77,14 +77,14 @@ Yukarıdaki adım her $n$ için $M_n \ge c + 1$ olduğunu da gösterdi. Son sat�
 ::: proposition prop:cons-stones (IMO 2018, Problem 4)
 Bir yer, $x$ ve $y$ değerlerinin ikisi de 20'ye eşit ya da 20'den küçük pozitif tam sayılar olduğu, düzlemdeki herhangi bir $(x, y)$ noktasıdır.
 
-Başlangıçta 400 yerin hepsi boştur. Amy ve Ben sırayla taş yerleştirir ve ilk Amy başlar. Amy sırası geldiğinde, kırmızı taş bulunan herhangi iki yer arasındaki uzaklık $\sqrt{5}$'e eşit olmayacak biçimde boş bir yere yeni bir kırmızı taş koyar. Ben sırası geldiğinde boş herhangi bir yere yeni bir mavi taş koyar. (Mavi taş bulunan bir yerin, dolu herhangi bir başka yere uzaklığı serbesttir.) Bir oyuncu taş koyamadığı anda dururlar.
+Başlangıçta 400 yerin hepsi boştur. Amy ve Eren sırayla taş yerleştirir ve ilk Amy başlar. Amy sırası geldiğinde, kırmızı taş bulunan herhangi iki yer arasındaki uzaklık $\sqrt{5}$'e eşit olmayacak biçimde boş bir yere yeni bir kırmızı taş koyar. Eren sırası geldiğinde boş herhangi bir yere yeni bir mavi taş koyar. (Mavi taş bulunan bir yerin, dolu herhangi bir başka yere uzaklığı serbesttir.) Bir oyuncu taş koyamadığı anda dururlar.
 
-Ben mavi taşlarını nasıl koyarsa koysun, Amy'nin en az $K$ kırmızı taş koymayı garanti edebildiği en büyük $K$ değerini bulun.
+Eren mavi taşlarını nasıl koyarsa koysun, Amy'nin en az $K$ kırmızı taş koymayı garanti edebildiği en büyük $K$ değerini bulun.
 
 Bu, Cluj-Napoca'da yapılan olimpiyatın 4. problemidir [@imo2018]. Cevap $K = 100$'dür.
 :::
 
-İki yer, ancak ve ancak bir koordinatta 1, ötekinde 2 farklıysa $\sqrt{5}$ uzaklığındadır; tıpkı satranç tahtasındaki at gibi. Burada her oyuncunun bir stratejisi vardır ve her strateji bir yapıdır: Amy'ninki $K \ge 100$ sınırını, Ben'inki $K \le 100$ sınırını verir. @fig:cons-stones iki stratejiyi gösteriyor.
+İki yer, ancak ve ancak bir koordinatta 1, ötekinde 2 farklıysa $\sqrt{5}$ uzaklığındadır; tıpkı satranç tahtasındaki at gibi. Burada her oyuncunun bir stratejisi vardır ve her strateji bir yapıdır: Amy'ninki $K \ge 100$ sınırını, Eren'inki $K \le 100$ sınırını verir. @fig:cons-stones iki stratejiyi gösteriyor.
 
 ::: figure fig:cons-stones {fig=d11-cons-stones}
 Solda: 6'ya 6'lık bir köşenin yerleri; $x + y$ çift olan yerler dolu noktayla gösterilmiştir. Bir dolu noktadan $\sqrt{5}$ uzunluğundaki sekiz adımın hepsi boş noktalarda biter. Sağda: dört çeşit çizgiyle çizilmiş, her biri dört yerden oluşan dört döngüye bölünmüş 4'e 4'lük bir yer bloğu. Bir döngünün her adımının uzunluğu $\sqrt{5}$'tir.
@@ -93,23 +93,23 @@ Solda: 6'ya 6'lık bir köşenin yerleri; $x + y$ çift olan yerler dolu noktayl
 ::: proof (@prop:cons-stones ispatı)
 *Amy 100 taş koyabilir.* $\sqrt{5}$ uzunluğundaki bir adım, $x + y$ değerini 1 ya da 3, yani tek sayı kadar değiştirir. Dolayısıyla $x + y$ çift olan iki yer hiçbir zaman $\sqrt{5}$ uzaklığında değildir; @fig:cons-stones içindeki sol resimde olduğu gibi. Böyle 200 yer vardır. Amy her taşı $x + y$ çift olan boş bir yere koyar ve uzaklık kuralı her zaman sağlanır. Amy'nin $i$. sırasından önce oyuncular $2(i - 1)$ taş koymuştur. $i \le 100$ için bu en çok 198'dir, yani $x + y$ çift olan bir yer hâlâ boştur.
 
-*Ben, Amy'yi 100'de durdurabilir.* Tahtayı 4'e 4'lük 25 bloğa bölün. Her bloğu, @fig:cons-stones içindeki sağ resimde olduğu gibi, dört döngüye bölün. Bir bloğun yerleri $(0, 0)$'dan $(3, 3)$'e kadar numaralandırılırsa döngüler şunlardır:
+*Eren, Amy'yi 100'de durdurabilir.* Tahtayı 4'e 4'lük 25 bloğa bölün. Her bloğu, @fig:cons-stones içindeki sağ resimde olduğu gibi, dört döngüye bölün. Bir bloğun yerleri $(0, 0)$'dan $(3, 3)$'e kadar numaralandırılırsa döngüler şunlardır:
 
 - $(0, 0), (1, 2), (3, 3), (2, 1)$;
 - $(0, 1), (2, 0), (3, 2), (1, 3)$;
 - $(0, 2), (1, 0), (3, 1), (2, 3)$;
 - $(0, 3), (2, 2), (3, 0), (1, 1)$.
 
-Her döngüde ardışık yerler, bir de sonuncu ile ilk yer $\sqrt{5}$ uzaklığındadır. Bu, tahtayı kaplayan 100 döngü verir. Amy bir taş koyduğunda Ben taşını aynı döngünün karşı yerine, yani iki adım ötesine koyar.
+Her döngüde ardışık yerler, bir de sonuncu ile ilk yer $\sqrt{5}$ uzaklığındadır. Bu, tahtayı kaplayan 100 döngü verir. Amy bir taş koyduğunda Eren taşını aynı döngünün karşı yerine, yani iki adım ötesine koyar.
 
-Bunun her zaman mümkün olduğunu ve her döngüde en çok bir kırmızı taş bulunduğunu gösterelim. Ben yalnızca önceki sıradaki kırmızı taşın döngüsüne taş koyar. Yani kırmızı taşı olmayan bir döngü boştur. Amy bir döngüde ilk kırmızı taşı koyduğunda karşı yer boştur ve Ben orayı alır. Ondan sonra döngüde kalan iki yer kırmızı taşa $\sqrt{5}$ uzaklıktadır, bu yüzden Amy onları hiçbir zaman kullanamaz. Yani Amy 100 döngünün her birine en çok bir taş koyar.
+Bunun her zaman mümkün olduğunu ve her döngüde en çok bir kırmızı taş bulunduğunu gösterelim. Eren yalnızca önceki sıradaki kırmızı taşın döngüsüne taş koyar. Yani kırmızı taşı olmayan bir döngü boştur. Amy bir döngüde ilk kırmızı taşı koyduğunda karşı yer boştur ve Eren orayı alır. Ondan sonra döngüde kalan iki yer kırmızı taşa $\sqrt{5}$ uzaklıktadır, bu yüzden Amy onları hiçbir zaman kullanamaz. Yani Amy 100 döngünün her birine en çok bir taş koyar.
 :::
 
-Amy tahtanın yarısını kullanır, Ben ise her kırmızı taşın dört yere mal olmasını sağlar. @exr:cons-stones-small içinde aynı iki strateji daha küçük bir tahtada işler.
+Amy tahtanın yarısını kullanır, Eren ise her kırmızı taşın dört yere mal olmasını sağlar. @exr:cons-stones-small içinde aynı iki strateji daha küçük bir tahtada işler.
 
 ::: check chk:cons-sharp
 1. $n = 12$ için @prop:cons-japanese örneğinde 12. satırın kırmızı dairesi nerededir?
 2. Örnek neden diğer eşitsizliği değil de $k \le \lfloor \log_2 n \rfloor + 1$ eşitsizliğini gösterir?
 3. @fig:cons-japanese içindeki sol resimdeki üçgen için $S_1, S_2, S_3$ değerlerini hesaplayın ve $c n + 2r + 1$ sınırıyla karşılaştırın.
-4. Ben'in stratejisinde bir döngü neden iki kırmızı taş tutamaz?
+4. Eren'in stratejisinde bir döngü neden iki kırmızı taş tutamaz?
 :::

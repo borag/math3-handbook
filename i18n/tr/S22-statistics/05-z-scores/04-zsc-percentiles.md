@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sınav sonuçları çoğu zaman “Lan 90. yüzdelikte” biçiminde verilir. Bu, Lan'ın puanların yüzde kaçını aldığını değil, sınıfın yüzde kaçının Lan'ın altında olduğunu söyler. Bu kısımda bir liste için ve bir normal eğri için yüzdelikleri tanımlıyoruz. Normal eğri için yüzdelikleri, $\Phi$ tablosunu tersten kullanarak buluruz.
+Sınav sonuçları çoğu zaman “Canan 90. yüzdelikte” biçiminde verilir. Bu, Canan'ın puanların yüzde kaçını aldığını değil, sınıfın yüzde kaçının Canan'ın altında olduğunu söyler. Bu kısımda bir liste için ve bir normal eğri için yüzdelikleri tanımlıyoruz. Normal eğri için yüzdelikleri, $\Phi$ tablosunu tersten kullanarak buluruz.
 
 ## Bir listenin yüzdelikleri
 
@@ -18,8 +18,8 @@ Bir listede $x$ değerinin **yüzdelik sıra**sı, listedeki değerlerin $x$'ten
 $0 < p < 100$ olsun. Değerlerin en az $\%p$'si $\le c$ ve en az $\%(100 - p)$'si $\ge c$ olacak biçimdeki bir $c$ sayısı, listenin $p$. **yüzdelik**lerinden biridir.
 :::
 
-::: example ex:zsc-ranks (Lan'ın sıraları)
-@fig:zsc-opening içindeki matematik sınavında 20 puanın 16'sı 70'ten küçüktür. Bu yüzden Lan'ın matematikteki yüzdelik sırası $\frac{16}{20} = \%80$'dir, kısaca 80. İngilizcede 20 puanın 18'i 80'den küçüktür, bu yüzden yüzdelik sıra 90'dır. Sıralar, @ex:zsc-lan örneğindeki z puanlarıyla uyuşur: İngilizce sonucu daha iyidir.
+::: example ex:zsc-ranks (Canan'ın sıraları)
+@fig:zsc-opening içindeki matematik sınavında 20 puanın 16'sı 70'ten küçüktür. Bu yüzden Canan'ın matematikteki yüzdelik sırası $\frac{16}{20} = \%80$'dir, kısaca 80. İngilizcede 20 puanın 18'i 80'den küçüktür, bu yüzden yüzdelik sıra 90'dır. Sıralar, @ex:zsc-lan örneğindeki z puanlarıyla uyuşur: İngilizce sonucu daha iyidir.
 :::
 
 ::: example ex:zsc-height-percentiles (20 boyun yüzdelikleri)
@@ -39,7 +39,7 @@ Bir liste normale yakınsa, normal eğri yüzdelik sıraları da tahmin eder. $x
 :::
 
 ::: pitfall pit:zsc-rank-percent (Sıra, puan değildir)
-80 yüzdelik sırası, Lan'ın puanların %80'ini aldığını söylemez. Lan matematikte 100 puanın 70'ini almıştır ve sınıfın %80'i daha azını almıştır. Puanların yüzdesi ile sınıfın yüzdesi farklı şeylerdir.
+80 yüzdelik sırası, Canan'ın puanların %80'ini aldığını söylemez. Canan matematikte 100 puanın 70'ini almıştır ve sınıfın %80'i daha azını almıştır. Puanların yüzdesi ile sınıfın yüzdesi farklı şeylerdir.
 :::
 
 ## Bir normal eğrinin yüzdelikleri

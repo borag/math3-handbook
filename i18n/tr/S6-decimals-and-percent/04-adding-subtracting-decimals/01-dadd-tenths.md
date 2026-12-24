@@ -29,7 +29,7 @@ Aynı toplamı yüzlük karelerde de görebiliriz. Bir kare bir bütündür. Bir
 İlk karede yalnızca 4 sütun kaldı, bu yüzden tarama ikinci karede devam eder. İlk kare artık doludur: 1 bütün. İkinci karede 3 sütun taralıdır: 3 onda bir. Yani yine $0.6 + 0.7 = 1.3$ bulunur.
 
 ::: example ex:dadd-hundredths (İki kısa uzunluk)
-Ben'in kurşun kalemi 0.12 m uzunluğunda. Boya kalemi 0.07 m uzunluğunda. Kalemleri uç uca koyuyor. Kurşun kalem bir metrenin 12 yüzde biri, boya kalemi 7 yüzde biridir. Birlikte $12 + 7 = 19$ yüzde bir eder, yani $0.12 + 0.07 = 0.19$ m.
+Eren'in kurşun kalemi 0.12 m uzunluğunda. Boya kalemi 0.07 m uzunluğunda. Kalemleri uç uca koyuyor. Kurşun kalem bir metrenin 12 yüzde biri, boya kalemi 7 yüzde biridir. Birlikte $12 + 7 = 19$ yüzde bir eder, yani $0.12 + 0.07 = 0.19$ m.
 :::
 
 ## Bu neden işe yarar
@@ -55,5 +55,5 @@ Bazı okurlar $0.6 + 0.7 = 0.13$ yazar. “6 artı 7 on üç” diye görürler 
 ::: check chk:dadd-tenths
 1. $0.4 + 0.5$ ve $0.8 + 0.9$ işlemlerini yapın. İkinci toplam için bir sayı doğrusu çizin.
 2. $0.25 + 0.13$ ve $0.9 - 0.4$ işlemlerini yapın.
-3. Ben $0.5 + 0.5 = 0.10$ diyor. Haklı mı? Nedenini söyleyin.
+3. Eren $0.5 + 0.5 = 0.10$ diyor. Haklı mı? Nedenini söyleyin.
 :::

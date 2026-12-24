@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan grafiğini tamamlıyor. @fig:lgraph-parts grafiği, her parçanın adıyla birlikte gösteriyor.
+Canan grafiğini tamamlıyor. @fig:lgraph-parts grafiği, her parçanın adıyla birlikte gösteriyor.
 
 ::: figure fig:lgraph-parts {fig=s6-lgraph-parts width=0.95}
 Okul bahçesindeki sıcaklığın çizgi grafiği. Etiketler başlığı, zaman eksenini, sıcaklık ekseninin ölçeğini, bir noktayı ve bir doğru parçasını gösterir.
@@ -26,7 +26,7 @@ Grafiğin her parçasının bir görevi vardır:
 
 ## Ölçeğin adımını bulun
 
-Lan'ın grafiğinin ölçeğinde yalnızca 0, 10, 20 ve 30'da sayı vardır. Öbür çizgilerde sayı yoktur. 10 ile 20 arasında 5 aralık vardır. Bu yüzden her aralık $10 \div 5 = 2$ derecedir ve 10 ile 20 arasındaki çizgiler 12, 14, 16 ve 18'dir. Bir grafiği okumadan önce her zaman adımı bulun.
+Canan'ın grafiğinin ölçeğinde yalnızca 0, 10, 20 ve 30'da sayı vardır. Öbür çizgilerde sayı yoktur. 10 ile 20 arasında 5 aralık vardır. Bu yüzden her aralık $10 \div 5 = 2$ derecedir ve 10 ile 20 arasındaki çizgiler 12, 14, 16 ve 18'dir. Bir grafiği okumadan önce her zaman adımı bulun.
 
 ## Bir değeri okuyun
 
@@ -47,7 +47,7 @@ Bir değerin zamanını bulmak için ters yönde gidin. Ölçekte değeri bulun,
 :::
 
 ::: pitfall pit:lgraph-wrong-axis (Zamanı değil, ölçeği okuyun)
-Ben saat 8'deki sıcaklığı istiyor. Zaman ekseninde 8'i okuduğu için 8 °C diyor. Oysa zaman ekseni size nereye bakacağınızı söyler. Sıcaklık soldaki ölçektedir. 8'den noktaya kadar yukarı çıkın, sonra yatay gidin: 16 °C.
+Eren saat 8'deki sıcaklığı istiyor. Zaman ekseninde 8'i okuduğu için 8 °C diyor. Oysa zaman ekseni size nereye bakacağınızı söyler. Sıcaklık soldaki ölçektedir. 8'den noktaya kadar yukarı çıkın, sonra yatay gidin: 16 °C.
 :::
 
 ::: pitfall pit:lgraph-step-one (Bir çizgi her zaman 1 değildir)

@@ -43,7 +43,7 @@ Sayıları en küçükten en büyüğe doğru sıralayın: $305\,000$, $350\,000
 :::
 
 ::: exercise exr:grp-ben-writes {level=2}
-Ben “yetmiş bin altı” sayısını 706 diye yazıyor. Ne yanlış yaptı? Sayıyı doğru biçimde yazın.
+Eren “yetmiş bin altı” sayısını 706 diye yazıyor. Ne yanlış yaptı? Sayıyı doğru biçimde yazın.
 :::
 
 ::: exercise exr:grp-wan-digits {level=2}

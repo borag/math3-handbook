@@ -43,7 +43,7 @@ Hangisi daha uzun? (a) 2 m 5 cm mi, 250 cm mi? (b) 3 m mi, 299 cm mi?
 :::
 
 ::: exercise exr:len-jump {level=2}
-Lan 136 cm uzağa atlıyor. Ben 1 m 18 cm uzağa atlıyor. Hangisi daha uzağa atlıyor ve kaç santimetre daha uzağa?
+Canan 136 cm uzağa atlıyor. Eren 1 m 18 cm uzağa atlıyor. Hangisi daha uzağa atlıyor ve kaç santimetre daha uzağa?
 :::
 
 ::: exercise exr:len-fence {level=2}
@@ -59,11 +59,11 @@ Kim'in boyu 124 cm. 35 cm yüksekliğinde bir kutunun üzerine çıkıyor. Eli b
 :::
 
 ::: exercise exr:len-ribbon {level=3}
-Bir kurdelenin uzunluğu 2 m. Lan her biri 45 cm uzunluğunda üç parça kesiyor. Geriye ne kadar kurdele kalır?
+Bir kurdelenin uzunluğu 2 m. Canan her biri 45 cm uzunluğunda üç parça kesiyor. Geriye ne kadar kurdele kalır?
 :::
 
 ::: exercise exr:len-broken {level=3}
-Ben'in cetveli kırık ve 4'ten başlıyor. Ben kaleminin bir ucunu 4'e koyuyor, öbür ucu 17'de oluyor. Ben şöyle diyor: “Kalemim 17 cm uzunluğunda.” Burada yanlış olan nedir? Kalemin uzunluğu kaçtır?
+Eren'in cetveli kırık ve 4'ten başlıyor. Eren kaleminin bir ucunu 4'e koyuyor, öbür ucu 17'de oluyor. Eren şöyle diyor: “Kalemim 17 cm uzunluğunda.” Burada yanlış olan nedir? Kalemin uzunluğu kaçtır?
 :::
 
 ::: exercise exr:len-pond {level=3}

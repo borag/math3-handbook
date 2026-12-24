@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın bir kutu boya kalemi var. Kutuda 10 kalemlik yer var. Bazı kalemler kutunun içinde, bazıları masanın üzerinde. @fig:crayons-opening içindeki resme bakın. Kutuda kaç kalem var? Dışarıda kaç kalem var? Lan'ın kaç kalemi var?
+Canan'ın bir kutu boya kalemi var. Kutuda 10 kalemlik yer var. Bazı kalemler kutunun içinde, bazıları masanın üzerinde. @fig:crayons-opening içindeki resme bakın. Kutuda kaç kalem var? Dışarıda kaç kalem var? Canan'ın kaç kalemi var?
 
 ::: figure fig:crayons-opening {fig=s1-crayons-opening width=0.78}
 On kalemlik yeri olan bir kutu. Bazı kalemler kutunun içinde, diğerleri masanın üzerinde.
 :::
 
-Kutuda 6 kalem, masada 4 kalem var. Lan'ın 10 kalemi var: hepsini geri koyunca kutu dolar. Yani 6 ile 4, 10 eder. Bu bölümde bir sayıyı mümkün olan her biçimde iki parçaya ayıracağız. On eden sayı çiftlerini öğreneceğiz. Bu çiftler, Bölüm 5'ten Bölüm 7'ye kadar her toplamda size yardımcı olur.
+Kutuda 6 kalem, masada 4 kalem var. Canan'ın 10 kalemi var: hepsini geri koyunca kutu dolar. Yani 6 ile 4, 10 eder. Bu bölümde bir sayıyı mümkün olan her biçimde iki parçaya ayıracağız. On eden sayı çiftlerini öğreneceğiz. Bu çiftler, Bölüm 5'ten Bölüm 7'ye kadar her toplamda size yardımcı olur.
 
 ## Hedefler
 

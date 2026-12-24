@@ -20,7 +20,7 @@ reviewed_by: ""
 
 ::: answer chk:est4-quotients
 1. $4 \times 200 = 800$ ve $4 \times 300 = 1200$, bu yüzden bölüm 200 ile 300 arasındadır. Bölüm 218'dir.
-2. $8 \times 300 = 2400$, bu yüzden bölüm yaklaşık 300'dür. Ben'in bulduğu 32 yanlıştır. Kesin bölüm 302'dir.
+2. $8 \times 300 = 2400$, bu yüzden bölüm yaklaşık 300'dür. Eren'in bulduğu 32 yanlıştır. Kesin bölüm 302'dir.
 3. 4940, 5000'e yakındır ve 52, 50'ye yakındır, bu yüzden bölüm yaklaşık 100'dür. Kesin bölüm 95'tir.
 :::
 
@@ -65,7 +65,7 @@ $3500 + 2700 = 6200$. Kim'in bulduğu 5105, yaklaşık 1100 eksiktir, bu yüzden
 :::
 
 ::: solution exr:est4-check-quotient
-$4 \times 1000 = 4000$ ve 4224, 4000'den büyüktür. Bu yüzden bölüm 1000'den büyüktür ve 4 basamaklıdır. Ben'in bulduğu 156 ise 3 basamaklıdır. Bölümün yüzler basamağındaki 0'ı unutmuş: $4224 \div 4 = 1056$.
+$4 \times 1000 = 4000$ ve 4224, 4000'den büyüktür. Bu yüzden bölüm 1000'den büyüktür ve 4 basamaklıdır. Eren'in bulduğu 156 ise 3 basamaklıdır. Bölümün yüzler basamağındaki 0'ı unutmuş: $4224 \div 4 = 1056$.
 :::
 
 ::: solution exr:est4-big-product
@@ -85,7 +85,7 @@ Tahminin fazla tahmin olması için 38'i 40'a yuvarlayın: $12 \times 40 = 480$.
 :::
 
 ::: solution exr:est4-typed
-$50 \times 5 = 250$, bu yüzden $49 \times 5$ yaklaşık 250'dir ve 2450 yaklaşık on kat büyüktür. Lan 490 yazmış: $490 \times 5 = 2450$. Kesin çarpım $49 \times 5 = 245$'tir.
+$50 \times 5 = 250$, bu yüzden $49 \times 5$ yaklaşık 250'dir ve 2450 yaklaşık on kat büyüktür. Canan 490 yazmış: $490 \times 5 = 2450$. Kesin çarpım $49 \times 5 = 245$'tir.
 :::
 
 ::: hint exr:est4-cannot-tell

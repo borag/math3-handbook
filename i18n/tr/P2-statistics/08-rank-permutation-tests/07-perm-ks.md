@@ -56,12 +56,12 @@ Bunu ispatsız ifade ediyoruz. $K(1.36) = 0.9505$ ve $K(1.224) = 0.900$ olduğun
 $n = 50$ düzgün nokta için $\sqrt n D_n$'nin simüle edilmiş 5000 değerinin ampirik dağılım fonksiyonu (tohum 87); kesikli eğri Kolmogorov'un $K(t)$ limiti.
 :::
 
-::: example ex:perm-lan-ks (Lan'ın beklemeleri ve bir üstel dağılım)
-Lan'ın 12 otobüs beklemesinin (@ex:perm-bus-rank-sum) dağılımı ortalaması 1 olan, yani ortalama beklemesi 10 dakika olan üstel dağılım mıdır? Burada $F_0(x) = 1 - e^{-x}$. Sıralanmış beklemeler 0.02, 0.05, 0.11, 0.21, 0.29, 0.42, 0.49, 0.59, 0.60, 0.88, 1.09 ve 2.66'dır. Formülün 24 teriminin en büyüğü $x_{(9)} = 0.60$ noktasındadır; orada $F_0(0.60) = 0.451$ ve $F_n(0.60) = \frac{9}{12}$ olur, bu yüzden $D_{12} = 0.75 - 0.451 = 0.299$. Limit dağılım $1 - K(\sqrt{12} \cdot 0.299) = 1 - K(1.035) = 0.234$, kesin dağılım ise 0.191 verir. Test reddetmez (@fig:perm-ks).
+::: example ex:perm-lan-ks (Canan'ın beklemeleri ve bir üstel dağılım)
+Canan'ın 12 otobüs beklemesinin (@ex:perm-bus-rank-sum) dağılımı ortalaması 1 olan, yani ortalama beklemesi 10 dakika olan üstel dağılım mıdır? Burada $F_0(x) = 1 - e^{-x}$. Sıralanmış beklemeler 0.02, 0.05, 0.11, 0.21, 0.29, 0.42, 0.49, 0.59, 0.60, 0.88, 1.09 ve 2.66'dır. Formülün 24 teriminin en büyüğü $x_{(9)} = 0.60$ noktasındadır; orada $F_0(0.60) = 0.451$ ve $F_n(0.60) = \frac{9}{12}$ olur, bu yüzden $D_{12} = 0.75 - 0.451 = 0.299$. Limit dağılım $1 - K(\sqrt{12} \cdot 0.299) = 1 - K(1.035) = 0.234$, kesin dağılım ise 0.191 verir. Test reddetmez (@fig:perm-ks).
 :::
 
 ::: figure fig:perm-ks {fig=p2-perm-ks width=0.68}
-Lan'ın 12 beklemesinin ampirik dağılım fonksiyonu (basamaklar) ve ortalaması 1 olan üstel dağılım fonksiyonu (eğri). $x = 0.60$ noktasındaki düşey doğru parçası en büyük farkı, $D_{12} = 0.299$ değerini gösterir.
+Canan'ın 12 beklemesinin ampirik dağılım fonksiyonu (basamaklar) ve ortalaması 1 olan üstel dağılım fonksiyonu (eğri). $x = 0.60$ noktasındaki düşey doğru parçası en büyük farkı, $D_{12} = 0.299$ değerini gösterir.
 :::
 
 ::: pitfall pit:perm-ks-estimated (Aynı veriye uydurulan parametreler)

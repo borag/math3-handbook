@@ -56,7 +56,7 @@ $305 \times 42$'yi bulun. @fig:s4-lmul-4836x27 içindeki (b) resmine bakın. İl
 :::
 
 ::: pitfall pit:lmul-lost-zero (Üstteki sayının 0'ını koruyun)
-Ben $305 \times 2 = 61$ buluyor. 305'in 0 onluğunu atladı. Oysa 305, 3 yüzlük ve 5 birliktir, bu yüzden $305 \times 2$, 6 yüzlük ve 10 birliktir, yani 610'dur. Alt alta çarparken 0 onluk 0 onluk verir ve 0'ı yazarsınız. Kısa bir kontrol bu hatayı yakalar: $305 \times 2$, $300 \times 2 = 600$'den büyüktür, bu yüzden 61 çok küçüktür.
+Eren $305 \times 2 = 61$ buluyor. 305'in 0 onluğunu atladı. Oysa 305, 3 yüzlük ve 5 birliktir, bu yüzden $305 \times 2$, 6 yüzlük ve 10 birliktir, yani 610'dur. Alt alta çarparken 0 onluk 0 onluk verir ve 0'ı yazarsınız. Kısa bir kontrol bu hatayı yakalar: $305 \times 2$, $300 \times 2 = 600$'den büyüktür, bu yüzden 61 çok küçüktür.
 :::
 
 ::: check chk:lmul-bigger

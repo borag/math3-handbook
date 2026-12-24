@@ -43,7 +43,7 @@ Bir kütüphanede 600 kitap var. Pazartesi günü 235 kitap ödünç veriliyor. 
 :::
 
 ::: exercise exr:col-check-sum {level=2}
-Ben, $812 - 357 = 465$ olduğunu söylüyor. Cevabını bir toplamayla kontrol edin. Ben haklı mı? Değilse doğru cevabı bulun.
+Eren, $812 - 357 = 465$ olduğunu söylüyor. Cevabını bir toplamayla kontrol edin. Eren haklı mı? Değilse doğru cevabı bulun.
 :::
 
 ::: exercise exr:col-thousand {level=2}
@@ -63,11 +63,11 @@ Altı kartınız var: 1, 2, 3, 4, 5 ve 6. Her kartı bir kez kullanarak üç bas
 :::
 
 ::: exercise exr:col-ben-cards {level=3}
-“1000'e en yakın sayı” oyununda Ben'in kartları 1, 2, 4, 6, 7 ve 9. $614 + 297 = 911$ işlemini yaptı. Onun kartlarıyla 1000'e daha yakın bir toplam bulun.
+“1000'e en yakın sayı” oyununda Eren'in kartları 1, 2, 4, 6, 7 ve 9. $614 + 297 = 911$ işlemini yaptı. Onun kartlarıyla 1000'e daha yakın bir toplam bulun.
 :::
 
 ::: exercise exr:col-no-break {level=3}
-Lan şöyle diyor: “999'dan bir sayı çıkarırken hiçbir zaman bozmam gerekmez.” Lan haklı mı? Neden?
+Canan şöyle diyor: “999'dan bir sayı çıkarırken hiçbir zaman bozmam gerekmez.” Canan haklı mı? Neden?
 :::
 
 ## Konuşalım

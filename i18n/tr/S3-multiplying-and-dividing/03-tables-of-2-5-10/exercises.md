@@ -39,7 +39,7 @@ Avluda 8 bisiklet var. Bisikletlerin toplam kaç tekerleği var?
 :::
 
 ::: exercise exr:tab-coins-mix {level=2}
-Lan'ın 4 tane 10'luk, 3 tane 5'lik ve 2 tane 2'lik madenî parası var. Lan'ın kaç parası var?
+Canan'ın 4 tane 10'luk, 3 tane 5'lik ve 2 tane 2'lik madenî parası var. Canan'ın kaç parası var?
 :::
 
 ::: exercise exr:tab-missing {level=2}
@@ -59,7 +59,7 @@ Onluk çarpımlardan yararlanarak $4 \times 5$, $8 \times 5$ ve $10 \times 5$ ç
 :::
 
 ::: exercise exr:tab-pay-exact {level=3}
-Bir oyuncak 45 tutuyor. Ben'in yalnızca 5'lik madenî paraları var. Kaç madenî para öder? Kim'in yalnızca 10'luk madenî paraları var. Tam 45'i ödeyebilir mi?
+Bir oyuncak 45 tutuyor. Eren'in yalnızca 5'lik madenî paraları var. Kaç madenî para öder? Kim'in yalnızca 10'luk madenî paraları var. Tam 45'i ödeyebilir mi?
 :::
 
 ::: exercise exr:tab-legs {level=3}
@@ -67,7 +67,7 @@ Bir avluda 4 tavuk ve 3 köpek var. Bir tavuğun 2, bir köpeğin 4 bacağı var
 :::
 
 ::: exercise exr:tab-ten-fives {level=3}
-Ben şöyle diyor: “$10 \times 5$ ve $5 \times 10$ ikisi de 50.” Onun neden haklı olduğunu madenî paralarla gösterin.
+Eren şöyle diyor: “$10 \times 5$ ve $5 \times 10$ ikisi de 50.” Onun neden haklı olduğunu madenî paralarla gösterin.
 :::
 
 ## Konuşalım

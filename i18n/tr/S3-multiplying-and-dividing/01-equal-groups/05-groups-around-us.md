@@ -27,7 +27,7 @@ Bu, @prop:eqg-times-meaning önermesindeki çarpma işaretinin anlamıdır. Topl
 :::
 
 ::: pitfall pit:eqg-first-number (Hikâyedeki ilk sayı)
-Hikâye şöyle diyor: “Her kutuda 6 yumurta var. Kim 3 kutu alıyor.” Ben, hikâyede 6 ilk geldiği için $6 \times 3$ yazıyor. Oysa 6'şarlı 3 grup var, bu yüzden bu kitapta $3 \times 6$ yazarsınız. Sözcüklerin sırası ne olursa olsun, önce grupları bulun. (Bölüm 4'te ikisinin de 18 verdiğini göreceksiniz, ama anlamı 6'şarlı 3 gruptur.)
+Hikâye şöyle diyor: “Her kutuda 6 yumurta var. Kim 3 kutu alıyor.” Eren, hikâyede 6 ilk geldiği için $6 \times 3$ yazıyor. Oysa 6'şarlı 3 grup var, bu yüzden bu kitapta $3 \times 6$ yazarsınız. Sözcüklerin sırası ne olursa olsun, önce grupları bulun. (Bölüm 4'te ikisinin de 18 verdiğini göreceksiniz, ama anlamı 6'şarlı 3 gruptur.)
 :::
 
 ::: check chk:eqg-around

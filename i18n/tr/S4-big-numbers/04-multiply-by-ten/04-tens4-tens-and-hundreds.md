@@ -33,7 +33,7 @@ $30 \times 400$ gibi sıfırla biten iki sayıyı çarpmak için sıfırların �
 :::
 
 ::: pitfall pit:tens4-table-zero (Tablodan gelen sıfır)
-Ben $50 \times 40 = 200$ yazıyor. $5 \times 4 = 20$ buldu ve arkasına bir 0 koydu. Oysa 50 ve 40'ta iki sıfır var, bu yüzden 20'nin arkasına iki sıfır daha gerekir: $50 \times 40 = 2000$. 20'deki 0 çarpım tablosundan gelir ve iki sıfırdan biri değildir.
+Eren $50 \times 40 = 200$ yazıyor. $5 \times 4 = 20$ buldu ve arkasına bir 0 koydu. Oysa 50 ve 40'ta iki sıfır var, bu yüzden 20'nin arkasına iki sıfır daha gerekir: $50 \times 40 = 2000$. 20'deki 0 çarpım tablosundan gelir ve iki sıfırdan biri değildir.
 :::
 
 ## Oyun: Sıfır kartları
@@ -49,15 +49,15 @@ Oyuncu sayısı: 2 ya da daha fazla. 1'den 9'a kadar rakam kartları gerekir. He
 @fig:tens4-game oyunun bir turunu gösteriyor.
 
 ::: figure fig:tens4-game {fig=s4-tens4-game width=0.95}
-(a) Ben, 3 ve 4 kartlarını seçti: $30 \times 400 = 12\,000$, bu hedeften 2000 fazladır. (b) Kim, 2 ve 5 kartlarını seçti: $20 \times 500 = 10\,000$, tam hedefte.
+(a) Eren, 3 ve 4 kartlarını seçti: $30 \times 400 = 12\,000$, bu hedeften 2000 fazladır. (b) Kim, 2 ve 5 kartlarını seçti: $20 \times 500 = 10\,000$, tam hedefte.
 :::
 
-Bu turda Ben'in kartları 3, 4 ve 7'ydi. 3 ile 4'ü seçti, çünkü $3 \times 4 = 12$, 10'a yakın. Kim'in kartları 2, 5 ve 8'di ve $2 \times 5 = 10$. Bu turu Kim kazanır.
+Bu turda Eren'in kartları 3, 4 ve 7'ydi. 3 ile 4'ü seçti, çünkü $3 \times 4 = 12$, 10'a yakın. Kim'in kartları 2, 5 ve 8'di ve $2 \times 5 = 10$. Bu turu Kim kazanır.
 
 Oyun hakkında konuşun. Hangi rakamın 00 kartını alması fark eder mi? $30 \times 400$'ü ve $300 \times 40$'ı deneyin. $10\,000$'e yaklaşmak için hangi iki rakamı seçmelisiniz?
 
 ::: check chk:tens4-tens-and-hundreds
 1. $40 \times 200$'ü ve $90 \times 300$'ü bulun.
 2. $50 \times 60$'ı ve $500 \times 60$'ı bulun.
-3. Oyunda Lan'ın kartları 3, 6 ve 9. Hangi iki kartı seçmelidir?
+3. Oyunda Canan'ın kartları 3, 6 ve 9. Hangi iki kartı seçmelidir?
 :::

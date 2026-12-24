@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim'in Ben için bir bilmecesi var. “1'den 9'a kadar olan sayıları kareye yerleştir, her hücreye bir sayı gelsin. Her satırın, her sütunun ve her köşegenin toplamı aynı olmalı.” @fig:pzr-opening içindeki resme bakın. Nereden başlarsınız?
+Kim'in Eren için bir bilmecesi var. “1'den 9'a kadar olan sayıları kareye yerleştir, her hücreye bir sayı gelsin. Her satırın, her sütunun ve her köşegenin toplamı aynı olmalı.” @fig:pzr-opening içindeki resme bakın. Nereden başlarsınız?
 
 ::: figure fig:pzr-opening {fig=s8-pzr-opening width=0.6}
 Kim'in bilmecesi: 9 hücreli boş bir kare ve 1'den 9'a kadar sayı kartları.
 :::
 
-Ben kartları rastgele deneyebilir ama onları yerleştirmenin çok fazla yolu var. İyi bir bilmecenin arkasında bir kural vardır. Kuralı bulduğunuzda bilmece kolaylaşır. Bu bölümde beş bilmecenin ve oyunun kurallarını bulacaksınız. Kitabın bütün araçlarını kullanacaksınız: örüntüler, tablolar, harfler ve denklemler.
+Eren kartları rastgele deneyebilir ama onları yerleştirmenin çok fazla yolu var. İyi bir bilmecenin arkasında bir kural vardır. Kuralı bulduğunuzda bilmece kolaylaşır. Bu bölümde beş bilmecenin ve oyunun kurallarını bulacaksınız. Kitabın bütün araçlarını kullanacaksınız: örüntüler, tablolar, harfler ve denklemler.
 
 ## Hedefler
 

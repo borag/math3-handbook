@@ -39,7 +39,7 @@ $31 \div 4$, $44 \div 6$, $50 \div 7$ ve $60 \div 8$ işlemlerini bulun.
 :::
 
 ::: exercise exr:rem-correct-it {level=2}
-Ben, $33 \div 5 = 5 \text{ kalan } 8$ yazıyor. Neresi yanlış? Doğru cevabı yazın.
+Eren, $33 \div 5 = 5 \text{ kalan } 8$ yazıyor. Neresi yanlış? Doğru cevabı yazın.
 :::
 
 ::: exercise exr:rem-boats {level=2}
@@ -55,7 +55,7 @@ Bu bölmelerden hangilerinin kalanı yoktur: $24 \div 5$, $24 \div 6$, $24 \div 
 :::
 
 ::: exercise exr:rem-find-the-number {level=3}
-Lan bir sayı tutuyor. Bu sayıyı 4'e bölünce 6 kalan 3 buluyor. Lan'ın sayısı kaçtır?
+Canan bir sayı tutuyor. Bu sayıyı 4'e bölünce 6 kalan 3 buluyor. Canan'ın sayısı kaçtır?
 :::
 
 ::: exercise exr:rem-all-remainders {level=3}

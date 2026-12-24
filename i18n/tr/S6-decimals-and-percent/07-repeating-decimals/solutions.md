@@ -67,7 +67,7 @@ $\frac{1}{11} = 0.\overline{09}$, $\frac{2}{11} = 0.\overline{18}$ ve $\frac{3}{
 :::
 
 ::: solution exr:rep-simplest
-Ben haklı değil. Önce her kesri en sade biçimde yazın: $\frac{6}{15} = \frac{2}{5} = 0.4$, $\frac{9}{24} = \frac{3}{8} = 0.375$ ve $\frac{12}{30} = \frac{2}{5} = 0.4$. Her kesirde paydanın 3 çarpanı payla sadeleşir, bu yüzden üç ondalık gösterimin hepsi sonludur.
+Eren haklı değil. Önce her kesri en sade biçimde yazın: $\frac{6}{15} = \frac{2}{5} = 0.4$, $\frac{9}{24} = \frac{3}{8} = 0.375$ ve $\frac{12}{30} = \frac{2}{5} = 0.4$. Her kesirde paydanın 3 çarpanı payla sadeleşir, bu yüzden üç ondalık gösterimin hepsi sonludur.
 :::
 
 ::: solution exr:rep-round
@@ -75,7 +75,7 @@ Ben haklı değil. Önce her kesri en sade biçimde yazın: $\frac{6}{15} = \fra
 :::
 
 ::: solution exr:rep-rope
-(a) $20 \div 3 = 6.666\ldots$ m $= 6.\overline{6}$ m. (b) 6.67 m. (c) Hayır. 6.67 m'lik üç parça için $3 \times 6.67 = 20.01$ m gerekir ve bu 20 m'den fazladır. Lan, 6.66 m'lik 3 parça kesebilir ve 0.02 m artar.
+(a) $20 \div 3 = 6.666\ldots$ m $= 6.\overline{6}$ m. (b) 6.67 m. (c) Hayır. 6.67 m'lik üç parça için $3 \times 6.67 = 20.01$ m gerekir ve bu 20 m'den fazladır. Canan, 6.66 m'lik 3 parça kesebilir ve 0.02 m artar.
 :::
 
 ::: hint exr:rep-which-denominators

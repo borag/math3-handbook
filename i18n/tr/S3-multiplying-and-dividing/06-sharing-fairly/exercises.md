@@ -23,11 +23,11 @@ Sesli okuyun ve çocuklar arasında paylaşılan şekerler için her sayının n
 :::
 
 ::: exercise exr:shr-biscuits {level=1}
-Ben, 18 bisküviyi 2 arkadaşı arasında eşit olarak paylaştırıyor. Her arkadaş kaç bisküvi alır?
+Eren, 18 bisküviyi 2 arkadaşı arasında eşit olarak paylaştırıyor. Her arkadaş kaç bisküvi alır?
 :::
 
 ::: exercise exr:shr-wheels-of-bikes {level=1}
-Lan, okuldaki bisikletlerin üzerinde 16 tekerlek sayıyor. Her bisikletin 2 tekerleği var. Kaç bisiklet var?
+Canan, okuldaki bisikletlerin üzerinde 16 tekerlek sayıyor. Her bisikletin 2 tekerleği var. Kaç bisiklet var?
 :::
 
 ::: exercise exr:shr-ones-zeros {level=1}
@@ -51,7 +51,7 @@ Kim'in yalnızca 5'lik madenî paraları var ve hepsi birlikte 35 ediyor. Kim'in
 :::
 
 ::: exercise exr:shr-fair-or-not {level=2}
-Lan, 20 çıkartmayı 4 sayfaya 6, 5, 5 ve 4 olarak paylaştırıyor. Bu adil mi? Değilse adil olması için çıkartmaları taşıyın. O zaman her sayfada kaç çıkartma olur?
+Canan, 20 çıkartmayı 4 sayfaya 6, 5, 5 ve 4 olarak paylaştırıyor. Bu adil mi? Değilse adil olması için çıkartmaları taşıyın. O zaman her sayfada kaç çıkartma olur?
 :::
 
 ::: exercise exr:shr-missing-number {level=3}
@@ -63,11 +63,11 @@ Eksik sayıları yazın: $\square \div 3 = 6$, $36 \div \square = 4$, $\square \
 :::
 
 ::: exercise exr:shr-chairs-in-rows {level=3}
-48 sandalye var. Ben 6'şarlı sıralar istiyor, Kim ise 6 sıra istiyor. Ben kaç sıra elde eder? Kim'in her sırasında kaç sandalye olur? Cevaplar neden aynıdır?
+48 sandalye var. Eren 6'şarlı sıralar istiyor, Kim ise 6 sıra istiyor. Eren kaç sıra elde eder? Kim'in her sırasında kaç sandalye olur? Cevaplar neden aynıdır?
 :::
 
 ::: exercise exr:shr-by-zero {level=3}
-Kim şöyle diyor: “$5 \div 0 = 0$, çünkü kimse bir şey almıyor.” Ben ise şöyle diyor: “$5 \div 0 = 5$, çünkü 5'in hepsi artıyor.” İkisinin de neden yanlış olduğunu açıklayın.
+Kim şöyle diyor: “$5 \div 0 = 0$, çünkü kimse bir şey almıyor.” Eren ise şöyle diyor: “$5 \div 0 = 5$, çünkü 5'in hepsi artıyor.” İkisinin de neden yanlış olduğunu açıklayın.
 :::
 
 ## Konuşalım

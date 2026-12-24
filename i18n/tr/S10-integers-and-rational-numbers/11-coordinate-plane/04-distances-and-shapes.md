@@ -27,7 +27,7 @@ Kasaba haritasında park $(-3, 2)$ noktasında, okul ise $(3, 2)$ noktasındadı
 :::
 
 ::: example ex:quad-distance-non (Örnek olmayan bir durum)
-Ben, $(-3, 2)$ ile $(3, 2)$ arasındaki uzaklığı $3 - 3 = 0$ olarak buluyor. $-3$'ün eksi işaretini atlıyor. Uzaklığın 0 olması, iki noktanın aynı nokta olduğu anlamına gelirdi. Oysa bu noktalar $y$ ekseninin zıt taraflarındadır. Birinci koordinatların farkı $-3 - 3 = -6$'dır ve uzaklık bunun mutlak değeri olan 6'dır.
+Eren, $(-3, 2)$ ile $(3, 2)$ arasındaki uzaklığı $3 - 3 = 0$ olarak buluyor. $-3$'ün eksi işaretini atlıyor. Uzaklığın 0 olması, iki noktanın aynı nokta olduğu anlamına gelirdi. Oysa bu noktalar $y$ ekseninin zıt taraflarındadır. Birinci koordinatların farkı $-3 - 3 = -6$'dır ve uzaklık bunun mutlak değeri olan 6'dır.
 :::
 
 Bu kural yalnızca aynı yatay doğru ya da aynı düşey doğru üzerindeki iki nokta içindir. $(0, 0)$ ve $(3, 4)$ noktaları aynı yatay ya da düşey doğru üzerinde değildir ve aralarındaki uzaklık $|0 - 3|$ ya da $|0 - 4|$ değildir. Aralarındaki uzaklık 5'tir ama bunun kuralı S12'de Pisagor bağıntısıyla birlikte gelir.

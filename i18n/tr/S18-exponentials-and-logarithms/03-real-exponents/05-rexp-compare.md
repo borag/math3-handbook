@@ -35,7 +35,7 @@ $y = 2^x$ ve $y = 3^x$ grafikleri $(0, 1)$ noktasında kesişir. $x = 1.5$ için
 :::
 
 ::: pitfall pit:rexp-larger-base (Büyük taban her zaman büyük kuvvet verir)
-Ben şöyle diyor: “3, 2'den büyük olduğu için $3^{-2}$, $2^{-2}$'den büyüktür.” Oysa $3^{-2} = \frac{1}{9}$ ve $2^{-2} = \frac{1}{4}$. Üs negatif olduğunda büyük taban daha küçük kuvveti verir. Karşılaştırmadan önce üssün işaretine bakın.
+Eren şöyle diyor: “3, 2'den büyük olduğu için $3^{-2}$, $2^{-2}$'den büyüktür.” Oysa $3^{-2} = \frac{1}{9}$ ve $2^{-2} = \frac{1}{4}$. Üs negatif olduğunda büyük taban daha küçük kuvveti verir. Karşılaştırmadan önce üssün işaretine bakın.
 :::
 
 ## Tabanları ya da üsleri eşitlemek

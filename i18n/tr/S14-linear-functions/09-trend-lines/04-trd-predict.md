@@ -55,7 +55,7 @@ $x = 365$ için eğilim doğrusu $\frac{3}{2} \times 365 + 1 = 548.5$ verir. Bir
 :::
 
 ::: pitfall pit:trd-cause (Eğilim bir neden değildir)
-Yazın bir kasabada daha çok dondurma satılır ve daha çok kişi yüzer. Günlük satılan dondurma ile yüzücü sayısının serpilme grafiği yükselir. Lan dondurmanın insanları yüzdürdüğünü söylüyor. Ama her iki nicelik de günün sıcaklığıyla birlikte artar. İki nicelik arasındaki bir eğilim, onların birlikte gittiğini gösterir, birinin diğerine neden olduğunu göstermez.
+Yazın bir kasabada daha çok dondurma satılır ve daha çok kişi yüzer. Günlük satılan dondurma ile yüzücü sayısının serpilme grafiği yükselir. Canan dondurmanın insanları yüzdürdüğünü söylüyor. Ama her iki nicelik de günün sıcaklığıyla birlikte artar. İki nicelik arasındaki bir eğilim, onların birlikte gittiğini gösterir, birinin diğerine neden olduğunu göstermez.
 :::
 
 ::: check chk:trd-predict

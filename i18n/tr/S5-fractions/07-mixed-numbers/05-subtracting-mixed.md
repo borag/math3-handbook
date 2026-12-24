@@ -65,5 +65,5 @@ Beşe yarış oyununun tahtası: dörtte birlerle 0'dan 5'e giden bir sayı doğ
 ::: check chk:subtracting-mixed
 1. $5\frac{4}{5} - 2\frac{1}{5}$ işlemini yapın.
 2. $4\frac{1}{3} - 1\frac{2}{3}$ işlemini yapın.
-3. Oyunda Lan $3\frac{1}{4}$'de. Hangi kart onu tam olarak 5'e götürür?
+3. Oyunda Canan $3\frac{1}{4}$'de. Hangi kart onu tam olarak 5'e götürür?
 :::

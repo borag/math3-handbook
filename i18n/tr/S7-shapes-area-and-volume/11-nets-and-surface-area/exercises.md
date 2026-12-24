@@ -47,11 +47,11 @@ Bir piramidin tabanı $n$ kenarlıdır. Piramidin $n + 1$ yüzü, $n + 1$ köşe
 :::
 
 ::: exercise exr:nets-card {level=2}
-Bir küpün ayrıtları 20 cm'dir. (a) Yüzey alanını bulun. (b) Lan'ın 80 cm'ye 60 cm'lik bir karton levhası var. Bu levhadan küpün açınımını tek parça olarak kesebilir mi? @fig:nets-eleven içindeki açınımlardan yararlanın.
+Bir küpün ayrıtları 20 cm'dir. (a) Yüzey alanını bulun. (b) Canan'ın 80 cm'ye 60 cm'lik bir karton levhası var. Bu levhadan küpün açınımını tek parça olarak kesebilir mi? @fig:nets-eleven içindeki açınımlardan yararlanın.
 :::
 
 ::: exercise exr:nets-tank {level=2}
-Kapaksız bir su deposunun uzunluğu 2 m, genişliği 1.5 m ve yüksekliği 1 m'dir. Ben deponun içini boyuyor. Kaç metrekare boyar?
+Kapaksız bir su deposunun uzunluğu 2 m, genişliği 1.5 m ve yüksekliği 1 m'dir. Eren deponun içini boyuyor. Kaç metrekare boyar?
 :::
 
 ::: exercise exr:nets-l-cubes {level=2}

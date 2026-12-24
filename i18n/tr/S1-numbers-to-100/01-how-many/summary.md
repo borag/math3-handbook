@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başında kasede 7 elma var. Lan bir elmayı iki kez saydı, Ben ise bir elmayı atladı.
+- Bölümün başında kasede 7 elma var. Canan bir elmayı iki kez saydı, Eren ise bir elmayı atladı.
 - Saymak için sayı sözcüklerini sırayla söyleyin, her nesne için bir sözcük söyleyin.
 - Bir sayımın son sözcüğü, gruptaki nesnelerin sayısıdır.
 - İstediğiniz sırayla sayabilirsiniz. Her zaman aynı sayıyı bulursunuz (@prop:count-any-order).

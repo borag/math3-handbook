@@ -29,21 +29,21 @@ Bir dönüş iki yöne gidebilir. Bir saatin ibreleri bir yöne döner: 12'den 1
 
 ## Kuzey, doğu, güney ve batı
 
-Bir harita dört yön kullanır: kuzey, doğu, güney ve batı. Çoğu haritada kuzey yukarıda, doğu sağdadır. @fig:pla-compass, kuzeye bakan Ben'i gösteriyor. Saat yönünde bir çeyrek dönüş onu doğuya baktırır. Saat yönünde iki çeyrek dönüş daha onu önce güneye, sonra batıya baktırır.
+Bir harita dört yön kullanır: kuzey, doğu, güney ve batı. Çoğu haritada kuzey yukarıda, doğu sağdadır. @fig:pla-compass, kuzeye bakan Eren'i gösteriyor. Saat yönünde bir çeyrek dönüş onu doğuya baktırır. Saat yönünde iki çeyrek dönüş daha onu önce güneye, sonra batıya baktırır.
 
 ::: figure fig:pla-compass {fig=s7-pla-compass width=0.7}
-Solda: Ben kuzeye bakar ve doğuya bakmak için saat yönünde bir çeyrek dönüş yapar. Sağda: yelkovan 12'den 3'e bir çeyrek dönüş yapar.
+Solda: Eren kuzeye bakar ve doğuya bakmak için saat yönünde bir çeyrek dönüş yapar. Sağda: yelkovan 12'den 3'e bir çeyrek dönüş yapar.
 :::
 
 Bir saatin yelkovanı 60 dakikada bir tam dönüş yapar. 15 dakikada bu dönüşün dörtte birini yapar: @fig:pla-compass içindeki gibi 12'den 3'e. 30 dakikada bir yarım dönüş yapar: 12'den 6'ya. “Çeyrek geçe” ve “buçuk” dememizin nedeni budur (S2, Bölüm 11).
 
-::: example ex:pla-face-where (Ben nereye bakıyor?)
-Ben doğuya bakıyor. Bir yarım dönüş yapıyor. Şimdi batıya bakıyor, çünkü yarım dönüş onu ters yöne baktırır. Sonra saat yönünün tersine bir çeyrek dönüş yapıyor. Batıdan saat yönünün tersine bir çeyrek dönüş onu güneye baktırır.
+::: example ex:pla-face-where (Eren nereye bakıyor?)
+Eren doğuya bakıyor. Bir yarım dönüş yapıyor. Şimdi batıya bakıyor, çünkü yarım dönüş onu ters yöne baktırır. Sonra saat yönünün tersine bir çeyrek dönüş yapıyor. Batıdan saat yönünün tersine bir çeyrek dönüş onu güneye baktırır.
 :::
 
 ## Bir yönde dörtte üç, öbür yönde dörtte bir
 
-Lan kuzeye bakıyor ve saat yönünde dörtte üç dönüş yapıyor. Kim kuzeye bakıyor ve saat yönünün tersine bir çeyrek dönüş yapıyor. Lan batıya bakıyor, Kim de batıya bakıyor. Bu bir rastlantı mı?
+Canan kuzeye bakıyor ve saat yönünde dörtte üç dönüş yapıyor. Kim kuzeye bakıyor ve saat yönünün tersine bir çeyrek dönüş yapıyor. Canan batıya bakıyor, Kim de batıya bakıyor. Bu bir rastlantı mı?
 
 ::: proposition prop:pla-three-quarters (Aynı yöne giden iki yol)
 Herhangi bir yönden başlayınca, saat yönünde dörtte üç dönüş ile saat yönünün tersine bir çeyrek dönüş aynı yönde biter.
@@ -75,5 +75,5 @@ Robot üç karta uyar. F onu bir kare ileri götürür. R onu bulunduğu karede 
 ::: check chk:pla-turns
 1. Kim güneye bakıyor. Saat yönünde bir çeyrek dönüş yapıyor. Şimdi nereye bakıyor?
 2. Yelkovan 5:15'ten 5:45'e kadar ne kadar döner?
-3. Ben saat yönünün tersine dörtte üç dönüş yapıyor. Saat yönünde hangi dönüş aynı yönde biter?
+3. Eren saat yönünün tersine dörtte üç dönüş yapıyor. Saat yönünde hangi dönüş aynı yönde biter?
 :::

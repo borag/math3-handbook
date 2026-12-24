@@ -6,15 +6,15 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın yazıcısı için bir paket kâğıdı var. Pakette bir kâğıdın kalınlığının 0.1 mm olduğu yazıyor. Lan, “Bu çok ince,” diyor. “10 kâğıttan oluşan bir destenin yüksekliği ne kadar? 1000 kâğıttan oluşan destenin yüksekliği ne kadar?”
+Canan'ın yazıcısı için bir paket kâğıdı var. Pakette bir kâğıdın kalınlığının 0.1 mm olduğu yazıyor. Canan, “Bu çok ince,” diyor. “10 kâğıttan oluşan bir destenin yüksekliği ne kadar? 1000 kâğıttan oluşan destenin yüksekliği ne kadar?”
 
-Kim her 10 için sayının sonuna bir 0 yazıyor. “10 kâğıt 0.10 mm,” diyor, “1000 kâğıt da 0.1000 mm.” Ben ise katılmıyor. “1000 kâğıttan oluşan deste, bir kâğıttan daha yüksek,” diyor. “Senin sayıların hepsi aynı.” @fig:dpl-opening içindeki resme bakın. Hangi çocuk haklı?
+Kim her 10 için sayının sonuna bir 0 yazıyor. “10 kâğıt 0.10 mm,” diyor, “1000 kâğıt da 0.1000 mm.” Eren ise katılmıyor. “1000 kâğıttan oluşan deste, bir kâğıttan daha yüksek,” diyor. “Senin sayıların hepsi aynı.” @fig:dpl-opening içindeki resme bakın. Hangi çocuk haklı?
 
 ::: figure fig:dpl-opening {fig=s6-dpl-opening width=0.9}
 Yandan görülen kâğıt desteleri, ölçekli çizilmiştir. Bir kâğıt 0.1 mm kalınlığındadır. 10 kâğıttan oluşan deste 1 mm, 100 kâğıttan oluşan deste 10 mm, 1000 kâğıttan oluşan deste 100 mm yüksekliğindedir.
 :::
 
-Ben haklı. On kâğıt, milimetrenin 10 onda biri eder ve 10 onda bir 1 bütün eder. Yani 10 kâğıt 1 mm, 1000 kâğıt 100 mm yüksekliğindedir ve bu da 10 cm eder. 0.1'i 10 ile çarptığımızda 1 rakamı onda birler basamağından birler basamağına geçer. Kim'in sıfırları 1 rakamını yerinden oynatmaz, bu yüzden sayıyı değiştirmez.
+Eren haklı. On kâğıt, milimetrenin 10 onda biri eder ve 10 onda bir 1 bütün eder. Yani 10 kâğıt 1 mm, 1000 kâğıt 100 mm yüksekliğindedir ve bu da 10 cm eder. 0.1'i 10 ile çarptığımızda 1 rakamı onda birler basamağından birler basamağına geçer. Kim'in sıfırları 1 rakamını yerinden oynatmaz, bu yüzden sayıyı değiştirmez.
 
 Bu bölümde bir sayıyı 10, 100 ya da 1000 ile çarptığınızda ya da böldüğünüzde her rakamın nereye gittiğini bulacaksınız. Bu arada yüzde birden daha küçük bir parçayla tanışacaksınız: binde bir.
 

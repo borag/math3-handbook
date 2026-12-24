@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Ben, çitin $\frac{2}{7} + \frac{3}{7} = \frac{5}{7}$ kadarını boyar, $\frac{5}{14}$ kadarını değil.
+- Eren, çitin $\frac{2}{7} + \frac{3}{7} = \frac{5}{7}$ kadarını boyar, $\frac{5}{14}$ kadarını değil.
 - Paydaları eşit kesirler, $\frac{2}{7}$ ve $\frac{3}{7}$ gibi paydaları aynı olan kesirlerdir.
 - Paydaları eşit kesirleri toplamak için payları toplayın ve paydayı aynen yazın (@prop:same-add).
 - Payda değişmez, çünkü parçaların büyüklüğünü belirtir. Parçaları birleştirmek, aynı büyüklükte daha çok parça verir.

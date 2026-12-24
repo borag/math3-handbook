@@ -43,11 +43,11 @@ $24\,873$'ü en yakın binliğe yuvarlamak için üç adım. Binler basamağınd
 :::
 
 ::: pitfall pit:rnd4-keep-zeros (Sıfırları koruyun)
-Lan, $24\,873$'ü en yakın binliğe yuvarlıyor ve 25 yazıyor. Ama 25, yirmi beştir, yirmi beş bin değil. Yuvarlanan basamağın sağındaki rakamlar 0 olur ve sayıda kalır: $25\,000$.
+Canan, $24\,873$'ü en yakın binliğe yuvarlıyor ve 25 yazıyor. Ama 25, yirmi beştir, yirmi beş bin değil. Yuvarlanan basamağın sağındaki rakamlar 0 olur ve sayıda kalır: $25\,000$.
 :::
 
 ::: check chk:rnd4-thousand
 1. 3608'i, 3499'u ve $12\,750$'yi en yakın binliğe yuvarlayın.
 2. En yakın binliğe yuvarlamak için hangi rakama bakarsınız?
-3. Ben, 8501'in en yakın binliğe yuvarlanınca 8000 olduğunu söylüyor. Haklı mı?
+3. Eren, 8501'in en yakın binliğe yuvarlanınca 8000 olduğunu söylüyor. Haklı mı?
 :::

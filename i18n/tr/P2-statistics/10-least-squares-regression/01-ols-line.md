@@ -19,7 +19,7 @@ $$ \hat b = \frac{S_{xy}}{S_{xx}} , \qquad \hat a = \bar y - \hat b \bar x , $$ 
 Bu, @prop:regression-line önermesinden çıkar. Doğru, ortalamalar noktası $(\bar x, \bar y)$'den geçer ve minimumdaki hataların toplamı 0'dır.
 
 ::: example ex:ols-spring (Yay)
-Lan bir yaya 1 ile 5 kg arasında yükler asar ve yayın ne kadar uzadığını santimetre cinsinden ölçer:
+Canan bir yaya 1 ile 5 kg arasında yükler asar ve yayın ne kadar uzadığını santimetre cinsinden ölçer:
 
 | yük $x$ | 1 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ Tom 200 öğrenciye bir sınav yapar ve puanı en düşük 20 öğrenciye özel 
 $$ Y_i = \beta_0 + \beta_1 x_i + \varepsilon_i , \qquad i = 1, \dots, n , $$
 Burada $\beta_0$ ve $\beta_1$ bilinmeyen sayılardır, $x_i$ değerleri bilinen sayılardır ve $\varepsilon_i$ hataları rastgeledir: ortalamaları 0'dır, varyansları aynı $\sigma^2$'dir ve aralarında korelasyon yoktur. $y = \beta_0 + \beta_1 x$ doğrusu gerçek doğrudur ve her $x$ için $Y$'nin ortalamasını verir. @eq:ols-line içindeki uydurulan $\hat\beta_0 + \hat\beta_1 x$ doğrusu onun bir kestirimidir.
 
-Model $x_i$ değerlerini sabit sayar. Lan'ın deneyinde yükleri o seçti, bu yüzden bu doğaldır. $x_i$ değerleri babaların boyları gibi rastgele olduğunda modeli, gözlenen $x_i$ verildiğinde $Y$'nin dağılımı için kullanırız. Bu bölümün bütün sonuçları o zaman $x_1, \dots, x_n$ verildiğinde geçerlidir.
+Model $x_i$ değerlerini sabit sayar. Canan'ın deneyinde yükleri o seçti, bu yüzden bu doğaldır. $x_i$ değerleri babaların boyları gibi rastgele olduğunda modeli, gözlenen $x_i$ verildiğinde $Y$'nin dağılımı için kullanırız. Bu bölümün bütün sonuçları o zaman $x_1, \dots, x_n$ verildiğinde geçerlidir.
 
 Hatalar üzerindeki üç koşulun ağırlığı farklıdır. Ortalamanın 0 olması, gerçek ilişkinin bir doğru olduğunu söyler. Eşit varyanslar ve korelasyonsuzluk, en küçük kareler kestiricisini iyi bir seçim yapar ve @sec:ols-moments içindeki basit formülleri verir. @sec:ols-inference dördüncü bir koşul olarak normal hataları ekler ve kesin aralıklar elde eder.
 

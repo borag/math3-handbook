@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Tuan'ın 20 parası var ve her hafta 5 biriktiriyor. Lan'ın 12 parası var ve o da her hafta 5 biriktiriyor. $x$ hafta sonra Tuan'ın parası $y = 5x + 20$, Lan'ın parası $y = 5x + 12$ olur. Paraları ne zaman eşit olur? Hiçbir zaman: Tuan her zaman 8 öndedir. $y = 5x + 20$, $y = 5x + 12$ sisteminin çözümü yoktur ve iki doğrusu paraleldir. Bu kısımda, iki birinci dereceden denklemden oluşan bir sistemin ya tam olarak bir çözümü olduğunu, ya hiç çözümü olmadığını, ya da sonsuz çoklukta çözümü olduğunu ispatlıyoruz ve bu üç durumu denklemlere bakarak ayırt ediyoruz.
+Tuan'ın 20 parası var ve her hafta 5 biriktiriyor. Canan'ın 12 parası var ve o da her hafta 5 biriktiriyor. $x$ hafta sonra Tuan'ın parası $y = 5x + 20$, Canan'ın parası $y = 5x + 12$ olur. Paraları ne zaman eşit olur? Hiçbir zaman: Tuan her zaman 8 öndedir. $y = 5x + 20$, $y = 5x + 12$ sisteminin çözümü yoktur ve iki doğrusu paraleldir. Bu kısımda, iki birinci dereceden denklemden oluşan bir sistemin ya tam olarak bir çözümü olduğunu, ya hiç çözümü olmadığını, ya da sonsuz çoklukta çözümü olduğunu ispatlıyoruz ve bu üç durumu denklemlere bakarak ayırt ediyoruz.
 
 ## Üç durum
 

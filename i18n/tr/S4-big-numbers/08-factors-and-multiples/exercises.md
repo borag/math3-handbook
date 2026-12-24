@@ -31,11 +31,11 @@ Doğru mu, yanlış mı? (a) 7, 35'in bir çarpanıdır. (b) 40, 6'nın bir kat�
 :::
 
 ::: exercise exr:fmul-sevens {level=1}
-Ben, sayı doğrusunda 0'dan başlayarak 7'şer sıçrıyor. 49'a varır mı? 60'a varır mı? Nedenini söyleyin.
+Eren, sayı doğrusunda 0'dan başlayarak 7'şer sıçrıyor. 49'a varır mı? 60'a varır mı? Nedenini söyleyin.
 :::
 
 ::: exercise exr:fmul-chairs {level=2}
-Ben, 36 sandalyeyi eşit sıralara diziyor. Her sırada en az 3, en çok 10 sandalye var. Bütün yolları bulun.
+Eren, 36 sandalyeyi eşit sıralara diziyor. Her sırada en az 3, en çok 10 sandalye var. Bütün yolları bulun.
 :::
 
 ::: exercise exr:fmul-forty-eight {level=2}

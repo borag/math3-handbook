@@ -47,7 +47,7 @@ $u = 3^x$ eğrisi $u = 3$ doğrusuyla $x = 1$ noktasında bir kez kesişir. $u =
 :::
 
 ::: pitfall pit:xeq-stop-at-u ($u$'da durmak)
-Ben, $4^x - 6 \cdot 2^x + 8 = 0$ denklemini çözüyor ve “çözümler 2 ile 4” yazıyor. Bunlar $x$'in değil, $u = 2^x$'in değerleridir. $x = 4$ değerini denklemde yerine koyun: $256 - 96 + 8 = 168$, yani 0 değil. İşi her zaman $2^x = 2$ ve $2^x = 4$ denklemleriyle bitirin.
+Eren, $4^x - 6 \cdot 2^x + 8 = 0$ denklemini çözüyor ve “çözümler 2 ile 4” yazıyor. Bunlar $x$'in değil, $u = 2^x$'in değerleridir. $x = 4$ değerini denklemde yerine koyun: $256 - 96 + 8 = 168$, yani 0 değil. İşi her zaman $2^x = 2$ ve $2^x = 4$ denklemleriyle bitirin.
 :::
 
 ## Gizli biçimler

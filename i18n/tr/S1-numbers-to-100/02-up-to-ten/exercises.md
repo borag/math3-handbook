@@ -35,7 +35,7 @@ Her sayıdan bir eksik kaçtır? (a) 6 (b) 3 (c) 10 (d) 1
 :::
 
 ::: exercise exr:balloons-fly-away {level=1}
-Ben'in 4 balonu var. 4 balonun hepsi uçup gidiyor. Ben'in şimdi kaç balonu var? Rakamı yazın.
+Eren'in 4 balonu var. 4 balonun hepsi uçup gidiyor. Eren'in şimdi kaç balonu var? Rakamı yazın.
 :::
 
 ::: exercise exr:fill-frame-8 {level=2}
@@ -51,7 +51,7 @@ Bir kurbağa sayı doğrusu üzerinde 10'da duruyor. Sola doğru her biri bir ad
 :::
 
 ::: exercise exr:order-cards {level=2}
-Lan'ın üzerinde 8, 2, 5, 0 ve 6 sayıları yazan beş kartı var. Kartları en küçükten en büyüğe doğru sayma sırasına koyun.
+Canan'ın üzerinde 8, 2, 5, 0 ve 6 sayıları yazan beş kartı var. Kartları en küçükten en büyüğe doğru sayma sırasına koyun.
 :::
 
 ::: exercise exr:find-missing {level=2}

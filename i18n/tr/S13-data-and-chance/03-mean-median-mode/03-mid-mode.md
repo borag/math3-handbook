@@ -26,7 +26,7 @@ Tepe değer hem nitel veriler hem de nicel veriler için kullanılabilir. Aritme
 
 ## Bütün değerleri kaydırmak
 
-Ben'in sınıfı bir sınava girdi ve öğretmen her öğrencinin notuna 3 puan ekliyor. Merkezî eğilimin üç ölçüsüne ne olur? @fig:mid-shift küçük bir veriyi önce ve sonra gösteriyor: bütün nokta grafiği 3 birim sağa kayar.
+Eren'in sınıfı bir sınava girdi ve öğretmen her öğrencinin notuna 3 puan ekliyor. Merkezî eğilimin üç ölçüsüne ne olur? @fig:mid-shift küçük bir veriyi önce ve sonra gösteriyor: bütün nokta grafiği 3 birim sağa kayar.
 
 ::: figure fig:mid-shift {fig=s13-mid-shift width=0.85}
 2, 3, 3, 4, 6 verisi ve her değerine 3 eklenmiş aynı veri. Nokta grafiği 3 birim sağa kayar, aritmetik ortalama da 3.6'dan 6.6'ya kayar.

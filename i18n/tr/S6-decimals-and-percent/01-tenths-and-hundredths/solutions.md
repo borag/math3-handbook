@@ -121,5 +121,5 @@ Payda, bir doğal sayıyla çarpılınca 10 ya da 100 vermelidir. Bu 2, 4, 5 ve 
 :::
 
 ::: solution exr:tenth-juice
-Ben'in meyve suyu 40 hücre, Lan'ın meyve suyu 35 hücredir. Birlikte 75 hücre eder, bu yüzden $100 - 75 = 25$ hücre kalır. Kim'in geriye 0.25 L'si kalır, bu da $\frac{1}{4}$ L'dir.
+Eren'in meyve suyu 40 hücre, Canan'ın meyve suyu 35 hücredir. Birlikte 75 hücre eder, bu yüzden $100 - 75 = 25$ hücre kalır. Kim'in geriye 0.25 L'si kalır, bu da $\frac{1}{4}$ L'dir.
 :::

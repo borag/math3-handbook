@@ -36,14 +36,14 @@ Bölümün ilk rakamından sonra, bölünenin her rakamının üstüne bir rakam
 Bölümün her rakamı bir basamağın payıdır. Bir basamakta bütün tepsilere yetecek kadar blok yoksa her tepsiye o basamaktan hiçbir şey düşmez, bu yüzden o basamağın rakamı 0'dır. 0, öbür rakamları kendi basamaklarında tutar. @fig:s4-ldiv-ben-zero (b) içindeki gibi 1 rakamı 1 onluğu değil, 1 yüzlüğü göstermelidir.
 :::
 
-## Ben 0'ı unutuyor
+## Eren 0'ı unutuyor
 
 ::: pitfall pit:ldiv-lost-zero (Bir basamağı atlamayın)
-Ben $816 \div 8 = 12$ buluyor. @fig:s4-ldiv-ben-zero (a) içindeki resme bakın. 1'i 8'in üstüne yazdı. Sonra 1 onluk çok az olduğu için onu atladı ve 2'yi 1'in yanına yazdı. Oysa her tepsiye 1 yüzlük, 0 onluk ve 2 birlik düşer, bu da 102 eder. Hızlı bir kontrol hatayı gösterir: $12 \times 8 = 96$ ve 96, 816'dan çok uzaktır.
+Eren $816 \div 8 = 12$ buluyor. @fig:s4-ldiv-ben-zero (a) içindeki resme bakın. 1'i 8'in üstüne yazdı. Sonra 1 onluk çok az olduğu için onu atladı ve 2'yi 1'in yanına yazdı. Oysa her tepsiye 1 yüzlük, 0 onluk ve 2 birlik düşer, bu da 102 eder. Hızlı bir kontrol hatayı gösterir: $12 \times 8 = 96$ ve 96, 816'dan çok uzaktır.
 :::
 
 ::: figure fig:s4-ldiv-ben-zero {fig=s4-ldiv-ben-zero width=1}
-(a) Ben'in $816 \div 8$ işlemi: bulduğu 12 bölümünün onlar basamağı yok. (b) Bloklar: 8 tepsinin her birinde 1 yüzlük ve 2 birlik var, hiç onluk yok. Bu da 102 eder.
+(a) Eren'in $816 \div 8$ işlemi: bulduğu 12 bölümünün onlar basamağı yok. (b) Bloklar: 8 tepsinin her birinde 1 yüzlük ve 2 birlik var, hiç onluk yok. Bu da 102 eder.
 :::
 
 İyi bir alışkanlık bu hatayı önler. Başlamadan önce bölümün ilk rakamının hangi basamağa geldiğini bulun. $816 \div 8$ işleminde ilk rakam yüzler basamağının üstüne gelir, bu yüzden bölüm üç basamaklıdır: yüzler, onlar ve birler. $1236 \div 4$ işleminde de ilk rakam yüzler basamağının üstüne gelir, bu yüzden 309 üç basamaklıdır.
@@ -55,5 +55,5 @@ $920 \div 4$ işlemini bulun. $9 \div 4 = 2$ ve 1 artar. 2'yi aşağı indirin: 
 ::: check chk:ldiv-zeros
 1. $618 \div 6$ işlemini bulun.
 2. $2436 \div 4$ işlemini bulun. Bölüm kaç basamaklıdır?
-3. Ben $840 \div 7 = 12$ buluyor. Hatasını bulun ve doğru bölümü bulun.
+3. Eren $840 \div 7 = 12$ buluyor. Hatasını bulun ve doğru bölümü bulun.
 :::

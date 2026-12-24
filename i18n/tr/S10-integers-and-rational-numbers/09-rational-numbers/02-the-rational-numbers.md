@@ -6,7 +6,7 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: ""
 ---
 
-Dört korucuya yeniden bakın. Ben ve Chen seviyeyi iki tam sayının bölümü olarak yazar ve @prop:rq-three-ways gereğince Ana'nın yazımı onlarınkine eşittir. Dina $-0.75$ yazar, ama $-0.75 = -\tfrac{75}{100} = -\tfrac{3}{4}$ olduğu için onun sayısı da iki tam sayının bölümüdür. $-5$ tam sayısı da bir bölümdür: $-5 = \tfrac{-5}{1}$. Farklı türlerden pek çok sayının ortak bir yanı vardır. Bunlar iki tam sayının bölümüdür. Bu ortak yan, geniş bir sayı ailesine adını verir.
+Dört korucuya yeniden bakın. Eren ve Chen seviyeyi iki tam sayının bölümü olarak yazar ve @prop:rq-three-ways gereğince Ana'nın yazımı onlarınkine eşittir. Dina $-0.75$ yazar, ama $-0.75 = -\tfrac{75}{100} = -\tfrac{3}{4}$ olduğu için onun sayısı da iki tam sayının bölümüdür. $-5$ tam sayısı da bir bölümdür: $-5 = \tfrac{-5}{1}$. Farklı türlerden pek çok sayının ortak bir yanı vardır. Bunlar iki tam sayının bölümüdür. Bu ortak yan, geniş bir sayı ailesine adını verir.
 
 ::: definition def:rq-rational (Rasyonel sayı) {lean="none: the school definition as a quotient of integers; Mathlib has the type Rat of fractions in lowest terms, and Rat.num_div_den shows that each one is such a quotient"}
 $b$ 0 olmamak üzere, $a$ ve $b$ tam sayılarının $\tfrac{a}{b}$ biçimindeki bölümü olan sayıya **rasyonel sayı** denir. Bütün rasyonel sayıların kümesini $\mathbb{Q}$ ile gösteririz.

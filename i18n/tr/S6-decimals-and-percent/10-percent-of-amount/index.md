@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Okulda bir şenlik var ve Lan eski kitapların masasında yardım ediyor. Büyük bir kitap 40 tutuyor. Öğleden sonra öğretmen bir tabela asıyor: tüm kitaplarda %25 indirim. @fig:pcof-opening içindeki resme bakın.
+Okulda bir şenlik var ve Canan eski kitapların masasında yardım ediyor. Büyük bir kitap 40 tutuyor. Öğleden sonra öğretmen bir tabela asıyor: tüm kitaplarda %25 indirim. @fig:pcof-opening içindeki resme bakın.
 
 ::: figure fig:pcof-opening {fig=s6-pcof-opening width=0.95}
 Tabelada %25 indirim yazıyor. Altında 40'lık fiyat için bir şerit var ve şerit, her biri 10 olan 4 eşit parçaya bölünmüş. Üç parça boyalı: ödenecek fiyat, 30. Bir parça taralı: alıcının kazandığı kısım, 10.
 :::
 
-Ben büyük kitabı istiyor. “Şimdi ne kadar öderim?” diye soruyor. Lan düşünüyor. “%25, dörtte bir demek. 40'ın dörtte biri 10. Yani kitap 10 daha ucuz. 30 ödersin.” Ben madenî paralarını sayıyor: bir 20'lik ve bir 10'luk. Parası tam yetiyor.
+Eren büyük kitabı istiyor. “Şimdi ne kadar öderim?” diye soruyor. Canan düşünüyor. “%25, dörtte bir demek. 40'ın dörtte biri 10. Yani kitap 10 daha ucuz. 30 ödersin.” Eren madenî paralarını sayıyor: bir 20'lik ve bir 10'luk. Parası tam yetiyor.
 
 Bölüm 9'da yüzdenin ne olduğunu öğrendiniz. Bu bölümde bir miktarın yüzdesini bulacaksınız: bir fiyatın %25'ini, bir torba pirincin %10'unu, bir sınavın %85'ini. Kesirler hakkında bildiklerinizi kullanacaksınız ve her yüzdeyi %10'luk ve %1'lik adımlardan kuracaksınız.
 

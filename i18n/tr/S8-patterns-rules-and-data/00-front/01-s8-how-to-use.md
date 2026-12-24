@@ -14,13 +14,13 @@ Bu kitabı okuyanların bir kısmı yetişkindir. Belki okulda $x$ ve $y$ ile ta
 
 ## Neden okumalı
 
-Ben kibrit çöpleriyle yan yana kareler yapıyor. 100 kare için kaç kibrit çöpü gerekir? Onları tek tek sayabilirsiniz ama bu uzun sürer. Bu kitapta cevabı birkaç saniyede veren bir kural bulursunuz.
+Eren kibrit çöpleriyle yan yana kareler yapıyor. 100 kare için kaç kibrit çöpü gerekir? Onları tek tek sayabilirsiniz ama bu uzun sürer. Bu kitapta cevabı birkaç saniyede veren bir kural bulursunuz.
 
 Kitabı bitirdiğinizde büyüyen bir örüntünün kuralını bir harfle yazabilirsiniz. Kuralı kullanarak 100. adımı bulabilirsiniz. Kuralı bir ızgara üzerinde noktalar olarak da çizebilirsiniz. Ayrıca bir sayı kümesinin aritmetik ortalamasını bulabilir, bir hikâye için en uygun grafiği seçebilir ve bir olayın ne kadar olası olduğunu söyleyebilirsiniz.
 
 ## Bir kural, üç resim
 
-Bu kitap bir kuralı üç resimle gösterir. @fig:s8-front-three Ben'in kibrit çöpünden kareleri için üçünü de gösteriyor.
+Bu kitap bir kuralı üç resimle gösterir. @fig:s8-front-three Eren'in kibrit çöpünden kareleri için üçünü de gösteriyor.
 
 ::: figure fig:s8-front-three {fig=s8-front-three width=1}
 Bir kural, üç resim. (a) Kibrit çöplerinden yapılmış 1, 2 ve 3 karelik sıralar. (b) Adımların ve kibrit çöplerinin tablosu. (c) Aynı sayılar bir ızgara üzerinde noktalar olarak.
@@ -32,9 +32,9 @@ Bir kural, üç resim. (a) Kibrit çöplerinden yapılmış 1, 2 ve 3 karelik s�
 
 Bölüm 7, eksik bir sayıyı bulmak için kuralları kullanır. Bölüm 8-10 veri ve olabilirlik hakkındadır. Bölüm 11'de kitaptaki her şeyi kullanan bulmacalar var.
 
-## Lan, Ben ve Kim ile tanışın
+## Canan, Eren ve Kim ile tanışın
 
-Lan, Ben ve Kim üç arkadaştır. Onlarla önceki kitaplarda tanışmıştınız. Bu kitapta örüntüler kurarlar, zar ve çarkla oyunlar oynarlar, madenî para biriktirirler ve sınıflarına sorular sorarlar. Her zaman doğru cevabı bulamazlar. Biri hata yaptığında hatayı arayın. Neyin yanlış gittiğini ve nasıl düzeltileceğini söyleyin. Bu kitaptaki hataların çoğu gerçek öğrencilerin yaptığı hatalardır, bu yüzden onları tanımak işinize yarar.
+Canan, Eren ve Kim üç arkadaştır. Onlarla önceki kitaplarda tanışmıştınız. Bu kitapta örüntüler kurarlar, zar ve çarkla oyunlar oynarlar, madenî para biriktirirler ve sınıflarına sorular sorarlar. Her zaman doğru cevabı bulamazlar. Biri hata yaptığında hatayı arayın. Neyin yanlış gittiğini ve nasıl düzeltileceğini söyleyin. Bu kitaptaki hataların çoğu gerçek öğrencilerin yaptığı hatalardır, bu yüzden onları tanımak işinize yarar.
 
 ## Elinizin altında bulunması gerekenler
 

@@ -14,7 +14,7 @@ reviewed_by: ""
 
 ::: answer chk:ddiv-past-point
 1. $5 \div 4 = 1.25$ ve $3 \div 8 = 0.375$.
-2. Ben, kalan 1'i noktadan sonra yazmış. $11 \div 2 = 5$, kalan 1'dir. 1 birlik 10 onda birdir ve bundan 5 onda bir çıkar. Yani $11 \div 2 = 5.5$. Kontrol edin: $2 \times 5.5 = 11$.
+2. Eren, kalan 1'i noktadan sonra yazmış. $11 \div 2 = 5$, kalan 1'dir. 1 birlik 10 onda birdir ve bundan 5 onda bir çıkar. Yani $11 \div 2 = 5.5$. Kontrol edin: $2 \times 5.5 = 11$.
 3. $\frac{9}{20} = \frac{45}{100} = 0.45$ ve $\frac{5}{8} = 5 \div 8 = 0.625$.
 :::
 

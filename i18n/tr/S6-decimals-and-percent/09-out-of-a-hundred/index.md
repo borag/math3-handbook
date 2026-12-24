@@ -6,15 +6,15 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben, Lan ve Kim'in sınıfının yeni bir okul bahçesi var. Öğretmen bahçeyi 10 sıra ve her sırada 10 tane olacak şekilde 100 eşit parsele böler. Çocuklar neyin ekileceği için oy verir. Domateslere 35 parsel, fasulyeye 20 parsel ayrılır. Diğer parsellere çiçek ekilir. @fig:pcent-opening ile gösterilen plana bakın.
+Eren, Canan ve Kim'in sınıfının yeni bir okul bahçesi var. Öğretmen bahçeyi 10 sıra ve her sırada 10 tane olacak şekilde 100 eşit parsele böler. Çocuklar neyin ekileceği için oy verir. Domateslere 35 parsel, fasulyeye 20 parsel ayrılır. Diğer parsellere çiçek ekilir. @fig:pcent-opening ile gösterilen plana bakın.
 
 ::: figure fig:pcent-opening {fig=s6-pcent-opening width=0.95}
 100 eşit parsele bölünmüş okul bahçesi. 35 domates parseli boyalı, 20 fasulye parseli taralı, diğer 45 parselde çiçek var.
 :::
 
-Lan plana bakar. “Her parsel bahçenin yüzde biri,” der. “O hâlde domatesler bahçenin 35 yüzde birini alıyor, yani 0.35.” Öğretmen gülümser. “Evet. 35 yüzde birin bir adı daha var. Ona yüzde 35 denir ve %35 diye yazılır.”
+Canan plana bakar. “Her parsel bahçenin yüzde biri,” der. “O hâlde domatesler bahçenin 35 yüzde birini alıyor, yani 0.35.” Öğretmen gülümser. “Evet. 35 yüzde birin bir adı daha var. Ona yüzde 35 denir ve %35 diye yazılır.”
 
-Ben yüzde sözcüğünü bir toprak torbasında, bir telefonun bataryasında ve bir dükkândaki tabelada bulur. “Hep yüzde birler mi?” diye sorar. Bu bölümde yüzdenin ne olduğunu, bir kesir ve bir ondalık gösterimle nasıl aynı olduğunu ve bir yüzdenin neden 100'den büyük olabileceğini öğreneceksiniz.
+Eren yüzde sözcüğünü bir toprak torbasında, bir telefonun bataryasında ve bir dükkândaki tabelada bulur. “Hep yüzde birler mi?” diye sorar. Bu bölümde yüzdenin ne olduğunu, bir kesir ve bir ondalık gösterimle nasıl aynı olduğunu ve bir yüzdenin neden 100'den büyük olabileceğini öğreneceksiniz.
 
 ## Hedefler
 

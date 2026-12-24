@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın her biri 12 eşit madenî paradan oluşan iki yığını var. Yığınlardan biri dik duruyor. Öbürünü itiyor, böylece her para altındaki paranın biraz sağında duruyor (@fig:cyl-opening içindeki resme bakın). Şimdi ikinci yığın eğik ve yan yüzü birinci yığının yan yüzünden daha uzun görünüyor.
+Canan'ın her biri 12 eşit madenî paradan oluşan iki yığını var. Yığınlardan biri dik duruyor. Öbürünü itiyor, böylece her para altındaki paranın biraz sağında duruyor (@fig:cyl-opening içindeki resme bakın). Şimdi ikinci yığın eğik ve yan yüzü birinci yığının yan yüzünden daha uzun görünüyor.
 
 ::: figure fig:cyl-opening {fig=s12-cyl-opening width=0.6}
 Yükseklikleri aynı olan, 12 eşit madenî paradan oluşan iki yığın. Birinci yığın dik duruyor. İkinci yığında her para, altındaki paranın biraz sağına itilmiş.

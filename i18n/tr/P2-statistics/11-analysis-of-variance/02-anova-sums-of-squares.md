@@ -33,10 +33,10 @@ Terimi $j$'ye bağlı olmadığı için birinci toplam $\operatorname{SSB}$'dir.
 ::: lean thm:anova-decomposition
 :::
 
-@fig:anova-decomposition, Lan'ın yirmi parselinin her biri için ayrışımı gösteriyor. Alt parçaların kareleri toplamı $\operatorname{SSB} = 85$, üst parçaların kareleri toplamı $\operatorname{SSW} = 48$ eder.
+@fig:anova-decomposition, Canan'ın yirmi parselinin her biri için ayrışımı gösteriyor. Alt parçaların kareleri toplamı $\operatorname{SSB} = 85$, üst parçaların kareleri toplamı $\operatorname{SSW} = 48$ eder.
 
 ::: figure fig:anova-decomposition {fig=p2-anova-decomposition width=1}
-Lan'ın yirmi parselinin her birinin $y_{ij} - \overline{y}_{\cdot\cdot}$ sapması, genel ortalamadan başlayan bir çubuk olarak çizilmiştir. Çubuk, gruplar arasındaki $\overline{y}_{i\cdot} - \overline{y}_{\cdot\cdot}$ parçasına (0'dan noktaya kadar) ve grup içindeki $y_{ij} - \overline{y}_{i\cdot}$ parçasına (noktadan çubuğun ucuna kadar) ayrılır. Birinci parça, bir grubun beş parseli için aynıdır.
+Canan'ın yirmi parselinin her birinin $y_{ij} - \overline{y}_{\cdot\cdot}$ sapması, genel ortalamadan başlayan bir çubuk olarak çizilmiştir. Çubuk, gruplar arasındaki $\overline{y}_{i\cdot} - \overline{y}_{\cdot\cdot}$ parçasına (0'dan noktaya kadar) ve grup içindeki $y_{ij} - \overline{y}_{i\cdot}$ parçasına (noktadan çubuğun ucuna kadar) ayrılır. Birinci parça, bir grubun beş parseli için aynıdır.
 :::
 
 Bu özdeşliğin geometrik bir anlamı vardır. $N$ yanıtı $\mathbb{R}^N$ içinde bir $\mathbf{y}$ vektörüne koyun. $\mathbf{m}$, her $\overline{y}_{i\cdot}$ grup ortalamasını $i$ grubunun yerlerinde tekrarlayan vektör olsun, $\overline{y}_{\cdot\cdot}\mathbf{1}$ de genel ortalamanın vektörü olsun. O zaman $\mathbf{y} - \overline{y}_{\cdot\cdot}\mathbf{1} = (\mathbf{m} - \overline{y}_{\cdot\cdot}\mathbf{1}) + (\mathbf{y} - \mathbf{m})$ olur, iki parça ortogonaldir ve teorem Pisagor teoremidir (@fig:anova-geometry).
@@ -81,8 +81,8 @@ $F > F_{k-1,N-k,\alpha}$ olduğunda $H_0$'ı $\alpha$ düzeyinde reddeden teste 
 Ortalamaları eşit olan, her biri 5 normal değerden oluşan dört grup için, sabit bir tohumla simüle edilmiş 20 000 $F$ değerinin histogramı ve $F(3, 16)$ yoğunluğu. $F_{3,16,0.05} = 3.239$ değerinin ötesindeki gölgeli kuyruk, simüle edilen değerlerin $\%5.0$'ını içerir.
 :::
 
-::: example ex:anova-lan-table (Lan'ın ANOVA tablosu)
-Lan'ın verileri için $\operatorname{SSB} = 5\big((-2.5)^2 + 1.5^2 + (-1.5)^2 + 2.5^2\big) = 85$ olur. Dört grubun sapma kareleri toplamları 10, 10, 10 ve 18'dir, bu yüzden $\operatorname{SSW} = 48$ ve $\operatorname{SST} = 133$ olur.
+::: example ex:anova-lan-table (Canan'ın ANOVA tablosu)
+Canan'ın verileri için $\operatorname{SSB} = 5\big((-2.5)^2 + 1.5^2 + (-1.5)^2 + 2.5^2\big) = 85$ olur. Dört grubun sapma kareleri toplamları 10, 10, 10 ve 18'dir, bu yüzden $\operatorname{SSW} = 48$ ve $\operatorname{SST} = 133$ olur.
 
 | Kaynak | SS | sd | MS | $F$ |
 | --- | --- | --- | --- | --- |
@@ -96,7 +96,7 @@ $F = 9.44$ değeri $F_{3,16,0.05} = 3.239$ değerinin çok üzerindedir ve p-de�
 Tablo, kısa bir algoritmanın çıktısıdır. Verinin üzerinden iki kez geçmek, ortalama yayılıma göre büyük olduğunda basamak kaybettiren $\operatorname{SST} = \sum y_{ij}^2 - N\overline{y}_{\cdot\cdot}^2$ formülünden daha güvenlidir.
 
 ::: example ex:anova-cancellation (Kaybolan basamaklar)
-Lan'ın yirmi değerinin her birine, sanki bir sayaç onları büyük bir başlangıçtan kaydetmiş gibi, $10^8$ ekleyin. Sapmalar değişmez, bu yüzden $\operatorname{SST} = 133$ olur. Çift duyarlıkta, değerler sırayla toplandığında $\sum y_{ij}^2 - N\overline{y}_{\cdot\cdot}^2$ formülü 128 verir. Karelerin toplamı $2 \cdot 10^{17}$ civarındadır ve orada iki çift duyarlıklı sayı arasındaki aralık 32'dir. $10^8$ yerine $10^9$ alınırsa formül 0 verir. İki geçişli yöntem her iki durumda da 133 verir, çünkü küçük olan sapmaların karesini alır.
+Canan'ın yirmi değerinin her birine, sanki bir sayaç onları büyük bir başlangıçtan kaydetmiş gibi, $10^8$ ekleyin. Sapmalar değişmez, bu yüzden $\operatorname{SST} = 133$ olur. Çift duyarlıkta, değerler sırayla toplandığında $\sum y_{ij}^2 - N\overline{y}_{\cdot\cdot}^2$ formülü 128 verir. Karelerin toplamı $2 \cdot 10^{17}$ civarındadır ve orada iki çift duyarlıklı sayı arasındaki aralık 32'dir. $10^8$ yerine $10^9$ alınırsa formül 0 verir. İki geçişli yöntem her iki durumda da 133 verir, çünkü küçük olan sapmaların karesini alır.
 :::
 
 ::: algorithm alg:anova-one-way (Tek yönlü varyans analizi)

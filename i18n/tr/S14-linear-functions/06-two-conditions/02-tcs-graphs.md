@@ -74,6 +74,6 @@ Bao, $y = 3x - 5$ ve $y = -x + 2$ doğrularını çiziyor ve kesişme noktasın�
 ::: check chk:tcs-graph
 1. $y = x + 1$, $y = -x + 5$ sistemini grafikle çözün ve cevabınızı kontrol edin.
 2. $2x + y = 4$, $x - y = -1$ sistemini grafikle çözün ve cevabınızı kontrol edin.
-3. Lan, $y = 4x - 1$ ve $y = x + 2$ doğrularının grafiğinden $(1, 3)$ noktasını okuyor. Bu nokta sistemin bir çözümü mü? Kesin çözümü bulun.
+3. Canan, $y = 4x - 1$ ve $y = x + 2$ doğrularının grafiğinden $(1, 3)$ noktasını okuyor. Bu nokta sistemin bir çözümü mü? Kesin çözümü bulun.
 4. $x = -2$ ve $y = 3x + 4$ doğruları nerede kesişir?
 :::

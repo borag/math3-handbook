@@ -67,7 +67,7 @@ Dört parçanın her biri, birbirinden bağımsız olarak 0.9 olasılıkla çal�
 :::
 
 ::: exercise exr:idp-first-six {level=3}
-Ana ve Ben sırayla bir zar atıyor ve ilk atışı Ana yapıyor. İlk altı atan oyuncu kazanıyor. Ana'nın kazanma olasılığını bulun.
+Ana ve Eren sırayla bir zar atıyor ve ilk atışı Ana yapıyor. İlk altı atan oyuncu kazanıyor. Ana'nın kazanma olasılığını bulun.
 :::
 
 ::: exercise exr:idp-best-of-five {level=3}

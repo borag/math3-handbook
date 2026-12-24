@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim'in 10'luk 5 madenî parası var. Ben'in 5'lik 10 madenî parası var. @fig:trn-coins ikisini de gösteriyor. Kimin parası daha fazla? Kim'in madenî paraları 5 onluktur, bu da 50 eder. Ben'in madenî paraları 10 beşliktir, bu da 50 eder. İkisinin parası eşittir: $5 \times 10 = 10 \times 5$.
+Kim'in 10'luk 5 madenî parası var. Eren'in 5'lik 10 madenî parası var. @fig:trn-coins ikisini de gösteriyor. Kimin parası daha fazla? Kim'in madenî paraları 5 onluktur, bu da 50 eder. Eren'in madenî paraları 10 beşliktir, bu da 50 eder. İkisinin parası eşittir: $5 \times 10 = 10 \times 5$.
 
 ::: figure fig:trn-coins {fig=s3-trn-coins width=1}
-(a) Kim'in 10'luk 5 madenî parası. (b) Ben'in 5'lik 10 madenî parası. İkisi de 50 eder.
+(a) Kim'in 10'luk 5 madenî parası. (b) Eren'in 5'lik 10 madenî parası. İkisi de 50 eder.
 :::
 
 Bir çarpımı bulurken sizin için daha kolay olan sırayı seçebilirsiniz. Onar onar saymak, beşer beşer saymaktan kolaydır. 2 adım saymak da 9 adım saymaktan kolaydır.
@@ -31,7 +31,7 @@ Bir pakette 7 kurşun kalem var ve sınıfta 10 paket var. Bu $10 \times 7$ eder
 :::
 
 ::: pitfall pit:trn-story-order (Önce hikâyeyi yazın)
-Bir hikâyede çarpmayı hikâyenin söylediği gibi yazın: 7'şerli 10 paket $10 \times 7$ olur. Sonra saymak için çevirebilirsiniz. Ben hikâye için $7 \times 10$ yazdı ve sonra 7 paket olduğunu söyledi. Hikâyeyi doğru tutun, yalnızca saymak için çevirin.
+Bir hikâyede çarpmayı hikâyenin söylediği gibi yazın: 7'şerli 10 paket $10 \times 7$ olur. Sonra saymak için çevirebilirsiniz. Eren hikâye için $7 \times 10$ yazdı ve sonra 7 paket olduğunu söyledi. Hikâyeyi doğru tutun, yalnızca saymak için çevirin.
 :::
 
 ## Oyun: İkiz kartlar

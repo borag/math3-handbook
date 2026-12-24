@@ -51,7 +51,7 @@ $n = m \times m$ ise $n$'nin asal çarpanlara ayrılışı, $m$'nin asal çarpan
 :::
 
 ::: example ex:prm-divisors-non (Örnek olmayan bir durum)
-Ben, $72 = 2^3 \times 3^2$ sayısının bölen sayısını $3 \times 2 = 6$ buluyor. Üsleri çarpıyor. Ama bir bölenin içindeki 2'nin üssü 0 da olabilir, bu yüzden 3 değil 4 seçenek vardır. Doğru sonuç $(3 + 1) \times (2 + 1) = 12$'dir.
+Eren, $72 = 2^3 \times 3^2$ sayısının bölen sayısını $3 \times 2 = 6$ buluyor. Üsleri çarpıyor. Ama bir bölenin içindeki 2'nin üssü 0 da olabilir, bu yüzden 3 değil 4 seçenek vardır. Doğru sonuç $(3 + 1) \times (2 + 1) = 12$'dir.
 :::
 
 ## Bölenleri saymak için bir yöntem

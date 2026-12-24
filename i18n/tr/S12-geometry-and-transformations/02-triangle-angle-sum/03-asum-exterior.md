@@ -70,7 +70,7 @@ Aynı biçimde $\angle AYX$, $CYE$ üçgeninin bir dış açısıdır ve komşu 
 Boyalı $AXY$ üçgeninde $x$ açısı, $DXB$ üçgeninin bir dış açısıdır, bu yüzden $x = b + d$. $y$ açısı, $CYE$ üçgeninin bir dış açısıdır, bu yüzden $y = c + e$.
 :::
 
-Demek ki Ben, uçlarındaki açıların toplamı $200^\circ$ olan bir yıldız çizemez. Mai'nin ölçümleri $180^\circ$ verdi ve şimdi nedenini biliyoruz. $181^\circ$ veren bir ölçümde bir derecelik hata vardır.
+Demek ki Eren, uçlarındaki açıların toplamı $200^\circ$ olan bir yıldız çizemez. Mai'nin ölçümleri $180^\circ$ verdi ve şimdi nedenini biliyoruz. $181^\circ$ veren bir ölçümde bir derecelik hata vardır.
 
 ::: check chk:asum-exterior
 1. Bir dış açıya komşu olmayan iki iç açı $48^\circ$ ve $67^\circ$'dir. Dış açıyı ve üçgenin üçüncü açısını bulun.

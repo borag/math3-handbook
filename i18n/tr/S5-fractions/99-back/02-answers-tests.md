@@ -15,7 +15,7 @@ Bu bölüm, kitabın başındaki testin (@sec:are-you-ready) cevaplarını verir
 3. $47 \div 5$ işleminde bölüm 9, kalan 2'dir, çünkü $9 \times 5 = 45$ ve $45 + 2 = 47$. S3, Bölüm 7'ye bakın.
 4. Her çocuk 6 kiraz alır, çünkü $18 \div 3 = 6$. S3, Bölüm 6'ya bakın.
 5. 12 kare onu kaplar, çünkü $4 \times 3 = 12$. S3, Bölüm 9'a bakın.
-6. Lan'ın $24 - 9 = 15$ çıkartması var. İkisinin birlikte $24 + 15 = 39$ çıkartması var. Şerit modelinde Ben'in şeridi 24 uzunluğundadır. Lan'ın şeridi 9'luk bir parça kadar daha kısadır. S2, Bölüm 8 ve S3, Bölüm 11'e bakın.
+6. Canan'ın $24 - 9 = 15$ çıkartması var. İkisinin birlikte $24 + 15 = 39$ çıkartması var. Şerit modelinde Eren'in şeridi 24 uzunluğundadır. Canan'ın şeridi 9'luk bir parça kadar daha kısadır. S2, Bölüm 8 ve S3, Bölüm 11'e bakın.
 7. Nokta 6'dadır. 0'dan 10'a kadar 10 eşit adım vardır, bu yüzden her adım 1'dir. Nokta 0'dan 6 adım uzaktadır. S1, Bölüm 2'ye bakın.
 8. $3 \times 4 + 5 = 12 + 5 = 17$. $3 \times (4 + 5) = 3 \times 9 = 27$. Önce parantez içini hesaplarız. S4, Bölüm 7'ye bakın.
 9. 6, 12, 18, 24, 30. S4, Bölüm 8'e bakın.
@@ -43,5 +43,5 @@ Bunlar, kitabın sonundaki dönüm noktası kontrolünün (@sec:s5-milestone-che
 11. (a) 12 (b) 2 (c) $\frac{2}{12} = \frac{1}{6}$ (d) $3\frac{1}{2}$. Bölüm 10'a bakın.
 12. (a) $\frac{8}{5}$ (b) 2 bütün, $2 \times 3 = 6$ tane üçte birdir. 2 tane üçte birlik gruplar $6 \div 2 = 3$ grup yapar. 3 ile çarpıp 2'ye bölmek, $\frac{3}{2}$ ile çarpmaktır. Bölüm 10'a bakın.
 13. Üç birim 24 kızdır, bu yüzden 1 birim 8'dir. Kulüpte $5 \times 8 = 40$ çocuk vardır. Bölüm 11'e bakın.
-14. Ben 15 boncuk alır ve 45 boncuk kalır. Lan, 45'in $\frac{1}{3}$'ini, yani 15'i alır. Kim'in şimdi 30 boncuğu var. Bölüm 11'e bakın.
-15. Örneğin: “Lan'ın 2 l sütü var. $\frac{1}{3}$ l'lik bardakları dolduruyor. Kaç bardak dolduruyor?” Cevap 6'dır. Bu sayı 2'den büyüktür, çünkü $\frac{1}{3}$, 1'den küçüktür, bu yüzden her litreye birden fazla bardak sığar. Bölüm 10'a bakın.
+14. Eren 15 boncuk alır ve 45 boncuk kalır. Canan, 45'in $\frac{1}{3}$'ini, yani 15'i alır. Kim'in şimdi 30 boncuğu var. Bölüm 11'e bakın.
+15. Örneğin: “Canan'ın 2 l sütü var. $\frac{1}{3}$ l'lik bardakları dolduruyor. Kaç bardak dolduruyor?” Cevap 6'dır. Bu sayı 2'den büyüktür, çünkü $\frac{1}{3}$, 1'den küçüktür, bu yüzden her litreye birden fazla bardak sığar. Bölüm 10'a bakın.

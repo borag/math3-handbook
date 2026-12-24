@@ -77,7 +77,7 @@ $5 \times 6 = 30$, bu yüzden $50 \times 60 = 3000$. $5 \times 4 = 20$, bu yüzd
 :::
 
 ::: solution exr:tens4-mistake
-Ben sondaki 0'la birlikte ortadaki 0'ı da attı. Yalnızca sondaki 0 düşer: $4080 \div 10 = 408$. Kontrol edin: $408 \times 10 = 4080$.
+Eren sondaki 0'la birlikte ortadaki 0'ı da attı. Yalnızca sondaki 0 düşer: $4080 \div 10 = 408$. Kontrol edin: $408 \times 10 = 4080$.
 :::
 
 ::: solution exr:tens4-compare

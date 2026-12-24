@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan parka $1\frac{2}{5}$ km, sonra göle $2\frac{1}{5}$ km yürüyor. Toplam ne kadar yürür? Tam sayılı kesir, bir doğal sayı ile bir kesrin toplamıdır. O hâlde tam kısımları toplarız, kesirleri de toplarız. @fig:mixed-add içindeki resme bakın.
+Canan parka $1\frac{2}{5}$ km, sonra göle $2\frac{1}{5}$ km yürüyor. Toplam ne kadar yürür? Tam sayılı kesir, bir doğal sayı ile bir kesrin toplamıdır. O hâlde tam kısımları toplarız, kesirleri de toplarız. @fig:mixed-add içindeki resme bakın.
 
 ::: figure fig:mixed-add {fig=s5-mixed-add width=0.95}
 Üstte: $1\frac{2}{5}$, bir bütün şerit ve 2 beşte bir. Ortada: $2\frac{1}{5}$, iki bütün şerit ve 1 beşte bir. Altta: toplam, 3 bütün şerit ve 3 beşte bir.
@@ -16,11 +16,11 @@ Tam kısımlar: $1 + 2 = 3$. Kesirler: $\frac{2}{5} + \frac{1}{5} = \frac{3}{5}$
 
 $$1\frac{2}{5} + 2\frac{1}{5} = 3\frac{3}{5}$$
 
-Lan $3\frac{3}{5}$ km yürür.
+Canan $3\frac{3}{5}$ km yürür.
 
 ## Kesirler yeni bir bütün oluşturduğunda
 
-Ben bir kaseye $1\frac{3}{4}$ litre, sonra $1\frac{2}{4}$ litre daha meyve suyu döküyor. Tam kısımlar $1 + 1 = 2$ eder. Kesirler $\frac{3}{4} + \frac{2}{4} = \frac{5}{4}$ eder. Yani toplam 2 ve $\frac{5}{4}$ olur. Ama $\frac{5}{4}$, bir bütünden büyüktür. @fig:mixed-add-carry içinde görüldüğü gibi, 5 dörtte birin 4 tanesi yeni bir bütün oluşturur:
+Eren bir kaseye $1\frac{3}{4}$ litre, sonra $1\frac{2}{4}$ litre daha meyve suyu döküyor. Tam kısımlar $1 + 1 = 2$ eder. Kesirler $\frac{3}{4} + \frac{2}{4} = \frac{5}{4}$ eder. Yani toplam 2 ve $\frac{5}{4}$ olur. Ama $\frac{5}{4}$, bir bütünden büyüktür. @fig:mixed-add-carry içinde görüldüğü gibi, 5 dörtte birin 4 tanesi yeni bir bütün oluşturur:
 
 $$1\frac{3}{4} + 1\frac{2}{4} = 2 + \frac{5}{4} = 2 + 1 + \frac{1}{4} = 3\frac{1}{4}$$
 

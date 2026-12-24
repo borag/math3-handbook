@@ -29,9 +29,9 @@ Bir ızgara üzerinde üç nokta.
 
 8. Kural “2 ile çarpın, sonra 1 ekleyin”. Bu kural için 0, 1, 2, 3 ve 4 girdilerine göre bir tablo yapın. Noktaları bir ızgara üzerinde çizin. Ne görüyorsunuz?
 9. Her kutudaki sayıyı bulun: $\square + 17 = 42$ ve $4 \times \square - 3 = 25$.
-10. Lan bir sayı tutuyor. Sayıyı 3 ile çarpıyor ve 4 ekliyor. 31 buluyor. Sayısı kaçtı? Önce bir denklem yazın.
+10. Canan bir sayı tutuyor. Sayıyı 3 ile çarpıyor ve 4 ekliyor. 31 buluyor. Sayısı kaçtı? Önce bir denklem yazın.
 11. 6, 9, 4, 7 ve 9 sayılarının aritmetik ortalamasını bulun.
-12. Ben'in 4 puanının aritmetik ortalaması 8. Puanlardan üçü 7, 9 ve 6. Dördüncü puan kaçtır?
+12. Eren'in 4 puanının aritmetik ortalaması 8. Puanlardan üçü 7, 9 ve 6. Dördüncü puan kaçtır?
 13. @fig:s8-mile-pie içindeki daire grafiği 24 çocuğun spor dallarını gösteriyor. (a) Çocukların yarısı hangi sporu seçti? (b) Kaç çocuk yüzmeyi seçti? (c) Kaç çocuk tenisi seçti?
 
 ::: figure fig:s8-mile-pie {fig=s8-mile-pie width=0.37}

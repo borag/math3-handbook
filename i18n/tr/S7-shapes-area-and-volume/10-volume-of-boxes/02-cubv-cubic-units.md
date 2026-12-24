@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in küpleri ile Lan'ın küpleri aynı büyüklükte olmayabilir. O zaman 24 küplük bir sayım ile 27 küplük bir sayım karşılaştırılamaz. Herkesin anlayacağı bir hacim vermek için her yerde aynı olan hacim birimlerine ihtiyacınız var. Bu birimler uzunluk birimlerinden gelir.
+Eren'in küpleri ile Canan'ın küpleri aynı büyüklükte olmayabilir. O zaman 24 küplük bir sayım ile 27 küplük bir sayım karşılaştırılamaz. Herkesin anlayacağı bir hacim vermek için her yerde aynı olan hacim birimlerine ihtiyacınız var. Bu birimler uzunluk birimlerinden gelir.
 
 ## Santimetreküp
 
@@ -14,8 +14,8 @@ Ayrıtları 1 cm olan bir küpün hacmine **santimetreküp** denir. Bunu $\text{
 
 Bir santimetreküp, küçük bir zarın ya da biraz daha küçük kesilmiş bir kesme şekerin büyüklüğündedir. Bir su bardağı yaklaşık 250 santimetreküptür. Elinizde tutabileceğiniz şeyler için santimetreküp kullanın.
 
-::: example ex:cubv-ben-cm (Ben'in kutusu santimetreküp cinsinden)
-Ben'in küplerinin ayrıtları 1 cm'dir, bu yüzden her küp $1\ \text{cm}^3$'tür. Kutusunda bunlardan 24 tane var, bu yüzden hacmi $24\ \text{cm}^3$'tür. Lan'ın küpleri de aynıdır, bu yüzden onun kutusu $27\ \text{cm}^3$'tür.
+::: example ex:cubv-ben-cm (Eren'in kutusu santimetreküp cinsinden)
+Eren'in küplerinin ayrıtları 1 cm'dir, bu yüzden her küp $1\ \text{cm}^3$'tür. Kutusunda bunlardan 24 tane var, bu yüzden hacmi $24\ \text{cm}^3$'tür. Canan'ın küpleri de aynıdır, bu yüzden onun kutusu $27\ \text{cm}^3$'tür.
 :::
 
 ## Metreküp
@@ -56,7 +56,7 @@ Uzunluk, alan ve hacim birimleri farklı adımlarla büyür. Tabloya bakın.
 Hacim için adım, uzunluk için adımın üç kez alınmasıdır: $100 \times 100 \times 100$ ya da $10 \times 10 \times 10$. Metreküpü santimetreküpe çevirmek için 1 000 000 ile çarpın. Santimetreküpü metreküpe çevirmek için 1 000 000'a bölün.
 
 ::: pitfall pit:cubv-hundred (100 ile çarpmak)
-Lan, 1 m 100 cm olduğu için $3\ \text{m}^3 = 300\ \text{cm}^3$ yazıyor. Bu yanlıştır. 100, uzunluk için adımdır. Bir metreküpün üç yönünün her birinde 100 cm vardır, bu yüzden hacim için adım $100 \times 100 \times 100$'dür. Cevap $3\,000\,000\ \text{cm}^3$'tür.
+Canan, 1 m 100 cm olduğu için $3\ \text{m}^3 = 300\ \text{cm}^3$ yazıyor. Bu yanlıştır. 100, uzunluk için adımdır. Bir metreküpün üç yönünün her birinde 100 cm vardır, bu yüzden hacim için adım $100 \times 100 \times 100$'dür. Cevap $3\,000\,000\ \text{cm}^3$'tür.
 :::
 
 ::: check chk:cubv-units

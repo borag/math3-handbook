@@ -33,7 +33,7 @@ $3 \div 100$ işlemini yapın. 3'ü 3.00 diye düşünün. 3, birler basamağın
 :::
 
 ::: pitfall pit:dpl-missing-zeros (Basamakları tutan sıfırlar)
-Ben $3 \div 100 = 0.3$ yazıyor. Oysa $100 \times 0.3 = 30$ eder, 3 değil. 3'ü yalnızca bir basamak kaydırmış. Rakamları kaydırırken basamakları sayın ve her boş basamağı 0 ile doldurun. Çarpmayla yapılan bir kontrol hatayı bulur.
+Eren $3 \div 100 = 0.3$ yazıyor. Oysa $100 \times 0.3 = 30$ eder, 3 değil. 3'ü yalnızca bir basamak kaydırmış. Rakamları kaydırırken basamakları sayın ve her boş basamağı 0 ile doldurun. Çarpmayla yapılan bir kontrol hatayı bulur.
 :::
 
 ## Oyun: Hangi kart?

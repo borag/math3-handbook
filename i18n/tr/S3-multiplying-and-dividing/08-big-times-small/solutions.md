@@ -65,7 +65,7 @@ $3 \times 25 = 75$, $4 \times 18 = 72$, $5 \times 17 = 85$, $6 \times 15 = 90$.
 :::
 
 ::: solution exr:bts-find-the-error
-$5 \times 23$, $5 \times 20 = 100$ ile $5 \times 30 = 150$ arasındadır. 23, 20'den 3 fazla olduğu için 103 çok küçüktür. $5 \times 23 = 100 + 15 = 115$. Ben, $5 \times 3 = 15$ yerine 3 ekledi.
+$5 \times 23$, $5 \times 20 = 100$ ile $5 \times 30 = 150$ arasındadır. 23, 20'den 3 fazla olduğu için 103 çok küçüktür. $5 \times 23 = 100 + 15 = 115$. Eren, $5 \times 3 = 15$ yerine 3 ekledi.
 :::
 
 ::: solution exr:bts-between

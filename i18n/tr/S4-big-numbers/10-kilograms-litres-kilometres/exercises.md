@@ -51,7 +51,7 @@ Toplayın. Her cevabı kilogram ve gram olarak yazın. (a) 3 kg 750 g + 1 kg 400
 :::
 
 ::: exercise exr:kgl-run {level=2}
-Bir koşu pistinin uzunluğu 400 m. Ben pistin çevresinde 6 tur koşuyor. Ne kadar koşar? Cevabı kilometre ve metre olarak verin. 3 km tamamlamak için daha kaç metre koşmalı?
+Bir koşu pistinin uzunluğu 400 m. Eren pistin çevresinde 6 tur koşuyor. Ne kadar koşar? Cevabı kilometre ve metre olarak verin. 3 km tamamlamak için daha kaç metre koşmalı?
 :::
 
 ::: exercise exr:kgl-pack {level=2}
@@ -71,7 +71,7 @@ Her ? eksik bir rakamın yerine geçiyor. İki rakamı bulun: 3 km 4?0 m + ? km 
 :::
 
 ::: exercise exr:kgl-two-cups {level=3}
-Lan'ın üzerinde çizgi olmayan iki kupası var. Biri 300 mL, diğeri 500 mL alıyor. Bir de musluğu ve lavabosu var. Bir kupada tam 100 mL suyu nasıl elde edebilir?
+Canan'ın üzerinde çizgi olmayan iki kupası var. Biri 300 mL, diğeri 500 mL alıyor. Bir de musluğu ve lavabosu var. Bir kupada tam 100 mL suyu nasıl elde edebilir?
 :::
 
 ::: exercise exr:kgl-near-two {level=3}

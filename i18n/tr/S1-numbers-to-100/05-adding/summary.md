@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başında Lan'ın 4 elması ile Ben'in 3 elması 7 elma eder: $4 + 3 = 7$.
+- Bölümün başında Canan'ın 4 elması ile Eren'in 3 elması 7 elma eder: $4 + 3 = 7$.
 - Toplamak, iki grubu bir araya getirmektir. Hepsinin sayısı toplamdır. Artı işareti $+$ toplamak anlamına gelir.
 - İleriye doğru saymak için ilk sayıdan başlayın ve ikinci sayıyı oradan ileriye doğru sayın. İlk sayıyı yeniden söylemeyin.
 - Sayıları hangi sırayla toplarsanız toplayın aynı toplamı bulursunuz (@prop:add-any-order). Bu yüzden büyük sayıdan başlayarak ileriye doğru sayabilirsiniz.

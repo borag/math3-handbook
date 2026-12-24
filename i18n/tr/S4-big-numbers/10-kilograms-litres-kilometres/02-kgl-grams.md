@@ -49,7 +49,7 @@ Bir mutfak terazisinin sayılar ve çizgiler içeren bir kadranı vardır. Okuma
 :::
 
 ::: pitfall pit:kgl-step-value (Bir adım her zaman 1 değildir)
-Lan, @fig:kgl-dials içindeki (b) terazisini okuyor. 1 kg'ı geçen 4 adımı sayıyor ve “1 kg 4 g” diyor. Ama bu terazide bir adım 1 g değil, 100 g'dır. Önce her zaman bir adımın değerini bulun: iki sayı arasındaki farkı alın ve aralarındaki adım sayısına bölün.
+Canan, @fig:kgl-dials içindeki (b) terazisini okuyor. 1 kg'ı geçen 4 adımı sayıyor ve “1 kg 4 g” diyor. Ama bu terazide bir adım 1 g değil, 100 g'dır. Önce her zaman bir adımın değerini bulun: iki sayı arasındaki farkı alın ve aralarındaki adım sayısına bölün.
 :::
 
 ::: check chk:kgl-grams

@@ -55,7 +55,7 @@ Küçük bir okulun her çocuğu için bir tane olmak üzere yüz pul. 23 dolu p
 Bir yüzde her zaman bir bütüne aittir. “Çocukların %23'ü”, okuldaki çocukların bir parçasıdır. “Bahçenin %35'i”, bahçenin bir parçasıdır. Bir yüzde okuduğunuzda şunu sorun: neyin yüzdesi?
 
 ::: pitfall pit:pcent-of-what (Bütünü söyleyin)
-Ben şöyle diyor: “Fasulyenin payı %20, domateslerin payı %35, o hâlde fasulye domateslerin %20'si.” Bu doğru değil. İki yüzde de aynı bütünün, yani bahçenin parçalarıdır. Fasulyenin 20 parseli bahçenin %20'sidir, domateslerin %20'si değil. Bir yüzdenin ait olduğu bütünü her zaman söyleyin.
+Eren şöyle diyor: “Fasulyenin payı %20, domateslerin payı %35, o hâlde fasulye domateslerin %20'si.” Bu doğru değil. İki yüzde de aynı bütünün, yani bahçenin parçalarıdır. Fasulyenin 20 parseli bahçenin %20'sidir, domateslerin %20'si değil. Bir yüzdenin ait olduğu bütünü her zaman söyleyin.
 :::
 
 ::: example ex:pcent-wall (Karo duvar)

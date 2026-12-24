@@ -28,7 +28,7 @@ Tersini de yapabilirsiniz. $300 + 50 + 2$ kaçtır? 3'ü yüzler basamağına, 5
 
 ## Aynı sayı başka biçimlerde
 
-Ben'in 2 plakası, 4 çubuğu ve 6 küçük küpü var: 246. Bir plakayı on çubukla değiştiriyor. Bu adildir, çünkü bir plaka on onluktur. Şimdi 1 plakası, 14 çubuğu ve 6 küçük küpü var, @fig:other-ways-246 (b) içindeki gibi. Sayı hâlâ 246.
+Eren'in 2 plakası, 4 çubuğu ve 6 küçük küpü var: 246. Bir plakayı on çubukla değiştiriyor. Bu adildir, çünkü bir plaka on onluktur. Şimdi 1 plakası, 14 çubuğu ve 6 küçük küpü var, @fig:other-ways-246 (b) içindeki gibi. Sayı hâlâ 246.
 
 ::: figure fig:other-ways-246 {fig=s2-other-ways-246 width=1}
 246 üç biçimde. (a) 2 yüzlük, 4 onluk, 6 birlik. (b) Bir yüzlük artık on onluktur (beyaz). (c) İki yüzlük de artık onluk oldu: 24 onluk, 6 birlik.
@@ -63,5 +63,5 @@ Bu değiştirmeleri bu kitapta sık sık kullanırız. Bölüm 4'te toplarken on
 ::: check chk:hundreds-plus-tens
 1. 734'ü çözümlenmiş hâlde yazın.
 2. $600 + 9$ hangi sayıdır?
-3. Ben'in 1 plakası, 12 çubuğu ve 3 küçük küpü var. Ben'in sayısı kaçtır?
+3. Eren'in 1 plakası, 12 çubuğu ve 3 küçük küpü var. Eren'in sayısı kaçtır?
 :::

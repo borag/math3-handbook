@@ -66,10 +66,10 @@ Buna göre “$\lvert x \rvert = 3$, $x$ nedir?” gibi bir sorunun iki cevabı 
 $\lvert x \rvert \le 3$ koşulunu sağlayan $x$ sayıları: iki uç da dâhil olmak üzere $-3$ ile $3$ arasındaki bütün noktalar. Bunlar 0'dan en fazla 3 birim uzaklıktaki sayılardır.
 :::
 
-Mutlak değerler hataları iyi anlatır. Bir oyunda bir kavanozda 50 fasulye var ve dört arkadaş kaç fasulye olduğunu tahmin ediyor. Mai 46, Leo 53, Kim 49 ve Ben 52 diyor. Bir tahminin hatası, tahminden 50 çıkarılarak bulunur: Mai $-4$, Leo $+3$, Kim $-1$ ve Ben $+2$. @fig:opp-guesses hataları bir doğru üzerinde gösteriyor. İşaret, tahminin az mı fazla mı olduğunu söyler. Mutlak değer, tahminin ne kadar uzak kaldığını söyler. En iyi tahmin, hatasının mutlak değeri en küçük olan tahmindir. Bu, hatası $\lvert -1 \rvert = 1$ olan Kim'in tahminidir.
+Mutlak değerler hataları iyi anlatır. Bir oyunda bir kavanozda 50 fasulye var ve dört arkadaş kaç fasulye olduğunu tahmin ediyor. Mai 46, Leo 53, Kim 49 ve Eren 52 diyor. Bir tahminin hatası, tahminden 50 çıkarılarak bulunur: Mai $-4$, Leo $+3$, Kim $-1$ ve Eren $+2$. @fig:opp-guesses hataları bir doğru üzerinde gösteriyor. İşaret, tahminin az mı fazla mı olduğunu söyler. Mutlak değer, tahminin ne kadar uzak kaldığını söyler. En iyi tahmin, hatasının mutlak değeri en küçük olan tahmindir. Bu, hatası $\lvert -1 \rvert = 1$ olan Kim'in tahminidir.
 
 ::: figure fig:opp-guesses {fig=s10-opp-guesses width=1}
-Bir kavanozdaki 50 fasulye için yapılan dört tahminin hataları: Mai $-4$, Kim $-1$, Ben $2$ ve Leo $3$. Kim'in hatası 0'a en yakın olanıdır, bu yüzden onun tahmini en iyisidir.
+Bir kavanozdaki 50 fasulye için yapılan dört tahminin hataları: Mai $-4$, Kim $-1$, Eren $2$ ve Leo $3$. Kim'in hatası 0'a en yakın olanıdır, bu yüzden onun tahmini en iyisidir.
 :::
 
 ::: pitfall pit:opp-one-answer (İki tarafa da bakın)

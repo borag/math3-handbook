@@ -85,7 +85,7 @@ $4 \times 10 = 40$, yarısı 20. $8 \times 10 = 80$, yarısı 40. $10 \times 10 
 :::
 
 ::: solution exr:tab-pay-exact
-45'e kadar beşer beşer sayın: 9 adım, yani Ben 9 madenî parayla öder. Kim ödeyemez: 10'luk madenî paralar 40 ya da 50 eder, hiçbir zaman 45 etmez.
+45'e kadar beşer beşer sayın: 9 adım, yani Eren 9 madenî parayla öder. Kim ödeyemez: 10'luk madenî paralar 40 ya da 50 eder, hiçbir zaman 45 etmez.
 :::
 
 ::: solution exr:tab-legs

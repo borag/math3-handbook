@@ -29,7 +29,7 @@ Bir pencerede küçük cam bölmeler 2 satır hâlinde duruyor ve her satırda 3
 :::
 
 ::: pitfall pit:arr-rows-not-things (Satırlar nesne değildir)
-Ben, 4'erli 3 satır pul görüyor. Şöyle diyor: “3 ile 4, demek ki 7 pul var.” Ama 3 satır sayısıdır, 4 de her satırdaki sayıdır. İkisi de pul sayısı değildir. Pulları 4'er 4'er sayın: 4, 8, 12.
+Eren, 4'erli 3 satır pul görüyor. Şöyle diyor: “3 ile 4, demek ki 7 pul var.” Ama 3 satır sayısıdır, 4 de her satırdaki sayıdır. İkisi de pul sayısı değildir. Pulları 4'er 4'er sayın: 4, 8, 12.
 :::
 
 ::: check chk:arr-rows

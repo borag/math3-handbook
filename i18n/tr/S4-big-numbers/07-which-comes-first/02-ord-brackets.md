@@ -63,7 +63,7 @@ $$50 - 3 \times (9 + 1) = 50 - 3 \times 10 = 50 - 30 = 20.$$
 İşlem sırasını değiştirmeyen parantezler yanlış değildir. $5 + (3 \times 4)$ ifadesinin değeri 17'dir, $5 + 3 \times 4$ ile aynı. Böyle parantezler okuyana yardımcı olabilir.
 
 ::: pitfall pit:ord-lost-brackets (Parantezi, içini hesaplayana kadar silmeyin)
-Lan $2 \times (6 + 4)$ ifadesini şöyle hesaplıyor: $2 \times 6 + 4 = 12 + 4 = 16$. İçerideki toplamı hesaplamadan önce parantezi sildi. Parantez olmadan ifadenin anlamı değişir. Önce içini hesaplayın: $6 + 4 = 10$. Parantez ancak bundan sonra kalkar: $2 \times 10 = 20$.
+Canan $2 \times (6 + 4)$ ifadesini şöyle hesaplıyor: $2 \times 6 + 4 = 12 + 4 = 16$. İçerideki toplamı hesaplamadan önce parantezi sildi. Parantez olmadan ifadenin anlamı değişir. Önce içini hesaplayın: $6 + 4 = 10$. Parantez ancak bundan sonra kalkar: $2 \times 10 = 20$.
 :::
 
 ::: check chk:ord-brackets

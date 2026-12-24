@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in cebinde hepsi aynı türden birkaç madenî para var. Bunların değerini bulmak için çarpar: madenî para sayısı çarpı bir madenî paranın değeri. @fig:tab-coins üç cebi gösteriyor.
+Eren'in cebinde hepsi aynı türden birkaç madenî para var. Bunların değerini bulmak için çarpar: madenî para sayısı çarpı bir madenî paranın değeri. @fig:tab-coins üç cebi gösteriyor.
 
 ::: figure fig:tab-coins {fig=s3-tab-coins width=1}
 Aynı türden madenî paralar: (a) 2'lik 7 madenî para; (b) 5'lik 5 madenî para; (c) 10'luk 4 madenî para.
@@ -23,7 +23,7 @@ Her madenî para, kendi değeri kadar bir gruptur. Bütün madenî paraların de
 :::
 
 ::: example ex:tab-two-kinds (İki türlü madenî para)
-Lan'ın 10'luk 3 ve 5'lik 4 madenî parası var. 10'lukların değeri $3 \times 10 = 30$'dur. 5'liklerin değeri $4 \times 5 = 20$'dir. Birlikte $30 + 20 = 50$ eder.
+Canan'ın 10'luk 3 ve 5'lik 4 madenî parası var. 10'lukların değeri $3 \times 10 = 30$'dur. 5'liklerin değeri $4 \times 5 = 20$'dir. Birlikte $30 + 20 = 50$ eder.
 :::
 
 ::: pitfall pit:tab-count-coins (Madenî paraları değil, değeri sayın)
@@ -33,5 +33,5 @@ Kim'in 5'lik 6 madenî parası var. “Benim 6 tane var” diyor. Ama 6, madenî
 ::: check chk:tab-coins
 1. 2'lik 8 madenî para kaç eder?
 2. 10'luk 9 madenî para kaç eder?
-3. Ben, 5'lik 3 madenî para ve 2'lik 1 madenî parayla ödeme yapıyor. Ne kadar ödüyor?
+3. Eren, 5'lik 3 madenî para ve 2'lik 1 madenî parayla ödeme yapıyor. Ne kadar ödüyor?
 :::

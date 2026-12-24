@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Mai, @fig:asum-opening içindeki gibi, kalemini kaldırmadan beş köşeli bir yıldız çiziyor. Açıölçeriyle beş uçtaki açıları ölçüyor: $37^\circ$, $36^\circ$, $38^\circ$, $35^\circ$ ve $34^\circ$. Toplamları $180^\circ$ ediyor. Kim, şişman ve çarpık bir yıldız çiziyor ve onun beş ucunun toplamı da yaklaşık $180^\circ$ ediyor. Bu bir rastlantı mı? Ben, beş ucunun toplamı $200^\circ$ olan bir yıldız çizebilir mi?
+Mai, @fig:asum-opening içindeki gibi, kalemini kaldırmadan beş köşeli bir yıldız çiziyor. Açıölçeriyle beş uçtaki açıları ölçüyor: $37^\circ$, $36^\circ$, $38^\circ$, $35^\circ$ ve $34^\circ$. Toplamları $180^\circ$ ediyor. Kim, şişman ve çarpık bir yıldız çiziyor ve onun beş ucunun toplamı da yaklaşık $180^\circ$ ediyor. Bu bir rastlantı mı? Eren, beş ucunun toplamı $200^\circ$ olan bir yıldız çizebilir mi?
 
 ::: figure fig:asum-opening {fig=s12-asum-opening width=0.6}
 Kalemi kaldırmadan çizilmiş beş köşeli bir yıldız. Mai'nin açıölçeri uçlardaki beş açıyı veriyor. Toplamları her zaman $180^\circ$ eder mi?

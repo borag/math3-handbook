@@ -67,7 +67,7 @@ Her satırda bir hata var. Hatayı bulun, neden yanlış olduğunu söyleyin ve 
 :::
 
 ::: exercise exr:metric-tank {level=3}
-Bir akvaryuma 24 L su sığıyor. Ben onu 750 mL'lik bir sürahiyle dolduruyor. Kaç sürahi su döker?
+Bir akvaryuma 24 L su sığıyor. Eren onu 750 mL'lik bir sürahiyle dolduruyor. Kaç sürahi su döker?
 :::
 
 ::: exercise exr:metric-steps {level=3}
@@ -80,7 +80,7 @@ Tarihçe notunu okuyun. Dünya'nın meridyeninin dörtte biri 10 000 000 m'dir. 
 
 ## Konuşalım
 
-- Bölümün başındaki Ben'in boyuyla ilgili hikâyeyi bir yetişkine anlatın. 1.32 m, 132 cm ve 1320 mm neden hepsi doğrudur?
+- Bölümün başındaki Eren'in boyuyla ilgili hikâyeyi bir yetişkine anlatın. 1.32 m, 132 cm ve 1320 mm neden hepsi doğrudur?
 - Evde gram ya da mililitre ile ölçülen üç şey bulun. Etiketleri okuyun ve her miktarı kilogram ya da litre cinsinden de yazın.
 - Bir marangoz neden bütün uzunlukları milimetre cinsinden yazmayı sever?
 - Bir odanın uzunluğunu metre cinsinden tahmin edin. Sonra ölçün. Tahmininiz ne kadar yakındı?

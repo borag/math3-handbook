@@ -39,7 +39,7 @@ $9 + 6$ kaçtır? 9'un on çifti 1'dir, bu yüzden 6'yı 1 ve 5 olarak ayırın.
 1'den 9'a kadar sayı kartlarına, her sayıdan ikişer tane, ve birkaç sayma puluna ihtiyacınız var. Her oyuncu altı kareli bir tahta yapar ve @fig:teen-bingo içindeki gibi karelere 11'den 18'e kadar altı farklı sayı yazar. Kartları karıştırın ve yüzü aşağı koyun. Sıra size gelince iki kart çevirin ve toplayın. Toplamı bulmak için onluğa tamamlayın ve nasıl yaptığınızı söyleyin: “7 ile 3 on eder, 3 daha 13.” Toplam tahtanızdaysa üzerine bir pul koyun. Değilse sıranız biter. Altı karesinin hepsinde pul olan ilk oyuncu kazanır.
 
 ::: figure fig:teen-bingo {fig=s1-teen-bingo width=0.63}
-İki bingo tahtası. Lan 7 ve 6'yı çevirdi. Toplam 13 olduğu için 13'ü kapatıyor.
+İki bingo tahtası. Canan 7 ve 6'yı çevirdi. Toplam 13 olduğu için 13'ü kapatıyor.
 :::
 
 ::: check chk:make-ten-to-add

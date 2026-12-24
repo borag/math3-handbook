@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:common-ben-two-sevenths
-Toplam $\frac{1}{3}$'den büyük olmalıdır. Oysa $\frac{2}{7}$, $\frac{2}{6}$'den küçüktür, çünkü yedide birler altıda birlerden küçüktür ve $\frac{2}{6}$, $\frac{1}{3}$'dir. Ben yanılıyor. Doğru toplam $\frac{4}{12} + \frac{3}{12} = \frac{7}{12}$'dir.
+Toplam $\frac{1}{3}$'den büyük olmalıdır. Oysa $\frac{2}{7}$, $\frac{2}{6}$'den küçüktür, çünkü yedide birler altıda birlerden küçüktür ve $\frac{2}{6}$, $\frac{1}{3}$'dir. Eren yanılıyor. Doğru toplam $\frac{4}{12} + \frac{3}{12} = \frac{7}{12}$'dir.
 :::
 
 ::: solution exr:common-lcd-add
@@ -81,7 +81,7 @@ $\frac{3}{6} + \frac{2}{6} = \frac{5}{6}$ saat. Yarım saat 30 dakikadır, bir s
 :::
 
 ::: solution exr:common-two-jugs
-On beşte birler cinsinden $\frac{2}{3} = \frac{10}{15}$ ve $\frac{3}{5} = \frac{9}{15}$'dur. Ben'in sürahisine $\frac{1}{15}$ litre daha fazla su sığar.
+On beşte birler cinsinden $\frac{2}{3} = \frac{10}{15}$ ve $\frac{3}{5} = \frac{9}{15}$'dur. Eren'in sürahisine $\frac{1}{15}$ litre daha fazla su sığar.
 :::
 
 ::: solution exr:common-three-parts
@@ -101,7 +101,7 @@ On ikide birler cinsinden $\frac{1}{4} = \frac{3}{12}$ ve $\frac{2}{3} = \frac{8
 :::
 
 ::: solution exr:common-two-unit
-$\frac{3}{4} = \frac{1}{2} + \frac{1}{4}$, çünkü $\frac{2}{4} + \frac{1}{4} = \frac{3}{4}$. Ayrıca $\frac{5}{6} = \frac{1}{2} + \frac{1}{3}$, tıpkı Lan ile Kim'in kurdelesinde olduğu gibi.
+$\frac{3}{4} = \frac{1}{2} + \frac{1}{4}$, çünkü $\frac{2}{4} + \frac{1}{4} = \frac{3}{4}$. Ayrıca $\frac{5}{6} = \frac{1}{2} + \frac{1}{3}$, tıpkı Canan ile Kim'in kurdelesinde olduğu gibi.
 :::
 
 ::: hint exr:common-game-pairs

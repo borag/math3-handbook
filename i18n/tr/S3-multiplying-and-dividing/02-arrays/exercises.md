@@ -35,7 +35,7 @@ Kareli kâğıtta, her satırı 4 kareden oluşan 3 satırlık bir dikdörtgen b
 :::
 
 ::: exercise exr:arr-garden {level=2}
-Ben fasulyeleri 5 satıra ekiyor ve her satıra 4 fasulye ekiyor. Kaç fasulye ekiyor? Önce satırlara göre, sonra sütunlara göre sayın.
+Eren fasulyeleri 5 satıra ekiyor ve her satıra 4 fasulye ekiyor. Kaç fasulye ekiyor? Önce satırlara göre, sonra sütunlara göre sayın.
 :::
 
 ::: exercise exr:arr-chairs-more {level=2}
@@ -51,7 +51,7 @@ Bir dizilimde 3 satırda 12 nokta var. Her satırda kaç nokta var?
 :::
 
 ::: exercise exr:arr-chocolate {level=2}
-Bir çikolatada her satırda 6 parça olan 2 satır var. Lan ve Ben, her biri bir satır alacak biçimde çikolatayı paylaşıyor. Her biri kaç parça alır?
+Bir çikolatada her satırda 6 parça olan 2 satır var. Canan ve Eren, her biri bir satır alacak biçimde çikolatayı paylaşıyor. Her biri kaç parça alır?
 :::
 
 ::: exercise exr:arr-one-row {level=3}
@@ -74,4 +74,4 @@ Kim'in 4 satırlık ve her satırda 5 pul olan bir pul tabakası var. Tam 2 sat�
 
 - Evde ya da okulda dizilimleri nerede görüyorsunuz?
 - Bir dizilimi saymak, bir yığın nesneyi saymaktan neden daha kolaydır?
-- Lan şöyle diyor: “Bir dizilimde satırlar ve sütunlar aynıdır.” Haklı mı? Bunu 5'erli 2 satırlık bir dizilimle konuşun.
+- Canan şöyle diyor: “Bir dizilimde satırlar ve sütunlar aynıdır.” Haklı mı? Bunu 5'erli 2 satırlık bir dizilimle konuşun.

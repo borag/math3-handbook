@@ -40,7 +40,7 @@ Bu yüzden hiçbir zaman 0'a bölmeyiz. $a \div b$ tanımında bu nedenle “$b$
 :::
 
 ::: example ex:idv-zero-non (Örnek olmayan bir durum)
-Mia $5 \div 0 = 0$ yazıyor. Kontrol ediyor: $0 \times 0 = 0$, 5 değil. Demek ki 0 bölüm değildir. Ben $5 \div 0 = 5$ yazıyor. Kontrol ediyor: $5 \times 0 = 0$, 5 değil. Hiçbir sayı kontrolü geçemez, bu yüzden $5 \div 0$ ifadesinin değeri yoktur.
+Mia $5 \div 0 = 0$ yazıyor. Kontrol ediyor: $0 \times 0 = 0$, 5 değil. Demek ki 0 bölüm değildir. Eren $5 \div 0 = 5$ yazıyor. Kontrol ediyor: $5 \times 0 = 0$, 5 değil. Hiçbir sayı kontrolü geçemez, bu yüzden $5 \div 0$ ifadesinin değeri yoktur.
 :::
 
 ## 0'a yakın sayılara bölmek

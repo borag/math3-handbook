@@ -31,7 +31,7 @@ Akrep ve yelkovan şu saatlerde nasıl bir açı yapar? (a) Saat tam 3 (b) Saat 
 :::
 
 ::: exercise exr:pla-face {level=1}
-Lan kuzeye bakıyor. Her dönüşten sonra hangi yöne bakar? Her seferinde kuzeyden başlayın. (a) Saat yönünde çeyrek dönüş. (b) Yarım dönüş. (c) Saat yönünün tersine dörtte üç dönüş. (d) Tam dönüş.
+Canan kuzeye bakıyor. Her dönüşten sonra hangi yöne bakar? Her seferinde kuzeyden başlayın. (a) Saat yönünde çeyrek dönüş. (b) Yarım dönüş. (c) Saat yönünün tersine dörtte üç dönüş. (d) Tam dönüş.
 :::
 
 ::: exercise exr:pla-letters {level=2}
@@ -55,7 +55,7 @@ Bir sayfada altı nokta var ve bunlardan hiçbir üçü aynı doğru üzerinde d
 :::
 
 ::: exercise exr:pla-bad-fold {level=2}
-Ben kâğıt parçasını ikinci kez katlıyor, ama düz kenar kendi üzerine oturmuyor. Denetleyicisinin köşesi dik açı mıdır? İkinci katın iki yanında nasıl açılar vardır?
+Eren kâğıt parçasını ikinci kez katlıyor, ama düz kenar kendi üzerine oturmuyor. Denetleyicisinin köşesi dik açı mıdır? İkinci katın iki yanında nasıl açılar vardır?
 :::
 
 ::: exercise exr:pla-handshakes {level=3}

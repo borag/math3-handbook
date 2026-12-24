@@ -31,7 +31,7 @@ $n = 6$ olan dört grubun etkileri $\alpha = (-2, 0, 0, 2)$ ve $\sigma = 3$'tür
 :::
 
 ::: exercise exr:anova-contrast-interval {level=2}
-Lan'ın verileri için $\mu_D - \frac13(\mu_A + \mu_B + \mu_C)$ kontrastının $\%95$'lik aralığını önce @prop:anova-contrast-interval ile, sonra Scheffé yöntemiyle verin.
+Canan'ın verileri için $\mu_D - \frac13(\mu_A + \mu_B + \mu_C)$ kontrastının $\%95$'lik aralığını önce @prop:anova-contrast-interval ile, sonra Scheffé yöntemiyle verin.
 :::
 
 ::: exercise exr:anova-paired-block {level=2}
@@ -59,7 +59,7 @@ $c^{(1)}, \ldots, c^{(k-1)}$ ikişer ikişer ortogonal kontrastlar olsun. $H_0$ 
 :::
 
 ::: exercise exr:anova-fisher-z {level=4 source=fisher1925}
-Fisher'ın 1925 tarihli kitabı $F$ yerine $z = \frac12\ln F$ istatistiğini tablolaştırdı. $z$'nin üst $\alpha$ noktasının $\frac12\ln F_{m,n,\alpha}$ olduğunu gösterin. Lan'ın verileri için $z$'yi ve $(3, 16)$ ve $\alpha = 0.05$ için $z$ noktasını hesaplayın. Fisher basılı bir tablo için neden $z$'yi tercih etmiş olabilir?
+Fisher'ın 1925 tarihli kitabı $F$ yerine $z = \frac12\ln F$ istatistiğini tablolaştırdı. $z$'nin üst $\alpha$ noktasının $\frac12\ln F_{m,n,\alpha}$ olduğunu gösterin. Canan'ın verileri için $z$'yi ve $(3, 16)$ ve $\alpha = 0.05$ için $z$ noktasını hesaplayın. Fisher basılı bir tablo için neden $z$'yi tercih etmiş olabilir?
 :::
 
 ::: exercise exr:anova-scheffe-tukey {level=4 source=scheffe1953}
@@ -67,7 +67,7 @@ Scheffé, yöntemini ikili farklar için Tukey'in yöntemiyle karşılaştırdı
 :::
 
 ::: exercise exr:anova-tukey-gaps {level=4 source=tukey1949}
-1949'da Tukey sıralı ortalamaları komşular arasındaki boşluklara göre gruplara ayırdı. Lan'ın ortalamalarını sıralayın ve boşlukları bulun. @ex:anova-lan-pairs örneğindeki Tukey yarı genişliği $3.13$'ten büyük bir boşluk var mı? Hangi çiftler $3.13$'ten fazla farklıdır ve hangi gübre kümelerinin içinde fark görülmez?
+1949'da Tukey sıralı ortalamaları komşular arasındaki boşluklara göre gruplara ayırdı. Canan'ın ortalamalarını sıralayın ve boşlukları bulun. @ex:anova-lan-pairs örneğindeki Tukey yarı genişliği $3.13$'ten büyük bir boşluk var mı? Hangi çiftler $3.13$'ten fazla farklıdır ve hangi gübre kümelerinin içinde fark görülmez?
 :::
 
 ::: exercise exr:anova-compute {level=2 compute=true}
@@ -78,4 +78,4 @@ Scheffé, yöntemini ikili farklar için Tukey'in yöntemiyle karşılaştırdı
 
 - Bir makale diyetlerin çiftleri arasında yirmi $t$ testi bildiriyor ve bunlardan birinde $p = 0.03$ buluyor. Yazarlara ne sorardınız?
 - @ex:anova-minh örneğindeki etkileşim testinde $p = 0.098$'dir. Etkileşimi atıp toplamsal modelde ana etkileri test etmek doğru mudur?
-- Lan rastgeleleştirme yapamadı: eski gübre yolun yakınındaki parsellere konmak zorunda. Varyans analizi yine de ne söyleyebilir?
+- Canan rastgeleleştirme yapamadı: eski gübre yolun yakınındaki parsellere konmak zorunda. Varyans analizi yine de ne söyleyebilir?

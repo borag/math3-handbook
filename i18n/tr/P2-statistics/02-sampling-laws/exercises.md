@@ -47,7 +47,7 @@ $Z$ ve $Z'$ bağımsız ve standart normal olsun.
 
 ::: exercise exr:sdist-helmert-three {level=2}
 1. Mertebesi 3 olan $H$ Helmert matrisini yazın ve $HH^{\mathsf T} = I$ olduğunu kontrol edin.
-2. Lan'ın verileri $\mathbf{x} = (4, 7, 10)^{\mathsf T}$ olsun. $\mathbf{y} = H\mathbf{x}$ vektörünü hesaplayın ve $y_2^2 + y_3^2 = \sum_i (x_i - \overline{x})^2$ olduğunu kontrol edin.
+2. Canan'ın verileri $\mathbf{x} = (4, 7, 10)^{\mathsf T}$ olsun. $\mathbf{y} = H\mathbf{x}$ vektörünü hesaplayın ve $y_2^2 + y_3^2 = \sum_i (x_i - \overline{x})^2$ olduğunu kontrol edin.
 3. $\mathbf{X} \sim \mathcal{N}_3(\mu\mathbf{1}, \sigma^2 I)$ için $(Y_1, Y_2, Y_3)$'ün ortak dağılımını verin.
 :::
 

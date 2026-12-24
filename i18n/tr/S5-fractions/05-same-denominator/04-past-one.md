@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan ile Ben bir piknik için aynı büyüklükte iki küçük kek yapıyor. Her kek 8 eşit dilime kesiliyor. Lan 5 dilim, Ben 6 dilim yiyor. İkisi birlikte ne kadar kek yer?
+Canan ile Eren bir piknik için aynı büyüklükte iki küçük kek yapıyor. Her kek 8 eşit dilime kesiliyor. Canan 5 dilim, Eren 6 dilim yiyor. İkisi birlikte ne kadar kek yer?
 
-Lan bir kekin $\frac{5}{8}$ kadarını, Ben bir kekin $\frac{6}{8}$ kadarını yer. Daha önce olduğu gibi toplarız:
+Canan bir kekin $\frac{5}{8}$ kadarını, Eren bir kekin $\frac{6}{8}$ kadarını yer. Daha önce olduğu gibi toplarız:
 $$\frac{5}{8} + \frac{6}{8} = \frac{11}{8}.$$
 Ama bir kekte yalnızca 8 dilim var. 11 dilim, bir bütün keki ve ikinci kekin 3 dilimini doldurur. @fig:same-past-one içindeki resme bakın.
 

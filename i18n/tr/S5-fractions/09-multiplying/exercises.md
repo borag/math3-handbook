@@ -59,7 +59,7 @@ Bir sınıfta çocukların $\frac{3}{5}$'ü kızdır. Kızların $\frac{1}{3}$'i
 :::
 
 ::: exercise exr:mul-error {level=3}
-Ben, $2\frac{1}{2} \times 4\frac{1}{2} = 8\frac{1}{4}$ yazıyor. Onun hatasını bir alan modeliyle bulun. Doğru cevap nedir?
+Eren, $2\frac{1}{2} \times 4\frac{1}{2} = 8\frac{1}{4}$ yazıyor. Onun hatasını bir alan modeliyle bulun. Doğru cevap nedir?
 :::
 
 ::: exercise exr:mul-missing {level=3}
@@ -76,7 +76,7 @@ Tarih notunu okuyun. $\frac{1}{7}$'in $\frac{2}{3}$'sinin $\frac{1}{14} + \frac{
 
 ## Konuşalım
 
-- Bölümün başındaki Ben'in kek diliminin neden kekin $\frac{3}{8}$'ü olduğunu bir yetişkine anlatın. Göstermek için bir kâğıdı katlayın.
+- Bölümün başındaki Eren'in kek diliminin neden kekin $\frac{3}{8}$'ü olduğunu bir yetişkine anlatın. Göstermek için bir kâğıdı katlayın.
 - Bir yetişkine sorun: “Çarpma her zaman sayıyı büyütür mü?” Ona @fig:mul-scaling içindeki resmi gösterin.
 - Kesirleri toplamak için neden ortak paydaya ihtiyacımız var, ama çarpmak için yok? İki işlemin resimleri üzerine konuşun.
 - Evde bir parçanın parçasını bulun: bir pizzanın yarısının yarısı, yarım litre sütün üçte biri. Bunun bütünün kaçta kaçı olduğunu söyleyin.

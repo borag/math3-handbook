@@ -67,11 +67,11 @@ Bir çiftçinin 20 m çiti var. Keçileri için uzun bir duvarın yanına dikdö
 :::
 
 ::: exercise exr:perim-cut-square {level=3}
-Kenarları 12 cm olan bir kâğıt kareyi Lan iki eşit dikdörtgene kesiyor. (a) Her dikdörtgenin çevre uzunluğu kaçtır? (b) İki çevre uzunluğunu toplayın. Toplam neden karenin çevre uzunluğundan fazladır?
+Kenarları 12 cm olan bir kâğıt kareyi Canan iki eşit dikdörtgene kesiyor. (a) Her dikdörtgenin çevre uzunluğu kaçtır? (b) İki çevre uzunluğunu toplayın. Toplam neden karenin çevre uzunluğundan fazladır?
 :::
 
 ## Konuşalım
 
-- Bölümün başındaki ördek çiti hikâyesini bir yetişkine anlatın. Ben neden 10 m buldu ve cevap neden 20 m?
+- Bölümün başındaki ördek çiti hikâyesini bir yetişkine anlatın. Eren neden 10 m buldu ve cevap neden 20 m?
 - Evde bir masayı ya da bir kitabı ölçün. Çevre uzunluğunu iki yolla bulun: dört kenarı toplayın ve dikdörtgen kuralını kullanın.
 - “On iki çubuk” oyununu oynayın. Hangi şekil en iyi puanı verdi? Aynı uzunlukta bir çit için uzun ince bir bahçe mi, kare bir bahçe mi daha iyidir?

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in ailesi tavuk besliyor. Ben her sabah yeni yumurtaları bulur ve bir kutuya koyar. Kutuda beşer yerlik iki sıra, yani on yer vardır. @fig:eggs-opening içindeki kutuya bakın. Kaç yumurta var? Her yumurtayı tek tek saymadan söyleyebilir misiniz?
+Eren'in ailesi tavuk besliyor. Eren her sabah yeni yumurtaları bulur ve bir kutuya koyar. Kutuda beşer yerlik iki sıra, yani on yer vardır. @fig:eggs-opening içindeki kutuya bakın. Kaç yumurta var? Her yumurtayı tek tek saymadan söyleyebilir misiniz?
 
 ::: figure fig:eggs-opening {fig=s1-eggs-opening width=0.77}
 Yumurta kutusunda beşer yerlik iki sıra var. Üst sıra dolu ve alt sırada bir yumurta daha var. Kaç yumurta var?

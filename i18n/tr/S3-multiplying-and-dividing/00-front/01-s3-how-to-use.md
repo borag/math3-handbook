@@ -14,12 +14,12 @@ Bu kitap, hızlı saymanın yeni bir yolu hakkındadır. Eşit gruplarınız old
 
 Kitabı bitirdiğinizde $10 \times 10$'a kadar çarpım tablolarını bilirsiniz. Kalanlı bölme yapabilirsiniz. İki adımlı bir hikâyeyi şeritlerle çizerek çözebilirsiniz.
 
-## Lan, Ben ve Kim ile yeniden buluşun
+## Canan, Eren ve Kim ile yeniden buluşun
 
-Lan, Ben ve Kim'i ilk iki kitaptan tanıyorsunuz. @fig:s3-friends onları gösteriyor. Bu kitapta tabaklara kek koyuyor, satırlara tohum ekiyor, çıkartmaları paylaşıyor, kartlarla ve zarlarla oyunlar oynuyorlar.
+Canan, Eren ve Kim'i ilk iki kitaptan tanıyorsunuz. @fig:s3-friends onları gösteriyor. Bu kitapta tabaklara kek koyuyor, satırlara tohum ekiyor, çıkartmaları paylaşıyor, kartlarla ve zarlarla oyunlar oynuyorlar.
 
 ::: figure fig:s3-friends {fig=s3-meet-friends width=0.57}
-Lan, Ben ve Kim.
+Canan, Eren ve Kim.
 :::
 
 Üç arkadaş her zaman doğru cevabı bulamaz. Biri hata yaptığında hatayı arayın. Neyin yanlış gittiğini söyleyin ve nasıl düzeltileceğini söyleyin.

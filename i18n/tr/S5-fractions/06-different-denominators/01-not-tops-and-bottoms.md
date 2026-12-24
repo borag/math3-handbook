@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in cevabı neden yanlış? Parçalara bakın. Yarım ile üçte bir aynı büyüklükte parçalar değildir. @fig:common-units-differ içinde bunlar aynı uzunlukta iki şeritte gösteriliyor.
+Eren'in cevabı neden yanlış? Parçalara bakın. Yarım ile üçte bir aynı büyüklükte parçalar değildir. @fig:common-units-differ içinde bunlar aynı uzunlukta iki şeritte gösteriliyor.
 
 ::: figure fig:common-units-differ {fig=s5-common-units-differ width=0.85}
 Aynı uzunlukta iki şerit. Üstte: yarımlar, bir yarım boyalı. Altta: üçte birler, bir üçte bir taralı. Kesimler farklı yerlerdedir.
@@ -14,7 +14,7 @@ Aynı uzunlukta iki şerit. Üstte: yarımlar, bir yarım boyalı. Altta: üçte
 
 İki şeridin kesimleri üst üste gelmez. Bir yarım, bir üçte birden daha uzundur. Bu yüzden “bir yarım ile bir üçte bir”, aynı şeyden “iki” tane değildir. Bunlar, bir büyüklükte bir parça ile başka bir büyüklükte bir parçadır.
 
-Uzunluklarda da durum aynıdır. Ben önce 2 m, sonra 3 cm yürüyor. 5 m yürümedi, 5 cm de yürümedi. Sayıları ancak birimler aynıysa toplayabiliriz. 2 m ile 3 cm'yi toplamak için önce 2 m'yi 200 cm olarak yazarız. Sonra $200 + 3 = 203$ olur, yani Ben 203 cm yürümüştür. Kesirler de aynı biçimde çalışır. Bir yarım ile bir üçte bir, iki farklı birim gibidir.
+Uzunluklarda da durum aynıdır. Eren önce 2 m, sonra 3 cm yürüyor. 5 m yürümedi, 5 cm de yürümedi. Sayıları ancak birimler aynıysa toplayabiliriz. 2 m ile 3 cm'yi toplamak için önce 2 m'yi 200 cm olarak yazarız. Sonra $200 + 3 = 203$ olur, yani Eren 203 cm yürümüştür. Kesirler de aynı biçimde çalışır. Bir yarım ile bir üçte bir, iki farklı birim gibidir.
 
 ## Sayı doğrusuyla kontrol
 
@@ -24,10 +24,10 @@ Uzunluklarda da durum aynıdır. Ben önce 2 m, sonra 3 cm yürüyor. 5 m yürü
 0'dan 1'e kadar altıda birlere bölünmüş sayı doğrusu. $\frac{1}{2}$ uzunluğunda bir sıçrama ve $\frac{1}{3}$ uzunluğunda bir sıçrama $\frac{5}{6}$ noktasına iner. $\frac{2}{5}$ noktası $\frac{1}{2}$ noktasının solundadır.
 :::
 
-İlk sıçrama $\frac{1}{2}$ noktasına iner, bu da $\frac{3}{6}$'tür. İkinci sıçrama $\frac{1}{3}$ uzunluğundadır, bu da altıda iki eder. Böylece $\frac{5}{6}$ noktasına ineriz. Ama $\frac{2}{5}$ noktası $\frac{1}{2}$ noktasının solundadır. Ben'in cevabı ilk sıçramadan bile küçüktür.
+İlk sıçrama $\frac{1}{2}$ noktasına iner, bu da $\frac{3}{6}$'tür. İkinci sıçrama $\frac{1}{3}$ uzunluğundadır, bu da altıda iki eder. Böylece $\frac{5}{6}$ noktasına ineriz. Ama $\frac{2}{5}$ noktası $\frac{1}{2}$ noktasının solundadır. Eren'in cevabı ilk sıçramadan bile küçüktür.
 
 ::: pitfall pit:common-tops-bottoms (Paydaları toplamayın)
-Paydaları asla toplamayın. Payda, parçaların büyüklüğünü söyler. Topladığınızda parçaların büyüklüğü değişmez. Yalnızca parça sayısı değişir. Hızlı bir deneme: toplam, iki kesrin her birinden büyük olmalıdır. Ben'in cevabı olan $\frac{2}{5}$, $\frac{1}{2}$'den küçüktür, bu yüzden toplam olamaz.
+Paydaları asla toplamayın. Payda, parçaların büyüklüğünü söyler. Topladığınızda parçaların büyüklüğü değişmez. Yalnızca parça sayısı değişir. Hızlı bir deneme: toplam, iki kesrin her birinden büyük olmalıdır. Eren'in cevabı olan $\frac{2}{5}$, $\frac{1}{2}$'den küçüktür, bu yüzden toplam olamaz.
 :::
 
 ::: example ex:common-test-estimate (Bir cevabı deneyin)
@@ -39,7 +39,7 @@ $\frac{1}{2} + \frac{2}{3}$ toplamı 1'den küçük mü, büyük mü? İlk kesir
 :::
 
 ::: check chk:not-tops-and-bottoms
-1. Ben, $\frac{1}{3} + \frac{1}{3} = \frac{2}{6}$ diyor. Denemeyi kullanarak onun yanlış olduğunu gösterin. Doğru toplam kaçtır?
+1. Eren, $\frac{1}{3} + \frac{1}{3} = \frac{2}{6}$ diyor. Denemeyi kullanarak onun yanlış olduğunu gösterin. Doğru toplam kaçtır?
 2. $\frac{1}{2} + \frac{1}{5}$ toplamı 1'den küçük mü, büyük mü?
 3. Bir yarım ile bir üçte biri neden “iki” parça diye sayamayız?
 :::

@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in 1 L suyu ve üç şişesi var. Her şişeye aynı miktarda su koymak istiyor. “Bu $1 \div 3$,” diyor ve önceki bölümdeki gibi bir uzun bölme başlatıyor. @fig:rep-opening içindeki resme bakın.
+Eren'in 1 L suyu ve üç şişesi var. Her şişeye aynı miktarda su koymak istiyor. “Bu $1 \div 3$,” diyor ve önceki bölümdeki gibi bir uzun bölme başlatıyor. @fig:rep-opening içindeki resme bakın.
 
 ::: figure fig:rep-opening {fig=s6-rep-opening width=0.42}
-Ben'in 1'i 3'e uzun bölmesi. Noktadan sonra sıfırlar yazıp devam ediyor. Her adımdan sonra kalan yine 1'dir.
+Eren'in 1'i 3'e uzun bölmesi. Noktadan sonra sıfırlar yazıp devam ediyor. Her adımdan sonra kalan yine 1'dir.
 :::
 
-Ben önce 0.3, sonra 0.33, sonra 0.333 yazıyor. Her adımdan sonra 1 artıyor ve sonraki adım, önceki adımın aynısı oluyor. “Ne zaman duracağım?” diye soruyor.
+Eren önce 0.3, sonra 0.33, sonra 0.333 yazıyor. Her adımdan sonra 1 artıyor ve sonraki adım, önceki adımın aynısı oluyor. “Ne zaman duracağım?” diye soruyor.
 
 Kim onun kâğıdına bakıyor. “Durmazsın,” diyor. “Kalan hep 1, bu yüzden sonraki rakam hep 3.”
 

@@ -60,14 +60,14 @@ $n > 1 + \frac{M - a_1}{d}$ ise $n - 1 > \frac{M - a_1}{d}$ olur. $d > 0$ ile ç
 
 İki aritmetik dizi, noktalardan oluşan iki doğrudur. Eğimleri aynı değilse doğruları bir noktada kesişir. Bu nokta, yalnızca birinci koordinatı bir doğal sayı olduğunda bir konum verir.
 
-::: example ex:ari-meet (Lan ve Minh para biriktiriyor)
-Lan'ın 200'ü var ve her hafta 15 biriktiriyor. Minh'in 90'ı var ve her hafta 35 biriktiriyor. $n$ hafta sonra Lan'ın $L_n = 200 + 15n$, Minh'in $M_n = 90 + 35n$ parası olur. Minh'in parası Lan'ınkinden ilk ne zaman fazla olur?
+::: example ex:ari-meet (Canan ve Minh para biriktiriyor)
+Canan'ın 200'ü var ve her hafta 15 biriktiriyor. Minh'in 90'ı var ve her hafta 35 biriktiriyor. $n$ hafta sonra Canan'ın $L_n = 200 + 15n$, Minh'in $M_n = 90 + 35n$ parası olur. Minh'in parası Canan'ınkinden ilk ne zaman fazla olur?
 
-Minh'in parası $90 + 35n > 200 + 15n$ olduğunda, yani $20n > 110$, yani $n > 5.5$ olduğunda fazladır. @fig:ari-meet içinde de görüldüğü gibi, ilk tam hafta $n = 6$'dır. O zaman Minh'in 300'ü, Lan'ın 290'ı olur. 5. haftadan sonra Lan'ın parası hâlâ fazladır: 275'e karşı 265.
+Minh'in parası $90 + 35n > 200 + 15n$ olduğunda, yani $20n > 110$, yani $n > 5.5$ olduğunda fazladır. @fig:ari-meet içinde de görüldüğü gibi, ilk tam hafta $n = 6$'dır. O zaman Minh'in 300'ü, Canan'ın 290'ı olur. 5. haftadan sonra Canan'ın parası hâlâ fazladır: 275'e karşı 265.
 :::
 
 ::: figure fig:ari-meet {fig=s20-ari-meet width=0.72}
-Lan'ın (yavaş doğru) ve Minh'in (hızlı doğru) $n$ hafta sonraki parası. Kesikli doğrular $n = 5.5$ noktasında birbirini keser ve bu bir hafta değildir. 5. haftada Lan önde, 6. haftada Minh öndedir.
+Canan'ın (yavaş doğru) ve Minh'in (hızlı doğru) $n$ hafta sonraki parası. Kesikli doğrular $n = 5.5$ noktasında birbirini keser ve bu bir hafta değildir. 5. haftada Canan önde, 6. haftada Minh öndedir.
 :::
 
 ::: check chk:ari-graphs

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Çıkarma, toplamayla aynı fikri kullanır. İki kesri de aynı büyüklükte parçalara böleriz. Sonra o büyüklükteki parçaları çıkarırız.
 
-Ben'in bir pizzanın $\frac{3}{4}$'ü var. Pizzanın $\frac{1}{3}$'ini Kim'e veriyor. Ben'in elinde ne kadar pizza kalır? $\frac{3}{4} - \frac{1}{3}$ işlemine ihtiyacımız var.
+Eren'in bir pizzanın $\frac{3}{4}$'ü var. Pizzanın $\frac{1}{3}$'ini Kim'e veriyor. Eren'in elinde ne kadar pizza kalır? $\frac{3}{4} - \frac{1}{3}$ işlemine ihtiyacımız var.
 
 4 ile 3'ün en küçük ortak paydası 12'dir. Yani $\frac{3}{4} = \frac{9}{12}$ ve $\frac{1}{3} = \frac{4}{12}$. @fig:common-subtract içindeki resme bakın.
 
@@ -18,19 +18,19 @@ Ben'in bir pizzanın $\frac{3}{4}$'ü var. Pizzanın $\frac{1}{3}$'ini Kim'e ver
 
 $$\frac{3}{4} - \frac{1}{3} = \frac{9}{12} - \frac{4}{12} = \frac{5}{12}$$
 
-Ben'in elinde pizzanın $\frac{5}{12}$'i kalır. Toplamayla kontrol edin: $\frac{5}{12} + \frac{4}{12} = \frac{9}{12}$, bu da $\frac{3}{4}$'tür.
+Eren'in elinde pizzanın $\frac{5}{12}$'i kalır. Toplamayla kontrol edin: $\frac{5}{12} + \frac{4}{12} = \frac{9}{12}$, bu da $\frac{3}{4}$'tür.
 
 @prop:common-add-unlike kuralı çıkarma için de işe yarar: ilk kesir daha büyük olduğunda $\frac{a}{b} - \frac{c}{d} = \frac{a \times d - c \times b}{b \times d}$. $\frac{3}{4} - \frac{1}{3}$ için bu, $\frac{9 - 4}{12} = \frac{5}{12}$ verir.
 
 ## Ne kadar fazla?
 
-Çıkarma, “ne kadar fazla?” sorusunu da cevaplar. Lan $\frac{1}{2}$ litre meyve suyu içiyor. Kim $\frac{1}{5}$ litre içiyor. Lan ne kadar fazla içiyor? @fig:common-difference-bar içindeki gibi bir şerit modeli yardımcı olur.
+Çıkarma, “ne kadar fazla?” sorusunu da cevaplar. Canan $\frac{1}{2}$ litre meyve suyu içiyor. Kim $\frac{1}{5}$ litre içiyor. Canan ne kadar fazla içiyor? @fig:common-difference-bar içindeki gibi bir şerit modeli yardımcı olur.
 
 ::: figure fig:common-difference-bar {fig=s5-common-difference-bar width=0.9}
-Litrenin onda birleriyle çizilmiş iki şerit. Lan'ın şeridi onda 5'tir. Kim'in şeridi onda 2'dir. Soru işareti, Lan'ın şeridinin daha uzun olduğu onda 3'lük kısmı gösterir.
+Litrenin onda birleriyle çizilmiş iki şerit. Canan'ın şeridi onda 5'tir. Kim'in şeridi onda 2'dir. Soru işareti, Canan'ın şeridinin daha uzun olduğu onda 3'lük kısmı gösterir.
 :::
 
-2 ile 5'in en küçük ortak paydası 10'dur. Lan $\frac{5}{10}$ litre, Kim $\frac{2}{10}$ litre içiyor. Fark $\frac{5}{10} - \frac{2}{10} = \frac{3}{10}$ litredir.
+2 ile 5'in en küçük ortak paydası 10'dur. Canan $\frac{5}{10}$ litre, Kim $\frac{2}{10}$ litre içiyor. Fark $\frac{5}{10} - \frac{2}{10} = \frac{3}{10}$ litredir.
 
 ::: example ex:common-subtract-sixths (Yarımlar ve altıda birler)
 $\frac{5}{6} - \frac{1}{2}$ farkını bulun. Burada 6, 2'nin bir katıdır, bu yüzden yalnızca yarımı yeniden adlandırırız: $\frac{1}{2} = \frac{3}{6}$. Sonra $\frac{5}{6} - \frac{3}{6} = \frac{2}{6}$ olur. Bu, $\frac{1}{3}$ ile aynı miktardır.
@@ -63,5 +63,5 @@ Beş kartın hepsi uyar, çünkü 12; 2, 3, 4, 6 ve 12'nin bir katıdır. Çıka
 ::: check chk:subtract-unlike
 1. $\frac{2}{3} - \frac{1}{4}$ farkını bulun.
 2. $\frac{7}{10} - \frac{1}{2}$ farkını bulun.
-3. Oyunda Ben'in tahtasının $\frac{3}{4}$'ü boyalı. Hangi kartları hâlâ kullanabilir?
+3. Oyunda Eren'in tahtasının $\frac{3}{4}$'ü boyalı. Hangi kartları hâlâ kullanabilir?
 :::

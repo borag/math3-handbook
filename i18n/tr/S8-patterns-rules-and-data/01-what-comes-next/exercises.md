@@ -51,11 +51,11 @@ Boşlukları doldurun: 7, $\square$, $\square$, 25, $\square$.
 :::
 
 ::: exercise exr:nxt-is-it {level=2}
-Lan şöyle diyor: “2, 4, 8, 16 listesi her seferinde 2 artıyor.” Haklı mı? Açıklayın.
+Canan şöyle diyor: “2, 4, 8, 16 listesi her seferinde 2 artıyor.” Haklı mı? Açıklayın.
 :::
 
 ::: exercise exr:nxt-week-20 {level=2}
-Lan'ın 5 madenî parası var ve her hafta 3 madenî para ekliyor. Ben'in 20 madenî parası var ve her hafta 2 madenî para ekliyor. Her çocuk için 20 haftalık bir liste yapın. İkisinin madenî para sayısı ilk kez hangi haftada aynı olur?
+Canan'ın 5 madenî parası var ve her hafta 3 madenî para ekliyor. Eren'in 20 madenî parası var ve her hafta 2 madenî para ekliyor. Her çocuk için 20 haftalık bir liste yapın. İkisinin madenî para sayısı ilk kez hangi haftada aynı olur?
 :::
 
 ::: exercise exr:nxt-calendar-cross {level=3}
@@ -71,7 +71,7 @@ Tekrar eden birimi 5 öğeden oluşan kendi tekrarlayan örüntünüzü yapın. 
 :::
 
 ::: exercise exr:nxt-more-than-one {level=3}
-Ben 1, 2, 4 yazıyor ve “Sonraki sayı 8” diyor. Kim ise “7” diyor. İkisi için de bir kural bulun. Hangisi haklı?
+Eren 1, 2, 4 yazıyor ve “Sonraki sayı 8” diyor. Kim ise “7” diyor. İkisi için de bir kural bulun. Hangisi haklı?
 :::
 
 ## Konuşalım

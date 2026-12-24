@@ -27,7 +27,7 @@ Bir noktanın koordinatlarını okumak için noktadan alt çizgiye dümdüz inin
 :::
 
 ::: pitfall pit:pog-count-from-one (0'dan sayın)
-Ben çizgileri orijinden başlayarak “1, 2, 3” diye sayıyor ve $(3, 2)$'yi bir kare fazla yakına işaretliyor. Orijin 1 değil, 0'dır. Gittiğiniz kareleri sayın ya da çizgilerin üzerindeki sayıları okuyun.
+Eren çizgileri orijinden başlayarak “1, 2, 3” diye sayıyor ve $(3, 2)$'yi bir kare fazla yakına işaretliyor. Orijin 1 değil, 0'dır. Gittiğiniz kareleri sayın ya da çizgilerin üzerindeki sayıları okuyun.
 :::
 
 ::: check chk:pog-across-up

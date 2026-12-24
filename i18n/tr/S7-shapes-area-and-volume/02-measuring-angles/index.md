@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben ile Lan, kartondan iki açı kesti. Ben'in A açısının kolları uzun. Lan'ın B açısının kolları kısa. “Büyük açı benimki,” diyor Ben. “Kollarının ne kadar uzun olduğuna bak.” @fig:prot-opening içindeki resme bakın.
+Eren ile Canan, kartondan iki açı kesti. Eren'in A açısının kolları uzun. Canan'ın B açısının kolları kısa. “Büyük açı benimki,” diyor Eren. “Kollarının ne kadar uzun olduğuna bak.” @fig:prot-opening içindeki resme bakın.
 
 ::: figure fig:prot-opening {fig=s7-prot-opening width=0.95}
-(a) A açısının kolları uzun ve açıklığı küçüktür. (b) B açısının kolları kısa ve açıklığı daha geniştir. (c) Lan, B'yi A'nın üzerine koyar: köşeleri aynı yerdedir ve bir kolu öbür kolun üzerindedir. B'nin ikinci kolu A'nın dışında kalır.
+(a) A açısının kolları uzun ve açıklığı küçüktür. (b) B açısının kolları kısa ve açıklığı daha geniştir. (c) Canan, B'yi A'nın üzerine koyar: köşeleri aynı yerdedir ve bir kolu öbür kolun üzerindedir. B'nin ikinci kolu A'nın dışında kalır.
 :::
 
-Lan, B açısını A açısının üzerine koyuyor. İki köşe birbirine denk geliyor ve bir kol öbürünün üzerine düşüyor. B'nin ikinci kolu A açısının dışında kalıyor. Lan, “Demek B daha büyük bir dönüş,” diyor. “Kolların uzunluğu önemli değil. Yalnızca dönüş önemli.” Lan haklı. Bölüm 1'de bir açının, iki kol arasındaki dönüş miktarı olduğunu gördünüz.
+Canan, B açısını A açısının üzerine koyuyor. İki köşe birbirine denk geliyor ve bir kol öbürünün üzerine düşüyor. B'nin ikinci kolu A açısının dışında kalıyor. Canan, “Demek B daha büyük bir dönüş,” diyor. “Kolların uzunluğu önemli değil. Yalnızca dönüş önemli.” Canan haklı. Bölüm 1'de bir açının, iki kol arasındaki dönüş miktarı olduğunu gördünüz.
 
 Ama Kim daha zor bir soru soruyor. “B ne kadar daha büyük? İki katı mı? Biraz mı büyük?” Buna cevap vermek için, uzunluklar için santimetre olduğu gibi, açılar için de bir birim gerekir. Bu bölümde o birimle, yani derece ile tanışacaksınız. Onu ölçen araçla, yani açıölçer ile de tanışacaksınız. Sonra her doğru ve her üçgen için geçerli olan bazı gerçekleri bulacaksınız.
 

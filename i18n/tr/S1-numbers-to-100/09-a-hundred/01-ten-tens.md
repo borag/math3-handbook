@@ -27,5 +27,5 @@ Bir sınıfta 10 kutu boya kalemi var ve her kutuda 10 boya kalemi var. Kutular�
 ::: check chk:hundred
 1. Kaç onluk bir yüzlük eder?
 2. 99'un hemen ardından hangi sayı gelir?
-3. Lan'ın 9 onluk destesi var. Bir yüzlük yapmak için kaç deste daha gerekir?
+3. Canan'ın 9 onluk destesi var. Bir yüzlük yapmak için kaç deste daha gerekir?
 :::

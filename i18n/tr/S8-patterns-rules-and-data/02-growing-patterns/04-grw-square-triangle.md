@@ -26,7 +26,7 @@ $n$ noktalık $n$ satırdan oluşan kareyi alın. Üste $n$ noktalık yeni bir s
 1 noktayla başlayın ve farkları toplayın: $1 + 3 = 4$, $1 + 3 + 5 = 9$, $1 + 3 + 5 + 7 = 16$. İlk 10 tek sayının toplamı 10. kare sayıdır: $10 \times 10 = 100$.
 :::
 
-Ben noktaları merdiven biçiminde diziyor: 1 noktalık bir satır, sonra 2 nokta, sonra 3 nokta ve böyle devam eder. Noktalar bu biçimde bir merdiven oluşturduğunda noktaların sayısı bir **üçgensel sayı**dır. @fig:grw-triangles (a) 1, 3, 6 ve 10'u gösteriyor. Her adım, kendinden önceki satırdan bir nokta fazla olan yeni bir satır ekler.
+Eren noktaları merdiven biçiminde diziyor: 1 noktalık bir satır, sonra 2 nokta, sonra 3 nokta ve böyle devam eder. Noktalar bu biçimde bir merdiven oluşturduğunda noktaların sayısı bir **üçgensel sayı**dır. @fig:grw-triangles (a) 1, 3, 6 ve 10'u gösteriyor. Her adım, kendinden önceki satırdan bir nokta fazla olan yeni bir satır ekler.
 
 ::: figure fig:grw-triangles {fig=s8-grw-triangles width=1}
 (a) 1, 3, 6 ve 10 üçgensel sayıları; beyaz noktalar yeni satırdır. (b) 4 satırlı iki merdiven, 5'e 4 noktalık bir dikdörtgeni doldurur.
@@ -51,7 +51,7 @@ Bir dükkân konserve kutularını merdiven biçiminde diziyor: en üstte 1 kutu
 :::
 
 ::: pitfall pit:grw-square-step (Kare sayılar farklı farklarla artar)
-Ben “Kare sayılar 1, 4 diye başlıyor, yani 3'er 3'er artıyor. Sonraki 7” diyor. Kare sayıların farkları büyür: önce 3, sonra 5, sonra 7. Bir adım kuralı kullanmadan önce her zaman birden fazla farkı kontrol edin.
+Eren “Kare sayılar 1, 4 diye başlıyor, yani 3'er 3'er artıyor. Sonraki 7” diyor. Kare sayıların farkları büyür: önce 3, sonra 5, sonra 7. Bir adım kuralı kullanmadan önce her zaman birden fazla farkı kontrol edin.
 :::
 
 ::: check chk:grw-square-triangle

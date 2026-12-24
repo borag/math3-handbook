@@ -21,7 +21,7 @@ Artık bir şekil grafiğini kendiniz yapabilirsiniz. Bir soruya, birkaç cevaba
 :::
 
 ::: example ex:pic-pets (Sınıfın evcil hayvanları)
-Lan arkadaşlarına “Hangi evcil hayvanınız var?” diye soruyor. Cevaplar şöyle: kedi, köpek, köpek, balık, kedi, köpek, kedi, köpek. Çetele tablosunda kedi 3, köpek 4, balık 1 çıkıyor ve cevapların sayısı $3 + 4 + 1 = 8$. Lan 3 kedilik bir satır, 4 köpeklik bir satır ve 1 balıklık bir satır çiziyor. Her kareye bir resim koyuyor. Üste “Evcil hayvanlarımız” başlığını, altına da şunu yazıyor: bir resim 1 evcil hayvandır.
+Canan arkadaşlarına “Hangi evcil hayvanınız var?” diye soruyor. Cevaplar şöyle: kedi, köpek, köpek, balık, kedi, köpek, kedi, köpek. Çetele tablosunda kedi 3, köpek 4, balık 1 çıkıyor ve cevapların sayısı $3 + 4 + 1 = 8$. Canan 3 kedilik bir satır, 4 köpeklik bir satır ve 1 balıklık bir satır çiziyor. Her kareye bir resim koyuyor. Üste “Evcil hayvanlarımız” başlığını, altına da şunu yazıyor: bir resim 1 evcil hayvandır.
 :::
 
 ::: pitfall pit:pic-no-title (Yazısız bir grafik)

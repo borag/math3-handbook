@@ -26,7 +26,7 @@ Tablo da aynı hikâyeyi anlatır: iki satır 2 km'de eşittir ve ondan sonra ye
 :::
 
 ::: pitfall pit:drw-steeper (Daha dik olan her zaman daha pahalı değildir)
-Ben şöyle diyor: “B'nin doğrusu daha dik, bu yüzden B firması her zaman daha pahalıdır.” 1 km için B 4, A 6 alır. Daha dik bir doğru daha hızlı yükselir ama daha aşağıdan başlayabilir. İstediğiniz girdide doğruların yüksekliklerini karşılaştırın.
+Eren şöyle diyor: “B'nin doğrusu daha dik, bu yüzden B firması her zaman daha pahalıdır.” 1 km için B 4, A 6 alır. Daha dik bir doğru daha hızlı yükselir ama daha aşağıdan başlayabilir. İstediğiniz girdide doğruların yüksekliklerini karşılaştırın.
 :::
 
 ::: check chk:drw-two-rules

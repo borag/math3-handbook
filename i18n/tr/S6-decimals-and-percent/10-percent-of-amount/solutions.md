@@ -21,12 +21,12 @@ reviewed_by: ""
 ::: answer chk:pcof-discounts
 1. İndirim, 40'ın dörtte biridir, yani 10'dur. Ödeyeceğiniz fiyat $40 - 10 = 30$'dur.
 2. Fiyatın $\%(100 - 10) = \%90$'ını ödersiniz. 200'ün %10'u 20'dir, bu yüzden $200 - 20 = 180$ ödersiniz.
-3. Hayır. Lan 10 çıkarmış ama indirim, 90'ın %10'udur, yani 9'dur. Gömleğin fiyatı $90 - 9 = 81$'dir.
+3. Hayır. Canan 10 çıkarmış ama indirim, 90'ın %10'udur, yani 9'dur. Gömleğin fiyatı $90 - 9 = 81$'dir.
 :::
 
 ::: answer chk:pcof-scores
 1. %70, %65 ve %92.
-2. Ben'in puanı $\frac{18}{25} = \frac{72}{100}$, yani %72'dir. Kim'in puanı $\frac{15}{20} = \frac{75}{100}$, yani %75'tir. Yüzdesi daha yüksek olan Kim'dir.
+2. Eren'in puanı $\frac{18}{25} = \frac{72}{100}$, yani %72'dir. Kim'in puanı $\frac{15}{20} = \frac{75}{100}$, yani %75'tir. Yüzdesi daha yüksek olan Kim'dir.
 3. 25 doğru cevap %100 eder. 25'in %40'ı 10 doğru cevaptır.
 :::
 
@@ -67,7 +67,7 @@ A dükkânında indirim 120'nin dörtte biridir, yani 30'dur. Bu yüzden oyuncak
 :::
 
 ::: solution exr:pcof-quiz-order
-Ben: $\frac{18}{25} = \frac{72}{100}$, yani %72. Lan: $\frac{14}{20} = \frac{70}{100}$, yani %70. Kim: $\frac{36}{50} = \frac{72}{100}$, yani %72. Ben ile Kim'in yüzdesi aynıdır, %72. Onların ardından %70 ile Lan gelir.
+Eren: $\frac{18}{25} = \frac{72}{100}$, yani %72. Canan: $\frac{14}{20} = \frac{70}{100}$, yani %70. Kim: $\frac{36}{50} = \frac{72}{100}$, yani %72. Eren ile Kim'in yüzdesi aynıdır, %72. Onların ardından %70 ile Canan gelir.
 :::
 
 ::: solution exr:pcof-class
@@ -75,7 +75,7 @@ Ben: $\frac{18}{25} = \frac{72}{100}$, yani %72. Lan: $\frac{14}{20} = \frac{70}
 :::
 
 ::: solution exr:pcof-check
-%48, %50'den biraz azdır ve 300'ün %50'si 150'dir. Bu yüzden cevap 150'den biraz azdır ve Ben haklıdır: $48 \times 3 = 144$. Lan, 300'ün %1'ini $300 \div 10 = 30$ diye bulmuş, bu ise %10'dur. Sonra $48 \times 30 = 1440$ bulmuş, bu da olması gerekenin on katıdır.
+%48, %50'den biraz azdır ve 300'ün %50'si 150'dir. Bu yüzden cevap 150'den biraz azdır ve Eren haklıdır: $48 \times 3 = 144$. Canan, 300'ün %1'ini $300 \div 10 = 30$ diye bulmuş, bu ise %10'dur. Sonra $48 \times 30 = 1440$ bulmuş, bu da olması gerekenin on katıdır.
 :::
 
 ::: hint exr:pcof-game-tie

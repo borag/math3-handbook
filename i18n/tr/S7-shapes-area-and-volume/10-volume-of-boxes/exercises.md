@@ -47,7 +47,7 @@ Bir balık tankı 60 cm uzunluğunda, 30 cm genişliğinde ve 40 cm yüksekliği
 :::
 
 ::: exercise exr:cubv-stone-rise {level=2}
-Bir tankın uzunluğu 25 cm, genişliği 20 cm'dir. Suyun derinliği 8 cm'dir. Lan tanka bir taş atıyor ve taş tamamen suyun altında kalıyor. Şimdi derinlik 11 cm oluyor. Taşın hacmini bulun.
+Bir tankın uzunluğu 25 cm, genişliği 20 cm'dir. Suyun derinliği 8 cm'dir. Canan tanka bir taş atıyor ve taş tamamen suyun altında kalıyor. Şimdi derinlik 11 cm oluyor. Taşın hacmini bulun.
 :::
 
 ::: exercise exr:cubv-carton {level=2}
@@ -59,7 +59,7 @@ Bir süt kutusu 1 L alıyor. Kutunun iç tabanı 10 cm'ye 5 cm'lik bir dikdörtg
 :::
 
 ::: exercise exr:cubv-36 {level=3}
-Ben'in 1 cm'lik 36 küpü var. 36 küpün hepsini kullanarak yapabileceği bütün farklı kutuları sıralayın. Hangi kutu bir küptür? Hangi kutu küpe en yakındır?
+Eren'in 1 cm'lik 36 küpü var. 36 küpün hepsini kullanarak yapabileceği bütün farklı kutuları sıralayın. Hangi kutu bir küptür? Hangi kutu küpe en yakındır?
 :::
 
 ::: exercise exr:cubv-grow {level=3}
@@ -76,6 +76,6 @@ Bir gecede 5 m uzunluğunda ve 4 m genişliğinde düz bir bahçeye 10 mm yağmu
 
 ## Konuşalım
 
-- Ben, “Yüksek bir kutu, alçak bir kutudan daha çok şey alır,” diyor. Her zaman haklı mı? Yanıldığı iki kutu bulun.
+- Eren, “Yüksek bir kutu, alçak bir kutudan daha çok şey alır,” diyor. Her zaman haklı mı? Yanıldığı iki kutu bulun.
 - Meyve suyu için neden litre, tahta için neden santimetreküp kullanırız? İkisi için tek bir birim kullanabilir miyiz?
 - Elinizin hacmini nasıl bulabilirsiniz? Neye ihtiyacınız olur ve ne ters gidebilir?

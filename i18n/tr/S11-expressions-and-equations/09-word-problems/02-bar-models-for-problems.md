@@ -69,7 +69,7 @@ Resim, denklem olmadan da cevabı verir. (b) panelinde Sam'in ikinci şeridi Tia
 Ölçekli çizilmemiş bir şerit modeli sizi yanıltabilir. Mia'nın şeridini Leo'nunkinden kısa çizerseniz resim Mia'nın daha küçük yaşta olduğunu söyler ve yanlışlıkla $\ell = 3m$ yazabilirsiniz. Denklemi okumadan önce şeritleri doğru büyüklük sırasıyla çizin.
 
 ::: pitfall pit:wor-more-than (“Fazla” ve “katı” ifadelerini doğru yönde okuyun)
-“Ana'nın parası Ben'inkinden 5 avro fazladır” ifadesi $a = b + 5$ anlamına gelir, $b = a + 5$ değil. “Mia'nın yaşı Leo'nunkinin 3 katıdır” ifadesi $m = 3\ell$ anlamına gelir, $\ell = 3m$ değil. Denkleminizi küçük bir sayıyla deneyin. Leo 1 yaşında ise Mia 3 yaşındadır ve $m = 3\ell$ denklemi $3 = 3 \cdot 1$ verir. Öbür denklem $1 = 3 \cdot 3$ verir ki bu yanlıştır.
+“Ana'nın parası Eren'inkinden 5 avro fazladır” ifadesi $a = b + 5$ anlamına gelir, $b = a + 5$ değil. “Mia'nın yaşı Leo'nunkinin 3 katıdır” ifadesi $m = 3\ell$ anlamına gelir, $\ell = 3m$ değil. Denkleminizi küçük bir sayıyla deneyin. Leo 1 yaşında ise Mia 3 yaşındadır ve $m = 3\ell$ denklemi $3 = 3 \cdot 1$ verir. Öbür denklem $1 = 3 \cdot 3$ verir ki bu yanlıştır.
 :::
 
 ::: check chk:wor-bars

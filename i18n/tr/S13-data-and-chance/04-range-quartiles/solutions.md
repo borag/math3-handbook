@@ -90,7 +90,7 @@ Alt yarı 1. ile 10. sıralardır. Bunun ortancası 5. ve 6. sıraları kullanı
 ::: solution exr:spr-players
 Kim: toplam 50'dir, bu yüzden aritmetik ortalama 10'dur. Uzaklıklar 2, 0, 2, 0, 0'dır, bu yüzden ortalama mutlak sapma $4 \div 5 = 0.8$'dir.
 
-Ben: toplam 50'dir, bu yüzden aritmetik ortalama 10'dur. Uzaklıklar 8, 8, 4, 4, 0'dır, bu yüzden ortalama mutlak sapma $24 \div 5 = 4.8$'dir.
+Eren: toplam 50'dir, bu yüzden aritmetik ortalama 10'dur. Uzaklıklar 8, 8, 4, 4, 0'dır, bu yüzden ortalama mutlak sapma $24 \div 5 = 4.8$'dir.
 
 Aritmetik ortalamalar eşittir ama Kim'in puanları kendi aritmetik ortalamasına çok daha yakın kalır. Kim daha güvenilir oyuncudur.
 :::

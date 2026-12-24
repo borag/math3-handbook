@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın sınıfı okul bahçesinde bir sebze tarhı planlıyor. Tarhın alanı $24\ \text{m}^2$ olmalı ve duvarın yanına sığması için 6 m uzunluğunda olmalı. Tarh ne kadar geniş olmalı? Bu kısımda tersten gideceksiniz: alandan ve bir kenardan öbür kenarı bulacaksınız.
+Canan'ın sınıfı okul bahçesinde bir sebze tarhı planlıyor. Tarhın alanı $24\ \text{m}^2$ olmalı ve duvarın yanına sığması için 6 m uzunluğunda olmalı. Tarh ne kadar geniş olmalı? Bu kısımda tersten gideceksiniz: alandan ve bir kenardan öbür kenarı bulacaksınız.
 
 ## Alanı kenara bölün
 

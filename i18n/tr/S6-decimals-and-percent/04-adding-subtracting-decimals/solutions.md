@@ -15,7 +15,7 @@ reviewed_by: ""
 ::: answer chk:dadd-line-up
 1. $3.60 + 2.15 = 5.75$.
 2. $5.00 + 1.25 = 6.25$ ve $0.80 + 0.08 = 0.88$.
-3. Ben son rakamları alt alta yazdı, bu yüzden onda birleri yüzde birlere ekledi. Ondalık noktalar alt alta yazılınca $4.50 + 1.25 = 5.75$ olur.
+3. Eren son rakamları alt alta yazdı, bu yüzden onda birleri yüzde birlere ekledi. Ondalık noktalar alt alta yazılınca $4.50 + 1.25 = 5.75$ olur.
 :::
 
 ::: answer chk:dadd-carrying
@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:dadd-find-error
-Ben son rakamları alt alta yazdı ve 4 onda biri 5 yüzde bire ekledi. Ondalık noktalar alt alta yazılınca $6.40 + 2.35 = 8.75$ olur. Lan, 5'in yazılı bir onda biri olmadığı için 3 onda biri cevaba olduğu gibi indirdi. 5'i 5.0 diye yazın. O zaman $5.0 - 1.3 = 3.7$ olur.
+Eren son rakamları alt alta yazdı ve 4 onda biri 5 yüzde bire ekledi. Ondalık noktalar alt alta yazılınca $6.40 + 2.35 = 8.75$ olur. Canan, 5'in yazılı bir onda biri olmadığı için 3 onda biri cevaba olduğu gibi indirdi. 5'i 5.0 diye yazın. O zaman $5.0 - 1.3 = 3.7$ olur.
 :::
 
 ::: solution exr:dadd-estimate-first
@@ -65,7 +65,7 @@ Ben son rakamları alt alta yazdı ve 4 onda biri 5 yüzde bire ekledi. Ondalık
 :::
 
 ::: solution exr:dadd-race-times
-Ben en hızlıdır (12.8), Lan en yavaştır (13.45). Fark $13.45 - 12.80 = 0.65$ saniyedir.
+Eren en hızlıdır (12.8), Canan en yavaştır (13.45). Fark $13.45 - 12.80 = 0.65$ saniyedir.
 :::
 
 ::: solution exr:dadd-bag

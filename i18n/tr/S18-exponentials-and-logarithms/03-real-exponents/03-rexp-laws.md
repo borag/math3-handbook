@@ -74,7 +74,7 @@ $a > 0$ için sadeleştirin:
 :::
 
 ::: pitfall pit:rexp-multiply-exponents (Toplamanız gerekirken çarpmak)
-Ben şöyle yazıyor: $2^{\sqrt{2}} \cdot 2^{\sqrt{2}} = 2^{\sqrt{2} \cdot \sqrt{2}} = 2^2 = 4$. Oysa kuvvetlerin çarpımında üsler toplanır: $2^{\sqrt{2}} \cdot 2^{\sqrt{2}} = 2^{2\sqrt{2}} \approx 7.10$. Üsler yalnızca kuvvetin kuvvetinde çarpılır, @ex:rexp-root-two-twice örneğindeki gibi. Tam sayılarla yapılan bir kontrol hatayı yakalar: $2^3 \cdot 2^3 = 64$ eder, $2^9$ değil.
+Eren şöyle yazıyor: $2^{\sqrt{2}} \cdot 2^{\sqrt{2}} = 2^{\sqrt{2} \cdot \sqrt{2}} = 2^2 = 4$. Oysa kuvvetlerin çarpımında üsler toplanır: $2^{\sqrt{2}} \cdot 2^{\sqrt{2}} = 2^{2\sqrt{2}} \approx 7.10$. Üsler yalnızca kuvvetin kuvvetinde çarpılır, @ex:rexp-root-two-twice örneğindeki gibi. Tam sayılarla yapılan bir kontrol hatayı yakalar: $2^3 \cdot 2^3 = 64$ eder, $2^9$ değil.
 :::
 
 ::: check chk:rexp-laws

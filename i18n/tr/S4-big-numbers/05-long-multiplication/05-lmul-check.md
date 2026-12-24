@@ -10,14 +10,14 @@ Alt alta çarpmanın birçok adımı vardır ve tek bir yanlış adım yanlış 
 
 ## Cevap yaklaşık olarak doğru mu?
 
-Lan, Ben'in bulduğu 322'nin çok küçük olduğunu hemen gördü. $46 \times 25$'i hesaplamadı. Her sayının altındaki ve üstündeki onluklara baktı. 46, 40 ile 50 arasındadır. 25 de 20 ile 30 arasındadır. Bu yüzden zemin, 40'a 20 karoluk bir zeminden büyük, 50'ye 30 karoluk bir zeminden küçüktür. @fig:s4-lmul-estimate bu iki çarpımı bir sayı doğrusu üzerinde gösteriyor.
+Canan, Eren'in bulduğu 322'nin çok küçük olduğunu hemen gördü. $46 \times 25$'i hesaplamadı. Her sayının altındaki ve üstündeki onluklara baktı. 46, 40 ile 50 arasındadır. 25 de 20 ile 30 arasındadır. Bu yüzden zemin, 40'a 20 karoluk bir zeminden büyük, 50'ye 30 karoluk bir zeminden küçüktür. @fig:s4-lmul-estimate bu iki çarpımı bir sayı doğrusu üzerinde gösteriyor.
 
 ::: figure fig:s4-lmul-estimate {fig=s4-lmul-estimate width=1}
-$46 \times 25 = 1150$ çarpımı, $40 \times 20 = 800$ ile $50 \times 30 = 1500$ arasındadır. Ben'in cevabı, 322, bu aralığın çok dışındadır.
+$46 \times 25 = 1150$ çarpımı, $40 \times 20 = 800$ ile $50 \times 30 = 1500$ arasındadır. Eren'in cevabı, 322, bu aralığın çok dışındadır.
 :::
 
 ::: example ex:lmul-band (Aralığı bulun)
-Ben $38 \times 52 = 1976$ buluyor. Bu yaklaşık olarak doğru mu? 38, 30 ile 40 arasındadır. 52 de 50 ile 60 arasındadır. Bu yüzden çarpım $30 \times 50 = 1500$ ile $40 \times 60 = 2400$ arasındadır. 1976 cevabı aralığın içindedir, bu yüzden doğru olabilir. Kim bunu alt alta kontrol eder: $38 \times 2 = 76$, $38 \times 50 = 1900$ ve $76 + 1900 = 1976$.
+Eren $38 \times 52 = 1976$ buluyor. Bu yaklaşık olarak doğru mu? 38, 30 ile 40 arasındadır. 52 de 50 ile 60 arasındadır. Bu yüzden çarpım $30 \times 50 = 1500$ ile $40 \times 60 = 2400$ arasındadır. 1976 cevabı aralığın içindedir, bu yüzden doğru olabilir. Kim bunu alt alta kontrol eder: $38 \times 2 = 76$, $38 \times 50 = 1900$ ve $76 + 1900 = 1976$.
 :::
 
 ## Çarpanların yerini değiştirin
@@ -50,7 +50,7 @@ Kim bir keresinde $46 \times 25 = 1140$ buldu. Bu cevap 800'den 1500'e kadar ola
 En büyük iki rakamı onlar basamaklarına koyun, çünkü onlukların değeri en büyüktür. Ama iki küçük rakamdan hangisi hangi büyük rakamla birlikte gider? İkisini de deneyin. Sonra yeniden oynayın ve bu kez en küçük çarpımı yapın.
 
 ::: check chk:lmul-check
-1. $67 \times 34$, onlukların hangi iki çarpımı arasındadır? Ben $67 \times 34 = 469$ buluyor. Bu yaklaşık olarak doğru mu?
+1. $67 \times 34$, onlukların hangi iki çarpımı arasındadır? Eren $67 \times 34 = 469$ buluyor. Bu yaklaşık olarak doğru mu?
 2. $27 \times 34$'ü bulun. Sonra $34 \times 27$ ile kontrol edin.
 3. Oyunda kartlar 1, 4, 6 ve 8. En büyük çarpımı bulun.
 :::

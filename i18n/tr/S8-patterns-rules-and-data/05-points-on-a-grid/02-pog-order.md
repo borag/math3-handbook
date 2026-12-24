@@ -25,7 +25,7 @@ $(3, 3)$'ün sayılarının yerini değiştirin, yine $(3, 3)$ elde edersiniz: a
 :::
 
 ::: pitfall pit:pog-up-first (Önce yukarı gitmek)
-Ben $(2, 5)$'i işaretliyor. Önce 2 yukarı, sonra 5 sağa gidiyor ve $(5, 2)$ noktasına varıyor. Her zaman önce sağa gidin. Birinci sayı sağa gitmek içindir.
+Eren $(2, 5)$'i işaretliyor. Önce 2 yukarı, sonra 5 sağa gidiyor ve $(5, 2)$ noktasına varıyor. Her zaman önce sağa gidin. Birinci sayı sağa gitmek içindir.
 :::
 
 Bazı noktalar iki sayı doğrusunun üzerindedir. @fig:pog-edges bunlardan üçünü gösteriyor. Alt çizgi üzerindeki bir nokta 0 yukarı gitmiştir, bu yüzden ikinci koordinatı 0'dır, $(4, 0)$ gibi. Sol çizgi üzerindeki bir nokta 0 sağa gitmiştir, bu yüzden birinci koordinatı 0'dır, $(0, 3)$ gibi. Orijin $(0, 0)$'dır.
@@ -37,5 +37,5 @@ Bazı noktalar iki sayı doğrusunun üzerindedir. @fig:pog-edges bunlardan üç
 ::: check chk:pog-order
 1. $(2, 6)$ ve $(6, 2)$ noktalarını işaretleyin. Aralarında sağa doğru kaç kare var?
 2. $(5, 0)$ alt çizgi üzerinde mi, sol çizgi üzerinde mi?
-3. Lan “$(3, 7)$ ve $(7, 3)$ aynı noktadır, çünkü sayıları aynı” diyor. Haklı mı? Açıklayın.
+3. Canan “$(3, 7)$ ve $(7, 3)$ aynı noktadır, çünkü sayıları aynı” diyor. Haklı mı? Açıklayın.
 :::

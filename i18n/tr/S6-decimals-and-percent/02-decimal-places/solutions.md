@@ -117,5 +117,5 @@ Geriye doğru çalışın. Önce 1000'e bölmeyi geri alın, sonra 100 ile çarp
 :::
 
 ::: solution exr:dpl-secret
-1000'e bölmeden önce sayı $1000 \times 0.45 = 450$ idi. 100 ile çarpmadan önce $450 \div 100 = 4.5$ idi. Yani Lan'ın sayısı 4.5'ti. Kontrol: $100 \times 4.5 = 450$ ve $450 \div 1000 = 0.45$.
+1000'e bölmeden önce sayı $1000 \times 0.45 = 450$ idi. 100 ile çarpmadan önce $450 \div 100 = 4.5$ idi. Yani Canan'ın sayısı 4.5'ti. Kontrol: $100 \times 4.5 = 450$ ve $450 \div 1000 = 0.45$.
 :::

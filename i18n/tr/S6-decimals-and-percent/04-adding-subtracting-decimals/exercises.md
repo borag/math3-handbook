@@ -27,7 +27,7 @@ Her farkı alt alta çıkararak bulun. (a) $7.84 - 3.52$ (b) $6.3 - 2.75$ (c) $1
 :::
 
 ::: exercise exr:dadd-find-error {level=2}
-Ben $6.4 + 2.35 = 2.99$ yazıyor. Lan $5 - 1.3 = 4.3$ yazıyor. Her cevaptaki hatayı bulun. Sonra doğru cevapları bulun.
+Eren $6.4 + 2.35 = 2.99$ yazıyor. Canan $5 - 1.3 = 4.3$ yazıyor. Her cevaptaki hatayı bulun. Sonra doğru cevapları bulun.
 :::
 
 ::: exercise exr:dadd-estimate-first {level=2}
@@ -35,7 +35,7 @@ Ben $6.4 + 2.35 = 2.99$ yazıyor. Lan $5 - 1.3 = 4.3$ yazıyor. Her cevaptaki ha
 :::
 
 ::: exercise exr:dadd-race-times {level=2}
-Üç çocuk 100 m koşuyor. Lan 13.45 saniyede, Ben 12.8 saniyede, Kim 13.09 saniyede koşuyor. En hızlı hangi çocuk? En hızlı süre ile en yavaş süre arasında kaç saniye var?
+Üç çocuk 100 m koşuyor. Canan 13.45 saniyede, Eren 12.8 saniyede, Kim 13.09 saniyede koşuyor. En hızlı hangi çocuk? En hızlı süre ile en yavaş süre arasında kaç saniye var?
 :::
 
 ::: exercise exr:dadd-bag {level=2}
@@ -74,7 +74,7 @@ Dört çocuk arka arkaya bir bayrak yarışı koşuyor. Takımlarının süresi 
 
 ## Konuşalım
 
-- Ben'in kurdelelerle ilgili hikâyesini bir yetişkine anlatın. Bir tahminin onun hatasını nasıl bulduğunu gösterin.
+- Eren'in kurdelelerle ilgili hikâyesini bir yetişkine anlatın. Bir tahminin onun hatasını nasıl bulduğunu gösterin.
 - Neden son rakamları değil de noktaları alt alta getiriyoruz? “Onda bir” ve “yüzde bir” sözcüklerini kullanın.
 - Sizin için alt alta çıkarmak mı yoksa sayı doğrusunda ileriye doğru saymak mı daha kolay? Bu, sayılara bağlı mı?
 - İnsanlar ondalık gösterimleri evde, bir dükkânda ya da sporda nerede toplar ve çıkarır?

@@ -21,7 +21,7 @@ Bir sayıdan oluşan tek bir grup o sayıya eşittir: $1 \times 5 = 5$. Birer el
 :::
 
 ::: example ex:eqg-empty (Boş kutular)
-Ben'in oyuncak arabaları için 4 kutusu var ama bütün arabalar yerde. Kutuların içinde kaç araba var? Bu $4 \times 0 = 0$ eder. Kutuların içinde 0 araba vardır.
+Eren'in oyuncak arabaları için 4 kutusu var ama bütün arabalar yerde. Kutuların içinde kaç araba var? Bu $4 \times 0 = 0$ eder. Kutuların içinde 0 araba vardır.
 :::
 
 ::: pitfall pit:eqg-times-zero (Grup sayısı sonuç değildir)
@@ -39,5 +39,5 @@ Tabaklar ve kekler oyunu: zarlar 5 ve 2 gösteriyor, bu yüzden her birinde 2 ke
 ::: check chk:eqg-one-zero
 1. $1 \times 8$ ve $8 \times 1$ işlemlerinin sonucunu bulun.
 2. $6 \times 0$ işleminin sonucunu bulun.
-3. Ben'in 0 torbası var ve her torbaya 5 elma sığacak. Ben'in kaç elması var?
+3. Eren'in 0 torbası var ve her torbaya 5 elma sığacak. Eren'in kaç elması var?
 :::

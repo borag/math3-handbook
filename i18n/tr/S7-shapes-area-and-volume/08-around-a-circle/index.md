@@ -6,15 +6,15 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in yeni bir bisikleti var. Tekerleklerinin genişliği 50 cm. “Bir tekerlek bir kez döndüğünde bisikletim ne kadar yol gider?” diye soruyor. Lan bir an düşünüyor. “Tekerlek 50 cm genişliğinde, o hâlde belki bunun iki katı, 100 cm.” Kim'in daha iyi bir fikri var: “Hadi ölçelim.”
+Eren'in yeni bir bisikleti var. Tekerleklerinin genişliği 50 cm. “Bir tekerlek bir kez döndüğünde bisikletim ne kadar yol gider?” diye soruyor. Canan bir an düşünüyor. “Tekerlek 50 cm genişliğinde, o hâlde belki bunun iki katı, 100 cm.” Kim'in daha iyi bir fikri var: “Hadi ölçelim.”
 
-Kim, lastiğin yere değdiği noktaya tebeşirle bir işaret koyuyor. Yere de aynı yere bir işaret koyuyor. Ben bisikleti yavaşça ileri itiyor ve tebeşir işareti yeniden yere gelince duruyor. Tekerlek bir tam dönüş yapmıştır. Sonra Lan, yerdeki ilk işaretten ikinci işarete kadar ölçüyor. @fig:circum-opening içindeki resme bakın.
+Kim, lastiğin yere değdiği noktaya tebeşirle bir işaret koyuyor. Yere de aynı yere bir işaret koyuyor. Eren bisikleti yavaşça ileri itiyor ve tebeşir işareti yeniden yere gelince duruyor. Tekerlek bir tam dönüş yapmıştır. Sonra Canan, yerdeki ilk işaretten ikinci işarete kadar ölçüyor. @fig:circum-opening içindeki resme bakın.
 
 ::: figure fig:circum-opening {fig=s7-circum-opening width=0.8}
 Genişliği 50 cm olan bir tekerlek bir tam tur yuvarlanır. Tebeşir işareti tekerleğin üstünden geçer ve başlangıçtan 157 cm ileride yeniden yere iner.
 :::
 
-“157 cm!” diyor Lan. “Bu, 50 cm'nin üç katından fazla.” Yerdeki uzunluk, lastiğin tekerleğin çevresini tam dolanan uzunluğudur.
+“157 cm!” diyor Canan. “Bu, 50 cm'nin üç katından fazla.” Yerdeki uzunluk, lastiğin tekerleğin çevresini tam dolanan uzunluğudur.
 
 ## Hedefler
 

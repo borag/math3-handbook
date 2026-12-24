@@ -30,9 +30,9 @@ Bu kitabın fikirlerini üç resim taşır. @fig:front-three-pictures aynı kesr
 
 Sayı doğrusuyla S1'de, şerit modeliyle S2 ve S3'te tanıştınız. Bu kitapta onlar bir bütünün parçalarıyla çalışır.
 
-## Lan, Ben ve Kim ile tanışın
+## Canan, Eren ve Kim ile tanışın
 
-Lan, Ben ve Kim üç arkadaştır. Onlarla hemen her bölümde karşılaşırsınız. Kek paylaşırlar, kurdele ölçerler ve yarış yaparlar. Her zaman doğru cevabı bulamazlar. Biri bir hata yaptığında hatayı arayın. Neyin yanlış gittiğini söyleyin ve nasıl düzeltileceğini söyleyin. Bu kitaptaki hataların çoğu gerçek öğrencilerin yaptığı hatalardır, bu yüzden onları tanımak işinize yarar.
+Canan, Eren ve Kim üç arkadaştır. Onlarla hemen her bölümde karşılaşırsınız. Kek paylaşırlar, kurdele ölçerler ve yarış yaparlar. Her zaman doğru cevabı bulamazlar. Biri bir hata yaptığında hatayı arayın. Neyin yanlış gittiğini söyleyin ve nasıl düzeltileceğini söyleyin. Bu kitaptaki hataların çoğu gerçek öğrencilerin yaptığı hatalardır, bu yüzden onları tanımak işinize yarar.
 
 ## Elinizin altında bulunması gerekenler
 

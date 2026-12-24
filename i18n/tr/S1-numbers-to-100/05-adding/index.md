@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın tabağında birkaç elma var, Ben'in tabağında da birkaç elma var. Bütün elmaları tek bir kâseye koyuyorlar. Kâsede kaç elma olur? @fig:plates-opening içindeki resme bakın.
+Canan'ın tabağında birkaç elma var, Eren'in tabağında da birkaç elma var. Bütün elmaları tek bir kâseye koyuyorlar. Kâsede kaç elma olur? @fig:plates-opening içindeki resme bakın.
 
 ::: figure fig:plates-opening {fig=s1-plates-opening width=0.89}
-Lan'ın tabağı ve Ben'in tabağı. İki tabakta birlikte kaç elma var?
+Canan'ın tabağı ve Eren'in tabağı. İki tabakta birlikte kaç elma var?
 :::
 
-Lan'ın 4 elması, Ben'in 3 elması var. İkisinin birlikte 7 elması var. Bu bölümde iki grubu bir araya getirip hepsinde kaç tane olduğunu bulacağız. Bunun için bir işaret, artı işaretini öğreneceğiz. Her şeyi birden başlayarak saymadan cevabı bulmanın bazı hızlı yollarını da öğreneceğiz.
+Canan'ın 4 elması, Eren'in 3 elması var. İkisinin birlikte 7 elması var. Bu bölümde iki grubu bir araya getirip hepsinde kaç tane olduğunu bulacağız. Bunun için bir işaret, artı işaretini öğreneceğiz. Her şeyi birden başlayarak saymadan cevabı bulmanın bazı hızlı yollarını da öğreneceğiz.
 
 ## Hedefler
 

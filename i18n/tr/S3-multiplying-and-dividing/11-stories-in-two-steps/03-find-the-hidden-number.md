@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın annesi 3 kutu yumurta alıyor ve her kutuda 6 yumurta var. Bir kek için 7 yumurta kullanıyor. Kaç yumurta kalır? Soru, annesinin aldığı yumurta sayısını gerektiriyor ama hikâye bu sayıyı vermiyor. Bu sayı hikâyenin içinde gizlidir. Önce onu bulun, sonra soruyu cevaplayın. @fig:tws-steps iki adımı gösteriyor.
+Canan'ın annesi 3 kutu yumurta alıyor ve her kutuda 6 yumurta var. Bir kek için 7 yumurta kullanıyor. Kaç yumurta kalır? Soru, annesinin aldığı yumurta sayısını gerektiriyor ama hikâye bu sayıyı vermiyor. Bu sayı hikâyenin içinde gizlidir. Önce onu bulun, sonra soruyu cevaplayın. @fig:tws-steps iki adımı gösteriyor.
 
 ::: figure fig:tws-steps {fig=s3-tws-steps width=1}
-Lan'ın annesinin yumurtaları. 1. adım: aldığı yumurtalar için 6'şarlı 3 eşit parçadan oluşan bir şerit. 2. adım: aynı şerit, kullandığı 7 yumurtaya ve kalan yumurtalara bölünmüş.
+Canan'ın annesinin yumurtaları. 1. adım: aldığı yumurtalar için 6'şarlı 3 eşit parçadan oluşan bir şerit. 2. adım: aynı şerit, kullandığı 7 yumurtaya ve kalan yumurtalara bölünmüş.
 :::
 
 - 1\. adım. 6 yumurtalık 3 kutu alıyor, yani $3 \times 6 = 18$ yumurta.
@@ -24,7 +24,7 @@ Her adım bildiğiniz iki sayıyı kullanır ve yeni bir sayı bulur. Soru, hik�
 :::
 
 ::: example ex:tws-share-after (Önce birleştirin, sonra paylaştırın)
-Ben'in 14 kartı, Kim'in 10 kartı var. Kartlarını birleştirip 4 arkadaş arasında eşit olarak paylaştırıyorlar. Her arkadaşa kaç kart düşer? Gizli sayı, ikisinin birlikte kaç kartı olduğudur. 1. adım: $14 + 10 = 24$ kart. 2. adım: her arkadaşa $24 \div 4 = 6$ kart.
+Eren'in 14 kartı, Kim'in 10 kartı var. Kartlarını birleştirip 4 arkadaş arasında eşit olarak paylaştırıyorlar. Her arkadaşa kaç kart düşer? Gizli sayı, ikisinin birlikte kaç kartı olduğudur. 1. adım: $14 + 10 = 24$ kart. 2. adım: her arkadaşa $24 \div 4 = 6$ kart.
 :::
 
 ::: pitfall pit:tws-extra (Gerek duymadığınız bir sayı)

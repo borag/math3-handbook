@@ -13,7 +13,7 @@ Büyük küplerden bir sütun ve büyük bir plaka yaptınız. Bu kısımda on k
 $100\,000$'lik 10 büyük plakayı arka arkaya koyun. @fig:mil-million-cube içindeki gibi büyük küplerden yapılmış bir küp elde edersiniz. Bu küpün her kenarı boyunca 10 büyük küp vardır.
 
 ::: figure fig:mil-million-cube {fig=s4-mil-million-cube width=0.8}
-Büyük küplerden yapılmış bir küp. Her kenarı boyunca 10 büyük küp var. İçinde $1\,000\,000$ küçük küp vardır. Her büyük küpün her kenarı 10 cm'dir, bu yüzden bu küpün her kenarı 1 m'dir. Lan onun yanında duruyor.
+Büyük küplerden yapılmış bir küp. Her kenarı boyunca 10 büyük küp var. İçinde $1\,000\,000$ küçük küp vardır. Her büyük küpün her kenarı 10 cm'dir, bu yüzden bu küpün her kenarı 1 m'dir. Canan onun yanında duruyor.
 :::
 
 Bu küpte 10 yüz binlik vardır. Bu sayıya bir milyon deriz. Bir **milyon**, 10 yüz binliktir, yani bin tane bindir. Onu $1\,000\,000$ diye yazarız: bir 1 ve altı sıfır, üçerli iki grup hâlinde.
@@ -41,7 +41,7 @@ Binden başlayın ve on katına adımlar atın. 10 binlik $10\,000$ eder. 10 on 
 
 ## Kim'in kutusu
 
-Şimdi Kim'in sorusuna dönün. Bir büyük küpün her kenarı 10 cm'dir. Bu yüzden bir milyonluk küpün her kenarı $10 \times 10 = 100$ cm, yani 1 m'dir. Bir milyon küçük küp Kim'in kutusunu tam olarak doldurur. Lan bir milyonun büyük olduğunu söylerken haklıydı: Ben'in elindeki küpün bin katıdır. Ama kutuya sığar.
+Şimdi Kim'in sorusuna dönün. Bir büyük küpün her kenarı 10 cm'dir. Bu yüzden bir milyonluk küpün her kenarı $10 \times 10 = 100$ cm, yani 1 m'dir. Bir milyon küçük küp Kim'in kutusunu tam olarak doldurur. Canan bir milyonun büyük olduğunu söylerken haklıydı: Eren'in elindeki küpün bin katıdır. Ama kutuya sığar.
 
 ::: example ex:mil-steps-of-ten (Her bloktan kaç tane?)
 (a) Kaç yüz binlik bir milyon eder? (b) Kaç on binlik bir milyon eder? (c) Kaç yüzlük bir milyon eder?
@@ -50,7 +50,7 @@ Binden başlayın ve on katına adımlar atın. 10 binlik $10\,000$ eder. 10 on 
 :::
 
 ::: pitfall pit:mil-thousand-hundreds (Bin tane yüzlük bir milyon etmez)
-Lan şöyle diyor: “Bin tane yüzlük bir milyon eder.” Adımları sayın. Bin tane yüzlük 1000 plakadır. 10 plaka bir büyük küp eder, bu yüzden 1000 plaka 100 büyük küp eder. Bu, $100\,000$'lik büyük bir plakadır, bir milyon değil. Bir milyon için bin tane bin, yani 1000 büyük küp gerekir.
+Canan şöyle diyor: “Bin tane yüzlük bir milyon eder.” Adımları sayın. Bin tane yüzlük 1000 plakadır. 10 plaka bir büyük küp eder, bu yüzden 1000 plaka 100 büyük küp eder. Bu, $100\,000$'lik büyük bir plakadır, bir milyon değil. Bir milyon için bin tane bin, yani 1000 büyük küp gerekir.
 :::
 
 ::: check chk:mil-million

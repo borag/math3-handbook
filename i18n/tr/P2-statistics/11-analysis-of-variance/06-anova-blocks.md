@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın yirmi parseli tarlanın beş şeridinde yer alıyor ve toprak şeritten şeride değişiyor. Dört gübre şeritlere eşit olmayan biçimde dağılırsa toprak, grup içi varyansa katkı yapar ve karşılaştırmayı yanlı hâle getirebilir. Daha iyisini yapabilir: her gübreyi her şeritte bir kez kullanır ve bir şeridin dört parseline gübreleri rastgele atar.
+Canan'ın yirmi parseli tarlanın beş şeridinde yer alıyor ve toprak şeritten şeride değişiyor. Dört gübre şeritlere eşit olmayan biçimde dağılırsa toprak, grup içi varyansa katkı yapar ve karşılaştırmayı yanlı hâle getirebilir. Daha iyisini yapabilir: her gübreyi her şeritte bir kez kullanır ve bir şeridin dört parseline gübreleri rastgele atar.
 
 ## Tasarım
 
@@ -40,8 +40,8 @@ for j := range bl {
 
 Blok etkileri hatadan çıkar. Aynı verinin tek yönlü analizi $\operatorname{SS}_{\text{bl}} + \operatorname{SSE}$ toplamını gruplar içi kareler toplamına koyar. Bloklar birbirinden farklıysa $\operatorname{MSE}$ bundan çok daha küçüktür ve test daha güçlüdür. Bedeli, hatanın $b - 1$ serbestlik derecesidir.
 
-::: example ex:anova-lan-strips (Lan'ın şeritlere bölünmüş tarlası)
-Lan gelecek sezon, beş şeridi blok alarak blok tasarımını kullanıyor. İki analizi karşılaştırmak için aynı yirmi hasadı elde ettiğini varsayalım. Şerit şerit, A gübresi 21, 20, 23, 19, 22; B gübresi 26, 23, 27, 24, 25; C gübresi 24, 21, 23, 20, 22; D gübresi 29, 27, 26, 24, 24 verir. Şerit ortalamaları 25, 22.75, 24.75, 21.75 ve 23.25'tir.
+::: example ex:anova-lan-strips (Canan'ın şeritlere bölünmüş tarlası)
+Canan gelecek sezon, beş şeridi blok alarak blok tasarımını kullanıyor. İki analizi karşılaştırmak için aynı yirmi hasadı elde ettiğini varsayalım. Şerit şerit, A gübresi 21, 20, 23, 19, 22; B gübresi 26, 23, 27, 24, 25; C gübresi 24, 21, 23, 20, 22; D gübresi 29, 27, 26, 24, 24 verir. Şerit ortalamaları 25, 22.75, 24.75, 21.75 ve 23.25'tir.
 
 | kaynak | SS | sd | MS | F | p |
 |---|---|---|---|---|---|
@@ -92,7 +92,7 @@ Fisher, Rothamsted'deki tarla denemelerini üç ilke etrafında tasarladı [@fis
 
 ## İki değişim kaynağı
 
-Bir tarla iki yönde değişebilir: kuzeyden güneye ve doğudan batıya. Bir Latin karesi ikisini birden kontrol eder. $k$ işlem için tarla $k$ satıra ve $k$ sütuna bölünür ve her işlem her satırda bir kez, her sütunda bir kez görünür. Lan'ın dört gübresi için bir kare şudur:
+Bir tarla iki yönde değişebilir: kuzeyden güneye ve doğudan batıya. Bir Latin karesi ikisini birden kontrol eder. $k$ işlem için tarla $k$ satıra ve $k$ sütuna bölünür ve her işlem her satırda bir kez, her sütunda bir kez görünür. Canan'ın dört gübresi için bir kare şudur:
 
 | | sütun 1 | sütun 2 | sütun 3 | sütun 4 |
 |---|---|---|---|---|

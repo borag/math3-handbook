@@ -31,7 +31,7 @@ $(6, 5)$ noktasını 2 kare sola ve 3 kare aşağı öteleyin. Çıkarın: $(6 -
 :::
 
 ::: pitfall pit:pog-both-first (İki sayıyı da birinci koordinata eklemek)
-$(2, 1)$ noktasını 3 sağa ve 2 yukarı ötelemek için Ben iki sayıyı da birinci koordinata ekliyor ve $(7, 1)$ buluyor. Yukarı öteleme ikinci koordinatı değiştirir. Doğru cevap $(5, 3)$'tür.
+$(2, 1)$ noktasını 3 sağa ve 2 yukarı ötelemek için Eren iki sayıyı da birinci koordinata ekliyor ve $(7, 1)$ buluyor. Yukarı öteleme ikinci koordinatı değiştirir. Doğru cevap $(5, 3)$'tür.
 :::
 
 ::: check chk:pog-move

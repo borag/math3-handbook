@@ -41,7 +41,7 @@ Kim, $\frac{4}{8}$ kesrinin yalnızca paydasını 4'e böler ve $\frac{4}{2}$ ya
 :::
 
 ::: pitfall pit:equiv-not-a-factor (Sayı ikisini de bölmeli)
-Ben, $\frac{9}{12}$ kesrini 2'ye bölmeye çalışır. Ama 9 tek sayıdır ve 2'ye tam bölünmez. İkisini de bölen bir sayı seçin: burada 3. Yani $\frac{9}{12} = \frac{3}{4}$.
+Eren, $\frac{9}{12}$ kesrini 2'ye bölmeye çalışır. Ama 9 tek sayıdır ve 2'ye tam bölünmez. İkisini de bölen bir sayı seçin: burada 3. Yani $\frac{9}{12} = \frac{3}{4}$.
 :::
 
 ::: check chk:equiv-simplest

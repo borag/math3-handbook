@@ -36,7 +36,7 @@ Kütüphanede çocuklar için 418 kitap ve yetişkinler için 265 kitap var. Kü
 4. Resme bakın ve seçin: toplamak mı, çıkarmak mı? Sonra cevabı bulun ve sözcüklerle söyleyin.
 
 ::: pitfall pit:bar-same-size (Daha büyük sayının şeridi daha uzun olur)
-Ben şişe kapaklarını iki eşit parçayla çiziyor, biri 236 için, biri 358 için. Ben'in resmi bu hikâye için yanlış değil. Ama sonraki hikâyelerde uzunluklar hangi sayının daha büyük olduğunu görmenize yardım eder. 358 için olan parçayı 236 için olan parçadan daha uzun yapın. Cetvele gerek yok: kabaca bir uzunluk yeterli.
+Eren şişe kapaklarını iki eşit parçayla çiziyor, biri 236 için, biri 358 için. Eren'in resmi bu hikâye için yanlış değil. Ama sonraki hikâyelerde uzunluklar hangi sayının daha büyük olduğunu görmenize yardım eder. 358 için olan parçayı 236 için olan parçadan daha uzun yapın. Cetvele gerek yok: kabaca bir uzunluk yeterli.
 :::
 
 ::: check chk:bar-draw

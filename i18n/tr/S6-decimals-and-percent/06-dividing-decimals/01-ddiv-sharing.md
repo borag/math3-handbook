@@ -32,7 +32,7 @@ Onda birler, @fig:ddiv-share-tenths içinde olduğu gibi, bir bütünün eşit p
 
 ## Birlikler eşit paylaşılmayınca
 
-Ben 5.2 m ipi 4 eşit parçaya bölüyor. Her parça kaç metre olur? Burada 5 birlik 4'e eşit olarak paylaşılmıyor. @fig:ddiv-exchange içindeki resme bakın.
+Eren 5.2 m ipi 4 eşit parçaya bölüyor. Her parça kaç metre olur? Burada 5 birlik 4'e eşit olarak paylaşılmıyor. @fig:ddiv-exchange içindeki resme bakın.
 
 ::: figure fig:ddiv-exchange {fig=s6-ddiv-exchange width=1}
 $5.2 \div 4$ için onluk taban blokları. Büyük bir kare birliktir, ince bir çubuk onda birdir. Üstte: 5.2, 5 birlik ve 2 onda birdir. Ortada: birliklerden biri 10 onda bire bölünür, böylece 4 birlik ve 12 onda birimiz olur. Altta: her biri 1 birlik ve 3 onda birden oluşan 4 eşit pay.

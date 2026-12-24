@@ -6,15 +6,15 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın parti için 3 pizzası var. Her çocuğa yarım pizza düşüyor. Kaç çocuk pay alabilir? Lan her pizzayı 2 yarıma keser ve sayar. @fig:fdiv-opening içindeki resme bakın.
+Canan'ın parti için 3 pizzası var. Her çocuğa yarım pizza düşüyor. Kaç çocuk pay alabilir? Canan her pizzayı 2 yarıma keser ve sayar. @fig:fdiv-opening içindeki resme bakın.
 
 ::: figure fig:fdiv-opening {fig=s5-div-opening width=0.75}
 Her biri 2 yarıma kesilmiş üç pizza. Yarımlar 1'den 6'ya kadar numaralanmıştır.
 :::
 
-6 yarım var, bu yüzden 6 çocuk pay alabilir. Lan şunu sordu: “3'ün içinde kaç yarım var?” Bu bir bölmedir: $3 \div \frac{1}{2} = 6$.
+6 yarım var, bu yüzden 6 çocuk pay alabilir. Canan şunu sordu: “3'ün içinde kaç yarım var?” Bu bir bölmedir: $3 \div \frac{1}{2} = 6$.
 
-Ben şaşırır. “Bölme sayıyı küçültür,” der. “3'ü bir sayıya bölünce nasıl 6 çıkar?” Bu bölümde bunun nedenini göreceksiniz. Cevap sorunun içindedir: 3 pizzada bütünlerden daha çok yarım vardır.
+Eren şaşırır. “Bölme sayıyı küçültür,” der. “3'ü bir sayıya bölünce nasıl 6 çıkar?” Bu bölümde bunun nedenini göreceksiniz. Cevap sorunun içindedir: 3 pizzada bütünlerden daha çok yarım vardır.
 
 ## Hedefler
 

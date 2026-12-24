@@ -41,7 +41,7 @@ Bir ondalık gösterimi söylemenin iki yolu var.
 :::
 
 ::: pitfall pit:tenth-zero-holder (Sıfırı atlamayın)
-Lan “iki tam yüzde beş” sayısını 2.5 diye yazıyor. Ama 2.5, 2 bütün ve 5 onda birdir. 5, yüzde birler sütununa gitmelidir, bu yüzden onda birler sütununda bir 0 gerekir: 2.05. Aynı biçimde 0.07 sayısında da noktadan sonra 0 gerekir. Bir sayının ortasındaki 0, tıpkı 305 sayısındaki 0 gibi, öbür rakamları yerlerinde tutar.
+Canan “iki tam yüzde beş” sayısını 2.5 diye yazıyor. Ama 2.5, 2 bütün ve 5 onda birdir. 5, yüzde birler sütununa gitmelidir, bu yüzden onda birler sütununda bir 0 gerekir: 2.05. Aynı biçimde 0.07 sayısında da noktadan sonra 0 gerekir. Bir sayının ortasındaki 0, tıpkı 305 sayısındaki 0 gibi, öbür rakamları yerlerinde tutar.
 :::
 
 ::: example ex:tenth-parts (Bir ondalık gösterimi bir araya getirin)

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in yumurta kutusunda beşer yerlik iki sıra var. Aynı kutuyu kâğıda da çizebiliriz. **Onluk çerçeve**, beşer yerlik iki sıradan oluşan, on yerli bir kutudur. Yerlere sayma pulları koyarız. Önce üst sırayı soldan başlayarak doldururuz. Sonra alt sırayı doldururuz.
+Eren'in yumurta kutusunda beşer yerlik iki sıra var. Aynı kutuyu kâğıda da çizebiliriz. **Onluk çerçeve**, beşer yerlik iki sıradan oluşan, on yerli bir kutudur. Yerlere sayma pulları koyarız. Önce üst sırayı soldan başlayarak doldururuz. Sonra alt sırayı doldururuz.
 
 @fig:ten-frame-seven, bir onluk çerçevede 7'yi gösteriyor.
 

@@ -43,11 +43,11 @@ Henüz hesaplamayın. Her cevabın 10'dan büyük mü, 10'dan küçük mü, yoks
 :::
 
 ::: exercise exr:ddiv-rope {level=2}
-Ben'in 12.6 m uzunluğunda bir ipi var. İpi 0.7 m'lik parçalara kesiyor. Kaç parça elde eder? Bölmeyi yazın ve bir çarpmayla kontrol edin.
+Eren'in 12.6 m uzunluğunda bir ipi var. İpi 0.7 m'lik parçalara kesiyor. Kaç parça elde eder? Bölmeyi yazın ve bir çarpmayla kontrol edin.
 :::
 
 ::: exercise exr:ddiv-tank {level=2}
-Bir depoda 22.5 L su var. (a) Kim 1.5 L'lik şişeleri dolduruyor. Kaç şişe doldurur? (b) Lan aynı suyu 6 kovaya eşit olarak paylaştırıyor. Her kovada ne kadar su olur? (c) Bu iki sorudan hangisi paylaştırma, hangisi “kaç tane sığar” sorusudur?
+Bir depoda 22.5 L su var. (a) Kim 1.5 L'lik şişeleri dolduruyor. Kaç şişe doldurur? (b) Canan aynı suyu 6 kovaya eşit olarak paylaştırıyor. Her kovada ne kadar su olur? (c) Bu iki sorudan hangisi paylaştırma, hangisi “kaç tane sığar” sorusudur?
 :::
 
 ::: exercise exr:ddiv-errors {level=2}
@@ -63,7 +63,7 @@ Eksik sayıyı bulun. (a) $\square \div 0.4 = 15$ (b) $3.6 \div \square = 0.9$ (
 :::
 
 ::: exercise exr:ddiv-runners {level=3}
-Ben'in annesi 10 km'yi 52.5 dakikada koşuyor. (a) Ortalama olarak her kilometre için kaç dakika harcar? (b) Kim 2.4 km'yi 0.6 saatte yürüyor. Ortalama olarak 1 saatte kaç kilometre yürür?
+Eren'in annesi 10 km'yi 52.5 dakikada koşuyor. (a) Ortalama olarak her kilometre için kaç dakika harcar? (b) Kim 2.4 km'yi 0.6 saatte yürüyor. Ortalama olarak 1 saatte kaç kilometre yürür?
 :::
 
 ::: exercise exr:ddiv-digits {level=3}
@@ -71,7 +71,7 @@ Ben'in annesi 10 km'yi 52.5 dakikada koşuyor. (a) Ortalama olarak her kilometre
 :::
 
 ::: exercise exr:ddiv-why-both {level=3}
-Bir kâğıt şeridin uzunluğu 4.5 cm. Lan şeridi 0.5 cm'lik parçalara kesiyor. Bölmeyi önce santimetre cinsinden, sonra milimetre cinsinden yazın. Cevabı bulun. İki bölmenin neden aynı cevabı verdiğini açıklayın.
+Bir kâğıt şeridin uzunluğu 4.5 cm. Canan şeridi 0.5 cm'lik parçalara kesiyor. Bölmeyi önce santimetre cinsinden, sonra milimetre cinsinden yazın. Cevabı bulun. İki bölmenin neden aynı cevabı verdiğini açıklayın.
 :::
 
 ::: exercise exr:ddiv-two-thirds {level=3}
@@ -80,7 +80,7 @@ $2 \div 3$ işlemini uzun bölmeyle bulun. 2'yi 2.0000 olarak yazın. Kalanlarda
 
 ## Konuşalım
 
-- Bölümün başındaki Lan'ın hikâyesini bir yetişkine baştan anlatın. $1.5 \div 0.25$ işlemi neden 1.5'ten büyüktür?
+- Bölümün başındaki Canan'ın hikâyesini bir yetişkine baştan anlatın. $1.5 \div 0.25$ işlemi neden 1.5'ten büyüktür?
 - Bir yetişkine sorun: “Bir bölme her zaman sayıyı küçültür mü?” Cevabı açıklamak için @fig:ddiv-bigger kullanın.
 - $1.2 \div 0.3$ ile $12 \div 3$ işlemlerinin neden aynı cevabı verdiğini açıklayın. Metre ve santimetre kullanın.
-- Ben, $7 \div 4$ işleminin 1.3 olduğunu söylüyor. Ona hatasını iki yolla nasıl gösterirsiniz?
+- Eren, $7 \div 4$ işleminin 1.3 olduğunu söylüyor. Ona hatasını iki yolla nasıl gösterirsiniz?

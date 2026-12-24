@@ -47,7 +47,7 @@ Bir torbada 36 portakal var. Portakalların %50'sini, %25'ini ve %75'ini bulun.
 60 kg'ın %20'si $60 \div 5 = 12$ kg'dır. 60 kg'ın %10'u $60 \div 10 = 6$ kg'dır. Şeridin beşte biri onda birinin iki katı uzunluktadır, yani %20, %10'un iki katıdır: $2 \times 6 = 12$ kg.
 
 ::: pitfall pit:pcof-divide-by-twenty (%20 için 20'ye bölmeyin)
-Ben, 60'ın %20'sini $60 \div 20 = 3$ diye buluyor. Bu doğru değil. %20, $\frac{20}{100}$ yani $\frac{1}{5}$'dir, bu yüzden 5'e bölersiniz: $60 \div 5 = 12$. 3 sayısı 60'ın $\frac{1}{20}$'idir, yani 60'ın %5'idir. Yalnızca %10 için yüzdeyle aynı sayıya bölersiniz, çünkü %10, $\frac{1}{10}$'dir.
+Eren, 60'ın %20'sini $60 \div 20 = 3$ diye buluyor. Bu doğru değil. %20, $\frac{20}{100}$ yani $\frac{1}{5}$'dir, bu yüzden 5'e bölersiniz: $60 \div 5 = 12$. 3 sayısı 60'ın $\frac{1}{20}$'idir, yani 60'ın %5'idir. Yalnızca %10 için yüzdeyle aynı sayıya bölersiniz, çünkü %10, $\frac{1}{10}$'dir.
 :::
 
 Bir miktarın %10'unu bulmak için onu 10'a bölün. Sonu 0 ile biten bir doğal sayıda bu, son 0'ı atmak demektir: 450'nin %10'u 45'tir.

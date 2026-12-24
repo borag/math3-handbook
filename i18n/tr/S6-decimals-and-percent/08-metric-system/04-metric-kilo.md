@@ -32,7 +32,7 @@ Bir torba unun kütlesi 1.5 kg'dır. Kim bir kek için 400 g kullanıyor. Geriye
 :::
 
 ::: pitfall pit:metric-kg-fifty (Noktadan sonra gramlar)
-Ben'in 1 kg 50 g elması var. Bunu 1.5 kg diye yazıyor. Ama 1.5 kg, 1 kg 500 g'dır. Bir gram, kilogramın binde biridir, bu yüzden 50 g, 0.050 kg'dır ve 5 yüzde bir basamağındadır. Doğru kütle 1.05 kg'dır. Emin olmak için önce gramı üç rakamla yazın: 1 kg 050 g, 1.050 kg'dır.
+Eren'in 1 kg 50 g elması var. Bunu 1.5 kg diye yazıyor. Ama 1.5 kg, 1 kg 500 g'dır. Bir gram, kilogramın binde biridir, bu yüzden 50 g, 0.050 kg'dır ve 5 yüzde bir basamağındadır. Doğru kütle 1.05 kg'dır. Emin olmak için önce gramı üç rakamla yazın: 1 kg 050 g, 1.050 kg'dır.
 :::
 
 ## Sığa: litre ve mililitre
@@ -46,7 +46,7 @@ Bir sürahinin sığası, içine aldığı sıvı miktarıdır. Büyük bir su �
 Su 700 mL düzeyindedir. Sol tarafta aynı çizgi 0.7 L'dir, çünkü $700 \div 1000 = 0.7$. 100 mL'lik her çizgi 0.1 L'dir, yani litrenin onda biridir. Demek ki ölçü kabı, ayakta duran, onda birlerle bölünmüş bir sayı doğrusudur.
 
 ::: example ex:metric-juice (Meyve suyu bardakları)
-Bir şişede 1.2 L meyve suyu var. Lan 200 mL'lik bardaklara döküyor. Kaç bardak doldurabilir? 1.2 L, 1200 mL'dir ve $1200 \div 200 = 6$. 6 bardak doldurur.
+Bir şişede 1.2 L meyve suyu var. Canan 200 mL'lik bardaklara döküyor. Kaç bardak doldurabilir? 1.2 L, 1200 mL'dir ve $1200 \div 200 = 6$. 6 bardak doldurur.
 :::
 
 ::: check chk:metric-kilo

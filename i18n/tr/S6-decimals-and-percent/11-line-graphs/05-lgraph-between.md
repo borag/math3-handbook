@@ -57,6 +57,6 @@ Hikâyenin altı parçası karışık sırayla şöyledir:
 
 ::: check chk:lgraph-between
 1. Saat 15'teki sıcaklığı tahmin edin.
-2. Ben, grubundaki her çocuğun okuduğu kitap sayısının bir çizgi grafiğini çiziyor. Noktaları birleştirmeli mi? Neden?
+2. Eren, grubundaki her çocuğun okuduğu kitap sayısının bir çizgi grafiğini çiziyor. Noktaları birleştirmeli mi? Neden?
 3. Oyunda hangi parça suyun en hızlı çekildiğini gösteriyor?
 :::

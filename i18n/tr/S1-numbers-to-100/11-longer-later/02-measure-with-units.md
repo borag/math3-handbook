@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir uzunluğu **ölçmek**, onun kaç birim uzunluğunda olduğunu bulmaktır. **Birim**, defalarca kullandığımız küçük bir şeydir, örneğin bir ataş. @fig:measure-clips içindeki (a) resmine bakın. Lan, ataşları kaleminin boyunca uç uca diziyor. İlk ataş kalemin ucundan başlıyor ve her ataş bir sonrakine değiyor. Lan 6 ataş sayıyor, yani kalemi 6 ataş uzunluğundadır.
+Bir uzunluğu **ölçmek**, onun kaç birim uzunluğunda olduğunu bulmaktır. **Birim**, defalarca kullandığımız küçük bir şeydir, örneğin bir ataş. @fig:measure-clips içindeki (a) resmine bakın. Canan, ataşları kaleminin boyunca uç uca diziyor. İlk ataş kalemin ucundan başlıyor ve her ataş bir sonrakine değiyor. Canan 6 ataş sayıyor, yani kalemi 6 ataş uzunluğundadır.
 
 ::: figure fig:measure-clips {fig=s1-measure-clips width=0.51}
 (a) Ataşlar uç uca, boşluk yok. (b) Aralarında boşluk olan ataşlar.
@@ -25,7 +25,7 @@ Aynı kurdele, ataşlarla ve pipetlerle ölçülmüş.
 :::
 
 ::: pitfall pit:same-unit (Aynı birimi kullanın)
-Ben'in kitabı 9 ataş uzunluğunda, Lan'ın kitabı 5 pipet uzunluğunda. 9, 5'ten fazla olduğu için Ben'in kitabı daha mı uzun? Bunu söyleyemeyiz. İki uzunluğu sayılarla karşılaştırmak için ikisini de aynı birimle ölçün.
+Eren'in kitabı 9 ataş uzunluğunda, Canan'ın kitabı 5 pipet uzunluğunda. 9, 5'ten fazla olduğu için Eren'in kitabı daha mı uzun? Bunu söyleyemeyiz. İki uzunluğu sayılarla karşılaştırmak için ikisini de aynı birimle ölçün.
 :::
 
 ## Oyun: Tahmin et ve ölç

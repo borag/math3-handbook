@@ -31,7 +31,7 @@ Bir şey cetvelin $a$ çizgisinden başlayıp $b$ çizgisinde bitiyorsa uzunluğ
 :::
 
 ::: pitfall pit:len-count-marks (Çizgileri değil, aralıkları sayın)
-Ben, @fig:len-not-zero içindeki kısa kalemi ölçüyor. 3, 4, 5, 6, 7 ve 8 çizgilerini sayıyor ve 6 cm diyor. Oysa bir santimetre, bir çizgiden sonraki çizgiye kadar olan aralıktır. 3'ten 8'e kadar 6 çizgi ama yalnızca 5 aralık vardır. Resimdeki gibi sıçramaları sayın ya da çıkarma yapın.
+Eren, @fig:len-not-zero içindeki kısa kalemi ölçüyor. 3, 4, 5, 6, 7 ve 8 çizgilerini sayıyor ve 6 cm diyor. Oysa bir santimetre, bir çizgiden sonraki çizgiye kadar olan aralıktır. 3'ten 8'e kadar 6 çizgi ama yalnızca 5 aralık vardır. Resimdeki gibi sıçramaları sayın ya da çıkarma yapın.
 :::
 
 ::: example ex:len-broken-ruler (Kırık bir cetvel)
@@ -41,5 +41,5 @@ Kim'in cetveli kırık ve ilk sayısı 4. Oyuncak arabanın arkasını 4'e koyuy
 ::: check chk:len-ruler
 1. Bir kalem 0'dan başlıyor ve 12'de bitiyor. Kaç santimetre uzunluğundadır?
 2. Bir yaprak 2'den başlıyor ve 9'da bitiyor. Kaç santimetre uzunluğundadır?
-3. Lan, boya kaleminin arka ucunu 0'a değil, cetvelin kenarına koyuyor. Okuduğu sayı olması gerekenden büyük mü, küçük mü olur?
+3. Canan, boya kaleminin arka ucunu 0'a değil, cetvelin kenarına koyuyor. Okuduğu sayı olması gerekenden büyük mü, küçük mü olur?
 :::

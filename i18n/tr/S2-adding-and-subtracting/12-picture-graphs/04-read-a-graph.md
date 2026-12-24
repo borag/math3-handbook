@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir şekil grafiği birçok soruyu cevaplayabilir. Ben'in sınıfı, okuduğu her kitap için bir satıra bir kitap resmi koyuyor. @fig:pic-books bir haftayı gösteriyor. Her kitap resmi 1 kitabı gösterir.
+Bir şekil grafiği birçok soruyu cevaplayabilir. Eren'in sınıfı, okuduğu her kitap için bir satıra bir kitap resmi koyuyor. @fig:pic-books bir haftayı gösteriyor. Her kitap resmi 1 kitabı gösterir.
 
 ::: figure fig:pic-books {fig=s2-graph-books width=0.9}
-Ben'in sınıfının bir haftada okuduğu kitaplar. Her resim 1 kitabı gösterir.
+Eren'in sınıfının bir haftada okuduğu kitaplar. Her resim 1 kitabı gösterir.
 :::
 
 Perşembe günü sınıf en çok kitabı okuyor: 7. Çarşamba günü en az kitabı okuyor: 3. Ama “en çok” ve “en az” sorularından fazlasını sorabilirsiniz. “Hepsi kaç tane?” ve “Kaç tane fazla?” diye de sorabilirsiniz.

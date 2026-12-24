@@ -19,7 +19,7 @@ Sağa ve yukarı doğru 0'dan 6'ya kadar giden bir ızgara çizin. $(3, 1)$, $(0
 :::
 
 ::: exercise exr:pog-which-first {level=1}
-Ben “$(2, 7)$ noktası 2 yukarıda ve 7 sağda” diyor. Onun sözünü düzeltin.
+Eren “$(2, 7)$ noktası 2 yukarıda ve 7 sağda” diyor. Onun sözünü düzeltin.
 :::
 
 ::: exercise exr:pog-on-line {level=1}

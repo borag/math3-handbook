@@ -55,7 +55,7 @@ Dört, beş, altı, yedi, sekiz, dokuz, on.
 :::
 
 ::: solution exr:who-is-wrong
-Lan hata yaptı. Bulduğu sayı gerekenden büyük, yani bir balonu iki kez saymış. Ben haklıydı.
+Canan hata yaptı. Bulduğu sayı gerekenden büyük, yani bir balonu iki kez saymış. Eren haklıydı.
 :::
 
 ::: solution exr:other-end

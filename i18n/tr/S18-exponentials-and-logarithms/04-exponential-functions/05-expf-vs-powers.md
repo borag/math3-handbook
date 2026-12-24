@@ -68,7 +68,7 @@ $0 \le x \le 110$ için $y = 1.1^x$ ve $y = x^2$ arasındaki yavaş yarış. Par
 :::
 
 ::: pitfall pit:expf-fast (Üstel demek hızlı demektir)
-Ben şöyle diyor: “Üstel büyüme hızlı büyümedir.” Ama $1.001^x$, 100 adımda az büyür: yaklaşık $\%10$, yani doğrusal $1 + 0.002x$'ten daha az. Üstel sözcüğü değişkenin nerede durduğunu söyler, niceliğin başlangıçta ne kadar hızlı büyüdüğünü değil. @thm:expf-beats-powers teoreminin vaat ettiği şey, sonunda kazanacağıdır.
+Eren şöyle diyor: “Üstel büyüme hızlı büyümedir.” Ama $1.001^x$, 100 adımda az büyür: yaklaşık $\%10$, yani doğrusal $1 + 0.002x$'ten daha az. Üstel sözcüğü değişkenin nerede durduğunu söyler, niceliğin başlangıçta ne kadar hızlı büyüdüğünü değil. @thm:expf-beats-powers teoreminin vaat ettiği şey, sonunda kazanacağıdır.
 :::
 
 İkiye katlanan bir niceliğin yerinin tükenmesinin nedeni budur. Sabit bir çarpanla büyüyen bir nüfus, bir borç ya da bir salgın, ne kadar yavaş başlarsa başlasın her doğrusal ve her polinom büyümeyi geçer.

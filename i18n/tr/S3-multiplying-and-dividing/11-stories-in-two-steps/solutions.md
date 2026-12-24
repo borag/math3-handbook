@@ -14,8 +14,8 @@ reviewed_by: ""
 
 ::: answer chk:tws-times
 1. $6 \times 4 = 24$ kg.
-2. Kim'in şeridi Lan'ın şeridinin 3 kopyasıdır, bu yüzden Lan'ın $18 \div 3 = 6$ deniz kabuğu var.
-3. Kim'in $6 + 2 = 8$ kartı var. Lan'ın $2 \times 6 = 12$ kartı var. Lan'ın daha fazla kartı var.
+2. Kim'in şeridi Canan'ın şeridinin 3 kopyasıdır, bu yüzden Canan'ın $18 \div 3 = 6$ deniz kabuğu var.
+3. Kim'in $6 + 2 = 8$ kartı var. Canan'ın $2 \times 6 = 12$ kartı var. Canan'ın daha fazla kartı var.
 :::
 
 ::: answer chk:tws-hidden
@@ -81,11 +81,11 @@ $26 + 22 = 48$ çocuk, sonra $48 \div 6 = 8$ takım.
 :::
 
 ::: solution exr:tws-three-children
-Lan'ın $3 \times 7 = 21$ çıkartması var. Kim'in $21 - 5 = 16$ çıkartması var. Hepsi birlikte: $7 + 21 + 16 = 44$ çıkartma.
+Canan'ın $3 \times 7 = 21$ çıkartması var. Kim'in $21 - 5 = 16$ çıkartması var. Hepsi birlikte: $7 + 21 + 16 = 44$ çıkartma.
 :::
 
 ::: solution exr:tws-make-story
-Örneğin: Ben, 6'şar kartlık 4 paket alıyor ve Kim'e 9 kart veriyor. Şimdi kaç kartı var? 1. adım, her biri 6 olan 4 eşit parçalı bir şerit: $4 \times 6 = 24$ kart. 2. adım, bir parçası 9 olan 24'lük bir şerit: $24 - 9 = 15$ kart.
+Örneğin: Eren, 6'şar kartlık 4 paket alıyor ve Kim'e 9 kart veriyor. Şimdi kaç kartı var? 1. adım, her biri 6 olan 4 eşit parçalı bir şerit: $4 \times 6 = 24$ kart. 2. adım, bir parçası 9 olan 24'lük bir şerit: $24 - 9 = 15$ kart.
 :::
 
 ::: solution exr:tws-boat
@@ -93,5 +93,5 @@ $3 \times 13 = 39$ çocuk, sonra $39 \div 6 = 6 \text{ kalan } 3$. 6 dolu seferd
 :::
 
 ::: solution exr:tws-together
-Ben'in kurdelesi 1 parça, Kim'in kurdelesi 3 parçadır, bu yüzden iki kurdele 4 eşit parça eder. Bir parça $48 \div 4 = 12$ cm'dir. Ben'in kurdelesi 12 cm, Kim'in kurdelesi $3 \times 12 = 36$ cm uzunluğundadır. Kontrol: $12 + 36 = 48$.
+Eren'in kurdelesi 1 parça, Kim'in kurdelesi 3 parçadır, bu yüzden iki kurdele 4 eşit parça eder. Bir parça $48 \div 4 = 12$ cm'dir. Eren'in kurdelesi 12 cm, Kim'in kurdelesi $3 \times 12 = 36$ cm uzunluğundadır. Kontrol: $12 + 36 = 48$.
 :::

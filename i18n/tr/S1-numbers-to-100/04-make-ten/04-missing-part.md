@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan masaya 7 sayma pulu koyuyor. Sonra Ben bir bardağı bunlardan bazılarının üzerine kapatıyor. Lan 3 sayma pulu görüyor. Bardağın altında kaç sayma pulu var? @fig:under-the-cup oyunu gösteriyor.
+Canan masaya 7 sayma pulu koyuyor. Sonra Eren bir bardağı bunlardan bazılarının üzerine kapatıyor. Canan 3 sayma pulu görüyor. Bardağın altında kaç sayma pulu var? @fig:under-the-cup oyunu gösteriyor.
 
 ::: figure fig:under-the-cup {fig=s1-under-the-cup width=0.96}
 (a) Yedi sayma pulu. (b) Bir bardak bazılarını saklıyor ve 3 tanesi hâlâ görünüyor. (c) Bardak kaldırıldı: 3 koyu sayma pulu ve bardağın altından çıkan beyaz sayma pulları.

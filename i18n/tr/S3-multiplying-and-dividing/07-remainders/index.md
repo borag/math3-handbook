@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim'in teyzesi ona bir çilek daha veriyor. Şimdi Kim'in @fig:rem-opening içindeki gibi 13 çileği var. Çilekleri yine üç tabağa birer birer paylaştırıyor. 4 turdan sonra her tabakta 4 çilek var ve kutuda bir çilek kalıyor. “Bunu ne yapacağız?” diye soruyor Lan. Her tabağa bir tane daha vermeye yetecek kadar çilek yok.
+Kim'in teyzesi ona bir çilek daha veriyor. Şimdi Kim'in @fig:rem-opening içindeki gibi 13 çileği var. Çilekleri yine üç tabağa birer birer paylaştırıyor. 4 turdan sonra her tabakta 4 çilek var ve kutuda bir çilek kalıyor. “Bunu ne yapacağız?” diye soruyor Canan. Her tabağa bir tane daha vermeye yetecek kadar çilek yok.
 
 ::: figure fig:rem-opening {fig=s3-rem-opening width=0.7}
 Kim'in 13 çileği.

@@ -45,7 +45,7 @@ Bunu Bölüm 1'de gördünüz. Bin tane bin bir milyondur: $1000 \times 1000 = 1
 :::
 
 ::: pitfall pit:tens4-count-zeros (Sayının sıfırlarını koruyun)
-Lan $40 \times 100 = 400$ yazıyor. 4'ün arkasına yalnızca bir 0 yazdı. Oysa 40'ta zaten bir 0 var ve o 0 da kayar. 40'ın rakamları sola doğru iki basamak kayar ve iki yeni sıfır gelir: 4000. Kontrol edin: 40 yüzlük 4 binliktir.
+Canan $40 \times 100 = 400$ yazıyor. 4'ün arkasına yalnızca bir 0 yazdı. Oysa 40'ta zaten bir 0 var ve o 0 da kayar. 40'ın rakamları sola doğru iki basamak kayar ve iki yeni sıfır gelir: 4000. Kontrol edin: 40 yüzlük 4 binliktir.
 :::
 
 ::: check chk:tens4-times-hundred

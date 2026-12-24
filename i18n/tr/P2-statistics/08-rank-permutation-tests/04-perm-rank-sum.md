@@ -35,7 +35,7 @@ $Y$ değerlerinin $j$'inci en küçüğü $Y_{(j)}$ olsun. Birleştirilmiş örn
 İki biçim farklı ihtiyaçlara yanıt verir. Rank toplamı elle hızlı hesaplanır. $U$ sayısının ise bir anlamı vardır: $\frac{U}{mn}$, $X < Y$ olan çiftlerin oranıdır ve $E \, 1\{X_i < Y_j\} = P(X < Y)$ olduğundan $P(X < Y)$ olasılığının bir [[unbiased-estimator|yansız kestiricisidir]]. $H_0$ altında bu olasılık $\frac12$'dir.
 
 ::: figure fig:perm-rank-sum {fig=p2-perm-rank-sum width=0.82}
-Lan'ın (12 değer, içi boş) ve Minh'in (15 değer, içi dolu) otobüs bekleme süreleri, 10 dakikalık birimlerle tek bir doğru üzerinde, birleştirilmiş örneklemdeki ranklarıyla. Yüksek rankların çoğu Minh'in değerlerindedir.
+Canan'ın (12 değer, içi boş) ve Minh'in (15 değer, içi dolu) otobüs bekleme süreleri, 10 dakikalık birimlerle tek bir doğru üzerinde, birleştirilmiş örneklemdeki ranklarıyla. Yüksek rankların çoğu Minh'in değerlerindedir.
 :::
 
 ::: proposition prop:perm-rank-sum-moments (Rank toplamının ortalaması ve varyansı)
@@ -98,7 +98,7 @@ return p
 Mann ve Whitney bu özyinelemeyi ve 8'e kadar örneklemler için dağılımın tablolarını verdi [@mann1947].
 
 ::: example ex:perm-bus-rank-sum (Otobüs beklemeleri)
-Bölüm 9, Lan'ın $m = 12$ değerlik ve Minh'in $n = 15$ değerlik otobüs bekleme sürelerini karşılaştırdı (@ex:boot-two-sample). 27 değer arasında eşitlik yoktur. Minh'in ranklarının toplamı $W = 252$'dir ve 180 çiftin $U = 132$ tanesinde Lan'ın beklemesi daha kısadır; bu yüzden $\frac{U}{mn} = 0.733$, $P(X < Y)$ olasılığını kestirir. $H_0$ altında $E W = 210$ ve $\operatorname{Var} W = \frac{12 \cdot 15 \cdot 28}{12} = 420$ olur; standart sapma 20.49'dur. @alg:perm-rank-sum-null algoritmasıyla bulunan kesin dağılım iki yönlü $2 P(U \ge 132) = 0.041$ p-değerini verir. Süreklilik düzeltmeli normal yaklaşım $z = \frac{251.5 - 210}{20.49} = 2.03$ ve 0.043 p-değerini verir.
+Bölüm 9, Canan'ın $m = 12$ değerlik ve Minh'in $n = 15$ değerlik otobüs bekleme sürelerini karşılaştırdı (@ex:boot-two-sample). 27 değer arasında eşitlik yoktur. Minh'in ranklarının toplamı $W = 252$'dir ve 180 çiftin $U = 132$ tanesinde Canan'ın beklemesi daha kısadır; bu yüzden $\frac{U}{mn} = 0.733$, $P(X < Y)$ olasılığını kestirir. $H_0$ altında $E W = 210$ ve $\operatorname{Var} W = \frac{12 \cdot 15 \cdot 28}{12} = 420$ olur; standart sapma 20.49'dur. @alg:perm-rank-sum-null algoritmasıyla bulunan kesin dağılım iki yönlü $2 P(U \ge 132) = 0.041$ p-değerini verir. Süreklilik düzeltmeli normal yaklaşım $z = \frac{251.5 - 210}{20.49} = 2.03$ ve 0.043 p-değerini verir.
 :::
 
 Rank toplamı testi yalnızca değerlerin sırasını kullanır; bu yüzden Minh'in 6.39'luk uzun beklemesi en yüksek rank olarak sayılır, fazlası değil. Bölüm 9'un bu veri üzerinde ortalamalara dayanan testleri 0.051 ve 0.088 p-değerlerini verdi.

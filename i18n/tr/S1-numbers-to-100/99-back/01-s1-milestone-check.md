@@ -32,7 +32,7 @@ Yüzlük tablonun üç satırı. Dört kutuda sayı yok.
 8. Toplayın. (a) $8 + 5$ (b) $9 + 7$ (c) $6 + 6$ (d) $4 + 9$
 9. Çıkarın. (a) $15 - 8$ (b) $13 - 9$ (c) $17 - 10$ (d) $12 - 6$
 10. Eksik sayıyı bulun. (a) $6 + ? = 14$ (b) $9 + ? = 16$
-11. Lan'ın 12 deniz kabuğu var. Ben'in 7 deniz kabuğu var. Lan'ın Ben'den kaç deniz kabuğu fazla?
+11. Canan'ın 12 deniz kabuğu var. Eren'in 7 deniz kabuğu var. Canan'ın Eren'den kaç deniz kabuğu fazla?
 12. İleriye doğru sayın. Sonraki iki sayıyı söyleyin. (a) 25, 30, 35, ?, ? (b) 14, 24, 34, ?, ?
 13. @fig:s1-mile-shapes içindeki şekillere bakın. Her şeklin adını söyleyin. Kaç kenarı ve kaç köşesi olduğunu söyleyin.
 

@@ -18,7 +18,7 @@ Kim'in 24 sandalyesi birden fazla biçimde eşit sıralara dizilebilir. Her sand
 
 Her dikdörtgen bir çarpma işlemi verir: $1 \times 24$, $2 \times 12$, $3 \times 8$ ve $4 \times 6$. Satır sayıları ve bir satırdaki karo sayıları 24'ün çarpanlarıdır. Demek ki 24'ün çarpanları 1, 2, 3, 4, 6, 8, 12 ve 24'tür.
 
-24'ün bir çarpanı, 24'ü kalansız böler. Çarpanın bir başka adı bölendir. Ben'in 5 sırası olmamıştı, çünkü $24 \div 5 = 4$ kalan 4. Yani 5, 24'ün çarpanı değildir.
+24'ün bir çarpanı, 24'ü kalansız böler. Çarpanın bir başka adı bölendir. Eren'in 5 sırası olmamıştı, çünkü $24 \div 5 = 4$ kalan 4. Yani 5, 24'ün çarpanı değildir.
 
 ## Çarpan çiftleri
 
@@ -40,7 +40,7 @@ Yani 6, 24'ün çarpanıysa 24, 6'nın katıdır. Çarpan küçük olan sayıdı
 :::
 
 ::: pitfall pit:fmul-long-row (Uzun satırı unutmayın)
-Lan, 24'ün çarpanlarını 2, 3, 4, 6, 8 ve 12 diye yazıyor. Uzun satırı, yani $1 \times 24$'ü unuttu. 1 ve 24 sayıları her zaman 24'ün çarpanlarıdır. 1'den büyük her doğal sayının en az iki çarpanı vardır: 1 ve sayının kendisi.
+Canan, 24'ün çarpanlarını 2, 3, 4, 6, 8 ve 12 diye yazıyor. Uzun satırı, yani $1 \times 24$'ü unuttu. 1 ve 24 sayıları her zaman 24'ün çarpanlarıdır. 1'den büyük her doğal sayının en az iki çarpanı vardır: 1 ve sayının kendisi.
 :::
 
 ::: check chk:fmul-rectangles

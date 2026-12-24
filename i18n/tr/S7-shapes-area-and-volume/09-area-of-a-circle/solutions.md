@@ -47,7 +47,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:disc-wrong
-Lan, yarıçap yerine çapı kullandı. Yarıçap $10 \div 2 = 5$ cm'dir ve alan $3.14 \times 5 \times 5 = 78.5\ \text{cm}^2$'dir. Lan'ın cevabı 4 kat fazladır.
+Canan, yarıçap yerine çapı kullandı. Yarıçap $10 \div 2 = 5$ cm'dir ve alan $3.14 \times 5 \times 5 = 78.5\ \text{cm}^2$'dir. Canan'ın cevabı 4 kat fazladır.
 :::
 
 ::: solution exr:disc-between

@@ -51,7 +51,7 @@ Her farkı onluktan çıkarma ile bulun. (a) $11 - 3$ (b) $14 - 6$ (c) $12 - 9$ 
 :::
 
 ::: exercise exr:story-shells {level=2}
-Lan 9 deniz kabuğu, Ben 5 deniz kabuğu buluyor. Birlikte kaç deniz kabuğu buluyorlar? Bir matematik cümlesi yazın.
+Canan 9 deniz kabuğu, Eren 5 deniz kabuğu buluyor. Birlikte kaç deniz kabuğu buluyorlar? Bir matematik cümlesi yazın.
 :::
 
 ::: exercise exr:fact-family-teen {level=2}
@@ -59,7 +59,7 @@ Bütünü 14, parçaları 9 ve 5 olan sayı bağının işlem ailesini yazın.
 :::
 
 ::: exercise exr:thirteen-or-31 {level=3}
-Ben “on altı” sözünü duyuyor ve 61 yazıyor. Lan ona bunun yanlış olduğunu söylüyor. Lan ona bunu onluk çerçevelerle ya da çubuklarla nasıl gösterebilir?
+Eren “on altı” sözünü duyuyor ve 61 yazıyor. Canan ona bunun yanlış olduğunu söylüyor. Canan ona bunu onluk çerçevelerle ya da çubuklarla nasıl gösterebilir?
 :::
 
 ::: exercise exr:make-ten-two-ways {level=3}

@@ -42,7 +42,7 @@ Kare olmayan bir dikdörtgen alın, örneğin @fig:arect-square-wins içindeki (
 Uzun ve ince şerit için en uzun çit gerekir, kareye en yakın dikdörtgen için ise en kısa çit. Yani alanı aynı olan iki şeklin çevre uzunlukları farklı olabilir, çevre uzunluğu aynı olan iki şeklin alanları da farklı olabilir. Alan ve çevre uzunluğu farklı şeyleri ölçer: alan içerideki kareleri sayar, çevre uzunluğu ise kenarı ölçer.
 
 ::: pitfall pit:arect-mix (Alan, çevre uzunluğu değildir)
-Ben şöyle diyor: “Dikdörtgenimin çevre uzunluğu Lan'ınkinden büyük, o hâlde alanı da daha büyük.” Bu her zaman doğru değildir. @fig:arect-game içindeki resimde Lan'ın 6'ya 1'lik dikdörtgeninin çevre uzunluğu daha büyüktür (14) ama alanı daha küçüktür (6). Birimlere de dikkat edin: çevre uzunluğu bir uzunluktur, cm ya da m cinsindendir. Alan ise $\text{cm}^2$ ya da $\text{m}^2$ gibi kare birimlerle ölçülür.
+Eren şöyle diyor: “Dikdörtgenimin çevre uzunluğu Canan'ınkinden büyük, o hâlde alanı da daha büyük.” Bu her zaman doğru değildir. @fig:arect-game içindeki resimde Canan'ın 6'ya 1'lik dikdörtgeninin çevre uzunluğu daha büyüktür (14) ama alanı daha küçüktür (6). Birimlere de dikkat edin: çevre uzunluğu bir uzunluktur, cm ya da m cinsindendir. Alan ise $\text{cm}^2$ ya da $\text{m}^2$ gibi kare birimlerle ölçülür.
 :::
 
 ::: example ex:arect-same-numbers (Aynı sayı, farklı şeyler)
@@ -51,10 +51,10 @@ Ben şöyle diyor: “Dikdörtgenimin çevre uzunluğu Lan'ınkinden büyük, o 
 
 ## Oyun: Alan mı, çit mi?
 
-İki oyunculu bir oyun. İki zar, bir madenî para, kareli kâğıt ve her oyuncu için bir kurşun kalem gerekir. Her turda her oyuncu iki zarı atar ve kareli kâğıda kenarları bu iki sayı olan bir dikdörtgen çizer. Sonra oyunculardan biri parayı atar. Tura gelirse alanı daha büyük olan oyuncu turu kazanır. Yazı gelirse çevre uzunluğu daha büyük olan oyuncu kazanır. İki sayı eşitse tur berabere biter. 10 tur oynayın. @fig:arect-game içindeki resim bir turu gösteriyor. Para tura gelirse Ben, alanı 9 olan dikdörtgeniyle kazanır. Yazı gelirse Lan, çiti 14 olan dikdörtgeniyle kazanır.
+İki oyunculu bir oyun. İki zar, bir madenî para, kareli kâğıt ve her oyuncu için bir kurşun kalem gerekir. Her turda her oyuncu iki zarı atar ve kareli kâğıda kenarları bu iki sayı olan bir dikdörtgen çizer. Sonra oyunculardan biri parayı atar. Tura gelirse alanı daha büyük olan oyuncu turu kazanır. Yazı gelirse çevre uzunluğu daha büyük olan oyuncu kazanır. İki sayı eşitse tur berabere biter. 10 tur oynayın. @fig:arect-game içindeki resim bir turu gösteriyor. Para tura gelirse Eren, alanı 9 olan dikdörtgeniyle kazanır. Yazı gelirse Canan, çiti 14 olan dikdörtgeniyle kazanır.
 
 ::: figure fig:arect-game {fig=s7-arect-game width=0.75}
-Oyunun bir turu: Lan 6 ve 1 atıyor, Ben 3 ve 3 atıyor.
+Oyunun bir turu: Canan 6 ve 1 atıyor, Eren 3 ve 3 atıyor.
 :::
 
 Birkaç turdan sonra konuşun. Hangi atışlar alan için iyidir? Hangileri çit için iyidir? Bir dikdörtgen ikisinde de kazanabilir mi?

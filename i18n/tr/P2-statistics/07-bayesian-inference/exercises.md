@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:conj-beta-data {level=1}
-Lan yeni bir ilacı kullanan 25 hastayı izliyor ve bunlardan 7'si baş ağrısı bildiriyor. $p$ oranı için önseli $\operatorname{Beta}(1, 4)$'tür. Sonsalı, sonsalın ortalamasını ve modunu bulun, sonra bunları en çok olabilirlik kestirimiyle karşılaştırın.
+Canan yeni bir ilacı kullanan 25 hastayı izliyor ve bunlardan 7'si baş ağrısı bildiriyor. $p$ oranı için önseli $\operatorname{Beta}(1, 4)$'tür. Sonsalı, sonsalın ortalamasını ve modunu bulun, sonra bunları en çok olabilirlik kestirimiyle karşılaştırın.
 :::
 
 ::: exercise exr:conj-weights {level=1}
@@ -19,7 +19,7 @@ Tom beş saat içinde gelen e-postaları sayıyor: 3, 5, 2, 4 ve 6. Sayıları s
 :::
 
 ::: exercise exr:conj-bus-more {level=1}
-@ex:conj-bus örneğindeki Lan 5 aralığı daha ölçüyor ve toplam 30 dakika buluyor. Onun $\operatorname{Gamma}(12, 105)$ sonsalını güncelleyin ve $\lambda$ için yeni sonsal ortalamayı ve standart sapmayı verin. Sonucun, $\operatorname{Gamma}(2, 20)$ önselinden 15 aralığın tamamıyla yapılan tek bir güncellemeyle aynı olduğunu kontrol edin.
+@ex:conj-bus örneğindeki Canan 5 aralığı daha ölçüyor ve toplam 30 dakika buluyor. Onun $\operatorname{Gamma}(12, 105)$ sonsalını güncelleyin ve $\lambda$ için yeni sonsal ortalamayı ve standart sapmayı verin. Sonucun, $\operatorname{Gamma}(2, 20)$ önselinden 15 aralığın tamamıyla yapılan tek bir güncellemeyle aynı olduğunu kontrol edin.
 :::
 
 ::: exercise exr:conj-normal-posterior {level=2}
@@ -59,7 +59,7 @@ Bekleme süreleri $\operatorname{Exp}(\lambda)$ olsun ve $\lambda$'nın sonsalı
 
 1. Sonraki bekleme süresinin öngörü yoğunluğunun $t > 0$ için $\frac{a b^a}{(b + t)^{a+1}}$ olduğunu gösterin.
 2. Ortalamasının $a > 1$ için $\frac{b}{a - 1}$ olduğunu gösterin.
-3. Lan'ın $\operatorname{Gamma}(12, 105)$ sonsalı için bu ortalamayı $\frac{1}{E(\lambda \mid x)}$ ile ve 8.5 dakikalık örneklem ortalama aralığıyla karşılaştırın.
+3. Canan'ın $\operatorname{Gamma}(12, 105)$ sonsalı için bu ortalamayı $\frac{1}{E(\lambda \mid x)}$ ile ve 8.5 dakikalık örneklem ortalama aralığıyla karşılaştırın.
 :::
 
 ::: exercise exr:conj-expfam {level=3}

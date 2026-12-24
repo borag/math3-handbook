@@ -43,7 +43,7 @@ Bir şekil $40^\circ$ dönünce kendisiyle çakışıyor ve bundan küçük hiç
 :::
 
 ::: exercise exr:symm-triangle-lines {level=2}
-Ben, bir üçgenin tam olarak 2 simetri doğrusu olduğunu söylüyor. Kim ise bunun mümkün olmadığını söylüyor. Hangi çocuk haklıdır? Açıklamak için @fig:symm-shapes-lines içindeki üçgenleri kullanın.
+Eren, bir üçgenin tam olarak 2 simetri doğrusu olduğunu söylüyor. Kim ise bunun mümkün olmadığını söylüyor. Hangi çocuk haklıdır? Açıklamak için @fig:symm-shapes-lines içindeki üçgenleri kullanın.
 :::
 
 ::: exercise exr:symm-cut-snowflake {level=2}

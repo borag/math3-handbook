@@ -55,7 +55,7 @@ Ortak payda kullanın. (a) $1\frac{1}{2} + 1\frac{1}{4}$ (b) $2\frac{1}{3} + 1\f
 :::
 
 ::: exercise exr:mixed-rope {level=2}
-Bir ip $5\frac{1}{4}$ m uzunluğunda. Ben ipten $2\frac{3}{4}$ m keser. İp şimdi kaç metre uzunluğundadır?
+Bir ip $5\frac{1}{4}$ m uzunluğunda. Eren ipten $2\frac{3}{4}$ m keser. İp şimdi kaç metre uzunluğundadır?
 :::
 
 ::: exercise exr:mixed-swim {level=2}
@@ -67,7 +67,7 @@ Kim cumartesi günü $1\frac{3}{4}$ saat, pazar günü $1\frac{1}{2}$ saat yüze
 :::
 
 ::: exercise exr:mixed-ben-error {level=3}
-Ben $3\frac{1}{4} - 1\frac{3}{4} = 2\frac{2}{4}$ yazıyor. “$3 - 1 = 2$ ve $\frac{3}{4} - \frac{1}{4} = \frac{2}{4}$” diyor. Ben neyi yanlış yaptı? Cevabını kontrol etmek için iki yol gösterin.
+Eren $3\frac{1}{4} - 1\frac{3}{4} = 2\frac{2}{4}$ yazıyor. “$3 - 1 = 2$ ve $\frac{3}{4} - \frac{1}{4} = \frac{2}{4}$” diyor. Eren neyi yanlış yaptı? Cevabını kontrol etmek için iki yol gösterin.
 :::
 
 ::: exercise exr:mixed-cups {level=3}

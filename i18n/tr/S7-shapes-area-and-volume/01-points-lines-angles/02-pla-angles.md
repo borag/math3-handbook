@@ -34,7 +34,7 @@ Bir makası açın. İki bıçak kollardır, vida da köşedir. Makası daha ço
 
 ## Uzun kollar, kısa kollar
 
-Ben @fig:pla-long-arms içindeki resme bakıyor ve şöyle diyor: “P açısı daha büyük, çünkü kolları daha uzun.” Kim şöyle diyor: “Hayır. Q açısı daha büyük, çünkü daha çok dönüyor.”
+Eren @fig:pla-long-arms içindeki resme bakıyor ve şöyle diyor: “P açısı daha büyük, çünkü kolları daha uzun.” Kim şöyle diyor: “Hayır. Q açısı daha büyük, çünkü daha çok dönüyor.”
 
 ::: figure fig:pla-long-arms {fig=s7-pla-long-arms width=0.6}
 Aynı ölçekle çizilmiş iki açı. P açısının kolları uzundur. Q açısının kolları kısadır ama daha çok açılır.
@@ -47,13 +47,13 @@ Kim haklıdır. Bir açının kolları ışındır, yani sonsuza kadar gider ve 
 ## İki açıyı karşılaştırın
 
 ::: example ex:pla-compare (Bir açıyı öbürünün üzerine koyun)
-Lan, P açısını ince bir kâğıda çizerek kopyalar. Kopyayı Q açısının üzerine koyar: köşe köşenin üzerinde, bir kol da bir kolun üzerinde olur. Üç şey olabilir. Öbür kol ikinci açının içine düşer: birinci açı daha küçüktür. Öbür kol öbür kolun üzerine düşer: iki açı aynı büyüklüktedir. Öbür kol ikinci açının dışına düşer: birinci açı daha büyüktür.
+Canan, P açısını ince bir kâğıda çizerek kopyalar. Kopyayı Q açısının üzerine koyar: köşe köşenin üzerinde, bir kol da bir kolun üzerinde olur. Üç şey olabilir. Öbür kol ikinci açının içine düşer: birinci açı daha küçüktür. Öbür kol öbür kolun üzerine düşer: iki açı aynı büyüklüktedir. Öbür kol ikinci açının dışına düşer: birinci açı daha büyüktür.
 :::
 
-Lan için öbür kol Q açısının içine düşer, bu yüzden P açısı daha küçüktür. Bölüm 2'de her açıya bir sayı, yani derece cinsinden büyüklüğünü veririz ve açıları sayılarla karşılaştırırız.
+Canan için öbür kol Q açısının içine düşer, bu yüzden P açısı daha küçüktür. Bölüm 2'de her açıya bir sayı, yani derece cinsinden büyüklüğünü veririz ve açıları sayılarla karşılaştırırız.
 
 ::: check chk:pla-angles
 1. Bir XYZ açısı çizin. Köşe hangi noktadır? İki kolu adlandırın.
-2. Ben, kolları 10 cm uzunluğunda olan bir açı çiziyor. Kim, kolları 3 cm uzunluğunda olan bir açı çiziyor. Ben, kendi açısının daha büyük olması gerektiğini söylüyor. Ben haklı mı? Nedenini söyleyin.
+2. Eren, kolları 10 cm uzunluğunda olan bir açı çiziyor. Kim, kolları 3 cm uzunluğunda olan bir açı çiziyor. Eren, kendi açısının daha büyük olması gerektiğini söylüyor. Eren haklı mı? Nedenini söyleyin.
 3. Bir mutfakta bir dönüşle açılıp kapanan ve bir açı oluşturan iki şeyin adını söyleyin.
 :::

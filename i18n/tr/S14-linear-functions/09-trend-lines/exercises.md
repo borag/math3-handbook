@@ -35,7 +35,7 @@ Bir kafenin, sıcaklığı $x$ °C olan bir günde sattığı soğuk içecek say
 :::
 
 ::: exercise exr:trd-not-trend {level=1}
-Lan, on noktalı bir serpilme grafiğinin en alttaki iki noktasından geçen doğruyu çiziyor. Öbür bütün noktalar onun doğrusunun üstünde. Bu bir eğilim doğrusu mudur? Açıklayın.
+Canan, on noktalı bir serpilme grafiğinin en alttaki iki noktasından geçen doğruyu çiziyor. Öbür bütün noktalar onun doğrusunun üstünde. Bu bir eğilim doğrusu mudur? Açıklayın.
 :::
 
 ::: exercise exr:trd-groups {level=2}

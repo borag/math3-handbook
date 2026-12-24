@@ -35,9 +35,9 @@ Sayı doğrusunda %0'ı 0'a, %100'ü 1'e koyun. O zaman %200, 2'dedir ve %130, 1
 Doğru üzerindeki onda birlik her adım %10'dur. 1'den 1.3'e 3 adım vardır, bu yüzden 1.3, $\%(100 + 30) = \%130$'dur. 2 noktası %200'dür, yani iki tam hedef.
 
 ::: example ex:pcent-two-goals (İki sınıf)
-Lan'ın sınıfının da hedefi 100 şişe. 100 şişe topluyorlar. Ben'in sınıfı aynı hedef için 250 şişe topluyor. Her miktarı hedefin yüzdesi olarak ve ondalık gösterim olarak yazın.
+Canan'ın sınıfının da hedefi 100 şişe. 100 şişe topluyorlar. Eren'in sınıfı aynı hedef için 250 şişe topluyor. Her miktarı hedefin yüzdesi olarak ve ondalık gösterim olarak yazın.
 
-*Cevap.* Lan'ın sınıfı hedefin 100 yüzde birini toplar, bu %100 ya da 1'dir. Ben'in sınıfı hedefin 250 yüzde birini toplar, bu %250 ya da 2.5'tir. Ben'in sınıfı hedefin iki buçuk katını toplar.
+*Cevap.* Canan'ın sınıfı hedefin 100 yüzde birini toplar, bu %100 ya da 1'dir. Eren'in sınıfı hedefin 250 yüzde birini toplar, bu %250 ya da 2.5'tir. Eren'in sınıfı hedefin iki buçuk katını toplar.
 :::
 
 ::: example ex:pcent-decimals-over (1'den büyük ondalık gösterimler)

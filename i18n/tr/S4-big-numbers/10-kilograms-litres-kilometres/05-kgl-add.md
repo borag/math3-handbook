@@ -31,21 +31,21 @@ Kim'in evinden kütüphaneye giden iki yolun haritası. Bir yol parkın yanında
 :::
 
 ::: pitfall pit:kgl-exchange (1050 m'de durmayın)
-Lan, 1 km 200 m ile 850 m'yi toplar ve 1 km 1050 m yazar. Her sayı doğrudur ama cevap iyi yazılmamıştır, çünkü 1050 m, 1 km'den fazladır. Küçük birimdeki kısım 1000'den az olmalıdır. Bu yüzden 1000 m'yi 1 km'ye çevirin ve 2 km 50 m yazın.
+Canan, 1 km 200 m ile 850 m'yi toplar ve 1 km 1050 m yazar. Her sayı doğrudur ama cevap iyi yazılmamıştır, çünkü 1050 m, 1 km'den fazladır. Küçük birimdeki kısım 1000'den az olmalıdır. Bu yüzden 1000 m'yi 1 km'ye çevirin ve 2 km 50 m yazın.
 :::
 
 ## Çıkarma
 
-Ben'in 2 L meyve suyu olan bir sürahisi var. Arkadaşları için bardaklara 650 mL döküyor. Sürahide ne kadar meyve suyu kalır? @fig:kgl-pour içindeki resme bakın.
+Eren'in 2 L meyve suyu olan bir sürahisi var. Arkadaşları için bardaklara 650 mL döküyor. Sürahide ne kadar meyve suyu kalır? @fig:kgl-pour içindeki resme bakın.
 
 ::: figure fig:kgl-pour {fig=s4-kgl-pour width=1}
-2 L alan, her 100 mL'de bir çizgi bulunan iki sürahi. (a) Sürahi doludur: 2000 mL. (b) Ben 650 mL döktükten sonra su 1350 mL hizasındadır.
+2 L alan, her 100 mL'de bir çizgi bulunan iki sürahi. (a) Sürahi doludur: 2000 mL. (b) Eren 650 mL döktükten sonra su 1350 mL hizasındadır.
 :::
 
 650 mL'yi çıkaracak mililitre yok, bu yüzden litreleri mililitreye çevirin: 2 L, 2000 mL'dir. Sonra $2000 - 650 = 1350$ mL olur. Binler basamağındaki rakam 1'dir, bu yüzden 1350 mL, 1 L 350 mL eder.
 
 ::: example ex:kgl-take-away (Uzun bir yürüyüş)
-Bir gölün çevresindeki patika 5 km uzunluğundadır. Lan bunun 3 km 700 m'sini yürüdü. Sona kadar ne kadar var?
+Bir gölün çevresindeki patika 5 km uzunluğundadır. Canan bunun 3 km 700 m'sini yürüdü. Sona kadar ne kadar var?
 
 *Cevap.* Metreye çevirin: 5 km, 5000 m'dir ve 3 km 700 m, 3700 m'dir. Sonra $5000 - 3700 = 1300$ m olur, yani 1300 m kalmıştır. Bu da 1 km 300 m'dir.
 :::

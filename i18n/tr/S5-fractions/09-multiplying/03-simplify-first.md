@@ -52,5 +52,5 @@ Paydaki bir sayıyı ve paydadaki bir sayıyı bölün. İki payı 3'e bölmeyin
 ::: check chk:mul-simplify
 1. $\frac{3}{5} \times \frac{5}{6}$ işlemini yapın. Önce sayıları küçültün.
 2. $\frac{7}{10} \times \frac{5}{14}$ işlemini yapın.
-3. Ben, iki 2'yi 2'ye böldüğü için $\frac{2}{5} \times \frac{2}{7} = \frac{1}{5} \times \frac{1}{7}$ diyor. Haklı mı?
+3. Eren, iki 2'yi 2'ye böldüğü için $\frac{2}{5} \times \frac{2}{7} = \frac{1}{5} \times \frac{1}{7}$ diyor. Haklı mı?
 :::

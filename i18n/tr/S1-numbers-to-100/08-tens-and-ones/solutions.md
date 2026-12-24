@@ -83,7 +83,7 @@ Otuz dört, 3 deste ve 4 tek çubuktur: 3 onluk ve 4 birlik, yani rakamlar 3 ve 
 :::
 
 ::: solution exr:most-sticks
-Ben'in çubuğu daha fazla. Lan'ın 29, Ben'in 31 çubuğu var. Önce onlukları karşılaştırın: Ben'in 3 onluğu, Lan'ın 2 onluğu var. Lan'ın 9 tek çubuğu, bir onluktan azdır.
+Eren'in çubuğu daha fazla. Canan'ın 29, Eren'in 31 çubuğu var. Önce onlukları karşılaştırın: Eren'in 3 onluğu, Canan'ın 2 onluğu var. Canan'ın 9 tek çubuğu, bir onluktan azdır.
 :::
 
 ::: hint exr:grab-play

@@ -78,7 +78,7 @@ $\%50$, $\%10$'un 5 katıdır, bu yüzden $5 \times 36^\circ = 180^\circ$. $\%30
 :::
 
 ::: solution exr:wgr-cut-b
-(a) Lan'ın sütunu $30 - 28 = 2$ adım, Tom'un sütunu $33 - 28 = 5$ adım yüksekliğindedir. (b) Grafik, Tom'un iki kattan fazla kek sattığını söylüyor gibi görünür. (c) Tom, Lan'dan yalnızca 3 kek fazla satmıştır.
+(a) Canan'ın sütunu $30 - 28 = 2$ adım, Tom'un sütunu $33 - 28 = 5$ adım yüksekliğindedir. (b) Grafik, Tom'un iki kattan fazla kek sattığını söylüyor gibi görünür. (c) Tom, Canan'dan yalnızca 3 kek fazla satmıştır.
 :::
 
 ::: solution exr:wgr-mean-line

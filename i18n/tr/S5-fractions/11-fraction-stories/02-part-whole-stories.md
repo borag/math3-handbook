@@ -34,26 +34,26 @@ Bu kural, Bölüm 10'daki bölmedir: sayı $p \div \frac{a}{b} = p \times \frac{
 
 ## Kalandan bütünü bulun
 
-Bazen hikâye geriye kalan parçayı verir. Lan'ın bazı boncukları var. Boncukların $\frac{3}{7}$'ü kırmızı, diğer 28 boncuk mavi. Lan'ın kaç boncuğu var?
+Bazen hikâye geriye kalan parçayı verir. Canan'ın bazı boncukları var. Boncukların $\frac{3}{7}$'ü kırmızı, diğer 28 boncuk mavi. Canan'ın kaç boncuğu var?
 
 7 birimlik bir şerit çizin ve kırmızı boncuklar için 3 birimi boyayın. Mavi boncuklar öteki 4 birimdir. Onların altına 28 yazın. @fig:fst-rest içindeki resme bakın.
 
 ::: figure fig:fst-rest {fig=s5-story-rest width=0.9}
-Lan'ın boncukları, 7 eşit birim olarak. Boyalı 3 birim kırmızıdır. Öteki 4 birim 28 mavi boncuktur.
+Canan'ın boncukları, 7 eşit birim olarak. Boyalı 3 birim kırmızıdır. Öteki 4 birim 28 mavi boncuktur.
 :::
 
-Dört birim 28 boncuktur, bu yüzden 1 birim $28 \div 4 = 7$ boncuktur. Şerit 7 birimdir, bu yüzden Lan'ın $7 \times 7 = 49$ boncuğu vardır. Kontrol edin: 49'un $\frac{3}{7}$'ü 21 kırmızı boncuktur ve $49 - 21 = 28$ mavi boncuk kalır. Lan'ın 49 boncuğu var.
+Dört birim 28 boncuktur, bu yüzden 1 birim $28 \div 4 = 7$ boncuktur. Şerit 7 birimdir, bu yüzden Canan'ın $7 \times 7 = 49$ boncuğu vardır. Kontrol edin: 49'un $\frac{3}{7}$'ü 21 kırmızı boncuktur ve $49 - 21 = 28$ mavi boncuk kalır. Canan'ın 49 boncuğu var.
 
 ::: pitfall pit:fst-wrong-part (Sayı hangi parçadır?)
-Lan'ın boncukları hikâyesinde 28, kırmızı parça değil mavi parçadır. Mavi parça boncukların $\frac{4}{7}$'üdür. 28'i 3 kırmızı birimin altına yazarsanız cevap yanlış olur. Bir şeride sayı yazmadan önce sorun: bu sayı hangi birimlere ait?
+Canan'ın boncukları hikâyesinde 28, kırmızı parça değil mavi parçadır. Mavi parça boncukların $\frac{4}{7}$'üdür. 28'i 3 kırmızı birimin altına yazarsanız cevap yanlış olur. Bir şeride sayı yazmadan önce sorun: bu sayı hangi birimlere ait?
 :::
 
 ::: example ex:fst-time (Bir saatin bir parçası)
-Ben ödevini 45 dakika yaptı. Bu bir saatin $\frac{3}{4}$'üdür. Bunu bir şeritle kontrol edin. Bir saat 60 dakikadır. 60 dakika için 4 birimlik bir şeritte her birim 15 dakikadır. Üç birim 45 dakikadır. Demek ki 45 dakika bir saatin $\frac{3}{4}$'üdür.
+Eren ödevini 45 dakika yaptı. Bu bir saatin $\frac{3}{4}$'üdür. Bunu bir şeritle kontrol edin. Bir saat 60 dakikadır. 60 dakika için 4 birimlik bir şeritte her birim 15 dakikadır. Üç birim 45 dakikadır. Demek ki 45 dakika bir saatin $\frac{3}{4}$'üdür.
 :::
 
 ::: check chk:fst-part-whole
-1. Ben kitabının $\frac{3}{5}$'ünü okudu. 60 sayfa okudu. Kitapta kaç sayfa var?
+1. Eren kitabının $\frac{3}{5}$'ünü okudu. 60 sayfa okudu. Kitapta kaç sayfa var?
 2. Bir parktaki ağaçların $\frac{1}{4}$'i yaşlıdır. Öteki 36 ağaç gençtir. Parkta kaç ağaç var?
 3. @prop:fst-whole-from-part kuralını kullanın: bir sayının $\frac{5}{6}$'i 40'tır. Bu sayı kaçtır?
 :::

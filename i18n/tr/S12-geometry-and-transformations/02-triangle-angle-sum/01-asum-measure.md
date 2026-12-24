@@ -10,7 +10,7 @@ S7'de bir üçgenin açılarının toplamının $180^\circ$ olduğunu öğrendin
 
 ## S7'den üç yol
 
-Birincisi, ölçtünüz. Lan, Ben ve Kim üç üçgenin açılarını ölçtü ve $178^\circ$, $181^\circ$ ve $180^\circ$ toplamlarını buldu. İkincisi, kâğıttan bir üçgenin üç köşesini yırtıp yan yana koydunuz. Köşeler bir doğru açıyı doldurdu (@fig:prot-tear). Üçüncüsü, bir köşeden karşı kenara paralel bir doğru çizdiniz ve iki Z şekli gördünüz (@fig:prot-parallel).
+Birincisi, ölçtünüz. Canan, Eren ve Kim üç üçgenin açılarını ölçtü ve $178^\circ$, $181^\circ$ ve $180^\circ$ toplamlarını buldu. İkincisi, kâğıttan bir üçgenin üç köşesini yırtıp yan yana koydunuz. Köşeler bir doğru açıyı doldurdu (@fig:prot-tear). Üçüncüsü, bir köşeden karşı kenara paralel bir doğru çizdiniz ve iki Z şekli gördünüz (@fig:prot-parallel).
 
 İlk iki yol birer denemedir. Bir deneme, bir ifadenin yanlış olduğunu gösterebilir ama bir ifadenin her üçgen için doğru olduğunu gösteremez.
 
@@ -19,7 +19,7 @@ Birincisi, ölçtünüz. Lan, Ben ve Kim üç üçgenin açılarını ölçtü v
 - Yırtılan köşeler hiçbir zaman tam oturmaz ve göz, yarım derecelik bir boşluğu göremez.
 
 ::: example ex:asum-measure-error (Hiçbir şey söylemeyen bir ölçüm)
-Ben bir üçgen çizer ve $47^\circ$, $71^\circ$ ve $63^\circ$ ölçer. Toplam $181^\circ$ olur. Üçgeninin açılarının toplamının $181^\circ$ olduğunu söyleyebilir mi?
+Eren bir üçgen çizer ve $47^\circ$, $71^\circ$ ve $63^\circ$ ölçer. Toplam $181^\circ$ olur. Üçgeninin açılarının toplamının $181^\circ$ olduğunu söyleyebilir mi?
 
 Hayır. Her okuma, iki yönde de bir dereceye kadar şaşabilir. Bu yüzden gerçek toplam $178^\circ$ ile $184^\circ$ arasında bir yerdedir. Ölçümü $180^\circ$ ile de uyuşur, $181^\circ$ ile de. Bir ölçüm, birbirine bu kadar yakın iki sayı arasında hiçbir zaman karar veremez.
 :::
@@ -49,7 +49,7 @@ S7'deki üçüncü yol bir deneme değil, bir gerekçeydi. Ama üç bilgiyi ispa
 Bölüm 1, birinci bilgiyi @thm:apl-one-parallel olarak, ikinci bilgiyi @thm:apl-alternate olarak ispatladı. İkisi de paralel doğruların temel bilgisinden çıkar. Üçüncü bilgi, noktaların konumlarıyla ilgili bir bilgidir ve biz onu şekilden okuruz. Bu kitapta konumla ilgili böyle bilgileri, şekil gösterdiği sürece kabul ederiz. S16 Öklid Geometrisi bunları aksiyomlardan ispatlar.
 
 ::: check chk:asum-measure
-1. Lan bir üçgenin açılarını $62^\circ$, $59^\circ$ ve $61^\circ$ ölçüyor. Şöyle diyor: “Toplam $182^\circ$, yani bu üçgen bir istisna.” Ona ne dersiniz?
+1. Canan bir üçgenin açılarını $62^\circ$, $59^\circ$ ve $61^\circ$ ölçüyor. Şöyle diyor: “Toplam $182^\circ$, yani bu üçgen bir istisna.” Ona ne dersiniz?
 2. Kim 50 kâğıt üçgenin köşelerini yırtıyor ve köşeler her seferinde bir doğru üzerine oturuyor. Bu, bir üçgenin açı toplamını ispatlar mı? Nedenini söyleyin.
 3. Bir top üzerindeki bir üçgenin iki dik açısı var. Üçüncü açısı $0^\circ$ mi? @fig:asum-ball ile cevaplayın.
 :::

@@ -52,16 +52,16 @@ Kural da aynı şeyi söyler: $2 \times 4 = 4 \times 2$ ve $3 \times 5 = 5 \time
 
 ## Bir kurdele parçası
 
-Lan'ın $\frac{3}{4}$ m kurdelesi var. Bunun $\frac{2}{3}$ kadarını bir hediye için kullanıyor. Bu kaç metre eder? @fig:mul-ribbon içindeki resme bakın. Metre 4 tane dörtte bire ayrılmıştır ve Lan'ın bunlardan 3'ü var. 3 tane dörtte birin üçte ikisi 2 tane dörtte birdir.
+Canan'ın $\frac{3}{4}$ m kurdelesi var. Bunun $\frac{2}{3}$ kadarını bir hediye için kullanıyor. Bu kaç metre eder? @fig:mul-ribbon içindeki resme bakın. Metre 4 tane dörtte bire ayrılmıştır ve Canan'ın bunlardan 3'ü var. 3 tane dörtte birin üçte ikisi 2 tane dörtte birdir.
 
 ::: figure fig:mul-ribbon {fig=s5-mul-ribbon width=0.95}
-Dörtte birlere ayrılmış bir metre. Lan'ın kurdelesi boyalı 3 parçadır. Bunun üçte ikisi, yani taralı 2 parça, $\frac{1}{2}$ m'dir.
+Dörtte birlere ayrılmış bir metre. Canan'ın kurdelesi boyalı 3 parçadır. Bunun üçte ikisi, yani taralı 2 parça, $\frac{1}{2}$ m'dir.
 :::
 
 Demek ki $\frac{2}{4} = \frac{1}{2}$ m kullanır. Kuralla: $\frac{2}{3} \times \frac{3}{4} = \frac{6}{12} = \frac{1}{2}$. Resim de kural da aynı cevabı verir.
 
 ::: example ex:mul-garden (Bir bahçe tarhı)
-Bir bahçe 1 m'ye 1 m'lik bir karedir. Ben, uzunluğu $\frac{3}{5}$ m ve genişliği $\frac{1}{2}$ m olan bir bölüme fasulye ekiyor. Fasulye bölümünün alanı nedir? Alan, $\frac{3}{5} \times \frac{1}{2} = \frac{3}{10}$ metrekaredir.
+Bir bahçe 1 m'ye 1 m'lik bir karedir. Eren, uzunluğu $\frac{3}{5}$ m ve genişliği $\frac{1}{2}$ m olan bir bölüme fasulye ekiyor. Fasulye bölümünün alanı nedir? Alan, $\frac{3}{5} \times \frac{1}{2} = \frac{3}{10}$ metrekaredir.
 :::
 
 ::: pitfall pit:mul-common-denominator (Ortak payda gerekmez)

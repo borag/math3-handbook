@@ -99,7 +99,7 @@ Mai'nin hesabında 25 var. 40 ödüyor, 10 alıyor, 15 ödüyor ve 30 alıyor. H
 :::
 
 ::: exercise exr:iad-golf {level=2}
-Golfte skor, çoğunlukla par adı verilen sabit bir sayıya göre fazla veya eksik vuruş sayısı olarak verilir. Ben'in beş delikteki skorları $-1$, $+2$, $0$, $-3$ ve $+1$. Beş delikteki toplam skoru nedir? Parın üstünde mi, altında mı?
+Golfte skor, çoğunlukla par adı verilen sabit bir sayıya göre fazla veya eksik vuruş sayısı olarak verilir. Eren'in beş delikteki skorları $-1$, $+2$, $0$, $-3$ ve $+1$. Beş delikteki toplam skoru nedir? Parın üstünde mi, altında mı?
 :::
 
 ::: exercise exr:iad-pairs {level=2}

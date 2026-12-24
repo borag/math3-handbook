@@ -51,11 +51,11 @@ $$ \binom{52}{5} - \binom{48}{5} = 2\,598\,960 - 1\,712\,304 = 886\,656 $$
 elde en az bir as vardır.
 
 ::: pitfall pit:inx-double (Önce bir as)
-Lan, en az bir as içeren elleri başka bir yolla sayıyor. “Önce bir ası 4 yolla seçin. Sonra diğer 4 kartı kalan 51 karttan $\binom{51}{4} = 249\,900$ yolla seçin. Böylece $4 \cdot 249\,900 = 999\,600$ el vardır.” Cevabı çok büyük. Maça ası, kupa ası ve sinek 2, 3 ve 4'ten oluşan eli düşünün. Lan'ın yöntemi bu eli iki kez oluşturur: bir kez maça asını ilk as alarak, bir kez de kupa asını ilk as alarak. @fig:inx-aces bu iki yolu gösteriyor. Üç as içeren bir el üç kez, dört as içeren bir el dört kez gelir.
+Canan, en az bir as içeren elleri başka bir yolla sayıyor. “Önce bir ası 4 yolla seçin. Sonra diğer 4 kartı kalan 51 karttan $\binom{51}{4} = 249\,900$ yolla seçin. Böylece $4 \cdot 249\,900 = 999\,600$ el vardır.” Cevabı çok büyük. Maça ası, kupa ası ve sinek 2, 3 ve 4'ten oluşan eli düşünün. Canan'ın yöntemi bu eli iki kez oluşturur: bir kez maça asını ilk as alarak, bir kez de kupa asını ilk as alarak. @fig:inx-aces bu iki yolu gösteriyor. Üç as içeren bir el üç kez, dört as içeren bir el dört kez gelir.
 :::
 
 ::: figure fig:inx-aces {fig=s21-inx-aces width=0.9}
-Lan'ın yöntemi aynı eli iki yolla oluşturur. Üstte ilk as maça asıdır ve kupa ası diğer 4 kartın arasındadır. Altta ilk as kupa asıdır. İki seçim tek bir el verir.
+Canan'ın yöntemi aynı eli iki yolla oluşturur. Üstte ilk as maça asıdır ve kupa ası diğer 4 kartın arasındadır. Altta ilk as kupa asıdır. İki seçim tek bir el verir.
 :::
 
 Bu Dikkat kutusu, bir sayma yöntemini kontrol etmenin yolunu gösterir: yöntemin iki yolla oluşturduğu bir nesne bulun. Böyle bir nesne varsa yöntem fazla sayıyor demektir. İki çare vardır. Birinci çare, yukarıdaki gibi tümleyen yoluyla saymaktır. İkinci çare, nesneleri her nesne tam olarak bir grupta olacak biçimde gruplara ayırmak ve grupların sayılarını toplamaktır. Asların durumunda gruplar, tam olarak 1, 2, 3 ve 4 as içeren ellerdir. Tam olarak $k$ as içeren bir elde 4 as arasından $k$ as ve öbür 48 kart arasından $5 - k$ kart vardır, bu yüzden [[multiplication-principle]] gereğince $\binom{4}{k}\binom{48}{5-k}$ el vardır.
@@ -68,7 +68,7 @@ Bu Dikkat kutusu, bir sayma yöntemini kontrol etmenin yolunu gösterir: yöntem
 | 4 | $\binom{4}{4}\binom{48}{1} = 1 \cdot 48 = 48$ |
 | Toplam | $886\,656$ |
 
-İki çare, olması gerektiği gibi aynı sayıyı verir. Lan'ın sayımı $999\,600 - 886\,656 = 112\,944$ kadar fazladır. @exr:inx-lan bu farkı açıklıyor.
+İki çare, olması gerektiği gibi aynı sayıyı verir. Canan'ın sayımı $999\,600 - 886\,656 = 112\,944$ kadar fazladır. @exr:inx-lan bu farkı açıklıyor.
 
 ::: check chk:inx-complement
 1. 0000'dan 9999'a kadar 4 rakamlı kodların kaçında en az bir rakam 0 ya da 1'dir?

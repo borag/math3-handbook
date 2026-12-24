@@ -73,7 +73,7 @@ On ikide birlerle: $\frac{10}{12}$, $\frac{4}{12}$, $\frac{6}{12}$, $\frac{7}{12
 :::
 
 ::: solution exr:cmp-pizza-story
-24'ü kullanın: $\frac{3}{8} = \frac{9}{24}$ ve $\frac{1}{3} = \frac{8}{24}$. Lan daha fazla yer, bir pizzanın $\frac{1}{24}$ kadarı fazla.
+24'ü kullanın: $\frac{3}{8} = \frac{9}{24}$ ve $\frac{1}{3} = \frac{8}{24}$. Canan daha fazla yer, bir pizzanın $\frac{1}{24}$ kadarı fazla.
 :::
 
 ::: solution exr:cmp-ribbons

@@ -20,7 +20,7 @@ Tabaklardaki çilekler.
 
 2. 3 satırlı ve her satırı 6 noktalı bir dizilim çizin. Diziliminiz için iki çarpma yazın.
 3. (a) $6 \times 5$ (b) $9 \times 2$ (c) $7 \times 10$
-4. Ben, $3 \times 9 = 27$ olduğunu biliyor. $9 \times 3$ kaçtır? Saymadan nasıl bildiğinizi açıklayın.
+4. Eren, $3 \times 9 = 27$ olduğunu biliyor. $9 \times 3$ kaçtır? Saymadan nasıl bildiğinizi açıklayın.
 5. (a) $7 \times 8$ (b) $9 \times 6$ (c) $4 \times 7$ (d) $6 \times 6$
 6. 24 şeker 4 çocuk arasında eşit olarak paylaşılıyor. Her çocuk kaç şeker alır? Bunun için bir bölme yazın.
 7. (a) $35 \div 7$ (b) $48 \div 8$ (c) $0 \div 5$
@@ -40,8 +40,8 @@ Kareli kâğıt üzerinde bir şekil.
 Bir okulun çocuklarının seçtiği sporlar.
 :::
 
-14. Ben 3 uçurtma alıyor. Her uçurtma 9 tutuyor. Ben 50'lik bir kâğıt parayla ödüyor. Ne kadar para üstü alır?
-15. Ben'in 7 bilyesi var. Kim'in bilye sayısı Ben'inkinin 4 katı. İkisinin birlikte kaç bilyesi var?
+14. Eren 3 uçurtma alıyor. Her uçurtma 9 tutuyor. Eren 50'lik bir kâğıt parayla ödüyor. Ne kadar para üstü alır?
+15. Eren'in 7 bilyesi var. Kim'in bilye sayısı Eren'inkinin 4 katı. İkisinin birlikte kaç bilyesi var?
 
 ## Nasıl geçti?
 

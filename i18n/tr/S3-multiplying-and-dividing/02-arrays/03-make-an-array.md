@@ -23,23 +23,23 @@ Bir dizilimde her satır doludur. Satırları tek tek doldurun. Pullar bir satı
 :::
 
 ::: example ex:arr-seven (Yedi sayma pulu)
-Lan 7 pulluk bir dizilim yapmayı deniyor. 2'şerli satırlar: 2, 4, 6 ve 1 pul artıyor. 3'erli satırlar: 3, 6 ve 1 pul artıyor. 4'erli, 5'erli ya da 6'şarlı satırlarda: bir satır doluyor ve kalanlar bir satırı doldurmuyor. Yalnızca 7'lik 1 satır olur. 7 gibi bazı sayılar yalnızca tek bir uzun satır oluşturur.
+Canan 7 pulluk bir dizilim yapmayı deniyor. 2'şerli satırlar: 2, 4, 6 ve 1 pul artıyor. 3'erli satırlar: 3, 6 ve 1 pul artıyor. 4'erli, 5'erli ya da 6'şarlı satırlarda: bir satır doluyor ve kalanlar bir satırı doldurmuyor. Yalnızca 7'lik 1 satır olur. 7 gibi bazı sayılar yalnızca tek bir uzun satır oluşturur.
 :::
 
 ::: pitfall pit:arr-last-row (Kısa kalan son satır)
-Ben 10 pulu 3'erli satırlara koyuyor: 3, 3, 3 ve 1. “3'erli 4 satır” diyor. Ama son satırda yalnızca 1 pul var, bu yüzden bu bir dizilim değildir. 3'erli dört dolu satır için 12 pul gerekir.
+Eren 10 pulu 3'erli satırlara koyuyor: 3, 3, 3 ve 1. “3'erli 4 satır” diyor. Ama son satırda yalnızca 1 pul var, bu yüzden bu bir dizilim değildir. 3'erli dört dolu satır için 12 pul gerekir.
 :::
 
 ## Oyun: Dizilim ustası
 
-İki oyunculu bir oyun. Bir zar, kareli kâğıt ve iki kalem gerekir. Her oyuncu zarı iki kez atar. İlk atış satır sayısıdır, ikinci atış her satırdaki sayıdır. Dizilimini kâğıda çizin ve çarpmasını yazın. Daha çok karesi olan oyuncu turu kazanır. @fig:arr-game bir turu gösteriyor: Lan 3 ve 4 atıyor, Ben 2 ve 5 atıyor.
+İki oyunculu bir oyun. Bir zar, kareli kâğıt ve iki kalem gerekir. Her oyuncu zarı iki kez atar. İlk atış satır sayısıdır, ikinci atış her satırdaki sayıdır. Dizilimini kâğıda çizin ve çarpmasını yazın. Daha çok karesi olan oyuncu turu kazanır. @fig:arr-game bir turu gösteriyor: Canan 3 ve 4 atıyor, Eren 2 ve 5 atıyor.
 
 ::: figure fig:arr-game {fig=s3-arr-game width=1}
-Dizilim ustası oyununun bir turu: (a) Lan'ın attığı 3 ve 4, $3 \times 4 = 12$ kare verir; (b) Ben'in attığı 2 ve 5, $2 \times 5 = 10$ kare verir. Turu Lan kazanır.
+Dizilim ustası oyununun bir turu: (a) Canan'ın attığı 3 ve 4, $3 \times 4 = 12$ kare verir; (b) Eren'in attığı 2 ve 5, $2 \times 5 = 10$ kare verir. Turu Canan kazanır.
 :::
 
 ::: check chk:arr-make
 1. 10 pulluk bir dizilimi 2 satırla yapabilir misiniz? 3 satırla?
 2. 8 pulluk iki dizilim bulun.
-3. Lan'ın 6 pulu var. Yapabileceği bütün dizilimleri yazın.
+3. Canan'ın 6 pulu var. Yapabileceği bütün dizilimleri yazın.
 :::

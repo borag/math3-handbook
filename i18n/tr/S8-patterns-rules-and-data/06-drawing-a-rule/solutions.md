@@ -77,7 +77,7 @@ $(3, 12)$ noktasında kesişirler. Girdi 5 için $4n$ 20, $2n + 6$ ise 16 verir,
 :::
 
 ::: solution exr:drw-down
-Tablo 12, 10, 8, 6, 4, 2 ve 0 bardaktır. Doğru sağa doğru iner, her gün için 2. Noktaları ayrı bırakın: tablo her günün sonundaki bardak sayısını verir ve Ben'in günün hangi anında içtiğini bilmiyoruz.
+Tablo 12, 10, 8, 6, 4, 2 ve 0 bardaktır. Doğru sağa doğru iner, her gün için 2. Noktaları ayrı bırakın: tablo her günün sonundaki bardak sayısını verir ve Eren'in günün hangi anında içtiğini bilmiyoruz.
 :::
 
 ::: solution exr:drw-phone

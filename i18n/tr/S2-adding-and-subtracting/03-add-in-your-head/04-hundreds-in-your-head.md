@@ -39,7 +39,7 @@ $530 - 60$. Bu, 53 onluktan 6 onluk çıkarmaktır, yani 47 onluk. $530 - 60 = 4
 :::
 
 ::: pitfall pit:head-twelve-tens
-Ben $470 + 50$ işlemini yapıyor ve 4120 yazıyor. 12 onluğu onlar basamağına yazıyor. Ama bir basamağa yalnızca bir rakam yazılır. 12 onluk, 1 yüzlük ve 2 onluktur. Yani cevap 520'dir.
+Eren $470 + 50$ işlemini yapıyor ve 4120 yazıyor. 12 onluğu onlar basamağına yazıyor. Ama bir basamağa yalnızca bir rakam yazılır. 12 onluk, 1 yüzlük ve 2 onluktur. Yani cevap 520'dir.
 :::
 
 ::: check chk:head-hundreds

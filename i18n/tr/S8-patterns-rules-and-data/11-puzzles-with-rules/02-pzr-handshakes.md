@@ -33,7 +33,7 @@ $n$ kişinin her biri $n - 1$ el sıkar. Bu, $n \times (n - 1)$ el sıkma eder. 
 :::
 
 ::: pitfall pit:pzr-twice (Her el sıkışma iki kez sayılır)
-Ben şöyle diyor: “5 kişinin her biri 4 el sıkıyor, yani 20 el sıkışma olur.” Ama Kim Lan'la el sıkıştığında bu tek bir el sıkışmadır. Ben onu bir kez Kim için, bir kez de Lan için saydı. 10 bulmak için 20'yi ikiye bölün.
+Eren şöyle diyor: “5 kişinin her biri 4 el sıkıyor, yani 20 el sıkışma olur.” Ama Kim Canan'la el sıkıştığında bu tek bir el sıkışmadır. Eren onu bir kez Kim için, bir kez de Canan için saydı. 10 bulmak için 20'yi ikiye bölün.
 :::
 
 ::: check chk:pzr-handshakes

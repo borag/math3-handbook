@@ -9,7 +9,7 @@ reviewed_by: ""
 ::: answer chk:metric-tens
 1. 1 m, 10 dm'dir. 1 dm, 10 cm'dir. 1 m, 1000 mm'dir.
 2. 2.46 m.
-3. 3.5 m, 3 m ve 5 dm'dir, bu da 3 m ve 50 cm eder. Lan'ın 0 dm'si var, bu yüzden onda bir basamağı 0'dır: 3 m ve 5 cm, 3.05 m'dir.
+3. 3.5 m, 3 m ve 5 dm'dir, bu da 3 m ve 50 cm eder. Canan'ın 0 dm'si var, bu yüzden onda bir basamağı 0'dır: 3 m ve 5 cm, 3.05 m'dir.
 :::
 
 ::: answer chk:metric-ruler

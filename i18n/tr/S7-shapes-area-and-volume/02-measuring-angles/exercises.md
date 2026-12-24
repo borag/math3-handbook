@@ -51,7 +51,7 @@ $300^\circ$'lik ve $215^\circ$'lik birer içbükey açı çizin. Her biri için 
 :::
 
 ::: exercise exr:prot-ben-reads {level=2}
-Ben bir açıyı ölçüyor ve $145^\circ$ yazıyor. Açı, bir sayfanın köşesinden daha küçük görünüyor. Ne yanlış gitti? Gerçek açı kaç derecedir?
+Eren bir açıyı ölçüyor ve $145^\circ$ yazıyor. Açı, bir sayfanın köşesinden daha küçük görünüyor. Ne yanlış gitti? Gerçek açı kaç derecedir?
 :::
 
 ::: exercise exr:prot-compass {level=2}
@@ -63,7 +63,7 @@ Dört kenarlı bir şeklin üç açısı $80^\circ$, $95^\circ$ ve $110^\circ$'d
 :::
 
 ::: exercise exr:prot-impossible {level=2}
-Lan, açıları $100^\circ$, $50^\circ$ ve $40^\circ$ olan bir üçgen çizdiğini söylüyor. Bu mümkün müdür? Nedenini söyleyin.
+Canan, açıları $100^\circ$, $50^\circ$ ve $40^\circ$ olan bir üçgen çizdiğini söylüyor. Bu mümkün müdür? Nedenini söyleyin.
 :::
 
 ::: exercise exr:prot-six-sides {level=3}

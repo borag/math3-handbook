@@ -95,7 +95,7 @@ $ABCD$ paralelkenarının üç köşesi $A = (1, 2)$, $B = (4, 3)$ ve $C = (6, 7
 :::
 
 ::: exercise exr:ppl-error {level=2}
-Lan şöyle yazıyor: “$(2, 3)$ noktasından geçen ve $y = 4x - 1$ doğrusuna dik olan doğru $y = -4x + 11$ doğrusudur.” Lan'ın doğrusunu eğimlerin çarpımıyla kontrol edin, hatasını bulun ve doğru olan doğruyu yazın.
+Canan şöyle yazıyor: “$(2, 3)$ noktasından geçen ve $y = 4x - 1$ doğrusuna dik olan doğru $y = -4x + 11$ doğrusudur.” Canan'ın doğrusunu eğimlerin çarpımıyla kontrol edin, hatasını bulun ve doğru olan doğruyu yazın.
 :::
 
 ::: exercise exr:ppl-altitude {level=2}

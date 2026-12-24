@@ -30,7 +30,7 @@ Her bölüm bir soruyla, büyük bir resimle, hedeflerle ve bir şeyi unuttuysan
 
 - Örnek: adım adım çözülmüş bir problem. Adımları bir kartla kapatın, problemi deneyin, sonra bakın.
 - Önerme: her zaman doğru olan bir kural. Ardından gelen “İspat (Neden işe yarar)” kutusu nedenini verir ve çoğu zaman kesip oynatabileceğiniz bir resim kullanır.
-- Dikkat: pek çok öğrencinin yaptığı bir hata. S5 ve S6'dan tanıdığınız üç arkadaş Lan, Ben ve Kim bu hatalardan bazılarını yapar. Neyin yanlış gittiğini ve nasıl düzeltileceğini söyleyin.
+- Dikkat: pek çok öğrencinin yaptığı bir hata. S5 ve S6'dan tanıdığınız üç arkadaş Canan, Eren ve Kim bu hatalardan bazılarını yapar. Neyin yanlış gittiğini ve nasıl düzeltileceğini söyleyin.
 - Kendinizi sınayın: bir kısmın sonundaki sorular. Cevapları bölümün sonundadır.
 
 Her bölümde ayrıca bir oyun ve eski zamanlardaki şekiller hakkında bir “Biliyor musunuz?” kutusu vardır. Bölüm bir özet, alıştırmalar ve “Konuşalım” ile biter. Bir yıldız ★ kolay bir alıştırmayı, iki yıldız ★★ daha zor bir alıştırmayı, üç yıldız ★★★ bir bilmeceyi gösterir. Çözümler kitabın sonundadır.

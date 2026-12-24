@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in @fig:rep-opening içindeki uzun bölmesine yeniden bakın. İlk adımda 1 birlik 10 onda birdir ve 10 onda biri 3'e paylaştırınca herkese 3 onda bir düşer, 1 onda bir artar. Artan 1 onda bir, 10 yüzde birdir. Bunları 3'e paylaştırınca herkese 3 yüzde bir düşer, 1 yüzde bir artar. Her adım 10 ile başlar ve 1 kalanla biter.
+Eren'in @fig:rep-opening içindeki uzun bölmesine yeniden bakın. İlk adımda 1 birlik 10 onda birdir ve 10 onda biri 3'e paylaştırınca herkese 3 onda bir düşer, 1 onda bir artar. Artan 1 onda bir, 10 yüzde birdir. Bunları 3'e paylaştırınca herkese 3 yüzde bir düşer, 1 yüzde bir artar. Her adım 10 ile başlar ve 1 kalanla biter.
 
 ## Bir yüzlük kareyi paylaştırın
 

@@ -32,7 +32,7 @@ reviewed_by: ""
 
 ::: answer chk:dmul-estimate
 1. Çarpım $6 \times 2 = 12$ ile $7 \times 3 = 21$ arasındadır. $67 \times 23 = 1541$, bu yüzden $6.7 \times 2.3 = 15.41$.
-2. 0.9, 1'den küçüktür, bu yüzden çarpım 52'den biraz küçüktür. Ben'in 468 cevabı çok büyüktür. Noktayı unutmuş: $0.9 \times 52 = 46.8$.
+2. 0.9, 1'den küçüktür, bu yüzden çarpım 52'den biraz küçüktür. Eren'in 468 cevabı çok büyüktür. Noktayı unutmuş: $0.9 \times 52 = 46.8$.
 3. 5 tahta $5 \times 2.4 = 12$ m uzunluğundadır. Tahtanın yarısı $0.5 \times 2.4 = 1.2$ m uzunluğundadır.
 :::
 
@@ -65,7 +65,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:dmul-find-error
-Ben yanlış yapmış. $12 \times 3 = 36$ ve çarpımda noktadan sonra 2 rakam olmalı, bu yüzden $1.2 \times 0.3 = 0.36$. Onun cevabı 1.2'den büyük, oysa 0.3, 1'den küçüktür. Lan haklı: $0.5 \times 0.6 = 0.30 = 0.3$ ve bu, 0.6'nın yarısıdır. Kim yanlış yapmış. Saymadan önce $25 \times 12 = 300$ çarpımının sıfırlarını atmış. Çarpım 3.00, yani 3'tür.
+Eren yanlış yapmış. $12 \times 3 = 36$ ve çarpımda noktadan sonra 2 rakam olmalı, bu yüzden $1.2 \times 0.3 = 0.36$. Onun cevabı 1.2'den büyük, oysa 0.3, 1'den küçüktür. Canan haklı: $0.5 \times 0.6 = 0.30 = 0.3$ ve bu, 0.6'nın yarısıdır. Kim yanlış yapmış. Saymadan önce $25 \times 12 = 300$ çarpımının sıfırlarını atmış. Çarpım 3.00, yani 3'tür.
 :::
 
 ::: solution exr:dmul-estimate

@@ -45,7 +45,7 @@ Bloklarla $168 \div 7$. (a) Kim 1 yüzlüğü 10 onluğa çevirir, böylece 16 o
 :::
 
 ::: pitfall pit:ldiv-keep-the-rest (Artanı çevirin)
-Ben, 936'yı 6 tepsiye paylaştırıyor. Her tepsiye 1 yüzlük veriyor. Sonra artan 3 yüzlüğü bir kenara koyuyor ve yalnızca 936'nın 3 onluğunu paylaştırıyor. Ama 3 onluk 6 tepsi için çok azdır ve cevabı çok küçük çıkar. 3 yüzlük kendiliğinden yok olmaz: onları onluklara çevirin ve diğer onluklarla birlikte paylaştırın.
+Eren, 936'yı 6 tepsiye paylaştırıyor. Her tepsiye 1 yüzlük veriyor. Sonra artan 3 yüzlüğü bir kenara koyuyor ve yalnızca 936'nın 3 onluğunu paylaştırıyor. Ama 3 onluk 6 tepsi için çok azdır ve cevabı çok küçük çıkar. 3 yüzlük kendiliğinden yok olmaz: onları onluklara çevirin ve diğer onluklarla birlikte paylaştırın.
 :::
 
 ::: check chk:ldiv-share

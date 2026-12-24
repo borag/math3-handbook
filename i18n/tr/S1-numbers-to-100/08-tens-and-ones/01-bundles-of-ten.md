@@ -43,7 +43,7 @@ Onlukları saydıktan sonra tek çubukları ileriye doğru sayın. @fig:sticks-o
 :::
 
 ::: example ex:count-crayons (Boya kalemi kutuları)
-Her kutuda 10 boya kalemi var. Lan'ın 5 kutusu ve 2 tane daha boya kalemi var. Kutuları onar onar sayın: on, yirmi, otuz, kırk, elli. Sonra 2 ileriye doğru sayın: elli bir, elli iki. Lan'ın 52 boya kalemi var.
+Her kutuda 10 boya kalemi var. Canan'ın 5 kutusu ve 2 tane daha boya kalemi var. Kutuları onar onar sayın: on, yirmi, otuz, kırk, elli. Sonra 2 ileriye doğru sayın: elli bir, elli iki. Canan'ın 52 boya kalemi var.
 :::
 
 ::: check chk:bundles-of-ten

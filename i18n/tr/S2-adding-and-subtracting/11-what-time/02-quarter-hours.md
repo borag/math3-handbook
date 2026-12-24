@@ -27,7 +27,7 @@ Film 6 buçukta başlıyor. Şimdi saat 6'yı çeyrek geçiyor. Filme ne kadar v
 :::
 
 ::: pitfall pit:time-quarter-to-hour (Çeyrek kala hangi saate?)
-Ben, @fig:time-quarters içindeki (d) saatine bakıyor. Akrep 3 ile 4 arasında ve 4'e yakın. Ben şöyle diyor: “3'e çeyrek var.” Ama “çeyrek kala”, sıradaki saatin adını verir, yani saatin yaklaştığı saatin. Akrep 3'ü geçmiştir, bu yüzden sıradaki saat 4'tür. Saat 4'e çeyrek vardır.
+Eren, @fig:time-quarters içindeki (d) saatine bakıyor. Akrep 3 ile 4 arasında ve 4'e yakın. Eren şöyle diyor: “3'e çeyrek var.” Ama “çeyrek kala”, sıradaki saatin adını verir, yani saatin yaklaştığı saatin. Akrep 3'ü geçmiştir, bu yüzden sıradaki saat 4'tür. Saat 4'e çeyrek vardır.
 :::
 
 ::: check chk:time-quarters

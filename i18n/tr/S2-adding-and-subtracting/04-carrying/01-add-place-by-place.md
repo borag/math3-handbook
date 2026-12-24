@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın 34 deniz kabuğu var. Kim ona 25 kabuk veriyor. Lan'ın şimdi kaç kabuğu var? $34 + 25$ işlemini bulalım.
+Canan'ın 34 deniz kabuğu var. Kim ona 25 kabuk veriyor. Canan'ın şimdi kaç kabuğu var? $34 + 25$ işlemini bulalım.
 
 34'ü, @fig:carry-place-by-place (a) içindeki gibi 3 çubuk ve 4 küçük küple kurun. 25'i, (b) içindeki gibi 2 çubuk ve 5 küçük küple kurun. Sonra (c) içindeki gibi bir araya getirin. Çubukları çubukların, küçük küpleri küçük küplerin yanına koyun.
 
@@ -14,7 +14,7 @@ Lan'ın 34 deniz kabuğu var. Kim ona 25 kabuk veriyor. Lan'ın şimdi kaç kabu
 Bloklarla $34 + 25$. (a) 34, 3 çubuk ve 4 küçük küptür. (b) 25, 2 çubuk ve 5 küçük küptür (beyaz). (c) Birlikte 5 çubuk ve 9 küçük küp eder.
 :::
 
-Çubukları sayın: $3 + 2 = 5$ çubuk, yani 5 onluk. Küçük küpleri sayın: $4 + 5 = 9$ birlik. Böylece birlikte 5 onluk ve 9 birlik eder, bu da 59'dur. Lan'ın 59 kabuğu var ve $34 + 25 = 59$.
+Çubukları sayın: $3 + 2 = 5$ çubuk, yani 5 onluk. Küçük küpleri sayın: $4 + 5 = 9$ birlik. Böylece birlikte 5 onluk ve 9 birlik eder, bu da 59'dur. Canan'ın 59 kabuğu var ve $34 + 25 = 59$.
 
 Onlukları onluklarla, birlikleri birliklerle topladınız. Daha büyük sayıları da aynı yolla toplayabilirsiniz. $243 + 152$ için yüzlükleri yüzlüklerle, onlukları onluklarla, birlikleri birliklerle toplayın.
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdi $47 + 26$ işlemini, Ben'in çubuklarıyla yaptığı gibi bulun. 47 ve 26'yı bloklarla kurun ve bir araya getirin. @fig:carry-ten-steps (a) içindeki gibi 6 çubuk ve 13 küçük küp elde edersiniz. Cevap 6 onluk ve 13 birlik midir? Bu doğrudur ama henüz yazabileceğiniz bir sayı değildir. Bir basamağa yalnızca bir rakam yazılabilir ve bir rakam hiçbir zaman 9'dan büyük olmaz.
+Şimdi $47 + 26$ işlemini, Eren'in çubuklarıyla yaptığı gibi bulun. 47 ve 26'yı bloklarla kurun ve bir araya getirin. @fig:carry-ten-steps (a) içindeki gibi 6 çubuk ve 13 küçük küp elde edersiniz. Cevap 6 onluk ve 13 birlik midir? Bu doğrudur ama henüz yazabileceğiniz bir sayı değildir. Bir basamağa yalnızca bir rakam yazılabilir ve bir rakam hiçbir zaman 9'dan büyük olmaz.
 
 ::: figure fig:carry-ten-steps {fig=s2-carry-ten-steps width=1}
 Bloklarla $47 + 26$. (a) Bir arada: 6 çubuk ve 13 küçük küp. Kesikli çizgi küçük küplerden onunu çevreliyor. (b) On küçük küp şimdi bir çubuk (beyaz): 7 çubuk ve 3 küçük küp.
@@ -43,11 +43,11 @@ $36 + 44$ kaçtır? Birlikler: $6 + 4 = 10$. Bu 1 onluk ve 0 birliktir. Birler b
 :::
 
 ::: pitfall pit:carry-whole-thirteen (Birliklerin altına yalnızca birlikleri yazın)
-Ben, @fig:carry-pitfall (a) içindeki gibi $47 + 26 = 613$ yazıyor. Birlikler 13 ediyor ve o, 13'ün tamamını çizginin altına yazıyor. Sonra onluklar 6 ediyor ve 6'yı 13'ün önüne yazıyor. Ama 13 birler basamağına sığmaz: o 1 onluk ve 3 birliktir. Kim başka bir hata yapıyor, @fig:carry-pitfall (b) içindeki gibi. 3'ü yazıyor ama elde edilen onluğu unutuyor ve 63 buluyor. Şunu sorun: “Cevap makul mü?” 47 ve 26'nın ikisi de 50'den küçüktür, bu yüzden toplam 100'den küçüktür. Bu, 613'ü eler. 63 ise çok küçüktür. Onluklar $40 + 20 = 60$ verir, birlikler de $7 + 6$ verir ve bu 10'dan büyüktür. Demek ki toplam 70'ten büyüktür. Doğru cevap 73'tür.
+Eren, @fig:carry-pitfall (a) içindeki gibi $47 + 26 = 613$ yazıyor. Birlikler 13 ediyor ve o, 13'ün tamamını çizginin altına yazıyor. Sonra onluklar 6 ediyor ve 6'yı 13'ün önüne yazıyor. Ama 13 birler basamağına sığmaz: o 1 onluk ve 3 birliktir. Kim başka bir hata yapıyor, @fig:carry-pitfall (b) içindeki gibi. 3'ü yazıyor ama elde edilen onluğu unutuyor ve 63 buluyor. Şunu sorun: “Cevap makul mü?” 47 ve 26'nın ikisi de 50'den küçüktür, bu yüzden toplam 100'den küçüktür. Bu, 613'ü eler. 63 ise çok küçüktür. Onluklar $40 + 20 = 60$ verir, birlikler de $7 + 6$ verir ve bu 10'dan büyüktür. Demek ki toplam 70'ten büyüktür. Doğru cevap 73'tür.
 :::
 
 ::: figure fig:carry-pitfall {fig=s2-carry-pitfall width=0.55}
-$47 + 26$ için iki yanlış cevap. (a) Ben, 13'ün tamamını çizginin altına yazdı. (b) Kim, elde edilen onluğu unuttu.
+$47 + 26$ için iki yanlış cevap. (a) Eren, 13'ün tamamını çizginin altına yazdı. (b) Kim, elde edilen onluğu unuttu.
 :::
 
 ::: check chk:carry-ten

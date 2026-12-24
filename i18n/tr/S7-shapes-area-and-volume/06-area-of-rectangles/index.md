@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben'in büyükannesi küçük odasına yeni halı döşetmek istiyor. Dükkân, kenarı 50 cm olan kare halı karoları satıyor. Oda 3 m uzunluğunda ve 2.5 m genişliğinde. “Kaç karo gerekiyor?” diye soruyor. Lan, Ben ve Kim zemini ölçüyor ve kareli kâğıda zeminin planını çiziyor. @fig:arect-opening içindeki resme bakın.
+Eren'in büyükannesi küçük odasına yeni halı döşetmek istiyor. Dükkân, kenarı 50 cm olan kare halı karoları satıyor. Oda 3 m uzunluğunda ve 2.5 m genişliğinde. “Kaç karo gerekiyor?” diye soruyor. Canan, Eren ve Kim zemini ölçüyor ve kareli kâğıda zeminin planını çiziyor. @fig:arect-opening içindeki resme bakın.
 
 ::: figure fig:arect-opening {fig=s7-arect-opening width=0.9}
 (a) Halı karolarıyla kaplı oda zemini, 3 m'ye 2.5 m. (b) 50 cm'lik dört karo, kenarı 1 m olan bir kare oluşturur.
 :::
 
-Kim uzun duvar boyunca sayıyor. Her karo yarım metre, bu yüzden 3 m için 6 karo gerekir. Ben kısa duvar boyunca sayıyor: 2.5 m için 5 karo gerekir. “Her sırada 6 karo olan 5 sıra var, yani 30 karo,” diyor Lan. Sonra Ben dört karoyu zeminde yan yana getiriyor. Karolar kenarı 1 m olan bir kare oluşturuyor. “Öyleyse 30 karo, kenarı 1 m olan $30 \div 4 = 7.5$ karenin kapladığı zemini kaplar,” diyor Ben. Kim iki uzunluğu çarpıyor: $3 \times 2.5 = 7.5$. Sayılar aynı çıkıyor.
+Kim uzun duvar boyunca sayıyor. Her karo yarım metre, bu yüzden 3 m için 6 karo gerekir. Eren kısa duvar boyunca sayıyor: 2.5 m için 5 karo gerekir. “Her sırada 6 karo olan 5 sıra var, yani 30 karo,” diyor Canan. Sonra Eren dört karoyu zeminde yan yana getiriyor. Karolar kenarı 1 m olan bir kare oluşturuyor. “Öyleyse 30 karo, kenarı 1 m olan $30 \div 4 = 7.5$ karenin kapladığı zemini kaplar,” diyor Eren. Kim iki uzunluğu çarpıyor: $3 \times 2.5 = 7.5$. Sayılar aynı çıkıyor.
 
 S3'te [[area|alanı]] bulmak için bir [[rectangle|dikdörtgeni]] kaplayan kareleri saydınız, sonra satır sayısını bir satırdaki kare sayısıyla çarptınız. Bu bölümde kenarlar ondalık sayı ya da kesir olduğunda da uzunluğu genişlikle çarpacaksınız. Zeminler, tarlalar ve ülkeler için daha büyük alan birimleri kullanacaksınız. Alandan eksik bir kenarı ve dikdörtgenlerden oluşan şekillerin alanını bulacaksınız. Sonunda, çevresinin uzunluğu aynı olan iki şeklin alanlarının farklı olabileceğini göreceksiniz.
 

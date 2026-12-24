@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-İşte sayılarla bir hikâye. “Lan'ın 52 kartı var. Bu sayı, Ben'in kart sayısından 17 fazla. Ben'in kaç kartı var?” Ben “fazla” sözcüğünü okuyor ve topluyor: $52 + 17 = 69$. Lan şöyle diyor: “Bu doğru olamaz. Benim kartlarım senden fazla, o hâlde senin 52'den az kartın var.”
+İşte sayılarla bir hikâye. “Canan'ın 52 kartı var. Bu sayı, Eren'in kart sayısından 17 fazla. Eren'in kaç kartı var?” Eren “fazla” sözcüğünü okuyor ve topluyor: $52 + 17 = 69$. Canan şöyle diyor: “Bu doğru olamaz. Benim kartlarım senden fazla, o hâlde senin 52'den az kartın var.”
 
 ::: figure fig:bar-opening {fig=s2-bar-opening width=1}
-(a) Lan'ın 52 kartı var, Ben'in de birkaç kartı var. (b) Hikâyenin şerit modeli. Lan'ın şeridi daha uzun. Kesikli parça, Lan'da olup Ben'de olmayan 17 karttır.
+(a) Canan'ın 52 kartı var, Eren'in de birkaç kartı var. (b) Hikâyenin şerit modeli. Canan'ın şeridi daha uzun. Kesikli parça, Canan'da olup Eren'de olmayan 17 karttır.
 :::
 
-Lan, @fig:bar-opening (b) içindeki gibi iki şeritli bir resim çiziyor. Lan'ın şeridi daha uzun, çünkü Lan'ın kartı daha fazla. Ben'in şeridi 17 daha kısa. Resim, Ben'in $52 - 17 = 35$ kartı olduğunu gösteriyor. “Fazla” gibi bir sözcük toplamanız gerektiğini söylemez. Hikâyenin resmi ne yapacağınızı söyler. Bu bölümde bu resmi, yani şerit modelini çizmeyi öğreneceksiniz.
+Canan, @fig:bar-opening (b) içindeki gibi iki şeritli bir resim çiziyor. Canan'ın şeridi daha uzun, çünkü Canan'ın kartı daha fazla. Eren'in şeridi 17 daha kısa. Resim, Eren'in $52 - 17 = 35$ kartı olduğunu gösteriyor. “Fazla” gibi bir sözcük toplamanız gerektiğini söylemez. Hikâyenin resmi ne yapacağınızı söyler. Bu bölümde bu resmi, yani şerit modelini çizmeyi öğreneceksiniz.
 
 ## Hedefler
 

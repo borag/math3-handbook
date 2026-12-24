@@ -51,7 +51,7 @@ Bir öğretmenin 23 sandalyesi var. Bunları, birden fazla sıra ve her sırada 
 :::
 
 ::: exercise exr:prime-ends-in-1 {level=2}
-Lan şöyle diyor: “10'dan büyük ve 1 ile biten her sayı asal sayıdır.” Onun yanıldığını gösteren bir sayı bulun.
+Canan şöyle diyor: “10'dan büyük ve 1 ile biten her sayı asal sayıdır.” Onun yanıldığını gösteren bir sayı bulun.
 :::
 
 ::: exercise exr:prime-gap-2 {level=2}

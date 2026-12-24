@@ -27,7 +27,7 @@ Bir zarın (a) 3, (b) 3'ten küçük bir sayı, (c) 7, (d) 1'den 6'ya kadar bir 
 :::
 
 ::: exercise exr:chc-fair {level=1}
-Bir zarla oynanan hangi oyunlar adildir? (a) Kim çift sayıda, Ben tek sayıda kazanır. (b) Kim 1 ya da 2'de, Ben 3, 4, 5 ya da 6'da kazanır. (c) Kim 6'da, Ben 1'de kazanır ve öteki sayılarda zarlar yeniden atılır.
+Bir zarla oynanan hangi oyunlar adildir? (a) Kim çift sayıda, Eren tek sayıda kazanır. (b) Kim 1 ya da 2'de, Eren 3, 4, 5 ya da 6'da kazanır. (c) Kim 6'da, Eren 1'de kazanır ve öteki sayılarda zarlar yeniden atılır.
 :::
 
 ::: exercise exr:chc-colour {level=2}
@@ -71,7 +71,7 @@ Bir torbada kırmızı ve mavi, toplam 12 pul var. Kırmızı çekme olabilirli�
 :::
 
 ::: exercise exr:chc-fair-two {level=3}
-İki zarın toplamı 6, 7 ya da 8 ise Kim kazanır. Öteki bütün toplamlarda Ben kazanır. Kim şöyle diyor: “Bende 3 toplam var, Ben'de 8, o hâlde oyun Ben için adil.” Oyun adil mi? Hangi çocuğun kazanma olabilirliği daha yüksek?
+İki zarın toplamı 6, 7 ya da 8 ise Kim kazanır. Öteki bütün toplamlarda Eren kazanır. Kim şöyle diyor: “Bende 3 toplam var, Eren'de 8, o hâlde oyun Eren için adil.” Oyun adil mi? Hangi çocuğun kazanma olabilirliği daha yüksek?
 :::
 
 ## Konuşalım

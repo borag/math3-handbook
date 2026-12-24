@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ben, Lan'ın uçurtmasının uzatılmış bir kare olduğunu söylediğinde haklı değildi. Ama çok da yanılmıyordu: kare bir deltoittir! Bu kısımda bir şeklin nasıl birçok ailenin üyesi olabildiğini göreceksiniz. Bir şeklin karşılıklı köşelerini birleştiren doğruları da çizeceksiniz.
+Eren, Canan'ın uçurtmasının uzatılmış bir kare olduğunu söylediğinde haklı değildi. Ama çok da yanılmıyordu: kare bir deltoittir! Bu kısımda bir şeklin nasıl birçok ailenin üyesi olabildiğini göreceksiniz. Bir şeklin karşılıklı köşelerini birleştiren doğruları da çizeceksiniz.
 
 ## Tek şekil, çok aile
 
@@ -45,12 +45,12 @@ Bir ABCD eşkenar dörtgeni alın. Dört kenarı eşittir; yani AB ve BC yan yan
 Öbür oklar kısadır. Bir paralelkenarın iki çift paralel kenarı vardır, yani en az bir çifti vardır: bu bir yamuktur. Bir yamuğun ve bir deltoidin dört kenarı vardır, bu yüzden dörtgendirler.
 
 ::: pitfall pit:shp-backwards (Oklar tek yöne gider)
-Her kare bir dikdörtgendir. Ama her dikdörtgen bir kare değildir: bir kitabın sayfasının dört dik açısı vardır ama kenarlarının hepsi eşit değildir. Aynı biçimde her eşkenar dörtgen bir deltoittir ama Lan'ın uçurtması bir eşkenar dörtgen değildir. Ağacın bir oku asla geri gitmez.
+Her kare bir dikdörtgendir. Ama her dikdörtgen bir kare değildir: bir kitabın sayfasının dört dik açısı vardır ama kenarlarının hepsi eşit değildir. Aynı biçimde her eşkenar dörtgen bir deltoittir ama Canan'ın uçurtması bir eşkenar dörtgen değildir. Ağacın bir oku asla geri gitmez.
 :::
 
 ## Köşegenler
 
-Bir çokgenin yan yana olmayan iki köşesini birleştiren doğru parçasına **köşegen** denir. Bir dörtgenin iki köşegeni vardır. Lan'ın uçurtmasının çapraz iki çubuğu köşegenleri boyunca uzanır. @fig:shp-diagonals beş dörtgenin köşegenlerini gösteriyor.
+Bir çokgenin yan yana olmayan iki köşesini birleştiren doğru parçasına **köşegen** denir. Bir dörtgenin iki köşegeni vardır. Canan'ın uçurtmasının çapraz iki çubuğu köşegenleri boyunca uzanır. @fig:shp-diagonals beş dörtgenin köşegenlerini gösteriyor.
 
 ::: figure fig:shp-diagonals {fig=s7-shp-diagonals width=0.9}
 Beş dörtgenin kesikli çizgiyle gösterilen köşegenleri. Çizgiler eşit yarımları, küçük bir kare ise köşegenlerin kesiştiği yerdeki dik açıyı gösterir.
@@ -89,7 +89,7 @@ Oyunun altı kartı: bir kare, bir dikdörtgen, bir eşkenar dörtgen, bir paral
 3. Her cevaptan sonra oyuncular uymayan kartları ters çevirir.
 4. Tek kart kalınca oyuncular onun adını söyler. Soruları sayın, sonra sıradaki oyuncu bir kart alsın. Bir kartı en az soruyla bulan oyuncu kazanır.
 
-Kim bir kart alır. Ben sorar: “Dik açısı var mı?” “Hayır.” “İki çift paralel kenarı var mı?” “Evet.” “Bütün kenarları eşit mi?” “Hayır.” “Bu paralelkenar, S kartı!” Ben'e üç soru yetti.
+Kim bir kart alır. Eren sorar: “Dik açısı var mı?” “Hayır.” “İki çift paralel kenarı var mı?” “Evet.” “Bütün kenarları eşit mi?” “Hayır.” “Bu paralelkenar, S kartı!” Eren'e üç soru yetti.
 
 ::: check chk:shp-family
 1. Her eşkenar dörtgen bir kare midir? Her kare bir eşkenar dörtgen midir?

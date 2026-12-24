@@ -29,7 +29,7 @@ Yelkovan saatteki bir sayıyı gösterdiğinde, saati kaç dakika geçtiğini o 
 :::
 
 ::: pitfall pit:time-number-not-minutes (Sayı dakika değildir)
-Lan yelkovanın 4'te olduğunu gördü ve “8'i 4 dakika geçiyor” dedi. Saatteki sayılar saatler içindir. Dakikalar için beşer beşer sayın: 4 burada 20 dakika demektir. Sayıları olduğu gibi yalnızca akrep okur.
+Canan yelkovanın 4'te olduğunu gördü ve “8'i 4 dakika geçiyor” dedi. Saatteki sayılar saatler içindir. Dakikalar için beşer beşer sayın: 4 burada 20 dakika demektir. Sayıları olduğu gibi yalnızca akrep okur.
 :::
 
 ::: check chk:time-minutes

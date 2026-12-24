@@ -51,7 +51,7 @@ Bir küpün üç uzunluğu da aynıdır. Ayrıtları $s$ olan bir küpün hacmi 
 @fig:cubv-room içindeki odanın hacmi $4 \times 3 \times 2.5 = 30\ \text{m}^3$'tür. Bu, @sec:cubv-cubic-units kısmındaki sayımın cevabıdır ve tek bir çarpmayla bulunur.
 
 ::: pitfall pit:cubv-mixed-units (Farklı birimlerdeki uzunluklar)
-Bir kutu 2 m uzunluğunda, 50 cm genişliğinde ve 30 cm yüksekliğinde. Ben $2 \times 50 \times 30 = 3000$ yazıyor. Bu, metreyle santimetreyi karıştırır. Önce bütün uzunlukları aynı birimle yazın. Santimetre cinsinden: $200 \times 50 \times 30 = 300\,000\ \text{cm}^3$. Metre cinsinden: $2 \times 0.5 \times 0.3 = 0.3\ \text{m}^3$. İki cevap da aynı hacimdir, çünkü $0.3 \times 1\,000\,000 = 300\,000$.
+Bir kutu 2 m uzunluğunda, 50 cm genişliğinde ve 30 cm yüksekliğinde. Eren $2 \times 50 \times 30 = 3000$ yazıyor. Bu, metreyle santimetreyi karıştırır. Önce bütün uzunlukları aynı birimle yazın. Santimetre cinsinden: $200 \times 50 \times 30 = 300\,000\ \text{cm}^3$. Metre cinsinden: $2 \times 0.5 \times 0.3 = 0.3\ \text{m}^3$. İki cevap da aynı hacimdir, çünkü $0.3 \times 1\,000\,000 = 300\,000$.
 :::
 
 ::: pitfall pit:cubv-add (Uzunlukları toplamak)

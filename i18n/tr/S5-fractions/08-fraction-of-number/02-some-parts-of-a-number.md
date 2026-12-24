@@ -58,5 +58,5 @@ Bazı okurlar 12'nin $\frac{2}{3}$ kadarını $12 \div 2 = 6$ diye bulur. Bu yol
 ::: check chk:of-some-parts
 1. 35'in $\frac{2}{5}$ kadarını bulun.
 2. 24'ün $\frac{3}{8}$ kadarını bulun.
-3. Lan'ın 18 bilyesi var. Bunların $\frac{2}{3}$ kadarını veriyor. Kaç bilyesi kalır?
+3. Canan'ın 18 bilyesi var. Bunların $\frac{2}{3}$ kadarını veriyor. Kaç bilyesi kalır?
 :::

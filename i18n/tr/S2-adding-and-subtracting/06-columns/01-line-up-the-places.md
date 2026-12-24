@@ -27,15 +27,15 @@ Her sayının son rakamı birler basamağındaki rakamdır. Ondan önceki rakam 
 Aynı kural bir fark için de geçerlidir. $528 - 6$ için 6'yı 8'in altına yazın. Birlikler: $8 - 6 = 2$. Onluklar ve yüzlükler olduğu gibi kalır. Demek ki $528 - 6 = 522$.
 
 ::: example ex:col-short-number (Üstte kısa bir sayı)
-Ben $54 + 382$ işlemini bulmak istiyor. 54'ü üste, 382'yi altına yazabilir ve 4'ü 2'nin üstüne getirebilir. Ya da 382'yi üste yazabilir. Bir toplamda sıra önemli değildir (@sec:any-order), bu yüzden ikisi de 436 verir. Çoğu kişi uzun sayıyı üste yazar, çünkü görmesi daha kolaydır. Bir farkta ise içinden çıkardığınız sayı üstte olmalıdır: $382 - 54$ için 382'yi üste yazın.
+Eren $54 + 382$ işlemini bulmak istiyor. 54'ü üste, 382'yi altına yazabilir ve 4'ü 2'nin üstüne getirebilir. Ya da 382'yi üste yazabilir. Bir toplamda sıra önemli değildir (@sec:any-order), bu yüzden ikisi de 436 verir. Çoğu kişi uzun sayıyı üste yazar, çünkü görmesi daha kolaydır. Bir farkta ise içinden çıkardığınız sayı üstte olmalıdır: $382 - 54$ için 382'yi üste yazın.
 :::
 
 ::: pitfall pit:col-zero-in-middle (Sıfırı koruyun)
-Lan panodan 307'yi kopyalıyor ama 37 yazıyor. 0, 307'nin onluğunun olmadığını gösterir ve 3'ü yüzler basamağında tutar (@sec:zero-keeps-a-place). 0 olmazsa 3 onlar basamağına kayar. Bu yüzden her rakamı kopyalayın, sıfırları da.
+Canan panodan 307'yi kopyalıyor ama 37 yazıyor. 0, 307'nin onluğunun olmadığını gösterir ve 3'ü yüzler basamağında tutar (@sec:zero-keeps-a-place). 0 olmazsa 3 onlar basamağına kayar. Bu yüzden her rakamı kopyalayın, sıfırları da.
 :::
 
 ::: check chk:col-line-up
 1. $506 + 73$ işlemini alt alta yazın ve toplamı bulun.
 2. $649 - 8$ işlemini alt alta yazın ve farkı bulun.
-3. Ben, 25'i 312'nin altına, 2'yi 3'ün altına gelecek biçimde yazıyor. Hangi toplamı buluyor? Doğru toplam nedir?
+3. Eren, 25'i 312'nin altına, 2'yi 3'ün altına gelecek biçimde yazıyor. Hangi toplamı buluyor? Doğru toplam nedir?
 :::

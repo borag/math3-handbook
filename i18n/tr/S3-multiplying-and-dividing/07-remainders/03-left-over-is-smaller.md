@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan 17 sayma pulunu 5'erli gruplara ayırıyor. 2 grup yapıyor ve “7 kaldı” diyor. @fig:rem-smaller ile gösterilen resme bakın. (a) kısmında, kalan 7 pulun içinde 5'li bir grup daha var. (b) kısmında Lan 3 grup yapıyor ve 2 pul kalıyor. Şimdi kalan pullarla 5'li bir grup yapılamıyor.
+Canan 17 sayma pulunu 5'erli gruplara ayırıyor. 2 grup yapıyor ve “7 kaldı” diyor. @fig:rem-smaller ile gösterilen resme bakın. (a) kısmında, kalan 7 pulun içinde 5'li bir grup daha var. (b) kısmında Canan 3 grup yapıyor ve 2 pul kalıyor. Şimdi kalan pullarla 5'li bir grup yapılamıyor.
 
 ::: figure fig:rem-smaller {fig=s3-rem-smaller width=0.9}
 5'erli gruplara ayrılan 17 pul: (a) 2 grup ve 7 kalan, işlem bitmemiştir; (b) 3 grup ve 2 kalan.
@@ -25,7 +25,7 @@ Geriye 5 ya da daha fazla pul kalsaydı, bir 5'li grup daha yapabilirdiniz. Bu y
 :::
 
 ::: pitfall pit:rem-too-big (Fazla büyük bir kalan)
-Ben $20 \div 6 = 2 \text{ kalan } 8$ yazıyor. Ama 8, 6'dan büyüktür, bu yüzden bir 6'lı grup daha yapılabilir. $3 \times 6 = 18$ ve 2 kalır: $20 \div 6 = 3 \text{ kalan } 2$.
+Eren $20 \div 6 = 2 \text{ kalan } 8$ yazıyor. Ama 8, 6'dan büyüktür, bu yüzden bir 6'lı grup daha yapılabilir. $3 \times 6 = 18$ ve 2 kalır: $20 \div 6 = 3 \text{ kalan } 2$.
 :::
 
 ::: check chk:rem-smaller

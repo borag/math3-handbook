@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Tom ve Lan çelik çubuk kesen iki makine çalıştırıyor. Makinelerin duyarlığı aynı mı? Her biri çubuklardan bir örneklem alır ve bir örneklem varyansı hesaplar. @thm:sdist-normal-sample gereğince her örneklem varyansı bir ki-kare değişkeninin katıdır ve ikisi bağımsızdır. Bağımsız iki ki-kare değişkeninin, her biri kendi serbestlik derecesine bölünerek alınan oranı, bu kısmın $F$ dağılımına sahiptir. Bölüm 11 ve 12 aynı oranı kullanır.
+Tom ve Canan çelik çubuk kesen iki makine çalıştırıyor. Makinelerin duyarlığı aynı mı? Her biri çubuklardan bir örneklem alır ve bir örneklem varyansı hesaplar. @thm:sdist-normal-sample gereğince her örneklem varyansı bir ki-kare değişkeninin katıdır ve ikisi bağımsızdır. Bağımsız iki ki-kare değişkeninin, her biri kendi serbestlik derecesine bölünerek alınan oranı, bu kısmın $F$ dağılımına sahiptir. Bölüm 11 ve 12 aynı oranı kullanır.
 
 ## Tanım ve yoğunluk
 
@@ -70,7 +70,7 @@ $$ \frac{S_1^2 / \sigma_1^2}{S_2^2 / \sigma_2^2} \sim F(n_1 - 1, n_2 - 1) . $$ {
 $\sigma_1 = \sigma_2$ olduğunda, iki örneklem varyansının oranı $\frac{S_1^2}{S_2^2}$, ortak $\sigma$ değeri ve ortalamalar ne olursa olsun $F(n_1 - 1, n_2 - 1)$ dağılımına sahiptir.
 
 ::: example ex:sdist-two-machines (İki makineyi karşılaştırmak)
-Tom kendi makinesinden 10 çubuk, Lan kendi makinesinden 15 çubuk ölçüyor. $s_1^2 = 0.042$ ve $s_2^2 = 0.020$ milimetrekare buluyorlar; oran 2.10'dur. Makinelerin $\sigma$ değeri aynıysa bu oran $F(9, 14)$ dağılımından bir değerdir. Üst ve alt $\%2.5$ noktaları $F_{9,14,0.025} = 3.209$ ve $F_{9,14,0.975} = \frac{1}{F_{14,9,0.025}} = \frac{1}{3.798} = 0.263$'tür. 2.10 değeri bunların arasındadır: $F \sim F(9, 14)$ için $\mathbb{P}(F > 2.10) = 0.103$.
+Tom kendi makinesinden 10 çubuk, Canan kendi makinesinden 15 çubuk ölçüyor. $s_1^2 = 0.042$ ve $s_2^2 = 0.020$ milimetrekare buluyorlar; oran 2.10'dur. Makinelerin $\sigma$ değeri aynıysa bu oran $F(9, 14)$ dağılımından bir değerdir. Üst ve alt $\%2.5$ noktaları $F_{9,14,0.025} = 3.209$ ve $F_{9,14,0.975} = \frac{1}{F_{14,9,0.025}} = \frac{1}{3.798} = 0.263$'tür. 2.10 değeri bunların arasındadır: $F \sim F(9, 14)$ için $\mathbb{P}(F > 2.10) = 0.103$.
 :::
 
 ::: pitfall pit:sdist-f-order (Hangi serbestlik derecesi önce gelir)

@@ -6,15 +6,15 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim her sabah evinden okula yürüyor. Yol düz. Yol boyunca 3 lamba direği var. Bu direkler yolu 4 eşit parçaya ayırıyor. Bugün Ben, Kim'i üçüncü lamba direğinin yanında bekliyor. @fig:line-road içindeki resme bakın. Ben yolun ne kadarında?
+Kim her sabah evinden okula yürüyor. Yol düz. Yol boyunca 3 lamba direği var. Bu direkler yolu 4 eşit parçaya ayırıyor. Bugün Eren, Kim'i üçüncü lamba direğinin yanında bekliyor. @fig:line-road içindeki resme bakın. Eren yolun ne kadarında?
 
 ::: figure fig:line-road {fig=s5-line-opening width=0.95}
-Kim'in evinden okula giden yol. Üç lamba direği yolu 4 eşit parçaya ayırıyor. Ben üçüncü direğin yanında bekliyor.
+Kim'in evinden okula giden yol. Üç lamba direği yolu 4 eşit parçaya ayırıyor. Eren üçüncü direğin yanında bekliyor.
 :::
 
-Yolun 4 eşit parçası var. Ben, Kim'in evinden 3 parça uzakta. Yani Ben okula giden yolun dörtte üçünde, yolun $\frac{3}{4}$'ünde.
+Yolun 4 eşit parçası var. Eren, Kim'in evinden 3 parça uzakta. Yani Eren okula giden yolun dörtte üçünde, yolun $\frac{3}{4}$'ünde.
 
-Şimdi yolu bir sayı doğrusu olarak düşünün. Kim'in evi 0'da. Okul 1'de. O zaman Ben, 0 ile 1 arasında bir noktada duruyor. Bu noktanın bir adı var: $\frac{3}{4}$. Bu bölümde, bir kesrin de doğal sayılar gibi sayı doğrusu üzerinde bir nokta olduğunu göreceksiniz. Kesirler, doğal sayılar arasındaki boşlukları doldurur.
+Şimdi yolu bir sayı doğrusu olarak düşünün. Kim'in evi 0'da. Okul 1'de. O zaman Eren, 0 ile 1 arasında bir noktada duruyor. Bu noktanın bir adı var: $\frac{3}{4}$. Bu bölümde, bir kesrin de doğal sayılar gibi sayı doğrusu üzerinde bir nokta olduğunu göreceksiniz. Kesirler, doğal sayılar arasındaki boşlukları doldurur.
 
 ## Hedefler
 

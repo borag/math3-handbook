@@ -27,7 +27,7 @@ Kim'in 7 torba bilyesi var ve her torbada 10 bilye var. Onar onar sayın, 7 adı
 :::
 
 ::: pitfall pit:eqg-lose-count (Adımları takip edin)
-Lan, $6 \times 5$ işlemini beşer beşer sayıyor: 5, 10, 15, 20, 25, 30, 35. 35 diyor. Ama bu 6 adım değil, 7 adımdır. Adım adım sayarken her adım için bir parmak kaldırın. Parmaklarınız grup sayısını gösterince durun.
+Canan, $6 \times 5$ işlemini beşer beşer sayıyor: 5, 10, 15, 20, 25, 30, 35. 35 diyor. Ama bu 6 adım değil, 7 adımdır. Adım adım sayarken her adım için bir parmak kaldırın. Parmaklarınız grup sayısını gösterince durun.
 :::
 
 ::: check chk:eqg-count

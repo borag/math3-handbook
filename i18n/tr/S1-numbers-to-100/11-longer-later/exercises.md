@@ -35,7 +35,7 @@ Saat tam 9'da yelkovan hangi sayıyı gösterir? Akrep hangi sayıyı gösterir?
 :::
 
 ::: exercise exr:fix-measure {level=2}
-Ben bir kitabı ataşlarla ölçüyor. Ataçların arasında boşluk bırakıyor ve 5 buluyor. Gerçek ataş sayısı 5'ten fazla mı olur, az mı? Neden?
+Eren bir kitabı ataşlarla ölçüyor. Ataçların arasında boşluk bırakıyor ve 5 buluyor. Gerçek ataş sayısı 5'ten fazla mı olur, az mı? Neden?
 :::
 
 ::: exercise exr:ribbons-order {level=2}
@@ -55,7 +55,7 @@ Yelkovan 6'yı gösteriyor, akrep 7 ile 8 arasında. Kim “Saat 8 buçuk” diy
 :::
 
 ::: exercise exr:compare-books {level=3}
-Lan'ın kitabı 6 pipet uzunluğunda. Ben'in kitabı 6 ataş uzunluğunda. Lan şöyle diyor: “Kitaplarımızın uzunluğu aynı.” Lan haklı mı? Nedenini ona anlatın.
+Canan'ın kitabı 6 pipet uzunluğunda. Eren'in kitabı 6 ataş uzunluğunda. Canan şöyle diyor: “Kitaplarımızın uzunluğu aynı.” Canan haklı mı? Nedenini ona anlatın.
 :::
 
 ::: exercise exr:my-height {level=3}

@@ -9,7 +9,7 @@ reviewed_by: "Bora Gonul"
 Lunaparktaki bir oyuncağın tabelasında şöyle yazıyor: boyunuz en az 120 cm olmalı. Beş arkadaş sırada bekliyor ve @fig:ine-opening onların boylarını gösteriyor. Kimler binebilir? Kural tek bir boy uzunluğu istemiyor. Boyun 120 cm veya daha fazla olmasını istiyor; boyu bu aralıkta olan herkes binebilir.
 
 ::: figure fig:ine-opening {fig=s11-ine-opening width=0.7}
-Beş arkadaşın boyları ve 120 cm'deki çizgi. Chen, Dara ve Eli çizgiye ulaşıyor, bu yüzden $h \ge 120$ cümlesi onlar için doğrudur. Ana ve Ben için ise yanlıştır.
+Beş arkadaşın boyları ve 120 cm'deki çizgi. Chen, Dara ve Eli çizgiye ulaşıyor, bu yüzden $h \ge 120$ cümlesi onlar için doğrudur. Ana ve Eren için ise yanlıştır.
 :::
 
 Bir denklem, iki tarafı eşit yapan sayıları sorar. Günlük hayattaki birçok soru ise başka bir şey sorar: daha mı büyük, daha mı küçük, en fazla ne kadar, en az ne kadar? Böyle bir soru bir eşitsizliktir. Bu bölümde eşitsizlikleri çözmeyi öğrenecek ve eşitsizlikleri denklemlerden farklı kılan tek kuralla tanışacaksınız.

@@ -51,7 +51,7 @@ Bir ahtapotun 8 kolu var. Deniz canlıları merkezinde 6 ahtapot var. Bu kaç ko
 :::
 
 ::: exercise exr:mt-find-the-error {level=2}
-Ben $7 \times 6 = 48$ yazıyor. Hatasını bulun ve üçlerle doğru çarpımı bulun.
+Eren $7 \times 6 = 48$ yazıyor. Hatasını bulun ve üçlerle doğru çarpımı bulun.
 :::
 
 ::: exercise exr:mt-missing-factor {level=3}
@@ -67,7 +67,7 @@ $8 \times 9$ işlemini iki yolla bulun: $9 \times 4$ işlemini ikiye katlayarak 
 :::
 
 ::: exercise exr:mt-new-facts {level=3}
-Lan, 2'nin, 5'in ve 10'un çarpım tablolarını biliyor. 3'ün çarpım tablosunda $1 \times 3$ ile $10 \times 3$ arasındaki işlemlerden hangileri onun için yenidir? Yer değiştirme kuralını kullanın.
+Canan, 2'nin, 5'in ve 10'un çarpım tablolarını biliyor. 3'ün çarpım tablosunda $1 \times 3$ ile $10 \times 3$ arasındaki işlemlerden hangileri onun için yenidir? Yer değiştirme kuralını kullanın.
 :::
 
 ## Konuşalım

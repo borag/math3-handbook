@@ -43,7 +43,7 @@ Noktalı bir ızgara üzerinde, uzun kenarları 4 adım ve kısa kenarları 2 ad
 :::
 
 ::: exercise exr:cube-faces {level=2}
-Bir küpün 6 yüzü vardır. Lan bir küpün her yüzünü boyuyor ve her yüzün izini bir kez basıyor. Kaç iz basar? Her iz hangi şekildedir?
+Bir küpün 6 yüzü vardır. Canan bir küpün her yüzünü boyuyor ve her yüzün izini bir kez basıyor. Kaç iz basar? Her iz hangi şekildedir?
 :::
 
 ::: exercise exr:shape-hunt-home {level=2}
@@ -51,7 +51,7 @@ Evde her şekil için iki şey bulun: bir daire, bir dikdörtgen, bir silindir v
 :::
 
 ::: exercise exr:sides-total {level=2}
-Ben 2 üçgen ve 1 kare çiziyor. Toplam kaç kenar çizmiş olur?
+Eren 2 üçgen ve 1 kare çiziyor. Toplam kaç kenar çizmiş olur?
 :::
 
 ::: exercise exr:make-rectangle {level=3}
@@ -63,7 +63,7 @@ Bir kare çizin. Bir köşeden karşı köşeye bir çizgi çizin. Hangi şekill
 :::
 
 ::: exercise exr:cylinder-roll-stack {level=3}
-Lan şöyle diyor: “Bir koni üst üste dizilebilir ve yuvarlanabilir.” Haklı mı? Bir parti şapkasıyla ya da kâğıttan bir koniyle deneyin ve ne gördüğünüzü söyleyin.
+Canan şöyle diyor: “Bir koni üst üste dizilebilir ve yuvarlanabilir.” Haklı mı? Bir parti şapkasıyla ya da kâğıttan bir koniyle deneyin ve ne gördüğünüzü söyleyin.
 :::
 
 ::: exercise exr:feel-bag-play {level=3}

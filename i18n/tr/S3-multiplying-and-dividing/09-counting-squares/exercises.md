@@ -35,7 +35,7 @@ Kareli kâğıda alanı 12 kare olan iki farklı dikdörtgen çizin.
 :::
 
 ::: exercise exr:csq-chocolate {level=2}
-Bir çikolata tabletinde 3 satır hâlinde 24 kare parça var. Her satırda kaç parça vardır? Lan bir satırı yiyor. Tabletin geriye kalan alanı kaç parçadır?
+Bir çikolata tabletinde 3 satır hâlinde 24 kare parça var. Her satırda kaç parça vardır? Canan bir satırı yiyor. Tabletin geriye kalan alanı kaç parçadır?
 :::
 
 ::: exercise exr:csq-tiles {level=2}
@@ -63,15 +63,15 @@ Bir halıda 8 kareden oluşan 6 satır var. Bir kedi, 3 kareden oluşan 2 satır
 :::
 
 ::: exercise exr:csq-double {level=3}
-Bir dikdörtgenin uzunluğu 4 cm, genişliği 3 cm'dir. Lan, uzunluğu ve genişliği öncekinin iki katı olan yeni bir dikdörtgen yapıyor. Yeni dikdörtgenin alanı kaç kat büyüktür?
+Bir dikdörtgenin uzunluğu 4 cm, genişliği 3 cm'dir. Canan, uzunluğu ve genişliği öncekinin iki katı olan yeni bir dikdörtgen yapıyor. Yeni dikdörtgenin alanı kaç kat büyüktür?
 :::
 
 ::: exercise exr:csq-garden {level=3}
-Ben'in bahçesinin uzunluğu 7 m, genişliği 6 m'dir. Bahçede 2 m'ye 3 m'lik bir havuz var. Geri kalan yer çimendir. Çimenin alanını bulun.
+Eren'in bahçesinin uzunluğu 7 m, genişliği 6 m'dir. Bahçede 2 m'ye 3 m'lik bir havuz var. Geri kalan yer çimendir. Çimenin alanını bulun.
 :::
 
 ## Konuşalım
 
-- Lan şöyle diyor: “Daha uzun bir şeklin alanı her zaman daha büyüktür.” Haklı mı? Bir resim gösterin.
+- Canan şöyle diyor: “Daha uzun bir şeklin alanı her zaman daha büyüktür.” Haklı mı? Bir resim gösterin.
 - Alanı ölçmek için neden daireleri değil kareleri kullanırız?
 - Evde karolar gibi karelerden oluşan bir şekli nerede görebilirsiniz? Alanını bulun.
