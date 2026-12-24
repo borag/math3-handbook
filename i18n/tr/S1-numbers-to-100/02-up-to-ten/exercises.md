@@ -27,11 +27,11 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:one-more-than {level=1}
-Her sayıdan bir fazla kaçtır? (a) 4 (b) 7 (c) 0 (d) 9
+Her sayının 1 fazlası kaçtır? (a) 4 (b) 7 (c) 0 (d) 9
 :::
 
 ::: exercise exr:one-less-than {level=1}
-Her sayıdan bir eksik kaçtır? (a) 6 (b) 3 (c) 10 (d) 1
+Her sayının 1 eksiği kaçtır? (a) 6 (b) 3 (c) 10 (d) 1
 :::
 
 ::: exercise exr:balloons-fly-away {level=1}

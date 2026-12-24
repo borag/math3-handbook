@@ -22,7 +22,7 @@ Yüzlük tabloda bir sayının hemen altındaki sayı, ondan on fazladır. Bir s
 Her satırda on sayı vardır. 34'ten altındaki sayıya gitmek için satırın kalan kısmı boyunca, sonra bir sonraki satırda aynı sütuna kadar ileriye doğru sayarsınız. Bu toplam on sayı eder, yani $34 + 10 = 44$ bulursunuz. Birler basamağındaki rakam aynı kalır, onlar basamağındaki rakam bir artar.
 :::
 
-On eksiğini bulmak için on kez geriye doğru saymanız gerekmez. Bir satır yukarı çıkın: 54'ten on eksik 44'tür ve $54 - 10 = 44$. 20 çıkarmak için iki satır yukarı çıkın. Böylece $54 - 20 = 34$ olur. 20 toplamak için iki satır aşağı inin.
+On eksiğini bulmak için on kez geriye doğru saymanız gerekmez. Bir satır yukarı çıkın: 54'ün 10 eksiği 44'tür ve $54 - 10 = 44$. 20 çıkarmak için iki satır yukarı çıkın. Böylece $54 - 20 = 34$ olur. 20 toplamak için iki satır aşağı inin.
 
 ::: example ex:two-rows (30 toplayın)
 $26 + 30$ kaçtır? 26'dan başlayın. Üç satır aşağı inin: 36, 46, 56. Demek ki $26 + 30 = 56$.
@@ -37,7 +37,7 @@ Eren'in 47 çubuğu var, zarı atıyor, 5 geliyor ve yeni bir deste yapıyor: 52
 :::
 
 ::: check chk:add-ten
-1. 63'ten on fazla kaçtır?
-2. 80'den on eksik kaçtır?
+1. 63'ün 10 fazlası kaçtır?
+2. 80'in 10 eksiği kaçtır?
 3. $45 + 20$ kaçtır?
 :::

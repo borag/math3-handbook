@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/S24-precalculus/99-back/01-s24-milestone-check.md
 source_hash: "7fe60f7f"
 translator: agent:tr-claude-sonnet-5-5-2026-12

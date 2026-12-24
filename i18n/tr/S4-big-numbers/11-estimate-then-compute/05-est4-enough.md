@@ -23,7 +23,7 @@ Bir toplamdaki ya da bir çarpımdaki her sayıyı yukarı yuvarlayın. O zaman 
 :::
 
 ::: proof (Neden işe yarar)
-Bir toplamda, yuvarlanmış her sayı yerine geçtiği sayıdan küçük değildir. Bu yüzden yuvarlanmış sayıların toplamı kesin toplamdan küçük değildir. Bir çarpım için @prop:est4-between önermesini kullanın: iki sayı da büyürse çarpım büyür. Aşağı yuvarlamak da aynı biçimde, daha küçük sayılarla işler.
+Bir toplamda, yuvarlanmış her sayı yerine geçtiği sayıdan küçük değildir. Bu yüzden yuvarlanmış sayıların toplamı kesin toplamdan küçük değildir. Bir çarpım için @prop:est4-between kuralını kullanın: iki sayı da büyürse çarpım büyür. Aşağı yuvarlamak da aynı biçimde, daha küçük sayılarla işler.
 :::
 
 Bir sayıyı yukarı, öbürünü aşağı yuvarladığınızda, örneğin $50 \times 20$ işleminde, tahminin fazla mı eksik mi olduğunu hemen söyleyemezsiniz.

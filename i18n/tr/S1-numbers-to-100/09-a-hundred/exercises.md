@@ -43,7 +43,7 @@ Bir yüzlük tablonun dört parçası, (a) ile (d) arası.
 :::
 
 ::: exercise exr:ten-more-ten-less {level=2}
-Her sayıdan on fazla ve on eksik olan sayıyı bulun. Yüzlük tabloyu kullanın. (a) 27 (b) 50 (c) 81
+Her sayının 10 fazlasını ve 10 eksiğini bulun. Yüzlük tabloyu kullanın. (a) 27 (b) 50 (c) 81
 :::
 
 ::: exercise exr:thirteen-thirtyone-rows {level=2}
@@ -67,7 +67,7 @@ Onar ritmik sayın ama 3'ten başlayın: 3, 13, 23 ve böyle devam edin. 100'ü 
 :::
 
 ::: exercise exr:fives-to-hundred {level=3}
-Kaç tane beş 100 eder? Bulmak için @fig:skip-count-chart şeklini kullanın.
+100'de kaç tane 5 vardır? Bulmak için @fig:skip-count-chart şeklini kullanın.
 :::
 
 ::: exercise exr:race-play {level=3}

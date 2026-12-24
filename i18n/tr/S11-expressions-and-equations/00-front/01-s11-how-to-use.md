@@ -57,4 +57,4 @@ Bölüm 1, 2, 3 ve 4 ifadeler hakkındadır: harflerle bir kural nasıl yazılı
 
 ## Kitabın sonunda
 
-Kitabın sonunda “Hazır mısınız?” testiyle aynı büyüklükte olan @sec:s11-milestone-check yer alır. İki testin cevapları @sec:s11-answers içindedir. Dönüm noktası kontrolünü geçerseniz, bir sonraki kitap olan S12 Geometri ve Dönüşümler için hazırsınız.
+Kitabın sonunda “Hazır mısınız?” testiyle aynı büyüklükte olan @sec:s11-milestone-check yer alır. İki testin cevapları @sec:s11-answers içindedir. Kitap sonu değerlendirmesini geçerseniz, bir sonraki kitap olan S12 Geometri ve Dönüşümler için hazırsınız.

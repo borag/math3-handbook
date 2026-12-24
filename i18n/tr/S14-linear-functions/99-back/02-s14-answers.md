@@ -26,7 +26,7 @@ Bunlar kitabın başındaki testin cevaplarıdır. Her cevabın ardından parant
 14. $6^{2} + 8^{2} = 36 + 64 = 100 = 10^{2}$, bu yüzden hipotenüs 10'dur. (S12, Bölüm 9.)
 15. Toplam $4 + 7 + 9 + 10 + 15 = 45$'tir ve 5 sayı vardır, bu yüzden aritmetik ortalama $45 \div 5 = 9$'dur. (S13, Bölüm 3.)
 
-## Dönüm noktası kontrolü
+## Kitap sonu değerlendirmesi
 
 Bunlar @sec:s14-milestone-check içindeki soruların cevaplarıdır. Her cevabın ardından parantez içinde, bu kitabın yeniden okumanız gereken kısmı yazılıdır.
 

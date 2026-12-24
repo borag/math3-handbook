@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolünün cevapları
+title: Kitap sonu değerlendirmesinin cevapları
 source: content/D2-combinatorics/99-back/03-d2-milestone-answers.md
 source_hash: "aa4a1f21"
 translator: agent:tr-claude-sonnet-5-5-2026-12

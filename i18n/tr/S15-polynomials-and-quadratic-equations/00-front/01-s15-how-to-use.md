@@ -53,4 +53,4 @@ Sonraki sayfalardaki “Hazır mısınız?” testini çözün. Bu test, önceki
 
 ## Kitabın sonunda
 
-Kitabın sonunda “Hazır mısınız?” testiyle aynı büyüklükte bir @sec:s15-milestone-check vardır. Cevapları @sec:s15-answers içindedir. Dönüm noktası kontrolünü geçerseniz S16 Öklid Geometrisi ve S17 Fonksiyonlar ve Grafikler kitaplarına hazırsınız.
+Kitabın sonunda “Hazır mısınız?” testiyle aynı büyüklükte bir @sec:s15-milestone-check vardır. Cevapları @sec:s15-answers içindedir. Kitap sonu değerlendirmesini geçerseniz S16 Öklid Geometrisi ve S17 Fonksiyonlar ve Grafikler kitaplarına hazırsınız.

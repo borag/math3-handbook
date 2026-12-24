@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolünün cevapları
+title: Kitap sonu değerlendirmesinin cevapları
 source: content/D1-discrete-mathematics/99-back/03-d1-milestone-answers.md
 source_hash: "660ba17a"
 translator: agent:tr-claude-opus-5-6-2026-12

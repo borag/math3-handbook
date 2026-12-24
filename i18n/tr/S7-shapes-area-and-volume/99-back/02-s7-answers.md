@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım, kitabın başındaki testin (@sec:s7-are-you-ready) ve kitabın sonundaki dönüm noktası kontrolünün (@sec:s7-milestone-check) cevaplarını verir. İlk testin her cevabının yanında, fikri öğreten önceki kitaptaki yer vardır. Bir cevap yanlışsa o yeri yeniden okuyun. Sonra soruyu yeniden deneyin.
+Bu kısım, kitabın başındaki testin (@sec:s7-are-you-ready) ve kitabın sonundaki değerlendirmenin (@sec:s7-milestone-check) cevaplarını verir. İlk testin her cevabının yanında, fikri öğreten önceki kitaptaki yer vardır. Bir cevap yanlışsa o yeri yeniden okuyun. Sonra soruyu yeniden deneyin.
 
 ## Hazır mısınız?
 
@@ -26,9 +26,9 @@ Bu kısım, kitabın başındaki testin (@sec:s7-are-you-ready) ve kitabın sonu
 14. $31.4 \div 10 = 3.14$ ve $12.6 \div 4 = 3.15$. Bkz. S6, Bölüm 2 ve 6.
 15. 3.1416 sayısı 3.14'e, 28.26 sayısı 28'e yuvarlanır. Bkz. S6, Bölüm 3.
 
-## Dönüm noktası kontrolü
+## Kitap sonu değerlendirmesi
 
-Bunlar, kitabın sonundaki dönüm noktası kontrolünün (@sec:s7-milestone-check) cevaplarıdır. Her cevabın yanında, fikri öğreten bu kitaptaki bölüm vardır. Bir cevap yanlışsa o bölümü yeniden okuyun.
+Bunlar, kitabın sonundaki değerlendirmenin (@sec:s7-milestone-check) cevaplarıdır. Her cevabın yanında, fikri öğreten bu kitaptaki bölüm vardır. Bir cevap yanlışsa o bölümü yeniden okuyun.
 
 1. P dar açıdır, Q dik açıdır, R geniş açıdır ve S doğru açıdır. Bkz. Bölüm 1.
 2. (a) Bir üçgenin üç açısı $180^\circ$ eder, bu yüzden C'deki açı $180^\circ - 48^\circ - 75^\circ = 57^\circ$ olur. (b) Yelkovan 60 dakikada $360^\circ$ döner, yani her dakikada $6^\circ$ ve 20 dakikada $20 \times 6 = 120^\circ$ döner. Bkz. Bölüm 2.

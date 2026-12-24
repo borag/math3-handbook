@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$8 + 5$ kaçtır? 8'den ileriye doğru sayabilirsiniz: dokuz, on, on bir, on iki, on üç. Ama on çiftlerini kullanan daha hızlı bir yol var.
+$8 + 5$ kaçtır? 8'den ileriye doğru sayabilirsiniz: dokuz, on, on bir, on iki, on üç. Ama toplamı 10 olan sayıları kullanan daha hızlı bir yol var.
 
 @fig:make-ten-add içindeki (a) resmine bakın. İlk çerçevede 8 sayma pulu var, yani 2 yer boş. 5 pulun 2 tanesini (b)'deki gibi bu yerlere taşıyın. Şimdi ilk çerçeve dolu: bu bir onluktur. Öbür çerçevede 3 pul kalır. On ile 3, 13 eder. Demek ki $8 + 5 = 13$.
 
@@ -14,7 +14,7 @@ $8 + 5$ kaçtır? 8'den ileriye doğru sayabilirsiniz: dokuz, on, on bir, on iki
 (a) 8 pul ve 5 pul. (b) 2 pul boş yerlere taşınıyor. Şimdi bir onluk ve 3 pul var.
 :::
 
-Bu yola **onluğa tamamlama** denir. İkinci sayıyı iki parçaya ayırırsınız: bir parça onluğu doldurur, öbür parça artar. $8 + 5$ için 8'in on çifti 2'dir ve $5 = 2 + 3$ olur.
+Bu yola **onluğa tamamlama** denir. İkinci sayıyı iki parçaya ayırırsınız: bir parça onluğu doldurur, öbür parça artar. $8 + 5$ için 8'i 10'a tamamlayan sayı 2'dir ve $5 = 2 + 3$ olur.
 
 ::: proposition prop:make-ten (Onluğa tamamlama)
 Bir toplam ondan büyükse önce ikinci sayının, birinci sayıyla onluğu tamamlayan parçasını toplayın. Sonra artan parçayı toplayın. Örneğin $8 + 5 = 8 + 2 + 3 = 10 + 3 = 13$.
@@ -31,10 +31,10 @@ $8 + 5$ sayı doğrusunda: 10'a ulaşmak için 2 atlayın, sonra 3 daha atlayın
 :::
 
 ::: example ex:nine-plus-six (Dokuz ve altı)
-$9 + 6$ kaçtır? 9'un on çifti 1'dir, bu yüzden 6'yı 1 ve 5 olarak ayırın. Sonra $9 + 1 = 10$ ve $10 + 5 = 15$ olur. Demek ki $9 + 6 = 15$.
+$9 + 6$ kaçtır? 9'u 10'a tamamlayan sayı 1'dir, bu yüzden 6'yı 1 ve 5 olarak ayırın. Sonra $9 + 1 = 10$ ve $10 + 5 = 15$ olur. Demek ki $9 + 6 = 15$.
 :::
 
-## Oyun: Onlu sayı bingosu
+## Oyun: 11'den 18'e bingo
 
 1'den 9'a kadar sayı kartlarına, her sayıdan ikişer tane, ve birkaç sayma puluna ihtiyacınız var. Her oyuncu altı kareli bir tahta yapar ve @fig:teen-bingo içindeki gibi karelere 11'den 18'e kadar altı farklı sayı yazar. Kartları karıştırın ve yüzü aşağı koyun. Sıra size gelince iki kart çevirin ve toplayın. Toplamı bulmak için onluğa tamamlayın ve nasıl yaptığınızı söyleyin: “7 ile 3 on eder, 3 daha 13.” Toplam tahtanızdaysa üzerine bir pul koyun. Değilse sıranız biter. Altı karesinin hepsinde pul olan ilk oyuncu kazanır.
 
@@ -43,7 +43,7 @@ $9 + 6$ kaçtır? 9'un on çifti 1'dir, bu yüzden 6'yı 1 ve 5 olarak ayırın.
 :::
 
 ::: check chk:make-ten-to-add
-1. 7'nin on çifti kaçtır?
+1. 7'yi 10'a tamamlayan sayı kaçtır?
 2. $7 + 5$ toplamını onluğa tamamlayarak bulun.
 3. $9 + 4$ toplamını onluğa tamamlayarak bulun.
 :::

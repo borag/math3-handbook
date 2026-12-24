@@ -258,7 +258,7 @@
     vi: cặp số tạo thành 10
     zh-CN: 凑十的一对数
     ja: 10 の補数
-    tr: on çifti
+    tr: 10'a tamamlama
   reading:
     ja: じゅうのほすう
   forms:
@@ -416,7 +416,7 @@
     vi: số mười mấy
     zh-CN: 十几
     ja: 十いくつ
-    tr: onlu sayı
+    tr: 11'den 19'a kadar olan sayılar
   reading:
     ja: じゅういくつ
   forms:
@@ -545,7 +545,7 @@
     vi: hình phẳng
     zh-CN: 平面图形
     ja: 平面図形
-    tr: düzlemsel şekil
+    tr: geometrik şekil
   reading:
     ja: へいめんずけい
   forms:

@@ -55,4 +55,4 @@ Sonraki sayfalardaki “Hazır mısınız?” testini çözün. Test, önceki ki
 
 ## Kitabın sonunda
 
-Kitabın sonunda, “Hazır mısınız?” testiyle aynı büyüklükte olan @sec:s17-milestone-check bulunur. Cevapları @sec:s17-answers içindedir. Dönüm noktası kontrolünü geçerseniz S18 Üstel Fonksiyonlar ve Logaritmalar kitabına, daha sonra da S24 Önkalkülüs kitabına hazırsınız demektir.
+Kitabın sonunda, “Hazır mısınız?” testiyle aynı büyüklükte olan @sec:s17-milestone-check bulunur. Cevapları @sec:s17-answers içindedir. Kitap sonu değerlendirmesini geçerseniz S18 Üstel Fonksiyonlar ve Logaritmalar kitabına, daha sonra da S24 Önkalkülüs kitabına hazırsınız demektir.

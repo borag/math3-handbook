@@ -63,4 +63,4 @@ Bölümleri sırayla okuyun. Her biri kendinden önceki bölümleri kullanır.
 
 ## Kitabın sonunda
 
-Kitabın sonunda “Hazır mısınız?” testiyle aynı büyüklükte bir @sec:s12-milestone-check vardır. İki testin cevapları @sec:s12-answers içindedir. Dönüm noktası kontrolünü geçerseniz S14 Doğrusal Fonksiyonlar kitabına hazırsınız. S14, bu kitaptaki paralel doğruları, benzer üçgenleri ve uzaklıkları kullanır. S14 ayrıca S13 Veri ve Olabilirlik kitabını da gerektirir.
+Kitabın sonunda “Hazır mısınız?” testiyle aynı büyüklükte bir @sec:s12-milestone-check vardır. İki testin cevapları @sec:s12-answers içindedir. Kitap sonu değerlendirmesini geçerseniz S14 Doğrusal Fonksiyonlar kitabına hazırsınız. S14, bu kitaptaki paralel doğruları, benzer üçgenleri ve uzaklıkları kullanır. S14 ayrıca S13 Veri ve Olabilirlik kitabını da gerektirir.

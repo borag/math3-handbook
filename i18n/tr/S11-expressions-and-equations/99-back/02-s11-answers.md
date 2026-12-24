@@ -26,7 +26,7 @@ Bunlar, kitabın başındaki @sec:s11-are-you-ready sorularının cevaplarıdır
 14. Çevre uzunluğu $7 + 3 + 7 + 3 = 20$ cm, alan ise $7 \cdot 3 = 21\ \text{cm}^2$'dir. (S7, Bölüm 5 ve 6.)
 15. $A(-3, 2)$ dikey eksenin solunda ve yatay eksenin üstündedir, bu yüzden ikinci bölgededir. $B(2, -1)$ sağda ve aşağıdadır, bu yüzden dördüncü bölgededir. (S10, Bölüm 11.)
 
-## Dönüm noktası kontrolü
+## Kitap sonu değerlendirmesi
 
 Bunlar, @sec:s11-milestone-check sorularının cevaplarıdır. Her cevabın ardından parantez içinde, yeniden okumanız gereken kısım yazılıdır. Tam bir çözümde kontrol de bulunur, bu yüzden denklemler için kontrolü burada veriyoruz.
 

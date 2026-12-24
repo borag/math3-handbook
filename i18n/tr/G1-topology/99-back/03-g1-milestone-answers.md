@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolünün cevapları
+title: Kitap sonu değerlendirmesinin cevapları
 source: content/G1-topology/99-back/03-g1-milestone-answers.md
 source_hash: "2a25fb37"
 translator: agent:tr-claude-sonnet-5-5-2026-12

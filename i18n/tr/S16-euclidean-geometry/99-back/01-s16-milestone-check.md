@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/S16-euclidean-geometry/99-back/01-s16-milestone-check.md
 source_hash: "9449e967"
 translator: agent:tr-claude-sonnet-5-5-2026-12

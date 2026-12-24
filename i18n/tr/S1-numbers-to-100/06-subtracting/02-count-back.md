@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 5'te toplamak için ileriye doğru saydınız. Çıkarmak için ters yöne gidebilirsiniz. İlk sayıdan başlayın ve çıkardığınız her şey için bir eksik sayı söyleyin. Buna **geriye doğru saymak** denir. $9 - 3$ için 9'dan başlayın ve 3 geriye doğru sayın: sekiz, yedi, altı. Son sözcük olan altı, farktır.
+Bölüm 5'te toplamak için ileriye doğru saydınız. Çıkarmak için ters yöne gidebilirsiniz. İlk sayıdan başlayın ve çıkardığınız her nesne için bir önceki sayıyı söyleyin. Buna **geriye doğru saymak** denir. $9 - 3$ için 9'dan başlayın ve geriye doğru 3 sayı sayın: sekiz, yedi, altı. Son sözcük olan altı, farktır.
 
 @fig:count-back-line bunu sayı doğrusu üzerinde gösteriyor. 9'dan başlayın ve sola doğru 3 sıçrama yapın. 6'ya varırsınız. Demek ki $9 - 3 = 6$.
 
@@ -25,13 +25,13 @@ Geriye doğru saymak, küçük bir sayıyı çıkarırken iyidir. Ama $9 - 7$ i�
 Daha hızlı bir yol var. 7 ile 9 birbirine yakındır. Küçük sayı olan 7'den başlayın ve 9'a kadar ileriye doğru sayın: sekiz, dokuz. Bu, @fig:count-up (b) içindeki gibi 2 sıçramadır. Demek ki $9 - 7 = 2$.
 
 ::: figure fig:count-up {fig=s1-count-up width=0.95}
-$9 - 7$ işlemini bulmanın iki yolu. (a) 9'dan 7 geriye doğru sayın. (b) 7'den 9'a ileriye doğru sayın.
+$9 - 7$ işlemini bulmanın iki yolu. (a) 9'dan geriye doğru 7 sayı sayın. (b) 7'den 9'a ileriye doğru sayın.
 :::
 
 İki yol da 2 verir. Daha az sıçrama gerektiren yolu kullanın. Küçük bir sayıyı çıkarıyorsanız geriye doğru sayın. İlk sayıya yakın bir sayıyı çıkarıyorsanız ileriye doğru sayın.
 
 ::: example ex:ten-take-eight (On eksi sekiz)
-$10 - 8$ kaçtır? 10'dan 8 geriye doğru saymak yavaştır. 8'den 10'a kadar ileriye doğru sayın: dokuz, on. Bu 2 sıçramadır. Demek ki $10 - 8 = 2$.
+$10 - 8$ kaçtır? 10'dan geriye doğru 8 sayı saymak yavaştır. 8'den 10'a kadar ileriye doğru sayın: dokuz, on. Bu 2 sıçramadır. Demek ki $10 - 8 = 2$.
 :::
 
 ::: check chk:count-back

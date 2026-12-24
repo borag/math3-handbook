@@ -53,7 +53,7 @@ Her bölüm şu kısımlardan oluşur.
 3. Başlamadan önce. Bu kısım önce neleri bilmeniz gerektiğini ve unuttuysanız nereye bakacağınızı söyler.
 4. Aileler ve öğretmenler için bir not. Siz de okuyabilirsiniz.
 5. Kısımlar. Her kısım yeni bir şey öğretir. “Örnek” adlı bir kutu bir problemi adım adım çözer. Adımları bir kartla kapatın, problemi deneyin, sonra bakın.
-6. “Önerme” adlı bir kutu her zaman doğru olan bir kuralı içerir. Ondan sonra gelen “İspat (Neden işe yarar)” kutusu bunun nedenini verir, çoğu zaman bir resimle.
+6. “Kural” adlı bir kutu her zaman doğru olan bir bilgiyi içerir. Ondan sonra gelen “İspat (Neden işe yarar)” kutusu bunun nedenini verir, çoğu zaman bir resimle.
 7. “Dikkat” adlı bir kutu birçok öğrencinin yaptığı bir hatayı gösterir.
 8. Her kısmın sonunda, devam etmeden önce “Kendinizi sınayın” adlı soruları deneyin. Cevapları bölümün sonundadır.
 9. Her bölümde bir oyun vardır. Onu bir arkadaşınızla ya da ailenizle oynayın.

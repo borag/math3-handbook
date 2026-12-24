@@ -16,7 +16,7 @@ Parçaları ikişerli bir araya getirmek, payı ve paydayı 2'ye bölmekle aynı
 
 $$\frac{6}{8} = \frac{6 \div 2}{8 \div 2} = \frac{3}{4}.$$
 
-Bu, @prop:equiv-multiply önermesinin tersten okunuşudur: $\frac{3}{4} = \frac{3 \times 2}{4 \times 2} = \frac{6}{8}$. Demek ki payı ve paydayı aynı sayıya bölmek de bir denk kesir verir. Bu sayı ikisini de tam bölmelidir, çünkü parçaları yalnızca aynı büyüklükte gruplar hâlinde bir araya getirebiliriz. Hem payı hem paydayı bölen bir sayı, bu ikisinin ortak bölenidir.
+Bu, @prop:equiv-multiply kuralının tersten okunuşudur: $\frac{3}{4} = \frac{3 \times 2}{4 \times 2} = \frac{6}{8}$. Demek ki payı ve paydayı aynı sayıya bölmek de bir denk kesir verir. Bu sayı ikisini de tam bölmelidir, çünkü parçaları yalnızca aynı büyüklükte gruplar hâlinde bir araya getirebiliriz. Hem payı hem paydayı bölen bir sayı, bu ikisinin ortak bölenidir.
 
 ## Ne zaman durmalı
 

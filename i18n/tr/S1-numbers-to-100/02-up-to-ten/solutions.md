@@ -81,7 +81,7 @@ Sıfır balon: 0.
 :::
 
 ::: solution exr:zero-at-home
-Birçok cevap var, örneğin banyoda sıfır inek. Sıfırdan bir fazla, birdir.
+Birçok cevap var, örneğin banyoda sıfır inek. Sıfırın 1 fazlası birdir.
 :::
 
 ::: solution exr:stair-towers

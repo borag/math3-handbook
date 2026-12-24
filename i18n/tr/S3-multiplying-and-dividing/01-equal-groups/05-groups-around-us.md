@@ -19,7 +19,7 @@ Eşit gruplu bir hikâyede, toplam nesne sayısı grup sayısı ile her gruptaki
 :::
 
 ::: proof (Neden işe yarar)
-Bu, @prop:eqg-times-meaning önermesindeki çarpma işaretinin anlamıdır. Toplam nesneler, bir araya konan gruplardır. Grup sayısı da bir gruptaki sayıyı kaç kez toplayacağınızı söyler.
+Bu, @prop:eqg-times-meaning içindeki çarpma işaretinin anlamıdır. Toplam nesneler, bir araya konan gruplardır. Grup sayısı da bir gruptaki sayıyı kaç kez toplayacağınızı söyler.
 :::
 
 ::: example ex:eqg-eggs (Yumurta kutuları)

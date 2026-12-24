@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:ten-partner {level=1}
-Her sayının on çiftini bulun. (a) 9 (b) 5 (c) 2 (d) 0
+Her sayıyı 10'a tamamlayan sayıyı bulun. (a) 9 (b) 5 (c) 2 (d) 0
 :::
 
 ::: exercise exr:make-the-whole {level=1}
@@ -35,7 +35,7 @@ Her sayının on çiftini bulun. (a) 9 (b) 5 (c) 2 (d) 0
 :::
 
 ::: exercise exr:fingers-ten {level=1}
-7 parmağınızı kaldırın. Kaç parmağınız aşağıda? On çiftini söyleyin.
+7 parmağınızı kaldırın. Kaç parmağınız kapalı? 7'yi 10'a tamamlayan sayıyı söyleyin.
 :::
 
 ::: exercise exr:ways-for-five {level=2}
@@ -47,7 +47,7 @@ Eren'in 9 elması var. 4 elma masanın üstünde, diğerleri bir torbanın için
 :::
 
 ::: exercise exr:pairs-check {level=2}
-Bunlardan hangileri on çiftidir? (a) 6 ve 4 (b) 3 ve 6 (c) 5 ve 5 (d) 2 ve 7 (e) 10 ve 0
+Hangilerinin toplamı 10'dur? (a) 6 ve 4 (b) 3 ve 6 (c) 5 ve 5 (d) 2 ve 7 (e) 10 ve 0
 :::
 
 ::: exercise exr:bond-both-ways {level=2}
@@ -67,7 +67,7 @@ On küp üç kuleye ayrılmış. Bir kulede 5 küp, bir kulede 3 küp var. Üç�
 :::
 
 ::: exercise exr:shake-ten {level=3}
-@sec:all-the-ways kısmındaki “Sallayıp dökme” oyununu 10 sayma puluyla oynayın. Elde ettiğiniz her ikiliyi yazın. Her ikili bir on çifti mi? Hangi on çiftlerini elde etmediniz?
+@sec:all-the-ways kısmındaki “Sallayıp dökme” oyununu 10 sayma puluyla oynayın. Elde ettiğiniz her ikiliyi yazın. Her ikilinin toplamı 10 mu? Toplamı 10 olan hangi ikilileri elde etmediniz?
 :::
 
 ::: exercise exr:memory-play {level=3}

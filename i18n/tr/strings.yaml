@@ -5,6 +5,11 @@
 kind.definition: Tanım
 kind.theorem: Teorem
 kind.proposition: Önerme
+kind.proposition.S1: Kural
+kind.proposition.S2: Kural
+kind.proposition.S3: Kural
+kind.proposition.S4: Kural
+kind.proposition.S5: Kural
 kind.lemma: Lemma
 kind.corollary: Sonuç
 kind.example: Örnek
@@ -113,7 +118,7 @@ site.pdf: PDF
 site.epub: EPUB
 site.built: "math3-handbook {commit} sürümünden {date} tarihinde oluşturuldu."
 site.built_from: "{repo} deposundan oluşturuldu."
-site.translated: "Bu cildin {total} dosyasından {done} tanesi çevrildi. Gerisi İngilizce."
+site.translated: "Bu cildin {total} dosyasından {done} tanesi çevrildi."
 site.skip: İçeriğe geç
 site.dark: Koyu
 site.home_label: Math 3.0, ana sayfa

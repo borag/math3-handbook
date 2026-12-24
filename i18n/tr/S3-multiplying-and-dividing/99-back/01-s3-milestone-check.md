@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/S3-multiplying-and-dividing/99-back/01-s3-milestone-check.md
 source_hash: "5fc4f7fd"
 translator: agent:tr-claude-sonnet-5-5-2026-12

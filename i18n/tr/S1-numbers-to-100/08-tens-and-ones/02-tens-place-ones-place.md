@@ -32,7 +32,7 @@ Ondan az çubuk kalana kadar çubuklardan onluk desteler yapın. Her deste bir o
 “Otuz dört” sözünü duyunca önce 30, sonra 4 yazmak ve 304 bulmak isteyebilirsiniz. Ama 4, 30'un birler basamağına, yani 0'ın yerine yazılır. Otuz dört, 3 onluk ve 4 birliktir: 34. Bu, 4 kartını 30 kartının 0'ının üstüne koymakla aynıdır.
 :::
 
-Onlu sayılar da aynı kurala uyar. 13'te 1 onlar basamağındadır, 3 birler basamağındadır. Yani 13, 1 onluk ve 3 birliktir. 31 ise 3 onluk ve 1 birliktir.
+11'den 19'a kadar olan sayılar da aynı kurala uyar. 13'te 1 onlar basamağındadır, 3 birler basamağındadır. Yani 13, 1 onluk ve 3 birliktir. 31 ise 3 onluk ve 1 birliktir.
 
 ::: example ex:fifty-seven (Elli yedi)
 57'yi destelerle gösterin: 5 onluk deste ve 7 tek çubuk. 5'in değeri 50, 7'nin değeri 7'dir. Yani $57 = 50 + 7$.

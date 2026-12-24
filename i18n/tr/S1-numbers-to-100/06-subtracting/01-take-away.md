@@ -1,5 +1,5 @@
 ---
-title: Bir kısmını almak
+title: Bir kısmını eksiltmek
 source: content/S1-numbers-to-100/06-subtracting/01-take-away.md
 source_hash: "01f37507"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -12,7 +12,7 @@ Bunu şöyle yazarız:
 
 $$8 - 3 = 5$$
 
-Bunu “sekiz eksi üç eşittir beş” diye okuruz. $-$ işareti **eksi işareti**dir. İkinci sayıyı birinci sayıdan almamızı söyler. Birinci sayı her zaman başladığınız bütün gruptur.
+Bunu “sekiz eksi üç eşittir beş” diye okuruz. $-$ işareti **eksi işareti**dir. İkinci sayıyı birinci sayıdan çıkarmamızı söyler. Birinci sayı her zaman başladığınız bütün gruptur.
 
 @fig:take-away-frame içinde bir onluk çerçevede 7 sayma pulu var. Bir çarpı, çıkardığımız 2 sayma pulunu gösteriyor. Üstteki 5'lik sıra hâlâ dolu, bu yüzden 5 sayma pulu kalır: $7 - 2 = 5$.
 

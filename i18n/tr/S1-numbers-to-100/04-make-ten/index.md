@@ -1,5 +1,5 @@
 ---
-title: On etmenin yolları
+title: 10'u oluşturmanın yolları
 source: content/S1-numbers-to-100/04-make-ten/index.md
 source_hash: "e0c42e63"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -12,7 +12,7 @@ Canan'ın bir kutu boya kalemi var. Kutuda 10 kalemlik yer var. Bazı kalemler k
 On kalemlik yeri olan bir kutu. Bazı kalemler kutunun içinde, diğerleri masanın üzerinde.
 :::
 
-Kutuda 6 kalem, masada 4 kalem var. Canan'ın 10 kalemi var: hepsini geri koyunca kutu dolar. Yani 6 ile 4, 10 eder. Bu bölümde bir sayıyı mümkün olan her biçimde iki parçaya ayıracağız. On eden sayı çiftlerini öğreneceğiz. Bu çiftler, Bölüm 5'ten Bölüm 7'ye kadar her toplamda size yardımcı olur.
+Kutuda 6 kalem, masada 4 kalem var. Canan'ın 10 kalemi var: hepsini geri koyunca kutu dolar. Yani 6 ile 4, 10 eder. Bu bölümde bir sayıyı mümkün olan her biçimde iki parçaya ayıracağız. Toplamı 10 olan sayıları öğreneceğiz. Bu sayılar, Bölüm 5'ten Bölüm 7'ye kadar her toplamda size yardımcı olur.
 
 ## Hedefler
 
@@ -21,7 +21,7 @@ Bu bölümde şunları öğreneceksiniz:
 - bir sayıyı iki parçaya ayırmak ve iki parçayı birleştirip tek bir sayı yapmak;
 - bir sayı bağı çizmek;
 - ona kadar olan bir sayıyı iki parçaya ayırmanın bütün yollarını bulmak;
-- on eden sayı çiftlerini bilmek;
+- toplamı 10 olan sayıları bilmek;
 - bütünü ve bir parçayı bildiğinizde eksik parçayı bulmak.
 
 ## Başlamadan önce

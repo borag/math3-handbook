@@ -20,7 +20,7 @@ reviewed_by: ""
 
 ::: answer chk:any-order
 1. 9.
-2. $7 + 2$, çünkü 7'den başlarsınız ve yalnızca 2 ileriye doğru sayarsınız.
+2. $7 + 2$, çünkü 7'den başlarsınız ve ileriye doğru yalnızca 2 sayı sayarsınız.
 3. Evet. İkisi de 9.
 :::
 
@@ -77,7 +77,7 @@ $5 + 3 = 8$. Şimdi çitin üstünde 8 kuş var.
 :::
 
 ::: solution exr:missing-in-sum
-(a) 6, 4'ün on çifti. (b) 3. (c) 0.
+(a) 6, çünkü 4'ü 10'a tamamlar. (b) 3. (c) 0.
 :::
 
 ::: hint exr:tell-a-story

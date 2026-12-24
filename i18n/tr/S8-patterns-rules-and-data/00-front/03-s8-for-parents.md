@@ -49,4 +49,4 @@ Birçok öğrenci aritmetik ortalamanın listenin ortasındaki sayı ya da en s�
 
 ## Cevaplar
 
-Kitabın bu kısmındaki “Hazır mısınız?” testinin cevapları testin sonundadır. Her cevap, çocuğun yeniden çalışabileceği önceki bir kitabın bölümünü gösterir. “Kendinizi sınayın” sorularının cevapları her bölümün sonundadır. Alıştırmaların çözümleri de her bölümün sonundadır. Kitabın sonundaki dönüm noktası kontrolünün cevapları ondan sonraki sayfadadır.
+Kitabın bu kısmındaki “Hazır mısınız?” testinin cevapları testin sonundadır. Her cevap, çocuğun yeniden çalışabileceği önceki bir kitabın bölümünü gösterir. “Kendinizi sınayın” sorularının cevapları her bölümün sonundadır. Alıştırmaların çözümleri de her bölümün sonundadır. Kitabın sonundaki değerlendirmenin cevapları ondan sonraki sayfadadır.

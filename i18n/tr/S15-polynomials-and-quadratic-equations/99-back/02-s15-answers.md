@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolünün cevapları
+title: Kitap sonu değerlendirmesinin cevapları
 source: content/S15-polynomials-and-quadratic-equations/99-back/02-s15-answers.md
 source_hash: "c593c8e1"
 translator: agent:tr-claude-sonnet-5-5-2026-12

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap, okulun birinci yılındaki bir çocuk içindir. Çocuk başlangıçta sözcüklerin çoğunu okuyamaz. Bu yüzden metni siz sesli okursunuz, çocuk da resimlere bakar, sayar, parmağıyla gösterir ve sesli cevap verir. Kitabı resimler taşır: resimlerdeki her sayım kesindir, bu yüzden çocuk sayımı parmağıyla kontrol edebilir.
+Bu kitap, ilkokul birinci sınıf öğrencileri içindir. Çocuk başlangıçta sözcüklerin çoğunu okuyamaz. Bu yüzden metni siz sesli okursunuz, çocuk da resimlere bakar, sayar, parmağıyla gösterir ve sesli cevap verir. Kitabın temeli resimlerdir. Resimlerdeki nesne sayıları doğrudur, bu yüzden çocuk saydığını parmağıyla kontrol edebilir.
 
 ## Kitap ne öğretiyor
 
@@ -25,7 +25,7 @@ Kitabın sonunda çocuk 100'e kadar her sayıyı sayabilir, okuyabilir, yazabili
 
 Her bölüm, “Aileler için” başlığı altında size yazılmış bir notla başlar. Notta bölümün amacı, sık yapılan hatalar ve nasıl yardım edeceğiniz yer alır. Bölümü çocukla okumadan önce bu notu okuyun. Her bölümün sonundaki notlar, fikirlerin kaynaklarını ve daha çok etkinlik içeren bazı kitapları verir.
 
-## Üç sık güçlük
+## Sık karşılaşılan üç güçlük
 
 Kitap özellikle üç güçlük üzerinde çalışır. Bu güçlükler yaygındır ve çocuğun zayıf olduğunu göstermez.
 
@@ -35,7 +35,7 @@ Dağınık bir grupta parmak ile sözcükler birbirine uymaz. Çocuk bir nesneyi
 
 ### 13'ü 31 diye okumak
 
-İngilizcedeki “thirteen” sözcüğü önce 3'ü söyler ve onluğu gizler. Çince, Japonca ve Vietnamcadaki sayı sözcükleri ise “on üç” der. Bir araştırmada Çin'deki çocuklar, Amerika Birleşik Devletleri'ndeki çocuklardan daha erken onu geçerek saydı [@miller1995]. Bu yüzden kitap bir onlu sayıda onluğu her zaman gösterir: dolu bir onluk çerçeve ve 3 tane daha ya da on çubuktan oluşan bir deste ve 3 tane açık çubuk. Yüzlük tabloda 13 ile 31 farklı satırlardadır (@sec:hundred-chart). Çocuk “on üç” için 31 yazarsa kaç onluk olduğunu sorun.
+13 ile 31'de aynı rakamlar vardır; bazı çocuklar bu yüzden ikisini karıştırır. “On üç” derken önce onluğu söyleriz. Çocuk rakamları da bu sırayla yazmalıdır. Çince, Japonca ve Vietnamcada da 13 “on üç” diye söylenir; İngilizce “thirteen” sözcüğü ise önce 3'ü söyler. Bir araştırmada Çin'deki çocuklar, 10'dan sonrasını Amerika Birleşik Devletleri'ndeki çocuklardan daha erken saymaya başladı [@miller1995]. Kitap 11'den 19'a kadar olan sayılarda onluğu her zaman gösterir: dolu bir onluk çerçeve ve 3 tane daha ya da on çubuktan oluşan bir deste ve 3 tane açık çubuk. Yüzlük tabloda 13 ile 31 farklı satırlardadır (@sec:hundred-chart). Çocuk “on üç” için 31 yazarsa kaç onluk olduğunu sorun.
 
 ### Çıkarmayı yalnızca geriye doğru sayarak yapmak
 

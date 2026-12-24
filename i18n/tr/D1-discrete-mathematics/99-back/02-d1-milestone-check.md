@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/D1-discrete-mathematics/99-back/02-d1-milestone-check.md
 source_hash: "de769651"
 translator: agent:tr-claude-opus-5-6-2026-12

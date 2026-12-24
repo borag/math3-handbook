@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolünün cevapları
+title: Kitap sonu değerlendirmesinin cevapları
 source: content/G3-curves-and-surfaces/99-back/03-g3-milestone-answers.md
 source_hash: "e78a3d60"
 translator: agent:tr-claude-sonnet-5-5-2026-12

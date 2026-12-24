@@ -26,9 +26,9 @@ Bunlar kitabın başındaki testin cevaplarıdır. Her cevabın ardından parant
 14. Hayır. $(1, 4)$ noktası 1 sağda ve 4 yukarıdadır, $(4, 1)$ noktası ise 4 sağda ve 1 yukarıdadır. İki sayının sırası önemlidir. (S8, Bölüm 5.)
 15. Çıktılar 1, 4, 7 ve 28'dir. Örneğin $3 \times 10 - 2 = 28$. (S8, Bölüm 4.)
 
-## Dönüm noktası kontrolü
+## Kitap sonu değerlendirmesi
 
-Bunlar dönüm noktası kontrolünün cevaplarıdır. Her cevabın ardından parantez içinde gelen bölüm, o beceriyi öğretir.
+Bunlar kitap sonu değerlendirmesinin cevaplarıdır. Her cevabın ardından parantez içinde gelen bölüm, o beceriyi öğretir.
 
 1. $-12 < -7 < -2 < 0 < 3$. $-7$'nin mutlak değeri 7'dir, ters işaretlisi de 7'dir. (Bölüm 1 ve 2.)
 2. $-18$ m'den başlar. Sonra $-18 + 7 = -11$ ve $-11 + (-12) = -23$. $-23$ m'de durur, yani yüzeyin 23 m altındadır. (Bölüm 1 ve 3.)

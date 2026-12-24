@@ -41,4 +41,4 @@ $x^y$, $\log$ ve $\ln$ tuşları olan bir hesap makinesine ihtiyacınız var. On
 
 ## Başlamadan önce
 
-Sonraki sayfalardaki “Hazır mısınız?” testini çözün. Bu test, önceki kitapların hangi kısımlarını yeniden okumanız gerektiğini söyler. Kitabın sonunda @sec:s18-milestone-check bulunur. Cevapları @sec:s18-answers içindedir. Dönüm noktası kontrolünü geçerseniz S20 Diziler ve Seriler kitabına hazırsınız demektir.
+Sonraki sayfalardaki “Hazır mısınız?” testini çözün. Bu test, önceki kitapların hangi kısımlarını yeniden okumanız gerektiğini söyler. Kitabın sonunda @sec:s18-milestone-check bulunur. Cevapları @sec:s18-answers içindedir. Kitap sonu değerlendirmesini geçerseniz S20 Diziler ve Seriler kitabına hazırsınız demektir.

@@ -14,7 +14,7 @@ Dört geometrik cisim.
 
 Bir geometrik cismin düz bir parçasına **yüz** denir. Bir kutunun 6 yüzü vardır. **Küp**, 6 yüzü de aynı büyüklükte kare olan bir kutudur. Zar bir küptür. **Küre**, top gibi yuvarlaktır. Düz yüzü ve köşesi yoktur. **Silindir**, teneke kutu biçimindedir. İki düz yüzü vardır ve bunlar dairedir. İkisinin arasında eğri bir yüzey vardır. **Koni**, parti şapkası biçimindedir. Tek düz yüzü vardır ve bu yüz bir dairedir. Üstte de bir uç noktası vardır.
 
-Bir geometrik cismin bir yüzünü boyaya bastırın, sonra kâğıda bastırın. Çıkan iz düzlemsel bir şekildir. @fig:face-prints içindeki resme bakın. Bir küpün yüzü kare iz bırakır. Bir silindirin ya da bir koninin düz yüzü daire iz bırakır.
+Bir geometrik cismin bir yüzünü boyaya bastırın, sonra kâğıda bastırın. Çıkan iz bir geometrik şekildir. @fig:face-prints içindeki resme bakın. Bir küpün yüzü kare iz bırakır. Bir silindirin ya da bir koninin düz yüzü daire iz bırakır.
 
 ::: figure fig:face-prints {fig=s1-face-prints width=0.79}
 Geometrik cisimler ve yüzlerinin izleri.
@@ -32,7 +32,7 @@ Yüzler, bir geometrik cismin neler yapabileceğini söyler. @fig:roll-stack iç
 
 ## Oyun: Dokunma torbası
 
-Bir arkadaşınızla ya da bir yetişkinle oynayın. Bir torbaya birkaç şey koyun: bir top, bir zar ya da küçük bir kutu, bir teneke kutu ya da bir yapıştırıcı çubuk, bir parti şapkası ya da bir dondurma külahı. Sırayla oynayın. Elinizi torbaya sokun ve bakmayın. Bir şeye dokunun ve şeklinin adını söyleyin: küp, küre, silindir ya da koni. Nereden bildiğinizi söyleyin: “Bir ucu ve bir düz yüzü var, bu yüzden bu bir koni.” Sonra kontrol etmek için onu çıkarın. Doğru bilirseniz bir puan alırsınız.
+Bir arkadaşınızla ya da bir yetişkinle oynayın. Bir torbaya birkaç şey koyun: bir top, bir zar ya da küçük bir kutu, bir teneke kutu ya da bir çubuk yapıştırıcı, bir parti şapkası ya da bir dondurma külahı. Sırayla oynayın. Elinizi torbaya sokun ve bakmayın. Bir şeye dokunun ve şeklinin adını söyleyin: küp, küre, silindir ya da koni. Nereden bildiğinizi söyleyin: “Bir ucu ve bir düz yüzü var, bu yüzden bu bir koni.” Sonra kontrol etmek için onu çıkarın. Doğru bilirseniz bir puan alırsınız.
 
 ::: check chk:solid-shapes
 1. Hangi geometrik cismin 6 kare yüzü vardır?

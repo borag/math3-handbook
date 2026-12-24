@@ -21,7 +21,7 @@ reviewed_by: ""
 ::: answer chk:pairs-that-make-ten
 1. 4.
 2. 9.
-3. Hayır. 4 ile 5, 9 eder. 4'ün on çifti 6'dır.
+3. Hayır. 4 ile 5, 9 eder. 4'ü 10'a tamamlayan sayı 6'dır.
 :::
 
 ::: answer chk:missing-part
@@ -63,7 +63,7 @@ Parçalar 3 ve 2'dir. Bütün 5'tir.
 :::
 
 ::: solution exr:pairs-check
-(a), (c) ve (e) on çiftidir. 3 ile 6, 9 eder; 2 ile 7 de 9 eder.
+(a), (c) ve (e) şıklarındaki sayıların toplamı 10'dur. 3 ile 6, 9 eder; 2 ile 7 de 9 eder.
 :::
 
 ::: solution exr:bond-both-ways
@@ -71,7 +71,7 @@ Parçalar 3 ve 2'dir. Bütün 5'tir.
 :::
 
 ::: solution exr:under-cup-ten
-Bardağın altında 7 var, çünkü 3'ün on çifti 7'dir.
+Bardağın altında 7 var, çünkü 3'ü 10'a tamamlayan sayı 7'dir.
 :::
 
 ::: hint exr:count-ways
@@ -83,11 +83,11 @@ Bardağın altında 7 var, çünkü 3'ün on çifti 7'dir.
 :::
 
 ::: solution exr:three-parts
-5 ile 3, 8 eder. 8'in on çifti 2'dir. Yani üçüncü kulede 2 küp var.
+5 ile 3, 8 eder. 8'i 10'a tamamlayan sayı 2'dir. Yani üçüncü kulede 2 küp var.
 :::
 
 ::: hint exr:shake-ten
-Bulduğunuz her çift bir on çiftidir, çünkü bütün her zaman 10 puldur. 10 ve 0 gibi bir çift sık çıkmaz.
+Bulduğunuz her ikilinin toplamı 10'dur, çünkü bütün her zaman 10 puldur. 10 ve 0 gibi bir ikili sık çıkmaz.
 :::
 
 ::: solution exr:memory-play

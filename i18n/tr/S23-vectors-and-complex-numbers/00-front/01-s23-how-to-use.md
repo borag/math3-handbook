@@ -51,4 +51,4 @@ Bölüm 6, Bölüm 1-5'teki vektörleri kullanmaz. Bu yüzden iki yarıyı isted
 
 ## Kitabın sonunda
 
-Kitabın sonunda, “Hazır mısınız?” testiyle aynı büyüklükte olan @sec:s23-milestone-check vardır. İki testin cevapları @sec:s23-answers içindedir. Dönüm noktası kontrolünü geçerseniz, okul rafının son kitabı olan S24 Önkalkülüs kitabına hazırsınız demektir.
+Kitabın sonunda, “Hazır mısınız?” testiyle aynı büyüklükte olan @sec:s23-milestone-check vardır. İki testin cevapları @sec:s23-answers içindedir. Kitap sonu değerlendirmesini geçerseniz, okul rafının son kitabı olan S24 Önkalkülüs kitabına hazırsınız demektir.

@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/S12-geometry-and-transformations/99-back/01-s12-milestone-check.md
 source_hash: "b0feb97c"
 translator: agent:tr-claude-sonnet-5-5-2026-12

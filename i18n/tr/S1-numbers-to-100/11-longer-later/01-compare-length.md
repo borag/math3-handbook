@@ -12,7 +12,7 @@ Bir şeyin bir ucundan öbür ucuna kadar ne kadar uzun olduğuna **uzunluk** de
 Canan, Eren ve Kim'in kalemleri: (a) masanın üzerinde durdukları gibi, (b) sol uçları hizalanmış hâlde.
 :::
 
-@fig:line-up-ends içindeki (a) kısmında uçlar hizalı değil, bu yüzden hangi kalemin en uzun olduğunu söyleyemeyiz. (b) kısmında sol uçlar kesik çizgi üzerinde hizalanıyor. Şimdi ortadaki kalem en uzağa gidiyor, yani en uzun olan odur. Koyu renkli kalem en kısa olandır. Eren yanılmıştı.
+@fig:line-up-ends içindeki (a) kısmında uçlar hizalı değil, bu yüzden hangi kalemin en uzun olduğunu söyleyemeyiz. (b) kısmında sol uçlar kesik çizgi üzerinde hizalanıyor. Şimdi ortadaki kalemin ucu en ileride, yani en uzun olan odur. Koyu renkli kalem en kısa olandır. Eren yanılmıştı.
 
 Uçlar hizalandığında daha uzağa giden kalem **daha uzun**dur. Öbür kalem **daha kısa**dır. Ortadaki kalem koyu renkli kalemden daha uzundur, koyu renkli kalem de ortadaki kalemden daha kısadır.
 
@@ -31,7 +31,7 @@ Birinci şey ikinci şeyden daha uzunsa ve ikinci şey üçüncü şeyden daha u
 :::
 
 ::: proof (Neden işe yarar)
-Üç şeyin sol uçlarını hizalayın. Birinci şey ikinci şeyden daha uzağa gider. İkinci şey üçüncü şeyden daha uzağa gider. Bu yüzden birinci şey üçüncü şeyden daha uzağa gider.
+Üç nesnenin sol uçlarını hizalayın. Birinci nesne ikinci nesneden daha ileriye uzanır. İkinci nesne üçüncü nesneden daha ileriye uzanır. Bu yüzden birinci nesne üçüncü nesneden daha ileriye uzanır.
 :::
 
 ::: check chk:compare-length

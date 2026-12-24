@@ -35,7 +35,7 @@ Bu kitapta esas argüman, Mathlib'de ve çoğu hesap makinesinde olduğu gibi $(
 ## Kitabı bir derste nasıl kullanmalı
 
 - İki yarı herhangi bir sırayla ya da yan yana öğretilebilir, çünkü Bölüm 6, Bölüm 1-5'i kullanmaz. Bölüm 7 iki yarıya da ihtiyaç duyar.
-- Uzay üzerine Bölüm 5 ve temel teorem üzerine Bölüm 11, kısa bir derste kısaltılabilir. Dönüm noktası kontrolünde her biri için yalnızca bir soru vardır.
+- Uzay üzerine Bölüm 5 ve temel teorem üzerine Bölüm 11, kısa bir derste kısaltılabilir. Kitap sonu değerlendirmesinde her biri için yalnızca bir soru vardır.
 - Dört yıldızlı alıştırmalar ve “Konuşalım” projeleri daha güçlü öğrencilere ve kulüplere uygundur. Bunların çoğu Coxeter ve Greitzer'dan [@coxeter1967] ve Andreescu ve Andrica'dan [@andreescu2005] gelir.
 - “Lean'de” kutuları, her teoremin kitabın Lean kütüphanesindeki adını verir. Biraz programlama bilen öğrenciler ifadeleri okuyabilir. İspatları okumaları gerekmez.
 

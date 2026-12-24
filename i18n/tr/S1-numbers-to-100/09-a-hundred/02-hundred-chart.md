@@ -17,7 +17,7 @@ Tabloyu bir sayfa okur gibi okuyun: bir satırda soldan sağa, sonra bir sonraki
 Şimdi renkli sütuna bakın: 7, 17, 27, 37 ve böyle devam ederek 97. Bu sayıların hepsi 7 ile biter. Sütundaki her sayı, üstündeki sayıdan on fazladır.
 
 ::: pitfall pit:find-thirteen (31'i değil, 13'ü bulun)
-13 ile 31 aynı iki rakamı kullanır ama tabloda birbirinden çok uzaktadır. 13'ü bulmak için 11'den 20'ye kadar olan onlu sayılar satırına gidin, sonra 13'e kadar ilerleyin. 31'i bulmak için 31 ile başlayan satıra inin. Onlar basamağındaki rakam satırı, birler basamağındaki rakam ise satırdaki yeri söyler.
+13 ile 31 aynı iki rakamı kullanır ama tabloda birbirinden çok uzaktadır. 13'ü bulmak için 11'den 20'ye kadar olan sayıların satırına gidin, sonra 13'e kadar ilerleyin. 31'i bulmak için 31 ile başlayan satıra inin. Onlar basamağındaki rakam satırı, birler basamağındaki rakam ise satırdaki yeri söyler.
 :::
 
 Tablo, bir sayıyı iki kez saymadan saymanıza yardım eder. Her sayıyı söylerken parmağınızı üstüne koyun. Bir satırın sonuna geldiğinizde bir sonraki satırın başına geçin.

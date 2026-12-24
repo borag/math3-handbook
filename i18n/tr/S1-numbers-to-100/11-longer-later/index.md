@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Canan, Eren ve arkadaşları Kim'in her birinin bir kurşun kalemi var. @fig:pencils-opening içindeki resme bakın. Eren şöyle diyor: “Koyu renkli kalem en uzunu, çünkü en çok sağa gidiyor.” Eren haklı mı?
+Canan, Eren ve arkadaşları Kim'in her birinin bir kurşun kalemi var. @fig:pencils-opening içindeki resme bakın. Eren şöyle diyor: “Koyu renkli kalem en uzunu, çünkü ucu en sağda.” Eren haklı mı?
 
 ::: figure fig:pencils-opening {fig=s1-pencils-opening width=0.67}
 Üç kurşun kalem. Hangisi en uzun?
 :::
 
-Bu bölümde nesnelerin uzunluklarını adil bir biçimde nasıl karşılaştıracağımızı ve onları ataşlarla ve pipetlerle nasıl ölçeceğimizi öğreneceğiz. Sonra bir günde yaptığımız işleri sıraya koyacağız ve saati okuyacağız.
+Bu bölümde nesnelerin uzunluklarını doğru bir biçimde nasıl karşılaştıracağımızı ve onları ataşlarla ve pipetlerle nasıl ölçeceğimizi öğreneceğiz. Sonra bir günde yaptığımız işleri sıraya koyacağız ve saati okuyacağız.
 
 ## Hedefler
 

@@ -26,7 +26,7 @@ Bunlar, kitabın başındaki @sec:s12-are-you-ready testinin cevaplarıdır. Her
 14. $x$ eksenine göre görüntü $(4, 1)$'dir. $y$ eksenine göre görüntü $(-4, -1)$'dir. (S10, Bölüm 11.)
 15. $72 = 2 \cdot 2 \cdot 2 \cdot 3 \cdot 3 = 2^3 \cdot 3^2$. Bu bir kare sayı değildir, çünkü 2 asal çarpanı tek sayıda bulunur. Ayrıca $8^2 = 64$ ve $9^2 = 81$ olur ve 8 ile 9 arasında hiçbir doğal sayı yoktur. (S10, Bölüm 7; S8, Bölüm 2.)
 
-## Dönüm noktası kontrolü
+## Kitap sonu değerlendirmesi
 
 Bunlar, @sec:s12-milestone-check sorularının cevaplarıdır. Her cevabın ardından parantez içinde, yeniden okumanız gereken bu kitabın bölümü yazılıdır.
 

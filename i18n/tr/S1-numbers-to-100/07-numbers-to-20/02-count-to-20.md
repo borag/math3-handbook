@@ -17,17 +17,17 @@ Sayı doğrusu karşılaştırmanıza yardım eder. Sağdaki sayı daha büyükt
 Doğru üzerindeki her sayı, solundaki sayıdan bir fazladır. 19'dan bir fazla 20'dir. Yirmi, iki onluktur: iki dolu onluk çerçeve.
 
 ::: example ex:one-more-teen (Bir fazla, bir eksik)
-15'ten bir fazla kaçtır? Doğrudaki bir sonraki sayıdır: 16. 15'ten bir eksik kaçtır? Bir önceki sayıdır: 14.
+15'in 1 fazlası kaçtır? Doğrudaki bir sonraki sayıdır: 16. 15'in 1 eksiği kaçtır? Bir önceki sayıdır: 14.
 :::
 
-Ondan sonra da önceden olduğu gibi ileriye doğru ve geriye doğru sayabilirsiniz. 9'dan başlayın ve 3 ileriye doğru sayın: on, on bir, on iki. 12'den başlayın ve 3 geriye doğru sayın: on bir, on, dokuz.
+Ondan sonra da önceden olduğu gibi ileriye doğru ve geriye doğru sayabilirsiniz. 9'dan başlayın ve ileriye doğru 3 sayı sayın: on, on bir, on iki. 12'den başlayın ve geriye doğru 3 sayı sayın: on bir, on, dokuz.
 
 ::: example ex:doubles-to-20 (Ondan sonraki ikiz toplamalar)
 $5 + 5 = 10$ olduğunu biliyorsunuz. Her gruba bir ekleyince $6 + 6$ olur. Bu, ondan iki fazladır, yani $6 + 6 = 12$. Aynı biçimde $7 + 7 = 14$, $8 + 8 = 16$, $9 + 9 = 18$ ve $10 + 10 = 20$ olur.
 :::
 
 ::: check chk:count-to-20
-1. 19'dan bir fazla kaçtır?
+1. 19'un 1 fazlası kaçtır?
 2. 14 ile 16'dan hangisi daha büyüktür?
-3. 8'den 4 ileriye doğru sayın. Nereye varırsınız?
+3. 8'den başlayıp ileriye doğru 4 sayı sayın. Hangi sayıya ulaştınız?
 :::

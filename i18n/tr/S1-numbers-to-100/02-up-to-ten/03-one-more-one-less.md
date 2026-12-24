@@ -19,19 +19,19 @@ Sayarken sonraki sözcük her zaman bir fazladır. @fig:staircase içindeki kule
 :::
 
 ::: proposition prop:one-more-next (Bir fazla, sonraki sayıdır)
-Bir sayıdan bir fazla, sayarken o sayıdan sonra gelen sayıdır. Bir sayıdan bir eksik, sayarken o sayıdan önce gelen sayıdır.
+Bir sayının 1 fazlası, sayarken o sayıdan sonra gelen sayıdır. Bir sayının 1 eksiği, sayarken o sayıdan önce gelen sayıdır.
 :::
 
 ::: proof (Neden işe yarar)
 Beş kuşu sayın: bir, iki, üç, dört, beş. Şimdi bir kuş daha geliyor. Bütün kuşları saymak için aynı beş sözcüğü söylersiniz, sonra yeni kuş için bir sözcük daha söylersiniz. “Beş”ten sonraki sözcük “altı”dır. Demek ki beş ve bir daha altı eder. Bir kuş uçup giderse sayım bir sözcük önce, “dört”te durur.
 :::
 
-::: example ex:one-less-than-ten (Ondan bir eksik)
-10'dan bir eksik kaçtır? Sayarken ondan önceki sayı dokuzdur. Demek ki 10'dan bir eksik 9'dur. @fig:staircase içindeki kulelere bakın: 10 küplük kuleden önceki kulede 9 küp vardır.
+::: example ex:one-less-than-ten (10'un 1 eksiği)
+10'un 1 eksiği kaçtır? Sayarken ondan önceki sayı dokuzdur. Demek ki 10'un 1 eksiği 9'dur. @fig:staircase içindeki kulelere bakın: 10 küplük kuleden önceki kulede 9 küp vardır.
 :::
 
 ::: check chk:one-more-one-less
-1. 3'ten bir fazla kaçtır?
-2. 8'den bir eksik kaçtır?
-3. 1'den bir eksik kaçtır?
+1. 3'ün 1 fazlası kaçtır?
+2. 8'in 1 eksiği kaçtır?
+3. 1'in 1 eksiği kaçtır?
 :::

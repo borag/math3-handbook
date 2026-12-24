@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/G3-curves-and-surfaces/99-back/02-g3-milestone-check.md
 source_hash: "d63efe47"
 translator: agent:tr-claude-sonnet-5-5-2026-12

@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/S13-data-and-chance/99-back/01-s13-milestone-check.md
 source_hash: "6870c79b"
 translator: agent:tr-claude-sonnet-5-5-2026-12

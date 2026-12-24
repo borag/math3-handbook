@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/S19-trigonometry/99-back/01-s19-milestone-check.md
 source_hash: "4d1afacf"
 translator: agent:tr-claude-sonnet-5-5-2026-12

@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/S15-polynomials-and-quadratic-equations/99-back/01-s15-milestone-check.md
 source_hash: "3fa890ff"
 translator: agent:tr-claude-sonnet-5-5-2026-12

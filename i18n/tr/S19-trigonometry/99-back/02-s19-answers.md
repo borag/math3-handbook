@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolünün cevapları
+title: Kitap sonu değerlendirmesinin cevapları
 source: content/S19-trigonometry/99-back/02-s19-answers.md
 source_hash: "027153ca"
 translator: agent:tr-claude-sonnet-5-5-2026-12

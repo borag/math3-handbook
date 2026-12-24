@@ -1,5 +1,5 @@
 ---
-title: "Bir kısmını almak: çıkarmak"
+title: "Bir kısmını eksiltmek: çıkarmak"
 source: content/S1-numbers-to-100/06-subtracting/index.md
 source_hash: "00031679"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -28,5 +28,5 @@ Bu bölümde şunları öğreneceksiniz:
 Sayı bağlarını biliyorsunuz (Bölüm 4). Toplayabilir ve ileriye doğru sayabilirsiniz (Bölüm 5).
 
 ::: note {for=parents}
-Bu yaşta çıkarma işleminin üç yüzü vardır. Bunlar bir kısmını almak (“8 kurabiye var, 3'ünü yiyoruz”), karşılaştırmak (“Canan'ın Eren'den kaç tane fazla kurabiyesi var?”) ve eksik parçadır (“3 tanem var, 8 olması için kaç tane daha gerekir?”). Üçü de aynı hesaptır ama çocuk bunu önce göremez. Sık görülen güçlük, çocuğun çıkarmak için yalnızca tek bir yol bilmesidir: tek tek geriye doğru saymak. Geriye doğru saymak $9 - 2$ için iyidir, ama $9 - 7$ için yedi adım gerekir ve çocuklar çoğu zaman saymayı şaşırır. Bu bölüm ikinci bir yolu gösterir: küçük sayıdan başlayarak ileriye doğru saymak. Sonra üçüncü bir yolu gösterir: toplama işlemini düşünmek. Nasıl yardım edebilirsiniz: çocuk, ilk sayıya yakın bir sayıyı çıkaracağı zaman “7'den 9'a kadar ne kadar var?” diye sorun.
+Bu yaşta çıkarma işleminin üç yüzü vardır. Bunlar bir kısmını eksiltmek (“8 kurabiye var, 3'ünü yiyoruz”), karşılaştırmak (“Canan'ın kurabiyeleri Eren'inkilerden kaç fazla?”) ve eksik parçadır (“3 tanem var, 8 olması için kaç tane daha gerekir?”). Üçü de aynı hesaptır ama çocuk bunu önce göremez. Sık görülen güçlük, çocuğun çıkarmak için yalnızca tek bir yol bilmesidir: tek tek geriye doğru saymak. Geriye doğru saymak $9 - 2$ için iyidir, ama $9 - 7$ için yedi adım gerekir ve çocuklar çoğu zaman saymayı şaşırır. Bu bölüm ikinci bir yolu gösterir: küçük sayıdan başlayarak ileriye doğru saymak. Sonra üçüncü bir yolu gösterir: toplama işlemini düşünmek. Nasıl yardım edebilirsiniz: çocuk, ilk sayıya yakın bir sayıyı çıkaracağı zaman “7'den 9'a kadar ne kadar var?” diye sorun.
 :::

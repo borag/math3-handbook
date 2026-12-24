@@ -14,13 +14,13 @@ Canan masaya 7 sayma pulu koyuyor. Sonra Eren bir bardağı bunlardan bazıları
 
 Bütünü, yani 7'yi, ve bir parçayı, yani 3'ü biliyoruz. Öbür parçayı bulmamız gerekiyor. Bunu bulmanın iki yolu var.
 
-- Bir sayı bağı düşünün: 7, 3 ile kaçtır? 7'nin 3 ile 4 olduğunu biliyorsunuz.
+- Bir sayı bağı düşünün: 3 ile kaç, 7 eder? 7'nin 3 ile 4'ten oluştuğunu biliyorsunuz.
 - Bildiğiniz parçadan ileriye doğru sayın. 3'ten başlayın ve 7'ye kadar sayın: dört, beş, altı, yedi. 4 sözcük söylediniz, bu yüzden eksik parça 4'tür.
 
 İleriye doğru sayarken bildiğiniz parçadan başlayın. 3'ü yeniden saymayın. 3'ten sonra söylediğiniz her sözcük için bir parmak kaldırın. Parmaklar eksik parçayı gösterir.
 
 ::: example ex:missing-ten-part (10'un eksik parçası)
-Bir telin üzerinde on kuş duruyor. Bazıları uçup gidiyor ve 8 kuş kalıyor. Kaç kuş uçup gitti? Bütün 10, bir parça da 8'dir. 8'in on çifti 2'dir. Demek ki 2 kuş uçup gitti.
+Bir telin üzerinde on kuş duruyor. Bazıları uçup gidiyor ve 8 kuş kalıyor. Kaç kuş uçup gitti? Bütün 10, bir parça da 8'dir. 8'i 10'a tamamlayan sayı 2'dir. Demek ki 2 kuş uçup gitti.
 :::
 
 ::: pitfall pit:guess-the-part (Eksik parçayı tahmin etmeyin)

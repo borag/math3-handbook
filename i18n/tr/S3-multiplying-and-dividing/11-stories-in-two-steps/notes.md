@@ -12,7 +12,7 @@ Biliyor musunuz? Yaklaşık 3500 yıl önce Mısır'da Ahmes adlı bir yazıcı,
 
 ## Buradan nereye
 
-Bu kitabın sonundaki dönüm noktası kontrolü, bu bölümdekilere benzeyen hikâyeler içerir. S5'te eşit parçalardan oluşan bir şerit kesirleri gösterir: 4 eşit parçalı bir şeridin bir parçası, şeridin dörtte biridir. S9'da iki miktarı yine “kaç katı” ile karşılaştırırsınız, bu kez bir oran olarak. S11'de bir harf, şeritteki soru işaretinin yerini alır ve şerit bir denkleme dönüşür.
+Bu kitabın sonundaki değerlendirme, bu bölümdekilere benzeyen hikâyeler içerir. S5'te eşit parçalardan oluşan bir şerit kesirleri gösterir: 4 eşit parçalı bir şeridin bir parçası, şeridin dörtte biridir. S9'da iki miktarı yine “kaç katı” ile karşılaştırırsınız, bu kez bir oran olarak. S11'de bir harf, şeritteki soru işaretinin yerini alır ve şerit bir denkleme dönüşür.
 
 ## Çocukla birlikte okuyan yetişkin için
 

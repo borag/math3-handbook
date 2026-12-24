@@ -26,7 +26,7 @@ Bunlar, kitabın başındaki @sec:s23-are-you-ready testinin cevaplarıdır. Her
 14. $1 + 2 + 4 + \dots + 2^9 = 2^{10} - 1 = 1023$ ve $1 + x + \dots + x^{n-1} = \frac{x^n - 1}{x - 1}$. (S20, Bölüm 4 ve 5.)
 15. $n = 1$ için iki taraf da 1'dir. Bir $k \ge 1$ için $1 + 3 + \dots + (2k - 1) = k^2$ olduğunu varsayın. İki tarafa sıradaki tek sayıyı, $2k + 1$'i ekleyin: ilk $k + 1$ tek sayının toplamı $k^2 + 2k + 1 = (k + 1)^2$ olur. Böylece $k$ için önerme, $k + 1$ için önermeyi verir ve tümevarımla önerme her $n \ge 1$ için geçerlidir. (S20, Bölüm 8.)
 
-## Dönüm noktası kontrolü
+## Kitap sonu değerlendirmesi
 
 Bunlar, @sec:s23-milestone-check kontrolünün cevaplarıdır. Her cevabın ardından parantez içinde, bu kitapta yeniden okumanız gereken kısımlar yazılıdır.
 

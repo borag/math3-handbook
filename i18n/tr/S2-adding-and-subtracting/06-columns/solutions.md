@@ -49,7 +49,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:col-zero
-(a) 245 (b) 355 (c) 397 (d) 899. (d)'de hızlı yol, 900'den 1 geriye doğru saymaktır.
+(a) 245 (b) 355 (c) 397 (d) 899. (d)'de hızlı yol, 900'den geriye doğru 1 sayı saymaktır.
 :::
 
 ::: solution exr:col-train

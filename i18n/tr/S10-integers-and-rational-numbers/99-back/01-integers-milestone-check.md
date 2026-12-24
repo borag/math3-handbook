@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/S10-integers-and-rational-numbers/99-back/01-integers-milestone-check.md
 source_hash: "730662f5"
 translator: agent:tr-claude-sonnet-5-5-2026-12

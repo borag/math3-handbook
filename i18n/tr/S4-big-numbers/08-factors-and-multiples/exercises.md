@@ -63,7 +63,7 @@ Her çiftin bütün ortak bölenlerini bulun. (a) 16 ve 24 (b) 15 ve 20 (c) 9 ve
 :::
 
 ::: exercise exr:fmul-four {level=3}
-100'ün 4'ün katı olduğunu gösterin. Sonra 316'nın 4'ün katı olduğunu, 316'yı bölmeden açıklayın. @prop:fmul-add-multiples önermesini kullanın.
+100'ün 4'ün katı olduğunu gösterin. Sonra 316'nın 4'ün katı olduğunu, 316'yı bölmeden açıklayın. @prop:fmul-add-multiples kuralını kullanın.
 :::
 
 ::: exercise exr:fmul-first-move {level=3}

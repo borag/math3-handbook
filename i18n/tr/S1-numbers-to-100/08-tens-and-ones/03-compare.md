@@ -13,11 +13,11 @@ reviewed_by: ""
 :::
 
 ::: proposition prop:compare-tens-first (Önce onluklara bakın)
-İki basamaklı iki sayıyı karşılaştırmak için önce onluklara bakın. Daha çok onluku olan sayı daha büyüktür. Onluklar aynıysa daha çok birliği olan sayı daha büyüktür.
+İki basamaklı iki sayıyı karşılaştırmak için önce onluklara bakın. Onluğu daha çok olan sayı daha büyüktür. Onluklar aynıysa daha çok birliği olan sayı daha büyüktür.
 :::
 
 ::: proof (Neden işe yarar)
-Bir onluk fazlası, on çubuk fazlası demektir. Öbür sayının bundan fazla tek çubuğu en çok 9 olabilir, bu yüzden birlikleri bir onluğu hiçbir zaman karşılayamaz. Birlikler ancak onluklar aynı olduğunda karar verir.
+Bir onluk fazlası, on çubuk fazlası demektir. Öbür sayının tek çubukları en çok 9 fazla olabilir. 9 çubuk bir onluktan azdır, bu yüzden birlikler bir onluğun yerini hiçbir zaman tutamaz. Birlikler ancak onluklar aynı olduğunda karar verir.
 :::
 
 ::: example ex:compare-same-tens (Aynı onluklar)

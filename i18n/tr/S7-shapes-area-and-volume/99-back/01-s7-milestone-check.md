@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/S7-shapes-area-and-volume/99-back/01-s7-milestone-check.md
 source_hash: "6fdb5300"
 translator: agent:tr-claude-sonnet-5-5-2026-12

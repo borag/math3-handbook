@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/S18-exponentials-and-logarithms/99-back/01-s18-milestone-check.md
 source_hash: "f8d1de66"
 translator: agent:tr-claude-sonnet-5-5-2026-12

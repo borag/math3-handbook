@@ -15,12 +15,12 @@ reviewed_by: ""
 ::: answer chk:count-back
 1. Altı, beş: $7 - 2 = 5$.
 2. Yedi, sekiz: bu 2 sıçramadır, yani $8 - 6 = 2$.
-3. İleriye doğru sayın. 9'dan 10'a bir sıçramadır, yani $10 - 9 = 1$. 10'dan 9 geriye doğru saymak dokuz sözcük sürer.
+3. İleriye doğru sayın. 9'dan 10'a bir sıçramadır, yani $10 - 9 = 1$. 10'dan geriye doğru 9 sayı saymak için dokuz sayı söylemeniz gerekir.
 :::
 
 ::: answer chk:how-many-more
 1. 2 küp daha fazla.
-2. Canan'ın 3 bilyesi daha fazla.
+2. Canan'ın bilyeleri 3 fazla.
 3. $6 - 4 = 2$.
 :::
 
@@ -59,7 +59,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:back-or-up
-(a) 1 geriye doğru sayın: fark 8. (b) 8'den 9'a ileriye doğru sayın: fark 1. (c) 5'ten 6'ya ileriye doğru sayın: fark 1. (d) 2 geriye doğru sayın: dokuz, sekiz. Fark 8.
+(a) Geriye doğru 1 sayı sayın: fark 8. (b) 8'den 9'a ileriye doğru sayın: fark 1. (c) 5'ten 6'ya ileriye doğru sayın: fark 1. (d) Geriye doğru 2 sayı sayın: dokuz, sekiz. Fark 8.
 :::
 
 ::: solution exr:story-balloons
@@ -67,7 +67,7 @@ $7 - 2 = 5$. Eren'in şimdi 5 balonu var.
 :::
 
 ::: solution exr:story-compare
-$10 - 6 = 4$. Canan'ın Eren'den 4 deniz kabuğu fazla.
+$10 - 6 = 4$. Canan'ın deniz kabukları Eren'inkilerden 4 fazla.
 :::
 
 ::: solution exr:missing-in-difference
@@ -75,7 +75,7 @@ $10 - 6 = 4$. Canan'ın Eren'den 4 deniz kabuğu fazla.
 :::
 
 ::: solution exr:add-or-subtract
-(a) $4 + 3 = 7$ ördek. (b) $9 - 3 = 6$ ördek. (c) $8 - 5 = 3$ kart fazla. “Fazla” sözcüğü (a) şıkkında ve (c) şıkkında var, ama toplama hikâyesi yalnızca (a) şıkkıdır.
+(a) $4 + 3 = 7$ ördek. (b) $9 - 3 = 6$ ördek. (c) $8 - 5 = 3$ kart fazla. (c) şıkkı “kaç fazla?” diye sorar, ama bu bir toplama değil, çıkarma hikâyesidir. Toplama hikâyesi yalnızca (a) şıkkıdır.
 :::
 
 ::: solution exr:count-back-wrong

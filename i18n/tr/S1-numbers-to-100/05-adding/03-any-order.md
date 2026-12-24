@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@fig:domino-turn içindeki dominoya bakın. Bir yarısında 2 nokta, öbür yarısında 5 nokta var. Hepsi birlikte 7 nokta eder. Şimdi dominoyu ters çevirin. 5 solda, 2 sağda. Şimdi kaç nokta var?
+@fig:domino-turn içindeki dominoya bakın. Bir yarısında 2 nokta, öbür yarısında 5 nokta var. Hepsi birlikte 7 nokta eder. Şimdi dominoyu yarım tur döndürün. 5 solda, 2 sağda. Şimdi kaç nokta var?
 
 ::: figure fig:domino-turn {fig=s1-domino-turn width=0.67}
 Bir domino ve aynı dominonun ters çevrilmiş hâli. İkisinde de 7 nokta var.
@@ -25,7 +25,7 @@ Toplam, iki gruptaki nesnelerin birlikte kaç tane olduğunu söyler. $2 + 5$ ye
 Bu bilgi işinizi kolaylaştırır. $6 + 3 = 9$ olduğunu biliyorsanız $3 + 6 = 9$ olduğunu da bilirsiniz. İleriye doğru sayarken her zaman büyük sayıdan başlayabilirsiniz.
 
 ::: example ex:one-plus-nine (Bir artı dokuz)
-$1 + 9$ kaçtır? 1'den başlayıp 9 tane ileriye doğru mu sayacaksınız? Bu dokuz sözcük sürer. Sırayı çevirin: $9 + 1$. 9'dan bir fazla 10'dur. Yani $1 + 9 = 10$.
+$1 + 9$ kaçtır? 1'den başlayıp ileriye doğru 9 sayı mı sayacaksınız? O zaman dokuz sayı söylemeniz gerekir. Sırayı çevirin: $9 + 1$. 9'un 1 fazlası 10'dur. Yani $1 + 9 = 10$.
 :::
 
 ::: check chk:any-order

@@ -55,4 +55,4 @@ Sonraki sayfalardaki “Hazır mısınız?” testini yapın. Bu test, önceki k
 
 ## Kitabın sonunda
 
-Kitabın sonunda, “Hazır mısınız?” testiyle aynı büyüklükte, cevaplarıyla birlikte bir dönüm noktası kontrolü vardır. Dönüm noktası kontrolünü geçerseniz S23 Vektörler ve Karmaşık Sayılar kitabına ve S24 Önkalkülüs kitabına hazırsınız demektir. Her iki kitapta da sinüs ve kosinüs her adımda geri gelir.
+Kitabın sonunda, “Hazır mısınız?” testiyle aynı büyüklükte, cevaplarıyla birlikte bir kitap sonu değerlendirmesi vardır. Kitap sonu değerlendirmesini geçerseniz S23 Vektörler ve Karmaşık Sayılar kitabına ve S24 Önkalkülüs kitabına hazırsınız demektir. Her iki kitapta da sinüs ve kosinüs her adımda geri gelir.

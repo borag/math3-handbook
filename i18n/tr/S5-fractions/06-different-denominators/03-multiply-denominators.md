@@ -41,7 +41,7 @@ $$\frac{a}{b} + \frac{c}{d} = \frac{a \times d + c \times b}{b \times d}$$
 :::
 
 ::: proof (Neden işe yarar)
-Bir kareyi, @fig:common-area-proof içindeki gibi, $b$ sütuna ve $d$ satıra kesin. $b \times d$ eşit hücre vardır, bu yüzden her hücre karenin $\frac{1}{b \times d}$'idir. $\frac{a}{b}$ kesri $a$ sütundur. Her sütunda $d$ hücre vardır, bu yüzden $\frac{a}{b}$, $a \times d$ hücredir. $\frac{c}{d}$ kesri $c$ satırdır. Her satırda $b$ hücre vardır, bu yüzden $\frac{c}{d}$, $c \times b$ hücredir. Şimdi iki kesir de aynı büyüklükteki hücrelerle sayıldı. Birlikte $a \times d + c \times b$ hücre ederler ve her hücre $\frac{1}{b \times d}$'dir. Önermedeki kesir budur.
+Bir kareyi, @fig:common-area-proof içindeki gibi, $b$ sütuna ve $d$ satıra kesin. $b \times d$ eşit hücre vardır, bu yüzden her hücre karenin $\frac{1}{b \times d}$'idir. $\frac{a}{b}$ kesri $a$ sütundur. Her sütunda $d$ hücre vardır, bu yüzden $\frac{a}{b}$, $a \times d$ hücredir. $\frac{c}{d}$ kesri $c$ satırdır. Her satırda $b$ hücre vardır, bu yüzden $\frac{c}{d}$, $c \times b$ hücredir. Şimdi iki kesir de aynı büyüklükteki hücrelerle sayıldı. Birlikte $a \times d + c \times b$ hücre ederler ve her hücre $\frac{1}{b \times d}$'dir. Kuraldaki kesir budur.
 :::
 
 Formülü ezberlemeniz gerekmez. Kareyi hatırlayın: bir kesir için sütunlar, öbürü için satırlar ve hücreleri sayın.

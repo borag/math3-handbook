@@ -6,18 +6,18 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir sayfa üzerinde düz duran şekle **düzlemsel şekil** denir. Birçok düzlemsel şeklin çevresinde düz çizgiler vardır. Bu düz çizgilerin her biri şeklin bir **kenar**ıdır. İki kenarın kesiştiği noktaya **köşe** denir. @fig:sides-corners içindeki (a) resmine bakın. Bir kenar kalın çizgiyle gösterilmiş, bir köşenin de etiketi var.
+Üçgen, kare ve daire gibi, kâğıda çizebildiğimiz şekillere **geometrik şekil** denir. Birçok geometrik şeklin çevresinde düz çizgiler vardır. Bu düz çizgilerin her biri şeklin bir **kenar**ıdır. İki kenarın kesiştiği noktaya **köşe** denir. @fig:sides-corners içindeki (a) resmine bakın. Bir kenar kalın çizgiyle gösterilmiş, bir köşenin de etiketi var.
 
 ::: figure fig:sides-corners {fig=s1-sides-corners width=0.99}
 (a) Bir kenarı ve bir köşesi gösterilen üçgen. (b) Bir dikdörtgen. (c) Bir daire.
 :::
 
-3 kenarı ve 3 köşesi olan düzlemsel şekle **üçgen** denir. @fig:sides-corners (a) içindeki şekil bir üçgendir. (b) şeklinin 4 kenarı ve 4 köşesi vardır. (c) şekli yuvarlaktır. Hiç kenarı ve hiç köşesi yoktur. (c) gibi yuvarlak bir düzlemsel şekle **daire** denir. Bir dairenin üzerindeki her nokta, merkezinden aynı uzaklıktadır.
+3 kenarı ve 3 köşesi olan geometrik şekle **üçgen** denir. @fig:sides-corners (a) içindeki şekil bir üçgendir. (b) şeklinin 4 kenarı ve 4 köşesi vardır. (c) şekli yuvarlaktır. Hiç kenarı ve hiç köşesi yoktur. (c) gibi yuvarlak bir geometrik şekle **daire** denir. Dairenin çevresindeki çizgiye çember denir. Çemberin üzerindeki her nokta, merkezden aynı uzaklıktadır.
 
 Kenarları, hiçbirini iki kez saymadan nasıl sayarsınız? Parmağınızı bir köşenin üzerine koyun. Şeklin çevresinde kenarlar boyunca ilerleyin ve her kenarı geçerken sayın. Başladığınız köşeye geri döndüğünüzde durun. Köşeler için de aynısını yapın.
 
 ::: proposition prop:sides-corners (Kenarlar ve köşeler)
-Düz kenarlı bir düzlemsel şeklin köşe sayısı kenar sayısı kadardır.
+Düz kenarlı bir geometrik şeklin köşe sayısı kenar sayısı kadardır.
 :::
 
 ::: proof (Neden işe yarar)
@@ -43,5 +43,5 @@ Ucu aşağıda olan bir üçgen yine bir üçgendir. Sayfayı döndürün, şeki
 ::: check chk:sides-corners
 1. Bir üçgenin kaç kenarı vardır? Kaç köşesi vardır?
 2. Bir dairenin kaç köşesi vardır?
-3. Bir düzlemsel şeklin 5 düz kenarı var. Kaç köşesi vardır?
+3. Bir geometrik şeklin 5 düz kenarı var. Kaç köşesi vardır?
 :::

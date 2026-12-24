@@ -26,9 +26,9 @@ Bu bölüm, kitabın başındaki testin (@sec:are-you-ready) cevaplarını verir
 14. $936 \div 6 = 156$. S4, Bölüm 6'ya bakın.
 15. 1 m, 100 cm'dir. 1 kg, 1000 g'dır. 1 km, 1000 m'dir. 1 saat, 60 dakikadır. S2, Bölüm 9, S2, Bölüm 11 ve S4, Bölüm 10'a bakın.
 
-## Dönüm noktası kontrolü
+## Kitap sonu değerlendirmesi
 
-Bunlar, kitabın sonundaki dönüm noktası kontrolünün (@sec:s5-milestone-check) cevaplarıdır. Her cevabın yanında, fikri öğreten bu kitabın bölümü yazılıdır.
+Bunlar, kitabın sonundaki değerlendirmenin (@sec:s5-milestone-check) cevaplarıdır. Her cevabın yanında, fikri öğreten bu kitabın bölümü yazılıdır.
 
 1. (a) ve (c). (a) şıkkında 4 eşit parçanın 3'ü boyalıdır. (c) şıkkında 8 eşit dilimin 6'sı boyalıdır ve $\frac{6}{8} = \frac{3}{4}$. (b) şıkkında 4 parça eşit değildir. (d) şıkkında $\frac{2}{3}$ boyalıdır. Bölüm 1 ve 3'e bakın.
 2. A, $\frac{2}{3}$'dir; B, $\frac{4}{3} = 1\frac{1}{3}$'dir; C, $\frac{5}{3} = 1\frac{2}{3}$'dir. Bölüm 2 ve 7'ye bakın.

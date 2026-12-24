@@ -18,10 +18,10 @@ Bu bölümde şekillere adlarını veririz. Kenarlarını ve köşelerini sayar�
 
 Bu bölümde şunları öğreneceksiniz:
 
-- bir düzlemsel şeklin kenarlarını ve köşelerini bulmak ve saymak;
+- bir geometrik şeklin kenarlarını ve köşelerini bulmak ve saymak;
 - üçgenleri, daireleri, kareleri ve dikdörtgenleri döndürülmüş olsalar da adlandırmak;
 - küpleri, küreleri, silindirleri ve konileri adlandırmak;
-- hangi düzlemsel şekillerin bir geometrik cismin yüzleri olduğunu görmek.
+- hangi geometrik şekillerin bir geometrik cismin yüzleri olduğunu görmek.
 
 ## Başlamadan önce
 

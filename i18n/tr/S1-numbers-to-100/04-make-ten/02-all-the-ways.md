@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-7 sayısı 5 ile 2'dir. Aynı zamanda 4 ile 3'tür, 6 ile 1'dir. Bir sayı iki parçaya birden fazla yolla ayrılabilir. Bütün yolları bulduğumuzdan nasıl emin olabiliriz?
+7, 5 ile 2'den oluşur. 4 ile 3'ten ya da 6 ile 1'den de oluşur. Bir sayı iki parçaya birden fazla yolla ayrılabilir. Bütün yolları bulduğumuzdan nasıl emin olabiliriz?
 
 Önce bütün pullar koyu olsun. Sonra her adımda bir pulu beyaza çevirin. @fig:split-six bunu 6 pul için gösteriyor. Koyu parça her adımda bir eksilir, beyaz parça bir artar. Bütün 6 olarak kalır.
 

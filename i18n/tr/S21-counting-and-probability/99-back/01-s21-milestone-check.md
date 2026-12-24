@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/S21-counting-and-probability/99-back/01-s21-milestone-check.md
 source_hash: "8baf0370"
 translator: agent:tr-claude-sonnet-5-5-2026-12

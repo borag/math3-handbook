@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/S22-statistics/99-back/01-s22-milestone-check.md
 source_hash: "43fe63ff"
 translator: agent:tr-claude-sonnet-5-5-2026-12

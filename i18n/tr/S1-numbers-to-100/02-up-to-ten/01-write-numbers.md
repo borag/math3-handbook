@@ -12,7 +12,7 @@ Bir sayıyı bir işaretle yazabiliriz. 0, 1, 2, 3, 4, 5, 6, 7, 8 ve 9 işaretle
 0'dan 10'a kadar olan sayılar. Her kart sayıyı rakamlarla ve bir nokta grubu olarak gösterir. Noktalar beşerli sıralardadır.
 :::
 
-On, iki rakama ihtiyaç duyan ilk sayıdır: bir 1 ve bir 0. Bunun nedenini Bölüm 8'de öğreneceksiniz.
+10, iki rakamla yazılan ilk sayıdır: 1 ve 0. Bunun nedenini Bölüm 8'de öğreneceksiniz.
 
 ::: example ex:read-seven (Bir sayıyı okuyun)
 Canan bir otobüste 7 işaretini görüyor. “Yedi” diyor. Sonra @fig:digits-and-dots içinde 7'nin kartını buluyor. Kartta beş noktalık dolu bir sıra ve iki nokta daha var.

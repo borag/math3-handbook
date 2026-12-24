@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/G2-classical-geometry/99-back/02-g2-milestone-check.md
 source_hash: "c4ea9455"
 translator: agent:tr-claude-sonnet-5-5-2026-12

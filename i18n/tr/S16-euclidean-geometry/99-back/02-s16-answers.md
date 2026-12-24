@@ -26,7 +26,7 @@ Bunlar, kitabın başındaki @sec:s16-are-you-ready için cevaplardır. Her ceva
 14. $(a + b)^2 = a^2 + 2ab + b^2$ ve $(a - b)(a + b) = a^2 - b^2$. Ayrıca $x^2 - 5x + 6 = (x - 2)(x - 3)$. (S15, Bölüm 4 ve 5.)
 15. $x^2 - 2x - 15 = (x - 5)(x + 3) = 0$, bu yüzden $x = 5$ ya da $x = -3$. Ayrıca $\sqrt{50} = 5\sqrt{2}$ ve $\sqrt{12} \cdot \sqrt{3} = \sqrt{36} = 6$. (S15, Bölüm 2 ve 6.)
 
-## Dönüm noktası kontrolü
+## Kitap sonu değerlendirmesi
 
 Bunlar, @sec:s16-milestone-check için cevaplardır. Her cevaptan sonra parantez içinde, bu kitabın yeniden okumanız gereken bölümü yazılıdır.
 

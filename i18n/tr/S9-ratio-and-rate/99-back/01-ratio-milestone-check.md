@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/S9-ratio-and-rate/99-back/01-ratio-milestone-check.md
 source_hash: "b942c3c6"
 translator: agent:tr-claude-sonnet-5-5-2026-12

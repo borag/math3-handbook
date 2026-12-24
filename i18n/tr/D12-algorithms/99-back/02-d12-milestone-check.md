@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/D12-algorithms/99-back/02-d12-milestone-check.md
 source_hash: "4641d194"
 translator: agent:tr-claude-sonnet-5-5-2026-12

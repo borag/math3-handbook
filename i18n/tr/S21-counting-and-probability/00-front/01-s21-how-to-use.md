@@ -55,4 +55,4 @@ Sonraki sayfalardaki “Hazır mısınız?” testini yapın. Bu test, önceki k
 
 ## Kitabın sonunda
 
-Kitabın sonunda “Hazır mısınız?” testiyle aynı boyutta, cevaplarıyla birlikte bir dönüm noktası kontrolü vardır. Dönüm noktası kontrolünü geçerseniz S22 İstatistik ve S24 Önkalkülüs kitaplarına hazırsınız demektir. Bu kitaptaki sayma, olasılıkla ilgili bütün sonraki çalışmalarda yeniden karşınıza çıkar.
+Kitabın sonunda “Hazır mısınız?” testiyle aynı boyutta, cevaplarıyla birlikte bir kitap sonu değerlendirmesi vardır. Kitap sonu değerlendirmesini geçerseniz S22 İstatistik ve S24 Önkalkülüs kitaplarına hazırsınız demektir. Bu kitaptaki sayma, olasılıkla ilgili bütün sonraki çalışmalarda yeniden karşınıza çıkar.

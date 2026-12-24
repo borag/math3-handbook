@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolünün cevapları
+title: Kitap sonu değerlendirmesinin cevapları
 source: content/S21-counting-and-probability/99-back/02-s21-answers.md
 source_hash: "cbef42ef"
 translator: agent:tr-claude-sonnet-5-5-2026-12

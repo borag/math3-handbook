@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/S6-decimals-and-percent/99-back/01-s6-milestone-check.md
 source_hash: "a0f7a6e8"
 translator: agent:tr-claude-sonnet-5-5-2026-12

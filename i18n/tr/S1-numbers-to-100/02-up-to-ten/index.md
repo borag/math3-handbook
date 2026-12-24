@@ -20,7 +20,7 @@ Bu bölümde şunları öğreneceksiniz:
 
 - 0'dan 10'a kadar olan sayıları rakamlarla okumak ve yazmak;
 - içinde hiçbir şey olmayan bir grup için sıfırı kullanmak;
-- bir sayının bir fazlasını ve bir eksikini bulmak;
+- bir sayının bir fazlasını ve bir eksiğini bulmak;
 - bir sayıyı onluk çerçevede göstermek ve onu beş ve birkaç daha olarak görmek;
 - bir sayıyı sayı doğrusunda bulmak ve doğru boyunca ilerlemek.
 

@@ -50,7 +50,7 @@ $$2\frac{3}{5} = \frac{2 \times 5 + 3}{5} = \frac{13}{5}$$
 Beşte birlere ayrılmış iki dolu şerit ve üçüncü şeridin 3 tane beşte biri. Boyalı beşte birler 1'den 13'e kadar sayılmıştır.
 :::
 
-Bir tam sayılı kesri bileşik kesir olarak yazmak için doğal sayıyı paydayla çarpın ve payı ekleyin. Payda aynı kalır. Bu, önermenin tersten okunuşudur: $q\frac{r}{b} = \frac{q \times b + r}{b}$.
+Bir tam sayılı kesri bileşik kesir olarak yazmak için doğal sayıyı paydayla çarpın ve payı ekleyin. Payda aynı kalır. Bu, kuralın tersten okunuşudur: $q\frac{r}{b} = \frac{q \times b + r}{b}$.
 
 ::: example ex:mixed-four-and-a-sixth (Dört tam altıda bir)
 $4\frac{1}{6}$ kesrini bileşik kesir olarak yazın. Dört bütün $4 \times 6 = 24$ tane altıda bir eder. 1 tane altıda bir daha eklenince 25 tane altıda bir olur: $4\frac{1}{6} = \frac{25}{6}$. Bölmeyle kontrol edin: $25 \div 6 = 4$ kalan 1.

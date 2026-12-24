@@ -71,12 +71,12 @@ $8 + 6$ işlemini iki yolla bulun: 8 ile onluğa tamamlayın ve 6 ile onluğa ta
 :::
 
 ::: exercise exr:bingo-board {level=3}
-Onlu sayı bingosunda kartlar 1'den 9'a kadar gider. 11'den 18'e kadar hangi sayıları elde etmek en zordur? Hangi tahtayı yapardınız? Görmek için oyunu bir arkadaşınızla ya da bir yetişkinle oynayın.
+“11'den 18'e bingo” oyununda kartlar 1'den 9'a kadar gider. 11'den 18'e kadar hangi sayıları elde etmek en zordur? Hangi tahtayı yapardınız? Görmek için oyunu bir arkadaşınızla ya da bir yetişkinle oynayın.
 :::
 
 ## Konuşalım
 
-- Bir yetişkinle “on bir, on iki, on üç” biçiminde 20'ye kadar sayın. Hangi yol daha kolay?
+- Bir yetişkinle 11'den 19'a kadar sayın. Her sayıda önce onluğu mu söylüyorsunuz, birlikleri mi?
 - Evinizde başka bir dil konuşan biri varsa, ondan 11'den 20'ye kadar olan sayıları o dilde söylemesini isteyin. Sözcükler onluğu gösteriyor mu?
 - $9 + 5$ işlemini saymadan nasıl bulduğunuzu bir yetişkine anlatın.
 - Onluk ve birkaç tane daha hâlinde gelen şeyler bulun: kutulardaki yumurtalar, paketlerdeki boya kalemleri, parmaklar ve ayak parmakları.

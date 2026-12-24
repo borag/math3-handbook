@@ -12,7 +12,7 @@ Artı işareti $+$ ilk kez 1489'da, Almanyalı Johannes Widmann'ın tüccarlar i
 
 ## Buradan nereye
 
-Bölüm 6'da çıkarırsınız ve her çıkarma işleminin yanında bir toplama işleminin geldiğini görürsünüz. Bölüm 7'de toplamı 10'dan büyük olan sayıları toplarsınız ve on çiftleri ile ikiz toplamalar size yardım eder. Bölüm 8'de onlukları toplarsınız. Bu bölümün iki bilgisi, yani sıranın önemli olmadığı ve sıfırın hiçbir şey eklemediği, bütün sayılar için doğru kalır.
+Bölüm 6'da çıkarırsınız ve her çıkarma işleminin yanında bir toplama işleminin geldiğini görürsünüz. Bölüm 7'de toplamı 10'dan büyük olan sayıları toplarsınız ve toplamı 10 olan sayılar ile ikiz toplamalar size yardım eder. Bölüm 8'de onlukları toplarsınız. Bu bölümün iki bilgisi, yani sıranın önemli olmadığı ve sıfırın hiçbir şey eklemediği, bütün sayılar için doğru kalır.
 
 ## Çocukla birlikte okuyan yetişkin için
 

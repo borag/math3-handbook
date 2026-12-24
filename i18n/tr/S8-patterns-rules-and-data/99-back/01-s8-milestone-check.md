@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/S8-patterns-rules-and-data/99-back/01-s8-milestone-check.md
 source_hash: "3a8d9b33"
 translator: agent:tr-claude-sonnet-5-5-2026-12

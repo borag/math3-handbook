@@ -23,11 +23,11 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:which-is-more {level=1}
-Hangi sayı daha fazla? (a) 3 ya da 8 (b) 10 ya da 6 (c) 0 ya da 1
+Hangi sayı daha büyük? (a) 3 mü, 8 mi? (b) 10 mu, 6 mı? (c) 0 mı, 1 mi?
 :::
 
 ::: exercise exr:which-is-less {level=1}
-Hangi sayı daha az? (a) 5 ya da 2 (b) 9 ya da 7 (c) 4 ya da 10
+Hangi sayı daha küçük? (a) 5 mi, 2 mi? (b) 9 mu, 7 mi? (c) 4 mü, 10 mu?
 :::
 
 ::: exercise exr:read-signs {level=1}

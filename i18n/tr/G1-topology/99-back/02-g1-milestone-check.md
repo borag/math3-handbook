@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/G1-topology/99-back/02-g1-milestone-check.md
 source_hash: "6989e181"
 translator: agent:tr-claude-sonnet-5-5-2026-12

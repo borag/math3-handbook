@@ -31,7 +31,7 @@ Bir fazla, sağa doğru bir adımdır. Bir eksik, sola doğru bir adımdır. @fi
 :::
 
 ::: example ex:frog-back (Kurbağa geri gidiyor)
-Bir kurbağa 8'de duruyor. Sola doğru bir sıçrama yapıyor. Şimdi nerededir? 8'in solundaki bir adım 7'dir. Demek ki kurbağa 7'dedir. Bu, 8'den bir eksiktir.
+Bir kurbağa 8'de duruyor. Sola doğru bir sıçrama yapıyor. Şimdi nerededir? 8'in bir adım solunda 7 vardır. Demek ki kurbağa 7'dedir. Bu, 8'den bir eksiktir.
 :::
 
 ::: check chk:number-line-to-ten

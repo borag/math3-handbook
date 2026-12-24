@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım, kitabın başındaki testin (@sec:s6-are-you-ready) ve kitabın sonundaki dönüm noktası kontrolünün (@sec:s6-milestone-check) cevaplarını verir. İlk testin her cevabının yanında, fikri öğreten önceki kitabın ilgili yeri vardır. Bir cevap yanlışsa o yeri yeniden okuyun. Sonra soruyu yeniden deneyin.
+Bu kısım, kitabın başındaki testin (@sec:s6-are-you-ready) ve kitabın sonundaki değerlendirmenin (@sec:s6-milestone-check) cevaplarını verir. İlk testin her cevabının yanında, fikri öğreten önceki kitabın ilgili yeri vardır. Bir cevap yanlışsa o yeri yeniden okuyun. Sonra soruyu yeniden deneyin.
 
 ## Hazır mısınız?
 
@@ -26,9 +26,9 @@ Bu kısım, kitabın başındaki testin (@sec:s6-are-you-ready) ve kitabın sonu
 14. 6 yarım, çünkü her bütünde 2 yarım vardır. $3 \div \frac{1}{2} = 6$. Bkz. S5, Bölüm 10.
 15. 1 m, 100 cm'dir. 1 cm, 10 mm'dir. 1 kg, 1000 g'dır. 1 L, 1000 mL'dir. Bkz. S2, Bölüm 9 ve S4, Bölüm 10. Bu kitapta Bölüm 8, milimetre hakkında daha fazlasını anlatır.
 
-## Dönüm noktası kontrolü
+## Kitap sonu değerlendirmesi
 
-Bunlar, kitabın sonundaki dönüm noktası kontrolünün (@sec:s6-milestone-check) cevaplarıdır. Her cevabın yanında, fikri öğreten bu kitabın bölümü vardır. Bir cevap yanlışsa o bölümü yeniden okuyun.
+Bunlar, kitabın sonundaki değerlendirmenin (@sec:s6-milestone-check) cevaplarıdır. Her cevabın yanında, fikri öğreten bu kitabın bölümü vardır. Bir cevap yanlışsa o bölümü yeniden okuyun.
 
 1. İlk kare $0.47 = \frac{47}{100}$ değerini gösterir. İkinci kare $0.06 = \frac{6}{100}$ değerini gösterir, bu da $\frac{3}{50}$'tür. Bkz. Bölüm 1.
 2. A, 0.3'tür; B, 0.65'tir; C, 4.27'dir. B, 0.6 ile 0.7'nin tam ortasındadır. Bkz. Bölüm 1.

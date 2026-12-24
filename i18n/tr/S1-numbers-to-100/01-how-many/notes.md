@@ -20,4 +20,4 @@ Bölüm 2'de sayıları rakamlarla yazacak ve sıfır ile tanışacaksınız: bo
 
 ## Çocukla birlikte okuyan yetişkin için
 
-Bu bölümdeki beş sayma kuralı, çocukların saymayı nasıl öğrendiğini inceleyen bir çalışmadan gelir [@gelman1978]. Kurallar şunlardır: her şey için bir sözcük, sözcükler sabit bir sırada ve son sözcük sayı olarak. Ayrıca her şey sayılabilir ve sayma sırası sayıyı değiştirmez. Saymayı öğrenmenin adımlarını ve her adım için etkinlikleri gösteren, aileler ve öğretmenler için yazılmış bir kitap [@clements2014] kaynağıdır.
+Bu bölümdeki beş sayma kuralı, çocukların saymayı nasıl öğrendiğini inceleyen bir çalışmadan gelir [@gelman1978]. Kurallar şunlardır: her şey için bir sözcük, sözcükler sabit bir sırada ve son sözcük sayı olarak. Ayrıca her şey sayılabilir ve sayma sırası sayıyı değiştirmez. Saymayı öğrenmenin adımlarını ve her adım için etkinlikleri, aileler ve öğretmenler için yazılmış şu kitapta bulabilirsiniz: [@clements2014].

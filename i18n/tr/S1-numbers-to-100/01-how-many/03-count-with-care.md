@@ -9,7 +9,7 @@ reviewed_by: ""
 Bölümün başındaki elmalara dönelim. 7 elma var ama Canan 8 dedi. @fig:apple-twice Canan'ın sayımını gösteriyor.
 
 ::: figure fig:apple-twice {fig=s1-apple-twice width=0.69}
-Canan'ın sayımı. Halkanın içindeki elma iki sözcük aldı: “dört” ve “beş”. Bu yüzden son sözcüğü “sekiz” oldu ama yalnızca 7 elma var.
+Canan'ın sayımı. Canan, halkanın içindeki elma için iki sayı söyledi: “dört” ve “beş”. Bu yüzden son sözcüğü “sekiz” oldu ama yalnızca 7 elma var.
 :::
 
 ::: pitfall pit:count-twice (Bir şeyi iki kez saymak)
@@ -19,7 +19,7 @@ Dağınık bir grupta bir şeyi iki kez saymak kolaydır. O zaman bulduğunuz sa
 Eren 6 dedi. @fig:apple-missed Eren'in sayımını gösteriyor.
 
 ::: figure fig:apple-missed {fig=s1-apple-missed width=0.69}
-Eren'in sayımı. Kesik çizgili halkanın içindeki elma hiç sözcük almadı. Bu yüzden son sözcüğü “altı” oldu ama 7 elma var.
+Eren'in sayımı. Eren, kesik çizgili halkanın içindeki elma için hiç sayı söylemedi. Bu yüzden son sözcüğü “altı” oldu ama 7 elma var.
 :::
 
 ::: pitfall pit:miss-one (Bir şeyi atlamak)
@@ -28,7 +28,7 @@ Bir şeyi atlamak da kolaydır. O zaman bulduğunuz sayı gerçeğinden küçük
 
 ## Her şeyi bir kez saymanın üç yolu
 
-Her şeyin tek bir sözcük almasını sağlamanın üç yolu şunlardır.
+Her nesneyi yalnızca bir kez saymanın üç yolu vardır.
 
 1. Saydığınız her şeyi yerinden oynatın. Onu yeni bir yere koyun. Eski yerde kalanlar henüz saymadıklarınızdır. @fig:move-to-row bunu düğmelerle gösteriyor.
 2. Kâğıt üzerinde, Eren'in @fig:fish-marked içinde balıklarla yaptığı gibi, saydığınız her şeyin üzerine küçük bir işaret koyun.

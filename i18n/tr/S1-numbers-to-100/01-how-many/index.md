@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Canan ile Eren'in bir kase elması var. Canan elmaları sayıyor ve “sekiz” diyor. Eren sayıyor ve “altı” diyor. İkisi birden doğru olamaz. @fig:apples-opening içindeki elmalara bakın. Parmağınızla sayın.
+Canan ile Eren'in bir kâse elması var. Canan elmaları sayıyor ve “sekiz” diyor. Eren sayıyor ve “altı” diyor. İkisi birden doğru olamaz. @fig:apples-opening içindeki elmalara bakın. Parmağınızla sayın.
 
 ::: figure fig:apples-opening {fig=s1-apples-opening width=0.86}
 Canan 8 elma olduğunu söylüyor. Eren 6 olduğunu söylüyor. Elmaları kendiniz sayın. Kim haklı?

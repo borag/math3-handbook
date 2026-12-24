@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Canan kuşları sayarken söylediği son sözcük “beş” olur. Demek ki çitin üzerinde beş kuş var. Bir sayımın son sözcüğü, kaç şey olduğunu söyler. Bu, gruptaki şeylerin **sayı**sıdır. Kuşların sayısı 5'tir.
+Canan'ın kuşları sayarken söylediği son sözcük “beş”tir. Demek ki çitin üzerinde beş kuş var. Bir sayımın son sözcüğü, kaç şey olduğunu söyler. Bu, gruptaki şeylerin **sayı**sıdır. Kuşların sayısı 5'tir.
 
 “Kaç tane?” sorusunu cevaplamak için yeniden saymanız gerekmez. Sayımınızın son sözcüğünü söyleyin.
 
@@ -33,5 +33,5 @@ Gözlerinizi kapatın. Bir yetişkin üç kez el çırpıyor. Her alkış için 
 ::: check chk:the-last-word
 1. Eren birkaç fincan sayıyor: “bir, iki, üç, dört, beş, altı”. Kaç fincan var?
 2. Canan aynı fincanları öbür uçtan sayıyor. Son sözcüğü nedir?
-3. Evinizdeki kapıları sayın. Sonra onları farklı bir sırayla yeniden sayın. Ne görüyorsunuz?
+3. Evinizdeki kapıları sayın. Sonra onları farklı bir sırayla yeniden sayın. Ne fark ettiniz?
 :::

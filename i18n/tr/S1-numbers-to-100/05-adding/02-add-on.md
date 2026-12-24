@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$5 + 3$ işlemini nasıl bulursunuz? Bütün nesneleri birden başlayarak sayabilirsiniz: bir, iki, üç, dört, beş, altı, yedi, sekiz. Bu yol işe yarar ama yavaştır. Daha hızlı bir yol var.
+$5 + 3$ işlemini nasıl bulursunuz? Bütün nesneleri 1'den başlayarak sayabilirsiniz: bir, iki, üç, dört, beş, altı, yedi, sekiz. Bu yol işe yarar ama yavaştır. Daha hızlı bir yol var.
 
 İlk grubun 5 olduğunu zaten biliyorsunuz. O hâlde onu yeniden saymayın. 5'ten başlayın ve 3 tane daha sayın: altı, yedi, sekiz. Son sözcük olan sekiz, toplamdır. Buna **ileriye doğru saymak** denir. @fig:count-on-line bunu sayı doğrusu üzerinde gösteriyor: 5'ten başlayın ve sağa doğru 3 sıçrama yapın.
 
@@ -25,7 +25,7 @@ Bazı çocuklar 5'ten başlar ve 3 nokta için “beş, altı, yedi” der. O za
 :::
 
 ::: example ex:count-on-big-first (Büyük sayıdan başlayın)
-$2 + 6$ kaçtır? 2'den ileriye doğru saymak 6 sözcük alır: üç, dört, beş, altı, yedi, sekiz. 6'dan ileriye doğru saymak yalnızca 2 sözcük alır: yedi, sekiz. İkisi de 8 verir. Büyük sayıdan başlamak daha hızlıdır. Bunu neden yapabileceğinizi bir sonraki kısım anlatır.
+$2 + 6$ kaçtır? 2'den başlarsanız 6 sayı söylersiniz: üç, dört, beş, altı, yedi, sekiz. 6'dan başlarsanız yalnızca 2 sayı söylersiniz: yedi, sekiz. İkisi de 8 verir. Büyük sayıdan başlamak daha hızlıdır. Bunu neden yapabileceğinizi bir sonraki kısım anlatır.
 :::
 
 ::: check chk:add-on

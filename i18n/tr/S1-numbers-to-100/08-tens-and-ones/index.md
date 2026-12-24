@@ -26,8 +26,8 @@ Bu bölümde şunları öğreneceksiniz:
 
 ## Başlamadan önce
 
-Onlu sayıları bir onluk ve birkaç birlik olarak biliyorsunuz (Bölüm 7). Sayıları $<$ ve $>$ ile karşılaştırabiliyorsunuz (Bölüm 3).
+11'den 19'a kadar olan sayıları bir onluk ve birkaç birlik olarak biliyorsunuz (Bölüm 7). Sayıları $<$ ve $>$ ile karşılaştırabiliyorsunuz (Bölüm 3).
 
 ::: note {for=parents}
-Bu bölüm, yazılı aritmetiğin tamamının temelidir: bir rakamın yeri onun değerini söyler. 34 içindeki 3, üç değil, üç onluk demektir. Çocuklar bunu en iyi, onlukları çubuklarla ve lastiklerle, pipetlerle ya da birbirine geçen küplerle kendileri yaptıklarında ve desteleri “on, yirmi, otuz” diye saydıklarında anlar. Sık yapılan hatalar, 34'ü 43 diye okumak, İngilizcedeki “fourteen” (on dört) ile “forty” (kırk) sözcüklerini karıştırmak ve otuz dört için 304 yazmaktır (30 ve sonra 4). Nasıl yardım edebilirsiniz: çocuk bir sayı yazdığında “kaç onluk? kaç birlik?” diye sorun ve çocuğun bunu destelerle göstermesine izin verin.
+Bu bölüm, yazılı aritmetiğin tamamının temelidir: bir rakamın yeri onun değerini söyler. 34'teki 3, üç değil, üç onluk demektir. Çocuklar bunu en iyi, onlukları çubuklarla ve lastiklerle, pipetlerle ya da birbirine geçen küplerle kendileri yaptıklarında ve desteleri “on, yirmi, otuz” diye saydıklarında anlar. Sık yapılan hatalar, 34'ü 43 diye okumak, 14 ile 40'ı karıştırmak (ikisinde de 4 rakamı vardır) ve otuz dört için 304 yazmaktır (30 ve sonra 4). Nasıl yardım edebilirsiniz: çocuk bir sayı yazdığında “kaç onluk? kaç birlik?” diye sorun ve çocuğun bunu destelerle göstermesine izin verin.
 :::

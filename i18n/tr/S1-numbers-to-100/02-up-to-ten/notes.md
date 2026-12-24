@@ -20,4 +20,4 @@ Bölüm 3'te iki sayıyı karşılaştıracaksınız: hangisi fazla, hangisi az.
 
 ## Çocukla birlikte okuyan yetişkin için
 
-Doğal sayıların, sıfırın ve sayı doğrusunun yetişkinler için açık bir anlatımı, ilk okul yıllarının öğretmenleri için yazılmış olarak [@wu2011] kaynağındadır. Japonya'dan gelen birçok ders kitabı, en başından itibaren onluk çerçeveyi ve “beş ve birkaç tane daha” yaklaşımını kullanır. 1. sınıf kitaplarından birinin İngilizce basımı [@hironaka2006] kaynağıdır. Onluk çerçeve ve sayı doğrusuyla adım adım oyun fikirleri [@clements2014] kaynağındadır.
+Doğal sayıları, sıfırı ve sayı doğrusunu ilkokul öğretmenleri için açıkça anlatan bir kitap: [@wu2011]. Japonya'dan gelen birçok ders kitabı, en başından itibaren onluk çerçeveyi ve “beş ve birkaç tane daha” yaklaşımını kullanır. 1. sınıf kitaplarından birinin İngilizce baskısı için bkz. [@hironaka2006]. Onluk çerçeve ve sayı doğrusuyla adım adım oyun fikirleri [@clements2014] kaynağındadır.

@@ -35,7 +35,7 @@ Saat tam 9'da yelkovan hangi sayıyı gösterir? Akrep hangi sayıyı gösterir?
 :::
 
 ::: exercise exr:fix-measure {level=2}
-Eren bir kitabı ataşlarla ölçüyor. Ataçların arasında boşluk bırakıyor ve 5 buluyor. Gerçek ataş sayısı 5'ten fazla mı olur, az mı? Neden?
+Eren bir kitabı ataşlarla ölçüyor. Ataşların arasında boşluk bırakıyor ve 5 buluyor. Gerçek ataş sayısı 5'ten fazla mı olur, az mı? Neden?
 :::
 
 ::: exercise exr:ribbons-order {level=2}

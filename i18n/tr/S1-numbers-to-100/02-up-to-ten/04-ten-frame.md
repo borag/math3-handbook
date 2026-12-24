@@ -32,7 +32,7 @@ Bir onluk çerçevede 9'u nasıl görürsünüz? Üst sıra dolu: 5. Alt sırada
 
 İki oyuncu için ya da bir çocuk ve bir yetişkin için bir oyun. On kart yapın. Her karta bir onluk çerçeve çizin. İlk çerçeveye 1 pul, sonraki çerçeveye 2 pul koyun ve 10'a kadar böyle sürdürün. @fig:ten-frame-flash kartlardan üçünü gösteriyor.
 
-1. Bir oyuncu bir kartı kısa bir süre gösterir, “flaş” demek kadar. Sonra kartı saklar.
+1. Bir oyuncu bir kartı “flaş” diyecek kadar kısa bir süre gösterir. Sonra kartı saklar.
 2. Öbür oyuncu kartın üzerindeki sayıyı söyler.
 3. Kartı birlikte inceleyin. Cevap doğru muydu? Doğruysa oyuncu kartı alır.
 4. Sırayla oynayın. Bütün kartlar bitince daha çok kartı olan oyuncu kazanır.

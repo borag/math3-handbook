@@ -14,25 +14,25 @@ reviewed_by: ""
 
 13 sayısında soldaki 1 rakamı bir onluk olduğunu söyler. Sağdaki 3 rakamı 3 tane daha olduğunu söyler. @fig:ten-and-three (b) bunu iki kartla gösteriyor: 3 kartını 10 kartının 0'ının üstüne koyun, 13 elde edersiniz.
 
-11'den 19'a kadar olan sayılar **onlu sayı**lardır. Her biri bir onluk ve birkaç tane daha demektir:
+Şimdi **11'den 19'a kadar olan sayılar**a bakın. Her biri, bir onluk ve birkaç birlikten oluşur:
 
-| Sayı | On ve birkaç | Okunuşu (İngilizce) |
+| Sayı | On ve birkaç | Okunuşu |
 | --- | --- | --- |
-| 11 | on ve 1 | eleven |
-| 12 | on ve 2 | twelve |
-| 13 | on ve 3 | thirteen |
-| 14 | on ve 4 | fourteen |
-| 15 | on ve 5 | fifteen |
-| 16 | on ve 6 | sixteen |
-| 17 | on ve 7 | seventeen |
-| 18 | on ve 8 | eighteen |
-| 19 | on ve 9 | nineteen |
-| 20 | iki onluk | twenty |
+| 11 | on ve 1 | on bir |
+| 12 | on ve 2 | on iki |
+| 13 | on ve 3 | on üç |
+| 14 | on ve 4 | on dört |
+| 15 | on ve 5 | on beş |
+| 16 | on ve 6 | on altı |
+| 17 | on ve 7 | on yedi |
+| 18 | on ve 8 | on sekiz |
+| 19 | on ve 9 | on dokuz |
+| 20 | iki onluk | yirmi |
 
-İngilizce sözcükler kolay değildir. “Eleven” ve “twelve” sözcükleri on bir ya da on iki gibi duyulmaz. “Fourteen” sözcüğünde sondaki “teen” on demektir, yani “fourteen” “dört ve on” der. Başka diller önce onu söyler. Çincede 13, “shí sān” diye okunur ve “on üç” demektir. Japoncada “jū san”, Vietnamcada “mười ba” denir. Bu ikisi de “on üç” demektir.
+Türkçede 11'den 19'a kadar olan sayıların adında önce onluğu, sonra birlikleri söyleriz. On üç, bir onluk ve 3 birliktir. Sayıyı yazarken de aynı sırayı izleriz: önce 1, sonra 3. Başka diller de böyle yapar. Çincede 13, “shí sān” diye okunur ve “on üç” demektir. Japoncada “jū san”, Vietnamcada “mười ba” denir. Bu ikisi de “on üç” demektir. İngilizcede ise 14, “fourteen” diye okunur. Bu sözcük önce dördü, sonra onu söyler.
 
 ::: pitfall pit:thirteen-as-31 (On üç, 31 değildir)
-İngilizcede “thirteen” dediğinizde önce “three” sesini duyarsınız. Bu yüzden bazı çocuklar önce 3'ü yazar ve 31 elde eder. Ama 31 çok daha büyük bir sayıdır: üç onluk ve bir birliktir. @fig:thirteen-thirtyone içindeki resme bakın. On üç, on çubukluk bir deste ve 3 çubuktur. Otuz bir ise on çubukluk 3 deste ve 1 çubuktur. Bir onlu sayıyı yazarken her zaman önce onluk için 1'i, sonra öbür rakamı yazın.
+13 ile 31'de aynı rakamlar vardır, ama yerleri farklıdır. Bazı çocuklar rakamların yerini karıştırır ve on üç için 31 yazar. Ama 31 çok daha büyük bir sayıdır: üç onluk ve bir birliktir. @fig:thirteen-thirtyone içindeki resme bakın. On üç, on çubukluk bir deste ve 3 çubuktur. Otuz bir ise on çubukluk 3 deste ve 1 çubuktur. On üçü yazarken önce onluğu gösteren 1'i, sonra birlikleri gösteren 3'ü yazın.
 :::
 
 ::: figure fig:thirteen-thirtyone {fig=s1-thirteen-thirtyone width=0.61}

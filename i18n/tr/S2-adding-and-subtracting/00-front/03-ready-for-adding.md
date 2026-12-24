@@ -20,7 +20,7 @@ Neredeyse hepsini doğru yaparsanız hazırsınız. Bazılarını yanlış yapar
 2. Elli yedi sayısını rakamlarla yazın. Kaç onluğu var? Kaç birliği var?
 3. 48 ve 84 sayılarından hangisi daha büyüktür? Cevabı $>$ ya da $<$ işaretiyle yazın.
 4. Onar onar ileriye doğru sayın: 23, 33, 43 ve sonraki iki sayı.
-5. 59'dan bir fazla kaçtır? 80'den bir eksik kaçtır?
+5. 59'un 1 fazlası kaçtır? 80'in 1 eksiği kaçtır?
 6. Kutuya hangi sayı gelir? $7 + \square = 10$.
 7. $8 + 6$ işlemini bulun.
 8. $15 - 7$ işlemini bulun.

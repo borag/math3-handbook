@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/S23-vectors-and-complex-numbers/99-back/01-s23-milestone-check.md
 source_hash: "d82e1332"
 translator: agent:tr-claude-sonnet-5-5-2026-12

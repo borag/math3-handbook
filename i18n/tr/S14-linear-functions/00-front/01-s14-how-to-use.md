@@ -70,4 +70,4 @@ Kitabı tek başınıza okuyabilirsiniz ama onun hakkında konuştuğunuzda daha
 
 Bölüm 1, 2, 3 ve 4 doğruyu kurar: kurallar ve grafikleri, eğim, $y = mx + b$ denklemi ve iki noktadan geçen doğru. Onları sırayla okuyun. Bölüm 5 iki doğrunun eğimlerini karşılaştırır. Bölüm 6, 7 ve 8 iki denklemi aynı anda çözer: önce grafikle, sonra cebirin iki yöntemiyle. Bölüm 7 ve 8'den önce Bölüm 6'yı okuyun. Bölüm 9, 10 ve 11 doğruları kullanır: verileri anlatmak, tarifeleri ve fiyatları karşılaştırmak ve düzlemin bölgelerini işaretlemek için. Bölüm 8'den sonra bunları istediğiniz sırayla okuyabilirsiniz.
 
-Kitabın sonunda “Hazır mısınız?” testiyle aynı büyüklükte bir dönüm noktası kontrolü vardır. Onu çözebiliyorsanız sonraki kitaba hazırsınız: S15 Polinomlar ve İkinci Dereceden Denklemler.
+Kitabın sonunda “Hazır mısınız?” testiyle aynı büyüklükte bir kitap sonu değerlendirmesi vardır. Onu çözebiliyorsanız sonraki kitaba hazırsınız: S15 Polinomlar ve İkinci Dereceden Denklemler.

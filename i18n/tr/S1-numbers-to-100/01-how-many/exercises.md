@@ -63,7 +63,7 @@ Evinizdeki sandalyeleri sayın. Sonra onları yeniden sayın ama bu kez başka b
 :::
 
 ::: exercise exr:count-stairs {level=3}
-Bir merdiven bulun. Yukarı çıkarken basamakları sayın. Aşağı inerken yeniden sayın. Ne görüyorsunuz?
+Bir merdiven bulun. Yukarı çıkarken basamakları sayın. Aşağı inerken yeniden sayın. Ne fark ettiniz?
 :::
 
 ::: exercise exr:clap-count {level=3}
@@ -71,7 +71,7 @@ Bir arkadaşınızla oynayın. Arkadaşınız 1 ile 10 arasında bir sayıda el 
 :::
 
 ::: exercise exr:play-grab {level=3}
-@sec:see-at-once kısmındaki “Bir avuç, bir tahmin” oyununu üç kez oynayın. Her seferinde tahmininizi ve sayımı yazın. Hangi tahmin sayımına en yakındı? Tahminleriniz yaklaştı mı?
+@sec:see-at-once kısmındaki “Bir avuç, bir tahmin” oyununu üç kez oynayın. Her seferinde tahmininizi ve saydığınız sayıyı yazın. Hangi tahmininiz, saydığınız sayıya en yakındı? Tahminleriniz yaklaştı mı?
 :::
 
 ## Konuşalım

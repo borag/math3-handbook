@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolünün cevapları
+title: Kitap sonu değerlendirmesinin cevapları
 source: content/G4-manifolds/99-back/03-g4-milestone-answers.md
 source_hash: "47526137"
 translator: agent:tr-claude-sonnet-5-5-2026-12

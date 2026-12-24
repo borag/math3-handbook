@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolünün cevapları
+title: Kitap sonu değerlendirmesinin cevapları
 source: content/S18-exponentials-and-logarithms/99-back/02-s18-answers.md
 source_hash: "6c57a13e"
 translator: agent:tr-claude-sonnet-5-5-2026-12

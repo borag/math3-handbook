@@ -59,4 +59,4 @@ Sonraki sayfalardaki “Hazır mısınız?” testini yapın. Önceki kitapları
 
 ## Kitabın sonunda
 
-Kitabın sonunda, “Hazır mısınız?” testiyle aynı büyüklükte, cevaplarıyla birlikte bir dönüm noktası kontrolü vardır. Okul rafındaki sonraki kitapların hiçbiri bu kitabı gerektirmez, bu yüzden onu S21'den sonra istediğiniz zaman okuyabilirsiniz. Fikirler, normal eğriyi ve merkezî limit teoremini ispatlayan P1 Olasılık kitabında ve bu kitabın yöntemlerini o temel üzerinde yeniden kuran P2 İstatistik kitabında geri gelir.
+Kitabın sonunda, “Hazır mısınız?” testiyle aynı büyüklükte, cevaplarıyla birlikte bir kitap sonu değerlendirmesi vardır. Okul rafındaki sonraki kitapların hiçbiri bu kitabı gerektirmez, bu yüzden onu S21'den sonra istediğiniz zaman okuyabilirsiniz. Fikirler, normal eğriyi ve merkezî limit teoremini ispatlayan P1 Olasılık kitabında ve bu kitabın yöntemlerini o temel üzerinde yeniden kuran P2 İstatistik kitabında geri gelir.

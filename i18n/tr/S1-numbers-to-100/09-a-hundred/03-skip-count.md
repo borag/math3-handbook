@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Çorapları sayarken onları çiftler hâlinde sayabilirsiniz: 2, 4, 6, 8. Yalnızca her ikinci sayıyı söylersiniz. Böyle saymaya **ritmik saymak** denir. İkişer, beşer ve onar ritmik sayabilirsiniz. @fig:skip-count-line içindeki resme bakın. Doğru üzerindeki her sıçrama, aradaki sayıların üzerinden atlar.
+Çorapları sayarken onları çiftler hâlinde sayabilirsiniz: 2, 4, 6, 8. Sayıları birer atlayarak söylersiniz. Böyle saymaya **ritmik saymak** denir. İkişer, beşer ve onar ritmik sayabilirsiniz. @fig:skip-count-line içindeki resme bakın. Doğru üzerindeki her sıçrama, aradaki sayıların üzerinden atlar.
 
 ::: figure fig:skip-count-line {fig=s1-skip-count-line width=0.99}
 Sayı doğrusunda ritmik saymak: (a) ikişer, (b) beşer, (c) onar.

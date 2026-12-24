@@ -35,5 +35,5 @@ Bir arkadaşınızla ya da bir yetişkinle oynayın. Hepsi aynı boyda birkaç a
 ::: check chk:measure
 1. Bir boya kalemi 4 ataş uzunluğunda. Bir kaşık 7 ataş uzunluğunda. Hangisi daha uzun?
 2. Ataşlar neden uç uca değmeli?
-3. Bir masa 10 pipet uzunluğunda. Masa daha fazla mı, daha az mı ataş uzunluğundadır?
+3. Bir masa 10 pipet uzunluğunda. Masayı ataşla ölçersek 10'dan büyük bir sayı mı buluruz, 10'dan küçük bir sayı mı?
 :::

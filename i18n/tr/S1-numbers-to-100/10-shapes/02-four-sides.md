@@ -20,10 +20,10 @@ Noktalı ızgara üzerinde şekiller: (a) ve (b) şekillerinde her kenarın uzun
 @fig:square-rectangle içindeki (c) şekli bir köşesinin üzerinde durur. Bazı kişiler ona baklava dilimi der. Ama 4 kenarının uzunluğu aynıdır ve 4 dik köşesi vardır, bu yüzden bir karedir. Sayfayı biraz döndürün, şeklin bir kenarının üzerinde durduğunu görürsünüz.
 :::
 
-Düzlemsel şekillerle resimler yapabilirsiniz. Eren, @fig:shape-robot içinde kâğıt şekillerden bir robot yapıyor. Robotun başı bir karedir ve üstünde bir üçgen vardır. Gözleri ve düğmeleri dairedir.
+Geometrik şekillerle resimler yapabilirsiniz. Eren, @fig:shape-robot içinde kâğıt şekillerden bir robot yapıyor. Robotun başı bir karedir ve üstünde bir üçgen vardır. Gözleri ve düğmeleri dairedir.
 
 ::: figure fig:shape-robot {fig=s1-shape-robot width=0.32}
-Eren'in düzlemsel şekillerden yaptığı robot.
+Eren'in geometrik şekillerden yaptığı robot.
 :::
 
 ::: example ex:count-robot (Robottaki şekilleri sayın)

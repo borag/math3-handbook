@@ -35,7 +35,7 @@ Onlukların adları şunlardır:
 Onlukları saydıktan sonra tek çubukları ileriye doğru sayın. @fig:sticks-opening içindeki (b) kısmında “on, yirmi, otuz” diye sayın, sonra “otuz bir, otuz iki, otuz üç, otuz dört” deyin. Çubuk sayısı 34'tür.
 
 ::: pitfall pit:fourteen-forty (On dört kırk değildir)
-İngilizcede “fourteen” (on dört) ile “forty” (kırk) birbirine benzer, ama aynı sayı değildir. @fig:forty-fourteen içindeki resme bakın. On dört, 1 onluk ve 4 birliktir. Kırk ise 4 onluk ve 0 birliktir. İngilizcede “teen” duyduğunuzda bir onluk düşünün. “ty” duyduğunuzda onluklar düşünün: “forty” dört onluktur.
+14 ile 40'ın ikisinde de 4 rakamı vardır, ama bunlar aynı sayı değildir. 14'te 4 birlikleri, 40'ta 4 onlukları gösterir. @fig:forty-fourteen içindeki resme bakın. On dört, 1 onluk ve 4 birliktir. Kırk ise 4 onluk ve 0 birliktir.
 :::
 
 ::: figure fig:forty-fourteen {fig=s1-forty-fourteen width=0.67}
@@ -43,7 +43,7 @@ Onlukları saydıktan sonra tek çubukları ileriye doğru sayın. @fig:sticks-o
 :::
 
 ::: example ex:count-crayons (Boya kalemi kutuları)
-Her kutuda 10 boya kalemi var. Canan'ın 5 kutusu ve 2 tane daha boya kalemi var. Kutuları onar onar sayın: on, yirmi, otuz, kırk, elli. Sonra 2 ileriye doğru sayın: elli bir, elli iki. Canan'ın 52 boya kalemi var.
+Her kutuda 10 boya kalemi var. Canan'ın 5 kutusu ve 2 tane daha boya kalemi var. Kutuları onar onar sayın: on, yirmi, otuz, kırk, elli. Sonra ileriye doğru 2 sayı daha sayın: elli bir, elli iki. Canan'ın 52 boya kalemi var.
 :::
 
 ::: check chk:bundles-of-ten

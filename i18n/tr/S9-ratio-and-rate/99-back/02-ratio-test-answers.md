@@ -26,9 +26,9 @@ Bunlar kitabın başındaki testin cevaplarıdır. Her cevaptan sonra parantez i
 14. Çıktılar 5, 10, 15 ve 45'tir. (S8, Bölüm 4.)
 15. Evet. $(2, 3)$ ve $(4, 6)$ noktalarından geçen doğru $(0, 0)$ noktasından da geçer. (S8, Bölüm 5 ve 6.) Bu doğruyla @fig:front-three-tools içinde ve Bölüm 9'da yeniden karşılaşacaksınız.
 
-## Dönüm noktası kontrolü
+## Kitap sonu değerlendirmesi
 
-Bunlar dönüm noktası kontrolünün cevaplarıdır. Her cevaptan sonra parantez içinde, o beceriyi öğreten bölüm yazılıdır.
+Bunlar kitap sonu değerlendirmesinin cevaplarıdır. Her cevaptan sonra parantez içinde, o beceriyi öğreten bölüm yazılıdır.
 
 1. Suyun pirince oranı $5 : 2$'dir. Altı bardak pirinç, 2 bardaklık 3 gruptur. Bu yüzden $3 \times 5 = 15$ bardak su gerekir. (Bölüm 1.)
 2. $3 + 4 = 7$ kutu vardır ve $84 \div 7 = 12$'dir. Mai 36 madenî para, Leo 48 madenî para alır. (Bölüm 1.)

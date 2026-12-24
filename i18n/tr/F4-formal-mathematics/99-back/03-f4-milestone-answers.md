@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolünün cevapları
+title: Kitap sonu değerlendirmesinin cevapları
 source: content/F4-formal-mathematics/99-back/03-f4-milestone-answers.md
 source_hash: "f1addb6f"
 translator: agent:tr-claude-sonnet-5-5-2026-12

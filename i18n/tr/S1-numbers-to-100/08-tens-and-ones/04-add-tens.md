@@ -17,7 +17,7 @@ Yeni desteler onluktur, bu yüzden onlukların yanına gider. Şimdi 5 onluk var
 Onlukları da küçük sayıları toplar gibi toplayabilirsiniz. Tıpkı 3 ile 2'nin 5 etmesi gibi, üç onluk ile 2 onluk da 5 onluk eder. Yani $30 + 20 = 50$ ve $40 + 50 = 90$. Onluk çıkarmak da aynı şekilde işler: $70 - 30 = 40$, çünkü 7 onluktan 3 onluk çıkarınca 4 onluk kalır.
 
 ::: example ex:ten-more (On fazla)
-46'dan on fazla kaçtır? Bir deste ekleyin: 4 onluk 5 onluk olur. 6 birlik aynı kalır. 46'dan on fazla 56'dır.
+46'nın 10 fazlası kaçtır? Bir deste ekleyin: 4 onluk 5 onluk olur. 6 birlik aynı kalır. 46'nın 10 fazlası 56'dır.
 :::
 
 ## Oyun: Avuçla ve destele
@@ -30,6 +30,6 @@ Canan'ın avucu ve Eren'in avucu: onluk desteler ve tek çubuklar.
 
 ::: check chk:add-tens
 1. $40 + 30$ kaçtır?
-2. 25'ten on fazla kaçtır?
+2. 25'in 10 fazlası kaçtır?
 3. $63 + 20$ kaçtır?
 :::

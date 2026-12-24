@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolünün cevapları
+title: Kitap sonu değerlendirmesinin cevapları
 source: content/S20-sequences-and-series/99-back/02-s20-answers.md
 source_hash: "9c5f17fa"
 translator: agent:tr-claude-sonnet-5-5-2026-12

@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/S4-big-numbers/99-back/01-s4-milestone-check.md
 source_hash: "d750e39e"
 translator: agent:tr-claude-sonnet-5-5-2026-12

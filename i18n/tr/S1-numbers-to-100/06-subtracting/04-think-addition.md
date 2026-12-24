@@ -22,7 +22,7 @@ Bu dört işlem bir **işlem ailesi**dir. Aynı üç sayıyı kullanırlar. İki
 7 pulu iki parçaya ayrılmış düşünün: 3 koyu pul ve 4 beyaz pul. 3 koyu pulu çıkarırsanız 4 beyaz pul kalır. 4 beyaz pulu çıkarırsanız 3 koyu pul kalır. Grupta başka bir şey yoktur.
 :::
 
-Bu size çıkarmanın üçüncü bir yolunu verir. $9 - 7$ işlemini bulmak için şunu sorun: “7 ile kaç toplanınca 9 olur?” $7 + 2 = 9$ olduğunu biliyorsunuz, bu yüzden $9 - 7 = 2$ olur. Hiç saymanıza gerek yoktur. Bölüm 4'teki on çiftleri, 10'dan bir sayıyı çıkaran bütün işlemleri verir. Örneğin $6 + 4 = 10$ olduğu için $10 - 6 = 4$ olur.
+Bu size çıkarmanın üçüncü bir yolunu verir. $9 - 7$ işlemini bulmak için şunu sorun: “7 ile kaç toplanınca 9 olur?” $7 + 2 = 9$ olduğunu biliyorsunuz, bu yüzden $9 - 7 = 2$ olur. Hiç saymanıza gerek yoktur. Bölüm 4'teki toplamı 10 olan sayılar, 10'dan bir sayıyı çıkaran bütün işlemleri verir. Örneğin $6 + 4 = 10$ olduğu için $10 - 6 = 4$ olur.
 
 ::: example ex:family-of-ten (On için bir işlem ailesi)
 Bütünü 10, parçaları 8 ve 2 olan sayı bağının işlem ailesini yazın. İşlemler $8 + 2 = 10$, $2 + 8 = 10$, $10 - 8 = 2$ ve $10 - 2 = 8$'dir.
@@ -36,7 +36,7 @@ Lobut olarak 10 plastik şişeye ve yumuşak bir topa ihtiyacınız var. 10 şi�
 4, 3, 2 ve 1'lik sıralar hâlinde on lobut. Top 4 lobut devirdi ve 6 lobut hâlâ ayakta.
 :::
 
-Oyunu zihninizdeki on çiftleriyle oynayın. 3 lobut devrilirse 7 lobutun ayakta olduğunu hemen bilirsiniz, çünkü 3 ile 7 on eder.
+Oyunu toplamı 10 olan sayıları düşünerek oynayın. 3 lobut devrilirse 7 lobutun ayakta olduğunu hemen bilirsiniz, çünkü 3 ile 7 on eder.
 
 ::: check chk:think-addition
 1. Bütünü 6, parçaları 2 ve 4 olan sayı bağının işlem ailesini yazın.

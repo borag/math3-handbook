@@ -11,7 +11,7 @@ reviewed_by: ""
 :::
 
 ::: note {for=history}
-$=$ işareti ilk kez 1557'de, Galli Robert Recorde'un bir kitabında basıldı. Recorde, aynı uzunlukta iki çizgiyi seçti, çünkü “hiçbir iki şey bundan daha eşit olamaz”. $>$ ve $<$ işaretleri ilk kez 1631'de, İngiliz Thomas Harriot'un bir kitabında basıldı [@cajori1928, Cilt 1].
+$=$ işareti ilk kez 1557'de, Galli Robert Recorde'un bir kitabında basıldı. Recorde, aynı uzunlukta iki çizgiyi seçti, çünkü “iki şey birbirine bundan daha eşit olamaz”. $>$ ve $<$ işaretleri ilk kez 1631'de, İngiliz Thomas Harriot'un bir kitabında basıldı [@cajori1928, Cilt 1].
 :::
 
 ::: note {for=history}

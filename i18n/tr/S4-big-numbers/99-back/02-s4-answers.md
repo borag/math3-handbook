@@ -26,9 +26,9 @@ Bu kısım, kitabın başındaki testin (@sec:s4-are-you-ready) cevaplarını ve
 14. 24 kare, çünkü $6 \times 4 = 24$. S3, Bölüm 9'a bakın.
 15. 28 elma. Önce $5 \times 8 = 40$, sonra $40 - 12 = 28$. S3, Bölüm 1'e ve S2, Bölüm 8'e bakın.
 
-## Dönüm noktası kontrolü
+## Kitap sonu değerlendirmesi
 
-Bunlar, kitabın sonundaki dönüm noktası kontrolünün (@sec:s4-milestone-check) cevaplarıdır. Her cevabın yanında, o fikri öğreten bölüm yazılıdır. Bir cevabınız yanlışsa o bölümü yeniden okuyun.
+Bunlar, kitabın sonundaki değerlendirmenin (@sec:s4-milestone-check) cevaplarıdır. Her cevabın yanında, o fikri öğreten bölüm yazılıdır. Bir cevabınız yanlışsa o bölümü yeniden okuyun.
 
 1. A, $30\,000$'dir ve B, $75\,000$'dir. B, $70\,000$ ile $80\,000$'in tam ortasındadır. Bölüm 1'e bakın.
 2. (a) $45\,306$. Onlar basamağında 0 vardır. (b) 7'nin değeri 7 on bin, yani $70\,000$'dir. Bölüm 2'ye bakın.

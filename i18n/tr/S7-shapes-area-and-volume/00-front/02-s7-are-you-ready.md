@@ -12,7 +12,7 @@ Cevaplar kitabın sonundadır (@sec:s7-answers). Her cevabın yanında, o fikri 
 
 ## Sorular
 
-1. @fig:s7-ready-shapes içindeki (a) resminde yer alan düzlemsel şekillere bakın. Hangi şekiller üçgendir? Hangileri dikdörtgendir? Hangi dikdörtgen aynı zamanda karedir?
+1. @fig:s7-ready-shapes içindeki (a) resminde yer alan geometrik şekillere bakın. Hangi şekiller üçgendir? Hangileri dikdörtgendir? Hangi dikdörtgen aynı zamanda karedir?
 2. @fig:s7-ready-shapes içindeki (b) resminde yer alan geometrik cisimlere bakın. Her cismin adını söyleyin. Küpün kaç yüzü vardır?
 3. @fig:s7-ready-grid içindeki (a) resminde yer alan cetvele bakın. Kurşun kalemin uzunluğu ne kadardır? Cevabı santimetre ve milimetre cinsinden verin.
 4. Boşlukları doldurun. (a) 3 m 25 cm, ___ cm eder. (b) 1.4 m, ___ cm eder. (c) 85 mm, ___ cm eder.
@@ -29,7 +29,7 @@ Cevaplar kitabın sonundadır (@sec:s7-answers). Her cevabın yanında, o fikri 
 15. 3.1416 sayısını iki ondalık basamağa yuvarlayın, 28.26 sayısını da en yakın doğal sayıya yuvarlayın.
 
 ::: figure fig:s7-ready-shapes {fig=s7-ready-shapes width=1}
-Test için şekiller. (a) A'dan F'ye kadar harflerle gösterilen altı düzlemsel şekil. A uzun bir dikdörtgendir. B bir köşesi üzerinde duran bir üçgendir. C bir dairedir. D döndürülmüş bir karedir. E dik köşeli bir üçgendir. F dik duran bir dikdörtgendir. (b) P'den S'ye kadar harflerle gösterilen dört geometrik cisim: bir silindir, bir küp, bir koni ve bir küre.
+Test için şekiller. (a) A'dan F'ye kadar harflerle gösterilen altı geometrik şekil. A uzun bir dikdörtgendir. B bir köşesi üzerinde duran bir üçgendir. C bir dairedir. D döndürülmüş bir karedir. E dik köşeli bir üçgendir. F dik duran bir dikdörtgendir. (b) P'den S'ye kadar harflerle gösterilen dört geometrik cisim: bir silindir, bir küp, bir koni ve bir küre.
 :::
 
 ::: figure fig:s7-ready-grid {fig=s7-ready-grid width=1}

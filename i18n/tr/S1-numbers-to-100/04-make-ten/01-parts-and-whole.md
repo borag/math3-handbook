@@ -14,10 +14,10 @@ Bunu bir **sayı bağı** olarak çizebiliriz. Sayı bağında üç daire vardı
 (a) Yedi pul: 5 koyu ve 2 beyaz. (b) Sayı bağı: üstte 7 bütünü, altta 5 ve 2 parçaları.
 :::
 
-Sayı bağı iki yönde okunur. Parçalardan bütüne okuyun: 5 ile 2, 7 eder. Bütünden parçalara okuyun: 7, 5 ile 2'dir. İki okuma da doğrudur.
+Sayı bağı iki yönde okunur. Parçalardan bütüne okuyun: 5 ile 2, 7 eder. Bütünden parçalara okuyun: 7, 5 ile 2'den oluşur. İki okuma da doğrudur.
 
 ::: example ex:bond-crayons (Boya kalemleri için bir sayı bağı)
-@fig:crayons-opening içindeki Canan'ın boya kalemleri bir sayı bağı oluşturur. Bütün 10'dur. Bir parça kutudaki 6 boya kalemidir. Öbür parça masadaki 4 boya kalemidir. Yani 10, 6 ile 4'tür.
+@fig:crayons-opening içindeki Canan'ın boya kalemleri bir sayı bağı oluşturur. Bütün 10'dur. Bir parça kutudaki 6 boya kalemidir. Öbür parça masadaki 4 boya kalemidir. Yani 10, 6 ile 4'ten oluşur.
 :::
 
 ::: pitfall pit:whole-on-top (Hiçbir parça bütünden büyük değildir)

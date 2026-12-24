@@ -74,4 +74,4 @@ Acele etmeyin. Günde bir kısım yeterlidir. Bir kısım zorsa ertesi gün ona 
 
 ## Başlamadan önce
 
-Önce sonraki sayfalardaki “Hazır mısınız?” testini deneyin (@sec:s8-are-you-ready). Yaklaşık 20 dakika sürer. Çoğunu doğru yaparsanız Bölüm 1'den başlayın. Yapamazsanız cevaplar, önceki bir kitabın hangi bölümünü yeniden okumanız gerektiğini söyler. Kitabın sonunda dönüm noktası kontrolü (@sec:s8-milestone-check), kitaptan sonra neler yapabildiğinizi gösterir.
+Önce sonraki sayfalardaki “Hazır mısınız?” testini deneyin (@sec:s8-are-you-ready). Yaklaşık 20 dakika sürer. Çoğunu doğru yaparsanız Bölüm 1'den başlayın. Yapamazsanız cevaplar, önceki bir kitabın hangi bölümünü yeniden okumanız gerektiğini söyler. Kitabın sonunda kitap sonu değerlendirmesi (@sec:s8-milestone-check), kitaptan sonra neler yapabildiğinizi gösterir.

@@ -26,7 +26,7 @@ Bunlar kitabın başındaki testin cevaplarıdır. Her cevaptan sonra, parantez 
 14. Kırmızı gelme olabilirliği $\tfrac{3}{8}$, kırmızı gelmeme olabilirliği $\tfrac{5}{8}$'tir. Kırmızı gelmesi az olasıdır, çünkü $\tfrac{3}{8}$, $\tfrac{1}{2}$'den küçüktür. (S8, Bölüm 10.)
 15. 3 yolla: 1 ve 3, 2 ve 2, 3 ve 1. (S8, Bölüm 10.)
 
-## Dönüm noktası kontrolü
+## Kitap sonu değerlendirmesi
 
 Bunlar @sec:s13-milestone-check için cevaplardır. Her cevaptan sonra parantez, bu kitapta yeniden okunacak kısmı gösterir.
 

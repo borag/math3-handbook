@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolünün cevapları
+title: Kitap sonu değerlendirmesinin cevapları
 source: content/S3-multiplying-and-dividing/99-back/02-s3-answers.md
 source_hash: "e694f0d5"
 translator: agent:tr-claude-sonnet-5-5-2026-12

@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolünün cevapları
+title: Kitap sonu değerlendirmesinin cevapları
 source: content/D3-graph-theory/99-back/03-d3-milestone-answers.md
 source_hash: "71a0b0a4"
 translator: agent:tr-claude-sonnet-5-5-2026-12

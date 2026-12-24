@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolü
+title: Kitap sonu değerlendirmesi
 source: content/D3-graph-theory/99-back/02-d3-milestone-check.md
 source_hash: "d28af3ce"
 translator: agent:tr-claude-sonnet-5-5-2026-12

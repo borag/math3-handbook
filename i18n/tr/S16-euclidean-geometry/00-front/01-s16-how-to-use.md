@@ -49,4 +49,4 @@ Bölüm 1 ispatın ne olduğunu açıklar ve ilk aksiyomları verir: noktalar ve
 
 ## Kitabın sonunda
 
-Kitabın sonunda “Hazır mısınız?” testiyle aynı büyüklükte bir dönüm noktası kontrolü vardır: @sec:s16-milestone-check. İki testin cevapları @sec:s16-answers içindedir. Dönüm noktası kontrolünü geçerseniz S17 Fonksiyonlar ve Grafikler kitabına ve S19'daki trigonometriye hazırsınız.
+Kitabın sonunda “Hazır mısınız?” testiyle aynı büyüklükte bir kitap sonu değerlendirmesi vardır: @sec:s16-milestone-check. İki testin cevapları @sec:s16-answers içindedir. Kitap sonu değerlendirmesini geçerseniz S17 Fonksiyonlar ve Grafikler kitabına ve S19'daki trigonometriye hazırsınız.

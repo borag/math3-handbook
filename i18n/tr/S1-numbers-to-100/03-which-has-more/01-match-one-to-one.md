@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Her bardak için bir pipet var mı? Bunu öğrenmek için her bardağa bir pipet verin. Her pipet bir bardakla gider ve her bardak en çok bir pipet alır. Buna pipetleri bardaklarla **eşleştirmek** denir. @fig:match-straws içinde bardaklar ve pipetler eşleştirilmiş. Bir çizgi her pipeti kendi bardağına bağlıyor.
+Her bardak için bir pipet var mı? Bunu öğrenmek için her bardağa bir pipet verin. Bir bardağa birden fazla pipet koymayın. Buna pipetleri bardaklarla **eşleştirmek** denir. @fig:match-straws içinde bardaklar ve pipetler eşleştirilmiş. Bir çizgi her pipeti kendi bardağına bağlıyor.
 
 ::: figure fig:match-straws {fig=s1-match-straws width=0.73}
 Her pipet bir bardakla eşleştirildi. Bir bardağın pipeti yok.

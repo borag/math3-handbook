@@ -31,7 +31,7 @@ Her farkı bulun. (a) $7 - 0$ (b) $7 - 7$ (c) $10 - 0$ (d) $3 - 3$
 :::
 
 ::: exercise exr:ten-take {level=1}
-Her farkı bulmak için on çiftlerini kullanın. (a) $10 - 7$ (b) $10 - 4$ (c) $10 - 1$ (d) $10 - 5$
+Her farkı bulmak için toplamı 10 olan sayıları kullanın. (a) $10 - 7$ (b) $10 - 4$ (c) $10 - 1$ (d) $10 - 5$
 :::
 
 ::: exercise exr:read-aloud {level=1}
@@ -51,7 +51,7 @@ Eren'in 7 balonu var. İki balon patlıyor. Hikâye için bir matematik cümlesi
 :::
 
 ::: exercise exr:story-compare {level=2}
-Canan'ın 10 deniz kabuğu, Eren'in 6 deniz kabuğu var. Canan'ın kaç deniz kabuğu daha fazla? Bir matematik cümlesi yazın.
+Canan'ın 10 deniz kabuğu, Eren'in 6 deniz kabuğu var. Canan'ın deniz kabukları Eren'inkilerden kaç fazla? Bir matematik cümlesi yazın.
 :::
 
 ::: exercise exr:missing-in-difference {level=2}
@@ -59,7 +59,7 @@ Eksik sayıyı bulun. (a) $8 - \square = 5$ (b) $\square - 3 = 4$ (c) $6 - \squa
 :::
 
 ::: exercise exr:add-or-subtract {level=3}
-Her hikâye için $+$ ya da $-$ işaretini seçin ve cevabı bulun. (a) Bir gölette 4 ördek var ve 3 ördek daha geliyor. (b) Bir gölette 9 ördek var ve 3 ördek uçup gidiyor. (c) Canan'ın 8 kartı, Eren'in 5 kartı var. Canan'ın kaç kartı daha fazla?
+Her hikâye için $+$ ya da $-$ işaretini seçin ve cevabı bulun. (a) Bir gölette 4 ördek var ve 3 ördek daha geliyor. (b) Bir gölette 9 ördek var ve 3 ördek uçup gidiyor. (c) Canan'ın 8 kartı, Eren'in 5 kartı var. Canan'ın kartları Eren'inkilerden kaç fazla?
 :::
 
 ::: exercise exr:count-back-wrong {level=3}

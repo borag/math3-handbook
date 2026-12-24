@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolünün cevapları
+title: Kitap sonu değerlendirmesinin cevapları
 source: content/S1-numbers-to-100/99-back/02-s1-answers.md
 source_hash: "cfb020f6"
 translator: agent:tr-claude-sonnet-5-5-2026-12

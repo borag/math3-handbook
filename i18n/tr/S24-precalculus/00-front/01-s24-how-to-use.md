@@ -56,4 +56,4 @@ Sonraki sayfalardaki “Hazır mısınız?” testini çözün. Önceki kitaplar
 
 ## Kitabın sonunda
 
-Kitabın sonunda, “Hazır mısınız?” testiyle aynı büyüklükte, cevaplarıyla birlikte bir dönüm noktası kontrolü vardır. Dönüm noktası kontrolünü geçerseniz N1 Analiz'e ve serinin ilk üniversite kitaplarına hazırsınız demektir.
+Kitabın sonunda, “Hazır mısınız?” testiyle aynı büyüklükte, cevaplarıyla birlikte bir kitap sonu değerlendirmesi vardır. Kitap sonu değerlendirmesini geçerseniz N1 Analiz'e ve serinin ilk üniversite kitaplarına hazırsınız demektir.

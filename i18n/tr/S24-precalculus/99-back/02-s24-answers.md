@@ -1,5 +1,5 @@
 ---
-title: Dönüm noktası kontrolünün cevapları
+title: Kitap sonu değerlendirmesinin cevapları
 source: content/S24-precalculus/99-back/02-s24-answers.md
 source_hash: "6ef7a9e9"
 translator: agent:tr-claude-sonnet-5-5-2026-12

@@ -10,7 +10,7 @@ Parmağınızı bu sayfanın bir köşesine koyun. Onu sayfanın kenarı boyunca
 
 ## Bir şeklin çevresinin uzunluğu
 
-Bir düzlemsel şeklin **çevre uzunluğu**, kenarının tam çevresindeki uzunluğudur. Bulmak için kenarın bir noktasından başlayın, şeklin çevresini bir kez dolaşın ve başladığınız yere dönün. Yolun uzunluğu çevre uzunluğudur.
+Bir geometrik şeklin **çevre uzunluğu**, kenarının tam çevresindeki uzunluğudur. Bulmak için kenarın bir noktasından başlayın, şeklin çevresini bir kez dolaşın ve başladığınız yere dönün. Yolun uzunluğu çevre uzunluğudur.
 
 Çevre uzunluğu bir [[length|uzunluktur]]. Bu yüzden onu her uzunluk gibi santimetre, metre ya da milimetre ile ölçeriz. İngilizcedeki “perimeter” sözcüğü Yunancadan gelir: “peri” “çevresinde”, “meter” “ölçü” demektir.
 
