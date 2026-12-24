@@ -46,7 +46,7 @@ $$\frac{1}{5} = \frac{20}{100} = 20\,\%, \qquad \frac{1}{10} = \frac{10}{100} = 
 $\frac{1}{2}$, $\frac{1}{4}$ ve $\frac{3}{4}$ kesirlerini @fig:pcent-three-names içindeki sayı doğrusunda görmüştünüz. Yüzlük bir kare beşte birleri iyi gösterir. @fig:pcent-fifths içindeki resme bakın.
 
 ::: figure fig:pcent-fifths {fig=s6-pcent-fifths width=0.8}
-20'şer hücreden oluşan 5 eşit banda bölünmüş yüzlük bir kare. Üç bant boyalı. Bu, karenin $\frac{3}{5}$'üdür: 60 hücre, yani %60.
+Yirmişer hücreden oluşan 5 eşit banda bölünmüş yüzlük bir kare. Üç bant boyalı. Bu, karenin $\frac{3}{5}$'üdür: 60 hücre, yani %60.
 :::
 
 Her bant karenin $\frac{1}{5}$'idir ve 20 hücresi vardır, bu yüzden $\frac{1}{5} = \%20$. Üç bant $3 \times 20 = 60$ hücredir, bu yüzden $\frac{3}{5} = \%60$. Aynı şekilde her onda bir %10'dur, bu yüzden $\frac{3}{10} = \%30$ ve $\frac{7}{10} = \%70$.

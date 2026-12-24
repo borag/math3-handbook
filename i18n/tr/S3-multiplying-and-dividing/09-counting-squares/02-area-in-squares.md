@@ -11,7 +11,7 @@ Bir şeklin kapladığı düz yüzeyin büyüklüğüne **alan** denir. Alanı k
 Alanları aynı olan şekiller farklı görünebilir. @fig:csq-same içindeki her şekil 6 kareden oluşur, bu yüzden her birinin alanı 6 karedir.
 
 ::: figure fig:csq-same {fig=s3-csq-same width=1}
-Alanı 6 kare olan dört şekil: (a) 6 karelik bir satır; (b) 3'er karelik 2 satır; (c) bir L; (d) bir basamak.
+Alanı 6 kare olan dört şekil: (a) 6 karelik bir satır; (b) üçer karelik 2 satır; (c) bir L; (d) bir basamak.
 :::
 
 ::: proposition prop:csq-same (Kareleri taşıyın, alan aynı kalsın)
@@ -23,7 +23,7 @@ Alan, karelerin sayısıdır. Kareleri taşıdığınızda kaç tane oldukların
 :::
 
 ::: example ex:csq-cut (Kesip taşıyın)
-6'şar kareden oluşan 2 satırlık bir şeridin alanı 12 karedir. Onu 3'er karelik 2 satırdan oluşan iki parçaya kesin ve bir parçayı ötekinin üstüne koyun. Yeni şekil 3'er kareden oluşan 4 satırdır ve alanı yine 12 karedir.
+Altışar kareden oluşan 2 satırlık bir şeridin alanı 12 karedir. Onu üçer karelik 2 satırdan oluşan iki parçaya kesin ve bir parçayı ötekinin üstüne koyun. Yeni şekil üçer kareden oluşan 4 satırdır ve alanı yine 12 karedir.
 :::
 
 ::: pitfall pit:csq-count-twice (Her kareyi bir kez sayın)
@@ -32,6 +32,6 @@ Canan bir şeklin karelerini önce satır satır sayıyor, sonra ilk sütun boyu
 
 ::: check chk:csq-same
 1. Alanı 4 kare olan üç farklı şekil çizin.
-2. Bir şekil 2'şer kareden oluşan 3 satırdan oluşuyor. Canan bir kareyi bir satırın sonuna taşıyor. Yeni şeklin alanı kaçtır?
+2. Bir şekil ikişer kareden oluşan 3 satırdan oluşuyor. Canan bir kareyi bir satırın sonuna taşıyor. Yeni şeklin alanı kaçtır?
 3. Uzun ve ince bir şekil ile bir karenin alanı aynı olabilir mi? Bir örnek verin.
 :::

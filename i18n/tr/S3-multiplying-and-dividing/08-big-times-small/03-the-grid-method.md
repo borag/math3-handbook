@@ -24,8 +24,8 @@ Izgara, 23'lük 4 satırın kısa bir resmidir. Her satır 20 ve 3'ten oluşur. 
 Bir tabakada 25 pul var. 6 tabakada kaç pul var? Izgara: $6 \times 20 = 120$ ve $6 \times 5 = 30$. Yani $6 \times 25 = 120 + 30 = 150$.
 :::
 
-::: pitfall pit:bts-two-is-twenty (23 içindeki 2, 2 onluktur)
-Kim geniş parçaya $4 \times 2 = 8$ yazıyor ve $8 + 12 = 20$ buluyor. Ama 23 içindeki 2, 2 onluk demektir, yani 20'dir. Geniş parça $4 \times 20 = 80$'dir.
+::: pitfall pit:bts-two-is-twenty (23'teki 2, 2 onluktur)
+Kim geniş parçaya $4 \times 2 = 8$ yazıyor ve $8 + 12 = 20$ buluyor. Ama 23'teki 2, 2 onluk demektir, yani 20'dir. Geniş parça $4 \times 20 = 80$'dir.
 :::
 
 ::: check chk:bts-grid

@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap, hızlı saymanın yeni bir yolu hakkındadır. Eşit gruplarınız olduğunda tek tek saymanız gerekmez. Çarparsınız. Nesneleri adil biçimde paylaştığınızda ise bölersiniz. Kitabı başlangıçta bir yetişkinle birlikte okuyun. Yetişkin sözcükleri sesli okur, siz de resimlere bakarsınız. Daha sonra kitabın daha büyük bölümünü kendi başınıza okuyabilirsiniz.
+Bu kitap, hızlı saymanın yeni bir yolu hakkındadır. Eşit gruplarınız olduğunda tek tek saymanız gerekmez. Çarparsınız. Nesneleri eşit olarak paylaştırdığınızda ise bölersiniz. Kitabı başlangıçta bir yetişkinle birlikte okuyun. Yetişkin sözcükleri sesli okur, siz de resimlere bakarsınız. Daha sonra kitabın daha büyük bölümünü kendi başınıza okuyabilirsiniz.
 
 ## Neden okumalı
 
-Çarpma, eşit grupları toplamanın hızlı bir yoludur. Çarpım tablolarını örüntüleriyle birlikte öğreneceksiniz. Nesneleri adil biçimde paylaşacak ve geriye kalanı bulacaksınız. Ayrıca dört işlemin hepsiyle hikâyeler çözeceksiniz: toplama, çıkarma, çarpma ve bölme.
+Çarpma, eşit grupları toplamanın hızlı bir yoludur. Çarpım tablolarını örüntüleriyle birlikte öğreneceksiniz. Nesneleri eşit olarak paylaştıracak ve geriye kalanı bulacaksınız. Ayrıca dört işlemin hepsiyle hikâyeler çözeceksiniz: toplama, çıkarma, çarpma ve bölme.
 
 Kitabı bitirdiğinizde $10 \times 10$'a kadar çarpım tablolarını bilirsiniz. Kalanlı bölme yapabilirsiniz. İki adımlı bir hikâyeyi şeritlerle çizerek çözebilirsiniz.
 

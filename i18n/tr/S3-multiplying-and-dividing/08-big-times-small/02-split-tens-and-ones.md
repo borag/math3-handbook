@@ -29,7 +29,7 @@ Eren $3 \times 32 = 90 + 2 = 92$ yazıyor. Onlukları çarpmış ama birlikleri 
 :::
 
 ::: check chk:bts-split
-1. 34'ü onluk ve birliklere ayırarak $2 \times 34$ işlemini bulun.
-2. $4 \times 21$ ve $3 \times 13$ işlemlerini bulun.
+1. 34'ü onluk ve birliklere ayırarak $2 \times 34$ işlemini yapın.
+2. $4 \times 21$ ve $3 \times 13$ işlemlerini yapın.
 3. Bir haftada 7 gün var. 12 haftada kaç gün vardır?
 :::

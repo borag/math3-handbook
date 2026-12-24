@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-Biliyor musunuz? $\div$ işareti, $+$ işaretinden daha gençtir. İsviçreli yazar Johann Rahn, bu işareti 1659'da Teutsche Algebra adlı kitabında bölme için kullandı. Ondan önce birçok yazar aynı işareti eksi için kullanıyordu [@miller2026o]. Bugün birçok ülke bölme için $12 : 3 = 4$ örneğindeki gibi iki nokta yazar, bir de kesir çizgisi kullanılır.
+Biliyor musunuz? $\div$ işareti, $+$ işaretinden daha yenidir. İsviçreli yazar Johann Rahn, bu işareti 1659'da Teutsche Algebra adlı kitabında bölme için kullandı. Ondan önce birçok yazar aynı işareti eksi için kullanıyordu [@miller2026o]. Bugün birçok ülke bölme için $12 : 3 = 4$ örneğindeki gibi iki nokta yazar, bir de kesir çizgisi kullanılır.
 :::
 
 ## Buradan nereye
@@ -16,4 +16,4 @@ Bu bölümde her paylaştırma tam çıktı. Bölüm 7'de 13 çileği 3 çocuk a
 
 ## Çocukla birlikte okuyan yetişkin için
 
-Çocuk $\div$ işaretini yazmadan önce gerçek nesneleri paylaştırsın. Birer birer paylaştırmak yavaştır ama payların neden adil olduğunu gösterir. Biraz alıştırmadan sonra çocuktan, dağıtmaya başlamadan önce çarpım tablosunu kullanarak payı tahmin etmesini isteyin [@vandewalle2019]. Paylaştırma sorularını (“3 çocuk 12 şeker paylaşıyor; her birine kaç şeker düşer?”) gruplama sorularıyla (“12 şeker 4'erli torbalara konuyor; kaç torba olur?”) karıştırın. Böylece çocuk, tek bir işaretin ikisini de cevapladığını görür.
+Çocuk $\div$ işaretini yazmadan önce gerçek nesneleri paylaştırsın. Birer birer paylaştırmak yavaştır ama payların neden eşit olduğunu gösterir. Biraz alıştırmadan sonra çocuktan, dağıtmaya başlamadan önce çarpım tablosunu kullanarak payı tahmin etmesini isteyin [@vandewalle2019]. Paylaştırma sorularını (“3 çocuk 12 şeker paylaşıyor; her birine kaç şeker düşer?”) gruplama sorularıyla (“12 şeker dörderli torbalara konuyor; kaç torba olur?”) karıştırın. Böylece çocuk, tek bir işaretin ikisini de cevapladığını görür.

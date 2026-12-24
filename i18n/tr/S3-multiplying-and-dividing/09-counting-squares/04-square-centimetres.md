@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Kâğıt kareler büyük ya da küçük olabilir. Herkes aynı alanı bulsun diye tek bir büyüklükte kareler kullanırız. Kenarları 1 cm olan bir kareye santimetrekare denir. Bunu 1 cm² diye yazarız. ² küçük bir 2'dir. “Bir santimetrekare” diye okuyun.
 
-@fig:csq-cm içindeki dikdörtgen 4 cm uzunluğunda ve 3 cm genişliğindedir. Kenarlar boyunca her santimetrede bir doğru çizin. Doğrular dikdörtgeni, her satırda 4 kare olan 3 satıra böler ve her kare 1 cm²'dir. Bu yüzden alan $3 \times 4 = 12$ cm²'dir.
+@fig:csq-cm içindeki dikdörtgen 4 cm uzunluğunda ve 3 cm genişliğindedir. Kenarlar boyunca her santimetrede bir çizgi çizin. Çizgiler dikdörtgeni, her satırda 4 kare olan 3 satıra böler ve her kare 1 cm²'dir. Bu yüzden alan $3 \times 4 = 12$ cm²'dir.
 
 ::: figure fig:csq-cm {fig=s3-csq-cm width=0.6}
 4 cm uzunluğunda ve 3 cm genişliğinde, 1 cm²'lik karelere bölünmüş bir dikdörtgen: alanı 12 cm²'dir.

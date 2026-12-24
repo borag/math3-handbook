@@ -9,7 +9,7 @@ reviewed_by: ""
 Bir kesir, bir nesne grubunun bir parçasını da adlandırabilir. @fig:parts-set-groups içindeki (a) resmine bakın. 4 pul var. Bunların 3'ü dolu, 1'i boş.
 
 ::: figure fig:parts-set-groups {fig=s5-parts-set-groups width=0.85}
-(a) Dört pul: üçü dolu, biri boş. (b) 3'erli 4 eşit gruba ayrılmış on iki pul. Birinci gruptaki pullar dolu.
+(a) Dört pul: üçü dolu, biri boş. (b) üçerli 4 eşit gruba ayrılmış on iki pul. Birinci gruptaki pullar dolu.
 :::
 
 Şimdi bütün, 4 puldan oluşan gruptur. Her pul, grubun 4 eşit parçasından biridir. Yani her pul grubun $\frac{1}{4}$'idir. 3 dolu pul grubun $\frac{3}{4}$'üdür. Boş pul grubun $\frac{1}{4}$'idir.

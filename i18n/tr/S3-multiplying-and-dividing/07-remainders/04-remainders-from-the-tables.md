@@ -37,7 +37,7 @@ Artan sayı yarışı: 23 kartı ve zardaki 4, $23 \div 4 = 5 \text{ kalan } 3$ 
 :::
 
 ::: check chk:rem-tables
-1. $25 \div 3$ ve $25 \div 7$ işlemlerini bulun.
-2. $40 \div 9$ ve $50 \div 8$ işlemlerini bulun.
+1. $25 \div 3$ ve $25 \div 7$ işlemlerini yapın.
+2. $40 \div 9$ ve $50 \div 8$ işlemlerini yapın.
 3. Artan sayı yarışında elde edebileceğiniz en büyük kalan kaçtır?
 :::

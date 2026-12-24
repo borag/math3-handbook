@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başında Kim, 12 çileği 3 çocuk arasında adil biçimde paylaştırmak istedi. Her çocuğa 4 çilek düşer.
+- Bölümün başında Kim, 12 çileği 3 çocuk arasında eşit olarak paylaştırmak istedi. Her çocuğa 4 çilek düşer.
 - Her paya sırayla birer tane vermek payları eşit tutar (@prop:shr-deal).
 - Paylaştırma bir bölmedir: $12 \div 3 = 4$ şu demektir: 12, 3 paya paylaştırılınca her paya 4 düşer. Sonra $3 \times 4 = 12$ olur (@prop:shr-sign).
 - Bölme, aynı büyüklükte kaç grup yapabileceğinizi de söyler: $12 \div 4 = 3$ (@prop:shr-grouping).

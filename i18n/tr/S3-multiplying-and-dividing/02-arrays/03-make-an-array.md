@@ -6,16 +6,16 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim'in 12 sayma pulu var. Bunları bir dizilim hâlinde koyabilir mi? @fig:arr-build üç yolu gösteriyor: 6'şarlı 2 satır, 4'erli 3 satır ve 12'lik 1 satır. Her biri 12 pulun hepsini kullanır.
+Kim'in 12 sayma pulu var. Bunları bir dizilim hâlinde koyabilir mi? @fig:arr-build üç yolu gösteriyor: altışarlı 2 satır, dörderli 3 satır ve 12'lik 1 satır. Her biri 12 pulun hepsini kullanır.
 
 ::: figure fig:arr-build {fig=s3-arr-build width=1}
-12 sayma pulundan dizilimler: (a) 6'şarlı 2 satır; (b) 4'erli 3 satır; (c) 12'lik 1 satır.
+12 sayma pulundan dizilimler: (a) altışarlı 2 satır; (b) dörderli 3 satır; (c) 12'lik 1 satır.
 :::
 
 Bir dizilim yapmak için pulları aynı büyüklükte satırlara koyun. Son satır doluysa dizilim elde etmişsinizdir. Son satır dolu değilse başka bir satır büyüklüğü deneyin.
 
 ::: proposition prop:arr-make (Satırlar tam çıktığında)
-12 pulu 4'erli satırlara koyabilirsiniz, çünkü 4'erli 3 satır 12 eder. 5'erli satırlara koyamazsınız: 5'erli iki satır 10 pul kullanır ve kalan 2 pul bir satırı doldurmaz.
+12 pulu dörderli satırlara koyabilirsiniz, çünkü dörderli 3 satır 12 eder. Beşerli satırlara koyamazsınız: beşerli iki satır 10 pul kullanır ve kalan 2 pul bir satırı doldurmaz.
 :::
 
 ::: proof (Neden işe yarar)
@@ -23,11 +23,11 @@ Bir dizilimde her satır doludur. Satırları tek tek doldurun. Pullar bir satı
 :::
 
 ::: example ex:arr-seven (Yedi sayma pulu)
-Canan 7 pulluk bir dizilim yapmayı deniyor. 2'şerli satırlar: 2, 4, 6 ve 1 pul artıyor. 3'erli satırlar: 3, 6 ve 1 pul artıyor. 4'erli, 5'erli ya da 6'şarlı satırlarda: bir satır doluyor ve kalanlar bir satırı doldurmuyor. Yalnızca 7'lik 1 satır olur. 7 gibi bazı sayılar yalnızca tek bir uzun satır oluşturur.
+Canan 7 pulluk bir dizilim yapmayı deniyor. İkişerli satırlar: 2, 4, 6 ve 1 pul artıyor. Üçerli satırlar: 3, 6 ve 1 pul artıyor. Dörderli, beşerli ya da altışarlı satırlarda: bir satır doluyor ve kalanlar bir satırı doldurmuyor. Yalnızca 7'lik 1 satır olur. 7 gibi bazı sayılar yalnızca tek bir uzun satır oluşturur.
 :::
 
 ::: pitfall pit:arr-last-row (Kısa kalan son satır)
-Eren 10 pulu 3'erli satırlara koyuyor: 3, 3, 3 ve 1. “3'erli 4 satır” diyor. Ama son satırda yalnızca 1 pul var, bu yüzden bu bir dizilim değildir. 3'erli dört dolu satır için 12 pul gerekir.
+Eren 10 pulu üçerli satırlara koyuyor: 3, 3, 3 ve 1. “Üçerli 4 satır” diyor. Ama son satırda yalnızca 1 pul var, bu yüzden bu bir dizilim değildir. Üçerli dört dolu satır için 12 pul gerekir.
 :::
 
 ## Oyun: Dizilim ustası

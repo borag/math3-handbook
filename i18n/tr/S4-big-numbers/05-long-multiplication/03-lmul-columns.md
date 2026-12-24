@@ -10,10 +10,10 @@ Bir ızgara, bir çarpımın neden işe yaradığını gösterir. Ama büyük sa
 
 ## İki satır
 
-Yalnızca ikinci sayıyı ayırın. $46 \times 25$ için 25'i 20 ve 5 diye ayırın, 46'yı ayırmayın. O zaman ızgaranın iki satırı olur, @fig:s4-lmul-46x25 içindeki (a) resminde olduğu gibi. Alttaki satır 46'şarlık 5 satırdır, yani $46 \times 5 = 230$. Üstteki satır 46'şarlık 20 satırdır, yani $46 \times 20 = 920$. Bunlar, önceki kısmın sonunda topladığınız iki satırdır.
+Yalnızca ikinci sayıyı ayırın. $46 \times 25$ için 25'i 20 ve 5 diye ayırın, 46'yı ayırmayın. O zaman ızgaranın iki satırı olur, @fig:s4-lmul-46x25 içindeki (a) resminde olduğu gibi. Alttaki satır kırk altışarlık 5 satırdır, yani $46 \times 5 = 230$. Üstteki satır kırk altışarlık 20 satırdır, yani $46 \times 20 = 920$. Bunlar, önceki kısmın sonunda topladığınız iki satırdır.
 
 ::: figure fig:s4-lmul-46x25 {fig=s4-lmul-46x25 width=0.85}
-İki satırda $46 \times 25$. (a) Yalnızca enine ayrılmış ızgara: 46'şarlık 20 satırda 920, 46'şarlık 5 satırda 230 var. (b) Alt alta çarpma. İlk satır $46 \times 5 = 230$'dur. İkinci satır $46 \times 20 = 920$'dir ve içindeki 0, birler basamağının yerini tutar.
+İki satırda $46 \times 25$. (a) Yalnızca enine ayrılmış ızgara: kırk altışarlık 20 satırda 920, kırk altışarlık 5 satırda 230 var. (b) Alt alta çarpma. İlk satır $46 \times 5 = 230$'dur. İkinci satır $46 \times 20 = 920$'dir ve içindeki 0, birler basamağının yerini tutar.
 :::
 
 **Alt alta çarpma**, kâğıt üzerinde sütunlar hâlinde çarpmanın bir yoludur. İkinci sayının her rakamı için bir satır yazın, sonra satırları toplayın. @fig:s4-lmul-46x25 içindeki (b) resmine bakın. Adımlar şunlardır.
@@ -46,7 +46,7 @@ $37 \times 46$'yı bulun. İlk satır: $37 \times 6$. Birler: $7 \times 6 = 42$,
 Şimdi bölümün başında Eren'in yaptığı işleme bakın. İlk satıra 230, ikinci satıra 92 yazdı, @fig:s4-lmul-ben-error içindeki (a) resminde olduğu gibi.
 
 ::: figure fig:s4-lmul-ben-error {fig=s4-lmul-ben-error width=0.85}
-Eren'in hatası. (a) İkinci satırı 92, bu yüzden toplamı 322. (b) 46'ya 25 karoluk zemin. 92 karo yalnızca koyu renkli 2 satırı doldurur. İşlemin ikinci satırı 46'şarlık 20 satırı saymalıdır, bu da 920'dir.
+Eren'in hatası. (a) İkinci satırı 92, bu yüzden toplamı 322. (b) 46'ya 25 karoluk zemin. 92 karo yalnızca koyu renkli 2 satırı doldurur. İşlemin ikinci satırı kırk altışarlık 20 satırı saymalıdır, bu da 920'dir.
 :::
 
 ::: pitfall pit:lmul-missing-zero (İkinci satır onluklardır)

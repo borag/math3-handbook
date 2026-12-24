@@ -13,9 +13,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:csq-same
-1. Örneğin 4 karelik bir satır, 2 satır 2'şer kare ve 3 karelik bir L ile ucunun altına bir kare daha.
+1. Örneğin 4 karelik bir satır, ikişer karelik 2 satır ve 3 karelik bir L ile ucunun altına bir kare daha.
 2. 6 kare. Canan bir kareyi yerinden oynatır ama kare eklemez, çıkarmaz da.
-3. Evet. 4 karelik bir satırın da, 2 satır 2'şer kareden oluşan bir karenin de alanı 4 karedir.
+3. Evet. 4 karelik bir satırın da, ikişer karelik 2 satırdan oluşan bir karenin de alanı 4 karedir.
 :::
 
 ::: answer chk:csq-rows
@@ -37,7 +37,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:csq-pictures
-(a) 2 satır 6'şar karelik bir dikdörtgen: 12 kare. (b) 3 satır 3'er karelik bir kare: 9 kare. (c) 3 satır 2'şer karelik bir parça ve altında 3 karelik 1 satırdan oluşan bir L: $6 + 3 = 9$ kare. (d) 2 satır 4'er karelik bir parçanın üstünde 2 karelik 1 satırdan oluşan bir basamak: $2 + 8 = 10$ kare.
+(a) altışar karelik 2 satırdan oluşan bir dikdörtgen: 12 kare. (b) üçer karelik 3 satırdan oluşan bir kare: 9 kare. (c) ikişer karelik 3 satır ve altında 3 karelik 1 satırdan oluşan bir L: $6 + 3 = 9$ kare. (d) dörder karelik 2 satırın üstünde 2 karelik 1 satırdan oluşan bir basamak: $2 + 8 = 10$ kare.
 :::
 
 ::: solution exr:csq-rectangles
@@ -53,7 +53,7 @@ $3 \times 6 = 18$ cm².
 :::
 
 ::: solution exr:csq-draw
-Örneğin 3 satır 4'er kare, 2 satır 6'şar kare ya da 1 satır 12 kare.
+Örneğin dörder karelik 3 satır, altışar karelik 2 satır ya da 12 karelik 1 satır.
 :::
 
 ::: solution exr:csq-unit
@@ -61,7 +61,7 @@ $3 \times 6 = 18$ cm².
 :::
 
 ::: solution exr:csq-chocolate
-Her satırda $24 \div 3 = 8$ parça var. Canan bir satırı yedikten sonra 8'erlik 2 satır kalır: 16 parça.
+Her satırda $24 \div 3 = 8$ parça var. Canan bir satırı yedikten sonra sekizerlik 2 satır kalır: 16 parça.
 :::
 
 ::: solution exr:csq-tiles
@@ -69,7 +69,7 @@ Zemin $4 \times 5 = 20$ m², yani 20 karo gerekir. $20 \div 6 = 3 \text{ kalan }
 :::
 
 ::: solution exr:csq-all-rectangles
-1 satır 18, 2 satır 9, 3 satır 6, 6 satır 3, 9 satır 2, 18 satır 1. Son üçü, ilk üçünün yan yatırılmış hâlidir.
+18 karelik 1 satır, 9 karelik 2 satır, 6 karelik 3 satır, 3 karelik 6 satır, 2 karelik 9 satır, 1 karelik 18 satır. Son üçü, ilk üçünün yan yatırılmış hâlidir.
 :::
 
 ::: solution exr:csq-l-shape
@@ -89,7 +89,7 @@ Halı $6 \times 8 = 48$ karedir. Kedi $2 \times 3 = 6$ kareyi kaplar. $48 - 6 = 
 :::
 
 ::: solution exr:csq-double
-Yeni dikdörtgen 8 cm uzunluğunda ve 6 cm genişliğindedir, bu yüzden alanı $6 \times 8 = 48$ cm² olur. Eski alan $3 \times 4 = 12$ cm². $48 = 4 \times 12$, yani alan 2 kat değil, 4 kat büyür.
+Yeni dikdörtgen 8 cm uzunluğunda ve 6 cm genişliğindedir, bu yüzden alanı $6 \times 8 = 48$ cm² olur. Eski alan $3 \times 4 = 12$ cm². $48 = 4 \times 12$, yani alan 2 katına değil, 4 katına çıkar.
 :::
 
 ::: solution exr:csq-garden

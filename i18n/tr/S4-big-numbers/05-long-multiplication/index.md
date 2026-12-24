@@ -12,7 +12,7 @@ Okul salonunun zemini yeni kare karolarla kaplandı. Canan, Eren ve Kim bir duva
 Salonun zemini: bir yönde 46 karo, öteki yönde 25 karo. Her on karodan sonra daha kalın bir çizgi var. Eren'in bir cevabı, Kim'in başka bir cevabı var.
 :::
 
-Zeminde 46'şar karoluk 25 satır var, bu yüzden cevap $46 \times 25$'tir. Eren iki sayıyı alt alta yazıyor. $46 \times 5 = 230$ ve $46 \times 2 = 92$ buluyor, sonra bunları topluyor: $230 + 92 = 322$. Kim 1150 buluyor.
+Zeminde kırk altışar karoluk 25 satır var, bu yüzden cevap $46 \times 25$'tir. Eren iki sayıyı alt alta yazıyor. $46 \times 5 = 230$ ve $46 \times 2 = 92$ buluyor, sonra bunları topluyor: $230 + 92 = 322$. Kim 1150 buluyor.
 
 Canan zemine bir kez daha bakıyor. “Kalın çizgilere bakın,” diyor. “20'den fazla satır var ve her satırda 40'tan fazla karo var. 40 karoluk 20 satır 800 karo eder. Yani zeminde 800'den fazla karo var ve 322 çok küçük.”
 

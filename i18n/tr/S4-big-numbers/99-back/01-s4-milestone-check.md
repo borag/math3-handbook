@@ -28,7 +28,7 @@ Kitabın sonuna geldiniz. Bu kontrol, artık neler yapabildiğinizi gösterir. 1
 9. @fig:s4-mile-rects, 12 kareyle yapabileceğiniz bütün dikdörtgenleri gösteriyor. 12'nin bütün çarpanlarını yazın. Sonra 12'nin ilk dört katını yazın.
 
 ::: figure fig:s4-mile-rects {fig=s4-mile-rects width=0.9}
-Her biri 12 kareden oluşan üç dikdörtgen: 12 karelik bir satır, 6'şar kareli iki satır ve 4'er kareli üç satır.
+Her biri 12 kareden oluşan üç dikdörtgen: 12 karelik bir satır, altışar kareli iki satır ve dörder kareli üç satır.
 :::
 
 10. Hem 4'ün hem de 6'nın katı olan en küçük sayıyı bulun.

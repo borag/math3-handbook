@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:bgr-most {level=1}
-@fig:bgr-practice içinde en çok çocuğun hangi evcil hayvanı var? En az çocuğun hangi evcil hayvanı var?
+@fig:bgr-practice içinde en çok çocukta hangi evcil hayvan var? En az çocuğun hangi evcil hayvanı var?
 :::
 
 ::: exercise exr:bgr-more-cats {level=1}

@@ -33,7 +33,7 @@ Eren, 3 satırlı ve her satırı 4 noktalı bir dizilimin üst satırındaki no
 :::
 
 ::: check chk:arr-columns
-1. Bir dizilimde her satırda 2 olan 4 satır var. Kaç sütun var? Her sütunda kaç tane var?
+1. Bir dizilimde, her birinde 2 nesne olan 4 satır var. Kaç sütun var? Her sütunda kaç tane var?
 2. Her satırda 10 olan 2 satırlı bir dizilim için iki çarpma yazın. Hepsi kaç tane eder?
 3. Her satırda 2 olan 5 satır için hangi sayım daha hızlıdır: satırlara göre mi, sütunlara göre mi?
 :::

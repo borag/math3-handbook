@@ -37,7 +37,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:shr-pictures
-(a) 5 tabakta 15 sayma pulu: $15 \div 5 = 3$. (b) Çift çift 8 çorap: $8 \div 2 = 4$ çift. (c) 4 tabakta 20 sayma pulu: $20 \div 4 = 5$. (d) 6'şarlı satırlarda 18 sayma pulu: $18 \div 6 = 3$ satır.
+(a) 5 tabakta 15 sayma pulu: $15 \div 5 = 3$. (b) Çift çift 8 çorap: $8 \div 2 = 4$ çift. (c) 4 tabakta 20 sayma pulu: $20 \div 4 = 5$. (d) altışarlı satırlarda 18 sayma pulu: $18 \div 6 = 3$ satır.
 :::
 
 ::: solution exr:shr-fill-twos-fives
@@ -69,7 +69,7 @@ $5 \times 7 = 35$, $7 \times 5 = 35$, $35 \div 5 = 7$, $35 \div 7 = 5$.
 :::
 
 ::: solution exr:shr-share-or-group
-(a) 4 takıma paylaştırma: her takımda $24 \div 4 = 6$ çocuk olur. (b) 4'erli takımlara gruplama: $24 \div 4 = 6$ takım olur.
+(a) 4 takıma paylaştırma: her takımda $24 \div 4 = 6$ çocuk olur. (b) dörderli takımlara gruplama: $24 \div 4 = 6$ takım olur.
 :::
 
 ::: solution exr:shr-coins-of-five
@@ -77,7 +77,7 @@ $7 \times 5 = 35$ olduğundan $35 \div 5 = 7$ madenî para.
 :::
 
 ::: solution exr:shr-fair-or-not
-Adil değil. $20 \div 4 = 5$, yani her sayfaya 5 çıkartma düşmeli. 6 çıkartmalı sayfadan bir çıkartmayı 4 çıkartmalı sayfaya taşıyın. O zaman her sayfada 5 olur.
+Eşit değil. $20 \div 4 = 5$, yani her sayfaya 5 çıkartma düşmeli. 6 çıkartmalı sayfadan bir çıkartmayı 4 çıkartmalı sayfaya taşıyın. O zaman her sayfada 5 olur.
 :::
 
 ::: solution exr:shr-missing-number
@@ -89,7 +89,7 @@ $18 \div 3 = 6$, $36 \div 9 = 4$, $8 \div 8 = 1$. Eksik sayılar 18, 9 ve 8'dir.
 :::
 
 ::: solution exr:shr-chairs-in-rows
-Eren $48 \div 6 = 8$ sıra elde eder. Kim'in her sırasında 8 sandalye olur, çünkü onda da $48 \div 6 = 8$. İkisi de $6 \times 8 = 48$ işleminden gelir: 8'erli 6 sıra ya da 6'şarlı 8 sıra.
+Eren $48 \div 6 = 8$ sıra elde eder. Kim'in her sırasında 8 sandalye olur, çünkü onda da $48 \div 6 = 8$. İkisi de $6 \times 8 = 48$ işleminden gelir: sekizerli 6 sıra ya da altışarlı 8 sıra.
 :::
 
 ::: solution exr:shr-by-zero

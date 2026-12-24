@@ -27,7 +27,7 @@ Eren'in 32 bilyesi, her biri 4 bilye olan 8 eşit birimde. Boyalı 3 birim, Cana
 
 *Çözün.* 8 birim 32 bilyedir, bu yüzden 1 birim $32 \div 8 = 4$ bilyedir. Canan 3 birim alır, bu da $3 \times 4 = 12$ bilye eder.
 
-*Kontrol edin.* 12, 32'nin $\frac{3}{8}$'üne eşit mi? Evet: $\frac{3}{8} \times 32 = \frac{96}{8} = 12$. Eren'in elinde $32 - 12 = 20$ bilye kalır. Bu, 4'er bilyelik 5 birimdir. Cevap: Eren, Canan'a 12 bilye veriyor.
+*Kontrol edin.* 12, 32'nin $\frac{3}{8}$'üne eşit mi? Evet: $\frac{3}{8} \times 32 = \frac{96}{8} = 12$. Eren'in elinde $32 - 12 = 20$ bilye kalır. Bu, dörder bilyelik 5 birimdir. Cevap: Eren, Canan'a 12 bilye veriyor.
 
 ## Neden şerit?
 

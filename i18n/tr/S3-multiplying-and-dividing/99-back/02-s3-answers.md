@@ -10,7 +10,7 @@ Her satır, @sec:s3-milestone-check kısmındaki bir sorunun cevabını verir. S
 
 | Soru | Cevap | Yeniden okuyun |
 | ---- | -------------------------- | ------------ |
-| 1 | (a) 5'erli 4 grup (b) $4 \times 5 = 20$ çilek | @sec:times-sign |
+| 1 | (a) beşerli 4 grup (b) $4 \times 5 = 20$ çilek | @sec:times-sign |
 | 2 | $3 \times 6 = 18$ ve $6 \times 3 = 18$ | @sec:make-an-array |
 | 3 | (a) 30 (b) 18 (c) 70 | @sec:table-of-five |
 | 4 | 27. 3 satırlı ve her satırda 9 nokta olan dizilim, 9 satırlı ve her satırda 3 nokta olan dizilime döner. | @sec:turn-the-array |
@@ -36,4 +36,4 @@ Her satır, @sec:s3-milestone-check kısmındaki bir sorunun cevabını verir. S
 
 11\. soru. $6 \times 37$ için: $6 \times 30 = 180$ ve $6 \times 7 = 42$, yani $180 + 42 = 222$.
 
-12\. soru. Şekli iki dikdörtgene ayırın: 5'er kareli 2 satır ve 2'şer kareli 2 satır. Bu $10 + 4 = 14$ kare eder.
+12\. soru. Şekli iki dikdörtgene ayırın: beşer kareli 2 satır ve ikişer kareli 2 satır. Bu $10 + 4 = 14$ kare eder.

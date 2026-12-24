@@ -39,7 +39,7 @@ Zinciri doldurun: $6 \times 2 = \square$, $6 \times 4 = \square$, $6 \times 8 = 
 :::
 
 ::: exercise exr:mt-from-threes {level=2}
-$8 \times 3 = 24$ işlemini kullanarak $8 \times 6$ işlemini bulun. Sonra $8 \times 6$ işlemini kullanarak $6 \times 8$ işlemini bulun.
+$8 \times 3 = 24$ işlemini kullanarak $8 \times 6$ işlemini yapın. Sonra $8 \times 6$ işlemini kullanarak $6 \times 8$ işlemini yapın.
 :::
 
 ::: exercise exr:mt-nine-digits {level=2}
@@ -63,7 +63,7 @@ Yumurtalar 6'lık ve 9'luk kutularda satılıyor. Kim, 3 tane 6'lık kutu ile 2 
 :::
 
 ::: exercise exr:mt-two-ways {level=3}
-$8 \times 9$ işlemini iki yolla bulun: $9 \times 4$ işlemini ikiye katlayarak ve onluklardan bir grup eksilterek. Aynı çarpımı buluyor musunuz?
+$8 \times 9$ işlemini iki yolla bulun: $9 \times 4$ işleminin sonucunun iki katını alarak ve onluklardan bir grup eksilterek. Aynı çarpımı buluyor musunuz?
 :::
 
 ::: exercise exr:mt-new-facts {level=3}
@@ -73,5 +73,5 @@ Canan, 2'nin, 5'in ve 10'un çarpım tablolarını biliyor. 3'ün çarpım tablo
 ## Konuşalım
 
 - Hangi çarpım tablosunu en zor buluyorsunuz? Bildiğiniz hangi işlem size bu konuda yardımcı olabilir?
-- Üç kez ikiye katlamak neden 8 ile çarpmakla aynıdır?
+- Bir sayının üç kez iki katını almak neden 8 ile çarpmakla aynıdır?
 - Evde ya da okulda 3, 4, 6, 7, 8 ya da 9'luk grupları nerede görüyorsunuz?

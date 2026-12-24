@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $$12 \div 3 = 4$$
 
-Sesli okuyun: “12 bölü 3 eşittir 4”. İlk sayı, hepsinin kaç tane olduğunu gösterir. İkinci sayı, pay sayısıdır. Sonuç, her payda kaç tane olduğunu gösterir.
+Sesli okuyun: “12 bölü 3 eşittir 4”. İlk sayı, hepsinin kaç tane olduğunu gösterir. Buna bölünen denir. İkinci sayı, kaç eşit paya ayırdığımızı gösterir. Buna bölen denir. Sonuç, her payda kaç tane olduğunu gösterir. Buna bölüm denir.
 
 ::: figure fig:shr-sign {fig=s3-shr-sign width=0.75}
 $12 \div 3 = 4$: toplam 12 çilek, 3 tabak, her tabakta 4 çilek.
@@ -25,7 +25,7 @@ Sonunda elimizdeki 3 tabak, her birinde 4 olan 3 eşit gruptur. Yani bunlar $3 \
 :::
 
 ::: example ex:shr-pencils (Kalemliklerdeki kalemler)
-20 kalem ve 4 kalemlik var. Kalemleri adil biçimde paylaştırın: $20 \div 4 = 5$. Her kalemlikte 5 kalem olur. Kontrol edin: $4 \times 5 = 20$.
+20 kalem ve 4 kalemlik var. Kalemleri eşit olarak paylaştırın: $20 \div 4 = 5$. Her kalemlikte 5 kalem olur. Kontrol edin: $4 \times 5 = 20$.
 :::
 
 ::: pitfall pit:shr-order (Sıra önemlidir)

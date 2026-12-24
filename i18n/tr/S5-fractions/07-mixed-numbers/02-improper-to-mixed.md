@@ -10,10 +10,10 @@ $\frac{11}{3}$ kesrini tam sayılı kesir olarak nasıl yazarız? 11 tane üçte
 
 ## Bileşik kesirden tam sayılı kesre
 
-Üç tane üçte bir bir bütün eder. O hâlde 11 tane üçte biri 3'erli gruplara ayırırız. Her grup bir bütündür. @fig:mixed-division içindeki resme bakın.
+Üç tane üçte bir bir bütün eder. O hâlde 11 tane üçte biri üçerli gruplara ayırırız. Her grup bir bütündür. @fig:mixed-division içindeki resme bakın.
 
 ::: figure fig:mixed-division {fig=s5-mixed-division width=0.95}
-3'er üçte birlik şeritlere ayrılmış on bir tane üçte bir. Üç şerit dolu: 3 bütün. Son şeritte 2 tane üçte bir var. Yani $\frac{11}{3} = 3\frac{2}{3}$.
+Üçer üçte birlik şeritlere ayrılmış on bir tane üçte bir. Üç şerit dolu: 3 bütün. Son şeritte 2 tane üçte bir var. Yani $\frac{11}{3} = 3\frac{2}{3}$.
 :::
 
 11'in içinde kaç tane 3'lük grup var? Bu, $11 \div 3$ bölmesidir. S3, Bölüm 7'de kalanlı bölmeyi öğrendiniz: $11 \div 3 = 3$ kalan 2, çünkü $3 \times 3 + 2 = 11$. Demek ki 3 dolu grup, yani 3 bütün var ve geriye 2 tane üçte bir kalıyor:

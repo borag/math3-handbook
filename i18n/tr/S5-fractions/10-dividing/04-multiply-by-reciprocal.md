@@ -16,7 +16,7 @@ Artık herhangi bir kesre bölmenin kuralı için bütün parçalara sahibiz.
 2. Sonra üçte birleri 2 üçte birlik gruplara ayırın. $6 \div 2 = 3$ grup olur.
 
 ::: figure fig:fdiv-two-steps {fig=s5-div-two-steps width=0.9}
-İki bütün 6 tane üçte birdir. 2'şer üçte birlik gruplara ayrılınca 3 grup olur.
+İki bütün 6 tane üçte birdir. İkişer üçte birlik gruplara ayrılınca 3 grup olur.
 :::
 
 Demek ki $2 \div \frac{2}{3} = 3$. İki adıma bakın. Önce 3 ile çarptık, sonra 2'ye böldük. Bu, $\frac{2}{3}$'nin çarpmaya göre tersi olan $\frac{3}{2}$ ile çarpmakla aynıdır:

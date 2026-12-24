@@ -12,10 +12,10 @@ reviewed_by: ""
 
 Canan bardakları 4'lü paketlerle, tabakları 6'lı paketlerle alıyor. Bardak ve tabak sayısının aynı olmasını istiyor. Alabileceği en küçük sayı kaçtır?
 
-Bardak sayıları 4'ün katlarıdır: 4, 8, 12, 16, 20, 24 ve böyle devam eder. Tabak sayıları 6'nın katlarıdır: 6, 12, 18, 24 ve böyle devam eder. @fig:s4-fmul-two-lines içindeki resme bakın. 4'erlik sıçramalar da 6'şarlık sıçramalar da 12'ye ve 24'e varır.
+Bardak sayıları 4'ün katlarıdır: 4, 8, 12, 16, 20, 24 ve böyle devam eder. Tabak sayıları 6'nın katlarıdır: 6, 12, 18, 24 ve böyle devam eder. @fig:s4-fmul-two-lines içindeki resme bakın. Dörderlik sıçramalar da altışarlık sıçramalar da 12'ye ve 24'e varır.
 
 ::: figure fig:s4-fmul-two-lines {fig=s4-fmul-two-lines width=0.9}
-Üstteki doğruda 4'erlik, alttaki doğruda 6'şarlık sıçramalar. İkisi de 12'ye ve 24'e varır.
+Üstteki doğruda dörderlik, alttaki doğruda altışarlık sıçramalar. İkisi de 12'ye ve 24'e varır.
 :::
 
 Her iki listede de bulunan bir sayıya 4 ile 6'nın **ortak kat**ı denir. 4 ile 6'nın ortak katları 12, 24, 36 ve böyle devam eder. İlki 12'dir. Böylece Canan 12 bardak ve 12 tabak alır: 3 paket bardak ve 2 paket tabak.
@@ -50,7 +50,7 @@ Her iki sayının da çarpanı olan bir sayıya **ortak bölen** denir. 24 ile 3
 
 ## Oyun: Çarpan oyunu
 
-Oyuncular: 2. 1'den 30'a kadar sayıların 6'şarlık 5 satır hâlinde yazıldığı bir tahta ve iki farklı renkte kalem gerekir.
+Oyuncular: 2. 1'den 30'a kadar sayıların altışarlık 5 satır hâlinde yazıldığı bir tahta ve iki farklı renkte kalem gerekir.
 
 1. A oyuncusu boş bir sayı seçer ve onu boyar.
 2. B oyuncusu, o sayının henüz boş olan bütün çarpanlarını, sayının kendisi hariç, boyar.

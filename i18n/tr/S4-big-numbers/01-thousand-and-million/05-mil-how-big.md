@@ -10,10 +10,10 @@ Bir milyon, bin tane bindir. Bunu gözünüzün önüne getirmek zordur. Bu kıs
 
 ## Noktalarla dolu bir sayfa
 
-@fig:mil-dots içindeki (a) resminde 40'ar noktalı 25 satır var. Bu bin noktadır, çünkü $25 \times 40 = 1000$. Bin nokta, bir sayfanın küçük bir bölümüne sığar.
+@fig:mil-dots içindeki (a) resminde kırkar noktalı 25 satır var. Bu bin noktadır, çünkü $25 \times 40 = 1000$. Bin nokta, bir sayfanın küçük bir bölümüne sığar.
 
 ::: figure fig:mil-dots {fig=s4-mil-dots width=1}
-(a) 40'ar noktalı 25 satırda 1000 nokta. (b) 40'ar karelik 25 satırda 1000 küçük kare. Her küçük kare (a) gibi bir resmi temsil eder, bu yüzden ızgara $1\,000\,000$ noktayı temsil eder.
+(a) kırkar noktalı 25 satırda 1000 nokta. (b) kırkar karelik 25 satırda 1000 küçük kare. Her küçük kare (a) gibi bir resmi temsil eder, bu yüzden ızgara $1\,000\,000$ noktayı temsil eder.
 :::
 
 Şimdi (a) gibi bin resim düşünün. @fig:mil-dots içindeki (b) resminde her küçük kare, 1000 noktalı bir resmi temsil ediyor. 1000 küçük kare var, bu yüzden bütün ızgara bin tane bini, yani bir milyon noktayı temsil eder. Bir milyon noktayı bu kadar küçük basmak için koca bir kitap gerekir.

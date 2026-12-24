@@ -31,7 +31,7 @@ Eren şöyle diyor: “3 kalan 2 araba gerekiyor.” Ama bir araba “3 kalan 2�
 :::
 
 ::: check chk:rem-story
-1. 22 çocuk 5'er kişilik masalara oturuyor. Kaç masaya ihtiyaçları var?
+1. 22 çocuk beşer kişilik masalara oturuyor. Kaç masaya ihtiyaçları var?
 2. Bir fırıncının 22 çöreği var ve her torbaya 5 tane koyuyor. Kaç dolu torba satabilir?
 3. 22 kart 5 oyuncuya birer birer dağıtılıyor. Destede kaç kart kalır?
 :::

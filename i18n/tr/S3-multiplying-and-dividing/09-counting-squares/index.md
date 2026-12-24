@@ -12,7 +12,7 @@ reviewed_by: ""
 İki çikolata: Canan'ın çikolatasında 7 parçalık 2 satır, Eren'in çikolatasında 4 parçalık 4 satır var.
 :::
 
-Kim şöyle diyor: “Parçaları sayın. Bütün parçalar aynı büyüklükte karelerdir.” Canan'ın çikolatasında 7'şerli 2 satır var, yani $2 \times 7 = 14$ parça. Eren'in çikolatasında 4'erli 4 satır var, yani $4 \times 4 = 16$ parça. Eren'in çikolatası daha çok ama daha kısa. Bu bölümde bir şeklin kapladığı düz yerin ne kadar olduğunu karelerle ölçmeyi öğreneceksiniz.
+Kim şöyle diyor: “Parçaları sayın. Bütün parçalar aynı büyüklükte karelerdir.” Canan'ın çikolatasında yedişerli 2 satır var, yani $2 \times 7 = 14$ parça. Eren'in çikolatasında dörderli 4 satır var, yani $4 \times 4 = 16$ parça. Eren'in çikolatası daha çok ama daha kısa. Bu bölümde bir şeklin kapladığı düz yerin ne kadar olduğunu karelerle ölçmeyi öğreneceksiniz.
 
 ## Hedefler
 

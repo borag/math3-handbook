@@ -30,7 +30,7 @@ Kesir duvarı yalnızca tüm sıralar aynı bütünü gösterdiği için işe ya
 
 ## Oyun: Aynı miktar çiftleri
 
-İki ile dört oyuncu için bir oyun. Kâğıttan 12 kart yapın. Her karta bir kesir yazın. Kesirler, denk kesirlerden oluşan 6 çift olsun. Örneğin $\frac{1}{2}$ ile $\frac{4}{8}$, $\frac{2}{3}$ ile $\frac{8}{12}$, $\frac{1}{4}$ ile $\frac{3}{12}$, $\frac{3}{5}$ ile $\frac{6}{10}$, $\frac{5}{6}$ ile $\frac{10}{12}$, $\frac{3}{4}$ ile $\frac{6}{8}$. Kartları @fig:equiv-game içindeki gibi, yüzü aşağı bakacak biçimde 4'erli 3 sıra hâlinde koyun.
+İki ile dört oyuncu için bir oyun. Kâğıttan 12 kart yapın. Her karta bir kesir yazın. Kesirler, denk kesirlerden oluşan 6 çift olsun. Örneğin $\frac{1}{2}$ ile $\frac{4}{8}$, $\frac{2}{3}$ ile $\frac{8}{12}$, $\frac{1}{4}$ ile $\frac{3}{12}$, $\frac{3}{5}$ ile $\frac{6}{10}$, $\frac{5}{6}$ ile $\frac{10}{12}$, $\frac{3}{4}$ ile $\frac{6}{8}$. Kartları @fig:equiv-game içindeki gibi, yüzü aşağı bakacak biçimde dörderli 3 sıra hâlinde koyun.
 
 ::: figure fig:equiv-game {fig=s5-equiv-game width=0.75}
 Yüzü aşağı bakan on iki kart. Bir oyuncu iki kart açar: $\frac{2}{3}$ ve $\frac{8}{12}$. İkisi de aynı miktarı gösterir, bu yüzden bir çifttir.

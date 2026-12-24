@@ -20,8 +20,8 @@ Alt alta çarpmak için önce birlikleri çarpın. Bu çarpımın birler basama�
 Alt alta çarpmanın adımları ızgaradaki adımlarla aynıdır. $4 \times 6 = 24$ dar parçadır, $4 \times 20 = 80$ ise geniş parçadır. Eldeki 2, 24'ün 2 onluğudur, bu yüzden 80'in 8 onluğuna eklenir: $80 + 24 = 104$.
 :::
 
-::: example ex:bts-three-times-45 (45'erli üç torba)
-$3 \times 45$ işlemini bulun. Birlikler: $3 \times 5 = 15$. 5'i yazın, 1'i elde olarak taşıyın. Onluklar: $3 \times 4 = 12$ ve $12 + 1 = 13$. 13 yazın. Çarpım 135'tir.
+::: example ex:bts-three-times-45 (Kırk beşerli üç torba)
+$3 \times 45$ işlemini yapın. Birlikler: $3 \times 5 = 15$. 5'i yazın, 1'i elde olarak taşıyın. Onluklar: $3 \times 4 = 12$ ve $12 + 1 = 13$. 13 yazın. Çarpım 135'tir.
 :::
 
 ::: pitfall pit:bts-carry-last (Eldeyi çarptıktan sonra ekleyin)
@@ -30,7 +30,7 @@ Canan eldeki 2'yi önce onlar basamağına ekler: $2 + 2 = 4$, sonra $4 \times 4
 
 ## Oyun: 100'e en yakın
 
-1'den 9'a kadar rakam kartlarıyla oynanan, iki ya da daha fazla oyunculu bir oyun. Her oyuncu 3 kart alır. İki karttan onluk ve birlik basamaklı bir sayı yapın ve onu üçüncü kartla çarpın. Çarpımı 100'e en yakın olan oyuncu turu kazanır. @fig:bts-game, 2, 3 ve 6 kartlarıyla iki denemeyi gösteriyor.
+1'den 9'a kadar rakam kartlarıyla oynanan, iki ya da daha fazla oyunculu bir oyun. Her oyuncu 3 kart alır. İki kartla iki basamaklı bir sayı yapın ve onu üçüncü kartla çarpın. Çarpımı 100'e en yakın olan oyuncu turu kazanır. @fig:bts-game, 2, 3 ve 6 kartlarıyla iki denemeyi gösteriyor.
 
 ::: figure fig:bts-game {fig=s3-bts-game width=0.8}
 2, 3 ve 6 kartlarıyla 100'e en yakın: (a) $3 \times 26 = 78$, 22 uzaktadır; (b) $2 \times 63 = 126$, 26 uzaktadır.

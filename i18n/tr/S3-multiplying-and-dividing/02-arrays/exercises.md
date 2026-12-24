@@ -74,4 +74,4 @@ Kim'in 4 satırlık ve her satırda 5 pul olan bir pul tabakası var. Tam 2 sat�
 
 - Evde ya da okulda dizilimleri nerede görüyorsunuz?
 - Bir dizilimi saymak, bir yığın nesneyi saymaktan neden daha kolaydır?
-- Canan şöyle diyor: “Bir dizilimde satırlar ve sütunlar aynıdır.” Haklı mı? Bunu 5'erli 2 satırlık bir dizilimle konuşun.
+- Canan şöyle diyor: “Bir dizilimde satırlar ve sütunlar aynıdır.” Haklı mı? Bunu beşerli 2 satırlık bir dizilimle konuşun.

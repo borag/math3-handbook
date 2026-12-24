@@ -63,7 +63,7 @@ Bir halıda 8 kareden oluşan 6 satır var. Bir kedi, 3 kareden oluşan 2 satır
 :::
 
 ::: exercise exr:csq-double {level=3}
-Bir dikdörtgenin uzunluğu 4 cm, genişliği 3 cm'dir. Canan, uzunluğu ve genişliği öncekinin iki katı olan yeni bir dikdörtgen yapıyor. Yeni dikdörtgenin alanı kaç kat büyüktür?
+Bir dikdörtgenin uzunluğu 4 cm, genişliği 3 cm'dir. Canan, uzunluğu ve genişliği öncekinin iki katı olan yeni bir dikdörtgen yapıyor. Yeni dikdörtgenin alanı, eskisinin kaç katıdır?
 :::
 
 ::: exercise exr:csq-garden {level=3}

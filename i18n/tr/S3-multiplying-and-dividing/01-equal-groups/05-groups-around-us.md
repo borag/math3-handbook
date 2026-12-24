@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Pek çok şey eşit gruplar hâlinde gelir. Ayakkabılar çift çift gelir ve bir çift, 2 tanelik bir gruptur. Yumurtalar 6'lık kutularda gelir. Yoğurtlar 4'lü paketlerde gelir. @fig:eqg-around iki çeşidi gösteriyor.
+Pek çok şey eşit gruplar hâlinde gelir. Ayakkabılar çift çift gelir ve bir çift, 2 tanelik bir gruptur. Yumurtalar 6'lık kutularda, yoğurtlar 4'lü paketlerde satılır. @fig:eqg-around iki çeşidi gösteriyor.
 
 ::: figure fig:eqg-around {fig=s3-eqg-around width=1}
 (a) 6 yumurtalı 3 kutu. (b) 4 yoğurtlu 3 paket.
@@ -23,11 +23,11 @@ Bu, @prop:eqg-times-meaning içindeki çarpma işaretinin anlamıdır. Toplam ne
 :::
 
 ::: example ex:eqg-eggs (Yumurta kutuları)
-@fig:eqg-around içindeki (a) resmine bakın. 3 kutu var ve her kutuda 6 yumurta var. Bu, 6'şarlı 3 grup, yani $3 \times 6$ eder. Altışar sayın: 6, 12, 18. Demek ki 18 yumurta var. (b) şeklinde 4 yoğurtlu 3 paket var: $3 \times 4 = 12$ yoğurt.
+@fig:eqg-around içindeki (a) resmine bakın. 3 kutu var ve her kutuda 6 yumurta var. Bu, altışarlı 3 grup, yani $3 \times 6$ eder. Altışar sayın: 6, 12, 18. Demek ki 18 yumurta var. (b) şeklinde 4 yoğurtlu 3 paket var: $3 \times 4 = 12$ yoğurt.
 :::
 
 ::: pitfall pit:eqg-first-number (Hikâyedeki ilk sayı)
-Hikâye şöyle diyor: “Her kutuda 6 yumurta var. Kim 3 kutu alıyor.” Eren, hikâyede 6 ilk geldiği için $6 \times 3$ yazıyor. Oysa 6'şarlı 3 grup var, bu yüzden bu kitapta $3 \times 6$ yazarsınız. Sözcüklerin sırası ne olursa olsun, önce grupları bulun. (Bölüm 4'te ikisinin de 18 verdiğini göreceksiniz, ama anlamı 6'şarlı 3 gruptur.)
+Hikâye şöyle diyor: “Her kutuda 6 yumurta var. Kim 3 kutu alıyor.” Eren, hikâyede 6 ilk geldiği için $6 \times 3$ yazıyor. Oysa altışarlı 3 grup var, bu yüzden bu kitapta $3 \times 6$ yazarsınız. Sözcüklerin sırası ne olursa olsun, önce grupları bulun. (Bölüm 4'te ikisinin de 18 verdiğini göreceksiniz, ama anlamı altışarlı 3 gruptur.)
 :::
 
 ::: check chk:eqg-around

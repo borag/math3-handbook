@@ -11,7 +11,7 @@ reviewed_by: ""
 :::
 
 ::: figure fig:rem-practice {fig=s3-rem-practice width=1}
-Dört resim: (a) ve (b) tabaklarda sayma pulları, bir kısmı artmış; (c) çift çift çoraplar, biri artmış; (d) 4'erli satırlarda sayma pulları, bir kısmı artmış.
+Dört resim: (a) ve (b) tabaklarda sayma pulları, bir kısmı artmış; (c) çift çift çoraplar, biri artmış; (d) dörderli satırlarda sayma pulları, bir kısmı artmış.
 :::
 
 ::: exercise exr:rem-share-out {level=1}
@@ -35,7 +35,7 @@ Kim'in 25 çıkartması var ve her sayfaya 4 tane yapıştırıyor. Kaç sayfa d
 :::
 
 ::: exercise exr:rem-mixed-tables {level=2}
-$31 \div 4$, $44 \div 6$, $50 \div 7$ ve $60 \div 8$ işlemlerini bulun.
+$31 \div 4$, $44 \div 6$, $50 \div 7$ ve $60 \div 8$ işlemlerini yapın.
 :::
 
 ::: exercise exr:rem-correct-it {level=2}
@@ -73,5 +73,5 @@ Bugün pazartesi. 17 gün sonra haftanın hangi günü olur? 7'ye bölmeyi kulla
 ## Konuşalım
 
 - Kalanın bir kenara bırakıldığı bir hikâye anlatın, bir de bir grup daha gerektiren bir hikâye anlatın.
-- Kalan neden hiçbir zaman böldüğünüz sayı kadar büyük olamaz?
+- Kalan neden hiçbir zaman bölen kadar büyük olamaz?
 - Son çileği parçalara bölmek adil midir? Bunu ne zaman yapabilirsiniz, ne zaman yapamazsınız?

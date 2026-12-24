@@ -6,14 +6,14 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Canan 17 sayma pulunu 5'erli gruplara ayırıyor. 2 grup yapıyor ve “7 kaldı” diyor. @fig:rem-smaller ile gösterilen resme bakın. (a) kısmında, kalan 7 pulun içinde 5'li bir grup daha var. (b) kısmında Canan 3 grup yapıyor ve 2 pul kalıyor. Şimdi kalan pullarla 5'li bir grup yapılamıyor.
+Canan 17 sayma pulunu beşerli gruplara ayırıyor. 2 grup yapıyor ve “7 kaldı” diyor. @fig:rem-smaller ile gösterilen resme bakın. (a) kısmında, kalan 7 pulun içinde 5'li bir grup daha var. (b) kısmında Canan 3 grup yapıyor ve 2 pul kalıyor. Şimdi kalan pullarla 5'li bir grup yapılamıyor.
 
 ::: figure fig:rem-smaller {fig=s3-rem-smaller width=0.9}
-5'erli gruplara ayrılan 17 pul: (a) 2 grup ve 7 kalan, işlem bitmemiştir; (b) 3 grup ve 2 kalan.
+Beşerli gruplara ayrılan 17 pul: (a) 2 grup ve 7 kalan, işlem bitmemiştir; (b) 3 grup ve 2 kalan.
 :::
 
 ::: proposition prop:rem-smaller (Kalan daha küçüktür)
-Bir bölmede kalan, her zaman böldüğünüz sayıdan küçüktür. Örneğin 5'e böldüğünüzde kalan 0, 1, 2, 3 ya da 4 olur.
+Bir bölmede kalan, her zaman bölenden küçüktür. Örneğin 5'e böldüğünüzde kalan 0, 1, 2, 3 ya da 4 olur.
 :::
 
 ::: proof (Neden işe yarar)
@@ -31,5 +31,5 @@ Eren $20 \div 6 = 2 \text{ kalan } 8$ yazıyor. Ama 8, 6'dan büyüktür, bu yü
 ::: check chk:rem-smaller
 1. 3'e böldüğünüzde hangi kalanları bulabilirsiniz?
 2. $19 \div 4 = 3 \text{ kalan } 7$ doğru mu? Değilse düzeltin.
-3. $11 \div 2$ ve $12 \div 2$ işlemlerini bulun.
+3. $11 \div 2$ ve $12 \div 2$ işlemlerini yapın.
 :::

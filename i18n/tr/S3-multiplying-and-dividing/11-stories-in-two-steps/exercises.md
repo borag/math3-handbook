@@ -27,7 +27,7 @@ Bir torba pirincin kütlesi 5 kg'dır. Bir çuval pirincin kütlesi torbanınkin
 :::
 
 ::: exercise exr:tws-which {level=1}
-Hangi işlemi kullanırsınız? Cevabı bulmayın. (a) Kim'in 16 boncuğu, Eren'in 9 boncuğu var. Kim'in kaç boncuğu fazla? (b) 7 arabanın her birinde 4 tekerlek var. Kaç tekerlek var? (c) 20 çocuk 4'er kişilik masalara oturuyor. Kaç masa gerekir? (d) Bir rafta 23 kitap var ve Canan rafa 8 kitap daha koyuyor. Şimdi rafta kaç kitap var?
+Hangi işlemi kullanırsınız? Cevabı bulmayın. (a) Kim'in 16 boncuğu, Eren'in 9 boncuğu var. Kim'in boncukları Eren'inkilerden kaç fazla? (b) 7 arabanın her birinde 4 tekerlek var. Kaç tekerlek var? (c) 20 çocuk dörder kişilik masalara oturuyor. Kaç masa gerekir? (d) Bir rafta 23 kitap var ve Canan rafa 8 kitap daha koyuyor. Şimdi rafta kaç kitap var?
 :::
 
 ::: exercise exr:tws-grandmother {level=1}
@@ -47,11 +47,11 @@ Bir salonun zemini, her satırda 6 karo olan 5 satır karoyla kaplıdır. Bu kar
 :::
 
 ::: exercise exr:tws-teams {level=2}
-26 kız ve 22 erkek, 6'şar çocuktan oluşan takımlar kuruyor. Kaç takım kurarlar?
+26 kız ve 22 erkek, altışar çocuktan oluşan takımlar kuruyor. Kaç takım kurarlar?
 :::
 
 ::: exercise exr:tws-rolls {level=2}
-Bir fırıncı 8'er çörekli 5 tepsi yapar ve 17 çörek satar. Kim, 23 çöreğin kaldığını söylüyor. Cevabını kontrol etmek için geriye doğru çalışın.
+Bir fırıncı sekizer çörekli 5 tepsi yapar ve 17 çörek satar. Kim, 23 çöreğin kaldığını söylüyor. Cevabını kontrol etmek için geriye doğru çalışın.
 :::
 
 ::: exercise exr:tws-three-children {level=3}
@@ -63,7 +63,7 @@ $4 \times 6 - 9$ için iki adımlı bir hikâye uydurun. Şeritlerini çizin ve 
 :::
 
 ::: exercise exr:tws-boat {level=3}
-13'er çocuktan oluşan 3 sınıf bir tekneyi bekliyor. Tekne her seferde 6 çocuk alıyor. Bütün çocukları taşımak için tekne kaç sefer yapar?
+On üçer çocuktan oluşan 3 sınıf bir tekneyi bekliyor. Tekne her seferde 6 çocuk alıyor. Bütün çocukları taşımak için tekne kaç sefer yapar?
 :::
 
 ::: exercise exr:tws-together {level=3}
@@ -73,5 +73,5 @@ Kim'in kurdelesi, Eren'in kurdelesinin 3 katı uzunluğunda. İki kurdele birlik
 ## Konuşalım
 
 - Hesap yapmadan önce neden bir şerit çizmek iyi bir fikirdir?
-- Gününüzden iki adımlı bir hikâye anlatın, örneğin bir dükkâna gidişi.
+- Gün içinde yaşadığınız iki adımlı bir olayı anlatın, örneğin bir alışverişi.
 - Eren şöyle diyor: “Bir hikâyede sayıları geliş sırasına göre kullanırım.” Bu her zaman doğru mu? Bunun yanlış olduğu bir hikâye bulun.

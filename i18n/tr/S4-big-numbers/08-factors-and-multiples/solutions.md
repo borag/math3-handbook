@@ -61,7 +61,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:fmul-chairs
-Bir sıradaki sandalye sayısı, 36'nın 3 ile 10 arasındaki bir çarpanıdır: 3, 4, 6 ya da 9. Yani 4 yol vardır: 3'er sandalyeli 12 sıra, 4'er sandalyeli 9 sıra, 6'şar sandalyeli 6 sıra ve 9'ar sandalyeli 4 sıra.
+Bir sıradaki sandalye sayısı, 36'nın 3 ile 10 arasındaki bir çarpanıdır: 3, 4, 6 ya da 9. Yani 4 yol vardır: üçer sandalyeli 12 sıra, dörder sandalyeli 9 sıra, altışar sandalyeli 6 sıra ve dokuzar sandalyeli 4 sıra.
 :::
 
 ::: solution exr:fmul-forty-eight

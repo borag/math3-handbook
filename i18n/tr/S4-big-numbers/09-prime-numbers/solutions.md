@@ -72,7 +72,7 @@ $12 = 2 \times 2 \times 3$. $30 = 2 \times 3 \times 5$. $45 = 3 \times 3 \times 
 :::
 
 ::: solution exr:prime-chairs
-Hayır. 23 asal sayıdır, yani tek dikdörtgeni 23 sandalyelik 1 sıradır. 24 sandalyeyle 12'şer sandalyeli 2 sıra, 8'er sandalyeli 3 sıra ya da 6'şar sandalyeli 4 sıra yapabilir. Bu dikdörtgenleri çevirebilir de: 4'er sandalyeli 6 sıra, 3'er sandalyeli 8 sıra ya da 2'şer sandalyeli 12 sıra.
+Hayır. 23 asal sayıdır, yani tek dikdörtgeni 23 sandalyelik 1 sıradır. 24 sandalyeyle on ikişer sandalyeli 2 sıra, sekizer sandalyeli 3 sıra ya da altışar sandalyeli 4 sıra yapabilir. Bu dikdörtgenleri çevirebilir de: dörder sandalyeli 6 sıra, üçer sandalyeli 8 sıra ya da ikişer sandalyeli 12 sıra.
 :::
 
 ::: solution exr:prime-ends-in-1

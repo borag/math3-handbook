@@ -43,7 +43,7 @@ Eren $5 \times 23 = 103$ yazıyor. Bir tahmin yapın, sonra doğru çarpımı bu
 :::
 
 ::: exercise exr:bts-between {level=2}
-$6 \times 38$ çarpımı, onlukların hangi iki çarpımı arasındadır? Sonra $6 \times 38$ işlemini bulun.
+$6 \times 38$ çarpımı, onlukların hangi iki çarpımı arasındadır? Sonra $6 \times 38$ işlemini yapın.
 :::
 
 ::: exercise exr:bts-buses-again {level=2}
@@ -51,11 +51,11 @@ Okulun her birinde 28 koltuk bulunan 4 otobüsü var. 110 çocuk için yeterli k
 :::
 
 ::: exercise exr:bts-months {level=2}
-Çoğu ayın 30 ya da 31 günü vardır. 3 ayda yaklaşık kaç gün vardır? $3 \times 30$ ve $3 \times 31$ işlemlerini bulun.
+Çoğu ayın 30 ya da 31 günü vardır. 3 ayda yaklaşık kaç gün vardır? $3 \times 30$ ve $3 \times 31$ işlemlerini yapın.
 :::
 
 ::: exercise exr:bts-hundreds {level=3}
-123'ü yüzlüklere, onluklara ve birliklere ayırarak $3 \times 123$ işlemini bulun.
+123'ü yüzlüklere, onluklara ve birliklere ayırarak $3 \times 123$ işlemini yapın.
 :::
 
 ::: exercise exr:bts-closest {level=3}

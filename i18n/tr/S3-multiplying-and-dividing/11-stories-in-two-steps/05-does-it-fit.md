@@ -6,18 +6,18 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@sec:find-the-hidden-number kısmında Canan'ın annesi her birinde 6 yumurta olan 3 kutu aldı, 7 yumurta kullandı ve 11 yumurta kaldı. 11 doğru mu? Cevaptan geriye doğru çalışın. Önce son adımı geri alın: 7 yumurta kullanıldı, o hâlde onları geri koyun, $11 + 7 = 18$. Sonra ilk adımı geri alın: 3 kutudaki 18 yumurta, her kutuda $18 \div 3 = 6$ yumurta eder. @fig:tws-check içinde gösterildiği gibi, hikâyedeki 6 yumurtaya geri dönersiniz. Cevap uyuyor.
+@sec:find-the-hidden-number kısmında Canan'ın annesi her birinde 6 yumurta olan 3 kutu aldı, 7 yumurta kullandı ve 11 yumurta kaldı. 11 doğru mu? Cevaptan geriye doğru çalışın. Önce son adımın tersini yapın: 7 yumurta kullanıldı, o hâlde onları geri koyun, $11 + 7 = 18$. Sonra ilk adımın tersini yapın: 3 kutudaki 18 yumurta, her kutuda $18 \div 3 = 6$ yumurta eder. @fig:tws-check içinde gösterildiği gibi, hikâyedeki 6 yumurtaya geri dönersiniz. Cevap uyuyor.
 
 ::: figure fig:tws-check {fig=s3-tws-check width=1}
 Kontrol için geriye doğru çalışın. Üst satır ileri gider: 6 yumurta, 3 ile çarpınca 18, 7 çıkarınca 11. Alt satır ters işlemlerle geri gider: 11, 7 ekleyince 18, 3'e bölünce 6.
 :::
 
 ::: proposition prop:tws-back (Geriye doğru çalışarak kontrol edin)
-Bir hikâyenin cevabını kontrol etmek için cevabınızdan başlayın ve adımları geri alın, önce son adımı. Her adım için ters işlemi kullanın: toplama için çıkarma, çıkarma için toplama, çarpma için bölme, bölme için çarpma. Hikâyedeki sayılara geri dönerseniz cevap uyar.
+Bir hikâyenin cevabını kontrol etmek için cevabınızdan başlayın ve adımların tersini yapın, önce son adımın. Her adım için ters işlemi kullanın: toplama için çıkarma, çıkarma için toplama, çarpma için bölme, bölme için çarpma. Hikâyedeki sayılara geri dönerseniz cevap uyar.
 :::
 
 ::: proof (Neden işe yarar)
-Her işlemin, onu geri alan bir ters işlemi vardır. Çıkarma toplamayı geri alır (@prop:bar-four-facts), bölme de çarpmayı geri alır (@prop:shr-tables). Son adım, geri alınacak ilk adımdır; tıpkı çorapları çıkarmadan önce ayakkabıları çıkardığınız gibi. Bu yüzden geri adımlar sizi cevaptan, başladığınız sayılara götürür.
+Her işlemin bir ters işlemi vardır. Çıkarma, toplamanın ters işlemidir (@prop:bar-four-facts), bölme de çarpmanın ters işlemidir (@prop:shr-tables). Tersi önce yapılacak adım, son adımdır; tıpkı çorapları çıkarmadan önce ayakkabıları çıkardığınız gibi. Bu yüzden geri adımlar sizi cevaptan, başladığınız sayılara götürür.
 :::
 
 ::: example ex:tws-estimate (Kontrol için tahmin edin)

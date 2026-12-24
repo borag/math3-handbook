@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap, serinin ikinci kitabından sonra okulun ikinci ya da üçüncü yılındaki bir çocuk içindir. Çocuk 1000'e kadar sayıları toplayabilir ve çıkarabilir, ikişer, beşer ve onar ritmik sayabilir ve basit bir hikâyeyi şeritlerle çizebilir. Başta metni siz yüksek sesle okursunuz, çocuk da resimlere bakar ve soruları cevaplar. Daha sonra birçok çocuk kitabın bazı bölümlerini kendi başına okur.
+Bu kitap, serinin ikinci kitabından sonra ilkokul 3. sınıfa giden bir çocuk içindir. Çocuk 1000'e kadar sayıları toplayabilir ve çıkarabilir, ikişer, beşer ve onar ritmik sayabilir ve basit bir hikâyeyi şeritlerle çizebilir. Başta metni siz yüksek sesle okursunuz, çocuk da resimlere bakar ve soruları cevaplar. Daha sonra birçok çocuk kitabın bazı bölümlerini kendi başına okur.
 
 ## Kitap ne öğretiyor
 
@@ -21,7 +21,7 @@ Kitabın sonunda çocuk $10 \times 10$'a kadar çarpım tablolarını bilir, kal
 ## Birlikte nasıl okunur
 
 - Her seferinde bir kısım okuyun. Her gün kısa bir çalışma, haftada bir uzun çalışmadan daha çok işe yarar.
-- Her yeni fikir için sayma pulları ve tabaklar kullanın. 3'er kekten oluşan 4 tabak hazırlayan çocuk, $4 \times 3$'ün ne demek olduğunu bilir.
+- Her yeni fikir için sayma pulları ve tabaklar kullanın. Üçer kekten oluşan 4 tabak hazırlayan çocuk, $4 \times 3$'ün ne demek olduğunu bilir.
 - Çarpım tablolarını her gün biraz çalışın, yüksek sesle ve oyunlarla. Çocuğun anladığı ve sık söylediği bir tablo akılda kalır.
 - “Doğru mu?” diye sormaktan çok “Nereden biliyorsun?” diye sorun.
 - Çocuğun Canan'ın, Eren'in ve Kim'in hatalarını bulmasına izin verin. Onların hataları, bu yaştaki çocukların olağan hatalarıdır.
@@ -29,7 +29,7 @@ Kitabın sonunda çocuk $10 \times 10$'a kadar çarpım tablolarını bilir, kal
 
 Her bölüm, “Aileler için” başlığı altında sizin için yazılmış bir notla başlar. Notta bölümün amacı, olağan hatalar ve nasıl yardım edeceğiniz yer alır. Her bölümün sonundaki notlar fikirlerin kaynaklarını verir.
 
-## Üç sık güçlük
+## Sık karşılaşılan üç güçlük
 
 Kitap özellikle üç güçlük üzerinde çalışır. Bu güçlükler sık görülür ve çocuğun zayıf olduğunu göstermez.
 
@@ -39,7 +39,7 @@ Kitap özellikle üç güçlük üzerinde çalışır. Bu güçlükler sık gör
 
 ### İki tür bölme
 
-“12 kek, 3 tabak: her tabakta kaç kek var?” sorusu ile “12 kek, her tabakta 3 kek: kaç tabak var?” sorusu aynı $12 \div 3$ işlemidir. Birincisi 3 gruba paylaştırır. İkincisi 3'erli gruplar oluşturur. Çocuklar çoğu zaman yalnızca birinci anlamı bilir [@vandewalle2019]. Bölüm 6 ikisini de aynı sayma pullarıyla gösterir.
+“12 kek, 3 tabak: her tabakta kaç kek var?” sorusu ile “12 kek, her tabakta 3 kek: kaç tabak var?” sorusu aynı $12 \div 3$ işlemidir. Birincisi 3 gruba paylaştırır. İkincisi üçerli gruplar oluşturur. Çocuklar çoğu zaman yalnızca birinci anlamı bilir [@vandewalle2019]. Bölüm 6 ikisini de aynı sayma pullarıyla gösterir.
 
 ### Kalanla ne yapılır
 

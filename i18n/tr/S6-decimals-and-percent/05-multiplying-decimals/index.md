@@ -14,7 +14,7 @@ Canan ile Eren, okul bahçesinin köşesine küçük bir tarh yapıyor. Tarh 0.6
 
 Eren iki uzunluğu çarpıyor. “$6 \times 4 = 24$” diyor, “yani alan 2.4 metrekare.” Canan resme bakıyor. “Bu doğru olamaz. Tarh, 1 m'ye 1 m'lik karenin içinde kalıyor ve o karenin alanı 1 metrekare. Demek ki tarhın alanı 1 metrekareden az.”
 
-Canan tarhtaki küçük kareleri sayıyor: 4'er küçük karelik 6 sütun, yani 24 küçük kare. Her küçük kare, büyük karenin yüzde biridir. Bu yüzden alan bir metrekarenin 24 yüzde biri, yani $0.24\ \text{m}^2$ olur. Eren'in rakamları doğruydu ama noktayı yanlış yere koydu. Bu bölümde ondalık gösterimleri çarparken noktanın nereye gittiğini ve nedenini öğreneceksiniz.
+Canan tarhtaki küçük kareleri sayıyor: dörder küçük karelik 6 sütun, yani 24 küçük kare. Her küçük kare, büyük karenin yüzde biridir. Bu yüzden alan bir metrekarenin 24 yüzde biri, yani $0.24\ \text{m}^2$ olur. Eren'in rakamları doğruydu ama noktayı yanlış yere koydu. Bu bölümde ondalık gösterimleri çarparken noktanın nereye gittiğini ve nedenini öğreneceksiniz.
 
 ## Hedefler
 

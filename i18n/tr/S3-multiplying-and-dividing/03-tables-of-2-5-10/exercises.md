@@ -27,7 +27,7 @@ Doldurun: $2 \times 5 = \square$, $3 \times 5 = \square$, $6 \times 5 = \square$
 :::
 
 ::: exercise exr:tab-clock {level=1}
-Yelkovan önce 3'ü, sonra 6'yı, sonra 11'i gösteriyor. Her biri saatten kaç dakika sonradır?
+Yelkovan önce 3'ü, sonra 6'yı, sonra 11'i gösteriyor. Her birinde saat başını kaç dakika geçiyor?
 :::
 
 ::: exercise exr:tab-which-table {level=1}

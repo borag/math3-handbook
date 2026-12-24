@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim, @fig:csq-cover içindeki gibi aynı büyüklükte kare karolarla iki şekil yapıyor. (a) şekli uzundur, (b) şeklinin bir köşesi vardır. Hangi şekil masanın daha çok yerini kaplıyor? Görmek için karoları sayın. (a) şeklinde 9 karo, (b) şeklinde 10 karo var. Demek ki (b) şekli daha çok yer kaplıyor.
+Kim, @fig:csq-cover içindeki gibi aynı büyüklükte kare karolarla iki şekil yapıyor. (a) şekli uzun ve incedir, (b) şekli ise L biçimindedir. Hangi şekil masanın daha çok yerini kaplıyor? Görmek için karoları sayın. (a) şeklinde 9 karo, (b) şeklinde 10 karo var. Demek ki (b) şekli daha çok yer kaplıyor.
 
 ::: figure fig:csq-cover {fig=s3-csq-cover width=0.9}
 Aynı büyüklükte karolardan yapılmış iki şekil: (a) 9 karo; (b) 10 karo.
@@ -27,7 +27,7 @@ Mutfağın zemininde 30 kare karo, banyonun zemininde aynı büyüklükte 24 kar
 :::
 
 ::: pitfall pit:csq-two-sizes (İki büyüklükte kareler)
-Eren bir kitabı büyük karelerle, başka bir kitabı küçük karelerle kaplıyor. 8 büyük kare ve 20 küçük kare sayıyor ve ikinci kitabın daha büyük olduğunu söylüyor. Bu adil bir deneme değildir. Küçük kare, büyük kareden daha az yer kaplar. İki kitap için de aynı büyüklükte kareler kullanın.
+Eren bir kitabı büyük karelerle, başka bir kitabı küçük karelerle kaplıyor. 8 büyük kare ve 20 küçük kare sayıyor ve ikinci kitabın daha büyük olduğunu söylüyor. Bu doğru bir karşılaştırma değildir. Küçük kare, büyük kareden daha az yer kaplar. İki kitap için de aynı büyüklükte kareler kullanın.
 :::
 
 ::: check chk:csq-cover

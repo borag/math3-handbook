@@ -28,14 +28,14 @@ Bir sayının bütün çarpanlarını bulduğunuzdan nasıl emin olursunuz? Onla
 36'nın çarpanları ve her çarpan çiftinin üzerinde bir yay. Ortadaki 6 kendisiyle çift olur, çünkü $6 \times 6 = 36$.
 :::
 
-36'nın çarpanları 1, 2, 3, 4, 6, 9, 12, 18 ve 36'dır. Ortadaki çarpan olan 6'nın yayı yoktur, çünkü eşi 6'nın kendisidir. 6'şarlık 6 satırdan oluşan dikdörtgen bir karedir. Yani 36'nın 9 çarpanı vardır, çarpan sayısı tek sayıdır. Bir doğal sayının kendisiyle çarpımı olan bir sayının, örneğin $4 = 2 \times 2$, $9 = 3 \times 3$ ya da $36 = 6 \times 6$ sayısının, çarpan sayısı tek sayıdır.
+36'nın çarpanları 1, 2, 3, 4, 6, 9, 12, 18 ve 36'dır. Ortadaki çarpan olan 6'nın yayı yoktur, çünkü eşi 6'nın kendisidir. Altışarlık 6 satırdan oluşan dikdörtgen bir karedir. Yani 36'nın 9 çarpanı vardır, çarpan sayısı tek sayıdır. Bir doğal sayının kendisiyle çarpımı olan bir sayının, örneğin $4 = 2 \times 2$, $9 = 3 \times 3$ ya da $36 = 6 \times 6$ sayısının, çarpan sayısı tek sayıdır.
 
 ::: proposition prop:fmul-pairs (Çarpanlar çiftler hâlinde gelir)
 Bir sayı 36'yı kalansız bölüyorsa, bölmenin sonucu da 36'nın bir çarpanıdır. İki çarpan bir çarpan çifti oluşturur. Bu, her doğal sayı için de böyledir.
 :::
 
 ::: proof (Neden işe yarar)
-24 karolu @fig:s4-fmul-rectangles içindeki resme yeniden bakın. 3, 24'ün bir çarpanıysa karolar 3 eşit satır oluşturur ve her satırda $24 \div 3 = 8$ karo vardır. Dikdörtgeni çevirin. Şimdi 3'erlik 8 satır vardır. Yani 8 de 24'ün bir çarpanıdır ve $3 \times 8 = 24$. Her dikdörtgenin iki kenarı vardır ve her kenar bir çarpan verir.
+24 karolu @fig:s4-fmul-rectangles içindeki resme yeniden bakın. 3, 24'ün bir çarpanıysa karolar 3 eşit satır oluşturur ve her satırda $24 \div 3 = 8$ karo vardır. Dikdörtgeni çevirin. Şimdi üçerlik 8 satır vardır. Yani 8 de 24'ün bir çarpanıdır ve $3 \times 8 = 24$. Her dikdörtgenin iki kenarı vardır ve her kenar bir çarpan verir.
 :::
 
 Bu yüzden yalnızca küçük çarpanları denemeniz yeter. Denediğiniz sayı eşinden büyük olduğunda bütün çiftleri bulmuşsunuz demektir.

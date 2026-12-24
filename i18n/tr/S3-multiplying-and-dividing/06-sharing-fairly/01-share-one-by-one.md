@@ -12,10 +12,10 @@ Kim, 12 çileği her tabağa sırayla birer tane vererek paylaştırıyor. Canan
 12 çileği birer birer paylaştırma: (a) 2 turdan sonra tabaklarda 6, kutuda 6 çilek var; (b) sonunda her tabakta 4 çilek var.
 :::
 
-Her pay aynıysa paylaşım adildir. Her çocuk 4 çilek alır ve $4 + 4 + 4 = 12$.
+Her payda aynı sayıda varsa eşit paylaştırmış oluruz. Her çocuk 4 çilek alır ve $4 + 4 + 4 = 12$.
 
-::: proposition prop:shr-deal (Birer birer vermek adildir)
-Her paya sırayla bir şey verdiğinizde her tur her paya bir ekler. Bu yüzden paylar eşit kalır. Tam bir turdan sonra hiçbir şey kalmadıysa her payda aynı sayıda şey vardır.
+::: proposition prop:shr-deal (Birer birer dağıtınca paylar eşit olur)
+Her paya sırayla birer tane verdiğinizde her tur her paya bir ekler. Bu yüzden paylar eşit kalır. Tam bir turdan sonra hiçbir şey kalmadıysa her payda aynı sayıda nesne vardır.
 :::
 
 ::: proof (Neden işe yarar)
@@ -26,12 +26,12 @@ Bir turdan sonra her tabakta 1 vardır. İki turdan sonra her tabakta 2 vardır.
 Eren, 10 kartı 2 oyuncu arasında paylaştırıyor. Her oyuncuya sırayla birer kart veriyor: 5 tur bütün 10 kartı bitirir. Her oyuncu 5 kart alır.
 :::
 
-::: pitfall pit:shr-handfuls (Avuç avuç vermek adil değildir)
-Canan her tabağa bir avuç veriyor: birinciye 5, ikinciye 3, üçüncüye 4. 12 çileğin hepsi dağıtılıyor ama paylar eşit değil. Adil bir paylaşım için her tabakta aynı sayıda olmalıdır.
+::: pitfall pit:shr-handfuls (Avuç avuç dağıtınca paylar eşit olmayabilir)
+Canan her tabağa bir avuç veriyor: birinciye 5, ikinciye 3, üçüncüye 4. 12 çileğin hepsi dağıtılıyor ama paylar eşit değil. Eşit paylaştırmak için her tabakta aynı sayıda olmalıdır.
 :::
 
 ::: check chk:shr-deal
 1. 8 sayma pulunu 2 tabağa birer birer paylaştırın. Her tabakta kaç tane olur?
 2. 15 sayma pulunu 3 tabağa paylaştırın. Her tabakta kaç tane olur?
-3. Eren'in bir tabakta 6, başka bir tabakta 6 şekeri var. Canan'ın 7 ve 5 şekeri var. Kimin paylaşımı adildir?
+3. Eren'in bir tabakta 6, başka bir tabakta 6 şekeri var. Canan'ın 7 ve 5 şekeri var. Hangisi eşit paylaştırmış?
 :::

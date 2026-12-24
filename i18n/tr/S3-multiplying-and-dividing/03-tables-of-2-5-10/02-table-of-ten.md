@@ -12,12 +12,12 @@ Onluk taban bloklarındaki bir çubuk 10 birliktir. @fig:tab-tens 1 çubuğu, 2 
 Onluk çubuklar: (a) 1 onluk, $1 \times 10 = 10$; (b) 2 onluk, $2 \times 10 = 20$; (c) 4 onluk, $4 \times 10 = 40$.
 :::
 
-::: proposition prop:tab-tens (Onluklar bir sıfır alır)
+::: proposition prop:tab-tens (10 ile çarpınca sayının sonuna bir sıfır yazılır)
 1'den 10'a kadar bir sayının 10 ile çarpımı, o kadar onluktur. Sayıyı yazın ve birler basamağına bir 0 koyun. Örneğin $6 \times 10 = 60$ ve $10 \times 10 = 100$.
 :::
 
 ::: proof (Neden işe yarar)
-$6 \times 10$, 10'luk 6 gruptur, yani 6 onluk var, hiç birlik yok. İki basamaklı sayıda onluk basamağındaki rakam 6, birlik basamağındaki rakam 0'dır: 60. 10 onluk da bir yüzlüktür: 100.
+$6 \times 10$, 10'luk 6 gruptur, yani 6 onluk var, hiç birlik yok. İki basamaklı sayıda onlar basamağındaki rakam 6, birler basamağındaki rakam 0'dır: 60. 10 onluk da bir yüzlüktür: 100.
 :::
 
 ::: example ex:tab-pencils (Kalem kutuları)

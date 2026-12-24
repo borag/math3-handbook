@@ -39,11 +39,11 @@ Her çarpımı daha kolay olan sırayla bulun. (a) $2 \times 8$ (b) $5 \times 6$
 :::
 
 ::: exercise exr:trn-cars {level=2}
-Bir otoparkta 9'ar arabalık 4 satır var. Eren dörder dörder sayıyor. Kaç adım atar? Kaç araba vardır? $9 \times 4$ işlemini kullanın.
+Bir otoparkta dokuzar arabalık 4 satır var. Eren dörder dörder sayıyor. Kaç adım atar? Kaç araba vardır? $9 \times 4$ işlemini kullanın.
 :::
 
 ::: exercise exr:trn-same-money {level=2}
-Kim'in her birinde 2 bilye olan 7 torbası var. Canan'ın her birinde 7 bilye olan 2 torbası var. Kimin bilyesi daha fazla? Yer değiştirme kuralıyla açıklayın.
+Kim'in her birinde 2 bilye olan 7 torbası var. Canan'ın her birinde 7 bilye olan 2 torbası var. Hangisinin bilyesi daha fazla? Yer değiştirme kuralıyla açıklayın.
 :::
 
 ::: exercise exr:trn-how-many {level=2}
@@ -69,5 +69,5 @@ Eren şöyle diyor: “$3 \times 7 = 7 \times 3$, çünkü kontrol ettim.” Can
 ## Konuşalım
 
 - Bir dizilimi çevirmek, içindeki nesnelerin sayısını neden değiştirmez?
-- “7'şerli 3 torba” ile “3'erli 7 torba” aynı mıdır? Hangi yönleri aynı, hangi yönleri farklı?
+- “Yedişerli 3 torba” ile “Üçerli 7 torba” aynı mıdır? Hangi yönleri aynı, hangi yönleri farklı?
 - Çıkarırken sıra önemli midir? Sayma pullarıyla bunu konuşun.

@@ -33,7 +33,7 @@ Hemen hemen hepsini doğru yaptıysanız hazırsınız. Bazılarını yanlış y
 ## Cevaplar
 
 1. 346. 3 yüzlük, 4 onluk ve 6 birlik var. Çalışmak için @sec:three-places kısmına bakın.
-2. 0'ın değeri yoktur: onluk basamağını boş tutar. 507 sayısında onluk basamağında 0 onluk vardır. Çalışmak için @sec:zero-keeps-a-place kısmına bakın.
+2. 0'ın basamak değeri 0'dır. Onlar basamağında 0 vardır, yani 507 sayısında 5 yüzlüğün ve 7 birliğin yanında onluk yoktur. Çalışmak için @sec:zero-keeps-a-place kısmına bakın.
 3. 20 ve 22. Çalışmak için @sec:skip-count kısmına bakın.
 4. 50 ve 55. Çalışmak için @sec:skip-count kısmına bakın.
 5. 300 ve 310. 290'dan sonra on fazlası 300 eder. Çalışmak için @sec:steps-of-ten-hundred kısmına bakın.

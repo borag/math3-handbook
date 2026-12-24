@@ -39,5 +39,5 @@ Zar at ve grafiğe dök, 20 atıştan sonra: 1'den 6'ya kadar olan sayılar sır
 ::: check chk:bgr-draw
 1. Şu evcil hayvanların sütun grafiğini çizin: 5 köpek, 3 kedi, 6 balık.
 2. En büyük sayı 30'dur. Hangi ölçek daha iyidir: birer birer, ikişer ikişer ya da onar onar? Neden?
-3. @fig:bgr-game içinde hangi sayı en çok geldi? Sayıların toplamı 20 ediyor mu?
+3. @fig:bgr-game içinde hangi sayı en çok geldi? Sütunların gösterdiği sayıların toplamı 20 ediyor mu?
 :::

@@ -9,7 +9,7 @@ reviewed_by: ""
 Bir haftada 7 gün var. @fig:mt-sevens, takvimde 5 haftayı gösteriyor ve her hafta için bir satır var. Her haftanın son günü koyu renkli: 7, 14, 21, 28 ve 35. Bunlar $1 \times 7$ ile $5 \times 7$ arasındaki çarpımlardır.
 
 ::: figure fig:mt-sevens {fig=s3-mt-sevens width=0.7}
-5 haftalık bir takvim. Her haftanın son günü 7'nin bir çarpımıdır.
+5 haftalık bir takvim. Her haftanın son günü 7'nin bir katıdır.
 :::
 
 7'nin çarpım tablosunun çoğunu zaten biliyorsunuz. Her işlemi çevirin: $3 \times 7 = 7 \times 3$ ve $7 \times 3$, 3'ün çarpım tablosunda var.
@@ -23,11 +23,11 @@ Bir haftada 7 gün var. @fig:mt-sevens, takvimde 5 haftayı gösteriyor ve her h
 :::
 
 ::: example ex:mt-six-weeks (Altı hafta)
-Yaz tatili 6 hafta sürüyor. Bu kaç gün eder? $6 \times 7 = 7 \times 6$ ve 6'nın çarpım tablosundan $7 \times 6 = 42$. Demek ki tatil 42 gündür.
+Bir yaz kampı 6 hafta sürüyor. Bu kaç gün eder? $6 \times 7 = 7 \times 6$ ve 6'nın çarpım tablosundan $7 \times 6 = 42$. Demek ki kamp 42 gündür.
 :::
 
 ::: pitfall pit:mt-neighbours (Tablolardaki komşular)
-Kim şöyle diyor: “$7 \times 8 = 54$.” Ama 54, $6 \times 9$'dur. Kontrol etmek için ikiye katlamayı kullanın: $7 \times 2 = 14$, $7 \times 4 = 28$, $7 \times 8 = 56$.
+Kim şöyle diyor: “$7 \times 8 = 54$.” Ama 54, $6 \times 9$'dur. Kontrol etmek için iki katları kullanın: $7 \times 2 = 14$, $7 \times 4 = 28$, $7 \times 8 = 56$.
 :::
 
 ::: check chk:mt-sevens

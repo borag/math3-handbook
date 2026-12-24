@@ -33,11 +33,11 @@ Bir sayıyı yukarı, öbürünü aşağı yuvarladığınızda, örneğin $50 \
 @fig:est4-enough içindeki resme bakın. Resim iki soru gösteriyor.
 
 ::: figure fig:est4-enough {fig=s4-est4-enough width=0.95}
-(a) Tanesi 48 olan 19 bilet $20 \times 50 = 1000$'den az tutar, bu yüzden 1000 yeter. (b) 62'şer çocuklu 7 sınıfta $7 \times 60 = 420$'den fazla çocuk var, bu yüzden 400 koltuk yetmez.
+(a) Tanesi 48 olan 19 bilet $20 \times 50 = 1000$'den az tutar, bu yüzden 1000 yeter. (b) altmış ikişer çocuklu 7 sınıfta $7 \times 60 = 420$'den fazla çocuk var, bu yüzden 400 koltuk yetmez.
 :::
 
 ::: example ex:est4-enough (Yeter mi, yetmez mi)
-(a) Bir sınıf bir gösteri için 19 bilet istiyor. Bir bilet 48. Sınıfın 1000'i var. Bu yeter mi? (b) 62'şer çocuklu 7 sınıf salona geliyor. Salonda 400 koltuk var. Koltuklar yeter mi?
+(a) Bir sınıf bir gösteri için 19 bilet istiyor. Bir bilet 48. Sınıfın 1000'i var. Bu yeter mi? (b) altmış ikişer çocuklu 7 sınıf salona geliyor. Salonda 400 koltuk var. Koltuklar yeter mi?
 
 *Cevap.* (a) İki sayıyı da yukarı yuvarlayın: $20 \times 50 = 1000$. Bu bir fazla tahmindir, yani biletler en çok 1000 tutar. Para yeter. Kesin tutar $19 \times 48 = 912$'dir. (b) 62'yi aşağı yuvarlayın: $7 \times 60 = 420$. Bu bir eksik tahmindir, yani en az 420 çocuk vardır. Bu 400'den fazladır, bu yüzden koltuklar yetmez. Kesin sayı $7 \times 62 = 434$'tür.
 :::

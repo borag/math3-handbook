@@ -23,7 +23,7 @@ Bir sütun grafiğinde her sütun, sayısı kadar yüksektir. Bir sütunu okumak
 :::
 
 ::: example ex:bgr-from-pictures (Resimler ve sütunlar)
-Kim'in şekil grafiğinde mangonun satırında 4 meyve var. Eren'in sütun grafiğinde mangonun sütunu 4'te bitiyor. İki grafik de aynı oyları gösteriyor. Sütun grafiğini çizmek daha hızlıdır ve bütün sütunları aynı genişliktedir.
+Kim'in nesne grafiğinde mangonun satırında 4 meyve var. Eren'in sütun grafiğinde mangonun sütunu 4'te bitiyor. İki grafik de aynı oyları gösteriyor. Sütun grafiğini çizmek daha hızlıdır ve bütün sütunları aynı genişliktedir.
 :::
 
 ::: pitfall pit:bgr-lines (Ölçeği okuyun, çizgileri saymayın)

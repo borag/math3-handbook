@@ -15,7 +15,7 @@ reviewed_by: ""
 ::: answer chk:eqg-times
 1. $3 \times 6$.
 2. $5 + 5 + 5 = 15$.
-3. 7'şerli 2 grup demektir, yani $7 + 7 = 14$.
+3. Yedişerli 2 grup demektir, yani $7 + 7 = 14$.
 :::
 
 ::: answer chk:eqg-count
@@ -93,5 +93,5 @@ Dolu kutularda $2 \times 6 = 12$ yumurta var. 4 yumurta daha olunca $12 + 4 = 16
 :::
 
 ::: solution exr:eqg-game-rolls
-İki altı en büyük çarpımı verir: $6 \times 6 = 36$. İki bir en küçük çarpımı verir: $1 \times 1 = 1$.
+İki zar da 6 gelirse çarpım en büyük olur: $6 \times 6 = 36$. İki zar da 1 gelirse çarpım en küçük olur: $1 \times 1 = 1$.
 :::

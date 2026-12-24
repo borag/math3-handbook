@@ -19,7 +19,7 @@ Her sayının bütün çarpanlarını bulun. (a) 12 (b) 21 (c) 25
 :::
 
 ::: figure fig:s4-fmul-practice {fig=s4-fmul-practice width=0.9}
-Kare karolardan üç dikdörtgen. (a) 9'arlık 2 satır. (b) 5'erlik 3 satır. (c) 4'erlik 4 satır.
+Kare karolardan üç dikdörtgen. (a) dokuzarlık 2 satır. (b) beşerlik 3 satır. (c) dörderlik 4 satır.
 :::
 
 ::: exercise exr:fmul-true-false {level=1}
@@ -31,7 +31,7 @@ Doğru mu, yanlış mı? (a) 7, 35'in bir çarpanıdır. (b) 40, 6'nın bir kat�
 :::
 
 ::: exercise exr:fmul-sevens {level=1}
-Eren, sayı doğrusunda 0'dan başlayarak 7'şer sıçrıyor. 49'a varır mı? 60'a varır mı? Nedenini söyleyin.
+Eren, sayı doğrusunda 0'dan başlayarak yedişer sıçrıyor. 49'a varır mı? 60'a varır mı? Nedenini söyleyin.
 :::
 
 ::: exercise exr:fmul-chairs {level=2}

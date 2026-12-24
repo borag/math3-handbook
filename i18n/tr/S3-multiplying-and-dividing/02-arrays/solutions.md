@@ -19,9 +19,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:arr-make
-1. 2 satırla: evet, 5'erli 2 satır. 3 satırla: hayır, 3'erli 3 satır 9 eder ve 1 artar.
-2. Örneğin 4'erli 2 satır ve 2'şerli 4 satır. Ayrıca 8'li 1 satır ve 1'erli 8 satır.
-3. 6'lı 1 satır, 3'erli 2 satır, 2'şerli 3 satır ve 1'erli 6 satır.
+1. 2 satırla: evet, beşerli 2 satır. 3 satırla: hayır, üçerli 3 satır 9 eder ve 1 artar.
+2. Örneğin dörderli 2 satır ve ikişerli 4 satır. Ayrıca 8'li 1 satır ve birerli 8 satır.
+3. 6'lı 1 satır, üçerli 2 satır, ikişerli 3 satır ve birerli 6 satır.
 :::
 
 ::: answer chk:arr-grid
@@ -31,7 +31,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:arr-pictures
-(a) Evet: 6'şarlı 2 satır, $2 \times 6 = 12$. (b) Hayır: satırlar 5, 3 ve 5 tane, yani 13 var. (c) Evet: 4'erli 4 satır, $4 \times 4 = 16$. (d) Evet: 2'şerli 3 satır, $3 \times 2 = 6$.
+(a) Evet: altışarlı 2 satır, $2 \times 6 = 12$. (b) Hayır: satırlar 5, 3 ve 5 tane, yani 13 var. (c) Evet: dörderli 4 satır, $4 \times 4 = 16$. (d) Evet: ikişerli 3 satır, $3 \times 2 = 6$.
 :::
 
 ::: solution exr:arr-draw
@@ -43,7 +43,7 @@ $4 \times 10$. Onar onar sayın: 10, 20, 30, 40. Toplam 40 var.
 :::
 
 ::: solution exr:arr-two-ways
-Satırlara göre: $2 \times 3 = 6$. Sütunlara göre: 2'şerli 3 sütun var, yani $3 \times 2 = 6$.
+Satırlara göre: $2 \times 3 = 6$. Sütunlara göre: ikişerli 3 sütun var, yani $3 \times 2 = 6$.
 :::
 
 ::: solution exr:arr-eggs
@@ -55,19 +55,19 @@ $3 \times 4 = 12$ kare.
 :::
 
 ::: solution exr:arr-garden
-Satırlara göre: 4'erli 5 satır var, bu yüzden dörder dörder sayın: 4, 8, 12, 16, 20. Sütunlara göre: 5'erli 4 sütun var, bu yüzden beşer beşer sayın: 5, 10, 15, 20. 20 fasulye eker.
+Satırlara göre: dörderli 5 satır var, bu yüzden dörder dörder sayın: 4, 8, 12, 16, 20. Sütunlara göre: beşerli 4 sütun var, bu yüzden beşer beşer sayın: 5, 10, 15, 20. 20 fasulye eker.
 :::
 
 ::: solution exr:arr-chairs-more
-Şimdi 5'erli 5 satır sandalye var: $5 \times 5 = 25$. Ya da: $4 \times 5 = 20$ ve $20 + 5 = 25$.
+Şimdi beşerli 5 satır sandalye var: $5 \times 5 = 25$. Ya da: $4 \times 5 = 20$ ve $20 + 5 = 25$.
 :::
 
 ::: solution exr:arr-ten
-10'luk 1 satır, 5'erli 2 satır, 2'şerli 5 satır ve 1'erli 10 satır.
+10'luk 1 satır, beşerli 2 satır, ikişerli 5 satır ve birerli 10 satır.
 :::
 
 ::: solution exr:arr-missing
-3 adımda 12'ye ulaşana kadar adımlarla sayın. 4'er 4'er sayınca olur: 4, 8, 12. Demek ki her satırda 4 nokta var.
+3 adımda 12'ye ulaşana kadar adımlarla sayın. Dörder dörder sayınca olur: 4, 8, 12. Demek ki her satırda 4 nokta var.
 :::
 
 ::: solution exr:arr-chocolate
@@ -75,11 +75,11 @@ Her biri 6 parçalık bir satır alır.
 :::
 
 ::: solution exr:arr-one-row
-2, 3, 5, 7 ve 11 yalnızca tek satır oluşturur (1'erli satırları saymazsanız). Örneğin 4, 2'şerli 2 satır oluşturur ve 9, 3'erli 3 satır oluşturur.
+2, 3, 5, 7 ve 11 yalnızca tek satır oluşturur (Birerli satırları saymazsanız). Örneğin 4, ikişerli 2 satır oluşturur ve 9, üçerli 3 satır oluşturur.
 :::
 
 ::: solution exr:arr-square-array
-3'erli 3 satır 9 eder, yani 3 satırı var. Başka örnekler: 2'şerli 2 satır 4 eder ve 4'erli 4 satır 16 eder.
+Üçerli 3 satır 9 eder, yani 3 satırı var. Başka örnekler: ikişerli 2 satır 4 eder ve dörderli 4 satır 16 eder.
 :::
 
 ::: solution exr:arr-covered
@@ -87,5 +87,5 @@ Her biri 6 parçalık bir satır alır.
 :::
 
 ::: solution exr:arr-stamps
-5'erli 2 satır kalır: $2 \times 5 = 10$ pul. Ya da: $20 - 10 = 10$.
+Beşerli 2 satır kalır: $2 \times 5 = 10$ pul. Ya da: $20 - 10 = 10$.
 :::

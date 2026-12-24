@@ -26,8 +26,8 @@ Bu bölümde şunları öğreneceksiniz:
 
 ## Başlamadan önce
 
-İkişer, beşer ve onar sayabilirsiniz (@sec:skip-count). Aynı sayıyı birçok kez toplayabilirsiniz, örneğin $5 + 5 + 5$ (@sec:zero-and-doubles). İki sayıyı kafanızdan toplayabilirsiniz (@sec:fill-the-ten).
+İkişer, beşer ve onar sayabilirsiniz (@sec:skip-count). Aynı sayıyı birçok kez toplayabilirsiniz, örneğin $5 + 5 + 5$ (@sec:zero-and-doubles). İki sayıyı zihinden toplayabilirsiniz (@sec:fill-the-ten).
 
 ::: note {for=parents}
-Çarpma burada, “şu kadar eşit grup” demenin kısa bir yolu olarak başlar. Çocuk, farklı görevleri olan iki sayıyı görmelidir: grup sayısı ve her gruptaki sayı. Bu kitap, Singapur'daki gibi, 3'erli 4 grubu $4 \times 3$ diye yazar. Japonya ve Vietnam gibi bazı ülkeler önce grubun büyüklüğünü yazar: orada 3'ün 4 kez alınması $3 \times 4$ diye yazılır. Bölüm 4, iki sıranın da aynı cevabı verdiğini gösterir. Sık yapılan üç hata vardır. Çocuk iki sayıyı toplar ($4 \times 3 = 7$). Çocuk eşit olmayan gruplar için çarpmayı kullanır. Çocuk kaç grubun sayıldığının hesabını kaybeder. Nasıl yardım edebilirsiniz: gerçek nesnelerle eşit gruplar oluşturun (tabaklardaki kaşıklar, çiftler hâlindeki çoraplar) ve şunu sorun: “Kaç grup var? Her grupta kaç tane var? Hepsi birlikte kaç tane?”
+Çarpma burada, “şu kadar eşit grup” demenin kısa bir yolu olarak başlar. Çocuk, farklı görevleri olan iki sayıyı görmelidir: grup sayısı ve her gruptaki sayı. Bu kitap, Singapur'daki gibi, üçerli 4 grubu $4 \times 3$ diye yazar. Japonya ve Vietnam gibi bazı ülkeler önce grubun büyüklüğünü yazar: orada 3'ün 4 kez alınması $3 \times 4$ diye yazılır. Bölüm 4, iki sıranın da aynı cevabı verdiğini gösterir. Sık yapılan üç hata vardır. Çocuk iki sayıyı toplar ($4 \times 3 = 7$). Çocuk eşit olmayan gruplar için çarpmayı kullanır. Çocuk kaç grup saydığını şaşırır. Nasıl yardım edebilirsiniz: gerçek nesnelerle eşit gruplar oluşturun (tabaklardaki kaşıklar, çiftler hâlindeki çoraplar) ve şunu sorun: “Kaç grup var? Her grupta kaç tane var? Hepsi birlikte kaç tane?”
 :::

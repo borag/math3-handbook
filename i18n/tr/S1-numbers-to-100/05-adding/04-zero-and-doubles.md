@@ -32,12 +32,12 @@ Bir sayıyı kendisiyle topladığınızda toplam, o sayının **iki katı** olu
 $1 + 1$'den $5 + 5$'e kadar ikiz toplamalar. Her sırada koyu yanda ve beyaz yanda aynı sayıda sayma pulu vardır.
 :::
 
-İkiz toplamaları kendi vücudunuzda bulmak kolaydır. 2 elinizde 5'er parmak var: $5 + 5 = 10$. Başka ikiz toplamaları görmek için parmaklarınıza bakın. Her elinizde 3 parmak kaldırın: $3 + 3 = 6$.
+İkiz toplamaları kendi vücudunuzda bulmak kolaydır. 2 elinizde beşer parmak var: $5 + 5 = 10$. Başka ikiz toplamaları görmek için parmaklarınıza bakın. Her elinizde 3 parmak kaldırın: $3 + 3 = 6$.
 
 Bir ikiz toplama, yanındaki toplamaya yardım eder. $4 + 4 = 8$ ise $4 + 5$ bir fazladır: 9.
 
 ::: example ex:egg-box-double (Yumurta kutusunda bir ikiz toplama)
-Eren'in Bölüm 2'deki yumurta kutusunda 5'er yerlik iki sıra var. İki sıra da doluyken $5 + 5 = 10$ yumurta vardır. Her sırada 2 yumurta varken $2 + 2 = 4$ yumurta vardır.
+Eren'in Bölüm 2'deki yumurta kutusunda beşer yerlik iki sıra var. İki sıra da doluyken $5 + 5 = 10$ yumurta vardır. Her sırada 2 yumurta varken $2 + 2 = 4$ yumurta vardır.
 :::
 
 ::: check chk:zero-and-doubles

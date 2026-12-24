@@ -16,12 +16,12 @@ $$6 \times 4 = 24, \quad 4 \times 6 = 24, \quad 24 \div 6 = 4, \quad 24 \div 4 =
 Üstte 24, altta 4 ve 6 bulunan bir işlem üçgeni ve onun dört işlemi.
 :::
 
-::: proposition prop:shr-tables (Bölme çarpmayı geri alır)
+::: proposition prop:shr-tables (Bölme, çarpmanın ters işlemidir)
 $6 \times 4 = 24$ ise $24 \div 6 = 4$ ve $24 \div 4 = 6$ olur. Bölmek için çarpım tablosundaki bir işlemde eksik çarpanı bulun.
 :::
 
 ::: proof (Neden işe yarar)
-$6 \times 4 = 24$, 6 grubun her birinde 4 olduğunda toplamın 24 ettiğini söyler. Bu yüzden 24'ü 6 gruba paylaştırdığınızda her grupta 4 olur. 24'ü 4'erli gruplara ayırdığınızda da 6 grup elde edersiniz.
+$6 \times 4 = 24$, 6 grubun her birinde 4 olduğunda toplamın 24 ettiğini söyler. Bu yüzden 24'ü 6 gruba paylaştırdığınızda her grupta 4 olur. 24'ü dörderli gruplara ayırdığınızda da 6 grup elde edersiniz.
 :::
 
 ::: example ex:shr-legs-of-stools (Taburelerin ayakları)
@@ -42,6 +42,6 @@ Bir köşeyi saklayın: (a) 32 çarpımı kapalı; (b) 7 çarpanı kapalı.
 
 ::: check chk:shr-tables
 1. 3, 8 ve 24 sayılarının işlem ailesindeki dört işlemi yazın.
-2. $42 \div 7$ ve $42 \div 6$ işlemlerini bulun.
-3. $36 \div 4$ ve $45 \div 9$ işlemlerini bulun.
+2. $42 \div 7$ ve $42 \div 6$ işlemlerini yapın.
+3. $36 \div 4$ ve $45 \div 9$ işlemlerini yapın.
 :::

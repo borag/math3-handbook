@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-Biliyor musunuz? Yaklaşık 800 yıl önce, 1202'de, Pisalı Leonardo Liber Abaci adlı uzun bir hesap kitabı yazdı. Bugün ona Fibonacci diyoruz. Kitabı Avrupa'nın tüccarlarına sayıları 0'dan 9'a kadar rakamlarla yazmayı ve onları, bu bölümde yaptığınız gibi, bir basamak bir basamak çarpmayı öğretti [@sigler2002]. Ondan önce bu tüccarların birçoğu Roma rakamlarını ve sayma tahtalarını kullanıyordu.
+Biliyor musunuz? Yaklaşık 800 yıl önce, 1202'de, Pisalı Leonardo Liber Abaci adlı uzun bir hesap kitabı yazdı. Bugün ona Fibonacci diyoruz. Kitabı Avrupa'nın tüccarlarına sayıları 0'dan 9'a kadar rakamlarla yazmayı ve onları, bu bölümde yaptığınız gibi, basamak basamak çarpmayı öğretti [@sigler2002]. Ondan önce bu tüccarların birçoğu Roma rakamlarını ve sayma tahtalarını kullanıyordu.
 :::
 
 ## Buradan nereye

@@ -51,7 +51,7 @@ Kim'in yalnızca 5'lik madenî paraları var ve hepsi birlikte 35 ediyor. Kim'in
 :::
 
 ::: exercise exr:shr-fair-or-not {level=2}
-Canan, 20 çıkartmayı 4 sayfaya 6, 5, 5 ve 4 olarak paylaştırıyor. Bu adil mi? Değilse adil olması için çıkartmaları taşıyın. O zaman her sayfada kaç çıkartma olur?
+Canan, 20 çıkartmayı 4 sayfaya 6, 5, 5 ve 4 olarak paylaştırıyor. Paylar eşit mi? Değilse eşit olması için çıkartmaların yerini değiştirin. O zaman her sayfada kaç çıkartma olur?
 :::
 
 ::: exercise exr:shr-missing-number {level=3}
@@ -63,7 +63,7 @@ Eksik sayıları yazın: $\square \div 3 = 6$, $36 \div \square = 4$, $\square \
 :::
 
 ::: exercise exr:shr-chairs-in-rows {level=3}
-48 sandalye var. Eren 6'şarlı sıralar istiyor, Kim ise 6 sıra istiyor. Eren kaç sıra elde eder? Kim'in her sırasında kaç sandalye olur? Cevaplar neden aynıdır?
+48 sandalye var. Eren altışarlı sıralar istiyor, Kim ise 6 sıra istiyor. Eren kaç sıra elde eder? Kim'in her sırasında kaç sandalye olur? Cevaplar neden aynıdır?
 :::
 
 ::: exercise exr:shr-by-zero {level=3}
@@ -72,6 +72,6 @@ Kim şöyle diyor: “$5 \div 0 = 0$, çünkü kimse bir şey almıyor.” Eren 
 
 ## Konuşalım
 
-- Evde ne zaman bir şeyleri eşit olarak paylaşırsınız? Bunun adil olduğunu nasıl kontrol edersiniz?
-- 12'yi 3 paya paylaştırmak, 12'yi 3'erli gruplara ayırmakla aynı mıdır? İkisi neden 4 verir?
+- Evde ne zaman bir şeyleri eşit olarak paylaşırsınız? Payların eşit olduğunu nasıl kontrol edersiniz?
+- 12'yi 3 paya paylaştırmak, 12'yi üçerli gruplara ayırmakla aynı mıdır? İkisi neden 4 verir?
 - Bir çarpmada sayıların yerini değiştirebilirsiniz. Bir bölmede neden değiştiremezsiniz?

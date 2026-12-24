@@ -13,10 +13,10 @@ Bir bileşik sayı, daha küçük iki sayının çarpımına ayrılır. Bazen bu
 @fig:prime-break-arrays içindeki resimde üç grup karo var.
 
 ::: figure fig:prime-break-arrays {fig=s4-prime-break-arrays width=1}
-Dokuz karo 3'erlik 3 satır oluşturur, yani $9 = 3 \times 3$. Yirmi bir karo 7'şerlik 3 satır oluşturur, yani $21 = 3 \times 7$. On yedi karo yalnızca tek bir satır oluşturur, bu yüzden 17 asaldır.
+Dokuz karo üçerlik 3 satır oluşturur, yani $9 = 3 \times 3$. Yirmi bir karo yedişerlik 3 satır oluşturur, yani $21 = 3 \times 7$. On yedi karo yalnızca tek bir satır oluşturur, bu yüzden 17 asaldır.
 :::
 
-Dokuz karo, 3'erlik 3 satırdan oluşan bir kare yapar. Yani $9 = 3 \times 3$ ve 3 asaldır. Yirmi bir karo 7'şerlik 3 satır yapar. Yani $21 = 3 \times 7$ ve hem 3 hem 7 asaldır. Ama 17 karo yalnızca tek bir satır yapar. 17 sayısı asal olduğu için ayrılmaz. O zaten bir tuğladır.
+Dokuz karo, üçerlik 3 satırdan oluşan bir kare yapar. Yani $9 = 3 \times 3$ ve 3 asaldır. Yirmi bir karo yedişerlik 3 satır yapar. Yani $21 = 3 \times 7$ ve hem 3 hem 7 asaldır. Ama 17 karo yalnızca tek bir satır yapar. 17 sayısı asal olduğu için ayrılmaz. O zaten bir tuğladır.
 
 ## Adım adım
 

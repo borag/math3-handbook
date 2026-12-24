@@ -13,11 +13,11 @@ Dört sınıfın topladığı kutular, beşer beşer artan bir ölçekle: 3A 35,
 :::
 
 ::: proposition prop:bgr-steps (Adım sayısı çarpı ölçek)
-Ölçeğin her adımı aynı sayıyı gösteriyorsa, 7 adım yüksekliğindeki bir sütun, $7 \times$ o sayı kadarını gösterir. Adımlar 5'er ise 7 adımlık bir sütun $7 \times 5 = 35$ gösterir.
+Ölçeğin her adımı aynı sayıyı gösteriyorsa, 7 adım yüksekliğindeki bir sütun, $7 \times$ o sayı kadarını gösterir. Adımlar beşer ise 7 adımlık bir sütun $7 \times 5 = 35$ gösterir.
 :::
 
 ::: proof (Neden işe yarar)
-Sütun eşit adımlardan oluşur ve her adım aynı sayıyı gösterir. Yani sütun eşit gruplardır: 5'erli 7 grup. @prop:eqg-times-meaning gereğince bu $7 \times 5$ eder.
+Sütun eşit adımlardan oluşur ve her adım aynı sayıyı gösterir. Yani sütun eşit gruplardır: beşerli 7 grup. @prop:eqg-times-meaning gereğince bu $7 \times 5$ eder.
 :::
 
 ::: example ex:bgr-in-all (Hepsi kaç tane)

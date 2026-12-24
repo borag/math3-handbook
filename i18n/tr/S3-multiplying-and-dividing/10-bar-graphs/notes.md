@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-Biliyor musunuz? Bildiğimiz ilk sütun grafiği yaklaşık 240 yaşındadır. 1786'da İskoçyalı William Playfair, ticaretle ilgili grafiklerden oluşan bir kitap çizdi. Bu grafiklerden biri, İskoçya'nın bir yıl içinde başka ülkelerden aldığı ve onlara sattığı malları sütunlarla gösteriyordu [@playfair2005]. Playfair'den önce insanlar bu tür sayımları yalnızca tablolara yazıyordu.
+Biliyor musunuz? Bildiğimiz ilk sütun grafiği yaklaşık 240 yıllıktır. 1786'da İskoçyalı William Playfair, ticaretle ilgili grafiklerden oluşan bir kitap yayımladı. Bu grafiklerden biri, İskoçya'nın bir yıl içinde başka ülkelerden aldığı ve onlara sattığı malları sütunlarla gösteriyordu [@playfair2005]. Playfair'den önce insanlar bu tür sayımları yalnızca tablolara yazıyordu.
 :::
 
 ## Buradan nereye

@@ -11,7 +11,7 @@ reviewed_by: ""
 :::
 
 ::: figure fig:of-practice-groups {fig=s5-of-practice-groups width=0.95}
-(a) 5 sütunda 3'erli dizilmiş 15 pul. (b) 4 satırda 5'erli dizilmiş 20 pul. (c) 6 sütunda 3'erli dizilmiş 18 pul.
+(a) 5 sütunda üçerli dizilmiş 15 pul. (b) 4 satırda beşerli dizilmiş 20 pul. (c) 6 sütunda üçerli dizilmiş 18 pul.
 :::
 
 ::: exercise exr:of-unit {level=1}

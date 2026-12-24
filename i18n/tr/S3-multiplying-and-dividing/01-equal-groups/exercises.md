@@ -31,7 +31,7 @@ $3 \times 5$ ve $7 \times 5$ işlemlerini bulmak için beşer sayın.
 :::
 
 ::: exercise exr:eqg-zero-one {level=1}
-$1 \times 9$, $9 \times 1$, $9 \times 0$ ve $0 \times 9$ işlemlerini bulun.
+$1 \times 9$, $9 \times 1$, $9 \times 0$ ve $0 \times 9$ işlemlerini yapın.
 :::
 
 ::: exercise exr:eqg-hands {level=2}

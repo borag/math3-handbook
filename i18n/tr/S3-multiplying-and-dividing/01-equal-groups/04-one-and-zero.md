@@ -17,7 +17,7 @@ Bir sayıdan oluşan tek bir grup o sayıya eşittir: $1 \times 5 = 5$. Birer el
 :::
 
 ::: proof (Neden işe yarar)
-5 elemanlı bir grup, o gruptaki 5 şeydir, başka bir şey değildir. 1 elemanlı beş grupta her grupta bir şey vardır, bu yüzden grupları sayarsınız. Boş gruplarda hiçbir şey yoktur, bu yüzden hepsi birlikte de hiçbir şey etmez. Hiç grup yoksa sayılacak bir şey de yoktur.
+5 elemanlı bir grup, o gruptaki 5 nesnedir, başka bir şey değildir. 1 elemanlı beş grupta her grupta bir şey vardır, bu yüzden grupları sayarsınız. Boş gruplarda hiçbir şey yoktur, bu yüzden hepsi birlikte de hiçbir şey etmez. Hiç grup yoksa sayılacak bir şey de yoktur.
 :::
 
 ::: example ex:eqg-empty (Boş kutular)

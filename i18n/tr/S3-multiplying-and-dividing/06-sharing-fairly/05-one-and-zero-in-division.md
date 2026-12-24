@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-5 elmayı @fig:shr-ones (a) içindeki gibi yalnızca 1 çocukla paylaşın. O çocuk 5 elmanın hepsini alır: $5 \div 1 = 5$. Şimdi 5 elmayı (b) içindeki gibi 5 çocuk arasında paylaştırın. Her çocuk 1 elma alır: $5 \div 5 = 1$.
+5 elmayı @fig:shr-ones (a) içindeki gibi yalnızca 1 çocuğa verin. O çocuk 5 elmanın hepsini alır: $5 \div 1 = 5$. Şimdi 5 elmayı (b) içindeki gibi 5 çocuk arasında paylaştırın. Her çocuk 1 elma alır: $5 \div 5 = 1$.
 
 ::: figure fig:shr-ones {fig=s3-shr-ones width=0.8}
 (a) 1 tabakta 5 elma: $5 \div 1 = 5$. (b) 5 tabakta 5 elma: $5 \div 5 = 1$.
@@ -29,7 +29,7 @@ Kim soruyor: “$6 \div 0$ kaçtır?” Bu, 6 elmayı hiç pay olmadan paylaşt�
 :::
 
 ::: check chk:shr-ones
-1. $8 \div 1$, $8 \div 8$ ve $0 \div 8$ işlemlerini bulun.
+1. $8 \div 1$, $8 \div 8$ ve $0 \div 8$ işlemlerini yapın.
 2. 4 çocuk 4 armudu paylaşıyor. Her çocuk kaç armut alır?
 3. Eren $3 \div 3 = 0$ diyor. Haklı mı?
 :::

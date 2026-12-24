@@ -8,14 +8,14 @@ reviewed_by: ""
 
 ::: answer chk:trn-turn
 1. $6 \times 4 = 24$.
-2. 5'erli 2 satır çevrilince 2'şerli 5 satır olur. Şimdi 5 satırı var.
+2. Beşerli 2 satır çevrilince ikişerli 5 satır olur. Şimdi 5 satırı var.
 3. $3 \times 10$: onar onar 3 adım sayın, 10, 20, 30. İkisi de 30.
 :::
 
 ::: answer chk:trn-factors
 1. Çarpanlar 5 ve 8'dir. Çarpım 40'tır.
 2. Örneğin 2 ve 3, ya da 1 ve 6.
-3. Evet. 12 sayma pulu 4'erli 3 satırdan oluşan bir dizilim yapar.
+3. Evet. 12 sayma pulu dörderli 3 satırdan oluşan bir dizilim yapar.
 :::
 
 ::: answer chk:trn-half
@@ -79,7 +79,7 @@ $1 \times 1 = 1$, $2 \times 2 = 4$, $3 \times 3 = 9$, $4 \times 4 = 16$, $5 \tim
 :::
 
 ::: solution exr:trn-prime-one
-Örneğin 13. 2'şerli satırlarda 1 artar, 3'erli satırlarda 1 artar, 4'erli satırlarda 1 artar, 5'erli satırlarda 3 artar, 6'şarlı satırlarda 1 artar ve daha uzun satırlar yalnızca tek bir satırı doldurur. Yani 13 yalnızca 13'lük tek bir satır yapar. 11, 17 ve 19 sayıları da olur.
+Örneğin 13. İkişerli satırlarda 1 artar, üçerli satırlarda 1 artar, dörderli satırlarda 1 artar, beşerli satırlarda 3 artar, altışarlı satırlarda 1 artar ve daha uzun satırlar yalnızca tek bir satırı doldurur. Yani 13 yalnızca 13'lük tek bir satır yapar. 11, 17 ve 19 sayıları da olur.
 :::
 
 ::: solution exr:trn-why

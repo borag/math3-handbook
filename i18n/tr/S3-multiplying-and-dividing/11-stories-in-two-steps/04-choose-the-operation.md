@@ -37,7 +37,7 @@ Sınıf dükkânı: bir kurşun kalem 4, bir silgi 3 tutuyor. Canan 3 ile 5 atı
 :::
 
 ::: check chk:tws-choose
-1. Hangi işlemi kullanırsınız? (a) 6 torbanın her birinde 5 elma var. Kaç elma var? (b) 35 çocuk 5'er kişilik takımlar kuruyor. Kaç takım olur? (c) 40 şeker var ve çocuklar 13 tanesini yiyor. Kaç şeker kalır?
+1. Hangi işlemi kullanırsınız? (a) 6 torbanın her birinde 5 elma var. Kaç elma var? (b) 35 çocuk beşer kişilik takımlar kuruyor. Kaç takım olur? (c) 40 şeker var ve çocuklar 13 tanesini yiyor. Kaç şeker kalır?
 2. Her adım için bir şerit çizin ve çözün: Eren tanesi 9 olan 2 kitap alıyor. 20'lik kâğıt parayla ödüyor. Para üstü ne kadardır?
 3. Oyunda Canan 3 ile 5 atıyor. Seçebileceği iki tutarı bulun. Hangisi 30'a daha yakındır?
 :::

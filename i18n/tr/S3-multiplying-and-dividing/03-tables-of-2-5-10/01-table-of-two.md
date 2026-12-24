@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Ayakkabılar, çoraplar ve eldivenler çift olarak gelir. Her çift 2'li bir gruptur. 1 çift 2 ayakkabıdır, 2 çift 4 ayakkabıdır, 3 çift 6 ayakkabıdır. @fig:tab-twos 1 çiftten 10 çifte kadar olan çiftleri ve her birinin yanında bir çarpmayı gösteriyor.
+Ayakkabılar, çoraplar ve eldivenler çift çift olur. Her çift 2'li bir gruptur. 1 çift 2 ayakkabıdır, 2 çift 4 ayakkabıdır, 3 çift 6 ayakkabıdır. @fig:tab-twos 1 çiftten 10 çifte kadar olan çiftleri ve her birinin yanında bir çarpmayı gösteriyor.
 
 ::: figure fig:tab-twos {fig=s3-tab-twos width=0.8}
 2'nin çarpım tablosu: 1 çiftten 10 çifte kadar.

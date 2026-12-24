@@ -55,7 +55,7 @@ Bir film festivali 1000 dakika sürüyor. Bir saat 60 dakikadır. Bu kaç tam sa
 :::
 
 ::: exercise exr:ldiv-teams {level=2}
-125 çocuk 9'ar kişilik takımlar hâlinde oynuyor. Kaç tam takım kurabilirler? Sonra çocuklar 9 koltuklu minibüslerle eve gidiyor. Kaç minibüs gerekir?
+125 çocuk dokuzar kişilik takımlar hâlinde oynuyor. Kaç tam takım kurabilirler? Sonra çocuklar 9 koltuklu minibüslerle eve gidiyor. Kaç minibüs gerekir?
 :::
 
 ::: exercise exr:ldiv-missing {level=3}

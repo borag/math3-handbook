@@ -32,6 +32,6 @@ Kim, $7 \times 5$ işlemini 70'in yarısı olarak bulmak istiyor. 60'ın yarıs�
 
 ::: check chk:tab-fives
 1. 5'in çarpım tablosunu $1 \times 5$'ten $10 \times 5$'e kadar söyleyin.
-2. Yelkovan 9'u gösteriyor. Bu, saatten kaç dakika sonradır?
+2. Yelkovan 9'u gösteriyor. Saat başını kaç dakika geçiyor?
 3. $4 \times 5$ işlemini $4 \times 10$'un yarısı olarak bulun.
 :::

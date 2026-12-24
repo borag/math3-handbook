@@ -9,7 +9,7 @@ reviewed_by: ""
 @fig:eqg-equal içindeki tabaklara bakın. (a) şeklinde her tabakta 3 kek var. Grupların büyüklüğü aynı. Bunlar **eşit gruplar**dır. (b) şeklinde bir tabakta 2 kek, bir tabakta 4 kek, bir tabakta da 3 kek var. Bu gruplar eşit değildir.
 
 ::: figure fig:eqg-equal {fig=s3-eqg-equal width=0.9}
-(a) 3'erli üç eşit grup. (b) Eşit olmayan üç grup: 2, 4 ve 3.
+(a) üçerli üç eşit grup. (b) Eşit olmayan üç grup: 2, 4 ve 3.
 :::
 
 Eşit gruplarda yalnızca iki sayıyı bilmeniz yeter. Kaç grup var? Her grupta kaç tane var? (a) şeklinde 3 grup var ve her grupta 3 tane var.
@@ -19,11 +19,11 @@ Eşit gruplardaki nesnelerin sayısını bulmak için bir gruptaki sayıyı her 
 :::
 
 ::: proof (Neden işe yarar)
-Bütün nesneler gruplardadır ve her grupta aynı sayıda nesne vardır. Bu yüzden bütün, grupların toplamıdır ve toplamın her parçası aynı sayıdır. 3'erli üç grup $3 + 3 + 3 = 9$ eder.
+Bütün nesneler gruplardadır ve her grupta aynı sayıda nesne vardır. Bu yüzden bütün, grupların toplamıdır ve toplamın her parçası aynı sayıdır. Üçerli üç grup $3 + 3 + 3 = 9$ eder.
 :::
 
 ::: example ex:eqg-socks (Çorap çiftleri)
-Canan'ın 5 çift çorabı var. Bir çift, 2'lik bir gruptur. Yani 2'şerli 5 eşit grup var. Canan toplar: $2 + 2 + 2 + 2 + 2 = 10$. Canan'ın 10 çorabı var.
+Canan'ın 5 çift çorabı var. Bir çift, 2'lik bir gruptur. Yani ikişerli 5 eşit grup var. Canan toplar: $2 + 2 + 2 + 2 + 2 = 10$. Canan'ın 10 çorabı var.
 :::
 
 ::: pitfall pit:eqg-not-equal (Grupların eşit olduğunu kontrol edin)

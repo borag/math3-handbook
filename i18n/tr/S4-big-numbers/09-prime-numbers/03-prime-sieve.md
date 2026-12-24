@@ -55,7 +55,7 @@ Tablonun sütunlarına bakın. İlk satırdan sonra asal sayılar yalnızca 1, 3
 :::
 
 ::: proof (Neden işe yarar)
-100'e kadar olan bir bileşik sayı alın. Karoları 2 ya da daha fazla satırlı bir dikdörtgen oluşturur. Dikdörtgenin kısa kenarına bakın. İki kenar da 11 ya da daha büyük olsaydı, dikdörtgende en az $11 \times 11 = 121$ karo olurdu, tıpkı @fig:prime-square-10 (b) içindeki gibi. Bu, 100'den fazladır. Bu yüzden kısa kenar 10 ya da daha küçüktür ve en az 2'dir. Sayı bu kısa kenarın katıdır. Kısa kenar 2, 3, 5 ya da 7 ise işimiz biter. Örneğin 91, 13'erlik 7 satır oluşturur, yani 7'nin katıdır. Kısa kenar 4, 6, 8 ya da 10 ise kısa kenar bir sayının 2 katıdır, bu yüzden sayı da 2'nin katıdır. Örneğin $4 \times 13 = 2 \times 2 \times 13$. Kısa kenar 9 ise sayı aynı biçimde 3'ün katıdır. Böylece sayı 2'nin, 3'ün, 5'in ya da 7'nin katıdır ve kalbur onun üstünü çizer.
+100'e kadar olan bir bileşik sayı alın. Karoları 2 ya da daha fazla satırlı bir dikdörtgen oluşturur. Dikdörtgenin kısa kenarına bakın. İki kenar da 11 ya da daha büyük olsaydı, dikdörtgende en az $11 \times 11 = 121$ karo olurdu, tıpkı @fig:prime-square-10 (b) içindeki gibi. Bu, 100'den fazladır. Bu yüzden kısa kenar 10 ya da daha küçüktür ve en az 2'dir. Sayı bu kısa kenarın katıdır. Kısa kenar 2, 3, 5 ya da 7 ise işimiz biter. Örneğin 91, on üçerlik 7 satır oluşturur, yani 7'nin katıdır. Kısa kenar 4, 6, 8 ya da 10 ise kısa kenar bir sayının 2 katıdır, bu yüzden sayı da 2'nin katıdır. Örneğin $4 \times 13 = 2 \times 2 \times 13$. Kısa kenar 9 ise sayı aynı biçimde 3'ün katıdır. Böylece sayı 2'nin, 3'ün, 5'in ya da 7'nin katıdır ve kalbur onun üstünü çizer.
 :::
 
 ::: example ex:prime-91 (91 asal mı?)

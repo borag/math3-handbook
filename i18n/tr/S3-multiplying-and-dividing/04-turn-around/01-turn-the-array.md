@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-21 sayma pulunu @fig:trn-turn (a) içindeki gibi 7'şerli 3 satır hâlinde dizin. Şimdi kâğıdı çeyrek tur çevirin. Pullar kâğıdın üzerinde yer değiştirmez ama şimdi (b) içindeki gibi 3'erli 7 satır oluşturur. Hiçbir pul eklenmedi ve hiçbir pul çıkarılmadı.
+21 sayma pulunu @fig:trn-turn (a) içindeki gibi yedişerli 3 satır hâlinde dizin. Şimdi kâğıdı çeyrek tur çevirin. Pullar kâğıdın üzerinde yer değiştirmez ama şimdi (b) içindeki gibi üçerli 7 satır oluşturur. Hiçbir pul eklenmedi ve hiçbir pul çıkarılmadı.
 
 ::: figure fig:trn-turn {fig=s3-trn-turn width=1}
-(a) 7'şerli 3 satır. (b) Çeyrek turdan sonra aynı dizilim: 3'erli 7 satır.
+(a) yedişerli 3 satır. (b) Çeyrek turdan sonra aynı dizilim: üçerli 7 satır.
 :::
 
 Demek ki iki dizilimde de pul sayısı aynıdır: $3 \times 7 = 7 \times 3$. İkisi de 21'dir.
@@ -19,7 +19,7 @@ Demek ki iki dizilimde de pul sayısı aynıdır: $3 \times 7 = 7 \times 3$. İk
 :::
 
 ::: proof (Neden işe yarar)
-7'şerli 3 satırdan bir dizilim yapın. Bu dizilimde $3 \times 7$ nesne vardır. Onu çeyrek tur çevirin. Satırlar sütun, sütunlar satır olur. Böylece 3'erli 7 satır elde edersiniz: $7 \times 3$ nesne. Çevirmek hiçbir nesne eklemez ve hiçbir nesne çıkarmaz, bu yüzden iki çarpım aynıdır. Bu her dizilim için geçerlidir, bu yüzden her iki sayı için de geçerlidir.
+Yedişerli 3 satırdan bir dizilim yapın. Bu dizilimde $3 \times 7$ nesne vardır. Onu çeyrek tur çevirin. Satırlar sütun, sütunlar satır olur. Böylece üçerli 7 satır elde edersiniz: $7 \times 3$ nesne. Çevirmek hiçbir nesne eklemez ve hiçbir nesne çıkarmaz, bu yüzden iki çarpım aynıdır. Bu her dizilim için geçerlidir. Bu yüzden hangi iki sayıyı çarparsanız çarpın, sonuç aynı kalır.
 :::
 
 ::: example ex:trn-big-small (Kısa yoldan sayın)
@@ -32,6 +32,6 @@ Eren şöyle diyor: “Her işlemin sırasını değiştirebilirim.” $+$ ve $\
 
 ::: check chk:trn-turn
 1. $4 \times 6 = 24$. $6 \times 4$ kaçtır?
-2. 5'erli 2 satırdan bir dizilim çizin. Onu çevirin. Şimdi kaç satırı var?
+2. Beşerli 2 satırdan bir dizilim çizin. Onu çevirin. Şimdi kaç satırı var?
 3. Hangisini saymak daha kolaydır: $3 \times 10$ mu, $10 \times 3$ mü?
 :::

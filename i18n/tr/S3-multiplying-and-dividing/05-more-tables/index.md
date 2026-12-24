@@ -12,15 +12,15 @@ Eren, bir oyuncak ev için masalar yapıyor. Her masanın 4 ayağı var ve @fig:
 Bir oyuncak ev için yedi masa, her birinin 4 ayağı var.
 :::
 
-Canan 28 ayağın hepsini saymadı. Bildiği bir işlemi, yani 2'nin çarpım tablosunu kullandı ve onu ikiye katladı. Bu bölümde diğer çarpım tablolarını aynı yolla, zaten bildiğiniz işlemlerden kuracaksınız.
+Canan 28 ayağın hepsini saymadı. Bildiği bir işlemi, yani 2'nin çarpım tablosunu kullandı ve sonucun iki katını aldı. Bu bölümde diğer çarpım tablolarını aynı yolla, zaten bildiğiniz işlemlerden kuracaksınız.
 
 ## Hedefler
 
 Bu bölümde şunları öğreneceksiniz:
 
-- 4'ün çarpım tablosunu 2'nin çarpım tablosunu ikiye katlayarak bulmak;
-- 8'in çarpım tablosunu 4'ün çarpım tablosunu ikiye katlayarak bulmak;
-- 3'ün çarpım tablosunu 2'nin çarpım tablosundan, 6'nın çarpım tablosunu da 3'ün çarpım tablosunu ikiye katlayarak bulmak;
+- 4'ün çarpım tablosunu 2'nin çarpım tablosunun iki katını alarak bulmak;
+- 8'in çarpım tablosunu 4'ün çarpım tablosunun iki katını alarak bulmak;
+- 3'ün çarpım tablosunu 2'nin çarpım tablosundan, 6'nın çarpım tablosunu da 3'ün çarpım tablosunun iki katını alarak bulmak;
 - 9'un çarpım tablosunu 10'un çarpım tablosundan bulmak;
 - 7'nin çarpım tablosunda yalnızca bir yeni işlem olduğunu görmek.
 
@@ -29,5 +29,5 @@ Bu bölümde şunları öğreneceksiniz:
 2, 5 ve 10'un çarpım tablolarını biliyorsunuz (@sec:table-of-two, @sec:table-of-ten, @sec:table-of-five). Bir çarpımı $3 \times 7 = 7 \times 3$ örneğindeki gibi çevirebileceğinizi biliyorsunuz (@sec:turn-the-array). $14 + 14$ gibi ikiz toplamaları yapabilirsiniz (@sec:zero-and-doubles).
 
 ::: note {for=parents}
-Bu bölüm çarpım tablolarını $10 \times 10$'a kadar tamamlar. Her yeni tablo eski bir tabloya dayanır: 4'ler ikiye katlanmış 2'lerdir, 8'ler ikiye katlanmış 4'lerdir, 3'ler 2'lere bir grup daha eklenmiş hâlidir, 6'lar ikiye katlanmış 3'lerdir, 9'lar da 10'lardan bir grup eksiktir. Yer değiştirme kuralıyla 7'nin çarpım tablosunda yalnızca bir yeni işlem vardır: $7 \times 7 = 49$. İşlemleri öğrenmek haftalar süren kısa çalışmalar ister, tek bir akşam yetmez. Sık görülen hatalar, $28 + 28 = 46$ gibi ikiye katlama sırasındaki sürçmeler ve $7 \times 8$ ile $6 \times 9$ gibi komşu işlemlerin karıştırılmasıdır. Nasıl yardım edebilirsiniz: çocuk bir işlemi unuttuğunda “Bildiğin hangi işlem buna yakın?” diye sorun.
+Bu bölüm çarpım tablolarını $10 \times 10$'a kadar tamamlar. Her yeni tablo eski bir tabloya dayanır: 4'ler 2'lerin iki katıdır, 8'ler 4'lerin iki katıdır, 3'ler 2'lere bir grup daha eklenmiş hâlidir, 6'lar 3'lerin iki katıdır, 9'lar da 10'lardan bir grup eksiktir. Yer değiştirme kuralıyla 7'nin çarpım tablosunda yalnızca bir yeni işlem vardır: $7 \times 7 = 49$. İşlemleri öğrenmek haftalar süren kısa çalışmalar ister, tek bir akşam yetmez. Sık görülen hatalar, $28 + 28 = 46$ gibi iki kat alırken yapılan yanlışlar ve $7 \times 8$ ile $6 \times 9$ gibi komşu işlemlerin karıştırılmasıdır. Nasıl yardım edebilirsiniz: çocuk bir işlemi unuttuğunda “Bildiğin hangi işlem buna yakın?” diye sorun.
 :::

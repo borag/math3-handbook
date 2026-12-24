@@ -1,5 +1,5 @@
 ---
-title: Sıra satır kareler
+title: Satır sayısı çarpı bir satırdaki kare sayısı
 source: content/S3-multiplying-and-dividing/09-counting-squares/03-rows-times-squares.md
 source_hash: "339a46bb"
 translator: agent:tr-claude-sonnet-5-5-2026-12

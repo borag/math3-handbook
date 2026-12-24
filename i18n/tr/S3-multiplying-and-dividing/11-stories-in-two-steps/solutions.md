@@ -85,7 +85,7 @@ Canan'ın $3 \times 7 = 21$ çıkartması var. Kim'in $21 - 5 = 16$ çıkartmas�
 :::
 
 ::: solution exr:tws-make-story
-Örneğin: Eren, 6'şar kartlık 4 paket alıyor ve Kim'e 9 kart veriyor. Şimdi kaç kartı var? 1. adım, her biri 6 olan 4 eşit parçalı bir şerit: $4 \times 6 = 24$ kart. 2. adım, bir parçası 9 olan 24'lük bir şerit: $24 - 9 = 15$ kart.
+Örneğin: Eren, altışar kartlık 4 paket alıyor ve Kim'e 9 kart veriyor. Şimdi kaç kartı var? 1. adım, her biri 6 olan 4 eşit parçalı bir şerit: $4 \times 6 = 24$ kart. 2. adım, bir parçası 9 olan 24'lük bir şerit: $24 - 9 = 15$ kart.
 :::
 
 ::: solution exr:tws-boat

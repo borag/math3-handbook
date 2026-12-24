@@ -58,7 +58,7 @@ Bir gölün çevresindeki patika 5 km uzunluğundadır. Canan bunun 3 km 700 m's
 Oyunun on iki kartı, yüzü yukarı. Her kartın bir eşi vardır ve ikisi 1000 g eder.
 :::
 
-1. Kartları karıştırın ve 4'erli 3 sıra hâlinde yüzü aşağı gelecek biçimde dizin.
+1. Kartları karıştırın ve dörderli 3 sıra hâlinde yüzü aşağı gelecek biçimde dizin.
 2. Sıra size gelince iki kartı çevirin ve kütleleri toplayın.
 3. İki kütle 1 kg ediyorsa toplamı yüksek sesle söyleyin, örneğin “350 g ile 650 g, 1000 g eder, yani 1 kg”. İki kartı alın ve bir tur daha oynayın.
 4. 1 kg etmiyorsa iki kartı aynı yerde yeniden yüzü aşağı çevirin. Sıra sonraki oyuncuya geçer.

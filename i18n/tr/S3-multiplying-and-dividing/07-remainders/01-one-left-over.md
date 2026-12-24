@@ -12,14 +12,14 @@ Kim 13 çileğini 3 tabağa birer birer paylaştırıyor. @fig:rem-left sonucu g
 3 tabakta 13 çilek: her tabakta 4 çilek var, kutuda 1 çilek kalıyor.
 :::
 
-Kutuda kalan çilek kalandır. Paylaşım adildir, çünkü her tabakta aynı sayıda çilek var.
+Kutuda kalan çilek kalandır. Paylar eşittir, çünkü her tabakta aynı sayıda çilek var.
 
 ::: proposition prop:rem-left (Tur yapılamayınca durun)
-Her seferinde tam bir tur yaparak birer birer paylaştırın. Geriye kalan şeylerin sayısı pay sayısından az olunca durun. O zaman her payda aynı sayıda şey olur ve geriye kalan şeyler kalandır.
+Her seferinde tam bir tur yaparak birer birer paylaştırın. Geriye kalan nesnelerin sayısı pay sayısından az olunca durun. O zaman her payda aynı sayıda nesne olur ve geriye kalan nesneler kalandır.
 :::
 
 ::: proof (Neden işe yarar)
-Her tam tur, her paya bir şey daha verir, bu yüzden paylar eşit kalır. Bir tur için her paya bir şey gerekir. Geriye kalan şeylerin sayısı pay sayısından az olunca tam bir tur yapamazsınız, bu yüzden paylaşım orada biter.
+Her tam tur, her paya bir tane daha verir, bu yüzden paylar eşit kalır. Bir tur için her paya bir tane gerekir. Geriye kalan nesnelerin sayısı pay sayısından az olunca tam bir tur yapamazsınız, bu yüzden paylaşım orada biter.
 :::
 
 ::: example ex:rem-marbles (Bilyeler)
@@ -27,7 +27,7 @@ Eren 11 bilyeyi 2 arkadaşı arasında paylaştırıyor. 5 turdan sonra her arka
 :::
 
 ::: pitfall pit:rem-one-more (Sonuncuyu tek bir paya vermeyin)
-Canan son çileği kendi tabağına koyuyor. O zaman onun tabağında 5, diğerlerinde 4 çilek olur. Bu adil değildir. Kalan, payların dışında kalır.
+Canan son çileği kendi tabağına koyuyor. O zaman onun tabağında 5, diğerlerinde 4 çilek olur. Bu eşit paylaştırma değildir. Kalan, payların dışında kalır.
 :::
 
 ::: check chk:rem-left

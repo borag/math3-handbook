@@ -24,7 +24,7 @@ Tabaklardaki çilekler.
 5. (a) $7 \times 8$ (b) $9 \times 6$ (c) $4 \times 7$ (d) $6 \times 6$
 6. 24 şeker 4 çocuk arasında eşit olarak paylaşılıyor. Her çocuk kaç şeker alır? Bunun için bir bölme yazın.
 7. (a) $35 \div 7$ (b) $48 \div 8$ (c) $0 \div 5$
-8. $47 \div 5$ işlemini bulun. Kalanı yazın.
+8. $47 \div 5$ işlemini yapın. Kalanı yazın.
 9. 30 çocuk masalara oturuyor. Her masaya 4 çocuk oturabiliyor. Kaç masaya ihtiyaçları var?
 10. Kim, $17 \div 3 = 4 \text{ kalan } 5$ yazıyor. Doğru mu? Doğru değilse doğru cevabı bulun.
 11. (a) $3 \times 40$ (b) $4 \times 23$ (c) $6 \times 37$

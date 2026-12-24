@@ -97,7 +97,7 @@ Kim'in pizzası Eren'in pizzasından çok daha büyükse Kim haklı olabilir. D�
 :::
 
 ::: solution exr:parts-draw-quarter
-Bir yol: iki çizgiyi köşeden köşeye çizin ve 4 üçgenden birini boyayın. 4 üçgen aynı büyüklüktedir, çünkü iki çizgi boyunca katlamak her üçgeni diğerlerinin üzerine getirir. Başka bir yol: kareyi 16 küçük kareye bölün ve herhangi 4 tanesini boyayın. 16 eşit parçadan 4'ü, 4'er parçalık 4 eşit gruptan biriyle aynı miktardır.
+Bir yol: iki çizgiyi köşeden köşeye çizin ve 4 üçgenden birini boyayın. 4 üçgen aynı büyüklüktedir, çünkü iki çizgi boyunca katlamak her üçgeni diğerlerinin üzerine getirir. Başka bir yol: kareyi 16 küçük kareye bölün ve herhangi 4 tanesini boyayın. 16 eşit parçadan 4'ü, dörder parçalık 4 eşit gruptan biriyle aynı miktardır.
 :::
 
 ::: solution exr:parts-denominator-one

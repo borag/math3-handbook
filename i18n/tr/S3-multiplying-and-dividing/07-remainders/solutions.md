@@ -37,7 +37,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rem-pictures
-(a) 3 tabakta 11 sayma pulu: $11 \div 3 = 3 \text{ kalan } 2$. (b) 3'erli gruplarda 14 sayma pulu: $14 \div 3 = 4 \text{ kalan } 2$. (c) Çift çift 7 çorap: $7 \div 2 = 3 \text{ kalan } 1$. (d) 4'erli satırlarda 18 sayma pulu: $18 \div 4 = 4 \text{ kalan } 2$.
+(a) 3 tabakta 11 sayma pulu: $11 \div 3 = 3 \text{ kalan } 2$. (b) üçerli gruplarda 14 sayma pulu: $14 \div 3 = 4 \text{ kalan } 2$. (c) Çift çift 7 çorap: $7 \div 2 = 3 \text{ kalan } 1$. (d) dörderli satırlarda 18 sayma pulu: $18 \div 4 = 4 \text{ kalan } 2$.
 :::
 
 ::: solution exr:rem-share-out
@@ -89,7 +89,7 @@ $6 \times 4 + 3 = 24 + 3 = 27$.
 :::
 
 ::: solution exr:rem-sun-zi-small
-3'erli gruplarda 2 artan sayılar 2, 5, 8, 11, 14, 17'dir. Bunlardan 5, 11 ve 17, ikişerli gruplarda 1 artar. Yani böyle üç sayı vardır: 5, 11 ve 17.
+Üçerli gruplarda 2 artan sayılar 2, 5, 8, 11, 14, 17'dir. Bunlardan 5, 11 ve 17, ikişerli gruplarda 1 artar. Yani böyle üç sayı vardır: 5, 11 ve 17.
 :::
 
 ::: solution exr:rem-week-days
