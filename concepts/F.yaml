@@ -7012,6 +7012,7 @@
     tr: kümeler kuramının Δ₀ formülü
   forms:
     en: [$\Delta_0$ formulas of set theory, $\Delta_0$ formula of set theory, Δ₀ formulas of set theory]
+    tr: [kümeler kuramının $\Delta_0$ formülü]
     vi: [công thức $\Delta_0$ của lý thuyết tập hợp]
   home: F9/01-models-absoluteness/04-absm-delta-zero
   prerequisites: [zfc, transitive-set]
@@ -7114,6 +7115,7 @@
     tr: elmas ilkesi
   forms:
     en: [diamond sequence, diamond sequences, Jensen's principle]
+    tr: [elmas dizisi]
     vi: [dãy kim cương]
   home: F9/03-choice-gch-in-l/06-gchl-diamond
   prerequisites: [club-set, stationary-set]
