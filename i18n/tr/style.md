@@ -101,8 +101,8 @@ Decided while fixing S1 to S6 (with S10 and S11), approved 2026-12-20. Use them 
   is "tam kısım". "Exact" is "kesin" (kesin sayı, kesin toplam). Thousands in prose have no separator: 2300.
   Number words have no commas: "üç milyon kırk bin beş yüz". Decimals are read with "nokta": "iki nokta sıfır beş".
 - **Suffixes after mathematics** follow the last spoken word: $\frac{3}{4}$'ü (dörtte üçü), $\frac{1}{4}$'i,
-  $\frac{2}{3}$'si, $46 \times 25$'i, 1 kg'ın, 600 g'ı. "2 sevenths" is "2 tane yedide bir"; a decimal count needs
-  no "tane": "35 yüzde bir".
+  $\frac{2}{3}$'si, $46 \times 25$'i, 1 kg'ın, 600 g'ı. "2 sevenths" is "2 tane yedide bir"; in a decimal
+  count too: "35 tane yüzde bir". A decimal is read "sıfır tam yüzde otuz beş" first, "sıfır nokta üç beş" second.
 - **Percent** is written with the sign first, as Turkish does: $\%35$, read "yüzde 35", suffix by the reading:
   $\%35$'i, $\%20$'si. "Hundredth" (yüzde bir) is the place or the fraction; where it could be read as 1 percent,
   write "yüzde birlik" or rephrase.
@@ -146,7 +146,7 @@ write "… **term** denir". No bold where the English has none.
 **Display math.** It keeps the English symbols, their order and the final "." or ",". Words in `\text{}` are
 translated, keeping the number and order of the groups: `\text{ve}`, `\text{yani}`, `\text{eğer }`,
 `\text{şu değerler için: } i = 1, \dots, n`, `\text{uzay: } \mathbb{R}^n`. Put the verb before the display
-("… şudur:"), never a bare "olur." after it. Percent inside display math stays as in the English (`50\%`).
+("… şudur:"), never a bare "olur." after it. Percent has the sign first here too (`\%50`).
 
 **Suffixes on letters** follow the Turkish letter name: $W$'nin, $k$'nin (ke), $q$'nun, $H$'nin, $A'$'nın.
 

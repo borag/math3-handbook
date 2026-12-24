@@ -21,7 +21,7 @@ Eren ile Canan iki sınava giriyor. Canan birinci sınavda 20 sorudan 17 soruyu 
 Canan'ın doğru sayısı daha az ama yüzdesi biraz daha yüksek. Sınavında soru sayısı daha az olduğu için her cevap sınavın daha büyük bir parçasını oluşturuyordu.
 
 Kesirlerle de aynı şeyi bir denk kesirle yaparsınız (Bölüm 9):
-$$\frac{17}{20} = \frac{17 \times 5}{20 \times 5} = \frac{85}{100} = 85\,\%, \qquad \frac{21}{25} = \frac{21 \times 4}{25 \times 4} = \frac{84}{100} = 84\,\%.$$
+$$\frac{17}{20} = \frac{17 \times 5}{20 \times 5} = \frac{85}{100} = \%85, \qquad \frac{21}{25} = \frac{21 \times 4}{25 \times 4} = \frac{84}{100} = \%84.$$
 
 ::: example ex:pcof-out-of (10 üzerinden ve 50 üzerinden)
 Kim bir potaya 10 top atıyor ve 9 tanesi giriyor. Başka bir gün 50 top atıyor ve 43 tanesi giriyor. İki puanı da yüzde olarak yazın. Hangi gün daha iyi oynadı?

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ::: answer chk:dpl-thousandths
 1. Onda birde 100 tane binde bir vardır, çünkü onda bir 10 tane yüzde birdir ve her yüzde bir 10 tane binde birdir. Bir bütünde 1000 tane binde bir vardır.
-2. $0.209 = \frac{209}{1000}$. “Sıfır nokta iki sıfır dokuz” ya da “binde iki yüz dokuz” deriz.
+2. $0.209 = \frac{209}{1000}$. “Sıfır tam binde iki yüz dokuz” ya da “sıfır nokta iki sıfır dokuz” deriz.
 3. Hayır. 0.05, 5 tane yüzde birdir ve bu 50 tane binde bir eder. 0.005 ise yalnızca 5 tane binde birdir. Yani 0.05 daha büyüktür.
 :::
 

@@ -18,7 +18,7 @@ Bölüm 1'de bir bütünü 10 eşit parçaya böldünüz: onda birler. Sonra her
 
 Bir yüzde biri 10 eşit parçaya böldüğümüzde her parça bir **binde bir**dir. Binde bir, bir bütünün $\frac{1}{1000}$'idir, çünkü 100 tane yüzde bir, bir bütün eder ve her birinde 10 tane binde bir vardır: $100 \times 10 = 1000$. Binde biri 0.001 diye yazarız. 1, noktadan sonraki üçüncü basamaktadır.
 
-Alttaki doğrudaki nokta 0.34'ten sonra 7 adım ileridedir. Her adım bir binde birdir, bu yüzden nokta 0.347 üzerindedir. Bunu “sıfır nokta üç dört yedi” diye okuruz. Ne olduğunu da söyleyebiliriz: 347 tane binde bir ya da $\frac{347}{1000}$.
+Alttaki doğrudaki nokta 0.34'ten sonra 7 adım ileridedir. Her adım bir binde birdir, bu yüzden nokta 0.347 üzerindedir. Bunu “sıfır tam binde üç yüz kırk yedi” ya da “sıfır nokta üç dört yedi” diye okuruz. İlk okunuş, sayının ne olduğunu söyler: 347 tane binde bir ya da $\frac{347}{1000}$.
 
 ## Bloklarla binde birler
 
@@ -46,7 +46,7 @@ Bir sonraki daha küçük parçayı elde etmek için her parça 10 eşit parçay
 Demek ki 1 bütün, 10 tane onda bir ya da 100 tane yüzde bir ya da 1000 tane binde birdir. Bir yüzde bir, 10 tane binde birdir. Bir onda bir, 100 tane binde birdir.
 
 ::: example ex:dpl-read-thousandths (Bir ondalık gösterimi binde birlerle okuyun)
-0.064'ü kesir olarak yazın ve okunuşunu yazın. 6, yüzde birler basamağında, 4 ise binde birler basamağındadır. 6 tane yüzde bir, 60 tane binde bir eder, bu yüzden 0.064, 64 tane binde bir ya da $\frac{64}{1000}$'tür. Okunuşu: “sıfır nokta sıfır altı dört” ya da “binde altmış dört”.
+0.064'ü kesir olarak yazın ve okunuşunu yazın. 6, yüzde birler basamağında, 4 ise binde birler basamağındadır. 6 tane yüzde bir, 60 tane binde bir eder, bu yüzden 0.064, 64 tane binde bir ya da $\frac{64}{1000}$'tür. Okunuşu: “sıfır tam binde altmış dört” ya da “sıfır nokta sıfır altı dört”.
 :::
 
 ::: example ex:dpl-measure-mm (Bir metrenin binde biri)

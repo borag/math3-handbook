@@ -17,7 +17,7 @@ $3.67 + 2.85$ işleminin sonucunu tahmin edin. 3.67 sayısı 4'e, 2.85 sayısı 
 :::
 
 ::: example ex:dadd-estimate-ribbon (Eren'in kurdelesi yeniden)
-Bölümün başındaki hikâyede Eren, $1.45 + 0.8 = 1.53$ buldu. Tahmin $1 + 1 = 2$'dir, çünkü 1.45 sayısı 1'e, 0.8 sayısı da 1'e yakındır. 1.53 cevabı 2'den çok uzaktır. Kesin toplam olan 2.25, 2'ye yakındır.
+Bölümün başındaki hikâyede Eren, $1.45 + 0.8 = 1.53$ buldu. Tahmin $1.5 + 1 = 2.5$'tir, çünkü 1.45 sayısı 1.5'e, 0.8 sayısı da 1'e yakındır. 1.53 cevabı 2.5'ten çok uzaktır. Kesin toplam olan 2.25, 2.5'e yakındır.
 :::
 
 Bir tahmin size kesin cevabı söylemez. Cevabın yaklaşık ne kadar büyük olduğunu söyler. Cevabınızla tahmininiz birbirinden uzaksa işi yeniden yapın.

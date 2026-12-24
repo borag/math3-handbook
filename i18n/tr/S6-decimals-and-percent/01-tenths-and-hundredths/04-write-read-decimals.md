@@ -29,15 +29,15 @@ Her rakamın basamak değeri, rakamın kendisi ile sütununun değerinin çarpı
 
 Bir ondalık gösterimi söylemenin iki yolu var.
 
+- Önce tam kısmı, sonra “tam” sözcüğünü, ardından kesri söyleyin: 2.05 sayısı “iki tam yüzde beş” diye okunur. Tam kısım 0 ise “sıfır tam” deriz.
 - Önce tam kısmı, sonra “nokta” sözcüğünü, ardından noktadan sonraki her rakamı söyleyin: 2.05 sayısı “iki nokta sıfır beş” diye okunur.
-- Önce tam kısmı, sonra “tam” sözcüğünü, ardından kesri söyleyin: 2.05 sayısı “iki tam yüzde beş” diye okunur.
 
-İlk yol kısadır. İkinci yol sayının ne olduğunu söyler. Kesir kısmı için rakam bulunan son basamağı kullanın: 0.35 sayısında yüzde birler var, bu yüzden “yüzde otuz beş” diye okunur. 0.3 sayısında onda birler var, bu yüzden “onda üç” diye okunur.
+İlk yolu okulda kullanırız. Bu yol sayının ne olduğunu söyler. İkinci yol kısadır. İlk yolda kesir kısmı için rakam bulunan son basamağı kullanın: 0.35 sayısında yüzde birler var, bu yüzden “sıfır tam yüzde otuz beş” diye okunur. 0.3 sayısında onda birler var, bu yüzden “sıfır tam onda üç” diye okunur.
 
 ::: example ex:tenth-say (Önce söyleyin, sonra yazın)
-(a) “Dört tam onda yedi” sayısını ondalık gösterimle yazın. (b) “Yüzde on iki” sayısını ondalık gösterimle yazın. (c) 3.06 sayısını iki yolla söyleyin.
+(a) “Dört tam onda yedi” sayısını ondalık gösterimle yazın. (b) “Sıfır tam yüzde on iki” sayısını ondalık gösterimle yazın. (c) 3.06 sayısını iki yolla söyleyin.
 
-*Cevap.* (a) 4.7. (b) 12 tane yüzde bir, 1 tane onda bir ve 2 tane yüzde birdir, bu yüzden ondalık gösterim 0.12'dir. (c) “Üç nokta sıfır altı” ve “üç tam yüzde altı”.
+*Cevap.* (a) 4.7. (b) 12 tane yüzde bir, 1 tane onda bir ve 2 tane yüzde birdir, bu yüzden ondalık gösterim 0.12'dir. (c) “Üç tam yüzde altı” ve “üç nokta sıfır altı”.
 :::
 
 ::: pitfall pit:tenth-zero-holder (Sıfırı atlamayın)
@@ -66,7 +66,7 @@ Oyuncular: 2 ya da 3 kişi. Bir zara, bir kurşun kaleme ve her oyuncu için bir
 4. Bir tam kareyi geçmemelisiniz. İki seçim de kareyi geçiyorsa sıranızı kaçırırsınız.
 5. Kareyi tam olarak dolduran ilk oyuncu kazanır.
 
-@fig:tenth-game içindeki oyuncunun 0.57'si var ve zarda 5 geliyor. Beş onda bir, 0.57 + 0.5 eder ve bu bir bütünden fazladır, çünkü 57 + 50 = 107 hücre olur. Bu yüzden oyuncu 5 tane yüzde bir boyar ve “sıfır nokta altı iki, yani yüzde altmış iki” der.
+@fig:tenth-game içindeki oyuncunun 0.57'si var ve zarda 5 geliyor. Beş onda bir, 0.57 + 0.5 eder ve bu bir bütünden fazladır, çünkü 57 + 50 = 107 hücre olur. Bu yüzden oyuncu 5 tane yüzde bir boyar ve “sıfır nokta altı iki, yani sıfır tam yüzde altmış iki” der.
 
 Oyun hakkında konuşun. Onda birleri boyamak ne zaman daha iyidir? Oyunun sonuna yakın bir oyuncunun bitirmek için kaç hücreye ihtiyacı vardır?
 

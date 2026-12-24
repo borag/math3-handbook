@@ -40,7 +40,7 @@ Doğal sayılarda, çarpanlardan biri 0 ya da 1 değilse çarpım, çarptığın
 
 - “Doğru mu?” sorusundan çok “Nereden biliyorsun?” diye sorun. Bir resmi açıklayan çocuk, yalnızca bir sayı veren çocuktan daha çok öğrenir.
 - Gerçek şeyleri birlikte ölçün: çocuğun boyunu metre cinsinden, bir torba meyvenin kütlesini kilogram cinsinden, bir yarışın süresini saniye cinsinden. Sonuçları ondalık gösterimle yazın ve karşılaştırın.
-- Çocuktan bir ondalık gösterimi iki yolla söylemesini isteyin: “sıfır nokta üç beş” ve “yüzde otuz beş”. İkinci yol, sayının ne olduğunu söyler.
+- Çocuktan bir ondalık gösterimi iki yolla söylemesini isteyin: “sıfır tam yüzde otuz beş” ve “sıfır nokta üç beş”. İlk yol, sayının ne olduğunu söyler.
 - Hesap yapmadan önce tahmin edin. Şunu sorun: “Yaklaşık ne kadar eder?” Tahmin, noktayla ilgili hataların çoğunu yakalar.
 - Başta “Kendinizi sınayın” sorularını birlikte yapın. Cevaplara ancak denedikten sonra bakın.
 - Oyunları birden çok kez oynayın. Her yeni tur, alıştırma yapmak için yeni sayılar verir.

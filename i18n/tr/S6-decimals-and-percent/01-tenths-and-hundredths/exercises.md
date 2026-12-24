@@ -27,7 +27,7 @@ Her ondalık gösterimi paydası 10 ya da 100 olan bir kesir ya da tam sayılı 
 :::
 
 ::: exercise exr:tenth-words {level=1}
-(a) “Beş tam onda üç” ve “yüzde sekiz” ifadelerini ondalık gösterim olarak yazın. (b) 0.62 ve 4.07 sayılarını iki yolla söyleyin.
+(a) “Beş tam onda üç” ve “sıfır tam yüzde sekiz” ifadelerini ondalık gösterim olarak yazın. (b) 0.62 ve 4.07 sayılarını iki yolla söyleyin.
 :::
 
 ::: exercise exr:tenth-count-on {level=1}
@@ -59,7 +59,7 @@ Her ondalık gösterimi en sade biçimde bir kesir ya da tam sayılı kesir olar
 :::
 
 ::: exercise exr:tenth-ben-errors {level=2}
-Eren “üç tam yüzde dört” ifadesini 3.4 diye yazıyor. Ayrıca 0.05'i “onda beş” diye okuyor. Her seferinde neyin yanlış gittiğini söyleyin ve düzeltin. Size yardımcı olması için bir yüzlük kare çizin.
+Eren “üç tam yüzde dört” ifadesini 3.4 diye yazıyor. Ayrıca 0.05'i “sıfır tam onda beş” diye okuyor. Her seferinde neyin yanlış gittiğini söyleyin ve düzeltin. Size yardımcı olması için bir yüzlük kare çizin.
 :::
 
 ::: exercise exr:tenth-between {level=3}

@@ -42,7 +42,7 @@ Milimetreleri sayın: silgi 57 mm'de bitiyor ve 20 mm'de başlıyor, yani uzunlu
 :::
 
 ::: pitfall pit:metric-ruler-edge (0 çizgisinden başlayın)
-Birçok cetvelde 0 çizgisi cetvelin ucunda değildir. Kim, cetvelin ucunu bir yapıştırıcının ucuna koyuyor ve yapıştırıcının öbür ucunda 5.3 cm okuyor. Ama 0 çizgisi cetvelin ucundan 3 mm içeride. Bu yüzden 0 çizgisinden başlamalı ya da iki ucu okuyup çıkarmalı. Yapıştırıcı 5 cm uzunluğunda.
+Birçok cetvelde 0 çizgisi cetvelin ucunda değildir. Kim, cetvelin ucunu bir yapıştırıcının ucuna koyuyor ve yapıştırıcının öbür ucunda 5.3 cm okuyor. Ama 0 çizgisi cetvelin ucundan 3 mm içeride. Bu yüzden 0 çizgisinden başlamalı ya da baştaki 3 mm'yi, yani 0.3 cm'yi eklemeli. $5.3 + 0.3 = 5.6$, yani yapıştırıcı 5.6 cm uzunluğunda.
 :::
 
 ## Hangi birimi seçmeli

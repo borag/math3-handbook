@@ -16,9 +16,9 @@ Bir bütünü 10 eşit parçaya bölün. Her parça bütünün onda biridir. S5'
 Aynı uzunlukta iki şerit. Her şerit, 10 eşit parçaya bölünmüş bir bütündür. Üstteki şeritte 1 parça boyalıdır: $\frac{1}{10}$, yani 0.1. Alttaki şeritte 3 parça boyalıdır: $\frac{3}{10}$, yani 0.3.
 :::
 
-Bir bütünün 10 eşit parçasından birine **onda bir** denir. Onda biri $\frac{1}{10}$ ya da 0.1 olarak yazarız. 0.1 sayısını “sıfır nokta bir” ya da “onda bir” diye okuruz.
+Bir bütünün 10 eşit parçasından birine **onda bir** denir. Onda biri $\frac{1}{10}$ ya da 0.1 olarak yazarız. 0.1 sayısını “sıfır tam onda bir” ya da “sıfır nokta bir” diye okuruz.
 
-Alttaki şeritte onda birin 3 tanesi boyalıdır. $\frac{3}{10}$ kesrini 0.3 olarak yazarız ve “sıfır nokta üç” ya da “onda üç” diye okuruz.
+Alttaki şeritte onda birin 3 tanesi boyalıdır. $\frac{3}{10}$ kesrini 0.3 olarak yazarız ve “sıfır tam onda üç” ya da “sıfır nokta üç” diye okuruz.
 
 Bir noktayla yazılan, 0.3 ya da 1.3 gibi sayıya **ondalık gösterim** denir. Noktadan sonraki rakamlar bütünün parçalarını söyler. Noktanın kendisine **ondalık nokta** denir. Birler basamağından hemen sonra gelir ve tam kısmın nerede bittiğini, parçaların nerede başladığını gösterir. Noktadan hemen sonra gelen rakam onda birleri söyler.
 

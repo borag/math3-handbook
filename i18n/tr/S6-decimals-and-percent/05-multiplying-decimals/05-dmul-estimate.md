@@ -27,7 +27,7 @@ $0.48 \times 21$ çarpımını tahmin edin. 0.48, yarıma yakındır ve 21, 20'y
 ## Çarpımlı hikâyeler
 
 ::: example ex:dmul-fence (Bir çit)
-Bir çitte yan yana 9 tahta var ve her tahta 0.15 m genişliğinde. Çit ne kadar geniştir? Tahmin edin: 0.15, onda birden biraz fazladır ve 9 tane onda bir 0.9 eder. O hâlde çit 0.9 m'den biraz geniştir. Çarpın: $9 \times 15 = 135$, yani $9 \times 0.15 = 1.35$. Çit 1.35 m genişliğindedir.
+Bir çitte yan yana 9 tahta var ve her tahta 0.15 m genişliğinde. Çit ne kadar geniştir? Tahmin edin: 0.15, 0.1 ile 0.2'nin ortasındadır. $9 \times 0.1 = 0.9$ ve $9 \times 0.2 = 1.8$ eder. O hâlde çitin genişliği 0.9 m ile 1.8 m arasındadır. Çarpın: $9 \times 15 = 135$, yani $9 \times 0.15 = 1.35$. Çit 1.35 m genişliğindedir.
 :::
 
 ::: example ex:dmul-flour (Ekmek için un)

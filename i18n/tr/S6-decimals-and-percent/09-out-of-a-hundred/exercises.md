@@ -53,7 +53,7 @@ Her yüzdeyi en sade biçimde bir kesir ya da tam sayılı kesir olarak yazın. 
 
 ::: exercise exr:pcent-order {level=2}
 Bu sayıları en küçükten en büyüğe doğru sıralayın. Önce her birini yüzde olarak yazın.
-$$0.4, \quad 35\,\%, \quad \tfrac{1}{2}, \quad 0.09, \quad \tfrac{3}{10}$$
+$$0.4, \quad \%35, \quad \tfrac{1}{2}, \quad 0.09, \quad \tfrac{3}{10}$$
 :::
 
 ::: exercise exr:pcent-beads {level=2}

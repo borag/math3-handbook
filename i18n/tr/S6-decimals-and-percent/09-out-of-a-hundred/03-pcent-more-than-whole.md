@@ -20,7 +20,7 @@ Hedef bütündür, bu yüzden hedef %100'dür. Her şişe hedefin yüzde biridir
 
 Kesir olarak %130, $\frac{130}{100}$ eder. Bu, 1'den büyüktür. Tam sayılı kesir olarak $1\frac{30}{100} = 1\frac{3}{10}$, ondalık gösterim olarak 1.3'tür. Demek ki sınıf hedefin 1.3 katına ulaştı: bir tam hedef ve ikinci bir hedefin onda üçü.
 
-$$130\,\% = \frac{130}{100} = 1\frac{3}{10} = 1.3.$$
+$$\%130 = \frac{130}{100} = 1\frac{3}{10} = 1.3.$$
 
 @prop:pcent-three-names, %100'den büyük yüzdeler için de geçerlidir. Yüzde, yüzde birleri sayar ve 130 tane yüzde bir, 1 bütün ve 30 tane yüzde bir eder.
 

@@ -25,7 +25,7 @@ Bir litre suyun kütlesi yaklaşık 1 kg'dır. Bir ataşın kütlesi yaklaşık 
 0'dan 1 kg'a kadar bir mutfak tartısının kadranı. Her 50 g'da bir çizgi, her 0.2 kg'da bir sayı var. İbre 0.6 kg'ın 1 çizgi ötesindedir.
 :::
 
-Kadrandaki sayılar 0.2 kg'lık adımlarla artar. İki sayının arasında 4 çizgi vardır, bu yüzden her çizgi $0.2 \div 4 = 0.05$ kg'dır, yani 50 g'dır. İbre 0.6'nın 1 çizgi ötesindedir, bu yüzden $0.6 + 0.05 = 0.65$ kg gösterir. Gram olarak bu $0.65 \times 1000 = 650$ g'dır.
+Kadrandaki sayılar 0.2 kg'lık adımlarla artar. İki sayının arasında 4 aralık vardır, bu yüzden her aralık $0.2 \div 4 = 0.05$ kg'dır, yani 50 g'dır. İbre 0.6'nın 1 çizgi ötesindedir, bu yüzden $0.6 + 0.05 = 0.65$ kg gösterir. Gram olarak bu $0.65 \times 1000 = 650$ g'dır.
 
 ::: example ex:metric-flour (Bir torba un)
 Bir torba unun kütlesi 1.5 kg'dır. Kim bir kek için 400 g kullanıyor. Geriye ne kadar un kalır? Önce iki kütleyi de gram olarak yazın: 1.5 kg, 1500 g'dır. O zaman $1500 - 400 = 1100$ g kalır, bu da 1.1 kg'dır.

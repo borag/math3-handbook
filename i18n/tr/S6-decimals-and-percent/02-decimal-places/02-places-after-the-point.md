@@ -46,11 +46,11 @@ Aynı biçimde 306.07'nin 2 ondalık basamağı var, bu yüzden $306.07 = \frac{
 :::
 
 ::: example ex:dpl-read-aloud (Okumanın iki yolu)
-4.08'i “dört nokta sıfır sekiz” diye okuruz. Noktadan sonraki her rakamı tek tek söyleriz. “Dört nokta sekiz” demeyiz, “dört nokta sıfır seksen” de demeyiz. Onu “dört tam yüzde sekiz” diye de okuyabiliriz. İkinci okuyuş, sayının ne olduğunu söyler.
+4.08'i “dört tam yüzde sekiz” diye okuruz. Bu okunuş, sayının ne olduğunu söyler. Onu “dört nokta sıfır sekiz” diye de okuyabiliriz. O zaman noktadan sonraki her rakamı söyleriz, 0'ı da. “Dört nokta sekiz” ise 4.08 değil, 4.8'dir.
 :::
 
 ::: pitfall pit:dpl-say-digits (Nokta yirmi beş)
-0.25'i “sıfır nokta yirmi beş” diye okumayın. “Yirmi beş”, 2 onluk ve 5 birlik gibi duyulur. Oysa 2, 2 tane onda bir; 5 ise 5 tane yüzde birdir. “Sıfır nokta iki beş” ya da “yüzde yirmi beş” diye okuyun.
+0.25'i “sıfır nokta yirmi beş” diye okuyanları da duyarsınız. Ama “yirmi beş”, 2 onluk ve 5 birlik gibi duyulur. Oysa 2, 2 tane onda bir; 5 ise 5 tane yüzde birdir. Sayının ne olduğunu en iyi “sıfır tam yüzde yirmi beş” okunuşu söyler.
 :::
 
 ::: check chk:dpl-places

@@ -20,7 +20,7 @@ Bir bütünün 100 eşit parçasından birine **yüzde bir** denir. Yüzde biri 
 
 \(b) karesinde bir sütun boyalıdır. Sütunda 10 hücre vardır, bu yüzden bir onda bir, 10 tane yüzde birdir: $0.1 = \frac{10}{100}$.
 
-\(c) karesinde 3 sütun ve 5 hücre daha boyalıdır. Bu sayıyı 0.35 diye yazarız. 3 onda birler basamağındaki rakam, 5 ise yüzde birler basamağındaki rakamdır. 0.35 sayısını “sıfır nokta üç beş” diye okuruz. “Sıfır nokta otuz beş” demeyiz.
+\(c) karesinde 3 sütun ve 5 hücre daha boyalıdır. Bu sayıyı 0.35 diye yazarız. 3 onda birler basamağındaki rakam, 5 ise yüzde birler basamağındaki rakamdır. 0.35 sayısını “sıfır tam yüzde otuz beş” ya da “sıfır nokta üç beş” diye okuruz.
 
 ## Aynı hücreleri saymanın iki yolu
 
@@ -32,7 +32,7 @@ Bir bütünün 100 eşit parçasından birine **yüzde bir** denir. Yüzde biri 
 
 Her tam sütunda 10 hücre vardır, bu yüzden 3 sütunda 30 hücre vardır. 5 hücre daha eklenince 35 hücre olur. Yani 0.35, 3 tane onda bir ve 5 tane yüzde birdir, aynı zamanda 35 tane yüzde birdir:
 $$0.35 = \tfrac{3}{10} + \tfrac{5}{100} = \tfrac{30}{100} + \tfrac{5}{100} = \tfrac{35}{100}.$$
-Bu yüzden 0.35 sayısını “yüzde otuz beş” diye de okuyabiliriz. Bu ad, size hücre sayısını söyler.
+Bu yüzden 0.35 sayısını “sıfır tam yüzde otuz beş” diye okuruz. Bu okunuş, size hücre sayısını söyler.
 
 ::: proposition prop:tenth-ten-hundredths (Onda birler ve yüzde birler)
 Bir onda bir, 10 tane yüzde birdir: $\frac{1}{10} = \frac{10}{100}$. Yani $a$ onda bir ve $b$ yüzde biri olan bir sayı, $10 \times a + b$ yüzde birdir. Örneğin $0.35 = \frac{35}{100}$ ve $0.08 = \frac{8}{100}$.
@@ -59,7 +59,7 @@ Bir yüzlük karede 6 tam sütun ve 4 hücre daha boyalıdır. Boyalı kısmı b
 :::
 
 ::: pitfall pit:tenth-seven (0.07, onda yedi değildir)
-Eren, 0.07 sayısını “onda yedi” diye okuyor. Ama 7, noktadan sonraki ikinci basamaktadır, bu yüzden yüzde birleri gösterir. 0.07 sayısı 7 tane yüzde birdir: 7 hücre. Onda yedi ise 0.7'dir: 7 sütun, yani 70 hücre. 0.07 içinde noktadan sonraki 0, “onda bir yok” der ve 7'yi yüzde birler basamağında tutar.
+Eren, 0.07 sayısını “sıfır tam onda yedi” diye okuyor. Ama 7, noktadan sonraki ikinci basamaktadır, bu yüzden yüzde birleri gösterir. 0.07 sayısı 7 tane yüzde birdir: 7 hücre. Onda yedi ise 0.7'dir: 7 sütun, yani 70 hücre. 0.07 içinde noktadan sonraki 0, “onda bir yok” der ve 7'yi yüzde birler basamağında tutar.
 :::
 
 ::: example ex:tenth-more-than-one (1'den büyük bir ondalık gösterim)

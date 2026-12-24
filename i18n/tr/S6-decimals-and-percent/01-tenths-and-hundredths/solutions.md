@@ -26,7 +26,7 @@ reviewed_by: ""
 
 ::: answer chk:tenth-write
 1. 6.08.
-2. “Onda dört” ve “yüzde dört”.
+2. “Sıfır tam onda dört” ve “sıfır tam yüzde dört”.
 3. 1.92 sayısında 9'un basamak değeri 9 tane onda bir, yani 0.9'dur. 1.29 sayısında 9'un basamak değeri 9 tane yüzde bir, yani 0.09'dur.
 :::
 
@@ -53,7 +53,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:tenth-words
-(a) 5.3 ve 0.08. (b) “Sıfır nokta altı iki” ya da “yüzde altmış iki”. “Dört nokta sıfır yedi” ya da “dört tam yüzde yedi”.
+(a) 5.3 ve 0.08. (b) “Sıfır tam yüzde altmış iki” ya da “sıfır nokta altı iki”. “Dört tam yüzde yedi” ya da “dört nokta sıfır yedi”.
 :::
 
 ::: solution exr:tenth-count-on
@@ -81,7 +81,7 @@ A, 0.4'tür; B, 1.1'dir; C, 1.9'dur. İkinci doğruda her adım yüzde birdir, b
 :::
 
 ::: solution exr:tenth-ben-errors
-3.4, üç tam onda dörttür. Yüzde dört için 4, noktadan sonra ikinci basamakta olmalıdır. Bu yüzden onda birler basamağında bir 0 gerekir: 3.04. 0.05 içindeki 5 de yüzde birler basamağındadır, yani 0.05 “yüzde beş”tir. Yüzlük karede 0.05, 5 hücredir; onda beş ise 5 sütun olurdu.
+3.4, üç tam onda dörttür. Yüzde dört için 4, noktadan sonra ikinci basamakta olmalıdır. Bu yüzden onda birler basamağında bir 0 gerekir: 3.04. 0.05 içindeki 5 de yüzde birler basamağındadır, yani 0.05 “sıfır tam yüzde beş”tir. Yüzlük karede 0.05, 5 hücredir; onda beş ise 5 sütun olurdu.
 :::
 
 ::: hint exr:tenth-between

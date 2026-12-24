@@ -14,7 +14,7 @@ Yüzde, yüzde birleri sayar. Yani %7, $\frac{7}{100}$ demektir; %64 ise $\frac{
 
 ::: proposition prop:pcent-three-names (Üç ad)
 Bir $p$ doğal sayısı için $\%p$ yüzdesi $\frac{p}{100}$ kesridir:
-$$p\,\% = \frac{p}{100}.$$
+$$\%p = \frac{p}{100}.$$
 Buna göre $a$ tane onda bir ve $b$ tane yüzde bir içeren bir ondalık gösterim yüzde $10 \times a + b$ eder. Örneğin $0.64 = \%64$, $0.07 = \%7$ ve $0.4 = \%40$.
 :::
 
@@ -41,8 +41,8 @@ Canan %8 değerini 0.8 diye yazıyor. Ama 0.8, 8 tane onda birdir; bu da 80 tane
 ## Temel yüzdeler
 
 Bazı kesirler o kadar sık kullanılır ki yüzdelerini aklınızda tutmak işe yarar. Bunlar temel yüzdelerdir. Bir kesrin yüzdesini bulmak için paydası 100 olan bir denk kesir bulun (S5, Bölüm 3):
-$$\frac{1}{2} = \frac{50}{100} = 50\,\%, \qquad \frac{1}{4} = \frac{25}{100} = 25\,\%, \qquad \frac{3}{4} = \frac{75}{100} = 75\,\%,$$
-$$\frac{1}{5} = \frac{20}{100} = 20\,\%, \qquad \frac{1}{10} = \frac{10}{100} = 10\,\%.$$
+$$\frac{1}{2} = \frac{50}{100} = \%50, \qquad \frac{1}{4} = \frac{25}{100} = \%25, \qquad \frac{3}{4} = \frac{75}{100} = \%75,$$
+$$\frac{1}{5} = \frac{20}{100} = \%20, \qquad \frac{1}{10} = \frac{10}{100} = \%10.$$
 $\frac{1}{2}$, $\frac{1}{4}$ ve $\frac{3}{4}$ kesirlerini @fig:pcent-three-names içindeki sayı doğrusunda görmüştünüz. Yüzlük bir kare beşte birleri iyi gösterir. @fig:pcent-fifths içindeki resme bakın.
 
 ::: figure fig:pcent-fifths {fig=s6-pcent-fifths width=0.8}
@@ -55,8 +55,8 @@ Her bant karenin $\frac{1}{5}$'idir ve 20 hücresi vardır, bu yüzden $\frac{1}
 $\frac{2}{5}$, $\frac{9}{20}$ ve $\frac{1}{25}$ kesirlerini yüzde olarak yazın.
 
 *Cevap.* Payı ve paydayı çarparak paydayı 100 yapın:
-$$\frac{2}{5} = \frac{2 \times 20}{5 \times 20} = \frac{40}{100} = 40\,\%, \qquad \frac{9}{20} = \frac{9 \times 5}{20 \times 5} = \frac{45}{100} = 45\,\%,$$
-$$\frac{1}{25} = \frac{1 \times 4}{25 \times 4} = \frac{4}{100} = 4\,\%.$$
+$$\frac{2}{5} = \frac{2 \times 20}{5 \times 20} = \frac{40}{100} = \%40, \qquad \frac{9}{20} = \frac{9 \times 5}{20 \times 5} = \frac{45}{100} = \%45,$$
+$$\frac{1}{25} = \frac{1 \times 4}{25 \times 4} = \frac{4}{100} = \%4.$$
 :::
 
 ## Yüzdeden kesre

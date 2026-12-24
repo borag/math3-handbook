@@ -14,7 +14,7 @@ Bir duvardaki boy ölçeği, 100 cm ile 150 cm arasında. Çubuk Eren'in başın
 
 Eren 1.32 m yazıyor. Kim 132 cm yazıyor. Canan 1320 mm yazıyor. “Hepimiz haklı olamayız,” diyor Kim. “Sayılar farklı.”
 
-Ama hepsi haklı. Üç sayı da aynı boyu üç farklı birimle söylüyor. Bu bölümde bunun nedenini göreceksiniz. Bir metre 100 santimetredir ve aynı zamanda 1000 milimetredir, bu yüzden 1, 3 ve 2 rakamları aynı kalır. Yalnızca noktanın yeri değişir. Bölüm 2'de 10, 100 ve 1000 ile çarparken de böyle olmuştu.
+Ama hepsi haklı. Üç sayı da aynı boyu üç farklı birimle söylüyor. Bu bölümde bunun nedenini göreceksiniz. Bir metre 100 santimetredir ve aynı zamanda 1000 milimetredir, bu yüzden 1, 3 ve 2 rakamları aynı kalır. Yalnızca rakamların basamakları değişir. Bölüm 2'de 10, 100 ve 1000 ile çarparken de böyle olmuştu.
 
 ## Hedefler
 
