@@ -111,7 +111,7 @@ $1 \leq a \leq 40$ ve $1 \leq b \leq 25$ olan 1000 adet $y^2 = x^3 + ax + b$ eğ
 
 Maliyeti ifade etmek için
 $$ L_x[\alpha, c] = \exp\left( (c + o(1)) (\ln x)^{\alpha} (\ln \ln x)^{1 - \alpha} \right) , $$ {#eq:eccr-subexp}
-fonksiyonunu kullanırız; burada $0 \leq \alpha \leq 1$ ve $c > 0$'dır. $\alpha = 0$ için bu $\ln x$'in bir kuvvetidir, $\alpha = 1$ için $x$'in bir kuvvetidir; aradaki değerlere alt üstel denir. $p$ civarındaki pürüzsüz sayıların yoğunluğu tahmin edilebilir. $B = L_p[1/2, 1/\sqrt{2}]$ ile, her biri yaklaşık $B$ işleme mal olan $L_p[1/2, 1/\sqrt{2}]$ eğri beklenir. Toplam, mod $n$ olarak $L_p[1/2, \sqrt{2}]$ işlemdir. Lenstra bunu, kısa aralıklardaki pürüzsüz sayılar hakkında hâlâ açık olan bir hipotez altında ispatladı [@lenstra1987].
+fonksiyonunu kullanırız; burada $0 \leq \alpha \leq 1$ ve $c > 0$'dır. $\alpha = 0$ için bu $\ln x$'in bir kuvvetidir, $\alpha = 1$ için $x$'in bir kuvvetidir; aradaki değerlere alt üstel denir. $p$ civarındaki pürüzsüz sayıların yoğunluğu tahmin edilebilir. $B = L_p[1/2, 1/\sqrt{2}]$ ile, her biri yaklaşık $B$ işleme mal olan $L_p[1/2, 1/\sqrt{2}]$ eğri beklenir. Toplam, mod $n$ olarak $L_p[1/2, \sqrt{2}]$ işlemdir. Lenstra bunu, kısa aralıklardaki pürüzsüz sayılar hakkında hâlâ ispatlanmamış bir hipotez altında ispatladı [@lenstra1987].
 
 Maliyet, en küçük asal çarpan olan $p$'ye bağlıdır; $n$'ye yalnızca mod $n$ aritmetiğin maliyeti yoluyla bağlıdır. Bu yüzden yöntem, $n$'ye göre küçük çarpanlar için ilk tercihtir. Gerçek uygulamalar $2, 3, \dots, B$ yerine $B$'ye kadar olan asal kuvvetleriyle çarpar ve aşağıdaki ikinci aşamayı ekler.
 

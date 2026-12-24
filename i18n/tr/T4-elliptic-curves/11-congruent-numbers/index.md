@@ -12,7 +12,7 @@ Hangi doğal sayılar, kenarları rasyonel olan dik üçgenlerin alanıdır? 3, 
 Kenarları $3/2$, $20/3$, $41/6$ (alanı 5), $3$, $4$, $5$ (alanı 6) ve $35/12$, $24/5$, $337/60$ (alanı 7) olan dik üçgenler, aynı ölçekte çizilmiştir. Alanı $n$ olan her üçgenin altında $(c/2)^2 - n$, $(c/2)^2$, $(c/2)^2 + n$ kareleri yazılıdır: $31/12$, $41/12$, $49/12$ sayılarının kareleri; $1/2$, $5/2$, $7/2$ sayılarının kareleri; $113/120$, $337/120$, $463/120$ sayılarının kareleri.
 :::
 
-Soru bin yıldan daha eskidir ve hâlâ açıktır. Bu bölüm onu bir eliptik eğri, yani $y^2 = x^3 - n^2x$ eğrisi hakkında bir soruya dönüştürür. Alanı $n$ olan bir üçgen, bu eğrinin $y \neq 0$ olan bir noktasıyla aynı şeydir ve $n$ ancak ve ancak rank pozitifse kongrüenttir. Eğrinin burulması her zaman mertebesi en çok 2 olan dört noktadır, bu yüzden bir üçgen sonsuz çoklukta üçgen verir.
+Soru bin yıldan daha eskidir ve hâlâ çözülmemiştir. Bu bölüm onu bir eliptik eğri, yani $y^2 = x^3 - n^2x$ eğrisi hakkında bir soruya dönüştürür. Alanı $n$ olan bir üçgen, bu eğrinin $y \neq 0$ olan bir noktasıyla aynı şeydir ve $n$ ancak ve ancak rank pozitifse kongrüenttir. Eğrinin burulması her zaman mertebesi en çok 2 olan dört noktadır, bu yüzden bir üçgen sonsuz çoklukta üçgen verir.
 
 Sonra önceki bölümlerin araçları buluşur. $\mathbb{F}_p$ üzerinde nokta saymak, bu eğrilerin her birinin $y^2 = x^3 - x$ eğrisinin bir burgusu olduğunu gösterir. Kök numarası, $n \equiv 5, 6, 7 \pmod 8$ olan her $n$'nin kongrüent olduğunu öngörür. Tunnell teoremi soruyu iki elipsoit üzerindeki tam sayı noktalarının sayımına dönüştürür ve Bölüm 5'teki inişin başarısız olduğu $n = 17$ durumunu çözer.
 
