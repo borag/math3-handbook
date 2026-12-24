@@ -7,9 +7,9 @@ reviewed_by: ""
 ---
 
 ::: answer chk:dadd-tenths
-1. $0.4 + 0.5 = 0.9$. $0.8 + 0.9 = 1.7$, çünkü 17 onda bir, 1 bütün ve 7 onda birdir.
+1. $0.4 + 0.5 = 0.9$. $0.8 + 0.9 = 1.7$, çünkü 17 tane onda bir, 1 bütün ve 7 tane onda birdir.
 2. $0.25 + 0.13 = 0.38$ ve $0.9 - 0.4 = 0.5$.
-3. Hayır. 5 onda bir ile 5 onda bir 10 onda bir eder, bu da 1 bütündür. Yani $0.5 + 0.5 = 1$. 0.10 sayısı yalnızca 1 onda birdir.
+3. Hayır. 5 tane onda bir ile 5 tane onda bir 10 tane onda bir eder, bu da 1 bütündür. Yani $0.5 + 0.5 = 1$. 0.10 sayısı yalnızca 1 tane onda birdir.
 :::
 
 ::: answer chk:dadd-line-up
@@ -37,7 +37,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:dadd-pictures
-(a) $0.45 + 0.38 = 0.83$: 8 tam sütun ve 3 hücre. (b) 0'dan başlayan 8 onda birlik bir sıçrama ve 5 onda birlik bir sıçrama 1.3'te biter.
+(a) $0.45 + 0.38 = 0.83$: 8 tam sütun ve 3 hücre. (b) 0'dan başlayan 8 tane onda birlik bir sıçrama ve 5 tane onda birlik bir sıçrama 1.3'te biter.
 :::
 
 ::: solution exr:dadd-columns
@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:dadd-find-error
-Eren son rakamları alt alta yazdı ve 4 onda biri 5 yüzde bire ekledi. Ondalık noktalar alt alta yazılınca $6.40 + 2.35 = 8.75$ olur. Canan, 5'in yazılı bir onda biri olmadığı için 3 onda biri cevaba olduğu gibi indirdi. 5'i 5.0 diye yazın. O zaman $5.0 - 1.3 = 3.7$ olur.
+Eren son rakamları alt alta yazdı ve 4 tane onda biri 5 tane yüzde bire ekledi. Ondalık noktalar alt alta yazılınca $6.40 + 2.35 = 8.75$ olur. Canan, 5'in yazılı bir onda biri olmadığı için 3 tane onda biri cevaba olduğu gibi indirdi. 5'i 5.0 diye yazın. O zaman $5.0 - 1.3 = 3.7$ olur.
 :::
 
 ::: solution exr:dadd-estimate-first
@@ -81,7 +81,7 @@ $0.75 + 1.20 + 0.35 = 2.30$ kg meyve. Daha $3 - 2.3 = 0.7$ kg koyabilir. Şerit 
 :::
 
 ::: hint exr:dadd-make-one
-Her sayıyla birlikte 100 yapan yüzde bir sayısını bulun. Örneğin 35 yüzde bir için 65 yüzde bir gerekir.
+Her sayıyla birlikte 100 yapan yüzde bir sayısını bulun. Örneğin 35 tane yüzde bir için 65 tane yüzde bir gerekir.
 :::
 
 ::: solution exr:dadd-make-one
@@ -93,15 +93,15 @@ Birler basamağındaki iki rakam, onda birler basamağındaki iki rakamdan daha 
 :::
 
 ::: solution exr:dadd-digit-puzzle
-(a) Birler basamaklarına 8 ve 6'yı koyun: $8.4 + 6.1 = 14.5$. Onda birler basamaklarında 4 ile 1 hangi sırayla yazılırsa yazılsın toplam aynıdır. (b) Birler basamaklarına 1 ve 4'ü koyun: $1.6 + 4.8 = 6.4$. (c) $1.4 + 8.6 = 10$. Birler $1 + 8 = 9$ verir ve onda birler $4 + 6 = 10$ onda bir verir, bu da 1 fazladır.
+(a) Birler basamaklarına 8 ve 6'yı koyun: $8.4 + 6.1 = 14.5$. Onda birler basamaklarında 4 ile 1 hangi sırayla yazılırsa yazılsın toplam aynıdır. (b) Birler basamaklarına 1 ve 4'ü koyun: $1.6 + 4.8 = 6.4$. (c) $1.4 + 8.6 = 10$. Birler $1 + 8 = 9$ verir ve onda birler $4 + 6 = 10$ tane onda bir verir, bu da 1 fazladır.
 :::
 
 ::: hint exr:dadd-chain
-Onda birlerle sayın: 0.3, 3 onda birdir, bu yüzden liste onda birler cinsinden 3, 6, 9, 12 diye gider.
+Onda birlerle sayın: 0.3, 3 tane onda birdir, bu yüzden liste onda birler cinsinden 3, 6, 9, 12 diye gider.
 :::
 
 ::: solution exr:dadd-chain
-Onda birler cinsinden liste 3, 6, 9, 12, 15, 18, 21 diye gider. 20 onda birden büyük ilk sayı 21 onda birdir, yani 2.1'dir. Ona 7 adımda ulaşırsınız. 3, 30 onda birdir ve 30 listededir, bu yüzden 3, listede 10 adım sonra gelir. 4.5, 45 onda birdir ve 45 listededir, bu yüzden 4.5, listede 15 adım sonra gelir.
+Onda birler cinsinden liste 3, 6, 9, 12, 15, 18, 21 diye gider. 20 tane onda birden büyük ilk sayı 21 tane onda birdir, yani 2.1'dir. Ona 7 adımda ulaşırsınız. 3, 30 tane onda birdir ve 30 listededir, bu yüzden 3, listede 10 adım sonra gelir. 4.5, 45 tane onda birdir ve 45 listededir, bu yüzden 4.5, listede 15 adım sonra gelir.
 :::
 
 ::: hint exr:dadd-relay
@@ -109,7 +109,7 @@ Onda birler cinsinden liste 3, 6, 9, 12, 15, 18, 21 diye gider. 20 onda birden b
 :::
 
 ::: solution exr:dadd-relay
-İlk üç koşucu $13.25 + 12.90 + 13.40 = 39.55$ saniye tutar. Dördüncü koşucu $52.60 - 39.55 = 13.05$ saniye tutar.
+İlk üç koşucunun toplam süresi $13.25 + 12.90 + 13.40 = 39.55$ saniyedir. Dördüncü koşucunun süresi $52.60 - 39.55 = 13.05$ saniyedir.
 :::
 
 ::: hint exr:dadd-less-than-two

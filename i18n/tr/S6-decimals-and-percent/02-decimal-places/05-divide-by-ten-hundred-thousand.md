@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-10'a bölmek, 10 ile çarpmayı geri alır. Çarparken rakamlar sola kayıyorsa, bölerken sağa kayar.
+10'a bölmek, 10 ile çarpmanın ters işlemidir. Çarparken rakamlar sola kayıyorsa, bölerken sağa kayar.
 
 ## Rakamlar sağa kayar
 

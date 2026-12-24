@@ -15,7 +15,7 @@ reviewed_by: ""
 ::: answer chk:tenth-hundredths
 1. 0.09, 0.47 ve 0.6 (ya da 0.60).
 2. 0.4 için 40 hücre, 0.04 için 4 hücre.
-3. 8 onda bir ve 3 yüzde bir, ya da 83 yüzde bir.
+3. 8 tane onda bir ve 3 tane yüzde bir, ya da 83 tane yüzde bir.
 :::
 
 ::: answer chk:tenth-line
@@ -27,7 +27,7 @@ reviewed_by: ""
 ::: answer chk:tenth-write
 1. 6.08.
 2. “Onda dört” ve “yüzde dört”.
-3. 1.92 sayısında 9'un değeri 9 onda bir, yani 0.9'dur. 1.29 sayısında 9'un değeri 9 yüzde bir, yani 0.09'dur.
+3. 1.92 sayısında 9'un basamak değeri 9 tane onda bir, yani 0.9'dur. 1.29 sayısında 9'un basamak değeri 9 tane yüzde bir, yani 0.09'dur.
 :::
 
 ::: answer chk:tenth-fractions
@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:tenth-count-on
-(a) 2.7, 2.8, 2.9, 3, 3.1. (b) 0.97, 0.98, 0.99, 1, 1.01. 99 yüzde birden sonra 100 yüzde bir gelir, bu da 1 bütündür.
+(a) 2.7, 2.8, 2.9, 3, 3.1. (b) 0.97, 0.98, 0.99, 1, 1.01. 99 tane yüzde birden sonra 100 tane yüzde bir gelir, bu da 1 bütündür.
 :::
 
 ::: solution exr:tenth-read-lines
@@ -65,7 +65,7 @@ A, 0.4'tür; B, 1.1'dir; C, 1.9'dur. İkinci doğruda her adım yüzde birdir, b
 :::
 
 ::: solution exr:tenth-digit-worth
-(a) 4 birlik, yani 4. (b) 4 yüzde bir, yani 0.04. (c) 4 yüzde bir, yani 0.04. (d) 4 onluk, yani 40.
+(a) 4 birlik, yani 4. (b) 4 tane yüzde bir, yani 0.04. (c) 4 tane yüzde bir, yani 0.04. (d) 4 onluk, yani 40.
 :::
 
 ::: solution exr:tenth-fraction-to-decimal
@@ -77,7 +77,7 @@ A, 0.4'tür; B, 1.1'dir; C, 1.9'dur. İkinci doğruda her adım yüzde birdir, b
 :::
 
 ::: solution exr:tenth-metres
-(a) 1.45 m, 1.06 m, 0.99 m ve 0.07 m. (b) 2.3 m, 2 m ve bir metrenin 3 onda biridir. Bir metrenin onda biri 10 cm'dir, bu yüzden 2.3 m, 230 cm'dir. 0.85 m, 85 cm'dir.
+(a) 1.45 m, 1.06 m, 0.99 m ve 0.07 m. (b) 2.3 m, 2 m ve bir metrenin 3 tane onda biridir. Bir metrenin onda biri 10 cm'dir, bu yüzden 2.3 m, 230 cm'dir. 0.85 m, 85 cm'dir.
 :::
 
 ::: solution exr:tenth-ben-errors
@@ -97,7 +97,7 @@ A, 0.4'tür; B, 1.1'dir; C, 1.9'dur. İkinci doğruda her adım yüzde birdir, b
 :::
 
 ::: solution exr:tenth-cards
-0.25, 0.52, 2.05, 2.50, 5.02 ve 5.20. 0.25 ondalık gösterimi $\frac{1}{4}$'dir. 2.50 ondalık gösterimi $2\frac{1}{2}$'dir. 5'e en yakın olan 5.02'dir; 5'ten yalnızca 2 yüzde bir uzaktadır.
+0.25, 0.52, 2.05, 2.50, 5.02 ve 5.20. 0.25 ondalık gösterimi $\frac{1}{4}$'dir. 2.50 ondalık gösterimi $2\frac{1}{2}$'dir. 5'e en yakın olan 5.02'dir; 5'ten yalnızca 2 tane yüzde bir uzaktadır.
 :::
 
 ::: hint exr:tenth-game-end
@@ -105,7 +105,7 @@ Boyanacak kaç hücre kaldı? Tam bir sütun fazla mı olur?
 :::
 
 ::: solution exr:tenth-game-end
-0.94, 94 hücredir, bu yüzden 6 hücre kalır. 6 atarsa 6 yüzde bir boyayıp oyunu bitirir. 1 ile 5 arasında bir sayı atarsa o kadar yüzde bir boyar ama bitiremez. Bir onda bir 10 hücredir ve bu fazla olur, bu yüzden artık hiçbir zaman onda bir boyayamaz. Hiçbir atış sırasını kaçırmasına neden olmaz, çünkü yüzde birleri her zaman boyayabilir.
+0.94, 94 hücredir, bu yüzden 6 hücre kalır. 6 atarsa 6 tane yüzde bir boyayıp oyunu bitirir. 1 ile 5 arasında bir sayı atarsa o kadar yüzde bir boyar ama bitiremez. Bir onda bir 10 hücredir ve bu fazla olur, bu yüzden artık hiçbir zaman onda bir boyayamaz. Hiçbir atış sırasını kaçırmasına neden olmaz, çünkü yüzde birleri her zaman boyayabilir.
 :::
 
 ::: hint exr:tenth-which-fractions

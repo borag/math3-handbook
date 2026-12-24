@@ -89,5 +89,5 @@ Bir şerit 8 eşit parçaya kesiliyor ve 3 parça boyanıyor. Boyalı kısım %4
 
 - Okul bahçesini bir yetişkine anlatın. Yüzlük bir kare üzerinde %35, %20 ve %45'i gösterin ve bunların neden toplamda %100 ettiğini söyleyin.
 - Evde ya da bir dükkânda üç yüzde bulun. Her biri için bütünü söyleyin: neyin yüzdesi?
-- Bir sınıf hedefin %130'unu toplayabilir, ama domatesler bahçenin %130'una sahip olamaz. Neden?
+- Bir sınıf hedefinin %130'unu toplayabilir ama domatesler bahçenin %130'unu kaplayamaz. Neden?
 - Canan, $\frac{1}{4}$'in %4 olduğunu söylüyor. Doğru cevabı görmesine nasıl yardım edersiniz?

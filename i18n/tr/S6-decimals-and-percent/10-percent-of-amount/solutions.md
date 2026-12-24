@@ -19,9 +19,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:pcof-discounts
-1. İndirim, 40'ın dörtte biridir, yani 10'dur. Ödeyeceğiniz fiyat $40 - 10 = 30$'dur.
-2. Fiyatın $\%(100 - 10) = \%90$'ını ödersiniz. 200'ün %10'u 20'dir, bu yüzden $200 - 20 = 180$ ödersiniz.
-3. Hayır. Canan 10 çıkarmış ama indirim, 90'ın %10'udur, yani 9'dur. Gömleğin fiyatı $90 - 9 = 81$'dir.
+1. İndirim, 40 liranın dörtte biridir, yani 10 liradır. Ödeyeceğiniz fiyat $40 - 10 = 30$ liradır.
+2. Fiyatın $\%(100 - 10) = \%90$'ını ödersiniz. 200 liranın %10'u 20 liradır, bu yüzden $200 - 20 = 180$ lira ödersiniz.
+3. Hayır. Canan 10 lira çıkarmış ama indirim, 90 liranın %10'udur, yani 9 liradır. Gömleğin yeni fiyatı $90 - 9 = 81$ liradır.
 :::
 
 ::: answer chk:pcof-scores
@@ -51,7 +51,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pcof-sale-tags
-Şapka: indirim 30'un %10'udur, yani 3'tür. Bu yüzden 27 ödersiniz. Çanta: indirim 60'ın yarısıdır, yani 30'dur. Bu yüzden 30 ödersiniz. Lamba: indirim 100'ün dörtte biridir, yani 25'tir. Bu yüzden 75 ödersiniz.
+Şapka: indirim 30 liranın %10'udur, yani 3 liradır. Bu yüzden 27 lira ödersiniz. Çanta: indirim 60 liranın yarısıdır, yani 30 liradır. Bu yüzden 30 lira ödersiniz. Lamba: indirim 100 liranın dörtte biridir, yani 25 liradır. Bu yüzden 75 lira ödersiniz.
 :::
 
 ::: solution exr:pcof-steps
@@ -63,7 +63,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pcof-two-shops
-A dükkânında indirim 120'nin dörtte biridir, yani 30'dur. Bu yüzden oyuncak 90'a gelir. B dükkânında indirim 100'ün %5'idir, yani 5'tir. Bu yüzden oyuncak 95'e gelir. Oyuncak A dükkânında $95 - 90 = 5$ daha ucuzdur.
+A dükkânında indirim 120 liranın dörtte biridir, yani 30 liradır. Bu yüzden oyuncağın yeni fiyatı 90 liradır. B dükkânında indirim 100 liranın %5'idir, yani 5 liradır. Bu yüzden oyuncağın yeni fiyatı 95 liradır. Oyuncak A dükkânında $95 - 90 = 5$ lira daha ucuzdur.
 :::
 
 ::: solution exr:pcof-quiz-order

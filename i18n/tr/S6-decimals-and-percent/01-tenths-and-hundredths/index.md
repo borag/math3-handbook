@@ -12,9 +12,9 @@ Eren ile Canan parkta uzun atlama yarışması yapıyor. Kim yere bir şerit met
 0 ile 2 m arasında bir şerit. Her metre, kısa çizgilerle 10 eşit parçaya bölünmüş. Eren'in atlayışı 1 m'den sonraki üçüncü kısa çizgide bitiyor. Canan'ın atlayışı 1 m'den sonraki ikinci ve üçüncü kısa çizgilerin arasında bitiyor.
 :::
 
-“Atlayışım 1 m ve 3 kısa çizgi,” diyor Eren. Kim düşünüyor. “Her metrede 10 eşit parça var, bu yüzden her kısa çizgi $\frac{1}{10}$ m. Senin atlayışın $1\frac{3}{10}$ m.” Eren gülümsüyor. “Bir atlayış için uzun bir ad.”
+“Atlayışım 1 m ve 3 kısa çizgi,” diyor Eren. Kim düşünüyor. “Her metrede 10 eşit parça var, bu yüzden her kısa çizgi $\frac{1}{10}$ m. Senin atlayışın $1\frac{3}{10}$ m.” Eren gülümsüyor. “Bir atlayışı söylemek için ne kadar uzun!”
 
-Canan'ın atlayışı daha zor. İki çizginin arasında bitiyor, yani $1\frac{2}{10}$ m ve bir onda birin bir parçası kadar. Canan atlayışına nasıl ad verebilir? Bu bölümde $1\frac{3}{10}$ sayısını yazmanın kısa bir yolunu öğreneceksiniz: 1.3 yazarız. Ayrıca bir onda biri yeniden 10 eşit parçaya bölmeyi öğreneceksiniz. Böylece Canan da atlayışına ad verebilir.
+Canan'ın atlayışı daha zor. İki çizginin arasında bitiyor, yani $1\frac{2}{10}$ m ve bir onda birin bir parçası kadar. Canan atlayışının uzunluğunu nasıl söyleyebilir? Bu bölümde $1\frac{3}{10}$ sayısını yazmanın kısa bir yolunu öğreneceksiniz: 1.3 yazarız. Ayrıca bir onda biri yeniden 10 eşit parçaya bölmeyi öğreneceksiniz. Böylece Canan da atlayışının uzunluğunu söyleyebilir.
 
 ## Hedefler
 

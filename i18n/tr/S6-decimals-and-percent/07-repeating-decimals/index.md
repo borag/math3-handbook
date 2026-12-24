@@ -16,16 +16,16 @@ Eren önce 0.3, sonra 0.33, sonra 0.333 yazıyor. Her adımdan sonra 1 artıyor 
 
 Kim onun kâğıdına bakıyor. “Durmazsın,” diyor. “Kalan hep 1, bu yüzden sonraki rakam hep 3.”
 
-Bölüm 6'da her yazılı bölme 0 kalanına ulaşıyordu ve ondalık gösterim sona eriyordu. Bu bölümde hangi kesirlerin sonlu ondalık gösterim verdiğini, $\frac{1}{3}$'in neden vermediğini ve rakamlarının neden tekrar etmesi gerektiğini öğreneceksiniz.
+Bölüm 6'da her yazılı bölme 0 kalanına ulaşıyordu ve ondalık gösterim sonlu oluyordu. Bu bölümde hangi kesirlerin sonlu ondalık gösterim verdiğini, $\frac{1}{3}$'in neden vermediğini ve rakamlarının neden tekrar etmesi gerektiğini öğreneceksiniz.
 
 ## Hedefler
 
 Bu bölümde şunları öğreneceksiniz:
 
 - $\frac{7}{20}$ gibi bir kesri ondalık gösterime çevirmek: paydayı 10, 100 ya da 1000 yapın;
-- bir kesrin ondalık gösteriminin sona erip ermediğini paydası üzerinde bir testle söylemek;
+- bir kesrin ondalık gösteriminin sonlu olup olmadığını paydasına bir test uygulayarak söylemek;
 - $\frac{1}{3}$'in ondalık gösteriminin neden sonsuza kadar sürdüğünü açıklamak;
-- devirli bir ondalık gösterimi, $0.\overline{3}$ ve $0.\overline{142857}$ gibi, bir çizgiyle yazmak;
+- devirli bir ondalık gösterimi, $0.\overline{3}$ ve $0.\overline{142857}$ gibi, devir çizgisiyle yazmak;
 - bir yazılı bölmenin rakamlarının neden tekrar etmesi gerektiğini kalanlarla açıklamak;
 - devirli bir ondalık gösterimi yuvarlamak ve yuvarlanmış sayının kesin olmadığını bilmek.
 

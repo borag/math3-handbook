@@ -26,7 +26,7 @@ Kâğıt üzerinde tabloyu çizmeyiz ama sütunlarını koruruz. @fig:dadd-line-
 2.35 + 1.4 işlemini sütunlara yazmanın iki yolu. (a) Son rakamlar alt alta ve toplam 2.49. Bu yanlış. (b) Noktalar alt alta, 1.4 sayısı 1.40 diye yazılmış ve toplam 3.75.
 :::
 
-\(a) içinde 1.4 sayısının 4 onda biri 2.35 sayısının 5 yüzde birinin altında, 1 birliği de 3 onda birinin altında durur. Bunlar farklı büyüklükte parçalardır, bu yüzden 2.49 toplamı yanlıştır. (b) içinde her rakam aynı basamaktaki bir rakamın altında durur ve 3.75 toplamı doğrudur.
+\(a) içinde 1.4 sayısının 4 tane onda biri 2.35 sayısının 5 tane yüzde birinin altında, 1 birliği de 3 tane onda birinin altında durur. Bunlar farklı büyüklükte parçalardır, bu yüzden 2.49 toplamı yanlıştır. (b) içinde her rakam aynı basamaktaki bir rakamın altında durur ve 3.75 toplamı doğrudur.
 
 ::: proposition prop:dadd-line-up (Noktaları alt alta getirin)
 İki ondalık gösterimi alt alta toplamak ya da çıkarmak için sayıları noktalar alt alta gelecek biçimde yazın. O zaman her sütunda tek bir basamağın rakamları bulunur ve sütunları doğal sayılardaki gibi toplarız ya da çıkarırız. Sonucun noktası da öbür noktaların altına gelir.
@@ -38,14 +38,14 @@ Noktalar alt alta olduğunda birler basamağı birler basamağının altındadı
 
 ## Boş basamakları sıfırla doldurun
 
-@fig:dadd-line-up (b) içinde 1.4 sayısı 1.40 diye yazılmıştır. Bu 0, 1.4 sayısında yüzde bir olmadığını söyler. Sayıyı değiştirmez: 4 onda bir, 40 yüzde birdir, çünkü $\frac{4}{10} = \frac{40}{100}$. Bunu Bölüm 3'te görmüştünüz. Sıfır, sütunların okunmasını kolaylaştırır ve en çok çıkarmada işe yarar.
+@fig:dadd-line-up (b) içinde 1.4 sayısı 1.40 diye yazılmıştır. Bu 0, 1.4 sayısında yüzde bir olmadığını söyler. Sayıyı değiştirmez: 4 tane onda bir, 40 tane yüzde birdir, çünkü $\frac{4}{10} = \frac{40}{100}$. Bunu Bölüm 3'te görmüştünüz. Sıfır, sütunların okunmasını kolaylaştırır ve en çok çıkarmada işe yarar.
 
 Bir doğal sayının da noktası vardır. Onu yazmayız ama birler basamağından sonra gelir. Yani 7, 7.0 ve 7.00 ile aynıdır.
 
 ::: example ex:dadd-whole-plus-decimal (Bir doğal sayı ve bir ondalık gösterim)
 $7 + 0.35$ işlemini yapın. 7 sayısını, noktası 7'den sonra gelecek biçimde 7.00 diye yazın. Sonra noktaları alt alta getirin:
 $$7.00 + 0.35 = 7.35.$$
-7 birlik 7 birlik olarak kalır, 35 yüzde bir de 35 yüzde bir olarak kalır.
+7 birlik 7 birlik olarak kalır, 35 tane yüzde bir de 35 tane yüzde bir olarak kalır.
 :::
 
 ::: example ex:dadd-three-numbers (Üç uzunluk)

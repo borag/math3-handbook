@@ -18,9 +18,11 @@ Bölüm 9 ve 10 yüzde hakkındadır: yüz üzerinden bir kesir. Çocuk kesirler
 
 Sonunda çocuk ondalık gösterimlerle hesap yapabilir ve ayrıca nokta ile ilgili her kuralın neden işe yaradığını bir yüzlük kareyle ya da bir sayı doğrusuyla söyleyebilir. Kitabın hedefi budur.
 
-## Üç sık güçlük
+Türkiye'de çocuklar ondalık gösterimlerle ve yüzdeyle ilk kez 5. sınıfta karşılaşır. Ondalık gösterimlerle dört işlem, yuvarlama ve devirli ondalık gösterimler 6. sınıfta işlenir.
 
-Bu üç hata çocuklarda da yetişkinlerde de yaygındır. Zayıf bir öğrenci olduğunun işareti değildir. Her bölümde “Aileler için” başlığı altında size ayrılmış bir not vardır. Bu not bölümün hedefini, sık yapılan hataları ve nasıl yardım edeceğinizi verir.
+## Sık karşılaşılan üç güçlük
+
+Bu üç hata çocuklarda da yetişkinlerde de yaygındır. Bu hataları yapmak, çocuğun zayıf bir öğrenci olduğunu göstermez. Her bölümde “Aileler için” başlığı altında size ayrılmış bir not vardır. Bu not bölümün hedefini, sık yapılan hataları ve nasıl yardım edeceğinizi verir.
 
 ### Daha uzun ondalık gösterim daha büyüktür
 
@@ -43,4 +45,4 @@ Doğal sayılarda, çarpanlardan biri 0 ya da 1 değilse çarpım, çarptığın
 - Başta “Kendinizi sınayın” sorularını birlikte yapın. Cevaplara ancak denedikten sonra bakın.
 - Oyunları birden çok kez oynayın. Her yeni tur, alıştırma yapmak için yeni sayılar verir.
 
-Her bölümün sonundaki notlar, fikirlerin kaynaklarını ve daha çok etkinlik içeren bazı kitapları verir. Kitabın arkasındaki matematiği öğrenmek isteyen bir yetişkin için iyi bir rehber [@wu2011] kaynağıdır; bu kaynak, ondalık gösterimleri bu kitabın yaptığı gibi paydası 10, 100 ve 1000 olan kesirler olarak kurar.
+Her bölümün sonundaki notlar, fikirlerin kaynaklarını ve daha çok etkinlik içeren bazı kitapları verir. Kitabın dayandığı matematiği öğrenmek isteyen bir yetişkin için iyi bir rehber şu kitaptır: [@wu2011]. Bu kitap, ondalık gösterimleri bu kitabın yaptığı gibi paydası 10, 100 ve 1000 olan kesirler olarak kurar.

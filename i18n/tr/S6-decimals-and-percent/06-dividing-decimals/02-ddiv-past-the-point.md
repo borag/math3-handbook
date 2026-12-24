@@ -16,26 +16,26 @@ S3'te $7 \div 4 = 1$ kalan 3 yazmıştınız. Kurdele için bu şunu söyler: he
 Metre bölmeli bir cetvelin üzerinde 7 m'lik bir kurdele. Kurdele, her biri 1.75 m olan 4 eşit parçaya kesilmiş.
 :::
 
-7'yi 7.00 diye yazarız. Bu sayıyı değiştirmez: 7 birlik 70 onda birdir ve 70 onda bir 700 yüzde birdir. Şimdi bölme ondalık noktadan sonrasına devam edebilir. @fig:ddiv-long-7by4 içindeki resme bakın.
+7'yi 7.00 diye yazarız. Bu sayıyı değiştirmez: 7 birlik 70 tane onda birdir ve 70 tane onda bir 700 tane yüzde birdir. Şimdi bölme ondalık noktadan sonrasına devam edebilir. @fig:ddiv-long-7by4 içindeki resme bakın.
 
 ::: figure fig:ddiv-long-7by4 {fig=s6-ddiv-long-7by4 width=0.4}
 $7.00 \div 4 = 1.75$ yazılı bölmesi.
 :::
 
 - 7 birliği 4'e bölünce 1 birlik olur, kalan 3 birliktir.
-- 3 birlik 30 onda birdir. 30 onda biri 4'e bölünce 7 onda bir olur, kalan 2 onda birdir.
-- 2 onda bir 20 yüzde birdir. 20 yüzde biri 4'e bölünce 5 yüzde bir olur, kalan 0'dır.
+- 3 birlik 30 tane onda birdir. 30 tane onda biri 4'e bölünce 7 tane onda bir olur, kalan 2 tane onda birdir.
+- 2 tane onda bir 20 tane yüzde birdir. 20 tane yüzde biri 4'e bölünce 5 tane yüzde bir olur, kalan 0'dır.
 
 Böylece $7 \div 4 = 1.75$ olur ve her kurdele parçası 1.75 m uzunluğundadır. Kontrol edin: $4 \times 1.75 = 7$.
 
 ::: pitfall pit:ddiv-remainder-point (Kalan bir ondalık gösterim değildir)
-Eren, cevap “1 kalan 3” olduğu için $7 \div 4 = 1.3$ yazıyor. Bu yanlıştır. Kalan 3, henüz paylaşılmamış 3 birlik demektir. 3 onda bir demek değildir. Kontrol edin: $4 \times 1.3 = 5.2$, 7 değil. Kalanı paylaştırmak için onu onda birlere çevirin ve bölmeye devam edin.
+Eren, cevap “1 kalan 3” olduğu için $7 \div 4 = 1.3$ yazıyor. Bu yanlıştır. Kalan 3, henüz paylaşılmamış 3 birlik demektir. 3 tane onda bir demek değildir. Kontrol edin: $4 \times 1.3 = 5.2$, 7 değil. Kalanı paylaştırmak için onu onda birlere çevirin ve bölmeye devam edin.
 :::
 
 Noktadan sonra ihtiyacınız olduğu kadar sıfır ekleyebilirsiniz. Kalan 0 olunca durun. Bölüm 7'de bazı bölmelerde kalanın hiçbir zaman 0 olmadığını göreceksiniz.
 
 ::: example ex:ddiv-rice (9'u 8'e paylaştırın)
-Canan, 9 kg pirinci 8 eşit torbaya paylaştırıyor. 9'u 9.000 diye yazın. Sonra $9 \div 8$: 9 birlik 1 birlik verir, kalan 1. 10 onda bir 1 onda bir verir, kalan 2. 20 yüzde bir 2 yüzde bir verir, kalan 4. 40 binde bir 5 binde bir verir, kalan 0. Her torbada 1.125 kg pirinç vardır.
+Canan, 9 kg pirinci 8 eşit torbaya paylaştırıyor. 9'u 9.000 diye yazın. Sonra $9 \div 8$: 9 birlik 1 birlik verir, kalan 1. 10 tane onda bir 1 tane onda bir verir, kalan 2. 20 tane yüzde bir 2 tane yüzde bir verir, kalan 4. 40 tane binde bir 5 tane binde bir verir, kalan 0. Her torbada 1.125 kg pirinç vardır.
 :::
 
 ## Ondalık gösterim olarak kesirler
@@ -45,7 +45,7 @@ S5, Bölüm 10'da bir kesrin bir bölme olduğunu görmüştünüz: $\frac{3}{4}
 @fig:ddiv-three-quarters aynı sonucu yüzlük karelerle gösteriyor. 3 bütünü 4 kişiye paylaştırın. Her bütünü 25 hücrelik 4 eşit bloğa kesin ve her bütünden bir bloğu bir paya verin. Pay 3 blok alır. Onları tek bir yüzlük karenin üzerinde bir araya getirin: 100 hücrenin 75'ini doldururlar.
 
 ::: figure fig:ddiv-three-quarters {fig=s6-ddiv-three-quarters width=0.95}
-(a) Üç bütün. Her yüzlük kare 25 hücrelik 4 eşit bloğa kesilmiş ve her bütünden bir blok boyanmış: bu, bir payın parçasıdır. (b) Payın 3 bloğu tek bir yüzlük karenin üzerinde bir araya getirilmiş: 75 yüzde bir.
+(a) Üç bütün. Her yüzlük kare 25 hücrelik 4 eşit bloğa kesilmiş ve her bütünden bir blok boyanmış: bu, bir payın parçasıdır. (b) Payın 3 bloğu tek bir yüzlük karenin üzerinde bir araya getirilmiş: 75 tane yüzde bir.
 :::
 
 ::: proposition prop:ddiv-fraction-division (Kesir bir bölmedir)

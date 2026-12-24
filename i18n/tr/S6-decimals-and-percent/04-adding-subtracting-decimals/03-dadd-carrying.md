@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-S2'de bir sütunun toplamı 10 ya da daha fazla olduğunda 1'i elde olarak aktarmıştınız: 10 birlik 1 onluk eder. Ondalık gösterimlerde de durum aynıdır. 10 yüzde bir 1 onda bir eder, 10 onda bir de 1 birlik eder. Elde, yüzde birlerden onda birlere, onda birlerden de noktanın üzerinden birlere geçebilir.
+S2'de bir sütunun toplamı 10 ya da daha fazla olduğunda 1'i elde olarak aktarmıştınız: 10 birlik 1 onluk eder. Ondalık gösterimlerde de durum aynıdır. 10 tane yüzde bir 1 tane onda bir eder, 10 tane onda bir de 1 birlik eder. Elde, yüzde birlerden onda birlere, onda birlerden de noktanın üzerinden birlere geçebilir.
 
 ## On yüzde bir, bir onda bir eder
 
@@ -25,16 +25,16 @@ Tam sütunları ve tek hücreleri sayın. Boyalı 4 sütun ile taralı 3 sütun 
 $3.67 + 2.85$ işlemini yapın. @fig:dadd-carry-steps işlemi sağdan başlayarak her seferinde bir basamak olarak gösterir.
 
 ::: figure fig:dadd-carry-steps {fig=s6-dadd-carry-steps width=0.95}
-3.67 + 2.85 alt alta, üç adımda. Üzerinde çalışılan basamak renklidir. (a) Yüzde birler: $7 + 5 = 12$. 2 yazın, 1 onda bir elde var. (b) Onda birler: $1 + 6 + 8 = 15$. 5 yazın, 1 birlik elde var. (c) Birler: $1 + 3 + 2 = 6$.
+3.67 + 2.85 alt alta, üç adımda. Üzerinde çalışılan basamak renklidir. (a) Yüzde birler: $7 + 5 = 12$. 2 yazın, 1 tane onda bir elde var. (b) Onda birler: $1 + 6 + 8 = 15$. 5 yazın, 1 birlik elde var. (c) Birler: $1 + 3 + 2 = 6$.
 :::
 
-- *Yüzde birler.* $7 + 5 = 12$ yüzde bir. Bu 1 onda bir ve 2 yüzde bir eder. 2 yazın ve 1'i elde olarak onda birler sütununa aktarın.
-- *Onda birler.* $1 + 6 + 8 = 15$ onda bir. Bu 1 birlik ve 5 onda bir eder. 5 yazın ve 1'i elde olarak noktanın üzerinden birler sütununa aktarın.
+- *Yüzde birler.* $7 + 5 = 12$ tane yüzde bir. Bu 1 tane onda bir ve 2 tane yüzde bir eder. 2 yazın ve 1'i elde olarak onda birler sütununa aktarın.
+- *Onda birler.* $1 + 6 + 8 = 15$ tane onda bir. Bu 1 birlik ve 5 tane onda bir eder. 5 yazın ve 1'i elde olarak noktanın üzerinden birler sütununa aktarın.
 - *Birler.* $1 + 3 + 2 = 6$ birlik. 6 yazın.
 
 Sonucun noktasını öbür noktaların altına koyun. Demek ki $3.67 + 2.85 = 6.52$.
 
-Nokta, birler ile onda birler basamakları arasında bir işarettir. Kendi başına bir sütun değildir ve elde, sanki orada yokmuş gibi onun üzerinden geçer. Bunun nedeni, 10 birliğin 1 onluk etmesi gibi 10 onda birin 1 birlik etmesidir.
+Nokta, birler ile onda birler basamakları arasında bir işarettir. Kendi başına bir sütun değildir ve elde, sanki orada yokmuş gibi onun üzerinden geçer. Bunun nedeni, 10 birliğin 1 onluk etmesi gibi 10 tane onda birin 1 birlik etmesidir.
 
 ::: proposition prop:dadd-whole-numbers (Ondalık gösterimlerin toplamı, doğal sayıların toplamıdır)
 Noktadan sonra aynı sayıda rakamı olan iki ondalık gösterimin toplamının rakamları, noktalar atılınca elde edilen iki doğal sayının toplamının rakamlarıyla aynıdır. Toplamda noktadan sonra yine aynı sayıda rakam bulunur.
@@ -51,7 +51,7 @@ Eren pistin çevresini 58.75 saniyede koşuyor. Sonra ikinci kez koşuyor ve bu 
 :::
 
 ::: pitfall pit:dadd-carry-lost (Noktanın üzerinden geçen eldeyi unutmak kolaydır)
-Bazı okurlar $3.67 + 2.85 = 5.52$ yazar. Yüzde birlerden onda birlere eldeyi aktarırlar ama nokta yolda olduğu için onda birlerden birlere geçen eldeyi unuturlar. Bir tahmin hatayı gösterir. 3.67, 4'e yakındır ve 2.85, 3'e yakındır, bu yüzden toplam 7'ye yakın olmalıdır. 5.52 toplamı çok küçüktür.
+Bazı öğrenciler $3.67 + 2.85 = 5.52$ yazar. Yüzde birlerden onda birlere eldeyi aktarırlar ama nokta yolda olduğu için onda birlerden birlere geçen eldeyi unuturlar. Bir tahmin hatayı gösterir. 3.67, 4'e yakındır ve 2.85, 3'e yakındır, bu yüzden toplam 7'ye yakın olmalıdır. 5.52 toplamı çok küçüktür.
 :::
 
 ::: check chk:dadd-carrying

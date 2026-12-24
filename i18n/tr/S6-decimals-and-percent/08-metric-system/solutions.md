@@ -9,7 +9,7 @@ reviewed_by: ""
 ::: answer chk:metric-tens
 1. 1 m, 10 dm'dir. 1 dm, 10 cm'dir. 1 m, 1000 mm'dir.
 2. 2.46 m.
-3. 3.5 m, 3 m ve 5 dm'dir, bu da 3 m ve 50 cm eder. Canan'ın 0 dm'si var, bu yüzden onda bir basamağı 0'dır: 3 m ve 5 cm, 3.05 m'dir.
+3. 3.5 m, 3 m ve 5 dm'dir, bu da 3 m ve 50 cm eder. Canan'ın 0 dm'si var, bu yüzden onda birler basamağı 0'dır: 3 m ve 5 cm, 3.05 m'dir.
 :::
 
 ::: answer chk:metric-ruler
@@ -65,7 +65,7 @@ Kurşun kalem 63 mm ya da 6.3 cm uzunluğundadır. Yaprak 10 mm'de başlar ve 48
 :::
 
 ::: solution exr:metric-order
-Santimetre cinsinden uzunluklar 120, 105, 115, 90 ve 130'dur. Bu yüzden sıra 0.9 m, 105 cm, 1150 mm, 1.2 m, 1 m ve 3 dm biçimindedir.
+Santimetre cinsinden uzunluklar 120, 105, 115, 90 ve 130'dur. Sıra şöyledir: 0.9 m, 105 cm, 1150 mm, 1.2 m, 1 m 3 dm.
 :::
 
 ::: solution exr:metric-relay
@@ -81,7 +81,7 @@ Gram cinsinden: $250 + 350 + 600 = 1200$ g. Bu da 1.2 kg'dır.
 :::
 
 ::: solution exr:metric-errors
-(a) 4 mm, bir santimetrenin onda dördüdür, bu yüzden uzunluk 6.4 cm'dir. (b) Bir metre bir kilometreden küçüktür, bu yüzden 100 ile değil 1000 ile çarparız: 3.5 km, 3500 m'dir. (c) 40 g, 0.040 kg'dır ve 4 yüzde bir basamağındadır. Bu yüzden kütle 2.04 kg'dır.
+(a) 4 mm, bir santimetrenin onda dördüdür, bu yüzden uzunluk 6.4 cm'dir. (b) Bir metre bir kilometreden küçüktür, bu yüzden 100 ile değil 1000 ile çarparız: 3.5 km, 3500 m'dir. (c) 40 g, 0.040 kg'dır ve 4 rakamı yüzde birler basamağındadır. Bu yüzden kütle 2.04 kg'dır.
 :::
 
 ::: hint exr:metric-paper
@@ -109,7 +109,7 @@ Kim 3 m'de 5 adım atar, çünkü $5 \times 60 = 300$ cm. 1.2 km, 1200 m'dir ve 
 :::
 
 ::: hint exr:metric-meridian
-Metreyi kilometreye çevirmek için 1000'e bölün. Meridyenin tamamı 4 çeyrektir.
+Metreyi kilometreye çevirmek için 1000'e bölün. Çemberin tamamı 4 çeyrektir.
 :::
 
 ::: solution exr:metric-meridian

@@ -10,13 +10,13 @@ Bu bölümdeki her ondalık gösterim, paydası 10 ya da 100 olan bir kesirdir. 
 
 ## Yarımlar ve beşte birler
 
-@fig:tenth-halves-fifths içindeki resme bakın. İlk şerit yarımlara bölünmüş. Altındaki şerit ise onda birlere bölünmüş. Bir yarım, 5 onda bir ile aynı uzunluğu kaplar. Yani $\frac{1}{2} = \frac{5}{10} = 0.5$.
+@fig:tenth-halves-fifths içindeki resme bakın. İlk şerit yarımlara bölünmüş. Altındaki şerit ise onda birlere bölünmüş. Bir yarım, 5 tane onda bir ile aynı uzunluğu kaplar. Yani $\frac{1}{2} = \frac{5}{10} = 0.5$.
 
 ::: figure fig:tenth-halves-fifths {fig=s6-tenth-halves-fifths width=0.9}
-Aynı uzunlukta dört şerit. Bir yarım, 5 onda bir ile aynı uzunluğu kaplar, yani 0.5'tir. Beşte iki, 4 onda bir ile aynı uzunluğu kaplar, yani 0.4'tür.
+Aynı uzunlukta dört şerit. Bir yarım, 5 tane onda bir ile aynı uzunluğu kaplar, yani 0.5'tir. Beşte iki, 4 tane onda bir ile aynı uzunluğu kaplar, yani 0.4'tür.
 :::
 
-Üçüncü şerit beşte birlere bölünmüş. Her beşte bir, 2 onda bir kaplar. Yani beşte iki, 4 onda bir kaplar: $\frac{2}{5} = \frac{4}{10} = 0.4$. Bu, S5, Bölüm 3'teki denk kesirler kuralıdır: payı ve paydayı aynı sayıyla çarpın.
+Üçüncü şerit beşte birlere bölünmüş. Her beşte bir, 2 tane onda bir kaplar. Yani beşte iki, 4 tane onda bir kaplar: $\frac{2}{5} = \frac{4}{10} = 0.4$. Bu, S5, Bölüm 3'teki denk kesirler kuralıdır: payı ve paydayı aynı sayıyla çarpın.
 $$\frac{2}{5} = \frac{2 \times 2}{5 \times 2} = \frac{4}{10} = 0.4.$$
 
 ::: example ex:tenth-fifths (Bütün beşte birler)
@@ -32,7 +32,7 @@ Dörtte bir, onda birlerle tam olarak ölçülemez. İki onda bir az gelir, üç
 Her biri kalın çizgilerle 4 eşit parçaya, yani dörtte birlere bölünmüş iki yüzlük kare. (a) Bir dörtte bir, 5 çarpı 5 hücrelik bir bloktur: 25 hücre, yani 0.25. (b) Dörtte üç, 75 hücre, yani 0.75'tir.
 :::
 
-Kalın çizgiler yüzlük kareyi 4 eşit bloğa böler. Her blokta 5 satır ve her satırda 5 hücre vardır, yani blokta 25 hücre vardır. Böylece karenin dörtte biri 25 yüzde bir, dörtte üçü 75 yüzde birdir:
+Kalın çizgiler yüzlük kareyi 4 eşit bloğa böler. Her blokta 5 satır ve her satırda 5 hücre vardır, yani blokta 25 hücre vardır. Böylece karenin dörtte biri 25 tane yüzde bir, dörtte üçü 75 tane yüzde birdir:
 $$\tfrac{1}{4} = \tfrac{25}{100} = 0.25, \qquad \tfrac{3}{4} = \tfrac{75}{100} = 0.75.$$
 
 ::: proposition prop:tenth-fraction-to-decimal (Kesirden ondalık gösterime)

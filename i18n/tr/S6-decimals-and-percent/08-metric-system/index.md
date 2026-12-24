@@ -23,7 +23,7 @@ Bu bölümde şunları öğreneceksiniz:
 - metrik sistemin uzunluk birimlerini adlandırmak: km, m, dm, cm ve mm; bunların 10, 100 ve 1000 ile nasıl bağlı olduğunu söylemek;
 - bir uzunluğu cetvelle ölçmek ve santimetre ya da milimetre cinsinden yazmak;
 - bir uzunluğu başka bir birime çevirmek ve rakamların neden kaydığını söylemek;
-- aynısını kütle (kg ve g) ve sığa (L ve mL) için yapmak;
+- aynısını kütle (kg ve g) ve sıvı ölçüleri (L ve mL) için yapmak;
 - uzunlukları farklı birimlerle verilen ölçme hikâyelerini çözmek.
 
 ## Başlamadan önce

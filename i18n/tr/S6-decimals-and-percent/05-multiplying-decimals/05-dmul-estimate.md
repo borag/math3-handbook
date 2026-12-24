@@ -10,7 +10,7 @@ Yanlış yere konan bir nokta, çarpımı 10 kat büyük ya da 10 kat küçük y
 
 ## Doğal sayılara yuvarlayın
 
-Bir çarpımı tahmin etmek için her çarpanı çarpması kolay bir doğal sayıya yuvarlayın. Cevabın arasında bulunması gereken iki çarpım da bulabilirsiniz.
+Bir çarpımı tahmin etmek için her çarpanı çarpması kolay bir doğal sayıya yuvarlayın. Biri cevaptan küçük, öbürü büyük olan iki çarpım da bulabilirsiniz.
 
 $3.2 \times 4.5$ çarpımını bulun. 3.2 çarpanı 3 ile 4 arasındadır, 4.5 ise 4 ile 5 arasındadır. O hâlde çarpım $3 \times 4 = 12$ ile $4 \times 5 = 20$ arasındadır. Bu durum @fig:dmul-estimate içinde görülüyor.
 
@@ -27,7 +27,7 @@ $0.48 \times 21$ çarpımını tahmin edin. 0.48, yarıma yakındır ve 21, 20'y
 ## Çarpımlı hikâyeler
 
 ::: example ex:dmul-fence (Bir çit)
-Bir çitte yan yana 9 tahta var ve her tahta 0.15 m genişliğinde. Çit ne kadar geniştir? Tahmin edin: 0.15, onda birden biraz fazladır ve 9 onda bir 0.9 eder. O hâlde çit 0.9 m'den biraz geniştir. Çarpın: $9 \times 15 = 135$, yani $9 \times 0.15 = 1.35$. Çit 1.35 m genişliğindedir.
+Bir çitte yan yana 9 tahta var ve her tahta 0.15 m genişliğinde. Çit ne kadar geniştir? Tahmin edin: 0.15, onda birden biraz fazladır ve 9 tane onda bir 0.9 eder. O hâlde çit 0.9 m'den biraz geniştir. Çarpın: $9 \times 15 = 135$, yani $9 \times 0.15 = 1.35$. Çit 1.35 m genişliğindedir.
 :::
 
 ::: example ex:dmul-flour (Ekmek için un)

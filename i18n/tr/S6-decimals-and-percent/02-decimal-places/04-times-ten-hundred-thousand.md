@@ -6,17 +6,17 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölümün başında Canan, bir kâğıt 0.1 mm kalınlığındaysa 10 kâğıtlık destenin ne kadar yüksek olduğunu sormuştu. Şimdi onun sorusunu her ondalık gösterim için cevaplıyoruz.
+Bölümün başında Canan, bir kâğıt 0.1 mm kalınlığındaysa 10 kâğıtlık yığının ne kadar yüksek olduğunu sormuştu. Şimdi onun sorusunu her ondalık gösterim için cevaplıyoruz.
 
 ## Bir parçanın on kopyası
 
-$10 \times 0.04$ kaçtır? @fig:dpl-ten-copies içindeki resme bakın. (a) içinde 10 sütunun her birinde 4 hücre boyalıdır. Bir sütun onda birdir ve onun 4 hücresi 0.04 eder, yani kare 0.04'ün 10 kopyasını gösterir. (b) içinde aynı 40 hücre 4 tam sütunu doldurur. 4 sütun, 4 onda birdir.
+$10 \times 0.04$ kaçtır? @fig:dpl-ten-copies içindeki resme bakın. (a) içinde 10 sütunun her birinde 4 hücre boyalıdır. Bir sütun onda birdir ve onun 4 hücresi 0.04 eder, yani kare 0.04'ün 10 kopyasını gösterir. (b) içinde aynı 40 hücre 4 tam sütunu doldurur. 4 sütun, 4 tane onda birdir.
 
 ::: figure fig:dpl-ten-copies {fig=s6-dpl-ten-copies width=0.8}
-$10 \times 0.04 = 0.4$ neden doğrudur? (a) 4 yüzde birin on kopyası, her sütunda 4 hücre. (b) Aynı 40 hücre 4 sütunu doldurur, bunlar 4 onda birdir.
+$10 \times 0.04 = 0.4$ neden doğrudur? (a) 4 tane yüzde birin on kopyası, her sütunda 4 hücre. (b) Aynı 40 hücre 4 sütunu doldurur, bunlar 4 tane onda birdir.
 :::
 
-Demek ki $10 \times 0.04 = 0.4$. 4 rakamı yüzde birler basamağındaydı, şimdi onda birler basamağında. Bir basamak sola kaydı. @prop:dpl-ten-of-each de bunu söyler: 10 yüzde bir, 1 onda bir eder, yani 4 yüzde birin 10 katı 4 onda bir eder.
+Demek ki $10 \times 0.04 = 0.4$. 4 rakamı yüzde birler basamağındaydı, şimdi onda birler basamağında. Bir basamak sola kaydı. @prop:dpl-ten-of-each de bunu söyler: 10 tane yüzde bir, 1 tane onda bir eder, yani 4 tane yüzde birin 10 katı 4 tane onda bir eder.
 
 ## Rakamlar kayar, nokta yerinde kalır
 
@@ -31,17 +31,17 @@ Bir ondalık gösterimi 10 ile çarpmak için her rakamı bir basamak sola kayd�
 :::
 
 ::: proof (Neden işe yarar)
-@prop:dpl-place-worth gereğince her basamak, sağındaki basamağın 10 katı değerindedir. 10 ile çarptığımızda sayının her parçası 10 kat büyür. Böylece 3 onda bir, 3 birlik olur, 4 yüzde bir, 4 onda bir olur ve böyle devam eder: her rakam solundaki basamağa geçer. 100 ile çarpmak, önce 10 ile sonra yine 10 ile çarpmaktır, bu yüzden her rakam iki basamak kayar. 1000 ile çarpmak, 10 ile üç kez çarpmaktır, bu yüzden her rakam üç basamak kayar.
+@prop:dpl-place-worth gereğince her basamak, sağındaki basamağın 10 katı değerindedir. 10 ile çarptığımızda sayının her parçası 10 kat büyür. Böylece 3 tane onda bir, 3 birlik olur, 4 tane yüzde bir, 4 tane onda bir olur ve böyle devam eder: her rakam solundaki basamağa geçer. 100 ile çarpmak, önce 10 ile sonra yine 10 ile çarpmaktır, bu yüzden her rakam iki basamak kayar. 1000 ile çarpmak, 10 ile üç kez çarpmaktır, bu yüzden her rakam üç basamak kayar.
 :::
 
 Birçok kişinin kullandığı ifadeyle “nokta sağa kayar”. Cevap aynıdır, ama yerini değiştiren rakamlardır. Nokta her zaman birler basamağından hemen sonra gelir.
 
-::: example ex:dpl-paper-stack (Canan'ın kâğıt desteleri)
+::: example ex:dpl-paper-stack (Canan'ın kâğıt yığınları)
 Bir kâğıt 0.1 mm kalınlığındadır.
 
-- 10 kâğıt: $10 \times 0.1 = 1$. 1 rakamı onda birler basamağından birler basamağına geçer. Deste 1 mm yüksekliğindedir.
-- 100 kâğıt: $100 \times 0.1 = 10$. 1 rakamı iki basamak kayarak onlar basamağına gelir. Deste 10 mm yüksekliğindedir.
-- 1000 kâğıt: $1000 \times 0.1 = 100$. 1 rakamı üç basamak kayarak yüzler basamağına gelir. Deste 100 mm yüksekliğindedir.
+- 10 kâğıt: $10 \times 0.1 = 1$. 1 rakamı onda birler basamağından birler basamağına geçer. Yığın 1 mm yüksekliğindedir.
+- 100 kâğıt: $100 \times 0.1 = 10$. 1 rakamı iki basamak kayarak onlar basamağına gelir. Yığın 10 mm yüksekliğindedir.
+- 1000 kâğıt: $1000 \times 0.1 = 100$. 1 rakamı üç basamak kayarak yüzler basamağına gelir. Yığın 100 mm yüksekliğindedir.
 
 @fig:dpl-opening içindeki resim de bunu gösterir.
 :::
@@ -61,5 +61,5 @@ Doğal sayılar için hızlı bir yol biliyorsunuz: $25 \times 10 = 250$, yani �
 ::: check chk:dpl-times
 1. $10 \times 6.3$, $100 \times 6.3$ ve $1000 \times 6.3$ değerlerini bulun.
 2. $100 \times 0.007$ değerini bulun.
-3. Bir madenî para 1.85 mm kalınlığındadır. Bu paralardan 100 tanesinin oluşturduğu deste ne kadar yüksektir?
+3. Bir madenî para 1.85 mm kalınlığındadır. Bu paralardan 100 tanesinin oluşturduğu yığın ne kadar yüksektir?
 :::

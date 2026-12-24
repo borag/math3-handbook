@@ -26,7 +26,7 @@ Bir çarpandaki noktadan sonraki her rakam çarpımı 10 kat küçültür. Bu y�
 :::
 
 ::: proof (Neden işe yarar)
-2.3, 23 onda birdir. 1.4 ise 14 onda birdir. Onda birin onda biri yüzde birdir. @fig:dmul-area-tenths içindeki küçük kareler bunu gösterir. Böylece $2.3 \times 1.4$, $23 \times 14 = 322$ yüzde bir eder, bu da 3.22'dir. Aynı biçimde, yüzde birler çarpı onda birler binde birler verir. Bir çarpandaki noktadan sonraki her rakam, çarpımda noktadan sonra bir rakam daha verir.
+2.3, 23 tane onda birdir. 1.4 ise 14 tane onda birdir. Onda birin onda biri yüzde birdir. @fig:dmul-area-tenths içindeki küçük kareler bunu gösterir. Böylece $2.3 \times 1.4$, $23 \times 14 = 322$ tane yüzde bir eder, bu da 3.22'dir. Aynı biçimde, yüzde birler çarpı onda birler binde birler verir. Bir çarpandaki noktadan sonraki her rakam, çarpımda noktadan sonra bir rakam daha verir.
 :::
 
 Bu çarpımı bir alan modeliyle kontrol edebilirsiniz. @fig:dmul-split içinde 2.3'e 1.4'lük bir dikdörtgen dört parçaya bölünmüştür: 2'ye 1, 0.3'e 1, 2'ye 0.4 ve 0.3'e 0.4.
@@ -41,7 +41,7 @@ Dört parçanın toplamı $2 + 0.3 + 0.8 + 0.12 = 3.22$'dir. Kuralın verdiği �
 
 Bazen doğal sayı çarpımının rakamları yetmez. O zaman noktayı koymadan önce çarpımın soluna sıfırlar yazın.
 
-@fig:dmul-zeros, $0.2 \times 0.4$ çarpımını yüzlük karenin üzerinde gösteriyor. Dikdörtgende $2 \times 4 = 8$ küçük kare vardır. Bu 8 yüzde birdir, yani 0.08.
+@fig:dmul-zeros, $0.2 \times 0.4$ çarpımını yüzlük karenin üzerinde gösteriyor. Dikdörtgende $2 \times 4 = 8$ küçük kare vardır. Bu 8 tane yüzde birdir, yani 0.08.
 
 ::: figure fig:dmul-zeros {fig=s6-dmul-zeros width=0.4}
 Bir yüzlük kare. İlk 2 sütun renklidir, alttaki 4 satır taralıdır. İkisinde de olan 8 küçük kare boyanmıştır: $0.2 \times 0.4 = 0.08$.
@@ -56,7 +56,7 @@ $2.5 \times 0.4$ çarpımını bulun. Doğal sayılar olarak $25 \times 4 = 100$
 :::
 
 ::: pitfall pit:dmul-addition-rule (Toplamanın kuralı çarpmanın kuralı değildir)
-Toplamada toplamın noktadan sonraki rakam sayısı, daha uzun olan sayınınki kadardır: $0.2 + 0.4 = 0.6$. Çarpmada ise iki çarpandaki rakam sayılarını toplarsınız: $0.2 \times 0.4 = 0.08$. Bazı okurlar $0.2 \times 0.4 = 0.8$ yazar. Ama 0.8, 0.4'ün 2 katıdır ve 0.2, 2'den çok daha küçüktür.
+Toplamada toplamın noktadan sonraki rakam sayısı, daha uzun olan sayınınki kadardır: $0.2 + 0.4 = 0.6$. Çarpmada ise iki çarpandaki rakam sayılarını toplarsınız: $0.2 \times 0.4 = 0.08$. Bazı öğrenciler $0.2 \times 0.4 = 0.8$ yazar. Ama 0.8, 0.4'ün 2 katıdır ve 0.2, 2'den çok daha küçüktür.
 :::
 
 ::: check chk:dmul-count-places

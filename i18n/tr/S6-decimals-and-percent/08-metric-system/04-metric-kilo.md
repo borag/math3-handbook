@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Aynı sözcük parçaları kütle için de sığa için de işe yarar. “Kilo” bin demektir, “mili” ise binde bir demektir. Yani bir kilogram 1000 gramdır, bir kilometre 1000 metredir ve bir mililitre bir litrenin binde biridir. Sözcük parçalarını bilirseniz birimleri de bilirsiniz.
+Aynı ön ekler kütle ve sıvı ölçülerinde de kullanılır. “Kilo” bin demektir, “mili” ise binde bir demektir. Yani bir kilogram 1000 gramdır, bir kilometre 1000 metredir ve bir mililitre bir litrenin binde biridir. Ön ekleri bilirseniz birimleri de bilirsiniz.
 
-| | uzunluk | kütle | sığa |
+| | uzunluk | kütle | sıvı ölçüsü |
 | --- | --- | --- | --- |
 | bin | 1 km = 1000 m | 1 kg = 1000 g | |
 | birim | 1 m | 1 g | 1 L |
@@ -32,12 +32,12 @@ Bir torba unun kütlesi 1.5 kg'dır. Kim bir kek için 400 g kullanıyor. Geriye
 :::
 
 ::: pitfall pit:metric-kg-fifty (Noktadan sonra gramlar)
-Eren'in 1 kg 50 g elması var. Bunu 1.5 kg diye yazıyor. Ama 1.5 kg, 1 kg 500 g'dır. Bir gram, kilogramın binde biridir, bu yüzden 50 g, 0.050 kg'dır ve 5 yüzde bir basamağındadır. Doğru kütle 1.05 kg'dır. Emin olmak için önce gramı üç rakamla yazın: 1 kg 050 g, 1.050 kg'dır.
+Eren'in 1 kg 50 g elması var. Bunu 1.5 kg diye yazıyor. Ama 1.5 kg, 1 kg 500 g'dır. Bir gram, kilogramın binde biridir. Bu yüzden 50 g, 0.050 kg'dır ve 5 rakamı yüzde birler basamağındadır. Doğru kütle 1.05 kg'dır. Emin olmak için önce gramı üç rakamla yazın: 1 kg 050 g, 1.050 kg'dır.
 :::
 
-## Sığa: litre ve mililitre
+## Sıvı ölçüleri: litre ve mililitre
 
-Bir sürahinin sığası, içine aldığı sıvı miktarıdır. Büyük bir su şişesi 1.5 L alır. Bir kaşık yaklaşık 5 mL alır. @fig:metric-jug içindeki ölçü kabına bakın. Sağdaki çizgiler mililitre, soldaki çizgiler litre cinsindendir.
+Sıvı miktarını litre ve mililitre ile ölçeriz. Büyük bir su şişesi 1.5 L alır. Bir kaşık yaklaşık 5 mL alır. @fig:metric-jug içindeki ölçü kabına bakın. Sağdaki çizgiler mililitre, soldaki çizgiler litre cinsindendir.
 
 ::: figure fig:metric-jug {fig=s6-metric-jug width=0.45}
 1 L alan bir ölçü kabı. Çizgiler her 100 mL'de bir bulunur. Sağ tarafta 200 mL'den 1000 mL'ye kadar sayılar var. Sol tarafta aynı çizgilerde 0.2 L'den 1 L'ye kadar sayılar var. Su 700 mL düzeyindedir.

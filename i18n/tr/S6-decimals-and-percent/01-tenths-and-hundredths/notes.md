@@ -16,7 +16,7 @@ Her ülke ondalık noktayı nokta olarak yazmaz. Türkiye'de, Vietnam'da, Fransa
 
 ## Buradan nereye
 
-Bölüm 2'de basamak tablosu yüzde birlerden öteye, binde birlere kadar sürer ve bir sayıyı 10 ile çarptığınızda rakamların nasıl kaydığını görürsünüz. Bölüm 3, ondalık gösterimleri yüzlük kare ve sayı doğrusuyla karşılaştırır. Bölüm 4, 5 ve 6'da bunlarla hesap yaparsınız. Bölüm 7, onda birlerle ya da yüzde birlerle ondalık gösterimi olmayan $\frac{1}{3}$'e geri döner. Bölüm 9'da yüzde bir bir ad daha alır: 1 yüzde bir, %1'dir. Böylece 0.35, %35'tir.
+Bölüm 2'de basamak tablosu yüzde birlerden öteye, binde birlere kadar sürer ve bir sayıyı 10 ile çarptığınızda rakamların nasıl kaydığını görürsünüz. Bölüm 3, ondalık gösterimleri yüzlük kare ve sayı doğrusuyla karşılaştırır. Bölüm 4, 5 ve 6'da bunlarla hesap yaparsınız. Bölüm 7, onda birlerle ya da yüzde birlerle ondalık gösterimi olmayan $\frac{1}{3}$'e geri döner. Bölüm 9'da yüzde bir bir ad daha alır: 1 tane yüzde bir, %1'dir. Böylece 0.35, %35'tir.
 
 ## Çocukla birlikte okuyan yetişkin için
 

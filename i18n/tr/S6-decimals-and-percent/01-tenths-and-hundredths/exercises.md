@@ -43,7 +43,7 @@ Her ondalık gösterimi paydası 10 ya da 100 olan bir kesir ya da tam sayılı 
 :::
 
 ::: exercise exr:tenth-digit-worth {level=2}
-Her sayıda 4 rakamının değeri nedir? Bunu bir ondalık gösterim olarak ve sözcüklerle yazın. (a) 4.31 (b) 0.14 (c) 3.04 (d) 40.5
+Her sayıda 4 rakamının basamak değeri kaçtır? Bunu ondalık gösterimle yazın ve okunuşunu yazın. (a) 4.31 (b) 0.14 (c) 3.04 (d) 40.5
 :::
 
 ::: exercise exr:tenth-fraction-to-decimal {level=2}
@@ -63,7 +63,7 @@ Eren “üç tam yüzde dört” ifadesini 3.4 diye yazıyor. Ayrıca 0.05'i “
 :::
 
 ::: exercise exr:tenth-between {level=3}
-(a) 0.4 ile 0.5 arasında üç ondalık gösterim yazın. (b) 1.9 ile 2 arasında üç ondalık gösterim yazın. (c) 0.45 ile 0.46 arasında yüzde birli bir ondalık gösterim var mı? Ne düşündüğünüzü söyleyin.
+(a) 0.4 ile 0.5 arasında üç ondalık gösterim yazın. (b) 1.9 ile 2 arasında üç ondalık gösterim yazın. (c) 0.45 ile 0.46 arasında, noktadan sonra iki rakamı olan bir ondalık gösterim var mı? Ne düşündüğünüzü söyleyin.
 :::
 
 ::: exercise exr:tenth-cards {level=3}
@@ -84,7 +84,7 @@ Kim'in 1 L meyve suyu var. Eren için 0.4 L, Canan için 0.35 L döküyor. İki 
 
 ## Konuşalım
 
-- Eren'in ve Canan'ın atlayışlarının hikâyesini bir yetişkine anlatın. Atlayışları bir şerit üzerinde gösterin ve kimin kazandığını, farkın ne kadar olduğunu söyleyin.
+- Eren'in ve Canan'ın atlayışlarının hikâyesini bir yetişkine anlatın. Atlayışları bir şerit üzerinde gösterin. Hangisi kazandı, fark ne kadar?
 - 0.07'yi neden noktadan sonra 0 ile yazıyoruz? Onsuz ne olurdu?
 - Evde ya da bir dükkânda ondalık gösterimleri nerede görüyorsunuz? Üçünü iki yolla sesli okuyun.
 - 0.30, 0.3 ile aynı sayı mıdır? Bir yüzlük karede gösterin.

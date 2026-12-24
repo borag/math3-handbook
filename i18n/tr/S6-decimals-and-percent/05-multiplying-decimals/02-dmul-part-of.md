@@ -35,7 +35,7 @@ Bir ip 12 m uzunluğunda. Canan ipin 0.25'ini kesiyor. Kesilen parça kaç metre
 :::
 
 ::: proof (Neden işe yarar)
-$8 \times 0.5$ çarpımını 8'in 0.5'i olarak düşünün. 8'in 1 bütününden az olan bir miktar, 8'den küçüktür. Şimdi $8 \times 1.5$ çarpımını, $8 \times 1$ ve bir de $8 \times 0.5$ olarak düşünün; bu $8 + 4$ eder. 8'in 1 bütününden fazla olan bir miktar, 8'den büyüktür. Aynı düşünce, 8'in yerine herhangi bir sayı konduğunda da geçerlidir.
+$8 \times 0.5$ çarpımını 8'in 0.5'i olarak düşünün. 8'in tamamından daha azını alırsak sonuç 8'den küçük olur. Şimdi $8 \times 1.5$ çarpımını, $8 \times 1$ ve bir de $8 \times 0.5$ olarak düşünün; bu $8 + 4$ eder. 8'in tamamından daha fazlasını alırsak sonuç 8'den büyük olur. Aynı düşünce, 8'in yerine herhangi bir sayı konduğunda da geçerlidir.
 :::
 
 ::: pitfall pit:dmul-makes-bigger (Çarpma her zaman büyütmez)

@@ -7,19 +7,19 @@ reviewed_by: ""
 ---
 
 ::: answer chk:dpl-thousandths
-1. Onda birde 100 binde bir vardır, çünkü onda bir 10 yüzde birdir ve her yüzde bir 10 binde birdir. Bir bütünde 1000 binde bir vardır.
+1. Onda birde 100 tane binde bir vardır, çünkü onda bir 10 tane yüzde birdir ve her yüzde bir 10 tane binde birdir. Bir bütünde 1000 tane binde bir vardır.
 2. $0.209 = \frac{209}{1000}$. “Sıfır nokta iki sıfır dokuz” ya da “binde iki yüz dokuz” deriz.
-3. Hayır. 0.05, 5 yüzde birdir ve bu 50 binde bir eder. 0.005 ise yalnızca 5 binde birdir. Yani 0.05 daha büyüktür.
+3. Hayır. 0.05, 5 tane yüzde birdir ve bu 50 tane binde bir eder. 0.005 ise yalnızca 5 tane binde birdir. Yani 0.05 daha büyüktür.
 :::
 
 ::: answer chk:dpl-places
-1. 6'nın değeri 6 yüzde birdir, yani 0.06. 3'ün değeri 3 binde birdir, yani 0.003.
+1. 6'nın basamak değeri 6 tane yüzde birdir, yani 0.06. 3'ün basamak değeri 3 tane binde birdir, yani 0.003.
 2. 8.04'ün 2, 0.5'in 1, 12.300'ün 3 ondalık basamağı vardır.
 3. $7.026 = \frac{7026}{1000}$.
 :::
 
 ::: answer chk:dpl-zeros
-1. 0.40 ve 0.400, 0.4 ile aynıdır. 0.04, 4 yüzde birdir ve 4.0, 4'tür.
+1. 0.40 ve 0.400, 0.4 ile aynıdır. 0.04, 4 tane yüzde birdir ve 4.0, 4'tür.
 2. $9.506 = 9 + 0.5 + 0.006 = 9 + \frac{5}{10} + \frac{6}{1000}$.
 3. 30.106.
 :::
@@ -27,7 +27,7 @@ reviewed_by: ""
 ::: answer chk:dpl-times
 1. 63, 630 ve 6300.
 2. 0.7. 7, binde birlerden onda birlere doğru iki basamak kayar.
-3. $100 \times 1.85 = 185$, yani destenin yüksekliği 185 mm'dir.
+3. $100 \times 1.85 = 185$, yani yığının yüksekliği 185 mm'dir.
 :::
 
 ::: answer chk:dpl-divide
@@ -41,11 +41,11 @@ A 0.62, B 0.68'dir. C 2.403, D 2.409'dur.
 :::
 
 ::: solution exr:dpl-blocks
-1 bütün, 3 onda bir, 0 yüzde bir ve 4 binde bir: 1.304.
+1 bütün, 3 tane onda bir, 0 tane yüzde bir ve 4 tane binde bir: 1.304.
 :::
 
 ::: solution exr:dpl-digit-worth
-(a) 4, 4 birliktir; 5, 5 onda birdir; 8, 8 yüzde birdir; 6, 6 binde birdir. (b) 7, 7 onluktur; ilk 0 birler basamağını tutar; 4, 4 onda birdir; ikinci 0 yüzde birler basamağını tutar; 9, 9 binde birdir.
+(a) 4, 4 birliktir; 5, 5 tane onda birdir; 8, 8 tane yüzde birdir; 6, 6 tane binde birdir. (b) 7, 7 onluktur; ilk 0 birler basamağını tutar; 4, 4 tane onda birdir; ikinci 0 yüzde birler basamağını tutar; 9, 9 tane binde birdir.
 :::
 
 ::: solution exr:dpl-fractions
@@ -65,7 +65,7 @@ A 0.62, B 0.68'dir. C 2.403, D 2.409'dur.
 :::
 
 ::: solution exr:dpl-same
-0.70, 0.700, $\frac{7}{10}$ ve $\frac{700}{1000}$, 0.7 ile aynıdır. Bir ondalık gösterimin sonundaki sıfırlar onu değiştirmez ve $\frac{700}{1000} = \frac{7}{10}$. Ama 0.07, 7 yüzde birdir ve $\frac{70}{1000} = \frac{7}{100} = 0.07$ de aynı sayıdır. İkisi de 0.7'den küçüktür.
+0.70, 0.700, $\frac{7}{10}$ ve $\frac{700}{1000}$, 0.7 ile aynıdır. Bir ondalık gösterimin sonundaki sıfırlar onu değiştirmez ve $\frac{700}{1000} = \frac{7}{10}$. Ama 0.07, 7 tane yüzde birdir ve $\frac{70}{1000} = \frac{7}{100} = 0.07$ de aynı sayıdır. İkisi de 0.7'den küçüktür.
 :::
 
 ::: solution exr:dpl-missing
@@ -113,7 +113,7 @@ Basamakları sayın. $\times 1000$ her rakamı 3 basamak sola kaydırır. $\div 
 :::
 
 ::: hint exr:dpl-secret
-Geriye doğru çalışın. Önce 1000'e bölmeyi geri alın, sonra 100 ile çarpmayı geri alın.
+Geriye doğru çalışın. Önce 1000'e bölmenin, sonra 100 ile çarpmanın ters işlemini yapın.
 :::
 
 ::: solution exr:dpl-secret

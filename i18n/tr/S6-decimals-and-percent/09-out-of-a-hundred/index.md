@@ -12,7 +12,7 @@ Eren, Canan ve Kim'in sınıfının yeni bir okul bahçesi var. Öğretmen bahç
 100 eşit parsele bölünmüş okul bahçesi. 35 domates parseli boyalı, 20 fasulye parseli taralı, diğer 45 parselde çiçek var.
 :::
 
-Canan plana bakar. “Her parsel bahçenin yüzde biri,” der. “O hâlde domatesler bahçenin 35 yüzde birini alıyor, yani 0.35.” Öğretmen gülümser. “Evet. 35 yüzde birin bir adı daha var. Ona yüzde 35 denir ve %35 diye yazılır.”
+Canan plana bakar. “Her parsel bahçenin yüzde biri,” der. “O hâlde domatesler bahçenin 35 tane yüzde birini alıyor, yani 0.35.” Öğretmen gülümser. “Evet. 35 tane yüzde birin bir adı daha var. Ona yüzde 35 denir ve %35 diye yazılır.”
 
 Eren yüzde sözcüğünü bir toprak torbasında, bir telefonun bataryasında ve bir dükkândaki tabelada bulur. “Hep yüzde birler mi?” diye sorar. Bu bölümde yüzdenin ne olduğunu, bir kesir ve bir ondalık gösterimle nasıl aynı olduğunu ve bir yüzdenin neden 100'den büyük olabileceğini öğreneceksiniz.
 

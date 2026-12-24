@@ -20,7 +20,7 @@ reviewed_by: ""
 
 ::: answer chk:pcent-more
 1. $\%140 = 1.4$ ve $\%300 = 3$.
-2. 1.25, 125 yüzde birdir, yani %125'tir. 2.6, 260 yüzde birdir, yani %260'tır.
+2. 1.25, 125 tane yüzde birdir, yani %125'tir. 2.6, 260 tane yüzde birdir, yani %260'tır.
 3. Hayır. Evcil hayvanı olan çocuklar sınıfın bir parçasıdır ve bir bütünün parçası %100'ü geçemez. Evet. Hedef bütün şişeler değildir, bu yüzden sınıf hedeften fazla şişe toplayabilir.
 :::
 
@@ -74,7 +74,7 @@ Yüzde olarak sayılar %40, %35, %50, %9 ve %30'dur. Sıralı hâli: 0.09, $\fra
 :::
 
 ::: solution exr:pcent-books
-A sınıfı hedefin 160 yüzde birini okur: %160 ya da 1.6. B sınıfı hedefin 85 yüzde birini okur: %85 ya da 0.85. A sınıfı hedefi geçer, çünkü %160, %100'den fazladır.
+A sınıfı hedefin 160 tane yüzde birini okur: %160 ya da 1.6. B sınıfı hedefin 85 tane yüzde birini okur: %85 ya da 0.85. A sınıfı hedefi geçer, çünkü %160, %100'den fazladır.
 :::
 
 ::: solution exr:pcent-cards

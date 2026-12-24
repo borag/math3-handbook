@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Eren'in boyu 1.32 m, 132 cm ya da 1320 mm'dir. Birimi değiştirdiğimizde uzunluk aynı kalır ama sayı değişir. Bu kısımda sayının nasıl değiştiğini ve nedenini öğreneceksiniz.
 
-## Küçük birim, daha çok sayıda
+## Birim küçülünce sayı büyür
 
 Metre uzundur, santimetre kısadır. Bu yüzden bir uzunluk için metreden daha çok santimetre gerekir. Bir metre 100 cm'dir, yani her metre 100 santimetre verir. İki metre $2 \times 100 = 200$ cm verir, 1.32 m ise $1.32 \times 100 = 132$ cm verir.
 
@@ -23,7 +23,7 @@ Bir ölçüyü 10, 100 ya da 1000 kat daha küçük bir birime çevirmek için s
 :::
 
 ::: proof (Neden işe yarar)
-Metreden santimetreye geçişi ele alalım. Her metre 100 cm'dir. Bu yüzden $n$ metrelik bir uzunluk, 100 cm'lik $n$ gruptur, yani $n \times 100$ cm'dir. Bu, $n$ bir ondalık gösterim olduğunda da doğrudur: 0.01 m, 1 cm'dir, yani metrenin her yüzde biri 1 cm verir. @fig:metric-move, 2.45 m'yi basamak tablosunda gösteriyor. 2 m, 200 cm verir; metrenin 4 onda biri 40 cm verir; metrenin 5 yüzde biri 5 cm verir. Böylece her rakam iki basamak sola kayar: 2.45 m, 245 cm'dir. Geri dönmek için, her santimetre $\frac{1}{100}$ m'dir, yani 245 cm, $245 \div 100 = 2.45$ m'dir. Diğer birimler de aynı biçimde işler.
+Metreden santimetreye geçişi ele alalım. Her metre 100 cm'dir. Bu yüzden $n$ metrelik bir uzunluk, 100 cm'lik $n$ gruptur, yani $n \times 100$ cm'dir. Bu, $n$ bir ondalık gösterim olduğunda da doğrudur: 0.01 m, 1 cm'dir, yani metrenin her yüzde biri 1 cm verir. @fig:metric-move, 2.45 m'yi basamak tablosunda gösteriyor. 2 m, 200 cm verir; metrenin 4 tane onda biri 40 cm verir; metrenin 5 tane yüzde biri 5 cm verir. Böylece her rakam iki basamak sola kayar: 2.45 m, 245 cm'dir. Geri dönmek için, her santimetre $\frac{1}{100}$ m'dir, yani 245 cm, $245 \div 100 = 2.45$ m'dir. Diğer birimler de aynı biçimde işler.
 :::
 
 ::: figure fig:metric-move {fig=s6-metric-move width=0.9}

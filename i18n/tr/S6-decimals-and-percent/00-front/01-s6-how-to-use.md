@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap ondalık gösterimler ve yüzde hakkındadır. Ondalık gösterim, bir kesri nokta ile yazmanın bir yoludur. Örneğin bir yarım 0.5, iki tam dörtte üç ise 2.75 olarak yazılır. Ondalık gösterimleri bir cetvelde, bir terazide, bir yarışı süreleyen saatte ve 1.5 L'lik bir süt şişesinde görürsünüz. Yüzde, 100 üzerinden yazılan bir kesirdir. Örneğin %50, bir yarımdır. Yüzdeleri bir sınav puanında, bir indirim tabelasında ve bir telefonun bataryasında görürsünüz.
+Bu kitap ondalık gösterimler ve yüzde hakkındadır. Ondalık gösterim, bir kesri nokta ile yazmanın bir yoludur. Örneğin bir yarım 0.5, iki tam dörtte üç ise 2.75 olarak yazılır. Ondalık gösterimleri cetvelde, terazide, kronometrede ve 1.5 L'lik bir süt şişesinde görürsünüz. Yüzde, 100 üzerinden yazılan bir kesirdir. Örneğin %50, bir yarımdır. Yüzdeleri bir sınav puanında, bir indirim tabelasında ve bir telefonun bataryasında görürsünüz.
 
-Bu kitabı tek başınıza okuyabilirsiniz. Her sayfada sorular vardır ve cevaplar kitabın içindedir, böylece kendi işinizi kontrol edebilirsiniz. Kitabı bir arkadaşınızla da okuyun: birbirinize bir resmi anlatın ve oyunları birlikte oynayın.
+Bu kitabı tek başınıza okuyabilirsiniz. Her sayfada sorular vardır ve cevaplar kitabın içindedir, böylece yaptıklarınızı kendiniz kontrol edebilirsiniz. Kitabı bir arkadaşınızla da okuyun: birbirinize bir resmi anlatın ve oyunları birlikte oynayın.
 
-Bu kitabın bazı okuyucuları yetişkindir. Belki hesap makinesi kullanabiliyorsunuz ama 10 ile çarptığınızda noktanın neden yer değiştirdiğini bilmiyorsunuz. Belki 0.25 ile 0.3 yan yana durunca hâlâ size tuhaf geliyor. Bu kitap sizin için de yazıldı. Çocuklar için yazılmış metni olduğu gibi okuyun: her kural bir resimden çıkar ve gerekçe o resimdir. Aileler ve öğretmenler için yazılmış not (@sec:s6-for-parents) kitabın planı hakkında daha fazla bilgi verir.
+Bu kitabın bazı okuyucuları yetişkindir. Belki hesap makinesi kullanabiliyorsunuz ama 10 ile çarptığınızda noktanın neden yer değiştirdiğini bilmiyorsunuz. Belki 0.25 ile 0.3 yan yana durunca hâlâ size tuhaf geliyor. Bu kitap sizin için de yazıldı. Çocuklar için yazılmış metni olduğu gibi okuyun: her kural bir resme dayanır ve o resim, kuralın nedenini gösterir. Aileler ve öğretmenler için yazılmış not (@sec:s6-for-parents) kitabın planı hakkında daha fazla bilgi verir.
 
 ## Neden okumalı
 
@@ -23,7 +23,7 @@ Kitabı bitirdiğinizde ondalık gösterimleri toplayabilir, çıkarabilir, çar
 Kesirler (S5) kitabında bir kesri üç resimde görmeyi öğrendiniz. Bu kitap da üç resim kullanır. @fig:s6-front-pictures aynı ondalık gösterimi, 0.35'i, her birinde gösteriyor.
 
 ::: figure fig:s6-front-pictures {fig=s6-front-pictures width=1}
-0.35 ondalık gösterimi üç resimde. (a) 100 eşit hücreye bölünmüş bir kare ve boyalı 35 hücre: 3 tam sütun ve 5 hücre daha. (b) 0 birlik, 3 onda bir ve 5 yüzde bir gösteren bir basamak tablosu. Birler basamağından sonra bir nokta var. (c) 0'dan 1'e kadar onda birlere bölünmüş bir sayı doğrusu. 0.35 noktası, 0.3 ile 0.4'ün tam ortasındadır.
+0.35 ondalık gösterimi üç resimde. (a) 100 eşit hücreye bölünmüş bir kare ve boyalı 35 hücre: 3 tam sütun ve 5 hücre daha. (b) 0 birlik, 3 tane onda bir ve 5 tane yüzde bir gösteren bir basamak tablosu. Birler basamağından sonra bir nokta var. (c) 0'dan 1'e kadar onda birlere bölünmüş bir sayı doğrusu. 0.35 noktası, 0.3 ile 0.4'ün tam ortasındadır.
 :::
 
 - Yüzlük kare bütündür. Bir sütun bütünün onda biri, bir küçük hücre ise yüzde biridir. Boyalı parçaları sayabilirsiniz.

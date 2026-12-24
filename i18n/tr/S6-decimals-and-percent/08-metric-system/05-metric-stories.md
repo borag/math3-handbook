@@ -54,7 +54,7 @@ Oyun için sekiz kart: 0.5 m, 0.35 kg, 2.5 L, 1200 m, 350 g, 50 cm, 2500 mL ve 1
 4. Göstermiyorsa kartları yeniden yüzü aşağı çevirin. Sıra bir sonraki oyuncuya geçer.
 5. Bütün kartlar bittiğinde en çok çifti olan oyuncu kazanır.
 
-Oyunu zorlaştırmak için 1.005 km ile 1005 m ya da 0.08 m ile 8 cm gibi üç basamaklı kartlar kullanın.
+Oyunu zorlaştırmak için 1.005 km ile 1005 m ya da 0.08 m ile 8 cm gibi kart çiftleri kullanın.
 
 ::: check chk:metric-stories
 1. Bir tahta 2.4 m uzunluğunda. Eren tahtadan 65 cm'lik bir parça kesiyor. Kalan parça ne kadar uzun?

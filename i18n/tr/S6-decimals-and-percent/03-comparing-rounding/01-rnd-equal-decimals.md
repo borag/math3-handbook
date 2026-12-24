@@ -10,7 +10,7 @@ Bölüm 2'de bir ondalık gösterimin sonundaki sıfırın sayıyı değiştirme
 
 ## Aynı parça, iki ad
 
-@fig:rnd-same-squares içindeki resimlere bakın. Her kare bir bütündür. (a) karesi 10 sütuna bölünmüştür ve 3 sütun boyanmıştır. Boyalı parça 3 onda birdir, yani 0.3'tür. (b) karesi 100 hücreye bölünmüştür ve 30 hücre boyanmıştır. Boyalı parça 30 yüzde birdir, yani 0.30'dur.
+@fig:rnd-same-squares içindeki resimlere bakın. Her kare bir bütündür. (a) karesi 10 sütuna bölünmüştür ve 3 sütun boyanmıştır. Boyalı parça 3 tane onda birdir, yani 0.3'tür. (b) karesi 100 hücreye bölünmüştür ve 30 hücre boyanmıştır. Boyalı parça 30 tane yüzde birdir, yani 0.30'dur.
 
 ::: figure fig:rnd-same-squares {fig=s6-rnd-same-squares width=0.75}
 Aynı büyüklükte iki kare. (a) 10 sütun, 3 sütun boyalı: 0.3. (b) 100 hücre, 30 hücre boyalı: 0.30. Boyalı parçalar aynıdır.
@@ -39,11 +39,11 @@ Ondalık gösterimi kesir olarak yazın. Örneğin $0.3 = \frac{3}{10}$ ve $0.30
 :::
 
 ::: example ex:rnd-same-mass (Bir kütle için iki etiket)
-Bir un paketinin etiketinde 1.5 kg yazıyor. Kim paketi bir teraziye koyuyor ve terazi 1.50 kg gösteriyor. Etiket yanlış mı? Hayır. 1.50, 150 yüzde birdir. 1.5 ise 15 onda birdir ve bu da 150 yüzde bire eşittir. Birçok terazi iki ondalık basamak gösterir, bu yüzden sona bir 0 yazar.
+Bir un paketinin etiketinde 1.5 kg yazıyor. Kim paketi bir teraziye koyuyor ve terazi 1.50 kg gösteriyor. Etiket yanlış mı? Hayır. 1.50, 150 tane yüzde birdir. 1.5 ise 15 tane onda birdir ve bu da 150 tane yüzde bire eşittir. Birçok terazi iki ondalık basamak gösterir, bu yüzden sona bir 0 yazar.
 :::
 
 ::: pitfall pit:rnd-middle-zero (Yalnızca sondaki sıfır)
-Eren, “sıfır sayıyı değiştirmez” diyerek 0.35 ve 0.305 sayılarının denk ondalık gösterimler olduğunu söylüyor. Ama 0.305 içindeki sıfır sonda değildir. Yüzde birler basamağındadır ve 5'i binde birler basamağına iter. $0.35 = 0.350$, 350 binde birdir. 0.305 ise 305 binde birdir. Ayrıca bir doğal sayının sonundaki sıfır sayıyı değiştirir: 3 ve 30 eşit değildir. Sayıyı aynı tutan yalnızca noktadan sonra, sondaki sıfırdır.
+Eren, “sıfır sayıyı değiştirmez” diyerek 0.35 ve 0.305 sayılarının denk ondalık gösterimler olduğunu söylüyor. Ama 0.305 içindeki sıfır sonda değildir. Yüzde birler basamağındadır ve 5'i binde birler basamağına iter. $0.35 = 0.350$, 350 tane binde birdir. 0.305 ise 305 tane binde birdir. Ayrıca bir doğal sayının sonundaki sıfır sayıyı değiştirir: 3 ve 30 eşit değildir. Sayıyı aynı tutan yalnızca noktadan sonra, sondaki sıfırdır.
 :::
 
 ::: check chk:rnd-equal

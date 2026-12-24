@@ -14,7 +14,7 @@ Canan ile Eren, okul bahçesinin köşesine küçük bir tarh yapıyor. Tarh 0.6
 
 Eren iki uzunluğu çarpıyor. “$6 \times 4 = 24$” diyor, “yani alan 2.4 metrekare.” Canan resme bakıyor. “Bu doğru olamaz. Tarh, 1 m'ye 1 m'lik karenin içinde kalıyor ve o karenin alanı 1 metrekare. Demek ki tarhın alanı 1 metrekareden az.”
 
-Canan tarhtaki küçük kareleri sayıyor: dörder küçük karelik 6 sütun, yani 24 küçük kare. Her küçük kare, büyük karenin yüzde biridir. Bu yüzden alan bir metrekarenin 24 yüzde biri, yani $0.24\ \text{m}^2$ olur. Eren'in rakamları doğruydu ama noktayı yanlış yere koydu. Bu bölümde ondalık gösterimleri çarparken noktanın nereye gittiğini ve nedenini öğreneceksiniz.
+Canan tarhtaki küçük kareleri sayıyor: dörder küçük karelik 6 sütun, yani 24 küçük kare. Her küçük kare, büyük karenin yüzde biridir. Bu yüzden alan bir metrekarenin 24 tane yüzde biri, yani $0.24\ \text{m}^2$ olur. Eren'in rakamları doğruydu ama noktayı yanlış yere koydu. Bu bölümde ondalık gösterimleri çarparken noktanın nereye gittiğini ve nedenini öğreneceksiniz.
 
 ## Hedefler
 
@@ -29,7 +29,7 @@ Bu bölümde şunları öğreneceksiniz:
 
 ## Başlamadan önce
 
-Doğal sayıları alt alta çarpabilirsiniz, iki basamaklı bir sayıyla çarpmayı da. Bir dikdörtgenin alanının uzunluğu ile genişliğinin çarpımı olduğunu biliyorsunuz. Bu kitabın Bölüm 1'den Bölüm 4'e kadar olan kısmından onda birleri, yüzde birleri ve binde birleri okuyabilir, bir ondalık gösterimi doğal sayıya yuvarlayabilir ve ondalık gösterimleri toplayabilirsiniz.
+Doğal sayıları alt alta çarpabilirsiniz. İki basamaklı bir sayıyla çarpmayı da biliyorsunuz. Bir dikdörtgenin alanının uzunluğu ile genişliğinin çarpımı olduğunu biliyorsunuz. Bu kitabın ilk dört bölümünü okuduğunuz için onda birleri, yüzde birleri ve binde birleri okuyabilir, bir ondalık gösterimi doğal sayıya yuvarlayabilir ve ondalık gösterimleri toplayabilirsiniz.
 
 ::: note {for=parents}
 Bu bölümdeki iki fikir çoğu çocuk için yenidir. Birincisi, bir çarpımın çarpanlarından birinden küçük olabilmesidir: $0.5 \times 8$, 8'in yarısıdır. Çoğu çocuk, doğal sayılarda böyle olduğu için “çarpma büyütür” sanır. İkincisi noktanın yeridir. “Noktadan sonraki rakamları sayın” kuralı kolay uygulanır ama nedenini görmeyen çocuk onu çok geçmeden toplama kuralıyla karıştırır. Yüzlük kare üzerindeki alan modeli nedeni gösterir: bir onda birin onda biri, bir yüzde birdir. Her çarpımdan önce çocuktan bir tahmin isteyin.

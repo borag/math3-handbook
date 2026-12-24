@@ -7,14 +7,14 @@ reviewed_by: ""
 ---
 
 ::: answer chk:ddiv-sharing
-1. $0.9 \div 3 = 0.3$, çünkü 3'e paylaştırılan 9 onda bir, 3 onda birdir. $0.12 \div 4 = 0.03$, çünkü 4'e paylaştırılan 12 yüzde bir, 3 yüzde birdir.
-2. $6.4 \div 4 = 1.6$. Her paya 1 birlik düşer ve 2 birlik kalır. 2 birliği 20 onda bire bozun. 4 onda birle birlikte 24 onda bir olur ve $24 \div 4 = 6$ onda birdir.
+1. $0.9 \div 3 = 0.3$, çünkü 3'e paylaştırılan 9 tane onda bir, 3 tane onda birdir. $0.12 \div 4 = 0.03$, çünkü 4'e paylaştırılan 12 tane yüzde bir, 3 tane yüzde birdir.
+2. $6.4 \div 4 = 1.6$. Her paya 1 birlik düşer ve 2 birlik kalır. 2 birliği 20 tane onda bire bozun. 4 tane onda birle birlikte 24 tane onda bir olur ve $24 \div 4 = 6$ tane onda birdir.
 3. $9.45 \div 5 = 1.89$. Kontrol edin: $5 \times 1.89 = 9.45$.
 :::
 
 ::: answer chk:ddiv-past-point
 1. $5 \div 4 = 1.25$ ve $3 \div 8 = 0.375$.
-2. Eren, kalan 1'i noktadan sonra yazmış. $11 \div 2 = 5$, kalan 1'dir. 1 birlik 10 onda birdir ve bundan 5 onda bir çıkar. Yani $11 \div 2 = 5.5$. Kontrol edin: $2 \times 5.5 = 11$.
+2. Eren, kalan 1'i noktadan sonra yazmış. $11 \div 2 = 5$, kalan 1'dir. 1 birlik 10 tane onda birdir ve bundan 5 tane onda bir çıkar. Yani $11 \div 2 = 5.5$. Kontrol edin: $2 \times 5.5 = 11$.
 3. $\frac{9}{20} = \frac{45}{100} = 0.45$ ve $\frac{5}{8} = 5 \div 8 = 0.625$.
 :::
 
@@ -37,15 +37,15 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ddiv-share
-(a) 2'ye paylaştırılan 8 onda bir, 4 onda birdir: 0.4. (b) 5'e paylaştırılan 15 yüzde bir, 3 yüzde birdir: 0.03. (c) 3'e paylaştırılan 24 onda bir, 8 onda birdir: 0.8. (d) 6'ya paylaştırılan 36 binde bir, 6 binde birdir: 0.006.
+(a) 2'ye paylaştırılan 8 tane onda bir, 4 tane onda birdir: 0.4. (b) 5'e paylaştırılan 15 tane yüzde bir, 3 tane yüzde birdir: 0.03. (c) 3'e paylaştırılan 24 tane onda bir, 8 tane onda birdir: 0.8. (d) 6'ya paylaştırılan 36 tane binde bir, 6 tane binde birdir: 0.006.
 :::
 
 ::: solution exr:ddiv-long
-(a) 2.1, çünkü $4 \times 2.1 = 8.4$. (b) 1.35, çünkü $5 \times 1.35 = 6.75$. (c) 3.04, çünkü $3 \times 3.04 = 9.12$. 0 onda biri kaybetmeyin.
+(a) 2.1, çünkü $4 \times 2.1 = 8.4$. (b) 1.35, çünkü $5 \times 1.35 = 6.75$. (c) 3.04, çünkü $3 \times 3.04 = 9.12$. 0 tane onda biri kaybetmeyin.
 :::
 
 ::: solution exr:ddiv-past
-(a) 4.5 (b) 0.75 (c) 1.625. (c) için, 13'ü 8'e bölünce 1 çıkar, kalan 5'tir. Sonra 50 onda bir, 6 onda bir verir ve 2 onda bir kalır. 20 yüzde bir, 2 yüzde bir verir ve 4 yüzde bir kalır. 40 binde bir, 5 binde bir verir.
+(a) 4.5 (b) 0.75 (c) 1.625. (c) için, 13'ü 8'e bölünce 1 çıkar, kalan 5'tir. Sonra 50 tane onda bir, 6 tane onda bir verir ve 2 tane onda bir kalır. 20 tane yüzde bir, 2 tane yüzde bir verir ve 4 tane yüzde bir kalır. 40 tane binde bir, 5 tane binde bir verir.
 :::
 
 ::: solution exr:ddiv-lines
@@ -53,7 +53,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ddiv-same-unit
-(a) 9 onda biri 3 onda bire bölün: 3. (b) 48 yüzde biri 6 yüzde bire bölün: 8. (c) 70 yüzde biri 7 yüzde bire bölün: 10.
+(a) 9 tane onda biri 3 tane onda bire bölün: 3. (b) 48 tane yüzde biri 6 tane yüzde bire bölün: 8. (c) 70 tane yüzde biri 7 tane yüzde bire bölün: 10.
 :::
 
 ::: solution exr:ddiv-fractions
@@ -77,7 +77,7 @@ $12.6 \div 0.7 = 126 \div 7 = 18$ parça. Kontrol edin: $18 \times 0.7 = 12.6$.
 :::
 
 ::: solution exr:ddiv-errors
-(a) Kalan 1, 0.1 diye yazılmış. $7 \div 2 = 3.5$. (b) 0 onda bir kaybolmuş. $6.24 \div 3 = 2.08$. (c) Cevap 2.5'ten büyük olmalıdır, çünkü 0.5, 1'den küçüktür. $2.5 \div 0.5 = 25 \div 5 = 5$.
+(a) Kalan 1, 0.1 diye yazılmış. $7 \div 2 = 3.5$. (b) 0 tane onda bir kaybolmuş. $6.24 \div 3 = 2.08$. (c) Cevap 2.5'ten büyük olmalıdır, çünkü 0.5, 1'den küçüktür. $2.5 \div 0.5 = 25 \div 5 = 5$.
 :::
 
 ::: solution exr:ddiv-estimate
@@ -85,7 +85,7 @@ $12.6 \div 0.7 = 126 \div 7 = 18$ parça. Kontrol edin: $18 \times 0.7 = 12.6$.
 :::
 
 ::: hint exr:ddiv-missing
-Çarpmayla kontrolü kullanın. (a) için eksik sayı $15 \times 0.4$'tür. (c) için 0.12'nin içinde kaç tane 40 vardır?
+Çarpmayla kontrolü kullanın. (a) için eksik sayı $15 \times 0.4$'tür. (c) için 40'ı hangi sayıyla çarparsak 0.12 eder?
 :::
 
 ::: solution exr:ddiv-missing

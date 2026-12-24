@@ -10,15 +10,15 @@ Bölüm 1'de bir bütünü 10 eşit parçaya böldünüz: onda birler. Sonra her
 
 ## Sayı doğrusuna daha yakından bakış
 
-@fig:dpl-zoom içindeki resme bakın. Üstteki doğru 0'dan 1'e onda birlerle ilerler. 0.3 ile 0.4 arasındaki parça boyalıdır. Ortadaki doğru bu parçayı büyütür, böylece daha fazlasını görebiliriz. Bu parça 10 yüzde bire bölünmüştür: 0.31, 0.32 diye 0.39'a kadar gider. Sonra 0.34 ile 0.35 arasındaki parça alttaki doğruda yeniden büyütülür. O da 10 eşit parçaya bölünmüştür.
+@fig:dpl-zoom içindeki resme bakın. Üstteki doğru 0'dan 1'e onda birlerle ilerler. 0.3 ile 0.4 arasındaki parça boyalıdır. Ortadaki doğru bu parçayı büyütür, böylece daha fazlasını görebiliriz. Bu parça 10 tane yüzde bire bölünmüştür: 0.31, 0.32 diye 0.39'a kadar gider. Sonra 0.34 ile 0.35 arasındaki parça alttaki doğruda yeniden büyütülür. O da 10 eşit parçaya bölünmüştür.
 
 ::: figure fig:dpl-zoom {fig=s6-dpl-zoom width=1}
 Üç sayı doğrusu. Üstteki doğru 0'dan 1'e onda birlerle ilerler. Ortadaki doğru 0.3 ile 0.4 arasındaki parçayı büyütür ve yüzde birlere böler. Alttaki doğru 0.34 ile 0.35 arasındaki parçayı büyütür ve binde birlere böler. Nokta 0.347 üzerindedir.
 :::
 
-Bir yüzde biri 10 eşit parçaya böldüğümüzde her parça bir **binde bir**dir. Binde bir, bir bütünün $\frac{1}{1000}$'idir, çünkü 100 yüzde bir, bir bütün eder ve her birinde 10 binde bir vardır: $100 \times 10 = 1000$. Binde biri 0.001 diye yazarız. 1, noktadan sonraki üçüncü basamaktadır.
+Bir yüzde biri 10 eşit parçaya böldüğümüzde her parça bir **binde bir**dir. Binde bir, bir bütünün $\frac{1}{1000}$'idir, çünkü 100 tane yüzde bir, bir bütün eder ve her birinde 10 tane binde bir vardır: $100 \times 10 = 1000$. Binde biri 0.001 diye yazarız. 1, noktadan sonraki üçüncü basamaktadır.
 
-Alttaki doğrudaki nokta 0.34'ten sonra 7 adım ileridedir. Her adım bir binde birdir, bu yüzden nokta 0.347 üzerindedir. Bunu “sıfır nokta üç dört yedi” diye okuruz. Ne olduğunu da söyleyebiliriz: 347 binde bir ya da $\frac{347}{1000}$.
+Alttaki doğrudaki nokta 0.34'ten sonra 7 adım ileridedir. Her adım bir binde birdir, bu yüzden nokta 0.347 üzerindedir. Bunu “sıfır nokta üç dört yedi” diye okuruz. Ne olduğunu da söyleyebiliriz: 347 tane binde bir ya da $\frac{347}{1000}$.
 
 ## Bloklarla binde birler
 
@@ -35,7 +35,7 @@ Büyük küpün bir bütün olduğu onluk taban blokları. Plaka onda bir, çubu
 Büyük küpte 1000 küçük küp vardır, bu yüzden bir küçük küp büyük küpün binde biridir.
 
 ::: proposition prop:dpl-ten-of-each (Bir basamağın on tanesi sonraki basamağın bir tanesini oluşturur)
-10 binde bir, 1 yüzde bir eder. 10 yüzde bir, 1 onda bir eder. 10 onda bir, 1 bütün eder.
+10 tane binde bir, 1 tane yüzde bir eder. 10 tane yüzde bir, 1 tane onda bir eder. 10 tane onda bir, 1 bütün eder.
 $$10 \times 0.001 = 0.01, \qquad 10 \times 0.01 = 0.1, \qquad 10 \times 0.1 = 1.$$
 :::
 
@@ -43,10 +43,10 @@ $$10 \times 0.001 = 0.01, \qquad 10 \times 0.01 = 0.1, \qquad 10 \times 0.1 = 1.
 Bir sonraki daha küçük parçayı elde etmek için her parça 10 eşit parçaya bölünür. @fig:dpl-blocks içinde 10 küçük küp bir çubuğu, 10 çubuk bir plakayı ve 10 plaka büyük küpü doldurur. Kesirlerle: $10 \times \frac{1}{1000} = \frac{10}{1000} = \frac{1}{100}$, çünkü payı ve paydayı 10'a bölebiliriz (S5, Bölüm 3). Öbür iki eşitlik de aynı biçimde gösterilir.
 :::
 
-Demek ki 1 bütün, 10 onda bir ya da 100 yüzde bir ya da 1000 binde birdir. Bir yüzde bir, 10 binde birdir. Bir onda bir, 100 binde birdir.
+Demek ki 1 bütün, 10 tane onda bir ya da 100 tane yüzde bir ya da 1000 tane binde birdir. Bir yüzde bir, 10 tane binde birdir. Bir onda bir, 100 tane binde birdir.
 
 ::: example ex:dpl-read-thousandths (Bir ondalık gösterimi binde birlerle okuyun)
-0.064'ü kesir olarak ve sözcüklerle yazın. 6, yüzde birler basamağında, 4 ise binde birler basamağındadır. 6 yüzde bir, 60 binde bir eder, bu yüzden 0.064, 64 binde bir ya da $\frac{64}{1000}$'tür. Sözcüklerle: “sıfır nokta sıfır altı dört” ya da “binde altmış dört”.
+0.064'ü kesir olarak yazın ve okunuşunu yazın. 6, yüzde birler basamağında, 4 ise binde birler basamağındadır. 6 tane yüzde bir, 60 tane binde bir eder, bu yüzden 0.064, 64 tane binde bir ya da $\frac{64}{1000}$'tür. Okunuşu: “sıfır nokta sıfır altı dört” ya da “binde altmış dört”.
 :::
 
 ::: example ex:dpl-measure-mm (Bir metrenin binde biri)
@@ -59,6 +59,6 @@ Bir metrede 1000 milimetre vardır, bu yüzden 1 mm bir metrenin binde biridir. 
 
 ::: check chk:dpl-thousandths
 1. Bir onda birde kaç binde bir vardır? Bir bütünde kaç tane vardır?
-2. 0.209'u kesir olarak yazın ve sözcüklerle söyleyin.
+2. 0.209'u kesir olarak yazın ve okuyun.
 3. Eren, “binde bir” sözcüğü “yüzde bir” sözcüğünden daha büyük olduğu için 0.005'in 0.05'ten fazla olduğunu söylüyor. Haklı mı? Nedenini söyleyin.
 :::

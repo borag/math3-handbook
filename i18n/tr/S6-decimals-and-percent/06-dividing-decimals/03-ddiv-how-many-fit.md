@@ -22,17 +22,17 @@ Bu, S5, Bölüm 10'daki sorunun aynısıdır: 3'ün içinde kaç tane yarım var
 
 ## Onda birleri onda birlere bölmek
 
-0.6'nın içinde kaç tane 0.2 vardır? Onda birler cinsinden soru şudur: 6 onda birin içinde kaç tane 2 onda bir vardır? Cevap 3'tür, çünkü $6 \div 2 = 3$. Demek ki $0.6 \div 0.2 = 3$.
+0.6'nın içinde kaç tane 0.2 vardır? Onda birler cinsinden soru şudur: 6 tane onda birin içinde kaç tane 2 tane onda bir vardır? Cevap 3'tür, çünkü $6 \div 2 = 3$. Demek ki $0.6 \div 0.2 = 3$.
 
 İki sayının birimi aynıysa, birimlerin sayılarını bölün. Bu, paydalar aynı olduğunda S5, Bölüm 10'daki kuraldır:
 $$0.6 \div 0.2 = \frac{6}{10} \div \frac{2}{10} = 6 \div 2 = 3.$$
 
 ::: example ex:ddiv-hundredths-groups (Yüzde birler)
-$0.45 \div 0.05$ işlemini bulun. Bu, 45 yüzde birin 5 yüzde bire bölünmesidir, bu yüzden cevap $45 \div 5 = 9$ olur. Kontrol edin: $9 \times 0.05 = 0.45$.
+$0.45 \div 0.05$ işlemini yapın. Bu, 45 tane yüzde birin 5 tane yüzde bire bölünmesidir, bu yüzden cevap $45 \div 5 = 9$ olur. Kontrol edin: $9 \times 0.05 = 0.45$.
 :::
 
 ::: example ex:ddiv-mixed-units (Onda birler ve yüzde birler)
-$1.2 \div 0.04$ işlemini bulun. Sayıların birimleri farklıdır. İkisini de yüzde birler cinsinden yazın: 1.2, 120 yüzde bir eder ve 0.04, 4 yüzde bir eder. Bu yüzden cevap $120 \div 4 = 30$ olur.
+$1.2 \div 0.04$ işlemini yapın. Sayıların birimleri farklıdır. İkisini de yüzde birler cinsinden yazın: 1.2, 120 tane yüzde bir eder ve 0.04, 4 tane yüzde bir eder. Bu yüzden cevap $120 \div 4 = 30$ olur.
 :::
 
 ## Cevap daha büyük olabilir

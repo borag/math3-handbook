@@ -20,7 +20,7 @@ Grafiğin her parçasının bir görevi vardır:
 
 - Başlık, grafiğin ne hakkında olduğunu söyler: okul bahçesindeki sıcaklık.
 - Zaman ekseni altta yatay uzanır. İşaretleri okumaların zamanlarını gösterir: 6, 8, 10 ve böyle devam eder, eşit aralıklarla.
-- Öbür eksen solda yukarı doğru gider. Bir ölçeği vardır, yani ayakta duran bir sayı doğrusudur. Adı neyi ölçtüğünü ve hangi birimle ölçtüğünü söyler: derece Celsius (°C) cinsinden sıcaklık.
+- Öbür eksen solda yukarı doğru gider. Bir ölçeği vardır, yani ayakta duran bir sayı doğrusudur. Adı neyi ölçtüğünü ve hangi birimle ölçtüğünü söyler: santigrat derece (°C) cinsinden sıcaklık.
 - Her nokta tablonun bir satırıdır. Saat 10'un noktası, zaman ekseninde 10'un üstündedir ve ölçekte 20'nin yüksekliğindedir.
 - Doğru parçaları noktaları soldan sağa birleştirir.
 

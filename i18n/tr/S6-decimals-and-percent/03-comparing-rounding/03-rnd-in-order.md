@@ -20,7 +20,7 @@ $$2.08 < 2.25 < 2.3.$$
 Daha çok sayıyı sıraya koymak için bir doğru çizmeniz gerekmez. Bütün sayıları aynı sayıda ondalık basamakla yazın. O zaman hepsi aynı parçaları sayar ve parça sayılarını sıraya koyabilirsiniz.
 
 ::: example ex:rnd-order-five (Beş ondalık gösterimi sıralamak)
-0.5, 0.45, 0.405, 0.054 ve 0.54 sayılarını en küçükten başlayarak sıraya koyun. En uzun ondalık gösterimlerin üç basamağı vardır, bu yüzden her sayıyı üç basamakla yazın: 0.500, 0.450, 0.405, 0.054 ve 0.540. Bunlar 500, 450, 405, 54 ve 540 binde birdir. Sıralı olarak parça sayıları 54, 405, 450, 500 ve 540'tır. Böylece
+0.5, 0.45, 0.405, 0.054 ve 0.54 sayılarını en küçükten başlayarak sıraya koyun. En uzun ondalık gösterimlerde noktadan sonra üç rakam vardır, bu yüzden her sayıyı noktadan sonra üç rakamla yazın: 0.500, 0.450, 0.405, 0.054 ve 0.540. Bunlar 500, 450, 405, 54 ve 540 tane binde birdir. Sıralı olarak parça sayıları 54, 405, 450, 500 ve 540'tır. Böylece
 $$0.054 < 0.405 < 0.45 < 0.5 < 0.54.$$
 :::
 
@@ -43,7 +43,7 @@ Eşit olmayan iki ondalık gösterimin arasında her zaman başka bir ondalık g
 :::
 
 ::: example ex:rnd-between (Aradaki ondalık gösterimleri bulun)
-1.9 ile 2 arasında bir ondalık gösterim bulun. $1.9 = 1.90$ ve $2 = 2.00$ yazın. Parça sayıları 190 ve 200 yüzde birdir, bu yüzden 1.95 bunların arasındadır. 0.7 ile 0.71 arasında üç ondalık gösterim bulun. 0.700 ve 0.710 yazın. O zaman 0.701, 0.705 ve 0.709 bunların arasındadır.
+1.9 ile 2 arasında bir ondalık gösterim bulun. $1.9 = 1.90$ ve $2 = 2.00$ yazın. Parça sayıları 190 ve 200 tane yüzde birdir, bu yüzden 1.95 bunların arasındadır. 0.7 ile 0.71 arasında üç ondalık gösterim bulun. 0.700 ve 0.710 yazın. O zaman 0.701, 0.705 ve 0.709 bunların arasındadır.
 :::
 
 ::: pitfall pit:rnd-neighbours (Ondalık gösterimlerin bir sonraki sayısı yoktur)

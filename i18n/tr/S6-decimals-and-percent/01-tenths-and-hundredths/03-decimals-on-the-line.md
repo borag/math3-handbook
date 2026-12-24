@@ -10,25 +10,25 @@ Sayı doğrusunda her ondalık gösterim bir noktadır. Onda bir, bir çentikten
 
 ## Onda bire yakından bakış
 
-@fig:tenth-zoom içindeki üst doğruya bakın. Doğru 0'dan 1'e onda birlerle ilerler. 0.35 nerede? 3 onda biri var, bu yüzden 0.3'ten sonradır. 4 onda birden azdır, bu yüzden 0.4'ten öncedir. 0.35 noktası 0.3 ile 0.4 arasındadır.
+@fig:tenth-zoom içindeki üst doğruya bakın. Doğru 0'dan 1'e onda birlerle ilerler. 0.35 nerede? 3 tane onda biri var, bu yüzden 0.3'ten sonradır. 4 tane onda birden azdır, bu yüzden 0.4'ten öncedir. 0.35 noktası 0.3 ile 0.4 arasındadır.
 
 ::: figure fig:tenth-zoom {fig=s6-tenth-zoom width=0.95}
-Üstte, 0'dan 1'e onda birlerle çizilmiş bir sayı doğrusu. Altta, 0.3 ile 0.4 arasındaki parça daha büyük çizilmiştir. Bu parça 10 eşit adıma bölünmüştür ve her adım bir yüzde birdir. Bir nokta, 0.35'i iki doğruda da gösterir.
+Üstte, 0'dan 1'e onda birlerle çizilmiş bir sayı doğrusu. Altta, 0.3 ile 0.4 arasındaki parça daha büyük çizilmiştir. Bu parça 10 eşit aralığa bölünmüştür ve her aralık bir yüzde birdir. Bir nokta, 0.35'i iki doğruda da gösterir.
 :::
 
-Alttaki doğru, 0.3 ile 0.4 arasındaki parçayı daha büyük gösterir. Onu 10 eşit adıma böleriz. Her adım bir onda birin onda biridir, yani bir yüzde birdir. Çentikler 0.30, 0.31, 0.32 diye 0.40'a kadar gider. 0.35 noktası 0.30'dan 5 adım sonradır, bu yüzden 0.3 ile 0.4 arasının tam ortasındadır.
+Alttaki doğru, 0.3 ile 0.4 arasındaki parçayı daha büyük gösterir. Onu 10 eşit aralığa böleriz. Her aralık bir onda birin onda biridir, yani bir yüzde birdir. Çentikler 0.30, 0.31, 0.32 diye 0.40'a kadar gider. 0.35 noktası 0.30'dan 5 adım sonradır, bu yüzden 0.3 ile 0.4 arasının tam ortasındadır.
 
-Alttaki doğrunun uçlarına 0.30 ve 0.40 yazarız, böylece bütün etiketlerin ondalık noktadan sonra iki basamağı olur. Ama 0.30 ile 0.3 aynı noktadır, çünkü 30 yüzde bir, 3 onda birdir.
+Alttaki doğrunun uçlarına 0.30 ve 0.40 yazarız, böylece bütün etiketlerin ondalık noktadan sonra iki basamağı olur. Ama 0.30 ile 0.3 aynı noktadır, çünkü 30 tane yüzde bir, 3 tane onda birdir.
 
 ::: example ex:tenth-between (Hangi onda birlerin arasında?)
 0.68 hangi iki onda birin arasındadır? Birincisine mi, ikincisine mi daha yakındır?
 
-*Cevap.* 0.68, 6 onda bir ve 8 yüzde birdir. Bu yüzden 0.6 ile 0.7 arasındadır. 0.6'dan 8 yüzde bir adım sonradır ve 0.7'den 2 yüzde bir adım öncedir, bu yüzden 0.7'ye daha yakındır.
+*Cevap.* 0.68, 6 tane onda bir ve 8 tane yüzde birdir. Bu yüzden 0.6 ile 0.7 arasındadır. 0.6'dan yüzde birlik 8 adım sonradır ve 0.7'den yüzde birlik 2 adım öncedir, bu yüzden 0.7'ye daha yakındır.
 :::
 
 ## Canan'ın atlayışı
 
-Şimdi Canan'ın atlayışına ad verebiliriz. @fig:tenth-metre, şeridin 1.2 m ile 1.3 m arasındaki parçasını 10 eşit parçaya bölünmüş olarak gösterir.
+Şimdi Canan'ın atlayışının uzunluğunu söyleyebiliriz. @fig:tenth-metre, şeridin 1.2 m ile 1.3 m arasındaki parçasını 10 eşit parçaya bölünmüş olarak gösterir.
 
 ::: figure fig:tenth-metre {fig=s6-tenth-metre width=0.95}
 Şeridin 1.2 m ile 1.3 m arasındaki bir parçası. Metrenin her onda biri 10 eşit parçaya bölünmüştür ve her parça metrenin yüzde biridir. Canan'ın atlayışı 1.25 m'de biter.

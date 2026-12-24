@@ -35,7 +35,7 @@ En yakın doğal sayıya yuvarlayın. (a) 7.3 (b) 7.8 (c) 12.5 (d) 0.45 (e) 99.6
 :::
 
 ::: exercise exr:rnd-one-place {level=1}
-Bir ondalık basamağa yuvarlayın. (a) 3.84 (b) 3.85 (c) 0.719 (d) 5.96 (e) 12.04
+Onda birler basamağına yuvarlayın. (a) 3.84 (b) 3.85 (c) 0.719 (d) 5.96 (e) 12.04
 :::
 
 ::: exercise exr:rnd-errors {level=2}
@@ -67,7 +67,7 @@ Canan üç torba elma alıyor. Kütleleri 1.8 kg, 2.3 kg ve 0.9 kg. Her kütleyi
 :::
 
 ::: exercise exr:rnd-how-many {level=3}
-Eren, iki ondalık basamaklı bir sayı tutuyor. Bir ondalık basamağa yuvarlandığında sayı 2.5 oluyor. Eren'in sayısı ne olabilir? Bütün sayıları yazın ve sayın.
+Eren, iki ondalık basamaklı bir sayı tutuyor. Onda birler basamağına yuvarlandığında sayı 2.5 oluyor. Eren'in sayısı ne olabilir? Bütün sayıları yazın ve sayın.
 :::
 
 ::: exercise exr:rnd-closest {level=3}
@@ -79,7 +79,7 @@ Kim, üç ondalık basamaklı bir sayıyı iki basamağa yuvarlıyor. Sonra ceva
 :::
 
 ::: exercise exr:rnd-secret {level=3}
-Gizli sayıyı bulun. İki ondalık basamağı var ve 4 ile 5 arasında. En yakın doğal sayıya yuvarlanınca 5 oluyor. Bir ondalık basamağa yuvarlanınca 4.6 oluyor. Üç rakamının toplamı 16.
+Gizli sayıyı bulun. İki ondalık basamağı var ve 4 ile 5 arasında. En yakın doğal sayıya yuvarlanınca 5 oluyor. Onda birler basamağına yuvarlanınca 4.6 oluyor. Üç rakamının toplamı 16.
 :::
 
 ## Konuşalım

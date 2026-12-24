@@ -16,7 +16,7 @@ Eren bir sıraya 4 karo diziyor. Her karo 0.3 m uzunluğunda. Sıra ne kadar uzu
 Onda birlerle 0'dan 1.5'e kadar bir sayı doğrusu. 0.3 uzunluğundaki dört sıçrama 0'dan başlar ve 1.2'de biter.
 :::
 
-Onda birlerle de sayabilirsiniz. 0.3, 3 onda bir olduğu için $4 \times 0.3$, $4 \times 3 = 12$ onda bir eder. 12 onda bir, 1 birlik ve 2 onda bir eder, yani 1.2'dir. Karo sırası 1.2 m uzunluğundadır.
+Onda birlerle de sayabilirsiniz. 0.3, 3 tane onda bir olduğu için $4 \times 0.3$, $4 \times 3 = 12$ tane onda bir eder. 12 tane onda bir, 1 birlik ve 2 tane onda bir eder, yani 1.2'dir. Karo sırası 1.2 m uzunluğundadır.
 
 Sayıların sırası çarpımı değiştirmez, bu yüzden $0.3 \times 4$ de 1.2'dir.
 
@@ -28,8 +28,8 @@ Daha büyük bir ondalık gösterim için sütunları kullanın. $3 \times 2.35$
 2.35 çarpı 3, alt alta. Eldeler 3'ün ve 2'nin üstündedir. Çarpım 7.05'tir.
 :::
 
-- $3 \times 5 = 15$ yüzde bir. 5 yazın, 1 onda bir elde var.
-- $3 \times 3 + 1 = 10$ onda bir. 0 yazın, 1 birlik elde var.
+- $3 \times 5 = 15$ tane yüzde bir. 5 yazın, 1 tane onda bir elde var.
+- $3 \times 3 + 1 = 10$ tane onda bir. 0 yazın, 1 birlik elde var.
 - $3 \times 2 + 1 = 7$ birlik. 7 yazın.
 
 Böylece $3 \times 2.35 = 7.05$ olur. İşlem $3 \times 235 = 705$ ile aynıdır. Tek yeni adım noktadır. 2.35'te noktadan sonra 2 rakam var, bu yüzden çarpımda da noktadan sonra 2 rakam olur.
@@ -39,7 +39,7 @@ Bir ondalık gösterimi bir doğal sayıyla çarpmak için nokta yokmuş gibi ç
 :::
 
 ::: proof (Neden işe yarar)
-2.35, 235 yüzde bir eder. Bu yüzden $3 \times 2.35$, $3 \times 235 = 705$ yüzde bir eder ve 705 yüzde bir 7.05'tir. Noktadan sonra yalnız bir rakamı olan ondalık gösterim onda birleri sayar. O zaman çarpım da onda birleri aynı biçimde sayar.
+2.35, 235 tane yüzde bir eder. Bu yüzden $3 \times 2.35$, $3 \times 235 = 705$ tane yüzde bir eder ve 705 tane yüzde bir 7.05'tir. Noktadan sonra yalnız bir rakamı olan ondalık gösterim onda birleri sayar. O zaman çarpım da onda birleri aynı biçimde sayar.
 :::
 
 ::: example ex:dmul-boards (Bir raf için tahtalar)
@@ -47,7 +47,7 @@ Canan'ın 6 tahtaya ihtiyacı var ve her tahta 0.75 m uzunluğunda. Toplam kaç 
 :::
 
 ::: pitfall pit:dmul-point-under (Noktaları alt alta getirmeyin)
-Toplamada noktalar alt alta gelir. Çarpmada ise doğal sayı son rakamın altına yazılır ve çarpımın noktası sayarak bulunur. Bazı okurlar $3 \times 2.35$ işleminde 3'ü 2'nin altına yazar ve sonra noktayı yanlış yere koyar. Önce tahmin edin: 2.35, 2'ye yakındır, bu yüzden çarpım 6'ya yakındır. 70.5 cevabı çok büyüktür.
+Toplamada noktalar alt alta gelir. Çarpmada ise doğal sayı son rakamın altına yazılır ve çarpımın noktası sayarak bulunur. Bazı öğrenciler $3 \times 2.35$ işleminde 3'ü 2'nin altına yazar ve sonra noktayı yanlış yere koyar. Önce tahmin edin: 2.35, 2'ye yakındır, bu yüzden çarpım 6'ya yakındır. 70.5 cevabı çok büyüktür.
 :::
 
 ::: check chk:dmul-by-whole

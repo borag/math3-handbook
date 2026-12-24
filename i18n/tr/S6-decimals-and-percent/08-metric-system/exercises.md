@@ -43,7 +43,7 @@ Her miktarı, büyük birimin ondalık gösterimi olarak yazın. (a) 3 m 7 cm (b
 :::
 
 ::: exercise exr:metric-order {level=2}
-Bu uzunlukları en kısadan en uzuna doğru sıralayın: 1.2 m, 105 cm, 1150 mm, 0.9 m, 1 m ve 3 dm.
+Bu uzunlukları en kısadan en uzuna doğru sıralayın: 1.2 m, 105 cm, 1150 mm, 0.9 m ve 1 m 3 dm.
 :::
 
 ::: exercise exr:metric-relay {level=2}
@@ -63,7 +63,7 @@ Her satırda bir hata var. Hatayı bulun, neden yanlış olduğunu söyleyin ve 
 :::
 
 ::: exercise exr:metric-paper {level=3}
-500 yapraklık bir kâğıt destesi 5 cm kalınlığında. Bir yaprak ne kadar kalındır? Cevabı milimetre cinsinden verin.
+500 yapraklık bir paket kâğıt 5 cm kalınlığında. Bir yaprak ne kadar kalındır? Cevabı milimetre cinsinden verin.
 :::
 
 ::: exercise exr:metric-tank {level=3}
@@ -75,7 +75,7 @@ Kim'in adımı yaklaşık 60 cm uzunluğunda. 1.2 km yürümek için yaklaşık 
 :::
 
 ::: exercise exr:metric-meridian {level=3}
-Tarihçe notunu okuyun. Dünya'nın meridyeninin dörtte biri 10 000 000 m'dir. (a) Kilometre cinsinden uzunluğu kaçtır? (b) Bütün meridyen, yani iki kutuptan geçen ve Dünya'yı saran çember, yaklaşık ne kadar uzundur? (c) Bir uçak saatte 800 km uçuyor. Meridyen boyunca Dünya'nın çevresini bir kez dolaşmak yaklaşık kaç saat sürer?
+Tarihçe notunu okuyun. Kuzey Kutbu'ndan ekvatora kadar olan uzaklık yaklaşık 10 000 000 m'dir. (a) Kilometre cinsinden uzunluğu kaçtır? (b) İki kutuptan geçen ve Dünya'yı saran çember yaklaşık ne kadar uzundur? (c) Bir uçak saatte 800 km uçuyor. Bu çember boyunca Dünya'nın çevresini bir kez dolaşmak yaklaşık kaç saat sürer?
 :::
 
 ## Konuşalım

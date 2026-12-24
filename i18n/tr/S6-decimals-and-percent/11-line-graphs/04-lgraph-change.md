@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Çizgi grafiği bir ölçümü gösterir, bu ölçümün nasıl değiştiğini de gösterir. Bir grafiğin çizgi parçalarına soldan sağa doğru bakın:
+Çizgi grafiği bir ölçümü gösterir, bu ölçümün nasıl değiştiğini de gösterir. Bir grafiğin doğru parçalarına soldan sağa doğru bakın:
 
 - Yukarı çıkan bir parça, ölçümün arttığını gösterir.
 - Yatay bir parça, ölçümün aynı kaldığını gösterir.
@@ -37,7 +37,7 @@ Canan'ın sıcaklık grafiğinde okuma saat 6'da 12 °C, saat 14'te 26 °C idi. 
 :::
 
 ::: example ex:lgraph-fever-change (Ateş düşüyor)
-Kim'in sıcaklığı saat 12'de 38.8 °C, saat 18'de 37.0 °C idi. $38.8 - 37.0 = 1.8$ derece düştü. Çıkarma, Bölüm 4'teki gibidir: noktaları alt alta getirin.
+Kim'in ateşi saat 12'de 38.8 °C, saat 18'de 37.0 °C idi. $38.8 - 37.0 = 1.8$ derece düştü. Çıkarma, Bölüm 4'teki gibidir: noktaları alt alta getirin.
 :::
 
 ::: example ex:lgraph-fastest (En hızlı düşüş)

@@ -27,7 +27,7 @@ reviewed_by: ""
 ::: answer chk:lgraph-change
 1. $14 - 0 = 14$ cm.
 2. 6\. haftada: $14 - 13.5 = 0.5$ cm uzadı.
-3. Yukarı doğru, 37.2 °C'den 38.4 °C'ye, bu da $38.4 - 37.2 = 1.2$ derece eder.
+3. Yükseldi, 37.2 °C'den 38.4 °C'ye, bu da $38.4 - 37.2 = 1.2$ derece eder.
 :::
 
 ::: answer chk:lgraph-between
@@ -69,11 +69,11 @@ Uzunluklar 24 cm'ye kadar çıkıyor, bu yüzden 0'dan 25'e 1 cm'lik adımlarla 
 :::
 
 ::: solution exr:lgraph-cross
-(a) Perşembe, cuma, cumartesi ve pazar günleri. (b) Kesişmeden önce Hilltown daha sıcaktı, kesişmeden sonra Seaside daha sıcaktı. Kesişme anında sıcaklıklar yaklaşık aynıydı ama o anda bir ölçüm yapılmadı.
+(a) Perşembe, cuma, cumartesi ve pazar günleri. (b) Kesişmeden önce Tepeköy daha sıcaktı, kesişmeden sonra Kıyıköy daha sıcaktı. Kesişme anında sıcaklıklar yaklaşık aynıydı ama o anda bir ölçüm yapılmadı.
 :::
 
 ::: solution exr:lgraph-gap
-Cumartesi günü: Seaside 24 °C, Hilltown 17 °C idi, bu yüzden fark $24 - 17 = 7$ derece oldu. Diğer farklar 3, 3.5, 4, 2, 6.5 ve 4'tür.
+Cumartesi günü: Kıyıköy 24 °C, Tepeköy 17 °C idi, bu yüzden fark $24 - 17 = 7$ derece oldu. Diğer farklar 3, 3.5, 4, 2, 6.5 ve 4'tür.
 :::
 
 ::: solution exr:lgraph-scale-errors
@@ -97,7 +97,7 @@ Noktalar şunlardır: 0. dakikada 0 m, 10. dakikada 600 m, 15. dakikada 600 m ve
 :::
 
 ::: solution exr:lgraph-puppy-between
-(a) 2.5 kg ile 4.5 kg'ın tam ortası $(2.5 + 4.5) \div 2 = 3.5$ kg'dır. (b) 5 kg, 4. aydaki (4.5 kg) ile 5. aydaki (6 kg) arasındaki parçanın üzerindedir. 4.5 kg'ın 0.5 kg üstündedir ve parça 1.5 kg yükselir, bu yüzden parçanın üçte biri kadar ilerlemiştir. Yavru köpeğin kütlesi yaklaşık dört ay ve üçte bir aylıkken, yani 4. aydan biraz sonra 5 kg idi.
+(a) 2.5 kg ile 4.5 kg'ın tam ortası $(2.5 + 4.5) \div 2 = 3.5$ kg'dır. (b) 5 kg, 4. aydaki (4.5 kg) ile 5. aydaki (6 kg) arasındaki parçanın üzerindedir. 4.5 kg'ın 0.5 kg üstündedir ve parça 1.5 kg yükselir, bu yüzden parçanın üçte biri kadar ilerlemiştir. Yavru köpeğin kütlesi 4. aydan yaklaşık üçte bir ay sonra 5 kg idi.
 :::
 
 ::: hint exr:lgraph-burn-out

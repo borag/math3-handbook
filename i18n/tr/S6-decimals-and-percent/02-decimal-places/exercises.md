@@ -23,7 +23,7 @@ Onluk taban blokları: 1 büyük küp, 3 plaka ve 4 küçük küp.
 :::
 
 ::: exercise exr:dpl-digit-worth {level=1}
-Her rakamın değerini söyleyin. (a) 4.586 (b) 70.409
+Her rakamın basamak değerini söyleyin. (a) 4.586 (b) 70.409
 :::
 
 ::: exercise exr:dpl-fractions {level=1}
@@ -55,7 +55,7 @@ Kim, $100 \times 0.3 = 0.300$ yazıyor. Ne yapmış? Onun hatasını bir basamak
 :::
 
 ::: exercise exr:dpl-card-stack {level=2}
-1000 kartlık bir destenin yüksekliği 280 mm. Bütün kartlar aynı. (a) Bir kartın kalınlığı kaçtır? (b) 100 kartlık bir destenin yüksekliği kaçtır?
+Üst üste konmuş 1000 kartın yüksekliği 280 mm. Bütün kartlar aynı. (a) Bir kartın kalınlığı kaçtır? (b) 100 kartlık bir yığının yüksekliği kaçtır?
 :::
 
 ::: exercise exr:dpl-beans {level=2}
@@ -71,7 +71,7 @@ Büyük küpü bir bütün sayarak onluk taban blokları ile $10 \times 0.03 = 0
 :::
 
 ::: exercise exr:dpl-digit-puzzle {level=3}
-0, 3, 5 ve 8 rakamlarının her birini bir kez ve bir nokta kullanın. 3 ile 4 arasında, 8 yüzde bir ve 5 binde bir içeren bir sayı yazın. Böyle tek bir sayı mı var? Nedenini söyleyin.
+0, 3, 5 ve 8 rakamlarının her birini bir kez ve bir nokta kullanın. 3 ile 4 arasında, 8 tane yüzde bir ve 5 tane binde bir içeren bir sayı yazın. Böyle tek bir sayı mı var? Nedenini söyleyin.
 :::
 
 ::: exercise exr:dpl-ants {level=3}
@@ -84,7 +84,7 @@ Canan bir sayı tutuyor. Onu 100 ile çarpıyor. Sonra çıkan cevabı 1000'e b�
 
 ## Konuşalım
 
-- Canan'ın kâğıt desteleriyle ilgili hikâyeyi bir yetişkine anlatın. Kim'in sıfırları sayıyı neden değiştirmedi?
+- Canan'ın kâğıt yığınlarıyla ilgili hikâyeyi bir yetişkine anlatın. Kim'in sıfırları sayıyı neden değiştirmedi?
 - Bir yetişkine bir ondalık gösterimi 10 ile çarpmayı nasıl öğrendiğini sorun. “Noktayı kaydır” diye mi öğrendi? Ona rakamların neden kaydığını açıklayın.
-- Tabloda neden “oneths” (birde birler) diye bir basamak yok?
+- Tabloda neden “birde birler” diye bir basamak yok?
 - Bir blok bir resimde 1, başka bir resimde 0.001 olabilir. Bir bloğun değeri neye bağlıdır?

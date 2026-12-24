@@ -31,7 +31,7 @@ Her puanı yüzde olarak yazın. (a) 10 üzerinden 9 (b) 20 üzerinden 14 (c) 25
 :::
 
 ::: exercise exr:pcof-sale-tags {level=1}
-Bir dükkânda indirimde şu fiyatlar var: 30 olan bir şapkada %10 indirim, 60 olan bir çantada %50 indirim ve 100 olan bir lambada %25 indirim. Her biri için indirimi ve ödenecek fiyatı bulun.
+Bir dükkânda fiyatı 30 lira olan şapkada %10, fiyatı 60 lira olan çantada %50, fiyatı 100 lira olan lambada %25 indirim var. Her biri için indirimi ve ödenecek fiyatı bulun.
 :::
 
 ::: exercise exr:pcof-steps {level=2}
@@ -43,7 +43,7 @@ Her miktarı %10, %5 ve %1 adımlarıyla bulun. Adımlarınızı gösterin. (a) 
 :::
 
 ::: exercise exr:pcof-two-shops {level=2}
-A dükkânı bir oyuncağı 120'ye %25 indirimle satıyor. B dükkânı aynı oyuncağı 100'e %5 indirimle satıyor. Oyuncak hangi dükkânda daha ucuzdur ve ne kadar?
+A dükkânı bir oyuncağı 120 liralık fiyattan %25 indirimle satıyor. B dükkânı aynı oyuncağı 100 liralık fiyattan %5 indirimle satıyor. Oyuncak hangi dükkânda daha ucuzdur ve ne kadar?
 :::
 
 ::: exercise exr:pcof-quiz-order {level=2}
@@ -55,7 +55,7 @@ Bir sınıfta 25 çocuk var. Bunların %40'ı okula yürüyerek, %20'si otobüsl
 :::
 
 ::: exercise exr:pcof-check {level=2}
-Canan, 300'ün %48'ini buluyor ve 1440 elde ediyor. Eren ise 144 buluyor. Bir tahmin kullanarak kimin haklı olduğunu söyleyin. Öbür çocuk nerede yanlış yaptı?
+Canan, 300'ün %48'ini buluyor ve 1440 elde ediyor. Eren ise 144 buluyor. Bir tahmin kullanarak hangisinin haklı olduğunu söyleyin. Öbür çocuk nerede yanlış yaptı?
 :::
 
 ::: exercise exr:pcof-game-tie {level=3}
@@ -76,7 +76,7 @@ Bir dükkân, %20 indirim için de %25 indirim için de doğal sayı veren bir f
 
 ## Konuşalım
 
-- Okuldaki kitap satışının hikâyesini bir yetişkine anlatın. 40'ın %25'i kadar indirimin 10 olduğunu bir şerit üzerinde gösterin.
+- Okuldaki kitap satışının hikâyesini bir yetişkine anlatın. 40 liranın %25'i kadar indirimin 10 lira olduğunu bir şerit üzerinde gösterin.
 - Bir dükkânda ya da gazetede bir indirim tabelası bulun. Bir fiyat seçin ve indirimi iki yolla bulun.
 - Bir miktarın %20'si neden o miktarın 20'ye bölünmesi değildir?
 - İki çocuğun sınavlarının toplam puanları farklı. Hangisinin daha iyi yaptığını nasıl görebilirler?

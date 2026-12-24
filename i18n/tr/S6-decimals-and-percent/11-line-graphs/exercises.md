@@ -23,11 +23,11 @@ Her ölçeğin adımını bulun. (a) 0'da ve 10'da bir sayı var, aralarında 5 
 :::
 
 ::: exercise exr:lgraph-two-read {level=1}
-@fig:lgraph-practice-two, iki kasabada bir hafta boyunca öğle sıcaklığını gösteriyor. (a) Hangi çizgi Hilltown'dur? (b) Pazartesi günü Hilltown'da sıcaklık kaçtı? (c) Seaside en çok hangi gün sıcaktı ve sıcaklık kaçtı?
+@fig:lgraph-practice-two, iki kasabada bir hafta boyunca öğle sıcaklığını gösteriyor. (a) Hangi çizgi Tepeköy'ü gösteriyor? (b) Pazartesi günü Tepeköy'de sıcaklık kaçtı? (c) Kıyıköy'de en sıcak gün hangisiydi ve sıcaklık kaçtı?
 :::
 
 ::: figure fig:lgraph-practice-two {fig=s6-lgraph-practice-two width=0.9}
-Aynı ızgara üzerinde iki çizgi grafiği: bir haftalık öğle sıcaklığı, Hilltown için düz çizgiyle, Seaside için kesik çizgiyle gösterilmiş. Ölçek, bir zikzak kesintiden sonra 14'ten başlar ve her derecede bir çizgi vardır.
+Aynı ızgara üzerinde iki çizgi grafiği: bir haftalık öğle sıcaklığı, Tepeköy için düz çizgiyle, Kıyıköy için kesik çizgiyle gösterilmiş. Ölçek, bir zikzak kesintiden sonra 14'ten başlar ve her derecede bir çizgi vardır.
 :::
 
 ::: exercise exr:lgraph-bath-pieces {level=1}
@@ -53,7 +53,7 @@ Tablonun çizgi grafiğini kareli kâğıda çizin. Hangi ölçeği seçtiğiniz
 :::
 
 ::: exercise exr:lgraph-cross {level=2}
-@fig:lgraph-practice-two grafiğine bakın. (a) Hangi günlerde Seaside, Hilltown'dan daha sıcaktı? (b) İki çizgi çarşamba ile perşembe arasında kesişiyor. Bu size ne söylüyor?
+@fig:lgraph-practice-two grafiğine bakın. (a) Hangi günlerde Kıyıköy, Tepeköy'den daha sıcaktı? (b) İki çizgi çarşamba ile perşembe arasında kesişiyor. Bu size ne söylüyor?
 :::
 
 ::: exercise exr:lgraph-gap {level=2}

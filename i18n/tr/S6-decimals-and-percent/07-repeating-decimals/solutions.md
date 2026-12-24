@@ -8,8 +8,8 @@ reviewed_by: ""
 
 ::: answer chk:rep-ends
 1. $\frac{9}{20} = \frac{45}{100} = 0.45$ ve $\frac{3}{25} = \frac{12}{100} = 0.12$.
-2. 50 için: $50 \div 2 = 25$, $25 \div 5 = 5$, $5 \div 5 = 1$. 1'e ulaşıyoruz, bu yüzden $\frac{1}{50}$ sonludur: 0.02'dir. 30 için: $30 \div 2 = 15$, $15 \div 5 = 3$ ve 3'te duruyoruz. Bu yüzden $\frac{1}{30}$ sonlu değildir.
-3. $\frac{6}{15}$ kesrinin en sade biçimi $\frac{2}{5}$'dir. 5 üzerindeki test 1'e ulaşır, bu yüzden ondalık gösterim sonludur: $\frac{6}{15} = 0.4$.
+2. 50 için: $50 \div 2 = 25$, $25 \div 5 = 5$, $5 \div 5 = 1$. 1'e ulaşıyoruz, bu yüzden $\frac{1}{50}$ kesrinin ondalık gösterimi sonludur: 0.02'dir. 30 için: $30 \div 2 = 15$, $15 \div 5 = 3$ ve 3'te duruyoruz. Bu yüzden $\frac{1}{30}$ sonlu değildir.
+3. $\frac{6}{15}$ kesrinin en sade biçimi $\frac{2}{5}$'dir. 5 için test 1'e ulaşır, bu yüzden ondalık gösterim sonludur: $\frac{6}{15} = 0.4$.
 :::
 
 ::: answer chk:rep-third
@@ -19,9 +19,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:rep-cycles
-1. 10 onda birin 12'ye bölümü 0, kalan 10'dur. 100 yüzde birin 12'ye bölümü 8, kalan 4'tür. 40 binde birin 12'ye bölümü 3, kalan 4'tür. Kalan 4 yeniden geliyor, bu yüzden $\frac{1}{12} = 0.08\overline{3}$.
+1. 10 tane onda birin 12'ye bölümü 0, kalan 10'dur. 100 tane yüzde birin 12'ye bölümü 8, kalan 4'tür. 40 tane binde birin 12'ye bölümü 3, kalan 4'tür. Kalan 4 yeniden geliyor, bu yüzden $\frac{1}{12} = 0.08\overline{3}$.
 2. Çember üzerinde 5'ten başlayın. Oklar 7, 1, 4, 2, 8, 5 verir. Bu yüzden $\frac{5}{7} = 0.\overline{714285}$.
-3. En fazla 8 rakam, çünkü sıfır olmayan bir kalan 1 ile 8 arasındadır. $\frac{1}{9}$ için blokta yalnızca 1 rakam vardır.
+3. En fazla 8 rakam, çünkü sıfır olmayan bir kalan 1 ile 8 arasındadır. $\frac{1}{9}$ için devreden kısımda yalnızca 1 rakam vardır.
 :::
 
 ::: answer chk:rep-rounding
@@ -35,11 +35,11 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rep-ends-or-not
-(a) Sonlu: 0.25. (b) Sonlu değil: 6 üzerindeki test 3'te durur. (c) Sonlu: 0.6. (d) Sonlu değil: 9 üzerindeki test 9'da durur. (e) Sonlu: 0.7. (f) Sonlu değil: 12 üzerindeki test 3'te durur ve $\frac{5}{12}$ en sade biçimdedir.
+(a) Sonlu: 0.25. (b) Sonlu değil: 6 için test 3'te durur. (c) Sonlu: 0.6. (d) Sonlu değil: 9 için test 9'da durur. (e) Sonlu: 0.7. (f) Sonlu değil: 12 için test 3'te durur ve $\frac{5}{12}$ en sade biçimdedir.
 :::
 
 ::: solution exr:rep-long
-(a) Kalan hep 4'tür, bu yüzden $\frac{4}{9} = 0.\overline{4}$. (b) $7 \div 3 = 2$, kalan 1 ve sonra her adım 3 verir: $\frac{7}{3} = 2.\overline{3}$. (c) 50 onda birin 6'ya bölümü 8, kalan 2'dir. Sonra 20'nin 6'ya bölümü 3, kalan 2'dir ve bu tekrar tekrar olur. Bu yüzden $\frac{5}{6} = 0.8\overline{3}$.
+(a) Kalan hep 4'tür, bu yüzden $\frac{4}{9} = 0.\overline{4}$. (b) $7 \div 3 = 2$, kalan 1 ve sonra her adım 3 verir: $\frac{7}{3} = 2.\overline{3}$. (c) 50 tane onda birin 6'ya bölümü 8, kalan 2'dir. Sonra 20'nin 6'ya bölümü 3, kalan 2'dir ve bu tekrar tekrar olur. Bu yüzden $\frac{5}{6} = 0.8\overline{3}$.
 :::
 
 ::: solution exr:rep-bar
@@ -63,7 +63,7 @@ $\frac{1}{9} = 0.\overline{1}$, $\frac{2}{9} = 0.\overline{2}$ ve $\frac{4}{9} =
 :::
 
 ::: solution exr:rep-elevenths
-$\frac{1}{11} = 0.\overline{09}$, $\frac{2}{11} = 0.\overline{18}$ ve $\frac{3}{11} = 0.\overline{27}$. Blok, payın 9 katıdır ve iki rakamla yazılır. Bu yüzden tahmin $\frac{5}{11} = 0.\overline{45}$ olur. Kontrol edin: 50 onda birin 11'e bölümü 4, kalan 6'dır. 60 yüzde birin 11'e bölümü 5, kalan 5'tir ve bu, başlangıçtaki sayıdır.
+$\frac{1}{11} = 0.\overline{09}$, $\frac{2}{11} = 0.\overline{18}$ ve $\frac{3}{11} = 0.\overline{27}$. Blok, payın 9 katıdır ve iki rakamla yazılır. Bu yüzden tahmin $\frac{5}{11} = 0.\overline{45}$ olur. Kontrol edin: 50 tane onda birin 11'e bölümü 4, kalan 6'dır. 60 tane yüzde birin 11'e bölümü 5, kalan 5'tir ve bu, başlangıçtaki sayıdır.
 :::
 
 ::: solution exr:rep-simplest
@@ -115,5 +115,5 @@ Her adımın başındaki kalanı yazın. Blok, kalanı daha sonra yeniden gelen 
 :::
 
 ::: solution exr:rep-late-start
-(a) $\frac{1}{12} = 0.08\overline{3}$: blok üçüncü rakamda başlar. $\frac{1}{15} = 0.0\overline{6}$: blok ikinci rakamda başlar. (b) $\frac{1}{15}$ için adımlar 1, 10, 10, 10 ve böyle devam eden kalanlarla başlar. İlk adımın kalanı 1 bir daha gelmez, bu yüzden onun rakamı 0 bloğun parçası değildir. $\frac{1}{12}$ için adımlar 1, 10, 4, 4 ve böyle devam eden kalanlarla başlar, bu yüzden ilk iki rakam tekrar etmez.
+(a) $\frac{1}{12} = 0.08\overline{3}$: devreden kısım üçüncü rakamda başlar. $\frac{1}{15} = 0.0\overline{6}$: devreden kısım ikinci rakamda başlar. (b) $\frac{1}{15}$ için adımlar 1, 10, 10, 10 ve böyle devam eden kalanlarla başlar. İlk adımın kalanı 1 bir daha gelmez, bu yüzden onun rakamı 0 devreden kısımda yer almaz. $\frac{1}{12}$ için adımlar 1, 10, 4, 4 ve böyle devam eden kalanlarla başlar, bu yüzden ilk iki rakam tekrar etmez.
 :::

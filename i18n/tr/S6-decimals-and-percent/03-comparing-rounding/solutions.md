@@ -7,14 +7,14 @@ reviewed_by: ""
 ---
 
 ::: answer chk:rnd-equal
-1. 0.60 ve 0.600, 0.6'ya denktir. Ama 0.06, 6 yüzde birdir ve 6.0, 6'dır.
+1. 0.60 ve 0.600, 0.6'ya denktir. Ama 0.06, 6 tane yüzde birdir ve 6.0, 6'dır.
 2. 2.400, 0.080 ve 15.000.
-3. 70 hücre: her biri 10 hücreli 7 sütun. 7 sütun 7 onda birdir ve 70 hücre 70 yüzde birdir. Boyalı kısım aynıdır, bu yüzden $0.7 = 0.70$.
+3. 70 hücre: her biri 10 hücreli 7 sütun. 7 sütun 7 tane onda birdir ve 70 hücre 70 tane yüzde birdir. Boyalı kısım aynıdır, bu yüzden $0.7 = 0.70$.
 :::
 
 ::: answer chk:rnd-compare
 1. (a) $0.7 > 0.68$, çünkü $0.70 > 0.68$. (b) $3.05 < 3.5$, çünkü $3.05 < 3.50$. (c) $1.20 = 1.2$. (d) $0.099 < 0.1$, çünkü $0.099 < 0.100$.
-2. Hayır. $5.9 = 5.90$ yazın. O zaman 90 yüzde bir, 10 yüzde birden fazladır, yani $5.9 > 5.10$. Kim, ondalık noktadan sonraki rakamları doğal sayı gibi okudu.
+2. Hayır. $5.9 = 5.90$ yazın. O zaman 90 tane yüzde bir, 10 tane yüzde birden fazladır, yani $5.9 > 5.10$. Kim, ondalık noktadan sonraki rakamları doğal sayı gibi okudu.
 3. $1.5 = 1.50$ ve $1.50 > 1.45$. 1.5 kg'lık torba daha ağırdır.
 :::
 
@@ -31,8 +31,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:rnd-places
-1. Bir ondalık basamağa yuvarlamak için yüzde birler basamağındaki rakama, yani 6'ya bakın: $4.762 \approx 4.8$. İki ondalık basamağa yuvarlamak için binde birler basamağındaki rakama, yani 2'ye bakın: $4.762 \approx 4.76$.
-2. Binde birler basamağındaki rakam 6'dır, bu yüzden yukarı yuvarlayın: 9 yüzde bir ile 1 yüzde bir daha 10 yüzde bir eder, bu da 1 onda birdir. Yani $0.096 \approx 0.10$.
+1. Onda birler basamağına yuvarlamak için yüzde birler basamağındaki rakama, yani 6'ya bakın: $4.762 \approx 4.8$. Yüzde birler basamağına yuvarlamak için binde birler basamağındaki rakama, yani 2'ye bakın: $4.762 \approx 4.76$.
+2. Binde birler basamağındaki rakam 6'dır, bu yüzden yukarı yuvarlayın: 9 tane yüzde bir ile 1 tane yüzde bir daha 10 tane yüzde bir eder, bu da 1 tane onda birdir. Yani $0.096 \approx 0.10$.
 3. En küçüğü 1.35, en büyüğü 1.44'tür. 1.34 sayısı 1.3'e, 1.45 sayısı 1.5'e yuvarlanır.
 :::
 
@@ -57,11 +57,11 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rnd-one-place
-(a) 3.8 (b) 3.9 (c) 0.7 (d) 6.0, çünkü 9 onda bir ile 1 onda bir daha bir bütün eder (e) 12.0
+(a) 3.8 (b) 3.9 (c) 0.7 (d) 6.0, çünkü 9 tane onda bir ile 1 tane onda bir daha bir bütün eder (e) 12.0
 :::
 
 ::: solution exr:rnd-errors
-Eren, ondalık noktadan sonraki rakamları doğal sayı gibi okudu. Oysa 1.7, 1.70'tir ve 70 yüzde bir, 65 yüzde birden fazladır. Yani $1.7 > 1.65$. Kim yalnızca basamakların adlarına baktı. Oysa 0.85'in de 8 onda biri vardır ve üstüne 5 yüzde bir daha vardır. $0.8 = 0.80$ yazın. Yani $0.8 < 0.85$.
+Eren, ondalık noktadan sonraki rakamları doğal sayı gibi okudu. Oysa 1.7, 1.70'tir ve 70 tane yüzde bir, 65 tane yüzde birden fazladır. Yani $1.7 > 1.65$. Kim yalnızca basamakların adlarına baktı. Oysa 0.85'in de 8 tane onda biri vardır ve üstüne 5 tane yüzde bir daha vardır. $0.8 = 0.80$ yazın. Yani $0.8 < 0.85$.
 :::
 
 ::: solution exr:rnd-race
@@ -97,11 +97,11 @@ Tahtalar 1.47, 1.74, 4.17, 4.71, 7.14 ve 7.41'dir. Birler basamağında 1 olunca
 :::
 
 ::: solution exr:rnd-twice
-Örneğin 0.249. Kim onu iki ondalık basamağa yuvarlar: $0.249 \approx 0.25$. Sonra 0.25'i bir ondalık basamağa yuvarlar ve 0.3 bulur. Eren 0.249'u tek adımda bir ondalık basamağa yuvarlar. Yüzde birler basamağındaki rakam 4'tür, bu yüzden 0.2 bulur. Eren haklıdır: 0.249, 0.25'ten küçüktür, bu yüzden 0.2'ye 0.3'ten daha yakındır.
+Örneğin 0.249. Kim onu yüzde birler basamağına yuvarlar: $0.249 \approx 0.25$. Sonra 0.25'i onda birler basamağına yuvarlar ve 0.3 bulur. Eren 0.249'u tek adımda onda birler basamağına yuvarlar. Yüzde birler basamağındaki rakam 4'tür, bu yüzden 0.2 bulur. Eren haklıdır: 0.249, 0.25'ten küçüktür, bu yüzden 0.2'ye 0.3'ten daha yakındır.
 :::
 
 ::: solution exr:rnd-secret
-Sayı 5'e yuvarlanır, yani 4.5 ya da daha büyüktür. Bir ondalık basamağa yuvarlanınca 4.6 olur, yani 4.55 ile 4.64 arasındadır. Rakamları 4, sonra 5 ya da 6, sonra yüzde birler basamağındaki rakam gelir. 4 ve 5 ile son rakam $16 - 4 - 5 = 7$ olur: 4.57 sayısı 4.6'ya yuvarlanır. 4 ve 6 ile son rakam 6 olur ama 4.66, 4.7'ye yuvarlanır. Gizli sayı 4.57'dir.
+Sayı 5'e yuvarlanır, yani 4.5 ya da daha büyüktür. Onda birler basamağına yuvarlanınca 4.6 olur, yani 4.55 ile 4.64 arasındadır. Rakamları 4, sonra 5 ya da 6, sonra yüzde birler basamağındaki rakam gelir. 4 ve 5 ile son rakam $16 - 4 - 5 = 7$ olur: 4.57 sayısı 4.6'ya yuvarlanır. 4 ve 6 ile son rakam 6 olur ama 4.66, 4.7'ye yuvarlanır. Gizli sayı 4.57'dir.
 :::
 
 ::: hint exr:rnd-how-many

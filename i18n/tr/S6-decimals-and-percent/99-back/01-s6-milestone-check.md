@@ -34,10 +34,10 @@ Kitabın sonuna geldiniz. Bu kontrol şimdi neleri yapabildiğinizi gösterir. 1
 10. (a) 0.07 ve $\frac{3}{5}$ sayılarını yüzde olarak yazın. (b) %45 değerini ondalık gösterim olarak ve en sade biçimdeki kesir olarak yazın.
 11. Bir sınıf 100 kutu hedefi için 150 kutu topluyor. Bu, hedefin yüzde kaçıdır? Bunu ondalık gösterim olarak da yazın.
 12. Her miktarı bulun. (a) 60'ın %25'i (b) 80'in %15'i (c) 900'ün %1'i
-13. Bir ceketin fiyatı 120. Bir indirimde dükkân fiyattan %20 düşüyor. İndirimi ve yeni fiyatı bulun.
+13. Bir ceketin fiyatı 120 lira. Bir indirimde dükkân fiyattan %20 düşüyor. İndirimi ve yeni fiyatı bulun.
 14. Canan bir sınavda 25 üzerinden 17 alıyor. Eren 20 üzerinden 13 alıyor. İki puanı da yüzde olarak yazın. Hangisi daha başarılı oldu?
 15. @fig:s6-mile-graph bir kasabadaki sıcaklığı saat 6'dan saat 18'e kadar gösteriyor. (a) Saat 10'da sıcaklık kaçtı? (b) En sıcak ne zamandı? (c) Günün hangi bölümünde sıcaklık düştü?
 
 ::: figure fig:s6-mile-graph {fig=s6-mile-graph width=0.85}
-Bir kasabadaki sıcaklığın çizgi grafiği. Sıcaklık saat 6'dan saat 18'e kadar her 2 saatte bir ölçülmüş. Sıcaklık ekseni 0'dan 30 derece Celsius'a gider.
+Bir kasabadaki sıcaklığın çizgi grafiği. Sıcaklık saat 6'dan saat 18'e kadar her 2 saatte bir ölçülmüş. Sıcaklık ekseni 0'dan 30 santigrat dereceye kadar gider.
 :::

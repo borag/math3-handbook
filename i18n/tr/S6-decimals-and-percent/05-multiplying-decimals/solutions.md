@@ -9,7 +9,7 @@ reviewed_by: ""
 ::: answer chk:dmul-by-whole
 1. 0.4'lük beş sıçrama 0.4, 0.8, 1.2, 1.6 ve 2'ye ulaşır. Yani $5 \times 0.4 = 2$.
 2. $4 \times 1.25 = 5$ ve $7 \times 0.06 = 0.42$.
-3. Hayır. $5 \times 0.8$, $5 \times 8 = 40$ onda bir eder, bu da 4'tür. 0.40 sayısı yalnızca 4 onda birdir.
+3. Hayır. $5 \times 0.8$, $5 \times 8 = 40$ tane onda bir eder, bu da 4'tür. 0.40 sayısı yalnızca 4 tane onda birdir.
 :::
 
 ::: answer chk:dmul-part-of
@@ -19,9 +19,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:dmul-tenths
-1. Dikdörtgende 6 küçük kareden oluşan 4 sütun var, bu da 24 yüzde bir eder. Yani $0.4 \times 0.6 = 0.24$.
+1. Dikdörtgende 6 küçük kareden oluşan 4 sütun var, bu da 24 tane yüzde bir eder. Yani $0.4 \times 0.6 = 0.24$.
 2. $0.5 \times 0.5 = 0.25$ ve $0.9 \times 0.1 = 0.09$.
-3. Dikdörtgende 3 küçük kareden oluşan 15 sütun var, bu da 45 yüzde bir eder. Yani $1.5 \times 0.3 = 0.45$.
+3. Dikdörtgende 3 küçük kareden oluşan 15 sütun var, bu da 45 tane yüzde bir eder. Yani $1.5 \times 0.3 = 0.45$.
 :::
 
 ::: answer chk:dmul-count-places
@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:dmul-squares
-(a) 8 küçük kareden oluşan 2 sütun: $0.2 \times 0.8 = 0.16$. (b) 6 küçük kareden oluşan 5 sütun: 30 yüzde bir, yani $0.5 \times 0.6 = 0.3$.
+(a) 8 küçük kareden oluşan 2 sütun: $0.2 \times 0.8 = 0.16$. (b) 6 küçük kareden oluşan 5 sütun: 30 tane yüzde bir, yani $0.5 \times 0.6 = 0.3$.
 :::
 
 ::: solution exr:dmul-count
@@ -65,7 +65,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:dmul-find-error
-Eren yanlış yapmış. $12 \times 3 = 36$ ve çarpımda noktadan sonra 2 rakam olmalı, bu yüzden $1.2 \times 0.3 = 0.36$. Onun cevabı 1.2'den büyük, oysa 0.3, 1'den küçüktür. Canan haklı: $0.5 \times 0.6 = 0.30 = 0.3$ ve bu, 0.6'nın yarısıdır. Kim yanlış yapmış. Saymadan önce $25 \times 12 = 300$ çarpımının sıfırlarını atmış. Çarpım 3.00, yani 3'tür.
+Eren yanlış yapmış. $12 \times 3 = 36$ ve çarpımda noktadan sonra 2 rakam olmalı, bu yüzden $1.2 \times 0.3 = 0.36$. Onun cevabı 1.2'den büyük, oysa 0.3, 1'den küçüktür. Canan haklı: $0.5 \times 0.6 = 0.30 = 0.3$ ve bu, 0.6'nın yarısıdır. Kim'in cevabı yanlış. Saymadan önce $25 \times 12 = 300$ çarpımının sıfırlarını atmış. Çarpım 3.00, yani 3'tür.
 :::
 
 ::: solution exr:dmul-estimate

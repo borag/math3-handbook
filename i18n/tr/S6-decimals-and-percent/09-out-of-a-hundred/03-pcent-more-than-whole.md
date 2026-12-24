@@ -16,13 +16,13 @@ Kim'in sınıfı bir ay boyunca boş şişe topluyor. Hedefleri 100 şişe. Ayı
 İki yüzlük kare. Her hücre bir şişedir. İlk kare dolu: 100 şişe, yani hedef. İkinci karede 30 hücre boyalı. Toplam 130 şişe var.
 :::
 
-Hedef bütündür, bu yüzden hedef %100'dür. Her şişe hedefin yüzde biridir, yani %1'dir. Sınıfın 130 şişesi var, yani hedefin 130 yüzde biri var: hedefin %130'u.
+Hedef bütündür, bu yüzden hedef %100'dür. Her şişe hedefin yüzde biridir, yani %1'dir. Sınıfın 130 şişesi var, yani hedefin 130 tane yüzde biri var: hedefin %130'u.
 
 Kesir olarak %130, $\frac{130}{100}$ eder. Bu, 1'den büyüktür. Tam sayılı kesir olarak $1\frac{30}{100} = 1\frac{3}{10}$, ondalık gösterim olarak 1.3'tür. Demek ki sınıf hedefin 1.3 katına ulaştı: bir tam hedef ve ikinci bir hedefin onda üçü.
 
 $$130\,\% = \frac{130}{100} = 1\frac{3}{10} = 1.3.$$
 
-@prop:pcent-three-names, %100'den büyük yüzdeler için de geçerlidir. Yüzde, yüzde birleri sayar ve 130 yüzde bir, 1 bütün ve 30 yüzde bir eder.
+@prop:pcent-three-names, %100'den büyük yüzdeler için de geçerlidir. Yüzde, yüzde birleri sayar ve 130 tane yüzde bir, 1 bütün ve 30 tane yüzde bir eder.
 
 ## Sayı doğrusunda yüzdeler
 
@@ -37,13 +37,13 @@ Doğru üzerindeki onda birlik her adım %10'dur. 1'den 1.3'e 3 adım vardır, b
 ::: example ex:pcent-two-goals (İki sınıf)
 Canan'ın sınıfının da hedefi 100 şişe. 100 şişe topluyorlar. Eren'in sınıfı aynı hedef için 250 şişe topluyor. Her miktarı hedefin yüzdesi olarak ve ondalık gösterim olarak yazın.
 
-*Cevap.* Canan'ın sınıfı hedefin 100 yüzde birini toplar, bu %100 ya da 1'dir. Eren'in sınıfı hedefin 250 yüzde birini toplar, bu %250 ya da 2.5'tir. Eren'in sınıfı hedefin iki buçuk katını toplar.
+*Cevap.* Canan'ın sınıfı hedefin 100 tane yüzde birini toplar, bu %100 ya da 1'dir. Eren'in sınıfı hedefin 250 tane yüzde birini toplar, bu %250 ya da 2.5'tir. Eren'in sınıfı hedefin iki buçuk katını toplar.
 :::
 
 ::: example ex:pcent-decimals-over (1'den büyük ondalık gösterimler)
 1.5, 2 ve 1.07 sayılarını yüzde olarak yazın.
 
-*Cevap.* Yüzde birleri sayın. 1.5, 1 bütün ve 5 onda birdir, bu $100 + 50 = 150$ yüzde bir eder, yani %150'dir. 2 sayısı 200 yüzde birdir, yani %200'dür. 1.07 sayısı $100 + 7 = 107$ yüzde birdir, yani %107'dir.
+*Cevap.* Yüzde birleri sayın. 1.5, 1 bütün ve 5 tane onda birdir, bu $100 + 50 = 150$ tane yüzde bir eder, yani %150'dir. 2 sayısı 200 tane yüzde birdir, yani %200'dür. 1.07 sayısı $100 + 7 = 107$ tane yüzde birdir, yani %107'dir.
 :::
 
 ## Yüzde ne zaman %100'ü geçebilir?
@@ -57,7 +57,7 @@ Bütünün ne olduğunu sorun. Yüzde bir bütünün parçasını anlatıyorsa %
 ::: example ex:pcent-plants (Bir bitki büyüyor)
 Bir fasulye bitkisi pazartesi 100 mm boyunda. Bir hafta sonra 180 mm boyunda. Yeni boyu, pazartesi boyunun yüzde kaçıdır?
 
-*Cevap.* Pazartesi boyu olan 100 mm bütündür, yani %100'dür. Her milimetre bunun %1'idir. Yeni boy 180 mm'dir, bu da pazartesi boyunun 180 yüzde biridir. Demek ki yeni boy, pazartesi boyunun %180'idir, yani 1.8 katıdır.
+*Cevap.* Pazartesi boyu olan 100 mm bütündür, yani %100'dür. Her milimetre bunun %1'idir. Yeni boy 180 mm'dir, bu da pazartesi boyunun 180 tane yüzde biridir. Demek ki yeni boy, pazartesi boyunun %180'idir, yani 1.8 katıdır.
 :::
 
 ::: check chk:pcent-more

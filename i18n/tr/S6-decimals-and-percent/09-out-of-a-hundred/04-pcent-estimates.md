@@ -36,7 +36,7 @@ Canan, 5 sayısı yüzünden bir kutunun $\frac{1}{5}$'inin %5 olduğunu söylü
 :::
 
 ::: example ex:pcent-tank (Bir su deposu)
-Bir su deposu yarıdan biraz fazla dolu. Canan yaklaşık %55 olduğunu söylüyor. Eren yaklaşık %15 olduğunu söylüyor. Kimin tahmini daha iyi?
+Bir su deposu yarıdan biraz fazla dolu. Canan yaklaşık %55 olduğunu söylüyor. Eren yaklaşık %15 olduğunu söylüyor. Hangisinin tahmini daha iyi?
 
 *Cevap.* Yarım dolu %50'dir, yani yarıdan biraz fazla dolu olmak %50'den biraz fazla demektir. Canan'ın %55 tahmini buna yakındır. Eren'in %15 tahmini deponun beşte birinden azdır ve bu yarıdan çok daha azdır. Bu yüzden daha iyi tahmin Canan'ındır.
 :::

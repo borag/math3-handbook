@@ -24,7 +24,7 @@ Bu, herhangi iki onda bir için geçerli bir kuraldır. Genişliğin onda biri i
 
 ## 1'den büyük bir sayı
 
-$1.2 \times 0.4$ çarpımını bulun. 1.2 genişliği bir karenin kenarından uzundur, bu yüzden @fig:dmul-area-big yan yana iki yüzlük kare kullanır. Genişlik 12 sütundur, yani 1 bütün ve 2 onda bir. Yükseklik 4 satırdır.
+$1.2 \times 0.4$ çarpımını bulun. 1.2 genişliği bir karenin kenarından uzundur, bu yüzden @fig:dmul-area-big yan yana iki yüzlük kare kullanır. Genişlik 12 sütundur, yani 1 bütün ve 2 tane onda bir. Yükseklik 4 satırdır.
 
 ::: figure fig:dmul-area-big {fig=s6-dmul-area-big width=0.9}
 Yan yana iki yüzlük kare. İlk 12 sütun renkli, alttaki 4 satır taralıdır. İkisinde de bulunan 48 küçük kare boyalıdır.
@@ -33,11 +33,11 @@ Yan yana iki yüzlük kare. İlk 12 sütun renkli, alttaki 4 satır taralıdır.
 Boyalı dikdörtgenin $12 \times 4 = 48$ küçük karesi vardır ve her biri yüzde birdir. Buna göre $1.2 \times 0.4 = 0.48$. Çarpım 1.2'den küçüktür, çünkü 0.4, 1'den küçüktür (@prop:dmul-more-less).
 
 ::: example ex:dmul-tile (Bir karonun alanı)
-Bir karo 0.2 m uzunluğunda ve 0.2 m genişliğindedir. Alanı kaçtır? Karo 2 onda bir çarpı 2 onda birdir, yani $2 \times 2 = 4$ yüzde bir eder. Buna göre alan $0.04\ \text{m}^2$ olur. Bir metrekare 100 küçük kareden oluşur, bu yüzden bu karolardan 25 tanesi $1\ \text{m}^2$ alanı kaplar.
+Bir karo 0.2 m uzunluğunda ve 0.2 m genişliğindedir. Alanı kaçtır? Karo 2 tane onda bir çarpı 2 tane onda birdir, yani $2 \times 2 = 4$ tane yüzde bir eder. Buna göre alan $0.04\ \text{m}^2$ olur. Bir metrekare 100 küçük kareden oluşur, bu yüzden bu karolardan 25 tanesi $1\ \text{m}^2$ alanı kaplar.
 :::
 
 ::: pitfall pit:dmul-tenths-stay (Onda birlerin onda birlerle çarpımı onda bir değildir)
-Bazı okurlar $0.3 \times 0.7 = 2.1$ yazar ya da nedenini bilmeden $0.3 \times 0.7 = 0.21$ yazar. 2.1 çarpımı 2'den büyüktür, ama 0.3 çarpı 0.7 dikdörtgeni 1 çarpı 1 karesinin içine sığar. Alanı 1'den küçük olmalıdır. Toplamada onda birler ile onda birler yine onda birler verir. Çarpmada ise onda birler çarpı onda birler yüzde birler verir.
+Bazı öğrenciler $0.3 \times 0.7 = 2.1$ yazar ya da nedenini bilmeden $0.3 \times 0.7 = 0.21$ yazar. 2.1 çarpımı 2'den büyüktür, ama 0.3 çarpı 0.7 dikdörtgeni 1 çarpı 1 karesinin içine sığar. Alanı 1'den küçük olmalıdır. Toplamada onda birler ile onda birler yine onda birler verir. Çarpmada ise onda birler çarpı onda birler yüzde birler verir.
 :::
 
 ::: check chk:dmul-tenths

@@ -18,28 +18,28 @@ Bir yüzlük kare. İlk 37 hücre, yani 3 sütun ve 7 hücre taralıdır. Öbür
 
 Boyalı hücreler geriye kalır. 6 tam sütun ve 3 hücre var, yani 63 hücre kalır: $1 - 0.37 = 0.63$ m.
 
-Bunu 100'e tamamlayan çiftlerle de bulabilirsiniz. 37 ile 63'ün toplamı 100'dür, yani 37 yüzde bir ile 63 yüzde bir, 1 bütün eder. Bir ondalık gösterimi 1'den çıkarmak için, onunla birlikte 100 eden yüzde bir sayısını bulun.
+Bunu 100'e tamamlayan çiftlerle de bulabilirsiniz. 37 ile 63'ün toplamı 100'dür, yani 37 tane yüzde bir ile 63 tane yüzde bir, 1 bütün eder. Bir ondalık gösterimi 1'den çıkarmak için, onunla birlikte 100 eden yüzde bir sayısını bulun.
 
 ## Bir birliği ya da bir onda biri bozmak
 
 $5.2 - 1.75$ işlemini yapın. 5.2 sayısında yüzde bir yoktur, bu yüzden onu 5.20 diye yazın. O zaman noktalar @fig:dadd-sub-columns içindeki gibi alt alta gelir.
 
 ::: figure fig:dadd-sub-columns {fig=s6-dadd-sub-columns width=0.45}
-Alt alta $5.20 - 1.75$. 5.20 içindeki 0 vurgu renginde gösterilmiştir. 2 onda bir üstü çizilir ve 11 olur, 0 yüzde bir 10 olur, 5 birlik de 4 olur. Fark 3.45'tir.
+Alt alta $5.20 - 1.75$. 5.20 içindeki 0 vurgu renginde gösterilmiştir. 2 tane onda bir üstü çizilir ve 11 olur, 0 tane yüzde bir 10 olur, 5 birlik de 4 olur. Fark 3.45'tir.
 :::
 
-- *Yüzde birler.* $0 - 5$ yapılamaz. 2 onda birden 1'ini 10 yüzde bire bozun. Şimdi 1 onda bir ve 10 yüzde bir var. $10 - 5 = 5$.
-- *Onda birler.* $1 - 7$ yapılamaz. 5 birlikten 1'ini 10 onda bire bozun. Şimdi 4 birlik ve $1 + 10 = 11$ onda bir var. $11 - 7 = 4$.
+- *Yüzde birler.* $0 - 5$ yapılamaz. 2 tane onda birden 1'ini 10 tane yüzde bire bozun. Şimdi 1 tane onda bir ve 10 tane yüzde bir var. $10 - 5 = 5$.
+- *Onda birler.* $1 - 7$ yapılamaz. 5 birlikten 1'ini 10 tane onda bire bozun. Şimdi 4 birlik ve $1 + 10 = 11$ tane onda bir var. $11 - 7 = 4$.
 - *Birler.* $4 - 1 = 3$.
 
-Demek ki $5.2 - 1.75 = 3.45$. Bir toplamayla kontrol edin: $3.45 + 1.75 = 5.20$. Kontroldeki eldeler, çıkarmadaki bozmaları geri alır.
+Demek ki $5.2 - 1.75 = 3.45$. Bir toplamayla kontrol edin: $3.45 + 1.75 = 5.20$. Kontroldeki eldeler, çıkarmadaki bozmaların tersini yapar.
 
 ::: example ex:dadd-zeros-across (Üstteki sayıda sıfırlar)
-$4 - 2.36$ işlemini yapın. 4'ü 4.00 diye yazın. Bozulacak onda bir ve yüzde bir yok, bu yüzden önce 4 birlikten 1'ini 10 onda bire bozun. Sonra bu 10 onda birden 1'ini 10 yüzde bire bozun. Şimdi 3 birlik, 9 onda bir ve 10 yüzde bir var. Yüzde birler: $10 - 6 = 4$. Onda birler: $9 - 3 = 6$. Birler: $3 - 2 = 1$. Demek ki $4 - 2.36 = 1.64$.
+$4 - 2.36$ işlemini yapın. 4'ü 4.00 diye yazın. Bozulacak onda bir ve yüzde bir yok, bu yüzden önce 4 birlikten 1'ini 10 tane onda bire bozun. Sonra bu 10 tane onda birden 1'ini 10 tane yüzde bire bozun. Şimdi 3 birlik, 9 tane onda bir ve 10 tane yüzde bir var. Yüzde birler: $10 - 6 = 4$. Onda birler: $9 - 3 = 6$. Birler: $3 - 2 = 1$. Demek ki $4 - 2.36 = 1.64$.
 :::
 
 ::: pitfall pit:dadd-empty-place (Boş basamak yok sayılmaz)
-$5.2 - 1.75$ işleminde bazı okurlar cevabın yüzde birler basamağına 5 yazar. 5'in üstünde boş bir basamak görürler ve sanki boş basamak yokmuş gibi 5'i aşağı indirirler. 3.55 bulurlar. Oysa boş basamak 0 yüzde bir demektir ve 0 yüzde birden bozmadan 5 yüzde bir çıkaramayız. Önce 0'ı yazın. O zaman bir onda biri bozmanız gerektiğini görürsünüz.
+$5.2 - 1.75$ işleminde bazı okurlar cevabın yüzde birler basamağına 5 yazar. 5'in üstünde boş bir basamak görürler ve sanki boş basamak yokmuş gibi 5'i aşağı indirirler. 3.55 bulurlar. Oysa boş basamak 0 tane yüzde bir demektir ve 0 tane yüzde birden bozmadan 5 tane yüzde bir çıkaramayız. Önce 0'ı yazın. O zaman bir onda biri bozmanız gerektiğini görürsünüz.
 :::
 
 ## Sayı doğrusunda ileriye doğru saymak

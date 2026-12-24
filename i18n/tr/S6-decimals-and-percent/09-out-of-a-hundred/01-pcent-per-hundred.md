@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-İngilizcedeki “percent” (yüzde) sözcüğü, Latincede “her yüz için” anlamına gelen sözcüklerden gelir. Bir yüzde, bir bütünün kaç yüzde birine sahip olduğunuzu söyler.
+“Yüzde” sözcüğü anlamını kendisi söyler: %35, yüzde 35, yani her yüz parçanın 35'i demektir. Yüzde, bir bütünün kaç tane yüzde birinin alındığını söyler.
 
 ## Yeni adıyla yüzde birler
 
 @fig:pcent-opening içindeki bahçede 100 eşit parsel var, bu yüzden her parsel bahçenin yüzde biridir. Domateslerin 35 parseli var. Bunu üç biçimde söyleyebiliriz:
 
-- bahçenin 35 yüzde biri: $\frac{35}{100}$;
+- bahçenin 35 tane yüzde biri: $\frac{35}{100}$;
 - 0.35 ondalık gösterimi;
 - bahçenin yüzde 35'i.
 
@@ -23,7 +23,7 @@ Bir parsel bahçenin %1'idir. Yani %1, bir yüzde birdir: $\%1 = \frac{1}{100} =
 ::: example ex:pcent-beans (Fasulye ve çiçekler)
 Bahçenin yüzde kaçı fasulyedir? Yüzde kaçı çiçektir?
 
-*Cevap.* Fasulyenin 100 parselden 20'si var, bu da 20 yüzde birdir. Demek ki bahçenin %20'si fasulyedir. Çiçeklerin $100 - 35 - 20 = 45$ parseli var, bu yüzden bahçenin %45'i çiçektir.
+*Cevap.* Fasulyenin 100 parselden 20'si var, bu da 20 tane yüzde birdir. Demek ki bahçenin %20'si fasulyedir. Çiçeklerin $100 - 35 - 20 = 45$ parseli var, bu yüzden bahçenin %45'i çiçektir.
 :::
 
 ## Parçalar %100 eder
@@ -49,7 +49,7 @@ Küçük bir okulun her çocuğu için bir tane olmak üzere yüz pul. 23 dolu p
 ::: example ex:pcent-walk (Okula hangi çocuklar yürüyor?)
 @fig:pcent-children içinde çocukların yüzde kaçı okula yürüyor? Yüzde kaçı yürümüyor?
 
-*Cevap.* 100 çocuğun 23'ü yürüyor, bu da okulun 23 yüzde biridir. Demek ki çocukların %23'ü yürüyor. @prop:pcent-parts-add uyarınca öbür $\%(100 - 23) = \%77$ yürümüyor. Kontrol etmek için 77 halkayı sayabilirsiniz.
+*Cevap.* 100 çocuğun 23'ü yürüyor, bu da okulun 23 tane yüzde biridir. Demek ki çocukların %23'ü yürüyor. @prop:pcent-parts-add uyarınca öbür $\%(100 - 23) = \%77$ yürümüyor. Kontrol etmek için 77 halkayı sayabilirsiniz.
 :::
 
 Bir yüzde her zaman bir bütüne aittir. “Çocukların %23'ü”, okuldaki çocukların bir parçasıdır. “Bahçenin %35'i”, bahçenin bir parçasıdır. Bir yüzde okuduğunuzda şunu sorun: neyin yüzdesi?

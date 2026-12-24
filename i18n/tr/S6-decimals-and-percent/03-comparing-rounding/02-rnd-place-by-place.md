@@ -33,7 +33,7 @@ Tabloyu soldan okuyun. Birler basamağındaki rakamlar aynıdır: 2, 2 ve 2. Ond
 :::
 
 ::: proof (Neden işe yarar)
-2.30 ve 2.25 sayılarını alın. İkisinin de 2 ondalık basamağı var, yani ikisi de yüzde birleri sayar: 2.30, 230 yüzde bir; 2.25 ise 225 yüzde birdir. Şimdi aynı birimle iki doğal sayıyı, 230 ve 225'i karşılaştırırız. S2, Bölüm 2'de doğal sayıları soldan başlayarak basamak basamak karşılaştırmıştınız: rakamların ilk kez farklı olduğu basamak karar verir. Burada bu basamak, 230 ve 225 sayılarının onlar basamağıdır; bu da 2.30 ve 2.25 sayılarının onda birler basamağıdır. Yani $230 > 225$ ve $2.30 > 2.25$.
+2.30 ve 2.25 sayılarını alın. İkisinin de 2 ondalık basamağı var, yani ikisi de yüzde birleri sayar: 2.30, 230 tane yüzde bir; 2.25 ise 225 tane yüzde birdir. Şimdi aynı birimle iki doğal sayıyı, 230 ve 225'i karşılaştırırız. S2, Bölüm 2'de doğal sayıları soldan başlayarak basamak basamak karşılaştırmıştınız: rakamların ilk kez farklı olduğu basamak karar verir. Burada bu basamak, 230 ve 225 sayılarının onlar basamağıdır; bu da 2.30 ve 2.25 sayılarının onda birler basamağıdır. Yani $230 > 225$ ve $2.30 > 2.25$.
 :::
 
 ::: example ex:rnd-whole-first (Önce tam kısım gelir)
@@ -45,11 +45,11 @@ Tabloyu soldan okuyun. Birler basamağındaki rakamlar aynıdır: 2, 2 ve 2. Ond
 :::
 
 ::: pitfall pit:rnd-longer-larger (Daha çok rakam daha büyük demek değildir)
-Eren, $25 > 3$ olduğu için $2.25 > 2.3$ dedi. Noktadan sonraki rakamları bir doğal sayı gibi okudu. Oysa 25, 25 yüzde birdir; 3 ise 3 onda birdir. Bunları karşılaştırmak için $2.3 = 2.30$ yazın. O zaman 30 yüzde bir, 25 yüzde birden fazladır.
+Eren, $25 > 3$ olduğu için $2.25 > 2.3$ dedi. Noktadan sonraki rakamları bir doğal sayı gibi okudu. Oysa 25, 25 tane yüzde birdir; 3 ise 3 tane onda birdir. Bunları karşılaştırmak için $2.3 = 2.30$ yazın. O zaman 30 tane yüzde bir, 25 tane yüzde birden fazladır.
 :::
 
 ::: pitfall pit:rnd-shorter-larger (Daha az rakam daha büyük demek değildir)
-Kim, “0.4'ün onda birleri var, onda birler yüzde birlerden büyüktür” diyerek $0.4 > 0.45$ olduğunu söylüyor. Ama 0.45 sayısında da 4 onda bir var, üstüne 5 yüzde bir daha var. $0.4 = 0.40$ yazın. O zaman 40 yüzde bir, 45 yüzde birden azdır, yani $0.4 < 0.45$.
+Kim, “0.4'ün onda birleri var, onda birler yüzde birlerden büyüktür” diyerek $0.4 > 0.45$ olduğunu söylüyor. Ama 0.45 sayısında da 4 tane onda bir var, üstüne 5 tane yüzde bir daha var. $0.4 = 0.40$ yazın. O zaman 40 tane yüzde bir, 45 tane yüzde birden azdır, yani $0.4 < 0.45$.
 :::
 
 ::: check chk:rnd-compare

@@ -12,7 +12,7 @@ Cevaplar kitabın sonundadır (@sec:s6-answers). Her cevabın yanında, o fikri 
 
 ## Sorular
 
-1. 4752 sayısında 7 rakamının değeri nedir? 5 rakamının değeri nedir?
+1. 4752 sayısında 7 rakamının basamak değeri kaçtır? 5 rakamının basamak değeri kaçtır?
 2. $36 \times 10$, $36 \times 100$ ve $4500 \div 100$ işlemlerini yapın.
 3. 4372 sayısını en yakın yüzlüğe yuvarlayın.
 4. $1236 \div 4$ işlemini yapın.
@@ -22,12 +22,12 @@ Cevaplar kitabın sonundadır (@sec:s6-answers). Her cevabın yanında, o fikri 
 8. $\frac{3}{10}$ ile $\frac{25}{100}$ kesirlerinden hangisi büyüktür? Nedenini söyleyin.
 9. $\frac{3}{10} + \frac{4}{10}$ ve $\frac{7}{10} - \frac{2}{10}$ işlemlerini yapın.
 10. $\frac{1}{2} + \frac{1}{4}$ ve $\frac{3}{10} + \frac{7}{100}$ işlemlerini yapın.
-11. $\frac{23}{10}$ kesrini tam sayılı kesir olarak yazın. $1\frac{7}{10}$ kesrini kesir olarak yazın.
+11. $\frac{23}{10}$ kesrini tam sayılı kesir olarak yazın. $1\frac{7}{10}$ tam sayılı kesrini bileşik kesir olarak yazın.
 12. 20'nin $\frac{3}{4}$'ünü bulun.
 13. $\frac{3}{10} \times \frac{7}{10}$ işlemini yapın.
 14. 3'te kaç tane yarım var? Bölme işlemini yazın.
 15. Boşlukları doldurun. 1 m ___ cm'dir. 1 cm ___ mm'dir. 1 kg ___ g'dır. 1 L ___ mL'dir.
 
 ::: figure fig:s6-ready-pictures {fig=s6-ready-pictures width=0.9}
-Test için iki resim. (a) 10 eşit sütuna bölünmüş bir kare. Bazı sütunlar boyalı. (b) 0'dan 1'e kadar giden ve 5 eşit adıma bölünmüş bir sayı doğrusu. Yalnızca 0 ve 1'in sayıları yazılı. Bir nokta, bir çentiğin üzerinde duruyor.
+Test için iki resim. (a) 10 eşit sütuna bölünmüş bir kare. Bazı sütunlar boyalı. (b) 0'dan 1'e kadar giden ve 5 eşit aralığa bölünmüş bir sayı doğrusu. Yalnızca 0 ve 1'in sayıları yazılı. Bir nokta, bir çentiğin üzerinde duruyor.
 :::

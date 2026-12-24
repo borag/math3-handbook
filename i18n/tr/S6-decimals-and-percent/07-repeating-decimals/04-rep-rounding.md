@@ -10,12 +10,12 @@ Kim, 1 m uzunluğundaki kurdeleyi 3 eşit parçaya kesmek istiyor. Her parça $\
 
 ## Ondalık gösterimi yuvarlayın
 
-Gerçek şeyleri ölçerken ya da paylaştırırken devirli ondalık gösterimi yuvarlamak gerekir. Bölüm 3'te yuvarlamayı öğrendiniz. İki ondalık basamağa yuvarlamak için noktadan sonraki üçüncü rakama bakın. Bu rakam 5 ya da daha büyükse yukarı yuvarlayın.
+Gerçek şeyleri ölçerken ya da paylaştırırken devirli ondalık gösterimi yuvarlamak gerekir. Bölüm 3'te yuvarlamayı öğrendiniz. Yüzde birler basamağına yuvarlamak için noktadan sonraki üçüncü rakama bakın. Bu rakam 5 ya da daha büyükse yukarı yuvarlayın.
 
-Kim iki ondalık basamağa yuvarlıyor: $0.333\ldots$ m $\approx 0.33$ m, yani 33 cm. 33 cm'lik üç parça 99 cm tutar ve 1 cm kurdele artar. Bir kurdele için 1 cm küçük bir miktardır, bu yüzden Kim 33 cm'den memnundur.
+Kim yüzde birler basamağına yuvarlıyor: $0.333\ldots$ m $\approx 0.33$ m, yani 33 cm. 33 cm'lik üç parça 99 cm tutar ve 1 cm kurdele artar. Bir kurdele için 1 cm küçük bir miktardır, bu yüzden Kim 33 cm'den memnundur.
 
 ::: example ex:rep-round-two-thirds (Üçte ikiyi yuvarlayın)
-$\frac{2}{3} = 0.666\ldots$ sayısını iki ondalık basamağa yuvarlayın. Üçüncü rakam 6'dır, yani 5 ya da daha büyüktür, bu yüzden yukarı yuvarlayın: $\frac{2}{3} \approx 0.67$. Bir ondalık basamağa yuvarlarsak ikinci rakam 6 olduğundan $\frac{2}{3} \approx 0.7$ olur.
+$\frac{2}{3} = 0.666\ldots$ sayısını yüzde birler basamağına yuvarlayın. Üçüncü rakam 6'dır, yani 5 ya da daha büyüktür, bu yüzden yukarı yuvarlayın: $\frac{2}{3} \approx 0.67$. Onda birler basamağına yuvarlarsak ikinci rakam 6 olduğundan $\frac{2}{3} \approx 0.7$ olur.
 :::
 
 ::: example ex:rep-share-ten (10 m'yi paylaştırın)
@@ -53,7 +53,7 @@ Oyun için sekiz kesir kartı. Boyalı kartlardaki ondalık gösterimler devrede
 Oyunu zorlaştırmak için “devreder” diyen oyuncu, ondalık gösterimi çizgiyle de yazsın.
 
 ::: check chk:rep-rounding
-1. $\frac{1}{6} = 0.1\overline{6}$ sayısını iki ondalık basamağa yuvarlayın.
+1. $\frac{1}{6} = 0.1\overline{6}$ sayısını yüzde birler basamağına yuvarlayın.
 2. Kim, $\frac{2}{3} \times 3 = 0.67 \times 3 = 2.01$ diyor. Hatası nedir? Kesin cevap kaçtır?
 3. Biter mi, devreder mi? $\frac{7}{8}$, $\frac{4}{9}$, $\frac{9}{12}$.
 :::

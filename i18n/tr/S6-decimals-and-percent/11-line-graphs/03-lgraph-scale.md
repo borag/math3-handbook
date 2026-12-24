@@ -14,7 +14,7 @@ Kim'in ateşi var. Annesi her iki saatte bir ateşini ölçüp not ediyor.
 
 ## Ölçeği değerlerin olduğu yerden başlatın
 
-Bütün ölçümler 37 ile 39 arasındadır. 0'dan 40'a giden bir ölçekte her nokta üst kısma yakın durur. Değişimler 2 dereceden azdır, bu yüzden çizgi neredeyse düz görünür ve onda birleri okuyamazsınız. Bu yüzden Kim'in annesi ölçeği 36'dan başlatıyor. @fig:lgraph-decimal-scale onun grafiğini gösteriyor. Eksenin altındaki zikzak, ölçeğin bir kısmının kesildiğini gösterir: 0'dan 36'ya kadar olan kısım.
+Bütün ölçümler 37 ile 39 arasındadır. 0'dan 40'a giden bir ölçekte her nokta üst kısma yakın durur. Değişimler 2 dereceden azdır, bu yüzden çizgi neredeyse düz görünür ve onda birleri okuyamazsınız. Bu yüzden Kim'in annesi ölçeği 36'dan başlatıyor. @fig:lgraph-decimal-scale onun grafiğini gösteriyor. Eksenin alt ucundaki zikzak, ölçeğin bir kısmının kesildiğini gösterir: 0'dan 36'ya kadar olan kısım.
 
 ::: figure fig:lgraph-decimal-scale {fig=s6-lgraph-decimal-scale width=0.9}
 Kim'in sıcaklığını saat 8'den 18'e kadar gösteren bir çizgi grafiği. Ölçek, bir zikzak kesintiden sonra 36'dan başlar. Her 0.2 derecede bir çizgi vardır ve 36, 37, 38 ve 39'da birer sayı yazılıdır.
@@ -45,7 +45,7 @@ Kim'in grafiğinde saat 12'deki nokta, saat 8'deki noktadan iki kattan fazla yü
 :::
 
 ::: check chk:lgraph-scale
-1. Kim'in sıcaklığı saat 14'te ve saat 18'de kaçtı?
+1. Kim'in ateşi saat 14'te ve saat 18'de kaçtı?
 2. Bir ölçekte 0'da ve 1'de birer sayı var ve aralarında 4 aralık var. Her adım kaçtır?
 3. Bir eksenin altındaki zikzak size ne söyler?
 :::

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bölümün başında domatesler bahçenin 100 parselinden 35'ini kaplıyor. Bu, bahçenin 35 yüzde biri, yani 0.35 ya da %35'tir.
+- Bölümün başında domatesler bahçenin 100 parselinden 35'ini kaplıyor. Bu, bahçenin 35 tane yüzde biri, yani 0.35 ya da %35'tir.
 - Yüzde, yüzde birleri sayar. % işareti yüzde birler demektir: $\%p = \frac{p}{100}$ (@prop:pcent-three-names).
 - %1, bir yüzde birdir: $\frac{1}{100} = 0.01$. %100, bütündür, yani 1'dir. %0, bütünden hiçbir parça yok demektir.
 - Bir yüzde bir bütüne aittir. Şunu sorun: neyin yüzdesi?

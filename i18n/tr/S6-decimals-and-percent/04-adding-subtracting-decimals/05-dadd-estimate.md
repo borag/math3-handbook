@@ -13,7 +13,7 @@ Ondalık gösterimlerle yapılan hataların çoğu, bir rakamın ya da ondalık 
 Bir toplamı ya da bir farkı tahmin etmek için her ondalık gösterimi, Bölüm 3'te öğrendiğiniz gibi en yakın doğal sayıya yuvarlayın. Sonra doğal sayıları zihninizden toplayın ya da çıkarın.
 
 ::: example ex:dadd-estimate-sum (Bir toplamı tahmin edin)
-$3.67 + 2.85$ işlemini tahmin edin. 3.67 sayısı 4'e, 2.85 sayısı 3'e yakındır. Bu yüzden toplam $4 + 3 = 7$'ye yakındır. Kesin toplam 6.52'dir ve 7'ye yakındır. 5.52 ya da 65.2 gibi bir cevap 7'den uzak olurdu, bu yüzden yanlış olurdu.
+$3.67 + 2.85$ işleminin sonucunu tahmin edin. 3.67 sayısı 4'e, 2.85 sayısı 3'e yakındır. Bu yüzden toplam $4 + 3 = 7$'ye yakındır. Kesin toplam 6.52'dir ve 7'ye yakındır. 5.52 ya da 65.2 gibi bir cevap 7'den uzak olurdu, bu yüzden yanlış olurdu.
 :::
 
 ::: example ex:dadd-estimate-ribbon (Eren'in kurdelesi yeniden)
@@ -41,7 +41,7 @@ Bir torba pirincin kütlesi 2.5 kg. Canan'ın annesi pazartesi 0.75 kg, salı 1.
 :::
 
 ::: check chk:dadd-estimate
-1. $5.8 + 3.15$ işlemini tahmin edin, sonra kesin toplamı bulun.
+1. $5.8 + 3.15$ işleminin sonucunu tahmin edin, sonra kesin toplamı bulun.
 2. Eren, $12.6 - 4.85 = 77.5$ olduğunu söylüyor. Onun yanlış olduğunu bir tahminle gösterin.
 3. Bir bitki 0.35 m boyunda. Bir ayda 0.18 m uzuyor. Şimdi boyu kaç metre? Bir şerit modeli çizin.
 :::
