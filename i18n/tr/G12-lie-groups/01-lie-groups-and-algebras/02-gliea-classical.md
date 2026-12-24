@@ -1,7 +1,7 @@
 ---
 title: "Klasik gruplar"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/02-gliea-classical.md
-source_hash: "52f16a22"
+source_hash: "ff1ecc9c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -77,10 +77,10 @@ Birincisi, bir pozitif ve bir negatif koordinatta alındığında, $SO(p, q)$ ve
 $SU(3)$'ün boyutu $9 - 1 = 8$, $Sp(2)$'ninki $2 \cdot 5 = 10$, $SO(5)$'inki $5 \cdot 4/2 = 10$ ve $SO(1, 3)$'ünki $4 \cdot 3/2 = 6$'dır. İki boyutun da $10$ olması bir rastlantı değildir: Bölüm 4, $Sp(2)$ ve $SO(5)$'in Lie cebirlerinin izomorf olduğunu gösterir.
 :::
 
-@fig:gliea-classical içindeki resim grupları cisme ve forma göre dizer.
+@fig:gliea-classical içindeki resim grupları skalerlere ve forma göre dizer.
 
 ::: figure fig:gliea-classical {fig=g12-gliea-classical width=1.0}
-Bir formun grupları, gerçek boyutlarıyla. Her satır bir cisim, her sütun bir form türüdür ve $m = p + q$'dur. Kompakt gruplar gölgelidir. $O(p, q)$ ve $U(p, q)$ grupları, kompakt olmadıkları $pq > 0$ durumu için çizilmiştir. $\mathbb{H}$ üzerinde yalnızca Hermitsel sütunu doludur, çünkü metin orada başka bir form kullanmaz.
+Bir formun grupları, gerçek boyutlarıyla. Her satır $\mathbb{R}$, $\mathbb{C}$, $\mathbb{H}$'den biri, her sütun bir form türüdür ve $m = p + q$'dur. Kompakt gruplar gölgelidir. $O(p, q)$ ve $U(p, q)$ grupları, kompakt olmadıkları $pq > 0$ durumu için çizilmiştir. $\mathbb{H}$ üzerinde yalnızca Hermitsel sütunu doludur, çünkü metin orada başka bir form kullanmaz.
 :::
 
 ::: check chk:gliea-classical

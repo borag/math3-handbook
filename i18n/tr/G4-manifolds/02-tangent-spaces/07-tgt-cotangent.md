@@ -1,7 +1,7 @@
 ---
 title: Kotanjant vektörler
 source: content/G4-manifolds/02-tangent-spaces/07-tgt-cotangent.md
-source_hash: "63df9570"
+source_hash: "6daa07b9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Pürüzsüz bir $f$ fonksiyonu için $T_{f(p)}\mathbb{R}$ uzayını $c \, d/dt \
 $$ df_p(v) = v(f) , \qquad v \in T_pM . $$ {#eq:tgt-df}
 Gerçekten de $df_p(v)$, $g \mapsto v(g \circ f)$ türetmesidir ve onun $d/dt$ katsayısı, $\mathbb{R}$'nin $t$ koordinat fonksiyonu üzerindeki değeri olan $v(f)$'dir. Yani $df_p$, $f$'nin $p$ noktasındaki bütün teğet vektörler boyunca türevlerini kaydeder. $\mathbb{R}^n$'de $df_{\mathbf{a}}(\mathbf{v}) = \nabla f(\mathbf{a}) \cdot \mathbf{v}$ olur: kovektör, sütun vektörlerine etki eden kısmi türevler satırıdır.
 
-::: proposition prop:tgt-dual-basis (Bir haritanın dual tabanı)
+::: proposition prop:tgt-dual-basis (Bir haritanın dual tabanı) {lean="none: this library has not stated it yet"}
 $(x^i)$, $p$ noktasındaki pürüzsüz bir haritanın koordinatları olsun. $dx^1|_p, \dots, dx^n|_p$ kovektörleri, $\partial/\partial x^1|_p, \dots, \partial/\partial x^n|_p$ tabanının [[dual-basis|dual taban]]ını oluşturur (@def:dual-basis). $p$ yakınında pürüzsüz bir $f$ için ve her $\omega \in T_p^*M$ kovektörü için şu eşitlikler vardır:
 $$ df_p = \sum_{i=1}^n \frac{\partial f}{\partial x^i}(p) \, dx^i|_p , \qquad \omega = \sum_{i=1}^n \omega\Big( \frac{\partial}{\partial x^i}\Big|_p \Big) \, dx^i|_p . $$ {#eq:tgt-df-coordinates}
 $(\tilde{x}^j)$ ikinci bir haritanın koordinatları ise şu eşitlikler vardır:

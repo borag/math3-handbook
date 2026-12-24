@@ -1,7 +1,7 @@
 ---
 title: "Hopf lemması ve güçlü maksimum ilkesi"
 source: content/N11-elliptic-equations/05-maximum-principles/03-emx-strong.md
-source_hash: "937cc290"
+source_hash: "a661a3c8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -62,10 +62,10 @@ $U$ bağlantılı olsun ve $L$, $c$'nin işareti ne olursa olsun, @thm:emx-stron
 $u$, $U$'nun bir noktasında $0$ ise $-u$'nun orada $0$ maksimumu vardır ve @thm:emx-strong, $u = 0$ verir. Son iddia, yuvarda $-u$ için, 3. durumda, @lem:emx-hopf lemmasıdır.
 :::
 
-::: example ex:emx-ordered (İki çözüm birbirine değemez)
+::: example ex:emx-ordered (Birbirinden farklı iki sıralı çözüm birbirine değemez)
 $U$ bağlantılı olsun, $f$, $\mathbb{R}$ üzerinde $C^1$ sınıfından olsun ve $u \le v$, $-\Delta u = f(u)$'nun, $U$ üzerinde $C^2$ sınıfından iki sınırlı çözümü olsun. Farkları $w = v - u \ge 0$ şunu sağlar:
 $$ -\Delta w = f(v) - f(u) = -c \, w , \qquad c(x) = -\int_0^1 f' \big( u(x) + s w(x) \big) \, ds . $$ {#eq:emx-difference}
-$c$ fonksiyonu sınırlıdır, işareti bilinmez. @cor:emx-positive gereğince her yerde $w > 0$'dır ya da her yerde $w = 0$'dır. Demek ki sıralı çözümler birbirine hiçbir zaman değmez.
+$c$ fonksiyonu sınırlıdır, işareti bilinmez. @cor:emx-positive gereğince her yerde $w > 0$'dır ya da her yerde $w = 0$'dır. Demek ki birbirinden farklı iki sıralı çözüm birbirine hiçbir zaman değmez.
 :::
 
 ::: check chk:emx-strong

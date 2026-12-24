@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A6-modules/01-modules-over-rings/summary.md
-source_hash: "cf40bf48"
+source_hash: "a198e671"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,16 +18,16 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| ${}_RM$ | bir sol R-modül M | @sec:lmod-left |
-| $M_R$ | bir sağ R-modül M | @sec:lmod-right |
-| ${}_RM_S$ | bir (R, S)-çift modülü M | @sec:lmod-right |
-| $V_A$ | A matrisinin k[x]-modülü | @sec:lmod-concrete |
-| $k[G]$ | bir G grubunun k üzerindeki grup cebiri | @sec:lmod-left |
+| ${}_RM$ | bir sol $R$-modül $M$ | @sec:lmod-left |
+| $M_R$ | bir sağ $R$-modül $M$ | @sec:lmod-right |
+| ${}_RM_S$ | bir $(R, S)$-çift modülü $M$ | @sec:lmod-right |
+| $V_A$ | $A$ matrisinin $k[x]$-modülü | @sec:lmod-concrete |
+| $k[G]$ | bir $G$ grubunun $k$ üzerindeki grup cebiri | @sec:lmod-left |
 | $\mathbb{H}$ | kuaterniyonlar | @sec:lmod-left |
-| $A_1(k)$ | k üzerindeki Weyl cebiri | @sec:lmod-left |
+| $A_1(k)$ | $k$ üzerindeki Weyl cebiri | @sec:lmod-left |
 | $T_2(k)$ | üst üçgen 2 çarpı 2 matrisler | @sec:lmod-left |
-| $R^{\mathrm{op}}$ | R'nin, çarpımı r * s = sr olan karşıt halkası | @sec:lmod-right |
-| $\operatorname{End}_R(M)$ | M'nin endomorfizma halkası | @sec:lmod-endomorphisms |
-| $\rho_a$ | a ile sağdan çarpma | @sec:lmod-endomorphisms |
+| $R^{\mathrm{op}}$ | $R$'nin, çarpımı $r * s = sr$ olan karşıt halkası | @sec:lmod-right |
+| $\operatorname{End}_R(M)$ | $M$'nin endomorfizma halkası | @sec:lmod-endomorphisms |
+| $\rho_a$ | $a$ ile sağdan çarpma | @sec:lmod-endomorphisms |
 | $S'$, $S''$ | bir matris kümesinin komütantı ve çift komütantı | @sec:lmod-endomorphisms |
-| $kQ$ | bir Q sadağının k üzerindeki yol cebiri | @sec:lmod-quivers |
+| $kQ$ | bir $Q$ sadağının $k$ üzerindeki yol cebiri | @sec:lmod-quivers |

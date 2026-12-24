@@ -1,7 +1,7 @@
 ---
 title: "Siegel ve Walfisz teoremi"
 source: content/T3-analytic-number-theory/08-siegel-walfisz/06-ansg-siegel-walfisz.md
-source_hash: "9fac2bcd"
+source_hash: "9dec7674"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ $$ 2 x^{\beta_1} \le 2 x e^{-C (\log x)^{3/4}} \le 2 \exp\Big( \frac{4 \kappa^3}
 *$\theta$ ve $\pi$ fonksiyonları.* $\psi(x; q, a) - \theta(x; q, a)$ farkı en çok, $k \ge 2$ olan $p^k \le x$ kuvvetleri üzerinden $\log p$'nin toplamıdır. Bu $O(\sqrt x \log x)$'tir. $\pi$ için kısmi toplamayı kullanırız ve bir zorluk vardır: küçük $t$ için $q$ modülü $(\log t)^A$'dan büyük olabilir, dolayısıyla ilk kısım uygulanamaz. $t \ge \sqrt x$ için $A$ yerine $A + 1$ ile uygulanır ve daha küçük $t$'ler yalnızca $O(\sqrt x)$ ekler. Ayrıntılar @exr:ansg-pi-form alıştırmasında isteniyor.
 :::
 
-Bu, **Siegel-Walfisz teoremi**dir (Siegel-Walfisz theorem). Önce $A$ sabitlenir, sonra $x$ büyür: teorem $q = e^{\sqrt{\log x}}$ üzerine hiçbir şey söylemez. $\kappa$ sabiti bütün $A$'lar için aynıdır ve hesaplanabilir. Bilinmeyen her şey $O_A$'nın sabitindedir, çünkü @eq:ansg-bad-term-small içindeki $C$'nin ne kadar küçük olduğunu hiç kimse bilmiyor.
+Bu, **Siegel-Walfisz teoremi**dir (Siegel-Walfisz theorem). Önce $A$ sabitlenir, sonra $x$ büyür: teorem $q = e^{\sqrt{\log x}}$ üzerine hiçbir şey söylemez. $\kappa$ sabiti bütün $A$'lar için aynıdır ve hesaplanabilir. Bilinmeyen her şey $O_A$'nın sabitindedir, çünkü ispat, @eq:ansg-bad-term-small içindeki $C$'nin ne kadar küçük olduğunu söylemez.
 
 *Etkin kısım.* $A < 1$ için @cor:ansg-zero yerine @prop:anzr-effective kullanılabilir. O zaman $(1 - \beta_1) \log x$, en az bir sabit çarpı $\frac{(\log x)^{1 - A/2}}{(\log \log x)^3}$'tür ve bu, yeterince büyük bütün $x$'ler için $\kappa \sqrt{\log x}$'ten büyüktür. Demek ki $A < 1$ için bütün sabitler hesaplanabilir. $1 \le A < 2$ için aynı düşünce, daha büyük bir hatayla etkin bir teorem verir; örneğin, sabit tutulan bir $\delta < 1 - \frac A2$ için $x \exp( -(\log x)^\delta )$.
 

@@ -1,7 +1,7 @@
 ---
 title: "18 değişkenli bir form"
 source: content/T5-local-fields/10-positive-characteristic/08-lpos-terjanian.md
-source_hash: "a569ff48"
+source_hash: "08a9b939"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Birimin ayrışımının kullanımları
 source: content/G4-manifolds/04-partitions-whitney/03-pou-uses.md
-source_hash: "42ca4de9"
+source_hash: "99a5ce79"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Bu, G1'deki Urysohn lemmasının pürüzsüz biçimidir. Mathlib'de bu `exists_c
 
 Kapalı bir $A \subseteq M$ kümesi üzerindeki bir $f$ fonksiyonu, her $p \in A$ noktasının $M$ içinde açık bir $W_p$ komşuluğu ve $W_p$ üzerinde, $A \cap W_p$ üzerinde $f$ ile aynı olan pürüzsüz bir fonksiyon varsa, $A$ üzerinde pürüzsüzdür. Kapalı bir altmanifold için bu, Bölüm 3'ün dilim haritalarına göre, $f$'nin manifoldlar arası bir dönüşüm olarak pürüzsüz olmasıyla aynı şeydir.
 
-::: proposition prop:pou-extension (Pürüzsüz fonksiyonların genişletilmesi)
+::: proposition prop:pou-extension (Pürüzsüz fonksiyonların genişletilmesi) {lean="none: this library has smooth partitions of unity, but not this result"}
 $A \subseteq M$ kapalı olsun, $f \colon A \to \mathbb{R}^k$ fonksiyonu $A$ üzerinde pürüzsüz olsun ve $U \supseteq A$ açık olsun. O zaman $A$ üzerinde $F = f$ ve $\operatorname{supp} F \subseteq U$ olan pürüzsüz bir $F \colon M \to \mathbb{R}^k$ vardır.
 :::
 
@@ -46,7 +46,7 @@ Kompakt bir manifold üzerinde her sürekli fonksiyon bir tüketme fonksiyonudur
 
 Bir tüketme fonksiyonu, G1 anlamında bir has dönüşümdür (@def:tcpt-proper). $K \subseteq \mathbb{R}$ kompakt bir küme ise bir $(-\infty, c]$ içinde yer alır. Bu yüzden $f^{-1}(K)$, kompakt $f^{-1}\big( (-\infty, c] \big)$ kümesinin kapalı bir alt kümesidir ve kompakttır. Karşıtı için bir alt sınır gerekir: alttan sınırlı bir has fonksiyon bir tüketme fonksiyonudur. $\mathbb{R}$ üzerinde $x \mapsto x$ fonksiyonu hastır ama tüketme fonksiyonu değildir, çünkü $(-\infty, 0]$ kompakt değildir. $x \mapsto e^x$ fonksiyonu has değildir, çünkü $[0, 1]$'in ters görüntüsü $(-\infty, 0]$'dır.
 
-::: proposition prop:pou-exhaustion (Tüketme fonksiyonları vardır)
+::: proposition prop:pou-exhaustion (Tüketme fonksiyonları vardır) {lean="none: this library has smooth partitions of unity, but not this result"}
 Her pürüzsüz $M$ manifoldunun pürüzsüz bir $f \colon M \to [1, \infty)$ tüketme fonksiyonu vardır.
 :::
 

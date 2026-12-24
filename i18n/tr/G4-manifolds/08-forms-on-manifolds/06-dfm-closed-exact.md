@@ -1,7 +1,7 @@
 ---
 title: Kapalı ve tam formlar
 source: content/G4-manifolds/08-forms-on-manifolds/06-dfm-closed-exact.md
-source_hash: "0e9999e8"
+source_hash: "ece7de34"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,11 +16,11 @@ $\mathbb{R}^2 \setminus \{0\}$ üzerinde açı formu. (a) $\theta$ açısının 
 
 İki sözcük N2'deki sözcüklerdir (@def:closed-form, @def:exact-form), şimdi bir manifold üzerinde.
 
-::: definition def:dfm-closed (Kapalı form)
+::: definition def:dfm-closed (Kapalı form) {lean="none: the definition uses the exterior derivative on a manifold, which this library has not defined yet"}
 $\omega \in \Omega^k(M)$ formu için $d\omega = 0$ ise $\omega$ formuna kapalı denir.
 :::
 
-::: definition def:dfm-exact (Tam form)
+::: definition def:dfm-exact (Tam form) {lean="none: the definition uses the exterior derivative on a manifold, which this library has not defined yet"}
 $k \ge 1$ olmak üzere $\omega \in \Omega^k(M)$ formu için bir $\eta \in \Omega^{k-1}(M)$ ile $\omega = d\eta$ ise $\omega$ formuna tam denir.
 :::
 
@@ -32,7 +32,7 @@ $k$ dereceli kapalı formlar bir vektör uzayı oluşturur ve tam formlar bir al
 
 $\mathbb{R}^2 \setminus \{0\}$ üzerinde $d\theta = (-y \, dx + x \, dy)/(x^2 + y^2)$ açı formu kapalıdır ve tam değildir (@prop:tlie-angle-form). Onun $S^1$ çemberine geri çekmesi, çemberin $d\theta$ $1$-formudur. $S^1$ üzerinde her $1$-form kapalıdır ve kapalı formların listesi verilebilir.
 
-::: proposition prop:dfm-angle-form (Çemberin kapalı formları)
+::: proposition prop:dfm-angle-form (Çemberin kapalı formları) {lean="none: this library has not stated it yet"}
 $\eta$, $S^1$ üzerinde bir $1$-form olsun ve $c = \frac{1}{2\pi} \int_{S^1} \eta$ olsun. Burada integral, @def:tlie-line-integral tanımındaki eğrisel integraldir ve $\theta$'nın arttığı yönde bir tur alınır. O zaman $S^1$ üzerinde, bir sabit farkıyla tek olan ve şu eşitliği sağlayan pürüzsüz bir $f$ fonksiyonu vardır:
 $$ \eta = c \, d\theta + df . $$ {#eq:dfm-circle-forms}
 Yani $\eta$ ancak ve ancak integrali $0$ ise tamdır ve $d\theta$ tam değildir.
@@ -48,7 +48,7 @@ Böylece $S^1$'in kapalı $1$-formları, tam olanlar modülünde, $d\theta$'nın
 
 $S^2$'nin alan formu $\omega$ kapalıdır. Bu form, $\mathbb{R}^3 \setminus \{0\}$ üzerinde, bir nokta yükün $p/\lvert p \rvert^3$ alanının akı formu olan kapalı bir formun geri çekmesidir.
 
-::: proposition prop:dfm-area-form-closed (Alan formu kapalıdır)
+::: proposition prop:dfm-area-form-closed (Alan formu kapalıdır) {lean="none: this library has not stated it yet"}
 $r = \lvert p \rvert$ olsun ve $\mathbb{R}^3 \setminus \{0\}$ üzerinde $\sigma = \Phi / r^3$ olsun. Burada $\Phi$, @eq:dfm-area-form-r3 içindeki gibidir.
 
 1. $\sigma$ kapalıdır.

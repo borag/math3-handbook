@@ -1,7 +1,7 @@
 ---
 title: Dönme grubu
 source: content/G4-manifolds/01-smooth-manifolds/06-smf-rotations.md
-source_hash: "a628ebda"
+source_hash: "ec6deb84"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Her çarpık simetrik $3 \times 3$ matris, tek bir $\mathbf{w}$ için $\hat{\mat
 $$ R(\mathbf{n}, \theta) = I + \sin\theta \, K + (1 - \cos\theta) \, K^2 . $$ {#eq:smf-rodrigues}
 tanımlayın. Bu, Rodrigues formülüdür. $R(\mathbf{n}, \theta)$'nın uzayı $\mathbf{n}$ etrafında $\theta$ kadar döndürdüğünü kontrol edelim. $K\mathbf{n} = \mathbf{n} \times \mathbf{n} = \mathbf{0}$ olduğundan $\mathbf{n}$'yi sabit bırakır. $\mathbf{a} \perp \mathbf{n}$ olan bir birim vektör $\mathbf{a}$ için $\mathbf{b} = \mathbf{n} \times \mathbf{a}$ alın. O zaman $K\mathbf{a} = \mathbf{b}$ ve $K^2\mathbf{a} = \mathbf{n} \times \mathbf{b} = -\mathbf{a}$ olur, dolayısıyla $R(\mathbf{n}, \theta)\mathbf{a} = \cos\theta \, \mathbf{a} + \sin\theta \, \mathbf{b}$ elde edilir. Aynı biçimde $R(\mathbf{n}, \theta)\mathbf{b} = -\sin\theta \, \mathbf{a} + \cos\theta \, \mathbf{b}$ olur. $\mathbf{a}, \mathbf{b}, \mathbf{n}$ ortonormal tabanında matris, $\mathbf{a}$ ile $\mathbf{b}$'nin düzleminde $\theta$ kadar bir dönmedir ve üçüncü eksen sabit kalır. Yani $R(\mathbf{n}, \theta) \in SO(3)$ ve izi $1 + 2\cos\theta$'dır.
 
-::: lemma lem:smf-axis (Her dönmenin bir ekseni vardır)
+::: lemma lem:smf-axis (Her dönmenin bir ekseni vardır) {lean="none: this library has not stated it yet"}
 Her $A \in SO(3)$, bir $\mathbf{n}$ birim vektörü ve bir $\theta \in [0, \pi]$ açısı için $R(\mathbf{n}, \theta)$'ya eşittir. Açı, $\operatorname{tr} A = 1 + 2\cos\theta$ ile belirlenir. $0 < \theta < \pi$ için $\mathbf{n}$ ekseni $A - A^{\mathsf T} = 2\sin\theta \, \hat{\mathbf{n}}$ ile belirlenir. $\theta = \pi$ için eksen, işaret farkıyla $A = 2\mathbf{n}\mathbf{n}^{\mathsf T} - I$ ile belirlenir ve $\theta = 0$ için her $\mathbf{n}$ için $A = I$'dır.
 :::
 
@@ -30,7 +30,7 @@ $$ \det(A - I) = \det(A - A A^{\mathsf T}) = \det A \, \det(I - A^{\mathsf T}) =
 
 ## $\pi$ yarıçaplı yuvar
 
-::: proposition prop:smf-so3-ball (Bir yuvar olarak dönme grubu)
+::: proposition prop:smf-so3-ball (Bir yuvar olarak dönme grubu) {lean="none: this library has not stated it yet"}
 $\bar B$, $\mathbb{R}^3$ içinde $\pi$ yarıçaplı kapalı yuvar olsun ve $F \colon \bar B \to SO(3)$ dönüşümünü $F(\mathbf{v}) = R(\mathbf{v}/\lVert \mathbf{v} \rVert, \lVert \mathbf{v} \rVert)$ ve $F(\mathbf{0}) = I$ ile tanımlayın.
 
 1. $F$ süreklidir ve örtendir; ayrıca $\mathbf{v} \ne \mathbf{w}$ için ancak ve ancak $\lVert \mathbf{v} \rVert = \pi$ ve $\mathbf{w} = -\mathbf{v}$ ise $F(\mathbf{v}) = F(\mathbf{w})$ olur.
@@ -58,7 +58,7 @@ $\pi$ yarıçaplı kapalı yuvar olarak dönme grubu. Merkez, birim matris $I$'d
 
 Bir $A$ dönmesinin açısı ancak ve ancak $-1$ bir özdeğer ise, yani $\det(I + A) = 0$ ise $\pi$'dir. $V = \{ A \in SO(3) : \det(I + A) \ne 0 \}$ olsun; bu, açısı $\pi$'den küçük dönmelerin açık kümesidir.
 
-::: proposition prop:smf-cayley (Cayley haritası)
+::: proposition prop:smf-cayley (Cayley haritası) {lean="none: this library has not stated it yet"}
 $\hat{\mathbf{w}} = (I - A)(I + A)^{-1}$ olacak şekilde $c(A) = \mathbf{w}$ dönüşümü, $V$'den $\mathbb{R}^3$ üzerine bir homeomorfizmadır ve tersi $\mathbf{w} \mapsto (I - \hat{\mathbf{w}})(I + \hat{\mathbf{w}})^{-1}$'dir. $\mathbf{n}$ etrafında $\theta < \pi$ kadar dönme için,
 $$ c\big( R(\mathbf{n}, \theta) \big) = -\tan(\theta/2) \, \mathbf{n} . $$ {#eq:smf-cayley}
 :::
@@ -79,7 +79,7 @@ Harita, $\pi$ yarıçaplı açık yuvarı bütün $\mathbb{R}^3$ üzerine uzatı
 
 $SO(3)$'ün tamamını örtmek için haritayı grup yardımıyla kaydırırız. $B \in SO(3)$ için $V_B = \{ A : B^{\mathsf T} A \in V \}$ ve $c_B(A) = c(B^{\mathsf T} A)$ olsun.
 
-::: theorem thm:smf-so3 (Dönme grubu pürüzsüz bir manifolddur)
+::: theorem thm:smf-so3 (Dönme grubu pürüzsüz bir manifolddur) {lean="none: Mathlib has no smooth manifold structure on the rotation group"}
 $B \in SO(3)$ için Cayley haritaları $(V_B, c_B)$, $SO(3)$'ün pürüzsüz bir atlasını oluşturur. $B = I$ ve $B = R(\mathbf{e}_i, \pi)$, $i = 1, 2, 3$, olan dört harita $SO(3)$'ü zaten örter. Dolayısıyla $SO(3)$, $3$ boyutlu kompakt bir pürüzsüz manifolddur.
 :::
 

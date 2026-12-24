@@ -1,7 +1,7 @@
 ---
 title: Türetmeler
 source: content/G4-manifolds/02-tangent-spaces/03-tgt-derivations.md
-source_hash: "54239e39"
+source_hash: "0418dfc5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ $\mathbb{R}^n$ üzerinde pürüzsüzdür; $\lVert \mathbf{x} \rVert \le r$ için
 
 Bir manifoldun Hausdorff koşulunun analiz için önemli olduğu yer burasıdır. İki orijinli doğru üzerinde, bir orijindeki tümsek öbür orijin yakınında sıfır olamaz ve ispat bozulur.
 
-::: proposition prop:tgt-local (Türetmeler yereldir)
+::: proposition prop:tgt-local (Türetmeler yereldir) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
 $v \in T_pM$ olsun ve $f, g \in C^\infty(M)$ fonksiyonları $p$'nin bir komşuluğunda aynı olsun. O zaman $v(f) = v(g)$ olur.
 :::
 
@@ -75,7 +75,7 @@ $h = f - g$ olsun. Bu fonksiyon $p$'nin açık bir $W$ komşuluğunda sıfırdı
 
 Yerellik, $M$'nin teğet uzaylarını ve $p$'yi içeren bir $U$ açık kümesinin teğet uzaylarını karşılaştırmamızı sağlar. $U$ açık kümesi, $M$'nin $U$ içinde kalan haritalarıyla bir manifolddur (@prop:smf-open-subset).
 
-::: proposition prop:tgt-open-subset (Bir açık alt kümenin teğet uzayı)
+::: proposition prop:tgt-open-subset (Bir açık alt kümenin teğet uzayı) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
 $U$, $M$'nin açık bir alt kümesi ve $p \in U$ olsun. $v$'yi $f \mapsto v(f|_U)$ türetmesine gönderen $T_pU \to T_pM$ dönüşümü bir vektör uzayı izomorfizmasıdır.
 :::
 
@@ -93,7 +93,7 @@ Bundan sonra $T_pU$ ile $T_pM$ uzaylarını bu dönüşümle özdeşleştiriyoru
 
 $\mathbb{R}^n$ için bütün türetmeleri bulabiliriz. Araç, bir fonksiyonu $\mathbf{a}$ noktasındaki değeri artı $x^i - a^i$ koordinatlarının pürüzsüz fonksiyonlarla çarpımlarının toplamı olarak yazan, Hadamard'ın bir formülüdür.
 
-::: proposition prop:tgt-hadamard (Hadamard lemması)
+::: proposition prop:tgt-hadamard (Hadamard lemması) {lean="none: this library has not stated it yet"}
 $U \subseteq \mathbb{R}^n$, $\mathbf{a}$ merkezli bir açık yuvar ya da $\mathbb{R}^n$ olsun ve $f \in C^\infty(U)$ olsun. Şu koşulları sağlayan $g_1, \dots, g_n \in C^\infty(U)$ fonksiyonları vardır:
 $$ f(\mathbf{x}) = f(\mathbf{a}) + \sum_{i=1}^n (x^i - a^i) \, g_i(\mathbf{x}) \quad \text{şu noktalarda: } \mathbf{x} \in U , \qquad g_i(\mathbf{a}) = \frac{\partial f}{\partial x^i}(\mathbf{a}) . $$ {#eq:tgt-hadamard}
 :::
@@ -106,7 +106,7 @@ $g_i(\mathbf{x})$ son integral olsun. $\mathbf{x} = \mathbf{a}$ noktasında inte
 
 $n = 1$ ve $a = 0$ için lemma, $g(x) = \int_0^1 f'(tx) \, dt$ olmak üzere $f(x) = f(0) + x \, g(x)$ olduğunu söyler; bu, $x \ne 0$ için $(f(x) - f(0))/x$'e, $x = 0$ için $f'(0)$'a eşittir. $f = \cos$ için $g(x) = (\cos x - 1)/x$ elde ederiz. Hadamard lemması, $0$ noktasında tamamlanmış bu oranın pürüzsüz olduğunu söyler.
 
-::: theorem thm:tgt-basis (Öklid uzayının teğet uzayı)
+::: theorem thm:tgt-basis (Öklid uzayının teğet uzayı) {lean="none: the proof needs Hadamard's lemma, which this library has not stated yet"}
 $\mathbf{a} \in \mathbb{R}^n$ olsun. $\partial/\partial x^1|_{\mathbf{a}}, \dots, \partial/\partial x^n|_{\mathbf{a}}$ türetmeleri $T_{\mathbf{a}}\mathbb{R}^n$ uzayının bir tabanını oluşturur. Her $v \in T_{\mathbf{a}}\mathbb{R}^n$, $\mathbf{v} = \big( v(x^1), \dots, v(x^n) \big)$ vektörü boyunca $D_{\mathbf{v}}|_{\mathbf{a}}$ yönlü türevidir:
 $$ v = \sum_{i=1}^n v(x^i) \, \frac{\partial}{\partial x^i}\Big|_{\mathbf{a}} . $$ {#eq:tgt-basis}
 Dolayısıyla $\mathbf{v} \mapsto D_{\mathbf{v}}|_{\mathbf{a}}$ bir $\mathbb{R}^n \to T_{\mathbf{a}}\mathbb{R}^n$ izomorfizmasıdır ve $\dim T_{\mathbf{a}}\mathbb{R}^n = n$ olur. Aynısı, $\mathbf{a}$'yı içeren her açık $U$ kümesi için $T_{\mathbf{a}}U$ uzayında da geçerlidir.

@@ -1,7 +1,7 @@
 ---
 title: "Karakterler ve istisnai sıfır"
 source: content/T3-analytic-number-theory/06-zero-free-regions/05-anzr-characters.md
-source_hash: "7a2ec0a5"
+source_hash: "2430f9f7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ $$ \beta_1 \ge 1 - \frac{c}{\log 2q} $$ {#eq:anzr-exceptional}
 olan bir $\beta_1$ gerçek sıfırına **istisnai sıfır** (exceptional zero) denir. O zaman $\chi$'ye istisnai karakter, $q$'ya da istisnai modül denir.
 :::
 
-Her $q$ için en çok bir istisnai sıfır (@fig:anzr-exceptional) ve en çok bir istisnai karakter vardır. Bu sıfır $1$'den küçüktür, çünkü $L(1, \chi) \neq 0$'dır (@thm:anpr-nonvanishing). İstisnai sıfırlara *Siegel sıfırları* da denir. Neyin istisnai sayıldığı $c$'ye bağlıdır: daha küçük bir $c$ ile bir sıfır istisnai olmaktan çıkabilir. Bölüm 7 ve 8 aynı $c$'yi kullanır. Bilinen hiçbir istisnai sıfır yoktur ve hiç olmadığını ispatlamak çözülmemiş bir problemdir.
+Her $q$ için en çok bir istisnai sıfır (@fig:anzr-exceptional) ve en çok bir istisnai karakter vardır. Bu sıfır $1$'den küçüktür, çünkü $L(1, \chi) \neq 0$'dır (@thm:anpr-nonvanishing). İstisnai sıfırlara *Siegel sıfırları* da denir. Neyin istisnai sayıldığı $c$'ye bağlıdır: daha küçük bir $c$ ile bir sıfır istisnai olmaktan çıkabilir. Bölüm 7 ve 8 aynı $c$'yi kullanır. Bilinen hiçbir istisnai sıfır yoktur ve uygun bir $c$ için hiç olmadığı bir sanıdır. OpenAI'ın 1 Ekim 2026 tarihli bir ön baskısı, bir ispat verdiğini öne sürüyor [@openai2026n]. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu cilt onu kullanmaz.
 
 ::: figure fig:anzr-exceptional {fig=t3-anzr-exceptional width=0.7}
 Sabit tutulan bir $q$ için @thm:anzr-characters teoreminin bölgesi (gölgeli). Gerçek eksenin kalın çizilmiş parçası üzerinde belki bulunan tek bir basit sıfır dışında bölgede sıfır yoktur. Ölçek gerçek ölçek değildir.

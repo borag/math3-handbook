@@ -1,7 +1,7 @@
 ---
 title: Siklotomik polinomlar
 source: content/A5-galois-theory/07-cyclotomic/02-cycl-polynomials.md
-source_hash: "cfe81d2c"
+source_hash: "8675f603"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -109,7 +109,7 @@ Tabloda her katsayı $0$, $1$ ya da $-1$'dir. Bu örüntü uzun süre sürer (@f
 $n \leq 30$ için $\Phi_n$'nin katsayıları; her $n$ için bir satır, sabit terim solda. Koyu hücreler $1$, açık hücreler $-1$, boş hücreler 0'dır. Altta, $x^7$'deki $-2$ işaretlenmiş olarak $\Phi_{105}$'in ilk katsayıları.
 :::
 
-::: proposition prop:cycl-phi105 (Mutlak değeri 2 olan bir katsayı)
+::: proposition prop:cycl-phi105 (Mutlak değeri 2 olan bir katsayı) {lean="none: the statement is a computation of the coefficients of a polynomial of degree 48, which is left to a later pass"}
 $\Phi_{105}$'in $x^7$ ve $x^{41}$ katsayılarının ikisi de $-2$'dir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/solutions.md
-source_hash: "7c3fa465"
+source_hash: "484eeef0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ reviewed_by: ""
 ::: answer chk:anrh-short
 1. Adım 2'de, integralin $1 - \eta$ üst sınırı için. Yoğunluk kestirimi $\sigma = 1$ yakınında $\log^6 T$ sıfıra izin verir. $\beta_\rho$'su 1'e yeterince yakın olan bir sıfırın katkısı $x^{\beta_\rho - 1} \approx 1$'dir ve bu, $0$'a yakınsamaz.
 2. $1 - \frac1A$'dan $\theta > \frac{7}{12}$ ve $\theta > \frac{17}{30}$ elde ederiz.
-3. $1 - \frac{0.1}{6.4} = \frac{63}{64} = 0.984375$.
+3. Her $\theta > 1 - \frac{0.1}{6.4} = \frac{63}{64} = 0.984375$.
 :::
 
 ::: answer chk:anrh-lindelof
@@ -175,7 +175,7 @@ Birinci terim $O(L)$'dir ve $a$ uzunluğundaki bir aralık üzerinde integrali $
 $$ \int_{-\infty}^\infty e^{-2|v|} \, \Big| \sum_{0 < \gamma \le T} T^{i\alpha\gamma} e^{i\gamma v} \Big|^2 \, dv \ge 0 . $$
 $\gamma$ ile $\gamma'$'nün yer değiştirmesi, $\alpha$'nın yerine $-\alpha$ koyar ve toplamı değiştirmez.
 
-2. Bu bir okuma ödevidir. Ana çizgiler şöyledir. $\alpha = 0$ yakınında $F(\alpha, T)$ fonksiyonunun, integrali 1 olan bir tepesi vardır; sabit tutulan bir $\alpha \neq 0$ için limit bunu göstermez. $F$'yi, $0 < \lambda < 1$ olmak üzere $\frac1\lambda \max\big( 0, 1 - \frac{|\alpha|}{\lambda} \big)$ ile çarpın ve integralleyin. Tepe $\frac1\lambda$, $|\alpha|$ ise $\frac\lambda3$ verir. Öbür tarafta, $x = \frac{\lambda}{2} (\gamma - \gamma') \log T$ olmak üzere $\big( \frac{\sin x}{x} \big)^2 \ge 0$ ağırlığıyla sıfır çiftleri üzerinden bir toplam durur. $\gamma = \gamma'$ olan çiftler $\sum_\rho m_\rho$ verir; burada $m_\rho$, $\rho$'nun mertebesidir ve her sıfır mertebesiyle sayılır. Demek ki $\sum_\rho m_\rho \le \big( \frac1\lambda + \frac\lambda3 + o(1) \big) N(T)$'dir. $\lambda \to 1$ için sınır $\frac43 N(T)$'dir. $m_\rho \ge 2$ için $2 - m_\rho \le 0$ olduğundan, basit sıfırların sayısı en az $\sum_\rho (2 - m_\rho) \ge \big( \frac23 - o(1) \big) N(T)$'dir.
+2. Bu bir okuma ödevidir. Ana çizgiler şöyledir. $\alpha = 0$ yakınında $F(\alpha, T)$ fonksiyonunun, integrali 1 olan bir tepesi vardır; sabit tutulan bir $\alpha \neq 0$ için limit bunu göstermez. $F$'yi, $0 < \lambda < 1$ olmak üzere $\frac1\lambda \max\big( 0, 1 - \frac{|\alpha|}{\lambda} \big)$ ile çarpın ve integralleyin. Tepe $\frac1\lambda$, $|\alpha|$ ise $\frac\lambda3$ verir. Öbür tarafta, $x = \frac{\lambda}{2} (\gamma - \gamma') \log T$ olmak üzere $\big( \frac{\sin x}{x} \big)^2 \frac{4}{4 + (\gamma - \gamma')^2} \ge 0$ ağırlığıyla sıfır çiftleri üzerinden bir toplam durur. $\gamma = \gamma'$ olan çiftler $\sum_\rho m_\rho$ verir; burada $m_\rho$, $\rho$'nun mertebesidir ve her sıfır mertebesiyle sayılır. Demek ki $\sum_\rho m_\rho \le \big( \frac1\lambda + \frac\lambda3 + o(1) \big) N(T)$'dir. $\lambda \to 1$ için sınır $\frac43 N(T)$'dir. $m_\rho \ge 2$ için $2 - m_\rho \le 0$ olduğundan, basit sıfırların sayısı en az $\sum_\rho (2 - m_\rho) \ge \big( \frac23 - o(1) \big) N(T)$'dir.
 :::
 
 ::: solution exr:anrh-compute

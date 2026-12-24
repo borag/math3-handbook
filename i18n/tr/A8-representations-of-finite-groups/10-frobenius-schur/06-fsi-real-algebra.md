@@ -1,7 +1,7 @@
 ---
 title: "Gerçek grup cebiri ve Schur indeksi"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/06-fsi-real-algebra.md
-source_hash: "15acce96"
+source_hash: "89b00249"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Gerçek bir $W$ temsili için $W_{\mathbb{C}} = \mathbb{C} \otimes_{\mathbb{R}} 
 $$ \operatorname{Hom}_{\mathbb{C}G}(U_{\mathbb{C}}, W_{\mathbb{C}}) \cong \mathbb{C} \otimes_{\mathbb{R}} \operatorname{Hom}_{\mathbb{R}G}(U, W) , $$ {#eq:fsi-hom-complex}
 ve $U = W$ için bu bir cebir izomorfizmasıdır.
 
-::: theorem thm:fsi-real-wedderburn (Gerçek grup cebiri)
+::: theorem thm:fsi-real-wedderburn (Gerçek grup cebiri) {lean="none: Mathlib has the Wedderburn-Artin theorem but not the decomposition of the real group algebra of a finite group, and the proof is left to a later pass"}
 $\chi_1, \dots, \chi_a$, $G$'nin gerçek tipli, $\psi_1, \dots, \psi_b$ ise kuaterniyonik tipli indirgenemez karakterleri olsun; $\{\theta_1, \overline{\theta_1}\}, \dots, \{\theta_c, \overline{\theta_c}\}$ de karmaşık tipli karakterlerin çiftleri olsun. O zaman
 $$ \mathbb{R}[G] \cong \prod_{s = 1}^{a} M_{\chi_s(1)}(\mathbb{R}) \times \prod_{t = 1}^{b} M_{\psi_t(1)/2}(\mathbb{H}) \times \prod_{u = 1}^{c} M_{\theta_u(1)}(\mathbb{C}) . $$
 :::

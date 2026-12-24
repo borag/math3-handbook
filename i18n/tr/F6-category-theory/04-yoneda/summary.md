@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/F6-category-theory/04-yoneda/summary.md
-source_hash: "77e12e59"
+source_hash: "273bbe9b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\operatorname{Nat}(F, G)$ | F funktöründen G funktörüne doğal dönüşümlerin kümesi, Nat(F, G) olarak | @sec:yon-representable |
-| $\mathsf{y}$ | bir C kategorisinin, C üzerindeki ön demetlere Yoneda gömmesi | @sec:yon-embedding |
-| $\mathord{\downarrow} x$ | bir kısmi sıralı kümenin x elemanının aşağı kümesi, yani y ≤ x olan y'lerin kümesi | @sec:yon-cayley |
-| $\operatorname{el}(F)$ | bir F ön demetinin elemanlar kategorisi, el(F) olarak | @sec:yon-elements |
+| $\operatorname{Nat}(F, G)$ | $F$ funktöründen $G$ funktörüne doğal dönüşümlerin kümesi | @sec:yon-representable |
+| $\mathsf{y}$ | bir $\mathcal{C}$ kategorisinin, $\mathcal{C}$ üzerindeki ön demetlere Yoneda gömmesi | @sec:yon-embedding |
+| $\mathord{\downarrow} x$ | bir kısmi sıralı kümenin $x$ elemanının aşağı kümesi, yani $y \le x$ olan $y$'lerin kümesi | @sec:yon-cayley |
+| $\operatorname{el}(F)$ | bir $F$ ön demetinin elemanlar kategorisi | @sec:yon-elements |

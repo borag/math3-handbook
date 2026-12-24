@@ -1,7 +1,7 @@
 ---
 title: Regüler değerler ve seviye kümeleri
 source: content/G4-manifolds/03-submersions-immersions/05-sie-level-sets.md
-source_hash: "3552050c"
+source_hash: "4dcf004f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Yani $F$ ancak ve ancak $M$'nin her noktası regüler nokta ise bir batırmadır
 
 ## Regüler seviye kümesi teoremi
 
-::: theorem thm:sie-regular-level-set (Regüler seviye kümeleri)
+::: theorem thm:sie-regular-level-set (Regüler seviye kümeleri) {lean="none: the proof needs the inverse function theorem for manifolds, which Mathlib does not have"}
 $F \colon M \to N$ pürüzsüz bir dönüşüm olsun, $m = \dim M$ ve $n = \dim N$ olsun. $c \in N$, $F$'nin $F^{-1}(c) \ne \varnothing$ olan bir regüler değeri olsun. O zaman $S = F^{-1}(c)$, $M$'nin $m - n$ boyutlu kapalı bir gömülü altmanifoldudur ve her $p \in S$ için şu eşitlik sağlanır:
 $$ T_pS = \ker dF_p . $$ {#eq:sie-kernel}
 :::
@@ -57,7 +57,7 @@ Teoremin koşulu yeterlidir ama gerekli değildir. $\mathbb{R}^2$ üzerindeki $h
 
 $M(n, \mathbb{R})$, $n^2$ boyutlu bir vektör uzayı olan gerçek $n \times n$ matrisler uzayı olsun. $\mathrm{Sym}(n)$ ise simetrik matrislerin $n(n+1)/2$ boyutlu alt uzayı olsun. Ortogonal grup $O(n)$, $A^{\mathsf{T}} A = I$ olan $A$ matrislerinin kümesidir.
 
-::: proposition prop:sie-orthogonal-group (Ortogonal grup)
+::: proposition prop:sie-orthogonal-group (Ortogonal grup) {lean="none: the proof needs the theorem on regular level sets, which this library has not stated yet"}
 Ortogonal grup $O(n)$, $M(n, \mathbb{R})$'nin $n(n-1)/2$ boyutlu kompakt bir gömülü altmanifoldudur. $I$'daki teğet uzayı çarpık simetrik matrisler uzayıdır: $T_I O(n) = \{ B : B^{\mathsf{T}} = -B \}$.
 :::
 
@@ -75,7 +75,7 @@ Ortogonal grup $O(2)$. (a) $A \mapsto (a_{11}, a_{21}, \det A)$ dönüşümü al
 
 $O(n)$ içindeki bir matrisin determinantı $\pm 1$'dir. Bu yüzden özel ortogonal grup $SO(n) = \{ A \in O(n) : \det A = 1 \}$, $O(n)$ içinde hem açık hem kapalıdır. $M(n, \mathbb{R})$'nin aynı boyutlu bir gömülü altmanifoldudur ve $I$'daki teğet uzayı aynıdır.
 
-::: proposition prop:sie-so3 (Dönme grubundaki iki yapı uyuşur)
+::: proposition prop:sie-so3 (Dönme grubundaki iki yapı uyuşur) {lean="none: the statement uses the Cayley atlas of the rotation group, which this library has not defined yet"}
 $SO(3)$'ün, @thm:smf-so3 içindeki Cayley haritalarının verdiği pürüzsüz yapısı, $M(3, \mathbb{R}) = \mathbb{R}^9$ içinde gömülü altmanifold yapısıdır. Yani @prop:sie-orthogonal-group içindeki $3$ boyutlu yapıyla aynıdır.
 :::
 
@@ -87,7 +87,7 @@ Cayley haritasının tersi olan $\mathbf{w} \mapsto (I - \hat{\mathbf{w}})(I + \
 
 Aynı yöntem, yukarıdaki koninin $x^2 + y^2 - z^2$ formunu koruyan grup için de işler. $J = \operatorname{diag}(1, 1, -1)$ olsun ve $O(2, 1) = \{ A \in M(3, \mathbb{R}) : A^{\mathsf{T}} J A = J \}$ alalım.
 
-::: proposition prop:sie-lorentz (Koninin bir grubu)
+::: proposition prop:sie-lorentz (Koninin bir grubu) {lean="none: the proof needs the theorem on regular level sets, which this library has not stated yet"}
 $O(2, 1)$ grubu, $M(3, \mathbb{R})$'nin $3$ boyutlu kapalı bir gömülü altmanifoldudur ve kompakt değildir. Matrislerinden $a_{33} \ge 1$ olanların kümesi $O^+(2, 1)$, $O(2, 1)$ içinde hem açık hem kapalıdır.
 :::
 

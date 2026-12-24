@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/G12-lie-groups/04-lie-correspondence/summary.md
-source_hash: "a2e905a2"
+source_hash: "164a13ec"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

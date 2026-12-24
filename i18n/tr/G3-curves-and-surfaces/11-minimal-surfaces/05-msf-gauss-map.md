@@ -1,7 +1,7 @@
 ---
 title: Minimal yüzeyin Gauss dönüşümü
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/05-msf-gauss-map.md
-source_hash: "a3860a3f"
+source_hash: "37cd43e0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

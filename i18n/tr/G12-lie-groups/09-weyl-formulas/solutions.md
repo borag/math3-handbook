@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G12-lie-groups/09-weyl-formulas/solutions.md
-source_hash: "044b9c28"
+source_hash: "80519714"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

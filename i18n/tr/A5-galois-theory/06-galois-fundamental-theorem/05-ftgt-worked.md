@@ -1,7 +1,7 @@
 ---
 title: İki çözümlü örnek
 source: content/A5-galois-theory/06-galois-fundamental-theorem/05-ftgt-worked.md
-source_hash: "6c9a45ad"
+source_hash: "b6d13736"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Bir yörünge toplamı, $L^H$'den daha küçük bir cisimde kalarak, yani $H$'de
 
 ## √2 ve √3 cismi
 
-::: proposition prop:ftgt-v4 (Q(√2, √3) cisminin cisimleri)
+::: proposition prop:ftgt-v4 (Q(√2, √3) cisminin cisimleri) {lean="none: the statement lists the intermediate fields of a concrete extension of Q, a computation Mathlib does not carry out"}
 $L = \mathbb{Q}(\sqrt 2, \sqrt 3)$ olsun ve grubu $V_4 = \{1, \sigma, \tau, \sigma\tau\}$ olsun. Burada $\sigma$, $\sqrt 2$'nin işaretini, $\tau$ ise $\sqrt 3$'ün işaretini değiştirir. Ara cisimleri tam olarak şu beş cisimdir:
 $$ L = \mathbb{Q}(\sqrt 2 + \sqrt 3), \quad \mathbb{Q}(\sqrt 3) = L^{\langle\sigma\rangle}, \quad \mathbb{Q}(\sqrt 2) = L^{\langle\tau\rangle}, \quad \mathbb{Q}(\sqrt 6) = L^{\langle\sigma\tau\rangle}, \quad \mathbb{Q} . $$
 Beşi de $\mathbb{Q}$ üzerinde Galois'dır.
@@ -58,7 +58,7 @@ $V_4$'ün alt grup kafesi (solda) ve $\mathbb{Q}(\sqrt 2, \sqrt 3)$'ün ara cisi
 
 ## 2'nin küpkökünün cismi
 
-::: proposition prop:ftgt-s3 (Q(∛2, ω) cisminin cisimleri)
+::: proposition prop:ftgt-s3 (Q(∛2, ω) cisminin cisimleri) {lean="none: the statement lists the intermediate fields of a concrete extension of Q, a computation Mathlib does not carry out"}
 $\theta = \sqrt[3]{2}$ ve $L = \mathbb{Q}(\theta, \omega)$ olsun. Grubu, @ex:ftgt-four-groups örneğindeki gibi $S_3 = \langle\rho, \kappa\rangle$'tür. Altı alt grup ve sabit cisimleri şöyledir:
 $$ \{1\} \leftrightarrow L, \quad \langle\kappa\rangle \leftrightarrow \mathbb{Q}(\theta), \quad \langle\rho\kappa\rangle \leftrightarrow \mathbb{Q}(\omega^2\theta), \quad \langle\rho^2\kappa\rangle \leftrightarrow \mathbb{Q}(\omega\theta), \quad \langle\rho\rangle \leftrightarrow \mathbb{Q}(\omega), \quad S_3 \leftrightarrow \mathbb{Q} . $$
 $\mathbb{Q}$, $\mathbb{Q}(\omega)$ ve $L$ cisimleri $\mathbb{Q}$ üzerinde Galois'dır, üç kübik cisim ise değildir.

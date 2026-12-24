@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A10-homological-algebra/02-long-exact-sequences/summary.md
-source_hash: "adbffe39"
+source_hash: "66e8baa7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $\delta$ | bir uzun tam dizinin bağlantı morfizması | @sec:lexh-sequence |
-| ${}_nM$ | bir değişmeli grubun n-burulması | @sec:lexh-bockstein |
+| ${}_nM$ | bir değişmeli grubun $n$-burulması | @sec:lexh-bockstein |
 | $\beta$ | Bockstein homomorfizması | @sec:lexh-bockstein |
 | $\operatorname{cone}(f)$ | $\iota$ ve $\pi$ morfizmalarıyla, bir morfizmanın konisi | @sec:lexh-cone |
 | $\operatorname{cyl}(f)$ | bir morfizmanın silindiri | @sec:lexh-ses-cone |

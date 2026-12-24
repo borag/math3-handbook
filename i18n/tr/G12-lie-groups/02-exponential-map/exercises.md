@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G12-lie-groups/02-exponential-map/exercises.md
-source_hash: "69348e6f"
+source_hash: "9d3d88b9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Her $G$ Lie grubunda $e$'nin şu özelliği taşıyan bir $U$ komşuluğu olduğ
 :::
 
 ::: exercise exr:gexp-radius {level=2 compute=true}
-$X$ ve $Y$, $x$ ekseni ve $y$ ekseni çevresinde aynı $\theta$ açısıyla dönmeler olsun ve $Z_n(\theta) = \theta^n Z_n(1)$, $X * Y$'nin kısımları olsun. $\sum Z_n(\theta)$'nın yakınsadığı en büyük $\theta$'yı, $n = 60$'a kadar $|Z_n(1)|^{-1/n}$ sayılarından tahmin edin. Sonra bu yarıçapı tam olarak bulmak için karmaşık $\theta$ ile @eq:gexp-quaternion eşitliğini kullanın.
+$X = \theta\hat{\mathbf{e}}_1$ ve $Y = \theta\hat{\mathbf{e}}_2$, $\mathfrak{so}(3)$'te olsun; öyle ki $e^X$ ve $e^Y$, $x$ ekseni ve $y$ ekseni çevresinde aynı $\theta$ açısıyla dönmelerdir. $Z_n(\theta) = \theta^n Z_n(1)$, $X * Y$'nin kısımları olsun. $\sum Z_n(\theta)$'nın yakınsadığı en büyük $\theta$'yı, $n = 60$'a kadar $|Z_n(1)|^{-1/n}$ sayılarından tahmin edin. Sonra bu yarıçapı tam olarak bulmak için karmaşık $\theta$ ile @eq:gexp-quaternion eşitliğini kullanın.
 :::
 
 ::: exercise exr:gexp-lean {level=2 lean=true}

@@ -1,7 +1,7 @@
 ---
 title: "Carlitz modülü"
 source: content/T5-local-fields/10-positive-characteristic/06-lpos-carlitz.md
-source_hash: "348d8c05"
+source_hash: "ab383899"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ olur, çünkü $C_b(x)$'in katsayıları $F$'dedir. Demek ki $\sigma \mapsto b$ 
 *Madde 3.* $F_P(\lambda)/F_P$'nin tam dallandığını ve derecesinin $q^d - 1$ olduğunu gördük. Demek ki $P$'nin üstünde yalnız bir yer vardır ve $e = q^d - 1$'dir. $Q \neq P$ olsun. $Q$ modülünde $C_P(x)$'in türevi $P$'nin sınıfıdır ve bu, $0$ değildir. Demek ki $C_P(x)$'in $Q$ modülünde, $A/(Q)$'nun sonlu bir $\ell$ genişlemesinde $q^d$ farklı sıfırı vardır. $L$, $F_Q$'nun kalan sınıfı cismi $\ell$ olan dallanmamış genişlemesi olsun (@thm:lunr-unramified). Hensel lemması gereğince bu sıfırların her biri $C_P(x)$'in $L$'deki bir sıfırına yükselir. Demek ki $L$, $q^d$ sıfır içerir ve sıfırların hepsi bunlardır. Buradan, $F(\lambda)$'nın $Q$ üstündeki tamlamalarının, izomorfizma farkıyla, $L$'nin içinde olduğu ve dallanmamış oldukları çıkar.
 :::
 
-Teorem ve ispatı siklotomik cisme yakındır. İkisi yan yana şöyledir.
+Teorem ve ispatı, siklotomik cisim için olanlara yakındır. İkisi yan yana şöyledir.
 
 | Özellik | $\mathbb{Q}(\zeta_p)$ cismi | $F(\Lambda_P)$ cismi |
 | --- | --- | --- |

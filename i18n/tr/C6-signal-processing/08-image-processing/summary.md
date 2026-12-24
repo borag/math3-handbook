@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/C6-signal-processing/08-image-processing/summary.md
-source_hash: "7b8be30c"
+source_hash: "3130f9cf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $G_s$ | düzlemde genişliği s, integrali 1 olan Gauss fonksiyonu | @sec:imgp-gaussian |
+| $G_s$ | düzlemde genişliği $s$, integrali 1 olan Gauss fonksiyonu | @sec:imgp-gaussian |
 | $\nabla f[i,j]$ | bir pikseldeki merkezî farkların ikilisi | @sec:imgp-edges |
 | $\hat f$ | düzlemdeki Fourier dönüşümü, @sec:imgp-deblurring kısmında ise bir görüntünün DFT'si | @sec:imgp-deblurring |
 | $S_f$ | rastgele bir görüntünün güç spektrumu | @sec:imgp-deblurring |
@@ -27,4 +27,4 @@ reviewed_by: ""
 | $\operatorname{TV}(u)$ | bir görüntünün ayrık toplam değişimi | @sec:imgp-total-variation |
 | $c_k$ | II. tip kosinüs dönüşümünün vektörleri | @sec:imgp-jpeg |
 | $Rf$ | Radon dönüşümü, bütün doğrular üzerinden integraller | @sec:imgp-radon |
-| $\theta^\perp$ | phi açısındaki doğruların yönü | @sec:imgp-radon |
+| $\theta^\perp$ | $\varphi$ açısındaki doğruların yönü | @sec:imgp-radon |

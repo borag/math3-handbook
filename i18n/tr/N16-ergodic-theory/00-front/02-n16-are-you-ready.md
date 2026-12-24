@@ -1,12 +1,12 @@
 ---
 title: "Hazır mısınız?"
 source: content/N16-ergodic-theory/00-front/02-n16-are-you-ready.md
-source_hash: "aedc3050"
+source_hash: "97f4c61a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Bu test, bu kitabın N6 Ölçü ve İntegral, N7 Fonksiyonel Analiz, N10 Dinamik Sistemler ve P3 Olasılık Teorisi kitaplarından kullandığı becerileri kontrol eder. Testte 15 soru var. Kalemle çözün, bilgisayar kullanmayın. Çoğu kişinin yaklaşık 60 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:n16-answers içinde yer alır ve her cevap, o beceriyi öğreten kısmı belirtir.
+Bu test, bu kitabın N6 Ölçü, N7 Fonksiyonel Analiz, N10 Dinamik Sistemler ve P3 Olasılık Teorisi kitaplarından kullandığı becerileri kontrol eder. Testte 15 soru var. Kalemle çözün, bilgisayar kullanmayın. Çoğu kişinin yaklaşık 60 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:n16-answers içinde yer alır ve her cevap, o beceriyi öğreten kısmı belirtir.
 
 12 ya da daha fazla soruyu doğru yaptıysanız Bölüm 1 ile başlayın. Bir soruyu yapamadıysanız, bu kitabın o soruya ihtiyaç duyan bölümüne gelmeden önce cevabının belirttiği kısmı okuyun. 2, 4, 7, 10, 12 ve 14. sorular Bölüm 1'den itibaren gerekir. 15. soru Bölüm 2 için, 1, 3, 5, 6 ve 13. sorular Bölüm 3 için gerekir. 9. soru Bölüm 4 için, 8. soru Bölüm 5 için, 11. soru Bölüm 8 için gerekir.
 

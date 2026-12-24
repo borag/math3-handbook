@@ -1,7 +1,7 @@
 ---
 title: "UIP ve K aksiyomu"
 source: content/F7-type-theory/11-identity-types/04-idty-uip.md
-source_hash: "e91f4607"
+source_hash: "74a1dd12"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ UIP by based path induction refused: in Id.rec.{1} α x (λ(z : α). λ(q : Id �
 
 Başarısız bir ispat, başarısızlığın ispatı değildir. Hofmann ve Streicher bunu bir modelle ispatladı [@hofmann1998]. Bir tip teorisinin modeli, her tipi matematiksel bir nesne, her terimi de onun bir elemanı olarak yorumlar ve bunu her kural geçerli olacak biçimde yapar. Bir modelde geçersiz olan bir önermenin kurallarla bir ispatı yoktur. Onların **grupoit modeli** (groupoid model) bir tipi bir grupoit, bir terimi onun bir nesnesi ve $\mathrm{Id}_A(a, b)$'yi $a$'dan $b$'ye giden oklar kümesi olarak yorumlar.
 
-::: theorem thm:idty-hofmann-streicher (Grupoit modeli, Hofmann ve Streicher'e göre)
+::: theorem thm:idty-hofmann-streicher (Grupoit modeli, Hofmann ve Streicher'e göre) {lean="none: the groupoid model of type theory is not defined in Lean"}
 Π-tipleri, Σ-tipleri, özdeşlik tipleri ve bir evren içeren içlemsel (intensional) Martin-Löf tip teorisinin bir modeli vardır. Bu modelde her kapalı tip bir grupoittir ve her kapalı $a : A$ terimi onun bir nesnesidir. $\mathrm{Id}_A(a, b)$'nin elemanları $a$'dan $b$'ye giden oklardır; $\mathrm{refl}_a$ birim oktur ve J grupoit yapısıyla tanımlanır. Bu modelde evren, kümelerin ve birebir örten dönüşümlerin grupoidi olarak alınabilir. Böylece $\mathrm{Id}(\mathrm{Bool}, \mathrm{Bool})$'un iki farklı elemanı olur. Dolayısıyla UIP ve K aksiyomu kurallardan ispatlanamaz [@hofmann1998].
 :::
 

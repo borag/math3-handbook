@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A10-homological-algebra/04-derived-functors/summary.md
-source_hash: "a2c48bc2"
+source_hash: "d0eb3172"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,9 +20,9 @@ reviewed_by: ""
 
 | Simge | Anlamı | Kısım |
 | --- | --- | --- |
-| $R^iF$ | soldan tam bir F funktörünün i dereceli sağ türetilmiş funktörü | @sec:drvf-derived |
-| $L_iF$ | sağdan tam bir F funktörünün i dereceli sol türetilmiş funktörü | @sec:drvf-derived |
+| $R^iF$ | soldan tam bir $F$ funktörünün $i$ dereceli sağ türetilmiş funktörü | @sec:drvf-derived |
+| $L_iF$ | sağdan tam bir $F$ funktörünün $i$ dereceli sol türetilmiş funktörü | @sec:drvf-derived |
 | $R^1\lim M_n$ | bir modül kulesinin limitinin birinci türetilmiş funktörü | @sec:drvf-lim |
-| $\Gamma(X, \mathcal{F})$ | bir X uzayı üzerindeki bir demetin global kesitlerinin grubu | @sec:drvf-sheaf |
-| $\mathcal{F}\vert_Y$ | bir X uzayı üzerindeki bir demetin bir Y alt uzayının içermesi boyunca ters görüntüsü | @sec:drvf-sheaf |
+| $\Gamma(X, \mathcal{F})$ | bir $X$ uzayı üzerindeki bir demetin global kesitlerinin grubu | @sec:drvf-sheaf |
+| $\mathcal{F}\vert_Y$ | bir $X$ uzayı üzerindeki bir demetin bir $Y$ alt uzayının içermesi boyunca ters görüntüsü | @sec:drvf-sheaf |
 | $H^i(X, \mathcal{F})$ | bir uzayın, değerleri bir demette olan kohomolojisi | @sec:drvf-sheaf |

@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/solutions.md
-source_hash: "70d221d4"
+source_hash: "1f847003"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -123,7 +123,7 @@ $k \mapsto \chi_k$ dönüşümü $\hat G$'nin karakterlerini $\mathbb{Z}/N\mathb
 :::
 
 ::: hint exr:fagr-dirichlet-four
-1. Seri $1 - 3^{-s} + 5^{-s} - \cdots$'dir ve terimleri azalarak $0$'a yakınsar. $s = 1$ için, $|r_n(x)| \le x^{2n+2}$ olmak üzere $\frac{1}{1 + x^2} = 1 - x^2 + \dots \pm x^{2n} + r_n(x)$'in $[0, 1]$ üzerinde integralini alın.
+1. Seri $1 - 3^{-s} + 5^{-s} - \cdots$'dir ve terimlerinin mutlak değerleri azalarak $0$'a yakınsar. $s = 1$ için, $|r_n(x)| \le x^{2n+2}$ olmak üzere $\frac{1}{1 + x^2} = 1 - x^2 + \dots \pm x^{2n} + r_n(x)$'in $[0, 1]$ üzerinde integralini alın.
 2. $p \le P$ üzerinden sonlu çarpımı geometrik serilere açın ve $n$'nin çarpanlarına ayrılışının tekliğini kullanın. $|u| \le \frac12$ için $|\log(1 - u) + u| \le u^2$ olduğundan, çarpımın logaritmasının $\sum_p \chi(p) p^{-s}$'den farkı en çok $\sum_p p^{-2s}$'dir.
 3. @eq:fagr-prime-sum eşitliğini $a = 1$ ve $a = 3$ için kullanın. $\chi_0$'lı terim sonsuza ıraksar.
 :::

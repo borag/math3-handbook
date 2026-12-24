@@ -1,7 +1,7 @@
 ---
 title: "Bir eğri olarak hareket"
 source: content/C8-classical-mechanics/01-newton-two-body/01-nwtn-opening.md
-source_hash: "92678138"
+source_hash: "91b5af6b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Demek ki grubun $1 + 3 + 3 + 3 = 10$ parametresi vardır ve @exr:nwtn-galilean-d
 
 Bir çerçeve, $(t, \mathbf{x})$ koordinatlarının bir seçimidir. Galileo, durgun sudaki bir geminin kamarasını betimledi: içeride hiçbir deney geminin hareket edip etmediğini göstermez.
 
-::: definition def:nwtn-inertial-frame (Eylemsiz referans çerçevesi)
+::: definition def:nwtn-inertial-frame (Eylemsiz referans çerçevesi) {lean="none: it is a principle about nature and not a definition inside mathematics"}
 Galileo'nun görelilik ilkesi, **eylemsiz referans çerçeveleri** (inertial frames) denen öyle çerçeveler olduğunu söyler ki eylemsiz bir çerçevenin her Galilei dönüşümü de eylemsizdir. Kapalı bir sistemin hareket yasaları her eylemsiz çerçevede aynı biçimdedir. Kapalı bir sistem, dışındaki hiçbir şeyin etki etmediği bir noktalar sistemidir.
 :::
 

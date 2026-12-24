@@ -1,7 +1,7 @@
 ---
 title: "Bir yerel cismin dallanmamış genişlemeleri"
 source: content/T5-local-fields/06-unramified-ramified/03-lunr-local.md
-source_hash: "d07b2f48"
+source_hash: "5c76f817"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Bu polinomun $\mathbb{Z}_2$'de, $2$ modülündeki her sınıfta bir tane olmak �
 
 $\zeta^{1 + 2}$, $\zeta^{1 + 4}$, $\zeta^{2 + 4}$ üç çarpımının toplamı $\eta'$'dür ve $\zeta^{1 + 2 + 4} = 1$'dir. Demek ki $\zeta$'nın $\mathbb{Q}_2$ üzerindeki minimal polinomu
 $$ x^3 - \eta x^2 - (1 + \eta)x - 1 , $$
-polinomudur ve indirgemesi $x^3 + x + 1$'dir. $x^3 + x + 1$ polinomunun kendisinin de aynı cismi üreten kökleri vardır, ama bunlar birim kök değildir. @thm:lunr-unramified teoreminin 2. maddesi gereğince iki kök de $\mathcal{O}_{K_3}$ halkasını verir.
+polinomudur ve indirgemesi $x^3 + x + 1$'dir. $x^3 + x + 1$ polinomunun kendisinin de aynı cismi üreten kökleri vardır, ama bunlar birim kök değildir. @thm:lunr-unramified teoreminin 2. maddesi gereğince bu iki polinomdan herhangi birinin bir kökü $\mathcal{O}_{K_3}$ halkasını verir.
 :::
 
 ## Birimlerin normları

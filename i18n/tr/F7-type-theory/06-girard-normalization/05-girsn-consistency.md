@@ -1,7 +1,7 @@
 ---
 title: "Tutarlılık"
 source: content/F7-type-theory/06-girard-normalization/05-girsn-consistency.md
-source_hash: "982d52df"
+source_hash: "cc820e3a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $\forall X.X$ tipindeki Church biçimindeki kapalı bir terim silindiğinde, ayn
 
 Bu sınır kaldırılamaz. Girard'ın 1971 tarihli makalesi ve tezi, Gödel'in birinci mertebeden aritmetiğin T sistemindeki Dialectica yorumuna benzer biçimde, $\mathsf{PA}_2$'nin F sisteminde bir yorumunu verir. $\mathsf{PA}_2$'nin her teoremi F sisteminin terimleri hakkında bir ifade olur ve $0 = 1$ için bir ispat, normal biçimi imkânsız olan bir terim verirdi [@girard1971; @girard1972]. Bu argüman $\mathsf{PA}_2$ içinde yürütülebilir.
 
-::: theorem thm:girsn-unprovable (Girard'ın teoreminin gücü)
+::: theorem thm:girsn-unprovable (Girard'ın teoreminin gücü) {lean="none: the statement needs second-order arithmetic and its consistency, which are not defined in Lean"}
 $\mathsf{PA}_2$ şunu ispatlar: F sisteminin her terimi güçlü normalleşense $\mathsf{PA}_2$ tutarlıdır. Bu yüzden $\mathsf{PA}_2$ tutarlıysa @thm:girsn-girard teoremini ispatlamaz.
 :::
 

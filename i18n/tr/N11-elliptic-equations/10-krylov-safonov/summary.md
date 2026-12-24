@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N11-elliptic-equations/10-krylov-safonov/summary.md
-source_hash: "5aa1b5b1"
+source_hash: "a906c015"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,18 +21,18 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $A : D^2 u$ | a_ij katsayıları ile u'nun ikinci türevlerinin çarpımlarının toplamı | @sec:eks-opening |
+| $A : D^2 u$ | $a_{ij}$ katsayıları ile $u$'nun ikinci türevlerinin çarpımlarının toplamı | @sec:eks-opening |
 | $\Gamma^+$ | bir fonksiyonun üst temas kümesi, yani bir düzlemin grafiğe yukarıdan değdiği noktalar | @sec:eks-abp |
-| $C_n$ | Alexandrov maksimum ilkesinin 1/(n omega_n^(1/n)) sabiti, C_n olarak | @sec:eks-abp |
-| $Q_l$ | merkezi 0 ve kenarı l olan kapalı küp, Q_l olarak | @sec:eks-measure |
-| $Q_l(x_0)$ | merkezi x_0 ve kenarı l olan kapalı küp, Q_l(x_0) olarak | @sec:eks-measure |
-| $\varphi$ | engel, yani Q_3 üzerinde en az 2 olan ve Q_1 dışında bir alt çözüm olan bir fonksiyon | @sec:eks-measure |
+| $C_n$ | Alexandrov maksimum ilkesinin $1/(n \omega_n^{1/n})$ sabiti | @sec:eks-abp |
+| $Q_l$ | merkezi 0 ve kenarı $l$ olan kapalı küp | @sec:eks-measure |
+| $Q_l(x_0)$ | merkezi $x_0$ ve kenarı $l$ olan kapalı küp | @sec:eks-measure |
+| $\varphi$ | engel, yani $Q_3$ üzerinde en az 2 olan ve $Q_1$ dışında bir alt çözüm olan bir fonksiyon | @sec:eks-measure |
 | $M$ | engelin en büyük değeri, ölçü kestirimindeki yükseklik | @sec:eks-measure |
-| $\mu$ | Q_1'in, bir üst çözümün M'nin altında olduğu parçasının en küçük ölçüsü | @sec:eks-measure |
+| $\mu$ | $Q_1$'in, bir üst çözümün $M$'nin altında olduğu parçasının en küçük ölçüsü | @sec:eks-measure |
 | $\varepsilon$ | bir üst çözümün büyük olduğu kümenin azalmasındaki üs | @sec:eks-covering |
-| $\mathcal{S}$ | simetrik n x n matrislerin uzayı | @sec:eks-nonlinear |
+| $\mathcal{S}$ | simetrik $n \times n$ matrislerin uzayı | @sec:eks-nonlinear |
 | $F$ | simetrik bir matrisin bir fonksiyonu, tam doğrusal olmayan bir denklemin sol tarafı | @sec:eks-nonlinear |
-| $F_{ij}$ | F'nin, matrisinin ij elemanına göre türevi, F_{ij} olarak | @sec:eks-nonlinear |
-| $\delta_e^2 u$ | bir ızgara fonksiyonunun e yönündeki ikinci farkı | @sec:eks-computing |
-| $w_e$ | bir fark şemasında e yönünün ağırlığı | @sec:eks-computing |
-| $L_h$ | adımı h olan fark operatörü, L_h olarak | @sec:eks-computing |
+| $F_{ij}$ | $F$'nin, matrisinin $ij$ elemanına göre türevi | @sec:eks-nonlinear |
+| $\delta_e^2 u$ | bir ızgara fonksiyonunun $e$ yönündeki ikinci farkı | @sec:eks-computing |
+| $w_e$ | bir fark şemasında $e$ yönünün ağırlığı | @sec:eks-computing |
+| $L_h$ | adımı $h$ olan fark operatörü | @sec:eks-computing |

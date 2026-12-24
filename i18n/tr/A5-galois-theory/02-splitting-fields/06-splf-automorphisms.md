@@ -1,7 +1,7 @@
 ---
 title: Bir genişlemenin otomorfizmaları
 source: content/A5-galois-theory/02-splitting-fields/06-splf-automorphisms.md
-source_hash: "58dee522"
+source_hash: "5b739ec3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ $\mathbb{Q}(\sqrt 2, \sqrt 3)$ cisminin $\mathbb{Q}$ üzerindeki dört otomorfiz
 $\theta = \sqrt[3]{2}$ olmak üzere $L = \mathbb{Q}(\theta)$ olsun. Bir $\mathbb{Q}$-otomorfizma, $\theta$'yı 2'nin $L$'deki bir küpköküne götürür. $L$ cismi $\mathbb{R}$ içindedir ve $\theta$, 2'nin tek gerçek küpköküdür. Yani $\sigma(\theta) = \theta$ olur ve $[L : \mathbb{Q}] = 3$ olmasına rağmen $\operatorname{Aut}(L/\mathbb{Q})$ aşikârdır. @thm:splf-aut-bound içindeki eşitlik burada bozulur, çünkü $L$ bir parçalanma cismi değildir.
 :::
 
-::: proposition prop:splf-cbrt2-s3 (Q(∛2, ω) için otomorfizmalar)
+::: proposition prop:splf-cbrt2-s3 (Q(∛2, ω) için otomorfizmalar) {lean="none: the statement is a computation in the splitting field of x^3 - 2 over Q, which Mathlib does not carry out"}
 $L = \mathbb{Q}(\theta, \omega)$ olsun; bu, $x^3 - 2$ polinomunun parçalanma cismidir. Üç kök $\theta, \omega\theta, \omega^2\theta$ üzerine kısıtlama, $\operatorname{Aut}(L/\mathbb{Q})$ grubundan köklerin bütün permütasyonlarının grubu $S_3$'e bir izomorfizmadır. Grup şu iki dönüşümle üretilir:
 $$ \rho \colon \theta \mapsto \omega\theta, \ \omega \mapsto \omega \qquad\text{ve}\qquad \kappa \colon \theta \mapsto \theta, \ \omega \mapsto \omega^2 , $$
 burada $\rho$'nun mertebesi 3'tür ve $\kappa$ karmaşık eşlenik almadır.

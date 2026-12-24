@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A3-groups/05-sylow/summary.md
-source_hash: "d9868a02"
+source_hash: "6b834332"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

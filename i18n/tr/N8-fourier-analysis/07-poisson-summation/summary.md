@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N8-fourier-analysis/07-poisson-summation/summary.md
-source_hash: "5022e57b"
+source_hash: "124082c9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,9 +17,9 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $f_{\mathrm{per}}$ | f'nin periyodikleştirmesi, f(x + n)'nin n tam sayıları üzerinden toplamı | @sec:psum-periodization |
-| $\operatorname{vol}(L)$ | bir L kafesinin bir hücresinin hacmi | @sec:psum-formula |
-| $L^*$ | L'nin dual kafesi, L'deki her v için w.v tam sayı olan w vektörleri | @sec:psum-formula |
-| $\vartheta(t)$ | teta fonksiyonu, e^{-pi n^2 t}'nin n tam sayıları üzerinden toplamı | @sec:psum-theta |
-| $G(N)$ | karesel Gauss toplamı, e^{2 pi i n^2/N}'nin N modülünde n'ler üzerinden toplamı | @sec:psum-zeta |
-| $\operatorname{sinc}(u)$ | 0'daki değeri 1 olan sin(pi u)/(pi u) fonksiyonu | @sec:psum-sampling |
+| $f_{\mathrm{per}}$ | $f$'nin periyodikleştirmesi, $f(x + n)$'nin $n$ tam sayıları üzerinden toplamı | @sec:psum-periodization |
+| $\operatorname{vol}(L)$ | bir $L$ kafesinin bir hücresinin hacmi | @sec:psum-formula |
+| $L^*$ | $L$'nin dual kafesi, $L$'deki her $v$ için $w \cdot v$ tam sayı olan $w$ vektörleri | @sec:psum-formula |
+| $\vartheta(t)$ | teta fonksiyonu, $e^{-\pi n^2 t}$'nin $n$ tam sayıları üzerinden toplamı | @sec:psum-theta |
+| $G(N)$ | karesel Gauss toplamı, $e^{2\pi i n^2/N}$'nin $n \bmod N$ üzerinden toplamı | @sec:psum-zeta |
+| $\operatorname{sinc}(u)$ | 0'daki değeri 1 olan $\sin(\pi u)/(\pi u)$ fonksiyonu | @sec:psum-sampling |

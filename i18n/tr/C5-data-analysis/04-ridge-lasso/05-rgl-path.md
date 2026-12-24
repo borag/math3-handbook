@@ -1,7 +1,7 @@
 ---
 title: "Lasso yolu"
 source: content/C5-data-analysis/04-ridge-lasso/05-rgl-path.md
-source_hash: "a6f5d6dc"
+source_hash: "5f0c5928"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Aktif kümesi $A$ ve işaretleri $s$ olan bir parçada, @eq:rgl-piece gereğince
 
 ## En küçük açı regresyonu
 
-İspat, yolun nasıl izleneceğini söyler. $\lambda_{\max}$'ta, $b = 0$ ve kovaryansı en büyük olan sütundan oluşan aktif küme ile başlayın. Bir sonraki olaya kadar geçerli parça boyunca ilerleyin, $A$ ile $s$'yi güncelleyin ve yineleyin. Bu, B. Efron, T. Hastie, I. Johnstone ve R. Tibshirani'nin lasso değişikliğiyle **en küçük açı regresyonu**dur (least angle regression, LARS) [@efron2004]. Her parça boyunca bütün aktif kovaryanslar $\pm\lambda$'ya eşit kalır, bu yüzden uyum aktif sütunlarla eşit açılar yaparak hareket eder.
+İspat, yolun nasıl izleneceğini söyler. $\lambda_{\max}$'ta, $b = 0$ ve kovaryansı mutlak değerce en büyük olan sütundan oluşan aktif küme ile başlayın. Bir sonraki olaya kadar geçerli parça boyunca ilerleyin, $A$ ile $s$'yi güncelleyin ve yineleyin. Bu, B. Efron, T. Hastie, I. Johnstone ve R. Tibshirani'nin lasso değişikliğiyle **en küçük açı regresyonu**dur (least angle regression, LARS) [@efron2004]. Her parça boyunca bütün aktif kovaryanslar $\pm\lambda$'ya eşit kalır, bu yüzden uyum aktif sütunlarla eşit açılar yaparak hareket eder.
 
 ::: algorithm alg:rgl-lars (Lasso için en küçük açı regresyonu)
 Girdi: $n \ge p$ ve rankı $p$ olan $X$, $y$ yanıtı.

@@ -1,7 +1,7 @@
 ---
 title: "Tam sayılar üzerinde formlar"
 source: content/T5-local-fields/12-hasse-minkowski/08-lhmk-integral.md
-source_hash: "8b476bba"
+source_hash: "63e3437c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Teorem tam sayılar hakkında ne söyler? Üç olgu anımsanmaya değer.
 - Bir cinsin yalnızca sonlu sayıda sınıfı vardır. Rankı en az $3$ olan belirsiz işaretli formlar için çoğu zaman tek bir sınıfı vardır. Tanımlı formlar için sınıf sayısı diskriminantla ve rankla büyür.
 
 ::: pitfall pit:lhmk-genus (Üç tür denklik)
-$\mathbb{Z}$ üzerinde denk olmak, bütün $\mathbb{Z}_p$'ler ve $\mathbb{R}$ üzerinde denk olmayı, bu da $\mathbb{Q}$ üzerinde denk olmayı gerektirir. Bu iki oktan hiçbiri tersine çevrilemez. Birinci ok için bunu $f$ ve $g$ formları gösterir. İkincisi için $x^2 + y^2$ ve $x^2 + 4y^2$'yi alın. $\mathbb{Q}$ üzerinde denktirler, ama $\mathbb{Z}_2$ üzerinde birinci formun matrisinin determinantı $1$, ikincininkinin determinantı $4$'tür.
+$\mathbb{Z}$ üzerinde denk olmak, bütün $\mathbb{Z}_p$'ler ve $\mathbb{R}$ üzerinde denk olmayı, bu da $\mathbb{Q}$ üzerinde denk olmayı gerektirir. Bu iki gerektirmeden hiçbiri tersine çevrilemez. Birinci gerektirme için bunu $f$ ve $g$ formları gösterir. İkincisi için $x^2 + y^2$ ve $x^2 + 4y^2$'yi alın. $\mathbb{Q}$ üzerinde denktirler, ama $\mathbb{Z}_2$ üzerinde birinci formun matrisinin determinantı $1$, ikincininkinin determinantı $4$'tür.
 :::
 
 ::: check chk:lhmk-integral

@@ -1,7 +1,7 @@
 ---
 title: "İndüksiyonla karakter tabloları"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/05-indr-tables.md
-source_hash: "75ce7518"
+source_hash: "9a8b26d5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Normu $\frac{1}{24}(4 + 3 \cdot 4 + 8) = 1$'dir, dolayısıyla indirgenemezdir. 
 
 ## Değişmeli alt gruplar
 
-::: proposition prop:indr-abelian-subgroup (Dereceler ve değişmeli alt gruplar)
+::: proposition prop:indr-abelian-subgroup (Dereceler ve değişmeli alt gruplar) {lean="none: the proof needs Frobenius reciprocity for representations and a linear constituent of the restriction to A, which is left to a later pass"}
 $A$, $G$'nin değişmeli bir alt grubu olsun. O zaman her $\chi \in \operatorname{Irr}(G)$ için $\chi(1) \le [G : A]$ olur.
 :::
 

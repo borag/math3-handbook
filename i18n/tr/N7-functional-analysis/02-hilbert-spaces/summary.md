@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N7-functional-analysis/02-hilbert-spaces/summary.md
-source_hash: "897b07fd"
+source_hash: "a3a57abc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,8 +18,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $H_0^1$ | [0, 1] üzerinde f' türevi L^2 içinde olan ve f(0) = f(1) = 0 koşulunu sağlayan mutlak sürekli f fonksiyonlarının uzayı, türevlerin iç çarpımıyla | @sec:hilb-examples |
-| $M^\perp$ | bir M alt uzayının ortogonal tümleyeni, M'nin her vektörüne ortogonal olan vektörlerin kümesi | @sec:hilb-projection |
-| $P_M$ | kapalı bir M alt uzayı üzerine ortogonal izdüşüm; x'i M içindeki en yakın noktasına gönderir | @sec:hilb-projection |
-| $P_n$ | n dereceli Legendre polinomu, P_n(1) = 1 | @sec:hilb-orthonormal |
-| $\psi_{j,k}$ | j düzeyindeki ve k konumundaki Haar fonksiyonu; [k 2^{-j}, (k + 1) 2^{-j}) aralığının iki yarısında 2^{j/2} ve -2^{j/2} değerlerini alır | @sec:hilb-fourier |
+| $H_0^1$ | $[0, 1]$ üzerinde $f' \in L^2$ olan ve $f(0) = f(1) = 0$ koşulunu sağlayan mutlak sürekli $f$ fonksiyonlarının uzayı, türevlerin iç çarpımıyla | @sec:hilb-examples |
+| $M^\perp$ | bir $M$ alt uzayının ortogonal tümleyeni, $M$'nin her vektörüne ortogonal olan vektörlerin kümesi | @sec:hilb-projection |
+| $P_M$ | kapalı bir $M$ alt uzayı üzerine ortogonal izdüşüm; $x$'i $M$ içindeki en yakın noktasına gönderir | @sec:hilb-projection |
+| $P_n$ | $n$ dereceli Legendre polinomu, $P_n(1) = 1$ | @sec:hilb-orthonormal |
+| $\psi_{j,k}$ | $j$ düzeyindeki ve $k$ konumundaki Haar fonksiyonu; $[k 2^{-j}, (k + 1) 2^{-j})$ aralığının iki yarısında $2^{j/2}$ ve $-2^{j/2}$ değerlerini alır | @sec:hilb-fourier |

@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N7-functional-analysis/11-banach-algebras/summary.md
-source_hash: "035c0fb2"
+source_hash: "a1448e4f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,6 @@ reviewed_by: ""
 | $\Delta(A)$ | değişmeli bir $A$ Banach cebirinin karakter uzayı | @sec:gelf-characters |
 | $\hat{a}$ | $a$'nın Gelfand dönüşümü | @sec:gelf-transform |
 | $a^*$ | bir Banach *-cebirinin $a$'ya uygulanan involüsyonu | @sec:gelf-c-star |
-| $C^*(T)$ | $T$'nin ürettiği C*-cebiri | @sec:gelf-c-star |
+| $C^*(T)$ | $T$'nin ürettiği $C^*$-cebiri | @sec:gelf-c-star |
 | $f(T)$ | normal bir $T$ operatörünün sürekli fonksiyonel hesabı | @sec:gelf-functional-calculus |
 | $\sqrt{T}$ | pozitif bir $T$ operatörünün pozitif karekökü | @sec:gelf-functional-calculus |

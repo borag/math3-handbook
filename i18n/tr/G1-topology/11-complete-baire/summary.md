@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/G1-topology/11-complete-baire/summary.md
-source_hash: "ed199208"
+source_hash: "8ae29d03"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,5 +16,5 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\mathcal{N}$ | dizilerin Baire uzayı, ayrık N uzayının sayılabilir sonsuz sayıda kopyasının çarpımı | @sec:cplt-polish |
-| $U[x]$ | (x, y) çiftinin U dolayında olduğu y noktalarının kümesi, U[x] olarak yazılır | @sec:cplt-uniform |
+| $\mathcal{N}$ | dizilerin Baire uzayı, ayrık $\mathbb{N}$ uzayının sayılabilir sonsuz sayıda kopyasının çarpımı | @sec:cplt-polish |
+| $U[x]$ | $(x, y)$ çiftinin $U$ dolayında olduğu $y$ noktalarının kümesi | @sec:cplt-uniform |

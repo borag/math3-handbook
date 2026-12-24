@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N13-harmonic-analysis/01-maximal-function/summary.md
-source_hash: "fc1de38e"
+source_hash: "221fd701"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,14 +20,14 @@ reviewed_by: ""
 
 | Sembol | Anlamı | Kısım |
 | --- | --- | --- |
-| $Mf$ | f'nin Hardy-Littlewood maksimal fonksiyonu | @sec:hmx-opening |
-| $\widetilde{M}f$ | f'nin merkezsiz maksimal fonksiyonu | @sec:hmx-opening |
+| $Mf$ | $f$'nin Hardy-Littlewood maksimal fonksiyonu | @sec:hmx-opening |
+| $\widetilde{M}f$ | $f$'nin merkezsiz maksimal fonksiyonu | @sec:hmx-opening |
 | $\mathcal{D}$ | bütün dyadik küplerin kümesi | @sec:hmx-dyadic |
-| $M_d f$, $M_d^\mu f$ | Lebesgue ölçüsü ve bir mu ölçüsü için dyadik maksimal fonksiyon | @sec:hmx-dyadic |
-| $d_f$ | f'nin dağılım fonksiyonu | @sec:hmx-weak-spaces |
-| $L^{p,\infty}$ | zayıf L^p uzayı | @sec:hmx-weak-spaces |
+| $M_d f$, $M_d^\mu f$ | Lebesgue ölçüsü ve bir $\mu$ ölçüsü için dyadik maksimal fonksiyon | @sec:hmx-dyadic |
+| $d_f$ | $f$'nin dağılım fonksiyonu | @sec:hmx-weak-spaces |
+| $L^{p,\infty}$ | zayıf $L^p$ uzayı | @sec:hmx-weak-spaces |
 | $M_c f$ | merkezli küpler üzerindeki maksimal fonksiyon | @sec:hmx-comparison |
 | $M_+ f$, $M_- f$ | doğru üzerindeki tek yanlı maksimal fonksiyonlar | @sec:hmx-comparison |
-| $M_\mu f$ | bir mu ölçüsü için merkezli maksimal fonksiyon | @sec:hmx-besicovitch |
+| $M_\mu f$ | bir $\mu$ ölçüsü için merkezli maksimal fonksiyon | @sec:hmx-besicovitch |
 | $M_s f$ | güçlü maksimal fonksiyon | @sec:hmx-strong |
 | $P_t$ | yarı uzayın Poisson çekirdeği | @sec:hmx-kernels |

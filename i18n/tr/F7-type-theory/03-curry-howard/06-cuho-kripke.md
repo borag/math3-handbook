@@ -1,7 +1,7 @@
 ---
 title: Kripke modelleri
 source: content/F7-type-theory/03-curry-howard/06-cuho-kripke.md
-source_hash: "791ecd6c"
+source_hash: "46618b02"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ RAA kuralı Kripke modelleri için sağlam değildir: yukarıdaki model $w_0$'da
 
 Program bütün küçük modelleri dener. Sıralamaları kökü $w_0$ olan ağaçlar olarak alır. @exr:cuho-unravel gereğince bu yeterlidir. $V$'yi, her değişken için yukarı doğru kapalı bir dünyalar kümesiyle verilmiş olarak alır.
 
-::: algorithm alg:cuho-kripke (Karşı model araması)
+::: algorithm alg:cuho-kripke (Karşı model araması) {lean="none: the algorithm lists all tree models with at most m worlds, and this enumeration is long to write in Lean"}
 Girdi: bir $A$ formülü ve bir $m$ sayısı. Çıktı: sıralaması en çok $m$ dünyalı bir ağaç olan ve kökü $A$'yı zorlamayan, mümkün olan en az dünyalı bir Kripke modeli ya da böyle bir model olmadığı yanıtı.
 
 1. $n = 1, 2, \dots, m$ için:

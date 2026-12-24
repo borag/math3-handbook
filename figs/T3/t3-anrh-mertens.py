@@ -22,13 +22,14 @@ for a, b in zip(CUT[:-1], CUT[1:]):                 # large n: the least and the
     for i in sorted((int(part.argmin()), int(part.argmax()))):
         P.append((np.log10(a + i), part[i]))
 ALT = ("A ragged curve over a logarithmic axis from 1 to one million. It starts at 1, falls to about minus 0.9 near x = 5, and then "
-       "waves up and down between about minus one half and one half. Dashed lines at 1 and minus 1 bound it.")
+       "waves up and down. From about x = 100 on it stays between about minus one half and one half. Dashed lines at 1 and minus 1 bound it.")
 
 
 @figure("t3-anrh-mertens", size=(FULL, 2.5), aspect="auto", alt=ALT)
 def mertens(c):
-    c.axes(0, 6, -1.1, 1.15, xlabel="x", ylabel=r"M(x)/\sqrt{x}", xticks=[1, 2, 3, 4, 5, 6], yticks=[-1, -0.5, 0.5, 1], origin=(0, 0),
+    c.axes(0, 6, -1.1, 1.15, xlabel="", ylabel=r"M(x)/\sqrt{x}", xticks=[1, 2, 3, 4, 5, 6], yticks=[-1, -0.5, 0.5, 1], origin=(0, 0),
            over=0.12, zero="", bare=tuple(f"x{k}" for k in range(1, 7)))
+    c.label((6.12, 0), "x", pos="right", gap=2)   # past the arrow, so that it stays clear of the last tick
     c.label((0, -1.1), "1", pos="below", size="footnotesize")
     for k in range(1, 7):
         c.label((k, -1.1), f"10^{k}", pos="below", size="footnotesize")

@@ -1,7 +1,7 @@
 ---
 title: "Testin cevapları"
 source: content/G12-lie-groups/99-back/01-g12-answers.md
-source_hash: "4c31bafa"
+source_hash: "4f6cb866"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,4 +25,4 @@ Bunlar, kitabın başındaki @sec:g12-are-you-ready testinin cevaplarıdır. Her
 13. $x = cu$ değişken değiştirmesi $dx/x = du/u$ verir ve $u$, $A$'yı dolaşırken $x$, $cA$'yı dolaşır. $\mu([a, b]) = \ln(b/a)$ buluruz. Bu, çarpmayla birlikte $(0, \infty)$ grubunun bir Haar ölçüsüdür. (N6, Kısım 11.3 ve 12.7.)
 14. İntegralin altındaki fonksiyon süreklidir ve $(0, \infty)^2$ içinde kompakt desteklidir, dolayısıyla Fubini teoremi sırayı seçmemize izin verir. $y$ sabit tutulduğunda $x$ üzerindeki iç integral, soru 13 gereğince $\int f(x) \, dx/x$'tir ve $y$'ye bağlı değildir. (N6, Kısım 7.4 ve 12.7.)
 15. $k(s, t) = (1 + 2\cos(s - t))/2\pi$ çekirdeği kare üzerinde karesi integrallenebilirdir, dolayısıyla $K$ kompakttır. Çekirdek gerçektir ve $s$ ile $t$'ye göre simetriktir, dolayısıyla $K$ öz-eşleniktir. $1 + 2\cos u = 1 + e^{iu} + e^{-iu}$ olduğundan operatör $e^{int}$'yi $n = 0, 1, -1$ için kendisine, öteki $n$'ler için 0'a götürür. Demek ki özdeğerler, özuzayının boyutu 3 olan 1 ile 0'dır. (N7, Kısım 10.2 ve 10.5.)
-16. $E$'nin boyutu sonsuz olsaydı $e_1, e_2, \dots$ ortonormal vektörlerini içerirdi. O zaman $m \ne n$ için $|Te_m - Te_n| = |\lambda|\sqrt2$ olurdu ve $Te_n$ dizisinin hiçbir parçası yakınsamazdı; kompakt bir $T$ buna izin vermez. $x \in E$ için $T(Sx) = S(Tx) = \lambda Sx$'tir, dolayısıyla $Sx \in E$'dir. (N7, Kısım 9.2 ve 9.6.)
+16. $E$'nin boyutu sonsuz olsaydı $e_1, e_2, \dots$ ortonormal vektörlerini içerirdi. O zaman $m \ne n$ için $|Te_m - Te_n| = |\lambda|\sqrt2$ olurdu ve $Te_n$ dizisinin hiçbir alt dizisi yakınsamazdı; kompakt bir $T$ buna izin vermez. $x \in E$ için $T(Sx) = S(Tx) = \lambda Sx$'tir, dolayısıyla $Sx \in E$'dir. (N7, Kısım 9.2 ve 9.6.)

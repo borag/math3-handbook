@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A5-galois-theory/06-galois-fundamental-theorem/summary.md
-source_hash: "64090d34"
+source_hash: "18e8f3a2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,5 +21,5 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\operatorname{Gal}(.)$ | bir L/K genişlemesinin Galois grubu (Gal(L/K) olarak) ya da ayrılabilir bir f polinomunun Galois grubu (Gal(f) olarak) | @sec:ftgt-group |
-| $L^{H}$ | bir L cisminin otomorfizmalarından oluşan bir H grubunun sabit cismi | @sec:ftgt-fixed |
+| $\operatorname{Gal}(.)$ | bir $L/K$ genişlemesinin Galois grubu ($\operatorname{Gal}(L/K)$ olarak) ya da ayrılabilir bir $f$ polinomunun Galois grubu ($\operatorname{Gal}(f)$ olarak) | @sec:ftgt-group |
+| $L^{H}$ | bir $L$ cisminin otomorfizmalarından oluşan bir $H$ grubunun sabit cismi | @sec:ftgt-fixed |

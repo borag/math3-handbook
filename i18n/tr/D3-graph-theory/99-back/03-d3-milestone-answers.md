@@ -1,7 +1,7 @@
 ---
 title: Dönüm noktası kontrolünün cevapları
 source: content/D3-graph-theory/99-back/03-d3-milestone-answers.md
-source_hash: "6ce39aea"
+source_hash: "71a0b0a4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bunlar @sec:d3-milestone-check için cevaplardır. Her cevaptan sonra parantez i
 
 1. $000, 100, 110, 111$ ve $000, 010, 011, 111$ ve $000, 001, 101, 111$ yolları yalnızca uç köşelerini paylaşır. Dördüncü bir yol $000$'dan dördüncü bir ayrıtla çıkmak zorunda kalırdı, ama $000$'ın derecesi 3'tür. $000$'ın üç komşusu olan $100$, $010$ ve $001$, onu $111$'den ayırır ve hiçbir iki köşe bunu yapamaz. Menger teoremi, bir ayırıcı kümenin en küçük büyüklüğünün bu tür yolların en büyük sayısına eşit olduğunu söyler; burada bu sayı 3'tür. (@sec:kcon-separators ve @sec:kcon-menger.)
 2. Bloklar $abv$ üçgeni, $cdv$ üçgeni ve $ce$ ayrıtıdır. Kesim köşeleri $v$ ve $c$'dir. Blok ağacı bir yoldur: $abv$ bloğu, $v$ köşesi, $cdv$ bloğu, $c$ köşesi ve $ce$ bloğu. (@sec:kcon-blocks.)
-3. $S = \{z\}$ alın. O zaman $G - S$ çizgesinin, tek sayıda köşesi olan üç bileşeni vardır (üç üçgen), yani $o(G - S) - |S| = 2$ olur ve Tutte-Berge formülü bir eşlemede en çok $(10 - 2)/2 = 4$ ayrıt olabileceğini verir. İlk üçgen $xyy'$ olsun. $\{zx, yy'\}$ ayrıtlarını ve öteki iki üçgenin her birinden bir ayrıtı içeren eşlemenin 4 ayrıtı vardır. Yani bir eşlemenin en büyük büyüklüğü 4'tür. (@sec:gmat-tutte ve @sec:gmat-tutte-berge.)
+3. $S = \{z\}$ alın. O zaman $G - S$ çizgesinin, tek sayıda köşesi olan üç bileşeni vardır (üç üçgen), yani $\operatorname{odd}(G - S) - |S| = 2$ olur ve Tutte-Berge formülü bir eşlemede en çok $(10 - 2)/2 = 4$ ayrıt olabileceğini verir. İlk üçgen $xyy'$ olsun. $\{zx, yy'\}$ ayrıtlarını ve öteki iki üçgenin her birinden bir ayrıtı içeren eşlemenin 4 ayrıtı vardır. Yani bir eşlemenin en büyük büyüklüğü 4'tür. (@sec:gmat-tutte ve @sec:gmat-tutte-berge.)
 4. Bir $v$ köşesi ve her birinde bir ayrıtın altbölüntüsü alınmış üç $K_4$ kopyası alın. $v$'yi her kopyada ayrıtın üzerine eklenen köşeye bağlayın. Her köşenin derecesi 3'tür ve çizgenin 16 köşesi vardır. Her kopyanın 5 köşesi olduğundan $G - v$ çizgesinin, tek sayıda köşesi olan üç bileşeni vardır ve Tutte koşulu $S = \{v\}$ için sağlanmaz. $v$'deki üç ayrıt köprüdür, bu yüzden çizge Petersen teoreminin “köprü yok” varsayımını sağlamaz. (@sec:fctr-petersen.)
 
 ## Döngüler ve boyamalar

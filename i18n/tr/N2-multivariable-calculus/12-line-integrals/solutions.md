@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N2-multivariable-calculus/12-line-integrals/solutions.md
-source_hash: "e8b4f05d"
+source_hash: "e6a42de4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -143,7 +143,7 @@ around (-0.60, 0.00): estimate -0.000000  rounded 0
 1. Zincir kuralı gereğince $\frac{d}{dt} f(\boldsymbol{\gamma}(t)) = \nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)$ ve $\boldsymbol{\gamma}'(t) = \nabla f(\boldsymbol{\gamma}(t))$'dir.
 2. $\boldsymbol{\gamma}' = \nabla f(\boldsymbol{\gamma})$ sürekli olduğundan eğri $C^1$ sınıfındadır. Kapalı eğri için @thm:gradient-theorem ve 1. madde gereğince şu bulunur:
 $$ 0 = f(\boldsymbol{\gamma}(b)) - f(\boldsymbol{\gamma}(a)) = \int_a^b \lVert \nabla f(\boldsymbol{\gamma}(t)) \rVert^2 \, dt . $$
-İntegrand sürekli ve negatif olmayandır, bu yüzden her $t$ için 0'dır: bir noktada pozitif olsaydı küçük bir aralıkta pozitif olurdu ve integral pozitif olurdu. Yani her $t$ için $\boldsymbol{\gamma}'(t) = \mathbf{0}$'dır ve her koordinata uygulanan ortalama değer teoremi gereğince $\boldsymbol{\gamma}$ sabittir.
+İntegrand sürekli ve negatif olmayandır, bu yüzden her $t \in [a, b]$ için 0'dır: bir noktada pozitif olsaydı küçük bir aralıkta pozitif olurdu ve integral pozitif olurdu. Yani her $t \in [a, b]$ için $\boldsymbol{\gamma}'(t) = \mathbf{0}$'dır ve her koordinata uygulanan ortalama değer teoremi gereğince $\boldsymbol{\gamma}$, $[a, b]$ üzerinde sabittir.
 3. Çemberler sabit olmayan kapalı akış çizgileridir. Yani dönme alanı, böyle bir çemberi içeren hiçbir açık kümede bir gradyan değildir. Bu, @ex:li-test ile uyumludur.
 :::
 

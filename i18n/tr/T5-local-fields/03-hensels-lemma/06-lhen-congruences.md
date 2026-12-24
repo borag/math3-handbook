@@ -1,7 +1,7 @@
 ---
 title: "Denklikler ve çözümler"
 source: content/T5-local-fields/03-hensels-lemma/06-lhen-congruences.md
-source_hash: "de66b526"
+source_hash: "64ac0550"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Solda: $y^2 = x^3 + x + 1$'in $5$ modülündeki $8$ sıfırı. Sağda: $(0, 1)$'
 :::
 
 ::: example ex:lhen-node (Bir tekil nokta)
-$y^2 = x^3 + x^2$ ve $y^2 = x^3 + x^2 + 5$ denklemleri $5$ modülünde aynıdır. Orada $4$ sıfırları vardır: pürüzsüz olan $(3, \pm1)$ ve $(4, 0)$ ile tekil olan $(0, 0)$. $(0, 0)$'ın üstünde, birinci denklem için $25$ yükseltmenin hepsi $25$ modülünde sıfırdır ve $125$ modülünde $225$ sıfır vardır. İkinci denklem için orada hiç sıfır yoktur, çünkü $x = 5s$ ve $y = 5t$ için iki tarafın farkı $25$ modülünde $5$'tir (@fig:lhen-node). Tekil bir sıfırın üstünde yükseltmelerin sayısı, katsayıların sonraki basamaklarına bağlıdır. Orada $\pi$ modülündeki bir sıfırdan hiçbir sonuç çıkmaz.
+$y^2 = x^3 + x^2$ ve $y^2 = x^3 + x^2 + 5$ denklemleri $5$ modülünde aynıdır. Orada $4$ sıfırları vardır: pürüzsüz olan $(3, \pm1)$ ve $(4, 0)$ ile tekil olan $(0, 0)$. $(0, 0)$'ın üstünde, birinci denklem için $25$ yükseltmenin hepsi $25$ modülünde sıfırdır ve $125$ modülünde $225$ sıfır vardır. İkinci denklem için $(0, 0)$'ın üstünde hiç sıfır yoktur, çünkü $x = 5s$ ve $y = 5t$ için iki tarafın farkı $25$ modülünde $5$'tir (@fig:lhen-node). Tekil bir sıfırın üstünde yükseltmelerin sayısı, katsayıların sonraki basamaklarına bağlıdır. Orada $\pi$ modülündeki bir sıfırdan hiçbir sonuç çıkmaz.
 :::
 
 ::: figure fig:lhen-node {fig=t5-lhen-node width=0.95}

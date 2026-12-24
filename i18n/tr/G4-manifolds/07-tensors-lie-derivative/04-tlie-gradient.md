@@ -1,7 +1,7 @@
 ---
 title: Gradyan ve müzikal izomorfizmalar
 source: content/G4-manifolds/07-tensors-lie-derivative/04-tlie-gradient.md
-source_hash: "4a30220b"
+source_hash: "984ad5ad"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ N2'deki gradyan özellikleri @eq:tlie-gradient eşitliğinden gelir ve her Riema
 
 Gradyan metriğe bağlıdır, diferansiyel ise bağlı değildir. İndüklenmiş metrikle $\mathbb{R}^N$'nin bir altmanifoldunda gradyan bir izdüşümdür.
 
-::: proposition prop:tlie-gradient-height (Küre üzerinde yüksekliğin gradyanı)
+::: proposition prop:tlie-gradient-height (Küre üzerinde yüksekliğin gradyanı) {lean="none: this library has not stated it yet"}
 $M \subseteq \mathbb{R}^N$ indüklenmiş metrikli gömülü bir altmanifold olsun ve $f = F|_M$ olsun; burada $F$, $\mathbb{R}^N$'nin $M$'yi içeren bir açık kümesi üzerinde pürüzsüz bir fonksiyondur. O zaman $\operatorname{grad} f(p)$, $\nabla F(p)$'nin $T_pM$ üzerine ortogonal izdüşümüdür. Yuvarlak $S^2$ üzerinde $h(x, y, z) = z$ yüksekliği için şu eşitlik geçerlidir:
 $$ \operatorname{grad} h(p) = \mathbf{e}_3 - z \, p , \qquad p = (x, y, z) . $$ {#eq:tlie-gradient-height}
 Bu alan yalnızca kutuplarda $0$'dır. Diğer her noktada $p$'den geçen meridyene teğettir, kuzey kutbuna doğru yönelir ve uzunluğu $\sqrt{1 - z^2}$'dir.

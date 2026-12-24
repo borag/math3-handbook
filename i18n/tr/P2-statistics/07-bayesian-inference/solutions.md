@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/P2-statistics/07-bayesian-inference/solutions.md
-source_hash: "6ba6d7cb"
+source_hash: "76562459"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -148,6 +148,6 @@ $X$ üzerine koşullarsak: $E(\delta\theta) = E(\delta E(\theta \mid X)) = E\del
 :::
 
 ::: hint exr:conj-compute-hpd
-1. $C \setminus D$ üzerinde yoğunluk en az $c$, $D \setminus C$ üzerinde $c$'den küçüktür. $P(D) \ge P(C)$ olduğundan $D \setminus C$'nin kütlesi en az $C \setminus D$'ninki kadardır, dolayısıyla uzunluğu daha büyüktür.
+1. $C \setminus D$ üzerinde yoğunluk en az $c$, $D \setminus C$ üzerinde $c$'den küçüktür. $P(D) \ge P(C)$ olduğundan $D \setminus C$'nin kütlesi en az $C \setminus D$'ninki kadardır, dolayısıyla uzunluğu da en az onunki kadardır.
 2. `bayes` paketinin kantil fonksiyonlarını kullanın. $\%95$ düzeyinde $\operatorname{Beta}(3, 11)$ için $[0.032, 0.421]$ bulmalısınız.
 :::

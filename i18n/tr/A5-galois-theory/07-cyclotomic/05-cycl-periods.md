@@ -1,7 +1,7 @@
 ---
 title: Gauss periyotları ve 17 kenarlı çokgen
 source: content/A5-galois-theory/07-cyclotomic/05-cycl-periods.md
-source_hash: "a5cdf08b"
+source_hash: "9d6f70c3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ \eta_a = \sum_{h \in H} \zeta^{ah} . $$
 
 $\eta_a$ periyodu yalnızca $aH$ yan kümesine bağlıdır. $p$ modülünde bir $g$ üreteci ve $e = (p - 1)/f$ ile alt grup $H = \langle g^e\rangle$ olur ve yan kümeler $0 \leq i < e$ için $g^iH$ kümeleridir. Demek ki $f$ uzunluklu $e$ tane periyot vardır ve toplamları $\zeta + \zeta^2 + \dots + \zeta^{p-1} = -1$ olur. $p = 7$ ve $f = 3$ için iki periyot @sec:cycl-galois kısmındaki $\eta$ ve $\eta'$ sayılarıdır. $f = 2$ için ise periyotlar üç $2\cos(2\pi k/7)$ sayısıdır.
 
-::: proposition prop:cycl-periods-fixed (Periyotlar alt cisimleri üretir)
+::: proposition prop:cycl-periods-fixed (Periyotlar alt cisimleri üretir) {lean="none: the statement needs the action of the Galois group on the Gauss periods, which is long and left to a later pass"}
 $f \mid p - 1$ ve $e = (p - 1)/f$ olsun, $H$ de mertebesi $f$ olan alt grup olsun.
 
 1. $f$ uzunluklu $e$ periyot birbirinden farklıdır ve $\sigma_b(\eta_a) = \eta_{ab}$ olur.
@@ -93,7 +93,7 @@ func PeriodPolynomial(p, f int) []int64 {
 
 ## 17 asalı
 
-$p = 17$ için grup 16 mertebeli devirlidir ve 3 ile üretilir. Alt grupları bir zincir oluşturur: 16, 8, 4, 2 ve 1 mertebelerinin her birinden bir tane vardır ve her biri bir sonrakinde 2 indeksine sahiptir. Sabit cisimleri, $\mathbb{Q}$'dan $\mathbb{Q}(\zeta_{17})$'ye uzanan ikinci dereceden adımlardan oluşan bir zincir verir (@fig:cycl-zeta17-chain).
+$p = 17$ için grup 16 mertebeli devirlidir ve 3 ile üretilir. Alt grupları bir zincir oluşturur: 16, 8, 4, 2 ve 1 mertebelerinin her birinden bir tane vardır ve her biri bir öncekinde 2 indeksine sahiptir. Sabit cisimleri, $\mathbb{Q}$'dan $\mathbb{Q}(\zeta_{17})$'ye uzanan ikinci dereceden adımlardan oluşan bir zincir verir (@fig:cycl-zeta17-chain).
 
 ::: figure fig:cycl-zeta17-chain {fig=a5-cycl-zeta17-chain width=0.95}
 $(\mathbb{Z}/17\mathbb{Z})^\times$ grubunun alt grupları (solda) ve $\mathbb{Q}(\zeta_{17})$ cisminin alt cisimleri (sağda). Her alt grup elemanlarıyla, her cisim bir üreteçle gösterilmiştir: 8, 4 ve 2 uzunluklu $\eta_0$, $\xi_0$ ve $\lambda_0 = 2\cos(2\pi/17)$ periyotları. Her adımın indeksi 2, derecesi 2'dir.
@@ -107,7 +107,7 @@ Mertebesi 2 olan alt grup $\{1, 16\}$ kümesidir ve periyotları $\zeta^a + \zet
 $\zeta = e^{2\pi i/17}$ için on altı $\zeta^a$ kökü, onları içeren periyotlara göre renklendirilmiş. Solda: 8 uzunluklu iki periyot, kareler ve diğerleri. Ortada: 4 uzunluklu dört periyot. Sağda: 2 uzunluklu sekiz periyot, yani $\zeta^a, \zeta^{-a}$ çiftleri. Her gruplama bir öncekini inceltir.
 :::
 
-::: proposition prop:cycl-periods-17 (17 asalının periyotları ve ikinci dereceden adımlar)
+::: proposition prop:cycl-periods-17 (17 asalının periyotları ve ikinci dereceden adımlar) {lean="none: the statement is a computation with the Gauss periods of 17, which is left to a later pass"}
 Yukarıdaki adlarla:
 
 1. $\eta_0$ ve $\eta_1$, $x^2 + x - 4$ polinomunun kökleridir;
@@ -145,7 +145,7 @@ Bu, @ex:rcc-gauss-17 örneğindeki formüldür. `TestPeriods` testi $\lambda_0$ 
 
 17 kenarlı çokgen çizilebilir, çünkü $\mathbb{Q}(\zeta_{17})$ cisminin grubunun mertebesi 16, yani 2'nin bir kuvvetidir. Aynısı her $n$ için geçerlidir.
 
-::: theorem thm:cycl-gauss-wantzel (Gauss-Wantzel teoremi)
+::: theorem thm:cycl-gauss-wantzel (Gauss-Wantzel teoremi) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 $n \geq 3$ olsun. Düzgün $n$ kenarlı çokgen, ancak ve ancak $\varphi(n)$ sayısı 2'nin bir kuvveti ise cetvel ve pergelle çizilebilir. Bu koşul, ancak ve ancak $k \geq 0$ ve $p_1, \dots, p_r$ birbirinden farklı Fermat asalları olmak üzere $n = 2^kp_1 \cdots p_r$ ise sağlanır.
 :::
 

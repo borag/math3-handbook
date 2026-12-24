@@ -1,7 +1,7 @@
 ---
 title: Aynı büyüklükte iki küme
 source: content/D11-olympiad-combinatorics/07-bijections/01-bij-same-size.md
-source_hash: "9d6dbddd"
+source_hash: "2a64b2ac"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Bir $n$ pozitif tam sayısının bir bileşimi, toplamı $a_1 + \dots + a_k = n$
 Bir sıraya $n$ nokta yazın. Komşu noktalar arasında $n - 1$ boşluk vardır. $(a_1, \dots, a_k)$ bileşimi, ilk $a_1$ noktadan sonra bir çubuk, sonraki $a_2$ noktadan sonra bir çubuk koyar ve böyle sürer. Son parçadan sonra çubuk konmaz. Böylece $k - 1$ boşluktan oluşan bir küme elde edilir: $a_1$, $a_1 + a_2$, ..., $a_1 + \dots + a_{k-1}$ yerlerindeki boşluklar. Tersine, bir boşluk kümesi sırayı bloklara böler ve blokların soldan sağa büyüklükleri bir bileşim oluşturur. İki fonksiyon birbirinin tersidir. Dolayısıyla $n$'nin $k$ parçalı bileşimlerinin sayısı $\binom{n-1}{k-1}$'dir ve $n$'nin bileşimlerinin sayısı $2^{n-1}$'dir, yani boşlukların alt kümelerinin sayısıdır. $n = 3$ için iki boşluğun dört alt kümesi, yukarıdaki dört bileşimi verir.
 :::
 
-Aynı resim, $k - 1$ çubukla ve boş olabilen $n - k$ noktayla, D1 Bölüm 2'deki yıldızlar ve çubuklar yöntemini verir (@thm:stars-and-bars). Parçaları kısıtlanmış bileşimler, @exr:bij-ones-twos içindeki Fibonacci sayıları gibi başka sayımlara götürür.
+Aynı resim, $k - 1$ çubukla, $n - k$ noktayla ve parçalar boş olabildiğinde, D1 Bölüm 2'deki yıldızlar ve çubuklar yöntemini verir (@thm:stars-and-bars). Parçaları kısıtlanmış bileşimler, @exr:bij-ones-twos içindeki Fibonacci sayıları gibi başka sayımlara götürür.
 
 ## $k$'ye 1 fonksiyonlar
 

@@ -1,7 +1,7 @@
 ---
 title: Baire kategori teoremi ve hiçbir yerde türevlenemeyen fonksiyonlar
 source: content/N3-real-analysis/09-baire/index.md
-source_hash: "5a48f9a5"
+source_hash: "2e8750d0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ reviewed_by: ""
 Weierstrass'ın $W(x) = \sum_{k \ge 0} 2^{-k} \cos(3^k \pi x)$ fonksiyonu, en büyük değeri $W(0) = 2$'nin yakınında. (a) $|x| \le \tfrac13$ penceresi. (b) (a)'daki kesikli kutu; onun üçte biri kadar geniş ve yarısı kadar yüksek. (c) (b)'deki kesikli kutu. $W(x) = \cos \pi x + \tfrac12 W(3x)$ olduğu için her pencere, bir öncekinin daha küçük bir kopyasını içerir ve grafiğin her ölçekte köşeleri vardır.
 :::
 
-“Küçük” sözcüğünün bir anlama ihtiyacı var. Her yuvar, kümeyi kesmeyen daha küçük bir yuvar içeriyorsa küme hiçbir yerde yoğun olmayan bir kümedir; hiçbir yerde yoğun olmayan kümelerin sayılabilir bir birleşimi ise birinci kategoriden bir kümedir. Baire teoremi, tam bir metrik uzayın birinci kategoriden olmadığını söyler: yoğun açık kümelerin sayılabilir bir kesişimi yoğundur. İspat, Bölüm 3'teki iç içe kapalı yuvarları kullanır.
+“Küçük” sözcüğünün bir anlama ihtiyacı var. Her yuvar, kümeyi kesmeyen daha küçük bir yuvar içeriyorsa küme hiçbir yerde yoğun olmayan bir kümedir; hiçbir yerde yoğun olmayan kümelerin sayılabilir bir birleşimi ise birinci kategoriden bir kümedir. Baire teoremi, boş olmayan tam bir metrik uzayın birinci kategoriden olmadığını söyler: yoğun açık kümelerin sayılabilir bir kesişimi yoğundur. İspat, Bölüm 3'teki iç içe kapalı yuvarları kullanır.
 
-Teoremin birçok kullanımı vardır ve bölüm ilk kullanımları verir. Yalıtılmış noktası olmayan tam bir uzay sayılamazdır. Rasyonel sayılar açık kümelerin sayılabilir bir kesişimi değildir, bu yüzden hiçbir fonksiyon rasyonel noktalarda sürekli ve irrasyonel noktalarda süreksiz olamaz. Weierstrass'ın kendi fonksiyonu için ispatı ve tipik fonksiyon için Banach'ın bir testere dişi akıl yürütmesi, hiçbir yerde türevlenemeyen fonksiyonların var olduğunu ve yoğun olduğunu gösterir. Sürekli fonksiyonların bir noktasal limiti, örneğin bir türev, noktaların çoğunda süreklidir. Son kısım, Banach ve Steinhaus'un düzgün sınırlılık ilkesini ispatlar ve bunu, Fourier serisi bir noktada ıraksayan sürekli bir fonksiyon bulmak için kullanır.
+Teoremin birçok kullanımı vardır ve bölüm ilk kullanımları verir. Boş olmayan ve yalıtılmış noktası bulunmayan tam bir uzay sayılamazdır. Rasyonel sayılar açık kümelerin sayılabilir bir kesişimi değildir, bu yüzden hiçbir fonksiyon rasyonel noktalarda sürekli ve irrasyonel noktalarda süreksiz olamaz. Weierstrass'ın kendi fonksiyonu için ispatı ve tipik fonksiyon için Banach'ın bir testere dişi akıl yürütmesi, hiçbir yerde türevlenemeyen fonksiyonların var olduğunu ve yoğun olduğunu gösterir. Sürekli fonksiyonların bir noktasal limiti, örneğin bir türev, noktaların çoğunda süreklidir. Son kısım, Banach ve Steinhaus'un düzgün sınırlılık ilkesini ispatlar ve bunu, Fourier serisi bir noktada ıraksayan sürekli bir fonksiyon bulmak için kullanır.
 
 ## Hedefler
 
@@ -22,7 +22,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir kümenin hiçbir yerde yoğun olmayan, birinci kategoriden ya da rezidüel olup olmadığına karar vermek ve kümeleri $G_\delta$ ya da $F_\sigma$ kümeleri olarak yazmak;
 - Baire kategori teoremini iç içe yuvarlarla ispatlamak ve onun yoğun açık kümelerle ve kapalı örtülerle verilen biçimlerini kullanmak;
-- yalıtılmış noktası olmayan tam bir uzayın sayılamaz olduğunu ve rasyonel sayıların bir $G_\delta$ kümesi olmadığını göstermek;
+- boş olmayan ve yalıtılmış noktası bulunmayan tam bir uzayın sayılamaz olduğunu ve rasyonel sayıların bir $G_\delta$ kümesi olmadığını göstermek;
 - bir fonksiyonun süreklilik noktalarının bir $G_\delta$ kümesi oluşturduğunu ve sürekli fonksiyonların noktasal limitinin bir rezidüel küme üzerinde sürekli olduğunu ispatlamak;
 - Weierstrass fonksiyonunun türevinin olmadığını ve hiçbir yerde türevlenemeyen fonksiyonların $C[0, 1]$'in bir rezidüel kümesi olduğunu ispatlamak;
 - Weierstrass ve Takagi fonksiyonlarının fark bölümlerini birçok ölçekte bir programla hesaplamak;

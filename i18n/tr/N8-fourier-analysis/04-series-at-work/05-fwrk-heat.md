@@ -1,7 +1,7 @@
 ---
 title: "Çember üzerinde ısı denklemi"
 source: content/N8-fourier-analysis/04-series-at-work/05-fwrk-heat.md
-source_hash: "a69b33e8"
+source_hash: "d04b7c3c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Madde 3 maksimum ilkesidir: sıcaklık hiçbir zaman başlangıçtaki en sıcak 
 
 ## Kare dalga
 
-Bölüm 2'deki $w$ kare dalgasının katsayıları, tek sayı olan $n$'ler için $\frac{2}{\pi i n}$, çift sayı olan $n$'ler için $0$'dır. Bunların toplamı sonsuzdur, dolayısıyla @thm:fwrk-heat ifade edildiği biçimde uygulanamaz. Madde 1 ise uygulanabilir, çünkü ispatı yalnızca katsayılar üzerine bir sınır kullandı. Demek ki $w$ olarak başlayan sıcaklık her $t > 0$ için pürüzsüzdür:
+Bölüm 2'deki $w$ kare dalgasının katsayıları, tek sayı olan $n$'ler için $\frac{2}{\pi i n}$, çift sayı olan $n$'ler için $0$'dır. Bunların mutlak değerlerinin toplamı sonsuzdur, dolayısıyla @thm:fwrk-heat ifade edildiği biçimde uygulanamaz. Madde 1 ise uygulanabilir, çünkü ispatı yalnızca katsayılar üzerine bir sınır kullandı. Demek ki $w$ olarak başlayan sıcaklık her $t > 0$ için pürüzsüzdür:
 $$ u(\theta, t) = \frac{4}{\pi} \sum_{k \text{ tek}, \, k > 0} \frac{e^{-k^2 t}}{k} \sin k\theta . $$ {#eq:fwrk-heat-square}
 @fig:fwrk-heat bunu çizer. Sıçramalar bir anda yok olur, profil düzleşir ve büyük $t$ için yalnızca ilk dalga olan $\frac{4}{\pi} e^{-t} \sin\theta$ kalır.
 

@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N11-elliptic-equations/08-eigenvalue-problems/summary.md
-source_hash: "60ab1def"
+source_hash: "41c49244"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,15 +22,15 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $\rho$ | bir zarın yoğunluğu, iki pozitif sınır arasında bir fonksiyon | @sec:eei-opening |
-| $a(u, v)$ | bir eliptik operatörün çift doğrusal biçimi, a(u, v) olarak | @sec:eei-symmetric |
-| $\langle u, v \rangle_\rho$ | iki fonksiyonun çarpımının rho yoğunluğuyla integrali | @sec:eei-symmetric |
+| $a(u, v)$ | bir eliptik operatörün çift doğrusal biçimi | @sec:eei-symmetric |
+| $\langle u, v \rangle_\rho$ | iki fonksiyonun çarpımının $\rho$ yoğunluğuyla integrali | @sec:eei-symmetric |
 | $\lambda_k$ | simetrik bir eliptik operatörün, artan sırada ve yinelemeyle, $k$ numaralı özdeğeri | @sec:eei-symmetric |
 | $\varphi_k$ | $k$ numaralı özdeğer için bir özfonksiyon | @sec:eei-symmetric |
 | $\mu_k$ | artan sırada ve yinelemeyle, $k$ numaralı Neumann özdeğeri | @sec:eei-neumann |
 | $\psi_k$ | $k$ numaralı Neumann özdeğeri için bir özfonksiyon | @sec:eei-neumann |
 | $\lambda_1(L)$ | bir $L$ eliptik operatörünün esas özdeğeri | @sec:eei-principal |
-| $\Phi_t$ | her x noktasını x + tV(x)'e götüren dönüşüm | @sec:eei-shape |
-| $U_t$ | U bölgesinin, her x noktasını x + tV(x)'e götüren dönüşüm altındaki görüntüsü | @sec:eei-shape |
-| $2^*$ | 2 üssünün Sobolev üssü 2n/(n - 2), n en çok 2 ise sonsuz | @sec:eei-ground-state |
-| $J(w)$ | kritik noktaları, p - 1 kuvvetli denklemin çözümleri olan enerji, J(w) olarak | @sec:eei-ground-state |
-| $E(u)$ | Allen-Cahn denkleminin enerjisi, E(u) olarak | @sec:eei-stable |
+| $\Phi_t$ | her $x$ noktasını $x + t V(x)$'e götüren dönüşüm | @sec:eei-shape |
+| $U_t$ | $U$ bölgesinin, her $x$ noktasını $x + t V(x)$'e götüren dönüşüm altındaki görüntüsü | @sec:eei-shape |
+| $2^*$ | 2 üssünün Sobolev üssü $2n/(n - 2)$, $n$ en çok 2 ise sonsuz | @sec:eei-ground-state |
+| $J(w)$ | kritik noktaları, $p - 1$ kuvvetli denklemin çözümleri olan enerji | @sec:eei-ground-state |
+| $E(u)$ | Allen-Cahn denkleminin enerjisi | @sec:eei-stable |

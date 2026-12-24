@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/F6-category-theory/12-sheaves/summary.md
-source_hash: "06f9245d"
+source_hash: "74037f80"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,15 +20,15 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\mathsf{Open}(X)$ | bir X uzayının açık kümelerinin kategorisi; U, V'nin içinde olduğunda U'dan V'ye tek bir morfizma vardır | @sec:shv-presheaves |
-| $s\vert_V$ | bir ön demetin s kesitinin bir V açık kümesine kısıtlaması | @sec:shv-presheaves |
-| $\mathsf{PSh}(X)$ | bir X uzayı üzerindeki küme ön demetlerinin kategorisi | @sec:shv-presheaves |
-| $\mathsf{Sh}(X)$ | bir X uzayı üzerindeki küme demetlerinin kategorisi | @sec:shv-sheaves |
-| $F_x$ | bir F ön demetinin bir x noktasındaki sapı, yani x'i içeren U açık kümeleri üzerinden F(U) kümelerinin kolimiti | @sec:shv-stalks |
-| $[s]_x$ | bir ön demetin s kesitinin bir x noktasındaki filizi | @sec:shv-stalks |
-| $\operatorname{Et}(F)$ | bir F ön demetinin étalé uzayı, yani kesitlerinden gelen topolojiyle saplarının ayrık birleşimi | @sec:shv-etale |
-| $F^{\#}$ | bir F ön demetinin demetleştirmesi | @sec:shv-sheafification |
-| $\underline{A}$ | değeri A olan sabit demet, yani A'ya giden yerel sabit fonksiyonlar | @sec:shv-etale |
-| $x_\ast A$ | bir x noktasında, değeri A olan gökdelen demeti | @sec:shv-sheafification |
-| $f_\ast F$ | bir F demetinin sürekli bir f dönüşümü boyunca direkt görüntüsü; V üzerindeki kesitleri F(f^{-1}(V)) | @sec:shv-images |
-| $f^{-1} G$ | bir G demetinin sürekli bir f dönüşümü boyunca ters görüntüsü | @sec:shv-images |
+| $\mathsf{Open}(X)$ | bir $X$ uzayının açık kümelerinin kategorisi; $U$, $V$'nin içinde olduğunda $U$'dan $V$'ye tek bir morfizma vardır | @sec:shv-presheaves |
+| $s\vert_V$ | bir ön demetin $s$ kesitinin bir $V$ açık kümesine kısıtlaması | @sec:shv-presheaves |
+| $\mathsf{PSh}(X)$ | bir $X$ uzayı üzerindeki küme ön demetlerinin kategorisi | @sec:shv-presheaves |
+| $\mathsf{Sh}(X)$ | bir $X$ uzayı üzerindeki küme demetlerinin kategorisi | @sec:shv-sheaves |
+| $F_x$ | bir $F$ ön demetinin bir $x$ noktasındaki sapı, yani $x$'i içeren $U$ açık kümeleri üzerinden $F(U)$ kümelerinin kolimiti | @sec:shv-stalks |
+| $[s]_x$ | bir ön demetin $s$ kesitinin bir $x$ noktasındaki filizi | @sec:shv-stalks |
+| $\operatorname{Et}(F)$ | bir $F$ ön demetinin étalé uzayı, yani kesitlerinden gelen topolojiyle saplarının ayrık birleşimi | @sec:shv-etale |
+| $F^{\#}$ | bir $F$ ön demetinin demetleştirmesi | @sec:shv-sheafification |
+| $\underline{A}$ | değeri $A$ olan sabit demet, yani $A$'ya giden yerel sabit fonksiyonlar | @sec:shv-etale |
+| $x_\ast A$ | bir $x$ noktasında, değeri $A$ olan gökdelen demeti | @sec:shv-sheafification |
+| $f_\ast F$ | bir $F$ demetinin sürekli bir $f$ dönüşümü boyunca direkt görüntüsü; $V$ üzerindeki kesitleri $F(f^{-1}(V))$ | @sec:shv-images |
+| $f^{-1} G$ | bir $G$ demetinin sürekli bir $f$ dönüşümü boyunca ters görüntüsü | @sec:shv-images |

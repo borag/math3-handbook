@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/T4-elliptic-curves/07-cryptography/summary.md
-source_hash: "9bffafd3"
+source_hash: "c7ad42d0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,4 +17,4 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $L_x[\alpha, c]$ | alt üstel fonksiyon exp((c + o(1)) (ln x)^alpha (ln ln x)^(1 - alpha)) | @sec:eccr-ecm |
+| $L_x[\alpha, c]$ | alt üstel fonksiyon $\exp\bigl((c + o(1)) (\ln x)^\alpha (\ln \ln x)^{1 - \alpha}\bigr)$ | @sec:eccr-ecm |

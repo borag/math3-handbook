@@ -1,7 +1,7 @@
 ---
 title: Sıralı ikililer küme olarak
 source: content/F3-set-theory/02-relations-naturals/01-zrel-pairs.md
-source_hash: "5ff04b66"
+source_hash: "26e276fa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Kalıtsal sonlu kümelerde ikili, kodlar üzerinde bir hesaptır. $a$ ve $b$ kü
 3. coordinates($[s, p]$): $a$ = $s$'nin tek elemanı, $b$ = $p$'nin $s$ içinde olmayan tek elemanı; $(a, b)$ döndürün
 :::
 
-İkilinin kodu $2^s + 2^p$'dir ve $b$ 64'e yakınsa bunun $2^{63}$'ten fazla basamağı olur. Bu yüzden examples/F3/hfset paketindeki `KPair`, ikilinin kodunu değil, ikilinin iki elemanının kodlarını döndürür.
+İkilinin kodu $2^s + 2^p$'dir ve $b$ 64'e yakınsa bunun $2^{63}$'ten fazla ikili basamağı olur. Bu yüzden examples/F3/hfset paketindeki `KPair`, ikilinin kodunu değil, ikilinin iki elemanının kodlarını döndürür.
 
 ```go file=examples/F3/hfset/hfset.go region=pair
 s := uint64(1) << a // the code of {a}

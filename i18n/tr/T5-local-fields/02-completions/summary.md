@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/T5-local-fields/02-completions/summary.md
-source_hash: "4c1cb9c2"
+source_hash: "7dca480f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,11 +19,11 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\hat K$ | K cisminin tamlaması | @sec:lcmp-completion |
-| $K_v$ | K'nin v yerindeki tamlaması | @sec:lcmp-completion |
-| $\lvert K^\times \rvert$ | K'nin değer grubu, pozitif gerçek sayıların bir grubu | @sec:lcmp-completion |
+| $\hat K$ | $K$ cisminin tamlaması | @sec:lcmp-completion |
+| $K_v$ | $K$'nin $v$ yerindeki tamlaması | @sec:lcmp-completion |
+| $\lvert K^\times \rvert$ | $K$'nin değer grubu, pozitif gerçek sayıların bir grubu | @sec:lcmp-completion |
 | $\sum_{i \geq m} s_i\pi^i$ | basamakları bir temsilciler kümesinden gelen, yerel üretece göre açılım | @sec:lcmp-expansion |
-| $k((t))$ | k üzerindeki formal Laurent serileri cismi | @sec:lcmp-laurent |
-| $\lvert x \rvert_K$ | K yerel cisminin normalleştirilmiş mutlak değeri | @sec:lcmp-local-fields |
-| $U_K$ | K'nin tam sayılar halkasının birimler grubu | @sec:lcmp-units |
-| $U_K^{(n)}$ | bir yerel üretecin n-inci kuvveti modülünde 1 olan birimlerin grubu | @sec:lcmp-units |
+| $k((t))$ | $k$ üzerindeki formal Laurent serileri cismi | @sec:lcmp-laurent |
+| $\lvert x \rvert_K$ | $K$ yerel cisminin normalleştirilmiş mutlak değeri | @sec:lcmp-local-fields |
+| $U_K$ | $K$'nin tam sayılar halkasının birimler grubu | @sec:lcmp-units |
+| $U_K^{(n)}$ | bir yerel üretecin $n$-inci kuvveti modülünde 1 olan birimlerin grubu | @sec:lcmp-units |

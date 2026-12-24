@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/F1-proofs/12-lean-proofs/notes.md
-source_hash: "69559275"
+source_hash: "2deb1891"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Leonardo de Moura Lean'i 2013'te başlattı ve Lean 4'ün tasarımı 2021'de yay
 
 ## Buradan nereye
 
-Bu el kitabının sonraki her cildinde teoremlerin Lean önermeleri vardır ve birçoğunun Lean ispatları da vardır. F1'in “How to read Lean” ekinde bunların kullandığı sözdizimi toplanmıştır. @sec:paper-to-lean içindeki taktikler, kısa ispatların çoğunu okumak için yeter. Daha uzun ispatlar `linarith`, `positivity`, `field_simp` ve `ext` gibi taktikler ekler ve her cilt yeni bir taktiği ilk kullandığı yerde açıklar.
+Bu el kitabının sonraki her cildinde teoremlerin Lean önermeleri vardır ve birçoğunun Lean ispatları da vardır. F1'in Lean kısımları, bunların kullandığı sözdizimini tanıtır. @sec:paper-to-lean içindeki taktikler, kısa ispatların çoğunu okumak için yeter. Daha uzun ispatlar `linarith`, `positivity`, `field_simp` ve `ext` gibi taktikler ekler ve her cilt yeni bir taktiği ilk kullandığı yerde açıklar.
 
 Bu bölümün ilk yarısındaki yöntemler her ciltteki her ispata uygulanır. @sec:common-faults içindeki hatalar yeni biçimlerde geri gelir. N1'de sıfıra bölme, sıfır olabilen bir fonksiyona bölmeye dönüşür ve yanlış sırada yazılan niceleyiciler, süreklilik ile düzgün süreklilik arasındaki fark olur.
 

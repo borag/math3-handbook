@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A4-rings/11-noetherian-rings/exercises.md
-source_hash: "36e3a8d7"
+source_hash: "da358912"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -145,7 +145,7 @@ $F[x, y, z]$ içinde $I = (x^4, y^3, z^2, x^2 y^2, xyz, x^3 z, x^2 y^2 z)$ olsun
 
 ## Konuşalım
 
-- Zincir koşulu, halkanın büyüklüğü hakkında hiçbir şey söylemeyen bir sonluluk koşuludur. Sayılamaz sonsuz elemanlı $\mathbb{C}[x, y]$ halkasının bu koşulu neden sağladığını, $\mathbb{F}_2$ üzerinde $F[x_1, x_2, \dots]$ halkasının ise neden sağlamadığını bir arkadaşınızla konuşun.
+- Zincir koşulu, halkanın büyüklüğü hakkında hiçbir şey söylemeyen bir sonluluk koşuludur. Sayılamaz sonsuz elemanlı $\mathbb{C}[x, y]$ halkasının bu koşulu neden sağladığını, $\mathbb{F}_2[x_1, x_2, \dots]$ halkasının ise neden sağlamadığını bir arkadaşınızla konuşun.
 - Taban teoreminin ispatı, üreteçlerin nasıl bulunacağını söylemez. Bir şeyin var olduğunu gösteren bir ispatın, hiç kimse onu hesaplayamıyorken ne kadar değeri olduğunu tartışın.
 - Dickson lemması, içinde halka bulunmayan, vektör dizileri hakkında bir ifadedir. Matematikte ya da bilgisayar biliminde, bir iyi yarı sıralamanın bir sürecin durması gerektiğini gösterdiği başka yerler bulun.
 - Primer ayrışım $\mathbb{Z}$ içinde tek türlüdür, $F[x, y]$ içinde tek türlü değildir. Onun hangi kısmının korunduğunu ve $(x^2, xy)$ varyetesinin $(x^2, y)$ idealini neden göremediğini bir arkadaşınıza açıklayın.

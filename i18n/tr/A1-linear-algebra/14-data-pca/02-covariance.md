@@ -1,7 +1,7 @@
 ---
 title: Kovaryans matrisi
 source: content/A1-linear-algebra/14-data-pca/02-covariance.md
-source_hash: "101b2dae"
+source_hash: "5f90a175"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $4$ kovaryansı pozitiftir: noktalar soldan sağa doğru yükselir.
 
 Özellikler çanak yaprak uzunluğu, çanak yaprak genişliği, taç yaprak uzunluğu, taç yaprak genişliği sırasıyla alındığında iris verisi için
 $$ S = \begin{bmatrix} 0.686 & -0.042 & 1.274 & 0.516 \\ -0.042 & 0.190 & -0.330 & -0.122 \\ 1.274 & -0.330 & 3.116 & 1.296 \\ 0.516 & -0.122 & 1.296 & 0.581 \end{bmatrix} . $$ {#eq:pca-iris-covariance}
-Üç uzunluğun birbirleriyle kovaryansları pozitiftir. Çanak yaprak genişliğinin öbür üçüyle kovaryansları küçük ve negatiftir.
+Çanak yaprak uzunluğunun, taç yaprak uzunluğunun ve taç yaprak genişliğinin birbirleriyle kovaryansları pozitiftir. Çanak yaprak genişliğinin bu üçüyle kovaryansları küçük ve negatiftir.
 
 `Covariance` fonksiyonu, @eq:pca-covariance-entry ile verildiği gibi, $S$ matrisini $X_c$ matrisinden eleman eleman hesaplar:
 

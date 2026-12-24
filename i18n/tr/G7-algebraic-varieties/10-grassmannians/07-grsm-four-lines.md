@@ -1,7 +1,7 @@
 ---
 title: "Dört doğru"
 source: content/G7-algebraic-varieties/10-grassmannians/07-grsm-four-lines.md
-source_hash: "c227e261"
+source_hash: "c10ded82"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $k$, karakteristiği ne olursa olsun, cebirsel kapalı bir cisim olsun.
 $$ Q(sm + tn) = Q(m)s^2 + B(m, n)st + Q(n)t^2 . $$ {#eq:grsm-pencil-form}
    $B$'nin $m, n$ tabanındaki matrisinin determinantı $4Q(m)Q(n) - B(m, n)^2 \ne 0$'dır. Demek ki @eq:grsm-pencil-form formunun diskriminantı $0$ değildir. Form $0$ değildir ve iki doğrusal formun çarpımıdır (@prop:pvar-line-hypersurface). Bunlar orantılı olsaydı form, diskriminantı $(2c\alpha\beta)^2 - 4c^2\alpha^2\beta^2 = 0$ olan $c(\alpha s + \beta t)^2$ olurdu. Demek ki tam iki sıfır vardır. Bu, karakteristik $2$'de de geçerlidir.
 
-   *Açık bir küme.* $\mathrm{Gr}(2, 4)^4$ varyetesi @prop:vdim-product gereğince indirgenemezdir. Dört haritanın her çarpımı üzerinde $\Delta$, haritaların koordinatlarında bir polinomdur. Demek ki $\Delta \ne 0$ açık bir koşuldur. 1. maddeyi kullanmayan 2. madde gereğince, köşegen elemanları $0$ ve $1$ olan $A$ matrisi, $\Delta = 1$ olan dört doğru verir. Demek ki açık küme boş değildir.
+   *Açık bir küme.* $\mathrm{Gr}(2, 4)^4$ varyetesi @prop:vdim-product gereğince indirgenemezdir. Dört haritanın her çarpımı üzerinde $\Delta$, haritaların koordinatlarında bir polinomdur. Demek ki $\Delta \ne 0$ açık bir koşuldur. 1. maddeyi kullanmayan 2. madde gereğince, köşegen elemanları $0$ ve $1$ olan $A$ köşegen matrisi, $\Delta = 1$ olan dört doğru verir. Demek ki açık küme boş değildir.
 2. *Koordinatlar.* $U_i \subset k^4$ düzlemleriyle $L_i = \mathbb{P}(U_i)$ olsun. $U_1 \cap U_2 = 0$ olduğundan $k^4 = U_2 \oplus U_1$'dir ve vektörleri, $u \in U_2$ ve $v \in U_1$ olmak üzere, $(u, v)$ olarak yazarız. Demek ki $L_1$, $u = 0$'dır ve $L_2$, $v = 0$'dır. $U_3$ düzlemi $U_1$ ve $U_2$ ile yalnızca $0$'da kesişir, dolayısıyla $U_3 \to U_2$ ve $U_3 \to U_1$ izdüşümlerinin ikisi de izomorfizmadır. Demek ki $U_3$, bir $U_1 \to U_2$ izomorfizmasının grafiğidir. $U_1$'in bir tabanını seçer ve görüntüsünü $U_2$'nin tabanı olarak alırız. O zaman $L_3$, $u = v$'dir. $U_4$ düzlemi $U_2$ ile yalnızca $0$'da kesişir. Demek ki bir $U_1 \to U_2$ doğrusal dönüşümünün grafiğidir, yani $L_4$, $u = Av$'dir.
 
    *Transversaller.* Akıl yürütmesi her $A$ matrisi için geçerli olan @ex:grsm-golden gereğince transversaller, $A$'nın $a$ özvektörleri için $T_a$ doğrularıdır. Orantılı vektörler aynı doğruyu verir. Farklı özdoğrular farklı doğrular verir, çünkü $T_a$, $L_2$'yi $[a : 0]$'da keser. $k$ üzerinde $2 \times 2$ bir matrisin özdeğerleri farklıysa iki özdoğrusu vardır. Yalnız bir özdeğeri varsa ve bu $\lambda$ ise özdoğrular $\ker(A - \lambda)$'nınkilerdir. Bu çekirdeğin boyutu $1$'dir ya da çekirdek $k^2$'dir ve $A = \lambda$ olur.

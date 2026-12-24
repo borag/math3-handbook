@@ -1,7 +1,7 @@
 ---
 title: "Kanca uzunluğu formülü"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/06-ytab-hooks.md
-source_hash: "82273ecf"
+source_hash: "ac6c198d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ $\lambda$ üzerindeki kanca yürüyüşü, $\lambda$'nın bir kutusunu, her biri
 $(4, 3, 2, 1)$ üzerinde bir kanca yürüyüşü. $(1, 1)$'de başlar, $(1, 1)$'in kancası boyunca $(1, 3)$'e, sonra $(1, 3)$'ün kancası boyunca $(2, 3)$ köşesine gider. Olasılığı $\frac{1}{10} \cdot \frac{1}{6} \cdot \frac{1}{2}$'dir.
 :::
 
-::: theorem thm:ytab-hook-length (Kanca uzunluğu formülü)
+::: theorem thm:ytab-hook-length (Kanca uzunluğu formülü) {lean="none: Mathlib does not have the hook length formula, and its proof is long and left to a later pass"}
 $n$'nin her $\lambda$ bölüntüsü için
 $$ f^\lambda = \frac{n!}{\prod_{(i, j) \in \lambda} h(i, j)} . $$ {#eq:ytab-hook-length}
 :::

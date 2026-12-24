@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N2-multivariable-calculus/04-total-derivative/summary.md
-source_hash: "98f34667"
+source_hash: "9fe7d1fe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,8 +19,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\partial_i f(\mathbf{a})$ | f fonksiyonunun bir noktada i. değişkene göre kısmi türevi | @sec:tot-partial |
-| $D_{\mathbf{u}} f(\mathbf{a})$ | f fonksiyonunun bir noktada bir u vektörü boyunca yönlü türevi | @sec:tot-partial |
+| $\partial_i f(\mathbf{a})$ | $f$ fonksiyonunun bir noktada $i$. değişkene göre kısmi türevi | @sec:tot-partial |
+| $D_{\mathbf{u}} f(\mathbf{a})$ | $f$ fonksiyonunun bir noktada bir $\mathbf{u}$ vektörü boyunca yönlü türevi | @sec:tot-partial |
 | $D\mathbf{f}(\mathbf{a})$ | bir dönüşümün bir noktadaki tam türevi, bir doğrusal dönüşüm | @sec:tot-derivative |
 | $J_{\mathbf{f}}(\mathbf{a})$ | bir dönüşümün bir noktadaki Jacobi matrisi, kısmi türevlerinin matrisi | @sec:tot-jacobian |
 | $\nabla f(\mathbf{a})$ | gerçek değerli bir fonksiyonun bir noktadaki gradyanı, kısmi türevlerinin vektörü | @sec:tot-gradient |

@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/F6-category-theory/06-adjunctions/summary.md
-source_hash: "d4a86dd5"
+source_hash: "9122e3a3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,16 +20,16 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $F \dashv G$ | F, G'nin sol eşleniğidir | @sec:adj-definition |
-| $\eta$ | bir eşlenikliğin birimi, birim funktörden G F'ye giden doğal dönüşüm | @sec:adj-definition |
-| $\varepsilon$ | bir eşlenikliğin kobirimi, F G'den birim funktöre giden doğal dönüşüm | @sec:adj-definition |
-| $G^{\mathrm{ab}}$ | bir G grubunun değişmelileştirmesi, komütatör alt grubuna göre bölüm grubu | @sec:adj-gallery |
-| $\mathbb{Z}[G]$ | bir G grubunun grup halkası | @sec:adj-gallery |
-| $R^{\times}$ | bir R halkasının tersinir elemanlar grubu | @sec:adj-gallery |
+| $F \dashv G$ | $F$, $G$'nin sol eşleniğidir | @sec:adj-definition |
+| $\eta$ | bir eşlenikliğin birimi, birim funktörden $G F$'ye giden doğal dönüşüm | @sec:adj-definition |
+| $\varepsilon$ | bir eşlenikliğin kobirimi, $F G$'den birim funktöre giden doğal dönüşüm | @sec:adj-definition |
+| $G^{\mathrm{ab}}$ | bir $G$ grubunun değişmelileştirmesi, komütatör alt grubuna göre bölüm grubu | @sec:adj-gallery |
+| $\mathbb{Z}[G]$ | bir $G$ grubunun grup halkası | @sec:adj-gallery |
+| $R^{\times}$ | bir $R$ halkasının tersinir elemanlar grubu | @sec:adj-gallery |
 | $\Delta$ | bir kategoriden kendisiyle çarpımına giden köşegen funktör | @sec:adj-gallery |
-| $Z^Y$ | Y'den Z'ye giden fonksiyonların kümesi | @sec:adj-gallery |
-| $f_\ast$ | bir f fonksiyonu altında alt kümelerin doğrudan görüntüsü | @sec:adj-gallery |
-| $f^\ast$ | bir f fonksiyonu altında alt kümelerin ters görüntüsü | @sec:adj-gallery |
+| $Z^Y$ | $Y$'den $Z$'ye giden fonksiyonların kümesi | @sec:adj-gallery |
+| $f_\ast$ | bir $f$ fonksiyonu altında alt kümelerin doğrudan görüntüsü | @sec:adj-gallery |
+| $f^\ast$ | bir $f$ fonksiyonu altında alt kümelerin ters görüntüsü | @sec:adj-gallery |
 | $\forall_f$ | ters görüntünün sağ eşleniği, bütün lifi bir alt kümede kalan noktaların kümesi | @sec:adj-gallery |
-| $\beta X$ | bir X uzayının Stone-Čech kompaktlaştırması | @sec:adj-reflective |
-| $\lfloor r \rfloor$ | bir r gerçek sayısının taban değeri, r'yi aşmayan en büyük tam sayı | @sec:adj-galois |
+| $\beta X$ | bir $X$ uzayının Stone-Čech kompaktlaştırması | @sec:adj-reflective |
+| $\lfloor r \rfloor$ | bir $r$ gerçek sayısının taban değeri, $r$'yi aşmayan en büyük tam sayı | @sec:adj-galois |

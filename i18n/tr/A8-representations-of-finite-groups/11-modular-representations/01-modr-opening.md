@@ -1,7 +1,7 @@
 ---
 title: "p mertebeyi böldüğünde"
 source: content/A8-representations-of-finite-groups/11-modular-representations/01-modr-opening.md
-source_hash: "3d631d07"
+source_hash: "103fe9f9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Demek ki $p = 3$ için $k^3$ modülü basit modüllerin bir toplamı değildir v
 
 $G = C_p$ için teorem tümüyle geçersizdir. A4, @thm:canf-jordan teoremindeki Jordan bloklarını hatırlayın.
 
-::: proposition prop:modr-cyclic-p (Karakteristik $p$'de $C_p$'nin modülleri)
+::: proposition prop:modr-cyclic-p (Karakteristik $p$'de $C_p$'nin modülleri) {lean="none: the statement needs the structure of the modules over k[x]/((x - 1)^p), which is long and left to a later pass"}
 $G = \langle g \rangle$'nin mertebesi $p$ ve $\operatorname{char} k = p$ olsun.
 
 1. $g \mapsto x$ ile $k[G] \cong k[x]/((x - 1)^p)$'dir.

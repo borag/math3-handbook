@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/D12-algorithms/04-data-structures/notes.md
-source_hash: "4aad4988"
+source_hash: "1aa6a8d1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

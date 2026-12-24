@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N1-calculus/10-riemann-integral/summary.md
-source_hash: "6a531ac7"
+source_hash: "cf048b04"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,8 +20,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $L(f, P)$ | sınırlı bir f fonksiyonunun bir P bölüntüsü için alt toplamı L(f, P); yalnızca f ile yazılırsa alt integral L(f), yani alt toplamların supremumu | @sec:ri-darboux |
-| $U(f, P)$ | sınırlı bir f fonksiyonunun bir P bölüntüsü için üst toplamı U(f, P); yalnızca f ile yazılırsa üst integral U(f), yani üst toplamların infimumu | @sec:ri-darboux |
+| $L(f, P)$ | sınırlı bir $f$ fonksiyonunun bir $P$ bölüntüsü için alt toplamı $L(f, P)$; yalnızca $f$ ile yazılırsa alt integral $L(f)$, yani alt toplamların supremumu | @sec:ri-darboux |
+| $U(f, P)$ | sınırlı bir $f$ fonksiyonunun bir $P$ bölüntüsü için üst toplamı $U(f, P)$; yalnızca $f$ ile yazılırsa üst integral $U(f)$, yani üst toplamların infimumu | @sec:ri-darboux |
 | $\int_{a}^{b} f$ | $f$ fonksiyonunun $a$'dan $b$'ye Riemann integrali; $\int_a^b f(x) \, dx$ olarak da yazılır | @sec:ri-definition |
-| $S(f, P, t)$ | f fonksiyonunun, t etiketli bir P bölüntüsü için Riemann toplamı, S(f, P, t) olarak | @sec:ri-riemann-sums |
+| $S(f, P, t)$ | $f$ fonksiyonunun, $t$ etiketli bir $P$ bölüntüsü için Riemann toplamı | @sec:ri-riemann-sums |
 | $\operatorname{mesh}(P)$ | bir bölüntünün inceliği, parçalarının en büyük genişliği | @sec:ri-riemann-sums |

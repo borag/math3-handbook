@@ -1,7 +1,7 @@
 ---
 title: Sonraki adım
 source: content/A2-advanced-linear-algebra/99-back/02-a2-where-next.md
-source_hash: "e77577ec"
+source_hash: "8f506ee4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

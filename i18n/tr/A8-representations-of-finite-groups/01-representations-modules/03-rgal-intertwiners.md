@@ -1,7 +1,7 @@
 ---
 title: "Örgüleyen dönüşümler"
 source: content/A8-representations-of-finite-groups/01-representations-modules/03-rgal-intertwiners.md
-source_hash: "004fde58"
+source_hash: "f55e5780"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Bir $V$ temsilinde $V \ne 0$ ise ve $V$'nin alt temsilleri yalnızca $0$ ve $V$ 
 
 Derecesi $1$ olan her temsil indirgenemezdir. $n \ge 2$ için $k^n$ permütasyon temsili indirgenemez değildir, çünkü $(1, \dots, 1)$'in gerdiği doğruyu içerir. Üçgenin düzlemi, bir argüman gerektiren ilk durumdur.
 
-::: proposition prop:rgal-s3-irreducible (Üçgen indirgenemezdir)
+::: proposition prop:rgal-s3-irreducible (Üçgen indirgenemezdir) {lean="none: the statement is a computation with the representation of S3 on the plane of the triangle, which is left to a later pass"}
 $S_3$'ün üçgenin düzlemi üzerindeki temsili, $\mathbb{R}$ üzerinde de $\mathbb{C}$ üzerinde de indirgenemezdir.
 :::
 

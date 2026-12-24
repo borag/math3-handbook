@@ -1,7 +1,7 @@
 ---
 title: "Küçük gruplar yöntemi"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/05-mck-little-group.md
-source_hash: "ffdac101"
+source_hash: "e5b63d86"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bu kitabın birçok grubu, $A$ değişmeli olmak üzere $G = A \rtimes H$ biçim
 
 $A$, $G$'nin değişmeli bir normal alt grubu ve $H$, $A \cap H = 1$ ve $AH = G$ olan bir alt grup olsun. A3, @thm:sdp-internal-semidirect gereğince $G \cong A \rtimes H$ olur ve her $g \in G$, tam olarak bir $a \in A$, $h \in H$ ikilisi için $ah$'dir. $\hat A = \operatorname{Irr}(A)$ olsun; bu, $|A|$ doğrusal karakterden oluşan bir kümedir (@thm:rgal-abelian-degree-one, @thm:chor-basis). $H$ grubu $\hat A$ üzerinde ${}^h\lambda(a) = \lambda(h^{-1}ah)$ ile etki eder; $A$ değişmeli olduğundan $A$'nın her elemanı her $\lambda$'yı sabit bırakır. Demek ki $I_G(\lambda) = AH_\lambda$ olur; burada $H_\lambda$, $\lambda$'nın $H$'deki sabitleyenidir.
 
-::: theorem thm:mck-little-group (Küçük gruplar yöntemi)
+::: theorem thm:mck-little-group (Küçük gruplar yöntemi) {lean="none: Mathlib has no Clifford theory, and the proof is left to a later pass"}
 $A$ değişmeli olmak üzere $G = A \rtimes H$ olsun. $\lambda_1, \dots, \lambda_r$, $H$'nin $\hat A$ üzerindeki yörüngelerinin temsilcileri olsun. $H_i$, $\lambda_i$'nin $H$'deki sabitleyeni olsun ve $G_i = AH_i$ olsun.
 
 1. $a \in A$ ve $h \in H_i$ için $\tilde\lambda_i(ah) = \lambda_i(a)$ fonksiyonu $G_i$'nin doğrusal bir karakteridir.
@@ -52,7 +52,7 @@ $T \cong C_5$'in beş $\theta_c$ karakteri, birim çember üzerinde $\theta_c(x 
 
 $F$, $q$ elemanlı sonlu bir cisim olsun. $\operatorname{Aff}(F)$ afin grubu, $F$'nin $a \ne 0$ olan $x \mapsto ax + b$ dönüşümlerinin grubudur ve mertebesi $q(q - 1)$'dir. Ötelemeler değişmeli bir $A \cong (F, +)$ normal alt grubu, $x \mapsto ax$ dönüşümleri ise bir $H \cong F^{\times}$ tümleyeni oluşturur.
 
-::: proposition prop:mck-affine-group (Afin grup)
+::: proposition prop:mck-affine-group (Afin grup) {lean="none: the statement lists the irreducible characters of the affine group of a finite field, which needs the little group method and is left to a later pass"}
 $q \ge 3$ olsun. $\operatorname{Aff}(F)$ grubunun, ötelemelerde $1$ olan $q - 1$ doğrusal karakteri ve derecesi $q - 1$ olan bir indirgenemez $\psi_{q-1}$ karakteri daha vardır. Bunun değeri $1$'de $q - 1$, $b \ne 0$ olan her $x \mapsto x + b$ ötelemesinde $-1$, $a \ne 1$ olan her dönüşümde $0$'dır.
 :::
 

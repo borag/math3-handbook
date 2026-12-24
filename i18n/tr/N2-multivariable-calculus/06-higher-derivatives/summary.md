@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N2-multivariable-calculus/06-higher-derivatives/summary.md
-source_hash: "c0bae7ae"
+source_hash: "5907a158"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

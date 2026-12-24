@@ -1,7 +1,7 @@
 ---
 title: "Dallanma kuralı ve Young kuralı"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/05-ytab-rules.md
-source_hash: "7d3cbdfc"
+source_hash: "67b3b40f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Standart taban, $S^\lambda$'nın, $n$'yi sabit bırakan permütasyonların $S_{n
 
 $\lambda$'nın bir kutusu hem satırının hem sütununun son kutusuysa ona köşe denir. $r_1 < r_2 < \dots < r_m$ köşelerin satırları, $\lambda^i$ de $\lambda$'dan $r_i$ satırındaki köşe çıkarılınca kalan bölüntü olsun. Standart bir tabloda $n$ en büyük sayıdır, dolayısıyla bir köşededir. Onu çıkarmak, şekli bir $\lambda^i$ olan standart bir tablo verir ve şekli $\lambda^i$ olan her standart tablo bu yolla bir kez elde edilir.
 
-::: theorem thm:ytab-branching (Dallanma kuralı)
+::: theorem thm:ytab-branching (Dallanma kuralı) {lean="none: the proof needs the theory of the Specht modules, which Mathlib does not have, and is left to a later pass"}
 $\lambda$, $n \ge 2$ sayısının bir bölüntüsü, $\lambda^1, \dots, \lambda^m$ de yukarıdaki gibi olsun. O zaman
 $$ \operatorname{Res}^{S_n}_{S_{n - 1}} S^\lambda \cong S^{\lambda^1} \oplus \dots \oplus S^{\lambda^m}, \qquad \operatorname{Res}^{S_n}_{S_{n - 1}}\chi^\lambda = \sum_{i = 1}^m \chi^{\lambda^i} . $$
 :::
@@ -36,7 +36,7 @@ Bu, **dallanma kuralı**dır (branching rule). İndirgenemez bileşenler birbiri
 Düzey $0$'dan düzey $5$'e Young kafesi. $\mu$, $\lambda$'dan bir kutu çıkarılınca kalan diyagram olduğunda bir ayrıt $\mu$'yü $\lambda$'ya bağlar. Dallanma kuralı gereğince $\chi^\lambda$'nın $S_{n - 1}$'e kısıtlamasının indirgenemez bileşenleri, bir düzey aşağıda $\lambda$'ya bağlı olan diyagramlardır. $(3, 2)$'nin altındaki kalın ayrıtlar, $\chi^{(3, 2)}$'nin $S_4$'e kısıtlamasının $\chi^{(3, 1)} + \chi^{(2, 2)}$ olduğunu gösterir.
 :::
 
-::: proposition prop:ytab-sum-squares (Karelerin toplamı)
+::: proposition prop:ytab-sum-squares (Karelerin toplamı) {lean="none: the proof needs the dimensions of the Specht modules or the Robinson-Schensted correspondence, which Mathlib does not have, and is left to a later pass"}
 Her $n \ge 1$ için
 $$ \sum_{\lambda \vdash n} (f^\lambda)^2 = n! . $$
 :::
@@ -61,7 +61,7 @@ Böyle bir doldurmada $c$ sütununun elemanları kesin biçimde artar, dolayıs�
 
 ## Young kuralı
 
-::: theorem thm:ytab-young-rule (Young kuralı)
+::: theorem thm:ytab-young-rule (Young kuralı) {lean="none: the proof needs the theory of the Specht modules, which Mathlib does not have, and is left to a later pass"}
 $n$'nin her $\mu$ bölüntüsü için
 $$ \xi^\mu = \sum_{\lambda \vdash n} K_{\lambda\mu}\,\chi^\lambda . $$ {#eq:ytab-young-rule}
 :::

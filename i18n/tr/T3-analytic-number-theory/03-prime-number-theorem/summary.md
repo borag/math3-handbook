@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/T3-analytic-number-theory/03-prime-number-theorem/summary.md
-source_hash: "68008014"
+source_hash: "bfe417a2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,5 +21,5 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\operatorname{li}(x)$ | logaritmik integral, 1/log t'nin 2'den x'e integrali | @sec:anpt-opening |
-| $M(x)$ | Möbius fonksiyonu mu(n)'nin en çok x olan n'ler üzerinden toplamı | @sec:anpt-mobius |
+| $\operatorname{li}(x)$ | logaritmik integral, $1/\log t$'nin 2'den $x$'e integrali | @sec:anpt-opening |
+| $M(x)$ | Möbius fonksiyonu $\mu(n)$'nin en çok $x$ olan $n$'ler üzerinden toplamı | @sec:anpt-mobius |

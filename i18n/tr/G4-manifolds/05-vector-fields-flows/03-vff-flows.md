@@ -1,14 +1,14 @@
 ---
 title: Akışlar
 source: content/G4-manifolds/05-vector-fields-flows/03-vff-flows.md
-source_hash: "a56f27b3"
+source_hash: "ccd7b5f4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Her $p$ noktasının kendi $\gamma_p$ maksimal integral eğrisi vardır. Şimdi başlangıç noktasının da değişmesine izin verin. Bütün eğrileri aynı $t$ süresi boyunca izlemek, $M$'nin noktalarını birden taşır; tıpkı dünya küresinin dönerken bütün noktalarını birden taşıması gibi.
 
-::: definition def:vff-flow (Akış)
+::: definition def:vff-flow (Akış) {lean="none: Mathlib has integral curves, but not the maximal flow of a vector field"}
 $X$, $M$ üzerinde pürüzsüz bir vektör alanı olsun ve maksimal integral eğrileri $\gamma_p \colon J_p \to M$ olsun. $X$'in akış tanım kümesi (flow domain) şu kümedir:
 $$ \mathcal{D} = \{ (t, p) \in \mathbb{R} \times M : t \in J_p \} , $$
 $X$'in maksimal akışı (maximal flow) ise $\theta \colon \mathcal{D} \to M$, $\theta(t, p) = \gamma_p(t)$ dönüşümüdür. Buna **vektör alanının akışı** (flow of a vector field) deriz ve $\theta_t(p) = \theta(t, p)$ yazarız. Her $t$ için $\theta_t$ dönüşümü, $M_t = \{ p \in M : (t, p) \in \mathcal{D} \}$ kümesi üzerinde tanımlıdır.
@@ -22,7 +22,7 @@ $(t, x)$-düzleminde iki akış tanım kümesi $\mathcal{D}$. (a) $(0, 1)$ üzer
 
 Her iki örnekte de $\mathcal{D}$ açıktır ve $t = 0$ doğrusunu içerir. Akış, tanımlı olduğu ölçüde bir grup yasasına uyar.
 
-::: lemma lem:vff-group-law (Grup yasası)
+::: lemma lem:vff-group-law (Grup yasası) {lean="none: the statement uses the maximal flow of a vector field, which this library has not defined yet"}
 $p \in M$ ve $s \in J_p$ olsun, $q = \theta_s(p)$ olsun. O zaman $J_q = J_p - s = \{ t - s : t \in J_p \}$ ve $t \in J_q$ için $\theta_t(q) = \theta_{s + t}(p)$ olur.
 :::
 
@@ -34,7 +34,7 @@ $t \in J_p - s$ için $\gamma(t) = \gamma_p(s + t)$ eğrisi $q$'dan başlar ve h
 
 Akış, $t$'de olduğu gibi $p$'de de pürüzsüzdür. Bunun için çözümlerin başlangıç değerlerine pürüzsüz bağımlılığı gerekir. N3, sürekli bağımlılığı ispatlar (@thm:cmap-dependence). Pürüzsüz bağımlılık N4'ün bir teoremidir (@cor:dep-ck) ve burada ispatsız veriyoruz; onu [@lee2013, Ek D] de ispatlar.
 
-::: lemma lem:vff-smooth-dependence (Başlangıç değerlerine pürüzsüz bağımlılık)
+::: lemma lem:vff-smooth-dependence (Başlangıç değerlerine pürüzsüz bağımlılık) {lean="none: the proof is long and is left to a later pass"}
 $F \colon W \to \mathbb{R}^n$, $\mathbb{R}^n$'nin açık bir $W$ alt kümesi üzerinde pürüzsüz olsun ve $\mathbf{x}_0 \in W$ olsun. Bir $\varepsilon > 0$, $W$ içinde $\mathbf{x}_0$'ı içeren açık bir $V$ kümesi ve pürüzsüz bir $\Phi \colon (-\varepsilon, \varepsilon) \times V \to W$ dönüşümü vardır öyle ki her $\mathbf{x} \in V$ için $t \mapsto \Phi(t, \mathbf{x})$ eğrisi $\mathbf{y}' = F(\mathbf{y})$, $\mathbf{y}(0) = \mathbf{x}$ problemini çözer.
 :::
 
@@ -42,7 +42,7 @@ $\Phi$'nin sürekliliği, iki problemde aynı alanla uygulanan @thm:cmap-depende
 
 ## Akışların temel teoremi
 
-::: theorem thm:vff-fundamental-flows (Akışların temel teoremi)
+::: theorem thm:vff-fundamental-flows (Akışların temel teoremi) {lean="none: the statement uses the maximal flow of a vector field, which this library has not defined yet"}
 $X$, $M$ üzerinde pürüzsüz bir vektör alanı olsun; akış tanım kümesi $\mathcal{D}$ ve maksimal akışı $\theta$ olsun.
 
 1. $\mathcal{D}$, $\mathbb{R} \times M$ içinde açıktır ve $\{0\} \times M$'yi içerir, ayrıca $\theta \colon \mathcal{D} \to M$ pürüzsüzdür.

@@ -1,7 +1,7 @@
 ---
 title: "Kurallar"
 source: content/F7-type-theory/05-system-f/02-sysf-rules.md
-source_hash: "7f083a68"
+source_hash: "1295439c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -109,7 +109,7 @@ Adım üzerinde tümevarımla, bütün $\Gamma$ ve $A$ için aynı anda ispatlar
 
 Paketin `TestArithmetic` testi teoremi yaptığı her indirgeme boyunca denetler: indirgemenin her terimi, ilkinin tipini alır.
 
-::: theorem thm:sysf-church-rosser (F sistemi için Church ve Rosser)
+::: theorem thm:sysf-church-rosser (F sistemi için Church ve Rosser) {lean="none: the proof needs parallel reduction for the terms and types of System F with the lemmas on two kinds of substitution, which is long"}
 $M \twoheadrightarrow_\beta N_1$ ve $M \twoheadrightarrow_\beta N_2$ ise bir $P$ için $N_1 \twoheadrightarrow_\beta P$ ve $N_2 \twoheadrightarrow_\beta P$ olur.
 :::
 
@@ -125,7 +125,7 @@ Curry biçiminde terimler saf λ-terimleridir ve $\forall$ kuralları terimi de�
 $$ \dfrac{\Gamma \vdash M : A}{\Gamma \vdash M : \forall X.A}\ (X \notin \operatorname{FTV}(\Gamma)) \qquad \dfrac{\Gamma \vdash M : \forall X.A}{\Gamma \vdash M : A[X := B]} $$
 Türetimler üzerinde tümevarımla, Curry biçiminde $\Gamma \vdash M : A$ ancak ve ancak $\Gamma \vdash M' : A$ olan bir Church biçimindeki $M'$ için $M = |M'|$ ise geçerlidir; burada $\Gamma$ içindeki terim değişkenleri aynı tipleri taşır. Curry biçiminin kuralları sözdizimiyle yönlendirilmez: $M$ içinde iki yeni kuralın nerede ya da hangi $B$ ile kullanıldığını gösteren hiçbir şey yoktur. Basit tipler için Bölüm 2, esas tipleri birleştirmeyle buldu. F sistemi için böyle bir algoritma yoktur.
 
-::: theorem thm:sysf-wells (Wells)
+::: theorem thm:sysf-wells (Wells) {lean="none: the proof needs a reduction from the semi-unification problem, which is long"}
 Saf λ-terimleri $M$ için, Curry biçimindeki F sisteminde $\Gamma \vdash M : A$ olacak biçimde $\Gamma$ ve $A$ bulunup bulunmadığı karar verilemezdir. Verilen $\Gamma$, $M$ ve $A$ için $\Gamma \vdash M : A$ olup olmadığı da karar verilemezdir.
 :::
 

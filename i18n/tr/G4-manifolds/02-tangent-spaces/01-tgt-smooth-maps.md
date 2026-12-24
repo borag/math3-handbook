@@ -1,7 +1,7 @@
 ---
 title: Pürüzsüz dönüşümler
 source: content/G4-manifolds/02-tangent-spaces/01-tgt-smooth-maps.md
-source_hash: "5352dd05"
+source_hash: "59504dea"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ Birim haritalarıyla $\mathbb{R}^n$'nin açık kümeleri için bu, N2'nin [[diff
 
 Bölüm 1 doğru hakkında bir soru bıraktı. $\varphi(t) = t$ ve $\psi(t) = t^3$ haritaları, $\mathbb{R}$ kümesi üzerinde iki farklı maksimal atlas verir (@prop:smf-cube-root). $\mathbb{R}_\psi$, $\psi$ atlasıyla doğru; $\mathbb{R}$ ise olağan atlasla doğru olsun.
 
-::: proposition prop:tgt-cube-root (İki doğru difeomorftur)
+::: proposition prop:tgt-cube-root (İki doğru difeomorftur) {lean="none: this library has not stated it yet"}
 $F \colon \mathbb{R}_\psi \to \mathbb{R}$, $F(t) = t^3$ dönüşümü bir difeomorfizmadır. Yani bir küme üzerindeki iki farklı pürüzsüz yapı, difeomorf manifoldlar verebilir.
 :::
 

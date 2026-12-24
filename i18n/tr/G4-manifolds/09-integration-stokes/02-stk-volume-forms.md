@@ -1,7 +1,7 @@
 ---
 title: Hacim formları ve sınır yönlendirmesi
 source: content/G4-manifolds/09-integration-stokes/02-stk-volume-forms.md
-source_hash: "3a6db781"
+source_hash: "6895f0a2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $n \ge 1$ boyutlu bir $M$ manifoldu üzerinde her $p$ noktasında $\mu_p \ne 0$ 
 
 Bir haritada $\mu = f \, dx^1 \wedge \dots \wedge dx^n$ olur; burada $f = \mu(\partial_1, \dots, \partial_n)$ ve $f \ne 0$'dır. $S^2$ üzerinde alan formu, küresel koordinatlarda $\sin\varphi \, d\varphi \wedge d\theta$ biçimindedir (@eq:dfm-area-spherical) ve $\sin\varphi > 0$'dır. $\varphi_N$ haritasında ise $-4(1 + u^2 + v^2)^{-2} \, du \wedge dv$ biçimindedir (@eq:dfm-area-stereo). Dolayısıyla $(\varphi, \theta)$ küresel haritası dış yönlendirme için pozitiftir, $\varphi_N$ ise negatiftir.
 
-::: theorem thm:stk-volume-form-orientable (Hacim formları ve yönlendirmeler)
+::: theorem thm:stk-volume-form-orientable (Hacim formları ve yönlendirmeler) {lean="none: this library has orientations and volume forms, but not this result"}
 $n \ge 1$ boyutlu bir $M$ manifoldu, sınırı olsun ya da olmasın, ancak ve ancak bir hacim formu varsa yönlendirilebilirdir. Her hacim formu tek bir yönlendirme için pozitiftir ve iki hacim formu ancak ve ancak oranları pozitif bir fonksiyon ise aynı yönlendirme için pozitiftir.
 :::
 
@@ -46,7 +46,7 @@ Yönlendirilemeyen bir manifoldun, yönlendirilebilen iki yapraklı bir örtüs�
 $M$, $n \ge 1$ boyutlu bir manifold olsun. $p \in M$ ve $o$, $T_pM$ uzayının bir yönlendirmesi olmak üzere $(p, o)$ ikililerinin $\widetilde{M}$ kümesine, $\pi(p, o) = p$ dönüşümüyle birlikte, $M$'nin **yönlendirme çift örtüsü** (orientation double cover) denir. $M$'nin her $(U, x)$ haritası için, $o_x(p)$ koordinat tabanının sınıfı olmak üzere $U^\pm = \{(p, \pm o_x(p)) : p \in U\}$ kümeleri, $\widetilde{M}$ üzerindeki $x \circ \pi$ haritalarının tanım kümeleridir.
 :::
 
-::: proposition prop:stk-double-cover (Yönlendirme çift örtüsü)
+::: proposition prop:stk-double-cover (Yönlendirme çift örtüsü) {lean="none: this library has the orientation double cover as a set, but not its smooth structure"}
 @def:stk-orientation-cover içindeki haritalar, $\widetilde{M}$ üzerinde Hausdorff ve ikinci sayılabilir bir topolojinin pürüzsüz bir atlasını oluşturur. $\pi$ dönüşümü ikiye bir olan yerel bir difeomorfizmadır. $(p, o)$ noktasındaki teğet uzayın, $d\pi$ ile $o$'ya giden yönlendirmesi vardır ve bu, $\widetilde{M}$ üzerinde bir yönlendirmedir.
 :::
 
@@ -72,7 +72,7 @@ Kapalı birim diskte sınır çemberi genellikle disk solda kalacak biçimde saa
 
 $M$'nin sınırı olsun ve $p \in \partial M$ olsun. Değerleri $\mathbb{H}^n = \{x^n \ge 0\}$ yarı uzayında olan bir sınır haritasında $dx^n(v) < 0$ ise $v \in T_pM$ vektörü dışa doğrudur (@def:smf-half-space). Bu, sınır haritasına bağlı değildir, çünkü bir geçiş $\partial \mathbb{H}^n$'yi kendi içine, iç kısmı iç kısma götürür. Dolayısıyla sınır üzerinde $\partial y^n / \partial x^n > 0$ olur.
 
-::: definition def:stk-boundary-orientation (Sınır yönlendirmesi)
+::: definition def:stk-boundary-orientation (Sınır yönlendirmesi) {lean="none: the definition uses the smooth structure of the boundary, which Mathlib does not have"}
 $M$, $n \ge 1$ boyutlu, sınırı olan, yönlendirilmiş bir manifold olsun. $\partial M$'nin **sınır yönlendirmesi** (boundary orientation) şöyledir: dışa doğru bir $N$ vektörü için $(N, v_1, \dots, v_{n-1})$, $T_pM$ uzayının pozitif bir tabanı ise $T_p\partial M$ uzayının $(v_1, \dots, v_{n-1})$ tabanı pozitiftir. $n = 1$ için, dışa doğru bir vektör $T_pM$ uzayının pozitif tabanı ise sınır noktası $+1$ işaretini alır, değilse $-1$ alır.
 :::
 
@@ -86,7 +86,7 @@ Sınır yönlendirmesi süreklidir. $(U, x)$ pozitif bir sınır haritası olsun
 $$ \partial \mathbb{H}^n = \mathbb{R}^{n-1} \text{ ve işareti } (-1)^n . $$ {#eq:stk-half-space-boundary}
 Çarpım yönlendirmeli $M \times [0, 1]$ için, $\partial_t$ en sonda olmak üzere, dışa doğru vektör $t = 1$ noktasında $\partial_t$, $t = 0$ noktasında $-\partial_t$'dir. Dolayısıyla $\dim M = m$ için $\partial(M \times [0, 1]) = (-1)^{m} (M \times \{1\} - M \times \{0\})$ olur. $[0, 1] \times M$ için ise işaret olmadan $M \times \{1\}$ eksi $M \times \{0\}$ elde edilir.
 
-::: proposition prop:stk-boundary-sphere (Sınır olarak küre)
+::: proposition prop:stk-boundary-sphere (Sınır olarak küre) {lean="none: the statement uses the boundary orientation, which this library has not defined yet"}
 Kapalı yuvarın standart yönlendirmesi için $S^{n-1} = \partial \bar B^n$ kümesinin sınır yönlendirmesi, @sec:stk-orientation kısmındaki dış normal ile $S^{n-1}$ yönlendirmesidir.
 :::
 

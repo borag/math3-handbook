@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/exercises.md
-source_hash: "e5690486"
+source_hash: "7e8e8ccd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $(\mathbb{Z}/2\mathbb{Z})^3$'ün bütün karakterlerini bulun. Bunların kaçın
 :::
 
 ::: exercise exr:fagr-mod-eight {level=2}
-$(\mathbb{Z}/8\mathbb{Z})^\times$'nin her elemanının karesinin $1$ olduğunu gösterin. $8$ modülündeki Dirichlet karakterlerini bulun ve $3$ sınıfının gösterge fonksiyonunu onların bir toplamı olarak yazın.
+$(\mathbb{Z}/8\mathbb{Z})^\times$'nin her elemanının karesinin $1$ olduğunu gösterin. $8$ modülündeki Dirichlet karakterlerini bulun ve $3$ sınıfının gösterge fonksiyonunu onların bir doğrusal bileşimi olarak yazın.
 :::
 
 ::: exercise exr:fagr-circulant-row {level=2}

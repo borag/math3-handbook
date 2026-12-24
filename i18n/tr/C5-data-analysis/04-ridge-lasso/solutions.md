@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/C5-data-analysis/04-ridge-lasso/solutions.md
-source_hash: "035b8622"
+source_hash: "71629b06"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Mod bunu maksimize eder, dolayısıyla $\lambda = \sigma^2/(n\tau)$ ile @eq:rgl-
 :::
 
 ::: solution exr:rgl-orthonormal-net
-$X^{\mathsf T} X = nI$ ile birinci terim $\frac{1}{2n}\lVert y \rVert^2 - z^{\mathsf T} b + \frac12 \lVert b \rVert^2$'dir. Dolayısıyla elastik ağ, $j$ üzerinden şu terimlerin toplamıdır:
+$X^{\mathsf T} X = nI$ ile birinci terim $\frac{1}{2n}\lVert y \rVert^2 - z^{\mathsf T} b + \frac12 \lVert b \rVert^2$'dir. Dolayısıyla elastik ağ, bir sabit artı $j$ üzerinden şu terimlerin toplamıdır:
 $$ \frac{1 + \lambda(1 - \alpha)}{2} b_j^2 - z_j b_j + \lambda\alpha \lvert b_j \rvert . $$
 $1 + \lambda(1 - \alpha)$'ya bölün. O zaman her terim, $\lambda\alpha / (1 + \lambda(1 - \alpha))$ eşiğiyle, $z_j / (1 + \lambda(1 - \alpha))$ noktasındaki @eq:prox-soft olur. Sonuç, istenen formüldür. Bir katsayı, $\lambda\alpha$ ağırlıklı lassoda olduğu gibi, ancak ve ancak $\lvert z_j \rvert \le \lambda\alpha$ ise 0'dır. Öteki katsayılara yumuşak eşikleme uygulanır ve sonra, ridge regresyonunda olduğu gibi, $1 + \lambda(1 - \alpha)$'ya bölünürler.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Cevaplar ve çözümler"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/solutions.md
-source_hash: "6897b4e6"
+source_hash: "628928c2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ $x = 0$ için ise $\exp X = (1, y)$'dir. @ex:gliea-ad-affine gereğince $\operat
 :::
 
 ::: solution exr:gliea-un-quotient
-1. Skalerler matrislerle değişmelidir, dolayısıyla $F$ bir homomorfizmadır. $B \in U(n)$ olsun ve $z^n = \det B$ olan bir $z$ seçin. O zaman $|z| = 1$, $\det(z^{-1}B) = 1$ ve $F(z^{-1}B, z) = B$'dir. Çekirdek $\{ (z^{-1}I, z) : z \in U(1), \, z^{-n} = 1 \}$'dir. $(z^{-1}I, z) \mapsto z$ dönüşümü onu $n$ mertebeli $n$ birim köke götürür; bunlar devirli bir gruptur.
+1. Skalerler matrislerle değişmelidir, dolayısıyla $F$ bir homomorfizmadır. $B \in U(n)$ olsun ve $z^n = \det B$ olan bir $z$ seçin. O zaman $|z| = 1$, $\det(z^{-1}B) = 1$ ve $F(z^{-1}B, z) = B$'dir. Çekirdek $\{ (z^{-1}I, z) : z \in U(1), \, z^{-n} = 1 \}$'dir. $(z^{-1}I, z) \mapsto z$ dönüşümü onu $n$. birim köklere götürür; bunlar $n$ mertebeli devirli bir gruptur.
 2. $D(w)$, $(w, 1, \dots, 1)$ köşegen matrisi olsun. $U(n)$'den $SU(n) \times U(1)$'e giden $B \mapsto \big( B \, D(\det B)^{-1}, \det B \big)$ dönüşümü pürüzsüzdür ve $(A, w) \mapsto A \, D(w)$ onun pürüzsüz tersidir. $n \ge 2$ için bu bir homomorfizma değildir.
 3. $SU(n) \times U(1)$'in merkezi, $n \ge 2$ çemberin birleşimi olan $\{ (\zeta I, z) : \zeta^n = 1 \}$'dir. @exr:gliea-centers gereğince $U(n)$'nin merkezi tek bir çemberdir. Bir izomorfizma, merkezlerin bir homeomorfizmasını verirdi.
 :::

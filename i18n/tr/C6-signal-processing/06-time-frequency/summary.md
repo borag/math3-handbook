@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/C6-signal-processing/06-time-frequency/summary.md
-source_hash: "9ffd663f"
+source_hash: "a00dcb00"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,14 +20,14 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $V_g f$ | g pencereli kısa zamanlı Fourier dönüşümü | @sec:tfrq-stft |
-| $g_{x, \xi}$ | x zamanına ve xi frekansına taşınmış g penceresi | @sec:tfrq-stft |
-| $\Delta(g)$ | L^2'deki bir fonksiyonun yayılımı | @sec:tfrq-stft |
-| $g_\sigma$ | yayılımı sigma olan Gauss penceresi | @sec:tfrq-stft |
+| $V_g f$ | $g$ pencereli kısa zamanlı Fourier dönüşümü | @sec:tfrq-stft |
+| $g_{x, \xi}$ | $x$ zamanına ve $\xi$ frekansına taşınmış $g$ penceresi | @sec:tfrq-stft |
+| $\Delta(g)$ | $L^2$'deki bir fonksiyonun yayılımı | @sec:tfrq-stft |
+| $g_\sigma$ | yayılımı $\sigma$ olan Gauss penceresi | @sec:tfrq-stft |
 | $X_m[k]$ | bir kaydın kısa zamanlı dönüşümü | @sec:tfrq-discrete |
 | $\Phi$ | bir vektörden katsayılarına giden analiz dönüşümü | @sec:tfrq-frames |
 | $\Phi^+$ | analiz dönüşümünün sözde tersi | @sec:tfrq-discrete |
 | $\tilde\varphi_n$ | dual çatının vektörleri | @sec:tfrq-frames |
-| $f_+$ | gerçek bir f fonksiyonunun analitik sinyali | @sec:tfrq-chirp |
-| $\nu_f(t)$ | f'nin t'deki anlık frekansı | @sec:tfrq-chirp |
-| $W_f(x, \xi)$ | f'nin Wigner dağılımı | @sec:tfrq-chirp |
+| $f_+$ | gerçek bir $f$ fonksiyonunun analitik sinyali | @sec:tfrq-chirp |
+| $\nu_f(t)$ | $f$'nin $t$'deki anlık frekansı | @sec:tfrq-chirp |
+| $W_f(x, \xi)$ | $f$'nin Wigner dağılımı | @sec:tfrq-chirp |

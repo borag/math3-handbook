@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D3-graph-theory/11-strongly-regular/summary.md
-source_hash: "0b2dc272"
+source_hash: "5722c856"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,5 +18,5 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $T(m)$ | üçgensel çizge T(m), tam çizge K_m'nin ayrıt çizgesi | @sec:srg-definition |
-| $P(p)$ | p = 1 (mod 4) olan bir p asalının Paley çizgesi P(p) | @sec:srg-paley |
+| $T(m)$ | üçgensel çizge $T(m)$, tam çizge $K_m$'nin ayrıt çizgesi | @sec:srg-definition |
+| $P(p)$ | $p \equiv 1 \pmod 4$ olan bir $p$ asalının Paley çizgesi $P(p)$ | @sec:srg-paley |

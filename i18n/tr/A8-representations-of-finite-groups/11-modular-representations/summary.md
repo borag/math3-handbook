@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A8-representations-of-finite-groups/11-modular-representations/summary.md
-source_hash: "b844f3e3"
+source_hash: "566977a4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,8 +18,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $J_j$ | C_p'nin k[x]/((x - 1)^j) modülü, büyüklüğü j olan bir Jordan bloğu | @sec:modr-opening |
-| $[A, A]$ | bir A cebirindeki ab - ba komütatörlerinin gerdiği uzay | @sec:modr-count |
-| $\varphi_V$ | bir V k[G]-modülünün Brauer karakteri | @sec:modr-brauer |
-| $D$ | G'nin p'deki ayrışım matrisi | @sec:modr-decomposition |
-| $C$ | k[G]'nin Cartan matrisi | @sec:modr-cartan |
+| $J_j$ | $C_p$'nin $k[x]/((x - 1)^j)$ modülü, büyüklüğü $j$ olan bir Jordan bloğu | @sec:modr-opening |
+| $[A, A]$ | bir $A$ cebirindeki $ab - ba$ komütatörlerinin gerdiği uzay | @sec:modr-count |
+| $\varphi_V$ | bir $V$ $k[G]$-modülünün Brauer karakteri | @sec:modr-brauer |
+| $D$ | $G$'nin $p$'deki ayrışım matrisi | @sec:modr-decomposition |
+| $C$ | $k[G]$'nin Cartan matrisi | @sec:modr-cartan |

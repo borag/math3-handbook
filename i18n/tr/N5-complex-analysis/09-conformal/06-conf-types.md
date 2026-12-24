@@ -1,7 +1,7 @@
 ---
 title: Sabit noktalar ve türler
 source: content/N5-complex-analysis/09-conformal/06-conf-types.md
-source_hash: "ab763a98"
+source_hash: "63e49e5e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ $T$, determinantı $1$ ve izi $\tau$ olan bir matrisle verilen, birim dönüşü
 Birinci madde, yukarıdaki sabit nokta sayımıdır. Aksi hâlde @eq:conf-trace-multiplier gereğince $t = k + \frac{1}{k} = \tau^2 - 2$ olur ve $k, \frac1k$ sayıları $k^2 - t k + 1 = 0$ denkleminin kökleridir. $0 < \alpha < 2\pi$ olmak üzere $t = 2\cos\alpha$ ise kökler $e^{\pm i\alpha}$ olur. Bu, $[-2, 2)$ içindeki gerçek $t$ değerlerini, yani $\tau^2 \in [0, 4)$ durumunu kapsar. $t > 2$ gerçekse kökler pozitiftir ve $1$'den farklıdır. Tersine, $|k| = 1$ ise $t = 2 \operatorname{Re} k$ sayısı $[-2, 2]$ içindedir ve $k > 0$ ise $t \ge 2$ olur. Böylece kalan durumda, yani $t$ gerçek değilse ya da $t < -2$ ise, çarpan için $|k| \ne 1$ olur ve çarpan pozitif değildir.
 :::
 
-Bazı kitaplar $|k| \ne 1$ olan her dönüşüme loksodromik der, böylece hiperbolik dönüşümler özel bir türden loksodromik dönüşümler olur. Gerçek bir matrisle $\tau^2$ gerçek ve pozitiftir, bu yüzden $\mathbb{H}$'nin otomorfizmaları hiçbir zaman loksodromik değildir.
+Bazı kitaplar $|k| \ne 1$ olan her dönüşüme loksodromik der, böylece hiperbolik dönüşümler özel bir türden loksodromik dönüşümler olur. Gerçek bir matrisle $\tau^2$ gerçektir ve negatif değildir, bu yüzden $\mathbb{H}$'nin otomorfizmaları hiçbir zaman loksodromik değildir.
 
 ## Yineleme
 

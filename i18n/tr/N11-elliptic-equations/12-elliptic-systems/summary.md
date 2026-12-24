@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N11-elliptic-equations/12-elliptic-systems/summary.md
-source_hash: "a235f34c"
+source_hash: "4ab4db4e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $e(u)$ | gerinim, bir u yer değiştirmesinin gradyanının simetrik parçası, e(u) olarak | @eq:esy-strain |
+| $e(u)$ | gerinim, bir $u$ yer değiştirmesinin gradyanının simetrik parçası | @eq:esy-strain |
 | $\sigma(u)$ | yer değiştirmesi $u$ olan elastik bir cismin gerilmesi | @eq:esy-stress |
 | $\lambda$ | birinci Lamé sabiti, gerilmede diverjansın çarpanı | @eq:esy-stress |
 | $\mu$ | ikinci Lamé sabiti, gerilmede gerinimin çarpanının yarısı | @eq:esy-stress |
@@ -27,7 +27,7 @@ reviewed_by: ""
 | $\xi : \eta$ | aynı boyuttaki iki matrisin elemanlarının çarpımlarının toplamı | @sec:esy-opening |
 | $\operatorname{sym} \xi$ | bir kare matrisin simetrik parçası | @sec:esy-opening |
 | $p \otimes q$ | bir $p \in \mathbb{R}^N$ vektörü ve bir $q \in \mathbb{R}^n$ vektörü için elemanları $p^\alpha q_i$ olan matris | @sec:esy-ellipticity |
-| $\omega$ | bir x noktasının x/\|x\| yönü | @sec:esy-counterexample |
-| $E(x, r)$ | ölçeklenmiş enerji, r^(2-n) çarpı \|grad u\|^2'nin B_r(x) yuvarı üzerindeki integrali, E(x, r) olarak | @eq:esy-scaled-energy |
+| $\omega$ | bir $x$ noktasının $x/\lvert x \rvert$ yönü | @sec:esy-counterexample |
+| $E(x, r)$ | ölçeklenmiş enerji, $r^{2-n}$ çarpı $\lvert \nabla u \rvert^2$'nin $B_r(x)$ yuvarı üzerindeki integrali | @eq:esy-scaled-energy |
 | $\chi$ | katsayıların süreklilik modülü, uzaklığın karesinin içbükey bir fonksiyonu | @eq:esy-modulus |
 | $S$ | bir zayıf çözümün tekil kümesi, ölçeklenmiş enerjinin 0'a yakınsamadığı noktalar | @eq:esy-singular-set |

@@ -1,7 +1,7 @@
 ---
 title: Analizin temel teoremi
 source: content/N6-measure/10-differentiation/06-ldiff-ftc.md
-source_hash: "ae639c5c"
+source_hash: "197dfa63"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ $F$, $[a, b]$ aralığının her noktasında türevlenebilir olsun ($a$ ve $b$ n
 :::
 
 ::: proof
-Ortalama değer teoremi gereğince $|F(x) - F(y)| \le L |x - y|$ olur, yani $F$ Lipschitz'tir ve dolayısıyla mutlak süreklidir. @thm:ldiff-ftc teoreminin 2. maddesi sonucu verir. Türev ölçülebilirdir, çünkü $b$'nin sağında $F = F(b)$ alınırsa, $k (F(x + \frac1k) - F(x))$ sürekli fonksiyonlarının limitidir.
+Ortalama değer teoremi gereğince $|F(x) - F(y)| \le L |x - y|$ olur, yani $F$ Lipschitz'tir ve dolayısıyla mutlak süreklidir. @thm:ldiff-ftc teoreminin 2. maddesi sonucu verir. Türev ölçülebilirdir: $b$'nin sağında $F = F(b)$ alınırsa, $[a, b)$ üzerinde $k (F(x + \frac1k) - F(x))$ sürekli fonksiyonlarının limitidir ve tek bir nokta ölçülebilirliği değiştirmez.
 :::
 
 @rem:riem-volterra içindeki Volterra fonksiyonuna burada $W$ deyin. $[0, 1]$ üzerinde sınırlı bir türevi vardır, bu yüzden Lebesgue integrali için $\int_0^1 W' = W(1) - W(0)$ olur. $W'$ fonksiyonunun Riemann integrali ise yoktur.

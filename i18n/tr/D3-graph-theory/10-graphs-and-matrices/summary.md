@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D3-graph-theory/10-graphs-and-matrices/summary.md
-source_hash: "0e2017db"
+source_hash: "c01d3607"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

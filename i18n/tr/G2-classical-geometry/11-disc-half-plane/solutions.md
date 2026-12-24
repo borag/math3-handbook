@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/G2-classical-geometry/11-disc-half-plane/solutions.md
-source_hash: "fb036f33"
+source_hash: "c38c3939"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ $d(i, 2i) = \ln 2$. İkincisi için $\cosh d = 1 + 4/2 = 3$, dolayısıyla $d = 
 :::
 
 ::: solution exr:pdh-cross-ratio-conjugate
-$M$ bir Möbius dönüşümü olmak üzere $\iota(z) = M(\overline{z})$ yazın. Çapraz oran, farkların çarpımlarının bir oranıdır; bu yüzden $z \mapsto \overline{z}$ eşlemesi onu eşleniğine dönüştürür, $M$ ise onu korur (@prop:pdh-three-points). Noktalardan biri $\infty$ ise @lem:pmap-cross-ratio-coordinates lemmasındaki formülü $\infty$'un çarpanlarını atarak kullanın; aynı akıl yürütme geçerlidir.
+$M$ bir Möbius dönüşümü olmak üzere $\iota(z) = M(\overline{z})$ yazın. Çapraz oran, farkların çarpımlarının bir oranıdır; bu yüzden $z \mapsto \overline{z}$ eşlemesi onu eşleniğine dönüştürür, $M$ ise onu korur (@thm:pmap-cross-ratio-invariant). Noktalardan biri $\infty$ ise @lem:pmap-cross-ratio-coordinates lemmasındaki formülü $\infty$'un çarpanlarını atarak kullanın; aynı akıl yürütme geçerlidir.
 :::
 
 ::: solution exr:pdh-half-turn

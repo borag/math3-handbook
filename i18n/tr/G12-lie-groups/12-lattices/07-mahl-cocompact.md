@@ -1,7 +1,7 @@
 ---
 title: "Kuadratik formlar ve kompakt bölümler"
 source: content/G12-lie-groups/12-lattices/07-mahl-cocompact.md
-source_hash: "2992a21e"
+source_hash: "0ae37d91"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -58,9 +58,9 @@ $o = (0, 0, 1)$ olsun ve $V$, $h \in H_{\mathbb{Z}}$ olmak üzere, son koordinat
 Hiperbolik düzlemin bir modeli olarak $x^2 + y^2 < 3$ diski ve bir üçgenin, $Q = x^2 + y^2 - 3z^2$ olmak üzere, $SO(Q)$'nun tam sayı noktaları altındaki görüntüleri. Bu modelde aynalar doğrudur. Koyu üçgenin köşeleri $(0, 0)$, $(1, 0)$ ve $(1, 1)$'dir.
 :::
 
-Bunu, bir sivri ucu olan $\mathcal{F}$ ile karşılaştırın. $x^2 + y^2 - z^2$ formu için teorem hiçbir şey söylemez, çünkü $3^2 + 4^2 = 5^2$'dir. O durumda tam sayı noktaları kokompakt olmayan bir kafestir ve $x^2 + y^2 = z^2$ olan $(x, y, z)$ üçlüleri, sivri uçlarının yönleridir.
+Bunu, bir sivri ucu olan $\mathcal{F}$ ile karşılaştırın. $x^2 + y^2 - z^2$ formu için teorem hiçbir şey söylemez, çünkü $3^2 + 4^2 = 5^2$'dir. O durumda tam sayı noktaları kokompakt olmayan bir kafestir ve $x^2 + y^2 = z^2$ olan, sıfırdan farklı $(x, y, z)$ tam sayı üçlüleri, sivri uçlarının yönleridir.
 
-Teorem, genel bir sonucun özel bir durumudur. $G$, rasyonel katsayılı polinomlarla tanımlanan yarı basit bir matris grubu olsun. O zaman $G$'nin, elemanları tam sayı olan ve tersi de tam sayılı olan matrislerinin $G_{\mathbb{Z}}$ grubu $G_{\mathbb{R}}$'de bir kafestir [@borelharishchandra1962]. Bu kafes ancak ve ancak $G$'deki bütün rasyonel matrisler yarı basitse, yani $\mathbb{C}$ üzerinde köşegenleştirilebilirse kokompakttır. Bu *kompaktlık ölçütünü* Godement sanı olarak ileri sürdü ve iki ispatı vardır; bunlar [@borelharishchandra1962] ve [@mostowtamagawa1962] içindedir. $SO(Q)$ için koşul, $n \ge 3$ ise, $Q$'nun rasyonel bir sıfırı olmadığını söyler.
+Teorem, genel bir sonucun özel bir durumudur. $G$, rasyonel katsayılı polinomlarla tanımlanan yarı basit bir matris grubu olsun. O zaman $G$'nin, elemanları tam sayı olan ve tersi de tam sayılı olan matrislerinin $G_{\mathbb{Z}}$ grubu $G_{\mathbb{R}}$'de bir kafestir [@borelharishchandra1962]. Bu kafes ancak ve ancak $G$'deki bütün rasyonel matrisler yarı basitse, yani $\mathbb{C}$ üzerinde köşegenleştirilebilirse kokompakttır. Bu *kompaktlık ölçütünü* Godement sanı olarak ileri sürdü ve iki ispatı vardır; bunlar [@borelharishchandra1962] ve [@mostowtamagawa1962] içindedir. $SO(Q)$ için koşul, $n \ge 3$ ise, $Q$'nun $0$ dışında rasyonel bir sıfırı olmadığını söyler.
 
 ::: check chk:mahl-cocompact
 1. $e = (3, 0, 1)$ için $s_e$'nin elemanlarının tam sayı olduğunu doğrulayın.

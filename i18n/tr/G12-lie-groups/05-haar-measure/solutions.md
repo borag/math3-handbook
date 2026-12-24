@@ -1,7 +1,7 @@
 ---
 title: "Cevaplar ve çözümler"
 source: content/G12-lie-groups/05-haar-measure/solutions.md
-source_hash: "0186e7c5"
+source_hash: "ef843769"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:lhaa-existence
-1. İntegrallerin yerlerinin iki kez değiştirilmesinde ve $D$'nin bir Borel fonksiyonu olduğu yerde. Her seferinde @thm:fub-tonelli σ-sonlu ölçüler gerektirir.
+1. İntegrallerin yerlerinin iki kez değiştirilmesinde ve $D$'nin bir Borel fonksiyonu olduğunu gösterdiğimiz yerde. Her seferinde @thm:fub-tonelli σ-sonlu ölçüler gerektirir.
 2. $a^{-1}da \wedge a^{-1}db$ formu. İki çarpan da sol değişmezdir.
 3. $h \in H$ ve bir $A \subseteq H$ Borel kümesi için $hA \subseteq H$ ve $\mu_G(hA) = \mu_G(A)$'dır. $H$'nin kompakt alt kümelerinin ölçüsü sonludur ve $H$ açık olduğundan ve boş olmadığından $\mu_G(H) > 0$'dır.
 :::

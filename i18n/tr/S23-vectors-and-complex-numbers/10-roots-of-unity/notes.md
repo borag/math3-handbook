@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/S23-vectors-and-complex-numbers/10-roots-of-unity/notes.md
-source_hash: "cbd2187c"
+source_hash: "aefae405"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

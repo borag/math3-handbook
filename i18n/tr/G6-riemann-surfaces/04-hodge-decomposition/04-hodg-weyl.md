@@ -1,7 +1,7 @@
 ---
 title: "Weyl lemması"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/04-hodg-weyl.md
-source_hash: "b2a86fcc"
+source_hash: "6498c334"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -100,5 +100,5 @@ Yıldız $\xi$'yi, $E$ içindeki parçası $\star e^\star$ olan $\star \xi$'ye g
 ::: check chk:hodg-weyl
 1. @eq:hodg-weak denklemlerinden yalnızca birincisi sağlanıyorsa Adım 1'de $P_\varepsilon$ ve $Q_\varepsilon$'a ne olur?
 2. Adım 2, $\rho$'nun radyal olduğunu nerede kullanır?
-3. @lem:hodg-poisson lemmasını bir noktada kontrol edin: $\kappa$ yalnızca $|z|$'ye bağlı olsun. $u(0)$'ı $s$ üzerinden bir integralle ifade edin. $\kappa \ge 0$'ın desteği $|z| < 1$ içindeyse ve $\kappa$, $0$ değilse $u(0)$'ın işareti nedir?
+3. @lem:hodg-poisson lemmasını bir noktada kontrol edin: $\kappa$ yalnızca $|z|$'ye bağlı olsun. $u(0)$'ı $s$ üzerinden bir integralle ifade edin. $\kappa \ge 0$'ın desteği $|z| < 1$ içindeyse ve $\kappa$ özdeş olarak $0$ değilse $u(0)$'ın işareti nedir?
 :::

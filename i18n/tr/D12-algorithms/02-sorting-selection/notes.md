@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/D12-algorithms/02-sorting-selection/notes.md
-source_hash: "995f0595"
+source_hash: "3814c9bd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

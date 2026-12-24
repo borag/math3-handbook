@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F2-logic/02-boolean-algebras-sat/solutions.md
-source_hash: "dd03b27f"
+source_hash: "dcb9a6b3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -113,7 +113,7 @@ $[\varphi] \neq 0$ olsun, yani bir $v$, $\varphi$'yi sağlasın ve $p$, $\varphi
 ::: solution exr:bool-2sat
 1. $\ell_1 \vee \ell_2$ tümcesinden $\overline{\ell_1} \to \ell_2$ ayrıtı gelir: tümceyi sağlayan ve $\overline{\ell_1}$'i doğru yapan bir atama $\ell_2$'yi de doğru yapar. Yolu ayrıt ayrıt izleyin.
 2. Sağlayan bir atama $p$'yi ya da $\neg p$'yi doğru yapar ve 1. madde gereğince öbürünü de doğru yapmak zorunda kalır, bu imkânsızdır.
-3. Çizgenin bir simetrisi vardır: bir $\ell \to m$ ayrıtı ile birlikte $\overline{m} \to \overline{\ell}$ ayrıtı da gelir, dolayısıyla $\ell$'den $m$'ye bir yol, $\overline{m}$'den $\overline{\ell}$'ye bir yol verir. Her $p$ için $p \leadsto \neg p$ ve $\neg p \leadsto p$ yollarının ikisi de yoksa, $\overline{\ell}$'ye yolu olmayan bir $\ell$ literali seçin. $\ell$'den erişilebilen literallerin $R$ kümesi bir $m, \overline{m}$ çifti içermez: $\ell \leadsto m$ ve $\ell \leadsto \overline{m}$ yolları simetri ile $m \leadsto \overline{\ell}$ verir, dolayısıyla $\ell \leadsto \overline{\ell}$ olur. $R$'nin literallerini doğru yapın. $m_1$'in yanlış yapıldığı bir $m_1 \vee m_2$ tümcesinde $\overline{m_1} \in R$ ve $\overline{m_1} \to m_2$ ayrıtı vardır, yani $m_2 \in R$ doğrudur. Sağlanan tümceleri ve atanan değişkenleri silin. Kalan çizge aynı özelliğe sahip bir alt çizgedir ve işlemi yineleriz.
+3. Çizgenin bir simetrisi vardır: bir $\ell \to m$ ayrıtı ile birlikte $\overline{m} \to \overline{\ell}$ ayrıtı da gelir, dolayısıyla $\ell$'den $m$'ye bir yol, $\overline{m}$'den $\overline{\ell}$'ye bir yol verir. Her $p$ için $p \leadsto \neg p$ ve $\neg p \leadsto p$ yollarından en az biri yoksa, $\overline{\ell}$'ye yolu olmayan bir $\ell$ literali seçin. $\ell$'den erişilebilen literallerin $R$ kümesi bir $m, \overline{m}$ çifti içermez: $\ell \leadsto m$ ve $\ell \leadsto \overline{m}$ yolları simetri ile $m \leadsto \overline{\ell}$ verir, dolayısıyla $\ell \leadsto \overline{\ell}$ olur. $R$'nin literallerini doğru yapın. $m_1$'in yanlış yapıldığı bir $m_1 \vee m_2$ tümcesinde $\overline{m_1} \in R$ ve $\overline{m_1} \to m_2$ ayrıtı vardır, yani $m_2 \in R$ doğrudur. Sağlanan tümceleri ve atanan değişkenleri silin. Kalan çizge aynı özelliğe sahip bir alt çizgedir ve işlemi yineleriz.
 4. Ayrıtlar arasında $\neg p \to q$, $q \to p$ ($p \vee \neg q$ tümcesinden), $p \to \neg q$ ($\neg p \vee \neg q$ tümcesinden) ve $\neg q \to \neg p$ ($\neg p \vee q$ tümcesinden) vardır. Yani $p \to \neg q \to \neg p$ ve $\neg p \to q \to p$: sağlanamaz.
 :::
 

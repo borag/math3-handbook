@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G12-lie-groups/10-compact-classification/solutions.md
-source_hash: "0ccfd83d"
+source_hash: "f85eeccd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ccls-computing
-1. $(2\ 0)$ matrisinin köşegen elemanı $2$'dir, dolayısıyla $\pi_1 \cong \mathbb{Z}/2 \times \mathbb{Z}$'dir. $(1\ 1)$ matrisinin elemanı $1$'dir, dolayısıyla $Z(G) \cong U(1)$'dir. Kök bir kat değildir, eş kök ise $(1, 0)$'ın iki katıdır. Demek ki bu $SO(3) \times U(1)$'dir.
+1. $(2\ 0)$ matrisinin köşegen elemanı $2$'dir, dolayısıyla $\pi_1 \cong \mathbb{Z}/2 \times \mathbb{Z}$'dir. $(1\ 1)$ matrisinin elemanı $1$'dir, dolayısıyla $Z(G) \cong U(1)$'dir. Kök, hiçbir $m \ge 2$ için kafesinin bir elemanının $m$ katı değildir, eş kök ise $(1, 0)$'ın iki katıdır. Demek ki bu $SO(3) \times U(1)$'dir.
 2. Satır yoktur. Demek ki $\pi_1 \cong \mathbb{Z}^r$ ve $Z(G) \cong U(1)^r$ verir.
 3. $e_1$'i ve $e_2$'yi sabit bırakan alt grup $SU(2)$'dir, dolayısıyla boyut $3$'tür.
 :::

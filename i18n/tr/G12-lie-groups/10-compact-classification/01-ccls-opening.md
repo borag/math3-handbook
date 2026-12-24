@@ -1,7 +1,7 @@
 ---
 title: "Tek bir Lie cebiri olan dört grup"
 source: content/G12-lie-groups/10-compact-classification/01-ccls-opening.md
-source_hash: "b9cb95df"
+source_hash: "8d45435e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ $G_0$'ın eş kökleri $(\pm1, 0)$ ve $(0, \pm1)$'dir ve bunlar da değişmez: @
 $$ \pi_1(G) \cong X_*(T)/\mathbb{Z}\Phi^\vee , $$ {#eq:ccls-first-pi1}
 Burada $\mathbb{Z}\Phi^\vee$, eş köklerin ürettiği kafestir. Kısım 10.3'te bu, bütün kompakt bağlantılı gruplar için bir teorem olur.
 
-Tablo, $SO(4)$ ile $SO(3) \times SU(2)$'nin farklı olduğunun nasıl görüleceğini de gösterir. İki durumda da $X_*(T)$'nin $\mathbb{Z}\Phi^\vee$'den bir fazla sınıfı vardır. $SO(3) \times SU(2)$ için yeni sınıf bir eş kökün yarısını içerir. $SO(4)$ için içermez. Demek ki kafese, eş köklerin onun içindeki konumuyla birlikte ihtiyacımız vardır.
+Tablo, $SO(4)$ ile $SO(3) \times SU(2)$'nin farklı olduğunun nasıl görüleceğini de gösterir. İki durumda da $X_*(T)$, $\mathbb{Z}\Phi^\vee$'den ve $\mathbb{Z}\Phi^\vee$ modülünde bir sınıftan daha oluşur. $SO(3) \times SU(2)$ için yeni sınıf bir eş kökün yarısını içerir. $SO(4)$ için içermez. Demek ki kafese, eş köklerin onun içindeki konumuyla birlikte ihtiyacımız vardır.
 
 ::: pitfall pit:ccls-same-invariants (Değişmezleri aynı olan gruplar)
 İki kompakt bağlantılı grubun Lie cebirleri izomorf, merkezleri izomorf ve temel grupları izomorf olabilir, ama gruplar yine de farklı olabilir. Bir örnek $SO(4)$ ve $SO(3) \times SU(2)$ çiftidir.

@@ -1,7 +1,7 @@
 ---
 title: Kuadratik cisimler ve Abel genişlemeleri
 source: content/A5-galois-theory/07-cyclotomic/06-cycl-quadratic.md
-source_hash: "9ce5eebf"
+source_hash: "95653845"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $p = 5$, $7$, $13$ ve $17$ için uzunluğu $(p - 1)/2$ olan periyotlar, $5$, $-7
 
 $p$ tek sayı olan bir asal olsun. $(\mathbb{Z}/p\mathbb{Z})^\times$ grubu devirlidir ve mertebesi olan $p - 1$ çift bir sayıdır. Bu yüzden indeksi 2 olan tek bir alt grubu vardır: kareler kümesi $S$. Dolayısıyla $\mathbb{Q}(\zeta_p)$ cisminin tek bir kuadratik alt cismi vardır. $a \in S$ için $\chi(a) = 1$, diğer durumlarda $\chi(a) = -1$ tanımlayın. O zaman $\chi$, çekirdeği $S$ olan ve $\{\pm 1\}$ grubuna giden örten bir homomorfizmadır ve $\chi(-1) = (-1)^{(p-1)/2}$ olur. Son eşitlik şu nedenle doğrudur: bir üreteç $g$ için $-1 = g^{(p-1)/2}$ olur ve $g^k$ elemanı ancak ve ancak $k$ çift ise $S$ içinde bulunur.
 
-::: proposition prop:cycl-quadratic-subfield (Kuadratik alt cisim)
+::: proposition prop:cycl-quadratic-subfield (Kuadratik alt cisim) {lean="none: the statement needs the square of a Gauss sum and the quadratic subfield of Q(zeta_p), which is left to a later pass"}
 $p$ tek sayı olan bir asal, $\zeta = \zeta_p$ ve $p^* = (-1)^{(p-1)/2}p$ olsun. $\eta_0$ ve $\eta_1$, sırasıyla kareler $a$ üzerinden ve kare olmayanlar üzerinden alınan $\zeta^a$ toplamları olsun ve $\tau = \eta_0 - \eta_1$ olsun. O zaman $\tau^2 = p^*$ olur. Dolayısıyla $\mathbb{Q}(\zeta_p)$ cisminin kuadratik alt cismi $\mathbb{Q}(\sqrt{p^*})$ cismidir.
 :::
 
@@ -34,7 +34,7 @@ $\zeta = e^{2\pi i/13}$ için on iki kök $\zeta^a$. $a = 1, 3, 4, 9, 10, 12$ ka
 $\mathbb{Q}(\zeta_7)$ cismi $\sqrt{-7}$ sayısını içerir ama $\sqrt 7$ sayısını içermez. Tek kuadratik alt cismi $\mathbb{Q}(\sqrt{-7})$ cismidir ve $\sqrt 7 \notin \mathbb{Q}(\sqrt{-7})$ olur. $\mathbb{Q}(\sqrt 7)$ cismi $\mathbb{Q}(\zeta_{28})$ içinde bulunur, çünkü işaret farkıyla $\sqrt 7 = -i\sqrt{-7}$ ve $i = \zeta_{28}^7$ olur.
 :::
 
-::: corollary cor:cycl-quadratic-cyclotomic (Her kuadratik cisim siklotomiktir)
+::: corollary cor:cycl-quadratic-cyclotomic (Her kuadratik cisim siklotomiktir) {lean="none: the proof is long and is left to a later pass"}
 $d \neq 0, 1$ karesiz bir tam sayı olsun. O zaman $\mathbb{Q}(\sqrt d) \subseteq \mathbb{Q}(\zeta_{4\lvert d\rvert})$ olur.
 :::
 
@@ -52,7 +52,7 @@ $\mathbb{Q}(\zeta_n)$ cisminin her alt cismi $E$, $\mathbb{Q}$ üzerinde bir Abe
 
 Karşıtı çok daha zordur. Kronecker bunu 1853'te ifade etti, Weber 1886'da eksikleri olan bir ispat yayımladı ve Hilbert ilk tam ispatı 1896'da verdi. Bir ispat için sayı cisimlerinin aritmetiği gerekir ve bu, bu cildin kapsamı dışındadır.
 
-::: theorem thm:cycl-kronecker-weber (Kronecker-Weber teoremi)
+::: theorem thm:cycl-kronecker-weber (Kronecker-Weber teoremi) {lean="none: the Kronecker-Weber theorem is not in Mathlib, and its proof is beyond this volume"}
 $\mathbb{Q}$ üzerindeki her sonlu Abel genişlemesi, bir $n$ için $\mathbb{Q}(\zeta_n)$ siklotomik cisminin içinde bulunur.
 :::
 

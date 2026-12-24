@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A7-commutative-algebra/03-noetherian-artinian/summary.md
-source_hash: "5822774e"
+source_hash: "1a3beceb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,6 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\ell(M)$ | bir M modülünün uzunluğu, bir bileşim serisinin uzunluğu | @sec:nart-akizuki |
-| $(P : a)$ | xa çarpımı P içinde olan x elemanlarının ideali | @sec:nart-cohen |
-| $(A, \mathfrak{m}, k)$ | maksimal ideali m ve kalan sınıfı cismi k olan bir A yerel halkası | @sec:nart-local |
+| $\ell(M)$ | bir $M$ modülünün uzunluğu, bir bileşim serisinin uzunluğu | @sec:nart-akizuki |
+| $(P : a)$ | $xa$ çarpımı $P$ içinde olan $x$ elemanlarının ideali | @sec:nart-cohen |
+| $(A, \mathfrak{m}, k)$ | maksimal ideali $\mathfrak{m}$ ve kalan sınıfı cismi $k$ olan bir $A$ yerel halkası | @sec:nart-local |

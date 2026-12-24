@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/D1-discrete-mathematics/15-probability/solutions.md
-source_hash: "64cb66e1"
+source_hash: "3b0aff5a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ Tohum 1 ile yapılan bir çalıştırma şu sayıları verdi; sizinkiler biraz f
 
 1. $n = 10, 20, 23, 30, 40, 50$ için tahminler $0.1168$, $0.4117$, $0.5078$, $0.7058$, $0.8909$ ve $0.9700$ oldu. @eq:dp-birthday eşitliğinden bulunan kesin değerler $0.1169$, $0.4114$, $0.5073$, $0.7063$, $0.8912$ ve $0.9704$'tür.
 2. Her biri için 10 000 çalıştırmayla ortalamalar $29.37$, $224.61$ ve $518.04$ oldu; $n H_n$ değerleri ise $29.29$, $224.96$ ve $518.74$'tür.
-3. Tahminin varyansı $p(1 - p)/T \le 1/(4T)$'dir, bu yüzden $T = 100\,000$ için standart sapması en çok $0.0016$'dır. Chebyshev eşitsizliği, $0.007$ ya da daha büyük bir hatanın olasılığının en çok $0.05$ olduğunu söyler. 1. maddedeki bütün hatalar $0.001$'in altındadır.
+3. Tahminin varyansı $p(1 - p)/T \le 1/(4T)$'dir, bu yüzden $T = 100\,000$ için standart sapması en çok $0.0016$'dır. Chebyshev eşitsizliği, $0.007$ ya da daha büyük bir hatanın olasılığının en çok $0.052$ olduğunu söyler. 1. maddedeki bütün hatalar $0.001$'in altındadır.
 :::
 
 ::: solution exr:dp-lean-linearity

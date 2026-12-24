@@ -1,12 +1,12 @@
 ---
 title: "Tam ayrık değerleme halkaları"
 source: content/T5-local-fields/04-complete-dvrs/index.md
-source_hash: "3b1b588b"
+source_hash: "90bf5e5f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-$6$'nın her beşinci kuvveti $\mathbb{Z}_5$'te $1$'e bir öncekinden daha yakındır. @fig:lcdv-opening, $1$, $6$, $6^5$, $6^{25}$, $6^{125}$ sayılarını $\mathbb{Z}_5$'te $1$'in çevresindeki disklerde gösterir.
+$6$'nın art arda alınan her beşinci kuvveti $\mathbb{Z}_5$'te $1$'e bir öncekinden daha yakındır. @fig:lcdv-opening, $1$, $6$, $6^5$, $6^{25}$, $6^{125}$ sayılarını $\mathbb{Z}_5$'te $1$'in çevresindeki disklerde gösterir.
 
 ::: figure fig:lcdv-opening {fig=t5-lcdv-opening width=0.95}
 $n = 0, \dots, 5$ için $1 + 5^n\mathbb{Z}_5$ diskleri, iç içe çerçeveler olarak çizilmiş. $n = 0, 1, 2, 3$ için $6^{5^n}$ sayısı $n + 1$ düzeyindeki disktedir ve sonrakinde değildir.

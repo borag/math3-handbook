@@ -1,7 +1,7 @@
 ---
 title: Whitney gömme teoremi
 source: content/G4-manifolds/04-partitions-whitney/05-pou-whitney.md
-source_hash: "54613727"
+source_hash: "b32959d1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ burada $\Delta$ köşegendir. Tanım kümesi, çarpımın açık bir alt kümesi
 $$ \tau \colon TM \to \mathbb{R}^N , \qquad \tau(\mathbf{x}, v) = d\iota_{\mathbf{x}}(v) , $$
 burada $\iota$ içerme dönüşümüdür. Tanım kümesi $2n$ boyutlu teğet demettir (@thm:tgt-tangent-bundle) ve $\tau$ doğal haritalarda pürüzsüzdür. Bir $\mathbf{a}$ vektörü, ancak ve ancak $\sigma$ dönüşümünün bir değeri ise bir kesene paraleldir; $\mathbf{a}$, ancak ve ancak $\tau$ dönüşümünün bir değeri ise bir teğet uzayda yer alır.
 
-::: theorem thm:pou-whitney (Whitney gömme teoremi, kompakt biçim)
+::: theorem thm:pou-whitney (Whitney gömme teoremi, kompakt biçim) {lean="none: Mathlib has an embedding of each compact manifold in some Euclidean space, but not in dimension 2n plus 1"}
 $M$ kompakt pürüzsüz bir $n$ boyutlu manifold olsun. O zaman $M$'nin $\mathbb{R}^{2n+1}$ içine pürüzsüz bir gömmesi ve $\mathbb{R}^{2n}$ içine bir daldırması vardır.
 :::
 
@@ -73,7 +73,7 @@ Birincisi kompaktlığı kaldırır. $M$ kompakt olmayan pürüzsüz bir $n$ boy
 
 ## Dört boyutta projektif düzlem
 
-::: proposition prop:pou-rp2-r4 (Projektif düzlemin bir gömmesi)
+::: proposition prop:pou-rp2-r4 (Projektif düzlemin bir gömmesi) {lean="none: the statement uses the smooth structure of the projective plane, which this library has not defined yet"}
 $G \colon S^2 \to \mathbb{R}^4$, $G(x, y, z) = (x^2 - y^2, \ xy, \ xz, \ yz)$ dönüşümü $G(-\mathbf{p}) = G(\mathbf{p})$ eşitliğini sağlar. $F([\mathbf{p}]) = G(\mathbf{p})$ ile verilen $F \colon \mathbb{R}P^2 \to \mathbb{R}^4$ dönüşümü pürüzsüz bir gömmedir.
 :::
 

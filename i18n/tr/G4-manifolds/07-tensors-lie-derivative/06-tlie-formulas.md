@@ -1,7 +1,7 @@
 ---
 title: Lie türevi için formüller
 source: content/G4-manifolds/07-tensors-lie-derivative/06-tlie-formulas.md
-source_hash: "4b2470ae"
+source_hash: "38a8dab9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Lie türevinin tanımı akışa ihtiyaç duyar ve akışları hesaplamak zordur.
 
 ## Çarpım kuralı
 
-::: proposition prop:tlie-product-rule (Çarpım kuralı)
+::: proposition prop:tlie-product-rule (Çarpım kuralı) {lean="none: the statement uses the Lie derivative, which this library has not defined yet"}
 $X$, $M$ üzerinde pürüzsüz bir vektör alanı olsun, $f$ pürüzsüz bir fonksiyon olsun ve $A$ ile $B$ pürüzsüz kovaryant tensör alanları olsun; $A$'nın mertebesi $k$ olsun.
 
 1. $\mathcal{L}_X(fA) = (Xf) \, A + f \, \mathcal{L}_X A$.
@@ -33,7 +33,7 @@ Sol tarafın $t = 0$'daki türevi $X_p(A(Y_1, \dots, Y_k))$ olur. Sağ taraf, $t
 $$ (\mathcal{L}_X A)(Y_1, \dots, Y_k) = X\big( A(Y_1, \dots, Y_k) \big) - \sum_{i=1}^k A(Y_1, \dots, [X, Y_i], \dots, Y_k) . $$
 $p$ noktasındaki her vektör, @sec:tlie-tensor-bundles kısmındaki gibi bir tümsek fonksiyonu yoluyla pürüzsüz bir vektör alanının değeridir. Bu yüzden bu formül $(\mathcal{L}_X A)_p$ değerini belirler ve pek çok kitap onu tanım olarak alır. Bir kovektör alanı için formül $(\mathcal{L}_X \omega)(Y) = X(\omega(Y)) - \omega([X, Y])$ olur.
 
-::: proposition prop:tlie-lie-d (Lie türevi d ile değişmelidir)
+::: proposition prop:tlie-lie-d (Lie türevi d ile değişmelidir) {lean="none: the statement uses the Lie derivative, which this library has not defined yet"}
 Pürüzsüz bir $f$ fonksiyonu ve pürüzsüz bir $X$ vektör alanı için $\mathcal{L}_X(df) = d(\mathcal{L}_X f) = d(Xf)$. Özel olarak, bir haritada $\mathcal{L}_X(dx^i) = dX^i$.
 :::
 
@@ -157,7 +157,7 @@ Bölüm 5'teki `examples/G4/flow` paketi akışı sağlar. Testler, $S^2$ üzeri
 
 Lie türevi, $\theta_t^*A$ ifadesinin $t = 0$'daki türevidir. Akışın grup yasası, her andaki türevi verir.
 
-::: lemma lem:tlie-flow-derivative (Akış boyunca türev)
+::: lemma lem:tlie-flow-derivative (Akış boyunca türev) {lean="none: the statement uses the Lie derivative, which this library has not defined yet"}
 $A$ pürüzsüz bir kovaryant tensör alanı ve $X$, akışı $\theta \colon \mathcal{D} \to M$ olan pürüzsüz bir vektör alanı olsun. $(t, p) \in \mathcal{D}$ için şu eşitlik geçerlidir:
 $$ \frac{d}{dt} (\theta_t^* A)_p = \big( \theta_t^* (\mathcal{L}_X A) \big)_p . $$ {#eq:tlie-flow-derivative}
 :::
@@ -170,7 +170,7 @@ $T^k(T_q^*M)$'den $T^k(T_p^*M)$'ye giden $B \mapsto B(d(\theta_t)_p \, \cdot, \d
 
 Bir $A$ tensör alanı, bütün $t$ için $\theta_t$'nin tanım kümesinde $\theta_t^* A = A$ ise $X$'in akışı altında değişmezdir.
 
-::: theorem thm:tlie-invariance (Değişmez tensör alanları)
+::: theorem thm:tlie-invariance (Değişmez tensör alanları) {lean="none: the statement uses the Lie derivative, which this library has not defined yet"}
 $X$, $M$ üzerinde pürüzsüz bir vektör alanı ve $A$ pürüzsüz bir kovaryant tensör alanı olsun. Bu durumda $A$, ancak ve ancak $\mathcal{L}_X A = 0$ ise $X$'in akışı altında değişmezdir.
 :::
 

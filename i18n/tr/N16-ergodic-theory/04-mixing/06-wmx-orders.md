@@ -1,7 +1,7 @@
 ---
 title: "Yüksek mertebeden karıştırma"
 source: content/N16-ergodic-theory/04-mixing/06-wmx-orders.md
-source_hash: "4d84bb3e"
+source_hash: "f9f0101a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Demek ki $\mu(A) > 0$ ise bir $n \ge 1$ için $A$'nın bir noktası $n, 2n, \dot
 $k \ge 2$ olsun. Bütün $A_1, \dots, A_k \in \mathcal{B}$ için, bütün $n_2, n_3 - n_2, \dots, n_k - n_{k-1}$ boşlukları sonsuza giderken $\mu(A_1 \cap T^{-n_2}A_2 \cap \dots \cap T^{-n_k}A_k) \to \mu(A_1) \cdots \mu(A_k)$ oluyorsa sistemin özelliğine **k. mertebeden karıştırma** (mixing of order k) denir.
 :::
 
-2\. mertebe, karıştırmadır. İkiye katlama dönüşümü ve Bernoulli kaydırmaları her mertebeden karıştırıcıdır (@exr:wmx-doubling-orders). Karıştırıcı olup 3. mertebeden karıştırıcı olmayan bir sistem kimse tarafından bilinmemektedir.
+2\. mertebe, karıştırmadır. İkiye katlama dönüşümü ve Bernoulli kaydırmaları her mertebeden karıştırıcıdır (@exr:wmx-doubling-orders). Karıştırıcı olup 3. mertebeden karıştırıcı olmayan bir sistem kimse tarafından bilinmemektedir. OpenAI'ın 23 Eylül 2026 tarihli bir ön baskısı, her karıştırıcı sistemin her mertebeden karıştırıcı olduğunu öne sürüyor [@openai2026ai]. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz.
 
 ::: check chk:wmx-orders
 1. $H = \mathbb{C}$ ve irrasyonel $\alpha$ ile $u_n = e^{2 \pi i n^2 \alpha}$ olsun. $h \ge 1$ için $\gamma_h$'yi bulun. @lem:wmx-van-der-corput, $n^2 \alpha \bmod 1$ hakkında ne söyler?

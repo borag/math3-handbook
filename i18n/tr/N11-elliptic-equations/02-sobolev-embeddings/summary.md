@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N11-elliptic-equations/02-sobolev-embeddings/summary.md
-source_hash: "076d1e1d"
+source_hash: "a26967df"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,10 +20,10 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $p^*$ | p < n'nin np/(n - p) Sobolev üssü | @sec:esm-opening |
+| $p^*$ | $p < n$'nin $np/(n - p)$ Sobolev üssü | @sec:esm-opening |
 | $K_{n,p}$ | bu bölümün Sobolev eşitsizliğindeki sabit | @sec:esm-sobolev |
-| $I_1 f$ | f'nin 1 mertebeli Riesz potansiyeli | @sec:esm-morrey |
-| $[u]_\gamma$ | u'nun gamma üslü Hölder yarı normu | @sec:esm-morrey |
-| $C^{m,\gamma}(\bar U)$ | m türevi olan ve m mertebeli türevleri Hölder sürekli olan fonksiyonlar | @sec:esm-morrey |
-| $u_E$ | u'nun E kümesi üzerindeki ortalaması | @sec:esm-morrey |
-| $S_n$ | p = 2 için Sobolev eşitsizliğindeki en iyi sabit | @sec:esm-best-constant |
+| $I_1 f$ | $f$'nin 1 mertebeli Riesz potansiyeli | @sec:esm-morrey |
+| $[u]_\gamma$ | $u$'nun $\gamma$ üslü Hölder yarı normu | @sec:esm-morrey |
+| $C^{m,\gamma}(\bar U)$ | $m$ türevi olan ve $m$ mertebeli türevleri Hölder sürekli olan fonksiyonlar | @sec:esm-morrey |
+| $u_E$ | $u$'nun $E$ kümesi üzerindeki ortalaması | @sec:esm-morrey |
+| $S_n$ | $p = 2$ için Sobolev eşitsizliğindeki en iyi sabit | @sec:esm-best-constant |

@@ -1,7 +1,7 @@
 ---
 title: Frobenius teoremi
 source: content/G4-manifolds/11-frobenius/03-frb-frobenius.md
-source_hash: "17443364"
+source_hash: "9111a5f7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $\mathcal{D}$, $M$ üzerinde rankı $k$ olan bir distribüsyon olsun. Her $q \in
 
 Düz bir haritada $x^{k+1} = c^{k+1}, \dots, x^n = c^n$ dilimleri integral manifoldlarıdır. Bu yüzden her noktada düz haritası olan bir distribüsyon integrallenebilirdir. $\mathbb{R}^3 \setminus \{0\}$ üzerinde, küresel açılar ve yarıçap bu sırayla alındığında, $z$ ekseninden uzakta $p^\perp$ düzlemleri için, eksene yakın yerlerde ise bir dönmeden sonra, düz haritalar verir.
 
-::: theorem thm:frb-frobenius (Frobenius teoremi)
+::: theorem thm:frb-frobenius (Frobenius teoremi) {lean="none: Mathlib has no Frobenius theorem"}
 $M$ üzerinde rankı $k$ olan bir $\mathcal{D}$ distribüsyonu için aşağıdakiler denktir.
 
 1. $\mathcal{D}$ involütiftir.
@@ -48,7 +48,7 @@ Adım 3: harita. $k - 1$ rankı için yapılan varsayım gereğince $V$'nin $0$ 
 
 Koordinat alanları değişmelidir ve bağımsızdır. Kısım 5.7 bunun karşıtını vaat etmişti.
 
-::: theorem thm:frb-commuting-frame (Değişmeli çatılar)
+::: theorem thm:frb-commuting-frame (Değişmeli çatılar) {lean="none: the proof needs the theorem on commuting flows, which this library has not stated yet"}
 $X_1, \dots, X_k$, $p \in M$ yakınında, bütün $i, j$ için $[X_i, X_j] = 0$ olan ve $p$ noktasında bağımsız olan pürüzsüz alanlar olsun. $p$ noktasında, $i \le k$ için $X_i = \partial/\partial x^i$ olan bir $(x^i)$ haritası vardır.
 :::
 

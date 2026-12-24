@@ -1,7 +1,7 @@
 ---
 title: "Esas özdeğer"
 source: content/N11-elliptic-equations/08-eigenvalue-problems/04-eei-principal.md
-source_hash: "555dbe6e"
+source_hash: "58bc76f3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -146,7 +146,7 @@ burada $C$; $U$, $\lambda_1$ ve katsayıların sınırlarına bağlıdır.
 ::: example ex:eei-barta (Tek satırda bir alt sınır)
 Birim diskte $-\Delta$ için $w = 1 - r^4$ olsun. O zaman $-\Delta w = 16 r^2$'dir ve infimum $0$'dır, bu da işe yaramaz. $w = 1 - r^2$ için $\inf \frac{4}{1 - r^2} = 4$'tür. Bir karışım daha iyidir: $w = (1 - r^2)(3 - r^2) = 3 - 4r^2 + r^4$ için $-\Delta w = 16 (1 - r^2)$'dir, dolayısıyla
 $$ \frac{-\Delta w}{w} = \frac{16}{3 - r^2} \ge \frac{16}3 = 5.333 . $$
-Gerçek değer $5.783$'tür. Fonksiyon bir tahmin değildi: $-\Delta w$, ilk deneme fonksiyonu $1 - r^2$'nin $16$ katıdır. $L$'nin tersiyle bir adım sınırı iyileştirdi ve @sec:eei-computing bunu bir algoritmaya dönüştürür.
+Gerçek değer $5.783$'tür. Fonksiyon bir tahmin değildi: $-\Delta w$, deneme fonksiyonu $1 - r^2$'nin $16$ katıdır. $L$'nin tersiyle bir adım sınırı iyileştirdi ve @sec:eei-computing bunu bir algoritmaya dönüştürür.
 :::
 
 ::: check chk:eei-principal

@@ -1,7 +1,7 @@
 ---
 title: "Notlar"
 source: content/T4-elliptic-curves/11-congruent-numbers/notes.md
-source_hash: "d89245bb"
+source_hash: "0126a0dc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Dickson'ın tarih kitabı ilk çalışmaları bir araya getirir [@dickson1920, Bölüm XVI]. Onuncu yüzyılın Arap bilginleri, hangi sayıların rasyonel dik üçgenlerin alanı olduğunu sordu. Fibonacci, 1225 tarihli *Liber quadratorum* kitabında, farkı 5 olan aritmetik dizideki kareleri buldu. Fermat'nın Diofantos VI.26 hakkındaki notu, böyle hiçbir üçgenin alanının bir kare olmadığını sonsuz inişle ispatladı. Oğlu bu notu, Diofantos'un 1670 baskısıyla birlikte yayımladı [@fermat1670].
 
-Heegner'in 1952 tarihli makalesi, 5 ve 7 sınıflarındaki birçok asalın kongrüent olduğunu göstermek için modüler fonksiyonları kullandı [@heegner1952]. Aynı makale, Bölüm 10'daki sınıf sayısı bir problemini çözdü ve önce kabul görmedi. Birch ve Stephens yöntemi kontrol edip genişletti, Monsky de asallar ve iki katları için ispatı tamamladı. Tunnell'in 1983 tarihli makalesi, problemi ağırlığı $3/2$ olan modüler formlara bağladı [@tunnell1983]. Heath-Brown, Selmer rankının dağılımını buldu [@heathbrown1993; @heathbrown1994] ve Tian, çok sayıda asal çarpan hakkındaki teoremi ispatladı [@tian2014].
+Heegner'in 1952 tarihli makalesi, 5 ve 7 sınıflarındaki birçok asalın kongrüent olduğunu göstermek için modüler fonksiyonları kullandı [@heegner1952]. Aynı makale, Bölüm 10'daki sınıf sayısı bir problemini çözdü ve önce kabul görmedi. Birch ve Stephens yöntemi kontrol edip genişletti, Monsky de asallar ve iki katları için ispatı tamamladı. Tunnell'in 1983 tarihli makalesi, problemi ağırlığı $3/2$ olan modüler formlara bağladı [@tunnell1983]. Heath-Brown, Selmer rankının dağılımını buldu [@heathbrown1993; @heathbrown1994] ve Tian, çok sayıda asal çarpan hakkındaki teoremi ispatladı [@tian2014]. Smith, 1, 2 ve 3 sınıflarındaki karesiz $n$'lerin, yoğunluğu 0 olan bir küme dışında, kongrüent olmadığını ispatladı [@smith2026; @smith2026b]. Burungale ve Tian 2026'da, böyle bir kümenin dışında $L(E_n, 1) \neq 0$ olduğunu ispatladı [@burungaletian2026].
 
 ## Başka kitaplar
 

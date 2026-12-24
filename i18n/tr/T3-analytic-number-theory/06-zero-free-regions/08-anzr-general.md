@@ -1,7 +1,7 @@
 ---
 title: "Büyümeden daha büyük bölgelere"
 source: content/T3-analytic-number-theory/06-zero-free-regions/08-anzr-general.md
-source_hash: "a773e0c9"
+source_hash: "79cd00f7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Vinogradov ve Korobov 1958'de, üstel toplamlar için şuna götüren bir yönte
 $$ |\zeta(\sigma + it)| \le A \, t^{B (1 - \sigma)^{3/2}} (\log t)^{2/3} \qquad \big( \tfrac12 \le \sigma \le 1 , \ t \ge 3 \big) . $$ {#eq:anzr-richert}
 Ford bunu $A = 76.2$ ve $B = 4.45$ ile ispatladı [@ford2002]. Bunu ispatsız ifade ediyoruz. $\sigma \ge 1$ için @prop:anzf-near-one önermesini kullanın. $0 \le 1 - \sigma \le \theta(t)$ için $t$'nin kuvveti en çok $e^{B \log\log t}$'dir. Demek ki $\varphi(t) = (B + 1) \log\log t + C$ işler ve @thm:anzr-general-region tablonun son satırını verir. Burada da Ford'un bir sayısı vardır:
 $$ \sigma \ge 1 - \frac{1}{57.54 \, (\log|t|)^{2/3} (\log\log|t|)^{1/3}} , \qquad |t| \ge 3 $$ {#eq:anzr-vinogradov-korobov}
-için $\zeta(s) \neq 0$'dır [@ford2002b]. 1958'den beri kimse daha iyi bir biçim bulmadı. Üç genişlik @fig:anzr-regions içinde karşılaştırılır.
+için $\zeta(s) \neq 0$'dır [@ford2002b]. Aralık 2026 itibarıyla daha iyi hiçbir biçimin hakem değerlendirmesinden geçmiş bir ispatı yoktur. OpenAI'ın 30 Eylül 2026 tarihli bir ön baskısı, $\zeta(s)$'nin ve her Dirichlet L-fonksiyonunun $\sigma > \frac78$ olan hiçbir sıfırı olmadığını öne sürüyor [@openai2026m]. Ön baskı Riemann hipotezini öne sürmez ve bu cilt onu kullanmaz. Üç genişlik @fig:anzr-regions içinde karşılaştırılır.
 
 ::: figure fig:anzr-regions {fig=t3-anzr-regions width=0.8}
 Logaritmik ölçeklerde, $\log t$'ye karşı $\frac{1}{\log t}$ (düz çizgi), $\frac{\log\log t}{\log t}$ (kesikli) ve $\frac{1}{(\log t)^{2/3} (\log\log t)^{1/3}}$ (noktalı) genişlikleri. Bütün sabitler $1$'dir. Kesikli eğri, $\log t = 5504$'teki noktaya kadar en yüksek olandır. Oradan sonra noktalı olan kazanır.

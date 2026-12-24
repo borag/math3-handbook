@@ -1,7 +1,7 @@
 ---
 title: Yönlendirme
 source: content/G4-manifolds/09-integration-stokes/01-stk-orientation.md
-source_hash: "f2a71fa6"
+source_hash: "e758e352"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Yönlendirilebilir bir manifoldun her açık alt kümesi, kısıtlanmış harita
 
 @ex:vbd-mobius-band içindeki açık Möbius şeridi $E_1$, düzlemin $(t, v) \sim (t + 2\pi, -v)$ ile bölümüdür. $q \colon \mathbb{R}^2 \to E_1$ bölüm dönüşümü, yani bir yerel difeomorfizma olsun ve $\tau(t, v) = (t + 2\pi, -v)$ olsun. O zaman $q \circ \tau = q$ ve $\det d\tau = -1$'dir.
 
-::: proposition prop:stk-mobius (Möbius şeridi)
+::: proposition prop:stk-mobius (Möbius şeridi) {lean="none: this library has orientations of manifolds, but not this result"}
 Açık Möbius şeridi $E_1$ yönlendirilebilir değildir.
 :::
 
@@ -64,7 +64,7 @@ Aynı akıl yürütme, bağlantılı bir örtünün yönlendirmesini ters çevir
 $S^2$'nin antipodal dönüşümü yönlendirmeyi tersine çevirir. (a) Kuzey kutbu yakınında, dışarıdan bakınca saat yönünün tersine dolaşılan küçük bir $p_1 p_2 p_3$ üçgeni ve güney kutbu yakınındaki, dışarıdan bakınca saat yönünde dolaşılan $-p_1, -p_2, -p_3$ görüntüsü. (b) Aynı iki üçgen, kuzey kutbunun üstünden ve güney kutbunun altından dönme yönleriyle birlikte görülüyor.
 :::
 
-::: proposition prop:stk-projective ($\mathbb{R}P^n$'nin yönlendirilebilirliği)
+::: proposition prop:stk-projective ($\mathbb{R}P^n$'nin yönlendirilebilirliği) {lean="none: the statement uses the smooth structure of the projective space, which this library has not defined yet"}
 $n \ge 1$ için $\mathbb{R}P^n$ ancak ve ancak $n$ tek sayı ise yönlendirilebilirdir.
 :::
 

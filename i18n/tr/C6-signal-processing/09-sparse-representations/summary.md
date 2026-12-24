@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/C6-signal-processing/09-sparse-representations/summary.md
-source_hash: "4dc855c8"
+source_hash: "d89aeb43"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,10 +20,10 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $\operatorname{supp} x$ | bir vektörün desteği, elemanı sıfırdan farklı olan indislerin kümesi | @sec:sprs-opening |
-| $\lVert x \rVert_0$ | x'in sıfırdan farklı elemanlarının sayısı | @sec:sprs-opening |
-| $\sigma_k(x)$ | x'in, sıfırdan farklı k elemanlı en iyi yaklaşımının hatası; dışarıdaki 1 indisiyle, 1-normundaki hata | @sec:sprs-opening |
-| $S_\lambda$ | lambda düzeyinde yumuşak eşikleme | @sec:sprs-denoising |
-| $\operatorname{spark}(A)$ | A'nın bağımlı sütunlarının en küçük sayısı | @sec:sprs-dictionary |
-| $\mu(A)$ | A'nın karşılıklı eşevreliliği | @sec:sprs-dictionary |
-| $A_S$, $x_S$ | A'nın, indisleri S'de olan sütunları ve x'in, indisleri S'de olan elemanları | @sec:sprs-hardness |
+| $\lVert x \rVert_0$ | $x$'in sıfırdan farklı elemanlarının sayısı | @sec:sprs-opening |
+| $\sigma_k(x)$ | $x$'in, sıfırdan farklı $k$ elemanlı en iyi yaklaşımının hatası; dışarıdaki 1 indisiyle, 1-normundaki hata | @sec:sprs-opening |
+| $S_\lambda$ | $\lambda$ düzeyinde yumuşak eşikleme | @sec:sprs-denoising |
+| $\operatorname{spark}(A)$ | $A$'nın bağımlı sütunlarının en küçük sayısı | @sec:sprs-dictionary |
+| $\mu(A)$ | $A$'nın karşılıklı eşevreliliği | @sec:sprs-dictionary |
+| $A_S$, $x_S$ | $A$'nın, indisleri $S$'de olan sütunları ve $x$'in, indisleri $S$'de olan elemanları | @sec:sprs-hardness |
 | $\lVert M \rVert_F$ | bir matrisin Frobenius normu | @sec:sprs-learning |

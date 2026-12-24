@@ -1,7 +1,7 @@
 ---
 title: "Haar ölçüsü"
 source: content/G12-lie-groups/11-noncompact-groups/06-ncss-haar.md
-source_hash: "64d3f9f7"
+source_hash: "6e7ac846"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ \int_G f \, d\mu_G = c\int_K \int_{\mathfrak{a}^+} \int_K f(k_1\exp(H)k_2) \p
 $SL(n, \mathbb{R})$ için $e^{2\rho(\log a)}$ fonksiyonu, $i < j$ olan $a_i/a_j$ sayılarının çarpımıdır. Bu, @eq:mahl-kan içindeki yoğunluktur; orada $\rho(a)$ diye adlandırılır.
 
 ::: proof
-*Madde 1.* $\omega$, $G$ üzerinde en yüksek dereceli sol değişmez bir form olsun. @eq:lhaa-velocities gereğince $|\omega|$'nın bir koordinat sistemindeki yoğunluğu, sol hızların determinantıdır. @eq:ncss-moved gereğince $kan$'deki sol hızlar $\operatorname{Ad}(an)^{-1}(U + H + \operatorname{Ad}(a)X)$'tir; burada $U$ ve $H$, $K$ ve $A$'daki sol hızlardır ve $X$, $N$'deki bir sağ hızdır. $G$ unimodüler olduğundan $|\det\operatorname{Ad}(an)^{-1}| = 1$'dir (@prop:lhaa-modular). $(U, H, X) \mapsto U + H + \operatorname{Ad}(a)X$ dönüşümünde sabit bir çarpan ile $\operatorname{Ad}(a) = e^{\operatorname{ad}\log a}$'nın $\mathfrak{n}$ üzerindeki determinantının çarpımı vardır. Bu determinant $e^{2\rho(\log a)}$'dır. $(k, a, n) \mapsto kan$ dönüşümü bir difeomorfizmadır, dolayısıyla hiçbir küme kaybolmaz.
+*Madde 1.* $\omega$, $G$ üzerinde en yüksek dereceli sol değişmez bir form olsun. @eq:lhaa-velocities gereğince $|\omega|$'nın bir koordinat sistemindeki yoğunluğu, sol hızların determinantıdır. @eq:ncss-moved gereğince $kan$'deki sol hızlar $\operatorname{Ad}(an)^{-1}(U + H + \operatorname{Ad}(a)X)$'tir; burada $U$ ve $H$, $K$ ve $A$'daki sol hızlardır ve $X$, $N$'deki bir sağ hızdır. $G$ unimodüler olduğundan $|\det\operatorname{Ad}(an)^{-1}| = 1$'dir (@prop:lhaa-modular). $(U, H, X) \mapsto U + H + \operatorname{Ad}(a)X$ dönüşümünün determinantı, sabit bir sayı ile $\operatorname{Ad}(a) = e^{\operatorname{ad}\log a}$'nın $\mathfrak{n}$ üzerindeki determinantının çarpımıdır. Bu determinant $e^{2\rho(\log a)}$'dır. $(k, a, n) \mapsto kan$ dönüşümü bir difeomorfizmadır, dolayısıyla hiçbir küme kaybolmaz.
 
 *Madde 2, dönüşüm.* Şimdi $K$ kompakttır. $M = Z_K(\mathfrak{a})$ olsun; bu, Lie cebiri $\mathfrak{m}$ olan kapalı bir alt gruptur. $F(k_1M, H, k) = k_1\exp(H)k_1^{-1}k$ olan $F \colon K/M \times \mathfrak{a}^+ \times K \to G$ dönüşümünü ele alın. $g = F(k_1M, H, k)$ olsun. Cartan ayrışımı gereğince $g$, $\operatorname{Ad}(k_1)H$ ve $k$'yi belirler ve @cor:ncss-kak gereğince $H$'yi belirler. $\operatorname{Ad}(k_1')H = \operatorname{Ad}(k_1)H$ ise $l = k_1^{-1}k_1'$, $H$'yi sabit bırakır. $H$ düzenli olduğundan $\operatorname{Ad}(l)$, $\mathfrak{p}$'nin $H$ ile değişmeli olan elemanlarının $\mathfrak{a}$ kümesini korur. Demek ki $\mathfrak{a}$ üzerinde, $W$'nin bir odanın bir noktasını sabit bırakan bir elemanıyla etki eder. Bu eleman $1$'dir ve $l \in M$'dir. Dolayısıyla $F$ birebirdir.
 

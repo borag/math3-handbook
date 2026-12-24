@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/P1-probability/09-generating-functions-and-transforms/summary.md
-source_hash: "003ea276"
+source_hash: "84cbaed9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A3-groups/01-symmetries/summary.md
-source_hash: "d303375e"
+source_hash: "336581fb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

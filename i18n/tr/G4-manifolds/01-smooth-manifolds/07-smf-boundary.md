@@ -1,7 +1,7 @@
 ---
 title: Sınırı olan manifoldlar
 source: content/G4-manifolds/01-smooth-manifolds/07-smf-boundary.md
-source_hash: "c9560dd5"
+source_hash: "0e2673bb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Bu sözcükler, topolojide bir alt kümenin sınırından ve içinden farklıdı
 
 Bir nokta hem iç nokta hem sınır noktası olabilir mi? O zaman bir harita onu $x^n > 0$ içine, ikinci bir harita $\partial \mathbb{H}^n$ içine gönderirdi. Geçiş dönüşümü, $\mathbb{R}^n$'nin bir açık kümesinden, $\partial \mathbb{H}^n$'nin bir noktasının $\mathbb{H}^n$ içindeki bir komşuluğu üzerine bir homeomorfizma olurdu. Bu mümkün değildir. Pürüzsüz manifoldlar için Bölüm 2 bunu ters fonksiyon teoremiyle, topolojik manifoldlar için G5 boyutun değişmezliğinin araçlarıyla ispatlar. Şimdi bunu kullanıyoruz.
 
-::: theorem thm:smf-boundary-manifold (Sınır bir manifolddur)
+::: theorem thm:smf-boundary-manifold (Sınır bir manifolddur) {lean="none: Mathlib has the interior and the boundary of a manifold, but not the smooth structure of the boundary"}
 $n \ge 2$ olmak üzere $M$, $n$ boyutlu, sınırı olan pürüzsüz bir manifold olsun. O zaman $M = \operatorname{Int} M \cup \partial M$ ve bu birleşim ayrıktır. $\operatorname{Int} M$, $M$'de açıktır ve pürüzsüz bir $n$-manifolddur. $\partial M$, $M$'de kapalıdır ve $M$'nin $(U, \varphi)$ haritaları için
 $$ \big( U \cap \partial M, \ \varphi|_{U \cap \partial M} \big) $$
 haritalarıyla, $\varphi(U \cap \partial M) \subseteq \partial \mathbb{H}^n = \mathbb{R}^{n-1}$ okunarak, sınırı olmayan ve $n - 1$ boyutlu pürüzsüz bir manifolddur.

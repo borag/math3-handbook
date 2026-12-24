@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/S7-shapes-area-and-volume/08-around-a-circle/summary.md
-source_hash: "9374a376"
+source_hash: "ad6a9ccb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,5 +24,5 @@ reviewed_by: ""
 | $r$ | bir çemberin yarıçapı | @sec:circum-parts |
 | $d$ | bir çemberin çapı | @sec:circum-parts |
 | $C$ | bir çemberin uzunluğu | @sec:circum-measure |
-| $\pi$ | pi sayısı: bir çemberin uzunluğunun çapına bölümü, yaklaşık 3.14 | @sec:circum-pi |
+| $\pi$ | $\pi$ sayısı: bir çemberin uzunluğunun çapına bölümü, yaklaşık 3.14 | @sec:circum-pi |
 | $a \approx b$ | $a$, $b$'ye yaklaşık eşittir | @sec:circum-pi |

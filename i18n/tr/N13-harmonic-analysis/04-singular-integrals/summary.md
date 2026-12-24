@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N13-harmonic-analysis/04-singular-integrals/summary.md
-source_hash: "7bcf07e9"
+source_hash: "0ca0ad62"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,4 +23,4 @@ reviewed_by: ""
 | $T_\varepsilon$, $T_{\varepsilon,R}$ | kesilmiş integraller | @sec:hcz-main |
 | $S^{n-1}$ | birim küre | @sec:hcz-homogeneous |
 | $R_j$ | Riesz dönüşümleri | @sec:hcz-riesz |
-| $T^* f$ | T'nin maksimal kesilmesi | @sec:hcz-truncations |
+| $T^* f$ | $T$'nin maksimal kesilmesi | @sec:hcz-truncations |

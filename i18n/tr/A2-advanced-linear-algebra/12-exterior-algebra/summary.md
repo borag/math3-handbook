@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/summary.md
-source_hash: "b7e5f08f"
+source_hash: "0123b991"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,13 +21,13 @@ reviewed_by: ""
 
 ## Semboller
 
-| Sembol | Anlamı | Kısım |
+| Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $u \wedge v$ | iki vektörün kama çarpımı ya da bir k-vektör ile bir l-vektörün kama çarpımı | @sec:wedge-powers |
+| $u \wedge v$ | iki vektörün kama çarpımı ya da bir $k$-vektör ile bir $l$-vektörün kama çarpımı | @sec:wedge-powers |
 | $\Lambda^{k} V$ | bir vektör uzayının ya da bir doğrusal dönüşümün $k$. dış kuvveti, $\Lambda^k V$ ve $\Lambda^k T$ biçiminde | @sec:wedge-powers |
-| $C_{k}(A)$ | bir matrisin k. bileşik matrisi, yani k × k minörlerinin matrisi | @sec:wedge-determinant |
-| $\mathbb{P}(W)$ | bir W vektör uzayının projektif uzayı, yani W içinde 0'dan geçen doğruların kümesi | @sec:wedge-plucker |
-| $\mathrm{Gr}(k, V)$ | Grassmann manifoldu, yani bir vektör uzayının k boyutlu alt uzaylarının kümesi | @sec:wedge-plucker |
+| $C_{k}(A)$ | bir matrisin $k$. bileşik matrisi, yani boyutu $k$ olan minörlerinin matrisi | @sec:wedge-determinant |
+| $\mathbb{P}(W)$ | bir $W$ vektör uzayının projektif uzayı, yani $W$ içinde 0'dan geçen doğruların kümesi | @sec:wedge-plucker |
+| $\mathrm{Gr}(k, V)$ | Grassmann manifoldu, yani bir vektör uzayının $k$ boyutlu alt uzaylarının kümesi | @sec:wedge-plucker |
 | $\mathrm{vol}$ | yönelimli bir iç çarpım uzayının hacim elemanı, yani pozitif bir ortonormal tabanın kama çarpımı | @sec:wedge-volume |
-| $\star \alpha$ | bir k-vektörün Hodge yıldızı | @sec:wedge-volume |
-| $S^{k} V$ | bir vektör uzayının k. simetrik kuvveti | @sec:wedge-symmetric |
+| $\star \alpha$ | bir $k$-vektörün Hodge yıldızı | @sec:wedge-volume |
+| $S^{k} V$ | bir vektör uzayının $k$. simetrik kuvveti | @sec:wedge-symmetric |

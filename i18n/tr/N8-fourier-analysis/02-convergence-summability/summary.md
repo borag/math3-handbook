@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N8-fourier-analysis/02-convergence-summability/summary.md
-source_hash: "03b621a3"
+source_hash: "882fc559"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,8 +19,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $D_n$ | n mertebeli Dirichlet çekirdeği, e^{ikt}'nin \|k\| <= n üzerinden toplamı | @sec:fejr-dirichlet |
-| $L_n$ | n mertebeli L_n Lebesgue sabiti, \|D_n\|'nin çember üzerindeki ortalaması | @sec:fejr-dirichlet |
-| $F_n$ | n mertebeli Fejér çekirdeği, D_0, ..., D_n'nin ortalaması | @sec:fejr-fejer |
-| $\sigma_N f$ | f'nin N-inci Fejér ortalaması, S_0 f, ..., S_N f kısmi toplamlarının ortalaması | @sec:fejr-fejer |
-| $\operatorname{Si}$ | sinüs integrali, Si(x), sin(t)/t'nin 0'dan x'e integrali | @sec:fejr-gibbs |
+| $D_n$ | $n$ mertebeli Dirichlet çekirdeği, $e^{ikt}$'nin $\lvert k \rvert \le n$ üzerinden toplamı | @sec:fejr-dirichlet |
+| $L_n$ | $n$ mertebeli $L_n$ Lebesgue sabiti, $\lvert D_n \rvert$'nin çember üzerindeki ortalaması | @sec:fejr-dirichlet |
+| $F_n$ | $n$ mertebeli Fejér çekirdeği, $D_0, \dots, D_n$'nin ortalaması | @sec:fejr-fejer |
+| $\sigma_N f$ | $f$'nin $N$-inci Fejér ortalaması, $S_0 f, \dots, S_N f$ kısmi toplamlarının ortalaması | @sec:fejr-fejer |
+| $\operatorname{Si}$ | sinüs integrali, $\operatorname{Si}(x)$, $\sin(t)/t$'nin 0'dan $x$'e integrali | @sec:fejr-gibbs |

@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A7-commutative-algebra/09-hilbert-samuel/summary.md
-source_hash: "53893c73"
+source_hash: "b5c22bed"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,18 +17,18 @@ reviewed_by: ""
 
 ## Semboller
 
-| Sembol | Anlamı | Kısım |
+| Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\ell(M)$ | bir M modülünün uzunluğu, bir bileşim serisinin uzunluğu | @sec:hsam-opening |
-| $\operatorname{gr}_I(A)$ | A'nın bir I idealinin ilişkili dereceli halkası, I^n/I^{n+1} katmanlarının toplamı | @sec:hsam-graded |
-| $S_+$ | bir S dereceli halkasının, derecesi pozitif olan elemanların ürettiği ideali, n >= 1 için S_n'lerin toplamı | @sec:hsam-graded |
-| $\operatorname{ord}(g)$ | g'nin orijindeki mertebesi, payının bir teriminin en küçük derecesi | @sec:hsam-graded |
-| $\mathfrak{M}$ | k[x_1, ..., x_r]'nin orijindeki yerel halkasının maksimal ideali | @sec:hsam-graded |
-| $H_M(n)$ | bir M dereceli modülünün Hilbert fonksiyonu, n dereceli parçanın uzunluğu | @sec:hsam-hilbert |
-| $P_M$ | bir M dereceli modülünün Hilbert polinomu | @sec:hsam-hilbert |
-| $\operatorname{HS}_M(t)$ | bir M dereceli modülünün Hilbert serisi, H_M(n) t^n'lerin toplamı | @sec:hsam-hilbert |
-| $\chi_{\mathfrak{q}, M}$ | M'nin q tanım ideali için Hilbert-Samuel polinomu | @sec:hsam-samuel |
-| $d(M)$ | bir M modülünün Hilbert-Samuel polinomunun derecesi | @sec:hsam-samuel |
-| $\delta(A)$ | bir A yerel halkasının bir tanım idealinin üreteçlerinin en az sayısı | @sec:hsam-three |
-| $e(\mathfrak{q}, M)$ | M'nin q tanım ideali için katlılığı | @sec:hsam-multiplicity |
-| $e(A)$ | bir A yerel halkasının katlılığı | @sec:hsam-multiplicity |
+| $\ell(M)$ | bir $M$ modülünün uzunluğu, bir bileşim serisinin uzunluğu | @sec:hsam-opening |
+| $\operatorname{gr}_I(A)$ | $A$'nın bir $I$ idealinin ilişkili dereceli halkası, $I^n/I^{n+1}$ katmanlarının toplamı | @sec:hsam-graded |
+| $S_+$ | bir $S$ dereceli halkasının, derecesi pozitif olan elemanların ürettiği ideali, $n \ge 1$ için $S_n$'lerin toplamı | @sec:hsam-graded |
+| $\operatorname{ord}(g)$ | $g$'nin orijindeki mertebesi, payının bir teriminin en küçük derecesi | @sec:hsam-graded |
+| $\mathfrak{M}$ | $k[x_1, \dots, x_r]$'nin orijindeki yerel halkasının maksimal ideali | @sec:hsam-graded |
+| $H_M(n)$ | bir $M$ dereceli modülünün Hilbert fonksiyonu, $n$ dereceli parçanın uzunluğu | @sec:hsam-hilbert |
+| $P_M$ | bir $M$ dereceli modülünün Hilbert polinomu | @sec:hsam-hilbert |
+| $\operatorname{HS}_M(t)$ | bir $M$ dereceli modülünün Hilbert serisi, $H_M(n) t^n$'lerin toplamı | @sec:hsam-hilbert |
+| $\chi_{\mathfrak{q}, M}$ | $M$'nin $\mathfrak{q}$ tanım ideali için Hilbert-Samuel polinomu | @sec:hsam-samuel |
+| $d(M)$ | bir $M$ modülünün Hilbert-Samuel polinomunun derecesi | @sec:hsam-samuel |
+| $\delta(A)$ | bir $A$ yerel halkasının bir tanım idealinin üreteçlerinin en az sayısı | @sec:hsam-three |
+| $e(\mathfrak{q}, M)$ | $M$'nin $\mathfrak{q}$ tanım ideali için katlılığı | @sec:hsam-multiplicity |
+| $e(A)$ | bir $A$ yerel halkasının katlılığı | @sec:hsam-multiplicity |

@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A10-homological-algebra/12-derived-categories/summary.md
-source_hash: "6538bee3"
+source_hash: "cfbe4725"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,11 +22,11 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $\mathsf{D}(\mathcal{A})$ | bir Abel kategorisinin türetilmiş kategorisi | @sec:dcat-definition |
-| $\mathsf{D}^b(\mathcal{A})$ | kohomolojisi sınırlı olan parça; aynı biçimde, bir yandan sınır için + ve - ile | @sec:dcat-definition |
-| $\mathsf{D}(R)$ | bir R halkası üzerindeki sol modüllerin türetilmiş kategorisi | @sec:dcat-definition |
+| $\mathsf{D}^b(\mathcal{A})$ | kohomolojisi sınırlı olan parça; aynı biçimde, bir yandan sınır için $+$ ve $-$ ile | @sec:dcat-definition |
+| $\mathsf{D}(R)$ | bir $R$ halkası üzerindeki sol modüllerin türetilmiş kategorisi | @sec:dcat-definition |
 | $\mathsf{K}^+(\operatorname{Inj}\mathcal{A})$ | injektif nesnelerin alttan sınırlı komplekslerinin homotopi kategorisi | @sec:dcat-injectives |
-| $\mathsf{mod}_R$ | sonlu üreteçli sol R-modüllerinin kategorisi | @sec:dcat-injectives |
-| $e(X)$ | iki kohomoloji nesnesi olan bir X kompleksinin sınıfı | @sec:dcat-hereditary |
+| $\mathsf{mod}_R$ | sonlu üreteçli sol $R$-modüllerinin kategorisi | @sec:dcat-injectives |
+| $e(X)$ | iki kohomoloji nesnesi olan bir $X$ kompleksinin sınıfı | @sec:dcat-hereditary |
 | $\mathcal{T}^{\le 0}$ | üçgenlenmiş bir kategori üzerindeki bir t-yapısının sol yarısı | @sec:dcat-t-structures |
 | $\mathcal{T}^{\ge 1}$ | üçgenlenmiş bir kategori üzerindeki bir t-yapısının sağ yarısı | @sec:dcat-t-structures |
-| $tG$ | bir G değişmeli grubunun burulma alt grubu | @sec:dcat-t-structures |
+| $tG$ | bir $G$ değişmeli grubunun burulma alt grubu | @sec:dcat-t-structures |

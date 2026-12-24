@@ -1,7 +1,7 @@
 ---
 title: "Politabloitler ve Specht modülleri"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/02-ytab-specht.md
-source_hash: "d954f748"
+source_hash: "cd33599e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ olur; burada $\{ab|c\}$, satırları $\{a, b\}$ ve $\{c\}$ olan tabloittir.
 Şekli $(2, 1)$ olan $t = 12|3$ tablosu, $C_t = \{1, (1\ 3)\}$ sütun grubu ve iki tabloidin işaretli toplamı olarak $e_t$ politabloidi. $(1\ 3)$ transpozisyonu birinci sütundaki sayıların yerlerini değiştirir ve işareti $-1$ olan tabloidi verir.
 :::
 
-::: lemma lem:ytab-polytabloid-action (Politabloitler üzerindeki etki)
+::: lemma lem:ytab-polytabloid-action (Politabloitler üzerindeki etki) {lean="none: the proof is long and is left to a later pass"}
 $t$ bir Young tablosu ve $\sigma \in S_n$ olsun.
 
 1. $\sigma e_t = e_{\sigma t}$.

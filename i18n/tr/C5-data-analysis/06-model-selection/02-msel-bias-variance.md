@@ -1,7 +1,7 @@
 ---
 title: "Yanlılık ve varyans"
 source: content/C5-data-analysis/06-model-selection/02-msel-bias-variance.md
-source_hash: "bfbe4f1b"
+source_hash: "8a57257a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N8-fourier-analysis/03-l2-theory/summary.md
-source_hash: "8d26fa12"
+source_hash: "1919a4de"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,8 +18,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\mathcal{T}_N$ | derecesi en çok N olan trigonometrik polinomlar | @sec:ltwo-completeness |
-| $\ell^p$ | \|c_n\|^p'lerin toplamı sonlu olan iki yönlü karmaşık diziler; burada p = 2 için $\ell^2(\mathbb{Z})$ olarak kullanılır | @sec:ltwo-riesz-fischer |
-| $H^s(\mathbb{T})$ | çember üzerinde s mertebesinden Sobolev uzayı | @sec:ltwo-sobolev |
-| $\lVert f \rVert_{H^s}$ | H^s normu, $(1 + n^2)^s \lvert \hat f(n) \rvert^2$ terimlerinin toplamının karekökü | @sec:ltwo-sobolev |
-| $\hat\mu(n)$ | bir mu ölçüsünün n'inci Fourier-Stieltjes katsayısı | @sec:ltwo-measures |
+| $\mathcal{T}_N$ | derecesi en çok $N$ olan trigonometrik polinomlar | @sec:ltwo-completeness |
+| $\ell^p$ | $\lvert c_n \rvert^p$'lerin toplamı sonlu olan iki yönlü karmaşık diziler; burada $p = 2$ için $\ell^2(\mathbb{Z})$ olarak kullanılır | @sec:ltwo-riesz-fischer |
+| $H^s(\mathbb{T})$ | çember üzerinde $s$ mertebesinden Sobolev uzayı | @sec:ltwo-sobolev |
+| $\lVert f \rVert_{H^s}$ | $H^s$ normu, $(1 + n^2)^s \lvert \hat f(n) \rvert^2$ terimlerinin toplamının karekökü | @sec:ltwo-sobolev |
+| $\hat\mu(n)$ | bir $\mu$ ölçüsünün $n$'inci Fourier-Stieltjes katsayısı | @sec:ltwo-measures |

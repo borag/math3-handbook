@@ -1,7 +1,7 @@
 ---
 title: "Kısıtlar ve çarpanlar"
 source: content/C8-classical-mechanics/03-variational-principles/05-varp-constraints.md
-source_hash: "46b48cca"
+source_hash: "4b36fe2d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ $G$ uzunluk olsun ve değeri uçların uzaklığı olsun. Kısıtı, parametresi
 
 Bir eğri $(0, 0)$'dan $x$ ekseninin bir noktasına gider ve uzunluğu $\ell$'dir. Eğri ile eksen arasındaki, işaretiyle sayılan alan $\int y \, dx$'tir. Eğri nerede bitmeli ve hangi biçimde olmalıdır?
 
-::: proposition prop:varp-semicircle (Yarım çember)
+::: proposition prop:varp-semicircle (Yarım çember) {lean="none: the proof needs the arc length of a regular curve as a new parameter, which Mathlib does not have"}
 $(x, y) \colon [0, \pi] \to \mathbb{R}^2$, uzunluğu $\ell$ olan ve $y(0) = y(\pi) = 0$ olan regüler bir $C^1$ eğrisi olsun. O zaman
 $$ \int_0^\pi y\,x' \, dt \le \frac{\ell^2}{2\pi} . $$ {#eq:varp-semicircle}
 Eşitlik, ancak ve ancak eğri, uçları eksen üzerinde olan ve saat yönünde katedilen bir yarım çemberse sağlanır.

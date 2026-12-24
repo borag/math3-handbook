@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/G4-manifolds/05-vector-fields-flows/solutions.md
-source_hash: "d0113739"
+source_hash: "298493e8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

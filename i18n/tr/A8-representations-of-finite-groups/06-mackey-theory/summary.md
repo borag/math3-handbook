@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/summary.md
-source_hash: "998a5a73"
+source_hash: "1d34b75d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,10 +18,10 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $H \backslash G / K$ | HgK çift yan kümelerinin kümesi | @sec:mck-opening |
-| ${}^s\psi$ | psi'nin s ile eşleniği; sHs^{-1} üzerinde bir sınıf fonksiyonu | @sec:mck-formula |
-| $K_s$ | K ile sHs^{-1}'in kesişimi | @sec:mck-formula |
-| $I_G(\theta)$ | normal bir alt grubun bir theta karakterinin eylemsizlik grubu | @sec:mck-clifford |
-| $\operatorname{Irr}(G \mid \theta)$ | G'nin theta'nın üzerindeki indirgenemez karakterleri | @sec:mck-clifford |
-| $\operatorname{Aff}(F)$ | sonlu bir cismin x'i ax + b'ye gönderen dönüşümlerinin afin grubu | @sec:mck-little-group |
+| ${}^s\psi$ | $\psi$'nin $s$ ile eşleniği; $sHs^{-1}$ üzerinde bir sınıf fonksiyonu | @sec:mck-formula |
+| $K_s$ | $K$ ile $sHs^{-1}$'in kesişimi | @sec:mck-formula |
+| $I_G(\theta)$ | normal bir alt grubun bir $\theta$ karakterinin eylemsizlik grubu | @sec:mck-clifford |
+| $\operatorname{Irr}(G \mid \theta)$ | $G$'nin $\theta$'nın üzerindeki indirgenemez karakterleri | @sec:mck-clifford |
+| $\operatorname{Aff}(F)$ | sonlu bir cismin $x \mapsto ax + b$ dönüşümlerinin afin grubu | @sec:mck-little-group |
 | $\mathrm{St}$ | sonlu bir cisim üzerindeki GL2'nin Steinberg karakteri | @sec:mck-gl2 |
-| $W(\alpha, \beta)$ | B'den indüklenmiş esas seri karakteri | @sec:mck-gl2 |
+| $W(\alpha, \beta)$ | $B$'den indüklenmiş esas seri karakteri | @sec:mck-gl2 |

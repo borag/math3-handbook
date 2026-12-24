@@ -1,7 +1,7 @@
 ---
 title: "Özyineleyici"
 source: content/F7-type-theory/08-inductive-types/03-indt-recursor.md
-source_hash: "1ffee150"
+source_hash: "ba29a6e8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ $H_l$ hipotezi, $h_l$ özyinelemeli çağrısının tipidir ve adım bundan fazl
 Bir liste üzerinde ι-adımı. `List.cons 1 [2]` üzerindeki özyineleyici, başa, kuyruğa ve kuyruk üzerindeki özyineleyiciye uygulanmış `f` durumuna dönüşür. Kökteki `cons` (turuncu) tüketilir. Kuyruk (mavi) iki kez görünür: bir kez `f`'nin argümanı olarak, bir kez de özyineleyicinin altında.
 :::
 
-::: proposition prop:indt-iota (Her kurucu için bir ι-adımı)
+::: proposition prop:indt-iota (Her kurucu için bir ι-adımı) {lean="none: the iota steps on the syntax of terms are not defined in Lean, where the recursor is a function"}
 $T$'nin kurucularının özyinelemeli argümanları $T\,\vec{p}$ biçiminde olsun ve $r = 0$ olsun. $v$, kuruculardan kurulmuş kapalı bir terim olsun ve $|v|$, $v$ içindeki $T$ kurucularının geçiş sayısı olsun. $\vec{f}$ değişkenler olsun. O zaman $T.\mathrm{rec}\,\vec{f}\,v$ teriminden başlayan her ι-adımı dizisi sonludur ve her maksimal dizinin $|v|$ adımı vardır ve özyineleyici içermeyen bir terimle biter.
 :::
 

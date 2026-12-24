@@ -1,7 +1,7 @@
 ---
 title: "Parabolik alt gruplar ve Bruhat ayrışımı"
 source: content/G12-lie-groups/11-noncompact-groups/07-ncss-bruhat.md
-source_hash: "1e5436b8"
+source_hash: "6be94a64"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $\mathbb{F}$, $\mathbb{R}$ ya da $\mathbb{C}$ olsun, $G = SL(n, \mathbb{F})$ ols
 
 ::: theorem thm:ncss-bruhat ($SL(n)$'nin Bruhat ayrışımı) {lean="none: the proof is long and is left to a later pass"}
 1. $SL(n, \mathbb{F})$, $n!$ tane $w$ permütasyonu üzerinden $BwB$ kümelerinin ayrık birleşimidir.
-2. Bir $g$ matrisi tam olarak şu $w$ için $BwB$'dedir: $w(j) = i$ ancak ve ancak şu geçerliyse doğrudur:
+2. $g \in BwB$ olsun. O zaman $w(j) = i$ ancak ve ancak şu geçerliyse doğrudur:
 $$ r_{ij}(g) - r_{i + 1, j}(g) - r_{i, j - 1}(g) + r_{i + 1, j - 1}(g) = 1 . $$ {#eq:ncss-corners}
 3. Her $g \in BwB$, tek bir $b \in B$ ile ve $i < k$ olan $u_{ik}$ elemanı, $w^{-1}(i) > w^{-1}(k)$ olmadıkça $0$ olan unipotent üst üçgen matrislerin $N_w$ grubundan tek bir $u$ ile $u\dot wb$'dir. Sıfırdan farklı olabilen elemanların sayısı $\ell(w)$'dir.
 :::
@@ -49,7 +49,7 @@ Buna, burada gerçek bir Lie grubu olarak $SL(n, \mathbb{F})$ için, **gerçek g
 *Teklik.* $\dot wE_{jl}\dot w^{-1} = \pm E_{w(j)w(l)}$'dir. Demek ki $N_w = N \cap \dot wN^-\dot w^{-1}$'dir; burada $N^-$, unipotent alt üçgen matrislerin grubudur. Özel olarak $N_w$ bir gruptur. $u\dot wb = u'\dot wb'$ olsun. O zaman $\dot w^{-1}(u'^{-1}u)\dot w = b'b^{-1}$, $N^- \cap B = \{1\}$'in içindedir. Sıfırdan farklı olabilen $u_{ik}$ elemanları, $w^{-1}(i) > w^{-1}(k)$ olan $i < k$ ikililerine aittir ve bunların sayısı $w$'nin inversiyonlarının sayısıdır.
 :::
 
-$G/B$ kümesine *bayrak manifoldu* denir. $gB$ yan kümesi, $V_j$'si $g$'nin ilk $j$ sütununun gerdiği uzay olan $V_1 \subset V_2 \subset \dots \subset \mathbb{F}^n$ bayrağına karşılık gelir. Madde 3 gereğince $n!$ tane $BwB/B$ *hücresi*nin ayrık birleşimidir. $w$'nin hücresi, birebir bir $\mathbb{F}^{\ell(w)} \to G/B$ polinom dönüşümünün görüntüsüdür, dolayısıyla $\mathbb{F}$ üzerindeki boyutu $\ell(w)$'dir.
+$G/B$ kümesine *bayrak manifoldu* denir. $gB$ yan kümesi, $V_j$'si $g$'nin ilk $j$ sütununun gerdiği uzay olan $V_1 \subset V_2 \subset \dots \subset \mathbb{F}^n$ bayrağına karşılık gelir. Madde 1 ve 3 gereğince $n!$ tane $BwB/B$ *hücresi*nin ayrık birleşimidir. $w$'nin hücresi, birebir bir $\mathbb{F}^{\ell(w)} \to G/B$ polinom dönüşümünün görüntüsüdür, dolayısıyla $\mathbb{F}$ üzerindeki boyutu $\ell(w)$'dir.
 
 ::: example ex:ncss-flags ($\mathbb{R}^3$'te bayraklar)
 Bir bayrak, projektif düzlemin bir $p$ noktası ve ondan geçen bir $L$ doğrusudur. $(p_0, L_0)$, $e_1, e_2, e_3$'ün bayrağı olsun. Altı hücrenin boyutları $0, 1, 1, 2, 2, 3$'tür (@fig:ncss-bruhat). $w$'yi $w(1)w(2)w(3)$ olarak yazıyoruz.

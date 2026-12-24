@@ -1,7 +1,7 @@
 ---
 title: Zayıf normalleşme
 source: content/F7-type-theory/02-simple-types/05-stlc-weak.md
-source_hash: "22890ff3"
+source_hash: "d4ea2e71"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Yani $\delta(o \to o) = 2$ ve $\delta((o \to o) \to o \to o) = 3$ olur ve her re
 
 İspatın, bir adımdan sonra bir terimin redekslerinin nereden geldiğini bilmesi gerekir. $M \to_\beta M'$ adımı, $P$'nin tipi $B$ olan $R = (\lambda x{:}A.P) Q$ redeksini indirgesin. $M'$ içindeki bir redeks, $M$ içindeki bir $R'$ redeksinin dönüştüğü şeyse, $R'$ redeksinin bir artığı olur ve beş durum vardır. $R$'nin kendisinin artığı yoktur. $R'$, $R$'nin dışındaysa aynı yerde bir artığı vardır. $R'$, $R$'yi içeriyorsa aynı yerde bir artığı vardır ve bu artıkta $R$'nin yerinde $R$'nin indirgenmiş hâli bulunur. $R'$, $P$'nin içindeyse $P[x := Q]$ içinde bir artığı vardır ve bunda $x$ yerine $Q$ konmuştur. $R'$, $Q$'nun içindeyse, $P$'de $x$'in her serbest bulunuşu için bir tane olmak üzere, $Q$'nun her kopyasında bir artığı vardır. Yani hiç artığı olmayabilir, çok artığı da olabilir. $A$ tipli bir değişkenin yerine $A$ tipli bir terim koymak bir alt terimin tipini değiştirmediği için (@prop:stlc-substitution), bir artığın derecesi geldiği redeksin derecesiyle aynıdır.
 
-::: lemma lem:stlc-created (Oluşan redeksler)
+::: lemma lem:stlc-created (Oluşan redeksler) {lean="none: the proof needs the residuals of redexes, which are not yet defined in Lean"}
 $M \to_\beta M'$ adımı, derecesi $\delta(A \to B)$ olan $R = (\lambda x{:}A.P) Q$ redeksini indirgesin. $M'$ içindeki, $M$ içindeki bir redeksin artığı olmayan her redeksin derecesi $\delta(A)$ ya da $\delta(B)$'dir. Dolayısıyla derecesi $R$'nin derecesinden küçüktür.
 :::
 
@@ -56,7 +56,7 @@ Demek ki çift, her adımda sözlük sırasında azalır. Bu sırada doğal say�
 
 Redeksin seçimi önemlidir. $Q$'nun içindeki derecesi $d$ olan bir redeks, adım tarafından $P$'deki her $x$ bulunuşu için bir kez kopyalanırdı ve $n$ sayısı artabilirdi. En büyük dereceli redekslerin en sağdakini seçmek bunu önler. İspat, bu stratejinin bir adımının en büyük dereceli bir redeksi ortadan kaldırdığını ve bu dereceden yeni bir redeks oluşturmadığını gösterir. İspat bir algoritma verir.
 
-::: algorithm alg:stlc-normalize (Derecelerle normalleştirme)
+::: algorithm alg:stlc-normalize (Derecelerle normalleştirme) {lean="none: the algorithm needs the degree of each redex and the trace of the pairs, which are not yet defined in Lean"}
 Girdi: tek tip kurucusu ok olan ve $\Gamma$ bağlamında tiplenmiş bir $M$ terimi. Çıktı: $M$'nin normal biçimi ve $(d, n)$ çiftlerinin bir izi.
 
 1. $M$'nin redekslerini, ilk sembollerinin yerine göre soldan sağa listeleyin. Her birinin derecesini, fonksiyonunun tipinden hesaplayarak yazın.

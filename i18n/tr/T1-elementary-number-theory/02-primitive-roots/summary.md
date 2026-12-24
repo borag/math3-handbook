@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/T1-elementary-number-theory/02-primitive-roots/summary.md
-source_hash: "3d32619b"
+source_hash: "612cc7a8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 - Ancak ve ancak tek sayı olan bir $p$ asalı için $n$; 2, 4, $p^k$ ya da $2p^k$ ise $n$ modülünde ilkel kök vardır (@thm:ord-which-n). $p$ modülündeki bir ilkel kök, seyrek durumlar dışında $p^2$ modülüne, sonra da her $p^k$ modülüne yükselir (@prop:ord-lift-prime-power). $k \geq 3$ için $2^k$ modülünde her tersinir eleman $\pm 5^j$ biçimindedir (@prop:ord-two-power).
 - $\operatorname{ind}_g(a)$ indeksi, çarpımları $p - 1$ modülünde toplamlara çevirir (@prop:ord-index-rules). İndeksle görülür ki $d = \gcd(k, p - 1)$ olmak üzere $x^k \equiv a$ denkliği ancak ve ancak $a^{(p-1)/d} \equiv 1$ ise çözülebilir ve o zaman $d$ çözümü vardır (@thm:ord-power-residue). Bebek adım-dev adım yöntemi bir indeksi yaklaşık $\sqrt p$ adımda bulur (@alg:ord-bsgs); Diffie-Hellman anahtar değişimi ise indeks hesaplamanın maliyetine dayanır.
 - Carmichael fonksiyonu $\lambda_C(n)$, bir tersinir elemanın olabilecek en büyük mertebesidir; $n$'nin asal kuvvet çarpanlarındaki değerlerin en küçük ortak katıdır (@prop:ord-carmichael-formula). $\lambda_C(n)$, $\varphi(n)$'yi böler ve her tersinir eleman için $a^{\lambda_C(n)} \equiv 1$ olur.
-- $\gcd(n, 10) = 1$ ise $1/n$ sayısının ondalık periyodu $\operatorname{ord}_n(10)$'dur (@prop:ord-decimal-period). Artin sanısına göre $-1$ ve tam kareler dışındaki her $a$ tam sayısı, sonsuz sayıda asal modülünde bir ilkel köktür; sanı hâlâ açıktır.
+- $\gcd(n, 10) = 1$ ise $1/n$ sayısının ondalık periyodu $\operatorname{ord}_n(10)$'dur (@prop:ord-decimal-period). Artin sanısına göre $-1$ ve tam kareler dışındaki her $a$ tam sayısı, sonsuz sayıda asal modülünde bir ilkel köktür; Aralık 2026 itibarıyla hakem değerlendirmesinden geçmiş bir ispat bilinmemektedir.
 
 ## Semboller
 

@@ -1,7 +1,7 @@
 ---
 title: "Yapılar hesabı"
 source: content/F7-type-theory/07-dependent-types/05-dept-coc.md
-source_hash: "6c729fd3"
+source_hash: "bd0b0993"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ end Dept
 
 Simetri, amaca uygun seçilmiş bir özellik gerektirir (@exr:dept-leibniz).
 
-::: theorem thm:dept-coc-sn (Yapılar hesabının güçlü normalleşmesi)
+::: theorem thm:dept-coc-sn (Yapılar hesabının güçlü normalleşmesi) {lean="none: the proof of strong normalization for the calculus of constructions is long"}
 $\lambda C$ içinde bir tipi olan her terim güçlü normalleşendir.
 :::
 

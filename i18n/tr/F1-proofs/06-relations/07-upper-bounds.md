@@ -1,12 +1,12 @@
 ---
 title: Üst sınırlar ve en küçük üst sınırlar
 source: content/F1-proofs/06-relations/07-upper-bounds.md
-source_hash: "00fd3b7c"
+source_hash: "f394f29c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$[0, 1)$ aralığının en büyük elemanı hangi sayıdır? Yoktur: her $x < 1$ için $\frac{x + 1}{2}$ sayısı daha büyüktür ve yine 1'den küçüktür. Ama 1 sayısı, kümenin içinde olmasa da, yukarıdan en iyi sınırdır. Bu kısım, bu fikirlere herhangi bir kısmi sıralamada ad verir. Analiz cildi bu fikirlerden başlar: gerçek sayıları, her sınırlı kümenin bir en küçük üst sınırı olması özelliğiyle tanımlar. Bu kısımda $(A, \preceq)$ bir kısmi sıralı kümedir.
+$[0, 1)$ aralığının en büyük elemanı hangi sayıdır? Yoktur: her $x < 1$ için $\frac{x + 1}{2}$ sayısı daha büyüktür ve yine 1'den küçüktür. Ama 1 sayısı, kümenin içinde olmasa da, yukarıdan en iyi sınırdır. Bu kısım, bu fikirlere herhangi bir kısmi sıralamada ad verir. Analiz cildi bu fikirlerden başlar: gerçek sayıları, boş olmayan ve üstten sınırlı her kümenin bir en küçük üst sınırı olması özelliğiyle tanımlar. Bu kısımda $(A, \preceq)$ bir kısmi sıralı kümedir.
 
 ## En büyük ve maksimal elemanlar
 

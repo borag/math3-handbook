@@ -1,7 +1,7 @@
 ---
 title: "Bir denge noktasının yakınında"
 source: content/C8-classical-mechanics/04-small-oscillations/01-sosc-opening.md
-source_hash: "23d86641"
+source_hash: "ac8dd247"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ $G$, $B_r$'nin $V > 0$ olan noktalarının kümesi olsun. $G$ açıktır. Küç�
 Her iki çubuğu da yukarıda olan çift sarkaç bu önerme gereğince kararsızdır. Öbür iki denge noktasında Hesse matrisinin bir pozitif, bir negatif elemanı vardır ve sonuçların hiçbiri uygulanamaz. Kısım 4.3 onlara geri döner.
 
 ::: pitfall pit:sosc-converse (Teoremin söylemediği)
-Minimum kesin olmalıdır. $Q = \mathbb{R}$, $L = \frac12v^2$ ve $U = 0$ için her nokta bir yerel minimumdur. Ama hareketler $q = a + bt$'dir ve $b \ne 0$ ile her komşuluğu terk ederler. Demek ki hiçbir nokta kararlı değildir.
+Minimum kesin olmalıdır. $Q = \mathbb{R}$, $L = \frac12v^2$ ve $U = 0$ için her nokta bir yerel minimumdur. Ama hareketler $q = a + bt$'dir ve $b \ne 0$ ile her sınırlı komşuluğu terk ederler. Demek ki hiçbir nokta kararlı değildir.
 
 Karşıtı doğru değildir. $q \ne 0$ için $U(q) = e^{-1/q^2}\cos(1/q)$ ve $U(0) = 0$ olsun. Bu fonksiyon pürüzsüzdür ve $0$'a istediğiniz kadar yakında negatif değerler alır, dolayısıyla $0$ bir yerel minimum değildir. Yine de $0$ kararlıdır. $k \ge 1$ olmak üzere $a = 1/(2\pi k)$ ile $\pm a$ noktalarında potansiyelin değeri $h = e^{-1/a^2}$'dir ve bu noktalar arasında $\lvert U\rvert \le h$'dir. Bunların arasında, $h$'den küçük bir enerjiyle başlayan bir hareket hiçbir zaman $\pm a$'ya ulaşmaz ve $\frac12v^2 = E - U(q) < 2h$'dir. $k$ büyüdükçe hem $a$ hem $h$, $0$'a yakınsar.
 :::

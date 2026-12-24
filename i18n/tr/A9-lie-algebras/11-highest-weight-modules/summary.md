@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A9-lie-algebras/11-highest-weight-modules/summary.md
-source_hash: "c651ba93"
+source_hash: "6d866e9c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,15 +20,15 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $V_\mu$ | V modülünde mu'nün ağırlık uzayı | @sec:hwm-highest |
+| $V_\mu$ | $V$ modülünde $\mu$'nün ağırlık uzayı | @sec:hwm-highest |
 | $\mathfrak{n}^+$, $\mathfrak{n}^-$ | pozitif köklerin kök uzaylarının toplamı ve negatif köklerinkilerin toplamı | @sec:hwm-highest |
-| $\mu \leq \lambda$ | lambda - mu, basit köklerin bir toplamıdır | @sec:hwm-highest |
+| $\mu \leq \lambda$ | $\lambda - \mu$, basit köklerin bir toplamıdır | @sec:hwm-highest |
 | $\Lambda$ | ağırlık kafesi | @sec:hwm-weights |
-| $\omega_i$ | değeri alpha_i'nin eş kökü üzerinde 1, öteki basit köklerinkiler üzerinde 0 olan temel ağırlık | @sec:hwm-weights |
+| $\omega_i$ | değeri $\alpha_i$'nin eş kökü üzerinde 1, öteki basit köklerinkiler üzerinde 0 olan temel ağırlık | @sec:hwm-weights |
 | $\Lambda^+$ | baskın ağırlıkların kümesi | @sec:hwm-weights |
-| $M(\lambda)$, $v_\lambda$ | lambda'nın Verma modülü ve üreteci | @sec:hwm-verma |
+| $M(\lambda)$, $v_\lambda$ | $\lambda$'nın Verma modülü ve üreteci | @sec:hwm-verma |
 | $p(\gamma)$ | Kostant bölüntü fonksiyonu | @sec:hwm-verma |
-| $N(\lambda)$, $L(\lambda)$ | M(lambda)'nın en büyük has alt modülü ve indirgenemez bölüm modülü | @sec:hwm-verma |
-| $L(a, b)$ | rank ikide a omega_1 + b omega_2 ağırlığı için L(lambda) modülü | @sec:hwm-examples |
+| $N(\lambda)$, $L(\lambda)$ | $M(\lambda)$'nın en büyük has alt modülü ve indirgenemez bölüm modülü | @sec:hwm-verma |
+| $L(a, b)$ | rank ikide $a \omega_1 + b \omega_2$ ağırlığı için $L(\lambda)$ modülü | @sec:hwm-examples |
 | $\rho$ | pozitif köklerin toplamının yarısı | @sec:hwm-limits |
-| $\mu \preceq \lambda$ | lambda'dan aşağıya, mu'ye bir adımlar zinciri götürür | @sec:hwm-limits |
+| $\mu \preceq \lambda$ | $\lambda$'dan aşağıya, $\mu$'ye bir adımlar zinciri götürür | @sec:hwm-limits |

@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D1-discrete-mathematics/09-graphs/summary.md
-source_hash: "1786f035"
+source_hash: "e6925a03"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,17 +18,17 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $V(G)$ | bir G çizgesinin köşe kümesi | @sec:simple-graphs |
-| $E(G)$ | bir G çizgesinin ayrıt kümesi | @sec:simple-graphs |
-| $N(v)$ | bir v köşesinin komşuluğu, yani komşularının kümesi | @sec:simple-graphs |
+| $V(G)$ | bir $G$ çizgesinin köşe kümesi | @sec:simple-graphs |
+| $E(G)$ | bir $G$ çizgesinin ayrıt kümesi | @sec:simple-graphs |
+| $N(v)$ | bir $v$ köşesinin komşuluğu, yani komşularının kümesi | @sec:simple-graphs |
 | $\deg(v)$ | bir köşenin derecesi, yani onu içeren ayrıtların sayısı | @sec:simple-graphs |
-| $\delta(G)$ | bir G çizgesinin köşelerinin en küçük derecesi | @sec:simple-graphs |
-| $\Delta(G)$ | bir G çizgesinin köşelerinin en büyük derecesi | @sec:simple-graphs |
-| $K_n$ | n köşeli tam çizge | @sec:special-graphs |
-| $P_n$ | n köşeli yol çizgesi | @sec:special-graphs |
-| $C_n$ | n köşeli döngü çizgesi | @sec:special-graphs |
-| $K_{p,q}$ | tarafları p ve q köşeli olan tam iki parçalı çizge | @sec:special-graphs |
-| $Q_d$ | d boyutlu hiperküp, yani uzunluğu d olan ikili kelimelerin çizgesi | @sec:special-graphs |
-| $G[S]$ | G'nin bir S köşe kümesi tarafından üretilen alt çizgesi | @sec:subgraphs-complements |
-| $\overline{G}$ | bir G çizgesinin tümleyeni | @sec:subgraphs-complements |
+| $\delta(G)$ | bir $G$ çizgesinin köşelerinin en küçük derecesi | @sec:simple-graphs |
+| $\Delta(G)$ | bir $G$ çizgesinin köşelerinin en büyük derecesi | @sec:simple-graphs |
+| $K_n$ | $n$ köşeli tam çizge | @sec:special-graphs |
+| $P_n$ | $n$ köşeli yol çizgesi | @sec:special-graphs |
+| $C_n$ | $n$ köşeli döngü çizgesi | @sec:special-graphs |
+| $K_{p,q}$ | tarafları $p$ ve $q$ köşeli olan tam iki parçalı çizge | @sec:special-graphs |
+| $Q_d$ | $d$ boyutlu hiperküp, yani uzunluğu $d$ olan ikili kelimelerin çizgesi | @sec:special-graphs |
+| $G[S]$ | $G$'nin bir $S$ köşe kümesi tarafından üretilen alt çizgesi | @sec:subgraphs-complements |
+| $\overline{G}$ | bir $G$ çizgesinin tümleyeni | @sec:subgraphs-complements |
 | $G \cong H$ | iki çizge izomorftur | @sec:isomorphism |

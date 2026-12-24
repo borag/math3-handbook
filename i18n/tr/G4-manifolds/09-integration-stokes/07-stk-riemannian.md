@@ -1,7 +1,7 @@
 ---
 title: Riemann manifoldları üzerinde integral
 source: content/G4-manifolds/09-integration-stokes/07-stk-riemannian.md
-source_hash: "c1be3911"
+source_hash: "2add344c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Küresel haritada $r$ yarıçaplı kürenin indüklenmiş metriği $g = r^2 \, d
 
 ## Riemann hacim formu
 
-::: definition def:stk-riemannian-volume (Riemann hacim formu)
+::: definition def:stk-riemannian-volume (Riemann hacim formu) {lean="none: this library has orientations and volume forms, but not the Riemannian volume form"}
 $(M, g)$, $n \ge 1$ boyutlu yönlendirilmiş bir Riemann manifoldu olsun (@def:tlie-riemannian-metric). Her teğet uzayın her pozitif ortonormal tabanı için $dV_g(e_1, \dots, e_n) = 1$ olan $dV_g$ $n$-formuna $M$'nin **Riemann hacim formu** (Riemannian volume form) denir. $M$'nin hacmi $\operatorname{Vol}(M) = \int_M dV_g$'dir. Kompakt destekli bir $f$ fonksiyonunun integrali $\int_M f \, dV_g$'dir.
 :::
 
@@ -30,7 +30,7 @@ $\hat e_1, \hat e_2, \hat e_3$'ün ortonormal olduğu $\frac{1}{2} \operatorname
 
 $\mathbb{R}^n$ üzerinde diverjans, bir akışın hacmi nasıl değiştirdiğini ölçer: $\mathcal{L}_X \mathrm{vol} = (\operatorname{div} X) \, \mathrm{vol}$ (@prop:dfm-divergence-free). Bir Riemann manifoldu üzerinde bunu tanım olarak alırız.
 
-::: definition def:stk-divergence (Diverjans ve Laplace-Beltrami operatörü)
+::: definition def:stk-divergence (Diverjans ve Laplace-Beltrami operatörü) {lean="none: the definition uses the Lie derivative, which this library has not defined yet"}
 $(M, g)$ yönlendirilmiş bir Riemann manifoldu ve $X$, $M$ üzerinde bir vektör alanı olsun. Şu koşulu sağlayan $\operatorname{div} X$ fonksiyonuna $X$'in **Riemann manifoldu üzerinde diverjans**ı (divergence on a Riemannian manifold) denir:
 $$ \mathcal{L}_X dV_g = (\operatorname{div} X) \, dV_g . $$ {#eq:stk-divergence}
 Bir $f$ fonksiyonunu $\Delta f = \operatorname{div}(\operatorname{grad} f)$ fonksiyonuna götüren operatöre **Laplace-Beltrami operatörü** (Laplace-Beltrami operator) denir.
@@ -40,7 +40,7 @@ Cartan formülü (@thm:dfm-cartan) gereğince $\mathcal{L}_X dV_g = d(i_X dV_g) 
 $$ \operatorname{div} X = \frac{1}{\sqrt{g}} \sum_{i} \frac{\partial (\sqrt{g} X^i)}{\partial x^i} , \qquad \Delta f = \frac{1}{\sqrt{g}} \sum_{i, j} \frac{\partial}{\partial x^i} \Big( \sqrt{g} \, g^{ij} \frac{\partial f}{\partial x^j} \Big) . $$ {#eq:stk-divergence-chart}
 $\mathbb{R}^n$ üzerinde bunlar, N2'deki diverjans ve [[laplacian|Laplace operatörü]] ile aynıdır. Formüller yönlendirmeyi kullanmaz, bu yüzden diverjans ve $\Delta$ her Riemann manifoldu üzerinde tanımlıdır.
 
-::: theorem thm:stk-divergence (Riemann manifoldu üzerinde diverjans teoremi)
+::: theorem thm:stk-divergence (Riemann manifoldu üzerinde diverjans teoremi) {lean="none: the proof needs the Stokes theorem on manifolds, which Mathlib does not have"}
 $(M, g)$ sınırı olan, kompakt, yönlendirilmiş bir Riemann manifoldu olsun. $\partial M$ üzerinde indüklenmiş metrik, sınır yönlendirmesi ve dış birim normal $N$ olsun. $M$ üzerindeki her $X$ vektör alanı için
 $$ \int_M (\operatorname{div} X) \, dV_g = \int_{\partial M} \langle X, N \rangle \, dV_{\partial M} . $$ {#eq:stk-divergence-theorem}
 :::
@@ -63,7 +63,7 @@ Alan kalota kenarından girer ve orada sıkışır, çünkü $z > 0$ olan yerde 
 
 ## Green özdeşlikleri
 
-::: proposition prop:stk-green-identities (Green özdeşlikleri)
+::: proposition prop:stk-green-identities (Green özdeşlikleri) {lean="none: the proof needs the Stokes theorem on manifolds, which Mathlib does not have"}
 $(M, g)$ sınırı olan, kompakt, yönlendirilmiş bir Riemann manifoldu olsun; $\partial M$ üzerinde dış birim normal $N$ ve pürüzsüz $f$, $h$ fonksiyonları verilsin. O zaman
 $$ \int_M \big( f \, \Delta h + \langle \operatorname{grad} f, \operatorname{grad} h \rangle \big) \, dV_g = \int_{\partial M} f \, \langle \operatorname{grad} h, N \rangle \, dV_{\partial M} , $$ {#eq:stk-green-first}
 $$ \int_M (f \, \Delta h - h \, \Delta f) \, dV_g = \int_{\partial M} \big( f \, \langle \operatorname{grad} h, N \rangle - h \, \langle \operatorname{grad} f, N \rangle \big) \, dV_{\partial M} . $$

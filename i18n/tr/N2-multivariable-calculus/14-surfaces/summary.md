@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N2-multivariable-calculus/14-surfaces/summary.md
-source_hash: "bca66f84"
+source_hash: "96a4b311"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,5 +19,5 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $dS$ | bir yüzeyin alan elemanı, r_u x r_v uzunluğu çarpı du dv | @sec:surf-area |
-| $d\mathbf{S}$ | yönlendirilmiş bir yüzeyin vektörel alan elemanı, (r_u x r_v) du dv, n dS'ye eşit | @sec:surf-flux |
+| $dS$ | bir yüzeyin alan elemanı, $\mathbf{r}_u \times \mathbf{r}_v$ uzunluğu çarpı $du \, dv$ | @sec:surf-area |
+| $d\mathbf{S}$ | yönlendirilmiş bir yüzeyin vektörel alan elemanı, $(\mathbf{r}_u \times \mathbf{r}_v) \, du \, dv$, $\mathbf{n} \, dS$'ye eşit | @sec:surf-flux |

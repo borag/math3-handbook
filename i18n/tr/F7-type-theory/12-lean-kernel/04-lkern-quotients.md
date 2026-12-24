@@ -1,7 +1,7 @@
 ---
 title: "Çekirdekte bölüm tipleri"
 source: content/F7-type-theory/12-lean-kernel/04-lkern-quotients.md
-source_hash: "7564337d"
+source_hash: "57faaaa9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Lean'de bölüm tiplerinin dört sabiti. `Quot` ve `Quot.mk` tipi ve elemanları
 
 Yalnızca ifade ettiğimiz aşağıdaki teorem, `Quot.sound` aksiyomunun güvenli olmasının nedenidir.
 
-::: theorem thm:lkern-quot-sound (Quot.sound'un sağlamlığı)
+::: theorem thm:lkern-quot-sound (Quot.sound'un sağlamlığı) {lean="none: the set model of Lean is not defined in Lean"}
 Her tipi, Carneiro'nun tezindeki Lean 3 modelinde olduğu gibi [@carneiro2019] bir küme olarak yorumlayın. $\mathrm{Quot}\,r$, $r$'yi içeren en küçük denklik bağıntısının sınıflarından oluşan küme olsun, $\mathrm{Quot.mk}\,r\,a$, $a$'nın sınıfı olsun ve $\mathrm{Quot.lift}\,f\,h$, $a$'nın sınıfını $f\,a$'ya göndersin. O zaman @def:lkern-quot içindeki dört sabit kendi tiplerine sahiptir, @eq:lkern-quot-iota kuralları eşitlik olarak geçerlidir ve `Quot.sound` doğrudur. Dolayısıyla `Quot.sound` ile Lean, onsuz Lean bu modelde tutarlıysa tutarlıdır.
 :::
 

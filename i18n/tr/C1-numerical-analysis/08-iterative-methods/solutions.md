@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/C1-numerical-analysis/08-iterative-methods/solutions.md
-source_hash: "30b11525"
+source_hash: "f1219e10"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ $A = (1 - a) I + a J$, burada $J$ birlerden oluşan matristir ve özdeğerleri 3
 ::: solution exr:itm-jacobi-digits
 1. Jacobi: $13.8 / (1 - \cos(\pi/100)) \approx 28\,000$ adım. Gauss-Seidel: yaklaşık $14\,000$. En iyi SOR: yaklaşık $220$.
 2. $\kappa \approx 4052$, bu yüzden $\frac{1}{2} \sqrt{4052} \ln(2 \cdot 10^{6}) \approx 462$ adım. Gözlenen sayı bunun yaklaşık üçte biridir.
-3. $n = 9801$ için: Jacobi yaklaşık $1.6 \cdot 10^{9}$ flop, Gauss-Seidel $8 \cdot 10^{8}$, SOR $1.7 \cdot 10^{7}$, eşlenik gradyan yöntemi sınıra göre $7 \cdot 10^{7}$, gözlenen sayıyla yaklaşık $2.5 \cdot 10^{7}$. SOR ve eşlenik gradyan yönteminin maliyeti Gauss-Seidel'inkinin yaklaşık ellide biridir.
+3. $n = 9801$ için: Jacobi yaklaşık $1.6 \cdot 10^{9}$ flop, Gauss-Seidel $8 \cdot 10^{8}$, SOR $1.7 \cdot 10^{7}$, eşlenik gradyan yöntemi sınıra göre $7 \cdot 10^{7}$, gözlenen sayıyla yaklaşık $2.5 \cdot 10^{7}$. SOR'un maliyeti Gauss-Seidel'inkinin yaklaşık ellide biridir, eşlenik gradyan yöntemininki ise gözlenen sayıyla yaklaşık otuzda biridir.
 :::
 
 ::: solution exr:itm-cg-monotone

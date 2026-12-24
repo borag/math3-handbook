@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N7-functional-analysis/04-hahn-banach/summary.md
-source_hash: "ae56804f"
+source_hash: "12532c82"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,6 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $p_C$ | bir C kümesinin Minkowski fonksiyoneli, p_C(x) = x ∈ tC olan t > 0'ların infimumu | @sec:hahn-minkowski |
-| $X^{**}$ | bir X normlu uzayının ikinci duali, dualinin duali | @sec:hahn-bidual |
-| $J$ | bir X normlu uzayından ikinci dualine kanonik gömme, (Jx)(f) = f(x) | @sec:hahn-bidual |
+| $p_C$ | bir $C$ kümesinin Minkowski fonksiyoneli, $p_C(x) = \inf \{ t > 0 : x \in tC \}$ | @sec:hahn-minkowski |
+| $X^{**}$ | bir $X$ normlu uzayının ikinci duali, dualinin duali | @sec:hahn-bidual |
+| $J$ | bir $X$ normlu uzayından ikinci dualine kanonik gömme, $(Jx)(f) = f(x)$ | @sec:hahn-bidual |

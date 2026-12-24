@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/P1-probability/03-random-variables/summary.md
-source_hash: "e4dd9896"
+source_hash: "9f59d4b9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,9 +21,9 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\mu_X$ | X rastgele değişkeninin dağılımı, Borel kümeleri üzerindeki B ↦ P(X ∈ B) olasılığı | @sec:rv-distributions |
-| $X \sim \mu$ | X rastgele değişkeninin dağılımı μ'dür | @sec:rv-distributions |
-| $F_X(x)$ | X'in dağılım fonksiyonu, x ↦ P(X ≤ x) fonksiyonu | @sec:rv-distribution-functions |
-| $p_X(x)$ | X'in olasılık kütle fonksiyonu, x ↦ P(X = x) fonksiyonu | @sec:rv-discrete |
-| $f_X(x)$ | X'in bir yoğunluğu | @sec:rv-densities |
-| $F_X^{-1}(u)$ | X'in kantil fonksiyonu, (0, 1) üzerinde u ↦ inf {x : F_X(x) ≥ u} fonksiyonu | @sec:rv-quantiles |
+| $\mu_X$ | $X$ rastgele değişkeninin dağılımı, Borel kümeleri üzerindeki $B \mapsto \mathbb{P}(X \in B)$ olasılığı | @sec:rv-distributions |
+| $X \sim \mu$ | $X$ rastgele değişkeninin dağılımı $\mu$'dür | @sec:rv-distributions |
+| $F_X(x)$ | $X$'in dağılım fonksiyonu, $x \mapsto \mathbb{P}(X \le x)$ fonksiyonu | @sec:rv-distribution-functions |
+| $p_X(x)$ | $X$'in olasılık kütle fonksiyonu, $x \mapsto \mathbb{P}(X = x)$ fonksiyonu | @sec:rv-discrete |
+| $f_X(x)$ | $X$'in bir yoğunluğu | @sec:rv-densities |
+| $F_X^{-1}(u)$ | $X$'in kantil fonksiyonu, $(0, 1)$ üzerinde $u \mapsto \inf \{ x : F_X(x) \ge u \}$ fonksiyonu | @sec:rv-quantiles |

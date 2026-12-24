@@ -1,7 +1,7 @@
 ---
 title: Sonlu bir cismin cebirsel kapanışı
 source: content/A5-galois-theory/12-infinite-galois/01-igal-closure-fp.md
-source_hash: "4b3d2155"
+source_hash: "d94bf7d0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $K_1 = \mathbb{F}_p$ olsun. $n \geq 2$ için $K_n$, $K_{n-1}$ üzerinde $x^{p^{n
 
 $K_1 \subseteq K_2 \subseteq \cdots$ cisimleri bir zincir oluşturur. Birleşimleri $\Omega$ bir cisimdir: iki eleman ortak bir $K_n$ içinde yer alır ve toplamları, çarpımları ve bölümleri orada hesaplanır.
 
-::: proposition prop:igal-closure-fp (Sonlu bir cismin cebirsel kapanışı)
+::: proposition prop:igal-closure-fp (Sonlu bir cismin cebirsel kapanışı) {lean="none: the statement is about the union of a chosen tower of finite fields, which is left to a later pass"}
 $\Omega = \bigcup_n K_n$ yukarıdaki gibi olsun.
 
 1. Her $d \geq 1$ için $\Omega$'nın $p^d$ elemanlı tek bir alt cismi vardır: $\{a \in \Omega : a^{p^d} = a\}$ kümesi. Ona $\mathbb{F}_{p^d}$ deyin.
@@ -123,7 +123,7 @@ Uyumlu bir aile, $a_n \in \mathbb{Z}/n$ olan ve $m \mid n$ olduğunda her zaman 
 
 $k$ tam sayısı $(k \bmod n)_n$ ailesini verir ve farklı tam sayılar farklı aileler verir, dolayısıyla $\mathbb{Z} \subseteq \widehat{\mathbb{Z}}$. @sec:igal-limits kısmı, $\widehat{\mathbb{Z}}$'nin çok daha fazla elemanı olduğunu gösterir.
 
-::: theorem thm:igal-galois-fp (Sonlu bir cismin cebirsel kapanışının Galois grubu)
+::: theorem thm:igal-galois-fp (Sonlu bir cismin cebirsel kapanışının Galois grubu) {lean="none: Mathlib has no isomorphism from the Galois group of the algebraic closure of a finite field to the profinite integers"}
 $\sigma \mapsto (a_n(\sigma))_{n \geq 1}$ dönüşümü şu grup izomorfizmasıdır:
 $$ \operatorname{Aut}(\overline{\mathbb{F}}_p/\mathbb{F}_p) \to \widehat{\mathbb{Z}} , $$
 burada sağ taraftaki işlem toplamadır. Bu dönüşüm $\operatorname{Fr}^k$'yi $k$ tam sayısının ailesine gönderir.

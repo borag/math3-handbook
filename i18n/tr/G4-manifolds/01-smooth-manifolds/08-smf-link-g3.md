@@ -1,7 +1,7 @@
 ---
 title: Regüler yüzeyler manifolddur
 source: content/G4-manifolds/01-smooth-manifolds/08-smf-link-g3.md
-source_hash: "af005599"
+source_hash: "ba2cc6fe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ G3'ü okuyanlar pürüzsüz yüzeylerle daha önce $\mathbb{R}^3$'ün alt kümel
 
 G3, bir [[regular-surface|regüler yüzey]] $S \subseteq \mathbb{R}^3$ kavramını yerel parametrizasyonlarla tanımladı (@def:rsf-regular-surface). Her $\mathbf{p} \in S$ noktası, $\mathbb{R}^2$'nin açık bir $U$ kümesi üzerinde tanımlı, pürüzsüz bir $\mathbf{x} \colon U \to S$ dönüşümünün görüntüsünde yer alır. Bu dönüşüm, $S$'nin açık bir $\mathbf{x}(U)$ kümesi üzerine bir homeomorfizmadır. $\mathbf{x}$'in diferansiyeli her noktada birebirdir (@def:rsf-parametrization).
 
-::: proposition prop:smf-regular-surface (Regüler yüzeyler pürüzsüz manifolddur)
+::: proposition prop:smf-regular-surface (Regüler yüzeyler pürüzsüz manifolddur) {lean="none: this library has not stated it yet"}
 $S$ bir regüler yüzey olsun. $\mathbf{x} \colon U \to S$ parametrizasyonları için $\big( \mathbf{x}(U), \mathbf{x}^{-1} \big)$ ikilileri, $S$'nin bir pürüzsüz atlasını oluşturur. Dolayısıyla $S$ pürüzsüz bir $2$-manifolddur.
 :::
 

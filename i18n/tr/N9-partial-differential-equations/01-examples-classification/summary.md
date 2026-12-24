@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N9-partial-differential-equations/01-examples-classification/summary.md
-source_hash: "8d79ad32"
+source_hash: "d04962a6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,12 +19,12 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $D^\alpha u$ | u'nun alfa çoklu indisli kısmi türevi | @sec:pcl-opening |
+| $D^\alpha u$ | $u$'nun $\alpha$ çoklu indisli kısmi türevi | @sec:pcl-opening |
 | $\nu$ | bir sınırın dışa doğru birim normali ya da bir yüzeyin birim normali | @sec:pcl-models |
-| $Q$ | 2 mertebeli terimlerin a p^2 + 2b pq + c q^2 kuadratik formu | @sec:pcl-two-variables |
+| $Q$ | 2 mertebeli terimlerin $a p^2 + 2b\, pq + c q^2$ kuadratik formu | @sec:pcl-two-variables |
 | $\sigma(x, \xi)$ | bir doğrusal operatörün baş sembolü | @sec:pcl-principal-symbol |
 | $n_+$ | 2 mertebeli bir baş sembolün matrisinin, katlılıkla sayılan pozitif özdeğerlerinin sayısı | @sec:pcl-principal-symbol |
 | $n_-$ | 2 mertebeli bir baş sembolün matrisinin, katlılıkla sayılan negatif özdeğerlerinin sayısı | @sec:pcl-principal-symbol |
 | $n_0$ | 2 mertebeli bir baş sembolün matrisinin 0 özdeğerinin katlılığı | @sec:pcl-principal-symbol |
-| $P_r$ | 0 merkezli r yarıçaplı polidisk | @sec:pcl-kovalevskaya |
-| $\lVert v \rVert_r$ | v'nin bileşenlerinin P_r üzerindeki büyüklüklerinin en büyüğü | @sec:pcl-kovalevskaya |
+| $P_r$ | 0 merkezli $r$ yarıçaplı polidisk | @sec:pcl-kovalevskaya |
+| $\lVert v \rVert_r$ | $v$'nin bileşenlerinin $P_r$ üzerindeki büyüklüklerinin en büyüğü | @sec:pcl-kovalevskaya |

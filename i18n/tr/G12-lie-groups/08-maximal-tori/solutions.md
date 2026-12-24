@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G12-lie-groups/08-maximal-tori/solutions.md
-source_hash: "debb11f5"
+source_hash: "2d4f2d34"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Koordinatları devir boyunca numaralayın. @ex:mtor-shift örneğindeki gibi, $k
 :::
 
 ::: solution exr:mtor-diag-i
-$A = d(\frac\pi2)$ ve $A^{-1} = d(-\frac\pi2)$'dir. @eq:mtor-j gereğince $g = J$ uygundur. Öteki çözümler $JT$'nin elemanlarıdır, çünkü $T$, $A$'nın $SU(2)$'deki merkezleyenidir.
+$A = d(\frac\pi2)$ ve $A^{-1} = d(-\frac\pi2)$'dir. @eq:mtor-j gereğince $g = J$ uygundur. Bütün çözümler $JT$'nin elemanlarıdır, çünkü $T$, $A$'nın $SU(2)$'deki merkezleyenidir.
 :::
 
 ::: solution exr:mtor-product-rank

@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/G1-topology/01-spaces-and-bases/summary.md
-source_hash: "ba023535"
+source_hash: "d910d490"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,8 +18,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\mathcal{T}$ | bir X kümesi üzerindeki topoloji, açık kümelerinin ailesi | @sec:tsp-axioms |
-| $\overline{A}$ | bir topolojik uzayın A kümesinin kapanışı | @sec:tsp-closed |
-| $\operatorname{int} A$ | bir topolojik uzayın A kümesinin içi | @sec:tsp-closed |
-| $\partial A$ | bir topolojik uzayın A kümesinin sınırı | @sec:tsp-closed |
-| $\mathbb{R}_{\ell}$ | Sorgenfrey doğrusu, [a, b) yarı açık aralıklarını taban olarak alan gerçek doğru | @sec:tsp-bases |
+| $\mathcal{T}$ | bir $X$ kümesi üzerindeki topoloji, açık kümelerinin ailesi | @sec:tsp-axioms |
+| $\overline{A}$ | bir topolojik uzayın $A$ kümesinin kapanışı | @sec:tsp-closed |
+| $\operatorname{int} A$ | bir topolojik uzayın $A$ kümesinin içi | @sec:tsp-closed |
+| $\partial A$ | bir topolojik uzayın $A$ kümesinin sınırı | @sec:tsp-closed |
+| $\mathbb{R}_{\ell}$ | Sorgenfrey doğrusu, $[a, b)$ yarı açık aralıklarını taban olarak alan gerçek doğru | @sec:tsp-bases |

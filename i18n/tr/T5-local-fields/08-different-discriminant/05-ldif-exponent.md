@@ -1,7 +1,7 @@
 ---
 title: "Hangi üsler olabilir?"
 source: content/T5-local-fields/08-different-discriminant/05-ldif-exponent.md
-source_hash: "e4a81bf0"
+source_hash: "53bd1f88"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Euler karakteristiği ve Gauss-Bonnet
 source: content/G4-manifolds/10-de-rham/08-drc-link-g3.md
-source_hash: "c1d1758c"
+source_hash: "912fe1a8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ G3, kompakt bir yüzeyin Euler karakteristiğini bir üçgenleme için $V - E + 
 
 ## İki Euler karakteristiği {#sec:drc-link-g3-euler link=G3}
 
-::: proposition prop:drc-euler (İki Euler karakteristiği aynıdır)
+::: proposition prop:drc-euler (İki Euler karakteristiği aynıdır) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 $S$, $V$ köşesi, $E$ ayrıtı ve $F$ yüzü olan bir $\mathcal{T}$ üçgenlemesi verilmiş kompakt bir yüzey olsun. O zaman şu eşitlik geçerlidir:
 $$ V - E + F = b_0(S) - b_1(S) + b_2(S) = \chi(S) . $$ {#eq:drc-euler}
 :::

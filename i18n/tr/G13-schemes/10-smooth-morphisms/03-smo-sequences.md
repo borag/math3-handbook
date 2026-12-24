@@ -1,7 +1,7 @@
 ---
 title: "İki tam dizi"
 source: content/G13-schemes/10-smooth-morphisms/03-smo-sequences.md
-source_hash: "58075530"
+source_hash: "28106aab"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ olur. Demek ki $D$, $b \in J$ için $D(b) = b$ olan bir $B \to J/J^2$ $A$-türet
 
 Birinci türden çekirdek sivri noktalı eğrinin kendisi üzerinde görülür. $\Omega_{B/k}$'de şunu ele alın:
 $$ \omega = 3y\,dx - 2x\,dy, \qquad y\,\omega = 3x^3dx - x(2y\,dy) = 3x^3dx - 3x^3dx = 0 . $$ {#eq:smo-torsion}
-Yine de $\omega \neq 0$'dır. Aksi hâlde bir $c \in B$ için $(3y, -2x) = c\,(-3x^2, 2y)$ olurdu. $k[t]$'de bu $c = -1/t$'yi verir: $k$'de $2 \neq 0$ ise ikinci bileşenden, $2 = 0$ ise birinciden. Ama $-1/t \notin B$'dir. Demek ki $B$ bir tamlık bölgesi olduğu hâlde $\Omega_{B/k}$'nin bir burulma elemanı vardır. $k(t) \otimes \Omega_{B/k}$'ye giden dönüşüm onu sıfırlar.
+Yine de $\omega \neq 0$'dır. Aksi hâlde bir $c \in B$ için $(3y, -2x) = c\,(-3x^2, 2y)$ olurdu. $k(t)$'de bu $c = -1/t$'yi verir: $k$'de $2 \neq 0$ ise ikinci bileşenden, $2 = 0$ ise birinciden. Ama $-1/t \notin B$'dir. Demek ki $B$ bir tamlık bölgesi olduğu hâlde $\Omega_{B/k}$'nin bir burulma elemanı vardır. $k(t) \otimes \Omega_{B/k}$'ye giden dönüşüm onu sıfırlar.
 
 ## Yerelleştirme ve taban değişimi
 

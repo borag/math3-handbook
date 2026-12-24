@@ -1,7 +1,7 @@
 ---
 title: Etkiler ve homojen uzaylar
 source: content/G4-manifolds/12-lie-groups/06-lgp-actions.md
-source_hash: "41dc8f4e"
+source_hash: "88c4e09f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $G \cdot x$ yörüngesi ve $G_x$ sabitleyeni, altta yatan grup etkisinin yörün
 4. Bir Lie grubu kendi üzerinde sol ötelemelerle ve $C_g$ eşlemeleriyle etki eder.
 5. $S^1$, $S^3 \subset \mathbb{C}^2$ üzerinde $\lambda \cdot (z_1, z_2) = (\lambda z_1, \lambda z_2)$ ile etki eder. Yörüngeler, @prop:sie-hopf-map içindeki Hopf dönüşümünün çemberleridir ve bütün sabitleyenler aşikârdır.
 
-::: proposition prop:lgp-sphere-quotient (Bölüm olarak küre)
+::: proposition prop:lgp-sphere-quotient (Bölüm olarak küre) {lean="none: this library has not stated it yet"}
 $\pi \colon SO(3) \to S^2$, $\pi(A) = A e_3$ dönüşümü örten bir batırmadır ve $A$'dan geçen lifi $A \, SO(2)$ yan kümesidir. Burada $SO(2)$, $z$ ekseni etrafındaki dönmelerin grubudur.
 :::
 
@@ -40,7 +40,7 @@ Bu örüntü her geçişli etki için geçerlidir.
 Bir $G$ Lie grubunun **pürüzsüz homojen uzay**ı (smooth homogeneous space), $G$'nin geçişli bir pürüzsüz etkisi olan bir $M$ manifoldudur. Bu, @def:erl-homogeneous-space anlamında bir homojen uzaydır ve pürüzsüzlük eklenmiştir.
 :::
 
-::: theorem thm:lgp-homogeneous (Homojen uzaylar bölümlerdir)
+::: theorem thm:lgp-homogeneous (Homojen uzaylar bölümlerdir) {lean="none: the proof needs the closed subgroup theorem, which Mathlib does not have"}
 $G$, $M$ üzerinde pürüzsüz ve geçişli etki etsin, $x \in M$ olsun ve $H = G_x$ olsun.
 
 1. $H$, $G$'nin kapalı bir alt grubudur, dolayısıyla bir Lie grubudur.

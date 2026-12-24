@@ -1,7 +1,7 @@
 ---
 title: Genel polinom
 source: content/A5-galois-theory/09-quintic/01-quin-general.md
-source_hash: "65db68f5"
+source_hash: "fda89988"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Genel kübik. Solda: $E = K(e_1, e_2, e_3)$ üzerinde $F = K(t_1, t_2, t_3)$ cis
 
 Her $\pi \in S_n$ belirsizleri permüte eder ve böylece $K[t_1, \dots, t_n]$ halkasının $K$ üzerinde bir halka otomorfizmasını verir. Bu otomorfizma, $\pi(p/q) = \pi(p)/\pi(q)$ kuralıyla kesirler cismine genişletilir. Böylece $S_n$, $F$ üzerinde, $K$'yi sabit bırakan otomorfizmalarla etki eder ve bunların her biri her $e_i$'yi sabit bırakır. $\pi \neq 1$ ise $\pi$'nin otomorfizması bir $t_i$'yi yerinden oynatır, bu yüzden etki sadıktır.
 
-::: theorem thm:quin-general-group (Genel polinomun grubu)
+::: theorem thm:quin-general-group (Genel polinomun grubu) {lean="none: Mathlib does not compute the Galois group of the general polynomial over the field of symmetric functions, and the computation is left to a later pass"}
 $K$ bir cisim, $F = K(t_1, \dots, t_n)$ ve $E = K(e_1, \dots, e_n)$ olsun. O zaman:
 
 1. $F$, $f = \prod_i (x - t_i)$ polinomunun $E$ üzerindeki bir parçalanma cismidir;

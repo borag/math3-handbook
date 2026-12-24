@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/A10-homological-algebra/03-resolutions/solutions.md
-source_hash: "e6c34d90"
+source_hash: "a719c0c4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -133,7 +133,7 @@ $\mathcal{F} \mapsto \mathcal{F}(U_x) = \mathcal{F}_x$ funktörü iki yandan tam
 ::: solution exr:resl-finitistic
 1. $M$, $\operatorname{pd} M < \infty$ olan sonlu üreteçli bir modül olsun ve sonlu ranklı serbest modüllerle bir $P$ çözülümü alın. $n \geq 1$ olan bir $\Omega_n$ syzygy'si projektiftir ve sonlu üreteçlidir, dolayısıyla serbesttir (@prop:jrad-local-free). @exr:resl-truncated-hull gereğince sonlu ranklı serbest modüller injektiftir. Demek ki $0 \to \Omega_n \to P_{n-1} \to \Omega_{n-1} \to 0$ parçalanır ve $\Omega_{n-1}$ projektiftir. Azalan tümevarımla $M = \Omega_0$ projektiftir.
 2. $R$'nin sütunları, boyutu $1$ olan $P_1 = Re_{11}$ ve boyutu $2$ olan $P_2 = Re_{22}$ projektif modülleridir. O zaman $P_1$ basittir, $\operatorname{rad} P_2 \cong P_1$'dir ve $S = P_2/\operatorname{rad} P_2$ ikinci basit modüldür. $M$ sonlu üreteçli olsun. O zaman $M/\operatorname{rad} M$, $P_1$ ve $S$'nin kopyalarının bir toplamıdır. $P$ modülü $P_1$ ve $P_2$'nin kopyalarının bir toplamı olmak üzere, onu $f\colon P \to M$'ye kaldırın. Nakayama lemması gereğince (@thm:jrad-nakayama) örtendir ve çekirdeği $\operatorname{rad} P$'dedir. Bu, basit $P_1$ modülünün kopyalarının bir toplamıdır, dolayısıyla çekirdek de öyledir ve projektiftir. Buradan $\operatorname{pd} M \leq 1$ çıkar. $S$ modülü projektif değildir: öyle olsaydı $P_2 \cong S \oplus P_1$ ve $\operatorname{rad} P_2 = 0$ olurdu. Demek ki $\operatorname{pd} S = 1$'dir.
-3. Madde 1'in ispatı kendi üzerinde injektif olan her $R$ için, madde 2'ninki bütün $\operatorname{pd} M$'ler için ortak bir sınırı olan her $R$ için geçerlidir. Ayrıca değişmeli cebirleri, $(\operatorname{rad} R)^3 = 0$ olan cebirleri ve tek terimli cebirleri bulmayı bekleyin. Cummings bu sınıfları listeler ve sorunun genel olarak açık olduğunu söyler [@cummings2024].
+3. Madde 1'in ispatı kendi üzerinde injektif olan her $R$ için, madde 2'ninki bütün $\operatorname{pd} M$'ler için ortak bir sınırı olan her $R$ için geçerlidir. Ayrıca değişmeli cebirleri, $(\operatorname{rad} R)^3 = 0$ olan cebirleri ve tek terimli cebirleri bulmayı bekleyin. Cummings bu sınıfları listeler ve sorunun genel olarak çözülmemiş olduğunu söyler [@cummings2024]. OpenAI'ın 23 Eylül 2026 tarihli bir ön baskısı, $\mathbb{C}$ üzerinde, yanıtın hayır olduğu bir cebir verdiğini öne sürüyor [@openai2026v]. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu yanıt onu kullanmaz.
 :::
 
 ::: solution exr:resl-perfect

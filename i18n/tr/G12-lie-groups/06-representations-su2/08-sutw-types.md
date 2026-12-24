@@ -1,7 +1,7 @@
 ---
 title: "Gerçek ve kuaterniyonik temsiller"
 source: content/G12-lie-groups/06-representations-su2/08-sutw-types.md
-source_hash: "7a768688"
+source_hash: "92a7f8a2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

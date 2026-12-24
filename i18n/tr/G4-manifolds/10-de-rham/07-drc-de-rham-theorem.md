@@ -1,7 +1,7 @@
 ---
 title: De Rham teoremi
 source: content/G4-manifolds/10-de-rham/07-drc-de-rham-theorem.md
-source_hash: "adbff1bd"
+source_hash: "05d5a28a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $M$, $n$ boyutlu bir manifold olsun. Boş olmayan her $U_{\alpha_1} \cap \dots \
 
 Her manifoldun bir iyi örtüsü vardır. Bir Riemann metriği seçin ve $M$'yi küçük, jeodezik olarak dışbükey yuvarlarla örtün. Bu tür yuvarların kesişimi yine jeodezik olarak dışbükeydir ve jeodezik olarak dışbükey bir açık küme $\mathbb{R}^n$'ye difeomorftur [@bott1982, Teorem 5.1]. Kompakt bir manifoldun sonlu bir iyi örtüsü vardır. Çemberin üç yaydan oluşan bir iyi örtüsü vardır ama iki yaydan oluşan yoktur, çünkü iki yay iki parçada kesişir.
 
-::: theorem thm:drc-de-rham (De Rham teoremi)
+::: theorem thm:drc-de-rham (De Rham teoremi) {lean="none: Mathlib has no de Rham cohomology"}
 Her $M$ manifoldu ve her $k$ için @eq:drc-de-rham-map de Rham dönüşümü bir izomorfizmadır. Bu dönüşüm @eq:drc-wedge kama çarpımını tekil kohomolojinin kup çarpımına götürür.
 :::
 
@@ -44,7 +44,7 @@ Mayer-Vietoris ile aynı tümevarım teoremin bir kısmını ispatlar. $M$'nin s
 
 @fig:drc-betti-table içindeki Betti sayıları yönlendirilebilir manifoldlar için simetriktir: $S^2$ için $1, 0, 1$, $T^2$ için $1, 2, 1$ ve $SO(3)$ için $1, 0, 0, 1$. Bunu kama çarpımı açıklar.
 
-::: proposition prop:drc-poincare-duality (Poincaré dualitesi)
+::: proposition prop:drc-poincare-duality (Poincaré dualitesi) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 $M$, sınırı olmayan, $n$ boyutlu, kompakt, bağlantılı ve yönlendirilmiş bir manifold olsun. O zaman şu eşleşme iyi tanımlıdır ve dejenere değildir:
 $$ H^k(M) \times H^{n-k}(M) \to \mathbb{R}, \qquad \big( [\omega], [\eta] \big) \mapsto \int_M \omega \wedge \eta $$ {#eq:drc-poincare-pairing}
 Dolayısıyla her $k$ için $b_k(M) = b_{n-k}(M)$ olur.

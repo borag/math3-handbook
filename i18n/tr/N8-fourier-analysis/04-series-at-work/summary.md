@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N8-fourier-analysis/04-series-at-work/summary.md
-source_hash: "8af29ba5"
+source_hash: "d568d774"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,6 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\mathcal{A}(z)$ | kapalı bir z eğrisinin işaretli alanı, x y' - y x' ifadesinin bir periyot üzerindeki integralinin yarısı | @sec:fwrk-isoperimetric |
-| $H_t$ | t anında çember üzerinde ısı çekirdeği, e^{-n^2 t} e^{i n theta}'ların bütün n'ler üzerinden toplamı | @sec:fwrk-heat-kernel |
-| $T_N$ | de la Vallée Poussin çekirdeği 2 F_{2N+1} - F_N | @sec:fwrk-nowhere |
+| $\mathcal{A}(z)$ | kapalı bir $z$ eğrisinin işaretli alanı, $x y' - y x'$ ifadesinin bir periyot üzerindeki integralinin yarısı | @sec:fwrk-isoperimetric |
+| $H_t$ | $t$ anında çember üzerinde ısı çekirdeği, $e^{-n^2 t} e^{i n \theta}$'ların bütün $n$'ler üzerinden toplamı | @sec:fwrk-heat-kernel |
+| $T_N$ | de la Vallée Poussin çekirdeği $2 F_{2N+1} - F_N$ | @sec:fwrk-nowhere |

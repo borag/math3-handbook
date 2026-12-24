@@ -1,7 +1,7 @@
 ---
 title: "Neler hâlâ ters gidebilir"
 source: content/F7-type-theory/12-lean-kernel/07-lkern-trust.md
-source_hash: "00c6b884"
+source_hash: "1f3f0a5c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Lean 4 deposunun 14484 numaralı sorununda Hulin, çekirdeğin bir `opaque` bild
 
 `implemented_by` özniteliği, derleyiciye bir fonksiyonun yerine başka bir fonksiyonu çalıştırmasını söyler. Çekirdek tanımı görür, derlenmiş kod ise çekirdeğin hiç karşılaştırmadığı öbür fonksiyonu çalıştırır. Bu durum bir ispat için yalnızca ispat derlenmiş kod çalıştırdığında önemlidir; `native_decide` böyle yapar.
 
-::: proposition prop:lkern-native-decide (`native_decide` bir aksiyom ekler)
+::: proposition prop:lkern-native-decide (`native_decide` bir aksiyom ekler) {lean="none: the statement is about the axioms that a tactic adds, which a statement in Lean cannot express"}
 Lean 4.36.0'da `c`, ifadesi $p$ olan, $p$ için bir `Decidable` örneği bulunan ve `native_decide` ile ispatlanan bir teorem olsun. Taktik `decide p` ifadesini derler, çalıştırır ve sonuç `true` ise `c._native.native_decide.ax_1_1 : decide p = true` aksiyomunu ekler, sonra $p$'yi bu aksiyoma uygulanan `of_decide_eq_true` ile ispatlar. Bu yüzden `#print axioms c` bu aksiyomu listeler.
 :::
 
@@ -46,7 +46,7 @@ Lean ile denetlenen bir ispatta güven katmanları; altta donanım, üstte ifade
 
 Son olarak kurallar yanlış olabilir: hatasız bir çekirdek de, tip teorisi `False` ifadesini ispatlıyorsa, onun bir ispatını kabul edebilir. Carneiro, Lean 3'ün tip teorisini eksiksiz biçimde ortaya koydu ve şunu ispatladı [@carneiro2019].
 
-::: theorem thm:lkern-carneiro (Lean'in tip teorisi, Carneiro'ya göre)
+::: theorem thm:lkern-carneiro (Lean'in tip teorisi, Carneiro'ya göre) {lean="none: the statement needs the set model of Lean and the undecidability of its definitional equality, which are long"}
 Lean 3'ün üç aksiyomlu tip teorisi için:
 
 1. $n$ tane erişilemez kardinalli ZFC, her $n$ için tutarlıysa Lean tutarlıdır (Sonuç 6.8);

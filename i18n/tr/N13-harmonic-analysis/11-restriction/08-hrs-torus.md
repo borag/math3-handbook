@@ -1,7 +1,7 @@
 ---
 title: "Bir çember üzerindeki tam sayı noktaları"
 source: content/N13-harmonic-analysis/11-restriction/08-hrs-torus.md
-source_hash: "0b9bb3ce"
+source_hash: "1ee08cf0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,13 +46,15 @@ Bunu görmek için $P$, çember üzerindeki katsayıları $\hat f(k)$ olan polin
 ## Açık olan
 
 ::: remark rem:hrs-conjectures (Bu bölümün ötesinde üç önerme) {lean="none: open statements or statements without proof here"}
-1. Birim küre için *kısıtlama sanısı*, $p < \frac{2n}{n+1}$ ve $\frac{n+1}{p'} \le \frac{n-1}{q}$ ise $\lVert \hat f \rVert_{L^q(\sigma)} \le C \lVert f \rVert_p$'nin geçerli olduğunu söyler. Bunlar Kısım 11.3'ün iki koşuludur. $n = 2$ için bu, @thm:hrs-plane teoremidir. $n \ge 3$ için çözülmemiştir. @eq:hrs-dual-bounds gereğince $q = 1$ durumu, her $s > \frac{2n}{n-1}$ için öyle bir $C$ sabiti olduğunu söyler ki
+1. Birim küre için *kısıtlama sanısı*, $p < \frac{2n}{n+1}$ ve $\frac{n+1}{p'} \le \frac{n-1}{q}$ ise $\lVert \hat f \rVert_{L^q(\sigma)} \le C \lVert f \rVert_p$'nin geçerli olduğunu söyler. Bunlar Kısım 11.3'ün iki koşuludur. $n = 2$ için bu, @thm:hrs-plane teoremidir. $n \ge 3$ için, Aralık 2026 itibarıyla, hakemli bir ispat bilinmemektedir. @eq:hrs-dual-bounds gereğince $q = 1$ durumu, her $s > \frac{2n}{n-1}$ için öyle bir $C$ sabiti olduğunu söyler ki
 $$ \lVert Eg \rVert_{L^s(\mathbb{R}^n)} \le C \, \lVert g \rVert_{L^\infty(\sigma)} \qquad (g \in L^\infty(\sigma)) . $$ {#eq:hrs-restriction-conjecture}
-$n = 3$ için bu, $s > 3$ aralığıdır. Kısım 11.4, $s \ge 4$ verir ve Guth bunu $s > 3.25$ için ispatladı [@guth2016]. Wang ve Wu'nun bir ön baskısı bunu $s > \frac{22}{7}$ için ispatlar [@wangwu2024].
-2. *Bochner-Riesz sanısı*, $a > \max(a(p), 0)$ ve $1 \le p \le \infty$ ise $B_1^a$'nın $n \ge 2$ olan $L^p(\mathbb{R}^n)$ üzerinde sınırlı olduğunu söyler. $n = 2$ için bunu Carleson ve Sjölin ispatladı [@carlesonsjolin1972]. $n \ge 3$ için çözülmemiştir.
+$n = 3$ için bu, $s > 3$ aralığıdır. Kısım 11.4, $s \ge 4$ verir ve Guth bunu $s > 3.25$ için ispatladı [@guth2016]. Wang ve Wu'nun bir ön baskısı bunu $s > \frac{22}{7}$ için ispatlar [@wangwu2024]. OpenAI'ın 24 Eylül 2026 tarihli bir ön baskısı, $n = 3$ için sanıyı $q = p < \frac32$ durumunda iddia eder ve bu, buradaki $s > 3$ aralığının tamamını içerir [@openai2026ag]. Ön baskının ana teoremi $q > p$ olan çiftleri ifade etmez ve bu bölüm onu kullanmaz.
+2. *Bochner-Riesz sanısı*, $a > \max(a(p), 0)$ ve $1 \le p \le \infty$ ise $B_1^a$'nın $n \ge 2$ olan $L^p(\mathbb{R}^n)$ üzerinde sınırlı olduğunu söyler. $n = 2$ için bunu Carleson ve Sjölin ispatladı [@carlesonsjolin1972]. $n \ge 3$ için, Aralık 2026 itibarıyla, hakemli bir ispat bilinmemektedir. OpenAI'ın 24 Eylül 2026 tarihli bir ön baskısı $n = 3$ için bir ispat iddia eder [@openai2026ah] ve bu bölüm onu kullanmaz.
 3. *Ayrıştırma* (decoupling), Bourgain ve Demeter'in bir teoremidir [@bourgaindemeter2015]. $S$ birim küre olsun ve onun $\delta$-komşuluğunu, çapı yaklaşık $\delta^{1/2}$ olan $\tau$ parçalarına ayırın. $\hat f$ bu komşulukta yaşasın ve $f_\tau$, $f$'nin dönüşümü $\tau$'da olan parçası olsun. O zaman $2 \le s \le \frac{2(n+1)}{n-1}$ ve her $\varepsilon > 0$ için
 $$ \lVert f \rVert_s \le C_\varepsilon \, \delta^{-\varepsilon} \, \Big( \sum_\tau \lVert f_\tau \rVert_s^2 \Big)^{1/2} . $$ {#eq:hrs-decoupling}
 :::
+
+OpenAI'ın 25 Ekim 2026 tarihli bir ön baskısı, her $n \ge 2$ için Bochner-Riesz sanısının bir ispatını iddia eder [@openai2026aj]. Ayrıca, $\frac{n+1}{p'} = \frac{n-1}{q}$ olan çiftler dışında, her $n \ge 2$ için kısıtlama sanısının bir ispatını iddia eder. Bu, @eq:hrs-restriction-conjecture eşitsizliğini içerir. Ön baskı yazım sırasında hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz.
 
 @eq:hrs-decoupling içinde $s$'nin üst sınırı Stein ve Tomas'ın üssüdür. Hem kısıtlama sanısının hem de Bochner-Riesz sanısının, her yönde bir doğru parçası içeren ince kümeler için sonuçları vardır. Bölüm 12 bunu açıklar.
 

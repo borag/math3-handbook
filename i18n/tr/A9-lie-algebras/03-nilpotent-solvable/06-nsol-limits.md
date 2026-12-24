@@ -1,7 +1,7 @@
 ---
 title: "Teoremlerin durduğu yer"
 source: content/A9-lie-algebras/03-nilpotent-solvable/06-nsol-limits.md
-source_hash: "c2b920e0"
+source_hash: "8b67ea29"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $y$'nin $0, 1, \dots, p - 1$ özdeğerleri $k$'nin birbirinden farklı elemanlar
 
 `CommonEigenvectorsMod` Go fonksiyonu $p = 2, 3, 5, 7$ için $\mathbb{F}_p^p$'nin bütün doğrularını dener. $y$'nin $p$ tane özdoğrusunu, $x$'in yalnız bir özdoğrusunu bulur, ortak olan hiçbir özdoğru bulmaz.
 
-$\mathbb{R}$ üzerinde özdeğerler var olmayabilir. Şu dönmeler
+$\mathbb{R}$ üzerinde özdeğerler var olmayabilir. $J$ çeyrek dönüşünün gerçek katları
 
 $$
 L = \mathbb{R} J, \qquad J = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix},

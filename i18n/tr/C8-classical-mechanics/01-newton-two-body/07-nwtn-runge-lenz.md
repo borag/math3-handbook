@@ -1,7 +1,7 @@
 ---
 title: "Runge-Lenz vektörü"
 source: content/C8-classical-mechanics/01-newton-two-body/07-nwtn-runge-lenz.md
-source_hash: "97b56769"
+source_hash: "710d6def"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -108,7 +108,7 @@ Genel bir merkezî alanda, sınırlı bir yörüngenin @sec:nwtn-central kısmı
 
 İki alan, $\mathbf{M} \ne \mathbf{0}$ olan her sınırlı yörüngeyi kapatır: Kepler alanı ve bir yayın $U = ar^2$ alanı; ikincisinin yörüngeleri, merkezi orijinde olan elipslerdir. Bertrand başkasının olmadığını ispatladı [@bertrand1873].
 
-::: theorem thm:nwtn-bertrand (Bertrand teoremi)
+::: theorem thm:nwtn-bertrand (Bertrand teoremi) {lean="none: the book states the theorem without a proof, and Mathlib does not have it"}
 $U$, $r > 0$ üzerinde pürüzsüz bir fonksiyon olsun ve $U$ potansiyel enerjili merkezî alanın, $\mathbf{M} \ne \mathbf{0}$ olan sınırlı yörüngeleri bulunsun. Bunların hepsi kapalıysa, toplamsal bir sabit farkıyla, $a > 0$ ile $U = ar^2$ ya da $k > 0$ ile $U = -k/r$'dir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/F3-set-theory/06-cardinals/summary.md
-source_hash: "dad137f1"
+source_hash: "ec8fc2d1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,10 +21,10 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\lvert A \rvert$ | A kümesinin kardinali, A ile eşgüçlü olan en küçük ordinal | @sec:crd-cardinals |
-| $\omega_\alpha$ | indisi alfa olan başlangıç ordinali, ordinal olarak alfa'ncı sonsuz kardinal | @sec:crd-hartogs |
-| $\aleph_\alpha$ | alef alfa, indisi alfa olan sonsuz kardinal | @sec:crd-hartogs |
-| $h(A)$ | A'nın Hartogs sayısı, A içine birebir gönderilemeyen en küçük ordinal | @sec:crd-hartogs |
-| $\kappa^{+}$ | kappa'nın ardıl kardinali, kappa'dan büyük en küçük kardinal | @sec:crd-hartogs |
+| $\lvert A \rvert$ | $A$ kümesinin kardinali, $A$ ile eşgüçlü olan en küçük ordinal | @sec:crd-cardinals |
+| $\omega_\alpha$ | indisi $\alpha$ olan başlangıç ordinali, ordinal olarak $\alpha$'ncı sonsuz kardinal | @sec:crd-hartogs |
+| $\aleph_\alpha$ | alef $\alpha$, indisi $\alpha$ olan sonsuz kardinal | @sec:crd-hartogs |
+| $h(A)$ | $A$'nın Hartogs sayısı, $A$ içine birebir gönderilemeyen en küçük ordinal | @sec:crd-hartogs |
+| $\kappa^{+}$ | $\kappa$'nın ardıl kardinali, $\kappa$'dan büyük en küçük kardinal | @sec:crd-hartogs |
 | $\mathfrak{c}$ | süreklilik kardinali, 2'nin alef sıfır kuvveti | @sec:crd-exponentiation |
-| $\beth_\alpha$ | bet alfa, indisi alfa olan bet sayısı | @sec:crd-beth |
+| $\beth_\alpha$ | bet $\alpha$, indisi $\alpha$ olan bet sayısı | @sec:crd-beth |

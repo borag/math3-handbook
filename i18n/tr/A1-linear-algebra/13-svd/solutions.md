@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/A1-linear-algebra/13-svd/solutions.md
-source_hash: "12e491fa"
+source_hash: "588bad4f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -211,7 +211,7 @@ Bir birim özvektör $\mathbf{x}$ alın ve $\lVert A\mathbf{x} \rVert$ değerini
 :::
 
 ::: hint exr:svd-randomized
-Kuvvet adımını $A$'nın tekil değer ayrışımıyla yazın.
+$q$ kuvvet adımını $A$'nın tekil değer ayrışımıyla yazın.
 :::
 
 ::: hint exr:svd-interlacing

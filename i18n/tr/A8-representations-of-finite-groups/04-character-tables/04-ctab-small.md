@@ -1,7 +1,7 @@
 ---
 title: "Küçük grupların tabloları"
 source: content/A8-representations-of-finite-groups/04-character-tables/04-ctab-small.md
-source_hash: "8fa73faa"
+source_hash: "14a62535"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $G = C_n = \langle g \rangle$ ve $\zeta = e^{2\pi i/n}$ olsun. Her sınıfın te
 
 İki grubun çarpımının tablosu, tabloların bir çarpımıdır. $G$'nin $\chi$ ve $H$'nin $\psi$ karakterleri için $\chi \times \psi$, $G \times H$ üzerindeki $(g, h) \mapsto \chi(g)\psi(h)$ fonksiyonu olsun.
 
-::: proposition prop:ctab-direct-product (Direkt çarpımlar)
+::: proposition prop:ctab-direct-product (Direkt çarpımlar) {lean="none: the proof needs that the products of the irreducible characters of two groups are all the irreducible characters of their direct product, which is left to a later pass"}
 $G \times H$'nin indirgenemez karakterleri, $\chi \in \operatorname{Irr}(G)$ ve $\psi \in \operatorname{Irr}(H)$ olmak üzere $\chi \times \psi$'lerdir ve bunlar ikişer ikişer farklıdır.
 :::
 
@@ -47,7 +47,7 @@ Solda: $D_5$'in tablosu; sınıflar $1$, $\{r, r^4\}$, $\{r^2, r^3\}$ ve beş ya
 
 $D_4$ ve $Q_8$ grupları, mertebesi $8$ olan ve değişmeli olmayan iki gruptur (@thm:cls-order-eight). Tabloları aynıdır.
 
-::: proposition prop:ctab-d4-q8 (D4 ve Q8'in tablosu ortaktır)
+::: proposition prop:ctab-d4-q8 (D4 ve Q8'in tablosu ortaktır) {lean="none: the statement is a computation with a concrete character table, which is left to a later pass"}
 $D_4$ ve $Q_8$ grupları izomorf değildir. Sınıf temsilcilerinin $1 \leftrightarrow 1$, $r^2 \leftrightarrow -1$, $r \leftrightarrow i$, $s \leftrightarrow j$, $rs \leftrightarrow k$ eşlemesi altında karakter tabloları eşittir.
 :::
 

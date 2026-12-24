@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A9-lie-algebras/03-nilpotent-solvable/summary.md
-source_hash: "d3a2dc73"
+source_hash: "43e7032c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,6 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $L^{(i)}$ | bir L Lie cebirinin türetilmiş serisinin i. terimi; L^(0) = L ve L^(i+1) = [L^(i), L^(i)] | @sec:nsol-solvable |
-| $L^{i}$ | bir L Lie cebirinin alt merkezî serisinin i. terimi; L^0 = L ve L^{i+1} = [L, L^i] | @sec:nsol-nilpotent |
-| $\operatorname{Rad} L$ | sonlu boyutlu bir L Lie cebirinin radikali, yani en büyük çözülebilir ideali | @sec:nsol-solvable |
+| $L^{(i)}$ | bir $L$ Lie cebirinin türetilmiş serisinin $i$. terimi; $L^{(0)} = L$ ve $L^{(i + 1)} = [L^{(i)}, L^{(i)}]$ | @sec:nsol-solvable |
+| $L^{i}$ | bir $L$ Lie cebirinin alt merkezî serisinin $i$. terimi; $L^0 = L$ ve $L^{i+1} = [L, L^i]$ | @sec:nsol-nilpotent |
+| $\operatorname{Rad} L$ | sonlu boyutlu bir $L$ Lie cebirinin radikali, yani en büyük çözülebilir ideali | @sec:nsol-solvable |

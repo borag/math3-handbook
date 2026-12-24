@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/T3-analytic-number-theory/05-primes-in-progressions/summary.md
-source_hash: "4d0ad4c2"
+source_hash: "41a03ff5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,8 +20,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\pi(x; q, a)$, $\theta(x; q, a)$, $\psi(x; q, a)$ | q modülündeki a sınıfında asalların sayıları | @sec:anpr-opening |
-| $r(n)$ | gerçek bir karakterin n'nin bölenleri üzerinden toplamı | @sec:anpr-real |
-| $B(q, a)$ | 1/p'nin bir sınıf üzerinden toplamındaki sabit | @sec:anpr-dirichlet |
-| $\Pi(x; q, a)$ | bir sınıftaki asal kuvvetleri, 1/k ağırlıklarıyla | @sec:anpr-races |
-| $N_q(a)$ | a'nın q modülündeki kareköklerinin sayısı | @sec:anpr-races |
+| $\pi(x; q, a)$, $\theta(x; q, a)$, $\psi(x; q, a)$ | $q$ modülündeki $a$ sınıfında asalların sayıları | @sec:anpr-opening |
+| $r(n)$ | gerçek bir karakterin $n$'nin bölenleri üzerinden toplamı | @sec:anpr-real |
+| $B(q, a)$ | $1/p$'nin bir sınıf üzerinden toplamındaki sabit | @sec:anpr-dirichlet |
+| $\Pi(x; q, a)$ | bir sınıftaki asal kuvvetleri, $1/k$ ağırlıklarıyla | @sec:anpr-races |
+| $N_q(a)$ | $a$'nın $q$ modülündeki kareköklerinin sayısı | @sec:anpr-races |

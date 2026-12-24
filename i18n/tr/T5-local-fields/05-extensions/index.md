@@ -1,7 +1,7 @@
 ---
 title: "Yerel cisimlerin genişlemeleri"
 source: content/T5-local-fields/05-extensions/index.md
-source_hash: "49588713"
+source_hash: "0bb200e7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $\mathbb{Q}_2$'nin $v = 0, 1, 2, 3$ düzeyleri ve $\mathbb{Q}_2(\sqrt2)$'nin $v 
 
 Bu bölüm bir mutlak değeri bir $K$ cisminden sonlu bir $L$ genişlemesine genişletir. $K$ tam ise bunu yapmanın yalnız bir yolu vardır ve cevabı bir formül verir: $\lvert a \rvert = \lvert N_{L/K}(a) \rvert^{1/n}$. O zaman genişlemeyi iki sayı betimler. Birincisi yeni düzeyleri, ikincisi yeni kalan sınıflarını sayar. Ayrık bir değerleme için bunların çarpımı derecedir.
 
-$K$ tam değilse birden çok genişleme olabilir. Bunların her biri, $K$'nin tamlamasının bir genişlemesidir. Demek ki yerel teori global bir soruyu cevaplar: $L$'nin hangi yerleri $K$'nin bir yerinin üstündedir?
+$K$ tam değilse birden çok genişleme olabilir. Bunların her biri $L$'nin bir tamlamasını verir ve bu tamlama, $K$'nin tamlamasının bir genişlemesidir. Demek ki yerel teori global bir soruyu cevaplar: $L$'nin hangi yerleri $K$'nin bir yerinin üstündedir?
 
 Sonunda $\mathbb{Q}_p$'nin cebirsel kapanışına geçiyoruz. Bu cisim tam değildir. Onun $\mathbb{C}_p$ tamlaması cebirsel kapalıdır ve $\mathbb{C}$'nin $p$-adik karşılığıdır.
 

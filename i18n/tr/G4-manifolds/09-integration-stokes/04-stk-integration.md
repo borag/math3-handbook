@@ -1,7 +1,7 @@
 ---
 title: Formların integrali
 source: content/G4-manifolds/09-integration-stokes/04-stk-integration.md
-source_hash: "8dcdff90"
+source_hash: "92d88150"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ olur; $U'$ üzerinde $\det dG > 0$ ise $+$, $U'$ üzerinde $\det dG < 0$ ise $-$
 
 ## Bir manifold üzerinde
 
-::: definition def:stk-integral (Formun integrali)
+::: definition def:stk-integral (Formun integrali) {lean="none: Mathlib has no integral of a differential form over a manifold"}
 $M$, sınırı olan ya da olmayan, $n$ boyutlu yönlendirilmiş bir manifold olsun ve $\omega$, $M$ üzerinde kompakt destekli bir $n$-form olsun.
 
 1. $\operatorname{supp} \omega$, pozitif ya da negatif olan bir $x$ haritasının $U$ tanım kümesi içinde yer alıyorsa ve işareti $\epsilon = \pm 1$ ise $\int_M \omega = \epsilon \int_{x(U)} (x^{-1})^*\omega$ olur.
@@ -28,7 +28,7 @@ Bu sayıya $M$ üzerinde $\omega$ için **diferansiyel formun integrali** (integ
 
 @eq:stk-integral-sum içindeki toplam sonludur: kompakt $\operatorname{supp} \omega$ kümesi, $\rho_\alpha$ desteklerinden yalnızca sonlu sayıda olanıyla kesişir, çünkü bu destekler yerel sonlu bir aile oluşturur. Her terim, 1. madde gereğince tek bir haritadaki integraldir. @fig:stk-partition-integral, $S^2$'nin alan formu ve iki stereografik harita için toplamı gösteriyor.
 
-::: theorem thm:stk-integral-well-defined (İntegral iyi tanımlıdır)
+::: theorem thm:stk-integral-well-defined (İntegral iyi tanımlıdır) {lean="none: the statement uses the integral of a form over a manifold, which this library has not defined yet"}
 @def:stk-integral içindeki integral, haritaların ve birimin ayrışımının seçimine bağlı değildir. $\omega$'ya göre doğrusaldır ve $\int_{-M} \omega = -\int_M \omega$ olur. $F \colon N \to M$ yönlendirmeyi koruyan bir difeomorfizma ise $\int_N F^*\omega = \int_M \omega$ olur. $\omega$, pozitif bir hacim formunun negatif olmayan bir katı ise $\int_M \omega \ge 0$ olur ve kat bir noktada pozitifse $\int_M \omega > 0$ olur.
 :::
 
@@ -44,7 +44,7 @@ Doğrusallık, her haritadaki doğrusallıktan çıkar. $M$'nin pozitif bir hari
 
 Küresel koordinatlar küreyi, kapalı bir yarım çember dışında örter. Bir harita, eksik bıraktığı kısım ince olduğu sürece her şeyi örtmek zorunda değildir. Kapalı bir $K \subseteq M$ kümesi, her $(U, x)$ haritasında $x(K \cap U)$ sıfır ölçülü ise sıfır ölçülüdür. Örneğin daha düşük boyutlu bir altmanifoldun kompakt bir parçası böyledir.
 
-::: lemma lem:stk-null-sets (Sıfır ölçülü bir kümeyi kaçıran haritalar)
+::: lemma lem:stk-null-sets (Sıfır ölçülü bir kümeyi kaçıran haritalar) {lean="none: the statement uses the integral of a form over a manifold, which this library has not defined yet"}
 $(U, x)$, yönlendirilmiş bir $M$ manifoldunun pozitif bir haritası olsun ve $K = M \setminus U$ sıfır ölçülü olsun. O zaman kompakt destekli her $n$-form $\omega$ için $\int_M \omega = \int_{x(U)} (x^{-1})^*\omega$ olur; burada sağ taraf, mutlak yakınsak olan bir has olmayan integral olabilir.
 :::
 
@@ -52,7 +52,7 @@ $(U, x)$, yönlendirilmiş bir $M$ manifoldunun pozitif bir haritası olsun ve $
 @eq:stk-integral-sum toplamını alın. Her $x_\alpha$ haritasında $x_\alpha(K \cap U_\alpha)$ kümesi sıfır ölçülüdür. Bu yüzden $\int_M \rho_\alpha \omega$ terimi, $U_\alpha \setminus K = U_\alpha \cap U$ kümesinin görüntüsü üzerindeki integraldir. $U_\alpha \cap U$ üzerinde @eq:stk-change-sign ile $x$ haritasına geçin. Terimlerin toplamı o zaman $(x^{-1})^*(\sum_\alpha \rho_\alpha \omega) = (x^{-1})^*\omega$ formunun $x(U)$ üzerindeki integralidir.
 :::
 
-::: proposition prop:stk-sphere-area (Kürenin alanı)
+::: proposition prop:stk-sphere-area (Kürenin alanı) {lean="none: the statement uses the integral of a form over a manifold, which this library has not defined yet"}
 $S^2$'nin alan formu $\omega$ (@eq:dfm-area-form) için dış yönlendirmede $\int_{S^2} \omega = 4\pi$ olur.
 :::
 
@@ -67,7 +67,7 @@ $\varphi_N$ haritası aynı sayıyı daha fazla işle verir. Yalnızca kuzey kut
 Haritalar üzerinde bir toplam olarak integral. (a) Birimin ayrışımının $\rho_N$ fonksiyonuyla küre; $z = -1/2$ altında $1$, $z = 1/2$ üstünde $0$, gölgelendirme olarak gösterilmiştir. (b) $\rho_N \omega$ integrandının $\varphi_N$ haritasındaki büyüklüğü, $u^2 + v^2 \le 3$ diskinde desteklenen bir gölgelendirme olarak. (c) Aynı integrandın $r$ ile çarpımı, $r = \sqrt{u^2 + v^2}$ değerine karşı. Eğrinin altındaki alan $1$'dir, dolayısıyla $\rho_N \omega$ parçası $2\pi$'dir. $\rho_S \omega$'nın $\varphi_S$ içindeki parçası $z \mapsto -z$ simetrisi gereğince aynıdır ve toplam $4\pi$'dir.
 :::
 
-::: proposition prop:stk-torus-area (Simidin alanı)
+::: proposition prop:stk-torus-area (Simidin alanı) {lean="none: the statement uses the integral of a form over a manifold, which this library has not defined yet"}
 $T$, yarıçapları $R > r > 0$ olan dönel simit, yani $\psi(u, v) = \big((R + r\cos v)\cos u, \ (R + r\cos v)\sin u, \ r\sin v\big)$ dönüşümünün görüntüsü olsun ve dış normali $N$ olsun. Alan formu $\mu = (i_N \, dx \wedge dy \wedge dz)|_T$ için $\int_T \mu = 4\pi^2 R r$ olur.
 :::
 

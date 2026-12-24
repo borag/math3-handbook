@@ -1,12 +1,12 @@
 ---
 title: "Bağlantı: bir Fréchet uzayı olarak holomorf fonksiyonlar"
 source: content/N7-functional-analysis/12-schwartz-distributions/08-lcvx-link-n5.md
-source_hash: "c5584b61"
+source_hash: "0f268aaf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım N5'i kullanır. N5, Bölüm 10, açık bir küme üzerindeki holomorf fonksiyonlara bir metrik verdi ve Montel teoremini ispatladı. Burada o uzay, normu olmayan bir Fréchet uzayı olur. Sonraki bölümler bu kısma bağlı değildir.
+Bu kısım N5'i kullanır. N5, Bölüm 10, açık bir küme üzerindeki holomorf fonksiyonlara bir metrik verdi ve Montel teoremini ispatladı. Burada o uzay, normu olmayan bir Fréchet uzayı olur. Bu kitapta başka hiçbir şey bu kısma bağlı değildir.
 
 ## Kompakt yakınsamanın yarı normları {#sec:lcvx-holomorphic link=N5}
 

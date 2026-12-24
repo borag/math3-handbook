@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/S22-statistics/08-sampling-distributions/summary.md
-source_hash: "d83f829b"
+source_hash: "98623b2e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/D11-olympiad-combinatorics/03-monovariants/solutions.md
-source_hash: "a7c808d8"
+source_hash: "1cefac05"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Top sayısı artabilir: etiketi 3 olan bir top etiketi 2 olan on topa dönüşeb
 :::
 
 ::: solution exr:mono-conway-rows
-$r$. satırdaki bir hedef için, $T$'nin sütunundaki çizginin altındaki üst satırın karesinin uzaklığı $r$'dir ve Kısım 3'teki hesap $x^r (1 + x)/(1 - x)^2 = x^r \cdot x^{-1} \cdot x^{-4} = x^{r - 5}$ ağırlığını verir. 4, 3, 2 ve 1. satırlar için bu değerler $x^{-1} \approx 1.618$, $x^{-2} \approx 2.618$, $x^{-3} \approx 4.236$ ve $x^{-4} \approx 6.854$'tür. Her biri 1'den büyüktür, bu yüzden büyük sonlu bir ordunun ağırlığı en az 1 olabilir ve monovaryant bir çelişki vermez. Gerçekten de 2, 4, 8 ve 20 askerlik ordular bu satırlara ulaşır.
+$r$. satırdaki bir hedef için, $T$'nin sütunundaki çizginin altındaki üst satırın karesinin uzaklığı $r$'dir ve Kısım 3'teki hesap $x^r (1 + x)/(1 - x)^2 = x^r \cdot x^{-1} \cdot x^{-4} = x^{r - 5}$ ağırlığını verir. 4, 3, 2 ve 1. satırlar için bu değerler $x^{-1} \approx 1.618$, $x^{-2} \approx 2.618$, $x^{-3} \approx 4.236$ ve $x^{-4} \approx 6.854$'tür. Her biri 1'den büyüktür, bu yüzden büyük sonlu bir ordunun ağırlığı en az 1 olabilir ve monovaryant bir çelişki vermez. Gerçekten de 20, 8, 4 ve 2 askerlik ordular bu satırlara ulaşır.
 :::
 
 ::: solution exr:mono-parliament

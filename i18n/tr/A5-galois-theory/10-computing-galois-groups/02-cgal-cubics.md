@@ -1,14 +1,14 @@
 ---
 title: Kübik polinomlar
 source: content/A5-galois-theory/10-computing-galois-groups/02-cgal-cubics.md
-source_hash: "b1236696"
+source_hash: "cad3c84c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 İndirgenemez bir kübik polinomun grubu, üç kökü üzerinde geçişli etki eder (@prop:ftgt-transitive). 3. dereceden geçişli bir grubun mertebesi 3'e bölünür, çünkü bir kökün yörüngesinde 3 eleman vardır. $S_3$ içinde mertebesi 3'e bölünen alt gruplar $A_3$ ve $S_3$'tür. Bu ikisi arasındaki seçimi @thm:cgal-discriminant-square yapar.
 
-::: theorem thm:cgal-cubic (Bir kübik polinomun grubu)
+::: theorem thm:cgal-cubic (Bir kübik polinomun grubu) {lean="none: the proof is long and is left to a later pass"}
 $K$ cisminin karakteristiği 0 olsun ve $f \in K[x]$, kökleri $\alpha_1, \alpha_2, \alpha_3$ ve diskriminantı $\Delta$ olan indirgenemez bir kübik polinom olsun. O zaman $L = K(\alpha_1, \sqrt\Delta)$, $f$'nin parçalanma cismidir ve şu eşitlik geçerlidir:
 $$ \operatorname{Gal}(f) = \begin{cases} A_3, & \text{eğer } \Delta \text{ şu cisimde bir kare ise: } K, \text{ bu durumda } [L : K] = 3, \\ S_3, & \text{aksi hâlde; bu durumda } [L : K] = 6 . \end{cases} $$
 :::

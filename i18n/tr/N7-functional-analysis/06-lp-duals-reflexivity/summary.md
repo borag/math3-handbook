@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N7-functional-analysis/06-lp-duals-reflexivity/summary.md
-source_hash: "d84aa169"
+source_hash: "d7ea76bf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,8 +18,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $u_f$ | L^p içindeki f'nin normlayan fonksiyonu, yani abs(f)^(p-1) sgn f fonksiyonunun, f'nin normunun p - 1 kuvvetine bölünmüş hâli | @sec:refl-examples |
-| $\varphi_g$ | L^q içindeki bir g için, L^p üzerinde f ↦ f g'nin integrali fonksiyoneli | @sec:refl-examples |
-| $W^{1,p}$ | [0, 1] üzerinde f' türevi L^p içinde olan mutlak sürekli f fonksiyonlarının uzayı; normu, f'nin ve f' türevinin L^p içindeki normlarının toplamı | @sec:refl-properties |
-| $\operatorname{ba}(\mu)$ | bir mu ölçüsünün sıfır kümelerinde sıfır olan sınırlı toplamsal küme fonksiyonlarının, toplam değişim normlu uzayı | @sec:refl-l1-dual |
-| $\delta_X(\varepsilon)$ | bir X normlu uzayının dışbükeylik modülü | @sec:refl-milman-pettis |
+| $u_f$ | $L^p$ içindeki $f$'nin normlayan fonksiyonu, yani $\lvert f \rvert^{p - 1} \operatorname{sgn} f$ fonksiyonunun, $f$'nin normunun $p - 1$ kuvvetine bölünmüş hâli | @sec:refl-examples |
+| $\varphi_g$ | $L^q$ içindeki bir $g$ fonksiyonu için, $L^p$ üzerinde $f \mapsto \int f g$ fonksiyoneli | @sec:refl-examples |
+| $W^{1,p}$ | $[0, 1]$ üzerinde $f'$ türevi $L^p$ içinde olan mutlak sürekli $f$ fonksiyonlarının uzayı; normu, $f$'nin ve $f'$ türevinin $L^p$ içindeki normlarının toplamı | @sec:refl-properties |
+| $\operatorname{ba}(\mu)$ | bir $\mu$ ölçüsünün sıfır kümelerinde sıfır olan sınırlı toplamsal küme fonksiyonlarının, toplam değişim normlu uzayı | @sec:refl-l1-dual |
+| $\delta_X(\varepsilon)$ | bir $X$ normlu uzayının dışbükeylik modülü | @sec:refl-milman-pettis |

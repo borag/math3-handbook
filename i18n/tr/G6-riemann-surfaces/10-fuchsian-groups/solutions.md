@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/solutions.md
-source_hash: "63de36fd"
+source_hash: "924c6faf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:fuch-quotients
 1. $\mu = 14$ ve $\nu_\infty = 2$'dir. $\mathbb{F}_{13}$'te $5^2 = -1$'dir ve $x^2 - x + 1 = 0$'ın çözümleri $4$ ve $10$'dur. Demek ki $\nu_2 = \nu_3 = 2$ ve $g = 1 + \frac{7}{6} - \frac{1}{2} - \frac{2}{3} - 1 = 0$'dır.
 2. $\mathbb{Q} \cup \{ \infty \}$'un her noktası $\infty$'un bir görüntüsüdür. $T \in \Gamma(1)$ olduğundan genişlik $1$'dir.
-3. Mertebesi $2$ ve $3$ olan $S$ ve $ST$ elemanları $\mu$ tane $\Gamma M$ yan kümesi üzerinde sağdan etki eder. $S$ ya da $ST$, $\Gamma M$'yi sabit bırakıyorsa $\Gamma$, eliptik $M S M^{-1}$ ya da $M S T M^{-1}$ elemanını içerir. Demek ki bütün yörüngelerin $2$ ya da $3$ elemanı vardır ve $2 \mid \mu$ ve $3 \mid \mu$'dür.
+3. Mertebesi $2$ ve $3$ olan $S$ ve $ST$ elemanları $\mu$ tane $\Gamma M$ yan kümesi üzerinde sağdan etki eder. $S$ ya da $ST$, $\Gamma M$'yi sabit bırakıyorsa $\Gamma$, eliptik $M S M^{-1}$ ya da $M S T M^{-1}$ elemanını içerir. Demek ki $S$'nin bütün yörüngelerinin $2$, $ST$'nin bütün yörüngelerinin $3$ elemanı vardır ve $2 \mid \mu$ ve $3 \mid \mu$'dür.
 :::
 
 ::: answer chk:fuch-moduli

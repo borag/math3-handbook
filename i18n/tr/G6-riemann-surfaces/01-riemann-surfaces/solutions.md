@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G6-riemann-surfaces/01-riemann-surfaces/solutions.md
-source_hash: "e0eda183"
+source_hash: "11913856"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -153,7 +153,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rsurf-compute
-1. $|x - 1| = 1/2$ ilmeği yalnızca $1$ kökünü içine alır, çünkü beşinci dereceden öteki birim köklerin ona uzaklığı $2 \sin(\pi/5) > 1/2$'dir. Program, tolerans farkıyla, $-y_0 = -i \sqrt{31/32}$ döndürür.
+1. $|x - 1| = 1/2$ ilmeği yalnızca $1$ kökünü içine alır, çünkü beşinci dereceden öteki birim köklerin ona uzaklığı en az $2 \sin(\pi/5) > 1/2$'dir. Program, tolerans farkıyla, $-y_0 = -i \sqrt{31/32}$ döndürür.
 2. $|x| \ge 2$ üzerinde $y = x^{5/2} (1 - x^{-5})^{1/2}$'dir; burada $|x^{-5}| < 1$ olduğundan ikinci çarpanın tek değerli bir dalı vardır. Bir turda $x^{5/2}$, $e^{5 \pi i} = -1$ çarpanını kazanır. Program $-\sqrt{31}$ döndürür.
 3. Her kök $x^5 - 1$'in basit bir köküdür, bu yüzden her küçük ilmek iki değerin yerini değiştirir. Büyük ilmek beş küçük ilmeğin çarpımıdır: beş yer değiştirme, tek bir yer değiştirme eder. Aynı zamanda $\infty$'un çevresinde küçük bir ilmektir, bu yüzden $\infty$ da bir dal noktasıdır; bu, Kısım 1.7'nin $x = \infty$'un üzerindeki tek noktasıdır.
 :::

@@ -1,7 +1,7 @@
 ---
 title: İlk kullanımlar
 source: content/N3-real-analysis/09-baire/03-baire-first-uses.md
-source_hash: "bbd7e496"
+source_hash: "fe0f561e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ $\mathbb{R}$ tam olduğu için bu, @thm:baire-category ile çelişir. İkinci id
 ::: lean prop:baire-rationals
 :::
 
-Aynı ispat, yalıtılmış noktası olmayan tam bir uzayın sayılabilir yoğun bir alt kümesinin hiçbir zaman bir $G_\delta$ kümesi olmadığını gösterir. Rasyonel sayılar birinci kategoriden bir $F_\sigma$ kümesi, irrasyonel sayılar ise rezidüel bir $G_\delta$ kümesidir. @sec:baire-meagre kısmındaki iki küme sınıfı iki tarafta farklı davranır.
+Aynı ispat, boş olmayan ve yalıtılmış noktası bulunmayan tam bir uzayın sayılabilir yoğun bir alt kümesinin hiçbir zaman bir $G_\delta$ kümesi olmadığını gösterir. Rasyonel sayılar birinci kategoriden bir $F_\sigma$ kümesi, irrasyonel sayılar ise rezidüel bir $G_\delta$ kümesidir. @sec:baire-meagre kısmındaki iki küme sınıfı iki tarafta farklı davranır.
 
 ## Süreklilik noktaları
 

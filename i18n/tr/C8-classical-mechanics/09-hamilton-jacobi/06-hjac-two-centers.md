@@ -1,7 +1,7 @@
 ---
 title: "İki sabit merkez"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/06-hjac-two-centers.md
-source_hash: "867c76ed"
+source_hash: "d061146a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Projektif modüller ve Cartan matrisi"
 source: content/A8-representations-of-finite-groups/11-modular-representations/06-modr-cartan.md
-source_hash: "9c8ceaf2"
+source_hash: "085ab59d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,13 +14,13 @@ A6, bir Artin halkasının esas ayrışmaz modülleriyle karşılaştı (@def:jr
 $$ k[G] \cong P_1^{n_1} \oplus \dots \oplus P_l^{n_l} . $$
 Her $P_j$, $k[G]$'nin bir toplam terimidir, dolayısıyla projektiftir. Boyutları alınca $|G| = \sum_j n_j\dim P_j$ olur.
 
-::: definition def:modr-cartan (Cartan matrisi)
+::: definition def:modr-cartan (Cartan matrisi) {lean="none: the definition counts the composition factors of the projective indecomposable modules, and Mathlib has no such counts for representations, so it is left to a later pass"}
 $c_{ij}$, $S_i$'nin $P_j$'nin bileşim çarpanı olarak kaç kez geçtiği olsun. $l \times l$ tipindeki $C = (c_{ij})$ matrisine, $k[G]$ için, **grup cebirinin Cartan matrisi** (Cartan matrix of a group algebra) denir. Elemanları Cartan değişmezleridir.
 :::
 
 Demek ki $\dim P_j = \sum_i c_{ij}n_i$ ve $c_{jj} \ge 1$ olur.
 
-::: theorem thm:modr-cdc (Brauer karşılıklılığı)
+::: theorem thm:modr-cdc (Brauer karşılıklılığı) {lean="none: Mathlib has no theory of Brauer characters and modular representations of finite groups, and the proof is left to a later pass"}
 $C = D^{\mathsf T}D$'dir. Özel olarak $C$ simetriktir.
 :::
 

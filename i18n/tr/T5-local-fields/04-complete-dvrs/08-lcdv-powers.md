@@ -1,7 +1,7 @@
 ---
 title: "Kuvvetlerin indeksi"
 source: content/T5-local-fields/04-complete-dvrs/08-lcdv-powers.md
-source_hash: "3695d637"
+source_hash: "25941b18"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ $K$ bir yerel cisim ve $m \geq 1$ olsun. O zaman $K^{\times m}$, ancak ve ancak 
 :::
 
 ::: proof
-Karakteristik $m$'yi bölmüyorsa @prop:lhen-powers gereğince $K^{\times m}$ açıktır. Teorem gereğince indeks sonludur. Şimdi $K$'nin karakteristiği $p$ olsun ve $p$, $m$'yi bölsün. $K^{\times m}$ açık olsaydı bir $U_K^{(n)}$'yi içerirdi. Ama $l \geq n$, $p$ ile aralarında asal olmak üzere, $1 + t^l$ bir $p$-inci kuvvet değildir, çünkü bütün $p$-inci kuvvetler $t^p$'nin serileridir.
+Karakteristik $m$'yi bölmüyorsa @prop:lhen-powers gereğince $K^{\times m}$ açıktır. Teorem gereğince indeks sonludur. Şimdi $K$'nin karakteristiği $p$ olsun, dolayısıyla $K \cong \mathbb{F}_q((t))$'dir; ayrıca $p$, $m$'yi bölsün. $K^{\times m}$ açık olsaydı bir $U_K^{(n)}$'yi içerirdi. Ama $l \geq n$, $p$ ile aralarında asal olmak üzere, $1 + t^l$ bir $p$-inci kuvvet değildir, çünkü bütün $p$-inci kuvvetler $t^p$'nin serileridir.
 :::
 
 Teorem iki yerde geri gelecektir. T6, norm gruplarının büyüklüğünü hesaplamak için indeksi gerektirir. Bölüm 11'de $K$'nin karakteristiği $2$ değildir. O zaman $K^\times/K^{\times 2}$ grubu, $\mathbb{F}_2$ üzerinde boyutu $2$ ya da $d + 2$ olan bir vektör uzayıdır ve Hilbert sembolü onun üzerinde bir bilineer formdur.

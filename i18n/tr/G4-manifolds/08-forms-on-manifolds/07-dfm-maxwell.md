@@ -1,7 +1,7 @@
 ---
 title: Maxwell denklemleri
 source: content/G4-manifolds/08-forms-on-manifolds/07-dfm-maxwell.md
-source_hash: "593c28fc"
+source_hash: "e48f88f2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $\mathbb{R}^4$ üzerindeki şu $2$-forma $E$ ve $B$ alanlarının **elektromanye
 $$ F = B_x \, dy \wedge dz + B_y \, dz \wedge dx + B_z \, dx \wedge dy + (E \cdot dx) \wedge dt . $$ {#eq:dfm-maxwell-form}
 Altı bileşeni, @fig:dfm-maxwell içindeki (a) panelinde olduğu gibi, $B$'nin üç ve $E$'nin üç bileşenidir. @prop:dfm-wedge-basis gereğince $\Lambda^2((\mathbb{R}^4)^*)$ uzayının boyutu $\binom{4}{2} = 6$'dır. Bu yüzden $\mathbb{R}^4$ üzerindeki her $2$-form, tek bir $(E, B)$ ikilisinin alan formudur.
 
-::: proposition prop:dfm-maxwell (Homojen Maxwell denklemleri)
+::: proposition prop:dfm-maxwell (Homojen Maxwell denklemleri) {lean="none: this library has not stated it yet"}
 $E$ ve $B$, $\mathbb{R}^4$'ün bir açık kümesi üzerinde pürüzsüz alanlar olsun ve $F$ onların alan formu olsun. O zaman şu eşitlik geçerlidir:
 $$ dF = (\operatorname{div} B) \, dx \wedge dy \wedge dz + \sum_{\mathrm{cyc}} (\operatorname{curl} E + \partial_t B)_x \, dy \wedge dz \wedge dt , $$ {#eq:dfm-maxwell-df}
 burada toplam $(x, y, z)$, $(y, z, x)$ ve $(z, x, y)$ devirli sıraları üzerinden alınır. Dolayısıyla $dF = 0$ olması, ancak ve ancak şu eşitlikler sağlanıyorsa geçerlidir:

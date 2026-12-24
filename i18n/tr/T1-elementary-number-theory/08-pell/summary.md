@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/T1-elementary-number-theory/08-pell/summary.md
-source_hash: "36b9bd48"
+source_hash: "7d0ea268"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,6 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\mathbb{Z}[\sqrt d]$ | x ve y tam sayı olmak üzere x + y sqrt(d) sayılarının halkası | @sec:pell-composition |
-| $N(x + y\sqrt d)$ | x + y sqrt(d) sayısının x^2 - d y^2 normu | @sec:pell-composition |
-| $x_1 + y_1\sqrt d$ | x^2 - d y^2 = 1 denkleminin esas çözümü, ε diye de yazılır | @sec:pell-all |
+| $\mathbb{Z}[\sqrt d]$ | $x$ ve $y$ tam sayı olmak üzere $x + y \sqrt{d}$ sayılarının halkası | @sec:pell-composition |
+| $N(x + y\sqrt d)$ | $x + y\sqrt{d}$ sayısının $x^2 - d y^2$ normu | @sec:pell-composition |
+| $x_1 + y_1\sqrt d$ | $x^2 - d y^2 = 1$ denkleminin esas çözümü, $\varepsilon$ diye de yazılır | @sec:pell-all |

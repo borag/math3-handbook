@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A8-representations-of-finite-groups/07-burnside-paqb/summary.md
-source_hash: "9d12f873"
+source_hash: "94e47b5b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,8 +18,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\mathbb{Z}[\alpha]$ | f tam sayı katsayılı bir polinom olmak üzere f(alfa) sayılarının halkası | @sec:bpq-integers |
-| $\omega_\chi(C)$ | C'nin sınıf toplamının chi'nin temsilindeki etkisini veren skaler, C'nin büyüklüğü çarpı chi(g) / chi(1) | @sec:bpq-degrees |
-| $r_n(k)$ | ilkel n. birim köklerinin k'inci kuvvetlerinin toplamı | @sec:bpq-class-lemma |
-| $\alpha_j$ | birim köklerinin bir alfa ortalamasının, her kökün j'inci kuvveti alınarak elde edilen yoldaşı | @sec:bpq-class-lemma |
-| $\theta_\psi$ | bir Frobenius grubunun, tümleyenin psi karakterini genişleten indirgenemez karakteri | @sec:bpq-frobenius |
+| $\mathbb{Z}[\alpha]$ | $f$ tam sayı katsayılı bir polinom olmak üzere $f(\alpha)$ sayılarının halkası | @sec:bpq-integers |
+| $\omega_\chi(C)$ | $C$'nin sınıf toplamının $\chi$'nin temsilindeki etkisini veren skaler, $C$'nin büyüklüğü çarpı $\chi(g)/\chi(1)$ | @sec:bpq-degrees |
+| $r_n(k)$ | ilkel $n$. birim köklerinin $k$'inci kuvvetlerinin toplamı | @sec:bpq-class-lemma |
+| $\alpha_j$ | birim köklerinin bir $\alpha$ ortalamasının, her kökün $j$'inci kuvveti alınarak elde edilen yoldaşı | @sec:bpq-class-lemma |
+| $\theta_\psi$ | bir Frobenius grubunun, tümleyenin $\psi$ karakterini genişleten indirgenemez karakteri | @sec:bpq-frobenius |

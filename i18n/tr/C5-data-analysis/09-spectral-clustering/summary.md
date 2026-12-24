@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/C5-data-analysis/09-spectral-clustering/summary.md
-source_hash: "ff7d714d"
+source_hash: "e311b687"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,21 +17,21 @@ reviewed_by: ""
 
 ## Semboller
 
-| Sembol | Anlamı | Kısım |
+| Sembol | Anlam | Kısım |
 | ------ | ------ | --- |
 | $W$ | bir benzerlik çizgesinin $w_{ij}$ ağırlıklarının matrisi | @sec:spc-graphs |
-| $d_i$ | i köşesinin derecesi, i'deki ağırlıkların toplamı | @sec:spc-graphs |
+| $d_i$ | $i$ köşesinin derecesi, $i$'deki ağırlıkların toplamı | @sec:spc-graphs |
 | $D$ | derecelerin köşegen matrisi | @sec:spc-graphs |
-| $\operatorname{vol} A$ | bir A köşe kümesinin hacmi, köşelerinin derecelerinin toplamı | @sec:spc-graphs |
-| $w(A, B)$ | i A'da ve j B'de olmak üzere $w_{ij}$ ağırlıklarının toplamı | @sec:spc-graphs |
+| $\operatorname{vol} A$ | bir $A$ köşe kümesinin hacmi, köşelerinin derecelerinin toplamı | @sec:spc-graphs |
+| $w(A, B)$ | $i$ $A$'da ve $j$ $B$'de olmak üzere $w_{ij}$ ağırlıklarının toplamı | @sec:spc-graphs |
 | $L_{\mathrm{sym}}$ | $D^{-1/2} L D^{-1/2}$ normalleştirilmiş Laplasyeni | @sec:spc-laplacians |
 | $L_{\mathrm{rw}}$ | $D^{-1} L$ rastgele yürüyüş Laplasyeni | @sec:spc-laplacians |
 | $\lambda_j$ | bir Laplasyenin, en küçüğünden başlayarak numaralanan özdeğerleri | @sec:spc-laplacians |
 | $R(g)$ | $g^{\mathsf T} L g / g^{\mathsf T} D g$ Rayleigh bölümü | @sec:spc-laplacians |
 | $\operatorname{RatioCut}(A_1, \dots, A_k)$ | oran kesimi, $w(A_j, \bar A_j) / \lvert A_j \rvert$'lerin toplamı | @sec:spc-cuts |
 | $\operatorname{Ncut}(A_1, \dots, A_k)$ | normalleştirilmiş kesim, $w(A_j, \bar A_j) / \operatorname{vol} A_j$'lerin toplamı | @sec:spc-cuts |
-| $t_i$ | i köşesinin spektral gömmedeki noktası | @sec:spc-algorithm |
+| $t_i$ | $i$ köşesinin spektral gömmedeki noktası | @sec:spc-algorithm |
 | $E$ | gruplar arasındaki ağırlıkların Laplasyeni | @sec:spc-perturbation |
 | $\delta$ | $\lambda_{k + 1}(L_0) - \lambda_k(L)$ boşluğu | @sec:spc-perturbation |
-| $\varphi(S)$ | bir S köşe kümesinin iletkenliği | @sec:spc-cheeger |
+| $\varphi(S)$ | bir $S$ köşe kümesinin iletkenliği | @sec:spc-cheeger |
 | $\varphi(G)$ | bir çizgenin iletkenliği, bir kümenin en küçük iletkenliği | @sec:spc-cheeger |

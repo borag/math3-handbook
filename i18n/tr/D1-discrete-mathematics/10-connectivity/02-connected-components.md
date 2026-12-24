@@ -1,7 +1,7 @@
 ---
 title: Bağlantılı çizgeler ve bileşenler
 source: content/D1-discrete-mathematics/10-connectivity/02-connected-components.md
-source_hash: "66b471d0"
+source_hash: "eae66c47"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

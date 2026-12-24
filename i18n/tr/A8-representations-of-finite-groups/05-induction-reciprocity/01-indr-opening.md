@@ -1,7 +1,7 @@
 ---
 title: "Bir alt gruptan gruba"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/01-indr-opening.md
-source_hash: "976a1309"
+source_hash: "e9971088"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $V$'yi, $r = (1\ 2\ 3)$ olmak üzere $C_3 = \langle r \rangle$'ye kısıtlayın.
 
 $V$'yi bunun yerine $C_2 = \langle (1\ 2) \rangle$'ye kısıtlayın. $(1\ 2)$ yansımasının özdeğerleri $1$ ve $-1$'dir. Demek ki $\operatorname{Res}\chi = 1 + \varepsilon$ olur; burada $\varepsilon$, $C_2$'nin aşikâr olmayan karakteridir.
 
-Her iki durumda da $\chi$'nin $2$ olan derecesi, derecesi $1$ olan karakterler arasında bölüşülür. Değişmeli bir grubun yalnızca derecesi $1$ olan karakterleri vardır (@thm:rgal-abelian-degree-one), bu yüzden herhangi bir temsilin değişmeli bir alt gruba kısıtlaması doğruların toplamıdır. Kısım 5.5 bunu tersine çevirir: bir alt gruba kısıtlamalar, $G$'nin indirgenemez karakterlerinin derecelerini sınırlar.
+Her iki durumda da $\chi$'nin $2$ olan derecesi, derecesi $1$ olan karakterler arasında bölüşülür. Değişmeli bir grubun indirgenemez karakterlerinin hepsinin derecesi $1$'dir (@thm:rgal-abelian-degree-one), bu yüzden herhangi bir temsilin değişmeli bir alt gruba kısıtlaması doğruların toplamıdır. Kısım 5.5 bunu tersine çevirir: bir alt gruba kısıtlamalar, $G$'nin indirgenemez karakterlerinin derecelerini sınırlar.
 
 ## İki grup üzerinde iç çarpımlar
 

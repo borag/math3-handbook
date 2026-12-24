@@ -1,7 +1,7 @@
 ---
 title: Tipli terimlerin hesapladığı fonksiyonlar
 source: content/F7-type-theory/02-simple-types/07-stlc-expressive.md
-source_hash: "fd40773a"
+source_hash: "b8ae35be"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -85,13 +85,13 @@ Genişletilmiş polinomlar, her $k$ için $\mathbb{N}^k \to \mathbb{N}$ fonksiyo
 
 3\. kural olmadan bunlar doğal katsayılı polinomlardır. Kuralla birlikte bir fonksiyon, sıfır testleriyle ayrılan sonlu sayıda bölgenin her birinde farklı bir polinom alabilir. Örneğin $\operatorname{ifzero}(n_1, n_2, n_1 \cdot n_2)$, $n_1 = 0$ ise $n_2$, değilse $n_1 n_2$'dir.
 
-::: theorem thm:stlc-schwichtenberg (Schwichtenberg)
+::: theorem thm:stlc-schwichtenberg (Schwichtenberg) {lean="none: the proof needs the normal forms of all closed terms from numerals to numerals and the extended polynomials, which is long"}
 Bir $\mathbb{N}^k \to \mathbb{N}$ fonksiyonu ancak ve ancak genişletilmiş bir polinom ise basit tipli λ-hesabında $N$ tipinde tanımlanabilirdir.
 :::
 
 Teoremi ispatsız veriyoruz [@schwichtenberg1975]. Bir yön @exr:stlc-extended alıştırmasıdır: yukarıdaki üç terim, sabitler ve izdüşümlerle birlikte her genişletilmiş polinomu verir. Öbür yön, $N \to \cdots \to N \to N$ tipinde kapalı bir normal terim alır ve fonksiyonu terimin biçiminden okur. Bu, @lem:stlc-closed-normal içindeki türden normal terim çözümlemesiyle yapılır. Bir sonuç yalnızca teoremin ifadesini gerektirir.
 
-::: proposition prop:stlc-no-predecessor (Öncel fonksiyonu yoktur)
+::: proposition prop:stlc-no-predecessor (Öncel fonksiyonu yoktur) {lean="none: the proof needs the theorem of Schwichtenberg, which is not yet in Lean"}
 $\operatorname{pred}(0) = 0$ ve $\operatorname{pred}(n + 1) = n$ ile verilen öncel fonksiyonu $N$ tipinde tanımlanamaz. $n \mapsto 2^n$ de tanımlanamaz.
 :::
 

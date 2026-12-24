@@ -1,7 +1,7 @@
 ---
 title: Regüler yüzeyler
 source: content/G3-curves-and-surfaces/03-regular-surfaces/01-rsf-definition.md
-source_hash: "6d779859"
+source_hash: "eafa8aef"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Coğrafyacılar enlem ve boylam kullanır. Şu dönüşümü ele alın:
 $$ \mathbf{x}(\theta, \varphi) = (\cos\varphi\cos\theta, \ \cos\varphi\sin\theta, \ \sin\varphi) , \qquad U = \{ 0 < \theta < 2\pi, \ -\pi/2 < \varphi < \pi/2 \} , $$ {#eq:rsf-spherical}
 burada $\theta$ boylam, $\varphi$ enlemdir. O zaman $\mathbf{x}_\theta \times \mathbf{x}_\varphi = \cos\varphi\,\mathbf{x}$ olur ve bunun uzunluğu $U$ üzerinde $\cos\varphi > 0$'dır. Görüntü, küreden, kuzey kutbundan güney kutbuna giden kapalı yarım çember $C = \{ (x, 0, z) \in S^2 : x \ge 0 \}$ çıkarılarak elde edilir. Bu küme $S^2$'de açıktır, çünkü $C$, $\mathbb{R}^3$'te kapalıdır.
 
-Ters dönüşüm süreklidir. Enlem $\varphi = \arcsin z$'dir. Boylam için, $C$ dışındaki bir noktada $\rho > 0$ olmak üzere $(x, y) = \rho(\cos\theta, \sin\theta)$ yazılır ve $\theta \in (0, 2\pi)$, pozitif $x$ ekseni boyunca kesmeyen açıdır:
+Ters dönüşüm süreklidir. Enlem $\varphi = \arcsin z$'dir. Boylam için, $C$ dışındaki bir noktada $\rho > 0$ olmak üzere $(x, y) = \rho(\cos\theta, \sin\theta)$ yazılır ve $\theta \in (0, 2\pi)$, kesiği pozitif $x$ ekseni boyunca olan açıdır:
 $$ \theta = \pi + 2\arctan\frac{y}{x - \rho} , \qquad \rho = \sqrt{x^2 + y^2} . $$
 $-(x, y)$ noktasının açısı $\theta - \pi \in (-\pi, \pi)$'dir ve bu formül onun için yarım açı formülüdür. $x - \rho$ paydası ancak ve ancak nokta $\{ y = 0, \ x \ge 0 \}$ yarı düzleminin dışındaysa negatiftir, bu yüzden formül, $\mathbb{R}^3$'ün $x - \rho < 0$ olan açık kümesinde süreklidir. Böylece @lem:rsf-continuous-inverse uygulanır. Kesiği öbür tarafa koyan, aynı biçimli ikinci bir harita $C$'yi kutuplar dışında örter ve bir yarım küre haritası kutupları örter. Kutuplar bütün meridyenlerin buluştuğu yerlerdir. Bu biçimdeki hiçbir harita kutupları içermez, çünkü orada $\cos\varphi = 0$'dır.
 

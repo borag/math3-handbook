@@ -1,7 +1,7 @@
 ---
 title: Projektif uzaylar ve Grassmann manifoldları
 source: content/G4-manifolds/01-smooth-manifolds/05-smf-projective.md
-source_hash: "7a223ac6"
+source_hash: "868864ab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $\lambda$ çarpanı sadeleştiği için değer, $\mathbf{x}$'in doğru üzerinde
 $\mathbb{R}P^2$'nin afin haritaları. $0$'dan geçen bir $\ell$ doğrusu $x = 1$, $y = 1$ ve $z = 1$ düzlemleriyle birer noktada kesişir. Bu noktalar, doğrunun üç haritadaki koordinatlarını verir. Kesikli $\ell'$ doğrusu $x = 0$ düzleminde yer alır. $x = 1$ düzlemiyle kesişmez, bu yüzden $U_1$ tanım kümesinde değildir.
 :::
 
-::: theorem thm:smf-projective (Projektif uzay bir manifolddur)
+::: theorem thm:smf-projective (Projektif uzay bir manifolddur) {lean="none: Mathlib has the projective space of a vector space, but not its structure as a manifold"}
 $\mathbb{R}P^n$ kompakt bir topolojik $n$-manifolddur ve $n + 1$ afin harita onun bir pürüzsüz atlasını oluşturur. Geçiş dönüşümleri
 $$ \varphi_j \circ \varphi_i^{-1}(\mathbf{u}) = \varphi_j[\mathbf{v}] , \qquad \mathbf{v} = (u^1, \dots, u^{i-1}, 1, u^i, \dots, u^n) , $$
 ile verilir ve $v^j \ne 0$ olan $\mathbf{u}$'ların açık kümesi üzerinde tanımlıdır.
@@ -60,7 +60,7 @@ Gerçekten, $S$'nin $Q$ boyunca $P$ üzerine izdüşümü birebirdir, çünkü �
 
 Koordinatlarla: $n$ indisten $k$ tanesini, yani bir $I$ kümesini seçin. $P$, $i \in I$ için $\mathbf{e}_i$ koordinat vektörlerinin germesi, $Q$ ise öbürlerinin germesi olsun. Bir $S$ alt uzayı, rankı $k$ olan $n \times k$ boyutlu bir $X$ matrisinin sütun uzayıdır. $S \in U_Q$ olması, indisleri $I$ içinde olan satırların $k \times k$ boyutlu $X_I$ matrisinin tersinir olmasıyla eşdeğerdir. $X X_I^{-1}$ matrisi de $S$'yi gerer ve indisleri $I$ içinde olan satırları birim matrisi oluşturur. Öbür $n - k$ satırı, $A$'nın $(n - k) \times k$ boyutlu matrisini oluşturur.
 
-::: proposition prop:smf-grassmannian-dimension (Grassmann manifoldu $k(n - k)$ boyutlu bir manifolddur)
+::: proposition prop:smf-grassmannian-dimension (Grassmann manifoldu $k(n - k)$ boyutlu bir manifolddur) {lean="none: Mathlib has no smooth structure on the Grassmannian"}
 $\dim P = k$ olan bütün $\mathbb{R}^n = P \oplus Q$ ayrışımları için $(U_Q, \varphi_{P,Q})$ haritaları @thm:smf-chart-lemma koşullarını sağlar. Dolayısıyla $\mathrm{Gr}(k, \mathbb{R}^n)$, $k(n - k)$ boyutlu bir pürüzsüz manifolddur. $k = 1$ için bu, aynı topolojiye ve aynı pürüzsüz yapıya sahip $\mathbb{R}P^{n-1}$'dir.
 :::
 

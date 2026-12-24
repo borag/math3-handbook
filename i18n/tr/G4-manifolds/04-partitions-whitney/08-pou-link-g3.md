@@ -1,7 +1,7 @@
 ---
 title: Üçgenlemeler
 source: content/G4-manifolds/04-partitions-whitney/08-pou-link-g3.md
-source_hash: "a450925e"
+source_hash: "2f62df41"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,13 +12,13 @@ Bir yüzey üçgenlere, $n$ boyutlu bir manifold da $n$ boyutlu simplekslere kes
 
 $\mathbb{R}^N$ içinde $k$ boyutlu bir simpleks, genel konumdaki $k + 1$ noktanın dışbükey örtüsüdür: bir doğru parçası, bir üçgen, bir dörtyüzlü ve böyle devam eder. Bir simpleksel kompleks $K$, $\mathbb{R}^N$ içinde, üyelerinin yüzlerini içeren ve herhangi iki üyesinin ortak bir yüzde kesiştiği ya da hiç kesişmediği simpleksler ailesidir. Ayrıca her noktanın, üyelerin yalnızca sonlu sayıda olanıyla kesişen bir komşuluğu vardır. Birleşimi $\lvert K \rvert$, $\mathbb{R}^N$ içinde kapalı bir alt kümedir.
 
-::: definition def:pou-triangulation (Manifoldun üçgenlemesi)
+::: definition def:pou-triangulation (Manifoldun üçgenlemesi) {lean="none: this library has no triangulations of manifolds yet"}
 $M$ pürüzsüz bir $n$ boyutlu manifold olsun. Bir $t \colon \lvert K \rvert \to M$ homeomorfizmasıyla birlikte verilen bir $K$ simpleksel kompleksine $M$ için bir **manifoldun üçgenlemesi** (triangulation of a manifold) denir. $t$'nin $K$'nın her kapalı $\sigma$ simpleksine kısıtlaması, $\sigma$'nın kendi düzlemindeki bir komşuluğunda pürüzsüz bir dönüşüme genişliyorsa üçgenleme pürüzsüzdür. Bu dönüşümün $\sigma$'nın her noktasında birebir bir diferansiyeli olmalıdır.
 :::
 
 Dönel simidin $9$ köşeli pürüzsüz bir üçgenlemesi vardır: açıların $[0, 2\pi]^2$ karesini $3 \times 3$ kareden oluşan bir ızgaraya bölün ve her kareyi bir köşegen boyunca kesin. Sonra $18$ üçgeni simide gönderin. Izgara her yönde $3$ kare ister. $2$ kare olsaydı iki farklı üçgenin üç köşesi aynı olurdu ve simpleksel kompleks buna izin vermez.
 
-::: theorem thm:pou-triangulation (Pürüzsüz manifoldların üçgenlemeleri vardır)
+::: theorem thm:pou-triangulation (Pürüzsüz manifoldların üçgenlemeleri vardır) {lean="none: Mathlib has no triangulations of manifolds"}
 Her pürüzsüz manifoldun pürüzsüz bir üçgenlemesi vardır. Bir manifoldun herhangi iki pürüzsüz üçgenlemesinin, simpleksel kompleks olarak izomorf olan altbölüntüleri vardır.
 :::
 

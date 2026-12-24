@@ -1,7 +1,7 @@
 ---
 title: "Kombinatörler"
 source: content/F5-computability/05-lambda-calculus/07-lcalc-combinators.md
-source_hash: "9f122601"
+source_hash: "0727cf4a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

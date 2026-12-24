@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/T4-elliptic-curves/01-plane-cubics/notes.md
-source_hash: "50cdb04a"
+source_hash: "8338029e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Fermat, Bachet'nin basımını okudu ve gözlemlerini kenar boşluğuna yazdı. 
 
 Newton'un 1704'te Opticks ile birlikte basılan *Enumeratio linearum tertii ordinis* adlı eseri [@newton1704] gerçek düzlem kübiklerini sınıflandırdı. Her kübiği, biri $y^2 = ax^3 + bx^2 + cx + d$ olan birkaç biçimden birine getirdi ve 72 tür saydı. Ayrıca her kübiğin, beş ıraksak parabolden birinin izdüşümü olduğunu gördü. @exr:cubc-newton içindeki beş biçim onundur.
 
-Poincaré'nin 1901 tarihli, cebirsel eğrilerin aritmetiği üzerine uzun makalesi [@poincare1901] kiriş-teğet kuralını bir yapıya dönüştürdü. Bir kübiğin rasyonel noktalarını kuralın altında kapalı bir küme olarak inceledi ve diğer bütün noktaların kendilerinden elde edildiği en az nokta sayısını sordu. Bu yapının serbest kısmı Bölüm 4'teki ranktır. Mordell 1922'de bunun sonlu olduğunu ispatladı.
+Poincaré'nin 1901 tarihli, cebirsel eğrilerin aritmetiği üzerine uzun makalesi [@poincare1901] kiriş-teğet kuralını bir yapıya dönüştürdü. Bir kübiğin rasyonel noktalarını kuralın altında kapalı bir küme olarak inceledi ve diğer bütün noktaların kendilerinden elde edildiği en az nokta sayısını sordu. Bölüm 4'teki rank, serbest kısmın üreteçlerinin sayısıdır. Mordell 1922'de sonlu sayıda noktanın yettiğini ispatladı.
 
 ## Buradan nereye
 

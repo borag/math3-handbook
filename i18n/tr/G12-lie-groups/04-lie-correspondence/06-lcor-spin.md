@@ -1,7 +1,7 @@
 ---
 title: "Spin grupları ve küçük boyutlu gruplar"
 source: content/G12-lie-groups/04-lie-correspondence/06-lcor-spin.md
-source_hash: "8f8651d9"
+source_hash: "deb96cfe"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 $n \ge 3$ olsun. $\mathrm{Spin}(n)$ **spin grubu** (spin group), $SO(n)$'nin evrensel örtü grubudur.
 :::
 
-Bu grup kompakttır, çünkü düzgün örtülen her kompakt kümenin iki kopyasıyla örtülür ve böyle sonlu sayıda küme $SO(n)$'yi örter. Boyutu $n(n - 1)/2$'dir ve $SO(n)$ üzerinde izomorfizma farkıyla biriciktir. $\mathrm{Spin}(n) \to SO(n)$'nin çekirdeği iki elemanlı bir merkezî alt gruptur. $n \le 6$ için spin grubu Bölüm 1'in klasik gruplarından biridir, $n = 4$ için ise ikisinin çarpımıdır.
+Bu grup kompakttır, çünkü $SO(n)$, düzgün örtülen sonlu sayıda kompakt kümenin birleşimidir ve bunların her birinin ters görüntüsü o kümenin iki kopyasından oluşur. Boyutu $n(n - 1)/2$'dir ve $SO(n)$ üzerinde izomorfizma farkıyla biriciktir. $\mathrm{Spin}(n) \to SO(n)$'nin çekirdeği iki elemanlı bir merkezî alt gruptur. $n \le 6$ için spin grubu Bölüm 1'in klasik gruplarından biridir, $n = 4$ için ise ikisinin çarpımıdır.
 
 ::: theorem thm:lcor-low-rank (Küçük boyutta örtüler) {lean="none: the proof is long and is left to a later pass"}
 Aşağıdaki dönüşümler, sağdaki grup üzerine Lie grubu homomorfizmalarıdır ve her çekirdeğin iki elemanı vardır.
@@ -48,7 +48,7 @@ $A$ çekirdekte olsun. O zaman her $X \in V$ için $AX = XA$'dır. $t = 1$ ve $u
 $$ s'_{12} = s_{34} , \; s'_{13} = -s_{24} , \; s'_{14} = s_{23} , \; s'_{23} = s_{14} , \; s'_{24} = -s_{13} , \; s'_{34} = s_{12} . $$ {#eq:lcor-dual}
 $\operatorname{Pf}(S) = s_{12}s_{34} - s_{13}s_{24} + s_{14}s_{23}$, $S$'nin Pfaffian'ı olsun. Doğrudan bir çarpma $SS' = -\operatorname{Pf}(S)I$ verir ve $\det S = \operatorname{Pf}(S)^2$'dir. $A \in SU(4)$ için şunu iddia ediyoruz:
 $$ (ASA^T)' = \bar A S' A^* . $$ {#eq:lcor-dual-rule}
-Önce $\det S \ne 0$ olsun. O zaman $\operatorname{Pf}(ASA^T)^2 = \det(ASA^T) = \det S = \operatorname{Pf}(S)^2$'dir. Demek ki sürekli $A \mapsto \operatorname{Pf}(ASA^T)$ fonksiyonu, bağlantılı $SU(4)$ grubu üzerinde yalnızca iki değer alır. Bu fonksiyon sabittir ve değeri $I$'daki değerdir, yani $\operatorname{Pf}(S)$'dir. Şimdi $S' = -\operatorname{Pf}(S)S^{-1}$'dir ve
+Önce $\det S \ne 0$ olsun. O zaman $\operatorname{Pf}(ASA^T)^2 = \det(ASA^T) = \det S = \operatorname{Pf}(S)^2$'dir. Demek ki sürekli $A \mapsto \operatorname{Pf}(ASA^T)$ fonksiyonu, bağlantılı $SU(4)$ grubu üzerinde en çok iki değer alır. Bu fonksiyon sabittir ve değeri $I$'daki değerdir, yani $\operatorname{Pf}(S)$'dir. Şimdi $S' = -\operatorname{Pf}(S)S^{-1}$'dir ve
 $$ (ASA^T)' = -\operatorname{Pf}(S)(ASA^T)^{-1} = (A^T)^{-1}S'A^{-1} = \bar AS'A^* . $$
 @eq:lcor-dual-rule eşitliğinin iki tarafı da $S$'ye göre doğrusaldır ve $\det S \ne 0$ olan matrisler $E$ içinde yoğundur. Demek ki kural her $S$ için geçerlidir.
 

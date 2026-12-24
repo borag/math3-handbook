@@ -1,7 +1,7 @@
 ---
 title: "Maschke teoremi"
 source: content/A8-representations-of-finite-groups/02-maschke/02-msk-maschke.md
-source_hash: "7f2dd6d3"
+source_hash: "c52a18c4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -96,7 +96,7 @@ Düzenli temsil, kendi üzerinde bir modül olarak $k[G]$'dir ve boyutu sonludur
 
 Karakteristik üzerindeki koşul hiçbir grup için kaldırılamaz.
 
-::: proposition prop:msk-converse (Maschke teoreminin karşıtı)
+::: proposition prop:msk-converse (Maschke teoreminin karşıtı) {lean="none: the proof needs a submodule of the regular module with no complement in characteristic p, which is long and left to a later pass"}
 $\operatorname{char} k$, $|G|$'yi bölüyorsa $k[G]$ yarı basit değildir. $N = \sum_{g \in G} g$ elemanı, düzenli temsilin, değişmez tümleyeni olmayan bir $kN$ alt temsilini gerer ve $N^2 = 0$ olur.
 :::
 

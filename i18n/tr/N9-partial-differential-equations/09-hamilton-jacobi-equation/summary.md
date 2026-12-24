@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/summary.md
-source_hash: "d5370768"
+source_hash: "777add57"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $d_K$ | bir noktadan kapalı K kümesine uzaklık | @sec:phj-opening |
-| $H$ | Hamilton fonksiyonu, p eğiminin bir fonksiyonu | @sec:phj-hamilton |
-| $L$ | bir H Hamilton fonksiyonunun Lagranjiyeni, onun dışbükey eşleniği | @sec:phj-duality |
-| $\theta$ | H Hamilton fonksiyonunun düzgün dışbükeylik sabiti | @sec:phj-uniqueness |
+| $d_K$ | bir noktadan kapalı $K$ kümesine uzaklık | @sec:phj-opening |
+| $H$ | Hamilton fonksiyonu, $p$ eğiminin bir fonksiyonu | @sec:phj-hamilton |
+| $L$ | bir $H$ Hamilton fonksiyonunun Lagranjiyeni, onun dışbükey eşleniği | @sec:phj-duality |
+| $\theta$ | $H$ Hamilton fonksiyonunun düzgün dışbükeylik sabiti | @sec:phj-uniqueness |

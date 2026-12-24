@@ -1,7 +1,7 @@
 ---
 title: Cartan formülü
 source: content/G4-manifolds/08-forms-on-manifolds/05-dfm-cartan.md
-source_hash: "69a3276b"
+source_hash: "baf43387"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Bu, @alg:dfm-d algoritmasının adım 3'üdür.
 
 Aynı üç kurala sahip ikinci bir operatör, $d$ ve içsel çarpımdan kurulur.
 
-::: theorem thm:dfm-cartan (Cartan formülü)
+::: theorem thm:dfm-cartan (Cartan formülü) {lean="none: the statement uses the Lie derivative, which this library has not defined yet"}
 $M$ üzerinde bir $X$ vektör alanı ve bir $\omega$ formu için,
 $$ \mathcal{L}_X \omega = d(i_X \omega) + i_X(d\omega) . $$ {#eq:dfm-cartan}
 :::
@@ -67,7 +67,7 @@ Son adım için $dx \wedge dy(v, w) = e_3 \cdot (v \times w)$ olur ve teğet vek
 $\mathbb{R}^n$ üzerinde $\mathrm{vol} = dx^1 \wedge \dots \wedge dx^n$ olsun. Bir $X$ vektör alanı için @eq:dfm-interior-covectors şunu verir:
 $$ i_X \mathrm{vol} = \sum_{i=1}^n (-1)^{i-1} X^i \, dx^1 \wedge \dots \wedge \widehat{dx^i} \wedge \dots \wedge dx^n . $$
 
-::: proposition prop:dfm-divergence-free (Diverjans ve hacim)
+::: proposition prop:dfm-divergence-free (Diverjans ve hacim) {lean="none: the statement uses the Lie derivative, which this library has not defined yet"}
 $\mathbb{R}^n$'nin bir açık kümesi üzerinde bir $X$ vektör alanı için $\mathcal{L}_X \mathrm{vol} = (\operatorname{div} X) \, \mathrm{vol}$ olur. Dolayısıyla $X$'in akışı, ancak ve ancak $\operatorname{div} X = 0$ ise hacim formunu korur.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Kesitler ve çatılar
 source: content/G4-manifolds/06-vector-bundles/03-vbd-sections.md
-source_hash: "548aba3c"
+source_hash: "8c81585c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Bir $(U, (x^i))$ haritası, $TM$'nin $U$ üzerindeki $\partial/\partial x^1, \do
 $M$ üzerindeki rankı $k$ olan bir $E$ vektör demeti, $M \times \mathbb{R}^k$ çarpımına izomorfsa, yani bir global aşikârlaştırması varsa **aşikâr demet** (trivial bundle) adını alır. $M \times \mathbb{R}^k$ çarpım demeti için $\varepsilon^k$ yazarız.
 :::
 
-::: theorem thm:vbd-frame-trivial (Çatılar ve aşikârlaştırmalar)
+::: theorem thm:vbd-frame-trivial (Çatılar ve aşikârlaştırmalar) {lean="none: this library has not stated it yet"}
 $E$, $M$ üzerinde rankı $k$ olan bir vektör demeti ve $U \subseteq M$ açık olsun. $U$ üzerindeki her $s_1, \dots, s_k$ yerel çatısı için, $\Phi(s_i(p)) = (p, \mathbf{e}_i)$ koşulunu sağlayan, $U$ üzerinde tek bir $\Phi$ yerel aşikârlaştırması vardır. Özel olarak, $E$ ancak ve ancak bir global çatısı varsa aşikârdır.
 :::
 
@@ -44,7 +44,7 @@ Pürüzsüz bir $M$ manifoldunun $TM$ teğet demeti aşikârsa, yani $TM$'nin bi
 
 $\mathbb{R}^n$'nin her açık kümesi, $\partial/\partial x^1, \dots, \partial/\partial x^n$ çatısıyla paralelleştirilebilirdir. Çember, @sec:vbd-pictures içindeki $\partial_\theta$ çatısıyla paralelleştirilebilirdir. @eq:smf-torus ile verilen dönel simitte, $\partial/\partial u$ ve $\partial/\partial v$ açı alanları bütün $T^2$ üzerinde pürüzsüzdür, çünkü iki açı haritası arasındaki fark bir ötelemedir. Bu alanlar her teğet düzlemin bir tabanıdır. Böylece simit paralelleştirilebilirdir (@exr:vbd-tt2). Sıradaki örnek $S^3$ küresidir. $\mathbb{R}^4$'ün bir noktasını $i^2 = j^2 = k^2 = ijk = -1$ olmak üzere $q = x_1 + x_2 i + x_3 j + x_4 k$ kuaterniyonu olarak yazın.
 
-::: proposition prop:vbd-ts3-trivial (S^3 küresi paralelleştirilebilirdir)
+::: proposition prop:vbd-ts3-trivial (S^3 küresi paralelleştirilebilirdir) {lean="none: this library has not stated it yet"}
 $q \in S^3$ için $X_1(q) = iq$, $X_2(q) = jq$ ve $X_3(q) = kq$ olsun; bunlar kuaterniyon çarpımlarıdır. Koordinatlarda,
 $$ X_1 = (-x_2, x_1, -x_4, x_3) , \quad X_2 = (-x_3, x_4, x_1, -x_2) , \quad X_3 = (-x_4, -x_3, x_2, x_1) . $$ {#eq:vbd-s3-frame}
 Bunlar $S^3$ üzerinde pürüzsüz vektör alanlarıdır ve her $q$ noktasında $T_qS^3$'ün bir ortonormal tabanıdır. Böylece $TS^3$ aşikârdır.
@@ -62,7 +62,7 @@ Bunlar @exr:vff-s3-frame içindeki alanlardır. $X_1$ alanı, @prop:vff-odd-sphe
 
 Aynı yapı oktonyonlarla, $S^7$'nin paralelleştirilebilir olduğunu gösterir. Bott ile Milnor'a ve Kervaire'e ait 1958 tarihli bir teorem, paralelleştirilebilir kürelerin yalnızca $S^0$, $S^1$, $S^3$ ve $S^7$ olduğunu söyler. $S^2$ küresi paralelleştirilebilir değildir.
 
-::: theorem thm:vbd-ts2-nontrivial (S^2 küresinin teğet demeti)
+::: theorem thm:vbd-ts2-nontrivial (S^2 küresinin teğet demeti) {lean="none: the proof needs the hairy ball theorem, which Mathlib does not have"}
 $TS^2$ teğet demeti aşikâr değildir: $S^2$ üzerinde, her $p$ noktasında $T_pS^2$'nin bir tabanı olan iki pürüzsüz vektör alanı yoktur.
 :::
 

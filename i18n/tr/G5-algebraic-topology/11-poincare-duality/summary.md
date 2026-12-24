@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/G5-algebraic-topology/11-poincare-duality/summary.md
-source_hash: "6f10353d"
+source_hash: "6b5ecb8e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $[M]$ | kapalı ve yönlendirilmiş bir M manifoldunun temel sınıfı | @sec:pdual-fundamental-class |
+| $[M]$ | kapalı ve yönlendirilmiş bir $M$ manifoldunun temel sınıfı | @sec:pdual-fundamental-class |
 | $\varphi \frown \sigma$, $a \frown x$ | bir kozincir ile bir zincirin ya da bir kohomoloji sınıfı ile bir homoloji sınıfının kap çarpımı | @sec:pdual-cap |
 | $\varinjlim$ | değişmeli grupların bir yönlendirilmiş sisteminin direkt limiti | @sec:pdual-duality |
-| $H^k_c(M; R)$ | bir M manifoldunun kompakt destekli kohomolojisi H^k_c(M; R) | @sec:pdual-duality |
-| $D_M$ | yönlendirilmiş bir M manifoldunun H^k_c(M; R)'den H_(n-k)(M; R)'ye Poincaré dualite dönüşümü | @sec:pdual-duality |
-| $Q_M$ | boyutu çift sayı olan, kapalı ve yönlendirilmiş bir M manifoldunun kesişim formu | @sec:pdual-consequences |
+| $H^k_c(M; R)$ | bir $M$ manifoldunun kompakt destekli kohomolojisi $H^k_c(M; R)$ | @sec:pdual-duality |
+| $D_M$ | yönlendirilmiş bir $M$ manifoldunun $H^k_c(M; R)$'den $H_{n-k}(M; R)$'ye Poincaré dualite dönüşümü | @sec:pdual-duality |
+| $Q_M$ | boyutu çift sayı olan, kapalı ve yönlendirilmiş bir $M$ manifoldunun kesişim formu | @sec:pdual-consequences |

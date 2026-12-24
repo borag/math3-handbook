@@ -1,7 +1,7 @@
 ---
 title: "Polinomlar için karşılıklılık"
 source: content/T5-local-fields/10-positive-characteristic/04-lpos-reciprocity.md
-source_hash: "1c35801e"
+source_hash: "1bdb7afe"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 ## Sembol
 
 ::: definition def:lpos-symbol (Polinomlar için kuadratik sembol)
-$a \in A$ olsun ve $P$ monik ve indirgenemez olsun. $P \mid a$ ise $\left(\frac aP\right) = 0$ koyuyoruz. Aksi hâlde sembol, $a$, $P$ modülünde bir kareyse $1$, değilse $-1$'dir. Birbirine eşit olabilen indirgenemez çarpanlarla monik bir $b = P_1 \cdots P_r$ polinomu için şunu koyuyoruz:
+$a \in A$ olsun ve $P$ monik ve indirgenemez olsun. $P \mid a$ ise $\left(\frac aP\right) = 0$ koyuyoruz. Aksi hâlde sembol, $a$, $P$ modülünde bir kareyse $1$, değilse $-1$'dir. Birbirine eşit olabilen monik indirgenemez çarpanlarla monik bir $b = P_1 \cdots P_r$ polinomu için şunu koyuyoruz:
 $$ \left(\frac ab\right) = \prod_{i = 1}^r \left(\frac a{P_i}\right) , \qquad \left(\frac a1\right) = 1 . $$ {#eq:lpos-jacobi}
 :::
 

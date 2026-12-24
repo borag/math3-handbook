@@ -1,7 +1,7 @@
 ---
 title: "Frobenius grupları"
 source: content/A8-representations-of-finite-groups/07-burnside-paqb/06-bpq-frobenius.md
-source_hash: "54ddb45a"
+source_hash: "f07bf98a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ $G$, tümleyeni $H$ ve çekirdeği $N$ olan bir Frobenius grubu olsun ve $n = [G
 $$ |N| = |G| - n(|H| - 1) = n . $$
 Demek ki $|N||H| = |G|$ ve $N \cap H = 1$ olur. Ama $N$'nin çarpma altında kapalı olduğu açık değildir.
 
-::: theorem thm:bpq-frobenius-kernel (Frobenius teoremi)
+::: theorem thm:bpq-frobenius-kernel (Frobenius teoremi) {lean="none: Frobenius's theorem on the kernel is not in Mathlib, and its proof by characters is long and left to a later pass"}
 Tümleyeni $H$ olan bir $G$ Frobenius grubunun $N$ çekirdeği bir normal alt gruptur ve $G = NH$ ile $N \cap H = 1$ olur.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Tam doğrusal olmayan denklemler"
 source: content/N11-elliptic-equations/10-krylov-safonov/07-eks-nonlinear.md
-source_hash: "bc24d1b4"
+source_hash: "414fc2af"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -45,12 +45,12 @@ Evans ve Krylov bunu 1982'de kullandı. Teoremleri şunu söyler: $F$, @eq:eks-f
 $$ \sup_{B_{1/2}} |D^2 u| + \sup_{x \ne y \in B_{1/2}} \frac{|D^2 u(x) - D^2 u(y)|}{|x - y|^\gamma} \le C \big( \sup_{B_1} |u| + |F(0)| \big) , $$ {#eq:eks-evans-krylov}
 burada $\gamma$ ve $C$ yalnızca $n$, $a_0$ ve $a_1$'e bağlıdır [@evans1982; @krylov1983]. Bununla ve $F$'nin pürüzsüz yaklaşımlarıyla süreklilik yöntemi, Bellman denkleminin, bölgenin içinde $C^{2,\gamma}$ sınıfından olan çözümlerini verir. N32 bu teoremi ispatlar. Biz onu bu ciltte hiçbir yerde kullanmıyoruz.
 
-Dışbükeylik olmadan yanıt boyuta bağlıdır. $n = 2$ için $D^2 u$'nun kestirimi, Nirenberg'in 1953'teki çalışmasının gösterdiği gibi, @eq:eks-f-elliptic koşulunu sağlayan bütün $F$'ler için doğrudur [@nirenberg1953b]. $n = 5$ için yanlıştır. Nadirashvili ve Vlăduţ her $\delta \in [0, 1)$ için, $5 \times 5$ matrisler üzerinde düzgün eliptik bir $F$ ve $F(D^2 u) = 0$'ın, $2 - \delta$ dereceden homojen ve $0$ dışında analitik olan bir çözümünü buldu [@nadirashvilivladut2013]. $\delta > 0$ için onun ikinci türevleri $0$'ın yakınında sınırsızdır. $u$'nun bağlı olmadığı ek değişkenler her $n \ge 5$ boyutunda örnekler verir. $n = 4$ için Aralık 2026 tarihli bir ön baskı, pürüzsüz bir $F$ için $\mathbb{R}^4$'te $0$'da iki kez türevlenebilir olmayan çözümler duyuruyor [@kim2026]. Henüz hakem denetiminden geçmemiştir. $n = 3$ için soru, bu satırların yazıldığı sırada bildiğimiz kadarıyla, hâlâ çözülmemiştir.
+Dışbükeylik olmadan yanıt boyuta bağlıdır. $n = 2$ için $D^2 u$'nun kestirimi, Nirenberg'in 1953'teki çalışmasının gösterdiği gibi, @eq:eks-f-elliptic koşulunu sağlayan bütün $F$'ler için doğrudur [@nirenberg1953b]. $n = 5$ için yanlıştır. Nadirashvili ve Vlăduţ her $\delta \in [0, 1)$ için, $5 \times 5$ matrisler üzerinde düzgün eliptik bir $F$ ve $F(D^2 u) = 0$'ın, $2 - \delta$ dereceden homojen ve $0$ dışında analitik olan bir çözümünü buldu [@nadirashvilivladut2013]. $\delta > 0$ için onun ikinci türevleri $0$'ın yakınında sınırsızdır. $u$'nun bağlı olmadığı ek değişkenler her $n \ge 5$ boyutunda örnekler verir. $n = 4$ için Aralık 2026 tarihli bir ön baskı, pürüzsüz bir $F$ için $\mathbb{R}^4$'te $0$'da iki kez türevlenebilir olmayan çözümler duyuruyor [@kim2026]. Henüz hakem değerlendirmesinden geçmemiştir. $n = 3$ için soru, bu satırların yazıldığı sırada bildiğimiz kadarıyla, hâlâ çözülmemiştir.
 
 Böyle bir $u$, $C^2$ sınıfından değildir; öyleyse onun bir çözüm olması ne demektir? @eq:eks-nonlinear denkleminin bir test fonksiyonuna karşı integrali işe yaramaz. Fonksiyonlarla test edilir: pürüzsüz bir fonksiyon $u$'ya bir noktada yukarıdan değiyorsa $F$'nin onun Hesse matrisindeki değeri orada $\ge 0$ olmalıdır; aşağıdan değiyorsa $\le 0$ olmalıdır. Bu bir *viskozite çözümüdür* ve N17 bu kavramı inceler. @sec:eks-abp kısmının temas kümesinde bu fikir, pürüzsüz fonksiyonların yerinde düzlemlerle, zaten vardır.
 
 ::: check chk:eks-nonlinear
 1. Bunların hangileri bütün $\mathcal{S}$ üzerinde düzgün eliptiktir: $F(N) = \operatorname{tr} N$, $F(N) = \operatorname{tr} N + \frac12 \sin(\operatorname{tr} N)$, $F(N) = \det N$?
-2. Köşegeni $(3, -1)$ olan matris için Pucci operatörünü $a_0 = 1$ ve $a_1 = 5$ ile hesaplayın.
+2. Elemanları $3$ ve $-1$ olan köşegen matris için Pucci operatörünü $a_0 = 1$ ve $a_1 = 5$ ile hesaplayın.
 3. $F$, @eq:eks-f-elliptic koşulunu sağlasın ve $u, v \in C^2(U) \cap C(\bar U)$, sınırlı bir $U$'da $\partial U$ üzerinde $u = v$ ile $F(D^2 u) = F(D^2 v)$'yi çözsün. $u = v$ olduğunu gösterin.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Algoritma"
 source: content/C5-data-analysis/09-spectral-clustering/05-spc-algorithm.md
-source_hash: "cbbf4a80"
+source_hash: "c3df5600"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

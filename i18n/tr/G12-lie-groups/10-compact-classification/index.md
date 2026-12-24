@@ -1,7 +1,7 @@
 ---
 title: "Kompakt Lie gruplarının sınıflandırılması"
 source: content/G12-lie-groups/10-compact-classification/index.md
-source_hash: "3f38ae7f"
+source_hash: "1cdd6bd2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Dört gruptan ikisi $SO(4)$ ve $SO(3) \times SU(2)$'dir. İkisinin de temel grub
 
 Bu bölümün cevabı bir kafesteki küçük bir veridir. Bir $T$ maksimal simidinin bir karakterler kafesi ve bir kapalı tek parametreli alt gruplar kafesi vardır. Birincisinde kökler, ikincisinde eş kökler bulunur. Bu iki kafes, sonlu kümeleriyle birlikte, $G$'nin kök verisidir. Kök verisinin bir kompakt bağlantılı grubu belirlediğini ve her kök verisinin ortaya çıktığını ispatlarız. İstisnai tiplerin dördü için bunun ikinci parçası, A9'un ispatsız verdiği bir Serre teoremine dayanır. Demek ki diyagramların ve kafeslerin bir listesi bütün kompakt bağlantılı grupları betimler.
 
-Kısım 10.2, bir kompakt bağlantılı grubun, bir simit ile basit parçaların çarpımının sonlu bir gruba bölümü olduğunu gösterir. Kısım 10.3 temel grubu ve merkezi kafeslerden okur. Kısım 10.4 her yarı basit karmaşık Lie cebiri için bir kompakt form kurar. Kısım 10.5 ve 10.6 kök verisini tanımlar ve sınıflandırmayı ispatlar. Kısım 10.7 basit grupların tablosunu verir. Kısım 10.8 bir istisnai grubu elle kurar: $G_2$, $\mathbb{R}^8$ üzerinde bir çarpma olan oktonyonların simetrilerinin grubudur. Kısım 10.9'da bir bilgisayar bir grubun değişmezlerini grubun tam sayılarından bulur.
+Kısım 10.2, bir kompakt bağlantılı grubun, bir simit ile basit parçaların çarpımının sonlu bir gruba bölümü olduğunu gösterir. Kısım 10.3 temel grubu ve merkezi kafeslerden okur. Kısım 10.4 her yarı basit karmaşık Lie cebiri için bir kompakt form kurar. Kısım 10.5 ve 10.6 kök verisini tanımlar ve sınıflandırmayı ispatlar. Kısım 10.7 basit grupların tablosunu verir. Kısım 10.8 bir istisnai grubu elle kurar: $G_2$, oktonyonların, yani bir çarpmayla birlikte $\mathbb{R}^8$'in simetrilerinin grubudur. Kısım 10.9'da bir bilgisayar bir grubun değişmezlerini grubun tam sayılarından bulur.
 
 Bölüm 11, kompakt olmayan grupları incelemek için Kısım 10.4'ün kompakt formunu kullanır.
 

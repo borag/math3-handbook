@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D11-olympiad-combinatorics/07-bijections/summary.md
-source_hash: "61d35efa"
+source_hash: "256d2930"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D12-algorithms/01-ram-amortized/summary.md
-source_hash: "c32b3baf"
+source_hash: "1cd30470"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,4 +20,4 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\Phi(D)$ | bir D veri yapısının potansiyeli; en az 0 olan ve başlangıç durumu için 0 olan bir sayı | @sec:amz-potential |
+| $\Phi(D)$ | bir $D$ veri yapısının potansiyeli; en az 0 olan ve başlangıç durumu için 0 olan bir sayı | @sec:amz-potential |

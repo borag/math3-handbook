@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A5-galois-theory/07-cyclotomic/summary.md
-source_hash: "60faf689"
+source_hash: "8238e35f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,6 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\Phi_n(x)$ | n. siklotomik polinom; ilkel n. dereceden birim kökler zeta üzerinden x - zeta çarpanlarının çarpımı | @sec:cycl-polynomials |
-| $\varphi(n)$ | Euler phi fonksiyonu: 1 <= k <= n koşulunu sağlayan ve n ile aralarında asal olan k sayılarının sayısı | @sec:cycl-roots |
-| $(\mathbb{Z}/n\mathbb{Z})^{\times}$ | n modülünde tersinir elemanlar; tersi olan sınıflar | @sec:cycl-galois |
+| $\Phi_n(x)$ | $n$. siklotomik polinom; ilkel $n$. dereceden birim kökler $\zeta$ üzerinden $x - \zeta$ çarpanlarının çarpımı | @sec:cycl-polynomials |
+| $\varphi(n)$ | Euler phi fonksiyonu: $1 \le k \le n$ koşulunu sağlayan ve $n$ ile aralarında asal olan $k$ sayılarının sayısı | @sec:cycl-roots |
+| $(\mathbb{Z}/n\mathbb{Z})^{\times}$ | $n$ modülünde tersinir elemanlar; tersi olan sınıflar | @sec:cycl-galois |

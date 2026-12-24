@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N11-elliptic-equations/01-sobolev-spaces/summary.md
-source_hash: "83d975f1"
+source_hash: "23bc3b2a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,11 +21,11 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $V \Subset U$ | V'nin kapanışı kompakttır ve U'nun içindedir | @sec:esb-weak |
-| $W^{k,p}(U)$ | mertebesi en çok k olan zayıf türevleri L^p(U)'da olan L^p(U) fonksiyonlarının Sobolev uzayı | @sec:esb-spaces |
-| $H^k(U)$ | bir U açık kümesinin W^{k,2}(U) Sobolev uzayı | @sec:esb-spaces |
-| $W_0^{k,p}(U)$ | U üzerindeki test fonksiyonlarının W^{k,p}(U) Sobolev uzayındaki kapanışı | @sec:esb-spaces |
-| $H_0^k(U)$ | U üzerindeki test fonksiyonlarının H^k(U) Sobolev uzayındaki kapanışı | @sec:esb-spaces |
-| $u_+$ | bir u fonksiyonunun max(u, 0) pozitif kısmı | @sec:esb-calculus |
-| $u_-$ | bir u fonksiyonunun max(-u, 0) negatif kısmı | @sec:esb-calculus |
+| $V \Subset U$ | $V$'nin kapanışı kompakttır ve $U$'nun içindedir | @sec:esb-weak |
+| $W^{k,p}(U)$ | mertebesi en çok $k$ olan zayıf türevleri $L^p(U)$'da olan $L^p(U)$ fonksiyonlarının Sobolev uzayı | @sec:esb-spaces |
+| $H^k(U)$ | bir $U$ açık kümesinin $W^{k,2}(U)$ Sobolev uzayı | @sec:esb-spaces |
+| $W_0^{k,p}(U)$ | $U$ üzerindeki test fonksiyonlarının $W^{k,p}(U)$ Sobolev uzayındaki kapanışı | @sec:esb-spaces |
+| $H_0^k(U)$ | $U$ üzerindeki test fonksiyonlarının $H^k(U)$ Sobolev uzayındaki kapanışı | @sec:esb-spaces |
+| $u_+$ | bir $u$ fonksiyonunun $\max(u, 0)$ pozitif kısmı | @sec:esb-calculus |
+| $u_-$ | bir $u$ fonksiyonunun $\max(-u, 0)$ negatif kısmı | @sec:esb-calculus |
 | $T$ | bir Sobolev fonksiyonunun sınır değerlerini veren iz operatörü | @sec:esb-traces |

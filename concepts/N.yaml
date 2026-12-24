@@ -11845,6 +11845,7 @@
   term:
     en: adjoint of a densely defined operator
     vi: toán tử liên hợp của toán tử có miền xác định trù mật
+    tr: yoğun tanımlı operatörün eşleniği
   forms:
     en: [adjoint of an unbounded operator, adjoints of densely defined operators]
   home: N12/02-self-adjointness/02-sadj-adjoint
@@ -11854,6 +11855,7 @@
   term:
     en: symmetric operator
     vi: toán tử đối xứng
+    tr: simetrik operatör
   forms:
     en: [symmetric operators]
     vi: [các toán tử đối xứng]
@@ -11864,6 +11866,7 @@
   term:
     en: essentially self-adjoint operator
     vi: toán tử tự liên hợp cốt yếu
+    tr: esasen öz-eşlenik operatör
   forms:
     en: [essentially self-adjoint, essentially self-adjoint operators]
     vi: [tự liên hợp cốt yếu]
@@ -11874,6 +11877,7 @@
   term:
     en: deficiency indices
     vi: chỉ số khuyết
+    tr: eksiklik indeksleri
   forms:
     en: [deficiency index, deficiency subspace, deficiency subspaces]
     vi: [không gian con khuyết]
@@ -11884,6 +11888,7 @@
   term:
     en: Cayley transform of a symmetric operator
     vi: phép biến đổi Cayley của toán tử đối xứng
+    tr: simetrik operatörün Cayley dönüşümü
   home: N12/02-self-adjointness/05-sadj-deficiency
   prerequisites: [symmetric-operator, cayley-transform, isometry]
   mathlib: none
@@ -11891,6 +11896,7 @@
   term:
     en: self-adjoint extension
     vi: mở rộng tự liên hợp
+    tr: öz-eşlenik genişleme
   forms:
     en: [self-adjoint extensions]
     vi: [các mở rộng tự liên hợp]
@@ -11901,6 +11907,7 @@
   term:
     en: von Neumann's extension theorem
     vi: định lý mở rộng von Neumann
+    tr: von Neumann genişleme teoremi
   home: N12/02-self-adjointness/06-sadj-extensions
   prerequisites: [self-adjoint-extension, deficiency-indices, unitary-operator]
   mathlib: none
@@ -11908,6 +11915,7 @@
   term:
     en: limit point case
     vi: trường hợp điểm giới hạn
+    tr: limit nokta durumu
   home: N12/02-self-adjointness/08-sadj-weyl
   prerequisites: [sturm-liouville-problem, essentially-self-adjoint-operator]
   mathlib: none
@@ -11915,6 +11923,7 @@
   term:
     en: limit circle case
     vi: trường hợp đường tròn giới hạn
+    tr: limit çember durumu
   home: N12/02-self-adjointness/08-sadj-weyl
   prerequisites: [sturm-liouville-problem, deficiency-indices]
   mathlib: none
@@ -11922,6 +11931,7 @@
   term:
     en: unbounded operator
     vi: toán tử không bị chặn
+    tr: sınırsız operatör
   forms:
     en: [unbounded operators]
     vi: [các toán tử không bị chặn]
@@ -11932,6 +11942,7 @@
   term:
     en: densely defined operator
     vi: toán tử có miền xác định trù mật
+    tr: yoğun tanımlı operatör
   forms:
     en: [densely defined operators, densely defined]
     vi: [các toán tử có miền xác định trù mật, có miền xác định trù mật]
@@ -11942,6 +11953,7 @@
   term:
     en: graph norm
     vi: chuẩn đồ thị
+    tr: grafik normu
   forms:
     en: [graph norms]
     vi: [các chuẩn đồ thị]
@@ -11952,6 +11964,7 @@
   term:
     en: closable operator
     vi: toán tử đóng hóa được
+    tr: kapatılabilir operatör
   forms:
     en: [closable operators, closable]
     vi: [các toán tử đóng hóa được, đóng hóa được]
@@ -11962,6 +11975,7 @@
   term:
     en: closure of an operator
     vi: bao đóng của toán tử
+    tr: operatörün kapanışı
   forms:
     en: [closure of the operator, closures of operators]
     vi: [bao đóng của các toán tử]
@@ -11972,6 +11986,7 @@
   term:
     en: core of an operator
     vi: lõi của toán tử
+    tr: operatörün öz tanım kümesi
   forms:
     en: [operator core, operator cores, core of the operator]
     vi: [lõi của các toán tử]
@@ -11982,6 +11997,7 @@
   term:
     en: spectrum of a closed operator
     vi: phổ của toán tử đóng
+    tr: kapalı operatörün spektrumu
   forms:
     en: [spectra of closed operators]
     vi: [phổ của các toán tử đóng]
@@ -11992,6 +12008,7 @@
   term:
     en: essential range
     vi: miền giá trị cốt yếu
+    tr: esas görüntü
   forms:
     en: [essential ranges]
     vi: [các miền giá trị cốt yếu]
@@ -13588,6 +13605,7 @@
   term:
     en: spectral measure
     vi: độ đo phổ
+    tr: spektral ölçü
   forms:
     en: [spectral measures]
     vi: [các độ đo phổ]
@@ -13598,6 +13616,7 @@
   term:
     en: Borel functional calculus
     vi: phép tính hàm Borel
+    tr: Borel fonksiyonel hesabı
   forms:
     en: [Borel calculus]
     vi: [phép tính Borel]
@@ -13608,6 +13627,7 @@
   term:
     en: projection-valued measure
     vi: độ đo giá trị phép chiếu
+    tr: izdüşüm değerli ölçü
   forms:
     en: [projection-valued measures, resolution of the identity]
     vi: [các độ đo giá trị phép chiếu, phân tích đơn vị]
@@ -13619,6 +13639,7 @@
   term:
     en: spectral theorem for bounded self-adjoint operators
     vi: định lý phổ cho toán tử tự liên hợp bị chặn
+    tr: sınırlı öz-eşlenik operatörler için spektral teorem
   forms:
     en: [spectral theorem for bounded operators]
     vi: [định lý phổ cho toán tử bị chặn]
@@ -13629,6 +13650,7 @@
   term:
     en: cyclic vector
     vi: vectơ cyclic
+    tr: devirli vektör
   forms:
     en: [cyclic vectors]
     vi: [các vectơ cyclic]
@@ -13639,6 +13661,7 @@
   term:
     en: pure point spectrum
     vi: phổ điểm thuần túy
+    tr: saf nokta spektrumu
   forms:
     en: [pure point spectra]
     vi: [các phổ điểm thuần túy]
@@ -13649,6 +13672,7 @@
   term:
     en: absolutely continuous spectrum
     vi: phổ liên tục tuyệt đối
+    tr: mutlak sürekli spektrum
   forms:
     en: [absolutely continuous spectra]
     vi: [các phổ liên tục tuyệt đối]
@@ -13659,6 +13683,7 @@
   term:
     en: singular continuous spectrum
     vi: phổ kỳ dị liên tục
+    tr: tekil sürekli spektrum
   forms:
     en: [singular continuous spectra]
     vi: [các phổ kỳ dị liên tục]
@@ -13670,6 +13695,7 @@
   term:
     en: spectral theorem for unbounded self-adjoint operators
     vi: định lý phổ cho toán tử tự liên hợp không bị chặn
+    tr: sınırsız öz-eşlenik operatörler için spektral teorem
   forms:
     en: [spectral theorem for self-adjoint operators]
     vi: [định lý phổ cho toán tử tự liên hợp]
@@ -13680,6 +13706,7 @@
   term:
     en: functional calculus of a self-adjoint operator
     vi: phép tính hàm của toán tử tự liên hợp
+    tr: öz-eşlenik operatörün fonksiyonel hesabı
   forms:
     en: [functional calculus of self-adjoint operators]
     vi: [phép tính hàm của các toán tử tự liên hợp]
@@ -13690,6 +13717,7 @@
   term:
     en: strongly commuting operators
     vi: các toán tử giao hoán mạnh
+    tr: güçlü değişmeli operatörler
   forms:
     en: [commute strongly, strongly commuting]
     vi: [giao hoán mạnh]
@@ -13700,6 +13728,7 @@
   term:
     en: joint spectral measure
     vi: độ đo phổ đồng thời
+    tr: ortak spektral ölçü
   forms:
     en: [joint spectral measures, joint projection-valued measure]
     vi: [các độ đo phổ đồng thời, độ đo giá trị phép chiếu đồng thời]
@@ -13710,6 +13739,7 @@
   term:
     en: compact resolvent
     vi: giải thức compact
+    tr: kompakt rezolvent
   forms:
     en: [compact resolvents]
     vi: [các giải thức compact]
@@ -14283,6 +14313,7 @@
   term:
     en: strongly continuous unitary group
     vi: nhóm unita liên tục mạnh
+    tr: güçlü sürekli üniter grup
   forms:
     en: [strongly continuous unitary groups, one-parameter unitary group, one-parameter unitary groups]
     vi: [các nhóm unita liên tục mạnh, nhóm unita một tham số]
@@ -14293,6 +14324,7 @@
   term:
     en: generator of a unitary group
     vi: toán tử sinh của nhóm unita
+    tr: üniter grubun üreteci
   forms:
     en: [generators of unitary groups]
     vi: [toán tử sinh]
@@ -14303,6 +14335,7 @@
   term:
     en: Stone's theorem
     vi: định lý Stone
+    tr: Stone teoremi
   forms:
     en: [Stone theorem]
     vi: []
@@ -14313,6 +14346,7 @@
   term:
     en: Wiener's theorem on atoms
     vi: định lý Wiener về các nguyên tử
+    tr: atomlar üzerine Wiener teoremi
   forms:
     en: [Wiener's theorem]
     vi: [định lý Wiener]
@@ -14323,6 +14357,7 @@
   term:
     en: RAGE theorem
     vi: định lý RAGE
+    tr: RAGE teoremi
   forms:
     en: []
     vi: []
@@ -14333,6 +14368,7 @@
   term:
     en: Trotter product formula for self-adjoint operators
     vi: công thức tích Trotter cho toán tử tự liên hợp
+    tr: öz-eşlenik operatörler için Trotter çarpım formülü
   forms:
     en: [Trotter product formula, Trotter formula]
     vi: [công thức tích Trotter, công thức Trotter]
@@ -14497,6 +14533,7 @@
   term:
     en: sesquilinear form
     vi: dạng nửa song tuyến
+    tr: yarı çift doğrusal form
   forms:
     en: [sesquilinear forms]
     vi: [các dạng nửa song tuyến]
@@ -14507,6 +14544,7 @@
   term:
     en: form domain
     vi: miền xác định của dạng
+    tr: form tanım kümesi
   forms:
     en: [form domains]
     vi: [các miền xác định của dạng]
@@ -14517,6 +14555,7 @@
   term:
     en: semibounded operator
     vi: toán tử bị chặn một phía
+    tr: yarı sınırlı operatör
   forms:
     en: [semibounded operators, semibounded]
     vi: [các toán tử bị chặn một phía, bị chặn một phía]
@@ -14527,6 +14566,7 @@
   term:
     en: closed sesquilinear form
     vi: dạng nửa song tuyến đóng
+    tr: kapalı yarı çift doğrusal form
   forms:
     en: [closed sesquilinear forms]
     vi: [các dạng nửa song tuyến đóng]
@@ -14537,6 +14577,7 @@
   term:
     en: form core
     vi: lõi của dạng
+    tr: formun öz tanım kümesi
   forms:
     en: [form cores]
     vi: [các lõi của dạng]
@@ -14547,6 +14588,7 @@
   term:
     en: representation theorem for forms
     vi: định lý biểu diễn cho dạng
+    tr: formlar için temsil teoremi
   forms:
     en: []
     vi: []
@@ -14557,6 +14599,7 @@
   term:
     en: Friedrichs extension
     vi: mở rộng Friedrichs
+    tr: Friedrichs genişlemesi
   forms:
     en: [Friedrichs extensions]
     vi: [các mở rộng Friedrichs]
@@ -14567,6 +14610,7 @@
   term:
     en: Dirichlet Laplacian
     vi: toán tử Laplace Dirichlet
+    tr: Dirichlet Laplasyeni
   forms:
     en: [Dirichlet Laplacians]
     vi: [các toán tử Laplace Dirichlet]
@@ -14577,6 +14621,7 @@
   term:
     en: Beurling-Deny criterion
     vi: tiêu chuẩn Beurling-Deny
+    tr: Beurling-Deny ölçütü
   forms:
     en: [criterion of Beurling and Deny]
     vi: [tiêu chuẩn của Beurling và Deny]
@@ -14587,6 +14632,7 @@
   term:
     en: Krein extension
     vi: mở rộng Krein
+    tr: Krein genişlemesi
   forms:
     en: [Krein extensions]
     vi: [các mở rộng Krein]
@@ -14784,6 +14830,7 @@
   term:
     en: relatively bounded
     vi: bị chặn tương đối
+    tr: göreli sınırlı
   forms:
     en: [relative bound, relative bounds]
     vi: [cận tương đối]
@@ -14794,6 +14841,7 @@
   term:
     en: Kato-Rellich theorem
     vi: định lý Kato-Rellich
+    tr: Kato-Rellich teoremi
   forms:
     en: []
     vi: []
@@ -14804,6 +14852,7 @@
   term:
     en: Kato's theorem on Schrödinger operators
     vi: định lý Kato về toán tử Schrödinger
+    tr: Schrödinger operatörleri üzerine Kato teoremi
   forms:
     en: []
     vi: []
@@ -14814,6 +14863,7 @@
   term:
     en: KLMN theorem
     vi: định lý KLMN
+    tr: KLMN teoremi
   forms:
     en: []
     vi: []
@@ -14824,6 +14874,7 @@
   term:
     en: Hardy's inequality for the Laplacian
     vi: bất đẳng thức Hardy cho toán tử Laplace
+    tr: Laplasyen için Hardy eşitsizliği
   forms:
     en: []
     vi: []
@@ -14834,6 +14885,7 @@
   term:
     en: point interaction
     vi: tương tác điểm
+    tr: nokta etkileşimi
   forms:
     en: [point interactions, delta potential]
     vi: [thế delta]
@@ -14844,6 +14896,7 @@
   term:
     en: Riesz projection
     vi: phép chiếu Riesz
+    tr: Riesz izdüşümü
   forms:
     en: [Riesz projections]
     vi: [các phép chiếu Riesz]
@@ -14854,6 +14907,7 @@
   term:
     en: analytic family of type (A)
     vi: họ giải tích kiểu (A)
+    tr: (A) tipi analitik aile
   forms:
     en: [analytic families of type (A)]
     vi: [các họ giải tích kiểu (A)]
@@ -14864,6 +14918,7 @@
   term:
     en: Rayleigh-Schrödinger series
     vi: chuỗi Rayleigh-Schrödinger
+    tr: Rayleigh-Schrödinger serisi
   forms:
     en: []
     vi: []
@@ -14874,6 +14929,7 @@
   term:
     en: Hellmann-Feynman theorem
     vi: định lý Hellmann-Feynman
+    tr: Hellmann-Feynman teoremi
   forms:
     en: []
     vi: []
@@ -14884,6 +14940,7 @@
   term:
     en: norm resolvent convergence
     vi: hội tụ theo chuẩn của giải thức
+    tr: norm rezolvent yakınsaması
   forms:
     en: []
     vi: []
@@ -14894,6 +14951,7 @@
   term:
     en: strong resolvent convergence
     vi: hội tụ mạnh của giải thức
+    tr: güçlü rezolvent yakınsaması
   forms:
     en: []
     vi: []
@@ -15025,6 +15083,7 @@
   term:
     en: discrete spectrum
     vi: phổ rời rạc
+    tr: ayrık spektrum
   forms:
     en: []
     vi: []
@@ -15035,6 +15094,7 @@
   term:
     en: essential spectrum
     vi: phổ cốt yếu
+    tr: esas spektrum
   forms:
     en: []
     vi: []
@@ -15045,6 +15105,7 @@
   term:
     en: Weyl sequence
     vi: dãy Weyl
+    tr: Weyl dizisi
   forms:
     en: [singular Weyl sequence, Weyl sequences]
     vi: [dãy Weyl kỳ dị]
@@ -15055,6 +15116,7 @@
   term:
     en: relatively compact perturbation
     vi: nhiễu loạn compact tương đối
+    tr: göreli kompakt pertürbasyon
   forms:
     en: []
     vi: []
@@ -15065,6 +15127,7 @@
   term:
     en: Weyl's theorem on the essential spectrum
     vi: định lý Weyl về phổ cốt yếu
+    tr: esas spektrum üzerine Weyl teoremi
   forms:
     en: []
     vi: []
@@ -15075,6 +15138,7 @@
   term:
     en: Floquet-Bloch decomposition
     vi: phân tích Floquet-Bloch
+    tr: Floquet-Bloch ayrışımı
   forms:
     en: []
     vi: []
@@ -15085,6 +15149,7 @@
   term:
     en: spectral band
     vi: dải phổ
+    tr: spektral bant
   forms:
     en: [band, bands, spectral bands]
     vi: [dải]
@@ -15095,6 +15160,7 @@
   term:
     en: Kronig-Penney model
     vi: mô hình Kronig-Penney
+    tr: Kronig-Penney modeli
   forms:
     en: []
     vi: []
@@ -15260,6 +15326,7 @@
   term:
     en: min-max principle for semibounded operators
     vi: nguyên lý min-max cho toán tử bị chặn một phía
+    tr: yarı sınırlı operatörler için min-maks ilkesi
   forms:
     en: []
     vi: []
@@ -15270,6 +15337,7 @@
   term:
     en: eigenvalue counting function
     vi: hàm đếm trị riêng
+    tr: özdeğer sayma fonksiyonu
   forms:
     en: [counting function, counting functions, eigenvalue counting functions]
     vi: [hàm đếm]
@@ -15280,6 +15348,7 @@
   term:
     en: Glazman's lemma
     vi: bổ đề Glazman
+    tr: Glazman lemması
   forms:
     en: []
     vi: []
@@ -15290,6 +15359,7 @@
   term:
     en: Dirichlet-Neumann bracketing
     vi: phép kẹp Dirichlet-Neumann
+    tr: Dirichlet-Neumann kıskacı
   forms:
     en: [bracketing]
     vi: []
@@ -15300,6 +15370,7 @@
   term:
     en: Temple's inequality
     vi: bất đẳng thức Temple
+    tr: Temple eşitsizliği
   forms:
     en: []
     vi: []
@@ -15445,4 +15516,633 @@
     vi: []
   home: N20/02-lipschitz-functions/06-lipf-lusin
   prerequisites: [rademacher-theorem, whitney-extension-theorem]
+  mathlib: none
+# N12 Spectral Theory, Chapter 10: Schrödinger operators: the harmonic oscillator and the hydrogen atom.
+- id: schrodinger-operator
+  term:
+    en: Schrödinger operator
+    vi: toán tử Schrödinger
+    tr: Schrödinger operatörü
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/index
+  prerequisites: [laplacian, self-adjoint-operator, kato-schrodinger-theorem]
+  mathlib: none
+- id: quantum-harmonic-oscillator
+  term:
+    en: quantum harmonic oscillator
+    vi: dao động tử điều hòa lượng tử
+    tr: kuantum harmonik salınıcı
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/02-schr-ladder
+  prerequisites: [schrodinger-operator, hermite-function, schwartz-space]
+  mathlib: none
+- id: annihilation-operator
+  term:
+    en: annihilation operator
+    vi: toán tử hủy hạt
+    tr: yok etme operatörü
+  forms:
+    en: [ladder operator]
+    vi: [toán tử bậc thang]
+  home: N12/10-schrodinger-operators/02-schr-ladder
+  prerequisites: [schwartz-space, commutator]
+  mathlib: none
+- id: creation-operator
+  term:
+    en: creation operator
+    vi: toán tử sinh hạt
+    tr: yaratma operatörü
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/02-schr-ladder
+  prerequisites: [annihilation-operator, commutator]
+  mathlib: none
+- id: mehler-formula
+  term:
+    en: Mehler's formula
+    vi: công thức Mehler
+    tr: Mehler formülü
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/03-schr-mehler
+  prerequisites: [quantum-harmonic-oscillator, heat-kernel, hermite-function]
+  mathlib: none
+- id: canonical-commutation-relations
+  term:
+    en: canonical commutation relations
+    vi: các hệ thức giao hoán chính tắc
+    tr: kanonik komütasyon bağıntıları
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/04-schr-ccr
+  prerequisites: [strongly-continuous-unitary-group, commutator, unitary-operator]
+  mathlib: none
+- id: bound-state
+  term:
+    en: bound state
+    vi: trạng thái liên kết
+    tr: bağlı durum
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/06-schr-hydrogen
+  prerequisites: [schrodinger-operator, eigenvector, essential-spectrum]
+  mathlib: none
+- id: ground-state-energy
+  term:
+    en: ground state
+    vi: trạng thái cơ bản
+    tr: temel durum
+  forms:
+    en: [ground state energy]
+    vi: [năng lượng trạng thái cơ bản]
+  home: N12/10-schrodinger-operators/06-schr-hydrogen
+  prerequisites: [bound-state, bounded-below]
+  mathlib: none
+- id: hydrogen-atom-spectrum
+  term:
+    en: spectrum of the hydrogen atom
+    vi: phổ của nguyên tử hiđrô
+    tr: hidrojen atomunun spektrumu
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/06-schr-hydrogen
+  prerequisites: [schrodinger-operator, spherical-harmonic, discrete-spectrum, essential-spectrum]
+  mathlib: none
+- id: quantum-virial-theorem
+  term:
+    en: quantum virial theorem
+    vi: định lý virial lượng tử
+    tr: kuantum virial teoremi
+  forms:
+    en: []
+    vi: []
+  home: N12/10-schrodinger-operators/07-schr-virial
+  prerequisites: [schrodinger-operator, strongly-continuous-unitary-group, eigenvector]
+  mathlib: none
+# N20 Geometric Measure Theory, Chapter 3
+- id: lipschitz-jacobian
+  term:
+    en: Jacobian of a Lipschitz map
+    vi: Jacobi của một ánh xạ Lipschitz
+  forms:
+    en: [Jacobians of Lipschitz maps]
+    vi: []
+  home: N20/03-area-coarea/02-arco-jacobian
+  prerequisites: [lipschitz-map, jacobian-determinant, rademacher-theorem]
+  mathlib: none
+- id: area-formula
+  term:
+    en: area formula
+    vi: công thức diện tích
+  forms:
+    en: [area formulas]
+    vi: []
+  home: N20/03-area-coarea/03-arco-area
+  prerequisites: [lipschitz-jacobian, hausdorff-measure]
+  mathlib: MeasureTheory.lintegral_image_eq_lintegral_abs_det_fderiv_mul
+- id: eilenberg-inequality
+  term:
+    en: Eilenberg's inequality
+    vi: bất đẳng thức Eilenberg
+  forms:
+    en: [inequality of Eilenberg]
+    vi: []
+  home: N20/03-area-coarea/05-arco-eilenberg
+  prerequisites: [lipschitz-map, isodiametric-inequality]
+  mathlib: none
+- id: coarea-formula
+  term:
+    en: coarea formula
+    vi: công thức đối diện tích
+  forms:
+    en: [coarea formulas]
+    vi: []
+  home: N20/03-area-coarea/06-arco-coarea
+  prerequisites: [area-formula, eilenberg-inequality]
+  mathlib: none
+- id: cauchy-surface-area-formula
+  term:
+    en: Cauchy's surface area formula
+    vi: công thức diện tích mặt của Cauchy
+  forms:
+    en: [surface area formula of Cauchy]
+    vi: []
+  home: N20/03-area-coarea/08-arco-cauchy
+  prerequisites: [area-formula]
+  mathlib: none
+# N20 Geometric Measure Theory, Chapter 4
+- id: rectifiable-set
+  term:
+    en: rectifiable set
+    vi: tập khả trường
+  forms:
+    en: [rectifiable sets]
+    vi: []
+  home: N20/04-rectifiable-sets/02-rcfb-definition
+  prerequisites: [hausdorff-measure, lipschitz-map]
+  mathlib: none
+- id: approximate-tangent-plane
+  term:
+    en: approximate tangent plane
+    vi: mặt phẳng tiếp xúc xấp xỉ
+  forms:
+    en: [approximate tangent planes]
+    vi: []
+  home: N20/04-rectifiable-sets/03-rcfb-tangent
+  prerequisites: [rectifiable-set, weak-star-convergence-measures]
+  mathlib: none
+- id: purely-unrectifiable-set
+  term:
+    en: purely unrectifiable set
+    vi: tập thuần túy không khả trường
+  forms:
+    en: [purely unrectifiable sets]
+    vi: []
+  home: N20/04-rectifiable-sets/06-rcfb-unrectifiable
+  prerequisites: [rectifiable-set]
+  mathlib: none
+- id: four-corner-cantor-set
+  term:
+    en: four-corner Cantor set
+    vi: tập Cantor bốn góc
+  forms:
+    en: [four-corner set]
+    vi: []
+  home: N20/04-rectifiable-sets/01-rcfb-opening
+  prerequisites: [cantor-set, hausdorff-measure]
+  mathlib: none
+- id: besicovitch-federer-theorem
+  term:
+    en: Besicovitch-Federer projection theorem
+    vi: định lý phép chiếu Besicovitch-Federer
+  forms:
+    en: [projection theorem of Besicovitch and Federer]
+    vi: []
+  home: N20/04-rectifiable-sets/06-rcfb-unrectifiable
+  prerequisites: [purely-unrectifiable-set, orthogonal-projection]
+  mathlib: none
+- id: beta-number
+  term:
+    en: beta number
+    vi: số beta
+  forms:
+    en: [beta numbers]
+    vi: []
+  home: N20/04-rectifiable-sets/08-rcfb-beta
+  prerequisites: [dyadic-cube, rectifiable-set]
+  mathlib: none
+- id: golab-theorem
+  term:
+    en: Gołąb's theorem
+    vi: định lý Gołąb
+  forms:
+    en: [theorem of Gołąb]
+    vi: []
+  home: N20/04-rectifiable-sets/07-rcfb-continua
+  prerequisites: [hausdorff-distance, connected-set, hausdorff-measure]
+  mathlib: none
+# N20 Geometric Measure Theory, Chapter 5
+- id: tangent-measure
+  term:
+    en: tangent measure
+    vi: độ đo tiếp xúc
+  forms:
+    en: [tangent measures]
+    vi: []
+  home: N20/05-densities-marstrand/03-mdns-tangent-measures
+  prerequisites: [radon-measure, weak-star-convergence-measures]
+  mathlib: none
+- id: uniform-measure-geometric
+  term:
+    en: uniformly distributed measure
+    vi: độ đo phân bố đều
+  forms:
+    en: [uniformly distributed measures]
+    vi: []
+  home: N20/05-densities-marstrand/03-mdns-tangent-measures
+  prerequisites: [radon-measure]
+  mathlib: none
+- id: marstrand-density-theorem
+  term:
+    en: Marstrand's density theorem
+    vi: định lý mật độ Marstrand
+  forms:
+    en: []
+    vi: []
+  home: N20/05-densities-marstrand/04-mdns-marstrand
+  prerequisites: [measure-density, tangent-measure, uniform-measure-geometric]
+  mathlib: none
+- id: preiss-theorem
+  term:
+    en: Preiss's theorem
+    vi: định lý Preiss
+  forms:
+    en: [theorem of Preiss]
+    vi: []
+  home: N20/05-densities-marstrand/05-mdns-uniform
+  prerequisites: [measure-density, rectifiable-set, tangent-measure]
+  mathlib: none
+- id: riesz-energy-measure
+  term:
+    en: energy of a measure
+    vi: năng lượng của độ đo
+  forms:
+    en: [energies of measures]
+    vi: []
+  home: N20/05-densities-marstrand/06-mdns-frostman
+  prerequisites: [radon-measure, hausdorff-dimension]
+  mathlib: none
+- id: frostman-lemma
+  term:
+    en: Frostman's lemma
+    vi: bổ đề Frostman
+  forms:
+    en: []
+    vi: []
+  home: N20/05-densities-marstrand/06-mdns-frostman
+  prerequisites: [hausdorff-measure, mass-distribution-principle, weak-star-convergence-measures]
+  mathlib: none
+- id: marstrand-projection-theorem
+  term:
+    en: Marstrand's projection theorem
+    vi: định lý phép chiếu Marstrand
+  forms:
+    en: []
+    vi: []
+  home: N20/05-densities-marstrand/07-mdns-projections
+  prerequisites: [hausdorff-dimension, riesz-energy-measure]
+  mathlib: none
+- id: furstenberg-set
+  term:
+    en: Furstenberg set
+    vi: tập Furstenberg
+  forms:
+    en: [Furstenberg sets]
+    vi: []
+  home: N20/05-densities-marstrand/08-mdns-furstenberg
+  prerequisites: [hausdorff-dimension]
+  mathlib: none
+- id: schatten-class
+  term:
+    en: Schatten class
+    vi: lớp Schatten
+    tr: Schatten sınıfı
+  forms:
+    en: [Schatten classes, trace ideal, trace ideals]
+    vi: [các lớp Schatten, iđêan vết, các iđêan vết]
+  home: N12/11-trace-ideals-weyl-law/02-trid-schatten
+  prerequisites: [singular-value, compact-operator, schatten-norm, trace-class-operator, hilbert-schmidt-operator]
+  mathlib: none
+- id: ky-fan-inequality
+  term:
+    en: Ky Fan inequality
+    vi: bất đẳng thức Ky Fan
+    tr: Ky Fan eşitsizliği
+  forms:
+    en: [Ky Fan's inequality]
+    vi: []
+  home: N12/11-trace-ideals-weyl-law/02-trid-schatten
+  prerequisites: [singular-value, ky-fan-norm, compact-operator]
+  mathlib: none
+- id: kato-seiler-simon-inequality
+  term:
+    en: Kato-Seiler-Simon inequality
+    vi: bất đẳng thức Kato-Seiler-Simon
+    tr: Kato-Seiler-Simon eşitsizliği
+  forms:
+    en: []
+    vi: []
+  home: N12/11-trace-ideals-weyl-law/04-trid-kss
+  prerequisites: [schatten-class, fourier-multiplier, hilbert-schmidt-operator, holder-inequality]
+  mathlib: none
+- id: birman-schwinger-principle
+  term:
+    en: Birman-Schwinger principle
+    vi: nguyên lý Birman-Schwinger
+    tr: Birman-Schwinger ilkesi
+  forms:
+    en: [Birman-Schwinger operator]
+    vi: [toán tử Birman-Schwinger]
+  home: N12/11-trace-ideals-weyl-law/05-trid-birman-schwinger
+  prerequisites: [schrodinger-operator, bound-state, hilbert-schmidt-operator, min-max-principle-semibounded]
+  mathlib: none
+- id: heat-trace
+  term:
+    en: heat trace
+    vi: vết nhiệt
+    tr: ısı izi
+  forms:
+    en: [heat traces]
+    vi: []
+  home: N12/11-trace-ideals-weyl-law/06-trid-heat-trace
+  prerequisites: [heat-kernel, trace-class-operator, dirichlet-eigenvalue, trace]
+  mathlib: none
+- id: karamata-tauberian-theorem
+  term:
+    en: Karamata's Tauberian theorem
+    vi: định lý Tauber của Karamata
+    tr: Karamata Tauber teoremi
+  forms:
+    en: [Karamata's theorem]
+    vi: [định lý Karamata]
+  home: N12/11-trace-ideals-weyl-law/07-trid-weyl
+  prerequisites: [laplace-transform, eigenvalue-counting-function]
+  mathlib: none
+- id: berezin-li-yau-inequality
+  term:
+    en: Berezin-Li-Yau inequality
+    vi: bất đẳng thức Berezin-Li-Yau
+    tr: Berezin-Li-Yau eşitsizliği
+  forms:
+    en: [inequality of Berezin, Li and Yau]
+    vi: []
+  home: N12/11-trace-ideals-weyl-law/08-trid-li-yau
+  prerequisites: [dirichlet-eigenvalue, weyl-law, fourier-transform]
+  mathlib: none
+- id: bv-function-domain
+  term:
+    en: BV function on a domain
+    vi: hàm BV trên một miền
+  forms:
+    en: [BV functions on a domain, BV function, BV functions]
+    vi: []
+  home: N20/06-finite-perimeter/02-fper-definition
+  prerequisites: [sobolev-space-domain, bounded-variation, radon-vector-measure]
+  mathlib: none
+- id: finite-perimeter-set
+  term:
+    en: set of finite perimeter
+    vi: tập có chu vi hữu hạn
+  forms:
+    en: [sets of finite perimeter]
+    vi: []
+  home: N20/06-finite-perimeter/02-fper-definition
+  prerequisites: [bv-function-domain]
+  mathlib: none
+- id: relative-isoperimetric-inequality
+  term:
+    en: relative isoperimetric inequality
+    vi: bất đẳng thức đẳng chu tương đối
+  forms:
+    en: []
+    vi: []
+  home: N20/06-finite-perimeter/05-fper-poincare
+  prerequisites: [finite-perimeter-set]
+  mathlib: none
+- id: reduced-boundary
+  term:
+    en: reduced boundary
+    vi: biên rút gọn
+  forms:
+    en: []
+    vi: []
+  home: N20/06-finite-perimeter/06-fper-reduced
+  prerequisites: [finite-perimeter-set]
+  mathlib: none
+- id: de-giorgi-structure-theorem
+  term:
+    en: De Giorgi's structure theorem
+    vi: định lý cấu trúc De Giorgi
+  forms:
+    en: [structure theorem of De Giorgi]
+    vi: []
+  home: N20/06-finite-perimeter/07-fper-degiorgi
+  prerequisites: [reduced-boundary, rectifiable-set, approximate-tangent-plane, weak-star-convergence-measures]
+  mathlib: none
+- id: essential-boundary
+  term:
+    en: essential boundary
+    vi: biên cốt yếu
+  forms:
+    en: []
+    vi: []
+  home: N20/06-finite-perimeter/08-fper-gauss-green
+  prerequisites: [measure-density, hausdorff-measure]
+  mathlib: none
+- id: gauss-green-formula
+  term:
+    en: Gauss-Green formula
+    vi: công thức Gauss-Green
+  forms:
+    en: []
+    vi: []
+  home: N20/06-finite-perimeter/08-fper-gauss-green
+  prerequisites: [reduced-boundary, divergence-theorem]
+  mathlib: none
+- id: comass
+  term:
+    en: comass
+    vi: đối khối lượng
+  forms:
+    en: [comass norm]
+    vi: []
+  home: N20/08-currents/02-curr-comass
+  prerequisites: [exterior-power, differential-form, dual-norm-normed]
+  mathlib: none
+- id: geometric-current
+  term:
+    en: current
+    vi: dòng
+  forms:
+    en: [currents]
+    vi: []
+  home: N20/08-currents/03-curr-currents
+  prerequisites: [differential-form, exterior-derivative, test-function-space]
+  mathlib: none
+- id: current-mass
+  term:
+    en: mass of a current
+    vi: khối lượng của dòng
+  forms:
+    en: [masses of currents]
+    vi: []
+  home: N20/08-currents/03-curr-currents
+  prerequisites: [geometric-current, comass, radon-measure]
+  mathlib: none
+- id: normal-current
+  term:
+    en: normal current
+    vi: dòng chuẩn tắc
+  forms:
+    en: [normal currents]
+    vi: []
+  home: N20/08-currents/05-curr-normal
+  prerequisites: [geometric-current, current-mass]
+  mathlib: none
+- id: constancy-theorem
+  term:
+    en: constancy theorem
+    vi: định lý hằng số
+  forms:
+    en: []
+    vi: []
+  home: N20/08-currents/05-curr-normal
+  prerequisites: [normal-current]
+  mathlib: none
+- id: integral-current
+  term:
+    en: integral current
+    vi: dòng nguyên
+  forms:
+    en: [integral currents]
+    vi: []
+  home: N20/08-currents/06-curr-integral
+  prerequisites: [normal-current, rectifiable-set]
+  mathlib: none
+- id: slice-of-current
+  term:
+    en: slice of a current
+    vi: lát cắt của dòng
+  forms:
+    en: [slices of a current, slices of currents]
+    vi: []
+  home: N20/08-currents/07-curr-slicing
+  prerequisites: [normal-current, integral-current, coarea-formula]
+  mathlib: none
+- id: flat-norm
+  term:
+    en: flat norm
+    vi: chuẩn phẳng
+  forms:
+    en: [flat norms]
+    vi: []
+  home: N20/08-currents/08-curr-flat-norm
+  prerequisites: [geometric-current, current-mass, integral-current]
+  mathlib: none
+- id: wave-operator
+  term:
+    en: wave operator
+    vi: toán tử sóng
+    tr: dalga operatörü
+  forms:
+    en: [wave operators, Møller operator, Møller operators]
+    vi: [các toán tử sóng, toán tử Møller]
+  home: N12/12-scattering/02-scat-wave-operators
+  prerequisites: [schrodinger-operator, strongly-continuous-unitary-group, isometry, free-schrodinger-equation]
+  mathlib: none
+- id: cook-method
+  term:
+    en: Cook's method
+    vi: phương pháp Cook
+    tr: Cook yöntemi
+  forms:
+    en: [Cook method]
+    vi: []
+  home: N12/12-scattering/03-scat-cook
+  prerequisites: [wave-operator, stone-theorem, free-schrodinger-equation]
+  mathlib: none
+- id: asymptotic-completeness
+  term:
+    en: asymptotic completeness
+    vi: tính đầy đủ tiệm cận
+    tr: asimptotik tamlık
+  forms:
+    en: [asymptotically complete]
+    vi: [đầy đủ tiệm cận]
+  home: N12/12-scattering/04-scat-completeness
+  prerequisites: [wave-operator, absolutely-continuous-spectrum, rage-theorem]
+  mathlib: none
+- id: scattering-operator
+  term:
+    en: scattering operator
+    vi: toán tử tán xạ
+    tr: saçılma operatörü
+  forms:
+    en: [scattering operators, scattering matrix, scattering matrices]
+    vi: [ma trận tán xạ]
+  home: N12/12-scattering/05-scat-scattering-operator
+  prerequisites: [wave-operator, unitary-operator, unbounded-spectral-theorem]
+  mathlib: none
+- id: jost-solution
+  term:
+    en: Jost solution
+    vi: nghiệm Jost
+    tr: Jost çözümü
+  forms:
+    en: [Jost solutions]
+    vi: [các nghiệm Jost]
+  home: N12/12-scattering/06-scat-one-dimension
+  prerequisites: [schrodinger-operator, wronskian]
+  mathlib: none
+- id: transmission-coefficient
+  term:
+    en: transmission coefficient
+    vi: hệ số truyền qua
+    tr: iletim katsayısı
+  forms:
+    en: [transmission coefficients]
+    vi: []
+  home: N12/12-scattering/06-scat-one-dimension
+  prerequisites: [jost-solution]
+  mathlib: none
+- id: reflection-coefficient
+  term:
+    en: reflection coefficient
+    vi: hệ số phản xạ
+    tr: yansıma katsayısı
+  forms:
+    en: [reflection coefficients]
+    vi: []
+  home: N12/12-scattering/06-scat-one-dimension
+  prerequisites: [jost-solution, transmission-coefficient]
+  mathlib: none
+- id: scattering-resonance
+  term:
+    en: scattering resonance
+    vi: cộng hưởng tán xạ
+    tr: saçılma rezonansı
+  forms:
+    en: [scattering resonances]
+    vi: [các cộng hưởng tán xạ]
+  home: N12/12-scattering/07-scat-resonances
+  prerequisites: [transmission-coefficient, pole, meromorphic-function]
   mathlib: none

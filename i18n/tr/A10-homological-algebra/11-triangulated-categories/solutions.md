@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/A10-homological-algebra/11-triangulated-categories/solutions.md
-source_hash: "90aeec8b"
+source_hash: "cc6a7968"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -106,7 +106,7 @@ Bir cisim üzerinde her $C$ kompleksi, diferansiyeli $0$ olan $H(C)$ ile büzül
 ::: solution exr:tria-semisimple
 $0 \to A \xrightarrow{i} B \to C \to 0$, $\mathcal{T}$'de tam olsun. O zaman $i$ monodur. @prop:tria-mono-splits gereğince $ri = 1$ olan bir $r$ vardır, dolayısıyla dizi parçalanır.
 
-$f$, $\mathcal{T}$'de bir morfizma olsun. $p$ epi ve $i$ mono olmak üzere $f = ip$'dir. Birinci iddia gereğince $ri = 1$ ve $ps = 1$ olan $r$ ve $s$ vardır. Dolayısıyla $f(sr)f = i(ps)(ri)p = f$ olur. $\mathsf{K}(\mathsf{Ab})$'de $f = 2\colon \mathbb{Z} \to \mathbb{Z}$ alın. Bütün $h$ endomorfizmaları tam sayılardır ve $2h2 = 2$'nin çözümü yoktur. Demek ki $\mathsf{K}(\mathsf{Ab})$ bir Abel kategorisi değildir.
+$f$, $\mathcal{T}$'de bir morfizma olsun. $p$ epi ve $i$ mono olmak üzere $f = ip$'dir. Birinci iddia gereğince $ri = 1$ ve $ps = 1$ olan $r$ ve $s$ vardır. Dolayısıyla $f(sr)f = i(ps)(ri)p = f$ olur. $\mathsf{K}(\mathsf{Ab})$'de $f = 2\colon \mathbb{Z} \to \mathbb{Z}$ alın. $\mathbb{Z}$'nin bütün $h$ endomorfizmaları tam sayılardır ve $2h2 = 2$'nin çözümü yoktur. Demek ki $\mathsf{K}(\mathsf{Ab})$ bir Abel kategorisi değildir.
 :::
 
 ::: solution exr:tria-cone-not-functor

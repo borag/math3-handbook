@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A3-groups/02-subgroups-cosets/summary.md
-source_hash: "f4145056"
+source_hash: "535edf77"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,11 +20,11 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\langle S \rangle$ | bir S kümesinin ürettiği alt grup | @sec:cos-cyclic |
-| $n\mathbb{Z}$ | n'nin katları, tam sayıların bir alt grubu | @sec:cos-cyclic |
+| $\langle S \rangle$ | bir $S$ kümesinin ürettiği alt grup | @sec:cos-cyclic |
+| $n\mathbb{Z}$ | $n$'nin katları, tam sayıların bir alt grubu | @sec:cos-cyclic |
 | $Q_8$ | mertebesi 8 olan kuaterniyon grubu | @sec:cos-cayley-graphs |
-| $gH$ | H'nin g'den geçen sol yan kümesi | @sec:cos-cosets |
-| $Hg$ | H'nin g'den geçen sağ yan kümesi | @sec:cos-cosets |
-| $[G : H]$ | H alt grubunun G içindeki indeksi | @sec:cos-cosets |
+| $gH$ | $H$'nin $g$'den geçen sol yan kümesi | @sec:cos-cosets |
+| $Hg$ | $H$'nin $g$'den geçen sağ yan kümesi | @sec:cos-cosets |
+| $[G : H]$ | $H$ alt grubunun $G$ içindeki indeksi | @sec:cos-cosets |
 | $A_4$ | düzgün bir dörtyüzlünün on iki dönmesi, köşelerinin permütasyonları olarak | @sec:cos-converse |
 | $HK$ | iki alt grubun hk çarpımları kümesi | @sec:cos-lattice |

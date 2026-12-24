@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N9-partial-differential-equations/06-wave-equation/summary.md
-source_hash: "201e0745"
+source_hash: "c0d94e02"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,10 +20,10 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $M_u(x, r, t)$ | t anında u'nun, x merkezli ve r yarıçaplı küre üzerindeki ortalaması; en çok 0 olan r için de | @sec:pwv-spherical-means |
+| $M_u(x, r, t)$ | $t$ anında $u$'nun, $x$ merkezli ve $r$ yarıçaplı küre üzerindeki ortalaması; en çok 0 olan $r$ için de | @sec:pwv-spherical-means |
 | $\gamma$ | orijine uzaklığa göre çift fonksiyon olarak, bir radyal dalganın başlangıç değeri | @sec:pwv-focus |
 | $\eta$ | orijine uzaklığa göre çift fonksiyon olarak, bir radyal dalganın başlangıç hızı | @sec:pwv-focus |
 | $\delta$ | doğru üzerindeki bir ızgaranın uzaydaki adımı | @sec:pwv-leapfrog |
-| $U_j^k$ | bir şemanın x = jδ'da, zamandaki adımın k katı olan anda hesapladığı değer | @sec:pwv-leapfrog |
+| $U_j^k$ | bir şemanın $x = j\delta$'da, zamandaki adımın $k$ katı olan anda hesapladığı değer | @sec:pwv-leapfrog |
 | $\lambda$ | sıçramalı şemanın Courant sayısı | @sec:pwv-leapfrog |
 | $q$ | sıçramalı şemanın büyüme hızı | @sec:pwv-leapfrog |

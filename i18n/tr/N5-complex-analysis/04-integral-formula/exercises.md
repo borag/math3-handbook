@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N5-complex-analysis/04-integral-formula/exercises.md
-source_hash: "c1e95a74"
+source_hash: "d56c2c65"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ $f$ tam fonksiyon olsun ve her $z$ için $|f(z)| \le 1 + |z|^{3/2}$ olsun. Bazı
 Aşağıdaki özelliğe sahip, $\mathbb{D}$ üzerinde holomorf bir $f$ fonksiyonunun olup olmadığına karar verin ve böyle bütün fonksiyonları bulun.
 
 1. Her $n \ge 2$ için $f(1/n) = 1/n^2$.
-2. Her $n \ge 1$ için $f(1/(2n)) = f(1/(2n - 1)) = 1/n$.
+2. Her $n \ge 2$ için $f(1/(2n)) = f(1/(2n - 1)) = 1/n$.
 3. Her $n \ge 2$ için $|f(1/n)| \le e^{-n}$.
 :::
 

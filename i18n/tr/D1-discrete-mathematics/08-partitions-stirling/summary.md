@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D1-discrete-mathematics/08-partitions-stirling/summary.md
-source_hash: "e4ca51a3"
+source_hash: "926121be"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $S(n, k)$ | ikinci tür Stirling sayısı, $n$ elemanlı bir kümenin $k$ bloğa bölüntülerinin sayısı, S(n, k) olarak | @sec:set-partitions |
+| $S(n, k)$ | ikinci tür Stirling sayısı, $n$ elemanlı bir kümenin $k$ bloğa bölüntülerinin sayısı | @sec:set-partitions |
 | $B_n$ | Bell sayısı, $n$ elemanlı bir kümenin bölüntülerinin sayısı | @sec:bell-numbers |
-| $c(n, k)$ | $[n]$ kümesinin $k$ devirli permütasyonlarının sayısı, c(n, k) olarak | @sec:permutation-cycles |
-| $x^{\overline{n}}$ | artan faktöriyel, x, x + 1 diye x + n - 1'e kadar giden $n$ çarpanın çarpımı | @sec:permutation-cycles |
+| $c(n, k)$ | $[n]$ kümesinin $k$ devirli permütasyonlarının sayısı | @sec:permutation-cycles |
+| $x^{\overline{n}}$ | artan faktöriyel, $x$, $x + 1$ diye $x + n - 1$'e kadar giden $n$ çarpanın çarpımı | @sec:permutation-cycles |
 | $p_k(n)$ | $n$ sayısının tam olarak $k$ parçalı bölüntülerinin sayısı | @sec:partitions-by-parts |
 | $\lambda'$ | $\lambda$ bölüntüsünün eşleniği | @sec:partitions-by-parts |

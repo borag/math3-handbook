@@ -1,7 +1,7 @@
 ---
 title: İlişkili alanlar ve ileri itmeler
 source: content/G4-manifolds/05-vector-fields-flows/05-vff-related.md
-source_hash: "8e3f1982"
+source_hash: "9b298194"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $F \colon \mathbb{R} \to S^1$, $F(t) = (\cos t, \sin t)$ olsun. Diferansiyel, $t
 
 $\iota \colon S^2 \to \mathbb{R}^3$ içerme dönüşümü ikinci bir örnek verir. @prop:vff-restriction gereğince $\mathbb{R}^3$ üzerindeki $Z = (-y, x, 0)$ alanı $S^2$ üzerinde bir alana kısıtlanır ve @prop:sie-tangent-subspace içindeki özdeşleştirme olarak $d\iota$ alındığında ikisi $\iota$-ilişkilidir.
 
-::: lemma lem:vff-related-functions (Fonksiyonlar üzerinde ilişkili alanlar)
+::: lemma lem:vff-related-functions (Fonksiyonlar üzerinde ilişkili alanlar) {lean="none: this library has not stated it yet"}
 $X$ ile $Y$, ancak ve ancak her $f \in C^\infty(N)$ için $X(f \circ F) = (Yf) \circ F$ ise $F$-ilişkilidir.
 :::
 
@@ -40,7 +40,7 @@ $N \to TN$ dönüşümü olarak $F_*X = dF \circ X \circ F^{-1}$ olur. Bu, @prop
 
 ## İlişkili alanların ilişkili akışları vardır
 
-::: proposition prop:vff-related-flows (İlişkili akışlar)
+::: proposition prop:vff-related-flows (İlişkili akışlar) {lean="none: the statement uses the maximal flow of a vector field, which this library has not defined yet"}
 $F \colon M \to N$ pürüzsüz olsun. $M$ üzerindeki $X$ ve $N$ üzerindeki $Y$, $F$-ilişkili olsun ve akışları $\theta$ ile $\psi$ olsun.
 
 1. $\gamma$, $X$'in bir integral eğrisi ise $F \circ \gamma$, $Y$'nin bir integral eğrisidir.

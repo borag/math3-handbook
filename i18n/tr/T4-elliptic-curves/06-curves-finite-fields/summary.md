@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/T4-elliptic-curves/06-curves-finite-fields/summary.md
-source_hash: "ce45bb98"
+source_hash: "445c39cd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,9 +17,9 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $E(\mathbb{F}_q)$ | E'nin koordinatları F_q içinde olan noktalarının O ile birlikte oluşturduğu grup | @sec:ecff-counting |
-| $a_p$ | F_p üzerinde bir eliptik eğrinin Frobenius izi p + 1 - #E(F_p) | @sec:ecff-counting |
-| $\varphi$ | F_q üzerinde bir eliptik eğrinin (x, y) -> (x^q, y^q) Frobenius endomorfizması | @sec:ecff-frobenius |
-| $\deg(\psi)$ | bir psi endomorfizmasının derecesi; psi ayrılabilir olduğunda #ker(psi) = deg(psi) olur | @sec:ecff-hasse |
-| $\alpha$ | F_q üzerinde bir eğrinin Frobenius endomorfizmasının polinomu olan T^2 - aT + q polinomunun bir kökü | @sec:ecff-zeta |
-| $Z(E/\mathbb{F}_q, T)$ | E'nin F_q üzerindeki exp(sum N_n T^n / n) zeta fonksiyonu; N_n = #E(F_{q^n}) | @sec:ecff-zeta |
+| $E(\mathbb{F}_q)$ | $E$'nin koordinatları $\mathbb{F}_q$ içinde olan noktalarının $O$ ile birlikte oluşturduğu grup | @sec:ecff-counting |
+| $a_p$ | $\mathbb{F}_p$ üzerinde bir eliptik eğrinin Frobenius izi $p + 1 - \#E(\mathbb{F}_p)$ | @sec:ecff-counting |
+| $\varphi$ | $\mathbb{F}_q$ üzerinde bir eliptik eğrinin $(x, y) \mapsto (x^q, y^q)$ Frobenius endomorfizması | @sec:ecff-frobenius |
+| $\deg(\psi)$ | bir $\psi$ endomorfizmasının derecesi; $\psi$ ayrılabilir olduğunda $\#\ker(\psi) = \deg(\psi)$ olur | @sec:ecff-hasse |
+| $\alpha$ | $\mathbb{F}_q$ üzerinde bir eğrinin Frobenius endomorfizmasının polinomu olan $T^2 - aT + q$ polinomunun bir kökü | @sec:ecff-zeta |
+| $Z(E/\mathbb{F}_q, T)$ | $E$'nin $\mathbb{F}_q$ üzerindeki $\exp\bigl(\sum_{n \ge 1} N_n T^n/n\bigr)$ zeta fonksiyonu; $N_n = \#E(\mathbb{F}_{q^n})$ | @sec:ecff-zeta |

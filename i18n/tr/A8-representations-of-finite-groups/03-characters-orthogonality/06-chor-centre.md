@@ -1,14 +1,14 @@
 ---
 title: "Grup cebirinin merkezi"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/06-chor-centre.md
-source_hash: "8f059126"
+source_hash: "ebb7edf1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $G$ üzerindeki sınıf fonksiyonlarının grup cebirinin içinde bir ikizi vardır: katsayıları sınıflar üzerinde sabit olan $\sum_g a_g g$ elemanları. Bu kısım, bunların $\mathbb{C}[G]$'nin merkezini oluşturduğunu ve indirgenemez karakterlerin, merkezin idempotentlerden oluşan bir tabanını verdiğini gösterir.
 
-::: proposition prop:chor-class-sums (Sınıf toplamları)
+::: proposition prop:chor-class-sums (Sınıf toplamları) {lean="none: the proof needs the centre of the group algebra and its basis of class sums, which Mathlib does not describe, and is left to a later pass"}
 $G$'nin bir $C$ sınıfı için $z_C = \sum_{g \in C}g \in \mathbb{C}[G]$ elemanına **sınıf toplamı** (class sum) denir. Sınıf toplamları $Z(\mathbb{C}[G])$ merkezinin bir tabanını oluşturur. Bir $z_Cz_D$ çarpımı, $a_{CDE} \ge 0$ tam sayılarıyla bir $\sum_E a_{CDE}z_E$ toplamıdır.
 :::
 
@@ -20,7 +20,7 @@ Demek ki $\mathcal{C}(G)$ gibi $Z(\mathbb{C}[G])$'nin de boyutu $r$'dir; $r$ sı
 
 ## Merkezî idempotentler
 
-::: theorem thm:chor-central-idempotents (Merkezî idempotentler)
+::: theorem thm:chor-central-idempotents (Merkezî idempotentler) {lean="none: the proof needs the centre of the group algebra and its basis of class sums, which Mathlib does not describe, and is left to a later pass"}
 $\chi \in \operatorname{Irr}(G)$ için şunu koyalım:
 $$ e_\chi = \frac{\chi(1)}{|G|}\sum_{g \in G}\overline{\chi(g)}\,g. $$
 1. $e_\chi$, $\mathbb{C}[G]$'de merkezîdir.

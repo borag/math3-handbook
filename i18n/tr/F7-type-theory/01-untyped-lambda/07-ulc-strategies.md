@@ -1,7 +1,7 @@
 ---
 title: Stratejiler
 source: content/F7-type-theory/01-untyped-lambda/07-ulc-strategies.md
-source_hash: "a5c34dec"
+source_hash: "c0891a5b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ normal: false
 
 Uygulamalı sıra $(\lambda x.y)\,\Omega$ üzerinde başarısız olur, çünkü fonksiyonun sonra sileceği bir argümanı indirger. Normal sıra bunu hiç yapmaz: bir redeksi yalnızca solundaki hiçbir redeks onu silemiyorsa ve kopyalayamıyorsa indirger. Sonraki teoremin fikri budur.
 
-::: theorem thm:ulc-normalization (Normalleşme)
+::: theorem thm:ulc-normalization (Normalleşme) {lean="none: the proof needs the standardization theorem, which is long and not yet in Lean"}
 $M$'nin bir $N$ normal biçimi varsa, $M$'nin normal sıradaki indirgemesi sonludur ve $N$'de biter.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N11-elliptic-equations/11-quasilinear-equations/summary.md
-source_hash: "dbc27117"
+source_hash: "2fe4dbc7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,12 +20,12 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $W$ | eğimi s olan bir grafik için sqrt(1 + s^2) sayısı, birim alan başına alanı | @sec:eql-opening |
+| $W$ | eğimi $s$ olan bir grafik için $\sqrt{1 + s^2}$ sayısı, birim alan başına alanı | @sec:eql-opening |
 | $\mathcal{A}(u)$ | bir $u$ fonksiyonunun grafiğinin alanı | @eq:eql-area |
-| $c$ | iki halka arasındaki bir zarın sayısı, düşey çekmesinin 2 pi'ye bölünmüşü | @eq:eql-first-integral |
-| $\operatorname{arcosh} x$ | cosh'un, değerleri >= 0 olan tersi; x >= 1 için log(x + sqrt(x^2 - 1))'e eşittir | @eq:eql-catenoid |
+| $c$ | iki halka arasındaki bir zarın sayısı, düşey çekmesinin $2 \pi$'ye bölünmüşü | @eq:eql-first-integral |
+| $\operatorname{arcosh} x$ | $\cosh$'un, değerleri en az 0 olan tersi; $x \ge 1$ için $\log\bigl(x + \sqrt{x^2 - 1}\bigr)$'e eşittir | @eq:eql-catenoid |
 | $Q$ | katsayıları gradyana bağlı olan kuazi doğrusal bir eliptik operatör, Qu olarak | @def:eql-quasilinear |
-| $T$ | Leray-Schauder teoreminin dönüşümü; Dirichlet problemi için a_ij(grad v) katsayılarıyla çözüm, Tv olarak | @eq:eql-frozen-problem |
+| $T$ | Leray-Schauder teoreminin dönüşümü; Dirichlet problemi için $a_{ij}(\nabla v)$ katsayılarıyla çözüm, $Tv$ olarak | @eq:eql-frozen-problem |
 | $l^\pm$ | bir sınır noktasında sınır değerlerini arasına alan iki afin fonksiyon | @eq:eql-bounded-slope |
 | $K$ | sınır düzlemlerinin eğimi, dolayısıyla bir çözümün gradyanı için bir sınır | @eq:eql-bounded-slope |
-| $V_g$ | bir ağın her üçgeni üzerinde doğrusal olan ve verilen sınır değerlerini alan sürekli fonksiyonlar, V_g olarak | @sec:eql-computing |
+| $V_g$ | bir ağın her üçgeni üzerinde doğrusal olan ve verilen sınır değerlerini alan sürekli fonksiyonlar | @sec:eql-computing |

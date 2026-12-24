@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N2-multivariable-calculus/03-curves/summary.md
-source_hash: "66049974"
+source_hash: "e2d0e29c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,10 +20,10 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\ell(\boldsymbol{\gamma}, P)$ | köşeleri bir P bölüntüsünün noktalarında olan, eğriye içten çizilmiş çokgenin uzunluğu | @sec:cur-arc-length |
+| $\ell(\boldsymbol{\gamma}, P)$ | köşeleri bir $P$ bölüntüsünün noktalarında olan, eğriye içten çizilmiş çokgenin uzunluğu | @sec:cur-arc-length |
 | $L(\boldsymbol{\gamma})$ | bir eğrinin yay uzunluğu, içten çizilmiş çokgenlerinin uzunluklarının supremumu | @sec:cur-arc-length |
-| $\kappa(s)$ | bir eğrinin s parametresindeki eğriliği | @sec:cur-curvature |
+| $\kappa(s)$ | bir eğrinin $s$ parametresindeki eğriliği | @sec:cur-curvature |
 | $\mathbf{T}(s)$ | regüler bir eğrinin birim teğet vektörü | @sec:cur-frenet |
 | $\mathbf{N}(s)$ | eğriliği pozitif olan bir eğrinin asal normal vektörü | @sec:cur-frenet |
-| $\mathbf{B}(s)$ | bir uzay eğrisinin binormal vektörü, T ile N'nin vektörel çarpımı | @sec:cur-frenet |
-| $\tau(s)$ | bir uzay eğrisinin s parametresindeki burulması | @sec:cur-frenet |
+| $\mathbf{B}(s)$ | bir uzay eğrisinin binormal vektörü, $\mathbf{T}$ ile $\mathbf{N}$'nin vektörel çarpımı | @sec:cur-frenet |
+| $\tau(s)$ | bir uzay eğrisinin $s$ parametresindeki burulması | @sec:cur-frenet |

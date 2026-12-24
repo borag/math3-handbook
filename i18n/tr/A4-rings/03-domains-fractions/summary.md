@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A4-rings/03-domains-fractions/summary.md
-source_hash: "4ac907e0"
+source_hash: "05f0dfe7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,10 +19,10 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\mathbb{Z}[\sqrt d]$ | a ve b tam sayı olmak üzere a + b sqrt(d) sayılarının halkası | @sec:idom-quadratic |
-| $N(x)$ | a + b sqrt(d) sayısının a^2 - d b^2 normu | @sec:idom-quadratic |
-| $\operatorname{char} R$ | bir R halkasının karakteristiği | @sec:idom-characteristic |
-| $\operatorname{Fr}$ | karakteristiği p olan bir halkanın a ↦ a^p Frobenius dönüşümü | @sec:idom-frobenius |
-| $\operatorname{Frac} R$ | bir R tamlık bölgesinin kesirler cismi | @sec:idom-fractions |
-| $S^{-1}R$ | R'nin, paydaları S içinde olan kesirler halkası | @sec:idom-localization |
-| $\mathbb{Z}_{(p)}$ | b sayısı p ile aralarında asal olan a/b kesirlerinin halkası | @sec:idom-localization |
+| $\mathbb{Z}[\sqrt d]$ | $a$ ve $b$ tam sayı olmak üzere $a + b \sqrt{d}$ sayılarının halkası | @sec:idom-quadratic |
+| $N(x)$ | $a + b\sqrt{d}$ sayısının $a^2 - d b^2$ normu | @sec:idom-quadratic |
+| $\operatorname{char} R$ | bir $R$ halkasının karakteristiği | @sec:idom-characteristic |
+| $\operatorname{Fr}$ | karakteristiği $p$ olan bir halkanın $a \mapsto a^p$ Frobenius dönüşümü | @sec:idom-frobenius |
+| $\operatorname{Frac} R$ | bir $R$ tamlık bölgesinin kesirler cismi | @sec:idom-fractions |
+| $S^{-1}R$ | $R$'nin, paydaları $S$ içinde olan kesirler halkası | @sec:idom-localization |
+| $\mathbb{Z}_{(p)}$ | $b$ sayısı $p$ ile aralarında asal olan $a/b$ kesirlerinin halkası | @sec:idom-localization |

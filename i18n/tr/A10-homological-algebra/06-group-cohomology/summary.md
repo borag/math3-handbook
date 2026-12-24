@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A10-homological-algebra/06-group-cohomology/summary.md
-source_hash: "27b5eedc"
+source_hash: "0644094b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,15 +20,15 @@ reviewed_by: ""
 
 | Simge | Anlamı | Kısım |
 | --- | --- | --- |
-| $I_G$ | G'nin grup halkasının genişletme ideali | @sec:grco-definition |
-| $A^G$ | bir A G-modülünün değişmezleri, G'nin sabit bıraktığı elemanlar | @sec:grco-definition |
-| $A_G$ | bir A G-modülünün kodeğişmezleri, G'nin her elemanı sabit bıraktığı en büyük bölüm modülü | @sec:grco-definition |
+| $I_G$ | $G$'nin grup halkasının genişletme ideali | @sec:grco-definition |
+| $A^G$ | bir $A$ $G$-modülünün değişmezleri, $G$'nin sabit bıraktığı elemanlar | @sec:grco-definition |
+| $A_G$ | bir $A$ $G$-modülünün kodeğişmezleri, $G$'nin her elemanı sabit bıraktığı en büyük bölüm modülü | @sec:grco-definition |
 | $H^n(G, A)$ | bir grubun, değerleri bir modülde olan kohomolojisi | @sec:grco-definition |
 | $H_n(G, A)$ | bir grubun, değerleri bir modülde olan homolojisi | @sec:grco-definition |
-| $C^n(G, A)$ | n dereceli kozincirlerin, yani G^n'den A'ya fonksiyonların grubu | @sec:grco-definition |
+| $C^n(G, A)$ | $n$ dereceli kozincirlerin, yani $G^n$'den $A$'ya fonksiyonların grubu | @sec:grco-definition |
 | $N$ | sonlu bir grubun norm elemanı, elemanlarının toplamı | @sec:grco-cyclic |
 | $\operatorname{res}$ | bir grubun bir sınıfının bir alt gruba kısıtlaması | @sec:grco-subgroups |
-| $\operatorname{Coind}_H^G B$ | G'nin bir H alt grubu üzerindeki bir B modülünden koindüklenmiş modül | @sec:grco-subgroups |
+| $\operatorname{Coind}_H^G B$ | $G$'nin bir $H$ alt grubu üzerindeki bir $B$ modülünden koindüklenmiş modül | @sec:grco-subgroups |
 | $\operatorname{cor}$ | sonlu indeksli bir alt gruptan gruba kokısıtlama | @sec:grco-subgroups |
 | $x \cup y$ | iki kozincirin ya da sınıfın kup çarpımı | @sec:grco-cup |
-| $\operatorname{Br}(L/k)$ | k'nin, L'nin parçaladığı Brauer sınıflarının grubu | @sec:grco-brauer |
+| $\operatorname{Br}(L/k)$ | $k$'nin, $L$'nin parçaladığı Brauer sınıflarının grubu | @sec:grco-brauer |

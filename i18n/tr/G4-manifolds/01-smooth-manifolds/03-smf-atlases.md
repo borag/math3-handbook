@@ -1,7 +1,7 @@
 ---
 title: Pürüzsüz atlaslar
 source: content/G4-manifolds/01-smooth-manifolds/03-smf-atlases.md
-source_hash: "b7f6b87d"
+source_hash: "adbffa80"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Bir topolojik manifoldun $(U, \varphi)$ ve $(V, \psi)$ haritalarına, $U \cap V 
 
 İki yön de gereklidir. $\mathbb{R}$'den $\mathbb{R}$ üzerine $t \mapsto t^3$ dönüşümü pürüzsüz ve bir homeomorfizmadır, ama tersi $0$ noktasında pürüzsüz değildir.
 
-::: proposition prop:smf-stereographic-transition (Stereografik geçiş dönüşümü)
+::: proposition prop:smf-stereographic-transition (Stereografik geçiş dönüşümü) {lean="none: this library has not stated it yet"}
 $S^2$ üzerindeki stereografik haritalar $\varphi_N$ ve $\varphi_S$, görüntüleri $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ olan $S^2 \setminus \{ N, S \}$ kümesinde örtüşür. Geçiş dönüşümü
 $$ \varphi_S \circ \varphi_N^{-1}(\mathbf{u}) = \frac{\mathbf{u}}{\lVert \mathbf{u} \rVert^2} , \qquad \mathbf{u} \ne \mathbf{0} , $$ {#eq:smf-inversion}
 dönüşümüdür ve kendi tersidir. Jacobi determinantı $-1/\lVert \mathbf{u} \rVert^4$'tür. Bu yüzden iki harita pürüzsüz uyumludur.
@@ -67,7 +67,7 @@ Uyumluluk genel olarak geçişken değildir: $\mathbb{R}$'nin $t \mapsto t^3$ ve
 $M$'nin bir pürüzsüz atlası $\mathcal{A}$, daha büyük bir pürüzsüz atlasın içinde yer almıyorsa **maksimal atlas** (maximal atlas) olur. O zaman $\mathcal{A}$'nın bütün haritalarıyla pürüzsüz uyumlu olan her harita zaten $\mathcal{A}$'dadır.
 :::
 
-::: theorem thm:smf-maximal-atlas (Her atlas bir maksimal atlasın içindedir)
+::: theorem thm:smf-maximal-atlas (Her atlas bir maksimal atlasın içindedir) {lean="none: this library has not stated it yet"}
 $\mathcal{A}$, bir topolojik manifold $M$'nin pürüzsüz bir atlası olsun.
 
 1. $M$'nin $\mathcal{A}$'daki her haritayla pürüzsüz uyumlu bütün haritalarının oluşturduğu $\overline{\mathcal{A}}$ ailesi maksimal bir pürüzsüz atlastır. $\mathcal{A}$'yı içeren tek maksimal pürüzsüz atlas da budur.
@@ -100,7 +100,7 @@ Bundan sonra, başka türlü söylemedikçe manifold pürüzsüz manifold, bir m
 
 ## Doğru üzerinde iki yapı
 
-::: proposition prop:smf-cube-root ($t^3$ haritası)
+::: proposition prop:smf-cube-root ($t^3$ haritası) {lean="none: this library has not stated it yet"}
 $\varphi(t) = t$ ve $\psi(t) = t^3$ dönüşümleri, $\mathbb{R}$'nin tanım kümesi $\mathbb{R}$ olan haritalarıdır. Her biri tek başına bir pürüzsüz atlastır ve ikisi pürüzsüz uyumlu değildir. Dolayısıyla $\mathbb{R}$ üzerinde iki farklı pürüzsüz yapı verirler.
 :::
 
@@ -116,7 +116,7 @@ $\mathbb{R}$'nin $\varphi(t) = t$ ve $\psi(t) = t^3$ haritalarının geçiş dö
 
 İki orijinli doğru aynı dersi başka bir biçimde verir.
 
-::: proposition prop:smf-two-origins (İki orijinli doğrunun bir pürüzsüz atlası vardır)
+::: proposition prop:smf-two-origins (İki orijinli doğrunun bir pürüzsüz atlası vardır) {lean="none: this library has not stated it yet"}
 $L$, $0_i$ noktasını $0$'a, diğer her $x$ noktasını $x$'e götüren $\varphi_i \colon U_i \to \mathbb{R}$ haritalarıyla iki orijinli doğru olsun. İki harita bir pürüzsüz atlas oluşturur ve $L$ ikinci sayılabilirdir ve Hausdorff değildir.
 :::
 
@@ -130,7 +130,7 @@ Demek ki pürüzsüz geçiş dönüşümleri bir uzayı Hausdorff yapmaz. Bir p�
 
 Çoğu zaman elimizde doğal koordinat dönüşümleri olan bir küme vardır ve henüz bir topoloji yoktur. Sonraki teorem topolojiyi ve pürüzsüz yapıyı tek adımda kurar. @sec:smf-projective bunu Grassmann manifoldları için kullanır.
 
-::: theorem thm:smf-chart-lemma (Pürüzsüz manifold harita lemması)
+::: theorem thm:smf-chart-lemma (Pürüzsüz manifold harita lemması) {lean="none: this library has not stated it yet"}
 $M$ bir küme, $\{ U_\alpha \}$ de $M$'nin alt kümelerinden oluşan ve $\varphi_\alpha \colon U_\alpha \to \mathbb{R}^n$ dönüşümleri olan bir aile olsun. Şunlar sağlansın:
 
 1. her $\varphi_\alpha$ birebir olsun ve $\varphi_\alpha(U_\alpha)$, $\mathbb{R}^n$ içinde açık olsun;

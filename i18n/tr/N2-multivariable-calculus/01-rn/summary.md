@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N2-multivariable-calculus/01-rn/summary.md
-source_hash: "f54437e7"
+source_hash: "d8cfe0ef"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ reviewed_by: ""
 | $\mathbb{R}^n$ | $n$ gerçek sayıdan oluşan listelerin uzayı | @sec:rn-points |
 | $\mathbf{e}_i$ | $\mathbb{R}^n$ uzayının $i$. standart taban vektörü | @sec:rn-points |
 | $\lVert \mathbf{x} \rVert$ | bir vektörün Öklid normu, yani uzunluğu | @sec:rn-norm |
-| $d(\mathbf{x}, \mathbf{y})$ | R^n uzayının iki noktası arasındaki Öklid uzaklığı, yani farklarının normu | @sec:rn-norm |
+| $d(\mathbf{x}, \mathbf{y})$ | $\mathbb{R}^n$ uzayının iki noktası arasındaki Öklid uzaklığı, yani farklarının normu | @sec:rn-norm |
 | $\lVert \mathbf{x} \rVert_\infty$ | bir vektörün maksimum normu, yani koordinatların mutlak değerlerinin en büyüğü | @sec:rn-other-norms |
 | $\lVert \mathbf{x} \rVert_1$ | bir vektörün 1-normu, yani koordinatların mutlak değerlerinin toplamı | @sec:rn-other-norms |
 | $\lVert T \rVert$ | bir doğrusal dönüşümün operatör normu, yani en büyük uzatma oranı | @sec:rn-linear-maps |

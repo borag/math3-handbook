@@ -1,7 +1,7 @@
 ---
 title: "Serre dualitesi ve teorem"
 source: content/G6-riemann-surfaces/06-riemann-roch/04-rroc-serre-duality.md
-source_hash: "c0e21089"
+source_hash: "43c529d6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Bu, kompakt bir Riemann yüzeyi üzerindeki bölenler için **Serre dualitesi**d
 $$ (f \varphi)(r) = \varphi(f r) , \qquad r \in \mathcal{R} . $$
 olsun. $f \in L(A)$ ve $r \in \mathcal{R}(D - A)$ ise $f r \in \mathcal{R}(D)$'dir, çünkü $-A(p) - (D(p) - A(p)) = -D(p)$'dir. Demek ki $f \varphi$, $\mathcal{R}(D - A)$ üzerinde ve $\mathcal{M}(X)$ üzerinde $0$'dır: $H^1(D - A)$ üzerinde bir fonksiyoneldir. Bir diferansiyelin $\varphi_\omega(r) = \langle r, \omega \rangle$ fonksiyoneli için $f \varphi_\omega = \varphi_{f \omega}$'dır.
 
-::: lemma lem:rroc-functionals (İki fonksiyonel bir fonksiyon kadar farklıdır) {lean="none: the proof uses the first form of the Riemann-Roch theorem, which Mathlib does not have"}
+::: lemma lem:rroc-functionals (İki fonksiyonel bir çarpan kadar farklıdır) {lean="none: the proof uses the first form of the Riemann-Roch theorem, which Mathlib does not have"}
 $\varphi_1$ ve $\varphi_2$, $H^1(D)$ üzerinde sıfırdan farklı fonksiyoneller olsun. $f_1 \varphi_1 = f_2 \varphi_2$ olan, sıfırdan farklı $f_1, f_2 \in \mathcal{M}(X)$ vardır.
 :::
 

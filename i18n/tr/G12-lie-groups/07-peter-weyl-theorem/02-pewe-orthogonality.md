@@ -1,7 +1,7 @@
 ---
 title: "Matris katsayıları"
 source: content/G12-lie-groups/07-peter-weyl-theorem/02-pewe-orthogonality.md
-source_hash: "733ee2e5"
+source_hash: "9fef2232"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bu bölümde kompakt grup, çarpma ve ters alma işlemleri sürekli olacak biçi
 
 - Kompakt bir Lie grubu kompakt bir gruptur, çünkü Whitney teoremi gereğince bir $\mathbb{R}^N$'nin altmanifoldudur ve uzaklığını oradan alır (@prop:pou-compact-embedding).
 - Kompakt bir grubun kapalı bir alt grubu kompakt bir gruptur.
-- Sayılabilir çoklukta çemberin, $\sum_i 2^{-i}|z_i - w_i|$ metriğiyle çarpımı ve $\mathbb{Z}_p$ $p$-sel tam sayıları kompakt gruplardır, ama Lie grubu değildirler (@ex:gexp-small-subgroups).
+- Sayılabilir sonsuz çoklukta çemberin, $\sum_i 2^{-i}|z_i - w_i|$ metriğiyle çarpımı ve $\mathbb{Z}_p$ $p$-sel tam sayıları kompakt gruplardır, ama Lie grubu değildirler (@ex:gexp-small-subgroups).
 
 Böyle bir grubun bir sol Haar ölçüsü vardır. Bir Lie grubu için bu, @thm:lhaa-haar teoremidir. Öteki kompakt gruplar için varlığı ve biricikliği, N6'nın ispatsız olarak ifade ettiği @thm:rmk-haar teoreminden alırız. Ölçüyü toplam kütlesi $1$ olacak biçimde ölçekleriz, ona $\mu_G$ deriz ve onun için $dg$ yazarız. Demek ki $\int_G f \, dg$, $f$'nin ortalamasıdır. Boş olmayan açık bir kümenin sonlu sayıda ötelemesi $G$'yi örter, dolayısıyla böyle bir kümenin ölçüsü pozitiftir.
 

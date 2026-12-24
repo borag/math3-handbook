@@ -1,7 +1,7 @@
 ---
 title: "Çift yan kümeler"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/01-mck-opening.md
-source_hash: "c8fefe2c"
+source_hash: "a82f0b33"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $H \times K$ grubu $G$ üzerinde $(h, k) \cdot g = hgk^{-1}$ ile etki eder ve $g
 
 Bir çift yan küme $K$'nin sol yan kümelerinin birleşimidir: $HgK = \bigcup_{h \in H} hgK$. Bu sol yan kümeler, $H$'nin $G/K$ üzerinde soldan etkisi altında $gK$'nin yörüngesini oluşturur. Demek ki $H \backslash G/K$ çift yan kümeleri $H$'nin $G/K$ üzerindeki yörüngelerine, aynı biçimde $K$'nin $H \backslash G$ üzerinde sağdan etkisinin yörüngelerine birebir karşılık gelir.
 
-::: proposition prop:mck-double-coset-size (Bir çift yan kümenin büyüklüğü)
+::: proposition prop:mck-double-coset-size (Bir çift yan kümenin büyüklüğü) {lean="none: Mathlib has no formula for the size of a double coset, and the proof is left to a later pass"}
 $g \in G$ için
 $$ |HgK| = \frac{|H|\,|K|}{|H \cap gKg^{-1}|}. $$
 :::

@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/F5-computability/14-time/summary.md
-source_hash: "6578fa70"
+source_hash: "caf86a08"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,4 +20,4 @@ reviewed_by: ""
 | $\mathrm{TIME}(t)$ | tek şeritte $O(t(n))$ zamanında karara bağlanan kümeler | @sec:pnp-invariance |
 | $\mathrm{BH}$, $\mathrm{BH}_2$ | sınırlı durma problemi; sınır birli ve ikili gösterimde | @sec:pnp-feasible |
 | $z_{t, x, \sigma}$ | $t$ adım sonra $x$ hücresinde $\sigma$ vardır | @sec:pnp-cook-levin |
-| $\mathrm{P}^A$, $\mathrm{NP}^A$ | $A$ kâhiniyle P ve NP | @sec:pnp-relativize |
+| $\mathrm{P}^A$, $\mathrm{NP}^A$ | $A$ kâhiniyle $\mathrm{P}$ ve $\mathrm{NP}$ | @sec:pnp-relativize |

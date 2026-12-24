@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G12-lie-groups/07-peter-weyl-theorem/exercises.md
-source_hash: "798c0e24"
+source_hash: "b0d21239"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ $G$ kompakt bir Lie grubu olsun. $C(G)$'de yoğun olan, sayılabilir bir fonksiy
 :::
 
 ::: exercise exr:pewe-infinite-torus {level=2}
-$G$, sayılabilir çoklukta çemberin çarpımı olsun. $\widehat G$'yi bulun ve $G$'nin sadık temsili olmadığını gösterin.
+$G$, sayılabilir sonsuz çoklukta çemberin çarpımı olsun. $\widehat G$'yi bulun ve $G$'nin sadık temsili olmadığını gösterin.
 :::
 
 ::: exercise exr:pewe-even {level=2}

@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N3-real-analysis/01-metric-spaces/summary.md
-source_hash: "2e9a1c93"
+source_hash: "7a0f4c59"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,12 +18,12 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $d(x, y)$ | bir metrik uzayın iki noktası arasındaki uzaklık, metriğinin değeri; d(x, A), bir x noktasının bir A kümesine uzaklığıdır, yani a ∈ A için d(x, a) uzaklıklarının infimumudur | @sec:ms-metric-spaces |
+| $d(x, y)$ | bir metrik uzayın iki noktası arasındaki uzaklık, metriğinin değeri; $d(x, A)$, bir $x$ noktasının bir $A$ kümesine uzaklığıdır, yani $A$ içindeki $a$ noktaları üzerinden $d(x, a)$ uzaklıklarının infimumudur | @sec:ms-metric-spaces |
 | $\ell^p$ | $\sum_k \lvert x_k \rvert^p$ sonlu olan gerçek $x$ dizilerinin $p$-normuyla donatılmış uzayı; $\ell^\infty$ sınırlı dizilerin uzayıdır | @sec:ms-function-spaces |
 | $d_H(u, v)$ | aynı uzunluktaki iki kelimenin Hamming uzaklığı, farklı oldukları yerlerin sayısı | @sec:ms-hamming |
 | $d_E(s, t)$ | iki dizginin düzenleme uzaklığı, birini ötekine çeviren en az sayıda ekleme, silme ve değiştirme | @sec:ms-hamming |
-| $v_p(x)$ | sıfırdan farklı bir x rasyonel sayısının p-adik değerlemesi, x içindeki p asalının üssü | @sec:ms-p-adic |
+| $v_p(x)$ | sıfırdan farklı bir $x$ rasyonel sayısının $p$-adik değerlemesi, $x$ içindeki $p$ asalının üssü | @sec:ms-p-adic |
 | $\lvert x\rvert_p$ | bir $x$ rasyonel sayısının $p$-adik mutlak değeri; $x \ne 0$ iken $p^{-v_p(x)}$'e, $x = 0$ iken $0$'a eşittir | @sec:ms-p-adic |
-| $B(x, r)$ | bir metrik uzayın x noktası çevresindeki r yarıçaplı açık yuvar; B(X), bir X kümesi üzerindeki sınırlı gerçek fonksiyonların düzgün uzaklıklı uzayıdır | @sec:ms-balls |
-| $\overline{B}(x, r)$ | bir metrik uzayın x noktası çevresindeki r yarıçaplı kapalı yuvar | @sec:ms-balls |
-| $\operatorname{diam} A$ | bir metrik uzayın A kümesinin çapı, iki noktası arasındaki uzaklıkların supremumu | @sec:ms-balls |
+| $B(x, r)$ | bir metrik uzayın $x$ noktası çevresindeki $r$ yarıçaplı açık yuvar; $B(X)$, bir $X$ kümesi üzerindeki sınırlı gerçek fonksiyonların düzgün uzaklıklı uzayıdır | @sec:ms-balls |
+| $\overline{B}(x, r)$ | bir metrik uzayın $x$ noktası çevresindeki $r$ yarıçaplı kapalı yuvar | @sec:ms-balls |
+| $\operatorname{diam} A$ | bir metrik uzayın $A$ kümesinin çapı, iki noktası arasındaki uzaklıkların supremumu | @sec:ms-balls |

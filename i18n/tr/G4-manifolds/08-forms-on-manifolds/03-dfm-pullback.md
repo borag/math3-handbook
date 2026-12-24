@@ -1,7 +1,7 @@
 ---
 title: Geri çekme
 source: content/G4-manifolds/08-forms-on-manifolds/03-dfm-pullback.md
-source_hash: "0f63f94c"
+source_hash: "e4372a2e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Bir formun bir altmanifold üzerindeki kısıtlaması bir geri çekmedir. $\iota
 
 Kutupsal örnekte $r$ çarpanı, $F$'nin Jacobi determinantıdır. Bu, her üst form için geçerlidir.
 
-::: proposition prop:dfm-top-pullback (Bir üst formun geri çekmesi)
+::: proposition prop:dfm-top-pullback (Bir üst formun geri çekmesi) {lean="none: this library has not stated it yet"}
 $F \colon M \to N$, $n$ boyutlu manifoldlar arasında pürüzsüz bir dönüşüm olsun; $M$ üzerinde $(x^j)$, $N$ üzerinde $(y^i)$ haritaları verilsin. O zaman
 $$ F^*\big( g \, dy^1 \wedge \dots \wedge dy^n \big) = (g \circ F) \, \det\Big( \frac{\partial F^i}{\partial x^j} \Big) \, dx^1 \wedge \dots \wedge dx^n . $$ {#eq:dfm-top-pullback}
 :::

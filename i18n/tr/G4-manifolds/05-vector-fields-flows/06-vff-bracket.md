@@ -1,7 +1,7 @@
 ---
 title: Lie parantezi
 source: content/G4-manifolds/05-vector-fields-flows/06-vff-bracket.md
-source_hash: "f9bb3dd4"
+source_hash: "8552664a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ [X, Y] f = X(Yf) - Y(Xf) . $$ {#eq:vff-bracket}
 
 $[X, Y]$ operatörü doğrusaldır ve çarpım kuralına uyar: $X(Y(fg)) - Y(X(fg))$ açıldığında, her çarpanda bir türev bulunan terimler ikişer ikişer birbirini götürür; @exr:vff-bracket-derivation alıştırması bunu kontrol etmenizi ister. Böylece @prop:vff-derivation gereğince $[X, Y]$ pürüzsüz bir vektör alanıdır, bu alana $X$ ve $Y$ **vektör alanlarının Lie parantezi** denir. Bir noktada $[X, Y]_p f = X_p(Yf) - Y_p(Xf)$ olur.
 
-::: proposition prop:vff-bracket-coordinates (Koordinatlarda parantez)
+::: proposition prop:vff-bracket-coordinates (Koordinatlarda parantez) {lean="none: this library has not stated it yet"}
 Bir $(x^i)$ haritasında $X = \sum_j X^j \, \partial/\partial x^j$ ve $Y = \sum_j Y^j \, \partial/\partial x^j$ olsun. O zaman şu eşitlik geçerlidir:
 $$ [X, Y] = \sum_{i=1}^n \sum_{j=1}^n \Big( X^j \frac{\partial Y^i}{\partial x^j} - Y^j \frac{\partial X^i}{\partial x^j} \Big) \frac{\partial}{\partial x^i} . $$ {#eq:vff-bracket-coordinates}
 $\mathbb{R}^n$ içindeki bir açık küme üzerinde, $\mathbb{R}^n$'ye dönüşümler olarak yazılan alanlar için bu, $[X, Y] = DY \, X - DX \, Y$ olur.
@@ -56,7 +56,7 @@ Madde 4, bir difeomorfizma için $F_*[X, Y] = [F_*X, F_*Y]$ olduğunu söyler. D
 
 $\mathbf{a} \in \mathbb{R}^3$ için $V_{\mathbf{a}}(\mathbf{x}) = \mathbf{a} \times \mathbf{x}$ olsun; bu, A1'deki [[cross-product|vektörel çarpım]]dır. $\mathbf{a}$ ekseni etrafındaki dönmenin hız alanıdır ve $\mathbf{x} \cdot (\mathbf{a} \times \mathbf{x}) = 0$ olduğundan $S^2$'ye teğettir. @ex:vff-sphere-rotation içindeki alanlar $L_x = V_{\mathbf{e}_1} = (0, -z, y)$, $L_y = V_{\mathbf{e}_2} = (z, 0, -x)$ ve $L_z = V_{\mathbf{e}_3} = (-y, x, 0)$ alanlarıdır.
 
-::: proposition prop:vff-rotation-brackets (Dönme alanlarının parantezleri)
+::: proposition prop:vff-rotation-brackets (Dönme alanlarının parantezleri) {lean="none: this library has not stated it yet"}
 $\mathbf{a}, \mathbf{b} \in \mathbb{R}^3$ için $\mathbb{R}^3$ ve $S^2$ üzerinde $[V_{\mathbf{a}}, V_{\mathbf{b}}] = -V_{\mathbf{a} \times \mathbf{b}}$ olur. Özel olarak
 $$ [L_x, L_y] = -L_z , \qquad [L_y, L_z] = -L_x , \qquad [L_z, L_x] = -L_y . $$ {#eq:vff-rotation-brackets}
 :::
@@ -75,7 +75,7 @@ $X$ boyunca $t$ süresi yürüyün, sonra $Y$ boyunca, sonra $X$ boyunca geri, s
 $$ (x_0 + t, \, y_0) , \quad (x_0 + t, \, y_0 + t(x_0 + t)) , \quad (x_0, \, y_0 + t(x_0 + t)) , \quad (x_0, \, y_0 + t(x_0 + t) - tx_0) , $$
 ve son nokta $(x_0, y_0 + t^2)$ olur. Fark $t^2 \, \partial/\partial y = t^2 [X, Y]$ olur; @fig:vff-bracket-gap içindeki resmin (a) paneli bunu gösterir.
 
-::: proposition prop:vff-bracket-gap (Dört akışın farkı)
+::: proposition prop:vff-bracket-gap (Dört akışın farkı) {lean="none: the statement uses the maximal flow of a vector field, which this library has not defined yet"}
 $X$ ve $Y$, $M$ üzerinde sırasıyla $\theta$ ve $\psi$ akışlı pürüzsüz alanlar olsun ve $p \in M$ olsun. Küçük $|t|$ için
 $$ c(t) = \psi_{-t} \circ \theta_{-t} \circ \psi_t \circ \theta_t(p) $$
 noktası tanımlıdır ve $p$'deki bir haritada şu eşitlik geçerlidir:
@@ -99,7 +99,7 @@ Böylece parantez, akışların ikinci mertebeden kusurudur. $t\mathbf{a}$ ve $t
 
 Fark, parantezi ikinci bir açıdan gösterir. $\theta_{-t}$ akışı, $\theta_t(p)$ noktasındaki $Y$ vektörünü $p$ noktasına geri taşır. Sonucun türevi parantezdir.
 
-::: proposition prop:vff-lie-derivative (Bir akış boyunca türev olarak parantez)
+::: proposition prop:vff-lie-derivative (Bir akış boyunca türev olarak parantez) {lean="none: the statement uses the maximal flow of a vector field, which this library has not defined yet"}
 $X$ ve $Y$, $M$ üzerinde pürüzsüz alanlar olsun, $\theta$, $X$'in akışı olsun ve $p \in M$ olsun. O zaman şu eşitlik geçerlidir:
 $$ [X, Y]_p = \frac{d}{dt}\Big|_{t = 0} \, d(\theta_{-t})_{\theta_t(p)} \big( Y_{\theta_t(p)} \big) . $$ {#eq:vff-lie-derivative}
 :::
@@ -112,7 +112,7 @@ Sağdaki vektörler $T_pM$ içindedir ve bir haritada $t$ bakımından pürüzs�
 
 Parantez, iki akışın değişmeli olup olmadığını belirler. Bunu tam alanlar için ifade ederiz; @exr:vff-commuting-local bu varsayımı bir noktanın yakınında kaldırır.
 
-::: theorem thm:vff-commuting-flows (Değişmeli akışlar)
+::: theorem thm:vff-commuting-flows (Değişmeli akışlar) {lean="none: the statement uses the maximal flow of a vector field, which this library has not defined yet"}
 $X$ ve $Y$, $M$ üzerinde sırasıyla $\theta$ ve $\psi$ akışlı tam pürüzsüz alanlar olsun. Aşağıdakiler denktir.
 
 1. $[X, Y] = 0$.

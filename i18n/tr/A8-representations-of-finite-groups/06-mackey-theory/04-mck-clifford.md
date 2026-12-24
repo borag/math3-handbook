@@ -1,7 +1,7 @@
 ---
 title: "Clifford teorisi"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/04-mck-clifford.md
-source_hash: "d7a203ba"
+source_hash: "0fb24c7d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $\chi \in \operatorname{Irr}(G)$ ve $\theta \in \operatorname{Irr}(N)$ için $\l
 
 ## Clifford teoremi
 
-::: theorem thm:mck-clifford (Clifford teoremi)
+::: theorem thm:mck-clifford (Clifford teoremi) {lean="none: Mathlib has no Clifford theory, and the proof is left to a later pass"}
 $\chi \in \operatorname{Irr}(G)$ olsun ve $\theta$, $\operatorname{Res}_N\chi$'nin bir indirgenemez bileşeni olsun. $\theta_1 = \theta, \theta_2, \dots, \theta_t$, $\theta$'nın $G$ altındaki farklı eşlenikleri olsun. O zaman
 $$ \operatorname{Res}_N\chi = e\,(\theta_1 + \theta_2 + \dots + \theta_t), $$
 burada $e = \langle \operatorname{Res}_N\chi, \theta \rangle$ ve $t = [G : I_G(\theta)]$'dır. Özel olarak $\chi(1) = et\,\theta(1)$ olur.
@@ -53,7 +53,7 @@ $V_4$'ün dört doğrusal karakteri, üç çift transpozisyondaki değerleriyle.
 
 $\theta \in \operatorname{Irr}(N)$ ve $I = I_G(\theta)$ olsun. $G$'nin $\theta$'nın üzerindeki karakterleri, daha küçük olan $I$ grubununkilerden gelir.
 
-::: proposition prop:mck-clifford-correspondence (Clifford karşılık gelmesi)
+::: proposition prop:mck-clifford-correspondence (Clifford karşılık gelmesi) {lean="none: Mathlib has no Clifford theory, and the proof is left to a later pass"}
 $\eta \mapsto \operatorname{Ind}_I^G\eta$ dönüşümü, $\operatorname{Irr}(I \mid \theta)$'dan $\operatorname{Irr}(G \mid \theta)$ üzerine birebir örten bir dönüşümdür.
 :::
 
@@ -64,7 +64,7 @@ $$ \operatorname{Res}_N\operatorname{Ind}_I^G\eta = \sum_{sI \in G/I}{}^s(f\thet
 
 $\chi$, $\operatorname{Ind}\eta$'nın bir indirgenemez bileşeni olsun. Karşılıklılık gereğince $\eta$, $\operatorname{Res}_I\chi$'nin bir indirgenemez bileşenidir, dolayısıyla $\operatorname{Res}_N\chi$, $f\theta$'yı içerir. @thm:mck-clifford gereğince $e \ge f$ olmak üzere $\operatorname{Res}_N\chi = e(\theta_1 + \dots + \theta_t)$ olur. Ama $\chi$, $\operatorname{Ind}\eta$'nın bir parçasıdır, dolayısıyla $e \le f$'dir. Buradan $\operatorname{Res}_N\chi = \operatorname{Res}_N\operatorname{Ind}\eta$ ve $\chi(1) = \operatorname{Ind}\eta(1)$ olur. Demek ki $\operatorname{Ind}\eta = \chi$ indirgenemezdir ve $\theta$'nın üzerindedir.
 
-Birebirlik için, $\beta$ bir karakter olmak üzere $\operatorname{Res}_I\chi = \eta + \beta$ yazın. O zaman $\operatorname{Res}_N\beta = e(\theta_2 + \dots + \theta_t)$, $\theta$'yı içermez. Demek ki $\eta$, $\operatorname{Res}_I\chi$'nin $\theta$'nın üzerindeki tek indirgenemez bileşenidir. Bir $\eta' \in \operatorname{Irr}(I \mid \theta)$ için $\operatorname{Ind}\eta' = \chi$ ise karşılıklılık gereğince $\eta'$ de böyle bir bileşendir ve $\eta' = \eta$ olur.
+Birebirlik için, $\beta$ bir karakter ya da $0$ olmak üzere $\operatorname{Res}_I\chi = \eta + \beta$ yazın. O zaman $\operatorname{Res}_N\beta = e(\theta_2 + \dots + \theta_t)$, $\theta$'yı içermez. Demek ki $\eta$, $\operatorname{Res}_I\chi$'nin $\theta$'nın üzerindeki tek indirgenemez bileşenidir. Bir $\eta' \in \operatorname{Irr}(I \mid \theta)$ için $\operatorname{Ind}\eta' = \chi$ ise karşılıklılık gereğince $\eta'$ de böyle bir bileşendir ve $\eta' = \eta$ olur.
 
 Örtenlik için $\chi \in \operatorname{Irr}(G \mid \theta)$ olsun. $\operatorname{Res}_I\chi$'nin bir $\eta$ indirgenemez bileşeninin $N$'ye kısıtlaması $\theta$'yı içerir, dolayısıyla $\eta \in \operatorname{Irr}(I \mid \theta)$ olur. Karşılıklılık gereğince $\chi$, indirgenemez olan $\operatorname{Ind}\eta$'nın bir indirgenemez bileşenidir. Demek ki $\chi = \operatorname{Ind}\eta$ olur.
 :::
@@ -73,7 +73,7 @@ Demek ki $\theta$'nın üzerinde $G$ için olan problem, $\theta$'nın üzerinde
 
 ## İndeksi iki olan alt gruplar
 
-::: corollary cor:mck-index-two (İndeksi 2 olan bir alt gruba kısıtlama)
+::: corollary cor:mck-index-two (İndeksi 2 olan bir alt gruba kısıtlama) {lean="none: Mathlib has no Clifford theory, and the proof is left to a later pass"}
 $N$'nin $G$'deki indeksi $2$ olsun, $\varepsilon$, $G$'nin çekirdeği $N$ olan doğrusal karakteri olsun ve $\chi \in \operatorname{Irr}(G)$ olsun. O zaman $\operatorname{Res}_N\chi$ ya indirgenemezdir ya da derecesi $\chi(1)/2$ olan, birbirine eşlenik, farklı iki indirgenemez karakterin toplamıdır. İkinci durum ancak ve ancak $N$'nin dışında $\chi = 0$ ise, yani $\chi\varepsilon = \chi$ ise ortaya çıkar.
 :::
 

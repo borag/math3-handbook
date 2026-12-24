@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/T5-local-fields/06-unramified-ramified/summary.md
-source_hash: "ad05dc65"
+source_hash: "79154164"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $K_n$ | bir K yerel cisminin n dereceli dallanmamış genişlemesi | @sec:lunr-local |
-| $K^{ur}$ | K'nin maksimal dallanmamış genişlemesi | @sec:lunr-maximal |
-| $L_0$ | K'nin L'deki en büyük dallanmamış genişlemesi | @sec:lunr-maximal |
-| $d(L)$ | L'nin bir yerel üretecinin Eisenstein polinomunun diskriminantının değerlemesi | @sec:lunr-finite |
+| $K_n$ | bir $K$ yerel cisminin $n$ dereceli dallanmamış genişlemesi | @sec:lunr-local |
+| $K^{ur}$ | $K$'nin maksimal dallanmamış genişlemesi | @sec:lunr-maximal |
+| $L_0$ | $K$'nin $L$'deki en büyük dallanmamış genişlemesi | @sec:lunr-maximal |
+| $d(L)$ | $L$'nin bir yerel üretecinin Eisenstein polinomunun diskriminantının değerlemesi | @sec:lunr-finite |

@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/F6-category-theory/07-adjoint-functor-theorems/summary.md
-source_hash: "a31d6fac"
+source_hash: "6b8dc006"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,5 +18,5 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $(X \downarrow G)$ | X'ten bir G funktörünün değerlerine giden morfizmaların virgül kategorisi | @sec:aft-general |
-| $\operatorname{Sub}(X)$ | bir X nesnesinin alt nesneleri | @sec:aft-special |
+| $(X \downarrow G)$ | $X$'ten bir $G$ funktörünün değerlerine giden morfizmaların virgül kategorisi | @sec:aft-general |
+| $\operatorname{Sub}(X)$ | bir $X$ nesnesinin alt nesneleri | @sec:aft-special |

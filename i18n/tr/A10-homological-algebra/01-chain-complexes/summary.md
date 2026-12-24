@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A10-homological-algebra/01-chain-complexes/summary.md
-source_hash: "c77a536f"
+source_hash: "131ffeef"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,8 +22,8 @@ reviewed_by: ""
 | $\mathsf{Ch}(\mathcal{A})$ | bir Abel kategorisindeki komplekslerin kategorisi | @sec:chcx-complexes |
 | $\mathsf{K}(\mathcal{A})$ | bir Abel kategorisindeki komplekslerin homotopi kategorisi | @sec:chcx-homotopy |
 | $Z^i(C)$, $B^i(C)$, $H^i(C)$ | koçevrimler, kosınırlar, kohomoloji | @sec:chcx-complexes |
-| $C[n]$ | n kadar kaydırma | @sec:chcx-shift |
-| $\tau^{\le n}C$, $\tau^{\ge n}C$ | n'deki kesmeler | @sec:chcx-shift |
+| $C[n]$ | $n$ kadar kaydırma | @sec:chcx-shift |
+| $\tau^{\le n}C$, $\tau^{\ge n}C$ | $n$'deki kesmeler | @sec:chcx-shift |
 | $\sigma^{\le n}C$, $\sigma^{\ge n}C$ | kaba kesmeler | @sec:chcx-shift |
 | $\operatorname{Hom}^\bullet(A, B)$ | Hom kompleksi | @sec:chcx-hom-tensor |
 | $\operatorname{Tot}(C)$, $\operatorname{Tot}^{\oplus}(C)$, $\operatorname{Tot}^{\Pi}(C)$ | toplamlarla ve çarpımlarla toplam kompleks | @sec:chcx-double |

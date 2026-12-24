@@ -1,7 +1,7 @@
 ---
 title: Riemann metrikleri
 source: content/G4-manifolds/07-tensors-lie-derivative/03-tlie-metrics.md
-source_hash: "edfcf1e3"
+source_hash: "86ec1ed4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Burada @eq:tlie-symmetric-product içindeki simetrik çarpımlar kullanılır. H
 
 Bu bölümdeki metriklerin çoğu $\mathbb{R}^N$'den gelir. $\mathbb{R}^N$'nin bir altmanifoldunun teğet vektörü $\mathbb{R}^N$'nin bir vektörüdür, bu yüzden standart iç çarpım onu ölçer. Genel olarak bir metrik, her daldırma boyunca geri çekilir (@def:sie-immersion).
 
-::: proposition prop:tlie-induced-metric (İndüklenmiş metrikler)
+::: proposition prop:tlie-induced-metric (İndüklenmiş metrikler) {lean="none: this library has not stated it yet"}
 $F \colon M \to N$ bir daldırma ve $h$, $N$ üzerinde bir Riemann metriği olsun. O hâlde $F^*h$, $M$ üzerinde bir Riemann metriğidir. Özel olarak, gömülü bir altmanifold $M \subseteq \mathbb{R}^N$ için metrik $\iota^*\bar{g}$'dir ve $v, w \in T_pM \subseteq \mathbb{R}^N$ için $\iota^*\bar{g}(v, w) = v \cdot w$ olur. $\psi$, $M$'nin bir haritasının tersi ise bileşenleri şunlardır:
 $$ g_{ij} = \frac{\partial \psi}{\partial u^i} \cdot \frac{\partial \psi}{\partial u^j} . $$ {#eq:tlie-induced-components}
 :::
@@ -35,7 +35,7 @@ $$ g_{ij} = \frac{\partial \psi}{\partial u^i} \cdot \frac{\partial \psi}{\parti
 
 Altmanifoldun $\iota^*\bar{g}$ metriğine **indüklenmiş metrik** (induced metric) denir. $S^n$ küresinin $\mathbb{R}^{n + 1}$'den indüklenen metriğine **yuvarlak metrik** (round metric) denir. $(\theta, \varphi)$ boylam ve enlem koordinatlarında, @eq:tlie-induced-components gereğince $\cos^2\varphi \, d\theta^2 + d\varphi^2$ olur. Bu, G3'teki @eq:ffm-sphere eşitliğidir. Stereografik haritada ise basit bir biçimi vardır.
 
-::: proposition prop:tlie-round-metric (Stereografik haritada yuvarlak metrik)
+::: proposition prop:tlie-round-metric (Stereografik haritada yuvarlak metrik) {lean="none: this library has not stated it yet"}
 @eq:smf-stereographic içindeki $\varphi_N$ stereografik haritasında, $(u, v)$ koordinatlarıyla, $S^2$'nin yuvarlak metriği şudur:
 $$ g = \frac{4 \, (du^2 + dv^2)}{(1 + u^2 + v^2)^2} . $$ {#eq:tlie-round-metric}
 :::
@@ -66,7 +66,7 @@ $$ g_{\mathrm{flat}} = du^2 + dv^2 . $$ {#eq:tlie-flat-torus}
 
 Bir vektör uzayındaki iç çarpımlar bir dışbükey koni oluşturur. $g_1$ ve $g_2$ iç çarpım ve $s, t \ge 0$ ikisi birden $0$ olmayan sayılar ise, $v \ne 0$ için $s g_1(v, v) + t g_2(v, v) > 0$ olduğundan $s g_1 + t g_2$ de bir iç çarpımdır. Birimin ayrışımı, yerel metriklerin böyle toplamlarını alır.
 
-::: theorem thm:tlie-metric-exists (Riemann metriklerinin varlığı)
+::: theorem thm:tlie-metric-exists (Riemann metriklerinin varlığı) {lean="none: this library has Riemannian metrics and smooth partitions of unity, but not this result"}
 Her pürüzsüz $M$ manifoldunun bir Riemann metriği vardır.
 :::
 
@@ -180,7 +180,7 @@ $\bar{g}$ ile $\mathbb{R}^n$ üzerinde, doğru parçası en kısa eğri olduğun
 Yuvarlak $S^2$ üzerinde, $45°$ enleminde, boylamları $90°$ farklı olan $p$ ve $q$ noktaları arasındaki iki eğri. (a) Enlem çemberinin yayı, uzunluğu $\pi/(2\sqrt{2}) \approx 1.1107$; $p$ ve $q$'dan geçen büyük çemberin yayı, uzunluğu $\pi/3 \approx 1.0472$. (b) Aynı eğriler stereografik haritada: büyük çember bir çember yayıdır ve enlem çemberi orijin etrafında bir yaydır. Büyük çember haritada daha uzun görünür, ama @eq:tlie-round-metric metriği ona daha az ağırlık verir.
 :::
 
-::: theorem thm:tlie-distance-metrizes (Riemann uzaklığı topolojiyi verir)
+::: theorem thm:tlie-distance-metrizes (Riemann uzaklığı topolojiyi verir) {lean="none: the proof is long and is left to a later pass"}
 $(M, g)$ bağlantılı bir Riemann manifoldu olsun. O hâlde $d_g$, $M$ üzerinde bir [[metric-space|metrik]]tir ve $(M, d_g)$ metrik uzayının açık kümeleri $M$'nin açık kümeleridir.
 :::
 

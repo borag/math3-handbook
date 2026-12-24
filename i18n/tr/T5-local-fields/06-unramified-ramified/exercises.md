@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/T5-local-fields/06-unramified-ramified/exercises.md
-source_hash: "510f944c"
+source_hash: "314b48a4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

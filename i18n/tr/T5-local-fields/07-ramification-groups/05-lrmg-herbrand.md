@@ -1,7 +1,7 @@
 ---
 title: "Bölüm grupları ve Herbrand fonksiyonu"
 source: content/T5-local-fields/07-ramification-groups/05-lrmg-herbrand.md
-source_hash: "d85eca82"
+source_hash: "9d05d5d0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

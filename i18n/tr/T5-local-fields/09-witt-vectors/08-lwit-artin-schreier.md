@@ -1,7 +1,7 @@
 ---
 title: "Derecesi p^n olan devirli genişlemeler"
 source: content/T5-local-fields/09-witt-vectors/08-lwit-artin-schreier.md
-source_hash: "5a91946a"
+source_hash: "40ec4838"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

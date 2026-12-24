@@ -1,7 +1,7 @@
 ---
 title: "Üç aksiyom"
 source: content/F7-type-theory/12-lean-kernel/05-lkern-axioms.md
-source_hash: "06bb3fa5"
+source_hash: "588176be"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -95,7 +95,7 @@ theorem em (p : Prop) : p ∨ ¬p :=
   | Or.inr h   => Or.inl h
 ```
 
-::: proposition prop:lkern-em-classical (Classical.em)
+::: proposition prop:lkern-em-classical (Classical.em) {lean="none: the statement is about a proof term and the output of print axioms, which a statement in Lean cannot express"}
 Lean 4.36.0'ın `Classical.em` terimi, @thm:lkern-diaconescu teoreminin ispatıdır ve `#print axioms Classical.em` komutu `[propext, Classical.choice, Quot.sound]` yazdırır.
 :::
 

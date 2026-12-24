@@ -1,7 +1,7 @@
 ---
 title: "Temsilci teoremi"
 source: content/C5-data-analysis/11-kernel-methods/04-krn-representer.md
-source_hash: "f2d5c003"
+source_hash: "2a493673"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

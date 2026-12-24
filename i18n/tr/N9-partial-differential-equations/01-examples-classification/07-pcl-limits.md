@@ -1,7 +1,7 @@
 ---
 title: "Analitik verilerin gizledikleri"
 source: content/N9-partial-differential-equations/01-examples-classification/07-pcl-limits.md
-source_hash: "85e2a41f"
+source_hash: "14dc185f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Aynı verilerle, yalnızca pürüzsüz olan ikinci bir çözüm bulunabilir mi? 
 $L$, $U \subseteq \mathbb{R}^n$ açık kümesi üzerinde katsayıları gerçek analitik olan $m$ mertebeli bir doğrusal operatör olsun. $S \subset U$, bir $P$ noktasında karakteristik olmayan $C^\infty$ sınıfından bir yüzey olsun. $u$, $P$ yakınında $C^m$ sınıfından ve $Lu = 0$ olsun; $u$ ve mertebesi $m$'den küçük olan bütün türevleri $S$ üzerinde $0$ olsun. O zaman $P$ yakınında $u = 0$ olur. Bunu 1901'de Holmgren ispatladı [@holmgren1901]. İspatlar [@john1982, Bölüm 3] ve [@hormander1983, Bölüm VIII] içindedir.
 :::
 
-Demek ki Hadamard'ın probleminin $C^2$ sınıfından en çok bir çözümü vardır. Problem @def:pcl-well-posed tanımının ikinci özelliğini taşır, birincisini ve üçüncüsünü ise taşımaz. Isı denklemi için Holmgren teoremi, karakteristik olan $t = 0$ doğrusu hakkında hiçbir şey söylemez. Bölüm 5, ısı denkleminin $\mathbb{R} \times \mathbb{R}$ üzerinde, $t \le 0$ için $0$ olan ve $t > 0$ için $0$ olmayan pürüzsüz bir çözümünü kurar.
+Demek ki Hadamard'ın probleminin $C^2$ sınıfından en çok bir çözümü vardır. Problem @def:pcl-well-posed tanımının ikinci özelliğini taşır, birincisini ve üçüncüsünü ise taşımaz. Isı denklemi için Holmgren teoremi, karakteristik olan $t = 0$ doğrusu hakkında hiçbir şey söylemez. Bölüm 5, ısı denkleminin $\mathbb{R} \times \mathbb{R}$ üzerinde, $t \le 0$ için $0$ olan ve $t > 0$ için özdeş olarak $0$ olmayan pürüzsüz bir çözümünü kurar.
 
 | Problem | Varlık | Teklik | Sürekli bağımlılık |
 | --- | --- | --- | --- |

@@ -1,7 +1,7 @@
 ---
 title: "Kummer ölçütü ve düzensiz asallar"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/08-cyfd-criterion.md
-source_hash: "c5bf1df1"
+source_hash: "74c67686"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -107,6 +107,6 @@ Bu, ispatsız ifade edilmiştir [@washington1997]. Bir ispat, $\mathbb{Q}(\zeta)
 
 ::: check chk:cyfd-criterion
 1. $7$ modülünde @eq:cyfd-bernoulli eşitliğini kullanarak $B_2$ ve $B_4$'ün $\mathbb{F}_7$'deki sınıflarını hesaplayın. $7$ düzenli midir?
-2. $B_{16}$'nın payı, bir asal olan $-3617$'dir. Bu, $3617$ asalı hakkında ne söyler?
+2. $B_{16}$'nın payı $-3617$'dir ve $3617$ bir asaldır. Bu, $3617$ asalı hakkında ne söyler?
 3. Yukarıdaki değerlerden $11$ ve $13$'ün düzenli olduğunu gösterin. Her biri için hangi $B_k$'lere ihtiyacınız vardır?
 :::

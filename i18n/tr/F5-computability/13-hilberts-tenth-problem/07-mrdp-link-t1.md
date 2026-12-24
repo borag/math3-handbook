@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: Pell denklemi"
 source: content/F5-computability/13-hilberts-tenth-problem/07-mrdp-link-t1.md
-source_hash: "8b250923"
+source_hash: "a2adbe99"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,4 +17,4 @@ T1 Bölüm 9, [[diophantine-equation|Diofant denklemlerini]] her seferinde tek b
 
 ## Diğer halkalar {#sec:mrdp-link-rings link=T1}
 
-@sec:mrdp-problem gereğince $\mathbb{Z}$ üzerinde problem, $\mathbb{N}$ üzerindekiyle aynıdır. $\mathbb{Q}$ üzerinde problem açıktır. Julia Robinson, $\mathbb{Z}$'nin $\mathbb{Q}$ cisminde birinci mertebeden bir formülle tanımlanabilir olduğunu gösterdi [@robinson1949]. Bu yüzden $\mathbb{Q}$'nun tam birinci mertebeden teorisi karar verilemezdir (@prop:ginc-robinson-q). Robinson'ın formülü evrensel niceleyiciler kullanır, bu yüzden $\mathbb{Z}$'nin $\mathbb{Q}$ içinde bir Diofant tanımını vermez. Koymans ve Pagano 2024'te, bir sayı cisminin tam sayılar halkası üzerinde hiçbir algoritmanın bulunmadığını, dolayısıyla $\mathbb{Z}$ üzerinde sonlu üreteçli her sonsuz halka için de bulunmadığını ispatladı [@koymanspagano2024]. Alpöge, Bhargava, Ho ve Shnidman, tam sayılar halkaları için bağımsız bir ispat verdi [@alpogebhargavahoshnidman2025].
+@sec:mrdp-problem gereğince $\mathbb{Z}$ üzerinde problem, $\mathbb{N}$ üzerindekiyle aynıdır. $\mathbb{Q}$ üzerinde, Aralık 2026 itibarıyla hakem değerlendirmesinden geçmiş bir yanıt bilinmemektedir. OpenAI'ın 6 Ekim 2026 tarihli bir ön baskısı, $\mathbb{Q}$ üzerinde de bir algoritma bulunmadığını öne sürüyor [@openai2026aa] ve bu bölüm onu kullanmaz. Julia Robinson, $\mathbb{Z}$'nin $\mathbb{Q}$ cisminde birinci mertebeden bir formülle tanımlanabilir olduğunu gösterdi [@robinson1949]. Bu yüzden $\mathbb{Q}$'nun tam birinci mertebeden teorisi karar verilemezdir (@prop:ginc-robinson-q). Robinson'ın formülü evrensel niceleyiciler kullanır, bu yüzden $\mathbb{Z}$'nin $\mathbb{Q}$ içinde bir Diofant tanımını vermez. Koymans ve Pagano 2024'te, bir sayı cisminin tam sayılar halkası üzerinde hiçbir algoritmanın bulunmadığını, dolayısıyla $\mathbb{Z}$ üzerinde sonlu üreteçli her sonsuz halka için de bulunmadığını ispatladı [@koymanspagano2024]. Alpöge, Bhargava, Ho ve Shnidman, tam sayılar halkaları için bağımsız bir ispat verdi [@alpogebhargavahoshnidman2025].

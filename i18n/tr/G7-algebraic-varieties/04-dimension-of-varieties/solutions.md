@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/solutions.md
-source_hash: "d927d733"
+source_hash: "ea5fcbd3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -159,7 +159,7 @@ Ama $C$ hiçbir doğru içermez. Bir düzlem $C$ ile en çok üç noktada kesiş
 2. $X_1, \dots, X_l$ boyutu $r$ olan bileşenler ve $X_{l + 1}, \dots, X_t$ ötekiler olsun. $X$'in, $\sum_{i \le l} \lvert X_i(\mathbb{F}_{q^m}) \rvert$ içinde tam olarak bir kez sayılmayan bir noktası, $i < j \le l$ olan bir $X_i \cap X_j$'nin ya da $j > l$ olan bir $X_j$'nin içindedir. Bütün bu kümeler $\mathbb{F}_q$ üzerindeki polinomların sıfır kümeleridir ve boyutları en çok $r - 1$'dir. 1\. madde gereğince bir $c_1$ sabiti için hepsinin birlikte en çok $c_1q^{m(r - 1)}$ noktası vardır. Bir nokta en çok $l$ kez sayılır, dolayısıyla şu geçerlidir:
 $$ \Bigl\lvert \, \lvert X(\mathbb{F}_{q^m}) \rvert - \sum_{i \le l} \lvert X_i(\mathbb{F}_{q^m}) \rvert \, \Bigr\rvert \le l\,c_1q^{m(r - 1)} . $$
 $i \le l$ olan her $X_i$, $k$ üzerinde indirgenemezdir. Lang ve Weil teoremi gereğince $\lvert X_i(\mathbb{F}_{q^m}) \rvert$ ile $q^{mr}$ arasındaki fark, en çok $q^{m(r - 1/2)}$'nin bir sabit katıdır. Bu $l$ eşitsizliği ve yukarıdakini toplayın.
-3. $a^2 = -b^2$ olan bir $(a, b) \ne (0, 0)$ noktasında $b \ne 0$ ve $(a/b)^2 = -1$'dir. $\mathbb{F}_{3^m}^\times$ grubu, mertebesi $3^m - 1$ olan devirli bir gruptur, dolayısıyla ancak ve ancak $4$, $3^m - 1$'i bölüyorsa, yani $m$ çift sayı ise mertebesi $4$ olan bir eleman içerir. Tek sayı olan $m$ için tek bir nokta vardır. Çift sayı olan $m$ için küme, $i^2 = -1$ olmak üzere $x = iy$ ve $x = -iy$ doğrularından oluşur, dolayısıyla $2 \cdot 3^m - 1$ noktası vardır. Burada $r = 1$'dir ve $3^m$ ile fark iki durumda da $3^m - 1$'dir. Büyük $m$ için bu, $c \cdot 3^{m/2}$'yi aşar. Varyete $\mathbb{F}_3$ üzerinde indirgenemezdir, ama $k$ üzerinde indirgenemez değildir. İki bileşen $\mathbb{F}_3$ üzerindeki polinomların sıfır kümeleri değildir, dolayısıyla 2. madde de uygulanmaz.
+3. $a^2 = -b^2$ olan bir $(a, b) \ne (0, 0)$ noktasında $b \ne 0$ ve $(a/b)^2 = -1$'dir. $\mathbb{F}_{3^m}^\times$ grubu, mertebesi $3^m - 1$ olan devirli bir gruptur, dolayısıyla ancak ve ancak $4$, $3^m - 1$'i bölüyorsa, yani $m$ çift sayı ise mertebesi $4$ olan bir eleman içerir. Tek sayı olan $m$ için tek bir nokta vardır. Çift sayı olan $m$ için küme, $i^2 = -1$ olmak üzere $x = iy$ ve $x = -iy$ doğrularından oluşur, dolayısıyla $2 \cdot 3^m - 1$ noktası vardır. Burada $r = 1$'dir ve nokta sayısının $3^m$'den farkı iki durumda da $3^m - 1$'dir. Büyük $m$ için bu, $c \cdot 3^{m/2}$'yi aşar. Varyete $\mathbb{F}_3$ üzerinde indirgenemezdir, ama $k$ üzerinde indirgenemez değildir. İki bileşen $\mathbb{F}_3$ üzerindeki polinomların sıfır kümeleri değildir, dolayısıyla 2. madde de uygulanmaz.
 :::
 
 ::: solution exr:vdim-n-hypersurfaces

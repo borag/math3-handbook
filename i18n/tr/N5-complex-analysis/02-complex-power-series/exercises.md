@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N5-complex-analysis/02-complex-power-series/exercises.md
-source_hash: "348b5763"
+source_hash: "bbaea82c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

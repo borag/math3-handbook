@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/C6-signal-processing/05-z-transform/summary.md
-source_hash: "82a14597"
+source_hash: "a054a22d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,8 +21,8 @@ reviewed_by: ""
 | --- | --- | --- |
 | $X(z)$ | $x$ sinyalinin z dönüşümü | @sec:ztrf-transform |
 | $H(z)$ | bir filtrenin aktarım fonksiyonu | @sec:ztrf-difference |
-| $A(z)$ | H aktarım fonksiyonunun paydası | @sec:ztrf-difference |
-| $B(z)$ | H aktarım fonksiyonunun payı | @sec:ztrf-difference |
+| $A(z)$ | $H$ aktarım fonksiyonunun paydası | @sec:ztrf-difference |
+| $B(z)$ | $H$ aktarım fonksiyonunun payı | @sec:ztrf-difference |
 | $P^*(z)$ | ters çevrilmiş $z^N\, \overline{P(1/\bar z)}$ polinomu | @sec:ztrf-stability |
 | $\gamma_n$ | Schur ve Cohn'un test sayıları | @sec:ztrf-stability |
 | $H_p(z)$ | kutbu $p$ olan tüm geçiren filtre | @sec:ztrf-geometry |

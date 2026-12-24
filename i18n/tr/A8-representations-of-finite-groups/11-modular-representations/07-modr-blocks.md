@@ -1,7 +1,7 @@
 ---
 title: "Bloklar"
 source: content/A8-representations-of-finite-groups/11-modular-representations/07-modr-blocks.md
-source_hash: "55f39509"
+source_hash: "ac7b9439"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $S_4$'ün, $p = 2$ için ve $p = 3$ için bloklara ayrılmış indirgenemez kara
 
 ## Eksikliği sıfır olan bloklar
 
-::: theorem thm:modr-defect-zero (Eksikliği sıfır olan bloklar)
+::: theorem thm:modr-defect-zero (Eksikliği sıfır olan bloklar) {lean="none: Mathlib has no theory of Brauer characters and modular representations of finite groups, and the proof is left to a later pass"}
 $p \nmid m$ olmak üzere $|G| = p^am$ ve $p^a \mid \chi(1)$ olmak üzere $\chi \in \operatorname{Irr}(G)$ olsun. O zaman $\chi$, bloğundaki tek indirgenemez karakterdir. $\bar\chi$ indirgemesi basit ve projektiftir ve bloğun tek basit modülüdür.
 :::
 

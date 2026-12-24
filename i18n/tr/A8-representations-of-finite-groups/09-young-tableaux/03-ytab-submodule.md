@@ -1,7 +1,7 @@
 ---
 title: "Alt modül teoremi"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/03-ytab-submodule.md
-source_hash: "de32250d"
+source_hash: "d1d7f9f0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Bir $U$ alt modülü için $U^\perp$ ortogonal tümleyeni bir alt modüldür ve 
 
 ## James'in alt modül teoremi
 
-::: lemma lem:ytab-submodule (Alt modül teoremi)
+::: lemma lem:ytab-submodule (Alt modül teoremi) {lean="none: the proof needs the theory of the Specht modules, which Mathlib does not have, and is left to a later pass"}
 $t$, şekli $\lambda$ olan bir Young tablosu olsun.
 
 1. $\mu$, $n$'nin bir bölüntüsü, $s$ de şekli $\mu$ olan bir Young tablosu olsun. $s$'nin bir satırındaki iki sayı $t$'nin aynı sütununda bulunuyorsa $\kappa_t\{s\} = 0$ olur. $\mu = \lambda$ ise ve $s$'nin aynı satırındaki sayıların hiçbir ikisi $t$'nin aynı sütununda bulunmuyorsa $\kappa_t\{s\} = \pm e_t$ olur.
@@ -36,7 +36,7 @@ $$ \kappa_t = \sum_i \varepsilon(p_i)\,p_i(1 - \tau), \qquad \kappa_t\{s\} = \su
 
 ## Specht modülleri indirgenemez modüllerdir
 
-::: theorem thm:ytab-irreducible (Specht modülleri indirgenemezdir)
+::: theorem thm:ytab-irreducible (Specht modülleri indirgenemezdir) {lean="none: the proof needs the theory of the Specht modules, which Mathlib does not have, and is left to a later pass"}
 $\lambda$ ve $\mu$, $n$'nin bölüntüleri olsun.
 
 1. $S^\lambda$ indirgenemezdir.
@@ -54,7 +54,7 @@ Demek ki $M^\lambda = S^\lambda \oplus (S^\lambda)^\perp$'tir; burada $S^\lambda
 
 ## Rasyonel matrisler
 
-::: corollary cor:ytab-rational (Rasyonel temsiller)
+::: corollary cor:ytab-rational (Rasyonel temsiller) {lean="none: the proof needs the theory of the Specht modules, which Mathlib does not have, and is left to a later pass"}
 $S_n$'nin $\mathbb{C}$ üzerindeki her indirgenemez temsili, elemanları rasyonel sayılar olan matrislerle verilen bir temsile denktir.
 :::
 

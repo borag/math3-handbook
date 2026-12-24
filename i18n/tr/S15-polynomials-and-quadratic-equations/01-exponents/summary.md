@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/S15-polynomials-and-quadratic-equations/01-exponents/summary.md
-source_hash: "2623b745"
+source_hash: "7847604e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,5 +22,5 @@ reviewed_by: ""
 | --- | --- | --- |
 | $a^n$ | $a$'nın $n$. kuvveti, her biri $a$'ya eşit $n$ çarpanın çarpımı | @sec:exp-powers |
 | $a^0$ | sıfırdan farklı bir $a$ sayısının sıfırıncı kuvveti, 1'e eşit | @sec:exp-zero-negative |
-| $a^{-n}$ | sıfırdan farklı bir $a$ sayısının $-n$ negatif üssüyle kuvveti, $1/a^n$'ye eşit | @sec:exp-zero-negative |
+| $a^{-n}$ | sıfırdan farklı bir $a$ sayısının $-n$ negatif üssüyle kuvveti, $\frac{1}{a^n}$'ye eşit | @sec:exp-zero-negative |
 | $a \times 10^n$ | bilimsel gösterimdeki bir sayı; $1 \le a < 10$ ve $n$ bir tam sayı | @sec:exp-scientific |

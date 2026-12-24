@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G8-riemannian-geometry/11-symmetric-spaces/solutions.md
-source_hash: "f25033be"
+source_hash: "8c555341"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -127,7 +127,7 @@ $$ [X_v, X_w] = \begin{pmatrix} -2i\tau & 0 \\ 0 & wv^* - vw^* \end{pmatrix} , \
 ::: solution exr:rsym-conjugate
 @eq:rsym-curvature gereğince $R(Y, X)X = -[[Y, X], X] = -(\operatorname{ad} X)^2 Y$'dir. Sol taraf, $R$'nin simetrileri gereğince $Y$'ye göre simetriktir. $\gamma$ boyunca bir Jacobi alanını $j(t) \in \mathfrak{p}$ ile $J(t) = d(\exp tX)j(t)$ olarak yazın. $d(\exp tX)$ dönüşümleri paralel taşımadır ve $R$'yi korur. Demek ki $j'' = (\operatorname{ad} X)^2 j$'dir.
 
-$\mathfrak{p}$'nin özvektörlerinden oluşan bir $e_1, \dots, e_n$ tabanında $j(0) = 0$ olan çözümler, $-\lambda^2$ özdeğeri için $\sin(\lambda t)e_j$'lerin, $0$ için $te_j$'lerin ve $\mu^2 > 0$ için $\sinh(\mu t)e_j$'lerin toplamlarıdır. Yalnızca birinci türün $t > 0$ olan sıfırları vardır ve bunlar $t = \frac{\pi m}{\lambda}$'dadır. $\gamma(t)$'nin katlılığı, özdeğeri $-\lambda^2 < 0$ ve $\lambda t \in \pi\mathbb{Z}$ olan $e_j$'lerin sayısıdır.
+$\mathfrak{p}$'nin özvektörlerinden oluşan bir $e_1, \dots, e_N$ tabanında $j(0) = 0$ olan çözümler, $-\lambda^2$ özdeğeri için $\sin(\lambda t)e_j$'lerin, $0$ için $te_j$'lerin ve $\mu^2 > 0$ için $\sinh(\mu t)e_j$'lerin toplamlarıdır. Yalnızca birinci türün $t > 0$ olan sıfırları vardır ve bunlar $t = \frac{\pi m}{\lambda}$'dadır. $\gamma(t)$'nin katlılığı, özdeğeri $-\lambda^2 < 0$ ve $\lambda t \in \pi\mathbb{Z}$ olan $e_j$'lerin sayısıdır.
 
 $S^n$ için $-1$ özdeğerinin katlılığı $n - 1$'dir ve eşlenik noktalar $\pi m$'dedir. $\mathbb{C}P^n$ ve $X = X_w$ için bir önceki çözüm, $iw$ üzerinde $-4$ özdeğerini, $v^*w = 0$ olan $2n - 2$ yön üzerinde $-1$ özdeğerini verir. Demek ki katlılık $\frac{\pi}{2}, \frac{3\pi}{2}, \dots$'de $1$, $\pi, 2\pi, \dots$'de $2n - 1$'dir. Kompakt olmayan tip için eğrilik $\le 0$'dır; bu, negatif özdeğer vermez ve eşlenik nokta yoktur.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Notlar"
 source: content/C6-signal-processing/01-lti-systems/notes.md
-source_hash: "87950b5b"
+source_hash: "1a77bdcd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ N. Wiener, durağan zaman serilerinin ekstrapolasyonu, interpolasyonu ve yumuşa
 
 Uyumlu filtre de o yılların radar çalışmalarından gelir. G. Turin'in 1960 tarihli öğretici makalesi [@turin1960] filtreyi tanımlar, nerede ortaya çıktığını gösterir ve D. O. North'un radarda sinyalin gürültüye oranı üzerine 1943 tarihli bir raporuna gönderme yapar.
 
-R. H. Barker kodlarını 1952'de Londra'da iletişim teorisi üzerine bir sempozyumda anlattı ve makale 1953'te çıktı [@barker1953]. 1961'de R. Turyn ve J. Storer, uzunluğu tek sayı olan bir Barker kodunun en çok 13 işareti olduğunu ispatladı [@turyn1961]. Uzunluğu 1 olan dışında, yalnızca 2, 3, 4, 5, 7, 11 ve 13 uzunlukları için kodlar bilinmektedir. P. Borwein ve M. Mossinghoff [@borwein2014] 2014'te, daha uzun bir kodun $3.9 \cdot 10^{33}$'ten çok işaret gerektireceğini gösterdi. Daha uzun bir kodun var olup olmadığı açık bir sorudur.
+R. H. Barker kodlarını 1952'de Londra'da iletişim teorisi üzerine bir sempozyumda anlattı ve makale 1953'te çıktı [@barker1953]. 1961'de R. Turyn ve J. Storer, uzunluğu tek sayı olan bir Barker kodunun en çok 13 işareti olduğunu ispatladı [@turyn1961]. Uzunluğu 1 olan dışında, yalnızca 2, 3, 4, 5, 7, 11 ve 13 uzunlukları için kodlar bilinmektedir. P. Borwein ve M. Mossinghoff [@borwein2014] 2014'te, daha uzun bir kodun $3.9 \cdot 10^{33}$'ten çok işaret gerektireceğini gösterdi. Daha uzun bir kodun var olmadığı bir sanıdır. OpenAI'ın 23 Eylül 2026 tarihli bir ön baskısı bir ispat iddia eder [@openai2026w]. Yazım sırasında hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz.
 
 ## Buradan nereye
 

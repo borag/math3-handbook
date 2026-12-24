@@ -1,7 +1,7 @@
 ---
 title: "λ-küpü"
 source: content/F7-type-theory/07-dependent-types/04-dept-cube.md
-source_hash: "9457c4d0"
+source_hash: "202ffb9b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Madde 4 için: Church-Rosser teoremi (@thm:ulc-church-rosser) aynı ispatla geç
 ::: lean lem:dept-pts-basic
 :::
 
-::: theorem thm:dept-subject-reduction (Özne indirgemesi)
+::: theorem thm:dept-subject-reduction (Özne indirgemesi) {lean="none: the proof needs the injectivity of Pi types, which needs the confluence of beta reduction, and the proof is long"}
 Her saf tip sisteminde $\Gamma \vdash t : C$ ve $t \to_\beta t'$ ise $\Gamma \vdash t' : C$ olur.
 :::
 
@@ -125,7 +125,7 @@ rule  (*,*) (□,*) (*,□) (□,□)
 
 $\lambda{\to}$ içinde çok biçimli birim fonksiyon 3. adımda `no rule (□, *)` hatasıyla başarısız olur.
 
-::: proposition prop:dept-system-f (F sistemi λ2'dir)
+::: proposition prop:dept-system-f (F sistemi λ2'dir) {lean="none: the translation needs one sequence of indices for the type variables and the term variables of System F, and the proof is long"}
 F sisteminin (@def:sysf-typing) tiplerini ve terimlerini şöyle çevirin: $\forall X.A \mapsto \Pi X{:}*.A$, $y$ yeni olmak üzere $A \to B \mapsto \Pi y{:}A.B$, $\Lambda X.M \mapsto \lambda X{:}*.M$ ve $M\,[A] \mapsto M\,A$. $M$'nin çevirisini $M'$ ile gösterin. F sisteminde $\Gamma \vdash M : A$ ise, $\Gamma'$ bağlamını ve $\Gamma$, $M$ ya da $A$ içinde serbest olan her tip değişkeni için ilk kullanımından önce gelen bir $X : *$ bildirimini listeleyen her $\Theta$ bağlamı için $\lambda 2$ içinde $\Theta \vdash M' : A'$ olur.
 :::
 

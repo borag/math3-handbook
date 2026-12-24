@@ -1,7 +1,7 @@
 ---
 title: Manifoldlarda ters fonksiyon teoremi
 source: content/G4-manifolds/02-tangent-spaces/06-tgt-inverse.md
-source_hash: "af4404d5"
+source_hash: "fa5e6b6c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ N2, $\mathbb{R}^n$ içindeki açık kümeler arasındaki dönüşümler için te
 
 ## Teorem
 
-::: theorem thm:tgt-inverse-function (Manifoldlarda ters fonksiyon teoremi)
+::: theorem thm:tgt-inverse-function (Manifoldlarda ters fonksiyon teoremi) {lean="none: Mathlib has the inverse function theorem only for maps of normed spaces"}
 $F \colon M \to N$, aynı $n$ boyutlu iki manifold arasında pürüzsüz bir dönüşüm olsun ve $p \in M$ olsun. $dF_p \colon T_pM \to T_{F(p)}N$ bir izomorfizma ise, $F|_U \colon U \to V$ bir difeomorfizma olacak biçimde $U \ni p$ ve $V \ni F(p)$ açık kümeleri vardır.
 :::
 
@@ -24,7 +24,7 @@ Yerel difeomorfizmanın birebir olması gerekmez. $\mathbb{R}$'den $S^1$'e giden
 
 ## Projektif düzlemin çift örtüsü
 
-::: proposition prop:tgt-double-cover (Küre projektif düzlemi iki kez örter)
+::: proposition prop:tgt-double-cover (Küre projektif düzlemi iki kez örter) {lean="none: the statement uses the smooth structure of the projective plane, which this library has not defined yet"}
 $\pi \colon S^2 \to \mathbb{R}P^2$ bölüm dönüşümü bir yerel difeomorfizmadır. Her $[\mathbf{x}]$ noktasının tam iki ters görüntüsü vardır: $\pm\mathbf{x}/\lVert \mathbf{x} \rVert$. Her afin harita tanım kümesi $U_i = \{ x^i \ne 0 \}$ için ters görüntü $\{ x^i > 0 \} \cup \{ x^i < 0 \}$ olur; bunlar iki açık yarım küredir ve $\pi$ her yarım küreyi $U_i$ üzerine difeomorf olarak gönderir.
 :::
 
@@ -48,7 +48,7 @@ $S^2 \to \mathbb{R}P^2$ çift örtüsü. (a) $S^2$ üzerinde $\mathbf{p}$ ve $-\
 
 Bölüm 1, ispatlamadığı iki olguyu kullandı. Birincisi, pürüzsüz bir manifoldun boyutunun iyi tanımlı olmasıdır. İkincisi, sınırı olan bir manifoldun hiçbir noktasının hem iç nokta hem de sınır noktası olmamasıdır. İkisi de diferansiyelin doğrusal cebirinden çıkar.
 
-::: theorem thm:tgt-invariance (Boyutun ve sınırın değişmezliği)
+::: theorem thm:tgt-invariance (Boyutun ve sınırın değişmezliği) {lean="none: this library has not stated it yet"}
 1. $\mathbb{R}^m$ içindeki boş olmayan bir açık küme, $\mathbb{R}^n$ içindeki bir açık kümeye difeomorf ise $m = n$ olur. Yani boş olmayan pürüzsüz bir manifoldun tek bir boyutu vardır.
 2. $M$ pürüzsüz ve sınırı olan bir manifold olsun. $M$'nin hiçbir noktası hem iç nokta hem sınır noktası değildir. Yani $M$, $\operatorname{Int} M$ ile $\partial M$'nin ayrık birleşimidir.
 :::

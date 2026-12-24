@@ -1,7 +1,7 @@
 ---
 title: "Doğrusal kodları saymak"
 source: content/D5-coding-theory/02-linear-codes/06-lcod-counting.md
-source_hash: "6271caa1"
+source_hash: "26bd96c6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ $C$, rastgele bir ikili $[100, 50]$ kodu olsun. 10 yarıçaplı yuvarın $V_2(10
 
 ## Rastgele bir üreteç matrisi
 
-Bir matris çekmek bir alt uzay çekmekten kolaydır: $kn$ elemanı $\mathbb{F}_q$'dan bağımsız olarak ve düzgün dağılımla seçin. Satırlar bağımlı olabilir, ama tek tek her ileti düzgün dağılımlı bir kelimeye gönderilir.
+Bir matris çekmek bir alt uzay çekmekten kolaydır: $kn$ elemanı $\mathbb{F}_q$'dan bağımsız olarak ve düzgün dağılımla seçin. Satırlar bağımlı olabilir, ama sıfırdan farklı her bir ileti düzgün dağılımlı bir kelimeye gönderilir.
 
 ::: proposition prop:lcod-random-generator (Rastgele bir üreteç matrisi)
 $G$, $\mathbb{F}_q$ üzerinde düzgün dağılımlı rastgele bir $k \times n$ matris olsun ve $m \in \mathbb{F}_q^k$ sıfırdan farklı olsun. O zaman $mG$, $\mathbb{F}_q^n$ üzerinde düzgün dağılımlıdır: her $x \in \mathbb{F}_q^n$ için $\mathbb{P}(mG = x) = q^{-n}$ olur.

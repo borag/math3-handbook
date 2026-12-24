@@ -1,7 +1,7 @@
 ---
 title: "Sonlu bir cisim üzerindeki GL2'nin karakterleri"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/06-mck-gl2.md
-source_hash: "c3babb30"
+source_hash: "a8169232"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ $B$, $G$'deki üst üçgensel matrislerin, mertebesi $q(q - 1)^2$ olan alt grubu
 
 $G$ grubu $F^2$'de $0$'dan geçen $q + 1$ doğru üzerinde etki eder ve bunlar üzerinde geçişlidir. $L_0 = \langle e_1 \rangle$ doğrusunun sabitleyeni $B$'dir. Demek ki $xB$ sol yan kümeleri $xL_0$ doğrularına birebir karşılık gelir ve $\operatorname{Ind}_B^G 1$, doğrular üzerindeki $\pi$ permütasyon karakteridir (@prop:indr-induced-perm). $w = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ olsun.
 
-::: proposition prop:mck-bruhat (İki çift yan küme)
+::: proposition prop:mck-bruhat (İki çift yan küme) {lean="none: the statement is a computation in GL2 over a finite field, which is long and left to a later pass"}
 $G = B \sqcup BwB$ ve $B \cap wBw^{-1} = T$ olur.
 :::
 
@@ -55,7 +55,7 @@ Doğrular üzerindeki etki iki kat geçişlidir, çünkü $G$, bağımsız vekt�
 $\pi = \operatorname{Ind}_B^G 1$, $q + 1$ doğru üzerindeki permütasyon karakteri olsun. $G$'nin, karakteri $\mathrm{St} = \pi - 1$ olan indirgenemez temsiline **Steinberg temsili** (Steinberg representation) denir.
 :::
 
-::: proposition prop:mck-steinberg (Steinberg karakterinin değerleri)
+::: proposition prop:mck-steinberg (Steinberg karakterinin değerleri) {lean="none: the statement is a computation in GL2 over a finite field, which is long and left to a later pass"}
 $\mathrm{St}$ karakteri indirgenemezdir ve derecesi $q$'dur. Skaler, tek bloklu, parçalanmış ve eliptik sınıflardaki değerleri $q$, $0$, $1$ ve $-1$'dir.
 :::
 
@@ -73,7 +73,7 @@ $B$'nin doğrusal bir karakteridir, çünkü üçgensel matrislerin çarpımın�
 $W(\alpha, \beta)$ **esas seri temsili** (principal series representation), derecesi $[G : B] = q + 1$ olan $\operatorname{Ind}_B^G(\alpha \otimes \beta)$'dır. Karakteri için de $W(\alpha, \beta)$ yazarız.
 :::
 
-::: theorem thm:mck-principal-series (Esas seri)
+::: theorem thm:mck-principal-series (Esas seri) {lean="none: the statement is a computation in GL2 over a finite field, which is long and left to a later pass"}
 $\alpha, \beta, \alpha', \beta'$, $F^{\times}$'ın doğrusal karakterleri olsun.
 
 1. $\langle W(\alpha, \beta), W(\alpha', \beta') \rangle = [\alpha = \alpha', \beta = \beta'] + [\alpha = \beta', \beta = \alpha']$ olur; burada $[\,\cdot\,]$, koşul geçerli ise $1$, değilse $0$'dır.
@@ -100,7 +100,7 @@ Buraya kadarki listede derecesi $1$ olan $q - 1$ tane $\alpha(\det)$ karakteri, 
 $G$'nin indirgenemez bir $V$ temsilinde $V$'nin sıfırdan farklı hiçbir vektörünü $U$ sabit bırakmıyorsa $V$'ye **kuspidal temsil** (cuspidal representation) denir.
 :::
 
-::: theorem thm:mck-gl2-degrees (GL2'nin indirgenemez karakterleri)
+::: theorem thm:mck-gl2-degrees (GL2'nin indirgenemez karakterleri) {lean="none: the statement is a computation in GL2 over a finite field, which is long and left to a later pass"}
 $G$ grubunun $q^2 - 1$ indirgenemez karakteri şunlardır:
 
 1. derecesi $1$ olan $q - 1$ tane $\alpha(\det)$ karakteri;
@@ -112,7 +112,7 @@ $G$ grubunun $q^2 - 1$ indirgenemez karakteri şunlardır:
 ::: proof
 İlk olarak, indirgenemez bir $V$ ancak ve ancak karakteri 1-3 listesinde değilse kuspidaldir. $U$'nun sabit bıraktığı vektörlerin $V^U$ uzayını $B$ kendisine götürür, çünkü $U$, $B$'de normaldir. $V^U \ne 0$ ise $B$ bu uzay üzerinde $B/U \cong T$ değişmeli grubu aracılığıyla etki eder, dolayısıyla $V^U$'daki en az bir doğru $B$ altında kararlıdır. $B$ grubu bu doğru üzerinde bir $\alpha \otimes \beta$ karakteriyle etki eder; dolayısıyla karşılıklılık gereğince $V$, $W(\alpha, \beta)$'nın bir indirgenemez bileşenidir ve listededir. Tersine, $V$, $W(\alpha, \beta)$'nın bir indirgenemez bileşeni ise karşılıklılık gereğince $\operatorname{Res}_B V$, $U$ üzerinde $1$ olan $\alpha \otimes \beta$'yı içerir. Demek ki $V^U \ne 0$ olur.
 
-Demek ki eksik olan $q(q - 1)/2$ karakter kuspidal olanlardır. $P$, $\begin{pmatrix} a & b \\ 0 & 1 \end{pmatrix}$ matrislerinin grubu olsun. $P$, $(x, 1)$ vektörlerinin kümesini $x \mapsto ax + b$ ile kendisine götürür, dolayısıyla $P \cong \operatorname{Aff}(F)$ olur ve $U$ ötelemelerdir. $\chi$ kuspidal olsun. @prop:mck-affine-group gereğince $P$'nin indirgenemez karakterleri, $U$ üzerinde $1$ olan $q - 1$ doğrusal karakter ile $\psi_{q-1}$'dir. $\operatorname{Res}_P\chi$'nin doğrusal bir bileşeni, $U$'nun sabit bıraktığı bir vektör verirdi. Demek ki $m \ge 1$ olmak üzere $\operatorname{Res}_P\chi = m\,\psi_{q-1}$ ve $\chi(1) \ge q - 1$ olur.
+Demek ki eksik olan $q(q - 1)/2$ karakter kuspidal olanlardır. $P$, $\begin{pmatrix} a & b \\ 0 & 1 \end{pmatrix}$ matrislerinin grubu olsun. $P$, $(x, 1)$ vektörlerinin kümesini $x \mapsto ax + b$ ile kendisine götürür, dolayısıyla $P \cong \operatorname{Aff}(F)$ olur ve $U$ ötelemelerdir. $\chi$ kuspidal olsun. @prop:mck-affine-group gereğince $P$'nin indirgenemez karakterleri, $U$ üzerinde $1$ olan $q - 1$ doğrusal karakter ile $\psi_{q-1}$'dir. Bu $q - 1$ doğrusal karakterden biri $\operatorname{Res}_P\chi$'nin bir bileşeni olsaydı, $U$'nun sabit bıraktığı sıfırdan farklı bir vektör verirdi. Demek ki $m \ge 1$ olmak üzere $\operatorname{Res}_P\chi = m\,\psi_{q-1}$ ve $\chi(1) \ge q - 1$ olur.
 
 Şimdi sayalım. @cor:chor-sum-squares gereğince kuspidal dereceler şu eşitliği sağlar:
 $$ \sum_{\chi \text{ kuspidal}}\chi(1)^2 = |G| - (q - 1)(1 + q^2) - \frac{(q - 1)(q - 2)}{2}(q + 1)^2 = \frac{q(q - 1)}{2}(q - 1)^2. $$

@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/G3-curves-and-surfaces/09-local-gauss-bonnet/solutions.md
-source_hash: "4e7dd155"
+source_hash: "f68c3459"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:lgb-simple-regions
 1. Her köşede teğet sağa dik açı kadar döner, bu yüzden her dış açı $-\pi/2$'dir. Kenarlar düzdür, bu yüzden @eq:lgb-turning eşitliğinin sol tarafı $4 \cdot (-\pi/2) = -2\pi$ olur. Saat yönündeki bir eğrinin dönme indeksi $-1$'dir.
 2. Ekvator, kuzey ve güney yarım küreyi sınırlar. Her birinde bir kutup vardır ve harita iki kutbu da kaçırır. Bu yüzden hiçbir yarım küre, haritanın tanım kümesindeki bir bölgenin görüntüsü değildir.
-3. $\theta_i = \pi - \iota_i$ olduğundan dış açılar $\frac{\pi}{2}$, $\frac{\pi}{2}$ ve $\frac{2\pi}{3}$'tür. Toplamları $\frac{5\pi}{3}$'tür. Geriye kalan $\frac{\pi}{3}$'ü kenarlar, jeodezik eğrilikleri ve bölgenin eğriliği ile tamamlamalıdır.
+3. $\iota_i$ iç açılarıyla $\theta_i = \pi - \iota_i$ olduğundan dış açılar $\frac{\pi}{2}$, $\frac{\pi}{2}$ ve $\frac{2\pi}{3}$'tür. Toplamları $\frac{5\pi}{3}$'tür. Geriye kalan $\frac{\pi}{3}$'ü kenarlar, jeodezik eğrilikleri ve bölgenin eğriliği ile tamamlamalıdır.
 :::
 
 ::: answer chk:lgb-theorem

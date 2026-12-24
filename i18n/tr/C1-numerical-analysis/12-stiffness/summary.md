@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/C1-numerical-analysis/12-stiffness/summary.md
-source_hash: "5f326338"
+source_hash: "36b9cc89"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,5 +18,5 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $R(z)$ | bir yöntemin kararlılık fonksiyonu; y' = lambda y test denkleminde y_1 = R(z) y_0 eşitliğindeki çarpan, z = h lambda | @sec:stf-regions |
-| $\mathcal{S}$ | bir yöntemin mutlak kararlılık bölgesi; h lambda = z iken yöntemin y' = lambda y için verdiği çözümlerin sınırlı kaldığı z in C değerlerinin kümesi | @sec:stf-regions |
+| $R(z)$ | bir yöntemin kararlılık fonksiyonu; $y' = \lambda y$ test denkleminde $y_1 = R(z) y_0$ eşitliğindeki çarpan, $z = h\lambda$ | @sec:stf-regions |
+| $\mathcal{S}$ | bir yöntemin mutlak kararlılık bölgesi; $h \lambda = z$ iken yöntemin $y' = \lambda y$ için verdiği çözümlerin sınırlı kaldığı, $\mathbb{C}$'deki $z$ değerlerinin kümesi | @sec:stf-regions |

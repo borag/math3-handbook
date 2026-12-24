@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/P1-probability/08-conditional-expectation/summary.md
-source_hash: "2233e0e5"
+source_hash: "f426c85d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $p_{Y \mid X}(y \mid x)$ | X = x verildiğinde Y'nin koşullu olasılık kütle fonksiyonu | @sec:ce-discrete |
-| $f_{Y \mid X}(y \mid x)$ | X = x verildiğinde Y'nin koşullu yoğunluğu | @sec:ce-densities |
-| $\mathbb{E}[Y \mid X]$ | X verildiğinde Y'nin koşullu beklenen değeri | @sec:ce-tower |
-| $\operatorname{Var}(Y \mid X)$ | X verildiğinde Y'nin koşullu varyansı | @sec:ce-variance |
+| $p_{Y \mid X}(y \mid x)$ | $X = x$ verildiğinde $Y$'nin koşullu olasılık kütle fonksiyonu | @sec:ce-discrete |
+| $f_{Y \mid X}(y \mid x)$ | $X = x$ verildiğinde $Y$'nin koşullu yoğunluğu | @sec:ce-densities |
+| $\mathbb{E}[Y \mid X]$ | $X$ verildiğinde $Y$'nin koşullu beklenen değeri | @sec:ce-tower |
+| $\operatorname{Var}(Y \mid X)$ | $X$ verildiğinde $Y$'nin koşullu varyansı | @sec:ce-variance |

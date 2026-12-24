@@ -1,7 +1,7 @@
 ---
 title: Mayer-Vietoris dizisi
 source: content/G4-manifolds/10-de-rham/03-drc-mayer-vietoris.md
-source_hash: "a3e45b5c"
+source_hash: "0768ef3e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $U$ ve $V$ açık olmak üzere $M = U \cup V$ olsun. Kısıtlama şu doğrusal d
 $$ 0 \to \Omega^k(M) \xrightarrow{\ \alpha\ } \Omega^k(U) \oplus \Omega^k(V) \xrightarrow{\ \beta\ } \Omega^k(U \cap V) \to 0 , $$ {#eq:drc-short-exact}
 $$ \alpha(\omega) = (\omega|_U, \ \omega|_V), \qquad \beta(\mu, \nu) = \nu|_{U \cap V} - \mu|_{U \cap V} . $$
 
-::: lemma lem:drc-short-exact (Tamlık)
+::: lemma lem:drc-short-exact (Tamlık) {lean="none: the statement uses the exterior derivative on a manifold, which this library has not defined yet"}
 @eq:drc-short-exact dizisi tamdır ve $\alpha$ ile $\beta$, $d$ ile değişmelidir.
 :::
 
@@ -32,7 +32,7 @@ $\sigma$, $U \cap V$ üzerinde kapalı bir $k$-form olsun. Onu ispattaki gibi ka
 $$ \omega = \begin{cases} d\rho_U \wedge \sigma & \text{şu kümede: } U \cap V , \\ 0 & \text{şu kümenin dışında: } U \cap V . \end{cases} $$ {#eq:drc-connecting}
 Gerçekten $d(\rho_U\sigma) = d\rho_U \wedge \sigma$ ve $d\rho_U$, $\operatorname{supp}\rho_U \cap \operatorname{supp}\rho_V \subseteq U \cap V$ dışında $0$'dır. $\alpha(d\omega) = 0$ olduğundan $\omega$ kapalıdır.
 
-::: definition def:drc-connecting-map (Bağlantı dönüşümü)
+::: definition def:drc-connecting-map (Bağlantı dönüşümü) {lean="none: the definition uses de Rham cohomology, which Mathlib does not have"}
 $\{U, V\}$ örtüsünün bağlantı dönüşümü, $\omega$, @eq:drc-connecting ile verilen form olmak üzere $\delta[\sigma] = [\omega]$ ile verilen $\delta \colon H^k(U \cap V) \to H^{k+1}(M)$ doğrusal dönüşümüdür.
 :::
 
@@ -40,7 +40,7 @@ Bu, homolojik cebirdeki bağlantı homomorfizmasının bir durumudur (@thm:exsq-
 
 ## Uzun tam dizi
 
-::: theorem thm:drc-mayer-vietoris (Mayer-Vietoris dizisi)
+::: theorem thm:drc-mayer-vietoris (Mayer-Vietoris dizisi) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 $U$ ve $V$ açık olmak üzere $M = U \cup V$ olsun. Şu dizi tamdır:
 $$ \cdots \to H^k(M) \xrightarrow{\ \alpha^*\ } H^k(U) \oplus H^k(V) \xrightarrow{\ \beta^*\ } H^k(U \cap V) \xrightarrow{\ \delta\ } H^{k+1}(M) \xrightarrow{\ \alpha^*\ } \cdots $$ {#eq:drc-mayer-vietoris}
 Dizi $0 \to H^0(M)$ ile başlar ve $\alpha^*$, $\beta^*$, $\alpha$ ile $\beta$'nın indüklediği dönüşümlerdir.

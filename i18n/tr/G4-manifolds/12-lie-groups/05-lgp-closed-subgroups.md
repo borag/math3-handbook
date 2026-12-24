@@ -1,7 +1,7 @@
 ---
 title: Homomorfizmalar ve kapalı alt gruplar
 source: content/G4-manifolds/12-lie-groups/05-lgp-closed-subgroups.md
-source_hash: "4f7c213d"
+source_hash: "7096128f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Lie grupları arasında, her $g, h \in G$ için $F(gh) = F(g) F(h)$ koşulunu sa
 
 Tek parametreli bir alt grup, bir $\mathbb{R} \to G$ Lie grubu homomorfizmasıdır. $\mathbb{R} \to S^1$, $t \mapsto e^{it}$ dönüşümü, $S^1$ üzerine giden ve çekirdeği $2\pi\mathbb{Z}$ olan bir homomorfizmadır. Her $g \in G$ için $C_g(h) = g h g^{-1}$ eşlemesi, $G$'nin kendi üzerine bir izomorfizmasıdır.
 
-::: theorem thm:lgp-homomorphism (Homomorfizmalar ve türevleri)
+::: theorem thm:lgp-homomorphism (Homomorfizmalar ve türevleri) {lean="none: the statement uses the exponential map of a Lie group, which this library has not defined yet"}
 $F \colon G \to H$ bir Lie grubu homomorfizması olsun ve $\varphi = dF_e \colon \mathfrak{g} \to \mathfrak{h}$ olsun.
 
 1. Her $v \in \mathfrak{g}$ için $F(\exp v) = \exp\big( \varphi(v) \big)$ olur.
@@ -34,7 +34,7 @@ Demek ki $v^L$ alanı $\varphi(v)^L$ ile, $w^L$ alanı da $\varphi(w)^L$ ile $F$
 
 İlk sonuç, homomorfizma teoreminin hemen verdiği bir formüldür.
 
-::: proposition prop:lgp-det-exp (Determinant ve iz)
+::: proposition prop:lgp-det-exp (Determinant ve iz) {lean="none: Mathlib has the matrix exponential, but not this formula"}
 Her $A \in M(n, \mathbb{R})$ için
 $$ \det e^A = e^{\operatorname{tr} A} . $$ {#eq:lgp-det-exp}
 :::
@@ -51,7 +51,7 @@ Köşegen bir $A$ için formül $\prod e^{a_{ii}} = e^{\sum a_{ii}}$ olur. Üçg
 
 @prop:lgp-dimensions içindeki her matris grubu, denklemlerle kesilmiş, $\mathrm{GL}_n(\mathbb{R})$'nin kapalı bir alt kümesidir ve her biri bir altmanifolddur. Sıradaki teorem, birinci özelliğin ikincisini türevi alınacak hiçbir denklem olmadan kendiliğinden verdiğini söyler. Matris grupları için von Neumann'a [@vonneumann1929], genel durum için Cartan'a [@cartan1930] aittir.
 
-::: theorem thm:lgp-closed-subgroup (Matris gruplarının kapalı alt grupları)
+::: theorem thm:lgp-closed-subgroup (Matris gruplarının kapalı alt grupları) {lean="none: Mathlib has no closed subgroup theorem"}
 $H$, $\mathrm{GL}_n(\mathbb{R})$'nin kapalı bir alt küme olan bir alt grubu olsun. O zaman $H$ gömülü bir altmanifolddur, yani bir matris Lie grubudur ve Lie cebiri şudur:
 $$ \mathfrak{h} = \{ X \in M(n, \mathbb{R}) : e^{tX} \in H \text{, şu değerlerin her biri için: } t \in \mathbb{R} \} . $$ {#eq:lgp-closed-algebra}
 :::
@@ -86,7 +86,7 @@ $T^2$ simidinin iki tek parametreli alt grubu. (a) Eğim $2/3$: $(e^{3it}, e^{2i
 
 Kapalı bir alt grubun bir Lie alt cebiri vardır ve @thm:lgp-homomorphism teoreminin 2. maddesi, içerme dönüşümünün parantezleri parantezlere taşıdığını söyler. Karşıtı ise Bölüm 11'deki Frobenius teoreminden geçer; o bölüm bunu önceden haber vermişti.
 
-::: proposition prop:lgp-subalgebra (Alt cebirler alt grupları verir)
+::: proposition prop:lgp-subalgebra (Alt cebirler alt grupları verir) {lean="none: the proof needs the Frobenius theorem, which Mathlib does not have"}
 $G$ bir Lie grubu ve $\mathfrak{h} \subseteq \mathfrak{g}$ bir Lie alt cebiri olsun. O zaman $D_g = \{ v^L(g) : v \in \mathfrak{h} \}$ distribüsyonunun $e$ noktasından geçen yaprağı bir $H$ alt grubudur. Bu $H$ aynı zamanda daldırılmış bir altmanifolddur ve Lie cebiri $\mathfrak{h}$ olan bir Lie grubudur.
 :::
 

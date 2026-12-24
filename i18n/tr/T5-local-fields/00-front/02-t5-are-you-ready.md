@@ -1,7 +1,7 @@
 ---
 title: "Hazır mısınız?"
 source: content/T5-local-fields/00-front/02-t5-are-you-ready.md
-source_hash: "6f9f6ef3"
+source_hash: "a1b2531d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

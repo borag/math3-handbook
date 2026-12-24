@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/T2-algebraic-number-theory/04-ramification/solutions.md
-source_hash: "e074cefd"
+source_hash: "6a446e98"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:ramk-efg
 1. Bütün $e_i$'ler $1$'dir, dolayısıyla $f_i$'lerin toplamı $4$'tür. Listeler $4$; $1, 3$; $2, 2$; $1, 1, 2$ ve $1, 1, 1, 1$'dir.
-2. $e_1 + e_2 = 5$'tir, dolayısıyla çiftler $(1, 4)$, $(2, 3)$, $(3, 2)$ ve $(4, 1)$'dir. Her çiftte sayılardan biri $1$'den büyüktür, dolayısıyla $\mathfrak{p}$ dallanır.
+2. $e_1 + e_2 = 5$'tir, dolayısıyla çiftler $(1, 4)$, $(2, 3)$, $(3, 2)$ ve $(4, 1)$'dir. Her çiftte sayılardan en az biri $1$'den büyüktür, dolayısıyla $\mathfrak{p}$ dallanır.
 3. $\mathfrak{p}$, $K$'nin $p$'nin üstündeki bir asalı ve $\mathfrak{P}$, $L$'nin $\mathfrak{p}$'nin üstündeki bir asalı olsun. $\mathfrak{P}$'nin $p$ üzerindeki $e$ ve $f$ sayıları $1$'dir ve bunlar $\mathfrak{p}$'nin sayılarının katlarıdır. Demek ki $K$'nin $p$'nin üstündeki bütün asalları için $e = f = 1$'dir.
 :::
 

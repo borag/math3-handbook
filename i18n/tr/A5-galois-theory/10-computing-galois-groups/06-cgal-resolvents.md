@@ -1,7 +1,7 @@
 ---
 title: Rezolventler
 source: content/A5-galois-theory/10-computing-galois-groups/06-cgal-resolvents.md
-source_hash: "e39828b5"
+source_hash: "3d6419aa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ derecesi $m = [S_n : H]$'dir.
 
 Her $\sigma \in S_n$, $\tau_kH$ yan kümelerini soldan çarpmayla permüte eder. Bu yüzden $R_F$'nin katsayıları $\alpha_i$'lerin simetrik polinomlarıdır ve @cor:splf-symmetric-roots gereğince $K$ içindedir. $F = \delta = \prod_{i<j}(x_i - x_j)$ için sabitleyen $A_n$'dir, yan kümeler $\pm\delta$ verir ve $R_F = y^2 - \delta^2$ olur. Bu, monik $f$ için $y^2 - \Delta$'dır. $F = x_1x_2 + x_3x_4$ için sabitleyen, @sec:cgal-quartics içindeki $D_4$'tür ve $R_F$ kübik rezolventtir.
 
-::: proposition prop:cgal-resolvent-root (Bir rezolventin rasyonel kökü ne söyler)
+::: proposition prop:cgal-resolvent-root (Bir rezolventin rasyonel kökü ne söyler) {lean="none: the statement needs the action of the group of f on the roots in a fixed order, and the proof is left to a later pass"}
 @def:cgal-resolvent içinde $G \leq S_n$, $f$'nin grubu olsun ve $\sigma(\alpha_i) = \alpha_{\sigma(i)}$ ile etki etsin.
 
 1. Bir $\tau \in S_n$ için $G \subseteq \tau H\tau^{-1}$ ise $(\tau F)(\alpha)$, $R_F$'nin $K$ içindeki bir köküdür.
@@ -38,7 +38,7 @@ $\sigma \in G$ için, $\sigma$'yı $(\tau F)(\alpha) = F(\alpha_{\tau(1)}, \dots
 
 Beşinci dereceden bir polinomun köklerini $\mathbb{Z}/5$ ile numaralandırın: $\alpha_0, \dots, \alpha_4$. Bölüm 8, $a \neq 0$ olmak üzere $\mathbb{Z}/5$'in $k \mapsto ak + b$ dönüşümlerinden oluşan $F_{20}$ grubuyla, $x^5 - 2$'nin grubu olarak tanışmıştı (@prop:kumm-x5-minus-2). Bu grup çözülebilirdir: $k \mapsto k + b$ ötelemeleri, bölüm grubu $(\mathbb{Z}/5)^\times \cong C_4$ olan normal bir $C_5$ alt grubu oluşturur. $k \mapsto \pm k + b$ dönüşümlerinden oluşan $D_5$ alt grubunun mertebesi 10'dur.
 
-::: proposition prop:cgal-quintic-f20 (Beşinci dereceden çözülebilir geçişli gruplar)
+::: proposition prop:cgal-quintic-f20 (Beşinci dereceden çözülebilir geçişli gruplar) {lean="none: the statement needs the transitive subgroups of S_5 and Galois's criterion in both directions, which are not in Mathlib"}
 $S_5$'in $A_5$ ve $S_5$ dışındaki geçişli bir alt grubu, $F_{20}$'nin bir eşleniğinin içinde yer alır. Özellikle, karakteristiği 0 olan bir cisim üzerinde indirgenemez beşinci dereceden bir polinom, ancak ve ancak grubu $F_{20}$'nin bir eşleniğinin içinde yer alıyorsa köklerle çözülebilir.
 :::
 
@@ -54,7 +54,7 @@ Bir rezolvent $F_{20}$'yi saptar. Şunları tanımlayalım:
 $$ s_1 = \sum_{k \in \mathbb{Z}/5} x_kx_{k+1}, \qquad s_2 = \sum_{k \in \mathbb{Z}/5} x_kx_{k+2}, \qquad F = (s_1 - s_2)^2 . $$
 $a = \pm 1$ olan bir $k \mapsto ak + b$ dönüşümü, uzaklığı 1 olan çiftleri korur, dolayısıyla $s_1$ ve $s_2$'yi sabit bırakır. $a = \pm 2$ ile uzaklık 1 ve uzaklık 2 yer değiştirir, dolayısıyla $s_1$ ve $s_2$ yer değiştirir. Böylece $F_{20}$, $F$'yi sabit bırakır. O zaman $F$'nin sabitleyeni $F_{20}$ ya da $S_5$'tir, çünkü bu ikisinin arasında, ikisinden de farklı bir alt grup yoktur. Böyle bir alt grubun mertebesi 40 ya da 60 olurdu. Yukarıdaki ispat 40'ı dışarıda bırakır, mertebesi 60 olan tek alt grup ise $A_5$'tir ve $A_5$, $k \mapsto 2k$ 4-devrini içermez. Ayrıca $F$ simetrik değildir: $(1, 2, 3, 0, 0)$ noktasında $25$, $(1, 0, 3, 2, 0)$ noktasında $1$ değerini alır. Demek ki sabitleyen $F_{20}$'dir ve $R_F$'nin derecesi 6'dır.
 
-::: proposition prop:cgal-sextic-resolvent (Beşinci dereceden bir polinomun altıncı dereceden rezolventi)
+::: proposition prop:cgal-sextic-resolvent (Beşinci dereceden bir polinomun altıncı dereceden rezolventi) {lean="none: the statement rests on the transitive subgroups of S_5 and on Galois's criterion in both directions, which are not in Mathlib"}
 $f \in K[x]$, karakteristiği 0 olan bir cisim üzerinde indirgenemez beşinci dereceden bir polinom olsun ve $R_F$, yukarıdaki $F$ için onun rezolventi, yani *altıncı dereceden rezolvent* olsun. $f$ köklerle çözülebilirse $R_F$'nin $K$ içinde bir kökü vardır. $R_F$'nin $K$ içinde basit bir kökü varsa $f$ köklerle çözülebilirdir.
 :::
 

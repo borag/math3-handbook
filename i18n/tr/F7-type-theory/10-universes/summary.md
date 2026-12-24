@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/F7-type-theory/10-universes/summary.md
-source_hash: "806889c8"
+source_hash: "8b66ecd2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $*$, $\square$, $\triangle$ | Hurkens'in λU⁻ sisteminin sıraları | @sec:univ-girard-paradox |
+| $*$, $\square$, $\triangle$ | Hurkens'in $\lambda U^-$ sisteminin sıraları | @sec:univ-girard-paradox |
 | $\mathrm{El}$ | à la Tarski bir evrenin kod çözümü | @sec:univ-hierarchy |
 | $\mathrm{imax}\,l\,m$ | $m$ sıfırsa 0, değilse $l$ ile $m$'nin maksimumu olan düzey | @sec:univ-levels |
 | $[\![l]\!]_\rho$ | bir düzey ifadesinin $\rho$ değerlemesindeki değeri | @sec:univ-levels |

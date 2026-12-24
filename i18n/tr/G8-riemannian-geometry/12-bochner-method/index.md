@@ -1,7 +1,7 @@
 ---
 title: "Bochner yöntemi: harmonik formlar ve Killing alanları"
 source: content/G8-riemannian-geometry/12-bochner-method/index.md
-source_hash: "f3d6ce6a"
+source_hash: "690e6d68"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - $\delta\omega$ ve $\Delta_H\omega$'yı hesaplamak ve bir formun harmonik olup olmadığına karar vermek;
 - kapalı formların bir sınıfının en çok bir harmonik formu olduğunu ve bunun en kısa form olduğunu ispatlamak;
 - Weitzenböck formülünü ve Bochner formülünü türetmek;
-- $\operatorname{Ric} \ge 0$ için $b_1$'i sınırlamak ve bununla metrikleri dışlamak;
+- $\operatorname{Ric} \ge 0$ için $b_1$'i sınırlamak ve bu sınırı kullanarak böyle metrikleri dışlamak;
 - $\operatorname{Ric} < 0$ olan kompakt bir manifoldun izometri grubunun sonlu olduğunu göstermek;
 - Lichnerowicz kestirimini ve eşitlik durumunu ispatlamak;
 - birinci özdeğerleri ve harmonik formları bir programla hesaplamak.

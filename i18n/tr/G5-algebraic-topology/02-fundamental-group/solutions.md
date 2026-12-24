@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G5-algebraic-topology/02-fundamental-group/solutions.md
-source_hash: "40cc7a79"
+source_hash: "91e5da38"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -122,7 +122,7 @@ Paketin testleri şu sonuçları verir.
 | $\omega_{-2}$, $9$ köşe | $-2$ | $-4\pi$ | $0$ | $2$ |
 | $0$'ın sağındaki kare | $0$ | $0$ | $1$ | $1$ |
 
-$\omega_n$'nin çokgeninin köşeleri $2\pi k n / m$ açılarındadır. Her adım, $2\pi n / m$ açısının $(-\pi, \pi)$ içine indirgenmiş hâlidir. $m > 2|n|$ ise $|2\pi n / m| < \pi$ olur, indirgeme yapılmaz ve toplam $2\pi n$'dir. $m = 2|n|$ ise adım $\pm \pi$'dir ve her kenar $0$'dan geçer; paket bunu $4$ köşeli $\omega_2$ için bildirir. $m < 2|n|$ ise adım, $j \ne 0$ olmak üzere $2\pi n / m - 2\pi j$'dir ve derece $n - j m \ne n$'dir. $3$ köşeli $\omega_2$ için paket $-1$ derecesini bulur.
+$\omega_n$'nin çokgeninin köşeleri $2\pi k n / m$ açılarındadır. Her adım, $2\pi n / m$ açısının $(-\pi, \pi]$ içine indirgenmiş hâlidir. $m > 2|n|$ ise $|2\pi n / m| < \pi$ olur, indirgeme yapılmaz ve toplam $2\pi n$'dir. $m = 2|n|$ ise adım $\pi$'dir ve her kenar $0$'dan geçer; paket bunu $4$ köşeli $\omega_2$ için bildirir. $m < 2|n|$ ise adım, $j \ne 0$ olmak üzere $2\pi n / m - 2\pi j$'dir ve derece $n - j m \ne n$'dir. $3$ köşeli $\omega_2$ için paket $-1$ derecesini bulur.
 :::
 
 ::: solution exr:fgrp-homotopy-lifting

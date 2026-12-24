@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D2-combinatorics/07-symbolic-method/summary.md
-source_hash: "ceba5086"
+source_hash: "04de8fd5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\operatorname{SEQ}(\mathcal{B})$ | B sınıfının nesnelerinden oluşan sonlu dizilerin SEQ(B) sınıfı | @sec:smb-sequence |
-| $\operatorname{MSET}(\mathcal{B})$ | B sınıfının nesnelerinden oluşan sonlu çoklu kümelerin MSET(B) sınıfı | @sec:smb-multiset |
-| $\operatorname{PSET}(\mathcal{B})$ | B sınıfının nesnelerinden oluşan sonlu kümelerin PSET(B) sınıfı | @sec:smb-multiset |
-| $\operatorname{CYC}(\mathcal{B})$ | B sınıfının nesnelerinden oluşan ve dönme farkıyla belirlenen, boş olmayan dizilerin CYC(B) sınıfı | @sec:smb-multiset |
+| $\operatorname{SEQ}(\mathcal{B})$ | $\mathcal{B}$ sınıfının nesnelerinden oluşan sonlu dizilerin $\operatorname{SEQ}(\mathcal{B})$ sınıfı | @sec:smb-sequence |
+| $\operatorname{MSET}(\mathcal{B})$ | $\mathcal{B}$ sınıfının nesnelerinden oluşan sonlu çoklu kümelerin $\operatorname{MSET}(\mathcal{B})$ sınıfı | @sec:smb-multiset |
+| $\operatorname{PSET}(\mathcal{B})$ | $\mathcal{B}$ sınıfının nesnelerinden oluşan sonlu kümelerin $\operatorname{PSET}(\mathcal{B})$ sınıfı | @sec:smb-multiset |
+| $\operatorname{CYC}(\mathcal{B})$ | $\mathcal{B}$ sınıfının nesnelerinden oluşan ve dönme farkıyla belirlenen, boş olmayan dizilerin $\operatorname{CYC}(\mathcal{B})$ sınıfı | @sec:smb-multiset |

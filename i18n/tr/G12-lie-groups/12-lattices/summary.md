@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/G12-lie-groups/12-lattices/summary.md
-source_hash: "e194c22f"
+source_hash: "b9ca83c6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 - $\mathbb{R}^n$'deki her kafesin Siegel kümesinde bir tabanı vardır (@thm:mahl-siegel). Siegel kümesinin hacmi sonludur, dolayısıyla $SL(n, \mathbb{Z})$, $SL(n, \mathbb{R})$'de bir kafestir (@thm:mahl-finite-volume).
 - Bir unimodüler kafesler kümesinin kapanışı ancak ve ancak sıfırdan farklı vektörlerinin uzunluğu için ortak bir pozitif alt sınır varsa kompakttır (@thm:mahl-mahler).
 - $\sum_{v \ne 0} f(v)$'nin bütün unimodüler kafesler üzerinden ortalaması $\int f$'dir ve ilkel vektörler için $\int f/\zeta(n)$'dir (@thm:mahl-siegel-formula). $n = 2$ ve $r \le 1$ için $r$'den kısa bir vektör $3r^2/\pi$ olasılıkla ortaya çıkar (@eq:mahl-short).
-- Katsayıları tam sayı olan bir kuadratik formun $\mathbb{Z}^n$'de $0$ dışında sıfırı yoksa, tam sayı noktaları, grubunda kokompakt bir kafestir (@thm:mahl-anisotropic).
+- Katsayıları tam sayı olan bir kuadratik formun $\mathbb{Z}^n$'de $0$ dışında sıfırı yoksa, grubunun tam sayı noktaları, grupta kokompakt bir kafestir (@thm:mahl-anisotropic).
 - $\alpha$ ancak ve ancak $t \ge 0$ için $g_t\Lambda_\alpha$ yörüngesi $X_2$'de sınırlıysa kötü yaklaşılabilirdir (@thm:mahl-dani).
 
 ## Semboller

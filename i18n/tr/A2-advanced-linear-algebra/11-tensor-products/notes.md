@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/A2-advanced-linear-algebra/11-tensor-products/notes.md
-source_hash: "35769813"
+source_hash: "ea96ea6f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Koordinatsız, evrensel bir özellikle yapılan tanım daha sonra geldi. H. Whit
 
 F. L. Hitchcock 1927'de, birkaç indisli bir tensörün rankını, onu veren bir toplamdaki en az çarpım sayısı olarak tanımladı [@hitchcock1927].
 
-V. Strassen'in 1969 tarihli makalesi “Gaussian elimination is not optimal” başlığını taşır [@strassen1969]: Strassen hızlı matris çarpımıyla doğrusal denklem sistemlerini çözmeyi ve matrislerin tersini almayı da $O(n^{2.81})$ işlemle yaptı. S. Winograd 1971'de, $2 \times 2$ matrisler için yedi çarpımın gerekli olduğunu ispatladı [@winograd1971]. Bunu izleyen $\omega$ arayışı, yani D. Bini ve arkadaşlarının 1979'daki yaklaşık algoritmalarından 2024 sınırına kadar uzanan süreç [@vassilevskawilliams2024], @fig:tp-omega-bounds içindeki resmin anlattığı hikâyedir.
+V. Strassen'in 1969 tarihli makalesi “Gaussian elimination is not optimal” başlığını taşır [@strassen1969]: Strassen hızlı matris çarpımıyla doğrusal denklem sistemlerini çözmeyi ve matrislerin tersini almayı da $O(n^{2.81})$ işlemle yaptı. S. Winograd 1971'de, $2 \times 2$ matrisler için yedi çarpımın gerekli olduğunu ispatladı [@winograd1971]. Bunu izleyen $\omega$ arayışı, yani D. Bini ve arkadaşlarının 1979'daki yaklaşık algoritmalarından 2024 ve 2025 sınırlarına kadar uzanan süreç [@vassilevskawilliams2024; @almanduan2025], @fig:tp-omega-bounds içindeki resmin anlattığı hikâyedir.
 
 ## Buradan nereye
 

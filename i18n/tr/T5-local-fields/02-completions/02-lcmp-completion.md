@@ -1,7 +1,7 @@
 ---
 title: "Tamlamanın korudukları"
 source: content/T5-local-fields/02-completions/02-lcmp-completion.md
-source_hash: "133615b8"
+source_hash: "d371e419"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ $x^2 + 1$ polinomunun, Hensel lemması gereğince, $\mathbb{Q}_5$'te iki kökü 
 Her ikisi için de görüntü, yoğun olan $\mathbb{Q}$ kümesini içerir. @cor:lcmp-recognize gereğince $\mathbb{Q}(i)$'nin tamlaması her iki kez de $\mathbb{Q}_5$'tir. İki yerin tamlamaları izomorftur, ama aynı cismin içine iki farklı dönüşümden gelirler.
 :::
 
-::: pitfall pit:lcmp-abstract (Bir cisim izomorfizması yeterli değildir)
+::: pitfall pit:lcmp-abstract (Bir cisim gömmesi yeterli değildir)
 @prop:lcmp-extension, $\lvert \sigma(x) \rvert = \lvert x \rvert$ olmasını ya da en azından $\sigma$'nın sürekli olmasını gerektirir. $\mathbb{Q} \to \mathbb{R}$ içermesi bir cisim homomorfizmasıdır ve $\mathbb{R}$ tamdır. $\mathbb{Q}$ üzerindeki 5-adik mutlak değerle bu içerme sürekli bir $\mathbb{Q}_5 \to \mathbb{R}$ dönüşümüne genişlemez. $5^n$ sayıları $\mathbb{Q}_5$'te 0'a yakınsar, görüntüleri ise yakınsamaz.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Temel grup ve H₁"
 source: content/G5-algebraic-topology/06-singular-homology/06-shom-hurewicz.md
-source_hash: "3d30e066"
+source_hash: "234dad76"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

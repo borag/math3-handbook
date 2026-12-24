@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/A8-representations-of-finite-groups/04-character-tables/solutions.md
-source_hash: "b788873d"
+source_hash: "26c0b0b4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -183,7 +183,7 @@ $\chi(1)\overline{\chi(g)}$ ile çarpalım ve $\chi$ üzerinden toplayalım. @th
 1. Sınıfların $1, r^2, r, s, rs$ tabanında
 $$ M_r = \begin{pmatrix} 0 & 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 & 0 \\ 2 & 2 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 & 2 \\ 0 & 0 & 0 & 2 & 0 \end{pmatrix}, \qquad M_s = \begin{pmatrix} 0 & 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 0 & 2 \\ 2 & 2 & 0 & 0 & 0 \\ 0 & 0 & 2 & 0 & 0 \end{pmatrix} . $$
 Örneğin $M_r$'nin $r$ satırı, $r^2 = (r^3)^2$ ve $rr^3 = r^3r = 1$ olduğundan, $z_rz_r = 2z_1 + 2z_{r^2}$ der.
-2. $\alpha, \beta = \pm 1$ olmak üzere $w = (1, 1, 2\alpha, 2\beta, 2\alpha\beta)$ ve $w = (1, -1, 0, 0, 0)$ vektörleri, doğrudan bir kontrolün gösterdiği gibi, $M_rw = w_3w$ ve $M_sw = w_4w$ eşitliklerini sağlar. Bağımsızdırlar, dolayısıyla bütün özvektörler bunlardır ve $M_r$'nin özdeğerleri $2\alpha$'lar, yani $2, 2, -2, -2$, ve $0$'dır.
+2. $\alpha, \beta = \pm 1$ olmak üzere $w = (1, 1, 2\alpha, 2\beta, 2\alpha\beta)$ ve $w = (1, -1, 0, 0, 0)$ vektörleri, doğrudan bir kontrolün gösterdiği gibi, $M_rw = w_3w$ ve $M_sw = w_4w$ eşitliklerini sağlar. Bağımsızdırlar, dolayısıyla ortak özvektörlerden oluşan bir taban oluştururlar ve $M_r$'nin özdeğerleri $2\alpha$'lar, yani $2, 2, -2, -2$, ve $0$'dır.
 3. $M_r$'nin $2$ için özuzayında $M_s$'nin özdeğerleri $2\beta = \pm 2$'dir; $-2$ için de aynısı geçerlidir. Demek ki $M_r$ ve $M_s$ birlikte beş doğru verir. $\chi(g_k) = \chi(1)w_k/|C_k|$ kuralı, $1, 1, 2, 2, 2$ büyüklükleriyle, $\chi(1) = 1$ olan dört $1, 1, \alpha, \beta, \alpha\beta$ satırını verir. Son vektör için $s = 1 + 1 = 2$'dir, dolayısıyla $\chi(1)^2 = 4$ ve satır $2, -2, 0, 0, 0$ olur.
 4. $w^\chi$ üzerinde $M_c = \sum_i c_iM_i$ matrisinin özdeğeri $\sum_i c_iw^\chi_i$'dir. $\chi \ne \chi'$ için $w^\chi$ ve $w^{\chi'}$ vektörleri farklıdır, dolayısıyla $c \mapsto \sum_i c_i(w^\chi_i - w^{\chi'}_i)$ sıfırdan farklı bir doğrusal formdur. Çekirdeği bir hiperdüzlemdir. Sonlu sayıda hiperdüzlem $\mathbb{C}^r$'yi örtmez, bu yüzden bir $c$ bunların hiçbirinde değildir. O zaman $r$ özdeğer birbirinden farklıdır.
 :::

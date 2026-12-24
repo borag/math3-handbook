@@ -1,7 +1,7 @@
 ---
 title: Klasik sekuentler
 source: content/F7-type-theory/04-cut-elimination/07-cutel-lk.md
-source_hash: "4f38b16e"
+source_hash: "ab24750b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ R→   ⇒ ¬¬p → p
 
 LK'nin her kuralı, LJ'de bulunmayan bir özelliğe sahiptir: bir doğruluk ataması ancak ve ancak öncüllerden birini çürütüyorsa sonucu çürütür. $\mathrm{L}{\to}$ için: $\Gamma$'nın bütün formülleri ve $A \to B$ doğru, $\Delta$'nın bütün formülleri yanlışsa sonuç $v$ altında başarısız olur. O zaman $A$ yanlıştır ya da $B$ doğrudur, dolayısıyla sol öncül ya da sağ öncül başarısız olur. Öbür kurallar da aynı biçimde kontrol edilir. Böylece kuralların sırası önemli değildir ve bir arama hiçbir zaman geri dönmek zorunda kalmaz.
 
-::: algorithm alg:cutel-lk (LK'de arama)
+::: algorithm alg:cutel-lk (LK'de arama) {lean="none: the classical calculus LK is not yet defined in Lean"}
 Girdi: bir $\Gamma \Rightarrow \Delta$ sekuenti. Çıktı: LK'de bir türetim ya da sekuenti çürüten bir doğruluk ataması.
 
 1. $\Delta$'nın bir atomu $\Gamma$'da varsa ya da $\bot$ $\Gamma$'da varsa, aksiyomu ya da $\mathrm{L}{\bot}$'yi döndürün.
@@ -76,7 +76,7 @@ for _, m := range delta {
 }
 ```
 
-::: theorem thm:cutel-lk (LK'nin kesmesiz tamlığı)
+::: theorem thm:cutel-lk (LK'nin kesmesiz tamlığı) {lean="none: the classical calculus LK and its invertible rules are not yet defined in Lean"}
 Bir $\Gamma \Rightarrow \Delta$ sekuenti ancak ve ancak her doğruluk ataması altında sağlanıyorsa LK'de türetilebilirdir. @alg:cutel-lk her sekuentte durur. Sekuent her atama altında sağlanıyorsa bir türetim, sağlanmıyorsa çürüten bir atama döndürür.
 :::
 

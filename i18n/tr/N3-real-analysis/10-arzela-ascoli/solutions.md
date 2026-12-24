@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N3-real-analysis/10-arzela-ascoli/solutions.md
-source_hash: "4536d124"
+source_hash: "e268d124"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -164,7 +164,7 @@ $$ u(x) = (1 - x) \int_0^x y f(y) \, dy + x \int_x^1 (1 - y) f(y) \, dy . $$
 ::: solution exr:asc-peano-rn
 1. $\mathbb{R}^n$ üzerinde Öklid normu $|\cdot|$ kullanın. @lem:asc-euler-polygons içindeki tümevarım aynen işler: $|y_i - y_0| \le M(t_i - a) \le Mh \le r$ ise $(t_i, y_i) \in R$ olur, dolayısıyla $|f(t_i, y_i)| \le M$ ve $|y_{i+1} - y_0| \le M(t_{i+1} - a)$. Çokgenlerin değerleri yuvarın içindedir ve $|\varphi_m(t) - \varphi_m(s)| \le M |t - s|$ sağlarlar.
 2. Çokgenler, $C([a, a + h], \mathbb{R}^n)$ içinde ortak bir Lipschitz sabiti olan sınırlı bir küme oluşturur. Değerleri $\mathbb{R}^n$ içinde olan dönüşümler için @thm:asc-arzela-ascoli gereğince bir alt dizi bir $\varphi$ fonksiyonuna düzgün yakınsar. Sonra @thm:asc-peano ispatı her koordinata uygulanır. Basamak fonksiyonları $g_m$, $f$'nin kompakt $R$ kümesi üzerinde düzgün sürekli olması sayesinde $f(s, \varphi(s))$ fonksiyonuna düzgün yakınsar ve $\varphi$ integral denklemini çözer. Her koordinata uygulanan @lem:ode-integral-equation gereğince $\varphi$ problemi çözer.
-3. $[a, b] \times \mathbb{R}^n$ üzerinde $|f| \le M$ olsun ve $\alpha = b - a$, $r = M(b - a)$ alın, $M = 0$ ise $r = 1$ alın. O zaman $h = \min(\alpha, r/M) = b - a$ olur ve 2. madde $[a, b]$ aralığının tamamında bir çözüm verir.
+3. $[a, b] \times \mathbb{R}^n$ üzerinde $|f| \le M$ olsun ve $\alpha = b - a$, $r = M(b - a)$ alın, $M = 0$ ise $r = 1$ alın. O zaman $M > 0$ için $h = \min(\alpha, r/M) = b - a$, $M = 0$ için $h = \alpha = b - a$ olur ve 2. madde $[a, b]$ aralığının tamamında bir çözüm verir.
 :::
 
 ::: solution exr:asc-compact-range

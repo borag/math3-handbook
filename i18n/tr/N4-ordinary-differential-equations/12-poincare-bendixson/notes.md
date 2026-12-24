@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/N4-ordinary-differential-equations/12-poincare-bendixson/notes.md
-source_hash: "c14f4369"
+source_hash: "6f5c4ae9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ E. E. Sel'kov, maya özütlerinde gözlenen ara ürün derişimlerinin salınım
 
 ## Buradan nereye
 
-Poincaré dönüşümü, akışlardan dönüşümlere geçişin köprüsüdür. N10 bunu her boyutta inceler. Orada, birim çember üzerinde $1$ dışında hiçbir Floquet çarpanı yoksa periyodik yörünge hiperboliktir ve kararlı manifold teoremi onun yakınındaki çözümleri betimler. Aynı cilt, düzlemsel akışların yapısal kararlılığını, @sec:pbt-next kısmındaki simit üzerindeki akışları ve Hopf çatallanmasını ele alır. Bu çatallanmada, Jacobi matrisinin izi işaret değiştirirken bir odaktan bir limit çevrim doğar. Hilbert'in on altıncı problemi, belli bir dereceden bir polinom sistemin limit çevrimlerinin sayısı için bir sınır ister. Bu problem $2$. derece için bile açıktır ve tek bir polinom sistemin çevrim sayısının sonlu olduğu ancak 1990 dolaylarında ispatlanmıştır. Periyodik yörüngelerin atış ve kolokasyon yöntemleriyle hesaplanması C1'e aittir.
+Poincaré dönüşümü, akışlardan dönüşümlere geçişin köprüsüdür. N10 bunu her boyutta inceler. Orada, birim çember üzerinde $1$ dışında hiçbir Floquet çarpanı yoksa periyodik yörünge hiperboliktir ve kararlı manifold teoremi onun yakınındaki çözümleri betimler. Aynı cilt, düzlemsel akışların yapısal kararlılığını, @sec:pbt-next kısmındaki simit üzerindeki akışları ve Hopf çatallanmasını ele alır. Bu çatallanmada, Jacobi matrisinin izi işaret değiştirirken bir odaktan bir limit çevrim doğar. Hilbert'in on altıncı problemi, belli bir dereceden bir polinom sistemin limit çevrimlerinin sayısı için bir sınır ister. Tek bir polinom sistemin çevrim sayısının sonlu olduğu ancak 1990 dolaylarında ispatlanmıştır. $2$. derece için bile, bütün sistemler için bir sınırın hakem değerlendirmesinden geçmiş bir ispatı Aralık 2026 itibarıyla bilinmemektedir. OpenAI'ın 24 Eylül 2026 tarihli bir ön baskısı, her derece için böyle bir sınırın var olduğunu öne sürüyor [@openai2026ac] ve bu bölüm onu kullanmaz. Periyodik yörüngelerin atış ve kolokasyon yöntemleriyle hesaplanması C1'e aittir.
 
 ## Başka kitaplar
 

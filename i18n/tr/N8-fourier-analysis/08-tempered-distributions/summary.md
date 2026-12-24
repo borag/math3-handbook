@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N8-fourier-analysis/08-tempered-distributions/summary.md
-source_hash: "6922093b"
+source_hash: "9fff5f54"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $\mathcal{S}'(\mathbb{R}^n)$ | ılımlı distribüsyonlar uzayı | @sec:tdis-definition |
-| $q_N$ | N'ye kadar Schwartz yarı normlarının toplamı | @sec:tdis-definition |
+| $q_N$ | $N$'ye kadar Schwartz yarı normlarının toplamı | @sec:tdis-definition |
 | $T * \varphi$ | bir Schwartz fonksiyonuyla evrişim | @sec:tdis-operations |
-| $\hat T$ | T'nin Fourier dönüşümü | @sec:tdis-fourier |
-| $\delta_L$ | L kafesinin Dirac tarağı | @sec:tdis-comb |
+| $\hat T$ | $T$'nin Fourier dönüşümü | @sec:tdis-fourier |
+| $\delta_L$ | $L$ kafesinin Dirac tarağı | @sec:tdis-comb |
 | $c_n(T)$ | bir periyodik distribüsyonun Fourier katsayısı | @sec:tdis-comb |
-| $H^s(\mathbb{R}^n)$ | s mertebesinden Sobolev uzayı | @sec:tdis-sobolev |
+| $H^s(\mathbb{R}^n)$ | $s$ mertebesinden Sobolev uzayı | @sec:tdis-sobolev |

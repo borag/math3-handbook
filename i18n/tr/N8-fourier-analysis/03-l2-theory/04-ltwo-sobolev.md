@@ -1,7 +1,7 @@
 ---
 title: "Çember üzerinde Sobolev uzayları"
 source: content/N8-fourier-analysis/03-l2-theory/04-ltwo-sobolev.md
-source_hash: "de08e7de"
+source_hash: "c36d6562"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Demek ki $S_N f$, sürekli bir $g$ fonksiyonuna mutlak ve düzgün yakınsar; bu
 :::
 
 ::: proof
-$|\hat f(n)| = (1 + n^2)^{s/2} |\hat f(n)| \cdot (1 + n^2)^{-s/2}$ yazın ve diziler için Cauchy-Schwarz eşitsizliğini uygulayın. $(1 + n^2)^{-s} \le |n|^{-2s}$ ve $2s > 1$ olduğundan sabit sonludur. Gerisi @thm:fser-absolute-convergence ve $|g(\theta)| \le \sum |\hat f(n)|$ eşitsizliğidir.
+$|\hat f(n)| = (1 + n^2)^{s/2} |\hat f(n)| \cdot (1 + n^2)^{-s/2}$ yazın ve diziler için Cauchy-Schwarz eşitsizliğini uygulayın. $n \ne 0$ için $(1 + n^2)^{-s} \le |n|^{-2s}$ ve $2s > 1$ olduğundan sabit sonludur. Gerisi @thm:fser-absolute-convergence ve $|g(\theta)| \le \sum |\hat f(n)|$ eşitsizliğidir.
 :::
 
 $s = 1$ için sabit, $C_1^2 = \sum_n \frac{1}{1 + n^2}$ ile verilir. Bölüm 7 bu toplamı hesaplar.

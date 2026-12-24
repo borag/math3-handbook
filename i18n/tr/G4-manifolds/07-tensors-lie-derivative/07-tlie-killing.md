@@ -1,7 +1,7 @@
 ---
 title: Killing alanları
 source: content/G4-manifolds/07-tensors-lie-derivative/07-tlie-killing.md
-source_hash: "20394094"
+source_hash: "87277eb6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bir Riemann manifoldunun bir akış oluşturan izometrilerinin hızı bir vektö
 
 ## Killing denklemi
 
-::: definition def:tlie-killing (Killing alanı)
+::: definition def:tlie-killing (Killing alanı) {lean="none: the definition uses the Lie derivative, which this library has not defined yet"}
 $(M, g)$ Riemann manifoldu üzerinde $\mathcal{L}_X g = 0$ koşulunu sağlayan pürüzsüz bir vektör alanı $X$'e **Killing alanı** (Killing field) denir.
 :::
 
@@ -22,7 +22,7 @@ $\bar{g} = \sum_i (dx^i)^2$ Öklid metriği için $g_{ij} = \delta_{ij}$ bileşe
 $$ \frac{\partial X^j}{\partial x^i} + \frac{\partial X^i}{\partial x^j} = 0 \qquad \text{şu değerlerin her biri için: } i, j . $$ {#eq:tlie-killing-euclid}
 Yani $DX$ matrisi her noktada çarpık simetriktir.
 
-::: proposition prop:tlie-killing-plane (Öklid uzayının Killing alanları)
+::: proposition prop:tlie-killing-plane (Öklid uzayının Killing alanları) {lean="none: the statement uses the Lie derivative, which this library has not defined yet"}
 $U \subseteq \mathbb{R}^n$, Öklid metriği verilmiş bağlantılı bir açık küme olsun. $U$ üzerindeki Killing alanları, çarpık simetrik bir $n \times n$ $A$ matrisi ve bir $\mathbf{b} \in \mathbb{R}^n$ vektörü için $X(\mathbf{x}) = A\mathbf{x} + \mathbf{b}$ alanlarıdır. Bunlar $n(n + 1)/2$ boyutlu bir Lie cebiri oluşturur.
 :::
 
@@ -38,7 +38,7 @@ $A\mathbf{x}$ alanının akışı $\mathbf{x} \mapsto e^{tA}\mathbf{x}$'tir ve $
 
 Bölüm 5'teki $V_{\mathbf{a}}(\mathbf{x}) = \mathbf{a} \times \mathbf{x}$ dönme alanı $S^2$'ye teğettir. Akışı $\mathbf{a}$ ekseni etrafındaki dönmelerden oluşur ve bunlar @ex:tlie-sphere-isometries gereğince yuvarlak metriğin izometrileridir. Dolayısıyla @thm:tlie-invariance gereğince her $V_{\mathbf{a}}$, $S^2$ üzerinde bir Killing alanıdır. @fig:tlie-killing-sphere içindeki resim $L_x$, $L_y$ ve $L_z$ alanlarını gösterir. Sonraki teorem başka Killing alanı olmadığını söyler.
 
-::: theorem thm:tlie-killing-sphere (Yuvarlak kürenin Killing alanları)
+::: theorem thm:tlie-killing-sphere (Yuvarlak kürenin Killing alanları) {lean="none: the statement uses the Lie derivative, which this library has not defined yet"}
 Yuvarlak metrikli $S^2$'nin Killing alanları, $\mathbf{a} \in \mathbb{R}^3$ olmak üzere $V_{\mathbf{a}}$ alanlarıdır ve yalnızca bunlardır. Bunlar $3$ boyutlu bir Lie cebiri oluşturur ve parantez $[V_{\mathbf{a}}, V_{\mathbf{b}}] = -V_{\mathbf{a} \times \mathbf{b}}$ ile verilir.
 :::
 

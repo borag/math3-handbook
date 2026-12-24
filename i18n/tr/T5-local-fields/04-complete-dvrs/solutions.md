@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/T5-local-fields/04-complete-dvrs/solutions.md
-source_hash: "753a40cd"
+source_hash: "b3be7315"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -171,7 +171,7 @@ $\mathbb{Z}_2$-modül $U_K$ ayrılmıştır, çünkü $u^{2^n} \to 1$ düzgün o
 
 2. Gerçek $F$ cismindeki birim kökler $\pm1$'dir, dolayısıyla $\varepsilon$ bir birim kök değildir ve $F_v$'deki görüntüsü de değildir. @thm:lcdv-log-exp teoreminin 3. maddesi gereğince $\log\varepsilon \neq 0$'dır. Dirichlet teoremi (@thm:unth-dirichlet) gereğince $E$ grubunun rankı $1$'dir, dolayısıyla $E_1$, $\{\pm1\}$'in bir alt grubu ile, bir $\varepsilon_0 \neq \pm1$ için, $\varepsilon_0^{\mathbb{Z}}$'nin çarpımıdır. $\mathbb{Z}_p$'den $U_v^{(1)}$'lerin çarpımına giden $a \mapsto \varepsilon_0^a$ dönüşümü süreklidir ve görüntüsü kompakttır. Demek ki bu görüntü $\varepsilon_0^{\mathbb{Z}}$'nin kapanışıdır. Dönüşüm birebirdir, çünkü $\log(\varepsilon_0^a) = a\log\varepsilon_0$'dır. Demek ki $E_1$'in kapanışının rankı $1$'dir.
 
-3. $\varepsilon_1, \varepsilon_2$, $E_1$'in sonlu indeksli bir alt grubunu üretsin. Şu gerekir: $a, b \in \mathbb{Z}_p$ ise ve bütün $v \mid p$'ler için $U_v^{(1)}$'de $\varepsilon_1^a\varepsilon_2^b = 1$ ise $a = b = 0$'dır. $a, b$ tam sayıları için bu doğrudur, çünkü $F$, $F_v$'ye gömülür. $a, b \in \mathbb{Z}_p$ için $\varepsilon_1^a\varepsilon_2^b$ elemanı genel olarak $F$'de değildir ve $F$'nin birimleri hakkında hiçbir şey söylemez. $(\log\varepsilon_i)_v$ vektörlerinin $\mathbb{Q}_p$ üzerinde bağımsız olduğu gösterilmelidir. $F$, $\mathbb{Q}$'nun değişmeli bir genişlemesiyse sanı, Baker'ın logaritmalar üzerine teoreminin $p$-adik bir biçimi gereğince bilinmektedir, genel durumda ise çözülmemiştir [@washington1997, Bölüm 5].
+3. $\varepsilon_1, \varepsilon_2$, $E_1$'in sonlu indeksli bir alt grubunu üretsin. Şu gerekir: $a, b \in \mathbb{Z}_p$ ise ve bütün $v \mid p$'ler için $U_v^{(1)}$'de $\varepsilon_1^a\varepsilon_2^b = 1$ ise $a = b = 0$'dır. $a, b$ tam sayıları için bu doğrudur, çünkü $F$, $F_v$'ye gömülür. $a, b \in \mathbb{Z}_p$ için $\varepsilon_1^a\varepsilon_2^b$ elemanı genel olarak $F$'de değildir ve $F$'nin birimleri hakkında hiçbir şey söylemez. $(\log\varepsilon_i)_v$ vektörlerinin $\mathbb{Q}_p$ üzerinde bağımsız olduğu gösterilmelidir. $F$, $\mathbb{Q}$'nun değişmeli bir genişlemesiyse sanı, Baker'ın logaritmalar üzerine teoreminin $p$-adik bir biçimi gereğince bilinmektedir [@washington1997, Bölüm 5]. Genel durumda, Aralık 2026 itibarıyla, hakemli bir ispat bilinmemektedir. OpenAI'ın 8 Aralık 2026 tarihli bir ön baskısı, sanıyı her sayı cismi ve her asal için iddia eder [@openai2026r] ve bu cevap onu kullanmaz.
 :::
 
 ::: solution exr:lcdv-compute-index

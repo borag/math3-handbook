@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/C6-signal-processing/10-compressed-sensing/summary.md
-source_hash: "b51d5131"
+source_hash: "c208ac0a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,10 +19,10 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $h_S$ | S üzerinde h ile aynı olan ve başka her yerde 0 olan vektör | @sec:cpsr-opening |
-| $S^c$ | S'de olmayan indislerin kümesi | @sec:cpsr-opening |
-| $\delta_k$ | k mertebeli kısıtlı izometri sabiti | @sec:cpsr-isometry |
+| $h_S$ | $S$ üzerinde $h$ ile aynı olan ve başka her yerde 0 olan vektör | @sec:cpsr-opening |
+| $S^c$ | $S$'de olmayan indislerin kümesi | @sec:cpsr-opening |
+| $\delta_k$ | $k$ mertebeli kısıtlı izometri sabiti | @sec:cpsr-isometry |
 | $C_0$, $C_1$ | kararlı geri kazanmadaki sabitler | @sec:cpsr-stable |
-| $\lVert w \rVert_A$ | görüntüsü w olan bir vektörün en küçük 1-normu | @sec:cpsr-lower |
+| $\lVert w \rVert_A$ | görüntüsü $w$ olan bir vektörün en küçük 1-normu | @sec:cpsr-lower |
 | $H_n$ | Prony yönteminde $y_{i+j}$ sayılarının matrisi | @sec:cpsr-lower |
-| $H_k(u)$ | u'nun büyüklüğü en büyük olan k elemanı, ötekilerin yerinde 0 ile | @sec:cpsr-algorithms |
+| $H_k(u)$ | $u$'nun büyüklüğü en büyük olan $k$ elemanı, ötekilerin yerinde 0 ile | @sec:cpsr-algorithms |

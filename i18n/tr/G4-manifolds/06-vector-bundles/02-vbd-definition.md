@@ -1,7 +1,7 @@
 ---
 title: Vektör demetleri
 source: content/G4-manifolds/06-vector-bundles/02-vbd-definition.md
-source_hash: "ad6c675d"
+source_hash: "d24fa2d4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -251,7 +251,7 @@ $\pi \colon E \to M$ ve $\pi' \colon E' \to M'$ vektör demetleri olsun. Pürüz
 
 $U$ üzerindeki yerel aşikârlaştırmalarda, $M$ üzerinde bir demet homomorfizması, $U$'dan $k' \times k$ matrislerine giden pürüzsüz bir $A$ dönüşümü için $(p, v) \mapsto (p, A(p) v)$ biçimindedir.
 
-::: lemma lem:vbd-fibrewise-iso (Liflerde izomorfizmalar)
+::: lemma lem:vbd-fibrewise-iso (Liflerde izomorfizmalar) {lean="none: this library has not stated it yet"}
 Her lifte doğrusal bir izomorfizma olan, $M$ üzerindeki bir $F \colon E \to E'$ demet homomorfizması bir demet izomorfizmasıdır.
 :::
 
@@ -261,7 +261,7 @@ $F$ birebir örtendir ve tersi her lifte doğrusaldır. Her noktanın yakınınd
 
 Bir örtü üzerindeki iki koçevrim, pürüzsüz $\lambda_\alpha \colon U_\alpha \to \mathrm{GL}(k, \mathbb{R})$ dönüşümleri için $g'_{\alpha\beta} = \lambda_\alpha \, g_{\alpha\beta} \, \lambda_\beta^{-1}$ olduğunda izomorf demetler verir: $[\alpha, p, v] \mapsto [\alpha, p, \lambda_\alpha(p) v]$ dönüşümleri bir araya gelerek bir izomorfizma oluşturur. $\Phi_\alpha$ aşikârlaştırmaları olan bir $E$ demeti, $\xi \mapsto [\alpha, \pi(\xi), \Phi_{\alpha, \pi(\xi)}(\xi)]$ ile, geçiş fonksiyonlarından @thm:vbd-cocycle teoreminin kurduğu demete izomorftur. Dolayısıyla o demet, izomorfizma farkıyla tektir.
 
-::: proposition prop:vbd-mobius (Möbius demeti)
+::: proposition prop:vbd-mobius (Möbius demeti) {lean="none: this library has not stated it yet"}
 $S^1$'i $U_1 = S^1 \setminus \{ (1, 0) \}$ ve $U_2 = S^1 \setminus \{ (-1, 0) \}$ ile örtün. Kesişimleri, çemberin açık üst yarısı $A$ ile açık alt yarısı $B$'nin birleşimidir. Şunu alın:
 $$ g_{12} = 1 \ \text{şu kümede: } A , \qquad g_{12} = -1 \ \text{şu kümede: } B , $$ {#eq:vbd-mobius-cocycle}
 $g_{21} = g_{12}^{-1} = g_{12}$ ve $g_{11} = g_{22} = 1$ olsun. Bu bir koçevrimdir ve demeti $E_1$ Möbius şerididir: $t_0 = 0$ ve $t_0 = -\pi$ için @eq:vbd-mobius-chart dönüşümleri, geçiş fonksiyonu bu olan yerel aşikârlaştırmalardır. Sabit $1$ koçevrimi $E_0$ silindirini verir. Bu iki demet izomorf değildir.

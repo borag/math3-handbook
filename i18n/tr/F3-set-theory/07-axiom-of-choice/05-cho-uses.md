@@ -1,7 +1,7 @@
 ---
 title: Zorn lemmasının uygulamaları
 source: content/F3-set-theory/07-axiom-of-choice/05-cho-uses.md
-source_hash: "433b1e25"
+source_hash: "84330300"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ for len(out) < p.N {
 return out
 ```
 
-@fig:cho-szpilrajn içindeki resim, sonucu $12$'nin bölenleri üzerinde gösteriyor. Aynı paket, $n$ noktalı bir kısmi sıralı kümenin doğrusal genişlemelerini aşağı doğru kapalı $2^n$ küme üzerinden sayar. $12$'nin bölenlerinin $5$ doğrusal genişlemesi vardır. Sonsuz kümelerde döngünün yerini Zorn lemması alır.
+@fig:cho-szpilrajn içindeki resim, sonucu $12$'nin bölenleri üzerinde gösteriyor. Aynı paket, $n$ noktalı bir kısmi sıralı kümenin doğrusal genişlemelerini aşağı doğru kapalı, sayısı en çok $2^n$ olan kümeler üzerinden sayar. $12$'nin bölenlerinin $5$ doğrusal genişlemesi vardır. Sonsuz kümelerde döngünün yerini Zorn lemması alır.
 
 ::: figure fig:cho-szpilrajn {fig=f3-cho-szpilrajn width=0.55}
 $12$'nin bölenleri bölünebilme ile sıralanmış ve @alg:cho-linear-extension algoritmasının verdiği $1, 2, 3, 4, 6, 12$ doğrusal genişlemesi. Bölünebilme sıralamasının toplam $5$ doğrusal genişlemesi vardır.

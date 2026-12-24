@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N2-multivariable-calculus/11-change-of-variables/summary.md
-source_hash: "56f4e76d"
+source_hash: "436dfb4f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,4 +19,4 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $\frac{\partial(x, y)}{\partial(u, v)}$ | $(u, v) \mapsto (x, y)$ dönüşümünün Jacobi determinantı, yani Jacobi matrisinin determinantı | @sec:cov-theorem |
-| $\omega_n$ | R^n içindeki birim yuvarın hacmi | @sec:cov-ball |
+| $\omega_n$ | $\mathbb{R}^n$ içindeki birim yuvarın hacmi | @sec:cov-ball |

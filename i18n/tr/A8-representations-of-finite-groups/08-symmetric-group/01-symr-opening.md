@@ -1,7 +1,7 @@
 ---
 title: "Bölüntüler ve sınıflar"
 source: content/A8-representations-of-finite-groups/08-symmetric-group/01-symr-opening.md
-source_hash: "aa705f5d"
+source_hash: "15f480e1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $n$'nin bir bölüntüsü, $\lambda_1 \ge \lambda_2 \ge \dots \ge \lambda_k$ ve 
 
 ## Karakterlerin sayısı
 
-::: proposition prop:symr-class-count ($S_n$'nin karakterlerini sayma)
+::: proposition prop:symr-class-count ($S_n$'nin karakterlerini sayma) {lean="none: the proof needs that the number of irreducible characters is the number of classes, which Mathlib does not have, and is left to a later pass"}
 $S_n$'nin indirgenemez karakterlerinin sayısı, $n$'nin bölüntülerinin $p(n)$ sayısıdır.
 :::
 

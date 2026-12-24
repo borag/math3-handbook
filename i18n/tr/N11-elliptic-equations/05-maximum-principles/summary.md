@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N11-elliptic-equations/05-maximum-principles/summary.md
-source_hash: "5140fe4f"
+source_hash: "61498e92"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,11 +20,11 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $L_0$ | L operatörünün son cu terimi olmadan hâli, L_0 olarak | @sec:emx-weak |
-| $C_n$ | hacimli Poincaré eşitsizliğinin sabiti, C_n olarak | @sec:emx-negative |
-| $\Sigma_\lambda$ | bir yuvarın ya da bir bölgenin x_1'in lambda'dan büyük olduğu kapağı, Sigma_lambda olarak | @sec:emx-moving-planes |
-| $x^\lambda$ | x'in x_1 = lambda düzlemindeki ayna görüntüsü, x^lambda olarak | @sec:emx-moving-planes |
-| $w_\lambda$ | kapak üzerindeki u(x^lambda) - u(x) fonksiyonu, w_lambda olarak | @sec:emx-moving-planes |
+| $L_0$ | $L$ operatörünün son $cu$ terimi olmadan hâli | @sec:emx-weak |
+| $C_n$ | hacimli Poincaré eşitsizliğinin sabiti | @sec:emx-negative |
+| $\Sigma_\lambda$ | bir yuvarın ya da bir bölgenin $x_1 > \lambda$ olan kapağı | @sec:emx-moving-planes |
+| $x^\lambda$ | $x$'in $x_1 = \lambda$ düzlemindeki ayna görüntüsü | @sec:emx-moving-planes |
+| $w_\lambda$ | kapak üzerindeki $u(x^\lambda) - u(x)$ fonksiyonu | @sec:emx-moving-planes |
 | $\underline u$ | aradığımız çözümün altında kalan bir alt çözüm | @sec:emx-iteration |
 | $\bar u$ | aradığımız çözümün üstünde kalan bir üst çözüm | @sec:emx-iteration |
-| $L_h$ | h adımlı bir fark şemasının matrisi, L_h olarak | @sec:emx-computing |
+| $L_h$ | $h$ adımlı bir fark şemasının matrisi | @sec:emx-computing |

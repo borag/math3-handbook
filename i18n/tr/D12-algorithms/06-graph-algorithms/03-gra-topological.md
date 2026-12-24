@@ -1,7 +1,7 @@
 ---
 title: Topolojik sıralama
 source: content/D12-algorithms/06-graph-algorithms/03-gra-topological.md
-source_hash: "158fade7"
+source_hash: "12c73abd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

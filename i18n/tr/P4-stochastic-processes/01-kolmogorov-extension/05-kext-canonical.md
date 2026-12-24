@@ -1,7 +1,7 @@
 ---
 title: "Kanonik süreç"
 source: content/P4-stochastic-processes/01-kolmogorov-extension/05-kext-canonical.md
-source_hash: "d77dba09"
+source_hash: "afee588f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

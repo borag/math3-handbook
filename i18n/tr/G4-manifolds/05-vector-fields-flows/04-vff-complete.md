@@ -1,7 +1,7 @@
 ---
 title: Tam alanlar
 source: content/G4-manifolds/05-vector-fields-flows/04-vff-complete.md
-source_hash: "f0672e20"
+source_hash: "acd2838b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $M$ üzerindeki pürüzsüz bir $X$ vektör alanının her maksimal integral eğ
 
 Bir $X$ alanının desteği, $X_p \ne 0$ olan noktalar kümesinin kapanışıdır.
 
-::: lemma lem:vff-uniform-time (Düzgün bir zaman)
+::: lemma lem:vff-uniform-time (Düzgün bir zaman) {lean="none: the statement uses the maximal flow of a vector field, which this library has not defined yet"}
 $K \subseteq M$ kompakt olsun. $(-\varepsilon, \varepsilon) \times K \subseteq \mathcal{D}$ olacak şekilde bir $\varepsilon > 0$ vardır.
 :::
 
@@ -26,7 +26,7 @@ $K \subseteq M$ kompakt olsun. $(-\varepsilon, \varepsilon) \times K \subseteq \
 @thm:vff-fundamental-flows gereğince $\mathcal{D}$ açıktır ve $\{0\} \times K$ kümesini içerir. Bu yüzden her $p \in K$ için $\mathcal{D}$ içinde $(-\varepsilon_p, \varepsilon_p) \times U_p$ biçiminde bir komşuluk vardır. Sonlu sayıda $U_p$, $K$'yi örter. $\varepsilon$, bunların $\varepsilon_p$ değerlerinin en küçüğü olsun.
 :::
 
-::: theorem thm:vff-compact-complete (Kompakt destek tamlık verir)
+::: theorem thm:vff-compact-complete (Kompakt destek tamlık verir) {lean="none: this library has not stated it yet"}
 Kompakt destekli pürüzsüz bir vektör alanı tamdır. Özel olarak, kompakt bir manifold üzerindeki her pürüzsüz vektör alanı tamdır.
 :::
 
@@ -38,7 +38,7 @@ $J_p = (a, b)$ ve $b < \infty$ olsun. $s \in J_p$ ve $s > b - \varepsilon$ olaca
 
 İspat daha fazlasını verir. Bir maksimal integral eğrisinin sonlu bir ucu varsa, eğri bu uca yakınken kompakt bir kümede kalamaz.
 
-::: proposition prop:vff-escape (Kaçış lemması)
+::: proposition prop:vff-escape (Kaçış lemması) {lean="none: this library has not stated it yet"}
 $\gamma \colon J \to M$, pürüzsüz bir $X$ alanının maksimal integral eğrisi olsun ve $b = \sup J < \infty$ olsun. O zaman her kompakt $K \subseteq M$ için, $t_0 < t < b$ olan her $t$ için $\gamma(t) \notin K$ olacak şekilde bir $t_0 \in J$ vardır.
 :::
 
@@ -56,7 +56,7 @@ Tam bir alanın akışı, şu özelliklere sahip pürüzsüz bir $\theta \colon 
 $$ \theta_0 = \mathrm{id}_M , \qquad \theta_s \circ \theta_t = \theta_{s + t} \quad \text{şu değerlerin her biri için: } s, t \in \mathbb{R} . $$ {#eq:vff-one-parameter}
 Her $\theta_t$, tersi $\theta_{-t}$ olan bir $M$ difeomorfizmasıdır. @eq:vff-one-parameter özelliklerine sahip pürüzsüz bir $\theta \colon \mathbb{R} \times M \to M$ dönüşümüne $M$ üzerinde **difeomorfizmaların tek parametreli grubu** (one-parameter group of diffeomorphisms) denir. Böylece $t \mapsto \theta_t$, toplamsal $\mathbb{R}$ grubundan $M$'nin difeomorfizmaları grubuna giden bir homomorfizmadır.
 
-::: proposition prop:vff-one-parameter (Tek parametreli gruplar akıştır)
+::: proposition prop:vff-one-parameter (Tek parametreli gruplar akıştır) {lean="none: this library has not stated it yet"}
 $\theta$, $M$'nin difeomorfizmalarının tek parametreli bir grubu olsun. $X_p = \frac{d}{dt}\big|_{t = 0} \theta_t(p)$ olarak tanımlayın; bu, $t \mapsto \theta_t(p)$ eğrisinin $0$ anındaki hız vektörüdür. O zaman $X$ pürüzsüz, tam bir vektör alanıdır ve $\theta$ onun akışıdır.
 :::
 

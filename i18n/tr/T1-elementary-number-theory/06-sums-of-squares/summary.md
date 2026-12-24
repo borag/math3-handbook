@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/T1-elementary-number-theory/06-sums-of-squares/summary.md
-source_hash: "a1338f1c"
+source_hash: "8ea9e35c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,9 +16,9 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $r_2(n)$ | x^2 + y^2 = n olan (x, y) tam sayı ikililerinin sayısı | @sec:sqs-two-all |
-| $\chi(d)$ | çift d için 0, d = 1 mod 4 için 1 ve d = 3 mod 4 için -1 | @sec:sqs-two-all |
-| $\mathbb{Z}[i]$ | a + bi biçimindeki Gauss tam sayılarının halkası | @sec:sqs-gaussian |
-| $N(\alpha)$ | a + bi Gauss tam sayısının a^2 + b^2 normu | @sec:sqs-gaussian |
-| $r_4(n)$ | kareleri toplamı n olan tam sayı dörtlülerinin sayısı | @sec:sqs-four |
-| $g(k)$ | her pozitif tam sayıyı s tane k. kuvvetin toplamı olarak yazmaya yeten en küçük s | @sec:sqs-three-waring |
+| $r_2(n)$ | $x^2 + y^2 = n$ olan $(x, y)$ tam sayı ikililerinin sayısı | @sec:sqs-two-all |
+| $\chi(d)$ | çift $d$ için 0, $d \equiv 1 \pmod 4$ için 1 ve $d \equiv 3 \pmod 4$ için $-1$ | @sec:sqs-two-all |
+| $\mathbb{Z}[i]$ | $a + bi$ biçimindeki Gauss tam sayılarının halkası | @sec:sqs-gaussian |
+| $N(\alpha)$ | $a + bi$ Gauss tam sayısının $a^2 + b^2$ normu | @sec:sqs-gaussian |
+| $r_4(n)$ | kareleri toplamı $n$ olan tam sayı dörtlülerinin sayısı | @sec:sqs-four |
+| $g(k)$ | her pozitif tam sayıyı, üssü $k$ olan $s$ tane kuvvetin toplamı olarak yazmaya yeten en küçük $s$ | @sec:sqs-three-waring |

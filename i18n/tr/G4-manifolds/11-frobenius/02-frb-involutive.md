@@ -1,7 +1,7 @@
 ---
 title: Involütif distribüsyonlar
 source: content/G4-manifolds/11-frobenius/02-frb-involutive.md
-source_hash: "e232e101"
+source_hash: "acb19637"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Her noktanın yakınında bir $X_1, \dots, X_k$ yerel çatısını test etmek ye
 $$ [f X_i, g X_j] = fg \, [X_i, X_j] + f \, (X_i g) \, X_j - g \, (X_j f) \, X_i , $$
 olur ve son iki terim $\mathcal{D}$ içindedir. Demek ki her $[X_i, X_j]$ parantezi $\mathcal{D}$ içindeyse $\mathcal{D}$ involütiftir. $\ker(dz - y \, dx)$ düzlemleri için $-\partial/\partial z$ parantezi $\mathcal{D}$ içinde değildir, bu yüzden bu düzlemler involütif değildir. $p^\perp$ düzlemleri için dönme alanlarının parantezleri, @eq:vff-rotation-brackets gereğince dönme alanlarıdır, bu yüzden involütiftirler.
 
-::: theorem thm:frb-integrable-involutive (İntegrallenebilir olan involütiftir)
+::: theorem thm:frb-integrable-involutive (İntegrallenebilir olan involütiftir) {lean="none: this library has distributions, integral manifolds and involutive distributions, but not this result"}
 Her integrallenebilir distribüsyon involütiftir.
 :::
 
@@ -46,7 +46,7 @@ Dört akışın oluşturduğu boşluk. (a) $L_z$ ve $L_x$ dönme alanları $p^\p
 
 ## Formlarla test
 
-::: proposition prop:frb-form-criterion (Formların ölçütü)
+::: proposition prop:frb-form-criterion (Formların ölçütü) {lean="none: the statement uses the exterior derivative on a manifold, which this library has not defined yet"}
 $M$, boyutu $n \ge 2$ olan bir manifold olsun ve $\theta$, $M$ üzerinde hiçbir yerde sıfır olmayan bir $1$-form olsun. O zaman $\ker\theta$ ancak ve ancak $\theta \wedge d\theta = 0$ ise involütiftir. Bu da ancak ve ancak her noktanın yakınında bir $\beta$ $1$-formu için $d\theta = \beta \wedge \theta$ ise geçerlidir.
 :::
 
@@ -62,13 +62,13 @@ O zaman $d\theta_p$, ancak ve ancak bütün $c_{ij} = 0$ ise $\ker\theta_p$ üze
 
 Bir $3$-manifoldda $\theta \wedge d\theta$, bir haritada bir hacim formunun katıdır, bu yüzden test tek bir denklemdir.
 
-::: definition def:frb-contact-form (Kontak form)
+::: definition def:frb-contact-form (Kontak form) {lean="none: the definition uses the exterior derivative on a manifold, which this library has not defined yet"}
 Bir $3$-manifold üzerindeki bir $\theta$ $1$-formu her noktada $\theta \wedge d\theta \ne 0$ koşulunu sağlıyorsa $\theta$'ya **kontak form** (contact form) denir. O zaman $\ker\theta$ düzlem alanına **kontak yapı** (contact structure) denir.
 :::
 
 @prop:frb-form-criterion önermesinin ispatına göre bir kontak yapı, involütif olmaktan olabildiğince uzaktır, çünkü her noktada $d\theta(X, Y) = -\theta([X, Y])$ olur. $\ker\theta$ içindeki hiçbir iki alanın, bağımsız oldukları bir noktada parantezi $\ker\theta$ içinde değildir. Boyutu $2m + 1$ olan bir manifoldda koşul $\theta \wedge (d\theta)^m \ne 0$ olur.
 
-::: proposition prop:frb-contact (Kontak düzlemler)
+::: proposition prop:frb-contact (Kontak düzlemler) {lean="none: this library has not stated it yet"}
 $\mathbb{R}^3$ üzerindeki $\theta = dz - y \, dx$ $1$-formu bir kontak formdur ve $\theta \wedge d\theta = dx \wedge dy \wedge dz$ olur. Demek ki $\ker\theta$ involütif değildir ve hiçbir noktanın yakınında ona teğet bir yüzey yoktur. @ex:frb-four-fields örneğindeki $S^3$ üzerindeki $\mathcal{H}$ düzlem alanı da involütif değildir.
 :::
 

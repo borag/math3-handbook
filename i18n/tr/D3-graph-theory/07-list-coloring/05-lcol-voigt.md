@@ -1,7 +1,7 @@
 ---
 title: Teoremin sınırları
 source: content/D3-graph-theory/07-list-coloring/05-lcol-voigt.md
-source_hash: "492a81ae"
+source_hash: "dbde24f1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Her düzlemsel iki parçalı çizge 3-seçilebilirdir.
 :::
 
 ::: proof
-$G$ düzlemsel ve iki parçalı olsun. Bir önceki paragrafa göre, her köşe için $\deg^{+}_D(v) \le 2$ olan bir yönlendirme bulmak yeter. $n'$ köşeli bir alt çizgenin $2n'$'den az ayrıtı vardır. Bunu görmek için, üçgeni olmayan ve en az üç köşeli her bileşene @prop:planar-edge-bound uygulayın. Daha küçük bir bileşenin en çok bir ayrıtı vardır. Böylece her $S$ ayrıt kümesi $|S|/2$'den çok köşeye değer. Şimdi her köşeye iki yer verin. @thm:hall gereğince her ayrıtı uçlarından birindeki bir yere gönderen bir eşleme vardır ve her ayrıtı o uçtan uzağa doğru yönlendiririz. Ayrıntılar @exr:lcol-planar-bipartite alıştırmasındadır.
+$G$ düzlemsel ve iki parçalı olsun. Bir önceki paragrafa göre, her köşe için $\deg^{+}_D(v) \le 2$ olan bir yönlendirme bulmak yeter. $n'$ köşeli bir alt çizgenin $2n'$'den az ayrıtı vardır. Bunu görmek için, üçgeni olmayan ve en az üç köşeli her bileşene @prop:planar-edge-bound uygulayın. Daha küçük bir bileşenin en çok bir ayrıtı vardır. Böylece boş olmayan her $S$ ayrıt kümesi $|S|/2$'den çok köşeye değer. Şimdi her köşeye iki yer verin. @thm:hall gereğince her ayrıtı uçlarından birindeki bir yere gönderen bir eşleme vardır ve her ayrıtı o uçtan uzağa doğru yönlendiririz. Ayrıntılar @exr:lcol-planar-bipartite alıştırmasındadır.
 :::
 
 ::: check chk:lcol-voigt

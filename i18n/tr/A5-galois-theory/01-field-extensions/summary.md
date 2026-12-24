@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A5-galois-theory/01-field-extensions/summary.md
-source_hash: "0273a4f9"
+source_hash: "bffd43b6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

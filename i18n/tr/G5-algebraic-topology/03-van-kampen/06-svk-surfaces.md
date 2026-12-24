@@ -1,7 +1,7 @@
 ---
 title: "Yüzeyler ve düğümler"
 source: content/G5-algebraic-topology/03-van-kampen/06-svk-surfaces.md
-source_hash: "feac5414"
+source_hash: "7d72667f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Kelimeleriyle birlikte dört çokgen; kelimeler işaretli köşeden başlayarak 
 ::: proof
 @lem:svk-polygon ve @thm:svk-attach-cell gereğince, buketin $F(S)$ grubuyla (@prop:svk-wedge), köşelerin tek bir sınıf oluşturduğunu kontrol etmek yeter. Köşeleri okuma sırasıyla $v_0, v_1, \dots$ diye numaralayın. $x$ harfli bir kenar $v_{i-1}$'den $v_i$'ye gider, $x^{-1}$'li bir kenarın oku ise $v_i$'den $v_{i-1}$'e bakar. Aynı harfli iki kenarı yapıştırmak, iki başlangıçlarını ve iki bitişlerini yapıştırır.
 
-$v_0, \dots, v_4$ köşeleri üzerindeki bir $a b a^{-1} b^{-1}$ bloğunda $a$ kenarları $v_0$'ı $v_3$'e ve $v_1$'i $v_2$'ye, $b$ kenarları $v_1$'i $v_4$'e ve $v_2$'yi $v_3$'e yapıştırır. Demek ki beş köşenin hepsi tek bir sınıftadır. $M_g$'nin blokları uç köşelerini paylaşır, bu yüzden $M_g$'nin bütün köşeleri tek bir sınıftadır ve $M_1 = T^2$, 1. durumdur. $v_0, v_1, v_2$ üzerindeki bir $a a$ bloğunda iki kenar $v_0$'ı $v_1$'e ve $v_1$'i $v_2$'ye yapıştırır; bu 5. durumu tamamlar. İkinci durum $N_1$'dir, yani iki $a a$ kenarı olan disktir. Burada ikinci kenar, birincinin $z \mapsto -z$ altındaki görüntüsüdür, dolayısıyla sınırın her $z$ noktası $-z$'ye yapıştırılır ve bu, G1'in ve C1'in projektif düzlemidir. $v_0, \dots, v_4 = v_0$ üzerindeki $a b a b^{-1}$ için $a$ kenarları $v_0$'ı $v_2$'ye ve $v_1$'i $v_3$'e, $b$ kenarları $v_1$'i $v_4 = v_0$'a ve $v_2$'yi $v_3$'e yapıştırır. Demek ki dört köşenin hepsi tek bir sınıftadır. 1. durumdaki $\mathbb{Z}^2$ grubu @ex:svk-torus-cell örneğidir.
+$v_0, \dots, v_4$ köşeleri üzerindeki bir $a b a^{-1} b^{-1}$ bloğunda $a$ kenarları $v_0$'ı $v_3$'e ve $v_1$'i $v_2$'ye, $b$ kenarları $v_1$'i $v_4$'e ve $v_2$'yi $v_3$'e yapıştırır. Demek ki beş köşenin hepsi tek bir sınıftadır. $M_g$'nin blokları uç köşelerini paylaşır, bu yüzden $M_g$'nin bütün köşeleri tek bir sınıftadır ve $M_1 = T^2$, 1. durumdur. $v_0, v_1, v_2$ üzerindeki bir $a a$ bloğunda iki kenar $v_0$'ı $v_1$'e ve $v_1$'i $v_2$'ye yapıştırır; bu 5. durumu tamamlar. İkinci durum $N_1$'dir, yani iki $a a$ kenarı olan disktir. Burada ikinci kenar, birincinin $z \mapsto -z$ altındaki görüntüsüdür, dolayısıyla sınırın her $z$ noktası $-z$'ye yapıştırılır ve bu, G1'in ve Bölüm 1'in projektif düzlemidir. $v_0, \dots, v_4 = v_0$ üzerindeki $a b a b^{-1}$ için $a$ kenarları $v_0$'ı $v_2$'ye ve $v_1$'i $v_3$'e, $b$ kenarları $v_1$'i $v_4 = v_0$'a ve $v_2$'yi $v_3$'e yapıştırır. Demek ki dört köşenin hepsi tek bir sınıftadır. 1. durumdaki $\mathbb{Z}^2$ grubu @ex:svk-torus-cell örneğidir.
 :::
 
 $a b a b^{-1}$ kelimesi, G1'in $a b a^{-1} b$ kelimesinin, $a$ ve $b$ adları yer değiştirilerek başka bir köşeden okunmuş hâlidir, dolayısıyla ikisi de Klein şişesini verir. İkinci durum G2'nin sorusunu karara bağlar: projektif düzlemin grubu $\mathbb{Z}/2$'dir. $\mathbb{R}P^2$'nin bir doğrusu boyunca bir kez giden bir ilmek bir noktaya büzülemez, ama iki kez giden ilmek büzülebilir. $N_h$ yüzeyleri Klein şişesini de içerir: @exr:svk-klein-mobius, $a a b b$ kelimeli $N_2$'nin grubunun $K$'nin grubuyla aynı olduğunu gösterir ve Bölüm 5, $N_2$'nin $K$'ye homeomorf olduğunu gösterir. O bölüm her kapalı yüzeyin $S^2$, $M_g$ ya da $N_h$'den biri olduğunu da ispatlar.
@@ -38,7 +38,7 @@ Küre, $a a^{-1}$ kelimesiyle disktir. İki köşesi birbirine yapıştırılmaz
 
 ## Projektif düzlemin karesi hakkında bir uyarı
 
-G1 ve C1, $\mathbb{R}P^2$'yi $a b a b$ kelimesiyle kare olarak da verir. $\langle a, b \mid a b a b \rangle$ diye okumak çekicidir, ama bu grup yanlıştır. $c = a b$ alın. O zaman grup $\langle a, c \mid c^2 \rangle \cong \mathbb{Z} \ast \mathbb{Z}/2$'dir ve sonsuzdur. Hata şudur: @lem:svk-polygon bütün köşelerin tek bir sınıfta olmasını gerektirir, $a b a b$ ile karenin ise, C1'in bulduğu gibi, iki sınıfı vardır. $a$ kenarları sol alt $v_0$ köşesini sağ üst $v_2$ köşesine, $b$ kenarları $v_1$'i $v_3$'e yapıştırır.
+G1 ve Bölüm 1, $\mathbb{R}P^2$'yi $a b a b$ kelimesiyle kare olarak da verir. $\langle a, b \mid a b a b \rangle$ diye okumak çekicidir, ama bu grup yanlıştır. $c = a b$ alın. O zaman grup $\langle a, c \mid c^2 \rangle \cong \mathbb{Z} \ast \mathbb{Z}/2$'dir ve sonsuzdur. Hata şudur: @lem:svk-polygon bütün köşelerin tek bir sınıfta olmasını gerektirir, $a b a b$ ile karenin ise, Bölüm 1'in bulduğu gibi, iki sınıfı vardır. $a$ kenarları sol alt $v_0$ köşesini sağ üst $v_2$ köşesine, $b$ kenarları $v_1$'i $v_3$'e yapıştırır.
 
 @lem:svk-polygon ispatı, buketin yerine yapıştırılmış sınır konduğunda yine geçerlidir. Burada yapıştırılmış sınır, iki köşesi $[v_0] = \{ v_0, v_2 \}$ ve $[v_1] = \{ v_1, v_3 \}$ olan, $[v_0]$'dan $[v_1]$'e bir $a$ ayrıtı ve $[v_1]$'den $[v_0]$'a bir $b$ ayrıtı bulunan bir çizgedir. Bu bir çemberdir. Maksimal ağaç olarak $a$ ayrıtını alın. @thm:svk-graph-free gereğince grubu, $c = [a \cdot b]$'nin ürettiği $\mathbb{Z}$'dir. Disk, $a b a b$'nin ilmeği boyunca yapıştırılmıştır ve bu $c^2$'dir. Demek ki @thm:svk-attach-cell, olması gerektiği gibi $\langle c \mid c^2 \rangle \cong \mathbb{Z}/2$ verir. Genel olarak, kelimeyi okumadan önce yapıştırılmış sınırın bir maksimal ağacını çökertin.
 

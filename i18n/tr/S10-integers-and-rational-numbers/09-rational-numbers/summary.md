@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/S10-integers-and-rational-numbers/09-rational-numbers/summary.md
-source_hash: "3b45dd09"
+source_hash: "897eb0cf"
 translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: ""
 ---
@@ -18,4 +18,4 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\mathbb{Q}$ | rasyonel sayıların kümesi; a ve b tam sayı, b 0 olmamak üzere a/b biçimindeki sayılar | @sec:the-rational-numbers |
+| $\mathbb{Q}$ | rasyonel sayıların kümesi; $a$ ve $b$ tam sayı, $b$ 0 olmamak üzere $a/b$ biçimindeki sayılar | @sec:the-rational-numbers |

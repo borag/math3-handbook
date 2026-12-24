@@ -1,7 +1,7 @@
 ---
 title: "Isı"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/02-pfs-heat.md
-source_hash: "b7f7e217"
+source_hash: "2971c3cb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

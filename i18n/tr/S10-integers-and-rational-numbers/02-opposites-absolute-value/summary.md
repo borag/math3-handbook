@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/S10-integers-and-rational-numbers/02-opposites-absolute-value/summary.md
-source_hash: "e073c644"
+source_hash: "3b7db1f6"
 translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: ""
 ---
@@ -20,5 +20,5 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $-a$ | bir a sayısının ters işaretli sayısı; 0'dan aynı uzaklıkta, öbür taraftaki sayı; 5 için -5 ve -(-5) = 5 örneğindeki gibi | @sec:opposites |
-| $\lvert a \rvert$ | bir sayının mutlak değeri, sayı doğrusu üzerinde 0'a uzaklığı; \|-5\| = 5 örneğindeki gibi | @sec:absolute-value |
+| $-a$ | bir $a$ sayısının ters işaretli sayısı; 0'dan aynı uzaklıkta, öbür taraftaki sayı; 5 için $-5$ ve $-(-5) = 5$ örneğindeki gibi | @sec:opposites |
+| $\lvert a \rvert$ | bir sayının mutlak değeri, sayı doğrusu üzerinde 0'a uzaklığı; $\lvert -5 \rvert = 5$ örneğindeki gibi | @sec:absolute-value |

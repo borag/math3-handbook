@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A9-lie-algebras/02-sl2-representations/summary.md
-source_hash: "3e296aa2"
+source_hash: "922c1aa9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,6 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $V_{\lambda}$ | sl_2'nin bir V modülünde h'nin lambda özdeğeri için özuzayı, yani lambda'nın ağırlık uzayı | @sec:sltw-weights |
-| $V(m)$ | sl_2'nin boyutu m + 1 olan indirgenemez modülü | @sec:sltw-irreducible |
-| $c$ | sl_2'nin bir modülü üzerinde, e, h ve f ile değişmeli olan ef + fe + h^2/2 operatörü | @sec:sltw-casimir |
+| $V_{\lambda}$ | $\mathfrak{sl}_2$'nin bir $V$ modülünde $h$'nin $\lambda$ özdeğeri için özuzayı, yani $\lambda$'nın ağırlık uzayı | @sec:sltw-weights |
+| $V(m)$ | $\mathfrak{sl}_2$'nin boyutu $m + 1$ olan indirgenemez modülü | @sec:sltw-irreducible |
+| $c$ | $\mathfrak{sl}_2$'nin bir modülü üzerinde, $e$, $h$ ve $f$ ile değişmeli olan $ef + fe + h^2/2$ operatörü | @sec:sltw-casimir |

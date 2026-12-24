@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N2-multivariable-calculus/12-line-integrals/summary.md
-source_hash: "57686dfa"
+source_hash: "4707bfae"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,5 +22,5 @@ reviewed_by: ""
 | $ds$ | bir eğrinin yay uzunluğu elemanı, hız çarpı dt | @sec:li-integrals |
 | $d\mathbf{r}$ | bir eğrinin vektörel doğru elemanı, hız vektörü çarpı dt | @sec:li-integrals |
 | $\oint$ | kapalı bir eğri boyunca eğrisel integral | @sec:li-reparametrization |
-| $\mathbf{A}$ | orijin çıkarılmış düzlemde (-y, x)/(x^2 + y^2) açı alanı | @sec:li-winding |
+| $\mathbf{A}$ | orijin çıkarılmış düzlemde $(-y, x)/(x^2 + y^2)$ açı alanı | @sec:li-winding |
 | $w(\gamma, \mathbf{p})$ | kapalı bir eğrinin bir nokta etrafındaki dolanım sayısı | @sec:li-winding |

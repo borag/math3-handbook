@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F2-logic/05-first-order-languages/solutions.md
-source_hash: "2555eef7"
+source_hash: "73cf35da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fol-isomorphism
-1. Yalnızca birim fonksiyon. Bir izomorfizma “$x$ en küçük elemandır” cümlesini ve her elemandaki değerini korur, bu yüzden $0$'ı $0$'a götürür. Sonra $\{1, 2\}$ kümesini kendisine götürür ve sıralamayı korur, bu yüzden $1$ ve $2$'yi sabit bırakır.
+1. Yalnızca birim fonksiyon. Bir izomorfizma “$x$ en küçük elemandır” formülünü ve her elemandaki değerini korur, bu yüzden $0$'ı $0$'a götürür. Sonra $\{1, 2\}$ kümesini kendisine götürür ve sıralamayı korur, bu yüzden $1$ ve $2$'yi sabit bırakır.
 2. $\forall x \, \exists y \, (x < y)$ cümlesi $(\mathbb{N}, <)$ içinde doğru, dört elemanlı sıralamada yanlıştır. “En büyük eleman vardır” diyen $\exists x \, \forall y \, \neg (x < y)$ cümlesinde durum tersinedir.
 3. İkinci $x$'i $y$ olarak yeniden adlandırın: $\exists x \, R(x) \to \exists y \, S(y)$. Önce $\exists x$'i çıkarırsanız $\forall x \, \exists y \, (R(x) \to S(y))$ elde edersiniz. Önce $\exists y$'yi çıkarırsanız $\exists y \, \forall x \, (R(x) \to S(y))$ elde edersiniz.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Derecesi p olan genişlemeler"
 source: content/T5-local-fields/10-positive-characteristic/03-lpos-artin-schreier.md
-source_hash: "d764ff28"
+source_hash: "721f24c4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ $K = \mathbb{Q}_p$ ve tek sayı olan $p$ için geriye yalnızca $m = 1$ kalır; 
 $p = 2$, $3$ ve $5$ için, derecesi $p$ olan tam dallanan devirli genişlemelerin sıçramaları. Dolu kareler $\mathbb{Q}_p$ üzerindeki sıçramalar, içi boş çemberler $\mathbb{F}_p((t))$ üzerindeki sıçramalardır. Çemberler sonsuza dek sürer ve $p$'nin katlarını atlar. $\mathbb{Q}_2$ için $2$ sıçraması $p$'nin bir katıdır.
 :::
 
-Aynı denklemler $F = \mathbb{F}_q(t)$ global cismi üzerinde de yeni bir biçimde davranır. $F$'nin $y^p - y = t$ ile genişlemesi her $P$'de dallanmamıştır, çünkü $P$ modülünde $x^p - x - t$ polinomunun türevi $-1$'dir ve çift katlı kökü yoktur. $\infty$'da $t = (1/t)^{-1}$ elemanı indirgenmiştir ve sıçrama $1$'dir. Demek ki dallanan bir genişleme için tek bir yer yeterlidir ve $y^p - y = t^m$ ile, yalnızca $\infty$'da dallanan, derecesi $p$ olan sonsuz sayıda genişleme vardır. Sayı cisimleri için @thm:ldif-finite bunu dışlar.
+Aynı denklemler $F = \mathbb{F}_q(t)$ global cismi üzerinde de yeni bir biçimde davranır. $F$'nin $y^p - y = t$ ile genişlemesi her $P$'de dallanmamıştır, çünkü $P$ modülünde $x^p - x - t$ polinomunun türevi $-1$'dir ve çift katlı kökü yoktur. $\infty$'da $t = (1/t)^{-1}$ elemanı indirgenmiştir ve sıçrama $1$'dir. Demek ki dallanan bir genişleme için tek bir yer yeterlidir ve $y^p - y = t^m$ ve $p \nmid m$ ile, yalnızca $\infty$'da dallanan, derecesi $p$ olan sonsuz sayıda genişleme vardır. Sayı cisimleri için @thm:ldif-finite bunu dışlar.
 
 ::: check chk:lpos-artin-schreier
 1. $\mathbb{F}_3((t))$ üzerindeki $t^{-9} + t^{-3} + 2$'yi indirgenmiş biçimine getirin. Sıçrama ve diferentin üssü nedir?

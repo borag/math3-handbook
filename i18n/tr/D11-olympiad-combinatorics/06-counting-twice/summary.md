@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D11-olympiad-combinatorics/06-counting-twice/summary.md
-source_hash: "459f2ce0"
+source_hash: "5c6980f6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,4 +18,4 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $p_n(k)$ | 1, ..., n sayılarının tam k sabit noktalı permütasyonlarının sayısı | @sec:dbc-weights |
+| $p_n(k)$ | $1, \dots, n$ sayılarının tam $k$ sabit noktalı permütasyonlarının sayısı | @sec:dbc-weights |

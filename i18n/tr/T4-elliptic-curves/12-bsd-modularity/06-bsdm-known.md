@@ -1,12 +1,12 @@
 ---
 title: "Neler ispatlandı"
 source: content/T4-elliptic-curves/12-bsd-modularity/06-bsdm-known.md
-source_hash: "ea9537ff"
+source_hash: "02149837"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Sanı hâlâ çözülmemiştir, ama bazı parçaları teoremdir. Bunlar modülerlik teoremini ya da, karmaşık çarpımlı eğriler için, daha eski olan Hecke karakterleri teorisini gerektirir. Bu kısım onları ispatsız listeler.
+Sanı genel olarak ispatlanmamıştır, ama bazı parçaları teoremdir. Bunlar modülerlik teoremini ya da, karmaşık çarpımlı eğriler için, daha eski olan Hecke karakterleri teorisini gerektirir. Bu kısım onları ispatsız listeler. OpenAI'ın 7 Ekim 2026 tarihli bir ön baskısı, bir $q$ asalı için $q$-kuvvet Selmer grubunun korankı $0$ ya da $1$ olan her eğri için güçlü biçimi öne sürüyor [@openai2026o]. Ш$(E)$ sonluysa bu korank, $E(\mathbb{Q})$ grubunun rankıdır. Ön baskı, 2 ya da daha büyük bir korank için hiçbir şey öne sürmez. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz.
 
 ## Analitik rank 0 ve 1
 

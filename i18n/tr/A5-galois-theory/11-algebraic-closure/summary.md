@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A5-galois-theory/11-algebraic-closure/summary.md
-source_hash: "22e1645a"
+source_hash: "23429cb7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 - Liouville teoremi: derecesi $d \geq 1$ olan gerçek bir cebirsel $\alpha$ için, bir $c > 0$ sabitiyle $|\alpha - p/q| \geq c/q^d$ olur (@thm:aclo-liouville). Bir Liouville sayısı böyle her sınırı ihlal eder ve aşkındır (@cor:aclo-liouville-transcendental). Liouville sabiti $\sum 10^{-k!}$ bir Liouville sayısıdır (@ex:aclo-liouville-constant).
 - Hermite ve Lindemann, $e$ ile $\pi$'nin aşkın olduğunu ve cebirsel $\alpha \neq 0$ için $e^\alpha$'nın da aşkın olduğunu ispatladılar (@prop:aclo-hermite-lindemann, ispatsız verilmiştir).
 - Sıfırdan farklı hiçbir polinom elemanların üzerinde sıfır olmuyorsa bu elemanlara cebirsel bağımsız denir (@def:aclo-independent). $K(S)$ üzerinde aşkın bir eleman eklemek, bir kümenin bağımsız kalmasını sağlar (@lem:aclo-adjoin) ve değişim lemması geçerlidir (@prop:aclo-exchange).
-- Bir aşkınlık tabanı, $L$'nin $K(B)$ üzerinde cebirsel olduğu bağımsız bir $B$ kümesidir (@def:aclo-basis). Tabanlar vardır ve hepsinin büyüklüğü aynıdır, bu sayıya aşkınlık derecesi denir (@thm:aclo-degree-invariant). $\mathbb{Q}(x, y, \sqrt{x^2 + y^2})$ cisminin derecesi 2'dir, $\mathbb{Q}(e, \pi)$ cisminin derecesi ise bilinmiyor (@ex:aclo-trdeg). Karakteristik 0'da $K(f_1, \dots, f_m)$'nin derecesi Jacobi matrisinin rankıdır (@rem:aclo-jacobian).
+- Bir aşkınlık tabanı, $L$'nin $K(B)$ üzerinde cebirsel olduğu bağımsız bir $B$ kümesidir (@def:aclo-basis). Tabanlar vardır ve hepsinin büyüklüğü aynıdır, bu sayıya aşkınlık derecesi denir (@thm:aclo-degree-invariant). $\mathbb{Q}(x, y, \sqrt{x^2 + y^2})$ cisminin derecesi 2'dir, $\mathbb{Q}(e, \pi)$ cisminin derecesi ise 1 ya da 2'dir (@ex:aclo-trdeg). Karakteristik 0'da $K(f_1, \dots, f_m)$'nin derecesi Jacobi matrisinin rankıdır (@rem:aclo-jacobian).
 - Karakteristiği ve aşkınlık derecesi aynı olan cebirsel kapalı cisimler izomorftur (@prop:aclo-closed-isomorphic). Dolayısıyla $\mathbb{C}$'nin $\sigma(\pi) = e$ olan otomorfizmaları vardır.
 - $B$ bağımsız olmak üzere $L = K(B)$ ise $L/K$ genişlemesine saf aşkın genişleme denir (@def:aclo-pure). En sade biçimde yazılmış $u = f/g \notin K$ için $[K(t) : K(u)] = \max(\deg f, \deg g)$ olur (@lem:aclo-rational-degree). Lüroth teoremi: $K \subsetneq M \subseteq K(t)$ olan her $M$ cismi, bir $u$ için $K(u)$'dur (@thm:aclo-luroth). $x^2 + y^2 = 1$ çemberinin fonksiyon cismi $K(t)$'dir (@prop:aclo-circle).
 

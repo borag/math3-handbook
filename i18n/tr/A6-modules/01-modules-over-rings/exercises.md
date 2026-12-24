@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A6-modules/01-modules-over-rings/exercises.md
-source_hash: "9f0a0d15"
+source_hash: "20ea6c6d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ $C_3 = \langle g \rangle$, @fig:lmod-group-action içindeki gibi $\mathbb{R}^2$ 
 :::
 
 ::: exercise exr:lmod-compute-pairs {level=2 compute=true}
-$k^2$ üzerinde bir $k[x, y]$-modül yapısı, $AB = BA$ olan $2 \times 2$ matrislerin bir $(A, B)$ ikilisidir ve tersinir bir $P$ için $(B_1, B_2) = (PA_1P^{-1}, PA_2P^{-1})$ ise iki ikili izomorf modüller verir. $\mathbb{F}_2$ üzerinde, birbiriyle değişmeli ikilileri listeleyen ve sınıflara ayıran bir program yazın. Kaç ikili ve kaç sınıf vardır? İkili sayısını, komütantların boyutlarından elle kontrol edin.
+$k^2$ üzerinde bir $k[x, y]$-modül yapısı, $A_1A_2 = A_2A_1$ olan $2 \times 2$ matrislerin bir $(A_1, A_2)$ ikilisidir. $(A_1, A_2)$ ve $(B_1, B_2)$ ikilileri, ancak ve ancak tersinir bir $P$ için $(B_1, B_2) = (PA_1P^{-1}, PA_2P^{-1})$ ise izomorf modüller verir. $\mathbb{F}_2$ üzerinde, birbiriyle değişmeli ikilileri listeleyen ve sınıflara ayıran bir program yazın. Kaç ikili ve kaç sınıf vardır? İkili sayısını, komütantların boyutlarından elle kontrol edin.
 :::
 
 ::: exercise exr:lmod-lean-units {level=2 lean=true}

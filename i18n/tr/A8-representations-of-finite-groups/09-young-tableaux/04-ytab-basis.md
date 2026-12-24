@@ -1,7 +1,7 @@
 ---
 title: "Standart taban"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/04-ytab-basis.md
-source_hash: "ffb0f971"
+source_hash: "0514811d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Politabloitler $S^\lambda$'yı gerer, ama sayıları $n!$'dir ve bağımsız olm
 Şekli $(2, 2)$ olan altı tabloit üzerindeki baskınlık sıralaması; büyük tabloitler daha yukarıdadır ve her örtme için bir ayrıt vardır. En büyük tabloit $\{12|34\}$, en küçüğü $\{34|12\}$'dir. $\{14|23\}$ ve $\{23|14\}$ tabloitleri karşılaştırılabilir değildir.
 :::
 
-::: lemma lem:ytab-dominance-tabloids (Tabloitler için baskınlık)
+::: lemma lem:ytab-dominance-tabloids (Tabloitler için baskınlık) {lean="none: the statement is a combinatorial fact about partitions and fillings, whose proof is long and left to a later pass"}
 $t$, şekli $\lambda$ olan bir Young tablosu olsun.
 
 1. $k < l$ ise ve $k$, $\{t\}$'nin $l$'den daha aşağıdaki bir satırındaysa $(k\ l)\{t\} \triangleright \{t\}$ olur.
@@ -34,7 +34,7 @@ Demek ki standart bir $t$ için $\{t\}$ tabloidi $e_t$'de $1$ katsayısıyla ge�
 
 Sayılardan oluşan bir $A$ kümesi için $S_A$, $A$'nın, öteki bütün sayıları sabit bırakan permütasyonlarının grubu olsun.
 
-::: proposition prop:ytab-garnir (Garnir bağıntıları)
+::: proposition prop:ytab-garnir (Garnir bağıntıları) {lean="none: the proof needs the theory of the Specht modules, which Mathlib does not have, and is left to a later pass"}
 $t$, şekli $\lambda$ olan bir Young tablosu olsun. $|A| + |B| > \lambda'_j$ olmak üzere $A$, $t$'nin $j$ sütunundaki sayılardan, $B$ de $j + 1$ sütunundaki sayılardan oluşan birer küme olsun. $\pi$, $S_A \times S_B$'nin $S_{A \cup B}$'deki sol yan kümelerinin bir temsilciler kümesini tarasın. O zaman
 $$ \sum_\pi \varepsilon(\pi)\, e_{\pi t} = 0 . $$ {#eq:ytab-garnir}
 :::
@@ -54,7 +54,7 @@ $(2, 2)$ şekli için bir düzleştirme adımı. $12|43$ tablosunun ikinci satı
 
 ## Taban
 
-::: theorem thm:ytab-standard-basis (Standart taban)
+::: theorem thm:ytab-standard-basis (Standart taban) {lean="none: the proof needs the theory of the Specht modules, which Mathlib does not have, and is left to a later pass"}
 Şekli $\lambda$ olan standart $t$ tablolarının $e_t$ politabloitleri $S^\lambda$'nın bir tabanını oluşturur. Her politabloit bunların tam sayı katsayılı bir bileşimidir.
 :::
 
@@ -64,7 +64,7 @@ Bağımsızlık. Standart bir tablonun satırları artar, dolayısıyla tablo ta
 Germe. @lem:ytab-polytabloid-action gereğince $q \in C_t$ için $e_{qt} = \pm e_t$ olur. Demek ki her politabloit, sütunları artan bir $t$ tablosu için $\pm e_t$'dir. Böyle bir $t$ için ve $k \le n$ için $c_{jk}(t)$, ilk $j$ sütundaki $\le k$ olan elemanların sayısı olsun. Bütün $j, k$ için $c_{jk}(s) \ge c_{jk}(t)$ ise ve bu eşitsizliklerin en az biri kesinse $[s] \triangleright [t]$ yazın. Bir $e_t$'nin standart politabloitlerin tam sayı katsayılı bir bileşimi olmadığını varsayın ve böyle $t$'ler arasından $[t]$'si maksimal olan birini seçin. O zaman $t$ standart değildir, dolayısıyla bir satırında bir iniş vardır. Yukarıdaki Garnir bağıntısını uygulayın: $e_t = -\sum_{\pi \ne 1}\varepsilon(\pi)e_{\pi t}$ olur ve $s$, $\pi t$'nin sütunlarını sıralayarak elde edilen tablo olmak üzere $e_{\pi t} = \pm e_s$'dir. $\pi t$ tablosu, $j$ sütunundaki $A' \subseteq A$ ile $j + 1$ sütunundaki $B' \subseteq B$'nin yerlerini değiştirir; burada $|A'| = |B'| \ge 1$'dir ve $B'$'nün her sayısı $A'$'nün her sayısından küçüktür. Her $k$ için $j$ sütunu, $\le k$ olan elemanlardan en az yitirdiği kadarını kazanır; $k = \max B'$ için ise yitirdiğinden fazlasını kazanır. $j$ ve $j + 1$ sütunlarının birlikte oluşturduğu küme aynı kalır, öteki sütunların kümeleri de aynı kalır. Demek ki bütün $k$'ler için $c_{jk}(s) \ge c_{jk}(t)$ olur, $k = \max B'$ için eşitsizlik kesindir, öteki $c_{ik}$'ler değişmez ve $[s] \triangleright [t]$ olur. $t$'nin seçimi gereğince her $e_s$ standart politabloitlerin tam sayı katsayılı bir bileşimidir; o zaman $e_t$ de öyledir ve bu bir çelişkidir.
 :::
 
-::: corollary cor:ytab-dimension ($\chi^\lambda$'nın derecesi)
+::: corollary cor:ytab-dimension ($\chi^\lambda$'nın derecesi) {lean="none: the proof needs the theory of the Specht modules, which Mathlib does not have, and is left to a later pass"}
 $\dim S^\lambda = \chi^\lambda(1) = f^\lambda$, yani şekli $\lambda$ olan standart tabloların sayısıdır. Standart politabloitlerin tabanında her $\sigma \in S_n$, $S^\lambda$ üzerinde elemanları tam sayı olan bir matrisle etki eder.
 :::
 

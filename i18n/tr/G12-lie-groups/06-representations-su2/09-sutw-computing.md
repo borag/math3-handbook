@@ -1,7 +1,7 @@
 ---
 title: "Hesaplama"
 source: content/G12-lie-groups/06-representations-su2/09-sutw-computing.md
-source_hash: "10422380"
+source_hash: "ae725faa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ ile verilen $W \colon V_m \to V_{m-1} \otimes V_1$ doğrusal dönüşümü, iç 
 Girdi: $m \ge 0$ ve elemanları @eq:sutw-element içindeki $a$, $b$ olan $g$. Çıktı: $D^m(g)$.
 
 1. $D$, $1 \times 1$ boyutlu $(1)$ matrisi olsun.
-2. $n = 1, \dots, m$ için $D'$, $(n+1) \times (n+1)$ boyutlu $0$ matrisi olsun. Her $x = D_{jk}/n$ elemanı için şunları ekleyin:
+2. $n = 1, \dots, m$ için $D'$, $(n+1) \times (n+1)$ boyutlu $0$ matrisi olsun. Her $D_{jk}$ elemanı için $x = D_{jk}/n$ alın ve şunları ekleyin:
 $$ \begin{aligned} & \sqrt{(n-j)(n-k)}\,ax \text{ şuraya: } D'_{j,k} , & & \sqrt{(n-j)(k+1)}\,bx \text{ şuraya: } D'_{j,k+1} , \\ & -\sqrt{(j+1)(n-k)}\,\bar bx \text{ şuraya: } D'_{j+1,k} , & & \sqrt{(j+1)(k+1)}\,\bar ax \text{ şuraya: } D'_{j+1,k+1} . \end{aligned} $$
 Sonra $D$ yerine $D'$ koyun.
 3. $D$'yi döndürün.

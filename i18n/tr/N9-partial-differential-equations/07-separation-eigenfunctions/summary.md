@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/summary.md
-source_hash: "13ffcb70"
+source_hash: "e169b43f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,15 +19,15 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $J_m$ | m tam sayı mertebeli Bessel fonksiyonu | @sec:psv-disc |
-| $j_{m,k}$ | J_m Bessel fonksiyonunun k numaralı pozitif sıfırı | @sec:psv-disc |
-| $\mathcal{H}_l$ | R³ üzerinde l dereceli harmonik homojen polinomlar | @sec:psv-sphere |
-| $P_l$ | l dereceli Legendre polinomu | @sec:psv-sphere |
-| $Y_l$ | küre üzerindeki bir fonksiyonun l dereceli kısmı | @sec:psv-sphere |
-| $V(U)$ | U açık kümesinin enerji uzayı | @sec:psv-general |
-| $D(u, v)$ | u ve v'nin gradyanlarının çarpımının integrali | @sec:psv-general |
-| $\lambda_k$ | artan sırada ve yinelenerek, k numaralı Dirichlet özdeğeri | @sec:psv-general |
-| $\varphi_k$ | k numaralı Dirichlet özdeğerine ait, normu 1 olan özfonksiyon | @sec:psv-general |
-| $e^{t\Delta}$ | başlangıcı, ısı denkleminin t anındaki çözümüne gönderen dönüşüm | @sec:psv-evolution |
-| $N(\lambda)$ | en çok λ olan Dirichlet özdeğerlerinin sayısı | @sec:psv-minmax |
-| $\lambda_1^h$ | adımı h olan beş noktalı matrisin en küçük özdeğeri | @sec:psv-computing |
+| $J_m$ | $m$ tam sayı mertebeli Bessel fonksiyonu | @sec:psv-disc |
+| $j_{m,k}$ | $J_m$ Bessel fonksiyonunun $k$ numaralı pozitif sıfırı | @sec:psv-disc |
+| $\mathcal{H}_l$ | $\mathbb{R}^3$ üzerinde $l$ dereceli harmonik homojen polinomlar | @sec:psv-sphere |
+| $P_l$ | $l$ dereceli Legendre polinomu | @sec:psv-sphere |
+| $Y_l$ | küre üzerindeki bir fonksiyonun $l$ dereceli kısmı | @sec:psv-sphere |
+| $V(U)$ | $U$ açık kümesinin enerji uzayı | @sec:psv-general |
+| $D(u, v)$ | $u$ ve $v$'nin gradyanlarının çarpımının integrali | @sec:psv-general |
+| $\lambda_k$ | artan sırada ve yinelenerek, $k$ numaralı Dirichlet özdeğeri | @sec:psv-general |
+| $\varphi_k$ | $k$ numaralı Dirichlet özdeğerine ait, normu 1 olan özfonksiyon | @sec:psv-general |
+| $e^{t\Delta}$ | başlangıcı, ısı denkleminin $t$ anındaki çözümüne gönderen dönüşüm | @sec:psv-evolution |
+| $N(\lambda)$ | en çok $\lambda$ olan Dirichlet özdeğerlerinin sayısı | @sec:psv-minmax |
+| $\lambda_1^h$ | adımı $h$ olan beş noktalı matrisin en küçük özdeğeri | @sec:psv-computing |

@@ -1,7 +1,7 @@
 ---
 title: Gömülü altmanifoldlar
 source: content/G4-manifolds/03-submersions-immersions/04-sie-submanifolds.md
-source_hash: "cfa58ebe"
+source_hash: "a916e61c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Başka kitaplar bunlara regüler altmanifold der. Alt uzay topolojisi tanımın 
 
 ## Dilim haritası teoremi
 
-::: theorem thm:sie-slice-chart (Dilim haritaları)
+::: theorem thm:sie-slice-chart (Dilim haritaları) {lean="none: the proof needs the inverse function theorem for manifolds, which Mathlib does not have"}
 $M$, boyutu $m$ olan bir manifold olsun, $S \subseteq M$ olsun ve $0 \le k \le m$ olsun.
 
 1. $S$, $k$ boyutlu bir gömülü altmanifold ise $S$'nin her noktası, $S$ için $k$ boyutlu bir dilim haritasının tanım kümesinde bulunur.
@@ -54,7 +54,7 @@ Demek ki “gömülü altmanifold” alt kümenin bir özelliğidir, ek bir veri
 
 Gömmelerin görüntüleri temel örneklerdir. $F \colon P \to M$ bir pürüzsüz gömme olsun. O zaman $F(P)$, $M$'nin $P$ ile aynı boyutlu bir gömülü altmanifoldudur ve $F$, $P$'nin $F(P)$ üzerine bir difeomorfizmasıdır. Bunu görmek için $P$'nin yapısını $F$ homeomorfizması aracılığıyla $F(P)$'ye taşıyın. Bu yapıda $F \colon P \to F(P)$ bir difeomorfizmadır ve $F(P)$'nin içerme dönüşümü, $F$ ile ters difeomorfizmanın bileşkesidir; dolayısıyla bir daldırmadır ve görüntüsü üzerine bir homeomorfizmadır. @thm:sie-proper-embedding gereğince, @sec:sie-embeddings kısmındaki $X(S^1 \times S^1) \subseteq \mathbb{R}^3$ simidi bir gömülü altmanifolddur.
 
-::: proposition prop:sie-graph (Grafikler gömülü altmanifolddur)
+::: proposition prop:sie-graph (Grafikler gömülü altmanifolddur) {lean="none: this library has not stated it yet"}
 $U \subseteq \mathbb{R}^m$ açık ve $f \colon U \to \mathbb{R}^n$ pürüzsüz olsun. $\Gamma(f) = \{ (\mathbf{x}, f(\mathbf{x})) : \mathbf{x} \in U \}$ grafiği, $\mathbb{R}^{m+n}$'nin $m$ boyutlu bir gömülü altmanifoldudur.
 :::
 
@@ -70,7 +70,7 @@ Açık alt kümeler, dilim haritaları olarak birim haritalarıyla, koboyutu $0$
 
 $S \subseteq M$ bir gömülü altmanifold ve $p \in S$ olsun. $d\iota_p \colon T_pS \to T_pM$ diferansiyeli birebirdir ve $T_pS$'yi görüntüsüyle, yani $T_pM$'nin $k$ boyutlu bir alt uzayıyla özdeşleriz.
 
-::: proposition prop:sie-tangent-subspace (Bir altmanifoldun teğet uzayı)
+::: proposition prop:sie-tangent-subspace (Bir altmanifoldun teğet uzayı) {lean="none: this library has not stated it yet"}
 $S \subseteq M$, $k$ boyutlu bir gömülü altmanifold ve $p \in S$ olsun.
 
 1. $p$'deki bir $(U, \varphi) = (U, x^1, \dots, x^m)$ dilim haritasında $T_pS$ alt uzayı, $\partial/\partial x^1|_p, \dots, \partial/\partial x^k|_p$ vektörleri tarafından gerilir.

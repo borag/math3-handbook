@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/F6-category-theory/09-abelian-categories/summary.md
-source_hash: "7b1d84d5"
+source_hash: "153ee416"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $A \oplus B$ | ön toplamsal bir kategorinin iki nesnesinin biçarpımı | @sec:abc-additive |
-| $\ker f$ | bir f morfizmasının çekirdeği, f k = 0 olan evrensel bir k morfizması | @sec:abc-kernels |
-| $\operatorname{coker} f$ | bir f morfizmasının koçekirdeği, c f = 0 olan evrensel bir c morfizması | @sec:abc-kernels |
-| $\operatorname{coim} f$ | bir f morfizmasının koimgesi, çekirdeğinin koçekirdeği | @sec:abc-abelian |
-| $\operatorname{im} f$ | bir f morfizmasının görüntüsü, koçekirdeğinin çekirdeği | @sec:abc-abelian |
+| $\ker f$ | bir $f$ morfizmasının çekirdeği, $f k = 0$ olan evrensel bir $k$ morfizması | @sec:abc-kernels |
+| $\operatorname{coker} f$ | bir $f$ morfizmasının koçekirdeği, $c f = 0$ olan evrensel bir $c$ morfizması | @sec:abc-kernels |
+| $\operatorname{coim} f$ | bir $f$ morfizmasının koimgesi, çekirdeğinin koçekirdeği | @sec:abc-abelian |
+| $\operatorname{im} f$ | bir $f$ morfizmasının görüntüsü, koçekirdeğinin çekirdeği | @sec:abc-abelian |

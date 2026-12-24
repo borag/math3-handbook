@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/C5-data-analysis/12-matrix-completion/solutions.md
-source_hash: "3c495fdb"
+source_hash: "b59a2add"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:mcp-problem
 1. İzdüşüm $\frac12 (e_1 + e_2)(e_1 + e_2)^{\mathsf T}$'dir, dolayısıyla $\lVert P_{\mathcal U} e_1 \rVert^2 = \lVert P_{\mathcal U} e_2 \rVert^2 = \frac12$'dir ve öteki ikisi 0'dır. Eşevrelilik $\frac41 \cdot \frac12 = 2$'dir.
 2. Birleşim sınırı gereğince en çok $100 \cdot 0.95^{100} \approx 0.59$'dur.
-3. $x = (1, \dots, 1)$ ile $x e_1^{\mathsf T}$ matrisinin sütun uzayının eşevreliliği 1'dir, ama satır uzayı, eşevreliliği en büyük olan, $e_1$'in gerdiği uzaydır. Bütün elemanları 1. sütundadır. 1. sütuna hiç örnek düşmezse, @prop:mcp-unrecoverable önermesinin 1. maddesindeki gibi, 0 gibi görünür. Transpoz almak iki uzayı değiş tokuş eder, dolayısıyla koşul ikisi için de gerekir.
+3. $x = (1, \dots, 1)$ ile $x e_1^{\mathsf T}$ matrisinin sütun uzayının eşevreliliği 1'dir, ama satır uzayı, eşevreliliği en büyük olan, $e_1$'in gerdiği uzaydır. Sıfırdan farklı bütün elemanları 1. sütundadır. 1. sütuna hiç örnek düşmezse, @prop:mcp-unrecoverable önermesinin 1. maddesindeki gibi, 0 gibi görünür. Transpoz almak iki uzayı değiş tokuş eder, dolayısıyla koşul ikisi için de gerekir.
 :::
 
 ::: answer chk:mcp-soft-impute
@@ -76,7 +76,7 @@ olur ve $u_i$ satırları ayrı terimlerde bulunur. Terim $i$, $u_i$'ye göre ku
 :::
 
 ::: solution exr:mcp-trace-subgradient
-$U V^{\mathsf T}$'nin bütün tekil değerleri 1'dir, dolayısıyla her $B$ için iz eşitsizliği $\langle U V^{\mathsf T}, B \rangle \le \sum_i \sigma_i(B) = \lVert B \rVert_*$ verir. Ayrıca $\langle U V^{\mathsf T}, X \rangle = \operatorname{tr}(V U^{\mathsf T} U \Sigma V^{\mathsf T}) = \operatorname{tr} \Sigma = \lVert X \rVert_*$'dır. Dolayısıyla her $B$ için $\lVert X \rVert_* + \langle U V^{\mathsf T}, B - X \rangle = \langle U V^{\mathsf T}, B \rangle \le \lVert B \rVert_*$ olur.
+$U V^{\mathsf T}$'nin sıfırdan farklı bütün tekil değerleri 1'dir, dolayısıyla her $B$ için iz eşitsizliği $\langle U V^{\mathsf T}, B \rangle \le \sum_i \sigma_i(B) = \lVert B \rVert_*$ verir. Ayrıca $\langle U V^{\mathsf T}, X \rangle = \operatorname{tr}(V U^{\mathsf T} U \Sigma V^{\mathsf T}) = \operatorname{tr} \Sigma = \lVert X \rVert_*$'dır. Dolayısıyla her $B$ için $\lVert X \rVert_* + \langle U V^{\mathsf T}, B - X \rangle = \langle U V^{\mathsf T}, B \rangle \le \lVert B \rVert_*$ olur.
 :::
 
 ::: solution exr:mcp-psd-trace

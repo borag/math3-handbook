@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/P1-probability/01-probability-spaces/summary.md
-source_hash: "b02c34f1"
+source_hash: "2dbf662d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

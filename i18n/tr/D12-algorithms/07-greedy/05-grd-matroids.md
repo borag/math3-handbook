@@ -1,7 +1,7 @@
 ---
 title: Matroidler
 source: content/D12-algorithms/07-greedy/05-grd-matroids.md
-source_hash: "43a9b703"
+source_hash: "0f2acf2e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

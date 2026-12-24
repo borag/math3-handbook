@@ -1,7 +1,7 @@
 ---
 title: Frobenius otomorfizması
 source: content/A5-galois-theory/05-finite-fields/05-ffld-frobenius.md
-source_hash: "dc57ba7c"
+source_hash: "6777fb89"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ $\mathbb{F}_9 = \mathbb{F}_3[i]$ cisminde $\operatorname{Fr}(a + bi) = (a + bi)^
 
 Bir elemanın eşlenikleri, minimal polinomunun öbür kökleridir. Sonlu bir cisim üzerinde bunlar, elemanın $\operatorname{Fr}$ kuvvetleri altındaki görüntüleridir.
 
-::: proposition prop:ffld-conjugates (Eşlenikler ve Frobenius dönüşümü)
+::: proposition prop:ffld-conjugates (Eşlenikler ve Frobenius dönüşümü) {lean="none: the proof is long and is left to a later pass"}
 $a \in \mathbb{F}_{p^n}$ olsun ve $d$, $a^{p^k} = a$ olan en küçük $k \geq 1$ olsun. O zaman:
 
 1. $a, a^p, a^{p^2}, \dots, a^{p^{d-1}}$ elemanları birbirinden farklıdır;

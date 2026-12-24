@@ -1,7 +1,7 @@
 ---
 title: "Sütun ortogonalliği"
 source: content/A8-representations-of-finite-groups/04-character-tables/02-ctab-columns.md
-source_hash: "2d071335"
+source_hash: "54992695"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Tablonun satırları, Bölüm 3'ün, her sınıfı büyüklüğüyle ağırlıkl
 $$ \sum_{k=1}^{r} |C_k|\,\chi_i(g_k)\overline{\chi_j(g_k)} = |G|\,\delta_{ij} . $$
 Sütunlar aynı türden, ama hiç ağırlık içermeyen bir bağıntıyı sağlar; buna **sütun ortogonallik bağıntısı** (column orthogonality relation) denir.
 
-::: theorem thm:ctab-column-orthogonality (Sütun ortogonalliği)
+::: theorem thm:ctab-column-orthogonality (Sütun ortogonalliği) {lean="none: the proof needs that the irreducible characters form a basis of the class functions, which Mathlib does not have, and is left to a later pass"}
 $g, h \in G$ olsun. O zaman
 $$ \sum_{\chi \in \operatorname{Irr}(G)} \chi(g)\overline{\chi(h)} = \begin{cases} |C_G(g)| & \text{eğer } h \text{ şununla eşlenikse: } g, \\ 0 & \text{değilse.} \end{cases} $$
 :::

@@ -1,7 +1,7 @@
 ---
 title: Manifoldlar üzerinde vektör alanları
 source: content/G4-manifolds/05-vector-fields-flows/01-vff-fields.md
-source_hash: "ac6ea351"
+source_hash: "8b07a34b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $S^1$ üzerinde, $p = (\cos\theta, \sin\theta)$ için $\partial_\theta|_p$, $t \
 
 $\mathbb{R}^N$ içindeki manifoldlar üzerindeki birçok alan, $\mathbb{R}^N$ üzerindeki alanlardan gelir. $M \subseteq \mathbb{R}^N$ gömülü bir altmanifold olsun (@def:sie-embedded-submanifold). @prop:sie-tangent-subspace gereğince her $T_pM$, $T_p\mathbb{R}^N = \mathbb{R}^N$ uzayının bir alt uzayıdır. Bu alt uzay, $M$ içinde $p$'den geçen eğrilerin hızlarının uzayıdır.
 
-::: proposition prop:vff-restriction (Çevreleyen uzayın bir alanını kısıtlamak)
+::: proposition prop:vff-restriction (Çevreleyen uzayın bir alanını kısıtlamak) {lean="none: this library has not stated it yet"}
 $M \subseteq \mathbb{R}^N$ gömülü bir altmanifold olsun ve $V \colon W \to \mathbb{R}^N$, $M$'yi içeren açık bir $W$ kümesi üzerinde, her $p \in M$ için $V(p) \in T_pM$ olan pürüzsüz bir vektör alanı olsun. O zaman $p \mapsto V(p)$, $M$ üzerinde pürüzsüz bir vektör alanıdır.
 :::
 
@@ -52,7 +52,7 @@ $T^2$, @ex:smf-torus içindeki açı haritalarıyla birlikte @eq:smf-torus döne
 
 Çemberde ve simitte sıfırı olmayan alanlar vardır. Boyutu tek sayı olan her küre de böyledir.
 
-::: proposition prop:vff-odd-spheres (Boyutu tek sayı olan küreler)
+::: proposition prop:vff-odd-spheres (Boyutu tek sayı olan küreler) {lean="none: this library has not stated it yet"}
 $S^{2n - 1} \subseteq \mathbb{R}^{2n}$ üzerinde
 $$ X(x_1, x_2, \dots, x_{2n - 1}, x_{2n}) = (-x_2, x_1, \dots, -x_{2n}, x_{2n - 1}) $$ {#eq:vff-odd-field}
 alanı pürüzsüz bir vektör alanıdır ve her noktada $\lVert X(p) \rVert = 1$ olur. Özellikle sıfırı yoktur.
@@ -76,7 +76,7 @@ Bir teğet vektör, fonksiyonların türevini tek bir noktada alır. Bir alan is
 $$ (Xf)(p) = X_p f . $$ {#eq:vff-xf}
 Bir haritada @eq:vff-components ve $\partial/\partial x^i$'nin tanımı $Xf = \sum_i X^i \, \partial \hat{f}/\partial x^i$ verir. Burada $\hat{f} = f \circ \varphi^{-1}$ ve kısmi türevler $\varphi(p)$ noktasında hesaplanır. $S^2$ üzerinde, @ex:vff-sphere-rotation içindeki dönme alanını $f(x, y, z) = x$ fonksiyonuna uygularsak $Zf = -y$ buluruz. Ekvatorun $(\cos\theta, \sin\theta)$ noktası $(\cos(\theta + t), \sin(\theta + t))$ noktasına döndükçe, birinci koordinatının $t = 0$ anındaki türevi $-\sin\theta = -y$ olur.
 
-::: proposition prop:vff-derivation (Alanlar türetmedir)
+::: proposition prop:vff-derivation (Alanlar türetmedir) {lean="none: this library has not stated it yet"}
 $X$, $M$ üzerinde pürüzsüz bir vektör alanı olsun.
 
 1. $f \in C^\infty(M)$ için $Xf$ fonksiyonu pürüzsüzdür. $f \mapsto Xf$ dönüşümü $C^\infty(M)$ üzerinde doğrusaldır ve $X(fg) = f \, Xg + g \, Xf$ kuralına uyar.

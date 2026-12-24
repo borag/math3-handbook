@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N8-fourier-analysis/01-fourier-series/summary.md
-source_hash: "5e6e00f1"
+source_hash: "f3579d62"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $e_n$ | bir n tam sayısı için çember üzerindeki e^{i n theta} dalgası | @sec:fser-examples |
-| $\mathbb{T}$ | kütlesi 1 olan d theta / 2 pi ölçüsüyle R/2 pi Z çemberi | @sec:fser-circle |
-| $\hat f(n)$ | f'nin n-inci Fourier katsayısı, f(theta) e^{-i n theta}'nın [-pi, pi] üzerindeki integralinin (1/2 pi) katı | @sec:fser-coefficients |
-| $S_N f$ | f'nin Fourier serisinin N mertebeli kısmi toplamı, hat f(n) e_n'nin abs(n) <= N üzerinden toplamı | @sec:fser-coefficients |
-| $P_r$ | Poisson çekirdeği, 0 <= r < 1 için katsayıları r^{abs(n)} | @sec:fser-coefficients |
-| $f * g$ | çember üzerinde evrişim, f(theta - phi) g(phi) d phi integralinin (1/2 pi) katı | @sec:fser-convolution |
+| $e_n$ | bir $n$ tam sayısı için çember üzerindeki $e^{i n \theta}$ dalgası | @sec:fser-examples |
+| $\mathbb{T}$ | kütlesi 1 olan $d \theta/2 \pi$ ölçüsüyle $\mathbb{R}/2\pi\mathbb{Z}$ çemberi | @sec:fser-circle |
+| $\hat f(n)$ | $f$'nin $n$-inci Fourier katsayısı, $f(\theta) e^{-i n \theta}$'nın $[-\pi, \pi]$ üzerindeki integralinin $\frac{1}{2\pi}$ katı | @sec:fser-coefficients |
+| $S_N f$ | $f$'nin Fourier serisinin $N$ mertebeli kısmi toplamı, $\hat f(n) e_n$'nin $\lvert n \rvert \le N$ üzerinden toplamı | @sec:fser-coefficients |
+| $P_r$ | Poisson çekirdeği, $0 \le r < 1$ için katsayıları $r^{\lvert n \rvert}$ | @sec:fser-coefficients |
+| $f * g$ | çember üzerinde evrişim, $f(\theta - \varphi) g(\varphi) \, d\varphi$ integralinin $(1/2 \pi)$ katı | @sec:fser-convolution |

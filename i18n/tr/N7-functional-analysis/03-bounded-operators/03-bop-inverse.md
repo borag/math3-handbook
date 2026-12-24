@@ -1,14 +1,14 @@
 ---
 title: "Tersler ve Neumann serisi"
 source: content/N7-functional-analysis/03-bounded-operators/03-bop-inverse.md
-source_hash: "b4fa10f0"
+source_hash: "6e26033a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bir $T \in B(X, Y)$ operatörü için $X$ üzerinde $R T = I$ ve $Y$ üzerinde $T R = I$ olan bir $R \in B(Y, X)$ varsa $T$'ye **tersinir operatör** (invertible operator) denir. O zaman $R$ tektir ve $R = T^{-1}$ yazarız. Bu durumda $T x = y$ denkleminin her $y$ için tek bir çözümü vardır: $x = T^{-1} y$; ayrıca $\lVert x \rVert \le \lVert T^{-1} \rVert \, \lVert y \rVert$ olur. Demek ki $y$'deki küçük bir değişiklik $x$'te küçük bir değişiklik yapar.
 
-Bir matris için, birebir olan doğrusal bir dönüşüm örtendir de. Operatörler için bu iki yönde de bozulur.
+Bir kare matris için, birebir olan doğrusal bir dönüşüm örtendir de. Operatörler için bu iki yönde de bozulur.
 
 - Sağa kaydırma $S$ birebirdir, ama $e_1$ onun görüntü kümesinde değildir. Sola kaydırma $S^*$ örtendir, ama $S^* e_1 = 0$ olur.
 - $M$ operatörü birebirdir, çünkü hemen her yerde $x f(x) = 0$ olması hemen her yerde $f = 0$ olmasını zorunlu kılar. Ama $1/x$, $L^2[0, 1]$ içinde olmadığından $1$ onun görüntü kümesinde değildir.

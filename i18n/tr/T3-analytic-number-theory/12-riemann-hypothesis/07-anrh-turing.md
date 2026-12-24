@@ -1,7 +1,7 @@
 ---
 title: "Sıfırları bir yüksekliğe kadar kontrol etmek"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/07-anrh-turing.md
-source_hash: "32be828a"
+source_hash: "8307f72d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -50,11 +50,11 @@ $$ \log \Big| \frac{\zeta(s + 1)}{\zeta(s)} \Big| = \log \Big| \frac{\xi(s + 1)}
 $$ \int_{1/2}^{3/2} \log \Big| \frac{s + 1 - \rho}{s - \rho} \Big| \, d\sigma \le 2 \operatorname{Re} \frac{1}{\frac32 + iT - \rho} . $$ {#eq:anrh-turing-zero}
 $a = \beta_\rho - \frac12$, $c = 1 - a$, $q = (T - \gamma_\rho)^2$ ve $f(v) = \frac{v}{v^2 + q}$ olsun. Logaritma $\int_0^1 f(\sigma + w - \beta_\rho) \, dw$'dir. Demek ki $k(w) = \min(w, 2 - w)$ ile sol taraf $\int_{-a}^{2 - a} k(v + a) f(v) \, dv$, sağ taraf ise $2 f(c)$'dir. $v > 0$ için $f(v) \le f(c) \max(\frac vc, \frac cv)$'dir.
 
-$v \ge c$ parçasının katkısı en çok $f(c) \int_0^1 (1 - y)(1 + \frac yc) \, dy = f(c) \big( \frac12 + \frac{1}{6c} \big)$'dir. $a \ge 0$ ise, $f$ tek fonksiyon olduğundan, $|v| \le a$ parçası $\int_0^a 2v f(v) \, dv \le 2ac \, f(c)$'dir. $a$'dan $c$'ye kadar olan parça en çok $f(c) \int_a^c (v + a) \frac cv \, dv$'dir. Bu iki sınırın toplamı $f(c) \big( c + ac \log \frac ca \big)$'dır. $c = 1 - a \le 1$ olduğundan bu en çok $f(c) (1 - a - a \log a) \le f(c)(1 + e^{-2})$'dir. $c \ge \frac12$ ile hepsinin toplamı $1.97 f(c)$'nin altındadır. $a = -b < 0$ ise, $c = 1 + b$'ye kadar olan parça en çok $f(c) \int_b^c (v - b) \frac cv \, dv = f(c) \big( c - bc \log \frac cb \big) \le f(c)$'dir, çünkü $\log \frac cb \ge \log 3 > 1$'dir. Toplam en çok $\frac53 f(c)$'dir.
+$v \ge c$ parçasının katkısı en çok $f(c) \int_0^1 (1 - y)(1 + \frac yc) \, dy = f(c) \big( \frac12 + \frac{1}{6c} \big)$'dir. $f$, tek olan bir fonksiyondur. Bu yüzden $a \ge 0$ ise $|v| \le a$ parçası $\int_0^a 2v f(v) \, dv \le 2ac \, f(c)$'dir. $a$'dan $c$'ye kadar olan parça en çok $f(c) \int_a^c (v + a) \frac cv \, dv$'dir. Bu iki sınırın toplamı $f(c) \big( c + ac \log \frac ca \big)$'dır. $c = 1 - a \le 1$ olduğundan bu en çok $f(c) (1 - a - a \log a) \le f(c)(1 + e^{-2})$'dir. $c \ge \frac12$ ile hepsinin toplamı $1.97 f(c)$'nin altındadır. $a = -b < 0$ ise, $c = 1 + b$'ye kadar olan parça en çok $f(c) \int_b^c (v - b) \frac cv \, dv = f(c) \big( c - bc \log \frac cb \big) \le f(c)$'dir, çünkü $\log \frac cb \ge \log 3 > 1$'dir. Toplam en çok $\frac53 f(c)$'dir.
 
 *Adım 5: sıfırlar üzerinden toplam.* @eq:anzf-log-derivative eşitliğinin $s_1 = \frac32 + iT$'deki gerçek kısmı, @eq:anzf-b-sum ile birlikte şudur:
 $$ \sum_\rho \operatorname{Re} \frac{1}{s_1 - \rho} = \operatorname{Re} \frac{\zeta'}{\zeta}(s_1) + \operatorname{Re} \frac{1}{s_1 - 1} - \tfrac12 \log \pi + \tfrac12 \operatorname{Re} \frac{\Gamma'}{\Gamma} \Big( \frac74 + \frac{iT}{2} \Big) . $$
-Burada $\operatorname{Re} \frac{\zeta'}{\zeta}(s_1) \le -\frac{\zeta'}{\zeta}(\frac32) < 1.506$'dır. @eq:anzf-stirling formülünün türevi, $\operatorname{Re} z > 0$ ise $\frac{\Gamma'}{\Gamma}(z)$'nin $\log z - \frac{1}{2z}$'den en çok $\frac14 \int_0^\infty \frac{dx}{|x + z|^3} \le \frac{1}{4|z|^2}$ kadar farklı olduğunu gösterir. $x > 0$ olmak üzere $z = x + \frac{iT}{2}$ için bu şunu verir:
+Burada $\operatorname{Re} \frac{\zeta'}{\zeta}(s_1) \le -\frac{\zeta'}{\zeta}(\frac32) < 1.506$'dır. @eq:anzf-stirling formülünün türevi, $\operatorname{Re} z > 0$ ise $\frac{\Gamma'}{\Gamma}(z)$'nin $\log z - \frac{1}{2z}$'den en çok $\frac14 \int_0^\infty \frac{dr}{|r + z|^3} \le \frac{1}{4|z|^2}$ kadar farklı olduğunu gösterir. $x > 0$ olmak üzere $z = x + \frac{iT}{2}$ için bu şunu verir:
 $$ \log \frac T2 - \frac{2x + 1}{T^2} \le \operatorname{Re} \frac{\Gamma'}{\Gamma}(z) \le \log \frac T2 + \frac{2x^2 + 1}{T^2} . $$ {#eq:anrh-turing-digamma}
 $x = \frac74$ ile üst sınır toplamı sınırlar. $x \le \frac54$ ile alınan alt sınır, uzunluğu $\frac12$ olan bir doğru parçası üzerinde integrallenince, Adım 3'teki son terimin en çok $-\frac12 \log \frac T2 + \frac{2}{T^2}$ olduğunu gösterir. Hepsi birlikte şunu verir:
 $$ -J(T) \le 2 \cdot 1.506 + 1.218 + \tfrac12 \log \frac{T}{2\pi} + \frac{11}{T^2} < \tfrac12 \log T + 3.37 . $$

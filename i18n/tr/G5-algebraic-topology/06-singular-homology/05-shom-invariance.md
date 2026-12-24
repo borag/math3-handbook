@@ -1,7 +1,7 @@
 ---
 title: "Homotopi değişmezliği"
 source: content/G5-algebraic-topology/06-singular-homology/05-shom-invariance.md
-source_hash: "6c8f65a3"
+source_hash: "7696508a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Büzülebilir bir uzay bir $P$ noktasına homotopi denktir (@def:htpy-contractib
 
 ## Örnekler
 
-$\mathbb{R}^n$'nin her dışbükey alt kümesi @prop:htpy-convex gereğince büzülebilirdir. Demek ki $\mathbb{R}^n$, $D^n$ diski ve $\Delta^n$ simpleksi bir noktanın homolojisine sahiptir. Her $C X$ konisi de öyledir (@prop:htpy-cone-contractible); bütün $S^n$ kürelerini içermesine rağmen $S^\infty$ sonsuz küresi de öyledir (@prop:cw-s-infinity).
+$\mathbb{R}^n$'nin boş olmayan her dışbükey alt kümesi @prop:htpy-convex gereğince büzülebilirdir. Demek ki $\mathbb{R}^n$, $D^n$ diski ve $\Delta^n$ simpleksi bir noktanın homolojisine sahiptir. Her $C X$ konisi de öyledir (@prop:htpy-cone-contractible); bütün $S^n$ kürelerini içermesine rağmen $S^\infty$ sonsuz küresi de öyledir (@prop:cw-s-infinity).
 
 Bir deformasyon retraksiyonu bir homotopi denkliğidir (@lem:htpy-deformation-equivalence). $\mathbb{R}^n \setminus \{ 0 \}$ delinmiş uzayının $S^{n-1}$ üzerine bir deformasyon retraksiyonu vardır (@prop:htpy-punctured-space), dolayısıyla her $k$ için $H_k(\mathbb{R}^n \setminus \{ 0 \}) \cong H_k(S^{n-1})$'dir. Möbius şeridinin orta çemberi üzerine bir deformasyon retraksiyonu vardır (@ex:htpy-mobius), dolayısıyla $S^1$'in homolojisine sahiptir. Teta çizgesi ile sekiz şekli aynı homotopi tipindedir (@prop:htpy-theta), dolayısıyla homolojileri aynıdır; @sec:shom-examples kısmı bunu teta çizgesi için bulmuştu. Bir $f \colon X \to Y$ dönüşümünün dönüşüm silindirinin $Y$ üzerine bir deformasyon retraksiyonu vardır (@thm:htpy-mapping-cylinder), dolayısıyla $Y$'nin homolojisine sahiptir.
 

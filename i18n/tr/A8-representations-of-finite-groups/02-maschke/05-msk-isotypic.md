@@ -1,7 +1,7 @@
 ---
 title: "İzotipik bileşenler"
 source: content/A8-representations-of-finite-groups/02-maschke/05-msk-isotypic.md
-source_hash: "d185b248"
+source_hash: "f676c08d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Maschke teoremine göre $\mathbb{C}$ üzerinde bir $V$ temsili indirgenemez tems
 
 İndirgenemez bir $W$ için $V_W$ izotipik bileşeni, $V$'nin $W$'ye denk olan bütün alt temsillerinin toplamıdır (A6, @def:ssm-isotypic). $W_i$'ler indirgenemez olmak üzere $V = \bigoplus_i W_i$ ise $V_W$, $W$'ye denk olan $W_i$'lerin toplamıdır ve $V$, izotipik bileşenlerinin direkt toplamıdır (A6, @prop:ssm-isotypic). $W$'ye denk olan $W_i$'lerin $m_W(V)$ sayısı ayrışıma bağlı değildir (A6, @prop:ssm-multiplicity). Bu sayı, $W$'nin $V$'deki katlılığıdır.
 
-::: proposition prop:msk-multiplicity-hom (Örgüleyen dönüşümlerle katlılık)
+::: proposition prop:msk-multiplicity-hom (Örgüleyen dönüşümlerle katlılık) {lean="none: the proof needs the decomposition of a representation into isotypic components, which is long and left to a later pass"}
 $V$, $G$'nin $\mathbb{C}$ üzerinde bir temsili, $W$ da indirgenemez bir temsili olsun. O zaman
 $$ m_W(V) = \dim \operatorname{Hom}_G(W, V) = \dim \operatorname{Hom}_G(V, W) . $$
 :::

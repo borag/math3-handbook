@@ -1,7 +1,7 @@
 ---
 title: "Basit ve ayrışmaz modüller"
 source: content/A8-representations-of-finite-groups/11-modular-representations/02-modr-indecomposable.md
-source_hash: "e75d7ded"
+source_hash: "28149764"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Ayrışmaz sol ideallerin bir toplamı olarak $\mathbb{F}_2[S_3]$ cebiri, katman
 
 Bir $p$-grubu için radikal olabildiğince büyüktür. $\varepsilon: k[G] \to k$, $\sum a_gg$'yi $\sum a_g$'ye göndersin. $I$ çekirdeği genişletme idealidir; tabanı, $g \ne 1$ olan $g - 1$'lerdir.
 
-::: proposition prop:modr-p-group (Mertebesi $p$'nin bir kuvveti olan gruplar)
+::: proposition prop:modr-p-group (Mertebesi $p$'nin bir kuvveti olan gruplar) {lean="none: the proof needs a fixed vector of a p-group in characteristic p and the Jacobson radical of k[G], which is long and left to a later pass"}
 $\operatorname{char} k = p$ olsun.
 
 1. $G$ bir $p$-grubuysa aşikâr modül tek basit $k[G]$-modülüdür.

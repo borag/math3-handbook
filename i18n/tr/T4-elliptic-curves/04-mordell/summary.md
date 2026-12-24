@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/T4-elliptic-curves/04-mordell/summary.md
-source_hash: "4b0eef3d"
+source_hash: "202e2311"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,12 +17,12 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $r$ | Q üzerindeki bir eliptik eğrinin E(Q) grubunun rankı | @sec:mord-statement |
-| $H(x)$ | en sade biçimde yazılmış p/q rasyonel sayısının max(\|p\|, \|q\|) yüksekliği | @sec:mord-heights |
-| $h(x)$ | bir rasyonel sayının logaritmik yüksekliği log H(x) ve bir noktanın naif yüksekliği h(x(P)) | @sec:mord-heights |
-| $T$ | y^2 = x^3 + ax^2 + bx eğrisi üzerindeki, mertebesi 2 olan (0, 0) noktası | @sec:mord-weak |
-| $\bar{E}$ | 2-izojeni ile y^2 = x^3 + ax^2 + bx eğrisine eşlenen y^2 = x^3 - 2ax^2 + (a^2 - 4b)x eğrisi | @sec:mord-weak |
-| $\phi$ | y^2 = x^3 + ax^2 + bx eğrisinden y^2 = x^3 - 2ax^2 + (a^2 - 4b)x eğrisine giden 2-izojeni | @sec:mord-weak |
-| $\psi$ | y^2 = x^3 - 2ax^2 + (a^2 - 4b)x eğrisinden y^2 = x^3 + ax^2 + bx eğrisine geri dönen 2-izojeni | @sec:mord-weak |
-| $\alpha(P)$ | E(Q) grubundan Q^x/Q^x2 grubuna giden ve bir noktayı x-koordinatının sınıfına gönderen dönüşüm | @sec:mord-weak |
-| $\hat{h}(P)$ | bir P noktasının kanonik yüksekliği, h(2^n P)/4^n dizisinin limiti | @sec:mord-canonical |
+| $r$ | $\mathbb{Q}$ üzerindeki bir eliptik eğrinin $E(\mathbb{Q})$ grubunun rankı | @sec:mord-statement |
+| $H(x)$ | en sade biçimde yazılmış $p/q$ rasyonel sayısının $\max(\lvert p \rvert, \lvert q \rvert)$ yüksekliği | @sec:mord-heights |
+| $h(x)$ | bir rasyonel sayının logaritmik yüksekliği $\log H(x)$ ve bir noktanın naif yüksekliği $h(x(P))$ | @sec:mord-heights |
+| $T$ | $y^2 = x^3 + ax^2 + bx$ eğrisi üzerindeki, mertebesi 2 olan $(0, 0)$ noktası | @sec:mord-weak |
+| $\bar{E}$ | 2-izojeni ile $y^2 = x^3 + ax^2 + bx$ eğrisine eşlenen $y^2 = x^3 - 2ax^2 + (a^2 - 4b)x$ eğrisi | @sec:mord-weak |
+| $\phi$ | $y^2 = x^3 + ax^2 + bx$ eğrisinden $y^2 = x^3 - 2ax^2 + (a^2 - 4b)x$ eğrisine giden 2-izojeni | @sec:mord-weak |
+| $\psi$ | $y^2 = x^3 - 2ax^2 + (a^2 - 4b)x$ eğrisinden $y^2 = x^3 + ax^2 + bx$ eğrisine geri dönen 2-izojeni | @sec:mord-weak |
+| $\alpha(P)$ | $E(\mathbb{Q})$ grubundan $\mathbb{Q}^\times/\mathbb{Q}^{\times 2}$ grubuna giden ve bir noktayı $x$-koordinatının sınıfına gönderen dönüşüm | @sec:mord-weak |
+| $\hat{h}(P)$ | bir $P$ noktasının kanonik yüksekliği, $h(2^n P)/4^n$ dizisinin limiti | @sec:mord-canonical |

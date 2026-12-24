@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/solutions.md
-source_hash: "3a6cd1aa"
+source_hash: "831481bc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -110,7 +110,7 @@ $x \neq 0$ ve $t$, $\lvert x \rvert_1 = \lvert y \rvert_1^t$ olan gerçek sayı 
 :::
 
 ::: solution exr:padl-quadratic-extensions
-Karakteristiği $0$ olan bir cismin bir kuadratik genişlemesi, $d \in \mathbb{Q}_p^\times$ bir kare olmamak üzere $\mathbb{Q}_p(\sqrt d)$'dir. $d'$ bir kare olmamak üzere, $\mathbb{Q}_p(\sqrt d)$'nin $d'$'nün bir karekökünü içerdiğini varsayın. O zaman $u, w \in \mathbb{Q}_p$ ile $d' = (u + w\sqrt d)^2$'dir, dolayısıyla $2uw = 0$ olur. $d'$ bir kare olmadığından $w \neq 0$ ve $u = 0$'dır ve $d' = dw^2$ olur. Tersine, $d' = dw^2$ ise iki cisim aynıdır. Demek ki kuadratik genişlemeler, $\mathbb{Q}_p^\times$'in kareler modülündeki, $1$'in sınıfı dışındaki sınıflarına karşılık gelir. @prop:padl-squares gereğince tek sayı olan $p$ için $4 - 1 = 3$, $p = 2$ için $8 - 1 = 7$ tane vardır.
+$\mathbb{Q}_p$'nin bir kuadratik genişlemesi, $d \in \mathbb{Q}_p^\times$ bir kare olmamak üzere $\mathbb{Q}_p(\sqrt d)$'dir. $d'$ bir kare olmamak üzere, $\mathbb{Q}_p(\sqrt d)$'nin $d'$'nün bir karekökünü içerdiğini varsayın. O zaman $u, w \in \mathbb{Q}_p$ ile $d' = (u + w\sqrt d)^2$'dir, dolayısıyla $2uw = 0$ olur. $d'$ bir kare olmadığından $w \neq 0$ ve $u = 0$'dır ve $d' = dw^2$ olur. Tersine, $d' = dw^2$ ise iki cisim aynıdır. Demek ki kuadratik genişlemeler, $\mathbb{Q}_p^\times$'in kareler modülündeki, $1$'in sınıfı dışındaki sınıflarına karşılık gelir. @prop:padl-squares gereğince tek sayı olan $p$ için $4 - 1 = 3$, $p = 2$ için $8 - 1 = 7$ tane vardır.
 :::
 
 ::: solution exr:padl-density

@@ -1,7 +1,7 @@
 ---
 title: Serilerin toplamları
 source: content/N5-complex-analysis/06-residues/07-res-sums.md
-source_hash: "f9b0d498"
+source_hash: "f58da880"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ $a = \frac12$ için sol taraf $4 \sum_{n \in \mathbb{Z}} \frac{1}{(2n + 1)^2} = 
 
 Alterne toplamlar, $\pi \cot \pi z$ yerine $\frac{\pi}{\sin \pi z}$ kullanır. @ex:res-cot gereğince bu fonksiyonun $n$ tam sayısında rezidüsü $(-1)^n$'dir ve $C_N$ kareleri üzerinde aynı biçimde sınırlıdır. Böylece $\sum (-1)^n f(n)$, $\frac{\pi f(z)}{\sin \pi z}$ fonksiyonunun $f$'nin kutuplarındaki rezidüleri toplamının eksilisidir. Ayrıntılar @exr:res-mitrinovic içindedir.
 
-$n$ noktasında rezidüsü $(-1)^n$ olan $\frac{\pi}{\sin \pi z}$ fonksiyonuyla aynı ispat, alterne toplamları verir (@exr:res-mitrinovic). @eq:res-cot-series içindeki $z^3$ katsayısı $\sum 1/n^4 = \pi^4/90$ sonucunu verir (@exr:res-zeta-four). Bölüm 12 bu değerlere zeta fonksiyonunun değerleri olarak geri döner.
+@eq:res-cot-series içindeki $z^3$ katsayısı $\sum 1/n^4 = \pi^4/90$ sonucunu verir (@exr:res-zeta-four). Bölüm 12 bu değerlere zeta fonksiyonunun değerleri olarak geri döner.
 
 ::: check chk:res-sums
 1. $\operatorname{Res}\big( \frac{\pi \cot \pi z}{z^2 + 4}, 2i \big)$ değerini hesaplayın.

@@ -1,7 +1,7 @@
 ---
 title: "Riemann varlık teoremi"
 source: content/G6-riemann-surfaces/02-branched-coverings/06-brc-existence.md
-source_hash: "52fe828d"
+source_hash: "98d084ad"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

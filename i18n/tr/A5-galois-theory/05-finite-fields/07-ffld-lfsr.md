@@ -1,7 +1,7 @@
 ---
 title: Kaydırma yazmaçları ve 256 elemanlı cisim
 source: content/A5-galois-theory/05-finite-fields/07-ffld-lfsr.md
-source_hash: "76a01d9f"
+source_hash: "00db5cd7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ olur ve $-1 = 1$ olduğu için $f$ modülünde $x^n = c_0 + c_1x + \dots + c_{n-
 Üstte: hücreleri $s_0, \dots, s_3$ olan $f = x^4 + x + 1$ yazmacı. $s_3$ biti $s_0$'a döner ve $s_1$'e eklenir. Altta: 1 sınıfı olan $1000$ durumundan başlayan on beş durum, $s_0s_1s_2s_3$ biçiminde yazılmış. $k$ adım sonraki durum $f$ modülünde $x^k$'dir, yazmaç her sıfırdan farklı durumdan bir kez geçer ve 15 adım sonra $1000$'a döner.
 :::
 
-::: proposition prop:ffld-lfsr-period (Bir yazmacın periyodu)
+::: proposition prop:ffld-lfsr-period (Bir yazmacın periyodu) {lean="none: the statement needs the order of x in F_2[x]/(f) and the period of a register, and the proof is left to a later pass"}
 $f \in \mathbb{F}_2[x]$ polinomunun derecesi $n$ ve $f(0) = 1$ olsun.
 
 1. $x$ sınıfı $\mathbb{F}_2[x]/(f)$ içinde tersinirdir. $1$ durumundan başlayan yazmaç ilk kez $e$ adım sonra bu duruma döner. Burada $e$, $x$'in mertebesidir.

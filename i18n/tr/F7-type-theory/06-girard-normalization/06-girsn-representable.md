@@ -1,7 +1,7 @@
 ---
 title: "F sistemi ne hesaplar"
 source: content/F7-type-theory/06-girard-normalization/06-girsn-representable.md
-source_hash: "a96724df"
+source_hash: "f57476ad"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ F sisteminin kapalı bir $F : \mathrm{Nat} \to \mathrm{Nat}$ terimi, doğal say�
 
 Bir $f : \mathbb{N}^k \to \mathbb{N}$ fonksiyonu, $k$ argümanlı kapalı bir $F : \mathrm{Nat} \to \dots \to \mathrm{Nat}$ terimi bütün argümanlar için $F\,\overline{n_1} \cdots \overline{n_k} =_\beta \overline{f(n_1, \dots, n_k)}$ eşitliğini sağlıyorsa F sisteminde *tanımlanabilir*. Hesaplanabilir bir fonksiyon için yazılmış bir programın her girdide durduğu $\mathsf{PA}_2$ içinde ispatlanabiliyorsa, bu fonksiyon $\mathsf{PA}_2$ içinde ispatlanabilir biçimde tamdır.
 
-::: theorem thm:girsn-representable (Girard)
+::: theorem thm:girsn-representable (Girard) {lean="none: the statement needs provable totality in second-order arithmetic, which is not defined in Lean"}
 Bir $f : \mathbb{N}^k \to \mathbb{N}$ fonksiyonu, ancak ve ancak hesaplanabilir ve $\mathsf{PA}_2$ içinde ispatlanabilir biçimde tam ise F sisteminde tanımlanabilirdir.
 :::
 
@@ -23,7 +23,7 @@ Teorem ispatsız olarak verilmiştir [@girard1972; @girard1989]. Bir yön, F sis
 Sayıları tek bir tipte kullanan basit tipli hesap, yalnızca genişletilmiş polinomları tanımlar (@thm:stlc-schwichtenberg). F sistemi her tipte yineleme yapar ve $\mathrm{Nat} \to \mathrm{Nat}$ tipindeki bir yineleme ilkel özyinelemenin ötesine geçer. Şunları alalım:
 $$ \mathrm{ack} = \lambda m{:}\mathrm{Nat}.\,m\,[\mathrm{Nat} \to \mathrm{Nat}]\,G\,\mathrm{succ}, \qquad G = \lambda f{:}\mathrm{Nat} \to \mathrm{Nat}.\lambda n{:}\mathrm{Nat}.\,n\,[\mathrm{Nat}]\,f\,(f\,\overline{1}). $$
 
-::: proposition prop:girsn-ackermann (F sisteminde Ackermann-Péter)
+::: proposition prop:girsn-ackermann (F sisteminde Ackermann-Péter) {lean="none: only the typing and the equations are in reach; the bound on the number of reduction steps needs a cost model of reduction in System F"}
 1. $\mathrm{ack}$ terimi $\mathrm{Nat} \to \mathrm{Nat} \to \mathrm{Nat}$ tipindedir ve @def:prec-ackermann içindeki Ackermann-Péter fonksiyonu $A$ için $\mathrm{ack}\,\overline{m}\,\overline{n} =_\beta \overline{A(m, n)}$ olur.
 2. $\mathrm{ack}\,\overline{m}\,\overline{m}$ teriminin silinmiş hâlinin normal biçimine giden herhangi bir indirgemenin adım sayısı, $m$'nin hiçbir ilkel özyinelemeli fonksiyonuyla sınırlanamaz. Aynısı terimin kendisi için de geçerlidir, çünkü onun indirgemeleri en az silinmiş hâlleri kadar adım içerir.
 :::

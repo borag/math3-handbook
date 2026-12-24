@@ -1,7 +1,7 @@
 ---
 title: "Projektif morfizmalar"
 source: content/G13-schemes/07-proj/06-prj-projective.md
-source_hash: "fca97051"
+source_hash: "13a01019"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Grothendieck, $\mathbb{P}^n_S$'nin yerinde, $S$ üzerindeki sonlu tipli kuazi ko
 
 ## Segre gömmesi
 
-İki projektif uzayın bir çarpımı bir projektif uzay değildir. Ama daha büyük birinin bir kapalı alt şemasıdır. $N = (m + 1)(n + 1) - 1$ olsun ve $0 \le i \le m$ ve $0 \le j \le n$ olan $z_{ij}$'ler $\mathbb{P}^N$ üzerindeki koordinatlar olsun.
+İki projektif uzayın bir çarpımı genel olarak bir projektif uzay değildir. Ama daha büyük birinin bir kapalı alt şemasıdır. $N = (m + 1)(n + 1) - 1$ olsun ve $0 \le i \le m$ ve $0 \le j \le n$ olan $z_{ij}$'ler $\mathbb{P}^N$ üzerindeki koordinatlar olsun.
 
 ::: proposition prop:prj-segre (Segre gömmesi ve projektif morfizmalar için kurallar) {lean="none: the statement uses projective morphisms, which this library has not stated yet"}
 $S$ bir şema olsun.

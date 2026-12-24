@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/D4-probabilistic-method/04-random-graphs/exercises.md
-source_hash: "daca88b3"
+source_hash: "4932234f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $\beta(2)$'yi $1 - \beta = e^{-2\beta}$'dan, @alg:gnp-giant-fraction ile ya da i
 :::
 
 ::: exercise exr:gnp-union-coupling {level=2}
-$0 \le p \le p' \le 1$ olsun ve $r$, $1 - p' = (1 - p)(1 - r)$ eşitliğini sağlasın. $G(n, p)$ ile, aynı köşeler üzerinde ondan bağımsız bir $G(n, r)$'nin birleşiminin dağılımının $G(n, p')$'nün dağılımı olduğunu gösterin. @prop:gnp-monotone-coupling önermesinin 1. maddesini bu bağlaşımdan çıkarın.
+$0 \le p \le p' \le 1$ olsun ve $r$, $1 - p' = (1 - p)(1 - r)$ eşitliğini sağlasın. $G(n, p)$ ile, aynı köşeler üzerinde ondan bağımsız bir $G(n, r)$'nin birleşiminin dağılımının $G(n, p')$'nün dağılımı olduğunu gösterin. @prop:gnp-monotone-coupling önermesinin 2. maddesini bu bağlaşımdan çıkarın.
 :::
 
 ::: exercise exr:gnp-bt-decreasing {level=2}

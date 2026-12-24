@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/F3-set-theory/03-well-orders-ordinals/summary.md
-source_hash: "0a0a1bc2"
+source_hash: "39ae7053"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 - Sıra izomorfizması, artan bir birebir örten fonksiyondur (@def:wo-isomorphism). Bir $W$ iyi sıralamasının öz başlangıç dilimi, bir noktanın altında kalan $W_a$ dilimidir (@def:wo-initial-segment, @prop:wo-segments-are-wa).
 - Bir iyi sıralamanın kendi içine giden artan bir dönüşümü için $f(x) \ge x$ olur (@lem:wo-increasing). Bu yüzden hiçbir iyi sıralama, kendi dilimlerinden birinin alt kümesine izomorf değildir (@prop:wo-no-segment-iso) ve iki iyi sıralama arasındaki izomorfizma tektir (@prop:wo-iso-unique).
 - İki iyi sıralamadan biri, ötekine ya da ötekinin bir dilimine izomorftur ve bu durumlardan yalnızca biri geçerlidir (@thm:wo-comparison). İspat, eşleştirmeyi $A_a \cong B_b$ olan $(a, b)$ ikililerinin kümesi olarak yazar. @alg:wo-compare bunu sonlu sıralamalar için yapar.
-- Ordinal, $\in$ ile iyi sıralanmış geçişken bir kümedir (@def:wo-ordinal). Bir ordinalin her elemanı bir ordinaldir; bu, elemanın belirlediği dilimdir (@prop:wo-ordinal-elements). Ordinaller $\in$ ile doğrusal sıralanır ve bu sıralama öz kapsama bağıntısıdır (@prop:wo-ordinal-trichotomy). Ordinallerin her kümesinin bir en küçük elemanı ve birleşimi olan bir supremumu vardır (@prop:wo-sup).
+- Ordinal, $\in$ ile iyi sıralanmış geçişken bir kümedir (@def:wo-ordinal). Bir ordinalin her elemanı bir ordinaldir; bu, elemanın belirlediği dilimdir (@prop:wo-ordinal-elements). Ordinaller $\in$ ile doğrusal sıralanır ve bu sıralama öz kapsama bağıntısıdır (@prop:wo-ordinal-trichotomy). Ordinallerin boş olmayan her kümesinin bir en küçük elemanı, ordinallerin her kümesinin de birleşimi olan bir supremumu vardır (@prop:wo-sup).
 - Değiştirme gereğince her iyi sıralama tek bir ordinale izomorftur. Bu ordinal onun sıra tipidir (@thm:wo-ordinal-type, @def:wo-order-type).
 - $\alpha$'nın ardılı $\alpha \cup \{\alpha\}$ kümesidir (@def:wo-successor). Her ordinal $0$, bir ardıl ordinal ya da bir limit ordinaldir (@def:wo-limit, @prop:wo-three-kinds). En küçük limit ordinal $\omega$'dır.
 - Bütün ordinallerin kümesi yoktur (@thm:wo-burali-forti) ve bir ordinaller sınıfı ancak ve ancak sınırlı olduğunda bir kümedir (@prop:wo-bounded).

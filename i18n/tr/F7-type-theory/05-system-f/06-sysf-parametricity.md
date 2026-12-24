@@ -1,7 +1,7 @@
 ---
 title: "Parametriklik"
 source: content/F7-type-theory/05-system-f/06-sysf-parametricity.md
-source_hash: "db24aabe"
+source_hash: "7bdd2ff4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Her madde $A$ üzerinde tümevarımla yapılır.
 
 $\operatorname{FTV}(M) \subseteq \operatorname{dom}(\rho)$ olan bir $M$ terimi için $\rho_1 M$ ve $\rho_2 M$, $M$'nin tiplerindeki her serbest $X$ yerine sırasıyla $\rho_1 X$ ve $\rho_2 X$ konmuş hâli olsun.
 
-::: theorem thm:sysf-abstraction (Soyutlama teoremi)
+::: theorem thm:sysf-abstraction (Soyutlama teoremi) {lean="none: the proof by induction on the typing, with closed substitutions of types and terms, is long"}
 $x_1 : C_1, \dots, x_k : C_k \vdash M : A$ olsun, $\rho$ da tanım kümesi $M$, $A$ ve $C_i$'lerin serbest tip değişkenlerini içeren bir ortam olsun ve her $i$ için $(a_i, b_i) \in [\![C_i]\!]\rho$ olsun. $\vec{x} := \vec{a}$, her $x_i$ yerine $a_i$ konan yerine koymayı göstersin ve $M_1 = (\rho_1 M)[\vec{x} := \vec{a}]$, $M_2 = (\rho_2 M)[\vec{x} := \vec{b}]$ olsun. O zaman $(M_1, M_2) \in [\![A]\!]\rho$ olur. Özel olarak, kapalı bir $A$ tipinin her kapalı $M$ terimi için $(M, M) \in [\![A]\!]$ olur.
 :::
 
@@ -68,7 +68,7 @@ Teorem, F sisteminin her teriminin kendisiyle ilişkili olduğunu söyler: buna 
 
 Soyutlama teoremi, kapalı bir terim hakkında, terime bakmadan, tipinden olgular verir. Wadler bunlara **bedava teorem** (free theorem) adını verdi [@wadler1989b].
 
-::: theorem thm:sysf-identity (Birim fonksiyon)
+::: theorem thm:sysf-identity (Birim fonksiyon) {lean="none: the proof needs the abstraction theorem, which is not yet in Lean"}
 $\vdash M : \forall X.X \to X$ ise, her $B$ kapalı tipi ve $B$ tipinin her kapalı $b$ terimi için $M\,[B]\,b =_\beta b$ olur.
 :::
 
@@ -80,7 +80,7 @@ Bölüm 6'daki normalleşme ile, @prop:sysf-booleans önermesindeki gibi, normal
 
 $\forall X.\mathrm{List}\,X \to \mathrm{List}\,X$ tipindeki bir $r$ terimi, listeleri elemanlarına bakmadan yeniden düzenler: elemanları atabilir, kopyalayabilir ya da sırasını değiştirebilir, ama bunu her tipte aynı biçimde yapar. Bu yüzden $\mathrm{map}$ ile değişmelidir. $B$ tipinin kapalı $b_1, \dots, b_n$ terimleri için standart liste $[b_1, \dots, b_n]_B$, $\mathrm{cons}\,[B]\,b_1\,(\cdots (\mathrm{cons}\,[B]\,b_n\,(\mathrm{nil}\,[B])) \cdots)$ terimidir.
 
-::: proposition prop:sysf-map (Listelerin bedava teoremi)
+::: proposition prop:sysf-map (Listelerin bedava teoremi) {lean="none: the proof needs the abstraction theorem, which is not yet in Lean"}
 $\vdash r : \forall X.\mathrm{List}\,X \to \mathrm{List}\,X$ olsun, $f$, $B \to C$ tipinin kapalı bir terimi olsun ve $l = [b_1, \dots, b_n]_B$, $l' = [f\,b_1, \dots, f\,b_n]_C$ olsun. O zaman
 $$ \mathrm{map}\,[B]\,[C]\,f\,(r\,[B]\,l) =_\beta r\,[C]\,l'\,[\mathrm{List}\,C]\,(\mathrm{cons}\,[C])\,(\mathrm{nil}\,[C]). $$
 :::

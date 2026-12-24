@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/D12-algorithms/04-data-structures/solutions.md
-source_hash: "82fa4a7d"
+source_hash: "efa12027"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -95,7 +95,7 @@ Bir nil yaprak $x$ için $\mathrm{bh}(x) = 0$ ve $0 = 2^0 - 1$ iç düğüm vard
 :::
 
 ::: solution exr:dst-ax-mod-p
-$p = 5$, $m = 3$, $x = 1$ ve $y = 4$ alın. $a = 1$ için değerler $1 \bmod 3 = 1$ ve $4 \bmod 3 = 1$'dir. $a = 4$ için $4 \bmod 3 = 1$ ve $16 \bmod 5 = 1$ olur. $a = 2$ ve $a = 3$ için farklıdırlar. Yani olasılık $2/4 = 1/2 > 1/3$'tür. Genel olarak $r = ax \bmod p$, $s = ay \bmod p$ ve $d = a(x - y) \bmod p$ olsun. $a$, $1, \dots, p - 1$ değerlerini alırken $d$ de aynı değerleri alır. Şimdi $r - s$, $d$ ya da $d - p$'dir, bu yüzden bir çakışma için $d \equiv 0$ ya da $d \equiv p \pmod m$ olmalıdır. Bunların her biri en çok $(p - 1)/m$ tane $d$ değeri için geçerlidir, bu yüzden olasılık en çok $2/m$'dir.
+$p = 5$, $m = 3$, $x = 1$ ve $y = 4$ alın. $a = 1$ için değerler $1 \bmod 3 = 1$ ve $4 \bmod 3 = 1$'dir. $a = 4$ için $4 \bmod 3 = 1$ ve $(16 \bmod 5) \bmod 3 = 1$ olur. $a = 2$ ve $a = 3$ için farklıdırlar. Yani olasılık $2/4 = 1/2 > 1/3$'tür. Genel olarak $r = ax \bmod p$, $s = ay \bmod p$ ve $d = a(x - y) \bmod p$ olsun. $a$, $1, \dots, p - 1$ değerlerini alırken $d$ de aynı değerleri alır. Şimdi $r - s$, $d$ ya da $d - p$'dir, bu yüzden bir çakışma için $d \equiv 0$ ya da $d \equiv p \pmod m$ olmalıdır. Bunların her biri en çok $(p - 1)/m$ tane $d$ değeri için geçerlidir, bu yüzden olasılık en çok $2/m$'dir.
 :::
 
 ::: solution exr:dst-longest-chain

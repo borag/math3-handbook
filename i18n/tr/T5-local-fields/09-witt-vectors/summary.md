@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/T5-local-fields/09-witt-vectors/summary.md
-source_hash: "bbf858fe"
+source_hash: "f61e0ebc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,15 +20,15 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $w_n$ | n-inci Witt polinomu ve bir Witt vektörünün n-inci hayalet bileşeni | @sec:lwit-polynomials |
-| $S_n$ | bir toplamın n-inci bileşeninin polinomu | @sec:lwit-polynomials |
-| $P_n$ | bir çarpımın n-inci bileşeninin polinomu | @sec:lwit-polynomials |
-| $I_n$ | toplamaya göre tersin n-inci bileşeninin polinomu | @sec:lwit-polynomials |
-| $W(A)$ | A halkası üzerindeki Witt vektörlerinin halkası | @sec:lwit-ring |
-| $W_n(A)$ | uzunluğu n olan kesilmiş Witt vektörlerinin halkası | @sec:lwit-ring |
+| $w_n$ | $n$-inci Witt polinomu ve bir Witt vektörünün $n$-inci hayalet bileşeni | @sec:lwit-polynomials |
+| $S_n$ | bir toplamın $n$-inci bileşeninin polinomu | @sec:lwit-polynomials |
+| $P_n$ | bir çarpımın $n$-inci bileşeninin polinomu | @sec:lwit-polynomials |
+| $I_n$ | toplamaya göre tersin $n$-inci bileşeninin polinomu | @sec:lwit-polynomials |
+| $W(A)$ | $A$ halkası üzerindeki Witt vektörlerinin halkası | @sec:lwit-ring |
+| $W_n(A)$ | uzunluğu $n$ olan kesilmiş Witt vektörlerinin halkası | @sec:lwit-ring |
 | $V$ | Verschiebung, bileşenlerin sağa kaydırılması | @sec:lwit-frobenius |
 | $F$ | Witt vektörleri halkasının Frobenius'u | @sec:lwit-frobenius |
-| $[a]$ | bileşenleri a, 0, 0 ve böyle devam eden Witt vektörü | @sec:lwit-frobenius |
-| $\wp$ | y'yi F(y) - y'ye götüren dönüşüm | @sec:lwit-artin-schreier |
-| $\theta$ | Fontaine'in, W(R)'den p-adik karmaşık sayıların değerleme halkasına giden dönüşümü | @sec:lwit-view |
-| $K^\flat$ | perfektoid bir K cisminin eğmesi | @sec:lwit-view |
+| $[a]$ | bileşenleri $a$, 0, 0 ve böyle devam eden Witt vektörü | @sec:lwit-frobenius |
+| $\wp$ | Witt vektörleri üzerinde $y \mapsto F(y) - y$ dönüşümü | @sec:lwit-artin-schreier |
+| $\theta$ | Fontaine'in, $W(R)$'den $\mathbb{C}_p$'nin değerleme halkasına giden dönüşümü | @sec:lwit-view |
+| $K^\flat$ | perfektoid bir $K$ cisminin eğmesi | @sec:lwit-view |

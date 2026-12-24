@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N7-functional-analysis/03-bounded-operators/summary.md
-source_hash: "71b77f7e"
+source_hash: "425b65bd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,13 +18,13 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $B(X, Y)$ | X'ten Y'ye sınırlı doğrusal dönüşümlerin operatör normlu uzayı; B(X) = B(X, X) | @sec:bop-examples |
-| $T_k$ | çekirdeği k olan integral operatörü | @sec:bop-examples |
-| $V$ | Volterra operatörü, Vf(x) = f'nin 0'dan x'e integrali | @sec:bop-examples |
-| $K$ | L^2[0, 1] üzerinde telin operatörü, çekirdeği min(x, y) - xy | @sec:bop-examples |
+| $B(X, Y)$ | $X$'ten $Y$'ye sınırlı doğrusal dönüşümlerin operatör normlu uzayı; $B(X) = B(X, X)$ | @sec:bop-examples |
+| $T_k$ | çekirdeği $k$ olan integral operatörü | @sec:bop-examples |
+| $V$ | Volterra operatörü, $V f(x)$, $f$'nin 0'dan $x$'e integralidir | @sec:bop-examples |
+| $K$ | $L^2[0, 1]$ üzerinde telin operatörü, çekirdeği $\min(x, y) - xy$ | @sec:bop-examples |
 | $S$ | bir dizi uzayı üzerinde sağa kaydırma | @sec:bop-examples |
-| $S^*$ | bir dizi uzayı üzerinde sola kaydırma, S sağa kaydırmasının eşlenik operatörü | @sec:bop-examples |
-| $M_g$ | L^2[0, 1] üzerinde f ↦ gf çarpma operatörü; M, g(x) = x için M_g'dir | @sec:bop-examples |
-| $X^*$ | bir X normlu uzayının duali, X üzerindeki sınırlı doğrusal fonksiyonellerin uzayı | @sec:bop-dual |
-| $\varphi_b$ | bir dizi uzayı üzerinde x ↦ b_k x_k'lerin toplamı fonksiyoneli | @sec:bop-dual |
-| $X \cong Y$ | X ve Y izometrik izomorftur | @sec:bop-isometry |
+| $S^*$ | bir dizi uzayı üzerinde sola kaydırma, $S$ sağa kaydırmasının eşlenik operatörü | @sec:bop-examples |
+| $M_g$ | $L^2[0, 1]$ üzerinde $f \mapsto gf$ çarpma operatörü; $M$, $g(x) = x$ için $M_g$'dir | @sec:bop-examples |
+| $X^*$ | bir $X$ normlu uzayının duali, $X$ üzerindeki sınırlı doğrusal fonksiyonellerin uzayı | @sec:bop-dual |
+| $\varphi_b$ | bir dizi uzayı üzerinde $x \mapsto \sum_k b_k x_k$ fonksiyoneli | @sec:bop-dual |
+| $X \cong Y$ | $X$ ve $Y$ izometrik izomorftur | @sec:bop-isometry |

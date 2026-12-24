@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/T5-local-fields/00-front/01-t5-how-to-use.md
-source_hash: "f4e38597"
+source_hash: "1f824e04"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

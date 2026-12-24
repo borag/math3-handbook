@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N1-calculus/16-elementary-functions/summary.md
-source_hash: "b52119f8"
+source_hash: "c3e34e59"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,13 +21,13 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\exp x$ | üstel fonksiyon, x^n/n! serisinin toplamı | @sec:elem-exp |
+| $\exp x$ | üstel fonksiyon, $x^n/n!$ serisinin toplamı | @sec:elem-exp |
 | $\ln x$ | doğal logaritma, exp fonksiyonunun tersi | @sec:elem-log |
-| $a^x$ | gerçek üslü kuvvet exp(x ln a), a > 0 ve gerçek x için | @sec:elem-powers |
+| $a^x$ | gerçek üslü kuvvet $\exp(x \ln a)$, $a > 0$ ve gerçek $x$ için | @sec:elem-powers |
 | $\sin x$ | sinüs, kuvvet serisinin toplamı | @sec:elem-sin-cos |
 | $\cos x$ | kosinüs, kuvvet serisinin toplamı | @sec:elem-sin-cos |
-| $\pi$ | pi sayısı, cos fonksiyonunun en küçük pozitif sıfırının iki katı, yaklaşık 3.14159 | @sec:elem-pi |
-| $\tan x$ | tanjant, sin x / cos x | @sec:elem-tan-arctan |
-| $\arctan x$ | arktanjant, tan fonksiyonunun (-pi/2, pi/2) üzerindeki tersi | @sec:elem-tan-arctan |
-| $\sinh x$ | hiperbolik sinüs, (e^x - e^-x)/2 | @sec:elem-hyperbolic |
-| $\cosh x$ | hiperbolik kosinüs, (e^x + e^-x)/2 | @sec:elem-hyperbolic |
+| $\pi$ | $\pi$ sayısı, $\cos$ fonksiyonunun en küçük pozitif sıfırının iki katı, yaklaşık 3.14159 | @sec:elem-pi |
+| $\tan x$ | tanjant, $\sin x/\cos x$ | @sec:elem-tan-arctan |
+| $\arctan x$ | arktanjant, $\tan$ fonksiyonunun $(-\pi/2, \pi/2)$ üzerindeki tersi | @sec:elem-tan-arctan |
+| $\sinh x$ | hiperbolik sinüs, $(e^x - e^{-x})/2$ | @sec:elem-hyperbolic |
+| $\cosh x$ | hiperbolik kosinüs, $(e^x + e^{-x})/2$ | @sec:elem-hyperbolic |

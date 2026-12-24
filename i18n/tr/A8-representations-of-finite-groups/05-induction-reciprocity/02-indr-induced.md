@@ -1,7 +1,7 @@
 ---
 title: "İndüklenmiş temsiller"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/02-indr-induced.md
-source_hash: "18715028"
+source_hash: "333267a2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $$ \operatorname{Ind}_H^G \psi(g) = \frac{1}{|H|}\sum_{x \in G}\psi^{\circ}(x^{-
 $\psi$, $H$'nin bir karakteri ise $\operatorname{Ind}_H^G\psi$'ye **indüklenmiş karakter** (induced character) denir.
 :::
 
-::: theorem thm:indr-induced-character (İndüklenmiş bir temsilin karakteri)
+::: theorem thm:indr-induced-character (İndüklenmiş bir temsilin karakteri) {lean="none: Mathlib has induced representations but not the formula for their characters, and the proof is left to a later pass"}
 $W$, $H$'nin karakteri $\psi$ olan bir temsili olsun.
 
 1. $\operatorname{Ind}_H^G W$ temsilinin karakteri $\operatorname{Ind}_H^G \psi$'dir.
@@ -99,7 +99,7 @@ Burada `in[x]`, $x \in G$'nin $H$ içindeki indisidir; $x \notin H$ ise $-1$'dir
 
 ## Adım adım indüksiyon
 
-::: proposition prop:indr-transitivity (Adım adım indüksiyon)
+::: proposition prop:indr-transitivity (Adım adım indüksiyon) {lean="none: Mathlib has induced representations but not the formula for their characters, and the proof is left to a later pass"}
 $K \le H \le G$ olsun ve $\varphi$, $K$ üzerinde bir sınıf fonksiyonu olsun. O zaman $\operatorname{Ind}_H^G\operatorname{Ind}_K^H\varphi = \operatorname{Ind}_K^G\varphi$ olur.
 :::
 
@@ -115,7 +115,7 @@ Modüller de uyuşur: $\mathbb{C}[G] \otimes_{\mathbb{C}[H]}(\mathbb{C}[H] \otim
 
 ## Aşikâr karakter
 
-::: proposition prop:indr-induced-perm (Aşikâr karakteri indükleme)
+::: proposition prop:indr-induced-perm (Aşikâr karakteri indükleme) {lean="none: Mathlib has induced representations but not the formula for their characters, and the proof is left to a later pass"}
 $\operatorname{Ind}_H^G 1$ temsili, $G$'nin, sol yan kümelerin $G/H$ kümesi üzerindeki permütasyon temsilidir. Karakterinin $g$'deki değeri $|\{xH : gxH = xH\}|$, yani $g$'nin sabit bıraktığı yan kümelerin sayısıdır.
 :::
 

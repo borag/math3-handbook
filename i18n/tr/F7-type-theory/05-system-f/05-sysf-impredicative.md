@@ -1,7 +1,7 @@
 ---
 title: "Impredikatiflik"
 source: content/F7-type-theory/05-system-f/05-sysf-impredicative.md
-source_hash: "97b71dcb"
+source_hash: "4ddc952c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bir tanım, tanımladığı nesneyi içeren bir topluluk üzerinde niceleme yap�
 
 Basit tipli λ-hesabında bir tip bir küme olarak okunabilir: bir atom herhangi bir küme, $A \to B$ ise $A$'nın kümesinden $B$'nin kümesine giden bütün fonksiyonların kümesi olur. O zaman bir terim bir fonksiyondur ve β-eşit terimler aynı fonksiyondur. F sistemi için bu okuma başarısız olur.
 
-::: theorem thm:sysf-reynolds (Reynolds)
+::: theorem thm:sysf-reynolds (Reynolds) {lean="none: the statement is about models of System F in classical set theory, which are not defined in Lean"}
 Klasik küme teorisinde bir F sistemi modeli, serbest değişkenler kümelere ve elemanlara gönderildiğinde her tipe bir küme ve her terime bu kümenin bir elemanını versin. Modelin şu özellikleri olsun:
 1. bir tip değişkeni, gönderildiği kümeyi verir ve $A \to B$, $A$'nın kümesinden $B$'nin kümesine giden bütün fonksiyonların kümesini verir;
 2. $\forall X.A$'nın kümesinin bir elemanı, $X$'in gönderildiği her küme için $A$'nın kümesinin bir elemanını verir ve bunlarla belirlenir;

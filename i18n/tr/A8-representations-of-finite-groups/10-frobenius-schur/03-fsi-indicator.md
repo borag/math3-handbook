@@ -1,7 +1,7 @@
 ---
 title: "Frobenius-Schur göstergesi"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/03-fsi-indicator.md
-source_hash: "d64c871c"
+source_hash: "7314c4c6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ \nu(\chi) = \frac{1}{|G|}\sum_{g \in G}\chi(g^2). $$
 
 Sınıflar $C_1, \dots, C_r$ ve $g_t \in C_t$ olmak üzere $\nu(\chi) = \frac{1}{|G|}\sum_t |C_t|\,\chi(g_t^2)$'dir ve $\chi(g_t^2)$, $g_t^2$'nin sınıfının sütunundaki elemandır.
 
-::: theorem thm:fsi-indicator (Gösterge tipi verir)
+::: theorem thm:fsi-indicator (Gösterge tipi verir) {lean="none: the proof needs the invariant bilinear forms on an irreducible representation and Schur's lemma for them, which is long and left to a later pass"}
 $\chi$, $G$'nin bir indirgenemez karakteri olsun. O zaman
 $$ \nu(\chi) = \begin{cases} 1 & \text{eğer } \chi \text{ gerçek tipliyse,} \\ 0 & \text{eğer } \chi \text{ karmaşık tipliyse,} \\ -1 & \text{eğer } \chi \text{ kuaterniyonik tipliyse.} \end{cases} $$
 :::
@@ -30,7 +30,7 @@ $$ a - b = \frac{1}{|G|}\sum_{g \in G}\bigl(\chi_{S^2 V}(g) - \chi_{\Lambda^2 V}
 @prop:fsi-form-type gereğince $(a, b)$ ikilisi $(0, 0)$, $(1, 0)$ ya da $(0, 1)$'dir. @prop:fsi-self-dual gereğince ikili ancak ve ancak $\chi$ karmaşık tipliyse $(0, 0)$'dır. @thm:fsi-real-realizable gereğince gerçek tip için $(1, 0)$, kuaterniyonik tip için $(0, 1)$'dir.
 :::
 
-@fig:fsi-types üç durumu yan yana koyar. Kuaterniyonik tipli bir temsil $\mathbb{H}$ üzerinde bir modüldür, dolayısıyla derecesi çift sayıdır (@exr:fsi-quaternionic-even). Demek ki derecesi tek sayı olan gerçek değerli bir karakter gerçek tiplidir.
+@fig:fsi-types üç durumu yan yana koyar. Kuaterniyonik tipli bir temsil $\mathbb{H}$ üzerinde bir modüldür, dolayısıyla derecesi çift sayıdır (@exr:fsi-quaternionic-even). Demek ki derecesi tek sayı olan gerçek değerli indirgenemez bir karakter gerçek tiplidir.
 
 ::: figure fig:fsi-types {fig=a8-fsi-types width=0.95}
 $D_4$, $C_3$ ve $Q_8$'den örneklerle üç tip. Gerçek: $\nu = 1$ ve simetrik bir form. Karmaşık: $\nu = 0$ ve form yok. Kuaterniyonik: $\nu = -1$, alterne bir form ve $\mathbb{H}$'nin bir etkisi.
@@ -62,9 +62,9 @@ Değerler, @alg:ctab-dixon algoritmasındaki gibi, $\mathbb{Q}(\zeta_e)$'nin kes
 
 $S_3$ için $1$, $(1\ 2)$ ve $(1\ 2\ 3)$'ün sınıflarının büyüklükleri $1$, $3$, $2$'dir ve kareler $1$, $1$ ve $(1\ 2\ 3)$'ün sınıflarındadır. Demek ki
 $$ \nu(\chi) = \tfrac{1}{6}\bigl(4\chi(1) + 2\chi((1\ 2\ 3))\bigr) , $$
-ve bu, üç karakterin her biri için $1$'dir. $D_4$ için $1$, $r^2$, $r$, $s$, $rs$'nin kareleri $1$, $1$, $r^2$, $1$, $1$'dir. Demek ki $\nu(\chi) = \frac{1}{8}(6\chi(1) + 2\chi(r^2))$'dir ve $D_4$'ün her karakteri için $\nu = 1$ olur. $Q_8$ için $1$, $-1$, $i$, $j$, $k$'nin kareleri $1$, $1$, $-1$, $-1$, $-1$'dir. Demek ki $\nu(\chi) = \frac{1}{8}(2\chi(1) + 6\chi(-1))$ olur. Bu, dört doğrusal karakter için $1$, $\psi$ için $\frac{1}{8}(4 - 12) = -1$'dir.
+ve bu, üç indirgenemez karakterin her biri için $1$'dir. $D_4$ için $1$, $r^2$, $r$, $s$, $rs$'nin kareleri $1$, $1$, $r^2$, $1$, $1$'dir. Demek ki $\nu(\chi) = \frac{1}{8}(6\chi(1) + 2\chi(r^2))$'dir ve $D_4$'ün her indirgenemez karakteri için $\nu = 1$ olur. $Q_8$ için $1$, $-1$, $i$, $j$, $k$'nin kareleri $1$, $1$, $-1$, $-1$, $-1$'dir. Demek ki $\nu(\chi) = \frac{1}{8}(2\chi(1) + 6\chi(-1))$ olur. Bu, dört doğrusal karakter için $1$, $\psi$ için $\frac{1}{8}(4 - 12) = -1$'dir.
 
-$A_4$ için (@sec:ctab-small) $(1\ 2)(3\ 4)$'ün karesi $1$, $(1\ 2\ 3)$'ün karesi $(1\ 3\ 2)$'dir. Demek ki $\nu(\chi) = \frac{1}{12}(4\chi(1) + 4\chi((1\ 2\ 3)) + 4\chi((1\ 3\ 2)))$ olur. Bu, $1 + \omega + \omega^2 = 0$ olduğundan, $1$, $\chi_2$, $\chi_3$ ve $\psi$ karakterleri için $1$, $0$, $0$, $1$ verir. $A_5$'in her karakteri için $\nu = 1$'dir (@exr:fsi-a5). @fig:fsi-indicator-tables beş tabloyu $\nu$ sütunuyla birlikte gösterir.
+$A_4$ için (@sec:ctab-small) $(1\ 2)(3\ 4)$'ün karesi $1$, $(1\ 2\ 3)$'ün karesi $(1\ 3\ 2)$'dir. Demek ki $\nu(\chi) = \frac{1}{12}(4\chi(1) + 4\chi((1\ 2\ 3)) + 4\chi((1\ 3\ 2)))$ olur. Bu, $1 + \omega + \omega^2 = 0$ olduğundan, $1$, $\chi_2$, $\chi_3$ ve $\psi$ karakterleri için $1$, $0$, $0$, $1$ verir. $A_5$'in her indirgenemez karakteri için $\nu = 1$'dir (@exr:fsi-a5). @fig:fsi-indicator-tables beş tabloyu $\nu$ sütunuyla birlikte gösterir.
 
 ::: figure fig:fsi-indicator-tables {fig=a8-fsi-indicator-tables width=0.95}
 $S_3$, $D_4$, $Q_8$, $A_4$ ve $A_5$'in tabloları; sınıfların altında kare alma dönüşümü, sağda $\nu$ vardır. Burada $\varphi = (1 + \sqrt 5)/2$ ve $\varphi' = 1 - \varphi$'dir.

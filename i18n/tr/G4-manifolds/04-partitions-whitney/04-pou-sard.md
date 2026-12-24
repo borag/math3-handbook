@@ -1,7 +1,7 @@
 ---
 title: Sıfır ölçü ve Sard teoremi
 source: content/G4-manifolds/04-partitions-whitney/04-pou-sard.md
-source_hash: "9a9385ed"
+source_hash: "2c827ac7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Her parça, sıfır ölçülü bir kümenin pürüzsüz bir geçiş dönüşüm�
 
 ## Daha küçük bir manifoldun görüntüsü
 
-::: proposition prop:pou-mini-sard (Düşük boyutlu manifoldların görüntüleri)
+::: proposition prop:pou-mini-sard (Düşük boyutlu manifoldların görüntüleri) {lean="none: this library has sets of measure zero, but not this result"}
 $M$ pürüzsüz bir $m$-manifold, $N$ pürüzsüz bir $n$-manifold olsun, $m < n$ olsun ve $F \colon M \to N$ pürüzsüz olsun. O zaman $F(M)$, $N$ içinde sıfır ölçülüdür.
 :::
 
@@ -70,7 +70,7 @@ $K \subseteq \mathbb{R} \times \mathbb{R}^{n-1}$ kompakt olsun ve her $K_t = \{ 
 $K \subseteq [a, b] \times \mathbb{R}^{n-1}$ ve $\varepsilon > 0$ olsun. Her $K_t$ dilimi kompakttır, bu yüzden toplam hacmi $\varepsilon$'dan küçük sonlu sayıda açık küple örtülür; bunların birleşimine $O_t$ deyin. Kompakt $K$ kümesi, kapalı $\{ t \} \times (\mathbb{R}^{n-1} \setminus O_t)$ kümesiyle kesişmez, bu yüzden ona pozitif uzaklıktadır. Dolayısıyla $K \cap (I_t \times \mathbb{R}^{n-1}) \subseteq I_t \times O_t$ olacak biçimde $t$'yi içeren bir $I_t$ açık aralığı vardır. Sonlu sayıda $I_t$, $[a, b]$ aralığını örter ve $[a, b]$ içindeki her nokta en çok ikisinde kalana dek aralıkları atabiliriz. Her birinin uzunluğu en çok $1$ ise toplam uzunlukları en çok $2(b - a + 2)$ olur. $I_t \times O_t$ kutuları $K$'yı örter ve toplam hacimleri $2(b - a + 2)\varepsilon$'dan küçüktür.
 :::
 
-::: theorem thm:pou-sard (Sard teoremi)
+::: theorem thm:pou-sard (Sard teoremi) {lean="none: Mathlib has Sard's theorem only for maps of a vector space to itself"}
 $M$ ve $N$ pürüzsüz manifoldlar olsun ve $F \colon M \to N$ pürüzsüz olsun. O zaman $F$'nin kritik değerlerinin kümesi $N$ içinde sıfır ölçülüdür.
 :::
 

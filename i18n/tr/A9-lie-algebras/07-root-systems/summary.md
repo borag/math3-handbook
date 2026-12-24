@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A9-lie-algebras/07-root-systems/summary.md
-source_hash: "d1a37028"
+source_hash: "d3cce3e3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,17 +21,17 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\langle v, \alpha \rangle$ | v'ye göre doğrusal olan 2(v, alpha)/(alpha, alpha) sayısı | @sec:rsys-axioms |
-| $s_\alpha$ | alpha'ya ortogonal hiperdüzleme göre yansıma | @sec:rsys-axioms |
-| $\Phi$ | E Öklid uzayında bir kök sistemi | @sec:rsys-axioms |
-| $\alpha^\vee$ | bir alpha kökünün 2 alpha/(alpha, alpha) eş kökü | @sec:rsys-axioms |
+| $\langle v, \alpha \rangle$ | $v$'ye göre doğrusal olan $2(v, \alpha)/(\alpha, \alpha)$ sayısı | @sec:rsys-axioms |
+| $s_\alpha$ | $\alpha$'ya ortogonal hiperdüzleme göre yansıma | @sec:rsys-axioms |
+| $\Phi$ | $E$ Öklid uzayında bir kök sistemi | @sec:rsys-axioms |
+| $\alpha^\vee$ | bir $\alpha$ kökünün $2 \alpha/(\alpha, \alpha)$ eş kökü | @sec:rsys-axioms |
 | $\Phi^\vee$ | dual kök sistemi, eş köklerin kümesi | @sec:rsys-axioms |
 | $\Delta$ | bir kök sisteminin bir tabanı | @sec:rsys-bases |
 | $\Phi^+$ | bir taban için pozitif köklerin kümesi | @sec:rsys-bases |
 | $\Phi^-$ | bir taban için negatif köklerin kümesi | @sec:rsys-bases |
-| $P_\alpha$ | bir alpha köküne ortogonal hiperdüzlem | @sec:rsys-chambers |
+| $P_\alpha$ | bir $\alpha$ köküne ortogonal hiperdüzlem | @sec:rsys-chambers |
 | $C(\Delta)$ | bir tabanın temel odası | @sec:rsys-chambers |
-| $\operatorname{ht}(\beta)$ | bir beta kökünün yüksekliği, katsayılarının toplamı | @sec:rsys-heights |
+| $\operatorname{ht}(\beta)$ | bir $\beta$ kökünün yüksekliği, katsayılarının toplamı | @sec:rsys-heights |
 | $Q$ | kök kafesi | @sec:rsys-heights |
 | $G_2$ | rankı 2 olan, 12 köklü kök sistemi | @sec:rsys-rank-two |
-| $A_n$, $B_n$, $C_n$, $D_n$ | rankı n olan klasik kök sistemleri | @sec:rsys-classical |
+| $A_n$, $B_n$, $C_n$, $D_n$ | rankı $n$ olan klasik kök sistemleri | @sec:rsys-classical |

@@ -1,7 +1,7 @@
 ---
 title: "Normalleşme ve kanoniklik"
 source: content/F7-type-theory/13-strength/02-tstr-canonicity.md
-source_hash: "e3ca103e"
+source_hash: "f96a2935"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Her kapalı $t : \mathrm{Nat}$ terimi bir $\underline{k}$ sayı terimine tanıms
 
 Kanoniklik varsa $f : \mathrm{Nat} \to \mathrm{Nat}$ fonksiyonu bir programdır: indirgeme, $f\,\underline{k}$ teriminin sayı terimini bulur.
 
-::: theorem thm:tstr-canonicity (Bölüm 9'daki hesabın kanonikliği)
+::: theorem thm:tstr-canonicity (Bölüm 9'daki hesabın kanonikliği) {lean="none: the proof needs the strong normalization of the calculus, which is not yet in Lean"}
 @thm:cic-sn teoremindeki hesapta, ortamda hiçbir aksiyom yokken, her kapalı $t : \mathrm{Nat}$ terimi tek bir sayı terimine tanımsal olarak eşittir.
 :::
 
@@ -39,7 +39,7 @@ Aynı ispat, Bölüm 3'te basit tipli hesap için bulunan kapalı ispat özellik
 
 Lean çekirdeğine üç aksiyom ekler: `propext`, `Quot.sound` ve `Classical.choice` (@sec:lkern-axioms). Bir aksiyom, hiçbir indirgeme kuralı olmayan bir sabittir. Bu yüzden yukarıdaki ispat bir adımda bozulur: baş $h$ bir aksiyom olabilir. Başında aksiyom bulunan bir terim normaldir ve şekil lemması onun için geçerli değildir.
 
-::: proposition prop:tstr-choice-breaks-canonicity (Lean'in aksiyomları kanonikliği bozar)
+::: proposition prop:tstr-choice-breaks-canonicity (Lean'in aksiyomları kanonikliği bozar) {lean="none: the statement is about the definitional equality that Lean checks, which a statement in Lean cannot express"}
 Lean'de, aksiyomlarıyla birlikte, `Nat` tipindeki şu kapalı terimler bir sayı terimine tanımsal olarak eşit değildir:
 
 1. `Classical.choice ⟨0⟩`, burada `⟨0⟩ : Nonempty Nat`;

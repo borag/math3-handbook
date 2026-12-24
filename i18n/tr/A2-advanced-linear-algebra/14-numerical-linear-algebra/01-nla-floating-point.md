@@ -1,7 +1,7 @@
 ---
 title: Kayan noktalı sayılar
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/01-nla-floating-point.md
-source_hash: "4a36fb54"
+source_hash: "d8b23d8d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ $$ \hat{s} = \sum_{i = 1}^{n} x_i y_i (1 + \theta_i) , \quad \lvert \theta_i \rv
 $x_i y_i$ çarpımı bir kez yuvarlanır. Onu ilk içeren kısmi toplam, ondan sonraki her toplamada bir kez olmak üzere en çok $n - 1$ kez daha yuvarlanır. Böylece $x_i y_i$, $\hat{s}$ içine en çok $n$ tane $1 + \delta$ çarpanıyla çarpılmış olarak ulaşır ve @lem:nla-gamma gereğince $\lvert \theta_i \rvert \le \gamma_n$ olur. $\lvert \hat{s} - s \rvert$ üzerindeki sınır üçgen eşitsizliğinden çıkar.
 :::
 
-@eq:nla-dot eşitliğini iki biçimde okuyun. İleri sınır olarak okunduğunda, terimler birbirini götürmediğinde, yani $\sum \lvert x_i y_i \rvert$ toplamı $\lvert s \rvert$ değerinden çok büyük olmadığında $\hat{s}$ değerinin $s$ değerine yakın olduğunu söyler. Terimler birbirini götürürse $\hat{s}$ değerinin bağıl hatası büyük olabilir. İkinci okuma daha iyidir. $\hat{y}_i = y_i (1 + \theta_i)$ olsun. O zaman tam olarak $\hat{s} = x^{\mathsf T} \hat{y}$ olur: hesaplanan değer, $x$ ile, her elemanı $y$'nin elemanından bağıl olarak $\gamma_n$ kadar farklı olan bir $\hat{y}$ vektörünün kesin iç çarpımıdır. Sıradaki kısım bu ikinci okumayı bir tanıma dönüştürür.
+@eq:nla-dot eşitliğini iki biçimde okuyun. İleri sınır olarak okunduğunda, terimler birbirini götürmediğinde, yani $\sum \lvert x_i y_i \rvert$ toplamı $\lvert s \rvert$ değerinden çok büyük olmadığında $\hat{s}$ değerinin $s$ değerine yakın olduğunu söyler. Terimler birbirini götürürse $\hat{s}$ değerinin bağıl hatası büyük olabilir. İkinci okuma daha iyidir. $\hat{y}_i = y_i (1 + \theta_i)$ olsun. O zaman tam olarak $\hat{s} = x^{\mathsf T} \hat{y}$ olur: hesaplanan değer, $x$ ile, her elemanı $y$'nin elemanından bağıl olarak en çok $\gamma_n$ kadar farklı olan bir $\hat{y}$ vektörünün kesin iç çarpımıdır. Sıradaki kısım bu ikinci okumayı bir tanıma dönüştürür.
 
 $Av$ ve $AB$ çarpımları iç çarpımlardan oluşur, bu yüzden aynı sınır her eleman için geçerlidir. Özellikle $\lvert \operatorname{fl}(Av) - Av \rvert \le \gamma_n \lvert A \rvert \lvert v \rvert$ olur. Burada $\lvert A \rvert$, elemanlarının mutlak değerlerinden oluşan matristir ve eşitsizlik eleman eleman geçerlidir.
 

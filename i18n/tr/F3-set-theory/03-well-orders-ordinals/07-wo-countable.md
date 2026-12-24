@@ -1,7 +1,7 @@
 ---
 title: Sayılabilir ordinaller
 source: content/F3-set-theory/03-well-orders-ordinals/07-wo-countable.md
-source_hash: "43aa0dd3"
+source_hash: "1ba080b4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ O zaman $f(a_n)$, $L$'nin her elemanının üstünde ve $U$'nun her elemanının
 ::: lean thm:wo-countable-in-q
 :::
 
-İspat, $\mathbb{Q}$'nun yalnızca tek bir özelliğini kullanır: iki rasyonel sayının arasında bir üçüncü vardır ve en küçük ya da en büyük rasyonel sayı yoktur. $A$'nın listesi dışında hiçbir seçim yapmaz, çünkü her değer bir formülle verilir. Bu, Cantor'un ileri geri yönteminin yarısıdır. Bu yöntem, uç noktası olmayan her sayılabilir yoğun doğrusal sıralamanın $\mathbb{Q}$ ile izomorf olduğunu gösterir (@exr:wo-embed-in-q).
+İspat, $\mathbb{Q}$'nun yalnızca tek bir özelliğini kullanır: iki rasyonel sayının arasında bir üçüncü vardır ve en küçük ya da en büyük rasyonel sayı yoktur. $A$'nın listesi dışında hiçbir seçim yapmaz, çünkü her değer bir formülle verilir. Bu, Cantor'un ileri geri yönteminin yarısıdır. Bu yöntem, boş olmayan ve uç noktası bulunmayan her sayılabilir yoğun doğrusal sıralamanın $\mathbb{Q}$ ile izomorf olduğunu gösterir (@exr:wo-embed-in-q).
 
 Karşıt yön kendiliğinden doğrudur: $\mathbb{Q}$ sayılabilir olduğu için onun her alt kümesi de sayılabilirdir. Yani sayılabilir ordinaller, tam olarak $\mathbb{Q}$'nun iyi sıralı alt kümelerinin tipleridir. $\mathbb{Q}$ yerine $\mathbb{R}$ alınınca da aynısı geçerlidir: $\mathbb{R}$ sayılabilir olmadığı hâlde, $\mathbb{R}$'nin iyi sıralı her alt kümesi sayılabilirdir (@exr:wo-real-countable).
 

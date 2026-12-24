@@ -1,7 +1,7 @@
 ---
 title: Burulma, serbest ve devirli
 source: content/A4-rings/09-pid-modules/08-snf-corollaries.md
-source_hash: "7f10ff56"
+source_hash: "212016b7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ $M \cong R^s \oplus R/(d_1) \oplus \dots \oplus R/(d_t)$ olsun, @thm:snf-structu
 ::: proof
 $R^s$'nin standart tabanının görüntüleri ile her $R/(d_i)$ içindeki $1$'in görüntüleri $M$'yi üretir, dolayısıyla $s + t$ eleman yeterlidir.
 
-$t \geq 1$ olsun. O zaman $d_1$ tersinir değildir, bu yüzden indirgenemez bir $p$ çarpanı vardır ve $p$ her $d_i$'yi böler. $pR^s = (p)^s$ olduğundan $R^s / pR^s \cong (R/(p))^s$ olur. Tek bir toplam terimi için, $(d_i) \subseteq (p)$ olduğundan $p(R/(d_i)) = (p)/(d_i)$ olur ve üçüncü izomorfizma teoremi gereğince $(R/(d_i)) / p(R/(d_i)) \cong R/(p)$ bulunur. Böylece $M / pM \cong (R/(p))^{s+t}$ olur; bu, $R/(p)$ cismi üzerinde boyutu $s + t$ olan bir vektör uzayıdır. $m_1, \dots, m_k$ elemanları $M$'yi üretiyorsa sınıfları $M/pM$'yi gerer, dolayısıyla $k \geq s + t$ olur. $t = 0$ ise herhangi bir indirgenemez $p$ alın; aynı sayım $k \geq s$ verir.
+$t \geq 1$ olsun. O zaman $d_1$ tersinir değildir, bu yüzden indirgenemez bir $p$ çarpanı vardır ve $p$ her $d_i$'yi böler. $pR^s = (p)^s$ olduğundan $R^s / pR^s \cong (R/(p))^s$ olur. Tek bir toplam terimi için, $(d_i) \subseteq (p)$ olduğundan $p(R/(d_i)) = (p)/(d_i)$ olur ve üçüncü izomorfizma teoremi gereğince $(R/(d_i)) / p(R/(d_i)) \cong R/(p)$ bulunur. Böylece $M / pM \cong (R/(p))^{s+t}$ olur; bu, $R/(p)$ cismi üzerinde boyutu $s + t$ olan bir vektör uzayıdır. $m_1, \dots, m_k$ elemanları $M$'yi üretiyorsa sınıfları $M/pM$'yi gerer, dolayısıyla $k \geq s + t$ olur. $t = 0$ ise ve $R$ bir cisim değilse herhangi bir indirgenemez $p$ alın; aynı sayım $k \geq s$ verir. $t = 0$ ise ve $R$ bir cisimse, $M \cong R^s$ boyutu $s$ olan bir vektör uzayıdır, dolayısıyla yine $k \geq s$ olur.
 :::
 
 ::: corollary cor:snf-cyclic-test (Bir modül ne zaman devirlidir)

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F2-logic/09-definability-theories/exercises.md
-source_hash: "bf033471"
+source_hash: "985a853e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ $\mathbb{Z} + \mathbb{Z}$, $\{0, 1\} \times \mathbb{Z}$ üzerinde, $i < j$ oldu�
 :::
 
 ::: exercise exr:dfn-finite-structure {level=2}
-$\mathcal{L}$ sonlu bir dil ve $\mathfrak{A}$ sonlu bir yapı olsun. Her $\mathfrak{B}$ yapısı için ancak ve ancak $\mathfrak{B} \cong \mathfrak{A}$ ise $\mathfrak{B}$ yapısı $\sigma$'yı sağlayacak biçimde bir $\sigma$ cümlesi bulun. $\operatorname{Th}(\mathfrak{A})$'nın $A$'nın büyüklüğünde kategorik olduğunu ve elemanter denk olan iki sonlu yapının izomorf olduğunu çıkarın.
+$\mathcal{L}$ sonlu bir dil ve $\mathfrak{A}$ sonlu bir yapı olsun. Her $\mathfrak{B}$ yapısı için ancak ve ancak $\mathfrak{B} \cong \mathfrak{A}$ ise $\mathfrak{B}$ yapısı $\sigma$'yı sağlayacak biçimde bir $\sigma$ cümlesi bulun. $\operatorname{Th}(\mathfrak{A})$'nın her modelinin $\mathfrak{A}$'ya izomorf olduğunu ve elemanter denk olan iki sonlu yapının izomorf olduğunu çıkarın.
 :::
 
 ::: exercise exr:dfn-z-not-categorical {level=2}

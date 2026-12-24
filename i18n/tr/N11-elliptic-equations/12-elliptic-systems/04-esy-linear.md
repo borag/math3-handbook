@@ -1,7 +1,7 @@
 ---
 title: "Katsayıları iyi olan doğrusal sistemler"
 source: content/N11-elliptic-equations/12-elliptic-systems/04-esy-linear.md
-source_hash: "7063ebdc"
+source_hash: "7f57626f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -96,5 +96,5 @@ Bölüm 4, 6 ve 7'nin öteki kestirimleri aynı biçimde taşınır. Pürüzsüz
 1. @lem:esy-caccioppoli lemmasının ispatı, (a) ve (b) durumlarında, $\zeta w$'nin sınır değerlerinin sıfır olduğunu nerede kullanır?
 2. Bölüm 6'nın hangi sonucu, ispatı maksimum ilkesini kullandığı için, sistemler için elimizde değildir?
 3. @lem:esy-decay lemmasının 2. maddesinde $F$'den neden sabit bir matris çıkarabiliriz?
-4. Adım 1 hangi üssü yitirir ve bu sonda neden önemli değildir?
+4. Adım 1 üssün ne kadarını yitirir ve bu sonda neden önemli değildir?
 :::

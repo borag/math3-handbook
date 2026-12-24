@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/D11-olympiad-combinatorics/03-monovariants/notes.md
-source_hash: "e7ac5ae3"
+source_hash: "4834964b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Beşgen, 1986'da Varşova'da düzenlenen 27. Uluslararası Matematik Olimpiyatı
 
 J. H. Conway, askerler bulmacasını ve altın oranlı ispatını 1961'de tasarladı. Bulmaca ilk kez 1982'de Winning Ways'in birinci baskısında basıldı. İkinci baskıda bulmaca, pul solitere bölümünde yer alır [@berlekamp2004, Bölüm 23]. $x^d$ ağırlığı, pul solitere oyuncularının pagoda fonksiyonu dediği şeye bir örnektir: hiçbir atlayışın artıramadığı bir tahta ağırlığıdır.
 
-Madenî para problemleri yenidir. Bath Bankası, 2019'da Bath'te düzenlenen 60. olimpiyatın 5. problemiydi [@imo2019]. Oslo Bankası ise 2022'de Oslo'da düzenlenen 63. olimpiyatın 1. problemiydi [@imo2022]. Ev sahibi ülkelerin her biri bankaya kendi adını verdi.
+Madenî para problemleri yenidir. Bath Bankası, 2019'da Bath'te düzenlenen 60. olimpiyatın 5. problemiydi [@imo2019]. Oslo Bankası ise 2022'de Oslo'da düzenlenen 63. olimpiyatın 1. problemiydi [@imo2022]. Ev sahibi şehirlerin her biri bankaya kendi adını verdi.
 
 Bulgar solitere oyunu ilk kez 1980'de Rus dergisi Kvant'ta çıktı. Adını H. Eriksson verdi. J. Brandt her kart sayısı için bütün devirleri buldu ve $n = 1 + 2 + \dots + k$ için tek devrin $k, k - 1, \dots, 1$ sabit bölüntüsü olduğunu ispatladı [@brandt1982]. M. Gardner, oyunu Ağustos 1983'te Scientific American'daki köşesinde geniş kitlelere tanıttı. Sabit bölüntüye ulaşmadan önceki en büyük hamle sayısını sordu. Cevap olan $k^2 - k$, sonraki birkaç yıl içinde ispatlandı.
 

@@ -1,7 +1,7 @@
 ---
 title: En küçük derece
 source: content/C3-numerical-linear-algebra/08-sparse-direct/06-spm-min-degree.md
-source_hash: "18e4bacf"
+source_hash: "90ef28e8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

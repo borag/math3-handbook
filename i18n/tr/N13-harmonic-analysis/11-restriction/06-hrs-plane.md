@@ -1,7 +1,7 @@
 ---
 title: "Düzlem"
 source: content/N13-harmonic-analysis/11-restriction/06-hrs-plane.md
-source_hash: "e02fd093"
+source_hash: "08264ad1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $$ rb = \frac{2r}{3 - r} = \frac{p'}{p' - 3} = q' . $$
 Hepsi birlikte $\lVert Eg \rVert_{p'}^2 \le C \lVert g \rVert_{q'}^2$ verir ve bu, @eq:hrs-plane-dual eşitsizliğidir.
 :::
 
-Eğrilik nerede işe karışır? Jacobi determinantını, iki noktanın uzaklığıyla alttan sınırlar. Bir doğru için $J = 0$'dır ve bütün toplamlar aynı doğru üzerindedir. $\mathbb{R}^3$'te bir yüzeyin nokta çiftlerinin dört parametresi vardır ve her toplam, çiftlerin bütün bir eğrisinden gelir. O zaman kare daha az şey söyler ve problem orada çözülmemiştir.
+Eğrilik nerede işe karışır? Jacobi determinantını, iki noktanın uzaklığıyla alttan sınırlar. Bir doğru için $J = 0$'dır ve bütün toplamlar aynı doğru üzerindedir. $\mathbb{R}^3$'te bir yüzeyin nokta çiftlerinin dört parametresi vardır ve her toplam, çiftlerin bütün bir eğrisinden gelir. O zaman kare daha az şey söyler ve bu ispat oradaki problemi çözmez.
 
 ::: check chk:hrs-plane
 1. $p = \frac54$ için @thm:hrs-plane içindeki en büyük $q$ nedir?

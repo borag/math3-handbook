@@ -1,7 +1,7 @@
 ---
 title: "Murnaghan-Nakayama kuralı"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/07-ytab-mn.md
-source_hash: "7bb2db2b"
+source_hash: "da2ccbf8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Büyüklüğü $1$ olan şeritler köşelerdir ve yükseklikleri $0$'dır. Bir $
 
 ## Kural
 
-::: theorem thm:ytab-murnaghan-nakayama (Murnaghan-Nakayama kuralı)
+::: theorem thm:ytab-murnaghan-nakayama (Murnaghan-Nakayama kuralı) {lean="none: Mathlib does not have the Murnaghan-Nakayama rule, and its proof is long and left to a later pass"}
 $\lambda$, $n$'nin bir bölüntüsü olsun ve $\sigma \in S_n$'nin devirlerinin uzunlukları, herhangi bir sırayla, $\rho_1, \dots, \rho_l$ olsun. $\sigma'$, $n - \rho_1$ sayının, devirlerinin uzunlukları $\rho_2, \dots, \rho_l$ olan bir permütasyonu olsun. O zaman
 $$ \chi^\lambda(\sigma) = \sum_\gamma (-1)^{\operatorname{ht}(\gamma)}\,\chi^{\lambda \setminus \gamma}(\sigma') , $$ {#eq:ytab-murnaghan-nakayama}
 olur; burada $\gamma$, $\lambda$'nın büyüklüğü $\rho_1$ olan sınır şeritlerini tarar, $\lambda \setminus \gamma$ geriye kalan diyagramdır ve $\chi^\emptyset = 1$'dir.
@@ -44,7 +44,7 @@ $\chi^{(3, 3)}$'ün $(2, 2, 2)$ devir tipindeki değeri için Murnaghan-Nakayama
 
 ## Bir n-devirdeki değer
 
-::: proposition prop:ytab-n-cycle (Karakterlerin bir $n$-devirdeki değeri)
+::: proposition prop:ytab-n-cycle (Karakterlerin bir $n$-devirdeki değeri) {lean="none: the proof rests on the Murnaghan-Nakayama rule, which is left to a later pass"}
 $c \in S_n$ bir $n$-devir olsun. Bir $k$ için $\lambda = (n - k, 1^k)$ ise $\chi^\lambda(c) = (-1)^k$, değilse $\chi^\lambda(c) = 0$ olur.
 :::
 

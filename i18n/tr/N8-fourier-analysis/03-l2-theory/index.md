@@ -1,7 +1,7 @@
 ---
 title: "$L^2$ teorisi ve Parseval özdeşliği"
 source: content/N8-fourier-analysis/03-l2-theory/index.md
-source_hash: "a62479ff"
+source_hash: "6a6cd35b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Bir dalganın enerjisi harmonikleri arasında nasıl paylaşılır? $|\theta|$ üçgen dalgasının enerjisi $\frac{1}{2\pi} \int_{-\pi}^{\pi} \theta^2 \, d\theta = \frac{\pi^2}{3}$'tür. Bunun $\frac{\pi^2}{4}$'ünü dalganın ortalaması olan $\frac{\pi}{2}$, geri kalanın çoğunu $e^{\pm i\theta}$ harmonikleri taşır; daha yüksek harmonikler giderek daha azını taşır. @fig:ltwo-opening içindeki resim payların toplamının enerjinin tamamı olduğunu gösteriyor.
 
 ::: figure fig:ltwo-opening {fig=n8-ltwo-opening width=0.95}
-(a) $|n| \le 7$ için üçgen dalganın $|\hat f(n)|^2$ enerjileri. $0$'daki çubuk $\frac{\pi^2}{4} \approx 2.4674$, $\pm 1$'deki çubuklar $\frac{4}{\pi^2} \approx 0.4053$'tür ve çift sayılardaki çubuklar $0$'dır. (b) $N = 0, \dots, 9$ için $S_N f$'nin $\sum_{|n| \le N} |\hat f(n)|^2$ enerjisi ve $f$'nin $\frac{\pi^2}{3} \approx 3.2899$ enerjisi (kesikli çizgi).
+(a) $|n| \le 7$ için üçgen dalganın $|\hat f(n)|^2$ enerjileri. $0$'daki çubuk $\frac{\pi^2}{4} \approx 2.4674$, $\pm 1$'deki çubuklar $\frac{4}{\pi^2} \approx 0.4053$'tür ve öbür çift sayılardaki çubuklar $0$'dır. (b) $N = 0, \dots, 9$ için $S_N f$'nin $\sum_{|n| \le N} |\hat f(n)|^2$ enerjisi ve $f$'nin $\frac{\pi^2}{3} \approx 3.2899$ enerjisi (kesikli çizgi).
 :::
 
 Enerjilerin böyle toplanması, N7'nin her tam ortonormal sistem için ispatladığı Parseval özdeşliğidir. Bu bölüm onu Fejér teoreminden yeniden ispatlar. Sonra $L^2(\mathbb{T})$'yi karesi toplanabilir dizilerin uzayıyla özdeşleştirir, pürüzsüzlüğü ve mutlak yakınsaklığı katsayılardan okur, katsayıları ölçülere genişletir ve $\sum 1/n^{2k}$ serilerinin toplamını bulur.

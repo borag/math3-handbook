@@ -1,14 +1,14 @@
 ---
 title: "Ayrışım matrisi"
 source: content/A8-representations-of-finite-groups/11-modular-representations/05-modr-decomposition.md
-source_hash: "db1d2d8b"
+source_hash: "511ac526"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bundan sonra $k \supseteq F$ cebirsel kapalıdır ve $S_1, \dots, S_l$, Brauer karakterleri $\varphi_1, \dots, \varphi_l$ olan basit $k[G]$-modülleridir. @thm:modr-number-simples gereğince $l$, $p$-düzenli sınıfların sayısıdır.
 
-::: theorem thm:modr-brauer-basis (Brauer karakterleri bir tabandır)
+::: theorem thm:modr-brauer-basis (Brauer karakterleri bir tabandır) {lean="none: Mathlib has no theory of Brauer characters and modular representations of finite groups, and the proof is left to a later pass"}
 $\varphi_1, \dots, \varphi_l$ fonksiyonları, $G$'nin $p$-düzenli elemanları üzerindeki karmaşık sınıf fonksiyonlarının uzayının bir tabanıdır.
 :::
 
@@ -20,7 +20,7 @@ $\varphi_1, \dots, \varphi_l$ fonksiyonları, $G$'nin $p$-düzenli elemanları �
 
 ## D matrisi
 
-::: definition def:modr-decomposition (Ayrışım matrisi)
+::: definition def:modr-decomposition (Ayrışım matrisi) {lean="none: the definition counts the composition factors of a reduction modulo p, and Mathlib has no such counts for representations, so it is left to a later pass"}
 $\chi \in \operatorname{Irr}(G)$ için $d_{\chi j}$, $S_j$'nin, $\chi$'nin bir mod $p$ indirgemesinin bileşim çarpanı olarak kaç kez geçtiği olsun. Her $\chi$ için bir satırı ve her $S_j$ için bir sütunu olan $D = (d_{\chi j})$ matrisine $G$'nin $p$'deki **ayrışım matrisi** (decomposition matrix) denir.
 :::
 
@@ -64,7 +64,7 @@ for d := 1; d <= m; d++ {
 
 Program, bir $\Phi_d$, $\Phi_7$'nin $2$ modülünde olduğu gibi, $p$ modülünde indirgenebilirse o sınıfı reddeder. Aşağıdaki gruplar için bu durum ortaya çıkmaz.
 
-::: proposition prop:modr-small (Küçük ayrışım matrisleri)
+::: proposition prop:modr-small (Küçük ayrışım matrisleri) {lean="none: the statement is a computation with a concrete character table, which is left to a later pass"}
 Karakterler, Bölüm 4'teki gibi, $S_3$ için $1, \operatorname{sgn}, \chi_2$ ve $S_4$ için $1, \operatorname{sgn}, \chi_2, \chi_3, \chi_3'$ olarak sıralandığında matrisler şunlardır:
 $$ D_{S_3, 2} = \begin{pmatrix} 1 & 0 \\ 1 & 0 \\ 0 & 1 \end{pmatrix}, \quad D_{S_3, 3} = \begin{pmatrix} 1 & 0 \\ 0 & 1 \\ 1 & 1 \end{pmatrix}, \quad D_{S_4, 2} = \begin{pmatrix} 1 & 0 \\ 1 & 0 \\ 0 & 1 \\ 1 & 1 \\ 1 & 1 \end{pmatrix}, $$
 ve $D_{S_4, 3}$'ün satırları $(1, 0, 0, 0)$, $(0, 1, 0, 0)$, $(1, 1, 0, 0)$, $(0, 0, 1, 0)$ ve $(0, 0, 0, 1)$'dir.
@@ -80,7 +80,7 @@ Paketin testleri bu matrisleri ve @exr:modr-specht alıştırmasında $S_5$'inki
 $S_4$'ün $p = 2$ ve $p = 3$'teki ayrışım matrisleri, ızgara olarak. Bir satır bir karakter, bir sütun bir basit modüldür ve dolu bir hücre $1$ olan bir elemandır.
 :::
 
-::: corollary cor:modr-coprime (Aralarında asal durum)
+::: corollary cor:modr-coprime (Aralarında asal durum) {lean="none: Mathlib has no theory of Brauer characters and modular representations of finite groups, and the proof is left to a later pass"}
 $p \nmid |G|$ ise her $\chi \in \operatorname{Irr}(G)$'nin indirgemesi basittir ve $\chi \mapsto \bar\chi$, basit modüllerin kümesine birebir ve örten bir eşlemedir. Demek ki sütunların uygun bir sırası için $D$ birim matristir.
 :::
 

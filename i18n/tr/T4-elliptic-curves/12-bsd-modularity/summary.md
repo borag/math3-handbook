@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/T4-elliptic-curves/12-bsd-modularity/summary.md
-source_hash: "2f5ba1a4"
+source_hash: "dad004d5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,14 +19,14 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $N$ | Q üzerindeki bir eliptik eğrinin kondüktörü | @sec:bsdm-l-function |
-| $L(E, s)$ | Q üzerindeki bir E eliptik eğrisinin L-fonksiyonu | @sec:bsdm-l-function |
-| $\Lambda(E, s)$ | tamamlanmış L-fonksiyonu (sqrt(N)/(2 pi))^s Gamma(s) L(E, s) | @sec:bsdm-l-function |
-| $w(E)$ | E eğrisinin kök numarası, fonksiyonel denkleminin işareti | @sec:bsdm-l-function |
-| $r_{\mathrm{an}}$ | analitik rank, L(E, s) fonksiyonunun s = 1 noktasındaki sıfır olma mertebesi | @sec:bsdm-conjecture |
-| $R_E$ | E eğrisinin regülatörü, burulma alt grubu modülünde E(Q) grubunun bir tabanı üzerinde yükseklik eşleşmesinin determinantı | @sec:bsdm-conjecture |
-| $\Gamma_0(N)$ | SL_2(Z) içinde sol alt elemanı N ile bölünen matrislerin kongrüans alt grubu | @sec:bsdm-modular |
-| $M_2(\Gamma_0(N))$ | Gamma_0(N) için ağırlığı 2 olan modüler formların uzayı | @sec:bsdm-modular |
-| $S_2(\Gamma_0(N))$ | Gamma_0(N) için ağırlığı 2 olan sivri formların uzayı | @sec:bsdm-modular |
+| $N$ | $\mathbb{Q}$ üzerindeki bir eliptik eğrinin kondüktörü | @sec:bsdm-l-function |
+| $L(E, s)$ | $\mathbb{Q}$ üzerindeki bir $E$ eliptik eğrisinin L-fonksiyonu | @sec:bsdm-l-function |
+| $\Lambda(E, s)$ | tamamlanmış L-fonksiyonu $(\sqrt{N}/(2\pi))^s \Gamma(s) L(E, s)$ | @sec:bsdm-l-function |
+| $w(E)$ | $E$ eğrisinin kök numarası, fonksiyonel denkleminin işareti | @sec:bsdm-l-function |
+| $r_{\mathrm{an}}$ | analitik rank, $L(E, s)$ fonksiyonunun $s = 1$ noktasındaki sıfır olma mertebesi | @sec:bsdm-conjecture |
+| $R_E$ | $E$ eğrisinin regülatörü, burulma alt grubu modülünde $E(\mathbb{Q})$ grubunun bir tabanı üzerinde yükseklik eşleşmesinin determinantı | @sec:bsdm-conjecture |
+| $\Gamma_0(N)$ | $\mathrm{SL}_2(\mathbb{Z})$ içinde sol alt elemanı $N$ ile bölünen matrislerin kongrüans alt grubu | @sec:bsdm-modular |
+| $M_2(\Gamma_0(N))$ | $\Gamma_0(N)$ için ağırlığı 2 olan modüler formların uzayı | @sec:bsdm-modular |
+| $S_2(\Gamma_0(N))$ | $\Gamma_0(N)$ için ağırlığı 2 olan sivri formların uzayı | @sec:bsdm-modular |
 | $\mathbb{H}$ | üst yarı düzlem, sanal kısmı pozitif olan karmaşık sayılar | @sec:bsdm-modular |
-| $q$ | e^(2 pi i tau) sayısı | @sec:bsdm-modular |
+| $q$ | $e^{2 \pi i \tau}$ sayısı | @sec:bsdm-modular |

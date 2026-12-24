@@ -1,7 +1,7 @@
 ---
 title: "Küçük alt gruplar yoktur"
 source: content/G12-lie-groups/02-exponential-map/07-gexp-small.md
-source_hash: "78bfd9d0"
+source_hash: "2e143cc5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ $G$ yerel kompakt bir Hausdorff topolojik grup olsun.
 
 Bu teoremi ispatsız ifade ediyoruz. İspat [@tao2014, Bölüm 5] içindedir ve bu cildin sonraki hiçbir ispatı teoremi kullanmaz. 2\. madde, 1. maddeden ve @thm:gexp-continuous-smooth teoreminden çıkar. $\{e\}$ dışında alt grubu olmayan bir $U$ seçin. O zaman $K = \{e\}$'dir ve açık $G'$ alt grubu bir Lie grubudur. $g \in G$ için $g$ ile eşleme, açık $G' \cap g^{-1} G' g$ alt grubundan $G'$'ye sürekli bir homomorfizmadır, dolayısıyla pürüzsüzdür. Demek ki $G'$'nün, $gG'$ yan kümelerine taşınmış haritaları $G$'yi bir Lie grubu yapar.
 
-Daha sonraki iki sonuç böyle fikirler kullanır ve onları sözle veriyoruz. $e \in A$ ve $A = A^{-1}$ olmak üzere, bir gruptaki sonlu bir $A$ kümesi, $a, b \in A$ olan $ab$ çarpımları $A$'nın sınırlı sayıda ötelemesiyle örtülüyorsa bir yaklaşık gruptur. Breuillard, Green ve Tao böyle kümelerin, sınırlı bir çarpan farkıyla, sonlu gruplardan ve nilpotent gruplardan kurulduğunu ispatladı [@breuillardgreentao2012]. İspatları, yerel kompakt bir grup olan bir limite geçer ve orada Gleason ve Yamabe'nin teoremini kullanır. İkinci olarak, yerel kompakt bir grup boyutu $3$ olan bağlantılı bir manifold üzerinde sadık biçimde etki etsin. Pardon bu grubun bir Lie grubu olduğunu ispatladı [@pardon2013]. Genel olarak bu, Hilbert ve Smith'in çözülmemiş sanısıdır.
+Daha sonraki iki sonuç böyle fikirler kullanır ve onları sözle veriyoruz. $e \in A$ ve $A = A^{-1}$ olmak üzere, bir gruptaki sonlu bir $A$ kümesi, $a, b \in A$ olan $ab$ çarpımları $A$'nın sınırlı sayıda ötelemesiyle örtülüyorsa bir yaklaşık gruptur. Breuillard, Green ve Tao böyle kümelerin, sınırlı bir çarpan farkıyla, sonlu gruplardan ve nilpotent gruplardan kurulduğunu ispatladı [@breuillardgreentao2012]. İspatları, yerel kompakt bir grup olan bir limite geçer ve orada Gleason ve Yamabe'nin teoremini kullanır. İkinci olarak, yerel kompakt bir grup boyutu $3$ olan bağlantılı bir manifold üzerinde sadık biçimde etki etsin. Pardon bu grubun bir Lie grubu olduğunu ispatladı [@pardon2013]. Her boyut için bu, Hilbert ve Smith'in sanısıdır. OpenAI'ın 23 Eylül 2026 tarihli bir ön baskısı bir ispat verdiğini öne sürüyor [@openai2026ab]. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz.
 
 ::: check chk:gexp-small
 1. $S^1$'in kapalı $|\theta| \le 120^\circ$ yayı $\{1\}$ dışında bir alt grup içerir mi?

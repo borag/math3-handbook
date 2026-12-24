@@ -1,7 +1,7 @@
 ---
 title: Pozitif tanımlı matrisler
 source: content/A1-linear-algebra/12-symmetric/04-positive-definite.md
-source_hash: "687269bc"
+source_hash: "9c9b3879"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ $\mathbf{x} \neq \mathbf{0}$ için $L^{\mathsf T}\mathbf{x}$ vektörü sıfır d
 5. Pivotlar: $2$, $\tfrac32$, $\tfrac43$; bunlar @eq:pivot-minors içindeki $\tfrac21$, $\tfrac32$, $\tfrac43$ oranlarıdır.
 :::
 
-Hangi testi kullanmalısınız? $\begin{bmatrix} a & b \\ b & c \end{bmatrix}$ biçimindeki bir $2 \times 2$ matris için en hızlısı minörlerdir: $a > 0$ ve $ac - b^2 > 0$. Büyük bir matris için, @sec:cholesky kısmındaki Cholesky ayrışımı biçiminde 5. test, programların kullandığı yöntemdir ve maliyeti yaklaşık $n^3/3$ çarpmadır. 3. test ispatlar içindir: @ex:gram içindeki $A^{\mathsf T}A$ matrisi gibi $R^{\mathsf T}R$ biçimindeki bir matris pozitif yarı tanımlıdır ve $R$'nin sütunları bağımsızsa pozitif tanımlıdır (@exr:sym-ata). 1. test tanımın kendisidir ve pozitif tanımlı matrislerin toplamının pozitif tanımlı olduğunu göstermek için yararlıdır (@exr:sym-sum-pd).
+Hangi testi kullanmalısınız? $\begin{bmatrix} a & b \\ b & c \end{bmatrix}$ biçimindeki bir $2 \times 2$ matris için en hızlısı minörlerdir: $a > 0$ ve $ac - b^2 > 0$. Büyük bir matris için, @sec:cholesky kısmındaki Cholesky ayrışımı biçiminde 5. test, programların kullandığı yöntemdir ve maliyeti yaklaşık $n^3/3$ işlemdir. 3. test ispatlar içindir: @ex:gram içindeki $A^{\mathsf T}A$ matrisi gibi $R^{\mathsf T}R$ biçimindeki bir matris pozitif yarı tanımlıdır ve $R$'nin sütunları bağımsızsa pozitif tanımlıdır (@exr:sym-ata). 1. test tanımın kendisidir ve pozitif tanımlı matrislerin toplamının pozitif tanımlı olduğunu göstermek için yararlıdır (@exr:sym-sum-pd).
 
 Yarı tanımlı bir matris için 1, 2 ve 3. testler, aynı ispatlarla “$> 0$” yerine “$\ge 0$” ile ve 3. testte herhangi bir $R$ ile geçerlidir. 4. test yarı tanımlı matrislere taşınmaz: $\begin{bmatrix} 0 & 0 \\ 0 & -1 \end{bmatrix}$ matrisinin öncü minörleri 0 ve 0'dır, enerjisi $-y^2$ ise negatiftir. Doğru testi @exr:sym-sylvester-semidefinite verir.
 

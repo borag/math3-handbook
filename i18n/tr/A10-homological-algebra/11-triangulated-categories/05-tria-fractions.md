@@ -1,7 +1,7 @@
 ---
 title: "Morfizmaları tersinir yapmak"
 source: content/A10-homological-algebra/11-triangulated-categories/05-tria-fractions.md
-source_hash: "ef39e08f"
+source_hash: "1e793456"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bir $R$ halkasının, paydaları bir $S$ kümesinde olan kesirleri vardır. Bir 
 $S$, bir $\mathcal{C}$ kategorisinin morfizmalarının bir sınıfı olsun. $\mathcal{C}$'nin $S$'deki yerelleştirilmesi, yani bir **kategorinin yerelleştirilmesi** (localization of a category), her $s \in S$'yi bir izomorfizmaya gönderen ve evrensel olan bir $Q\colon \mathcal{C} \to \mathcal{C}[S^{-1}]$ funktörüdür. Bu şu demektir: $\mathcal{C}$ üzerinde bu özelliği olan her $F$ funktörü, yalnız bir $\bar{F}$ funktörü için $\bar{F}Q$'dur.
 :::
 
-$\mathcal{C}[S^{-1}]$'in bir morfizması, $f_1 s_1^{-1} f_2 s_2^{-1}$ gibi, morfizmalardan ve terslerden oluşan bir zincirdir. Genel olarak iki zincirin ne zaman eşit olduğunu görmek zordur. İki koşul, tek bir paydayı yeterli kılar.
+$\mathcal{C}[S^{-1}]$'in bir morfizması, $f_1 s_1^{-1} f_2 s_2^{-1}$ gibi, morfizmalardan ve terslerden oluşan bir zincirdir. Genel olarak iki zincirin ne zaman eşit olduğunu görmek zordur. Üç koşul, tek bir paydayı yeterli kılar.
 
 ::: definition def:tria-calculus (Kesirler hesabı)
 Üç koşul geçerliyse $S$ sınıfı bir **kesirler hesabı**na (calculus of fractions) izin verir.

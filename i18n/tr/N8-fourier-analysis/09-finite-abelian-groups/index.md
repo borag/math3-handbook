@@ -1,7 +1,7 @@
 ---
 title: "Sonlu değişmeli gruplar üzerinde Fourier analizi ve hızlı Fourier dönüşümü"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/index.md
-source_hash: "41be828f"
+source_hash: "16764717"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Sekiz saatlik bir kadran üzerinde hangi dalgalar yaşar? Bir dalga her saate mo
 $\mathbb{Z}/8\mathbb{Z}$ kadranı üzerindeki sekiz $\chi_k(j) = e^{2\pi i jk/8}$ dalgası. Her çember bir dalganın değerlerini, düştükleri noktalara yazılmış $j$ saatlerini ve $\chi_k(j)$'den $\chi_k(j + 1)$'e giden doğru parçalarını gösterir. $\chi_k$ ve $\chi_{8-k}$ dalgaları aynı noktalardan zıt yönlerde geçer.
 :::
 
-Kadran üzerindeki her fonksiyon bu sekiz dalganın bir toplamıdır ve hiçbir yakınsaklık sorusu çıkmaz. Aynısı her sonlu değişmeli grup için geçerlidir. $\mathbb{Z}/N\mathbb{Z}$ grupları seslerin ve resimlerin ayrık dönüşümünü verir. $q$ modülündeki tersinir elemanlar, Dirichlet'nin aritmetik dizilerdeki asallar için kullandığı aracı, $n$ bitlik listeler ise yalnızca $1$ ve $-1$ işaretlerini kullanan bir dönüşümü verir. Hızlı Fourier dönüşümü böyle toplamları az adımda hesaplar ve uzun sayıları da çarpar.
+Kadran üzerindeki her fonksiyon bu sekiz dalganın bir doğrusal bileşimidir ve hiçbir yakınsaklık sorusu çıkmaz. Aynısı her sonlu değişmeli grup için geçerlidir. $\mathbb{Z}/N\mathbb{Z}$ grupları seslerin ve resimlerin ayrık dönüşümünü verir. $q$ modülündeki tersinir elemanlar, Dirichlet'nin aritmetik dizilerdeki asallar için kullandığı aracı, $n$ bitlik listeler ise yalnızca $1$ ve $-1$ işaretlerini kullanan bir dönüşümü verir. Hızlı Fourier dönüşümü böyle toplamları az adımda hesaplar ve uzun sayıları da çarpar.
 
 ## Hedefler
 
@@ -20,7 +20,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - devirli grupların çarpımı olarak verilen bir sonlu değişmeli grubun bütün karakterlerini bulmak;
 - böyle bir grup üzerindeki bir fonksiyonu karakterlerine açmak ve ters çevirmeyi, Plancherel özdeşliğini ve evrişim kuralını ispatlamak;
-- bir kalan sınıfının gösterge fonksiyonunu Dirichlet karakterlerinin bir toplamı olarak yazmak ve bunun aritmetik dizilerdeki asallara nasıl götürdüğünü söylemek;
+- bir kalan sınıfının gösterge fonksiyonunu Dirichlet karakterlerinin bir doğrusal bileşimi olarak yazmak ve bunun aritmetik dizilerdeki asallara nasıl götürdüğünü söylemek;
 - dolaşımlı matrisleri köşegenleştirmek, bir Walsh-Hadamard dönüşümünü hesaplamak ve bir rastgele yürüyüşün karışması için gereken süreyi sınırlamak;
 - 2 tabanlı hızlı Fourier dönüşümünü türetmek, çarpmalarını saymak ve onu hem özyinelemeyle hem yerinde programlamak;
 - polinomları ve tam sayıları üç dönüşümle çarpmak.

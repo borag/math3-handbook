@@ -4413,6 +4413,7 @@
   term:
     en: sub-Gaussian norm
     vi: chuẩn dưới Gauss
+    tr: alt Gauss normu
   forms:
     en: [sub-Gaussian norms]
     vi: []
@@ -4422,6 +4423,7 @@
   term:
     en: sub-exponential norm
     vi: chuẩn dưới mũ
+    tr: alt üstel norm
   forms:
     en: [sub-exponential norms]
     vi: []
@@ -4431,6 +4433,7 @@
   term:
     en: Orlicz norm
     vi: chuẩn Orlicz
+    tr: Orlicz normu
   forms:
     en: [Orlicz norms]
     vi: []
@@ -4440,6 +4443,7 @@
   term:
     en: Khinchin's inequality for sub-Gaussian sums
     vi: bất đẳng thức Khinchin cho tổng dưới Gauss
+    tr: alt Gauss toplamları için Khinchin eşitsizliği
   forms:
     en: []
     vi: []
@@ -4449,6 +4453,7 @@
   term:
     en: Bernstein's inequality for sums
     vi: bất đẳng thức Bernstein cho tổng
+    tr: toplamlar için Bernstein eşitsizliği
   forms:
     en: []
     vi: []
@@ -4458,6 +4463,7 @@
   term:
     en: Bennett's inequality
     vi: bất đẳng thức Bennett
+    tr: Bennett eşitsizliği
   forms:
     en: []
     vi: []
@@ -4467,6 +4473,7 @@
   term:
     en: isotropic random vector
     vi: vectơ ngẫu nhiên đẳng hướng
+    tr: izotrop rastgele vektör
   forms:
     en: [isotropic random vectors, isotropic vector, isotropic vectors]
     vi: [vectơ đẳng hướng]
@@ -4476,6 +4483,7 @@
   term:
     en: sub-Gaussian vector
     vi: vectơ dưới Gauss
+    tr: alt Gauss vektörü
   forms:
     en: [sub-Gaussian vectors, sub-Gaussian random vector, sub-Gaussian random vectors]
     vi: [vectơ ngẫu nhiên dưới Gauss]
@@ -4485,6 +4493,7 @@
   term:
     en: Poincaré-Maxwell-Borel theorem
     vi: định lý Poincaré-Maxwell-Borel
+    tr: Poincaré-Maxwell-Borel teoremi
   forms:
     en: [Poincaré-Borel theorem, Maxwell-Poincaré-Borel theorem]
     vi: []
@@ -4494,6 +4503,7 @@
   term:
     en: Grothendieck's inequality
     vi: bất đẳng thức Grothendieck
+    tr: Grothendieck eşitsizliği
   forms:
     en: [Grothendieck inequality]
     vi: []
@@ -4503,6 +4513,7 @@
   term:
     en: convex distance on a product space
     vi: khoảng cách lồi trên không gian tích
+    tr: çarpım uzayında dışbükey uzaklık
   forms:
     en: [convex distances on product spaces]
     vi: []
@@ -4512,6 +4523,7 @@
   term:
     en: convex distance inequality
     vi: bất đẳng thức khoảng cách lồi
+    tr: dışbükey uzaklık eşitsizliği
   forms:
     en: []
     vi: []
@@ -4521,6 +4533,7 @@
   term:
     en: spherical cap
     vi: chỏm cầu
+    tr: küre takkesi
   forms:
     en: [spherical caps, cap of the sphere]
     vi: []
@@ -4530,6 +4543,7 @@
   term:
     en: concentration function
     vi: hàm tập trung
+    tr: yoğunlaşma fonksiyonu
   forms:
     en: [concentration functions]
     vi: []
@@ -4539,6 +4553,7 @@
   term:
     en: concentration of measure
     vi: sự tập trung độ đo
+    tr: ölçü yoğunlaşması
   forms:
     en: [measure concentration]
     vi: [tập trung độ đo]
@@ -4548,6 +4563,7 @@
   term:
     en: Gaussian concentration inequality
     vi: bất đẳng thức tập trung Gauss
+    tr: Gauss yoğunlaşma eşitsizliği
   forms:
     en: [Gaussian concentration]
     vi: [tập trung Gauss]
@@ -4557,6 +4573,7 @@
   term:
     en: Gaussian isoperimetric inequality
     vi: bất đẳng thức đẳng chu Gauss
+    tr: Gauss izoperimetrik eşitsizliği
   forms:
     en: [Gaussian isoperimetry]
     vi: []
@@ -4566,6 +4583,7 @@
   term:
     en: Efron-Stein inequality
     vi: bất đẳng thức Efron-Stein
+    tr: Efron-Stein eşitsizliği
   forms:
     en: []
     vi: []
@@ -4575,6 +4593,7 @@
   term:
     en: Gaussian Poincaré inequality
     vi: bất đẳng thức Poincaré Gauss
+    tr: Gauss Poincaré eşitsizliği
   forms:
     en: []
     vi: []
@@ -4584,6 +4603,7 @@
   term:
     en: entropy functional
     vi: phiếm hàm entropy
+    tr: entropi fonksiyoneli
   forms:
     en: []
     vi: []
@@ -4593,6 +4613,7 @@
   term:
     en: Pinsker's inequality
     vi: bất đẳng thức Pinsker
+    tr: Pinsker eşitsizliği
   forms:
     en: [Pinsker inequality]
     vi: []
@@ -4602,6 +4623,7 @@
   term:
     en: logarithmic Sobolev inequality
     vi: bất đẳng thức Sobolev lôgarit
+    tr: logaritmik Sobolev eşitsizliği
   forms:
     en: [logarithmic Sobolev inequalities, log-Sobolev inequality, log-Sobolev inequalities]
     vi: [bất đẳng thức log-Sobolev]
@@ -4611,6 +4633,7 @@
   term:
     en: Herbst argument
     vi: lập luận Herbst
+    tr: Herbst argümanı
   forms:
     en: [Herbst's argument]
     vi: []
@@ -4620,6 +4643,7 @@
   term:
     en: entropy method
     vi: phương pháp entropy
+    tr: entropi yöntemi
   forms:
     en: []
     vi: []
@@ -4629,6 +4653,7 @@
   term:
     en: self-bounding function
     vi: hàm tự chặn
+    tr: kendini sınırlayan fonksiyon
   forms:
     en: [self-bounding functions]
     vi: []
@@ -4638,6 +4663,7 @@
   term:
     en: transportation cost inequality
     vi: bất đẳng thức chi phí vận tải
+    tr: taşıma maliyeti eşitsizliği
   forms:
     en: [transportation cost inequalities]
     vi: []
@@ -4647,6 +4673,7 @@
   term:
     en: Loewner order
     vi: thứ tự Loewner
+    tr: Loewner sıralaması
   forms:
     en: []
     vi: []
@@ -4656,6 +4683,7 @@
   term:
     en: operator monotone function
     vi: hàm đơn điệu toán tử
+    tr: operatör monoton fonksiyon
   forms:
     en: [operator monotone functions, operator monotone]
     vi: []
@@ -4665,6 +4693,7 @@
   term:
     en: Golden-Thompson inequality
     vi: bất đẳng thức Golden-Thompson
+    tr: Golden-Thompson eşitsizliği
   forms:
     en: []
     vi: []
@@ -4674,6 +4703,7 @@
   term:
     en: Lieb's concavity theorem
     vi: định lý Lieb về tính lõm
+    tr: Lieb içbükeylik teoremi
   forms:
     en: [Lieb's theorem]
     vi: [định lý Lieb]
@@ -4683,6 +4713,7 @@
   term:
     en: matrix Bernstein inequality
     vi: bất đẳng thức Bernstein cho ma trận
+    tr: matris Bernstein eşitsizliği
   forms:
     en: []
     vi: [bất đẳng thức Bernstein ma trận]
@@ -4692,6 +4723,7 @@
   term:
     en: matrix Khinchin inequality
     vi: bất đẳng thức Khinchin cho ma trận
+    tr: matris Khinchin eşitsizliği
   forms:
     en: [matrix Khintchine inequality]
     vi: [bất đẳng thức Khinchin ma trận]
@@ -4701,6 +4733,7 @@
   term:
     en: matrix Chernoff inequality
     vi: bất đẳng thức Chernoff cho ma trận
+    tr: matris Chernoff eşitsizliği
   forms:
     en: []
     vi: [bất đẳng thức Chernoff ma trận]
@@ -4710,6 +4743,7 @@
   term:
     en: effective rank
     vi: hạng hữu hiệu
+    tr: etkin rank
   forms:
     en: [effective ranks, intrinsic dimension of a matrix]
     vi: []
@@ -4719,6 +4753,7 @@
   term:
     en: covering number
     vi: số phủ
+    tr: örtme sayısı
   forms:
     en: [covering numbers]
     vi: []
@@ -4728,6 +4763,7 @@
   term:
     en: packing number
     vi: số xếp
+    tr: paketleme sayısı
   forms:
     en: [packing numbers]
     vi: []
@@ -4737,6 +4773,7 @@
   term:
     en: decoupling
     vi: phép tách rời
+    tr: bağımsızlaştırma
   forms:
     en: []
     vi: []
@@ -4746,6 +4783,7 @@
   term:
     en: Hanson-Wright inequality
     vi: bất đẳng thức Hanson-Wright
+    tr: Hanson-Wright eşitsizliği
   forms:
     en: []
     vi: []
@@ -4755,6 +4793,7 @@
   term:
     en: Davis-Kahan theorem
     vi: định lý Davis-Kahan
+    tr: Davis-Kahan teoremi
   forms:
     en: []
     vi: []
@@ -4764,8 +4803,379 @@
   term:
     en: stochastic block model
     vi: mô hình khối ngẫu nhiên
+    tr: stokastik blok modeli
   forms:
     en: [block model]
     vi: [mô hình khối]
   home: P8/06-random-matrices/06-rmn-communities
   prerequisites: [independent-random-variables]
+- id: canonical-metric-process
+  term:
+    en: canonical metric of a process
+    vi: mêtric chính tắc của quá trình
+    tr: sürecin kanonik metriği
+  forms:
+    en: [canonical metric]
+    vi: [mêtric chính tắc]
+  home: P8/08-gaussian-comparison/01-gcp-opening
+  prerequisites: [gaussian-process, metric-space]
+- id: gaussian-integration-by-parts
+  term:
+    en: Gaussian integration by parts
+    vi: tích phân từng phần Gauss
+    tr: Gauss kısmi integrasyonu
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/02-gcp-interpolation
+  prerequisites: [gaussian-random-vector]
+- id: gaussian-interpolation
+  term:
+    en: Gaussian interpolation
+    vi: phép nội suy Gauss
+    tr: Gauss interpolasyonu
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/02-gcp-interpolation
+  prerequisites: [gaussian-integration-by-parts]
+- id: slepian-inequality
+  term:
+    en: Slepian's inequality
+    vi: bất đẳng thức Slepian
+    tr: Slepian eşitsizliği
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/03-gcp-slepian
+  prerequisites: [gaussian-interpolation, canonical-metric-process]
+- id: sudakov-fernique-inequality
+  term:
+    en: Sudakov-Fernique inequality
+    vi: bất đẳng thức Sudakov-Fernique
+    tr: Sudakov-Fernique eşitsizliği
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/04-gcp-sudakov-fernique
+  prerequisites: [gaussian-interpolation, canonical-metric-process]
+- id: gordon-inequality
+  term:
+    en: Gordon's inequality
+    vi: bất đẳng thức Gordon
+    tr: Gordon eşitsizliği
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/05-gcp-gordon
+  prerequisites: [slepian-inequality]
+- id: chevet-inequality
+  term:
+    en: Chevet's inequality
+    vi: bất đẳng thức Chevet
+    tr: Chevet eşitsizliği
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/06-gcp-matrices
+  prerequisites: [slepian-inequality]
+- id: sudakov-minoration
+  term:
+    en: Sudakov minoration
+    vi: cận dưới Sudakov
+    tr: Sudakov alt sınırı
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/07-gcp-sudakov
+  prerequisites: [sudakov-fernique-inequality, covering-number]
+- id: gaussian-width
+  term:
+    en: Gaussian width
+    vi: độ rộng Gauss
+    tr: Gauss genişliği
+  forms:
+    en: [Gaussian widths]
+    vi: []
+  home: P8/08-gaussian-comparison/08-gcp-width
+  prerequisites: [gaussian-random-vector]
+- id: escape-theorem
+  term:
+    en: Gordon's escape theorem
+    vi: định lý thoát Gordon
+    tr: Gordon kaçış teoremi
+  forms:
+    en: [escape theorem]
+    vi: []
+  home: P8/08-gaussian-comparison/08-gcp-width
+  prerequisites: [gordon-inequality, gaussian-width]
+- id: empirical-measure
+  term:
+    en: empirical measure
+    vi: độ đo thực nghiệm
+    tr: ampirik ölçü
+  forms:
+    en: [empirical measures]
+    vi: []
+  home: P8/09-vc-dimension/01-vcu-opening
+  prerequisites: [probability-measure]
+- id: empirical-process
+  term:
+    en: empirical process
+    vi: quá trình thực nghiệm
+    tr: ampirik süreç
+  forms:
+    en: [empirical processes]
+    vi: []
+  home: P8/09-vc-dimension/01-vcu-opening
+  prerequisites: [empirical-measure]
+- id: symmetrization-inequality
+  term:
+    en: symmetrization inequality
+    vi: bất đẳng thức đối xứng hóa
+    tr: simetrileştirme eşitsizliği
+  forms:
+    en: [symmetrization inequalities]
+    vi: []
+  home: P8/09-vc-dimension/02-vcu-symmetrization
+  prerequisites: [empirical-measure, independent-random-variables]
+- id: rademacher-complexity
+  term:
+    en: Rademacher complexity
+    vi: độ phức tạp Rademacher
+    tr: Rademacher karmaşıklığı
+  forms:
+    en: []
+    vi: []
+  home: P8/09-vc-dimension/02-vcu-symmetrization
+  prerequisites: [independent-random-variables]
+- id: shattered-set
+  term:
+    en: shattered set
+    vi: tập bị tách hoàn toàn
+    tr: parçalanan küme
+  forms:
+    en: [shattered sets]
+    vi: []
+  home: P8/09-vc-dimension/03-vcu-dimension
+  prerequisites: [power-set]
+- id: growth-function-class
+  term:
+    en: growth function of a class
+    vi: hàm tăng trưởng của một lớp
+    tr: sınıfın büyüme fonksiyonu
+  forms:
+    en: []
+    vi: []
+  home: P8/09-vc-dimension/03-vcu-dimension
+  prerequisites: [shattered-set]
+- id: vc-dimension
+  term:
+    en: VC dimension
+    vi: số chiều VC
+    tr: VC boyutu
+  forms:
+    en: [VC dimensions]
+    vi: []
+  home: P8/09-vc-dimension/03-vcu-dimension
+  prerequisites: [shattered-set]
+- id: sauer-shelah-lemma
+  term:
+    en: Sauer-Shelah lemma
+    vi: bổ đề Sauer-Shelah
+    tr: Sauer-Shelah lemması
+  forms:
+    en: []
+    vi: []
+  home: P8/09-vc-dimension/04-vcu-sauer
+  prerequisites: [vc-dimension, growth-function-class]
+- id: uniform-law-of-large-numbers
+  term:
+    en: uniform law of large numbers
+    vi: luật số lớn đều
+    tr: düzgün büyük sayılar yasası
+  forms:
+    en: [uniform laws of large numbers]
+    vi: []
+  home: P8/09-vc-dimension/05-vcu-uniform
+  prerequisites: [empirical-measure]
+- id: rademacher-contraction
+  term:
+    en: contraction principle for Rademacher averages
+    vi: nguyên lý co cho trung bình Rademacher
+    tr: Rademacher ortalamaları için büzülme ilkesi
+  forms:
+    en: []
+    vi: []
+  home: P8/09-vc-dimension/07-vcu-functions
+  prerequisites: [rademacher-complexity]
+- id: sub-gaussian-process
+  term:
+    en: process with sub-Gaussian increments
+    vi: quá trình có gia số dưới Gauss
+    tr: alt Gauss artışlı süreç
+  forms:
+    en: [processes with sub-Gaussian increments]
+    vi: []
+  home: P8/10-chaining/02-chn-increments
+  prerequisites: [gaussian-process, sub-gaussian-norm]
+- id: separable-process
+  term:
+    en: separable process
+    vi: quá trình khả li
+    tr: ayrılabilir süreç
+  forms:
+    en: [separable processes]
+    vi: []
+  home: P8/10-chaining/02-chn-increments
+  prerequisites: [gaussian-process]
+- id: chaining
+  term:
+    en: chaining
+    vi: phương pháp xâu chuỗi
+    tr: zincirleme
+  forms:
+    en: []
+    vi: []
+  home: P8/10-chaining/03-chn-dudley
+  prerequisites: [sub-gaussian-process, covering-number]
+- id: dudley-inequality
+  term:
+    en: Dudley's inequality
+    vi: bất đẳng thức Dudley
+    tr: Dudley eşitsizliği
+  forms:
+    en: []
+    vi: []
+  home: P8/10-chaining/03-chn-dudley
+  prerequisites: [chaining, entropy-integral]
+- id: entropy-integral
+  term:
+    en: entropy integral
+    vi: tích phân entropy
+    tr: entropi integrali
+  forms:
+    en: [entropy integrals]
+    vi: []
+  home: P8/10-chaining/03-chn-dudley
+  prerequisites: [covering-number]
+- id: exact-recovery
+  term:
+    en: exact recovery
+    vi: khôi phục chính xác
+    tr: tam geri kazanım
+  forms:
+    en: []
+    vi: []
+  home: P8/11-applications/01-aps-opening
+  prerequisites: [linear-system]
+- id: descent-cone
+  term:
+    en: descent cone
+    vi: nón giảm
+    tr: iniş konisi
+  forms:
+    en: [descent cones]
+    vi: []
+  home: P8/11-applications/05-aps-recovery
+  prerequisites: [convex-function, norm]
+- id: statistical-dimension
+  term:
+    en: statistical dimension
+    vi: số chiều thống kê
+    tr: istatistiksel boyut
+  forms:
+    en: [statistical dimensions]
+    vi: []
+  home: P8/11-applications/08-aps-low-rank
+  prerequisites: [descent-cone, orthogonal-projection, gaussian-random-vector]
+- id: generic-chaining
+  term:
+    en: generic chaining
+    vi: phương pháp xâu chuỗi tổng quát
+    tr: jenerik zincirleme
+  forms:
+    en: []
+    vi: []
+  home: P8/12-generic-chaining/01-gnc-opening
+  prerequisites: [chaining, dudley-inequality]
+- id: admissible-sequence
+  term:
+    en: admissible sequence
+    vi: dãy chấp nhận được
+    tr: kabul edilebilir dizi
+  forms:
+    en: [admissible sequences]
+    vi: []
+  home: P8/12-generic-chaining/02-gnc-gamma
+  prerequisites: [generic-chaining]
+- id: gamma-2-functional
+  term:
+    en: $\gamma_2$ functional
+    vi: phiếm hàm $\gamma_2$
+    tr: "$\\gamma_2$ fonksiyoneli"
+  forms:
+    en: []
+    vi: []
+  home: P8/12-generic-chaining/02-gnc-gamma
+  prerequisites: [admissible-sequence, sub-gaussian-process]
+- id: growth-condition
+  term:
+    en: growth condition
+    vi: điều kiện tăng trưởng
+    tr: büyüme koşulu
+  forms:
+    en: [growth conditions]
+    vi: []
+  home: P8/12-generic-chaining/03-gnc-growth
+  prerequisites: [sudakov-minoration, gaussian-concentration]
+- id: majorizing-measure-theorem
+  term:
+    en: majorizing measure theorem
+    vi: định lý độ đo trội
+    tr: baskın ölçü teoremi
+  forms:
+    en: []
+    vi: []
+  home: P8/12-generic-chaining/05-gnc-majorizing
+  prerequisites: [gamma-2-functional, growth-condition, gaussian-process]
+- id: matrix-deviation-inequality
+  term:
+    en: matrix deviation inequality
+    vi: bất đẳng thức độ lệch của ma trận
+    tr: matris sapma eşitsizliği
+  forms:
+    en: []
+    vi: []
+  home: P8/12-generic-chaining/07-gnc-deviation
+  prerequisites: [majorizing-measure-theorem, gaussian-width, isotropic-random-vector]
+- id: majorizing-measure
+  term:
+    en: majorizing measure
+    vi: độ đo trội
+    tr: baskın ölçü
+  forms:
+    en: [majorizing measures]
+    vi: []
+  home: P8/12-generic-chaining/08-gnc-measures
+  prerequisites: [gamma-2-functional]
+- id: bernoulli-process
+  term:
+    en: Bernoulli process
+    vi: quá trình Bernoulli
+    tr: Bernoulli süreci
+  forms:
+    en: [Bernoulli processes]
+    vi: []
+  home: P8/12-generic-chaining/08-gnc-measures
+  prerequisites: [sub-gaussian-process, gamma-2-functional]
+- id: selector-process
+  term:
+    en: selector process
+    vi: quá trình chọn
+    tr: seçici süreci
+  forms:
+    en: [selector processes]
+    vi: []
+  home: P8/12-generic-chaining/08-gnc-measures
+  prerequisites: [bernoulli-process]

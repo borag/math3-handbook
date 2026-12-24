@@ -1,7 +1,7 @@
 ---
 title: "Notlar"
 source: content/T5-local-fields/07-ramification-groups/notes.md
-source_hash: "f8fc1062"
+source_hash: "32a3e841"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

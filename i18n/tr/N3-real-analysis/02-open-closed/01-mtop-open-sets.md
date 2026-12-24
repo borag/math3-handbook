@@ -1,7 +1,7 @@
 ---
 title: Açık kümeler
 source: content/N3-real-analysis/02-open-closed/01-mtop-open-sets.md
-source_hash: "6e2f7341"
+source_hash: "591b2819"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Birinci madde için: boş kümenin noktası yoktur ve $X$'in her yuvarı $X$'in 
 “Sonlu” sözü önemlidir, çünkü sonsuz sayıda yarıçapın minimumu 0 olabilir. $\mathbb{R}$'de $(-1/n, 1/n)$ açık aralıklarının kesişimi $\{0\}$'dır ve bu küme açık değildir. Madde 2'ye göre açık yuvarların her birleşimi açıktır. Tersine, her $U$ açık kümesi yuvarların birleşimidir: her $x \in U$ için $B(x, r_x) \subseteq U$ olan bir yuvar seçin, $U$ bu yuvarların birleşimidir.
 
 ::: example ex:mtop-open-sets (Çeşitli metriklerde açık kümeler)
-1. $d_2$ ile $\mathbb{R}^n$'de, $\{ x \in \mathbb{R}^2 : x_1 > 0 \}$ yarı düzlemi açıktır: $x$ etrafındaki $x_1$ yarıçaplı yuvar bu kümenin içinde kalır. Aynısı $d_1$ ve $d_\infty$ için de geçerlidir, çünkü onların $x$ etrafındaki $x_1$ yarıçaplı yuvarları da yarı düzlemin içinde kalır.
+1. $d_2$ ile $\mathbb{R}^2$'de, $\{ x \in \mathbb{R}^2 : x_1 > 0 \}$ yarı düzlemi açıktır: $x$ etrafındaki $x_1$ yarıçaplı yuvar bu kümenin içinde kalır. Aynısı $d_1$ ve $d_\infty$ için de geçerlidir, çünkü onların $x$ etrafındaki $x_1$ yarıçaplı yuvarları da yarı düzlemin içinde kalır.
 2. Ayrık metrikte $B(x, 1) = \{x\}$ olur. Yani tek noktalı her küme açıktır ve her küme, noktalarının birleşimi olarak açıktır.
 3. $\mathbb{Z}$ üzerindeki 3-adik uzaklıkta, 3'ün katları @ex:ms-ball-gallery içindeki $B(0, 1)$ yuvarını oluşturur. Dolayısıyla açık bir küme oluştururlar. Aynı biçimde her $a + 3^k\mathbb{Z}$ sınıfı açıktır.
 4. $\ell^\infty$ içinde $U$, her $k$ için $|x_k| < 1$ olan dizilerin kümesi olsun. Tek başına her $|x_k| < 1$ koşulu açık bir küme verir ama $U$ açık değildir. $x_k = 1 - 1/k$ olan $x$ dizisi $U$'dadır. Her $r > 0$ için $y = x + \tfrac{r}{2} (1, 1, 1, \dots)$ dizisi $B(x, r)$ içindedir ve yeterince büyük bütün $k$ için $y_k > 1$ olur, yani $y \notin U$. $U$ kümesi sonsuz sayıda açık kümenin kesişimidir.

@@ -1,14 +1,14 @@
 ---
 title: "Permütasyon karakterlerinden tablolar"
 source: content/A8-representations-of-finite-groups/08-symmetric-group/05-symr-tables.md
-source_hash: "f098747c"
+source_hash: "4d2c06c0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 @sec:symr-characters kısmının teoremi indirgenemez karakterleri adlandırır, ama henüz hesaplamaz. Bu kısım, $\xi^\lambda$'nın, $\chi^\lambda$ ile baskınlık sıralamasında daha yukarıda olan bölüntülerin karakterlerinin toplamı olduğunu gösterir. Sonra Gram-Schmidt yöntemi tabloyu bulur.
 
-::: proposition prop:symr-triangular (Permütasyon karakterleri üçgenseldir)
+::: proposition prop:symr-triangular (Permütasyon karakterleri üçgenseldir) {lean="none: the proof needs the inner products of the Young permutation characters and the construction of the characters chi^lambda, which is long and left to a later pass"}
 $\lambda$, $n$'nin bir bölüntüsü olsun. O zaman
 $$ \xi^\lambda = \chi^\lambda + \sum_{\mu \triangleright \lambda} m_{\lambda\mu}\chi^\mu $$
 olur; burada $m_{\lambda\mu} \ge 0$'lar tam sayılardır.
@@ -24,7 +24,7 @@ $S_4$ için katlılıklar $\xi^{(3, 1)} = \chi^{(4)} + \chi^{(3, 1)}$, $\xi^{(2,
 
 $\langle \xi^\lambda, \xi^\mu \rangle$ iç çarpımları @lem:symr-double-cosets lemmasından çıkar.
 
-::: proposition prop:symr-gram (Permütasyon karakterlerinin iç çarpımları)
+::: proposition prop:symr-gram (Permütasyon karakterlerinin iç çarpımları) {lean="none: the proof needs the inner products of the Young permutation characters and the construction of the characters chi^lambda, which is long and left to a later pass"}
 $\lambda$ ve $\mu$, $n$'nin bölüntüleri olsun. O zaman $\langle \xi^\lambda, \xi^\mu \rangle$, satır toplamları $\lambda_1, \lambda_2, \dots$ ve sütun toplamları $\mu_1, \mu_2, \dots$ olan, negatif olmayan tam sayılardan oluşan matrislerin sayısıdır.
 :::
 
@@ -84,7 +84,7 @@ $S_5$'in karakter tablosu; her bölüntü için bir satır, her sınıf için bi
 
 $\chi^{(3, 1, 1)}$ satırının $A_5$'e kısıtlaması, derecesi $3$ olan iki karakterin toplamıdır (@cor:mck-index-two) ve $\chi^{(3, 1, 1)}$, @prop:chor-sym-alt önermesinin formülü gereğince $\chi^{(4, 1)}$'in dış karesidir.
 
-::: corollary cor:symr-rational ($S_n$'nin karakterleri tam sayılardır)
+::: corollary cor:symr-rational ($S_n$'nin karakterleri tam sayılardır) {lean="none: the proof needs the action of a Galois group on the values of characters, which is long and left to a later pass"}
 $S_n$'nin her karakteri tam sayı değerler alır.
 :::
 

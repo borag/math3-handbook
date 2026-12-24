@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/A6-modules/01-modules-over-rings/solutions.md
-source_hash: "9f0125e2"
+source_hash: "0d1cc487"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ Eşleme toplamsaldır, birebir örtendir, $1$'i korur ve $\overline{pq} = \bar q
 :::
 
 ::: solution exr:lmod-compute-pairs
-Paketin `CommutingPairClasses(2)` fonksiyonu $88$ çift ve $28$ sınıf döndürür. Elle: iki skaler matris $16$ matrisin hepsiyle değişmelidir ve diğer $14$ matrisin her birinin komütantı $2$ boyutludur, yani $4$ elemanlıdır. Böylece $2 \cdot 16 + 14 \cdot 4 = 88$ çift vardır. Sınıflar da elle sayılabilir. $A$'yı eşlenme farkıyla sabitleyin: $0$, $I$, $N$, $I + N$, $\operatorname{diag}(1, 0)$ ve $x^2 + x + 1$'in eşlik matrisi $C$ arasından. $A = 0$ ve $A = I$ için $B$, eşlenme farkıyla herhangi bir matristir, bu da her biri için $6$ sınıf verir. Diğer dört için komütant $4$ elemanlıdır ve komütantın tersinir elemanları bunların her birini eşlemede sabit bırakır, bu da her biri için $4$ sınıf verir. Toplam $6 + 6 + 4 \cdot 4 = 28$'dir.
+Paketin `CommutingPairClasses(2)` fonksiyonu $88$ çift ve $28$ sınıf döndürür. Elle: iki skaler matris $16$ matrisin hepsiyle değişmelidir ve diğer $14$ matrisin her birinin komütantı $2$ boyutludur, yani $4$ elemanlıdır. Böylece $2 \cdot 16 + 14 \cdot 4 = 88$ çift vardır. Sınıflar da elle sayılabilir. $A_1$'i eşlenme farkıyla sabitleyin: $0$, $I$, $N$, $I + N$, $\operatorname{diag}(1, 0)$ ve $x^2 + x + 1$'in eşlik matrisi $C$ arasından. $A_1 = 0$ ve $A_1 = I$ için $A_2$, eşlenme farkıyla herhangi bir matristir, bu da her biri için $6$ sınıf verir. Diğer dört için komütant $4$ elemanlıdır ve komütantın tersinir elemanları bunların her birini eşlemede sabit bırakır, bu da her biri için $4$ sınıf verir. Toplam $6 + 6 + 4 \cdot 4 = 28$'dir.
 :::
 
 ::: solution exr:lmod-lean-units

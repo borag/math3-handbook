@@ -1,7 +1,7 @@
 ---
 title: Matris grupları
 source: content/G4-manifolds/12-lie-groups/02-lgp-matrix-groups.md
-source_hash: "e1011f26"
+source_hash: "9f2ac0ef"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $\mathrm{GL}_n(\mathbb{R})$'nin hem kapalı bir alt kümesi hem de gömülü bir
 
 Eşlenik devrik için $A^* = \bar{A}^{\mathsf{T}}$ ve $J = \operatorname{diag}(1, 1, -1)$ yazarız. Sonraki önermedeki gruplar ortogonal grup $O(n)$, özel ortogonal grup $SO(n)$ ve özel doğrusal grup $SL(n, \mathbb{R})$'dir. Bunlara ek olarak üniter grup $U(n) = \{ A \in \mathrm{GL}_n(\mathbb{C}) : A^* A = I \}$, özel üniter grup $SU(n) = \{ A \in U(n) : \det A = 1 \}$ ve @prop:sie-lorentz içindeki $O(2, 1)$ grubu da vardır.
 
-::: proposition prop:lgp-dimensions (Klasik gruplar)
+::: proposition prop:lgp-dimensions (Klasik gruplar) {lean="none: Mathlib has the classical matrix groups, but not their structure as Lie groups"}
 Tablodaki her grup bir matris Lie grubudur. Boyutları ve $I$'daki teğet uzayları gösterilmiştir.
 
 | grup | boyut | $I$'daki teğet uzay |

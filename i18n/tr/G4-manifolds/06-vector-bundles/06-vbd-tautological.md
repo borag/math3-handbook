@@ -1,7 +1,7 @@
 ---
 title: Totolojik demet
 source: content/G4-manifolds/06-vector-bundles/06-vbd-tautological.md
-source_hash: "2ec06aa0"
+source_hash: "8584381f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Bu oran $\mathbf{x}$ seçimine bağlı değildir ve $U_i \cap U_j$ üzerinde hi�
 
 $\mathbb{R}P^1$ uzayı bir çemberdir. $h(\cos t, \sin t) = [\cos\tfrac{t}{2} : \sin\tfrac{t}{2}]$ dönüşümü bir $S^1 \to \mathbb{R}P^1$ difeomorfizmasıdır: $t$ değeri $2\pi$ kadar değişince $(\cos\tfrac{t}{2}, \sin\tfrac{t}{2})$ vektörü kendi negatifine geçer ve bu aynı doğrudur. Nokta $S^1$ üzerinde bir kez dönerken doğru yarım tur döner. $\gamma^1_1$ demetinin lifi de onunla birlikte döner, bu yüzden Möbius şeridindeki gibi ters dönmüş olarak geri gelir.
 
-::: proposition prop:vbd-tautological-mobius (Projektif doğru üzerindeki totolojik demet)
+::: proposition prop:vbd-tautological-mobius (Projektif doğru üzerindeki totolojik demet) {lean="none: the statement uses the smooth structure of the projective line, which this library has not defined yet"}
 $$ [t, v] \mapsto \Big( \big[ \cos\tfrac{t}{2} : \sin\tfrac{t}{2} \big], \ v \big( \cos\tfrac{t}{2}, \sin\tfrac{t}{2} \big) \Big) $$ {#eq:vbd-tautological-mobius}
 dönüşümü, $h$ difeomorfizması üzerinden, Möbius şeridi $E_1$'den $\gamma^1_1$'e bir demet izomorfizmasıdır. Yani $\gamma^1_1$ bir Möbius şerididir.
 :::
@@ -41,7 +41,7 @@ Dönüşüm iyi tanımlıdır: noktanın öbür adı $[t + 2\pi, -v]$, $-(\cos\t
 
 ## Sıfırsız kesit yoktur
 
-::: proposition prop:vbd-tautological-nontrivial (Totolojik demet aşikâr değildir)
+::: proposition prop:vbd-tautological-nontrivial (Totolojik demet aşikâr değildir) {lean="none: this library has not stated it yet"}
 $n \ge 1$ için $\gamma^1_n$ demetinin her sürekli kesitinin bir sıfırı vardır. Yani $\gamma^1_n$ aşikâr değildir.
 :::
 

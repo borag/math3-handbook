@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N13-harmonic-analysis/02-interpolation-of-operators/summary.md
-source_hash: "dec50cc3"
+source_hash: "fb862c75"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,9 +21,9 @@ reviewed_by: ""
 
 | Sembol | Anlamı | Kısım |
 | --- | --- | --- |
-| $S$ | Re z'nin 0 ile 1 arasında olduğu kapalı şerit | @sec:hip-three-lines |
+| $S$ | $\operatorname{Re} z$'nin 0 ile 1 arasında olduğu kapalı şerit | @sec:hip-three-lines |
 | $M_0, M_1$ | iki uç noktadaki sınırlar | @sec:hip-riesz-thorin |
-| $f^*$ | f'nin azalan yeniden düzenlemesi | @sec:hip-lorentz |
+| $f^*$ | $f$'nin azalan yeniden düzenlemesi | @sec:hip-lorentz |
 | $L^{p,q}(\mu)$ | Lorentz uzayı | @sec:hip-lorentz |
-| $T_a$ | x'in uzunluğunun a - n kuvvetiyle evrişim | @sec:hip-fractional |
+| $T_a$ | $x$'in uzunluğunun $a - n$ kuvvetiyle evrişim | @sec:hip-fractional |
 | $T_z$ | analitik bir operatör ailesi | @sec:hip-stein |

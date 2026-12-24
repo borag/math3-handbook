@@ -1,7 +1,7 @@
 ---
 title: "Etki değişkenleri"
 source: content/C8-classical-mechanics/10-liouville-arnold/06-larn-actions.md
-source_hash: "94efa55e"
+source_hash: "a577e9ac"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ $dw$'nin kapalı bir eğri üzerindeki integrali $0$'dır ve iddia çıkar.
 
 Etkiler, tor hareket ettiğinde yararlı olur. Bunun için $\mathcal{T}$'nin yakınındaki torların pürüzsüz biçimde bir araya gelmesi gerekir.
 
-::: lemma lem:larn-neighbor-tori (Torlar aileler hâlinde gelir)
+::: lemma lem:larn-neighbor-tori (Torlar aileler hâlinde gelir) {lean="none: Mathlib has no smooth families of invariant tori over the values of the integrals"}
 $\mathcal{T}$, $M_{f^0}$'ın kompakt bir regüler bileşeni olsun. $f^0$ etrafında bir $B$ açık yuvarı, $N$'de bir $W \supseteq \mathcal{T}$ açık kümesi ve şu özellikleri taşıyan $v_1, \dots, v_n \colon B \to \mathbb{R}^n$ ve $\sigma \colon B \to W$ pürüzsüz dönüşümleri vardır. Her $f \in B$ için $v_1(f), \dots, v_n(f)$ vektörleri $\mathbb{R}^n$'nin bir tabanıdır ve
 $$ \Psi(\varphi, f) = g^{\tau}(\sigma(f)) , \quad \tau = \sum_j\frac{\varphi_j}{2\pi}v_j(f) , \qquad F(\Psi(\varphi, f)) = f , $$ {#eq:larn-family}
 bir $\Psi \colon T^n \times B \to W$ difeomorfizması tanımlar. Demek ki $f \in B$ olan her $W \cap M_f$, $M_f$'nin bir regüler bileşenidir ve bir tordur.
@@ -72,7 +72,7 @@ $B$ yeterince küçükse $\Gamma(f)$'yi üretirler. Aksi hâlde $f^k \to f^0$ ve
 
 Üzerinde yalnızca $\varphi_j$'nin değiştiği $\gamma_j(f)$ eğrileri şimdi $f$ ile pürüzsüz biçimde hareket eder. Demek ki etkiler $B$ üzerinde $I_j(f)$ pürüzsüz fonksiyonlarıdır.
 
-::: lemma lem:larn-actions-independent (Etkiler koordinatlardır)
+::: lemma lem:larn-actions-independent (Etkiler koordinatlardır) {lean="none: the proof needs a smooth family of invariant tori, which Mathlib does not have"}
 @lem:larn-neighbor-tori lemmasındaki durumda, $W$ üzerinde $\omega = -d\lambda$ olsun. O zaman
 $$ \frac{\partial I_j}{\partial f_i}(f) = \frac1{2\pi}v_j^i(f) , $$ {#eq:larn-action-derivative}
 burada $v_j^i$, $v_j$'nin $i$'inci bileşenidir. Özel olarak $\det(\partial I_j/\partial f_i) \ne 0$'dır ve $W$ üzerinde $I_j \circ F$'nin Hamilton alanının akışı $\varphi_j \mapsto \varphi_j + s$'dir. Periyodu $2\pi$'dir.

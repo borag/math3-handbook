@@ -1,7 +1,7 @@
 ---
 title: Kesme elemesinin sonuçları
 source: content/F7-type-theory/04-cut-elimination/05-cutel-consequences.md
-source_hash: "61ef445b"
+source_hash: "6f8b2270"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ $\Rightarrow A \vee B$ sekuenti LJ + Cut'ta türetilebiliyorsa, $\Rightarrow A$ 
 
 Alt formül özelliği formülleri sınırlar ama solda bir formülün kopya sayısını sınırlamaz. Ayrıca $\mathrm{L}{\to}$ kuralı esas formülünü sol öncülünde tutar. Bu yüzden @sec:cutel-sequents kısmındaki arama sonsuza kadar sürebilir ve @sec:cutel-g4ip kısmı aramanın sürdüğü bir sekuent gösterir. @sec:cutel-structural kısmındaki yapısal kurallar, aramamız gereken yüksekliğe bir sınır verir.
 
-::: proposition prop:cutel-decidable (LJ karar verilebilirdir)
+::: proposition prop:cutel-decidable (LJ karar verilebilirdir) {lean="none: the proof needs the equivalence of G4ip and LJ or the Hauptsatz, which are not yet in Lean"}
 Öyle bir algoritma vardır ki her sekuent için, onun LJ'de türetilebilir olup olmadığına karar verir.
 :::
 
@@ -62,7 +62,7 @@ Demek ki $S$ ancak ve ancak yüksekliği en çok $s \cdot 2^s$ olan bir türetim
 
 $A \to B$ klasik mantığın bir totolojisiyse ve $A$ ile $B$ bazı atomları paylaşıyorsa, paylaşılan atomlardan kurulu öyle bir $I$ formülü vardır ki $A \to I$ ve $I \to B$ totolojidir. $I$ olarak, “$A$'nın $B$'de bulunmayan atomlarına $A$'yı doğru yapan bir atama vardır” diyen formülü alın. Bu formül, sonlu sayıdaki seçim üzerinden $\vee$ ile yazılır. Craig teoremi yüklem mantığı için kesmesiz bir hesapla ispatladı [@craig1957]. Sezgici mantıkta doğruluk tabloları kullanılamaz, ama kesmesiz türetim formülü verir.
 
-::: theorem thm:cutel-interpolation (Craig interpolasyonu)
+::: theorem thm:cutel-interpolation (Craig interpolasyonu) {lean="none: the proof needs the Hauptsatz, which is not yet in Lean"}
 $\Gamma_1, \Gamma_2 \Rightarrow C$ LJ'de türetilebilir olsun. O zaman öyle bir $I$ formülü vardır ki $\Gamma_1 \Rightarrow I$ ve $\Gamma_2, I \Rightarrow C$ LJ'de türetilebilir ve $I$'nın her atomu hem $\Gamma_1$'de hem de $\Gamma_2, C$'de bulunur. Özel olarak, $A \Rightarrow B$ türetilebiliyorsa, $A \Rightarrow I$ ve $I \Rightarrow B$ türetilebilir olan ve atomları hem $A$'da hem $B$'de bulunan bir $I$ formülü vardır.
 :::
 

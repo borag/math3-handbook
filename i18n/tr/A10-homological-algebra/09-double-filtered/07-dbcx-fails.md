@@ -1,7 +1,7 @@
 ---
 title: "Ne zaman bozulur"
 source: content/A10-homological-algebra/09-double-filtered/07-dbcx-fails.md
-source_hash: "4eb9d70c"
+source_hash: "2190af27"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $\mathbb{Z}/4$'lerden yarı düzlem. $(n, 0)$'daki $2$ elemanı soldan $1$'in g�
 ::: example ex:dbcx-not-complete (Bütün katmanlar asiklik)
 $C$, $0$ ve $1$ derecelerinde $\mathbb{Z} \xrightarrow{3} \mathbb{Z}$ olsun. $p \geq 0$ için $F^pC = 2^pC$ ve $p < 0$ için $F^pC = C$ olsun. Her $p \geq 0$ katmanı $\mathbb{Z}/2 \xrightarrow{3} \mathbb{Z}/2$'dir ve bu bir izomorfizmadır. Demek ki $E_1 = 0$'dır. Ama $H^1(C) = \mathbb{Z}/3$'tür.
 
-Filtrasyon tüketendir ve $\bigcap_p F^pC = 0$'dır. Alttan sınırlı değildir. $2^p$, $3$ modülünde tersinir olduğundan $F^pH^1(C)$ toplamı her $p$ için $\mathbb{Z}/3$'ün tamamıdır. Katmanlar bir sayıyı yalnızca son ikili basamaklarından görür ve bu basamaklarla $3$ tersinirdir: $3^{-1} = 1 - 2 + 4 - 8 + \cdots$ serisi $2$-sel tam sayılarda yakınsar. $\mathbb{Z}$'nin yerine tamlanışını koyarsak kompleks asiklik olur ve sayfa ile limit yeniden uyuşur.
+Filtrasyon tüketendir ve $\bigcap_p F^pC = 0$'dır. Alttan sınırlı değildir. $2^p$, $3$ modülünde tersinir olduğundan $F^pH^1(C)$ grubu her $p$ için $\mathbb{Z}/3$'ün tamamıdır. Katmanlar bir sayıyı yalnızca son ikili basamaklarından görür ve bu basamaklarla $3$ tersinirdir: $3^{-1} = 1 - 2 + 4 - 8 + \cdots$ serisi $2$-sel tam sayılarda yakınsar. $\mathbb{Z}$'nin yerine tamlanışını koyarsak kompleks asiklik olur ve sayfa ile limit yeniden uyuşur.
 :::
 
 Demek ki bir sayfayı kullanmadan önce, filtrasyonunun bütün elemanlara ulaştığını ve her derecede yeterince uzakta $0$ olduğunu kontrol edin. Tam filtrasyonlar için de teoremler vardır [@weibel1994, Kısım 5.5], ama bunlara gereksinmiyoruz.

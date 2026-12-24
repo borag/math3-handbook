@@ -2,7 +2,7 @@
 title: "Pürüzsüz ve tekil noktalar"
 label: sec:rlr-opening
 source: content/A7-commutative-algebra/11-regular-local-rings/01-rlr-opening.md
-source_hash: "d3f32c84"
+source_hash: "f7268e36"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $k$ içinde $2 \ne 0$ ise $2 + v$, noktadaki değeri $2$ olduğundan yerel halka
 
 *$(0, 0)$'da.* Bu kez $\mathfrak{m} = (x, y)$'dir ve $y^2 = x^3$ denkleminin doğrusal terimi yoktur. $\mathfrak{m}^2$ ideali $x^2$, $xy$ ve $y^2$ ile üretilir. Demek ki denklem, $\mathfrak{m}^2$ modülünde $x$ ile $y$ arasında hiçbir bağıntı vermez ve sonraki kısım bunu, $\mathfrak{m}$'nin iki üretece ihtiyaç duyduğunun bir ispatına dönüştürür.
 
-Demek ki boyutu $1$ olan halkanın maksimal idealinin üreteci pürüzsüz noktada bir tane, köşede iki tanedir. @eq:hsam-embedding gereğince üreteç sayısı hiçbir zaman boyutun altında değildir. Köşe bir fazlalık olarak görülür.
+Demek ki boyutu $1$ olan halkanın maksimal idealinin üreteci pürüzsüz noktada bir tane, sivri noktada iki tanedir. @eq:hsam-embedding gereğince üreteç sayısı hiçbir zaman boyutun altında değildir. Sivri nokta bir fazlalık olarak görülür.
 
 ## Halkanın içindeki türev
 

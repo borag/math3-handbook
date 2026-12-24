@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/T5-local-fields/08-different-discriminant/solutions.md
-source_hash: "886bfe03"
+source_hash: "3a438482"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

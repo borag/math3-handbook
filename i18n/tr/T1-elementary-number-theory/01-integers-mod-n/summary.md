@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/T1-elementary-number-theory/01-integers-mod-n/summary.md
-source_hash: "752faceb"
+source_hash: "a372abad"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

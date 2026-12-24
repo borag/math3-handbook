@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N7-functional-analysis/08-spectrum/summary.md
-source_hash: "3dab7e87"
+source_hash: "a7b97d13"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 - Rezolvent özdeşliği ve Cauchy-Riemann denklemleri gereğince $f(R(z) x)$'in çemberler üzerindeki ortalamaları yarıçapa bağlı değildir (@lem:sptr-cauchy-riemann). Demek ki karmaşık bir $X \ne \{0\}$ Banach uzayı üzerindeki bir operatörün spektrumu boş değildir (@thm:sptr-nonempty).
 - Spektral yarıçap $r(T) = \lim_n \lVert T^n \rVert^{1/n}$'dir (@thm:sptr-gelfand) ve $p$ polinomları için $\sigma(p(T)) = p(\sigma(T))$ olur (@prop:sptr-polynomial-mapping). Volterra operatörü için $\sigma(V) = \{ 0 \}$'dır (@prop:sptr-volterra).
 - Öz-eşlenik bir operatörün spektrumu, $\langle x, T x \rangle$'in birim vektörler üzerindeki infimumu ile supremumu arasındadır ve ikisini de içerir (@thm:sptr-self-adjoint). Öz-eşlenik bir $T$ için $|\langle x, T x \rangle|$'in birim vektörler üzerindeki supremumu $\lVert T \rVert$'dir (@prop:sptr-numerical-norm). Normal bir operatörün artık spektrumu yoktur ve $r(T) = \lVert T \rVert$ olur (@thm:sptr-normal-radius).
-- $H^2$ Hardy uzayı üzerinde kaydırma $z$ ile çarpmadır ve sola kaydırmanın özvektörleri $1/(1 - w z)$'dir. Disk üzerinde sınırlı bir holomorf fonksiyon, bir Blaschke çarpımı ile sıfırı olmayan sınırlı bir fonksiyonun çarpımıdır (@prop:sptr-blaschke-factorization).
+- $H^2$ Hardy uzayı üzerinde kaydırma $z$ ile çarpmadır ve sola kaydırmanın özvektörleri $1/(1 - w z)$'dir. Disk üzerinde özdeş olarak $0$ olmayan sınırlı bir holomorf fonksiyon, bir Blaschke çarpımı ile sıfırı olmayan sınırlı bir fonksiyonun çarpımıdır (@prop:sptr-blaschke-factorization).
 
 ## Semboller
 

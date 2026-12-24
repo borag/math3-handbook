@@ -1,7 +1,7 @@
 ---
 title: "Frobenius karşılıklılığı"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/03-indr-reciprocity.md
-source_hash: "387bedd0"
+source_hash: "29e9334b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Dereceler uyuşur: $\operatorname{Ind}\psi(1) = 2\psi(1)$ her durumda $2$'dir.
 $S_3$'ün (üstte) ve $C_3$'ün (altta) indirgenemez karakterleri. $m(\chi, \psi) = \langle \operatorname{Res}\chi, \psi \rangle = \langle \chi, \operatorname{Ind}\psi \rangle$, $0$'dan farklı olduğunda bir ayrıt $\chi$ ile $\psi$'yi birleştirir; burada böyle her sayı $1$'dir. $S_3$'ün bir karakterinin altındaki ayrıtlar onun kısıtlamasını verir. $C_3$'ün bir karakterinin üstündeki ayrıtlar ondan indüklenmiş karakteri verir.
 :::
 
-::: corollary cor:indr-constituent (İndüklenmiş karakterlerin bileşenleri)
+::: corollary cor:indr-constituent (İndüklenmiş karakterlerin bileşenleri) {lean="none: Mathlib has induced representations but not the formula for their characters, and the proof is left to a later pass"}
 $\chi \in \operatorname{Irr}(G)$ olsun.
 
 1. $m(\chi, \psi) \ne 0$ olan bir $\psi \in \operatorname{Irr}(H)$ vardır. Böyle her $\psi$, $\operatorname{Res}\chi$'nin bir indirgenemez bileşenidir; o zaman $\chi$ de $\operatorname{Ind}\psi$'nin bir indirgenemez bileşenidir.

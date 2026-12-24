@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/D12-algorithms/06-graph-algorithms/notes.md
-source_hash: "41c18325"
+source_hash: "b9017669"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

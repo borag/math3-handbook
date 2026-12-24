@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/D4-probabilistic-method/11-derandomization/solutions.md
-source_hash: "981675f9"
+source_hash: "cfb7bc98"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -150,7 +150,7 @@ Her $j$ için olasılığı pozitif olan bir $v_j$ değeri seçin. Bağımsızl�
 :::
 
 ::: hint exr:drnd-lattice
-Birbirinden bağımsız olarak $p_j$ olasılıkla $q_j = 1$ ve $D_i = \sum_j a_{ij} (q_j - p_j)$ olsun. Her terimin beklenen değeri 0'dır ve değerleri uzunluğu $a_{ij} \le 1$ olan bir aralıktadır, dolayısıyla $\mathbb{E} e^{\pm \lambda a_{ij} (q_j - p_j)} \le e^{\lambda^2/8}$ olur. $Z = \sum_i e^{-\lambda t} (e^{\lambda D_i} + e^{-\lambda D_i})$ kullanın. Koşullu beklenen değeri, $p e^{\lambda a (1-p)} + (1-p) e^{-\lambda a p}$ biçimindeki kesin çarpanların çarpımıdır, dolayısıyla hesaplanabilir. $t = \sqrt{n \ln(4m)/2}$ ve $\lambda = 4t/n$ ile $U_0 \le 2m \, e^{-\lambda t + \lambda^2 n/8} = 2m \, e^{-2t^2/n} = 1/2$ olur. O zaman @prop:drnd-estimator $q$'yu verir.
+Birbirinden bağımsız olarak $p_j$ olasılıkla $q_j = 1$ ve $D_i = \sum_j a_{ij} (q_j - p_j)$ olsun. Her terimin beklenen değeri 0'dır ve değerleri uzunluğu $a_{ij} \le 1$ olan bir aralıktadır, dolayısıyla $\mathbb{E} e^{\pm \lambda a_{ij} (q_j - p_j)} \le e^{\lambda^2/8}$ olur. $Z = \sum_i e^{-\lambda t} (e^{\lambda D_i} + e^{-\lambda D_i})$ kullanın. Koşullu beklenen değeri, $p e^{\lambda a (1-p)} + (1-p) e^{-\lambda a p}$ biçimindeki kesin çarpanların çarpımlarının bir toplamıdır, dolayısıyla hesaplanabilir. $t = \sqrt{n \ln(4m)/2}$ ve $\lambda = 4t/n$ ile $U_0 \le 2m \, e^{-\lambda t + \lambda^2 n/8} = 2m \, e^{-2t^2/n} = 1/2$ olur. O zaman @prop:drnd-estimator $q$'yu verir.
 :::
 
 ::: hint exr:drnd-cube-lines

@@ -1,7 +1,7 @@
 ---
 title: "Altı standart sapma"
 source: content/D4-probabilistic-method/10-discrepancy/04-dsc-spencer.md
-source_hash: "a1a8f45c"
+source_hash: "38c50133"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Spencer 1985'te, $n$ nokta üzerindeki $n$ kümenin diskrepansının en çok $6 
 $\sqrt{n}$ mertebesi olabilecek en iyisidir. @thm:dsc-hadamard-lower gereğince $n$ mertebeli Hadamard kümelerinin diskrepansı en az $\sqrt{n}/2$'dir; @prop:dsc-random-lower gereğince rastgele sistemlerin çoğu için de, $\sqrt{n}/8$ ile, böyledir. Demek ki her $n$ için, $n$ nokta üzerinde $n$ kümeden oluşan her sistemin $\operatorname{disc} \le K \sqrt{n}$ eşitsizliğini sağladığı en iyi $K$ sabiti 1 ile 6 arasındadır, çünkü bir noktalı bir küme bile $K \ge 1$ gerektirir.
 
 ::: pitfall pit:dsc-constants (Büyük sabitler)
-@thm:dsc-random teoreminin sınırı $\sqrt{2 n \ln(2n)}$, @thm:dsc-spencer teoreminin sınırı $120 \sqrt{n}$'dir. $n = 10^6$ için bunlar yaklaşık $5386$ ve $120\,000$'dir. $120 \sqrt{n}$ sınırı yalnızca $2 \ln(2n) > 14\,400$ olduğunda daha küçüktür; $6 \sqrt{n}$ bile yalnızca $n > e^{18}/2 > 3 \cdot 10^7$ için daha küçüktür. Teorem, büyüme mertebesi üzerine bir ifadedir.
+@thm:dsc-random teoreminin sınırı $\sqrt{2 n \ln(2n)}$, @thm:dsc-spencer teoreminin sınırı $120 \sqrt{n}$'dir. $n = 10^6$ için bunlar yaklaşık $5387$ ve $120\,000$'dir. $120 \sqrt{n}$ sınırı yalnızca $2 \ln(2n) > 14\,400$ olduğunda daha küçüktür; $6 \sqrt{n}$ bile yalnızca $n > e^{18}/2 > 3 \cdot 10^7$ için daha küçüktür. Teorem, büyüme mertebesi üzerine bir ifadedir.
 :::
 
 ::: check chk:dsc-spencer

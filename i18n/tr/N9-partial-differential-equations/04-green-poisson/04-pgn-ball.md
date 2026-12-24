@@ -1,7 +1,7 @@
 ---
 title: "Yuvar"
 source: content/N9-partial-differential-equations/04-green-poisson/04-pgn-ball.md
-source_hash: "5251eb7a"
+source_hash: "e24b981c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $r$ yarıçaplı bir çemberde $x$'in, $|x| \, |\tilde x| = r^2$ olan $\tilde x$
 
 Demek ki $|y| = r$ için $\Phi(y - x)$ değeri $\Phi\big( \frac{|x|}{r} (y - \tilde x) \big)$'e eşittir ve bu, $y$'nin fonksiyonu olarak, yuvarın dışındaki $\tilde x$ dışında harmoniktir. @prop:plp-rotation gereğince $\frac{|x|}{r}$ çarpanı bunu bozmaz. $x = 0$ için küre üzerindeki değer $\Phi(r e_1)$ sabitidir. Demek ki yuvarın Green fonksiyonu şudur:
 $$ G(x, y) = \Phi(y - x) - \Phi\Big( \frac{|x|}{r} (y - \tilde x) \Big) \quad (x \ne 0) , \qquad G(0, y) = \Phi(y) - \Phi(r e_1) . $$ {#eq:pgn-ball-green}
-$n = 3$ için ikinci terim, $\tilde x$'teki $-\frac{r}{|x|}$ yükünün potansiyelidir. Görüntü yükü $1$'den büyüktür. Yukarıdaki hesap, bu kez bütün $y$'ler için, şunu verir:
+$n = 3$ için ikinci terim, $\tilde x$'teki $-\frac{r}{|x|}$ yükünün potansiyelidir. Görüntü yükü mutlak değerce $1$'den büyüktür. Yukarıdaki hesap, bu kez bütün $y$'ler için, şunu verir:
 $$ \frac{|x|^2}{r^2} |y - \tilde x|^2 = \frac{|x|^2 |y|^2}{r^2} - 2 x \cdot y + r^2 . $$ {#eq:pgn-symmetric-form}
 Bu, @prop:pgn-symmetry önermesinin istediği gibi $x$ ve $y$'ye göre simetriktir ve $x = 0$'ı da kapsar.
 

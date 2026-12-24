@@ -1,7 +1,7 @@
 ---
 title: Geriye bakış
 source: content/N3-real-analysis/14-stone-weierstrass/08-sw-looking-back.md
-source_hash: "509563ab"
+source_hash: "ac7d229f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

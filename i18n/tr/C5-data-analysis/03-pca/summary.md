@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/C5-data-analysis/03-pca/summary.md
-source_hash: "71e8dfeb"
+source_hash: "ccf9790f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,10 +18,10 @@ reviewed_by: ""
 
 ## Semboller
 
-| Sembol | Anlamı | Kısım |
+| Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $V_k$ | ilk k yükün p'ye k boyutlu matrisi | @sec:eym-svd |
+| $V_k$ | ilk $k$ yükün $p$'ye $k$ boyutlu matrisi | @sec:eym-svd |
 | $A_k$ | bir $A$ matrisinin $k$ ranklı kesik tekil değer ayrışımı | @sec:eym-svd |
-| $\Phi(x)$ | simetrik bir ayar fonksiyonu, R^nu üzerinde permütasyonlar ve işaret değişiklikleri altında değişmez bir norm | @sec:eym-milestone |
+| $\Phi(x)$ | simetrik bir ayar fonksiyonu, $\mathbb{R}^\nu$ üzerinde permütasyonlar ve işaret değişiklikleri altında değişmez bir norm | @sec:eym-milestone |
 | $\lVert A \rVert_*$ | bir matrisin nükleer normu, tekil değerlerinin toplamı | @sec:eym-milestone |
-| $B$ | uzaklıkların karelerinden oluşan bir D matrisinin çift merkezlenmiş -JDJ/2 matrisi | @sec:eym-mds |
+| $B$ | uzaklıkların karelerinden oluşan bir $D$ matrisinin çift merkezlenmiş $-JDJ/2$ matrisi | @sec:eym-mds |

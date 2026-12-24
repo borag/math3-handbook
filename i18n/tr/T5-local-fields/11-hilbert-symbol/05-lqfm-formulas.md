@@ -1,14 +1,14 @@
 ---
 title: "Formüller"
 source: content/T5-local-fields/11-hilbert-symbol/05-lqfm-formulas.md
-source_hash: "ab286569"
+source_hash: "b3aa1780"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $q$ tek sayı olsun. Bir $u \in U_K$ birimi için $\left(\frac u\pi\right)$, $u$'nun $k$'deki sınıfı bir kareyse $1$, değilse $-1$ olsun. $K = \mathbb{Q}_p$ ve bir $u$ tam sayısı için bu, $\left(\frac up\right)$ [[legendre-symbol|Legendre sembolüdür]]. $k^{\times 2}$'nin $k^\times$'teki indeksi $2$ olduğundan sembol $u$'ya göre çarpımsaldır. Ayrıca $\left(\frac{-1}\pi\right) = (-1)^{(q - 1)/2}$'dir, çünkü $k^\times$, mertebesi $q - 1$ olan devirli bir gruptur.
 
-$\mathbb{Z}_2$'nin bir $u$ birimi için $e(u)$ ve $o(u)$, şu tam sayıların $2$ modülündeki sınıfları olsun:
+$\mathbb{Z}_2$'nin bir $u$ birimi için $e(u)$ ve $o(u)$, şu $2$-adik tam sayıların $2$ modülündeki sınıfları olsun:
 $$ e(u) = \frac{u - 1}2 , \qquad o(u) = \frac{u^2 - 1}8 . $$ {#eq:lqfm-eo}
 Bunlar yalnızca $u$'nun $8$ modülündeki sınıfına bağlıdır:
 
@@ -78,7 +78,7 @@ Köşegen boş değildir. $(a, a) = (a, -1)$'dir ve bu, $a = 3, 7, 6, 14$ için 
 :::
 
 ::: pitfall pit:lqfm-diagonal (Bir sayının kendisiyle sembolü)
-Genel olarak $(a, a)$, $1$ değildir. Doğru kurallar $(a, -a) = 1$ ve $(a, a) = (a, -1)$'dir. $z^2 = ax^2 + ay^2$ denkleminin ancak ve ancak $a$, $K(\sqrt{-1})$'den bir normsa, yani $a$, $K$'de iki karenin toplamıysa bir sıfırı vardır.
+$(a, a)$ sembolü $1$ olmak zorunda değildir. Doğru kurallar $(a, -a) = 1$ ve $(a, a) = (a, -1)$'dir. $z^2 = ax^2 + ay^2$ denkleminin ancak ve ancak $a$, $K(\sqrt{-1})$'den bir normsa, yani $a$, $K$'de iki karenin toplamıysa bir sıfırı vardır.
 :::
 
 ## Yalnızca karelerden bir ispat

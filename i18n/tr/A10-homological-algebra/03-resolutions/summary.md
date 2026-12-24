@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A10-homological-algebra/03-resolutions/summary.md
-source_hash: "28e846ac"
+source_hash: "142f6a59"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,8 +19,8 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $P_n$ | bir projektif çözülümün $-n$ derecesindeki terimi | @sec:resl-objects |
-| $\mathbb{Z}_U$ | sabit demetin, U açık kümesinin dışında sapı 0 olan alt demeti | @sec:resl-enough-injectives |
-| $\Omega_n(P)$ | P çözülümündeki n'inci syzygy | @sec:resl-length |
+| $\mathbb{Z}_U$ | sabit demetin, $U$ açık kümesinin dışında sapı 0 olan alt demeti | @sec:resl-enough-injectives |
+| $\Omega_n(P)$ | $P$ çözülümündeki $n$'inci syzygy | @sec:resl-length |
 | $\operatorname{pd} M$ | bir modülün projektif boyutu | @sec:resl-length |
 | $\operatorname{id} M$ | bir modülün injektif boyutu | @sec:resl-length |
 | $E(M)$ | bir modülün injektif zarfı | @sec:resl-hulls |

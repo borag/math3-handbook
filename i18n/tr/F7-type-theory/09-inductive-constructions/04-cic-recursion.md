@@ -1,7 +1,7 @@
 ---
 title: "Özyineleyiciler ve korumalı sabit noktalar"
 source: content/F7-type-theory/09-inductive-constructions/04-cic-recursion.md
-source_hash: "98761fb7"
+source_hash: "1c910cdc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ fix add (n m : nat) {struct m} : nat := match m with O => n | S k => S (add n k)
 
 Buradaki `add n k` çağrısı, `m`'nin bir parçası olan `k` üzerindedir.
 
-::: definition def:cic-guard (Koruma koşulu)
+::: definition def:cic-guard (Koruma koşulu) {lean="none: the terms in Lean have no fixpoints and no match"}
 $\mathrm{fix}\,f\,(x_1 : A_1) \cdots (x_k : A_k) : B := t$ sabit noktasını ve özyinelemeli argüman $x_i$'yi alın; burada $A_i$, $T\,\vec{p}$ biçiminde bir tümevarımsal tiptir. $x_i$ üzerindeki ya da $x_i$'den yapısal olarak daha küçük bir terim üzerindeki bir `match`'in bir dalını alın. Bu dalda bir özyinelemeli argümana bağlanan bir değişken $x_i$'den yapısal olarak daha küçüktür; böyle bir değişkenin argümanlara uygulanmış hâli de öyledir. $t$ içindeki $f$'nin her geçişi en az $i$ argümana uygulanmışsa ve $i$. argümanı $x_i$'den yapısal olarak daha küçükse, sabit nokta **koruma koşulu**nu (guard condition) sağlar. Sabit nokta, yalnızca $i$. argümanı argümanlara uygulanmış bir kurucu olduğunda, $f$ yerine sabit noktanın konduğu gövdesine adım atar.
 :::
 
@@ -24,7 +24,7 @@ Her an açılabilen bir sabit nokta, korumalı olsa bile, sonsuza dek açılırd
 `nat` üzerinde iki sabit nokta. Üstte `add`, kendini `k` üzerinde çağırır; `k`, `m` üzerindeki `match` tarafından `S k` dalında bağlanır, bu yüzden çağrı korumayı geçer. Altta `f`, kendini `S k` üzerinde çağırır; bu `m`'nin bir parçası değildir ve çekirdek onu reddeder. Koruma olmasaydı `f 1` sonsuza dek açılırdı.
 :::
 
-::: proposition prop:cic-recursor-guard (Özyineleyiciler ve korumalı sabit noktalar)
+::: proposition prop:cic-recursor-guard (Özyineleyiciler ve korumalı sabit noktalar) {lean="none: the terms in Lean have no fixpoints and no match"}
 1. İndisi olmayan her kabul edilebilir $T$ tümevarımsal tipi için, $T.\mathrm{rec}$ korumalı bir sabit nokta ve bir `match` ile tanımlanabilir ve onun ι-kuralları çevrimle geçerlidir.
 2. Tersine, Giménez'in koruma koşulunu sağlayan her sabit nokta özyineleyicilerle yazılabilir [@gimenez1995].
 :::

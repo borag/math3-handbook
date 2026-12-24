@@ -1,7 +1,7 @@
 ---
 title: SU(2) ve SO(3)
 source: content/G4-manifolds/12-lie-groups/07-lgp-su2-so3.md
-source_hash: "8da175d5"
+source_hash: "a1f6130b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $v$ ve $w$ saf kuaterniyonları için @eq:lgp-hamilton çarpım kuralları şunu
 $$ vw = -\, v \cdot w + v \times w , $$ {#eq:lgp-pure-product}
 burada nokta ve çarpı işaretleri $\mathbb{R}^3$'ün iç çarpımı ve vektörel çarpımıdır. Özel olarak $v^2 = -\lVert v \rVert^2$ olur ve $v \perp w$ iken $vw = -wv$ olur. Bir $p$ kuaterniyonu ancak ve ancak $\bar{p} = -p$ ise saftır ve $\overline{pq} = \bar{q} \, \bar{p}$ olur.
 
-::: theorem thm:lgp-su2-so3 (SO(3)'ün çift örtüsü)
+::: theorem thm:lgp-su2-so3 (SO(3)'ün çift örtüsü) {lean="none: the proof is long and is left to a later pass"}
 Bir $q \in S^3$ birim kuaterniyonu için saf $v$ üzerinde $\rho(q)(v) = q v \bar{q}$ olsun.
 
 1. $\rho(q) \in SO(3)$ olur ve $q \mapsto \rho(q)$ dönüşümü bir $\rho \colon S^3 \to SO(3)$ Lie grubu homomorfizmasıdır.
@@ -97,7 +97,7 @@ bunlar $|\theta| < \pi$ olan $g \, R(\mathbf{n}, \theta)$ dönmeleridir. $V_I$ �
 $$ a = \tfrac{1}{2}\sqrt{1 + \operatorname{tr} A} , \qquad (b, c, d) = \frac{(A_{32} - A_{23}, \; A_{13} - A_{31}, \; A_{21} - A_{12})}{4a} . $$ {#eq:lgp-section}
 $V_I$ üzerinde $\operatorname{tr} A > -1$ olduğundan orada $a > 0$ olur ve $s$ süreklidir. $S^3$ içinde $q = a + bi + cj + dk$ için @eq:lgp-rotation-matrix, $\operatorname{tr} \rho(q) = 3a^2 - b^2 - c^2 - d^2 = 4a^2 - 1$ verir. Elemanlar ayrıca $\rho(q)_{32} - \rho(q)_{23} = 4ab$, $\rho(q)_{13} - \rho(q)_{31} = 4ac$ ve $\rho(q)_{21} - \rho(q)_{12} = 4ad$ verir. Dolayısıyla $\rho(q) = A \in V_I$ ise $a \ne 0$ olur ve $a > 0$ iken $s(A) = q$, $a < 0$ iken $s(A) = -q$ olur. $\rho$ örten olduğundan $\rho \circ s$, $V_I$'nın birim dönüşümüdür ve $\rho^{-1}(V_I)$, $a > 0$ olan $s(V_I)$ ile $a < 0$ olan $-s(V_I)$ kümelerinin ayrık birleşimidir. $\rho(q_g q) = g \rho(q)$ olduğundan $\rho^{-1}(V_g)$ ters görüntüsü $q_g \rho^{-1}(V_I)$'dır; bu da $\pm q_g \, s(V_I)$ açık kümelerinin ayrık birleşimidir. Bunların her birinde $\rho$, $V_g$ üzerine sürekli bir birebir örten dönüşümdür ve sürekli tersi $A \mapsto \pm q_g \, s(g^{-1}A)$'dır.
 
-::: lemma lem:lgp-lifting (Çift örtü üzerinden yükseltme)
+::: lemma lem:lgp-lifting (Çift örtü üzerinden yükseltme) {lean="none: this library has not stated it yet"}
 $K$, $[a, b]$ aralığı ya da $[a, b] \times [c, d]$ dikdörtgeni olsun, $f \colon K \to SO(3)$ sürekli olsun, $k_0$, $K$'nın bir köşesi olsun ve $\rho(q_0) = f(k_0)$ olsun. O zaman $\rho \circ \tilde{f} = f$ ve $\tilde{f}(k_0) = q_0$ koşullarını sağlayan tek bir sürekli $\tilde{f} \colon K \to S^3$ vardır.
 :::
 
@@ -105,7 +105,7 @@ $K$, $[a, b]$ aralığı ya da $[a, b] \times [c, d]$ dikdörtgeni olsun, $f \co
 Teklik: $\tilde{f}_1$ ve $\tilde{f}_2$ böyle iki yükseltme ise @thm:lgp-su2-so3 teoreminin 3. maddesi gereğince her $k$ noktasında $\tilde{f}_2(k) = \pm \tilde{f}_1(k)$ olur. $\tilde{f}_2 = \tilde{f}_1$ olan küme ile $\tilde{f}_2 = -\tilde{f}_1$ olan küme kapalıdır, ayrıktır ve $K$'yı örter. $K$ bağlantılı olduğundan ve birincisi $k_0$'ı içerdiğinden birincisi $K$'nın tamamıdır. Varlık: $f^{-1}(V_g)$ kümeleri kompakt $K$'nın bir açık örtüsünü oluşturur. Bu örtünün bir Lebesgue sayısı $\lambda > 0$ vardır: $K$ içinde yarıçapı $\lambda$ olan her yuvar bir üyenin içinde kalır. Değilse, $k_m$ merkezli $1/m$ yarıçaplı yuvarın hiçbir üyede kalmadığı $k_m \in K$ noktaları vardır. Bir alt dizi bir $k$ noktasına yakınsar. Bu nokta, yarıçapı $r$ olan bir yuvarla birlikte bir $f^{-1}(V_g)$ üyesinde yer alır ve $1/m < r/2$ ile $|k_m - k| < r/2$ olduğunda bu yuvar $k_m$ merkezli yuvarı içerir. Şimdi $K$'yı çapı $\lambda$'dan küçük olan küçük aralıklara ya da karelere bölün ve bunları $k_0$ köşesinden başlayarak satır satır sırayla alın. Her $Q$ parçası için bir $g$ ile $f(Q) \subseteq V_g$ olur ve $Q$, önceki parçaların birleşimiyle bağlantılı bir kümede kesişir; ilk parça için yalnızca $k_0$'da kesişir. $Q$ üzerinde $\tilde{f} = \pm q_g \, s(g^{-1} f)$ olsun; işaret, kesişim kümesinin bir noktasında önceki yükseltmeyle uyuşacak şekilde seçilir. O bağlantılı küme üzerinde teklik gereğince hepsinde uyuşur ve parçalar sürekli bir yükseltme oluşturacak şekilde birbirine uyar.
 :::
 
-::: proposition prop:lgp-loop ($2\pi$ kadar dönmelerin döngüsü)
+::: proposition prop:lgp-loop ($2\pi$ kadar dönmelerin döngüsü) {lean="none: the proof needs the lemma on lifting through the double cover, which this library has not stated yet"}
 1. $\gamma$ döngüsü, uç noktalarına göre $I$ noktasındaki sabit döngüye homotop değildir.
 2. $\gamma^2$ döngüsü, uç noktalarına göre $I$ noktasındaki sabit döngüye homotoptur.
 :::

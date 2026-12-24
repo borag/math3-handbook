@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G5-algebraic-topology/06-singular-homology/solutions.md
-source_hash: "3407a65e"
+source_hash: "5f358d07"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -132,7 +132,7 @@ example : d1 * d2 = 0 := by
 ::: solution exr:shom-compute-snf
 1. Program simit için $\mathbb{Z}$, $\mathbb{Z}^2$, $\mathbb{Z}$, projektif düzlem için $\mathbb{Z}$, $\mathbb{Z}/2$, $0$ ve $4$-simpleksin sınırı için $\mathbb{Z}$, $0$, $0$, $\mathbb{Z}$ yazdırır. `homology_test.go` dosyasındaki `TestTriangulations` testi bu değerleri kontrol eder.
 2. Simit için $D_1$'in altı, $D_2$'nin on üç tane $1$ değişmez çarpanı vardır. Projektif düzlem için $D_1$'in beş tane $1$ çarpanı, $D_2$'nin dokuz tane $1$ çarpanı ve bir tane $2$ çarpanı vardır. $4$-simpleksin sınırı için $c = (5, 10, 10, 5)$'tir ve ranklar $4$, $6$, $4$'tür; bütün çarpanlar $1$'dir. Simidin Euler karakteristiği $7 - 21 + 14 = 0 = 1 - 2 + 1$'dir. Projektif düzlem için $6 - 15 + 10 = 1 = 1 - 0 + 0$'dır. $4$-simpleksin sınırı için $5 - 10 + 10 - 5 = 0 = 1 - 0 + 0 - 1$'dir.
-3. Her ayrıt ikinci bir üçgende de bulunduğundan sayılar $c = (7, 21, 13)$ olur. Simidin $2$-çevrimleri yalnızca $14$ üçgenin hepsinin işaretli toplamının katlarıdır ve bunların hiçbiri çıkarılan üçgenden kaçınmaz. Demek ki $Z_2 = 0$, $b_2 = 0$ ve $r_2 = 13$'tür. $r_1 = 6$ rankı değişmez, dolayısıyla $b_1 = 21 - 6 - 13 = 2$ kalır. Bir açık üçgeni çıkarılmış simit, iki çemberin kama toplamına homotopi denktir ve $\chi = 7 - 21 + 13 = -1 = 1 - 2$'dir.
+3. Her ayrıt ikinci bir üçgende de bulunduğundan sayılar $c = (7, 21, 13)$ olur. Simidin $2$-çevrimleri yalnızca $14$ üçgenin hepsinin işaretli toplamının katlarıdır ve bunlardan sıfırdan farklı olan hiçbiri çıkarılan üçgenden kaçınmaz. Demek ki $Z_2 = 0$, $b_2 = 0$ ve $r_2 = 13$'tür. $r_1 = 6$ rankı değişmez, dolayısıyla $b_1 = 21 - 6 - 13 = 2$ kalır. Bir açık üçgeni çıkarılmış simit, iki çemberin kama toplamına homotopi denktir ve $\chi = 7 - 21 + 13 = -1 = 1 - 2$'dir.
 :::
 
 ::: solution exr:shom-prism-proof

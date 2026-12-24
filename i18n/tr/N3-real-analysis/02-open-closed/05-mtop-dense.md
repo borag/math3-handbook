@@ -1,7 +1,7 @@
 ---
 title: Yoğun kümeler ve ayrılabilir uzaylar
 source: content/N3-real-analysis/02-open-closed/05-mtop-dense.md
-source_hash: "fd5f3157"
+source_hash: "90a856a3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

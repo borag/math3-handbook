@@ -1,7 +1,7 @@
 ---
 title: Mertebeler ve ilkel kökler
 source: content/T1-elementary-number-theory/02-primitive-roots/index.md
-source_hash: "ab8abc61"
+source_hash: "f88f9190"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 
 Euler teoremine göre her $a$ tersinir elemanı için $a^{\varphi(n)} \equiv 1 \pmod n$ olur. Bu bölüm, 1 veren en küçük üssü, yani $a$'nın mertebesini arar. Mertebesi olabilecek en büyük değer olan $\varphi(n)$'ye eşit olan tersinir elemana ilkel kök denir; 2, 11 modülünde bir ilkel köktür. O zaman her tersinir eleman onun bir kuvvetidir ve üs bir logaritma gibi işler. Tersinir elemanların çarpımları üslerin toplamlarına dönüşür ve bir $x^k \equiv a$ denkliği doğrusal bir denkliğe dönüşür.
 
-Ana teorem, hangi modüllerin ilkel kökü olduğunu söyler: 2, 4, tek sayı olan asalların kuvvetleri ve bunların iki katları. Asal modül için ispat, Bölüm 1'deki köklerin sayısına ilişkin Lagrange sınırını kullanır. Bölüm daha sonra uygulamalara geçer. İndeksler kuvvet denkliklerini çözer, bebek adım-dev adım yöntemi indeksleri hızlı hesaplar ve Diffie-Hellman anahtar değişimi, büyük asallar için indekslerin hızlı hesaplanamayacağı inancına dayanır. İlkel kökü olmayan modüller için en iyi üssü Carmichael fonksiyonu verir. $1/p$ sayısının ondalık açılımının periyodu, 10'un $p$ modülündeki mertebesidir; bu da bir yüzyıl sonra hâlâ açık olan Artin sanısına götürür.
+Ana teorem, hangi modüllerin ilkel kökü olduğunu söyler: 2, 4, tek sayı olan asalların kuvvetleri ve bunların iki katları. Asal modül için ispat, Bölüm 1'deki köklerin sayısına ilişkin Lagrange sınırını kullanır. Bölüm daha sonra uygulamalara geçer. İndeksler kuvvet denkliklerini çözer, bebek adım-dev adım yöntemi indeksleri hızlı hesaplar ve Diffie-Hellman anahtar değişimi, büyük asallar için indekslerin hızlı hesaplanamayacağı inancına dayanır. İlkel kökü olmayan modüller için en iyi üssü Carmichael fonksiyonu verir. $1/p$ sayısının ondalık açılımının periyodu, 10'un $p$ modülündeki mertebesidir; bu da Artin'in 1927 tarihli sanısına götürür.
 
 ## Hedefler
 

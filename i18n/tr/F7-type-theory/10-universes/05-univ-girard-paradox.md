@@ -1,7 +1,7 @@
 ---
 title: "Girard paradoksu"
 source: content/F7-type-theory/10-universes/05-univ-girard-paradox.md
-source_hash: "7a286e8f"
+source_hash: "1331493d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Yukarıdaki okumada $\Omega$, her tümevarımsal sınıfta bulunduğu için iyi 
 Hurkens paradoksunun adımları, bir terimler zinciri olarak. Soldan: $U$ evreni ile $\tau$ ve $\sigma$ dönüşümleri, $\sigma\,(\tau\,t)\,p = t\,(\lambda y.\,p\,(\tau\,(\sigma\,y)))$ eşitliği, sonra $\Omega$ noktası ve $\Delta$ sınıfı. Aşağıdaki iki kutu $\ell_1$'i, “$\Omega$ her tümevarımsal sınıfta bulunur”, ve $\ell_2$'yi, “bu yanlıştır”, verir. İkisi de eşitliği kullanır ve eşitlik kesikli oklarla çizilmiştir. Zincir $\ell_2\,\ell_1 : \bot$ ile biter.
 :::
 
-::: theorem thm:univ-girard (Girard)
+::: theorem thm:univ-girard (Girard) {lean="none: the closed term of the paradox in a pure type system and the proof of its type are long"}
 Bir saf tip sisteminin $s : s$ aksiyomu ve $(s, s)$ kuralıyla bir $s$ sırası olsun. O zaman $\Pi q{:}s.\,q$ tipinin kapalı bir terimi vardır, dolayısıyla her bağlamda $A : s$ olan her tipin bir terimi vardır. λ*'de bu terimin normal biçimi yoktur.
 :::
 
@@ -67,7 +67,7 @@ Bu terimin λ*'de bir $n$ normal biçimi olduğunu varsayalım. Özne indirgemes
 
 Bölüm 7'deki denetleyici `examples/F7/dept`, bir sistemin sıralarını, aksiyomlarını ve kurallarını veri olarak alır (@alg:dept-pts). Tek bir `*` sırası ve `* : *` aksiyomuyla λ* olur, üç sırayla λU⁻ olur. `univ`, @eq:univ-hurkens-defs tanımlarını açar, sonucu tipler ve adım sayısına bir sınır koyarak normal sırayla indirger.
 
-::: algorithm alg:univ-hurkens (Type : Type ile Hurkens terimi)
+::: algorithm alg:univ-hurkens (Type : Type ile Hurkens terimi) {lean="none: the algorithm runs the reduction of the term of Hurkens, which is not written as a term in Lean"}
 Girdi: adım sayısı için bir $N$ sınırı ve iz için bir $K$ adımı. Çıktı: terimin tipleri, her $K$ adımda terimin boyutu ve çalışmanın nasıl bittiği.
 
 1. Tanımları tek bir kapalı $P$ terimine açın.

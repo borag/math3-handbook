@@ -1,7 +1,7 @@
 ---
 title: "Bombieri-Vinogradov teoremi"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/index.md
-source_hash: "f182972b"
+source_hash: "0c4d2d6d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $x = 10^6$'ya kadar 78 498 asal vardır. Bir $q$ modülü için bunlar $\varph
 Noktalar: $x = 10^6$ ve her $q \le 300$ için, $q$ ile aralarında asal $a$ sınıfları üzerinden en büyük $|\pi(x; q, a) - \frac{\operatorname{li}(x)}{\varphi(q)}|$ hatası. Küçük çizgiler: 180'in altındaki $\frac{\sqrt x}{\varphi(q)}$ işaretleri.
 :::
 
-Bu hataların hepsi küçüktür ve genelleştirilmiş Riemann hipotezi hep böyle olduklarını söyler. Bunu tek bir büyük modül için bile kimse ispatlayamıyor. Bu bölüm bunu modüller üzerinden ortalama olarak ispatlar: neredeyse $\sqrt x$'e kadar olan bütün $q$'ler için en büyük hataların toplamı, $x$'ten, $\log x$'in sabit tutulan herhangi bir kuvveti çarpanıyla küçüktür. Birçok uygulamada bu, hipotezin işini görür.
+Bu hataların hepsi küçüktür ve genelleştirilmiş Riemann hipotezi hep böyle olduklarını söyler. Hipotez, bir tane modül için bile ispatlanmamıştır. Bu bölüm, hataların modüller üzerinden ortalama olarak küçük olduğunu ispatlar. Neredeyse $\sqrt x$'e kadar olan bütün $q$'ler için en büyük hataların toplamı, $x$'ten, $\log x$'in sabit tutulan herhangi bir kuvveti çarpanıyla küçüktür. Birçok uygulamada bu, hipotezin işini görür.
 
 ## Hedefler
 
@@ -20,7 +20,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir sınıftaki hatayı ilkel karakterlere taşımak ve her adımın neye mal olduğunu söylemek;
 - $\psi(y, \chi)$ için ortalama değer teoremini Vaughan özdeşliğinden ve büyük elekten ispatlamak;
-- Bombieri-Vinogradov teoremini ispatlamak ve sabiti hesaplanamayan biricik adımı adıyla söylemek;
+- Bombieri-Vinogradov teoremini ispatlamak ve ispatı sabiti hesaplamanın bir yolunu vermeyen biricik adımı adıyla söylemek;
 - $x$'e kadar olan modüller için hataların kareler ortalamasını ve $p - 1$'in bölenlerinin ortalama sayısını bulmak;
 - dağılım düzeyinin ne olduğunu söylemek ve $Q$'ya kadar bütün modüller için hataları hesaplamak.
 

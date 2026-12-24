@@ -1,7 +1,7 @@
 ---
 title: Metrik uzayda Cauchy dizileri
 source: content/N3-real-analysis/03-complete-spaces/01-cmpl-cauchy.md
-source_hash: "880f85d2"
+source_hash: "654e3dd9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ $C \ge 0$ ve $0 \le r < 1$ olsun ve her $n$ için $d(x_n, x_{n+1}) \le C r^n$ ol
 
 ::: proof
 $m > n$ için $m - n - 1$ kez uygulanan üçgen eşitsizliği ve geometrik serinin toplamı şunu verir:
-$$ d(x_n, x_m) \le \sum_{k=n}^{m-1} d(x_k, x_{k+1}) \le C \sum_{k=n}^{m-1} r^k < \frac{C r^n}{1 - r} . $$
+$$ d(x_n, x_m) \le \sum_{k=n}^{m-1} d(x_k, x_{k+1}) \le C \sum_{k=n}^{m-1} r^k \le \frac{C r^n}{1 - r} . $$
 Sağ taraf $n \to \infty$ iken $0$'a yakınsar. Bu yüzden her $\varepsilon > 0$ için bir $N$, $C r^N / (1 - r) < \varepsilon$ koşulunu sağlar ve o zaman $m > n \ge N$ için $d(x_n, x_m) < \varepsilon$ olur.
 :::
 

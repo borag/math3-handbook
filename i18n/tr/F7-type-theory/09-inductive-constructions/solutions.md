@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F7-type-theory/09-inductive-constructions/solutions.md
-source_hash: "88ec79bb"
+source_hash: "97f72ec5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ example : Ev 2 := EO.esucc 1 (EO.osucc 0 EO.zero)
         ∀ {a : Bool} {a_1 : Nat} (t : EO a a_1), motive a a_1 t
 ```
 
-Tek motif, önce Boolean indisini alır. `true` için değeri `Even.rec`'in `motive_1`'i, `false` için değeri `motive_2`'dir. @prop:cic-mutual ispatında olduğu gibi, karşılıklı özyineleyicinin motifi, bu iki motiften, birinci indis üzerinde `Bool.rec` kullanılarak tanımlanır.
+Tek motif, önce Boolean indisini alır. `true` için değeri `Even.rec`'in `motive_1`'i, `false` için değeri `motive_2`'dir. @prop:cic-mutual ispatında olduğu gibi, `EO` ailesinin özyineleyicisinin motifi, bu iki motiften, birinci indis üzerinde `Bool.rec` kullanılarak tanımlanır.
 :::
 
 ::: solution exr:cic-rose-rec

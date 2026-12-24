@@ -1,7 +1,7 @@
 ---
 title: "Ayrıntı uzayları"
 source: content/C6-signal-processing/07-wavelets/02-wvlt-mra.md
-source_hash: "5b6392a5"
+source_hash: "0dc21825"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

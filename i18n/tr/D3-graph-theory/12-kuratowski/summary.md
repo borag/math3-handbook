@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D3-graph-theory/12-kuratowski/summary.md
-source_hash: "c85f7bf5"
+source_hash: "ef293ab8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $G^{*}$ | bir G düzlem çizgesinin duali; G'nin her yüzünde bir köşesi ve G'nin her ayrıtını kesen bir ayrıtı vardır | @sec:kur-plane-graphs |
-| $G/e$ | G'nin e ayrıtının daraltılmasıyla elde edilen G/e çizgesi | @sec:kur-kuratowski |
-| $\gamma(G)$ | bağlantılı bir G çizgesinin cinsi, G'nin döndürme sistemlerinin en küçük cinsi, gamma(G) diye okunur | @sec:kur-heawood |
-| $H(g)$ | g cinsinin Heawood sayısı, (7 + sqrt(1 + 48g))/2 sayısının taban değeri, H(g) diye okunur | @sec:kur-heawood |
+| $G^{*}$ | bir $G$ düzlem çizgesinin duali; $G$'nin her yüzünde bir köşesi ve $G$'nin her ayrıtını kesen bir ayrıtı vardır | @sec:kur-plane-graphs |
+| $G/e$ | $G$'nin $e$ ayrıtının daraltılmasıyla elde edilen $G/e$ çizgesi | @sec:kur-kuratowski |
+| $\gamma(G)$ | bağlantılı bir $G$ çizgesinin cinsi, $G$'nin döndürme sistemlerinin en küçük cinsi | @sec:kur-heawood |
+| $H(g)$ | $g$ cinsinin Heawood sayısı, $(7 + \sqrt{1 + 48g})/2$ sayısının taban değeri | @sec:kur-heawood |

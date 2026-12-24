@@ -1,7 +1,7 @@
 ---
 title: "Karekökleri sayma"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/04-fsi-square-roots.md
-source_hash: "9860dc8b"
+source_hash: "6ed04136"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $g \in G$ için $r(g)$, $x^2 = g$ olan $x \in G$'lerin sayısı olsun. O zaman $r(1) - 1$, mertebesi $2$ olan elemanların sayısıdır. Frobenius ve Schur, göstergelerin $r$'yi verdiğini buldu [@frobeniusschur1906].
 
-::: theorem thm:fsi-square-roots (Karekökleri sayma)
+::: theorem thm:fsi-square-roots (Karekökleri sayma) {lean="none: the proof rests on the theorem that the Frobenius-Schur indicator gives the type, which is left to a later pass"}
 Her $g \in G$ için
 $$ r(g) = \sum_{\chi \in \operatorname{Irr}(G)} \nu(\chi)\,\chi(g). $$
 :::
@@ -56,7 +56,7 @@ Test, kitabın on bir grubu için her sınıfta uyum bulur. Örneğin $\mathrm{G
 
 Kısım 8.6, $\sum_\lambda f^\lambda$'nın $n = 1, \dots, 5$ için $1, 2, 4, 10, 26$ olduğunu buldu; burada $f^\lambda$, Young kafesinde $\lambda$'ya giden yolların sayısıdır (@sec:symr-lattice). Bu kısım Bölüm 9'dan iki olgu kullanır. @cor:ytab-rational gereğince $S_n$'nin her indirgenemez karakteri, $\mathbb{Q}$ üzerindeki bir temsilin karakteridir. @cor:ytab-dimension gereğince $\chi^\lambda(1) = f^\lambda$'dır.
 
-::: corollary cor:fsi-symmetric-involutions (İnvolüsyonlar ve Young kafesi)
+::: corollary cor:fsi-symmetric-involutions (İnvolüsyonlar ve Young kafesi) {lean="none: the proof rests on the theorem that the Frobenius-Schur indicator gives the type, which is left to a later pass"}
 $\sigma^2 = 1$ olan $\sigma \in S_n$ permütasyonlarının sayısı $\sum_\lambda f^\lambda$'dır; toplam, $n$'nin $\lambda$ bölüntüleri üzerindendir.
 :::
 

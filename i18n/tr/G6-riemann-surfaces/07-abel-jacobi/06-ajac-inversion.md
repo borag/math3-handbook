@@ -1,7 +1,7 @@
 ---
 title: "Jacobi ters çevirmesi"
 source: content/G6-riemann-surfaces/07-abel-jacobi/06-ajac-inversion.md
-source_hash: "784ee47c"
+source_hash: "b6492fb1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ olsun. $s_{i1}, \dots, s_{i m_i}$ sayıları koordinatların temel simetrik fonk
 ::: proof
 *Uzay.* $\operatorname{Sym}^d X$ bölüm uzayı, $X^d$ öyle olduğu için, kompakt ve bağlantılıdır. Farklı iki yörünge, $X^d$ Hausdorff uzayında ayrık sonlu kümelerdir. Bunların ayrık açık komşulukları vardır ve bu komşulukların bütün permütasyonlar altındaki görüntülerinin kesişimleri ayrık, açık ve değişmezdir. Demek ki bölüm uzayı Hausdorff'tur.
 
-*Haritalar homeomorfizmadır.* $X^d$'nin, $U_i$'de $m_i$ koordinatı olan noktalarının kümesi açıktır, dolayısıyla $\mathcal{U}$ açıktır. $\mathcal{U}$, $U_i^{m_i}/S_{m_i}$ uzaylarının çarpımıdır. O hâlde tek bir $U = \{ |z| < 1 \}$ diskini ve tek bir $m$ sayısını ele alın. $(z_1, \dots, z_m)$'yi temel simetrik fonksiyonlarına gönderen $s \colon \mathbb{C}^m \to \mathbb{C}^m$ dönüşümü süreklidir. Başkatsayısı $1$ olan her polinom doğrusal çarpanların çarpımı olduğundan örtendir ve lifleri $S_m$'nin yörüngeleridir. Bir polinomun kökleri katsayıları cinsinden sınırlıdır, dolayısıyla kompakt bir kümenin ters görüntüsü kompakttır. Bu yüzden $s$ kapalı bir dönüşümdür ve bir $\mathbb{C}^m/S_m \to \mathbb{C}^m$ homeomorfizması verir. $U^m$ kümesi açık ve değişmezdir, dolayısıyla görüntüsü açıktır ve $s$'nin kısıtlaması $U^m/S_m$'den bu görüntü üzerine bir homeomorfizmadır.
+*Haritalar homeomorfizmadır.* $X^d$'nin, $U_i$'de $m_i$ koordinatı olan noktalarının kümesi açıktır, dolayısıyla $\mathcal{U}$ açıktır. $\mathcal{U}$, $U_i^{m_i}/S_{m_i}$ uzaylarının çarpımıyla özdeşleştirilir. O hâlde tek bir $U = \{ |z| < 1 \}$ diskini ve tek bir $m$ sayısını ele alın. $(z_1, \dots, z_m)$'yi temel simetrik fonksiyonlarına gönderen $s \colon \mathbb{C}^m \to \mathbb{C}^m$ dönüşümü süreklidir. Başkatsayısı $1$ olan her polinom doğrusal çarpanların çarpımı olduğundan örtendir ve lifleri $S_m$'nin yörüngeleridir. Bir polinomun kökleri katsayıları cinsinden sınırlıdır, dolayısıyla kompakt bir kümenin ters görüntüsü kompakttır. Bu yüzden $s$ kapalı bir dönüşümdür ve bir $\mathbb{C}^m/S_m \to \mathbb{C}^m$ homeomorfizması verir. $U^m$ kümesi açık ve değişmezdir, dolayısıyla görüntüsü açıktır ve $s$'nin kısıtlaması $U^m/S_m$'den bu görüntü üzerine bir homeomorfizmadır.
 
 *Geçişler holomorftur.* $F$, bir $q \in U_i$ noktasının bir komşuluğu üzerinde holomorf olan bir fonksiyon ve $V \subset U_i$, $q$ çevresinde, kapanışı üzerinde $F$'nin holomorf olduğu küçük bir disk olsun. Verilen bir $E$'nin yakınındaki bütün $E'$ bölenleri için, $E$'nin hiçbir noktası $\partial V$ çemberi üzerinde olmamak üzere, rezidü teoremi
 $$ \sum_{x \in E', \, x \in V} F(x) = \frac{1}{2 \pi i} \int_{\partial V} F(z) \, \frac{P_i'(z)}{P_i(z)} \, dz , $$ {#eq:ajac-power-sum}

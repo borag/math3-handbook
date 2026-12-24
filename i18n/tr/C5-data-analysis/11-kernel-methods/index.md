@@ -1,7 +1,7 @@
 ---
 title: "Çekirdek yöntemleri"
 source: content/C5-data-analysis/11-kernel-methods/index.md
-source_hash: "ceaa49c1"
+source_hash: "3c3ac971"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

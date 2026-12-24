@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/C6-signal-processing/07-wavelets/summary.md
-source_hash: "135cdaae"
+source_hash: "4b425cb1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,18 +20,18 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $f_{j, k}$ | j ölçeğindeki, k kadar ötelenmiş f fonksiyonu | @sec:wvlt-mra |
+| $f_{j, k}$ | $j$ ölçeğindeki, $k$ kadar ötelenmiş $f$ fonksiyonu | @sec:wvlt-mra |
 | $\varphi$ | ölçekleme fonksiyonu | @sec:wvlt-mra |
 | $\psi$ | dalgacık | @sec:wvlt-basis |
-| $V_j$ | j ölçeğinin uzayı | @sec:wvlt-mra |
-| $W_j$ | V_j ile V_{j+1} arasındaki ayrıntılar | @sec:wvlt-basis |
-| $P_j$ | V_j üzerine ortogonal izdüşüm | @sec:wvlt-mra |
+| $V_j$ | $j$ ölçeğinin uzayı | @sec:wvlt-mra |
+| $W_j$ | $V_j$ ile $V_{j+1}$ arasındaki ayrıntılar | @sec:wvlt-basis |
+| $P_j$ | $V_j$ üzerine ortogonal izdüşüm | @sec:wvlt-mra |
 | $h$ | ölçekleme fonksiyonunun alçak geçiren filtresi | @sec:wvlt-mra |
 | $g$ | dalgacığın yüksek geçiren filtresi | @sec:wvlt-basis |
-| $m_0$, $m_1$ | h ve g'nin 2'nin kareköküne bölünmüş dönüşümleri | @sec:wvlt-basis |
-| $a_j[k]$ | j ölçeğindeki ortalamalar | @sec:wvlt-fast |
-| $d_j[k]$ | j ölçeğindeki ayrıntılar | @sec:wvlt-fast |
+| $m_0$, $m_1$ | $h$ ve $g$'nin 2'nin kareköküne bölünmüş dönüşümleri | @sec:wvlt-basis |
+| $a_j[k]$ | $j$ ölçeğindeki ortalamalar | @sec:wvlt-fast |
+| $d_j[k]$ | $j$ ölçeğindeki ayrıntılar | @sec:wvlt-fast |
 | $\Phi$ | sonsuz çarpım, ölçekleme fonksiyonunun dönüşümü | @sec:wvlt-cascade |
-| $B_p$ | p tane sıfır olan moment için en küçük polinom | @sec:wvlt-daubechies |
+| $B_p$ | $p$ tane sıfır olan moment için en küçük polinom | @sec:wvlt-daubechies |
 | $\tilde h$ | bir biortogonal filtre çiftinde analizin alçak geçiren filtresi | @sec:wvlt-lifting |
 | $\tilde\psi$ | bir biortogonal çiftte analizin dalgacığı | @sec:wvlt-lifting |

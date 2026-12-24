@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/C6-signal-processing/02-sampling/summary.md
-source_hash: "be59a93d"
+source_hash: "355bbae9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,10 +20,10 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\mathcal{B}_F$ | L^2(R)'deki, [-F/2, F/2]'ye bant sınırlı fonksiyonların uzayı | @sec:smpl-space |
-| $P_F$ | [-F/2, F/2] içindeki frekansları tutan ve ötekileri gideren ideal filtre | @sec:smpl-space |
-| $Hx$ | bir x sinyalinin, her örneği bir sonrakine kadar tutan sıfırıncı mertebeden tutması | @sec:smpl-hold |
-| $Lx$ | bir x sinyalinin örneklerini doğru parçalarıyla birleştiren fonksiyon | @sec:smpl-hold |
-| $Q(x)$ | düzgün niceleyici, Δ adımının x'e en yakın katı | @sec:smpl-quantization |
-| $\downarrow_M x$ | alt örnekleme; bir x sinyalinin M'nin katlarındaki değerlerini tutar | @sec:smpl-rate |
-| $\uparrow_M x$ | üst örnekleme; bir x sinyalinin her değerinden sonra M - 1 sıfır koyar | @sec:smpl-rate |
+| $\mathcal{B}_F$ | $L^2(\mathbb{R})$'deki, $[-F/2, F/2]$'ye bant sınırlı fonksiyonların uzayı | @sec:smpl-space |
+| $P_F$ | $[-F/2, F/2]$ içindeki frekansları tutan ve ötekileri gideren ideal filtre | @sec:smpl-space |
+| $Hx$ | bir $x$ sinyalinin, her örneği bir sonrakine kadar tutan sıfırıncı mertebeden tutması | @sec:smpl-hold |
+| $Lx$ | bir $x$ sinyalinin örneklerini doğru parçalarıyla birleştiren fonksiyon | @sec:smpl-hold |
+| $Q(x)$ | düzgün niceleyici, $\Delta$ adımının $x$'e en yakın katı | @sec:smpl-quantization |
+| $\downarrow_M x$ | alt örnekleme; bir $x$ sinyalinin $M$'nin katlarındaki değerlerini tutar | @sec:smpl-rate |
+| $\uparrow_M x$ | üst örnekleme; bir $x$ sinyalinin her değerinden sonra $M - 1$ sıfır koyar | @sec:smpl-rate |

@@ -1,12 +1,12 @@
 ---
 title: "Renklerin rastgele ayrılması"
 source: content/D4-probabilistic-method/01-first-moment/05-fmm-list.md
-source_hash: "9d3363db"
+source_hash: "29f9a466"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Bir [[list-coloring|liste boyamasında]] her $v$ köşesinin izin verilen renklerden oluşan kendi $L(v)$ listesi vardır ve komşu köşeler farklı renkler alır. [[choice-number|Seçim sayısı]] $\operatorname{ch}(G)$, büyüklüğü $k$ olan listelerin her ataması için $G$'nin böyle bir boyamasının bulunduğu en küçük $k$'dir. İki parçalı bir çizgenin kromatik sayısı 2'dir, ama D3 seçim sayısının büyük olabileceğini gösterdi (@thm:lcol-bipartite-not-choosable). Bu kısım $\operatorname{ch}(K_{n,n})$'yi $1 + o(1)$ çarpanı farkıyla bulur.
+Bir [[list-coloring|liste boyamasında]] her $v$ köşesinin izin verilen renklerden oluşan kendi $L(v)$ listesi vardır ve komşu köşeler farklı renkler alır. [[choice-number|Seçim sayısı]] $\operatorname{ch}(G)$, büyüklüğü $k$ olan listelerin her ataması için $G$'nin böyle bir boyamasının bulunduğu en küçük $k$'dir. İki parçalı bir çizgenin kromatik sayısı en çok 2'dir, ama D3 seçim sayısının büyük olabileceğini gösterdi (@thm:lcol-bipartite-not-choosable). Bu kısım $\operatorname{ch}(K_{n,n})$'yi $1 + o(1)$ çarpanı farkıyla bulur.
 
 ## Üst sınır
 

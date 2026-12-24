@@ -1,14 +1,14 @@
 ---
 title: "Metateori"
 source: content/F7-type-theory/09-inductive-constructions/05-cic-metatheory.md
-source_hash: "dffd2174"
+source_hash: "34d6d95b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Bölüm 7'deki metateori hesaba aktarılır; sabitler ve özyineleyiciler için iki durum eklenir. Zor bir teorem olan normalleşme ise burada yalnızca ifade edilir.
 
-::: theorem thm:cic-confluence (Konfluentlik)
+::: theorem thm:cic-confluence (Konfluentlik) {lean="none: the proof of confluence for beta, delta and iota with eta on typed terms is long"}
 1. β-adımlarının, δ-adımlarının ve ι-adımlarının $\to$ bağıntısı bütün terimler üzerinde konfluenttir. Dolayısıyla η olmayan çevrimde $A \equiv B$ ancak ve ancak $A$ ve $B$ ortak bir terime indirgenirse geçerlidir.
 2. η-denklemiyle birlikte konfluentlik, @thm:cic-sn içindeki sistemin tipli terimleri üzerinde geçerlidir ve tipsiz terimler üzerinde geçersizdir [@werner1994].
 :::
@@ -47,7 +47,7 @@ $t$ üzerinde tümevarımla ve üretimle. Bir $\mathrm{Sort}\,u$ sırasının ti
 
 Bir sonraki teorem zor olanıdır. Yapılar hesabının güçlü normalleşmesi (@thm:dept-coc-sn), Bölüm 6'daki gibi indirgenebilirlik adaylarını kullanır. $\square$ içine giden özyineleyiciler tipleri özyinelemeyle tanımlar, dolayısıyla adaylar da özyinelemeyle tanımlanmalıdır. Werner bunu tezinde aşağıdaki sistem için yaptı.
 
-::: theorem thm:cic-sn (Güçlü normalleşme, Werner'e göre)
+::: theorem thm:cic-sn (Güçlü normalleşme, Werner'e göre) {lean="none: the proof of strong normalization for the calculus with inductive types is long"}
 @def:dept-coc içindeki yapılar hesabını, @def:cic-inductive içindeki koşulları sağlayan $*$ içindeki tümevarımsal tiplerle ve bunların $*$ içine giden özyineleyicileriyle alın. Kurucuları $\square$ içinde bir tipte argüman almayan her tümevarımsal tip için $\square$ içine giden özyineleyiciler ekleyin. β, ι ve η çevrimiyle, tipi olan her terim $\to$ için güçlü normalleşendir [@werner1994].
 :::
 

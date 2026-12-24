@@ -1,7 +1,7 @@
 ---
 title: "Küme modelleri"
 source: content/F7-type-theory/13-strength/03-tstr-set-model.md
-source_hash: "19c4ec30"
+source_hash: "b0232217"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Böylece $X = \emptyset$ için, $o$ temel tipli → parçasında $o$ tipinde kap
 
 ## Küme modelinde aksiyomlar
 
-::: proposition prop:tstr-axioms-sound (Lean'in aksiyomları küme modelinde geçerlidir)
+::: proposition prop:tstr-axioms-sound (Lean'in aksiyomları küme modelinde geçerlidir) {lean="none: the set model of Lean is not defined in Lean"}
 Lean'in küme modelinde `propext`, `Classical.choice` ve `Quot.sound` tiplerinin elemanları vardır. Bu yüzden küme modeli varsa, üç aksiyomlu Lean tutarlıdır.
 :::
 
@@ -72,7 +72,7 @@ $X$ sonlu bir küme ise basit tipli hesabın modeli sonludur ve bir program onu 
 $X = \{0, 1\}$ üzerindeki model. Solda $o \to o$ tipinin dört elemanı: iki sabit fonksiyon, birim fonksiyon ve yer değiştirme. Her biri $X$'ten $X$'e oklarla çizilmiştir. Sağda $0$'dan $5$'e kadar olan sayı terimlerinin dört fonksiyonun her birindeki değerleri. $1$, $3$ ve $5$ satırları eşittir ve tek bir tonla çizilmiştir. $2$ ve $4$ satırları eşittir ve başka bir tonla çizilmiştir.
 :::
 
-::: algorithm alg:tstr-finite-model (Sonlu küme modeli)
+::: algorithm alg:tstr-finite-model (Sonlu küme modeli) {lean="none: the algorithm needs a normalizer for the terms of the arrow fragment and a test of equal values, which are not yet in Lean"}
 Girdi: bir $k \ge 1$ sayısı, bir $\Gamma$ bağlamı ve → parçasında bir $\Gamma \vdash M : A$ terimi. Çıktı: $M$'nin normal biçimi ve $M$ ile normal biçiminin aynı değere sahip olduğunun kontrolü.
 
 1. Her tipin elemanlarını listeleyin: $o$ için $X = \{0, \ldots, k - 1\}$, $A \to B$ için $A$ listesinden $B$ listesine giden her değer tablosu.

@@ -1,7 +1,7 @@
 ---
 title: Çizilebilir sayılar bir cisim oluşturur
 source: content/A5-galois-theory/03-ruler-compass/02-rcc-field.md
-source_hash: "f45ccd80"
+source_hash: "377b9e06"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ S16, dört işlemin ve karekökün çizilebilir uzunlukları yine çizilebilir u
 
 ## Toplamlar, çarpımlar ve karekökler
 
-::: proposition prop:rcc-field (Çizilebilir sayılar bir cisim oluşturur)
+::: proposition prop:rcc-field (Çizilebilir sayılar bir cisim oluşturur) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 Çizilebilir sayılar $\mathbb{C}$'nin bir alt cismini oluşturur. $z$ çizilebilirse $z$'nin her iki karekökü ve $\bar z$ karmaşık eşleniği de çizilebilirdir.
 :::
 
@@ -36,7 +36,7 @@ $\mathbb{Q}$, $\mathbb{C}$'nin en küçük alt cismi olduğundan her rasyonel sa
 
 Karşıtı için koordinatları kaydeden bir cisim gerekir. $\mathbb{R}$'nin bir $F$ alt cismi için, bir noktanın iki koordinatı da $F$'de ise o noktaya $F$ üzerinde bir nokta deriz.
 
-::: proposition prop:rcc-new-point-degree (Yeni bir noktanın derecesi 1 ya da 2'dir)
+::: proposition prop:rcc-new-point-degree (Yeni bir noktanın derecesi 1 ya da 2'dir) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 $F$, $\mathbb{R}$'nin bir alt cismi olsun ve elimizdeki her nokta $F$ üzerinde olsun. O zaman bir adım daha atılarak elde edilen nokta, $d \geq 0$ olan bir $d \in F$ için $F(\sqrt d)$ üzerindedir. Özellikle $[F(\sqrt d) : F]$, 1 ya da 2'dir.
 :::
 
@@ -68,7 +68,7 @@ biçimindeki bir zincire **ikinci dereceden genişlemeler kulesi** (tower of qua
 
 Cisimde $2 \neq 0$ olduğu sürece, derecesi 2 olan bir genişleme her zaman bir karekökle yapılır. $[L : K] = 2$ olsun ve $\alpha \in L \setminus K$ alalım. O zaman $L = K(\alpha)$ olur ve $\alpha$'nın $K$ üzerinde bir minimal polinomu $x^2 + bx + c$ vardır. Tam kareye tamamlarsak $(\alpha + b/2)^2 = b^2/4 - c$ elde ederiz. Yani $L = K(\sqrt d)$ olur; burada $d = b^2/4 - c \in K$ ve $\sqrt d$, $\alpha + b/2$ anlamına gelir.
 
-::: theorem thm:rcc-tower (Çizilebilir olmak, bir karekökler kulesi demektir)
+::: theorem thm:rcc-tower (Çizilebilir olmak, bir karekökler kulesi demektir) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 Bir $z$ karmaşık sayısı, ancak ve ancak $z \in K_n$ olacak biçimde bir $\mathbb{Q} = K_0 \subset \dots \subset K_n$ ikinci dereceden genişlemeler kulesi varsa çizilebilirdir.
 :::
 

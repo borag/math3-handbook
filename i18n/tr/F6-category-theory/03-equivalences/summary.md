@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/F6-category-theory/03-equivalences/summary.md
-source_hash: "4d025dc8"
+source_hash: "b6a5191b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\mathcal{C} \cong \mathcal{D}$ | C ve D kategorileri izomorftur | @sec:eqv-isomorphism |
-| $\mathcal{C} \simeq \mathcal{D}$ | C ve D kategorileri denktir, C ≃ D biçiminde | @sec:eqv-equivalence |
-| $\mathsf{FinVect}_K$ | bir K cismi üzerinde sonlu boyutlu vektör uzaylarının ve doğrusal dönüşümlerin kategorisi, FinVect_K biçiminde | @sec:eqv-opening |
+| $\mathcal{C} \cong \mathcal{D}$ | $\mathcal{C}$ ve $\mathcal{D}$ kategorileri izomorftur | @sec:eqv-isomorphism |
+| $\mathcal{C} \simeq \mathcal{D}$ | $\mathcal{C}$ ve $\mathcal{D}$ kategorileri denktir | @sec:eqv-equivalence |
+| $\mathsf{FinVect}_K$ | bir $K$ cismi üzerinde sonlu boyutlu vektör uzaylarının ve doğrusal dönüşümlerin kategorisi | @sec:eqv-opening |
 | $\mathsf{FinBool}$ | sonlu Boole cebirlerinin ve homomorfizmalarının kategorisi | @sec:eqv-duality |

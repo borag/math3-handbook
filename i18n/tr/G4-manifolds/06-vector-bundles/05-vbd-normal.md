@@ -1,7 +1,7 @@
 ---
 title: Normal demetler ve tüpler
 source: content/G4-manifolds/06-vector-bundles/05-vbd-normal.md
-source_hash: "45228a7f"
+source_hash: "497403bf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $M \subseteq \mathbb{R}^n$, $m$ boyutlu gömülü bir altmanifold olsun. $p \in 
 $$ NM = \{ (p, v) \in M \times \mathbb{R}^n : v \perp T_pM \} , \qquad (p, v) \mapsto p . $$ {#eq:vbd-normal-bundle}
 :::
 
-::: proposition prop:vbd-normal-subbundle (Normal demet bir demettir)
+::: proposition prop:vbd-normal-subbundle (Normal demet bir demettir) {lean="none: this library has not stated it yet"}
 $NM$ normal demeti, $M \times \mathbb{R}^n$ demetinin rankı $n - m$ olan bir altdemetidir ve $TM \oplus NM \cong M \times \mathbb{R}^n$ olur.
 :::
 
@@ -46,7 +46,7 @@ vektörleri ortogonaldir ve $T_pM$'yi gerer. Yani $\mathbf{n}(t)$, $C$'nin $M$ i
 $\varepsilon > 0$ için $NM_\varepsilon = \{ (p, v) \in NM : \lvert v \rvert < \varepsilon \}$ olsun ve $U_\varepsilon$, $\mathbb{R}^n$ içinde $M$'ye uzaklığı $\varepsilon$'dan küçük olan noktaların kümesi olsun. Uç nokta dönüşümü şudur:
 $$ E \colon NM \to \mathbb{R}^n , \qquad E(p, v) = p + v . $$ {#eq:vbd-endpoint}
 
-::: theorem thm:vbd-tubular (Tüp komşuluk teoremi)
+::: theorem thm:vbd-tubular (Tüp komşuluk teoremi) {lean="none: Mathlib has no tubular neighbourhood theorem"}
 $M \subseteq \mathbb{R}^n$ kompakt gömülü bir altmanifold olsun. Öyle bir $\varepsilon > 0$ vardır ki $E$, $NM_\varepsilon$'u $U_\varepsilon$ üzerine difeomorf olarak götürür.
 :::
 

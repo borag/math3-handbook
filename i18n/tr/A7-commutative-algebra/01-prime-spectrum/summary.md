@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A7-commutative-algebra/01-prime-spectrum/summary.md
-source_hash: "3ef704f0"
+source_hash: "02d8504b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,12 +20,12 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\operatorname{Spec} A$ | bir A halkasının asal spektrumu | @sec:prsp-opening |
-| $\operatorname{nil}(A)$ | A'nın nilradikali | @sec:prsp-radical |
-| $\operatorname{rad}(I)$ | bir I idealinin radikali | @sec:prsp-radical |
-| $V(I)$ | I'yı içeren asallar, bir kapalı küme | @sec:prsp-zariski |
-| $D(f)$ | f'yi içermeyen asallar, bir temel açık küme | @sec:prsp-zariski |
-| $I(Y)$ | bir Y kümesindeki asalların kesişimi | @sec:prsp-correspondence |
-| $\overline{Y}$ | bir Y nokta kümesinin kapanışı | @sec:prsp-correspondence |
-| $\dim A$ | A'nın Krull boyutu | @sec:prsp-dimension |
+| $\operatorname{Spec} A$ | bir $A$ halkasının asal spektrumu | @sec:prsp-opening |
+| $\operatorname{nil}(A)$ | $A$'nın nilradikali | @sec:prsp-radical |
+| $\operatorname{rad}(I)$ | bir $I$ idealinin radikali | @sec:prsp-radical |
+| $V(I)$ | $I$'yı içeren asallar, bir kapalı küme | @sec:prsp-zariski |
+| $D(f)$ | $f$'yi içermeyen asallar, bir temel açık küme | @sec:prsp-zariski |
+| $I(Y)$ | bir $Y$ kümesindeki asalların kesişimi | @sec:prsp-correspondence |
+| $\overline{Y}$ | bir $Y$ nokta kümesinin kapanışı | @sec:prsp-correspondence |
+| $\dim A$ | $A$'nın Krull boyutu | @sec:prsp-dimension |
 | $\operatorname{ht}(\mathfrak{p})$ | bir asal idealin yüksekliği | @sec:prsp-dimension |

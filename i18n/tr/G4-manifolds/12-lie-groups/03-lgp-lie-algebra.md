@@ -1,7 +1,7 @@
 ---
 title: Lie cebiri
 source: content/G4-manifolds/12-lie-groups/03-lgp-lie-algebra.md
-source_hash: "6b38a4f5"
+source_hash: "ed97c227"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Bu parantezle birlikte $T_eG$ uzayına $G$ **Lie grubunun Lie cebiri** (Lie alge
 
 Matris gruplarında parantezin bir formülü vardır.
 
-::: proposition prop:lgp-commutator (Bir matris grubunun parantezi komütatördür)
+::: proposition prop:lgp-commutator (Bir matris grubunun parantezi komütatördür) {lean="none: this library has not stated it yet"}
 $\mathrm{GL}_n(\mathbb{R})$'nin Lie cebiri, $[A, B] = AB - BA$ parantezi ile $\mathfrak{gl}(n, \mathbb{R}) = M(n, \mathbb{R})$'dir. $H$ bir matris Lie grubu olsun. O zaman $\mathfrak{h} = T_I H$ komütatör altında kapalıdır ve $\mathfrak{h}$'nin parantezi komütatördür.
 :::
 

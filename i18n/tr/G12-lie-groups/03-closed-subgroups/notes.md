@@ -1,14 +1,14 @@
 ---
 title: "Notlar"
 source: content/G12-lie-groups/03-closed-subgroups/notes.md
-source_hash: "cee824f6"
+source_hash: "16fbd363"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Tarihçe
 
-Von Neumann 1929'da, tersinir matrislerin kapalı bir grubunun analitik bir manifold olduğunu ispatladı [@vonneumann1929]. Cartan'ın 1930 tarihli derlemesinde, herhangi bir Lie grubunun kapalı alt grupları için teorem vardır [@cartan1930]. Chevalley'nin 1946 tarihli kitabı Lie gruplarını bir bütün olarak manifoldlar biçiminde ele alır [@chevalley1946].
+Von Neumann 1929'da, tersinir matrislerin kapalı bir grubunun analitik bir manifold olduğunu ispatladı [@vonneumann1929]. Cartan'ın 1930 tarihli derlemesinde, herhangi bir Lie grubunun kapalı alt grupları için teorem vardır [@cartan1930]. Chevalley'nin 1946 tarihli kitabı Lie gruplarını global olarak, manifoldlar biçiminde ele alır [@chevalley1946].
 
 Stiefel 1935'te manifoldlar üzerindeki yön alanlarının sistemlerini inceledi [@stiefel1935] ve çatıların manifoldları onun adını taşır. Hurewicz aynı yıl bütün boyutlardaki homotopi gruplarını inceledi [@hurewicz1935]. @thm:gsub-exact-sequence içindeki dizi, bu gruplar için daha uzun bir dizinin sonudur. Lif demetleri üzerine ilk kitabı Steenrod yazdı [@steenrod1951].
 

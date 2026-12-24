@@ -1,7 +1,7 @@
 ---
 title: "Bileşenler ve merkezler"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/03-gliea-components.md
-source_hash: "751c9b9d"
+source_hash: "7fd1e0eb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -49,12 +49,12 @@ Her elemanı grubun içindeki bir yolla $I$'ya bağlarız.
 
 *$U(n)$ ve $SU(n)$.* @thm:spec-complex gereğince, $V$ üniter ve $D$, elemanları $e^{i\theta_1}, \dots, e^{i\theta_n}$ olan köşegen matris olmak üzere $A = VDV^*$'dır. $\theta_k$'nin yerine $s\theta_k$ koyun ve $s$'yi $1$'den $0$'a götürün. $\det A = 1$ ise $\theta_k$'lerin toplamı $2\pi$'nin bir katıdır. $\theta_1$'i bu kat kadar değiştiririz. O zaman toplam $0$'dır ve yolun tümünün determinantı $1$'dir.
 
-*$SO(n)$ ve $Sp(n)$.* $n$ üzerinde tümevarım kullanırız. $SO(1)$, $\{1\}$'dir ve $Sp(1)$, $S^3$ küresidir. $n \ge 2$ olsun ve $u$, $A$'nın birinci sütunu, yani bir birim vektör olsun. $f$, $e_1$'e ortogonal bir birim vektör ve $b \ge 0$ gerçek olmak üzere $u = e_1a + fb$ yazın. $Sp(n)$ için önce $A$'yı $(h, 1, \dots, 1)$ köşegen matrisiyle çarparız; burada $h$, $S^3$ içinde $1$'den $ha = |a|$ olan bir noktaya gider. Demek ki $a$'yı gerçek alabiliriz ve $u = e_1\cos\varphi + f\sin\varphi$ olur. $e_1$ ve $f$'nin düzlemindeki, ona ortogonal vektörleri sabit bırakan, açıları $0$'dan $-\varphi$'ye giden dönmeler şimdi $u$'yu $e_1$'e taşır. Bunlar grubun içindedir. Demek ki $A$'dan, birinci sütunu $e_1$ olan bir $A'$ matrisine bir yol gider. $A'$, $e_1$'e ortogonal vektörleri korur, dolayısıyla $1$ elemanından ve $SO(n-1)$ ya da $Sp(n-1)$ içindeki bir bloktan oluşur.
+*$SO(n)$ ve $Sp(n)$.* $n$ üzerinde tümevarım kullanırız. $SO(1)$, $\{1\}$'dir ve $Sp(1)$, $S^3$ küresidir. $n \ge 2$ olsun ve $u$, $A$'nın birinci sütunu, yani bir birim vektör olsun. $f$, $e_1$'e ortogonal bir birim vektör ve $b \ge 0$ gerçek olmak üzere $u = e_1a + fb$ yazın. $Sp(n)$ için önce $A$'yı $(h, 1, \dots, 1)$ köşegen matrisiyle çarparız; burada $h$, $S^3$ içinde $1$'den $ha = |a|$ olan bir noktaya gider. Demek ki $a$'yı gerçek alabiliriz ve $u = e_1\cos\varphi + f\sin\varphi$ olur. $e_1$ ve $f$'nin düzlemindeki, ona ortogonal vektörleri sabit bırakan, açıları $0$'dan $-\varphi$'ye giden dönmeler şimdi $u$'yu $e_1$'e taşır. Bunlar grubun içindedir. Demek ki $A$'dan, birinci sütunu $e_1$ olan bir $A'$ matrisine bir yol gider. $A'$, $e_1$'e ortogonal vektörlerin uzayını korur, dolayısıyla $1$ elemanından ve $SO(n-1)$ ya da $Sp(n-1)$ içindeki bir bloktan oluşur.
 
 *$SL(n)$.* $E_{ij}$'nin $(i, j)$ yerindeki elemanı $1$, öteki elemanları $0$ olsun. $n \ge 2$ için $A$'nın, $i \ne j$ olan $I + tE_{ij}$ matrislerinin bir çarpımı olduğunu gösteririz. O zaman her $t$'yi $0$'a götüren yol $A$'yı $I$'ya bağlar. $I + tE_{ij}$ ile çarpma, bir satırın ya da bir sütunun bir katını bir başkasına ekler. $A$'nın birinci sütunu $0$ değildir. Demek ki $a_{21}$, $0$ ise, böyle bir adım $a_{21} \ne 0$ yapar. Sonraki adım 2. satırın bir katını 1. satıra ekler ve $a_{11} = 1$ yapar. Daha sonraki adımlar birinci sütunun ve birinci satırın geri kalanını temizler. Geriye, büyüklüğü $n - 1$ ve determinantı $1$ olan bir blok kalır. Bloğun büyüklüğü 1 olana kadar sürdürün.
 :::
 
-$pq > 0$ olan $SO(p, q)$ grupları bağlantılı değildir. $v^*I_{p,q}v > 0$ olan bir vektörün görüntüsü $\{0\} \times \mathbb{R}^q$ içinde olmaz, dolayısıyla ilk $p$ satır ve sütunun bloğunun determinantı hiçbir zaman $0$ değildir. Bu determinant $I$'da $1$, ilk ve son yerlerinde $-1$ olan köşegen matriste $-1$'dir. $SO(1, 1)$'de blok tek bir $a$ elemanıdır ve onun işareti iki bileşeni ayırır. $GL(n, \mathbb{R})$'nin iki bileşeni vardır ve $GL(n, \mathbb{C})$ bağlantılıdır (@exr:gliea-gl-components).
+$pq > 0$ olan $SO(p, q)$ grupları bağlantılı değildir. Grubun hiçbir elemanı, $v^*I_{p,q}v > 0$ olan bir vektörü $\{0\} \times \mathbb{R}^q$ içine göndermez, dolayısıyla ilk $p$ satır ve sütunun bloğunun determinantı hiçbir zaman $0$ değildir. Bu determinant $I$'da $1$, ilk ve son yerlerinde $-1$ olan köşegen matriste $-1$'dir. $SO(1, 1)$'de blok tek bir $a$ elemanıdır ve onun işareti iki bileşeni ayırır. $GL(n, \mathbb{R})$'nin iki bileşeni vardır ve $GL(n, \mathbb{C})$ bağlantılıdır (@exr:gliea-gl-components).
 
 ::: example ex:gliea-center-sun ($SU(n)$'nin merkezi)
 $n \ge 2$ olsun ve $A$, $SU(n)$'nin merkezinde olsun. $n$ farklı elemanı olan bir $D \in SU(n)$ köşegen matrisi vardır. $AD = DA$'dan $A$'nın köşegen olduğu çıkar. $j \ne k$ için grup, $Be_j = e_k$, $Be_k = -e_j$ olan ve öteki taban vektörlerini sabit bırakan $B$ matrisini içerir. $AB = BA$'dan $A$'nın $j$ ve $k$ numaralı elemanlarının eşit olduğu çıkar. Demek ki $z^n = \det A = 1$ olmak üzere $A = zI$'dır. Merkez, $n$ tane $e^{2\pi i k/n} I$ matrisinin devirli grubudur.

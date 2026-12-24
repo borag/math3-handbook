@@ -1,7 +1,7 @@
 ---
 title: "Mackey indirgenemezlik ölçütü"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/03-mck-criterion.md
-source_hash: "da50b73a"
+source_hash: "e7f6eae6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 $s \in G$ için $H_s = H \cap sHs^{-1}$ koyun. Bir grup üzerindeki iki sınıf fonksiyonunun iç çarpımı $0$ ise bunlara ayrık denir. Karakterler için bu, ortak indirgenemez bileşenlerinin olmaması demektir.
 
-::: theorem thm:mck-criterion (Mackey indirgenemezlik ölçütü)
+::: theorem thm:mck-criterion (Mackey indirgenemezlik ölçütü) {lean="none: the proof needs the decomposition of a restricted induced representation over the double cosets, which Mathlib does not have, and is left to a later pass"}
 $\psi$, $H$'nin bir karakteri olsun. O zaman $\operatorname{Ind}_H^G\psi$ ancak ve ancak aşağıdakilerin ikisi de geçerli ise indirgenemezdir:
 
 1. $\psi$ indirgenemezdir;
@@ -39,7 +39,7 @@ Uygulamada 2. koşulu, $H$'den başka her çift yan kümeden bir $s$ için kontr
 
 $H$ normal olduğunda bütün $s$ için $H_s = H$'dir ve ölçüt, $H$'nin karakterleri olan ${}^s\psi$ eşlenikleri üzerinde bir teste dönüşür (Kısım 6.2).
 
-::: proposition prop:mck-normal-criterion (Normal bir alt grup için ölçüt)
+::: proposition prop:mck-normal-criterion (Normal bir alt grup için ölçüt) {lean="none: the proof needs the decomposition of a restricted induced representation over the double cosets, which Mathlib does not have, and is left to a later pass"}
 $H$, $G$'nin bir normal alt grubu ve $\psi$, $H$'nin bir karakteri olsun. O zaman $\operatorname{Ind}_H^G\psi$ ancak ve ancak $\psi$ indirgenemez ve $s \notin H$ olan her $s \in G$ için ${}^s\psi \ne \psi$ ise indirgenemezdir.
 :::
 
@@ -47,7 +47,7 @@ $H$, $G$'nin bir normal alt grubu ve $\psi$, $H$'nin bir karakteri olsun. O zama
 $H$ normal olduğundan $sHs^{-1} = H$ ve $H_s = H$'dir. $\psi$ indirgenemez ise ${}^s\psi$ de indirgenemezdir ve iki indirgenemez karakter ancak ve ancak birbirinden farklı ise ayrıktır (@thm:chor-orthogonality). Demek ki @thm:mck-criterion teoreminin 2. koşulu, $s \notin H$ için ${}^s\psi \ne \psi$ olduğunu söyler.
 :::
 
-${}^s\psi = \psi$ olan $s$'lerin kümesi $H$'yi içeren bir alt gruptur; bu, Kısım 6.4'ün eylemsizlik grubudur. Önerme, $\operatorname{Ind}\psi$'nin ancak ve ancak bu alt grup $H$ ise indirgenemez olduğunu söyler. Bu, @exr:indr-normal-restriction alıştırmasının iddiasıdır.
+${}^s\psi = \psi$ olan $s$'lerin kümesi $H$'yi içeren bir alt gruptur; bu, Kısım 6.4'ün eylemsizlik grubudur. Önerme, indirgenemez bir $\psi$ için $\operatorname{Ind}\psi$'nin ancak ve ancak bu alt grup $H$ ise indirgenemez olduğunu söyler. Bu, @exr:indr-normal-restriction alıştırmasının iddiasıdır.
 
 ## Üç örnek
 

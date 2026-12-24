@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N1-calculus/03-completeness/summary.md
-source_hash: "af030e17"
+source_hash: "7078b185"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,6 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $e$ | Euler sayısı, (1 + 1/n)^n ifadesinin limiti, yaklaşık 2.71828 | @sec:cpl-number-e |
+| $e$ | Euler sayısı, $(1 + 1/n)^n$ ifadesinin limiti, yaklaşık 2.71828 | @sec:cpl-number-e |
 | $\limsup a_n$ | bir dizinin üst limiti, kuyruklarının supremumlarının limiti | @sec:cpl-limsup |
 | $\liminf a_n$ | bir dizinin alt limiti, kuyruklarının infimumlarının limiti | @sec:cpl-limsup |

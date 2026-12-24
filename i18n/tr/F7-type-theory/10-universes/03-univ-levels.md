@@ -1,7 +1,7 @@
 ---
 title: "Düzey ifadeleri"
 source: content/F7-type-theory/10-universes/03-univ-levels.md
-source_hash: "b21a8829"
+source_hash: "dc09eda5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -115,7 +115,7 @@ Düzey kısıtlarının bir çizgesi ve @alg:univ-levels algoritmasının kararl
 
 Düzey değişkenleri olan bir bildirim, düzeylerin her seçimi için bir tane olmak üzere bir bildirimler ailesidir. Buna **evren çok biçimliliği** (universe polymorphism) denir. Lean bir bildirimin değişkenlerini adından sonra listeler: `List.{u}`, `ULift.{r, s}`. Sabitin bir kullanımı düzeyleri seçer. Kullanıcı hiçbir şey yazmadıysa Lean onları birleştirmeyle bulur.
 
-::: proposition prop:univ-polymorphism (Çok biçimli bir bildirimin örnekleri)
+::: proposition prop:univ-polymorphism (Çok biçimli bir bildirimin örnekleri) {lean="none: no kernel with level parameters is defined in Lean"}
 Çekirdek, $u_1, \dots, u_n$ düzey değişkenlerine sahip `c : A := t` bildirimini kabul etsin. Herhangi $l_1, \dots, l_n$ düzey ifadeleri için, $A$ ve $t$ içinde $u_i := l_i$ konularak elde edilen örnek de kabul edilir.
 :::
 

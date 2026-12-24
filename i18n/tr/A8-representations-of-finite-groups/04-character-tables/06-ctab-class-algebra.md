@@ -1,7 +1,7 @@
 ---
 title: "Sınıf cebiri"
 source: content/A8-representations-of-finite-groups/04-character-tables/06-ctab-class-algebra.md
-source_hash: "a927aeec"
+source_hash: "b454e573"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Bu sayı, $C_k$'de $g_k$'nin seçimine bağlı değildir. $g_k' = hg_kh^{-1}$ is
 $$ z_iz_j = \sum_{k=1}^{r} a_{ijk}z_k . $$
 Bunlar @prop:chor-class-sums önermesindeki $a_{CDE}$ sabitleridir. Frobenius 1896'da teorisine bunlardan başladı. Tablo bunları verir.
 
-::: theorem thm:ctab-class-constants (Tablodan sınıf sabitleri)
+::: theorem thm:ctab-class-constants (Tablodan sınıf sabitleri) {lean="none: the proof needs that the irreducible characters form a basis of the class functions, which Mathlib does not have, and is left to a later pass"}
 Bütün $C_i, C_j, C_k$ sınıfları için
 $$ a_{ijk} = \frac{|C_i|\,|C_j|}{|G|}\sum_{\chi \in \operatorname{Irr}(G)}\frac{\chi(g_i)\chi(g_j)\overline{\chi(g_k)}}{\chi(1)} . $$
 :::

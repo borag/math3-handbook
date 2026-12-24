@@ -1,7 +1,7 @@
 ---
 title: "Ortonormal tabanlar"
 source: content/N7-functional-analysis/02-hilbert-spaces/05-hilb-orthonormal.md
-source_hash: "4ad3919e"
+source_hash: "ccddbdc9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

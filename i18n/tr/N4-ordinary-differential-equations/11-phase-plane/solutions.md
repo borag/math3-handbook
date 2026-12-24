@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N4-ordinary-differential-equations/11-phase-plane/solutions.md
-source_hash: "13ef0219"
+source_hash: "98085492"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -168,7 +168,7 @@ Bu ifade $-d e (x - x^*)^2$'ye eşittir.
 1. $\Gamma \subset D$ bir kapalı yörünge olsun. $\lVert \mathbf{x} - \mathbf{c} \rVert \le r_1$ kapalı diski bağlantılıdır ve $\Gamma$ ile kesişmez, dolayısıyla $\Gamma$'nın içinde ya da dışında kalır. $\lVert \mathbf{x} - \mathbf{c} \rVert \ge r_2$ kümesi bağlantılı ve sınırsızdır ve $\Gamma$ ile kesişmez, dolayısıyla dışarıda kalır. Disk de dışarıda olsaydı $\Gamma$'nın içi $D$ içinde kalırdı ve @thm:phpl-dulac ispatı $\Gamma$'nın içinde bir çelişki verirdi. Demek ki disk içeridedir.
 2. $\Gamma_1 \ne \Gamma_2$, $D$ içindeki kapalı yörüngeler olsun. Bunlar ayrıktır ve 1. madde gereğince ikisi de deliği çevreler, dolayısıyla $D$ içinde bir halka $A$ sınırlarlar. $A$ üzerinde Green teoremi şunu verir:
 $$ \iint_A \operatorname{div}(B\mathbf{f}) \, dx \, dy = \pm \oint_{\Gamma_1} B (f \, dy - g \, dx) \pm \oint_{\Gamma_2} B (f \, dy - g \, dx) . $$
-Bir yörünge boyunca $dx = f \, dt$ ve $dy = g \, dt$ olduğundan $f \, dy - g \, dx = 0$ olur ve sağ taraf $0$'dır. Soldaki integrand tek bir işarete sahiptir ve $A$ açık kümesi üzerinde sıfır olmaz, dolayısıyla sol taraf $0$ değildir, bu da bir çelişkidir.
+Bir yörünge boyunca $dx = f \, dt$ ve $dy = g \, dt$ olduğundan $f \, dy - g \, dx = 0$ olur ve sağ taraf $0$'dır. Soldaki integrand süreklidir, tek bir işarete sahiptir ve $A$ açık kümesi üzerinde özdeş olarak $0$ değildir, dolayısıyla sol taraf $0$ değildir, bu da bir çelişkidir.
 3. $r > 1/\sqrt2$ içindeki bir kapalı yörünge kompakttır, dolayısıyla $1/\sqrt2 < r < r_2$ halkasında kalır. Orada $\operatorname{div} \mathbf{f} = 2 - 4r^2 < 0$ olduğundan $B = 1$ bir Dulac fonksiyonudur ve 2. madde gereğince halkada en çok bir kapalı yörünge vardır. Birim çember bir tanesidir.
 :::
 

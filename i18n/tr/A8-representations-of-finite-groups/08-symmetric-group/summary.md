@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A8-representations-of-finite-groups/08-symmetric-group/summary.md
-source_hash: "2e920beb"
+source_hash: "878c8901"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,13 +18,13 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\lambda'$ | eşlenik bölüntü; parçaları, lambda'nın diyagramının sütun uzunluklarıdır | @sec:symr-opening |
-| $z_\lambda$ | devir tipi lambda olan bir permütasyonun merkezleyeninin mertebesi | @sec:symr-opening |
-| $S_\lambda$ | lambda'nın her bloğunu koruyan permütasyonların Young alt grubu | @sec:symr-young-modules |
-| $\{t\}$ | bir t doldurmasının tabloidi | @sec:symr-young-modules |
-| $M^\lambda$ | şekli lambda olan tabloitler üzerindeki Young permütasyon modülü | @sec:symr-young-modules |
-| $\xi^\lambda$ | M^lambda'nın karakteri, sabit kalan tabloitlerin sayısı | @sec:symr-young-modules |
-| $\mu \trianglerighteq \lambda$ | mu, lambda'ya baskındır | @sec:symr-dominance |
-| $\mu \triangleright \lambda$ | bölüntülerin kesin baskınlığı; mu, lambda'ya baskındır ve lambda'dan farklıdır | @sec:symr-dominance |
-| $\chi^\lambda$ | S_n'nin lambda bölüntüsüne ait indirgenemez karakteri | @sec:symr-characters |
-| $f^\lambda$ | Young kafesinde boş diyagramdan lambda'ya giden yolların sayısı | @sec:symr-lattice |
+| $\lambda'$ | eşlenik bölüntü; parçaları, $\lambda$'nın diyagramının sütun uzunluklarıdır | @sec:symr-opening |
+| $z_\lambda$ | devir tipi $\lambda$ olan bir permütasyonun merkezleyeninin mertebesi | @sec:symr-opening |
+| $S_\lambda$ | $\lambda$'nın her bloğunu koruyan permütasyonların Young alt grubu | @sec:symr-young-modules |
+| $\{t\}$ | bir $t$ doldurmasının tabloidi | @sec:symr-young-modules |
+| $M^\lambda$ | şekli $\lambda$ olan tabloitler üzerindeki Young permütasyon modülü | @sec:symr-young-modules |
+| $\xi^\lambda$ | $M^\lambda$'nın karakteri, sabit kalan tabloitlerin sayısı | @sec:symr-young-modules |
+| $\mu \trianglerighteq \lambda$ | $\mu$, $\lambda$'ya baskındır | @sec:symr-dominance |
+| $\mu \triangleright \lambda$ | bölüntülerin kesin baskınlığı; $\mu$, $\lambda$'ya baskındır ve $\lambda$'dan farklıdır | @sec:symr-dominance |
+| $\chi^\lambda$ | $S_n$'nin $\lambda$ bölüntüsüne ait indirgenemez karakteri | @sec:symr-characters |
+| $f^\lambda$ | Young kafesinde boş diyagramdan $\lambda$'ya giden yolların sayısı | @sec:symr-lattice |

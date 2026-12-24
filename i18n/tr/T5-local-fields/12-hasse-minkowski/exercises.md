@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/T5-local-fields/12-hasse-minkowski/exercises.md
-source_hash: "ed91668e"
+source_hash: "e46bbfa0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -99,7 +99,7 @@ $q$, $q \equiv 1 \pmod{16}$ olan bir asal olsun. $2y^2 = x^4 - qz^4$'e bakıyoru
 ::: exercise exr:lhmk-rank-four-again {level=4 source=serre1973}
 $K$, karakteristiği $2$'den farklı bir cisim, $Q$, $K$ üzerinde rankı $4$ olan, dejenere olmayan bir form ve $d \in K^\times$, diskriminantının bir temsilcisi olsun.
 
-1. $d$ bir kare olsun. $Q$'nun, ancak ve ancak $Q$'nun boyutu $3$ olan, dejenere olmayan bir alt uzaya kısıtlanışı izotropsa izotrop olduğunu gösterin.
+1. $d$ bir kare olsun. $Q$'nun, ancak ve ancak $Q$'nun, boyutu $3$ olan, dejenere olmayan, verilmiş bir alt uzaya kısıtlanışı izotropsa izotrop olduğunu gösterin.
 2. $d$ bir kare olmasın. $Q$'nun, ancak ve ancak $L = K(\sqrt d)$ üzerinde izotropsa $K$ üzerinde izotrop olduğunu gösterin. İpucu: $L$ üzerindeki bir sıfırı $u, w \in K^4$ ile $u + \sqrt d\,w$ olarak yazın ve tabanı $(u, w)$ olan düzlemin diskriminantına bakın.
 3. @thm:lhmk-global-fields teoreminin, her $\mathbb{Q}(\sqrt d)$ cismi üzerinde ve $\mathbb{Q}$ üzerinde rank $3$ için bilindiğini varsayın. @thm:lhmk-hasse-minkowski teoremini rank $4$ için, @thm:lhmk-given-symbols kullanmadan türetin.
 :::

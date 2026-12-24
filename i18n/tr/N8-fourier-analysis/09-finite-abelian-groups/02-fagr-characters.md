@@ -1,7 +1,7 @@
 ---
 title: "Karakterler"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/02-fagr-characters.md
-source_hash: "beeeb9e1"
+source_hash: "4a4d9bf3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ $\chi$ herhangi bir karakter ve $z = \chi(1)$ olsun. O zaman $z^N = \chi(N) = \c
 ::: lean prop:fagr-cyclic-characters
 :::
 
-$\mathbb{Z}/16\mathbb{Z}$'nin dört karakterinin gerçek kısımları @fig:fagr-characters içinde çizilmiştir. $k$'si büyük olan bir karakter hızlı bir dalga değildir: $\chi_{13} = \chi_{-3} = \overline{\chi_3}$'tür ve $j$ noktalarında gerçek kısmı $\chi_3$'ünküdür. En hızlı dalga $\chi_8(j) = (-1)^j$'dir.
+$\mathbb{Z}/16\mathbb{Z}$'nin dört karakterinin gerçek kısımları @fig:fagr-characters içinde çizilmiştir. $k$'si büyük olan bir karakterin hızlı bir dalga olması gerekmez: $\chi_{13} = \chi_{-3} = \overline{\chi_3}$'tür ve $j$ noktalarında gerçek kısmı $\chi_3$'ünküdür. En hızlı dalga $\chi_8(j) = (-1)^j$'dir.
 
 ::: figure fig:fagr-characters {fig=n8-fagr-characters width=1.0}
 $j = 0, \dots, 15$ ve $k = 1, 3, 8, 13$ için $\operatorname{Re} \chi_k(j) = \cos \frac{2\pi jk}{16}$ sayıları ve bunlardan geçen kosinüs eğrileri. $k = 3$ ve $k = 13$ eğrileri farklıdır, ama on altı noktadaki değerleri aynıdır.

@@ -1,7 +1,7 @@
 ---
 title: Galois grubu
 source: content/A5-galois-theory/07-cyclotomic/04-cycl-galois.md
-source_hash: "7afb936f"
+source_hash: "00a26c50"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ $\mathbb{Q}(\zeta_8) = \mathbb{Q}(i, \sqrt 2)$ için temel teorem. Solda: Klein 
 
 Farklı düzeylerdeki siklotomik cisimler, ebob ve ekok ile birbirine oturur.
 
-::: proposition prop:cycl-compositum (Siklotomik cisimlerin bileşikleri ve kesişimleri)
+::: proposition prop:cycl-compositum (Siklotomik cisimlerin bileşikleri ve kesişimleri) {lean="none: the proof is long and is left to a later pass"}
 $m, n \geq 1$, $d = \gcd(m, n)$ ve $l = \operatorname{lcm}(m, n)$ olsun. O zaman $\mathbb{Q}(\zeta_m)\mathbb{Q}(\zeta_n) = \mathbb{Q}(\zeta_l)$ ve $\mathbb{Q}(\zeta_m) \cap \mathbb{Q}(\zeta_n) = \mathbb{Q}(\zeta_d)$ olur.
 :::
 

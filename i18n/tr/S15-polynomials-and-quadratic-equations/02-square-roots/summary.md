@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/S15-polynomials-and-quadratic-equations/02-square-roots/summary.md
-source_hash: "d7e4a8b4"
+source_hash: "62c97754"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,5 +20,5 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\sqrt{a}$ | $a \ge 0$ sayısının karekökü, karesi $a$ olan ve 0'dan küçük olmayan sayı | @sec:surd-roots |
-| $\pm$ | artı ya da eksi; + ile ve - ile elde edilen iki sayı için | @sec:surd-equations |
+| $\sqrt{a}$ | $a \ge 0$ sayısının karekökü, karesi $a$ olan ve $0$'dan küçük olmayan sayı | @sec:surd-roots |
+| $\pm$ | artı ya da eksi; $+$ ile ve $-$ ile elde edilen iki sayı için | @sec:surd-equations |

@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/C5-data-analysis/08-mixture-models/summary.md
-source_hash: "23e379df"
+source_hash: "3088bbff"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,17 +17,17 @@ reviewed_by: ""
 
 ## Semboller
 
-| Sembol | Anlamı | Kısım |
+| Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\pi_j$ | bir karışımın j bileşeninin ağırlığı | @sec:gmm-mixtures |
+| $\pi_j$ | bir karışımın $j$ bileşeninin ağırlığı | @sec:gmm-mixtures |
 | $f(x; \mu, \Sigma)$ | normal yoğunluk | @sec:gmm-mixtures |
 | $f(x; \theta)$ | bir karışımın yoğunluğu | @sec:gmm-mixtures |
 | $\ell(\theta)$ | gözlenen verinin log-olabilirliği | @sec:gmm-mixtures |
-| $\gamma_{ij}$ | j bileşeninin i noktası için sorumluluğu | @sec:gmm-mixtures |
-| $N_j$ | j bileşeninin yumuşak sayımı | @sec:gmm-mixtures |
+| $\gamma_{ij}$ | $j$ bileşeninin $i$ noktası için sorumluluğu | @sec:gmm-mixtures |
+| $N_j$ | $j$ bileşeninin yumuşak sayımı | @sec:gmm-mixtures |
 | $\varepsilon$ | varyans alt eşiği | @sec:gmm-mixtures |
 | $\ell_c(\theta; z)$ | tam veri log-olabilirliği | @sec:gmm-em |
 | $Q(\theta \mid \theta')$ | tam veri log-olabilirliğinin beklenen değeri | @sec:gmm-em |
 | $F(q, \theta)$ | kanıt alt sınırı | @sec:gmm-em |
 | $J$ | EM dönüşümünün limitindeki türevi | @sec:gmm-convergence |
-| $\tau^2$ | x verildiğinde y'nin koşullu varyansı | @sec:gmm-missing |
+| $\tau^2$ | $x$ verildiğinde $y$'nin koşullu varyansı | @sec:gmm-missing |

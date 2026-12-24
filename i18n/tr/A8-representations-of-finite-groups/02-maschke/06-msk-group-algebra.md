@@ -1,14 +1,14 @@
 ---
 title: "Karmaşık sayılar üzerinde grup cebiri"
 source: content/A8-representations-of-finite-groups/02-maschke/06-msk-group-algebra.md
-source_hash: "429bf3ff"
+source_hash: "8afee056"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 A6, $\mathbb{C}[G]$'nin biçimini yarı basit halkalar teorisinden buldu: $\mathbb{C}[G] \cong M_{n_1}(\mathbb{C}) \times \dots \times M_{n_r}(\mathbb{C})$; burada $|G| = n_1^2 + \dots + n_r^2$'dir ve $r$, eşlenik sınıflarının sayısıdır (A6, @thm:artw-sum-of-squares). Demek ki $G$'nin $\mathbb{C}$ üzerinde tam olarak $r$ indirgenemez temsili vardır ve dereceleri $n_1, \dots, n_r$'dir. Şimdi aynı olguları, $G$'nin $\mathbb{C}[G]$ üzerinde soldan çarpma ile etki ettiği düzenli temsilin (@def:rgal-regular) içinde göreceğiz.
 
-::: theorem thm:msk-regular (Düzenli temsil)
+::: theorem thm:msk-regular (Düzenli temsil) {lean="none: the proof needs the decomposition of the regular representation into irreducible ones with their multiplicities, which is long and left to a later pass"}
 $W$, $G$'nin $\mathbb{C}$ üzerinde indirgenemez bir temsili olsun. O zaman $\operatorname{Hom}_G(\mathbb{C}[G], W) \cong W$ olur, dolayısıyla $W$, $\mathbb{C}[G]$'de tam olarak $\dim W$ kez geçer. Buradan, $G$'nin denklik farkıyla sonlu sayıda $W_1, \dots, W_r$ indirgenemez temsili vardır ve
 $$ \mathbb{C}[G] \cong W_1^{\dim W_1} \oplus \dots \oplus W_r^{\dim W_r}, \qquad |G| = (\dim W_1)^2 + \dots + (\dim W_r)^2 . $$
 :::

@@ -1,7 +1,7 @@
 ---
 title: Saf denklemler
 source: content/A5-galois-theory/08-radicals/02-kumm-pure.md
-source_hash: "b5adc446"
+source_hash: "5a4adca1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ $\mathbb{Q}$ üzerinde birim kökler eksiktir ve grup büyür. $\alpha = \sqrt[5
 $x^5 - 2$ polinomunun beş kökü $\alpha_k = \zeta^k\alpha$, yarıçapı $\alpha = \sqrt[5]{2} \approx 1.1487$ olan çember üzerinde düzgün bir beşgen oluşturur. Gerçek kök $\alpha_0$ pozitif eksen üzerindedir. Karmaşık eşlenik alma, $\alpha_1$ ile $\alpha_4$'ün ve $\alpha_2$ ile $\alpha_3$'ün yerini değiştirir.
 :::
 
-::: proposition prop:kumm-x5-minus-2 (x⁵ − 2 polinomunun Galois grubu)
+::: proposition prop:kumm-x5-minus-2 (x⁵ − 2 polinomunun Galois grubu) {lean="none: the statement is a computation in the splitting field of x^5 - 2 over Q, which Mathlib does not carry out"}
 $x^5 - 2$ polinomunun $L = \mathbb{Q}(\alpha, \zeta)$ parçalanma cisminin $\mathbb{Q}$ üzerinde derecesi 20'dir. Her $\sigma \in \operatorname{Gal}(L/\mathbb{Q})$ için bir $a \in (\mathbb{Z}/5)^\times$ ve bir $b \in \mathbb{Z}/5$ ile $\sigma(\zeta) = \zeta^a$ ve $\sigma(\alpha) = \zeta^b\alpha$ olur, sonra $\sigma(\alpha_k) = \alpha_{ak + b}$ olur. $\sigma$'yı $k \mapsto ak + b$ dönüşümüne götüren eşleme, $\operatorname{Gal}(L/\mathbb{Q})$ grubundan, $\mathbb{Z}/5$ üzerinde $a \neq 0$ olan $k \mapsto ak + b$ dönüşümlerinin $F_{20}$ grubuna bir izomorfizmadır.
 :::
 

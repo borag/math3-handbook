@@ -1,7 +1,7 @@
 ---
 title: "Carleson ölçüleri"
 source: content/N13-harmonic-analysis/07-bmo/06-hbm-carleson.md
-source_hash: "9a597e0e"
+source_hash: "907f77c2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ $$ |\nabla u_2(x, t)| \le C \int_{\mathbb{R}^n \setminus Q} \frac{|b(z) - b_Q|}{
 Çadır $B \times (0, r]$'nin içindedir ve $\int_0^r t \, dt = \frac12 r^2$'dir. Demek ki $|\nabla u_2|^2 t$'nin çadır üzerindeki integrali en çok $C |B| \, \lVert b \rVert_{\mathrm{BMO}}^2$'dir. Şimdi $|\nabla u|^2 \le 2 |\nabla u_1|^2 + 2 |\nabla u_2|^2$'yi kullanın.
 :::
 
-Karşıtı da doğrudur. $f(x) (1 + |x|)^{-n-1}$ integrallenebilirse ve $|\nabla u|^2 \, t \, dx \, dt$ bir Carleson ölçüsüyse $f \in \mathrm{BMO}$'dur [@stein1993, Bölüm IV].
+Karşıtı da doğrudur. $f(x) (1 + |x|)^{-n-1}$ integrallenebilirse, $u$, $f$'nin Poisson genişlemesiyse ve $|\nabla u|^2 \, t \, dx \, dt$ bir Carleson ölçüsüyse $f \in \mathrm{BMO}$'dur [@stein1993, Bölüm IV].
 
 $n = 1$ ve $b = \operatorname{sgn}$ için $u(x, t) = \frac2\pi \arctan \frac xt$ ve $|\nabla u|^2 = \frac{4}{\pi^2 (x^2 + t^2)}$'dir. Kutupsal koordinatlarda, $|\nabla u|^2 \, t$'nin $(-r, r)$ üzerindeki çadır üzerinden integralinin $\frac{2r}{\pi}$ olduğu bulunur. $t$ çarpanı olmadan bu integral sonsuzdur.
 

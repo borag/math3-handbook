@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N9-partial-differential-equations/10-conservation-laws/summary.md
-source_hash: "9aac60e9"
+source_hash: "5aad1203"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,13 +20,13 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $f$ | bir korunum yasasının akısı, u değerinin bir fonksiyonu | @sec:pcs-opening |
-| $u_-$ | bir sıçramada u'nun soldan limiti | @sec:pcs-integral |
-| $u_+$ | bir sıçramada u'nun sağdan limiti | @sec:pcs-integral |
-| $[q]$ | q'nun bir eğri boyunca sıçraması, sağdan limit eksi soldan limit | @sec:pcs-integral |
-| $Q(u, k)$ | k sabitli Kruzkov entropisinin akısı | @sec:pcs-entropy |
-| $A(y; x, t)$ | y üzerinden minimumu (x, t)'deki çözümü veren fonksiyon | @sec:pcs-lax-oleinik |
-| $N_t$ | t anında birden çok minimum noktası olan x noktalarının sayılabilir kümesi | @sec:pcs-lax-oleinik |
-| $u^\varepsilon$ | ε viskoziteli çözüm | @sec:pcs-burgers |
-| $F(a, b)$ | değerleri a ve b olan iki hücre arasındaki akı | @sec:pcs-godunov |
-| $U_j^k$ | k tau anında j numaralı hücre üzerinde hesaplanan ortalama | @sec:pcs-godunov |
+| $f$ | bir korunum yasasının akısı, $u$ değerinin bir fonksiyonu | @sec:pcs-opening |
+| $u_-$ | bir sıçramada $u$'nun soldan limiti | @sec:pcs-integral |
+| $u_+$ | bir sıçramada $u$'nun sağdan limiti | @sec:pcs-integral |
+| $[q]$ | $q$'nun bir eğri boyunca sıçraması, sağdan limit eksi soldan limit | @sec:pcs-integral |
+| $Q(u, k)$ | $k$ sabitli Kruzkov entropisinin akısı | @sec:pcs-entropy |
+| $A(y; x, t)$ | $y$ üzerinden minimumu $(x, t)$'deki çözümü veren fonksiyon | @sec:pcs-lax-oleinik |
+| $N_t$ | $t$ anında birden çok minimum noktası olan $x$ noktalarının sayılabilir kümesi | @sec:pcs-lax-oleinik |
+| $u^\varepsilon$ | $\varepsilon$ viskoziteli çözüm | @sec:pcs-burgers |
+| $F(a, b)$ | değerleri $a$ ve $b$ olan iki hücre arasındaki akı | @sec:pcs-godunov |
+| $U_j^k$ | $k \tau$ anında $j$ numaralı hücre üzerinde hesaplanan ortalama | @sec:pcs-godunov |

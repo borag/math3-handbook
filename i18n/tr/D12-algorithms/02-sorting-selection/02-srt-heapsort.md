@@ -1,12 +1,12 @@
 ---
 title: Yığınlar ve yığın sıralaması
 source: content/D12-algorithms/02-sorting-selection/02-srt-heapsort.md
-source_hash: "a52f2585"
+source_hash: "c894e800"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Seçmeli sıralama en büyük anahtarı bulur, onu sona koyar ve aynı işlemi kalan anahtarlar için tekrarlar. En büyük anahtarı her arayışın maliyeti $n - 1$ karşılaştırmadır, bu yüzden yöntem $\Theta(n^2)$ karşılaştırma yapar. Yığın sıralaması aynı adımları tekrarlar ama anahtarları, en büyük anahtarın kökte durduğu bir ağaçta tutar. O zaman her adımın maliyeti yalnızca $O(\log n)$ karşılaştırmadır. Ağaç için işaretçilere gerek yoktur: ağaç dizinin kendisinde saklanır.
+Seçmeli sıralama en büyük anahtarı bulur, onu sona koyar ve aynı işlemi kalan anahtarlar için tekrarlar. En büyük anahtarı her arayışın maliyeti en çok $n - 1$ karşılaştırmadır, bu yüzden yöntem $\Theta(n^2)$ karşılaştırma yapar. Yığın sıralaması aynı adımları tekrarlar ama anahtarları, en büyük anahtarın kökte durduğu bir ağaçta tutar. O zaman her adımın maliyeti yalnızca $O(\log n)$ karşılaştırmadır. Ağaç için işaretçilere gerek yoktur: ağaç dizinin kendisinde saklanır.
 
 ## Yığın
 

@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/T5-local-fields/10-positive-characteristic/solutions.md
-source_hash: "67b9ea2c"
+source_hash: "e9f9eee8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Demek ki çarpım $P$'dir.
 
 ::: answer chk:lpos-terjanian
 1. Değerler $-1$, $1 - 2 = -1$, $3 + 3 - 3 = 3$ ve $-1 + 3 - 3 = -1$'dir. Hepsi $4$ modülünde $3$'tür.
-2. $\mathbb{Q}_2$ üzerinde yoktur. Bir elemanı tek sayı olan her noktada $f \not\equiv 0 \pmod 4$ olduğunu gösterdik. $\mathbb{R}$'de vardır: $f$'nin sıfırdan farklı noktalarda $-1$ değeri ve $3$ değeri vardır. Onları $0$'dan geçmeyen bir yolla birleştiriyor ve ara değer teoremini kullanıyoruz.
+2. $\mathbb{Q}_2$ üzerinde yoktur. Bir elemanı tek sayı olan her noktada $f \not\equiv 0 \pmod 4$ olduğunu gösterdik. $\mathbb{R}$'de vardır: $f$'nin sıfırdan farklı noktalarda $-1$ değeri ve $3$ değeri vardır. Bu iki noktayı $0$'dan geçmeyen bir yolla birleştiriyor ve ara değer teoremini kullanıyoruz.
 3. Hayır. Derecesi $2$ olan $x_1^2 + \dots + x_n^2$ formunun her $n$ için yalnızca aşikâr sıfırı vardır.
 :::
 

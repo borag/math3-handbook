@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N2-multivariable-calculus/15-stokes-gauss/summary.md
-source_hash: "cc89e0c7"
+source_hash: "a4e94b3d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,6 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\operatorname{curl} \mathbf{F}$ | uzaydaki bir vektör alanının rotasyoneli, (R_y - Q_z, P_z - R_x, Q_x - P_y) | @sec:sg-curl-div |
-| $\nabla \times \mathbf{F}$ | uzaydaki bir F vektör alanının rotasyoneli, nabla operatörüyle yazılmış | @sec:sg-curl-div |
-| $\nabla \cdot \mathbf{F}$ | bir F vektör alanının diverjansı, nabla operatörüyle yazılmış | @sec:sg-curl-div |
+| $\operatorname{curl} \mathbf{F}$ | uzaydaki bir vektör alanının rotasyoneli, $(R_y - Q_z, P_z - R_x, Q_x - P_y)$ | @sec:sg-curl-div |
+| $\nabla \times \mathbf{F}$ | uzaydaki bir $\mathbf{F}$ vektör alanının rotasyoneli, nabla operatörüyle yazılmış | @sec:sg-curl-div |
+| $\nabla \cdot \mathbf{F}$ | bir $\mathbf{F}$ vektör alanının diverjansı, nabla operatörüyle yazılmış | @sec:sg-curl-div |

@@ -1,7 +1,7 @@
 ---
 title: "Polyak-Łojasiewicz eşitsizliği"
 source: content/C4-optimization/12-nonconvex/02-ncvx-pl.md
-source_hash: "d71378d0"
+source_hash: "2208da50"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Yinelemeler $f$'nin bir $\bar x$ global minimum noktasına yakınsar ve $q = \sq
 
 1. @eq:cvxf-sufficient-decrease gereğince $f(x_{k+1}) \le f(x_k) - \frac{1}{2L} \lVert \nabla f(x_k) \rVert^2$ olur. PL eşitsizliği son terimi $-\frac{\mu}{L} (f(x_k) - f_{\inf})$ ile üstten sınırlar. Bir adım için $1 - \mu/L$ çarpanını elde etmek üzere $f_{\inf}$'i çıkarın.
 2. Bir adımın uzunluğu $\lVert x_{k+1} - x_k \rVert = \lVert \nabla f(x_k) \rVert / L$'dir. Aynı azalma sınırı gereğince bu en çok $\sqrt{2(f(x_k) - f_{\inf})/L}$'dir ve madde 1 gereğince en çok $q^k$'nin bir sabit katıdır.
-3. Uzunluklar yakınsak bir geometrik seri oluşturur, dolayısıyla $(x_k)$ bir Cauchy dizisidir. Süreklilikten $\bar x$ limiti için $f(\bar x) = f_{\inf}$ olur ve serinin kuyruğu $\lVert x_k - \bar x \rVert$'yi sınırlar.
+3. Uzunluklar yakınsak bir geometrik serinin terimleriyle sınırlıdır, dolayısıyla $(x_k)$ bir Cauchy dizisidir. Süreklilikten $\bar x$ limiti için $f(\bar x) = f_{\inf}$ olur ve serinin kuyruğu $\lVert x_k - \bar x \rVert$'yi sınırlar.
 
 Adım 1, Polyak'ın 1963'te gözlemlediği gibi [@polyak1963], kuvvetli dışbükeyliğin yerinde @eq:cvxf-pl ile @thm:gdes-strong-rate teoreminin ispatıdır. Adım 3 yenidir, çünkü minimum noktaları bir küme oluşturabilir ve limit başlangıca bağlıdır.
 

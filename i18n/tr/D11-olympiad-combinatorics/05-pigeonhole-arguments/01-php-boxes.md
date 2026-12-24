@@ -1,7 +1,7 @@
 ---
 title: Kutulara yeniden bakış
 source: content/D11-olympiad-combinatorics/05-pigeonhole-arguments/01-php-boxes.md
-source_hash: "5df7c9b8"
+source_hash: "278a67e6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Son adım önemlidir. Toplamları eşit olan iki alt küme kesişebilir, problem
 
 ## Program olarak ispat
 
-İspat bir aramadır. Boş olmayan alt kümeleri tek tek gezin ve şimdiye kadar görülen toplamların bir tablosunu tutun. En çok 936 toplam olduğundan, bir toplam 937. alt kümeden önce tekrar etmelidir. examples/D11/subsetsum programı her alt kümeyi bir maske olarak kodlar: $i$. sayı alt kümedeyse maskenin $i$. biti 1'dir.
+İspat bir aramadır. Boş olmayan alt kümeleri tek tek gezin ve şimdiye kadar görülen toplamların bir tablosunu tutun. En çok 936 toplam olduğundan, bir toplam en geç 937. alt kümede tekrar etmelidir. examples/D11/subsetsum programı her alt kümeyi bir maske olarak kodlar: $i$. sayı alt kümedeyse maskenin $i$. biti 1'dir.
 
 ```go file=examples/D11/subsetsum/subsetsum.go region=equalsums
 seen := map[int]uint{} // a sum, and the first subset with that sum

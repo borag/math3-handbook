@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N3-real-analysis/04-compactness/summary.md
-source_hash: "3ba6016f"
+source_hash: "67756810"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,6 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $N(A, \varepsilon)$ | örtü sayısı, A'nın noktalarından oluşan bir ε-ağının en az nokta sayısı | @sec:cpt-totally-bounded |
-| $H$ | Hilbert küpü, ℓ^2'nin metriğiyle 0 ≤ x_n ≤ 1/n olan x dizileri | @sec:cpt-heine-borel |
+| $N(A, \varepsilon)$ | örtü sayısı, $A$'nın noktalarından oluşan bir $\varepsilon$-ağının en az nokta sayısı | @sec:cpt-totally-bounded |
+| $H$ | Hilbert küpü, $\ell^2$'nin metriğiyle $0 \le x_n \le 1/n$ olan $x$ dizileri | @sec:cpt-heine-borel |
 | $C$ | Cantor kümesi, [0, 1] içinde üçlü basamakları yalnızca 0 ve 2 olan noktalar | @sec:cpt-cantor-set |

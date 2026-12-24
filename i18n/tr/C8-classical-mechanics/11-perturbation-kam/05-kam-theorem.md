@@ -1,7 +1,7 @@
 ---
 title: "KAM teoremi"
 source: content/C8-classical-mechanics/11-perturbation-kam/05-kam-theorem.md
-source_hash: "5fb04117"
+source_hash: "b814d9ef"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ \det\frac{\partial^2H_0}{\partial I^2}(I) \ne 0 \qquad \text{şunların hepsi
 
 Matris, $\nu = \partial H_0/\partial I$ frekans dönüşümünün türevidir. Demek ki @thm:inverse-function gereğince dönüşüm bir yerel difeomorfizmadır ve her frekans vektörünün yakınında bir tora ait olan Diofant vektörler vardır.
 
-::: theorem thm:kam-kam (KAM teoremi)
+::: theorem thm:kam-kam (KAM teoremi) {lean="none: the book quotes the theorem without a proof, and Mathlib does not have it"}
 $D \subseteq \mathbb{R}^n$ açık olsun, $H_0$, $D$ üzerinde, $H_1$ ise $T^n \times D$ üzerinde gerçek analitik olsun ve $H_0$, @eq:kam-nondegenerate koşulunu sağlasın. $D_0 \subset D$ kompakt, $\tau > n - 1$ ve $\gamma > 0$ olsun. O zaman bir $\varepsilon_0 > 0$ vardır, öyle ki $0 < \varepsilon < \varepsilon_0$ için $H = H_0 + \varepsilon H_1$ hakkında şunlar geçerlidir.
 
 1. $I_* \in D_0$'ın, @eq:kam-diophantine koşulunu $\gamma$ ve $\tau$ ile sağlayan bir $\nu_* = \nu(I_*)$ frekans vektörü olsun. O zaman $H$'nin, $T^n$'nin analitik bir görüntüsü olan bir değişmez toru vardır. Üzerindeki uygun $\theta$ açılarında hareket $\theta' = \nu_*$'dır. $\varepsilon \to 0$ iken bu tor $T^n \times \{I_*\}$'a yakınsar.

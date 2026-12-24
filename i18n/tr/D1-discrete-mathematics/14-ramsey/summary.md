@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D1-discrete-mathematics/14-ramsey/summary.md
-source_hash: "59672b8c"
+source_hash: "6208151d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,4 +21,4 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $R(s, t)$ | Ramsey sayısı R(s, t); K_n çizgesinin ayrıtlarının kırmızı ve mavi her boyanmasında kırmızı bir K_s ya da mavi bir K_t bulunmasını sağlayan en küçük n | @sec:ramsey-numbers |
+| $R(s, t)$ | Ramsey sayısı $R(s, t)$; $K_n$ çizgesinin ayrıtlarının kırmızı ve mavi her boyanmasında kırmızı bir $K_s$ ya da mavi bir $K_t$ bulunmasını sağlayan en küçük $n$ | @sec:ramsey-numbers |

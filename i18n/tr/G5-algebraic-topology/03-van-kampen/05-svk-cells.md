@@ -1,7 +1,7 @@
 ---
 title: "Hücre yapıştırmak"
 source: content/G5-algebraic-topology/03-van-kampen/05-svk-cells.md
-source_hash: "40b71bda"
+source_hash: "d4d355c1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ $P$'yi, köşeleri $k$ yayın uçlarında olacak biçimde $D^2$ ile özdeşleşt
 :::
 
 ::: example ex:svk-torus-cell (Yine simit)
-$a b a^{-1} b^{-1}$ kelimesiyle kare, C1'in kontrol ettiği gibi, dört köşenin hepsini tek bir noktaya yapıştırır. @lem:svk-polygon gereğince simit, @fig:svk-attach-disc içindeki gibi, $a b a^{-1} b^{-1}$'in ilmeği boyunca bir disk yapıştırılmış sekiz şeklidir. @thm:svk-attach-cell ve @ex:svk-figure-eight gereğince şu geçerlidir:
+$a b a^{-1} b^{-1}$ kelimesiyle kare, Bölüm 1'in kontrol ettiği gibi, dört köşenin hepsini tek bir noktaya yapıştırır. @lem:svk-polygon gereğince simit, @fig:svk-attach-disc içindeki gibi, $a b a^{-1} b^{-1}$'in ilmeği boyunca bir disk yapıştırılmış sekiz şeklidir. @thm:svk-attach-cell ve @ex:svk-figure-eight gereğince şu geçerlidir:
 $$ \pi_1(T^2) \cong \langle a, b \mid a b a^{-1} b^{-1} \rangle \cong \mathbb{Z}^2 , $$
 bu, Bölüm 2'nin çarpım formülüyle uyumludur (@prop:fgrp-product, @prop:pres-z2).
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Buradan nereye"
 source: content/T2-algebraic-number-theory/99-back/02-t2-where-next.md
-source_hash: "9b85c009"
+source_hash: "3fad1c57"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Kısım 8.4'ün indirgenmiş formları, karmaşık çarpımı olan eliptik eğri
 
 ## T8 Diofant Yaklaşımı
 
-İrrasyonel bir cebirsel sayı, çok sayıda kesre aşırı yakın olamaz. T8 bu fikri denklemler hakkındaki teoremlere dönüştürür. Dönüm noktası, cebirsel sayıların yaklaşımı hakkındaki Roth teoremidir. Kısım 11.2'nin mutlak değerlerini ve Kısım 11.7'nin yerlerini birlikte kullanır. T8'in Bölüm 10'u, Kısım 7.7'nin iki küçük asal kümesi için çözdüğü, S-birimlerdeki $x + y = 1$ denklemini ve Kısım 3.8'in $s^3 - 9st^2 - 2t^3 = 1$'i gibi Thue denklemlerini ele alır. T8 için yalnızca bu kitap gerekir.
+İrrasyonel bir cebirsel sayı, çok sayıda kesre aşırı yakın olamaz. T8 bu fikri denklemler hakkındaki teoremlere dönüştürür. Dönüm noktası, cebirsel sayıların yaklaşımı hakkındaki Roth teoremidir. Kısım 11.2'nin mutlak değerlerini ve Kısım 11.7'nin yerlerini birlikte kullanır. T8'in Bölüm 10'u, Kısım 7.7'nin iki küçük asal kümesi için çözdüğü, S-birimlerdeki $x + y = 1$ denklemini ve Kısım 3.8'in $s^3 - 9st^2 - 2t^3 = 1$'i gibi Thue denklemlerini ele alır. T8 için bu kitap ve N6 Ölçü gerekir.
 
 ## C9 Kriptografi
 

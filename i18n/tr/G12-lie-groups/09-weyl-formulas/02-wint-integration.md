@@ -1,7 +1,7 @@
 ---
 title: "Weyl integral formülü"
 source: content/G12-lie-groups/09-weyl-formulas/02-wint-integration.md
-source_hash: "ac8c7a1f"
+source_hash: "89dec368"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ Demek ki rastgele bir sırada alınan $(\theta_1, \dots, \theta_n)$ açıların�
 $U(2)$'nin rastgele bir matrisinin iki açısının, karşılıklı kenarları yapıştırılmış $[0, 2\pi]^2$ karesi üzerindeki yoğunluğu. Yoğunluk $\theta_1 = \theta_2$ köşegeni üzerinde $0$'dır, $\theta_1 = \theta_2 \pm \pi$ için en büyüktür. Noktalar $400$ rastgele matrisin açılarıdır; her matrisin iki açısı rastgele bir sıradadır.
 :::
 
-$0 < \varepsilon < \pi$ olsun. $U(2)$'nin rastgele bir matrisinin iki özdeğeri arasındaki $\psi$ açısının $[-\pi, \pi]$ üzerindeki yoğunluğu $\frac{1}{2\pi}(1 - \cos\psi)$'dir. Demek ki $|\psi| < \varepsilon$ olmasının olasılığı $\frac1\pi(\varepsilon - \sin\varepsilon)$'dir; bu, küçük bir $\varepsilon$ için yaklaşık $\frac{\varepsilon^3}{6\pi}$'dir. İki bağımsız nokta için olasılık $\frac\varepsilon\pi$'dir. Özdeğerlerin birbirini ittiği söylenir (@fig:wint-spacing).
+$0 < \varepsilon < \pi$ olsun. $U(2)$'nin rastgele bir matrisinin iki özdeğerinin açıları arasındaki $\psi$ farkının $[-\pi, \pi]$ üzerindeki yoğunluğu $\frac{1}{2\pi}(1 - \cos\psi)$'dir. Demek ki $|\psi| < \varepsilon$ olmasının olasılığı $\frac1\pi(\varepsilon - \sin\varepsilon)$'dir; bu, küçük bir $\varepsilon$ için yaklaşık $\frac{\varepsilon^3}{6\pi}$'dir. İki bağımsız nokta için olasılık $\frac\varepsilon\pi$'dir. Özdeğerlerin birbirini ittiği söylenir (@fig:wint-spacing).
 
 ::: figure fig:wint-spacing {fig=g12-wint-spacing width=0.95}
 Solda: $U(20)$'nin rastgele bir matrisinin $20$ özdeğeri. Sağda: $20$ bağımsız rastgele nokta. Özdeğerler daha düzenli dağılmıştır.

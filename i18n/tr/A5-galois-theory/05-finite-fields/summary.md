@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A5-galois-theory/05-finite-fields/summary.md
-source_hash: "5cfe01c7"
+source_hash: "13607df4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,6 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\mathbb{F}_q$ | q bir asal kuvvet olmak üzere, q elemanlı sonlu cisim | @sec:ffld-order |
+| $\mathbb{F}_q$ | $q$ bir asal kuvvet olmak üzere, $q$ elemanlı sonlu cisim | @sec:ffld-order |
 | $\operatorname{ind}_g(a)$ | bir tersinir elemanın, bir ilkel kök tabanına göre indeksi, yani ayrık logaritması | @sec:ffld-cyclic |
-| $\operatorname{Fr}$ | karakteristiği p olan bir halkanın a ↦ a^p Frobenius dönüşümü | @sec:ffld-frobenius |
+| $\operatorname{Fr}$ | karakteristiği $p$ olan bir halkanın $a \mapsto a^p$ Frobenius dönüşümü | @sec:ffld-frobenius |

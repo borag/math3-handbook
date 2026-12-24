@@ -1,7 +1,7 @@
 ---
 title: Düzgün çokgenler
 source: content/A5-galois-theory/03-ruler-compass/06-rcc-polygons.md
-source_hash: "1093ed97"
+source_hash: "99e62c51"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ $k \geq 0$ olmak üzere $2^{2^k} + 1$ biçimindeki asal sayıya **Fermat asalı*
 
 $k = 0, 1, 2, 3, 4$ için $2^{2^k} + 1$ sayıları 3, 5, 17, 257 ve 65 537'dir ve hepsi asaldır. Fermat bu biçimdeki bütün sayıların asal olduğunu sanmıştı. Euler, $2^{32} + 1 = 641 \cdot 6\,700\,417$ olduğunu buldu. Başka hiçbir Fermat asalı bilinmiyor.
 
-::: theorem thm:rcc-polygon-necessary (Hangi düzgün çokgenler çizilebilir: gerekli koşul)
+::: theorem thm:rcc-polygon-necessary (Hangi düzgün çokgenler çizilebilir: gerekli koşul) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 Düzgün $n$-gen çizilebilirse
 $$ n = 2^k p_1 p_2 \cdots p_r $$
 olur. Burada $k \geq 0$ ve $p_1, \dots, p_r$ birbirinden farklı Fermat asallarıdır.

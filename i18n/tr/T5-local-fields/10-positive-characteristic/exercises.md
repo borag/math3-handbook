@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/T5-local-fields/10-positive-characteristic/exercises.md
-source_hash: "92f82c7f"
+source_hash: "42101e3b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

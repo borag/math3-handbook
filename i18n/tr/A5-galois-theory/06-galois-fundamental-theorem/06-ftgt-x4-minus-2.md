@@ -1,7 +1,7 @@
 ---
 title: x⁴ − 2 polinomunun parçalanma cismi
 source: content/A5-galois-theory/06-galois-fundamental-theorem/06-ftgt-x4-minus-2.md
-source_hash: "a2aed941"
+source_hash: "e08005ce"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $x^4 - 2$ polinomunun dört kökü bir karenin köşelerinde. $\sigma$ otomorfiz
 
 ## On cisim
 
-::: proposition prop:ftgt-d4 (Q(∜2, i) cisminin cisimleri)
+::: proposition prop:ftgt-d4 (Q(∜2, i) cisminin cisimleri) {lean="none: the statement lists the intermediate fields of a concrete extension of Q, a computation Mathlib does not carry out"}
 $D_4 = \langle\sigma, \tau\rangle$ grubunun on alt grubu vardır ve $L = \mathbb{Q}(\delta, i)$ cisminin on ara cismi vardır. Bunlar şöyle eşleşir.
 
 | mertebe | alt grup $H$ | cisim $L^H$ | $\mathbb{Q}$ üzerindeki derece | normal |

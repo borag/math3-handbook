@@ -1,7 +1,7 @@
 ---
 title: "Burnside'ın sınıf lemması"
 source: content/A8-representations-of-finite-groups/07-burnside-paqb/04-bpq-class-lemma.md
-source_hash: "25fd74c3"
+source_hash: "89acba75"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $\chi(g)$ değeri $\chi(1)$ tane birim kökünün bir toplamıdır, dolayısıyl
 
 $n \ge 1$'i sabitleyin ve $\zeta = e^{2\pi i/n}$ olsun. $n$. birim kökleri, $1 \le j \le n$ için $\zeta^j$'lerdir. $j$, $n$ ile aralarında asal olduğunda $\zeta^j$ kökü [[primitive-root-of-unity|ilkeldir]]. O zaman kuvvetleri bütün $n$. birim köklerini verir. $s$ bu $j$'lerin sayısı olsun; yani $s$, [[euler-phi|Euler fonksiyonunun]] $n$'deki değeridir.
 
-::: proposition prop:bpq-primitive-sums (İlkel kökler üzerinden toplamlar)
+::: proposition prop:bpq-primitive-sums (İlkel kökler üzerinden toplamlar) {lean="none: the proof needs that a sum of roots of unity fixed by the Galois group of Q(zeta) is rational, which is long and left to a later pass"}
 Her $k$ tam sayısı için, $1 \le j \le n$ olan ve $n$ ile aralarında asal olan $j$'ler üzerinden alınan $r_n(k) = \sum_j \zeta^{jk}$ toplamı bir tam sayıdır.
 :::
 
@@ -24,7 +24,7 @@ $d < n$ olan her $r_d(k)$ tümevarımla bir tam sayıdır. Demek ki $r_n(k)$ bir
 
 $n = 4$ için ilkel kökler $\pm i$'dir ve $r_4(k) = i^k + (-i)^k$, $2, 0, -2, 0$ değerlerini alır. Bir $n = p$ asalı için toplam, $p \nmid k$ ise $r_p(k) = -1$, değilse $r_p(k) = p - 1$'dir.
 
-::: lemma lem:bpq-galois-average (Değişmez değerler rasyoneldir)
+::: lemma lem:bpq-galois-average (Değişmez değerler rasyoneldir) {lean="none: the proof needs the action of a Galois group on the values of characters, which is long and left to a later pass"}
 $c(x)$ rasyonel katsayılı bir polinom olsun. $n$ ile aralarında asal olan her $j$ için $c(\zeta^j) = c(\zeta)$ ise $c(\zeta)$ rasyoneldir.
 :::
 
@@ -40,7 +40,7 @@ $\varepsilon_1, \dots, \varepsilon_d$, $n$. birim kökleri olsun ve $\alpha = (\
 $$ \alpha_j = \frac{\varepsilon_1^j + \dots + \varepsilon_d^j}{d} $$
 sayısına $\alpha$'nın bir yoldaşı diyeceğiz. Demek ki $\alpha_1 = \alpha$'dır ve her yoldaş yine $d$ birim kökünün bir ortalamasıdır.
 
-::: lemma lem:bpq-average (Birim köklerinin ortalamaları)
+::: lemma lem:bpq-average (Birim köklerinin ortalamaları) {lean="none: the proof needs the action of a Galois group on the values of characters, which is long and left to a later pass"}
 $\alpha$, $d$ tane $n$. birim kökünün ortalaması olsun. $\alpha$'nın bütün $\alpha_j$ yoldaşları cebirsel tam sayı ise $\alpha = 0$ ya da $|\alpha| = 1$ olur.
 :::
 
@@ -64,7 +64,7 @@ Solda: birim çember üzerinde beşinci birim kökleri ve $\alpha = (1 + \zeta)/
 
 ## Sınıf lemması
 
-::: theorem thm:bpq-class-lemma (Burnside'ın sınıf lemması)
+::: theorem thm:bpq-class-lemma (Burnside'ın sınıf lemması) {lean="none: the proof needs the action of a Galois group on the values of characters, which is long and left to a later pass"}
 $\chi \in \operatorname{Irr}(G)$ ve $C$, $G$'nin $\gcd(|C|, \chi(1)) = 1$ olan bir sınıfı olsun. O zaman $g \in C$ için ya $\chi(g) = 0$ ya da $|\chi(g)| = \chi(1)$ olur.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Hazır mısınız?"
 source: content/G12-lie-groups/00-front/02-g12-are-you-ready.md
-source_hash: "810daee0"
+source_hash: "1139397f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

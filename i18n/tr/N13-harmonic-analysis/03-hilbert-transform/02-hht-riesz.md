@@ -1,7 +1,7 @@
 ---
 title: "M. Riesz teoremi"
 source: content/N13-harmonic-analysis/03-hilbert-transform/02-hht-riesz.md
-source_hash: "ab457eb8"
+source_hash: "b01d345c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ dolayısıyla @lem:hip-converse gereğince $\lVert Hf \rVert_p \le N_{p'} \lVert
 :::
 
 ::: example ex:hht-constants (Sabitler)
-$p = 2, 4, 8, 16$ için $\cot \frac{\pi}{2p}$ sınırları $1$, $2.4142$, $5.0273$ ve $10.1532$'dir. $1$'den $2.4142$'ye giden adım $1 + \sqrt2$'dir. Sınırlar $\frac2\pi p$ gibi büyür. Demek ki, blokla uyumlu olarak, $p \to \infty$ iken sınırlı kalmazlar. $f = \frac{1}{1 + x^2}$ fonksiyonu bu sınırdan uzaktır: $\int f^4 = \frac{5\pi}{16}$ ve $\int (Hf)^4 = \frac{\pi}{16}$'dır, dolayısıyla $\lVert Hf \rVert_4 = 5^{-1/4} \lVert f \rVert_4 = 0.6687 \, \lVert f \rVert_4$'tür.
+$p = 2, 4, 8, 16$ için $\cot \frac{\pi}{2p}$ sınırları $1$, $2.4142$, $5.0273$ ve $10.1532$'dir. İkinci değer $1 + \sqrt2$'dir. Sınırlar $\frac2\pi p$ gibi büyür. Demek ki, blokla uyumlu olarak, $p \to \infty$ iken sınırlı kalmazlar. $f = \frac{1}{1 + x^2}$ fonksiyonu bu sınırdan uzaktır: $\int f^4 = \frac{5\pi}{16}$ ve $\int (Hf)^4 = \frac{\pi}{16}$'dır, dolayısıyla $\lVert Hf \rVert_4 = 5^{-1/4} \lVert f \rVert_4 = 0.6687 \, \lVert f \rVert_4$'tür.
 :::
 
 ::: remark rem:hht-best-constant (En iyi sabitler)

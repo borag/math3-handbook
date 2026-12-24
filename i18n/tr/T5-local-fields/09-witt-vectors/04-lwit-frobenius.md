@@ -1,7 +1,7 @@
 ---
 title: "Frobenius ve Verschiebung"
 source: content/T5-local-fields/09-witt-vectors/04-lwit-frobenius.md
-source_hash: "d3f04d96"
+source_hash: "e7eeaf6a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ kesişimi $0$ olan bir idealler zinciridir. $V^nW(A)/V^{n + 1}W(A)$ bölümü, $
 $n = 0, 1, 2, 3$ için iç içe kutular olarak $V^nW(A)$ idealleri. Her adımın bölümü, toplamsal bir grup olarak $A$'dır. Ayraçlar, $W_1(A) = A$, $W_2(A)$ ve $W_3(A)$ halkalarını $W(A)$'nın bölümleri olarak gösterir.
 :::
 
-$V^nW(A)/V^{n + 1}W(A)$ bölümü üzerinde $x \in W(A)$ ile çarpma, $x_0$ ile çarpma değildir. $x\,V^n(y) = V^n(F^n(x)y)$'den, bunun $w_n(x)$ ile çarpma olduğunu görürüz; $pA = 0$ ise $w_n(x)$, $x_0^{p^n}$'dir.
+$V^nW(A)/V^{n + 1}W(A)$ bölümü üzerinde $x \in W(A)$ ile çarpma, genel olarak $x_0$ ile çarpma değildir. $x\,V^n(y) = V^n(F^n(x)y)$'den, bunun $w_n(x)$ ile çarpma olduğunu görürüz; $pA = 0$ ise $w_n(x)$, $x_0^{p^n}$'dir.
 
 @eq:lwit-expansion diliyle her vektör $x = \sum_{i \geq 0} V^i[x_i]$'dir. Toplam sonsuzdur ve şu demektir: her $n$ için $x$ ile $i = n - 1$'e kadar olan kısmi toplamın farkı $V^nW(A)$'nın bir elemanıdır.
 

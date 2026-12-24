@@ -1,7 +1,7 @@
 ---
 title: Stokes teoremi
 source: content/G4-manifolds/09-integration-stokes/05-stk-stokes.md
-source_hash: "3fb23e0f"
+source_hash: "01cf15f9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Analizin temel teoremi $\int_a^b f'(t) \, dt = f(b) - f(a)$ eşitliğini söyler
 $$ \int_M df = \int_{\partial M} f . $$
 Stokes teoremi aynı şeyi her boyut için söyler.
 
-::: theorem thm:stk-stokes (Stokes teoremi)
+::: theorem thm:stk-stokes (Stokes teoremi) {lean="none: Mathlib has no Stokes theorem on manifolds"}
 $M$, boyutu $n \ge 1$ olan, sınırı olan, yönlendirilmiş bir manifold olsun ve $\partial M$'ye sınır yönlendirmesini verin. $M$ üzerindeki kompakt destekli her $(n - 1)$-form $\omega$ için
 $$ \int_M d\omega = \int_{\partial M} \omega . $$ {#eq:stk-stokes}
 $\partial M$ boşsa sağ taraf $0$'dır.
@@ -40,7 +40,7 @@ $[0, 1]^3$ küpü ve dolu silindir, $\mathbb{R}^3$'ün sınırı olan pürüzsü
 
 ## İlk sonuçlar
 
-::: proposition prop:stk-exact-zero (Tam formların integrali sıfırdır)
+::: proposition prop:stk-exact-zero (Tam formların integrali sıfırdır) {lean="none: the statement uses the integral of a form over a manifold, which this library has not defined yet"}
 $M$, sınırı olmayan, kompakt, yönlendirilmiş ve $n$ boyutlu bir manifold olsun. $\omega = d\eta$ tam bir $n$-form ise $\int_M \omega = 0$ olur. $M$'nin sınırı varsa ve $\eta$, $M$ üzerinde kapalı bir $(n - 1)$-form ise $\int_{\partial M} \eta = 0$ olur.
 :::
 
@@ -50,7 +50,7 @@ $M$, sınırı olmayan, kompakt, yönlendirilmiş ve $n$ boyutlu bir manifold ol
 
 $S^2$'nin alan formu $\omega$ kapalıdır (@prop:dfm-area-form-closed) ve $\int_{S^2} \omega = 4\pi$'dir (@prop:stk-sphere-area). Dolayısıyla $\omega$ tam değildir. Bölüm 8 bunu vaat etmişti. Aynı biçimde @eq:stk-angle-integral, $S^1$ üzerindeki $d\theta$'nın tam olmadığının ikinci bir ispatını verir. $T^2$ üzerindeki $d\theta \wedge d\varphi$ de tam değildir, çünkü integrali $4\pi^2$'dir. Sınırı olmayan, kompakt ve yönlendirilmiş bir manifold üzerinde bir $n$-formun integrali, yalnızca formun tam form farkıyla belirlenen sınıfına bağlıdır. Bölüm 10 bunu de Rham kohomolojisi hakkında bir ifadeye dönüştürür.
 
-::: proposition prop:stk-no-retraction (Sınıra retraksiyon yoktur)
+::: proposition prop:stk-no-retraction (Sınıra retraksiyon yoktur) {lean="none: the proof needs the Stokes theorem on manifolds, which Mathlib does not have"}
 $M$, sınırı boş olmayan, kompakt ve yönlendirilebilir bir manifold olsun. Her $p \in \partial M$ için $r(p) = p$ olan hiçbir $r \colon M \to \partial M$ pürüzsüz dönüşümü yoktur.
 :::
 

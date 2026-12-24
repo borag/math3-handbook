@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/T4-elliptic-curves/09-isogenies/summary.md
-source_hash: "0649089e"
+source_hash: "1e831f88"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,14 +18,14 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $[n]$ | n ile çarpma dönüşümü | @sec:isog-isogenies |
-| $\operatorname{Hom}(E, E')$ | E eğrisinden E' eğrisine giden izojeniler ve sıfır dönüşümü | @sec:isog-isogenies |
-| $\deg(\phi)$ | bir phi izojenisinin derecesi | @sec:isog-degree |
-| $c_\phi$ | bir phi izojenisinin r'/s sabiti | @sec:isog-degree |
-| $E/G$ | çekirdeği G olan Vélu izojenisinin görüntü eğrisi | @sec:isog-velu |
-| $\hat{\phi}$ | bir phi izojenisinin duali | @sec:isog-dual |
-| $\operatorname{End}(E)$ | bir E eliptik eğrisinin endomorfizma halkası | @sec:isog-endomorphisms |
-| $e_n$ | E[n] üzerindeki Weil eşleşmesi | @sec:isog-weil |
-| $\mu_n$ | bir cebirsel kapanışta 1'in n. dereceden köklerinin grubu | @sec:isog-weil |
-| $T_\ell(E)$ | E'nin l asalındaki Tate modülü | @sec:isog-weil |
+| $[n]$ | $n$ ile çarpma dönüşümü | @sec:isog-isogenies |
+| $\operatorname{Hom}(E, E')$ | $E$ eğrisinden $E'$ eğrisine giden izojeniler ve sıfır dönüşümü | @sec:isog-isogenies |
+| $\deg(\phi)$ | bir $\phi$ izojenisinin derecesi | @sec:isog-degree |
+| $c_\phi$ | bir $\phi$ izojenisinin $r'/s$ sabiti | @sec:isog-degree |
+| $E/G$ | çekirdeği $G$ olan Vélu izojenisinin görüntü eğrisi | @sec:isog-velu |
+| $\hat{\phi}$ | bir $\phi$ izojenisinin duali | @sec:isog-dual |
+| $\operatorname{End}(E)$ | bir $E$ eliptik eğrisinin endomorfizma halkası | @sec:isog-endomorphisms |
+| $e_n$ | $E[n]$ üzerindeki Weil eşleşmesi | @sec:isog-weil |
+| $\mu_n$ | bir cebirsel kapanışta 1'in $n$. dereceden köklerinin grubu | @sec:isog-weil |
+| $T_\ell(E)$ | $E$'nin $\ell$ asalındaki Tate modülü | @sec:isog-weil |
 | $\rho_\ell$ | Tate modülü üzerindeki Galois etkisi | @sec:isog-weil |

@@ -1,7 +1,7 @@
 ---
 title: "Bir nokta yük"
 source: content/N9-partial-differential-equations/04-green-poisson/01-pgn-opening.md
-source_hash: "a96c6cbd"
+source_hash: "ba957fb0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ $$ \Phi(z) \, \partial_i f(x - z) = \partial_i \Phi(z) \, f(x - z) - \frac{\part
 $$ \int_{A_\varepsilon} \Phi(z) \, \partial_i f(x - z) \, dz = \int_{A_\varepsilon} \partial_i \Phi(z) \, f(x - z) \, dz + \int_{|z| = \varepsilon} \Phi(z) f(x - z) \, \frac{z_i}{\varepsilon} \, dS(z) . $$
 Son integralin mutlak değeri en çok $M \cdot |\Phi(\varepsilon e_1)| \cdot n\omega_n \varepsilon^{n-1}$'dir. Bu, $n = 2$ için $M \varepsilon |\log \varepsilon|$, $n \ge 3$ için $\frac{M \varepsilon}{n - 2}$'dir ve $\varepsilon$ ile birlikte $0$'a yakınsar. Öteki iki integral, baskın yakınsaklık gereğince $\mathbb{R}^n$ üzerindeki integrallere yakınsar, çünkü $\Phi$ ve $\partial_i \Phi$, $|z| < R'$ için integrallenebilirdir. Bu, @eq:pgn-derivatives içindeki birinci formüldür.
 
-*Adım 3.* Bu formülde $x$ yalnızca $f$'de geçer. Adım 1'deki gibi, integrantın $x_j$'ye göre türevi $|z| < R'$ için en çok $M |\nabla \Phi(z)|$, öteki $z$'ler için $0$'dır. Bu sınır integrallenebilirdir ve ikinci formülü elde ederiz. $\partial_j f$ fonksiyonu süreklidir ve aynı sınır, $x_k \to x$ için baskın yakınsaklığa izin verir. Demek ki $u$'nun ikinci türevleri süreklidir. Birinci türevler ve $u$ da öyledir.
+*Adım 3.* Bu formülde $x$ yalnızca $f$'de geçer. Adım 1'deki gibi, integrantın $x_j$'ye göre türevi mutlak değerce $|z| < R'$ için en çok $M |\nabla \Phi(z)|$, öteki $z$'ler için $0$'dır. Bu sınır integrallenebilirdir ve ikinci formülü elde ederiz. $\partial_j f$ fonksiyonu süreklidir ve aynı sınır, $x_k \to x$ için baskın yakınsaklığa izin verir. Demek ki $u$'nun ikinci türevleri süreklidir. Birinci türevler ve $u$ da öyledir.
 
 *Adım 4.* @eq:pgn-derivatives içinde $j = i$ alın ve toplayın:
 $$ \Delta u(x) = \int \nabla\Phi(z) \cdot (\nabla f)(x - z) \, dz = \lim_{\varepsilon \to 0} \int_{A_\varepsilon} \nabla\Phi(z) \cdot (\nabla f)(x - z) \, dz . $$

@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/C6-signal-processing/04-filters/summary.md
-source_hash: "1e56ecfe"
+source_hash: "b3ebcbed"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,6 @@ reviewed_by: ""
 | $A(\omega)$ | doğrusal fazlı bir filtrenin genliği; büyüklüğü kazanç olan gerçek bir fonksiyon | @sec:fltr-linear-phase |
 | $W$ | bir filtrenin tasarımında bir hatanın ağırlığı | @sec:fltr-least-squares |
 | $E$ | kompakt bir küme üzerinde en büyük hatanın en küçüğü | @sec:fltr-equiripple |
-| $c_x[k]$ | geniş anlamda durağan bir x dizisinin otokovaryansı | @sec:fltr-wiener |
-| $S_x(\omega)$ | geniş anlamda durağan bir x dizisinin güç spektral yoğunluğu | @sec:fltr-wiener |
-| $h_n$ | öğrenen filtrenin n örneğinden önceki katsayıları | @sec:fltr-lms |
+| $c_x[k]$ | geniş anlamda durağan bir $x$ dizisinin otokovaryansı | @sec:fltr-wiener |
+| $S_x(\omega)$ | geniş anlamda durağan bir $x$ dizisinin güç spektral yoğunluğu | @sec:fltr-wiener |
+| $h_n$ | öğrenen filtrenin $n$ örneğinden önceki katsayıları | @sec:fltr-lms |

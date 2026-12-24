@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/F6-category-theory/01-categories/summary.md
-source_hash: "811615d5"
+source_hash: "fa446ab7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,28 +21,28 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\operatorname{ob} \mathcal{C}$ | bir C kategorisinin nesnelerinin sınıfı | @sec:cat-definition |
-| $\mathcal{C}(X, Y)$ | bir C kategorisinin hom-kümesi, yani X'ten Y'ye morfizmalarının kümesi, C(X, Y) olarak | @sec:cat-definition |
-| $\operatorname{Hom}(X, Y)$ | bir kategorinin iki nesnesinin hom-kümesi, X'ten Y'ye morfizmaların kümesi | @sec:cat-definition |
+| $\operatorname{ob} \mathcal{C}$ | bir $\mathcal{C}$ kategorisinin nesnelerinin sınıfı | @sec:cat-definition |
+| $\mathcal{C}(X, Y)$ | bir $\mathcal{C}$ kategorisinin hom-kümesi, yani $X$'ten $Y$'ye morfizmalarının kümesi | @sec:cat-definition |
+| $\operatorname{Hom}(X, Y)$ | bir kategorinin iki nesnesinin hom-kümesi, $X$'ten $Y$'ye morfizmaların kümesi | @sec:cat-definition |
 | $g \circ f$ | bir kategorinin iki morfizmasının bileşkesi, önce sağdaki, sonra soldaki | @sec:cat-definition |
-| $1_X$ | bir X nesnesinin birim morfizması, 1_X olarak | @sec:cat-definition |
+| $1_X$ | bir $X$ nesnesinin birim morfizması | @sec:cat-definition |
 | $\mathsf{Set}$ | kümelerin ve fonksiyonların kategorisi | @sec:cat-definition |
 | $\mathsf{Grp}$ | grupların ve grup homomorfizmalarının kategorisi | @sec:cat-definition |
 | $\mathsf{Ab}$ | değişmeli grupların ve grup homomorfizmalarının kategorisi | @sec:cat-definition |
 | $\mathsf{Ring}$ | halkaların ve halka homomorfizmalarının kategorisi | @sec:cat-definition |
 | $\mathsf{CRing}$ | değişmeli halkaların ve halka homomorfizmalarının kategorisi | @sec:cat-definition |
-| $\mathsf{Vect}_K$ | bir K cismi üzerindeki vektör uzaylarının ve doğrusal dönüşümlerin kategorisi, Vect_K olarak | @sec:cat-definition |
-| $\mathsf{Mod}_R$ | bir R halkası üzerindeki modüllerin ve modül homomorfizmalarının kategorisi, Mod_R olarak | @sec:cat-definition |
+| $\mathsf{Vect}_K$ | bir $K$ cismi üzerindeki vektör uzaylarının ve doğrusal dönüşümlerin kategorisi | @sec:cat-definition |
+| $\mathsf{Mod}_R$ | bir $R$ halkası üzerindeki modüllerin ve modül homomorfizmalarının kategorisi | @sec:cat-definition |
 | $\mathsf{Top}$ | topolojik uzayların ve sürekli dönüşümlerin kategorisi | @sec:cat-definition |
 | $\mathsf{Pos}$ | kısmi sıralı kümelerin ve monoton dönüşümlerin kategorisi | @sec:cat-definition |
 | $\mathsf{Mon}$ | monoidlerin ve monoid homomorfizmalarının kategorisi | @sec:cat-definition |
-| $\mathsf{B}M$ | bir M monoidinin tek nesneli kategorisi, B M olarak | @sec:cat-small |
-| $\mathrm{Mat}_K$ | bir K cismi üzerindeki matrislerin kategorisi, Mat_K olarak | @sec:cat-small |
+| $\mathsf{B}M$ | bir $M$ monoidinin tek nesneli kategorisi | @sec:cat-small |
+| $\mathrm{Mat}_K$ | bir $K$ cismi üzerindeki matrislerin kategorisi | @sec:cat-small |
 | $\mathsf{1}$ | tek nesneli ve tek morfizmalı kategori | @sec:cat-small |
 | $\mathsf{2}$ | 0 ve 1 nesneleri olan, birimlerin dışında 0'dan 1'e bir morfizması bulunan kategori | @sec:cat-small |
-| $\mathsf{3}$ | 0 < 1 < 2 sıralamasının altı morfizmalı kategorisi | @sec:cat-small |
+| $\mathsf{3}$ | $0 < 1 < 2$ sıralamasının altı morfizmalı kategorisi | @sec:cat-small |
 | $X \cong Y$ | bir kategorinin iki nesnesi izomorftur | @sec:cat-isomorphisms |
 | $\mathsf{Haus}$ | Hausdorff uzaylarının ve sürekli dönüşümlerin kategorisi | @sec:cat-mono-epi |
-| $\mathcal{C}^{\mathrm{op}}$ | bir C kategorisinin karşıt kategorisi, C^op olarak | @sec:cat-constructions |
-| $\mathcal{C}/X$ | bir C kategorisinin bir X nesnesi üzerindeki dilim kategorisi, C/X olarak | @sec:cat-constructions |
+| $\mathcal{C}^{\mathrm{op}}$ | bir $\mathcal{C}$ kategorisinin karşıt kategorisi | @sec:cat-constructions |
+| $\mathcal{C}/X$ | bir $\mathcal{C}$ kategorisinin bir $X$ nesnesi üzerindeki dilim kategorisi | @sec:cat-constructions |
 | $\mathsf{FinSet}$ | sonlu kümelerin ve fonksiyonların kategorisi | @sec:cat-constructions |

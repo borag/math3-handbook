@@ -1,7 +1,7 @@
 ---
 title: "Sanı"
 source: content/T4-elliptic-curves/12-bsd-modularity/03-bsdm-conjecture.md
-source_hash: "c886555b"
+source_hash: "9fd8659d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -122,7 +122,7 @@ Program aşağıdaki sayıları verir; burada $r$ Kısım 12.1'deki rank, $L^* =
 | 389a | 2 | $+1$ | 0.7593165003 | 4.9804251217 | 0.1524601779 | 1 | 0.7593165003 |
 | 5077a | 3 | $-1$ | 1.7318499001 | 4.1516879831 | 0.4171435588 | 1 | 1.7318499001 |
 
-Regülatörler, $\langle P, Q \rangle = \hat{h}(P + Q) - \hat{h}(P) - \hat{h}(Q)$ ile Kısım 12.1'deki üreteçlerden gelir. 0 değildirler. Her satırda son iki sütun on basamağa kadar uyuşur, bu yüzden @eq:bsdm-strong $m = 1$ öngörür.
+Regülatörler, $\langle P, Q \rangle = \hat{h}(P + Q) - \hat{h}(P) - \hat{h}(Q)$ ile Kısım 12.1'deki üreteçlerden gelir. 0 değildirler. Her satırda $L^*$ sütunu ile son sütun on basamağa kadar uyuşur, bu yüzden @eq:bsdm-strong $m = 1$ öngörür.
 
 @fig:bsdm-l-graph, @eq:bsdm-lambda-integral integralini hesaplayan `Value` fonksiyonuyla $L(E, s)$'yi $s = 1$ yakınında çizer.
 

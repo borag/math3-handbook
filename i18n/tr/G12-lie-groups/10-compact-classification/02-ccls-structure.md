@@ -1,7 +1,7 @@
 ---
 title: "Kompakt bağlantılı grupların yapısı"
 source: content/G12-lie-groups/10-compact-classification/02-ccls-structure.md
-source_hash: "fcec9e8c"
+source_hash: "5842ab82"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ $G$, Lie cebirinin merkezi $0$ olan bir kompakt bağlantılı Lie grubu olsun. O
 :::
 
 ::: proof
-@lem:ccls-center-bound içindeki sınır, cebiri $\mathfrak{g}$ olan her grup için geçerlidir. $\pi_1(G)$ sonsuz olsaydı merkezleri istenildiği kadar büyük olan böyle gruplar olurdu.
+@lem:ccls-center-bound içindeki sınır, cebiri $\mathfrak{g}$ olan her kompakt bağlantılı grup için geçerlidir. $\pi_1(G)$ sonsuz olsaydı merkezleri istenildiği kadar büyük olan böyle gruplar olurdu.
 
 $\Gamma \subseteq \widetilde G$, $\widetilde G \to G$ örtüsünün çekirdeği olsun. $\Gamma$ ayrık bir merkezî alt gruptur ve $\pi_1(G)$'ye izomorftur (@thm:lcor-universal-cover-group). @lem:ccls-pi1-generated gereğince değişmeli $\Gamma$ grubu sonlu üreteçlidir. Demek ki devirli grupların sonlu bir toplamıdır (@thm:snf-structure). $\Gamma$'nın sonsuz olduğunu varsayalım. O zaman devirli gruplardan biri $\mathbb{Z}$'dir, dolayısıyla her $m \ge 1$ için indeksi $m$ olan bir $\Gamma_m \subseteq \Gamma$ alt grubu vardır. $G_m = \widetilde G/\Gamma_m$, Lie cebiri $\mathfrak{g}$ olan bağlantılı bir Lie grubudur ve $G_m \to G$, $m$ yapraklı bir örtüdür. Kompakt bir uzaya sonlu yapraklı bir örtü dönüşümü olan bir uzay kompakttır. Demek ki $G_m$ kompakttır ve merkezi, $m$ elemanlı $\Gamma/\Gamma_m$'yi içerir.
 
@@ -71,7 +71,7 @@ $$ G \cong (A \times \widetilde S)/\Gamma . $$ {#eq:ccls-structure}
 
 *Madde 2.* $p$ homomorfizması @thm:lcor-integrate gereğince vardır. $A$ merkezî olduğundan $m$ bir homomorfizmadır. Türevi, $\mathfrak{z} \oplus \mathfrak{s}$'den $\mathfrak{g}$'ye $(Z, X) \mapsto Z + X$ dönüşümüdür ve birebir örtendir. @lem:lcor-covering-hom gereğince $m$ örtendir ve çekirdeği ayrık ve merkezî olan bir örtü dönüşümüdür. Kompakt $A \times \widetilde S$ grubunun ayrık kapalı bir alt grubu sonludur.
 
-*Madde 3.* $K = p(\widetilde S)$ olsun. Kompakttır, dolayısıyla kapalıdır ve Lie cebiri $\mathfrak{s}$'dir. 2. maddeye göre, $A$ merkezî olmak üzere $G = AK$'dır, dolayısıyla $[G, G] = [K, K] \subseteq K$'dır. Öteki kapsama için $K$'nin komütatörlerle üretildiğini gösteririz. $\alpha \in \Phi$ olan $\varphi_\alpha(SU(2))$ görüntüleri (@thm:mtor-su2-root) $K$'dedir. Lie cebirleri $\mathfrak{s}$'yi gerer, çünkü eş kökler $\mathfrak{t}_{\mathfrak{s}}$'yi $i\mathbb{R}$ üzerinde gerer ve kök uzayları gerisini verir. $X_1, \dots, X_d$, $\mathfrak{s}$'nin bu cebirlerden alınmış bir tabanı olsun. $(t_1, \dots, t_d) \mapsto \exp(t_1X_1) \cdots \exp(t_dX_d)$ dönüşümünün $0$'daki türevi birebir örtendir, dolayısıyla görüntüsü $e$'nin $K$'deki bir komşuluğunu içerir. $K$ bağlantılı olduğundan $\varphi_\alpha(SU(2))$ alt grupları $K$'yi üretir. $SU(2)$'nin bir elemanı bir $d(2t)$'ye eşleniktir. @eq:mtor-j içindeki $J$ matrisi ile $Jd(t)^{-1}J^{-1} = d(t)$'dir, dolayısıyla $d(2t) = d(t)Jd(t)^{-1}J^{-1}$ bir komütatördür. Demek ki $K \subseteq [G, G]$'dir.
+*Madde 3.* $K = p(\widetilde S)$ olsun. Kompakttır, dolayısıyla kapalıdır ve Lie cebiri $\mathfrak{s}$'dir. 2. maddeye göre, $A$ merkezî olmak üzere $G = AK$'dır, dolayısıyla $[G, G] = [K, K] \subseteq K$'dır. Öteki kapsama için $K$'nin komütatörlerle üretildiğini gösteririz. $\alpha \in \Phi$ olan $\varphi_\alpha(SU(2))$ görüntüleri (@thm:mtor-su2-root) $K$'dedir. Lie cebirleri $\mathfrak{s}$'yi gerer, çünkü $i\alpha^\vee$ elemanları $\mathfrak{t}_{\mathfrak{s}}$'yi $\mathbb{R}$ üzerinde gerer ve kök uzayları gerisini verir. $X_1, \dots, X_d$, $\mathfrak{s}$'nin bu cebirlerden alınmış bir tabanı olsun. $(t_1, \dots, t_d) \mapsto \exp(t_1X_1) \cdots \exp(t_dX_d)$ dönüşümünün $0$'daki türevi birebir örtendir, dolayısıyla görüntüsü $e$'nin $K$'deki bir komşuluğunu içerir. $K$ bağlantılı olduğundan $\varphi_\alpha(SU(2))$ alt grupları $K$'yi üretir. $SU(2)$'nin bir elemanı bir $d(2t)$'ye eşleniktir. @eq:mtor-j içindeki $J$ matrisi ile $Jd(t)^{-1}J^{-1} = d(t)$'dir, dolayısıyla $d(2t) = d(t)Jd(t)^{-1}J^{-1}$ bir komütatördür. Demek ki $K \subseteq [G, G]$'dir.
 :::
 
 ::: corollary cor:ccls-semisimple (Kompakt yarı basit gruplar) {lean="none: the proof needs the theorem of Weyl on the universal covering, which this library has not stated yet"}
@@ -89,7 +89,7 @@ $G = U(n)$ için $\mathfrak{z} = i\mathbb{R}I$ ve $\mathfrak{s} = \mathfrak{su}(
 :::
 
 ::: figure fig:ccls-structure {fig=g12-ccls-structure width=1.0}
-$U(2)$'nin $i\mathfrak{t}$ düzlemindeki eş karakterler. Solda: $\mathbb{R} \times SU(2)$ evrensel örtü grubunun yalnızca $(1, -1)$ eş kökünün katları vardır; bunlar dolu noktalardır. Ortada: $U(1) \times SU(2)$. Sağda: $\mathbb{Z}^2$'nin bütün noktalarıyla $U(2)$. Nokta ne kadar çoksa örtü grubu o kadar küçüktür.
+$U(2)$'nin $i\mathfrak{t}$ düzlemindeki eş karakterler. Solda: $\mathbb{R} \times SU(2)$ evrensel örtü grubunun yalnızca $(1, -1)$ eş kökünün katları vardır; bunlar dolu noktalardır. Ortada: $U(1) \times SU(2)$. Sağda: $\mathbb{Z}^2$'nin bütün noktalarıyla $U(2)$. Nokta ne kadar çoksa grup o kadar küçüktür.
 :::
 
 ::: check chk:ccls-structure

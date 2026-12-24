@@ -1,7 +1,7 @@
 ---
 title: "Gerçek sınıflar ve gerçek karakterler"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/05-fsi-real-classes.md
-source_hash: "69ba8367"
+source_hash: "734625f9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Sınıflar üzerindeki $C \mapsto C^{-1}$ dönüşümü. Sol: $A_4$; dönüşüm
 
 $A_4$'te iki gerçek sınıf ve iki gerçek değerli karakter, $1$ ve $\psi$ vardır. $C_7$'de tek bir gerçek sınıf ve tek bir gerçek değerli karakter vardır. Bu bir rastlantı değildir.
 
-::: proposition prop:fsi-real-count (Gerçek karakterler ve gerçek sınıflar)
+::: proposition prop:fsi-real-count (Gerçek karakterler ve gerçek sınıflar) {lean="none: the proof needs Brauer's permutation lemma on the character table, which is left to a later pass"}
 $G$'nin gerçek değerli indirgenemez karakterlerinin sayısı, $G$'nin gerçek sınıflarının sayısıdır.
 :::
 
@@ -40,7 +40,7 @@ $A_4$'ün tablosu üzerinde karmaşık eşlenik alma, $\chi_2$, $\chi_3$ satırl
 
 ## Mertebesi tek sayı olan gruplar
 
-::: corollary cor:fsi-odd-order (Mertebesi tek sayı olan gruplar)
+::: corollary cor:fsi-odd-order (Mertebesi tek sayı olan gruplar) {lean="none: the proof rests on the count of the real valued irreducible characters by the real classes, which is left to a later pass"}
 $|G|$ tek sayı olsun. O zaman aşikâr karakter, $G$'nin gerçek değerli olan yegâne indirgenemez karakteridir. Öteki her indirgenemez karakter karmaşık tiplidir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Cevaplar ve çözümler"
 source: content/G12-lie-groups/12-lattices/solutions.md
-source_hash: "536b8cf0"
+source_hash: "43887031"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -117,7 +117,7 @@ Tersine, $M$'nin $L$ kapanışı kompakt olsun. $\{ g : \lVert g \rVert < R \}$ 
 ::: solution exr:mahl-forms
 1\. @lem:mahl-no-zero lemmasındaki gibi, $p \mid x^2 + y^2$'nin $p \mid x$ ve $p \mid y$'yi gerektirdiğini göstermek yeter. O zaman $p^2 \mid pz^2$, dolayısıyla $p \mid z$'dir ve çözümü $p$'ye bölebiliriz. $p$'nin $y$'yi bölmediğini varsayalım. O zaman $y$'nin $p$ modülünde bir tersi vardır ve $s = xy^{-1}$, $p$ modülünde $s^2 = -1$'i sağlar. Demek ki $s$'nin, $p$ modülünde sıfırdan farklı $p - 1$ sınıfın grubundaki mertebesi $4$'tür ve $4 \mid p - 1$'dir. Bu yanlıştır. Demek ki $p \mid y$ ve sonra $p \mid x$'tir.
 
-2\. $1^2 + 2^2 = 5 \cdot 1^2$. $x^2 + y^2 - 7z^2$ için 1. madde bir sıfır olmadığını gösterir, dolayısıyla tam sayı noktaları bu formun grubunda kokompakt bir kafestir. $x^2 + y^2 - 5z^2$ için teorem hiçbir şey söylemez. Godement ölçütü gereğince tam sayı noktaları kokompakt değildir.
+2\. $1^2 + 2^2 = 5 \cdot 1^2$. $x^2 + y^2 - 7z^2$ için 1. madde $0$ dışında tam sayı olan bir sıfır bulunmadığını gösterir, dolayısıyla tam sayı noktaları bu formun grubunda kokompakt bir kafestir. $x^2 + y^2 - 5z^2$ için teorem hiçbir şey söylemez. Godement ölçütü gereğince tam sayı noktaları kokompakt değildir.
 :::
 
 ::: solution exr:mahl-quadratic

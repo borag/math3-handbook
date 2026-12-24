@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/D4-probabilistic-method/02-alterations/summary.md
-source_hash: "cc8ce6ee"
+source_hash: "0c52d2b2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,8 +19,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\gamma(G)$ | bir G çizgesinin baskınlık sayısı, bir baskın kümenin en küçük büyüklüğü | @sec:altr-dominating |
-| $\operatorname{cr}(G)$ | bir G çizgesinin kesişme sayısı, G'nin iyi bir çizimindeki kesişmelerin en küçük sayısı | @sec:altr-crossing |
-| $H(n)$ | Hill'in K_n çizimlerindeki kesişmelerin sayısı, yaklaşık n^4/64 | @sec:altr-crossing |
-| $I(P, L)$ | bir P nokta kümesi ile doğrulardan ya da eğrilerden oluşan bir L kümesi arasındaki gelişlerin sayısı | @sec:altr-crossing |
-| $V(n, r)$ | {0,1}^n'de sabit bir kelimeye Hamming uzaklığı en çok r olan kelimelerin sayısı | @sec:altr-codes |
+| $\gamma(G)$ | bir $G$ çizgesinin baskınlık sayısı, bir baskın kümenin en küçük büyüklüğü | @sec:altr-dominating |
+| $\operatorname{cr}(G)$ | bir $G$ çizgesinin kesişme sayısı, $G$'nin iyi bir çizimindeki kesişmelerin en küçük sayısı | @sec:altr-crossing |
+| $H(n)$ | Hill'in $K_n$ çizimlerindeki kesişmelerin sayısı, yaklaşık $n^4/64$ | @sec:altr-crossing |
+| $I(P, L)$ | bir $P$ nokta kümesi ile doğrulardan ya da eğrilerden oluşan bir $L$ kümesi arasındaki gelişlerin sayısı | @sec:altr-crossing |
+| $V(n, r)$ | $\{0, 1\}^n$'de sabit bir kelimeye Hamming uzaklığı en çok $r$ olan kelimelerin sayısı | @sec:altr-codes |

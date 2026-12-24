@@ -1,7 +1,7 @@
 ---
 title: İntegral eğrileri
 source: content/G4-manifolds/05-vector-fields-flows/02-vff-integral-curves.md
-source_hash: "a15965d6"
+source_hash: "624a5734"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ eğrisi $S^2$ üzerindedir ve hızı $(-r\sin(\alpha + t), r\cos(\alpha + t), 0)
 
 N3'ün teoremleri @eq:vff-ode sisteminin çözümlerini verir. Bu teoremler $\mathbb{R}^n$'nin tamamında bir Lipschitz koşulu ister, bu yüzden önce alanı keseriz.
 
-::: lemma lem:vff-cutoff (Bir alanı kesmek)
+::: lemma lem:vff-cutoff (Bir alanı kesmek) {lean="none: this library has not stated it yet"}
 $F \colon W \to \mathbb{R}^n$, açık bir $W \subseteq \mathbb{R}^n$ kümesi üzerinde pürüzsüz olsun ve $\bar{B}$, $W$ içinde kapalı bir yuvar olsun. $\bar{B}$ üzerinde $F$'ye eşit olan, $W$ içindeki kompakt bir kümenin dışında sıfır olan ve $\mathbb{R}^n$ üzerinde [[lipschitz-map|Lipschitz]] olan pürüzsüz bir $\tilde{F} \colon \mathbb{R}^n \to \mathbb{R}^n$ dönüşümü vardır.
 :::
 
@@ -60,7 +60,7 @@ $\gamma_p$ eğrisine $X$'in $p$'den başlayan maksimal integral eğrisi (maximal
 
 Simit üzerinde sabit bir alanın integral eğrileri, açı haritalarında doğrulardır. @fig:vff-kronecker içindeki resimde görüldüğü gibi, davranışları eğime bağlıdır.
 
-::: proposition prop:vff-kronecker (Kronecker akışları)
+::: proposition prop:vff-kronecker (Kronecker akışları) {lean="none: this library has not stated it yet"}
 $\alpha \in \mathbb{R}$ olsun ve @eq:smf-torus ile verilen $T^2$ simiti üzerinde $X = \partial/\partial u + \alpha \, \partial/\partial v$ alanını alın. $\mathbf{x}(u_0, v_0)$ noktasından geçen maksimal integral eğrisi şudur:
 $$ \gamma(t) = \mathbf{x}(u_0 + t, \ v_0 + \alpha t) , \qquad t \in \mathbb{R} . $$ {#eq:vff-kronecker}
 

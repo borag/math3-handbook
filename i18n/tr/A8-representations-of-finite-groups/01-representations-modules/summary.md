@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A8-representations-of-finite-groups/01-representations-modules/summary.md
-source_hash: "a721cadb"
+source_hash: "823eb0d5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,9 +18,9 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\rho(g)$ | bir G grubunun bir V vektör uzayı üzerindeki temsili | @sec:rgal-opening |
-| $\mathrm{GL}(V)$ | bir V vektör uzayının tersinir doğrusal dönüşümlerinin grubu | @sec:rgal-opening |
-| $\operatorname{Hom}_G(V, W)$ | V'den W'ye örgüleyen dönüşümler | @sec:rgal-intertwiners |
-| $V^{*}$ | V'nin, dual temsille birlikte dual uzayı | @sec:rgal-constructions |
-| $V^G$ | G'nin bir V temsilinin değişmez vektörleri | @sec:rgal-invariants |
-| $\chi(g)$ | G'nin bir karakteri; bu bölümde bir doğrusal karakter | @sec:rgal-invariants |
+| $\rho(g)$ | bir $G$ grubunun bir $V$ vektör uzayı üzerindeki temsili | @sec:rgal-opening |
+| $\mathrm{GL}(V)$ | bir $V$ vektör uzayının tersinir doğrusal dönüşümlerinin grubu | @sec:rgal-opening |
+| $\operatorname{Hom}_G(V, W)$ | $V$'den $W$'ye örgüleyen dönüşümler | @sec:rgal-intertwiners |
+| $V^{*}$ | $V$'nin, dual temsille birlikte dual uzayı | @sec:rgal-constructions |
+| $V^G$ | $G$'nin bir $V$ temsilinin değişmez vektörleri | @sec:rgal-invariants |
+| $\chi(g)$ | $G$'nin bir karakteri; bu bölümde bir doğrusal karakter | @sec:rgal-invariants |

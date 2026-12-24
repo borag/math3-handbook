@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/T3-analytic-number-theory/07-explicit-formula/summary.md
-source_hash: "b0effeef"
+source_hash: "c1eedea1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,9 +20,9 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $\rho = \beta_\rho + i\gamma_\rho$ | aşikâr olmayan bir sıfır | @sec:anxf-opening |
-| $A_0(x)$, $\psi_0(x)$ | x'teki terimin yarısı alınan toplam | @sec:anxf-perron |
+| $A_0(x)$, $\psi_0(x)$ | $x$'teki terimin yarısı alınan toplam | @sec:anxf-perron |
 | $\langle x \rangle$ | en yakın başka asal kuvvetine uzaklık | @sec:anxf-perron |
-| $W(s)$ | w ağırlığının Mellin dönüşümü | @sec:anxf-perron |
-| $N(T)$, $N(T, \chi)$ | T yüksekliğine kadar olan sıfırların sayısı; bir karakter için iki yanda | @sec:anxf-counting |
+| $W(s)$ | $w$ ağırlığının Mellin dönüşümü | @sec:anxf-perron |
+| $N(T)$, $N(T, \chi)$ | $T$ yüksekliğine kadar olan sıfırların sayısı; bir karakter için iki yanda | @sec:anxf-counting |
 | $S(T)$ | argüman fonksiyonu | @sec:anxf-counting |
 | $M(x)$ | Möbius fonksiyonunun toplamı | @sec:anxf-error |

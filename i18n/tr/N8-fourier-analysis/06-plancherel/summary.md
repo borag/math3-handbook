@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N8-fourier-analysis/06-plancherel/summary.md
-source_hash: "eb0e0897"
+source_hash: "52f7745c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,10 +18,10 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\mathcal{F}$ | L^2(R^n) üzerinde Fourier-Plancherel dönüşümü | @sec:plch-extension |
-| $H_n$ | n-inci Hermite polinomu | @sec:plch-hermite |
-| $h_n$ | n-inci Hermite fonksiyonu | @sec:plch-hermite |
+| $\mathcal{F}$ | $L^2(\mathbb{R}^n)$ üzerinde Fourier-Plancherel dönüşümü | @sec:plch-extension |
+| $H_n$ | $n$-inci Hermite polinomu | @sec:plch-hermite |
+| $h_n$ | $n$-inci Hermite fonksiyonu | @sec:plch-hermite |
 | $e_n$ | normalleştirilmiş Hermite fonksiyonu | @sec:plch-hermite |
-| $A_f$ | f'nin otokorelasyonu | @sec:plch-convolution |
+| $A_f$ | $f$'nin otokorelasyonu | @sec:plch-convolution |
 | $H$ | Hilbert dönüşümü | @sec:plch-hilbert |
-| $p'$ | p/(p - 1) eşlenik üssü | @sec:plch-lp |
+| $p'$ | $p/(p - 1)$ eşlenik üssü | @sec:plch-lp |

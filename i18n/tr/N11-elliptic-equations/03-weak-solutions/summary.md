@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N11-elliptic-equations/03-weak-solutions/summary.md
-source_hash: "b817cef5"
+source_hash: "a727b23d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,13 +22,13 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $L$ | ikinci mertebeden bir eliptik operatör | @sec:ewk-definition |
-| $a_0$, $a_1$ | düzgün eliptik bir A matrisinin alt ve üst sınırı, a_0 ve a_1 olarak | @sec:ewk-definition |
-| $a(u, v)$ | bir eliptik operatörün çift doğrusal formu, a(u, v) olarak | @sec:ewk-definition |
+| $a_0$, $a_1$ | düzgün eliptik bir $A$ matrisinin alt ve üst sınırı | @sec:ewk-definition |
+| $a(u, v)$ | bir eliptik operatörün çift doğrusal formu | @sec:ewk-definition |
 | $\ell$ | sınırlı bir doğrusal fonksiyonel, bir zayıf denklemin sağ tarafı | @sec:ewk-definition |
-| $D(u, v)$ | u ve v'nin gradyanlarının çarpımının integrali, D(u, v) olarak | @sec:ewk-definition |
-| $H^{-1}(U)$ | H_0^1(U)'nun dual uzayı, onun üzerindeki sınırlı doğrusal fonksiyoneller | @sec:ewk-dual |
-| $\Sigma$ | Lu = mü u'nun 0'dan başka bir zayıf çözümü olan mü gerçek sayılarının kümesi | @sec:ewk-fredholm |
-| $J(v)$ | v'nin, minimumu zayıf çözüm olan enerjisi, J(v) olarak | @sec:ewk-energy |
-| $D^2 u$ | u'nun ikinci türevlerinin matrisi, D^2 u olarak | @sec:ewk-plate |
+| $D(u, v)$ | $u$ ve $v$'nin gradyanlarının çarpımının integrali | @sec:ewk-definition |
+| $H^{-1}(U)$ | $H_0^1(U)$'nun dual uzayı, onun üzerindeki sınırlı doğrusal fonksiyoneller | @sec:ewk-dual |
+| $\Sigma$ | $Lu = \mu u$'nun 0'dan başka bir zayıf çözümü olan $\mu$ gerçek sayılarının kümesi | @sec:ewk-fredholm |
+| $J(v)$ | $v$'nin, minimumu zayıf çözüm olan enerjisi | @sec:ewk-energy |
+| $D^2 u$ | $u$'nun ikinci türevlerinin matrisi | @sec:ewk-plate |
 | $\mathcal{T}$ | bir çokgenin bir üçgenlemesi | @sec:ewk-fem |
 | $V_\mathcal{T}$ | bir üçgenlemenin her üçgeni üzerinde doğrusal ve sınır üzerinde 0 olan sürekli fonksiyonlar | @sec:ewk-fem |

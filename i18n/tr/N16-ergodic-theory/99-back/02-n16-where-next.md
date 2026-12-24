@@ -1,7 +1,7 @@
 ---
 title: "Sonraki adım"
 source: content/N16-ergodic-theory/99-back/02-n16-where-next.md
-source_hash: "977deb5a"
+source_hash: "179285b0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Szemerédi teoremi yoğun bir kümenin aritmetik diziler içerdiğini söyler, a
 
 ## T8 Diofant Yaklaşımı
 
-Bölüm 6, hemen hemen her sayının kesirlerle ne kadar iyi yaklaşıldığını buldu. T8 bunu verilen tek bir sayı için sorar. Dönüm noktası, Roth'un cebirsel irrasyonel sayılar üzerine teoremidir; bu, üç terim durumunu ispatlayan aynı Roth'tur. T8 için T2 Cebirsel Sayı Teorisi gerekir, bu kitap gerekmez.
+Bölüm 6, hemen hemen her sayının kesirlerle ne kadar iyi yaklaşıldığını buldu. T8 bunu verilen tek bir sayı için sorar. Dönüm noktası, Roth'un cebirsel irrasyonel sayılar üzerine teoremidir; bu, üç terim durumunu ispatlayan aynı Roth'tur. T8 için T2 Cebirsel Sayı Teorisi ve N6 Ölçü gerekir, bu kitap gerekmez.
 
 ## Başka kitaplar
 

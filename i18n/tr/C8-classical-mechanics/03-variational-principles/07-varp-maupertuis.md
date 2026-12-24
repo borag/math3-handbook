@@ -1,7 +1,7 @@
 ---
 title: "Maupertuis ve Fermat ilkeleri"
 source: content/C8-classical-mechanics/03-variational-principles/07-varp-maupertuis.md
-source_hash: "c161b5c4"
+source_hash: "689b9c50"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Burada $p_i$, $(\gamma, \gamma')$ noktasında alınır.
 
 $\sum_i p_i v^i$ sayısı, $L$'nin $v$'de, lif içindeki $v$ yönündeki türevidir, dolayısıyla haritaya bağlı değildir. Burada $H_L = \sum_i p_i v^i - L$ diye yazılan enerji fonksiyonuyla (@def:lagm-energy-function) bu sayı $L + H_L$'dir. Doğal bir sistem için $\lvert v \rvert_g^2$'dir, yani kinetik enerjinin iki katıdır.
 
-::: theorem thm:varp-maupertuis (Maupertuis ilkesi)
+::: theorem thm:varp-maupertuis (Maupertuis ilkesi) {lean="none: the proof varies the time interval together with the curve on a manifold, which is not done in Lean"}
 $\gamma \colon [a, b] \to Q$, enerjisi $E$ olan bir hareket olsun. $\lvert s \rvert < \varepsilon$ için $\gamma_s \colon [a_s, b_s] \to Q$, $\gamma_0 = \gamma$ olan, hepsi $\gamma(a)$'da başlayan, $\gamma(b)$'de biten ve her anda enerjisi $E$ olan eğriler olsun. $a_s$ ve $b_s$, $s$'ye göre pürüzsüz ve $a_s < b_s$ olsun; $\gamma_s(a_s + u(b_s - a_s))$ de $0 \le u \le 1$ için $(s, u)$'ya göre pürüzsüz olsun. O zaman $S_0(\gamma_s)$'nin $s = 0$'daki türevi $0$'dır.
 :::
 
@@ -35,7 +35,7 @@ Demek ki $\theta = b - a$'da $\partial_\theta A = -E$'dir. $S_0(\gamma_s)$'nin $
 
 Bu, **Maupertuis ilkesi**dir (Maupertuis's principle). Notların anlattığı gibi, adı doğru ifadesinden daha eskidir. Jacobi, zamanı integralden kaldırmak için enerji yasasının kullanılmasını istedi [@jacobi1866, Ders 6]; aşağıdaki sonuç bunu yapar.
 
-::: corollary cor:varp-maupertuis-jacobi (İndirgenmiş etki bir uzunluktur)
+::: corollary cor:varp-maupertuis-jacobi (İndirgenmiş etki bir uzunluktur) {lean="none: it follows from the principle of Maupertuis, which is not in Lean"}
 $\gamma$, bir doğal sistemde, $Q_E$ içinde, enerjisi $E$ olan pürüzsüz bir eğri olsun. O zaman $S_0(\gamma)$, $\gamma$'nın $g_E$ Jacobi metriği için uzunluğudur. $\gamma$ eğrisi, ancak ve ancak @thm:varp-maupertuis teoremindeki bütün aileler için $S_0(\gamma_s)$'nin $s = 0$'daki türevi $0$ ise bir harekettir.
 :::
 

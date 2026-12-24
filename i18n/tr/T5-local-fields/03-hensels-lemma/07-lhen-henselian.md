@@ -1,7 +1,7 @@
 ---
 title: "Hensel halkaları"
 source: content/T5-local-fields/03-hensels-lemma/07-lhen-henselian.md
-source_hash: "82cdc3db"
+source_hash: "1d0f7b4b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ $\mathbb{Q}_p$'nin $\mathbb{Q}$ üzerinde cebirsel olan elemanları bir $K_0$ ci
 
 $f \in A[x]$ monik olsun ve $p$ modülünde basit bir kökü olsun. @thm:padl-hensel gereğince bu kök bir $\xi \in \mathbb{Z}_p$ köküne yükselir. $\xi$ elemanı $K_0$ üzerinde cebirseldir ve $K_0$, $\mathbb{Q}$ üzerinde cebirseldir, dolayısıyla $\xi$, $\mathbb{Q}$ üzerinde cebirseldir ve $A$'dadır. Demek ki $A$ bir Hensel halkasıdır.
 
-Yalnızca sayılabilir çoklukta cebirsel eleman vardır ve $\mathbb{Z}_p$ sayılabilir değildir. Demek ki $A \neq \mathbb{Z}_p$'dir. $A$ kümesi, $\mathbb{Z}_p$'de yoğun olan $\mathbb{Z}$'yi içerir. Tam bir alt küme kapalı ve $\mathbb{Z}_p$'ye eşit olurdu, dolayısıyla $A$ tam değildir.
+Yalnızca sayılabilir çoklukta cebirsel eleman vardır ve $\mathbb{Z}_p$ sayılabilir değildir. Demek ki $A \neq \mathbb{Z}_p$'dir. $A$ kümesi, $\mathbb{Z}_p$'de yoğun olan $\mathbb{Z}$'yi içerir. $\mathbb{Z}$'yi içeren tam bir alt küme kapalı ve $\mathbb{Z}_p$'ye eşit olurdu, dolayısıyla $A$ tam değildir.
 :::
 
 @fig:lhen-henselian, $p = 7$ için üç halkayı karşılaştırır. $\mathbb{Z}_{(7)}$ halkası $3x - 1$'in kökünü içerir; $x^2 - 2$'nin köklerini yalnızca $A$ ve $\mathbb{Z}_7$ içerir. $\sum_n 7^{n!}$ sayısı $\mathbb{Z}_7$'dedir. Liouville'in akıl yürütmesi gereğince cebirsel değildir (@exr:lhen-liouville). Demek ki $A$ onu içermez.

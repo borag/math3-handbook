@@ -1,7 +1,7 @@
 ---
 title: "Küçük bir çekirdek"
 source: content/F7-type-theory/09-inductive-constructions/06-cic-kernel.md
-source_hash: "808c9bf6"
+source_hash: "fe3528e5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Girdi: bir $t$ terimi. Çıktı: $t \twoheadrightarrow t'$ olan, başı redeks o
 5. Aksi hâlde $t$ döndürün.
 :::
 
-::: algorithm alg:cic-defeq (Adımları yazdırılan çevrim)
+::: algorithm alg:cic-defeq (Adımları yazdırılan çevrim) {lean="none: only the answer yes is proved correct; that the answer no means the terms are not convertible needs confluence, which is not yet in Lean"}
 Girdi: iki terim, $a$ ve $b$. Çıktı: $a \equiv b$ olup olmadığı ve kullanılan adımların listesi.
 
 1. $a$ ve $b$ bağlı değişkenlerin adları farkıyla eşitse evet döndürün.

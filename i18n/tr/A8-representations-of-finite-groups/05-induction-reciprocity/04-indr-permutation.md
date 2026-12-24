@@ -1,7 +1,7 @@
 ---
 title: "Permütasyon karakterleri"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/04-indr-permutation.md
-source_hash: "a58e28fd"
+source_hash: "eb9b3804"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ $$ \langle \pi, \pi \rangle_G = \langle 1, \operatorname{Res}\pi \rangle_H = \fr
 $H$ için Burnside lemması gereğince bu, $H$'nin $X$ üzerindeki yörüngelerinin sayısıdır.
 :::
 
-::: theorem thm:indr-doubly-transitive (İki kat geçişli etkiler)
+::: theorem thm:indr-doubly-transitive (İki kat geçişli etkiler) {lean="none: the proof needs that a permutation character of rank 2 is 1 plus an irreducible character, which rests on the decomposition into irreducible characters and is left to a later pass"}
 $G$, $|X| \ge 2$ olan sonlu bir $X$ kümesi üzerinde geçişli olarak etki etsin ve permütasyon karakteri $\pi$ olsun. O zaman $\pi - 1$ bir karakterdir ve ancak ve ancak etki iki kat geçişli ise indirgenemezdir.
 :::
 

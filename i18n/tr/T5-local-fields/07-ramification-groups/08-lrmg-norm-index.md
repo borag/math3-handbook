@@ -1,7 +1,7 @@
 ---
 title: "Norm grubunun indeksi"
 source: content/T5-local-fields/07-ramification-groups/08-lrmg-norm-index.md
-source_hash: "87912f06"
+source_hash: "b3a7b219"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

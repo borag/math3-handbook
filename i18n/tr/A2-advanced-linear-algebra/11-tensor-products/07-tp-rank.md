@@ -1,7 +1,7 @@
 ---
 title: Tensör rankı ve hızlı matris çarpımı
 source: content/A2-advanced-linear-algebra/11-tensor-products/07-tp-rank.md
-source_hash: "1faafc65"
+source_hash: "835fd1b8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -86,10 +86,10 @@ $r \ge m^2$ olduğundan bu, $C(k) \le (1 + sk)\, r^k = (1 + s \log_m n)\, n^{\lo
 
 Bu, bütün $n$ boyutları hakkındaki bir soruyu, sabit tensörlerin rankı hakkındaki bir soruya çevirir. $\langle 2, 2, 2 \rangle$ tensörünün rankı tam olarak 7'dir [@winograd1971]. $\langle 3, 3, 3 \rangle$ tensörünün rankı bilinmiyor ve 21 ya da daha küçük bir rank $\log_2 7$ sınırını geçerdi.
 
-1979'dan sonraki $\omega$ sınırları, @eq:tp-w-tensor eşitliğindeki $t$ tensörü gibi, küçük ranklı tensörlerin limiti olan tensörleri kullanır. @fig:tp-omega-bounds içindeki resim rekoru yıllara göre gösterir. Coppersmith ve Winograd'ın 1990 tarihli $\omega < 2.3755$ sınırı yirmi yıl geçerli kaldı ve $\omega < 2.371552$ sınırı 2024'tendir [@vassilevskawilliams2024]. $\omega = 2$ olup olmadığı açık bir sorudur.
+1979'dan sonraki $\omega$ sınırları, @eq:tp-w-tensor eşitliğindeki $t$ tensörü gibi, küçük ranklı tensörlerin limiti olan tensörleri kullanır. @fig:tp-omega-bounds içindeki resim rekoru yıllara göre gösterir. Coppersmith ve Winograd'ın 1990 tarihli $\omega < 2.3755$ sınırı yirmi yıl geçerli kaldı. Aralık 2026 itibarıyla yayımlanmış en iyi sınır, 2025 tarihli $\omega < 2.371339$ sınırıdır [@almanduan2025]. Aynı yöntemle 2026 tarihli ön baskılar yalnızca sonraki basamakları düşürür, örneğin $2.371177$'ye [@dupont2026]. $\omega = 2$ olduğu bir sanıdır. OpenAI'ın iki ön baskısı başka savlar öne sürüyor: 2 Ekim 2026 tarihli olanı $\mathbb{C}$ üzerinde $\omega \le \frac94$ [@openai2026t], 24 Kasım 2026 tarihli olanı her cisim üzerinde $\omega = \frac94$ [@openai2026u]. İkinci sav doğruysa sanı yanlıştır. Bu satırlar yazılırken bu ön baskılar hakem değerlendirmesinden geçmemiştir ve bu bölüm onları kullanmaz.
 
 ::: figure fig:tp-omega-bounds {fig=a2-tp-omega-bounds width=0.85}
-$\omega$ için üst sınırlar, yayın yılına göre; 1969'da Strassen'in $\log_2 7 \approx 2.807$ değerinden 2024'teki $2.371552$ değerine kadar. Her nokta yayımlanmış bir sınırdır ve basamaklı çizgi her yıl bilinen en iyi sınırdır. 2'deki alt kenar alt sınırdır ve 3'teki kesikli çizgi okul yöntemidir. Makalelerin listesi, şeklin betiğinin yanındaki veri dosyasındadır.
+$\omega$ için üst sınırlar, yayın yılına göre; 1969'da Strassen'in $\log_2 7 \approx 2.807$ değerinden 2025'teki $2.371339$ değerine kadar. Her nokta yayımlanmış bir sınırdır ve basamaklı çizgi her yıl, o yıla kadarki bu sınırların en iyisidir. 2'deki alt kenar alt sınırdır ve 3'teki kesikli çizgi okul yöntemidir. Makalelerin listesi, şeklin betiğinin yanındaki veri dosyasındadır.
 :::
 
 Bu sınırların içinde gizlenen sabitler o kadar büyüktür ki yöntemler yalnızca herhangi bir bilgisayarın tutabileceğinden çok daha büyük matrislerde kazanç sağlardı. Strassen yöntemi bir istisnadır ve doğruluk bakımından bir bedeli vardır. Yuvarlama hataları yalnızca $\|A\|\,\|B\|$ cinsinden sınırlıdır, bu yüzden $AB$'nin küçük bir elemanı bütün basamaklarını kaybedebilir [@higham2002, Bölüm 23]. Bölüm 14 kayan noktalı sayıların hatalarına geri döner.

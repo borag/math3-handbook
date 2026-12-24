@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N11-elliptic-equations/04-l2-regularity/summary.md
-source_hash: "d5d5f0f9"
+source_hash: "652cce2a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,9 +21,9 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $D_k^h u$ | bir fonksiyonun k yönünde, h adımlı fark bölümü, D_k^h u olarak | @sec:edq-quotients |
+| $D_k^h u$ | bir fonksiyonun $k$ yönünde, $h$ adımlı fark bölümü | @sec:edq-quotients |
 | $\Phi$ | sınırı, noktalarından birinin yakınında düzleştiren dönüşüm | @sec:edq-boundary |
-| $S_\omega$ | açısı omega ve yarıçapı 1 olan dilim, S_omega olarak | @sec:edq-corners |
-| $s$ | bir dilimin r^alpha sin(alpha theta) köşe fonksiyonu | @sec:edq-corners |
-| $\alpha$ | açısı omega olan bir dilimde köşe fonksiyonunun pi/omega üssü | @sec:edq-corners |
+| $S_\omega$ | açısı $\omega$ ve yarıçapı 1 olan dilim, $S_{\omega}$ olarak | @sec:edq-corners |
+| $s$ | bir dilimin $r^\alpha \sin(\alpha\theta)$ köşe fonksiyonu | @sec:edq-corners |
+| $\alpha$ | açısı $\omega$ olan bir dilimde köşe fonksiyonunun $\pi/\omega$ üssü | @sec:edq-corners |
 | $H$ | sınırın, noktalarından birindeki eğriliklerinin toplamı | @sec:edq-corners |

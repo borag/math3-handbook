@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A5-galois-theory/08-radicals/summary.md
-source_hash: "10eb91b7"
+source_hash: "03d92aed"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,4 +19,4 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $N_{L/K}(\beta)$ | β'nın cisim normu, β ile çarpmanın determinantı | @sec:kumm-hilbert90 |
+| $N_{L/K}(\beta)$ | $\beta$'nın cisim normu, $\beta$ ile çarpmanın determinantı | @sec:kumm-hilbert90 |

@@ -1,7 +1,7 @@
 ---
 title: De Rham grupları
 source: content/G4-manifolds/10-de-rham/01-drc-definition.md
-source_hash: "2b976b7c"
+source_hash: "51353089"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Delinmiş düzlemde $d\theta = (x \, dy - y \, dx)/(x^2 + y^2)$ açı formu kapa
 
 $M$, $n$ boyutlu bir manifold olsun. $d \colon \Omega^k(M) \to \Omega^{k+1}(M)$ dış türevi doğrusaldır. Çekirdeği, kapalı $k$-formların $Z^k(M)$ uzayıdır (@def:dfm-closed). $k$ derecesindeki görüntüsü ise tam $k$-formların $B^k(M)$ uzayıdır (@def:dfm-exact). $d \circ d = 0$ olduğundan (@thm:dfm-dd-zero) her tam form kapalıdır ve $B^k(M) \subseteq Z^k(M)$ olur. $\Omega^{-1}(M) = 0$ alırız, yani $B^0(M) = 0$.
 
-::: definition def:drc-de-rham-group (De Rham grubu)
+::: definition def:drc-de-rham-group (De Rham grubu) {lean="none: Mathlib has no de Rham cohomology"}
 $M$'nin $k$. dereceden **de Rham kohomolojisi** (de Rham cohomology) grubu, şu bölüm vektör uzayıdır:
 $$ H^k(M) = \frac{Z^k(M)}{B^k(M)} = \frac{\ker \big( d \colon \Omega^k(M) \to \Omega^{k+1}(M) \big)}{\operatorname{im} \big( d \colon \Omega^{k-1}(M) \to \Omega^k(M) \big)} . $$ {#eq:drc-de-rham-group}
 Kapalı bir $\omega$ formunun $[\omega] = \omega + B^k(M)$ yan kümesine onun **kohomoloji sınıfı** (cohomology class) denir. İki kapalı formun sınıfı aynıysa, yani farkları tamsa, bu formlar kohomologdur.
@@ -26,7 +26,7 @@ $M = \mathbb{R}$ üzerinde her $1$-form $g(t) \, dt$ biçimindedir. Bunun $d$'si
 
 Aynı argüman iki doğrunun ayrık birleşiminde, her doğru için bir tane olmak üzere iki sabit verir. $0$. derecede de Rham grubu, $M$'nin parçalarını sayar.
 
-::: proposition prop:drc-h0 (Sıfırıncı derece)
+::: proposition prop:drc-h0 (Sıfırıncı derece) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 $H^0(M)$, $M$ üzerindeki yerel olarak sabit fonksiyonların uzayıdır. $M$'nin sonlu sayıda, $m$ tane bileşeni varsa $H^0(M) \cong \mathbb{R}^m$ olur.
 :::
 
@@ -46,7 +46,7 @@ iyi tanımlıdır. $H^*(M) = \bigoplus_{k=0}^n H^k(M)$ direkt toplamı bu çarp�
 
 $F \colon M \to N$ pürüzsüz bir dönüşüm olsun. Geri çekme $d$ ile değişmelidir (@thm:dfm-pullback-d). Dolayısıyla $F^*$ kapalı formları kapalı formlara, tam formları tam formlara götürür: $F^*(d\eta) = d(F^*\eta)$.
 
-::: definition def:drc-induced-map (İndüklenmiş dönüşüm)
+::: definition def:drc-induced-map (İndüklenmiş dönüşüm) {lean="none: the definition uses de Rham cohomology, which Mathlib does not have"}
 Pürüzsüz bir $F \colon M \to N$ dönüşümünün $k$. derecedeki **indüklenmiş dönüşüm**ü (induced map) şu doğrusal dönüşümdür:
 $$ F^* \colon H^k(N) \to H^k(M), \qquad F^*[\omega] = [F^*\omega] . $$ {#eq:drc-induced-map}
 :::
@@ -57,7 +57,7 @@ Formlar üzerinde $(G \circ F)^* = F^* \circ G^*$ olduğundan aynısı sınıfla
 
 Bölüm 8 çemberin bütün kapalı formlarını buldu. $S^1$ üzerindeki her $1$-form $\eta$, $c = \frac{1}{2\pi} \int_{S^1} \eta$ olmak üzere $c \, d\theta + df$ biçimindedir (@prop:dfm-angle-form). Bu kısmın diliyle bu, hesapladığımız ve derecesi pozitif olan ilk de Rham grubudur.
 
-::: proposition prop:drc-circle (Çember)
+::: proposition prop:drc-circle (Çember) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 İntegral şu izomorfizmayı verir:
 $$ H^1(S^1) \to \mathbb{R}, \qquad [\eta] \mapsto \int_{S^1} \eta , $$ {#eq:drc-circle}
 ve $H^1(S^1)$, $[d\theta]$ tarafından gerilir. Ayrıca $H^0(S^1) \cong \mathbb{R}$ ve $k \ge 2$ için $H^k(S^1) = 0$ olur.

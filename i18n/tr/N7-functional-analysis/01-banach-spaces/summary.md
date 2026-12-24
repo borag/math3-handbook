@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N7-functional-analysis/01-banach-spaces/summary.md
-source_hash: "965e25de"
+source_hash: "239c7566"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,4 +22,4 @@ reviewed_by: ""
 | $c_0$ | 0'a yakınsayan gerçek dizilerin uzayı, sup normuyla | @sec:bsp-examples |
 | $c_{00}$ | yalnızca sonlu sayıda terimi 0 olmayan gerçek dizilerin uzayı | @sec:bsp-examples |
 | $X/M$ | bir normlu $X$ uzayının kapalı bir $M$ alt uzayına göre bölüm uzayı, bölüm normuyla | @sec:bsp-quotient |
-| $L_n f$ | (m/2^n, f(m/2^n)) noktalarından geçen kırık doğru, $f$ fonksiyonunun $n$ düzeyindeki Faber-Schauder interpolantı | @sec:bsp-bases |
+| $L_n f$ | $(m/2^n, f(m/2^n))$ noktalarından geçen kırık doğru, $f$ fonksiyonunun $n$ düzeyindeki Faber-Schauder interpolantı | @sec:bsp-bases |

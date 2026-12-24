@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/G3-curves-and-surfaces/02-global-plane-curves/summary.md
-source_hash: "0f10b9f8"
+source_hash: "24bee43d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

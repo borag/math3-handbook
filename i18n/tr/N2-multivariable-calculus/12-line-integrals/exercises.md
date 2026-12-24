@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N2-multivariable-calculus/12-line-integrals/exercises.md
-source_hash: "51958bb6"
+source_hash: "8242070a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -82,10 +82,10 @@ $\mathbf{B}$, @rem:li-wire içindeki alan olsun.
 :::
 
 ::: exercise exr:li-flow-no-cycle {level=3}
-$U \subseteq \mathbb{R}^n$ açık olsun, $f \colon U \to \mathbb{R}$ $C^1$ sınıfından olsun ve $\boldsymbol{\gamma} \colon [a, b] \to U$, $\nabla f$ alanının bir akış çizgisi olsun.
+$U \subseteq \mathbb{R}^n$ açık olsun, $f \colon U \to \mathbb{R}$ $C^1$ sınıfından olsun ve $\boldsymbol{\gamma} \colon I \to U$, $\nabla f$ alanının bir $I$ açık aralığı üzerindeki bir akış çizgisi olsun.
 
 1. $\frac{d}{dt} f(\boldsymbol{\gamma}(t)) = \lVert \nabla f(\boldsymbol{\gamma}(t)) \rVert^2$ olduğunu gösterin. Yani $f$, gradyanının her akış çizgisi boyunca artar.
-2. $\boldsymbol{\gamma}(a) = \boldsymbol{\gamma}(b)$ olsun. $\boldsymbol{\gamma}$ eğrisinin sabit olduğunu gösterin.
+2. $I$'nin iki $a < b$ noktası için $\boldsymbol{\gamma}(a) = \boldsymbol{\gamma}(b)$ olsun. $\boldsymbol{\gamma}$ eğrisinin $[a, b]$ üzerinde sabit olduğunu gösterin.
 3. Dönme alanının kapalı akış çizgileri vardır: orijin etrafındaki çemberler. 2. madde bu alan hakkında ne söyler?
 :::
 

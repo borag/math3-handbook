@@ -1,7 +1,7 @@
 ---
 title: Galois ölçütü
 source: content/A5-galois-theory/08-radicals/05-kumm-criterion.md
-source_hash: "be351e21"
+source_hash: "39dc07e1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bu kısım, A3'ün Kısım 10.3'ünde ifade ettiği teoremi ispatlar: bir polino
 
 Bir kök kulesinin sonu, $\mathbb{Q}(\sqrt[3]{2})$ örneğinin gösterdiği gibi, Galois genişlemesi olmak zorunda değildir. İlk adım eşlenikleri ekler.
 
-::: proposition prop:kumm-radical-galois-closure (Bir kök genişlemesinin normal kapanışı)
+::: proposition prop:kumm-radical-galois-closure (Bir kök genişlemesinin normal kapanışı) {lean="none: the construction of a Galois closure that is again a radical extension is long and left to a later pass"}
 $K$ karakteristiği 0 olan bir cisim ve $R/K$ bir kök genişlemesi olsun. O zaman $R \subseteq M$ olan ve $M/K$ Galois olan bir kök genişlemesi $M/K$ vardır. Ayrıca, verilen herhangi bir $n \geq 1$ için $M$, ilkel bir $n$. dereceden birim kök içerecek biçimde seçilebilir.
 :::
 
@@ -30,7 +30,7 @@ Demek ki bir kök genişlemesinin normal kapanışı (@def:sepn-normal-closure) 
 
 ## Teorem
 
-::: theorem thm:kumm-criterion (Galois ölçütü)
+::: theorem thm:kumm-criterion (Galois ölçütü) {lean="none: Mathlib proves only the direction from solvable by radicals to a solvable group, and the converse is left to a later pass"}
 $K$ karakteristiği 0 olan bir cisim, $f \in K[x]$ sabit olmayan bir polinom ve $L$, $f$'nin $K$ üzerindeki parçalanma cismi olsun. O zaman $f$, $K$ üzerinde ancak ve ancak $\operatorname{Gal}(L/K)$ çözülebilir ise köklerle çözülebilirdir.
 :::
 

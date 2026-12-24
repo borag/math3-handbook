@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/C6-signal-processing/03-discrete-fourier-transform/summary.md
-source_hash: "a0a8efdd"
+source_hash: "5d66068b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,9 +20,9 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $X[k]$ | bir x kaydının, çarpansız ayrık Fourier dönüşümünün k elemanı | @sec:fftp-opening |
-| $\hat r$ | N uzunluğundaki dikdörtgen pencerenin dönüşümü | @sec:fftp-windows |
-| $\hat w$ | bir w pencere fonksiyonunun dönüşümü | @sec:fftp-windows |
-| $T_N$ | elemanları t[j - k] olan N x N Toeplitz matrisi | @sec:fftp-toeplitz |
-| $C_N$ | T_N için Strang'ın dolaşımlı matrisi | @sec:fftp-toeplitz |
-| $I[k]$ | periodogramın k ordinatı | @sec:fftp-periodogram |
+| $X[k]$ | bir $x$ kaydının, çarpansız ayrık Fourier dönüşümünün $k$ elemanı | @sec:fftp-opening |
+| $\hat r$ | $N$ uzunluğundaki dikdörtgen pencerenin dönüşümü | @sec:fftp-windows |
+| $\hat w$ | bir $w$ pencere fonksiyonunun dönüşümü | @sec:fftp-windows |
+| $T_N$ | elemanları $t[j - k]$ olan $N \times N$ Toeplitz matrisi | @sec:fftp-toeplitz |
+| $C_N$ | $T_N$ için Strang'ın dolaşımlı matrisi | @sec:fftp-toeplitz |
+| $I[k]$ | periodogramın $k$ ordinatı | @sec:fftp-periodogram |

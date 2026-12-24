@@ -1,7 +1,7 @@
 ---
 title: "Bir homomorfizmanın integrallenmesi"
 source: content/G12-lie-groups/04-lie-correspondence/04-lcor-integrate.md
-source_hash: "52c534f4"
+source_hash: "e96481fb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

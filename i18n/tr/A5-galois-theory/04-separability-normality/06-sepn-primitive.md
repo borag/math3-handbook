@@ -1,7 +1,7 @@
 ---
 title: İlkel eleman teoremi
 source: content/A5-galois-theory/04-separability-normality/06-sepn-primitive.md
-source_hash: "0499f6d5"
+source_hash: "8752962e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ Algoritma $[L : \mathbb{Q}] = \deg f \cdot \deg g$ olduğunu varsayar. Bu, derec
 
 Teorem ayrılamaz genişlemelerde geçerli değildir. En küçük örnek iki değişken gerektirir.
 
-::: proposition prop:sepn-no-primitive (İlkel elemanı olmayan bir genişleme)
+::: proposition prop:sepn-no-primitive (İlkel elemanı olmayan bir genişleme) {lean="none: the statement is about the field of rational functions in two variables over F_p, and the degree computation in Lean is long and left to a later pass"}
 $L = \mathbb{F}_p(s, t)$, $\mathbb{F}_p$ üzerinde iki değişkenli rasyonel fonksiyonlar cismi olsun ve $K = \mathbb{F}_p(s^p, t^p)$ olsun. O zaman $[L : K] = p^2$ olur ve her $\gamma \in L$ için $L \neq K(\gamma)$ olur.
 :::
 

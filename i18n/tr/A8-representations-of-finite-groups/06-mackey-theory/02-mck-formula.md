@@ -1,7 +1,7 @@
 ---
 title: "Mackey formülü"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/02-mck-formula.md
-source_hash: "64f4dd17"
+source_hash: "42885d98"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ koyalım; bu, $K$'nin bir alt grubudur. ${}^s\psi$ eşleniği $sHs^{-1}$ üzerin
 Mackey formülündeki alt gruplar. $K_s = K \cap sHs^{-1}$ grubu, $K$'nin ve $H$'nin $sHs^{-1}$ eşleniğinin içindedir. Formülün yolu $H$'den $sHs^{-1}$'e $s$ ile eşlemeyle gider, sonra kısıtlamayla $K_s$'ye iner ve indüksiyonla $K$'ye çıkar.
 :::
 
-::: theorem thm:mck-formula (Mackey formülü)
+::: theorem thm:mck-formula (Mackey formülü) {lean="none: the proof needs the decomposition of a restricted induced representation over the double cosets, which Mathlib does not have, and is left to a later pass"}
 $W$, $H$'nin karakteri $\psi$ olan bir temsili olsun. O zaman
 $$ \operatorname{Res}^G_K\operatorname{Ind}_H^G W \cong \bigoplus_{s \in S}\operatorname{Ind}_{K_s}^K\operatorname{Res}^{sHs^{-1}}_{K_s}{}^sW. $$
 $H$ üzerindeki her $\psi$ sınıf fonksiyonu için
@@ -67,7 +67,7 @@ Birinci ispat modül gerektirmez. İkinci ispat daha fazlasını gösterir: topl
 
 Karşılıklılık, formülü iç çarpımlar için bir formüle dönüştürür.
 
-::: corollary cor:mck-intertwining (Örgüleme sayıları)
+::: corollary cor:mck-intertwining (Örgüleme sayıları) {lean="none: the proof needs the decomposition of a restricted induced representation over the double cosets, which Mathlib does not have, and is left to a later pass"}
 $\psi$, $H$ üzerinde, $\varphi$ ise $K$ üzerinde bir sınıf fonksiyonu olsun. O zaman
 $$ \langle \operatorname{Ind}_H^G\psi, \operatorname{Ind}_K^G\varphi \rangle_G = \sum_{s \in S}\langle \operatorname{Res}_{K_s}{}^s\psi, \operatorname{Res}_{K_s}\varphi \rangle_{K_s}. $$
 :::

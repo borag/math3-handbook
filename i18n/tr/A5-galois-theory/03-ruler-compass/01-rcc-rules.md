@@ -1,7 +1,7 @@
 ---
 title: Oyunun kuralları
 source: content/A5-galois-theory/03-ruler-compass/01-rcc-rules.md
-source_hash: "12c95a66"
+source_hash: "7f1ece69"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $z$ noktasına 0 ve 1 noktalarından cetvel ve pergelle sonlu sayıda adımda ul
 
 Düzlemin ikinci bir eksene ihtiyacı vardır ve onu çizebiliriz. 0 ve 1'den geçen doğru gerçek eksendir, bu doğrunun 0'daki dikmesi ise sanal eksendir (@prop:cns-perpendiculars). Merkezi 0 olan ve 1'den geçen çember, sanal eksenle $i$ ve $-i$ noktalarında kesişir, bu yüzden $i$ çizilebilir bir sayıdır. $z = x + iy$ noktasından iki eksene dikmeler indiririz. Bunlar $x$ ve $iy$ noktalarını verir ve merkezi 0 olan, $iy$'den geçen çember gerçek eksen üzerinde $y$'yi verir. $x$ ve $y$'den $z$'ye dönmek için $x$ noktasında ve $iy$ noktasında dikmeler çizeriz ve bunların kesişim noktasını alırız. Böylece:
 
-::: proposition prop:rcc-coordinates (Koordinatlar)
+::: proposition prop:rcc-coordinates (Koordinatlar) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 $x, y \in \mathbb{R}$ olmak üzere $x + iy$ karmaşık sayısı, ancak ve ancak $x$ ve $y$ gerçek sayıları çizilebilir ise çizilebilirdir. Pozitif bir gerçek sayı, ancak ve ancak S16'daki anlamda çizilebilir bir uzunluk ise çizilebilirdir (@def:cns-constructible).
 :::
 

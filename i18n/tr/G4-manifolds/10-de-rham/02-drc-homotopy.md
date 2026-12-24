@@ -1,7 +1,7 @@
 ---
 title: Homotopi değişmezliği ve Poincaré lemması
 source: content/G4-manifolds/10-de-rham/02-drc-homotopy.md
-source_hash: "2b635d48"
+source_hash: "2ec110e8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Delinmiş düzlemde bir homotopi. (a) Birim çember ve orijin etrafında bir kez
 
 $M$ bir manifold olsun ve $i_t \colon M \to M \times \mathbb{R}$, $i_t(p) = (p, t)$ ile verilen dönüşüm olsun. $\partial_t$, $M \times \mathbb{R}$ üzerinde $\mathbb{R}$ çarpanı boyunca giden vektör alanı olsun. Akışı $\theta_s(p, t) = (p, t + s)$ olur ve $i_{t+s} = \theta_s \circ i_t$ eşitliği geçerlidir.
 
-::: definition def:drc-homotopy-operator (Homotopi operatörü)
+::: definition def:drc-homotopy-operator (Homotopi operatörü) {lean="none: this library has no homotopy operator yet"}
 $M$'nin **homotopi operatörü** (homotopy operator), $k \ge 1$ için şu formülle verilen $K \colon \Omega^k(M \times \mathbb{R}) \to \Omega^{k-1}(M)$ doğrusal dönüşümüdür:
 $$ K\omega = \int_0^1 i_t^* \big( i_{\partial_t} \omega \big) \, dt . $$ {#eq:drc-homotopy-operator}
 $k = 0$ için $K\omega = 0$ alırız.
@@ -24,7 +24,7 @@ $k = 0$ için $K\omega = 0$ alırız.
 
 İntegral noktasal alınır: $p \in M$ noktasında ve $v_1, \dots, v_{k-1}$ teğet vektörleri için $K\omega$'nın değeri $\int_0^1 \omega_{(p, t)}(\partial_t, v_1, \dots, v_{k-1}) \, dt$ olur. İntegrand $(p, t)$'de pürüzsüzdür, bu yüzden $K\omega$ pürüzsüz bir formdur. $M$ üzerinde $x$ yerel koordinatlarında $\omega = \sum_I a_I \, dx^I + \sum_J b_J \, dt \wedge dx^J$ yazın. O zaman $K\omega = \sum_J \big( \int_0^1 b_J(x, t) \, dt \big) dx^J$ olur.
 
-::: lemma lem:drc-homotopy-formula (Homotopi formülü)
+::: lemma lem:drc-homotopy-formula (Homotopi formülü) {lean="none: the statement uses the exterior derivative on a manifold, which this library has not defined yet"}
 $M \times \mathbb{R}$ üzerindeki her $k$-form $\omega$ için
 $$ i_1^*\omega - i_0^*\omega = d(K\omega) + K(d\omega) . $$ {#eq:drc-homotopy-formula}
 :::
@@ -39,7 +39,7 @@ $t = 0$'dan $t = 1$'e integral alın. Sol tarafın integrali, her noktada analiz
 
 $F$'den $G$'ye pürüzsüz bir homotopinin, $H \circ i_0 = F$ ve $H \circ i_1 = G$ olan pürüzsüz bir $H \colon M \times \mathbb{R} \to N$ dönüşümü olduğunu hatırlayın (@def:pou-smooth-homotopy).
 
-::: theorem thm:drc-homotopy-invariance (Homotopi değişmezliği)
+::: theorem thm:drc-homotopy-invariance (Homotopi değişmezliği) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 $F, G \colon M \to N$ pürüzsüz homotop dönüşümler olsun. O zaman her $k$ için $H^k(N) \to H^k(M)$ dönüşümleri olarak $F^* = G^*$ olur.
 :::
 
@@ -65,7 +65,7 @@ Her $x \in U$ ve her $t \in [0, 1]$ için $tx \in U$ ise $U \subseteq \mathbb{R}
 Poincaré lemması. (a) $\mathbb{R}^2$'de dışbükey olmayan yıldız biçimli bir açık küme ve $0$ merkezinden birkaç noktaya giden doğru parçaları. Kapalı bir $1$-formun $f(x) = \int_0^1 \omega_{tx}(x) \, dt$ ilkeli bu doğru parçaları boyunca integral alır. (b) Dairesel halka yıldız biçimli değildir: $0$'dan bir noktaya giden doğru parçası kümenin içinde kalmaz ve halkadaki açı formunun ilkeli yoktur.
 :::
 
-::: theorem thm:drc-poincare-lemma (Poincaré lemması)
+::: theorem thm:drc-poincare-lemma (Poincaré lemması) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 $U \subseteq \mathbb{R}^n$, $0$'a göre yıldız biçimli bir açık küme olsun. O zaman $H^0(U) \cong \mathbb{R}$ ve $k \ge 1$ için $H^k(U) = 0$ olur.
 :::
 

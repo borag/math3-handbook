@@ -1,7 +1,7 @@
 ---
 title: "İkinci grup ve genişlemeler"
 source: content/A10-homological-algebra/06-group-cohomology/05-grco-h2.md
-source_hash: "118bdd10"
+source_hash: "0c503dcb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $A$ bir $G$-modülü olsun. Çekirdeği $A$ ve bölüm grubu $G$ olan bir **çekirdeği değişmeli olan genişleme** (extension with abelian kernel), bir
 $$ 1 \to A \to E \xrightarrow{\ \pi\ } G \to 1 $$ {#eq:grco-extension}
-tam dizisi olan ve bütün $x \in E$ ve $a \in A$ için $xax^{-1} = \pi(x)a$ olan bir $E$ grubudur. Demek ki $G$'nin $A$ üzerindeki etkisi verilmiştir ve $E$ onu indüklemelidir. @def:sdp-split tanımındaki gibi $E$'ye $A$'nın $G$ ile bir genişlemesi deriz. $E$ ve $E'$ gibi iki genişleme, $A$ üzerinde ve $G$ üzerinde birim olan bir $E \to E'$ izomorfizması olduğunda *denktir*.
+tam dizisi olan ve bütün $x \in E$ ve $a \in A$ için $xax^{-1} = \pi(x)a$ olan bir $E$ grubudur. Demek ki $G$'nin $A$ üzerindeki etkisi verilmiştir ve $E$ onu indüklemelidir. @def:sdp-split tanımındaki gibi $E$'ye $A$'nın $G$ ile bir genişlemesi deriz. Bu, gruplar için sözcüklerin alışılmış sırasıdır. @sec:exto-extensions kısmında ve Bölüm 7'de sıra bunun tersidir: orada “ile” sözcüğünden önceki nesne çekirdektir. $E$ ve $E'$ gibi iki genişleme, $A$ üzerinde ve $G$ üzerinde birim olan bir $E \to E'$ izomorfizması olduğunda *denktir*.
 
 Bir *kesit* seçin: her $g \in G$ için $\pi(u(g)) = g$ olan bir $u(g) \in E$ elemanı. O zaman $u(g)u(h)$ ve $u(gh)$'nin $G$'deki görüntüsü aynıdır. Demek ki
 $$ u(g)u(h) = f(g, h) \, u(gh) $$ {#eq:grco-factor-set}

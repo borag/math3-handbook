@@ -1,7 +1,7 @@
 ---
 title: "Notlar"
 source: content/N11-elliptic-equations/08-eigenvalue-problems/notes.md
-source_hash: "f175dc19"
+source_hash: "433885e7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Rayleigh 1877'de en pes tonun bir minimum olduğunu ve daha çok kütlenin ya da
 
 Perron, pozitif elemanlı bir matrisin pozitif özvektörünü 1907'de buldu [@perron1907]. Krein ve Rutman onun teoremini 1948'de, bir Banach uzayındaki bir koniyi koruyan kompakt operatörlere genişletti [@kreinrutman1948]. @thm:eei-principal teoreminin 1. maddesinin ispatı bu fikri Schauder sabit nokta teoremiyle izler. Berestycki, Nirenberg ve Varadhan 1994'te @eq:eei-min-max formülünü tanım olarak aldılar. Bu yolla keyfî bir sınırı olan sınırlı bölgelere ulaştılar [@berestycki1994].
 
-Pohozaev özdeşliğini 1965'te yayımladı [@pohozaev1965]. Allen ve Cahn 1979'da @eq:eei-allen-cahn denklemini alaşımlardaki tabakalar için kullandılar [@allencahn1979]. De Giorgi'nin sorusu aynı dönemdendir [@degiorgi1979]. Arkasında geometrik bir olgu durur: ölçeklenmiş denklemin tabakaları minimal yüzeylere yakınsar ve $\mathbb{R}^{n-1}$'in tümü üzerindeki bir minimal grafik, $n \le 8$ için bir hiperdüzlemdir. @sec:eei-stable kısmındaki ispat Ghoussoub ve Gui'ninkine yakındır [@ghoussoubgui1998]. Ek bir koşul olmadan $4 \le n \le 8$ durumu, yazım sırasında bildiğimiz kadarıyla hâlâ çözülmemiştir.
+Pohozaev özdeşliğini 1965'te yayımladı [@pohozaev1965]. Allen ve Cahn 1979'da @eq:eei-allen-cahn denklemini alaşımlardaki tabakalar için kullandılar [@allencahn1979]. De Giorgi'nin sorusu aynı dönemdendir [@degiorgi1979]. Arkasında geometrik bir olgu durur: ölçeklenmiş denklemin tabakaları minimal yüzeylere yakınsar ve $\mathbb{R}^{n-1}$'in tümü üzerindeki bir minimal grafik, $n \le 8$ için bir hiperdüzlemdir. @sec:eei-stable kısmındaki ispat Ghoussoub ve Gui'ninkine yakındır [@ghoussoubgui1998]. $4 \le n \le 8$ için, Aralık 2026 itibarıyla, ek bir koşul olmadan verilmiş hakemli bir ispat bilmiyoruz. OpenAI'ın 26 Eylül 2026 tarihli bir ön baskısı $n = 8$ için bir ispat verdiğini öne sürüyor [@openai2026ad]. Bu, daha küçük $n$'leri de içerirdi: $\mathbb{R}^n$'deki bir çözüm, $\mathbb{R}^8$'de de eklenen değişkenlere bağlı olmayan bir çözümdür. Yine aynı yönde artar ve düzey kümeleri $\mathbb{R}^8$'de hiperdüzlemler ise $\mathbb{R}^n$'de de hiperdüzlemlerdir. Bu bölüm ön baskıyı kullanmaz.
 
 ## Buradan nereye
 

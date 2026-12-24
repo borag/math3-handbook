@@ -1,7 +1,7 @@
 ---
 title: "Çıkarım, indirgeme ve tanımsal eşitlik"
 source: content/F7-type-theory/12-lean-kernel/03-lkern-checking.md
-source_hash: "d8d61344"
+source_hash: "2f7a33bd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Tanımsal eşitlik testinin içinde çekirdeğin yalnızca bir tipe ihtiyacı va
 
 ## Zayıf baş normal biçim
 
-::: definition def:lkern-whnf (Lean'de zayıf baş normal biçim)
+::: definition def:lkern-whnf (Lean'de zayıf baş normal biçim) {lean="none: the steps for recursors, projections and literals on Lean.Expr need the full kernel environment, which is long to write"}
 Çekirdek bir $e$ ifadesini, uygulanabilen ilk adımı hiçbiri uygulanamayana kadar tekrarlayarak zayıf baş normal biçime getirir:
 
 1. β: $(\lambda x{:}A.\,b)\,a\,\vec{c} \to b[x := a]\,\vec{c}$;
@@ -113,7 +113,7 @@ Kural sezgisel bir yöntemdir: yüksekliği büyük bir tanım daha küçük yü
 
 ## Literaller ve aritmetik
 
-::: proposition prop:lkern-nat-literals (Çekirdekte literaller ve aritmetik)
+::: proposition prop:lkern-nat-literals (Çekirdekte literaller ve aritmetik) {lean="none: the statement is about the checks of the kernel on literals, which a statement in Lean cannot express"}
 `natVal n` literalini $\mathrm{Nat.succ}^n\,\mathrm{Nat.zero}$ olarak, `strVal s` literalini ise $s$'nin $c$ kod noktaları için `Char.ofNat c` listesinin `String.ofList`'i olarak okuyun. O zaman:
 
 1. bir literalin tipi `Nat` ya da `String`'dir ve bir özyineleyici ya da bir izdüşüm bir kurucuya ihtiyaç duyduğunda çekirdek onu bu terime çevirir;

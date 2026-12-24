@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/P1-probability/05-discrete-distributions/exercises.md
-source_hash: "d03bc5d5"
+source_hash: "e82d1a11"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -146,7 +146,7 @@ Bortkiewicz 10 kolordunun 20 yıllık verilerini birleştirdi [@bortkiewicz1898]
 ## Konuşalım
 
 - Çok nedenli ve seyrek bir olay olan at tekmesi ölümlerinin sayımının neden basit bir formülü izleyebildiğini bir arkadaşınıza açıklayın. Formülün bozulması için ne değişmeliydi?
-- Bir arkadaşınızla tartışın: bir piyango 3 doğru sayıya yaklaşık 54'te 1 olasılıkla ödül veriyor. 2 avroya satılan ve 3 doğru sayı için 10 avro ödeyen bir bilet iyi bir bahis midir? Başka neyi bilmeniz gerekir?
+- Bir arkadaşınızla tartışın: bir piyango tam olarak 3 doğru sayıya yaklaşık 57'de 1 olasılıkla ödül veriyor. 2 avroya satılan ve 3 doğru sayı için 10 avro ödeyen bir bilet iyi bir bahis midir? Başka neyi bilmeniz gerekir?
 - Haberlerde seyrek olayların sayımlarını bulun: kazalar, goller, depremler ya da sunucu arızaları. Sayımların ortalamasını ve varyansını karşılaştırın ve bir Poisson dağılımının uyup uymayacağına karar verin.
 - Olasılık bilmeyen birine, onuncu atışta ilk altının gelme şansının neden önceki dokuz başarısız atışa bağlı olmadığını ve birçok oyuncunun neden bağlı olduğuna inandığını açıklayın.
 - Küçük proje: bir kitabın 50 sayfasındaki baskı hatalarını ya da nadir bir sözcüğün kullanımlarını sayın. Bir Poisson dağılımı uydurun ve gözlenen sayımları bir tabloda tahmin edilen sayımlarla karşılaştırın.

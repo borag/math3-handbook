@@ -1,7 +1,7 @@
 ---
 title: "Düzlem kafesleriyle hesaplama"
 source: content/G12-lie-groups/12-lattices/09-mahl-computing.md
-source_hash: "3fac2bb3"
+source_hash: "34663f6a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Paketin testleri $100\,000$ kafeslik bir örneklemi Kısım 12.6'nın teoremleri
 Üçüncü görev, $g_t$'nin bir yörüngesini izlemektir. Her $t$ için $g_t(1, 0)$, $g_t(\alpha, 1)$ tabanını indirger ve birinci vektörün uzunluğunu alırız. @fig:mahl-dani böyle yapıldı. $e^t(1, 0)$, $(e^t\alpha, e^{-t})$ tabanının vektörleri büyük $t$ için uzun ve neredeyse paraleldir ve o zaman çıkarma basamak kaybeder. $e^t\alpha$'nın yuvarlama hatası, büyüklüğü yaklaşık $e^t$ olan bir katsayıyla çarpılır. Demek ki alışılmış $16$ basamakla ve $1$'e yakın $\alpha$ ile uzunluğun hatası yaklaşık $e^{2t} \cdot 10^{-16}$'dır. $t \le 10$ için bu $10^{-7}$'nin altındadır, ama $t = 14$ için yaklaşık $10^{-4}$'tür.
 
 ::: example ex:mahl-orbit-table ($\frac27$'nin yörüngesi)
-$\alpha = \frac27$ ve $t = 0, 1, 2, 3, 4$ için program $1$, $0.8594$, $0.9473$, $0.3485$ ve $0.1282$ uzunluklarını verir. Son iki sayı $7e^{-3}$ ve $7e^{-4}$'tür. O andan sonra en kısa vektör, $\Lambda_\alpha$'nın $(0, 7)$ vektörüdür.
+$\alpha = \frac27$ ve $t = 0, 1, 2, 3, 4$ için program $1$, $0.8594$, $0.9473$, $0.3485$ ve $0.1282$ uzunluklarını verir. Son üç sayı $7e^{-2}$, $7e^{-3}$ ve $7e^{-4}$'tür. $t = 2$'den başlayarak en kısa vektör, $\Lambda_\alpha$'nın $(0, 7)$ vektörüdür.
 :::
 
 ::: check chk:mahl-computing

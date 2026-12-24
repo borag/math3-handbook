@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D1-discrete-mathematics/16-asymptotics/summary.md
-source_hash: "a0c1edc9"
+source_hash: "c4c7ee58"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $O(g(n))$ | bütün büyük $n$ için, g(n)'nin mutlak değerinin bir sabit katından büyük olmayan dizi | @sec:big-o |
-| $\Omega(g(n))$ | bütün büyük $n$ için, g(n)'nin mutlak değerinin pozitif bir sabit katından küçük olmayan dizi | @sec:big-o |
+| $O(g(n))$ | bütün büyük $n$ için, $g(n)$'nin mutlak değerinin bir sabit katından büyük olmayan dizi | @sec:big-o |
+| $\Omega(g(n))$ | bütün büyük $n$ için, $g(n)$'nin mutlak değerinin pozitif bir sabit katından küçük olmayan dizi | @sec:big-o |
 | $\Theta(g(n))$ | hem $O(g(n))$ hem de $\Omega(g(n))$ olan dizi | @sec:big-o |
-| $H_{n}$ | $n$. harmonik sayı 1 + 1/2 + ... + 1/n | @sec:comparing-growth |
+| $H_{n}$ | $n$. harmonik sayı $1 + 1/2 + \dots + 1/n$ | @sec:comparing-growth |

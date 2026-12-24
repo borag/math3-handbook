@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/D11-olympiad-combinatorics/09-olympiad-graphs/notes.md
-source_hash: "69c6905d"
+source_hash: "ce7604b8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ T. Gallai @thm:ogr-gallai-even teoremini ispatladı. Teorem, L. Lovász'ın prob
 
 D. Kőnig 1916'da düzenli bir iki parçalı çizgenin mükemmel eşlemelere ayrıldığını ispatladı [@konig1916]. @prop:ogr-timetable önermesinin ders programı biçimi, eşleme teorisinin en eski uygulamalarından biridir. Beş kart numarası, aynı zamanda sihirbaz olan matematikçi W. Fitch Cheney'e aittir. M. Kleber bu numaranın tarihçesini yazdı ve Hall teoremiyle 124 kartlık bir destenin mümkün olan en büyük deste olduğunu ispatladı [@kleber2002].
 
-Adı verilen problemlerden üçü Uluslararası Matematik Olimpiyatı'ndan gelir. @prop:ogr-scientists içindeki on yedi bilim insanı, 1964'te Moskova'da yapılan 6. olimpiyatın 4. problemidir [@imo1964]. @prop:ogr-imo1991 içindeki etiketler, 1991'de Sigtuna'da yapılan 32. olimpiyatın 4. problemidir [@imo1991]. @prop:ogr-imo1992 içindeki dokuz nokta, 1992'de Moskova'da yapılan 33. olimpiyatın 3. problemidir [@imo1992]. @exr:ogr-two-rooms içindeki iki oda, 2007'de Hanoi'de yapılan 48. olimpiyatın 3. problemidir [@imo2007].
+Adı verilen problemlerden dördü Uluslararası Matematik Olimpiyatı'ndan gelir. @prop:ogr-scientists içindeki on yedi bilim insanı, 1964'te Moskova'da yapılan 6. olimpiyatın 4. problemidir [@imo1964]. @prop:ogr-imo1991 içindeki etiketler, 1991'de Sigtuna'da yapılan 32. olimpiyatın 4. problemidir [@imo1991]. @prop:ogr-imo1992 içindeki dokuz nokta, 1992'de Moskova'da yapılan 33. olimpiyatın 3. problemidir [@imo1992]. @exr:ogr-two-rooms içindeki iki oda, 2007'de Hanoi'de yapılan 48. olimpiyatın 3. problemidir [@imo2007].
 
 R. E. Greenwood ve A. M. Gleason 1955'te ilk Ramsey sayılarını hesapladı. Bunlar arasında $R(3, 3, 3) = 17$ vardır ve bu değer, 1964 problemindeki 17 sayısının en iyi mümkün sayı olduğunu gösterir [@greenwood1955]. A. W. Goodman 1959'da “On sets of acquaintances and strangers at any party” başlıklı bir makalede tek renkli üçgenleri saydı [@goodman1959]. @exr:ogr-friendship içindeki arkadaşlık teoremi, P. Erdős, A. Rényi ve V. T. Sós'un 1966 tarihli bir makalesinin 6. teoremidir [@erdos1966].
 

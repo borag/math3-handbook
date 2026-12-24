@@ -1,7 +1,7 @@
 ---
 title: "A5'in tablosu"
 source: content/A8-representations-of-finite-groups/04-character-tables/05-ctab-a5.md
-source_hash: "c17f1294"
+source_hash: "98e69e54"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Buraya kadarki dereceler $1 + 9 + 9 + 16 = 35$ verir, dolayısıyla son derece $
 
 Simetrik kare, $\chi_5$'e ikinci bir bakış verir. @prop:chor-sym-alt gereğince $\chi_3$'ün $\operatorname{Sym}^2$'sinin değerleri $\frac{1}{2}(\chi_3(h)^2 + \chi_3(h^2))$'dir. $g^2 \in K'$ ve $(g^2)^2 = g^4 \in K$ olduğundan bu $6, 2, 0, 1, 1$ verir. $1$ ile iç çarpımı $\frac{1}{60}(6 + 30 + 12 + 12) = 1$'dir ve $\operatorname{Sym}^2\chi_3 - 1 = \chi_5$ olur. Demek ki $\chi_5$, $\mathbb{R}^3$ üzerinde izi $0$ olan kuadratik formlar üzerindeki temsilin karakteridir.
 
-::: theorem thm:ctab-a5 (A5'in tablosu)
+::: theorem thm:ctab-a5 (A5'in tablosu) {lean="none: the statement is a computation with a concrete character table, which is left to a later pass"}
 $A_5$'in karakter tablosu, $\varphi = (1 + \sqrt{5})/2$ olmak üzere şudur.
 
 | | $1$ | $(1\ 2)(3\ 4)$ | $(1\ 2\ 3)$ | $(1\ 2\ 3\ 4\ 5)$ | $(1\ 3\ 5\ 2\ 4)$ |

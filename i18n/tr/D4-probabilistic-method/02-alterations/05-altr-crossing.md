@@ -1,7 +1,7 @@
 ---
 title: "Kesişme lemması"
 source: content/D4-probabilistic-method/02-alterations/05-altr-crossing.md
-source_hash: "19435f70"
+source_hash: "b658ca5e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ $$ \operatorname{cr}(G) \ge \frac{m^3}{16 n^2} - \frac{3 m^3}{64 n^2} = \frac{m^
 
 $K_n$ için $m = n(n - 1)/2$'dir ve $n \ge 9$ olduğunda $m \ge 4n$ olur. Lemma $\operatorname{cr}(K_n) \ge n(n - 1)^3 / 512$ verir. A. Hill, $K_n$'nin
 $$ H(n) = \frac{1}{4} \left\lfloor \frac{n}{2} \right\rfloor \left\lfloor \frac{n - 1}{2} \right\rfloor \left\lfloor \frac{n - 2}{2} \right\rfloor \left\lfloor \frac{n - 3}{2} \right\rfloor $$
-kesişmeli, yani yaklaşık $n^4/64$ kesişmeli çizimlerini buldu ve R. K. Guy bunların en iyi olduğu sanısını ortaya attı. Sanı $n \le 12$ için ispatlanmıştır. Demek ki lemma doğru $n^4$ mertebesini verir ve sabiti, olması gerekenin yaklaşık sekizde biridir. @fig:altr-crossing-random iki sınırı $H(n)$ ile karşılaştırıyor.
+kesişmeli, yani yaklaşık $n^4/64$ kesişmeli çizimlerini buldu ve R. K. Guy bunların en iyi olduğu sanısını ortaya attı. Sanı $n \le 12$ için ispatlanmıştır. Demek ki lemma doğru $n^4$ mertebesini verir ve sabiti, olması gerekenin yaklaşık sekizde biridir. OpenAI'ın 23 Eylül 2026 tarihli bir ön baskısı, sanının her $n$ için bir ispatını verdiğini öne sürüyor [@openai2026y]. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz. @fig:altr-crossing-random iki sınırı $H(n)$ ile karşılaştırıyor.
 
 ::: figure fig:altr-crossing-random {fig=d4-altr-crossing-random width=1}
 $9 \le n \le 80$ için $\operatorname{cr}(K_n)$'nin alt sınırları, Hill'in $H(n)$ sayısının kesirleri olarak. Düz eğri kesişme lemmasıdır ve $1/8$'e yakınsar. Kesikli eğri @prop:altr-crossing-euler önermesinin $m - 3n + 6$ sınırıdır ve 0'a yakınsar.

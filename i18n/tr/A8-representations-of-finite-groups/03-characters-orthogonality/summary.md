@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/summary.md
-source_hash: "0b8c7c7b"
+source_hash: "3951a23d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,14 +19,14 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\chi_V$ | bir V ya da rho temsilinin karakteri, chi_V(g) = tr rho(g) | @sec:chor-opening |
-| $\operatorname{Irr}(G)$ | G'nin indirgenemez karakterlerinin kümesi | @sec:chor-opening |
-| $\mathcal{C}(G)$ | G üzerindeki sınıf fonksiyonlarının uzayı | @sec:chor-constructions |
+| $\chi_V$ | bir $V$ ya da $\rho$ temsilinin karakteri, $\chi_V(g) = \operatorname{tr} \rho(g)$ | @sec:chor-opening |
+| $\operatorname{Irr}(G)$ | $G$'nin indirgenemez karakterlerinin kümesi | @sec:chor-opening |
+| $\mathcal{C}(G)$ | $G$ üzerindeki sınıf fonksiyonlarının uzayı | @sec:chor-constructions |
 | $\langle \varphi, \psi \rangle$ | sınıf fonksiyonlarının, birinci değişkende doğrusal iç çarpımı | @sec:chor-orthogonality |
 | $\chi_{\mathrm{reg}}$ | düzenli temsilin karakteri | @sec:chor-decompose |
-| $\hat{f}$ | f'nin rho'daki Fourier katsayısı, hat f(rho), yani f(g) rho(g) toplamı | @sec:chor-basis |
-| $z_C$ | bir C sınıfının grup cebirindeki sınıf toplamı | @sec:chor-centre |
+| $\hat{f}$ | $f$'nin $\rho$'daki Fourier katsayısı, $\hat f(\rho)$, yani $f(g) \rho(g)$ toplamı | @sec:chor-basis |
+| $z_C$ | bir $C$ sınıfının grup cebirindeki sınıf toplamı | @sec:chor-centre |
 | $Z(\mathbb{C}[G])$ | grup cebirinin merkezi | @sec:chor-centre |
-| $e_\chi$ | indirgenemez bir chi karakterinin merkezî idempotenti | @sec:chor-centre |
-| $\omega_\chi$ | indirgenemez bir chi karakterinin merkezî karakteri | @sec:chor-centre |
-| $R(G)$ | G'nin sanal karakterlerinin halkası | @sec:chor-virtual |
+| $e_\chi$ | indirgenemez bir $\chi$ karakterinin merkezî idempotenti | @sec:chor-centre |
+| $\omega_\chi$ | indirgenemez bir $\chi$ karakterinin merkezî karakteri | @sec:chor-centre |
+| $R(G)$ | $G$'nin sanal karakterlerinin halkası | @sec:chor-virtual |

@@ -1,7 +1,7 @@
 ---
 title: "Kısıtlanmış kökler"
 source: content/G12-lie-groups/11-noncompact-groups/04-ncss-restricted.md
-source_hash: "08b8b35b"
+source_hash: "31196d6c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ $\mathfrak{a} \ne 0$ olsun.
 
 *Madde 2.* $\alpha \in \Phi$, $\Phi_0$'da değilse $\frac12\alpha \in \Phi$'dir ve madde 1 gereğince $\frac14\alpha \notin \Phi$'dir. Demek ki $\frac12\alpha \in \Phi_0$'dır ve yansıması aynıdır. Dolayısıyla $\Phi_0$, $\mathfrak{a}^*$'ı gerer ve aynı $W$'yi verir. Madde 1 gereğince sonludur, $s_\alpha$ onu korur ve sayılar tam sayıdır. $\alpha$ ve $c\alpha$, $\Phi_0$'daysa $c = \pm1$'dir.
 
-*Madde 3, görüntü $W$'yi içerir.* $N_K(\mathfrak{a})$'nın etkisinin çekirdeği $Z_K(\mathfrak{a})$'dır ve görüntü bütün $s_\alpha$'ları içerir. Her $k \in N_K(\mathfrak{a})$'nın $w$ görüntüsünün $W$'de olduğunu göstermeliyiz. $w$, $\Phi$'yi permüte eder, dolayısıyla $\Phi_0$'ın $\mathfrak{a}$'daki odalarını permüte eder. $W$ grubu odalar üzerinde geçişli olarak etki eder (@thm:wgrp-regular). Demek ki $k$'yi $k_\alpha$ elemanlarıyla çarpabilir ve $w$'nin bir $\mathfrak{a}^+$ odasını koruduğunu varsayabiliriz. O zaman $w = 1$ olduğunu gösteriyoruz. $\Phi$ kümesi sonludur ve $\mathfrak{a}^*$'ı gerer, dolayısıyla $w$'nin mertebesi sonlu bir $r$'dir. $\mathfrak{a}^+$ dışbükey konisinin bir $H$ noktasını alın. O zaman $H_0 = \sum_{j = 1}^r w^jH$, $\mathfrak{a}^+$'dadır ve $\operatorname{Ad}(k)H_0 = H_0$'dır.
+*Madde 3, görüntü $W$'dir.* $N_K(\mathfrak{a})$'nın etkisinin çekirdeği $Z_K(\mathfrak{a})$'dır ve görüntü bütün $s_\alpha$'ları içerir. Her $k \in N_K(\mathfrak{a})$'nın $w$ görüntüsünün $W$'de olduğunu göstermeliyiz. $w$, $\Phi$'yi permüte eder, dolayısıyla $\Phi_0$'ın $\mathfrak{a}$'daki odalarını permüte eder. $W$ grubu odalar üzerinde geçişli olarak etki eder (@thm:wgrp-regular). Demek ki $k$'yi $k_\alpha$ elemanlarıyla çarpabilir ve $w$'nin bir $\mathfrak{a}^+$ odasını koruduğunu varsayabiliriz. O zaman $w = 1$ olduğunu gösteriyoruz. $\Phi$ kümesi sonludur ve $\mathfrak{a}^*$'ı gerer, dolayısıyla $w$'nin mertebesi sonlu bir $r$'dir. $\mathfrak{a}^+$ dışbükey konisinin bir $H$ noktasını alın. O zaman $H_0 = \sum_{j = 1}^r w^jH$, $\mathfrak{a}^+$'dadır ve $\operatorname{Ad}(k)H_0 = H_0$'dır.
 
 *Simit.* $\mathfrak{u} = \mathfrak{k} \oplus i\mathfrak{p}$ uzayı, $\mathfrak{g}_{\mathbb{C}}$'de gerçek bir Lie cebiridir ve $\kappa$ onun üzerinde negatif tanımlıdır. $U$, $\operatorname{Aut}(\mathfrak{u})$'nun birim bileşeni olsun. Bir ortogonal grubun kapalı bir alt grubudur, dolayısıyla kompakttır ve Lie cebiri $\operatorname{ad}\mathfrak{u}$'dur. Bağlantılı $\operatorname{Ad}(K)$ grubu $\mathfrak{g}_{\mathbb{C}}$ üzerinde etki eder ve $\mathfrak{u}$'yu korur, dolayısıyla $\mathfrak{u}$ üzerinde $U$'nun elemanlarıyla etki eder. $\{e^{t\operatorname{ad} iH_0}\}$ grubunun $U$'daki $S$ kapanışı bir simittir ve $\operatorname{Ad}(k)$ onunla değişmelidir. @thm:mtor-centralizer gereğince $Z_U(S)$ merkezleyeni bağlantılıdır. Lie cebiri, $[H_0, X] = 0$ olan bütün $X \in \mathfrak{u}$'ların uzayının $\operatorname{ad}$ altındaki görüntüsüdür. $H_0$ düzenli olduğundan bu uzay $\mathfrak{m} \oplus i\mathfrak{a}$'dır ve $\mathfrak{a}$ ile değişmelidir. Demek ki $Z_U(S)$'nin her elemanı $i\mathfrak{a}$'nın her noktasını sabit bırakır. Özel olarak $w = 1$'dir.
 :::

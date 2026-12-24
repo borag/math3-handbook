@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G5-algebraic-topology/03-van-kampen/solutions.md
-source_hash: "3fb20645"
+source_hash: "4c1dbc66"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:svk-surfaces
 1. Hayır. Köşeleri $v_0, \dots, v_6 = v_0$ diye numaralayın. $a$ kenarları $v_0$'ı $v_4$'e ve $v_1$'i $v_3$'e, $b$ kenarları $v_1$'i $v_5$'e ve $v_2$'yi $v_4$'e, $c$ kenarları $v_2$'yi $v_0$'a ve $v_3$'ü $v_5$'e yapıştırır. Demek ki iki sınıf vardır: $\{ v_0, v_2, v_4 \}$ ve $\{ v_1, v_3, v_5 \}$. Uyarıdaki gibi, yapıştırılmış sınır bir teta çizgesidir. Maksimal ağaç olarak $a$ ayrıtını alın. O zaman $b$ ve $c$, rankı $2$ olan serbest grubun bir tabanını verir ve kelime $b c b^{-1} c^{-1}$ olur. Demek ki grup $\langle b, c \mid b c b^{-1} c^{-1} \rangle \cong \mathbb{Z}^2$'dir ve değişmelileştirme $\mathbb{Z}^2$'dir. Altıgen, simit için başka bir kelimedir.
 2. $h - 1 = 3$ olduğundan $N_4$.
-3. Retraksiyonun bir doğru parçasının noktalarında $z$ ve $w$'nin açıları aynıdır, dolayısıyla hepsinin izdüşümü aynıdır. $W$ kümesi, izdüşümü $K$ üzerinde olmayan noktalardan oluşur.
+3. Retraksiyonun bir doğru parçasının noktalarında $z$ ve $w$'nin açıları aynıdır, dolayısıyla hepsinin izdüşümü aynıdır. $W$ kümesi, izdüşümü $k$ üzerinde olmayan noktalardan oluşur.
 :::
 
 ## Alıştırmalar

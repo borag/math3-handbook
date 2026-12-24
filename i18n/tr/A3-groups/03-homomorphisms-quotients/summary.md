@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A3-groups/03-homomorphisms-quotients/summary.md
-source_hash: "950c6d2e"
+source_hash: "82adce9d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,11 +22,11 @@ reviewed_by: ""
 | --- | --- | --- |
 | $\ker \varphi$ | bir homomorfizmanın çekirdeği | @sec:hom-homomorphisms |
 | $\operatorname{im} \varphi$ | bir homomorfizmanın görüntüsü | @sec:hom-homomorphisms |
-| $\operatorname{Aut}(G)$ | G'nin otomorfizmaları | @sec:hom-automorphisms |
-| $c_g$ | g ile eşleme, x'i g x g ters elemanına götüren dönüşüm | @sec:hom-automorphisms |
-| $\operatorname{Inn}(G)$ | G'nin iç otomorfizmaları | @sec:hom-automorphisms |
-| $Z(G)$ | G'nin merkezi | @sec:hom-automorphisms |
-| $N \trianglelefteq G$ | N, G'nin normal alt grubudur | @sec:hom-normal |
-| $G/N$ | G'nin normal bir N alt grubuna göre bölüm grubu | @sec:hom-quotients |
-| $[a, b]$ | a b a ters b ters komütatörü | @sec:hom-abelianization |
-| $G'$ | G'nin komütatör alt grubu | @sec:hom-abelianization |
+| $\operatorname{Aut}(G)$ | $G$'nin otomorfizmaları | @sec:hom-automorphisms |
+| $c_g$ | $g$ ile eşleme, $x \mapsto g x g^{-1}$ dönüşümü | @sec:hom-automorphisms |
+| $\operatorname{Inn}(G)$ | $G$'nin iç otomorfizmaları | @sec:hom-automorphisms |
+| $Z(G)$ | $G$'nin merkezi | @sec:hom-automorphisms |
+| $N \trianglelefteq G$ | $N$, $G$'nin normal alt grubudur | @sec:hom-normal |
+| $G/N$ | $G$'nin normal bir $N$ alt grubuna göre bölüm grubu | @sec:hom-quotients |
+| $[a, b]$ | $a b a^{-1} b^{-1}$ komütatörü | @sec:hom-abelianization |
+| $G'$ | $G$'nin komütatör alt grubu | @sec:hom-abelianization |

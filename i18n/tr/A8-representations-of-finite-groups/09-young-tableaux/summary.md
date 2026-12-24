@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/summary.md
-source_hash: "f8c12d60"
+source_hash: "42d1c794"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,11 +19,11 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $t(i, j)$ | bir t tablosunun (i, j) kutusundaki sayı | @sec:ytab-opening |
-| $R_t$, $C_t$ | bir t tablosunun satır grubu ve sütun grubu | @sec:ytab-opening |
-| $\kappa_t$ | t'nin sütun grubunun grup cebirindeki işaretli toplamı | @sec:ytab-specht |
-| $e_t$ | bir t tablosunun politabloidi | @sec:ytab-specht |
-| $S^\lambda$ | lambda bölüntüsünün Specht modülü | @sec:ytab-specht |
+| $t(i, j)$ | bir $t$ tablosunun $(i, j)$ kutusundaki sayı | @sec:ytab-opening |
+| $R_t$, $C_t$ | bir $t$ tablosunun satır grubu ve sütun grubu | @sec:ytab-opening |
+| $\kappa_t$ | $t$'nin sütun grubunun grup cebirindeki işaretli toplamı | @sec:ytab-specht |
+| $e_t$ | bir $t$ tablosunun politabloidi | @sec:ytab-specht |
+| $S^\lambda$ | $\lambda$ bölüntüsünün Specht modülü | @sec:ytab-specht |
 | $K_{\lambda\mu}$ | Kostka sayısı | @sec:ytab-rules |
-| $h(i, j)$ | (i, j) kutusunun kanca uzunluğu | @sec:ytab-hooks |
+| $h(i, j)$ | $(i, j)$ kutusunun kanca uzunluğu | @sec:ytab-hooks |
 | $\operatorname{ht}(\gamma)$ | bir sınır şeridinin yüksekliği, satır sayısının bir eksiği | @sec:ytab-mn |

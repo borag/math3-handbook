@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A5-galois-theory/02-splitting-fields/summary.md
-source_hash: "43321025"
+source_hash: "75aaece0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,9 +20,9 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $f^\sigma$ | $f$ polinomunun her katsayısına σ uygulanarak elde edilen polinom | @sec:splf-extend |
+| $f^\sigma$ | $f$ polinomunun her katsayısına $\sigma$ uygulanarak elde edilen polinom | @sec:splf-extend |
 | $\operatorname{Aut}(L/K)$ | bir $L/K$ cisim genişlemesinin K-otomorfizmalarının grubu | @sec:splf-automorphisms |
-| $e_k$ | $x_1, ..., x_n$ değişkenlerindeki $k$. temel simetrik polinom | @sec:splf-symmetric |
-| $p_k$ | $x_1^k + ... + x_n^k$ kuvvet toplamı | @sec:splf-symmetric |
+| $e_k$ | $x_1, \dots, x_n$ değişkenlerindeki $k$. temel simetrik polinom | @sec:splf-symmetric |
+| $p_k$ | $x_1^k + \dots + x_n^k$ kuvvet toplamı | @sec:splf-symmetric |
 | $\operatorname{Res}(f, g)$ | $f$ ve $g$ polinomlarının resültantı | @sec:splf-symmetric |
 | $S(f, g)$ | $f$ ve $g$ polinomlarının Sylvester matrisi | @sec:splf-symmetric |

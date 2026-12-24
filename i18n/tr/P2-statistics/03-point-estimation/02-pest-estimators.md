@@ -1,7 +1,7 @@
 ---
 title: Kestiriciler
 source: content/P2-statistics/03-point-estimation/02-pest-estimators.md
-source_hash: "4b9a7fa6"
+source_hash: "e93cb1d0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

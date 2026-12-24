@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/T1-elementary-number-theory/02-primitive-roots/notes.md
-source_hash: "1fd1e206"
+source_hash: "4e46f54a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Robert Carmichael, $\lambda_C$ fonksiyonunu 1910'da tanıttı [@carmichael1910].
 
 Whitfield Diffie ve Martin Hellman, anahtar değişimlerini 1976'da yayımladı [@diffie1976]. Makaleleri açık anahtar fikrini de ortaya koydu; RSA bu fikri bir yıl sonra gerçeğe dönüştürdü. Bebek adım-dev adım yöntemini (@alg:ord-bsgs) Daniel Shanks 1971 dolaylarında tanımladı. Yöntem, $p$ asalının neden büyük olması gerektiğini gösterir: onunla $p$ modülünde bir indeks yaklaşık $\sqrt p$ adıma mal olur.
 
-Emil Artin sanısını 1927'de Helmut Hasse ile bir konuşmada, asalların oranı için bir tahminle birlikte dile getirdi. Daha sonraki hesaplar tahminin bazı $a$ değerleri için düzeltilmesi gerektiğini gösterdi ve düzeltilmiş biçim hâlâ açıktır. Christopher Hooley sanıyı 1967'de genelleştirilmiş Riemann hipotezi altında ispatladı [@hooley1967]. Roger Heath-Brown, bu hipotez olmadan, Rajiv Gupta ve Ram Murty'nin çalışmasına dayanarak 1986'da sanının en çok iki asal için geçersiz olabileceğini ispatladı [@heathbrown1986]. Ama sonsuz sayıda asal modülünde ilkel kök olduğu bilinen hiçbir $a$ tam sayısı yoktur.
+Emil Artin sanısını 1927'de Helmut Hasse ile bir konuşmada, asalların oranı için bir tahminle birlikte dile getirdi. Daha sonraki hesaplar tahminin bazı $a$ değerleri için düzeltilmesi gerektiğini gösterdi ve düzeltilmiş biçim hâlâ bir sanıdır. Christopher Hooley sanıyı 1967'de genelleştirilmiş Riemann hipotezi altında ispatladı [@hooley1967]. Roger Heath-Brown, bu hipotez olmadan, Rajiv Gupta ve Ram Murty'nin çalışmasına dayanarak 1986'da sanının en çok iki asal için geçersiz olabileceğini ispatladı [@heathbrown1986]. Ama Aralık 2026 itibarıyla, hakem değerlendirmesinden geçmiş hiçbir ispat, herhangi bir $a$ tam sayısının sonsuz sayıda asal modülünde bir ilkel kök olduğunu göstermez (@sec:ord-decimals).
 
 ## Buradan nereye
 

@@ -1,7 +1,7 @@
 ---
 title: "Uzaylar olarak tipler"
 source: content/F7-type-theory/11-identity-types/06-idty-homotopy.md
-source_hash: "8623cbb4"
+source_hash: "a1029302"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Univalence aksiyomu. Solda evrende $A$'dan $B$'ye giden yolların tipi, sağda d
 
 Univalence, Kısım 11.5'teki fonksiyon genişlemesi sorusunu karara bağlar.
 
-::: theorem thm:idty-ua-funext (Univalence fonksiyon genişlemesini gerektirir)
+::: theorem thm:idty-ua-funext (Univalence fonksiyon genişlemesini gerektirir) {lean="none: univalence is false in Lean, so the statement in Lean is empty"}
 Π-tipleri, Σ-tipleri, özdeşlik tipleri ve univalence aksiyomunu sağlayan bir $\mathrm{Type}$ evreni olan Martin-Löf tip teorisinde, $A : \mathrm{Type}$ ve $B : A \to \mathrm{Type}$ için bütün $f, g : \Pi x{:}A.\,B\,x$ fonksiyonları için fonksiyon genişlemesi geçerlidir. İspat Voevodsky'ye aittir [@hottbook2013, Kısım 4.9].
 :::
 

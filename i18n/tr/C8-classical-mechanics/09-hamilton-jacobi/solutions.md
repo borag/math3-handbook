@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/solutions.md
-source_hash: "11ff9ecd"
+source_hash: "0f4aef31"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

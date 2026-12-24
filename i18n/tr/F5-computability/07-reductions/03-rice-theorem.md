@@ -1,7 +1,7 @@
 ---
 title: Rice teoremi
 source: content/F5-computability/07-reductions/03-rice-theorem.md
-source_hash: "c32262af"
+source_hash: "a1955fdb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Her iki durumda da $K$ karar verilebilir olmadığından, @prop:rice-transitive 
 @fig:rice-rice iki programı çizer. İspat, $A$ hakkında içeride bir indis ve dışarıda bir indisten başka hiçbir şey kullanmaz, bu yüzden fonksiyon hakkındaki her soruyu bir kerede çözer. $\varphi_e$ tam mı, sabit mi, tanım kümesi sonlu mu, $7$ değerini alıyor mu, bir polinom mu, verilen bir fonksiyona eşit mi: bunların hiçbirine $e$'den karar verilemez.
 
 ::: figure fig:rice-rice {fig=f5-rice-rice width=0.9}
-Rice teoreminin ispatındaki $P_{h(x)}$ programı; $u \notin A$ ve $a \in A$. Önce $P_x$'i $x$ girdisiyle çalıştırır. Bu çalışma durursa $P_{h(x)}$, $A$'nın bir elemanı olan $\varphi_a$'yı hesaplamaya geçer; durmazsa $P_u$ gibi hiçbir şey hesaplamaz. $A$ için bir karar verici, bu iki durumu ayırt ederdi.
+Rice teoreminin ispatındaki $P_{h(x)}$ programı; $u \notin A$ ve $a \in A$. Önce $P_x$'i $x$ girdisiyle çalıştırır. Bu çalışma durursa $P_{h(x)}$, $a \in A$ olmak üzere $\varphi_a$'yı hesaplamaya geçer; durmazsa $P_u$ gibi hiçbir şey hesaplamaz. $A$ için bir karar verici, bu iki durumu ayırt ederdi.
 :::
 
 ## Teorem neyi söylemez

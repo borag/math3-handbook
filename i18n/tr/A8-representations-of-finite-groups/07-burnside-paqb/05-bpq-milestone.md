@@ -1,7 +1,7 @@
 ---
 title: "Burnside teoremi"
 source: content/A8-representations-of-finite-groups/07-burnside-paqb/05-bpq-milestone.md
-source_hash: "e0f0a70d"
+source_hash: "97db5b65"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ A3, Burnside teoremini @thm:solv-burnside olarak ifade etti ve ispatını bu kit
 
 ## Büyüklüğü asal kuvvet olan sınıflar
 
-::: theorem thm:bpq-prime-power-class (Büyüklüğü asal kuvvet olan sınıflar)
+::: theorem thm:bpq-prime-power-class (Büyüklüğü asal kuvvet olan sınıflar) {lean="none: Mathlib does not have Burnside's theorem on groups of order p^a q^b, and its proof rests on Burnside's class lemma, which is left to a later pass"}
 $p$ bir asal ve $k \ge 1$ olsun. Sonlu bir $G$ grubunun $p^k$ elemanlı bir sınıfı varsa $G$ basit değildir.
 :::
 
@@ -34,7 +34,7 @@ Burada derecesi $3$ olan iki karakter $-6$, yani $3$'ün bir katını, öteki ü
 
 ## Teorem
 
-::: theorem thm:bpq-burnside (Burnside'ın $p^a q^b$ teoremi)
+::: theorem thm:bpq-burnside (Burnside'ın $p^a q^b$ teoremi) {lean="none: Mathlib does not have Burnside's theorem on groups of order p^a q^b, and its proof rests on Burnside's class lemma, which is left to a later pass"}
 $p$ ve $q$ asal, $a, b \ge 0$ olsun. Mertebesi $p^aq^b$ olan her grup çözülebilirdir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "İlk uygulamalar"
 source: content/G5-algebraic-topology/02-fundamental-group/06-fgrp-applications.md
-source_hash: "494a8b3f"
+source_hash: "602d1585"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ Her $f \colon S^2 \to \mathbb{R}^2$ dönüşümü için $f(x) = f(-x)$ olan bir 
 Her $x$ için $f(x) \ne f(-x)$ olduğunu varsayın. O zaman $g(x) = (f(x) - f(-x)) / |f(x) - f(-x)|$, $g(-x) = -g(x)$ olan bir $S^2 \to S^1$ dönüşümüdür. $g$'nin, $S^1$'in bir kopyası olan $\{ (x_1, x_2, 0) \}$ ekvatoruna $h$ kısıtlaması tek dönüşümdür, bu yüzden $\deg h$, @lem:fgrp-odd-degree gereğince tek sayıdır. Ama $h$ üst yarım küreye genişler ve $(x_1, x_2, x_3) \mapsto (x_1, x_2)$ izdüşümü üst yarım küreyi $D^2$ üzerine homeomorf olarak gönderir. Demek ki $h$, @prop:htpy-nullhomotopic-extends gereğince sıfıra homotoptur ve derecesi @lem:fgrp-degree-homotopy gereğince $0$'dır. Sıfır çifttir, bu bir çelişkidir.
 :::
 
-Yeryüzündeki sıcaklık ve hava basıncı noktaya sürekli bağlı olsun. O zaman $x \mapsto (\text{sıcaklık}, \text{basınç})$ dönüşümü $S^2$'den $\mathbb{R}^2$'ye gider. Bu yüzden belli bir anda, sıcaklığı ve basıncı aynı olan iki antipodal nokta vardır. $1$ boyutta aynısı ara değer teoremiyle elde edilir. Bir $f \colon S^1 \to \mathbb{R}$ dönüşümü için $d(z) = f(z) - f(-z)$ fonksiyonu $d(-z) = -d(z)$ koşulunu sağlar. Bu yüzden bir yarım çember üzerinde işaret değiştirir ya da $0$ olur ve orada bir sıfırı vardır. Demek ki ekvatorda sıcaklığı aynı olan iki antipodal nokta vardır. Teorem, düzlemin hiçbir alt kümesinin $S^2$'ye homeomorf olmadığını da gösterir: birebir bir $S^2 \to \mathbb{R}^2$ dönüşümü için her $x$'te $f(x) \ne f(-x)$ olurdu.
+Yeryüzündeki sıcaklık ve hava basıncı noktaya sürekli bağlı olsun. O zaman $x \mapsto (\text{sıcaklık}, \text{basınç})$ dönüşümü $S^2$'den $\mathbb{R}^2$'ye gider. Bu yüzden sıcaklığı ve basıncı aynı olan iki antipodal nokta vardır. $1$ boyutta aynısı ara değer teoremiyle elde edilir. Bir $f \colon S^1 \to \mathbb{R}$ dönüşümü için $d(z) = f(z) - f(-z)$ fonksiyonu $d(-z) = -d(z)$ koşulunu sağlar. Bu yüzden bir yarım çember üzerinde işaret değiştirir ya da $0$ olur ve orada bir sıfırı vardır. Demek ki ekvatorda sıcaklığı aynı olan iki antipodal nokta vardır. Teorem, düzlemin hiçbir alt kümesinin $S^2$'ye homeomorf olmadığını da gösterir: birebir bir $S^2 \to \mathbb{R}^2$ dönüşümü için her $x$'te $f(x) \ne f(-x)$ olurdu.
 
 ::: check chk:fgrp-applications
 1. $1 \le |x| \le 2$ dairesel halkasından kendisine giden her dönüşümün bir sabit noktası var mıdır?

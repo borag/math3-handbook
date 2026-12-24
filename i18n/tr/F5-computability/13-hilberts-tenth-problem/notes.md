@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/F5-computability/13-hilberts-tenth-problem/notes.md
-source_hash: "811f3184"
+source_hash: "76d504cf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Hilbert, problemi 1900 tarihli listesinde onuncu sıraya koydu [@hilbert1902b]. 
 
 ## Buradan nereye
 
-Bölüm 14, bir hesaplamanın ne kadar sürdüğünü sorar. $\mathbb{Q}$ üzerindeki problem hâlâ çözülmemiştir, tam sayılar halkaları üzerindeki problem ise 2024'te çözüldü.
+Bölüm 14, bir hesaplamanın ne kadar sürdüğünü sorar. $\mathbb{Q}$ üzerinde, Aralık 2026 itibarıyla hakem değerlendirmesinden geçmiş bir yanıt bilinmemektedir (@sec:mrdp-link-t1), tam sayılar halkaları üzerindeki problem ise 2024'te çözüldü.
 
 ## Başka kitaplar
 

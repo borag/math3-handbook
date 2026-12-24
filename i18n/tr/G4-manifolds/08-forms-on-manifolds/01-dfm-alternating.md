@@ -1,7 +1,7 @@
 ---
 title: Alterne tensörler
 source: content/G4-manifolds/08-forms-on-manifolds/01-dfm-alternating.md
-source_hash: "a65a14a9"
+source_hash: "1440aa47"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ $e_1, \dots, e_n$, $V$ uzayının bir tabanı olsun ve $\varepsilon^1, \dots, \v
 $$ \varepsilon^I = \varepsilon^{i_1} \wedge \dots \wedge \varepsilon^{i_k} . $$
 @eq:dfm-wedge-det gereğince $\varepsilon^I(e_{j_1}, \dots, e_{j_k})$ değeri, $(j_1, \dots, j_k) = I$ için $1$'dir. Diğer her artan $J$ dizisi için $0$'dır, çünkü o zaman $\big( \varepsilon^{i_a}(e_{j_b}) \big)$ matrisinin bir satırı $0$ olur.
 
-::: proposition prop:dfm-wedge-basis (Alterne tensörlerin bir tabanı)
+::: proposition prop:dfm-wedge-basis (Alterne tensörlerin bir tabanı) {lean="none: this library has not stated it yet"}
 $\{1, \dots, n\}$ kümesinin artan $k$-lileri $I$ için $\varepsilon^I$ tensörleri, $\Lambda^k(V^*)$ uzayının bir tabanını oluşturur. Her $\alpha \in \Lambda^k(V^*)$ için
 $$ \alpha = \sum_{I} \alpha(e_{i_1}, \dots, e_{i_k}) \, \varepsilon^I , $$ {#eq:dfm-basis-expansion}
 olur. Dolayısıyla $\dim \Lambda^k(V^*) = \binom{n}{k}$ eşitliği geçerlidir. $k = n$ için tek bir taban elemanı vardır ve $\varepsilon^1 \wedge \dots \wedge \varepsilon^n (v_1, \dots, v_n)$ değeri, $v_1, \dots, v_n$ vektörlerinin koordinatlarından oluşan matrisin determinantıdır.

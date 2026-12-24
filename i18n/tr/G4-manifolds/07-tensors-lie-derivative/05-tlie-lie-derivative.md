@@ -1,7 +1,7 @@
 ---
 title: Lie türevi
 source: content/G4-manifolds/07-tensors-lie-derivative/05-tlie-lie-derivative.md
-source_hash: "d944b39f"
+source_hash: "82bbee19"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $X$, $M$ üzerinde akışı $\theta \colon \mathcal{D} \to M$ olan pürüzsüz b
 
 Her durumda $(\theta_t^* \cdot)_p$, bütün $t$ değerleri için tek bir vektör uzayında yer alır: $\mathbb{R}$, $T_pM$ ya da $T^k(T_p^*M)$. Bu yüzden onun $t$'ye göre türevini alabiliriz.
 
-::: definition def:tlie-lie-derivative (Lie türevi)
+::: definition def:tlie-lie-derivative (Lie türevi) {lean="none: Mathlib has the Lie bracket of vector fields, but not the Lie derivative of tensor fields"}
 $X$, $M$ üzerinde akışı $\theta$ olan pürüzsüz bir vektör alanı olsun. Pürüzsüz bir $f$ fonksiyonunun, pürüzsüz bir $Y$ vektör alanının ya da pürüzsüz bir kovaryant $A$ tensör alanının $X$ boyunca **Lie türevi** (Lie derivative) şudur:
 $$ (\mathcal{L}_X f)(p) = \frac{d}{dt}\Big|_{t = 0} f(\theta_t(p)) , \qquad (\mathcal{L}_X Y)_p = \frac{d}{dt}\Big|_{t = 0} (\theta_t^* Y)_p , \qquad (\mathcal{L}_X A)_p = \frac{d}{dt}\Big|_{t = 0} (\theta_t^* A)_p . $$ {#eq:tlie-lie-derivative}
 :::
@@ -34,7 +34,7 @@ $$ \mathcal{L}_X f = Xf . $$ {#eq:tlie-lie-function}
 
 Bir vektör alanı üzerinde Lie türevi, Bölüm 5'teki parantezdir. @prop:vff-lie-derivative bunu koordinatlarla ispatlamıştı. Burada, iki tarafı fonksiyonlar üzerinde test eden, koordinatsız bir ispat veriyoruz.
 
-::: theorem thm:tlie-lie-bracket (Bir vektör alanının Lie türevi)
+::: theorem thm:tlie-lie-bracket (Bir vektör alanının Lie türevi) {lean="none: the statement uses the Lie derivative, which this library has not defined yet"}
 $M$ üzerindeki pürüzsüz $X$ ve $Y$ vektör alanları için $\mathcal{L}_X Y = [X, Y]$.
 :::
 

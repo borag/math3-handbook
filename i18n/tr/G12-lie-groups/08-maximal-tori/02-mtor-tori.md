@@ -1,7 +1,7 @@
 ---
 title: "Simitler"
 source: content/G12-lie-groups/08-maximal-tori/02-mtor-tori.md
-source_hash: "e44281d7"
+source_hash: "0f3be1ce"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

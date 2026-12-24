@@ -1,7 +1,7 @@
 ---
 title: "Brauer'in sayımı"
 source: content/A8-representations-of-finite-groups/11-modular-representations/03-modr-count.md
-source_hash: "d2359852"
+source_hash: "34356e17"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $S_4$'ün beş sınıfı, büyüklükleriyle; $p$-düzenli olanlar boyalıdır. 
 
 ## Sayım
 
-::: theorem thm:modr-number-simples (Brauer'in basit modülleri sayması)
+::: theorem thm:modr-number-simples (Brauer'in basit modülleri sayması) {lean="none: Mathlib has no theory of Brauer characters and modular representations of finite groups, and the proof is left to a later pass"}
 $k$, karakteristiği $p$ olan cebirsel kapalı bir cisim olsun. O zaman basit $k[G]$-modüllerinin izomorfizma farkıyla sayısı, $G$'nin $p$-düzenli sınıflarının sayısıdır.
 :::
 

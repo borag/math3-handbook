@@ -1,7 +1,7 @@
 ---
 title: Mod p indirgeme
 source: content/A5-galois-theory/10-computing-galois-groups/04-cgal-reduction.md
-source_hash: "48a47c82"
+source_hash: "413390da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $f = x^3 - 2$ polinomunu alın. 31 modülünde üç kökü vardır: 4, 7 ve 20, 
 
 Bir permütasyonun devir tipi, devirlerinin uzunluklarının listesidir (@def:alt-cycle-type). $\bar f$ polinomunun çarpan derecelerini artan sırayla yazın. Bu listeye $f$ polinomunun $p$ modülündeki *örüntüsü* denir. Yukarıdaki hesap, bu listenin $\bar f$ köklerinin Frobenius permütasyonunun artan sırayla yazılmış devir tipi olduğunu söyler. **Dedekind'in mod p indirgeme teoremi** (Dedekind's theorem on reduction modulo p), bu devir tipinin $f$ polinomunun grubunda bulunduğunu söyler.
 
-::: theorem thm:cgal-dedekind (Dedekind'in mod p indirgeme teoremi)
+::: theorem thm:cgal-dedekind (Dedekind'in mod p indirgeme teoremi) {lean="none: Dedekind's theorem on reduction modulo p is not in Mathlib, and its proof needs algebraic number theory beyond this volume"}
 $f \in \mathbb{Z}[x]$, $\mathbb{Q}$ üzerindeki grubu $G \leq S_n$ olan, $n$ dereceli, monik ve ayrılabilir bir polinom olsun ve $p$, $\Delta(f)$ sayısını bölmeyen bir asal olsun. O zaman $G$, devir tipi $f$ polinomunun $p$ modülündeki örüntüsü olan bir permütasyon içerir.
 :::
 
@@ -45,7 +45,7 @@ $\Phi_n$ siklotomik polinomu ve $q \nmid n$ olan bir $q$ asalı için @thm:cycl-
 
 İlk sonuç, A4'teki bir sözü yerine getirir. $x^4 + 1$ polinomu $\mathbb{Q}$ üzerinde indirgenemezdir ve @prop:irrt-x4-plus-1, onun her asal modülünde indirgenebilir olduğunu elle göstermişti.
 
-::: proposition prop:cgal-x4-plus-1 (x⁴ + 1 neden her asal modülünde indirgenebilirdir)
+::: proposition prop:cgal-x4-plus-1 (x⁴ + 1 neden her asal modülünde indirgenebilirdir) {lean="none: the statement rests on Dedekind's theorem on reduction modulo p, which is not in Mathlib"}
 $x^4 + 1$ polinomunun $\mathbb{Q}$ üzerindeki grubu $V_4$'tür ve $V_4$ içinde 4-devir yoktur. Bu yüzden $x^4 + 1$, tek sayı olan her $p$ asalı için $p$ modülünde indirgenebilirdir. 2 modülünde $(x + 1)^4$ olur.
 :::
 

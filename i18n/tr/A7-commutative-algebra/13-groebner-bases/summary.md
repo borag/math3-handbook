@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A7-commutative-algebra/13-groebner-bases/summary.md
-source_hash: "657b6ee1"
+source_hash: "418b7251"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,9 +20,9 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\mathrm{LT}(f)$ | sıfırdan farklı bir f polinomunun, katsayısıyla birlikte, baş terimi | @sec:grob-orders |
-| $\mathrm{LM}(f)$ | sıfırdan farklı bir f polinomunun, katsayısı 1 olan baş tek terimlisi | @sec:grob-orders |
-| $\mathrm{LC}(f)$ | sıfırdan farklı bir f polinomunun baş katsayısı | @sec:grob-orders |
-| $\operatorname{in}(I)$ | bir I idealinin, sıfırdan farklı elemanlarının baş tek terimlileriyle üretilen baş terim ideali | @sec:grob-orders |
-| $S(f, g)$ | sıfırdan farklı f ve g polinomlarının S-polinomu | @sec:grob-buchberger |
-| $I_l$ | I'nın l'inci yok etme ideali, yani x_1, ..., x_l içermeyen elemanları | @sec:grob-elimination |
+| $\mathrm{LT}(f)$ | sıfırdan farklı bir $f$ polinomunun, katsayısıyla birlikte, baş terimi | @sec:grob-orders |
+| $\mathrm{LM}(f)$ | sıfırdan farklı bir $f$ polinomunun, katsayısı 1 olan baş tek terimlisi | @sec:grob-orders |
+| $\mathrm{LC}(f)$ | sıfırdan farklı bir $f$ polinomunun baş katsayısı | @sec:grob-orders |
+| $\operatorname{in}(I)$ | bir $I$ idealinin, sıfırdan farklı elemanlarının baş tek terimlileriyle üretilen baş terim ideali | @sec:grob-orders |
+| $S(f, g)$ | sıfırdan farklı $f$ ve $g$ polinomlarının S-polinomu | @sec:grob-buchberger |
+| $I_l$ | $I$'nın $l$'inci yok etme ideali, yani $x_1, \dots, x_l$ içermeyen elemanları | @sec:grob-elimination |

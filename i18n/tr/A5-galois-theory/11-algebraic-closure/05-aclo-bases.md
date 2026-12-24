@@ -1,7 +1,7 @@
 ---
 title: Aşkınlık tabanları ve aşkınlık derecesi
 source: content/A5-galois-theory/11-algebraic-closure/05-aclo-bases.md
-source_hash: "5807e2f1"
+source_hash: "2af9a740"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Teoremin 1. maddesi, vektör uzayları için olan @thm:fld-basis-exists teoremin
 2. Ancak ve ancak $\operatorname{trdeg}_K L = 0$ ise $L/K$ cebirseldir; taban boş kümedir. Yani $\operatorname{trdeg}_{\mathbb{Q}} \overline{\mathbb{Q}} = 0$ ve $\operatorname{trdeg}_{\mathbb{F}_p} \overline{\mathbb{F}}_p = 0$.
 3. $L = \mathbb{Q}(x, y, z)$ ve $z = \sqrt{x^2 + y^2}$ olsun. $z$, $\mathbb{Q}(x, y)$ üzerinde $Z^2 - x^2 - y^2$ polinomunun köküdür, dolayısıyla $\{x, y\}$ bir aşkınlık tabanıdır. Yani $\operatorname{trdeg}_{\mathbb{Q}} L = 2$. $y$, $Y^2 - (z^2 - x^2)$ polinomunun kökü olduğundan $\{x, z\}$ başka bir tabandır; $\{y, z\}$ de öyledir.
 4. $\mathbb{Q}(e, e^2) = \mathbb{Q}(e)$ cisminin aşkınlık derecesi 1'dir, çünkü @prop:aclo-hermite-lindemann gereğince $e$ aşkındır.
-5. $\mathbb{Q}(e, \pi)$ cisminin aşkınlık derecesi 1 ya da 2'dir ve hangisi olduğunu kimse bilmiyor.
+5. $\mathbb{Q}(e, \pi)$ cisminin aşkınlık derecesi 1 ya da 2'dir. Derecenin 2 olduğu bir sanıdır (notlara bakın).
 6. Çemberin fonksiyon cismi (@prop:aclo-circle), $x$ aşkın ve $y^2 = 1 - x^2$ olmak üzere $\mathbb{Q}(x, y)$ cismidir. Aşkınlık derecesi 1'dir ve taban $\{x\}$'tir.
 :::
 

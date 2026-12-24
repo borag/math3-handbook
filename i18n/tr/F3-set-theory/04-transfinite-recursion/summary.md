@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/F3-set-theory/04-transfinite-recursion/summary.md
-source_hash: "7a9f5990"
+source_hash: "f80bb0a9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

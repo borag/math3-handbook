@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N3-real-analysis/02-open-closed/summary.md
-source_hash: "6f80fe18"
+source_hash: "cc3bb793"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

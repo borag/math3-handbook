@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/summary.md
-source_hash: "7bf044e5"
+source_hash: "401bb9f2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,11 +20,11 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $P(\partial)$ | P polinomunun sabit katsayılarıyla diferansiyel operatör | @sec:pfs-opening |
-| $\Box$ | hızı 1 olan dalga operatörü, t'ye göre ikinci türev eksi x'e göre Laplace operatörü | @sec:pfs-wave |
-| $S_t(\xi)$ | sin(2 pi t\|xi\|)/(2 pi\|xi\|), dalga çekirdeğinin dönüşümü, S_t(xi) biçiminde | @sec:pfs-wave |
-| $W_t$ | t anındaki dalga çekirdeği, R^n üzerinde pozitif bir ölçü, W_t biçiminde | @sec:pfs-wave |
+| $P(\partial)$ | $P$ polinomunun sabit katsayılarıyla diferansiyel operatör | @sec:pfs-opening |
+| $\Box$ | hızı 1 olan dalga operatörü, $t$'ye göre ikinci türev eksi $x$'e göre Laplace operatörü | @sec:pfs-wave |
+| $S_t(\xi)$ | $\sin(2\pi t \lvert \xi \rvert)/(2\pi \lvert \xi \rvert)$, dalga çekirdeğinin dönüşümü | @sec:pfs-wave |
+| $W_t$ | $t$ anındaki dalga çekirdeği, $\mathbb{R}^n$ üzerinde pozitif bir ölçü | @sec:pfs-wave |
 | $W$ | dalga operatörünün ileri temel çözümü | @sec:pfs-wave |
-| $E_k$ | bir nokta kaynakla Helmholtz denkleminin dışa giden exp(ik\|x\|)/(4 pi\|x\|) çözümü, E_k biçiminde | @sec:pfs-helmholtz |
-| $P_m$ | m. dereceden bir P polinomunun m. dereceden parçası, P_m biçiminde | @sec:pfs-malgrange |
-| $\omega(k)$ | dalga vektörü k olan bir düzlem dalganın frekansı, omega(k) biçiminde | @sec:pfs-dispersion |
+| $E_k$ | bir nokta kaynakla Helmholtz denkleminin dışa giden $e^{ik \lvert x \rvert}/(4\pi \lvert x \rvert)$ çözümü | @sec:pfs-helmholtz |
+| $P_m$ | $m$. dereceden bir $P$ polinomunun $m$. dereceden parçası | @sec:pfs-malgrange |
+| $\omega(k)$ | dalga vektörü $k$ olan bir düzlem dalganın frekansı | @sec:pfs-dispersion |

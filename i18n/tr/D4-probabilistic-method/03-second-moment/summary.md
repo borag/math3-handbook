@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/D4-probabilistic-method/03-second-moment/summary.md
-source_hash: "4326137f"
+source_hash: "7c9e4bba"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,13 +18,13 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $i \sim j$ | i ve j indisleri bağımlı olaylar verebilir | @sec:smm-opening |
-| $\mu$ | A_i olaylarının olasılıklarının toplamı, yani sayımlarının beklenen değeri | @sec:smm-opening |
-| $\Delta$ | i ∼ j olan sıralı ikililer üzerinden P(A_i ve A_j) toplamı | @sec:smm-opening |
-| $\Omega(n)$ | n'nin katlılıklarıyla sayılan asal çarpanlarının sayısı | @sec:smm-hardy-ramanujan |
-| $X_H$ | bir H çizgesinin G(n, p) içindeki kopyalarının sayısı | @sec:smm-k4 |
-| $a_H$ | bir H çizgesinin otomorfizmalarının sayısı | @sec:smm-k4 |
-| $X_k$ | G(n, 1/2) içindeki k büyüklüğündeki kliklerin sayısı | @sec:smm-clique |
-| $f(k)$ | G(n, 1/2) içindeki k büyüklüğündeki kliklerin beklenen sayısı | @sec:smm-clique |
-| $k_0$ | f(k) değeri en az 1 olan en büyük k | @sec:smm-clique |
-| $\omega(G)$ | bir G çizgesinin klik sayısı | @sec:smm-clique |
+| $i \sim j$ | $i$ ve $j$ indisleri bağımlı olaylar verebilir | @sec:smm-opening |
+| $\mu$ | $A_i$ olaylarının olasılıklarının toplamı, yani sayımlarının beklenen değeri | @sec:smm-opening |
+| $\Delta$ | $i \sim j$ olan sıralı ikililer üzerinden $\mathbb{P}(A_i \cap A_j)$ toplamı | @sec:smm-opening |
+| $\Omega(n)$ | $n$'nin katlılıklarıyla sayılan asal çarpanlarının sayısı | @sec:smm-hardy-ramanujan |
+| $X_H$ | bir $H$ çizgesinin $G(n, p)$ içindeki kopyalarının sayısı | @sec:smm-k4 |
+| $a_H$ | bir $H$ çizgesinin otomorfizmalarının sayısı | @sec:smm-k4 |
+| $X_k$ | $G(n, 1/2)$ içindeki $k$ büyüklüğündeki kliklerin sayısı | @sec:smm-clique |
+| $f(k)$ | $G(n, 1/2)$ içindeki $k$ büyüklüğündeki kliklerin beklenen sayısı | @sec:smm-clique |
+| $k_0$ | $f(k)$ değeri en az 1 olan en büyük $k$ | @sec:smm-clique |
+| $\omega(G)$ | bir $G$ çizgesinin klik sayısı | @sec:smm-clique |

@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/F5-computability/05-lambda-calculus/summary.md
-source_hash: "85405b2f"
+source_hash: "a84f4560"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,10 +20,10 @@ reviewed_by: ""
 | $M \to_\beta N$ | β-indirgemenin bir adımı | @sec:lcalc-beta |
 | $M \twoheadrightarrow_\beta N$ | sıfır ya da daha çok adımda β-indirgeme | @sec:lcalc-beta |
 | $M \mathrel{=_\beta} N$ | β-çevrim, β-indirgemeyi içeren en küçük denklik bağıntısı | @sec:lcalc-beta |
-| $\Omega$ | yalnızca kendisine indirgenen (λx. x x)(λx. x x) terimi | @sec:lcalc-beta |
+| $\Omega$ | yalnızca kendisine indirgenen $(\lambda x.\, x x)(\lambda x.\, x x)$ terimi | @sec:lcalc-beta |
 | $M \Rightarrow N$ | λ-terimlerinin paralel indirgemesi, herhangi bir redeks kümesi aynı anda indirgenir | @sec:lcalc-church-rosser |
-| $c_n$ | n'nin Church sayısı, λf x. f^n x terimi | @sec:lcalc-numerals |
-| $\mathsf{Y}$ | Curry'nin sabit nokta kombinatörü λf. (λx. f (x x))(λx. f (x x)) | @sec:lcalc-fixed-points |
-| $\Theta$ | Turing'in sabit nokta kombinatörü A A, burada A = λx f. f (x x f) | @sec:lcalc-fixed-points |
-| $\mathsf{S}$ | λx y z. x z (y z) kombinatörü | @sec:lcalc-combinators |
-| $\mathsf{K}$ | λx y. x kombinatörü | @sec:lcalc-combinators |
+| $c_n$ | $n$'nin Church sayısı, $\lambda f x.\, f^n x$ terimi | @sec:lcalc-numerals |
+| $\mathsf{Y}$ | Curry'nin sabit nokta kombinatörü $\lambda f.\, (\lambda x.\, f (x x))(\lambda x.\, f (x x))$ | @sec:lcalc-fixed-points |
+| $\Theta$ | Turing'in sabit nokta kombinatörü $A A$, burada $A = \lambda x f.\, f (x x f)$ | @sec:lcalc-fixed-points |
+| $\mathsf{S}$ | $\lambda x y z.\, x z (y z)$ kombinatörü | @sec:lcalc-combinators |
+| $\mathsf{K}$ | $\lambda x y.\, x$ kombinatörü | @sec:lcalc-combinators |

@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A4-rings/01-rings-ideals/summary.md
-source_hash: "eebcd672"
+source_hash: "a62d405b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,14 +22,14 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\mathbb{Z}/n$ | n modülünde tam sayılar halkası | @sec:rng-rings |
-| $M_n(R)$ | elemanları bir R halkasında olan n çarpı n matrisler | @sec:rng-examples |
-| $R[x]$ | katsayıları değişmeli bir R halkasında olan x'in polinomları | @sec:rng-examples |
-| $\mathbb{Z}[i]$ | a ve b tam sayı olmak üzere a + bi biçimindeki Gauss tam sayıları | @sec:rng-examples |
-| $\mathbb{H}$ | a, b, c, d gerçek olmak üzere a + bi + cj + dk biçimindeki kuaterniyonlar | @sec:rng-examples |
-| $R^{\times}$ | bir R halkasının tersinir elemanlar grubu | @sec:rng-units |
-| $Z(R)$ | bir R halkasının merkezi | @sec:rng-subrings |
+| $\mathbb{Z}/n$ | $n$ modülünde tam sayılar halkası | @sec:rng-rings |
+| $M_n(R)$ | elemanları bir $R$ halkasında olan $n \times n$ matrisler | @sec:rng-examples |
+| $R[x]$ | katsayıları değişmeli bir $R$ halkasında olan $x$'in polinomları | @sec:rng-examples |
+| $\mathbb{Z}[i]$ | $a$ ve $b$ tam sayı olmak üzere $a + bi$ biçimindeki Gauss tam sayıları | @sec:rng-examples |
+| $\mathbb{H}$ | $a$, $b$, $c$, $d$ gerçek olmak üzere $a + bi + cj + dk$ biçimindeki kuaterniyonlar | @sec:rng-examples |
+| $R^{\times}$ | bir $R$ halkasının tersinir elemanlar grubu | @sec:rng-units |
+| $Z(R)$ | bir $R$ halkasının merkezi | @sec:rng-subrings |
 | $\ker \varphi$ | bir halka homomorfizmasının çekirdeği | @sec:rng-homomorphisms |
 | $\operatorname{im} \varphi$ | bir halka homomorfizmasının görüntüsü | @sec:rng-homomorphisms |
-| $(a)$ | a'nın ürettiği esas ideal | @sec:rng-ideals |
-| $(a_1, \dots, a_n)$ | a_1, ..., a_n'in ürettiği ideal | @sec:rng-ideals |
+| $(a)$ | $a$'nın ürettiği esas ideal | @sec:rng-ideals |
+| $(a_1, \dots, a_n)$ | $a_1, \dots, a_n$'in ürettiği ideal | @sec:rng-ideals |

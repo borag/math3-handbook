@@ -1,7 +1,7 @@
 ---
 title: "Durağanlığa uzaklık"
 source: content/P4-stochastic-processes/04-mixing-first-look/02-mixt-distance.md
-source_hash: "2b20b677"
+source_hash: "eabdd797"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -122,7 +122,7 @@ func MixingTime(d []float64, eps float64) int {
 
 ## Tembel zincirler
 
-Durumların $n$ sayısı çift ise, döngü üzerinde her zaman hareket eden yürüyüş düzgün dağılıma hiç yaklaşmaz. Çift sayı olan anlarda, çift sayı olan durumlardadır, dolayısıyla her $t$ için $d(t) \ge \frac12$'dir. Bu, Bölüm 2'deki periyodikliktir ve basit bir çaresi vardır.
+Durumların $n$ sayısı çift ise, döngü üzerinde her zaman hareket eden yürüyüş düzgün dağılıma hiç yaklaşmaz. Çift sayı olan anlarda, paritesi başlangıcınınkiyle aynı olan durumlardadır, dolayısıyla her $t$ için $d(t) \ge \frac12$'dir. Bu, Bölüm 2'deki periyodikliktir ve basit bir çaresi vardır.
 
 ::: definition def:mixt-lazy (Tembel zincir)
 Her $x$ durumu için $P(x, x) \ge \frac12$ ise zincire **tembel zincir** (lazy chain) denir. Bir $P$ geçiş matrisinin tembel biçimi $\frac12 (P + I)$'dır.

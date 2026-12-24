@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/D12-algorithms/08-dynamic-programming/notes.md
-source_hash: "7ccd6ba9"
+source_hash: "449d6c52"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

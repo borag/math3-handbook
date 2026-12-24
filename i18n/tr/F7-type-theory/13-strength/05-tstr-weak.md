@@ -1,7 +1,7 @@
 ---
 title: "Daha zayıf tip teorileri"
 source: content/F7-type-theory/13-strength/05-tstr-weak.md
-source_hash: "338f566e"
+source_hash: "7f42b58a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Kümelerin eşitliği, iki ağaç üzerinde özyinelemeyle tanımlanır. $\mathr
 Aczel yorumunda iyi temelli ağaçlar olarak kümeler. Boş küme, dalı olmayan bir kök olan $\mathrm{sup}\,\bot\,f$'dir. $\{\emptyset\}$ kümesinin birim tiple indislenmiş ve boş kümeye giden tek bir dalı vardır. $\{\emptyset, \{\emptyset\}\}$ kümesinin `Bool` ile indislenmiş iki dalı vardır. Dalların sırası önemli değildir ve tekrarlanan bir dal eşit bir küme verir.
 :::
 
-::: theorem thm:tstr-aczel (Aczel yorumu)
+::: theorem thm:tstr-aczel (Aczel yorumu) {lean="none: the constructive set theory CZF and its interpretation in type theory are not defined in Lean"}
 Yukarıdaki eşitlik ve üyelikle, yapıcı küme teorisi CZF'nin her aksiyomu $V$ içinde geçerlidir. Böylece CZF, bir evreni ve W-tipleri olan Martin-Löf tip teorisine göre göreli tutarlıdır.
 :::
 

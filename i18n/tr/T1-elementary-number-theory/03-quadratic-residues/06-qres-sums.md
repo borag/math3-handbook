@@ -1,7 +1,7 @@
 ---
 title: Legendre sembollerinin toplamları ve en küçük kalan olmayan
 source: content/T1-elementary-number-theory/03-quadratic-residues/06-qres-sums.md
-source_hash: "2cd7a0d0"
+source_hash: "b2a97a1a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ $n = n_p$ yazalım. Bu durumda $n > 1$'dir. $1 < b, c < n$ olmak üzere $n = bc$
 $m$, $mn > p$ koşulunu sağlayan en küçük tam sayı olsun. Bu durumda $(m - 1) n < p < mn$ olur, yani $0 < mn - p < n$. $n$'den küçük bütün pozitif sayılar kalandır, bu yüzden $mn - p$ bir kalandır ve $mn \equiv mn - p$ de öyledir. $n$ bir kalan olmayan olduğu için $m$ bir kalan olmayandır ve $m \geq n$ olur. Dolayısıyla $p > (m - 1) n \geq (n - 1) n > (n - 1)^2$ ve $n - 1 < \sqrt{p}$ bulunur.
 :::
 
-Bu sınır zayıftır. $p < 200$ için en küçük kalan olmayanların en büyüğü 7'dir ve ilk kez $p = 71$'de görülür; 1000'in altında en büyüğü 13'tür, $p = 479$'da görülür. @exr:qres-least-nonresidue-compute alıştırması $10^6$'ya kadar gider. Vinogradov 1919'da, her $c > 1/(2\sqrt{e}) \approx 0.303$ için ve yeterince büyük her $p$ için $n_p$'nin $p^{c}$'den küçük olduğunu gösterdi. Burgess 1957'de üssü $1/(4\sqrt{e}) \approx 0.152$ değerine düşürdü [@burgess1957] ve bundan daha iyi bir üs bilinmemektedir. Genelleştirilmiş Riemann hipotezi altında Bach, $n_p < 2 (\ln p)^2$ olduğunu ispatladı [@bach1990].
+Bu sınır zayıftır. $p < 200$ için en küçük kalan olmayanların en büyüğü 7'dir ve ilk kez $p = 71$'de görülür; 1000'in altında en büyüğü 13'tür, $p = 479$'da görülür. @exr:qres-least-nonresidue-compute alıştırması $10^6$'ya kadar gider. Vinogradov 1919'da, her $c > 1/(2\sqrt{e}) \approx 0.303$ için ve yeterince büyük her $p$ için $n_p$'nin $p^{c}$'den küçük olduğunu gösterdi. Burgess 1957'de üssü $1/(4\sqrt{e}) \approx 0.152$ değerine düşürdü [@burgess1957] ve Aralık 2026 itibarıyla daha iyi hiçbir üssün hakem değerlendirmesinden geçmiş bir ispatı yoktur. Genelleştirilmiş Riemann hipotezi altında Bach, $n_p < 2 (\ln p)^2$ olduğunu ispatladı [@bach1990].
 
 Öbür yönde ise $n_p$ sınırlı değildir. $q_1, \dots, q_r$ ilk $r$ asal olsun. Bölüm 4, her $q_i$'nin $p \equiv 1 \pmod{8 q_1 \cdots q_r}$ olan her $p$ asalı modülünde bir kalan olduğunu gösterir ve Bölüm 10 böyle asalların var olduğunu gösterir. Bunlar için $n_p > q_r$ olur.
 

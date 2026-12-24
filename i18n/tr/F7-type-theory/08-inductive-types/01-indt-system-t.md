@@ -1,7 +1,7 @@
 ---
 title: "Gödel'in T sistemi"
 source: content/F7-type-theory/08-inductive-types/01-indt-system-t.md
-source_hash: "07fa4137"
+source_hash: "525e5434"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ example : ackT 2 2 = 7 := rfl
 
 Tait, Bölüm 2'deki yöntemini bu hesap için ortaya koydu [@tait1967]. İspat için özyineleyiciyle ilgili tek bir yeni olgu gerekir; @thm:stlc-tait ispatının geri kalanı olduğu gibi kalır.
 
-::: theorem thm:indt-system-t-sn (T sisteminin güçlü normalleşmesi)
+::: theorem thm:indt-system-t-sn (T sisteminin güçlü normalleşmesi) {lean="none: the proof by reducibility for the recursor of System T is long"}
 T sisteminin her tipli terimi güçlü normalleşendir.
 :::
 
@@ -84,7 +84,7 @@ Yeni olgu şudur: $a \in \mathrm{Red}_A$, $g \in \mathrm{Red}_{\mathbb{N} \to A 
 
 Aynı argüman @exr:stlc-tait1967 alıştırması olarak da yer alır. İspat, her tip için bir tane olmak üzere $\mathrm{Red}_A$ kümeleri hakkında formüller üzerinde tümevarım kullanır ve birinci mertebeden aritmetiğin hiçbir tümevarımı bütün tipleri kapsamaz. T sisteminin tanımladığı fonksiyonlar bu bedelle uyuşur.
 
-::: theorem thm:indt-system-t-pa (Gödel)
+::: theorem thm:indt-system-t-pa (Gödel) {lean="none: the statement needs Peano arithmetic and provable totality, which are not defined in Lean"}
 Bir $f : \mathbb{N}^k \to \mathbb{N}$ fonksiyonu ancak ve ancak Peano aritmetiğinde ispatlanabilir biçimde tam ise $\mathbb{N} \to \cdots \to \mathbb{N} \to \mathbb{N}$ tipindeki kapalı bir T sistemi terimiyle tanımlanır. Bu, grafiğini tanımlayan ve Peano aritmetiğinin $\forall \vec{x}\,\exists y\,\varphi(\vec{x}, y)$ önermesini ispatladığı bir $\Sigma_1$ formülü $\varphi(\vec{x}, y)$ bulunması demektir.
 :::
 

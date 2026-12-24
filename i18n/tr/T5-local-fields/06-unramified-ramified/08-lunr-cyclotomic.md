@@ -1,7 +1,7 @@
 ---
 title: "Birim kökler"
 source: content/T5-local-fields/06-unramified-ramified/08-lunr-cyclotomic.md
-source_hash: "28e6fa3a"
+source_hash: "c66f184b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

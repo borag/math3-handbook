@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/T5-local-fields/09-witt-vectors/exercises.md
-source_hash: "e1224f7a"
+source_hash: "38e58059"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

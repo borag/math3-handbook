@@ -1,7 +1,7 @@
 ---
 title: "Notlar"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/notes.md
-source_hash: "3f3c41eb"
+source_hash: "9d333b66"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Young, 1900'den başlayarak yerine koymaların analizi (substitutional analysis)
 
 ## Buradan nereye
 
-Bölüm 10, her $\chi^\lambda$'nın Frobenius-Schur göstergesinin $1$ olduğunu göstermek için @cor:ytab-rational sonucundaki rasyonel matrisleri kullanır ve böylece karesi $1$ olan permütasyonları $\sum_\lambda f^\lambda$ olarak sayar. Bölüm 11, karakteristiği $|G|$'yi bölen bir $p$ olan bir cisim üzerindeki temsilleri inceler; bunların arasında $S_3$ ve $S_4$'ünkiler de vardır ve orada @sec:ytab-submodule kısmındaki ispatlar, @exr:ytab-submodule-field alıştırmasındaki gibi, geçersiz olur. Kostka sayıları ve $\chi^\lambda$ karakterleri D6'da Schur fonksiyonlarının katsayıları olarak geri gelir; A15'te $\mathrm{GL}_n$'nin temsilleri aynı diyagramlarla indislenir.
+Bölüm 10, her $\chi^\lambda$'nın Frobenius-Schur göstergesinin $1$ olduğunu göstermek için @cor:ytab-rational sonucundaki rasyonel matrisleri kullanır ve böylece karesi $1$ olan permütasyonları $\sum_\lambda f^\lambda$ olarak sayar. Bölüm 11, karakteristiği $|G|$'yi bölen bir $p$ olan bir cisim üzerindeki temsilleri inceler; bunların arasında $S_3$ ve $S_4$'ünkiler de vardır ve orada @sec:ytab-submodule kısmındaki ispatlar, @exr:ytab-submodule-field alıştırmasındaki gibi, geçersiz olur. Kostka sayıları ve $\chi^\lambda$ karakterleri D6'da Schur fonksiyonlarının katsayıları olarak geri gelir; A11'de $\mathrm{GL}_n$'nin temsilleri aynı diyagramlarla indislenir.
 
 Mathlib'de [@mathlib2026] diyagramlar `YoungDiagram`'dır; eşlenik `YoungDiagram.transpose`, @exr:ytab-lean-transpose alıştırmasındaki lemma da `YoungDiagram.transpose_transpose`'dur. @def:ytab-kostka tanımındaki doldurmalar `SemistandardYoungTableau`'dur. Standart tablolar, Specht modülleri, kanca uzunluğu formülü ve Murnaghan-Nakayama kuralı henüz Mathlib'de yoktur.
 

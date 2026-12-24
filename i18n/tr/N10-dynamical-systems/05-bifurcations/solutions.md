@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N10-dynamical-systems/05-bifurcations/solutions.md
-source_hash: "8e39c6f1"
+source_hash: "4c1bab67"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:bif-flip
 1. $\lambda(\mu) = -(1 + \mu)$, $\lambda'(0) = -1$, $f_{xx} = 2$, $f_{xxx} = 0$ olduğundan $c = 1 > 0$'dır. Çevrim, $\lambda'(0)\mu/c = -\mu < 0$ olduğunda, yani $\mu > 0$ için vardır ve çekendir.
-2. $f$ artansa $f'(p) \ge 0$ olur, bu yüzden çarpan $-1$ olamaz. Ayrıca $f^2$ asal periyodu $2$ olan bir noktaya sahip olamaz: $x < f(x)$ ise $f(x) < f^2(x)$ olur, yani $f^2(x) \ne x$.
+2. $f$ artansa $f'(p) \ge 0$ olur, bu yüzden çarpan $-1$ olamaz. Ayrıca $f$'nin asal periyodu $2$ olan bir noktası olamaz: $x < f(x)$ ise $f(x) \le f^2(x)$ olur, yani $f^2(x) \ne x$'tir; $x > f(x)$ durumu da aynıdır.
 3. $4 + 2\mu - \mu^2 = 4 + 6.4 - 10.24 = 0.16$, buna karşılık $1 - 4 \cdot 0.2 = 0.2$'dir. Aradaki fark, kesin çarpanın $-\nu^2 = -0.04$ terimidir.
 :::
 

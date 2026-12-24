@@ -1,7 +1,7 @@
 ---
 title: Dış türev
 source: content/G4-manifolds/08-forms-on-manifolds/04-dfm-exterior-derivative.md
-source_hash: "6554f23d"
+source_hash: "bc9a61b7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $\mathbb{R}^3$ üzerinde dış türev. Üst satır, $\mathbb{R}^3$ üzerindeki f
 
 Bir manifold üzerinde $d$, üç özelliğiyle belirlenir.
 
-::: theorem thm:dfm-exterior-derivative (d'nin varlığı ve tekliği)
+::: theorem thm:dfm-exterior-derivative (d'nin varlığı ve tekliği) {lean="none: Mathlib has the exterior derivative only for forms on normed spaces"}
 $M$ pürüzsüz bir manifold olsun. $k \ge 0$ için şu özellikleri sağlayan tek bir doğrusal dönüşüm ailesi $d \colon \Omega^k(M) \to \Omega^{k+1}(M)$ vardır:
 
 1. bir $f$ fonksiyonu için $df$, $f$'nin diferansiyelidir;
@@ -44,13 +44,13 @@ Sonra $d$, her $(U, (x^i))$ haritasında @eq:dfm-d-coordinates formülüne uyar.
 Varlık için, her haritada $\Omega(U)$ üzerinde $d_U$'yu @eq:dfm-d-coordinates ile tanımlayın. @eq:tgt-df-coordinates, N2'nin çarpım kuralı (@prop:df-d-product) ve ikinci kısmi türevlerin simetrisi gereğince $d_U$, $U$ üzerinde üç özelliği sağlar. İkinci bir $V$ haritası için $d_U$ ve $d_V$ ikisi de $U \cap V$ üzerinde üç özelliği sağlar. Bu yüzden, $U \cap V$ manifolduna uygulanan teklik gereğince orada aynıdırlar. Böylece $p$ noktasındaki herhangi bir $U$ haritası için $(d\omega)_p = (d_U \omega)_p$ iyi tanımlıdır. Bu form pürüzsüzdür ve üç özellik haritalarda kontrol edilebildiği için onları sağlar.
 :::
 
-::: definition def:dfm-exterior-derivative (Dış türev)
+::: definition def:dfm-exterior-derivative (Dış türev) {lean="none: Mathlib has the exterior derivative only for forms on normed spaces"}
 @thm:dfm-exterior-derivative içindeki $d \colon \Omega^k(M) \to \Omega^{k+1}(M)$ dönüşümleri ailesine, $M$ için **manifold üzerinde dış türev** (exterior derivative on a manifold) denir.
 :::
 
 $d(df) = 0$ kuralı bütün formlara genişler.
 
-::: theorem thm:dfm-dd-zero (d'den sonra d sıfırdır)
+::: theorem thm:dfm-dd-zero (d'den sonra d sıfırdır) {lean="none: Mathlib has the exterior derivative only for forms on normed spaces"}
 $M$ üzerindeki her $k$-form $\omega$ için $d(d\omega) = 0$ olur.
 :::
 
@@ -64,7 +64,7 @@ $\mathbb{R}^n$ üzerinde özellik 3, @thm:d-squared-zero ispatındaki gibi, ikin
 
 Formülün haritaya bağlı olmamasının ikinci bir nedeni daha vardır. Harita değişimi, $\mathbb{R}^n$ içindeki açık kümeler arasında bir $\tau$ difeomorfizmasıdır ve iki haritadaki bileşenler $\tau^*$ geri çekmesiyle ilişkilidir. N2, geri çekmenin $d$ ile değişmeli olduğunu ispatlamıştı (@thm:pullback-commutes-d). Bu yüzden bir haritadaki formül, diğer haritadaki formüle geri çekilir. Aynı şey manifoldların bütün pürüzsüz dönüşümleri için geçerlidir.
 
-::: theorem thm:dfm-pullback-d (Geri çekme d ile değişmelidir)
+::: theorem thm:dfm-pullback-d (Geri çekme d ile değişmelidir) {lean="none: Mathlib has the exterior derivative only for forms on normed spaces"}
 $F \colon M \to N$ pürüzsüz ve $\omega \in \Omega^k(N)$ olsun. O zaman $F^*(d\omega) = d(F^*\omega)$ olur.
 :::
 
@@ -82,7 +82,7 @@ $\mathbb{R}^3$ üzerinde bir $\mathbf{F} = (F_1, F_2, F_3)$ vektör alanı bir $
 $$ \omega_{\mathbf{F}} = F_1 \, dx + F_2 \, dy + F_3 \, dz , \qquad \Phi_{\mathbf{F}} = F_1 \, dy \wedge dz + F_2 \, dz \wedge dx + F_3 \, dx \wedge dy . $$
 $\mathrm{vol} = dx \wedge dy \wedge dz$ yazın. @eq:dfm-area-form-r3 içindeki $\Phi$ formu, konum alanının akı formudur.
 
-::: proposition prop:dfm-grad-curl-div (Gradyan, rotasyonel ve diverjans)
+::: proposition prop:dfm-grad-curl-div (Gradyan, rotasyonel ve diverjans) {lean="none: this library has not stated it yet"}
 $\mathbb{R}^3$ içindeki bir açık kümede bir $f$ fonksiyonu ve bir $\mathbf{F}$ vektör alanı için şunlar geçerlidir:
 $$ df = \omega_{\nabla f} , \qquad d\omega_{\mathbf{F}} = \Phi_{\operatorname{curl} \mathbf{F}} , \qquad d\Phi_{\mathbf{F}} = (\operatorname{div} \mathbf{F}) \, \mathrm{vol} . $$ {#eq:dfm-grad-curl-div}
 Dolayısıyla $d \circ d = 0$, $\operatorname{curl} \nabla f = 0$ ve $\operatorname{div} \operatorname{curl} \mathbf{F} = 0$ olduğunu söyler.
@@ -98,7 +98,7 @@ Dolayısıyla $d \circ d = 0$, $\operatorname{curl} \nabla f = 0$ ve $\operatorn
 
 $d\omega$'nın iki vektör alanı üzerindeki değerinin içinde hiçbir harita bulunmayan bir formülü vardır.
 
-::: proposition prop:dfm-invariant-formula (Değişmez formül)
+::: proposition prop:dfm-invariant-formula (Değişmez formül) {lean="none: the statement uses the exterior derivative on a manifold, which this library has not defined yet"}
 Bir $1$-form $\omega$ ve $M$ üzerindeki $X$ ile $Y$ vektör alanları için
 $$ d\omega(X, Y) = X\big( \omega(Y) \big) - Y\big( \omega(X) \big) - \omega([X, Y]) . $$ {#eq:dfm-invariant-formula}
 :::

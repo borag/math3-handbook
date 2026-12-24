@@ -1,7 +1,7 @@
 ---
 title: "Bir bakış: p-adik sayılardan p karakteristiği"
 source: content/T5-local-fields/09-witt-vectors/09-lwit-view.md
-source_hash: "81cf3842"
+source_hash: "4ad33a71"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Birim kökleri seçin ve $\varepsilon = (1, \zeta_p, \zeta_{p^2}, \ldots)$ koyun
 $$ \theta: W(R) \to \mathcal{O} , \qquad \theta\Big( \sum_{i \geq 0} [x_i]\,p^i \Big) = \sum_{i \geq 0} x_i^{(0)}p^i . $$ {#eq:lwit-theta}
 Bu, *Fontaine'in $\theta$ dönüşümüdür*. Örtendir, çünkü $h$ örtendir ve $p$'nin kuvvetlerini birbiri ardına düzeltebiliriz. $[p^\flat] - p$ elemanı çekirdektedir. Çekirdeği o üretir [@fontaine1982; @farguesfontaine2018]. Bunu ispatlamıyoruz. $W(R)$'de $p$ harfi ile $[p^\flat]$ değişkeni farklıdır ve $\theta$ onları eşit yapar.
 
-Kuruluş $\mathbb{C}_p$'nin tamamını gerektirmez. $K$, karakteristiği $0$ olan ve $\lvert p \rvert < 1$ olan Arşimetçi olmayan bir mutlak değer için tam bir cisim olsun. Mutlak değer ayrık değilse ve $p$-inci kuvvet dönüşümü $\mathcal{O}_K/p\mathcal{O}_K$ üzerinde örtense $K$ bir *perfektoid cisimdir*. Aynı diziler, bu kez terimleri $K$'de olmak üzere, karakteristiği $p$ olan mükemmel ve tam bir $K^\flat$ cismi verir; buna $K$'nin *eğmesi* denir. Bunun işe yaradığını iki olgu gösterir ve onları ispatsız ifade ediyoruz [@scholze2012]. $K$'nin ve $K^\flat$'nin sonlu genişlemeleri, dereceleri aynı olmak üzere birbirine karşılık gelir. Özel olarak $\mathbb{Q}_p(p, p^{1/p}, p^{1/p^2}, \ldots)$ cisminin ve $\mathbb{F}_p((t))$ cisminin mutlak Galois grupları izomorftur. İkinci olgu Fontaine ve Wintenberger'in bir teoremidir. $\mathbb{Q}_p$'nin hiçbir sonlu genişlemesi perfektoid değildir, çünkü mutlak değeri ayrıktır. $\mathbb{Z}_p$'de @eq:lwit-tilt dizilerinin ilk terimleri yalnızca Teichmüller temsilcileridir, dolayısıyla bu diziler küçük $\mathbb{F}_p$ cismini oluşturur. Bu cisimlerin ve halkaların teorisi T14'tedir.
+Kuruluş $\mathbb{C}_p$'nin tamamını gerektirmez. $K$, karakteristiği $0$ olan ve $\lvert p \rvert < 1$ olan Arşimetçi olmayan bir mutlak değer için tam bir cisim olsun. Mutlak değer ayrık değilse ve $p$-inci kuvvet dönüşümü $\mathcal{O}_K/p\mathcal{O}_K$ üzerinde örtense $K$ bir *perfektoid cisimdir*. Aynı diziler, bu kez terimleri $K$'de olmak üzere, karakteristiği $p$ olan mükemmel ve tam bir $K^\flat$ cismi verir; buna $K$'nin *eğmesi* denir. Bunun işe yaradığını iki olgu gösterir ve onları ispatsız ifade ediyoruz [@scholze2012]. $K$'nin ve $K^\flat$'nin sonlu genişlemeleri, dereceleri aynı olmak üzere birbirine karşılık gelir. Özel olarak $\mathbb{Q}_p(p^{1/p}, p^{1/p^2}, \ldots)$ cisminin ve $\mathbb{F}_p((t))$ cisminin mutlak Galois grupları izomorftur. İkinci olgu Fontaine ve Wintenberger'in bir teoremidir. $\mathbb{Q}_p$'nin hiçbir sonlu genişlemesi perfektoid değildir, çünkü mutlak değeri ayrıktır. $\mathbb{Z}_p$'de @eq:lwit-tilt dizilerinin ilk terimleri yalnızca Teichmüller temsilcileridir, dolayısıyla bu diziler küçük $\mathbb{F}_p$ cismini oluşturur. Bu cisimlerin ve halkaların teorisi T14'tedir.
 
 ::: check chk:lwit-view
 1. $R$'de $(1 + 1)^{(0)}$'ı hesaplayın. $x \mapsto x^{(0)}$ toplamsal mıdır?

@@ -1,7 +1,7 @@
 ---
 title: Katılığın ne olduğu
 source: content/C1-numerical-analysis/12-stiffness/01-stf-stiffness.md
-source_hash: "22cb12fd"
+source_hash: "830d820e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,10 +32,10 @@ return []float64{
 }
 ```
 
-Hız sabitleri dokuz büyüklük mertebesine yayılır. $B$ türü yavaş üretilir ve hızlı yok edilir, bu yüzden $y_2$ küçük bir değere, $3.65 \cdot 10^{-5}$'e yükselir. Bu değere $t = 10^{-2}$'ye kadar ulaşır ve $t = 0.1$'e kadar korur. Ondan sonra yavaş tepkime $A$'yı $C$'ye dönüştürür ve $y_1$ yaklaşık $10^{5}$ mertebesinde bir zamanda azalır. @fig:stf-robertson içindeki resmin (a) paneli, üç eğriyi logaritmik zaman ekseninde gösterir. $t = 40$ anında Jacobi matrisinin özdeğerleri $-3393$, $-0.0214$ ve $0$'dır. Sıfır, korunan toplamdan gelir. Çözüm $1/0.0214 \approx 47$ zaman ölçeğinde değişir, ama $-3393$ özdeğeri açık bir yöntemi yaklaşık $3.3/3393 \approx 10^{-3}$ uzunluğunda adımlarla sınırlar, bunu @sec:stf-regions kısmında göreceğiz. (b) paneli etkiyi gösterir: $[0, 40]$ üzerinde $10^{-6}$ toleransındaki Dormand-Prince çifti, hepsi bu sınıra yakın 36134 adım gerektirir. @sec:stf-implicit-rk kısmındaki Radau IIA yöntemi ise 23 adım gerektirir.
+Hız sabitleri dokuz büyüklük mertebesine yayılır. $B$ türü yavaş üretilir ve hızlı yok edilir, bu yüzden $y_2$ küçük bir değere, $3.65 \cdot 10^{-5}$'e yükselir. Bu değere $t = 10^{-2}$'ye kadar ulaşır ve $t = 0.1$'e kadar korur. Ondan sonra yavaş tepkime $A$'yı $C$'ye dönüştürür ve $y_1$ yaklaşık $10^{5}$ mertebesinde bir zamanda azalır. @fig:stf-robertson içindeki resmin (a) paneli, üç eğriyi logaritmik zaman ekseninde gösterir. $t = 40$ anında Jacobi matrisinin özdeğerleri $-3393$, $-0.0214$ ve $0$'dır. Sıfır, korunan toplamdan gelir. Çözüm $1/0.0214 \approx 47$ zaman ölçeğinde değişir, ama $-3393$ özdeğeri açık bir yöntemi yaklaşık $3.3/3393 \approx 10^{-3}$ uzunluğunda adımlarla sınırlar, bunu @sec:stf-regions kısmında göreceğiz. (b) paneli etkiyi gösterir: $[0, 40]$ üzerinde $10^{-6}$ toleransındaki Dormand-Prince çifti, hepsi bu sınıra yakın yaklaşık $36\,100$ adım gerektirir. @sec:stf-implicit-rk kısmındaki Radau IIA yöntemi ise 23 adım gerektirir.
 
 ::: figure fig:stf-robertson {fig=c1-stf-robertson width=0.95}
-@eq:stf-robertson ile verilen Robertson problemi. (a) $10^{-5} \le t \le 10^{5}$ için $y_1$, $10^{4} y_2$ ve $y_3$ derişimleri, logaritmik zaman ekseni. (b) $[0, 40]$ üzerinde $10^{-6}$ bağıl toleransında kabul edilen adımlar: Radau IIA'nın 23 adımı (noktalar) ve adımı $10^{-3}$ ile $2 \cdot 10^{-3}$ arasında kalan Dormand-Prince'in 36134 adımı.
+@eq:stf-robertson ile verilen Robertson problemi. (a) $10^{-5} \le t \le 10^{5}$ için $y_1$, $10^{4} y_2$ ve $y_3$ derişimleri, logaritmik zaman ekseni. (b) $[0, 40]$ üzerinde $10^{-6}$ bağıl toleransında kabul edilen adımlar: Radau IIA'nın 23 adımı (noktalar) ve adımı $10^{-3}$ ile $2 \cdot 10^{-3}$ arasında kalan Dormand-Prince'in yaklaşık $36\,100$ adımı.
 :::
 
 ## Adımı kararlılık belirler

@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/A5-galois-theory/11-algebraic-closure/notes.md
-source_hash: "965938c3"
+source_hash: "fd948b80"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Liouville [@liouville1844], 1844 tarihli iki notta ilk aşkın sayıları verdi.
 
 Cantor [@cantor1874], 1874'te gerçek cebirsel sayıların sayılabilir olduğunu, gerçek sayıların ise sayılabilir olmadığını ispatladı. Yüksekliğe göre yaptığı listeleme @exr:aclo-cantor-1874 alıştırmasıdır. @fig:aclo-diagonal ile gösterilen köşegen yöntemi daha sonra, 1891'de geldi.
 
-Hermite [@hermite1873], 1873'te $e^x, e^{2x}, \dots$ fonksiyonlarının ortak paydalı rasyonel yaklaşımlarıyla $e$'nin aşkın olduğunu ispatladı. Lindemann [@lindemann1882], 1882'de yöntemi genişleterek her cebirsel $\alpha \neq 0$ için $e^\alpha$'nın aşkın olduğunu ispatladı. Bu, $\pi$'nin aşkın olduğunu ve cetvel ve pergelle çemberin kareye dönüştürülemeyeceğini gösterdi. Nesterenko 1996'da $\pi$ ile $e^\pi$'nin cebirsel bağımsız olduğunu ispatladı. $e$ ile $\pi$'nin cebirsel bağımsız olup olmadığı hâlâ açıktır.
+Hermite [@hermite1873], 1873'te $e^x, e^{2x}, \dots$ fonksiyonlarının ortak paydalı rasyonel yaklaşımlarıyla $e$'nin aşkın olduğunu ispatladı. Lindemann [@lindemann1882], 1882'de yöntemi genişleterek her cebirsel $\alpha \neq 0$ için $e^\alpha$'nın aşkın olduğunu ispatladı. Bu, $\pi$'nin aşkın olduğunu ve cetvel ve pergelle çemberin kareye dönüştürülemeyeceğini gösterdi. Nesterenko 1996'da $\pi$ ile $e^\pi$'nin cebirsel bağımsız olduğunu ispatladı. $e$ ile $\pi$'nin cebirsel bağımsız olduğu bir sanıdır. Bu, Schanuel sanısının özel bir durumudur. OpenAI'ın 9 Aralık 2026 tarihli bir ön baskısı, Lean'de biçimsel bir ispatla birlikte, Schanuel sanısı için bir ispat verdiğini öne sürüyor [@openai2026j]. Biçimsel ispat bağımsız kontrollerden geçti ve bu kontrolleri listeleyen sayfa, bunların biçimsel ifadenin ön baskının öne sürdüğü şeyi söyleyip söylemediği sorusunu çözmediğini belirtiyor [@sutherland2026schanuel]. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz.
 
 Steinitz [@steinitz1910], 1910'da cisimlerin soyut teorisini kurdu. Her cismin, izomorfizma farkıyla tek olan bir cebirsel kapanışı olduğunu ispatladı ve aşkınlık tabanlarını ile derecelerini tanımladı. Cebirsel kapalı cisimleri karakteristiğe ve aşkınlık derecesine göre sınıflandırdı (@prop:aclo-closed-isomorphic). İyi sıralama teoremini kullandı. Her polinom için bir değişken alan @thm:aclo-existence ispatı Artin'e aittir ve [@lang2002, Kısım V.2] içinde yer alır.
 

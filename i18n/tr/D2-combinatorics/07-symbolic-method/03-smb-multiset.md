@@ -1,7 +1,7 @@
 ---
 title: Çoklu kümeler, kümeler ve devirler
 source: content/D2-combinatorics/07-symbolic-method/03-smb-multiset.md
-source_hash: "6f74b3fb"
+source_hash: "cc7a1d90"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -133,7 +133,7 @@ $$ \operatorname{CYC}(\mathcal{B})(x) = \sum_{k \ge 1} \frac{\varphi(k)}{k} \log
 :::
 
 ::: proof
-$k \ge 1$'i sabitleyin ve $\rho$ dönmesi $(\beta_1, \dots, \beta_k)$ dizisini $(\beta_2, \dots, \beta_k, \beta_1)$ dizisine göndersin. $k$ terimli devirler, dizilerin $\rho$'nun kuvvetleri altındaki sınıflarıdır. Bir $s$ dizisi için, $\rho^j s = s$ olan $j \in \{0, \dots, k-1\}$ kümesi $k$ modülünde toplamaya göre kapalıdır. Dolayısıyla bu küme, en küçük pozitif elemanı $d$'nin katlarının kümesidir ve $d$, $k$'yi böler. O zaman $s, \rho s, \dots, \rho^{d-1} s$ birbirinden farklıdır ve $s$'nin devrinde $d$ dizi vardır ve her biri $k/d$ dönmeyle sabit kalır. Böylece her devir, $\rho^j s = s$ olan tam olarak $k$ tane $(s, j)$ ikilisi verir ve $k$ terimli devirler bu ikililerin $1/k$ katıdır.
+$k \ge 1$'i sabitleyin ve $\rho$ dönmesi $(\beta_1, \dots, \beta_k)$ dizisini $(\beta_2, \dots, \beta_k, \beta_1)$ dizisine göndersin. $k$ terimli devirler, dizilerin $\rho$'nun kuvvetleri altındaki sınıflarıdır. Bir $s$ dizisi için, $\rho^j s = s$ olan $j \in \{0, \dots, k-1\}$ kümesi $k$ modülünde toplamaya göre kapalıdır. $d$, bu kümenin en küçük pozitif elemanı olsun; küme $\{0\}$ ise $d = k$ olsun. O zaman $d$, $k$'yi böler ve küme $d$'nin katlarından oluşur. Dolayısıyla $s, \rho s, \dots, \rho^{d-1} s$ birbirinden farklıdır ve $s$'nin devrinde $d$ dizi vardır ve her biri $k/d$ dönmeyle sabit kalır. Böylece her devir, $\rho^j s = s$ olan tam olarak $k$ tane $(s, j)$ ikilisi verir ve $k$ terimli devirler bu ikililerin $1/k$ katıdır.
 
 İkilileri $j$'ye göre sayın. $g = \gcd(j, k)$ olsun. Bir dizi, indisler $k$ modülünde alınmak üzere, ancak ve ancak her $i$ için $\beta_i = \beta_{i+g}$ ise $\rho^j$ ile sabit kalır, çünkü $j$'nin $k$ modülündeki katları $g$'nin katlarıdır. Böyle bir dizi, $k/g$ kez tekrarlanan $g$ terimli bir bloktur ve serisi $B(x^{k/g})^g$ olur. $\gcd(j, k) = g$ olan $j$'ler, $\gcd(j', k/g) = 1$ olan $g j'$ biçimindedir ve bunlardan $\varphi(k/g)$ tane vardır. $d = k/g$ ile $k$ terimli devirlerin serisi şudur:
 $$ \frac{1}{k} \sum_{d \mid k} \varphi(d) \, B(x^d)^{k/d} . $$

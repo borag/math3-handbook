@@ -1,7 +1,7 @@
 ---
 title: "Seyrek iki parçalı çizgelerin Ramsey sayıları"
 source: content/D4-probabilistic-method/06-dependent-random-choice/04-drch-ramsey.md
-source_hash: "daf07f69"
+source_hash: "2cad0e89"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ $Q_d$ küpü, $n = 2^d$ köşeli ve en büyük derecesi $d$ olan iki parçalı b
 
 $Q_3$ için sınır $3 \cdot 2^9 = 1536$, $Q_4$ için $4 \cdot 2^{11} = 8192$'dir. Temel lemma, $t = 3d/2$ rastgele köşeyle $r(Q_d) \le 2^{3d}$ verir [@foxsudakov2011, Teorem 3.4] ve bu, @exr:drch-cube-basic alıştırmasıdır.
 
-$Q_d$'nin köşe sayısı $2^d$'dir, dolayısıyla $r(Q_d) \ge 2^d$ olur. Burr ve Erdős, bir $c$ sabiti için $r(Q_d) \le c \, 2^d$ olduğu sanısını ortaya koydu ve bu açık bir problemdir. Sonuç $r(Q_d) \le 2^{2d + 3 + \log_2 d}$ verir, dolayısıyla üs, sanıdaki üssün yaklaşık iki katıdır.
+$Q_d$'nin köşe sayısı $2^d$'dir, dolayısıyla $r(Q_d) \ge 2^d$ olur. Burr ve Erdős, bir $c$ sabiti için $r(Q_d) \le c \, 2^d$ olduğu sanısını ortaya koydu. OpenAI'ın 23 Eylül 2026 tarihli bir ön baskısı, bir ispat verdiğini öne sürüyor [@openai2026z]. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz. Sonuç $r(Q_d) \le 2^{2d + 3 + \log_2 d}$ verir, dolayısıyla üs, sanıdaki üssün yaklaşık iki katıdır.
 
 ::: check chk:drch-ramsey
 1. $r(H) \ge \lvert V(H) \rvert$ neden her $H$ çizgesi için geçerlidir?

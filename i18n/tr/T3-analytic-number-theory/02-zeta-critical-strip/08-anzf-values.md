@@ -1,7 +1,7 @@
 ---
 title: "Özel değerler ve işaretler"
 source: content/T3-analytic-number-theory/02-zeta-critical-strip/08-anzf-values.md
-source_hash: "7d36b80b"
+source_hash: "815cceb4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $(0, 1)$ üzerinde zeta fonksiyonu negatiftir. $K = 0$ ve $N = 1$ için @eq:anzf
 $$ \zeta(\sigma) \le \frac{1}{\sigma - 1} + \frac12 + \frac{\sigma}{12} < -1 + \frac12 + \frac1{12} < 0 \qquad (0 < \sigma < 1) . $$ {#eq:anzf-negative}
 Örneğin $\zeta(\frac12) = -1.4603545\ldots$'tir. Demek ki aşikâr olmayan bir sıfır hiçbir zaman gerçek değildir.
 
-Çift tam sayılarda @eq:gz-zeta-even gereğince $\zeta(2k)$, $\pi^{2k}$'nin rasyonel bir katıdır; negatif tam sayılarda değerler rasyoneldir (@prop:gz-zeta-bernoulli). $3, 5, 7, \dots$ tek tam sayılarında böyle bir formül bilinmemektedir. $N = 10$ ve $K = 5$ ile @eq:anzf-zeta-em formülü, $2 \cdot 10^{-14}$'ün altında bir hatayla $\zeta(3) = 1.2020569031596$ verir. Apéry $\zeta(3)$'ün irrasyonel olduğunu ispatladı [@apery1979]. Bunu ispatsız ifade ediyoruz. $\zeta(5)$'in irrasyonel olup olmadığı bilinmemektedir.
+Çift tam sayılarda @eq:gz-zeta-even gereğince $\zeta(2k)$, $\pi^{2k}$'nin rasyonel bir katıdır; negatif tam sayılarda değerler rasyoneldir (@prop:gz-zeta-bernoulli). $3, 5, 7, \dots$ tek tam sayılarında böyle bir formül bilinmemektedir. $N = 10$ ve $K = 5$ ile @eq:anzf-zeta-em formülü, $2 \cdot 10^{-14}$'ün altında bir hatayla $\zeta(3) = 1.2020569031596$ verir. Apéry $\zeta(3)$'ün irrasyonel olduğunu ispatladı [@apery1979]. Bunu ispatsız ifade ediyoruz. $\zeta(5)$'in irrasyonel olduğunun hakem değerlendirmesinden geçmiş bir ispatı Aralık 2026 itibarıyla bilinmemektedir. OpenAI'ın 9 Aralık 2026 tarihli bir ön baskısı, $\pi, \zeta(3), \zeta(5), \zeta(7), \dots$ sayılarının cebirsel bağımsız olduğunu öne sürüyor [@openai2026q] ve bu bölüm onu kullanmaz.
 
 ## 14 yüksekliğinin altında sıfır yoktur
 

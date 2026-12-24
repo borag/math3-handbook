@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N13-harmonic-analysis/03-hilbert-transform/summary.md
-source_hash: "0bf0898e"
+source_hash: "277ebc11"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ reviewed_by: ""
 
 | Sembol | Anlamı | Kısım |
 | --- | --- | --- |
-| $N_p$ | H'nin, üssü p olan uzay üzerindeki normu | @sec:hht-riesz |
+| $N_p$ | $H$'nin, üssü $p$ olan uzay üzerindeki normu | @sec:hht-riesz |
 | $H_\varepsilon f$ | kesilmiş dönüşüm | @sec:hht-truncations |
 | $H^* f$ | maksimal Hilbert dönüşümü | @sec:hht-truncations |
 | $\tilde f$ | periyodik eşlenik fonksiyon | @sec:hht-fourier |

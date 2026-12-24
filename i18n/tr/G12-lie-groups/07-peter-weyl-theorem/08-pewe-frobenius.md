@@ -1,7 +1,7 @@
 ---
 title: "$G/H$ üzerindeki fonksiyonlar"
 source: content/G12-lie-groups/07-peter-weyl-theorem/08-pewe-frobenius.md
-source_hash: "2a792da0"
+source_hash: "0a53843b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ $SU(3)$ altında $L^2(\mathbb{CP}^2)$'nin indirgenemez parçalarının boyutlar�
 
 ## Parçaları hesaplama
 
-$f \in L^2(S^2)$ için @thm:pewe-plancherel teoreminin izdüşümü, küre üzerinde bir integral olur. $v_0 \in V_{2l}$, $SO(2)$'nin sabit bıraktığı bir birim vektör olsun. $f(gh) = f(g)$ olduğunda, $f * \chi_{2l}$'deki $\chi_{2l}(x^{-1}g)$'nin yerine onun $x \to xh$ üzerinden ortalamasını koyabiliriz. $h^{-1}$'in $V_{2l}$ üzerindeki ortalaması $\mathbb{C}v_0$ üzerine izdüşümdür, dolayısıyla bu ortalama $\langle v_0, x^{-1}gv_0 \rangle$'dır. $x^{-1}g$'yi, $z$ ekseni çevresinde bir dönme, $y$ ekseni çevresinde $\beta$ kadar bir dönme ve $z$ ekseni çevresinde bir dönme olarak yazın (@sec:sutw-wigner). Dıştaki dönmeler $v_0$'ı sabit bırakır. Demek ki @prop:sutw-middle gereğince ortalama, $\beta$ $x\mathbf{e}_3$ ile $g\mathbf{e}_3$ arasındaki açı ve $P_l$ Legendre polinomu olmak üzere $P_l(\cos\beta)$'dır. Demek ki $f$'nin $f_l \in \mathcal{H}_l$ parçası şudur:
+$f \in L^2(S^2)$ için @thm:pewe-plancherel teoreminin izdüşümü, küre üzerinde bir integral olur. $v_0 \in V_{2l}$, $SO(2)$'nin sabit bıraktığı bir birim vektör olsun. $f(gh) = f(g)$ olduğundan, $f * \chi_{2l}$'deki $\chi_{2l}(x^{-1}g)$'nin yerine onun $x \to xh$ üzerinden ortalamasını koyabiliriz. $h^{-1}$'in $V_{2l}$ üzerindeki ortalaması $\mathbb{C}v_0$ üzerine izdüşümdür, dolayısıyla bu ortalama $\langle v_0, x^{-1}gv_0 \rangle$'dır. $x^{-1}g$'yi, $z$ ekseni çevresinde bir dönme, $y$ ekseni çevresinde $\beta$ kadar bir dönme ve $z$ ekseni çevresinde bir dönme olarak yazın (@sec:sutw-wigner). Dıştaki dönmeler $v_0$'ı sabit bırakır. Demek ki @prop:sutw-middle gereğince ortalama, $\beta$ $x\mathbf{e}_3$ ile $g\mathbf{e}_3$ arasındaki açı ve $P_l$ Legendre polinomu olmak üzere $P_l(\cos\beta)$'dır. Demek ki $f$'nin $f_l \in \mathcal{H}_l$ parçası şudur:
 $$ f_l(p) = (2l + 1)\int_{S^2} f(q)\,P_l(\langle p, q \rangle) \, d\sigma(q) , $$ {#eq:pewe-sphere-part}
 burada $\sigma$, $4\pi$'ye bölünmüş alandır.
 

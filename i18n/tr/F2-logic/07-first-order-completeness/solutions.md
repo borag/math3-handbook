@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F2-logic/07-first-order-completeness/solutions.md
-source_hash: "f0d14da8"
+source_hash: "71870826"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ $\Gamma$ ya da $\varphi$ içinde serbest olan her $x$ değişkeni için yeni bir
 :::
 
 ::: solution exr:henk-henkin
-Her adım en çok iki cümle ekler, bu yüzden $T_n$ sonlu sayıda $d_k$ kullanır. $\varphi$ formülü de sonludur, bu yüzden kullanılmamış bir $d_k$ vardır. $T_n \cup \{\exists x \, \varphi\}$ tutarlıysa, @lem:henk-one-witness gereğince $T_n \cup \{\exists x \, \varphi, \exists x \, \varphi \to \varphi[d/x]\}$ de tutarlıdır ve bu küme $\varphi[d/x]$ türetir. Böylece $T_{n + 1}$ tutarlıdır. Birleşim, @thm:psc-lindenbaum teoremindeki gibi tutarlı ve maksimaldir. Bu bir Henkin teorisidir: bir $\exists x \, \varphi$ cümlesi bir $\sigma_n$'dir. Eklendiyse $\varphi[d/x]$ de onunla birlikte eklenmiştir. Eklenmediyse $\neg \exists x \, \varphi \in T^{*}$ olur ve o zaman $T^{*} \vdash \exists x \, \varphi \to \varphi[d_0/x]$. Bu çeşitte tanıklar önceden cümlelere bağlanmaz ve dil, kurulum başlamadan önce sabitlenir.
+Her adım en çok iki cümle ekler, bu yüzden $T_n$ sonlu sayıda $d_k$ kullanır. $\varphi$ formülü de sonludur, bu yüzden kullanılmamış bir $d_k$ vardır. $T_n \cup \{\exists x \, \varphi\}$ tutarlıysa, @lem:henk-one-witness gereğince $T_n \cup \{\exists x \, \varphi, \exists x \, \varphi \to \varphi[d_k/x]\}$ de tutarlıdır ve bu küme $\varphi[d_k/x]$ türetir. Böylece $T_{n + 1}$ tutarlıdır. Birleşim, @thm:psc-lindenbaum teoremindeki gibi tutarlı ve maksimaldir. Bu bir Henkin teorisidir: bir $\exists x \, \varphi$ cümlesi bir $\sigma_n$'dir. Eklendiyse bir $d_k$ için $\varphi[d_k/x]$ de onunla birlikte eklenmiştir. Eklenmediyse $\neg \exists x \, \varphi \in T^{*}$ olur ve o zaman $T^{*} \vdash \exists x \, \varphi \to \varphi[d_0/x]$. Bu çeşitte tanıklar önceden cümlelere bağlanmaz ve dil, kurulum başlamadan önce sabitlenir.
 :::
 
 ::: solution exr:henk-godel

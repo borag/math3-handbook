@@ -1,7 +1,7 @@
 ---
 title: "Kaç cisim vardır?"
 source: content/T5-local-fields/08-different-discriminant/08-ldif-finite.md
-source_hash: "1bb44680"
+source_hash: "a26f0f1e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $2$ ve $3$'ün dışında dallanmayan $7$ kuadratik ve $9$ kübik cisim, $\log\l
 
 Bir kübik cisim için yerel yöntem, bir program için yeterince kısadır. $h(x)$, katsayıları tam sayı, derecesi $3$ ve diskriminantı $D$ olan monik indirgenemez bir polinom olsun. @thm:nrmd-index gereğince $p$'nin $D$'deki ve $d_E$'deki üsleri bir çift sayı kadar farklıdır. Demek ki yalnızca $p^2 \mid D$ olan asallar ilginçtir.
 
-$h(x)$'in $\mathbb{Z}_p$'de bir $c$ kökü varsa $h(x) = (x - c)q(x)$ ve $D = \operatorname{disc}(q) \cdot q(c)^2$'dir. Demek ki $q(x)$ kuadratik çarpanı $\sqrt D$'nin cebirine aittir ve üs yalnızca $D$'nin kareler modülündeki sınıfına bağlıdır.
+$h(x)$'in $\mathbb{Z}_p$'de bir $c$ kökü varsa $h(x) = (x - c)q(x)$ ve $D = \operatorname{disc}(q) \cdot q(c)^2$'dir. Demek ki $\mathbb{Q}_p[x]/(q) \cong \mathbb{Q}_p[x]/(x^2 - D)$'dir; bu, $\sqrt D$'nin cebiridir ve üs yalnızca $D$'nin kareler modülündeki sınıfına bağlıdır.
 
 ::: algorithm alg:ldif-discriminant (Bir kübik cismin diskriminantı)
 Girdi: $\mathbb{Q}$ üzerinde indirgenemez olan $h(x) = x^3 + bx^2 + cx + d$'nin katsayıları. Çıktı: bir kökün $E$ cismi için $d_E$.

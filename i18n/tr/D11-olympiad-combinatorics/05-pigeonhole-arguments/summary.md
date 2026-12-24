@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D11-olympiad-combinatorics/05-pigeonhole-arguments/summary.md
-source_hash: "c020cead"
+source_hash: "13692a62"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,4 +19,4 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $R_r(3)$ | K_n'nin ayrıtlarının $r$ renkle her boyanışında üç ayrıtı tek renkli bir üçgenin bulunduğu en küçük n | @sec:php-schur |
+| $R_r(3)$ | $K_n$'nin ayrıtlarının $r$ renkle her boyanışında üç ayrıtı tek renkli bir üçgenin bulunduğu en küçük $n$ | @sec:php-schur |

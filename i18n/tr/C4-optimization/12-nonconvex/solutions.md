@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/C4-optimization/12-nonconvex/solutions.md
-source_hash: "7f4c1eaa"
+source_hash: "3322867e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Dolayısıyla $\frac12 f'(x)^2 \ge \frac12 (x/2)^2 = x^2/8 \ge f(x)/32$ ve $f_{\
 ::: solution exr:ncvx-factorization
 1. $\nabla f = 2(uv - 1)(v, u)$'dur. $uv = 1$ olduğunda ya da $u = v = 0$ olduğunda sıfırdır. Hiperbolün noktalarında $f = 0$'dır ve bunlar global minimum noktalarıdır. Orijinde $f = 1$'dir, küçük $s \ne 0$ için ise $f(s, s) = (s^2 - 1)^2 < 1$'dir, dolayısıyla orijin yerel minimum noktası değildir. Demek ki her yerel minimum noktası globaldir.
 2. İkinci türevler $f_{uu} = 2v^2$, $f_{vv} = 2u^2$ ve $f_{uv} = 4uv - 2$'dir. $uv = 1$ üzerinde Hesse matrisinin satırları $(2v^2, 2)$ ve $(2, 2u^2)$'dir; bu, rankı $1$ olan $2 (v, u)(v, u)^{\mathsf T}$ matrisidir. Tekildir, çünkü $f$ hiperbol boyunca sabittir: $(u e^s, v e^{-s})$ eğrisinin teğeti $(u, -v)$'dir ve Hesse matrisi onu $2(v, u)(vu - uv) = 0$'a götürür. Orijinde Hesse matrisinin satırları, metindeki gibi, $(0, -2)$ ve $(-2, 0)$'dır.
-3. $(s, -s)$'de $uv - 1 = -(s^2 + 1)$ ve $\nabla f = 2(s^2 + 1)(s, -s)$'dir. Dolayısıyla adım, yine doğrunun üzerinde olan $(s, -s)(1 - 2t(1 + s^2))$ noktasını, $s^+ = s (1 - 2t(1 + s^2))$ ile verir. $0 < t < 1/(1 + s_0^2)$ ise çarpan $s_0$'da $(-1, 1)$ içindedir. O zaman $\lvert s_1 \rvert < \lvert s_0 \rvert$ olur, koşul $s_1$'de yeniden sağlanır ve çarpan en çok $c = \max(\lvert 1 - 2t(1 + s_0^2) \rvert, \lvert 1 - 2t \rvert) < 1$ kalır. Dolayısıyla $s_k \to 0$ geometrik olarak gerçekleşir. $s_0 \ne 0$ ve $t = 1/(1 + s_0^2)$ ise çarpan $-1$'dir ve yinelemeler $(s_0, -s_0)$ ile $(-s_0, s_0)$ arasında gidip gelir. $t > 1/(1 + s_0^2)$ ise çarpan $-1$'in altındadır, $\lvert s \rvert$ büyür, çarpan $0$'dan daha da uzaklaşır ve yinelemeler ıraksar.
+3. $(s, -s)$'de $uv - 1 = -(s^2 + 1)$ ve $\nabla f = 2(s^2 + 1)(s, -s)$'dir. Dolayısıyla adım, yine doğrunun üzerinde olan $(s, -s)(1 - 2t(1 + s^2))$ noktasını, $s^+ = s (1 - 2t(1 + s^2))$ ile verir. $0 < t < 1/(1 + s_0^2)$ ise çarpan $s_0$'da $(-1, 1)$ içindedir. O zaman $\lvert s_1 \rvert \le \lvert s_0 \rvert$ olur, koşul $s_1$'de yeniden sağlanır ve çarpanın mutlak değeri en çok $c = \max(\lvert 1 - 2t(1 + s_0^2) \rvert, \lvert 1 - 2t \rvert) < 1$ kalır. Dolayısıyla $s_k \to 0$ geometrik olarak gerçekleşir. $s_0 \ne 0$ ve $t = 1/(1 + s_0^2)$ ise çarpan $-1$'dir ve yinelemeler $(s_0, -s_0)$ ile $(-s_0, s_0)$ arasında gidip gelir. $s_0 \ne 0$ ve $t > 1/(1 + s_0^2)$ ise çarpan $-1$'in altındadır, $\lvert s \rvert$ büyür, çarpan $0$'dan daha da uzaklaşır ve yinelemeler ıraksar. $s_0 = 0$ ise yinelemeler her $t$ için orijinde kalır.
 4. $(cu)(v/c) = uv$'dir. $r = 1$ ile $G$ matrisi $c$ sayısıdır ve $V G^{-\mathsf T} = v/c$'dir.
 :::
 

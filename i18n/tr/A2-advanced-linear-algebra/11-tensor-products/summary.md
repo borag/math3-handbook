@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A2-advanced-linear-algebra/11-tensor-products/summary.md
-source_hash: "e70b26ce"
+source_hash: "ce65db67"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ reviewed_by: ""
 - $\alpha \otimes v \mapsto \alpha(v)$ tensör daralması, taban kullanmadan izi verir (@def:tp-contraction, @prop:tp-trace-contraction); dönüşümlerin bileşkesi de bir daralmadır.
 - $V_{\mathbb{C}} = \mathbb{C} \otimes_{\mathbb{R}} V$ karmaşıklaştırması, $V$ ile aynı boyuta sahip karmaşık bir uzaydır ve $T_{\mathbb{C}} = \mathrm{id} \otimes T$ dönüşümünün matrisi $T$'nin matrisiyle aynıdır (@def:tp-complexification, @prop:tp-complex-basis). $a + ib$ gerçek olmayan özdeğerine ait bir $x + iy$ özvektörü, $T$'nin $\begin{bmatrix} a & b \\ -b & a \end{bmatrix}$ ile etki ettiği bir gerçek düzlem verir (@prop:tp-real-plane).
 - Bir çift doğrusal dönüşüm $U^{*} \otimes V^{*} \otimes W$ içinde bir tensördür ve rankı, bir çift doğrusal algoritmanın gerektirdiği en az çarpım sayısıdır (@eq:tp-bilinear-algorithm). Strassen'in yedi çarpımı, $2 \times 2$ matris çarpımının $\langle 2, 2, 2 \rangle$ tensörünün rankının en çok 7 olduğunu gösterir (@prop:tp-strassen); Winograd bunun tam olarak 7 olduğunu ispatladı.
-- Bloklara uygulanan Strassen özdeşliği, $n \times n$ matrisleri $O(n^{\log_2 7})$ işlemle çarpar (@alg:tp-strassen). $\langle m, m, m \rangle$ tensörünün rankı için bulunan her sınır, $\omega$ üssünü de sınırlar (@def:tp-omega, @thm:tp-rank-omega). Bugün bilinen en iyi sınırlar $2 \le \omega < 2.3716$'dır.
+- Bloklara uygulanan Strassen özdeşliği, $n \times n$ matrisleri $O(n^{\log_2 7})$ işlemle çarpar (@alg:tp-strassen). $\langle m, m, m \rangle$ tensörünün rankı için bulunan her sınır, $\omega$ üssünü de sınırlar (@def:tp-omega, @thm:tp-rank-omega). @fig:tp-omega-bounds içindeki en iyi sınırlar $2 \le \omega < 2.3714$'tür.
 
 ## Semboller
 

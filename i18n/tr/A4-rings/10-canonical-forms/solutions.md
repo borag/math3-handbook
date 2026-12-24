@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/A4-rings/10-canonical-forms/solutions.md
-source_hash: "ce7bea7e"
+source_hash: "fc1fabd2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -166,6 +166,6 @@ Böylece $q^3 + q^2 + q$ sınıf vardır. $\mathrm{GL}_3$ için kökü $0$ olan 
 1. $A$ için paket $x - 2$ ve $x^3 - 3x^2 + 4 = (x - 2)^2(x + 1)$ verir ve
 $$ R(A) = (2) \oplus \begin{pmatrix} 0 & 0 & -4 \\ 1 & 0 & 0 \\ 0 & 1 & 3 \end{pmatrix} . $$
 Simetrik $A + A^{\mathsf T}$ matrisinin tek değişmez çarpanı $x^4 - 10x^3 + 3x^2 + 92x - 32 = (x - 4)(x^3 - 6x^2 - 21x + 8)$'dir, bu yüzden rasyonel biçimi, bu polinomun son sütunu $(32, -92, -3, 10)$ olan eşlik matrisidir.
-2. `Jordan`, her $S$ için $J_3(1)$, $J_2(1)$ ve $J_1(-2)$ bloklarını verir ve bunların $\mathbb{Q}^5$'i doldurduğunu bildirir. Paketin testleri bunu $300$ rastgele durum için yapar.
+2. `Jordan`, her $S$ için $J_3(1)$, $J_2(1)$ ve $J_1(-2)$ bloklarını verir ve bunların $\mathbb{Q}^6$'yı doldurduğunu bildirir. Paketin testleri bunu $300$ rastgele durum için yapar.
 3. $2 \times 10^4$ örneklemli bir çalıştırma, yaklaşık $\%99.5$ devirli matris ve yaklaşık $\%13$ oranında $\chi_A$'sı doğrusal çarpanlara ayrılan matris verdi. Bir matrisin devirli olmaması için $\chi_A$'nın katlı bir kökü olması ve matrisin ayrıca özel bir yapıda olması gerekir, bu yüzden bu durum nadirdir. Rastgele bir kübik $\chi_A$'nın üç rasyonel kökü nadiren olur.
 :::

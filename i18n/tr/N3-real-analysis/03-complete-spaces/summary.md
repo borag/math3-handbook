@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N3-real-analysis/03-complete-spaces/summary.md
-source_hash: "8480cf1f"
+source_hash: "91376b41"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\widehat{X}$ | X metrik uzayının tamlaması, X'in yoğun olarak yer aldığı tam bir uzay | @sec:cmpl-completion |
-| $[x_n]$ | x_n Cauchy dizisinin sınıfı, ona uzaklığı 0'a yakınsayan diziler | @sec:cmpl-completion |
-| $\mathbb{Q}_p$ | p-adik sayıların cismi, Q'nun p-adik uzaklık için tamlaması | @sec:cmpl-reals-padics |
-| $\mathbb{Z}_p$ | p-adik tam sayıların halkası, Q_p'nin kapalı birim yuvarı | @sec:cmpl-reals-padics |
+| $\widehat{X}$ | $X$ metrik uzayının tamlaması, $X$'in yoğun olarak yer aldığı tam bir uzay | @sec:cmpl-completion |
+| $[x_n]$ | $(x_n)$ Cauchy dizisinin sınıfı, ona uzaklığı 0'a yakınsayan diziler | @sec:cmpl-completion |
+| $\mathbb{Q}_p$ | $p$-adik sayıların cismi, $\mathbb{Q}$'nun $p$-adik uzaklık için tamlaması | @sec:cmpl-reals-padics |
+| $\mathbb{Z}_p$ | $p$-adik tam sayıların halkası, $\mathbb{Q}_p$'nin kapalı birim yuvarı | @sec:cmpl-reals-padics |

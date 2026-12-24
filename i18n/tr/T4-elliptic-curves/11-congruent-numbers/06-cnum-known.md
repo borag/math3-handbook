@@ -1,7 +1,7 @@
 ---
 title: "Neler biliniyor"
 source: content/T4-elliptic-curves/11-congruent-numbers/06-cnum-known.md
-source_hash: "e306512b"
+source_hash: "48fe320e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -63,9 +63,11 @@ Bu, [@tian2014, Teorem 1.1] sonucudur. $k = 0$ durumu @prop:cnum-heegner önerme
 
 ## Kongrüent olmayan sayılar
 
-$n \equiv 1, 2, 3 \pmod 8$ için kök numarası $+1$'dir ve Ш sonluysa rank çifttir. O zaman $n$ ancak ve ancak rank en az 2 ise kongrüenttir. Birch ve Swinnerton-Dyer sanısı, @thm:cnum-tunnell ile birlikte, bu $n$'lerin çoğunun kongrüent olmadığını öngörür. İspatlanmış olan daha zayıftır.
+$n \equiv 1, 2, 3 \pmod 8$ için kök numarası $+1$'dir ve Ш sonluysa rank çifttir. O zaman $n$ ancak ve ancak rank en az 2 ise kongrüenttir. Goldfeld sanısı, karesiz $n \equiv 1, 2, 3 \pmod 8$ sayıları arasında yoğunluğu 1 olan bir küme için $L(E_n, 1) \neq 0$ olduğunu öngörür. O zaman Coates ve Wiles teoremi gereğince rank 0'dır, dolayısıyla bu $n$'ler kongrüent değildir. Smith, kongrüent sayılar hakkındaki ifadeyi doğrudan ispatladı. Yoğunluğu 1 olan bir küme için, 2'nin kuvvetlerine ait Selmer grupları rankı 0 olmaya zorlar [@smith2026, Teorem 1.2; @burungaletian2026, Teorem 3.3]. İspatı ikinci bir makalede tamamlanır [@smith2026b]. Burungale ve Tian 2026'da, Smith'in teoreminden yola çıkarak, yoğunluğu 1 olan bir küme için $L(E_n, 1) \neq 0$ olduğunu ispatladı [@burungaletian2026, Teorem 1.2]. Yoğunluğu 1 olan bir küme sonsuz sayıda $n$'yi dışarıda bırakabilir, dolayısıyla bu teoremler verilen bir $n$ için karar vermez.
 
-Heath-Brown, Bölüm 5'teki $s$ Selmer rankını karesiz $n$'ler üzerinden ortalama olarak inceledi [@heathbrown1993; @heathbrown1994]. $n \equiv 1 \pmod 8$ olan karesiz $n \leq X$ sayıları üzerinden $2^s$ ortalamasının, $X$ büyürken 3'e yakınsadığını, $n \equiv 3 \pmod 8$ için de aynısının geçerli olduğunu ispatladı. Bunu kaynaktan alıyoruz.
+OpenAI'ın 7 Ekim 2026 tarihli bir ön baskısı, $\mathbb{Q}$ üzerindeki her eliptik eğri için, analitik rankın 0 ve 1 olduğu durumların her birinin, eğrinin kuadratik burguları arasında $\frac12$ yoğunluğuna sahip olduğunu öne sürüyor [@openai2026p]. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz.
+
+Daha eski ve daha zayıf bir sonucun, bir ortalamadan çıkan kısa bir ispatı vardır. Heath-Brown, Bölüm 5'teki $s$ Selmer rankını karesiz $n$'ler üzerinden ortalama olarak inceledi [@heathbrown1993; @heathbrown1994]. $n \equiv 1 \pmod 8$ olan karesiz $n \leq X$ sayıları üzerinden $2^s$ ortalamasının, $X$ büyürken 3'e yakınsadığını, $n \equiv 3 \pmod 8$ için de aynısının geçerli olduğunu ispatladı. Bunu kaynaktan alıyoruz.
 
 ::: proposition prop:cnum-third (Üçte biri kongrüent değildir)
 $\varepsilon > 0$ olsun. Yeterince büyük her $X$ için, $n \equiv 1 \pmod 8$ olan karesiz $n \leq X$ tek sayılarının en az $1/3 - \varepsilon$ oranındaki kısmı kongrüent değildir. Aynısı $n \equiv 3 \pmod 8$ için de geçerlidir.
@@ -79,7 +81,7 @@ $\varepsilon > 0$ olsun. Yeterince büyük her $X$ için, $n \equiv 1 \pmod 8$ o
 
 | $n \bmod 8$ | Kök numarası | İspatlanan | Öngörülen |
 | --- | --- | --- | --- |
-| 1, 2, 3 | $+1$ | Tunnell ölçütü sağlanmıyorsa kongrüent değil (@thm:cnum-tunnell); bir nokta bulunduğunda kongrüent | ancak ve ancak ölçüt sağlanıyorsa kongrüent |
+| 1, 2, 3 | $+1$ | yoğunluğu 1 olan bir $n$ kümesi için kongrüent değil; Tunnell ölçütü sağlanmıyorsa kongrüent değil (@thm:cnum-tunnell); bir nokta bulunduğunda kongrüent | ancak ve ancak ölçüt sağlanıyorsa kongrüent |
 | 5, 6, 7 | $-1$ | $p$ ve $2p$ için (@prop:cnum-heegner) ve Tian'ın aileleri için (@prop:cnum-tian) kongrüent; bir nokta bulunduğunda kongrüent | her zaman kongrüent |
 
 @fig:cnum-history bu bölümün sonuçlarını sıraya koyar.

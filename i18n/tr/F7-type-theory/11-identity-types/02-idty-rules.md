@@ -1,7 +1,7 @@
 ---
 title: "Özdeşlik tipi"
 source: content/F7-type-theory/11-identity-types/02-idty-rules.md
-source_hash: "5fc6401f"
+source_hash: "be4faca2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Lean'in `Eq.rec` terimi tabanlı biçimdir ve motifi herhangi bir $\mathrm{Sort}
 
 Bölüm 9'daki çekirdek, yukarıdaki `Id` bildirimini zaten kabul eder. Özyineleyicisi `Id.rec.{1}`, `Type` içine giden motifli tabanlı yol tümevarımıdır ve bu bölümdeki yollar üzerindeki bütün işlemler onun üstüne kurulan tanımlardır.
 
-::: algorithm alg:idty-j (Çekirdekte özdeşlik tipi ve J)
+::: algorithm alg:idty-j (Çekirdekte özdeşlik tipi ve J) {lean="none: the kernel of Chapter 9 has no inductive declarations, so Id and its recursor cannot be checked by it"}
 Girdi: `Nat` ve `Bool` içeren @alg:cic-kernel ortamı. Çıktı: `Id`, özyineleyicisi ve `J` tanımı eklenmiş ortam; her biri denetlenmiştir.
 
 1. `Id` bildirimini ekleyin. Çekirdek @def:cic-inductive içindeki beş koşulu denetler ve tip oluşturucuyu, `Id.refl` kurucusunu ve `Id.rec.{u}` özyineleyicisini oluşturur.

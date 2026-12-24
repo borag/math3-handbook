@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/T5-local-fields/12-hasse-minkowski/summary.md
-source_hash: "9849ec7d"
+source_hash: "5103a1e5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Bu bölümde $v$ bir asal ya da $\infty$'dur ve $Q$, $\mathbb{Q}$ üzerinde bir 
 | --- | --- | --- | --- |
 | rank $2$ | işaretler farklı | $2$ ve bir katsayıyı bölen bütün asallar | $-d(Q)$ bir kare olmalıdır |
 | rank $3$ | işaretler farklı | $2$ ve bir katsayıyı bölen bütün asallar | bir yer serbesttir |
-| rank $4$ | işaretler farklı | $2$ ve bir katsayıyı bölen bütün asallar | sıfır yalnızca $d(Q)$'nun bir kare olduğu yerde eksiktir |
+| rank $4$ | işaretler farklı | $2$ ve bir katsayıyı bölen bütün asallar | sıfır yalnızca $d(Q)$'nun bir kare olduğu yerde eksik olabilir |
 | rank $5$ ya da daha büyük | işaretler farklı | hiçbiri | Meyer teoremi |
 
 ## “Bütün yerlerde” neyi belirler?

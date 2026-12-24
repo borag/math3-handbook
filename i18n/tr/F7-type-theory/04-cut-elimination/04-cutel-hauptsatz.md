@@ -1,20 +1,20 @@
 ---
 title: Kesme elemesi
 source: content/F7-type-theory/04-cut-elimination/04-cutel-hauptsatz.md
-source_hash: "b3d05099"
+source_hash: "e5eace6a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Bu kısım, Gentzen'in [@gentzen1935] makalesindeki ana teorem olan Hauptsatz'ı ispatlar. İspat, kesmeleri teker teker çıkaran bir programdır ve maliyeti gösterir: bir türetim üstel olarak büyüyebilir.
 
-::: theorem thm:cutel-hauptsatz (Hauptsatz, Gentzen)
+::: theorem thm:cutel-hauptsatz (Hauptsatz, Gentzen) {lean="none: the proof of cut elimination by induction on the cut formula and the heights is long"}
 Bir sekuent LJ + Cut sisteminde türetilebiliyorsa, LJ'de de türetilebilir.
 :::
 
 Bu teoreme **kesme elemesi** (cut elimination) denir. Teoremin kalbi, öncüllerinde kesme bulunmayan tek bir kesme hakkındaki bir lemmadır. Bir $D$ formülünü bağlaç sayısı $|D|$ ile, bir $d$ türetimini ise yüksekliği $h(d)$ ile ölçeriz (@def:cutel-height).
 
-::: lemma lem:cutel-cut (Tek kesme)
+::: lemma lem:cutel-cut (Tek kesme) {lean="none: the proof that removes one cut by induction on the cut formula and the heights is long"}
 $d_1$, LJ'de $\Gamma \Rightarrow D$ sekuentini ve $d_2$, LJ'de $\Gamma, D \Rightarrow C$ sekuentini türetiyorsa, $\Gamma \Rightarrow C$ sekuenti LJ'de türetilebilir.
 :::
 
@@ -122,7 +122,7 @@ func elim(d1, d2 *Deriv, steps *int) *Deriv {
 }
 ```
 
-::: algorithm alg:cutel-eliminate (Kesmeleri çıkarın)
+::: algorithm alg:cutel-eliminate (Kesmeleri çıkarın) {lean="none: the algorithm needs the removal of one cut, lem:cutel-cut, which is not yet in Lean"}
 Girdi: LJ + Cut sisteminde bir $d$ türetimi. Çıktı: aynı son sekuentin LJ'de bir türetimi ve her kesmenin kaydı.
 
 1. $d$'nin son kuralının her öncülünün türetimini bu algoritmanın verdiği sonuçla değiştirin, böylece öncüllerde kesme kalmasın.
@@ -176,7 +176,7 @@ formüllerini içeren çoklu küme olsun. Tüm atomlar birbirinden farklıdır. 
 $$ \dfrac{L_1 \qquad \dfrac{L_2 \qquad \dfrac{\vdots}{\Gamma_n, q_1, q_2 \Rightarrow q_n}}{\Gamma_n, q_1 \Rightarrow q_n}\ \mathrm{Cut}}{\Gamma_n \Rightarrow q_n}\ \mathrm{Cut} $$
 Burada $L_i$, $\Gamma_n, q_1, \ldots, q_{i-1} \Rightarrow q_i$ sekuentini türetir. Bunu $a_i \vee b_i$ üzerinde $\mathrm{L}{\vee}$ ile yapar. $a_i$ dalında $q_{i-1} \to a_i \to q_i$ ve $a_i \to q_i$ üzerinde $\mathrm{L}{\to}$ kullanır ve üç aksiyomun üstüne oturur. $b_i$ dalı da aynıdır. Sağ sütunun tepesi, $\Gamma_n, q_1, \ldots, q_n \Rightarrow q_n$ aksiyomudur.
 
-::: proposition prop:cutel-growth (Kesme elemesinin büyümesi)
+::: proposition prop:cutel-growth (Kesme elemesinin büyümesi) {lean="none: the count of the rules that the algorithm makes needs the cut elimination algorithm, which is not yet in Lean"}
 $D_n$ türetiminde $n$ kesme ve $12n + 1$ kural vardır. @alg:cutel-eliminate algoritmasının ondan yaptığı kesmesiz türetimde $10 \cdot 2^n - 9$ kural vardır.
 :::
 

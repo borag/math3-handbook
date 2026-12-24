@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/A7-commutative-algebra/02-localization/solutions.md
-source_hash: "b06a195d"
+source_hash: "177de722"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ Tersine, $S^{-1}A$'nın bir $\mathfrak{q}$ asalı için $\iota^{-1}(\mathfrak{q}
 :::
 
 ::: solution exr:lclz-fitting-generators
-$A^k \xrightarrow{P} A^n \to M \to 0$ tam olsun. Yerelleştirme tamdır (A6, @prop:injf-localization-exact), dolayısıyla $P$, $M_{\mathfrak{p}}$'yi $A_{\mathfrak{p}}$ üzerinde, $n$ görüntüye göre sunar. A6, @lem:talg-fitting-matrix gereğince $j < n$ için $\operatorname{Fitt}_j(M_{\mathfrak{p}}) = I_{n - j}(P)A_{\mathfrak{p}} = \operatorname{Fitt}_j(M)A_{\mathfrak{p}}$'dir ve $j \ge n$ için her ikisi de bütün halkadır. @lem:lclz-ideals gereğince ancak ve ancak $\operatorname{Fitt}_j(M) \not\subseteq \mathfrak{p}$ ise $\operatorname{Fitt}_j(M)A_{\mathfrak{p}} = A_{\mathfrak{p}}$'dir.
+$m_1, \dots, m_n$ elemanları $M$'yi üretsin ve $K \subseteq A^n$ bunların bağıntılarının modülü olsun. Yerelleştirme tamdır (A6, @prop:injf-localization-exact), dolayısıyla $m_i$'lerin $M_{\mathfrak{p}}$ içindeki görüntülerinin bağıntıları $K_{\mathfrak{p}}$'yi oluşturur. $K_{\mathfrak{p}}$ içindeki her sütun, $K$ içindeki bir sütunun görüntüsünün tersinir bir $1/s$ elemanıyla çarpımıdır. Demek ki sütunları $K_{\mathfrak{p}}$ içinde olan matrislerin minörleri ile sütunları $K$ içinde olan matrislerin minörlerinin görüntüleri aynı ideali üretir. A6, @def:talg-fitting-ideal gereğince $j < n$ için $\operatorname{Fitt}_j(M_{\mathfrak{p}}) = \operatorname{Fitt}_j(M)A_{\mathfrak{p}}$'dir ve $j \ge n$ için her ikisi de bütün halkadır. @lem:lclz-ideals gereğince ancak ve ancak $\operatorname{Fitt}_j(M) \not\subseteq \mathfrak{p}$ ise $\operatorname{Fitt}_j(M)A_{\mathfrak{p}} = A_{\mathfrak{p}}$'dir.
 
 Dolayısıyla, maksimal ideali $\mathfrak{m}$ olan bir $R$ yerel halkası ve $d = \dim M/\mathfrak{m}M$ için, ancak ve ancak $j \ge d$ ise $\operatorname{Fitt}_j(M) = R$ olduğunu göstermek yeterlidir. A6, @prop:jrad-minimal-generators gereğince $M$'nin, görüntüleri $M/\mathfrak{m}M$'nin bir tabanını oluşturan bir $m_1, \dots, m_d$ üreteç kümesi vardır. Bir $\sum r_i m_i = 0$ bağıntısı, bu taban elemanları arasında bir bağıntıya indirgenir, dolayısıyla her $r_i \in \mathfrak{m}$'dir. O zaman bir bağıntı matrisinin her minörü $\mathfrak{m}$'nin içindedir ve $j < d$ için $\operatorname{Fitt}_j(M) \subseteq \mathfrak{m}$'dir. $j \ge d$ için @def:talg-fitting-ideal gereğince $\operatorname{Fitt}_j(M) = R$'dir. Bu idealler üreteçlere bağlı değildir (A6, @thm:talg-fitting-invariant). Son olarak, yine A6, @prop:jrad-minimal-generators gereğince $M$, ancak ve ancak $j \ge d$ ise $j$ elemanla üretilir.
 :::

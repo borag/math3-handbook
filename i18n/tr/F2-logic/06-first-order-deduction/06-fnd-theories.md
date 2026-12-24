@@ -1,7 +1,7 @@
 ---
 title: Teoriler ve tutarlılık
 source: content/F2-logic/06-first-order-deduction/06-fnd-theories.md
-source_hash: "69b8de7a"
+source_hash: "4d8a1592"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Bu, @sec:fnd-equality kısmında birinci mertebeden türetimlere taşınan @prop
 ::: lean thm:fnd-deduction
 :::
 
-Bu hesapta ispat yalnızca cümleler için değil, her $\sigma$ formülü için çalışır. Serbest $x$ değişkenli bir varsayım, $x$'in tek bir değeri hakkında bir ifade olarak kalır, çünkü özdeğişken koşulu, onun üstünde $x$ üzerinden ${\forall}\mathrm{I}$ uygulanmasını engeller. Bazı metinler serbest değişkenli bir aksiyomu, @def:fol-model tanımından sonraki açıklamadaki gibi, evrensel kapanışı olarak okur ve bir türetimin her durumda $\varphi$ formülünden $\forall x \, \varphi$ formülünü çıkarmasına izin verir. @exr:fnd-hilbert alıştırmasındaki genelleme kurallı Hilbert sistemleri bu türdendir. O zaman $P(x)$, $\forall x \, P(x)$ formülünü “türetir” ama $P(x) \to \forall x \, P(x)$ geçerli değildir ve çıkarım teoremi $P(x)$ varsayımı için bozulur (@exr:fnd-deduction-free). Aksiyomlar cümle olunca iki okuma örtüşür ve teorilerin cümle kümeleri olmasının nedeni budur.
+Bu hesapta ispat yalnızca cümleler için değil, her $\sigma$ formülü için çalışır. Serbest $x$ değişkenli bir varsayım, $x$'in tek bir değeri hakkında bir ifade olarak kalır, çünkü özdeğişken koşulu, onun altında $x$ üzerinden ${\forall}\mathrm{I}$ uygulanmasını engeller. Bazı metinler serbest değişkenli bir aksiyomu, @def:fol-model tanımından sonraki açıklamadaki gibi, evrensel kapanışı olarak okur ve bir türetimin her durumda $\varphi$ formülünden $\forall x \, \varphi$ formülünü çıkarmasına izin verir. @exr:fnd-hilbert alıştırmasındaki genelleme kurallı Hilbert sistemleri bu türdendir. O zaman $P(x)$, $\forall x \, P(x)$ formülünü “türetir” ama $P(x) \to \forall x \, P(x)$ geçerli değildir ve çıkarım teoremi $P(x)$ varsayımı için bozulur (@exr:fnd-deduction-free). Aksiyomlar cümle olunca iki okuma örtüşür ve teorilerin cümle kümeleri olmasının nedeni budur.
 
 ::: check chk:fnd-theories
 1. $\{\forall x \, P(x), \exists x \, \neg P(x)\}$ teorisinin, $\bot$ sonucunu veren bir türetimle tutarsız olduğunu gösterin.

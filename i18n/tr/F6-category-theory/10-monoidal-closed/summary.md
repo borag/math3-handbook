@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/F6-category-theory/10-monoidal-closed/summary.md
-source_hash: "fec36345"
+source_hash: "31f70440"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,6 @@ reviewed_by: ""
 | $\lambda_{A}$ | monoidal bir kategorinin $I \otimes A$'dan $A$'ya giden sol birimleyicisi | @sec:mcc-monoidal |
 | $\rho_{A}$ | monoidal bir kategorinin $A \otimes I$'dan $A$'ya giden sağ birimleyicisi | @sec:mcc-monoidal |
 | $\sigma_{A, B}$ | örgülü bir monoidal kategorinin $A \otimes B$'den $B \otimes A$'ya giden örgüsü | @sec:mcc-braided |
-| $[A, B]$ | kapalı bir monoidal kategorinin A ve B nesnelerinin iç hom'u | @sec:mcc-closed |
-| $B^{A}$ | Kartezyen kapalı bir kategoride A ve B'nin üstel nesnesi | @sec:mcc-closed |
+| $[A, B]$ | kapalı bir monoidal kategorinin $A$ ve $B$ nesnelerinin iç hom'u | @sec:mcc-closed |
+| $B^{A}$ | Kartezyen kapalı bir kategoride $A$ ve $B$'nin üstel nesnesi | @sec:mcc-closed |
 | $\operatorname{ev}$ | bir iç hom'un ya da bir üstel nesnenin değerlendirme morfizması | @sec:mcc-closed |

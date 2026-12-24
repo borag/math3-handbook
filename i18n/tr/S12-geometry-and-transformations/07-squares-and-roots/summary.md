@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/S12-geometry-and-transformations/07-squares-and-roots/summary.md
-source_hash: "53351a91"
+source_hash: "c1394631"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

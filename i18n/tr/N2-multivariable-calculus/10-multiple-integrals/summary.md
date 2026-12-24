@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N2-multivariable-calculus/10-multiple-integrals/summary.md
-source_hash: "d5cd9656"
+source_hash: "97cb3d64"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

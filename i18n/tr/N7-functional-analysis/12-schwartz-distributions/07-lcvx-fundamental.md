@@ -1,7 +1,7 @@
 ---
 title: "Temel çözümler"
 source: content/N7-functional-analysis/12-schwartz-distributions/07-lcvx-fundamental.md
-source_hash: "69df3c45"
+source_hash: "2a0bf820"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ $$ \iint_{|x| = \varepsilon} \Big( \frac{1}{4 \pi \varepsilon} \partial_r \varph
 Birinci parça en çok $\varepsilon \sup |\nabla \varphi|$'dir; ikinci parça, $\varphi$'nin küre üzerindeki ortalamasıdır ve $\varphi(0)$'a yakınsar.
 :::
 
-Sabitler, birim çemberin uzunluğunun ve birim kürenin alanının çarpmaya göre tersleridir. @exr:lcvx-heat alıştırması ısı operatörünü işler.
+Sabitler, işaret farkıyla, birim çemberin uzunluğunun ve birim kürenin alanının çarpmaya göre tersleridir. @exr:lcvx-heat alıştırması ısı operatörünü işler.
 
 ## Evrişim ve Lu = f'nin çözümü
 

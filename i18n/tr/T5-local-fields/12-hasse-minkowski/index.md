@@ -1,7 +1,7 @@
 ---
 title: "Hasse-Minkowski teoremi"
 source: content/T5-local-fields/12-hasse-minkowski/index.md
-source_hash: "ff7ee01a"
+source_hash: "8f27dcca"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

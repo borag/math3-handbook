@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D2-combinatorics/05-partition-identities/summary.md
-source_hash: "afdb5d94"
+source_hash: "df583d0a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,4 +21,4 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $(a;q)_n$ | q-Pochhammer sembolü (a;q)_n, 0 <= i < n için 1 - a q^i biçimindeki n çarpanın çarpımı | @sec:ptid-generating-functions |
+| $(a;q)_n$ | $q$-Pochhammer sembolü $(a;q)_n$, $0 \le i < n$ için $1 - a q^i$ biçimindeki $n$ çarpanın çarpımı | @sec:ptid-generating-functions |

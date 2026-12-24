@@ -1,7 +1,7 @@
 ---
 title: "Brauer karakterleri"
 source: content/A8-representations-of-finite-groups/11-modular-representations/04-modr-brauer.md
-source_hash: "b83cbd33"
+source_hash: "421c5af8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Bir $\rho: G \to \mathrm{GL}_d(\mathbb{C})$ temsili, elemanları $R$'de olan mat
 $\rho$'nun matrisleri $\mathrm{GL}_d(R)$'de olsun. O zaman $\bar\rho = \theta \circ \rho: G \to \mathrm{GL}_d(F)$'ye, $\rho$ için, bir **temsilin mod p indirgemesi** (reduction modulo p of a representation) denir. Modülü $F^d$'dir ya da $k \supseteq F$ için $k^d$'dir.
 :::
 
-::: proposition prop:modr-reduction-character (Bir indirgemenin Brauer karakteri)
+::: proposition prop:modr-reduction-character (Bir indirgemenin Brauer karakteri) {lean="none: Mathlib has no theory of Brauer characters and modular representations of finite groups, and the proof is left to a later pass"}
 Her $p$-düzenli $g$ için $\varphi_{\bar\rho}(g) = \chi_\rho(g)$'dir.
 :::
 
@@ -52,7 +52,7 @@ $\rho(g)$'nin karakteristik polinomu, $\varepsilon_i \in \mu_m$ olmak üzere $c(
 
 Bir temsilin birçok $R$-formu vardır ve bunların indirgemelerinin izomorf olması gerekmez. $C_2$ ve $p = 2$ için aşikâr modül ile işaret modülünün toplamı ve $\mathbb{Z}^2$'nin permütasyon modülü, $1 + \operatorname{sgn}$'nin iki $R$-formudur. İndirgemeleri $k \oplus k$ ve $J_2$'dir. Bileşim çarpanları aynıdır.
 
-::: theorem thm:modr-brauer-nesbitt (Brauer ve Nesbitt)
+::: theorem thm:modr-brauer-nesbitt (Brauer ve Nesbitt) {lean="none: Mathlib has no theory of Brauer characters and modular representations of finite groups, and the proof is left to a later pass"}
 $k \supseteq F$ cebirsel kapalı olsun. Basit $k[G]$-modüllerinin Brauer karakterleri $\mathbb{C}$ üzerinde doğrusal bağımsızdır. Demek ki iki $k[G]$-modülünün bileşim çarpanları ancak ve ancak Brauer karakterleri aynıysa aynıdır.
 :::
 

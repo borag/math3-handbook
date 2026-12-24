@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/C1-numerical-analysis/10-one-step-methods/summary.md
-source_hash: "251e7e0f"
+source_hash: "fc66e451"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,4 +21,4 @@ reviewed_by: ""
 | --- | --- | --- |
 | $h$ | tek adımlı bir yöntemin adım uzunluğu | @sec:osm-one-step |
 | $\Phi(t, y; h)$ | tek adımlı bir yöntemin artım fonksiyonu | @sec:osm-one-step |
-| $\tau_{n + 1}$ | tek adımlı bir yöntemin n + 1. adımdaki yerel kesme hatası | @sec:osm-one-step |
+| $\tau_{n + 1}$ | tek adımlı bir yöntemin $n + 1$. adımdaki yerel kesme hatası | @sec:osm-one-step |

@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/P1-probability/04-expectation/summary.md
-source_hash: "dfad72fd"
+source_hash: "b74175ae"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,6 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\mathbb{E}[X]$ | X rastgele değişkeninin beklenen değeri | @sec:exp-discrete |
-| $\operatorname{Var}(X)$ | X rastgele değişkeninin varyansı | @sec:exp-variance |
+| $\mathbb{E}[X]$ | $X$ rastgele değişkeninin beklenen değeri | @sec:exp-discrete |
+| $\operatorname{Var}(X)$ | $X$ rastgele değişkeninin varyansı | @sec:exp-variance |
 | $\sigma$ | bir rastgele değişkenin standart sapması, varyansının karekökü | @sec:exp-variance |

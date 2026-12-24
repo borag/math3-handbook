@@ -1,7 +1,7 @@
 ---
 title: Pürüzsüz dönüşümün rankı
 source: content/G4-manifolds/03-submersions-immersions/01-sie-rank.md
-source_hash: "eb56c3bd"
+source_hash: "7d499399"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Aralığın uçları $\beta(0) = (0, 0)$ noktasına yaklaşır, çünkü $t \to 
 
 Rank, simidin dört noktasında olduğu gibi bir noktada düşebilir ama bir noktanın yakınında düşemez.
 
-::: proposition prop:sie-rank-semicontinuous (Rank yakında yalnızca artabilir)
+::: proposition prop:sie-rank-semicontinuous (Rank yakında yalnızca artabilir) {lean="none: this library has not stated it yet"}
 $F \colon M \to N$ pürüzsüz olsun ve $\operatorname{rank}_p F = r$ olsun. O zaman $p$'nin, her $q \in U$ için $\operatorname{rank}_q F \ge r$ olan bir $U$ komşuluğu vardır. Özellikle $F$, $p$ noktasında daldırma ya da batırma ise $p$'nin bir komşuluğunda da öyledir.
 :::
 

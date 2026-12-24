@@ -1,7 +1,7 @@
 ---
 title: Logaritmalar
 source: content/N5-complex-analysis/02-complex-power-series/06-cps-logarithm.md
-source_hash: "00c7a793"
+source_hash: "818ced77"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Başka kesimler başka dallar verir. Gerçek bir $\alpha$ için $\arg_\alpha z$,
 @fig:cps-log-branch, $t$, $0$'dan $2\pi$'ye giderken $e^{it}$ noktasının argümanını sürekli olarak izler. Argüman $0$'da başlar ve $2\pi$'de biter, oysa nokta $1$'e geri dönmüştür. Sürekli bir logaritmanın ilk değerine geri dönmesi gerekirdi. İspat bu resmi bir akıl yürütmeye çevirir.
 
 ::: figure fig:cps-log-branch {fig=n5-cps-log-branch width=0.65}
-Birim çemberin $e^{it}$ noktasının argümanı, $0 \le t \le 2\pi$ için. Sürekli izlendiğinde $t$ olur ve bir turdan sonra $2\pi = 6.283$ kazanır (mürekkep rengi). Esas argüman $\operatorname{Arg} e^{it}$ (kesikli) $t = \pi$'ye kadar onunla aynıdır, sonra $2\pi$ aşağı sıçrar.
+Birim çemberin $e^{it}$ noktasının argümanı, $0 \le t \le 2\pi$ için. Sürekli izlendiğinde $t$ olur ve bir turdan sonra $2\pi = 6.283$ kazanır (düz çizgi). Esas argüman $\operatorname{Arg} e^{it}$ (kesikli) $t = \pi$'ye kadar onunla aynıdır, sonra $2\pi$ aşağı sıçrar.
 :::
 
 ::: proposition prop:cps-no-global-log (Delinmiş düzlemde logaritma yoktur)

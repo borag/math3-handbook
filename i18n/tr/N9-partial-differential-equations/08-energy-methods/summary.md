@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N9-partial-differential-equations/08-energy-methods/summary.md
-source_hash: "8ea79e63"
+source_hash: "ee96369e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,10 +20,10 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $D(v)$ | v'nin Dirichlet integrali | @sec:pne-laplace |
-| $D(u, v)$ | u ve v'nin gradyanlarının çarpımının integrali | @sec:pne-counterexample |
-| $J(v)$ | v'nin, kaynağı f olan enerjisi | @sec:pne-counterexample |
-| $E(t)$ | bir dalganın t anındaki enerjisi | @sec:pne-waves |
-| $e(t)$ | bir koninin t anındaki kesitindeki enerji | @sec:pne-cone |
+| $D(v)$ | $v$'nin Dirichlet integrali | @sec:pne-laplace |
+| $D(u, v)$ | $u$ ve $v$'nin gradyanlarının çarpımının integrali | @sec:pne-counterexample |
+| $J(v)$ | $v$'nin, kaynağı $f$ olan enerjisi | @sec:pne-counterexample |
+| $E(t)$ | bir dalganın $t$ anındaki enerjisi | @sec:pne-waves |
+| $e(t)$ | bir koninin $t$ anındaki kesitindeki enerji | @sec:pne-cone |
 | $\langle V, W \rangle$ | iki satırın ayrık iç çarpımı | @sec:pne-schemes |
-| $E^{k+1/2}$ | sıçramalı şemanın k ve k + 1 satırlarının ayrık enerjisi | @sec:pne-schemes |
+| $E^{k+1/2}$ | sıçramalı şemanın $k$ ve $k + 1$ satırlarının ayrık enerjisi | @sec:pne-schemes |

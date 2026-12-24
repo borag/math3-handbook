@@ -1,7 +1,7 @@
 ---
-title: Birebir olmayan dönüşümler
+title: Birebir eşleme olmayan dönüşümler
 source: content/D11-olympiad-combinatorics/07-bijections/05-bij-many-to-one.md
-source_hash: "5cae2827"
+source_hash: "bf2c7835"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Pozitif ve sıfır kalıcılık"
 source: content/P4-stochastic-processes/02-countable-chains/05-cmc-positive.md
-source_hash: "906c7866"
+source_hash: "ba173554"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Sınırlar için $u_n = \prod_{k=1}^{n} \frac{2k - 1}{2k}$ yazın. $(2k - 1)(2k 
 Stirling formülü $\binom{2n}{n} 4^{-n} \sim 1/\sqrt{\pi n}$ verir (@fig:cmc-return-tail). Demek ki yürüyüş, $2n$ adımdan sonra, yaklaşık $1/\sqrt{\pi n}$ olasılıkla hâlâ $0$'dan uzaktadır. Gezintilerin yarısı $2$ anına kadar geri döner, ama yaklaşık $56$'da biri $2000$ adımdan sonra hâlâ uzaktadır.
 
 ::: figure fig:cmc-return-tail {fig=p4-cmc-return-tail width=1.0}
-Basit rastgele yürüyüşün dönüş zamanının $\mathbb{P}_0(\tau_0^+ > 2n)$ kuyruğu, logaritmik ölçeklerde. Çizgi, $\binom{2n}{n} 4^{-n}$ kesin değeridir ve $1/\sqrt{\pi n}$'ye paralel olarak $-\frac12$ eğimiyle gider. Noktalar, numpy tohumu $6$ ile $10^5$ gezintiden $2n$'den uzun sürenlerin oranlarıdır.
+Basit rastgele yürüyüşün dönüş zamanının $\mathbb{P}_0(\tau_0^+ > 2n)$ kuyruğu, logaritmik ölçeklerde. Çizgi, $\binom{2n}{n} 4^{-n}$ kesin değeridir ve büyük $n$ için, eğimi $-\frac12$ olan bir doğruya, $1/\sqrt{\pi n}$'ye yaklaşır. Noktalar, numpy tohumu $6$ ile $10^5$ gezintiden $2n$'den uzun sürenlerin oranlarıdır.
 :::
 
 ## Doğum-ölüm zincirleri

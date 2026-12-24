@@ -1,14 +1,14 @@
 ---
 title: Binom serisi
 source: content/N1-calculus/15-power-series/05-ps-binomial.md
-source_hash: "91805f4a"
+source_hash: "72c92956"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 $m$ bir doğal sayı olduğunda binom teoremi $(1 + x)^m = \sum_{n=0}^m \binom{m}{n} x^n$ eşitliğini verir. Burada
 $$ \binom{m}{n} = \frac{m(m - 1) \cdots (m - n + 1)}{n!} . $$
-Payın anlamı her gerçek $m$ için vardır. $m = -1$ için formül $(-1)^n$ verir ve $|x| < 1$ için $\sum (-1)^n x^n = (1 + x)^{-1}$ olur. Demek ki formül, $-1$ üssü için sonsuz bir seri olarak işe yarar. Bu kısım formülü her rasyonel üs için ispatlar.
+Payın anlamı her gerçek $m$ için vardır. $m = -1$ için bu kesir $(-1)^n$'dir ve $|x| < 1$ için $\sum (-1)^n x^n = (1 + x)^{-1}$ olur. Demek ki formül, $-1$ üssü için sonsuz bir seri olarak işe yarar. Bu kısım formülü her rasyonel üs için ispatlar.
 
 ::: definition def:ps-binomial-series (Binom serisi)
 $\alpha$ bir gerçek sayı ve $n \ge 0$ bir tam sayı olsun. Binom katsayısı şudur:

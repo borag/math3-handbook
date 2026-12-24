@@ -1,7 +1,7 @@
 ---
 title: "Ortogonallik bağıntıları"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/03-chor-orthogonality.md
-source_hash: "1ccf8801"
+source_hash: "e2f3d45e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Matrisleri $\tau(g)$ olan bir $U$ temsili için $p = \frac{1}{|G|}\sum_g \tau(g)
 
 Maschke teoremi (Bölüm 2) gereğince her $V$ temsili indirgenemez temsillerin direkt toplamıdır. $W_1, \dots, W_k$, karakterleri $\chi_1, \dots, \chi_k$ olan ve hiçbir ikisi denk olmayan indirgenemez temsiller olsun ve $V \cong W_1^{a_1} \oplus \dots \oplus W_k^{a_k}$ olduğunu varsayalım. O zaman @prop:chor-constructions gereğince $\chi_V = a_1\chi_1 + \dots + a_k\chi_k$ olur.
 
-::: corollary cor:chor-multiplicity (Karakterlerden katlılıklar)
+::: corollary cor:chor-multiplicity (Karakterlerden katlılıklar) {lean="none: the proof needs the decomposition of a representation into irreducible ones and the fact that the character determines the representation, which is left to a later pass"}
 Bu ayrışımda $a_i = \langle \chi_V, \chi_i \rangle$'dir. Demek ki indirgenemez bir $W$'ye denk olan toplam terimlerinin sayısı, $V$'nin her ayrışımında $\langle \chi_V, \chi_W \rangle$'dir.
 :::
 
@@ -69,7 +69,7 @@ Bu ayrışımda $a_i = \langle \chi_V, \chi_i \rangle$'dir. Demek ki indirgeneme
 
 Bu sayı, A6, @prop:ssm-isotypic önermesindeki gibi, $W$'nin $V$'deki katlılığıdır. Burada $G$ üzerinden tek bir toplamdan elde edilir.
 
-::: corollary cor:chor-determines (Karakter temsili belirler)
+::: corollary cor:chor-determines (Karakter temsili belirler) {lean="none: the proof needs the decomposition of a representation into irreducible ones and the fact that the character determines the representation, which is left to a later pass"}
 $G$'nin aynı karaktere sahip iki temsili denktir.
 :::
 

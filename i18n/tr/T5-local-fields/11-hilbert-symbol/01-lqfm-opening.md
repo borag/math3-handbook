@@ -1,7 +1,7 @@
 ---
 title: "Koniğin nerede bir noktası vardır?"
 source: content/T5-local-fields/11-hilbert-symbol/01-lqfm-opening.md
-source_hash: "47065c1f"
+source_hash: "543ec9fd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $(0, 0, 0)$ her zaman bir çözümdür, bu yüzden bundan sonra bir *sıfır* ya
 
 *$3$ asalı.* $(x, y, z)$, $\mathbb{Z}_3$'te bir ilkel sıfır olsun. O zaman $x^2 + y^2 \equiv 0 \pmod 3$ olur. $3$ modülünde kareler $0$ ve $1$'dir, dolayısıyla $3$, $x$'i ve $y$'yi böler. Şimdi $9$, $3z^2$'yi böler, dolayısıyla $3$, $z$'yi de böler. Bu bir çelişkidir ve $\mathbb{Q}_3$'te hiçbir sıfır yoktur.
 
-*$2$ asalı.* $(x, y, z)$, $\mathbb{Z}_2$'de bir ilkel sıfır olsun. $-3 \equiv 1 \pmod 4$ olduğundan $x^2 + y^2 + z^2 \equiv 0 \pmod 4$ olur. Kareler $4$ modülünde $0$ ya da $1$'dir. Demek ki toplam, tek sayı olan koordinatların sayısıdır ve bu sayı $1$, $2$ ya da $3$'tür. Bu, $4$ modülünde $0$ değildir ve $\mathbb{Q}_2$'de hiçbir sıfır yoktur.
+*$2$ asalı.* $(x, y, z)$, $\mathbb{Z}_2$'de bir ilkel sıfır olsun. $-3 \equiv 1 \pmod 4$ olduğundan $x^2 + y^2 + z^2 \equiv 0 \pmod 4$ olur. Kareler $4$ modülünde $0$ ya da $1$'dir. Demek ki $4$ modülünde toplam, tek sayı olan koordinatların sayısıdır ve bu sayı $1$, $2$ ya da $3$'tür. Bu, $4$ modülünde $0$ değildir ve $\mathbb{Q}_2$'de hiçbir sıfır yoktur.
 
 $2$ ve $3$'e @eq:lqfm-opening denkleminin *kötü yerleri* diyoruz. Hiçbir rasyonel sıfır olmadığını görmek için tek bir kötü yer yeter.
 

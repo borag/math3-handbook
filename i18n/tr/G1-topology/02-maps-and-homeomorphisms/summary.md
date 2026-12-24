@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/G1-topology/02-maps-and-homeomorphisms/summary.md
-source_hash: "806adce5"
+source_hash: "e2dc1a20"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,5 +17,5 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $X \cong Y$ | X ve Y uzayları homeomorftur | @sec:tmap-homeomorphisms |
-| $f^{-1}(V)$ | V'nin f altındaki ters görüntüsü, f'nin V'ye gönderdiği noktalar | @sec:tmap-continuity |
+| $X \cong Y$ | $X$ ve $Y$ uzayları homeomorftur | @sec:tmap-homeomorphisms |
+| $f^{-1}(V)$ | $V$'nin $f$ altındaki ters görüntüsü, $f$'nin $V$'ye gönderdiği noktalar | @sec:tmap-continuity |

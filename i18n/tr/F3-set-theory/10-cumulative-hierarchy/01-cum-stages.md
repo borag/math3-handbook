@@ -1,7 +1,7 @@
 ---
 title: V_α aşamaları
 source: content/F3-set-theory/10-cumulative-hierarchy/01-cum-stages.md
-source_hash: "8ae0c851"
+source_hash: "110bd7ae"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -63,10 +63,10 @@ $m$ elemanlı bir kümenin $2^m$ alt kümesi vardır, bu yüzden $|V_{n+1}| = 2^
 ::: lean prop:cum-stage-sizes
 :::
 
-Büyüklükler, $2$'nin kuvvetlerinden oluşan bir kule gibi büyür. @fig:cum-stage-sizes onları, kulenin bir doğruya dönüştüğü bir ölçekte çizer. $V_6$ aşamasının $2^{65536}$ elemanı vardır. Bu, 19729 ondalık basamaklı bir sayıdır.
+Büyüklükler, $2$'nin kuvvetlerinden oluşan bir kule gibi büyür. @fig:cum-stage-sizes, $\log_2 \log_2 |V_n|$ değerlerini çizer, çünkü büyüklüklerin kendileri tek resim için birbirinden fazla uzaktır. $V_6$ aşamasının $2^{65536}$ elemanı vardır. Bu, 19729 ondalık basamaklı bir sayıdır.
 
 ::: figure fig:cum-stage-sizes {fig=f3-cum-stage-sizes width=0.7}
-$2 \le n \le 5$ için $|V_n|$ büyüklükleri, $\log_2 \log_2 |V_n|$ olarak çizilmiştir. $0, 1, 2, 4$ değerleri her adımda ikiye katlanır, bu yüzden bu ölçekte $2, 4, 16, 65536$ kulesi her adımda $2$ katına çıkar.
+$2 \le n \le 5$ için $|V_n|$ büyüklükleri, $\log_2 \log_2 |V_n|$ olarak çizilmiştir. İlk değer olan $0$'dan sonra $1, 2, 4$ değerleri her adımda ikiye katlanır, bu yüzden bu ölçekte $4, 16, 65536$ kulesi her adımda $2$ katına çıkar.
 :::
 
 @prop:cum-stage-sizes ispatı aynı zamanda bir algoritmadır. $V_{n+1}$ elemanlarının kodlarını $V_n$ kodlarından listeler: $V_n$'nin her alt kümesi bir kod verir.

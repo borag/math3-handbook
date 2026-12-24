@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/T4-elliptic-curves/10-complex-multiplication/summary.md
-source_hash: "a79dd98b"
+source_hash: "ba07b458"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,15 +18,15 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $[i]$ | $y^2 = x^3 - x$ eğrisinin (x, y) -> (-x, iy) otomorfizması | @sec:cmul-examples |
-| $[\omega]$ | $y^2 = x^3 + 1$ eğrisinin (x, y) -> (omega x, y) otomorfizması | @sec:cmul-examples |
-| $\omega$ | (-1 + sqrt(-3))/2 ile verilen 1'in küpkökü | @sec:cmul-examples |
-| $R(\Lambda)$ | c Lambda kümesi Lambda içinde kalan c çarpanları | @sec:cmul-examples |
-| $\mathcal{O}_K$ | sanal kuadratik bir K cisminin tam sayılar halkası | @sec:cmul-orders |
-| $d_K$ | sanal kuadratik bir K cisminin diskriminantı | @sec:cmul-orders |
-| $\mathcal{O}_D$ | D diskriminantlı düzen | @sec:cmul-orders |
-| $[a, b, c]$ | a x^2 + b x y + c y^2 ikili kuadratik formu | @sec:cmul-forms |
-| $\tau_f$ | bir f formunun üst yarı düzlemdeki kökü | @sec:cmul-forms |
-| $h(D)$ | bir D diskriminantının sınıf sayısı | @sec:cmul-forms |
-| $q$ | e^(2 pi i tau) sayısı | @sec:cmul-j-values |
-| $H_D(x)$ | D'nin Hilbert sınıf polinomu | @sec:cmul-integrality |
+| $[i]$ | $y^2 = x^3 - x$ eğrisinin $(x, y) \mapsto (-x, iy)$ otomorfizması | @sec:cmul-examples |
+| $[\omega]$ | $y^2 = x^3 + 1$ eğrisinin $(x, y) \mapsto (\omega x, y)$ otomorfizması | @sec:cmul-examples |
+| $\omega$ | $(-1 + \sqrt{-3})/2$ ile verilen 1'in küpkökü | @sec:cmul-examples |
+| $R(\Lambda)$ | $c \Lambda$ kümesi $\Lambda$ içinde kalan $c$ çarpanları | @sec:cmul-examples |
+| $\mathcal{O}_K$ | sanal kuadratik bir $K$ cisminin tam sayılar halkası | @sec:cmul-orders |
+| $d_K$ | sanal kuadratik bir $K$ cisminin diskriminantı | @sec:cmul-orders |
+| $\mathcal{O}_D$ | $D$ diskriminantlı düzen | @sec:cmul-orders |
+| $[a, b, c]$ | $ax^2 + bxy + cy^2$ ikili kuadratik formu | @sec:cmul-forms |
+| $\tau_f$ | bir $f$ formunun üst yarı düzlemdeki kökü | @sec:cmul-forms |
+| $h(D)$ | bir $D$ diskriminantının sınıf sayısı | @sec:cmul-forms |
+| $q$ | $e^{2 \pi i \tau}$ sayısı | @sec:cmul-j-values |
+| $H_D(x)$ | $D$'nin Hilbert sınıf polinomu | @sec:cmul-integrality |

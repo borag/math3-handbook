@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N10-dynamical-systems/10-chaos/solutions.md
-source_hash: "7e233be3"
+source_hash: "aa98668a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D1-discrete-mathematics/13-colorings-planar/summary.md
-source_hash: "5bd986ab"
+source_hash: "148d99bd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

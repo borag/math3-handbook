@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/exercises.md
-source_hash: "197e7234"
+source_hash: "5cb2661d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

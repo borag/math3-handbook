@@ -1,7 +1,7 @@
 ---
 title: Projektif uzaylar ve en yüksek derece
 source: content/G4-manifolds/10-de-rham/05-drc-projective.md
-source_hash: "427c6a76"
+source_hash: "d03e39ba"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $S^2$ küresinin alan formu $\sigma$, $H^2(S^2)$ uzayını gerer. $\mathbb{R}P^2
 
 $\pi \colon S^n \to \mathbb{R}P^n$ bölüm dönüşümü olsun. Bu, her noktanın iki ters görüntüsü olan (ikiye bir) bir yerel difeomorfizmadır ve $a(p) = -p$ için $\pi \circ a = \pi$ sağlanır. $S^n$ üzerindeki bir $\eta$ $k$-formu, $a^*\eta = \eta$ ise değişmezdir. $\pi \circ a = \pi$ olduğundan her $\pi^*\omega$ geri çekmesi değişmezdir. Tersine, her değişmez $\eta$ formu, $\mathbb{R}P^n$ üzerindeki tek bir $\omega$ formu için $\pi^*\omega$ biçimindedir. $[p]$ yakınında $\pi$'nin $p$ üzerinden bir yerel tersi ve $-p$ üzerinden bir yerel tersi vardır. $a^*\eta = \eta$ olduğundan $\eta$ ikisinden de aynı formu verir.
 
-::: lemma lem:drc-invariant (Değişmez sınıflar)
+::: lemma lem:drc-invariant (Değişmez sınıflar) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 $\pi^* \colon H^k(\mathbb{R}P^n) \to H^k(S^n)$ dönüşümü birebirdir ve görüntüsü, $a^*c = c$ olan $c$ sınıflarının uzayıdır.
 :::
 
@@ -20,7 +20,7 @@ $\pi^* \colon H^k(\mathbb{R}P^n) \to H^k(S^n)$ dönüşümü birebirdir ve gör�
 $S^n$ üzerinde bir $\eta$ formu için $\pi^*\omega = d\eta$ olsun. O zaman $\pi^*\omega = a^*\pi^*\omega = d(a^*\eta)$ de olur, yani $\bar{\eta} = \frac{1}{2}(\eta + a^*\eta)$ ile $\pi^*\omega = d\bar{\eta}$ bulunur. $\bar{\eta}$ formu değişmezdir, bu yüzden $\bar{\eta} = \pi^*\lambda$ olur. O zaman $\pi^*(\omega - d\lambda) = 0$ ve $\pi$ bir yerel difeomorfizma olduğundan $\omega = d\lambda$ çıkar. Demek ki $\pi^*$ birebirdir. Her $\pi^*[\omega]$ sınıfı değişmezdir. $a^*[\eta] = [\eta]$ ise $\bar{\eta} = \frac{1}{2}(\eta + a^*\eta)$ kapalı ve değişmezdir ve $[\bar{\eta}] = [\eta]$ olur. Böylece $\pi^*\omega = \bar{\eta}$ olan $\omega$ formu için $[\eta] = \pi^*[\omega]$ bulunur.
 :::
 
-::: proposition prop:drc-projective (Projektif uzaylar)
+::: proposition prop:drc-projective (Projektif uzaylar) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 $n \ge 1$ olsun. O zaman $H^0(\mathbb{R}P^n) \cong \mathbb{R}$ ve $0 < k < n$ için $H^k(\mathbb{R}P^n) = 0$ olur. En yüksek grup $H^n(\mathbb{R}P^n)$, $n$ tek sayı ise $\mathbb{R}$, $n$ çift sayı ise $0$'dır.
 :::
 
@@ -34,7 +34,7 @@ Böylece $\mathbb{R}P^2$ için $b_0 = 1$ ve $b_1 = b_2 = 0$ olur, $\chi(\mathbb{
 
 Projektif uzaylar bir örüntü gösterir. $\mathbb{R}P^n$ ancak ve ancak $n$ tek sayı ise yönlendirilebilirdir ve bu, $H^n(\mathbb{R}P^n) \ne 0$ olduğu durumdur. İntegral, bir yönde bunun nedenini verir.
 
-::: theorem thm:drc-top-cohomology (En yüksek derece kohomolojisi)
+::: theorem thm:drc-top-cohomology (En yüksek derece kohomolojisi) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 $M$, boyutu $n \ge 1$ olan, sınırı olmayan, kompakt ve bağlantılı bir manifold olsun.
 1. $M$ yönlendirilmişse integral, $[\omega] \mapsto \int_M \omega$ ile bir $H^n(M) \to \mathbb{R}$ izomorfizması verir.
 2. $M$ yönlendirilebilir değilse $H^n(M) = 0$ olur.

@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N8-fourier-analysis/05-fourier-transform/summary.md
-source_hash: "ae1e0422"
+source_hash: "441f6b12"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,6 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\hat f(\xi)$ | L^1(R^n) içindeki f'nin Fourier dönüşümü, f(x) e^{-2 pi i x.xi} dx integrali | @sec:ftr-examples |
-| $\mathcal{S}(\mathbb{R}^n)$ | R^n üzerinde hızlı azalan pürüzsüz fonksiyonların Schwartz uzayı | @sec:ftr-schwartz |
-| $\check{f}$ | f'nin ters Fourier dönüşümü, f(xi) e^{2 pi i x.xi} d xi integrali | @sec:ftr-inversion |
+| $\hat f(\xi)$ | $L^1(\mathbb{R}^n)$ içindeki $f$'nin Fourier dönüşümü, $f(x) e^{-2\pi i x \cdot \xi} \, dx$ integrali | @sec:ftr-examples |
+| $\mathcal{S}(\mathbb{R}^n)$ | $\mathbb{R}^n$ üzerinde hızlı azalan pürüzsüz fonksiyonların Schwartz uzayı | @sec:ftr-schwartz |
+| $\check{f}$ | $f$'nin ters Fourier dönüşümü, $f(\xi) e^{2\pi i x \cdot \xi} \, d\xi$ integrali | @sec:ftr-inversion |

@@ -1,7 +1,7 @@
 ---
 title: Kompaktlığın üç biçimi aynıdır
 source: content/N3-real-analysis/04-compactness/04-cpt-equivalence.md
-source_hash: "27c8eedc"
+source_hash: "e88d48a8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Teoreme göre $K$ tümüyle sınırlıdır. @prop:cpt-net-inside gereğince, her
 
 Demek ki ayrılabilir olmayan bir uzay, örneğin @thm:mtop-linf-not-separable gereğince $\ell^\infty$, kompakt değildir. İkinci sonuç, Cantor kesişim teoreminin çaplara gerek duymayan bir biçimidir ve @sec:cpt-products kısmında ispatlanır.
 
-Üçüncü sonuç uzaklıklarla ilgilidir. Kompakt bir $K$ kümesinde aralarındaki uzaklık $\operatorname{diam} K$ olan iki nokta vardır. $d(x_n, y_n) \to \operatorname{diam} K$ olacak biçimde $x_n, y_n \in K$ seçin; $K$ sınırlı olduğundan $\operatorname{diam} K$ sonludur. $x_n \to x$ olan bir alt diziye, sonra bunun $y_n \to y$ olan bir alt dizisine geçin. Üçgen eşitsizliğine göre $|d(x_n, y_n) - d(x, y)| \le d(x_n, x) + d(y_n, y)$ olur, dolayısıyla $d(x, y) = \operatorname{diam} K$ bulunur. Aynı biçimde, kompakt bir $K$ kümesi ve bir $p$ noktası için $K$'de $p$'ye en yakın bir nokta vardır. Bölüm 5, bu iki olguyu kompakt kümeler üzerindeki sürekli fonksiyonlarla ilgili bir teoremden çıkarır.
+Üçüncü sonuç uzaklıklarla ilgilidir. Boş olmayan kompakt bir $K$ kümesinde aralarındaki uzaklık $\operatorname{diam} K$ olan iki nokta vardır. $d(x_n, y_n) \to \operatorname{diam} K$ olacak biçimde $x_n, y_n \in K$ seçin; $K$ sınırlı olduğundan $\operatorname{diam} K$ sonludur. $x_n \to x$ olan bir alt diziye, sonra bunun $y_n \to y$ olan bir alt dizisine geçin. Üçgen eşitsizliğine göre $|d(x_n, y_n) - d(x, y)| \le d(x_n, x) + d(y_n, y)$ olur, dolayısıyla $d(x, y) = \operatorname{diam} K$ bulunur. Aynı biçimde, boş olmayan kompakt bir $K$ kümesi ve bir $p$ noktası için $K$'de $p$'ye en yakın bir nokta vardır. Bölüm 5, bu iki olguyu kompakt kümeler üzerindeki sürekli fonksiyonlarla ilgili bir teoremden çıkarır.
 
 ::: check chk:cpt-equivalence
 1. $\mathbb{R}$'de $x_n = n$ dizisi için, (1)'den (2)'nin çıktığının ispatındaki hangi adım bozulur? İspatın kurduğu açık örtüyü bulun.

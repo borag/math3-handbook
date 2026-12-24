@@ -1,7 +1,7 @@
 ---
 title: "Yerel dışbükey uzaylar ve distribüsyonlar"
 source: content/N7-functional-analysis/12-schwartz-distributions/index.md
-source_hash: "3f5f03ef"
+source_hash: "4a1d3320"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,6 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bu kitaptan Bölüm 1-5, özellikle ayırmayla birlikte Hahn-Banach teoremi (@thm:hahn-complex, @lem:hahn-point-open) ve açık dönüşüm teoremi (@thm:omap-open-mapping) gerekir. N6'dan baskın yakınsaklık (@thm:mct-dominated, @thm:mct-parameter-derivative), yumuşatıcılar (@prop:lsp-mollify) ve Radon ölçüleri (@def:rmk-radon) gerekir. N2'den Taylor formülüyle birlikte çoklu indisler (@thm:taylor-higher-order-rn) ile Green ve Gauss teoremleri (@thm:green-general, @thm:gauss-general) gerekir. N3'ten Baire kategori teoremi (@thm:baire-category), G1'den ise kompakt yakınsama topolojisi (@def:fsp-compact-convergence) gerekir. Kısım 12.8, N5'i kullanır.
+Bu kitaptan Bölüm 1-5, özellikle ayırmayla birlikte Hahn-Banach teoremi (@thm:hahn-complex, @lem:hahn-point-open) ve açık dönüşüm teoremi (@thm:omap-open-mapping) gerekir. Bir örnek Bölüm 7'deki zayıf topolojiyi ve zayıf-yıldız topolojisini (@def:wtop-weak, @def:wtop-weak-star), bir alıştırma da Bölüm 6'daki $L^1$'in dualini (@thm:refl-l1-dual) kullanır. N6'dan baskın yakınsaklık (@thm:mct-dominated, @thm:mct-parameter-derivative), yumuşatıcılar (@prop:lsp-mollify) ve Radon ölçüleri (@def:rmk-radon) gerekir. N2'den Taylor formülüyle birlikte çoklu indisler (@thm:taylor-higher-order-rn) ile Green ve Gauss teoremleri (@thm:green-general, @thm:gauss-general) gerekir. N3'ten Baire kategori teoremi (@thm:baire-category), G1'den ise kompakt yakınsama topolojisi (@def:fsp-compact-convergence) gerekir. Kısım 12.8, N5'i kullanır.
 
 Skalerler karmaşıktır. $\Omega$, $\mathbb{R}^n$'nin boş olmayan açık bir alt kümesidir ve $|x|$ Öklid normudur. Bir $\alpha = (\alpha_1, \dots, \alpha_n)$ çoklu indisi için, N2'deki gibi, $|\alpha| = \alpha_1 + \dots + \alpha_n$, $\partial^\alpha = \partial_1^{\alpha_1} \cdots \partial_n^{\alpha_n}$, $x^\alpha = x_1^{\alpha_1} \cdots x_n^{\alpha_n}$ ve $\alpha! = \alpha_1! \cdots \alpha_n!$'dir. Bir distribüsyon $u$ ile, bir test fonksiyonu $\varphi$, $\chi$ ya da $\theta$ ile, bir diferansiyel operatör $L$ ile ve bir temel çözüm $E$ ile gösterilir.

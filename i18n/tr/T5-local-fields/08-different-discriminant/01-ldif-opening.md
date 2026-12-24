@@ -1,7 +1,7 @@
 ---
 title: "Üç yerel parçada bir diskriminant"
 source: content/T5-local-fields/08-different-discriminant/01-ldif-opening.md
-source_hash: "c856d35c"
+source_hash: "1ff9a24c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ ve iki tamlama vardır: $\mathbb{Q}_3$ ve $\mathbb{Q}_3(\zeta_3)$. Kuadratik ça
 
 Ama polinomun üssü $3$'tür. Öteki iki $3$ çarpanı nerededir? Kuadratik çarpanın $c$'deki değeri $3c^2$'dir. Bir $h_1h_2$ çarpımının diskriminantı, $\operatorname{disc}(h_1)\operatorname{disc}(h_2)$ ile, $h_1(x)$'in bir kökü ile $h_2(x)$'in bir kökü arasındaki bütün farkların çarpımının karesinin çarpımıdır. Bu kare $(3c^2)^2 = 9c^4$'tür. Demek ki
 $$ -2700 = 1 \cdot (-3c^2) \cdot 9c^4 . $$
-$9$ çarpanı iki cisimden birine ait değildir. İki çarpanın köklerinin birbirine yakın olduğunu, yani $x^3 - 10$'un $3$ asalı için kötü bir polinom olduğunu söyler.
+$9$ çarpanı iki cisimden hiçbirine ait değildir. İki çarpanın köklerinin birbirine yakın olduğunu, yani $x^3 - 10$'un $3$ asalı için kötü bir polinom olduğunu söyler.
 
 *Öteki asallar.* $p \neq 2, 3, 5$ için $-2700$ diskriminantı $\mathbb{Z}_p$'de bir birimdir ve üs $0$'dır.
 

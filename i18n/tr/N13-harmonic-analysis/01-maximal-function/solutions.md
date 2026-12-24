@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/N13-harmonic-analysis/01-maximal-function/solutions.md
-source_hash: "3908622a"
+source_hash: "dc1542de"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -175,7 +175,7 @@ $$ \int_Q |f| \log^+ |f| \, dx = \int_1^\infty \frac1\alpha \int_{\{|f| > \alpha
 
 *Aşağıdan.* $N \ge 2$ ve $0 < \varepsilon < \frac18$ olsun. $j = 0, \dots, N - 1$ için $(j - \varepsilon, j + \varepsilon)$ aralıkları üzerinde $f = \frac{1}{2\varepsilon}$, başka yerlerde $f = 0$ olsun. Her bloğun integrali $1$'dir, dolayısıyla $\lVert f \rVert_1 = N$'dir.
 
-$x \in [0, N - 1]$ olsun ve $s \le \frac12$, $x$'in en yakın tam sayıya uzaklığı olsun. Merkezi $x$ ve yarıçapı $s + \varepsilon$ olan aralık bir blok içerir. Yarıçapı $1 - s + \varepsilon$ olan aralık, $x$'in yanındaki iki bloğu içerir. $x$ bir tam sayıysa bu aralık yine en az iki blok içerir. Demek ki
+$x \in [0, N - 1]$ olsun ve $s \le \frac12$, $x$'in en yakın tam sayıya uzaklığı olsun. Merkezi $x$ ve yarıçapı $s + \varepsilon$ olan aralık en az bir blok içerir. Yarıçapı $1 - s + \varepsilon$ olan aralık, $x$'in yanındaki iki bloğu içerir. $x$ bir tam sayıysa bu aralık yine en az iki blok içerir. Demek ki
 $$ Mf(x) \ge \max\Big( \frac{1}{2(s + \varepsilon)} , \; \frac{1}{1 - s + \varepsilon} \Big) . $$
 Birinci sayı $s$ ile düşer, ikincisi büyür. $s = \frac{1 - \varepsilon}{3}$ için, $\alpha_\varepsilon = \frac{3}{2(1 + 2\varepsilon)}$ değeriyle, eşittirler. Demek ki $[0, N - 1]$ üzerinde $Mf \ge \alpha_\varepsilon$'dur. $0 < s < \frac{1 - \varepsilon}{3}$ için birinci sınır $x = -s$'de ve $x = N - 1 + s$'de de geçerlidir ve orada $\alpha_\varepsilon$'un üstündedir. Demek ki her $\alpha < \alpha_\varepsilon$ için $\{Mf > \alpha\}$ kümesinin uzunluğu en az $N - 1 + \frac23 (1 - \varepsilon)$'dur ve
 $$ C \ge \frac{\alpha}{N} \Big( N - \frac13 - \frac{2\varepsilon}{3} \Big) . $$

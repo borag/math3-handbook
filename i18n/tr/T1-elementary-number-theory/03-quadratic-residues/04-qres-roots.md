@@ -1,7 +1,7 @@
 ---
 title: $p$ modülünde karekök bulmak
 source: content/T1-elementary-number-theory/03-quadratic-residues/04-qres-roots.md
-source_hash: "2ec8a05a"
+source_hash: "e160a210"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -98,7 +98,7 @@ $x^2 \equiv 5 \pmod{41}$ için Tonelli-Shanks algoritmasının turları. Her tur
 
 ## Kalan olmayan
 
-Algoritma bir $z$ kalan olmayanına ihtiyaç duyar. Tersinir elemanların yarısı kalan olmayandır, bu yüzden rastgele bir $z$, $1/2$ olasılıkla kalan olmayandır ve Euler ölçütü bunu test eder. Ortalama iki deneme yeter. Ama her asal için kalan olmayan bir sayıyı $\log p$'ye göre polinom zamanda ve rastgelelik kullanmadan bulan bir yöntem bilinmemektedir. @prop:qres-least-nonresidue gereğince $z = 2, 3, \dots$ araması $\sqrt p + 1$'den önce durur; bu da büyük $p$ için fazlasıyla yavaştır. Genelleştirilmiş Riemann hipotezi doğruysa en küçük kalan olmayan $2 (\ln p)^2$'den küçüktür [@bach1990] ve arama hızlıdır. $p \equiv 3$ ya da $5 \pmod 8$ için, @thm:qres-supplements gereğince $z = 2$ işe yarar.
+Algoritma bir $z$ kalan olmayanına ihtiyaç duyar. Tersinir elemanların yarısı kalan olmayandır, bu yüzden rastgele bir $z$, $1/2$ olasılıkla kalan olmayandır ve Euler ölçütü bunu test eder. Ortalama iki deneme yeter. Ama Aralık 2026 itibarıyla, her asal için kalan olmayan bir sayıyı $\log p$'ye göre polinom zamanda ve rastgelelik kullanmadan bulan bir yöntemin hakem değerlendirmesinden geçmiş bir ispatı yoktur. OpenAI'ın 4 Ekim 2026 tarihli bir ön baskısı, polinomların $p$ modülündeki çarpanları için böyle bir yöntem öne sürüyor [@openai2026s]. Bu yöntem kalan olmayan bir sayı da verirdi: $-1$'in bir karekökünü, sonra o kökün bir karekökünü alın ve karekök kalmayana kadar böyle devam edin. Bu bölüm ön baskıyı kullanmaz. @prop:qres-least-nonresidue gereğince $z = 2, 3, \dots$ araması $\sqrt p + 1$'den önce durur; bu da büyük $p$ için fazlasıyla yavaştır. Genelleştirilmiş Riemann hipotezi doğruysa en küçük kalan olmayan $2 (\ln p)^2$'den küçüktür [@bach1990] ve arama hızlıdır. $p \equiv 3$ ya da $5 \pmod 8$ için, @thm:qres-supplements gereğince $z = 2$ işe yarar.
 
 Michele Cipolla 1903'te başka bir yöntem verdi. $t^2 - a$ bir kalan olmayan olacak biçimde bir $t$ seçin ve karmaşık sayılarda olduğu gibi, $\omega^2 = t^2 - a$ olmak üzere $u + v\omega$ ikilileriyle hesap yapın. Bu durumda $(t + \omega)^{(p+1)/2} \equiv x$, $a$'nın bir köküdür. Bu yöntemin maliyeti $s$ ile büyümez, ama o da bir kalan olmayana ihtiyaç duyar.
 

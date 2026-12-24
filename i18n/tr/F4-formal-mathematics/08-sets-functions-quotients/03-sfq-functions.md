@@ -1,7 +1,7 @@
 ---
 title: Birebir ve örten fonksiyonlar, paketli eşlemeler
 source: content/F4-formal-mathematics/08-sets-functions-quotients/03-sfq-functions.md
-source_hash: "2b4f2a48"
+source_hash: "03177d63"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -167,7 +167,7 @@ example {α β : Type} (f : α → β) (hf : Function.Bijective f) (a : α) :
 error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'Classical.choose', which is 'noncomputable'
 ```
 
-`∃ a, f a = b` bir önermedir ve ispat ilgisizliği (Kısım 3.7) gereği bütün ispatları eşittir. Bu yüzden hiçbir program tanığı ondan okuyamaz ve `Classical.choose` için `#eval` komutunun çalıştırabileceği bir kod yoktur. Mathlib bu tanımı `Equiv.ofBijective` adıyla içerir. Tersi `F4.shift` örneğindeki gibi bir formülle yazılabiliyorsa `Equiv` yapısını elle yazın: o zaman hesaplanır ve `#eval` çalışır.
+`∃ a, f a = b` ifadesi bir önermedir ve ispat ilgisizliği (Kısım 3.7) gereği bütün ispatları eşittir. Bu yüzden hiçbir program tanığı ondan okuyamaz ve `Classical.choose` için `#eval` komutunun çalıştırabileceği bir kod yoktur. Mathlib bu tanımı `Equiv.ofBijective` adıyla içerir. Tersi `F4.shift` örneğindeki gibi bir formülle yazılabiliyorsa `Equiv` yapısını elle yazın: o zaman hesaplanır ve `#eval` çalışır.
 
 Mathlib ayrıca birebir bir dönüşümün görüntü kümesi üzerindeki tersini de içerir: `Function.invFun`, yine seçimle. Boş olmayan bir `α` ve birebir bir `f` için `Function.leftInverse_invFun` lemması `Function.invFun f (f a) = a` der.
 

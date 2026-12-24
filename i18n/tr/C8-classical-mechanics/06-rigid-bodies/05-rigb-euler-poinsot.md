@@ -1,7 +1,7 @@
 ---
 title: "Serbest cisim"
 source: content/C8-classical-mechanics/06-rigid-bodies/05-rigb-euler-poinsot.md
-source_hash: "3d6a46ca"
+source_hash: "fc837fed"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $I = (1, 2, 3)$ cisminin $\lvert\mathbf{M}\rvert = 1$ küresi üzerindeki polhod
 Euler denklemlerinin bir çözümü, ancak ve ancak $\boldsymbol{\Omega} = \mathbf{0}$ ise ya da $\boldsymbol{\Omega}$ bir asal eksen üzerindeyse sabittir. O zaman $R(t) = R(0)e^{t\hat{\boldsymbol{\Omega}}}$'dır: cisim, hem uzayda hem cisimde sabit olan bir eksen etrafında sabit bir hızla döner.
 :::
 
-İspat @exr:rigb-stationary alıştırmasıdır. $I_1 < I_2 < I_3$ ise üç eksen vardır. İki moment eşitse, düzlemlerindeki her vektör $\mathbb{I}$'nın bir özvektörüdür, dolayısıyla düzlemdeki her eksen bir asal eksendir. @fig:rigb-polhodes içindeki polhodlar hangi eksenlerin kararlı olduğunu sezdirir.
+İspat @exr:rigb-stationary alıştırmasıdır. $I_1 < I_2 < I_3$ ise üç eksen vardır. İki moment eşitse, düzlemlerindeki sıfırdan farklı her vektör $\mathbb{I}$'nın bir özvektörüdür, dolayısıyla düzlemdeki her eksen bir asal eksendir. @fig:rigb-polhodes içindeki polhodlar hangi eksenlerin kararlı olduğunu sezdirir.
 
 ::: theorem thm:rigb-stability (Kararlı ve kararsız eksenler)
 $I_1 < I_2 < I_3$ ve $c \ne 0$ olsun. Euler denklemlerinin denge noktaları olarak $(c, 0, 0)$ ve $(0, 0, c)$ kararlıdır, $(0, c, 0)$ kararsızdır.

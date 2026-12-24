@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/D12-algorithms/03-divide-conquer/solutions.md
-source_hash: "e7a286ad"
+source_hash: "3f527cb9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Burada $p = 1$ ve $\int_1^x u \ln u / u^2 \, du = \frac12 (\ln x)^2$ olur, bu y�
 :::
 
 ::: solution exr:dac-closest-line
-$x_i < x_l < x_j$ olsun. O zaman $x_j - x_i > x_l - x_i$ olur, bu yüzden komşu olmayan bir çift, tek en yakın çift olamaz. $O(n \log n)$ adımda sıralayın ve $n - 1$ komşu çifti deneyin. Şeritte $P_L$ noktaları $(x_m - \delta, x_m]$ aralığında yer alır. Bu aralığın uzunluğu $\delta$'dan azdır, bu yüzden orada en çok bir nokta bulunur. Aynısı $P_R$ için de geçerlidir. Böylece şeritte en çok iki nokta bulunur.
+$x_i < x_l < x_j$ olsun. O zaman $x_j - x_i > x_l - x_i$ olur, bu yüzden komşu olmayan bir çift, tek en yakın çift olamaz. $O(n \log n)$ adımda sıralayın ve $n - 1$ komşu çifti deneyin. Şeritte $P_L$ noktaları $(x_m - \delta, x_m]$ aralığında, yani uzunluğu $\delta$ olan yarı açık bir aralıkta yer alır. Bu aralıktaki iki nokta arasındaki uzaklık $\delta$'dan azdır, bu yüzden orada $P_L$'nin en çok bir noktası bulunur. Aynısı $P_R$ için de geçerlidir. Böylece şeritte en çok iki nokta bulunur.
 :::
 
 ::: solution exr:dac-inverse-4

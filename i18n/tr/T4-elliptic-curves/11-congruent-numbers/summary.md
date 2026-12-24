@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/T4-elliptic-curves/11-congruent-numbers/summary.md
-source_hash: "0eedbfd5"
+source_hash: "77a83bc2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,14 +19,14 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $E_n$ | y^2 = x^3 - n^2 x kongrüent sayı eğrisi | @sec:cnum-curve |
-| $\mathcal{T}_n$ | a^2 + b^2 = c^2 ve ab = 2n olan (a, b, c) rasyonel üçlüleri | @sec:cnum-curve |
-| $T_1, T_2, T_3$ | E_n üzerinde mertebesi 2 olan (0, 0), (n, 0), (-n, 0) noktaları | @sec:cnum-curve |
-| $E^{(d)}$ | E eğrisinin d ile kuadratik burgusu | @sec:cnum-twists |
-| $a_p(E)$ | p + 1 - #E(F_p) izi | @sec:cnum-twists |
-| $w(E)$ | E eğrisinin kök numarası, fonksiyonel denkleminin işareti | @sec:cnum-twists |
-| $s$ | E_n eğrisinin 2-Selmer rankı; 2-Selmer grubunun 2^(s + 2) elemanı vardır | @sec:cnum-twists |
-| $A(m)$ | x^2 + 2y^2 + 8z^2 = m üzerindeki tam sayı noktalarının sayısı | @sec:cnum-tunnell |
-| $B(m)$ | x^2 + 2y^2 + 32z^2 = m üzerindeki tam sayı noktalarının sayısı | @sec:cnum-tunnell |
-| $C(m)$ | x^2 + 4y^2 + 8z^2 = m üzerindeki tam sayı noktalarının sayısı | @sec:cnum-tunnell |
-| $D(m)$ | x^2 + 4y^2 + 32z^2 = m üzerindeki tam sayı noktalarının sayısı | @sec:cnum-tunnell |
+| $E_n$ | $y^2 = x^3 - n^2 x$ kongrüent sayı eğrisi | @sec:cnum-curve |
+| $\mathcal{T}_n$ | $a^2 + b^2 = c^2$ ve $ab = 2n$ olan $(a, b, c)$ rasyonel üçlüleri | @sec:cnum-curve |
+| $T_1, T_2, T_3$ | $E_n$ üzerinde mertebesi 2 olan $(0, 0)$, $(n, 0)$, $(-n, 0)$ noktaları | @sec:cnum-curve |
+| $E^{(d)}$ | $E$ eğrisinin $d$ ile kuadratik burgusu | @sec:cnum-twists |
+| $a_p(E)$ | $p + 1 - \#E(\mathbb{F}_p)$ izi | @sec:cnum-twists |
+| $w(E)$ | $E$ eğrisinin kök numarası, fonksiyonel denkleminin işareti | @sec:cnum-twists |
+| $s$ | $E_n$ eğrisinin 2-Selmer rankı; 2-Selmer grubunun $2^{s + 2}$ elemanı vardır | @sec:cnum-twists |
+| $A(m)$ | $x^2 + 2y^2 + 8z^2 = m$ üzerindeki tam sayı noktalarının sayısı | @sec:cnum-tunnell |
+| $B(m)$ | $x^2 + 2y^2 + 32z^2 = m$ üzerindeki tam sayı noktalarının sayısı | @sec:cnum-tunnell |
+| $C(m)$ | $x^2 + 4y^2 + 8z^2 = m$ üzerindeki tam sayı noktalarının sayısı | @sec:cnum-tunnell |
+| $D(m)$ | $x^2 + 4y^2 + 32z^2 = m$ üzerindeki tam sayı noktalarının sayısı | @sec:cnum-tunnell |

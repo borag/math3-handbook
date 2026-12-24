@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N16-ergodic-theory/02-recurrence/summary.md
-source_hash: "fb1853d7"
+source_hash: "74803d97"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,10 +16,10 @@ reviewed_by: ""
 
 ## Semboller
 
-| Sembol | Anlamı | Kısım |
+| Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $r_A$ | A kümesine dönüş zamanı | @sec:prc-return |
-| $T_A$ | T'nin A üzerindeki indüklenmiş dönüşümü | @sec:prc-return |
-| $\mu_A$ | A üzerinde, mu(A)'ya bölünmüş mu ölçüsü | @sec:prc-return |
-| $R_A$ | A'nın ölçüsü pozitif olan bir parçasının yeniden A'da olduğu anların kümesi | @sec:prc-return-bounds |
-| $W(r, k)$ | r renk ve k terim için van der Waerden sayısı | @sec:prc-vdw |
+| $r_A$ | $A$ kümesine dönüş zamanı | @sec:prc-return |
+| $T_A$ | $T$'nin $A$ üzerindeki indüklenmiş dönüşümü | @sec:prc-return |
+| $\mu_A$ | $A$ üzerinde, $\mu(A)$'ya bölünmüş $\mu$ ölçüsü | @sec:prc-return |
+| $R_A$ | $A$'nın ölçüsü pozitif olan bir parçasının yeniden $A$'da olduğu anların kümesi | @sec:prc-return-bounds |
+| $W(r, k)$ | $r$ renk ve $k$ terim için van der Waerden sayısı | @sec:prc-vdw |

@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/C5-data-analysis/07-k-means/summary.md
-source_hash: "fa24a09a"
+source_hash: "e0a102c8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,14 +16,14 @@ reviewed_by: ""
 
 ## Semboller
 
-| Sembol | Anlamı | Kısım |
+| Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $W(\mathcal{C})$ | bir bölüntünün ya da bir kümenin küme içi kareler toplamı | @sec:kmc-problem |
-| $W_k$ | en çok k kümeye bölüntüler üzerinde en küçük küme içi kareler toplamı | @sec:kmc-problem |
-| $V_j$ | m_j merkezinin Voronoi hücresi: ondan daha yakın merkezi olmayan noktalar | @sec:kmc-problem |
-| $\varphi(M)$ | M merkezlerinin k-ortalamalar maliyeti: noktaların en yakın merkezlerine uzaklıklarının kareleri toplamı | @sec:kmc-problem |
-| $D(x)$ | bir x noktasının o ana kadar seçilen en yakın merkeze uzaklığı | @sec:kmc-plusplus |
-| $d(A, B)$ | A ve B ayrık kümelerinin bağlantı benzemezliği | @sec:kmc-hierarchical |
-| $s(i)$ | x_i noktasının bir bölüntüdeki silueti | @sec:kmc-validity |
-| $\operatorname{Gap}(k)$ | boşluk istatistiği: düzgün dağılımlı referans kümelerinin ortalama log W_k'si eksi verinin log W_k'si | @sec:kmc-validity |
+| $W_k$ | en çok $k$ kümeye bölüntüler üzerinde en küçük küme içi kareler toplamı | @sec:kmc-problem |
+| $V_j$ | $m_j$ merkezinin Voronoi hücresi: ondan daha yakın merkezi olmayan noktalar | @sec:kmc-problem |
+| $\varphi(M)$ | $M$ merkezlerinin k-ortalamalar maliyeti: noktaların en yakın merkezlerine uzaklıklarının kareleri toplamı | @sec:kmc-problem |
+| $D(x)$ | bir $x$ noktasının o ana kadar seçilen en yakın merkeze uzaklığı | @sec:kmc-plusplus |
+| $d(A, B)$ | $A$ ve $B$ ayrık kümelerinin bağlantı benzemezliği | @sec:kmc-hierarchical |
+| $s(i)$ | $x_i$ noktasının bir bölüntüdeki silueti | @sec:kmc-validity |
+| $\operatorname{Gap}(k)$ | boşluk istatistiği: düzgün dağılımlı referans kümelerinin ortalama $\log W_k$'si eksi verinin $\log W_k$'si | @sec:kmc-validity |
 | $\operatorname{ARI}(\mathcal{U}, \mathcal{V})$ | aynı noktaların iki bölüntüsünün düzeltilmiş Rand indeksi | @sec:kmc-validity |

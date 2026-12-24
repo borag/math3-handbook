@@ -1,7 +1,7 @@
 ---
 title: "İlk sonuçlar"
 source: content/G7-algebraic-varieties/07-bezout-theorem/05-bzt-consequences.md
-source_hash: "b06f3040"
+source_hash: "6c73455f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ $$ d(d - 1) = \sum_p i_p(F, G) \ge \sum_p m_p(m_p - 1) + n = 2N + n = N + \tfrac
 Bu nedenle $N \le d(d - 1) - \frac{1}{2}(d - 1)(d + 2) = \frac{1}{2}(d - 1)(d - 2)$'dir.
 :::
 
-İspat, $F$'nin indirgenemez olduğunu iki kez kullanır: derecesi daha küçük olan bir eğri $F$'nin bir parçasını içeremez. Genel olarak sınır yanlıştır. Üç farklı noktadan geçen üç doğru için $N = 3$ ve $\frac{1}{2}(d - 1)(d - 2) = 1$'dir. @exr:bzt-reducible-bound böyle eğriler için doğru sınırı bulur. İndirgenemez eğriler için eşitlik ortaya çıkar, örneğin katlılığı $d - 1$ olan bir nokta için (@prop:pcrv-monoid). Bölüm 9'da iki tarafın farkı, adi katlı noktaları olan bir eğrinin cinsi olacaktır.
+İspat, $F$'nin indirgenemez olduğunu iki kez kullanır: derecesi daha küçük olan bir eğri $F$'nin bir parçasını içeremez. Genel olarak sınır yanlıştır. İkişer ikişer üç farklı noktada kesişen üç doğru için $N = 3$ ve $\frac{1}{2}(d - 1)(d - 2) = 1$'dir. @exr:bzt-reducible-bound böyle eğriler için doğru sınırı bulur. İndirgenemez eğriler için eşitlik ortaya çıkar, örneğin katlılığı $d - 1$ olan bir nokta için (@prop:pcrv-monoid). Bölüm 9'da iki tarafın farkı, adi katlı noktaları olan bir eğrinin cinsi olacaktır.
 
 ## Büküm noktalarını saymak
 

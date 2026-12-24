@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/P1-probability/05-discrete-distributions/summary.md
-source_hash: "f2c8d743"
+source_hash: "8c66fe46"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\operatorname{Ber}(p)$ | başarı olasılığı p olan Bernoulli dağılımı | @sec:dl-binomial |
-| $\operatorname{Bin}(n, p)$ | n bağımsız denemedeki başarı sayısının binom dağılımı | @sec:dl-binomial |
+| $\operatorname{Ber}(p)$ | başarı olasılığı $p$ olan Bernoulli dağılımı | @sec:dl-binomial |
+| $\operatorname{Bin}(n, p)$ | $n$ bağımsız denemedeki başarı sayısının binom dağılımı | @sec:dl-binomial |
 | $\operatorname{Geom}(p)$ | ilk başarının geldiği denemenin geometrik dağılımı | @sec:dl-geometric |
-| $\operatorname{NegBin}(r, p)$ | r'inci başarının geldiği denemenin negatif binom dağılımı | @sec:dl-geometric |
-| $\operatorname{Hyp}(N, K, n)$ | geri koymadan yapılan n çekilişteki kırmızı top sayısının hipergeometrik dağılımı | @sec:dl-hypergeometric |
-| $\operatorname{Poisson}(\lambda)$ | ortalaması lambda olan Poisson dağılımı | @sec:dl-poisson |
+| $\operatorname{NegBin}(r, p)$ | $r$'inci başarının geldiği denemenin negatif binom dağılımı | @sec:dl-geometric |
+| $\operatorname{Hyp}(N, K, n)$ | geri koymadan yapılan $n$ çekilişteki kırmızı top sayısının hipergeometrik dağılımı | @sec:dl-hypergeometric |
+| $\operatorname{Poisson}(\lambda)$ | ortalaması $\lambda$ olan Poisson dağılımı | @sec:dl-poisson |

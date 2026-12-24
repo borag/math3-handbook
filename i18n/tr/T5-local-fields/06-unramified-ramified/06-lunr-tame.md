@@ -1,7 +1,7 @@
 ---
 title: "Uysal genişlemeler"
 source: content/T5-local-fields/06-unramified-ramified/06-lunr-tame.md
-source_hash: "f54bf6ea"
+source_hash: "f358b7de"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $$ L = K(\Pi) , \qquad \Pi^e = \pi' . $$ {#eq:lunr-tame}
 1\. madde geçerlidir, çünkü $x^e - \pi'$ bir Eisenstein polinomudur. 2\. madde için $\Pi_0$, $L$'nin herhangi bir yerel üreteci olsun. O zaman $u \in U_L$ ile $\Pi_0^e = u\pi$'dir. $L$ ve $K$'nin kalan sınıfı cisimleri eşittir, dolayısıyla $u$'nun sınıfında bir $w \in U_K$ vardır. O zaman $u/w \in U_L^{(1)}$'dir. $e$ sayısı $L$'nin bir birimidir, dolayısıyla @prop:lhen-powers gereğince $z^e = u/w$ olan bir $z \in U_L$ vardır. $\Pi = \Pi_0/z$ ve $\pi' = w\pi$ koyuyoruz. O zaman $\Pi^e = w\pi = \pi'$'dür ve @thm:lunr-eisenstein gereğince $L = K(\Pi)$'dir.
 :::
 
-Sözle: yerel üreteci, $e$-inci kuvveti $K$'de oluncaya kadar bir esas birim çarpanıyla değiştiriyoruz. Bu işe yarar, çünkü her esas birimin bir $e$-inci kökü vardır. $p \mid e$ için bu yanlıştır ve bu yüzden teorem de orada yanlıştır: $\mathbb{Q}_2(\sqrt3)$'ü bir yerel üretecin karekökü üretmez.
+Sözle: yerel üreteci, $e$-inci kuvveti $K$'de oluncaya kadar bir esas birimle çarpıyoruz. Bu işe yarar, çünkü her esas birimin bir $e$-inci kökü vardır. $p \mid e$ için bu yanlıştır ve bu yüzden teorem de orada yanlıştır: $\mathbb{Q}_2(\sqrt3)$'ü bir yerel üretecin karekökü üretmez.
 
 ::: corollary cor:lunr-tame-count (Uysal genişlemelerin sayısı) {lean="none: the proof needs the description of the tame extensions by roots of uniformizers, which this library has not stated yet"}
 $K$, $k = \mathbb{F}_q$ olan bir yerel cisim ve $e$, $q$ ile aralarında asal olsun. $g = \gcd(e, q - 1)$ koyun. $e$ dereceli tam dallanan genişlemeler, $K$ üzerinde izomorfizmaya göre $g$ sınıf oluşturur. Her sınıf $\bar K$'nin $\frac eg$ alt cisminden oluşur, dolayısıyla toplam $e$ alt cisim vardır.

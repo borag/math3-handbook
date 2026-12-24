@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/T5-local-fields/04-complete-dvrs/summary.md
-source_hash: "ea75b250"
+source_hash: "935be6b9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,9 +21,9 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $e_K$ | K'nin mutlak dallanma indeksi, p'nin değerlemesi | @sec:lcdv-modules |
-| $[a]$ | kalan sınıfı cisminin bir a elemanının Teichmüller temsilcisi | @sec:lcdv-teichmuller |
-| $U_K^{(n)}$ | n-inci yüksek birim grubu, bir yerel üretecin n-inci kuvveti modülünde 1 olan birimler | @sec:lcdv-filtration |
-| $\log u$ | bir u esas biriminin p-adik logaritması | @sec:lcdv-logarithm |
-| $\exp x$ | p-adik üstel fonksiyon, değerlemesi büyük olan x için x^n/n!'lerin toplamı | @sec:lcdv-logarithm |
-| $\mu_m(K)$ | K'nin x^m = 1 olan x elemanlarının grubu | @sec:lcdv-powers |
+| $e_K$ | $K$'nin mutlak dallanma indeksi, $p$'nin değerlemesi | @sec:lcdv-modules |
+| $[a]$ | kalan sınıfı cisminin bir $a$ elemanının Teichmüller temsilcisi | @sec:lcdv-teichmuller |
+| $U_K^{(n)}$ | $n$-inci yüksek birim grubu, bir yerel üretecin $n$-inci kuvveti modülünde 1 olan birimler | @sec:lcdv-filtration |
+| $\log u$ | bir $u$ esas biriminin $p$-adik logaritması | @sec:lcdv-logarithm |
+| $\exp x$ | $p$-adik üstel fonksiyon, değerlemesi büyük olan $x$ için $x^n/n!$'lerin toplamı | @sec:lcdv-logarithm |
+| $\mu_m(K)$ | $K$'nin $x^m = 1$ olan $x$ elemanlarının grubu | @sec:lcdv-powers |

@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: bir kümenin büyüklüğü"
 source: content/T5-local-fields/02-completions/10-lcmp-link-n6.md
-source_hash: "7c30d3df"
+source_hash: "1f038ed5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

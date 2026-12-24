@@ -1,7 +1,7 @@
 ---
 title: "Dallanma grupları"
 source: content/T5-local-fields/07-ramification-groups/03-lrmg-lower.md
-source_hash: "d96eb2ce"
+source_hash: "b70bf450"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Bölümün başındaki @fig:lrmg-chain zincirin bir haritasıdır. Sıradaki kı
 ::: example ex:lrmg-zeta-eight (Sekizinci birim kökler)
 $L = \mathbb{Q}_2(\zeta_8)$ olsun. Açılışta $i_G(\sigma_3) = i_G(\sigma_7) = 2$ ve $i_G(\sigma_5) = 4$ bulduk. Demek ki
 $$ G = G_0 = G_1 , \qquad G_2 = G_3 = \{1, \sigma_5\} , \qquad G_4 = 1 . $$
-Sıçramalar $1$ ve $3$'tür. $\sigma_5$'in cismi $\mathbb{Q}_2(\zeta^2) = \mathbb{Q}_2(i)$'dir. 5. madde gereğince $L/\mathbb{Q}_2(i)$ genişlemesinin biricik sıçraması $3$'tür.
+Sıçramalar $1$ ve $3$'tür. $\sigma_5$'in sabit cismi $\mathbb{Q}_2(\zeta^2) = \mathbb{Q}_2(i)$'dir. 5. madde gereğince $L/\mathbb{Q}_2(i)$ genişlemesinin biricik sıçraması $3$'tür.
 :::
 
 ::: example ex:lrmg-zeta-nine (Dokuzuncu birim kökler)

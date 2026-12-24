@@ -1,12 +1,12 @@
 ---
 title: "Çizgeler ve buketler"
 source: content/G5-algebraic-topology/03-van-kampen/04-svk-graphs.md
-source_hash: "b346faae"
+source_hash: "1030526f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-C1, bağlantılı sonlu bir çizgenin homotopi tipinin çemberlerin bir kama toplamınınki olduğunu ispatladı (@prop:htpy-graph-wedge). @prop:svk-wedge ile artık bu kama toplamının grubunu biliyoruz. Bu kısım, herhangi sayıda ayrıtı olan çizgeleri tanımlar ve bir çizgenin grubunu doğrudan bir maksimal ağaçtan, resimden okuyabileceğimiz serbest bir tabanla hesaplar.
+Bölüm 1, bağlantılı sonlu bir çizgenin homotopi tipinin çemberlerin bir kama toplamınınki olduğunu ispatladı (@prop:htpy-graph-wedge). @prop:svk-wedge ile artık bu kama toplamının grubunu biliyoruz. Bu kısım, herhangi sayıda ayrıtı olan çizgeleri tanımlar ve bir çizgenin grubunu doğrudan bir maksimal ağaçtan, resimden okuyabileceğimiz serbest bir tabanla hesaplar.
 
 ## Çizgeler ve ağaçlar
 
@@ -14,9 +14,9 @@ C1, bağlantılı sonlu bir çizgenin homotopi tipinin çemberlerin bir kama top
 Bir köşeler kümesi $X^0$, bir ayrıtlar kümesi $E$ ve her $e$ ayrıtı için $X^0$'da, eşit olabilen bir başlangıç ve bir bitiş ile verilen $X$'e **topolojik çizge** (topological graph) denir. Uzay olarak $X$, $X^0$'ın ve her ayrıt için $I$'nın bir $I_e$ kopyasının ayrık birleşiminin bir bölüm uzayıdır. Bu uzayda $0 \in I_e$, $e$'nin başlangıcına, $1 \in I_e$ ise bitişine yapıştırılır. $I_e$'nin görüntüsü kapalı $e$ ayrıtıdır.
 :::
 
-Bölüm topolojisinin tanımı gereğince bir $W \subseteq X$ kümesi ancak ve ancak her $I_e$'deki ters görüntüsü açık ise ve $W \cap X^0$, ayrık $X^0$ uzayında açık ise açıktır; bu ikincisi bir koşul değildir. Aynısı kapalı kümeler için geçerlidir. Bir *alt çizge*, ayrıtlarının uçlarını içeren, köşelerin ve kapalı ayrıtların bir birleşimidir. Yukarıdaki ölçüt gereğince her alt çizge kapalıdır. Sonlu bir çizge, C1'deki sonlu çizgedir. Bir çizge ancak ve ancak yol bağlantılı ise bağlantılıdır. Bunun nedeni şudur: her nokta bir köşeye giden bir yol üzerindedir ve bir yolun bir köşeden ulaşabildiği köşeler açık ve kapalı bir alt çizge gerer.
+Bölüm topolojisinin tanımı gereğince bir $W \subseteq X$ kümesi ancak ve ancak her $I_e$'deki ters görüntüsü açık ise ve $W \cap X^0$, ayrık $X^0$ uzayında açık ise açıktır; bu ikincisi bir koşul değildir. Aynısı kapalı kümeler için geçerlidir. Bir *alt çizge*, ayrıtlarının uçlarını içeren, köşelerin ve kapalı ayrıtların bir birleşimidir. Yukarıdaki ölçüt gereğince her alt çizge kapalıdır. Sonlu bir çizge, Bölüm 1'deki sonlu çizgedir. Bir çizge ancak ve ancak yol bağlantılı ise bağlantılıdır. Bunun nedeni şudur: her nokta bir köşeye giden bir yol üzerindedir ve bir yolun bir köşeden ulaşabildiği köşeler açık ve kapalı bir alt çizge gerer.
 
-Bir *ağaç*, C1'deki gibi, uzunluğu pozitif olan hiçbir kapalı yürüyüşün farklı ayrıtlardan geçmediği bağlantılı bir çizgedir. Sonlu bir ağaç büzülebilirdir (@lem:htpy-tree). Sonsuz sayıda ayrıtı olan bir ağaç da büzülebilirdir. @lem:htpy-tree lemmasındaki tümevarım artık sona ermez; @exr:svk-tree-contractible bütün ağaçlar için başka bir ispat verir [@hatcher2002, Kısım 1.A].
+Bir *ağaç*, Bölüm 1'deki gibi, uzunluğu pozitif olan hiçbir kapalı yürüyüşün farklı ayrıtlardan geçmediği bağlantılı bir çizgedir. Sonlu bir ağaç büzülebilirdir (@lem:htpy-tree). Sonsuz sayıda ayrıtı olan bir ağaç da büzülebilirdir. @lem:htpy-tree lemmasındaki tümevarım artık sona ermez; @exr:svk-tree-contractible bütün ağaçlar için başka bir ispat verir [@hatcher2002, Kısım 1.A].
 
 ::: definition def:svk-maximal-tree (Maksimal ağaç)
 Bir $X$ çizgesinin, ağaç olan ve $X$'in her köşesini içeren bir alt çizgesine **maksimal ağaç** (maximal tree) denir.
@@ -32,7 +32,7 @@ Her bağlantılı $X$ çizgesinin bir maksimal ağacı vardır.
 $X$'in ağaç olan alt çizgelerini içermeyle sıralayın. Tek bir köşe bunlardan biridir. Ağaçlardan oluşan bir zincirin birleşimi bir ağaçtır. Bağlantılıdır, çünkü herhangi iki noktası zincirin bir ağacındadır. Döngüsü yoktur, çünkü farklı ayrıtlardan geçen kapalı bir yürüyüş sonlu sayıda ayrıt kullanır ve bunların hepsi zincirin bir ağacındadır. Zorn lemması (@thm:cho-zorn) gereğince içermeye göre maksimal olan bir $T$ ağacı vardır. $X$'in bir köşesinin $T$'de olmadığını varsayın. $X$ bağlantılı olduğundan bir $e$ ayrıtının bir ucu $T$'de, öteki $v$ ucu $T$'nin dışındadır. Öyle olmasaydı, $T$'nin köşeleri aralarındaki ayrıtlarla ve öteki köşeler aralarındaki ayrıtlarla, birleşimi $X$ olan, ikisi de kapalı, ayrık ve boş olmayan iki alt çizge olurdu. O zaman $T \cup e$, $T$'den büyük bir ağaçtır ve bu olamaz.
 :::
 
-Sonlu bir çizge için C1, Zorn lemmasına gerek duymadan, her seferinde bir ayrıt ekleyerek bir maksimal ağaç kurar. $V$ köşesi olan sonlu bir ağacın $V - 1$ ayrıtı vardır. @fig:svk-maximal-tree, $5$ köşesi olan bir çizgede bir maksimal ağaç gösterir.
+Sonlu bir çizge için Bölüm 1, Zorn lemmasına gerek duymadan, her seferinde bir ayrıt ekleyerek bir maksimal ağaç kurar. $V$ köşesi olan sonlu bir ağacın $V - 1$ ayrıtı vardır. @fig:svk-maximal-tree, $5$ köşesi olan bir çizgede bir maksimal ağaç gösterir.
 
 ::: figure fig:svk-maximal-tree {fig=g5-svk-maximal-tree width=0.75}
 $5$ köşesi ve $7$ ayrıtı olan bir çizge. Kalın dört ayrıt bir $T$ maksimal ağacı oluşturur. İnce üç ayrıt $e_1$, $e_2$ ve $e_3$, $T$'nin dışındadır. Her biri, $T$'de $x_0$'dan $e_i$'nin başlangıcına, sonra $e_i$ boyunca ve $T$'de geriye giden $\gamma_{e_i}$ ilmeğini verir. Çizgenin grubu bu üç ilmek üzerinde serbesttir.

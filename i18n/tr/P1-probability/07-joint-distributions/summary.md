@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/P1-probability/07-joint-distributions/summary.md
-source_hash: "4750ad89"
+source_hash: "316b15da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,10 +19,10 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $F_{X,Y}(x, y)$ | (X, Y) ikilisinin ortak dağılım fonksiyonu | @sec:jd-random-vectors |
-| $\mu_{X,Y}$ | (X, Y) ikilisinin ortak dağılımı | @sec:jd-random-vectors |
+| $F_{X,Y}(x, y)$ | $(X, Y)$ ikilisinin ortak dağılım fonksiyonu | @sec:jd-random-vectors |
+| $\mu_{X,Y}$ | $(X, Y)$ ikilisinin ortak dağılımı | @sec:jd-random-vectors |
 | $p_{X,Y}(x, y)$ | kesikli bir ikilinin ortak olasılık kütle fonksiyonu | @sec:jd-joint-densities |
 | $f_{X,Y}(x, y)$ | bir ikilinin ortak yoğunluğu | @sec:jd-joint-densities |
 | $p * q$, $f * g$ | iki olasılık kütle fonksiyonunun ya da iki yoğunluğun evrişimi | @sec:jd-sums |
-| $\operatorname{Cov}(X, Y)$ | X ile Y'nin kovaryansı | @sec:jd-covariance |
-| $\rho(X, Y)$ | X ile Y'nin korelasyon katsayısı | @sec:jd-covariance |
+| $\operatorname{Cov}(X, Y)$ | $X$ ile $Y$'nin kovaryansı | @sec:jd-covariance |
+| $\rho(X, Y)$ | $X$ ile $Y$'nin korelasyon katsayısı | @sec:jd-covariance |

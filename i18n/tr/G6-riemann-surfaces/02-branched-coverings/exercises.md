@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G6-riemann-surfaces/02-branched-coverings/exercises.md
-source_hash: "d4fe0893"
+source_hash: "5e6f0159"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -103,7 +103,7 @@ $G$, cinsi $g \ge 2$ olan bir yüzey üzerinde $|G| < 84 (g - 1)$ ile etki etsin
 Hurwitz, $\mathbb{P}^1$'in dal noktaları verilmiş dallanmış örtülerini, permütasyon listelerini sayarak saydı.
 
 1. $B$ sonlu olsun ve boş olmasın. Derecesi $2$ ve dal kümesi tam olarak $B$ olan dallanmış bir örtünün ancak ve ancak $|B|$ çift sayı ise var olduğunu ve biricik olduğunu gösterin.
-2. $B$'nin dört noktası olsun. $S_3$ içindeki, çarpımı $1$ olan ve geçişli bir grup üreten dört transpozisyonluk listeleri sayın. İzomorfizma farkıyla, $B$'nin her noktasının üzerinde basit bir dal noktası olan, derecesi $3$ olan $4$ örtü bulunduğunu gösterin.
+2. $B$'nin dört noktası olsun. $S_3$ içindeki, çarpımı $1$ olan ve geçişli bir grup üreten dört transpozisyonluk listeleri sayın. İzomorfizma farkıyla, $B$'nin her noktasının üzerinde basit bir dallanma noktası olan, derecesi $3$ olan $4$ örtü bulunduğunu gösterin.
 3. Bu örtülerin cinsini bulun.
 :::
 

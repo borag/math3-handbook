@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A3-groups/04-group-actions/summary.md
-source_hash: "9b6c6e21"
+source_hash: "1e0e403a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,10 +19,10 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $G \cdot x$ | x'in yörüngesi | @sec:act-orbits |
-| $G_x$ | x'in sabitleyeni | @sec:act-orbits |
-| $X^g$ | g'nin sabit bıraktığı noktalar | @sec:act-orbits |
-| $X^G$ | G'nin her elemanının sabit bıraktığı noktalar | @sec:act-orbits |
-| $\operatorname{cl}(x)$ | x'in eşlenik sınıfı | @sec:act-class-equation |
-| $C_G(x)$ | x'in merkezleyeni | @sec:act-class-equation |
-| $N_G(H)$ | H alt grubunun normalleyeni | @sec:act-class-equation |
+| $G \cdot x$ | $x$'in yörüngesi | @sec:act-orbits |
+| $G_x$ | $x$'in sabitleyeni | @sec:act-orbits |
+| $X^g$ | $g$'nin sabit bıraktığı noktalar | @sec:act-orbits |
+| $X^G$ | $G$'nin her elemanının sabit bıraktığı noktalar | @sec:act-orbits |
+| $\operatorname{cl}(x)$ | $x$'in eşlenik sınıfı | @sec:act-class-equation |
+| $C_G(x)$ | $x$'in merkezleyeni | @sec:act-class-equation |
+| $N_G(H)$ | $H$ alt grubunun normalleyeni | @sec:act-class-equation |

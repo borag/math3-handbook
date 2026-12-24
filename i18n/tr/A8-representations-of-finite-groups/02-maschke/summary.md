@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A8-representations-of-finite-groups/02-maschke/summary.md
-source_hash: "4535ac11"
+source_hash: "d361b98e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ reviewed_by: ""
 | --- | --- | --- |
 | $\bar{\pi}$ | bir izdüşümün $G$ üzerinden ortalaması | @sec:msk-maschke |
 | $e$ | $k[G]$'nin $\frac{1}{\lvert G \rvert}\sum_g g$ ortalama alma elemanı | @sec:msk-averaging |
-| $\langle u, v \rangle_G$ | ortalaması alınmış, G altında değişmez iç çarpım | @sec:msk-unitary |
-| $m_W(V)$ | indirgenemez bir W'nin V'deki katlılığı | @sec:msk-isotypic |
-| $V_W$ | W tipindeki izotipik bileşen | @sec:msk-isotypic |
-| $\hat{f}(\rho)$ | f'nin bir temsildeki Fourier dönüşümü | @sec:msk-group-algebra |
+| $\langle u, v \rangle_G$ | ortalaması alınmış, $G$ altında değişmez iç çarpım | @sec:msk-unitary |
+| $m_W(V)$ | indirgenemez bir $W$'nin $V$'deki katlılığı | @sec:msk-isotypic |
+| $V_W$ | $W$ tipindeki izotipik bileşen | @sec:msk-isotypic |
+| $\hat{f}(\rho)$ | $f$'nin bir temsildeki Fourier dönüşümü | @sec:msk-group-algebra |

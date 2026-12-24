@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/D4-probabilistic-method/09-janson/summary.md
-source_hash: "64e1d869"
+source_hash: "c812647d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,10 +19,10 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $i \sim j$ | i ≠ j olmak üzere B_i ve B_j kümelerinin kesişimi boş değildir | @sec:jsn-opening |
-| $\mu$ | A_i olaylarının olasılıklarının toplamı | @sec:jsn-opening |
-| $\Delta$ | i ∼ j olan sıralı ikililer üzerinden P(A_i ve A_j) toplamı | @sec:jsn-opening |
-| $S_r$ | X'in r'li binom katsayısının beklenen değeri | @sec:jsn-poisson |
-| $\omega(G)$ | bir G çizgesinin klik sayısı | @sec:jsn-clique |
-| $\alpha(G)$ | bir G çizgesinin bağımsızlık sayısı | @sec:jsn-clique |
-| $\chi(G)$ | bir G çizgesinin kromatik sayısı | @sec:jsn-chromatic |
+| $i \sim j$ | $i \ne j$ olmak üzere $B_i$ ve $B_j$ kümelerinin kesişimi boş değildir | @sec:jsn-opening |
+| $\mu$ | $A_i$ olaylarının olasılıklarının toplamı | @sec:jsn-opening |
+| $\Delta$ | $i \sim j$ olan sıralı ikililer üzerinden $\mathbb{P}(A_i \cap A_j)$ toplamı | @sec:jsn-opening |
+| $S_r$ | $X$'in $r$'li binom katsayısının beklenen değeri | @sec:jsn-poisson |
+| $\omega(G)$ | bir $G$ çizgesinin klik sayısı | @sec:jsn-clique |
+| $\alpha(G)$ | bir $G$ çizgesinin bağımsızlık sayısı | @sec:jsn-clique |
+| $\chi(G)$ | bir $G$ çizgesinin kromatik sayısı | @sec:jsn-chromatic |

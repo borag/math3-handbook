@@ -1,7 +1,7 @@
 ---
 title: İdealler ve cisimler
 source: content/A4-rings/01-rings-ideals/07-rng-simple.md
-source_hash: "690cc485"
+source_hash: "be8caba0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Tersine, tek ideallerin $0$ ve $R$ olduğunu varsayalım ve $a \neq 0$ alalım. 
 
 $n \geq 2$ olan $\mathbb{Z}/n$ için teorem @sec:rng-ideals ile uyumludur. $\mathbb{Z}/n$ halkasının idealleri $n$'nin bölenlerine karşılık gelir. Bu yüzden $n$ asal olduğunda tam iki ideali vardır. Böylece $\mathbb{Z}/n$ ancak ve ancak $n$ asal ise bir cisimdir. Bunu @prop:rng-zn-unit-or-zero-divisor da verir.
 
-Aynı ispat, değişmeli olmayan bir $D$ bölme halkası için de işler: sıfırdan farklı bir sol ideal, sağ ideal ya da iki yanlı ideal bir tersinir eleman içerir, dolayısıyla $D$'ye eşittir. İspatın karşıt yönü ise, bir sonraki alt kısmın gösterdiği gibi, değişmeliliğe ihtiyaç duyar.
+Aynı ispat, değişmeli olmayan bir $D$ bölme halkası için de işler: sıfırdan farklı bir sol ideal, sağ ideal ya da iki yanlı ideal bir tersinir eleman içerir, dolayısıyla $D$'ye eşittir. İspatın karşıt yönü ise, aşağıda matris halkaları üzerine olan alt kısmın gösterdiği gibi, değişmeliliğe ihtiyaç duyar.
 
 ## Bir cisimden çıkan homomorfizmalar
 

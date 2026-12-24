@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/summary.md
-source_hash: "8c5a77c9"
+source_hash: "916f1c0a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,6 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\nu(\chi)$ | bir chi karakterinin Frobenius-Schur göstergesi | @sec:fsi-indicator |
-| $W_{\mathbb{C}}$ | gerçek bir W temsilinin karmaşıklaştırması | @sec:fsi-real-algebra |
-| $m_F(\chi)$ | chi'nin F cismi üzerindeki Schur indeksi | @sec:fsi-real-algebra |
+| $\nu(\chi)$ | bir $\chi$ karakterinin Frobenius-Schur göstergesi | @sec:fsi-indicator |
+| $W_{\mathbb{C}}$ | gerçek bir $W$ temsilinin karmaşıklaştırması | @sec:fsi-real-algebra |
+| $m_F(\chi)$ | $\chi$'nin $F$ cismi üzerindeki Schur indeksi | @sec:fsi-real-algebra |

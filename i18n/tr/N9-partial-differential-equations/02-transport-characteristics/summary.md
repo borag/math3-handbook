@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N9-partial-differential-equations/02-transport-characteristics/summary.md
-source_hash: "3622e249"
+source_hash: "ccad57d4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,10 +19,10 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\varphi_t$ | b alanının akışı; phi_t(xi), xi'den başlayan parçacığın t anındaki yeridir | @sec:pfo-flow |
-| $T$ | kırılma zamanı, 0 <= t < T için bir C^1 çözümün var olduğu en büyük T | @sec:pfo-breaking |
-| $J_t$ | akışın det D phi_t Jacobi determinantı | @sec:pfo-continuity |
-| $S(a)$ | yenidoğanların a yaşına ulaşan oranı | @sec:pfo-population |
+| $\varphi_t$ | $b$ alanının akışı; $\varphi_t(\xi)$, $\xi$'den başlayan parçacığın $t$ anındaki yeridir | @sec:pfo-flow |
+| $T$ | kırılma zamanı, $0 \le t < T$ için bir $C^1$ çözümün var olduğu en büyük $T$ | @sec:pfo-breaking |
+| $J_t$ | akışın $\det D \varphi_t$ Jacobi determinantı | @sec:pfo-continuity |
+| $S(a)$ | yenidoğanların $a$ yaşına ulaşan oranı | @sec:pfo-population |
 | $R_0$ | bir yenidoğanın yaşamı boyunca yaptığı doğumların ortalama sayısı | @sec:pfo-population |
-| $\lambda$ | b tau / h Courant sayısı | @sec:pfo-upwind |
-| $U_j^k$ | x = jh ve t = k tau'da hesaplanan değer | @sec:pfo-upwind |
+| $\lambda$ | $b \tau/h$ Courant sayısı | @sec:pfo-upwind |
+| $U_j^k$ | şemanın $x = jh$ ve $t = k \tau$'da hesapladığı değer | @sec:pfo-upwind |

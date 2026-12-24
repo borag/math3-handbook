@@ -1,7 +1,7 @@
 ---
 title: Daldırılmış altmanifoldlar
 source: content/G4-manifolds/03-submersions-immersions/07-sie-immersed.md
-source_hash: "5e421126"
+source_hash: "b079ade2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Böylece $E$'nin bir daldırılmış altmanifold olarak iki yapısı vardır: $E
 
 $S \subseteq M$ bir altmanifold ve $G \colon P \to M$ değerleri $S$'de olan pürüzsüz bir dönüşüm olsun. $G$, $S$'ye giden bir dönüşüm olarak pürüzsüz müdür? Gömülü altmanifoldlar için cevap her zaman evettir. Daldırılmış altmanifoldlar için tek engel sürekliliktir.
 
-::: theorem thm:sie-immersed-smooth (Altmanifoldlara giden dönüşümler)
+::: theorem thm:sie-immersed-smooth (Altmanifoldlara giden dönüşümler) {lean="none: the proof needs the slice chart theorem, which this library has not stated yet"}
 $S \subseteq M$ bir daldırılmış altmanifold ve $G \colon P \to M$, $G(P) \subseteq S$ olan pürüzsüz bir dönüşüm olsun.
 
 1. $G$, $S$'ye giden bir dönüşüm olarak sürekliyse, $S$'ye giden bir dönüşüm olarak pürüzsüzdür.

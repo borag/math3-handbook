@@ -1,7 +1,7 @@
 ---
 title: Bağımlı tiplerle tip denetimi
 source: content/F7-type-theory/07-dependent-types/06-dept-checking.md
-source_hash: "dfd2d603"
+source_hash: "1d82d2d0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$ \dfrac{\Gamma \vdash t : A \quad \Gamma \vdash B : s \quad A \equiv B}{\Gamma
 
 $s : s'$ ve $s : s''$ aksiyomlarından $s' = s''$, $(s_1, s_2, s_3)$ ve $(s_1, s_2, s_3')$ kurallarından da $s_3 = s_3'$ çıkıyorsa bir saf tip sistemine fonksiyonel denir. Çevrim kuralının sonucu, öncülüyle aynı terimi taşır. Bu yüzden bir denetleyici kuralı nerede kullanacağını bilmeli ve $A \equiv B$ olup olmadığına karar vermelidir. Aşağıdaki teorem ikinci sorunu, iki yönlü denetim ise birinci sorunu çözer.
 
-::: theorem thm:dept-decidable (Çevrime karar vermek)
+::: theorem thm:dept-decidable (Çevrime karar vermek) {lean="none: the proof needs the confluence of beta reduction on all terms and the normalization of typed terms, which are long"}
 1. @def:dept-conversion içindeki adımlar konfluenttir ve $A \equiv B$ ancak ve ancak $A$ ile $B$ ortak bir terime indirgenirse geçerlidir.
 2. $A$ ve $B$ güçlü normalleşen ise $A \equiv B$ ancak ve ancak normal biçimleri bağlı değişkenlerin adları farkıyla eşitse geçerlidir. Dolayısıyla çevrim, güçlü normalleşen terimler üzerinde karar verilebilirdir.
 3. Tipli terimleri güçlü normalleşen fonksiyonel bir saf tip sisteminde, örneğin λ-küpünün her köşesinde, $\Gamma \vdash t : A$ yargısı karar verilebilirdir.
@@ -76,7 +76,7 @@ Madde 2 için: normal bir terim bir λ, bir ikili, bir sıra, bir Π-tipi, bir �
 
 Normal olmayan bir terim tip notları gerektirir: $(\lambda x.\,x)\,\mathrm{zero}$ içinde baştaki λ yalnızca denetlenebilir, ama $(\lambda x.\,x : \mathrm{Nat} \to \mathrm{Nat})\,\mathrm{zero}$ terimi $\mathrm{Nat}$ çıkarır.
 
-::: algorithm alg:dept-check (Π ve Σ için iki yönlü denetim)
+::: algorithm alg:dept-check (Π ve Σ için iki yönlü denetim) {lean="none: the terms in Lean have no Sigma types, no pairs and no signature"}
 Girdi: bir imza, bir bağlam ve bir $A$ tipiyle birlikte bir $c$ ya da bir $e$. Çıktı: kiplerin günlüğüyle birlikte başarı ya da $e$'nin tipi, ya da başarısız olan ilk kural.
 
 1. $c \Leftarrow A$ denetlemek için: $c$ bir λ ve $A$ bir Π-tipi ise ya da $c$ bir ikili ve $A$ bir Σ-tipi ise @eq:dept-check içindeki kuralı kullanın. Aksi hâlde $c \Rightarrow A'$ çıkarın ve $A' \equiv A$ olup olmadığını test edin.
@@ -136,7 +136,7 @@ dept: Vec zero and Vec (succ zero) are not convertible
 
 Bir terime ana dilde bir anlam verip onu normal bir terim olarak geri okumaya **değerlendirmeyle normalleştirme** (normalization by evaluation) denir. Bir λ bir Go kapanışı olur, böylece her β-adımını ana dil yapar. Bir değer bir kapanış, bir ikili, bir sıra, bir Π-tipi ya da Σ-tipi ya da başında bir değişken olan nötr bir değerdir.
 
-::: algorithm alg:dept-nbe (Değerlendirmeyle normalleştirme)
+::: algorithm alg:dept-nbe (Değerlendirmeyle normalleştirme) {lean="none: the evaluation into closures needs a domain of values, which is not yet defined in Lean"}
 Girdi: bir $t$ terimi ve her serbest değişken için bir değer. Çıktı: $t$'nin normal biçimi.
 
 1. Değerlendirin. Bir değişken kendi değerini, tanımlı bir sabit tanımının değerini alır. Bir λ, gövdeyi argümanı eklenmiş hâlde değerlendiren bir kapanış olur. $f\,a$ için $f$'nin kapanışını $a$'nın değeri üzerinde çağırın ya da $f$ kapanış vermiyorsa nötr bir uygulama kurun. İzdüşümler benzerdir ve bir $(c : A)$ tip notu $c$ gibi değerlendirilir.
@@ -190,7 +190,7 @@ fst ((λz. z), w) a  ⇝  a
 $(\lambda f\,x.\,f\,(f\,x))\,(\lambda y.\,\mathrm{succ}\,y)$ teriminin değerlendirmeyle normalleştirilmesi. Değerlendirme bir kapanış verir. Geri okuma onu yeni bir $x$ değişkeni üzerinde çağırır, bu da $\mathrm{succ}\,(\mathrm{succ}\,x)$ nötr değerini verir ve bunu $\lambda x$ altında geri okur.
 :::
 
-::: proposition prop:dept-nbe (Değerlendirmeyle normalleştirme doğrudur)
+::: proposition prop:dept-nbe (Değerlendirmeyle normalleştirme doğrudur) {lean="none: the proof needs a model of normalization by evaluation, which is long"}
 $t$ güçlü normalleşen bir terim olsun. O zaman her serbest değişkenin nötr bir değer olarak kendine gönderildiği @alg:dept-nbe, $t$ üzerinde sonlanır ve $t$'nin normal biçimini bağlı değişkenlerin adları farkıyla döndürür.
 :::
 

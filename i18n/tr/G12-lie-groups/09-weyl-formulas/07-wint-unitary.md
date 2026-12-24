@@ -1,7 +1,7 @@
 ---
 title: "Üniter grup"
 source: content/G12-lie-groups/09-weyl-formulas/07-wint-unitary.md
-source_hash: "9f8f97d0"
+source_hash: "8c84b023"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ $$ \chi_\lambda(\operatorname{diag}(z_1, \dots, z_{n-1}, 1)) = \sum_\mu \chi_\mu
 Bundan sonra, bütün $z \in U(1)^n$ için, @prop:wint-schur önermesinin 2. maddesi $c = z_n$ ile şunu verir:
 $$ \chi_\lambda(z_1, \dots, z_n) = \sum_\mu z_n^{|\lambda| - |\mu|}\,\chi_\mu(z_1, \dots, z_{n-1}) . $$ {#eq:wint-branch-weight}
 
-Yeniden kısıtlarız: $U(n - 2)$'ye ve böyle sürdürerek, bütün temsillerin birer doğru olduğu $U(1)$'e kadar.
+Yeniden kısıtlarız: $U(n - 2)$'ye ve böyle sürdürerek, bütün indirgenemez temsillerin birer doğru olduğu $U(1)$'e kadar.
 
 ::: definition def:wint-gelfand-tsetlin (Desen)
 Üst satırı $\lambda = (\lambda_1, \dots, \lambda_n)$ olan bir **Gelfand-Tsetlin deseni** (Gelfand-Tsetlin pattern), tam sayılardan oluşan, satırlarının uzunlukları $n, n - 1, \dots, 1$ ve ilk satırı $\lambda$ olan, komşu herhangi iki satırı @eq:wint-interlace koşulunu sağlayan bir üçgendir.

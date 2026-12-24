@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/T1-elementary-number-theory/11-primality-factoring/summary.md
-source_hash: "7c0b5a03"
+source_hash: "e14aff44"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,5 +18,5 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $F_n$ | Fermat sayısı 2^(2^n) + 1 | @sec:prt-proofs |
-| $M_p$ | Mersenne sayısı 2^p - 1 | @sec:prt-proofs |
+| $F_n$ | Fermat sayısı $2^{2^n} + 1$ | @sec:prt-proofs |
+| $M_p$ | Mersenne sayısı $2^p - 1$ | @sec:prt-proofs |

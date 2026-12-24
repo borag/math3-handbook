@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/summary.md
-source_hash: "bec66248"
+source_hash: "4a6dae68"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,4 +30,4 @@ reviewed_by: ""
 | $\chi_0$ | $\mathbb{F}_p^\times$'in aşikâr karakteri | @sec:cyfd-jacobi |
 | $g(\chi)$ | bir $\chi$ karakterinin Gauss toplamı | @sec:cyfd-jacobi |
 | $J(\chi, \psi)$ | $\chi$ ve $\psi$'nin Jacobi toplamı | @sec:cyfd-jacobi |
-| $C_i$ | üzerlerinde $\sigma_a$'nın $a^i$ ile çarpma olduğu, mertebesi $p$ olan sınıflar | @sec:cyfd-after |
+| $C_i$ | üzerlerinde $\sigma_a$'nın $a^i$ ile çarpma olduğu, mertebesi $1$ ya da $p$ olan sınıflar | @sec:cyfd-after |

@@ -1,7 +1,7 @@
 ---
 title: "Yarı uzay"
 source: content/N9-partial-differential-equations/04-green-poisson/03-pgn-half-space.md
-source_hash: "35970db0"
+source_hash: "f1ae449b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ $x = (1, 1)$ ve $y = (2, 1)$ için bu, $\frac{1}{2\pi} \log \frac{\sqrt5 \cdot 3
 $60°$'lik bir köşe beş görüntü, $\frac{\pi}{k}$'lik bir açı $2k - 1$ görüntü gerektirir. Açıların çoğunda görüntüler hiçbir zaman kapanmaz ya da içlerinden biri bölgenin kendisinin içine düşer. İki düzlem arasındaki bir levha için sonsuz bir görüntüler dizisi vardır.
 
 ::: check chk:pgn-half-space
-1. $\mathbb{R}^3$'te bir birim yük, iletken bir düzlemin üstünde, $a$ yüksekliğinde duruyor. Düzlem üzerindeki yük yoğunluğu nerede en büyüktür ve orada kaçtır?
+1. $\mathbb{R}^3$'te bir birim yük, iletken bir düzlemin üstünde, $a$ yüksekliğinde duruyor. Düzlem üzerindeki yük yoğunluğu nerede mutlak değerce en büyüktür ve orada kaçtır?
 2. $x = (0, x_n)$ ve $n = 2$ için $\int_{|y| < x_n} P(x, y) \, dy$ kaçtır?
 3. $|y| \to \infty$ iken $g \to 0$ olsun. $x_n \to \infty$ iken $u(0, x_n) \to 0$ olduğunu gösterin.
 :::

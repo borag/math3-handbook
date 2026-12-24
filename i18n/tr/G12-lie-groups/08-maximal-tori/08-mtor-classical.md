@@ -1,7 +1,7 @@
 ---
 title: "Klasik gruplar ve tekil küme"
 source: content/G12-lie-groups/08-maximal-tori/08-mtor-classical.md
-source_hash: "fe518d0b"
+source_hash: "4edc44d0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ $$ (\dim G - r - 2) + (r - 1) = \dim G - 3 . $$
 ::: example ex:mtor-singular (İki tekil küme)
 *$SU(2)$.* Burada $\alpha = 2\theta$ ve $U_\alpha = \{I, -I\}$'dır. $S_\alpha$ grubu aşikârdır ve $K_\alpha = G$'dir. Demek ki tekil küme $\pm I$ olmak üzere iki noktadan oluşur ve $0 = 3 - 3$'tür.
 
-*$SU(3)$.* $\alpha = \theta_1 - \theta_2$ için $U_\alpha$ grubu $\operatorname{diag}(z, z, z^{-2})$ matrislerinden oluşur. Bir çemberdir ve $K_\alpha \cong U(2)$'dir. $G/K_\alpha$ uzayı, boyutu $4$ olan karmaşık projektif düzlemdir. Demek ki tekil matrisler çift katlı bir özdeğeri olanlardır ve boyutu $5 = 8 - 3$ olan bir küme oluştururlar. $T$ simidinde tekil elemanlar üç çember oluşturur (@fig:mtor-singular).
+*$SU(3)$.* $\alpha = \theta_1 - \theta_2$ için $U_\alpha$ grubu $\operatorname{diag}(z, z, z^{-2})$ matrislerinden oluşur. Bir çemberdir ve $K_\alpha \cong U(2)$'dir. $G/K_\alpha$ uzayı, boyutu $4$ olan karmaşık projektif düzlemdir. Demek ki tekil matrisler en az iki özdeğeri eşit olanlardır ve boyutu $5 = 8 - 3$ olan bir küme oluştururlar. $T$ simidinde tekil elemanlar üç çember oluşturur (@fig:mtor-singular).
 :::
 
 ::: figure fig:mtor-singular {fig=g12-mtor-singular width=0.95}

@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/T1-elementary-number-theory/07-continued-fractions/summary.md
-source_hash: "ce9efd66"
+source_hash: "9c120630"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,8 +17,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $[a_0; a_1, \dots, a_n]$ | a_0 + 1/(a_1 + 1/(... + 1/a_n)) sürekli kesri | @sec:cfr-finite |
-| $x_k$ | x'in k. tam bölümü; x = [a_0; ..., a_{k-1}, x_k] | @sec:cfr-finite |
-| $p_n/q_n$ | bir sürekli kesrin en sade biçimdeki n. yakınsayanı | @sec:cfr-convergents |
-| $x'$ | x = (P + sqrt d)/Q karesel irrasyonelinin (P - sqrt d)/Q eşleniği | @sec:cfr-periodic |
+| $[a_0; a_1, \dots, a_n]$ | $a_0 + 1/(a_1 + 1/(\dots + 1/a_n))$ sürekli kesri | @sec:cfr-finite |
+| $x_k$ | $x$'in $k$. tam bölümü; $x = [a_0; a_1, \dots, a_{k-1}, x_k]$ | @sec:cfr-finite |
+| $p_n/q_n$ | bir sürekli kesrin en sade biçimdeki $n$. yakınsayanı | @sec:cfr-convergents |
+| $x'$ | $x = (P + \sqrt d)/Q$ karesel irrasyonelinin $(P - \sqrt d)/Q$ eşleniği | @sec:cfr-periodic |
 | $\overline{a_m, \dots, a_{m+k-1}}$ | periyodik bir sürekli kesrin periyodu | @sec:cfr-periodic |

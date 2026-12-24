@@ -1,14 +1,14 @@
 ---
 title: Abel-Ruffini teoremi
 source: content/A5-galois-theory/09-quintic/02-quin-abel-ruffini.md
-source_hash: "594cd29b"
+source_hash: "8a47256b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Genel polinomun grubu $S_n$'dir ve A3, $S_n$'nin ancak ve ancak $n \leq 4$ olduğunda çözülebilir olduğunu ispatladı. Galois ölçütü bu iki olguyu birleştirir.
 
-::: theorem thm:quin-abel-ruffini (Abel-Ruffini teoremi)
+::: theorem thm:quin-abel-ruffini (Abel-Ruffini teoremi) {lean="none: Mathlib does not compute the Galois group of the general polynomial over the field of symmetric functions, and the computation is left to a later pass"}
 $K$, karakteristiği 0 olan bir cisim olsun ve $n \geq 5$ olsun. O hâlde $n$. dereceden genel polinom, $K(s_1, \dots, s_n)$ üzerinde köklerle çözülebilir değildir.
 :::
 

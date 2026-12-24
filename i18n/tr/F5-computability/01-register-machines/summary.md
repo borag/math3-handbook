@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/F5-computability/01-register-machines/summary.md
-source_hash: "76b3d743"
+source_hash: "c7bea6a9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,4 +20,4 @@ reviewed_by: ""
 | $f(a) \downarrow$ | tanımlıdır; kısmi bir fonksiyonun değeri için söylenir | @sec:rgm-computable |
 | $f(a) \uparrow$ | tanımsızdır; kısmi bir fonksiyonun değeri için söylenir | @sec:rgm-computable |
 | $x \simeq y$ | Kleene eşitliği; iki taraf da tanımsızdır ya da ikisi de tanımlı ve eşittir | @sec:rgm-computable |
-| $\varphi_e$ | e numaralı programın hesapladığı kısmi fonksiyon | @sec:rgm-counting |
+| $\varphi_e$ | $e$ numaralı programın hesapladığı kısmi fonksiyon | @sec:rgm-counting |

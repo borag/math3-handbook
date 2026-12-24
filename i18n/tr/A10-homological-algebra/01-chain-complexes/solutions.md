@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/A10-homological-algebra/01-chain-complexes/solutions.md
-source_hash: "1afaadb6"
+source_hash: "37f35ad7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -139,7 +139,7 @@ $0 \to M' \to M \to M'' \to 0$ tam olsun ve onu bir $C$ kompleksi olarak okuyun.
 Bu, neyin beklendiğinin bir taslağıdır.
 
 1. Kohomoloji, $1 \leq k < n$ için, $0$ derecesinde $\mathbb{Z}$ ve $-k$ derecesinde rankı $\binom{n}{k+1}$ olan serbest bir gruptur. Çıktıyı bununla karşılaştırın. Matrislerin $\binom{n+1}{j}$ satırı ve bir sütununda yalnızca $j + 1$ tane sıfırdan farklı elemanı vardır.
-2. $p$ modülündeki rank en çok $\mathbb{Q}$ üzerindeki ranktır ve eşitlik ancak ve ancak $p$, Smith normal biçiminin hiçbir köşegen elemanını bölmüyorsa geçerlidir. Demek ki bulduğunuz en büyük rank asıl rank için bir alt sınırdır. $\mathbb{Q}$ üzerindeki rank eksi $p$ modülündeki rank, $p$'nin böldüğü sıfırdan farklı köşegen elemanlarının sayısıdır. Bu, $p$'nin hangi kuvvetinin onları böldüğünü söylemez. Denemediğiniz asallar hakkında hiçbir şey söylemez.
+2. $p$ modülündeki rank en çok $\mathbb{Q}$ üzerindeki ranktır ve eşitlik ancak ve ancak $p$, Smith normal biçiminin sıfırdan farklı hiçbir köşegen elemanını bölmüyorsa geçerlidir. Demek ki bulduğunuz en büyük rank asıl rank için bir alt sınırdır. $\mathbb{Q}$ üzerindeki rank eksi $p$ modülündeki rank, $p$'nin böldüğü sıfırdan farklı köşegen elemanlarının sayısıdır. Bu, $p$'nin hangi kuvvetinin onları böldüğünü söylemez. Denemediğiniz asallar hakkında hiçbir şey söylemez.
 3. Sıfırdan farklı elemanı az olan matrisler için yöntemleri ve makalenin ortaya çıkabilecek asalları nasıl bulduğunu karşılaştırın.
 :::
 

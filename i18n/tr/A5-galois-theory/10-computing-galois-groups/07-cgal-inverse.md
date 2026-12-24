@@ -1,7 +1,7 @@
 ---
 title: Ters problem
 source: content/A5-galois-theory/10-computing-galois-groups/07-cgal-inverse.md
-source_hash: "7f63fb96"
+source_hash: "be17a85e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Siklotomik cisimlerin grupları değişmelidir ve bu cisimlerin alt cisimleri her değişmeli grubu verir.
 
-::: theorem thm:cgal-abelian-inverse (Her sonlu değişmeli grup Q üzerinde ortaya çıkar)
+::: theorem thm:cgal-abelian-inverse (Her sonlu değişmeli grup Q üzerinde ortaya çıkar) {lean="none: the proof needs primes in arithmetic progressions, which is left to a later pass"}
 $A$ sonlu bir değişmeli grup olsun. O zaman bir siklotomik cismin içinde, $\operatorname{Gal}(E/\mathbb{Q}) \cong A$ olan bir $E/\mathbb{Q}$ Galois genişlemesi vardır.
 :::
 
@@ -35,7 +35,7 @@ Kronecker-Weber teoremi (@thm:cycl-kronecker-weber) karşıtını ekler: $\mathb
 
 Değişmeli olmayan gruplar için böyle düzenli bir cisim kaynağı yoktur. Ana araç Hilbert'in bir teoremidir. $f \in \mathbb{Q}(t)[x]$ polinomunun, rasyonel fonksiyonlar cismi $\mathbb{Q}(t)$ üzerinde bir Galois grubu vardır. Hilbert, $t$ değerlerinin çoğunun bu grubu koruduğunu gösterdi.
 
-::: proposition prop:cgal-hilbert-irreducibility (Hilbert'in indirgenemezlik teoremi)
+::: proposition prop:cgal-hilbert-irreducibility (Hilbert'in indirgenemezlik teoremi) {lean="none: Hilbert's irreducibility theorem is not in Mathlib, and its proof is beyond this volume"}
 $f \in \mathbb{Q}[t_1, \dots, t_k][x]$, $\mathbb{Q}(t_1, \dots, t_k)$ cismi üzerinde indirgenemez, ayrılabilir ve grubu $G$ olan bir polinom olsun. O zaman, $f(c, x)$ polinomunun $\mathbb{Q}$ üzerinde indirgenemez olduğu ve grubunun $G$ olduğu sonsuz sayıda $c \in \mathbb{Q}^k$ vardır.
 :::
 

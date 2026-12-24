@@ -1,7 +1,7 @@
 ---
 title: "Kurulan temsillerin karakterleri"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/02-chor-constructions.md
-source_hash: "31d09eb9"
+source_hash: "f1d4211a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Demek ki $G$'nin temsillerinin karakterleri toplama ve çarpma altında kapalıd
 
 $V \otimes V$ tensör karesinin $\tau(u \otimes v) = v \otimes u$ yer değiştirme dönüşümü vardır. A2, @prop:wedge-tensor-square gereğince $V \otimes V = \mathrm{Sym} \oplus \mathrm{Alt}$ olur; burada $\mathrm{Sym}$ ve $\mathrm{Alt}$, $\tau t = t$ ve $\tau t = -t$ olan tensörlerdir. Ayrıca $\mathrm{Sym} \cong S^2 V$ ve $\mathrm{Alt} \cong \Lambda^2 V$'dir. Yer değiştirme dönüşümü her $\rho(g) \otimes \rho(g)$ ile değişmelidir, bu yüzden iki parça da alt temsildir. Bunlara temsilin $S^2 V$ simetrik karesi ve $\Lambda^2 V$ dış karesi deriz.
 
-::: proposition prop:chor-sym-alt (Simetrik ve dış kareler)
+::: proposition prop:chor-sym-alt (Simetrik ve dış kareler) {lean="none: Mathlib has no symmetric or exterior square of a representation"}
 $\chi$, $V$'nin karakteri olsun. O zaman her $g \in G$ için şu geçerlidir:
 $$ \chi_{S^2 V}(g) = \frac{\chi(g)^2 + \chi(g^2)}{2}, \qquad \chi_{\Lambda^2 V}(g) = \frac{\chi(g)^2 - \chi(g^2)}{2}. $$
 :::

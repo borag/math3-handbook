@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A9-lie-algebras/08-weyl-group/summary.md
-source_hash: "90a243d8"
+source_hash: "70e7e7f6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,15 +20,15 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $W$, $W(\Phi)$ | Phi kök sisteminin Weyl grubu | @sec:wgrp-definition |
-| $s_i$ | alpha_i basit kökünün basit yansıması | @sec:wgrp-simple |
-| $a_{ij}$ | iki basit kökün 2(alpha_i, alpha_j)/(alpha_j, alpha_j) tam sayısı | @sec:wgrp-simple |
-| $\ell(w)$ | w'nin uzunluğu, çarpımı w olan basit yansımaların en küçük sayısı | @sec:wgrp-length |
-| $\operatorname{Inv}(w)$ | w'nin negatif köklere gönderdiği pozitif köklerin kümesi | @sec:wgrp-length |
-| $n(w)$ | Inv(w)'nin eleman sayısı, w'nin uzunluğuna eşit | @sec:wgrp-length |
+| $W$, $W(\Phi)$ | $\Phi$ kök sisteminin Weyl grubu | @sec:wgrp-definition |
+| $s_i$ | $\alpha_i$ basit kökünün basit yansıması | @sec:wgrp-simple |
+| $a_{ij}$ | iki basit kökün $2(\alpha_i, \alpha_j)/(\alpha_j, \alpha_j)$ tam sayısı | @sec:wgrp-simple |
+| $\ell(w)$ | $w$'nin uzunluğu, çarpımı $w$ olan basit yansımaların en küçük sayısı | @sec:wgrp-length |
+| $\operatorname{Inv}(w)$ | $w$'nin negatif köklere gönderdiği pozitif köklerin kümesi | @sec:wgrp-length |
+| $n(w)$ | $\operatorname{Inv}(w)$'nin eleman sayısı, $w$'nin uzunluğuna eşit | @sec:wgrp-length |
 | $C$, $\overline{C}$ | temel oda ve kapalı temel oda | @sec:wgrp-chambers |
-| $w_0$ | W'nin en uzun elemanı | @sec:wgrp-longest |
+| $w_0$ | $W$'nin en uzun elemanı | @sec:wgrp-longest |
 | $N$ | pozitif köklerin sayısı | @sec:wgrp-longest |
-| $m_{ij}$ | s_i ve s_j basit yansımalarının çarpımının mertebesi | @sec:wgrp-presentation |
+| $m_{ij}$ | $s_i$ ve $s_j$ basit yansımalarının çarpımının mertebesi | @sec:wgrp-presentation |
 | $c$ | bütün basit yansımaların, numaralarının sırasıyla çarpımı | @sec:wgrp-orders |
-| $h_W$ | Coxeter sayısı, c'nin mertebesi | @sec:wgrp-orders |
+| $h_W$ | Coxeter sayısı, $c$'nin mertebesi | @sec:wgrp-orders |

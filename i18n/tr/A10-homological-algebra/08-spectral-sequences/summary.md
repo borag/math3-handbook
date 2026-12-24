@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A10-homological-algebra/08-spectral-sequences/summary.md
-source_hash: "92afcdfc"
+source_hash: "60293f7f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,10 +20,10 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $E_r^{p,q}$ | bir spektral dizinin r. sayfasının (p, q) konumundaki terimi | @sec:spsq-pages |
-| $d_r$ | bir spektral dizinin r. sayfasının, çift derecesi (r, 1 - r) olan diferansiyeli | @sec:spsq-pages |
-| $Z_r^{p,q}$ | ilk sayfanın (p, q)'daki, r. sayfaya kadar yaşayan alt nesnesi | @sec:spsq-pages |
-| $B_r^{p,q}$ | ilk sayfanın (p, q)'daki, r. sayfadan önce kosınır olan alt nesnesi | @sec:spsq-pages |
-| $E_\infty^{p,q}$ | bir spektral dizinin limit sayfasının (p, q) konumundaki terimi | @sec:spsq-pages |
-| $F^pH^n$ | bir spektral dizinin H^n limiti üzerindeki azalan filtrasyonun p adımı | @sec:spsq-convergence |
+| $E_r^{p,q}$ | bir spektral dizinin $r$. sayfasının $(p, q)$ konumundaki terimi | @sec:spsq-pages |
+| $d_r$ | bir spektral dizinin $r$. sayfasının, çift derecesi $(r, 1 - r)$ olan diferansiyeli | @sec:spsq-pages |
+| $Z_r^{p,q}$ | ilk sayfanın $(p, q)$'daki, $r$. sayfaya kadar yaşayan alt nesnesi | @sec:spsq-pages |
+| $B_r^{p,q}$ | ilk sayfanın $(p, q)$'daki, $r$. sayfadan önce kosınır olan alt nesnesi | @sec:spsq-pages |
+| $E_\infty^{p,q}$ | bir spektral dizinin limit sayfasının $(p, q)$ konumundaki terimi | @sec:spsq-pages |
+| $F^pH^n$ | bir spektral dizinin $H^n$ limiti üzerindeki azalan filtrasyonun $p$ adımı | @sec:spsq-convergence |
 | $E_2^{p,q} \Rightarrow H^{p+q}$ | bir spektral dizinin limitine yakınsaması | @sec:spsq-convergence |

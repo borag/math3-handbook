@@ -1,7 +1,7 @@
 ---
 title: "Gerçek veride tanılar"
 source: content/C5-data-analysis/02-linear-models/05-linm-diagnostics.md
-source_hash: "72044965"
+source_hash: "258e04e8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Ortalamayla birlikte büyüyen bir yayılım, eşit varyans varsayımını bozar
 
 ## Yanıtın dönüşümleri
 
-$y$ yakıt ekonomisi, galon başına bir uzaklıktır. 100 mil başına galon cinsinden $100/y$ yakıt tüketimi ise bunun çarpmaya göre tersidir. Fizik, yakıt tüketiminin ağırlığa göre kabaca doğrusal olduğunu düşündürür, çünkü yuvarlanma direnci ve otomobili hızlandırmak için yapılan iş kütlesiyle birlikte büyür. $\log y$ logaritması iki ölçeğin arasındadır. Tablo, her yanıtın ağırlık, beygir gücü ya da ikisi üzerine uyumunu verir.
+$y$ yakıt ekonomisi, galon başına bir uzaklıktır. 100 mil başına galon cinsinden $100/y$ yakıt tüketimi ise bunun çarpmaya göre tersinin 100 katıdır. Fizik, yakıt tüketiminin ağırlığa göre kabaca doğrusal olduğunu düşündürür, çünkü yuvarlanma direnci ve otomobili hızlandırmak için yapılan iş kütlesiyle birlikte büyür. $\log y$ logaritması iki ölçeğin arasındadır. Tablo, her yanıtın ağırlık, beygir gücü ya da ikisi üzerine uyumunu verir.
 
 | yanıt | $R^2$, ağırlık | $R^2$, hp | $R^2$, ikisi |
 | --- | --- | --- | --- |

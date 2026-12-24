@@ -1,7 +1,7 @@
 ---
 title: Daireyi kareleştirmek
 source: content/A5-galois-theory/03-ruler-compass/05-rcc-circle.md
-source_hash: "9fa0b80f"
+source_hash: "7570d5bb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Yarıçapı 1 olan bir dairenin alanı $\pi$'dir. Alanı aynı olan bir karenin 
 
 $\sqrt\pi$ çizilebilir olsaydı, @prop:rcc-field gereğince karesi $\pi$ de çizilebilir olurdu. @thm:rcc-wantzel gereğince $\pi$ o zaman $\mathbb{Q}$ üzerinde cebirsel olurdu. 1882'de Ferdinand von Lindemann bunun doğru olmadığını ispatladı [@lindemann1882].
 
-::: proposition prop:rcc-squaring (Daire kareleştirilemez)
+::: proposition prop:rcc-squaring (Daire kareleştirilemez) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 $\pi$ sayısı $\mathbb{Q}$ üzerinde aşkındır (Lindemann, @thm:cns-lindemann). Bu yüzden $\sqrt\pi$ çizilebilir değildir ve daire cetvel ve pergelle kareleştirilemez.
 :::
 

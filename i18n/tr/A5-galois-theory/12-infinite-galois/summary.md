@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A5-galois-theory/12-infinite-galois/summary.md
-source_hash: "95d45cc7"
+source_hash: "36b00af2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,8 +21,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\widehat{\mathbb{Z}}$ | profinit tam sayılar, Z/n gruplarının ters limiti | @sec:igal-closure-fp |
-| $\varprojlim G_n$ | G_n gruplarından oluşan bir ters sistemin ters limiti | @sec:igal-limits |
-| $\mathbb{Z}_p$ | p-adik tam sayılar halkası, Z/p^k halkalarının ters limiti | @sec:igal-limits |
-| $\mathbb{Q}^{\mathrm{ab}}$ | Q'nun bütün birim kökleriyle üretilen maksimal Abel genişlemesi | @sec:igal-cyclotomic |
-| $G_K$ | bir K cisminin mutlak Galois grubu | @sec:igal-absolute |
+| $\widehat{\mathbb{Z}}$ | profinit tam sayılar, $\mathbb{Z}/n$ gruplarının ters limiti | @sec:igal-closure-fp |
+| $\varprojlim G_n$ | $G_n$ gruplarından oluşan bir ters sistemin ters limiti | @sec:igal-limits |
+| $\mathbb{Z}_p$ | $p$-adik tam sayılar halkası, $\mathbb{Z}/p^k$ halkalarının ters limiti | @sec:igal-limits |
+| $\mathbb{Q}^{\mathrm{ab}}$ | $\mathbb{Q}$'nun bütün birim kökleriyle üretilen maksimal Abel genişlemesi | @sec:igal-cyclotomic |
+| $G_K$ | bir $K$ cisminin mutlak Galois grubu | @sec:igal-absolute |

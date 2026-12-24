@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/S22-statistics/09-confidence-intervals/summary.md
-source_hash: "49b44c48"
+source_hash: "b5a4918a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,4 +23,4 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 |---|---|---|
 | $z^{*}$ | $C$ düzeyi için kritik değer; standart normal eğrinin altında, kendisiyle negatifi arasındaki alan $C$'dir | @sec:cfi-meaning |
-| $t^{*}$ | $C$ düzeyi için t dağılımının kritik değeri | @sec:cfi-mean |
+| $t^{*}$ | $C$ düzeyi için $t$ dağılımının kritik değeri | @sec:cfi-mean |

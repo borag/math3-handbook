@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G4-manifolds/07-tensors-lie-derivative/exercises.md
-source_hash: "d7783c08"
+source_hash: "785f383d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ $\mathbf{p}, \mathbf{q} \in S^2$ olsun. Yuvarlak metrik için $d_g(\mathbf{p}, \
 
 1. $\mathbf{p}$'den $\mathbf{q}$'ya giden büyük çember yayının uzunluğu budur, dolayısıyla $d_g(\mathbf{p}, \mathbf{q}) \le \arccos(\mathbf{p} \cdot \mathbf{q})$ olur.
 2. $S^2 \setminus \{\pm\mathbf{p}\}$ üzerinde $f(\mathbf{x}) = \arccos(\mathbf{p} \cdot \mathbf{x})$ olsun. $\lvert \operatorname{grad} f \rvert_g = 1$ olduğunu gösterin.
-3. $\mathbf{p}$'den $\mathbf{q}$'ya giden kabul edilebilir bir $\gamma$ eğrisi için $L_g(\gamma) \ge f(\mathbf{q}) - f(\mathbf{p})$ olduğunu gösterin. $\gamma$'nın $\pm\mathbf{p}$ noktalarından geçtiği anlara dikkat edin.
+3. $\mathbf{p}$'den $\mathbf{q}$'ya giden parçalı pürüzsüz bir $\gamma$ eğrisi için $L_g(\gamma) \ge f(\mathbf{q}) - f(\mathbf{p})$ olduğunu gösterin. $\gamma$'nın $\pm\mathbf{p}$ noktalarından geçtiği anlara dikkat edin.
 :::
 
 ::: exercise exr:tlie-killing-stereo {level=3}

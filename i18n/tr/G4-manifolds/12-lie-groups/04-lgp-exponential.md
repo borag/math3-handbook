@@ -1,7 +1,7 @@
 ---
 title: Üstel dönüşüm
 source: content/G4-manifolds/12-lie-groups/04-lgp-exponential.md
-source_hash: "a0b0ce96"
+source_hash: "0b5098da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bir $G$ Lie grubunda, $\gamma(s + t) = \gamma(s) \gamma(t)$ eşitliğini sağlay
 
 Ad geleneseldir: alt grup, görüntüsü değil dönüşümün kendisidir. $S^1$ üzerinde $t \mapsto e^{ict}$ dönüşümleri, $T^2$ üzerinde ise $t \mapsto (e^{iat}, e^{ibt})$ dönüşümleri tek parametreli alt gruplardır. $b/a$ irrasyonel ise ikincisinin görüntüsü $T^2$ içinde yoğundur (@prop:sie-dense-line).
 
-::: theorem thm:lgp-exponential (Tek parametreli alt gruplar)
+::: theorem thm:lgp-exponential (Tek parametreli alt gruplar) {lean="none: the statement uses maximal integral curves, which this library has not defined yet"}
 $G$ bir Lie grubu olsun, $v \in \mathfrak{g}$ alın ve $\gamma_v$, $v^L$ alanının $\gamma_v(0) = e$ koşulunu sağlayan maksimal integral eğrisi olsun.
 
 1. $v^L$ alanı tamdır ve akışı $\theta_t(g) = g \gamma_v(t)$ ile, yani $\gamma_v(t)$ ile sağ ötelemeyle verilir.
@@ -28,13 +28,13 @@ $G$ bir Lie grubu olsun, $v \in \mathfrak{g}$ alın ve $\gamma_v$, $v^L$ alanın
 
 Sol değişmez bir alanın akışı bir sağ ötelemedir. Bu bir rastlantı değildir: sağ ötelemeler sol ötelemelerle değişmelidir ve alanın görmediği dönüşümler sol ötelemelerdir.
 
-::: definition def:lgp-exponential (Üstel dönüşüm)
+::: definition def:lgp-exponential (Üstel dönüşüm) {lean="none: Mathlib has no exponential map of a Lie group"}
 $\exp(v) = \gamma_v(1)$ ile tanımlanan $\exp \colon \mathfrak{g} \to G$ dönüşümüne $G$ **Lie grubunun üstel dönüşümü** (exponential map of a Lie group) denir.
 :::
 
 $s \in \mathbb{R}$ için $t \mapsto \gamma_v(st)$ eğrisi, $0$'da hızı $sv$ olan bir tek parametreli alt gruptur. Teoreme göre $\gamma_{sv}(t) = \gamma_v(st)$ olur ve $\exp(tv) = \gamma_v(t)$ elde ederiz: tek parametreli alt gruplar, $t \mapsto \exp(tv)$ eğrileridir.
 
-::: proposition prop:lgp-exp-local (Üstel dönüşümün özellikleri)
+::: proposition prop:lgp-exp-local (Üstel dönüşümün özellikleri) {lean="none: the statement uses the exponential map of a Lie group, which this library has not defined yet"}
 1. $\exp$ dönüşümü pürüzsüzdür ve $d\exp_0 \colon \mathfrak{g} \to T_eG$ birim dönüşümdür. Dolayısıyla $\exp$, $\mathfrak{g}$ içinde $0$'ın bir komşuluğunu $e$'nin bir komşuluğu üzerine difeomorf olarak götürür.
 2. $H$ bir matris Lie grubuysa ve $A \in \mathfrak{h}$ ise $\exp(A) = e^A$ olur. Özel olarak her $t$ için $e^{tA} \in H$.
 :::
@@ -50,7 +50,7 @@ $e$'nin bir komşuluğunda tanımlı olan, $\exp$'in $e$ yakınındaki tersine $
 
 $SO(3)$ içinde üstel dönüşümün kapalı bir biçimi vardır.
 
-::: proposition prop:lgp-rodrigues (Rodrigues formülü)
+::: proposition prop:lgp-rodrigues (Rodrigues formülü) {lean="none: this library has not stated it yet"}
 Bir birim vektör $\mathbf{n}$ ve $t \in \mathbb{R}$ için, $K = \hat{\mathbf{n}}$ olmak üzere,
 $$ \exp(tK) = e^{tK} = I + \sin t \, K + (1 - \cos t) \, K^2 = R(\mathbf{n}, t) . $$ {#eq:lgp-rodrigues}
 Dolayısıyla $\exp \colon \mathfrak{so}(3) \to SO(3)$ örtendir ve $SO(3)$'ün tek parametreli alt grupları, sabit bir eksen etrafında sabit bir $c$ hızıyla yapılan $t \mapsto R(\mathbf{n}, ct)$ dönmeleridir.
@@ -74,7 +74,7 @@ Bölüm 1 bu formülle @eq:smf-rodrigues olarak, verilen bir eksen ve açıyla t
 
 Kompakt olmayan gruplarda, grup bağlantılı olsa bile $\exp$ bazı elemanları kaçırabilir.
 
-::: proposition prop:lgp-sl2-not-onto (SL(2, R)'nin üstel dönüşümü örten değildir)
+::: proposition prop:lgp-sl2-not-onto (SL(2, R)'nin üstel dönüşümü örten değildir) {lean="none: this library has not stated it yet"}
 Her $X \in \mathfrak{sl}(2, \mathbb{R})$ için $\operatorname{tr} e^X \ge -2$ olur ve eşitlik yalnızca $e^X = -I$ ise sağlanır. Dolayısıyla
 $$ g = \begin{pmatrix} -2 & 0 \\ 0 & -1/2 \end{pmatrix} \in SL(2, \mathbb{R}) $$
 matrisi, hiçbir $X \in \mathfrak{sl}(2, \mathbb{R})$ için $\exp(X)$ değildir.

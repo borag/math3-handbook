@@ -1,7 +1,7 @@
 ---
 title: Dördüncü dereceden polinomlar
 source: content/A5-galois-theory/10-computing-galois-groups/03-cgal-quartics.md
-source_hash: "400ea8c2"
+source_hash: "e8ae4cf0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Kökleri $1, 2, 3, 4$ diye numaralayın. Bu bölümde $V_4$, çift transpozisyonlardan oluşan Klein dörtlü grubudur (@def:grp-klein-four): $V_4 = \{e, (12)(34), (13)(24), (14)(23)\}$. Eşleme devir tipini korur, bu yüzden $V_4$, $S_4$'ün normal alt grubudur. Mertebesi 8 olan dihedral grup $D_4$ (@def:grp-dihedral), bir karenin köşeleri üzerinde etki eder. Köşeleri karenin çevresinde sırayla $1, 3, 2, 4$ diye etiketleyin. O zaman $D_4 = \langle (1324), (12) \rangle$ olur ve $C_4 = \langle (1324) \rangle$ onun dönme alt grubudur.
 
-::: proposition prop:cgal-transitive-s4 (S4'ün geçişli alt grupları)
+::: proposition prop:cgal-transitive-s4 (S4'ün geçişli alt grupları) {lean="none: the statement is a classification of subgroups of S_4 up to conjugacy, a computation left to a later pass"}
 $S_4$'ün geçişli bir alt grubu, aşağıdakilerden tek birine eşleniktir:
 $$ S_4 \ (24), \quad A_4 \ (12), \quad D_4 \ (8), \quad C_4 \ (4), \quad V_4 \ (4) . $$
 $S_4$, $A_4$ ve $V_4$, $S_4$'te normaldir. $D_4$ ve $C_4$'ün her birinin üç eşleniği vardır.
@@ -40,7 +40,7 @@ Köklerin bir permütasyonu üç eşleştirmeyi permüte eder, dolayısıyla $\t
 $$ R = x^3 - bx^2 + (ac - 4d)x - (a^2d - 4bd + c^2) . $$
 $x^4 + px^2 + qx + r$ için bu, $x^3 - px^2 - 4rx + 4pr - q^2$ olur. Bölüm 8'deki @exr:kumm-lagrange-quartic alıştırması aynı kübikle, aynı köklerle karşılaşmıştı. Orada bu kübik, @thm:kumm-quartic içindeki $\theta_i$'ler için $p - \theta_i$ olarak yazılmıştı.
 
-::: theorem thm:cgal-quartic (Bir dördüncü dereceden polinomun grubu)
+::: theorem thm:cgal-quartic (Bir dördüncü dereceden polinomun grubu) {lean="none: the case analysis by the resolvent cubic needs the transitive subgroups of S_4, and the proof is left to a later pass"}
 $K$'nin karakteristiği 0 olsun ve $f \in K[x]$ monik, indirgenemez bir dördüncü dereceden polinom olsun. Diskriminantı $\Delta$, kübik rezolventi $R$ ve grubu $G$ olsun. O zaman $R$'nin kökleri farklıdır, $\Delta(R) = \Delta$ olur ve:
 
 1. $R$'nin $K$'de kökü yoksa, $\Delta$, $K$'de bir kare ise $G = A_4$, değilse $G = S_4$ olur;
@@ -62,9 +62,9 @@ Her $\sigma \in S_4$ üç eşleştirmeyi permüte eder ve bu, bir $S_4 \to S_3$ 
 $K[x]$'ta, $K$'de iki kökü olan bir kübiğin üçüncü kökü de $K$'dedır, çünkü köklerin toplamı $K$'dedır. Böylece üç durum her $R$'yi kapsar.
 :::
 
-3\. durum için bir test daha gerekir. $C_4$'te $(1324)^2 = (12)(34)$ elemanı çift permütasyondur, mertebesi 4 olan öbür elemanlar ise tek permütasyondur.
+3\. durum için bir test daha gerekir. $C_4$'te $(1324)^2 = (12)(34)$ elemanı çift permütasyondur, mertebesi 4 olan iki eleman ise tek permütasyondur.
 
-::: proposition prop:cgal-c4-d4 (C4'ü D4'ten ayırmak)
+::: proposition prop:cgal-c4-d4 (C4'ü D4'ten ayırmak) {lean="none: the test rests on the case analysis of the group of a quartic, which is left to a later pass"}
 @thm:cgal-quartic içindeki 3. durumda $t \in K$, $R$'nin kökü olsun. O zaman $\Delta$, $K$'de bir kare değildir. Bir $u \in K$ elemanına, $u = 0$ ise ya da $u$ veya $u\Delta$, $K$'de bir kare ise iyi deyin. O zaman ancak ve ancak $t^2 - 4d$ ve $a^2 - 4(b - t)$ ikisi de iyi ise $G = C_4$ olur. Bu da ancak ve ancak $f$ polinomu $K(\sqrt\Delta)$ üzerinde çarpanlarına ayrılıyorsa olur.
 :::
 

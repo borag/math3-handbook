@@ -1,7 +1,7 @@
 ---
 title: Çözümlerin bileşimi
 source: content/T1-elementary-number-theory/08-pell/02-pell-composition.md
-source_hash: "8d8a2f97"
+source_hash: "cadc5e1f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $3 + 2\sqrt 2$ ile çarpma, $x^2 - 2y^2 = 1$ hiperbolünün her kafes noktasın�
 
 ## İşaretler ve büyüklükler
 
-$\pm x \pm y\sqrt d$ biçimindeki dört sayı $\alpha$, $\alpha'$, $-\alpha$ ve $-\alpha'$ sayılarıdır ve hepsinin normu aynıdır. $N(\alpha) = 1$ için $\alpha' = 1/\alpha$ olur. Bu yüzden dört sayıdan tek biri en az 1'dir. $(x, y)$ ikilisinin işaret örüntüsü $\alpha$ sayısının büyüklüğünden çıkar.
+$\pm x \pm y\sqrt d$ biçimindeki dört sayı $\alpha$, $\alpha'$, $-\alpha$ ve $-\alpha'$ sayılarıdır ve hepsinin normu aynıdır. $N(\alpha) = 1$ için $\alpha' = 1/\alpha$ olur. Bu yüzden $\alpha \ne \pm 1$ ise dört sayıdan tek biri en az 1'dir. $(x, y)$ ikilisinin işaret örüntüsü $\alpha$ sayısının büyüklüğünden çıkar.
 
 ::: lemma lem:pell-sizes (Büyüklük ve işaret)
 $\alpha = x + y\sqrt d$ ve $N(\alpha) = 1$ olsun. O zaman ancak ve ancak $x > 0$ ve $y > 0$ ise $\alpha > 1$ olur.

@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G5-algebraic-topology/11-poincare-duality/solutions.md
-source_hash: "67101452"
+source_hash: "dca1a1f4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -130,7 +130,7 @@ Demek ki $k \ne n$ derecelerinde iki grup da $0$'dır ve $n$ derecesinde bir ür
 :::
 
 ::: solution exr:pdual-cp2-sum
-Küçük açık yuvarlar için $M' = M \setminus B$ ve $N' = N \setminus B'$ olsun; öyle ki $M \# N = M' \cup N'$ ve $M' \cap N'$, yapıştırma küresi $S$'nin bir $S^3 \times (-1, 1)$ yakası olsun. $H^1(S^3) = H^2(S^3) = 0$ ile Mayer-Vietoris, $H^2(M \# N) \cong H^2(M') \oplus H^2(N')$ verir. $M = M' \cup \bar{B}$ için aynı argüman $H^2(M) \cong H^2(M')$ verir ve $N$ için de aynı biçimdedir. $S$'yi bir noktaya çökerten $c \colon M \# N \to M \vee N$ dönüşümü bu izomorfizmaları indükler. Kup çarpımlarını korur ve @prop:cup-wedge gereğince $M$'den ve $N$'den gelen sınıfların çarpımları $0$'dır. $c$'nin $M \vee N \to M$ çökertmesiyle bileşkesi, $M'$'nün her noktasının yakınında bir homeomorfizmadır, dolayısıyla @thm:pdual-top-homology gereğince $[M \# N]$'yi $[M]$'ye gönderir. Demek ki $Q_{M \# N} = Q_M \oplus Q_N$'dir.
+Küçük açık yuvarlar için $M' = M \setminus B$ ve $N' = N \setminus B'$ olsun; öyle ki $M \# N = M' \cup N'$ ve $M' \cap N'$, yapıştırma küresi $S$'nin bir $S^3 \times (-1, 1)$ yakası olsun. $H^1(S^3) = H^2(S^3) = 0$ ile Mayer-Vietoris, $H^2(M \# N) \cong H^2(M') \oplus H^2(N')$ verir. $M = M' \cup \bar{B}$ için aynı argüman $H^2(M) \cong H^2(M')$ verir ve $N$ için de aynı biçimdedir. $S$'yi bir noktaya çökerten $c \colon M \# N \to M \vee N$ dönüşümü bu izomorfizmaları indükler. Kup çarpımlarını korur ve @prop:cup-wedge gereğince $M$'den ve $N$'den gelen sınıfların çarpımları $0$'dır. $c$'nin $M \vee N \to M$ çökertmesiyle bileşkesi, $M'$'nün her iç noktasının yakınında bir homeomorfizmadır, dolayısıyla @thm:pdual-top-homology gereğince $[M \# N]$'yi $[M]$'ye gönderir. Demek ki $Q_{M \# N} = Q_M \oplus Q_N$'dir.
 
 @thm:cup-kunneth gereğince $H^2(S^2 \times S^2)$'nin tabanı, $a^2 = b^2 = 0$ ve $a b$, $H^4$'ün bir üreteci olmak üzere, $a = \mathrm{pr}_1^* u$, $b = \mathrm{pr}_2^* u$'dur. Demek ki matris, imzası $0$ olan $\left( \begin{smallmatrix} 0 & 1 \\ 1 & 0 \end{smallmatrix} \right)$'dır. $\mathbb{C}P^2 \# \mathbb{C}P^2$'nin formu, imzası $2$ olan $\left( \begin{smallmatrix} 1 & 0 \\ 0 & 1 \end{smallmatrix} \right)$'dir. Bir $h$ homotopi denkliği $[X]$'i $\pm [Y]$'ye gönderir ve @prop:pdual-cap-cup gereğince $Q_Y(a, b) = \pm Q_X(h^* a, h^* b)$ verir. Demek ki imzanın mutlak değerini korur ve iki uzay farklıdır.
 

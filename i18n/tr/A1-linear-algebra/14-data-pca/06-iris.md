@@ -1,7 +1,7 @@
 ---
 title: Bir örnek ve sınırları
 source: content/A1-linear-algebra/14-data-pca/06-iris.md
-source_hash: "d4484e1a"
+source_hash: "12b88444"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Varyansların toplamı $4.573$'tür; bu, @eq:pca-iris-covariance içindeki $S$ m
 İris verisinin dört temel doğrultusunun toplam varyanstaki payları çubuklarla, birikimli toplam ise bir çizgiyle gösterilmiştir. (a) cm cinsinden ham veri: $\%92.5$, $\%5.3$, $\%1.7$, $\%0.5$. (b) Standartlaştırılmış veri: $\%73.0$, $\%22.9$, $\%3.7$, $\%0.5$.
 :::
 
-İlk doğrultu $\mathbf{w}_1 = (0.361, -0.085, 0.857, 0.358)$ üç uzunluğa pozitif ağırlık verir ve en büyük ağırlığı taç yaprak uzunluğuna verir. Onun skoru, taç yaprağın öne çıktığı bir tür çiçek büyüklüğüdür. İkinci doğrultu en çok ağırlığı iki çanak yaprak ölçüsüne verir. @fig:iris-pca her çiçeğin ilk iki skorunu, $z_{i1}$'e karşı $z_{i2}$ olarak çizer. Bu, @thm:best-subspace içindeki en iyi düzlemin karşıdan görünüşüdür ve varyansın $\%97.8$'ini korur.
+İlk doğrultu $\mathbf{w}_1 = (0.361, -0.085, 0.857, 0.358)$ çanak yaprak genişliği dışındaki üç özelliğe pozitif ağırlık verir ve en büyük ağırlığı taç yaprak uzunluğuna verir. Onun skoru, taç yaprağın öne çıktığı bir tür çiçek büyüklüğüdür. İkinci doğrultu en çok ağırlığı iki çanak yaprak ölçüsüne verir. @fig:iris-pca her çiçeğin ilk iki skorunu, $z_{i1}$'e karşı $z_{i2}$ olarak çizer. Bu, @thm:best-subspace içindeki en iyi düzlemin karşıdan görünüşüdür ve varyansın $\%97.8$'ini korur.
 
 ::: figure fig:iris-pca {fig=a1-iris-pca width=0.85}
 150 çiçek, ilk iki temel doğrultunun düzleminde: ilk skor yatay, ikinci skor dikey. Şekiller türleri gösterir: *setosa* (dolu daireler), *versicolor* (boş daireler) ve *virginica* (çarpılar). PCA türleri kullanmadı; ilk skor tek başına *setosa*'yı ayırır.
@@ -70,7 +70,7 @@ PCA türleri hiç görmedi ama grafik onları kısmen ayırır. *Setosa*'nın il
 
 Standartlaştırılmış veri birimleri ortadan kaldırır. Bu verinin kovaryans matrisi, korelasyonların matrisidir:
 $$ R = \begin{bmatrix} 1 & -0.118 & 0.872 & 0.818 \\ -0.118 & 1 & -0.428 & -0.366 \\ 0.872 & -0.428 & 1 & 0.963 \\ 0.818 & -0.366 & 0.963 & 1 \end{bmatrix} , $$
-özdeğerleri $2.918$, $0.914$, $0.147$ ve $0.021$'dir. Toplamları $4 = \operatorname{tr} R$ eder. İlk doğrultu $(0.521, -0.269, 0.580, 0.565)$ olup üç uzunluğa hemen hemen eşit ağırlık verir ve $\%73.0$'ı açıklar. İkincisi $(0.377, 0.923, 0.024, 0.067)$ olup neredeyse yalnızca çanak yaprak genişliğidir ve $\%22.9$'u açıklar. @fig:scree-plot içindeki resmin sağ paneli payları gösterir. Ham PCA ile standartlaştırılmış PCA farklı soruları yanıtlar ve genel olarak hiçbiri tek doğru seçim değildir. @exr:pca-standardized iki özellik için ikisini karşılaştırır.
+özdeğerleri $2.918$, $0.914$, $0.147$ ve $0.021$'dir. Toplamları $4 = \operatorname{tr} R$ eder. İlk doğrultu $(0.521, -0.269, 0.580, 0.565)$ olup çanak yaprak genişliği dışındaki üç özelliğe hemen hemen eşit ağırlık verir ve $\%73.0$'ı açıklar. İkincisi $(0.377, 0.923, 0.024, 0.067)$ olup neredeyse yalnızca çanak yaprak genişliğidir ve $\%22.9$'u açıklar. @fig:scree-plot içindeki resmin sağ paneli payları gösterir. Ham PCA ile standartlaştırılmış PCA farklı soruları yanıtlar ve genel olarak hiçbiri tek doğru seçim değildir. @exr:pca-standardized iki özellik için ikisini karşılaştırır.
 
 ## PCA'nın göremedikleri
 

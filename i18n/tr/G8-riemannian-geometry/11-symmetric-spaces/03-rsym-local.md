@@ -1,7 +1,7 @@
 ---
 title: "Paralel eğrilik"
 source: content/G8-riemannian-geometry/11-symmetric-spaces/03-rsym-local.md
-source_hash: "63fbe777"
+source_hash: "a644701c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ $E$, $x \in M$, $\bar{x} \in \bar{M}$ ve eğriliği koruyan bir $I \colon T_xM \
 Son ifade için $\bar{M} = M$, $\bar{p} = p$ ve $L = -1$ alın.
 :::
 
-Demek ki tam bir yerel simetrik uzayın evrensel örtüsü bir simetrik uzaydır. Basit bağlantılı bir simetrik uzayda $p$'yi sabit bırakan izometriler, $T_pM$'nin $R_p$'yi koruyan doğrusal izometrileridir.
+Demek ki tam bir yerel simetrik uzayın evrensel örtüsü bir simetrik uzaydır. Basit bağlantılı bir simetrik uzayda $p$'yi sabit bırakan izometriler, $T_pM$'nin $R_p$'yi koruyan doğrusal izometrilerine karşılık gelir.
 
 ::: example ex:rsym-lens (Yalnızca yerel simetrik olan bir uzay)
 $p \ge 3$ ve $\omega = e^{2\pi i/p}$ olsun ve $L(p, 1)$, $S^3 \subset \mathbb{C}^2$'nin $x \mapsto \omega x$'e göre bölüm uzayı olsun. $K = 1$'dir, dolayısıyla yerel simetriktir. $\mathrm{U}(2)$ grubu $\omega$ ile değişmelidir ve $S^3$ üzerinde geçişlidir, dolayısıyla $L(p, 1)$ homojendir.

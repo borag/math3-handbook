@@ -1,7 +1,7 @@
 ---
 title: Gömmeler
 source: content/G4-manifolds/03-submersions-immersions/03-sie-embeddings.md
-source_hash: "70c98eb0"
+source_hash: "88b0ce4e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Hem bir daldırma hem de bir [[top-embedding|topolojik gömme]], yani $M$'den $N
 
 @ex:sie-figure-eight içindeki sekiz şekli $\beta(t) = (\sin 2t, \sin t)$, $(-\pi, \pi)$ aralığında birebir bir daldırmadır. $E$ görüntüsü eğrinin tamamıdır ve kesişme noktası orijin, yani $\beta(0) = (0, 0)$ noktasıdır. $t \to \pm\pi$ iken $\beta(t)$ noktası öbür kol boyunca orijine geri döner.
 
-::: proposition prop:sie-figure-eight (Sekiz şekli bir gömme değildir)
+::: proposition prop:sie-figure-eight (Sekiz şekli bir gömme değildir) {lean="none: this library has not stated it yet"}
 $\beta(t) = (\sin 2t, \sin t)$ ile verilen $\beta \colon (-\pi, \pi) \to \mathbb{R}^2$ birebir daldırması pürüzsüz bir gömme değildir.
 :::
 
@@ -38,7 +38,7 @@ Resimde, orijin çevresindeki her disk $(-\pi, \pi)$ aralığının, ikisi uçla
 
 $T^2 = S^1 \times S^1 \subseteq \mathbb{C}^2$ simidi $2$ boyutlu bir manifolddur. @fig:sie-dense-line içindeki resimde görüldüğü gibi, eğimi irrasyonel olan bir doğru simidin çevresine sarılır ve hiç kapanmaz.
 
-::: proposition prop:sie-dense-line (Yoğun doğru)
+::: proposition prop:sie-dense-line (Yoğun doğru) {lean="none: this library has not stated it yet"}
 $\alpha$ irrasyonel bir sayı olsun ve $\gamma \colon \mathbb{R} \to T^2$, $\gamma(t) = \big( e^{2\pi i t}, e^{2\pi i \alpha t} \big)$ olsun. O zaman $\gamma$ birebir bir daldırmadır, görüntüsü $T^2$ içinde yoğundur ve $\gamma$ pürüzsüz bir gömme değildir.
 :::
 

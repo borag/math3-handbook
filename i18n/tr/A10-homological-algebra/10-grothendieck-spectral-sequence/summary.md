@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/summary.md
-source_hash: "7c84da9d"
+source_hash: "caf8eca5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,8 +22,8 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $\operatorname{inf}$ | bir bölüm grubundan gruba şişirme | @sec:grss-normal-subgroup |
-| $[F, R]$ | F'nin ve R'nin elemanlarının komütatörlerinin ürettiği alt grup | @sec:grss-hopf |
-| $U_{i_0 \dots i_p}$ | bir açık örtünün p + 1 kümesinin kesişimi | @sec:grss-leray |
-| $\check{C}^p(\mathcal{U}, \mathcal{G})$ | bir açık örtünün, bir ön demette değerli p dereceli Čech kozincirleri | @sec:grss-leray |
-| $\check{H}^p(\mathcal{U}, \mathcal{G})$ | bir açık örtünün, bir ön demette değerli p dereceli Čech kohomolojisi | @sec:grss-leray |
-| $\mathcal{H}^q(\mathcal{F})$ | bir F demetinin H^q(V, F) gruplarının ön demeti | @sec:grss-leray |
+| $[F, R]$ | $F$'nin ve $R$'nin elemanlarının komütatörlerinin ürettiği alt grup | @sec:grss-hopf |
+| $U_{i_0 \dots i_p}$ | bir açık örtünün $p + 1$ kümesinin kesişimi | @sec:grss-leray |
+| $\check{C}^p(\mathcal{U}, \mathcal{G})$ | bir açık örtünün, bir ön demette değerli $p$ dereceli Čech kozincirleri | @sec:grss-leray |
+| $\check{H}^p(\mathcal{U}, \mathcal{G})$ | bir açık örtünün, bir ön demette değerli $p$ dereceli Čech kohomolojisi | @sec:grss-leray |
+| $\mathcal{H}^q(\mathcal{F})$ | bir $\mathcal{F}$ demetinin $H^q(V, \mathcal{F})$ gruplarının ön demeti | @sec:grss-leray |

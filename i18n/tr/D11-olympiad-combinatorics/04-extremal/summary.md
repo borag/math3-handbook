@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D11-olympiad-combinatorics/04-extremal/summary.md
-source_hash: "ce023c6e"
+source_hash: "3b6ad21e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,4 +16,4 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $d(P, \ell)$ | bir P noktasının bir doğruya uzaklığı, yani P'nin doğrunun noktalarına olan en küçük uzaklığı | @sec:xtr-geometry |
+| $d(P, \ell)$ | bir $P$ noktasının bir doğruya uzaklığı, yani $P$'nin doğrunun noktalarına olan en küçük uzaklığı | @sec:xtr-geometry |

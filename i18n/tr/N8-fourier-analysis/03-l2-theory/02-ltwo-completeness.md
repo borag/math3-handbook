@@ -1,7 +1,7 @@
 ---
 title: "Tamlığın ikinci bir ispatı"
 source: content/N8-fourier-analysis/03-l2-theory/02-ltwo-completeness.md
-source_hash: "67c7d2c1"
+source_hash: "854be698"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Madde 1: eşitsizlik, $P = \sigma_N f$ ile @eq:ltwo-projection içindeki birinci
 
 İspat yalnızca Fejér çekirdeklerinin iyi çekirdekler olmasını (@def:fejr-good-kernel) gerektirir; bunu @prop:fejr-fejer-formula gösterir. A2 Kısım 8.7, testere dişi için $|c_k|^2$'lerin $\frac{\pi^2}{12}$'nin altında kalan toplamlarını çizdi (@fig:cip-bessel-bars) ve toplamların bu değere ulaştığının ispatını analize bıraktı. Bu ispat 2. maddedir.
 
-@fig:ltwo-fejer içindeki resim, $f$ kare dalgası için iki hatayı karşılaştırır. $S_N f$'nin hatası, $|n| > N$ olan katsayıların enerjisidir. $f - \sigma_N f$'nin katsayıları $|n| \le N$ için $\frac{|n|}{N + 1} \hat f(n)$ ve $|n| > N$ için $\hat f(n)$'dir, dolayısıyla onun hatası daha büyüktür.
+@fig:ltwo-fejer içindeki resim, $f$ kare dalgası için iki hatayı karşılaştırır. $S_N f$'nin hatasının karesi, $|n| > N$ olan katsayıların enerjisidir. $f - \sigma_N f$'nin katsayıları $|n| \le N$ için $\frac{|n|}{N + 1} \hat f(n)$ ve $|n| > N$ için $\hat f(n)$'dir, dolayısıyla onun hatası daha büyüktür.
 
 ::: figure fig:ltwo-fejer {fig=n8-ltwo-fejer width=0.95}
 (a) $f$ kare dalgası ve $N = 1, \dots, 40$ için $\lVert f - S_N f \rVert_2$ (dolu noktalar) ve $\lVert f - \sigma_N f \rVert_2$ (içi boş noktalar) hataları. $N = 1$'de bunlar $0.4352$ ve $0.6262$'dir. (b) $N = 400$'e kadar aynı hataların $\sqrt N$ katı; bunlar $\frac{2}{\pi} \approx 0.6366$ ve $\frac{2\sqrt2}{\pi} \approx 0.9003$ değerlerine yakınsar.

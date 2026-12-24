@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/T4-elliptic-curves/01-plane-cubics/summary.md
-source_hash: "1f78d6da"
+source_hash: "aa790be9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

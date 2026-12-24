@@ -1,7 +1,7 @@
 ---
 title: Toplam diferansiyel denklemler
 source: content/G4-manifolds/11-frobenius/05-frb-pde.md
-source_hash: "bfa4e582"
+source_hash: "426edba1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ \theta = du - f \, dx - g \, dy . $$
 Tersine, $\ker\theta$ için bir integral yüzeyi, her noktasının yakınında bir grafiktir, çünkü $\partial/\partial u$ vektörü $\ker\theta$ içinde yer almaz. Yani çözümler integral yüzeyleridir. $u$, @eq:frb-total denklemini çözerse zincir kuralı $u_{xy} = f_y + f_u u_y$ ve $u_{yx} = g_x + g_u u_x$ eşitliklerini verir. Bunlar eşit olmalıdır, dolayısıyla şu eşitlik sağlanır:
 $$ f_y + f_u \, g = g_x + g_u \, f . $$ {#eq:frb-compatibility}
 
-::: proposition prop:frb-total-equation (Toplam denklemler)
+::: proposition prop:frb-total-equation (Toplam denklemler) {lean="none: the proof needs the Frobenius theorem, which Mathlib does not have"}
 Ancak ve ancak @eq:frb-compatibility eşitliği $W$ üzerinde sağlanıyorsa @eq:frb-total sisteminin $W$ içindeki her noktadan geçen bir çözümü vardır. Bir noktadan geçen çözüm, o noktanın yakınında tektir.
 :::
 

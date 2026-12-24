@@ -1,7 +1,7 @@
 ---
 title: "Sınıflandırma teoremi"
 source: content/G12-lie-groups/10-compact-classification/06-ccls-theorem.md
-source_hash: "d57a0c06"
+source_hash: "6b99ccf0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -102,11 +102,11 @@ $$ SU(2) \times U(1)^k , \qquad SO(3) \times U(1)^k , \qquad U(2) \times U(1)^{k
 :::
 
 ::: proof
-$\langle\alpha, \alpha^\vee\rangle = 2$ olan $\alpha \in X$, $\alpha^\vee \in X^\vee$ çiftlerini sınıflandırırız. $a, b \ge 1$ tam sayılarıyla ve kendi kafeslerinde bir kat olmayan $\alpha_0$, $\beta_0$ elemanlarıyla $\alpha = a\alpha_0$ ve $\alpha^\vee = b\beta_0$ yazın. O zaman $ab\langle\alpha_0, \beta_0\rangle = 2$'dir. Demek ki $(a, b)$, $(2, 1)$, $(1, 2)$ ya da $(1, 1)$'dir. Bir izomorfizma $a$ ve $b$'yi korur, dolayısıyla üç durum birbirini dışlar.
+$\langle\alpha, \alpha^\vee\rangle = 2$ olan $\alpha \in X$, $\alpha^\vee \in X^\vee$ çiftlerini sınıflandırırız. $a, b \ge 1$ tam sayılarıyla ve hiçbir $m \ge 2$ tam sayısı için kendi kafeslerinin bir elemanının $m$ katı olmayan $\alpha_0$, $\beta_0$ elemanlarıyla $\alpha = a\alpha_0$ ve $\alpha^\vee = b\beta_0$ yazın. O zaman $ab\langle\alpha_0, \beta_0\rangle = 2$'dir. Demek ki $(a, b)$, $(2, 1)$, $(1, 2)$ ya da $(1, 1)$'dir. Bir izomorfizma $a$ ve $b$'yi korur, dolayısıyla üç durum birbirini dışlar.
 
 $K \subset X^\vee$, $\alpha_0$'ın, rankı $k$ olan çekirdeği olsun. İlk iki durumda $\alpha_0(\beta_0) = 1$'dir, dolayısıyla $X^\vee = \mathbb{Z}\beta_0 \oplus K$'dır. $\beta_0$ ile $K$'nin bir tabanından oluşan tabanda $\alpha = (2, 0)$ ve $\alpha^\vee = (1, 0)$ ya da $\alpha = (1, 0)$ ve $\alpha^\vee = (2, 0)$'dır. Bunlar $SU(2) \times U(1)^k$'nin ve $SO(3) \times U(1)^k$'nin verileridir.
 
-Üçüncü durumda $\alpha(v) = 1$ olan bir $v \in X^\vee$ vardır, çünkü $\alpha = \alpha_0$ bir kat değildir. O zaman $X^\vee = \mathbb{Z}v \oplus K$ ve $u \in K$ ile $\alpha^\vee = 2v + u$'dur. $\alpha^\vee$ bir elemanın iki katı olmadığından $u \notin 2K$'dır. $w \in K$ ile $v$'nin yerine $v + w$ koyarsak $u$, $u - 2w$ olur. Demek ki $u$'nun $K$'nin bir tabanındaki koordinatlarının yalnızca $0$ ve $1$ olmasını sağlayabiliriz ve bunların en az biri $0$'dan farklıdır. Böyle bir $u$, $K$'nin bir tabanının parçasıdır. Demek ki üçüncü durumun bütün verileri izomorftur. $U(2) \times U(1)^{k - 1}$ grubu bu duruma aittir, çünkü $U(2)$'nin $\alpha$'sının ve $\alpha^\vee$'sinin ikisi de $(1, -1)$'dir.
+Üçüncü durumda $\alpha(v) = 1$ olan bir $v \in X^\vee$ vardır, çünkü $\alpha = \alpha_0$, hiçbir $m \ge 2$ için $X$'in bir elemanının $m$ katı değildir. O zaman $X^\vee = \mathbb{Z}v \oplus K$ ve $u \in K$ ile $\alpha^\vee = 2v + u$'dur. $\alpha^\vee$ bir elemanın iki katı olmadığından $u \notin 2K$'dır. $w \in K$ ile $v$'nin yerine $v + w$ koyarsak $u$, $u - 2w$ olur. Demek ki $u$'nun $K$'nin bir tabanındaki koordinatlarının yalnızca $0$ ve $1$ olmasını sağlayabiliriz ve bunların en az biri $0$'dan farklıdır. Böyle bir $u$, $K$'nin bir tabanının parçasıdır. Demek ki üçüncü durumun bütün verileri izomorftur. $U(2) \times U(1)^{k - 1}$ grubu bu duruma aittir, çünkü $U(2)$'nin $\alpha$'sının ve $\alpha^\vee$'sinin ikisi de $(1, -1)$'dir.
 :::
 
 $k = 1$ için bunlar, Lie cebiri $\mathfrak{u}(2)$ olan üç kompakt bağlantılı gruptur. $k = 0$ için iki grup vardır: $SU(2)$ ve $SO(3)$.

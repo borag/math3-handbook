@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/summary.md
-source_hash: "15998b6e"
+source_hash: "901af860"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\operatorname{Res}^G_H$ | bir temsilin ya da bir sınıf fonksiyonunun G'den bir H alt grubuna kısıtlaması | @sec:indr-opening |
-| $\operatorname{Ind}_H^G$ | bir temsilin ya da bir sınıf fonksiyonunun bir H alt grubundan G'ye indüksiyonu | @sec:indr-induced |
-| $\psi^{\circ}$ | H üzerindeki psi fonksiyonunun, H'nin dışında 0 alınarak G'ye genişletilmesi | @sec:indr-induced |
-| $\pi$ | G'nin sonlu bir küme üzerindeki bir etkisinin permütasyon karakteri; pi(g), g'nin sabit bıraktığı noktaların sayısı | @sec:indr-permutation |
+| $\operatorname{Res}^G_H$ | bir temsilin ya da bir sınıf fonksiyonunun $G$'den bir $H$ alt grubuna kısıtlaması | @sec:indr-opening |
+| $\operatorname{Ind}_H^G$ | bir temsilin ya da bir sınıf fonksiyonunun bir $H$ alt grubundan $G$'ye indüksiyonu | @sec:indr-induced |
+| $\psi^{\circ}$ | $H$ üzerindeki $\psi$ fonksiyonunun, $H$'nin dışında 0 alınarak $G$'ye genişletilmesi | @sec:indr-induced |
+| $\pi$ | $G$'nin sonlu bir küme üzerindeki bir etkisinin permütasyon karakteri; $\pi(g)$, $g$'nin sabit bıraktığı noktaların sayısı | @sec:indr-permutation |

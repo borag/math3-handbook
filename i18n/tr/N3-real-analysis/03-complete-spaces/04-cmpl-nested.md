@@ -1,7 +1,7 @@
 ---
 title: İç içe kapalı kümeler
 source: content/N3-real-analysis/03-complete-spaces/04-cmpl-nested.md
-source_hash: "9d474471"
+source_hash: "d568e59e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Teoremin bir karşıtı da vardır. Çapları $0$'a yakınsayan, boş olmayan i�
 
 Bölüm 9'un tarzında, teoremin bir kullanımı şöyledir. $X$, hiçbir noktası $X$'in yalıtılmış noktası olmayan tam bir metrik uzay olsun. Hiçbir $(a_n)$ dizisinin $X$'in bütün noktalarını listelemediğini gösteririz. $B_0$, yarıçapı pozitif olan herhangi bir kapalı yuvar olsun. $r > 0$ olmak üzere $B_{n-1} = \overline{B}(c, r)$ kapalı yuvarı verildiğinde, $c$ yalıtılmış olmadığından $B(c, r)$ açık yuvarı $c$'den başka bir nokta içerir. Yani en az iki nokta içerir ve bunlardan biri, $c'$, $a_n$'den farklıdır. $0 < r' \le r/2$, $r' < d(c', a_n)$ ve $r' < r - d(c, c')$ olacak şekilde bir $r'$ yarıçapı seçin. O zaman $B_n = \overline{B}(c', r')$, $B_{n-1}$ içinde kalır ve $a_n$'i içermez. $B_n$ yuvarları iç içe ve kapalıdır, yarıçapları $0$'a yakınsar, bu yüzden ortak bir noktaları vardır. Bu nokta $B_n$ içinde olduğundan her $a_n$'den farklıdır.
 
-$X = \mathbb{R}$ ile bu, $\mathbb{R}$'nin sayılamaz olduğunun yeni bir ispatıdır (@thm:reals-uncountable). Ayrıca, @exr:mtop-cantor-set içindeki Cantor kümesi gibi, $\mathbb{R}$'nin yalıtılmış noktası olmayan kapalı alt kümelerinin sayılamaz olduğunu da gösterir.
+$X = \mathbb{R}$ ile bu, $\mathbb{R}$'nin sayılamaz olduğunun yeni bir ispatıdır (@thm:reals-uncountable). Ayrıca, @exr:mtop-cantor-set içindeki Cantor kümesi gibi, $\mathbb{R}$'nin boş olmayan ve yalıtılmış noktası bulunmayan kapalı alt kümelerinin sayılamaz olduğunu da gösterir.
 
 ::: check chk:cmpl-nested
 1. $(0, 1)$ aralığında, olağan metrikle, çapları $0$'a yakınsayan ve kesişimi boş olan, boş olmayan $F_1 \supseteq F_2 \supseteq \cdots$ kapalı kümeleri bulun.

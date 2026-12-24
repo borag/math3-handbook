@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/G4-manifolds/04-partitions-whitney/summary.md
-source_hash: "06a1f4b4"
+source_hash: "ff8b58a6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

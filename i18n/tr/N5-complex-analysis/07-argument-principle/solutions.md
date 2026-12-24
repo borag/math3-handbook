@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N5-complex-analysis/07-argument-principle/solutions.md
-source_hash: "5f8a7556"
+source_hash: "005badaa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ $f(z) = 3z^n$ ve $g(z) = 3z^n - e^z$ olsun. $|z| = 1$ üzerinde $|f - g| = |e^z|
 ::: solution exr:argp-stable-cubic
 $z^3 + 4z^2 + 5z + 2$ için $\Delta_1 = 4$, $\Delta_2 = 20 - 2 = 18$ ve $\Delta_3 = 2 \cdot 18 = 36$. Kararlıdır. Gerçekte $(z + 1)^2 (z + 2)$'dir.
 
-$z^3 + z^2 + 4z + 30$ için $\Delta_2 = 4 - 30 < 0$ olduğundan kararlı değildir. Gerçekte $-3$ bir sıfırdır ve polinom $(z + 3)(z^2 - 2z + 10)$'dur, sıfırları $1 \pm 3i$'dir. Yani $L = 1$ ve $R = 2$. Eksen üzerinde $p(iy) = (30 - y^2) + i y (4 - y^2)$. $y \to -\infty$ için nokta $i$ yönünde $\infty$'a gider, $y \to \infty$ için $-i$ yönünde. Arada pozitif sanal ekseni $y = -\sqrt{30}$'da keser, pozitif gerçek eksene $y = -2, 0, 2$'de $0$'ın etrafını dolanmadan üç kez değer ve negatif sanal ekseni $y = \sqrt{30}$'da keser. Argüman $\pi/2$'den $-\pi/2$'ye gider, değişim $-\pi = \pi (L - R)$'dir.
+$z^3 + z^2 + 4z + 30$ için $\Delta_2 = 4 - 30 < 0$ olduğundan kararlı değildir. Gerçekte $-3$ bir sıfırdır ve polinom $(z + 3)(z^2 - 2z + 10)$'dur, sıfırları $1 \pm 3i$'dir. Yani $L = 1$ ve $R = 2$. Eksen üzerinde $p(iy) = (30 - y^2) + i y (4 - y^2)$. $y \to -\infty$ için nokta $i$ yönünde $\infty$'a gider, $y \to \infty$ için $-i$ yönünde. Arada pozitif sanal ekseni $y = -\sqrt{30}$'da keser, pozitif gerçek ekseni $y = -2, 0, 2$'de $0$'ın etrafını dolanmadan üç kez keser ve negatif sanal ekseni $y = \sqrt{30}$'da keser. Argüman $\pi/2$'den $-\pi/2$'ye gider, değişim $-\pi = \pi (L - R)$'dir.
 
 $z^4 + 2z^3 + 3z^2 + 2z + 1$ için Hurwitz matrisinin satırları $(2, 2, 0, 0)$, $(1, 3, 1, 0)$, $(0, 2, 2, 0)$ ve $(0, 1, 3, 1)$'dir. Minörler $\Delta_1 = 2$, $\Delta_2 = 4$, $\Delta_3 = 4$ ve $\Delta_4 = 4$'tür, yani kararlıdır. Gerçekte $(z^2 + z + 1)^2$'dir.
 :::

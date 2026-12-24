@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/D12-algorithms/09-network-flows/solutions.md
-source_hash: "6fc48392"
+source_hash: "756bf929"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Etki-açı değişkenleri"
 source: content/C8-classical-mechanics/10-liouville-arnold/07-larn-angles.md
-source_hash: "3cd92ee9"
+source_hash: "e67e38cc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Her tor üzerinde açılarımız, torlara enine etkilerimiz var. İkisi birlikte
 
 ## Teorem
 
-::: theorem thm:larn-action-angle (Etki-açı değişkenleri)
+::: theorem thm:larn-action-angle (Etki-açı değişkenleri) {lean="none: the proof needs a smooth family of invariant tori and closed forms on it, which Mathlib does not have"}
 $F_1, \dots, F_n$, $(N, \omega)$ üzerinde $H$'nin involüsyondaki integralleri ve $\mathcal{T}$, $M_{f^0}$'ın kompakt bir regüler bileşeni olsun. Bir $W \supseteq \mathcal{T}$ açık kümesi, bir $D \subseteq \mathbb{R}^n$ açık kümesi ve bir $(\varphi, I) \colon W \to T^n \times D$ difeomorfizması vardır, öyle ki
 $$ \omega = \sum_{j = 1}^nd\varphi_j \wedge dI_j , $$ {#eq:larn-canonical}
 $I$, $F$'nin bir fonksiyonudur ve $H$, $I$'nın bir $E(I)$ fonksiyonudur. $N$ üzerinde $\omega = -d\lambda$ ise $I_j$ olarak @eq:larn-action-integral etkileri alınabilir. Bu koordinatlarda Hamilton denklemleri şunlardır:

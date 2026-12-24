@@ -1,7 +1,7 @@
 ---
 title: Tip olarak formüller
 source: content/F7-type-theory/03-curry-howard/02-cuho-correspondence.md
-source_hash: "cb989c87"
+source_hash: "f48ea155"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ $\Gamma$ bağlamı, @def:stlc-context içindeki gibi, formüllü ve birbirinden 
 
 Türetimlerden terimlere giden eşleme, türetimi sonuçtan yukarı doğru okur. $n$ etiketli her varsayım $x_n$ değişkeni olur. Hiçbir kuralın kapatmadığı bir varsayım, değişkenini bağlamda tutar.
 
-::: algorithm alg:cuho-extract (Türetimlerin ispat terimleri)
+::: algorithm alg:cuho-extract (Türetimlerin ispat terimleri) {lean="none: the input is a derivation in the format of another volume, which is not defined in Lean"}
 Girdi: @alg:pnd-check biçiminde sezgici bir $D$ türetimi. Çıktı: bir $M$ ispat terimi ve açık varsayımların $\Delta$ bağlamı. Burada $\Delta \vdash M : A$ olur ve $A$, $D$'nin sonucudur.
 
 1. $D$, $n$ etiketli bir $B$ varsayımı ise $M = x_n$ olsun. Aşağıdaki hiçbir kural $n$ etiketini kapatmıyorsa, $x_n : B$'yi $\Delta$'ya ekleyin, zaten oradaysa eklemeyin. $n = 0$ ise ya da $x_n$ $\Delta$ içinde başka bir formülle yer alıyorsa, $x_n$ yerine $B$ için yeni bir $u_k$ değişkeni kullanın, her formül için bir tane.

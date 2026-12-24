@@ -1,7 +1,7 @@
 ---
 title: Varlığı ispatlayan algoritmalar
 source: content/D11-olympiad-combinatorics/11-construction-proofs/04-cons-algorithms.md
-source_hash: "1e3d6337"
+source_hash: "950839df"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -93,7 +93,7 @@ $n + z$ toplamı $X + Z$ kümesindedir ve $n + z = (n + 1) + (z - 1)$ olur. $z -
 
 *Başka yerleştirme yoktur.* İyi bir yerleştirme alın. Kutular boş olmadığından bir değişim vardır. İki durum var.
 
-Durum 1: bir $n, n + 1$ değişiminin üçüncü kutusunda, $2 \le z \le 99$ olan bir $z$ kartı var. Kutuları, $n$ kartı $X$ kutusunda, $n + 1$ kartı $Y$ kutusunda ve $z$ kartı $Z$ kutusunda olacak biçimde adlandırın. @lem:cons-change lemmasına göre $z - 1$ kartı $Y$ kutusunda, $z + 1$ kartı $X$ kutusundadır. Böylece $z - 1, z$ kartları $Y$'den $Z$'ye bir değişimdir ve $X$'in $z + 1$ kartı 2'den 99'a kadar olan aralıktadır. Ayrıca $z, z + 1$ kartları $Z$'den $X$'e bir değişimdir ve $Y$'nin $z - 1$ kartı bu aralıktadır. Lemmayı üç değişimin hepsine uygularız: $X$'ten $Y$'ye, $Y$'den $Z$'ye ve $Z$'den $X$'e. Bu, $2 \le t \le 99$ olan her $t$ kartı için bir kural verir: $t + 1$ kartının kutusu, $X \to Y \to Z \to X$ döngüsünde $t$ kartının kutusundan sonra gelir ve $t - 1$ kartının kutusu ondan önce gelir. Kuralın ilk kısmı $t = 2, \dots, 99$ için, $3, \dots, 100$ kartlarının kutularını 2 kartının kutusundan belirler. $t = 2$ için ikinci kısım 1 kartının kutusunu belirler. Böylece $1, 2, \dots, 100$ kartlarının kutuları döngüyü izler ve yerleştirme, kalanlara göre olan altı yerleştirmeden biridir.
+Durum 1: bir $n, n + 1$ değişiminin üçüncü kutusunda, $2 \le z \le 99$ olan bir $z$ kartı var. Kutuları, $n$ kartı $X$ kutusunda, $n + 1$ kartı $Y$ kutusunda ve $z$ kartı $Z$ kutusunda olacak biçimde adlandırın. @lem:cons-change lemmasına göre $z - 1$ kartı $Y$ kutusunda, $z + 1$ kartı $X$ kutusundadır. Böylece $z - 1, z$ kartları $Y$'den $Z$'ye bir değişimdir ve $z, z + 1$ kartları $Z$'den $X$'e bir değişimdir. Lemmayı üç değişimin hepsine uygularız: $X$'ten $Y$'ye, $Y$'den $Z$'ye ve $Z$'den $X$'e. Bu, $2 \le t \le 99$ olan her $t$ kartı için bir kural verir: $t + 1$ kartının kutusu, $X \to Y \to Z \to X$ döngüsünde $t$ kartının kutusundan sonra gelir ve $t - 1$ kartının kutusu ondan önce gelir. Kuralın ilk kısmı $t = 2, \dots, 99$ için, $3, \dots, 100$ kartlarının kutularını 2 kartının kutusundan belirler. $t = 2$ için ikinci kısım 1 kartının kutusunu belirler. Böylece $1, 2, \dots, 100$ kartlarının kutuları döngüyü izler ve yerleştirme, kalanlara göre olan altı yerleştirmeden biridir.
 
 Durum 2: her değişim için üçüncü kutuda 2'den 99'a kadar hiçbir kart yoktur. 2'den 99'a kadar iki kartın farklı kutularda olduğunu varsayalım. O zaman $2 \le t < t + 1 \le 99$ olan bir $t, t + 1$ değişimi vardır, diyelim $X$'ten $Y$'ye, ve üçüncü kutu $Z$, $\{1, 100\}$ kümesinin bir alt kümesidir. 1 kartı $Z$ kutusundaysa 1 ve 2 kartları bir değişim oluşturur ve onun üçüncü kutusunda $t$ ya da $t + 1$ vardır, yani 2'den 99'a kadar olan kartlardan biri. 100 kartı $Z$ kutusundaysa 99 ve 100 kartları aynı sorunla bir değişim oluşturur. İkisi de Durum 2 ile çelişir. Bu yüzden 2'den 99'a kadar kartlar tek bir kutudadır. Öteki iki kutu boş değildir ve yalnızca 1 ve 100 kartlarını kullanır, yani biri 1'i, öbürü 100'ü tutar. Bu, ikinci ailenin altı yerleştirmesinden biridir.
 :::

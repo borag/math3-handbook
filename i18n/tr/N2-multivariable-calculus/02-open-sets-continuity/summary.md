@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N2-multivariable-calculus/02-open-sets-continuity/summary.md
-source_hash: "d348bd0f"
+source_hash: "da20fc1b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,8 +20,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $B(\mathbf{a}, r)$ | R^n içindeki bir a noktasının çevresindeki r yarıçaplı açık yuvar | @sec:top-open-sets |
-| $\overline{B}(\mathbf{a}, r)$ | R^n içindeki bir a noktasının çevresindeki r yarıçaplı kapalı yuvar | @sec:top-open-sets |
-| $\operatorname{int} A$ | R^n içindeki bir A kümesinin içi | @sec:top-open-sets |
-| $\overline{A}$ | R^n içindeki bir A kümesinin kapanışı | @sec:top-open-sets |
-| $\partial A$ | R^n içindeki bir A kümesinin sınırı | @sec:top-open-sets |
+| $B(\mathbf{a}, r)$ | $\mathbb{R}^n$ içindeki bir $\mathbf{a}$ noktasının çevresindeki $r$ yarıçaplı açık yuvar | @sec:top-open-sets |
+| $\overline{B}(\mathbf{a}, r)$ | $\mathbb{R}^n$ içindeki bir $\mathbf{a}$ noktasının çevresindeki $r$ yarıçaplı kapalı yuvar | @sec:top-open-sets |
+| $\operatorname{int} A$ | $\mathbb{R}^n$ içindeki bir $A$ kümesinin içi | @sec:top-open-sets |
+| $\overline{A}$ | $\mathbb{R}^n$ içindeki bir $A$ kümesinin kapanışı | @sec:top-open-sets |
+| $\partial A$ | $\mathbb{R}^n$ içindeki bir $A$ kümesinin sınırı | @sec:top-open-sets |

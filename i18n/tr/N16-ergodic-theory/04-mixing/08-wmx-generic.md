@@ -1,7 +1,7 @@
 ---
 title: "Tipik olan nedir?"
 source: content/N16-ergodic-theory/04-mixing/08-wmx-generic.md
-source_hash: "b86ec910"
+source_hash: "efec9cfa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Demek ki bu anlamda dönüşümlerin çoğu Chacon dönüşümü gibidir: zayıf
 
 İki bilardo böyle örneklerdir. Birincisinde bir top, yuvarlak engelleri olan düz bir simit üzerinde hareket eder. Sinai, kenarı her noktada topa doğru bükülen böyle masaları inceledi. Bunların ergodik olduğunu ve karıştırmayı gerektiren bir özelliği taşıdığını ispatladı [@sinai1970]. İkincisi, @fig:apm-stadium içindeki stadyumdur: iki doğru parçasıyla birleştirilmiş iki yarım çember. Kenarı öbür yöne bükülür. Bunimovich, onun da ergodik ve karıştırıcı olduğunu ispatladı [@bunimovich1979].
 
-Her karıştırıcı sistemin 3. mertebeden karıştırıcı olup olmadığı çözülmemiş bir sorudur. Bu bölümün örnekleri için yanıt evettir.
+Her karıştırıcı sistem $3$. mertebeden karıştırıcı mıdır? Aralık 2026 itibarıyla hakem değerlendirmesinden geçmiş bir yanıt bilinmemektedir (@sec:wmx-orders). Bu bölümün örnekleri için yanıt evettir.
 
 ::: check chk:wmx-generic
 1. $R_\alpha$, $[0, 1)$'in bir dönmesi olsun ve $\alpha_j \to \alpha$ olsun. Zayıf topolojide $R_{\alpha_j} \to R_\alpha$ olur mu?

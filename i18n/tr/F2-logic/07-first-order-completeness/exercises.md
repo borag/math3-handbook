@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F2-logic/07-first-order-completeness/exercises.md
-source_hash: "0390e5c4"
+source_hash: "ce3c83e8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Bir $\Gamma$ formül kümesi için $\Gamma \models \varphi$, $\Gamma$'nın her f
 :::
 
 ::: exercise exr:henk-henkin {level=4 source=henkin1949}
-[@henkin1949] kaynağındaki ispatı okuyun ve oradaki tanık kurulumunu @def:henk-witness ile karşılaştırın. Sonra şu çeşidi ispatlayın. $\mathcal{L}$'ye yeni sabitlerden oluşan bir $d_0, d_1, d_2, \dots$ listesi ekleyin ve daha büyük dilin cümlelerini $\sigma_0, \sigma_1, \dots$ diye listeleyin. $T_{n + 1}$'i $T_n$'den @thm:henk-lindenbaum teoremindeki gibi kurun. Ayrıca $\sigma_n = \exists x \, \varphi$ eklendiğinde, $T_n$'de de $\varphi$'de de geçmeyen ilk $d_k$ için $\varphi[d/x]$ cümlesini de ekleyin. $T_0$, $\mathcal{L}$ içindeyken böyle bir $d_k$'nin var olduğunu, her $T_n$'nin tutarlı olduğunu ve birleşimin maksimal tutarlı bir Henkin teorisi olduğunu gösterin.
+[@henkin1949] kaynağındaki ispatı okuyun ve oradaki tanık kurulumunu @def:henk-witness ile karşılaştırın. Sonra şu çeşidi ispatlayın. $\mathcal{L}$'ye yeni sabitlerden oluşan bir $d_0, d_1, d_2, \dots$ listesi ekleyin ve daha büyük dilin cümlelerini $\sigma_0, \sigma_1, \dots$ diye listeleyin. $T_{n + 1}$'i $T_n$'den @thm:henk-lindenbaum teoremindeki gibi kurun. Ayrıca $\sigma_n = \exists x \, \varphi$ eklendiğinde, $T_n$'de de $\varphi$'de de geçmeyen ilk $d_k$ için $\varphi[d_k/x]$ cümlesini de ekleyin. $T_0$, $\mathcal{L}$ içindeyken böyle bir $d_k$'nin var olduğunu, her $T_n$'nin tutarlı olduğunu ve birleşimin maksimal tutarlı bir Henkin teorisi olduğunu gösterin.
 :::
 
 ::: exercise exr:henk-godel {level=4 source=godel1930}

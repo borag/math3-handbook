@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A4-rings/02-quotient-rings/summary.md
-source_hash: "d8d6496b"
+source_hash: "bfd084d7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,5 +18,5 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $R/I$ | bir R halkasının bir I idealine göre bölüm halkası | @sec:rquo-quotients |
-| $a + I$ | a'nın R/I içindeki sınıfı, yani I idealinin a'yı içeren yan kümesi | @sec:rquo-quotients |
+| $R/I$ | bir $R$ halkasının bir $I$ idealine göre bölüm halkası | @sec:rquo-quotients |
+| $a + I$ | $a$'nın $R/I$ içindeki sınıfı, yani $I$ idealinin $a$'yı içeren yan kümesi | @sec:rquo-quotients |

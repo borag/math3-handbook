@@ -1,7 +1,7 @@
 ---
 title: "Merkezleyenler ve eşlenik sınıfları"
 source: content/G12-lie-groups/08-maximal-tori/05-mtor-centralizers.md
-source_hash: "f074a688"
+source_hash: "5aea28a7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

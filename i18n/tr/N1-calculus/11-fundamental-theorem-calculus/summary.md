@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N1-calculus/11-fundamental-theorem-calculus/summary.md
-source_hash: "6dbf4141"
+source_hash: "06f726c9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

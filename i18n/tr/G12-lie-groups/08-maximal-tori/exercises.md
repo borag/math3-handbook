@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G12-lie-groups/08-maximal-tori/exercises.md
-source_hash: "daf0fe66"
+source_hash: "ebafb8d4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

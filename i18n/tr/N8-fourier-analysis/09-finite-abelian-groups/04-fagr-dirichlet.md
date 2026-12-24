@@ -1,7 +1,7 @@
 ---
 title: "Dirichlet karakterleri"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/04-fagr-dirichlet.md
-source_hash: "226d9a04"
+source_hash: "2d5b1686"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ fonksiyonuna $q$ modülünde bir **Dirichlet karakteri** (Dirichlet character) d
 ::: lean def:fagr-dirichlet-character
 :::
 
-Bir [[dirichlet-character|Dirichlet karakterinin]] periyodu $q$'dur ve bütün $m, n$ tam sayıları için $\chi(mn) = \chi(m)\chi(n)$ olur: bunlardan birinin $q$ ile ortak bir çarpanı varsa $mn$'nin de vardır ve iki taraf da $0$'dır. @eq:fagr-dual-size gereğince $q$ modülünde $\varphi(q)$ tane Dirichlet karakteri vardır. Aşikâr karakterden gelen, $\chi_0$'dır. Değeri, $\gcd(n, q) = 1$ olan $n$'lerde $1$, öbürlerinde $0$'dır.
+Bir [[dirichlet-character|Dirichlet karakterinin]] periyodu $q$'dur ve bütün $m, n$ tam sayıları için $\chi(mn) = \chi(m)\chi(n)$ olur: bunlardan birinin $q$ ile $1$'den büyük ortak bir çarpanı varsa $mn$'nin de vardır ve iki taraf da $0$'dır. @eq:fagr-dual-size gereğince $q$ modülünde $\varphi(q)$ tane Dirichlet karakteri vardır. Aşikâr karakterden gelen, $\chi_0$'dır. Değeri, $\gcd(n, q) = 1$ olan $n$'lerde $1$, öbürlerinde $0$'dır.
 
 ::: example ex:fagr-mod-five (5 modülündeki karakterler)
 $2$'nin $5$ modülündeki kuvvetleri $2^0 = 1$, $2^1 = 2$, $2^2 = 4$, $2^3 = 3$ ve yeniden $2^4 = 1$'dir. Demek ki $m \mapsto 2^m$, $\mathbb{Z}/4\mathbb{Z}$'den $(\mathbb{Z}/5\mathbb{Z})^\times$'ye bir izomorfizmadır. @prop:fagr-cyclic-characters gereğince karakterler $k = 0, 1, 2, 3$ için $\chi_k(2^m) = i^{km}$ ile verilir:
@@ -38,7 +38,7 @@ $\chi_2$ karakterinin değeri $1$ ve $4$ karelerinde $1$, $2$ ve $3$'te $-1$'dir
 $n = 0, \dots, 9$ için $5$ modülündeki dört Dirichlet karakteri; bunlar, kuvvetleri $(\mathbb{Z}/5\mathbb{Z})^\times$'nin bütün elemanları olan $2$ üretecinden kurulmuştur. Eşit değerlerin rengi aynıdır ve $5$'in katlarındaki değerler $0$'dır. Desen beş sütundan sonra yinelenir.
 :::
 
-::: proposition prop:fagr-progression (Karakterlerin bir toplamı olarak bir kalan sınıfı)
+::: proposition prop:fagr-progression (Karakterlerin bir doğrusal bileşimi olarak bir kalan sınıfı)
 $\gcd(a, q) = 1$ olsun. Her $n$ tam sayısı için şu geçerlidir:
 $$ \frac{1}{\varphi(q)} \sum_{\chi} \overline{\chi(a)} \, \chi(n) = \begin{cases} 1 & \text{eğer } n \equiv a \pmod q , \\ 0 & \text{diğer durumlarda,} \end{cases} $$ {#eq:fagr-progression}
 burada $\chi$, $q$ modülündeki $\varphi(q)$ Dirichlet karakterinin hepsini dolaşır.

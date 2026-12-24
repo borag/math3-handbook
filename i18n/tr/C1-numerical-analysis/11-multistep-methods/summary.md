@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/C1-numerical-analysis/11-multistep-methods/summary.md
-source_hash: "55a6b2d4"
+source_hash: "45e4065e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,5 +20,5 @@ reviewed_by: ""
 | --- | --- | --- |
 | $\rho(\zeta)$ | doğrusal çok adımlı bir yöntemin birinci karakteristik polinomu | @sec:lmm-general |
 | $\sigma(\zeta)$ | doğrusal çok adımlı bir yöntemin ikinci karakteristik polinomu | @sec:lmm-general |
-| $C_q$ | doğrusal çok adımlı bir yöntemin q. sabiti, yerel hatasındaki h^q y^(q)(t) teriminin katsayısı | @sec:lmm-general |
-| $\tau_{n + k}$ | doğrusal çok adımlı bir yöntemin n. adımdaki yerel kesme hatası | @sec:lmm-general |
+| $C_q$ | doğrusal çok adımlı bir yöntemin $q$. sabiti, yerel hatasındaki $h^q y^{(q)}(t)$ teriminin katsayısı | @sec:lmm-general |
+| $\tau_{n + k}$ | doğrusal çok adımlı bir yöntemin $n$. adımdaki yerel kesme hatası | @sec:lmm-general |

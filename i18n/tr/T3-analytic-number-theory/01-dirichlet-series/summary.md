@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/T3-analytic-number-theory/01-dirichlet-series/summary.md
-source_hash: "72871d30"
+source_hash: "d0c86db2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,8 +21,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $f \sim g$ | f, g'ye asimptotik olarak eşittir: x sonsuza giderken f(x)/g(x) oranı 1'e yakınsar | @sec:ands-partial-summation |
+| $f \sim g$ | $f$, $g$'ye asimptotik olarak eşittir: $x$ sonsuza giderken $f(x)/g(x)$ oranı 1'e yakınsar | @sec:ands-partial-summation |
 | $\sigma_c$ | bir Dirichlet serisinin yakınsaklık apsisi | @sec:ands-convergence |
 | $\sigma_a$ | bir Dirichlet serisinin mutlak yakınsaklık apsisi | @sec:ands-convergence |
-| $B$ | Mertens sabiti: 1/p'nin en çok x olan p'ler üzerinden toplamı eksi log log x'in limiti | @sec:ands-mertens |
-| $M(x)$ | mu(n) Möbius fonksiyonunun en çok x olan n'ler üzerinden toplamı | @sec:ands-computing |
+| $B$ | Mertens sabiti: $1/p$'nin en çok $x$ olan $p$'ler üzerinden toplamı eksi $\log \log x$'in limiti | @sec:ands-mertens |
+| $M(x)$ | $\mu(n)$ Möbius fonksiyonunun en çok $x$ olan $n$'ler üzerinden toplamı | @sec:ands-computing |

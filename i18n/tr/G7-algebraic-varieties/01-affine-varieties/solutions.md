@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G7-algebraic-varieties/01-affine-varieties/solutions.md
-source_hash: "30275e18"
+source_hash: "189f17fc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

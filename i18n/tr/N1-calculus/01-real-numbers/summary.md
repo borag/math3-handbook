@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N1-calculus/01-real-numbers/summary.md
-source_hash: "8c055a11"
+source_hash: "d89c1a04"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ reviewed_by: ""
 | $\lvert x \rvert$ | bir gerçek sayının mutlak değeri | @sec:ordered-field |
 | $\sup A$ | bir kümenin supremumu, yani en küçük üst sınırı | @sec:completeness-axiom |
 | $\inf A$ | bir kümenin infimumu, yani en büyük alt sınırı | @sec:completeness-axiom |
-| $\lfloor x \rfloor$ | bir gerçek sayının tam kısmı, yani x'ten büyük olmayan en büyük tam sayı | @sec:archimedean |
-| $\sqrt[n]{x}$ | pozitif bir gerçek sayının pozitif n. dereceden kökü | @sec:real-roots |
-| $[a, b]$ | a'dan b'ye kapalı aralık | @sec:nested-intervals |
-| $(a, b)$ | a'dan b'ye açık aralık | @sec:nested-intervals |
+| $\lfloor x \rfloor$ | bir gerçek sayının tam kısmı, yani $x$'ten büyük olmayan en büyük tam sayı | @sec:archimedean |
+| $\sqrt[n]{x}$ | pozitif bir gerçek sayının pozitif $n$. dereceden kökü | @sec:real-roots |
+| $[a, b]$ | $a$'dan $b$'ye kapalı aralık | @sec:nested-intervals |
+| $(a, b)$ | $a$'dan $b$'ye açık aralık | @sec:nested-intervals |

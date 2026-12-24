@@ -1,7 +1,7 @@
 ---
 title: "Bir yükseltmenin hesaplanması"
 source: content/G12-lie-groups/04-lie-correspondence/09-lcor-computing.md
-source_hash: "238f061a"
+source_hash: "3947f498"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $A \colon [0, 1] \to SO(3)$, $A(0) = I$ olan sürekli bir yol olsun ve $\tilde A
 :::
 
 ::: proof
-$q_{k-1} = \tilde A(t_{k-1})$ olduğunu varsayın. $[t_{k-1}, t_k]$ üzerinde $q_{k-1}\sigma(A(t_{k-1})^TA(t))$ yolu süreklidir, $q_{k-1}$'de başlar ve $\rho$ onu $A(t_{k-1})A(t_{k-1})^TA(t) = A(t)$'ye gönderir. Demek ki yükseltmeler biricik olduğundan (@prop:covr-unique-lift) orada $\tilde A$'dır. $(s, t) \mapsto \operatorname{tr}(A(s)^TA(t))$ fonksiyonu düzgün süreklidir ve $s = t$ için $3$'tür. Demek ki bütün küçük adımlara izin vardır.
+$q_{k-1} = \tilde A(t_{k-1})$ olduğunu varsayın. $[t_{k-1}, t_k]$ üzerinde $q_{k-1}\sigma(A(t_{k-1})^TA(t))$ yolu süreklidir, $q_{k-1}$'de başlar ve $\rho$ onu $A(t_{k-1})A(t_{k-1})^TA(t) = A(t)$'ye gönderir. Demek ki yükseltmeler biricik olduğundan (@prop:covr-unique-lift) orada $\tilde A$'dır. $(s, t) \mapsto \operatorname{tr}(A(s)^TA(t))$ fonksiyonu düzgün süreklidir ve $s = t$ için $3$'tür. Demek ki yeterince küçük bütün adımlara izin vardır.
 :::
 
 ```go file=examples/G12/lifting/lifting.go region=lift

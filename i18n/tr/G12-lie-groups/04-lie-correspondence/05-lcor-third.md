@@ -1,7 +1,7 @@
 ---
 title: "Lie'nin üçüncü teoremi"
 source: content/G12-lie-groups/04-lie-correspondence/05-lcor-third.md
-source_hash: "7591be39"
+source_hash: "217bb767"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Bu, $X + sx$ ile $Y + tx$'in $\mathfrak{g}$ içindeki parantezidir. Demek ki $(X
 2\. durumun ispatı daha fazlasını gösterir. Her adımda manifold $N \times \mathbb{R}$'dir. Demek ki cebiri çözülebilir ve boyutu $d$ olan basit bağlantılı bir Lie grubu $\mathbb{R}^d$'ye difeomorftur.
 
 ::: pitfall pit:lcor-ado (Ado teoreminin söylemediği)
-Ado teoremi her *cebiri* bir matris cebiri yapar. Basit bağlantılı *grubu* bir matris grubu yapmaz. İspattaki $GL(V)$'nin alt grubunun cebiri doğru cebirdir, ama evrensel örtü grubunun hiçbir sadık temsili olmayabilir. Kısım 4.7'de bir örnek vardır.
+Ado teoremi sonlu boyutlu her *cebiri* bir matris cebiri yapar. Basit bağlantılı *grubu* bir matris grubu yapmaz. İspattaki $GL(V)$'nin alt grubunun cebiri doğru cebirdir, ama evrensel örtü grubunun hiçbir sadık temsili olmayabilir. Kısım 4.7'de bir örnek vardır.
 :::
 
 ## Cebiri aynı olan bütün bağlantılı gruplar

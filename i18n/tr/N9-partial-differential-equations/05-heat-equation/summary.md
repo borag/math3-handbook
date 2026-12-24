@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N9-partial-differential-equations/05-heat-equation/summary.md
-source_hash: "27b93a52"
+source_hash: "5d09b15f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,13 +20,13 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $K_t$ | $\mathbb{R}^n$ üzerinde t anındaki ısı çekirdeği | @sec:pht-opening |
-| $T_a$ | büyüme sabiti a olan verilerin bir çözümünün olduğu zamanların sonu, 1/(4a) | @sec:pht-cauchy |
+| $K_t$ | $\mathbb{R}^n$ üzerinde $t$ anındaki ısı çekirdeği | @sec:pht-opening |
+| $T_a$ | büyüme sabiti $a$ olan verilerin bir çözümünün olduğu zamanların sonu, $1/(4a)$ | @sec:pht-cauchy |
 | $\operatorname{erf}$ | hata fonksiyonu | @sec:pht-cauchy |
-| $U_T$ | U × (0, T] uzay-zaman silindiri | @sec:pht-maximum |
+| $U_T$ | $U \times (0, T]$ uzay-zaman silindiri | @sec:pht-maximum |
 | $\Gamma_T$ | silindirin parabolik sınırı | @sec:pht-maximum |
-| $\Phi_S$ | S anında sonsuz olan karşılaştırma fonksiyonu | @sec:pht-growth |
-| $\mathcal{E}_T$ | [0, T] üzerinde, B exp(b\|x\|²) biçiminde bir sınırı olan çözümler | @sec:pht-growth |
-| $\varphi$ | düz fonksiyon: t > 0 için exp(-1/t²), t ≤ 0 için 0 | @sec:pht-tychonoff |
+| $\Phi_S$ | $S$ anında sonsuz olan karşılaştırma fonksiyonu | @sec:pht-growth |
+| $\mathcal{E}_T$ | $[0, T]$ üzerinde, $B e^{b \lvert x \rvert^2}$ biçiminde bir sınırı olan çözümler | @sec:pht-growth |
+| $\varphi$ | düz fonksiyon: $t > 0$ için $\exp(-1/t^2)$, $t \le 0$ için 0 | @sec:pht-tychonoff |
 | $\lambda$ | zamandaki adımın, uzaydaki adımın karesine oranı | @sec:pht-schemes |
-| $U_j^k$ | x = jh'de, zamandaki adımın k katı olan anda hesaplanan değer | @sec:pht-schemes |
+| $U_j^k$ | şemanın $x = jh$'de, zamandaki adımın $k$ katı olan anda hesapladığı değer | @sec:pht-schemes |

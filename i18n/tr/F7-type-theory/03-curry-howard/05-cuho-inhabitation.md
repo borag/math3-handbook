@@ -1,7 +1,7 @@
 ---
 title: Doluluk
 source: content/F7-type-theory/03-curry-howard/05-cuho-inhabitation.md
-source_hash: "4c136439"
+source_hash: "6fc875e3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -184,7 +184,7 @@ Kapalı bir terimi olduğunu varsayalım. @thm:cuho-normalization gereğince kap
 
 ## Karar verilebilirlik
 
-::: theorem thm:cuho-inhabitation-decidable (Doluluk karar verilebilirdir)
+::: theorem thm:cuho-inhabitation-decidable (Doluluk karar verilebilirdir) {lean="none: the proof that the search stops and is complete needs the subformula property and a long count of the goals"}
 $\vee$ içermeyen her $A$ formülü için @alg:cuho-inhabit durur ve $A$'nın kapalı bir terimini ancak ve ancak $A$ dolu ise döndürür. Yani sezgici önerme mantığında $\vee$ içermeyen formüllerin ispatlanabilirliği karar verilebilirdir.
 :::
 
@@ -206,7 +206,7 @@ $A$ doluysa @thm:cuho-normalization gereğince normal bir kapalı terimi vardır
 
 Bir dal kısadır ama ağaç geniş olabilir: bir düğüm birçok değişkeni ve yolu deneyebilir, her birinin kendi alt ağacı vardır ve aramanın süresi $A$ ile üstel olarak büyüyebilir. Statman, karmaşıklık teorisinin iyi bilinen bir açık sorusu beklenmedik bir yanıt almadıkça hiçbir yöntemin bundan çok daha iyi olamayacağını ispatladı.
 
-::: theorem thm:cuho-statman (Statman)
+::: theorem thm:cuho-statman (Statman) {lean="none: the proof of PSPACE-hardness needs a reduction from quantified Boolean formulas and a model of PSPACE, which Mathlib does not have"}
 Yalnızca $\to$ içeren basit tipli λ-hesabı için doluluk problemi, dolayısıyla sezgici önerme mantığının koşullu önerme parçasının ispatlanabilirlik problemi PSPACE-tamdır [@statman1979].
 :::
 

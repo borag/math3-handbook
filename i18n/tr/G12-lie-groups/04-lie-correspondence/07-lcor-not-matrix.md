@@ -1,12 +1,12 @@
 ---
 title: "Matris grubu olmayan bir grup"
 source: content/G12-lie-groups/04-lie-correspondence/07-lcor-not-matrix.md
-source_hash: "7b484020"
+source_hash: "16e5fe01"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Ado teoremi gereğince her Lie cebiri bir matris cebiridir. Şimdi bağlantılı bir Lie grubunun bir matris grubu olmayabileceğini gösteriyoruz.
+Ado teoremi gereğince sonlu boyutlu her Lie cebiri bir matris cebiridir. Şimdi bağlantılı bir Lie grubunun bir matris grubu olmayabileceğini gösteriyoruz.
 
 Kutupsal ayrışım (@thm:gsub-polar) gereğince her $g \in SL(2, \mathbb{R})$, yalnız bir $R(\theta)$ dönmesi ve izi $0$ olan yalnız bir $X$ simetrik matrisi ile $R(\theta)e^X$'tir ve $(R(\theta), X) \mapsto R(\theta)e^X$ bir difeomorfizmadır. $X$ matrisleri, açık bir diske difeomorf olan bir düzlem oluşturur. Demek ki $SL(2, \mathbb{R})$, $S^1 \times \mathbb{R}^2$'ye, yani açık bir dolu simide difeomorftur (@fig:lcor-sl2). Evrensel örtü grubu $\mathbb{R} \times \mathbb{R}^2$'ye difeomorftur ve örtünün çekirdeği, $0 \le \theta \le 2\pi$ olmak üzere $\theta \mapsto R(\theta)$'nın yükseltmesinin bitiş noktasının ürettiği $\mathbb{Z}$'dir.
 

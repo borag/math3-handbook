@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A5-galois-theory/04-separability-normality/summary.md
-source_hash: "cd00b0de"
+source_hash: "3c7d718b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

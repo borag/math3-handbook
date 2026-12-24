@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N8-fourier-analysis/10-pontryagin-duality/summary.md
-source_hash: "b21e67c1"
+source_hash: "9e0905d6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $\mathbb{T}$ | açılarla ya da modülü 1 olan sayılarla çember grubu | @sec:pont-lca |
-| $f * g$ | G'nin Haar ölçüsü için evrişim | @sec:pont-lca |
-| $\hat G$ | G'nin dual grubu | @sec:pont-dual |
-| $W(K, \varepsilon)$ | K üzerinde 1'e uzaklığı $\varepsilon$'dan küçük olan karakterler | @sec:pont-dual |
-| $\hat f(\chi)$ | G üzerinde Fourier dönüşümü | @sec:pont-fourier |
-| $e_x$ | x'te değerlendirme, dual grubun bir karakteri | @sec:pont-duality |
-| $H^\perp$ | H alt grubunun sıfırlayanı | @sec:pont-duality |
+| $f * g$ | $G$'nin Haar ölçüsü için evrişim | @sec:pont-lca |
+| $\hat G$ | $G$'nin dual grubu | @sec:pont-dual |
+| $W(K, \varepsilon)$ | $K$ üzerinde 1'e uzaklığı $\varepsilon$'dan küçük olan karakterler | @sec:pont-dual |
+| $\hat f(\chi)$ | $G$ üzerinde Fourier dönüşümü | @sec:pont-fourier |
+| $e_x$ | $x$'te değerlendirme, dual grubun bir karakteri | @sec:pont-duality |
+| $H^\perp$ | $H$ alt grubunun sıfırlayanı | @sec:pont-duality |

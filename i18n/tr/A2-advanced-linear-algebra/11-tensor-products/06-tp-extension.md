@@ -1,7 +1,7 @@
 ---
 title: Skalerlerin genişletilmesi
 source: content/A2-advanced-linear-algebra/11-tensor-products/06-tp-extension.md
-source_hash: "0fd3f574"
+source_hash: "ad7ae974"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -53,12 +53,12 @@ Yani $x$ ve $y$'nin gerdiği $P$ düzlemi $T$ altında değişmezdir ve $T$'nin 
 @prop:tp-complex-basis önermesinin 3. maddesi gereğince $T_{\mathbb{C}} u = Tx + i\,Ty$ ve $\lambda u = (ax - by) + i(bx + ay)$ olur. 1. maddedeki teklik gereğince gerçek kısımlar birbirine, sanal kısımlar da birbirine eşittir; bu da @eq:tp-real-plane eşitliğidir. $x$ ve $y$ bağımlı olsaydı, bir $w \ne 0$ gerçek vektörüyle $u = (s + ir) \cdot (1 \otimes w)$ olurdu, dolayısıyla $1 \otimes Tw = \lambda \cdot (1 \otimes w)$ olurdu; sanal kısım $bw = 0$ verir ve bu yanlıştır.
 :::
 
-@prop:inv-real-invariant önermesindeki değişmez düzlemlerin kaynağı budur. $r = |\lambda|$ olmak üzere $\lambda = r(\cos\theta + i \sin\theta)$ yazın. $\begin{bmatrix} a & b \\ -b & a \end{bmatrix}$ matrisi, $-\theta$ açısıyla dönmenin matrisinin $r$ katıdır. Yani $P$ düzleminde, $x, y$ tabanının koordinatlarında, $T$ operatörü her vektörü $\theta$ açısı kadar döndürür ve uzunluğunu $r$ ile çarpar.
+@prop:inv-real-invariant önermesindeki değişmez düzlemlerin kaynağı budur. $r = |\lambda|$ olmak üzere $\lambda = r(\cos\theta + i \sin\theta)$ yazın. $\begin{bmatrix} a & b \\ -b & a \end{bmatrix}$ matrisi, $-\theta$ açısıyla dönmenin matrisinin $r$ katıdır. Yani $P$ düzleminde, $x, y$ tabanının koordinatlarında, $T$ operatörü her vektörü $-\theta$ açısı kadar döndürür ve uzunluğunu $r$ ile çarpar.
 
 Kısmın başındaki $A$ matrisi için $\lambda = 0.75 + 0.5454\,i$ özdeğerinde $r = \sqrt{0.86} \approx 0.927$ olur. Bu yüzden her $p, Ap, A^2 p, \dots$ yörüngesi spiral çizerek 0'a yaklaşır ve her adımda $\theta \approx 36^\circ$ döner. @fig:tp-spiral içindeki resim bir yörüngeyi ve $x$ ile $y$ vektörlerini gösteriyor.
 
 ::: figure fig:tp-spiral {fig=a2-tp-spiral width=0.8}
-$p = (1.6, 0.4)$ vektörünün $A = \begin{bmatrix} 0.8 & -0.6 \\ 0.5 & 0.7 \end{bmatrix}$ altındaki yörüngesi: noktalar $k = 0, \dots, 14$ için $A^k p$'dir. Siyah oklar, $A$'nın $\lambda = 0.75 + 0.5454\,i$ için bir özvektörünün gerçek kısmı $x$ ve sanal kısmı $y$'dir. $x, y$ tabanında $A$ matrisi, yaklaşık $36^\circ$'lik bir dönmenin $0.927$ katıdır. Bu yüzden yörünge her adımda döner ve aynı çarpanla küçülür.
+$p = (1.6, 0.4)$ vektörünün $A = \begin{bmatrix} 0.8 & -0.6 \\ 0.5 & 0.7 \end{bmatrix}$ altındaki yörüngesi: noktalar $k = 0, \dots, 14$ için $A^k p$'dir. Siyah oklar, $A$'nın $\lambda = 0.75 + 0.5454\,i$ için bir özvektörünün gerçek kısmı $x$ ve sanal kısmı $y$'dir. $x, y$ tabanında $A$ matrisi, yaklaşık $-36^\circ$'lik bir dönmenin $0.927$ katıdır. Bu yüzden yörünge her adımda döner ve aynı çarpanla küçülür.
 :::
 
 ## Başka cisimler

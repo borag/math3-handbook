@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/C4-optimization/12-nonconvex/summary.md
-source_hash: "b648d718"
+source_hash: "11393ee9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,11 +17,11 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\varepsilon$ | gradyanın normu ya da f'nin değeri üzerinde bir epsilon > 0 toleransı | @sec:ncvx-stationary |
-| $L$ | f'nin gradyanının ya da, global bir yöntem için, f'nin kendisinin bir Lipschitz sabiti | @sec:ncvx-stationary |
-| $\mu$ | Polyak-Łojasiewicz eşitsizliğinin mu > 0 sabiti | @sec:ncvx-pl |
-| $\theta$ | Łojasiewicz eşitsizliğinin [1/2, 1) içindeki theta üssü | @sec:ncvx-pl |
+| $\varepsilon$ | gradyanın normu ya da $f$'nin değeri üzerinde bir $\varepsilon > 0$ toleransı | @sec:ncvx-stationary |
+| $L$ | $f$'nin gradyanının ya da, global bir yöntem için, $f$'nin kendisinin bir Lipschitz sabiti | @sec:ncvx-stationary |
+| $\mu$ | Polyak-Łojasiewicz eşitsizliğinin $\mu > 0$ sabiti | @sec:ncvx-pl |
+| $\theta$ | Łojasiewicz eşitsizliğinin $[1/2, 1)$ içindeki $\theta$ üssü | @sec:ncvx-pl |
 | $\lambda_{\min}(\cdot)$ | simetrik bir matrisin en küçük özdeğeri | @sec:ncvx-saddles |
-| $\rho$ | f'nin Hesse matrisinin rho Lipschitz sabiti | @sec:ncvx-escape |
-| $\ell_k$ | Piyavskii algoritmasının k değerlendirmeden sonraki ell_k testere dişi alt sınırı | @sec:ncvx-hard |
-| $\lambda_i$ | simetrik bir matrisin lambda_i olarak yazılan i'inci en büyük özdeğeri | @sec:ncvx-benign |
+| $\rho$ | $f$'nin Hesse matrisinin $\rho$ Lipschitz sabiti | @sec:ncvx-escape |
+| $\ell_k$ | Piyavskii algoritmasının $k$ değerlendirmeden sonraki $\ell_k$ testere dişi alt sınırı | @sec:ncvx-hard |
+| $\lambda_i$ | simetrik bir matrisin $i$'inci en büyük özdeğeri | @sec:ncvx-benign |

@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/G1-topology/12-function-spaces/summary.md
-source_hash: "af216338"
+source_hash: "0a2d3650"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,8 +17,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $C(X, Y)$ | X'ten Y'ye sürekli dönüşümlerin kompakt-açık topolojili uzayı | @sec:fsp-compact-open |
-| $V(K, U)$ | f(K) kümesi U içinde olan sürekli f dönüşümlerinin kümesi, kompakt-açık topolojinin bir alt taban kümesi | @sec:fsp-compact-open |
-| $B_K(f, \varepsilon)$ | K üzerinde d(f, g) değerlerinin supremumu ε'dan küçük olan g dönüşümleri, kompakt yakınsama topolojisinin bir temel kümesi | @sec:fsp-uniform |
-| $\operatorname{ev}$ | değerlendirme dönüşümü, ev(f, x) = f(x) | @sec:fsp-evaluation |
-| $\hat{f}$ | x'i, y'yi f(x, y)'ye götüren dönüşüme gönderen üstel yasa dönüşümü | @sec:fsp-evaluation |
+| $C(X, Y)$ | $X$'ten $Y$'ye sürekli dönüşümlerin kompakt-açık topolojili uzayı | @sec:fsp-compact-open |
+| $V(K, U)$ | $f(K)$ kümesi $U$ içinde olan sürekli $f$ dönüşümlerinin kümesi, kompakt-açık topolojinin bir alt taban kümesi | @sec:fsp-compact-open |
+| $B_K(f, \varepsilon)$ | $K$ üzerinde $d(f, g)$ değerlerinin supremumu $\varepsilon$'dan küçük olan $g$ dönüşümleri, kompakt yakınsama topolojisinin bir temel kümesi | @sec:fsp-uniform |
+| $\operatorname{ev}$ | değerlendirme dönüşümü, $\operatorname{ev}(f, x) = f(x)$ | @sec:fsp-evaluation |
+| $\hat{f}$ | $x$'i, $y \mapsto f(x, y)$ dönüşümüne gönderen üstel yasa dönüşümü | @sec:fsp-evaluation |

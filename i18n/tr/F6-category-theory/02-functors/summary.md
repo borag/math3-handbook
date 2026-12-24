@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/F6-category-theory/02-functors/summary.md
-source_hash: "882aa735"
+source_hash: "d3a1fd5c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,12 +20,12 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\pi_0(X)$ | bir X uzayının yol bileşenlerinin kümesi, pi_0(X) biçiminde | @sec:fnt-functors |
+| $\pi_0(X)$ | bir $X$ uzayının yol bileşenlerinin kümesi | @sec:fnt-functors |
 | $\mathcal{P}(X)$ | bir kümenin kuvvet kümesi, alt kümelerinin kümesi | @sec:fnt-functors |
 | $V^{*}$ | bir vektör uzayının dual uzayı | @sec:fnt-contravariant |
 | $T'$ | bir doğrusal dönüşümün dual dönüşümü | @sec:fnt-contravariant |
-| $C(X, \mathbb{R})$ | bir X uzayı üzerindeki sürekli gerçek fonksiyonların halkası, C(X, R) biçiminde | @sec:fnt-contravariant |
-| $F \Rightarrow G$ | bir F funktöründen bir G funktörüne doğal dönüşüm, F => G biçiminde | @sec:fnt-natural |
-| $[\mathcal{C}, \mathcal{D}]$ | C ve D kategorilerinin funktör kategorisi, nesneleri C'den D'ye giden funktörler olan kategori | @sec:fnt-functor-categories |
+| $C(X, \mathbb{R})$ | bir $X$ uzayı üzerindeki sürekli gerçek fonksiyonların halkası | @sec:fnt-contravariant |
+| $F \Rightarrow G$ | bir $F$ funktöründen bir $G$ funktörüne doğal dönüşüm | @sec:fnt-natural |
+| $[\mathcal{C}, \mathcal{D}]$ | $\mathcal{C}$ ve $\mathcal{D}$ kategorilerinin funktör kategorisi, nesneleri $\mathcal{C}$'den $\mathcal{D}$'ye giden funktörler olan kategori | @sec:fnt-functor-categories |
 | $\beta \ast \alpha$ | iki doğal dönüşümün yatay bileşkesi | @sec:fnt-functor-categories |
 | $\mathsf{Cat}$ | küçük kategorilerin ve funktörlerin kategorisi | @sec:fnt-cat |

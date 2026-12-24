@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/solutions.md
-source_hash: "2a44ec4d"
+source_hash: "774a3d07"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ $\theta = 2 \pi (x + y)$, $f = \frac{1}{4 \pi} \sin \theta$ ve $g = - f$ olsun. 
 :::
 
 ::: solution exr:hodg-weyl-functions
-$|w| \le R$ için kapanışı $U$ içinde olan bir $|w| < R - \varepsilon$ diskindeki $w$ için $u_\varepsilon(w) = \langle \xi, \rho_\varepsilon(z - w) \rangle$ olsun. Destekleri ortak bir kompakt kümede olan düzgün yakınsama, normda yakınsamayı verir, dolayısıyla Kısım 4.4'ün iki kuralı geçerlidir. $w$'ye göre iki türev, $z$'ye göre iki türeve eşittir, dolayısıyla $\Delta u_\varepsilon(w) = \langle \xi, \Delta \rho_\varepsilon(z - w) \rangle = 0$'dır. Demek ki $u_\varepsilon$ harmoniktir. @thm:hodg-weyl teoreminin Adım 2'sindeki gibi, ikisinin de tanımlı olduğu yerde $u_\varepsilon = u_\delta$'dır ve bu, $|w| < R$ üzerinde harmonik bir $u$ verir. Adım 3'teki gibi, desteği diskte olan $\varphi$ için $\int u \bar\varphi \, dA = \langle \xi, \varphi_\varepsilon \rangle \to \langle \xi, \varphi \rangle$'dir. $u$ ve $u'$ iki diskten geliyorsa, desteği kesişimde olan bütün $\varphi$'ler için $\int (u - u') \bar\varphi \, dA = 0$'dır, dolayısıyla orada $u = u'$'dür. Bir birimin ayrışımı, iddiayı bütün $\varphi \in C^\infty_c(U)$ için verir.
+$|w| \le R$ kapalı diski $U$ içinde olmak üzere, bir $|w| < R - \varepsilon$ diskindeki $w$ için $u_\varepsilon(w) = \langle \xi, \rho_\varepsilon(z - w) \rangle$ olsun. Destekleri ortak bir kompakt kümede olan düzgün yakınsama, normda yakınsamayı verir, dolayısıyla Kısım 4.4'ün iki kuralı geçerlidir. $w$'ye göre iki türev, $z$'ye göre iki türeve eşittir, dolayısıyla $\Delta u_\varepsilon(w) = \langle \xi, \Delta \rho_\varepsilon(z - w) \rangle = 0$'dır. Demek ki $u_\varepsilon$ harmoniktir. @thm:hodg-weyl teoreminin Adım 2'sindeki gibi, ikisinin de tanımlı olduğu yerde $u_\varepsilon = u_\delta$'dır ve bu, $|w| < R$ üzerinde harmonik bir $u$ verir. Adım 3'teki gibi, desteği diskte olan $\varphi$ için $\int u \bar\varphi \, dA = \langle \xi, \varphi_\varepsilon \rangle \to \langle \xi, \varphi \rangle$'dir. $u$ ve $u'$ iki diskten geliyorsa, desteği kesişimde olan bütün $\varphi$'ler için $\int (u - u') \bar\varphi \, dA = 0$'dır, dolayısıyla orada $u = u'$'dür. Bir birimin ayrışımı, iddiayı bütün $\varphi \in C^\infty_c(U)$ için verir.
 :::
 
 ::: solution exr:hodg-real-dimension

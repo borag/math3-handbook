@@ -1,7 +1,7 @@
 ---
 title: "İletkenlik ve darboğazlar"
 source: content/P4-stochastic-processes/04-mixing-first-look/07-mixt-conductance.md
-source_hash: "1e5b0879"
+source_hash: "0a6ca78a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -119,7 +119,7 @@ $$ t_{\mathrm{mix}}(\varepsilon) \le \Big\lceil \frac{2}{\Phi_*^2} \log \frac{1}
 Eşitsizliğin her yanı bazı zincirler için doğru mertebededir.
 
 - $\{0, 1\}^n$ üzerindeki tembel yürüyüş için $\gamma = \frac1n$'dir. Küpün yarısı, yani $x_1 = 0$ kümesi için $\Phi(A) = \frac{1}{2n}$'dir ve teorem $\Phi_* \ge \frac \gamma2 = \frac{1}{2n}$ der. Demek ki $\gamma = 2 \Phi_*$'dır.
-- Durum sayısı $n$ çift olan döngü üzerindeki tembel yürüyüş için $\Phi_* = \frac1n$'dir. Her öz alt kümeden, her birinin akışı $\frac{1}{4n}$ olan en az iki ayrıt çıkar ve döngünün yarısından tam iki ayrıt çıkar. Aralık en çok $\frac{\pi^2}{n^2}$'dir; $\Phi_*$ mertebesinde değil, $\Phi_*^2$ mertebesindedir.
+- Durum sayısı $n$ çift olan döngü üzerindeki tembel yürüyüş için $\Phi_* = \frac1n$'dir. Boş olmayan her öz alt kümeden, her birinin akışı $\frac{1}{4n}$ olan en az iki ayrıt çıkar ve döngünün yarısından tam iki ayrıt çıkar. Aralık en çok $\frac{\pi^2}{n^2}$'dir; $\Phi_*$ mertebesinde değil, $\Phi_*^2$ mertebesindedir.
 - @ex:mixt-dumbbell örneğindeki iki klik için $\gamma \approx 0.0144$'tür; bu, $\frac12 \Phi_*^2 \approx 3.85 \cdot 10^{-5}$ ile $2 \Phi_* \approx 0.0175$ arasındadır.
 
 ## Takılıp kalan bir örnekleyici

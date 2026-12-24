@@ -1,7 +1,7 @@
 ---
 title: İç içe bölme
 source: content/C3-numerical-linear-algebra/08-sparse-direct/07-spm-nested-dissection.md
-source_hash: "29bbf62a"
+source_hash: "6c5b12b3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

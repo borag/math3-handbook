@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/P1-probability/12-markov/summary.md
-source_hash: "f456b7c5"
+source_hash: "40829970"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $P(i, j)$ | bir Markov zincirinin geçiş olasılığı P(i, j), i durumundan j durumuna bir adım olasılığı | @sec:markov-property |
-| $P^n(i, j)$ | $n$ adımlı geçiş olasılığı P^n(i, j), i durumundan başlayıp n adım sonra j durumunda olma olasılığı | @sec:markov-n-step |
-| $\pi$ | bir Markov zincirinin durağan dağılımı, durumlar üzerinde sum_i pi(i) P(i, j) = pi(j) eşitliğini sağlayan bir dağılım | @sec:markov-stationary |
+| $P(i, j)$ | bir Markov zincirinin geçiş olasılığı $P(i, j)$, $i$ durumundan $j$ durumuna bir adım olasılığı | @sec:markov-property |
+| $P^n(i, j)$ | $n$ adımlı geçiş olasılığı $P^n(i, j)$, $i$ durumundan başlayıp $n$ adım sonra $j$ durumunda olma olasılığı | @sec:markov-n-step |
+| $\pi$ | bir Markov zincirinin durağan dağılımı, durumlar üzerinde $\sum_i \pi(i) P(i, j) = \pi(j)$ eşitliğini sağlayan bir dağılım | @sec:markov-stationary |
 | $d_{TV}(\mu, \nu)$ | iki dağılım arasındaki toplam varyasyon uzaklığı, bir olayın olasılıklarının en büyük farkı | @sec:markov-convergence |

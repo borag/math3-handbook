@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/T3-analytic-number-theory/00-front/01-t3-how-to-use.md
-source_hash: "ff0c4eef"
+source_hash: "bb6651f2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -111,6 +111,6 @@ Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır. Her yol, k
 - Dönüm noktası: Kısım 1.1-1.6, 2.1-2.6, 2.8, 3.1, 3.2, 4.1-4.8 ve 5.1-5.4. Sonra Kısım 6.1-6.7, 7.2-7.7, 8.2, 8.3, 8.5 ve 8.6 gelir. Son parça Kısım 9.1, 9.2, 9.6, 10.1-10.3, 10.5, 10.8 ve 11.1-11.4'tür.
 - T9 Elek Yöntemleri'ne giden yol: dönüm noktasının yolu, Kısım 1.7, 1.8, 10.4, 10.6, 10.7 ve 11.5-11.8 ile birlikte.
 - T7 Modüler Formlar'a giden yol: Kısım 1.1-1.6, 2.1-2.5, 4.1-4.7, 7.2, 9.1, 9.2 ve 9.8.
-- T18 Riemann Zeta Fonksiyonu'na giden yol: Kısım 1.1-1.8, 2.1-2.8, 3.1-3.4, 3.6, 3.8, 4.1-4.8 ve 5.1-5.4. Sonra Kısım 6.1-6.8, 7.2-7.8, 9.1, 9.2, 9.4 ve 9.5 gelir. Son parça Kısım 10.1-10.3, 10.6 ve 12.1-12.6'dır.
+- T18 Riemann Zeta Fonksiyonu'na giden yol: Kısım 1.1-1.8, 2.1-2.8, 3.1-3.4, 3.6 ve 3.8. Sonra Kısım 4.1-4.8, 5.1-5.4, 6.1-6.8, 7.2-7.8, 9.1, 9.2, 9.4 ve 9.5 gelir. Son parça Kısım 10.1-10.3, 10.6 ve 12.1-12.6'dır.
 - T19 Çember Yöntemi'ne giden yol: dönüm noktasının yolunun Kısım 8.6'ya kadar olan parçası ve Kısım 9.1-9.3, 9.6 ve 9.7.
 - Bir dönemlik bir ders: Bölüm 1-3 ve Kısım 4.1-4.8, 5.1-5.6, 6.1-6.4 ve 7.1-7.6. Hata terimi içeren asal sayı teoremiyle biter.

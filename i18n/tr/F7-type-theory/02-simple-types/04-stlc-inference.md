@@ -1,7 +1,7 @@
 ---
 title: Tip çıkarımı
 source: content/F7-type-theory/02-simple-types/04-stlc-inference.md
-source_hash: "7400287a"
+source_hash: "60a9d4fe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ $S = \lambda x.\lambda y.\lambda z.x z(y z)$ için $x$, $y$ ve $z$'nin değişke
 $$ t_1 = t_3 \to t_4, \qquad t_2 = t_3 \to t_5, \qquad t_4 = t_5 \to t_6, $$
 ve $\tau(S) = t_1 \to t_2 \to t_3 \to t_6$.
 
-::: proposition prop:stlc-equations (Tipler denklemlerin çözümleridir)
+::: proposition prop:stlc-equations (Tipler denklemlerin çözümleridir) {lean="none: the type equations are defined on named terms with distinct bound variables, and the proof of both parts is long"}
 $M$, bütün bağlı değişkenleri farklı olan kapalı bir saf terim olsun ve $\tau(M)$ ile $E(M)$ yukarıdaki gibi olsun.
 
 1. $s$, $E(M)$'nin bir birleştiricisiyse $\vdash M : s(\tau(M))$ olur.
@@ -118,7 +118,7 @@ func Unify(eqs []Equation, log *[]string) (Subst, error) {
 
 ```
 
-::: proposition prop:stlc-unification (Robinson birleştirmesi)
+::: proposition prop:stlc-unification (Robinson birleştirmesi) {lean="none: the proof of termination and of the most general unifier needs a long measure argument on the equations"}
 @alg:stlc-infer algoritmasının 3'ten 8'e kadar olan adımları, tip denklemlerinin her sonlu $E$ listesinde durur. Başarısız olurlarsa $E$'nin birleştiricisi yoktur. $E$ boşken dururlarsa $\sigma$ yerine koyması, başladıkları listenin en genel bir birleştiricisidir.
 :::
 
@@ -132,7 +132,7 @@ Geri kalanı için $E_0$ başlangıç listesi olsun. $\bar{\sigma}$, $\sigma$'n�
 Adımlar $E$ boşken dururlarsa, değişmez $E_0$'ın birleştiricilerinin $\bar{\sigma}$'nın birleştiricileri olduğunu söyler. $\sigma$ bunlardan biridir: $\sigma(\alpha)$, $\sigma$'nın tanım kümesinden hiçbir değişken içermediği için $\sigma(\sigma(\alpha)) = \sigma(\alpha)$ olur. Her $s$ birleştiricisi, $\sigma$'nın tanım kümesindeki $\alpha$ için $s(\alpha) = s(\sigma(\alpha))$ sağlar ve başka her değişken için $\sigma(\alpha) = \alpha$'dır. Böylece her $A$ tipi için $s(\sigma(A)) = s(A)$ olur ve $\sigma$ en geneldir.
 :::
 
-::: theorem thm:stlc-principal (Esas tipler)
+::: theorem thm:stlc-principal (Esas tipler) {lean="none: the proof needs the correctness of unification and of the type equations, which are not yet in Lean"}
 Kapalı bir saf $M$ terimi ancak ve ancak @alg:stlc-infer algoritması onda başarılı olursa tiplenebilirdir ve bu durumda çıktı $M$'nin bir esas tipidir.
 :::
 

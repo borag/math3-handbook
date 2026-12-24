@@ -1,7 +1,7 @@
 ---
 title: Simetrik polinomlar
 source: content/A5-galois-theory/02-splitting-fields/07-splf-symmetric.md
-source_hash: "7a95f434"
+source_hash: "f6220216"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ for !p.IsZero() {
 
 Teoremin Lagrange'ın kullandığı bir sonucu vardır.
 
-::: corollary cor:splf-symmetric-roots (Köklerin simetrik fonksiyonları)
+::: corollary cor:splf-symmetric-roots (Köklerin simetrik fonksiyonları) {lean="none: the proof is long and is left to a later pass"}
 $f \in K[x]$, $n$. dereceden monik bir polinom olsun ve $L$ üzerinde $\prod(x - \alpha_i)$ olarak parçalansın. $p \in K[x_1, \dots, x_n]$ simetrik ise $p(\alpha_1, \dots, \alpha_n) \in K$ olur.
 :::
 
@@ -175,7 +175,7 @@ Resültant köklere gerek kalmadan hesaplanabilir. $f = \sum_0^m a_ix^i$ ve $g =
 $$ S(f, g) = \begin{pmatrix} a_2 & a_1 & a_0 & 0 \\ 0 & a_2 & a_1 & a_0 \\ b_2 & b_1 & b_0 & 0 \\ 0 & b_2 & b_1 & b_0 \end{pmatrix} . $$
 O zaman $\operatorname{Res}(f, g) = \det S(f, g)$ olur (@exr:splf-sylvester). Yani resültant, $f$ ve $g$'nin katsayılarının tam sayı katsayılı bir polinomudur ve katsayılar $K[y]$ gibi bir halkada olduğunda da anlamlıdır.
 
-::: proposition prop:splf-resultant-sum (İki kökün toplamı için bir polinom)
+::: proposition prop:splf-resultant-sum (İki kökün toplamı için bir polinom) {lean="none: the product formula for the resultant of f(x) and g(y - x) is long and left to a later pass"}
 $f, g \in K[x]$, dereceleri sırasıyla $m$ ve $n$ olan monik polinomlar olsun ve kökleri $\alpha_1, \dots, \alpha_m$ ile $\beta_1, \dots, \beta_n$ olsun. O zaman şu eşitlik vardır:
 $$ h(y) = \operatorname{Res}_x\bigl(f(x), g(y - x)\bigr) = \prod_{i=1}^m\prod_{j=1}^n(y - \alpha_i - \beta_j) . $$
 Bu, $K[y]$ içinde derecesi $mn$ olan monik bir polinomdur ve her $\alpha_i + \beta_j$ toplamı onun bir köküdür.

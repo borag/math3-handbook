@@ -1,7 +1,7 @@
 ---
 title: "Teorem"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/04-anbv-theorem.md
-source_hash: "d9f67be4"
+source_hash: "964b814a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Logaritmik bir ölçekte $r$ kondüktörleri ve her aralığın aracı: $(\log x
 
 ## Ne hesaplanabilir
 
-Adım 1 ve 3'teki sabitler en çok $A$'ya bağlıdır ve ispatlardan hesaplanabilir. Adım 2'de @thm:ansg-siegel-walfisz teoremini, logaritmanın 5'ten büyük bir kuvvetine kadar olan modüller için kullandık. Orada sabit Siegel teoreminden gelir ve onu kimse hesaplayamıyor. Demek ki verilen bir $x$ ve $Q$ için teorem hiçbir sayı vermez.
+Adım 1 ve 3'teki sabitler en çok $A$'ya bağlıdır ve ispatlardan hesaplanabilir. Adım 2'de @thm:ansg-siegel-walfisz teoremini, logaritmanın 5'ten büyük bir kuvvetine kadar olan modüller için kullandık. Orada sabit Siegel teoreminden gelir ve bu teoremin ispatı onu hesaplamanın bir yolunu vermez. Demek ki verilen bir $x$ ve $Q$ için teorem hiçbir sayı vermez.
 
 ::: remark rem:anbv-effective (Etkin bir biçim)
 Engel, en çok bir modüldür. @thm:anzr-page gereğince, modülü $r_1 \le R_1$ olan ve $\beta_1 > 1 - \frac{c}{2 \log R_1}$ gerçek sıfırı bulunan en çok bir $\chi_1$ ilkel karakteri vardır. $r_1$'in katı olan bütün $q$'leri dışarıda bırakırsak, Adım 2'de ne $\chi_1$ ne de $\chi_1$'li herhangi bir modül ortaya çıkar. Öbür $r \le R_1$'ler için @thm:ansg-exceptional teoremini kullanırız. Oradaki bir istisnai sıfır $\beta \le 1 - \frac{c}{2 \log R_1}$ koşulunu sağlar ve terimi en çok $\frac{x^\beta}{\beta} = O\big( x \exp(-\frac{cL}{2 \log R_1}) \big)$'dir. Bu, her $N$ için, hesaplanabilen bir sabitle, $O_{A,N}(x L^{-N})$'dir. Demek ki $r_1$'in katları olmadan teorem etkindir.

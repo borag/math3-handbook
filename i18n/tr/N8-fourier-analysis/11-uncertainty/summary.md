@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N8-fourier-analysis/11-uncertainty/summary.md
-source_hash: "4a468fa6"
+source_hash: "55ab3e23"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,9 +18,9 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\mu(f)$ | L^2'deki bir fonksiyonun yoğunluğunun ortalaması | @sec:uncp-heisenberg |
-| $\Delta(f)$ | L^2'deki bir fonksiyonun yayılımı | @sec:uncp-heisenberg |
-| $C$ | x - (1/2 pi) d/dx yaratma operatörü | @sec:uncp-oscillator |
-| $D$ | x + (1/2 pi) d/dx yok etme operatörü | @sec:uncp-oscillator |
-| $\operatorname{supp} f$ | f'nin 0 olmadığı noktalar | @sec:uncp-finite |
-| $V_g f$ | g pencereli kısa zamanlı Fourier dönüşümü | @sec:uncp-gabor |
+| $\mu(f)$ | $L^2$'deki bir fonksiyonun yoğunluğunun ortalaması | @sec:uncp-heisenberg |
+| $\Delta(f)$ | $L^2$'deki bir fonksiyonun yayılımı | @sec:uncp-heisenberg |
+| $C$ | $x - \frac{1}{2\pi} \frac{d}{dx}$ yaratma operatörü | @sec:uncp-oscillator |
+| $D$ | $x + \frac{1}{2\pi} \frac{d}{dx}$ yok etme operatörü | @sec:uncp-oscillator |
+| $\operatorname{supp} f$ | $f$'nin 0 olmadığı noktalar | @sec:uncp-finite |
+| $V_g f$ | $g$ pencereli kısa zamanlı Fourier dönüşümü | @sec:uncp-gabor |

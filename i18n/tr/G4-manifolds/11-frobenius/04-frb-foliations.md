@@ -1,7 +1,7 @@
 ---
 title: Yapraklanmalar
 source: content/G4-manifolds/11-frobenius/04-frb-foliations.md
-source_hash: "15ffc5dd"
+source_hash: "0fc29029"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,23 +14,23 @@ $\mathbb{R}^3 \setminus \{0\}$ kümesinin kürelerle yapraklanması. (a) $0$ mer
 
 ## Yapraklar
 
-::: definition def:frb-foliation (Yapraklanma)
+::: definition def:frb-foliation (Yapraklanma) {lean="none: this library has no foliations yet"}
 Birleşimi $M$ olan, ayrık, bağlantılı, boş olmayan, $k$ boyutlu daldırılmış altmanifoldlardan oluşan ve şu özelliği taşıyan bir aileye $M$'nin $k$ boyutlu bir **yapraklanma**sı (foliation) denir; bu altmanifoldlar **yapraklanmanın yaprakları**dır (leaves of the foliation). $M$'nin her noktasının bir $(U, (x^i))$ haritası vardır ve bu haritada her yaprağın $U$ ile kesişimi, $x^{k+1} = c^{k+1}, \dots, x^n = c^n$ dilimlerinin bir birleşimidir.
 :::
 
 Bir yapraklanmanın yapraklarının teğet düzlemleri bir distribüsyon oluşturur. Tanımdaki haritalar bu distribüsyon için düzdür, bu yüzden @thm:frb-frobenius gereğince distribüsyon involütiftir. Karşıtı için en büyük integral manifoldlar gerekir.
 
-::: definition def:frb-leaf (Bir distribüsyonun yaprağı)
+::: definition def:frb-leaf (Bir distribüsyonun yaprağı) {lean="none: this library has no leaves of distributions yet"}
 $\mathcal{D}$, $M$ üzerinde bir distribüsyon olsun. $\mathcal{D}$'nin bir yaprağı, $\mathcal{D}$'nin bağlantılı bir integral manifoldudur ve kendisiyle kesişen, $\mathcal{D}$'nin her bağlantılı integral manifoldunu içerir.
 :::
 
-::: theorem thm:frb-global-frobenius (Global Frobenius teoremi)
+::: theorem thm:frb-global-frobenius (Global Frobenius teoremi) {lean="none: the proof needs the Frobenius theorem, which Mathlib does not have"}
 $\mathcal{D}$, $M$ üzerinde rankı $k$ olan involütif bir distribüsyon olsun. $M$'nin her noktasından $\mathcal{D}$'nin tek bir yaprağı geçer. Bu yapraklar, $M$'nin $k$ boyutlu bir yapraklanmasının yapraklarıdır ve bu yapraklanmanın teğet düzlemleri $\mathcal{D}$'dir. Her yaprak her düz haritayı en çok sayılabilir sayıda dilimde keser.
 :::
 
 Bunu ispatsız veriyoruz; bkz. [@lee2013, Teorem 19.21]. $p$ noktasından geçen yaprak, $\mathcal{D}$'ye teğet parçalı pürüzsüz bir eğrinin $p$'ye bağladığı noktalar kümesidir. İş, bu kümeye düz haritaların dilimlerinden bir topoloji ve bir pürüzsüz yapı vermektir. Bir yaprak, @sec:sie-immersed kısmındaki gibi daldırılmış bir altmanifolddur ve gömülü olması gerekmez. Sayılabilirlik, $M$'nin ikinci sayılabilir topolojisinden gelir.
 
-::: proposition prop:frb-spheres-foliation (Küreler)
+::: proposition prop:frb-spheres-foliation (Küreler) {lean="none: the statement uses foliations, which this library has not defined yet"}
 $\mathbb{R}^3 \setminus \{0\}$ üzerinde $\mathcal{D}_p = p^\perp$ düzlemlerinin yaprakları, $r > 0$ için $S_r = \{ \lvert x \rvert = r \}$ küreleridir. Bunlar $2$ boyutlu bir yapraklanma oluşturur.
 :::
 
@@ -38,7 +38,7 @@ $\mathbb{R}^3 \setminus \{0\}$ üzerinde $\mathcal{D}_p = p^\perp$ düzlemlerini
 $F(x) = \lvert x \rvert$ fonksiyonu için $dF_p(v) = p \cdot v / \lvert p \rvert$ olur, yani $F$ bir batırmadır ve $\ker dF_p = \mathcal{D}_p$ eşitliği geçerlidir. @thm:sie-regular-level-set gereğince her $S_r$, $T_pS_r = \mathcal{D}_p$ olan gömülü bir altmanifolddur, yani bir integral manifoldudur ve bağlantılıdır. $L$, $p \in S_r$ noktasından geçen bir yaprak olsun. $dF$, $\mathcal{D}$ üzerinde sıfır olduğundan $F$'nin $L$ boyunca türevi $0$'dır ve $L$ bağlantılı olduğundan $F$, $L$ üzerinde sabittir; yani $L \subseteq S_r$. $S_r$, $L$ ile kesişen bağlantılı bir integral manifoldu olduğundan $S_r \subseteq L$ de geçerlidir. Rank teoremi gereğince $F$, her noktanın yakınında bir haritanın son koordinatıdır ve bu harita düzdür.
 :::
 
-::: proposition prop:frb-kronecker-leaves (Kronecker yapraklanması)
+::: proposition prop:frb-kronecker-leaves (Kronecker yapraklanması) {lean="none: the statement uses the leaves of a distribution, which this library has not defined yet"}
 $\alpha \in \mathbb{R}$ olsun ve $\mathcal{D}$, $T^2$ üzerinde $X = \partial/\partial u + \alpha \, \partial/\partial v$ ile gerilen, yani $dv - \alpha \, du$ formunun çekirdeği olan distribüsyon olsun. Yaprakları @eq:vff-kronecker eğrilerinin görüntüleridir.
 
 1. $\alpha$ rasyonel ise her yaprak gömülü bir çemberdir.

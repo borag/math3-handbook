@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/N1-calculus/16-elementary-functions/notes.md
-source_hash: "812630dd"
+source_hash: "2eeea999"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Johann Heinrich Lambert 1768'de $\pi$ sayısının irrasyonel olduğunu ispatlad
 
 ## Buradan nereye
 
-Bölüm 17'de $\exp$, $\sin$ ve $\cos$ fonksiyonları, $y' = ky$ ve $y'' = -y$ diferansiyel denklemlerinin çözümleri olarak yeniden karşımıza çıkar. @exr:elem-exp-unique, o bölümdeki teklik teoreminin ilk durumudur. $\pi = 4\int_0^1 dt/(1 + t^2)$ integrali, sonraki bölümlerdeki sayısal integrasyon için bir deneme örneğidir. Machin formülü (@alg:machin), arktanjant serisinden $\pi$ sayısını bin basamağa kadar hesaplar. N2, Bölüm 3, bir eğrinin uzunluğunu tanımlar ve $(1, 0)$ noktasından $(\cos t, \sin t)$ noktasına kadar birim çemberin yayının uzunluğunun $t$ olduğunu ispatlar. Böylece $\pi$ sayısı çemberin uzunluğunun yarısıdır. Karmaşık üstel fonksiyon ve onunla birlikte $e^{ix} = \cos x + i \sin x$ formülü, karmaşık analiz cildinde gelir. Orada $\exp$, $\sin$ ve $\cos$ fonksiyonlarının serileri burada olduğu gibidir.
+Bölüm 17'de $\exp$, $\sin$ ve $\cos$ fonksiyonları, $y' = ky$ ve $y'' = -y$ diferansiyel denklemlerinin çözümleri olarak yeniden karşımıza çıkar. @exr:elem-exp-unique, o bölümdeki teklik teoreminin ilk durumudur. $\pi = 4\int_0^1 dt/(1 + t^2)$ integrali, Bölüm 13'teki sayısal integrasyon için bir deneme örneğidir. Machin formülü (@alg:machin), arktanjant serisinden $\pi$ sayısını bin basamağa kadar hesaplar. N2, Bölüm 3, bir eğrinin uzunluğunu tanımlar ve $(1, 0)$ noktasından $(\cos t, \sin t)$ noktasına kadar birim çemberin yayının uzunluğunun $t$ olduğunu ispatlar. Böylece $\pi$ sayısı çemberin uzunluğunun yarısıdır. Karmaşık üstel fonksiyon ve onunla birlikte $e^{ix} = \cos x + i \sin x$ formülü, karmaşık analiz cildinde gelir. Orada $\exp$, $\sin$ ve $\cos$ fonksiyonlarının serileri burada olduğu gibidir.
 
 ## Başka kitaplar
 

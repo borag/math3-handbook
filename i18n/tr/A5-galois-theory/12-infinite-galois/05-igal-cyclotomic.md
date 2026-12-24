@@ -1,7 +1,7 @@
 ---
 title: Siklotomik kuleler
 source: content/A5-galois-theory/12-infinite-galois/05-igal-cyclotomic.md
-source_hash: "6a1ac65a"
+source_hash: "1065c7fc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bir $p$ asalını sabitleyin ve $\zeta_{p^k} = e^{2\pi i/p^k}$ olsun. O zaman $\
 
 Aynı biçimde, $\mathbb{Q}^{\mathrm{ab}}$, $\mathbb{Q}$ üzerinde bütün birim kökler tarafından üretilen cisim, yani bütün $\mathbb{Q}(\zeta_n)$ cisimlerinin birleşimi olsun. Her iki cisim de $\mathbb{Q}$ üzerinde Galois'dır: her eleman, Galois olan bir $\mathbb{Q}(\zeta_n)$ içinde yer alır. İkisi de sayılabilirdir, bu yüzden @thm:igal-fundamental uygulanır.
 
-::: theorem thm:igal-cyclotomic (Siklotomik kulelerin Galois grupları)
+::: theorem thm:igal-cyclotomic (Siklotomik kulelerin Galois grupları) {lean="none: Mathlib has no maximal abelian extension of Q and no Galois groups of infinite cyclotomic towers"}
 1. $\sigma \in \operatorname{Gal}(\mathbb{Q}^{\mathrm{ab}}/\mathbb{Q})$ için $a_n \in (\mathbb{Z}/n)^\times$, $\sigma(\zeta_n) = \zeta_n^{a_n}$ koşulunu sağlayan sınıf olsun. O zaman $\sigma \mapsto (a_n)_n$ bir izomorfizmadır:
 $$ \operatorname{Gal}(\mathbb{Q}^{\mathrm{ab}}/\mathbb{Q}) \to \widehat{\mathbb{Z}}^\times = \varprojlim (\mathbb{Z}/n)^\times . $$
 2. Aynı biçimde $\sigma \mapsto (a_{p^k})_k$, $\operatorname{Gal}(\mathbb{Q}(\zeta_{p^\infty})/\mathbb{Q}) \to \mathbb{Z}_p^\times$ izomorfizmasıdır.

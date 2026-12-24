@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D11-olympiad-combinatorics/08-colouring-tiling/summary.md
-source_hash: "14d59581"
+source_hash: "aa47c4a4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

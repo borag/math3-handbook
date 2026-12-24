@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/G1-topology/08-filters-nets/summary.md
-source_hash: "13d07328"
+source_hash: "627b2202"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

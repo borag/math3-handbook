@@ -1,7 +1,7 @@
 ---
 title: "Simpleksel kompleksler ve Delta kompleksleri"
 source: content/G5-algebraic-topology/06-singular-homology/03-shom-simplicial.md
-source_hash: "669aceb1"
+source_hash: "603a615a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Daha genel olarak $v_0, \ldots, v_n$, $\mathbb{R}^m$'nin noktaları olsun. $(t_0
 Bir $V$ kümesi üzerinde bir $\mathcal{K}$ **simpleksel kompleks**i (simplicial complex), $V$'nin sonlu ve boş olmayan alt kümelerinden, yani simplekslerden oluşan bir kümedir. Her tek noktalı $\{ v \}$ kümesi bir simpleks olmalıdır ve bir simpleksin boş olmayan her alt kümesi bir simpleks olmalıdır. $n + 1$ elemanlı bir simpleksin boyutu $n$'dir. $V$ üzerinde bir tam sıralama varsa kompleks sıralıdır.
 :::
 
-Sonlu bir $V = \{ 0, 1, \ldots, m \}$ kümesi için $\mathcal{K}$'nin uzayı, $s \in \mathcal{K}$ için $\{ e_v : v \in s \}$ kümelerinin dışbükey örtülerinin $|\mathcal{K}| \subseteq \mathbb{R}^{m+1}$ birleşimidir. Örneğin $\{ 0, 1, 2, 3 \}$'ün en çok üç elemanlı alt kümeleri bir simpleksel kompleks oluşturur ve uzayı, $\Delta^3$ dörtyüzlüsünün sınırıdır; bu bir küredir. @fig:cw-triangulation içindeki, $7$ modülünde $\{ i, i+1, i+3 \}$ ve $\{ i, i+2, i+3 \}$ olan $14$ üçgen, bütün alt kümeleriyle birlikte, uzayı simit olan bir simpleksel kompleks oluşturur. Uzayı $X$'e homeomorf olan bir simpleksel kompleks, $X$'in bir üçgenlemesidir.
+Sonlu bir $V = \{ 0, 1, \ldots, m \}$ kümesi için $\mathcal{K}$'nin uzayı, $s \in \mathcal{K}$ için $\{ e_v : v \in s \}$ kümelerinin dışbükey örtülerinin $|\mathcal{K}| \subseteq \mathbb{R}^{m+1}$ birleşimidir. Örneğin $\{ 0, 1, 2, 3 \}$'ün en çok üç elemanlı, boş olmayan alt kümeleri bir simpleksel kompleks oluşturur ve uzayı, $\Delta^3$ dörtyüzlüsünün sınırıdır; bu bir küredir. @fig:cw-triangulation içindeki, $7$ modülünde $\{ i, i+1, i+3 \}$ ve $\{ i, i+2, i+3 \}$ olan $14$ üçgen, boş olmayan bütün alt kümeleriyle birlikte, uzayı simit olan bir simpleksel kompleks oluşturur. Uzayı $X$'e homeomorf olan bir simpleksel kompleks, $X$'in bir üçgenlemesidir.
 
 Bir simpleksel kompleks katıdır. Farklı iki ayrıtın uç çiftleri farklıdır, dolayısıyla $V$ köşeli bir kompleksin en çok $V(V-1)/2$ ayrıtı vardır. Simidin bir üçgenlemesinde her ayrıt iki üçgendedir, dolayısıyla $2E = 3F$'dir. $V - E + F = 0$ ile (@prop:shom-euler) bu, $E = 3V$ verir ve o zaman $3V \le V(V-1)/2$ eşitsizliği $V \ge 7$ verir. Sıradaki kavram bir simpleksin kendisine yapıştırılmasına izin verir ve simidi tek köşeyle verir.
 
@@ -83,7 +83,7 @@ Bir $X$ Delta kompleksinin **simpleksel homoloji**si (simplicial homology), zinc
 $X$ sonlu ise $c_n$, $n$-simplekslerin sayısı olmak üzere $C^\Delta_n(X) \cong \mathbb{Z}^{c_n}$'dir ve @thm:shom-snf-homology $H^\Delta_n(X)$'i hesaplar. İlk bakışta gruplar yalnızca uzaya değil, Delta kompleksine de bağlıdır. Kısım 6.7 bunların yalnızca uzaya bağlı olduğunu ifade eder.
 
 ::: example ex:shom-tetrahedron (Bir dörtyüzlünün sınırı)
-$X$, $\{ 0, 1, 2, 3 \}$'ün has alt kümelerinin sıralı simpleksel kompleksi olsun. $4$ köşesi, $6$ ayrıtı ve $4$ üçgeni vardır ve uzayı $S^2$ küresidir. Her köşe çiftini bir ayrıt birleştirir, dolayısıyla her $j$ köşesi $0$ köşesine homologdur ve $H^\Delta_0(X) \cong \mathbb{Z}$'dir.
+$X$, $\{ 0, 1, 2, 3 \}$'ün boş olmayan has alt kümelerinin sıralı simpleksel kompleksi olsun. $4$ köşesi, $6$ ayrıtı ve $4$ üçgeni vardır ve uzayı $S^2$ küresidir. Her köşe çiftini bir ayrıt birleştirir, dolayısıyla her $j$ köşesi $0$ köşesine homologdur ve $H^\Delta_0(X) \cong \mathbb{Z}$'dir.
 
 $z$ bir $1$-çevrim olsun. $1 \le i < j \le 3$ için $[0, i, j]$ üçgeninin sınırı $[i, j] - [0, j] + [0, i]$'dir. Demek ki $1 \le i < j$ olan hiçbir $[i, j]$ ayrıtı kalmayana kadar $z$'den bu sınırların katlarını çıkarabiliriz. Geriye kalan, sınırı $\sum_i m_i \, i - (\sum_i m_i) \, 0$ olan bir $\sum_i m_i [0, i]$ çevrimidir. Bu sınır yalnızca bütün $m_i = 0$ ise $0$'dır. Demek ki her çevrim bir sınırdır ve $H^\Delta_1(X) = 0$'dır.
 

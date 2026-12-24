@@ -1,7 +1,7 @@
 ---
 title: Klasik teoremler
 source: content/G4-manifolds/09-integration-stokes/06-stk-classical.md
-source_hash: "9bc896cf"
+source_hash: "ead24427"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $S^2$ küresinin dış normalli üst yarım küresini $H$ ile gösterelim ve $z$
 
 $\mathbb{R}^3$ içindeki bir açık kümede Bölüm 8, bir $\mathbf{F}$ vektör alanını $\omega_{\mathbf{F}} = F_1 \, dx + F_2 \, dy + F_3 \, dz$ 1-formuyla ve $\Phi_{\mathbf{F}} = i_{\mathbf{F}} \, \mathrm{vol}$ 2-formuyla eşleştirdi. Bir $g$ fonksiyonunu da $g \, \mathrm{vol}$ 3-formuyla eşleştirdi. O zaman $d$, gradyan, rotasyonel ve diverjanstır (@prop:dfm-grad-curl-div). Bu formların integralleri, vektör analizinin integralleridir.
 
-::: lemma lem:stk-dictionary (Eğrisel integraller ve akılar)
+::: lemma lem:stk-dictionary (Eğrisel integraller ve akılar) {lean="none: the statement uses the integral of a form over a manifold, which this library has not defined yet"}
 1. Birim teğeti $\mathbf{T}$ olan yönlendirilmiş kompakt bir $C$ eğrisi için $\int_C \omega_{\mathbf{F}} = \int_C \mathbf{F} \cdot \mathbf{T} \, ds$ olur.
 2. Yönlendirmesinin birim normali $\mathbf{N}$ olan yönlendirilmiş kompakt bir $S$ yüzeyi için $\iota^*\Phi_{\mathbf{F}} = (\mathbf{F} \cdot \mathbf{N}) \, dA$ olur. Burada $dA = \iota^*(i_{\mathbf{N}} \mathrm{vol})$ alan formudur. Demek ki $\int_S \Phi_{\mathbf{F}} = \iint_S \mathbf{F} \cdot \mathbf{N} \, dA$ olur, yani akı.
 :::
@@ -30,7 +30,7 @@ $\mathbb{R}^n$ içinde sınırı pürüzsüz kompakt bölge, $\mathbb{R}^n$ içi
 Üç boyutta tek bir teorem. (a) $a$'dan $b$'ye bir eğri; $\int_C df = f(b) - f(a)$. (b) Delikli bir düzlem bölgesi; dış sınır saat yönünün tersine, iç sınır saat yönünde. Green teoremi için. (c) Sınırında dış normali olan katı bir bölge. Diverjans teoremi için. Her panelde sınır, @def:stk-boundary-orientation içindeki yönlendirmeyi taşır.
 :::
 
-::: proposition prop:stk-green (Green teoremi)
+::: proposition prop:stk-green (Green teoremi) {lean="none: Mathlib has the divergence theorem only for rectangles and boxes"}
 $D \subseteq \mathbb{R}^2$ sınırı pürüzsüz kompakt bir bölge olsun ve $P$ ile $Q$, $D$'nin yakınında pürüzsüz olsun. O zaman şu eşitlik geçerlidir:
 $$ \int_{\partial D} P \, dx + Q \, dy = \iint_D \Big( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \Big) \, dx \, dy , $$
 burada $\partial D$, sınır yönlendirmesini taşır: her sınır eğrisi, $D$ solunda kalacak biçimde gider.
@@ -42,7 +42,7 @@ burada $\partial D$, sınır yönlendirmesini taşır: her sınır eğrisi, $D$ 
 
 Bu, sınırı pürüzsüz bölgeler için N2'deki @thm:green-general teoremidir: dış eğri saat yönünün tersine, iç eğriler saat yönünde gider, @fig:stk-boundary içindeki gibi.
 
-::: proposition prop:stk-gauss (Gauss diverjans teoremi)
+::: proposition prop:stk-gauss (Gauss diverjans teoremi) {lean="none: Mathlib has the divergence theorem only for rectangles and boxes"}
 $D \subseteq \mathbb{R}^3$ sınırı pürüzsüz kompakt bir bölge olsun ve dış birim normali $\mathbf{N}$ olsun. $\mathbf{F}$ de $D$'nin yakınında pürüzsüz bir vektör alanı olsun. O zaman
 $$ \iiint_D \operatorname{div} \mathbf{F} \, dV = \iint_{\partial D} \mathbf{F} \cdot \mathbf{N} \, dA . $$ {#eq:stk-gauss}
 :::
@@ -53,7 +53,7 @@ $$ \iiint_D \operatorname{div} \mathbf{F} \, dV = \iint_{\partial D} \mathbf{F} 
 
 Bu, N2'deki @thm:gauss-general teoremini sınırı pürüzsüz bölgeler için yeniden elde eder. Küp gibi ayrıtlı bölgeler, @sec:stk-stokes içindeki gibi köşeli manifoldlardır.
 
-::: proposition prop:stk-classical-stokes (Yüzeyler için Stokes teoremi)
+::: proposition prop:stk-classical-stokes (Yüzeyler için Stokes teoremi) {lean="none: the proof needs the Stokes theorem on manifolds, which Mathlib does not have"}
 $S \subseteq \mathbb{R}^3$ sınırı olan, kompakt, yönlendirilmiş bir yüzey olsun ve yönlendirmesinin birim normali $\mathbf{N}$ olsun. $\mathbf{F}$ de $S$'nin yakınında pürüzsüz bir vektör alanı olsun. O zaman şu eşitlik geçerlidir:
 $$ \iint_S (\operatorname{curl} \mathbf{F}) \cdot \mathbf{N} \, dA = \int_{\partial S} \mathbf{F} \cdot \mathbf{T} \, ds , $$
 burada $\mathbf{T}$, sınır yönlendirmesinin birim teğetidir: $\mathbf{N} \times \mathbf{T}$, $S$'nin içine doğru gösterir.

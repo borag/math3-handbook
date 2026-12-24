@@ -1,7 +1,7 @@
 ---
 title: Tensör demetleri
 source: content/G4-manifolds/07-tensors-lie-derivative/02-tlie-tensor-bundles.md
-source_hash: "baeaa613"
+source_hash: "d8a968ae"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $M$, pürüzsüz bir $n$-manifold olsun. Bu kurulumu her teğet uzaya uygulayın
 $$ T^k T^*M = \bigsqcup_{p \in M} T^k(T_p^*M) , $$
 burada izdüşüm, $T_pM$ üzerindeki bir tensörü $p$'ye gönderir. Bir $(U, (x^i))$ haritası $T_pM$'nin $\partial/\partial x^i|_p$ tabanını ve böylece $p$'deki her tensörün bileşenlerini verir. Demetin doğal haritası, $p$'deki bir $A$ tensörünü $(x^1(p), \dots, x^n(p))$ noktasına ve $n^k$ tane $A_{i_1 \dots i_k}$ bileşenine gönderir. Sonraki önerme, iki haritanın tabanları için @eq:tlie-tensor-change eşitliğidir.
 
-::: proposition prop:tlie-change-of-components (Bileşenlerin değişimi)
+::: proposition prop:tlie-change-of-components (Bileşenlerin değişimi) {lean="none: this library has not stated it yet"}
 $(U, (x^i))$ ve $(\tilde{U}, (\tilde{x}^j))$, $M$'nin haritaları ve $A$, $p \in U \cap \tilde{U}$ noktasında bir kovaryant $k$-tensör olsun. Bileşenlerinin iki haritadaki değerleri şu bağıntıyla ilişkilidir:
 $$ \tilde{A}_{j_1 \dots j_k} = \sum_{i_1, \dots, i_k} A_{i_1 \dots i_k} \, \frac{\partial x^{i_1}}{\partial \tilde{x}^{j_1}}(p) \cdots \frac{\partial x^{i_k}}{\partial \tilde{x}^{j_k}}(p) . $$ {#eq:tlie-change-of-components}
 $k = 2$ için bu $\tilde{A} = J^{\mathsf T} A J$ olur. Burada $J$, elemanları $J^i_j = \partial x^i/\partial \tilde{x}^j(p)$ olan matristir.

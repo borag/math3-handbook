@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D3-graph-theory/01-graph-connectivity/summary.md
-source_hash: "950b11a4"
+source_hash: "86ab7abf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,8 +18,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\kappa(G)$ | bir G çizgesinin bağlantılılığı; çıkarılınca G'yi bağlantısız yapan ya da geriye tek köşe bırakan en az köşe sayısı | @sec:kcon-separators |
-| $\kappa'(G)$ | bir G çizgesinin ayrıt bağlantılılığı; çıkarılınca G'yi bağlantısız yapan en az ayrıt sayısı | @sec:kcon-separators |
-| $G/e$ | G'nin e ayrıtının daraltılmasıyla elde edilen G/e çizgesi | @sec:kcon-three-connected |
-| $\deg^{+}(v)$ | yönlü bir çizgenin v köşesinin çıkış derecesi; v'den çıkan yay sayısı | @sec:kcon-directed |
-| $\deg^{-}(v)$ | yönlü bir çizgenin v köşesinin giriş derecesi; v'ye giren yay sayısı | @sec:kcon-directed |
+| $\kappa(G)$ | bir $G$ çizgesinin bağlantılılığı; çıkarılınca $G$'yi bağlantısız yapan ya da geriye tek köşe bırakan en az köşe sayısı | @sec:kcon-separators |
+| $\kappa'(G)$ | bir $G$ çizgesinin ayrıt bağlantılılığı; çıkarılınca $G$'yi bağlantısız yapan en az ayrıt sayısı | @sec:kcon-separators |
+| $G/e$ | $G$'nin $e$ ayrıtının daraltılmasıyla elde edilen $G/e$ çizgesi | @sec:kcon-three-connected |
+| $\deg^{+}(v)$ | yönlü bir çizgenin $v$ köşesinin çıkış derecesi; $v$'den çıkan yay sayısı | @sec:kcon-directed |
+| $\deg^{-}(v)$ | yönlü bir çizgenin $v$ köşesinin giriş derecesi; $v$'ye giren yay sayısı | @sec:kcon-directed |

@@ -1,7 +1,7 @@
 ---
 title: Gerçek sayılar ve p-adik sayılar
 source: content/N3-real-analysis/03-complete-spaces/07-cmpl-reals-padics.md
-source_hash: "160c10ac"
+source_hash: "ba00e565"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ x.Add(x, t.Mul(t, pj))
 pj.Mul(pj, P)
 ```
 
-Testler, $-1$'in her iki 5-adik karekökünün ilk yirmi basamağını hesaplar. $2$ ile başlayan kökün basamakları, en düşük basamak önce olmak üzere, $2, 1, 2, 1, 3, 4, 2, 3, 0, 3, 2, 2, 0, 4, 1, 3, 2, 4, 0, 4$'tür. Testler ayrıca $x_k$ sayısı ile $3$ ile başlayan kökün toplamının $5^k$ ettiğini kontrol eder ve $2$'nin karekökünü $7$'nin kuvvetleri modülünde, $-1$'in karekökünü $13$'ün kuvvetleri modülünde yükseltir.
+Testler, $-1$'in her iki 5-adik karekökünün ilk yirmi basamağını hesaplar. $2$ ile başlayan kökün basamakları, en düşük basamak önce olmak üzere, $2, 1, 2, 1, 3, 4, 2, 3, 0, 3, 2, 2, 0, 4, 1, 3, 2, 4, 0, 4$'tür. Testler ayrıca $x_k$ ile, $3$ ile başlayan kökün ilk $k$ basamağından oluşan sayının toplamının $5^k$ ettiğini kontrol eder. Ayrıca $2$'nin karekökünü $7$'nin kuvvetleri modülünde, $-1$'in karekökünü $13$'ün kuvvetleri modülünde yükseltir.
 
 ::: check chk:cmpl-reals-padics
 1. $x_3 = 57$ ile $x_4 = 182$ arasındaki 5-adik uzaklığı ve $57$ ile $\xi$ kökü arasındaki 5-adik uzaklığı bulun.

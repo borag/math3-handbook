@@ -1,7 +1,7 @@
 ---
 title: "Temel birimler ve regülatör"
 source: content/T2-algebraic-number-theory/07-unit-theorem/04-unth-regulator.md
-source_hash: "62b608d1"
+source_hash: "10ab5157"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

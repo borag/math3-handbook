@@ -1,7 +1,7 @@
 ---
 title: Mod 2 derece ve Brouwer teoremi
 source: content/G4-manifolds/04-partitions-whitney/07-pou-degree-mod-2.md
-source_hash: "ab6a0f87"
+source_hash: "3711d9d0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Parite argümanı eğriler hakkında bir olguya dayanır: kompakt bir eğrinin uç sayısı çifttir.
 
-::: proposition prop:pou-one-manifolds (Kompakt 1-manifoldlar)
+::: proposition prop:pou-one-manifolds (Kompakt 1-manifoldlar) {lean="none: the proof is long and is left to a later pass"}
 Sınırı olan her kompakt bağlantılı pürüzsüz $1$-manifold, $S^1$ çemberine ya da $[0, 1]$ aralığına difeomorftur. Bu yüzden sınırı olan her kompakt pürüzsüz $1$-manifoldun sınırı çift sayıda noktadan oluşur.
 :::
 
@@ -30,7 +30,7 @@ Sınırı olan her kompakt bağlantılı pürüzsüz $1$-manifold, $S^1$ çember
 
 Bundan sonra $M$ ve $N$ aynı $n$ boyutlu pürüzsüz manifoldlardır; $M$ kompakttır ve sınırı yoktur, $F \colon M \to N$ pürüzsüzdür.
 
-::: lemma lem:pou-stack (Kayıt yığını)
+::: lemma lem:pou-stack (Kayıt yığını) {lean="none: the proof needs the inverse function theorem for manifolds, which Mathlib does not have"}
 $y$, $F$'nin bir regüler değeri olsun. O zaman $F^{-1}(y)$ sonludur, bu küme $\{ p_1, \dots, p_k \}$ olsun; ayrıca $y$'nin öyle bir açık komşuluğu $V$ vardır ki $F^{-1}(V)$, her biri $F$ ile $V$ üzerine difeomorf olarak gönderilen açık $U_1, \dots, U_k$ kümelerinin ayrık birleşimidir. Özellikle $V$'nin her noktası tam olarak $k$ ters görüntüsü olan bir regüler değerdir.
 :::
 
@@ -40,7 +40,7 @@ Her $p \in F^{-1}(y)$ noktasında $dF_p$ örtendir, dolayısıyla $n$ boyutlu uz
 
 Yani $\# F^{-1}(y)$ sayısı regüler değerler üzerinde yerel olarak sabittir. Bir kritik değerde değişebilir. $S^1$ çemberinin $(x, y) \mapsto y$ yüksekliği için ters görüntü sayısı, $\pm 1$ kritik değerleri arasında $2$, dışında $0$'dır. Yani her kritik değerde $2$ sıçrar. Parite değişmez ve sonraki lemma nedenini gösterir.
 
-::: lemma lem:pou-homotopy-count (Paritenin homotopi değişmezliği)
+::: lemma lem:pou-homotopy-count (Paritenin homotopi değişmezliği) {lean="none: the proof needs the classification of compact 1-manifolds, which this library has not stated yet"}
 $F, G \colon M \to N$ pürüzsüz homotop olsun ve $y$ ikisinin de regüler değeri olsun. O zaman $\# F^{-1}(y) \equiv \# G^{-1}(y) \pmod 2$.
 :::
 
@@ -56,7 +56,7 @@ $$ \partial W = \big( F^{-1}(y) \times \{ 0 \} \big) \cup \big( G^{-1}(y) \times
 
 Bir dönüşümün iki regüler değerini karşılaştırmak için birini ötekine bir difeomorfizmayla taşırız.
 
-::: lemma lem:pou-homogeneity (Homojenlik)
+::: lemma lem:pou-homogeneity (Homojenlik) {lean="none: this library has not stated it yet"}
 $N$ bağlantılı pürüzsüz bir manifold ve $y, z \in N$ olsun. O zaman birim dönüşüme pürüzsüz homotop, $\phi(y) = z$ olan bir $\phi \colon N \to N$ difeomorfizması vardır.
 :::
 
@@ -70,7 +70,7 @@ Her $\phi_s$ birebirdir: $\phi_s(\mathbf{x}) = \phi_s(\mathbf{x}')$ ise $\lVert 
 
 ## Mod 2 derece
 
-::: theorem thm:pou-mod2-degree (Mod 2 derece iyi tanımlıdır)
+::: theorem thm:pou-mod2-degree (Mod 2 derece iyi tanımlıdır) {lean="none: the proof needs Sard's theorem for manifolds, which Mathlib does not have"}
 $M$ sınırı olmayan kompakt pürüzsüz bir $n$-manifold, $N$ bağlantılı pürüzsüz bir $n$-manifold ve $F \colon M \to N$ pürüzsüz olsun. O zaman $\# F^{-1}(y)$ sayısının paritesi, $F$'nin bütün regüler değerleri $y$ için aynıdır. $G$, $F$'ye pürüzsüz homotop ise $G$ de aynı pariteyi verir.
 :::
 
@@ -80,7 +80,7 @@ $$ \# F^{-1}(z) \equiv \# (\phi \circ F)^{-1}(z) = \# F^{-1}(y) \pmod 2 . $$
 İkinci ifade için hem $F$ hem $G$ için regüler olan bir $y$ değeri alın; iki sıfır ölçülü kümenin birleşimi sıfır ölçülü olduğundan @thm:pou-sard gereğince böyle bir değer vardır. O zaman @lem:pou-homotopy-count uygulanır.
 :::
 
-::: definition def:pou-mod2-degree (Mod 2 derece)
+::: definition def:pou-mod2-degree (Mod 2 derece) {lean="none: this library has no degree modulo 2 yet"}
 @thm:pou-mod2-degree durumunda, $F$'nin her $y$ regüler değeri için $\deg_2 F \equiv \# F^{-1}(y) \pmod 2$ koşulunu sağlayan $\deg_2 F \in \{ 0, 1 \}$ sayısına $F$'nin **mod 2 derece**si (degree modulo 2) denir.
 :::
 
@@ -155,7 +155,7 @@ func Power(k int) func(float64) float64 {
 
 $\bar{B}^n$, $\mathbb{R}^n$'nin kapalı birim yuvarı olsun; sınırı $S^{n-1}$ olan pürüzsüz bir manifolddur (@ex:smf-closed-ball). $\bar{B}^n$ üzerinde bir dönüşüm, Bölüm 1'deki gibi her noktanın yakınında pürüzsüz bir dönüşüme genişliyorsa pürüzsüzdür.
 
-::: proposition prop:pou-no-retraction (Yuvarın retraksiyonu yoktur)
+::: proposition prop:pou-no-retraction (Yuvarın retraksiyonu yoktur) {lean="none: the proof needs the theorem that the degree modulo 2 is well defined, which this library has not stated yet"}
 $r(\mathbf{x}) = \mathbf{x}$ eşitliğini $S^{n-1}$ üzerindeki her $\mathbf{x}$ için sağlayan pürüzsüz bir $r \colon \bar{B}^n \to S^{n-1}$ dönüşümü yoktur.
 :::
 
@@ -167,7 +167,7 @@ $$ H(\mathbf{x}, t) = r\big( h(t) \mathbf{x} \big) , \qquad \mathbf{x} \in S^{n-
 burada $h$, @eq:pou-step ile verilen basamaktır. $h(t)\mathbf{x}$ yuvarın içinde olduğundan ve $r$ orada pürüzsüz olduğundan $H$ pürüzsüzdür. $H(\mathbf{x}, 0) = r(\mathbf{0})$ sabittir ve $H(\mathbf{x}, 1) = r(\mathbf{x}) = \mathbf{x}$ olur. Yani $S^{n-1}$'in birim dönüşümü sabit bir dönüşüme pürüzsüz homotoptur. Ama $S^{n-1}$ kompakt, bağlantılı ve $n - 1 \ge 1$ boyutlu olduğundan, @thm:pou-mod2-degree gereğince birim dönüşümün $\deg_2$ değeri $1$, sabit dönüşümünkü ise $0$'dır; bu bir çelişkidir.
 :::
 
-::: theorem thm:pou-brouwer (Brouwer sabit nokta teoremi)
+::: theorem thm:pou-brouwer (Brouwer sabit nokta teoremi) {lean="none: Mathlib has no Brouwer fixed point theorem"}
 $\bar{B}^n$'nin kendisine giden her sürekli $f \colon \bar{B}^n \to \bar{B}^n$ dönüşümünün bir sabit noktası vardır.
 :::
 
@@ -187,7 +187,7 @@ Kök içindeki terim $\bar{B}^n$ üzerinde pozitiftir. Bu terim yalnızca $\lVer
 
 Aynı argüman, Whitney yaklaştırma teoremiyle (@prop:pou-approximation) birlikte, @prop:pou-no-retraction önermesinin ve birinci ile ikinci örneklerin sürekli biçimini verir.
 
-::: corollary cor:pou-sphere-identity (Bir kürenin birim dönüşümü)
+::: corollary cor:pou-sphere-identity (Bir kürenin birim dönüşümü) {lean="none: the proof needs the theorem that the degree modulo 2 is well defined, which this library has not stated yet"}
 $n \ge 1$ için $S^n$'in birim dönüşümü sabit bir dönüşüme homotop değildir.
 :::
 

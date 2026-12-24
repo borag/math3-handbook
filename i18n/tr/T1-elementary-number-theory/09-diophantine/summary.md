@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/T1-elementary-number-theory/09-diophantine/summary.md
-source_hash: "fa344db5"
+source_hash: "da705ba4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,5 +17,5 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $C(\mathbb{Q})$ | C eğrisinin rasyonel noktalarının kümesi | @sec:dio-conics |
-| $\mathbb{Z}[\sqrt{-2}]$ | a ve b tam sayı olmak üzere a + b sqrt(-2) sayılarının halkası | @sec:dio-cubic |
+| $C(\mathbb{Q})$ | $C$ eğrisinin rasyonel noktalarının kümesi | @sec:dio-conics |
+| $\mathbb{Z}[\sqrt{-2}]$ | $a$ ve $b$ tam sayı olmak üzere $a + b \sqrt{-2}$ sayılarının halkası | @sec:dio-cubic |

@@ -1,7 +1,7 @@
 ---
 title: "Sarkaç, merkezî alanlar ve rezonans"
 source: content/C8-classical-mechanics/10-liouville-arnold/08-larn-examples.md
-source_hash: "42b8a916"
+source_hash: "ea555218"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ Enerjiye karşı sarkacın periyodu. Eğri, salınımlar için $4K(\kappa)$, dö
 
 ## Merkezî alanlar
 
-::: proposition prop:larn-central-frequencies (Bir merkezî alanın etkileri ve frekansları)
+::: proposition prop:larn-central-frequencies (Bir merkezî alanın etkileri ve frekansları) {lean="none: it takes the action-angle variables from the theorem on them, which is not in Lean"}
 Düzlemde $M > 0$ olsun ve $r_{\min} < r_{\max}$, ikisinde de $U_{\mathrm{eff}} = E$ ve $U_{\mathrm{eff}}' \ne 0$, aralarında ise $U_{\mathrm{eff}} < E$ olan dönüş noktaları olsun. Bu $E$, $M$ ve $r_{\min} \le r \le r_{\max}$ ile verilen durumlar bir değişmez tor oluşturur. Etkileri şunlardır:
 $$ I_\theta = M , \qquad I_r = \frac1\pi\int_{r_{\min}}^{r_{\max}}\sqrt{2m\bigl( E - U_{\mathrm{eff}}(r) \bigr)}\,dr . $$ {#eq:larn-radial-action}
 $T_r$, bir en yakın noktadan sonrakine kadar geçen süre ve $\Delta\theta$, $\theta$'nın bu süredeki büyümesi olsun. O zaman frekanslar şunlardır:

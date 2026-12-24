@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/S15-polynomials-and-quadratic-equations/08-quadratic-formula/summary.md
-source_hash: "51e04bd5"
+source_hash: "8c656141"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,5 +22,5 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $D$ | ikinci dereceden ax^2 + bx + c polinomunun diskriminantı b^2 - 4ac | @sec:qf-discriminant |
-| $D'$ | ax^2 + 2b'x + c polinomunun indirgenmiş diskriminantı b'^2 - ac | @sec:qf-even |
+| $D$ | ikinci dereceden $ax^2 + bx + c$ polinomunun diskriminantı $b^2 - 4ac$ | @sec:qf-discriminant |
+| $D'$ | $ax^2 + 2b'x + c$ polinomunun indirgenmiş diskriminantı $b'^2 - ac$ | @sec:qf-even |

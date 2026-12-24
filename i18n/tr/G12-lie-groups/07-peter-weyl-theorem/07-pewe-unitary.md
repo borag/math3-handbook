@@ -1,7 +1,7 @@
 ---
 title: "Üniter temsiller"
 source: content/G12-lie-groups/07-peter-weyl-theorem/07-pewe-unitary.md
-source_hash: "d89bbacd"
+source_hash: "e1bd2ab2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ $H$, kompakt bir $G$ grubunun ayrılabilir bir Hilbert uzayı üzerindeki ünite
 
 $H$ ayrılabilirdir, dolayısıyla $S$'de, $H$'de yoğun olan bir $s_1, s_2, \dots$ dizisi vardır. Her $s_n$, sonlu boyutlu değişmez bir $F_n$ alt uzayındadır. $E_0 = \{0\}$ ve $E_n = F_1 + \dots + F_n$ olsun. $E_{n-1}$'in $E_n$'deki ortogonal tümleyeni sonlu boyutlu değişmez bir alt uzaydır, dolayısıyla indirgenemez alt uzayların ortogonal toplamıdır (@sec:pewe-orthogonality). $n = 1, 2, \dots$ için bütün bu alt uzaylar ikişer ikişer ortogonaldir ve sonlu toplamları her $s_n$'yi içerir.
 
-2\. $H_1, H_2, \dots$ bu alt uzaylar, $S \colon V \to H$ de bir $G$-dönüşümü olsun. $H_j$ üzerine izdüşümle bileşkesi bir $G$-dönüşümüdür. Schur lemması gereğince bu bileşke, $H_j \not\cong V$ ise $0$, $H_j \cong V$ ise sabit tutulan bir $S_j \colon V \to H_j$ izometrisinin bir $c_jS_j$ katıdır. Demek ki $\lVert Sv \rVert^2 = \sum_j |c_j|^2\lVert v \rVert^2$'dir. Böyle $j$'lerin sayısı sonlu ise $c_j$ sayıları keyfîdir ve boyut bunların sayısıdır. Bunlardan sonsuz sayıda varsa $S_j$'ler bağımsızdır ve boyut sonsuzdur.
+2\. $H_1, H_2, \dots$ bu alt uzaylar, $T \colon V \to H$ de bir $G$-dönüşümü olsun. $H_j$ üzerine izdüşümle bileşkesi bir $G$-dönüşümüdür. Schur lemması gereğince bu bileşke, $H_j \not\cong V$ ise $0$, $H_j \cong V$ ise sabit tutulan bir $S_j \colon V \to H_j$ izometrisinin bir $c_jS_j$ katıdır. Demek ki $\lVert Tv \rVert^2 = \sum_j |c_j|^2\lVert v \rVert^2$'dir. Böyle $j$'lerin sayısı sonlu ise $c_j$ sayıları keyfîdir ve boyut bunların sayısıdır. Bunlardan sonsuz sayıda varsa $S_j$'ler bağımsızdır ve boyut sonsuzdur.
 :::
 
 Bu sayıya $V$'nin $H$'deki katlılığı deriz.

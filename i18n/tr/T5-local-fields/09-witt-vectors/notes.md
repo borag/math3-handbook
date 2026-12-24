@@ -1,7 +1,7 @@
 ---
 title: "Notlar"
 source: content/T5-local-fields/09-witt-vectors/notes.md
-source_hash: "cf92a920"
+source_hash: "07fd6ede"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hasse ve Schmidt 1934'te, ayrık değerlemeli bir tam cismin kalan sınıfı cis
 
 ## Buradan nereye
 
-Bölüm 10, yerel cisimlerin değişmeli genişlemelerini betimler ve $p$ karakteristiğinde @thm:lwit-artin-schreier teoreminin genişlemeleri bunların arasındadır. @sec:lwit-view kısmının teorisi T14'tedir: eğme işlemi, $W(R)$ halkası ve onun $\theta$ dönüşümü. Bütün asallar için birden işe yarayan Witt vektörleri de vardır. Onların hayalet bileşenleri, $p$'nin kuvvetleri yerine bütün doğal sayılara aittir ve bunları [@hazewinkel2009] ele alır.
+T6, yerel cisimlerin değişmeli genişlemelerini betimler ve $p$ karakteristiğinde @thm:lwit-artin-schreier teoreminin genişlemeleri bunların arasındadır. @sec:lwit-view kısmının teorisi T14'tedir: eğme işlemi, $W(R)$ halkası ve onun $\theta$ dönüşümü. Bütün asallar için birden işe yarayan Witt vektörleri de vardır. Onların hayalet bileşenleri, $p$'nin kuvvetleri yerine bütün doğal sayılara aittir ve bunları [@hazewinkel2009] ele alır.
 
 ## Başka kitaplar
 

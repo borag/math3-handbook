@@ -1,14 +1,14 @@
 ---
 title: "Rastgele bir kafes"
 source: content/G12-lie-groups/12-lattices/01-mahl-opening.md
-source_hash: "2e83c7d3"
+source_hash: "e314207f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 *Kafes* sözcüğünün bu bölümde iki anlamı vardır. $\mathbb{R}^n$'*de bir kafes*, $\mathbb{R}^n$'nin bir tabanının bütün tam sayı bileşimlerinin $\Lambda = \mathbb{Z}v_1 + \dots + \mathbb{Z}v_n$ kümesidir. *Bir Lie grubunda kafes*, Kısım 12.2'nin tanımladığı bir özelliği taşıyan ayrık bir alt gruptur. $\mathbb{R}^n$'deki kafesler, $\mathbb{R}^n$ grubuyla, ikinci anlamın ilk örnekleridir.
 
-$g$, sütunları $v_1, \dots, v_n$ olan matrisse $\Lambda = g\mathbb{Z}^n$'dir. $\{ \sum_i x_iv_i : 0 \le x_i < 1 \}$ kutusu $\Lambda$'nın bir *hücresidir* ve hacmi $|\det g|$'dir. Bu sayı tabana bağlı değildir. $\Lambda$'nın iki tabanından biri ötekinden, tersi de tam sayılı olan bir tam sayı matrisiyle elde edilir ve bu matrisin determinantı $\pm 1$'dir. Bu sayıya $\Lambda$'nın *eş hacmi* diyoruz. Başka bir şey söylemedikçe bundan sonra eş hacim $1$'dir.
+$g$, sütunları $v_1, \dots, v_n$ olan matrisse $\Lambda = g\mathbb{Z}^n$'dir. $\{ \sum_i x_iv_i : 0 \le x_i < 1 \}$ kutusu $\Lambda$'nın bir *hücresidir* ve hacmi $|\det g|$'dir. Bu sayı tabana bağlı değildir. $\Lambda$'nın iki tabanından biri ötekinden, tersi de tam sayılı olan bir tam sayı matrisiyle elde edilir ve bu matrisin determinantı $\pm 1$'dir. $|\det g|$ sayısına $\Lambda$'nın *eş hacmi* diyoruz. Başka bir şey söylemedikçe bundan sonra eş hacim $1$'dir.
 
 Rastgele bir konumun kolay bir durumu vardır. $\Lambda$'yı sabit tutun ve rastgele bir vektörle öteleyin.
 

@@ -1,7 +1,7 @@
 ---
 title: Bir asal modülünde ilkel kökler
 source: content/T1-elementary-number-theory/02-primitive-roots/03-ord-primitive-p.md
-source_hash: "e52b280d"
+source_hash: "3fb6f3e0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -102,7 +102,7 @@ $$
 \begin{array}{c|ccccccccccccc} p & 3 & 5 & 7 & 11 & 13 & 17 & 19 & 23 & 29 & 31 & 37 & 41 & 43 \\ g & 2 & 2 & 3 & 2 & 2 & 3 & 2 & 5 & 2 & 3 & 2 & 6 & 3 \\ \hline p & 47 & 53 & 59 & 61 & 67 & 71 & 73 & 79 & 83 & 89 & 97 & & \\ g & 5 & 2 & 2 & 2 & 2 & 7 & 5 & 3 & 2 & 3 & 5 & & \end{array}
 $$
 
-@fig:ord-least-root içindeki resim, 1000'den küçük her asalın en küçük ilkel kökünü gösterir. En küçük ilkel kök genellikle küçüktür ve bu aralıktaki en büyük değer, $p = 409$ için 21'dir. Bunun için bilinen bir formül yoktur ve her $p$ için $\log p$'nin sabit bir kuvvetinden küçük olduğunu kimse ispatlamamıştır.
+@fig:ord-least-root içindeki resim, 1000'den küçük her asalın en küçük ilkel kökünü gösterir. En küçük ilkel kök genellikle küçüktür ve bu aralıktaki en büyük değer, $p = 409$ için 21'dir. Bunun için bilinen bir formül yoktur ve 2'den farklı her $p$ için $\log p$'nin sabit bir kuvvetinden küçük olduğunun hakem değerlendirmesinden geçmiş bir ispatı Aralık 2026 itibarıyla bilinmemektedir.
 
 ::: figure fig:ord-least-root {fig=t1-ord-least-root width=0.95}
 $p < 1000$ olan her $p$ asalının en küçük ilkel kökü $g(p)$. Değerlerin çoğu 2, 3, 5 ya da 6'dır. En büyüğü $g(409) = 21$'dir (turuncu).

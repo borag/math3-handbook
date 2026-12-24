@@ -1,7 +1,7 @@
 ---
 title: Çözülebilir beşinci dereceden polinomlar
 source: content/A5-galois-theory/09-quintic/05-quin-solvable.md
-source_hash: "b13ea174"
+source_hash: "8fc6bc8c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $S_5$ içindeki alt grupları adlandırmak için noktaları $0, 1, 2, 3, 4$ diye
 - $k \mapsto \pm k + b$ dönüşümleri, mertebesi 10 olan bir $D_5$ dihedral grubu; bu, köşeleri $0, \dots, 4$ olan düzgün beşgenin simetrileridir;
 - ötelemeler ve 4-devir $(1\ 2\ 4\ 3)$ olan $k \mapsto 2k$ ile üretilen $F_{20}$ grubunun tamamı.
 
-::: theorem thm:quin-transitive-s5 ($S_5$ içindeki geçişli alt gruplar)
+::: theorem thm:quin-transitive-s5 ($S_5$ içindeki geçişli alt gruplar) {lean="none: the statement is a classification of subgroups of S_5 up to conjugacy, a computation left to a later pass"}
 $S_5$ içindeki her geçişli alt grup, mertebeleri 5, 10, 20, 60 ve 120 olan $C_5$, $D_5$, $F_{20}$, $A_5$ ve $S_5$ gruplarından tek birine eşleniktir. İlk üçü çözülebilirdir, $A_5$ ve $S_5$ ise değildir.
 :::
 
@@ -42,7 +42,7 @@ Beş grubun mertebeleri farklıdır, bu yüzden hiçbir ikisi eşlenik değildir
 $S_5$ içindeki beş geçişli alt grup, eşleniklik farkıyla ve kapsama sırasına göre. Her grubun yanında mertebesi ve o gruba sahip bir beşinci dereceden polinom için $[L : \mathbb{Q}(\alpha)]$ derecesi yazılıdır. Gölgeli üç grup $F_{20}$ içindedir ve çözülebilirdir. $A_5$ ve $S_5$ değildir.
 :::
 
-::: proposition prop:quin-f20-solvable (Çözülebilir beşinci dereceden polinomlar)
+::: proposition prop:quin-f20-solvable (Çözülebilir beşinci dereceden polinomlar) {lean="none: the statement needs Galois's criterion in both directions, and Mathlib proves only one"}
 $f \in \mathbb{Q}[x]$, 5. dereceden indirgenemez bir polinom olsun. O zaman $f$, ancak ve ancak Galois grubu $F_{20}$'nin bir alt grubuna eşlenikse köklerle çözülebilirdir.
 :::
 
@@ -68,7 +68,7 @@ Burada karmaşık eşlenik alma iki transpozisyonun çarpımıdır. Bir 5-devirl
 
 Galois, asal dereceler için grup adları kullanmayan bir test verdi [@galois1846]. Bunu 5. derece için ispatlayalım.
 
-::: theorem thm:quin-galois-prime (5. derece için Galois'nın ölçütü)
+::: theorem thm:quin-galois-prime (5. derece için Galois'nın ölçütü) {lean="none: the statement needs Galois's criterion in both directions, and Mathlib proves only one"}
 $f \in \mathbb{Q}[x]$, parçalanma cismi $L$ olan 5. dereceden indirgenemez bir polinom olsun. Aşağıdakiler denktir.
 1. $f$, $\mathbb{Q}$ üzerinde köklerle çözülebilirdir.
 2. $f$'nin birbirinden farklı her $\alpha$ ve $\beta$ kökü için $L = \mathbb{Q}(\alpha, \beta)$ olur.

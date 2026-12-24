@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A1-linear-algebra/13-svd/exercises.md
-source_hash: "84146330"
+source_hash: "6ba8e09e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -125,7 +125,7 @@ $A$, gerçek bir $\lambda$ özdeğeri olan bir kare matris olsun.
 Go paketinin `Randomized(a, k, p, q, rng)` fonksiyonu en büyük $k$ tekil değeri kestirir. $A$'yı rastgele sayılardan oluşan $n \times (k + p)$ boyutunda bir $\Omega$ matrisiyle çarpar, $Y = A\Omega$ matrisinin sütunlarını ortonormal yapar ve küçük $Q^{\mathsf T}A$ matrisinin tekil değerlerini döndürür.
 
 1. Bunu deneme resmi üzerinde $k = 20$, $p = 10$ ve $q = 0, 1, 2$ kuvvet adımıyla çalıştırın ve `SVD` ile karşılaştırın. `TestRandomized` testi en kötü bağıl hatayı yazdırır.
-2. Bir kuvvet adımı $A$'yı $(AA^{\mathsf T})^qA$ ile değiştirir. Bu matrisin tekil değerleri nelerdir? Bunları kullanarak hatanın $q$ ile neden azaldığını açıklayın.
+2. $q$ kuvvet adımı $A$'yı $(AA^{\mathsf T})^qA$ ile değiştirir. Bu matrisin tekil değerleri nelerdir? Bunları kullanarak hatanın $q$ ile neden azaldığını açıklayın.
 3. $m \times n$ boyutunda bir matris için bir çalıştırmadaki çarpmaları sayın ve @alg:svd-jacobi algoritmasının bir taramasındaki çarpma sayısıyla karşılaştırın.
 :::
 

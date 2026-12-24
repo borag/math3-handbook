@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/T1-elementary-number-theory/04-reciprocity/summary.md
-source_hash: "b2ae3f9f"
+source_hash: "31ad5a27"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,5 +16,5 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\left(\frac{a}{n}\right)$ | a'nın, pozitif bir tek sayı olan n modülündeki Jacobi sembolü; n'nin asal çarpanları üzerinden Legendre sembollerinin çarpımı | @sec:rcp-jacobi |
-| $\Phi_p(x)$ | bir p asalı için 1 + x + ... + x^(p-1) siklotomik polinomu; kökleri 1 dışındaki p. dereceden birim köklerdir | @sec:rcp-gauss-sums |
+| $\left(\frac{a}{n}\right)$ | $a$'nın, pozitif bir tek sayı olan $n$ modülündeki Jacobi sembolü; $n$'nin asal çarpanları üzerinden Legendre sembollerinin çarpımı | @sec:rcp-jacobi |
+| $\Phi_p(x)$ | bir $p$ asalı için $1 + x + \dots + x^{p - 1}$ siklotomik polinomu; kökleri 1 dışındaki $p$. dereceden birim köklerdir | @sec:rcp-gauss-sums |

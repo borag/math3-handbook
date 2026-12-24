@@ -1,7 +1,7 @@
 ---
 title: Yapıştırma
 source: content/G4-manifolds/06-vector-bundles/07-vbd-clutching.md
-source_hash: "58065c68"
+source_hash: "43ab70b2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $S^2$ küresi, ekvator boyunca birbirine yapıştırılmış iki disktir. Her di
 
 @eq:smf-stereographic içindeki, $S^2 \setminus \{ N \}$ üzerinde $\varphi_N$ ve $S^2 \setminus \{ S \}$ üzerinde $\varphi_S$ stereografik haritalarını kullanın. Bunların kesişimi $S^2 \setminus \{ N, S \}$, $\mathbf{u} = \varphi_N(p)$ koordinatında $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ kümesinin bir kopyasıdır. Ekvator $\lVert \mathbf{u} \rVert = 1$ çemberidir ve bu çemberin üzerinde @eq:smf-inversion gereğince $\varphi_S = \varphi_N$ olur. $S^1$ üzerindeki noktaları $\mathbf{u} = (\cos\theta, \sin\theta)$ biçiminde yazarız.
 
-::: definition def:vbd-clutching (Yapıştırma fonksiyonu)
+::: definition def:vbd-clutching (Yapıştırma fonksiyonu) {lean="none: this library has no clutching functions yet"}
 **Yapıştırma fonksiyonu** (clutching function), $c \colon S^1 \to \mathrm{GL}(k, \mathbb{R})$ biçiminde pürüzsüz bir dönüşümdür. $S^2$ üzerindeki $E_c$ demeti, $S^2 \setminus \{ N \}$, $S^2 \setminus \{ S \}$ örtüsü ve aşağıdaki geçiş fonksiyonu için @thm:vbd-cocycle teoreminin verdiği demettir:
 $$ g_{SN}(p) = c\Big( \frac{\mathbf{u}}{\lVert \mathbf{u} \rVert} \Big) , \qquad \mathbf{u} = \varphi_N(p) \ne \mathbf{0} . $$ {#eq:vbd-clutching}
 Tersine, $E$, $S^2$ üzerinde $k$ rankında bir demetse ve $S^2 \setminus \{ N \}$ ile $S^2 \setminus \{ S \}$ üzerinde yerel aşikârlaştırmaları varsa, $E$'nin yapıştırma fonksiyonu, onun ekvator üzerindeki $g_{SN}$ geçiş fonksiyonudur.
@@ -32,7 +32,7 @@ $A(0) = A(2\pi)$ olan bir $A \colon [0, 2\pi] \to \mathrm{GL}(2, \mathbb{R})$ d�
 3. Sabit bir döngünün dolanım sayısı $0$'dır.
 :::
 
-::: lemma lem:vbd-winding-homotopy (Deformasyonlar dolanım sayısını korur)
+::: lemma lem:vbd-winding-homotopy (Deformasyonlar dolanım sayısını korur) {lean="none: this library has not stated it yet"}
 $0 \le s \le 1$ ve $0 \le \theta \le 2\pi$ için $A_s(\theta)$, $A_s(0) = A_s(2\pi)$ olan tersinir $2 \times 2$ matrisler olsun. $A_s(\theta)$ ve $\partial_\theta A_s(\theta)$, $(s, \theta)$ bakımından sürekli olsun. O zaman $w(A_s)$, $s$'ye bağlı değildir.
 :::
 
@@ -42,7 +42,7 @@ $$ w(A_s) = \frac{1}{2\pi} \int_0^{2\pi} \frac{x \, \partial_\theta y - y \, \pa
 Payda hiçbir zaman $0$ olmadığından, integrand kompakt $[0, 1] \times [0, 2\pi]$ dikdörtgeni üzerinde süreklidir. Dolayısıyla düzgün süreklidir ve integral $s$'nin sürekli bir fonksiyonudur. @thm:winding-integer gereğince bu fonksiyon tam sayı değerleri alır. $[0, 1]$ aralığından $\mathbb{Z}$'ye giden sürekli bir fonksiyon, ara değer teoremi gereğince sabittir.
 :::
 
-::: proposition prop:vbd-clutching-degree (TS^2'nin yapıştırma fonksiyonu iki kez döner)
+::: proposition prop:vbd-clutching-degree (TS^2'nin yapıştırma fonksiyonu iki kez döner) {lean="none: this library has not stated it yet"}
 $TS^2$'nin @eq:vbd-ts2-clutching yapıştırma fonksiyonunun dolanım sayısı $2$, determinantı $-1$'dir. $\lVert \mathbf{u} \rVert = r$ çemberlerinin her birinde $g_{SN}$ geçiş fonksiyonunun da dolanım sayısı $2$'dir.
 :::
 
@@ -136,7 +136,7 @@ Aynı argüman daha fazlasını gösterir. $S^2$ üzerinde, iki kapak üzerinde 
 
 Çember, iki yerde yapıştırılmış iki yaydır ve üzerindeki bir doğru demeti iki işaretle belirlenir.
 
-::: theorem thm:vbd-line-bundles-circle (Çember üzerindeki doğru demetleri)
+::: theorem thm:vbd-line-bundles-circle (Çember üzerindeki doğru demetleri) {lean="none: the proof is long and is left to a later pass"}
 $S^1$ üzerindeki her pürüzsüz doğru demeti, $E_0$ silindirine ya da $E_1$ Möbius şeridine izomorftur, ikisine birden değil.
 :::
 

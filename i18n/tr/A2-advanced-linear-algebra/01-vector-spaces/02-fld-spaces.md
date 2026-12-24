@@ -1,7 +1,7 @@
 ---
 title: Cisim üzerinde vektör uzayları
 source: content/A2-advanced-linear-algebra/01-vector-spaces/02-fld-spaces.md
-source_hash: "13a60967"
+source_hash: "78eddadc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Bir matrisin rankı cisme bağlıdır. Tam sayılardan oluşan bir matris, $\mat
 ::: example ex:fld-rank-depends (Cisme bağlı bir rank)
 1, 2 ve 6 sayıları üzerindeki Vandermonde matrisi şudur:
 $$ A = \begin{bmatrix} 1 & 1 & 1 \\ 1 & 2 & 4 \\ 1 & 6 & 36 \end{bmatrix} , \qquad \det A = (2 - 1)(6 - 1)(6 - 2) = 20 . $$
-$\mathbb{Q}$ üzerinde rankı 3'tür. $\mathbb{F}_5$ üzerinde 6 sayısı 1, 36 sayısı 1 olur, bu yüzden 1. ve 3. satırlar eşittir ve rank 2'dir. $\mathbb{F}_2$ üzerinde satırlar $(1, 1, 1)$, $(1, 0, 0)$, $(1, 0, 0)$'dır ve rank yine 2'dir. 20'yi bölmeyen $\mathbb{F}_3$ ve $\mathbb{F}_7$ üzerinde rank 3'tür. Genel olarak $r$, $\mathbb{Q}$ üzerindeki rank olsun. $\mathbb{F}_p$ üzerindeki rank en çok $r$'dir ve yalnızca her $r \times r$ minörünü bölen $p$ asalları için daha küçüktür. Burada bunlar yalnızca 2 ve 5'tir.
+$\mathbb{Q}$ üzerinde rankı 3'tür. $\mathbb{F}_5$ üzerinde 6 sayısı 1, 36 sayısı 1 olur, bu yüzden 1. ve 3. satırlar eşittir ve rank 2'dir. $\mathbb{F}_2$ üzerinde satırlar $(1, 1, 1)$, $(1, 0, 0)$, $(1, 0, 0)$'dır ve rank yine 2'dir. $\mathbb{F}_3$ ve $\mathbb{F}_7$ üzerinde rank 3'tür, çünkü 3 ve 7, 20'yi bölmez. Genel olarak $r$, $\mathbb{Q}$ üzerindeki rank olsun. $\mathbb{F}_p$ üzerindeki rank en çok $r$'dir ve yalnızca her $r \times r$ minörünü bölen $p$ asalları için daha küçüktür. Burada bunlar yalnızca 2 ve 5'tir.
 :::
 
 ## Sonlu bir cisim üzerinde düzlem

@@ -1,7 +1,7 @@
 ---
 title: Lie grupları
 source: content/G4-manifolds/12-lie-groups/01-lgp-lie-groups.md
-source_hash: "9444dbb8"
+source_hash: "65f1fbed"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ $S^1$ üzerinde $L_{e^{is}}$ dönüşümü $s$ açısıyla dönmedir. $\mathrm{G
 
 Ötelemeler teğet demetinin bir çatısını verir. $T_eG$'nin bir $v_1, \dots, v_n$ tabanını seçin ve $E_k(g) = d(L_g)_e v_k$ koyun. Afin grup üzerinde, $(1, 0)$ noktasında $v_1 = \partial/\partial a$ ve $v_2 = \partial/\partial b$ alınırsa $E_1 = a \, \partial/\partial a$ ve $E_2 = a \, \partial/\partial b$ bulunur.
 
-::: proposition prop:lgp-orientable (Lie grupları paralelleştirilebilirdir)
+::: proposition prop:lgp-orientable (Lie grupları paralelleştirilebilirdir) {lean="none: this library has not stated it yet"}
 $G$, $T_eG$'nin bir $v_1, \dots, v_n$ tabanı olan bir Lie grubu olsun. $E_k(g) = d(L_g)_e v_k$ alanları pürüzsüzdür ve her $g$ noktasında $T_gG$'nin bir tabanıdır. Bu yüzden $G$ paralelleştirilebilirdir ve özellikle yönlendirilebilirdir.
 :::
 

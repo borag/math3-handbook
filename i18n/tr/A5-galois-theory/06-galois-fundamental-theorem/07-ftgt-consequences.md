@@ -1,7 +1,7 @@
 ---
 title: İlk sonuçlar
 source: content/A5-galois-theory/06-galois-fundamental-theorem/07-ftgt-consequences.md
-source_hash: "8e6ab845"
+source_hash: "c19adb4a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Birinci Sylow teoremine (A3, @thm:syl-first) göre $G$'nin mertebesi $2^k$ olan 
 
 @sec:rcc-converse kısmı, bir sayının ancak ve ancak minimal polinomunun parçalanma cisminin derecesi 2'nin bir kuvveti ise çizilebilir olduğunu ispatsız söylemişti. Temel teorem ispatı verir.
 
-::: theorem thm:ftgt-constructible-2group (Çizilebilir sayılar ve 2-grupları)
+::: theorem thm:ftgt-constructible-2group (Çizilebilir sayılar ve 2-grupları) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 $z \in \mathbb{C}$ sayısı $\mathbb{Q}$ üzerinde cebirsel olsun ve $L \subset \mathbb{C}$, minimal polinomunun $\mathbb{Q}$ üzerindeki parçalanma cismi olsun. O zaman $z$, ancak ve ancak $[L : \mathbb{Q}]$ 2'nin bir kuvveti ise, yani $\operatorname{Gal}(L/\mathbb{Q})$ bir 2-grubu ise çizilebilirdir.
 :::
 
@@ -61,7 +61,7 @@ Teorem, derecenin çözemediği soruyu çözer. $x^4 - x - 1$ polinomunun bir k�
 
 İki Galois genişlemesi bir araya getirilince grupları birleşir. Sıradaki önerme bunun aracıdır ve Bölüm 7 ile 8 onu sık kullanır.
 
-::: proposition prop:ftgt-compositum (Bileşik cisimlerin Galois grupları)
+::: proposition prop:ftgt-compositum (Bileşik cisimlerin Galois grupları) {lean="none: the proof is long and is left to a later pass"}
 $K \subseteq L$ ve $K \subseteq F$, ortak bir cismin içindeki cisimler olsun ve $L/K$ sonlu Galois olsun.
 
 1. $LF/F$ Galois'dır ve $\sigma \mapsto \sigma|_L$ kısıtlaması bir $\operatorname{Gal}(LF/F) \to \operatorname{Gal}(L/L \cap F)$ izomorfizmasıdır. Özellikle $[LF : F] = [L : L \cap F]$.

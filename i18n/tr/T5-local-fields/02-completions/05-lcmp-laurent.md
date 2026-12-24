@@ -1,7 +1,7 @@
 ---
 title: "Formal Laurent serileri"
 source: content/T5-local-fields/02-completions/05-lcmp-laurent.md
-source_hash: "bff7fa79"
+source_hash: "81b46bf3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ $k(t)$'de $x = \frac{1}{1 - t}$ olsun. $t = 0$'da bu $1 + t + t^2 + \cdots$'dır
 Derecesi $d > 1$ olan monik indirgenemez bir $P$ polinomunun yerinde basamaklar, derecesi $d$'den küçük olan polinomlardır ve @ex:lcmp-f9 örneğindeki gibi eldeleri vardır. O örnekte daha iyi basamaklar seçilebilir.
 
 ::: example ex:lcmp-better-digits (Bir tamlamanın içindeki $\mathbb{F}_9$ cismi)
-$K$, $\mathbb{F}_3(t)$'nin $P = t^2 + 1$'deki tamlaması olsun. @sec:lcmp-opening kısmının kuralı, $1 - P$'nin, sabit terimi 1 olan bir $w \in \mathbb{F}_3[[P]]$ karekökünü bulur, çünkü 2, $\mathbb{F}_3$'te tersinirdir. İlk terimleri $w = 1 + P + P^2 + \cdots$'dır. $\iota = \frac tw$ koyun. O zaman şu geçerlidir:
+$K$, $\mathbb{F}_3(t)$'nin $P = t^2 + 1$'deki tamlaması olsun. @sec:lcmp-opening kısmının kuralı, $1 - P$'nin, sabit terimi 1 olan bir $w \in \mathbb{F}_3[[P]]$ karekökünü bulur, çünkü 2, $\mathbb{F}_3$'te tersinirdir. İlk terimleri $w = 1 + P + P^2 + 2P^3 + \cdots$'dır. $\iota = \frac tw$ koyun. O zaman şu geçerlidir:
 $$ \iota^2 = \frac{t^2}{w^2} = \frac{P - 1}{1 - P} = -1 . $$
 Demek ki $K$, $\mathbb{F}_3(\iota) = \mathbb{F}_9$ cismini içerir. Bu cismin dokuz $a + b\iota$ elemanı bir temsilciler kümesidir, çünkü $\iota \equiv t \pmod P$'dir. Bu basamaklarla elde yoktur ve $K = \mathbb{F}_9((P))$ olur. Bölüm 4, karakteristiği $p$ olan, ayrık değerlemesi ve sonlu bir kalan sınıfı cismi olan her tam cisim için böyle bir seçimin var olduğunu ispatlar.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N11-elliptic-equations/09-de-giorgi-nash-moser/summary.md
-source_hash: "90ca7cd7"
+source_hash: "387c3bef"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,15 +21,15 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $m_p(v, E)$ | bir v fonksiyonunun E kümesi üzerindeki p mertebeli ortalaması, m_p(v, E) olarak | @eq:edg-mean |
-| $\delta$ | 1 - n/q sayısı; burada q verilerin üssüdür | @sec:edg-bounded |
-| $N_R$ | f - div F sağ tarafının R yarıçaplı yuvar üzerindeki, ölçekten bağımsız büyüklüğü | @sec:edg-bounded |
-| $\omega(r)$ | bir fonksiyonun r yarıçaplı yuvardaki salınımı, supremumu eksi infimumu | @sec:edg-oscillation |
-| $\chi$ | Moser yinelemesinde iki kuvvet arasındaki n/(n - 2) çarpanı, n = 2 için 1'in üstünde herhangi bir sayı | @sec:edg-harnack |
-| $\Phi_A$ | sabit simetrik bir A matrisi için -div(A grad u)'nun temel çözümü | @sec:edg-green |
-| $G_A(x, y)$ | -div(A grad u) operatörünün Green fonksiyonu, G_A(x, y) olarak | @sec:edg-green |
-| $\operatorname{cap}_A(E)$ | kompakt E kümesinin A matrisi için kapasitesi, E üzerinde en az 1 olan bir fonksiyonun en küçük enerjisi | @sec:edg-green |
-| $p_t(x, y)$ | div(A grad u) operatörünün ısı çekirdeği, p_t(x, y) olarak | @sec:edg-green |
-| $H_{\mathrm{per}}^1$ | her değişkende periyodu 1 olan ve her yuvarın H^1'inde olan fonksiyonlar | @sec:edg-homogenization |
+| $m_p(v, E)$ | bir $v$ fonksiyonunun $E$ kümesi üzerindeki $p$ mertebeli ortalaması | @eq:edg-mean |
+| $\delta$ | $1 - n/q$ sayısı; burada $q$ verilerin üssüdür | @sec:edg-bounded |
+| $N_R$ | $f - \operatorname{div} F$ sağ tarafının $R$ yarıçaplı yuvar üzerindeki, ölçekten bağımsız büyüklüğü | @sec:edg-bounded |
+| $\omega(r)$ | bir fonksiyonun $r$ yarıçaplı yuvardaki salınımı, supremumu eksi infimumu | @sec:edg-oscillation |
+| $\chi$ | Moser yinelemesinde iki kuvvet arasındaki $n/(n - 2)$ çarpanı, $n = 2$ için 1'in üstünde herhangi bir sayı | @sec:edg-harnack |
+| $\Phi_A$ | sabit simetrik bir $A$ matrisi için $-\operatorname{div}(A \nabla u)$'nun temel çözümü | @sec:edg-green |
+| $G_A(x, y)$ | $-\operatorname{div}(A \nabla u)$ operatörünün Green fonksiyonu | @sec:edg-green |
+| $\operatorname{cap}_A(E)$ | kompakt $E$ kümesinin $A$ matrisi için kapasitesi, $E$ üzerinde en az 1 olan bir fonksiyonun en küçük enerjisi | @sec:edg-green |
+| $p_t(x, y)$ | $\operatorname{div}(A \nabla u)$ operatörünün ısı çekirdeği | @sec:edg-green |
+| $H_{\mathrm{per}}^1$ | her değişkende periyodu 1 olan ve her yuvarın $H^1$'inde olan fonksiyonlar | @sec:edg-homogenization |
 | $\chi_e$ | bir karışımın bir hücresinde $e \cdot y$ doğrusal fonksiyonunun periyodik düzeltmesi | @sec:edg-homogenization |
-| $\bar A$ | periyodik bir A matrisinin homojenleştirilmiş katsayısı | @sec:edg-homogenization |
+| $\bar A$ | periyodik bir $A$ matrisinin homojenleştirilmiş katsayısı | @sec:edg-homogenization |

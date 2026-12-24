@@ -1,7 +1,7 @@
 ---
 title: Küreler, simitler ve Betti sayıları
 source: content/G4-manifolds/10-de-rham/04-drc-spheres-tori.md
-source_hash: "e04686e7"
+source_hash: "a6079f24"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bölüm 9, $S^2$'nin alan formunun kapalı olduğunu ve tam olmadığını göst
 
 ## Küreler
 
-::: theorem thm:drc-spheres (Kürelerin kohomolojisi)
+::: theorem thm:drc-spheres (Kürelerin kohomolojisi) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 $n \ge 1$ olsun. O zaman $k = 0$ ve $k = n$ için $H^k(S^n) \cong \mathbb{R}$ ve diğer bütün $k$ değerleri için $H^k(S^n) = 0$ olur. $S^n$'nin hacim formunun sınıfı $H^n(S^n)$ grubunu gerer.
 :::
 
@@ -27,7 +27,7 @@ $n = 1$ durumu @prop:drc-circle önermesidir. $n \ge 2$ olsun ve sonucun $S^{n-1
 
 $T^2 = S^1 \times S^1$ simidinin, $2\pi$'nin katları farkıyla tanımlı $\theta$ ve $\varphi$ açı koordinatları vardır. $d\theta$ ve $d\varphi$ formları $T^2$ üzerinde kapalı $1$-formlardır ve $d\theta \wedge d\varphi$ bir $2$-formdur. $t \in [0, 2\pi]$ için $a$, $t \mapsto (t, 0)$ döngüsü ve $b$, $t \mapsto (0, t)$ döngüsü olsun; bunlar @fig:drc-opening içindeki iki döngüdür.
 
-::: proposition prop:drc-torus (Simit)
+::: proposition prop:drc-torus (Simit) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 $H^0(T^2) \cong \mathbb{R}$. $H^1(T^2) \cong \mathbb{R}^2$ olur, $[d\theta], [d\varphi]$ sınıfları bir tabandır ve kapalı bir $1$-form $\omega$'nın sınıfı $\frac{1}{2\pi} \big( \int_a \omega \big) [d\theta] + \frac{1}{2\pi} \big( \int_b \omega \big) [d\varphi]$ olur. $H^2(T^2) \cong \mathbb{R}$ olur ve bu grup $[d\theta \wedge d\varphi]$ tarafından gerilir.
 :::
 
@@ -46,7 +46,7 @@ $$ H^k(M \times N) \cong \bigoplus_{i + j = k} H^i(M) \otimes H^j(N) $$ {#eq:drc
 
 ## Betti sayıları
 
-::: definition def:drc-betti-number (Betti sayısı)
+::: definition def:drc-betti-number (Betti sayısı) {lean="none: the definition uses de Rham cohomology, which Mathlib does not have"}
 $M$ bir manifold olsun. $H^k(M)$'nin boyutu sonluysa $b_k(M) = \dim H^k(M)$ sayısına **Betti sayısı** (Betti number) denir. Bütün Betti sayıları sonluysa, $n$ boyutlu bir $M$ manifoldu için şu sayıya **manifoldun Euler karakteristiği** (Euler characteristic of a manifold) denir:
 $$ \chi(M) = \sum_{k=0}^n (-1)^k b_k(M) . $$ {#eq:drc-euler-characteristic}
 :::

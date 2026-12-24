@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D3-graph-theory/02-general-matchings/summary.md
-source_hash: "703962b0"
+source_hash: "ea6f4bf0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,5 +17,5 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\operatorname{def}(G)$ | bir G çizgesinin eksikliği; köşelerin tüm S kümeleri üzerinde odd(G - S) - \|S\| değerinin en büyük değeri | @sec:gmat-odd-components |
-| $\beta'(G)$ | bir G çizgesinin ayrıt örtüsü sayısı; bir ayrıt örtüsünün en küçük büyüklüğü | @sec:gmat-gallai-identities |
+| $\operatorname{def}(G)$ | bir $G$ çizgesinin eksikliği; köşelerin tüm $S$ kümeleri üzerinde $\operatorname{odd}(G - S) - \lvert S \rvert$ değerinin en büyük değeri | @sec:gmat-odd-components |
+| $\beta'(G)$ | bir $G$ çizgesinin ayrıt örtüsü sayısı; bir ayrıt örtüsünün en küçük büyüklüğü | @sec:gmat-gallai-identities |

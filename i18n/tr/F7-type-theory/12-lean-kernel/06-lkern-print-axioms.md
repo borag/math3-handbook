@@ -1,7 +1,7 @@
 ---
 title: "Bir bildirimin kullandıkları"
 source: content/F7-type-theory/12-lean-kernel/06-lkern-print-axioms.md
-source_hash: "84f69f34"
+source_hash: "30a2dac3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Bir ortamda, $c$ sabiti $d$ bildiriminin tipinde geçiyorsa $d$ bildirimi $c$ sa
 ::: lean def:lkern-axiom-dependency
 :::
 
-::: proposition prop:lkern-print-axioms (#print axioms ne yazdırır)
+::: proposition prop:lkern-print-axioms (#print axioms ne yazdırır) {lean="none: the statement is about the output of a command, which a statement in Lean cannot express"}
 Ortamın bir $d$ bildirimi için `#print axioms d`, $D(d)$ kümesinin adlarını `Name.lt` sırasına göre sıralayıp `'d' depends on axioms: [a, b, c]` biçiminde yazdırır. $D(d)$ boşsa `'d' does not depend on any axioms` yazdırır.
 :::
 
@@ -60,7 +60,7 @@ El kitabı bunu her Lean bağı için sınar: math3-lean'in `checkaxioms` adım�
 
 `Tiny.lean` Lean dosyasını prelude kapalı olarak yazdık: `N`, `z`, `s`, `P` ve `p0` aksiyomları, @fig:lkern-lazy içindeki `twice` ve `two` tanımları ve iki teorem. Lean 4.36.0'ın `leanexport` aracı, yani `lean4export` 3.1.0, dışa aktarımını 60 satırda yazar.
 
-::: algorithm alg:lkern-export (Bir dışa aktarımı okumak)
+::: algorithm alg:lkern-export (Bir dışa aktarımı okumak) {lean="none: the algorithm parses export files in JSON, and no such parser is written in Lean"}
 Girdi: bir dışa aktarım dosyası. Çıktı: onun tanımladığı ortam ya da ilk hatalı satır.
 
 1. Üç tablo başlatın; boş ad ve sıfır düzeyi için 0 numarasını kullanın.
@@ -101,7 +101,7 @@ func Read(r io.Reader) (*Env, error) {
 
 Adım 3 ve 4, `line` fonksiyonudur. Henüz tanımlanmamış bir numaraya başvuran satır okuyucuyu durdurur, bu yüzden dosya bir döngü içeremez. `Tiny.lean` üzerinde okuyucu dokuz bildirimi bağımlılık sırasıyla bulur; `P` ve `p0`, `s`'den önce gelir.
 
-::: algorithm alg:lkern-axioms (Her bildirimin aksiyomları)
+::: algorithm alg:lkern-axioms (Her bildirimin aksiyomları) {lean="none: the algorithm uses the method of Tarjan on the graph of uses, which is long to write in Lean"}
 Girdi: bir ortam. Çıktı: her $d$ bildirimi için $D(d)$, `#print axioms` biçiminde.
 
 1. @def:lkern-axiom-dependency içindeki kullanım çizgesini aşağıdaki `Deps` fonksiyonuyla kurun.
@@ -158,7 +158,7 @@ Lean 4.36.0 araç zincirinin `bin` dizini dördünü de içerir. Ayrıca bir pro
 
 `con-leche`, `con-ron` ve `nanoda` programlarını, `Classical.em`, `Nat.add_comm`, `funext`, `propext` ve `Quot.sound` bildirimlerinin bütün bağımlılıklarıyla birlikte dışa aktarımı üzerinde çalıştırdık; toplam 3981 satır. `con-leche` ve `con-ron` ikisi de 126 bildirimi kabul etti: 69 tanım, 37 teorem, 3 aksiyom ve 17 tümevarımsal tip. `nanoda` tip hatası olmadan 166 bildirimi denetledi, çünkü 19 kurucuyu, 17 özyineleyiciyi ve bölüm tiplerinin 4 sabitini de sayar. `lean4lean`, Lean 4.36.0 dosyalarını uyumsuz bir başlık nedeniyle reddetti. `Tiny.lean` üzerinde `con-leche` ve `con-ron`, standart olmayan bir aksiyom olduğu için `N` aksiyomunu reddetti.
 
-::: algorithm alg:lkern-check (Bir dışa aktarımı Bölüm 9'daki çekirdekte denetlemek)
+::: algorithm alg:lkern-check (Bir dışa aktarımı Bölüm 9'daki çekirdekte denetlemek) {lean="none: the algorithm needs the reader of export files, alg:lkern-export, which is not written in Lean"}
 Girdi: @alg:lkern-export ile okunmuş bir ortam. Çıktı: her bildirimin denetiminin izi ya da kabul edilmeyen ya da parçanın dışında kalan ilk bildirim.
 
 1. Her $d$ bildirimi için, sırayla: $d$'nin evren parametreleri varsa ya da $d$ bir aksiyom, bir tanım, bir teorem ya da bir opak sabit değilse durun.

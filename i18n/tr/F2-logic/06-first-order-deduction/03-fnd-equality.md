@@ -1,7 +1,7 @@
 ---
 title: Eşitlik
 source: content/F2-logic/06-first-order-deduction/03-fnd-equality.md
-source_hash: "68c6c179"
+source_hash: "d6c7f5d0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ $\mathcal{L}$ birinci mertebeden bir dil olsun. Formülleri $\mathcal{L}$'nin fo
 ::: lean def:fnd-derivable
 :::
 
-@fig:fnd-quantifier-rules içindeki resim altı yeni kuralı gösterir. Türetimler üzerinde tümevarım (@lem:pnd-induction-derivations) birinci mertebeden türetimler için de çalışır, her yeni kural için bir durum daha vardır. Zayıflatma (@prop:pnd-weakening) aynı ispatla doğrudur, çünkü $\Gamma$'dan bir türetim her daha büyük kümeden de bir türetimdir. @prop:pnd-move-assumption önermesinin ispatı yalnızca koşulsuz olan ${\to}\mathrm{I}$ ve ${\to}\mathrm{E}$ kurallarını kullanır, bu yüzden $\Gamma \cup \{\varphi\} \vdash \psi$ ancak ve ancak $\Gamma \vdash \varphi \to \psi$ ise doğrudur. Kesme de bundan çıkar: $\Gamma \vdash \varphi$ ve $\Delta \cup \{\varphi\} \vdash \psi$ öncüllerinden $\Delta \vdash \varphi \to \psi$ elde ederiz ve ${\to}\mathrm{E}$ $\Gamma \cup \Delta \vdash \psi$ sonucunu verir. $\varphi$'nin türetimini $\varphi$ yapraklarına eklemek de işe yarardı ama bu yaprakların üstündeki bir koşulu bozabilir, bu yol ise sorunu önler. Bölüm 3'ün türetilmiş kuralları, örneğin üçüncü hâlin olmazlığı (@prop:pnd-excluded-middle), bütün birinci mertebeden formüller için de geçerlidir.
+@fig:fnd-quantifier-rules içindeki resim altı yeni kuralı gösterir. Türetimler üzerinde tümevarım (@lem:pnd-induction-derivations) birinci mertebeden türetimler için de çalışır, her yeni kural için bir durum daha vardır. Zayıflatma (@prop:pnd-weakening) aynı ispatla doğrudur, çünkü $\Gamma$'dan bir türetim her daha büyük kümeden de bir türetimdir. @prop:pnd-move-assumption önermesinin ispatı yalnızca koşulsuz olan ${\to}\mathrm{I}$ ve ${\to}\mathrm{E}$ kurallarını kullanır, bu yüzden $\Gamma \cup \{\varphi\} \vdash \psi$ ancak ve ancak $\Gamma \vdash \varphi \to \psi$ ise doğrudur. Kesme de bundan çıkar: $\Gamma \vdash \varphi$ ve $\Delta \cup \{\varphi\} \vdash \psi$ öncüllerinden $\Delta \vdash \varphi \to \psi$ elde ederiz ve ${\to}\mathrm{E}$ $\Gamma \cup \Delta \vdash \psi$ sonucunu verir. $\varphi$'nin türetimini $\varphi$ yapraklarına eklemek de işe yarardı ama bu yaprakların altındaki bir koşulu bozabilir, bu yol ise sorunu önler. Bölüm 3'ün türetilmiş kuralları, örneğin üçüncü hâlin olmazlığı (@prop:pnd-excluded-middle), bütün birinci mertebeden formüller için de geçerlidir.
 
 ::: figure fig:fnd-quantifier-rules {fig=f2-fnd-quantifier-rules width=0.95}
 $\forall$, $\exists$ ve $=$ için kurallar, @fig:pnd-rule-chart düzeninde ve her kuralın koşulu altında. İki özdeğişken koşulu renklidir.

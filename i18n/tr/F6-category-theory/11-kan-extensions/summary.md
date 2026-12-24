@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/F6-category-theory/11-kan-extensions/summary.md
-source_hash: "4d43adc8"
+source_hash: "fa2934b7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,12 +19,12 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $G \times_H X$ | bir X H-kümesinin indüklenmiş G-kümesi, (g h, x) ~ (g, h x) farkıyla (g, x) ikilileri | @sec:kan-induced |
-| $\operatorname{Hom}_H(G, X)$ | bir X H-kümesinin koindüklenmiş G-kümesi, G'den X'e giden ve phi(h g) = h phi(g) olan phi fonksiyonları | @sec:kan-induced |
-| $\operatorname{Lan}_{K} F$ | bir F funktörünün bir K funktörü boyunca sol Kan genişlemesi | @sec:kan-definition |
-| $\operatorname{Ran}_{K} F$ | bir F funktörünün bir K funktörü boyunca sağ Kan genişlemesi | @sec:kan-definition |
-| $K^\ast$ | bir K funktörü boyunca kısıtlama, funktör kategorileri arasında S'yi S K'ye gönderen funktör | @sec:kan-definition |
-| $(K \downarrow d)$ | a, K(c)'den d'ye bir morfizma olmak üzere (c, a) ikililerinin virgül kategorisi | @sec:kan-pointwise |
-| $(d \downarrow K)$ | a, d'den K(c)'ye bir morfizma olmak üzere (c, a) ikililerinin virgül kategorisi | @sec:kan-pointwise |
-| $\int^{c} H(c, c)$ | C'nin karşıtı ile C'nin çarpımı üzerindeki bir H funktörünün koucu | @sec:kan-coends |
-| $\int_{c} H(c, c)$ | C'nin karşıtı ile C'nin çarpımı üzerindeki bir H funktörünün ucu | @sec:kan-coends |
+| $G \times_H X$ | bir $X$ $H$-kümesinin indüklenmiş $G$-kümesi, $(g h, x) \sim (g, h x)$ farkıyla $(g, x)$ ikilileri | @sec:kan-induced |
+| $\operatorname{Hom}_H(G, X)$ | bir $X$ $H$-kümesinin koindüklenmiş $G$-kümesi, $G$'den $X$'e giden ve $\varphi(h g) = h \varphi(g)$ olan $\varphi$ fonksiyonları | @sec:kan-induced |
+| $\operatorname{Lan}_{K} F$ | bir $F$ funktörünün bir $K$ funktörü boyunca sol Kan genişlemesi | @sec:kan-definition |
+| $\operatorname{Ran}_{K} F$ | bir $F$ funktörünün bir $K$ funktörü boyunca sağ Kan genişlemesi | @sec:kan-definition |
+| $K^\ast$ | bir $K$ funktörü boyunca kısıtlama, funktör kategorileri arasında $S \mapsto S K$ funktörü | @sec:kan-definition |
+| $(K \downarrow d)$ | $a$, $K(c)$'den $d$'ye bir morfizma olmak üzere $(c, a)$ ikililerinin virgül kategorisi | @sec:kan-pointwise |
+| $(d \downarrow K)$ | $a$, $d$'den $K(c)$'ye bir morfizma olmak üzere $(c, a)$ ikililerinin virgül kategorisi | @sec:kan-pointwise |
+| $\int^{c} H(c, c)$ | $\mathcal{C}$'nin karşıtı ile $\mathcal{C}$'nin çarpımı üzerindeki bir $H$ funktörünün koucu | @sec:kan-coends |
+| $\int_{c} H(c, c)$ | $\mathcal{C}$'nin karşıtı ile $\mathcal{C}$'nin çarpımı üzerindeki bir $H$ funktörünün ucu | @sec:kan-coends |

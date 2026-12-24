@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/G3-curves-and-surfaces/01-space-curves/summary.md
-source_hash: "bb6e4fd8"
+source_hash: "c1fb4a39"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,8 +18,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\kappa(s)$ | bir eğrinin s parametresindeki eğriliği | @sec:scv-any-parameter |
-| $\tau(s)$ | bir uzay eğrisinin s parametresindeki burulması | @sec:scv-any-parameter |
+| $\kappa(s)$ | bir eğrinin $s$ parametresindeki eğriliği | @sec:scv-any-parameter |
+| $\tau(s)$ | bir uzay eğrisinin $s$ parametresindeki burulması | @sec:scv-any-parameter |
 | $\mathbf{T}(s)$ | regüler bir eğrinin birim teğet vektörü | @sec:scv-any-parameter |
 | $\mathbf{N}(s)$ | eğriliği pozitif olan bir eğrinin asal normal vektörü | @sec:scv-any-parameter |
-| $\mathbf{B}(s)$ | bir uzay eğrisinin binormal vektörü, T ile N'nin vektörel çarpımı | @sec:scv-any-parameter |
+| $\mathbf{B}(s)$ | bir uzay eğrisinin binormal vektörü, $\mathbf{T}$ ile $\mathbf{N}$'nin vektörel çarpımı | @sec:scv-any-parameter |

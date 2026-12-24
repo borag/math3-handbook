@@ -1,7 +1,7 @@
 ---
 title: "Çözümün olmadığı durumlar"
 source: content/N11-elliptic-equations/11-quasilinear-equations/08-eql-nonconvex.md
-source_hash: "fa723d4c"
+source_hash: "2162ed75"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ $U \subset \mathbb{R}^n$ sınırlı ve sınırı $C^2$ sınıfından olsun. $\pa
 
 ## Fazla güçlü bir sağ taraf
 
-Olanaklı engel yalnızca bölge değildir. Bir aralık üzerinde her bölge dışbükeydir, ama yine de şu problemin çözümü olmayabilir.
+Olanaklı engel yalnızca bölge değildir. $1$ boyutunda her bölge bir aralıktır, dolayısıyla dışbükeydir, ama yine de şu problemin çözümü olmayabilir.
 
 ::: example ex:eql-one-dimension (Kırılan bir köprü)
 $(0, \ell)$ üzerinde $u(0) = u(\ell) = 0$ ile $-u'' = 1 + (u')^2$'yi ele alın. $\theta = \arctan u'$ fonksiyonunun türevi $\frac{u''}{1 + (u')^2} = -1$'dir. Demek ki $\theta(x) = a - x$ ve $u(x) = \log \cos(x - a) + b$'dir. İki sınır değeri yalnızca $a = \frac \ell2$ için eşittir. $\theta$ açısı $(0, \ell)$'de $- \frac\pi2$ ile $\frac\pi2$ arasında kalmalıdır, dolayısıyla $\ell \le \pi$ gerekir. $\ell < \pi$ için çözüm şudur:

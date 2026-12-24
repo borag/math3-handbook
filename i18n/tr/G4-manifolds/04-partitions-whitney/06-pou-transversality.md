@@ -1,7 +1,7 @@
 ---
 title: Homotopi ve transversallik
 source: content/G4-manifolds/04-partitions-whitney/06-pou-transversality.md
-source_hash: "81987044"
+source_hash: "6acb663f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ $x$ ekseni $Z$ ve $M_c$ parabolü: $y = x^2 - c$. (a) $c = 0.6$ için iki eğri,
 
 Bölüm 3, bir regüler değerin ters görüntüsünün bir altmanifold olduğunu ispatladı (@thm:sie-regular-level-set). Birinci örnek gereğince regüler değer, dönüşümün transversal olduğu bir noktadır. Teorem noktalardan altmanifoldlara genelleşir.
 
-::: proposition prop:pou-transversality (Transversal dönüşümler altında ters görüntüler)
+::: proposition prop:pou-transversality (Transversal dönüşümler altında ters görüntüler) {lean="none: the proof needs the theorem on regular level sets, which this library has not stated yet"}
 $F \colon M \to N$ pürüzsüz olsun ve koboyutu $k$ olan gömülü bir $Z \subseteq N$ altmanifolduna transversal olsun. O zaman $F^{-1}(Z)$, $M$'nin koboyutu $k$ olan gömülü bir altmanifoldudur ya da boştur. Onun $p$ noktasındaki teğet uzayı $dF_p^{-1}\big( T_{F(p)}Z \big)$'dir.
 :::
 
@@ -62,7 +62,7 @@ Transversal olan iki $M, Z \subseteq N$ altmanifoldu, boyutu $\dim M + \dim Z - 
 
 Transversallik yalnızca tesadüfen bozulur ve dönüşümün küçük bir değişimi bu tesadüfü kaldırır. Araç, bir dönüşüm ailesine uygulanan Sard teoremidir.
 
-::: proposition prop:pou-parametric (Ailelerde transversallik)
+::: proposition prop:pou-parametric (Ailelerde transversallik) {lean="none: the proof needs Sard's theorem for manifolds, which Mathlib does not have"}
 $S$, parametre uzayı olarak pürüzsüz bir manifold olsun ve $F \colon M \times S \to N$ pürüzsüz olup gömülü bir $Z \subseteq N$ altmanifolduna transversal olsun. O zaman sıfır ölçülü bir küme dışındaki her $s \in S$ için $F_s = F(\cdot, s) \colon M \to N$ dönüşümü $Z$'ye transversaldır.
 :::
 
@@ -80,7 +80,7 @@ Bu her $w$ için geçerlidir, yani $F_s$, $p$ noktasında $Z$'ye transversaldır
 
 Sürekli dönüşümler ve sürekli homotopiler pürüzsüz olanlarla değiştirilebilir. Sonucu ifade ediyor, ispat için Lee'nin kitabına gönderme yapıyoruz. O ispat, yerel yaklaştırmaları bir birimin ayrışımı ile yapıştırır.
 
-::: proposition prop:pou-approximation (Whitney yaklaştırması)
+::: proposition prop:pou-approximation (Whitney yaklaştırması) {lean="none: the proof is long and is left to a later pass"}
 $M$ ve $N$ pürüzsüz manifoldlar olsun.
 
 1. Her sürekli $F \colon M \to N$ dönüşümü pürüzsüz bir dönüşüme homotoptur.

@@ -1,7 +1,7 @@
 ---
 title: Kardinaller, çarpımların ve birleşimlerin kardinalitesi
 source: content/F3-set-theory/06-cardinals/index.md
-source_hash: "47d1a146"
+source_hash: "79175909"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - hangi ordinallerin kardinal olduğunu söylemek ve iyi sıralı bir kümenin kardinalini bulmak;
 - Hartogs teoremini ispatlamak ve $\aleph_\alpha$ alefleri ile $\omega_\alpha$ başlangıç ordinallerini tanımlamak;
 - kardinalleri toplamak, çarpmak, kuvvetlerini almak ve bu işlemlerin yasalarını kullanmak;
-- her sonsuz kardinal için $\kappa \cdot \kappa = \kappa$ olduğunu ve biri sonsuzsa $\kappa + \lambda = \kappa \cdot \lambda = \max(\kappa, \lambda)$ olduğunu ispatlamak;
+- her sonsuz kardinal için $\kappa \cdot \kappa = \kappa$ olduğunu ve biri sonsuzsa, ikisi de sıfırdan farklıysa $\kappa + \lambda = \kappa \cdot \lambda = \max(\kappa, \lambda)$ olduğunu ispatlamak;
 - Cantor'un eşleme fonksiyonunu ve $\omega \times \omega$ kümesinin kanonik sıralamasını @alg:crd-cantor-pairing ve @alg:crd-canonical-order ile hesaplamak;
 - kümelerin bir birleşiminin büyüklüğüne sınır koymak ve seçim aksiyomunun nerede devreye girdiğini söylemek;
 - $\mathbb{R}$, $\mathbb{R}^n$, $C(\mathbb{R})$ ve $\mathbb{R}^{\mathbb{R}}$ kümelerinin büyüklüklerini bet sayıları olarak bulmak;

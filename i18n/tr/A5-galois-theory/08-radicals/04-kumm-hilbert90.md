@@ -1,7 +1,7 @@
 ---
 title: Hilbert 90 teoremi
 source: content/A5-galois-theory/08-radicals/04-kumm-hilbert90.md
-source_hash: "cf3b893e"
+source_hash: "80b1beaa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ $1 \leq n < m \leq 6$ ve $\gcd(m, n) = 1$ olan $\gamma = m + ni$ Gauss tam sayı
 
 Karakteristik $p$'de Kummer yöntemi $p$ derecesi için işe yaramaz. İlkel bir $p$. dereceden birim kök yoktur, çünkü $x^p - 1 = (x - 1)^p$ olur. Örneğin $\mathbb{F}_4$, $\mathbb{F}_2$ üzerinde 2 dereceli devirlidir ama $\mathbb{F}_2(\sqrt a)$ biçiminde değildir, çünkü $0$ ve $1$ kendi karekökleridir. Teoremin toplamsal biçimi devreye girer.
 
-::: proposition prop:kumm-artin-schreier (Artin-Schreier genişlemeleri)
+::: proposition prop:kumm-artin-schreier (Artin-Schreier genişlemeleri) {lean="none: Mathlib has no Artin-Schreier theory"}
 $K$, karakteristiği $p > 0$ olan bir cisim olsun.
 
 1. $L/K$ Galois ve $p$ dereceli devirli ise $\beta^p - \beta \in K$ olan bir $\beta$ için $L = K(\beta)$ olur.

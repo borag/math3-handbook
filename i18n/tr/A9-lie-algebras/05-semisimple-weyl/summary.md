@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A9-lie-algebras/05-semisimple-weyl/summary.md
-source_hash: "3078138f"
+source_hash: "3c4b6799"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $x_s$ | yarı basit bir Lie cebirinin bir x elemanının yarı basit parçası | @sec:ssla-jordan |
-| $x_n$ | yarı basit bir Lie cebirinin bir x elemanının nilpotent parçası | @sec:ssla-jordan |
-| $c_\beta$ | bir Lie cebiri üzerinde dejenere olmayan, simetrik, değişmez bir beta formunun Casimir elemanı, yani dual tabanlar üzerinden x_i y_i toplamı | @sec:ssla-casimir |
-| $c_V$ | sadık bir V modülünün iz formunun Casimir elemanı | @sec:ssla-casimir |
+| $x_s$ | yarı basit bir Lie cebirinin bir $x$ elemanının yarı basit parçası | @sec:ssla-jordan |
+| $x_n$ | yarı basit bir Lie cebirinin bir $x$ elemanının nilpotent parçası | @sec:ssla-jordan |
+| $c_\beta$ | bir Lie cebiri üzerinde dejenere olmayan, simetrik, değişmez bir $\beta$ formunun Casimir elemanı, yani dual tabanlar üzerinden $x_i y_i$ toplamı | @sec:ssla-casimir |
+| $c_V$ | sadık bir $V$ modülünün iz formunun Casimir elemanı | @sec:ssla-casimir |

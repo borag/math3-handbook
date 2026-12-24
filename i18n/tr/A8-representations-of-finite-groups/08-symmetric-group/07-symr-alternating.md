@@ -1,14 +1,14 @@
 ---
 title: "Alterne gruplar"
 source: content/A8-representations-of-finite-groups/08-symmetric-group/07-symr-alternating.md
-source_hash: "378229e8"
+source_hash: "ba308faa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $A_n$ grubunun $S_n$'deki indeksi $2$'dir ve $\varepsilon$ işareti, çekirdeği $A_n$ olan doğrusal karakterdir. Demek ki @cor:mck-index-two her $\chi^\lambda$'nın $A_n$'ye kısıtlamasını betimler. @prop:symr-conjugate gereğince oradaki $\chi^\lambda\varepsilon = \chi^\lambda$ koşulu $\chi^{\lambda'} = \chi^\lambda$, yani $\lambda' = \lambda$ demektir. $\lambda' = \lambda$ olan bir bölüntüye kendine eşlenik denir.
 
-::: proposition prop:symr-alternating-split ($A_n$'nin karakterleri)
+::: proposition prop:symr-alternating-split ($A_n$'nin karakterleri) {lean="none: Mathlib has no Clifford theory, and the proof is left to a later pass"}
 $n \ge 2$ olsun ve $\lambda$, $n$'nin bir bölüntüsü olsun.
 
 1. $\lambda' \ne \lambda$ ise $\operatorname{Res}_{A_n}\chi^\lambda = \operatorname{Res}_{A_n}\chi^{\lambda'}$ indirgenemezdir.

@@ -1,7 +1,7 @@
 ---
 title: "Sonlu dönme grupları"
 source: content/G12-lie-groups/06-representations-su2/10-sutw-link-a8.md
-source_hash: "4180d33e"
+source_hash: "33ed62c4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,11 +30,11 @@ bu, sabitlerden sonra küpün simetrisini koruyan ilk harmonik polinomdur (@fig:
 Küre üzerinde @eq:sutw-cube harmonik polinomu. Gölgeli bölümde, küpün yüzlerinin altı yönünün çevresinde, pozitiftir. Sağ: merkeze uzaklığı $1$ artı değerin bir katı olan yüzey.
 :::
 
-Esneklik yasasının $21$ katsayısı $V_8 \oplus 2V_4 \oplus 2V_0$'dır (@exr:sutw-elastic-law). Sabit kalan vektörlerin boyutu $1 + 0 + 2 = 3$'tür. Demek ki küpün simetrisini taşıyan bir kristal üç sayı, tercih edilen bir yönü olmayan bir malzeme ise iki sayı gerektirir.
+Esneklik yasasının $21$ katsayısı $V_8 \oplus 2V_4 \oplus 2V_0$'dır (@exr:sutw-elastic-law). Sabit kalan vektörlerin uzayının boyutu $1 + 0 + 2 = 3$'tür. Demek ki küpün simetrisini taşıyan bir kristal üç sayı, tercih edilen bir yönü olmayan bir malzeme ise iki sayı gerektirir.
 
 ## İkosahedron {#sec:sutw-link-a8-icosahedron link=A8}
 
-Bir ikosahedronun dönmeleri $60$ elemanlı bir grup oluşturur: birim eleman, $72^\circ$ açılı $12$, $144^\circ$ açılı $12$, $120^\circ$ açılı $20$ ve $180^\circ$ açılı $15$ dönme. $\chi_{2l}$'nin ortalaması, $V_{2l}$'de sabit kalan vektörlerin boyutunu verir. $l \ge 1$ için bu, $l = 5$'e kadar $0$'dır ve sabit kalan bir vektörü olan ilk uzaylar $V_{12}$, $V_{20}$, $V_{24}$, $V_{30}$, $V_{32}$ ve $V_{36}$'dır.
+Bir ikosahedronun dönmeleri $60$ elemanlı bir grup oluşturur: birim eleman, $72^\circ$ açılı $12$, $144^\circ$ açılı $12$, $120^\circ$ açılı $20$ ve $180^\circ$ açılı $15$ dönme. $\chi_{2l}$'nin ortalaması, $V_{2l}$'de sabit kalan vektörlerin uzayının boyutunu verir. $l \ge 1$ için bu, $l = 5$'e kadar $0$'dır ve sabit kalan bir vektörü olan ilk uzaylar $V_{12}$, $V_{20}$, $V_{24}$, $V_{30}$, $V_{32}$ ve $V_{36}$'dır.
 
 $m$'si tek sayı olan $V_m$'ler için $SU(2)$'nin alt grupları gerekir. Küpün grubunun $SU(2)$'deki ters görüntüsünün $48$ elemanı vardır. Bu grup, $V_m$ üzerinde $(-1)^m$ ile etki eden $-1$'i içerir. Demek ki tek sayı olan $m$ için $V_m$'de hiçbir $v \ne 0$ vektörünü sabit tutmaz.
 

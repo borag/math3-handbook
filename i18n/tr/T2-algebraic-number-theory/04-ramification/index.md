@@ -1,12 +1,12 @@
 ---
 title: "Dallanma ve Kummer-Dedekind teoremi"
 source: content/T2-algebraic-number-theory/04-ramification/index.md
-source_hash: "ca0a9871"
+source_hash: "e05ac845"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-$x^2 \equiv -5 \pmod p$ denkliğinin hangi $p$ asalları için çözümü vardır? $3$, $7$, $23$, $29$ ve $41$ için vardır, $11$, $13$, $17$, $19$, $31$ ve $37$ için yoktur. @fig:ramk-opening içinde $100$'den küçük asallar, $20$ modülündeki son kalanlarının sütunlarında durur. İki tür asal hiçbir zaman aynı sütunu paylaşmaz. Demek ki $p$ asalı cevaba yalnızca $20$ modülündeki kalanıyla girer ve sonlu bir tablo sonsuz sayıda sorunun yerini tutar. $20$ cevabı neden bilir?
+$x^2 \equiv -5 \pmod p$ denkliğinin hangi $p$ asalları için çözümü vardır? $3$, $7$, $23$, $29$ ve $41$ için vardır, $11$, $13$, $17$, $19$, $31$ ve $37$ için yoktur. @fig:ramk-opening içinde $100$'den küçük asallar, $20$ modülündeki en küçük kalanlarının sütunlarında durur. İki tür asal hiçbir zaman aynı sütunu paylaşmaz. Demek ki $p$ asalı cevaba yalnızca $20$ modülündeki kalanıyla girer ve sonlu bir tablo sonsuz sayıda sorunun yerini tutar. $20$ cevabı neden bilir?
 
 ::: figure fig:ramk-opening {fig=t2-ramk-opening width=0.95}
 $100$'den küçük ve $20$ ile aralarında asal olan asallar, her biri $20$ modülündeki kalanının sütununda. İçi dolu bir nokta, $x^2 \equiv -5 \pmod p$'nin çözümü olan bir $p$ asalıdır, içi boş bir nokta ise çözümü olmayan bir asaldır. Her sütunda yalnızca bir tür vardır.

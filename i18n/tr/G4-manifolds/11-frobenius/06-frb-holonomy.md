@@ -1,7 +1,7 @@
 ---
 title: "Frobenius geçersiz olduğunda: araba park etmek"
 source: content/G4-manifolds/11-frobenius/06-frb-holonomy.md
-source_hash: "d4516665"
+source_hash: "8d695e85"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Tekerlekler yana kaymaz, bu yüzden arabanın hızı $V$ ve $S$ tarafından geri
 $$ [V, S] = -\frac{\partial V}{\partial \varphi} = \sin\varphi \, \frac{\partial}{\partial x} - \cos\varphi \, \frac{\partial}{\partial y} . $$ {#eq:frb-sideways}
 Bu, yöne dik olan ve sağa yönelen birim vektördür. Tekerleklerin yasakladığı harekettir, çünkü $\theta([V, S]) = 1$. Yani düzlem alanı involütif değildir. Gerçekten de $d\theta = \cos\varphi \, d\varphi \wedge dx + \sin\varphi \, d\varphi \wedge dy$ ve $\theta \wedge d\theta = -dx \wedge dy \wedge d\varphi$ olur, dolayısıyla $\theta$ bir kontak formdur.
 
-::: proposition prop:frb-parking (Paralel park)
+::: proposition prop:frb-parking (Paralel park) {lean="none: this library has not stated it yet"}
 $p = (x, y, \varphi)$ noktasından başlayan dört hareket, yani $t$ kadar gitmek, $t$ kadar direksiyon çevirmek, $-t$ kadar gitmek, $-t$ kadar direksiyon çevirmek, $p + t^2 \, [V, S](p) + O(t^3)$ noktasında biter. $p = 0$ noktasından başlarlarsa tam da $\big( t(1 - \cos t), \, -t\sin t, \, 0 \big)$ noktasında biterler.
 :::
 
@@ -74,7 +74,7 @@ $p = (0.3, -0.2, 0.7)$ noktasında testler, oranın hatasının $2t$'nin altınd
 
 Parantez, arabaya $V$ ve $S$'nin ötesinde üçüncü bir hareket yönü kazandırdı. Aşağıdaki teorem, yeterli mertebeden parantezlerin, bir distribüsyona teğet bir eğrinin her noktaya ulaşmasını her zaman sağladığını söyler.
 
-::: theorem thm:frb-chow (Chow teoremi)
+::: theorem thm:frb-chow (Chow teoremi) {lean="none: the proof is long and is left to a later pass"}
 $M$ bağlantılı olsun ve $\mathcal{D}$, $M$ üzerinde her $p$ noktasında $\mathcal{D}$ içindeki alanların ve onların yinelenmiş parantezlerinin $p$ noktasındaki değerleri $T_pM$'yi geren bir distribüsyon olsun. O zaman $M$'nin herhangi iki noktası, $\mathcal{D}$'ye teğet parçalı pürüzsüz bir eğriyle birleştirilebilir.
 :::
 

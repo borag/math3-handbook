@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/S12-geometry-and-transformations/01-angles-and-parallels/summary.md
-source_hash: "53cbea0f"
+source_hash: "79201101"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,6 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\angle ABC$ | köşesi B, kolları BA ve BC olan açı ya da bu açının ölçüsü | @sec:apl-angle-pairs |
-| $l \parallel m$ | l doğrusu m doğrusuna paraleldir | @sec:apl-parallel-angles |
-| $m \perp l$ | m doğrusu l doğrusuna diktir | @sec:apl-parallel-test |
+| $\angle ABC$ | köşesi $B$, kolları $BA$ ve $BC$ olan açı ya da bu açının ölçüsü | @sec:apl-angle-pairs |
+| $l \parallel m$ | $l$ doğrusu $m$ doğrusuna paraleldir | @sec:apl-parallel-angles |
+| $m \perp l$ | $m$ doğrusu $l$ doğrusuna diktir | @sec:apl-parallel-test |

@@ -1,7 +1,7 @@
 ---
 title: "Daha çok boyut"
 source: content/N13-harmonic-analysis/12-kakeya/08-hkk-higher.md
-source_hash: "15010998"
+source_hash: "f24a610c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Yönleri ayrılmış yaklaşık $\delta^{-2}$ tüp için, $n = 3$ durumundaki sa
 ::: remark rem:hkk-known (Boyut için alt sınırlar) {lean="none: results without proof here"}
 1. $n = 3$ için Wolff'un sınırı $\frac52$'dir. Wang ve Zahl, 2025 tarihli bir ön baskıda, $\mathbb{R}^3$'te böyle her kümenin Hausdorff boyutunun $3$ olduğunu ispatladı [@wangzahl2025]. Guth, Wang ve Zahl'ın daha kısa bir ispatı vardır [@guthwangzahl2026]. Demek ki sanı $n = 3$ için ispatlanmıştır.
 2. $n = 4$ için Katz ve Zahl $3.059$ sınırını ispatladı [@katzzahl2021]. Choudhuri'nin 2026 tarihli bir ön baskısı $3.073$ verir [@choudhuri2026].
-3. Aralık 2026'da sanı her $n \ge 4$ için çözülmemiştir. Maksimal fonksiyon için $\lVert K_\delta f \rVert_n \le C_\varepsilon \delta^{-\varepsilon} \lVert f \rVert_n$ sınırı daha güçlüdür. $n = 2$ için @thm:hkk-cordoba teoreminden çıkar. $n = 3$ için, Aralık 2025 tarihli [@zahl2025] derlemesinde açık bir problemdir ve o zamandan beri bir ispat bilmiyoruz.
+3. $n \ge 4$ için, Aralık 2026 itibarıyla, sanının hakemli bir ispatı bilinmemektedir. OpenAI'ın 24 Eylül 2026 tarihli bir ön baskısı $n = 4$ için bir ispat iddia eder [@openai2026af]. Maksimal fonksiyon için $\lVert K_\delta f \rVert_n \le C_\varepsilon \delta^{-\varepsilon} \lVert f \rVert_n$ sınırı sanıdan daha güçlüdür. $n = 2$ için @thm:hkk-cordoba teoreminden çıkar. $n = 3$ için, Aralık 2025 tarihli [@zahl2025] derlemesinde çözülmemiş bir problemdir. OpenAI'ın 23 Eylül 2026 tarihli bir ön baskısı $n = 3$ için bir ispat iddia eder [@openai2026ae]. OpenAI'ın 25 Ekim 2026 tarihli bir ön baskısı, her $n \ge 2$ için hem sanıyı hem de bu sınırı iddia eder [@openai2026aj]. OpenAI'ın bu üç ön baskısı yazım sırasında hakem değerlendirmesinden geçmemiştir ve bu bölüm onları kullanmaz.
 :::
 
 Sonlu bir cisim üzerinde Dvir aynı problemi bütün boyutlarda tek bir sayfa cebirle çözdü (@exr:hkk-finite-fields).

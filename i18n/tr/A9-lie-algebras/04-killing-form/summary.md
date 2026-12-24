@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A9-lie-algebras/04-killing-form/summary.md
-source_hash: "8a0ef001"
+source_hash: "ff55f330"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\beta_V$ | bir Lie cebirinin bir V modülünün iz formu, tr(x_V y_V) | @sec:kill-trace-forms |
-| $\kappa$ | bir Lie cebirinin Killing formu, tr(ad x ad y) | @sec:kill-trace-forms |
-| $U^{\perp}$ | bir Lie cebirinin bir U alt uzayının, simetrik değişmez bir form altındaki ortogonal uzayı | @sec:kill-trace-forms |
+| $\beta_V$ | bir Lie cebirinin bir $V$ modülünün iz formu, $\operatorname{tr}(x_V y_V)$ | @sec:kill-trace-forms |
+| $\kappa$ | bir Lie cebirinin Killing formu, $\operatorname{tr}(\operatorname{ad} x \operatorname{ad} y)$ | @sec:kill-trace-forms |
+| $U^{\perp}$ | bir Lie cebirinin bir $U$ alt uzayının, simetrik değişmez bir form altındaki ortogonal uzayı | @sec:kill-trace-forms |
 | $\operatorname{rad} \kappa$ | Killing formunun radikali, yani Lie cebirinin tamamına ortogonal olan elemanlar | @sec:kill-trace-forms |

@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N1-calculus/15-power-series/summary.md
-source_hash: "7bc622f9"
+source_hash: "7ca13101"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

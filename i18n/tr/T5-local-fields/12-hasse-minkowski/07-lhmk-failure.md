@@ -1,12 +1,12 @@
 ---
 title: "İlkenin geçersiz olduğu yer"
 source: content/T5-local-fields/12-hasse-minkowski/07-lhmk-failure.md
-source_hash: "edf43f49"
+source_hash: "88b331a6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Kuadratik formlar için bütün yerlerdeki sıfırlar rasyonel bir sıfır verir. Bu, başka denklemler için doğru mudur? Derecede bir adım daha atmak fazla gelir. İlk örneği 1940'ta Lind ve 1942'de Reichardt buldu.
+Kuadratik formlar için bütün yerlerdeki sıfırlar rasyonel bir sıfır verir. Bu, başka denklemler için doğru mudur? Daha yüksek bir derecede bu doğru olmayabilir. İlk örneği 1940'ta Lind ve 1942'de Reichardt buldu.
 
 ::: theorem thm:lhmk-lind-reichardt (Lind ve Reichardt) {lean="none: the proof is long and is left to a later pass"}
 Şu denklemin

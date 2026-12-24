@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G12-lie-groups/06-representations-su2/exercises.md
-source_hash: "124d8932"
+source_hash: "f6981c46"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

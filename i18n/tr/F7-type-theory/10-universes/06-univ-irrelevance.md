@@ -1,7 +1,7 @@
 ---
 title: "İspat ilgisizliği ve alt tekil eleme"
 source: content/F7-type-theory/10-universes/06-univ-irrelevance.md
-source_hash: "9396c9f3"
+source_hash: "dff75969"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Yani `False` (kurucusu yok), `True`, `And` (iki ispat), `Eq` (argümanı yok) ve
 Hangi tümevarımsal önermeler `Type` içine elenir. Her satır bir önermeyi, kurucu sayısını, kurucunun indis olmayan veri argümanlarını ve hükmü verir. Mavi renkli ilk beş satır her sıraya elenir. Turuncu renkli son dört satır yalnızca `Prop` içine elenir.
 :::
 
-::: theorem thm:univ-subsingleton (Alt tekil eleme güvenlidir)
+::: theorem thm:univ-subsingleton (Alt tekil eleme güvenlidir) {lean="none: the terms and the definitional equality of inductive propositions are not defined in Lean"}
 Bir $T$ tümevarımsal önermesi alt tekil eleme yapsın ve tek kurucusu $c$ olsun. $c\,\vec{a}$ ile $c\,\vec{b}$ aynı $T\,\vec{p}\,\vec{\imath}$ tipine sahipse her $k$ için $a_k \equiv b_k$ olur. Böylece $T.\mathrm{rec}\,\vec{f}\,(c\,\vec{a})$ ile $T.\mathrm{rec}\,\vec{f}\,(c\,\vec{b})$ ifadelerinin ι-indirgenmiş hâlleri tanımsal olarak eşittir.
 :::
 

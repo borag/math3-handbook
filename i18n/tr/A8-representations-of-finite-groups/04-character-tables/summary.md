@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A8-representations-of-finite-groups/04-character-tables/summary.md
-source_hash: "9d6cf253"
+source_hash: "fcbe3a3d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,8 +21,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $U_{\chi C}$ | ağırlıklı tablo, chi(g_C) çarpı C'nin büyüklüğünün G'nin mertebesine oranının karekökü; üniter bir matris | @sec:ctab-columns |
-| $\ker\chi$ | bir chi karakterinin çekirdeği, chi(g) = chi(1) olan g elemanları | @sec:ctab-kernels |
-| $\tilde{\chi}$ | G/N'nin bir psi karakterinin yükseltmesi, psi'nin G -> G/N ile bileşkesi | @sec:ctab-kernels |
-| $\varphi$ | altın oran, (1 + sqrt 5)/2 | @sec:ctab-small |
-| $a_{ijk}$ | sınıf sabiti, z_i z_j'de z_k'nin katsayısı | @sec:ctab-class-algebra |
+| $U_{\chi C}$ | ağırlıklı tablo, $\chi(g_C)$ çarpı $C$'nin büyüklüğünün $G$'nin mertebesine oranının karekökü; üniter bir matris | @sec:ctab-columns |
+| $\ker\chi$ | bir $\chi$ karakterinin çekirdeği, $\chi(g) = \chi(1)$ olan $g$ elemanları | @sec:ctab-kernels |
+| $\tilde{\chi}$ | $G/N$'nin bir $\psi$ karakterinin yükseltmesi, $\psi$'nin $G \to G/N$ ile bileşkesi | @sec:ctab-kernels |
+| $\varphi$ | altın oran, $(1 + \sqrt{5})/2$ | @sec:ctab-small |
+| $a_{ijk}$ | sınıf sabiti, $z_i z_j$'de $z_k$'nin katsayısı | @sec:ctab-class-algebra |

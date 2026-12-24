@@ -1,7 +1,7 @@
 ---
 title: "Martingallerin durduğu yer"
 source: content/D4-probabilistic-method/07-exposure-martingales/07-expo-limits.md
-source_hash: "6b979656"
+source_hash: "e2e0bd7c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

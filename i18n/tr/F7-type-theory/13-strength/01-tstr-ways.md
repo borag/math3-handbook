@@ -1,7 +1,7 @@
 ---
 title: "Tutarlılığı ispatlamanın iki yolu"
 source: content/F7-type-theory/13-strength/01-tstr-ways.md
-source_hash: "d78a856c"
+source_hash: "039b13a3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Gödel'in ikinci teoremi, tutarlılığın her ispatını sınırlar. Aksiyom k�
 
 Peano aritmetiği $\mathrm{Con}_S \to \mathrm{Con}_T$ cümlesini ispatlıyorsa, $T$ teorisi $S$ teorisine göre **göreli tutarlı** (relatively consistent) olur ya da $S$'ye göre tutarlıdır denir. O zaman $T$'deki bir çelişki, bir hesaplamayla $S$'de bir çelişki verirdi. Bir teorinin **tutarlılık gücü** (consistency strength), teorileri bu bağıntıya göre sıralar. $T$, $S$'ye göre tutarlı ise $S$ en az $T$ kadar güçlüdür. Her biri ötekine göre tutarlı ise ikisi eş tutarlıdır. $S$, $\mathrm{Con}_T$'yi ispatlıyorsa $S$, $T$'den daha güçlüdür.
 
-::: proposition prop:tstr-second-incompleteness (Tutarlılığın ispatı daha fazlasını gerektirir)
+::: proposition prop:tstr-second-incompleteness (Tutarlılığın ispatı daha fazlasını gerektirir) {lean="none: Mathlib does not have the second incompleteness theorem"}
 $T$, aksiyom kümesi karar verilebilir olan ve Peano aritmetiğini yorumlayan tutarlı bir teori olsun. Bir $S$ teorisi $\mathrm{Con}_T$'yi ispatlıyorsa, $T$ teorisi $S$'nin ispatladığı aritmetik cümlelerden en az birini ispatlamaz. Özellikle $T$, $\mathrm{Con}_T$'yi ispatlamaz.
 :::
 

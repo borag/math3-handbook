@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/G1-topology/03-subspaces-products-quotients/summary.md
-source_hash: "a4121c5e"
+source_hash: "2da8b5ee"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

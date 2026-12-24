@@ -1,7 +1,7 @@
 ---
 title: "Darbeli rotor"
 source: content/C8-classical-mechanics/11-perturbation-kam/06-kam-standard-map.md
-source_hash: "ec91cf24"
+source_hash: "30d949fc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Silindiri dolanan bir değişmez çember bir duvardır. $p \mapsto p + 2\pi$ alt
 
 ## Moser teoremi
 
-::: theorem thm:kam-twist (Burulma teoremi)
+::: theorem thm:kam-twist (Burulma teoremi) {lean="none: the book quotes the theorem without a proof, and Mathlib does not have it"}
 $\alpha \colon [a, b] \to \mathbb{R}$, $\alpha' \ne 0$ olan pürüzsüz bir fonksiyon olsun ve
 $$ f_\varepsilon(\theta, r) = \bigl( \theta + \alpha(r) + \varepsilon F(\theta, r) , \; r + \varepsilon G(\theta, r) \bigr) $$ {#eq:kam-twist}
 olsun; burada $F$ ve $G$ pürüzsüzdür ve $\theta$'ya göre periyotları $2\pi$'dir. $\varepsilon$'a da pürüzsüz biçimde bağlı olabilirler. Dairesel halkayı dolanan ve bir $r = \text{sabit}$ çemberine yakın olan her kapalı eğrinin, $f_\varepsilon$ altındaki görüntüsüyle kesiştiğini varsayın. $\beta$, $\alpha(a)$ ile $\alpha(b)$'nin kesin olarak arasında ve $(\beta, 2\pi)$ Diofant olsun. O zaman küçük $\varepsilon > 0$ için, dairesel halkayı dolanan, $\alpha(r) = \beta$'ya yakın, üzerinde $f_\varepsilon$'un uygun bir açıda $\beta$ kadar bir dönme olduğu bir kapalı değişmez eğri vardır.

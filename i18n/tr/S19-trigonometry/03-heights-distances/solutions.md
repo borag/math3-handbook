@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/S19-trigonometry/03-heights-distances/solutions.md
-source_hash: "88b24192"
+source_hash: "d81f76c2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:hgt-two-angles
 1. @eq:hgt-two-angles ile $h = \frac{50 \tan 20^\circ \tan 35^\circ}{\tan 35^\circ - \tan 20^\circ} \approx 37.90$ m bulunur.
-2. $AFT$ üçgeninde $AF = \frac{h}{\tan \alpha}$'dır. @eq:hgt-two-angles ile birlikte bu, $AF = \frac{d \tan \beta}{\tan \beta - \tan \alpha}$ olur.
+2. $AFP$ üçgeninde $AF = \frac{h}{\tan \alpha}$'dır. @eq:hgt-two-angles ile birlikte bu, $AF = \frac{d \tan \beta}{\tan \beta - \tan \alpha}$ olur.
 3. Uzaklığa $x$, sütunun yüksekliğine $c$ deyin. O zaman $c = x \tan 45^\circ = x$ ve $c + 3 = x \tan 50^\circ$ olur. Çıkarın: $3 = x(\tan 50^\circ - \tan 45^\circ)$, yani $x = \frac{3}{\tan 50^\circ - 1} \approx 15.65$ m.
 :::
 

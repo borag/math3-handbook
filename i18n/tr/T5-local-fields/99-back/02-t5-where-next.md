@@ -1,7 +1,7 @@
 ---
 title: "Buradan nereye"
 source: content/T5-local-fields/99-back/02-t5-where-next.md
-source_hash: "69684860"
+source_hash: "50f8d771"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

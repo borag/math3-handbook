@@ -1,7 +1,7 @@
 ---
 title: Açının üçe bölünmesi
 source: content/A5-galois-theory/03-ruler-compass/04-rcc-trisect.md
-source_hash: "93c3d78f"
+source_hash: "3cd05b16"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $x^3 - 3x - 1$ polinomunun üç kökü $2\cos 20^\circ$, $2\cos 140^\circ$ ve $2
 Solda: 0 noktasında $60^\circ$'lik açı ve birim çember üzerindeki $e^{i\pi/3}$ noktası; üçte biri olan $20^\circ$ ve $e^{i\pi/9}$ noktası. Sağda: $x^3 - 3x - 1$ grafiği ve üç gerçek kökü $2\cos 20^\circ \approx 1.879$, $2\cos 140^\circ \approx -1.532$ ve $2\cos 260^\circ \approx -0.347$. Hiçbiri rasyonel değildir, bu yüzden hepsinin derecesi 3'tür.
 :::
 
-::: theorem thm:rcc-trisection (60 derecelik açı üçe bölünemez)
+::: theorem thm:rcc-trisection (60 derecelik açı üçe bölünemez) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 $60^\circ$'lik açı çizilebilirdir ama $20^\circ$'lik açı çizilebilir değildir. Bu yüzden cetvel ve pergelle yapılan ve her açıyı üçe bölen bir çizim yoktur.
 :::
 

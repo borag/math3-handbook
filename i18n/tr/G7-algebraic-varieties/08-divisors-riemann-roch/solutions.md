@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/solutions.md
-source_hash: "d391d190"
+source_hash: "3546034c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

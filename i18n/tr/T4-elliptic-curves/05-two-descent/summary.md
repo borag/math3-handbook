@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/T4-elliptic-curves/05-two-descent/summary.md
-source_hash: "e86ff414"
+source_hash: "dc5326fd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,6 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\delta(P)$ | mertebesi 2 olan üç rasyonel noktalı bir eğri için, E(Q) grubundan, rasyonel sayıların kareler modülündeki sınıflarının ikililerine giden iniş dönüşümü | @sec:tdsc-map |
-| $C_{d_1, d_2}$ | bir eliptik eğrinin C_{d_1,d_2} 2-örtüsü, projektif 3-uzayda iki kuadriğin kesişimi | @sec:tdsc-candidates |
-| $S^{(2)}(E/\mathbb{Q})$ | bir eliptik eğrinin 2-Selmer grubu S^(2)(E/Q), 2-örtüsü R üzerinde ve her Q_p üzerinde noktalara sahip olan ikililer | @sec:tdsc-selmer |
+| $\delta(P)$ | mertebesi 2 olan üç rasyonel noktalı bir eğri için, $E(\mathbb{Q})$ grubundan, rasyonel sayıların kareler modülündeki sınıflarının ikililerine giden iniş dönüşümü | @sec:tdsc-map |
+| $C_{d_1, d_2}$ | bir eliptik eğrinin $C_{d_1, d_2}$ 2-örtüsü, projektif 3-uzayda iki kuadriğin kesişimi | @sec:tdsc-candidates |
+| $S^{(2)}(E/\mathbb{Q})$ | bir eliptik eğrinin 2-Selmer grubu $S^{(2)}(E/\mathbb{Q})$, 2-örtüsü $\mathbb{R}$ üzerinde ve her $\mathbb{Q}_p$ üzerinde noktalara sahip olan ikililer | @sec:tdsc-selmer |

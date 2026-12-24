@@ -1,7 +1,7 @@
 ---
 title: Derece ölçütü
 source: content/A5-galois-theory/03-ruler-compass/03-rcc-degree.md
-source_hash: "7f83de06"
+source_hash: "94e19e9c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Wantzel teoremi
 
-::: theorem thm:rcc-wantzel (Wantzel teoremi)
+::: theorem thm:rcc-wantzel (Wantzel teoremi) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 Her çizilebilir $z$ sayısı $\mathbb{Q}$ üzerinde cebirseldir ve derecesi $[\mathbb{Q}(z) : \mathbb{Q}]$, 2'nin bir kuvvetidir.
 :::
 
@@ -22,7 +22,7 @@ Teorem, yalnızca bir sayıya, dereceye ihtiyaç duyan bir test verir. $z$'nin �
 
 ## Küpün hacminin iki katına çıkarılması
 
-::: theorem thm:rcc-cube (Kübik polinomlar ve küp)
+::: theorem thm:rcc-cube (Kübik polinomlar ve küp) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 (a) $f \in \mathbb{Q}[x]$ polinomu 3. dereceden olsun ve $\mathbb{Q}$ içinde kökü bulunmasın. O zaman $f$'nin $\mathbb{C}$ içindeki hiçbir kökü çizilebilir değildir.
 
 (b) $\sqrt[3]{2}$ sayısı çizilebilir değildir, bu yüzden küpün hacmi cetvel ve pergelle iki katına çıkarılamaz.

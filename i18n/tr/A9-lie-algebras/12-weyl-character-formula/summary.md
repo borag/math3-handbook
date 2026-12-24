@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A9-lie-algebras/12-weyl-character-formula/summary.md
-source_hash: "712b3de8"
+source_hash: "a948fee9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,13 +20,13 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\mathbb{Z}[\Lambda]$, $e^\mu$ | ağırlık kafesinin grup halkası ve onun mu ağırlığı için taban elemanı | @sec:wchf-characters |
-| $\operatorname{ch} V$ | V modülünün formal karakteri | @sec:wchf-characters |
-| $m_\lambda(\mu)$ | mu ağırlığının L(lambda)'daki katlılığı | @sec:wchf-characters |
+| $\mathbb{Z}[\Lambda]$, $e^\mu$ | ağırlık kafesinin grup halkası ve onun $\mu$ ağırlığı için taban elemanı | @sec:wchf-characters |
+| $\operatorname{ch} V$ | $V$ modülünün formal karakteri | @sec:wchf-characters |
+| $m_\lambda(\mu)$ | $\mu$ ağırlığının $L(\lambda)$'daki katlılığı | @sec:wchf-characters |
 | $\rho$ | Weyl vektörü, pozitif köklerin toplamının yarısı | @sec:wchf-denominator |
-| $\varepsilon(w)$ | w'nin işareti, E üzerindeki determinantı | @sec:wchf-denominator |
-| $A_\nu$ | sign(w) e^(w nu) terimlerinin Weyl grubu üzerinden alterne toplamı | @sec:wchf-denominator |
+| $\varepsilon(w)$ | $w$'nin işareti, $E$ üzerindeki determinantı | @sec:wchf-denominator |
+| $A_\nu$ | $\varepsilon(w) e^{w \nu}$ terimlerinin Weyl grubu üzerinden alterne toplamı | @sec:wchf-denominator |
 | $D$ | Weyl paydası | @sec:wchf-denominator |
-| $Z(\mathfrak{g})$ | g'nin zarf cebirinin merkezi | @sec:wchf-infinitesimal |
-| $\chi_\lambda$ | en yüksek ağırlığı lambda olan bir en yüksek ağırlık modülünün sonsuz küçük karakteri | @sec:wchf-infinitesimal |
-| $\mathcal{E}$ | ağırlıkları yukarıdan sınırlı olan e^mu formal toplamlarının halkası | @sec:wchf-character-formula |
+| $Z(\mathfrak{g})$ | $\mathfrak{g}$'nin zarf cebirinin merkezi | @sec:wchf-infinitesimal |
+| $\chi_\lambda$ | en yüksek ağırlığı $\lambda$ olan bir en yüksek ağırlık modülünün sonsuz küçük karakteri | @sec:wchf-infinitesimal |
+| $\mathcal{E}$ | ağırlıkları yukarıdan sınırlı olan $e^\mu$ formal toplamlarının halkası | @sec:wchf-character-formula |

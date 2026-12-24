@@ -1,7 +1,7 @@
 ---
 title: "Sol Haar ölçüsü"
 source: content/G12-lie-groups/05-haar-measure/02-lhaa-existence.md
-source_hash: "a1fe573f"
+source_hash: "d1a7bb4b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ N6 aynı teoremi bütün yerel kompakt gruplar için ifade eder (@thm:rmk-haar).
 
 Neden hiçbir işaret ortaya çıkmadı? $L_g$ dönüşümleri $\omega$'yı ve onun tanımladığı yönlendirmeyi korur. Bir sağ öteleme bu yönlendirmeyi tersine çevirebilir; örneğin $O(2)$'de bir yansımayla olan sağ öteleme böyledir. Ama $|\omega|$ yalnızca mutlak değerler içerir, dolayısıyla böyle bir dönüşüm ölçüyü pozitif bir çarpanla değiştirir. Kısım 5.3 bu çarpanı bulur.
 
-Bundan sonra $\mu_G$, $G$ üzerinde bir sol Haar ölçüsüdür. $G$ kompaktsa $\mu_G(G) = 1$ olanı seçeriz. $G$ ayrık ve sonsuzsa elemanların sayısını alırız. $G$ üzerindeki bir integralde $d\mu_G(g)$ yerine $dg$ de yazarız.
+Bundan sonra $\mu_G$, $G$ üzerinde bir sol Haar ölçüsüdür. $G$ kompaktsa $\mu_G(G) = 1$ olanı seçeriz. $G$ ayrık ve sonsuzsa sayma ölçüsünü alırız. $G$ üzerindeki bir integralde $d\mu_G(g)$ yerine $dg$ de yazarız.
 
 ::: check chk:lhaa-existence
 1. 2\. maddenin ispatı ölçülerin σ-sonlu olduğunu nerede kullanır?

@@ -1,7 +1,7 @@
 ---
 title: Batırmalar ve Hopf dönüşümü
 source: content/G4-manifolds/03-submersions-immersions/06-sie-submersions.md
-source_hash: "dcc61e82"
+source_hash: "c25d615d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bir $\pi \colon M \to N$ batırması yerel olarak $(\mathbf{x}, \mathbf{y}) \map
 
 ## Yerel kesitler
 
-::: theorem thm:sie-submersion-sections (Yerel kesitler)
+::: theorem thm:sie-submersion-sections (Yerel kesitler) {lean="none: the proof needs the inverse function theorem for manifolds, which Mathlib does not have"}
 Pürüzsüz bir $\pi \colon M \to N$ dönüşümü ancak ve ancak her $p \in M$ noktası $\pi$'nin pürüzsüz bir yerel kesitinin görüntüsünde bulunuyorsa bir batırmadır. Böyle bir kesit, $\pi(p)$ noktasını içeren bir $V$ açık kümesi üzerinde tanımlı, $\pi \circ \sigma = \mathrm{id}_V$ ve $\sigma(\pi(p)) = p$ koşullarını sağlayan pürüzsüz bir $\sigma \colon V \to M$ dönüşümüdür.
 :::
 
@@ -28,7 +28,7 @@ Tersine, $\sigma$ bir yerel kesit olsun ve $\sigma(\pi(p)) = p$ sağlansın. Zin
 Bir yerel kesit. (a) $F(x, y) = x + y^2/4$ batırmasının $x + y^2/4 = c$ seviye eğrileri ve $p = (0.5, 1)$ noktasından geçen, $p$ yakınındaki her seviye eğrisini bir kez kesen, $F(\sigma(c)) = c$ koşulunu sağlayan bir $\sigma$ eğrisi. (b) $\sigma$'nın tanım kümesi, $F(p) = 0.75$ çevresinde bir aralık.
 :::
 
-::: proposition prop:sie-open-map (Batırmalar açık dönüşümlerdir)
+::: proposition prop:sie-open-map (Batırmalar açık dönüşümlerdir) {lean="none: the proof needs the theorem on local sections of a submersion, which this library has not stated yet"}
 Bir $\pi \colon M \to N$ batırması açık kümeleri açık kümelere gönderir. $M$ kompaktsa ve boş değilse, $N$ de bağlantılıysa, bir $\pi \colon M \to N$ batırması örtendir ve $N$ kompakttır.
 :::
 
@@ -42,7 +42,7 @@ Dolayısıyla boş olmayan kompakt bir manifoldun $\mathbb{R}^n$ içine ($n \ge 
 
 Örten bir batırma bölüm dönüşümü gibi davranır ve hedefinden çıkan pürüzsüz dönüşümler yukarıda test edilebilir.
 
-::: corollary cor:sie-characteristic (Bir batırma üzerinden pürüzsüz dönüşümler)
+::: corollary cor:sie-characteristic (Bir batırma üzerinden pürüzsüz dönüşümler) {lean="none: the proof needs the theorem on local sections of a submersion, which this library has not stated yet"}
 $\pi \colon M \to N$ örten bir batırma ve $P$ bir manifold olsun.
 
 1. Bir $G \colon N \to P$ dönüşümü ancak ve ancak $G \circ \pi$ pürüzsüz ise pürüzsüzdür.
@@ -63,7 +63,7 @@ $\mathbb{C}^2 = \mathbb{R}^4$ noktalarını $z_1 = x_1 + i x_2$ ve $z_2 = x_3 + 
 $$ H \colon S^3 \to S^2 , \qquad H(z_1, z_2) = \big( 2 z_1 \bar{z}_2, \; |z_1|^2 - |z_2|^2 \big) . $$ {#eq:sie-hopf}
 Bu, bir $\mathbb{R}^4 \to \mathbb{R}^3$ polinom dönüşümünün kısıtlamasıdır, bu yüzden $S^3$ üzerinde pürüzsüzdür.
 
-::: proposition prop:sie-hopf-map (Hopf dönüşümü)
+::: proposition prop:sie-hopf-map (Hopf dönüşümü) {lean="none: this library has not stated it yet"}
 $H$ dönüşümü $S^2$ içinde değer alır, örten bir batırmadır ve $(z_1, z_2)$ noktasından geçen lif $\{ (\lambda z_1, \lambda z_2) : |\lambda| = 1 \}$ çemberidir.
 :::
 

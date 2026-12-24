@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/P4-stochastic-processes/02-countable-chains/solutions.md
-source_hash: "0584b115"
+source_hash: "43f6c889"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -93,7 +93,7 @@ $\pi P = \pi$'den $\pi P^2 = \pi P = \pi$ elde ederiz. $P^2(0, 1) > 0$ ve $P^2(1
 :::
 
 ::: solution exr:cmc-all-invariant
-@eq:cmc-invariant eşitliği her $y \in \mathbb{Z}$ için $\lambda(y) = p \lambda(y - 1) + q \lambda(y + 1)$ biçimini alır. Bu, ikinci mertebeden doğrusal bir indirgeme bağıntısıdır, dolayısıyla çözümleri iki boyutlu bir uzay oluşturur. $q t^2 - t + p = 0$'ın kökleri $1$ ve $p/q$'dur, dolayısıyla çözümler $\alpha + \beta (p/q)^y$'dir. $\alpha < 0$ ve $p < q$ ise $y \to \infty$ iken $(p/q)^y \to 0$'dır ve çözüm büyük $y$'ler için negatiftir; $p > q$ durumu, $y \to -\infty$ ile, aynıdır. Dolayısıyla $\alpha \ge 0$'dır ve aynı biçimde $\beta \ge 0$'dır. $p = \frac12$ için kökler çakışır, çözümler $\alpha + \beta y$'dir ve @thm:cmc-invariant-measure teoreminin kalıcı bir zincir için söylediği gibi yalnızca sabitler negatif değildir.
+@eq:cmc-invariant eşitliği her $y \in \mathbb{Z}$ için $\lambda(y) = p \lambda(y - 1) + q \lambda(y + 1)$ biçimini alır. Bu, ikinci mertebeden doğrusal bir indirgeme bağıntısıdır, dolayısıyla çözümleri iki boyutlu bir uzay oluşturur. $q t^2 - t + p = 0$'ın kökleri $1$ ve $p/q$'dur, dolayısıyla çözümler $\alpha + \beta (p/q)^y$'dir. $\alpha < 0$ ve $p < q$ ise $y \to \infty$ iken $(p/q)^y \to 0$'dır ve çözüm büyük $y$'ler için negatiftir; $p > q$ durumu, $y \to -\infty$ ile, aynıdır. Dolayısıyla $\alpha \ge 0$'dır ve aynı biçimde $\beta \ge 0$'dır. $p = \frac12$ için kökler çakışır, çözümler $\alpha + \beta y$'dir ve @thm:cmc-invariant-measure teoreminin kalıcı bir zincir için söylediği gibi, negatif olmayanlar yalnızca $\alpha \ge 0$ sabitleridir.
 :::
 
 ::: solution exr:cmc-lazy

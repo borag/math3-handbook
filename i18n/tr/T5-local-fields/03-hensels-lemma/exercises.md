@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/T5-local-fields/03-hensels-lemma/exercises.md
-source_hash: "a28a03e0"
+source_hash: "1a2b137a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $2, 6, 7, 8$ sayılarından hangileri $\mathbb{Q}_7$'de küptür?
 :::
 
 ::: exercise exr:lhen-factor-three {level=1}
-$x^3 - x + 6$'yı $3$ modülünde çarpanlarına ayırın ve $\mathbb{Z}_3[x]$'e yükseltmenin çarpanlarını $27$ modülünde bulun.
+$x^3 - x + 6$'yı $3$ modülünde çarpanlarına ayırın ve $\mathbb{Z}_3[x]$'teki yükseltilmiş çarpanlara ayrılışın çarpanlarını $27$ modülünde bulun.
 :::
 
 ::: exercise exr:lhen-no-simple-root {level=1}

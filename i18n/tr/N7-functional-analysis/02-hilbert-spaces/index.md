@@ -1,12 +1,12 @@
 ---
 title: "Hilbert uzayları ve ortogonal izdüşüm"
 source: content/N7-functional-analysis/02-hilbert-spaces/index.md
-source_hash: "7867fdec"
+source_hash: "930bd35c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Derecesi en çok $2$ olan hangi polinom, $[-1, 1]$ üzerinde $f(x) = |x|$ fonksiyonuna en yakındır? Cevap, farkı nasıl ölçtüğümüze bağlıdır. Fark $|f - p|$'nin en büyük değeri ise en iyi ikinci dereceden polinom $x^2 + \frac18$'dir ve fark $\frac18$'dir. Fark, karesel ortalama $\big( \int_{-1}^{1} |f - p|^2 \, dx \big)^{1/2}$ ise en iyi ikinci dereceden polinom $\frac{3}{16} + \frac{15}{16} x^2$'dir ve fark $1/\sqrt{96} \approx 0.102$'dir. İkinci cevap bir doğrusal denklem sisteminden gelir, çünkü ikinci fark bir iç çarpımdan gelir. @fig:hilb-opening içindeki resim iki cevabı da gösteriyor.
+Derecesi en çok $2$ olan hangi polinom, $[-1, 1]$ üzerinde $f(x) = |x|$ fonksiyonuna en yakındır? Cevap, farkı nasıl ölçtüğümüze bağlıdır. Fark $|f - p|$'nin en büyük değeri ise en iyi ikinci dereceden polinom $x^2 + \frac18$'dir ve fark $\frac18$'dir. Fark, karenin integralinin karekökü $\big( \int_{-1}^{1} |f - p|^2 \, dx \big)^{1/2}$ ise en iyi ikinci dereceden polinom $\frac{3}{16} + \frac{15}{16} x^2$'dir ve fark $1/\sqrt{96} \approx 0.102$'dir. İkinci cevap bir doğrusal denklem sisteminden gelir, çünkü ikinci fark bir iç çarpımdan gelir. @fig:hilb-opening içindeki resim iki cevabı da gösteriyor.
 
 ::: figure fig:hilb-opening {fig=n7-hilb-opening width=0.95}
 Solda: $[-1, 1]$ üzerinde $f(x) = |x|$ fonksiyonu (siyah), sup normunda en iyi ikinci dereceden polinomu $q(x) = x^2 + \frac18$ ve $L^2$ normunda en iyi ikinci dereceden polinomu $p(x) = \frac{3}{16} + \frac{15}{16} x^2$ ile birlikte. Sağda: $f - q$ ve $f - p$ hataları. $f - q$ hatası beş noktada sırayla $\pm \frac18$ değerlerini alır.

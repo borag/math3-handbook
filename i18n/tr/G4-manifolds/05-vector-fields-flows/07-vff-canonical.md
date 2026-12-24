@@ -1,14 +1,14 @@
 ---
 title: Regüler bir noktanın yakınında kanonik biçim
 source: content/G4-manifolds/05-vector-fields-flows/07-vff-canonical.md
-source_hash: "f5c94064"
+source_hash: "75e81f72"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 $X_p \ne 0$ olan bir $p$ noktasına $X$ alanının regüler noktası, $X_p = 0$ olan bir noktaya ise tekil nokta denir. Regüler bir noktanın yakınında her alan aynı görünür: harita değiştirdikten sonra alan, sabit $\partial/\partial x^1$ alanıdır. İntegral eğrileri, @fig:vff-flow-box içindeki gibi, $x^2, \dots, x^n$ sabit olan paralel doğrulara dönüşür.
 
-::: theorem thm:vff-flow-box (Akış kutusu teoremi)
+::: theorem thm:vff-flow-box (Akış kutusu teoremi) {lean="none: the proof needs the inverse function theorem for manifolds, which Mathlib does not have"}
 $X$, $M$ üzerinde pürüzsüz bir vektör alanı olsun ve $p \in M$, $X_p \ne 0$ koşulunu sağlasın. $p$ noktasında, $U$ üzerinde $X = \partial/\partial x^1$ olacak şekilde pürüzsüz bir $(U, (x^i))$ haritası vardır.
 :::
 

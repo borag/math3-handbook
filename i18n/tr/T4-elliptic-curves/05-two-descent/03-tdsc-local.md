@@ -1,7 +1,7 @@
 ---
 title: Yerel testler
 source: content/T4-elliptic-curves/05-two-descent/03-tdsc-local.md
-source_hash: "99a70b86"
+source_hash: "ecd45e31"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

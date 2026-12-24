@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/C8-classical-mechanics/04-small-oscillations/solutions.md
-source_hash: "ea72f45f"
+source_hash: "3a8c234c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:sosc-opening
 1. Burada $U = \frac14(q^2 - 1)^2$ ve $U' = q(q^2 - 1)$'dir, dolayısıyla denge noktaları $0$, $1$ ve $-1$'dir. $U'' = 3q^2 - 1$'dir. $\pm1$'de bu $2$'dir, dolayısıyla bunlar kesin minimumdur ve kararlıdır. $0$'da $-1$'dir, dolayısıyla @prop:sosc-maximum-unstable gereğince $0$ kararsızdır.
-2. Hayır. Potansiyel enerji masa üzerinde sabittir, dolayısıyla minimum kesin değildir. Küçük bir itme $q = a + bt$ verir ve top her komşuluğu terk eder. Sürtünme onu durdururdu, ama doğal bir sistemde sürtünme yoktur.
+2. Hayır. Potansiyel enerji masa üzerinde sabittir, dolayısıyla minimum kesin değildir. Küçük bir itme $q = a + bt$ verir ve top her sınırlı komşuluğu terk eder. Sürtünme onu durdururdu, ama doğal bir sistemde sürtünme yoktur.
 3. Burada $p = v$'dir, dolayısıyla $V = qv$'dir. Denklem $q'' = \sin q$'dur, dolayısıyla $\dot{V} = v^2 + q\sin q$'dur. Bu, $\lvert q\rvert < \pi$ ve $(q, v) \ne (0, 0)$ için pozitiftir.
 :::
 

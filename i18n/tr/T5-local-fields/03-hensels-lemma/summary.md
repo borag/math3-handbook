@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/T5-local-fields/03-hensels-lemma/summary.md
-source_hash: "4e4ada68"
+source_hash: "8b171cc6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,8 +21,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\mathcal{O}$ | K'nin değerleme halkası, O_K'nin kısa yazılışı | @sec:lhen-opening |
-| $\bar f$ | bir f polinomunun maksimal ideal modülündeki indirgemesi | @sec:lhen-factorization |
-| $\lVert f \rVert$ | f'nin Gauss normu, katsayılarının mutlak değerlerinin en büyüğü | @sec:lhen-ends |
-| $\operatorname{Res}(g, h)$ | resültant, g modülünde h ile çarpmanın determinantı | @sec:lhen-factorization |
-| $J(x)$ | n polinomun türevler matrisinin determinantı | @sec:lhen-several |
+| $\mathcal{O}$ | $K$'nin değerleme halkası, $\mathcal{O}_K$'nin kısa yazılışı | @sec:lhen-opening |
+| $\bar f$ | bir $f$ polinomunun maksimal ideal modülündeki indirgemesi | @sec:lhen-factorization |
+| $\lVert f \rVert$ | $f$'nin Gauss normu, katsayılarının mutlak değerlerinin en büyüğü | @sec:lhen-ends |
+| $\operatorname{Res}(g, h)$ | resültant, $g$ modülünde $h$ ile çarpmanın determinantı | @sec:lhen-factorization |
+| $J(x)$ | $n$ polinomun türevler matrisinin determinantı | @sec:lhen-several |

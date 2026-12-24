@@ -1,7 +1,7 @@
 ---
 title: Simplektik formlar
 source: content/G4-manifolds/08-forms-on-manifolds/08-dfm-symplectic.md
-source_hash: "01dede2a"
+source_hash: "d68771c7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $H(q, p) = \frac12 p^2 - \cos q$ ile verilen sarkaç. (a) $q = \pi$ boyunca kesi
 
 Silindir, @def:tgt-cotangent-bundle tanımındaki $T^*S^1$ kotanjant demetidir: bir durum, çemberin bir $q$ noktası ile $q$'daki bir $p \, dq$ kovektöründen oluşur. Her kotanjant demet, hiçbir seçim gerektirmeyen bir $1$-form taşır.
 
-::: definition def:dfm-tautological-form (Totolojik 1-form)
+::: definition def:dfm-tautological-form (Totolojik 1-form) {lean="none: this library has no tautological one-form yet"}
 $\pi \colon T^*M \to M$ kotanjant demet olsun. $T^*M$ üzerinde şöyle tanımlanan $\lambda$ formuna **totolojik 1-form** (tautological one-form) denir:
 $$ \lambda_\xi(v) = \xi\big( d\pi_\xi(v) \big) , \qquad \xi \in T^*M , \quad v \in T_\xi(T^*M) . $$
 :::
@@ -27,13 +27,13 @@ Silindir üzerinde $\lambda = p \, dq$ olur. Formül bir koordinat seçimi gibi 
 
 ## Simplektik formlar
 
-::: definition def:dfm-symplectic-form (Simplektik form)
+::: definition def:dfm-symplectic-form (Simplektik form) {lean="none: the definition uses the exterior derivative on a manifold, which this library has not defined yet"}
 Bir $M$ manifoldu üzerinde, her noktada dejenere olmayan kapalı bir $2$-form $\omega$'ya **simplektik form** (symplectic form) denir; dejenere olmamak şu demektir: bütün $w \in T_pM$ vektörleri için $\omega_p(v, w) = 0$ ise $v = 0$ olur. $(M, \omega)$ ikilisine simplektik manifold denir.
 :::
 
 Her noktada $\omega_p$ dejenere olmayan bir alterne formdur. Bu yüzden A2'deki @thm:form-symplectic-basis gereğince $M$'nin boyutu çifttir. Bir yüzey üzerindeki bir $2$-form, bir noktada ancak ve ancak orada $0$ değilse dejenere değildir ve yüzey üzerindeki her $2$-form kapalıdır. Dolayısıyla $S^2$'nin alan formu $\omega$ ve $T^2$'nin $d\theta \wedge d\varphi$ formu simplektiktir. Başlıca örnekler kotanjant demetlerdir.
 
-::: theorem thm:dfm-symplectic-canonical (Kanonik simplektik form)
+::: theorem thm:dfm-symplectic-canonical (Kanonik simplektik form) {lean="none: the statement uses the exterior derivative on a manifold, which this library has not defined yet"}
 Bir $n$-manifoldun $T^*M$ kotanjant demeti üzerinde $\omega = -d\lambda$ bir simplektik formdur. Her kanonik haritada şu eşitlikler geçerlidir:
 $$ \omega = \sum_{i=1}^n dq^i \wedge dp_i , \qquad \omega^n = (-1)^{n(n-1)/2} \, n! \; dq^1 \wedge \dots \wedge dq^n \wedge dp_1 \wedge \dots \wedge dp_n . $$ {#eq:dfm-canonical}
 :::
@@ -57,7 +57,7 @@ $X_H$ alanı pürüzsüzdür, çünkü izomorfizmanın tersinin bir haritada pü
 $$ X_H = \sum_{i=1}^n \Big( \frac{\partial H}{\partial p_i} \, \partial_{q^i} - \frac{\partial H}{\partial q^i} \, \partial_{p_i} \Big) , \qquad q^{i\prime} = \frac{\partial H}{\partial p_i} , \quad p_i' = -\frac{\partial H}{\partial q^i} . $$ {#eq:dfm-hamilton-equations}
 Bunlar Hamilton denklemleridir. Sarkaç için $X_H = p \, \partial_q - \sin q \, \partial_p$ olur ve bu, kısmın başındaki harekettir. Alan formuyla verilen $S^2$ üzerinde $H = z$ yüksekliğini alın. @eq:dfm-rotation-interior gereğince $X = -y \, \partial_x + x \, \partial_y$ dönme alanı için $i_X \omega = dz$ olur. Demek ki yüksekliğin Hamilton alanı, düşey eksen etrafındaki dönmedir ve yörüngeleri enlem çemberleridir.
 
-::: theorem thm:dfm-hamiltonian-flow (Hamilton akışları)
+::: theorem thm:dfm-hamiltonian-flow (Hamilton akışları) {lean="none: the statement uses the Lie derivative, which this library has not defined yet"}
 $(M, \omega)$ boyutu $2n$ olan bir simplektik manifold, $H$ pürüzsüz bir fonksiyon ve $\theta$, $X_H$'nin akışı olsun.
 
 1. $X_H H = 0$ olur, bu yüzden $H$ her integral eğrisi boyunca sabittir.

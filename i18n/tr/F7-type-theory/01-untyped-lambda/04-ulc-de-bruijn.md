@@ -1,7 +1,7 @@
 ---
 title: De Bruijn indisleri
 source: content/F7-type-theory/01-untyped-lambda/04-ulc-de-bruijn.md
-source_hash: "6b363128"
+source_hash: "38c6974b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -137,7 +137,7 @@ $M$ üzerinde tümevarımla, bütün $c$ değerleri için aynı anda ispatlarız
 
 İndisli bir terimi yazdırmak için her $\lambda$'nın yeniden bir ada ihtiyacı vardır. Paket her $\lambda$'nın taşıdığı adı ipucu olarak saklar. İki yöndeki çeviri tek bir algoritmadır.
 
-::: algorithm alg:ulc-parse (Ayrıştır, çevir ve yazdır)
+::: algorithm alg:ulc-parse (Ayrıştır, çevir ve yazdır) {lean="none: the algorithm reads and prints strings, and no parser or printer for terms is written in Lean yet"}
 1. girdi: bir dizgi olarak adlı bir $M$ terimi
 2. $M$'yi, @sec:ulc-terms kısmındaki parantez anlaşmalarıyla ağacına ayrıştırın
 3. ağacı @def:ulc-de-bruijn ile indislere çevirin ve bulunulan yerin üstündeki $\lambda$ düğümlerinin adlarının $\Gamma$ listesini tutun
@@ -227,7 +227,7 @@ func outside(m *Term, d int, env []string) map[string]bool {
 
 `TestRoundTrip` testi, @sec:ulc-strategies içindeki yirmi terim üzerinde, yazdırılan bir terimin kendisi olarak geri okunduğunu ve adlara ve geri indislere yapılan çevirinin aynı indisli terimi verdiğini kontrol eder.
 
-::: theorem thm:ulc-de-bruijn (Adlar ve indisler)
+::: theorem thm:ulc-de-bruijn (Adlar ve indisler) {lean="none: only part 1 is in reach; part 2, that substitution commutes with the de Bruijn translation, needs a long proof over the two syntaxes"}
 1. Adlı $M$ ve $N$ terimleri için $M =_\alpha N$ eşitliği ancak ve ancak $\ulcorner M \urcorner = \ulcorner N \urcorner$ ise sağlanır.
 2. Yerine koyma, çeviriyle değişmelidir: adlı $M$, $N$ terimleri ve bir $x$ değişkeni için
 $$ \ulcorner M[x := N] \urcorner = \mathrm{shift}^{-1}_0\big(\ulcorner M \urcorner_{x}[0 := \mathrm{shift}^1_0(\ulcorner N \urcorner)]\big). $$

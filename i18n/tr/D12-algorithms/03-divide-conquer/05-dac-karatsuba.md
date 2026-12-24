@@ -1,7 +1,7 @@
 ---
 title: Tam sayıların hızlı çarpımı
 source: content/D12-algorithms/03-divide-conquer/05-dac-karatsuba.md
-source_hash: "da824d7b"
+source_hash: "65d5486f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ A. L. Toom 1963'te her sayıyı üç parçaya böldü [@knuth1997, Kısım 4.3.3
 A. Schönhage ve V. Strassen 1971'de $O(n \log n \log \log n)$ bit işlemiyle çarptı [@schonhage1971]. Yöntemleri, @sec:dac-fft kısmındaki hızlı Fourier dönüşümünü kullanır. D. Harvey ve J. van der Hoeven 2021'de $O(n \log n)$ bit işlemine ulaştı [@harvey2021]. @fig:dac-multiplication-history üsleri yıllara göre gösteriyor.
 
 ::: figure fig:dac-multiplication-history {fig=d12-dac-multiplication-history width=0.8}
-$n$ basamaklı iki sayıyı çarpmak için bilinen en iyi yöntemin üssü, yıllara göre. Okul yönteminde 2, Karatsuba (1962) için $\log_2 3$ ve Toom (1963) için $\log_3 5$'tir. $\log n \log \log n$ (1971) ve $\log n$ (2021) çarpanlarıyla 1'dir. Kesikli eğri, Toom'un $k$ parçaya bölmesinin $\log_k(2k - 1)$ üslerini gösterir ve tarihsiz çizilmiştir.
+$n$ basamaklı iki sayıyı çarpmak için bilinen en iyi yöntemin üssü, 2021'e kadar, yıllara göre. Okul yönteminde 2, Karatsuba (1962) için $\log_2 3$ ve Toom (1963) için $\log_3 5$'tir. $\log n \log \log n$ (1971) ve $\log n$ (2021) çarpanlarıyla 1'dir. Kesikli eğri, Toom'un $k$ parçaya bölmesinin $\log_k(2k - 1)$ üslerini gösterir ve tarihsiz çizilmiştir.
 :::
 
 ::: check chk:dac-karatsuba

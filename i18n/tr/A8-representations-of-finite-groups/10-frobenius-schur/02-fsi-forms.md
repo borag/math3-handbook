@@ -1,7 +1,7 @@
 ---
 title: "Değişmez çift doğrusal formlar"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/02-fsi-forms.md
-source_hash: "bde3e6a2"
+source_hash: "430c716a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Sol: $D_3$'ün matrisleri $x^2 - xy + y^2 = 1$ elipsini korur ve $\pm(1, 0)$, $\
 
 Sıfırdan farklı bir değişmez form, $V$'yi $V^*$ dualine bağlar (@def:rgal-dual).
 
-::: proposition prop:fsi-self-dual (Gerçek karakterler ve kendi dualine denklik)
+::: proposition prop:fsi-self-dual (Gerçek karakterler ve kendi dualine denklik) {lean="none: the proof needs the decomposition of a representation into irreducible ones and the fact that the character determines the representation, which is left to a later pass"}
 $V$, $G$'nin $\mathbb{C}$ üzerinde, karakteri $\chi$ olan bir indirgenemez temsili olsun. Şunlar denktir:
 
 1. $\chi$ gerçek değerlidir;
@@ -38,7 +38,7 @@ Bir $B$ formu, $\beta(v)(w) = B(v, w)$ olan bir $\beta : V \to V^*$ doğrusal d�
 
 İspat daha fazlasını verir. $V$ üzerindeki değişmez formlar, $\operatorname{Hom}_G(V, V^*)$'a izomorf bir uzay oluşturur.
 
-::: proposition prop:fsi-form-type (Değişmez form simetrik ya da alternedir)
+::: proposition prop:fsi-form-type (Değişmez form simetrik ya da alternedir) {lean="none: the proof needs the invariant bilinear forms on an irreducible representation and Schur's lemma for them, which is long and left to a later pass"}
 $V$, $G$'nin $\mathbb{C}$ üzerinde bir indirgenemez temsili olsun. $V$ üzerindeki değişmez çift doğrusal formlar, boyutu $0$ ya da $1$ olan bir uzay oluşturur. Sıfırdan farklı bir değişmez form dejenere değildir ve ya simetriktir ya da alternedir.
 :::
 
@@ -54,7 +54,7 @@ Sıradaki teorem, tipi formun işaretinin belirlediğini gösterir.
 
 @thm:msk-invariant-inner-product gereğince $V$'nin, ikinci değişkene göre doğrusal, değişmez bir $\langle \cdot , \cdot \rangle$ Hermitsel iç çarpımı vardır. $J(u + v) = Ju + Jv$ ve $J(cv) = \overline{c}\,Jv$ olan bir $J : V \to V$ dönüşümüne *eşlenik doğrusal* denir.
 
-::: theorem thm:fsi-real-realizable (Gerçek formlar ve kuaterniyonik yapılar)
+::: theorem thm:fsi-real-realizable (Gerçek formlar ve kuaterniyonik yapılar) {lean="none: the proof needs the invariant bilinear forms on an irreducible representation and Schur's lemma for them, which is long and left to a later pass"}
 $V$, $G$'nin $\mathbb{C}$ üzerinde, karakteri gerçek değerli olan bir indirgenemez temsili ve $B$, $V$ üzerinde sıfırdan farklı bir değişmez çift doğrusal form olsun.
 
 1. $V$ ancak ve ancak $B$ simetrikse gerçek tiplidir.

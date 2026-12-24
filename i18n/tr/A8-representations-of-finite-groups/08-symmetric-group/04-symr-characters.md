@@ -1,7 +1,7 @@
 ---
 title: "İndirgenemez karakterler"
 source: content/A8-representations-of-finite-groups/08-symmetric-group/04-symr-characters.md
-source_hash: "a47d4a1a"
+source_hash: "e60a30dc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Demek ki $\varepsilon\xi^\mu$, $S_\mu$'nün işaret karakterinden indüklenir. B
 $$ A(s)_{ij} = |s(R_i) \cap B_j| . $$
 $A(s)$'nin $i$ satırının toplamı $|s(R_i)| = \lambda_i$, $j$ sütununun toplamı $|B_j| = \nu_j$'dir.
 
-::: lemma lem:symr-double-cosets (Young alt gruplarının çift yan kümeleri)
+::: lemma lem:symr-double-cosets (Young alt gruplarının çift yan kümeleri) {lean="none: the statement is a combinatorial fact about partitions and fillings, whose proof is long and left to a later pass"}
 $\lambda$ ve $\nu$, $n$'nin bölüntüleri olsun.
 
 1. $S_\nu s S_\lambda \mapsto A(s)$ kuralı, $S_\nu \backslash S_n / S_\lambda$'dan, satır toplamları $\lambda_1, \dots, \lambda_k$ ve sütun toplamları $\nu_1, \dots, \nu_l$ olan, negatif olmayan tam sayılardan oluşan matrislerin kümesine birebir örten bir dönüşümdür.
@@ -30,7 +30,7 @@ $\lambda$ ve $\nu$, $n$'nin bölüntüleri olsun.
 
 ## Ortak bileşen
 
-::: theorem thm:symr-unique-common (Tek bir ortak bileşen)
+::: theorem thm:symr-unique-common (Tek bir ortak bileşen) {lean="none: the proof needs the inner products of the Young permutation characters and the construction of the characters chi^lambda, which is long and left to a later pass"}
 $\lambda$ ve $\mu$, $n$'nin bölüntüleri olsun.
 
 1. $\langle \xi^\lambda, \varepsilon\xi^{\mu'} \rangle$, elemanları $0$ ve $1$, satır toplamları $\lambda_1, \lambda_2, \dots$ ve sütun toplamları $\mu'_1, \mu'_2, \dots$ olan matrislerin sayısıdır.
@@ -48,7 +48,7 @@ $\nu = \mu'$ ile @lem:symr-double-cosets gereğince $K_s$ her $s(R_i) \cap B_j$ 
 
 $\xi^\lambda$ ile $\varepsilon\xi^{\lambda'}$'nın ortak bileşenini $\chi^\lambda$ ile gösteririz. $\lambda = (2, 2)$ için $\lambda' = (2, 2)$'dir ve @sec:symr-young-modules kısmından $\xi^{(2, 2)} = 1 + \chi_3 + \chi_2$'dir. İşaretle çarpılmış hâli $\operatorname{sgn} + \chi_3' + \chi_2$'dir, dolayısıyla $\chi^{(2, 2)} = \chi_2$ olur.
 
-::: theorem thm:symr-irreducibles ($S_n$'nin indirgenemez karakterleri)
+::: theorem thm:symr-irreducibles ($S_n$'nin indirgenemez karakterleri) {lean="none: the proof needs the inner products of the Young permutation characters and the construction of the characters chi^lambda, which is long and left to a later pass"}
 $n$'nin $\lambda$ bölüntüleri için $\chi^\lambda$ karakterleri birbirinden farklıdır ve bunlar $S_n$'nin bütün indirgenemez karakterleridir.
 :::
 
@@ -60,7 +60,7 @@ $\chi^\lambda = \chi^\mu$ olsun. Bu karakter hem $\xi^\lambda$'nın hem $\vareps
 
 Bölüntülerin eşleniğini almak, karakterleri işaretle çarpmaya karşılık gelir (@fig:symr-conjugate).
 
-::: proposition prop:symr-conjugate (Aşikâr karakter, işaret, standart karakter ve eşlenik alma)
+::: proposition prop:symr-conjugate (Aşikâr karakter, işaret, standart karakter ve eşlenik alma) {lean="none: the proof needs the inner products of the Young permutation characters and the construction of the characters chi^lambda, which is long and left to a later pass"}
 $n \ge 2$ olsun ve $\pi$, $S_n$'nin $\{1, \dots, n\}$ üzerindeki permütasyon karakteri olsun.
 
 1. $\chi^{(n)} = 1$ ve $\chi^{(1^n)} = \varepsilon$'dur.

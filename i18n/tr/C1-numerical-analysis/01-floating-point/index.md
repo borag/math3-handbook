@@ -1,7 +1,7 @@
 ---
 title: Kayan nokta aritmetiği ve yuvarlama hatası
 source: content/C1-numerical-analysis/01-floating-point/index.md
-source_hash: "86ed6256"
+source_hash: "6c267e0e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bir bilgisayar, ikili basamak sayısı sabit olan sonlu bir sayı kümesi tutar 
 Tabanı 2, üç ikili basamağı ve $-1, 0, 1, 2$ üslerine sahip bir oyuncak kayan noktalı sayı sisteminin pozitif sayıları. Boşluk, bir $[2^e, 2^{e + 1})$ aralığından sonrakine geçerken iki katına çıkar. $1/2$'nin altındaki içi boş noktalar alt normal sayılardır. Oklar en yakına yuvarlamayı gösterir: $2.7$, $2.5$'e gider; iki sayıya eşit uzaklıktaki $5.5$ ise son ikili basamağı çift olan $6$'ya gider.
 :::
 
-Her sayısal yöntem böyle sayılar üzerinde çalışır, bu yüzden her sonuç yuvarlama hataları taşır. Bir yuvarlama bir sayıyı $10^{16}$'da birden az değiştirir, ama bazı hesaplamalar hataları, hiçbir doğru basamak kalmayıncaya kadar büyütür. Bu bölüm her işlemin hatası için bir model ispatlar, toplamların ve polinomların hatalarını sınırlar ve sadeleşme ile kararsız indirgeme bağıntılarının doğruluğu nasıl yok ettiğini gösterir. Sonra bir problemin koşul sayısı ve bir yöntemin geri hatası, ikisinden hangisinin suçlu olduğunu söyler.
+Her sayısal yöntem böyle sayılar üzerinde çalışır, bu yüzden her sonuç yuvarlama hataları taşır. Bir yuvarlama bir sayıyı en çok yaklaşık $10^{16}$'da bir oranında değiştirir, ama bazı hesaplamalar hataları, hiçbir doğru basamak kalmayıncaya kadar büyütür. Bu bölüm her işlemin hatası için bir model ispatlar, toplamların ve polinomların hatalarını sınırlar ve sadeleşme ile kararsız indirgeme bağıntılarının doğruluğu nasıl yok ettiğini gösterir. Sonra bir problemin koşul sayısı ve bir yöntemin geri hatası, ikisinden hangisinin suçlu olduğunu söyler.
 
 Bu cildin algoritma blokları 1'den, Go programları 0'dan başlayarak sayılır. Programlar `examples/C1/` içindedir ve her resim, sayılarını kontrol eden `figs/C1/` içindeki bir programla çizilir.
 

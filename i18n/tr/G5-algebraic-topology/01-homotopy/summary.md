@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/G5-algebraic-topology/01-homotopy/summary.md
-source_hash: "3a28b135"
+source_hash: "f8ed7111"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,16 +20,16 @@ reviewed_by: ""
 | --- | --- | --- |
 | $I$ | birim aralık $[0, 1]$ | @sec:htpy-examples |
 | $H_t$ | bir $H$ homotopisinin $x \mapsto H(x, t)$ dönüşümü | @sec:htpy-examples |
-| $f \simeq g$ | f ve g dönüşümleri homotoptur | @sec:htpy-classes |
-| $[X, Y]$ | X'ten Y'ye dönüşümlerin homotopi sınıflarının kümesi | @sec:htpy-classes |
-| $X \simeq Y$ | X ve Y uzayları aynı homotopi tipine sahiptir | @sec:htpy-equivalence |
+| $f \simeq g$ | $f$ ve $g$ dönüşümleri homotoptur | @sec:htpy-classes |
+| $[X, Y]$ | $X$'ten $Y$'ye dönüşümlerin homotopi sınıflarının kümesi | @sec:htpy-classes |
+| $X \simeq Y$ | $X$ ve $Y$ uzayları aynı homotopi tipine sahiptir | @sec:htpy-equivalence |
 | $\Theta$ | teta çizgesi | @sec:htpy-retraction |
-| $M_f$ | bir f dönüşümünün dönüşüm silindiri | @sec:htpy-cylinder |
+| $M_f$ | bir $f$ dönüşümünün dönüşüm silindiri | @sec:htpy-cylinder |
 | $[x, s]$ | $M_f$ içinde $(x, s)$'den gelen nokta | @sec:htpy-cylinder |
-| $C X$ | X üzerinde koni | @sec:htpy-cylinder |
-| $S X$ | X'in süspansiyonu | @sec:htpy-cylinder |
-| $U_x$ | sonlu bir uzayın bir x noktasını içeren en küçük açık küme | @sec:htpy-finite |
+| $C X$ | $X$ üzerinde koni | @sec:htpy-cylinder |
+| $S X$ | $X$'in süspansiyonu | @sec:htpy-cylinder |
+| $U_x$ | sonlu bir uzayın bir $x$ noktasını içeren en küçük açık küme | @sec:htpy-finite |
 | $x \le y$ | sonlu bir uzayın sıralaması: $x \in U_y$ | @sec:htpy-finite |
-| $\hat{U}_x$ | sonlu bir uzayda x'in altındaki noktalar | @sec:htpy-finite |
-| $\hat{F}_x$ | sonlu bir uzayda x'in üstündeki noktalar | @sec:htpy-finite |
-| $\mathcal{X}(K)$ | bir K simpleksel kompleksinin yüz uzayı | @sec:htpy-finite |
+| $\hat{U}_x$ | sonlu bir uzayda $x$'in altındaki noktalar | @sec:htpy-finite |
+| $\hat{F}_x$ | sonlu bir uzayda $x$'in üstündeki noktalar | @sec:htpy-finite |
+| $\mathcal{X}(K)$ | bir $K$ simpleksel kompleksinin yüz uzayı | @sec:htpy-finite |

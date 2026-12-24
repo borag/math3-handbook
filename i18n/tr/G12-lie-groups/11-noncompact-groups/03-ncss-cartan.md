@@ -1,7 +1,7 @@
 ---
 title: "Cartan ayrışımı"
 source: content/G12-lie-groups/11-noncompact-groups/03-ncss-cartan.md
-source_hash: "d57c0631"
+source_hash: "3a615432"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ $SL(2, \mathbb{R})$'de mertebesi $3$ olan bir grup için, determinantı $1$ olan
 :::
 
 ::: remark rem:ncss-stay-in-p (Fonksiyon neden $P$ üzerinde yaşar)
-Determinantı $1$ olan bütün pozitif tanımlı $m \times m$ matrislerin uzayında $\operatorname{tr}(Sp^{-1})$ fonksiyonunun minimumu $S/(\det S)^{1/m}$'dir. Bu matris $P$'nin dışında olabilir ve o zaman bize $G$ hakkında hiçbir şey söylemez.
+Determinantı $1$ olan bütün pozitif tanımlı $m \times m$ matrislerin uzayında $\operatorname{tr}(Sp^{-1})$ fonksiyonu minimumunu $S/(\det S)^{1/m}$ noktasında alır. Bu matris $P$'nin dışında olabilir ve o zaman bize $G$ hakkında hiçbir şey söylemez.
 :::
 
 ::: check chk:ncss-cartan

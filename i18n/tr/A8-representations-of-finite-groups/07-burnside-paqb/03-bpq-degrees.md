@@ -1,7 +1,7 @@
 ---
 title: "Dereceler mertebeyi böler"
 source: content/A8-representations-of-finite-groups/07-burnside-paqb/03-bpq-degrees.md
-source_hash: "40a88fc8"
+source_hash: "9d8fad2d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ $S_4$'ün dereceleri $1, 1, 2, 3, 3$'tür ve her biri $24$'ü böler. $A_5$'in d
 $\chi \in \operatorname{Irr}(G)$ olsun ve $C$, sınıf toplamı $z_C$ olan bir sınıf olsun (@prop:chor-class-sums). @def:chor-central-character gereğince $z_C$, $\chi$'nin temsili üzerinde $\omega_\chi(z_C)$ skaleri olarak etki eder. Bu skaleri $\omega_\chi(C)$ ile gösteririz. $g \in C$ için
 $$ \omega_\chi(C) = \frac{|C|\,\chi(g)}{\chi(1)} . $$
 
-::: proposition prop:bpq-central-integral (Merkezî karakterlerin değerleri cebirsel tam sayılardır)
+::: proposition prop:bpq-central-integral (Merkezî karakterlerin değerleri cebirsel tam sayılardır) {lean="none: the proof needs the central character of an irreducible representation on the class sums of the group algebra, which is long and left to a later pass"}
 $\chi \in \operatorname{Irr}(G)$ olsun. $G$'nin her $C$ sınıfı için $\omega_\chi(C)$ bir cebirsel tam sayıdır.
 :::
 
@@ -31,7 +31,7 @@ Solda: $S_4$'ün tablosu; sütunların üstünde $1, 6, 3, 8, 6$ sınıf büyük
 
 ## Teorem
 
-::: theorem thm:bpq-degree-divides (Dereceler mertebeyi böler)
+::: theorem thm:bpq-degree-divides (Dereceler mertebeyi böler) {lean="none: the proof needs the central character of an irreducible representation on the class sums of the group algebra, which is long and left to a later pass"}
 Her $\chi \in \operatorname{Irr}(G)$ için $\chi(1)$ derecesi $|G|$'yi böler.
 :::
 
@@ -45,7 +45,7 @@ Her $\omega_\chi(C_k)$, @prop:bpq-central-integral gereğince bir cebirsel tam s
 
 Bölüm 4'ün @alg:ctab-check kontrolü, kurduğu her tablo için bu bölünebilmeyi test eder. Daha keskin bir sınır, $|G|$'nin yerine merkezin indeksini koyar.
 
-::: corollary cor:bpq-center-degree (Dereceler merkezin indeksini böler)
+::: corollary cor:bpq-center-degree (Dereceler merkezin indeksini böler) {lean="none: the proof needs the central character of an irreducible representation on the class sums of the group algebra, which is long and left to a later pass"}
 Her $\chi \in \operatorname{Irr}(G)$ için $\chi(1)$ derecesi $[G : Z(G)]$'yi böler.
 :::
 

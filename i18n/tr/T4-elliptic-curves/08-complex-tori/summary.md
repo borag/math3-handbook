@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/T4-elliptic-curves/08-complex-tori/summary.md
-source_hash: "721d6487"
+source_hash: "808b7a77"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,6 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\omega$ | bir Weierstrass denkleminin dx/(2y + a_1 x + a_3) değişmez diferansiyeli | @sec:ctor-periods |
-| $\Lambda_E$ | C üzerindeki bir E eliptik eğrisinin periyot kafesi, değişmez diferansiyelin kapalı ilmekler üzerindeki integralleri | @sec:ctor-periods |
-| $\Omega_E$ | R üzerindeki bir E eliptik eğrisinin gerçek periyodu, E(R) üzerinde \|omega\| integrali | @sec:ctor-periods |
+| $\omega$ | bir Weierstrass denkleminin $dx/(2y + a_1 x + a_3)$ değişmez diferansiyeli | @sec:ctor-periods |
+| $\Lambda_E$ | $\mathbb{C}$ üzerindeki bir $E$ eliptik eğrisinin periyot kafesi, değişmez diferansiyelin kapalı ilmekler üzerindeki integralleri | @sec:ctor-periods |
+| $\Omega_E$ | $\mathbb{R}$ üzerindeki bir $E$ eliptik eğrisinin gerçek periyodu, $E(\mathbb{R})$ üzerinde $\lvert \omega \rvert$ integrali | @sec:ctor-periods |

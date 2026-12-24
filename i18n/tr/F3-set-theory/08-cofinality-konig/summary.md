@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/F3-set-theory/08-cofinality-konig/summary.md
-source_hash: "78fc0b13"
+source_hash: "20e142d9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,6 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\operatorname{cf} \alpha$ | alfanın kofinalitesi | @sec:cof-cofinality |
+| $\operatorname{cf} \alpha$ | $\alpha$'nın kofinalitesi | @sec:cof-cofinality |
 | $\mathsf{CH}$ | süreklilik hipotezi | @sec:cof-continuum |
 | $\mathsf{GCH}$ | genelleştirilmiş süreklilik hipotezi | @sec:cof-continuum |

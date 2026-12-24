@@ -1,7 +1,7 @@
 ---
 title: "Gauss normu"
 source: content/T5-local-fields/01-absolute-values/07-labs-gauss-norm.md
-source_hash: "28a450bb"
+source_hash: "24143c49"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

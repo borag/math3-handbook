@@ -1,7 +1,7 @@
 ---
 title: Sekuentler
 source: content/F7-type-theory/04-cut-elimination/01-cutel-sequents.md
-source_hash: "00cf3587"
+source_hash: "8906e8e0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Paketin `Id` fonksiyonu bu türetimi kurar.
 
 `examples/F7/seq` paketi, `examples/F7/cuho` içindeki formülleri kullanır. Bir `Sequent` çoklu küme olarak ele aldığı bir `Gamma` dilimine ve bir `C` formülüne sahiptir. Bir `Deriv` ise son sekuentine, son kuralının adına, esas formüle (@sec:cutel-structural içindeki kesme için kesme formülü) ve öncüllerinin türetimlerine sahiptir.
 
-::: algorithm alg:cutel-lj (LJ'de bir türetimi denetleme)
+::: algorithm alg:cutel-lj (LJ'de bir türetimi denetleme) {lean="none: Lean checks derivations by their types, so a checker for raw derivation trees is not written"}
 Girdi: bir $d$ türetimi. Çıktı: $d$'nin her adımı LJ'nin bir kuralının örneğiyse hiçbir şey, değilse nedeniyle birlikte örnek olmayan bir adım. Bir kuralın öncülleri kuraldan önce denetlenir, bu yüzden bildirilen adımın üstündeki adımlar doğrudur.
 
 1. $d$'nin öncüllerinin türetimlerini denetleyin. Biri başarısız olursa onun başarısızlığını döndürün.

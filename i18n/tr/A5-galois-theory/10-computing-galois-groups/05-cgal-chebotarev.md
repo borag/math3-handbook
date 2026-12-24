@@ -1,14 +1,14 @@
 ---
 title: Asalları saymak
 source: content/A5-galois-theory/10-computing-galois-groups/05-cgal-chebotarev.md
-source_hash: "8d5ed23a"
+source_hash: "e8030d64"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Dedekind teoremi, hangi devir tiplerinin örüntü olarak ortaya çıkabileceğini söyler. Sıradaki teorem olan **Chebotarev yoğunluk teoremi** (Chebotarev's density theorem) ise her birinin ne sıklıkla ortaya çıktığını söyler. Bir $S$ asallar kümesinin *yoğunluğu*, $p \leq X$ asallarından $S$ içinde olanların oranının $X \to \infty$ iken limitidir (bu limit varsa).
 
-::: theorem thm:cgal-chebotarev (Chebotarev yoğunluk teoremi)
+::: theorem thm:cgal-chebotarev (Chebotarev yoğunluk teoremi) {lean="none: Chebotarev's density theorem is not in Mathlib, and its proof is beyond this volume"}
 $f \in \mathbb{Z}[x]$, $\mathbb{Q}$ üzerindeki grubu $G$ olan monik ve ayrılabilir bir polinom olsun ve $C$, $G$'nin bir eşlenik sınıfı olsun. O zaman Frobenius sınıfı $C$ olan ve $p \nmid \Delta(f)$ koşulunu sağlayan asalların yoğunluğu $\lvert C\rvert / \lvert G\rvert$'dir.
 :::
 
@@ -16,7 +16,7 @@ Teoremi ispatlamıyoruz. İspatı, sayı cisimlerinin zeta fonksiyonları ve $L$
 
 Bir örüntü, Frobenius sınıfının yalnızca devir tipini görür ve bir devir tipi, $G$'nin birkaç sınıfını içerebilir. Bu sınıflar üzerinden toplamak daha kaba bir biçim verir. Bu biçim, Frobenius'un 1896'da ispatladığı teoremden zaten çıkar [@frobenius1896].
 
-::: corollary cor:cgal-frobenius-density (Bir örüntünün yoğunluğu)
+::: corollary cor:cgal-frobenius-density (Bir örüntünün yoğunluğu) {lean="none: the statement rests on Chebotarev's density theorem, which is not in Mathlib"}
 @thm:cgal-chebotarev ile verilen durumda $\lambda$ bir devir tipi olsun. $p \nmid \Delta(f)$ koşulunu sağlayan ve örüntüsü $\lambda$ olan asalların yoğunluğu, $G$'nin elemanları içinde devir tipi $\lambda$ olanların oranına eşittir. Özellikle, $G$'de ortaya çıkan her devir tipi, sonsuz sayıda asal için bir örüntü olarak ortaya çıkar ve $f$, yoğunluğu $1/\lvert G\rvert$ olan bir asallar kümesinin her $p$ elemanı için $p$ modülünde doğrusal çarpanlara parçalanır.
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: "İndirgenemez karakterler bir tabandır"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/05-chor-basis.md
-source_hash: "d6f4ec3c"
+source_hash: "0d3ad8d6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 İndirgenemez karakterler $\mathcal{C}(G)$ içinde ortonormaldir; bu yüzden doğrusal bağımsızdırlar ve sayıları en çok $r$'dir; burada $r$ sınıf sayısıdır. $S_3$ ve $S_4$ için tam olarak $3$ ve $5$ tane bulduk. Bu kısım, bunun her zaman böyle olduğunu gösterir.
 
-::: theorem thm:chor-basis (İndirgenemez karakterler bir tabandır)
+::: theorem thm:chor-basis (İndirgenemez karakterler bir tabandır) {lean="none: the proof needs that the irreducible characters form a basis of the class functions, which Mathlib does not have, and is left to a later pass"}
 $G$'nin indirgenemez karakterleri $\mathcal{C}(G)$'nin bir ortonormal tabanını oluşturur.
 :::
 
@@ -22,7 +22,7 @@ A6'yı gerektiren tek adım bu sayımdır. @exr:chor-basis-fourier teoremi, $\ma
 $S_3$'ün sınıf fonksiyonları, her $C$ sınıfı üzerindeki değer $\sqrt{|C|/6}$ ile ölçeklenmiş olarak, $\mathbb{R}^3$'ün vektörleri biçiminde. Üç indirgenemez karakter $(0.408, 0.707, 0.577)$, $(0.408, -0.707, 0.577)$ ve $(0.816, 0, -0.577)$ olur. Bunlar üç ortonormal vektördür, dolayısıyla bir tabandır.
 :::
 
-::: corollary cor:chor-sum-squares (İndirgenemez karakterleri sayma)
+::: corollary cor:chor-sum-squares (İndirgenemez karakterleri sayma) {lean="none: the proof needs that the irreducible characters form a basis of the class functions, which Mathlib does not have, and is left to a later pass"}
 $G$'nin indirgenemez karakterlerinin sayısı, $G$'nin eşlenik sınıflarının sayısıdır ve $|G| = \sum_{\chi \in \operatorname{Irr}(G)}\chi(1)^2$ olur.
 :::
 
@@ -40,7 +40,7 @@ $S_4$'ün indirgenemez karakterlerinin dereceleri, kenarları $1, 1, 2, 3$ ve $3
 
 $f: G \to \mathbb{C}$, yalnızca bir sınıf fonksiyonu değil, herhangi bir fonksiyon olsun. Bir $\rho$ temsili için $\hat{f}(\rho) = \sum_{g}f(g)\rho(g)$ koyun; bu, $\rho$'nun boyutunda bir matristir. İndirgenemez temsillerin her denklik sınıfından bir $\rho$ seçin; derecesi $d_\rho$ olsun. $G = C_n$ için bütün $\rho$'ların derecesi $1$'dir ve $\hat f$, [[discrete-fourier-transform|ayrık Fourier dönüşümüdür]].
 
-::: theorem thm:chor-fourier-inversion (Fourier ters çevirmesi ve Plancherel)
+::: theorem thm:chor-fourier-inversion (Fourier ters çevirmesi ve Plancherel) {lean="none: the proof needs that the irreducible characters form a basis of the class functions, which Mathlib does not have, and is left to a later pass"}
 $f, h: G \to \mathbb{C}$ olsun ve $h^{*}(g) = \overline{h(g^{-1})}$ koyalım. O zaman
 $$ f(g) = \frac{1}{|G|}\sum_{\rho}d_\rho\operatorname{tr}\bigl(\rho(g^{-1})\hat{f}(\rho)\bigr), $$
 $$ \sum_{g \in G}f(g)\overline{h(g)} = \frac{1}{|G|}\sum_{\rho}d_\rho\operatorname{tr}\bigl(\hat{f}(\rho)\widehat{h^{*}}(\rho)\bigr), $$

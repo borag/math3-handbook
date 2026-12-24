@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/G1-topology/04-connected-spaces/summary.md
-source_hash: "bc0337c7"
+source_hash: "59be003c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 - Bileşenler, en büyük bağlantılı kümelerdir (@def:tcon-component). Bileşenler kapalıdır ve uzayı bölüntüler (@prop:tcon-components-partition). Yarı bileşenler, açık-kapalı kümelerin kesişimleridir (@def:tcon-quasi-component). Her bileşen bir yarı bileşenin içinde yer alır ve bazen bu, bir öz alt küme olur (@prop:tcon-quasi).
 - Yol bağlantılı bir uzay bağlantılıdır (@def:tcon-path-connected, @thm:tcon-paths). Yol bileşenleri, “$x$ ile $y$'yi bir yol birleştirir” bağıntısının sınıflarıdır (@def:tcon-path-component). Tarak uzayı yol bağlantılıdır, delinmiş tarak uzayı ise bağlantılıdır ama yol bağlantılı değildir (@prop:tcon-comb).
 - Yerel bağlantılılık ve yerel yol bağlantılılık, her noktanın çevresinde küçük bağlantılı açık kümeler ister (@def:tcon-locally-connected, @def:tcon-locally-path-connected). Böyle bir uzayda açık kümelerin bileşenleri açıktır. Yerel yol bağlantılı bir uzayda ise bu bileşenler yol bileşenleriyle aynıdır (@thm:tcon-open-path-connected).
-- Kesim noktaları ve noktalar çıkarıldıktan sonra kalan bileşenler, uzayları birbirinden ayırır. $\mathbb{R}$'nin hiçbir açık kümesi, $n \ge 2$ olmak üzere $\mathbb{R}^n$'nin bir açık kümesine homeomorf değildir (@prop:tcon-r-r2).
+- Kesim noktaları ve noktalar çıkarıldıktan sonra kalan bileşenler, uzayları birbirinden ayırır. $\mathbb{R}$'nin boş olmayan hiçbir açık kümesi, $n \ge 2$ olmak üzere $\mathbb{R}^n$'nin bir açık kümesine homeomorf değildir (@prop:tcon-r-r2).
 
 ## Semboller
 

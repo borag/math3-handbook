@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G8-riemannian-geometry/02-levi-civita-connection/solutions.md
-source_hash: "1aae0687"
+source_hash: "c9b735cb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Hamilton ilkesi"
 source: content/C8-classical-mechanics/03-variational-principles/04-varp-hamilton.md
-source_hash: "5fda990b"
+source_hash: "d65566ae"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Bu sayıya eğrinin etkisi denir. $\gamma$'nın uçları sabit bir varyasyonu, $
 
 Doğal bir sistem için $L = T - U$'dur. Etki, toplam enerjinin değil, kinetik enerji eksi potansiyel enerjinin integralidir. Uçlar ile $a$, $b$ anları sabit kalır ve oynatılan eğrilerin enerjisi $\gamma$'nınki olmak zorunda değildir.
 
-::: theorem thm:varp-hamilton-principle (Hamilton ilkesi)
+::: theorem thm:varp-hamilton-principle (Hamilton ilkesi) {lean="none: the proof joins variations in several charts along one curve on a manifold, which is not done in Lean"}
 Pürüzsüz bir $\gamma \colon [a, b] \to Q$ eğrisi, ancak ve ancak etki için durağansa $(Q, L)$'nin bir hareketidir.
 :::
 

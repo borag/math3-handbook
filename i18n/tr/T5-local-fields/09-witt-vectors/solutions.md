@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/T5-local-fields/09-witt-vectors/solutions.md
-source_hash: "e39e46f1"
+source_hash: "1c57c9b3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -145,7 +145,7 @@ $F^n(x')F^m(y')$'nün ilk bileşeni $x_0'^{p^n}y_0'^{p^m} \neq 0$'dır ve $V$ bi
 ::: solution exr:lwit-fixed-vectors
 $k = \bar{\mathbb{F}}_p$ ve $\bar M = M/pM$ olsun. $\Phi$ dönüşümü, $\bar M$'nin $\Phi(cm) = c^p\Phi(m)$ olan birebir örten ve toplamsal bir dönüşümünü verir.
 
-1. $\bar M$'de $m \neq 0$ olsun. $\Phi(m) = cm$ ise $c \neq 0$'dır ve $u^{p - 1} = c^{-1}$ için $um$ sabittir. Aksi hâlde $m, \Phi(m)$ bir tabandır ve $\Phi^2(m) = \alpha m + \beta\Phi(m)$'dir. Burada $\alpha \neq 0$'dır: aksi hâlde $\Phi(\Phi(m)) = \Phi(\beta^{1/p}m)$ ve $\Phi(m) = \beta^{1/p}m$ olurdu. $um + v\Phi(m)$ vektörü ancak ve ancak $u = \alpha v^p$ ve $v = u^p + \beta v^p$ ise, yani $\alpha^pv^{p^2} + \beta v^p - v = 0$ ise sabittir. Bu polinomun türevi $-1$'dir, dolayısıyla $p^2$ farklı kökü vardır ve bunlardan biri $0$ değildir. Demek ki sabit bir $e_1 \neq 0$ vektörü vardır. Aynı biçimde $\bar M/ke_1$'in sıfırdan farklı bir sabit vektörü vardır. $e_2$ bir yükseltme olsun. O zaman $\Phi(e_2) = e_2 + ce_1$'dir ve $u^p - u = -c$ ile $e_2 + ue_1$ sabittir.
+1. $\bar M$'de $m \neq 0$ olsun. $\Phi(m) = cm$ ise $c \neq 0$'dır ve $u^{p - 1} = c^{-1}$ için $um$ sabittir. Aksi hâlde $m, \Phi(m)$ bir tabandır ve $\Phi^2(m) = \alpha m + \beta\Phi(m)$'dir. Burada $\alpha \neq 0$'dır: aksi hâlde $\Phi(\Phi(m)) = \Phi(\beta^{1/p}m)$ ve $\Phi(m) = \beta^{1/p}m$ olurdu. $um + v\Phi(m)$ vektörü ancak ve ancak $u = \alpha v^p$ ve $v = u^p + \beta v^p$ ise, yani $\alpha^pv^{p^2} + \beta v^p - v = 0$ ise sabittir. Bu polinomun türevi $-1$'dir, dolayısıyla $p^2$ farklı kökü vardır ve bunlardan en az biri $0$ değildir. Demek ki sabit bir $e_1 \neq 0$ vektörü vardır. Aynı biçimde $\bar M/ke_1$'in sıfırdan farklı bir sabit vektörü vardır. $e_2$ bir yükseltme olsun. O zaman $\Phi(e_2) = e_2 + ce_1$'dir ve $u^p - u = -c$ ile $e_2 + ue_1$ sabittir.
 2. $e_1, e_2 \in M$ yükseltmeleri $M$'nin bir tabanıdır, çünkü verilen bir tabana geçişin determinantı $p$ modülünde bir birimdir. $r \geq 1$ ile $\Phi(e_i) = e_i + p^r\delta_i$ olduğunu varsayın. $e_i' = e_i + p^r\eta_i$ için $\Phi(e_i') - e_i' = p^r(\delta_i + \Phi(\eta_i) - \eta_i)$'dir. $\bar M$'nin sabit vektörlerden oluşan tabanında $\Phi - 1$ dönüşümü iki koordinatta da $u \mapsto u^p - u$'dur, dolayısıyla örtendir. $\eta_i$'yi, parantez $pM$'de olacak biçimde seçiyoruz. $r \to \infty$ için limit, sabit vektörlerden oluşan bir tabandır.
 3. Sabit vektörlerden oluşan bir taban için $\Phi(x_1e_1 + x_2e_2) = F(x_1)e_1 + F(x_2)e_2$'dir. @exr:lwit-f-minus-one gereğince vektör ancak ve ancak $x_1, x_2 \in \mathbb{Z}_p$ ise sabittir.
 :::

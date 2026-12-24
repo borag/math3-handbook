@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D2-combinatorics/06-transfer-matrix/summary.md
-source_hash: "cc78a0fe"
+source_hash: "e0b3a1bb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,4 +21,4 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $c_{w}(x)$ | bir w kelimesinin korelasyon polinomu c_w(x): w'nin kendisiyle uyuştuğu i kaydırmaları üzerinden x^i terimlerinin toplamı | @sec:tfm-automata |
+| $c_{w}(x)$ | bir $w$ kelimesinin korelasyon polinomu $c_w(x)$: $w$'nin kendisiyle uyuştuğu $i$ kaydırmaları üzerinden $x^i$ terimlerinin toplamı | @sec:tfm-automata |

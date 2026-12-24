@@ -1,7 +1,7 @@
 ---
 title: "Serbest hareket ve jeodezikler"
 source: content/C8-classical-mechanics/03-variational-principles/06-varp-geodesics.md
-source_hash: "1dad80fd"
+source_hash: "30620c3c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ (q^k)'' + \sum_{i,j} \Gamma^k_{ij}\,(q^i)'(q^j)' = 0 , \qquad \Gamma^k_{ij} =
 
 @eq:tlie-length ile verilen $L_g(\gamma) = \int \lvert\gamma'\rvert_g \, dt$ uzunluğunun Lagranjiyeni $\lvert v \rvert_g$'dir ve $v \ne 0$ olan yerde pürüzsüzdür. Demek ki regüler bir eğrinin, @def:varp-action tanımındaki varyasyonlarla, uzunluk için durağan olup olmadığını sorabiliriz. Uzunluk parametreye bağlı değildir, etki ise bağlıdır.
 
-::: proposition prop:varp-free-motion (Serbest hareket jeodezik harekettir)
+::: proposition prop:varp-free-motion (Serbest hareket jeodezik harekettir) {lean="none: Mathlib has no geodesics of a Riemannian metric"}
 $\gamma \colon [a, b] \to Q$ pürüzsüz olsun.
 
 1. $\gamma$ bir serbest hareketse $\lvert\gamma'\rvert_g$ hızı sabittir.
@@ -55,7 +55,7 @@ $$ g_E = 2(E - U)\,g . $$ {#eq:varp-jacobi-metric}
 ::: lean def:varp-jacobi-metric
 :::
 
-::: theorem thm:varp-jacobi-metric (Enerjisi aynı olan hareketler jeodeziktir)
+::: theorem thm:varp-jacobi-metric (Enerjisi aynı olan hareketler jeodeziktir) {lean="none: Mathlib has no geodesics of a Riemannian metric"}
 $\gamma \colon [a, b] \to Q_E$, bütün $t$'ler için $\frac12\lvert\gamma'(t)\rvert_g^2 + U(\gamma(t)) = E$ olan pürüzsüz bir eğri olsun. O zaman $\gamma$, ancak ve ancak $g_E$ Jacobi metriğinin uzunluğu için durağansa doğal sistemin bir hareketidir.
 :::
 

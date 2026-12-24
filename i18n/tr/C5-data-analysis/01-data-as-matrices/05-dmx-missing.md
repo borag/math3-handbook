@@ -1,7 +1,7 @@
 ---
 title: "Eksik değerler"
 source: content/C5-data-analysis/01-data-as-matrices/05-dmx-missing.md
-source_hash: "094caea4"
+source_hash: "67ddf9af"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,8 @@ Beygir gücü eksik olan 6 otomobil rastgele bir örneklem değildir. Ortalama a
 
 ::: proposition prop:dmx-mean-imputation (Ortalama atama varyansı küçültür)
 $x_1, \ldots, x_m$, bir sütunun gözlenen değerleri olsun; ortalamaları $\bar{x}_m$, örneklem varyansları $s_m^2$ olsun. Öteki $n - m$ eleman eksik olsun ve $2 \le m < n$ olsun. Her eksik elemanı $\bar{x}_m$ ile doldurun. Doldurulmuş sütunun ortalaması $\bar{x}_m$, örneklem varyansı ise şudur:
-$$ s_n^2 = \frac{m - 1}{n - 1} \, s_m^2 < s_m^2 . $$
+$$ s_n^2 = \frac{m - 1}{n - 1} \, s_m^2 . $$
+$s_m^2 > 0$ ise $s_n^2 < s_m^2$ olur.
 :::
 
 ::: proof

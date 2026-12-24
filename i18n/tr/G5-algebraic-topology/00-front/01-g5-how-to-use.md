@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/G5-algebraic-topology/00-front/01-g5-how-to-use.md
-source_hash: "7222ad27"
+source_hash: "4e62fbf5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

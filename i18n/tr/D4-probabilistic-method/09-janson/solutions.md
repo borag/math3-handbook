@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/D4-probabilistic-method/09-janson/solutions.md
-source_hash: "de279cd6"
+source_hash: "dcc692f6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:jsn-clique
-1. Genişletilmiş biçimi, yani $e^{-\mu^2/(2\Delta)}$'yı; çünkü bu, $\Delta \ge \mu$ olduğunda $e^{-\mu + \Delta/2}$'den küçüktür.
+1. Genişletilmiş biçimi, yani $e^{-\mu^2/(2\Delta)}$'yı; çünkü bu, $\Delta \ge \mu$ olduğunda en çok $e^{-\mu + \Delta/2}$ kadardır.
 2. Tümleyen bir ikiliyi ancak ve ancak $G(n, 1/2)$ içermiyorsa içerir. Dolayısıyla her ikiliyi $1/2$ olasılıkla, bağımsız olarak içerir ve bu, $G(n, 1/2)$'nin dağılımıdır.
 3. @eq:smm-clique-ratio gereğince $f$ beklenen değeri, $k_0$'dan aşağı doğru her adımda $n/(32 \log_2 n)$'den büyük bir çarpanla büyür. Dolayısıyla $\mu = f(k_0 - 3)$, $n^3/(32 \log_2 n)^3$'ten büyüktür, $f(k_0)$ ise $1$'e yakın olabilir. Hem $\mu$ hem $\mu^2/\Delta$ üsse girer.
 :::
@@ -61,7 +61,7 @@ $\mu = 1140 \cdot 0.001 = 1.14$ ve $\Delta = 3 \cdot 17 \cdot 0.01 \cdot 1.14 = 
 :::
 
 ::: solution exr:jsn-k0-1000
-$f(15) \approx 16.96$ ve $f(16) \approx 0.0319$'dur, dolayısıyla Bölüm 3'teki gibi $k_0 = 15$'tir. Burada $2 \log_2 1000 + 1 \approx 20.93$ ve $20.93^8 \approx 3.68 \cdot 10^{10}$'dur, dolayısıyla üs $10^6 / (2.21 \cdot 10^{11}) \approx 4.5 \cdot 10^{-6}$'dır. Sınır yaklaşık $0.999995$'tir ve $n = 1000$'de hiçbir şey söylemez. Teorem, büyük $n$ için bir ifadedir. @fig:jsn-tail içindeki kesin toplamlar bu büyüklüklerde çok daha iyi sınırlar verir.
+$f(15) \approx 16.96$ ve $f(16) \approx 0.0319$'dur, dolayısıyla Bölüm 3'teki gibi $k_0 = 15$'tir. Burada $2 \log_2 1000 + 1 \approx 20.93$ ve $20.93^8 \approx 3.68 \cdot 10^{10}$'dur, dolayısıyla üs $-10^6 / (2.21 \cdot 10^{11}) \approx -4.5 \cdot 10^{-6}$'dır. Sınır yaklaşık $0.999995$'tir ve $n = 1000$'de hiçbir şey söylemez. Teorem, büyük $n$ için bir ifadedir. @fig:jsn-tail içindeki kesin toplamlar bu büyüklüklerde çok daha iyi sınırlar verir.
 :::
 
 ::: solution exr:jsn-k4-pairs

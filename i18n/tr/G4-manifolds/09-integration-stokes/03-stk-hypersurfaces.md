@@ -1,7 +1,7 @@
 ---
 title: Yönlendirilebilir hiperyüzeyler
 source: content/G4-manifolds/09-integration-stokes/03-stk-hypersurfaces.md
-source_hash: "d2914c7a"
+source_hash: "cbe748e0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $\mathbb{R}^3$ içindeki küre ve simidin bir dış birim normali vardır ve uza
 
 $\mathbb{R}^n$ içindeki bir hiperyüzey, boyutu $n - 1$ olan gömülü bir $M$ altmanifoldudur (@def:sie-embedded-submanifold). Her $p \in M$ noktasında normal doğrunun $(T_pM)^\perp$ iki birim vektörü vardır. $T_pM$'ye normal bir $\nu$ birim vektörü $T_pM$'yi yönlendirir: $(\nu, v_1, \dots, v_{n-1})$, $\mathbb{R}^n$'nin pozitif bir tabanı ise $(v_1, \dots, v_{n-1})$ tabanı pozitiftir. İki birim normal, $T_pM$'nin iki yönlendirmesini verir.
 
-::: proposition prop:stk-level-set-orientable (Normal alanlar ve seviye kümeleri)
+::: proposition prop:stk-level-set-orientable (Normal alanlar ve seviye kümeleri) {lean="none: this library has orientations and volume forms, but not this result"}
 1. Sürekli bir $N$ birim normal alanı olan bir $M \subseteq \mathbb{R}^n$ hiperyüzeyi yönlendirilebilirdir. $N$ pürüzsüz ise $\mu = (i_N \, dx^1 \wedge \dots \wedge dx^n)|_M$ pozitif bir hacim formudur.
 2. $c$, $U \subseteq \mathbb{R}^n$ açık kümesi üzerinde pürüzsüz bir $f \colon U \to \mathbb{R}$ fonksiyonunun regüler değeri ise $f^{-1}(c)$ seviye kümesi yönlendirilebilirdir ve normali $N = \nabla f / |\nabla f|$'dir.
 :::
@@ -34,7 +34,7 @@ $W(x)$ değeri, @def:pou-mod2-degree içindeki mod $2$ derecedir. $M$ kompakt ve
 Mod $2$ sayım. (a) $\mathbb{R}^3$ içinde fasulye biçiminde kompakt bir yüzey, içinde bir $x$ noktası ve $x$'ten çıkan, yüzeyi üç kez kesen bir ışın; yani $W(x) = 1$. (b) Bir düzlem kesiti: dıştaki bir noktadan çıkan ışın eğriyi iki kez, içteki bir noktadan çıkan ışın bir ya da üç kez keser.
 :::
 
-::: lemma lem:stk-crossing (Sayım $M$'yi geçerken değişir)
+::: lemma lem:stk-crossing (Sayım $M$'yi geçerken değişir) {lean="none: the proof is long and is left to a later pass"}
 $M \subseteq \mathbb{R}^n$ kompakt bir hiperyüzey olsun, $n \ge 2$.
 
 1. $W$, $\mathbb{R}^n \setminus M$'nin her bileşeni üzerinde sabittir ve $|x|$ büyükken $W(x) = 0$'dır.
@@ -54,7 +54,7 @@ Bir $p \in M$ noktasının yakınında, $p = 0$ ve $T_pM = \mathbb{R}^{n-1} \tim
 
 ## Kompakt hiperyüzeyler yönlendirilebilirdir
 
-::: theorem thm:stk-compact-hypersurface (Kompakt hiperyüzeyler yönlendirilebilirdir)
+::: theorem thm:stk-compact-hypersurface (Kompakt hiperyüzeyler yönlendirilebilirdir) {lean="none: the proof is long and is left to a later pass"}
 $\mathbb{R}^n$ içindeki sınırı olmayan her kompakt $M$ hiperyüzeyi yönlendirilebilirdir.
 :::
 
@@ -70,7 +70,7 @@ Her bileşeni yönlendirmek yeterlidir; öyleyse $M$ bağlantılı olsun ve yön
 
 $W$ sayımı ayrıca $M$'nin içini dışından ayırır. Bu, **Jordan-Brouwer ayırma teoremi**dir (Jordan-Brouwer separation theorem).
 
-::: theorem thm:stk-jordan-brouwer (Jordan-Brouwer ayırma teoremi)
+::: theorem thm:stk-jordan-brouwer (Jordan-Brouwer ayırma teoremi) {lean="none: Mathlib has no Jordan-Brouwer separation theorem"}
 $M$, $\mathbb{R}^n$ içinde sınırı olmayan, kompakt ve bağlantılı bir hiperyüzey olsun, $n \ge 2$. O zaman $\mathbb{R}^n \setminus M$'nin tam iki bileşeni vardır: $W = 1$ olan sınırlı bileşen, yani iç, ve $W = 0$ olan sınırsız bileşen, yani dış. $M$ kümesi her ikisinin de sınırıdır.
 :::
 

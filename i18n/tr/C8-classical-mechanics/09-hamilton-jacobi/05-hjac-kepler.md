@@ -1,7 +1,7 @@
 ---
 title: "Yeniden Kepler problemi"
 source: content/C8-classical-mechanics/09-hamilton-jacobi/05-hjac-kepler.md
-source_hash: "a5b71f75"
+source_hash: "b580c4a0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Demek ki yörünge, $0 < e < 1$ olan bir elipstir ve düzlemi $x_3 = 0$ düzlemi
 Çıkış düğümünde $\vartheta$ azalır, dolayısıyla orada $p_\vartheta < 0$'dır. $r_{\min}$ alt dönüş noktası olsun ve
 $$ S = M_3\varphi + \int_\vartheta^{\pi/2}\sqrt{M^2 - \frac{M_3^2}{\sin^2s}}\,ds + \int_{r_{\min}}^r\sqrt{2mE + \frac{2mk}s - \frac{M^2}{s^2}}\,ds . $$ {#eq:hjac-kepler-s}
 
-::: proposition prop:hjac-kepler (Kepler probleminin tam integrali)
+::: proposition prop:hjac-kepler (Kepler probleminin tam integrali) {lean="none: the integrals from the turning points are in Lean, but the angles of the orbit in space are not worked out there"}
 @eq:hjac-kepler-domain, $p_r > 0$ ve $p_\vartheta < 0$ koşullarının geçerli olduğu küme üzerinde $S$ fonksiyonu, $(E, M, M_3)$ parametreleriyle bir tam integraldir. $u$ eksantrik anomali olsun ve $f$, en yakın noktadan cisme, merkezde ölçülen açı olsun. $\psi$, çıkış düğümünden cisme olan açı ve $h$, $x_1$ ekseninden düğüme olan açı olsun. O zaman
 $$ \frac{\partial S}{\partial E} = \frac T{2\pi}(u - e\sin u) , \qquad \frac{\partial S}{\partial M} = \psi - f , \qquad \frac{\partial S}{\partial M_3} = h . $$ {#eq:hjac-kepler-derivatives}
 :::
@@ -44,7 +44,7 @@ $$ \int\frac{m\,dr}{w_r} = \sqrt{\frac{ma^3}k}\,(u - e\sin u) , \qquad \int\frac
 
 $E$'ye göre türev her periyotta $T$ kadar büyür. $E$'den daha iyi bir parametre onu, $2\pi$ kadar büyüyen bir açıya dönüştürür.
 
-::: definition def:hjac-delaunay (Delaunay değişkenleri)
+::: definition def:hjac-delaunay (Delaunay değişkenleri) {lean="none: it needs the angles of the orbit in space from the complete integral of the Kepler problem, which is not in Lean"}
 $\mathcal{D}$, Kepler probleminin $0 < e < 1$ ve $\lvert M_3 \rvert < M$ olan $(\mathbf{x}, \mathbf{p})$ durumlarının kümesi olsun. $\mathcal{D}$'deki bir durumun **Delaunay değişkenleri** (Delaunay variables) şu üç momentum
 $$ \Lambda = \sqrt{mka} , \qquad M = \lvert\mathbf{M}\rvert , \qquad M_3 , $$ {#eq:hjac-delaunay}
 ve $2\pi$ modülünde üç açıdır. Ortalama anomali $\ell = 2\pi(t - t_0)/T$'dir; burada $t_0$, en yakın noktada olunan bir andır. $g$ açısı yörünge düzleminde çıkış düğümünden en yakın noktaya, $h$ ise $x_1$ ekseninden çıkış düğümüne gider.
@@ -52,7 +52,7 @@ ve $2\pi$ modülünde üç açıdır. Ortalama anomali $\ell = 2\pi(t - t_0)/T$'
 
 Astronomide momentumlar $L$, $G$ ve $H$ ile yazılır. Burada $L$ Lagranjiyen, $H$ ise Hamilton fonksiyonudur, bu yüzden başka harfler kullanıyoruz.
 
-::: proposition prop:hjac-delaunay (Delaunay dönüşümü kanoniktir)
+::: proposition prop:hjac-delaunay (Delaunay dönüşümü kanoniktir) {lean="none: it needs the complete integral of the Kepler problem, which is not in Lean"}
 $(\mathbf{x}, \mathbf{p}) \mapsto (\ell, g, h, \Lambda, M, M_3)$ dönüşümü, $d\ell \wedge d\Lambda + dg \wedge dM + dh \wedge dM_3$ formuyla, $\mathcal{D}$'den $(\mathbb{R}/2\pi\mathbb{Z})^3 \times \{0 < M < \Lambda, \lvert M_3 \rvert < M\}$ üzerine bir kanonik difeomorfizmadır. Bu değişkenlerde
 $$ H = -\frac{mk^2}{2\Lambda^2} , \qquad \ell' = \frac{mk^2}{\Lambda^3} = \frac{2\pi}T , $$ {#eq:hjac-delaunay-h}
 ve öteki beş değişken sabittir.

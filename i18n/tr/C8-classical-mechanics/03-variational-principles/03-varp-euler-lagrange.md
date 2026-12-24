@@ -1,7 +1,7 @@
 ---
 title: "Euler-Lagrange denklemi"
 source: content/C8-classical-mechanics/03-variational-principles/03-varp-euler-lagrange.md
-source_hash: "7b4f9baf"
+source_hash: "6dbeb77a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ $0 \le x \le a$ üzerinde bir $y(x)$ grafiği olan bir tel için @eq:varp-descen
 $$ L(y, y') = \sqrt{\frac{1 + y'^2}{2gy}} , \qquad y > 0 . $$ {#eq:varp-brachistochrone-l}
 $x = 0$'da tel için $y = 0$'dır ve orada $L$ tanımlı değildir.
 
-::: proposition prop:varp-brachistochrone (Brakistokron)
+::: proposition prop:varp-brachistochrone (Brakistokron) {lean="none: the proof needs a change of variables for curves that are not smooth at the start, which is not done in Lean"}
 $a > 0$, $b > 0$ ve $r > 0$ olsun.
 
 1. $x = r(\theta - \sin\theta)$, $y = r(1 - \cos\theta)$, $0 < \theta < 2\pi$ sikloidinin grafiği, $0 < x < 2\pi r$ üzerinde @eq:varp-brachistochrone-l fonksiyonunun Euler-Lagrange denklemini çözer.

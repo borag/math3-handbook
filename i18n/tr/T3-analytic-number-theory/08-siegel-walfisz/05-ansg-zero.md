@@ -1,7 +1,7 @@
 ---
 title: "Sıfırın uzaklığı"
 source: content/T3-analytic-number-theory/08-siegel-walfisz/05-ansg-zero.md
-source_hash: "d056015b"
+source_hash: "6e19fcbd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $\beta_1$, $q$ modülüne göre bir istisnai sıfır olsun. @thm:ansg-exceptiona
 |---|---|---|
 | Kısım 6.7 | $355 \sqrt q \log^3 q$ | etkin |
 | Siegel | $\frac{1}{C(\varepsilon)} q^\varepsilon$, her $\varepsilon > 0$ | $\varepsilon < \frac12$ için etkin değil |
-| istisnai sıfır yok | $\frac1c \log 2q$ | etkin, bütün $q$'lar için ispatlanmış değil |
+| istisnai sıfır yok | $\frac1c \log 2q$ | etkin, bütün $q$'lar için bir sanı |
 
 $q = 10^6$ için ilk satır $9.4 \cdot 10^8$'dir ve bu, $4 \cdot 10^8$ basamaklı $x$ sayıları demektir.
 

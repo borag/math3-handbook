@@ -1,7 +1,7 @@
 ---
 title: İkinci ve üçüncü izomorfizma teoremleri
 source: content/A2-advanced-linear-algebra/02-quotients/04-quo-more-isomorphisms.md
-source_hash: "af3956dc"
+source_hash: "3ad30608"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $T \colon U \to (U + W)/W$ dönüşümü $u$'yu $u + W$'ye göndersin. Bu dönü
 ::: lean thm:quo-second-isomorphism
 :::
 
-Teorem şunu söyler: $U$'ya $W$'yi eklemek, $U$'nun $W$'nin dışında kalan kısmı kadar ekler. Sonlu boyutta @thm:quo-dimension, @eq:quo-second-iso izomorfizmasını şuna çevirir:
+Teorem şunu söyler: $W$'ye $U$'yu eklemek, $U$'nun $W$'nin dışında kalan kısmı kadar ekler. Sonlu boyutta @thm:quo-dimension, @eq:quo-second-iso izomorfizmasını şuna çevirir:
 $$ \dim U - \dim (U \cap W) = \dim (U + W) - \dim W , $$
 bu da A1'deki toplamlar için boyut formülüdür (@thm:dimension-of-sum). @fig:quo-diamond içindeki resim dört uzayı ve teoremin eşleştirdiği iki bölüm uzayını çiziyor.
 

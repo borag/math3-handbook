@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N2-multivariable-calculus/16-differential-forms/summary.md
-source_hash: "50b632df"
+source_hash: "607d69f1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,8 +20,8 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $dx_{i}$ | bir vektörü i. koordinatına götüren 1-form, yani dx_i; artan bir I listesi için dx_I, I içindeki i değerleri için dx_i formlarının kama çarpımıdır | @sec:df-one-forms |
+| $dx_{i}$ | bir vektörü $i$. koordinatına götüren 1-form, yani $dx_i$; artan bir $I$ listesi için $dx_I$, $I$ içindeki $i$ değerleri için $dx_i$ formlarının kama çarpımıdır | @sec:df-one-forms |
 | $\alpha \wedge \beta$ | iki diferansiyel formun kama çarpımı | @sec:df-k-forms |
-| $d\omega$ | bir omega diferansiyel formunun dış türevi | @sec:df-exterior-derivative |
-| $\boldsymbol{\varphi}^{*} \omega$ | bir omega diferansiyel formunun bir phi pürüzsüz dönüşümüyle geri çekmesi | @sec:df-pullback |
-| $\partial A$ | bir A tekil küpünün sınırı, yani yüzlerinin (-1)^(i + alpha) işaretleriyle oluşan zinciri | @sec:df-stokes-cubes |
+| $d\omega$ | bir $\omega$ diferansiyel formunun dış türevi | @sec:df-exterior-derivative |
+| $\boldsymbol{\varphi}^{*} \omega$ | bir $\omega$ diferansiyel formunun bir $\boldsymbol{\varphi}$ pürüzsüz dönüşümüyle geri çekmesi | @sec:df-pullback |
+| $\partial A$ | bir $A$ tekil küpünün sınırı, yani yüzlerinin $(-1)^{i + \alpha}$ işaretleriyle oluşan zinciri | @sec:df-stokes-cubes |

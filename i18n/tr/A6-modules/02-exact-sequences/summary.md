@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A6-modules/02-exact-sequences/summary.md
-source_hash: "ccdfd00d"
+source_hash: "9609468e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

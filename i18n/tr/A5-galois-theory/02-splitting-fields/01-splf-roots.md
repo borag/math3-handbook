@@ -1,7 +1,7 @@
 ---
 title: Kökler nerede?
 source: content/A5-galois-theory/02-splitting-fields/01-splf-roots.md
-source_hash: "459b0f28"
+source_hash: "cb05d721"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bir $K$ cismi üzerindeki bir polinomun $K$ içinde kökü olmayabilir. Bölüm 
 2. $x^2 - 2$ polinomunun $\mathbb{Q}$ içinde kökü yoktur. $\mathbb{Q}(\sqrt 2)$ içinde $(x - \sqrt 2)(x + \sqrt 2)$ olarak çarpanlarına ayrılır.
 3. $x^2 + x + 1$ polinomunun $\mathbb{F}_2$ içinde kökü yoktur, çünkü 0'da da 1'de de değeri 1'dir. $\alpha^2 = \alpha + 1$ olan $\mathbb{F}_4 = \mathbb{F}_2(\alpha)$ içinde $(x - \alpha)(x - \alpha - 1)$ olarak çarpanlarına ayrılır. Gerçekten $\alpha + (\alpha + 1) = 1$ ve $\alpha(\alpha + 1) = \alpha^2 + \alpha = 1$ olur. Bunlar katsayılardır, çünkü $\mathbb{F}_2$ içinde $-1 = 1$'dir.
 
-Her durumda tek bir kök yetti. Cisim ikinci dereceden bir polinomun bir kökünü içerdiğinde, öbür kök, işareti değiştirilmiş $x$ katsayısından birinci kökün çıkarılmasıdır. Yani cisim iki kökü de içerir.
+Her durumda tek bir kök yetti. Cisim ikinci dereceden monik bir polinomun bir kökünü içerdiğinde, öbür kök, işareti değiştirilmiş $x$ katsayısından birinci kökün çıkarılmasıdır. Yani cisim iki kökü de içerir.
 
 ::: definition def:splf-splits (Bir polinomun parçalanması)
 $L/K$ bir genişleme ve $f \in K[x]$, derecesi $n \geq 1$ olan bir polinom olsun.

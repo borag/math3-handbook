@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A7-commutative-algebra/04-primary-decomposition/summary.md
-source_hash: "b00b14da"
+source_hash: "d5c3514d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 - İlişkili asallar tam diziler ve yerelleştirmeler boyunca iyi davranır (@prop:pdec-ass-exact). $\operatorname{Ass} M$ ile $\operatorname{Supp} M$'nin minimal elemanları örtüşür (@thm:pdec-ass-supp).
 - $I$'nın minimal bir ayrışımının radikalleri $\operatorname{Ass}(A/I)$'yı oluşturur (@prop:pdec-ass-decomposition). Yalıtılmış olanlar $I$'nın minimal asallarıdır (@prop:pdec-isolated-minimal).
 - İkinci teklik teoremi: yalıtılmış bir $\mathfrak{p}$ asalındaki bileşen, $I A_{\mathfrak{p}}$'nin daraltılmışıdır (@thm:pdec-second-uniqueness). Gömülü asallardaki bileşenler, $(x^2, xy)$ için olduğu gibi hareket edebilir.
-- Bir Noether modülünün her alt modülü, primer olan indirgenemez alt modüllerin bir kesişimidir (@prop:pdec-irreducible-primary). Demek ki alt modüllerin, radikalleri $\operatorname{Ass}(M/N)$ olan primer ayrışımları vardır (@cor:pdec-modules).
+- Bir Noether modülünün her öz alt modülü, primer olan indirgenemez alt modüllerin bir kesişimidir (@prop:pdec-irreducible-primary). Demek ki alt modüllerin, radikalleri $\operatorname{Ass}(M/N)$ olan primer ayrışımları vardır (@cor:pdec-modules).
 - Tek terimli bir ideal, ortak değişkeni olmayan $u$, $v$ tek terimlileri için $(I, uv) = (I, u) \cap (I, v)$ olarak ayrılır (@prop:pdec-monomial) ve @alg:pdec-monomial bunu minimal bir ayrışıma dönüştürür.
 
 ## Semboller
@@ -22,5 +22,5 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $(I : x)$ | ideal bölümü, $ax \in I$ olan $a$'lar | @sec:pdec-primary |
-| $\mathfrak{p}^{(n)}$ | bir p asalının n. sembolik kuvveti | @sec:pdec-primary |
-| $\operatorname{Ass} M$ | bir M modülünün ilişkili asallarının kümesi | @sec:pdec-associated |
+| $\mathfrak{p}^{(n)}$ | bir $\mathfrak{p}$ asalının $n$. sembolik kuvveti | @sec:pdec-primary |
+| $\operatorname{Ass} M$ | bir $M$ modülünün ilişkili asallarının kümesi | @sec:pdec-associated |

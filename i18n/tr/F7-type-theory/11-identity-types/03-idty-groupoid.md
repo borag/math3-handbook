@@ -1,7 +1,7 @@
 ---
 title: "Yollar bir grupoit oluşturur"
 source: content/F7-type-theory/11-identity-types/03-idty-groupoid.md
-source_hash: "e6f81173"
+source_hash: "e2cc8f23"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -115,7 +115,7 @@ Bir ailede taşıma. Altta, $x$'ten $y$'ye giden bir $p$ yolu olan $A$ taban tip
 
 İşlemler ve yasalar terimlerdir, bu yüzden Bölüm 9'daki çekirdek onları denetler. `examples/F7/idty` paketi onları çekirdeğin gösteriminde içerir.
 
-::: algorithm alg:idty-paths (Grupoit işlemleri, denetlenmiş terimler olarak)
+::: algorithm alg:idty-paths (Grupoit işlemleri, denetlenmiş terimler olarak) {lean="none: the kernel of Chapter 9 has no inductive declarations, so the terms cannot be checked by it"}
 Girdi: @alg:idty-j ortamı. Çıktı: `sym`, `trans`, `ap` ve `transport` tanımları ile @thm:idty-groupoid içindeki her yasanın ve @prop:idty-ap içindeki ilk yolun denetlenmiş ispatı.
 
 1. Her işlemi, yukarıdaki ispatındaki motif ve başlangıç adımıyla tek bir `Id.rec.{1}` kullanımıyla tanımlayın ve gövdeyi tipine karşı denetleyin.

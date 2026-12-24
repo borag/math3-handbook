@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/C5-data-analysis/01-data-as-matrices/summary.md
-source_hash: "4d32533a"
+source_hash: "5727a1d1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 
 ## Semboller
 
-| Sembol | Anlamı | Kısım |
+| Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $\bar{x}$ | satırların ortalaması | @sec:dmx-opening |
 | $X_c$ | merkezlenmiş veri $X - \mathbf{1} \bar{x}^{\mathsf T}$ | @sec:dmx-opening |

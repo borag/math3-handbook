@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N8-fourier-analysis/12-applications-to-differential-equations/exercises.md
-source_hash: "c1a65f88"
+source_hash: "420fb8c4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ fonksiyonunun $\mathbb{R}^2$ üzerinde her mertebeden türevleri olduğunu, $u_t
 :::
 
 ::: exercise exr:fpde-lean {level=2 lean=true}
-$\mathbb{R}^n$ üzerindeki bir Schwartz fonksiyonuna uygulanan Laplace operatörünün, $|\xi|^2$ çarpanının $-(2\pi)^2$ katı olduğunu Lean'de ifade edin. Bunu Mathlib'den ispatlayın.
+$\mathbb{R}^n$ üzerindeki bir Schwartz fonksiyonuna Laplace operatörü uygulanınca elde edilenin, çarpanı $|\xi|^2$ olan operatör aynı fonksiyona uygulanınca elde edilenin $-(2\pi)^2$ katı olduğunu Lean'de ifade edin. Bunu Mathlib'den ispatlayın.
 :::
 
 ## Konuşalım

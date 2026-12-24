@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D2-combinatorics/12-lagrange-inversion/summary.md
-source_hash: "54f8692a"
+source_hash: "f9a40d46"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,4 +19,4 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $[w^{-1}]$ | formal rezidü, bir formal Laurent serisinde $w^{-1}$ teriminin katsayısı | @sec:lgi-formula |
-| $W(x)$ | Lambert W fonksiyonu, $w e^w$ fonksiyonunun tersi | @sec:lgi-burmann |
+| $W(x)$ | Lambert $W$ fonksiyonu, $w e^w$ fonksiyonunun tersi | @sec:lgi-burmann |

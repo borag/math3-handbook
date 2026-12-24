@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/solutions.md
-source_hash: "a08d8a12"
+source_hash: "e0a95266"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Her $\mathcal{P}_k$, @ex:inv-derivative gereğince değişmezdir. $U \neq \{0\}$
 
 ::: solution exr:inv-projection-eigen
 1. $v \neq 0$ için $Pv = \lambda v$ ise $\lambda v = Pv = P^2 v = \lambda^2 v$, yani $\lambda^2 = \lambda$ ve $\lambda$, $0$ ya da $1$'dir.
-2. @thm:inv-projection-correspondence gereğince $V = \operatorname{im} P \oplus \ker P$. $\operatorname{im} P$'nin her vektörü $1$ için bir özvektördür, $\ker P$'nin sıfırdan farklı her vektörü $0$ için bir özvektördür. $\operatorname{im} P$'nin bir tabanı ve ardından $\ker P$'nin bir tabanı, $r = \operatorname{rank} P$ tane birli $\operatorname{diag}(1, \dots, 1, 0, \dots, 0)$ matrisini verir.
+2. @thm:inv-projection-correspondence gereğince $V = \operatorname{im} P \oplus \ker P$. $\operatorname{im} P$'nin sıfırdan farklı her vektörü $1$ için bir özvektördür, $\ker P$'nin sıfırdan farklı her vektörü $0$ için bir özvektördür. $\operatorname{im} P$'nin bir tabanı ve ardından $\ker P$'nin bir tabanı, $r = \operatorname{rank} P$ tane birli $\operatorname{diag}(1, \dots, 1, 0, \dots, 0)$ matrisini verir.
 3. Benzer matrislerin izi aynıdır ve köşegen matrisin izi $r$'dir.
 :::
 

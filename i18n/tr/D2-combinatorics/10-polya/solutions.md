@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/D2-combinatorics/10-polya/solutions.md
-source_hash: "4f60b4bd"
+source_hash: "cc08a8ec"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -128,5 +128,5 @@ $n$ köşeli bir düzlem ağacı sırasını unutunca köklü bir ağaç verir v
 :::
 
 ::: hint exr:pol-cayley-isomers
-En az 3 köşeli bir ağacın bütün yapraklarını silmek her en büyük uzaklığı 1 azaltır ve merkezi korur. Merkezi bir köşe olan ağaç, aynı en büyük yüksekliğe sahip, en az iki radikalin çoklu kümesidir; merkezi bir ayrıt olan ağaç ise eşit yükseklikte bir radikal çiftidir. $\mathrm{C}_8 \mathrm{H}_{18}$ için 18 izomer vardır ve derecesi en çok 3 olan 8 köşeli 11 ağaç vardır, bu yüzden 7 tanesinde 4 karbon komşusu olan bir karbon atomu bulunur.
+En az 3 köşeli bir ağacın bütün yapraklarını silmek her en büyük uzaklığı 1 azaltır ve merkezi korur. Merkezi bir köşe olan ağaç, en az ikisi en büyük yüksekliğe ulaşan radikallerin bir çoklu kümesidir; merkezi bir ayrıt olan ağaç ise eşit yükseklikte bir radikal çiftidir. $\mathrm{C}_8 \mathrm{H}_{18}$ için 18 izomer vardır ve derecesi en çok 3 olan 8 köşeli 11 ağaç vardır, bu yüzden 7 tanesinde 4 karbon komşusu olan bir karbon atomu bulunur.
 :::

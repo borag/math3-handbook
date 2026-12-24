@@ -1,7 +1,7 @@
 ---
 title: Asal derece ve gerçek olmayan iki kök
 source: content/A5-galois-theory/09-quintic/04-quin-prime-degree.md
-source_hash: "af707322"
+source_hash: "041b7bd5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Köklerle ilgili koşul “bazı kökler gerçek değil” biçiminde zayıflat�
 
 Her $p \ge 5$ asalı için tam $p - 2$ gerçek kökü olan, $p$ dereceli indirgenemez bir polinom vardır. Kurulum, gerçek kökleri kesin olarak bilinen bir polinomla başlar ve onu biraz aşağı kaydırır.
 
-::: proposition prop:quin-build-prime (Grubu $S_p$ olan polinomlar)
+::: proposition prop:quin-build-prime (Grubu $S_p$ olan polinomlar) {lean="none: the proof is long and is left to a later pass"}
 $p \ge 5$ bir asal ve $m = (p - 3)/2$ olsun.
 $$
 g(x) = (x^2 + 2)\, x\, (x^2 - 2^2)(x^2 - 4^2) \cdots (x^2 - (2m)^2),

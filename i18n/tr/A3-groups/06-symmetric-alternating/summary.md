@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A3-groups/06-symmetric-alternating/summary.md
-source_hash: "49ef8101"
+source_hash: "e1cf6600"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

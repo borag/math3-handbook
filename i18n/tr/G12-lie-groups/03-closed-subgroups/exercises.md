@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G12-lie-groups/03-closed-subgroups/exercises.md
-source_hash: "e8e10a8b"
+source_hash: "cc4485ec"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ $H$, $G$'nin kapalı bir alt grubu olsun. $H$ ve $G/H$ bağlantılı ise $G$'nin
 :::
 
 ::: exercise exr:gsub-complex-structures {level=2}
-$\mathbb{R}^4$ üzerinde bir karmaşık yapı, $J^2 = -I$ olan bir $J$ doğrusal dönüşümüdür. $J$'nin ortogonal olmasını istiyoruz. Böyle her $J$'nin bir $v, Jv, w, Jw$ tabanı vardır ve $J$ bir yönlendirme belirler. $\mathbb{R}^4$'ün yönlendirmesini veren $J$'lerin uzayının $S^2$'ye difeomorf olduğunu gösterin. Bütün ortogonal $J$'lerin uzayı nedir? İpucu: $J \mapsto Je_1$'i ele alın.
+$\mathbb{R}^4$ üzerinde bir karmaşık yapı, $J^2 = -I$ olan bir $J$ doğrusal dönüşümüdür. $J$'nin ortogonal olmasını istiyoruz. Böyle her $J$ için $\mathbb{R}^4$'ün bir $v, Jv, w, Jw$ tabanı vardır ve $J$ bir yönlendirme belirler. $\mathbb{R}^4$'ün yönlendirmesini veren $J$'lerin uzayının $S^2$'ye difeomorf olduğunu gösterin. Bütün ortogonal $J$'lerin uzayı nedir? İpucu: $J \mapsto Je_1$'i ele alın.
 :::
 
 ::: exercise exr:gsub-opq-compact {level=2}

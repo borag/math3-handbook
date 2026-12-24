@@ -1,7 +1,7 @@
 ---
 title: Ters limitler ve profinit gruplar
 source: content/A5-galois-theory/12-infinite-galois/02-igal-limits.md
-source_hash: "d9cd5d0a"
+source_hash: "b0c0bfdd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ func Inverses(a, p, k int) []int {
 
 @fig:igal-tree içindeki ağaçta bir yol, $x_k = b_1 + 2b_2 + \dots + 2^{k-1}b_k$ olan bir $b_1, b_2, \dots$ ikili basamak dizisidir. Her basamak dizisi bir yol verir. Dolayısıyla $\mathbb{Z}_2$, bütün 0-1 dizilerinin kümesiyle birebir ve örten bir dönüşümle eşlenir. Cantor'un köşegen yöntemiyle (@thm:cantor-diagonal) $\mathbb{Z}_2$ sayılamazdır. Tam sayılar, basamakları ya hep sıfırla ya da hep birle biten yollardır.
 
-::: proposition prop:igal-zhat-product (Çarpım olarak profinit tam sayılar)
+::: proposition prop:igal-zhat-product (Çarpım olarak profinit tam sayılar) {lean="none: the statement compares the profinite integers with a product of p-adic integers, which is left to a later pass"}
 $(a_n)_n \in \widehat{\mathbb{Z}}$ elemanını, bütün $\ell$ asalları üzerinden $\big((a_{\ell^k})_{k \geq 1}\big)_{\ell}$ ailesine gönderen dönüşüm, şu halka izomorfizmasıdır:
 $$ \widehat{\mathbb{Z}} \to \prod_{\ell \text{ asal}} \mathbb{Z}_\ell . $$
 Özellikle $\widehat{\mathbb{Z}}$ sayılamazdır, alt grubu $\mathbb{Z}$ ise sayılabilirdir.

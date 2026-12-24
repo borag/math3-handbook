@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N9-partial-differential-equations/04-green-poisson/summary.md
-source_hash: "fba43ed9"
+source_hash: "4a8cf3d4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,14 +23,14 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $\Phi$ | orijindeki bir 1 nokta yükünün potansiyeli | @sec:pgn-opening |
-| $G(x, y)$ | bir bölgenin, kutbu x olan Green fonksiyonu | @sec:pgn-representation |
+| $G(x, y)$ | bir bölgenin, kutbu $x$ olan Green fonksiyonu | @sec:pgn-representation |
 | $h_x$ | sınırdaki değerleri potansiyelin değerleri olan harmonik fonksiyon | @sec:pgn-representation |
 | $\mathbb{R}^n_+$ | son koordinatı pozitif olan noktalar | @sec:pgn-half-space |
-| $x^*$ | x'in, son koordinatın 0 olduğu düzleme göre ayna görüntüsü | @sec:pgn-half-space |
+| $x^*$ | $x$'in, son koordinatın 0 olduğu düzleme göre ayna görüntüsü | @sec:pgn-half-space |
 | $P(x, y)$ | yarı uzayın Poisson çekirdeği | @sec:pgn-half-space |
-| $\tilde x$ | x'in bir küreye göre görüntü noktası | @sec:pgn-ball |
+| $\tilde x$ | $x$'in bir küreye göre görüntü noktası | @sec:pgn-ball |
 | $K(x, y)$ | bir yuvarın Poisson çekirdeği | @sec:pgn-ball |
-| $\mathcal{K}u$ | u'nun Kelvin dönüşümü | @sec:pgn-consequences |
-| $S_g$ | sınırda en çok g olan alt harmonik fonksiyonlar | @sec:pgn-perron |
-| $u_g$ | g verisi için Perron çözümü | @sec:pgn-perron |
-| $\operatorname{cap}(E)$ | kompakt bir E kümesinin kapasitesi | @sec:pgn-irregular |
+| $\mathcal{K}u$ | $u$'nun Kelvin dönüşümü | @sec:pgn-consequences |
+| $S_g$ | sınırda en çok $g$ olan alt harmonik fonksiyonlar | @sec:pgn-perron |
+| $u_g$ | $g$ verisi için Perron çözümü | @sec:pgn-perron |
+| $\operatorname{cap}(E)$ | kompakt bir $E$ kümesinin kapasitesi | @sec:pgn-irregular |

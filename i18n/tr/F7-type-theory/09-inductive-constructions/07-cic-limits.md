@@ -1,7 +1,7 @@
 ---
 title: "Kuralların karara bağlamadıkları"
 source: content/F7-type-theory/09-inductive-constructions/07-cic-limits.md
-source_hash: "5660680e"
+source_hash: "85decb00"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 $$ a = f\,F\,x\,h, \qquad b = f\,F\,x\,(\mathrm{Acc.intro}\,x\,h'), \qquad c = F\,x\,h'\,(\lambda y\,q.\,f\,F\,y\,(h'\,y\,q)), $$
 burada $h' = \lambda y\,q.\,\mathrm{Acc.inv}\,h\,q$, $x$'in altındaki noktaların erişilebilirlik ispatlarını verir.
 
-::: proposition prop:cic-transitivity (Lean'de tanımsal eşitlik geçişken değildir, Carneiro'ya göre)
+::: proposition prop:cic-transitivity (Lean'de tanımsal eşitlik geçişken değildir, Carneiro'ya göre) {lean="none: the statement is about the checks that Lean accepts, which a statement in Lean cannot express"}
 Lean'in teorisinde ispat ilgisizliği gereği $a \equiv b$, bir δ-adımı ve bir ι-adımı gereği $b \equiv c$ olur, ama Lean $a \equiv c$ eşitliğini kabul etmez. İspat ilgisizliği @def:cic-judgement dışında kalan bir kuraldır; bu kuralla birlikte tanımsal eşitlik, Lean'in tanımladığı biçimiyle karar verilemezdir [@carneiro2019].
 :::
 
@@ -35,7 +35,7 @@ Lean'in tanımsal eşitliğinin geçişken olmadığı üç terim. $h$ ile $\mat
 
 Üçüncü olarak normalleşme. @thm:cic-sn içinde $*$ sırasının tanım gereği ispat ilgisizliği yoktur. Lean'de vardır ve Lean'de `Prop` içinde bir eşitlik vardır. Bu eşitliğin özyineleyicisi, $a \equiv b$ olur olmaz, her $h : a = b$ ispatı üzerinde hesap yapar.
 
-::: proposition prop:cic-abel-coquand (Normalleşmenin başarısızlığı, Abel ve Coquand'a göre)
+::: proposition prop:cic-abel-coquand (Normalleşmenin başarısızlığı, Abel ve Coquand'a göre) {lean="none: the term with no normal form needs a calculus with an impredicative Prop and a proof-irrelevant equality, which is not defined in Lean"}
 Önermelerin impredikatif `Prop` sırasının ve ispat açısından ilgisiz bir eşitliğin bulunduğu bir tip teorisinde, Lean'deki gibi, normal biçimi olmayan tipli bir terim vardır [@abel2020].
 :::
 

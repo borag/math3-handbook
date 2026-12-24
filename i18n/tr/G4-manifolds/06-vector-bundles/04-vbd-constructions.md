@@ -1,7 +1,7 @@
 ---
 title: Eski demetlerden yeni demetler
 source: content/G4-manifolds/06-vector-bundles/04-vbd-constructions.md
-source_hash: "49966683"
+source_hash: "abebb3a9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ $\nu$, $S^2 \times \mathbb{R}^3$'ün $\{ (p, cp) : p \in S^2, c \in \mathbb{R} \
 
 Aşikâr olmayan bir demete aşikâr bir demet eklediğimizde demet aşikâr olabilir.
 
-::: proposition prop:vbd-ts2-sum (S^2'nin teğet demeti artı bir doğru)
+::: proposition prop:vbd-ts2-sum (S^2'nin teğet demeti artı bir doğru) {lean="none: this library has not stated it yet"}
 Şu dönüşüm
 $$ TS^2 \oplus \varepsilon^1 \to S^2 \times \mathbb{R}^3 , \qquad (p, v, c) \mapsto (p, \, v + cp) $$ {#eq:vbd-ts2-sum}
 bir vektör demeti izomorfizmasıdır. Yani $TS^2 \oplus \varepsilon^1$ aşikârdır ama $TS^2$ aşikâr değildir.

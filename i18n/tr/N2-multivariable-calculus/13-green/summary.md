@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/N2-multivariable-calculus/13-green/summary.md
-source_hash: "4fb4272f"
+source_hash: "3aed3009"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,5 +19,5 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\operatorname{curl} \mathbf{F}$ | F vektör alanının rotasyoneli; düzlemde F = (P, Q) için Q_x - P_y fonksiyonu | @sec:green-rectangle |
-| $\operatorname{div} \mathbf{F}$ | F vektör alanının diverjansı, koordinatlarının kısmi türevlerinin toplamı | @sec:green-flux |
+| $\operatorname{curl} \mathbf{F}$ | $\mathbf{F}$ vektör alanının rotasyoneli; düzlemde $\mathbf{F} = (P, Q)$ için $Q_x - P_y$ fonksiyonu | @sec:green-rectangle |
+| $\operatorname{div} \mathbf{F}$ | $\mathbf{F}$ vektör alanının diverjansı, koordinatlarının kısmi türevlerinin toplamı | @sec:green-flux |

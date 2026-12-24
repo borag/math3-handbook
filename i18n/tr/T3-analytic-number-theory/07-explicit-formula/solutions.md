@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/T3-analytic-number-theory/07-explicit-formula/solutions.md
-source_hash: "f63e4e08"
+source_hash: "8d9099a5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -171,7 +171,7 @@ Demek ki sol kenar $O_x(\log T)$'dir. $T_1$'den $T$'ye geri dönmek, büyüklü�
 ::: solution exr:anxf-half-plane
 1. $\psi(x) - x = O(x^\theta)$ ise @eq:anxf-difference-integral içindeki integral, her $\varepsilon > 0$ için $\sigma \ge \theta + \varepsilon$ üzerinde mutlak ve düzgün yakınsar. Demek ki değeri $\sigma > \theta$ için holomorftur. Sol tarafın, $\zeta(s)$'nin her sıfırında bir kutbu vardır. Bu yüzden $\sigma > \theta$ olan sıfır yoktur ve $\Theta \le \theta$'dır.
 2. @prop:anxf-region-to-error önermesinin 1. maddesinde $T = x$ ve $\eta = 1 - \Theta$ alın. Hata $O\big( (x^\Theta + 1) \log^2 x \big)$'tir.
-3. Madde 1 gereğince yalnızca $\theta \ge \Theta$ olanaklıdır, 2. madde gereğince ise her $\theta > \Theta$ olanaklıdır. $\frac12 \le \Theta \le 1$ olduğunu biliyoruz. Ama $\Theta < 1$ olduğunu hiç kimse ispatlamadı. Demek ki olanaklı olduğu bilinen hiçbir $\theta < 1$ sayısı yoktur.
+3. Madde 1 gereğince yalnızca $\theta \ge \Theta$ olanaklıdır, 2. madde gereğince ise her $\theta > \Theta$ olanaklıdır. $\frac12 \le \Theta \le 1$ olduğunu biliyoruz. Ama $\Theta < 1$ olduğunun hakem değerlendirmesinden geçmiş bir ispatı Aralık 2026 itibarıyla bilinmemektedir. Demek ki olanaklı olduğu ispatlanmış hiçbir $\theta < 1$ sayısı yoktur. (@sec:anzr-general, $\Theta \le \frac78$ olduğunu öne süren bir ön baskıyı anar. Bu cevap onu kullanmaz.)
 :::
 
 ::: solution exr:anxf-region-from-error

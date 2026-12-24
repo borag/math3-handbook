@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/F6-category-theory/05-limits/summary.md
-source_hash: "c7c76434"
+source_hash: "257c57a4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,9 +20,9 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\langle f, g \rangle$ | bir çarpımın içine giden, bileşenleri f ve g olan morfizma | @sec:lim-products |
-| $[f, g]$ | bir koçarpımdan çıkan, bileşenleri f ve g olan morfizma | @sec:lim-products |
-| $X \times_Z Y$ | X'ten Z'ye f ve Y'den Z'ye g dönüşümlerinin lif çarpımı, bir geri çekme karesinin tepe nesnesi | @sec:lim-pullbacks |
-| $B \sqcup_A C$ | A'dan B'ye f ve A'dan C'ye g dönüşümlerinin ileri itmesi, B ile C'nin A boyunca yapıştırılması | @sec:lim-pullbacks |
-| $\lim D$ | bir D diyagramının limiti, lim D olarak | @sec:lim-general |
-| $\operatorname{colim} D$ | bir D diyagramının kolimiti, colim D olarak | @sec:lim-general |
+| $\langle f, g \rangle$ | bir çarpımın içine giden, bileşenleri $f$ ve $g$ olan morfizma | @sec:lim-products |
+| $[f, g]$ | bir koçarpımdan çıkan, bileşenleri $f$ ve $g$ olan morfizma | @sec:lim-products |
+| $X \times_Z Y$ | $X$'ten $Z$'ye $f$ ve $Y$'den $Z$'ye $g$ dönüşümlerinin lif çarpımı, bir geri çekme karesinin tepe nesnesi | @sec:lim-pullbacks |
+| $B \sqcup_A C$ | $A$'dan $B$'ye $f$ ve $A$'dan $C$'ye $g$ dönüşümlerinin ileri itmesi, $B$ ile $C$'nin $A$ boyunca yapıştırılması | @sec:lim-pullbacks |
+| $\lim D$ | bir $D$ diyagramının limiti | @sec:lim-general |
+| $\operatorname{colim} D$ | bir $D$ diyagramının kolimiti | @sec:lim-general |

@@ -1,7 +1,7 @@
 ---
 title: "Newton çokgenleri"
 source: content/T5-local-fields/05-extensions/05-lext-newton-polygon.md
-source_hash: "8b141b27"
+source_hash: "069f9152"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

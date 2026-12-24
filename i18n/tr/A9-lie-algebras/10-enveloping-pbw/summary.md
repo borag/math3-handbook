@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A9-lie-algebras/10-enveloping-pbw/summary.md
-source_hash: "4e290b60"
+source_hash: "744f7cf4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,9 +17,9 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $U(L)$ | bir L Lie cebirinin evrensel zarf cebiri | @sec:pbw-universal |
+| $U(L)$ | bir $L$ Lie cebirinin evrensel zarf cebiri | @sec:pbw-universal |
 | $\iota$ | bir Lie cebirinden evrensel zarf cebirine giden dönüşüm | @sec:pbw-universal |
-| $U_p(L)$ | L'nin en çok p elemanının çarpımlarının U(L) içinde gerdiği uzay | @sec:pbw-filtrations |
-| $\operatorname{gr} A$ | filtrelenmiş bir A cebirinin ilişkili dereceli cebiri | @sec:pbw-filtrations |
-| $\mathcal{L}(X)$ | bir X kümesi üzerindeki serbest Lie cebiri; m indisiyle, onun m dereceli parçası | @sec:pbw-free |
-| $\ell_m$ | n harf üzerindeki serbest Lie cebirinin m dereceli parçasının boyutu | @sec:pbw-free |
+| $U_p(L)$ | $L$'nin en çok $p$ elemanının çarpımlarının $U(L)$ içinde gerdiği uzay | @sec:pbw-filtrations |
+| $\operatorname{gr} A$ | filtrelenmiş bir $A$ cebirinin ilişkili dereceli cebiri | @sec:pbw-filtrations |
+| $\mathcal{L}(X)$ | bir $X$ kümesi üzerindeki serbest Lie cebiri; $m$ indisiyle, onun $m$ dereceli parçası | @sec:pbw-free |
+| $\ell_m$ | $n$ harf üzerindeki serbest Lie cebirinin $m$ dereceli parçasının boyutu | @sec:pbw-free |

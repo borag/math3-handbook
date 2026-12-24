@@ -1,7 +1,7 @@
 ---
 title: "Lean'in gücü"
 source: content/F7-type-theory/13-strength/04-tstr-strength.md
-source_hash: "d96bb2a3"
+source_hash: "b15a621f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Erişilemezlerden kaçınılamaz. Aşağıda @prop:tstr-lean-zfc ile belirtildi�
 
 $n$ erişilemez kardinal bulunduğunu söyleyen aksiyomla birlikte ZFC'ye $\mathsf{ZFC}_n$ diyelim. Werner evrenleri $\mathrm{Type}_1$'den başlayarak numaralandırır ve $\mathrm{Prop} : \mathrm{Type}_1$ alır, yani onun $\mathrm{Type}_1$ evreni Lean'in `Type 0` evrenidir. $\mathrm{Type}_1, \ldots, \mathrm{Type}_n$ olmak üzere $n$ evrenli tümevarımsal yapılar hesabına $\mathrm{CIC}_n$ diyelim. Werner iki hiyerarşiyi her iki yönde karşılaştırdı; bunu üçüncü hâlin olmazlığı ve tip teorisine özgü iki aksiyomla, yani betimleme (TTDA) ve seçim (TTCA) aksiyomlarıyla yaptı [@werner1997].
 
-::: theorem thm:tstr-werner (Tiplerde kümeler, kümelerde tipler, Werner'e göre)
+::: theorem thm:tstr-werner (Tiplerde kümeler, kümelerde tipler, Werner'e göre) {lean="none: the statement needs models of CIC in ZFC with inaccessible cardinals, which are not defined in Lean"}
 1. $\mathsf{ZFC}_{n-1}$ tutarlıysa, $n \ge 1$ için üçüncü hâlin olmazlığı, TTDA ve TTCA ile birlikte $\mathrm{CIC}_n$ de tutarlıdır.
 2. Üçüncü hâlin olmazlığı, TTDA ve TTCA eklenmiş $\mathrm{CIC}_3$ içinde ZFC kodlanabilir.
 :::
@@ -37,7 +37,7 @@ Teorem ispatsız verilmiştir. Madde 1, @sec:tstr-set-model kısmındaki gibi bi
 
 Carneiro, Lean 3'ün tip teorisini ayrıntılı yazdı ve küme modelini kurdu [@carneiro2019].
 
-::: theorem thm:tstr-carneiro (Lean'in küme modeli, Carneiro'ya göre)
+::: theorem thm:tstr-carneiro (Lean'in küme modeli, Carneiro'ya göre) {lean="none: the set model of Lean with strong limit cardinals is not defined in Lean"}
 $\kappa_0 < \kappa_1 < \cdots$ güçlü limit kardinaller olsun ve bunların yeterince çoğu erişilemez olsun. `Prop` kümesini $\{\emptyset, \{\emptyset\}\}$, `Type u` kümesini $V_{\kappa_u}$ olarak okumak, Lean 3'ün üç aksiyomlu tip teorisindeki her türetim için sağlam bir model verir. Dolayısıyla her $n$ için $n$ erişilemez kardinal bulunduğunu söyleyen aksiyomlarla ZFC tutarlıysa Lean de tutarlıdır (Sonuç 6.8).
 :::
 

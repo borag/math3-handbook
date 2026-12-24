@@ -1,7 +1,7 @@
 ---
 title: "Grup şemaları"
 source: content/G13-schemes/12-functor-of-points/06-fop-groups.md
-source_hash: "b470bf80"
+source_hash: "989ff39f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Karakteristiği $p$ olan bir cisim üzerinde $\mu_p = \operatorname{Spec} k[x]/(
 $k$, karakteristiği $0$ olan bir cisim ve $G$, $k$ üzerinde yerel olarak sonlu tipli bir grup şeması olsun. O zaman $G$, $k$ üzerinde pürüzsüzdür.
 :::
 
-Bir ispat için bkz. [@stacksproject2026, Etiket 047N]. Fikir şudur: ötelemeler $e$'yi öteki her noktaya götürür, dolayısıyla diferansiyeller demeti serbesttir ve $0$ karakteristiğinde serbest bir diferansiyeller demeti pürüzsüzlük verir. Demek ki $\mathbb{Q}$ üzerinde, çözümleri her $\mathbb{Q}$-cebirinde bir grup oluşturan bir polinom denklemleri sistemi, pürüzsüz bir şema tanımlar. Hiçbir türev hesaplamak gerekmez.
+Bir ispat için bkz. [@stacksproject2026, Etiket 047N]. Fikir şudur: $k$'nin bir cebirsel kapanışına taban değişiminden sonra ötelemeler $e$'yi öteki her kapalı noktaya götürür, dolayısıyla diferansiyeller demeti serbesttir ve $0$ karakteristiğinde serbest bir diferansiyeller demeti pürüzsüzlük verir. Demek ki $\mathbb{Q}$ üzerinde, çözümleri her $\mathbb{Q}$-cebirinde bir grup oluşturan bir polinom denklemleri sistemi, pürüzsüz bir şema tanımlar. Hiçbir türev hesaplamak gerekmez.
 
 $k$ üzerindeki bir grup şemasının $T_eG$ teğet uzayı bir vektör uzayıdır ve @ex:fop-tangent-groups gereğince $\operatorname{GL}_n$ için bütün matrislerden oluşur. Matrislerin komütatörü de gruptan gelir ve $T_eG$'yi bir Lie cebiri yapar (A9).
 

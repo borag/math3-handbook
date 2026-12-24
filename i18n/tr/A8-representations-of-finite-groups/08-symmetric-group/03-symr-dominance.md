@@ -1,7 +1,7 @@
 ---
 title: "Baskınlık sıralaması"
 source: content/A8-representations-of-finite-groups/08-symmetric-group/03-symr-dominance.md
-source_hash: "93344fff"
+source_hash: "1021a369"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $6$'nın bölüntüleri üzerindeki baskınlık sıralamasının Hasse diyagram�
 
 Sözlük sırası baskınlık sıralamasını genişletir. Gerçekten, $\mu \triangleright \lambda$ olsun ve $i$, $\mu_i \ne \lambda_i$ olan ilk indis olsun. Kısmi toplamlar $i$'den önce eşittir ve $\mu_1 + \dots + \mu_i \ge \lambda_1 + \dots + \lambda_i$'dir, dolayısıyla $\mu_i > \lambda_i$ olur. @fig:symr-dominance içindeki simetri bir sonraki sonuçtur.
 
-::: proposition prop:symr-dominance-transpose (Baskınlık ve eşlenik alma)
+::: proposition prop:symr-dominance-transpose (Baskınlık ve eşlenik alma) {lean="none: the statement is a combinatorial fact about partitions and fillings, whose proof is long and left to a later pass"}
 $\lambda$ ve $\mu$, $n$'nin bölüntüleri olsun. O zaman ancak ve ancak $\lambda' \trianglerighteq \mu'$ ise $\mu \trianglerighteq \lambda$ olur.
 :::
 
@@ -36,7 +36,7 @@ olur ve aynısı $\mu$ için de geçerlidir. $\mu \trianglerighteq \lambda$ ise 
 
 Bütün bölümü yürüten lemma iki doldurmayı karşılaştırır. @fig:symr-row-column lemmanın uygulandığı durumu gösterir.
 
-::: lemma lem:symr-row-column (Sütunlara karşı satırlar)
+::: lemma lem:symr-row-column (Sütunlara karşı satırlar) {lean="none: the statement is a combinatorial fact about partitions and fillings, whose proof is long and left to a later pass"}
 $t$, $\lambda$'nın, $s$ de $\mu$'nün bir doldurması olsun, ikisi de $1, \dots, n$ sayılarıyla. $t$'nin aynı satırındaki iki sayının hiçbir zaman $s$'nin aynı sütununda bulunmadığını varsayın.
 
 1. O zaman $\mu \trianglerighteq \lambda$ olur.

@@ -1,7 +1,7 @@
 ---
 title: "Lasso"
 source: content/C5-data-analysis/04-ridge-lasso/03-rgl-lasso.md
-source_hash: "b4154718"
+source_hash: "944d519c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $$ \partial F(\hat b) = -\frac{1}{n} X^{\mathsf T} r + \lambda \, \partial \lVer
 ::: lean thm:rgl-lasso-kkt
 :::
 
-$x_j^{\mathsf T} r / n$ sayısı, $j$ sütununun artıkla kovaryansıdır. Bir çözümde, modeldeki her sütunun artıkla kovaryansı, işareti sütunun katsayısının işareti olmak üzere $\pm\lambda$'dır. Modelin dışındaki hiçbir sütunun kovaryansı daha büyük değildir. En küçük kareler bu kovaryansların hepsini 0 yapar. Lasso ise her katsayıyı, uyumdaki kazancın 1-normun birimi başına $\lambda$ fiyatını artık karşılamadığı noktada durdurur.
+$x_j^{\mathsf T} r / n$ sayısı, $j$ sütununun artıkla kovaryansıdır. Bir çözümde, modeldeki her sütunun artıkla kovaryansı, işareti sütunun katsayısının işareti olmak üzere $\pm\lambda$'dır. Modelin dışındaki hiçbir sütunun kovaryansı mutlak değerce daha büyük değildir. En küçük kareler bu kovaryansların hepsini 0 yapar. Lasso ise her katsayıyı, uyumdaki kazancın 1-normun birimi başına $\lambda$ fiyatını artık karşılamadığı noktada durdurur.
 
 ## Yuvarın köşeleri
 

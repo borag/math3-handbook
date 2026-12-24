@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/F5-computability/02-turing-machines/summary.md
-source_hash: "31e42992"
+source_hash: "2dd24ff4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

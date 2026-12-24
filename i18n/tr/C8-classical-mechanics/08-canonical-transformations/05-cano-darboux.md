@@ -1,7 +1,7 @@
 ---
 title: "Darboux teoremi"
 source: content/C8-classical-mechanics/08-canonical-transformations/05-cano-darboux.md
-source_hash: "e9c3ab44"
+source_hash: "8a8402e9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Birim küre üzerinde $\varphi$ boylamını ve $\lvert\beta\rvert < \pi/2$ ile $
 
 ## Genel teorem
 
-::: theorem thm:cano-darboux (Darboux teoremi)
+::: theorem thm:cano-darboux (Darboux teoremi) {lean="none: Mathlib does not have the theorem of Darboux, and the book gives only the idea of the proof here"}
 $\omega$, $2n$ boyutlu bir $N$ manifoldu üzerinde kapalı ve dejenere olmayan bir $2$-form olsun. O zaman $N$'nin her noktasının kanonik koordinatları olan bir komşuluğu, yani $\omega = \sum_i dq^i \wedge dp_i$ olan bir haritası vardır.
 :::
 

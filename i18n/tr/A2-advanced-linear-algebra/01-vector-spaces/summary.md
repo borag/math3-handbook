@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/A2-advanced-linear-algebra/01-vector-spaces/summary.md
-source_hash: "0c49cc97"
+source_hash: "4900b0f7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ reviewed_by: ""
 | --- | --- | --- |
 | $\mathbb{F}_p$ | bir $p$ asalı modülüne göre tam sayıların oluşturduğu cisim | @sec:fld-fields |
 | $\operatorname{char} F$ | bir cismin karakteristiği | @sec:fld-fields |
-| $F[x]$ | katsayıları bir cisimde olan, x değişkenli polinomlar | @sec:fld-spaces |
+| $F[x]$ | katsayıları bir cisimde olan, $x$ değişkenli polinomlar | @sec:fld-spaces |
 | $\dim_F V$ | bir uzayın verilen cisim üzerindeki boyutu | @sec:fld-dimension |
 | $\operatorname{Hom}(V, W)$ | bir uzaydan başka bir uzaya giden doğrusal dönüşümlerin uzayı | @sec:fld-hom |
 | $\operatorname{End}(V)$ | bir uzaydan kendisine giden doğrusal dönüşümlerin uzayı | @sec:fld-hom |

@@ -1,7 +1,7 @@
 ---
 title: Kovektör alanları
 source: content/G4-manifolds/07-tensors-lie-derivative/01-tlie-covectors.md
-source_hash: "93e376b4"
+source_hash: "d014ddc5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ $\gamma$ tek bir haritada yatıyorsa @eq:tlie-covector-components şunu verir: $
 
 Dolayısıyla bir diferansiyelin, $\gamma(a) = \gamma(b)$ olan kapalı bir eğri boyunca eğrisel integrali $0$'dır.
 
-::: proposition prop:tlie-angle-form (Açı formu bir diferansiyel değildir)
+::: proposition prop:tlie-angle-form (Açı formu bir diferansiyel değildir) {lean="none: this library has not stated it yet"}
 $\mathbb{R}^2 \setminus \{0\}$ üzerinde $\omega = (-y \, dx + x \, dy)/(x^2 + y^2)$ olsun ve $\iota \colon S^1 \to \mathbb{R}^2 \setminus \{0\}$ içerme dönüşümü olsun.
 
 1. $\omega$, @eq:tlie-closed koşulunu sağlar ve bir $\theta$ açı fonksiyonunun pürüzsüz olduğu her açık kümede $\omega = d\theta$'dır.

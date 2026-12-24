@@ -1,7 +1,7 @@
 ---
 title: Çift bir orta katsayı
 source: content/S15-polynomials-and-quadratic-equations/08-quadratic-formula/03-qf-even.md
-source_hash: "248d5c72"
+source_hash: "5501bd5b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $$ x = \frac{-2b' \pm 2\sqrt{D'}}{2a} = \frac{2\left(-b' \pm \sqrt{D'}\right)}{2
 $D' = 0$ ise çift katlı kök $-\frac{b}{2a} = -\frac{2b'}{2a} = -\frac{b'}{a}$ olur.
 :::
 
-İndirgenmiş formülde ne 2 ne de 4 vardır. Sayılar daha küçük kalır ve sadeleştirilecek şey azalır. Bu yüzden $b$ çift olduğunda $\Delta'$ kullanın.
+İndirgenmiş formülde ne 2 ne de 4 vardır. Sayılar daha küçük kalır ve sadeleştirilecek şey azalır. Bu yüzden $b$ çift olduğunda $D'$ kullanın.
 
 ::: example ex:qf-reduced
 $x^2 - 6x + 4 = 0$ denklemini indirgenmiş formülle çözün.

@@ -1,7 +1,7 @@
 ---
 title: "Yedi kuadratik genişleme"
 source: content/T5-local-fields/06-unramified-ramified/01-lunr-opening.md
-source_hash: "85d814c4"
+source_hash: "925864fa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Son altı cisimde $2$'nin ürettiği ideal bir karedir: $\Pi^2\mathcal{O}_L$'dir
 
 Tablo üç soru akla getirir ve bu bölüm onları cevaplar.
 
-1. $f = 2$ olan yalnız bir cisim vardır. Kalan sınıfı cisminin her genişlemesi için her zaman yalnız bir genişleme mi vardır (@sec:lunr-unramified)?
+1. $f = 2$ olan yalnız bir cisim vardır. Kalan sınıfı cisminin her ayrılabilir genişlemesi için her zaman tam olarak bir dallanmamış genişleme mi vardır (@sec:lunr-unramified)?
 2. $e = 2$ olan cisimlerin altı polinomunun ortak bir biçimi vardır: birincisi dışında bütün katsayılar çift sayıdır ve sonuncusu $4$'e bölünmez. Bu bir kural mıdır (@sec:lunr-eisenstein)?
 3. Sonlu sayıda cisim vardır. Bu, her derece için böyle midir ve sayıları için bir formül var mıdır (@sec:lunr-finite)?
 

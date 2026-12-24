@@ -1,7 +1,7 @@
 ---
 title: "Dallanmamış ve tam dallanan genişlemeler"
 source: content/T5-local-fields/06-unramified-ramified/index.md
-source_hash: "16f7bc9c"
+source_hash: "971665bb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

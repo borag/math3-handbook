@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A9-lie-algebras/06-root-space-decomposition/summary.md
-source_hash: "3170759f"
+source_hash: "338b8d25"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,14 +19,14 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\varepsilon_i$ | bir köşegen matrisin i. elemanını veren fonksiyon, köşegen matrislerin bir ağırlığı | @sec:rtsp-weights |
-| $V_\mu$ | bir H toral alt cebiri için, bir V modülünde mu'nün ağırlık uzayı | @sec:rtsp-weights |
-| $L_\alpha$ | adjoint modülde alpha'nın ağırlık uzayı; alpha bir kök olduğunda kök uzayı | @sec:rtsp-weights |
-| $C_L(K)$ | bir L Lie cebirinin bir K alt kümesinin merkezleyeni | @sec:rtsp-cartan |
-| $N_L(K)$ | bir L Lie cebirinin bir K alt cebirinin normalleyeni | @sec:rtsp-cartan |
-| $t_\lambda$ | H üzerindeki bir lambda doğrusal fonksiyonunu Killing formu altında temsil eden H elemanı | @sec:rtsp-cartan |
-| $\Phi$ | yarı basit bir Lie cebirinin H'ye göre köklerinin kümesi | @sec:rtsp-decomposition |
-| $h_\alpha$ | bir alpha kökünün eş kökü; t_alpha'nın, alpha(h_alpha) = 2 olan katı | @sec:rtsp-sl2 |
-| $S_\alpha$ | bir alpha köküne ait sl_2 kopyası | @sec:rtsp-sl2 |
-| $\langle \beta, \alpha \rangle$ | iki kök için beta(h_alpha) = 2(beta, alpha)/(alpha, alpha) tam sayısı | @sec:rtsp-euclidean |
+| $\varepsilon_i$ | bir köşegen matrisin $i$. elemanını veren fonksiyon, köşegen matrislerin bir ağırlığı | @sec:rtsp-weights |
+| $V_\mu$ | bir $H$ toral alt cebiri için, bir $V$ modülünde $\mu$'nün ağırlık uzayı | @sec:rtsp-weights |
+| $L_\alpha$ | adjoint modülde $\alpha$'nın ağırlık uzayı; $\alpha$ bir kök olduğunda kök uzayı | @sec:rtsp-weights |
+| $C_L(K)$ | bir $L$ Lie cebirinin bir $K$ alt kümesinin merkezleyeni | @sec:rtsp-cartan |
+| $N_L(K)$ | bir $L$ Lie cebirinin bir $K$ alt cebirinin normalleyeni | @sec:rtsp-cartan |
+| $t_\lambda$ | $H$ üzerindeki bir $\lambda$ doğrusal fonksiyonunu Killing formu altında temsil eden $H$ elemanı | @sec:rtsp-cartan |
+| $\Phi$ | yarı basit bir Lie cebirinin $H$'ye göre köklerinin kümesi | @sec:rtsp-decomposition |
+| $h_\alpha$ | bir $\alpha$ kökünün eş kökü; $t_{\alpha}$'nın, $\alpha(h_{\alpha}) = 2$ olan katı | @sec:rtsp-sl2 |
+| $S_\alpha$ | bir $\alpha$ köküne ait $\mathfrak{sl}_2$ kopyası | @sec:rtsp-sl2 |
+| $\langle \beta, \alpha \rangle$ | iki kök için $\beta(h_{\alpha}) = 2(\beta, \alpha)/(\alpha, \alpha)$ tam sayısı | @sec:rtsp-euclidean |
 | $E$ | köklerin gerçek germesi, Killing formundan gelen iç çarpımla | @sec:rtsp-euclidean |

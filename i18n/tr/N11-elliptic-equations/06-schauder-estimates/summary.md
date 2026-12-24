@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N11-elliptic-equations/06-schauder-estimates/summary.md
-source_hash: "4dbf7c29"
+source_hash: "00ef5084"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,8 +22,8 @@ reviewed_by: ""
 | --- | --- | --- |
 | $L$ | ikinci mertebeden bir eliptik operatör | @sec:esc-interior |
 | $\Lambda$ | bir operatörün katsayılarının bir Hölder uzayındaki normları için bir sınır | @sec:esc-interior |
-| $C^{m,\gamma}(\bar U)$ | m türevi olan ve m mertebeli türevleri Hölder sürekli olan fonksiyonlar | @sec:esc-spaces |
-| $[u]_\gamma$ | u'nun gamma üslü Hölder yarı normu | @sec:esc-spaces |
-| $J(g, E)$ | g'nin ortalamasına uzaklığının karesinin E üzerindeki integrali, J(g, E) olarak | @sec:esc-campanato |
-| $J_n(g, E)$ | g'nin, son birim vektörün bir katına uzaklığının karesinin E üzerindeki en küçük integrali, J_n(g, E) olarak | @sec:esc-boundary |
-| $L_t$ | iki operatör arasındaki (1 - t) L_0 + t L_1 operatörü | @sec:esc-continuity |
+| $C^{m,\gamma}(\bar U)$ | $m$ türevi olan ve $m$ mertebeli türevleri Hölder sürekli olan fonksiyonlar | @sec:esc-spaces |
+| $[u]_\gamma$ | $u$'nun $\gamma$ üslü Hölder yarı normu | @sec:esc-spaces |
+| $J(g, E)$ | $g$'nin ortalamasına uzaklığının karesinin $E$ üzerindeki integrali | @sec:esc-campanato |
+| $J_n(g, E)$ | $g$'nin, son birim vektörün bir katına uzaklığının karesinin $E$ üzerindeki en küçük integrali | @sec:esc-boundary |
+| $L_t$ | iki operatör arasındaki $(1 - t) L_0 + t L_1$ operatörü | @sec:esc-continuity |

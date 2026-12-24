@@ -1,7 +1,7 @@
 ---
 title: Döngüsüz bir hesap
 source: content/F7-type-theory/04-cut-elimination/06-cutel-g4ip.md
-source_hash: "faf4e756"
+source_hash: "75444560"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Bir sekuentin arama ağacı sonlu dallanır: her düğümde denenecek sonlu say�
 ::: lean thm:cutel-g4ip-terminates
 :::
 
-::: proposition prop:cutel-g4ip-equivalent (G4ip ve LJ)
+::: proposition prop:cutel-g4ip-equivalent (G4ip ve LJ) {lean="none: the proof of the equivalence of G4ip and LJ by the method of Dyckhoff is long"}
 Bir sekuent ancak ve ancak LJ içinde türetilebilirse G4ip içinde türetilebilir.
 :::
 
@@ -72,7 +72,7 @@ Karşıt yön, [@dyckhoff1992] içindeki ana teoremdir ve burada ispatlamıyoruz
 
 İspatlayıcı, kuralları işi azaltan bir sırayla dener: arama, tersinir bir kuralı (@sec:cutel-structural) uygulayabilir ve bir daha geri dönmek zorunda kalmaz. G4ip'te $\mathrm{R}{\vee}_1$, $\mathrm{R}{\vee}_2$ ve $\mathrm{L}{\to}{\to}$ dışında her kural tersinirdir ve $\mathrm{L}{\to}{\to}$ kuralının sağ öncülü, sonucu türetilebilir olduğunda türetilebilirdir [@dyckhoff1992]. Yani yalnızca bu üç kural için ikinci bir deneme gerekir.
 
-::: algorithm alg:cutel-g4ip (G4ip içinde arama)
+::: algorithm alg:cutel-g4ip (G4ip içinde arama) {lean="none: the search needs the list of all premises of each rule on a multiset, which is long to write in Lean"}
 Girdi: bir $\Gamma \Rightarrow C$ sekuenti. Çıktı: G4ip içinde bir türetim ya da aramanın başarısız olduğu bir dal.
 
 1. $C$, $\Gamma$ içindeki bir atomsa ya da $\Gamma$ içinde $\bot$ varsa, aksiyomu ya da $\mathrm{L}{\bot}$ kuralını döndürün.

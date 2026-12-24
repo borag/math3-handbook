@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N11-elliptic-equations/07-lp-estimates/summary.md
-source_hash: "8e0cf234"
+source_hash: "e72adfbd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,11 +20,11 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $T$ | f'yi, -Laplace u = f'nin u çözümünün bir ikinci türevine götüren operatör | @sec:ecz-weak-bound |
-| $K$ | T'nin çekirdeği, temel çözümün bir ikinci türevi | @sec:ecz-weak-bound |
-| $m$ | T'nin çarpanı, frekansın yönünün bir fonksiyonu | @sec:ecz-weak-bound |
-| $f_Q$ | f'nin Q küpü üzerindeki ortalaması | @sec:ecz-cubes |
-| $\mathbb{R}^n_+$ | R^n'nin son koordinatı pozitif olan noktalarının açık yarı uzayı | @sec:ecz-inequality |
+| $T$ | $f$'yi, $-\Delta u = f$'nin $u$ çözümünün bir ikinci türevine götüren operatör | @sec:ecz-weak-bound |
+| $K$ | $T$'nin çekirdeği, temel çözümün bir ikinci türevi | @sec:ecz-weak-bound |
+| $m$ | $T$'nin çarpanı, frekansın yönünün bir fonksiyonu | @sec:ecz-weak-bound |
+| $f_Q$ | $f$'nin $Q$ küpü üzerindeki ortalaması | @sec:ecz-cubes |
+| $\mathbb{R}^n_+$ | $\mathbb{R}^n$'nin son koordinatı pozitif olan noktalarının açık yarı uzayı | @sec:ecz-inequality |
 | $\omega$ | baş katsayıların süreklilik modülü | @sec:ecz-variable |
 | $\Lambda$ | bir operatörün düşük mertebeli katsayıları için bir sınır | @sec:ecz-variable |
 | $M$ | bir ortalama salınım için bir sınır ya da bir ters Hölder eşitsizliğinin sabiti | @sec:ecz-oscillation |

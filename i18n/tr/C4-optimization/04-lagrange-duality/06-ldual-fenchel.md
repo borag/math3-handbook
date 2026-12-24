@@ -1,7 +1,7 @@
 ---
 title: Fenchel dualitesi
 source: content/C4-optimization/04-lagrange-duality/06-ldual-fenchel.md
-source_hash: "2e82a680"
+source_hash: "8e295f81"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Zayıf dualite ispatındaki iki eşitsizliğin eşitlik durumları optimallik ko
 $$ A^{\mathsf T} y^* \in \partial f(x^*) , \qquad -y^* \in \partial g(A x^*) . $$ {#eq:ldual-fenchel-kkt}
 Bunlar, $z$ değişkenli problemin KKT koşullarıdır.
 
-@fig:ldual-fenchel içindeki resim teoremi $n = m = 1$ ve $A = 1$ için gösterir. Primal değer, $-g$ grafiğinden $f$ grafiğine olan en küçük düşey uzaklıktır. Bir $y$ eğimi için $-f^*(y)$ sayısı, $f$'nin altında kalan $y$ eğimli bir doğrunun düşey ekseni kesebileceği en yüksek değer, $g^*(-y)$ ise $-g$'nin üstünde kalan $y$ eğimli bir doğrunun düşey ekseni kesebileceği en düşük değerdir. Böylece $y$ noktasındaki dual değer, iki grafiği ayıran iki paralel doğru arasındaki uzaklıktır. Dual problem, bu türden en geniş şeridi arar.
+@fig:ldual-fenchel içindeki resim teoremi $n = m = 1$ ve $A = 1$ için gösterir. Primal değer, $-g$ grafiğinden $f$ grafiğine olan en küçük düşey uzaklıktır. Bir $y$ eğimi için $-f^*(y)$ sayısı, $f$'nin altında kalan $y$ eğimli bir doğrunun düşey ekseni kesebileceği en yüksek değer, $g^*(-y)$ ise $-g$'nin üstünde kalan $y$ eğimli bir doğrunun düşey ekseni kesebileceği en düşük değerdir. Böylece $y$ noktasındaki dual değer, iki grafiği ayıran iki paralel doğru arasındaki düşey uzaklıktır. Dual problem, düşey genişliği en büyük olan şeridi arar.
 
 ::: figure fig:ldual-fenchel {fig=c4-ldual-fenchel width=0.75}
 $f(x) = x^2$ ve $-g(x) = -\frac12 (x - 3)^2$ fonksiyonlarının grafikleri. Aralarındaki en küçük düşey uzaklık $x = 1$ noktasında $3$'tür. $y^* = 2$ eğimli $t = 2x - 1$ ve $t = 2x - 4$ kesikli doğruları, grafiklere $x = 1$ noktasında değer ve grafiklerin arasında kalır. Aralarındaki düşey uzaklık da $3$'tür.

@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G8-riemannian-geometry/04-curvature/solutions.md
-source_hash: "e416b6cc"
+source_hash: "3deb6d9b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

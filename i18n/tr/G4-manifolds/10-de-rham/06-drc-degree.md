@@ -1,7 +1,7 @@
 ---
 title: Bir dönüşümün derecesi
 source: content/G4-manifolds/10-de-rham/06-drc-degree.md
-source_hash: "d0a380d3"
+source_hash: "a0d29102"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Derecesi $2$ olan bir çember dönüşümü. (a) $f(2\pi) = f(0) + 4\pi$ olan bi
 
 $M$ ve $N$, $n \ge 1$ boyutlu, sınırı olmayan, kompakt, bağlantılı, yönlendirilmiş manifoldlar olsun ve $F \colon M \to N$ pürüzsüz bir dönüşüm olsun. @thm:drc-top-cohomology gereğince integraller $H^n(M)$ ve $H^n(N)$ uzaylarını $\mathbb{R}$ ile özdeşleştirir. O zaman $F^* \colon H^n(N) \to H^n(M)$ bir $\mathbb{R} \to \mathbb{R}$ doğrusal dönüşümüdür, yani bir sayıyla çarpmadır.
 
-::: definition def:drc-degree (Derece)
+::: definition def:drc-degree (Derece) {lean="none: the definition uses the integral of a form over a manifold, which this library has not defined yet"}
 Yukarıdaki gibi bir $F \colon M \to N$ dönüşümü için şu koşulu sağlayan $\deg F$ gerçek sayısına **pürüzsüz dönüşümün derecesi** (degree of a smooth map) denir:
 $$ \int_M F^*\omega = \deg F \int_N \omega \quad \text{her } n\text{-form } \omega \text{ için, uzay: } N . $$ {#eq:drc-degree}
 :::
@@ -25,7 +25,7 @@ Tanım, @thm:drc-top-cohomology teoreminin madde 1'ini kullanır. Bu, ispatlamad
 
 ## İşaretli sayım
 
-::: proposition prop:drc-degree-count (Sayım olarak derece)
+::: proposition prop:drc-degree-count (Sayım olarak derece) {lean="none: the statement uses the degree of a smooth map, which this library has not defined yet"}
 $q \in N$, $F$'nin bir regüler değeri olsun. O zaman $F^{-1}(q)$ sonludur ve şu eşitlik geçerlidir:
 $$ \deg F = \sum_{p \in F^{-1}(q)} \operatorname{sign} \det dF_p , $$ {#eq:drc-degree-count}
 burada $dF_p$ pozitif tabanları pozitif tabanlara götürüyorsa işaret $+1$, aksi hâlde $-1$'dir. Özellikle $\deg F$ bir tam sayıdır ve $F$ örten değilse $\deg F = 0$'dır.
@@ -82,7 +82,7 @@ $F$'nin iki yanında da aynı harita kullanılır, bu yüzden haritanın kendi i
 
 ## Antipodal dönüşüm ve tüylü top
 
-::: proposition prop:drc-antipodal (Antipodal dönüşüm)
+::: proposition prop:drc-antipodal (Antipodal dönüşüm) {lean="none: the statement uses the degree of a smooth map, which this library has not defined yet"}
 $S^n$'nin $a(x) = -x$ antipodal dönüşümünün derecesi $(-1)^{n+1}$'dir.
 :::
 
@@ -90,7 +90,7 @@ $S^n$'nin $a(x) = -x$ antipodal dönüşümünün derecesi $(-1)^{n+1}$'dir.
 $x^i$ koordinatının işaretini değiştiren $r_i$ yansıması, $S^n$'nin yönlendirmeyi ters çeviren bir difeomorfizmasıdır. $q^i > 0$ olan regüler değeri ve onun tek ters görüntüsü $r_i(q)$'yu alın. Böylece $\deg r_i = -1$. $a = r_1 \circ \dots \circ r_{n+1}$ olduğundan, çarpım kuralı $\deg a = (-1)^{n+1}$ verir.
 :::
 
-::: proposition prop:drc-hairy-ball (Tüylü top teoremi)
+::: proposition prop:drc-hairy-ball (Tüylü top teoremi) {lean="none: Mathlib has no hairy ball theorem"}
 $S^n$ üzerinde ancak ve ancak $n$ tek sayı ise sıfırı olmayan bir vektör alanı vardır.
 :::
 

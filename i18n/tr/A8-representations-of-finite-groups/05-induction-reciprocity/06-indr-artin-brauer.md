@@ -1,7 +1,7 @@
 ---
 title: "Artin ve Brauer teoremleri"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/06-indr-artin-brauer.md
-source_hash: "527bbe2d"
+source_hash: "cd1d17f6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $$ 1 = \tfrac{1}{2}\Bigl(\sum_{a \ne 1}\operatorname{Ind}_{\langle a \rangle}^{V
 
 ## Artin teoremi
 
-::: theorem thm:indr-artin (Artin indüksiyon teoremi)
+::: theorem thm:indr-artin (Artin indüksiyon teoremi) {lean="none: Artin's induction theorem is not in Mathlib, and its proof is long and left to a later pass"}
 $\chi$, $G$'nin bir karakteri olsun. O zaman $|G|\chi$, $\operatorname{Ind}_A^G\lambda$ karakterlerinin tam sayı katsayılı bir bileşimidir; burada $A$, $G$'nin devirli bir alt grubu, $\lambda$ da $A$'nın doğrusal bir karakteridir. Demek ki $\chi$, böyle karakterlerin rasyonel katsayılı bir bileşimidir.
 :::
 
@@ -40,7 +40,7 @@ $S_3$'ün $\chi = \operatorname{sgn}$ karakteri için Artin teoreminin ispatı, 
 
 $V_4$'ün gösterdiği gibi, Artin teoremindeki paydalardan devirli alt gruplarla kaçınılamaz. Brauer, biraz daha geniş bir alt gruplar ailesinin tam sayı katsayılar verdiğini gösterdi. Bir $p$ asalı için $P$ bir $p$-grubu ve $C$, mertebesi $p$ ile aralarında asal olan devirli bir grup olmak üzere $E = C \times P$ ise $E$ grubuna elemanter grup denir.
 
-::: theorem thm:indr-brauer (Brauer indüksiyon teoremi)
+::: theorem thm:indr-brauer (Brauer indüksiyon teoremi) {lean="none: Brauer's induction theorem is not in Mathlib, and its proof is long and left to a later pass"}
 $G$'nin her karakteri, $\operatorname{Ind}_E^G\lambda$ karakterlerinin tam sayı katsayılı bir bileşimidir; burada $E$, $G$'nin elemanter bir alt grubu, $\lambda$ da $E$'nin doğrusal bir karakteridir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Cevaplar ve çözümler"
 source: content/G12-lie-groups/07-peter-weyl-theorem/solutions.md
-source_hash: "e819e38e"
+source_hash: "ed21c7be"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -130,7 +130,7 @@ Bir adımın dağılımı eşleme altında değişmezdir. $\chi_{2l}$'nin ortala
 $$ r_l = \frac1{2l + 1}\int_0^\pi \chi_{2l}(\theta)\,w(\theta) \, d\theta . $$
 $w = \frac1\pi$ için $\chi_{2l}$'nin bütün $2\cos j\theta$ terimlerinin integrali $0$'dır. Demek ki $r_l = \frac1{2l + 1}$'dir. Bunlar, $90^\circ$'lik dönmelerin çarpanlarının mutlak değerleridir. Demek ki $B_n$ ve sınır aynıdır.
 
-Bütün $l \ge 1$ için $r_l = 0$ olsun. $w_0 = (1 - \cos\theta)/\pi$ fonksiyonu, Haar ölçüsüne ait olduğundan, bu özelliği taşır. Demek ki bütün $l \ge 0$ için $\int \chi_{2l}w \, d\theta = \int \chi_{2l}w_0 \, d\theta$'dır. $\chi_0$ ve $\chi_{2l} - \chi_{2l-2} = 2\cos l\theta$ fonksiyonları $\cos\theta$'nın bütün polinomlarını gerer ve @cor:sw-trigonometric gereğince bunlar $[0, \pi]$ üzerindeki sürekli fonksiyonlar içinde yoğundur. Demek ki $w$ ve $w_0$ her sürekli fonksiyona aynı integrali verir ve hemen hemen her yerde $w = w_0$'dır. Bütün çarpanlar yalnızca $(1 - \cos\theta)/\pi$ yoğunluğu için $0$'dır. O zaman tek bir adımın dağılımı daha şimdiden $\mu_G$'dir.
+Bütün $l \ge 1$ için $r_l = 0$ olsun. $w_0 = (1 - \cos\theta)/\pi$ fonksiyonu, Haar ölçüsüne ait olduğundan, bu özelliği taşır. Demek ki bütün $l \ge 0$ için $\int \chi_{2l}w \, d\theta = \int \chi_{2l}w_0 \, d\theta$'dır. $\chi_0$ ve $\chi_{2l} - \chi_{2l-2} = 2\cos l\theta$ fonksiyonları $\cos\theta$'nın bütün polinomlarını gerer ve @cor:sw-trigonometric gereğince bunlar $[0, \pi]$ üzerindeki sürekli fonksiyonlar içinde yoğundur. Demek ki $w$ ve $w_0$ her sürekli fonksiyona aynı integrali verir ve hemen hemen her yerde $w = w_0$'dır. $l \ge 1$ olan bütün çarpanlar yalnızca $(1 - \cos\theta)/\pi$ yoğunluğu için $0$'dır. O zaman tek bir adımın dağılımı daha şimdiden $\mu_G$'dir.
 :::
 
 ::: solution exr:pewe-countable

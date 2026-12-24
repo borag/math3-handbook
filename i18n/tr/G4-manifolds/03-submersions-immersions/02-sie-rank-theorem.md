@@ -1,7 +1,7 @@
 ---
 title: Rank teoremi
 source: content/G4-manifolds/03-submersions-immersions/02-sie-rank-theorem.md
-source_hash: "42d3c9d6"
+source_hash: "b0620836"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Rankı $r$ olan bir doğrusal dönüşüm, uygun tabanlarda $(x^1, \dots, x^m) \
 
 ## Teoremin ifadesi
 
-::: theorem thm:sie-rank-theorem (Rank teoremi)
+::: theorem thm:sie-rank-theorem (Rank teoremi) {lean="none: Mathlib has no constant rank theorem"}
 $F \colon M \to N$, boyutları $m$ ve $n$ olan manifoldlar arasında bir pürüzsüz dönüşüm olsun ve rankı bir $p$ noktasının bir komşuluğunda sabit ve $r$'ye eşit olsun. O zaman $M$'nin $p$ noktasında bir $(U, \varphi)$ haritası ve $N$'nin $F(p)$ noktasında bir $(V, \psi)$ haritası vardır öyle ki $F(U) \subseteq V$ olur ve şu eşitlik sağlanır:
 $$ \psi \circ F \circ \varphi^{-1}(x^1, \dots, x^r, x^{r+1}, \dots, x^m) = (x^1, \dots, x^r, 0, \dots, 0) . $$ {#eq:sie-rank-form}
 :::
@@ -42,7 +42,7 @@ $Z \subseteq \mathbb{R}^n$, $N$'nin, Adım 1'de alınan $F(p)$ noktasındaki har
 
 Bir daldırmanın rankı sabit ve $m$'ye eşittir, bir batırmanınki ise sabit ve $n$'ye eşittir. Bu yüzden teorem onlara ek bir varsayım olmadan uygulanır ve yerel biçimlerini verir.
 
-::: corollary cor:sie-local-forms (Daldırmaların ve batırmaların yerel biçimleri)
+::: corollary cor:sie-local-forms (Daldırmaların ve batırmaların yerel biçimleri) {lean="none: the proof needs the inverse function theorem for manifolds, which Mathlib does not have"}
 $F \colon M \to N$ pürüzsüz olsun, $m = \dim M$ ve $n = \dim N$ ve $p \in M$ olsun.
 
 1. $F$, $p$ noktasında bir daldırma ise $p$ ve $F(p)$ noktalarında öyle haritalar vardır ki bunlarda $F$, $(x^1, \dots, x^m) \mapsto (x^1, \dots, x^m, 0, \dots, 0)$ dönüşümüdür.

@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/G6-riemann-surfaces/00-front/01-g6-how-to-use.md
-source_hash: "0fa2f521"
+source_hash: "bc86c315"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Bir teoremi okumadan önce hesap yapın. Beş yüzey her bölümde geri gelir ve
 
 Her bölüm kendi nesnesini, Bölüm 2'deki cinsten Bölüm 10'daki yedigenlerle döşemeye kadar, bu beşi üzerinde hesaplar. Cevaplar kısadır. $y^2 = x^5 - 1$ üzerinde $L(n\infty)$ uzayının tabanı, $j \leq 1$ ve $2i + 5j \leq n$ olan $x^i y^j$'lerdir, dolayısıyla $l(3\infty) = 2$'dir ve $\infty$'daki 1 ve 3 kutup mertebeleri eksiktir. Genel bir teoremi okumadan önce onu beşinden birinde kontrol edin. Sonra genel ispatın, örneğin göstermediği neyi yapması gerektiğini sorun. Metin de aynısını yapar.
 
-Yaprakları çizin. Bu kitabın çoğu yüzeyi, yaprakların buluştuğu dal noktalarıyla küreyi birkaç kez örter. Düzlemdeki dal değerlerini, aralarındaki kesimleri ve kesimlerin üzerindeki yaprakları çizin. Her dal değerinin çevresinde küçük bir ilmeği izleyin ve yaprakları nasıl permüte ettiğini yazın. Bu permütasyonlar cinsi, periyotları ve kanonik homoloji tabanını verir.
+Yaprakları çizin. Bu kitabın çoğu yüzeyi, yaprakların buluştuğu dallanma noktalarıyla küreyi birkaç kez örter. Düzlemdeki dal değerlerini, aralarındaki kesimleri ve kesimlerin üzerindeki yaprakları çizin. Her dal değerinin çevresinde küçük bir ilmeği izleyin ve yaprakları nasıl permüte ettiğini yazın. Bu permütasyonlar cinsi, periyotları ve kanonik homoloji tabanını verir.
 
 Küçük bir durumu elle yaptıktan sonra bölümün programını çalıştırın. Bölüm 8'in programı $y^2 = x^5 - 1$ bağıntısını, $\infty$'daki kutup mertebesi en çok 10 olan ve boyutu 9 olan bir uzayda bulunan on tane $x^i y^j$ tek terimlisinden yeniden bulur. Bölüm 10'un programı $X_0(N)$'nin cinsinin $N = 1$'den 10'a kadar ve 12, 13, 16, 18 ve 25 için 0, $N = 11$ için 1 olduğunu bulur.
 

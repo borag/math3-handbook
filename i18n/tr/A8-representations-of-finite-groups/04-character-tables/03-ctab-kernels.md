@@ -1,7 +1,7 @@
 ---
 title: "Çekirdekler ve normal alt gruplar"
 source: content/A8-representations-of-finite-groups/04-character-tables/03-ctab-kernels.md
-source_hash: "59974a23"
+source_hash: "e230b76b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $N$, $G$'nin bir normal alt grubu ve $\pi: G \to G/N$ bölüm dönüşümü olsu
 Bir **karakterin yükseltmesi** (lift of a character) şöyle tanımlanır: $G/N$'nin bir $\psi$ karakterinin $G$'ye yükseltmesi, $\tilde{\chi}(g) = \psi(gN)$ olan $\tilde{\chi} = \psi \circ \pi$ karakteridir.
 :::
 
-::: proposition prop:ctab-lift (Yükseltme birebir örten bir dönüşümdür)
+::: proposition prop:ctab-lift (Yükseltme birebir örten bir dönüşümdür) {lean="none: the proof needs that a representation of G/N is irreducible exactly when its lift to G is, which is left to a later pass"}
 $\psi \mapsto \psi \circ \pi$ dönüşümü, $\operatorname{Irr}(G/N)$'den, $N \subseteq \ker\chi$ olan $\chi \in \operatorname{Irr}(G)$ karakterlerinin kümesi üzerine birebir örten bir dönüşümdür. Dereceleri korur.
 :::
 
@@ -50,7 +50,7 @@ Demek ki $G/N$'nin tablosu $G$'nin tablosunun içinde durur. Satırları, çekir
 
 ## Tablodan normal alt gruplar
 
-::: theorem thm:ctab-normal-subgroups (Tablodan normal alt gruplar)
+::: theorem thm:ctab-normal-subgroups (Tablodan normal alt gruplar) {lean="none: the proof needs that the kernels of the irreducible characters meet in the trivial subgroup, which rests on the decomposition of the regular representation and is left to a later pass"}
 $G$'nin normal alt grupları tam olarak, $S \subseteq \operatorname{Irr}(G)$ alt kümeleri için $\bigcap_{\chi \in S}\ker\chi$ kesişimleridir; boş kesişim $G$'ye eşit alınır.
 :::
 
@@ -64,7 +64,7 @@ Tablo her çekirdeği sınıfların bir birleşimi olarak verir, böylece her no
 $S_4$'ün tablodan normal alt grupları. Her karakterden çekirdeğine bir ok gider: $1$'den $S_4$'e, $\operatorname{sgn}$'den $A_4$'e, $\chi_2$'den $V_4$'e, sadık olan $\chi_3$ ve $\chi_3'$ karakterlerinden $1$'e. Kesişimler yeni bir şey vermez; bu yüzden bütün normal alt gruplar $1 \subset V_4 \subset A_4 \subset S_4$'tür ve mertebeleri $1, 4, 12, 24$'tür.
 :::
 
-::: corollary cor:ctab-simple (Tablodan basitlik)
+::: corollary cor:ctab-simple (Tablodan basitlik) {lean="none: the proof needs that the kernels of the irreducible characters meet in the trivial subgroup, which rests on the decomposition of the regular representation and is left to a later pass"}
 Bir $G \ne 1$ grubu ancak ve ancak $1$ dışındaki her indirgenemez karakteri sadık ise, yani her $\chi \ne 1$ ve her $g \ne 1$ için $\chi(g) \ne \chi(1)$ ise basittir.
 :::
 
@@ -76,7 +76,7 @@ Her $\chi \ne 1$ sadık ise çekirdeklerin her kesişimi $1$ ya da $G$'dir ve @t
 
 Tablodan iki alt grup daha okunur. Birincisi sütunları kullanır.
 
-::: proposition prop:ctab-centre (Tablodan merkez)
+::: proposition prop:ctab-centre (Tablodan merkez) {lean="none: the proof needs that the kernels of the irreducible characters meet in the trivial subgroup, which rests on the decomposition of the regular representation and is left to a later pass"}
 Bir $g$ elemanı ancak ve ancak her $\chi \in \operatorname{Irr}(G)$ için $|\chi(g)| = \chi(1)$ ise $Z(G)$ içindedir.
 :::
 
@@ -88,7 +88,7 @@ Eşitlik ancak ve ancak her $\chi$ için $|\chi(g)| = \chi(1)$ ise geçerlidir. 
 
 Merkez aynı zamanda büyüklüğü $1$ olan sınıfların birleşimidir ve sınıf büyüklükleri sütunlardan gelir. Önerme daha fazlasını söyler: $g$ merkezî ise her indirgenemez $\rho$ için $\rho(g)$ bir skalerdir; bu, @cor:rgal-center-scalar sonucudur.
 
-::: proposition prop:ctab-derived (Tablodan komütatör alt grubu)
+::: proposition prop:ctab-derived (Tablodan komütatör alt grubu) {lean="none: the proof needs that the kernels of the irreducible characters meet in the trivial subgroup, which rests on the decomposition of the regular representation and is left to a later pass"}
 Komütatör alt grubu $G' = \bigcap_{\chi(1) = 1}\ker\chi$, yani doğrusal karakterler üzerinden kesişimdir. $|G : G'|$ indeksi, doğrusal karakterlerin sayısıdır.
 :::
 

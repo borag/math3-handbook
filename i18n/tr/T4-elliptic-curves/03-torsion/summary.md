@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/T4-elliptic-curves/03-torsion/summary.md
-source_hash: "78b3a998"
+source_hash: "1dfccad4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
