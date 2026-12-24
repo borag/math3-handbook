@@ -1,0 +1,3 @@
+# The labels of figs/P8/p8-sgv-opening.py in Turkish.
+'(a)~the law: $\mathbb{P}(H = k)$': '(a)~dağılım: $\mathbb{P}(H = k)$'
+'(b)~the tail: $\mathbb{P}(H \ge 500 + t)$': '(b)~kuyruk: $\mathbb{P}(H \ge 500 + t)$'
