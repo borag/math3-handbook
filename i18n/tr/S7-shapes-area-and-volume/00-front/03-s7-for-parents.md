@@ -18,7 +18,7 @@ $\pi$ sayısı bir ölçüm olarak girer ve yaklaşık 3.14'tür. Kitap, $\pi$ s
 
 Türkiye'de açı ölçme, üçgen çeşitleri, dikdörtgenin çevre uzunluğu ve alanı 5. sınıfta işlenir. Yamuğun ve dairenin alanı ile dikdörtgenler prizmasının açınımı, yüzey alanı ve hacmi 7. sınıf konularıdır.
 
-## Üç sık güçlük
+## Sık karşılaşılan üç güçlük
 
 Bu hatalar çocuklarda da yetişkinlerde de yaygındır ve zayıf bir öğrencinin belirtisi değildir. Her bölümdeki “Aileler için” notu, bölümün hedefini, sık görülen hataları ve nasıl yardım edileceğini verir.
 
