@@ -10,7 +10,7 @@ Bu kitap büyük sayılar hakkında. S2'de bine kadar saydınız, S3'te çarpım
 
 Bu, tek başınıza okuyabileceğiniz ilk kitap. Cümleler kısa, her sayfada sorular var ve cevaplar kitabın içinde, böylece kendi çalışmanızı kontrol edebilirsiniz. Kitabı bir arkadaşınızla da okuyun: bir resmi birbirinize anlatın, oyunları birlikte oynayın.
 
-Bu kitabın bazı okurları yetişkin. Belki 46'yı 25 ile kâğıt üzerinde çarpabiliyorsunuz ama ikinci satırın neden bir basamak sola kaydığını bilmiyorsunuz. Belki cevabında 0 olan bir uzun bölmede hâlâ hata yapıyorsunuz. Bu kitap sizin için de. Çocuklar için yazılmış metni olduğu gibi okuyun: her yöntem bir resimden gelir ve nedeni de o resimdir. Aileler ve öğretmenler için yazılan not (@sec:s4-for-parents) kitabın planını daha ayrıntılı anlatır.
+Bu kitabın bazı okurları yetişkin. Belki 46'yı 25 ile kâğıt üzerinde çarpabiliyorsunuz ama ikinci satırın neden bir basamak sola kaydığını bilmiyorsunuz. Belki cevabında 0 olan bir yazılı bölmede hâlâ hata yapıyorsunuz. Bu kitap sizin için de. Çocuklar için yazılmış metni olduğu gibi okuyun: her yöntem bir resimden gelir ve nedeni de o resimdir. Aileler ve öğretmenler için yazılan not (@sec:s4-for-parents) kitabın planını daha ayrıntılı anlatır.
 
 ## Neden okumalı
 

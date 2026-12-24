@@ -65,7 +65,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ord-change
-$50 - (4 \times 5 + 20) = 50 - (20 + 20) = 50 - 40 = 10$. Para üstü 10'dur. $50 - 4 \times 5 - 20 = 10$ satırı da doğrudur.
+$50 - (4 \times 5 + 20) = 50 - (20 + 20) = 50 - 40 = 10$. Para üstü 10 liradır. $50 - 4 \times 5 - 20 = 10$ satırı da doğrudur.
 :::
 
 ::: solution exr:ord-ben-error
@@ -93,11 +93,11 @@ Parantez olmadan değer, bir çarpım artı bir sayıdır: $2 \times 3 + 4 = 10$
 :::
 
 ::: hint exr:ord-take-back
-Önce parantezin içindeki değeri bulun. Sonra 20 ödeyip 5 geri aldığınız bir dükkânı düşünün.
+Önce parantezin içindeki değeri bulun. Sonra 20 lira ödeyip 5 lira geri aldığınız bir dükkânı düşünün.
 :::
 
 ::: solution exr:ord-take-back
-$50 - (20 - 5) = 50 - 15 = 35$ ama $50 - 20 - 5 = 30 - 5 = 25$. Canan haklı değil. Hikâye: Canan'ın 50'si var. Bir kitap için 20 ödüyor ve dükkân ona 5 geri veriyor. Elinde $50 - 20 + 5 = 35$ kalır.
+$50 - (20 - 5) = 50 - 15 = 35$ ama $50 - 20 - 5 = 30 - 5 = 25$. Canan haklı değil. Hikâye: Canan'ın 50 lirası var. Bir kitap için 20 lira ödüyor ve dükkân ona 5 lira geri veriyor. Elinde $50 - 20 + 5 = 35$ lira kalır.
 :::
 
 ::: hint exr:ord-many-values

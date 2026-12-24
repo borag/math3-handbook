@@ -12,7 +12,7 @@ Biliyor musunuz? Uzun zaman önce birçok insan büyük sayıları “kafes” d
 
 ## Buradan nereye
 
-Bölüm 6'da büyük sayıları böleceksiniz. Uzun bölmenin her adımı $24 \times 3$ gibi bir çarpım kullanır. Bölüm 11'de çarpımları hesaplamadan önce tahmin edeceksiniz. S6'da ondalık gösterimleri çarpacaksınız ve bu çarpımlar da aynı satırları kullanır. Daha sonra, S11'de ızgaranın dört parçası bir ad alır: dağılma özelliği. Zeminimiz için bu özellik şunu söyler: $(40 + 6) \times (20 + 5) = 40 \times 20 + 40 \times 5 + 6 \times 20 + 6 \times 5$.
+Bölüm 6'da büyük sayıları böleceksiniz. Yazılı bölmenin her adımı $24 \times 3$ gibi bir çarpım kullanır. Bölüm 11'de çarpımları hesaplamadan önce tahmin edeceksiniz. S6'da ondalık gösterimleri çarpacaksınız ve bu çarpımlar da aynı satırları kullanır. Daha sonra, S11'de ızgaranın dört parçası bir ad alır: dağılma özelliği. Zeminimiz için bu özellik şunu söyler: $(40 + 6) \times (20 + 5) = 40 \times 20 + 40 \times 5 + 6 \times 20 + 6 \times 5$.
 
 ## Çocukla birlikte okuyan yetişkin için
 

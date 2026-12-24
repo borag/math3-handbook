@@ -51,7 +51,7 @@ $7.5 \div 1.5$ işlemini bulun. Bölenin 1 ondalık basamağı var, bu yüzden i
 :::
 
 ::: example ex:ddiv-long-scaled (Daha uzun bir bölme)
-$9.36 \div 0.4$ işlemini bulun. İki sayıyı da 10 ile çarpın: $93.6 \div 4$. Uzun bölme 23.4 verir. Kontrol edin: $23.4 \times 0.4 = 9.36$.
+$9.36 \div 0.4$ işlemini bulun. İki sayıyı da 10 ile çarpın: $93.6 \div 4$. Yazılı bölme 23.4 verir. Kontrol edin: $23.4 \times 0.4 = 9.36$.
 :::
 
 ::: example ex:ddiv-whole-by-decimal (Ondalık gösterimle bölünen bir doğal sayı)

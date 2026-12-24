@@ -39,7 +39,7 @@ Her kutuya $+$, $-$ ya da $\times$ yazın. Parantez kullanmayın. (a) $4 \;\squa
 :::
 
 ::: exercise exr:ord-change {level=2}
-Kim tanesi 5 olan 4 kalem ve fiyatı 20 olan bir kitap alıyor. 50'lik bir kâğıt parayla ödüyor. Para üstü için tek bir ifade yazın ve değerini bulun.
+Kim tanesi 5 lira olan 4 kalem ve fiyatı 20 lira olan bir kitap alıyor. 50 liralık bir kâğıt parayla ödüyor. Para üstü için tek bir ifade yazın ve değerini bulun.
 :::
 
 ::: exercise exr:ord-ben-error {level=2}

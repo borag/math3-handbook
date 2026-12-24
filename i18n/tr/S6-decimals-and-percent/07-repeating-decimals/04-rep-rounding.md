@@ -46,7 +46,7 @@ Oyun için sekiz kesir kartı. Boyalı kartlardaki ondalık gösterimler devrede
 
 1. Kartları yüzü aşağı bakacak biçimde bir deste yapın.
 2. Sıra size geldiğinde bir kart çekin. “Biter” ya da “devreder” deyin. Sonra gerekçenizi paydaya uygulanan testle verin. Önce kesri en sade biçime getirmeyi unutmayın.
-3. Arkadaşınız bir uzun bölmeyle ya da hesap makinesiyle kontrol eder.
+3. Arkadaşınız bir yazılı bölmeyle ya da hesap makinesiyle kontrol eder.
 4. Doğru sözcüğü doğru gerekçeyle söylerseniz 1 puan alırsınız. Ondalık gösterim bitiyorsa ve onu yazarsanız 1 puan daha alırsınız.
 5. Her oyuncu 8 tur oynadıktan sonra daha çok puanı olan kazanır.
 

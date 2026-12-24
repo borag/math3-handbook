@@ -11,7 +11,7 @@ Her cevabı bulun. Neyi paylaştığınızı söyleyin. (a) $0.8 \div 2$ (b) $0.
 :::
 
 ::: exercise exr:ddiv-long {level=1}
-Uzun bölme kullanın. Her cevabı bir çarpmayla kontrol edin. (a) $8.4 \div 4$ (b) $6.75 \div 5$ (c) $9.12 \div 3$
+Yazılı bölme kullanın. Her cevabı bir çarpmayla kontrol edin. (a) $8.4 \div 4$ (b) $6.75 \div 5$ (c) $9.12 \div 3$
 :::
 
 ::: exercise exr:ddiv-past {level=1}
@@ -75,7 +75,7 @@ Bir kâğıt şeridin uzunluğu 4.5 cm. Canan şeridi 0.5 cm'lik parçalara kesi
 :::
 
 ::: exercise exr:ddiv-two-thirds {level=3}
-$2 \div 3$ işlemini uzun bölmeyle bulun. 2'yi 2.0000 olarak yazın. Kalanlarda ne görüyorsunuz? Bölme hiç bitecek mi? Nedenini söyleyin.
+$2 \div 3$ işlemini yazılı bölmeyle bulun. 2'yi 2.0000 olarak yazın. Kalanlarda ne görüyorsunuz? Bölme hiç bitecek mi? Nedenini söyleyin.
 :::
 
 ## Konuşalım

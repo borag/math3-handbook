@@ -73,7 +73,7 @@ $32 \times 28 = 256 + 640 = 896$ koltuk.
 :::
 
 ::: solution exr:lmul-tickets
-$125 \times 36 = 750 + 3750 = 4500$.
+$125 \times 36 = 750 + 3750 = 4500$ lira.
 :::
 
 ::: solution exr:lmul-estimate

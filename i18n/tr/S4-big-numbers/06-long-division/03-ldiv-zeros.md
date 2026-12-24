@@ -19,7 +19,7 @@ $816 \div 8$ işlemini bulun. @fig:s4-ldiv-zeros (a) içindeki resme bakın.
 Bölüm 102'dir. Her tepsiye 1 yüzlük, 2 birlik düşer, hiç onluk düşmez.
 
 ::: figure fig:s4-ldiv-zeros {fig=s4-ldiv-zeros width=0.85}
-Bölümünde 0 olan iki uzun bölme. (a) $816 \div 8 = 102$. (b) $1236 \div 4 = 309$. 0, paylaştırılamayacak kadar küçük kalan bir basamağın yerini tutar.
+Bölümünde 0 olan iki yazılı bölme. (a) $816 \div 8 = 102$. (b) $1236 \div 4 = 309$. 0, paylaştırılamayacak kadar küçük kalan bir basamağın yerini tutar.
 :::
 
 @fig:s4-ldiv-zeros içinde 0'lı adım kısadır: 1 onluk paylaştırmak için çok azdır, bu yüzden üste 0 yazarız ve hemen sıradaki rakamı aşağı indiririz. Resimde 16, 816'nın altında tek bir satırdır.

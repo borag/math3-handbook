@@ -47,7 +47,7 @@ Bir salonda 32 sıra koltuk var ve her sırada 28 koltuk var. Salonda kaç koltu
 :::
 
 ::: exercise exr:lmul-tickets {level=2}
-Bir gösterinin bileti 125 tutuyor. Bir sınıf 36 bilet alıyor. Ne kadar öderler?
+Bir gösterinin bileti 125 lira. Bir sınıf 36 bilet alıyor. Kaç lira öderler?
 :::
 
 ::: exercise exr:lmul-estimate {level=2}

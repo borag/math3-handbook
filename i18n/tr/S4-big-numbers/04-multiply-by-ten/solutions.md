@@ -53,7 +53,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:tens4-coins
-10'luk 48 madenî para $48 \times 10 = 480$ eder. 100'lük 48 madenî para $48 \times 100 = 4800$ eder.
+10 liralık 48 madenî para $48 \times 10 = 480$ lira eder. 100 liralık 48 madenî para $48 \times 100 = 4800$ lira eder.
 :::
 
 ::: solution exr:tens4-tens-hundreds

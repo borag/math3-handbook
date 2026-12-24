@@ -1,5 +1,5 @@
 ---
-title: Uzun bölme
+title: Yazılı bölme
 source: content/S4-big-numbers/06-long-division/index.md
 source_hash: "60e928a2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -25,7 +25,7 @@ Eren'in yolu iyi bir başlangıçtı. Her sınıfa 100 kitap verdi, sonra 50 kit
 Bu bölümde şunları öğreneceksiniz:
 
 - büyük bir sayıyı onluk taban blokları ile yüzlüklerden birliklere doğru paylaştırmak ve artanı bir sonraki basamağa çevirmek, örneğin 3 yüzlüğü 30 onluğa;
-- büyük bir sayıyı tek basamaklı bir sayıya kâğıt üzerinde uzun bölmeyle bölmek, örneğin $936 \div 6 = 156$;
+- büyük bir sayıyı tek basamaklı bir sayıya yazılı bölmeyle bölmek, örneğin $936 \div 6 = 156$;
 - bir basamak paylaştırılamayacak kadar küçükse bölüme 0 yazmak, örneğin $816 \div 8 = 102$;
 - bir bölmeyi çarpmayla kontrol etmek: bölüm çarpı bölen, artı kalan, bölüneni verir;
 - iki basamaklı bir sayıya bölmek ve her rakamı bir tahminle bulmak, örneğin $936 \div 12 = 78$;
@@ -36,5 +36,5 @@ Bu bölümde şunları öğreneceksiniz:
 Çarpım tablosundaki [[division|bölme]] işlemlerini biliyorsunuz (S3, Bölüm 6). Kalanlı bölme yapabiliyorsunuz, örneğin $14 \div 4 = 3 \text{ kalan } 2$. Kalanın bölenden küçük olduğunu da biliyorsunuz (S3, Bölüm 7). Alt alta çıkarma yapabiliyorsunuz (S2, Bölüm 6). Büyük sayıları alt alta çarpabiliyorsunuz (Bölüm 5), 10 ve 100 ile de çarpabiliyorsunuz (Bölüm 4).
 
 ::: note {for=parents}
-Bu bölüm, bölmenin yazılı yöntemini onluk taban blokları ile paylaştırmadan kurar. Çocuk önce yüzlükleri paylaştırır, artan yüzlükleri onluklara çevirir, onlukları paylaştırır ve böyle devam eder. Yazılı uzun bölme bu paylaştırmanın kaydıdır. Yazılı çalışmanın her adımı bir anlam kazanana kadar çocuğun blokları ya da çizimleri kullanmasına izin verin. İki nokta özen ister: bir basamak paylaştırılamayacak kadar küçük olduğunda bölüme yazılan 0 ve bölen iki basamaklı olduğunda her rakamın seçimi. Her bölme bir çarpma kontrolüyle biter.
+Bu bölüm, bölmenin yazılı yöntemini onluk taban blokları ile paylaştırmadan kurar. Çocuk önce yüzlükleri paylaştırır, artan yüzlükleri onluklara çevirir, onlukları paylaştırır ve böyle devam eder. Yazılı bölme bu paylaştırmanın kaydıdır. Yazılı çalışmanın her adımı bir anlam kazanana kadar çocuğun blokları ya da çizimleri kullanmasına izin verin. İki nokta özen ister: bir basamak paylaştırılamayacak kadar küçük olduğunda bölüme yazılan 0 ve bölen iki basamaklı olduğunda her rakamın seçimi. Her bölme bir çarpma kontrolüyle biter. Türkiye'de okulda bölen sağa, bölüm de bölenin altına yazılır. Bu kitap böleni sola, bölümü üste yazar. Adımlar ve sonuç aynıdır. Çocuk ödevinde okulun düzenini kullansın.
 :::

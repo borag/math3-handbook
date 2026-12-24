@@ -30,12 +30,12 @@ Daha yakın bir tahmin için 936'ya yakın, 6 ile yapılan bir çarpım arayın.
 
 ## Kaç basamaklı?
 
-Bir tahmin, bölümün kaç basamaklı olduğunu söyler. Bu, uzun bölmede sık yapılan bir hatayı bulur.
+Bir tahmin, bölümün kaç basamaklı olduğunu söyler. Bu, yazılı bölmede sık yapılan bir hatayı bulur.
 
 Eren $816 \div 8$ işlemini yapıyor ve 12 buluyor. Tahmin: $8 \times 100 = 800$ ve bu sayı 816'ya yakındır. Bölüm yaklaşık 100'dür. Bu bölüm 3 basamaklıdır, 12 ise yalnızca 2 basamaklı. Eren işlemine yeniden bakıyor. 8 yüzlükten sonra 1 onluğu kalmış ve 1 onluk 8'den küçüktür. Onlar basamağına 0 yazmamış. Demek ki $816 \div 8 = 102$'dir.
 
 ::: pitfall pit:est4-lost-zero (Bölümde kaybolan sıfır)
-Uzun bölmenin bir adımı 0 verirse, 0'ı bölüme yazmalısınız. Yazmazsanız öbür rakamlar yanlış basamaklara kayar ve bölüm on kat küçük çıkar. Önce tahmin edin ve tahminin basamaklarını sayın.
+Yazılı bölmenin bir adımı 0 verirse, 0'ı bölüme yazmalısınız. Yazmazsanız öbür rakamlar yanlış basamaklara kayar ve bölüm on kat küçük çıkar. Önce tahmin edin ve tahminin basamaklarını sayın.
 :::
 
 ::: check chk:est4-quotients

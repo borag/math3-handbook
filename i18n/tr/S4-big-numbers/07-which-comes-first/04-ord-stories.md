@@ -10,15 +10,15 @@ S3, Bölüm 11'de iki adımlı hikâyeleri çözdünüz. Her adım için ayrı b
 
 ## Parantez gerekmediğinde
 
-Canan'ın 50'lik bir kâğıt parası var. Tanesi 8 olan 3 defter alıyor. Ne kadar para üstü alır? @fig:s4-ord-change-bar hikâyeyi bir şerit olarak gösteriyor.
+Canan'ın 50 liralık bir kâğıt parası var. Tanesi 8 lira olan 3 defter alıyor. Ne kadar para üstü alır? @fig:s4-ord-change-bar hikâyeyi bir şerit olarak gösteriyor.
 
 ::: figure fig:s4-ord-change-bar {fig=s4-ord-change-bar width=0.85}
-Canan'ın 50'lik kâğıt parası bir şerit olarak. 8'lik üç parça defterlerdir. Soru işaretli parça para üstüdür.
+Canan'ın 50 liralık kâğıt parası bir şerit olarak. 8 liralık üç parça defterlerdir. Soru işaretli parça para üstüdür.
 :::
 
 İlk adım defterlerin tutarıdır: $3 \times 8$. İkinci adım bu tutarı 50'den çıkarır. Tek ifadeyle:
 $$50 - 3 \times 8 = 50 - 24 = 26.$$
-Canan 26 para üstü alır. Burada parantez gerekmez. İşlem önceliğine göre çarpım önce yapılır ve hikâyenin ilk adımı da budur.
+Canan 26 lira para üstü alır. Burada parantez gerekmez. İşlem önceliğine göre çarpım önce yapılır ve hikâyenin ilk adımı da budur.
 
 ## Parantez gerektiğinde
 
@@ -44,9 +44,9 @@ Eren, Kim'in hikâyesini $15 + 9 \div 4$ diye yazıyor. İşlem önceliğine gö
 4. Değeri bulun ve hikâyeyle kontrol edin.
 
 ::: example ex:ord-shop (İki tür şey)
-Eren tanesi 5 olan 2 kalem ve tanesi 10 olan 3 cetvel alıyor. 50'lik bir kâğıt parayla ödüyor. Para üstü için tek bir ifade yazın.
+Eren tanesi 5 lira olan 2 kalem ve tanesi 10 lira olan 3 cetvel alıyor. 50 liralık bir kâğıt parayla ödüyor. Para üstü için tek bir ifade yazın.
 
-*Cevap.* Kalemler $2 \times 5$, cetveller $3 \times 10$ tutar. Tutarın tamamını 50'den çıkarmak için tutarı parantez içine alırız:
+*Cevap.* Kalemler $2 \times 5$, cetveller $3 \times 10$ lira tutar. Tutarın tamamını 50'den çıkarmak için tutarı parantez içine alırız:
 $$50 - (2 \times 5 + 3 \times 10) = 50 - (10 + 30) = 50 - 40 = 10.$$
 Eren 10 para üstü alır. @prop:ord-take-two ile şöyle de yazabilirsiniz: $50 - 2 \times 5 - 3 \times 10 = 50 - 10 - 30 = 10$.
 :::

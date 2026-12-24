@@ -19,7 +19,7 @@ Metre bölmeli bir cetvelin üzerinde 7 m'lik bir kurdele. Kurdele, her biri 1.7
 7'yi 7.00 diye yazarız. Bu sayıyı değiştirmez: 7 birlik 70 onda birdir ve 70 onda bir 700 yüzde birdir. Şimdi bölme ondalık noktadan sonrasına devam edebilir. @fig:ddiv-long-7by4 içindeki resme bakın.
 
 ::: figure fig:ddiv-long-7by4 {fig=s6-ddiv-long-7by4 width=0.4}
-$7.00 \div 4 = 1.75$ uzun bölmesi.
+$7.00 \div 4 = 1.75$ yazılı bölmesi.
 :::
 
 - 7 birliği 4'e bölünce 1 birlik olur, kalan 3 birliktir.
@@ -49,11 +49,11 @@ S5, Bölüm 10'da bir kesrin bir bölme olduğunu görmüştünüz: $\frac{3}{4}
 :::
 
 ::: proposition prop:ddiv-fraction-division (Kesir bir bölmedir)
-$b$ sıfırdan farklı olmak üzere $a$ ve $b$ doğal sayıları için $\frac{a}{b}$ kesri ile $a \div b$ bölümü aynı sayıdır. Bu yüzden $a$'nın $b$'ye noktadan sonrasına devam eden uzun bölmesi, $\frac{a}{b}$ kesrinin ondalık gösterimini verir.
+$b$ sıfırdan farklı olmak üzere $a$ ve $b$ doğal sayıları için $\frac{a}{b}$ kesri ile $a \div b$ bölümü aynı sayıdır. Bu yüzden $a$'nın $b$'ye noktadan sonrasına devam eden yazılı bölmesi, $\frac{a}{b}$ kesrinin ondalık gösterimini verir.
 :::
 
 ::: proof (Neden işe yarar)
-$a$ bütünü $b$ eşit paya paylaştırın. Her bütünü $b$ eşit parçaya kesin ve her bütünün bir parçasını her paya verin. Böylece her pay, büyüklüğü $\frac{1}{b}$ olan $a$ parçadır, bu da $\frac{a}{b}$ eder. @fig:ddiv-three-quarters içinde 3 bütün 4 kişiye paylaştırılıyor. Bir pay her bütünden bir blok alır, yani $\frac{1}{4}$ büyüklüğünde 3 blok, bu da $\frac{3}{4}$ eder. 3 blok birlikte bir yüzlük karenin 75 hücresini doldurur, bu yüzden $\frac{3}{4} = 0.75$ olur. Uzun bölme aynı payı onda birler, yüzde birler ve binde birler cinsinden bulur.
+$a$ bütünü $b$ eşit paya paylaştırın. Her bütünü $b$ eşit parçaya kesin ve her bütünün bir parçasını her paya verin. Böylece her pay, büyüklüğü $\frac{1}{b}$ olan $a$ parçadır, bu da $\frac{a}{b}$ eder. @fig:ddiv-three-quarters içinde 3 bütün 4 kişiye paylaştırılıyor. Bir pay her bütünden bir blok alır, yani $\frac{1}{4}$ büyüklüğünde 3 blok, bu da $\frac{3}{4}$ eder. 3 blok birlikte bir yüzlük karenin 75 hücresini doldurur, bu yüzden $\frac{3}{4} = 0.75$ olur. Yazılı bölme aynı payı onda birler, yüzde birler ve binde birler cinsinden bulur.
 :::
 
 Bölmenin ondalık gösterime çevirdiği başka kesirler şunlardır:

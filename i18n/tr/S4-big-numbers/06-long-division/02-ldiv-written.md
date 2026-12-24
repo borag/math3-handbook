@@ -1,5 +1,5 @@
 ---
-title: Kâğıt üzerinde uzun bölme
+title: Kâğıt üzerinde bölme
 source: content/S4-big-numbers/06-long-division/02-ldiv-written.md
 source_hash: "c75e2fab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -12,10 +12,10 @@ Bloklar paylaştırmanın neden işe yaradığını gösterir ama yer kaplar ve 
 
 $936 \div 6 = 156$ işleminde böldüğümüz sayı olan 936, **bölünen**dir. Bölerken kullandığımız sayı olan 6, **bölen**dir. Cevap olan 156, **bölüm**dür. Sonunda bir şey artarsa bu, S3'te olduğu gibi kalandır.
 
-İşlemi @fig:s4-ldiv-layout içindeki gibi yazarız. Bölen, eğri bir çizginin soluna yazılır. Bölünen bir çizginin altında durur. Bölüm çizginin üstüne yazılır, her basamağın üzerine bir rakam gelir. Kâğıt üzerinde bölmenin bu yoluna **uzun bölme** denir.
+İşlemi @fig:s4-ldiv-layout içindeki gibi yazarız. Bölen, eğri bir çizginin soluna yazılır. Bölünen bir çizginin altında durur. Bölüm çizginin üstüne yazılır, her basamağın üzerine bir rakam gelir. Kâğıt üzerinde bölmenin bu yoluna **yazılı bölme** denir. Okulda aynı işlemi başka bir düzenle yazarsınız: bölen sağda durur, bölüm de bölenin altına yazılır. Adımlar ve sonuç aynıdır.
 
 ::: figure fig:s4-ldiv-layout {fig=s4-ldiv-layout width=0.75}
-936'nın 6'ya uzun bölmesi. Bölen olan 6 solda, bölünen olan 936 çizginin altında, bölüm olan 156 ise üstte yer alır. 936'nın altındaki satırlar paylaştırmanın adımlarıdır.
+936'nın 6'ya yazılı bölmesi. Bölen olan 6 solda, bölünen olan 936 çizginin altında, bölüm olan 156 ise üstte yer alır. 936'nın altındaki satırlar paylaştırmanın adımlarıdır.
 :::
 
 ## Dört adım, tekrar tekrar
@@ -32,7 +32,7 @@ Sonra dört adım yeniden gelir. Bölün: 33 onluk 6 tepsiye paylaştırılınca
 @fig:s4-ldiv-cycle dört adımı bir halka olarak gösteriyor.
 
 ::: figure fig:s4-ldiv-cycle {fig=s4-ldiv-cycle width=1}
-Uzun bölmenin dört adımı: bölün, çarpın, çıkarın ve sıradaki rakamı aşağı indirin. Sonra yeniden bölün. Rakam kalmayınca durun.
+Yazılı bölmenin dört adımı: bölün, çarpın, çıkarın ve sıradaki rakamı aşağı indirin. Sonra yeniden bölün. Rakam kalmayınca durun.
 :::
 
 ::: proposition prop:ldiv-steps (Dört adım)
@@ -50,7 +50,7 @@ $168 \div 7$ işlemini kâğıt üzerinde bulun. @fig:s4-ldiv-steps (a) içindek
 :::
 
 ::: figure fig:s4-ldiv-steps {fig=s4-ldiv-steps width=0.85}
-İki uzun bölme. (a) $168 \div 7 = 24$: 1'in üzerine rakam yazılmaz. (b) $757 \div 4 = 189 \text{ kalan } 1$: en alttaki 1, kalandır.
+İki yazılı bölme. (a) $168 \div 7 = 24$: 1'in üzerine rakam yazılmaz. (b) $757 \div 4 = 189 \text{ kalan } 1$: en alttaki 1, kalandır.
 :::
 
 ::: example ex:ldiv-757-paper (Sonda bir kalan)
@@ -62,7 +62,7 @@ Canan $757 \div 4$ işlemini yapıyor. 35 onluk için 7 yazıyor, çünkü $4 \t
 :::
 
 ::: check chk:ldiv-written
-1. $846 \div 6$ işlemini uzun bölmeyle bulun. Bölüneni, böleni ve bölümü söyleyin.
+1. $846 \div 6$ işlemini yazılı bölmeyle bulun. Bölüneni, böleni ve bölümü söyleyin.
 2. $952 \div 7$ işlemini bulun.
 3. $695 \div 4$ işlemini bulun. Kalan kaçtır?
 :::

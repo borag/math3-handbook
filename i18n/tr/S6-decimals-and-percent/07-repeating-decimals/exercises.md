@@ -15,7 +15,7 @@ Payda üzerindeki testi kullanın. Ondalık gösterim sonlu mu, değil mi? (a) $
 :::
 
 ::: exercise exr:rep-long {level=1}
-Her ondalık gösterimi bir uzun bölmeyle bulun. Üstü çizgili olarak yazın. (a) $\frac{4}{9}$ (b) $\frac{7}{3}$ (c) $\frac{5}{6}$
+Her ondalık gösterimi bir yazılı bölmeyle bulun. Üstü çizgili olarak yazın. (a) $\frac{4}{9}$ (b) $\frac{7}{3}$ (c) $\frac{5}{6}$
 :::
 
 ::: exercise exr:rep-bar {level=1}
@@ -35,15 +35,15 @@ Her ondalık gösterimi noktadan sonra sekiz rakamla yazın. (a) $0.\overline{4}
 :::
 
 ::: exercise exr:rep-ninths {level=2}
-$\frac{1}{9}$, $\frac{2}{9}$ ve $\frac{4}{9}$ kesirlerini uzun bölmeyle bulun. Nasıl bir örüntü görüyorsunuz? Bu örüntüyü kullanarak $\frac{7}{9}$ kesrini bölme yapmadan yazın.
+$\frac{1}{9}$, $\frac{2}{9}$ ve $\frac{4}{9}$ kesirlerini yazılı bölmeyle bulun. Nasıl bir örüntü görüyorsunuz? Bu örüntüyü kullanarak $\frac{7}{9}$ kesrini bölme yapmadan yazın.
 :::
 
 ::: exercise exr:rep-sevenths {level=2}
-@fig:rep-cycle içindeki kalanlar çemberini kullanarak $\frac{3}{7}$ ve $\frac{6}{7}$ kesirlerini devirli ondalık gösterim olarak yazın. Bunlardan birini bir uzun bölmeyle kontrol edin.
+@fig:rep-cycle içindeki kalanlar çemberini kullanarak $\frac{3}{7}$ ve $\frac{6}{7}$ kesirlerini devirli ondalık gösterim olarak yazın. Bunlardan birini bir yazılı bölmeyle kontrol edin.
 :::
 
 ::: exercise exr:rep-elevenths {level=2}
-$\frac{1}{11}$, $\frac{2}{11}$ ve $\frac{3}{11}$ kesirlerini bulun. Nasıl bir örüntü görüyorsunuz? Bu örüntüyle $\frac{5}{11}$ kesrini tahmin edin ve bir uzun bölmeyle kontrol edin.
+$\frac{1}{11}$, $\frac{2}{11}$ ve $\frac{3}{11}$ kesirlerini bulun. Nasıl bir örüntü görüyorsunuz? Bu örüntüyle $\frac{5}{11}$ kesrini tahmin edin ve bir yazılı bölmeyle kontrol edin.
 :::
 
 ::: exercise exr:rep-simplest {level=2}
@@ -63,7 +63,7 @@ Canan 20 m ipi 3 eşit parçaya kesiyor. (a) Bir parçanın uzunluğunu devirli 
 :::
 
 ::: exercise exr:rep-thirteen {level=3}
-(a) 13'e böldüğünüzde devreden bloğun en fazla kaç rakamı olabilir? (b) $\frac{1}{13}$ kesrini bir uzun bölmeyle bulun. Bloğunda kaç rakam vardır?
+(a) 13'e böldüğünüzde devreden bloğun en fazla kaç rakamı olabilir? (b) $\frac{1}{13}$ kesrini bir yazılı bölmeyle bulun. Bloğunda kaç rakam vardır?
 :::
 
 ::: exercise exr:rep-between {level=3}

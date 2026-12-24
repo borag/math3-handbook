@@ -32,7 +32,7 @@ reviewed_by: ""
 
 ::: answer chk:est4-enough
 1. İki sayı da yukarı yuvarlandı, bu yüzden 2100 fazla tahmindir. Kesin çarpım 1836'dır.
-2. Evet. 39'u yukarı yuvarlayın: $9 \times 40 = 360$. Bu bir fazla tahmindir ve 400'den azdır. Kesin tutar 351'dir.
+2. Evet. 39'u yukarı yuvarlayın: $9 \times 40 = 360$. Bu bir fazla tahmindir ve 400'den azdır. Kesin tutar 351 liradır.
 3. Evet. 52'yi aşağı yuvarlayın: $6 \times 50 = 300$. Bu bir eksik tahmindir ve 290'dan fazladır. Kesin koltuk sayısı 312'dir.
 :::
 
@@ -77,7 +77,7 @@ $8 \times 100 = 800$, bu yüzden $816 \div 8$ işleminin sonucu 3 basamaklıdır
 :::
 
 ::: solution exr:est4-books
-Tahminin fazla tahmin olması için 38'i 40'a yuvarlayın: $12 \times 40 = 480$. Kitaplar en fazla 480 tutar, bu yüzden 500 yeter. Kesin tutar $12 \times 38 = 456$'dır.
+Tahminin fazla tahmin olması için 38'i 40'a yuvarlayın: $12 \times 40 = 480$. Kitaplar en fazla 480 lira tutar, bu yüzden 500 lira yeter. Kesin tutar $12 \times 38 = 456$ liradır.
 :::
 
 ::: solution exr:est4-garden

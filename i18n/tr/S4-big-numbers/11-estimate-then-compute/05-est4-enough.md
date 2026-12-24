@@ -33,13 +33,13 @@ Bir sayıyı yukarı, öbürünü aşağı yuvarladığınızda, örneğin $50 \
 @fig:est4-enough içindeki resme bakın. Resim iki soru gösteriyor.
 
 ::: figure fig:est4-enough {fig=s4-est4-enough width=0.95}
-(a) Tanesi 48 olan 19 bilet $20 \times 50 = 1000$'den az tutar, bu yüzden 1000 yeter. (b) Her birinde 62 çocuk olan 7 sınıfta $7 \times 60 = 420$'den fazla çocuk var, bu yüzden 400 koltuk yetmez.
+(a) Tanesi 48 lira olan 19 bilet $20 \times 50 = 1000$ liradan az tutar, bu yüzden 1000 lira yeter. (b) Her birinde 62 çocuk olan 7 sınıfta $7 \times 60 = 420$'den fazla çocuk var, bu yüzden 400 koltuk yetmez.
 :::
 
 ::: example ex:est4-enough (Yeter mi, yetmez mi)
-(a) Bir sınıf bir gösteri için 19 bilet istiyor. Bir bilet 48. Sınıfın 1000'i var. Bu yeter mi? (b) Her birinde 62 çocuk olan 7 sınıf salona geliyor. Salonda 400 koltuk var. Koltuklar yeter mi?
+(a) Bir sınıf bir gösteri için 19 bilet istiyor. Bir bilet 48 lira. Sınıfın 1000 lirası var. Bu yeter mi? (b) Her birinde 62 çocuk olan 7 sınıf salona geliyor. Salonda 400 koltuk var. Koltuklar yeter mi?
 
-*Cevap.* (a) İki sayıyı da yukarı yuvarlayın: $20 \times 50 = 1000$. Bu bir fazla tahmindir, yani biletler en çok 1000 tutar. Para yeter. Kesin tutar $19 \times 48 = 912$'dir. (b) 62'yi aşağı yuvarlayın: $7 \times 60 = 420$. Bu bir eksik tahmindir, yani en az 420 çocuk vardır. Bu 400'den fazladır, bu yüzden koltuklar yetmez. Kesin sayı $7 \times 62 = 434$'tür.
+*Cevap.* (a) İki sayıyı da yukarı yuvarlayın: $20 \times 50 = 1000$. Bu bir fazla tahmindir, yani biletler en çok 1000 lira tutar. Para yeter. Kesin tutar $19 \times 48 = 912$ liradır. (b) 62'yi aşağı yuvarlayın: $7 \times 60 = 420$. Bu bir eksik tahmindir, yani en az 420 çocuk vardır. Bu 400'den fazladır, bu yüzden koltuklar yetmez. Kesin sayı $7 \times 62 = 434$'tür.
 :::
 
 Yetecek kadarınız olduğunu göstermek için, ihtiyacınız olanın fazla tahminini kullanın. Yetmediğini göstermek için, ihtiyacınız olanın eksik tahminini kullanın.
@@ -48,22 +48,22 @@ Yetecek kadarınız olduğunu göstermek için, ihtiyacınız olanın fazla tahm
 
 Birçok sorunun, S3, Bölüm 11'deki gibi, birden fazla adımı vardır. Her adımı tahmin edip tahminleri bir araya getirebilirsiniz. Yettiğini göstermek için her sayıyı yukarı yuvarlayın.
 
-Bir sınıf gezi planlıyor. Otobüs 1850 tutuyor. 28 çocuk var ve müze bileti 45. Sınıfın 3500'ü var. Bu yeter mi? @fig:est4-trip tutarı gösteriyor.
+Bir sınıf gezi planlıyor. Otobüs 1850 lira tutuyor. 28 çocuk var ve müze bileti 45 lira. Sınıfın 3500 lirası var. Bu yeter mi? @fig:est4-trip tutarı gösteriyor.
 
 ::: figure fig:est4-trip {fig=s4-est4-trip width=0.85}
-Gezinin tutarı. Yukarı yuvarlanınca otobüs 1900, biletler $30 \times 50 = 1500$ eder, yani gezi en çok 3400 tutar. Kesin tutar $1850 + 1260 = 3110$'dur. İki şerit de 3500'den önce biter.
+Gezinin tutarı. Yukarı yuvarlanınca otobüs 1900 lira, biletler $30 \times 50 = 1500$ lira eder, yani gezi en çok 3400 lira tutar. Kesin tutar $1850 + 1260 = 3110$ liradır. İki şerit de 3500'den önce biter.
 :::
 
-Otobüsü 1900'e yuvarlayın. 28'i 30'a, 45'i 50'ye yuvarlayın, böylece biletler en çok $30 \times 50 = 1500$ tutar. Gezi en çok $1900 + 1500 = 3400$ tutar ve 3400, 3500'den azdır. Demek ki para yeter ve kesin tutara ihtiyacınız olmadı. Kesin tutar $1850 + 28 \times 45 = 1850 + 1260 = 3110$'dur.
+Otobüsü 1900'e yuvarlayın. 28'i 30'a, 45'i 50'ye yuvarlayın, böylece biletler en çok $30 \times 50 = 1500$ lira tutar. Gezi en çok $1900 + 1500 = 3400$ lira tutar ve 3400, 3500'den azdır. Demek ki para yeter ve kesin tutara ihtiyacınız olmadı. Kesin tutar $1850 + 28 \times 45 = 1850 + 1260 = 3110$ liradır.
 
-Sınıfın yalnızca 3300'ü olsaydı, 3400 fazla tahmini karar vermeye yetmezdi. O zaman daha yakın bir tahmine ya da kesin tutara ihtiyacınız olurdu. Burada kesin tutar 3110, 3300'ün de yettiğini gösterir.
+Sınıfın yalnızca 3300 lirası olsaydı, 3400 fazla tahmini karar vermeye yetmezdi. O zaman daha yakın bir tahmine ya da kesin tutara ihtiyacınız olurdu. Burada kesin tutar 3110 liradır, bu da 3300 liranın yettiğini gösterir.
 
 ::: pitfall pit:est4-wrong-round (Yanlış yöne yuvarlamak)
-Eren, tanesi 43 olan 12 kitap için 500'ün yetip yetmediğini soruyor. 43'ü aşağı, 40'a yuvarlıyor: $12 \times 40 = 480$ ve 480, 500'den azdır. Bu yüzden “yeter” diyor. Ama 480 bir eksik tahmindir, yani tutar 500'den fazla olabilir. Gerçekten de $12 \times 43 = 516$'dır ve 500 yetmez.
+Eren, tanesi 43 lira olan 12 kitap için 500 liranın yetip yetmediğini soruyor. 43'ü aşağı, 40'a yuvarlıyor: $12 \times 40 = 480$ ve 480, 500'den azdır. Bu yüzden “yeter” diyor. Ama 480 bir eksik tahmindir, yani tutar 500 liradan fazla olabilir. Gerçekten de $12 \times 43 = 516$'dır ve 500 lira yetmez.
 :::
 
 ::: check chk:est4-enough
 1. $30 \times 70 = 2100$, $27 \times 68$ işleminin sonucu için fazla bir tahmin midir, eksik bir tahmin midir?
-2. Meyve suyu kutularının tanesi 39. 400, 9 meyve suyu kutusu için yeter mi?
+2. Meyve suyu kutularının tanesi 39 lira. 400 lira, 9 meyve suyu kutusu için yeter mi?
 3. Bir otobüste 52 koltuk var. 6 otobüs, 290 çocuk için yeter mi?
 :::

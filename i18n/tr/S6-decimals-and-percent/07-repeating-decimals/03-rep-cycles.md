@@ -9,7 +9,7 @@ reviewed_by: ""
 $\frac{1}{3}$ için aynı rakam tekrar tekrar gelir. Başka kesirler daha uzun bir bloğu tekrar eder. Kim, 1'i 7'ye bölüyor ve kalanları başka bir renkle yazıyor. @fig:rep-long-seven içindeki işleme bakın.
 
 ::: figure fig:rep-long-seven {fig=s6-rep-long-seven width=0.42}
-$1 \div 7$ uzun bölmesi. Kalanlar 3, 2, 6, 4, 5 ve sonra 1'dir. 1 kalanı, Kim'in başladığı sayıdır.
+$1 \div 7$ yazılı bölmesi. Kalanlar 3, 2, 6, 4, 5 ve sonra 1'dir. 1 kalanı, Kim'in başladığı sayıdır.
 :::
 
 ## Kalanları izleyin
@@ -20,13 +20,13 @@ $$\frac{1}{7} = 0.142857142857\ldots = 0.\overline{142857}.$$
 Kalanları bir çember üzerinde çizebiliriz. @fig:rep-cycle içindeki resme bakın.
 
 ::: figure fig:rep-cycle {fig=s6-rep-cycle width=0.42}
-$1 \div 7$ işleminin kalanları bir çember üzerinde. Her ok, uzun bölmenin bir adımıdır. Okun üzerindeki sayı, adımın bölüme yazdığı rakamdır.
+$1 \div 7$ işleminin kalanları bir çember üzerinde. Her ok, yazılı bölmenin bir adımıdır. Okun üzerindeki sayı, adımın bölüme yazdığı rakamdır.
 :::
 
 Her adım bir kalandan sonrakine gider. 1'den başlayıp çemberde dönün: oklar 1, 4, 2, 8, 5, 7 rakamlarını verir, sonra yine 1'e dönersiniz.
 
-::: proposition prop:rep-repeat (Bir uzun bölme biter ya da tekrar eder)
-Bir doğal sayıyı bir $n$ doğal sayısına uzun bölmeyle bölün ve noktadan sonra da devam edin. O zaman bölümün rakamları ya biter ya da tekrar eder. Tekrar eden bloğun en çok $n - 1$ rakamı vardır.
+::: proposition prop:rep-repeat (Bir yazılı bölme biter ya da tekrar eder)
+Bir doğal sayıyı bir $n$ doğal sayısına yazılı bölmeyle bölün ve noktadan sonra da devam edin. O zaman bölümün rakamları ya biter ya da tekrar eder. Tekrar eden bloğun en çok $n - 1$ rakamı vardır.
 :::
 
 ::: proof (Neden işe yarar)
@@ -37,7 +37,7 @@ $n = 7$ için bloğun en çok 6 rakamı vardır ve $\frac{1}{7}$ altısını da 
 
 ## Diğer yedide birler
 
-Çember, diğer yedide birleri de verir. $\frac{2}{7}$ için uzun bölme, ilk adımda 2 kalanıyla başlar. Çemberde 2'den başlayıp dönün.
+Çember, diğer yedide birleri de verir. $\frac{2}{7}$ için yazılı bölme, ilk adımda 2 kalanıyla başlar. Çemberde 2'den başlayıp dönün.
 
 ::: example ex:rep-two-sevenths (Yedide iki)
 $\frac{2}{7}$ için @fig:rep-cycle içinde 2'den başlayın. Oklar 2, 8, 5, 7, 1, 4 rakamlarını verir, sonra yine 2'ye dönersiniz. Böylece $\frac{2}{7} = 0.\overline{285714}$ olur. $\frac{1}{7}$ ile aynı altı rakamdan, çemberdeki aynı sırayla oluşur, ama farklı bir yerden başlar.
@@ -47,10 +47,10 @@ $\frac{2}{7}$ için @fig:rep-cycle içinde 2'den başlayın. Oklar 2, 8, 5, 7, 1
 
 Blok her zaman noktadan hemen sonra başlamaz.
 
-@fig:rep-sixth içindeki 1'in 6'ya uzun bölmesine bakın.
+@fig:rep-sixth içindeki 1'in 6'ya yazılı bölmesine bakın.
 
 ::: figure fig:rep-sixth {fig=s6-rep-sixth width=0.42}
-$1 \div 6$ uzun bölmesi. İlk kalan 4'tür ve sonra her adımda kalan yine 4 olur.
+$1 \div 6$ yazılı bölmesi. İlk kalan 4'tür ve sonra her adımda kalan yine 4 olur.
 :::
 
 ::: example ex:rep-sixth (Altıda bir)
@@ -66,7 +66,7 @@ Eren, 1'i 7'ye böler ve 0.142 bulur. “Hiçbir rakam tekrar gelmedi, bu yüzde
 :::
 
 ::: check chk:rep-cycles
-1. $\frac{1}{12}$ değerini uzun bölmeyle bulun. Hangi kalan yine gelir? Ondalık gösterimi çizgiyle yazın.
+1. $\frac{1}{12}$ değerini yazılı bölmeyle bulun. Hangi kalan yine gelir? Ondalık gösterimi çizgiyle yazın.
 2. @fig:rep-cycle kullanarak $\frac{5}{7}$ sayısını devirli ondalık gösterim olarak yazın.
 3. 9'a böldüğünüzde bloğun en çok kaç rakamı olabilir?
 :::

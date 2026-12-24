@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-S3, Bölüm 7'de kalanla ne yapılacağına hikâyenin karar verdiğini öğrendiniz. Büyük sayılarda da durum aynıdır. Bir uzun bölme bölümü ve kalanı verir. Sonra soruyu yeniden okuyun.
+S3, Bölüm 7'de kalanla ne yapılacağına hikâyenin karar verdiğini öğrendiniz. Büyük sayılarda da durum aynıdır. Bir yazılı bölme bölümü ve kalanı verir. Sonra soruyu yeniden okuyun.
 
 ## Bir grup daha ya da yalnızca dolu gruplar
 
@@ -33,7 +33,7 @@ Eren şöyle yazıyor: “Bize 4 kalan 22 otobüs gerekir.” Ama kimse “4 kal
 1'den 9'a kadar rakam kartlarıyla iki kişilik bir oyun.
 
 1. Her oyuncu 4 kart alır. Bir kart bölen olur, öbür üç kart bölüneni oluşturur.
-2. Her oyuncu uzun bölmeyi yapar ve kalan kadar puan alır.
+2. Her oyuncu yazılı bölmeyi yapar ve kalan kadar puan alır.
 3. Öbür oyuncu bölmeyi çarparak kontrol eder. Yanlış bir bölme 0 puan getirir.
 4. 20 puana ilk ulaşan oyuncu kazanır.
 

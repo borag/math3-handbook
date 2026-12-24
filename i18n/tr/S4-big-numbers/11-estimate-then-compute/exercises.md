@@ -51,7 +51,7 @@ Her bölüm kaç basamaklıdır? Bir tahmin kullanın. $816 \div 8$, $9072 \div 
 :::
 
 ::: exercise exr:est4-books {level=2}
-Bir kitabın fiyatı 38. 500, 12 kitap için yeter mi? Hangi yöne yuvarladığınızı ve nedenini söyleyin.
+Bir kitabın fiyatı 38 lira. 500 lira, 12 kitap için yeter mi? Hangi yöne yuvarladığınızı ve nedenini söyleyin.
 :::
 
 ::: exercise exr:est4-garden {level=2}

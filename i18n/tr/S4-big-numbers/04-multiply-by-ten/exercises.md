@@ -27,7 +27,7 @@ $580 \div 10$, $7300 \div 100$, $9000 \div 1000$ ve $25\,000 \div 1000$ işlemle
 :::
 
 ::: exercise exr:tens4-coins {level=1}
-10'luk 48 madenî para kaç eder? 100'lük 48 madenî para kaç eder?
+10 liralık 48 madenî para kaç lira eder? 100 liralık 48 madenî para kaç lira eder?
 :::
 
 ::: exercise exr:tens4-tens-hundreds {level=2}

@@ -99,7 +99,7 @@ $115 \times 8 + 6 = 920 + 6 = 926$. 9 için en büyük kalan 8'dir, bu yüzden i
 :::
 
 ::: hint exr:ldiv-digit-zero
-$504 \div 4$ için, sonra $514 \div 4$ için uzun bölme yapın ve kalanlara bakın.
+$504 \div 4$ için, sonra $514 \div 4$ için yazılı bölme yapın ve kalanlara bakın.
 :::
 
 ::: solution exr:ldiv-digit-zero

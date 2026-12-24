@@ -13,7 +13,7 @@ Bölen iki basamaklı olduğunda dört adım aynı kalır. Yalnızca ilk adım d
 Bir okulda 936 sandalye var ve her sıraya 12 sandalye konuyor. Kaç sıra olur? $936 \div 12$ işlemi gerekiyor. Önce Kim, @fig:s4-ldiv-936x12 (a) içindeki 12'nin çarpım tablosunu yazıyor. Her seferinde 12 ekliyor: 12, 24, 36 ve böyle 108'e kadar.
 
 ::: figure fig:s4-ldiv-936x12 {fig=s4-ldiv-936x12 width=0.85}
-$936 \div 12$. (a) $9 \times 12 = 108$ çarpımına kadar 12'nin çarpım tablosu. Bölmede kullanılan iki çarpım işaretli. (b) Uzun bölme: $936 \div 12 = 78$.
+$936 \div 12$. (a) $9 \times 12 = 108$ çarpımına kadar 12'nin çarpım tablosu. Bölmede kullanılan iki çarpım işaretli. (b) Yazılı bölme: $936 \div 12 = 78$.
 :::
 
 Şimdi @fig:s4-ldiv-936x12 (b) içindeki gibi bölüyor.
@@ -55,7 +55,7 @@ Böylece $9072 \div 36 = 252$ olur. Kontrol: $252 \times 36 = 1512 + 7560 = 9072
 :::
 
 ::: figure fig:s4-ldiv-9072 {fig=s4-ldiv-9072 width=0.85}
-$9072 \div 36$. (a) $9 \times 36 = 324$ çarpımına kadar 36'nın çarpım tablosu, bölmede kullanılan çarpımlar işaretli. (b) Uzun bölme: $9072 \div 36 = 252$.
+$9072 \div 36$. (a) $9 \times 36 = 324$ çarpımına kadar 36'nın çarpım tablosu, bölmede kullanılan çarpımlar işaretli. (b) Yazılı bölme: $9072 \div 36 = 252$.
 :::
 
 ::: pitfall pit:ldiv-guess-low (Bir tahmin çok küçük olabilir)

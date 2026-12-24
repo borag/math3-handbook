@@ -14,11 +14,13 @@ Kitabın tek bir ana fikri vardır: basamak değeri. Her basamak, sağındaki ba
 
 Bölüm 1, 2 ve 3, sayıları milyona kadar ve daha ötesine kurar. Çocuk bin ile milyonun ne kadar büyük olduğunu görür, uzun bir sayıyı rakam grupları hâlinde okur, büyük sayıları karşılaştırır ve yuvarlar. Bölüm 2 ayrıca Çince ve Japoncadaki dört rakamlı grupları da gösterir. Böylece çocuk bir sayıyı iki sistemde de okuyabilir.
 
-Bölüm 4, 5 ve 6 uzun yöntemleri anlatır. 10 ile çarpmak, her rakamı bir basamak sola kaydırır. Alt alta çarpma, bir sayıyı basamaklarına ayırır ve parçaları toplar. Uzun bölme önce yüzlükleri, sonra onlukları, sonra birlikleri paylaştırır ve artanı bir sonraki basamağa çevirir.
+Bölüm 4, 5 ve 6 uzun yöntemleri anlatır. 10 ile çarpmak, her rakamı bir basamak sola kaydırır. Alt alta çarpma, bir sayıyı basamaklarına ayırır ve parçaları toplar. Yazılı bölme önce yüzlükleri, sonra onlukları, sonra birlikleri paylaştırır ve artanı bir sonraki basamağa çevirir.
 
 Bölüm 7 işlem önceliğini verir. Böylece $5 + 3 \times 4$ ifadesinin tek bir anlamı olur. Bölüm 8 ve 9 sayıların içine bakar: çarpanlar, katlar ve 1'den ve kendisinden başka çarpanı olmayan asal sayılar. Bölüm 10 büyük sayıları ölçüler için kullanır: 1 km 1000 m, 1 kg 1000 g ve 1 L 1000 mL eder. Bölüm 11 hepsini bir araya getirir: önce tahmin edin, sonra hesaplayın, sonra cevabın tahmine yakın olup olmadığını kontrol edin.
 
 Sonunda çocuk bir milyona kadar ve daha büyük her doğal sayıyı okuyabilir, yazabilir, yuvarlayabilir ve karşılaştırabilir. Doğal sayılarla çarpma ve bölmeyi de uzun yöntemlerle yapabilir. Bu, kitabın hedefidir.
+
+Kitaptaki bazı konular okulda daha sonra gelir. Türkiye'de ilkokul 4. sınıfta en çok altı basamaklı sayılar okunur. Daha büyük sayılar ve işlem önceliği 5. sınıfta, çarpanlar, katlar ve asal sayılar 6. sınıfta işlenir.
 
 ## Sık karşılaşılan üç güçlük
 

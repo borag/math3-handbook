@@ -44,12 +44,12 @@ $5.2 \div 4$ için onluk taban blokları. Büyük bir kare birliktir, ince bir �
 
 Demek ki $5.2 \div 4 = 1.3$ ve ipin her parçası 1.3 m uzunluğundadır. Bu, S2'den bildiğiniz onluk bozmadır: 1 onluk 10 birliktir. Şimdi 1 birlik 10 onda bir, 1 onda bir de 10 yüzde birdir.
 
-## Noktalı uzun bölme
+## Noktalı yazılı bölme
 
-Uzun bölme bu adımları kısa biçimde yapar. @fig:ddiv-long-735 içindeki resme bakın. Resim $7.35 \div 3$ işlemini gösteriyor.
+Yazılı bölme bu adımları kısa biçimde yapar. @fig:ddiv-long-735 içindeki resme bakın. Resim $7.35 \div 3$ işlemini gösteriyor.
 
 ::: figure fig:ddiv-long-735 {fig=s6-ddiv-long-735 width=0.4}
-$7.35 \div 3 = 2.45$ uzun bölmesi. Bölümdeki nokta, 7.35 sayısının noktasının üstündedir.
+$7.35 \div 3 = 2.45$ yazılı bölmesi. Bölümdeki nokta, 7.35 sayısının noktasının üstündedir.
 :::
 
 - 7 birliğin 3'e bölümü 2 birliktir, kalan 1 birliktir.
@@ -69,5 +69,5 @@ $8.12 \div 4$ işlemini bulun. 8 birliğin 4'e bölümü 2 birliktir. 1 onda bir
 ::: check chk:ddiv-sharing
 1. $0.9 \div 3$ ve $0.12 \div 4$ işlemlerini bulun.
 2. $6.4 \div 4$ işlemini bulun. Neyi bozduğunuzu söyleyin.
-3. $9.45 \div 5$ işlemini uzun bölmeyle bulun. Bir çarpmayla kontrol edin.
+3. $9.45 \div 5$ işlemini yazılı bölmeyle bulun. Bir çarpmayla kontrol edin.
 :::

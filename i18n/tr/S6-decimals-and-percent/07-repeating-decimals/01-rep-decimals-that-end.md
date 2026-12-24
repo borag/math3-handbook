@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 6'da $\frac{3}{4} = 3 \div 4 = 0.75$ olduğunu bulmuştunuz. Uzun bölme 0 kalanla bitti ve ondalık gösterim iki rakamdan sonra durdu. Hangi kesirler böyle davranır?
+Bölüm 6'da $\frac{3}{4} = 3 \div 4 = 0.75$ olduğunu bulmuştunuz. Yazılı bölme 0 kalanla bitti ve ondalık gösterim iki rakamdan sonra durdu. Hangi kesirler böyle davranır?
 
 ## Paydayı 10, 100 ya da 1000 yapın
 
@@ -21,7 +21,7 @@ Yeni paydalı iki kesir. Solda: $\frac{7}{20}$ ile $\frac{5}{5}$'in çarpımı $
 $\frac{3}{8}$ için, 8'i hiçbir doğal sayıyla çarparak 10 ya da 100 elde edemeyiz. Ama $8 \times 125 = 1000$ olduğundan $\frac{3}{8} = \frac{375}{1000} = 0.375$ olur.
 
 ::: example ex:rep-twenty-fifths (Yirmi beşte birler)
-$\frac{9}{25}$ kesrini ondalık gösterim olarak yazın. $25 \times 4 = 100$ olduğundan payı ve paydayı 4 ile çarpın: $\frac{9}{25} = \frac{36}{100} = 0.36$. Uzun bölmeyle kontrol edin: $9 \div 25 = 0.36$.
+$\frac{9}{25}$ kesrini ondalık gösterim olarak yazın. $25 \times 4 = 100$ olduğundan payı ve paydayı 4 ile çarpın: $\frac{9}{25} = \frac{36}{100} = 0.36$. Yazılı bölmeyle kontrol edin: $9 \div 25 = 0.36$.
 :::
 
 ## Çarpanlara bakın

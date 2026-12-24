@@ -11,11 +11,11 @@ reviewed_by: ""
 :::
 
 ::: figure fig:s4-ldiv-practice {fig=s4-ldiv-practice width=1}
-Bitirilecek iki sayfa. (a) Onluk taban bloklarıyla 252 ve 4 boş tepsi. (b) Eren'in 742'yi 7'ye uzun bölmeyle bölmesi.
+Bitirilecek iki sayfa. (a) Onluk taban bloklarıyla 252 ve 4 boş tepsi. (b) Eren'in 742'yi 7'ye yazılı bölmeyle bölmesi.
 :::
 
 ::: exercise exr:ldiv-one {level=1}
-Uzun bölmeyle bulun: $848 \div 4$, $963 \div 3$ ve $576 \div 4$.
+Yazılı bölmeyle bulun: $848 \div 4$, $963 \div 3$ ve $576 \div 4$.
 :::
 
 ::: exercise exr:ldiv-names {level=1}
@@ -23,11 +23,11 @@ $875 \div 7 = 125$ işleminde hangi sayı bölünen, hangisi bölen, hangisi bö
 :::
 
 ::: exercise exr:ldiv-rest {level=1}
-Uzun bölmeyle, kalanı da yazarak bulun: $538 \div 5$ ve $749 \div 6$.
+Yazılı bölmeyle, kalanı da yazarak bulun: $538 \div 5$ ve $749 \div 6$.
 :::
 
 ::: exercise exr:ldiv-zeros {level=1}
-Uzun bölmeyle bulun: $412 \div 4$, $3624 \div 6$ ve $8150 \div 5$. Sıfırlara dikkat edin.
+Yazılı bölmeyle bulun: $412 \div 4$, $3624 \div 6$ ve $8150 \div 5$. Sıfırlara dikkat edin.
 :::
 
 ::: exercise exr:ldiv-check-it {level=1}
@@ -39,7 +39,7 @@ Uzun bölmeyle bulun: $412 \div 4$, $3624 \div 6$ ve $8150 \div 5$. Sıfırlara 
 :::
 
 ::: exercise exr:ldiv-two-digit {level=2}
-Uzun bölmeyle bulun: $864 \div 24$, $989 \div 43$ ve $1872 \div 36$.
+Yazılı bölmeyle bulun: $864 \div 24$, $989 \div 43$ ve $1872 \div 36$.
 :::
 
 ::: exercise exr:ldiv-shelves {level=2}
