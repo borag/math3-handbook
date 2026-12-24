@@ -12,6 +12,6 @@ reviewed_by: ""
 - Uzun bir sayıya boşluk koymak için sayıyı sağdan başlayarak üçer rakamlık gruplara ayırın.
 - Büyük bir sayıyı okumak için her bölüğü 1'den 999'a kadar bir sayı olarak okuyun ve adını söyleyin. 000 olan bir bölük sesli okunmaz.
 - Sözcüklerle verilen bir sayıyı rakamlarla yazmak için ilk bölükten sonraki her bölüğe üç rakam yazın. Boş basamakları sıfırla doldurun: “beş milyon iki yüz yedi” $5\,000\,207$ diye yazılır.
-- Çözümlenmiş hâl: $3\,040\,500 = 3\,000\,000 + 40\,000 + 500$.
+- Çözümleme: $3\,040\,500 = 3\,000\,000 + 40\,000 + 500$.
 - Vietnamca üçerli gruplar hâlinde okur (nghìn, triệu, tỉ) ve bunların arasına nokta koyarak yazar: 3.040.500. Çince ve Japonca dörderli gruplar hâlinde okur: 万 $10\,000$, 億 ise $100\,000\,000$ demektir.
 - Daha çok rakamı olan sayı daha büyüktür (@prop:grp-more-digits). Rakam sayıları aynıysa soldan başlayarak karşılaştırın: aynı olmayan ilk basamak sonucu belirler.

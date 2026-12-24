@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir sınıfın bir oyun için 500 çıkartmaya ihtiyacı var. Sınıfın 326 çıkartması var. Sınıfa kaç çıkartma daha gerekir? İhtiyaç duyulan 500 çıkartma için bir şerit çizin. Bir parça, sınıfın elindeki 326 çıkartmadır. Öbür parça, hâlâ gereken çıkartmalardır. Bu parça eksiktir, bu yüzden soru işaretini alır. Bunu @fig:bar-find-part içindeki (a) şeridinde görebilirsiniz.
+Bir sınıfın bir oyun için 500 çıkartmaya ihtiyacı var. Sınıfın 326 çıkartması var. Sınıfa kaç çıkartma daha gerekir? İhtiyaç duyulan 500 çıkartma için bir şerit çizin. Bir parça, sınıfın elindeki 326 çıkartmadır. Öbür parça, hâlâ gereken çıkartmalardır. Bu parça eksiktir, bu yüzden ona soru işareti koyarız. Bunu @fig:bar-find-part içindeki (a) şeridinde görebilirsiniz.
 
 ::: figure fig:bar-find-part {fig=s2-bar-find-part width=1}
 Eksik parçası olan iki şerit. (a) Sınıfın 500 çıkartmaya ihtiyacı var ve 326 çıkartması var. (b) Eren'in şimdi 81 bilyesi var. Bunların 27'sini bugün kazandı.

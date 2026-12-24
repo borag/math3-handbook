@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Canan'ın 34 deniz kabuğu var. Kim ona 25 kabuk veriyor. Canan'ın şimdi kaç kabuğu var? $34 + 25$ işlemini bulalım.
+Canan'ın 34 deniz kabuğu var. Kim ona 25 kabuk veriyor. Canan'ın şimdi kaç kabuğu var? $34 + 25$ işlemini yapalım.
 
 34'ü, @fig:carry-place-by-place (a) içindeki gibi 3 çubuk ve 4 küçük küple kurun. 25'i, (b) içindeki gibi 2 çubuk ve 5 küçük küple kurun. Sonra (c) içindeki gibi bir araya getirin. Çubukları çubukların, küçük küpleri küçük küplerin yanına koyun.
 
@@ -45,7 +45,7 @@ Kim $34 + 5$ işlemini yazarken 5'i 3'ün altına yazıyor. $3 + 5 = 8$ topluyor
 :::
 
 ::: check chk:carry-place-by-place
-1. $52 + 36$ işlemini bulun.
-2. $415 + 273$ işlemini bulun.
+1. $52 + 36$ işlemini yapın.
+2. $415 + 273$ işlemini yapın.
 3. $61 + 7$ işlemini alt alta yazın. 7 nereye gelir? Cevabı bulun.
 :::

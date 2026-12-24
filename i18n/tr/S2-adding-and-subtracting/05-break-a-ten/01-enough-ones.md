@@ -37,7 +37,7 @@ $47 - 5$ kaçtır? 5'i 4'ün altına yazarsanız 5 onluk çıkarmış olursunuz.
 :::
 
 ::: check chk:brk-enough-ones
-1. $67 - 34$ işlemini bulun.
-2. $89 - 50$ işlemini bulun.
-3. $765 - 432$ işlemini bulun.
+1. $67 - 34$ işlemini yapın.
+2. $89 - 50$ işlemini yapın.
+3. $765 - 432$ işlemini yapın.
 :::

@@ -12,7 +12,7 @@ reviewed_by: ""
 $468 + 357$, her seferinde bir basamak. Renkli sütun, üzerinde çalıştığınız basamaktır. (a) Birlikler: $8 + 7 = 15$. (b) Onluklar: $1 + 6 + 5 = 12$. (c) Yüzlükler: $1 + 4 + 3 = 8$.
 :::
 
-Birlikler: $8 + 7 = 15$. Bu, 1 onluk ve 5 birliktir. 5'i birler basamağına yazın ve onlukların üstüne küçük bir 1 yazın. Onluklar: $1 + 6 + 5 = 12$. Bu, 1 yüzlük ve 2 onluktur. 2'yi onlar basamağına yazın ve yüzlüklerin üstüne küçük bir 1 yazın. Yüzlükler: $1 + 4 + 3 = 8$. Demek ki $468 + 357 = 825$ eder ve şenlik 825 bilet satmıştır.
+Birlikler: $8 + 7 = 15$. Bu, 1 onluk ve 5 birliktir. 5'i birler basamağına yazın ve onlukların üstüne küçük bir 1 yazın. Onluklar: $1 + 6 + 5 = 12$. Bu, 1 yüzlük ve 2 onluktur. 2'yi onlar basamağına yazın ve yüzlüklerin üstüne küçük bir 1 yazın. Yüzlükler: $1 + 4 + 3 = 8$. Demek ki $468 + 357 = 825$ eder ve şenlikte 825 bilet satılmıştır.
 
 Bu toplama yoluna **alt alta toplama** denir. Bunun her adımını Bölüm 4'te yaptınız. Şimdi bütün adımları tek seferde yapabilirsiniz.
 
@@ -33,11 +33,11 @@ $239 + 145$ kaç eder? Birlikler: $9 + 5 = 14$. 4 yazın ve 1'i elde olarak akta
 :::
 
 ::: pitfall pit:col-start-left (Birliklerden başlayın)
-Eren, $468 + 357$ işlemine soldan başlıyor. Yüzler basamağına $4 + 3 = 7$, onlar basamağına $6 + 5 = 11$ yazıyor. Şimdi elde edilen yüzlük için yeri kalmıyor, çünkü 7 zaten yazılmış. Birliklerden başlarsanız her elde, henüz işlem yapmadığınız bir basamağa gider. Alt alta toplama bu yüzden sağdan sola doğru yapılır.
+Eren, $468 + 357$ işlemine soldan başlıyor. Yüzler basamağına $4 + 3 = 7$, onlar basamağına $6 + 5 = 11$ yazıyor. Şimdi eldeki yüzlüğü yazacak yeri kalmıyor, çünkü 7 zaten yazılmış. Birliklerden başlarsanız her elde, henüz işlem yapmadığınız bir basamağa gider. Alt alta toplama bu yüzden sağdan sola doğru yapılır.
 :::
 
 ::: check chk:col-add-steps
-1. $356 + 279$ işlemini bulun.
-2. $608 + 195$ işlemini bulun.
+1. $356 + 279$ işlemini yapın.
+2. $608 + 195$ işlemini yapın.
 3. Bir dükkân pazartesi 287, salı 348 elma satıyor. İki günde kaç elma satar?
 :::

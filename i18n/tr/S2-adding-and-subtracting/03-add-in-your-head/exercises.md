@@ -35,7 +35,7 @@ Her sayıyla 100 eden sayı hangisidir? (a) 70 (b) 45 (c) 15 (d) 60
 :::
 
 ::: exercise exr:head-open-add {level=2}
-Her toplam için bir boş sayı doğrusu çizin. Önce onluk sıçramaları yapın. (a) $37 + 45$ (b) $56 + 28$ (c) $19 + 64$
+Her toplama işlemi için bir boş sayı doğrusu çizin. Önce onluk sıçramaları yapın. (a) $37 + 45$ (b) $56 + 28$ (c) $19 + 64$
 :::
 
 ::: exercise exr:head-subtract-two-ways {level=2}
@@ -74,4 +74,4 @@ Bu sayılardan hangi ikisinin toplamı 100'e en yakındır? 38, 47, 55, 61, 66. 
 
 - $63 - 28$ için hangisini daha çok seviyorsunuz: geri sıçramaları mı, yoksa ileriye doğru saymayı mı? Neden?
 - Neden önce onluk sıçramalar yapıyoruz, tek tek değil?
-- Zihinden kolay ama bloklarla yavaş olan bir toplam bulabilir misiniz?
+- Zihinden kolay yapılan ama bloklarla uzun süren bir toplama işlemi bulabilir misiniz?

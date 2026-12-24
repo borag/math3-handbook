@@ -21,7 +21,7 @@ Birkaç onluğu çarpmak için rakamları çarpım tablosundaki gibi çarpın. C
 :::
 
 ::: example ex:bts-boxes-of-fifty (50'lik kutular)
-Bir kutuda 50 ataç var. 6 kutuda kaç ataç vardır? $6 \times 5 = 30$, yani $6 \times 50$, 30 onluktur. Bu da 300 ataçtır.
+Bir kutuda 50 ataş var. 6 kutuda kaç ataş vardır? $6 \times 5 = 30$, yani $6 \times 50$, 30 onluktur. Bu da 300 ataştır.
 :::
 
 ::: pitfall pit:bts-lost-zero (Onlukları kaybetmeyin)

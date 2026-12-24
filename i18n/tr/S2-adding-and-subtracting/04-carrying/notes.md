@@ -7,12 +7,12 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-Biliyor musunuz? Çok eskiden insanlar toplamalarını bir sayma tahtasında yapardı. Tahtada birlikler, onluklar, yüzlükler ve devamı için çizgiler vardı ve çizgilerin üzerine küçük taşlar ya da sayma pulları konurdu. Toplamak için iki sayının pullarını da tahtaya koyardınız. Bir çizgide on pul olunca onları alır, bir üst çizgiye bir pul koyardınız. Bu, elle yapılan bir eldedir. Abaküs de aynı biçimde çalışır, yalnızca çubuklar üzerinde boncuklar vardır. “Hesaplamak” sözcüğünün karşılığı olan İngilizce “calculate”, küçük bir taş anlamına gelen Latince “calculus” sözcüğünden gelir [@ifrah2000].
+Biliyor musunuz? Çok eskiden insanlar toplamalarını bir sayma tahtasında yapardı. Tahtada birlikler, onluklar, yüzlükler ve devamı için çizgiler vardı ve çizgilerin üzerine küçük taşlar ya da sayma pulları konurdu. Toplamak için iki sayının pullarını da tahtaya koyardınız. Bir çizgide on pul olunca onları alır, bir üst çizgiye bir pul koyardınız. Bu, elle yapılan bir eldedir. Abaküs de aynı biçimde çalışır, yalnızca çubuklar üzerinde boncuklar vardır. Latince “calculus” küçük bir taş demektir. İngilizcedeki “calculate” (hesaplamak) sözcüğü de buradan gelir [@ifrah2000].
 :::
 
 ## Buradan nereye
 
-Bölüm 5'te çıkarırsınız ve birlikler yetmediğinde bir onluk bozarsınız. Bu, eldenin tersidir. Bölüm 6'da toplamları ve farkları, bütün adımlar kâğıt üzerinde olacak şekilde alt alta yazarsınız ve uzunlukları farklı sayıları toplarsınız. Bölüm 7'de bir cevabı ters işlemle ve bir tahminle kontrol edersiniz. Böylece 613 gibi yanlış bir cevabı yakalarsınız.
+Bölüm 5'te çıkarırsınız ve birlikler yetmediğinde bir onluk bozarsınız. Bu, eldenin tersidir. Bölüm 6'da toplama ve çıkarma işlemlerini, bütün adımlar kâğıt üzerinde olacak şekilde alt alta yazarsınız ve basamak sayıları farklı olan sayıları toplarsınız. Bölüm 7'de bir cevabı ters işlemle ve bir tahminle kontrol edersiniz. Böylece 613 gibi yanlış bir cevabı yakalarsınız.
 
 ## Çocukla birlikte okuyan yetişkin için
 

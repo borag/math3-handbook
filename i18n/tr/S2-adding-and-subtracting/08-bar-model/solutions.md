@@ -77,7 +77,7 @@ Adım 1: Kim'in $145 - 60 = 85$ çıkartması var. Adım 2: ikisinin birlikte $1
 :::
 
 ::: solution exr:bar-own-story
-Birçok hikâye uyar. (a) Örneğin: “Bir ağaçta 90 elma var. 35'i yeşil, kalanı kırmızı. Kaçı kırmızı?” Cevap $90 - 35 = 55$. (b) Örneğin: “Eren kapıya 70 adım uzakta, Kim 45 adım uzakta. Eren'in kaç adım daha atması gerekir?” Cevap $70 - 45 = 25$. (c) Örneğin: “Canan'ın birkaç kalemi var. Eren ona 25 kalem daha veriyor ve şimdi 60 kalemi oluyor. Başta kaç kalemi vardı?” Cevap $60 - 25 = 35$.
+Birçok hikâye uyar. (a) Örneğin: “Bir ağaçta 90 elma var. 35'i yeşil, kalanı kırmızı. Kaçı kırmızı?” Cevap $90 - 35 = 55$. (b) Örneğin: “Eren kapıya 70 adım uzakta, Kim 45 adım uzakta. Eren kapıya varmak için Kim'den kaç adım fazla atar?” Cevap $70 - 45 = 25$. (c) Örneğin: “Canan'ın birkaç kalemi var. Eren ona 25 kalem daha veriyor ve şimdi 60 kalemi oluyor. Başta kaç kalemi vardı?” Cevap $60 - 25 = 35$.
 :::
 
 ::: solution exr:bar-three-children

@@ -11,5 +11,5 @@ reviewed_by: ""
 - Yüzer yüzer sayın: yüz, iki yüz, dokuz yüze kadar.
 - Üç basamaklı bir sayıda soldaki rakam yüzlükleri, ortadaki rakam onlukları, sağdaki rakam birlikleri gösterir (@prop:hundreds-tens-ones).
 - Sıfır boş bir basamağı korur: 305, 350 ve 35 farklı sayılardır.
-- Çözümlenmiş hâl her rakamın değerini gösterir: $246 = 200 + 40 + 6$.
+- Çözümleme her rakamın değerini gösterir: $246 = 200 + 40 + 6$.
 - Bir yüzlüğü on onlukla ya da bir onluğu on birlikle değiştirirseniz sayı aynı kalır (@prop:break-a-hundred). Yani 246 aynı zamanda 24 onluk ve 6 birliktir.

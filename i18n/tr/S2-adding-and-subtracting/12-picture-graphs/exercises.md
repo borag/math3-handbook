@@ -39,7 +39,7 @@ Bir yıldız 2 çıkartma demektir. 3 yıldız kaç çıkartma gösterir? 5 yıl
 :::
 
 ::: exercise exr:pic-stickers-more {level=2}
-@fig:pic-practice içinde Eren'in Kim'den kaç çıkartma fazlası var? Tom'un Canan'dan kaç çıkartma fazlası var?
+@fig:pic-practice içinde Eren'in çıkartmaları Kim'inkilerden kaç fazla? Tom'un çıkartmaları Canan'ınkilerden kaç fazla?
 :::
 
 ::: exercise exr:pic-new-stars {level=2}

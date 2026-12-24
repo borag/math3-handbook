@@ -43,7 +43,7 @@ Onluk taban blokları (ya da onar çubuklu desteler ve tek çubuklar) ve bir zar
 Sıra size gelince zarı atın ve bloklarınızdan o kadar küçük küp alın. Yeterli küçük küpünüz yoksa önce bir çubuğu on küçük küpe bozun. Sonra yeni sayınızı yüksek sesle söyleyin. Öteki oyuncular kontrol eder. Zar, elinizde kalandan büyük gelirse o turu atlarsınız. Elinde hiçbir şey kalmayan ilk oyuncu kazanır. @fig:break-game bir turu gösteriyor.
 
 ::: figure fig:break-game {fig=s2-break-game width=0.85}
-Oyunun bir turu. (a) Kim'in 4 çubuğu ve 3 küçük küpü var, zar 5 geldi. (b) Bir çubuğu on küçük küpe (beyaz) bozuyor ve 5 küçük küp alıyor.
+Oyunun bir turu. (a) Kim'in 4 çubuğu ve 3 küçük küpü var, yani sayısı 43. Zar 5 geldi. (b) Bir çubuğu on küçük küpe (beyaz) bozuyor ve 5 küçük küp alıyor.
 :::
 
 @fig:break-game (a) içinde Kim'in 43'ü var ve zar 5 geldi. Yalnızca 3 küçük küpü var. Bu yüzden bir çubuğu bozuyor ve şimdi 3 çubuğu ile 13 küçük küpü oluyor. @fig:break-game (b) içindeki gibi 5 küçük küp alıyor. “38” diyor. Ötekiler kontrol ediyor: $43 - 5 = 38$.
@@ -51,5 +51,5 @@ Oyunun bir turu. (a) Kim'in 4 çubuğu ve 3 küçük küpü var, zar 5 geldi. (b
 ::: check chk:brk-count-up
 1. $71 - 46$ işlemini ileriye doğru sayarak bulun. Sıçramaları çizin.
 2. $302 - 296$ işlemini ileriye doğru sayarak bulun.
-3. $81 - 79$ işlemini bulun. Sizin için hangi yol daha hızlı: onluk bozmak mı, ileriye doğru saymak mı?
+3. $81 - 79$ işlemini yapın. Sizin için hangi yol daha hızlı: onluk bozmak mı, ileriye doğru saymak mı?
 :::

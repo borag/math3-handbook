@@ -63,7 +63,7 @@ Ben kimim? (a) 600 ile 700 arasındayım. Onlar basamağım 5. Birler basamağı
 :::
 
 ::: exercise exr:thou-guess-next {level=3}
-Kim ve Eren “Sayımı tahmin edin” oyununu oynuyor. Eren 500 tahmin ediyor ve Kim “çok” diyor. Eren 750 tahmin ediyor ve Kim “az” diyor. Eren 620 tahmin ediyor ve Kim “çok” diyor. Kim'in sayısı şimdi hangi iki sayının arasındadır? Bir sonraki tahmin için iyi bir sayı hangisidir?
+Kim ve Eren “Tuttuğum sayıyı bulun” oyununu oynuyor. Eren 500 tahmin ediyor ve Kim “daha büyük” diyor. Eren 750 tahmin ediyor ve Kim “daha küçük” diyor. Eren 620 tahmin ediyor ve Kim “daha büyük” diyor. Kim'in sayısı şimdi hangi iki sayının arasındadır? Bir sonraki tahmin için iyi bir sayı hangisidir?
 :::
 
 ::: exercise exr:thou-how-many {level=3}
@@ -73,5 +73,5 @@ Hepsi birlikte kaç tane üç basamaklı sayı vardır? Düşünün: 100'den 199
 ## Konuşalım
 
 - 100'den büyük sayıları evde ya da sokakta nerelerde görüyorsunuz?
-- Bin büyük bir sayı mıdır? Neyin bini?
+- Bin büyük bir sayı mıdır? Neyin bin tane olduğuna göre değişir mi?
 - Sayı doğrusundaki adımlar neden eşit olmalıdır?

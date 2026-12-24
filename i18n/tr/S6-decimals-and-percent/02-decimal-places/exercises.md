@@ -39,7 +39,7 @@ Her sonucu bulun. (a) $58 \div 10$ (b) $58 \div 100$ (c) $62 \div 1000$ (d) $0.4
 :::
 
 ::: exercise exr:dpl-expanded {level=2}
-(a) 8.307 ve 0.056 sayılarını çözümlenmiş hâlde yazın. (b) $5 + \frac{6}{1000}$ ve $20 + \frac{4}{10} + \frac{1}{100}$ ifadelerini ondalık gösterim olarak yazın.
+(a) 8.307 ve 0.056 sayılarını çözümleyin. (b) $5 + \frac{6}{1000}$ ve $20 + \frac{4}{10} + \frac{1}{100}$ ifadelerini ondalık gösterim olarak yazın.
 :::
 
 ::: exercise exr:dpl-same {level=2}

@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Tahmin, cevaba yakın olan iyi bir kestirimdir (@sec:estimate-a-lot). Cevabı bulmadan önce tahmini aklınızdan bulabilirsiniz. Sayıları yuvarlayın, sonra yuvarlak sayıları toplayın ya da çıkarın. Yuvarlak sayıları toplamak kolaydır.
+Tahmin, cevaba yakın olan ama tam olması gerekmeyen bir sayıdır (@sec:estimate-a-lot). Cevabı bulmadan önce tahmini aklınızdan bulabilirsiniz. Sayıları yuvarlayın, sonra yuvarlak sayıları toplayın ya da çıkarın. Yuvarlak sayıları toplamak kolaydır.
 
-Fuarda cumartesi günü 468, pazar günü 357 bilet satıldı. Bu yaklaşık kaç bilet eder? En yakın yüzlüğe yuvarlayın: 468 yaklaşık 500, 357 yaklaşık 400'dür. Demek ki toplam yaklaşık $500 + 400 = 900$'dür.
+Şenlikte cumartesi günü 468, pazar günü 357 bilet satıldı. Bu yaklaşık kaç bilet eder? En yakın yüzlüğe yuvarlayın: 468 yaklaşık 500, 357 yaklaşık 400'dür. Demek ki toplam yaklaşık $500 + 400 = 900$'dür.
 
 Daha yakın bir tahmin için en yakın onluğa yuvarlayın: 468 yaklaşık 470, 357 yaklaşık 360'tır. O zaman $470 + 360 = 830$ olur. @fig:est-near içindeki şekle bakın. Cevap 825'tir. 830 olan tahmin cevaptan 5 uzaktadır. 900 olan tahmin cevaptan 75 uzaktadır.
 

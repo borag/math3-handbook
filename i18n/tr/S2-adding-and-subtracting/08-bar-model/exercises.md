@@ -19,7 +19,7 @@ Canan bir oyunda 84 puan, Eren 59 puan alıyor. İki şerit çizin. Canan, Eren'
 :::
 
 ::: exercise exr:bar-match {level=1}
-Her hikâyeyi @fig:bar-practice içindeki bir şeritle eşleştirin. Sonra eksik sayıyı bulun. (a) Bir okulda 600 çocuk var ve 275'i kız. Kaç erkek var? (b) Bir dükkân pazartesi günü 248, salı günü 315 fincan satıyor. Dükkân kaç fincan satıyor? (c) Canan'ın kitabı 410 sayfa, Eren'in kitabı 285 sayfa. Canan'ın kitabının Eren'inkinden kaç sayfası fazla?
+Her hikâyeyi @fig:bar-practice içindeki bir şeritle eşleştirin. Sonra eksik sayıyı bulun. (a) Bir okulda 600 çocuk var ve 275'i kız. Kaç erkek var? (b) Bir dükkân pazartesi günü 248, salı günü 315 fincan satıyor. Dükkân kaç fincan satıyor? (c) Canan'ın kitabı 410 sayfa, Eren'in kitabı 285 sayfa. Canan'ın kitabı Eren'inkinden kaç sayfa fazla?
 :::
 
 ::: figure fig:bar-practice {fig=s2-bar-practice width=1}

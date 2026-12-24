@@ -874,7 +874,7 @@
   term:
     en: expanded form
     vi: dạng khai triển
-    tr: çözümlenmiş hâl
+    tr: çözümleme
   forms:
     en: [expanded forms]
   home: S2/01-hundreds-tens-ones/04-hundreds-plus-tens
@@ -1029,14 +1029,14 @@
   term:
     en: quarter past
     vi: giờ mười lăm phút
-    tr: çeyrek geçe
+    tr: çeyrek geçiyor
   home: S2/11-what-time/02-quarter-hours
   prerequisites: [half-past, minute]
 - id: quarter-to
   term:
     en: quarter to
     vi: kém mười lăm phút
-    tr: çeyrek kala
+    tr: çeyrek var
   home: S2/11-what-time/02-quarter-hours
   prerequisites: [quarter-past]
 - id: week

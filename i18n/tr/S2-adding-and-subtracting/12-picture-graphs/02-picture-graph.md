@@ -6,16 +6,16 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Öğretmen çetele tablosundan bir çizim daha yapıyor. Her meyve için bir satır çiziyor. Her satırda her çocuk için bir meyve çiziyor. Meyvelerin hepsi aynı boydadır ve sütunlar hâlinde alt alta durur. Buna **şekil grafiği** denir. Grafiğin üstünde bir başlık vardır, böylece herkes grafiğin neyi gösterdiğini bilir. @fig:pic-picture, Kim'in sınıfının şekil grafiğidir.
+Öğretmen çetele tablosundan bir çizim daha yapıyor. Her meyve için bir satır çiziyor. Her satırda her çocuk için bir meyve çiziyor. Meyvelerin hepsi aynı boydadır ve sütunlar hâlinde alt alta durur. Her meyveyi kendi resmiyle gösterdiği için buna nesne grafiği denir. Resimler yerine yıldız ya da kare gibi şekiller çizersek buna **şekil grafiği** denir. Grafiğin üstünde bir başlık vardır, böylece herkes grafiğin neyi gösterdiğini bilir. @fig:pic-picture, Kim'in sınıfının nesne grafiğidir.
 
 ::: figure fig:pic-picture {fig=s2-graph-picture width=0.85}
-“En sevdiğimiz meyve” şekil grafiği. Her resim bir çocuğu gösterir.
+“En sevdiğimiz meyve” nesne grafiği. Her resim bir çocuğu gösterir.
 :::
 
 Şimdi hangi meyvenin kazandığını görmek için saymanız gerekmez. Elma satırı en uzundur, bu yüzden en çok çocuğun cevabı elmadır. Portakal satırı en kısadır.
 
 ::: proposition prop:pic-longest-row (En uzun satırda en çok şey vardır)
-Bir şekil grafiğinde bütün resimler aynı boydadır ve aynı sütunlarda durur. O zaman en uzun satırda en çok, en kısa satırda en az şey vardır.
+Bir nesne ya da şekil grafiğinde bütün resimler aynı boydadır ve aynı sütunlarda durur. O zaman en uzun satırda en çok, en kısa satırda en az şey vardır.
 :::
 
 ::: proof (Neden işe yarar)

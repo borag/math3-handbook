@@ -21,7 +21,7 @@ Bu tablo bir **basamak tablosu**dur. Yüzlükler için bir sütunu, onluklar iç
 :::
 
 ::: proof (Neden işe yarar)
-Çubukları alın. Elinizde ondan az tek çubuk kalana kadar onluk desteler yapın. Sonra ondan az deste kalana kadar on desteden büyük desteler yapın. Artık ne bir deste daha yapabilirsiniz ne de bir büyük deste daha. Bu yüzden ondan az tek çubuk ve ondan az deste vardır. Her sayı tek bir rakama sığar.
+Çubukları alın. Elinizde ondan az tek çubuk kalana kadar onluk desteler yapın. Sonra ondan az deste kalana kadar on desteden büyük desteler yapın. Artık ne bir deste daha yapabilirsiniz ne de bir büyük deste daha. Demek ki ondan az tek çubuk ve ondan az deste vardır. Bu yüzden yüzlüklerin, onlukların ve birliklerin sayısı birer rakamla yazılır.
 :::
 
 ## Sayıları okuyun ve yazın
@@ -35,7 +35,7 @@ Bu tablo bir **basamak tablosu**dur. Yüzlükler için bir sütunu, onluklar iç
 | 790 | 7 | 9 | 0 | yedi yüz doksan |
 | 999 | 9 | 9 | 9 | dokuz yüz doksan dokuz |
 
-İngilizcede bazı ülkeler yüzlüklerden sonra “ve” (and) sözcüğünü söyler, bazıları söylemez. Türkçede “ve” hiç söylenmez: “iki yüz kırk altı”. Sayı aynıdır.
+Sayıyı okurken araya “ve” koymayız: “iki yüz kırk altı”.
 
 @fig:swap-digits içindeki resme bakın. 246 ve 642 sayılarının rakamları aynıdır. Ama 642 sayısındaki 6, yüzler basamağındadır, bu yüzden 642 sayısında 6 plaka vardır. 246 sayısındaki 2 yüzler basamağındadır, bu yüzden 246 sayısında yalnızca 2 plaka vardır. Bir rakamın basamağı, onun değerini söyler.
 

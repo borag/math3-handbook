@@ -35,7 +35,7 @@ Bir harita dört yön kullanır: kuzey, doğu, güney ve batı. Çoğu haritada 
 Solda: Eren kuzeye bakar ve doğuya bakmak için saat yönünde bir çeyrek dönüş yapar. Sağda: yelkovan 12'den 3'e bir çeyrek dönüş yapar.
 :::
 
-Bir saatin yelkovanı 60 dakikada bir tam dönüş yapar. 15 dakikada bu dönüşün dörtte birini yapar: @fig:pla-compass içindeki gibi 12'den 3'e. 30 dakikada bir yarım dönüş yapar: 12'den 6'ya. “Çeyrek geçe” ve “buçuk” dememizin nedeni budur (S2, Bölüm 11).
+Bir saatin yelkovanı 60 dakikada bir tam dönüş yapar. 15 dakikada bu dönüşün dörtte birini yapar: @fig:pla-compass içindeki gibi 12'den 3'e. 30 dakikada bir yarım dönüş yapar: 12'den 6'ya. “Çeyrek geçiyor” ve “buçuk” dememizin nedeni budur (S2, Bölüm 11).
 
 ::: example ex:pla-face-where (Eren nereye bakıyor?)
 Eren doğuya bakıyor. Bir yarım dönüş yapıyor. Şimdi batıya bakıyor, çünkü yarım dönüş onu ters yöne baktırır. Sonra saat yönünün tersine bir çeyrek dönüş yapıyor. Batıdan saat yönünün tersine bir çeyrek dönüş onu güneye baktırır.

@@ -14,11 +14,11 @@ Birlikler: $5 + 7 = 12$. 2 yazın, 1'i onluklara elde olarak aktarın. Onluklar:
 Elde üstüne elde. (a) $85 + 47 = 132$: elde olarak gelen yüzlük, cevabın ilk rakamıdır. (b) $365 + 35 = 400$: onluklarda ve yüzlüklerde elde var, cevapta da iki sıfır var.
 :::
 
-## Bir elde yeni bir elde doğurabilir
+## Eldeki 1 yine elde oluşturabilir
 
-$365 + 35$ kaç eder? @fig:carry-new-place (b) içindeki resme bakın. Birlikler: $5 + 5 = 10$. 0 yazın, 1'i elde olarak aktarın. Onluklar: $1 + 6 + 3 = 10$. 0 yazın, 1'i elde olarak aktarın. Yüzlükler: $1 + 3 = 4$. Demek ki $365 + 35 = 400$. Birliklerden gelen elde, onlukları ona çıkardı, böylece onluklar da bir elde verdi.
+$365 + 35$ kaç eder? @fig:carry-new-place (b) içindeki resme bakın. Birlikler: $5 + 5 = 10$. 0 yazın, 1'i elde olarak aktarın. Onluklar: $1 + 6 + 3 = 10$. 0 yazın, 1'i elde olarak aktarın. Yüzlükler: $1 + 3 = 4$. Demek ki $365 + 35 = 400$. Birliklerden gelen elde, onlukları ona çıkardı, böylece onluklarda da elde oluştu.
 
-Bir arabanın kilometreleri sayan sayacını düşünün. Sayaç 399'u gösterirken araba bir kilometre daha giderse üç çark birden döner: sayaç 400'ü gösterir. Bölüm 2'de aynı şeyi $999 + 1 = 1000$ işleminde görmüştünüz (@prop:thou-999-plus-one). Her basamak 9'du, bu yüzden her elde yeni bir elde doğurdu ve son elde yeni bir basamak açtı: binler.
+Bir arabanın kilometreleri sayan sayacını düşünün. Sayaç 399'u gösterirken araba bir kilometre daha giderse üç çark birden döner: sayaç 400'ü gösterir. Bölüm 2'de aynı şeyi $999 + 1 = 1000$ işleminde görmüştünüz (@prop:thou-999-plus-one). Her basamak 9'du, bu yüzden eldeki 1 her basamakta yine elde oluşturdu ve son elde yeni bir basamak açtı: binler.
 
 ::: example ex:carry-to-a-thousand (Toplamı bin olan bir işlem)
 $650 + 350$ kaç eder? Birlikler: $0 + 0 = 0$. Onluklar: $5 + 5 = 10$. 0 yazın, 1'i elde olarak aktarın. Yüzlükler: $1 + 6 + 3 = 10$. Bu on yüzlüktür, yani bir binliktir. Yüzler basamağına 0, binler basamağına 1 yazın. Demek ki $650 + 350 = 1000$.
@@ -32,18 +32,18 @@ $650 + 350$ kaç eder? Birlikler: $0 + 0 = 0$. Onluklar: $5 + 5 = 10$. 0 yazın,
 Eren, $85 + 47$ işlemini yapıyor. Birliklere 2, onluklara 3 yazıyor ve 32'de duruyor. Oysa yüzlüklerin üstündeki elde 1, gerçek bir yüzlüktür. 85 de 47 de 40'tan büyüktür, bu yüzden toplam 80'den büyük olmalıdır. Sona geldiğinizde hâlâ bir elde varsa, onu bir sonraki rakam olarak yazın. Demek ki $85 + 47 = 132$.
 :::
 
-## Oyun: Zar atın, elde edin
+## Oyun: Zar atın, onluk yapın
 
-Her oyuncu için onluk taban blokları (ya da çubuklar ve lastikler), iki zar ve bir basamak tablosu gerekir. Sırayla oynayın. İki zarı da atın, noktaları toplayın ve o kadar küçük küp alın. Küpleri tablonuzun birler sütununa koyun. On ya da daha fazla küçük küpünüz olunca elde yapmanız gerekir: on küçük küpü bir çubukla değiştirin ve çubuğu onlar sütununa koyun. Sonra sayınızı söyleyin.
+Her oyuncu için onluk taban blokları (ya da çubuklar ve lastikler), iki zar ve bir basamak tablosu gerekir. Sırayla oynayın. İki zarı da atın, noktaları toplayın ve o kadar küçük küp alın. Küpleri tablonuzun birler sütununa koyun. On ya da daha fazla küçük küpünüz olunca bir onluk yapmanız gerekir: on küçük küpü bir çubukla değiştirin ve çubuğu onlar sütununa koyun. Sonra sayınızı söyleyin.
 
-@fig:carry-game içinde Canan'ın 38'i var. 5 ve 4 atıyor, bu yüzden 9 küçük küp alıyor. Şimdi 3 onluğu ve 17 birliği var. On küçük küpü bir çubukla değiştiriyor ve “47” diyor. On çubuğa ilk ulaşan oyuncu onları bir plakayla değiştirir ve kazanır: bu oyuncu 100'e ulaşmıştır.
+@fig:carry-game içinde Canan'ın sayısı 38. Zarlarda 5 ve 4 geliyor, bu yüzden 9 küçük küp alıyor. Şimdi 3 onluğu ve 17 birliği var. On küçük küpü bir çubukla değiştiriyor ve “47” diyor. On çubuğa ilk ulaşan oyuncu onları bir plakayla değiştirir ve kazanır: bu oyuncu 100'e ulaşmıştır.
 
 ::: figure fig:carry-game {fig=s2-carry-game width=1}
-Zar atın, elde edin. (a) Canan'ın 38'i var ve 5 ile 4 atıyor. (b) 9 küçük küp (beyaz) alıyor: 3 onluk ve 17 birlik. (c) Elde yapıyor: on küçük küp bir çubuk oluyor. Şimdi 47'si var.
+Zar atın, onluk yapın. (a) Canan'ın sayısı 38. Zarlarda 5 ve 4 geliyor. (b) 9 küçük küp (beyaz) alıyor: 3 onluk ve 17 birlik. (c) Bir onluk yapıyor: on küçük küp bir çubuk oluyor. Şimdi sayısı 47.
 :::
 
 ::: check chk:carry-new-place
 1. $76 + 58$ işlemini yapın.
-2. $498 + 2$ işlemini yapın. Kaç elde gerekir?
+2. $498 + 2$ işlemini yapın. Kaç kez elde var?
 3. $15 + 27 + 36$ işlemini yapın.
 :::

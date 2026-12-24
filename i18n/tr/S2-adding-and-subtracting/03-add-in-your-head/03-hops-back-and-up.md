@@ -20,7 +20,7 @@ $82 - 47$. 40 geri gidin: 82'den 42'ye gelin. Sonra 7 çıkarın: 2 geri giderek
 
 ## İleriye doğru sayın
 
-Eren, $63 - 28$ işlemini başka bir yolla yapıyor. Şöyle düşünüyor: “28 ile kaç toplarsam 63 olur?” 28'den başlıyor ve 63'e doğru ileriye doğru sıçrıyor. @fig:head-count-up içindeki resme bakın.
+Eren, $63 - 28$ işlemini başka bir yolla yapıyor. Şöyle düşünüyor: “28'e kaç eklersem 63 olur?” 28'den başlıyor ve 63'e doğru ileriye doğru sıçrıyor. @fig:head-count-up içindeki resme bakın.
 
 ::: figure fig:head-count-up {fig=s2-head-count-up width=1}
 İleriye doğru sayarak $63 - 28$: 28'den 30'a 2'lik bir sıçrama, 30'dan 60'a 30'luk bir sıçrama ve 60'tan 63'e 3'lük bir sıçrama. Sıçramalar $2 + 30 + 3 = 35$ eder.

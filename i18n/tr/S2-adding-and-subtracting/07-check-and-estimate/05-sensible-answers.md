@@ -33,7 +33,7 @@ Büyüklüğü hiç tahmin yapmadan da kontrol edebilirsiniz. İki sayıyı topl
 :::
 
 ::: pitfall pit:est-checks-pass (Geçen bir kontrol cevabı ispatlamaz)
-Hızlı bir kontrol başarısız olursa bir hata vardır. Geçerse cevap yine de yanlış olabilir, Eren'in 45'inde olduğu gibi. Emin olmak için adımı geri alın (@sec:undo-to-check). Hızlı kontroller, kolayca görülen hataları bulmanıza yardım eder.
+Hızlı bir kontrol başarısız olursa bir hata vardır. Geçerse cevap yine de yanlış olabilir, Eren'in 45'inde olduğu gibi. Emin olmak için ters işlemi yapın (@sec:undo-to-check). Hızlı kontroller, kolayca görülen hataları bulmanıza yardım eder.
 :::
 
 ## Oyun: Hızlı tahmin

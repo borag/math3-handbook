@@ -12,7 +12,7 @@ Canan'ın 132 kartı var, Eren'in 87 kartı var. Canan'ın kartı Eren'inkinden 
 Canan'ın 132 kartı, Eren'in 87 kartı var. İki şerit aynı yerden başlar. Kesikli parça, Canan'ın kaç kartının fazla olduğunu gösterir.
 :::
 
-Canan'ın şeridine bakın. Şerit iki parçadan oluşur: Eren'in şeridi kadar uzun bir parça, yani 87, ve fark. Demek ki fark eksik bir parçadır ve çıkarırsınız: $132 - 87 = 45$. Canan'ın Eren'den 45 kartı fazladır. Eren'in Canan'dan 45 kartı az olduğunu da söyleyebilirsiniz.
+Canan'ın şeridine bakın. Şerit iki parçadan oluşur: Eren'in şeridi kadar uzun bir parça, yani 87, ve fark. Demek ki fark eksik bir parçadır ve çıkarırsınız: $132 - 87 = 45$. Canan'ın kartları Eren'inkilerden 45 fazladır. Eren'in kartlarının Canan'ınkilerden 45 az olduğunu da söyleyebilirsiniz.
 
 ::: proposition prop:bar-compare (İki şerit)
 İki şerit; büyük bir sayıyı, küçük bir sayıyı ve bunların farkını gösterir. Küçük sayı ile fark birlikte büyük sayıyı oluşturur. O hâlde:

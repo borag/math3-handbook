@@ -39,7 +39,7 @@ Her sayıyı sesli okuyun. Sonra yazıyla yazın. (a) 418 (b) 600 (c) 207 (d) 99
 :::
 
 ::: exercise exr:hun-expanded {level=2}
-(a) Şu sayıları çözümlenmiş hâlde yazın: 385, 702 ve 940. (b) Sayıyı yazın: $600 + 20 + 1$, $800 + 5$ ve $30 + 400$.
+(a) Şu sayıları çözümleyin: 385, 702 ve 940. (b) Sayıyı yazın: $600 + 20 + 1$, $800 + 5$ ve $30 + 400$.
 :::
 
 ::: exercise exr:hun-missing-part {level=2}

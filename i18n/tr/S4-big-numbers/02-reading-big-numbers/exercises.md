@@ -27,7 +27,7 @@ Her sayıyı rakamlarla yazın. (a) kırk bin dört (b) üç yüz bin otuz (c) i
 :::
 
 ::: exercise exr:grp-expand {level=1}
-Her sayıyı çözümlenmiş hâlde yazın. (a) $56\,309$ (b) $700\,050$ (c) $4\,030\,201$
+Her sayıyı çözümleyin. (a) $56\,309$ (b) $700\,050$ (c) $4\,030\,201$
 :::
 
 ::: exercise exr:grp-signs {level=1}

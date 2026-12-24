@@ -26,13 +26,13 @@ Bu bölümde şunları öğreneceksiniz:
 - bir rakamın değerini söylemek, örneğin 4752'deki 7'nin değerini;
 - büyük bir sayıyı üçer rakamlı gruplara ayırmak: birler, binler ve milyonlar;
 - büyük bir sayıyı sesli okumak, onu sözcüklerle ve rakamlarla yazmak;
-- $3\,040\,500$ gibi içinde sıfır olan sayıları yazmak ve çözümlenmiş hâlde göstermek;
+- $3\,040\,500$ gibi içinde sıfır olan sayıları yazmak ve çözümlemek;
 - bir sayıyı Çincede ve Japoncada olduğu gibi dörder rakamlı gruplarla okumak;
 - büyük sayıları karşılaştırmak ve sıralamak.
 
 ## Başlamadan önce
 
-Birler, onlar ve yüzler basamaklarını biliyorsunuz. 246 gibi bir sayıyı çözümlenmiş hâlde $200 + 40 + 6$ diye yazabiliyorsunuz (S2, Bölüm 1). 1000'e kadar iki sayıyı basamak basamak karşılaştırabiliyorsunuz (S2, Bölüm 2). Bölüm 1'de 1000'den büyük sayılarla tanıştınız: on bin, yüz bin ve bir milyon.
+Birler, onlar ve yüzler basamaklarını biliyorsunuz. 246 gibi bir sayıyı $200 + 40 + 6$ diye çözümleyebiliyorsunuz (S2, Bölüm 1). 1000'e kadar iki sayıyı basamak basamak karşılaştırabiliyorsunuz (S2, Bölüm 2). Bölüm 1'de 1000'den büyük sayılarla tanıştınız: on bin, yüz bin ve bir milyon.
 
 ::: note {for=parents}
 Bu bölüm, S2'deki basamak tablosunu gruplardan oluşan bir tabloya dönüştürür. Üç basamaklık her grubun kendi yüzler, onlar ve birler basamağı ve kendi adı vardır: birler, binler, milyonlar. 999'a kadar sayıları okuyabilen bir çocuk böylece her sayıyı okuyabilir. Üç hata sık görülür. Birincisi, rakamları soldan başlayarak gruplara ayırmaktır. Böylece $3\,040\,500$, 304 050 0 olur. İkincisi, sözcüklerle verilen bir sayıyı rakamlarla yazarken sıfırları atlamaktır. Böylece “beş milyon iki yüz yedi” 5207 olur. Üçüncüsü, basamak sayıları aynı olmayan iki sayıyı yalnızca ilk rakamlarına bakarak karşılaştırmaktır.

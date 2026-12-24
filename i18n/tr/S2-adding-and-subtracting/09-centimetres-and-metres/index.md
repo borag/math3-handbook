@@ -26,8 +26,8 @@ Bu bölümde şunları öğreneceksiniz:
 
 ## Başlamadan önce
 
-İki uzunluğu karşılaştırabilirsiniz (@sec:compare-length) ve ataç gibi birimlerle ölçebilirsiniz (@sec:measure-with-units). On birliğin bir onluk, on onluğun bir yüzlük yaptığını biliyorsunuz (@sec:three-places). Bir şerit modeli çizebilirsiniz (@sec:draw-a-bar).
+İki uzunluğu karşılaştırabilirsiniz (@sec:compare-length) ve ataş gibi birimlerle ölçebilirsiniz (@sec:measure-with-units). On birliğin bir onluk, on onluğun bir yüzlük yaptığını biliyorsunuz (@sec:three-places). Bir şerit modeli çizebilirsiniz (@sec:draw-a-bar).
 
 ::: note {for=parents}
-İlk kitapta çocuk ataçlarla ve pipetlerle ölçtü ve sayının birime bağlı olduğunu gördü. Bu bölüm standart birimleri, santimetreyi ve metreyi, bir de cetveli getiriyor. Cetvel bir sayı doğrusudur ve sık yapılan hata onu, sayılacak bir çizgi dizisi gibi okumaktır. Çocuk çizgileri 1'den başlayarak sayar ya da ölçtüğü nesneyi cetvelin 1'inden ya da kenarından başlatır. İkinci bir hata birimi unutmaktır: “7” bir cevap değildir, “7 cm” bir cevaptır. Nasıl yardım edebilirsiniz: evdeki şeyleri cetvelle ve mezuroyla ölçün. Her ölçümden önce çocuktan uzunluğu tahmin etmesini isteyin. İyi tahmin edebilen bir çocuk, birimlerin büyüklüğünü sezebiliyor demektir.
+İlk kitapta çocuk ataşlarla ve pipetlerle ölçtü ve sayının birime bağlı olduğunu gördü. Bu bölüm standart birimleri, santimetreyi ve metreyi, bir de cetveli getiriyor. Cetvel bir sayı doğrusudur ve sık yapılan hata onu, sayılacak bir çizgi dizisi gibi okumaktır. Çocuk çizgileri 1'den başlayarak sayar ya da ölçtüğü nesneyi cetvelin 1'inden ya da kenarından başlatır. İkinci bir hata birimi unutmaktır: “7” bir cevap değildir, “7 cm” bir cevaptır. Nasıl yardım edebilirsiniz: evdeki şeyleri cetvelle ve mezuroyla ölçün. Her ölçümden önce çocuktan uzunluğu tahmin etmesini isteyin. İyi tahmin edebilen bir çocuk, birimlerin büyüklüğünü sezebiliyor demektir.
 :::

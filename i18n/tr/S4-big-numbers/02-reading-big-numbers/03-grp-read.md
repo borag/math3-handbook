@@ -50,9 +50,9 @@ Rakamlarla yazın: “altı milyon yetmiş bin dokuz”.
 Canan “beş milyon iki yüz yedi” sözünü duyuyor ve 5207 yazıyor. Ama 5207 on binden küçüktür, yani hiç milyonu yoktur. Bir milyonun yedi rakamı vardır, bu yüzden sayının da yedi rakamı olmalıdır. Binler bölüğü boştur ve 000 diye yazılmalıdır: $5\,000\,207$.
 :::
 
-## Çözümlenmiş hâl
+## Çözümleme
 
-S2, Bölüm 1'de bir sayıyı [[expanded-form|çözümlenmiş hâlde]] yazdınız: rakamlarının değerlerinin toplamı olarak. Bu, büyük sayılar için de işe yarar. Sıfır olan rakamları yazmayın, çünkü değerleri yoktur.
+S2, Bölüm 1'de bir sayının [[expanded-form|çözümlemesini]] yazdınız: rakamlarının değerlerinin toplamı olarak. Bu, büyük sayılar için de işe yarar. Sıfır olan rakamları yazmayın, çünkü değerleri yoktur.
 
 $$3\,040\,500 = 3\,000\,000 + 40\,000 + 500$$
 
@@ -62,7 +62,7 @@ $$3\,040\,500 = 3\,000\,000 + 40\,000 + 500$$
 (a) Üç ok kartı: $3\,000\,000$, $40\,000$ ve 500. (b) Sağ uçları hizalı olarak üst üste konan kartlar $3\,040\,500$'ü gösterir.
 :::
 
-::: example ex:grp-from-expanded (Çözümlenmiş hâlden geri dönüş)
+::: example ex:grp-from-expanded (Çözümlemeden sayıya dönüş)
 $2\,000\,000 + 600\,000 + 8000 + 30$ hangi sayıdır?
 
 *Cevap.* 2 milyonlar basamağında, 6 yüz binler basamağında, 8 binler basamağında ve 3 onlar basamağındadır. Diğer bütün basamaklara 0 yazılır. Sayı $2\,608\,030$'dur.
@@ -71,5 +71,5 @@ $2\,000\,000 + 600\,000 + 8000 + 30$ hangi sayıdır?
 ::: check chk:grp-read
 1. $407\,060$'ı sesli okuyun.
 2. Rakamlarla yazın: “bir milyon üç bin yirmi”.
-3. $9\,050\,400$'ü çözümlenmiş hâlde yazın.
+3. $9\,050\,400$'ü çözümleyin.
 :::

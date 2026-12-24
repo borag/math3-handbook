@@ -15,18 +15,18 @@ reviewed_by: ""
 ::: answer chk:carry-ten
 1. 74. Birlikler: $9 + 5 = 14$. 4 yazın ve 1'i elde olarak aktarın. Onluklar: $1 + 2 + 4 = 7$.
 2. 90. Birlikler: $3 + 7 = 10$. 0 yazın ve 1'i elde olarak aktarın. Onluklar: $1 + 6 + 2 = 9$.
-3. $52 + 36$ için elde gerekmez, çünkü $2 + 6 = 8$. Cevap 88'dir. $57 + 36$ için elde gerekir, çünkü $7 + 6 = 13$. Cevap 93'tür.
+3. $52 + 36$ işleminde elde yoktur, çünkü $2 + 6 = 8$. Cevap 88'dir. $57 + 36$ işleminde elde vardır, çünkü $7 + 6 = 13$. Cevap 93'tür.
 :::
 
 ::: answer chk:carry-hundred
 1. 417. Birlikler: $3 + 4 = 7$. Onluklar: $6 + 5 = 11$. 1 yazın ve 1'i elde olarak aktarın. Yüzlükler: $1 + 1 + 2 = 4$.
-2. 624. İki elde gerekir. Birlikler: $8 + 6 = 14$. 4 yazın ve 1'i elde olarak aktarın. Onluklar: $1 + 4 + 7 = 12$. 2 yazın ve 1'i elde olarak aktarın. Yüzlükler: $1 + 3 + 2 = 6$.
+2. 624. İki kez elde var. Birlikler: $8 + 6 = 14$. 4 yazın ve 1'i elde olarak aktarın. Onluklar: $1 + 4 + 7 = 12$. 2 yazın ve 1'i elde olarak aktarın. Yüzlükler: $1 + 3 + 2 = 6$.
 3. 393 çocuk. Birlikler: $6 + 7 = 13$. 3 yazın ve 1'i elde olarak aktarın. Onluklar: $1 + 8 + 0 = 9$. Yüzlükler: $1 + 2 = 3$.
 :::
 
 ::: answer chk:carry-new-place
 1. 134. Birlikler: $6 + 8 = 14$. 4 yazın ve 1'i elde olarak aktarın. Onluklar: $1 + 7 + 5 = 13$. 3 yazın ve 1'i elde olarak aktarın. Yüzlükler: 1.
-2. 500. İki elde gerekir. Birlikler: $8 + 2 = 10$. 0 yazın ve 1'i elde olarak aktarın. Onluklar: $1 + 9 = 10$. 0 yazın ve 1'i elde olarak aktarın. Yüzlükler: $1 + 4 = 5$.
+2. 500. İki kez elde var. Birlikler: $8 + 2 = 10$. 0 yazın ve 1'i elde olarak aktarın. Onluklar: $1 + 9 = 10$. 0 yazın ve 1'i elde olarak aktarın. Yüzlükler: $1 + 4 = 5$.
 3. 78. Birlikler: $5 + 7 + 6 = 18$. 8 yazın ve 1'i elde olarak aktarın. Onluklar: $1 + 1 + 2 + 3 = 7$.
 :::
 
@@ -59,7 +59,7 @@ $38 + 45 = 83$. Birlikler: $8 + 5 = 13$. 3 yazın ve 1'i elde olarak aktarın. O
 :::
 
 ::: solution exr:carry-check-ben
-(a) Yanlış. Eren, 13'ün tamamını çizginin altına yazmış. Doğru cevap 93'tür: 3 yazın, 1'i elde olarak aktarın ve $1 + 5 + 3 = 9$. (b) Yanlış. Eren, $8 + 5 = 13$ işleminden elde edilen onluğu unutmuş. Doğru cevap 383'tür. (c) Doğru. İki elde var: $4 + 8 = 12$, sonra $1 + 6 + 5 = 12$, sonra $1 + 2 + 1 = 4$.
+(a) Yanlış. Eren, 13'ün tamamını çizginin altına yazmış. Doğru cevap 93'tür: 3 yazın, 1'i elde olarak aktarın ve $1 + 5 + 3 = 9$. (b) Yanlış. Eren, $8 + 5 = 13$ işlemindeki eldeyi unutmuş. Doğru cevap 383'tür. (c) Doğru. İki elde var: $4 + 8 = 12$, sonra $1 + 6 + 5 = 12$, sonra $1 + 2 + 1 = 4$.
 :::
 
 ::: solution exr:carry-farm
@@ -75,7 +75,7 @@ $167 + 245 = 412$. Birlikler: $7 + 5 = 12$. 2 yazın ve 1'i elde olarak aktarın
 :::
 
 ::: solution exr:carry-at-most-one
-İki sayıda birliklerden gelen elde hiçbir zaman 2 olmaz. Her sayıda en çok 9 birlik vardır, bu yüzden birlikler en çok $9 + 9 = 18$ eder. Bu, 20'den küçüktür, dolayısıyla elde edilecek en çok bir onluk vardır. Üç sayıda birlikler $9 + 9 + 9 = 27$'ye kadar çıkabilir. Bu yüzden elde, $8 + 7 + 6 = 21$ örneğindeki gibi 2 olabilir.
+İki sayıda birliklerden gelen elde hiçbir zaman 2 olmaz. Her sayıda en çok 9 birlik vardır, bu yüzden birlikler en çok $9 + 9 = 18$ eder. Bu, 20'den küçüktür, dolayısıyla elde en çok 1 vardır. Üç sayıda birlikler $9 + 9 + 9 = 27$'ye kadar çıkabilir. Bu yüzden elde, $8 + 7 + 6 = 21$ örneğindeki gibi 2 olabilir.
 :::
 
 ::: solution exr:carry-cards

@@ -12,6 +12,6 @@ reviewed_by: ""
 - Basamak tablosunda her basamak, sağındaki basamağın 10 katı değerindedir. Bu, ondalık noktadan önce de sonra da geçerlidir (@prop:dpl-place-worth).
 - Ondalık basamak, noktadan sonraki bir basamaktır. 3 ondalık basamaklı bir sayı binde birlerle sayar: $2.345 = \frac{2345}{1000}$.
 - Nokta ile bir rakam arasındaki sıfır bir basamağı tutar: 0.05, 0.5 değildir. Bir ondalık gösterimin sonundaki sıfır onu değiştirmez: 0.5 = 0.50.
-- Çözümlenmiş hâl, her rakamın değerini gösterir: $2.345 = 2 + 0.3 + 0.04 + 0.005$.
+- Çözümleme, her rakamın değerini gösterir: $2.345 = 2 + 0.3 + 0.04 + 0.005$.
 - 10, 100 ya da 1000 ile çarpmak için her rakamı 1, 2 ya da 3 basamak sola kaydırın (@prop:dpl-times-power). Bölmek için her rakamı sağa kaydırın ve boş basamakları sıfırlarla doldurun (@prop:dpl-divide-power). Nokta birler basamağından sonra kalır.
 - Bir bölmeyi bir çarpmayla kontrol edin: $3 \div 100 = 0.03$, çünkü $100 \times 0.03 = 3$.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Küpleri art arda dizmek uzun zaman alır. **Cetvel** aynı işi daha hızlı yapar. Cetvel, her santimetrede bir çizgisi ve her çizgide bir sayısı olan bir şerittir. Sayılar santimetreleri 0'dan başlayarak sayar. Cetvel, @fig:len-ruler içindeki gibi bir şeyin yanına koyabileceğiniz bir sayı doğrusudur.
+Küpleri art arda dizmek uzun zaman alır. **Cetvel** aynı işi daha hızlı yapar. Cetvel, her santimetrede bir çizgisi ve her çizgide bir sayısı olan bir şerittir. Sayılar santimetreleri 0'dan başlayarak sayar. Cetvel, @fig:len-ruler içindeki gibi bir nesnenin yanına koyabileceğiniz bir sayı doğrusudur.
 
 ::: figure fig:len-ruler {fig=s2-len-ruler width=0.8}
 Cetvelin üzerinde bir kurşun kalem. Kalemin arka ucu 0'da, sivri ucu 7'dedir.
@@ -14,7 +14,7 @@ Cetvelin üzerinde bir kurşun kalem. Kalemin arka ucu 0'da, sivri ucu 7'dedir.
 
 @fig:len-ruler içindeki kalemi ölçmek için kalemin arka ucunu cetvelin 0'ına koyun. Sonra kalemin sivri ucuna bakın ve orada yazan sayıyı okuyun: 7. Kalem 7 cm uzunluğundadır.
 
-Bir cetvele dikkatle bakın. 0, cetvelin kenarında değildir. Biraz içeridedir. Ölçeceğiniz şeyin bir ucunu kenara değil, 0 çizgisine koyun. Sayıların arasındaki kısa çizgiler daha küçük birimler içindir. Bunları sonraki bir kitapta öğreneceksiniz.
+Bir cetvele dikkatle bakın. 0, cetvelin kenarında değildir. Biraz içeridedir. Ölçeceğiniz nesnenin bir ucunu kenara değil, 0 çizgisine koyun. Sayıların arasındaki kısa çizgiler daha küçük birimler içindir. Bunları sonraki bir kitapta öğreneceksiniz.
 
 Ölçeceğiniz şey 0'dan başlamıyorsa ne yaparsınız? @fig:len-not-zero içinde kısa bir kalem 3'ten başlıyor ve 8'de bitiyor. 3'ten 8'e kadar santimetreleri sayın: 5 aralık var, yani kalem 5 cm uzunluğundadır. Çıkarma da yapabilirsiniz: $8 - 3 = 5$.
 
@@ -27,7 +27,7 @@ Bir şey cetvelin $a$ çizgisinden başlayıp $b$ çizgisinde bitiyorsa uzunluğ
 :::
 
 ::: proof (Neden işe yarar)
-Şeyin her santimetresi bir çizgiden sonraki çizgiye gider. Bu yüzden uzunluk, sayı doğrusunda $a$'dan $b$'ye atılan sıçrama sayısıdır. Bu da $b - a$ farkıdır. $a$ 0 olduğunda fark $b - 0 = b$ olur.
+Nesnenin her santimetresi, cetvelde iki çizginin arasına denk gelir. Bu yüzden uzunluk, sayı doğrusunda $a$'dan $b$'ye atılan sıçrama sayısıdır. Bu da $b - a$ farkıdır. $a$ 0 olduğunda fark $b - 0 = b$ olur.
 :::
 
 ::: pitfall pit:len-count-marks (Çizgileri değil, aralıkları sayın)

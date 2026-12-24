@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:col-line-up {level=1}
-Her toplamı ya da farkı alt alta yazın, birlikler birliklerin altında olsun. Sonra cevabı bulun. (a) $305 + 42$ (b) $76 + 412$ (c) $658 - 5$ (d) $849 - 36$
+Her toplama ya da çıkarma işlemini alt alta yazın, birlikler birliklerin altında olsun. Sonra cevabı bulun. (a) $305 + 42$ (b) $76 + 412$ (c) $658 - 5$ (d) $849 - 36$
 :::
 
 ::: exercise exr:col-add {level=1}

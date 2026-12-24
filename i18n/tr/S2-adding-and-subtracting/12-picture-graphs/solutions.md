@@ -15,7 +15,7 @@ reviewed_by: ""
 ::: answer chk:pic-picture
 1. 6 çocuk.
 2. Portakal, 3 çocukla.
-3. $6 - 5 = 1$. Bir çocuk daha üzüm istiyor.
+3. $6 - 5 = 1$. Üzüm isteyenler, muz isteyenlerden 1 fazladır.
 :::
 
 ::: answer chk:pic-two
@@ -65,7 +65,7 @@ $8 + 11 + 4 + 9$. Önce $11 + 9 = 20$ yapın, sonra $8 + 4 = 12$ yapın ve $20 +
 :::
 
 ::: solution exr:pic-stickers-more
-Eren'in çıkartması Kim'inkinden $11 - 4 = 7$ fazla. Tom'un çıkartması Canan'ınkinden $9 - 8 = 1$ fazla.
+Eren'in çıkartmaları Kim'inkilerden $11 - 4 = 7$ fazla. Tom'un çıkartmaları Canan'ınkilerden $9 - 8 = 1$ fazla.
 :::
 
 ::: solution exr:pic-new-stars

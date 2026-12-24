@@ -21,7 +21,7 @@ Bir santimetre ne kadar uzundur? Onluk taban bloklarının küçük küpüne bak
 :::
 
 ::: proof (Neden işe yarar)
-Şeyin uzunluğu değişmez. Tek bir birimle ölçtüğümüzde sayı, birimin şeyin boyunca uç uca kaç kez sığdığını söyler. Aynı birim herkes için aynı sayıda kez sığar. Daha küçük bir birim aynı uzunluk boyunca daha çok kez sığar, bu yüzden sayısı daha büyüktür; Canan'ın küçük karışlarında ve babasının büyük karışlarında olduğu gibi.
+Nesnenin uzunluğu değişmez. Tek bir birimle ölçtüğümüzde sayı, birimin nesne boyunca uç uca kaç kez sığdığını söyler. Aynı birim herkes için aynı sayıda kez sığar. Daha küçük bir birim aynı uzunluk boyunca daha çok kez sığar, bu yüzden sayısı daha büyüktür; Canan'ın küçük karışlarında ve babasının büyük karışlarında olduğu gibi.
 :::
 
 ::: example ex:len-two-pencils (Sayılarla karşılaştırın)
@@ -29,7 +29,7 @@ Eren'in kurşun kalemi 12 cm, Kim'in kurşun kalemi 15 cm uzunluğunda. Hangi ka
 :::
 
 ::: pitfall pit:len-say-the-unit (Birimi söyleyin)
-Canan kitabını ölçüyor ve “20” diyor. Yirmi ne? 20 küp, 20 ataç ve 20 karış birbirinden farklı uzunluklardır. Sayının ardından birimi yazın: 20 cm. Birimi olmayan bir uzunluk bir cevap değildir.
+Canan kitabını ölçüyor ve “20” diyor. Yirmi ne? 20 küp, 20 ataş ve 20 karış birbirinden farklı uzunluklardır. Sayının ardından birimi yazın: 20 cm. Birimi olmayan bir uzunluk bir cevap değildir.
 :::
 
 ::: check chk:len-cm

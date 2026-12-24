@@ -23,7 +23,7 @@ Dijital saatteki gibi yazın: 6'ya çeyrek var, 9'u yirmi geçiyor, 12'yi beş g
 :::
 
 ::: exercise exr:time-say {level=1}
-Her zamanı “geçe” ya da “kala” ile söyleyin: 2:30, 7:15, 11:45.
+Her saati “geçiyor”, “var” ya da “buçuk” ile söyleyin: 2:30, 7:15, 11:45.
 :::
 
 ::: exercise exr:time-minutes {level=1}

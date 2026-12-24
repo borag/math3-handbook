@@ -73,5 +73,5 @@ Dört kartınız var: 1, 2, 5 ve 8. Her kartı bir kez kullanarak, $85 - 21$ gib
 ## Konuşalım
 
 - Bir onluğu bozduğunuzda sayı neden aynı kalır?
-- Büyükler sık sık “komşudan bir onluk al” der. Geri verilen bir şey var mı? Siz hangi sözcüğü kullanırdınız?
+- Büyükler sık sık “komşudan bir onluk al” der. Bu onluk nereden geliyor? Siz hangi sözcüğü kullanırdınız?
 - Hangi durumda onluk bozmayı, hangi durumda ileriye doğru saymayı seversiniz?

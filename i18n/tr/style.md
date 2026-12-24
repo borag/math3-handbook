@@ -116,7 +116,7 @@ Decided while fixing S1 to S6 (with S10 and S11), approved 2026-12-20. Use them 
 - **Rows and bars.** Rows of an array, a grid or a table: "satır"; columns "sütun"; rows of counters in a ten frame
   and of chairs: "sıra". A bar in a bar graph: "sütun"; a bar model: "şerit"; a ribbon: "kurdele". Shaded "boyalı",
   hatched "taralı". A cell of a hundred square: "hücre".
-- **Time.** "saat tam 3", "3 buçuk", "3'ü çeyrek geçe", "4'e çeyrek kala", "saat başı"; never "üç buçuk saat" for a
+- **Time.** "saat tam 3", "3 buçuk", "3'ü çeyrek geçiyor", "4'e çeyrek var" ("geçe" and "kala" only for "when?"), "saat başı"; never "üç buçuk saat" for a
   clock reading. Day names are lowercase in a sentence. Durations in a sentence are written out: "2 saat 30 dakika",
   "45 saniye", for the English "2 h 30 min", "45 s". Short forms only in compound units (km/sa, m/dk, L/dk) and in
   figure labels and tables.

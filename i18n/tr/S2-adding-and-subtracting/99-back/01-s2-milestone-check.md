@@ -36,7 +36,7 @@ Bir kese: iki kâğıt para ve dört madenî para.
 İki saat, (a) ve (b).
 :::
 
-15. @fig:s2-mile-graph içindeki şekil grafiğine bakın. Her elma resmi 2 elmayı gösteriyor. (a) Sınıf salı günü kaç elma topluyor? (b) Sınıf üç günde toplam kaç elma topluyor?
+15. @fig:s2-mile-graph içindeki nesne grafiğine bakın. Her elma resmi 2 elmayı gösteriyor. (a) Sınıf salı günü kaç elma topluyor? (b) Sınıf üç günde toplam kaç elma topluyor?
 
 ::: figure fig:s2-mile-graph {fig=s2-mile-graph width=0.8}
 Bir sınıfın üç günde topladığı elmalar.
@@ -48,7 +48,7 @@ Cevaplar @sec:s2-answers kısmında. Birden fazla kısmı olan bir soru, bütün
 
 13 ya da daha fazla doğru cevabınız varsa bir sonraki kitaba hazırsınız.
 
-Daha azsa bu da sorun değil. Her yanlış cevap için cevap tablosu, bu kitaptan bir kısmın adını verir. O kısmı yeniden okuyun ve bölümündeki alıştırmalardan ikisini çözün. Birkaç gün sonra soruyu yeniden deneyin. Çoğu çocuk, bir onluğun ya da yüzlüğün eldeye geçtiği ya da bozulduğu 6, 7 ve 8. sorulardaki alt alta işlemler için daha fazla zamana ihtiyaç duyar. Her gün birkaç dakika çalışmak, tek bir uzun çalışmadan daha çok işe yarar.
+Daha azsa bu da sorun değil. Her yanlış cevap için cevap tablosu, bu kitaptan bir kısmın adını verir. O kısmı yeniden okuyun ve bölümündeki alıştırmalardan ikisini çözün. Birkaç gün sonra soruyu yeniden deneyin. Çoğu çocuk, elde olan ya da onluk veya yüzlük bozulan 6, 7 ve 8. sorulardaki alt alta işlemler için daha fazla zamana ihtiyaç duyar. Her gün birkaç dakika çalışmak, tek bir uzun çalışmadan daha çok işe yarar.
 
 ## Sırada ne var
 

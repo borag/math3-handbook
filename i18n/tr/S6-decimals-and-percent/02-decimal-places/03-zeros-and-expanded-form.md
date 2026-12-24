@@ -1,5 +1,5 @@
 ---
-title: Sıfırlar ve çözümlenmiş hâl
+title: Sıfırlar ve çözümleme
 source: content/S6-decimals-and-percent/02-decimal-places/03-zeros-and-expanded-form.md
 source_hash: "95f5a74c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -30,15 +30,15 @@ Bir ondalık gösterimi basamaklarına ayırabiliriz. @fig:dpl-expanded içindek
 Bir tabloda 2.345 sayısı, 2, 0.3, 0.04 ve 0.005 olarak ayrılmış. Dört satırın toplamı 2.345'tir.
 :::
 
-S2, Bölüm 1'de doğal sayıları $246 = 200 + 40 + 6$ gibi çözümlenmiş hâlde yazmıştınız. Bir ondalık gösterimin de çözümlenmiş hâli vardır:
+S2, Bölüm 1'de doğal sayıları $246 = 200 + 40 + 6$ gibi çözümlemiştiniz. Bir ondalık gösterim de çözümlenebilir:
 $$2.345 = 2 + 0.3 + 0.04 + 0.005 = 2 + \frac{3}{10} + \frac{4}{100} + \frac{5}{1000}.$$
 
-::: example ex:dpl-expand (Sıfır içeren çözümlenmiş hâl)
-60.208 sayısını çözümlenmiş hâlde yazın. Rakamlar 6 onluk, 0 birlik, 2 onda bir, 0 yüzde bir ve 8 binde birdir. 0 olan parçaları yazmayız:
+::: example ex:dpl-expand (Sıfır içeren bir çözümleme)
+60.208 sayısını çözümleyin. Rakamlar 6 onluk, 0 birlik, 2 onda bir, 0 yüzde bir ve 8 binde birdir. 0 olan parçaları yazmayız:
 $$60.208 = 60 + 0.2 + 0.008 = 60 + \frac{2}{10} + \frac{8}{1000}.$$
 :::
 
-::: example ex:dpl-from-expanded (Çözümlenmiş hâlden ondalık gösterime)
+::: example ex:dpl-from-expanded (Çözümlemeden ondalık gösterime)
 $4 + \frac{9}{100} + \frac{1}{1000}$ ifadesini ondalık gösterim olarak yazın. 4 birlik, 9 yüzde bir ve 1 binde bir var; onda bir yok. Onda birler basamağına 0 koyun: 4.091.
 :::
 
@@ -48,6 +48,6 @@ Kim, $5 + \frac{7}{100}$ ifadesini 5.7 diye yazıyor. Ama 5.7, 5 bütün ve 7 on
 
 ::: check chk:dpl-zeros
 1. Bu sayılardan hangileri 0.4 ile aynıdır: 0.40, 0.04, 0.400, 4.0?
-2. 9.506 sayısını çözümlenmiş hâlde yazın.
+2. 9.506 sayısını çözümleyin.
 3. $30 + \frac{1}{10} + \frac{6}{1000}$ ifadesini ondalık gösterim olarak yazın.
 :::

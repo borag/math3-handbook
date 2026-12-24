@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap, serinin ilk kitabından sonra okulun birinci ya da ikinci yılındaki bir çocuk için yazılmıştır. Çocuk 100'e kadar sayabilir, 20 içindeki toplamları ve farkları bilir, onlukları ve birlikleri tanır. Başta metni siz sesli okursunuz, çocuk resimlere bakar ve soruları cevaplar. Kitabın ikinci yarısında birçok çocuk bazı kısımları kendi başına okur.
+Bu kitap, serinin ilk kitabından sonra ilkokul 2. ya da 3. sınıfa giden bir çocuk için yazılmıştır. Çocuk 100'e kadar sayabilir, 20'ye kadar olan toplama ve çıkarma işlemlerini bilir, onlukları ve birlikleri tanır. Başta metni siz sesli okursunuz, çocuk resimlere bakar ve soruları cevaplar. Kitabın ikinci yarısında birçok çocuk bazı kısımları kendi başına okur.
 
 ## Kitap ne öğretiyor
 
-Kitabın iki yarısı vardır. Bölüm 1'den Bölüm 7'ye kadar 1000'e kadar olan sayılar ve bu sayıları yazılı olarak toplama ve çıkarma yolları kurulur. Bölüm 8'den Bölüm 12'ye kadar bu sayılar kullanılır: problemlerde, uzunlukta, parada, zamanda ve resim grafiklerinde.
+Kitabın iki yarısı vardır. Bölüm 1'den Bölüm 7'ye kadar 1000'e kadar olan sayılar ve bu sayıları yazılı olarak toplama ve çıkarma yolları kurulur. Bölüm 8'den Bölüm 12'ye kadar bu sayılar kullanılır: problemlerde, uzunlukta, parada, zamanda, nesne ve şekil grafiklerinde.
 
 İlk yarı küçük adımlarla ilerler. Bölüm 1 yüzlükleri, onlukları ve birlikleri bloklarla gösterir. Bölüm 2, 1000'e kadar sayar ve sayıları karşılaştırır. Bölüm 3, ilk kitaptaki onlukları kullanarak zihinden toplar ve çıkarır. Bölüm 4 ve 5 eldeyi ve onluk bozmayı bloklarla ve basamak tablosunda gösterir. Bölüm 6 ancak bundan sonra aynı adımları alt alta yazar. Yani alt alta işlem yeni bir kural değildir. Blokların hareketlerini yazmanın kısa bir yoludur. Bölüm 7 her cevabı ters işlemle ve hızlı bir tahminle kontrol eder.
 
@@ -27,11 +27,11 @@ Kitabın sonunda çocuk, 1000'e kadar olan herhangi iki sayıyı, elde ve onluk 
 
 Her bölüm, “Aileler için” başlığı altında size yazılmış bir notla başlar. Not, bölümün hedefini, olağan hataları ve nasıl yardım edeceğinizi verir. Her bölümün sonundaki notlar, fikirlerin kaynaklarını verir.
 
-## Üç sık güçlük
+## Sık karşılaşılan üç güçlük
 
 Kitap özellikle üç güçlük üzerinde çalışır. Bunlar yaygındır ve çocuğun zayıf olduğunu göstermez.
 
-### Küçük rakamı büyük rakamdan çıkarmak
+### Birler basamağında rakamların yerini değiştirmek
 
 $52 - 17$ işlemini bulması gereken çocuk çoğu zaman $45$ yazar. Birler basamağında 2'den 7 çıkaramaz, bu yüzden 7'den 2 çıkarır. Her adım çocuğun bildiği bir bilgi gibi göründüğü için çocuk hatayı görmez. Bölüm 5, bloklarla 52'nin yalnızca 2 birliği olduğunu ve önce bir onluğun on birliğe bozulması gerektiğini gösterir. O zaman 12 birlik olur ve $12 - 7 = 5$ olur. Çocuk 45 yazarsa ondan 52'yi bloklarla göstermesini ve 17'yi çıkarmasını isteyin.
 

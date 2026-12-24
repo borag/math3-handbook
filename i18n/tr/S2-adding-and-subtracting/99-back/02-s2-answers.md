@@ -23,7 +23,7 @@ Her satır, @sec:s2-milestone-check kısmındaki bir sorunun cevabını verir. S
 | 11 | Kim'in $132 + 75 = 207$ pulu var. İkisinin birlikte $132 + 207 = 339$ pulu var. | @sec:two-step-stories |
 | 12 | (a) 100 cm (b) $85 - 38 = 47$ cm | @sec:add-and-subtract-lengths |
 | 13 | (a) 89 (b) $100 - 89 = 11$ | @sec:change |
-| 14 | (a) 3:45 ve 8:10 (b) 4:15, 4'ü çeyrek geçe | @sec:how-long |
+| 14 | (a) 3:45 ve 8:10 (b) 4:15, 4'ü çeyrek geçiyor | @sec:how-long |
 | 15 | (a) 9 elma (b) $6 + 9 + 4 = 19$ elma | @sec:one-picture-for-two |
 
 ## Bazı cevaplar üzerine notlar
@@ -42,6 +42,6 @@ Soru 11. Bu hikâyenin iki adımı var. Önce Kim'in kaç pulu olduğunu bulun, 
 
 Soru 13. En büyük parçadan başlayarak sayın: 50, 70, 80, 85, 87, 89. Para üstü için 89'dan ileriye doğru sayın: 90'a 1, sonra 100'e 10. Bu 11 eder.
 
-Soru 14. (a) şıkkında yelkovan 9'u gösteriyor, bu 45 dakikadır ve akrep 4'e yakındır. Saat 3'e çeyrek değil, 4'e çeyrek var. 3:45'ten 15 dakika sizi 4:00'a, 15 dakika daha 4:15'e götürür.
+Soru 14. (a) şıkkında yelkovan 9'u gösteriyor, bu 45 dakikadır ve akrep 4'e yakındır. Saat 3'e çeyrek değil, 4'e çeyrek var. 3:45'ten 15 dakika sonra saat 4:00, 15 dakika daha sonra 4:15 olur.
 
 Soru 15. Salı günü 4 tam elma $2 + 2 + 2 + 2 = 8$ eder, yarım elma 1 daha ekler: 9.

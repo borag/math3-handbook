@@ -27,7 +27,7 @@ Bu bölümde şunları öğreneceksiniz:
 
 ## Başlamadan önce
 
-Onlu bir sayıdan bir sayıyı, onluğu bozarak çıkarabilirsiniz (@sec:break-ten). Farkı bulmak için küçük sayıdan başlayarak ileriye doğru sayabilirsiniz (@sec:how-many-more). Bir sayının onluklarını ve birliklerini biliyorsunuz (@sec:tens-place-ones-place). Bir onluğun on birlik, bir yüzlüğün on onluk olduğunu ve birini ötekiyle değiştirmenin sayıyı değiştirmediğini biliyorsunuz (@prop:break-a-hundred).
+11'den 19'a kadar olan sayılardan onluk bozarak çıkarma yapabilirsiniz (@sec:break-ten). Farkı bulmak için küçük sayıdan başlayarak ileriye doğru sayabilirsiniz (@sec:how-many-more). Bir sayının onluklarını ve birliklerini biliyorsunuz (@sec:tens-place-ones-place). Bir onluğun on birlik, bir yüzlüğün on onluk olduğunu ve birini ötekiyle değiştirmenin sayıyı değiştirmediğini biliyorsunuz (@prop:break-a-hundred).
 
 ::: note {for=parents}
 Bu bölüm iki basamaklı ve üç basamaklı sayılarla çıkarma hakkındadır. Zor adım, $52 - 17$ örneğindeki gibi, üstteki birlikler çıkarılacak birliklerden az olduğunda gelir. O zaman 52'nin bir onluğu on birliğe bozulur: 52, 4 onluk ve 12 birliktir. Pek çok yetişkin bu adımı “komşudan onluk almak” diye öğrenmiştir. Sık görülen hata $52 - 17 = 45$ yazmaktır: çocuk 2 ve 7 rakamlarını görür ve 2'yi 7'den çıkarır. Nasıl yardım edebilirsiniz: çocuğun üstteki sayıyı onluk taban blokları ya da çubuk desteleriyle kurmasını ve blokları gerçekten kaldırmasını sağlayın. Her çıkarmadan önce “Birlikler yeterli mi?” diye sorun. Sonra çocuktan cevabı bir toplamayla kontrol etmesini isteyin: $35 + 17$ yine 52 vermelidir.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şenlikte 724 bardak meyve suyu vardı. Bunların 358 tanesi satıldı. Kaç bardak kaldı? $724 - 358$ işlemini bulalım. 358'i 724'ün altına, birlikleri birliklerin altına gelecek şekilde yazın. Sonra @fig:col-sub-steps içindeki gibi sağdan başlayarak her basamağı tek tek çıkarın.
+Şenlikte 724 bardak meyve suyu vardı. Bunların 358 tanesi satıldı. Kaç bardak kaldı? $724 - 358$ işlemini yapalım. 358'i 724'ün altına, birlikleri birliklerin altına gelecek şekilde yazın. Sonra @fig:col-sub-steps içindeki gibi sağdan başlayarak her basamağı tek tek çıkarın.
 
 ::: figure fig:col-sub-steps {fig=s2-col-sub-steps width=0.85}
 $724 - 358$, her seferinde bir basamak. (a) Birlikler: bir onluk bozun, sonra $14 - 8 = 6$. (b) Onluklar: bir yüzlük bozun, sonra $11 - 5 = 6$. (c) Yüzlükler: $6 - 3 = 3$.
@@ -41,7 +41,7 @@ Kim $852 - 317$ işlemini yapıyor. Bir onluk bozuyor ve 2'nin üstüne 12 yazı
 :::
 
 ::: check chk:col-sub-steps
-1. $645 - 271$ işlemini bulun.
-2. $913 - 486$ işlemini bulun.
+1. $645 - 271$ işlemini yapın.
+2. $913 - 486$ işlemini yapın.
 3. 2\. sorudaki cevabınızı bir toplamla kontrol edin.
 :::

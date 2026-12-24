@@ -19,7 +19,7 @@ Canan neyi yanlış yaptı? Yelkovan sayıdan sayıya birer birer saymaz. Beşer
 Bu bölümde şunları öğreneceksiniz:
 
 - bir saatin 60 dakika olduğunu bilmek ve yelkovanı beşer beşer okumak;
-- çeyrek geçe, buçuk ve çeyrek kala saatlerini okumak ve söylemek;
+- “çeyrek geçiyor”, “buçuk” ve “çeyrek var” saatlerini okumak ve söylemek;
 - bir saati dijital saatteki gibi, örneğin 8:20 diye yazmak;
 - bir işin ne kadar sürdüğünü ve daha sonra saatin kaç olacağını bulmak;
 - bir takvimde günleri ve haftaları saymak.

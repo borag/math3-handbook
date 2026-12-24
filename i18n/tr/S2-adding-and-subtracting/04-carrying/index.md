@@ -20,9 +20,9 @@ Bu bölümde şunları öğreneceksiniz:
 
 - iki ve üç basamaklı sayıları bloklarla ve rakamlarla basamak basamak toplamak;
 - bir basamakta en çok dokuz olabildiğini, bu yüzden on birliğin bir onluk olması gerektiğini görmek;
-- bir onluğu elde etmek ve elde edilen 1'i onlukların üstüne yazmak;
+- eldeli toplama yapmak ve eldeki 1'i onlukların üstüne yazmak;
 - 13'ü birliklerin altına yazmanın neden yanlış cevap verdiğini görmek;
-- on ya da daha fazla onluk olunca bir yüzlük elde etmek;
+- on ya da daha fazla onluk olunca eldeki 1'i yüzlüklere eklemek;
 - toplamı yüzü geçen ya da bine kadar çıkan sayıları toplamak.
 
 ## Başlamadan önce
@@ -30,5 +30,5 @@ Bu bölümde şunları öğreneceksiniz:
 $8 + 5 = 8 + 2 + 3$ örneğindeki gibi, toplamak için onluğa tamamlayabilirsiniz (@sec:make-ten-to-add). Bir sonraki onluğu zihinden tamamlayabilirsiniz (@sec:fill-the-ten). Bir destenin on çubuk olduğunu biliyorsunuz (@sec:bundles-of-ten). Bir sayının yüzlüklerini, onluklarını ve birliklerini biliyorsunuz (@sec:three-places). On birliğin bir onluk, on onluğun bir yüzlük yaptığını ve bu değişimin sayıyı değiştirmediğini biliyorsunuz (@prop:break-a-hundred).
 
 ::: note {for=parents}
-Bu bölüm iki ve üç basamaklı sayılarla toplama üzerinedir. Yeni adım, bir basamağın toplamı on ya da daha fazla olunca gelir. $47 + 26$ içindeki birlikler buna örnektir: $7 + 6 = 13$. O zaman birliklerden onu bir onluk olur. Bu onluk onlar basamağına gider ve 3 birlik kalır. Pek çok yetişkin bu adımı “elde” diye öğrenmiştir. İki hata sık görülür. Çocuk 13'ü birliklerin altına yazar ve 613 bulur ya da elde edilen onluğu unutur ve 63 bulur. Nasıl yardım edebilirsiniz: çocuğun iki sayıyı onluk taban blokları ya da çubuk desteleriyle kurmasına, bir araya koymasına ve gerçek bir lastikle ya da gerçek bir değişimle yeni bir onluk yapmasına izin verin. Her adımdan önce “On ya da daha fazla birlik var mı?” diye sorun. Sonra “Cevap makul mü?” diye sorun: 47 ve 26'nın ikisi de 50'den küçüktür, bu yüzden toplam 100'den küçüktür.
+Bu bölüm iki ve üç basamaklı sayılarla toplama üzerinedir. Yeni adım, bir basamağın toplamı on ya da daha fazla olunca gelir. $47 + 26$ içindeki birlikler buna örnektir: $7 + 6 = 13$. O zaman birliklerden onu bir onluk olur. Bu onluk onlar basamağına gider ve 3 birlik kalır. Pek çok yetişkin bu adımı “elde” diye öğrenmiştir. İki hata sık görülür. Çocuk 13'ü birliklerin altına yazar ve 613 bulur ya da eldeki onluğu unutur ve 63 bulur. Nasıl yardım edebilirsiniz: çocuğun iki sayıyı onluk taban blokları ya da çubuk desteleriyle kurmasına, bir araya koymasına ve gerçek bir lastikle ya da gerçek bir değişimle yeni bir onluk yapmasına izin verin. Her adımdan önce “On ya da daha fazla birlik var mı?” diye sorun. Sonra “Cevap makul mü?” diye sorun: 47 ve 26'nın ikisi de 50'den küçüktür, bu yüzden toplam 100'den küçüktür.
 :::

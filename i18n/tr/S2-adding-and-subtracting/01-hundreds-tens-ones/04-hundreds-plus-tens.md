@@ -16,9 +16,9 @@ Demek ki 246, 200 ile 40 ile 6'nın bir araya gelmesidir:
 
 $$246 = 200 + 40 + 6.$$
 
-Bir sayıyı bu biçimde yazmaya sayının **çözümlenmiş hâl**i denir. Bu yazılış her rakamın değerini gösterir. Toplamın her parçası bir rakamdan gelir ve rakamın sağındaki basamaklar için sıfırlar yazılır.
+Bir sayıyı bu biçimde yazmaya **çözümleme** denir. Bu yazılış her rakamın değerini gösterir. Toplamın her parçası bir rakamdan gelir ve rakamın sağındaki basamaklar için sıfırlar yazılır.
 
-::: example ex:expanded-forms (Çözümlenmiş hâller)
+::: example ex:expanded-forms (Üç çözümleme)
 - $573 = 500 + 70 + 3$.
 - $908 = 900 + 8$. Onluk yok, bu yüzden onluk parçası da yok.
 - $460 = 400 + 60$. Birlik yok, bu yüzden birlik parçası da yok.
@@ -28,7 +28,7 @@ Tersini de yapabilirsiniz. $300 + 50 + 2$ kaçtır? 3'ü yüzler basamağına, 5
 
 ## Aynı sayı başka biçimlerde
 
-Eren'in 2 plakası, 4 çubuğu ve 6 küçük küpü var: 246. Bir plakayı on çubukla değiştiriyor. Bu adildir, çünkü bir plaka on onluktur. Şimdi 1 plakası, 14 çubuğu ve 6 küçük küpü var, @fig:other-ways-246 (b) içindeki gibi. Sayı hâlâ 246.
+Eren'in 2 plakası, 4 çubuğu ve 6 küçük küpü var: 246. Bir plakayı on çubukla değiştiriyor. Bu değişimde sayı aynı kalır, çünkü bir plaka on onluktur. Şimdi 1 plakası, 14 çubuğu ve 6 küçük küpü var, @fig:other-ways-246 (b) içindeki gibi. Sayı hâlâ 246.
 
 ::: figure fig:other-ways-246 {fig=s2-other-ways-246 width=1}
 246 üç biçimde. (a) 2 yüzlük, 4 onluk, 6 birlik. (b) Bir yüzlük artık on onluktur (beyaz). (c) İki yüzlük de artık onluk oldu: 24 onluk, 6 birlik.
@@ -61,7 +61,7 @@ Bu değiştirmeleri bu kitapta sık sık kullanırız. Bölüm 4'te toplarken on
 @fig:game-biggest içinde zarlar 2, 5 ve 4 gösteriyor. En büyük rakam yüzler basamağına gider, çünkü yüzlüğün değeri en büyüktür. Bu yüzden en büyük sayı 542'dir. Beş tur oynayın. Sonra oyunu yeniden oynayın, ama bu kez en küçük sayıyı yapın.
 
 ::: check chk:hundreds-plus-tens
-1. 734'ü çözümlenmiş hâlde yazın.
+1. 734'ü çözümleyin.
 2. $600 + 9$ hangi sayıdır?
 3. Eren'in 1 plakası, 12 çubuğu ve 3 küçük küpü var. Eren'in sayısı kaçtır?
 :::

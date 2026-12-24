@@ -14,10 +14,10 @@ Canan'ın 246 kapağı var. Öğretmeni ona on kapaklık bir bardak daha veriyor
 
 Bir çubuk daha olunca Canan'ın 2 plakası, 5 çubuğu ve 6 küçük küpü olur. Bu 256 eder. Yalnızca onlar basamağındaki rakam değişti, 4'ten 5 oldu. Sonra Eren ona yüz kapaklık bir torba veriyor. Bu bir plaka daha demektir. Canan'ın 3 plakası, 4 çubuğu ve 6 küçük küpü olur: 346. Şimdi yalnızca yüzler basamağındaki rakam değişti.
 
-Bir onluk eksik ve bir yüzlük eksik de aynı yolla bulunur. 246'dan bir çubuk alırsanız 236 elde edersiniz. Bir plaka alırsanız 146 elde edersiniz. 305'ten bir onluk eksik kaçtır? Alınacak bir çubuk yok. O hâlde önce bir plakayı on çubuğa bozun. Sonra bir çubuk alın. 2 plaka, 9 çubuk ve 5 küp elde edersiniz: 295.
+Bir onluk eksik ve bir yüzlük eksik de aynı yolla bulunur. 246'dan bir çubuk alırsanız 236 elde edersiniz. Bir plaka alırsanız 146 elde edersiniz. 305'in 1 onluk eksiği kaçtır? Alınacak bir çubuk yok. O hâlde önce bir plakayı on çubuğa bozun. Sonra bir çubuk alın. 2 plaka, 9 çubuk ve 5 küp elde edersiniz: 295.
 
 ::: proposition prop:thou-ten-more (Bir onluk fazla ve bir yüzlük fazla)
-Bir sayıdan bir onluk fazlasını bulmak için onlar basamağındaki rakama bir ekleyin. Bir yüzlük fazlasını bulmak için yüzler basamağındaki rakama bir ekleyin. Öteki rakamlar aynı kalır. Bu, değişen rakam 9'dan küçük olduğunda doğrudur. Bir onluk eksiği ya da bir yüzlük eksiği için, onlar basamağındaki ya da yüzler basamağındaki rakam 0 değilse ondan bir çıkarın.
+Bir sayının bir onluk fazlasını bulmak için onlar basamağındaki rakama bir ekleyin. Bir yüzlük fazlasını bulmak için yüzler basamağındaki rakama bir ekleyin. Öteki rakamlar aynı kalır. Bu, değişen rakam 9'dan küçük olduğunda doğrudur. Bir onluk eksiği ya da bir yüzlük eksiği için, onlar basamağındaki ya da yüzler basamağındaki rakam 0 değilse ondan bir çıkarın.
 :::
 
 ::: proof (Neden işe yarar)
@@ -45,7 +45,7 @@ Herhangi bir sayıdan başlayarak onar onar ileriye doğru sayabilirsiniz. 365't
 :::
 
 ::: check chk:thou-steps
-1. 518'den bir onluk fazla kaçtır? Bir yüzlük fazla kaçtır?
-2. 403'ten bir onluk eksik kaçtır? Bir yüzlük eksik kaçtır?
+1. 518'in 1 onluk fazlası kaçtır? 1 yüzlük fazlası kaçtır?
+2. 403'ün 1 onluk eksiği kaçtır? 1 yüzlük eksiği kaçtır?
 3. 172'den 222'ye kadar onar onar ileriye doğru sayın. Her sayıyı söyleyin.
 :::

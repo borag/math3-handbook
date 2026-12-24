@@ -16,7 +16,7 @@ O hâlde bir çubuğu on küçük küple değiştirin. @fig:break-ten-steps (b) 
 
 Artık yeterince birlik var. @fig:break-ten-steps (c) içindeki gibi 7 küçük küpü ve 1 çubuğu çıkarın. Geriye 3 çubuk ve 5 küçük küp kalır. Yani $52 - 17 = 35$.
 
-Çıkarabilmek için üstteki sayının bir onluğunu on birliğe ayırmaya **onluk bozmak** denir. Birçok yetişkin bunu eskiden “komşudan onluk almak” diye öğrenmiştir. Ama dikkat edin: alınan bir şey sonradan geri verilmez. Onluk bozmak, bir onluğu parçalamak demektir. Onluk sayının içinde on birlik olarak kalır, bu yüzden sayı değişmez.
+Çıkarabilmek için üstteki sayının bir onluğunu on birliğe ayırmaya **onluk bozmak** denir. Birçok yetişkin bunu “komşudan onluk almak” diye öğrenmiştir. Ama dışarıdan yeni bir şey gelmez: bu onluk zaten sayının içindedir. Onluk bozmak, bir onluğu parçalamak demektir. Onluk sayının içinde on birlik olarak kalır, bu yüzden sayı değişmez.
 
 ::: proposition prop:brk-break-ten-to-subtract (Çıkarmak için bir onluk bozun)
 Üstteki sayının birlik sayısı, çıkardığınız sayının birlik sayısından azsa, üstteki sayının bir onluğunu on birliğe bozun. Üstteki sayı aynı kalır. Bir onluğu eksilir, on birliği artar ve artık yeterince birliği vardır.
@@ -44,7 +44,7 @@ $91 - 46$ kaçtır? 1 birlik var ve 6 birlik gerekiyor. O hâlde bir onluk bozun
 $70 - 28$ kaçtır? 0 birlik var ve 8 gerekiyor. Bir onluk bozun: 70, 6 onluk ve 10 birliktir. Birlikler: $10 - 8 = 2$. Onluklar: $6 - 2 = 4$. Yani $70 - 28 = 42$.
 :::
 
-::: pitfall pit:brk-smaller-from-larger (Küçük rakamı büyük rakamdan çıkarmayın)
+::: pitfall pit:brk-smaller-from-larger (Rakamların yerini değiştirmeyin)
 Eren, @fig:break-pitfall (a) içindeki gibi $52 - 17 = 45$ yazıyor. Birler sütununda 2 ve 7'yi görüyor. 7'yi 2'den çıkaramıyor, bu yüzden 2'yi 7'den çıkarıyor ve 5 yazıyor. Ama 52'nin 2 birliği var ve onlardan 7 birlik çıkarmanız gerekir, 7'den 2 birlik değil. Eren'in cevabını @fig:break-pitfall (b) içindeki gibi bir toplamayla kontrol edin: $45 + 17 = 62$, 52 değil. Demek ki 45 yanlıştır. Her zaman alttaki rakamı üstteki rakamdan çıkarın. Üstteki rakam çok küçükse bir onluk bozun.
 :::
 
@@ -53,7 +53,7 @@ Eren, @fig:break-pitfall (a) içindeki gibi $52 - 17 = 45$ yazıyor. Birler süt
 :::
 
 ::: check chk:brk-not-enough
-1. $43 - 18$ işlemini bulun.
-2. $80 - 34$ işlemini bulun.
+1. $43 - 18$ işlemini yapın.
+2. $80 - 34$ işlemini yapın.
 3. $65 - 32$ için onluk bozmanız gerekir mi? $65 - 38$ için? İki cevabı da bulun.
 :::

@@ -27,11 +27,11 @@ Bir saat 60 dakikadır ve tam saatten sonra dakikalar 0'dan 59'a kadar numaralan
 :::
 
 ::: pitfall pit:time-zero-place (9:5 değil, 9:05 yazın)
-Kim, 9'u beş dakika geçeni 9:5 diye yazıyor. Dijital saat 9:05 yazar. 0, dakikanın onlar basamağını korur, tıpkı 405 sayısındaki 0'ın onlar basamağını koruması gibi (@sec:zero-keeps-a-place). 9:50 yazarsanız bu başka bir zamandır: 9'u 50 dakika geçiyor.
+Kim, “9'u beş geçiyor” saatini 9:5 diye yazıyor. Dijital saat 9:05 yazar. 0, dakikanın onlar basamağını korur, tıpkı 405 sayısındaki 0'ın onlar basamağını koruması gibi (@sec:zero-keeps-a-place). 9:50 yazarsanız bu başka bir zamandır: 9'u 50 dakika geçiyor.
 :::
 
 ::: check chk:time-digital
-1. Dijital saatteki gibi yazın: 11'i çeyrek geçe; 2 buçuk; 7'yi on geçe.
+1. Dijital saatteki gibi yazın: 11'i çeyrek geçiyor; 2 buçuk; 7'yi on geçiyor.
 2. 6:45 ne demektir? İki biçimde söyleyin.
 3. 3:59'dan bir dakika sonra saat kaç olur?
 :::

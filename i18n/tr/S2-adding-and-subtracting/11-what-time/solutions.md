@@ -13,14 +13,14 @@ reviewed_by: ""
 :::
 
 ::: answer chk:time-quarters
-1. 10'u çeyrek geçe.
-2. 7'yi 45 dakika geçe.
-3. Hayır. 2'yi çeyrek geçe 2:15'tir, 2'ye çeyrek kala 1:45'tir. Aralarında yarım saat var.
+1. 10'u çeyrek geçiyor.
+2. 45 dakika.
+3. Hayır. “2'yi çeyrek geçiyor” 2:15'tir, “2'ye çeyrek var” 1:45'tir. Aralarında yarım saat var.
 :::
 
 ::: answer chk:time-digital
 1. 11:15, 2:30, 7:10.
-2. 6'yı 45 dakika geçe demektir. “Altı kırk beş” ya da “7'ye çeyrek var” deyin.
+2. 6'yı 45 dakika geçiyor demektir. “Altı kırk beş” ya da “7'ye çeyrek var” deyin.
 3. 4:00.
 :::
 
@@ -37,7 +37,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:time-read
-(a) 7:15, 7'yi çeyrek geçe. (b) 10:45, 11'e çeyrek kala. (c) 1:35, 1'i otuz beş dakika geçe ya da 2'ye yirmi beş kala. (d) 6:50, 6'yı elli dakika geçe ya da 7'ye on kala.
+(a) 7:15, 7'yi çeyrek geçiyor. (b) 10:45, 11'e çeyrek var. (c) 1:35, 1'i otuz beş geçiyor ya da 2'ye yirmi beş var. (d) 6:50, 6'yı elli geçiyor ya da 7'ye on var.
 :::
 
 ::: solution exr:time-fives
@@ -49,7 +49,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:time-say
-2:30, 2 buçuktur. 7:15, 7'yi çeyrek geçedir. 11:45, 12'ye çeyrek kaladır.
+2:30, saat 2 buçuk. 7:15, saat 7'yi çeyrek geçiyor. 11:45, saat 12'ye çeyrek var.
 :::
 
 ::: solution exr:time-minutes
@@ -69,11 +69,11 @@ Yarın pazardır. Dün cumaydı. 7 gün sonra yine cumartesidir.
 :::
 
 ::: solution exr:time-earlier
-8:20'den geriye doğru sayın. 8:00'a kadar 20 dakika, 5 dakika daha geri gidince 7:55 olur. Servis 7:55'te yola çıktı.
+8:20'den geriye doğru sayın. 8:00'e kadar 20 dakika, 5 dakika daha geri gidince 7:55 olur. Servis 7:55'te yola çıktı.
 :::
 
 ::: solution exr:time-wrong
-Eren, bir saatte 100 dakika varmış gibi çıkarma yaptı. 2:50'den 3:00'a 10 dakika, 3:00'dan 3:10'a 10 dakika vardır. Yani 20 dakika.
+Eren, bir saatte 100 dakika varmış gibi çıkarma yaptı. 2:50'den 3:00'e 10 dakika, 3:00'ten 3:10'a 10 dakika vardır. Yani 20 dakika.
 :::
 
 ::: solution exr:time-week-count

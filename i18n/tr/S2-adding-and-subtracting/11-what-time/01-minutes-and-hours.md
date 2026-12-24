@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir **dakika** kısa bir zamandır. 1'den 60'a yavaşça sayarsanız bu yaklaşık bir dakika sürer. Bir **saat** 60 dakikadır. Okuldaki bir ders çoğu zaman yaklaşık bir saat sürer.
+Bir **dakika** kısa bir zamandır. 1'den 60'a yavaşça sayarsanız bu yaklaşık bir dakika sürer. Bir **saat** 60 dakikadır. Okulda bir ders 40 dakika sürer. Bir saat bundan 20 dakika daha uzundur.
 
 Saat kadranının kenarındaki küçük çizgilere bakın. Bunlardan 60 tane vardır, her dakika için bir tane. Yelkovan bir küçük çizgiden diğerine bir dakikada gider. 60 çizginin hepsini geçerek bir saatte tam bir tur atar. Aynı saatte akrep bir sayıdan diğerine gider.
 
@@ -24,7 +24,7 @@ Yelkovan saatteki bir sayıyı gösterdiğinde, saati kaç dakika geçtiğini o 
 12 sayı, 60 küçük çizgiyi 12 eşit adıma böler ve her adımda 5 çizgi vardır. 12'den 4'e kadar 5 çizgilik 4 adım vardır: 5, 10, 15, 20. Yani yelkovan saati 20 dakika geçmiştir.
 :::
 
-::: example ex:time-read-20 (3'ü yirmi geçeyi okuyun)
+::: example ex:time-read-20 (“3'ü yirmi geçiyor” saatini okuyun)
 @fig:time-fives içinde akrep 3'ü biraz geçmiştir, yani saat 3'tür. Yelkovan 4'ü gösterir. Beşer beşer sayın: 5, 10, 15, 20. Saat 3'ü 20 dakika geçiyor. Buna “3'ü yirmi geçiyor” da deriz.
 :::
 

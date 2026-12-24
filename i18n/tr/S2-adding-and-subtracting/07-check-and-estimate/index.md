@@ -12,7 +12,7 @@ Eren, $286 + 315$ işlemini alt alta topluyor. @fig:est-opening (a) içindeki gi
 (a) Eren'in $286 + 315$ için yaptığı işlem. (b) Canan'ın tahmini: 286 yaklaşık 300, 315 de yaklaşık 300, bu yüzden toplam yaklaşık 600.
 :::
 
-Canan şöyle düşünüyor: “286 yaklaşık 300, 315 de yaklaşık 300. Demek ki toplam yaklaşık 600.” @fig:est-opening (b) ile gösterilen resme bakın. Eren'in bulduğu 5911, 600'den çok daha büyük. 1000'e kadar giden doğruya bile sığmıyor. Eren yeniden bakıyor. İki eldeyi de unutmuş ve birliklerin altına 11 yazmış. Doğru cevap 601 ve bu, 600'e yakın. Bu bölümde bir cevabın doğru olup olmadığını görmenin iki yolunu öğreneceksiniz: işlemi geri almak ve başlamadan önce tahmin etmek.
+Canan şöyle düşünüyor: “286 yaklaşık 300, 315 de yaklaşık 300. Demek ki toplam yaklaşık 600.” @fig:est-opening (b) ile gösterilen resme bakın. Eren'in bulduğu 5911, 600'den çok daha büyük. 1000'e kadar giden doğruya bile sığmıyor. Eren yeniden bakıyor. İki eldeyi de unutmuş ve birliklerin altına 11 yazmış. Doğru cevap 601 ve bu, 600'e yakın. Bu bölümde bir cevabın doğru olup olmadığını görmenin iki yolunu öğreneceksiniz: ters işlemi yapmak ve başlamadan önce tahmin etmek.
 
 ## Hedefler
 
@@ -29,5 +29,5 @@ Bu bölümde şunları öğreneceksiniz:
 Alt alta toplama ve çıkarma yapabilirsiniz (@sec:add-in-columns, @sec:subtract-in-columns). Bir bütünün iki parçadan oluştuğunu biliyorsunuz (@sec:parts-and-whole). Tahminin ne olduğunu biliyorsunuz (@sec:estimate-a-lot). 1000'e kadar olan bir sayı doğrusu üzerinde bir sayıyı bulabilirsiniz (@sec:line-to-a-thousand).
 
 ::: note {for=parents}
-Bu bölüm çocuğa ömür boyu sürecek iki alışkanlık kazandırır. Birincisi, bir cevabı ters işlemle kontrol etmektir: farkı bir toplamla, toplamı bir farkla. İkincisi, işe başlamadan önce tahmin etmektir: her sayı yuvarlanır ve yuvarlak sayılar akıldan toplanır. Önce tahmin eden çocuk, $286 + 315$ için 5911 gibi büyük hataları yakalar. Yuvarlamada çocukların ezbere öğrenmesi gereken bir kural vardır: tam ortadaki bir sayı, örneğin 45 ya da 350, yukarı yuvarlanır. Nasıl yardım edebilirsiniz: evde yazılı her toplamdan önce bir tahmin isteyin. Toplamdan sonra cevabın tahmine yakın olup olmadığını sorun. Bir kontrolle hata bulan çocuğu övün. Bu iyi bir çalışmadır, başarısızlık değildir.
+Bu bölüm çocuğa ömür boyu sürecek iki alışkanlık kazandırır. Birincisi, bir cevabı ters işlemle kontrol etmektir: farkı bir toplamla, toplamı bir farkla. İkincisi, işe başlamadan önce tahmin etmektir: her sayı yuvarlanır ve yuvarlak sayılar akıldan toplanır. Önce tahmin eden çocuk, $286 + 315$ için 5911 gibi büyük hataları yakalar. Yuvarlamada çocukların ezbere öğrenmesi gereken bir kural vardır: tam ortadaki bir sayı, örneğin 45 ya da 350, yukarı yuvarlanır. Nasıl yardım edebilirsiniz: evde yazılı her toplamadan önce bir tahmin isteyin. Toplamadan sonra cevabın tahmine yakın olup olmadığını sorun. Bir kontrolle hata bulan çocuğu övün. Bu iyi bir çalışmadır, başarısızlık değildir.
 :::

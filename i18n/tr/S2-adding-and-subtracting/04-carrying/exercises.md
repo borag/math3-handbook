@@ -11,7 +11,7 @@ Bunlarda elde yok. Bulun: (a) $23 + 45$ (b) $61 + 38$ (c) $432 + 125$ (d) $304 +
 :::
 
 ::: exercise exr:carry-need-carry {level=1}
-Elde gerekir mi? Evet ya da hayır deyin. (a) $35 + 24$ (b) $35 + 28$ (c) $46 + 44$ (d) $71 + 18$
+Bu işlemlerde elde var mı? Evet ya da hayır deyin. (a) $35 + 24$ (b) $35 + 28$ (c) $46 + 44$ (d) $71 + 18$
 :::
 
 ::: exercise exr:carry-swap-cubes {level=1}
@@ -19,11 +19,11 @@ Kim'in 4 çubuğu ve 15 küçük küpü var. On küçük küpü bir çubukla de�
 :::
 
 ::: exercise exr:carry-two-digit {level=1}
-Bir onluk elde edin, sonra toplamı bulun. (a) $27 + 35$ (b) $48 + 16$ (c) $59 + 23$ (d) $64 + 26$
+Bu işlemlerde elde var. Toplamları bulun. (a) $27 + 35$ (b) $48 + 16$ (c) $59 + 23$ (d) $64 + 26$
 :::
 
 ::: exercise exr:carry-ones-sum {level=1}
-Birlikleri toplayın. Birler basamağına ne yazarsınız ve ne elde edersiniz? (a) $8 + 7$ (b) $9 + 9$ (c) $6 + 4$ (d) $5 + 3$
+Birlikleri toplayın. Birler basamağına kaç yazarsınız, elde kaç var? (a) $8 + 7$ (b) $9 + 9$ (c) $6 + 4$ (d) $5 + 3$
 :::
 
 ::: exercise exr:carry-stickers {level=1}
@@ -31,7 +31,7 @@ Canan'ın 38 çıkartması var. Teyzesi ona 45 çıkartma daha veriyor. Canan'ı
 :::
 
 ::: exercise exr:carry-three-digit {level=2}
-Bulun: (a) $345 + 128$ (b) $263 + 154$ (c) $476 + 251$ (d) $589 + 237$. Her seferinde hangi basamaklarda elde edersiniz?
+Bulun: (a) $345 + 128$ (b) $263 + 154$ (c) $476 + 251$ (d) $589 + 237$. Her işlemde hangi basamakların toplamında elde var?
 :::
 
 ::: exercise exr:carry-check-ben {level=2}
@@ -51,7 +51,7 @@ Kutuya hangi sayı gelir? (a) $\square + 48 = 84$ (b) $56 + \square = 93$ (c) $\
 :::
 
 ::: exercise exr:carry-three-numbers {level=2}
-Bulun: (a) $25 + 36 + 17$ (b) $44 + 28 + 19$. Birliklerden ne elde edersiniz?
+Bulun: (a) $25 + 36 + 17$ (b) $44 + 28 + 19$. Birlikleri toplayınca elde kaç var?
 :::
 
 ::: exercise exr:carry-at-most-one {level=3}

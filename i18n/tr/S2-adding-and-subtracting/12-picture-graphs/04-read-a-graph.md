@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir şekil grafiği birçok soruyu cevaplayabilir. Eren'in sınıfı, okuduğu her kitap için bir satıra bir kitap resmi koyuyor. @fig:pic-books bir haftayı gösteriyor. Her kitap resmi 1 kitabı gösterir.
+Bir nesne grafiği birçok soruyu cevaplayabilir. Eren'in sınıfı, okuduğu her kitap için bir satıra bir kitap resmi koyuyor. @fig:pic-books bir haftayı gösteriyor. Her kitap resmi 1 kitabı gösterir.
 
 ::: figure fig:pic-books {fig=s2-graph-books width=0.9}
 Eren'in sınıfının bir haftada okuduğu kitaplar. Her resim 1 kitabı gösterir.

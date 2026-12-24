@@ -13,7 +13,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:thou-steps
-1. 518'den on fazla 528'dir. Yüz fazla 618'dir.
+1. 518'in 10 fazlası 528'dir. 100 fazlası 618'dir.
 2. 403'ten on eksik 393'tür: bir plakayı on çubuğa bozun, sonra bir çubuk alın. Yüz eksik 303'tür.
 3. 172, 182, 192, 202, 212, 222.
 :::
