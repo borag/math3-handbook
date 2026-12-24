@@ -20,7 +20,7 @@ Demek ki $1 \div \frac{3}{4} = 1\frac{1}{3} = \frac{4}{3}$. $\frac{3}{4}$ kesri 
 
 ## Çarpmaya göre ters
 
-$\frac{a}{b}$ kesrinin **çarpmaya göre ters**i, $\frac{b}{a}$ kesridir. Payı ve paydayı yer değiştiririz. Örneğin:
+$\frac{a}{b}$ kesrinin **çarpmaya göre ters**i, $\frac{b}{a}$ kesridir. Pay ile paydanın yerini değiştiririz. Örneğin:
 
 - $\frac{3}{4}$ kesrinin çarpmaya göre tersi $\frac{4}{3}$'tür;
 - $\frac{1}{5}$ kesrinin çarpmaya göre tersi $\frac{5}{1} = 5$'tir;
@@ -42,11 +42,11 @@ $\frac{5}{2}$, $\frac{2}{5}$ sayısının çarpmaya göre tersi midir? Çarpın:
 :::
 
 ::: example ex:fdiv-two-fifths-in-one (Birin içine kaç tane beşte iki sığar?)
-Bir bütün 5 tane beşte birdir. Beşte birleri 2 beşte birlik gruplara ayırın. 2 tam grup olur ve 1 tane beşte bir artar. Beşte bir, beşte iki olan bir grubun yarısıdır. Demek ki $\frac{2}{5}$ kesri 1'in içine $2\frac{1}{2} = \frac{5}{2}$ kez sığar. $\frac{2}{5}$ sayısının çarpmaya göre tersi $\frac{5}{2}$'tir, kural da böyle söyler.
+Bir bütün 5 tane beşte birdir. Beşte birleri ikişerli gruplara ayırın. 2 tam grup olur ve 1 tane beşte bir artar. Beşte bir, beşte iki olan bir grubun yarısıdır. Demek ki $\frac{2}{5}$ kesri 1'in içine $2\frac{1}{2} = \frac{5}{2}$ kez sığar. $\frac{2}{5}$ sayısının çarpmaya göre tersi $\frac{5}{2}$'tir, kural da böyle söyler.
 :::
 
 ::: pitfall pit:fdiv-zero (Sıfırın çarpmaya göre tersi yoktur)
-Hiçbir sayı 0 ile çarpılınca 1 vermez, bu yüzden 0'ın çarpmaya göre tersi yoktur. Aynı şekilde 0'a bölemeyiz. 1'in içine kaç tane sıfır sığar? Hiçbir sayıda sıfır 1'i doldurmaz.
+Hiçbir sayı 0 ile çarpılınca 1 vermez, bu yüzden 0'ın çarpmaya göre tersi yoktur. Aynı şekilde 0'a bölemeyiz. 1'in içine kaç tane sıfır sığar? Ne kadar çok sıfır alırsak alalım, toplamları 1 etmez.
 :::
 
 ::: pitfall pit:fdiv-mixed-reciprocal (Tam sayılı kesrin çarpmaya göre tersi)

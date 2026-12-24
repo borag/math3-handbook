@@ -34,10 +34,10 @@ Kim bir saatin $\frac{2}{3}$ kadarı boyunca kitap okuyor. Kaç dakika okuyor? 6
 
 ## Kütle ve hacim
 
-Bir kilogram 1000 g, bir litre 1000 ml'dir. Bu yüzden kilogramın ve litrenin kesirleri de aynı biçimde bulunur. @fig:of-jug içindeki sürahiye bakın. Sürahi 1 litre alıyor. Litrenin dörtte biri $1000 \div 4 = 250$ ml'dir. Su 750 ml işaretine kadar geliyor. Bu $3 \times 250$ ml eder, yani sürahinin $\frac{3}{4}$ kadarı doludur.
+Bir kilogram 1000 g, bir litre 1000 mL'dir. Bu yüzden kilogramın ve litrenin kesirleri de aynı biçimde bulunur. @fig:of-jug içindeki sürahiye bakın. Sürahi 1 litre alıyor. Litrenin dörtte biri $1000 \div 4 = 250$ mL'dir. Su 750 mL işaretine kadar geliyor. Bu $3 \times 250$ mL eder, yani sürahinin $\frac{3}{4}$ kadarı doludur.
 
 ::: figure fig:of-jug {fig=s5-of-jug width=0.45}
-Her dörtte bir litre için işaret bulunan 1 litrelik bir sürahi. Su 750 ml'ye kadar geliyor.
+Her dörtte bir litre için işaret bulunan 1 litrelik bir sürahi. Su 750 mL'ye kadar geliyor.
 :::
 
 ::: example ex:of-flour (Kek için un)
@@ -46,7 +46,7 @@ Bir kek için bir kilogramın $\frac{3}{5}$ kadarı un gerekiyor. Bu kaç gram e
 
 ## Para
 
-Canan'ın 50 tane 1'lik madenî parası var. Bunların $\frac{3}{10}$ kadarını harcıyor. 50'nin onda biri $50 \div 10 = 5$'tir. Onda üçü $3 \times 5 = 15$'tir. Canan 15 madenî para harcıyor ve $50 - 15 = 35$ madenî parası kalıyor.
+Canan'ın 50 tane 1 liralık madenî parası var. Bunların $\frac{3}{10}$ kadarını harcıyor. 50'nin onda biri $50 \div 10 = 5$'tir. Onda üçü $3 \times 5 = 15$'tir. Canan 15 madenî para harcıyor ve $50 - 15 = 35$ madenî parası kalıyor.
 
 ::: example ex:of-two-thirds-of-90 (Uzun bir film)
 Bir film 90 dakika sürüyor. Eren filmin $\frac{2}{3}$ kadarını izledi. Kaç dakika kaldı? 90'ın üçte biri $90 \div 3 = 30$'dur. Eren $2 \times 30 = 60$ dakika izledi. Geriye $90 - 60 = 30$ dakika kaldı. Bu, filmin $\frac{1}{3}$ kadarıdır, çünkü $\frac{3}{3} - \frac{2}{3} = \frac{1}{3}$.

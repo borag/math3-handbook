@@ -13,7 +13,7 @@ Artık herhangi bir kesre bölmenin kuralı için bütün parçalara sahibiz.
 2 içinde kaç tane $\frac{2}{3}$ var? @fig:fdiv-two-steps içindeki resme bakın.
 
 1. Önce 2 içindeki üçte birleri sayın. Her bütünde 3 tane üçte bir vardır, yani 2 içinde $2 \times 3 = 6$ tane üçte bir vardır.
-2. Sonra üçte birleri 2 üçte birlik gruplara ayırın. $6 \div 2 = 3$ grup olur.
+2. Sonra üçte birleri ikişerli gruplara ayırın. $6 \div 2 = 3$ grup olur.
 
 ::: figure fig:fdiv-two-steps {fig=s5-div-two-steps width=0.9}
 İki bütün 6 tane üçte birdir. İkişer üçte birlik gruplara ayrılınca 3 grup olur.
@@ -23,7 +23,7 @@ Demek ki $2 \div \frac{2}{3} = 3$. İki adıma bakın. Önce 3 ile çarptık, so
 
 $$2 \div \frac{2}{3} = 2 \times \frac{3}{2} = 3.$$
 
-::: proposition prop:fdiv-invert-multiply (Çarpmaya göre tersle çarparak bölmek)
+::: proposition prop:fdiv-invert-multiply (Çarpmaya göre tersiyle çarparak bölmek)
 $p$ bir sayı, $a$ ve $b$ sıfırdan farklı olmak üzere $\frac{a}{b}$ bir kesir ise
 $$p \div \frac{a}{b} = p \times \frac{b}{a}.$$
 :::
@@ -35,7 +35,7 @@ $p \div \frac{a}{b}$ işlemi, $p$ içinde büyüklüğü $\frac{1}{b}$ olan $a$ 
 Kısacası, bir kesre bölmek için onun çarpmaya göre tersiyle çarpın. İlk sayı olduğu gibi kalır. Yalnızca ikinci sayı, yani bölen, ters çevrilir.
 
 ::: example ex:fdiv-fraction-by-fraction (Bir kesrin bir kesre bölünmesi)
-$\frac{3}{5} \div \frac{3}{10}$ bölümünü bulun. Çarpmaya göre tersle çarpın: $\frac{3}{5} \times \frac{10}{3} = \frac{30}{15} = 2$. Aynı paydayla kontrol edin: $\frac{3}{5} = \frac{6}{10}$ ve $\frac{6}{10} \div \frac{3}{10} = 6 \div 3 = 2$.
+$\frac{3}{5} \div \frac{3}{10}$ bölümünü bulun. Çarpmaya göre tersiyle çarpın: $\frac{3}{5} \times \frac{10}{3} = \frac{30}{15} = 2$. Aynı paydayla kontrol edin: $\frac{3}{5} = \frac{6}{10}$ ve $\frac{6}{10} \div \frac{3}{10} = 6 \div 3 = 2$.
 :::
 
 ## Bir bölme için hikâye
@@ -53,7 +53,7 @@ Böylece Kim 3 torba doldurur ve dördüncü torba yarıya kadar dolar. Cevap $3
 $$1\tfrac{3}{4} \div \frac{1}{2} = \frac{7}{4} \times \frac{2}{1} = \frac{14}{4} = 3\tfrac{1}{2}.$$
 
 ::: example ex:fdiv-mixed-by-mixed (Bir tam sayılı kesrin bir tam sayılı kesre bölünmesi)
-Kim'in $2\frac{1}{2}$ l suyu var. Bir şişe $1\frac{2}{3}$ l alıyor. Kaç şişe doldurabilir? Önce tam sayılı kesirleri kesir olarak yazın: $2\frac{1}{2} = \frac{5}{2}$ ve $1\frac{2}{3} = \frac{5}{3}$. Sonra çarpmaya göre tersle çarpın:
+Kim'in $2\frac{1}{2}$ L suyu var. Bir şişe $1\frac{2}{3}$ L alıyor. Kaç şişe doldurabilir? Önce tam sayılı kesirleri bileşik kesir olarak yazın: $2\frac{1}{2} = \frac{5}{2}$ ve $1\frac{2}{3} = \frac{5}{3}$. Sonra çarpmaya göre tersiyle çarpın:
 $$\frac{5}{2} \div \frac{5}{3} = \frac{5}{2} \times \frac{3}{5} = \frac{15}{10} = 1\tfrac{1}{2}.$$
 1 şişe doldurur ve ikinci şişe yarıya kadar dolar. Kontrol edin: $1\frac{1}{2} \times 1\frac{2}{3} = \frac{3}{2} \times \frac{5}{3} = \frac{5}{2} = 2\frac{1}{2}$.
 :::

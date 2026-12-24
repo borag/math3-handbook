@@ -97,7 +97,7 @@ Yapabileceğiniz üç tam sayılı kesir $2\frac{3}{5}$, $3\frac{2}{5}$ ve $5\fr
 :::
 
 ::: solution exr:mixed-ben-error
-Eren, $\frac{3}{4}$'ten $\frac{1}{4}$ çıkardı, ama $\frac{3}{4}$ çıkarılan sayıya aittir. Doğru cevap $1\frac{2}{4}$'dir: bir bütünü bozun, $3\frac{1}{4} = 2\frac{5}{4}$ ve $2\frac{5}{4} - 1\frac{3}{4} = 1\frac{2}{4}$. Kontrol 1: geri toplayın, $1\frac{2}{4} + 1\frac{3}{4} = 2\frac{5}{4} = 3\frac{1}{4}$. Eren'in cevabı ise $2\frac{2}{4} + 1\frac{3}{4} = 4\frac{1}{4}$ verir. Kontrol 2: @fig:mixed-count-up içindeki gibi sayı doğrusunda ileriye doğru sayın.
+Eren, $\frac{3}{4}$'ten $\frac{1}{4}$ çıkardı, ama $\frac{3}{4}$ çıkarılan sayıya aittir. Doğru cevap $1\frac{2}{4}$'dir: bir bütünü bozun, $3\frac{1}{4} = 2\frac{5}{4}$ ve $2\frac{5}{4} - 1\frac{3}{4} = 1\frac{2}{4}$. Kontrol 1: toplama yapın, $1\frac{2}{4} + 1\frac{3}{4} = 2\frac{5}{4} = 3\frac{1}{4}$. Eren'in cevabı ise $2\frac{2}{4} + 1\frac{3}{4} = 4\frac{1}{4}$ verir. Kontrol 2: @fig:mixed-count-up içindeki gibi sayı doğrusunda ileriye doğru sayın.
 :::
 
 ::: hint exr:mixed-cups
@@ -113,5 +113,5 @@ $3\frac{1}{2} = \frac{7}{2}$, yani $\frac{1}{2}$ litrelik 7 bardak. $3\frac{1}{2
 :::
 
 ::: solution exr:mixed-game-cards
-Toplamı 12 dörtte bir eden iki sayı: $\frac{3}{4} + \frac{9}{4}$, $\frac{5}{4} + \frac{7}{4}$ ve $\frac{6}{4} + \frac{6}{4}$.
+Toplamı 12 tane dörtte bir eden iki sayı: $\frac{3}{4} + \frac{9}{4}$, $\frac{5}{4} + \frac{7}{4}$ ve $\frac{6}{4} + \frac{6}{4}$.
 :::

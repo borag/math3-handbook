@@ -18,7 +18,7 @@ Bir kesre denk kesirleri bulmak için cetveli kesrin bittiği yerden duvarın a�
 Üçte bir, altıda bir, dokuzda bir ve on ikide bir sıraları. Her sırada kesik çizgiye kadar olan tuğlalar boyanmıştır: $\frac{2}{3}$, $\frac{4}{6}$, $\frac{6}{9}$ ve $\frac{8}{12}$.
 :::
 
-Duvar, hangi kesirlerin bir sırada denkinin bulunmadığını da gösterir. Cetveli $\frac{1}{3}$'in bittiği yere koyun. Cetvel, dörtte bir sırasındaki hiçbir tuğlanın bittiği yerden geçmez. Bu yüzden paydası dört olan ve $\frac{1}{3}$'e eşit bir kesir yoktur. Bu, kurala uyar: 4, 3'ün katı değildir.
+Duvar, hangi kesirlerin bir sırada denginin bulunmadığını da gösterir. Cetveli $\frac{1}{3}$'in bittiği yere koyun. Cetvel, dörtte bir sırasındaki hiçbir tuğlanın bittiği yerden geçmez. Bu yüzden paydası dört olan ve $\frac{1}{3}$'e eşit bir kesir yoktur. Bu, kurala uyar: 4, 3'ün katı değildir.
 
 ::: example ex:equiv-wall-half (Duvarda yarımlar)
 @fig:equiv-wall içindeki duvarın hangi sıralarında $\frac{1}{2}$'e eşit bir kesir vardır? Ortaya konan bir cetvel, dörtte bir, altıda bir, sekizde bir, onda bir ve on ikide bir sıralarında bir tuğlanın bittiği yerden geçer: $\frac{2}{4}$, $\frac{3}{6}$, $\frac{4}{8}$, $\frac{5}{10}$ ve $\frac{6}{12}$. Üçte bir ve beşte bir sıralarında bir tuğlanın bittiği yerden geçmez. Uygun olan sıraların tuğla sayısı çifttir.

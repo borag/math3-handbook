@@ -8,7 +8,7 @@ reviewed_by: ""
 
 - Bölümün başındaki Kim'in çıkartmaları: 5 birimin 2 tanesi 12 çıkartmaydı, yani 1 birim 6'ydı ve Kim'in 30 çıkartması vardı.
 - Bir hikâyeyi dört adımda çözün: okuyun, çizin, çözün, kontrol edin.
-- Bir şerit modelinde bütün birimlerin boyu aynıdır. Bildiğiniz sayıları şeridin üzerine, istediğiniz sayıyı “?” ile yazın.
+- Bir şerit modelinde bütün birimlerin boyu aynıdır. Bildiğiniz sayıları şeridin üzerine yazın, bulmak istediğiniz sayının yerine “?” koyun.
 - Önce bir birimi bulun. Sonra parçayı, bütünü ya da geri kalanı bulun.
 - Bir sayının $\frac{a}{b}$ kadarı $p$ ise sayı $p \div a \times b$ olur (@prop:fst-whole-from-part).
 - Karşılaştırma hikâyesi için birimleri aynı boyda olan iki şerit çizin. Şeritlerin farkı ya da toplamı bir birim sayısıdır.

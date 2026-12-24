@@ -53,7 +53,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:of-units
-(a) 25 cm (b) 30 dakika (c) 200 ml (d) 1000 g'ın onda biri 100 g'dır, bu yüzden onda üçü 300 g'dır.
+(a) 25 cm (b) 30 dakika (c) 200 mL (d) 1000 g'ın onda biri 100 g'dır, bu yüzden onda üçü 300 g'dır.
 :::
 
 ::: solution exr:of-bars
@@ -81,7 +81,7 @@ Sıçramalar $\frac{3}{8}$, $\frac{6}{8}$, $\frac{9}{8}$ ve $\frac{12}{8}$ nokta
 :::
 
 ::: solution exr:of-bottle
-2 litre 2000 ml'dir. 2000 ml'nin sekizde biri 250 ml'dir. $3 \times 250 = 750$ ml döker.
+2 litre 2000 mL'dir. 2000 mL'nin sekizde biri 250 mL'dir. $3 \times 250 = 750$ mL döker.
 :::
 
 ::: hint exr:of-two-days

@@ -12,7 +12,7 @@ Yaklaşık 2000 yıl önce Çin'de bir problem kitabı yazıldı: Matematik Sana
 
 ## Buradan nereye
 
-Bölüm 4'te hangisinin daha büyük olduğunu görmek için iki kesri aynı paydayla yeniden adlandıracaksınız. Bölüm 5 ve Bölüm 6'da kesirleri toplayıp çıkaracaksınız. Paydalar farklı olduğunda önce kesirleri denk kesirlerle yeniden adlandıracak ve sonunda cevabı en sade biçimde yazacaksınız. Daha sonra, S9'da aynı fikir denk oranları verir: 2 su bardağı pirinç ile 3 su bardağı su ya da 4 su bardağı ile 6 su bardağı gibi.
+Bölüm 4'te hangisinin daha büyük olduğunu görmek için iki kesrin paydalarını eşitleyeceksiniz. Bölüm 5 ve Bölüm 6'da kesirleri toplayıp çıkaracaksınız. Paydalar farklı olduğunda önce kesirleri genişletip paydalarını eşitleyecek ve sonunda cevabı en sade biçimde yazacaksınız. Daha sonra, S9'da aynı fikir denk oranları verir: 2 su bardağı pirinç ile 3 su bardağı su ya da 4 su bardağı ile 6 su bardağı gibi.
 
 ## Çocukla birlikte okuyan yetişkin için
 

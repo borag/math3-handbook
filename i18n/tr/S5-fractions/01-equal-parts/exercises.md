@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:parts-name-six {level=1}
-@fig:parts-practice-name içindeki her şeklin kesir olarak ne kadarı boyalıdır?
+@fig:parts-practice-name içindeki her şeklin kaçta kaçı boyalıdır?
 :::
 
 ::: figure fig:parts-practice-name {fig=s5-parts-practice-name width=0.95}
@@ -27,7 +27,7 @@ Her kesri rakamlarla yazın. (a) beşte iki (b) sekizde bir (c) onda yedi (d) do
 :::
 
 ::: exercise exr:parts-write-words {level=1}
-Her kesri sözcüklerle yazın. (a) $\frac{3}{8}$ (b) $\frac{1}{6}$ (c) $\frac{5}{12}$ (d) $\frac{2}{3}$
+Her kesrin okunuşunu yazın. (a) $\frac{3}{8}$ (b) $\frac{1}{6}$ (c) $\frac{5}{12}$ (d) $\frac{2}{3}$
 :::
 
 ::: exercise exr:parts-top-bottom {level=1}
@@ -35,11 +35,11 @@ Her kesrin payını ve paydasını söyleyin. (a) $\frac{5}{9}$ (b) $\frac{1}{7}
 :::
 
 ::: exercise exr:parts-sixths-whole {level=1}
-Kaç tane altıda bir bir bütün eder? Kaç tane onda bir bir bütün eder?
+Bir bütünde kaç tane altıda bir vardır? Bir bütünde kaç tane onda bir vardır?
 :::
 
 ::: exercise exr:parts-which-less {level=2}
-Hangisi daha küçüktür? Göstermek için aynı uzunlukta iki şerit çizin. (a) $\frac{1}{5}$ ya da $\frac{1}{7}$ (b) $\frac{1}{2}$ ya da $\frac{1}{10}$
+Hangisi daha küçüktür? Göstermek için aynı uzunlukta iki şerit çizin. (a) $\frac{1}{5}$ mi, $\frac{1}{7}$ mi? (b) $\frac{1}{2}$ mi, $\frac{1}{10}$ mu?
 :::
 
 ::: exercise exr:parts-order-unit {level=2}
@@ -51,11 +51,11 @@ Bir kâğıt şerit 24 cm uzunluğundadır. Her parça kaç cm uzunluğundadır?
 :::
 
 ::: exercise exr:parts-not-shaded {level=2}
-@fig:parts-practice-name içindeki her şeklin kesir olarak ne kadarı boyalı değildir?
+@fig:parts-practice-name içindeki her şeklin kaçta kaçı boyalı değildir?
 :::
 
 ::: exercise exr:parts-counters {level=2}
-Canan'ın 10 pulu var. 3'ü kırmızı, 5'i mavi, geri kalanı yeşil. Pulların kesir olarak ne kadarı kırmızıdır? Ne kadarı mavidir? Ne kadarı yeşildir?
+Canan'ın 10 pulu var. 3'ü kırmızı, 5'i mavi, geri kalanı yeşil. Pulların kaçta kaçı kırmızıdır? Kaçta kaçı mavidir? Kaçta kaçı yeşildir?
 :::
 
 ::: exercise exr:parts-fold-square {level=2}
@@ -71,7 +71,7 @@ Eren bir sandviçi 2 parçaya keser ve “Şimdi iki yarımım var” der. Canan
 :::
 
 ::: exercise exr:parts-kim-ben-pizza {level=3}
-Kim bir pizzanın $\frac{1}{4}$'ini yer. Eren başka bir pizzanın $\frac{1}{2}$'ini yer. Kim “Yine de Eren'den daha fazla yemiş olabilirim” der. Kim haklı olabilir mi? Bir çizimle açıklayın.
+Kim bir pizzanın $\frac{1}{4}$'ini yer. Eren başka bir pizzanın $\frac{1}{2}$'ini yer. Kim “Yine de Eren'den daha fazla yemiş olabilirim” der. Kim'in söylediği doğru olabilir mi? Bir çizimle açıklayın.
 :::
 
 ::: exercise exr:parts-draw-quarter {level=3}

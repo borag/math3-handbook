@@ -65,7 +65,7 @@ Kim'in 1 birimi, Canan'ın 2 birimi var. Üç birim 45'tir, bu yüzden 1 birim 1
 :::
 
 ::: solution exr:fst-tank
-6 birim çizin. Pazartesi 3 birimdir ve geri kalan 3 birimdir. Salı, geri kalanın $\frac{1}{3}$'i olan 1 birimdir. İki birim kalır ve bu 20 l'dir. Bu yüzden 1 birim 10 l'dir ve depoda başta 60 l su vardı.
+6 birim çizin. Pazartesi 3 birimdir ve geri kalan 3 birimdir. Salı, geri kalanın $\frac{1}{3}$'i olan 1 birimdir. İki birim kalır ve bu 20 L'dir. Bu yüzden 1 birim 10 L'dir ve depoda başta 60 L su vardı.
 :::
 
 ::: solution exr:fst-cat-dog
@@ -113,7 +113,7 @@ $\frac{2}{5}$ kesrini onda birlerle yazın.
 :::
 
 ::: solution exr:fst-jug
-$\frac{2}{5} = \frac{4}{10}$. Eren sürahinin $\frac{7}{10} - \frac{4}{10} = \frac{3}{10}$'ünü ekler ve bu 450 ml'dir. Bu yüzden sürahinin $\frac{1}{10}$'i 150 ml'dir ve dolu sürahi 1500 ml, yani $1\frac{1}{2}$ l alır.
+$\frac{2}{5} = \frac{4}{10}$. Eren sürahinin $\frac{7}{10} - \frac{4}{10} = \frac{3}{10}$'ünü ekler ve bu 450 mL'dir. Bu yüzden sürahinin $\frac{1}{10}$'i 150 mL'dir ve dolu sürahi 1500 mL, yani $1\frac{1}{2}$ L alır.
 :::
 
 ::: hint exr:fst-polya

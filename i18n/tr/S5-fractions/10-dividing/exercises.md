@@ -47,7 +47,7 @@ Her cevabı bulun. (a) $2\frac{1}{2} \div \frac{1}{4}$ (b) $3\frac{3}{4} \div 1\
 :::
 
 ::: exercise exr:fdiv-juice {level=2}
-Kim'in 3 l meyve suyu var. Onu $\frac{1}{4}$ l'lik bardaklara dolduruyor. Kaç bardak doldurabilir? Bir sayı doğrusu çizin.
+Kim'in 3 L meyve suyu var. Onu $\frac{1}{4}$ L'lik bardaklara dolduruyor. Kaç bardak doldurabilir? Bir sayı doğrusu çizin.
 :::
 
 ::: exercise exr:fdiv-ribbon {level=2}

@@ -35,7 +35,7 @@ $\frac{3}{4} \times \frac{2}{3}$ çarpımının alan modelini çizin. Cevabı en
 :::
 
 ::: exercise exr:mul-simplify-first {level=2}
-Önce sayıları küçültün. Sonra çarpın. (a) $\frac{4}{5} \times \frac{15}{16}$ (b) $\frac{6}{7} \times \frac{14}{9}$ (c) $\frac{9}{10} \times \frac{5}{12}$
+Önce sadeleştirin. Sonra çarpın. (a) $\frac{4}{5} \times \frac{15}{16}$ (b) $\frac{6}{7} \times \frac{14}{9}$ (c) $\frac{9}{10} \times \frac{5}{12}$
 :::
 
 ::: exercise exr:mul-mixed {level=2}
@@ -43,7 +43,7 @@ Her çarpımı bulun. (a) $1\frac{1}{3} \times 1\frac{1}{2}$ (b) $2\frac{1}{2} \
 :::
 
 ::: exercise exr:mul-juice {level=2}
-Bir sürahide $\frac{3}{4}$ l meyve suyu var. Kim, meyve suyunun $\frac{2}{5}$'sini içiyor. Bir litrenin kaçta kaçını içer? Bu kaç mililitre eder?
+Bir sürahide $\frac{3}{4}$ L meyve suyu var. Kim, meyve suyunun $\frac{2}{5}$'sini içiyor. Bir litrenin kaçta kaçını içer? Bu kaç mililitre eder?
 :::
 
 ::: exercise exr:mul-field {level=2}

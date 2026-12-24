@@ -8,9 +8,9 @@ reviewed_by: ""
 
 Bir yol $2\frac{1}{3}$ m uzunluğunda ve $1\frac{1}{2}$ m genişliğindedir. Alanı kaçtır? $1\frac{1}{2} \times 2\frac{1}{3}$ çarpımını bulmalıyız.
 
-## Önce kesre çevirin
+## Önce bileşik kesre çevirin
 
-Bölüm 7'de bir tam sayılı kesri kesre çevirmiştiniz. $1\frac{1}{2}$, $\frac{3}{2}$ eder. $2\frac{1}{3}$ ise $\frac{7}{3}$ eder. Şimdi kuralı uygulayın:
+Bölüm 7'de bir tam sayılı kesri bileşik kesre çevirmiştiniz. $1\frac{1}{2}$, $\frac{3}{2}$ eder. $2\frac{1}{3}$ ise $\frac{7}{3}$ eder. Şimdi kuralı uygulayın:
 
 $$\frac{3}{2} \times \frac{7}{3} = \frac{3 \times 7}{2 \times 3} = \frac{7}{2} = 3\tfrac{1}{2}.$$
 
@@ -47,7 +47,7 @@ Eren 3 gün boyunca her gün $2\frac{1}{4}$ km yürüyor. Toplam kaç kilometre 
 Dörtte birlere bölünmüş bir sayı doğrusunda $2\frac{1}{4}$ uzunluğunda üç sıçrama. Sıçramalar $2\frac{1}{4}$, $4\frac{1}{2}$ ve $6\frac{3}{4}$ noktalarına iner.
 :::
 
-Burada iki yol da kısadır. Tam kısmın üç katı $3 \times 2 = 6$ eder. Dörtte birin üç katı $\frac{3}{4}$ eder. Yani $3 \times 2\frac{1}{4} = 6\frac{3}{4}$. Bu yol işe yarar, çünkü bir doğal sayı ile bir tam sayılı kesrin çarpımının alan modelinde yalnızca iki parça vardır. Ya da kesre çevirin: $3 \times \frac{9}{4} = \frac{27}{4} = 6\frac{3}{4}$.
+Burada iki yol da kısadır. Tam kısmın üç katı $3 \times 2 = 6$ eder. Dörtte birin üç katı $\frac{3}{4}$ eder. Yani $3 \times 2\frac{1}{4} = 6\frac{3}{4}$. Bu yol işe yarar, çünkü bir doğal sayı ile bir tam sayılı kesrin çarpımının alan modelinde yalnızca iki parça vardır. Ya da bileşik kesre çevirin: $3 \times \frac{9}{4} = \frac{27}{4} = 6\frac{3}{4}$.
 
 ::: example ex:mul-recipe (Daha çok kişi için tarif)
 4 kişilik bir tarifte $1\frac{2}{3}$ su bardağı pirinç kullanılır. 6 kişi için ne kadar pirinç gerekir? 6 kişi, 4 kişinin $1\frac{1}{2}$ katıdır. O hâlde $1\frac{1}{2} \times 1\frac{2}{3} = \frac{3}{2} \times \frac{5}{3} = \frac{5}{2} = 2\frac{1}{2}$ su bardağı gerekir.
@@ -55,6 +55,6 @@ Burada iki yol da kısadır. Tam kısmın üç katı $3 \times 2 = 6$ eder. Dör
 
 ::: check chk:mul-mixed
 1. $4 \times 1\frac{3}{5}$ çarpımını bulun.
-2. $1\frac{1}{4} \times 1\frac{1}{3}$ çarpımını bulun. Önce kesre çevirin.
+2. $1\frac{1}{4} \times 1\frac{1}{3}$ çarpımını bulun. Önce bileşik kesre çevirin.
 3. $1\frac{1}{2} \times 1\frac{1}{2}$ çarpımının alan modelini çizin. Her parçanın alanını ve toplamı yazın.
 :::

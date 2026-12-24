@@ -32,9 +32,9 @@ Kontrol edin: 45'in $\frac{2}{3}$'si 30, 40'ın $\frac{3}{4}$'ü 30'dur. Aynıd�
 Kim'e 3 birim, Eren'e 4 birim verip $3 + 4 = 7$ birim diye toplamayın. Kim'in birimleri ile Eren'in birimleri aynı büyüklükte değildir, bu yüzden 7 birimlik bir sayım anlamlı olmaz. Önce birimleri aynı büyüklüğe getirin.
 :::
 
-## Bir şeritten ötekine bir şey geçer
+## Biri ötekine verdiğinde
 
-Eren, bilyelerinin $\frac{1}{3}$'ini Kim'e verir. Sonra iki çocuğun bilye sayısı eşit olur. Birlikte 36 bilyeleri var. Başlangıçta her çocuğun kaç bilyesi vardı?
+Eren, bilyelerinin $\frac{1}{3}$'ini Kim'e verir. Sonra iki çocuğun bilye sayısı eşit olur. İkisinin toplam 36 bilyesi var. Başlangıçta her çocuğun kaç bilyesi vardı?
 
 Eren'in bilyeleri bütündür, bu yüzden şeridi 3 birimdir. Kim'e 1 birim verir ve 2 birim kendinde kalır. Sonra Kim'in bilye sayısı Eren'inkine eşit olur: 2 birim. Kim'in 2 biriminden biri Eren'den gelmiştir. Demek ki başlangıçta Kim'in 1 birimi vardı. @fig:fst-transfer içindeki resme bakın.
 
@@ -47,9 +47,9 @@ Başlangıçta şeritler $3 + 1 = 4$ birimdir. Hediyeden sonra da 4 birimdir, ç
 Kontrol edin: 27'nin $\frac{1}{3}$'i 9'dur. Eren, Kim'e 9 bilye verir. Eren'in $27 - 9 = 18$, Kim'in $9 + 9 = 18$ bilyesi olur. Eşittirler. Toplam 36 olarak kalır.
 
 ::: example ex:fst-jug (Bir sürahi)
-Bir sürahinin $\frac{3}{4}$'ü suyla dolu. Kim 300 ml döküyor. Şimdi sürahinin $\frac{1}{2}$'i dolu. Dolu sürahi kaç ml alır?
+Bir sürahinin $\frac{3}{4}$'ü suyla dolu. Kim 300 mL döküyor. Şimdi sürahinin $\frac{1}{2}$'i dolu. Dolu sürahi kaç mL alır?
 
-Dolu sürahi için 4 birimlik bir şerit çizin. Başta su 3 birimi doldurur. Kim döktükten sonra su 2 birimi doldurur, çünkü $\frac{1}{2} = \frac{2}{4}$. Demek ki Kim 1 birim döktü ve 1 birim 300 ml'dir. Dolu sürahi $4 \times 300 = 1200$ ml alır, bu da $1\frac{1}{5}$ l eder.
+Dolu sürahi için 4 birimlik bir şerit çizin. Başta su 3 birimi doldurur. Kim döktükten sonra su 2 birimi doldurur, çünkü $\frac{1}{2} = \frac{2}{4}$. Demek ki Kim 1 birim döktü ve 1 birim 300 mL'dir. Dolu sürahi $4 \times 300 = 1200$ mL alır, bu da $1\frac{1}{5}$ L eder.
 :::
 
 ::: check chk:fst-units

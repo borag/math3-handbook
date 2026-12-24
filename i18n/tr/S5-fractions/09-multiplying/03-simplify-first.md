@@ -1,5 +1,5 @@
 ---
-title: Önce sayıları küçültün
+title: Önce sadeleştirin
 source: content/S5-fractions/09-multiplying/03-simplify-first.md
 source_hash: "a3db08d6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -18,11 +18,11 @@ Kim $\frac{2}{3} \times \frac{3}{4}$ işlemini yapıyor. $\frac{6}{12}$ buluyor.
 
 ## Çarpmadan önce bölün
 
-Kim çarpmadan önce sayıları küçültebilir. Şu çarpıma bakın:
+Kim çarpmadan önce sadeleştirme yapabilir. Şu çarpıma bakın:
 
 $$\frac{2}{3} \times \frac{3}{4} = \frac{2 \times 3}{3 \times 4}.$$
 
-3 hem payda hem paydada bulunuyor. Bölüm 3'te payı ve paydayı aynı sayıya bölmüştünüz. Burada ikisini de 3'e böleriz:
+3 hem payın hem de paydanın çarpanıdır. Bölüm 3'te payı ve paydayı aynı sayıya bölmüştünüz. Burada ikisini de 3'e böleriz:
 
 $$\frac{2 \times 3}{3 \times 4} = \frac{2}{4} = \frac{1}{2}.$$
 
@@ -50,7 +50,7 @@ Paydaki bir sayıyı ve paydadaki bir sayıyı bölün. İki payı 3'e bölmeyin
 :::
 
 ::: check chk:mul-simplify
-1. $\frac{3}{5} \times \frac{5}{6}$ işlemini yapın. Önce sayıları küçültün.
+1. $\frac{3}{5} \times \frac{5}{6}$ işlemini yapın. Önce sadeleştirin.
 2. $\frac{7}{10} \times \frac{5}{14}$ işlemini yapın.
 3. Eren, iki 2'yi 2'ye böldüğü için $\frac{2}{5} \times \frac{2}{7} = \frac{1}{5} \times \frac{1}{7}$ diyor. Haklı mı?
 :::

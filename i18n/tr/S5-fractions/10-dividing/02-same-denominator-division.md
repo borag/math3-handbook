@@ -10,10 +10,10 @@ reviewed_by: ""
 
 ## Parça gruplarını sayın
 
-@fig:fdiv-eighths içindeki resme bakın. Şeridin 8 eşit parçası var ve bunlardan 6'sı boyalı. Bu $\frac{6}{8}$ eder. Boyalı sekizde birleri 2 sekizde birlik gruplara ayırıyoruz. 3 grup oluyor.
+@fig:fdiv-eighths içindeki resme bakın. Şeridin 8 eşit parçası var ve bunlardan 6'sı boyalı. Bu $\frac{6}{8}$ eder. Boyalı sekizde birleri ikişerli gruplara ayırıyoruz. 3 grup oluyor.
 
 ::: figure fig:fdiv-eighths {fig=s5-div-eighths width=0.95}
-Altı sekizde bir, 2 sekizde birlik gruplara ayrılmış. 3 grup var.
+Altı sekizde bir, 2 tane sekizde birlik gruplara ayrılmış. 3 grup var.
 :::
 
 Demek ki $\frac{6}{8} \div \frac{2}{8} = 3$. Parçaların hepsi sekizde birdir. Yalnızca 6 içinde kaç tane 2 olduğunu soruyoruz. Bu $6 \div 2 = 3$ eder.
@@ -28,16 +28,16 @@ Paydası $c$ olan iki kesir için, $b$ sıfır değilse, $\frac{a}{c} \div \frac
 
 ## Grubun bir parçası
 
-$\frac{3}{4}$ içinde kaç tane $\frac{2}{4}$ var? @fig:fdiv-part-group içindeki resme bakın. Üç tane dörtte birden 2 dörtte birlik bir grup olur ve 1 dörtte bir artar. Artan dörtte bir, grubun yarısıdır.
+$\frac{3}{4}$ içinde kaç tane $\frac{2}{4}$ var? @fig:fdiv-part-group içindeki resme bakın. Üç tane dörtte birden 2 tane dörtte birlik bir grup olur ve 1 tane dörtte bir artar. Artan dörtte bir, grubun yarısıdır.
 
 ::: figure fig:fdiv-part-group {fig=s5-div-part-group width=0.9}
-Üç dörtte bir, 2 dörtte birlik gruplara ayrılmış: 1 grup ve grubun $\frac{1}{2}$ kadarı.
+Üç tane dörtte bir, 2 tane dörtte birlik gruplara ayrılmış: 1 grup ve grubun $\frac{1}{2}$ kadarı.
 :::
 
 Demek ki $\frac{3}{4} \div \frac{2}{4} = 1\frac{1}{2}$. Kuralla: $3 \div 2 = \frac{3}{2} = 1\frac{1}{2}$. Cevap grupları sayar ve doğal sayı olmak zorunda değildir.
 
 ::: pitfall pit:fdiv-left-over (Artan parça nedir?)
-@fig:fdiv-part-group içinde 1 dörtte bir artıyor. Cevap $1\frac{1}{4}$ değildir. 2 dörtte birlik grupları sayıyoruz, bu yüzden artan dörtte bir, grubun yarısıdır. Her zaman şunu sorun: bir grup nedir?
+@fig:fdiv-part-group içinde 1 tane dörtte bir artıyor. Cevap $1\frac{1}{4}$ değildir. 2 tane dörtte birlik grupları sayıyoruz, bu yüzden artan dörtte bir, grubun yarısıdır. Her zaman şunu sorun: bir grup nedir?
 :::
 
 ## Farklı paydalar

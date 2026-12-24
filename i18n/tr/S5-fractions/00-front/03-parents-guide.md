@@ -14,9 +14,11 @@ Kesir tek bir sayıdır, sayı doğrusu üzerinde bir noktadır ve kitap her kur
 
 Her kuralın, çocuğun görebileceği bir gerekçesi vardır. Çarpma kuralı, bir dikdörtgenin alanından gelir. Bölme kuralı, “bunlardan şuraya kaç tane sığar?” sorusundan gelir. Böylece çocuk sonunda kesirlerle işlem yapabilir ve her kuralın neden işe yaradığını bir resimle de gösterebilir. Kitabın varmak istediği hedef budur.
 
+Türkiye'de denk kesirler ile paydaları eşit kesirlerle toplama ve çıkarma ilkokul 4. sınıfta, genişletme, sadeleştirme ve kesirleri karşılaştırma 5. sınıfta, kesirlerle çarpma ve bölme 6. sınıfta işlenir.
+
 Resimler; Singapur, Japonya, Vietnam ve Amerika Birleşik Devletleri'ndeki okulların ortak kullandığı resimlerdir: alan modeli, sayı doğrusu ve şerit modeli. Burada bir resimle tanışan çocuk, aynı resimle ulusal bir ders kitabında da karşılaşır.
 
-## Üç sık güçlük
+## Sık karşılaşılan üç güçlük
 
 Bu üç hata, çocuklar ve yetişkinler arasında yaygındır. Zayıf bir öğrencinin belirtisi değildir. Her bölümde, “Aileler için” başlığı altında size ayrılmış bir not vardır. Bu not bölümün hedefini, sık görülen hataları ve nasıl yardım edeceğinizi anlatır.
 
@@ -26,11 +28,11 @@ Birçok öğrenci $\frac{1}{2} + \frac{1}{3} = \frac{2}{5}$ yazar. Kesri tek bir
 
 ### Paydası büyük olan kesir daha büyüktür
 
-8'in 4'ten büyük olduğunu bilen bir çocuk, $\frac{1}{8}$'in $\frac{1}{4}$'den büyük olduğunu düşünebilir. Çocukların öğrenmesi üzerine yapılan araştırmalar bu hatayı sık bulur [@ni2005]. Bölüm 4 buna kâğıt şeritlerle cevap verir: aynı şerit daha çok parçaya bölündüğünde her parça daha küçük olur. Çocuktan iki şeridi katlamasını isteyin: biri 4 parçaya, biri 8 parçaya. Sonra parçaları yan yana tutmasını isteyin.
+8'in 4'ten büyük olduğunu bilen bir çocuk, $\frac{1}{8}$'in $\frac{1}{4}$'den büyük olduğunu düşünebilir. Çocukların öğrenmesi üzerine yapılan araştırmalarda bu hataya sık rastlanır [@ni2005]. Bölüm 4 buna kâğıt şeritlerle cevap verir: aynı şerit daha çok parçaya bölündüğünde her parça daha küçük olur. Çocuktan iki şeridi katlamasını isteyin: biri 4 parçaya, biri 8 parçaya. Sonra parçaları yan yana tutmasını isteyin.
 
 ### Gerekçesiz “ters çevir ve çarp”
 
-Birçok yetişkin, bir kesirle bölmek için onu ters çevirip çarpmak gerektiğini hatırlar. Çok azı nedenini söyleyebilir. İyi bilinen bir çalışmada, Amerika Birleşik Devletleri'ndeki öğretmenlerin çoğu $1\frac{3}{4} \div \frac{1}{2}$ için bir hikâye kuramadı, Çin'deki öğretmenlerin çoğu kurabildi [@ma1999, Chapter 3]. Bölüm 10, bölmenin anlamından, yani “3'ün içinde kaç yarım var?” sorusundan başlar ve kuralı sonunda, gerekçesiyle birlikte bulur.
+Birçok yetişkin, bir kesre bölmek için onu ters çevirip çarpmak gerektiğini hatırlar. Çok azı nedenini söyleyebilir. İyi bilinen bir çalışmada, Amerika Birleşik Devletleri'ndeki öğretmenlerin çoğu $1\frac{3}{4} \div \frac{1}{2}$ için bir hikâye kuramadı, Çin'deki öğretmenlerin çoğu kurabildi [@ma1999, Chapter 3]. Bölüm 10, bölmenin anlamından, yani “3'ün içinde kaç yarım var?” sorusundan başlar ve kuralı sonunda, gerekçesiyle birlikte bulur.
 
 ## Nasıl yardım edebilirsiniz
 
@@ -40,4 +42,4 @@ Birçok yetişkin, bir kesirle bölmek için onu ters çevirip çarpmak gerekti�
 - Başlangıçta “Kendinizi sınayın” sorularını birlikte çözün. Cevaplara ancak denedikten sonra bakın.
 - Oyunları birden çok kez oynayın. Her yeni tur, alıştırma yapmak için yeni kesirler getirir.
 
-Her bölümün sonundaki notlar, fikirlerin kaynaklarını ve daha çok etkinlik içeren bazı kitapları verir. Kitabın arkasındaki matematiği öğrenmek isteyen bir yetişkin için en iyi rehber [@wu2011, Part 2] kaynağıdır. Bu kaynak, kesirleri tıpkı bu kitap gibi sayı doğrusu üzerinde kurar.
+Her bölümün sonundaki notlar, fikirlerin kaynaklarını ve daha çok etkinlik içeren bazı kitapları verir. Kitabın arkasındaki matematiği öğrenmek isteyen bir yetişkin için en iyi rehber şu kitaptır: [@wu2011, Part 2]. Bu kaynak, kesirleri tıpkı bu kitap gibi sayı doğrusu üzerinde kurar.

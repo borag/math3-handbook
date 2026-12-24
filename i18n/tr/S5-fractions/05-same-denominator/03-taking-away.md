@@ -36,14 +36,14 @@ Sözle de geriye doğru sayabiliriz: “sekizde yedi, sonra sekizde altı, sekiz
 
 ## Aralarında ne kadar fark var?
 
-Bir çıkarma, iki kesrin birbirinden ne kadar uzak olduğunu da söyler. Sekizlere bölünmüş sayı doğrusunda $\frac{3}{8}$ ile $\frac{7}{8}$ arasında 4 adım vardır. Yani $\frac{7}{8}$, $\frac{3}{8}$'ten $\frac{4}{8}$ fazladır ve $\frac{7}{8} - \frac{3}{8} = \frac{4}{8}$.
+Bir çıkarma, iki kesrin birbirinden ne kadar uzak olduğunu da söyler. Sekizde birlere bölünmüş sayı doğrusunda $\frac{3}{8}$ ile $\frac{7}{8}$ arasında 4 adım vardır. Yani $\frac{7}{8}$, $\frac{3}{8}$'ten $\frac{4}{8}$ fazladır ve $\frac{7}{8} - \frac{3}{8} = \frac{4}{8}$.
 
 ::: example ex:same-ribbon (Bir parça kurdele)
 Canan'ın $\frac{9}{10}$ m kurdelesi var. Bir hediye için $\frac{6}{10}$ m kullanıyor. Ne kadar kurdele kaldı? İki uzunluk da metrenin onda birleriyle verilmiştir, bu yüzden payları çıkarırız: $9 - 6 = 3$. Geriye $\frac{3}{10}$ m kurdele kalır.
 :::
 
 ::: example ex:same-check-by-adding (Toplayarak kontrol edin)
-$\frac{11}{12} - \frac{4}{12} = \frac{7}{12}$ doğru mu? Geri toplayın: $\frac{7}{12} + \frac{4}{12} = \frac{11}{12}$. Evet. Doğal sayılarda olduğu gibi, geri toplamak bir çıkarmayı kontrol etmenin iyi bir yoludur.
+$\frac{11}{12} - \frac{4}{12} = \frac{7}{12}$ doğru mu? Geri toplayın: $\frac{7}{12} + \frac{4}{12} = \frac{11}{12}$. Evet. Doğal sayılarda olduğu gibi, çıkarma işlemini toplama yaparak kontrol edebilirsiniz.
 :::
 
 ::: example ex:same-nothing-left (Hiçbir şey kalmadı)

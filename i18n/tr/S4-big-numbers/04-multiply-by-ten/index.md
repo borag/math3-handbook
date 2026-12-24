@@ -28,7 +28,7 @@ Bu bölümde şunları öğreneceksiniz:
 
 ## Başlamadan önce
 
-Basamak tablosunu biliyorsunuz: birler, onlar, yüzler ve binler (S2, Bölüm 1). On bini ve bir milyonu da biliyorsunuz (Bölüm 1). 10'un çarpım tablosunu biliyorsunuz (S3, Bölüm 3) ve $3 \times 40 = 120$ gibi bazı onlukları çarpabiliyorsunuz (S3, Bölüm 8). Bölmenin çarpmayı geri aldığını biliyorsunuz (S3, Bölüm 6).
+Basamak tablosunu biliyorsunuz: birler, onlar, yüzler ve binler (S2, Bölüm 1). On bini ve bir milyonu da biliyorsunuz (Bölüm 1). 10'un çarpım tablosunu biliyorsunuz (S3, Bölüm 3) ve $3 \times 40 = 120$ gibi bazı onlukları çarpabiliyorsunuz (S3, Bölüm 8). Bölmenin çarpmanın ters işlemi olduğunu biliyorsunuz (S3, Bölüm 6).
 
 ::: note {for=parents}
 Birçok çocuk “10 ile çarpmak için bir sıfır ekle” diye öğrenir. Bu kural doğal sayılarda doğru rakamları verir, ama nedenini gizler ve sonra ondalık gösterimlerde yanlış sonuç verir: $2.5 \times 10$, 2.50 değildir. Bu bölüm nedenini verir. Her rakamın 10 katı, aynı rakamın bir basamak solda olmasıdır, çünkü her basamak sağındaki basamağın 10 katı değerindedir. Çocuk bunu bloklarla ve basamak tablosu üzerindeki oklarla görür. Sonra bölüm bunu 10'a, 100'e ve 1000'e bölmek için ve 30 ile 400 gibi sayıları çarpmak için kullanır. Çocuğunuz “sıfır ekle” dediğinde “Her rakam hangi basamağa gidiyor?” diye sorun.

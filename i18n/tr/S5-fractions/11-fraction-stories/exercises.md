@@ -11,7 +11,7 @@ reviewed_by: ""
 :::
 
 ::: figure fig:fst-practice-bars {fig=s5-story-practice-bars width=0.7}
-Üç şerit modeli. (a) 4 birimde 36. (b) 5'in 2 birimi 10 eder. (c) A şeridi 2 birimden, B şeridi 5 birimden oluşur ve B, A'dan 15 fazladır.
+Üç şerit modeli. (a) 4 birimde 36. (b) 5 birimin 2'si 10 eder. (c) A şeridi 2 birimden, B şeridi 5 birimden oluşur ve B, A'dan 15 fazladır.
 :::
 
 ::: exercise exr:fst-part {level=1}
@@ -39,7 +39,7 @@ Kim'in 36 bilyesi vardı. Bunların $\frac{1}{4}$'ini Eren'e verdi, sonra kalan�
 :::
 
 ::: exercise exr:fst-tank {level=2}
-Pazartesi günü bir depodaki suyun $\frac{1}{2}$'i kullanıldı. Salı günü kalanın $\frac{1}{3}$'i kullanıldı. Sonra 20 l kaldı. Başlangıçta depoda kaç litre su vardı?
+Pazartesi günü bir depodaki suyun $\frac{1}{2}$'i kullanıldı. Salı günü kalanın $\frac{1}{3}$'i kullanıldı. Sonra 20 L kaldı. Başlangıçta depoda kaç litre su vardı?
 :::
 
 ::: exercise exr:fst-cat-dog {level=2}
@@ -59,7 +59,7 @@ Bir hikâye şöyle diyor: “Bir kutudaki boncukların $\frac{2}{5}$'si kırmı
 :::
 
 ::: exercise exr:fst-equal-parts {level=3}
-Kim'in kartlarının $\frac{3}{4}$'ü, Eren'in kartlarının $\frac{1}{2}$'i ile aynı sayıda. Eren'in Kim'den 20 kartı fazla. Her çocuğun kaç kartı var?
+Kim'in kartlarının $\frac{3}{4}$'ü, Eren'in kartlarının $\frac{1}{2}$'i ile aynı sayıda. Eren'in kartları Kim'inkilerden 20 fazla. Her çocuğun kaç kartı var?
 :::
 
 ::: exercise exr:fst-transfer {level=3}
@@ -71,7 +71,7 @@ Kim bir kitabın $\frac{1}{3}$'ini birinci gün, kalanın $\frac{1}{2}$'ini ikin
 :::
 
 ::: exercise exr:fst-jug {level=3}
-Bir sürahinin $\frac{2}{5}$'si meyve suyuyla dolu. Eren 450 ml ekleyince sürahinin $\frac{7}{10}$'si doluyor. Dolu sürahi kaç mililitre meyve suyu alır?
+Bir sürahinin $\frac{2}{5}$'si meyve suyuyla dolu. Eren 450 mL ekleyince sürahinin $\frac{7}{10}$'si doluyor. Dolu sürahi kaç mililitre meyve suyu alır?
 :::
 
 ::: exercise exr:fst-polya {level=3}
@@ -82,5 +82,5 @@ Tarih notunu okuyun. Bu problem için Pólya'nın öğüdünü kullanın: “Bir
 
 - Bölümün başındaki Kim'in hikâyesini bir yetişkine anlatın. Eren'in cevabının neden yanlış olduğunu ve şeridin Canan'a nasıl yardım ettiğini gösterin.
 - Ailenizle ilgili bir karşılaştırma hikâyesi uydurun, örneğin “kız kardeşim babamın boyunun $\frac{2}{3}$'si kadar”. Bir yetişkinden şeritleri çizmesini isteyin.
-- Bir şerit modelinin birimleri neden aynı büyüklükte olmalıdır? Olmazlarsa ne yanlış gider?
+- Bir şerit modelinin birimleri neden aynı büyüklükte olmalıdır? Olmazsa nasıl bir hata çıkar?
 - Bir yetişkine bunun gibi hikâyeleri nasıl çözdüğünü sorun. Denklem mi kullanıyor? Ona şerit modelini gösterin.

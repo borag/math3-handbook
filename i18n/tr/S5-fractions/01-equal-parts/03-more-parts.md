@@ -16,7 +16,7 @@ Her parça şeridin beşte biridir. Kim bu parçalardan 3'ünü boyadı. Yani ş
 
 ## İki sayı bir kesir yapar
 
-$\frac{3}{5}$ gibi bir sayı bir **kesir**dir. Kesir, bir bütünün bazı eşit parçalarını adlandırır. İki sayısı ve aralarında bir çizgisi vardır.
+$\frac{3}{5}$ gibi bir sayı bir **kesir**dir. Kesir, bir bütünün bazı eşit parçalarını adlandırır. İki sayıdan ve aralarındaki kesir çizgisinden oluşur.
 
 - Çizginin altındaki sayı **payda**dır. Bütünün kaç eşit parçadan oluştuğunu söyler. $\frac{3}{5}$ kesrinde payda 5'tir.
 - Çizginin üstündeki sayı **pay**dır. Aldığımız parçaları sayar. $\frac{3}{5}$ kesrinde pay 3'tür.

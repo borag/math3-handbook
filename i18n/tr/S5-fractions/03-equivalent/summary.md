@@ -13,4 +13,4 @@ reviewed_by: ""
 - Bir kesrin payı ile paydasının 1'den büyük ortak böleni yoksa kesir en sade biçimdedir. $\frac{12}{18}$ kesrinin en sade biçimi $\frac{2}{3}$'dir.
 - Paya ve paydaya aynı sayıyı eklemek denk bir kesir vermez.
 - Kesir duvarında aynı yerde biten kesirler denktir.
-- İki kesrin denk olup olmadığını sınamak için kesirleri aynı paydayla yeniden adlandırıp payları karşılaştırın ya da ikisini de en sade biçimde yazın.
+- İki kesrin denk olup olmadığını sınamak için kesirlerin paydalarını eşitleyip payları karşılaştırın ya da ikisini de en sade biçimde yazın.

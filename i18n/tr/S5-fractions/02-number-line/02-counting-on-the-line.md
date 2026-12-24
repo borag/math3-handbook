@@ -43,7 +43,7 @@ Bir kesrin payı paydasından büyük olabilir. O zaman kesir 1'den büyüktür.
 :::
 
 ::: example ex:line-which-first (Hangisi önce gelir?)
-Sayı doğrusunda 0'dan başlayınca hangi nokta önce gelir: $\frac{7}{8}$ mi, $\frac{5}{8}$ mi? İki nokta da $\frac{1}{8}$ adımlarını kullanır. $\frac{5}{8}$ noktası 0'dan 5 adım uzaktadır, $\frac{7}{8}$ ise 0'dan 7 adım uzaktadır. Daha az adım önce gelir, bu yüzden $\frac{5}{8}$ önce gelir. O daha küçük sayıdır. Bölüm 4'te kesirleri bu yolla karşılaştıracaksınız.
+Sayı doğrusunda 0'dan başlayınca hangi nokta önce gelir: $\frac{7}{8}$ mi, $\frac{5}{8}$ mi? İki nokta da $\frac{1}{8}$ adımlarını kullanır. $\frac{5}{8}$ noktası 0'dan 5 adım uzaktadır, $\frac{7}{8}$ ise 0'dan 7 adım uzaktadır. Adım sayısı az olan nokta 0'a daha yakındır, bu yüzden $\frac{5}{8}$ önce gelir. O daha küçük sayıdır. Bölüm 4'te kesirleri bu yolla karşılaştıracaksınız.
 :::
 
 ::: check chk:line-counting

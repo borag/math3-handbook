@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölme, çarpmayı geri alır (S3, Bölüm 6). 10 ile çarpmak rakamları sola kaydırır, bu yüzden 10'a bölmek onları geri sağa kaydırır. Bu kısımda sonu sıfırla biten sayıları böleceksiniz.
+Bölme, çarpmanın ters işlemidir (S3, Bölüm 6). 10 ile çarpmak rakamları sola kaydırır, bu yüzden 10'a bölmek onları geri sağa kaydırır. Bu kısımda sonu sıfırla biten sayıları böleceksiniz.
 
 ## Sağa geri dönüş
 

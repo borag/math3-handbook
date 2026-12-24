@@ -25,15 +25,15 @@ Bir parça, paydası 4'ün katı olduğunda dörtte birlere sığar. Paydası 6'
 İki kesrin en küçük ortak paydası, her iki paydanın da katı olan en küçük sayıdır.
 :::
 
-Şimdi on ikide birlerle toplayalım. Dört tane dörtte bir 12 tane on ikide bir eder, yani her dörtte bir 3 on ikide birdir. Her altıda bir 2 on ikide birdir. @fig:common-quarters-sixths bunu şeritlerle gösteriyor.
+Şimdi on ikide birlerle toplayalım. Dört tane dörtte bir 12 tane on ikide bir eder, yani her dörtte bir 3 tane on ikide birdir. Her altıda bir, 2 tane on ikide birdir. @fig:common-quarters-sixths bunu şeritlerle gösteriyor.
 
 $$\frac{1}{4} + \frac{1}{6} = \frac{3}{12} + \frac{2}{12} = \frac{5}{12}$$
 
 ::: figure fig:common-quarters-sixths {fig=s5-common-quarters-sixths width=0.95}
-Aynı uzunlukta üç şerit. Üstte: dörtte bir, yani 3 on ikide bir. Ortada: altıda bir, yani 2 on ikide bir. Altta: on ikide birlere bölünmüş bir şerit, 3'ü boyalı ve 2'si taralı, beş on ikide bir.
+Aynı uzunlukta üç şerit. Üstte: dörtte bir, yani 3 tane on ikide bir. Ortada: altıda bir, yani 2 tane on ikide bir. Altta: on ikide birlere bölünmüş bir şerit, 3'ü boyalı ve 2'si taralı, beş tane on ikide bir.
 :::
 
-Çarpımdan bulunan $\frac{10}{24}$ toplamı $\frac{5}{12}$ ile aynı miktardır: her on ikide biri 2 eşit parçaya bölerseniz 5 on ikide bir, 10 tane 24'te bir olur. İki cevap da doğrudur. En küçük ortak paydayla sayılar daha küçük olur ve sonda çoğu zaman sadeleştirmemiz gerekmez.
+Çarpımdan bulunan $\frac{10}{24}$ toplamı $\frac{5}{12}$ ile aynı miktardır: her on ikide biri 2 eşit parçaya bölerseniz 5 tane on ikide bir, 10 tane 24'te bir olur. İki cevap da doğrudur. En küçük ortak paydayla sayılar daha küçük olur ve sonda çoğu zaman sadeleştirmemiz gerekmez.
 
 ## Nasıl bulunur
 

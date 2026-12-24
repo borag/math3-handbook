@@ -36,9 +36,9 @@ Eren'in 32 bilyesi, her biri 4 bilye olan 8 eşit birimde. Boyalı 3 birim, Cana
 Bir şeridin bütün birimleri aynı uzunlukta olmalıdır. Birimler eşit değilse resim kesri göstermez. Kareli kâğıt kullanın ya da birimleri cetvelle ölçün.
 
 ::: example ex:fst-litres (Litreyle ilgili bir hikâye)
-Bir şişede 2 l su var. Canan bunun $\frac{3}{4}$'ünü içiyor. Ne kadar su içiyor?
+Bir şişede 2 L su var. Canan bunun $\frac{3}{4}$'ünü içiyor. Ne kadar su içiyor?
 
-Okuyun: bütün 2 l'dir ve hikâye bunun $\frac{3}{4}$'ünü soruyor. Çizin: üstüne 2 l yazılmış 4 birimlik bir şerit ve boyalı 3 birim. Çözün: 1 birim $2 \div 4 = \frac{1}{2}$ l'dir, bu yüzden 3 birim $1\frac{1}{2}$ l eder. Kontrol edin: $\frac{3}{4} \times 2 = \frac{6}{4} = 1\frac{1}{2}$. Canan $1\frac{1}{2}$ l su içiyor.
+Okuyun: bütün 2 L'dir ve hikâye bunun $\frac{3}{4}$'ünü soruyor. Çizin: üstüne 2 L yazılmış 4 birimlik bir şerit ve boyalı 3 birim. Çözün: 1 birim $2 \div 4 = \frac{1}{2}$ L'dir, bu yüzden 3 birim $1\frac{1}{2}$ L eder. Kontrol edin: $\frac{3}{4} \times 2 = \frac{6}{4} = 1\frac{1}{2}$. Canan $1\frac{1}{2}$ L su içiyor.
 :::
 
 Birim bir doğal sayı olmak zorunda değildir. Burada bir birim yarım litredir. Adımlar aynı kalır.

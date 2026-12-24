@@ -15,7 +15,7 @@ reviewed_by: ""
 ::: answer chk:line-counting
 1. 5 adım.
 2. $\frac{4}{4}$, $\frac{5}{4}$, $\frac{6}{4}$.
-3. Sağa doğru, çünkü $\frac{7}{4}$, dörtte birlik 7 adımdır ve 1 yalnızca 4 adımdır.
+3. Sağındadır, çünkü $\frac{7}{4}$, dörtte birlik 7 adımdır ve 1 yalnızca 4 adımdır.
 :::
 
 ::: answer chk:line-wholes

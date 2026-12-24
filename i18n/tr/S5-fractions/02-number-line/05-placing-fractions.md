@@ -39,7 +39,7 @@ $\frac{4}{7}$ kesri $\frac{1}{2}$'den büyük mü, küçük mü? 7 adımın yar�
 :::
 
 ::: pitfall pit:line-big-numbers (Büyük sayılar büyük bir kesir demek değildir)
-$\frac{99}{100}$ kesrinin sayıları büyüktür ama kesir 1'den küçüktür. $\frac{3}{2}$ kesrinin sayıları küçüktür ama kesir 1'den büyüktür. Bir kesrin ne kadar büyük olduğunu görmek için sayıların büyüklüğüne değil, payı paydayla karşılaştırın.
+$\frac{99}{100}$ kesrinin sayıları büyüktür ama kesir 1'den küçüktür. $\frac{3}{2}$ kesrinin sayıları küçüktür ama kesir 1'den büyüktür. Bir kesrin ne kadar büyük olduğunu görmek için sayıların büyüklüğüne bakmayın, payı paydayla karşılaştırın.
 :::
 
 ## Oyun: Nerede?

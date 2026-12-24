@@ -12,7 +12,7 @@ Eski Mısır'da insanlar kesirleri birim kesirlerin toplamı olarak yazardı. Ö
 
 ## Buradan nereye
 
-Bölüm 10'da kesirleri böleceksiniz. Orada kesirlerin çarpmasını kullanırsınız: $\frac{2}{3}$ ile bölmek için $\frac{3}{2}$ ile çarparsınız. Bölüm 11'de, “parasının $\frac{1}{3}$ kadarını harcıyor, sonra kalanın $\frac{1}{4}$ kadarını harcıyor” gibi, bir parçanın bir parçasını içeren hikâyeleri çözeceksiniz. S6'da ondalık gösterimleri çarpacaksınız ve alan modeli aynı biçimde çalışır: $0.3 \times 0.4$, 100 hücreli bir karenin 12 hücresidir. Daha sonra, tam sayılı kesirlerin alan modeli S11'de toplamların çarpmasına, yani $(a + b)(c + d)$ ifadesine dönüşür.
+Bölüm 10'da kesirleri böleceksiniz. Orada kesirlerle çarpmayı kullanırsınız: $\frac{2}{3}$'ye bölmek için $\frac{3}{2}$ ile çarparsınız. Bölüm 11'de, “parasının $\frac{1}{3}$ kadarını harcıyor, sonra kalanın $\frac{1}{4}$ kadarını harcıyor” gibi, bir parçanın bir parçasını içeren hikâyeleri çözeceksiniz. S6'da ondalık gösterimleri çarpacaksınız ve alan modeli aynı biçimde çalışır: $0.3 \times 0.4$, 100 hücreli bir karenin 12 hücresidir. Daha sonra, tam sayılı kesirlerin alan modeli S11'de toplamların çarpmasına, yani $(a + b)(c + d)$ ifadesine dönüşür.
 
 ## Çocukla birlikte okuyan yetişkin için
 

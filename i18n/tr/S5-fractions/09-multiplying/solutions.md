@@ -69,7 +69,7 @@ Kareyi 3 sütuna bölün ve 2 sütunu boyayın ($\frac{2}{3}$). Sonra kareyi yat
 :::
 
 ::: solution exr:mul-juice
-$\frac{2}{5} \times \frac{3}{4} = \frac{6}{20} = \frac{3}{10}$ l. Bir litrenin onda biri 100 ml'dir, yani 300 ml içer.
+$\frac{2}{5} \times \frac{3}{4} = \frac{6}{20} = \frac{3}{10}$ L. Bir litrenin onda biri 100 mL'dir, yani 300 mL içer.
 :::
 
 ::: solution exr:mul-field

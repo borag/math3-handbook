@@ -51,7 +51,7 @@ Bu kesirleri en küçüğünden başlayarak sıraya koyun: $\frac{5}{6}$, $\frac
 :::
 
 ::: exercise exr:cmp-pizza-story {level=2}
-Canan bir pizzanın $\frac{3}{8}$'ünü yiyor. Eren aynı büyüklükteki bir pizzanın $\frac{1}{3}$'ini yiyor. Hangisi daha fazla yiyor? Bir pizzanın kesri olarak ne kadar fazla yiyor?
+Canan bir pizzanın $\frac{3}{8}$'ünü yiyor. Eren aynı büyüklükteki bir pizzanın $\frac{1}{3}$'ini yiyor. Hangisi daha fazla yiyor? Pizzanın kaçta kaçı kadar fazla yiyor?
 :::
 
 ::: exercise exr:cmp-ribbons {level=2}

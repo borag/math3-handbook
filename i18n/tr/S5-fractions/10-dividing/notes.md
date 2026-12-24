@@ -12,7 +12,7 @@ Brahmagupta, 598 ile 670 yılları arasında Hindistan'da yaşadı. 628'de astro
 
 ## Buradan nereye
 
-Bölüm 11'de bölmeyi şerit modelleriyle hikâyelerde kullanacaksınız. Örneğin bir hikâye, Kim'in $\frac{3}{4}$ kg'lık kaç torba doldurabileceğini sorabilir. S6'da ondalık gösterimleri böleceksiniz ve aynı soru yardımcı olur: $1.5 \div 0.5$ işlemi $1\frac{1}{2}$ içinde kaç yarım olduğunu sorar, yani cevap 3'tür. S9'da kesirlerle bölmeyi oranlarda kullanacaksınız: bir salyangoz $\frac{1}{2}$ dakikada $\frac{3}{4}$ m gidiyorsa hızı dakikada $\frac{3}{4} \div \frac{1}{2} = 1\frac{1}{2}$ m'dir. Daha sonra bir sayının çarpmaya göre tersi, çarpmayı geri alan sayı olarak karşınıza çıkacak ve denklemleri çözerken onunla yeniden karşılaşacaksınız.
+Bölüm 11'de bölmeyi şerit modelleriyle hikâyelerde kullanacaksınız. Örneğin bir hikâye, Kim'in $\frac{3}{4}$ kg'lık kaç torba doldurabileceğini sorabilir. S6'da ondalık gösterimleri böleceksiniz ve aynı soru yardımcı olur: $1.5 \div 0.5$ işlemi $1\frac{1}{2}$ içinde kaç yarım olduğunu sorar, yani cevap 3'tür. S9'da kesirlerle bölmeyi oranlarda kullanacaksınız: bir salyangoz $\frac{1}{2}$ dakikada $\frac{3}{4}$ m gidiyorsa hızı dakikada $\frac{3}{4} \div \frac{1}{2} = 1\frac{1}{2}$ m'dir. Daha sonra bir sayının çarpmaya göre tersi, çarpmanın sonucunu yeniden başlangıçtaki sayıya döndüren sayı olarak karşınıza çıkacak ve denklemleri çözerken onunla yeniden karşılaşacaksınız.
 
 ## Çocukla birlikte okuyan yetişkin için
 

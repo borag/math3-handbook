@@ -40,8 +40,8 @@ Bir bütün olması için eksik olan parçaya bakın. $\frac{5}{6}$'i 1 yapmak i
 $\frac{5}{6}$ ve $\frac{7}{8}$ kesirlerini gösteren, aynı uzunlukta iki şerit. Bir bütün olması için eksik olan parça taralıdır.
 :::
 
-::: proposition prop:cmp-missing-piece (Eksik parçası küçük olan kazanır)
-İki kesrin her biri bir bütünden bir parça eksiktir. Eksik parçası daha küçük olan kesir daha büyüktür. Örneğin $\frac{7}{8} > \frac{5}{6}$, çünkü eksik olan $\frac{1}{8}$, eksik olan $\frac{1}{6}$'den küçüktür.
+::: proposition prop:cmp-missing-piece (Eksik parçası küçük olan kesir daha büyüktür)
+İki kesrin her biri bir bütünden bir parça eksikse, eksik parçası daha küçük olan kesir daha büyüktür. Örneğin $\frac{7}{8} > \frac{5}{6}$, çünkü eksik olan $\frac{1}{8}$, eksik olan $\frac{1}{6}$'den küçüktür.
 :::
 
 ::: proof (Neden işe yarar)

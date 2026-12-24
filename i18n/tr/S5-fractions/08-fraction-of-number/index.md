@@ -28,7 +28,7 @@ Bu bölümde şunları öğreneceksiniz:
 
 ## Başlamadan önce
 
-Kesirleri bir bütünün ve bir grubun eşit parçaları olarak adlandırabilirsiniz (Bölüm 1). Çarpım tablonuzu biliyorsunuz ve onunla bölme yapabilirsiniz (S3, Bölüm 5 ve 6). 1 m'nin 100 cm, 1 kg'ın 1000 g, 1 l'nin 1000 ml ve 1 saatin 60 dakika olduğunu biliyorsunuz (S2 ve S4).
+Kesirleri bir bütünün ve bir grubun eşit parçaları olarak adlandırabilirsiniz (Bölüm 1). Çarpım tablonuzu biliyorsunuz ve onunla bölme yapabilirsiniz (S3, Bölüm 5 ve 6). 1 m'nin 100 cm, 1 kg'ın 1000 g, 1 L'nin 1000 mL ve 1 saatin 60 dakika olduğunu biliyorsunuz (S2 ve S4).
 
 ::: note {for=parents}
 Bu bölüm kesirleri bölme ve çarpma ile birleştirir. Çocuk, 12'nin $\frac{1}{3}$ kadarının $12 \div 3$ olduğunu ve 12'nin $\frac{2}{3}$ kadarının bu üçte birlerden ikisi olduğunu öğrenir. Şerit modeli ana resimdir: bütün için bir şerit, eşit birimlere bölünmüş hâlde. Bu model, daha uzun hikâyeler için Bölüm 11'de yeniden karşımıza çıkar. Sık görülen hatalar şunlardır: payla bölmek (12'nin $\frac{2}{3}$ kadarını $12 \div 2$ diye bulmak), bölmeden sonra çarpmayı unutmak ve son kısımda, hikâye bütünü isterken çarpmak. Çocuktan önce şeridi çizmesini ve her parçanın içine bir birimin büyüklüğünü yazmasını isteyin. Ölçülerde birimleri gerçek yapın: bir metre ip kesin, bir litrelik sürahiyi doldurun, bir saatin dörtte üçü boyunca saati izleyin.

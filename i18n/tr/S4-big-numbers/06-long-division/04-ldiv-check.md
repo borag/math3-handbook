@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölme ile çarpma birbirini geri alır. S3'te $12 \div 3 = 4$ sonucunu $4 \times 3 = 12$ ile kontrol etmiştiniz. Aynı kontrol yazılı bölme için de işe yarar ve Bölüm 5'teki alt alta çarpmayı kullanır.
+Bölme ile çarpma birbirinin ters işlemidir. S3'te $12 \div 3 = 4$ sonucunu $4 \times 3 = 12$ ile kontrol etmiştiniz. Aynı kontrol yazılı bölme için de işe yarar ve Bölüm 5'teki alt alta çarpmayı kullanır.
 
 ## Bölüm çarpı bölen, artı kalan
 

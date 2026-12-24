@@ -63,7 +63,7 @@ Bir şişede 2 litre meyve suyu var. Kim, meyve suyunun $\frac{3}{8}$ kadarını
 :::
 
 ::: exercise exr:of-two-days {level=3}
-Eren'in 40 tane 1'lik madenî parası var. Pazartesi günü paralarının $\frac{1}{4}$ kadarını harcıyor. Salı günü kalan paraların $\frac{1}{2}$ kadarını harcıyor. Sonunda kaç madenî parası kalır?
+Eren'in 40 tane 1 liralık madenî parası var. Pazartesi günü paralarının $\frac{1}{4}$ kadarını harcıyor. Salı günü kalan paraların $\frac{1}{2}$ kadarını harcıyor. Sonunda kaç madenî parası kalır?
 :::
 
 ::: exercise exr:of-order {level=3}

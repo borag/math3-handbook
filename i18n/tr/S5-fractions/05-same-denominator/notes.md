@@ -11,7 +11,7 @@ $+$ ve $-$ işaretleri basılı bir kitapta ilk kez, Johannes Widmann'ın tücca
 :::
 
 ::: note {for=history}
-$=$ işareti daha gençtir. Galli bir doktor ve öğretmen olan Robert Recorde, 1557'de aynı uzunlukta iki kısa çizgiyi seçti, çünkü “hiçbir iki şey bundan daha eşit olamaz” [@cajori1928].
+$=$ işareti daha yenidir. Galli bir doktor ve öğretmen olan Robert Recorde, 1557'de aynı uzunlukta iki kısa çizgiyi seçti, çünkü “iki şey birbirine bundan daha eşit olamaz” [@cajori1928].
 :::
 
 ::: note {for=history}

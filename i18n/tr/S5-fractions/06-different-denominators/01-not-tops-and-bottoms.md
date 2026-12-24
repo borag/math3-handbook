@@ -35,7 +35,7 @@ Kim, $\frac{1}{4} + \frac{1}{4} = \frac{2}{8}$ diyor. Haklı mı? Denemeyi kulla
 :::
 
 ::: example ex:common-estimate-first (Önce tahmin edin)
-$\frac{1}{2} + \frac{2}{3}$ toplamı 1'den küçük mü, büyük mü? İlk kesir bir yarımdır. İkinci kesir bir yarımdan büyüktür, çünkü $\frac{2}{3}$, üç parçanın ikisidir. Bir yarım ile bir yarımdan büyük bir miktar, bir bütünden fazla eder. Demek ki toplam 1'den büyüktür. Toplamı henüz bilmiyoruz ama onunla ilgili bir olguyu biliyoruz. Bu olguyu daha sonra cevabı kontrol etmek için kullanabiliriz.
+$\frac{1}{2} + \frac{2}{3}$ toplamı 1'den küçük mü, büyük mü? İlk kesir bir yarımdır. İkinci kesir bir yarımdan büyüktür, çünkü $\frac{2}{3}$, üç parçanın ikisidir. Bir yarım ile bir yarımdan büyük bir miktar, bir bütünden fazla eder. Demek ki toplam 1'den büyüktür. Toplamı henüz bilmiyoruz ama 1'den büyük olduğunu biliyoruz. Bunu daha sonra cevabı kontrol etmek için kullanabiliriz.
 :::
 
 ::: check chk:not-tops-and-bottoms

@@ -1,14 +1,14 @@
 ---
-title: Adil paylaşım
+title: Eşit paylaştırma
 source: content/S5-fractions/01-equal-parts/01-fair-shares.md
 source_hash: "22172564"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Canan, Eren ve Kim her gün bir şeyleri paylaşır. Elmaları, kâğıdı ve salıncakta geçirdikleri zamanı paylaşırlar. Bir paylaşım ne zaman adildir? Her kişi aynı miktarı alıyorsa paylaşım adildir.
+Canan, Eren ve Kim her gün bir şeyleri paylaşır. Elmaları, kâğıdı ve salıncakta geçirdikleri zamanı paylaşırlar. Bir şeyi ne zaman eşit paylaştırmış oluruz? Her kişi aynı miktarı alıyorsa.
 
-@fig:parts-opening içindeki Canan'ın kekine yeniden bakın. Canan keki aynı büyüklükte 4 parçaya kesti. Bu parçalara kekin **eşit parçalar**ı diyoruz. Eşit parçaların büyüklüğü aynıdır. Eren'in parçaları da kekin parçalarıdır ama eşit parçalar değildir. Bu yüzden Eren'in kesme biçimi adil değildir.
+@fig:parts-opening içindeki Canan'ın kekine yeniden bakın. Canan keki aynı büyüklükte 4 parçaya kesti. Bu parçalara kekin **eşit parçalar**ı diyoruz. Eşit parçaların büyüklüğü aynıdır. Eren'in parçaları da kekin parçalarıdır ama eşit parçalar değildir. Bu yüzden Eren keki eşit paylaştırmamıştır.
 
 Bir bütünü eşit parçalara kestiğimizde ondan hiçbir şey kaybetmeyiz. Bütün parçalar birlikte yine bütünü oluşturur.
 
@@ -45,7 +45,7 @@ Kontrol etmenin üç yolu vardır.
 Canan'ın 24 cm uzunluğunda bir kâğıt şeridi var. Şeridi, bir ucu öbür ucunun üstüne gelecek biçimde katlıyor. Sonra şeridi açıp katlama yerinden kesiyor. İki parçayı ölçüyor. Her parça 12 cm uzunluğundadır. İki parçanın uzunluğu aynıdır, bu yüzden her parça şeridin yarısıdır. Kontrol edin: $12 + 12 = 24$. İki yarı yine bütün şeridi oluşturur.
 :::
 
-::: example ex:parts-unfair-share (Adil mi?)
+::: example ex:parts-unfair-share (Eşit paylaştırma mı?)
 Eren 24 cm'lik bir şeridi 2 parçaya kesiyor. Bir parça 10 cm uzunluğunda. Her parça yarım mıdır? Öbür parça $24 - 10 = 14$ cm uzunluğundadır. Parçalar 10 cm ve 14 cm'dir. Eşit değildirler, bu yüzden yarım değildirler. Yarımları elde etmek için Eren 12 cm'den kesmelidir.
 :::
 

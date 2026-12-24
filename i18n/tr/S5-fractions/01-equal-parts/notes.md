@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-Yaklaşık 3600 yıl önce Mısır'da Ahmes adında bir yazar, uzun bir matematik kitabını papirüse kopyaladı. Kitaptaki problemlerin çoğu, ekmekleri insanlar arasında adilce paylaştırmayı konu alır. Mısırlılar hemen her kesri birim kesirlerin toplamı olarak yazardı. Örneğin beşte ikiyi, üçte bir ile on beşte bir olarak yazarlardı [@oconnor1997].
+Yaklaşık 3600 yıl önce Mısır'da Ahmes adında bir kâtip, uzun bir matematik kitabını papirüse kopyaladı. Kitaptaki problemlerin çoğu, ekmekleri insanlar arasında eşit olarak paylaştırmayı konu alır. Mısırlılar hemen her kesri birim kesirlerin toplamı olarak yazardı. Örneğin beşte ikiyi, üçte bir ile on beşte bir olarak yazarlardı [@oconnor1997].
 :::
 
 ::: note {for=history}
@@ -15,7 +15,7 @@ Bir kesrin iki sayısı arasındaki çizgi eskidir. Arapça yazan yazarlar onu 1
 :::
 
 ::: note {for=history}
-Sözcükler Latinceden gelir. “Numerator”, yani pay, “sayan” demektir, çünkü pay parçaları sayar. “Denominator”, yani payda, “adlandıran” demektir, çünkü payda parçalara beşte bir ya da sekizde bir gibi adlarını verir.
+İngilizcede paya “numerator”, paydaya “denominator” denir. Bu iki sözcük Latinceden gelir. İlki “sayan”, ikincisi “adlandıran” demektir: pay parçaları sayar, payda parçalara adını verir.
 :::
 
 ## Buradan nereye

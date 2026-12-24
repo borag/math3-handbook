@@ -16,7 +16,7 @@ Aynı uzunlukta iki şerit, her birinde 3 parça boyalı. Üstteki şerit dörtt
 
 Kim'in 3 büyük parçası var. Eren'in 3 küçük parçası var. Demek ki Kim'in daha çok: $\frac{3}{4} > \frac{3}{8}$. Hatta Kim'in iki katı kadar var, çünkü dörtte bir, iki tane sekizde birdir.
 
-::: proposition prop:cmp-same-numerator (Paylar aynıysa: paydası küçük olan kazanır)
+::: proposition prop:cmp-same-numerator (Payları aynı olan kesirlerden paydası küçük olan daha büyüktür)
 İki kesrin payları aynıysa, paydası küçük olan kesir daha büyüktür. Örneğin 4, 8'den küçük olduğu için $\frac{3}{4} > \frac{3}{8}$.
 :::
 
@@ -31,7 +31,7 @@ Eren, “5, 3'ten büyük olduğu için $\frac{2}{5}$, $\frac{2}{3}$'den büyük
 :::
 
 ::: example ex:cmp-share-cake (Daha çok arkadaşla paylaşın)
-Bir kek 6 çocuk arasında adil olarak paylaşılıyor. Aynı büyüklükte başka bir kek 10 çocuk arasında adil olarak paylaşılıyor. Hangi grupta her çocuk daha çok kek alır? İlk gruptaki her çocuk kekin $\frac{1}{6}$'ini alır. İkinci gruptaki her çocuk kekin $\frac{1}{10}$'ini alır. İkinci keki daha çok çocuk paylaşır, bu yüzden her dilim daha küçüktür: $\frac{1}{10} < \frac{1}{6}$. İlk gruptaki her çocuk daha çok alır.
+Bir kek 6 çocuk arasında eşit olarak paylaşılıyor. Aynı büyüklükte başka bir kek 10 çocuk arasında eşit olarak paylaşılıyor. Hangi grupta her çocuk daha çok kek alır? İlk gruptaki her çocuk kekin $\frac{1}{6}$'ini alır. İkinci gruptaki her çocuk kekin $\frac{1}{10}$'ini alır. İkinci keki daha çok çocuk paylaşır, bu yüzden her dilim daha küçüktür: $\frac{1}{10} < \frac{1}{6}$. İlk gruptaki her çocuk daha çok alır.
 :::
 
 ::: example ex:cmp-five-ninths (Dokuzda beş ve altıda beş)

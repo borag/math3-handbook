@@ -13,7 +13,7 @@ Eren'in bir pizzanın $\frac{3}{4}$'ü var. Pizzanın $\frac{1}{3}$'ini Kim'e ve
 4 ile 3'ün en küçük ortak paydası 12'dir. Yani $\frac{3}{4} = \frac{9}{12}$ ve $\frac{1}{3} = \frac{4}{12}$. @fig:common-subtract içindeki resme bakın.
 
 ::: figure fig:common-subtract {fig=s5-common-subtract width=0.95}
-Üstte: dörtte üç, yani on ikide 9. Ortada: üçte bir, yani on ikide 4. Altta: 9 parçası olan, on ikide birlere bölünmüş bir şerit. Son 4 parçası çıkarılır ve on ikide 5 kalır.
+Üstte: dörtte üç, yani on ikide dokuz. Ortada: üçte bir, yani on ikide dört. Altta: 9 parçası olan, on ikide birlere bölünmüş bir şerit. Son 4 parçası çıkarılır ve on ikide beş kalır.
 :::
 
 $$\frac{3}{4} - \frac{1}{3} = \frac{9}{12} - \frac{4}{12} = \frac{5}{12}$$
@@ -33,7 +33,7 @@ Litrenin onda birleriyle çizilmiş iki şerit. Canan'ın şeridi onda 5'tir. Ki
 2 ile 5'in en küçük ortak paydası 10'dur. Canan $\frac{5}{10}$ litre, Kim $\frac{2}{10}$ litre içiyor. Fark $\frac{5}{10} - \frac{2}{10} = \frac{3}{10}$ litredir.
 
 ::: example ex:common-subtract-sixths (Yarımlar ve altıda birler)
-$\frac{5}{6} - \frac{1}{2}$ farkını bulun. Burada 6, 2'nin bir katıdır, bu yüzden yalnızca yarımı yeniden adlandırırız: $\frac{1}{2} = \frac{3}{6}$. Sonra $\frac{5}{6} - \frac{3}{6} = \frac{2}{6}$ olur. Bu, $\frac{1}{3}$ ile aynı miktardır.
+$\frac{5}{6} - \frac{1}{2}$ farkını bulun. Burada 6, 2'nin bir katıdır, bu yüzden yalnızca paydası 2 olan kesri genişletiriz: $\frac{1}{2} = \frac{3}{6}$. Sonra $\frac{5}{6} - \frac{3}{6} = \frac{2}{6}$ olur. Bu, $\frac{1}{3}$ ile aynı miktardır.
 :::
 
 ::: example ex:common-subtract-from-one (Bir bütünden çıkarmak)
@@ -44,7 +44,7 @@ Kim, 1 km'lik bir yürüyüşün $\frac{3}{8}$ km'sini yürüdü. Daha ne kadar 
 $\frac{3}{4} - \frac{1}{3}$ işleminde $\frac{3 - 1}{4 - 3} = \frac{2}{1}$ yazmayın. Bu 2 bütündür ve başladığımız $\frac{3}{4}$'ten daha fazladır. Toplamada olduğu gibi, paydalar parçaların büyüklüğünü söyler. Önce büyüklükleri aynı yapın.
 :::
 
-## Oyun: Onikiden bire
+## Oyun: On ikiden bire
 
 2 oyunculu bir oyun. Her oyuncunun bir tahtası var: 12 eşit parçalı bir şerit. Bir kart destesi yapın. Her kartta $\frac{1}{2}$, $\frac{1}{3}$, $\frac{1}{4}$, $\frac{1}{6}$ ya da $\frac{1}{12}$ kesirlerinden biri yazılı. Her birinden 4 kart yapın. @fig:common-game bir tahtayı ve beş tür kartı gösteriyor.
 
@@ -55,7 +55,7 @@ $\frac{3}{4} - \frac{1}{3}$ işleminde $\frac{3 - 1}{4 - 3} = \frac{2}{1}$ yazma
 1. Kartları karıştırın ve desteyi ters çevirip koyun.
 2. Sıra size gelince üstteki kartı çekin. Kartın on ikide kaç olduğunu söyleyin. Örneğin $\frac{1}{4}$, on ikide 3'tür.
 3. Tahtada yer varsa o sayıda parçayı boyayın. Yer yoksa kartı destenin altına koyun ve sıranız biter.
-4. Tahtanın şimdi hangi kesrinin boyalı olduğunu en küçük ortak paydayla söyleyin. Örneğin $\frac{1}{4} + \frac{1}{6} = \frac{5}{12}$.
+4. Tahtanın şimdi kaçta kaçının boyalı olduğunu en küçük ortak paydayla söyleyin. Örneğin $\frac{1}{4} + \frac{1}{6} = \frac{5}{12}$.
 5. Tahtayı tam olarak dolduran ilk oyuncu kazanır.
 
 Beş kartın hepsi uyar, çünkü 12; 2, 3, 4, 6 ve 12'nin bir katıdır. Çıkarma oyunu oynamak için dolu bir tahtayla başlayın ve parçaları silin. Tahtayı tam olarak boşaltan ilk oyuncu kazanır.

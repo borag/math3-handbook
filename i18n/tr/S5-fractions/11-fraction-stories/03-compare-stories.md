@@ -10,7 +10,7 @@ Bazı hikâyeler iki miktarı karşılaştırır. “Eren'in bilye sayısı Kim'
 
 ## Fark
 
-Eren'in bilye sayısı Kim'inkinin $\frac{3}{5}$'ü kadar. Kim'in Eren'den 12 bilyesi fazla. Her çocuğun kaç bilyesi var?
+Eren'in bilye sayısı Kim'inkinin $\frac{3}{5}$'ü kadar. Kim'in bilyeleri Eren'inkilerden 12 fazla. Her çocuğun kaç bilyesi var?
 
 Kim'in bilyeleri bütündür, bu yüzden Kim'in şeridi 5 birimdir. Eren'in bilyeleri Kim'inkinin $\frac{3}{5}$'üdür, bu yüzden Eren'in şeridi aynı büyüklükte 3 birimdir. İki şeridi aynı yerden başlayacak şekilde çizin. @fig:fst-compare içindeki resme bakın.
 
@@ -20,7 +20,7 @@ Eren'in şeridi 3 birim, Kim'in şeridi aynı büyüklükte 5 birimdir. Fark 2 b
 
 Şimdi farkı görüyoruz. Kim'in şeridi Eren'in şeridinden 2 birim daha uzundur ve hikâyeye göre bu fark 12 bilyedir. Demek ki 2 birim 12 eder, 1 birim 6 eder. Kim'in $5 \times 6 = 30$ bilyesi, Eren'in $3 \times 6 = 18$ bilyesi var.
 
-Kontrol edin: 18, 30'un $\frac{3}{5}$'üne eşit mi? Evet. Kim'in Eren'den 12 bilyesi fazla mı? Evet, $30 - 18 = 12$. Eren'in 18, Kim'in 30 bilyesi var.
+Kontrol edin: 18, 30'un $\frac{3}{5}$'üne eşit mi? Evet. Kim'in bilyeleri Eren'inkilerden 12 fazla mı? Evet, $30 - 18 = 12$. Eren'in 18, Kim'in 30 bilyesi var.
 
 ## Toplam
 
@@ -45,11 +45,11 @@ Canan bütündür, bu yüzden Canan'ın şeridi 4 birimdir. Kim'in aynı 4 birim
 :::
 
 ::: pitfall pit:fst-as-many-more (Kadar mı, fazla mı?)
-“Canan'ınkinin $\frac{1}{4}$'i kadar” ile “Canan'ınkinden $\frac{1}{4}$ kadar fazla” aynı şey değildir. Canan'ın 24'ü varsa, $\frac{1}{4}$'i kadar 6 eder, $\frac{1}{4}$ kadar fazlası ise 30 eder. Sözleri dikkatle okuyun ve şeritleri sözlere göre çizin.
+“Canan'ınkinin $\frac{1}{4}$'i kadar” ile “Canan'ınkinden $\frac{1}{4}$ kadar fazla” aynı şey değildir. Canan'ın 24 çıkartması varsa, bunun $\frac{1}{4}$'i 6 çıkartma, $\frac{1}{4}$ kadar fazlası ise 30 çıkartma eder. Sözleri dikkatle okuyun ve şeritleri sözlere göre çizin.
 :::
 
 ::: check chk:fst-compare
 1. Bir kedinin kütlesi köpeğin kütlesinin $\frac{2}{5}$'si kadar. Köpek kediden 9 kg daha ağır. Her hayvanın kütlesini bulun.
-2. Kim'in kitap sayısı Eren'inkinin $\frac{2}{3}$'si kadar. Birlikte 45 kitapları var. Her çocuğun kaç kitabı var?
+2. Kim'in kitap sayısı Eren'inkinin $\frac{2}{3}$'si kadar. İkisinin toplam 45 kitabı var. Her çocuğun kaç kitabı var?
 3. @fig:fst-compare içindeki hikâyede Kim'in bilyeleri, Eren'in bilyelerinin kaçta kaçıdır?
 :::

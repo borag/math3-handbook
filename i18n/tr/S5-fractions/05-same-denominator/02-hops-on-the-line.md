@@ -22,7 +22,7 @@ Her sıçramanın uzunluğu aynıdır: $\frac{1}{7}$. Yedide birleri toplamak, a
 Doğal sayıları toplarken ilk sayıdan ileriye doğru sayabilirsiniz: $6 + 3$ işlemini yapmak için 6'dan başlayın ve “7, 8, 9” deyin. Kesirlerde de aynı şekilde ileriye doğru sayarız. $\frac{4}{9} + \frac{3}{9}$ işlemini yapmak için dokuzda dörtten başlayın ve “dokuzda beş, dokuzda altı, dokuzda yedi” deyin. Toplam $\frac{7}{9}$'dir.
 
 ::: example ex:same-count-on (Onda birlerde ileriye doğru saymak)
-$\frac{6}{10} + \frac{2}{10}$ işlemini yapın. onda altıdan başlayın ve 2 adım ileriye doğru sayın: “onda yedi, onda sekiz”. Toplam $\frac{8}{10}$'dir. Onda birlere bölünmüş sayı doğrusunda bu, 0'dan 8 adım uzaktaki noktadır.
+$\frac{6}{10} + \frac{2}{10}$ işlemini yapın. Onda altıdan başlayın ve 2 adım ileriye doğru sayın: “onda yedi, onda sekiz”. Toplam $\frac{8}{10}$'dir. Onda birlere bölünmüş sayı doğrusunda bu, 0'dan 8 adım uzaktaki noktadır.
 :::
 
 ::: example ex:same-one-big-hop (Tek bir uzun sıçrama)

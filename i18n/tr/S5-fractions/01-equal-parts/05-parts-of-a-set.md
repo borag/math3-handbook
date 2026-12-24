@@ -23,7 +23,7 @@ Bir kesir, bir nesne grubunun bir parçasını da adlandırabilir. @fig:parts-se
 Bir nesne grubunda eşit parçalardaki nesne sayısı aynıdır. Büyüklüğü ölçmek yerine nesneleri sayarız.
 
 ::: example ex:parts-class (Bir sınıfın bir parçası)
-Eren'in sınıfında 10 çocuk var. Bunların 7'si okula yürüyerek gidiyor, 3'ü otobüsle geliyor. Sınıfın kesir olarak ne kadarı okula yürüyerek gidiyor? Bütün, 10 çocuklu sınıftır. Her çocuk sınıfın $\frac{1}{10}$'idir. 7 çocuk yürüyerek gidiyor, yani sınıfın $\frac{7}{10}$'si okula yürüyerek gidiyor. Sınıfın geri kalan $\frac{3}{10}$'ü otobüsle geliyor.
+Eren'in sınıfında 10 çocuk var. Bunların 7'si okula yürüyerek gidiyor, 3'ü otobüsle geliyor. Sınıfın kaçta kaçı okula yürüyerek gidiyor? Bütün, 10 çocuklu sınıftır. Her çocuk sınıfın $\frac{1}{10}$'idir. 7 çocuk yürüyerek gidiyor, yani sınıfın $\frac{7}{10}$'si okula yürüyerek gidiyor. Sınıfın geri kalan $\frac{3}{10}$'ü otobüsle geliyor.
 :::
 
 ::: example ex:parts-apples (Aynı sayı, farklı büyüklük)
@@ -51,7 +51,7 @@ Oyun için altı kart. Soldaki her resim kartının, sağdaki sayı kartları ar
 @fig:parts-game-cards içindeki kare resmine bakın. 4 eşit parçası var ve 2'si boyalı. Bu yüzden bu kart $\frac{1}{2}$ ile değil, $\frac{2}{4}$ ile eşleşir. Bölüm 3'te $\frac{2}{4}$ ile $\frac{1}{2}$'in aynı miktar olduğunu öğreneceksiniz.
 
 ::: check chk:parts-of-a-set
-1. 5 balon var. 2'si kırmızı. Balonların kesir olarak ne kadarı kırmızı?
-2. 8 çocuk var. Bunların 3'ünün köpeği var. Çocukların kesir olarak ne kadarının köpeği yok?
+1. 5 balon var. 2'si kırmızı. Balonların kaçta kaçı kırmızı?
+2. 8 çocuk var. Bunların 3'ünün köpeği var. Çocukların kaçta kaçının köpeği yok?
 3. 15 pul 3 eşit gruba ayrılıyor. Pulların $\frac{1}{3}$'inde kaç pul var?
 :::

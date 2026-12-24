@@ -1,5 +1,5 @@
 ---
-title: Bire geçmek
+title: 1'i geçmek
 source: content/S5-fractions/05-same-denominator/04-past-one.md
 source_hash: "d96a30b1"
 translator: agent:tr-claude-sonnet-5-5-2026-12

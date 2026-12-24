@@ -13,7 +13,7 @@ reviewed_by: ""
 Bir kare çizin, bu bütündür. Onu yukarıdan aşağıya bir çizgiyle 2 eşit sütuna kesin. Sol sütunu boyayın: bu $\frac{1}{2}$'dir. Şimdi aynı kareyi yatay çizgilerle 3 eşit satıra kesin. Kesikler $2 \times 3 = 6$ eşit hücre oluşturur, bu yüzden her hücre karenin $\frac{1}{6}$'idir. @fig:common-area-halves-thirds içindeki resme bakın.
 
 ::: figure fig:common-area-halves-thirds {fig=s5-common-area-halves-thirds width=0.95}
-(a) Yarım, sol sütundur: 6 hücrenin 3'ü. (b) Üçte bir, üst satırdır: 6 hücrenin 2'si. (c) Birlikte: 3 altıda bir ile 2 altıda bir, 5 altıda bir eder.
+(a) Yarım, sol sütundur: 6 hücrenin 3'ü. (b) Üçte bir, üst satırdır: 6 hücrenin 2'si. (c) Birlikte: 3 tane altıda bir ile 2 tane altıda bir, 5 tane altıda bir eder.
 :::
 
 Boyalı yarım 3 hücreyi kaplar, bu yüzden $\frac{1}{2} = \frac{3}{6}$. Üst satır karenin üçte biridir ve 2 hücreyi kaplar, bu yüzden $\frac{1}{3} = \frac{2}{6}$. Artık iki kesir de altıda birlerle yazıldı ve sayabiliriz:
@@ -31,7 +31,7 @@ $\frac{2}{3} + \frac{1}{4}$ toplamını bulun. Bir kareyi 3 sütuna ve 4 satıra
 :::
 
 ::: figure fig:common-area-proof {fig=s5-common-area-proof width=0.95}
-(a) 3 sütun ve 4 satıra bölünmüş bir kare, 2 sütun boyalı: $\frac{2}{3} = \frac{8}{12}$. (b) Aynı kare, 1 satır taralı: $\frac{1}{4} = \frac{3}{12}$. (c) Birlikte: 8 on ikide bir ile 3 on ikide bir, 11 on ikide bir eder.
+(a) 3 sütun ve 4 satıra bölünmüş bir kare, 2 sütun boyalı: $\frac{2}{3} = \frac{8}{12}$. (b) Aynı kare, 1 satır taralı: $\frac{1}{4} = \frac{3}{12}$. (c) Birlikte: 8 tane on ikide bir ile 3 tane on ikide bir, 11 tane on ikide bir eder.
 :::
 
 ::: proposition prop:common-add-unlike (Paydaların çarpımıyla toplayın)

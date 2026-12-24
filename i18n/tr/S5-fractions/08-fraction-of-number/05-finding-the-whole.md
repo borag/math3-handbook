@@ -47,7 +47,7 @@ Burada 25, boyalı birimlerin altında değildir. Geriye kalan birimlerin altın
 Hikâyeyi dikkatle okuyun. “12'nin $\frac{2}{3}$ kadarı” ifadesinde 12 bütündür. “Bir sayının $\frac{2}{3}$ kadarı 12'dir” ifadesinde 12 bir parçadır. Şeridi çizin ve sayıyı doğru yere yazın: bütün şeridin üstüne ya da boyalı birimlerin altına.
 :::
 
-## Oyun: Sayımın kesri
+## Oyun: Sayının kesir kadarı
 
 İki oyuncu için bir oyun. $\frac{1}{2}$, $\frac{2}{3}$, $\frac{3}{4}$, $\frac{1}{5}$, $\frac{3}{5}$ ve $\frac{5}{6}$ yazılı 6 kesir kartı yapın. 12, 18, 20, 24, 30, 36, 40, 45, 48 ve 60 yazılı 10 sayı kartı yapın. @fig:of-game-cards kartlardan bazılarını gösteriyor.
 

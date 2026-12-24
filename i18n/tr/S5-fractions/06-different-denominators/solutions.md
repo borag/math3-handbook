@@ -33,7 +33,7 @@ reviewed_by: ""
 ::: answer chk:subtract-unlike
 1. $\frac{8}{12} - \frac{3}{12} = \frac{5}{12}$.
 2. $\frac{7}{10} - \frac{5}{10} = \frac{2}{10}$, bu da $\frac{1}{5}$'dir.
-3. Tahtada 9 on ikide bir boyalıdır, yani 3 on ikide bir boştur. $\frac{1}{4}$ (3 on ikide bir), $\frac{1}{6}$ (2 on ikide bir) ve $\frac{1}{12}$ kullanabilir.
+3. Tahtada 9 tane on ikide bir boyalıdır, yani 3 tane on ikide bir boştur. $\frac{1}{4}$ (3 tane on ikide bir), $\frac{1}{6}$ (2 tane on ikide bir) ve $\frac{1}{12}$ kullanabilir.
 :::
 
 ::: solution exr:common-practice-grids
@@ -85,11 +85,11 @@ On beşte birler cinsinden $\frac{2}{3} = \frac{10}{15}$ ve $\frac{3}{5} = \frac
 :::
 
 ::: solution exr:common-three-parts
-Altıda birler cinsinden: $\frac{3}{6} + \frac{2}{6} + \frac{1}{6} = \frac{6}{6} = 1$. 6 altıda birlik bir şeritte önce 3, sonra 2, sonra 1 parça: şeridin tamamı.
+Altıda birler cinsinden: $\frac{3}{6} + \frac{2}{6} + \frac{1}{6} = \frac{6}{6} = 1$. 6 tane altıda birlik bir şeritte önce 3, sonra 2, sonra 1 parça: şeridin tamamı.
 :::
 
 ::: solution exr:common-who-is-right
-İkisi de haklı. Her otuzda biri 2 eşit parçaya bölün: 8 otuzda bir, 16 altmışta bir olur. En küçük ortak payda 30'dur, çünkü 30, 10'un katı olan ilk sayıdır ve aynı zamanda 6'nın da katıdır. Bu yüzden Kim'in sayıları daha küçüktür.
+İkisi de haklı. Her otuzda biri 2 eşit parçaya bölün: 8 tane otuzda bir, 16 tane altmışta bir olur. En küçük ortak payda 30'dur, çünkü 30, 10'un katı olan ilk sayıdır ve aynı zamanda 6'nın da katıdır. Bu yüzden Kim'in sayıları daha küçüktür.
 :::
 
 ::: solution exr:common-missing-top
@@ -105,7 +105,7 @@ $\frac{3}{4} = \frac{1}{2} + \frac{1}{4}$, çünkü $\frac{2}{4} + \frac{1}{4} =
 :::
 
 ::: hint exr:common-game-pairs
-Tahtanın yarısı 6 on ikide birdir. Her kartı on ikide birler olarak yazın: 6, 4, 3, 2 ve 1.
+Tahtanın yarısı 6 tane on ikide birdir. Her kartı on ikide birler olarak yazın: 6, 4, 3, 2 ve 1.
 :::
 
 ::: solution exr:common-game-pairs

@@ -20,4 +20,4 @@ Bölüm 3'te, doğru üzerindeki tek bir noktanın birçok kesir adı olabilece�
 
 ## Çocukla birlikte okuyan yetişkin için
 
-Birçok çocuk bir kesri yalnızca bir pizzanın parçası olarak görür. Sayı doğrusu, kesrin bir sayı olduğunu ve doğal sayıların arasında bir yeri bulunduğunu gösterir. Kesri doğru üzerinde bir nokta olarak ele alan, yetişkinler için açık bir anlatım [@wu2011] kaynağında Kısım 2'dedir. İlk kesir derslerinden itibaren sayı doğrusunu isteyen bir öğretmen kılavuzu [@siegler2010] kaynağıdır. Cetvel, şerit ve çamaşır ipiyle yapılacak derslere ilişkin fikirler [@vandewalle2019] kaynağında Bölüm 15'tedir.
+Birçok çocuk bir kesri yalnızca bir pizzanın parçası olarak görür. Sayı doğrusu, kesrin bir sayı olduğunu ve doğal sayıların arasında bir yeri bulunduğunu gösterir. Kesri doğru üzerinde bir nokta olarak ele alan, yetişkinler için açık bir anlatım [@wu2011] kaynağında Kısım 2'dedir. İlk kesir derslerinden itibaren sayı doğrusunu isteyen bir öğretmen kılavuzu da vardır [@siegler2010]. Cetvel, şerit ve çamaşır ipiyle yapılacak derslere ilişkin fikirler [@vandewalle2019] kaynağında Bölüm 15'tedir.

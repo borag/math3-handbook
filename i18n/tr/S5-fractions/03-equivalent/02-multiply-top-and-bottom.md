@@ -20,7 +20,7 @@ Boyalı kısım değişmez. Onu yalnızca daha küçük parçalara kestik. Her d
 Böylece $\frac{3}{4} = \frac{6}{8}$ olur. Aynı şekilde her dörtte bir 3 parçaya kesildiğinde $\frac{3 \times 3}{4 \times 3} = \frac{9}{12}$ elde ederiz.
 
 ::: proposition prop:equiv-multiply (Payı ve paydayı aynı sayıyla çarpın)
-Bir kesrin payını ve paydasını 0 olmayan aynı doğal sayıyla çarparsanız denk bir kesir elde edersiniz. Örneğin $\frac{2}{3} = \frac{2 \times 4}{3 \times 4} = \frac{8}{12}$.
+Bir kesrin payını ve paydasını 0 olmayan aynı doğal sayıyla çarparsanız denk bir kesir elde edersiniz. Buna kesri “genişletmek” denir. Örneğin $\frac{2}{3} = \frac{2 \times 4}{3 \times 4} = \frac{8}{12}$.
 :::
 
 ::: proof (Neden işe yarar)

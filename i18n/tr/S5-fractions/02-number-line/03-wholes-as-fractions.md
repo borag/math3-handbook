@@ -1,5 +1,5 @@
 ---
-title: Tam sayılar kesir olarak
+title: Doğal sayıları kesir olarak yazma
 source: content/S5-fractions/02-number-line/03-wholes-as-fractions.md
 source_hash: "f4027f96"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -23,7 +23,7 @@ Her doğal sayı bir kesirdir. $\frac{1}{n}$ uzunluğundaki adımlarla 1 sayıs�
 :::
 
 ::: example ex:line-how-many-halves (Kaç yarım?)
-Kaç yarım 4 eder? Doğrunun her birimi, yarım uzunluğunda 2 adımdır. 0'dan 4'e gitmek için 4 birimi geçeriz. Bu $4 \times 2 = 8$ adım eder. Yani 4 sayısı $\frac{8}{2}$'dir. Elmalarla kontrol edin: yarıya bölünmüş 4 elma 8 yarım verir.
+4'te kaç tane yarım vardır? Doğrunun her birimi, yarım uzunluğunda 2 adımdır. 0'dan 4'e gitmek için 4 birimi geçeriz. Bu $4 \times 2 = 8$ adım eder. Yani 4 sayısı $\frac{8}{2}$'dir. Elmalarla kontrol edin: yarıya bölünmüş 4 elma 8 yarım verir.
 :::
 
 ::: example ex:line-what-number (Hangi doğal sayı?)

@@ -12,7 +12,7 @@ reviewed_by: ""
 Her şerit, dörtte birlere bölünmüş bir bütündür. Üstte: bir bütünden küçük olan $\frac{3}{4}$. Ortada: bir bütün olan $\frac{4}{4}$. Altta: $\frac{7}{4}$ boyanmış iki şerit, bir bütünden fazla. Kesik çizgi bir bütünü gösterir.
 :::
 
-Üstteki şeritte 3 dörtte bir boyalı. Bu, şeridin tamamından azdır. Ortadaki şeritte 4 dörtte birin hepsi boyalı, yani $\frac{4}{4}$ bir bütündür. Alttaki sırada bir şerit yetmez. 7 dörtte bir için ikinci bir şerit gerekir. Demek ki $\frac{7}{4}$ bir bütünden fazladır.
+Üstteki şeritte 3 tane dörtte bir boyalı. Bu, şeridin tamamından azdır. Ortadaki şeritte 4 tane dörtte birin hepsi boyalı, yani $\frac{4}{4}$ bir bütündür. Alttaki sırada bir şerit yetmez. 7 tane dörtte bir için ikinci bir şerit gerekir. Demek ki $\frac{7}{4}$ bir bütünden fazladır.
 
 ## Basit ve bileşik kesirler
 
@@ -20,11 +20,11 @@ Payı paydasından küçük olan kesre **basit kesir** denir. Basit kesir bir b�
 
 Payı paydasına eşit ya da ondan büyük olan kesre **bileşik kesir** denir. Bileşik kesir bir bütün ya da ondan fazladır. Örneğin $\frac{4}{4}$, $\frac{7}{4}$ ve $\frac{5}{2}$ bileşik kesirlerdir.
 
-İngilizcede bu kesirlere “improper” (uygunsuz) denir. Bu ad, kesrin yanlış olduğu anlamına gelmez. $\frac{7}{4}$ gayet güzel bir sayıdır. Kim ile arkadaşlarının yediği pizza miktarıdır.
+$\frac{7}{4}$ gayet güzel bir sayıdır. Kim ile arkadaşlarının yediği pizza miktarıdır.
 
 ## Bir doğal sayı ve bir kesir
 
-@fig:mixed-proper-improper içindeki alt sıraya yeniden bakın. İlk şerit dolu: bu 1 bütündür. İkinci şeritte 3 dörtte bir boyalı. Yani $\frac{7}{4}$, 1 bütün ve 3 dörtte bir daha demektir. Bunu şöyle yazarız:
+@fig:mixed-proper-improper içindeki alt sıraya yeniden bakın. İlk şerit dolu: bu 1 bütündür. İkinci şeritte 3 tane dörtte bir boyalı. Yani $\frac{7}{4}$, 1 bütün ve 3 tane dörtte bir daha demektir. Bunu şöyle yazarız:
 
 $$\frac{7}{4} = 1\frac{3}{4}$$
 
@@ -35,11 +35,11 @@ Eren'in çikolatalarının her biri 3 eşit parçadan oluşuyor. 5 parça yiyor.
 :::
 
 ::: example ex:mixed-hours (Yarım saatler)
-Bir film 5 yarım saat sürüyor. Bu $\frac{5}{2}$ saattir. İki yarım saat bir saat eder, yani 4 yarım saat 2 saat eder ve 1 yarım saat artar. Film $2\frac{1}{2}$ saat sürer.
+Bir film 5 tane yarım saat kadar sürüyor. Bu $\frac{5}{2}$ saattir. İki yarım saat bir saat eder, yani 4 yarım saat 2 saat eder ve 1 yarım saat artar. Film $2\frac{1}{2}$ saat sürer.
 :::
 
 ::: pitfall pit:mixed-not-times (“Tam” bir artıdır)
-$1\frac{3}{4}$ tam sayılı kesri $1 + \frac{3}{4}$ demektir. $1 \times \frac{3}{4}$ demek değildir ve 13 de değildir. Okurken “tam” demeyi unutmayın: bir tam dörtte üç.
+$1\frac{3}{4}$ tam sayılı kesri $1 + \frac{3}{4}$ demektir. $1 \times \frac{3}{4}$ demek değildir, “on üç” diye de okunmaz. Okurken “tam” demeyi unutmayın: bir tam dörtte üç.
 :::
 
 ::: check chk:beyond-one-whole

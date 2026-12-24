@@ -12,7 +12,7 @@ Bazı hikâyelerde bir miktar değişir. Biri bir kısmını harcar, verir ya da
 
 Kim'in 48 pulu vardı. Bunların $\frac{1}{3}$'ini Eren'e verdi. Sonra kalanın $\frac{1}{4}$'ini Canan'a verdi. Kim'in şimdi kaç pulu var?
 
-Önce 48 pul için 3 birimlik bir şerit çizin ve Eren için 1 birimi boyayın. Kalan 2 birimdir. Şimdi kalanı 4 eşit parçaya bölmemiz gerekir. İki birim 4 parçaya iyi bölünmez, bu yüzden şeridin her birimini 2'ye böleriz. Şeritte artık 6 küçük birim var ve kalan bunların 4'üdür. @fig:fst-before-after içindeki resme bakın.
+Önce 48 pul için 3 birimlik bir şerit çizin ve Eren için 1 birimi boyayın. Kalan 2 birimdir. Şimdi kalanı 4 eşit parçaya bölmemiz gerekir. 2 birimi olduğu gibi 4 eşit parçaya ayıramayız, bu yüzden şeridin her birimini 2'ye böleriz. Şeritte artık 6 küçük birim var ve kalan bunların 4'üdür. @fig:fst-before-after içindeki resme bakın.
 
 ::: figure fig:fst-before-after {fig=s5-story-before-after width=0.9}
 Üstte: Kim'in 3 birimdeki 48 pulu ve Eren için 1 birim. Altta: aynı şerit 6 birimde. Canan kalanın 4 biriminden 1'ini alır ve 3 birim kalır.
@@ -49,9 +49,9 @@ Eren'in 5 birimlik kitabı: pazartesi 2 birim (boyalı), salı 1 birim (taralı)
 İki birim 40 sayfa eder, bu yüzden 1 birim 20 sayfa eder. Kitapta $5 \times 20 = 100$ sayfa var. Kontrol edin: pazartesi günü Eren 40 sayfa okudu ve 60 sayfa kaldı. Salı günü 60'ın $\frac{1}{3}$'ini, yani 20 sayfa okudu. Sonra $60 - 20 = 40$ sayfa kaldı. Kitapta 100 sayfa var.
 
 ::: example ex:fst-water (Bir su deposu)
-Bir depo suyla doluydu. Birinci gün suyun $\frac{1}{2}$'i kullanıldı. İkinci gün kalanın $\frac{1}{2}$'i kullanıldı. Sonra 15 l kaldı. Dolu depo kaç litre su alır?
+Bir depo suyla doluydu. Birinci gün suyun $\frac{1}{2}$'i kullanıldı. İkinci gün kalanın $\frac{1}{2}$'i kullanıldı. Sonra 15 L kaldı. Dolu depo kaç litre su alır?
 
-2 birimlik bir şerit çizin ve birinci gün 1 birimi kullanın. Her birimi 2'ye bölün, böylece şeritte 4 küçük birim olur. İkinci gün kalanın 2 küçük biriminden 1'i kullanıldı. Bir küçük birim kalır ve bu 15 l'dir. Dolu depo $4 \times 15 = 60$ l alır. Kontrol edin: 60, sonra 30, sonra 15.
+2 birimlik bir şerit çizin ve birinci gün 1 birimi kullanın. Her birimi 2'ye bölün, böylece şeritte 4 küçük birim olur. İkinci gün kalanın 2 küçük biriminden 1'i kullanıldı. Bir küçük birim kalır ve bu 15 L'dir. Dolu depo $4 \times 15 = 60$ L alır. Kontrol edin: 60, sonra 30, sonra 15.
 :::
 
 ::: check chk:fst-before-after

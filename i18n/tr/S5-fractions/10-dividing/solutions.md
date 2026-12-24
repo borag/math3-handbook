@@ -14,7 +14,7 @@ reviewed_by: ""
 
 ::: answer chk:fdiv-same-denominator
 1. $9 \div 3 = 3$.
-2. $\frac{5}{2} = 2\frac{1}{2}$. Şeritte 2 altıda birlik 2 grup ve bir grubun yarısı olan 1 tane altıda bir daha var.
+2. $\frac{5}{2} = 2\frac{1}{2}$. Şeritte 2 tane altıda birlik 2 grup ve bir grubun yarısı olan 1 tane altıda bir daha var.
 3. $\frac{1}{2} = \frac{3}{6}$ ve $\frac{1}{3} = \frac{2}{6}$ olduğundan cevap $3 \div 2 = \frac{3}{2} = 1\frac{1}{2}$'dir.
 :::
 
@@ -27,13 +27,13 @@ reviewed_by: ""
 ::: answer chk:fdiv-invert
 1. $3 \times \frac{5}{3} = \frac{15}{3} = 5$.
 2. $\frac{5}{6} \times \frac{3}{1} = \frac{15}{6} = \frac{5}{2} = 2\frac{1}{2}$.
-3. Örneğin: “Eren'in 2 l suyu var. $\frac{1}{4}$ l'lik bardakları dolduruyor. Kaç bardak doldurur?” Cevap $2 \times 4 = 8$ bardaktır.
+3. Örneğin: “Eren'in 2 L suyu var. $\frac{1}{4}$ L'lik bardakları dolduruyor. Kaç bardak doldurur?” Cevap $2 \times 4 = 8$ bardaktır.
 :::
 
 ::: answer chk:fdiv-by-whole
 1. $\frac{2}{5}$.
 2. $\frac{1}{6}$. Bir kareyi 2 sütuna bölün ve 1 sütunu boyayın. Sonra kareyi 3 satıra bölün. Boyalı sütunun bir satırı, 6 hücrenin 1 hücresidir.
-3. $\frac{3}{4} \div 6 = \frac{3}{4} \times \frac{1}{6} = \frac{3}{24} = \frac{1}{8}$ l her bardağa düşer.
+3. $\frac{3}{4} \div 6 = \frac{3}{4} \times \frac{1}{6} = \frac{3}{24} = \frac{1}{8}$ L her bardağa düşer.
 :::
 
 ::: solution exr:fdiv-lines

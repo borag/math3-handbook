@@ -43,7 +43,7 @@ Aynı büyüklükte iki kare. Her biri 28 eşit küçük dikdörtgene kesilmişt
 21, 20'den büyüktür. Yani $\frac{3}{4} > \frac{5}{7}$. A sürahisinde daha çok meyve suyu var. Fark bir küçük dikdörtgendir, yani bir sürahinin $\frac{1}{28}$ kadarıdır. Göz bunu bu yüzden göremedi. Kim'in “büyük sayılar, büyük kesir” fikri yanlış cevap verdi.
 
 ::: proposition prop:cmp-common-denominator (Her ikili karşılaştırılabilir)
-İki kesri karşılaştırmak için onlara bir ortak payda verin. İki paydanın çarpımı her zaman bir ortak paydadır. O zaman payı daha büyük olan kesir daha büyük kesirdir.
+İki kesri karşılaştırmak için paydalarını eşitleyin. İki paydanın çarpımı her zaman bir ortak paydadır. O zaman payı daha büyük olan kesir daha büyük kesirdir.
 :::
 
 ::: proof (Neden işe yarar)
@@ -67,7 +67,7 @@ Paydayı değiştirdiğinizde payı da aynı biçimde değiştirin. Her parça 3
 :::
 
 ::: check chk:cmp-common-denominator
-1. $\frac{1}{3}$ ile $\frac{2}{5}$ kesirlerine 15 ortak paydasını verin. Hangi kesir daha büyüktür?
+1. $\frac{1}{3}$ ile $\frac{2}{5}$ kesirlerini paydaları 15 olacak biçimde genişletin. Hangi kesir daha büyüktür?
 2. $\frac{3}{8}$ ile $\frac{5}{12}$ kesirlerinin en küçük ortak paydasını bulun.
 3. $\frac{4}{9}$ ile $\frac{1}{3}$ kesirlerinden hangisi daha büyüktür?
 :::

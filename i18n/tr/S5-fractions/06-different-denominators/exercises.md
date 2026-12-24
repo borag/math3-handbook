@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:common-rename-add {level=1}
-Bir kesri yeniden adlandırın, sonra toplayın. (a) $\frac{1}{2} + \frac{1}{6}$ (b) $\frac{1}{4} + \frac{3}{8}$ (c) $\frac{2}{5} + \frac{3}{10}$
+Kesirlerden birini genişletin, sonra toplayın. (a) $\frac{1}{2} + \frac{1}{6}$ (b) $\frac{1}{4} + \frac{3}{8}$ (c) $\frac{2}{5} + \frac{3}{10}$
 :::
 
 ::: exercise exr:common-product-add {level=1}

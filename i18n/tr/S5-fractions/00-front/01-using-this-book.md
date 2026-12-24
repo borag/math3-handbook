@@ -18,7 +18,7 @@ Kitabı bitirdiğinizde herhangi iki kesri karşılaştırabilir, toplayabilir, 
 
 ## Üç resim
 
-Bu kitabın fikirlerini üç resim taşır. @fig:front-three-pictures aynı kesri, dörtte üçü, her birinde gösteriyor.
+Bu kitabın temelinde üç resim vardır. @fig:front-three-pictures aynı kesri, dörtte üçü, her birinde gösteriyor.
 
 ::: figure fig:front-three-pictures {fig=s5-front-three-pictures width=1}
 Üç resimde dörtte üç. (a) 4 eşit parçaya bölünmüş ve 3 parçası boyanmış bir kare. (b) 0'dan 1'e uzanan ve 4 eşit adıma bölünmüş bir sayı doğrusu; nokta 0'dan 3 adım uzaktadır. (c) 4 eşit birime bölünmüş ve 3 birimi boyanmış bir şerit.
@@ -39,10 +39,10 @@ Canan, Eren ve Kim üç arkadaştır. Onlarla hemen her bölümde karşılaşır
 Gerçek nesneleri katlayınca, kesince ve ölçünce kesirleri anlamak daha kolay olur. @fig:front-things işe yarayan kâğıt şeritleri gösteriyor.
 
 ::: figure fig:front-things {fig=s5-front-things width=1}
-Aynı uzunlukta dört kâğıt şerit. Birincisi bir bütündür. Diğerleri yarımlara, dörtte birlere ve üçte birlere katlanmıştır. Her katlama çizgisi eşit parçalar arasındaki bir kesiktir.
+Aynı uzunlukta dört kâğıt şerit. Birincisi bir bütündür. Diğerleri yarımlara, dörtte birlere ve üçte birlere katlanmıştır. Her kat izi, iki eşit parçanın sınırını gösterir.
 :::
 
-- Hepsi aynı uzunlukta kâğıt şeritler. 24 cm'lik bir şerit iyidir, çünkü 24 cm, 2, 3, 4, 6, 8 ya da 12 eşit parçaya bölünür ve bir santimetrenin hiçbir parçası artmaz.
+- Hepsi aynı uzunlukta kâğıt şeritler. 24 cm'lik bir şerit uygundur, çünkü 2, 3, 4, 6, 8 ya da 12 eşit parçaya bölündüğünde her parça tam santimetre olur.
 - Birkaç kareli kâğıt, bir kurşun kalem ve silgi.
 - Parçaları boyamak için renkli kalemler.
 - Santimetre ve milimetre bölmeli bir cetvel.

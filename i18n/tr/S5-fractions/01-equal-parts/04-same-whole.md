@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim ile Eren öğle yemeğinde pizza yiyor. Kim'in pizzası küçük. Eren'in pizzası büyük. İkisi de kendi pizzasının yarısını yiyor. Kim, “Aynı miktarı yedik, çünkü ikimiz de $\frac{1}{2}$ yedik” diyor. Kim haklı mı? @fig:parts-two-pizzas içindeki resme bakın.
+Kim ile Eren öğle yemeğinde pizza yiyor. Kim'in pizzası küçük. Eren'in pizzası büyük. İkisi de kendi pizzasının yarısını yiyor. Kim, “Aynı miktarı yedik, çünkü ikimiz de $\frac{1}{2}$ yedik” diyor. Kim'in söylediği doğru mu? @fig:parts-two-pizzas içindeki resme bakın.
 
 ::: figure fig:parts-two-pizzas {fig=s5-parts-two-pizzas width=0.9}
 Aynı ölçekte çizilmiş iki pizza. (a) Kim'in küçük pizzası. (b) Eren'in büyük pizzası. Her pizzanın yarısı boyalıdır.
 :::
 
-Kim haklı değil. Eren'in yarısı Kim'in yarısından çok daha büyük. İkisi de yarımdır ama farklı bütünlerin yarımlarıdır.
+Kim'in söylediği doğru değil. Eren'in yarısı Kim'in yarısından çok daha büyük. İkisi de yarımdır ama farklı bütünlerin yarımlarıdır.
 
 Bir kesir, bir bütünün ne kadarının sizde olduğunu söyler. Bütünün ne kadar büyük olduğunu söylemez. Bu yüzden her zaman şunu sormalıyız: “Neyin kesri?”
 
@@ -39,7 +39,7 @@ Aynı büyüklükte dört kare, her birinin yarısı boyalı. (a) Sol yarı. (b)
 Yani dört boyalı kısmın biçimi farklıdır ama her biri aynı karenin yarısıdır. Hepsinin büyüklüğü aynıdır. Yarım, ne kadar olduğuyla ilgilidir, biçimle ilgili değildir.
 
 ::: example ex:parts-triangle-rectangle (Bir üçgen ve bir dikdörtgen)
-Eren, “(c) resmindeki üçgen yarım değil, çünkü (a) resmindeki yarım gibi bir dikdörtgen değil” diyor. Canan üçgeni iki küçük üçgene kesiyor ve onları yerlerini değiştiriyor. Üçgenler (a) resmindeki dikdörtgeni tam olarak kaplıyor. Yani üçgen ile dikdörtgenin büyüklüğü aynıdır. İkisi de karenin yarısıdır.
+Eren, “(c) resmindeki üçgen yarım değil, çünkü (a) resmindeki yarım gibi bir dikdörtgen değil” diyor. Canan üçgeni iki küçük üçgene kesiyor ve onların yerlerini değiştiriyor. Üçgenler (a) resmindeki dikdörtgeni tam olarak kaplıyor. Yani üçgen ile dikdörtgenin büyüklüğü aynıdır. İkisi de karenin yarısıdır.
 :::
 
 ::: check chk:same-whole

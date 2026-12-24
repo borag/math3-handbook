@@ -44,4 +44,4 @@ Bunlar, kitabın sonundaki değerlendirmenin (@sec:s5-milestone-check) cevaplar�
 12. (a) $\frac{8}{5}$ (b) 2 bütün, $2 \times 3 = 6$ tane üçte birdir. 2 tane üçte birlik gruplar $6 \div 2 = 3$ grup yapar. 3 ile çarpıp 2'ye bölmek, $\frac{3}{2}$ ile çarpmaktır. Bölüm 10'a bakın.
 13. Üç birim 24 kızdır, bu yüzden 1 birim 8'dir. Kulüpte $5 \times 8 = 40$ çocuk vardır. Bölüm 11'e bakın.
 14. Eren 15 boncuk alır ve 45 boncuk kalır. Canan, 45'in $\frac{1}{3}$'ini, yani 15'i alır. Kim'in şimdi 30 boncuğu var. Bölüm 11'e bakın.
-15. Örneğin: “Canan'ın 2 l sütü var. $\frac{1}{3}$ l'lik bardakları dolduruyor. Kaç bardak dolduruyor?” Cevap 6'dır. Bu sayı 2'den büyüktür, çünkü $\frac{1}{3}$, 1'den küçüktür, bu yüzden her litreye birden fazla bardak sığar. Bölüm 10'a bakın.
+15. Örneğin: “Canan'ın 2 L sütü var. $\frac{1}{3}$ L'lik bardakları dolduruyor. Kaç bardak dolduruyor?” Cevap 6'dır. Bu sayı 2'den büyüktür, çünkü $\frac{1}{3}$, 1'den küçüktür, bu yüzden her litreye birden fazla bardak sığar. Bölüm 10'a bakın.

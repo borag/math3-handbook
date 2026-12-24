@@ -38,7 +38,7 @@ Bir sayının $\frac{a}{b}$ kadarını bulmak için sayıyı $b$'ye bölün ve s
 :::
 
 ::: proof (Neden işe yarar)
-Birinci yol: $\frac{a}{b}$, büyüklüğü $\frac{1}{b}$ olan $a$ parçadır. Sayının bir parçası, önceki kısımdaki gibi, sayının $b$'ye bölünmesidir. Bu yüzden $a$ parça, bunun $a$ katıdır. İkinci yol, @fig:of-two-ways (b) içinde: sayı için $a$ tane şerit çizin ve uç uca koyun. Uzun şeridi $b$ eşit parçaya bölün. Her kısa şerit, kendisinin $b$'de birini her parçaya verir. Böylece her parça, büyüklüğü “sayının $b$'ye bölümü” olan $a$ küçük parça taşır. Bu, birinci yoldaki miktarla aynıdır.
+Birinci yol: $\frac{a}{b}$, büyüklüğü $\frac{1}{b}$ olan $a$ parçadır. Sayının bir parçası, önceki kısımdaki gibi, sayının $b$'ye bölünmesidir. Bu yüzden $a$ parça, bunun $a$ katıdır. İkinci yol, @fig:of-two-ways (b) içinde: sayı için $a$ tane şerit çizin ve uç uca koyun. Uzun şeridi $b$ eşit parçaya bölün. Uzun şeridin her parçasına, kısa şeritlerin her birinin $b$'de biri düşer. Böylece her parça, büyüklüğü “sayının $b$'ye bölümü” olan $a$ küçük parça taşır. Bu, birinci yoldaki miktarla aynıdır.
 :::
 
 Hangi yol daha iyidir? Birinci yol sayıları küçük tutar. Payda sayıyı bölüyorsa onu kullanın. 12'nin $\frac{2}{3}$ kadarında 3, 12'yi böler, bu yüzden önce bölün.

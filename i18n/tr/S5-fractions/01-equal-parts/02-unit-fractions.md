@@ -12,7 +12,7 @@ Bir kâğıt şerit alın. İki ucu birleşecek biçimde bir kez katlayın. Aç�
 Uzunlukları aynı olan üç şerit. Bir katlama 2 eşit parça yapar. İki katlama 4 eşit parça yapar. Katlanmış her şeridin bir parçası boyalıdır.
 :::
 
-İkinci şeridin boyalı parçası bir yarımdır. Bunu $\frac{1}{2}$ diye yazarız. Üçüncü şeridin boyalı parçası dörtte birdir. Bunu $\frac{1}{4}$ diye yazarız. Bazı kişiler dörtte bire “çeyrek” der. Bu iki ad aynı şeyi anlatır.
+İkinci şeridin boyalı parçası bir yarımdır. Bunu $\frac{1}{2}$ diye yazarız. Üçüncü şeridin boyalı parçası dörtte birdir. Bunu $\frac{1}{4}$ diye yazarız. Dörtte bire “çeyrek” de denir. Bu iki ad aynı şeyi anlatır.
 
 ## Bir eşit parçanın adı
 
@@ -26,10 +26,10 @@ Bir bütün eşit parçalara bölündüğünde, parçalardan birinin bir adı va
 - 8 eşit parçadan biri sekizde birdir, $\frac{1}{8}$.
 - 10 eşit parçadan biri onda birdir, $\frac{1}{10}$.
 
-Sayıyı nasıl yazdığımıza bakın. Kısa bir çizgi var. Çizginin altına bütünün kaç eşit parçadan oluştuğunu yazarız. Çizginin üstüne bir parça için 1 yazarız. Çizginin üstünde 1 olan böyle bir sayıya **birim kesir** denir. “Birim” sözcüğü “bir” demektir.
+Sayıyı nasıl yazdığımıza bakın. Kısa bir çizgi var. Buna “kesir çizgisi” denir. Çizginin altına bütünün kaç eşit parçadan oluştuğunu yazarız. Çizginin üstüne bir parça için 1 yazarız. Çizginin üstünde 1 olan böyle bir sayıya **birim kesir** denir. Birim kesir, eşit parçalardan yalnızca birini gösterir.
 
 ::: example ex:parts-name-unit (Parçanın adını söyleyin)
-Bir çikolatanın 12 eşit karesi var. Eren bir kare yiyor. Çikolatanın hangi parçasını yiyor? Çikolatanın 12 eşit parçası var. Eren bunlardan birini yiyor. Yani çikolatanın on ikide birini yiyor, $\frac{1}{12}$.
+Bir çikolatanın 12 eşit karesi var. Eren bir kare yiyor. Çikolatanın kaçta kaçını yiyor? Çikolatanın 12 eşit parçası var. Eren bunlardan birini yiyor. Yani çikolatanın on ikide birini yiyor, $\frac{1}{12}$.
 :::
 
 ::: example ex:parts-third-of-strip (Bir şeridin üçte biri)
@@ -73,7 +73,7 @@ Canan, bir kekin $\frac{1}{3}$'ini ya da aynı kekin $\frac{1}{5}$'ini alabilir.
 :::
 
 ::: check chk:unit-fractions
-1. Bir pizza 6 eşit dilime kesiliyor. Bir dilim pizzanın hangi parçasıdır? Rakamlarla yazın.
+1. Bir pizza 6 eşit dilime kesiliyor. Bir dilim, pizzanın kaçta kaçıdır? Rakamlarla yazın.
 2. Aynı şeridin $\frac{1}{4}$'i mü yoksa $\frac{1}{10}$'i mu daha küçüktür?
 3. 24 cm uzunluğundaki bir şerit 4 eşit parçaya kesiliyor. Şeridin $\frac{1}{4}$'i kaç cm uzunluğundadır?
 :::

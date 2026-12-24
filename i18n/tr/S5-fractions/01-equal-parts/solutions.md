@@ -93,7 +93,7 @@ Canan haklıdır. İki parça ancak aynı büyüklükte olduklarında yarımdır
 :::
 
 ::: solution exr:parts-kim-ben-pizza
-Kim'in pizzası Eren'in pizzasından çok daha büyükse Kim haklı olabilir. Dörtte biri boyalı büyük bir pizza ve yarısı boyalı küçük bir pizza çizin. Büyük pizzanın dörtte biri, küçük pizzanın yarısından daha büyük olabilir. Kesirler, miktarları ancak bütünler aynı olduğunda karşılaştırır (@pit:different-wholes).
+Kim'in pizzası Eren'in pizzasından çok daha büyükse Kim'in söylediği doğru olabilir. Dörtte biri boyalı büyük bir pizza ve yarısı boyalı küçük bir pizza çizin. Büyük pizzanın dörtte biri, küçük pizzanın yarısından daha büyük olabilir. Kesirler, miktarları ancak bütünler aynı olduğunda karşılaştırır (@pit:different-wholes).
 :::
 
 ::: solution exr:parts-draw-quarter

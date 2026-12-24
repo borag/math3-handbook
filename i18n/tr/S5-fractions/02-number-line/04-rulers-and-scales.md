@@ -10,18 +10,18 @@ Sayı doğrularını her gün görürsünüz. Bir cetvel bir sayı doğrusudur. 
 
 ## Bir cetvel
 
-@fig:line-ruler içindeki cetvele bakın. Sayılar santimetredir. Her santimetre 10 eşit küçük adıma bölünmüştür. Her küçük adım bir milimetredir. Yani bir milimetre, bir santimetrenin $\frac{1}{10}$'idir.
+@fig:line-ruler içindeki cetvele bakın. Sayılar santimetredir. Her santimetre 10 eşit küçük aralığa bölünmüştür. Her küçük aralık bir milimetredir. Yani bir milimetre, bir santimetrenin $\frac{1}{10}$'idir.
 
 ::: figure fig:line-ruler {fig=s5-line-ruler width=0.95}
 0'dan 3 cm'ye bir cetvel. Her santimetrede 10 milimetre var. Bir ok 7 mm'yi gösteriyor, bu da $\frac{7}{10}$ cm eder. Öbür ok 2 cm 5 mm'yi gösteriyor.
 :::
 
-İlk ok, 0'dan 7 küçük adım sonrasını gösterir. Yani $\frac{7}{10}$ cm'yi gösterir, bu da 7 mm eder.
+İlk ok, 0'dan 7 küçük aralık sonrasını gösterir. Yani $\frac{7}{10}$ cm'yi gösterir, bu da 7 mm eder.
 
-Her santimetrenin orta çizgisi biraz daha uzundur. Santimetrenin başından 5 mm uzaktadır. 10 küçük adımın beşi santimetrenin yarısıdır. Yani 5 mm, $\frac{5}{10}$ cm'dir ve aynı zamanda $\frac{1}{2}$ cm'dir. İkinci ok 2 cm'yi ve üstüne yarım santimetreyi gösterir.
+Her santimetrenin orta çizgisi biraz daha uzundur. Santimetrenin başından 5 mm uzaktadır. 10 küçük aralığın beşi santimetrenin yarısıdır. Yani 5 mm, $\frac{5}{10}$ cm'dir ve aynı zamanda $\frac{1}{2}$ cm'dir. İkinci ok 2 cm'yi ve üstüne yarım santimetreyi gösterir.
 
 ::: example ex:line-pencil (Kurşun kalem ne kadar uzun?)
-Eren kısa bir kurşun kalemi cetvelin üzerine koyar. Bir ucu 0'dadır. Öbür ucu 4 cm'den 3 küçük adım sonradır. Kalemin uzunluğu ne kadardır? 4 cm ve 3 mm uzunluğundadır. 3 mm, bir santimetrenin $\frac{3}{10}$'üdür. Yani kalem 4 cm ve $\frac{3}{10}$ cm uzunluğundadır.
+Eren kısa bir kurşun kalemi cetvelin üzerine koyar. Bir ucu 0'dadır. Öbür ucu 4 cm'den 3 küçük aralık sonradır. Kalemin uzunluğu ne kadardır? 4 cm ve 3 mm uzunluğundadır. 3 mm, bir santimetrenin $\frac{3}{10}$'üdür. Yani kalem 4 cm ve $\frac{3}{10}$ cm uzunluğundadır.
 :::
 
 ::: pitfall pit:line-ruler-zero (0'dan başlayın)

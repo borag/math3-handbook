@@ -109,7 +109,7 @@ Bir haftada: $30 \times 500 = 15\,000$ yaprak, çünkü $3 \times 5 = 15$ ve ü�
 :::
 
 ::: hint exr:tens4-back
-Adımları sondan geri alın: önce bölmeyi geri alın.
+Sondan başa doğru ters işlemleri yapın: önce bölmenin ters işlemini yapın.
 :::
 
 ::: solution exr:tens4-back

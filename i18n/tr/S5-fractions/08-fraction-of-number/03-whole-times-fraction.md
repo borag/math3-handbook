@@ -16,20 +16,20 @@ S3'te $3 \times 4$ işleminin sayı doğrusunda 4'lük üç sıçrama olduğunu 
 0'dan başlayan $\frac{2}{5}$'lik üç sıçrama. $\frac{2}{5}$, $\frac{4}{5}$ ve $\frac{6}{5}$ noktalarına inerler.
 :::
 
-Her sıçrama 2 beşte birdir. Üç sıçrama $3 \times 2 = 6$ beşte bir eder. Yani $3 \times \frac{2}{5} = \frac{6}{5}$. Eren 3 günde $\frac{6}{5}$ litre süt içer. Bu bir litreden fazladır, çünkü $\frac{5}{5}$ bir litredir.
+Her sıçrama 2 tane beşte birdir. Üç sıçrama $3 \times 2 = 6$ tane beşte bir eder. Yani $3 \times \frac{2}{5} = \frac{6}{5}$. Eren 3 günde $\frac{6}{5}$ litre süt içer. Bu bir litreden fazladır, çünkü $\frac{5}{5}$ bir litredir.
 
 Bir doğal sayıyı bir kesirle çarpmak için payı doğal sayıyla çarpın. Paydayı aynen yazın. Payda parçaların büyüklüğünü söyler ve büyüklük değişmez. Yalnızca parçaların sayısı değişir.
 
 ::: example ex:of-4-times-3-8 (Dört çarpı sekizde üç)
-$4 \times \frac{3}{8}$ çarpımını bulun. 3 sekizde birlik dört sıçrama $4 \times 3 = 12$ sekizde bir eder. Yani $4 \times \frac{3}{8} = \frac{12}{8}$.
+$4 \times \frac{3}{8}$ çarpımını bulun. Her biri 3 tane sekizde bir olan dört sıçrama $4 \times 3 = 12$ tane sekizde bir eder. Yani $4 \times \frac{3}{8} = \frac{12}{8}$.
 :::
 
 ## Bir sayının kesir kadarı ile aynıdır
 
-Şimdi 3'ün $\frac{2}{5}$ kadarını bulalım. @fig:of-three-strips (a) içindeki resme bakın. 3 bütün var. Her bütün 5 eşit parçaya bölünmüş ve her bütünden 2 parça alıyoruz. Bu $3 \times 2 = 6$ beşte bir eder. (b) resminde 6 beşte birlik parçayı yan yana koyuyoruz. Bunlar $\frac{6}{5}$ eder.
+Şimdi 3'ün $\frac{2}{5}$ kadarını bulalım. @fig:of-three-strips (a) içindeki resme bakın. 3 bütün var. Her bütün 5 eşit parçaya bölünmüş ve her bütünden 2 parça alıyoruz. Bu $3 \times 2 = 6$ tane beşte bir eder. (b) resminde 6 tane beşte birlik parçayı yan yana koyuyoruz. Bunlar $\frac{6}{5}$ eder.
 
 ::: figure fig:of-three-strips {fig=s5-of-three-strips width=0.95}
-(a) Her birinde $\frac{2}{5}$ boyalı üç bütün. (b) Boyalı 6 beşte bir yan yana: $\frac{6}{5}$, bir bütünden biraz fazla.
+(a) Her birinde $\frac{2}{5}$ boyalı üç bütün. (b) Boyalı 6 tane beşte bir yan yana: $\frac{6}{5}$, bir bütünden biraz fazla.
 :::
 
 Demek ki 3'ün $\frac{2}{5}$ kadarı $\frac{6}{5}$'dır ve $3 \times \frac{2}{5}$ de $\frac{6}{5}$'dır. “Üç kere beşte iki” ile “üçün beşte ikisi” aynı sayıyı verir.
@@ -45,7 +45,7 @@ $n$ bir doğal sayı ve $\frac{a}{b}$ bir kesir olsun. $n \times \frac{a}{b}$ ç
 Bu yüzden “kadarı” ya da “çarpı” diyebiliriz. Bölüm 9'da, “kadarı” sözünün herhangi iki kesir için “çarpı” demek olduğunu göreceksiniz.
 
 ::: example ex:of-6-times-2-3 (Altı çarpı üçte iki)
-$6 \times \frac{2}{3}$ çarpımını bulun. Bu $\frac{6 \times 2}{3} = \frac{12}{3}$'dir. On iki üçte bir 4 bütün eder, çünkü 3 üçte bir bir bütün yapar ve $12 \div 3 = 4$. 6'nın $\frac{2}{3}$ kadarını da bulabiliriz: 6'nın üçte biri 2'dir, öyleyse üçte ikisi 4'tür. İki yol da 4 verir.
+$6 \times \frac{2}{3}$ çarpımını bulun. Bu $\frac{6 \times 2}{3} = \frac{12}{3}$'dir. 12 tane üçte bir 4 bütün eder, çünkü 3 tane üçte bir 1 bütün eder ve $12 \div 3 = 4$. 6'nın $\frac{2}{3}$ kadarını da bulabiliriz: 6'nın üçte biri 2'dir, öyleyse üçte ikisi 4'tür. İki yol da 4 verir.
 :::
 
 ::: pitfall pit:of-times-both (Paydayı da çarpmayın)

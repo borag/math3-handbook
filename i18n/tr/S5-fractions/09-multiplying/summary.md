@@ -12,5 +12,5 @@ reviewed_by: ""
 - İki kesri çarpmak için payları kendi aralarında, paydaları kendi aralarında çarpın: $\frac{a}{b} \times \frac{c}{d} = \frac{a \times c}{b \times d}$ (@prop:mul-fractions). Ortak paydaya ihtiyacınız yoktur.
 - Alan modeli çarpımı gösterir: bir kareyi bir kesir için bir yönde, öbür kesir için öbür yönde bölün ve ikisinde de bulunan hücreleri sayın.
 - Çarpmadan önce bir paydaki bir sayıyı ve bir paydadaki bir sayıyı aynı sayıya bölebilirsiniz.
-- Tam sayılı kesirleri çarpmak için önce onları kesre çevirin. Alan modelinde iki tam sayılı kesrin çarpımı dört parçadan oluşur.
+- Tam sayılı kesirleri çarpmak için önce onları bileşik kesre çevirin. Alan modelinde iki tam sayılı kesrin çarpımı dört parçadan oluşur.
 - 1'den küçük bir kesirle çarpmak daha küçük bir sayı verir. 1'den büyük bir kesirle çarpmak daha büyük bir sayı verir (@prop:mul-scaling).

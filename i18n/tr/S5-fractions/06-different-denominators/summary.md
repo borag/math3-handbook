@@ -8,7 +8,7 @@ reviewed_by: ""
 
 - Bölümün başındaki Eren'in kurdelesi yanlıştır: $\frac{1}{2} + \frac{1}{3}$ ifadesi $\frac{2}{5}$ değildir. Toplam, iki kesrin her birinden büyük olmalıdır ve $\frac{2}{5}$, $\frac{1}{2}$'den küçüktür. Doğru toplam $\frac{5}{6}$'tir.
 - Parçaları ancak aynı büyüklükteyseler sayabiliriz. Paydaları asla toplamayın ya da çıkarmayın.
-- Paydalardan biri diğerinin katıysa kesirlerden birini yeniden adlandırın: $\frac{1}{2} + \frac{1}{4} = \frac{2}{4} + \frac{1}{4} = \frac{3}{4}$.
+- Paydalardan biri diğerinin katıysa kesirlerden birini genişletin: $\frac{1}{2} + \frac{1}{4} = \frac{2}{4} + \frac{1}{4} = \frac{3}{4}$.
 - Paydaların çarpımı her zaman bir ortak paydadır. Bir kareyi, bir kesir için sütunlara, öbür kesir için satırlara bölün ve hücreleri sayın: $\frac{a}{b} + \frac{c}{d} = \frac{a \times d + c \times b}{b \times d}$ (@prop:common-add-unlike).
 - En küçük ortak payda, iki paydanın da katı olan en küçük sayıdır. Bulmak için büyük paydanın katlarını deneyin. $\frac{1}{4} + \frac{1}{6}$ için bu sayı 12'dir.
 - Her ortak payda doğru sonucu verir. En küçüğü sayıların küçük kalmasını sağlar.

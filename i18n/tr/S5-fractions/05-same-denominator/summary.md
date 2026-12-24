@@ -14,5 +14,5 @@ reviewed_by: ""
 - Paydaları eşit kesirleri çıkarmak için payları çıkarın ve paydayı aynen yazın (@prop:same-subtract).
 - Bir toplam 1'den büyük olabilir: $\frac{5}{8} + \frac{6}{8} = \frac{11}{8} = 1 + \frac{3}{8}$.
 - 1'den bir kesri çıkarmak için önce 1'i $\frac{n}{n}$ olarak yazın: $1 - \frac{3}{8} = \frac{8}{8} - \frac{3}{8} = \frac{5}{8}$ (@prop:same-one-minus).
-- Toplamı kontrol edin: toplam, iki kesrin her birinden büyüktür. Farkı kontrol edin: geri toplayın.
+- Toplamı kontrol edin: toplam, iki kesrin her birinden büyüktür. Farkı toplama yaparak kontrol edin.
 - Bir hikâyede şerit modeli çizin, birleştirmeyi mi yoksa çıkarmayı mı yapacağınıza karar verin ve aynı bütünün kesirlerini kullanın.

@@ -14,24 +14,24 @@ Kim'in $1\frac{2}{5}$ m kurdelesi kaldı.
 
 ## Bir bütünü bozun
 
-Şimdi $3\frac{1}{4} - 1\frac{3}{4}$ işlemini yapalım. Tam kısımlar kolay: $3 - 1 = 2$. Ama $\frac{1}{4}$'den $\frac{3}{4}$ çıkaramayız: elimizde yalnızca 1 dörtte bir var, bize 3 tane lazım. Ne yapabiliriz?
+Şimdi $3\frac{1}{4} - 1\frac{3}{4}$ işlemini yapalım. Tam kısımlar kolay: $3 - 1 = 2$. Ama $\frac{1}{4}$'den $\frac{3}{4}$ çıkaramayız: elimizde yalnızca 1 tane dörtte bir var, bize 3 tane lazım. Ne yapabiliriz?
 
-3 bütünden birini 4 dörtte bire bozarız. @fig:mixed-regroup içindeki resme bakın. Bu durumda $3\frac{1}{4}$, 2 bütün ve $4 + 1 = 5$ dörtte bir olur:
+3 bütünden birini 4 tane dörtte bire bozarız. @fig:mixed-regroup içindeki resme bakın. Bu durumda $3\frac{1}{4}$, 2 bütün ve $4 + 1 = 5$ tane dörtte bir olur:
 
 $$3\frac{1}{4} = 2 + \frac{4}{4} + \frac{1}{4} = 2\frac{5}{4}$$
 
 ::: figure fig:mixed-regroup {fig=s5-mixed-regroup width=0.95}
-Üstte: $3\frac{1}{4}$, yani üç bütün ve bir dörtte bir. Ortada: üçüncü bütün 4 dörtte bire bölünmüş, yani 2 bütün ve 5 dörtte bir. Altta: 1 bütün ve 3 dörtte bir çıkarılıyor (taralı), geriye 1 bütün ve 2 dörtte bir kalıyor.
+Üstte: $3\frac{1}{4}$, yani üç bütün ve bir dörtte bir. Ortada: üçüncü bütün 4 tane dörtte bire bölünmüş, yani 2 bütün ve 5 tane dörtte bir. Altta: 1 bütün ve 3 tane dörtte bir çıkarılıyor (taralı), geriye 1 bütün ve 2 tane dörtte bir kalıyor.
 :::
 
-Artık yeterince dörtte bir var. 1 bütün ve 3 dörtte bir çıkarın:
+Artık yeterince dörtte bir var. 1 bütün ve 3 tane dörtte bir çıkarın:
 
 $$3\frac{1}{4} - 1\frac{3}{4} = 2\frac{5}{4} - 1\frac{3}{4} = 1\frac{2}{4}$$
 
 Miktar, bozmadan önceki ile aynıdır. Yalnızca yazış biçimini değiştirdik. S2'de çıkarma yapmak için bir onluğu 10 birliğe bozarken de aynı şeyi yapmıştınız. Ayrıca $1\frac{2}{4}$, $1\frac{1}{2}$ ile aynıdır.
 
 ::: example ex:mixed-from-whole (Bir doğal sayıdan çıkarın)
-$4 - 1\frac{2}{3}$ işlemini yapın. 4'te üçte bir yok. Bir bütünü 3 üçte bire bozun: $4 = 3\frac{3}{3}$. Sonra $3\frac{3}{3} - 1\frac{2}{3} = 2\frac{1}{3}$ olur.
+$4 - 1\frac{2}{3}$ işlemini yapın. 4'te üçte bir yok. Bir bütünü 3 tane üçte bire bozun: $4 = 3\frac{3}{3}$. Sonra $3\frac{3}{3} - 1\frac{2}{3} = 2\frac{1}{3}$ olur.
 :::
 
 ## Başka bir yol: ileriye doğru sayın
