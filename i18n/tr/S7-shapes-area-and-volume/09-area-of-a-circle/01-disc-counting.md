@@ -33,7 +33,7 @@ Saydığımız her karenin küçük bir parçası dairenin dışında olabilir, 
 @fig:disc-bounds içindeki gibi, dairenin içine bir kare, çevresine de bir kare koyun. Dairenin alanı iki karenin alanı arasındadır.
 
 ::: figure fig:disc-bounds {fig=s7-disc-bounds width=0.65}
-(a) Yarıçapı 5 cm olan bir dairenin içindeki kare. Karenin dört köşesi daire üzerindedir. Kesikli çizgiler onu 4 üçgene böler. (b) Aynı dairenin çevresindeki kare.
+(a) Yarıçapı 5 cm olan bir dairenin içindeki kare. Karenin dört köşesi çember üzerindedir. Kesikli çizgiler onu 4 üçgene böler. (b) Aynı dairenin çevresindeki kare.
 :::
 
 Dıştaki karenin kenarları çap kadar uzundur: $2 \times 5 = 10$ cm. Alanı $10 \times 10 = 100\ \text{cm}^2$'dir. İçteki kare dönmüş durumdadır, bu yüzden alanını bulmak daha zordur. Ama kesikli çizgiler onu 4 üçgene böler. Her üçgenin tabanı 5 cm, yüksekliği 5 cm olduğundan alanı $5 \times 5 \div 2 = 12.5\ \text{cm}^2$'dir (Bölüm 7). 4 üçgen $4 \times 12.5 = 50\ \text{cm}^2$ eder. Demek ki dairenin alanı 50 ile 100 santimetrekare arasındadır. Sayarak bulduğumuz 80 de bu ikisinin arasındadır.
@@ -46,7 +46,7 @@ $$2 \times r \times r < \text{dairenin alanı} < 4 \times r \times r.$$
 :::
 
 ::: proof (Neden işe yarar)
-Birbirine dik iki çap çizin. Bunların dört ucu daire üzerindedir ve dairenin içindeki bir karenin köşeleridir. Çaplar bu kareyi 4 üçgene böler. İki çap dik kesiştiği için her üçgenin tabanı $r$, yüksekliği $r$'dir. Bu yüzden her üçgenin alanı $r \times r \div 2$'dir ve içteki karenin alanı $4 \times r \times r \div 2 = 2 \times r \times r$ olur. Daire bu kareyi ve daha fazlasını kaplar, bu yüzden alanı $2 \times r \times r$'den fazladır. Dıştaki karenin kenarları $2 \times r$ olduğundan alanı $2 \times r \times 2 \times r = 4 \times r \times r$'dir. Bu kare daireyi ve dört köşesini de kaplar, bu yüzden dairenin alanı $4 \times r \times r$'den azdır.
+Birbirine dik iki çap çizin. Bunların dört ucu çember üzerindedir ve dairenin içindeki bir karenin köşeleridir. Çaplar bu kareyi 4 üçgene böler. İki çap dik kesiştiği için her üçgenin tabanı $r$, yüksekliği $r$'dir. Bu yüzden her üçgenin alanı $r \times r \div 2$'dir ve içteki karenin alanı $4 \times r \times r \div 2 = 2 \times r \times r$ olur. Daire bu kareyi ve daha fazlasını kaplar, bu yüzden alanı $2 \times r \times r$'den fazladır. Dıştaki karenin kenarları $2 \times r$ olduğundan alanı $2 \times r \times 2 \times r = 4 \times r \times r$'dir. Bu kare daireyi ve dört köşesini de kaplar, bu yüzden dairenin alanı $4 \times r \times r$'den azdır.
 :::
 
 ## Kaç yarıçap karesi?

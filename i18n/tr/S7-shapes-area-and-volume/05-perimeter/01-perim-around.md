@@ -10,11 +10,11 @@ Parmağınızı bu sayfanın bir köşesine koyun. Onu sayfanın kenarı boyunca
 
 ## Bir şeklin çevresinin uzunluğu
 
-Bir geometrik şeklin **çevre uzunluğu**, kenarının tam çevresindeki uzunluğudur. Bulmak için kenarın bir noktasından başlayın, şeklin çevresini bir kez dolaşın ve başladığınız yere dönün. Yolun uzunluğu çevre uzunluğudur.
+Bir geometrik şeklin **çevre uzunluğu**, şekli çepeçevre saran çizginin uzunluğudur. Bulmak için bu çizginin bir noktasından başlayın, şeklin çevresini bir kez dolaşın ve başladığınız yere dönün. Yolun uzunluğu çevre uzunluğudur.
 
-Çevre uzunluğu bir [[length|uzunluktur]]. Bu yüzden onu her uzunluk gibi santimetre, metre ya da milimetre ile ölçeriz. İngilizcedeki “perimeter” sözcüğü Yunancadan gelir: “peri” “çevresinde”, “meter” “ölçü” demektir.
+Çevre uzunluğu bir [[length|uzunluktur]]. Bu yüzden onu her uzunluk gibi santimetre, metre ya da milimetre ile ölçeriz.
 
-Şekil bir [[polygon|çokgen]] ise kenarı doğru parçalarından oluşur. O zaman çevredeki yol her kenar boyunca bir kez ilerler. Bu yüzden bir çokgenin çevre uzunluğu kenar uzunluklarının toplamıdır.
+Şekil bir [[polygon|çokgen]] ise bu çizgi doğru parçalarından oluşur. O zaman çevredeki yol her kenar boyunca bir kez ilerler. Bu yüzden bir çokgenin çevre uzunluğu kenar uzunluklarının toplamıdır.
 
 @fig:perim-walk iki şeklin çevresini dolaşan bir karınca gösteriyor. Karınca noktadan başlar ve oklara uyar.
 

@@ -16,7 +16,7 @@ Simetri yalnızca kitaplarda değildir. Bitkiler, hayvanlar, kar taneleri ve ins
 (a) Tek simetri doğrusu olan bir yaprak. (b) Beş taç yapraklı bir çiçek: 5 simetri doğrusu ve mertebesi 5 olan dönme simetrisi. (c) Altı kollu bir kar tanesi: 6 simetri doğrusu ve mertebesi 6 olan dönme simetrisi.
 :::
 
-Birçok çiçeğin taç yaprakları birbirinin aynıdır ve merkezin çevresine eşit aralıklarla dizilir. Resimdeki çiçeğin 5 taç yaprağı var. Her taç yapraktan geçen birer tane olmak üzere 5 simetri doğrusu vardır. Ayrıca en küçük dönüşü $72^\circ$ olan, 5. dereceden bir dönme simetrisi vardır. Bir kar tanesi, birbirinin aynı altı kol çıkarır ve her kol simetriktir. Kar tanesinin 6 simetri doğrusu ve mertebesi 6 olan dönme simetrisi vardır. Kar taneleri çok çeşitli biçimlerde olur ama hemen hepsinin altı kolu vardır.
+Birçok çiçeğin taç yaprakları birbirinin aynıdır ve merkezin çevresine eşit aralıklarla dizilir. Resimdeki çiçeğin 5 taç yaprağı var. Her taç yapraktan geçen birer tane olmak üzere 5 simetri doğrusu vardır. Ayrıca mertebesi 5 ve en küçük dönüşü $72^\circ$ olan bir dönme simetrisi vardır. Bir kar tanesi, birbirinin aynı altı kol çıkarır ve her kol simetriktir. Kar tanesinin 6 simetri doğrusu ve mertebesi 6 olan dönme simetrisi vardır. Kar taneleri çok çeşitli biçimlerde olur ama hemen hepsinin altı kolu vardır.
 
 Gerçek yapraklar ve çiçekler kusursuz değildir. Bir taç yaprak öbüründen biraz daha uzun olabilir. Bir çiçeğin 5 simetri doğrusu olduğunu söylediğimizde, onun 5 doğrusu olan bir şekle yakın olduğunu kastederiz.
 
@@ -29,7 +29,7 @@ Bir şeklin birbirine dik iki simetri doğrusu varsa, o şeklin dönme simetrisi
 :::
 
 ::: proof (Neden işe yarar)
-Şekli kareli kâğıda koyun. Simetri doğrularından biri aşağı yukarı, öbürü yatay gitsin. Şeklin herhangi bir noktasını alın, örneğin kesişme noktasının 3 kare sağında ve 2 kare yukarısındaki nokta. Aşağı yukarı doğru boyunca katlayın: nokta 3 kare solda ve 2 kare yukarıdaki noktaya gider. Bu nokta hâlâ şeklin bir noktasıdır. Şimdi yatay doğru boyunca katlayın: nokta 3 kare solda ve 2 kare aşağıdaki noktaya gider. Kesişme noktası etrafındaki bir yarım dönüş, ilk noktayı tam olarak buraya götürür. Aynı şey şeklin her noktası için olur. İki katlama da şekli kendi üzerine getirir, bu yüzden yarım dönüş de şekli kendi üzerine getirir.
+Şekli kareli kâğıda koyun. Simetri doğrularından biri düşey, öbürü yatay olsun. Şeklin herhangi bir noktasını alın, örneğin kesişme noktasının 3 kare sağında ve 2 kare yukarısındaki nokta. Düşey doğru boyunca katlayın: nokta 3 kare solda ve 2 kare yukarıdaki noktaya gider. Bu nokta hâlâ şeklin bir noktasıdır. Şimdi yatay doğru boyunca katlayın: nokta 3 kare solda ve 2 kare aşağıdaki noktaya gider. Kesişme noktası etrafındaki bir yarım dönüş, ilk noktayı tam olarak buraya götürür. Aynı şey şeklin her noktası için olur. İki katlama da şekli kendi üzerine getirir, bu yüzden yarım dönüş de şekli kendi üzerine getirir.
 :::
 
 Tersi doğru değildir. Bir şeklin yarım dönüşle dönme simetrisi olup hiç simetri doğrusu olmayabilir. S, N ve Z harfleri, paralelkenar ve rüzgâr gülü bunun örnekleridir.
@@ -45,5 +45,5 @@ Kim, dönme simetrisinin mertebesi 4 olan ama simetri doğrusu olmayan bir rozet
 ::: check chk:symm-world
 1. Bir araba jantına ya da bir bisiklet tekerleğine bakın. Kaç kolu var? Dönme simetrisinin mertebesi kaçtır?
 2. Bir çiçeğin birbirinin aynı 6 taç yaprağı var. Kaç simetri doğrusu vardır? En küçük dönüşü nedir?
-3. Bir şeklin yatay bir simetri doğrusu ve aşağı yukarı bir simetri doğrusu var. Bir örnek çizin. Hangi yarım dönüş onu kendi üzerine getirir?
+3. Bir şeklin yatay bir simetri doğrusu ve düşey bir simetri doğrusu var. Bir örnek çizin. Hangi yarım dönüş onu kendi üzerine getirir?
 :::

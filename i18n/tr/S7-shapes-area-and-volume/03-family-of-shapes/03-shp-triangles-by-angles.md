@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kısım 2'de üçgenleri kenarlarına göre ayırdınız. Şimdi onları açılarına göre ayıracaksınız. Bölüm 1'deki dik açı denetleyicinizi ya da bir açıölçer kullanın.
+Kısım 2'de üçgenleri kenarlarına göre ayırdınız. Şimdi onları açılarına göre ayıracaksınız. Bölüm 1'deki kâğıt gönyenizi ya da bir açıölçer kullanın.
 
 ## Üç tür üçgen
 
@@ -59,7 +59,7 @@ Kenarlara (satırlar) ve açılara (sütunlar) göre ayrılmış üçgenler. İk
 Dokuz kutunun yedisinde bir üçgen vardır. Çarpı olan iki kutu boş kalır. Bir eşkenar üçgenin her açısı $60^\circ$'dir (@prop:shp-equi-angles), bu yüzden eşkenar üçgen her zaman dar açılıdır. Hiçbir zaman dik üçgen ya da geniş açılı üçgen olmaz.
 
 ::: example ex:shp-set-squares (İki gönye)
-Bir okul araç kutusunda çoğu zaman iki gönye bulunur. İkisi de dik üçgendir. Birincisinde dik açıdaki iki kenar eşittir. Yani ikizkenar bir dik üçgendir. Taban açıları @prop:shp-iso-base gereği eşittir ve toplamları $90^\circ$ eder, bu yüzden her biri $45^\circ$'dir. İkinci gönyenin açıları $30^\circ$, $60^\circ$ ve $90^\circ$'dir. Üç açısı da farklıdır. İki kenarı eşit olsaydı, @prop:shp-iso-base gereği iki açısı eşit olurdu. Demek ki hiçbir iki kenarı eşit değildir ve çeşitkenar bir dik üçgendir.
+Bir okul araç kutusunda çoğu zaman iki gönye bulunur. İkisi de dik üçgendir. Birincisinde dik açıdaki iki kenar eşittir. Yani ikizkenar bir dik üçgendir. Taban açıları @prop:shp-iso-base gereği eşittir ve toplamları $90^\circ$ eder, bu yüzden her biri $45^\circ$'dir. İkinci gönyenin açıları $30^\circ$, $60^\circ$ ve $90^\circ$'dir. Üç açısı da farklıdır. İki kenarı eşit olsaydı, @prop:shp-iso-base gereği iki açısı eşit olurdu. Demek ki eşit iki kenarı yoktur ve çeşitkenar bir dik üçgendir.
 :::
 
 ::: check chk:shp-angles

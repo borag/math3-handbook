@@ -59,7 +59,7 @@ A: çevresindeki dikdörtgen 4'e 4'tür, yani 16 karedir. Köşelerdeki üçgenl
 :::
 
 ::: solution exr:cutm-sail
-Bir yelken $4 \times 5 \div 2 = 10\ \text{m}^2$'dir. İki yelken $20\ \text{m}^2$'dir ve kumaş $20 \times 20 = 400$ madenî para tutar.
+Bir yelken $4 \times 5 \div 2 = 10\ \text{m}^2$'dir. İki yelken $20\ \text{m}^2$'dir ve kumaş $20 \times 20 = 400$ lira tutar.
 :::
 
 ::: solution exr:cutm-hectare

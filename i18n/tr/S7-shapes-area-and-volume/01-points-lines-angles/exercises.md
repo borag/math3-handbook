@@ -43,19 +43,19 @@ Yelkovan her süre içinde ne kadar döner? Çeyrek, yarım, dörtte üç ya da 
 :::
 
 ::: exercise exr:pla-grid-draw {level=2}
-Kareli kâğıda, her bir kare yukarı için 3 kare sağa giden bir doğru çizin. Sonra ona paralel bir doğru ve ona dik bir doğru çizin. Dik açıyı denetleyicinizle kontrol edin.
+Kareli kâğıda, her bir kare yukarı için 3 kare sağa giden bir doğru çizin. Sonra ona paralel bir doğru ve ona dik bir doğru çizin. Dik açıyı gönyenizle kontrol edin.
 :::
 
 ::: exercise exr:pla-more-segments {level=2}
-Bir sayfada altı nokta var ve bunlardan hiçbir üçü aynı doğru üzerinde değil. Her nokta çifti bir doğru parçasıyla birleştiriliyor. Kaç doğru parçası vardır? 10 nokta için kaç tane vardır?
+Bir sayfada altı nokta var ve bunların herhangi üçü aynı doğru üzerinde değil. Her nokta çifti bir doğru parçasıyla birleştiriliyor. Kaç doğru parçası vardır? 10 nokta için kaç tane vardır?
 :::
 
 ::: exercise exr:pla-robot-east {level=2}
-@fig:pla-robot-game içindeki resme bakın. (a) Robot kuzeye değil, doğuya bakarak başlıyor. F F R F F F L F listesinin önüne hangi kartı koymalısınız? (b) Robotu kendi karesinden, kuzeye bakarken, bayrağa götüren 8 kartlık başka bir liste bulun.
+@fig:pla-robot-game içindeki resme bakın. (a) Robot kuzeye değil, doğuya bakarak başlıyor. İ İ S İ İ İ T İ listesinin önüne hangi kartı koymalısınız? (b) Robotu kendi karesinden, kuzeye bakarken, bayrağa götüren 8 kartlık başka bir liste bulun.
 :::
 
 ::: exercise exr:pla-bad-fold {level=2}
-Eren kâğıt parçasını ikinci kez katlıyor, ama düz kenar kendi üzerine oturmuyor. Denetleyicisinin köşesi dik açı mıdır? İkinci katın iki yanında nasıl açılar vardır?
+Eren kâğıt parçasını ikinci kez katlıyor, ama düz kenarın iki yarısı üst üste gelmiyor. Gönyesinin köşesi dik açı mıdır? İkinci kat yerinin iki yanında nasıl açılar vardır?
 :::
 
 ::: exercise exr:pla-handshakes {level=3}
@@ -74,6 +74,6 @@ Kim art arda saat yönünde 7 çeyrek dönüş yapıyor. Sonra saat yönünün t
 
 - Yıldızların ve deniz fenerinin hikâyesini bir yetişkine anlatın. Hangi yol bir doğru parçasıdır, hangisi bir ışındır, hangisi bir doğrudur?
 - Kolların uzunluğu bir açının büyüklüğünü neden değiştirmez?
-- Bir yetişkine dik açı denetleyicisinin nasıl yapıldığını gösterin. Köşesinin neden dik açı olduğunu açıklayın.
+- Bir yetişkine kâğıt gönyenin nasıl yapıldığını gösterin. Köşesinin neden dik açı olduğunu açıklayın.
 - Bir demir yolunun raylarının paralel olduğunu nereden bilirsiniz?
 - Birine kapınızdan mutfağa giden yolu tarif edin. “İleri”, “saat yönünde çeyrek dönüş” ve “saat yönünün tersine çeyrek dönüş” ifadelerini kullanın.

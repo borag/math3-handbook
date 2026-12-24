@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısımda kuralı bir yarıçapla, bir çapla ve ondalık sayılarla kullanacak ve en sık yapılan iki hatayla tanışacaksınız.
+Bu kısımda kuralı bir yarıçapla, bir çapla ve ondalık gösterimlerle kullanacak ve en sık yapılan iki hatayla tanışacaksınız.
 
 ## Dört adım
 
@@ -25,18 +25,18 @@ Yarıçap 10 cm. O hâlde $r \times r = 10 \times 10 = 100$ ve $3.14 \times 100 
 Okul bahçesine dönelim. Oyun dairesinin yarıçapı 3 m. O hâlde $r \times r = 3 \times 3 = 9$ ve $3.14 \times 9 = 28.26$. Alan $28.26\ \text{m}^2$'dir. Bir kutu boya $5\ \text{m}^2$ boyar ve $28.26 \div 5 = 5.652$. Beş kutu yetmez, bu yüzden sınıfa 6 kutu boya gerekir.
 :::
 
-3.14 ile çarpmak için onu parçalayabilirsiniz: $3.14 \times 9 = 3 \times 9 + 0.14 \times 9 = 27 + 1.26 = 28.26$. Ya da $314 \times 9 = 2826$ işlemini yapıp ondalık noktayı sağdan iki basamak sola gelecek biçimde geri koyabilirsiniz (S6).
+3.14 ile çarpmak için onu parçalayabilirsiniz: $3.14 \times 9 = 3 \times 9 + 0.14 \times 9 = 27 + 1.26 = 28.26$. Ya da $314 \times 9 = 2826$ işlemini yapıp noktayı sağdan iki basamak sayarak koyabilirsiniz (S6).
 
 ## Çaptan başlamak
 
-Birçok nesnenin genişliği ölçülür: tabak, boru, pizza, madenî para. O zaman yarıçapı değil, çapı bilirsiniz. Önce çapı ikiye bölün.
+Birçok nesnenin çapı ölçülür: tabak, boru, pizza, madenî para. O zaman yarıçapı değil, çapı bilirsiniz. Önce çapı ikiye bölün.
 
 ::: example ex:disc-plate (Bir tabak)
 Bir tabağın çapı 24 cm. Yarıçapı $24 \div 2 = 12$ cm'dir. O hâlde $12 \times 12 = 144$ ve $3.14 \times 144 = 452.16$. Tabağın alanı yaklaşık $452\ \text{cm}^2$'dir.
 :::
 
 ::: pitfall pit:disc-diameter (Önce çapı ikiye bölün)
-Eren, tabağın çapını kuralda kullanıyor: $3.14 \times 24 \times 24 = 1808.64\ \text{cm}^2$. Bu sonuç 4 kat fazladır. Kural yarıçapı ister. Bir soru size çapı verdiğinde, başlamadan önce “$r = \ldots$” yazın.
+Eren, tabağın çapını kuralda kullanıyor: $3.14 \times 24 \times 24 = 1808.64\ \text{cm}^2$. Bu sonuç, doğru cevabın 4 katıdır. Kural yarıçapı ister. Bir soru size çapı verdiğinde, başlamadan önce “$r = \ldots$” yazın.
 :::
 
 ::: pitfall pit:disc-times-two (r çarpı r, r çarpı 2 değildir)
@@ -51,17 +51,17 @@ Hızlı bir kontrol iki hatayı da yakalar. @prop:disc-trap uyarınca alan $2 \t
 
 ## Ondalık sayılar ve başka birimler
 
-Kural her yarıçap için, ondalık sayı olan yarıçaplar için de işe yarar.
+Kural her yarıçap için, ondalık gösterim olan yarıçaplar için de işe yarar.
 
 ::: example ex:disc-decimal (Yuvarlak bir halı)
-Yuvarlak bir halının yarıçapı 1.5 m. O hâlde $1.5 \times 1.5 = 2.25$ ve $3.14 \times 2.25 = 7.065$. Halı, iki ondalık basamağa yuvarlanınca yaklaşık $7.07\ \text{m}^2$ kaplar.
+Yuvarlak bir halının yarıçapı 1.5 m. O hâlde $1.5 \times 1.5 = 2.25$ ve $3.14 \times 2.25 = 7.065$. Halı, yüzde birler basamağına yuvarlanınca yaklaşık $7.07\ \text{m}^2$ kaplar.
 :::
 
 Bütün uzunlukları aynı birimde tutun. Yarıçap 50 cm ise ve alanı metrekare cinsinden istiyorsanız, önce yarıçapı 0.5 m diye yazın: $3.14 \times 0.5 \times 0.5 = 0.785\ \text{m}^2$. Santimetrekare cinsinden $3.14 \times 50 \times 50 = 7850\ \text{cm}^2$ olur. İki cevap da doğrudur, çünkü $1\ \text{m}^2 = 10\,000\ \text{cm}^2$ (Bölüm 6).
 
 ## Bir büyük pizza mı, iki küçük pizza mı?
 
-Bir dükkân yuvarlak pizzaları iki boyda satıyor. Büyük pizzanın genişliği 30 cm, küçük pizzanınki 20 cm. İki küçük pizza, bir büyük pizzayla aynı fiyata. Hangisi size daha çok pizza verir? @fig:disc-pizzas içindeki resme bakın.
+Bir dükkân yuvarlak pizzaları iki boyda satıyor. Büyük pizzanın çapı 30 cm, küçük pizzanınki 20 cm. İki küçük pizza, bir büyük pizzayla aynı fiyata. Hangisi size daha çok pizza verir? @fig:disc-pizzas içindeki resme bakın.
 
 ::: figure fig:disc-pizzas {fig=s7-disc-pizzas width=0.7}
 (a) Çapı 30 cm olan bir pizza. (b) Çapı 20 cm olan iki pizza. Üçü de aynı ölçekle çizilmiştir.

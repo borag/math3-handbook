@@ -47,7 +47,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:disc-wrong
-Canan, yarıçap yerine çapı kullandı. Yarıçap $10 \div 2 = 5$ cm'dir ve alan $3.14 \times 5 \times 5 = 78.5\ \text{cm}^2$'dir. Canan'ın cevabı 4 kat fazladır.
+Canan, yarıçap yerine çapı kullandı. Yarıçap $10 \div 2 = 5$ cm'dir ve alan $3.14 \times 5 \times 5 = 78.5\ \text{cm}^2$'dir. Canan'ın cevabı, doğru cevabın 4 katıdır.
 :::
 
 ::: solution exr:disc-between
@@ -91,7 +91,7 @@ Her açı $360^\circ \div 6 = 60^\circ$'dir. Kekin üst yüzeyinin tamamı $3.14
 :::
 
 ::: solution exr:disc-coasters
-Bir bardak altlığı $3.14 \times 10 \times 10 = 314\ \text{cm}^2$'dir. Dört altlık $4 \times 3.14 \times 5 \times 5 = 4 \times 78.5 = 314\ \text{cm}^2$ eder. Artan kısım aynıdır, $400 - 314 = 86\ \text{cm}^2$. 16 altlıkta her biri $3.14 \times 2.5 \times 2.5 = 19.625\ \text{cm}^2$'dir ve $16 \times 19.625 = 314\ \text{cm}^2$ eder. Artan kısım yine $86\ \text{cm}^2$'dir. Yarıçap yarıya inince her daire dörtte bir büyüklüğündedir ama 4 kat fazla daire vardır.
+Bir bardak altlığı $3.14 \times 10 \times 10 = 314\ \text{cm}^2$'dir. Dört altlık $4 \times 3.14 \times 5 \times 5 = 4 \times 78.5 = 314\ \text{cm}^2$ eder. Artan kısım aynıdır, $400 - 314 = 86\ \text{cm}^2$. 16 altlıkta her biri $3.14 \times 2.5 \times 2.5 = 19.625\ \text{cm}^2$'dir ve $16 \times 19.625 = 314\ \text{cm}^2$ eder. Artan kısım yine $86\ \text{cm}^2$'dir. Yarıçap yarıya inince her dairenin alanı dörtte birine iner ama daire sayısı 4 katına çıkar.
 :::
 
 ::: solution exr:disc-goat

@@ -35,7 +35,7 @@ Kareli kâğıt üzerinde, köşeleri karelerin köşelerine denk gelen dört ş
 :::
 
 ::: exercise exr:cutm-sail {level=2}
-Bir yelken, tabanı 4 m ve yüksekliği 5 m olan bir üçgendir. Kumaşın metrekaresi 20 madenî para. İki yelkenin kumaşı kaç para tutar?
+Bir yelken, tabanı 4 m ve yüksekliği 5 m olan bir üçgendir. Kumaşın metrekaresi 20 lira. İki yelkenin kumaşı kaç lira tutar?
 :::
 
 ::: exercise exr:cutm-hectare {level=2}

@@ -10,13 +10,13 @@ Cetvel uzunlukları santimetreyle ölçer. **Açıölçer** ise açıları derec
 
 ## Açıölçerin parçaları
 
-@fig:prot-parts içindeki resme bakın. Alttaki düz kenarda taban çizgisi denen bir çizgi vardır. Taban çizgisinin ortasında merkez işareti denen küçük bir işaret vardır. Yuvarlak kenar boyunca çoğu açıölçerde her derecede bir çentik, her $10^\circ$'de de daha uzun bir çentik bulunur.
+@fig:prot-parts içindeki resme bakın. Alttaki düz kenarda taban çizgisi denen bir çizgi vardır. Taban çizgisinin ortasında merkez işareti denen küçük bir işaret vardır. Çoğu açıölçerin yuvarlak kenarında her derecede bir çizgi, her $10^\circ$'de de daha uzun bir çizgi bulunur.
 
 ::: figure fig:prot-parts {fig=s7-prot-parts width=0.95}
-Bir açıölçer. Dıştaki sayı halkası solda 0'dan başlar. İçteki halka sağda 0'dan başlar. Aynı çentikte iki halka 80 ve 100 gösterir. Merkez işareti taban çizgisinin ortasındadır.
+Bir açıölçer. Dıştaki sayı halkası solda 0'dan başlar. İçteki halka sağda 0'dan başlar. Aynı çizgide iki halka 80 ve 100 gösterir. Merkez işareti taban çizgisinin ortasındadır.
 :::
 
-Açıölçerde iki sayı halkası vardır. Dıştaki halka, sol uçtaki 0'dan sağ uçtaki 180'e kadar sayar. İçteki halka ters yönde sayar: sağ uçtaki 0'dan sol uçtaki 180'e kadar. Böylece her çentiğin iki sayısı olur ve bu iki sayının toplamı her zaman 180'dir. Şekildeki çentikte 80 ve 100 okursunuz ve $80 + 100 = 180$ olur.
+Açıölçerde iki sayı halkası vardır. Dıştaki halka, sol uçtaki 0'dan sağ uçtaki 180'e kadar sayar. İçteki halka ters yönde sayar: sağ uçtaki 0'dan sol uçtaki 180'e kadar. Böylece her çizginin iki sayısı olur ve bu iki sayının toplamı her zaman 180'dir. Şekildeki çizgide 80 ve 100 okursunuz ve $80 + 100 = 180$ olur.
 
 İki halka neden var? Bir açı sağa ya da sola doğru açılabilir. İki halka sayesinde açıölçeri ters çevirmeden iki türlü açıyı da ölçebilirsiniz.
 
@@ -37,7 +37,7 @@ Bir açıyı ölçmek için üç adımı izleyin.
 :::
 
 ::: example ex:prot-read-thirtyfive (Sola doğru açılan bir açı)
-@fig:prot-read içindeki (b) resminde taban çizgisindeki kol sola doğru uzanır. O taraftaki 0, dış halkaya aittir. Dış halkayı izleyin: 10, 20, 30 ve sonra 5 küçük çentik daha. Açı $35^\circ$'dir.
+@fig:prot-read içindeki (b) resminde taban çizgisindeki kol sola doğru uzanır. O taraftaki 0, dış halkaya aittir. Dış halkayı izleyin: 10, 20, 30 ve sonra 5 küçük çizgi daha. Açı $35^\circ$'dir.
 :::
 
 ::: pitfall pit:prot-wrong-ring (Yanlış halka)
@@ -61,7 +61,7 @@ Kim, açıölçerinin kenarını kolun üzerine koyuyor ama köşe, merkez işar
 Bir açı sayfada herhangi bir yöne bakabilir. O zaman taban çizgisi kollardan birinin üzerine gelene kadar açıölçeri ya da sayfayı çevirin. Adımlar değişmez. Birçok çocuk açıları yalnızca bir kolu sayfanın altında olacak şekilde ölçer. Yukarı, aşağı ve yana bakan açılarla alıştırma yapın.
 
 ::: check chk:prot-reading
-1. Bir açıölçerin bir çentiğinde dış halka 25 gösteriyor. İç halka ne gösterir?
+1. Bir açıölçerin bir çizgisinde dış halka 25 gösteriyor. İç halka ne gösterir?
 2. Bir kol taban çizgisinin üzerinde ve sola doğru uzanıyor. Hangi halkayı okursunuz?
 3. Canan, bir dik açıdan küçük bir açı için $140^\circ$ okuyor. Ne yanlış yapmış ve açı kaçtır?
 :::

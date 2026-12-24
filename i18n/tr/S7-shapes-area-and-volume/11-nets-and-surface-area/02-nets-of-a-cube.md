@@ -56,7 +56,7 @@ Bir zarın iki açınımı. (a) Üzerinde 1, 2 ve 3 sayıları olan bir artı. (
 
 ## Bir küpün bütün açınımları
 
-Kenar kenara birleşen altı karenin 35 farklı dizilişi vardır. Çevirdiğiniz ya da ters çevirdiğiniz bir dizilişi aynı diziliş sayarız. 35 dizilişin yalnızca 11'i bir küp açınımıdır. @fig:nets-eleven hepsini gösteriyor.
+Kenar kenara birleşen altı karenin 35 farklı dizilişi vardır. Bir dizilişi döndürünce ya da ters çevirince çıkan dizilişi aynı diziliş sayarız. 35 dizilişin yalnızca 11'i bir küp açınımıdır. @fig:nets-eleven hepsini gösteriyor.
 
 ::: figure fig:nets-eleven {fig=s7-nets-eleven width=1}
 Bir küpün 11 açınımı. İlk satırda dört karelik bir sırası olan altı açınım var. İkinci satırda ortasında üç karelik bir sıra olan üç açınım, üçerli iki sırası olan bir açınım ve ikişerli üç sırası olan bir açınım var.

@@ -20,7 +20,7 @@ Eren'in küplerinin ayrıtları 1 cm'dir, bu yüzden her küp $1\ \text{cm}^3$'t
 
 ## Metreküp
 
-Ayrıtları 1 m olan bir küpün hacmine **metreküp** denir. Bunu $\text{m}^3$ diye yazarız. Bir metreküpü 12 metrelik çubukla yapabilirsiniz: 4 tanesi yerde bir kare oluşturur, 4 tanesi köşelerde dik durur, 4 tanesi de üstte yer alır. İçine üç çocuk oturabilir. Odalar, tanklar, kum ve toprak için metreküp kullanın.
+Ayrıtları 1 m olan bir küpün hacmine **metreküp** denir. Bunu $\text{m}^3$ diye yazarız. Bir metreküpü 12 metrelik çubukla yapabilirsiniz: 4 tanesi yerde bir kare oluşturur, 4 tanesi köşelerde dik durur, 4 tanesi de üstte yer alır. İçine üç çocuk oturabilir. Odalar, depolar, kum ve toprak için metreküp kullanın.
 
 ::: example ex:cubv-room (Bir odadaki hava)
 @fig:cubv-room içindeki resme bakın. Bir odanın tabanı 4 m uzunluğunda ve 3 m genişliğindedir, bu yüzden tabanda 1 m'lik $4 \times 3 = 12$ küp tek katman hâlinde durur. Odanın yüksekliği 2.5 m'dir, bu yüzden 2 katmana ve üçüncü katmanın yarısına yer vardır. Odanın hacmi $12 + 12 + 6 = 30\ \text{m}^3$'tür. Sonraki kısımda bunu tek bir çarpmayla bulacaksınız.

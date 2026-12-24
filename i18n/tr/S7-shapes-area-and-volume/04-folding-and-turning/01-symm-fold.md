@@ -18,7 +18,7 @@ Bir kâğıt parçasına bir şekil çizin ve onu kesip çıkarın. Şekli bir d
 En az bir simetri doğrusu olan şekle **simetrik** denir. Simetri doğrusu şekli aynı büyüklükte ve aynı biçimde iki yarıya böler. Bir yarı, öbür yarının ayna görüntüsüdür.
 
 ::: figure fig:symm-fold-test {fig=s7-symm-fold-test width=0.8}
-(a) Kalbin ortasından inen kat yeri bir simetri doğrusudur. (b) L harfinin ortasından inen kat yeri simetri doğrusu değildir: sağ parçanın kesik çizgiyle çizilmiş görüntüsü sol parçanın üstüne oturmaz.
+(a) Kalbin ortasından inen kat yeri bir simetri doğrusudur. (b) L harfinin ortasından inen kat yeri simetri doğrusu değildir: sağ parçanın kesik çizgiyle çizilmiş görüntüsü sol parçayla çakışmaz.
 :::
 
 @fig:symm-fold-test içinde ve bu bölümün bütün resimlerinde simetri doğrusu, çizgi ve noktalardan oluşan kesikli bir doğru olarak çizilir. (b) resmindeki L şekline bakın. Kat yeri şeklin ortasından, yukarıdan aşağıya geçer. Ama katladığımızda L'nin ayağı solda, uzun kısmı sağda dışarı taşar. Bir şeklin ortasından geçen doğru her zaman bir simetri doğrusu değildir.
@@ -52,7 +52,7 @@ Bir doğru boyunca katlayın ve A noktası $A'$ noktasının üstüne düşsün.
 :::
 
 ::: proof (Neden işe yarar)
-$AA'$ doğru parçası doğruyu M noktasında kessin. M kat yerinin üzerindedir, bu yüzden kat onu oynatmaz. Katladığımızda A, $A'$'nün üstüne düşer ve M olduğu yerde kalır. Bu yüzden MA doğru parçası $MA'$ doğru parçasının üstüne düşer ve ikisinin uzunluğu aynıdır. MA ile doğru arasındaki açı da $MA'$ ile doğru arasındaki açının üstüne düşer, yani bu iki açı aynı büyüklüktedir. Yan yana gelen bu iki açı bir doğru açı oluşturur. Bir doğru açı oluşturan iki eşit açı dik açıdır. Bölüm 1'de denetleyicinizin köşesini dik açı yapan neden de budur.
+$AA'$ doğru parçası doğruyu M noktasında kessin. M kat yerinin üzerindedir, bu yüzden katlama onu oynatmaz. Katladığımızda A, $A'$'nün üstüne düşer ve M olduğu yerde kalır. Bu yüzden MA doğru parçası $MA'$ doğru parçasının üstüne düşer ve ikisinin uzunluğu aynıdır. MA ile doğru arasındaki açı da $MA'$ ile doğru arasındaki açının üstüne düşer, yani bu iki açı aynı büyüklüktedir. Yan yana gelen bu iki açı bir doğru açı oluşturur. Bir doğru açı oluşturan iki eşit açı dik açıdır. Bölüm 1'de gönyenizin köşesini dik açı yapan neden de budur.
 :::
 
 Bu bilgi, bir noktanın görüntüsünü katlamadan çizmenin bir yolunu verir. Noktadan doğruya dik açıyla bir doğru parçası çizin. Onu ölçün. Doğrunun öbür yanında aynı uzunluk kadar ilerleyin. Doğru parçanızın ucu görüntüdür. Simetri doğrusu üzerindeki noktalar yer değiştirmez: her biri kendi görüntüsüdür.

@@ -15,7 +15,7 @@ Boşlukları doldurun. (a) $5\ \text{m}^2$ = ___ $\text{cm}^2$. (b) $80\,000\ \t
 :::
 
 ::: exercise exr:arect-choose-unit {level=1}
-Şunların her biri için bir alan birimi seçin: bir posta pulu, bir sınıfın zemini, bir pirinç çiftliği, bir ülke ve bir tabaka kâğıt.
+Şunların her biri için bir alan birimi seçin: bir posta pulu, bir sınıfın zemini, bir çeltik tarlası, bir ülke ve bir tabaka kâğıt.
 :::
 
 ::: exercise exr:arect-missing-sides {level=1}
@@ -43,7 +43,7 @@ Bir çiftlik 800 m uzunluğunda ve 450 m genişliğinde bir dikdörtgendir. Alan
 :::
 
 ::: exercise exr:arect-flat-floor {level=2}
-@fig:arect-plan içindeki resimde Eren'in evinin planına bakın. Aile, oturma odasına ve mutfağa ahşap zemin döşetiyor. Ahşabın metrekaresi 50 madenî para. Ahşap kaç para tutar? Ahşap zemin bütün evin kaçta kaçına döşenir? Bunu bir kesir olarak yazın.
+@fig:arect-plan içindeki resimde Eren'in evinin planına bakın. Aile, oturma odasına ve mutfağa ahşap zemin döşetiyor. Ahşabın metrekaresi 50 lira. Ahşap kaç lira tutar? Ahşap zemin bütün evin kaçta kaçına döşenir? Bunu bir kesir olarak yazın.
 :::
 
 ::: exercise exr:arect-fence-24 {level=2}
@@ -67,7 +67,7 @@ Alanı $36\ \text{m}^2$ olan ve kare olmayan bir dikdörtgenin çevre uzunluğun
 :::
 
 ::: exercise exr:arect-longer-narrower {level=3}
-Kim bir dikdörtgeni 1 cm daha uzun ve 1 cm daha dar yapıyor. Alanın aynı kaldığını söylüyor. Bunu 6 cm'ye 4 cm'lik bir dikdörtgenle ve 3 cm'ye 7 cm'lik bir dikdörtgenle deneyin. Her ikisinde de ilk sayı uzayan kenardır. Kim haklı mı? Alan ne zaman büyür?
+Kim bir dikdörtgeni 1 cm daha uzun ve 1 cm daha dar yapıyor. Alanın aynı kaldığını söylüyor. Bunu 6 cm'ye 4 cm'lik bir dikdörtgenle ve 3 cm'ye 7 cm'lik bir dikdörtgenle deneyin. Her ikisinde de ilk sayı uzayan kenardır. Kim'in dediği doğru mu? Alan ne zaman büyür?
 :::
 
 ## Konuşalım

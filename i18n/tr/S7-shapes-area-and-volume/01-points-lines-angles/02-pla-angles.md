@@ -41,7 +41,7 @@ Aynı ölçekle çizilmiş iki açı. P açısının kolları uzundur. Q açıs�
 :::
 
 ::: pitfall pit:pla-long-arms (Kollar açıyı büyütmez)
-Kim haklıdır. Bir açının kolları ışındır, yani sonsuza kadar gider ve biz her kolun yalnızca bir parçasını çizeriz. Uzun ya da kısa bir parça dönüşü değiştirmez. Q açısının kollarını daha uzun çizin: büyüklüğü aynı kalır ve P açısından hâlâ büyüktür.
+Kim'in dediği doğrudur. Bir açının kolları ışındır, yani sonsuza kadar gider ve biz her kolun yalnızca bir parçasını çizeriz. Uzun ya da kısa bir parça dönüşü değiştirmez. Q açısının kollarını daha uzun çizin: büyüklüğü aynı kalır ve P açısından hâlâ büyüktür.
 :::
 
 ## İki açıyı karşılaştırın

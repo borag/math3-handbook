@@ -14,7 +14,7 @@ reviewed_by: ""
 - İçbükey bir açıyı ölçmek ya da çizmek için iç açıyı ve $360^\circ$'yi kullanın.
 - Bir doğru üzerinde yan yana duran açıların toplamı $180^\circ$'dir (@prop:prot-on-a-line). Bir noktanın çevresindeki açıların toplamı $360^\circ$'dir (@prop:prot-around-point).
 - İki doğru kesiştiğinde ters açılar eşittir (@prop:prot-opposite).
-- Her üçgenin üç açısının toplamı $180^\circ$'dir (@prop:prot-triangle-sum). İspat, bir köşeden karşı kenara çizilen paralel doğruyu kullanır.
+- Her üçgenin üç açısının toplamı $180^\circ$'dir (@prop:prot-triangle-sum). İspat, bir köşeden geçen ve karşı kenara paralel olan doğruyu kullanır.
 - Dört kenarlı bir şeklin dört açısının toplamı $360^\circ$'dir, çünkü bir köşegen onu iki üçgene ayırır (@prop:prot-four-sides).
 
 ## Semboller

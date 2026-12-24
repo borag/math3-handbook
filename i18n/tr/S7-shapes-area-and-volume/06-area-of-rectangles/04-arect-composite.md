@@ -67,5 +67,5 @@ Eren'in evinin planı, beş odasıyla.
 ::: check chk:arect-composite
 1. @fig:arect-composite içindeki L'yi üç parçaya ayırın: 4 m'ye 4 m'lik bir kare, 4 m'ye 3 m'lik bir dikdörtgen ve 5 m'ye 3 m'lik bir dikdörtgen. Alanını yeniden bulun.
 2. 15 cm'ye 10 cm'lik bir fotoğraf, çepeçevre 2 cm genişliğinde bir çerçevenin içindedir. Çerçevenin alanını bulun.
-3. @fig:arect-plan içindeki yatak odasına yeni halı döşeniyor. Halının metrekaresi 20 madenî paradır. Halı kaç paraya mal olur?
+3. @fig:arect-plan içindeki yatak odasına yeni halı döşeniyor. Halının metrekaresi 20 liradır. Halı kaç liraya mal olur?
 :::

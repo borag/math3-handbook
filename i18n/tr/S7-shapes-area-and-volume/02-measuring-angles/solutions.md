@@ -73,7 +73,7 @@ $300^\circ$ için içteki açıyı $360 - 300 = 60$ derece olarak çizin ve dı�
 :::
 
 ::: solution exr:prot-ben-reads
-Açı dar açıdır, bu yüzden $90^\circ$'den küçüktür. Eren yanlış halkayı okumuş. Aynı çentikte öbür halka $180 - 145 = 35$ gösterir, bu yüzden açı $35^\circ$'dir.
+Açı dar açıdır, bu yüzden $90^\circ$'den küçüktür. Eren yanlış halkayı okumuş. Aynı çizgide öbür halka $180 - 145 = 35$ gösterir, bu yüzden açı $35^\circ$'dir.
 :::
 
 ::: solution exr:prot-compass

@@ -10,7 +10,7 @@ Canan'ın uçurtmasının, bir kitap sayfasının ve uzun bir tepsiden kesilmiş
 
 ## Dört kenar
 
-**Dörtgen**, dört kenarı olan bir çokgendir. Dört köşesi ve dört açısı vardır ve dört açısının toplamı $360^\circ$ eder (@prop:prot-four-sides). Bir köşede kesişen iki kenar yan yanadır. Kesişmeyen iki kenar karşılıklı kenarlardır.
+**Dörtgen**, dört kenarı olan bir çokgendir. Dört köşesi ve dört açısı vardır ve dört açısının toplamı $360^\circ$ eder (@prop:prot-four-sides). Bir köşede kesişen iki kenara komşu kenarlar denir. Kesişmeyen iki kenar ise karşılıklı kenarlardır.
 
 İki dörtgeni zaten biliyorsunuz. [[rectangle|Dikdörtgen]], dört dik açısı olan bir dörtgendir. [[square|Kare]], dört dik açısı ve dört eşit kenarı olan bir dörtgendir.
 
@@ -44,9 +44,9 @@ AC doğru parçasını çizin. Paralelkenarı ABC ve CDA üçgenlerine böler. A
 ## Eşkenar dörtgenler ve deltoitler
 
 - **Eşkenar dörtgen**, dört kenarı eşit olan bir dörtgendir.
-- **Deltoit**, iki çift eşit kenarı olan ve her çiftin iki kenarının yan yana olduğu bir dörtgendir.
+- **Deltoit**, iki çift eşit kenarı olan ve her çiftin iki kenarının komşu olduğu bir dörtgendir.
 
-Canan'ın @fig:shp-opening içindeki uçurtmasının üstte yan yana iki kısa kenarı, altta yan yana iki uzun kenarı vardır. Bu yüzden bir deltoittir. İngilizcede deltoidin adı “kite”, yani uçurtmadır: oyuncak adını bu şekilden alır. Eşkenar dörtgen, yana doğru itilmiş bir kareye benzer.
+Canan'ın @fig:shp-opening içindeki uçurtmasının üstte iki kısa komşu kenarı, altta iki uzun komşu kenarı vardır. Bu yüzden bir deltoittir. Deltoit, uçurtma biçimindedir. Eşkenar dörtgen, yana doğru itilmiş bir kareye benzer.
 
 ::: example ex:shp-name-the-shape (Şekle ad verin)
 Bir karonun dört kenarı 3 cm'dir ve açılarından hiçbiri dik açı değildir. Dört kenarı da eşit olduğu için karo bir eşkenar dörtgendir. Kare değildir, çünkü kare için dik açılar gerekir.

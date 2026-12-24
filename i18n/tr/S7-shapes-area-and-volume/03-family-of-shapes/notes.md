@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-Bu bölümdeki adlar, yaklaşık 2300 yıl önce yazılmış olan İskenderiyeli Öklid'in Öğeler adlı kitabından gelir [@oconnor1999c]. Öğeler'in birinci kitabı, Kısım 3'te olduğu gibi, üçgenleri iki biçimde sınıflandırır. Kenarlarına göre bir üçgen eşkenar, ikizkenar ya da çeşitkenardır. Açılarına göre dik açılı, geniş açılı ya da dar açılıdır. Sonra kitap dört kenarlı şekilleri sınıflandırır. Karenin kenarları eşit, açıları diktir. Uzun dikdörtgenin açıları diktir ama kenarlarının hepsi eşit değildir. Eşkenar dörtgenin kenarları eşittir ama açıları dik değildir [@joyce1996c]. Öklid'in tanımları dışlayıcıdır: ona göre kare, uzun dikdörtgen değildir. Bugün matematikçiler, bu bölümün yaptığı gibi, kapsayıcı tanımları kullanır. Çünkü o zaman bütün dikdörtgenler hakkındaki bir ispat, bütün kareleri de kapsar.
+Bu bölümdeki adlar, yaklaşık 2300 yıl önce yazılmış olan İskenderiyeli Öklid'in Elemanlar adlı kitabından gelir [@oconnor1999c]. Elemanlar'ın birinci kitabı, Kısım 3'te olduğu gibi, üçgenleri iki biçimde sınıflandırır. Kenarlarına göre bir üçgen eşkenar, ikizkenar ya da çeşitkenardır. Açılarına göre dik açılı, geniş açılı ya da dar açılıdır. Sonra kitap dört kenarlı şekilleri sınıflandırır. Karenin kenarları eşit, açıları diktir. Uzun dikdörtgenin açıları diktir ama kenarlarının hepsi eşit değildir. Eşkenar dörtgenin kenarları eşittir ama açıları dik değildir [@joyce1996c]. Öklid'in tanımları dışlayıcıdır: ona göre kare, uzun dikdörtgen değildir. Bugün matematikçiler, bu bölümün yaptığı gibi, kapsayıcı tanımları kullanır. Çünkü o zaman bütün dikdörtgenler hakkındaki bir ispat, bütün kareleri de kapsar.
 :::
 
 ## Buradan nereye

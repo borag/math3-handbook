@@ -47,7 +47,7 @@ Bir fotoğrafın uzunluğu 18 cm, yüksekliği 13 cm. Çerçevesi 3 cm genişli�
 :::
 
 ::: exercise exr:perim-cost-garden {level=2}
-Bir bahçenin uzunluğu 15 m, genişliği 8 m. Bir kenarına 2 m genişliğinde bir kapı konuyor ve kenarın geri kalanına çit gerekiyor. Çitin her metresi 10 tutuyor. Çit ne kadar tutar?
+Bir bahçenin uzunluğu 15 m, genişliği 8 m. Bir kenarına 2 m genişliğinde bir kapı konuyor ve kenarın geri kalanına çit gerekiyor. Çitin her metresi 10 lira tutuyor. Çit ne kadar tutar?
 :::
 
 ::: exercise exr:perim-errors {level=2}
@@ -59,7 +59,7 @@ Kenarları 1 cm olan kareler, kenar kenara bir sıra hâlinde diziliyor. (a) 10 
 :::
 
 ::: exercise exr:perim-staircase {level=3}
-(a) @fig:perim-practice-grid içindeki Q şeklinin çevre uzunluğunu bulmak için merdiven hilesini kullanın. (b) Q şekli 1, 2, 3 ve 4 karelik sıralardan oluştuğu gibi, bir merdiven de 1, 2, 3 ve böyle 10'a kadar giden karelik sıralardan oluşuyor ve her karenin kenarı 1 cm. Çevre uzunluğu kaçtır?
+(a) @fig:perim-practice-grid içindeki Q şeklinin çevre uzunluğunu bulmak için merdiven hilesini kullanın. (b) Q şekli 1, 2, 3 ve 4 karelik sıralardan oluşuyor. Aynı biçimde bir merdiven 1, 2, 3 ve böyle devam edip 10 kareye çıkan sıralardan oluşuyor. Her karenin kenarı 1 cm. Çevre uzunluğu kaçtır?
 :::
 
 ::: exercise exr:perim-wall-pen {level=3}

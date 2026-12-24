@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Her üçgenin üç kenarı vardır. Bazen üç kenar eşittir, bazen ikisi eşittir, bazen de hiçbir ikisi eşit değildir. Bu kısımda üçgenleri kenarlarına göre ayıracaksınız ve eşit kenarların açılar hakkında ne söylediğini göreceksiniz.
+Her üçgenin üç kenarı vardır. Bazen üç kenar eşittir, bazen ikisi eşittir, bazen de eşit iki kenar yoktur. Bu kısımda üçgenleri kenarlarına göre ayıracaksınız ve eşit kenarların açılar hakkında ne söylediğini göreceksiniz.
 
 ## Üç tür üçgen
 
@@ -14,28 +14,28 @@ Bir üçgenin üç kenarını cetvelle ölçün. Sonra üç uzunluğu karşıla�
 
 - Üç kenarı eşit olan üçgene **eşkenar üçgen** denir.
 - En az iki kenarı eşit olan üçgene **ikizkenar üçgen** denir.
-- Üç kenarının uzunluğu birbirinden farklı olan üçgene **çeşitkenar üçgen** denir: kenarlarından hiçbir ikisi eşit değildir.
+- Üç kenarının uzunluğu birbirinden farklı olan üçgene **çeşitkenar üçgen** denir: eşit iki kenarı yoktur.
 
-@fig:shp-by-sides her türden bir üçgeni gösteriyor. Eşitlik işaretleri hangi kenarların eşit olduğunu söyler. Çeşitkenar üçgende her kenarın çizgi sayısı farklıdır, bu yüzden hiçbir iki kenar eşit değildir.
+@fig:shp-by-sides her türden bir üçgeni gösteriyor. Eşitlik işaretleri hangi kenarların eşit olduğunu söyler. Çeşitkenar üçgende her kenarın çizgi sayısı farklıdır, bu yüzden eşit iki kenar yoktur.
 
 ::: figure fig:shp-by-sides {fig=s7-shp-by-sides width=0.75}
 Kenarlarına göre ayrılmış üçgenler. Çizgi sayısı aynı olan kenarlar eşittir.
 :::
 
-İkizkenar üçgenin tanımındaki “en az iki” sözlerine bakın. Eşkenar üçgenin üç kenarı eşittir, yani en az iki kenarı eşittir. O hâlde her eşkenar üçgen aynı zamanda bir ikizkenar üçgendir. Yalnızca iki kenarı eşit olan bir ikizkenar üçgende üçüncü kenara taban denir. Tabanın karşısındaki köşeye tepe denir.
+İkizkenar üçgenin tanımındaki “en az iki” sözlerine bakın. Eşkenar üçgenin üç kenarı eşittir, yani en az iki kenarı eşittir. O hâlde her eşkenar üçgen aynı zamanda bir ikizkenar üçgendir. Yalnızca iki kenarı eşit olan bir ikizkenar üçgende üçüncü kenara taban denir. Tabanın karşısındaki köşeye tepe noktası denir.
 
-İngilizcede bu üçgenin adı “isosceles”tir ve “eşit bacaklı” demektir: eşit olan iki kenar bacaklardır.
+“İkizkenar” adı, iki kenarın ikiz gibi eşit olduğunu söyler.
 
 ::: example ex:shp-sort-sides (Ölçerek ayırın)
-Kim üç üçgen ölçüyor. Birincisinin kenarları 5 cm, 5 cm ve 3 cm. İki kenarı eşit, bu yüzden tabanı 3 cm olan bir ikizkenar üçgendir. İkincisinin kenarları 4 cm, 4 cm ve 4 cm. Bu bir eşkenar üçgendir ve aynı zamanda ikizkenardır. Üçüncüsünün kenarları 3 cm, 4 cm ve 5 cm. Hiçbir iki kenarı eşit değil, bu yüzden çeşitkenar üçgendir.
+Kim üç üçgen ölçüyor. Birincisinin kenarları 5 cm, 5 cm ve 3 cm. İki kenarı eşit, bu yüzden tabanı 3 cm olan bir ikizkenar üçgendir. İkincisinin kenarları 4 cm, 4 cm ve 4 cm. Bu bir eşkenar üçgendir ve aynı zamanda ikizkenardır. Üçüncüsünün kenarları 3 cm, 4 cm ve 5 cm. Eşit iki kenarı yok, bu yüzden çeşitkenar üçgendir.
 :::
 
 ## İkizkenar üçgeni katlayın
 
-Müsvedde kâğıdına AB ve AC kenarları eşit olan bir ABC ikizkenar üçgeni çizin ve kesin. AB kenarı AC kenarının üzerine gelecek biçimde katlayın. @fig:shp-iso-fold içindeki (a) resmi, katı A'dan BC üzerindeki M noktasına giden kesikli bir doğru olarak gösteriyor.
+Müsvedde kâğıdına AB ve AC kenarları eşit olan bir ABC ikizkenar üçgeni çizin ve kesin. AB kenarı AC kenarının üzerine gelecek biçimde katlayın. @fig:shp-iso-fold içindeki (a) resmi, kat yerini A'dan BC üzerindeki M noktasına giden kesikli bir doğru olarak gösteriyor.
 
 ::: figure fig:shp-iso-fold {fig=s7-shp-iso-fold width=0.7}
-(a) A'dan M'ye giden kat, ikizkenar üçgenin bir yarısını öbür yarısının üzerine koyar. (b) Bir eşkenar üçgen üç biçimde katlanır.
+(a) A'dan M'ye giden kat yeri boyunca katlayınca ikizkenar üçgenin bir yarısı öbür yarısının üzerine gelir. (b) Bir eşkenar üçgen üç biçimde katlanır.
 :::
 
 ::: proposition prop:shp-iso-base (İkizkenar üçgenin taban açıları)
@@ -46,7 +46,7 @@ Bir ikizkenar üçgende tabanın uç noktalarındaki iki açı eşittir.
 Üçgeni, A'dan geçen ve A'daki açıyı iki eşit parçaya ayıran doğru boyunca katlayın. O zaman AB kenarı AC kenarının üzerine gelir. İki kenar eşittir, bu yüzden B noktası C noktasının üzerine düşer. BM kenarı CM kenarının üzerine düşer, dolayısıyla B'deki açı C'deki açının üzerine düşer ve ona tam oturur. Birbirine tam oturan iki açı eşittir.
 :::
 
-Kat ayrıca M'nin BC'nin orta noktası olduğunu ve katın BC ile dik açı yaptığını gösterir.
+Katlama ayrıca M'nin BC'nin orta noktası olduğunu ve kat yerinin BC ile dik açı yaptığını gösterir.
 
 ::: proposition prop:shp-equi-angles (Eşkenar üçgenin açıları)
 Bir eşkenar üçgenin her açısı $60^\circ$'dir.
@@ -59,7 +59,7 @@ Bir eşkenar üçgenin her açısı $60^\circ$'dir.
 Demek ki bir eşkenar üçgenin kenarları da açıları da eşittir. Bu, üç kenarlı düzgün çokgendir ve Kısım 1'deki tabloda yer alan düzgün üçgendir.
 
 ::: pitfall pit:shp-iso-turned (Eşit kenarlar herhangi bir yöne bakabilir)
-Canan, bir ikizkenar üçgenin tabanı üzerinde durması ve tepesinin yukarıda olması gerektiğini düşünüyor. Ama üçgeni sayfada döndürebilirsiniz ve kenarları uzunluklarını korur. Bir ikizkenar üçgen bacaklarından biri üzerinde yatabilir ya da aşağıya bakabilir. Tabanı bulmak için önce eşit olan iki kenarı arayın. Üçüncü kenar, nerede olursa olsun, tabandır.
+Canan, bir ikizkenar üçgenin tabanı üzerinde durması ve tepesinin yukarıda olması gerektiğini düşünüyor. Ama üçgeni sayfada döndürebilirsiniz ve kenarları uzunluklarını korur. Bir ikizkenar üçgen, eşit kenarlarından biri üzerinde durabilir ya da tepesi aşağıya bakabilir. Tabanı bulmak için önce eşit olan iki kenarı arayın. Üçüncü kenar, nerede olursa olsun, tabandır.
 :::
 
 ::: check chk:shp-sides

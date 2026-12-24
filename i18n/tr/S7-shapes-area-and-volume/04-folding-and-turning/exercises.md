@@ -55,7 +55,7 @@ Kareli kâğıda, kenar kenara birleşen 4 kareden oluşan ve tek bir simetri do
 :::
 
 ::: exercise exr:symm-words {level=2}
-Büyük harflerle yan yana yazdığınızda düşey bir simetri doğrusu olan, en az üç harfli üç sözcük bulun. Yan yana yazdığınızda yatay bir doğrusu olan iki sözcük bulun.
+Büyük harflerle yan yana yazdığınızda düşey bir simetri doğrusu olan, en az üç harfli üç sözcük bulun. Yan yana yazdığınızda yatay bir simetri doğrusu olan iki sözcük bulun.
 :::
 
 ::: exercise exr:symm-clock {level=2}
@@ -79,5 +79,5 @@ Bir sayfaya sığan bir şeklin paralel iki simetri doğrusu olabilir mi? Nedeni
 - Kim'in kelebeğini nasıl yaptığını bir yetişkine anlatın. İki kanat neden birbirine uyar?
 - Birine katlama testini ve ayna testini gösterin. Ayna testi ne zaman daha iyidir?
 - Dikdörtgenin köşegeni neden simetri doğrusu değildir, ama karenin köşegeni simetri doğrusudur?
-- Bir rüzgâr gülüyle doğru simetrisi ile dönme simetrisi arasındaki farkı açıklayın.
+- Bir rüzgâr gülü kullanarak ayna simetrisi ile dönme simetrisi arasındaki farkı açıklayın.
 - Evinizde simetrisi olan beş şey bulun. Her biri için hangi tür simetrisi olduğunu söyleyin.

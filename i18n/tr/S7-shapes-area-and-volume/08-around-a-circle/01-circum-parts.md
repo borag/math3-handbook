@@ -10,13 +10,13 @@ S1'de [[circle|daire]]yle tanıştınız. Dairenin kenarı yuvarlak bir eğridir
 
 ## Merkez, yarıçap ve çap
 
-@fig:circum-parts içindeki (a) resmine bakın. Ortadaki O noktası çemberin **merkez**idir. Merkezden çember üzerindeki bir noktaya giden bir [[line-segment|doğru parçası]], çemberin bir **yarıçap**ıdır. İngilizcede “radius” (yarıçap) sözcüğünün çoğulu “radii”dir. Bir çemberin bütün yarıçapları aynı uzunluktadır ve bu uzunluğa da yarıçap deriz. Onu $r$ ile gösteririz.
+@fig:circum-parts içindeki (a) resmine bakın. Ortadaki O noktası çemberin **merkez**idir. Merkezden çember üzerindeki bir noktaya giden bir [[line-segment|doğru parçası]], çemberin bir **yarıçap**ıdır. “Yarıçap” adı, bu uzunluğun çapın yarısı olduğunu söyler. Bir çemberin bütün yarıçapları aynı uzunluktadır ve bu uzunluğa da yarıçap deriz. Onu $r$ ile gösteririz.
 
 ::: figure fig:circum-parts {fig=s7-circum-parts width=0.9}
 (a) O merkezi ve dört yarıçap. Bütün yarıçaplar aynı uzunluktadır. (b) BC çapı, merkezden geçerek çemberin bir yanından öbür yanına gider. İki yarıçaptan oluşur.
 :::
 
-Şimdi @fig:circum-parts içindeki (b) resmine bakın. BC doğru parçası çemberin bir noktasından başlar, merkezden geçer ve öbür yana gider. Bu, çemberin bir **çap**ıdır. Uzunluğuna da çap deriz ve onu $d$ ile gösteririz. Çap, çemberin en geniş yerindeki genişliğidir. Genişliği 24 cm olan bir tabağın çapı 24 cm'dir.
+Şimdi @fig:circum-parts içindeki (b) resmine bakın. BC doğru parçası çemberin bir noktasından başlar, merkezden geçer ve öbür yana gider. Bu, çemberin bir **çap**ıdır. Uzunluğuna da çap deriz ve onu $d$ ile gösteririz. Çap, çemberin en geniş yerindeki uzaklıktır. Bir tabağın en geniş yeri 24 cm ise çapı 24 cm'dir.
 
 ::: proposition prop:circum-diameter (Çap ve yarıçap)
 Bir çemberin çapı yarıçapının iki katıdır, yarıçapı da çapının yarısıdır:
@@ -28,7 +28,7 @@ $$d = 2 \times r, \qquad r = d \div 2.$$
 :::
 
 ::: example ex:circum-d-and-r (Birinden ötekine)
-Bir madenî paranın yarıçapı 1.25 cm'dir. Çapı $2 \times 1.25 = 2.5$ cm'dir. Yuvarlak bir masanın genişliği 1.2 m'dir. Bu onun çapıdır, bu yüzden yarıçapı $1.2 \div 2 = 0.6$ m, yani 60 cm'dir.
+Bir madenî paranın yarıçapı 1.25 cm'dir. Çapı $2 \times 1.25 = 2.5$ cm'dir. Yuvarlak bir masanın çapı 1.2 m'dir, bu yüzden yarıçapı $1.2 \div 2 = 0.6$ m, yani 60 cm'dir.
 :::
 
 ## Çember çizmek
@@ -59,7 +59,7 @@ Her soruyu dikkatle okuyun. Genişliği 6 cm olan bir tekerleğin çapı 6 cm, y
 
 ::: check chk:circum-parts
 1. Bir çemberin yarıçapı 4.5 cm'dir. Çapı kaç cm'dir?
-2. Yuvarlak bir havuzun genişliği 7 m'dir. Yarıçapı kaç m'dir?
+2. Yuvarlak bir havuzun çapı 7 m'dir. Yarıçapı kaç m'dir?
 3. Çapı 10 cm olan bir çember çizmek için pergeli kaç cm açmalısınız?
-4. Kim, kazıktan çubuğa kadar 2.5 m uzunluğunda bir iple bir çember çiziyor. Çemberinin genişliği kaç m'dir?
+4. Kim, kazıktan çubuğa kadar 2.5 m uzunluğunda bir iple bir çember çiziyor. Çemberinin çapı kaç m'dir?
 :::

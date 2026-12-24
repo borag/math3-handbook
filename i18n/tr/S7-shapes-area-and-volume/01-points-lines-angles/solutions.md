@@ -69,7 +69,7 @@ L'nin 1 dik açısı, T'nin 2, E'nin 4, H'nin 4 ve F'nin 3 dik açısı var. Hep
 :::
 
 ::: solution exr:pla-grid-draw
-Örneğin ilk doğruyu bir ızgara noktasından, 3 kare sağda ve 1 kare yukarıdaki noktaya çizin. Paralel bir doğru, başka bir ızgara noktasından 3 kare sağa ve 1 kare yukarı gider. Dik bir doğru, ilk doğrunun üzerindeki bir noktadan her 3 kare yukarı için 1 kare sola gider. Denetleyici, doğruların kesiştiği köşeye tam oturur.
+Örneğin ilk doğruyu bir ızgara noktasından, 3 kare sağda ve 1 kare yukarıdaki noktaya çizin. Paralel bir doğru, başka bir ızgara noktasından 3 kare sağa ve 1 kare yukarı gider. Dik bir doğru, ilk doğrunun üzerindeki bir noktadan her 3 kare yukarı için 1 kare sola gider. Gönye, doğruların kesiştiği köşeye tam oturur.
 :::
 
 ::: solution exr:pla-more-segments
@@ -77,11 +77,11 @@ L'nin 1 dik açısı, T'nin 2, E'nin 4, H'nin 4 ve F'nin 3 dik açısı var. Hep
 :::
 
 ::: solution exr:pla-robot-east
-(a) L kartı. Doğuya bakan robot saat yönünün tersine çeyrek dönüş yapınca kuzeye bakar, sonra liste daha önceki gibi çalışır. (b) R F F F L F F F. Robot doğuya bakacak şekilde döner, alt satır boyunca 3 kare gider, kuzeye bakacak şekilde döner ve 3 kare yukarı çıkıp bayrağa varır. Bu yolda kaya yoktur.
+(a) T kartı. Doğuya bakan robot saat yönünün tersine çeyrek dönüş yapınca kuzeye bakar, sonra liste daha önceki gibi çalışır. (b) S İ İ İ T İ İ İ. Robot doğuya bakacak şekilde döner, alt satır boyunca 3 kare gider, kuzeye bakacak şekilde döner ve 3 kare yukarı çıkıp bayrağa varır. Bu yolda kaya yoktur.
 :::
 
 ::: solution exr:pla-bad-fold
-Hayır. İkinci kat doğru açıyı iki parçaya böler ama parçalar aynı büyüklükte değildir. Yani biri dik açıdan küçük, öbürü büyüktür. Katın bir yanında dar açı, öbür yanında geniş açı vardır. Birlikte yine bir doğru açı yaparlar.
+Hayır. İkinci kat yeri doğru açıyı iki parçaya böler ama parçalar aynı büyüklükte değildir. Yani biri dik açıdan küçük, öbürü büyüktür. Kat yerinin bir yanında dar açı, öbür yanında geniş açı vardır. Birlikte yine bir doğru açı yaparlar.
 :::
 
 ::: hint exr:pla-handshakes
@@ -97,7 +97,7 @@ Açılara noktanın çevresinde sırayla 1, 2, 3 ve 4 deyin. Bir doğru boyunca 
 :::
 
 ::: solution exr:pla-crossing
-1\. açı dar açı olsun. 1 ve 2. açılar bir doğru açı yapar. 1. açı dik açıdan küçüktür, bu yüzden 2. açı, doğru açının öbür yarısı olan dik açıdan büyüktür. 2. açı aynı zamanda doğru açıdan küçüktür, bu yüzden geniş açıdır. 2 ve 3. açılar da bir doğru açı yapar, bu yüzden 3. açı, 2. açı bir doğru açıdan çıkarılınca kalandır. Bu, 1. açıyla aynı büyüklüktedir, bu yüzden 3. açı dardır. Aynı biçimde 4. açı 2. açıyla aynı büyüklüktedir, bu yüzden geniştir. Yani iki dar açı ve iki geniş açı vardır.
+1\. açı dar açı olsun. 1. ve 2. açılar bir doğru açı yapar. 1. açı dik açıdan küçüktür, bu yüzden 2. açı, doğru açının öbür yarısı olan dik açıdan büyüktür. 2. açı aynı zamanda doğru açıdan küçüktür, bu yüzden geniş açıdır. 2. ve 3. açılar da bir doğru açı yapar, bu yüzden 3. açı, 2. açı bir doğru açıdan çıkarılınca kalandır. Bu, 1. açıyla aynı büyüklüktedir, bu yüzden 3. açı dardır. Aynı biçimde 4. açı 2. açıyla aynı büyüklüktedir, bu yüzden geniştir. Yani iki dar açı ve iki geniş açı vardır.
 :::
 
 ::: hint exr:pla-full-turns

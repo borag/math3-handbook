@@ -15,7 +15,7 @@ reviewed_by: ""
 - Çemberin uzunluğu $C = \pi \times d = 2 \times \pi \times r$'dir (@prop:circum-formula). Çap $d = C \div \pi$'dir.
 - Bir tekerlek her dönüşte bir çember uzunluğu kadar gider: yol = dönüş sayısı $\times C$ (@prop:circum-turns).
 - Bir yarım dairenin eğri kenarı çemberin uzunluğunun yarısıdır, bir çeyrek dairenin eğri kenarı da dörtte biridir. Çevre uzunluğu için düz kenarlar da gerekir.
-- Bir AB doğru parçasının eşit parçaları üzerine çizilen yarım dairelerin toplam uzunluğu, AB üzerine çizilen tek bir yarım dairenin uzunluğuna eşittir (@prop:circum-equal-parts).
+- Bir AB doğru parçasının eşit parçaları üzerine çizilen yarım çemberlerin toplam uzunluğu, AB üzerine çizilen tek bir yarım çemberin uzunluğuna eşittir (@prop:circum-equal-parts).
 
 ## Semboller
 

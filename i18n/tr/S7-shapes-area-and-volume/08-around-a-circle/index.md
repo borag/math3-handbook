@@ -6,12 +6,12 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Eren'in yeni bir bisikleti var. Tekerleklerinin genişliği 50 cm. “Bir tekerlek bir kez döndüğünde bisikletim ne kadar yol gider?” diye soruyor. Canan bir an düşünüyor. “Tekerlek 50 cm genişliğinde, o hâlde belki bunun iki katı, 100 cm.” Kim'in daha iyi bir fikri var: “Hadi ölçelim.”
+Eren'in yeni bir bisikleti var. Tekerleklerinin çapı 50 cm. “Bir tekerlek bir kez döndüğünde bisikletim ne kadar yol gider?” diye soruyor. Canan bir an düşünüyor. “Tekerleğin çapı 50 cm, o hâlde belki bunun iki katı, 100 cm.” Kim'in daha iyi bir fikri var: “Hadi ölçelim.”
 
 Kim, lastiğin yere değdiği noktaya tebeşirle bir işaret koyuyor. Yere de aynı yere bir işaret koyuyor. Eren bisikleti yavaşça ileri itiyor ve tebeşir işareti yeniden yere gelince duruyor. Tekerlek bir tam dönüş yapmıştır. Sonra Canan, yerdeki ilk işaretten ikinci işarete kadar ölçüyor. @fig:circum-opening içindeki resme bakın.
 
 ::: figure fig:circum-opening {fig=s7-circum-opening width=0.8}
-Genişliği 50 cm olan bir tekerlek bir tam tur yuvarlanır. Tebeşir işareti tekerleğin üstünden geçer ve başlangıçtan 157 cm ileride yeniden yere iner.
+Çapı 50 cm olan bir tekerlek bir tam tur yuvarlanır. Tebeşir işareti tekerleğin üstünden geçer ve başlangıçtan 157 cm ileride yeniden yere iner.
 :::
 
 “157 cm!” diyor Canan. “Bu, 50 cm'nin üç katından fazla.” Yerdeki uzunluk, lastiğin tekerleğin çevresini tam dolanan uzunluğudur.
@@ -29,8 +29,8 @@ Bu bölümde şunları öğreneceksiniz:
 
 ## Başlamadan önce
 
-[[circle|Daire]]yi S1, Bölüm 10'dan biliyorsunuz. Bölüm 5'te bir şeklin [[perimeter|çevre uzunluğu]]nu, yani şeklin etrafını tam dolanan uzunluğu buldunuz ve eğri bir şekli bir iple ölçtünüz. Ondalık sayıları doğal sayılarla ve ondalık sayılarla çarpabilir (S6, Bölüm 5), bir ondalık sayıyı bir ondalık sayıya bölebilir (S6, Bölüm 6) ve bir ondalık sayıyı yuvarlayabilirsiniz (S6, Bölüm 3). Yanınızda bir pergel, bir cetvel, bir ip ve konserve kutusu, tabak, madenî para gibi birkaç yuvarlak nesne bulundurun.
+[[circle|Daire]]yi S1, Bölüm 10'dan biliyorsunuz. Bölüm 5'te bir şeklin [[perimeter|çevre uzunluğu]]nu, yani şeklin etrafını tam dolanan uzunluğu buldunuz ve eğri bir şekli bir iple ölçtünüz. Ondalık gösterimleri doğal sayılarla ve ondalık gösterimlerle çarpabilir (S6, Bölüm 5), bir ondalık gösterimi bir ondalık gösterime bölebilir (S6, Bölüm 6) ve bir ondalık gösterimi yuvarlayabilirsiniz (S6, Bölüm 3). Yanınızda bir pergel, bir cetvel, bir ip ve konserve kutusu, tabak, madenî para gibi birkaç yuvarlak nesne bulundurun.
 
 ::: note {for=parents}
-Bu bölüm iple ve yuvarlamayla başlar, böylece çocuk kuralı görmeden önce uzunluğu görür. Çocuk sonra, etrafının uzunluğu genişliğine bölününce her çemberde hemen hemen aynı sayının, 3'ten biraz büyük bir sayının çıktığını görür. Bu sayının adını söylemeden önce çocuğun onu evdeki gerçek nesnelerden bulmasına fırsat verin. Sık yapılan hatalar, kural çapı isterken yarıçapı 3.14 ile çarpmak ve yarım dairenin düz kenarını unutmaktır. 3.14 ile bulunan cevaplar yakındır, kesin değildir; bu yüzden kitap bunların yanına “yaklaşık” yazar.
+Bu bölüm iple ve yuvarlamayla başlar, böylece çocuk kuralı görmeden önce uzunluğu görür. Çocuk sonra, etrafının uzunluğu çapına bölününce her çemberde hemen hemen aynı sayının, 3'ten biraz büyük bir sayının çıktığını görür. Bu sayının adını söylemeden önce çocuğun onu evdeki gerçek nesnelerden bulmasına fırsat verin. Sık yapılan hatalar, kural çapı isterken yarıçapı 3.14 ile çarpmak ve yarım dairenin düz kenarını unutmaktır. 3.14 ile bulunan cevaplar yakındır, kesin değildir; bu yüzden kitap bunların yanına “yaklaşık” yazar.
 :::

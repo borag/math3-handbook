@@ -10,7 +10,7 @@ Bir kutunun, bir zarın ve bir çadırın düz yüzleri vardır.
 
 ## Bir cismin parçaları
 
-@fig:nets-parts içindeki küpe bakın. Her yüz bir karedir. İki yüz bir çizgi boyunca kesişir. Bu çizgi, cismin bir **ayrıt**ıdır. Üç ayrıt küpün bir köşesinde kesişir. Ayrıtların buluştuğu bu noktaya cismin bir **köşe**si denir. (İngilizcede köşe “vertex”, birden fazla köşe “vertices” diye söylenir.)
+@fig:nets-parts içindeki küpe bakın. Her yüz bir karedir. İki yüz bir çizgi boyunca kesişir. Bu çizgi, cismin bir **ayrıt**ıdır. Üç ayrıt küpün bir köşesinde kesişir. Ayrıtların buluştuğu bu noktaya cismin bir **köşe**si denir.
 
 ::: figure fig:nets-parts {fig=s7-nets-parts width=0.45}
 Bir yüzü boyalı, bir ayrıtı kalın çizilmiş ve bir köşesi noktayla işaretlenmiş bir küp. Kesikli çizgiler, göremediğiniz arka ayrıtlardır.

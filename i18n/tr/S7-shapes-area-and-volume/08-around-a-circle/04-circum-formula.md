@@ -59,10 +59,10 @@ $$\text{yol} = \text{dönüş sayısı} \times C.$$
 :::
 
 ::: example ex:circum-bike-100 (Eren'in tekerleğinin 100 dönüşü)
-Eren'in tekerleğinin çapı 50 cm'dir, bu yüzden çemberinin uzunluğu yaklaşık $3.14 \times 50 = 157$ cm'dir. 100 dönüşte $100 \times 157 = 15\,700$ cm, yani 157 m gider. Tekerlek 1 km'de kaç kez döner? Bir kilometre 100 000 cm'dir ve $100\,000 \div 157$ yaklaşık 636.9'dur. Demek ki tekerlek yaklaşık 637 kez döner.
+Eren'in tekerleğinin çapı 50 cm'dir, bu yüzden çevresinin uzunluğu yaklaşık $3.14 \times 50 = 157$ cm'dir. 100 dönüşte $100 \times 157 = 15\,700$ cm, yani 157 m gider. Tekerlek 1 km'de kaç kez döner? Bir kilometre 100 000 cm'dir ve $100\,000 \div 157$ yaklaşık 636.9'dur. Demek ki tekerlek yaklaşık 637 kez döner.
 :::
 
-Ölçüm tekerleği, uzun uzaklıkları ölçmek için bu fikri kullanır. @fig:circum-trundle içindeki resme bakın. Tekerleğin çapı 31.8 cm olduğundan çemberinin uzunluğu yaklaşık $3.14 \times 31.8 = 99.852$ cm'dir. Bu, 1 m'den 2 mm'den daha az kısadır. Tekerlek her dönüşte bir kez tık sesi çıkarır, bu yüzden her tık 1 m eder. Bir oyun alanının uzunluğunu ölçmek için tekerleği boyunca itin ve tıkları sayın.
+Ölçüm tekerleği, uzun uzaklıkları ölçmek için bu fikri kullanır. @fig:circum-trundle içindeki resme bakın. Tekerleğin çapı 31.8 cm olduğundan çevresinin uzunluğu yaklaşık $3.14 \times 31.8 = 99.852$ cm'dir. Bununla 1 m arasındaki fark 2 mm'den azdır. Tekerlek her dönüşte bir kez tık sesi çıkarır, bu yüzden her tık 1 m eder. Bir oyun alanının uzunluğunu ölçmek için tekerleği boyunca itin ve tıkları sayın.
 
 ::: figure fig:circum-trundle {fig=s7-circum-trundle width=0.8}
 Çapı 31.8 cm olan bir ölçüm tekerleği. 1 m sonra ve 2 m sonra tık sesi çıkarır. Burada iki buçuk tur atmıştır ve işareti en üsttedir.
@@ -71,6 +71,6 @@ Eren'in tekerleğinin çapı 50 cm'dir, bu yüzden çemberinin uzunluğu yaklaş
 ::: check chk:circum-formula
 1. Çapı 6 cm olan bir çemberin ve yarıçapı 6 cm olan bir çemberin uzunluğunu bulun. 3.14 kullanın.
 2. Çapı 21 cm olan bir çemberin uzunluğunu bulmak için $\frac{22}{7}$ kullanın.
-3. Yuvarlak bir havuzun çemberinin uzunluğu 31.4 m'dir. Havuzun genişliği kaç metredir?
-4. Bir tekerleğin çemberinin uzunluğu 2 m'dir. 1 km'de kaç kez döner?
+3. Yuvarlak bir havuzun çevresinin uzunluğu 31.4 m'dir. Havuzun çapı kaç metredir?
+4. Bir tekerleğin çevresinin uzunluğu 2 m'dir. 1 km'de kaç kez döner?
 :::

@@ -10,7 +10,7 @@ Bir üçgenin, bir karenin ve Canan'ın uçurtmasının kenarlarının hepsi dü
 
 ## Çokgen nedir?
 
-**Çokgen**, kenarları denen düz [[line-segment|doğru parçalarından]] oluşan, düzlemsel ve kapalı bir şekildir. İki kenarın kesiştiği nokta çokgenin bir [[vertex-of-angle|köşesidir]]. Bir şeklin çokgen olması için şu dört koşulun dördü de sağlanmalıdır:
+**Çokgen**, [[line-segment|doğru parçalarından]] oluşan, düzlemsel ve kapalı bir şekildir. Bu doğru parçalarına çokgenin kenarları denir. İki kenarın kesiştiği nokta çokgenin bir [[vertex-of-angle|köşesidir]]. Bir şeklin çokgen olması için şu dört koşulun dördü de sağlanmalıdır:
 
 1. şekil düzlemseldir, sayfadaki bir çizim gibi;
 2. bütün kenarları düzdür;
@@ -35,7 +35,7 @@ Bir çokgene kenar sayısına göre ad veririz. Üç kenarlı bir çokgen üçge
 3, 4, 5, 6 ve 8 kenarlı çokgenler. Her köşe bir noktayla işaretlenmiştir.
 :::
 
-İngilizcede bu adlar, sayılar için kullanılan eski sözcüklerden gelir: “tri” üç, “penta” beş, “hexa” altı, “octa” sekiz demektir.
+Bu adlar sayılardan gelir: üç, üçgen; beş, beşgen; altı, altıgen; sekiz, sekizgen.
 
 ::: proposition prop:shp-sides-corners (Kenarlar ve köşeler)
 Bir çokgenin köşe sayısı kenar sayısına eşittir.
@@ -63,7 +63,7 @@ Eren, @fig:shp-regular içindeki (b) resminde yer alan altıgene bakıp şöyle 
 
 ## Düzgün bir çokgenin açıları
 
-Bölüm 2'de bir üçgenin açılarının toplamının $180^\circ$ olduğunu (@prop:prot-triangle-sum) ve dört kenarlı bir şeklin açılarının toplamının $360^\circ$ olduğunu (@prop:prot-four-sides) bulmuştunuz. Aynı fikir çentiği olmayan her çokgen için işe yarar. Bir köşeden, yanında olmayan bütün köşelere doğrular çizin. Bunlar çokgeni üçgenlere ayırır. 5 kenarlı bir çokgen 3 üçgen, 6 kenarlı bir çokgen 4 üçgen verir. Her seferinde üçgen sayısı kenar sayısından ikisi azdır. Düzgün çokgende bütün açılar eşittir, bu yüzden toplamı açı sayısına böleriz.
+Bölüm 2'de bir üçgenin açılarının toplamının $180^\circ$ olduğunu (@prop:prot-triangle-sum) ve dört kenarlı bir şeklin açılarının toplamının $360^\circ$ olduğunu (@prop:prot-four-sides) bulmuştunuz. Aynı fikir çentiği olmayan her çokgen için işe yarar. Bir köşeden, ona komşu olmayan bütün köşelere doğru parçaları çizin. Bunlar çokgeni üçgenlere ayırır. 5 kenarlı bir çokgen 3 üçgen, 6 kenarlı bir çokgen 4 üçgen verir. Her seferinde üçgen sayısı kenar sayısından ikisi azdır. Düzgün çokgende bütün açılar eşittir, bu yüzden toplamı açı sayısına böleriz.
 
 ::: example ex:shp-regular-angles (Düzgün beşgenin açısı)
 Düzgün bir beşgen 3 üçgen verir, bu yüzden açılarının toplamı $3 \times 180 = 540$ derecedir. Beş açısının her biri $540 \div 5 = 108$ derecedir. Tablo öbür düzgün çokgenleri gösteriyor.

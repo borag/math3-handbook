@@ -60,7 +60,7 @@ Eren, iki geniş açısı olan, $100^\circ$ ve $95^\circ$'lik bir üçgen çizme
 
 ## Dört kenarlı ve daha fazla kenarlı şekiller
 
-Dört kenarlı bir şeklin dört açısı vardır. @fig:prot-polygons içindeki (a) resminde olduğu gibi bir köşeden karşısındaki köşeye bir doğru çizin. Bu doğru bir köşegendir. Şekli iki üçgene böler.
+Dört kenarlı bir şeklin dört açısı vardır. @fig:prot-polygons içindeki (a) resminde olduğu gibi bir köşeden karşısındaki köşeye bir doğru parçası çizin. Bu doğru parçası bir köşegendir. Şekli iki üçgene böler.
 
 ::: figure fig:prot-polygons {fig=s7-prot-polygons width=0.95}
 (a) Bir köşegen dört kenarlı bir şekli iki üçgene böler, bu yüzden açıları $2 \times 180^\circ = 360^\circ$ eder. (b) Bir köşeden çizilen iki köşegen beş kenarlı bir şekli üç üçgene böler, bu yüzden açıları $3 \times 180^\circ = 540^\circ$ eder.

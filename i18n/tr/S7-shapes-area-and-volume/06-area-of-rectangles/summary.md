@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bir dikdörtgenin alanı, iki uzunluk da aynı birimle verildiğinde uzunluk çarpı genişliktir (@prop:arect-area). Bu, uzunluklar doğal sayı, ondalık sayı ya da kesir olduğunda geçerlidir. Bir karenin alanı kenar çarpı kenardır.
+- Bir dikdörtgenin alanı, iki uzunluk da aynı birimle verildiğinde uzunluk çarpı genişliktir (@prop:arect-area). Bu, uzunluklar doğal sayı, ondalık gösterim ya da kesir olduğunda geçerlidir. Bir karenin alanı kenar çarpı kenardır.
 - Metrekare, kenarları 1 m olan bir karenin alanıdır. $1\ \text{m}^2 = 100 \times 100 = 10\,000\ \text{cm}^2$ (@prop:arect-square-metre) ve $1\ \text{cm}^2 = 100\ \text{mm}^2$.
 - Hektar, 100 m'ye 100 m'lik bir karedir: $1\ \text{ha} = 10\,000\ \text{m}^2$. Kilometrekare, 1 km'ye 1 km'lik bir karedir: $1\ \text{km}^2 = 100\ \text{ha} = 1\,000\,000\ \text{m}^2$.
 - Alanı daha küçük bir birime çevirmek için çarpın, daha büyük bir birime çevirmek için bölün. Alan için adım, uzunluk için olan adımın kendisiyle çarpımıdır.

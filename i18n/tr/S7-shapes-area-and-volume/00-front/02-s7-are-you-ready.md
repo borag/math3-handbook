@@ -26,7 +26,7 @@ Cevaplar kitabın sonundadır (@sec:s7-answers). Her cevabın yanında, o fikri 
 12. $3.14 \times 10$, $3.14 \times 100$ ve $3.14 \times 2$ işlemlerini yapın.
 13. $2.5 \times 4$, $1.5 \times 6$ ve $0.5 \times 0.5$ işlemlerini yapın.
 14. $31.4 \div 10$ ve $12.6 \div 4$ işlemlerini yapın.
-15. 3.1416 sayısını iki ondalık basamağa yuvarlayın, 28.26 sayısını da en yakın doğal sayıya yuvarlayın.
+15. 3.1416 sayısını yüzde birler basamağına yuvarlayın, 28.26 sayısını da en yakın doğal sayıya yuvarlayın.
 
 ::: figure fig:s7-ready-shapes {fig=s7-ready-shapes width=1}
 Test için şekiller. (a) A'dan F'ye kadar harflerle gösterilen altı geometrik şekil. A uzun bir dikdörtgendir. B bir köşesi üzerinde duran bir üçgendir. C bir dairedir. D döndürülmüş bir karedir. E dik köşeli bir üçgendir. F dik duran bir dikdörtgendir. (b) P'den S'ye kadar harflerle gösterilen dört geometrik cisim: bir silindir, bir küp, bir koni ve bir küre.

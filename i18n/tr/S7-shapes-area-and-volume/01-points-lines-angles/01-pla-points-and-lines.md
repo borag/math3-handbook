@@ -47,13 +47,13 @@ Bu yüzden bir usta, düz bir duvarı işaretlemek için yalnızca iki kazığa 
 Kim dört yıldızı birleştiriyor. Her yıldızı öbür yıldızların her biriyle birleştirebilir. Kaç doğru parçası olur? @fig:pla-count-segments cevabı 2, 3, 4 ve 5 nokta için gösteriyor.
 
 ::: figure fig:pla-count-segments {fig=s7-pla-count-segments width=0.8}
-Her nokta çifti bir doğru parçasıyla birleştirilmiş. Noktalardan hiçbir üçü bir doğru üzerinde değil.
+Her nokta çifti bir doğru parçasıyla birleştirilmiş. Noktaların herhangi üçü aynı doğru üzerinde değil.
 :::
 
 Doğru parçalarını resim olmadan da sayabiliriz.
 
 ::: proposition prop:pla-count-segments (Doğru parçalarını saymak)
-Hiçbir üçü bir doğru üzerinde olmayan bazı noktalar alın ve her nokta çiftini bir doğru parçasıyla birleştirin. $n$ nokta olduğunda $n \times (n - 1) \div 2$ doğru parçası vardır.
+Herhangi üçü aynı doğru üzerinde olmayan bazı noktalar alın ve her nokta çiftini bir doğru parçasıyla birleştirin. $n$ nokta olduğunda $n \times (n - 1) \div 2$ doğru parçası vardır.
 :::
 
 ::: proof (Neden işe yarar)
@@ -65,5 +65,5 @@ Kim'in 4 yıldızı için kural $4 \times 3 \div 2 = 6$ doğru parçası verir. 
 ::: check chk:pla-points
 1. 6 cm uzunluğunda bir PQ doğru parçası çizin. Sonra QP ışınını çizin. Ok başı hangi yöne bakıyor?
 2. Bir doğru, bir doğru parçasından daha uzun mudur? Nedenini söyleyin.
-3. Bir gölün yakınında altı kasaba var ve bunlardan hiçbir üçü bir doğru üzerinde değil. Her kasaba çiftini bir yol birleştiriyor. Kaç yol var?
+3. Bir gölün yakınında altı kasaba var ve bunların herhangi üçü aynı doğru üzerinde değil. Her kasaba çiftini bir yol birleştiriyor. Kaç yol var?
 :::

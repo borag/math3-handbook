@@ -39,7 +39,7 @@ Bu, bir merdivenin yaptığı gibi soldan sağa doğru inen basamaklı her şeki
 :::
 
 ::: proposition prop:perim-staircase (Merdiven hilesi)
-Bir dikdörtgen alın ve bir köşesinden basamaklar kesin, öyle ki basamakların kenarları yatay ya da düşey gitsin. O zaman geriye kalan şeklin çevre uzunluğu dikdörtgeninkiyle aynıdır.
+Bir dikdörtgen alın ve bir köşesinden, kenarları yatay ya da düşey olan basamaklar kesin. O zaman geriye kalan şeklin çevre uzunluğu dikdörtgeninkiyle aynıdır.
 :::
 
 ::: proof (Neden işe yarar)
@@ -69,5 +69,5 @@ Kim, merdiven hilesini köşeleri dik olan her şekil için kullanıyor. Ama bir
 ::: check chk:perim-l-shapes
 1. Bir L şeklinin alt kenarı 12 m, sol kenarı 8 m, üst kenarı 5 m ve sağ kenarı 3 m. İki eksik kenarı ve çevre uzunluğunu bulun.
 2. Bir şeklin basamakları bir köşededir ve 9 cm'ye 4 cm'lik bir dikdörtgenin içine sığar. Çevre uzunluğu kaçtır?
-3. 10 cm'ye 6 cm'lik bir kartın alt kenarının ortasından 3 cm'lik bir kare kesiliyor, öyle ki boşluk karta 3 cm girsin. Kartın çevre uzunluğu şimdi kaçtır?
+3. 10 cm'ye 6 cm'lik bir kartın alt kenarının ortasından, kenarı 3 cm olan bir kare kesiliyor. Kartın çevre uzunluğu şimdi kaçtır?
 :::

@@ -12,9 +12,11 @@ Bu kitap, okulda 3. ile 5. sınıflar arasındaki bir çocuk için ve ilkokul ge
 
 Bölüm 1-4 şekiller hakkındadır. Bölüm 1 açıyı, kollarının uzunluğu olarak değil, bir dönüş miktarı olarak kurar. Bölüm 2 açıları derece ile ölçer ve bir üçgenin açılarının birlikte bir doğru açı oluşturduğunu bulur. Bölüm 3 dörtgenleri bir soy ağacına yerleştirir: kare özel bir dikdörtgendir, dikdörtgen de özel bir paralelkenardır. Bölüm 4 simetriyi katlayarak ve döndürerek bulur.
 
-Bölüm 5-11 ölçüler hakkındadır: çevre uzunluğu (Bölüm 5), bir dikdörtgenin metrekare cinsinden ve ondalık gösterimli kenarlarla alanı (Bölüm 6) ve paralelkenarın, üçgenin ve yamuğun alanları (Bölüm 7). Hiçbir formül nedensiz gelmez: şekli kesin, parçaları yer değiştirin ve alanı bilinen bir şekil elde edin. Bölüm 8 ve 9'da çocuk yuvarlak nesneleri iple ölçer, çemberin uzunluğunun çapın 3 katından biraz fazla olduğunu bulur ve bir dairenin dilimlerini dikdörtgene yakın bir şekil olacak biçimde dizer. Bölüm 10 ve 11'de kutular küplerle doldurulur ve açılıp açınımlara dönüştürülür.
+Bölüm 5-11 ölçüler hakkındadır: çevre uzunluğu (Bölüm 5), bir dikdörtgenin metrekare cinsinden ve ondalık gösterimli kenarlarla alanı (Bölüm 6) ve paralelkenarın, üçgenin ve yamuğun alanları (Bölüm 7). Hiçbir formül nedensiz gelmez: şekli kesin, parçaların yerini değiştirin ve alanı bilinen bir şekil elde edin. Bölüm 8 ve 9'da çocuk yuvarlak nesneleri iple ölçer, çemberin uzunluğunun çapın 3 katından biraz fazla olduğunu bulur ve bir dairenin dilimlerini dikdörtgene yakın bir şekil olacak biçimde dizer. Bölüm 10 ve 11'de kutular küplerle doldurulur ve açılıp açınımlara dönüştürülür.
 
 $\pi$ sayısı bir ölçüm olarak girer ve yaklaşık 3.14'tür. Kitap, $\pi$ sayısının 3 ile 4 arasında olduğunu gösterir. Ancak aynı sayının her çember için geçerli olduğunun ispatı ve dairenin alanının ispatı S12 (Geometri ve Dönüşümler) kitabını bekler.
+
+Türkiye'de açı ölçme, üçgen çeşitleri, dikdörtgenin çevre uzunluğu ve alanı 5. sınıfta işlenir. Yamuğun ve dairenin alanı ile dikdörtgenler prizmasının açınımı, yüzey alanı ve hacmi 7. sınıf konularıdır.
 
 ## Üç sık güçlük
 
@@ -22,7 +24,7 @@ Bu hatalar çocuklarda da yetişkinlerde de yaygındır ve zayıf bir öğrencin
 
 - Çevre uzunluğu ile alan birbirine karışır. Birçok öğrenci, çevre uzunluğu aynı olan iki şeklin alanının da aynı olduğunu düşünür. Bölüm 6, çevre uzunlukları aynı ama alanları farklı dikdörtgenler gösterir. Sorun: “Bu bir çit mi, yoksa bir halı mı? O hâlde cevap cm cinsinden mi, $\text{cm}^2$ cinsinden mi?”
 - Yükseklik üçgenin dışına düşer. Geniş açılı bir üçgende kısa bir kenara çizilen yükseklik şeklin dışındadır. Bölüm 7, yüksekliğe ulaşmak için taban doğrusunu uzatır. Sorun: “Yüksekliğin dik köşesi nerede?”
-- cm, $\text{cm}^2$ ve $\text{cm}^3$ birimleri birbirine benzer görünür. $1\ \text{m}^2$ değerini $100\ \text{cm}^2$ olarak çeviren bir çocuk, bir metrekarenin 100'er kareli 100 satırdan oluştuğunu unutur. Sorun: “Bir kenar boyunca kaç küçük kare sığar? Kaç sıra var?”
+- cm, $\text{cm}^2$ ve $\text{cm}^3$ birimleri birbirine benzer görünür. $1\ \text{m}^2$ değerini $100\ \text{cm}^2$ olarak çeviren bir çocuk, bir metrekarenin yüzer kareli 100 satırdan oluştuğunu unutur. Sorun: “Bir kenar boyunca kaç küçük kare sığar? Kaç sıra var?”
 
 ## Nasıl yardım edebilirsiniz
 

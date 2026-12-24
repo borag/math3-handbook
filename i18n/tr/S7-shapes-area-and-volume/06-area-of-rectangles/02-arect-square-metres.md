@@ -15,7 +15,7 @@ Kenarları 1 m olan bir karenin alanına **metrekare** denir. Bunu $1\ \text{m}^
 Bir metrekarede kaç santimetrekare var? Birçok çocuk 100 der, çünkü 1 m, 100 cm'dir. Bunun neden yanlış olduğunu görmek için @fig:arect-square-metre içindeki resme bakın.
 
 ::: figure fig:arect-square-metre {fig=s7-arect-square-metre width=0.6}
-Kenarları 100 cm olan bir metrekare, 10 satırda 10'ar tane 10 cm'ye 10 cm'lik bloğa bölünmüş. Köşedeki blok 100 santimetrekareye bölünmüş.
+Kenarları 100 cm olan bir metrekare, 10 satırda onar tane 10 cm'ye 10 cm'lik bloğa bölünmüş. Köşedeki blok 100 santimetrekareye bölünmüş.
 :::
 
 ::: proposition prop:arect-square-metre (Metrekare ve santimetrekare)
@@ -47,7 +47,7 @@ Tarlalar, çiftlikler ve parklar odalardan çok daha büyüktür. Bunlar için h
 Kentler, göller ve ülkeler için kilometrekare kullanırız. Kenarları 1 km olan bir karenin alanına **kilometrekare** denir. Bunu $1\ \text{km}^2$ diye yazarız. Kenarları 1000 m olduğu için $1000 \times 1000 = 1\,000\,000\ \text{m}^2$ eder. @fig:arect-hectare içindeki (b) resmi, kilometrekarenin her satırda 10 hektar olan 10 satır olduğunu da gösterir: $1\ \text{km}^2 = 100\ \text{ha}$.
 
 ::: example ex:arect-field (Hektar cinsinden bir tarla)
-Bir pirinç tarlası 250 m uzunluğunda ve 120 m genişliğindedir. Alanı $250 \times 120 = 30\,000\ \text{m}^2$ olur. Bir hektar $10\,000\ \text{m}^2$ olduğu için tarla $30\,000 \div 10\,000 = 3$ ha'dır.
+Bir çeltik tarlası 250 m uzunluğunda ve 120 m genişliğindedir. Alanı $250 \times 120 = 30\,000\ \text{m}^2$ olur. Bir hektar $10\,000\ \text{m}^2$ olduğu için tarla $30\,000 \div 10\,000 = 3$ ha'dır.
 :::
 
 ## Birim merdiveni

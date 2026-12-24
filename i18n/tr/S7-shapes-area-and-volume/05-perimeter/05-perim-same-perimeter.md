@@ -44,7 +44,7 @@ Kareli kâğıtta kenarları tam santimetre olan ve çevre uzunluğu 20 cm olan 
 
 Beşinin de çevre uzunluğu aynı, 20 cm. Ama S3, Bölüm 9'da yaptığınız gibi her birinin içindeki kareleri sayın: 9, 16, 21, 24 ve 25.
 
-Uzun ince dikdörtgen yalnızca 9 kare alır. Kare ise 25 kare alır, yaklaşık üç kat fazla. Yani aynı çit, farklı miktarda toprağı içine alabilir. İçerideki karelerin sayısı şeklin [[area|alanıdır]] ve Bölüm 6'da onu bir çarpmayla bulursunuz. Orada karenin neden en çok yeri aldığını da görürsünüz.
+Uzun ince dikdörtgen yalnızca 9 kare alır. Kare ise 25 kare alır, yani yaklaşık üç katı. Yani aynı çit, farklı miktarda toprağı içine alabilir. İçerideki karelerin sayısı şeklin [[area|alanıdır]] ve Bölüm 6'da onu bir çarpmayla bulursunuz. Orada karenin neden en çok yeri aldığını da görürsünüz.
 
 ## On iki kare, farklı çitler
 
@@ -55,7 +55,7 @@ Her biri aynı 12 adet 1 cm'lik kareden yapılmış üç dikdörtgen. Çevre uzu
 :::
 
 ::: example ex:perim-twelve-squares (Aynı kareler)
-Her dikdörtgenin içinde 12 kare var. Çevre uzunlukları $2 \times (12 + 1) = 26$ cm, $2 \times (6 + 2) = 16$ cm ve $2 \times (4 + 3) = 14$ cm'dir. Uzun ince dikdörtgen, 4'e 3'lük dikdörtgenden yaklaşık iki kat fazla çit ister.
+Her dikdörtgenin içinde 12 kare var. Çevre uzunlukları $2 \times (12 + 1) = 26$ cm, $2 \times (6 + 2) = 16$ cm ve $2 \times (4 + 3) = 14$ cm'dir. Uzun ince dikdörtgene, 4'e 3'lük dikdörtgenin yaklaşık iki katı çit gerekir.
 :::
 
 Demek ki çevre uzunluğu ile alan iki ayrı ölçüdür ve biri öbürünü söylemez.

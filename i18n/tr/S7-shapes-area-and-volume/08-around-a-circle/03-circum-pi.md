@@ -39,7 +39,7 @@ $$3 \times d < C < 4 \times d, \qquad \text{yani} \qquad 3 < \pi < 4.$$
 
 ## Giderek yaklaşmak
 
-Altıgen 3 verdi. $\pi$'ye daha çok yaklaşmak için daha çok kenar kullanın. @fig:circum-polygons içindeki resme bakın. Her şeklin bütün köşeleri, genişliği 1 m olan bir çemberin üzerindedir. Şeklin kenarı ne kadar çoksa çembere o kadar iyi oturur ve çevre uzunluğu çemberin uzunluğuna o kadar yaklaşır.
+Altıgen 3 verdi. $\pi$'ye daha çok yaklaşmak için daha çok kenar kullanın. @fig:circum-polygons içindeki resme bakın. Her şeklin bütün köşeleri, çapı 1 m olan bir çemberin üzerindedir. Şeklin kenarı ne kadar çoksa çembere o kadar iyi oturur ve çevre uzunluğu çemberin uzunluğuna o kadar yaklaşır.
 
 ::: figure fig:circum-polygons {fig=s7-circum-polygons width=0.8}
 Genişliği 1 m olan bir çemberin içinde 6, 12 ve 24 kenarlı düzgün çokgenler. Çevre uzunlukları yaklaşık 3.00 m, 3.11 m ve 3.13 m'dir.
@@ -51,9 +51,9 @@ Genişliği 1 m olan bir çemberin içinde 6, 12 ve 24 kenarlı düzgün çokgen
 
 $\pi$'nin basamakları hiç bitmez ve hiçbir düzen içinde tekrarlanmaz. Sayı şöyle başlar:
 $$\pi = 3.14159265\ldots$$
-Hiçbir kesir ve sonu olan hiçbir ondalık sayı $\pi$'ye tam olarak eşit değildir. Bu kitapta ona yakın iki sayı kullanırız:
+Hiçbir kesir ve sonu olan hiçbir ondalık gösterim $\pi$'ye tam olarak eşit değildir. Bu kitapta ona yakın iki sayı kullanırız:
 
-- $\pi \approx 3.14$, 2 ondalık basamağa yuvarlanmış hâli;
+- $\pi \approx 3.14$, yüzde birler basamağına yuvarlanmış hâli;
 - $\pi \approx \frac{22}{7}$, yani $3\frac{1}{7}$ ya da yaklaşık 3.1429. Çap 7'nin bir katı olduğunda kullanması kolaydır.
 
 $\approx$ işareti “yaklaşık eşittir” anlamına gelir. 3.14 ya da $\frac{22}{7}$ ile bulunan bir cevap yakındır ama kesin değildir. Ölçme işleri için yeterince yakındır.
@@ -65,5 +65,5 @@ Pi sayısı 3.14 değildir. Ondan biraz büyüktür: 3.14159... $C = 3.14 \times
 ::: check chk:circum-pi
 1. Bir çemberin çapı 10 cm'dir. Kural kullanmadan söyleyin: çemberin uzunluğu hangi iki uzunluk arasındadır?
 2. Hangisi $\pi$'ye daha yakındır: 3.14 mü, $\frac{22}{7}$ mi? 3.14159 basamaklarını kullanın.
-3. 12 eşit kenarlı bir şeklin köşeleri, genişliği 2 m olan bir çemberin üzerindedir. Şeklin çevre uzunluğu yaklaşık 6.21 m'dir. Çemberin uzunluğu 6.21 m'den fazla mı, az mı? Neden?
+3. 12 eşit kenarlı bir şeklin köşeleri, çapı 2 m olan bir çemberin üzerindedir. Şeklin çevre uzunluğu yaklaşık 6.21 m'dir. Çemberin uzunluğu 6.21 m'den fazla mı, az mı? Neden?
 :::

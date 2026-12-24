@@ -15,7 +15,7 @@ Bu kitabı tek başınıza okuyabilirsiniz, çünkü bütün soruların cevaplar
 Bu kitap bir şekli üç yolla ölçer. @fig:s7-front-measures bunları bir bahçe ve bir kutu için gösteriyor.
 
 ::: figure fig:s7-front-measures {fig=s7-front-measures width=0.9}
-Üç ölçü. (a) 6 birim uzunluğunda ve 4 birim genişliğinde bir bahçe. Bahçenin çevresinden bir çit geçer ve çitin uzunluğu 20 birimdir. (b) Aynı bahçe, 6'şar kareli 4 satır hâlinde dizilmiş 24 birim kareyle kaplanmış. (c) Birim küplerle dolu bir kutu: her biri 4'er küplü 3 satırdan oluşan 2 kat, toplam 24 küp.
+Üç ölçü. (a) 6 birim uzunluğunda ve 4 birim genişliğinde bir bahçe. Bahçenin çevresinden bir çit geçer ve çitin uzunluğu 20 birimdir. (b) Aynı bahçe, altışar kareli 4 satır hâlinde dizilmiş 24 birim kareyle kaplanmış. (c) Birim küplerle dolu bir kutu: her biri dörder küplü 3 satırdan oluşan 2 kat, toplam 24 küp.
 :::
 
 - Çevre uzunluğu bir uzunluktur ve santimetre ya da metreyle ölçülür. Bölüm 5 çevre uzunluğunu anlatır, Bölüm 8 bir dairenin çevresini dolaşır.

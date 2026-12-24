@@ -10,7 +10,7 @@ Kareleri saymak bir tahmin verir ama bir kural vermez. Bölüm 7'de bir şekli k
 
 ## Daire dilimleri
 
-Yuvarlak bir keki merkezden kenara doğru tekrar tekrar keserseniz dilimler elde edersiniz. **Daire dilimi**, bir dairenin merkezden kenara giden iki doğru arasında kalan parçasıdır. İki düz kenarı dairenin yarıçaplarıdır, üçüncü kenarı ise dairenin bir parçasıdır.
+Yuvarlak bir keki merkezden kenara doğru tekrar tekrar keserseniz dilimler elde edersiniz. **Daire dilimi**, bir dairenin merkezden kenara giden iki doğru arasında kalan parçasıdır. İki düz kenarı dairenin yarıçaplarıdır, üçüncü kenarı ise çemberin bir parçasıdır (yay).
 
 @fig:disc-sectors içindeki (a) resminde bir daire, birbirinin aynısı olan 8 daire dilimine kesilmiş. Bunlardan biri çerçevelenmiş. Her daire diliminin merkezdeki açısı $360^\circ \div 8 = 45^\circ$'dir. (b) resminde daire 16 daire dilimine kesilmiş ve her birinin açısı $22.5^\circ$'dir.
 

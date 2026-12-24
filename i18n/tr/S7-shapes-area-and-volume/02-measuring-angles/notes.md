@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-Biliyor musunuz? Babil'de, bugün Irak olan topraklarda, insanlar yaklaşık 4000 yıl önce sayıları kil tabletlere yazıyordu. Bizim 10'arlı gruplarla saydığımız gibi onlar 60'ar 60'ar sayıyordu [@oconnor2000z]. Onların 60'lı gruplarını bugün de bir dakikada 60 saniye ve bir saatte 60 dakika sayarken kullanıyoruz. Bir üçgenin açılarının iki dik açı oluşturduğunun ispatı da eskidir. Yunan yazar Eudemos, bunu Pisagor'un izleyicilerinin ispatladığını söylemiştir. Onların ispatı, bu bölümdeki gibi, bir köşeden karşı kenara paralel bir doğru çiziyordu [@heath1921v1]. Öklid aynı bilgiyi yaklaşık 2300 yıl önce Öğeler adlı kitabına koydu.
+Biliyor musunuz? Babil'de, bugün Irak olan topraklarda, insanlar yaklaşık 4000 yıl önce sayıları kil tabletlere yazıyordu. Bizim onarlı gruplarla saydığımız gibi onlar altmışar altmışar sayıyordu [@oconnor2000z]. Onların 60'lı gruplarını bugün de bir dakikada 60 saniye ve bir saatte 60 dakika sayarken kullanıyoruz. Bir üçgenin açılarının iki dik açı oluşturduğunun ispatı da eskidir. Yunan yazar Eudemos, bunu Pisagor'un izleyicilerinin ispatladığını söylemiştir. Onların ispatı, bu bölümdeki gibi, bir köşeden karşı kenara paralel bir doğru çiziyordu [@heath1921v1]. Öklid aynı bilgiyi yaklaşık 2300 yıl önce Elemanlar adlı kitabına koydu.
 :::
 
 ## Buradan nereye
@@ -16,4 +16,4 @@ Bölüm 3'te üçgenleri açılarına göre ayıracaksınız: dik açılı üçg
 
 ## Çocukla birlikte okuyan yetişkin için
 
-Çocukların geometriyi nasıl öğrendiğine dair araştırmalar, açı fikrinin yavaş geliştiğini gösteriyor. Çocuk önce açıyı bir şeklin köşesi olarak, sonra bir çift kol olarak, ancak daha sonra bir dönüş olarak görür [@clements2014]. Açılış hikâyesi en yaygın yanlışı hedefler: kolları daha uzun olan açının daha büyük olduğu inancı. Bedenle yapılan dönüşler, kâğıt dilimleri ve ölçmeden önce yapılan tahminlerle açı dersleri için fikirler [@vandewalle2019] içinde yer alır. Evde kâğıt bir açı yapıcı hazırlayın: iki karton şeridi bir ucundan çatal çiviyle birleştirin. Onu dik açı, $45^\circ$'lik açı ve doğru açı gösterecek biçimde açın ve çocuktan her birini ölçmeden önce tahmin etmesini isteyin.
+Çocukların geometriyi nasıl öğrendiğine dair araştırmalar, açı fikrinin yavaş geliştiğini gösteriyor. Çocuk önce açıyı bir şeklin köşesi olarak, sonra bir çift kol olarak, ancak daha sonra bir dönüş olarak görür [@clements2014]. Açılış hikâyesi en yaygın yanlışı hedefler: kolları daha uzun olan açının daha büyük olduğu inancı. Bedenle yapılan dönüşler, kâğıt dilimleri ve ölçmeden önce yapılan tahminlerle açı dersleri için fikirler [@vandewalle2019] içinde yer alır. Evde açıları göstermek için basit bir araç yapın: iki karton şeridi bir ucundan maşalı raptiyeyle birleştirin. Onu dik açı, $45^\circ$'lik açı ve doğru açı gösterecek biçimde açın ve çocuktan her birini ölçmeden önce tahmin etmesini isteyin.

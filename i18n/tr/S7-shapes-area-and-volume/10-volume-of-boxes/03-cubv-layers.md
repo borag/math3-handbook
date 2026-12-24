@@ -31,7 +31,7 @@ Kutunun taban yüzünün alanı $l \times w$ olduğu için hacim, aynı zamanda 
 :::
 
 ::: proof (Neden işe yarar)
-Uzunlukları santimetre cinsinden doğal sayı alın. Uzunluk boyunca bir sırada 1 cm'lik $l$ küp vardır. Bir katmanda böyle $w$ sıra vardır, yani $l \times w$ küp vardır. Kutuda böyle $h$ katman vardır, yani $l \times w \times h$ küp vardır ve her küp $1\ \text{cm}^3$'tür. Uzunluklar ondalık sayıysa küpleri 1 mm'lik küpler gibi daha küçük küplere bölün ve aynı biçimde sayın. Kural değişmez.
+Uzunlukları santimetre cinsinden doğal sayı alın. Uzunluk boyunca bir sırada 1 cm'lik $l$ küp vardır. Bir katmanda böyle $w$ sıra vardır, yani $l \times w$ küp vardır. Kutuda böyle $h$ katman vardır, yani $l \times w \times h$ küp vardır ve her küp $1\ \text{cm}^3$'tür. Uzunluklar ondalık gösterimse küpleri 1 mm'lik küpler gibi daha küçük küplere bölün ve aynı biçimde sayın. Kural değişmez.
 :::
 
 Sonucun birimi, uzunlukların biriminin küpüdür. Santimetre cinsinden uzunluklar santimetreküp, metre cinsinden uzunluklar metreküp verir.
@@ -46,7 +46,7 @@ Sonucun birimi, uzunlukların biriminin küpüdür. Santimetre cinsinden uzunluk
 
 Bir küpün üç uzunluğu da aynıdır. Ayrıtları $s$ olan bir küpün hacmi $V = s \times s \times s$'tür. Ayrıtları 5 cm olan bir küpün hacmi $5 \times 5 \times 5 = 125\ \text{cm}^3$'tür.
 
-Üç uzunluğu istediğiniz sırayla çarpabilirsiniz, bu yüzden kolay bir sıra seçin. 25 cm'ye 7 cm'ye 4 cm olan bir kutu için önce $25 \times 4 = 100$, sonra $100 \times 7 = 700\ \text{cm}^3$ bulun.
+Üç uzunluğu istediğiniz sırayla çarpabilirsiniz, bu yüzden kolay bir sıra seçin. Ayrıtları 25 cm, 7 cm ve 4 cm olan bir kutu için önce $25 \times 4 = 100$, sonra $100 \times 7 = 700\ \text{cm}^3$ bulun.
 
 @fig:cubv-room içindeki odanın hacmi $4 \times 3 \times 2.5 = 30\ \text{m}^3$'tür. Bu, @sec:cubv-cubic-units kısmındaki sayımın cevabıdır ve tek bir çarpmayla bulunur.
 
@@ -73,7 +73,7 @@ Sözle: yükseklik, hacmin taban alanına bölümüdür.
 :::
 
 ::: proof (Neden işe yarar)
-@prop:cubv-box gereğince $V = (l \times w) \times h$ olur. Bölme çarpmayı geri alır, bu yüzden $V \div (l \times w) = h$ olur.
+@prop:cubv-box gereğince $V = (l \times w) \times h$ olur. Bölme, çarpmanın ters işlemidir, bu yüzden $V \div (l \times w) = h$ olur.
 :::
 
 Bir küp için, kendisiyle üç kez çarpıldığında hacmi veren sayıyı bulmanız gerekir. @fig:cubv-missing (b) içindeki küpün hacmi $64\ \text{cm}^3$'tür. Ayrıtları sırayla deneyin: $3 \times 3 \times 3 = 27$ çok küçüktür, $4 \times 4 \times 4 = 64$ olur. Demek ki ayrıt 4 cm'dir.

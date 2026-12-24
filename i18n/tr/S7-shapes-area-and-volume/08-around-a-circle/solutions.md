@@ -8,15 +8,15 @@ reviewed_by: ""
 
 ::: answer chk:circum-parts
 1. Çap $2 \times 4.5 = 9$ cm'dir.
-2. Havuz 7 m genişliğinde, bu yüzden çapı 7 m ve yarıçapı $7 \div 2 = 3.5$ m'dir.
+2. Havuzun çapı 7 m, bu yüzden yarıçapı $7 \div 2 = 3.5$ m'dir.
 3. Pergelin açıklığı yarıçaptır. Yarıçap $10 \div 2 = 5$ cm'dir.
-4. Kazıktan uzanan ip yarıçaptır ve 2.5 m'dir. Bu yüzden çemberin genişliği $2 \times 2.5 = 5$ m'dir.
+4. Kazıktan uzanan ip yarıçaptır ve 2.5 m'dir. Bu yüzden çemberin çapı $2 \times 2.5 = 5$ m'dir.
 :::
 
 ::: answer chk:circum-measure
 1. Çemberin uzunluğu ipin uzunluğudur: 1.9 m.
 2. Tekerlek bir turda bir çember uzunluğu kadar yol alır, bu yüzden çemberin uzunluğu 63 cm'dir.
-3. $28.3 \div 9 = 3.144\ldots$ olur; bu, 2 ondalık basamağa yuvarlanınca 3.14'tür.
+3. $28.3 \div 9 = 3.144\ldots$ olur; bu, yüzde birler basamağına yuvarlanınca 3.14'tür.
 4. Lastik bant, nesnenin etrafına sarılınca gerilir, çıkarınca kısalır. O zaman cetvel üzerinde, nesnenin etrafındaki hâlinden kısa olur ve uzunluk yanlış çıkar.
 :::
 
@@ -36,8 +36,8 @@ reviewed_by: ""
 ::: answer chk:circum-parts-of-circles
 1. Eğri kenar $3.14 \times 20 \div 2 = 31.4$ cm'dir. Çevre uzunluğu $31.4 + 20 = 51.4$ cm'dir.
 2. Tam çemberin uzunluğu $2 \times 3.14 \times 2 = 12.56$ cm'dir. Dörtte biri 3.14 cm'dir. İki yarıçapla birlikte çevre uzunluğu $3.14 + 2 + 2 = 7.14$ cm'dir.
-3. İki yuvarlak uç, genişliği 60 m olan bir çember oluşturur: $3.14 \times 60 = 188.4$ m. Bir tur $100 + 100 + 188.4 = 388.4$ m'dir.
-4. @prop:circum-equal-parts uyarınca bu, 6 cm genişliğinde tek bir yarım daireyle aynıdır: $3.14 \times 6 \div 2 = 9.42$ cm.
+3. İki yuvarlak uç, çapı 60 m olan bir çember oluşturur: $3.14 \times 60 = 188.4$ m. Bir tur $100 + 100 + 188.4 = 388.4$ m'dir.
+4. @prop:circum-equal-parts uyarınca bu, çapı 6 cm olan tek bir yarım çemberle aynıdır: $3.14 \times 6 \div 2 = 9.42$ cm.
 :::
 
 ::: solution exr:circum-name-parts
@@ -68,7 +68,7 @@ Cevaplar nesnelere göre değişir. Her $C \div d$ değeri 3.0 ile 3.3 arasında
 :::
 
 ::: solution exr:circum-practice-shapes
-(a) Yarım daire 4 cm genişliğindedir, bu yüzden eğri kenarı $3.14 \times 4 \div 2 = 6.28$ cm'dir. Düz kenarlar $6 + 4 + 6 = 16$ cm'dir. Çevre uzunluğu $16 + 6.28 = 22.28$ cm'dir. (b) Eğri kenar $2 \times 3.14 \times 10 \div 4 = 15.7$ cm'dir ve iki yarıçap 20 cm'dir. Çevre uzunluğu 35.7 cm'dir. (c) Üç düz kenar 12 cm'dir ve ısırık biçimindeki eğri kenar 6.28 cm'dir. Çevre uzunluğu 18.28 cm'dir. (d) Her eğri kenar, yarıçapı 4 cm olan bir çeyrek dairedir: $2 \times 3.14 \times 4 \div 4 = 6.28$ cm. Yaprağın bunlardan ikisi vardır, bu yüzden çevre uzunluğu 12.56 cm'dir.
+(a) Yarım dairenin çapı 4 cm'dir, bu yüzden eğri kenarı $3.14 \times 4 \div 2 = 6.28$ cm'dir. Düz kenarlar $6 + 4 + 6 = 16$ cm'dir. Çevre uzunluğu $16 + 6.28 = 22.28$ cm'dir. (b) Eğri kenar $2 \times 3.14 \times 10 \div 4 = 15.7$ cm'dir ve iki yarıçap 20 cm'dir. Çevre uzunluğu 35.7 cm'dir. (c) Üç düz kenar 12 cm'dir ve ısırık biçimindeki eğri kenar 6.28 cm'dir. Çevre uzunluğu 18.28 cm'dir. (d) Her eğri kenar, yarıçapı 4 cm olan bir çeyrek dairedir: $2 \times 3.14 \times 4 \div 4 = 6.28$ cm. Yaprağın bunlardan ikisi vardır, bu yüzden çevre uzunluğu 12.56 cm'dir.
 :::
 
 ::: solution exr:circum-wheel-km
@@ -88,11 +88,11 @@ Uç, yarıçapı 10 cm olan bir çemberi bir saatte bir kez dolaşır: $2 \times
 :::
 
 ::: solution exr:circum-pencil
-Bir sarım $22 \div 10 = 2.2$ cm'dir. Bu, kalemin çemberinin uzunluğudur. Çap $2.2 \div \frac{22}{7} = 2.2 \times \frac{7}{22} = 0.7$ cm, yani 7 mm'dir.
+Bir sarım $22 \div 10 = 2.2$ cm'dir. Bu, kalemin çevresinin uzunluğudur. Çap $2.2 \div \frac{22}{7} = 2.2 \times \frac{7}{22} = 0.7$ cm, yani 7 mm'dir.
 :::
 
 ::: solution exr:circum-arcs-unequal
-Kim'in yolu $3.14 \times 2 \div 2 + 3.14 \times 4 \div 2 + 3.14 \times 6 \div 2 = 3.14 + 6.28 + 9.42 = 18.84$ cm'dir. Canan'ın yolu $3.14 \times 12 \div 2 = 18.84$ cm'dir. İkisi aynıdır. Her küçük eğri kenar, $\pi$ çarpı kendi parçasının 2'ye bölümüdür. Bunları topladığınızda $\pi$ çarpı her parçayı toplamış olursunuz, bu da $\pi$ çarpı bütün parçaların toplamıdır. Parçalar birlikte, büyüklükleri ne olursa olsun, AB'yi oluşturur. Bu yüzden parçalar nasıl olursa olsun toplam $\pi \times AB \div 2$'dir.
+Kim'in yolu $3.14 \times 2 \div 2 + 3.14 \times 4 \div 2 + 3.14 \times 6 \div 2 = 3.14 + 6.28 + 9.42 = 18.84$ cm'dir. Canan'ın yolu $3.14 \times 12 \div 2 = 18.84$ cm'dir. İkisi aynıdır. Her küçük yarım çemberin uzunluğu, $\pi$ ile çapının çarpımının yarısıdır. Bunları topladığınızda $\pi$ çarpı her parçayı toplamış olursunuz, bu da $\pi$ çarpı bütün parçaların toplamıdır. Parçalar birlikte, büyüklükleri ne olursa olsun, AB'yi oluşturur. Bu yüzden parçalar nasıl olursa olsun toplam $\pi \times AB \div 2$'dir.
 :::
 
 ::: solution exr:circum-rope

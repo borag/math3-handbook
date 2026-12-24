@@ -47,7 +47,7 @@ A, deltoit: 1 doğru, eşit kenarların kesiştiği iki köşeden geçer. B, eş
 :::
 
 ::: solution exr:symm-which-turn
-B, eşkenar dörtgen: mertebe 2. C, paralelkenar: mertebe 2. E, düzgün sekizgen: mertebe 8. F, artı işareti: mertebe 4. A deltoidinin ve D okunun dönme simetrisi yoktur: kendi üzerlerine ancak tam dönüşten sonra otururlar.
+B, eşkenar dörtgen: mertebe 2. C, paralelkenar: mertebe 2. E, düzgün sekizgen: mertebe 8. F, artı işareti: mertebe 4. A deltoidinin ve D okunun dönme simetrisi yoktur: kendileriyle ancak tam dönüşten sonra çakışırlar.
 :::
 
 ::: solution exr:symm-complete-grid
@@ -75,7 +75,7 @@ Mertebe $360 \div 40 = 9$'dur. En küçük dönüşün $70^\circ$ olması mümk�
 :::
 
 ::: solution exr:symm-triangle-lines
-Kim haklıdır. Bir üçgenin simetri doğrusu bir köşeden geçer ve o köşedeki iki kenarı üst üste getirir. Demek ki bu iki kenarın uzunluğu aynıdır. İki simetri doğrusu iki eşit kenar çifti verir, bu yüzden üç kenar da eşittir. O zaman üçgen eşkenardır ve 2 değil, 3 doğrusu vardır.
+Kim'in dediği doğrudur. Bir üçgenin simetri doğrusu bir köşeden geçer ve o köşedeki iki kenarı üst üste getirir. Demek ki bu iki kenarın uzunluğu aynıdır. İki simetri doğrusu iki eşit kenar çifti verir, bu yüzden üç kenar da eşittir. O zaman üçgen eşkenardır ve 2 değil, 3 doğrusu vardır.
 :::
 
 ::: solution exr:symm-cut-snowflake
@@ -87,7 +87,7 @@ Bir doğru: T şekli, yan yana üç kare ve ortadakinin altında bir kare. İki 
 :::
 
 ::: solution exr:symm-words
-Örneğin MOM, WOW, TOOT ve AHA sözcüklerinin düşey bir simetri doğrusu vardır. Her harf simetrik olmalı ve sözcük sağdan da aynı okunmalıdır. BOX, HIDE, CODE, DICE ve ECHO sözcüklerinin yatay bir simetri doğrusu vardır, çünkü harflerinin her birinin yatay bir simetri doğrusu vardır.
+Örneğin AMA, OTO, TAT ve MUM sözcüklerinin düşey bir simetri doğrusu vardır. Her harf simetrik olmalı ve sözcük sağdan da aynı okunmalıdır. DEDE, BEBEK ve KOKO sözcüklerinin yatay bir simetri doğrusu vardır, çünkü harflerinin her birinin yatay bir simetri doğrusu vardır.
 :::
 
 ::: solution exr:symm-clock
@@ -95,7 +95,7 @@ Bir doğru: T şekli, yan yana üç kare ve ortadakinin altında bir kare. İki 
 :::
 
 ::: solution exr:symm-one-line-turn
-Simetri doğrusuna $\ell$ deyin. Şekli merkezi etrafında $120^\circ$ döndürün. Şekil kendi üzerine oturur ve $\ell$ doğrusu yeni bir doğruya gider. Yeni doğru, döndürülmüş şeklin, yani aynı şeklin simetri doğrusudur. Aynı biçimde $240^\circ$'lik dönüş üçüncü bir doğru verir. Üç doğru üç farklı yönü gösterir, bu yüzden farklı doğrulardır.
+Simetri doğrusuna $\ell$ deyin. Şekli merkezi etrafında $120^\circ$ döndürün. Şekil kendisiyle çakışır ve $\ell$ doğrusu yeni bir doğruya gider. Yeni doğru, döndürülmüş şeklin, yani aynı şeklin simetri doğrusudur. Aynı biçimde $240^\circ$'lik dönüş üçüncü bir doğru verir. Üç doğru üç farklı yönü gösterir, bu yüzden farklı doğrulardır.
 :::
 
 ::: solution exr:symm-two-lines-angle

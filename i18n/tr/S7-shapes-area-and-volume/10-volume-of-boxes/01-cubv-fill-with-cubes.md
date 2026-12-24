@@ -10,7 +10,7 @@ Her cisim yer kaplar. Bir tuğla bir zardan daha fazla yer kaplar ve bir odanın
 
 ## Hacim ve birim küp
 
-Bir cismin kapladığı yerin miktarına cismin **hacim**i denir. Bir alanı ölçmek için kareleri sayarsınız. Bir hacmi ölçmek için küpleri sayarsınız. @fig:cubv-unit-cube içindeki resme bakın. Kenarları 1 cm olan bir kare, alanın birimidir. Ayrıtları 1 cm olan bir küp, hacmin bir birimidir. Altı yüzünün hepsi 1 cm'ye 1 cm'lik karedir.
+**Hacim**, bir cismin kapladığı yerin miktarıdır. Bir alanı ölçmek için kareleri sayarsınız. Bir hacmi ölçmek için küpleri sayarsınız. @fig:cubv-unit-cube içindeki resme bakın. Kenarları 1 cm olan bir kare, alanın birimidir. Ayrıtları 1 cm olan bir küp, hacmin bir birimidir. Altı yüzünün hepsi 1 cm'ye 1 cm'lik karedir.
 
 ::: figure fig:cubv-unit-cube {fig=s7-cubv-unit-cube width=0.55}
 (a) Kenarları 1 cm olan bir kare: alanı 1 santimetrekaredir. (b) Ayrıtları 1 cm olan bir küp: hacmi 1 santimetreküptür.

@@ -23,13 +23,13 @@ Bu bölümde şunları öğreneceksiniz:
 - bir cismin hacmini, onu dolduran küpleri, görmediğiniz küpleri de sayarak bulmak;
 - santimetreküp ve metreküp birimlerini kullanmak ve birinden ötekine geçmek;
 - bir kutunun hacmini uzunluğundan, genişliğinden ve yüksekliğinden bulmak ve hacimden eksik bir uzunluğu bulmak;
-- bir tankın ya da şişenin içindeki yer için litre ve mililitre kullanmak;
+- bir kabın ya da şişenin içindeki yer için litre ve mililitre kullanmak;
 - kutulardan oluşan bir cismin hacmini toplayarak ve çıkararak bulmak;
 - her uzunluk iki katına çıkarıldığında hacme ne olduğunu söylemek.
 
 ## Başlamadan önce
 
-S1, Bölüm 10'dan [[cube|küp]]ü ve diğer [[solid-shape|geometrik cisimler]]i biliyorsunuz. Bir cismin her düz yüzeyinin bir [[face|yüz]] olduğunu da biliyorsunuz. S4, Bölüm 10'da suyu [[litre|litre]] ve [[millilitre|mililitre]] ile ölçtünüz. Bölüm 6'da bir dikdörtgenin [[area|alan]]ını uzunluk çarpı genişlik olarak buldunuz; santimetrekare ve [[square-metre|metrekare]] birimlerini kullandınız. Üç sayıyı istediğiniz sırayla çarpabilirsiniz ve ondalık sayıları çarpabilirsiniz (S6, Bölüm 5). Birbirine oturan birkaç küçük küp, bir cetvel, bir kutu ve bir sürahi su hazırlayın.
+S1, Bölüm 10'dan [[cube|küp]]ü ve diğer [[solid-shape|geometrik cisimler]]i biliyorsunuz. Bir cismin her düz yüzeyinin bir [[face|yüz]] olduğunu da biliyorsunuz. S4, Bölüm 10'da suyu [[litre|litre]] ve [[millilitre|mililitre]] ile ölçtünüz. Bölüm 6'da bir dikdörtgenin [[area|alan]]ını uzunluk çarpı genişlik olarak buldunuz; santimetrekare ve [[square-metre|metrekare]] birimlerini kullandınız. Üç sayıyı istediğiniz sırayla çarpabilirsiniz ve ondalık gösterimleri çarpabilirsiniz (S6, Bölüm 5). Birbirine oturan birkaç küçük küp, bir cetvel, bir kutu ve bir sürahi su hazırlayın.
 
 ::: note {for=parents}
 Hacim, çocuk için alandan daha zordur, çünkü bir cismin resmi onun bir kısmını gizler. Bu bölüm gerçek küplerle başlar. Her cismi çocukla birlikte kurun ve cismi bozmadan önce küpleri sayın. Çocuk sonra bir kutuyu katmanlara ayırarak sayar ve bu katman sayımı uzunluk çarpı genişlik çarpı yükseklik kuralına dönüşür. Sık yapılan hatalar şunlardır: yalnızca görünen küpleri saymak, üç uzunluğu çarpmak yerine toplamak ve cm, cm² ile cm³'ü birbirine karıştırmak. Çocuğun, boyutları bilinen bir kutuya su doldurmasına izin verin; böylece 1 litre ile 1000 santimetreküpün aynı şey olduğunu görür.

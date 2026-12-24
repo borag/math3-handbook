@@ -1,5 +1,5 @@
 ---
-title: Kare kâğıtta şekiller ve parçalardan oluşan şekiller
+title: Kareli kâğıtta şekiller ve parçalardan oluşan şekiller
 source: content/S7-shapes-area-and-volume/07-cut-and-move/05-cutm-grids-and-pieces.md
 source_hash: "f42eff00"
 translator: agent:tr-claude-sonnet-5-5-2026-12

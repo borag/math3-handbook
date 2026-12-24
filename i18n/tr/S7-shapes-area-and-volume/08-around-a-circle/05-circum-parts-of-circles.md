@@ -44,7 +44,7 @@ Kenarı izleyin. İki yan kenar 1.5 m'dir, alt kenar 1 m'dir. Üst kısım, çap
 
 ## Bir koşu pisti
 
-Bir koşu pistinin iki düz kısmı ve iki yuvarlak ucu vardır. Her uç bir yarım dairedir, bu yüzden iki uç birlikte bir tam daire oluşturur. @fig:circum-track içindeki resme bakın. 1. kulvarda her düz kısım 85 m uzunluğundadır ve yuvarlak uçların çapı 70 m'dir.
+Bir koşu pistinin iki düz kısmı ve iki yuvarlak ucu vardır. Her uç bir yarım çemberdir, bu yüzden iki uç birlikte bir tam çember oluşturur. @fig:circum-track içindeki resme bakın. 1. kulvarda her düz kısım 85 m uzunluğundadır ve yuvarlak uçların çapı 70 m'dir.
 
 ::: figure fig:circum-track {fig=s7-circum-track width=0.85}
 Düz kısımları 85 m olan bir pist. 1. kulvarın yuvarlak uçlarının çapı 70 m, 2. kulvarınki 72 m'dir. Kulvarlar gerçekte olduğundan daha geniş çizilmiştir. 2. kulvar, 1. kulvardan ileride başlar.
@@ -54,27 +54,27 @@ Düz kısımları 85 m olan bir pist. 1. kulvarın yuvarlak uçlarının çapı 
 
 Bu yüzden bir yarışta 2. kulvardaki koşucu, 1. kulvardaki koşucudan yaklaşık 6.28 m ileride başlar. Dışa doğru her kulvar çapa 2 m, tura 6.28 m ekler.
 
-## Birçok küçük yarım daire
+## Birçok küçük yarım çember
 
-@fig:circum-arcs içindeki resme bakın. A ile B arası 8 cm'dir. Kim, A'dan B'ye tek bir büyük yarım daire boyunca gider. Canan, AB'yi 2 eşit parçaya böler ve her birinin üzerine bir yarım daire çizer. Eren, AB'yi 4 eşit parçaya böler. Hangi çocuğun yolu en kısadır?
+@fig:circum-arcs içindeki resme bakın. A ile B arası 8 cm'dir. Kim, A'dan B'ye tek bir büyük yarım çember boyunca gider. Canan, AB'yi 2 eşit parçaya böler ve her birinin üzerine bir yarım çember çizer. Eren, AB'yi 4 eşit parçaya böler. Hangi çocuğun yolu en kısadır?
 
 ::: figure fig:circum-arcs {fig=s7-circum-arcs width=0.8}
-A'dan B'ye, arası 8 cm olan üç yol: çapı 8 cm olan bir yarım daire, çapı 4 cm olan iki yarım daire ve çapı 2 cm olan dört yarım daire. Her yol yaklaşık 12.56 cm uzunluğundadır.
+A'dan B'ye, arası 8 cm olan üç yol: çapı 8 cm olan bir yarım çember, çapı 4 cm olan iki yarım çember ve çapı 2 cm olan dört yarım çember. Her yol yaklaşık 12.56 cm uzunluğundadır.
 :::
 
-Kim'in yolu yaklaşık $3.14 \times 8 \div 2 = 12.56$ cm'dir. Canan'ın yolu, çapı 4 cm olan iki yarım dairedir: $2 \times 3.14 \times 4 \div 2 = 12.56$ cm. Eren'in yolu, çapı 2 cm olan dört yarım dairedir: $4 \times 3.14 \times 2 \div 2 = 12.56$ cm. Üç yolun uzunluğu da aynıdır.
+Kim'in yolu yaklaşık $3.14 \times 8 \div 2 = 12.56$ cm'dir. Canan'ın yolu, çapı 4 cm olan iki yarım çemberdir: $2 \times 3.14 \times 4 \div 2 = 12.56$ cm. Eren'in yolu, çapı 2 cm olan dört yarım çemberdir: $4 \times 3.14 \times 2 \div 2 = 12.56$ cm. Üç yolun uzunluğu da aynıdır.
 
-::: proposition prop:circum-equal-parts (Eşit parçalar üzerindeki yarım daireler)
-Bir AB doğru parçasını eşit parçalara bölün ve her parçanın üzerine bir yarım daire çizin. Eğri kenarların uzunlukları toplamı, AB üzerindeki tek bir yarım dairenin uzunluğuna, yani $\pi \times AB \div 2$'ye eşittir.
+::: proposition prop:circum-equal-parts (Eşit parçalar üzerindeki yarım çemberler)
+Bir AB doğru parçasını eşit parçalara bölün ve her parçanın üzerine bir yarım çember çizin. Bu yarım çemberlerin uzunlukları toplamı, AB üzerindeki tek bir yarım çemberin uzunluğuna, yani $\pi \times AB \div 2$'ye eşittir.
 :::
 
 ::: proof (Neden işe yarar)
-$n$ eşit parça olsun. Her parçanın uzunluğu $AB \div n$'dir, bu yüzden her küçük yarım dairenin eğri kenarı $\pi \times (AB \div n) \div 2$'dir. Bunlardan $n$ tane vardır ve $n$ çarpı $AB \div n$, $AB$ eder. Böylece hepsi birlikte $\pi \times AB \div 2$ uzunluğundadır, yani büyük yarım daireyle aynıdır.
+$n$ eşit parça olsun. Her parçanın uzunluğu $AB \div n$'dir, bu yüzden her küçük yarım çemberin uzunluğu $\pi \times (AB \div n) \div 2$'dir. Bunlardan $n$ tane vardır ve $n$ çarpı $AB \div n$, $AB$ eder. Böylece hepsi birlikte $\pi \times AB \div 2$ uzunluğundadır, yani büyük yarım çemberle aynıdır.
 :::
 
 ::: check chk:circum-parts-of-circles
 1. Çapı 20 cm olan bir yarım dairenin çevre uzunluğunu bulun.
 2. Yarıçapı 2 cm olan bir çeyrek dairenin çevre uzunluğunu bulun.
 3. Bir pistin düz kısımları 100 m, yuvarlak uçlarının çapı 60 m'dir. Bir tur kaç metredir?
-4. A ile B arası 6 cm'dir. A'dan B'ye 3 eşit yarım daireden oluşan yolun uzunluğu ne kadardır?
+4. A ile B arası 6 cm'dir. A'dan B'ye 3 eşit yarım çemberden oluşan yolun uzunluğu ne kadardır?
 :::

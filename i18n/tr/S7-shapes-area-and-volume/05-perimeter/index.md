@@ -16,7 +16,7 @@ Eren, “Bahçe 6 m ve 4 m,” diyor. “O hâlde $6 + 4 = 10$ m çit lazım.”
 
 Kim cevap vermiyor. Bir köşede duruyor ve tarhın kenarı boyunca yürüyor. 1 m'lik adımlarını sayıyor: önde 6, yanda yukarı doğru 4, arkada 6 ve öbür yanda aşağı doğru 4. “20 m yürüdüm,” diyor, “ve başladığım yere döndüm.”
 
-Kim haklı. Bir çit, dört kenarın her biri boyunca çepeçevre gider ve Eren bunlardan yalnızca ikisini saymış. Bir şeklin çepeçevre uzunluğunun bir adı var: çevre uzunluğu. Bu bölümde üçgenlerden basamaklı bahçelere kadar birçok şeklin çevre uzunluğunu bulacaksınız. Aynı çevre uzunluğuna sahip iki şeklin farklı büyüklükte yer kaplayabildiğini de göreceksiniz.
+Kim'in dediği doğru. Bir çit, dört kenarın her biri boyunca çepeçevre gider ve Eren bunlardan yalnızca ikisini saymış. Bir şeklin çepeçevre uzunluğunun bir adı var: çevre uzunluğu. Bu bölümde üçgenlerden basamaklı bahçelere kadar birçok şeklin çevre uzunluğunu bulacaksınız. Aynı çevre uzunluğuna sahip iki şeklin farklı büyüklükte yer kaplayabildiğini de göreceksiniz.
 
 ## Hedefler
 

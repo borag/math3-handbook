@@ -16,7 +16,7 @@ reviewed_by: ""
 Uzunluğu 8 cm, genişliği 5 cm olan bir dikdörtgen. Alt kenar ve sağ kenar kalındır: bir noktadan öbürüne giderler, 8 + 5 = 13 cm. Üst kenar ve sol kenar kesik çizgilidir: geri dönerler, onlar da 8 + 5 = 13 cm. İşaretler eşit kenar çiftlerini gösterir.
 :::
 
-Bir dikdörtgende karşılıklı kenarların uzunluğu aynıdır. Kâğıttan bir dikdörtgen kesin ve onu ikiye katlayın, öyle ki sol kenar sağ kenarın üstüne gelsin. İki kenar uç uca çakışır. Sonra öbür yöne katlayın, öyle ki üst kenar alt kenarın üstüne gelsin. Onlar da çakışır. Demek ki üst kenar alt kenar kadar, sol kenar da sağ kenar kadar uzundur.
+Bir dikdörtgende karşılıklı kenarların uzunluğu aynıdır. Kâğıttan bir dikdörtgen kesin ve onu, sol kenar sağ kenarın üstüne gelecek biçimde ikiye katlayın. İki kenar tam üst üste gelir. Sonra öbür yöne katlayın, üst kenar alt kenarın üstüne gelsin. Onlar da çakışır. Demek ki üst kenar alt kenar kadar, sol kenar da sağ kenar kadar uzundur.
 
 Şimdi sol alt köşeden sağ üst köşeye yürüyün: alt kenar boyunca, sonra sağ kenar boyunca yukarı. Bu, çevrenin yarısıdır ve $8 + 5 = 13$ cm eder. Üst kenar boyunca ve sol kenar boyunca aşağı dönüş yolu da aynı iki uzunluktan oluşur, yani o da 13 cm'dir. Bütün yol $2 \times 13 = 26$ cm'dir.
 

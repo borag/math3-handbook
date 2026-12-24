@@ -53,12 +53,12 @@ Kim, 20 cm uzunluğunda ve 15 cm yüksekliğinde bir fotoğrafı 2 cm genişliğ
 Bir çit, bir bant ya da bir kenarlığın her metresi aynı fiyata geliyorsa, önce çevre uzunluğunu bulun, sonra çarpın.
 
 ::: example ex:perim-cost (Ördek çiti)
-Açılış hikâyesindeki bahçe tarhının çiti 20 m uzunluğundadır. Çitin her metresi 5 tutar. Bu yüzden çit $20 \times 5 = 100$ tutar. Eren'in 10 m'si yalnızca 50 tutardı ama iki kenarı açık bırakırdı ve ördekler içeri girerdi.
+Açılış hikâyesindeki bahçe tarhının çiti 20 m uzunluğundadır. Çitin her metresi 5 lira tutar. Bu yüzden çit $20 \times 5 = 100$ lira tutar. Eren'in 10 m'si yalnızca 50 lira tutardı ama iki kenarı açık bırakırdı ve ördekler içeri girerdi.
 :::
 
 ::: check chk:perim-stories
 1. Bir halı 2.5 m uzunluğunda ve 1.5 m genişliğinde. Halının çevresine kaç metre kenarlık gerekir?
 2. Kare biçimli bir tarlanın kenarları 40 m. Her köşede bir direk var, sonra çit boyunca her 5 m'de bir direk duruyor. Kaç direk vardır?
 3. 30 cm'ye 20 cm'lik bir resmin 3 cm genişliğinde bir çerçevesi var. Çerçevenin dış kenarının çevre uzunluğu kaçtır?
-4. Bandın her metresi 2 tutuyor. @ex:perim-desk örneğindeki masanın çevresindeki bant ne kadar tutar? Dükkân yalnızca tam metre sattığı için önce tam metreye yukarı yuvarlayın.
+4. Bandın her metresi 2 lira tutuyor. @ex:perim-desk örneğindeki masanın çevresindeki bant ne kadar tutar? Dükkân yalnızca tam metre sattığı için önce tam metreye yukarı yuvarlayın.
 :::

@@ -20,7 +20,7 @@ Bir sayfadaki iki doğru kesişebilir ya da yan yana uzanıp hiç kesişmeyebili
 Kesişen iki doğru alın ve kesişme noktasının çevresindeki dört açıya sırayla 1, 2, 3 ve 4 deyin. 1. ve 2. açılar doğrulardan biri boyunca yan yana durur, bu yüzden birlikte bir doğru açı oluşturur. Doğru açı iki dik açıdır (@prop:pla-four-right). O hâlde 1. açı dik açıysa 2. açı doğru açının diğer yarısıdır ve o da dik açıdır. 2. ve 3. açılar öbür doğru boyunca yan yana durur, bu yüzden aynı biçimde 3. açı dik açıdır. Aynı biçimde 4. açı da dik açıdır.
 :::
 
-Bu yüzden iki doğrunun dik olup olmadığını denemek için dört açıdan birini denetleyicinizle kontrol edin.
+Bu yüzden iki doğrunun dik olup olmadığını denemek için dört açıdan birini kâğıt gönyenizle kontrol edin.
 
 ## Hiç kesişmeyen doğrular
 
@@ -57,7 +57,7 @@ Kareli kâğıt üzerinde a'dan f'ye altı doğru.
 :::
 
 ::: example ex:pla-grid-slopes (Kareleri sayın)
-d doğrusu 4 kare sağa ve 2 kare yukarı gider. Yani her kare yukarı için 2 kare sağa gider. e doğrusu da aynısını yapar. İki doğru aynı yöne gider, bu yüzden d ile e paraleldir. f doğrusu her 2 kare aşağı için 1 kare sağa gider. f'nin d ile kesiştiği yerdeki açıyı denetleyicinizle kontrol edin: dik açıdır. Demek ki f ile d diktir.
+d doğrusu 4 kare sağa ve 2 kare yukarı gider. Yani her kare yukarı için 2 kare sağa gider. e doğrusu da aynısını yapar. İki doğru aynı yöne gider, bu yüzden d ile e paraleldir. f doğrusu her 2 kare aşağı için 1 kare sağa gider. f'nin d ile kesiştiği yerdeki açıyı kâğıt gönyenizle kontrol edin: dik açıdır. Demek ki f ile d diktir.
 :::
 
 ::: check chk:pla-lines

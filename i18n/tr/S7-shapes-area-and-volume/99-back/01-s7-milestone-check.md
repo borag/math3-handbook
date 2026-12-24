@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kitabın sonuna geldiniz. Bu kontrol şimdi neler yapabildiğinizi gösterir. Bütün bölümlerden 15 soru içerir. Kurşun kalem, cetvel ve kâğıt kullanın, işinize yaradığında bir resim çizin. $\pi$ için 3.14 kullanın. Kontrol yaklaşık 45 dakika sürer. Cevaplar @sec:s7-answers kısmındadır ve her fikri öğreten bölüm de orada belirtilmiştir.
+Kitabın sonuna geldiniz. Bu değerlendirme, artık neler yapabildiğinizi gösterir. Bütün bölümlerden 15 soru içerir. Kurşun kalem, cetvel ve kâğıt kullanın, işinize yaradığında bir resim çizin. $\pi$ için 3.14 kullanın. Değerlendirme yaklaşık 45 dakika sürer. Cevaplar @sec:s7-answers kısmındadır ve her fikri öğreten bölüm de orada belirtilmiştir.
 
 12 soru ya da daha fazlasını cevaplayabiliyorsanız sonraki kitaba hazırsınız. Bir soru zor geliyorsa bölümü yeniden okuyun, sonra soruyu yeniden deneyin.
 
@@ -39,7 +39,7 @@ Köşeleri dik olan bir L şekli. Alt kenar 10 cm, sol kenar 7 cm, üst kenar 6 
 10. (a) Yarıçapı 10 cm olan bir çemberin uzunluğunu bulun. (b) Bir bisikletin tekerleğinin çapı 50 cm'dir. Tekerlek 100 kez dönünce bisiklet ne kadar yol alır? Cevabı metre cinsinden verin.
 11. Bir yarım dairenin çapı 10 cm'dir. Eğri kenarının uzunluğunu ve çevresinin tamamının uzunluğunu bulun.
 12. (a) Yarıçapı 10 cm olan bir dairenin alanını bulun. (b) Yarıçapı 5 cm olan bir daireden, ortasında yarıçapı 3 cm olan bir delik bırakılarak bir halka kesiliyor. Halkanın alanını bulun.
-13. (a) @fig:s7-mile-solids (a) içindeki kutunun hacmini bulun. (b) Bir balık tankı 50 cm uzunluğunda, 40 cm genişliğinde ve 30 cm yüksekliğindedir. Tamamen dolduğunda kaç litre su alır?
+13. (a) @fig:s7-mile-solids (a) içindeki kutunun hacmini bulun. (b) Bir akvaryum 50 cm uzunluğunda, 40 cm genişliğinde ve 30 cm yüksekliğindedir. Tamamen dolduğunda kaç litre su alır?
 14. (a) @fig:s7-mile-solids (b) içindeki A, B ve C dizilişlerinden hangileri katlanınca bir küp olur? (b) @fig:s7-mile-solids (a) içindeki kutunun yüzey alanını bulun.
 
 ::: figure fig:s7-mile-solids {fig=s7-mile-solids width=1}

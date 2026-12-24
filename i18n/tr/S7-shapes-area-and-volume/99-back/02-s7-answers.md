@@ -33,7 +33,7 @@ Bunlar, kitabın sonundaki değerlendirmenin (@sec:s7-milestone-check) cevaplar�
 1. P dar açıdır, Q dik açıdır, R geniş açıdır ve S doğru açıdır. Bkz. Bölüm 1.
 2. (a) Bir üçgenin üç açısı $180^\circ$ eder, bu yüzden C'deki açı $180^\circ - 48^\circ - 75^\circ = 57^\circ$ olur. (b) Yelkovan 60 dakikada $360^\circ$ döner, yani her dakikada $6^\circ$ ve 20 dakikada $20 \times 6 = 120^\circ$ döner. Bkz. Bölüm 2.
 3. (a) Bir eşkenar dörtgen. (b) Evet. Dikdörtgen, dört kenarı ve dört dik açısı olan bir şekildir. Karenin de dört kenarı ve dört dik açısı vardır, bu yüzden kare, bütün kenarları eşit olan bir dikdörtgendir. Bkz. Bölüm 3.
-4. (a) 5 simetri doğrusu. Dönme simetrisinin mertebesi 5'tir ve en küçük dönüş $360^\circ \div 5 = 72^\circ$ olur. (b) H ve A'nın bir simetri doğrusu vardır. H, S ve Z'nin dönme simetrisi vardır: her biri yarım dönüşten sonra kendi üzerine oturur. Bkz. Bölüm 4.
+4. (a) 5 simetri doğrusu. Dönme simetrisinin mertebesi 5'tir ve en küçük dönüş $360^\circ \div 5 = 72^\circ$ olur. (b) H'nin iki, A'nın bir simetri doğrusu vardır. H, S ve Z'nin dönme simetrisi vardır: her biri yarım dönüşten sonra kendisiyle çakışır. Bkz. Bölüm 4.
 5. (a) Basamak, yatayda $10 - 6 = 4$ cm ve düşeyde $7 - 4 = 3$ cm'dir. Çevre uzunluğu $10 + 4 + 4 + 3 + 6 + 7 = 34$ cm olur. (b) $36 \div 4 = 9$ cm. Bkz. Bölüm 5.
 6. Şekli 6 cm'ye 7 cm'lik bir dikdörtgene ve 4 cm'ye 4 cm'lik bir dikdörtgene ayırın. Alan $42 + 16 = 58\ \text{cm}^2$ olur. Ya da 10 cm'ye 7 cm'lik dikdörtgeni alıp 4 cm'ye 3 cm'lik köşeyi çıkarın: $70 - 12 = 58\ \text{cm}^2$. Bkz. Bölüm 6.
 7. (a) $1\ \text{m}^2 = 100 \times 100 = 10\,000\ \text{cm}^2$, bu yüzden $3\ \text{m}^2 = 30\,000\ \text{cm}^2$. (b) $200 \times 150 = 30\,000\ \text{m}^2$. Bir hektar $10\,000\ \text{m}^2$ olduğu için tarla 3 hektardır. Bkz. Bölüm 6.
@@ -42,6 +42,6 @@ Bunlar, kitabın sonundaki değerlendirmenin (@sec:s7-milestone-check) cevaplar�
 10. (a) $2 \times 3.14 \times 10 = 62.8$ cm. (b) Bisiklet bir dönüşte $3.14 \times 50 = 157$ cm yol alır. 100 dönüşte $15\,700$ cm yol alır, bu da 157 m eder. Bkz. Bölüm 8.
 11. Eğri kenar, çemberin uzunluğunun yarısıdır: $3.14 \times 10 \div 2 = 15.7$ cm. Çevre uzunluğunun tamamı için çapı ekleyin: $15.7 + 10 = 25.7$ cm. Bkz. Bölüm 8.
 12. (a) $3.14 \times 10 \times 10 = 314\ \text{cm}^2$. (b) $3.14 \times 5 \times 5 - 3.14 \times 3 \times 3 = 78.5 - 28.26 = 50.24\ \text{cm}^2$. Bkz. Bölüm 9.
-13. (a) $5 \times 4 \times 3 = 60\ \text{cm}^3$. (b) $50 \times 40 \times 30 = 60\,000\ \text{cm}^3$. Bir litre $1000\ \text{cm}^3$ olduğu için tank 60 litre alır. Bkz. Bölüm 10.
+13. (a) $5 \times 4 \times 3 = 60\ \text{cm}^3$. (b) $50 \times 40 \times 30 = 60\,000\ \text{cm}^3$. Bir litre $1000\ \text{cm}^3$ olduğu için akvaryum 60 litre su alır. Bkz. Bölüm 10.
 14. (a) A ve B katlanınca küp olur. C olmaz: katladığınızda iki kare aynı yüze düşer ve bir yüz açık kalır. (b) $2 \times (5 \times 4 + 5 \times 3 + 4 \times 3) = 2 \times 47 = 94\ \text{cm}^2$. Bkz. Bölüm 11.
 15. (a) $12 + 8 + 12 + 8 = 40$ m. (b) Bahçe $12 \times 8 = 96\ \text{m}^2$ eder. Havuz $3.14 \times 2 \times 2 = 12.56\ \text{m}^2$ eder. Çimen $96 - 12.56 = 83.44\ \text{m}^2$ eder. Bkz. Bölüm 5, 6 ve 9.

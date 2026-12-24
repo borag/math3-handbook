@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Eren, Canan'ın uçurtmasının uzatılmış bir kare olduğunu söylediğinde haklı değildi. Ama çok da yanılmıyordu: kare bir deltoittir! Bu kısımda bir şeklin nasıl birçok ailenin üyesi olabildiğini göreceksiniz. Bir şeklin karşılıklı köşelerini birleştiren doğruları da çizeceksiniz.
+Eren, Canan'ın uçurtmasının uzatılmış bir kare olduğunu söylediğinde haklı değildi. Ama çok da yanılmıyordu: kare bir deltoittir! Bu kısımda bir şeklin nasıl birçok ailenin üyesi olabildiğini göreceksiniz. Bir şeklin karşılıklı köşelerini birleştiren doğru parçalarını da çizeceksiniz.
 
 ## Tek şekil, çok aile
 
@@ -16,7 +16,7 @@ Bu bölümdeki her tanım “en az” der ya da bir şekilde bulunması gerekenl
 Dörtgenlerin soy ağacı. Her ok bir aileden onun içindeki daha küçük bir aileye gider.
 :::
 
-Bir oku, ucundan başına doğru “her ... bir ...dir” diye okuyun. Paralelkenardan dikdörtgene giden ok şunu söyler: her dikdörtgen bir paralelkenardır. Kareden başlayarak okları geriye doğru izlerseniz ağacın bütün ailelerini dolaşırsınız. Yani kare bir dikdörtgen, bir eşkenar dörtgen, bir paralelkenar, bir deltoit, bir yamuk ve bir dörtgendir.
+Okları tersine okuyun: sivri uçtaki aileden başlayın, okun çıktığı aileye doğru “her ... bir ...dir” deyin. Paralelkenardan dikdörtgene giden ok şunu söyler: her dikdörtgen bir paralelkenardır. Kareden başlayarak okları geriye doğru izlerseniz ağacın bütün ailelerini dolaşırsınız. Yani kare bir dikdörtgen, bir eşkenar dörtgen, bir paralelkenar, bir deltoit, bir yamuk ve bir dörtgendir.
 
 ::: proposition prop:shp-square-family (Kare bir dikdörtgen ve bir eşkenar dörtgendir)
 Her kare bir dikdörtgendir ve her kare bir eşkenar dörtgendir.
@@ -39,10 +39,10 @@ Her eşkenar dörtgen bir paralelkenardır ve her eşkenar dörtgen bir deltoitt
 :::
 
 ::: proof (Neden işe yarar)
-Bir ABCD eşkenar dörtgeni alın. Dört kenarı eşittir; yani AB ve BC yan yana iki eşit kenardır, CD ve DA da öyle. Demek ki bu bir deltoittir. Şimdi AC doğru parçasını çizin. ABC üçgeninin BA ve BC adlı iki eşit kenarı vardır, bu yüzden BAC ve BCA açıları @prop:shp-iso-base gereği eşittir. ABC ve ADC üçgenlerinin üç kenarı da aynıdır, bu yüzden biri ötekinin üzerine oturur ve BCA açısı DCA açısına eşittir. Böylece BAC açısı DCA açısına eşit olur. Bu iki açı, AB, AC ve DC ile bir Z oluşturur. Bir Z'nin açıları eşitse üst ve alt çizgileri paraleldir, yani AB ve DC paraleldir. Aynı biçimde AD ve BC de paraleldir.
+Bir ABCD eşkenar dörtgeni alın. Dört kenarı eşittir; yani AB ve BC iki eşit komşu kenardır, CD ve DA da öyle. Demek ki bu bir deltoittir. Şimdi AC doğru parçasını çizin. ABC üçgeninin BA ve BC adlı iki eşit kenarı vardır, bu yüzden BAC ve BCA açıları @prop:shp-iso-base gereği eşittir. ABC ve ADC üçgenlerinin üç kenarı da aynıdır, bu yüzden biri ötekinin üzerine oturur ve BCA açısı DCA açısına eşittir. Böylece BAC açısı DCA açısına eşit olur. Bu iki açı, AB, AC ve DC ile bir Z oluşturur. Bir Z'nin açıları eşitse üst ve alt çizgileri paraleldir, yani AB ve DC paraleldir. Aynı biçimde AD ve BC de paraleldir.
 :::
 
-Öbür oklar kısadır. Bir paralelkenarın iki çift paralel kenarı vardır, yani en az bir çifti vardır: bu bir yamuktur. Bir yamuğun ve bir deltoidin dört kenarı vardır, bu yüzden dörtgendirler.
+Öbür okların nedenleri kısadır. Bir paralelkenarın iki çift paralel kenarı vardır, yani en az bir çifti vardır: bu bir yamuktur. Bir yamuğun ve bir deltoidin dört kenarı vardır, bu yüzden dörtgendirler.
 
 ::: pitfall pit:shp-backwards (Oklar tek yöne gider)
 Her kare bir dikdörtgendir. Ama her dikdörtgen bir kare değildir: bir kitabın sayfasının dört dik açısı vardır ama kenarlarının hepsi eşit değildir. Aynı biçimde her eşkenar dörtgen bir deltoittir ama Canan'ın uçurtması bir eşkenar dörtgen değildir. Ağacın bir oku asla geri gitmez.
@@ -50,7 +50,7 @@ Her kare bir dikdörtgendir. Ama her dikdörtgen bir kare değildir: bir kitabı
 
 ## Köşegenler
 
-Bir çokgenin yan yana olmayan iki köşesini birleştiren doğru parçasına **köşegen** denir. Bir dörtgenin iki köşegeni vardır. Canan'ın uçurtmasının çapraz iki çubuğu köşegenleri boyunca uzanır. @fig:shp-diagonals beş dörtgenin köşegenlerini gösteriyor.
+Bir çokgenin komşu olmayan iki köşesini birleştiren doğru parçasına **köşegen** denir. Bir dörtgenin iki köşegeni vardır. Canan'ın uçurtmasının çapraz iki çubuğu köşegenleri boyunca uzanır. @fig:shp-diagonals beş dörtgenin köşegenlerini gösteriyor.
 
 ::: figure fig:shp-diagonals {fig=s7-shp-diagonals width=0.9}
 Beş dörtgenin kesikli çizgiyle gösterilen köşegenleri. Çizgiler eşit yarımları, küçük bir kare ise köşegenlerin kesiştiği yerdeki dik açıyı gösterir.

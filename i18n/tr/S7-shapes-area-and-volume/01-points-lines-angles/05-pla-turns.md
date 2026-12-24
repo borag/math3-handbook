@@ -50,7 +50,7 @@ Herhangi bir yönden başlayınca, saat yönünde dörtte üç dönüş ile saat
 :::
 
 ::: proof (Neden işe yarar)
-Herhangi bir yönden başlayın. Saat yönünde dörtte üç dönüş yapın, sonra saat yönünde bir çeyrek dönüş daha yapın. İki dönüş birlikte dört çeyrek yapar, bu da bir tam dönüştür. Yani yine başlangıç yönüne bakarsınız. Bu, saat yönünde bir çeyrek dönüşün, dörtte üç dönüşün bittiği yeri başlangıca geri götürdüğünü söyler. O hâlde bunu geri alan saat yönünün tersineki bir çeyrek dönüş, başlangıcı dörtte üç dönüşün bittiği yere götürür. Yani iki dönüş aynı yönde biter.
+Herhangi bir yönden başlayın. Saat yönünde dörtte üç dönüş yapın, sonra saat yönünde bir çeyrek dönüş daha yapın. İki dönüş birlikte dört çeyrek yapar, bu da bir tam dönüştür. Yani yine başlangıç yönüne bakarsınız. Bu, saat yönünde bir çeyrek dönüşün, dörtte üç dönüşün bittiği yeri başlangıca geri götürdüğünü söyler. O hâlde bunu geri alan, saat yönünün tersine bir çeyrek dönüş, başlangıcı dörtte üç dönüşün bittiği yere götürür. Yani iki dönüş aynı yönde biter.
 :::
 
 Aynı biçimde, saat yönünde bir yarım dönüş ile saat yönünün tersine bir yarım dönüş aynı yönde biter, çünkü iki yarım dönüş bir tam dönüş yapar.
@@ -60,10 +60,10 @@ Aynı biçimde, saat yönünde bir yarım dönüş ile saat yönünün tersine b
 İki oyunculu bir oyun. Kareli kâğıda, @fig:pla-robot-game içindeki gibi 6'ya 4 karelik bir tahta çizin. Dört kareyi kaya olarak boyayın. Bir köşe kareye bir robot, başka bir kareye bir bayrak koyun. Robot kuzeye bakar.
 
 ::: figure fig:pla-robot-game {fig=s7-pla-robot-game width=0.5}
-Oyunun tahtası. F F R F F F L F kartları robotu bayrağa götürür.
+Oyunun tahtası. İ İ S İ İ İ T İ kartları robotu bayrağa götürür.
 :::
 
-Robot üç karta uyar. F onu bir kare ileri götürür. R onu bulunduğu karede saat yönünde bir çeyrek dönüş yaptırır. L onu bulunduğu karede saat yönünün tersine bir çeyrek dönüş yaptırır.
+Robot üç karta uyar. İ (ileri) onu bir kare ileri götürür. S (saat yönü) onu bulunduğu karede saat yönünde, T (tersi) ise saat yönünün tersine bir çeyrek döndürür.
 
 1. Bir oyuncu, robotu bayrağa götüren bir kart listesi yazar. Robot tahtada kalmalı ve bir kayanın üstüne çıkmamalıdır.
 2. Öbür oyuncu robotu kart kart ilerletir ve listeyi kontrol eder.

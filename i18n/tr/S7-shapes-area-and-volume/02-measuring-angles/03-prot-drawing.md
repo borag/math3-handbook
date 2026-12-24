@@ -10,10 +10,10 @@ Açıölçerle istediğiniz büyüklükte bir açı da çizebilirsiniz. Ölçmed
 
 ## Üç adımda bir açı çizin
 
-Kim $65^\circ$ büyüklüğünde bir açı çizmek istiyor. @fig:prot-draw-steps onun adımlarını gösteriyor.
+Kim, ölçüsü $65^\circ$ olan bir açı çizmek istiyor. @fig:prot-draw-steps onun adımlarını gösteriyor.
 
 ::: figure fig:prot-draw-steps {fig=s7-prot-draw-steps width=1}
-$65^\circ$ büyüklüğünde bir açıyı çizmenin üç adımı. (1) Bir kolu çizin ve köşe V'yi işaretleyin. (2) Açıölçeri kolun üzerine, merkez işareti V'de olacak şekilde koyun ve 65'te bir nokta yapın. (3) V'yi noktayla birleştirin.
+Ölçüsü $65^\circ$ olan bir açıyı çizmenin üç adımı. (1) Bir kolu çizin ve köşe V'yi işaretleyin. (2) Açıölçeri kolun üzerine, merkez işareti V'de olacak şekilde koyun ve 65'te bir nokta yapın. (3) V'yi noktayla birleştirin.
 :::
 
 1. Cetvelle bir kol çizin. Bir ucunu bir noktayla işaretleyin: bu uç köşe V'dir.
@@ -23,7 +23,7 @@ $65^\circ$ büyüklüğünde bir açıyı çizmenin üç adımı. (1) Bir kolu �
 Son olarak açınızı kontrol edin. Açı dar olmalı: dik açıdan biraz küçük, onun yarısından büyük. Geniş bir açı görüyorsanız yanlış halkayı izlemişsiniz demektir.
 
 ::: example ex:prot-draw-140 (Geniş bir açı çizin)
-Eren $140^\circ$ büyüklüğünde bir açı çiziyor. Kolu V'nin soluna çiziyor, bu yüzden koldaki 0 dış halkaya aittir. Dış halkayı 140'a kadar izliyor, bir nokta yapıyor ve onu V ile birleştiriyor. Açı geniştir, dik açıdan büyüktür. $140^\circ$'lik bir açının olması gerektiği gibi geniş açıdır.
+Eren, ölçüsü $140^\circ$ olan bir açı çiziyor. Kolu V'nin soluna çiziyor, bu yüzden koldaki 0 dış halkaya aittir. Dış halkayı 140'a kadar izliyor, bir nokta yapıyor ve onu V ile birleştiriyor. Açı geniştir, dik açıdan büyüktür. $140^\circ$'lik bir açının olması gerektiği gibi geniş açıdır.
 :::
 
 ## Önce tahmin edin
@@ -51,7 +51,7 @@ Aynı noktadan çıkan iki kol iki açı oluşturur: içeride küçük bir açı
 Açıölçer yalnızca $180^\circ$'ye kadar gider. Bu yüzden içbükey bir açıyı ölçmek için iç açıyı ölçün ve onu $360^\circ$'den çıkarın. İçbükey bir açı çizmek için önce onu $360^\circ$'den çıkarın ve iç açıyı çizin.
 
 ::: example ex:prot-draw-250 (İçbükey bir açı çizin)
-Canan $250^\circ$ büyüklüğünde bir açı istiyor. $360 - 250 = 110$ işlemini yapıyor. $110^\circ$ büyüklüğünde bir açı çiziyor ve dış açıyı, @fig:prot-reflex içindeki (b) resminde olduğu gibi büyük bir yayla işaretliyor. Büyük yay, $250^\circ$ büyüklüğündeki açıdır.
+Canan, ölçüsü $250^\circ$ olan bir açı istiyor. $360 - 250 = 110$ işlemini yapıyor. Ölçüsü $110^\circ$ olan bir açı çiziyor ve dış açıyı, @fig:prot-reflex içindeki (b) resminde olduğu gibi büyük bir yayla işaretliyor. Büyük yay, $250^\circ$ büyüklüğündeki açıdır.
 :::
 
 ::: pitfall pit:prot-which-arc (İki açıdan hangisi?)
@@ -75,7 +75,7 @@ Oyun için dört kart; her birinde bir açı ve bir harf var: P, Q, R ve S.
 Oyunu zorlaştırmak için içbükey açıları da kullanın ya da aşağıya bakan açılarla oynayın.
 
 ::: check chk:prot-drawing
-1. $75^\circ$ büyüklüğünde bir açı çizin. Dar mı, geniş mi?
+1. Ölçüsü $75^\circ$ olan bir açı çizin. Dar mı, geniş mi?
 2. İki kol arasındaki iç açı $130^\circ$'dir. Dış açı kaç derecedir?
-3. $300^\circ$ büyüklüğünde bir açı elde etmek için önce hangi açıyı çizersiniz?
+3. Ölçüsü $300^\circ$ olan bir açı elde etmek için önce hangi açıyı çizersiniz?
 :::

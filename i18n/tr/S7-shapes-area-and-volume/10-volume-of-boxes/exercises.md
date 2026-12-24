@@ -43,11 +43,11 @@ Oyuncaklar için bir kutu 1.2 m uzunluğunda, 40 cm genişliğinde ve 50 cm yük
 :::
 
 ::: exercise exr:cubv-aquarium {level=2}
-Bir balık tankı 60 cm uzunluğunda, 30 cm genişliğinde ve 40 cm yüksekliğindedir. (a) Sığasını litre cinsinden bulun. (b) Kim tankı 35 cm derinliğe kadar dolduruyor. Tankta kaç litre su var? (c) Tank dolmadan önce Kim daha kaç litre su dökebilir?
+Bir akvaryum 60 cm uzunluğunda, 30 cm genişliğinde ve 40 cm yüksekliğindedir. (a) Sığasını litre cinsinden bulun. (b) Kim akvaryumu 35 cm derinliğe kadar dolduruyor. Akvaryumda kaç litre su var? (c) Akvaryum dolmadan önce Kim daha kaç litre su dökebilir?
 :::
 
 ::: exercise exr:cubv-stone-rise {level=2}
-Bir tankın uzunluğu 25 cm, genişliği 20 cm'dir. Suyun derinliği 8 cm'dir. Canan tanka bir taş atıyor ve taş tamamen suyun altında kalıyor. Şimdi derinlik 11 cm oluyor. Taşın hacmini bulun.
+Bir kabın uzunluğu 25 cm, genişliği 20 cm'dir. Suyun derinliği 8 cm'dir. Canan kaba bir taş atıyor ve taş tamamen suyun altında kalıyor. Şimdi derinlik 11 cm oluyor. Taşın hacmini bulun.
 :::
 
 ::: exercise exr:cubv-carton {level=2}
@@ -63,7 +63,7 @@ Eren'in 1 cm'lik 36 küpü var. 36 küpün hepsini kullanarak yapabileceği büt
 :::
 
 ::: exercise exr:cubv-grow {level=3}
-Bir küpün ayrıtları 5 cm'dir. (a) Hacmini bulun. (b) Her ayrıtı 2 katına çıkarın. Yeni hacmi ve bunun eskisinin kaç katı olduğunu bulun. (c) Her ayrıtı 3 katına çıkarın. Hacim şimdi eskisinin kaç katı olur? (d) Bir kutu 2 cm'ye 3 cm'ye 4 cm'dir. Uzunluğu 2 katına, genişliği 3 katına çıkarın ve yüksekliği aynı bırakın. Hacim eskisinin kaç katı olur?
+Bir küpün ayrıtları 5 cm'dir. (a) Hacmini bulun. (b) Her ayrıtı 2 katına çıkarın. Yeni hacmi ve bunun eskisinin kaç katı olduğunu bulun. (c) Her ayrıtı 3 katına çıkarın. Hacim şimdi eskisinin kaç katı olur? (d) Bir kutunun ayrıtları 2 cm, 3 cm ve 4 cm'dir. Uzunluğu 2 katına, genişliği 3 katına çıkarın ve yüksekliği aynı bırakın. Hacim eskisinin kaç katı olur?
 :::
 
 ::: exercise exr:cubv-crate {level=3}
@@ -71,7 +71,7 @@ Bir sandığın içi 60 cm uzunluğunda, 40 cm genişliğinde ve 30 cm yüksekli
 :::
 
 ::: exercise exr:cubv-rain {level=3}
-Bir gecede 5 m uzunluğunda ve 4 m genişliğinde düz bir bahçeye 10 mm yağmur yağıyor. Bu kaç litre su eder? 1 m³'lük bir tank, 50 m²'lik bir çatıdan yağmur suyu topluyor. Tankı doldurmak için ne kadar yağmur yağmalıdır?
+Bir gecede 5 m uzunluğunda ve 4 m genişliğinde düz bir bahçeye 10 mm yağmur yağıyor. Bu kaç litre su eder? 1 m³'lük bir depo, 50 m²'lik bir çatıdan yağmur suyu topluyor. Depoyu doldurmak için ne kadar yağmur yağmalıdır?
 :::
 
 ## Konuşalım

@@ -62,6 +62,6 @@ Bölüm 6'da, çevre uzunluğu aynı olan dikdörtgenler arasında en çok alan�
 
 ::: check chk:disc-bigger
 1. Bir dairenin alanı $20\ \text{cm}^2$'dir. Yarıçapı bunun 3 katı olan bir dairenin alanı kaçtır?
-2. Yuvarlak bir halının yarıçapı 1 m'dir. İkinci bir halının yarıçapı 2 m'dir. İkinci halı için kaç kat daha fazla kumaş gerekir?
+2. Yuvarlak bir halının yarıçapı 1 m'dir. İkinci bir halının yarıçapı 2 m'dir. İkinci halı için birincinin kaç katı kumaş gerekir?
 3. Bir çemberin uzunluğu 31.4 cm'dir. Yarıçapını ve dairenin alanını bulun. Bir karenin çevre uzunluğu da 31.4 cm'dir. Karenin alanını bulun.
 :::

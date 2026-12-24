@@ -10,10 +10,10 @@ Bir uzunluğu ölçmek için santimetre gibi küçük bir uzunluk seçer ve kaç
 
 ## 360 parçaya bölünmüş bir tam dönüş
 
-Bir [[full-turn|tam dönüş]] alın, yani bütün bir turu, ve onu 360 eşit parçaya bölün. Bir parça bir **derece**dir. Dereceyi küçük bir yuvarlakla gösteririz: bir derece $1^\circ$, 50 derece $50^\circ$ olur. Bir tam dönüş $360^\circ$'dir. @fig:prot-full-turn içindeki resme bakın.
+Bir [[full-turn|tam dönüş]] alın, yani bütün bir turu, ve onu 360 eşit parçaya bölün. Bir parça bir **derece**dir. Dereceyi küçük bir yuvarlakla gösteririz: bir derece $1^\circ$, 50 derece $50^\circ$ olur. Bir tam dönüş $360^\circ$'dir. Ölçüsü $360^\circ$ olan açıya tam açı denir. @fig:prot-full-turn içindeki resme bakın.
 
 ::: figure fig:prot-full-turn {fig=s7-prot-full-turn width=0.95}
-(a) Her $10^\circ$'de bir çentik olan ve 0, 90, 180, 270 sayılarını taşıyan bir tam dönüş. (b) Çeyrek dönüş $90^\circ$, yarım dönüş $180^\circ$, dörtte üç dönüş $270^\circ$ ve tam dönüş $360^\circ$'dir.
+(a) Her $10^\circ$'de bir çizgisi olan ve üzerinde 0, 90, 180, 270 sayıları yazan bir tam dönüş. (b) Çeyrek dönüş $90^\circ$, yarım dönüş $180^\circ$, dörtte üç dönüş $270^\circ$ ve tam dönüş $360^\circ$'dir.
 :::
 
 Çeyrek dönüş, tam dönüşün dörtte biridir. 360'ın dörtte biri $360 \div 4 = 90$ olduğu için çeyrek dönüş $90^\circ$'dir. Öbür dönüşleri de aynı biçimde bulursunuz.

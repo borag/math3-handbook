@@ -2,5 +2,5 @@
 '(a) no turn': '(a) başta'
 '(b) a quarter turn': '(b) çeyrek dönüş'
 '(c) a half turn': '(c) yarım dönüş'
-'does not fit': 'oturmaz'
-'fits': 'oturur'
+'does not fit': 'çakışmaz'
+'fits': 'çakışır'

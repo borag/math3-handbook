@@ -14,25 +14,25 @@ Bir çemberin etrafını tam dolanan uzunluğa **çemberin uzunluğu** denir. Bu
 
 ## İple
 
-Kim bir konserve kutusunun çemberinin uzunluğunu bulmak istiyor. @fig:circum-string içindeki resme bakın. Bir ipi kutunun etrafına bir kez, gergin ve düz biçimde sarıyor ve ipi başlangıcıyla buluştuğu yerden tutuyor. Sonra ipi bir cetvelin yanına düz olarak seriyor. İşaret 23.2 cm'de, yani kutunun çemberinin uzunluğu yaklaşık 23.2 cm'dir.
+Kim bir konserve kutusunun çevresinin uzunluğunu bulmak istiyor. @fig:circum-string içindeki resme bakın. Bir ipi kutunun etrafına bir kez, gergin ve düz biçimde sarıyor ve ipi başlangıcıyla buluştuğu yerden tutuyor. Sonra ipi bir cetvelin yanına düz olarak seriyor. İşaret 23.2 cm'de, yani kutunun çevresinin uzunluğu yaklaşık 23.2 cm'dir.
 
 ::: figure fig:circum-string {fig=s7-circum-string width=0.9}
-(a) Genişliği 7.4 cm olan bir kutunun etrafına bir kez sarılmış bir ip. (b) Aynı ip, bir cetvelin yanına düz serilmiş: 23.2 cm.
+(a) Çapı 7.4 cm olan bir kutunun etrafına bir kez sarılmış bir ip. (b) Aynı ip, bir cetvelin yanına düz serilmiş: 23.2 cm.
 :::
 
 İp kayabilir. Eğri dolanırsa uzunluk fazla çıkar. Esnemeyen ince bir ip kullanın ve iki üç kez ölçün.
 
 ## Yuvarlayarak
 
-Bir madenî para ip için çok küçüktür. Onu yuvarlayın. @fig:circum-roll içindeki resme bakın. Paranın kenarına bir işaret koyun. Parayı, işaret 0'da olacak biçimde kenarı üzerinde bir cetvelin üstüne dikin. Parayı cetvel boyunca, yavaşça ve kaydırmadan, işaret yeniden cetvele değene kadar yuvarlayın. Kenarının her noktası cetvele bir kez değmiştir, bu yüzden cetveldeki uzaklık çemberin uzunluğudur.
+Bir madenî para ip için çok küçüktür. Onu yuvarlayın. @fig:circum-roll içindeki resme bakın. Paranın kenarına bir işaret koyun. Parayı, işaret 0'da olacak biçimde kenarı üzerinde bir cetvelin üstüne dikin. Parayı cetvel boyunca, yavaşça ve kaydırmadan, işaret yeniden cetvele değene kadar yuvarlayın. Çemberin her noktası cetvele bir kez değmiştir, bu yüzden cetveldeki uzaklık çemberin uzunluğudur.
 
 ::: figure fig:circum-roll {fig=s7-circum-roll width=0.9}
-Genişliği 2.5 cm olan bir madenî para cetvel boyunca bir tur yuvarlanır. İşareti yaklaşık 7.9 cm'de yeniden cetvele değer.
+Çapı 2.5 cm olan bir madenî para cetvel boyunca bir tur yuvarlanır. İşareti yaklaşık 7.9 cm'de yeniden cetvele değer.
 :::
 
 ## Yuvarlak nesneler tablosu
 
-Canan, Eren ve Kim beş yuvarlak nesneyi ölçüyor. Her birinin çapını cetvelle, merkezden geçecek biçimde bir yandan öbür yana ölçüyorlar. Çemberin uzunluğunu iple ya da yuvarlayarak ölçüyorlar. Sonra Canan'ın aklına bir fikir geliyor: “Her çemberin uzunluğunu kendi çapına bölelim.” Her cevabı 2 ondalık basamağa yuvarlıyorlar.
+Canan, Eren ve Kim beş yuvarlak nesneyi ölçüyor. Her birinin çapını cetvelle, merkezden geçecek biçimde bir yandan öbür yana ölçüyorlar. Çemberin uzunluğunu iple ya da yuvarlayarak ölçüyorlar. Sonra Canan'ın aklına bir fikir geliyor: “Her çemberin uzunluğunu kendi çapına bölelim.” Her cevabı yüzde birler basamağına yuvarlıyorlar.
 
 | Nesne | Çap $d$ | Çemberin uzunluğu $C$ | $C \div d$ |
 |:--|--:|--:|--:|
@@ -44,7 +44,7 @@ Canan, Eren ve Kim beş yuvarlak nesneyi ölçüyor. Her birinin çapını cetve
 
 Nesnelerin bazıları küçük, bazıları büyük; ama son sütun hepsinde hemen hemen aynı. “Çemberin uzunluğu her zaman yaklaşık 3 çap ediyor” diyor Kim.
 
-Eren, genişliği 8 cm olan bir fincanı da ölçmüştü. Etrafını 26 cm bulmuştu ve $26 \div 8 = 3.25$. “Benim fincanım farklı!” diyor. Ama ipi eğri durmuştu. İkinci seferde 25.1 cm buluyor ve $25.1 \div 8$ yaklaşık 3.14 ediyor. Ötekilerden çok farklı bir sayı çoğu zaman bir ölçme hatasından gelir.
+Eren, çapı 8 cm olan bir fincanı da ölçmüştü. Etrafını 26 cm bulmuştu ve $26 \div 8 = 3.25$. “Benim fincanım farklı!” diyor. Ama ipi eğri durmuştu. İkinci seferde 25.1 cm buluyor ve $25.1 \div 8$ yaklaşık 3.14 ediyor. Ötekilerden çok farklı bir sayı çoğu zaman bir ölçme hatasından gelir.
 
 @fig:circum-three-diameters içindeki resme bakın. Çemberi kesip düzleştirirseniz üzerine üç çap sığar.
 
@@ -53,8 +53,8 @@ Eren, genişliği 8 cm olan bir fincanı da ölçmüştü. Etrafını 26 cm bulm
 :::
 
 ::: check chk:circum-measure
-1. Bir ip bir ağaç gövdesinin etrafını bir kez dolanıyor. Düz serildiğinde uzunluğu 1.9 m'dir. Gövdenin çemberinin uzunluğu nedir?
+1. Bir ip bir ağaç gövdesinin etrafını bir kez dolanıyor. Düz serildiğinde uzunluğu 1.9 m'dir. Gövdenin çevresinin uzunluğu nedir?
 2. Bir tekerlek bir tur yuvarlanıyor ve 63 cm gidiyor. Çemberinin uzunluğu nedir?
-3. Bir kapağın çapı 9 cm, çemberinin uzunluğu 28.3 cm'dir. $C \div d$ değerini 2 ondalık basamağa kadar bulun.
+3. Bir kapağın çapı 9 cm, çevresinin uzunluğu 28.3 cm'dir. $C \div d$ değerini yüzde birler basamağına kadar bulun.
 4. Çemberin uzunluğunu esneyen bir lastik bantla ölçmek neden iyi değildir?
 :::

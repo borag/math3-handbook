@@ -23,7 +23,7 @@ Alan ve uzunluk, metrekare ve metre gibi birbirine uygun birimlerle verilmelidir
 :::
 
 ::: proof (Neden işe yarar)
-@prop:arect-area gereğince alan = uzunluk $\times$ genişlik. Bölme, çarpmayı geri alır: genişliği uzunlukla çarpıp sonra uzunluğa bölersek genişliği geri buluruz. Yani alanın uzunluğa bölümü genişliktir.
+@prop:arect-area gereğince alan = uzunluk $\times$ genişlik. Bölme, çarpmanın ters işlemidir: genişliği uzunlukla çarpıp sonra uzunluğa bölersek genişliği geri buluruz. Yani alanın uzunluğa bölümü genişliktir.
 :::
 
 ::: example ex:arect-decimal-side (Ondalık bir kenar)

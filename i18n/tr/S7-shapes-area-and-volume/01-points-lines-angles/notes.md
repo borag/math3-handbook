@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-Bu bölümdeki adlar eskidir. Yaklaşık 2300 yıl önce İskenderiyeli Öklid, geometri üzerine bir kitap yazdı: Öğeler [@oconnor1999c]. Kitap bir tanımlar listesiyle başlar. Birincisi, noktanın parçası olmayan şey olduğunu söyler. İkincisi, doğrunun genişliksiz uzunluk olduğunu söyler. Sonraki tanımlar dik açının ne olduğunu anlatır: bir doğru başka bir doğru üzerinde durup yan yana iki açıyı eşit yaptığında, bu açıların her biri dik açıdır. Geniş açı dik açıdan büyüktür, dar açı ise dik açıdan küçüktür. Listenin son tanımı, paralel doğruların aynı düzlemde bulunduğunu ve iki yönde ne kadar uzatırsak uzatalım hiç kesişmediğini söyler [@joyce1996c]. Bu bölümün tanımları bunlardır. İnsanlar geometri öğrenmek için Öğeler'i 2000 yıldan fazla kullandı.
+Bu bölümdeki adlar eskidir. Yaklaşık 2300 yıl önce İskenderiyeli Öklid, geometri üzerine bir kitap yazdı: Elemanlar [@oconnor1999c]. Kitap bir tanımlar listesiyle başlar. Birincisi, noktayı parçası olmayan şey diye tanımlar. İkincisi, çizgiyi genişliği olmayan uzunluk diye tanımlar. Sonraki tanımlar dik açının ne olduğunu anlatır: bir doğru başka bir doğru üzerinde durup yan yana iki açıyı eşit yaptığında, bu açıların her biri dik açıdır. Geniş açı dik açıdan büyüktür, dar açı ise dik açıdan küçüktür. Listenin son tanımı, paralel doğruların aynı düzlemde bulunduğunu ve iki yönde ne kadar uzatırsak uzatalım hiç kesişmediğini söyler [@joyce1996c]. Bu bölümün tanımları bunlardır. İnsanlar geometri öğrenmek için Elemanlar'ı 2000 yıldan fazla kullandı.
 :::
 
 ## Buradan nereye

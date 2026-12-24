@@ -39,7 +39,7 @@ Bir hediye, 30 cm uzunluğunda, 20 cm genişliğinde ve 10 cm yüksekliğinde bi
 Kim'in ayrıtları 1 cm olan 12 küpü var. @fig:nets-twelve içindeki gibi 12 küpün hepsiyle dört farklı kutu yapıyor. Her kutunun hacmi aynıdır: 12 küp. Yüzey alanları da aynı mı?
 
 ::: figure fig:nets-twelve {fig=s7-nets-twelve width=1}
-Her biri ayrıtları 1 cm olan 12 küpten yapılmış dört kutu. (a) 12'ye 1'e 1. (b) 6'ya 2'ye 1. (c) 4'e 3'e 1. (d) 3'e 2'ye 2.
+Her biri ayrıtları 1 cm olan 12 küpten yapılmış dört kutu. (a) 12 × 1 × 1. (b) 6 × 2 × 1. (c) 4 × 3 × 1. (d) 3 × 2 × 2.
 :::
 
 ::: example ex:nets-twelve (Kutuları karşılaştırın)

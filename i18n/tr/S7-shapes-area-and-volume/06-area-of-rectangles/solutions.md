@@ -30,7 +30,7 @@ reviewed_by: ""
 ::: answer chk:arect-composite
 1. $4 \times 4 + 4 \times 3 + 5 \times 3 = 16 + 12 + 15 = 43\ \text{m}^2$, öncekiyle aynı.
 2. Çerçevenin dış kenarları $15 + 2 + 2 = 19$ cm ve $10 + 2 + 2 = 14$ cm olur, yani $19 \times 14 = 266\ \text{cm}^2$ eder. Fotoğraf $15 \times 10 = 150\ \text{cm}^2$'dir. Çerçeve $266 - 150 = 116\ \text{cm}^2$'dir.
-3. Yatak odası $15\ \text{m}^2$'dir, bu yüzden halı $15 \times 20 = 300$ madenî para tutar.
+3. Yatak odası $15\ \text{m}^2$'dir, bu yüzden halı $15 \times 20 = 300$ lira tutar.
 :::
 
 ::: answer chk:arect-perimeter-area
@@ -48,7 +48,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:arect-choose-unit
-Bir posta pulu: milimetrekare ya da santimetrekare. Bir sınıfın zemini: metrekare. Bir pirinç çiftliği: hektar. Bir ülke: kilometrekare. Bir tabaka kâğıt: santimetrekare.
+Bir posta pulu: milimetrekare ya da santimetrekare. Bir sınıfın zemini: metrekare. Bir çeltik tarlası: hektar. Bir ülke: kilometrekare. Bir tabaka kâğıt: santimetrekare.
 :::
 
 ::: solution exr:arect-missing-sides
@@ -72,7 +72,7 @@ $800 \times 450 = 360\,000\ \text{m}^2$. Bu, $360\,000 \div 10\,000 = 36$ hektar
 :::
 
 ::: solution exr:arect-flat-floor
-Oturma odası ile mutfak $24 + 16 = 40\ \text{m}^2$ eder. Ahşap $40 \times 50 = 2000$ madenî para tutar. Bu kısım, evin $\frac{40}{70} = \frac{4}{7}$'üdür.
+Oturma odası ile mutfak $24 + 16 = 40\ \text{m}^2$ eder. Ahşap $40 \times 50 = 2000$ lira tutar. Bu kısım, evin $\frac{40}{70} = \frac{4}{7}$'üdür.
 :::
 
 ::: solution exr:arect-fence-24
@@ -80,7 +80,7 @@ Uzunluk ile genişliğin toplamı 12 m eder. Ağıllar 11'e 1 (alan 11), 10'a 2 
 :::
 
 ::: solution exr:arect-double
-(a) Dikdörtgen 6 cm'ye 2 cm olur ve alanı $6\ \text{cm}^2$ yerine $12\ \text{cm}^2$ olur. Alan iki katına çıkar: yeni dikdörtgen, eski dikdörtgenin yan yana iki kopyasıdır. (b) Dikdörtgen 6 cm'ye 4 cm olur ve alanı $24\ \text{cm}^2$ olur. Alan dört katına çıkar: eski dikdörtgenin dört kopyası, 2 satırda 2'şer tane olarak içine sığar.
+(a) Dikdörtgen 6 cm'ye 2 cm olur ve alanı $6\ \text{cm}^2$ yerine $12\ \text{cm}^2$ olur. Alan iki katına çıkar: yeni dikdörtgen, eski dikdörtgenin yan yana iki kopyasıdır. (b) Dikdörtgen 6 cm'ye 4 cm olur ve alanı $24\ \text{cm}^2$ olur. Alan dört katına çıkar: eski dikdörtgenin dört kopyası, 2 satırda ikişer tane olarak içine sığar.
 :::
 
 ::: solution exr:arect-garden-paths
@@ -96,7 +96,7 @@ Dikdörtgenin çevre uzunluğu $p$ m olsun. Çevre uzunluğu aynı olan kareye b
 :::
 
 ::: solution exr:arect-longer-narrower
-Kim haklı değil. 6'ya 4, 7'ye 3 olur: alan 24'ten 21'e düşer, yani küçülür. 3'e 7, 4'e 6 olur: alan 21'den 24'e çıkar, yani büyür. Ne zaman olduğunu görmek için eski dikdörtgeni kareli kâğıda çizin. Dikdörtgeni daraltınca, uzayan kenar boyunca 1 cm genişliğinde bir şerit gider: eski uzunluk kadar kare. Dikdörtgeni uzatınca, yeni genişlik kadar kareden oluşan bir şerit eklenir; yeni genişlik, eski genişlikten 1 eksiktir. Bu yüzden eski genişlikten 1 eksik, eski uzunluktan fazlaysa alan büyür, azsa küçülür. 3'e 7 için $7 - 1 = 6$, 3'ten fazladır, bu yüzden alan büyür.
+Kim'in dediği doğru değil. 6'ya 4, 7'ye 3 olur: alan 24'ten 21'e düşer, yani küçülür. 3'e 7, 4'e 6 olur: alan 21'den 24'e çıkar, yani büyür. Ne zaman olduğunu görmek için eski dikdörtgeni kareli kâğıda çizin. Dikdörtgeni daraltınca, uzayan kenar boyunca 1 cm genişliğinde bir şerit gider: eski uzunluk kadar kare. Dikdörtgeni uzatınca, yeni genişlik kadar kareden oluşan bir şerit eklenir; yeni genişlik, eski genişlikten 1 eksiktir. Bu yüzden eski genişlikten 1 eksik, eski uzunluktan fazlaysa alan büyür, azsa küçülür. 3'e 7 için $7 - 1 = 6$, 3'ten fazladır, bu yüzden alan büyür.
 :::
 
 ::: hint exr:arect-equal-numbers

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Bir geometrik cismin hacmi, kapladığı yerin miktarıdır. Hacmi, birim küpleri sayarak ölçersiniz. Görünmeyen küpleri de saymak için katman katman sayın.
-- Bir cismin küplerini yer değiştirip yeni bir cisim yaparsanız ve hepsini kullanırsanız hacim aynı kalır (@prop:cubv-same).
+- Bir cismin küplerinin yerini değiştirip yeni bir cisim yaparsanız ve hepsini kullanırsanız hacim aynı kalır (@prop:cubv-same).
 - Ayrıtları 1 cm olan bir küpün hacmi 1 santimetreküptür, yani 1 cm³. Ayrıtları 1 m olan bir küpün hacmi 1 metreküptür, yani 1 m³. Ayrıca $1\ \text{m}^3 = 1\,000\,000\ \text{cm}^3$ olur (@prop:cubv-cubic-metre).
 - Bir dikdörtgenler prizmasının, yani kutunun, altı dikdörtgen yüzü vardır. Hacmi $V = l \times w \times h$ ile bulunur. Bu, tabanın alanı çarpı yüksekliktir (@prop:cubv-box). Ayrıtları $s$ olan bir küpün hacmi $V = s \times s \times s$ olur.
 - Çarpmadan önce bütün uzunlukları aynı birimle yazın.

@@ -30,7 +30,7 @@ $\pi$ yerine $\frac{22}{7}$ kullanın. Çapları 7 cm, 21 cm ve 35 cm olan çemb
 :::
 
 ::: exercise exr:circum-measure-home {level=1}
-Evde bir fincan, bir tencere ve bir şişe gibi yuvarlak üç nesne bulun. Her birinin çapını cetvelle, çemberinin uzunluğunu iple ölçün. @sec:circum-measure kısmındaki tablo gibi bir tablo yapın ve her çemberin uzunluğunu çapına bölün. 3.14'e ne kadar yaklaşıyorsunuz?
+Evde bir fincan, bir tencere ve bir şişe gibi yuvarlak üç nesne bulun. Her birinin çapını cetvelle, çevresinin uzunluğunu iple ölçün. @sec:circum-measure kısmındaki tablo gibi bir tablo yapın ve her çemberin uzunluğunu çapına bölün. 3.14'e ne kadar yaklaşıyorsunuz?
 :::
 
 ::: exercise exr:circum-practice-shapes {level=2}
@@ -42,7 +42,7 @@ Düz ve eğri kenarlı dört şekil: (a) ucu yuvarlak bir dikdörtgen, (b) bir �
 :::
 
 ::: exercise exr:circum-wheel-km {level=2}
-Bir tekerlekli sandalyenin tekerleği 70 cm genişliğindedir. (a) Tekerlek bir turda ne kadar yol alır? (b) 500 dönüşte ne kadar yol alır? Cevabı metre cinsinden verin. (c) 1 km'de yaklaşık kaç kez döner?
+Bir tekerlekli sandalyenin tekerleğinin çapı 70 cm'dir. (a) Tekerlek bir turda ne kadar yol alır? (b) 500 dönüşte ne kadar yol alır? Cevabı metre cinsinden verin. (c) 1 km'de yaklaşık kaç kez döner?
 :::
 
 ::: exercise exr:circum-tree {level=2}
@@ -62,7 +62,7 @@ Eren ince bir ipi bir kurşun kalemin çevresine 10 kez, sıkı ve yan yana sar�
 :::
 
 ::: exercise exr:circum-arcs-unequal {level=3}
-A ve B noktaları birbirinden 12 cm uzaktadır. Kim, AB doğru parçasını 2 cm, 4 cm ve 6 cm'lik üç parçaya ayırıyor ve her parçanın üzerine bir yarım daire çiziyor. Canan ise AB üzerine tek bir yarım daire çiziyor. İki eğri yolun uzunluğunu da bulun. Sonra @prop:circum-equal-parts önermesinde parçaların neden eşit olmasının gerekmediğini açıklayın.
+A ve B noktaları birbirinden 12 cm uzaktadır. Kim, AB doğru parçasını 2 cm, 4 cm ve 6 cm'lik üç parçaya ayırıyor ve her parçanın üzerine bir yarım çember çiziyor. Canan ise AB üzerine tek bir yarım çember çiziyor. İki eğri yolun uzunluğunu da bulun. Sonra @prop:circum-equal-parts önermesinde parçaların neden eşit olmasının gerekmediğini açıklayın.
 :::
 
 ::: exercise exr:circum-rope {level=3}
@@ -74,11 +74,11 @@ Bir ipin uzunluğu 31.4 cm'dir. (a) Kim onunla bir çember yapıyor. Çapı kaç
 :::
 
 ::: exercise exr:circum-tricycle {level=3}
-Bir üç tekerlekli bisikletin ön tekerleğinin genişliği 40 cm, arka tekerleklerinin genişliği 25 cm'dir. Ön tekerlek 5 kez dönüyor. (a) Bisiklet ne kadar yol alır? (b) Bir arka tekerlek kaç kez döner?
+Bir üç tekerlekli bisikletin ön tekerleğinin çapı 40 cm, arka tekerleklerinin çapı 25 cm'dir. Ön tekerlek 5 kez dönüyor. (a) Bisiklet ne kadar yol alır? (b) Bir arka tekerlek kaç kez döner?
 :::
 
 ## Konuşalım
 
 - Canan şöyle diyor: “Karenin olduğu gibi dairenin de çevre uzunluğu vardır.” Eren şöyle diyor: “Hayır, onun çemberinin uzunluğu vardır.” Hangisi haklı? İkisi de haklı olabilir mi?
-- Bir ağacın etrafını ölçmek, genişliğini ölçmekten neden daha kolaydır? Hangi işler $d = C \div \pi$ kuralını kullanır?
+- Bir ağacın etrafını ölçmek, çapını ölçmekten neden daha kolaydır? Hangi işler $d = C \div \pi$ kuralını kullanır?
 - $\pi$ sayısının basamakları hiç bitmez. Yine de bir çemberin uzunluğunu bulabilir misiniz? Bir bisiklet, bir koşu pisti ya da bir yüzük için cevap ne kadar kesin olmalıdır?
