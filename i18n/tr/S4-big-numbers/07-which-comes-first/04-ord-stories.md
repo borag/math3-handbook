@@ -58,10 +58,10 @@ Ters yönde de gidebilirsiniz. $(6 + 4) \times 3$ için bir hikâye şöyle olab
 ::: example ex:ord-which-story (Hangi hikâye?)
 Hangi hikâye $4 \times 5 + 2$ ifadesine, hangisi $4 \times (5 + 2)$ ifadesine uyar?
 
-- A hikâyesi: 4 çocuğun her birinin 5 şekeri ve 2 elması var. Hepsinin toplam kaç şeyi var?
+- A hikâyesi: 4 çocuğun her birinin 5 şekeri ve 2 elması var. Hepsinin toplam kaç yiyeceği var?
 - B hikâyesi: 4 çocuğun her birinin 5 şekeri var. Öğretmenlerinin 2 şekeri daha var. Kaç şeker var?
 
-*Cevap.* B hikâyesinde öğretmenin 2 şekeri yalnızca bir kez, en sonda eklenir. Yani B hikâyesi $4 \times 5 + 2 = 22$ ifadesidir. A hikâyesinde her çocuğun $5 + 2 = 7$ şeyi vardır, yani A hikâyesi $4 \times (5 + 2) = 28$ ifadesidir.
+*Cevap.* B hikâyesinde öğretmenin 2 şekeri yalnızca bir kez, en sonda eklenir. Yani B hikâyesi $4 \times 5 + 2 = 22$ ifadesidir. A hikâyesinde her çocuğun $5 + 2 = 7$ yiyeceği vardır, yani A hikâyesi $4 \times (5 + 2) = 28$ ifadesidir.
 :::
 
 ::: check chk:ord-stories

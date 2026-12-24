@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Büyük küplerden bir sütun ve büyük bir plaka yaptınız. Bu kısımda on katına bir adım daha atacak ve bir milyona ulaşacaksınız. Sonra bölümün başındaki Kim'in sorusunu cevaplayabilirsiniz.
+Büyük küplerden bir sütun ve büyük bir plaka yaptınız. Bu kısımda bir kez daha 10 katını alacak ve bir milyona ulaşacaksınız. Sonra bölümün başındaki Kim'in sorusunu cevaplayabilirsiniz.
 
 ## On tane yüz binlik
 
@@ -16,17 +16,17 @@ $100\,000$'lik 10 büyük plakayı arka arkaya koyun. @fig:mil-million-cube içi
 Büyük küplerden yapılmış bir küp. Her kenarı boyunca 10 büyük küp var. İçinde $1\,000\,000$ küçük küp vardır. Her büyük küpün her kenarı 10 cm'dir, bu yüzden bu küpün her kenarı 1 m'dir. Canan onun yanında duruyor.
 :::
 
-Bu küpte 10 yüz binlik vardır. Bu sayıya bir milyon deriz. Bir **milyon**, 10 yüz binliktir, yani bin tane bindir. Onu $1\,000\,000$ diye yazarız: bir 1 ve altı sıfır, üçerli iki grup hâlinde.
+Bu küpte 10 tane yüz binlik vardır. Bu sayıya bir milyon deriz. Bir **milyon**, 10 tane yüz binliktir, yani 1000 tane binliktir. Onu $1\,000\,000$ diye yazarız: bir 1 ve altı sıfır, üçerli iki grup hâlinde.
 
 Bir milyonluk küpte kaç büyük küp var? Küpün ön yüzünde 10 büyük küpten oluşan 10 sıra var, yani 100 büyük küp. Önden arkaya bunun gibi 10 katman var: $10 \times 100 = 1000$ büyük küp. Her büyük küp bin küçük küptür, bu yüzden küpte bin tane bin küçük küp vardır.
 
 ::: proposition prop:mil-thousand-thousands (Bir milyon, bin tane bindir)
-Her basamak, sağındaki basamağın 10 katı değerindedir. Bin, $10 \times 10 \times 10$ birliktir. Bir milyon da $10 \times 10 \times 10$ binliktir. Yani
+Her basamak, sağındaki basamağın 10 katı değerindedir. Bin, $10 \times 10 \times 10$ birliktir. Bir milyon da $10 \times 10 \times 10$ tane binliktir. Yani
 $$1000 \times 1000 = 1\,000\,000.$$
 :::
 
 ::: proof (Neden işe yarar)
-Binden başlayın ve on katına adımlar atın. 10 binlik $10\,000$ eder. 10 on binlik $100\,000$ eder. 10 yüz binlik $1\,000\,000$ eder. Bunlar on katına üç adımdır ve on katına üç adım $10 \times 10 \times 10 = 1000$ katı eder. Yani bir milyon 1000 binliktir. @fig:mil-million-cube içinde üç adımı görebilirsiniz: 10 büyük küp bir sütun yapar, 10 sütun büyük bir plaka yapar, 10 büyük plaka da küpü yapar.
+Binden başlayın ve her seferinde 10 katını alın. 10 tane binlik $10\,000$ eder. 10 tane on binlik $100\,000$ eder. 10 tane yüz binlik $1\,000\,000$ eder. Üç kez 10 katını aldık. Bu, $10 \times 10 \times 10 = 1000$ katı eder. Yani bir milyon 1000 tane binliktir. @fig:mil-million-cube içinde üç adımı görebilirsiniz: 10 büyük küp bir sütun yapar, 10 sütun büyük bir plaka yapar, 10 büyük plaka da küpü yapar.
 :::
 
 ## Şekiller yeniden geliyor
@@ -44,9 +44,9 @@ Binden başlayın ve on katına adımlar atın. 10 binlik $10\,000$ eder. 10 on 
 Şimdi Kim'in sorusuna dönün. Bir büyük küpün her kenarı 10 cm'dir. Bu yüzden bir milyonluk küpün her kenarı $10 \times 10 = 100$ cm, yani 1 m'dir. Bir milyon küçük küp Kim'in kutusunu tam olarak doldurur. Canan bir milyonun büyük olduğunu söylerken haklıydı: Eren'in elindeki küpün bin katıdır. Ama kutuya sığar.
 
 ::: example ex:mil-steps-of-ten (Her bloktan kaç tane?)
-(a) Kaç yüz binlik bir milyon eder? (b) Kaç on binlik bir milyon eder? (c) Kaç yüzlük bir milyon eder?
+(a) Bir milyonda kaç tane yüz binlik vardır? (b) Kaç tane on binlik vardır? (c) Kaç tane yüzlük vardır?
 
-*Cevap.* (a) 10. (b) Bir milyon 10 yüz binliktir ve her yüz binlik 10 on binliktir. Yani bir milyon $10 \times 10 = 100$ on binliktir. (c) Bir milyon 1000 binliktir ve her binlik 10 yüzlüktür. Yani bir milyon $1000 \times 10 = 10\,000$ yüzlüktür.
+*Cevap.* (a) 10. (b) Bir milyon 10 tane yüz binliktir ve her yüz binlik 10 tane on binliktir. Yani bir milyon $10 \times 10 = 100$ tane on binliktir. (c) Bir milyon 1000 tane binliktir ve her binlik 10 yüzlüktür. Yani bir milyon $1000 \times 10 = 10\,000$ yüzlüktür.
 :::
 
 ::: pitfall pit:mil-thousand-hundreds (Bin tane yüzlük bir milyon etmez)
@@ -55,6 +55,6 @@ Canan şöyle diyor: “Bin tane yüzlük bir milyon eder.” Adımları sayın.
 
 ::: check chk:mil-million
 1. Bir milyonda kaç sıfır var? Onu boşlukla yazın.
-2. 10 yüz binlik hangi sayıdır? 10 on binlik hangi sayıdır?
+2. 10 tane yüz binlik hangi sayıdır? 10 tane on binlik hangi sayıdır?
 3. Bir kutuda 1000 küçük küp var. Bir milyon küçük küp için bunun gibi kaç kutu gerekir?
 :::

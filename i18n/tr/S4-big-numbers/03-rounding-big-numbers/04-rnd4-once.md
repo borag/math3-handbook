@@ -28,7 +28,7 @@ $27\,489$'u en yakın binliğe yuvarlayın.
 *Cevap.* Binler basamağındaki rakam 7, sonraki rakam 4'tür. Bu yüzden aşağı yuvarlayın: $27\,000$. Sağdaki 8'in ve 9'un önemi yoktur. Sağdan başlayarak adım adım yuvarlarsanız önce $27\,490$, sonra $27\,500$, sonra $28\,000$ bulursunuz ve bu yanlıştır.
 :::
 
-## 9'ları aşarak yuvarlama
+## Yuvarlanan basamakta 9 varsa
 
 9960'ı en yakın yüzlüğe yuvarlayın. Yüzler basamağındaki rakam 9'dur. Sonraki rakam, yani onlar basamağındaki rakam 6'dır. Bu yüzden yukarı yuvarlayın: bir yüzlük ekleyin. Ama yüzler basamağındaki rakam zaten 9. @fig:s4-rnd4-nine ne olduğunu gösteriyor.
 
@@ -40,10 +40,10 @@ $27\,489$'u en yakın binliğe yuvarlayın.
 
 Bu, bir eklediğinizde 9'ların elde vermesiyle aynıdır: $99 + 1 = 100$. Her 9, 0 olur ve 1 soldaki sonraki basamağa geçer.
 
-::: example ex:rnd4-nines (9'ları aşarak yuvarlama)
+::: example ex:rnd4-nines (Yuvarlanan basamakta 9 varsa)
 $39\,700$'ü en yakın binliğe, $996\,000$'i en yakın on binliğe yuvarlayın.
 
-*Cevap.* $39\,700$'de binler basamağındaki rakam 9, sonraki rakam 7'dir, bu yüzden yukarı yuvarlayın. 39 binlik ve bir binlik daha 40 binlik eder: $40\,000$. $996\,000$'de on binler basamağındaki rakam 9, sonraki rakam 6'dır, bu yüzden yukarı yuvarlayın. 99 on binlik ve bir on binlik daha 100 on binlik eder: $1\,000\,000$.
+*Cevap.* $39\,700$'de binler basamağındaki rakam 9, sonraki rakam 7'dir, bu yüzden yukarı yuvarlayın. 39 tane binlik ve bir binlik daha 40 tane binlik eder: $40\,000$. $996\,000$'de on binler basamağındaki rakam 9, sonraki rakam 6'dır, bu yüzden yukarı yuvarlayın. 99 tane on binlik ve bir on binlik daha 100 tane on binlik eder: $1\,000\,000$.
 :::
 
 ::: check chk:rnd4-once

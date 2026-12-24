@@ -32,7 +32,7 @@ Bir çarpım, S3, Bölüm 9'daki gibi, bir dikdörtgendeki karelerin sayısıdı
 
 Daha yakın bir tahmin için her sayıyı en yakın onluğa yuvarlayın: 38, 40'a yakındır ve 24, 20'ye yakındır. O zaman $40 \times 20 = 800$ olur, Kim'in bulduğu gibi. Kesin çarpım 912'dir.
 
-Daha büyük sayılarda her sayıyı, 0 olmayan tek bir rakamı kalacak biçimde yuvarlayın. O zaman Bölüm 4'teki gibi çarpmayı kafanızdan yapabilirsiniz.
+Daha büyük sayılarda her sayıyı, 0 olmayan tek bir rakamı kalacak biçimde yuvarlayın. O zaman Bölüm 4'teki gibi zihinden çarpabilirsiniz.
 
 ::: example ex:est4-product (Büyük bir çarpımı tahmin edin)
 Bir kamyon 27 kutu taşıyor. Her kutuda 4836 çivi var. Kamyon yaklaşık kaç çivi taşıyor?

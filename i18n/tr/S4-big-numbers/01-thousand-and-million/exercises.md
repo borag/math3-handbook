@@ -19,7 +19,7 @@ Her sayıyı rakamlarla yazın. (a) Beş bin üç yüz on iki. (b) Sekiz bin kı
 :::
 
 ::: exercise exr:mil-value {level=1}
-6385 sayısında her rakamın değeri nedir? 6385'i binliklerin, yüzlüklerin, onlukların ve birliklerin toplamı olarak yazın.
+6385 sayısında her rakamın basamak değeri kaçtır? 6385'i binliklerin, yüzlüklerin, onlukların ve birliklerin toplamı olarak yazın.
 :::
 
 ::: exercise exr:mil-count-on {level=1}
@@ -43,7 +43,7 @@ Her sayıyı rakamlarla yazın. (a) 7 binlik, 0 yüzlük, 0 onluk ve 9 birlik. (
 :::
 
 ::: exercise exr:mil-one-more {level=2}
-(a) 9999'dan bir fazlası kaçtır? (b) $10\,000$'den bir eksiği kaçtır? (c) 9999'dan 1000 fazlası kaçtır?
+(a) 9999'un 1 fazlası kaçtır? (b) $10\,000$'in 1 eksiği kaçtır? (c) 9999'dan 1000 fazlası kaçtır?
 :::
 
 ::: exercise exr:mil-count-back {level=2}
@@ -55,7 +55,7 @@ $63\,000$'den başlayarak on biner on biner geriye doğru sayın. Sonraki üç s
 :::
 
 ::: exercise exr:mil-pile {level=2}
-$10\,000$ tabaka kâğıttan oluşan bir yığın yaklaşık 1 m yüksekliğindedir. 2 m yüksekliğindeki bir yığında yaklaşık kaç tabaka vardır? Bu, 500 tabakalık kaç paket eder?
+$10\,000$ yaprak kâğıttan oluşan bir yığın yaklaşık 1 m yüksekliğindedir. 2 m yüksekliğindeki bir yığında yaklaşık kaç yaprak vardır? Bu, 500 yapraklık kaç paket eder?
 :::
 
 ::: exercise exr:mil-cards {level=2}

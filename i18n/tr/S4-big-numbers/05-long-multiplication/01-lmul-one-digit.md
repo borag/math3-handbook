@@ -72,7 +72,7 @@ Yani $4 \times 307 = 1228$. Basamaklarla kontrol edin: $4 \times 300 = 1200$ ve 
 :::
 
 ::: pitfall pit:lmul-lost-carry (Bir 0 eldeyi yok etmez)
-Eren $4 \times 307 = 1208$ buluyor. Onlarda “4 çarpı 0, 0 eder” diyor ve 0 yazıyor. Ama $4 \times 7 = 28$'den elde kalan 2 onluğu unuttu. Önce çarpın, sonra eldeyi her zaman ekleyin: $0 + 2 = 2$. Başka bir hata, eldeyi önce eklemektir: $0 + 2 = 2$, sonra $4 \times 2 = 8$. Elde zaten bir çarpımdan gelir, bu yüzden onu çarptıktan sonra ekleyin.
+Eren $4 \times 307 = 1208$ buluyor. Onlar basamağında “4 çarpı 0, 0 eder” diyor ve 0 yazıyor. Ama $4 \times 7 = 28$'den elde kalan 2 onluğu unuttu. Önce çarpın, sonra eldeyi her zaman ekleyin: $0 + 2 = 2$. Başka bir hata, eldeyi önce eklemektir: $0 + 2 = 2$, sonra $4 \times 2 = 8$. Elde zaten bir çarpımdan gelir, bu yüzden onu çarptıktan sonra ekleyin.
 :::
 
 ::: check chk:lmul-one-digit

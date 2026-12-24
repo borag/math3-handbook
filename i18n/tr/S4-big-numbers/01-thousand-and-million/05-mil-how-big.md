@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir milyon, bin tane bindir. Bunu gözünüzün önüne getirmek zordur. Bu kısımda bin ile bir milyonu bildiğiniz şeylerle karşılaştıracaksınız: bir sayfadaki noktalar, kâğıt tabakaları ve saniyeler.
+Bir milyon, bin tane bindir. Bunu gözünüzün önüne getirmek zordur. Bu kısımda bin ile bir milyonu bildiğiniz şeylerle karşılaştıracaksınız: bir sayfadaki noktalar, kâğıt yaprakları ve saniyeler.
 
 ## Noktalarla dolu bir sayfa
 
@@ -20,32 +20,32 @@ Bir milyon, bin tane bindir. Bunu gözünüzün önüne getirmek zordur. Bu kıs
 
 ## Bir kâğıt yığını
 
-Bir yazıcı kâğıdı paketinde 500 tabaka vardır. Paket, @fig:mil-paper içindeki (a) resminde olduğu gibi yaklaşık 5 cm kalınlığındadır. İki paket 1000 tabakadır ve yaklaşık 10 cm eder.
+Bir paket yazıcı kâğıdında 500 yaprak vardır. Paket, @fig:mil-paper içindeki (a) resminde olduğu gibi yaklaşık 5 cm kalınlığındadır. İki paket 1000 yapraktır ve yaklaşık 10 cm eder.
 
 ::: figure fig:mil-paper {fig=s4-mil-paper width=0.85}
-(a) 500 tabakalık bir paket yaklaşık 5 cm kalınlığındadır. (b) 20 paket, yani $10\,000$ tabaka, yaklaşık 1 m yüksekliğinde bir yığın oluşturur. Kim yığının yanında duruyor.
+(a) 500 yapraklık bir paket yaklaşık 5 cm kalınlığındadır. (b) 20 paket, yani $10\,000$ yaprak, yaklaşık 1 m yüksekliğinde bir yığın oluşturur. Kim yığının yanında duruyor.
 :::
 
-@fig:mil-paper içindeki (b) resminde olduğu gibi 20 paketlik bir yığın yapın. Bu yığında $20 \times 500 = 10\,000$ tabaka vardır ve yüksekliği yaklaşık $20 \times 5 = 100$ cm, yani 1 m'dir. Demek ki $10\,000$ tabaka bir çocuğun göğsüne kadar gelir.
+@fig:mil-paper içindeki (b) resminde olduğu gibi 20 paketlik bir yığın yapın. Bu yığında $20 \times 500 = 10\,000$ yaprak vardır ve yüksekliği yaklaşık $20 \times 5 = 100$ cm, yani 1 m'dir. Demek ki $10\,000$ yaprak bir çocuğun göğsüne kadar gelir.
 
-Bir milyon tabakalık yığın ne kadar yüksektir? Bir milyon, 100 on binliktir. Bu yüzden 1 m'lik 100 yığını üst üste koymanız gerekir. Bu yaklaşık 100 m eder, yani yaklaşık 30 katlı bir bina kadar yüksektir.
+Bir milyon yapraklık yığın ne kadar yüksektir? Bir milyon, 100 tane on binliktir. Bu yüzden 1 m'lik 100 yığını üst üste koymanız gerekir. Bu yaklaşık 100 m eder, yani yaklaşık 30 katlı bir bina kadar yüksektir.
 
 ::: example ex:mil-paper (Kâğıt yığınları)
-(a) $100\,000$ tabaka kaç tane 500 tabakalık paket eder? (b) Bu yığın yaklaşık ne kadar yüksektir?
+(a) $100\,000$ yaprak kaç tane 500 yapraklık paket eder? (b) Bu yığın yaklaşık ne kadar yüksektir?
 
-*Cevap.* (a) İki paket 1000 tabakadır, bu yüzden $100\,000$ tabaka için $100 \times 2 = 200$ paket gerekir. (b) Yaklaşık 5 cm olan 200 paket: $200 \times 5 = 1000$ cm, yani 10 m. Başka bir yol: $100\,000$ tabaka, $10\,000$ tabakalık 10 yığındır ve her yığın yaklaşık 1 m'dir.
+*Cevap.* (a) İki paket 1000 yapraktır, bu yüzden $100\,000$ yaprak için $100 \times 2 = 200$ paket gerekir. (b) Yaklaşık 5 cm olan 200 paket: $200 \times 5 = 1000$ cm, yani 10 m. Başka bir yol: $100\,000$ yaprak, $10\,000$ yapraklık 10 yığındır ve her yığın yaklaşık 1 m'dir.
 :::
 
 ## Bir milyona kadar saymak
 
-Bir milyona kadar sayabilir misiniz? Her saniye bir sayı söylediğinizi ve uyumak ya da yemek için hiç durmadığınızı düşünün. Bir günde $86\,400$ saniye vardır. Demek ki bir milyon saniye 11 günden fazla, 12 günden azdır. Bine kadar saymak 1000 saniye sürer, bu yaklaşık 17 dakikadır. Bir milyona kadar saymak bunun bin katı sürer. Üstelik “yedi yüz kırk üç bin iki yüz doksan bir” gibi bir sayıyı söylemek bir saniyeden uzun sürer. Bu yüzden bir milyona kadar gerçekten saymak birçok hafta alır.
+Bir milyona kadar sayabilir misiniz? Her saniye bir sayı söylediğinizi ve uyumak ya da yemek için hiç durmadığınızı düşünün. Bir günde $86\,400$ saniye vardır. Demek ki bir milyon saniye 11 günden fazla, 12 günden azdır. Bine kadar saymak 1000 saniye sürer, bu yaklaşık 17 dakikadır. Bir milyona kadar saymak bunun bin katı sürer. Üstelik “yedi yüz kırk üç bin iki yüz doksan bir” gibi bir sayıyı söylemek bir saniyeden uzun sürer. Bu yüzden bir milyona kadar gerçekten saymak haftalarca sürer.
 
 ::: proposition prop:mil-thousand-times (Bin katı)
-Bir milyon şey, aynı türden bin şeyin bin katı zaman, yer ya da kâğıt ister. 1000 tabaka yaklaşık 10 cm'lik bir yığın oluşturuyorsa, $1\,000\,000$ tabaka yaklaşık $1000 \times 10$ cm'lik bir yığın oluşturur.
+Bin tanesi ne kadar zaman, yer ya da kâğıt gerektiriyorsa, bir milyon tanesi onun bin katını gerektirir. 1000 yaprak yaklaşık 10 cm'lik bir yığın oluşturuyorsa, $1\,000\,000$ yaprak yaklaşık $1000 \times 10$ cm'lik bir yığın oluşturur.
 :::
 
 ::: proof (Neden işe yarar)
-Bir milyon, 1000 bindir (@prop:mil-thousand-thousands). Yani bir milyon tabaka, 1000 tabakalık 1000 yığındır. Her yığın yaklaşık 10 cm yüksekliğindedir ve bir yığını ötekinin üstüne koymak her seferinde 10 cm ekler. Böylece bütün yığın yaklaşık $1000 \times 10 = 10\,000$ cm olur. Her metre 100 cm olduğu için $10\,000$ cm, 100 m eder.
+Bir milyon, 1000 bindir (@prop:mil-thousand-thousands). Yani bir milyon yaprak, 1000 yapraklık 1000 yığındır. Her yığın yaklaşık 10 cm yüksekliğindedir ve bir yığını ötekinin üstüne koymak her seferinde 10 cm ekler. Böylece bütün yığın yaklaşık $1000 \times 10 = 10\,000$ cm olur. Her metre 100 cm olduğu için $10\,000$ cm, 100 m eder.
 :::
 
 ::: pitfall pit:mil-not-a-little-more (Bir milyon, binden biraz fazla değildir)
@@ -53,7 +53,7 @@ Bir milyon, 1000 bindir (@prop:mil-thousand-thousands). Yani bir milyon tabaka, 
 :::
 
 ::: check chk:mil-how-big
-1. Bir pakette 500 tabaka var. $10\,000$ tabaka kaç pakettir?
+1. Bir pakette 500 yaprak var. $10\,000$ yaprak kaç pakettir?
 2. Bir saat 3600 saniyedir. Her saniye bir sayı söyleyerek $10\,000$'e kadar sayıyorsunuz. Bu 2 saatten fazla sürer mi? 3 saatten fazla sürer mi?
 3. Bir kasabada $10\,000$ kişi yaşıyor. Böyle kaç kasaba bir milyon kişi eder?
 :::

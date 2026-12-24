@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Eren'in okulu yeni yıl için kurşun kalem alıyor. Kalemler 10'luk kutularda geliyor ve okul 36 kutu alıyor. Eren kutuları onarlı yığınlar hâlinde diziyor. @fig:tens4-opening içindeki resme bakın.
+Eren'in okulu yeni yıl için kurşun kalem alıyor. Kalemler 10'luk kutularda satılıyor ve okul 36 kutu alıyor. Eren kutuları onarlı yığınlar hâlinde diziyor. @fig:tens4-opening içindeki resme bakın.
 
 ::: figure fig:tens4-opening {fig=s4-tens4-opening width=0.95}
 Eren ve Kim, kalem kutularından oluşan yığınların yanında. Her kutuda 10 kalem var. 10 kutuluk üç yığın ve 6 kutuluk bir yığın var: 36 kutu.

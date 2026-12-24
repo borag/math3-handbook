@@ -17,8 +17,8 @@ Sayıları tek tek denemek uzun sürer. 100'e kadar olan bütün asal sayıları
 :::
 
 1. 1'in üstünü çizin, çünkü 1 asal değildir.
-2. Geriye kalan ilk sayı 2'dir. Onu daire içine alın: 2 asaldır. Sonra ondan sonra gelen her ikinci sayının üstünü çizin: 4, 6, 8 ve böyle devam eder. Bunlar 2'nin katlarıdır ve asal değildir.
-3. Geriye kalan sonraki sayı 3'tür. Onu daire içine alın. Ondan sonra gelen her üçüncü sayının üstünü çizin: 6, 9, 12 ve böyle devam eder. Bunlardan bazılarının üstü zaten çizilmiştir, örneğin 6 ve 12.
+2. Geriye kalan ilk sayı 2'dir. Onu daire içine alın: 2 asaldır. Sonra 2'nin 2'den büyük bütün katlarının üstünü çizin: 4, 6, 8 ve böyle devam eder. Bunlar asal değildir.
+3. Geriye kalan sonraki sayı 3'tür. Onu daire içine alın. 3'ün 3'ten büyük bütün katlarının üstünü çizin: 6, 9, 12 ve böyle devam eder. Bunlardan bazılarının üstü zaten çizilmiştir, örneğin 6 ve 12.
 4. Geriye kalan sonraki sayı 5'tir, çünkü 4'ün üstü çizilmiştir. Onu daire içine alın ve katlarının üstünü çizin. Yalnızca 25 yenidir.
 5. Geriye kalan sonraki sayı 7'dir. Onun yeni olan ilk katı $7 \times 7 = 49$'dur ve bu sayı 30'u geçer. Bu yüzden durabilirsiniz. Geriye kalan bütün sayılar asaldır.
 

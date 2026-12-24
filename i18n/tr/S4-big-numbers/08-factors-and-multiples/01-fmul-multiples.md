@@ -16,7 +16,7 @@ Eren sayı doğrusunda 0'dan başlar ve altışar sıçrar. Vardığı yerleri @
 0'dan başlayan altışar sıçramalar. 6, 12, 18, 24, 30 ve 36'ya varırlar.
 :::
 
-Eren $1 \times 6 = 6$, $2 \times 6 = 12$, $3 \times 6 = 18$, $4 \times 6 = 24$ ve $5 \times 6 = 30$ sayılarına varır. Bu sayılar 6'nın **kat**larıdır. 6'nın katı, 6'nın bir doğal sayıyla çarpımıdır. 6'nın ilk beş katı 6, 12, 18, 24 ve 30'dur. Liste burada durmaz: Eren her zaman bir sıçrama daha yapabilir.
+Eren $1 \times 6 = 6$, $2 \times 6 = 12$, $3 \times 6 = 18$, $4 \times 6 = 24$ ve $5 \times 6 = 30$ sayılarına varır. Bu sayılar 6'nın **kat**larıdır. 6'nın katı, 6'nın bir sayma sayısıyla (1, 2, 3 ve devamı) çarpımıdır. 6'nın ilk beş katı 6, 12, 18, 24 ve 30'dur. Liste burada durmaz: Eren her zaman bir sıçrama daha yapabilir.
 
 2'nin katları 2, 4, 6, 8, 10 ve böyle devam eder. Bunları çift sayılar olarak tanıyorsunuz. 10'un katları 10, 20, 30, 40 ve böyle devam eder.
 

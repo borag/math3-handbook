@@ -29,7 +29,7 @@ $5 + 3 \times 4$ için basit bir hesap makinesini yine de kullanabilirsiniz. Tu�
 $50 - 3 \times 8$ için önce $3 \times 8 = 24$ işlemini yapın ve sonucu not edin. Sonra 50, $-$, 24 ve $=$ tuşlarına basın.
 
 ::: pitfall pit:ord-trust (Ekranı kontrol edin)
-Eren basit bir hesap makinesine $7 + 6 \times 5$ yazıyor ve 65 buluyor. Cevap olarak 65 yazıyor. Oysa değer $7 + 30 = 37$'dir. Hesap makinesi yalnızca sizin bastığınız tuşları yapar, fazlasını değil. Kullanmadan önce cevabı tahmin edin: $6 \times 5$, 30 eder ve 7 fazlası 40'tan azdır. O zaman 65 çok büyüktür ve bir şeylerin ters gittiğini anlarsınız.
+Eren basit bir hesap makinesine $7 + 6 \times 5$ yazıyor ve 65 buluyor. Cevap olarak 65 yazıyor. Oysa değer $7 + 30 = 37$'dir. Hesap makinesi yalnızca bastığınız tuşlara göre hesap yapar. Kullanmadan önce cevabı tahmin edin: $6 \times 5$, 30 eder ve 7 fazlası 40'tan azdır. O zaman 65 çok büyüktür ve bir şeylerin ters gittiğini anlarsınız.
 :::
 
 ## Oyun: Üç zar
@@ -43,7 +43,7 @@ Oyuncular: 2. Üç zar, her oyuncu için bir kalem ve kâğıt, bir de oyun taht
 1. Sıranız geldiğinde üç zarı atın.
 2. Üç sayıyla bir ifade yazın. Her sayıyı bir kez kullanın. İki sayının arasına $+$, $-$ ya da $\times$ işareti koyun. Aynı işareti iki kez kullanabilirsiniz, parantez de kullanabilirsiniz.
 3. İfadenin değerini bulun. Değer tahtada varsa ve boşsa pulunuzu üzerine koyun.
-4. Arkadaşınız değerinizi işlem önceliğiyle kontrol eder. Yanlışsa pulunuzu geri alın.
+4. Arkadaşınız bulduğunuz değeri işlem önceliğine göre kontrol eder. Yanlışsa pulunuzu geri alın.
 5. 4 pulunu bir çizgi üzerinde, yatay, düşey ya da çapraz olarak ilk sıralayan oyuncu kazanır.
 
 Örneğin @fig:s4-ord-game içindeki zarlar 2, 3 ve 5 gösteriyor. $(2 + 3) \times 5 = 25$, $2 + 3 \times 5 = 17$, $2 \times 3 + 5 = 11$, $2 \times (3 + 5) = 16$, $3 \times 5 - 2 = 13$ ya da $2 \times 5 - 3 = 7$ elde edebilirsiniz. Size en çok yardım eden sayıyı ya da arkadaşınızın çizgisini engelleyen sayıyı seçin.

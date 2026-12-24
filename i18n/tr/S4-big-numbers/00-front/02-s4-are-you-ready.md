@@ -13,7 +13,7 @@ Cevaplar kitabın sonundadır (@sec:s4-answers). Her cevabın yanında, o fikri 
 ## Sorular
 
 1. @fig:s4-ready-pictures içindeki (a) resminde bloklar hangi sayıyı gösteriyor?
-2. 958 sayısında 5 rakamının değeri nedir? $600 + 7$ işlemini tek bir sayı olarak yazın.
+2. 958 sayısında 5 rakamının basamak değeri kaçtır? $600 + 7$ işlemini tek bir sayı olarak yazın.
 3. 589 ile 598 sayılarından hangisi daha büyüktür? Nedenini söyleyin.
 4. 347 sayısını en yakın onluğa ve en yakın yüzlüğe yuvarlayın.
 5. $468 + 275$ işleminin sonucunu bulun.

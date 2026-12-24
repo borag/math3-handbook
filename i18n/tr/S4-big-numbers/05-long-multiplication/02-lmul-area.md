@@ -27,12 +27,12 @@ Dikdörtgenin her karesi bir parçanın içindedir ve yalnızca bir parçanın i
 
 $20 \times 10$'u bulmak için Bölüm 4'ü kullanın: 2 onluk çarpı 1 onluk 2 yüzlüktür. Aynı biçimde $40 \times 20 = 800$, çünkü $4 \times 2 = 8$ ve onluk çarpı onluk yüzlük verir.
 
-## Ölçekli olmayan bir ızgara
+## Kareleri çizmeden ızgara yapma
 
 Her kareyi çizmenize gerek yok. Dört parçalı bir ızgara yeterlidir ve parçaların büyüklüğünün doğru olması gerekmez. $46 \times 25$ için 46'yı 40 ve 6 diye, 25'i 20 ve 5 diye ayırın. Her kısmi çarpımı kendi parçasına yazın, @fig:s4-lmul-four-parts içindeki resimde olduğu gibi.
 
 ::: figure fig:s4-lmul-four-parts {fig=s4-lmul-four-parts width=0.85}
-$46 \times 25$ için ızgara. Ölçekli değildir. Dört kısmi çarpım 800, 120, 200 ve 30'dur ve toplamları 1150'dir.
+$46 \times 25$ için ızgara. Parçalar gerçek büyüklüklerinde çizilmemiştir. Dört kısmi çarpım 800, 120, 200 ve 30'dur ve toplamları 1150'dir.
 :::
 
 Böylece $46 \times 25 = 800 + 120 + 200 + 30 = 1150$. Bu, salonun zeminindeki karo sayısıdır ve Kim'in cevabı doğruydu.

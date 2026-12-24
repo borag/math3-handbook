@@ -14,13 +14,13 @@ reviewed_by: ""
 
 ::: answer chk:mil-ten-thousand
 1. $50\,000$.
-2. $100\,000$, 100 binliktir, bu yüzden 100 büyük küp gerekir.
+2. $100\,000$, 100 tane binliktir, bu yüzden 100 büyük küp gerekir.
 3. $70\,000$, $80\,000$, $90\,000$, $100\,000$.
 :::
 
 ::: answer chk:mil-million
 1. Altı sıfır: $1\,000\,000$.
-2. 10 yüz binlik $1\,000\,000$ eder. 10 on binlik $100\,000$ eder.
+2. 10 tane yüz binlik $1\,000\,000$ eder. 10 tane on binlik $100\,000$ eder.
 3. Bir milyon bin tane bindir, bu yüzden 1000 kutu gerekir.
 :::
 
@@ -31,9 +31,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:mil-how-big
-1. İki paket 1000 tabakadır, bu yüzden $10\,000$ tabaka $10 \times 2 = 20$ pakettir.
+1. İki paket 1000 yapraktır, bu yüzden $10\,000$ yaprak $10 \times 2 = 20$ pakettir.
 2. İki saat $3600 + 3600 = 7200$ saniyedir, üç saat ise $7200 + 3600 = 10\,800$ saniyedir. $10\,000$ bu ikisinin arasındadır. Yani 2 saatten fazla, 3 saatten az sürer.
-3. Bir milyon 100 on binliktir, bu yüzden 100 kasaba gerekir.
+3. Bir milyon 100 tane on binliktir, bu yüzden 100 kasaba gerekir.
 :::
 
 ::: solution exr:mil-blocks
@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:mil-how-many
-$10\,000$, 10 binliktir. $100\,000$, 100 binliktir. $1\,000\,000$, 1000 binliktir.
+$10\,000$, 10 tane binliktir. $100\,000$, 100 tane binliktir. $1\,000\,000$, 1000 tane binliktir.
 :::
 
 ::: solution exr:mil-zero-place
@@ -65,7 +65,7 @@ $10\,000$, 10 binliktir. $100\,000$, 100 binliktir. $1\,000\,000$, 1000 binlikti
 :::
 
 ::: solution exr:mil-one-more
-(a) $10\,000$. (b) 9999. (c) 9999, 9 binlik ve 999'dur. 1000 ekleyin: 10 binlik ve 999, yani $10\,999$.
+(a) $10\,000$. (b) 9999. (c) 9999, 9 binlik ve 999'dur. 1000 ekleyin: 10 tane binlik ve 999, yani $10\,999$.
 :::
 
 ::: solution exr:mil-count-back
@@ -77,7 +77,7 @@ $53\,000$, $43\,000$, $33\,000$. Yalnızca on binler basamağındaki rakam deği
 :::
 
 ::: solution exr:mil-pile
-Her metre yaklaşık $10\,000$ tabakadır, bu yüzden 2 m yaklaşık $20\,000$ tabakadır. İki paket 1000 tabakadır, bu yüzden $20\,000$ tabaka $20 \times 2 = 40$ pakettir.
+Her metre yaklaşık $10\,000$ yapraktır, bu yüzden 2 m yaklaşık $20\,000$ yapraktır. İki paket 1000 yapraktır, bu yüzden $20\,000$ yaprak $20 \times 2 = 40$ pakettir.
 :::
 
 ::: solution exr:mil-cards
@@ -105,7 +105,7 @@ Kaç stadyum $100\,000$ kişi eder?
 :::
 
 ::: solution exr:mil-stadium
-İki dolu stadyum $50\,000 + 50\,000 = 100\,000$ kişi eder. Bir milyon 10 yüz binliktir, bu yüzden $10 \times 2 = 20$ dolu stadyum eder.
+İki dolu stadyum $50\,000 + 50\,000 = 100\,000$ kişi eder. Bir milyon 10 tane yüz binliktir, bu yüzden $10 \times 2 = 20$ dolu stadyum eder.
 :::
 
 ::: hint exr:mil-seconds

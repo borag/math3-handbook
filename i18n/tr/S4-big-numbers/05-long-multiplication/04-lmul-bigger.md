@@ -13,7 +13,7 @@ Birinci sayı üç basamaklı, dört basamaklı ya da daha uzun olabilir. Alt al
 Bir kutuda 128 boya kalemi var. 34 kutuda kaç boya kalemi vardır? $128 \times 34$'ü bulmamız gerekir. Önce @fig:s4-lmul-grid-six içindeki ızgaraya bakın. 128'i 100, 20 ve 8 diye, 34'ü de 30 ve 4 diye ayırın. Izgarada altı parça vardır.
 
 ::: figure fig:s4-lmul-grid-six {fig=s4-lmul-grid-six width=1}
-$128 \times 34$ için ızgara. Ölçekli değildir. 30'luk satırda $3000 + 600 + 240 = 3840$ var. 4'lük satırda $400 + 80 + 32 = 512$ var. Çarpım $3840 + 512 = 4352$'dir.
+$128 \times 34$ için ızgara. Parçalar gerçek büyüklüklerinde çizilmemiştir. 30'luk satırda $3000 + 600 + 240 = 3840$ var. 4'lük satırda $400 + 80 + 32 = 512$ var. Çarpım $3840 + 512 = 4352$'dir.
 :::
 
 4'lük satır $128 \times 4 = 512$'dir. 30'luk satır $128 \times 30 = 3840$'tır. Bunlar alt alta çarpmanın iki satırıdır.
@@ -26,7 +26,7 @@ $128 \times 34$ için ızgara. Ölçekli değildir. 30'luk satırda $3000 + 600 
 Yani 34 kutuda 4352 boya kalemi vardır.
 
 ::: proposition prop:lmul-any-length (Üstte herhangi sayıda rakam)
-Herhangi sayıda rakamı olan bir sayıyı iki basamaklı bir sayıyla çarpın. İlk satır, sayının birler basamağındaki rakamla çarpımıdır. İkinci satır, sayının onlar basamağındaki rakamla çarpımıdır, birler basamağında bir 0 ile. Çarpım, iki satırın toplamıdır.
+Herhangi sayıda rakamı olan bir sayıyı iki basamaklı bir sayıyla çarpın. İlk satır, birinci sayı ile ikinci sayının birler basamağındaki rakamın çarpımıdır. İkinci satır, birinci sayı ile ikinci sayının onlar basamağındaki rakamın çarpımıdır. Birler basamağına 0 yazılır. Çarpım, iki satırın toplamıdır.
 :::
 
 ::: proof (Neden işe yarar)

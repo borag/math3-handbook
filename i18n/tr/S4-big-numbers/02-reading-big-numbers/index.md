@@ -23,7 +23,7 @@ Boşluklar Kim'e nasıl yardım etti? Bu bölümde her büyük sayıyı grup gru
 Bu bölümde şunları öğreneceksiniz:
 
 - milyonlara kadar ve daha ötesine basamakları olan bir basamak tablosu kullanmak;
-- bir rakamın değerini söylemek, örneğin 4752'deki 7'nin değerini;
+- bir rakamın basamak değerini söylemek, örneğin 4752'deki 7'nin basamak değerini;
 - büyük bir sayıyı üçer rakamlı gruplara ayırmak: birler, binler ve milyonlar;
 - büyük bir sayıyı sesli okumak, onu sözcüklerle ve rakamlarla yazmak;
 - $3\,040\,500$ gibi içinde sıfır olan sayıları yazmak ve çözümlemek;

@@ -25,7 +25,7 @@ Her tepside 1 yüzlük, 5 onluk ve 6 birlik vardır. Demek ki $936 \div 6 = 156$
 Her adımda çarpım tablosundan bir işlem kullandık: $6 \times 1 = 6$, $6 \times 5 = 30$ ve $6 \times 6 = 36$. 936'ya kadar giden bir 6 tablosuna ihtiyacınız yok.
 
 ::: proposition prop:ldiv-share (En büyük basamaktan paylaştırın)
-Büyük bir sayıyı tek basamaklı bir sayıya bölmek için önce en büyük basamağı paylaştırın. Bir basamakta artanı, bir sonraki basamaktan on katı kadar parçaya çevirin ve bunları o basamağın rakamıyla birlikte paylaştırın. Her tepsinin payı bölmenin sonucudur. Birliklerden sonra artan, kalandır.
+Büyük bir sayıyı tek basamaklı bir sayıya bölmek için önce en büyük basamağı paylaştırın. Bir basamakta artanı bir sonraki basamağa çevirin (1 yüzlük 10 onluktur, 1 onluk 10 birliktir) ve o basamaktakilerle birlikte paylaştırın. Her tepsinin payı bölmenin sonucudur. Birliklerden sonra artan, kalandır.
 :::
 
 ::: proof (Neden işe yarar)

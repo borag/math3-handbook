@@ -32,12 +32,12 @@ Bir sayı doğrusu 0'dan $50\,000$'e kadar gidiyor. 10 eşit adımı var. (a) Bi
 
 ## Biner biner ileriye doğru sayma
 
-7400'den başlayın ve biner biner ileriye doğru sayın: 8400, 9400, $10\,400$. Her adım 1000'dir ve her sayı 400 ile biter. 1000 eklediğinizde yalnızca binler basamağındaki rakam 1 artar. 9 binlikten sonra 10 binlik yeni bir basamak oluşturur: 9400'ün 1000 fazlası $10\,400$'dür. Aynı biçimde $10\,000$ eklediğinizde yalnızca on binler basamağındaki rakam 1 artar: $34\,500$, $44\,500$, $54\,500$.
+7400'den başlayın ve biner biner ileriye doğru sayın: 8400, 9400, $10\,400$. Her adım 1000'dir ve her sayı 400 ile biter. 1000 eklediğinizde yalnızca binler basamağındaki rakam 1 artar. 9 binlikten sonra 10 tane binlik yeni bir basamak oluşturur: 9400'ün 1000 fazlası $10\,400$'dür. Aynı biçimde $10\,000$ eklediğinizde yalnızca on binler basamağındaki rakam 1 artar: $34\,500$, $44\,500$, $54\,500$.
 
 Geriye doğru saymak için her seferinde bir bin çıkarın: 6250, 5250, 4250, 3250.
 
 ::: pitfall pit:mil-wrong-digit (Doğru rakamı değiştirin)
-Eren 9400'e 1000 ekliyor ve 9500 yazıyor. Yüzler basamağındaki rakamı değiştirdi, yani yalnızca 100 ekledi. 1000'deki 1'in basamağına bakın: binler basamağındadır. Bu yüzden binlikler 1 artar: 9 binlik ve 1 binlik 10 binliktir. Cevap $10\,400$'dür.
+Eren 9400'e 1000 ekliyor ve 9500 yazıyor. Yüzler basamağındaki rakamı değiştirdi, yani yalnızca 100 ekledi. 1000'deki 1'in basamağına bakın: binler basamağındadır. Bu yüzden binlikler 1 artar: 9 binlik ve 1 binlik 10 tane binliktir. Cevap $10\,400$'dür.
 :::
 
 ## Oyun: Tam on bine varma

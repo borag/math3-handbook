@@ -40,7 +40,7 @@ Bölün, çarpın, çıkarın ve sıradaki rakamı aşağı indirin. Bu dört ad
 :::
 
 ::: proof (Neden işe yarar)
-Dört adımın her turu, @fig:s4-ldiv-share içindeki bir satırdır. Bölmek, bir basamağı paylaştırmaktır. Çarpmak, dağıttığımız blokları saymaktır. Çıkarmak, artan blokları bulmaktır. Sıradaki rakamı aşağı indirmek, artanı bir sonraki basamaktan on katı kadar parçaya çevirmek ve o basamağın bloklarını eklemektir. Böylece kâğıt, blokların yaptığını yapar ve cevap aynı olur.
+Dört adımın her turu, @fig:s4-ldiv-share içindeki bir satırdır. Bölmek, bir basamağı paylaştırmaktır. Çarpmak, dağıttığımız blokları saymaktır. Çıkarmak, artan blokları bulmaktır. Sıradaki rakamı aşağı indirmek, artanı bir sonraki basamağa çevirip o basamağın bloklarını eklemektir. Böylece kâğıt, blokların yaptığını yapar ve cevap aynı olur.
 :::
 
 ## İki bölme daha

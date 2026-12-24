@@ -47,7 +47,7 @@ Bölümün bir rakamı, iki koşul sağlandığında doğrudur. Rakamın bölenl
 ::: example ex:ldiv-9072 (Tabloyla üç tur)
 $9072 \div 36$ işlemini bulun. @fig:s4-ldiv-9072 içindeki resme bakın.
 
-- 9 binlik 36 için çok azdır. 90 yüzlükle başlayın. 36'nın çarpım tablosunda 72 sığar ve 108 çok büyüktür, bu yüzden 2 yazın. $90 - 72 = 18$.
+- 9 binlik 36 için çok azdır. 90 yüzlükle başlayın. 90'ın içinde 36, 2 kere vardır (72). 3 kere yoktur, çünkü 108 çok büyüktür. Bu yüzden 2 yazın. $90 - 72 = 18$.
 - 7'yi aşağı indirin: 187 onluk. 180 sığar ve 216 çok büyüktür, bu yüzden 5 yazın. $187 - 180 = 7$.
 - 2'yi aşağı indirin: 72 birlik. $72 = 2 \times 36$, bu yüzden 2 yazın. Artan 0'dır.
 

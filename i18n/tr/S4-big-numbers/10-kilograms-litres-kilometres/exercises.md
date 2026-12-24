@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:kgl-best-unit {level=1}
-En uygun birimi seçin: mm, cm, m, km, g, kg, mL ya da L. (a) Bir karıncanın uzunluğu. (b) Bir torba pirincin kütlesi. (c) Bir banyodaki su. (d) Bir kasabadan diğerine giden yol. (e) Bir kaşıktaki ilaç. (f) Bir kurşun kalemin kütlesi.
+En uygun birimi seçin: mm, cm, m, km, g, kg, mL ya da L. (a) Bir karıncanın uzunluğu. (b) Bir torba pirincin kütlesi. (c) Bir küvetteki su. (d) Bir kasabadan diğerine giden yol. (e) Bir kaşıktaki ilaç. (f) Bir kurşun kalemin kütlesi.
 :::
 
 ::: exercise exr:kgl-read-practice {level=1}
@@ -39,7 +39,7 @@ Her ölçüyü iki birimle yazın. (a) 2600 g. (b) 4080 m. (c) 1005 mL. (d) 38 m
 :::
 
 ::: exercise exr:kgl-scale-step {level=2}
-Bir terazide 0, 1 kg, 2 kg ve 3 kg sayıları var. İki sayı arasında 4 eşit adım var. İbre 1 kg'dan 3 adım sonrasını gösteriyor. Terazi hangi kütleyi gösteriyor?
+Bir terazide 0, 1 kg, 2 kg ve 3 kg sayıları var. İki sayı arasında 4 eşit aralık var. İbre 1 kg'dan 3 aralık sonrasını gösteriyor. Terazi hangi kütleyi gösteriyor?
 :::
 
 ::: exercise exr:kgl-add-mass {level=2}
@@ -81,5 +81,5 @@ Kim, 1, 2, 3 ve 4 rakamlarını birer kez kullanarak metre cinsinden bir uzaklı
 ## Konuşalım
 
 - 2 km 35 m'nin neden 235 m değil, 2035 m olduğunu bir arkadaşınıza anlatın. Basamak tablosunu kullanın.
-- Evde etiketinde kütle ya da sığa yazan beş paket veya şişe bulun. Onları sıraya koyun. Sonra yaklaşık 1 kg gelen bir şey ve yaklaşık 1 L alan bir şey bulun.
+- Evde etiketinde g, kg, mL ya da L yazan beş paket veya şişe bulun. Onları sıraya koyun. Sonra yaklaşık 1 kg gelen bir şey ve yaklaşık 1 L alan bir şey bulun.
 - Bir dükkâna ya da okula giderken adımlarınızı sayın. Yaklaşık kaç adım 1 km eder?

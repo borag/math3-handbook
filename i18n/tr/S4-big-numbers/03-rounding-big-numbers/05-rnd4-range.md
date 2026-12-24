@@ -19,7 +19,7 @@ Renkli banttaki sayılar, 4350'den 4449'a kadar, 4400'e yuvarlanır. 4349 aşağ
 Bunların en küçüğü soldaki orta nokta, 4350'dir, çünkü ortadaki sayı yukarı yuvarlanır. 4349 bu orta noktadan önce gelir, bu yüzden 4300'e yuvarlanır. En büyüğü 4449'dur. Sonraki sayı olan 4450 sağdaki orta noktadır ve yukarı yuvarlanıp 4500 olur. Yani 4400'e yuvarlanan sayılar 4350, 4351 diye başlar ve 4449'a kadar gider. Bunlar 100 sayıdır.
 
 ::: proposition prop:rnd4-range (Bir sayıya yuvarlanan sayılar)
-En yakın onluğa, yüzlüğe, binliğe ve benzerlerine yuvarlayın ve o basamağın yarısına yarım adım deyin. Bir doğal sayı, $R$ eksi yarım adıma eşit ya da ondan büyükse ve $R$ artı yarım adımdan küçükse $R$ sayısına yuvarlanır.
+Yuvarladığınız basamağın değerinin yarısına yarım adım deyin: yüzlük için 50, binlik için 500. Bir doğal sayı, $R$ eksi yarım adıma eşit ya da ondan büyükse ve $R$ artı yarım adımdan küçükse $R$ sayısına yuvarlanır.
 :::
 
 En yakın yüzlük için yarım adım 50'dir. Bu yüzden 4400'e yuvarlanan sayılar, @fig:s4-rnd4-range içinde görüldüğü gibi, $4400 - 50 = 4350$'den başlar ve $4400 + 50 = 4450$'den bir önceki sayıya kadar gider.

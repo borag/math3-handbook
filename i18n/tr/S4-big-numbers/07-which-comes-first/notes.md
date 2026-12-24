@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-Biliyor musunuz? Bu bölümdeki işaretler, birçok eski binadan daha gençtir. Florian Cajori matematik işaretlerinin tarihini yazdı. Cajori, William Oughtred'in 1631 tarihli bir kitabında “çarpı” için $\times$ işaretini kullandığını aktarır [@cajori1928]. Yazarlar uzun süre parantez kullanmadı. Sayıları bir arada tutmak için çoğu, sayıların üzerine bir çizgi çekerdi. Cajori'ye göre yuvarlak parantezler ancak 1700'lerde, Gottfried Leibniz ve Leonhard Euler gibi yazarların kitaplarında yaygın olarak kullanılmaya başlandı [@cajori1928].
+Biliyor musunuz? Bu bölümdeki işaretler, birçok eski binadan daha yenidir. Florian Cajori matematik işaretlerinin tarihini yazdı. Cajori, William Oughtred'in 1631 tarihli bir kitabında “çarpı” için $\times$ işaretini kullandığını aktarır [@cajori1928]. Yazarlar uzun süre parantez kullanmadı. Sayıları bir arada tutmak için çoğu, sayıların üzerine bir çizgi çekerdi. Cajori'ye göre yuvarlak parantezler ancak 1700'lerde, Gottfried Leibniz ve Leonhard Euler gibi yazarların kitaplarında yaygın olarak kullanılmaya başlandı [@cajori1928].
 :::
 
 ## Buradan nereye
@@ -16,4 +16,4 @@ Bölüm 8'de bir sayının çarpanlarını bulacak ve her sayıyı bir çarpım 
 
 ## Çocukla birlikte okuyan yetişkin için
 
-İşlem önceliği bir anlaşmadır. İnsanlar bunu, her ifadenin tek bir değeri olsun ve $3 \times 4 + 2 \times 5$ gibi kısa ifadeler parantez gerektirmesin diye seçti. Wu da onu böyle ele alır: keşfedilecek bir gerçek olarak değil, gerekçesi olan bir anlaşma olarak [@wu2020]. Birçok çocuk “BODMAS” ya da “PEMDAS” gibi bir kısaltma öğrenir. Böyle kısaltmalar çocuğa toplamanın çıkarmadan önce, çarpmanın da bölmeden önce geldiğini düşündürebilir. Van de Walle ve arkadaşları bu hatayı anlatır ve çocukların her adımı bunun yerine bir resim ya da bir hikâyeyle açıklamasını önerir [@vandewalle2019]. Çocuktan her adımın hangi kuralı kullandığını söylemesini isteyin.
+İşlem önceliği bir anlaşmadır. İnsanlar bunu, her ifadenin tek bir değeri olsun ve $3 \times 4 + 2 \times 5$ gibi kısa ifadeler parantez gerektirmesin diye seçti. Wu da onu böyle ele alır: keşfedilecek bir gerçek olarak değil, gerekçesi olan bir anlaşma olarak [@wu2020]. İngilizce konuşulan ülkelerde birçok çocuk “BODMAS” ya da “PEMDAS” gibi bir kısaltma öğrenir. Böyle kısaltmalar çocuğa toplamanın çıkarmadan önce, çarpmanın da bölmeden önce geldiğini düşündürebilir. Van de Walle ve arkadaşları bu hatayı anlatır ve çocukların her adımı bunun yerine bir resim ya da bir hikâyeyle açıklamasını önerir [@vandewalle2019]. Çocuktan her adımın hangi kuralı kullandığını söylemesini isteyin.

@@ -6,18 +6,18 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Dünyanın her yerinde insanlar sayıları aynı on rakamla yazar. Ama bazı diller büyük sayıları İngilizcede olduğu gibi üçerli gruplar hâlinde okur, bazıları ise dörderli gruplar hâlinde.
+Dünyanın her yerinde insanlar sayıları aynı on rakamla yazar. Ama bazı dillerde büyük sayılar Türkçede olduğu gibi üçerli gruplar hâlinde okunur, bazılarında ise dörderli gruplar hâlinde.
 
 ## Vietnamca: üçerli gruplar ve nokta
 
-Vietnamca büyük sayıları İngilizcede olduğu gibi üçerli gruplar hâlinde okur. Bölüklerin adları nghìn (bin), triệu (milyon) ve tỉ'dir (milyar). Vietnamca bölüklerin arasına virgül ya da boşluk değil, nokta koyar. Bu yüzden Kim'in tabelasındaki sayı Vietnam'da 3.040.500 diye yazılır.
+Vietnamcada da büyük sayılar Türkçede olduğu gibi üçerli gruplar hâlinde okunur. Bölüklerin adları nghìn (bin), triệu (milyon) ve tỉ'dir (milyar). Vietnam'da da, Türkiye'de olduğu gibi, bölüklerin arasına nokta konur. Bu yüzden Kim'in tabelasındaki sayı Vietnam'da 3.040.500 diye yazılır.
 
 Bu sayı “ba triệu không trăm bốn mươi nghìn năm trăm” diye okunur. Sözcük sözcük bu, “üç milyon sıfır yüz kırk bin beş yüz” demektir. Vietnamca, 040 bölüğünün başındaki 0 için “không trăm”, yani “sıfır yüz” der.
 
-Vietnam'da ondalık işareti virgüldür: 2,5, iki buçuk demektir. Ondalık gösterimle S6'da tanışacaksınız.
+Türkiye'de ve Vietnam'da ondalık işareti çoğu zaman virgüldür: 2,5, iki buçuk demektir. Ondalık gösterimle S6'da tanışacaksınız.
 
 ::: pitfall pit:grp-point (Bölüklerin arasındaki nokta)
-Eren, Vietnamca bir menüde 25.000 fiyatını görüyor. Bunun yirmi beş olduğunu sanıyor. Ama Vietnam'da nokta bölükleri ayırır, bu yüzden fiyat $25\,000$, yani yirmi beş bindir. Bir sayıyı okumadan önce ülkenin hangi işareti kullandığını sorun.
+Eren bir mağazada 25.000 TL yazan bir etiket görüyor. Bunun yirmi beş olduğunu sanıyor. Ama Türkiye'de nokta bölükleri ayırır, bu yüzden fiyat $25\,000$, yani yirmi beş bin liradır. Bir sayıyı okumadan önce ülkenin hangi işareti kullandığını sorun.
 :::
 
 ## Çince ve Japonca: dörderli gruplar

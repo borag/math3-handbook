@@ -19,7 +19,7 @@ Yirmi dokuz sayma pulu 2 satırda, 3 satırda ve 5 satırda. Halkalar artan pull
 ::: example ex:prime-29 (29 asal mı?)
 29'u bölme ile deneyin.
 
-*Cevap.* $29 \div 2 = 14$ kalan 1. $29 \div 3 = 9$ kalan 2. $29 \div 4 = 7$ kalan 1. $29 \div 5 = 5$ kalan 4. Şimdi durabiliriz. 29'un 6 ya da daha büyük bir çarpanı olan bir çarpan çiftinin ikinci çarpanı 5'ten küçük olmak zorundadır, çünkü $6 \times 5 = 30$ zaten 29'dan büyüktür. Bütün bu küçük çarpanları denedik ve hiçbiri tutmadı. Demek ki 29'un çarpanları yalnızca 1 ve 29'dur, bu yüzden 29 asaldır.
+*Cevap.* $29 \div 2 = 14$ kalan 1. $29 \div 3 = 9$ kalan 2. $29 \div 4 = 7$ kalan 1. $29 \div 5 = 5$ kalan 4. Şimdi durabiliriz. 29'un 6 ya da daha büyük bir çarpanı olsaydı, eşi 5'ten küçük olurdu, çünkü $6 \times 5 = 30$ zaten 29'dan büyüktür. Bütün bu küçük çarpanları denedik ve hiçbiri tutmadı. Demek ki 29'un çarpanları yalnızca 1 ve 29'dur, bu yüzden 29 asaldır.
 :::
 
 Ne zaman durabilirsiniz? Bir çarpan çiftinde bir çarpan küçüktür, öbürü büyüktür ya da ikisi aynıdır. Yalnızca küçük olanı denemeniz yeter. Denediğiniz sayının kendisiyle çarpımı sayınızdan büyük olunca durun. 29 için $5 \times 5 = 25$, 29'dan küçüktür ama $6 \times 6 = 36$ büyüktür, bu yüzden 5'ten sonra durursunuz.

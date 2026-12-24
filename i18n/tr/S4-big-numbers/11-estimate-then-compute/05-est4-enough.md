@@ -12,7 +12,7 @@ Bazen kesin cevaba ihtiyacınız olmaz. Paranın, koltuğun ya da zamanın yetip
 
 Kesin cevaptan büyük olan bir tahmin, **fazla tahmin**dir. Kesin cevaptan küçük olan bir tahmin ise **eksik tahmin**dir.
 
-@fig:est4-round-up içindeki resme bakın. $46 \times 25$ işlemini tahmin etmek için iki sayıyı da yukarı, 50 ve 30'a yuvarlayabilirsiniz. 46'ya 25'lik dikdörtgen, 50'ye 30'luk dikdörtgenin içine sığar. Bu yüzden $50 \times 30 = 1500$ bir fazla tahmindir. İki sayıyı da aşağı, 40 ve 20'ye de yuvarlayabilirsiniz. 40'a 20'lik dikdörtgen, 46'ya 25'lik dikdörtgenin içine sığar. Bu yüzden $40 \times 20 = 800$ bir eksik tahmindir.
+@fig:est4-round-up içindeki resme bakın. $46 \times 25$ işleminin sonucunu tahmin etmek için iki sayıyı da yukarı, 50 ve 30'a yuvarlayabilirsiniz. 46'ya 25'lik dikdörtgen, 50'ye 30'luk dikdörtgenin içine sığar. Bu yüzden $50 \times 30 = 1500$ bir fazla tahmindir. İki sayıyı da aşağı, 40 ve 20'ye de yuvarlayabilirsiniz. 40'a 20'lik dikdörtgen, 46'ya 25'lik dikdörtgenin içine sığar. Bu yüzden $40 \times 20 = 800$ bir eksik tahmindir.
 
 ::: figure fig:est4-round-up {fig=s4-est4-round-up width=0.9}
 $46 \times 25$ işlemini yuvarlamanın iki yolu. (a) İki sayı da yukarı: 46'ya 25'lik dikdörtgen, 50'ye 30'luk dikdörtgenin içine sığar, bu yüzden 1500 fazla çıkar. (b) İki sayı da aşağı: 40'a 20'lik dikdörtgen, 46'ya 25'lik dikdörtgenin içine sığar, bu yüzden 800 eksik çıkar.
@@ -33,11 +33,11 @@ Bir sayıyı yukarı, öbürünü aşağı yuvarladığınızda, örneğin $50 \
 @fig:est4-enough içindeki resme bakın. Resim iki soru gösteriyor.
 
 ::: figure fig:est4-enough {fig=s4-est4-enough width=0.95}
-(a) Tanesi 48 olan 19 bilet $20 \times 50 = 1000$'den az tutar, bu yüzden 1000 yeter. (b) altmış ikişer çocuklu 7 sınıfta $7 \times 60 = 420$'den fazla çocuk var, bu yüzden 400 koltuk yetmez.
+(a) Tanesi 48 olan 19 bilet $20 \times 50 = 1000$'den az tutar, bu yüzden 1000 yeter. (b) Her birinde 62 çocuk olan 7 sınıfta $7 \times 60 = 420$'den fazla çocuk var, bu yüzden 400 koltuk yetmez.
 :::
 
 ::: example ex:est4-enough (Yeter mi, yetmez mi)
-(a) Bir sınıf bir gösteri için 19 bilet istiyor. Bir bilet 48. Sınıfın 1000'i var. Bu yeter mi? (b) altmış ikişer çocuklu 7 sınıf salona geliyor. Salonda 400 koltuk var. Koltuklar yeter mi?
+(a) Bir sınıf bir gösteri için 19 bilet istiyor. Bir bilet 48. Sınıfın 1000'i var. Bu yeter mi? (b) Her birinde 62 çocuk olan 7 sınıf salona geliyor. Salonda 400 koltuk var. Koltuklar yeter mi?
 
 *Cevap.* (a) İki sayıyı da yukarı yuvarlayın: $20 \times 50 = 1000$. Bu bir fazla tahmindir, yani biletler en çok 1000 tutar. Para yeter. Kesin tutar $19 \times 48 = 912$'dir. (b) 62'yi aşağı yuvarlayın: $7 \times 60 = 420$. Bu bir eksik tahmindir, yani en az 420 çocuk vardır. Bu 400'den fazladır, bu yüzden koltuklar yetmez. Kesin sayı $7 \times 62 = 434$'tür.
 :::
@@ -63,7 +63,7 @@ Eren, tanesi 43 olan 12 kitap için 500'ün yetip yetmediğini soruyor. 43'ü a�
 :::
 
 ::: check chk:est4-enough
-1. $30 \times 70 = 2100$, $27 \times 68$ işleminin fazla tahmini midir, eksik tahmini midir?
+1. $30 \times 70 = 2100$, $27 \times 68$ işleminin sonucu için fazla bir tahmin midir, eksik bir tahmin midir?
 2. Meyve suyu kutularının tanesi 39. 400, 9 meyve suyu kutusu için yeter mi?
 3. Bir otobüste 52 koltuk var. 6 otobüs, 290 çocuk için yeter mi?
 :::

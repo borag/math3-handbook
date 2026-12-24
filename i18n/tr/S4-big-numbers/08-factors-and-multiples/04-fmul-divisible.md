@@ -10,13 +10,13 @@ reviewed_by: ""
 
 ## Bir şeyi söylemenin üç yolu
 
-24 sayısı 6 ile **bölünebilir**, çünkü $24 \div 6 = 4$ olur ve kalan yoktur. Yani şu üç cümle aynı şeyi söyler:
+24 sayısı 6 ile kalansız **bölünebilir**, çünkü $24 \div 6 = 4$ olur ve kalan yoktur. Kısaca “24, 6 ile bölünebilir” deriz. Yani şu üç cümle aynı şeyi söyler:
 
 - 24, 6 ile bölünebilir;
 - 6, 24'ün bir çarpanıdır;
 - 24, 6'nın bir katıdır.
 
-Ama 24, 5 ile bölünemez, çünkü $24 \div 5 = 4$ kalan 4 olur.
+Ama 24, 5 ile kalansız bölünemez, çünkü $24 \div 5 = 4$ kalan 4 olur.
 
 ## Son rakama bakın
 
@@ -33,7 +33,7 @@ Bir doğal sayının son rakamı 0, 2, 4, 6 ya da 8 ise sayı 2 ile bölünebili
 :::
 
 ::: proof (Neden işe yarar)
-@fig:s4-fmul-tens içindeki resme bakın. Bir onluk 5 çifttir, bu yüzden her onluk artan kalmadan çiftlere ayrılır. Bir onluk aynı zamanda 2 tane beştir. 47 gibi bir sayı 4 onluk ve 7 birliktir. 4 onluk artan kalmadan çiftlere de, beşlere de ayrılır. Yüzlükler ve binlikler için de böyledir, çünkü onlar da onluklardan oluşur. Yani yalnızca birlikler bir şey artırabilir. 47 için 7 birlik 3 çift yapar ve 1 artar. Bu yüzden 47, 2 ile bölünemez.
+@fig:s4-fmul-tens içindeki resme bakın. Bir onluk 5 çifttir, bu yüzden her onluk artan kalmadan çiftlere ayrılır. Bir onluk aynı zamanda 2 tane beştir. 47 gibi bir sayı 4 onluk ve 7 birliktir. 4 onluk artan kalmadan çiftlere de, beşlere de ayrılır. Yüzlükler ve binlikler için de böyledir, çünkü onlar da onluklardan oluşur. Yani yalnızca birliklerden artan olabilir. 47 için 7 birlik 3 çift yapar ve 1 artar. Bu yüzden 47, 2 ile bölünemez.
 :::
 
 ::: figure fig:s4-fmul-tens {fig=s4-fmul-tens width=0.75}

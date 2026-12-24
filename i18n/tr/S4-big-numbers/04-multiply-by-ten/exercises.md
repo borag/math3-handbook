@@ -63,11 +63,11 @@ Canan'ın 4, 6, 0 ve 00 kartları var. $40 \times 600$'ü yapıyor. Sıfır kart
 :::
 
 ::: exercise exr:tens4-million {level=3}
-Kaç yüzlük bir milyon eder? Kaç binlik bir milyon eder?
+Bir milyonda kaç tane yüzlük vardır? Kaç tane binlik vardır?
 :::
 
 ::: exercise exr:tens4-paper {level=3}
-Bir okul bir haftada 500 tabakalık 30 paket kâğıt kullanıyor. Okul bir haftada kaç tabaka kullanır? 40 haftada kaç tabaka kullanır?
+Bir okul bir haftada 500 yapraklık 30 paket kâğıt kullanıyor. Okul bir haftada kaç yaprak kullanır? 40 haftada kaç yaprak kullanır?
 :::
 
 ::: exercise exr:tens4-back {level=3}

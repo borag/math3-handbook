@@ -59,7 +59,7 @@ Bir bahçede her sırada 58 bitki olan 9 sıra var. 450'den fazla bitki var mı?
 :::
 
 ::: exercise exr:est4-typed {level=2}
-Canan'ın hesap makinesi $49 \times 5$ için 2450 gösteriyor. $49 \times 5$ işlemini tahmin edin. Canan hangi sayıyı yanlış yazmış?
+Canan'ın hesap makinesi $49 \times 5$ için 2450 gösteriyor. $49 \times 5$ işleminin sonucunu tahmin edin. Canan hangi sayıyı yanlış yazmış?
 :::
 
 ::: exercise exr:est4-cannot-tell {level=3}

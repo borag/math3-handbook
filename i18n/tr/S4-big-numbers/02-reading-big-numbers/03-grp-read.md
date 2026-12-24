@@ -38,12 +38,12 @@ Sıfırlar sesli okunmaz ama basamakların yerini tutar. @fig:s4-grp-zeros için
 
 ## Sözcüklerden rakamlara
 
-Sözcüklerle verilen bir sayıyı rakamlarla yazmak için her seferinde bir bölük yazın. İlk bölükten sonraki her bölüğe üç rakam yazılır. Boş kalan basamakları sıfırlarla doldurun.
+Okunuşu verilen bir sayıyı rakamlarla yazmak için her seferinde bir bölük yazın. İlk bölükten sonraki her bölüğe üç rakam yazılır. Boş kalan basamakları sıfırlarla doldurun.
 
 ::: example ex:grp-words-to-digits (Rakamlarla yazın)
 Rakamlarla yazın: “altı milyon yetmiş bin dokuz”.
 
-*Cevap.* Milyonlar bölüğü 6'dır. Binler bölüğü yetmiş, yani 70'tir, ama üç rakam gerekir: 070. Birler bölüğü dokuz, yani 9'dur, bu yüzden 009 olur. Sayı $6\,070\,009$'dur. Milyonları olduğu için yedi rakamı vardır.
+*Cevap.* Milyonlar bölüğü 6'dır. Binler bölüğü yetmiş, yani 70'tir, ama üç rakam gerekir: 070. Birler bölüğü dokuz, yani 9'dur, bu yüzden 009 olur. Sayı $6\,070\,009$'dur. Milyonları olduğu için yedi basamaklıdır.
 :::
 
 ::: pitfall pit:grp-lost-zeros (Sıfırları kaybetmeyin)
@@ -52,7 +52,7 @@ Canan “beş milyon iki yüz yedi” sözünü duyuyor ve 5207 yazıyor. Ama 52
 
 ## Çözümleme
 
-S2, Bölüm 1'de bir sayının [[expanded-form|çözümlemesini]] yazdınız: rakamlarının değerlerinin toplamı olarak. Bu, büyük sayılar için de işe yarar. Sıfır olan rakamları yazmayın, çünkü değerleri yoktur.
+S2, Bölüm 1'de bir sayının [[expanded-form|çözümlemesini]] yazdınız: rakamlarının değerlerinin toplamı olarak. Bu, büyük sayılar için de işe yarar. Sıfır olan rakamları yazmayın, çünkü basamak değerleri 0'dır.
 
 $$3\,040\,500 = 3\,000\,000 + 40\,000 + 500$$
 

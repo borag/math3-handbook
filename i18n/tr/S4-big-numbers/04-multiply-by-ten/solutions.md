@@ -105,7 +105,7 @@ $1\,000\,000 \div 100 = 10\,000$, bu yüzden on bin tane yüz bir milyon eder. $
 :::
 
 ::: solution exr:tens4-paper
-Bir haftada: $30 \times 500 = 15\,000$ tabaka, çünkü $3 \times 5 = 15$ ve üç sıfır vardır. 40 haftada: $15\,000 \times 4 = 60\,000$ ve $60\,000 \times 10 = 600\,000$ tabaka.
+Bir haftada: $30 \times 500 = 15\,000$ yaprak, çünkü $3 \times 5 = 15$ ve üç sıfır vardır. 40 haftada: $15\,000 \times 4 = 60\,000$ ve $60\,000 \times 10 = 600\,000$ yaprak.
 :::
 
 ::: hint exr:tens4-back

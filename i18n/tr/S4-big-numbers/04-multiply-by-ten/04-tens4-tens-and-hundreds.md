@@ -16,7 +16,7 @@ S3'te $3 \times 40$'ı buldunuz: $3 \times 4 = 12$ onluk, yani 120. Bu kısımda
 400 uzunluğunda ve 30 yüksekliğinde, 3 satır ve 4 sütun bloka kesilmiş bir dikdörtgen. Her blok 10 çarpı 100 olduğundan 1000'dir. $3 \times 4 = 12$ blok vardır: $12\,000$.
 :::
 
-Her blok 10 çarpı 100 olduğundan $10 \times 100 = 1000$ eder. $3 \times 4 = 12$ blok vardır. Yani dikdörtgen 12 binliktir: $30 \times 400 = 12\,000$.
+Her blok 10 çarpı 100 olduğundan $10 \times 100 = 1000$ eder. $3 \times 4 = 12$ blok vardır. Yani dikdörtgen 12 tane binliktir: $30 \times 400 = 12\,000$.
 
 ::: proposition prop:tens4-multiples (Önce rakamları, sonra onlukları çarpın)
 $30 \times 400$ gibi sıfırla biten iki sayıyı çarpmak için sıfırların önündeki sayıları çarpın: $3 \times 4 = 12$. Sonra iki sayının sonundaki her bir 0 için 10 ile çarpın. Burada üç sıfır var: $12 \times 1000 = 12\,000$.
@@ -54,7 +54,7 @@ Oyuncu sayısı: 2 ya da daha fazla. 1'den 9'a kadar rakam kartları gerekir. He
 
 Bu turda Eren'in kartları 3, 4 ve 7'ydi. 3 ile 4'ü seçti, çünkü $3 \times 4 = 12$, 10'a yakın. Kim'in kartları 2, 5 ve 8'di ve $2 \times 5 = 10$. Bu turu Kim kazanır.
 
-Oyun hakkında konuşun. Hangi rakamın 00 kartını alması fark eder mi? $30 \times 400$'ü ve $300 \times 40$'ı deneyin. $10\,000$'e yaklaşmak için hangi iki rakamı seçmelisiniz?
+Oyun hakkında konuşun. 00 kartını hangi rakamın arkasına koyduğunuz fark eder mi? $30 \times 400$'ü ve $300 \times 40$'ı deneyin. $10\,000$'e yaklaşmak için hangi iki rakamı seçmelisiniz?
 
 ::: check chk:tens4-tens-and-hundreds
 1. $40 \times 200$'ü ve $90 \times 300$'ü bulun.

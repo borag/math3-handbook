@@ -41,7 +41,7 @@ S2'de 358'i $300 + 50 + 8$ diye yazdınız. Bu, bir basamak daha eklenmiş aynı
 @fig:mil-four-digit içindeki (b) resminde 3 büyük küp, 4 çubuk ve 6 küçük küp var, hiç plaka yok. Sayı 3046'dır. 0, hiç yüzlük olmadığını söyler. “Üç bin kırk altı” deriz.
 
 ::: example ex:mil-build (Bloklardan rakamlara)
-Her blok grubunun sayısını yazın. (a) 5 büyük küp, 1 plaka, 7 çubuk ve 2 küçük küp. (b) 4 büyük küp, 6 plaka ve 9 küçük küp. (c) 8 büyük küp ve 3 çubuk.
+Her blok grubunun gösterdiği sayıyı yazın. (a) 5 büyük küp, 1 plaka, 7 çubuk ve 2 küçük küp. (b) 4 büyük küp, 6 plaka ve 9 küçük küp. (c) 8 büyük küp ve 3 çubuk.
 
 *Cevap.* (a) 5172. (b) Hiç çubuk yok, bu yüzden onlar basamağındaki rakam 0'dır: 4609. (c) Hiç plaka ve hiç küçük küp yok: 8030.
 :::

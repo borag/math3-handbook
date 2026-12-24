@@ -29,14 +29,14 @@ Demek ki $245\,368\,107$ sayısındaki 8, binler bölüğünün birler basamağ�
 @fig:s4-grp-places içindeki resme yeniden bakın. Sola doğru üç sıçrama $10 \times 10 \times 10 = 1000$ ile çarpar. Yani her bölüğün değeri, sağındaki bölüğün değerinin 1000 katıdır.
 
 ::: proposition prop:grp-thousand (Her bölük, sağındakinin bin katıdır)
-Binler bölüğündeki bir 1, 1000 birliktir. Milyonlar bölüğündeki bir 1, 1000 binliktir. Aynı biçimde her bölük, sağındaki bölüğün saydığı şeylerin 1000 katı büyüklükteki şeyleri sayar.
+Binler bölüğündeki bir 1, 1000 birliktir. Milyonlar bölüğündeki bir 1, 1000 tane binliktir. Aynı biçimde her bölük, sağındaki bölüğün saydığı şeylerin 1000 katı büyüklükteki şeyleri sayar.
 :::
 
 ::: proof (Neden işe yarar)
 Her basamağın değeri, sağındaki basamağın değerinin 10 katıdır. Bir bölükte üç basamak vardır. Bu yüzden bir bölüğün birler basamağından bir sonraki bölüğün birler basamağına geçmek için, @fig:s4-grp-places içindeki gibi sola doğru üç basamak sıçrarsınız. Her sıçrama 10 ile çarpar, bu yüzden üç sıçrama $10 \times 10 \times 10 = 1000$ ile çarpar.
 :::
 
-Böylece 1000 birlik bir bin eder, 1000 binlik de bir milyon eder. 1000 milyon da bir milyar eder: $1\,000\,000\,000$, yani bir 1 ve dokuz sıfır. Milyarlar, solda bir sonraki bölüktür. Bu kitapta milyonlarda duruyoruz.
+Böylece 1000 birlik bir bin eder, 1000 tane binlik de bir milyon eder. 1000 milyon da bir milyar eder: $1\,000\,000\,000$, yani bir 1 ve dokuz sıfır. Milyarlar, solda bir sonraki bölüktür. Bu kitapta milyonlarda duruyoruz.
 
 ## Sağdan ayırma
 
@@ -58,10 +58,10 @@ Soldaki bölükte bir, iki ya da üç rakam olabilir. Diğer bütün bölüklerd
 Eren 3040500'ü soldan ayırıyor: 304 0500. Şimdi son grupta dört rakam var ve 3, 3 yüzlük gibi görünüyor. Her zaman sağdan ayırın, çünkü birler basamağı sağdadır. O zaman soldaki bölük dışında her bölükte üç rakam olur.
 :::
 
-Birçok kitapta bölükleri bir virgül ayırır: 3,040,500. Bu kitapta, birçok bilim kitabında olduğu gibi, küçük bir boşluk kullanıyoruz.
+Türkiye'de gazetelerde ve fiyat etiketlerinde bölükleri bir nokta ayırır: 3.040.500. İngilizce kitaplarda ise virgül kullanılır: 3,040,500. Bu kitapta, birçok bilim kitabında olduğu gibi, küçük bir boşluk kullanıyoruz.
 
 ::: check chk:grp-groups
 1. 1250000 ve 80706 sayılarını bölükler arasında boşluk bırakarak yazın.
 2. $9\,876\,543$ sayısında binler bölüğünün yüzler basamağında hangi rakam var?
-3. Kaç bin bir milyon eder?
+3. Bir milyonda kaç tane bin vardır?
 :::

@@ -40,15 +40,15 @@ Canan'ın okulu evinden 1 km uzaktadır. Yürüyüş yolunda her 100 m'de bir la
 Canan'ın okula giden yolu, metre cinsinden bir sayı doğrusu üzerinde. Her 100 m'de bir çizgi var. 100 m'lik on sıçrama 1000 m eder, bu da 1 km'dir.
 :::
 
-Canan 10 lamba direğinin yanından geçer. Bir direkten sonraki direğe her adım 100 m'dir ve $10 \times 100 = 1000$. Yani yürüyüş 1000 m'dir, bu da 1 km'dir.
+Canan 10 lamba direğinin yanından geçer. İki direğin arası 100 m'dir ve $10 \times 100 = 1000$. Yani yürüyüş 1000 m'dir, bu da 1 km'dir.
 
 ::: example ex:kgl-km-farm (Çiftliğe üç kilometre)
 @fig:kgl-opening içindeki tabela 3 km diyor. Bu kaç metredir? Kim'in evinden okula olan 600 m'den fazla mı, az mı?
 
-*Cevap.* Her kilometre 1000 m'dir. Yani 3 km, $3 \times 1000 = 3000$ m'dir. Sonra, 3000 m, 600 m'den fazladır.
+*Cevap.* Her kilometre 1000 m'dir. Yani 3 km, $3 \times 1000 = 3000$ m'dir. 3000 m, 600 m'den fazladır.
 :::
 
-“Kilo” sözcük parçası bin demektir. Onu bu bölümde kilogramda yeniden göreceksiniz. “Mili” sözcük parçası binde bir demektir. Bir milimetre, bir metrenin binde biridir, bu yüzden 1000 mm, 1 m eder. Kontrol edin: 1 m, 100 cm'dir ve her santimetre 10 mm'dir, bu yüzden 1 m, $100 \times 10 = 1000$ mm'dir.
+“Kilo” ön eki bin demektir. Onu bu bölümde kilogramda yeniden göreceksiniz. “Mili” ön eki binde bir demektir. Bir milimetre, bir metrenin binde biridir, bu yüzden 1000 mm, 1 m eder. Kontrol edin: 1 m, 100 cm'dir ve her santimetre 10 mm'dir, bu yüzden 1 m, $100 \times 10 = 1000$ mm'dir.
 
 ::: proposition prop:kgl-cm-mm (Her santimetrede on milimetre)
 $1 \text{ cm} = 10 \text{ mm}$. Yani her $n$ doğal sayısı için $n$ cm, $n \times 10$ mm'dir.
@@ -58,7 +58,7 @@ $1 \text{ cm} = 10 \text{ mm}$. Yani her $n$ doğal sayısı için $n$ cm, $n \t
 @fig:kgl-mm-ruler içindeki cetvele bakın. Her santimetrede 10 küçük aralık vardır ve her aralık 1 mm'dir. Yani $n$ santimetrede 10'luk $n$ grup aralık vardır, bu da $n \times 10$ mm eder. Aynı fikir kilometreler için de, 1000 m'lik gruplarla işler. Bunu @sec:kgl-change gösterir.
 :::
 
-Birimi şeye uygun seçin. Bir boncuk birkaç milimetredir, bir kitap birkaç santimetredir, bir oda birkaç metredir, bir sonraki kasabaya giden yol da birkaç kilometredir.
+Ölçeceğiniz şeye uygun bir birim seçin. Bir boncuk birkaç milimetredir, bir kitap birkaç santimetredir, bir oda birkaç metredir, bir sonraki kasabaya giden yol da birkaç kilometredir.
 
 ::: check chk:kgl-mm-km
 1. 8 cm kaç milimetredir? 90 mm kaç santimetredir?

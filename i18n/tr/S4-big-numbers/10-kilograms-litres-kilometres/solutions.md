@@ -14,14 +14,14 @@ reviewed_by: ""
 
 ::: answer chk:kgl-grams
 1. 3 kg, 3000 g eder. 7 kg ise 7000 g eder.
-2. 0'dan 100'e kadar 5 adım var ve $100 \div 5 = 20$. Yani bir adım 20 g'dır.
+2. 0'dan 100'e kadar 5 aralık var ve $100 \div 5 = 20$. Yani bir aralık 20 g'dır.
 3. 2 kg, 2000 g eder ve 2000, 1900'den fazladır. Yani 2 kg, 100 g daha ağırdır.
 :::
 
 ::: answer chk:kgl-litres
 1. 4 L, 4000 mL eder. 15 L ise $15\,000$ mL eder.
 2. 2 L, 2000 mL eder. 250 mL'lik dört bardak 1000 mL eder, bu yüzden 2000 mL 8 bardağı doldurur.
-3. 0'dan 500'e kadar 5 adım var ve $500 \div 5 = 100$. Yani bir adım 100 mL'dir.
+3. 0'dan 500'e kadar 5 aralık var ve $500 \div 5 = 100$. Yani bir aralık 100 mL'dir.
 :::
 
 ::: answer chk:kgl-change
@@ -65,7 +65,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:kgl-scale-step
-1 kg ile 2 kg arasında 4 adımda 1000 g var ve $1000 \div 4 = 250$. Yani bir adım 250 g'dır ve 3 adım 750 g eder. Terazi 1 kg 750 g, yani 1750 g gösterir.
+1 kg ile 2 kg arasında 4 aralıkta 1000 g var ve $1000 \div 4 = 250$. Yani bir aralık 250 g'dır ve 3 aralık 750 g eder. Terazi 1 kg 750 g, yani 1750 g gösterir.
 :::
 
 ::: solution exr:kgl-add-mass

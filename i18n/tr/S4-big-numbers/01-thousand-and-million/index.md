@@ -24,7 +24,7 @@ Bu bölümde şunları öğreneceksiniz:
 - 9999'dan sonra on bine, sonra da yüz bine kadar ileriye doğru saymak;
 - bir milyonun bin tane bin olduğunu ve her yeni basamağın kendinden önceki basamağın 10 katı olduğunu görmek;
 - büyük sayıları sayı doğrusuna yerleştirmek, biner ve on biner ileriye ve geriye doğru saymak;
-- bir milyonu saniyeler, kâğıt tabakaları ve bir sayfadaki noktalar gibi bildiğiniz şeylerle karşılaştırmak.
+- bir milyonu saniyeler, kâğıt yaprakları ve bir sayfadaki noktalar gibi bildiğiniz şeylerle karşılaştırmak.
 
 ## Başlamadan önce
 

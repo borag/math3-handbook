@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap, okulun 3. ve 4. sınıfındaki bir çocuk içindir. Doğal sayıları ve uzun yöntemleri baştan yeniden öğrenmek isteyen her yetişkin için de yazıldı. Toplama ve Çıkarma (S2) ile Çarpma ve Bölme (S3) kitaplarından sonra gelir. Bu kitaptan itibaren çocuk metni yardım almadan okuyabilir: cümleler kısadır, her sayfada sorular vardır ve cevaplar kitaptadır. Yine de bir yetişkin çok yardımcı olur: çocuktan bir resmi açıklamasını isteyerek ve oyunları onunla oynayarak.
+Bu kitap, ilkokul 3. ve 4. sınıftaki bir çocuk içindir. Doğal sayıları ve uzun yöntemleri baştan yeniden öğrenmek isteyen her yetişkin için de yazıldı. Toplama ve Çıkarma (S2) ile Çarpma ve Bölme (S3) kitaplarından sonra gelir. Bu kitaptan itibaren çocuk metni yardım almadan okuyabilir: cümleler kısadır, her sayfada sorular vardır ve cevaplar kitaptadır. Yine de bir yetişkin çok yardımcı olur: çocuktan bir resmi açıklamasını isteyerek ve oyunları onunla oynayarak.
 
 ## Kitap ne öğretiyor
 
@@ -20,13 +20,13 @@ Bölüm 7 işlem önceliğini verir. Böylece $5 + 3 \times 4$ ifadesinin tek bi
 
 Sonunda çocuk bir milyona kadar ve daha büyük her doğal sayıyı okuyabilir, yazabilir, yuvarlayabilir ve karşılaştırabilir. Doğal sayılarla çarpma ve bölmeyi de uzun yöntemlerle yapabilir. Bu, kitabın hedefidir.
 
-## Üç sık güçlük
+## Sık karşılaşılan üç güçlük
 
 Bu üç hata çocuklarda da yetişkinlerde de sık görülür. Öğrencinin zayıf olduğunu göstermezler. Her bölümde, “Aileler için” başlığı altında sizin için bir not vardır. Not, bölümün hedefini, sık yapılan hataları ve nasıl yardım edeceğinizi verir.
 
 ### Bölümde bir sıfır
 
-Birçok öğrenci $816 \div 8 = 12$ bulur. 8 yüzlüğü 8'e böler ve 1 yüzlük bulur, sonra 16 birliği 8'e böler ve 2 bulur. Onluğu unutur. 1 onluk vardır. 1 onluk 8 kişi arasında paylaşılınca her birine 0 onluk düşer ve onluk artar. Bu yüzden cevap 102'dir. Bölüm 6, rakam 0 olsa bile cevapta her basamak için bir rakam yazar. Hızlı bir tahmin de yardımcı olur: $816 \div 8$ yaklaşık $800 \div 8 = 100$ eder, bu yüzden 12 çok küçüktür.
+Birçok öğrenci $816 \div 8 = 12$ bulur. 8 yüzlüğü 8'e böler ve 1 yüzlük bulur, sonra 16 birliği 8'e böler ve 2 bulur. Onluğu unutur. 1 onluk vardır. 1 onluk 8 kişi arasında paylaşılınca her birine 0 onluk düşer ve o 1 onluk artar. Bu yüzden cevap 102'dir. Bölüm 6, rakam 0 olsa bile cevapta her basamak için bir rakam yazar. Hızlı bir tahmin de yardımcı olur: $816 \div 8$ yaklaşık $800 \div 8 = 100$ eder, bu yüzden 12 çok küçüktür.
 
 ### Yanlış yerde bir kısmi çarpım
 
@@ -45,4 +45,4 @@ $46 \times 25$ işleminde 25'teki 2, 2 onluktur. Bu yüzden alt alta çarpmanın
 - “Kendinizi sınayın” sorularını başlangıçta birlikte yapın. Cevaplara ancak denedikten sonra bakın.
 - Oyunları bir kereden fazla oynayın. Her yeni tur, çalışmak için yeni sayılar verir.
 
-Her bölümün sonundaki notlar, fikirlerin kaynaklarını ve daha çok etkinlik içeren bazı kitapları verir. Uzun yöntemlerin ardındaki matematiği öğrenmek isteyen bir yetişkin için iyi bir rehber [@wu2011] kaynağıdır.
+Her bölümün sonundaki notlar, fikirlerin kaynaklarını ve daha çok etkinlik içeren bazı kitapları verir. Uzun yöntemlerin ardındaki matematiği öğrenmek isteyen bir yetişkin için [@wu2011] iyi bir rehberdir.

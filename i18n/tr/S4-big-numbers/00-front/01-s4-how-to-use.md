@@ -33,7 +33,7 @@ S2 ve S3'teki sayı doğrusunu, dizilimleri ve şerit modelini de kullanırsın�
 
 ## Canan, Eren ve Kim ile yeniden buluşun
 
-Canan, Eren ve Kim üç arkadaş. Onlarla S2'de ve S3'te tanıştınız. Bu kitabın hemen her bölümünde onlarla yeniden buluşursunuz. Bir stadyumdaki koltukları sayarlar, okul fuarı için kutuları paketlerler, uzun bir yürüyüşü ölçerler ve kartlarla oyun oynarlar. Her zaman doğru cevabı bulamazlar. Biri hata yaptığında hatayı arayın. Neyin yanlış gittiğini söyleyin ve nasıl düzeltileceğini söyleyin. Bu kitaptaki pek çok hata gerçek öğrencilerin yaptığı hatalardır. Bu yüzden onları tanımak işinize yarar.
+Canan, Eren ve Kim üç arkadaş. Onlarla S2'de ve S3'te tanıştınız. Bu kitabın hemen her bölümünde onlarla yeniden buluşursunuz. Bir stadyumdaki koltukları sayarlar, okul şenliği için kutuları paketlerler, uzun bir yürüyüşü ölçerler ve kartlarla oyun oynarlar. Her zaman doğru cevabı bulamazlar. Biri hata yaptığında hatayı arayın. Neyin yanlış gittiğini söyleyin ve nasıl düzeltileceğini söyleyin. Bu kitaptaki pek çok hata gerçek öğrencilerin yaptığı hatalardır. Bu yüzden onları tanımak işinize yarar.
 
 ## Elinizin altında bulunması gerekenler
 
@@ -66,7 +66,7 @@ Acele etmeyin. Günde bir kısım yeterlidir. Bir kısım zorsa ertesi gün ona 
 
 ## Büyük sayıları nasıl yazıyoruz
 
-Bu kitapta beş ya da daha fazla basamaklı bir sayıda, rakamlar sağdan başlayarak üçerli gruplara ayrılır. Gruplar arasında küçük bir boşluk vardır: $25\,000$ ve $3\,040\,500$. Boşluk grupları görmenize yardım eder. Dört basamaklı bir sayıda boşluk yoktur: 4752. Bazı ülkeler gruplar arasına bunun yerine virgül ya da nokta koyar. Bölüm 2 size daha fazlasını anlatır.
+Bu kitapta beş ya da daha fazla basamaklı bir sayıda, rakamlar sağdan başlayarak üçerli gruplara ayrılır. Gruplar arasında küçük bir boşluk vardır: $25\,000$ ve $3\,040\,500$. Boşluk grupları görmenize yardım eder. Dört basamaklı bir sayıda boşluk yoktur: 4752. Türkiye'de gruplar arasına çoğu zaman nokta konur: 25.000. Bazı ülkelerde virgül kullanılır. Bölüm 2 size daha fazlasını anlatır.
 
 ## Başlamadan önce
 

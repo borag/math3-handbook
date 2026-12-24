@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Bölümün başında 6 sınıf 936 kitabı paylaştı. Kim blokları her seferinde bir basamak paylaştırdı ve her sınıfa 156 kitap düştü.
-- Tek basamaklı bir sayıya bölmek için önce en büyük basamağı paylaştırın. Artanı bir sonraki basamaktan on katı kadar parçaya çevirin (@prop:ldiv-share).
+- Tek basamaklı bir sayıya bölmek için önce en büyük basamağı paylaştırın. Artanı bir sonraki basamağa çevirin: 1 yüzlük 10 onluk, 1 onluk 10 birlik eder (@prop:ldiv-share).
 - Bir bölmede bölünen, böldüğümüz sayıdır. Bölen, bölerken kullandığımız sayıdır. Bölüm ise cevaptır.
 - Uzun bölme, paylaştırmayı kâğıda dört adımda yazar: bölün, çarpın, çıkarın, aşağı indirin. En son artan, kalandır ve bölenden küçüktür (@prop:ldiv-steps).
 - İlk rakamdan sonra bölümde, bölünenin her rakamının üstünde bir rakam vardır. Bir basamak paylaştırmak için çok küçükse o rakam 0 olur, $816 \div 8 = 102$ örneğindeki gibi (@prop:ldiv-zero).

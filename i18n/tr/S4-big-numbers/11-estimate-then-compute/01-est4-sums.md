@@ -23,7 +23,7 @@ En yakın yüzlüğe de yuvarlayabilirsiniz. 4872, 4900'e yakındır. 3195 ise 3
 Şimdi kâğıt üzerinde alt alta toplayın: $4872 + 3195 = 8067$. İki tahmin de 8067'ye yakındır ve en yakın yüzlüğe göre yapılan tahmin daha yakındır.
 
 ::: example ex:est4-sum (Bir toplamı ve bir farkı tahmin edin)
-\(a) $2908 + 6114$ ve (b) $7031 - 2896$ işlemlerini en yakın binliğe yuvarlayarak tahmin edin. Sonra kesin cevapları bulun.
+\(a) $2908 + 6114$ ve (b) $7031 - 2896$ işlemlerinin sonuçlarını en yakın binliğe yuvarlayarak tahmin edin. Sonra kesin cevapları bulun.
 
 *Cevap.* (a) $3000 + 6000 = 9000$. Kesin toplam 9022'dir. (b) $7000 - 3000 = 4000$. Kesin fark 4135'tir.
 :::
@@ -48,11 +48,11 @@ En yakın binliğe yuvarlayın: $10\,000 - 6000 = 4000$. En yakın yüzlüğe yu
 Burada 9870, $10\,000$'e yuvarlanır. Bunda sorun yoktur: yuvarlanmış sayıdan çıkarmak yine kolaydır.
 
 ::: pitfall pit:est4-small-error (Tahmin her hatayı bulmaz)
-Kim, $4872 + 3195$ işlemini toplayıp 8077 buluyor. Bu sayı 8000 tahminine yakındır, bu yüzden doğru görünür. Ama kesin toplam 8067'dir. Tahmin, bir rakamın yanlış basamakta olması gibi büyük bir hatayı bulur. Onlar basamağında yanlış bir rakam gibi küçük bir hata ise her adımın kontrol edilmesini ister.
+Kim, $4872 + 3195$ işlemini yapıp 8077 buluyor. Bu sayı 8000 tahminine yakındır, bu yüzden doğru görünür. Ama kesin toplam 8067'dir. Tahmin, bir rakamın yanlış basamakta olması gibi büyük bir hatayı bulur. Onlar basamağında yanlış bir rakam gibi küçük bir hata ise her adımın kontrol edilmesini ister.
 :::
 
 ::: check chk:est4-sums
-1. $3870 + 4215$ işlemini önce en yakın binliğe, sonra en yakın yüzlüğe yuvarlayarak tahmin edin.
-2. $8104 - 5960$ işlemini en yakın binliğe yuvarlayarak tahmin edin.
+1. $3870 + 4215$ işleminin sonucunu önce en yakın binliğe, sonra en yakın yüzlüğe yuvarlayarak tahmin edin.
+2. $8104 - 5960$ işleminin sonucunu en yakın binliğe yuvarlayarak tahmin edin.
 3. Canan, $2489 + 3507$ işleminin yaklaşık 6000 olduğunu söylüyor. Tahmini iyi mi? Kesin toplamı bulun.
 :::

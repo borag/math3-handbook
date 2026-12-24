@@ -26,7 +26,7 @@ Yalnızca ikinci sayıyı ayırın. $46 \times 25$ için 25'i 20 ve 5 diye ayır
 Yani $46 \times 25 = 1150$'dir ve alt alta çarpmanın her satırı ızgaranın bir parçasıdır.
 
 ::: proposition prop:lmul-rows (Alt alta çarpmanın satırları)
-İki basamaklı bir sayıyla yapılan alt alta çarpmada ilk satır, birinci sayının birler basamağındaki rakamla çarpımıdır. İkinci satır, birinci sayının onlar basamağındaki rakamla çarpımıdır ve onluk olarak yazılır: 0 ile biter. Çarpım, iki satırın toplamıdır.
+İki basamaklı bir sayıyla yapılan alt alta çarpmada ilk satır, birinci sayı ile ikinci sayının birler basamağındaki rakamın çarpımıdır. İkinci satır, birinci sayı ile ikinci sayının onlar basamağındaki rakamın çarpımıdır ve onluk olarak yazılır: 0 ile biter. Çarpım, iki satırın toplamıdır.
 :::
 
 ::: proof (Neden işe yarar)

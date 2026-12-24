@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:grp-seven-worth {level=1}
-Her sayıda 7 rakamının değeri nedir? (a) 4752 (b) 7031 (c) $27\,000$ (d) $765\,000$ (e) $1\,070\,000$
+Her sayıda 7 rakamının basamak değeri kaçtır? (a) 4752 (b) 7031 (c) $27\,000$ (d) $765\,000$ (e) $1\,070\,000$
 :::
 
 ::: exercise exr:grp-read-charts {level=1}
@@ -19,7 +19,7 @@ Her sayıda 7 rakamının değeri nedir? (a) 4752 (b) 7031 (c) $27\,000$ (d) $76
 :::
 
 ::: exercise exr:grp-in-words {level=1}
-Her sayıyı sözcüklerle yazın. (a) $13\,500$ (b) $208\,040$ (c) $6\,000\,600$
+Her sayının okunuşunu yazın. (a) $13\,500$ (b) $208\,040$ (c) $6\,000\,600$
 :::
 
 ::: exercise exr:grp-in-digits {level=1}
@@ -79,4 +79,4 @@ Bu sayılardan hangisi $500\,000$'e en yakındır? $499\,000$, $500\,900$, $510\
 - Evdeki birine $3\,040\,500$'ün nasıl okunduğunu anlatın. Rakamların nereden ayrılacağını gösterin ve neden sağdan başladığınızı söyleyin.
 - Bir gazetede, bir haritada ya da bir kutunun üzerinde büyük bir sayı bulun. Onu sesli okuyun ve rakamlarından birinin değerini söyleyin.
 - Çince, Japonca ya da Vietnamca konuşan birine bir milyonu nasıl söylediğini sorun. Üçerli gruplar mı kullanıyor, dörderli gruplar mı?
-- Daha çok rakamı olan bir sayı, ilk rakamı küçük olsa bile neden her zaman daha büyüktür?
+- Basamak sayısı fazla olan bir sayı, ilk rakamı küçük olsa bile neden her zaman daha büyüktür?

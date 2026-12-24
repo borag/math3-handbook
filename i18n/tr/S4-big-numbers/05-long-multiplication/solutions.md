@@ -9,7 +9,7 @@ reviewed_by: ""
 ::: answer chk:lmul-one-digit
 1. Izgara parçaları $5 \times 300 = 1500$, $5 \times 40 = 200$ ve $5 \times 2 = 10$'dur, bu yüzden $5 \times 342 = 1710$. Alt alta: $5 \times 2 = 10$: 0 yazın, 1 elde var. Sonra $5 \times 4 = 20$ ve $20 + 1 = 21$: 1 yazın, 2 elde var. Sonra $5 \times 3 = 15$ ve $15 + 2 = 17$.
 2. $7 \times 8 = 56$: 6 yazın, 5 elde var. $7 \times 6 = 42$ ve $42 + 5 = 47$: 7 yazın, 4 elde var. $7 \times 2 = 14$ ve $14 + 4 = 18$: 8 yazın, 1 elde var. $7 \times 1 = 7$ ve $7 + 1 = 8$. Demek ki $7 \times 1268 = 8876$.
-3. $4 \times 9 = 36$: 6 yazın, 3 elde var. Onlarda $4 \times 0 = 0$ ve $0 + 3 = 3$. Eren eldeyi unuttu ve onlar basamağına 0 yazdı. Doğru cevap $4 \times 509 = 2036$'dır.
+3. $4 \times 9 = 36$: 6 yazın, 3 elde var. Onlar basamağında $4 \times 0 = 0$ ve $0 + 3 = 3$. Eren eldeyi unuttu ve onlar basamağına 0 yazdı. Doğru cevap $4 \times 509 = 2036$'dır.
 :::
 
 ::: answer chk:lmul-area

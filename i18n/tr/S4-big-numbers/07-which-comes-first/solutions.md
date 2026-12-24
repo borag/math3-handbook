@@ -27,7 +27,7 @@ reviewed_by: ""
 ::: answer chk:ord-stories
 1. $6 \times 5 - 4 = 30 - 4 = 26$ yumurta.
 2. $(12 + 8) \times 3 = 20 \times 3 = 60$ sayfa.
-3. Örneğin: Kim'in 20 şekeri var. 2 tanesini yiyor, kalanı 3 arkadaşıyla paylaşıyor. Her arkadaşa $(20 - 2) \div 3 = 18 \div 3 = 6$ şeker düşer.
+3. Örneğin: Kim'in 20 şekeri var. 2 tanesini yiyor, kalanı 3 arkadaşına eşit olarak dağıtıyor. Her arkadaşa $(20 - 2) \div 3 = 18 \div 3 = 6$ şeker düşer.
 :::
 
 ::: answer chk:ord-calculators

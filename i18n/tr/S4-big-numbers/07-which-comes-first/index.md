@@ -12,9 +12,9 @@ Eren okul şenliğine gidiyor. 5 tane tek çıkartma alıyor. Sonra 3 paket çı
 Eren'in çıkartmaları. Solda 5 tek çıkartma var. Sağda 3 paket var, her pakette 4 çıkartma.
 :::
 
-Eren çıkartmalarının sayısını tek bir satırda yazıyor: $5 + 3 \times 4$. Canan bunu soldan sağa doğru hesaplıyor. “Beş ile üç sekiz eder, sekiz çarpı dört de 32 eder,” diyor. Kim ise resimdeki çıkartmaları sayıyor. “Ben 17 tane sayıyorum,” diyor. Sayılardan ve işaretlerden oluşan tek bir satır iki cevap veriyor. İki kız da haklı olamaz.
+Eren çıkartmalarının sayısını tek bir satırda yazıyor: $5 + 3 \times 4$. Canan bunu soldan sağa doğru hesaplıyor. “Beş ile üç sekiz eder, sekiz çarpı dört de 32 eder,” diyor. Kim ise resimdeki çıkartmaları sayıyor. “Ben 17 tane sayıyorum,” diyor. Sayılardan ve işaretlerden oluşan tek bir satır iki cevap veriyor. İkisi birden haklı olamaz.
 
-Kim haklı: Eren'in 17 çıkartması var. Bu bölümde bunun nedenini ve parantezlerin işlem sırasını nasıl değiştirdiğini öğreneceksiniz.
+Kim'in cevabı doğru: Eren'in 17 çıkartması var. Bu bölümde bunun nedenini ve parantezlerin işlem sırasını nasıl değiştirdiğini öğreneceksiniz.
 
 ## Hedefler
 

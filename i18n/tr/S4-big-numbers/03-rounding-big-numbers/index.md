@@ -16,7 +16,7 @@ Ertesi gün Eren kasaba gazetesini okuyor. “Yaklaşık $25\,000$ kişi geldiğ
 
 “Yanlış yazmamış,” diyor Kim. “Yaklaşık diyor. $25\,000$'i akılda tutmak kolay ve $24\,873$'e yakın.”
 
-“Ne kadar yakın?” diye soruyor Canan. $24\,873$'ten ileriye doğru sayıyor: 127 daha $25\,000$ eder. “Bu kadar çok kişi için yakın bir sayı,” diyor.
+“Ne kadar yakın?” diye soruyor Canan. $24\,873$'ten ileriye doğru sayıyor: 127 daha ekleyince $25\,000$ ediyor. “Bu kadar çok kişi için yakın bir sayı,” diyor.
 
 Gazete sayıyı yuvarladı. S2'de sayıları en yakın onluğa ve en yakın yüzlüğe yuvarladınız. Bu bölümde büyük sayıları en yakın binliğe, on binliğe, yüz binliğe ve milyona yuvarlayacaksınız.
 
