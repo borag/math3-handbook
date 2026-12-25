@@ -19,7 +19,7 @@ Sağa giden her kare, bir kare daha sağ demektir, bu yüzden birinci koordinat 
 Bir şekli ötelemek için köşelerinin her birini aynı biçimde öteleyin ve yeni köşeleri aynı sırayla birleştirin. @fig:pog-move içindeki üçgen 4 kare sağa ve 1 kare yukarı öteleniyor.
 
 ::: figure fig:pog-move {fig=s8-pog-move width=0.9}
-Köşeleri $(1, 1)$, $(3, 1)$ ve $(1, 4)$ olan üçgen 4 sağa ve 1 yukarı öteleniyor. Yeni köşeleri $(5, 2)$, $(7, 2)$ ve $(5, 5)$ olur. Her köşe aynı ok boyunca hareket eder.
+Köşeleri $(1, 1)$, $(3, 1)$ ve $(1, 4)$ olan üçgen 4 birim sağa ve 1 birim yukarı öteleniyor. Yeni köşeleri $(5, 2)$, $(7, 2)$ ve $(5, 5)$ olur. Her köşe aynı ok boyunca hareket eder.
 :::
 
 ::: example ex:pog-slide-triangle (Bir üçgeni ötelemek)
@@ -31,7 +31,7 @@ $(6, 5)$ noktasını 2 kare sola ve 3 kare aşağı öteleyin. Çıkarın: $(6 -
 :::
 
 ::: pitfall pit:pog-both-first (İki sayıyı da birinci koordinata eklemek)
-$(2, 1)$ noktasını 3 sağa ve 2 yukarı ötelemek için Eren iki sayıyı da birinci koordinata ekliyor ve $(7, 1)$ buluyor. Yukarı öteleme ikinci koordinatı değiştirir. Doğru cevap $(5, 3)$'tür.
+$(2, 1)$ noktasını 3 birim sağa ve 2 birim yukarı ötelemek için Eren iki sayıyı da birinci koordinata ekliyor ve $(7, 1)$ buluyor. Yukarı öteleme ikinci koordinatı değiştirir. Doğru cevap $(5, 3)$'tür.
 :::
 
 ::: check chk:pog-move

@@ -26,14 +26,14 @@ reviewed_by: ""
 :::
 
 ::: answer chk:wgr-tricks
-1. A'nın sütunu 5 birim, B'nin sütunu 10 birim yüksekliğindedir, bu yüzden B'nin sütunu iki kat uzun görünür. Oysa B, A'dan yalnızca 5 oyuncak fazla satmıştır: 100 ile 95 birbirine yakındır.
-2. $3 \times 3 = 9$ kat büyüktür.
+1. A'nın sütunu 5 birim, B'nin sütunu 10 birim yüksekliğindedir, bu yüzden B'nin sütunu A'nınkinin 2 katı uzunlukta görünür. Oysa B, A'dan yalnızca 5 oyuncak fazla satmıştır: 100 ile 95 birbirine yakındır.
+2. $3 \times 3 = 9$ katı büyüklükte görünür.
 3. Çizgi grafiğinde uzunlukları değil, iniş çıkışları okursunuz. 31, 33 ve 34 derece gibi değerler birbirine yakındır, bu yüzden 30'dan başlayan bir ölçek değişimleri gösterir. Ölçeğin dibindeki bir zikzak kesilen yeri gösterir.
 :::
 
 ::: answer chk:wgr-story
 1. Çizgi grafiği: uzunluk zamanla değişir.
-2. $12 + 15 + 9 + 16 = 52$ ve $52 \div 4 = 13$ cm. Ortalama çizgisi bütün sütunları 13 yüksekliğinde keser.
+2. $12 + 15 + 9 + 16 = 52$ ve $52 \div 4 = 13$ cm. Ortalama çizgisi 13 cm hizasından geçer. 12 ve 9 cm'lik sütunlar bu çizgiye ulaşmaz.
 3. Örneğin: “Kim, günün 24 saatinin 9'unda uyuyor, bu da günün üçte birinden fazladır.” Ya da: “Okulda 6 saat kalıyor, bu günün dörtte biridir.”
 :::
 
@@ -54,7 +54,7 @@ Her çocuğa $360^\circ \div 40 = 9^\circ$ düşer. Köpek: $20 \times 9^\circ =
 :::
 
 ::: solution exr:wgr-plants
-(a) A'nın sütunu ölçekte 90'ın 2 cm üstündedir, C'nin sütunu 8 cm üstündedir, bu yüzden C'nin sütunu 4 kat uzun görünür. (b) Hayır. C bitkisi 98 cm, A bitkisi 92 cm'dir: C yalnızca 6 cm daha uzundur. (c) Ölçeği 0'dan başlatın ve adımları eşit tutun (@prop:wgr-zero).
+(a) A'nın sütunu ölçekte 90'ın 2 cm üstündedir, C'nin sütunu 8 cm üstündedir, bu yüzden C'nin sütunu A'nınkinin 4 katı uzunlukta görünür. (b) Hayır. C bitkisi 98 cm, A bitkisi 92 cm'dir: C yalnızca 6 cm daha uzundur. (c) Ölçeği 0'dan başlatın ve aralıkları eşit tutun (@prop:wgr-zero).
 :::
 
 ::: solution exr:wgr-draw-a
@@ -86,11 +86,11 @@ $3 + 6 + 5 + 2 + 9 = 25$ ve $25 \div 5 = 5$. 6 ve 9 kitap okuyan arkadaşlar ari
 :::
 
 ::: solution exr:wgr-picture-b
-Büyük torba küçüğünün $3 \times 3 = 9$ katı büyüklüğündedir, bu yüzden B kasabası 3 kat değil, 9 kat büyük görünür. Adil bir afiş için aynı boyda torbalar çizin: A kasabası için 1 torba, B kasabası için 3 torba.
+Büyük torba küçüğünün $3 \times 3 = 9$ katı büyüklüğündedir, bu yüzden B kasabası 3 katı değil, 9 katı büyüklükte görünür. Yanıltmayan bir afiş için aynı boyda torbalar çizin: A kasabası için 1 torba, B kasabası için 3 torba.
 :::
 
 ::: solution exr:wgr-wrong-pie
-Parçaların toplamı $40 + 35 + 30 = 105$, yani %105 eder ve bu bütünden fazladır. Belki bazı çocuklar iki meyve seçti ve iki kez sayıldı. Böyle veriler daire grafiğine uymaz. Oy sayılarının sütun grafiği onlara uyar.
+Parçaların toplamı $40 + 35 + 30 = 105$, yani %105 eder ve bu bütünden fazladır. Belki bazı çocuklar iki meyve seçti ve iki kez sayıldı. Böyle veriler daire grafiğine uymaz. Böyle veriler için oy sayılarını gösteren bir sütun grafiği uygundur.
 :::
 
 ::: solution exr:wgr-find-whole

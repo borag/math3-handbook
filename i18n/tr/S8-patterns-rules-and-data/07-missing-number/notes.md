@@ -12,7 +12,7 @@ Biliyor musunuz? 3600 yıldan uzun bir süre önce Mısır'da Ahmes adlı bir k�
 
 ## Buradan nereye
 
-Bölüm 11'de kurallarını denkleme çevirebileceğiniz bilmecelerle karşılaşacaksınız. S11'de (İfadeler ve Denklemler) denklemlerin iki yanında da harfler olur ve terazi kuralı ana araç olur. Orada “eşittir” yerine “küçüktür” bulunan cümlelerle de tanışacaksınız. S14'te (Doğrusal Fonksiyonlar) iki denklemi aynı anda çözeceksiniz. S15'te (Polinomlar ve İkinci Dereceden Denklemler) ise @sec:mbx-guess kısmındaki gibi, kutunun kendisiyle çarpıldığı denklemleri tahmin yürütmeden çözeceksiniz.
+Bölüm 11'de kurallarını denkleme çevirebileceğiniz bulmacalarla karşılaşacaksınız. S11'de (İfadeler ve Denklemler) denklemlerin iki yanında da harfler olur ve terazi kuralı ana araç olur. Orada “eşittir” yerine “küçüktür” bulunan cümlelerle de tanışacaksınız. S14'te (Doğrusal Fonksiyonlar) iki denklemi aynı anda çözeceksiniz. S15'te (Polinomlar ve İkinci Dereceden Denklemler) ise @sec:mbx-guess kısmındaki gibi, kutunun kendisiyle çarpıldığı denklemleri tahmin yürütmeden çözeceksiniz.
 
 ## Çocukla birlikte okuyan yetişkin için
 

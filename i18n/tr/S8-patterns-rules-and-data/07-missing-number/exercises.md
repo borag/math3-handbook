@@ -47,7 +47,7 @@ Eren, $\square \times 5 + 10 = 60$ denklemini şöyle çözüyor: $60 \div 5 = 1
 :::
 
 ::: exercise exr:mbx-trip {level=2}
-30 çocuklu bir sınıf müzeye gidiyor. Otobüs 90 tutuyor ve her çocuğun bileti aynı fiyatta. Bütün gezi 240 tutuyor. Bir denklem yazın ve bir biletin fiyatını bulun.
+30 çocuklu bir sınıf müzeye gidiyor. Otobüsün ücreti 90 lira ve her çocuğun bileti aynı fiyatta. Bütün gezi 240 lira tutuyor. Bir denklem yazın ve bir biletin fiyatını bulun.
 :::
 
 ::: exercise exr:mbx-cube {level=2}

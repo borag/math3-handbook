@@ -12,17 +12,17 @@ reviewed_by: ""
 4\. adımın her kolunda 4 karo var. Bu adımda $13 + 4 = 17$ karo var, çünkü 4 kolun her birine bir karo daha eklenir.
 :::
 
-Nokta örüntüleri de büyür. @fig:grw-dots Kim'in köşelerini gösteriyor. Her köşenin köşede bir noktası ve noktalardan iki kolu var.
+Nokta örüntüleri de büyür. @fig:grw-dots Kim'in noktalardan yaptığı L şekillerini gösteriyor. Her L'nin köşesinde bir nokta ve bu noktadan çıkan, noktalardan oluşan iki kol var.
 
 ::: figure fig:grw-dots {fig=s8-grw-dots width=1}
-Kim'in noktalardan köşeleri, 1. adımdan 4. adıma kadar. Her adımda her kolda bir nokta daha var.
+Kim'in noktalardan yaptığı L şekilleri, 1. adımdan 4. adıma kadar. Her adımda her kolda bir nokta daha var.
 :::
 
-::: example ex:grw-corners (Kim'in köşeleri)
+::: example ex:grw-corners (Kim'in L şekilleri)
 1\. adımda 3 nokta, 2. adımda 5 nokta, 3. adımda 7 nokta ve 4. adımda 9 nokta var. Her adım 2 kolun her birine bir nokta ekler, bu yüzden sayı 2 artar. 5. adımda 11 nokta var.
 :::
 
-Büyüyen bir örüntünün sayıları bir liste oluşturur. Canan'ın artıları 5, 9, 13, 17 listesini verir ve liste 4'er 4'er artar. Kim'in köşeleri 3, 5, 7, 9 listesini verir ve liste 2'şer 2'şer artar. Her adım her kola bir öğe ekler, bu yüzden sıçrama kolların sayısıdır.
+Büyüyen bir örüntünün sayıları bir liste oluşturur. Canan'ın artıları 5, 9, 13, 17 listesini verir ve liste dörder dörder artar. Kim'in L şekilleri 3, 5, 7, 9 listesini verir ve liste ikişer ikişer artar. Her adım her kola bir öğe ekler, bu yüzden sıçrama kolların sayısıdır.
 
 ::: example ex:grw-not-growing (Büyüyen bir örüntü değil)
 Eren karoları diziyor: koyu, açık, koyu, açık, koyu, açık. Bu örüntü tekrarlıyor. Büyümüyor, çünkü hiçbir adım kendinden önceki adımdan büyük değil.
@@ -34,6 +34,6 @@ Eren artıların 4. adımını 14 karoyla kuruyor. Yalnızca bir kola bir karo d
 
 ::: check chk:grw-steps
 1. Canan'ın artılarının 5. adımını çizin. Bu adımda kaç karo var?
-2. Kim'in köşelerinin 6. adımında kaç nokta var?
+2. Kim'in L şekillerinin 6. adımında kaç nokta var?
 3. Bir örüntünün her adımda birer nokta büyüyen 3 kolu var ve ortada nokta yok. 1. adımda 3 nokta var. 4. adımda kaç nokta var?
 :::

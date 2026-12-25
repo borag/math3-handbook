@@ -16,7 +16,7 @@ Bu kitapta $a$ gibi bir harf, $a + (-a) = 0$ örneğindeki gibi bir kuralda “h
 
 Bölüm 11'de eksenlere ve orijine göre ayna görüntüleri çizdiniz. S12, düzlemdeki şekilleri öteler, yansıtır ve döndürür; herhangi iki nokta arasındaki uzaklığı da Pisagor bağıntısıyla bulur. S12'deki karekökler, Bölüm 10'daki karelerden gelir.
 
-## S13 Veri ve Olabilirlik
+## S13 Veri ve Olasılık
 
 Veriler çoğu zaman negatif değerler içerir: sıcaklıklar, bir fiyattaki değişimler, bir oyundaki kazançlar ve kayıplar gibi. S13, bu tür verilerin aritmetik ortalamasını bulur ve onları Bölüm 11'deki sıcaklık grafiği gibi grafiklerde çizer.
 

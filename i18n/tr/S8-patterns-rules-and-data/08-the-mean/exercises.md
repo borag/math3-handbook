@@ -27,7 +27,7 @@ Aritmetik ortalamayı bulun. (a) 7, 8 (b) 3, 4, 4, 6 (c) 0, 1, 1, 0, 3
 :::
 
 ::: exercise exr:fsh-money {level=1}
-Beş arkadaşın sırasıyla 3, 5, 0, 8 ve 4 madenî parası var. Paralarını birleştirip adil bir biçimde paylaşıyorlar. Her arkadaşa ne kadar düşer?
+Beş arkadaşın sırasıyla 3, 5, 0, 8 ve 4 madenî parası var. Paralarını birleştirip eşit bir biçimde paylaşıyorlar. Her arkadaşa ne kadar düşer?
 :::
 
 ::: exercise exr:fsh-missing-a {level=1}
@@ -63,7 +63,7 @@ Eren, altı sayının aritmetik ortalamasını 7 buluyor. Sonra bir 9'u 3 diye o
 :::
 
 ::: exercise exr:fsh-new-child {level=3}
-Dört çocuğun yaş aritmetik ortalaması 9'dur. Onlara beşinci bir çocuk katılıyor ve yaş aritmetik ortalaması 10 oluyor. Beşinci çocuk kaç yaşındadır?
+Dört çocuğun yaşlarının aritmetik ortalaması 9'dur. Onlara beşinci bir çocuk katılıyor ve yaşların aritmetik ortalaması 10 oluyor. Beşinci çocuk kaç yaşındadır?
 :::
 
 ::: exercise exr:fsh-two-classes {level=3}

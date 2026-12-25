@@ -60,4 +60,4 @@ Kitabı tek başınıza okuyabilirsiniz ama onun hakkında konuştuğunuzda daha
 
 Bölüm 1 ve 2, oran fikrini ve denk oranlar fikrini kurar. Sonraki her bölüm bunları kullanır, bu yüzden önce bunları okuyun. Bölüm 3, 4 ve 5, kilogram başına fiyatlar ve hızlar gibi birimli oranlar ve çift sayı doğrusu hakkındadır. Bölüm 6, 7 ve 8, yüzde hakkındadır: bir miktarın yüzdesi, bir yüzde değişim ve faiz. Bölüm 9 bütün bu fikirleri $y = kx$ kuralında toplar. Bölüm 10 ve 11 bu kuralı haritalar ve modeller için, ayrıca birinin artmasının diğerinin azalması demek olduğu nicelikler için kullanır.
 
-Kitabın sonunda, “Hazır mısınız?” testiyle aynı boyutta bir ara durak testi vardır. Bunu yapabiliyorsanız sonraki kitaplara hazırsınız: S11 İfadeler ve Denklemler ile S13 Veri ve Olabilirlik.
+Kitabın sonunda, “Hazır mısınız?” testiyle aynı boyutta bir ara durak testi vardır. Bunu yapabiliyorsanız sonraki kitaplara hazırsınız: S11 İfadeler ve Denklemler ile S13 Veri ve Olasılık.

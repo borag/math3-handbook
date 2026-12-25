@@ -35,15 +35,15 @@ Bir satranç kulübünde 9 oyuncunun her biri diğerlerinin her biriyle birer oy
 :::
 
 ::: exercise exr:pzr-hexagon {level=2}
-Bir çember üzerine 6 nokta çizin ve her nokta çiftini bir çizgiyle birleştirin. Kaç çizgi var? Bunlardan kaçı 6 köşeli şeklin kenarıdır, kaçı şeklin içinden geçer?
+Bir çember üzerine 6 nokta çizin ve her iki noktayı bir çizgiyle birleştirin. Kaç çizgi var? Bunlardan kaçı altıgenin kenarıdır, kaçı altıgenin içinden geçer?
 :::
 
 ::: exercise exr:pzr-glasses {level=3}
-Bir davette her konuk, diğer konukların her biriyle bir kez kadeh tokuşturuyor. Toplam 28 tokuşma oluyor. Kaç konuk var?
+Bir davette her konuk, diğer konukların her biriyle bir kez bardak tokuşturuyor. Toplam 28 tokuşma oluyor. Kaç konuk var?
 :::
 
 ::: exercise exr:pzr-twenty {level=1}
-@sec:pzr-tricks kısmındaki Kim'in numarasını 20 sayısıyla yapın. Her adımı yazın.
+@sec:pzr-tricks kısmındaki Kim'in oyununu 20 sayısıyla yapın. Her adımı yazın.
 :::
 
 ::: exercise exr:pzr-four {level=2}
@@ -51,11 +51,11 @@ Bir sayı tutun. İki katını alın. 8 ekleyin. Yarıya bölün. İlk tuttuğun
 :::
 
 ::: exercise exr:pzr-ten {level=3}
-4 ya da 5 adımlı, cevabı her zaman 10 olan kendi numaranızı yapın. Numaranın işe yaradığını bir harfle gösterin.
+4 ya da 5 adımlı, cevabı her zaman 10 olan kendi sayı oyununuzu yapın. Oyunun işe yaradığını bir harfle gösterin.
 :::
 
 ::: exercise exr:pzr-eight {level=1}
-Hanoi kulelerinde 5 disk için kaç hamle gerekir? 8 disk ve saniyede bir hamle ile bilmece 4 dakikadan uzun sürer mi?
+Hanoi kulelerinde 5 disk için kaç hamle gerekir? 8 disk ve saniyede bir hamle ile bulmaca 4 dakikadan uzun sürer mi?
 :::
 
 ::: exercise exr:pzr-small {level=2}
@@ -72,7 +72,7 @@ Bir yığında 10 pul var. İki oyuncu sırayla 1 ya da 2 pul alıyor. Son pulu 
 
 ## Konuşalım
 
-- Bu bölümdeki bilmecelardan en çok hangisini sevdiniz? Kuralı neydi?
-- On deneme bir numaranın işe yaradığını göstermezken, bir harf neden gösterir?
+- Bu bölümdeki bulmacalardan en çok hangisini sevdiniz? Kuralı neydi?
+- On deneme bir oyunun her zaman işe yaradığını göstermezken, bir harf neden gösterir?
 - Eren, “5 sayı denedim, o hâlde kural doğru.” diyor. Ona ne söylerdiniz?
 - “21'i söyleme” oyununu evde birine öğretin. Kazandıran sayıları bulabiliyor mu?

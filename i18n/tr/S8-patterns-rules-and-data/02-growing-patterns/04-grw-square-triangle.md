@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim noktaları kare biçiminde diziyor: 1 satırda 1 nokta, 2 satırda 2'şer nokta, 3 satırda 3'er nokta ve böyle devam eder. @fig:grw-squares ilk dört kareyi gösteriyor. Noktalar bu biçimde bir kare oluşturduğunda noktaların sayısı bir **kare sayı**dır. Kare sayılar $1 \times 1 = 1$, $2 \times 2 = 4$, $3 \times 3 = 9$, $4 \times 4 = 16$ ve böyle devam eder.
+Kim noktaları kare biçiminde diziyor: 1 satırda 1 nokta, 2 satırda ikişer nokta, 3 satırda üçer nokta ve böyle devam eder. @fig:grw-squares ilk dört kareyi gösteriyor. Noktalar bu biçimde bir kare oluşturduğunda noktaların sayısı bir **kare sayı**dır. Kare sayılar $1 \times 1 = 1$, $2 \times 2 = 4$, $3 \times 3 = 9$, $4 \times 4 = 16$ ve böyle devam eder.
 
 ::: figure fig:grw-squares {fig=s8-grw-squares width=1}
 1, 4, 9 ve 16 kare sayıları. Beyaz noktalar, her adımın kendinden önceki adıma eklediği noktalardır.
@@ -32,10 +32,10 @@ Eren noktaları merdiven biçiminde diziyor: 1 noktalık bir satır, sonra 2 nok
 (a) 1, 3, 6 ve 10 üçgensel sayıları; beyaz noktalar yeni satırdır. (b) 4 satırlı iki merdiven, 5'e 4 noktalık bir dikdörtgeni doldurur.
 :::
 
-10\. üçgensel sayıyı bulmak için $1 + 2 + 3 + \dots + 10$ toplamını yapabilirsiniz. Daha hızlı bir yol var. @fig:grw-triangles (b) 4 satırlı iki merdiveni bir araya getiriyor. İkisi, 5'er noktalık 4 satırdan oluşan bir dikdörtgeni doldurur: $4 \times 5 = 20$ nokta. Bir merdiven bunun yarısıdır: $20 \div 2 = 10$.
+10\. üçgensel sayıyı bulmak için $1 + 2 + 3 + \dots + 10$ toplamını yapabilirsiniz. Daha hızlı bir yol var. @fig:grw-triangles (b) 4 satırlı iki merdiveni bir araya getiriyor. İkisi, beşer noktalık 4 satırdan oluşan bir dikdörtgeni doldurur: $4 \times 5 = 20$ nokta. Bir merdiven bunun yarısıdır: $20 \div 2 = 10$.
 
 ::: proposition prop:grw-triangle (Üçgensel sayılar)
-$n$ satırlı üçgensel sayı $n \times (n + 1) \div 2$'dir.
+$n$. üçgensel sayı $n \times (n + 1) \div 2$'dir.
 :::
 
 ::: proof (Neden işe yarar)
@@ -43,7 +43,7 @@ $n$ satırlı iki merdiven alın. İkincisini ters çevirip birincinin yanına k
 :::
 
 ::: example ex:grw-tenth-triangle (10. üçgensel sayı)
-10 satırlı üçgensel sayı $10 \times 11 \div 2 = 110 \div 2 = 55$'tir. Demek ki $1 + 2 + 3 + \dots + 10 = 55$.
+10. üçgensel sayı $10 \times 11 \div 2 = 110 \div 2 = 55$'tir. Demek ki $1 + 2 + 3 + \dots + 10 = 55$.
 :::
 
 ::: example ex:grw-cans (Konserve kutusu yığını)
@@ -51,7 +51,7 @@ Bir dükkân konserve kutularını merdiven biçiminde diziyor: en üstte 1 kutu
 :::
 
 ::: pitfall pit:grw-square-step (Kare sayılar farklı farklarla artar)
-Eren “Kare sayılar 1, 4 diye başlıyor, yani 3'er 3'er artıyor. Sonraki 7” diyor. Kare sayıların farkları büyür: önce 3, sonra 5, sonra 7. Bir adım kuralı kullanmadan önce her zaman birden fazla farkı kontrol edin.
+Eren “Kare sayılar 1, 4 diye başlıyor, yani üçer üçer artıyor. Sonraki 7” diyor. Kare sayıların farkları büyür: önce 3, sonra 5, sonra 7. Bir adım kuralı kullanmadan önce her zaman birden fazla farkı kontrol edin.
 :::
 
 ::: check chk:grw-square-triangle

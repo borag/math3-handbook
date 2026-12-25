@@ -6,20 +6,20 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-6 gelme olabilirliği 6'da 1'dir. Her 6 atışta bir kez 6 gelir mi? Sam bir zarı 60 kez atıyor ve çetele tutuyor. @fig:chc-tally Sam'in sonuçlarını gösteriyor.
+6 gelme olasılığı 6'da 1'dir. Her 6 atışta bir kez 6 gelir mi? Sam bir zarı 60 kez atıyor ve çetele tutuyor. @fig:chc-tally Sam'in sonuçlarını gösteriyor.
 
 ::: figure fig:chc-tally {fig=s8-chc-tally width=0.7}
-Sam'in bir zarı 60 kez atışı. Her sayı 8 ile 12 arasında bir sayıda geldi. 6'da 1'lik olabilirlik $60 \div 6 = 10$ kezi düşündürür: kesikli çizgi.
+Sam'in bir zarı 60 kez atışı. Her sayı 8 ile 12 arasında bir sayıda geldi. Olasılık 6'da 1 olduğu için $60 \div 6 = 10$ kez beklenir: kesikli çizgi.
 :::
 
-6'da 1'lik olabilirlik, her sayının yaklaşık $60 \div 6 = 10$ kez geleceğini düşündürür. 3 ve 6 dışında hiçbir sayı tam 10 kez gelmedi. Ama bütün sayılar 10'a yakın. Olabilirlik budur: sonuçlar, olabilirliğin düşündürdüğü sayıya yakın olur ama her seferinde onunla aynı olmaz. Ne kadar çok denerseniz, sonuçların bütün denemeler içindeki payı o kadar yaklaşır.
+Olasılık 6'da 1 olduğu için her sayının yaklaşık $60 \div 6 = 10$ kez gelmesi beklenir. 3 ve 6 dışında hiçbir sayı tam 10 kez gelmedi. Ama bütün sayılar 10'a yakın. Olasılık budur: sonuçlar, olasılığa göre beklenen sayıya yakın olur ama her seferinde onunla aynı olmaz. Ne kadar çok denerseniz, bir sonucun bütün denemeler içindeki payı olasılığa o kadar yaklaşır.
 
 ::: example ex:chc-coin (Bir madenî paranın on kez atılması)
-Mai bir madenî parayı 10 kez atıyor ve 7 kez tura geliyor. Para hileli mi? Henüz söylenemez: yalnızca 10 atışta 7 tura nadir değildir. Parayı 100 kez daha atıyor ve 52 tura geliyor. Şimdi turaların payı $\frac{1}{2}$'e yakın ve para adil görünüyor.
+Mai bir madenî parayı 10 kez atıyor ve 7 kez tura geliyor. Para hileli mi? Henüz söylenemez: yalnızca 10 atışta 7 tura nadir değildir. Parayı 100 kez daha atıyor ve 52 tura geliyor. Şimdi turaların payı $\frac{1}{2}$'e yakın ve para hilesiz görünüyor.
 :::
 
 ::: pitfall pit:chc-due (Bir sonuç hiçbir zaman “sırası gelmiş” olmaz)
-Tom bir madenî parayı atıyor ve art arda 5 tura getiriyor. “Şimdi yazı gelme sırası.” diyor. Ama para hatırlamaz. Sonraki atışta yazı gelme olabilirliği hâlâ 2'de 1'dir.
+Tom bir madenî parayı atıyor ve art arda 5 tura getiriyor. “Şimdi yazı gelme sırası.” diyor. Ama para hatırlamaz. Sonraki atışta yazı gelme olasılığı hâlâ 2'de 1'dir.
 :::
 
 ::: check chk:chc-try

@@ -6,18 +6,18 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim $(1, 4)$ ve $(4, 1)$ noktalarını işaretliyor. İkisinde de 1 ve 4 sayıları var ama @fig:pog-swap içindeki resim bu noktaların birbirinden uzak olduğunu gösteriyor. Birinci nokta 1 sağda ve 4 yukarıda. İkinci nokta 4 sağda ve 1 yukarıda.
+Kim $(1, 4)$ ve $(4, 1)$ noktalarını işaretliyor. İkisinde de 1 ve 4 sayıları var ama @fig:pog-swap içindeki resim bu noktaların birbirinden uzak olduğunu gösteriyor. Birinci nokta 1 birim sağda ve 4 birim yukarıda. İkinci nokta 4 birim sağda ve 1 birim yukarıda.
 
 ::: figure fig:pog-swap {fig=s8-pog-swap width=0.8}
 $(1, 4)$ ve $(4, 1)$ noktalarında aynı sayılar farklı sırada. Bunlar farklı noktalardır.
 :::
 
-::: proposition prop:pog-one-pair (Bir nokta, bir çift)
-Izgaranın çizgilerinin kesiştiği her noktanın tek bir koordinat çifti vardır. İki çift, ancak birinci koordinatları eşit ve ikinci koordinatları eşitse aynı noktayı adlandırır.
+::: proposition prop:pog-one-pair (Bir nokta, bir sıralı ikili)
+Izgaranın çizgilerinin kesiştiği her noktayı tek bir sıralı ikili gösterir. Bir sıralı ikili, sırası önemli olan iki sayıdır. İki sıralı ikili, ancak birinci koordinatları eşit ve ikinci koordinatları eşitse aynı noktayı adlandırır.
 :::
 
 ::: proof (Neden işe yarar)
-Birinci koordinat, noktanın hangi düşey çizgi üzerinde olduğunu söyler. İkinci koordinat, noktanın hangi yatay çizgi üzerinde olduğunu söyler. Bir düşey çizgi ile bir yatay çizgi tek bir noktada kesişir. Yani bir çift bir nokta verir. Birinci koordinatlar farklıysa noktalar farklı düşey çizgiler üzerindedir, bu yüzden farklı noktalardır. İkinci koordinatlar için de aynısı doğrudur.
+Birinci koordinat, noktanın hangi düşey çizgi üzerinde olduğunu söyler. İkinci koordinat, noktanın hangi yatay çizgi üzerinde olduğunu söyler. Bir düşey çizgi ile bir yatay çizgi tek bir noktada kesişir. Yani bir sıralı ikili bir nokta verir. Birinci koordinatlar farklıysa noktalar farklı düşey çizgiler üzerindedir, bu yüzden farklı noktalardır. İkinci koordinatlar için de aynısı doğrudur.
 :::
 
 ::: example ex:pog-same (Sıra önemli olmadığında)
@@ -25,17 +25,17 @@ $(3, 3)$'ün sayılarının yerini değiştirin, yine $(3, 3)$ elde edersiniz: a
 :::
 
 ::: pitfall pit:pog-up-first (Önce yukarı gitmek)
-Eren $(2, 5)$'i işaretliyor. Önce 2 yukarı, sonra 5 sağa gidiyor ve $(5, 2)$ noktasına varıyor. Her zaman önce sağa gidin. Birinci sayı sağa gitmek içindir.
+Eren $(2, 5)$'i işaretliyor. Önce 2 birim yukarı, sonra 5 birim sağa gidiyor ve $(5, 2)$ noktasına varıyor. Her zaman önce sağa gidin. Birinci sayı sağa gitmek içindir.
 :::
 
-Bazı noktalar iki sayı doğrusunun üzerindedir. @fig:pog-edges bunlardan üçünü gösteriyor. Alt çizgi üzerindeki bir nokta 0 yukarı gitmiştir, bu yüzden ikinci koordinatı 0'dır, $(4, 0)$ gibi. Sol çizgi üzerindeki bir nokta 0 sağa gitmiştir, bu yüzden birinci koordinatı 0'dır, $(0, 3)$ gibi. Orijin $(0, 0)$'dır.
+Bazı noktalar eksenlerin üzerindedir. @fig:pog-edges bunlardan üçünü gösteriyor. Yatay eksen üzerindeki bir noktaya giderken hiç yukarı çıkılmaz, bu yüzden ikinci koordinatı 0'dır, $(4, 0)$ gibi. Düşey eksen üzerindeki bir noktaya giderken hiç sağa gidilmez, bu yüzden birinci koordinatı 0'dır, $(0, 3)$ gibi. Orijin $(0, 0)$'dır.
 
 ::: figure fig:pog-edges {fig=s8-pog-edges width=0.8}
-İki sayı doğrusu üzerindeki noktalar: alt çizgide $(4, 0)$, sol çizgide $(0, 3)$ ve orijin $(0, 0)$.
+Eksenler üzerindeki noktalar: yatay eksende $(4, 0)$, düşey eksende $(0, 3)$ ve orijin $(0, 0)$.
 :::
 
 ::: check chk:pog-order
 1. $(2, 6)$ ve $(6, 2)$ noktalarını işaretleyin. Aralarında sağa doğru kaç kare var?
-2. $(5, 0)$ alt çizgi üzerinde mi, sol çizgi üzerinde mi?
+2. $(5, 0)$ noktası yatay eksen üzerinde mi, düşey eksen üzerinde mi?
 3. Canan “$(3, 7)$ ve $(7, 3)$ aynı noktadır, çünkü sayıları aynı” diyor. Haklı mı? Açıklayın.
 :::

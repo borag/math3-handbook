@@ -26,8 +26,8 @@ Bu bölümde şunları öğreneceksiniz:
 
 ## Başlamadan önce
 
-$3n + 1$ gibi harfli bir kuralı hesaplayabiliyorsunuz (@sec:ltr-hundredth). Bölmenin çarpmayı geri aldığını (@sec:divide-with-the-tables) ve toplamanın çıkarmayı geri aldığını (@sec:undo-to-check) biliyorsunuz. Bir listenin sıçramasını bulabiliyorsunuz (@sec:nxt-find-jump).
+$3n + 1$ gibi harfli bir ifadenin değerini bulabiliyorsunuz (@sec:ltr-hundredth). Bölmenin çarpmanın ters işlemi (@sec:divide-with-the-tables), toplamanın da çıkarmanın ters işlemi olduğunu (@sec:undo-to-check) biliyorsunuz. Bir listenin sıçramasını bulabiliyorsunuz (@sec:nxt-find-jump).
 
 ::: note {for=parents}
-Sayı makinesi, fonksiyonun sevimli bir resmidir: giren her sayı tek bir çıkan sayı verir. Girdi-çıktı tablosu bu bölümün ana aracıdır, çünkü Bölüm 6'daki grafiklere ve sonraki kitaplardaki fonksiyonlara götürür. Sık yapılan hatalar, tahmin edilen bir kuralı yalnızca tek bir çiftte denemek ve iki adımlı bir makineyi yanlış sırayla geri almaktır. Nasıl yardım edebilirsiniz: masada ya da arabada “Kuralı tahmin etme” oyununu oynayın ve çocuktan her tahmini sesli söylemeden önce bütün çiftlerde denemesini isteyin.
+Sayı makinesi, fonksiyonun sevimli bir resmidir: giren her sayı tek bir çıkan sayı verir. Girdi-çıktı tablosu bu bölümün ana aracıdır, çünkü Bölüm 6'daki grafiklere ve sonraki kitaplardaki fonksiyonlara götürür. Sık yapılan hatalar, tahmin edilen bir kuralı yalnızca tek bir sütunda denemek ve iki adımlı bir makineyi yanlış sırayla geri almaktır. Nasıl yardım edebilirsiniz: masada ya da arabada “Kuralı tahmin etme” oyununu oynayın ve çocuktan her tahmini sesli söylemeden önce bütün sütunlarda denemesini isteyin.
 :::

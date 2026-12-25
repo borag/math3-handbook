@@ -12,7 +12,7 @@ Biliyor musunuz? Girdi ve çıktı tabloları eskidir. Yaklaşık 4000 yıl önc
 
 ## Buradan nereye
 
-Bölüm 6'da bir girdi-çıktı tablosunun çiftlerini bir ızgara üzerinde nokta olarak çizersiniz ve $2k + 3$ gibi bir kuralın noktaları bir doğru üzerinde durur. Bölüm 7'de bir denklemdeki eksik sayıyı bulmak için bir makinenin adımlarını geri alırsınız. S14'te bir kuralın girdileri ve çıktıları ana konu olur, S17'de de bu türden bir makine uygun adını alır: fonksiyon.
+Bölüm 6'da bir girdi-çıktı tablosunun sütunlarını bir ızgara üzerinde nokta olarak çizersiniz ve $2k + 3$ gibi bir kuralın noktaları bir doğru üzerinde durur. Bölüm 7'de bir denklemdeki eksik sayıyı bulmak için bir makinenin adımlarını geri alırsınız. S14'te bir kuralın girdileri ve çıktıları ana konu olur, S17'de de bu türden bir makine uygun adını alır: fonksiyon.
 
 ## Çocukla birlikte okuyan yetişkin için
 

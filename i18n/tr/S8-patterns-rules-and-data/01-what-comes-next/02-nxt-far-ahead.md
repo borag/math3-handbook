@@ -1,5 +1,5 @@
 ---
-title: Örüntüde çok ileride
+title: Örüntüde çok ilerideki öğeler
 source: content/S8-patterns-rules-and-data/01-what-comes-next/02-nxt-far-ahead.md
 source_hash: "25eff9c1"
 translator: agent:tr-claude-sonnet-5-5-2026-12

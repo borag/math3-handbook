@@ -16,7 +16,7 @@ Biliyor musunuz? Francis Galton, üzerinde sıra sıra çivi bulunan bir tahta y
 
 ## Buradan nereye
 
-Bölüm 3, verinin merkezini aritmetik ortalama, ortanca ve tepe değerle bulur. Bu bölümdeki biçim, bunlardan hangisine güveneceğimizi söyler. Bölüm 4 yayılımı ölçer. Bölüm 5 ise bir kutu grafiği çizer. Kutu grafiği, histograma göre karşılaştırması daha kolay olan kısa bir özettir. Bölüm 8'de, çok sayıda tekrarlanan deneyin histogramları her sonucun olabilirliğini gösterir. İstatistiğe ayrılmış sonraki ciltlerde binlerce değerden oluşan büyük veri kümelerinin histogramları çizilir ve sütunların yerini, Galton'ın tahtasındaki çan biçimi gibi düzgün bir eğri alır.
+Bölüm 3, verinin merkezini aritmetik ortalama, ortanca ve tepe değerle bulur. Bu bölümdeki biçim, bunlardan hangisine güveneceğimizi söyler. Bölüm 4 yayılımı ölçer. Bölüm 5 ise bir kutu grafiği çizer. Kutu grafiği, histograma göre karşılaştırması daha kolay olan kısa bir özettir. Bölüm 8'de, çok sayıda tekrarlanan deneyin histogramları her sonucun olasılığını gösterir. İstatistiğe ayrılmış sonraki ciltlerde binlerce değerden oluşan büyük veri kümelerinin histogramları çizilir ve sütunların yerini, Galton'ın tahtasındaki çan biçimi gibi düzgün bir eğri alır.
 
 ## Başka kitaplar
 

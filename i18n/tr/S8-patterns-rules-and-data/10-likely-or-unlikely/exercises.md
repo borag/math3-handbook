@@ -7,15 +7,15 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:chc-words-b {level=1}
-Hangi sözcük uyar: imkânsız, az olası, yarı yarıya, olası ya da kesin? (a) Bir zar tek sayı gösterir. (b) 3 mavi ve 1 kırmızı pul bulunan bir torbadan mavi bir pul çekersiniz. (c) Bir madenî para iki yüzü de yukarı gelecek biçimde düşer. (d) İki zarın toplamı 12 ya da daha azdır.
+Hangi sözcük uyar: imkânsız, az olası, yarı yarıya, çok olası ya da kesin? (a) Bir zar atılınca tek sayı gelmesi. (b) 3 mavi ve 1 kırmızı pul bulunan bir torbadan mavi bir pul çekmek. (c) Bir madenî paranın iki yüzünün de üste gelmesi. (d) İki zarın toplamının 12 ya da daha az olması.
 :::
 
 ::: exercise exr:chc-die {level=1}
-Bir zarın (a) 3, (b) 3'ten küçük bir sayı, (c) 7, (d) 1'den 6'ya kadar bir sayı göstermesinin olabilirliği nedir?
+Bir zar atılınca (a) 3, (b) 3'ten küçük bir sayı, (c) 7, (d) 1'den 6'ya kadar bir sayı gelmesinin olasılığı nedir?
 :::
 
 ::: exercise exr:chc-spin-a {level=1}
-@fig:chc-practice içindeki (a) çarkına bakın. 8 parçasının hepsi eşittir. Her rengin olabilirliği nedir?
+@fig:chc-practice içindeki (a) çarkına bakın. 8 parçasının hepsi eşittir. Her rengin olasılığı nedir?
 :::
 
 ::: figure fig:chc-practice {fig=s8-chc-practice width=0.85}
@@ -23,23 +23,23 @@ Bir zarın (a) 3, (b) 3'ten küçük bir sayı, (c) 7, (d) 1'den 6'ya kadar bir 
 :::
 
 ::: exercise exr:chc-bag-a {level=1}
-@fig:chc-practice içindeki (b) torbasından bakmadan bir pul çekiyorsunuz. Her rengin olabilirliği nedir?
+@fig:chc-practice içindeki (b) torbasından bakmadan bir pul çekiyorsunuz. Her rengin olasılığı nedir?
 :::
 
 ::: exercise exr:chc-fair {level=1}
-Bir zarla oynanan hangi oyunlar adildir? (a) Kim çift sayıda, Eren tek sayıda kazanır. (b) Kim 1 ya da 2'de, Eren 3, 4, 5 ya da 6'da kazanır. (c) Kim 6'da, Eren 1'de kazanır ve öteki sayılarda zarlar yeniden atılır.
+Bir zarla oynanan hangi oyunlar adildir? (a) Kim çift sayıda, Eren tek sayıda kazanır. (b) Kim 1 ya da 2'de, Eren 3, 4, 5 ya da 6'da kazanır. (c) Kim 6'da, Eren 1'de kazanır ve öteki sayılarda zar yeniden atılır.
 :::
 
 ::: exercise exr:chc-colour {level=2}
-6 eşit parçalı bir çarkı kırmızı ve maviye boyayın. Kırmızı olası ama kesin olmasın. İki farklı cevap bulun.
+6 eşit parçalı bir çarkı kırmızı ve maviye boyayın. Kırmızı çok olası ama kesin olmasın. İki farklı cevap bulun.
 :::
 
 ::: exercise exr:chc-not {level=2}
-@fig:chc-practice içindeki (a) çarkında mavi olmayan bir rengin olabilirliği nedir? (b) torbasından yeşil olmayan bir pul çekmenin olabilirliği nedir?
+@fig:chc-practice içindeki (a) çarkında mavi olmayan bir rengin olasılığı nedir? (b) torbasından yeşil olmayan bir pul çekmenin olasılığı nedir?
 :::
 
 ::: exercise exr:chc-bags-c {level=2}
-E torbasında 3 kırmızı ve 2 mavi pul var. F torbasında 5 kırmızı ve 5 mavi pul var. Hangi torba kırmızı için daha iyi bir olabilirlik verir?
+E torbasında 3 kırmızı ve 2 mavi pul var. F torbasında 5 kırmızı ve 5 mavi pul var. Hangi torba kırmızı için daha iyi bir olasılık verir?
 :::
 
 ::: exercise exr:chc-expect {level=2}
@@ -47,31 +47,31 @@ E torbasında 3 kırmızı ve 2 mavi pul var. F torbasında 5 kırmızı ve 5 ma
 :::
 
 ::: exercise exr:chc-run {level=2}
-Bir zar art arda dört kez 6 gösteriyor. Sonraki atışta 6 gelmesinin olabilirliği nedir? Nedenini söyleyin.
+Bir zar art arda dört kez 6 gösteriyor. Sonraki atışta 6 gelmesinin olasılığı nedir? Nedenini söyleyin.
 :::
 
 ::: exercise exr:chc-sums-b {level=2}
-@fig:chc-table içindeki tabloyu kullanın. İki zarın (a) 8 toplamını, (b) 10'dan büyük bir toplamı, (c) 1 toplamını vermesinin olabilirliği nedir?
+@fig:chc-table içindeki tabloyu kullanın. İki zarın (a) 8 toplamını, (b) 10'dan büyük bir toplamı, (c) 1 toplamını vermesinin olasılığı nedir?
 :::
 
 ::: exercise exr:chc-best-horse {level=2}
-“Toplamların yarışı” oyununda hangi atın kazanma olabilirliği en yüksektir? Hangi iki atın kazanma olabilirliği en düşüktür? En iyi at kesin kazanır mı?
+“Toplamların yarışı” oyununda hangi atın kazanma olasılığı en yüksektir? Hangi iki atın kazanma olasılığı en düşüktür? En iyi at kesin kazanır mı?
 :::
 
 ::: exercise exr:chc-sum-even {level=3}
-İki zarın toplamının çift sayı olmasının olabilirliği nedir?
+İki zarın toplamının çift sayı olmasının olasılığı nedir?
 :::
 
 ::: exercise exr:chc-design {level=3}
-Bir torbada kırmızı ve mavi, toplam 12 pul var. Kırmızı çekme olabilirliği $\frac{2}{3}$'dir. Torbada kaç kırmızı ve kaç mavi pul vardır?
+Bir torbada kırmızı ve mavi, toplam 12 pul var. Kırmızı çekme olasılığı $\frac{2}{3}$'dir. Torbada kaç kırmızı ve kaç mavi pul vardır?
 :::
 
 ::: exercise exr:chc-difference {level=3}
-İki zar atın ve küçük sayıyı büyük sayıdan çıkarın. Fark 0, 1, 2, 3, 4 ya da 5 olabilir. Hangi fark en olasıdır? Olabilirliği nedir?
+İki zar atın ve küçük sayıyı büyük sayıdan çıkarın. Fark 0, 1, 2, 3, 4 ya da 5 olabilir. Hangi fark en olasıdır? Olasılığı nedir?
 :::
 
 ::: exercise exr:chc-fair-two {level=3}
-İki zarın toplamı 6, 7 ya da 8 ise Kim kazanır. Öteki bütün toplamlarda Eren kazanır. Kim şöyle diyor: “Bende 3 toplam var, Eren'de 8, o hâlde oyun Eren için adil.” Oyun adil mi? Hangi çocuğun kazanma olabilirliği daha yüksek?
+İki zarın toplamı 6, 7 ya da 8 ise Kim kazanır. Öteki bütün toplamlarda Eren kazanır. Kim şöyle diyor: “Bende 3 toplam var, Eren'de 8, o hâlde oyun Eren için adil.” Oyun adil mi? Hangi çocuğun kazanma olasılığı daha yüksek?
 :::
 
 ## Konuşalım

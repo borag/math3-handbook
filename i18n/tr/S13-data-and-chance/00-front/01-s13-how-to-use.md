@@ -10,7 +10,7 @@ Okula gitmek için kaç dakikaya ihtiyacınız var? Sınıfınızdan 20 öğrenc
 
 ## Neden okumalı
 
-S8'de bir sayı listesinin aritmetik ortalamasını adil bir pay olarak buldunuz, sütun grafikleri, çizgi grafikleri ve daire grafikleri çizdiniz. Ayrıca olabilirlikleri imkânsızdan kesine uzanan bir doğru üzerine yerleştirdiniz ve bir şeyin kaç farklı biçimde olabileceğini saydınız. S9'da oranları, bir bütünün kesirlerini ve yüzdeleri öğrendiniz. Bu kitap bunların hepsini kullanır. @fig:front-two-questions bu sayfanın ilk satırlarındaki iki soruyu gösterir.
+S8'de bir sayı listesinin aritmetik ortalamasını adil bir pay olarak buldunuz, sütun grafikleri, çizgi grafikleri ve daire grafikleri çizdiniz. Ayrıca olasılıkları imkânsızdan kesine uzanan bir doğru üzerine yerleştirdiniz ve bir şeyin kaç farklı biçimde olabileceğini saydınız. S9'da oranları, bir bütünün kesirlerini ve yüzdeleri öğrendiniz. Bu kitap bunların hepsini kullanır. @fig:front-two-questions bu sayfanın ilk satırlarındaki iki soruyu gösterir.
 
 ::: figure fig:front-two-questions {fig=s13-front-two-questions width=1}
 Kitabın iki sorusu. (a) 20 öğrencinin okula gitmek için ihtiyaç duyduğu dakikalar, her öğrenci için bir nokta. Ortadaki öğrenci yaklaşık 13 dakikaya ihtiyaç duyar, bir öğrenci ise 44 dakikaya. (b) İki madenî paranın dört çıktısı. Bir tura bir yazı dört çıktıdan ikisinde, iki tura ise birinde olur.
@@ -18,13 +18,13 @@ Kitabın iki sorusu. (a) 20 öğrencinin okula gitmek için ihtiyaç duyduğu da
 
 Kitabın ilk yarısı veri hakkındadır. İyi bir soruyla başlar: cevapları birbirinden farklı olacak bir soru. Sonra veriyi bir resimle gösterir: bir nokta grafiği ya da bir histogram. Verinin ortasını üç sayıyla anlatır: aritmetik ortalama, ortanca ve tepe değer. Her birinin ne zaman en iyi seçim olduğunu söyler. Yayılımı açıklık ve çeyreklerle anlatır, beş ana sayıyı bir kutu grafiği olarak çizer, böylece iki grubu bir bakışta karşılaştırabilirsiniz. Sonra küçük bir örneklemin büyük bir grup hakkında ne söyleyebileceğini sorar.
 
-İkinci yarı olabilirlik hakkındadır. Olasılık, 0 ile 1 arasında bir sayıdır. Bütün çıktılar eş olasılıklı olduğunda bir olayın olasılığı bir orandır: olaydaki çıktıların sayısı bölü bütün çıktıların sayısı. Bunu deneylerle denersiniz ve bir deneyi çok kez tekrarlayınca sıklığın yavaş yavaş bir değere oturduğunu görürsünüz. Sonra iki ya da üç aşamalı bir deneyin çıktılarını bir ağaç ya da bir tabloyla sayarsınız. Sonunda bir oyunun adil olup olmadığına ve onu nasıl adil yapacağınıza karar verirsiniz.
+İkinci yarı olasılık hakkındadır. Olasılık, 0 ile 1 arasında bir sayıdır. Bütün çıktılar eş olasılıklı olduğunda bir olayın olasılığı bir orandır: olaydaki çıktıların sayısı bölü bütün çıktıların sayısı. Bunu deneylerle denersiniz ve bir deneyi çok kez tekrarlayınca sıklığın yavaş yavaş bir değere oturduğunu görürsünüz. Sonra iki ya da üç aşamalı bir deneyin çıktılarını bir ağaç ya da bir tabloyla sayarsınız. Sonunda bir oyunun adil olup olmadığına ve onu nasıl adil yapacağınıza karar verirsiniz.
 
 Kitabı bitirdiğinizde, eş olasılıklı çıktılardan oluşan iki ya da üç aşamayla kurulan her olayın olasılığını bir ağaç ya da bir tabloyla bulabilirsiniz. Bunu bir deneyle de kontrol edebilirsiniz.
 
 ## Bu kitap kimler için
 
-Kitap okulun altıncı ile sekizinci yılındaki öğrenciler ve matematiğe yeniden başlamak isteyen yetişkinler için yazıldı. Yetişkinler veriyi ve olabilirliği her gün görür: haberlerde, dükkânlarda ve oyunlarda. Pek çoğuna sayıların nereden geldiği hiç gösterilmedi. Böyle bir yetişkinseniz, önce sonraki sayfalardaki “Hazır mısınız?” testini çözün. Yaklaşık 30 dakika sürer. Bölüm 1'den başlayıp başlayamayacağınızı ya da önce daha önceki kitaplardan hangi bölümü okumanız gerektiğini söyler.
+Kitap okulun altıncı ile sekizinci yılındaki öğrenciler ve matematiğe yeniden başlamak isteyen yetişkinler için yazıldı. Yetişkinler veriyi ve olasılığı her gün görür: haberlerde, dükkânlarda ve oyunlarda. Pek çoğuna sayıların nereden geldiği hiç gösterilmedi. Böyle bir yetişkinseniz, önce sonraki sayfalardaki “Hazır mısınız?” testini çözün. Yaklaşık 30 dakika sürer. Bölüm 1'den başlayıp başlayamayacağınızı ya da önce daha önceki kitaplardan hangi bölümü okumanız gerektiğini söyler.
 
 Kesirleri ve ondalık gösterimleri, oranları ve yüzdeleri, bir sayı listesinin aritmetik ortalamasını bilmeniz gerekir. Bir sütun grafiğini ve bir daire grafiğini okumanız, bir şeyin kaç farklı biçimde olabileceğini saymanız gerekir. Test bunların her birini kontrol eder.
 
@@ -66,6 +66,6 @@ Kitabı tek başınıza okuyabilirsiniz ama onun hakkında konuştuğunuzda daha
 
 ## Bölümlerin sırası
 
-Bölüm 1-6 veri hakkındadır. Bölüm 1-5'i sırayla okuyun, çünkü her biri bir öncekinin resimlerini ve sayılarını kullanır. Bölüm 6, Bölüm 3-5'teki aritmetik ortalamayı, ortancayı ve kutu grafiklerini kullanır. Bölüm 7-10 olabilirlik hakkındadır. Bunlara Bölüm 1'den sonra başlayabilir ve sırayla okuyabilirsiniz. Bölüm 10 ayrıca Bölüm 3'teki aritmetik ortalamayı kullanır.
+Bölüm 1-6 veri hakkındadır. Bölüm 1-5'i sırayla okuyun, çünkü her biri bir öncekinin resimlerini ve sayılarını kullanır. Bölüm 6, Bölüm 3-5'teki aritmetik ortalamayı, ortancayı ve kutu grafiklerini kullanır. Bölüm 7-10 olasılık hakkındadır. Bunlara Bölüm 1'den sonra başlayabilir ve sırayla okuyabilirsiniz. Bölüm 10 ayrıca Bölüm 3'teki aritmetik ortalamayı kullanır.
 
 Kitabın sonunda, “Hazır mısınız?” testiyle aynı büyüklükte bir kitap sonu değerlendirmesi vardır. Onu yapabiliyorsanız, S12 Geometri ve Dönüşümler'den sonra S14 Doğrusal Fonksiyonlar'a hazırsınız.

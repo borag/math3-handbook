@@ -23,7 +23,7 @@ Her turda 1, 2 ya da 3 sayı söylenen 21'e kadar oyunda kazandıran sayılar 1,
 :::
 
 ::: example ex:pzr-twenty (20'ye kadar oyun)
-Sonu 20 yapın. 4'er adımla sondan başa gidin: 20, 16, 12, 8 ve 4. İlk oyuncu 4'ü söyleyemez, çünkü 1 ile 3 sayı söyleyince 1, 2 ya da 3'te durur. Bu yüzden 4'ü ikinci oyuncu söyler ve ikinci oyuncu kazanır.
+Sonu 20 yapın. Dörder adımla sondan başa gidin: 20, 16, 12, 8 ve 4. İlk oyuncu 4'ü söyleyemez, çünkü en çok 3 sayı söyleyebilir ve 1, 2 ya da 3'te durur. Bu yüzden 4'ü ikinci oyuncu söyler ve ikinci oyuncu kazanır.
 :::
 
 ::: pitfall pit:pzr-late (Sona kadar beklemek)

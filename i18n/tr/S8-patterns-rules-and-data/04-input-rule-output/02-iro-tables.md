@@ -21,11 +21,11 @@ Bir makineye birçok sayı koyduğunuzda bir tablo, sayıları karıştırmaman�
 |---|---|---|---|---|---|
 | çıktı | 5 | 10 | 15 | 20 | 45 |
 
-Girdilerin sıralı olması gerekmez ve 1'er artması da gerekmez. 9 girdisi için çıktı $9 \times 5 = 45$'tir.
+Girdilerin sıralı olması gerekmez ve birer artması da gerekmez. 9 girdisi için çıktı $9 \times 5 = 45$'tir.
 :::
 
 ::: example ex:iro-shop (Dükkânda bir tablo)
-Bir kurşun kalem 2 tutuyor. Makine “$\times 2$”dir: girdi kalem sayısı, çıktı ödenecek paradır. 3 girdisi 6 çıktısını, 8 girdisi 16 çıktısını verir.
+Bir kurşun kalemin fiyatı 2 lira. Makine “$\times 2$”dir: girdi kalem sayısı, çıktı ödenecek paradır. 3 girdisi 6 çıktısını, 8 girdisi 16 çıktısını verir.
 :::
 
 ::: pitfall pit:iro-rows (Satırları karıştırmak)
@@ -35,5 +35,5 @@ Eren, “$\times 3$, sonra $+ 1$” makinesine 4'ü koyuyor ve üst satıra 13 y
 ::: check chk:iro-tables
 1. “$\times 2$, sonra $+ 5$” makinesinin tablosunu 1, 2, 3, 4 ve 10 girdileri için doldurun.
 2. Bir tabloda girdiler 1, 2, 3 ve çıktılar 10, 20, 30. Uyan bir kural nedir?
-3. Bir otobüs bileti 3 tutuyor. 1'den 5'e kadar bilet için bir tablo yapın.
+3. Bir otobüs biletinin fiyatı 3 lira. 1'den 5'e kadar bilet için bir tablo yapın.
 :::

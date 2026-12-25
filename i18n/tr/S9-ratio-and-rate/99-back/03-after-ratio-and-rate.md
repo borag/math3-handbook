@@ -16,9 +16,9 @@ S10, sayıları $-3$ ve $-\tfrac{2}{5}$ gibi negatif sayılara genişletir. Bir 
 
 Bu kitapta eksik bir sayıyı bir tabloyla, bir çift sayı doğrusuyla ya da bir şerit modeliyle buldunuz. S11 problemi harfli bir denklem olarak yazar ve iki tarafa aynı adımları uygulayarak çözer. Bölüm 9'daki $y = kx$ kuralı, bu türden ilk kuraldır. S11'de 35'i $3 : 4$ oranında paylaştırmak, $3x + 4x = 35$ denklemine dönüşür.
 
-## S13 Veri ve Olabilirlik
+## S13 Veri ve Olasılık
 
-Verilerle ilgili birçok bilgi bir oran ya da yüzdedir: 30 öğrenciden 12'si okula yürüyerek gidiyor, yani %40'ı yürüyor. Olabilirlik de bir orandır: zarla altı gelme olabilirliği 6'da 1'dir. S13, bu kitabın Bölüm 1, 2 ve 6 üzerine kurulur.
+Verilerle ilgili birçok bilgi bir oran ya da yüzdedir: 30 öğrenciden 12'si okula yürüyerek gidiyor, yani %40'ı yürüyor. Olasılık da bir orandır: zarla altı gelme olasılığı 6'da 1'dir. S13, bu kitabın Bölüm 1, 2 ve 6 üzerine kurulur.
 
 ## Daha sonra
 

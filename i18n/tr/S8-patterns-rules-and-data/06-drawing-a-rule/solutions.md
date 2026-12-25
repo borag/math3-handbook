@@ -13,7 +13,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:drw-in-a-line
-1. Noktalar $(0, 1)$, $(1, 3)$, $(2, 5)$, $(3, 7)$ ve $(4, 9)$'dur. Her basamak 2 yüksekliğindedir.
+1. Noktalar $(0, 1)$, $(1, 3)$, $(2, 5)$, $(3, 7)$ ve $(4, 9)$'dur. Her basamak 2 birim yüksekliğindedir.
 2. $(0, 3)$ noktasında, çünkü 0 için çıktı 3'tür.
 3. Hayır. Çıktılar önce 3, sonra 4, sonra 5 artıyor. Basamakların hepsi aynı değil, bu yüzden noktalar kıvrılır.
 :::
@@ -21,19 +21,19 @@ reviewed_by: ""
 ::: answer chk:drw-read
 1. 9 ve 17. Kontrol edin: $2 \times 3 + 3 = 9$ ve $2 \times 7 + 3 = 17$.
 2. 5 km'lik bir yolculuk: $13 - 3 = 10$ ve $10 \div 2 = 5$.
-3. 0 km'lik bir yolculuk bile açılıştaki 3'ü tutar. Bu yüzden doğru, düşey çizgiyi 0'da değil, 3'te keser.
+3. 0 km'lik bir yolculuk bile 3 lira tutar, çünkü açılış ücreti vardır. Bu yüzden doğru, düşey ekseni 0'da değil, 3'te keser.
 :::
 
 ::: answer chk:drw-two-rules
-1. Yalnızca 1 km için: B 4, A 6 tutar. 2 km için ikisi de 7 tutar, ondan sonra A daha ucuzdur.
+1. Yalnızca 1 km için: B 4 lira, A 6 lira tutar. 2 km için ikisi de 7 lira tutar, ondan sonra A daha ucuzdur.
 2. $(4, 8)$ noktasında kesişirler: $2 \times 4 = 8$ ve $4 + 4 = 8$.
-3. Evet, 1 km için: C 4, A 6 tutar. 2 km için C 8, A 7 tutar ve ondan sonra A daha ucuz kalır.
+3. Evet, 1 km için: C 4 lira, A 6 lira tutar. 2 km için C 8 lira, A 7 lira tutar ve ondan sonra A daha ucuz kalır.
 :::
 
 ::: answer chk:drw-join
 1. (a) Ayrı bırakın: yarım bilet yoktur. (b) Birleştirin: küvette her an belli bir miktar su vardır. (c) Ayrı bırakın: yarım köpek yoktur.
 2. 4 saat sonra, çünkü $20 - 2 \times 4 = 12$. 10 saat sonra tamamen yanmıştır, çünkü $2 \times 10 = 20$.
-3. $(0, 3)$ noktasından $(4, 15)$ noktasına doğru yatayda 4 adımda 12 yükselir, bu yüzden her basamak 3'tür. Kural “$\times 3$, sonra $+ 3$”tür.
+3. $(0, 3)$ noktasından $(4, 15)$ noktasına doğru 4 birim sağa gidince 12 birim yükselir, bu yüzden her basamak 3'tür. Kural “$\times 3$, sonra $+ 3$”tür.
 :::
 
 ::: solution exr:drw-points
@@ -45,19 +45,19 @@ Girdi 2 için 8, girdi 5 için 17.
 :::
 
 ::: solution exr:drw-scale
-10'luk bir adım: çıktıların hepsi 10'un çarpım tablosundadır ve 5 kareye sığar.
+Her aralık 10'u göstersin: çıktıların hepsi 10'un katıdır ve 5 kareye sığar.
 :::
 
 ::: solution exr:drw-stair
-Her basamak 5 yüksekliğindedir. Doğru, düşey çizgiyi $(0, 2)$ noktasında keser.
+Her basamak 5 birim yüksekliğindedir. Doğru, düşey ekseni $(0, 2)$ noktasında keser.
 :::
 
 ::: solution exr:drw-plot-rule
-Çıktılar 3, 5, 7, 9, 11 ve 13'tür. Basamakların hepsi 2 yüksekliğindedir, bu yüzden noktalar bir doğru üzerindedir.
+Çıktılar 3, 5, 7, 9, 11 ve 13'tür. Basamakların hepsi 2 birim yüksekliğindedir, bu yüzden noktalar bir doğru üzerindedir.
 :::
 
 ::: solution exr:drw-find-rule
-Doğru, düşey çizgiyi 2'de keser ve her basamak 3 yüksekliğindedir. Kural “$\times 3$, sonra $+ 2$”dir. Kontrol edin: $(1, 5)$ ve $(4, 14)$ doğru üzerindedir ve $3 + 2 = 5$, $12 + 2 = 14$.
+Doğru, düşey ekseni 2'de keser ve her basamak 3 birim yüksekliğindedir. Kural “$\times 3$, sonra $+ 2$”dir. Kontrol edin: $(1, 5)$ ve $(4, 14)$ doğru üzerindedir ve $3 + 2 = 5$, $12 + 2 = 14$.
 :::
 
 ::: solution exr:drw-which-line
@@ -73,7 +73,7 @@ $(3, 12)$ noktasında kesişirler. Girdi 5 için $4n$ 20, $2n + 6$ ise 16 verir,
 :::
 
 ::: solution exr:drw-join-or-not
-(a) Birleştirin: bitkinin her an, haftaların arasında da bir boyu vardır. (b) Ayrı bırakın: yarım bisiklet yoktur. (c) Ayrı bırakın: para, ekleme gününde 2 sıçrar ve arada büyümez.
+(a) Birleştirin: bitkinin her an, haftaların arasında da bir boyu vardır. (b) Ayrı bırakın: yarım bisiklet yoktur. (c) Ayrı bırakın: para, ekleme gününde 2 lira artar ve arada büyümez.
 :::
 
 ::: solution exr:drw-down
@@ -85,17 +85,17 @@ A tarifesi $n + 10$, B tarifesi $3n$'dir. Doğrular $(5, 15)$ noktasında kesiş
 :::
 
 ::: solution exr:drw-through-two
-$(1, 6)$ noktasından $(3, 12)$ noktasına doğru yatayda 2, yukarı 6 gidilir, bu yüzden her basamak 3 yüksekliğindedir. O zaman $1 \times 3 = 3$ ve çıktı 6'dır, yani 3 ekleyin. Kural “$\times 3$, sonra $+ 3$”tür. Doğru, düşey çizgiyi $(0, 3)$ noktasında keser.
+$(1, 6)$ noktasından $(3, 12)$ noktasına doğru 2 birim sağa ve 6 birim yukarı gidilir, bu yüzden her basamak 3 birim yüksekliğindedir. O zaman $1 \times 3 = 3$ ve çıktı 6'dır, yani 3 ekleyin. Kural “$\times 3$, sonra $+ 3$”tür. Doğru, düşey ekseni $(0, 3)$ noktasında keser.
 :::
 
 ::: solution exr:drw-same-start
-Üç doğru da düşey çizgiyi $(0, 2)$ noktasında keser. Basamakları 1, 2 ve 3 yüksekliğindedir, bu yüzden $3n + 2$ en diktir ve $n + 2$ en az diktir.
+Üç doğru da düşey ekseni $(0, 2)$ noktasında keser. Basamakları 1, 2 ve 3 birim yüksekliğindedir, bu yüzden $3n + 2$ en diktir ve $n + 2$ en az diktir.
 :::
 
 ::: solution exr:drw-parallel
-Üç doğrunun basamakları aynıdır, 2 yüksekliğindedir, bu yüzden aynı eğikliktedir. Her girdide $2n + 3$, $2n$'nin 3 üstündedir ve $2n + 6$, $2n + 3$'ün 3 üstündedir. Aralar hiç değişmez, bu yüzden doğrular hiç kesişmez.
+Üç doğrunun basamakları aynıdır, 2 birim yüksekliğindedir, bu yüzden aynı eğikliktedir. Her girdide $2n + 3$, $2n$'nin 3 üstündedir ve $2n + 6$, $2n + 3$'ün 3 üstündedir. Aralar hiç değişmez, bu yüzden doğrular hiç kesişmez.
 :::
 
 ::: solution exr:drw-triangles
-Hayır. Basamaklar 2, 3, 4 ve 5 yüksekliğindedir: büyürler, bu yüzden noktalar yukarı doğru kıvrılır.
+Hayır. Basamaklar 2, 3, 4 ve 5 birim yüksekliğindedir: büyürler, bu yüzden noktalar yukarı doğru kıvrılır.
 :::

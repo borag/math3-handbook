@@ -12,8 +12,8 @@ Biliyor musunuz? Fransız düşünür René Descartes'ın okul çağındayken sa
 
 ## Buradan nereye
 
-Bölüm 6'da bir girdi-çıktı tablosunun çiftlerini nokta olarak çizersiniz ve birçok kuralın noktalarının bir doğru üzerinde durduğunu görürsünüz. S10'da (Tam Sayılar ve Rasyonel Sayılar) iki sayı doğrusu 0'ın ötesine, negatif sayılara doğru devam eder. Izgara o zaman bütün düzlemi doldurur ve noktalar dört bölgede olabilir. S14'te Bölüm 6'daki doğruların kendi kuralları olur.
+Bölüm 6'da bir girdi-çıktı tablosunun sütunlarını nokta olarak çizersiniz ve birçok kuralın noktalarının bir doğru üzerinde durduğunu görürsünüz. S10'da (Tam Sayılar ve Rasyonel Sayılar) iki sayı doğrusu 0'ın ötesine, negatif sayılara doğru devam eder. Izgara o zaman bütün düzlemi doldurur ve noktalar dört bölgede olabilir. S14'te Bölüm 6'daki doğruların kendi kuralları olur.
 
 ## Çocukla birlikte okuyan yetişkin için
 
-Bir noktanın iki sayısı, sırasının önemli olduğu bir çifttir. Bu, çocuklar için yenidir, çünkü onlar $1 + 4 = 4 + 1$ ve $1 \times 4 = 4 \times 1$ olduğunu öğrenmiştir. Van de Walle ve arkadaşları, çocukların noktaları önce haritalarda ve oyunlarda, ancak sonra çıplak bir ızgarada bulmasını önerir [@vandewalle2019]. Bu kitapta ızgaranın noktaları, bir sokak haritasındaki gibi çizgilerin kesiştiği yerlerde durur; bazı masa oyunlarındaki gibi karelerin içinde durmaz. Çocuğunuz kareleri adlandıran oyunlar biliyorsa farkı ona gösterin. Bölüm iki sayı doğrusu için $x$ ve $y$ harflerini kullanmaz; bu adlar S10'da gelir.
+Bir noktanın koordinatları bir sıralı ikilidir: sayıların sırası önemlidir. Bu, çocuklar için yenidir, çünkü onlar $1 + 4 = 4 + 1$ ve $1 \times 4 = 4 \times 1$ olduğunu öğrenmiştir. Van de Walle ve arkadaşları, çocukların noktaları önce haritalarda ve oyunlarda, ancak sonra boş bir ızgarada bulmasını önerir [@vandewalle2019]. Bu kitapta ızgaranın noktaları, bir sokak haritasındaki gibi çizgilerin kesiştiği yerlerde durur; bazı masa oyunlarındaki gibi karelerin içinde durmaz. Çocuğunuz kareleri adlandıran oyunlar biliyorsa farkı ona gösterin. Bölüm eksenler için $x$ ve $y$ harflerini kullanmaz; bu adlar S10'da gelir.

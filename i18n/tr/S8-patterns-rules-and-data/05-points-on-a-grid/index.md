@@ -30,5 +30,5 @@ Bu bölümde şunları öğreneceksiniz:
 Bir ekseni sağa, bir ekseni yukarı giden bir çizgi grafiğini okuyabiliyorsunuz (@sec:lgraph-read). Noktaları ve doğruları (@sec:pla-points-and-lines), dikdörtgen ve kareyi (@sec:shp-quadrilaterals) biliyorsunuz. 2.5 gibi ondalık gösterimleri sayı doğrusu üzerine yerleştirebiliyorsunuz (@sec:decimals-on-the-line).
 
 ::: note {for=parents}
-Bu bölüm bir ızgaranın her noktasına bir ad verir: iki sayı, birincisi sağa, ikincisi yukarı. Bölüm 6'daki grafiklerin ve S10'daki koordinat düzleminin temelidir. Sık yapılan hata, iki sayının yerini değiştirmek ya da önce yukarı çıkmaktır. İkinci bir hata, çizgileri köşedeki 0'dan değil 1'den saymaktır. Nasıl yardım edebilirsiniz: kareli kâğıtta “Gizli gemiler” oyununu oynayın ve her noktayı yerleştirirken “koridor boyunca, sonra merdivenden yukarı” deyin.
+Bu bölüm bir ızgaranın her noktasına bir ad verir: iki sayı, birincisi sağa, ikincisi yukarı. Bölüm 6'daki grafiklerin ve S10'daki koordinat düzleminin temelidir. Sık yapılan hata, iki sayının yerini değiştirmek ya da önce yukarı çıkmaktır. İkinci bir hata, çizgileri köşedeki 0'dan değil 1'den saymaktır. Nasıl yardım edebilirsiniz: kareli kâğıtta “Amiral Battı” oyununu oynayın ve her noktayı yerleştirirken “koridor boyunca, sonra merdivenden yukarı” deyin.
 :::

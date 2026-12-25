@@ -10,7 +10,7 @@ Her satır, @sec:s8-milestone-check kısmındaki bir sorunun cevabını verir. S
 
 | Soru | Cevap | Yeniden okuyun |
 | ---- | -------------------------- | ------------ |
-| 1 | (a) 22 ve 26 (b) 4 ekleyin | @sec:nxt-step-rule |
+| 1 | (a) 22 ve 26 (b) 6'dan başlayın ve her seferinde 4 ekleyin | @sec:nxt-step-rule |
 | 2 | (a) 22 çubuk (b) $5n + 2$ | @sec:ltr-words |
 | 3 | $5 \times 100 + 2 = 502$ çubuk | @sec:ltr-hundredth |
 | 4 | $5n + 2 = 77$, yani $5n = 75$ ve $n = 15$ | @sec:mbx-two-steps |
@@ -32,4 +32,4 @@ Soru 2. Her yeni adım 5 çubuk ekler: 3 yatay, 2 düşey. 1. adımda 7 çubuk v
 
 Soru 8. Her nokta, bir öncekinden 1 sağda ve 2 yukarıdadır. Bu yüzden noktalar bir doğru üzerinde durur (@sec:drw-in-a-line). Doğrunun adımı, kuraldaki 2'dir.
 
-Soru 14. Torbada $3 + 5 + 2 = 10$ pul vardır. Kırmızının 10 yoldan 3 yolu vardır, bu yarıdan azdır. Bu yüzden kırmızı az olasıdır. Yeşil olmama olabilirliği $1 - \frac{2}{10} = \frac{8}{10}$'dir.
+Soru 14. Torbada $3 + 5 + 2 = 10$ pul vardır. Kırmızı, 10 durumun 3'ünde gelir, bu yarıdan azdır. Bu yüzden kırmızı az olasıdır. Yeşil olmama olasılığı $1 - \frac{2}{10} = \frac{8}{10}$'dir.

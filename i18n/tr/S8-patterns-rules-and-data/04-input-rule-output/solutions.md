@@ -19,20 +19,20 @@ reviewed_by: ""
 :::
 
 ::: answer chk:iro-find-rule
-1. Çıktılar 5'er 5'er artıyor, bu yüzden 5 ile çarpın. O zaman $1 \times 5 = 5$ olur ve çıktı 6'dır, yani 1 ekleyin. Kural “$\times 5$, sonra $+ 1$”dir. 4 ile deneyin: $20 + 1 = 21$.
-2. Çıktılar 2'şer 2'şer artıyor, bu yüzden 2 ile çarpın. O zaman $1 \times 2 = 2$ olur ve çıktı 1'dir, yani 1 çıkarın. Kural “$\times 2$, sonra $- 1$”dir.
-3. Örneğin “$+ 8$” ve “$\times 5$”. “3 girince 11 çıkar” çifti “$+ 8$” kuralına uyar ama “$\times 5$” kuralına uymaz, çünkü $3 \times 5 = 15$.
+1. Çıktılar beşer beşer artıyor, bu yüzden 5 ile çarpın. O zaman $1 \times 5 = 5$ olur ve çıktı 6'dır, yani 1 ekleyin. Kural “$\times 5$, sonra $+ 1$”dir. 4 ile deneyin: $20 + 1 = 21$.
+2. Çıktılar ikişer ikişer artıyor, bu yüzden 2 ile çarpın. O zaman $1 \times 2 = 2$ olur ve çıktı 1'dir, yani 1 çıkarın. Kural “$\times 2$, sonra $- 1$”dir.
+3. Örneğin “$+ 8$” ve “$\times 5$”. “3 girince 11 çıkar” bilgisi “$+ 8$” kuralına uyar ama “$\times 5$” kuralına uymaz, çünkü $3 \times 5 = 15$.
 :::
 
 ::: answer chk:iro-backwards
 1. $48 - 3 = 45$ ve $45 \div 5 = 9$. Girdi 9'du.
 2. Son adım “$\times 2$” idi, bu yüzden önce bölün: $30 \div 2 = 15$. Sonra $15 - 6 = 9$. Girdi 9'du. Kontrol: $9 + 6 = 15$ ve $15 \times 2 = 30$.
-3. Hayır. 1 çıkarın: 19. Ama 19, 3'ün çarpım tablosunda yok, bu yüzden hiçbir doğal sayı 20 vermez.
+3. Hayır. 1 çıkarın: 19. Ama 19, 3'ün katı değildir, bu yüzden hiçbir doğal sayı 20 vermez.
 :::
 
 ::: answer chk:iro-world
 1. 4, 7 ve 16 çıktıları, girdi her 1 arttığında 3 artıyor. Bu yüzden 3 ile çarpın, sonra 1 ekleyin. Kural “$\times 3$, sonra $+ 1$”dir. 10 girdisinin çıktısı 31'dir.
-2. “$\times 5$, sonra $+ 10$”. Altı gidiş $30 + 10 = 40$ tutar.
+2. “$\times 5$, sonra $+ 10$”. Altı gidiş $30 + 10 = 40$ lira tutar.
 3. $27 - 3 = 24$ ve $24 \div 2 = 12$. 12 km'ydi.
 :::
 
@@ -67,7 +67,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:iro-missing
-3, 7, 11 çıktıları 4'er 4'er artıyor, bu yüzden 4 ile çarpın. O zaman $1 \times 4 = 4$ olur ve çıktı 3'tür, yani 1 çıkarın. Kural “$\times 4$, sonra $- 1$”dir. Boş kutular 15 (4 için) ve 39'dur (10 için).
+3, 7, 11 çıktıları dörder dörder artıyor, bu yüzden 4 ile çarpın. O zaman $1 \times 4 = 4$ olur ve çıktı 3'tür, yani 1 çıkarın. Kural “$\times 4$, sonra $- 1$”dir. Boş kutular 15 (4 için) ve 39'dur (10 için).
 :::
 
 ::: solution exr:iro-back
@@ -87,11 +87,11 @@ Son adım “$\times 5$” idi, bu yüzden önce bölün: $40 \div 5 = 8$. Sonra
 :::
 
 ::: solution exr:iro-gaps
-Girdiler 2'şer 2'şer, çıktılar 4'er 4'er artıyor. Yani girdi 1 arttığında çıktı 2 artar: 2 ile çarpın. O zaman $2 \times 2 = 4$ olur ve çıktı 5'tir, yani 1 ekleyin. Kural “$\times 2$, sonra $+ 1$”dir. 50 girdisinin çıktısı 101'dir.
+Girdiler ikişer ikişer, çıktılar dörder dörder artıyor. Yani girdi 1 arttığında çıktı 2 artar: 2 ile çarpın. O zaman $2 \times 2 = 4$ olur ve çıktı 5'tir, yani 1 ekleyin. Kural “$\times 2$, sonra $+ 1$”dir. 50 girdisinin çıktısı 101'dir.
 :::
 
 ::: solution exr:iro-whole
-1 çıkarın ve sonucun 4'ün çarpım tablosunda olup olmadığına bakın. 21 çıkabilir ($20 = 5 \times 4$, girdi 5). 41 çıkabilir (girdi 10). 30 ve 50 çıkamaz, çünkü 29 ve 49, 4'ün çarpım tablosunda yok.
+1 çıkarın ve sonucun 4'ün çarpım tablosunda olup olmadığına bakın. 21 çıkabilir ($20 = 5 \times 4$, girdi 5). 41 çıkabilir (girdi 10). 30 ve 50 çıkamaz, çünkü 29 ve 49, 4'ün katı değildir.
 :::
 
 ::: solution exr:iro-same-outputs

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kitabın sonuna geldiniz. Bu kontrolde bütün bölümlerden 15 soru var. Kurşun kalem, kâğıt ve cetvel kullanın, hesap makinesi kullanmayın. Yaklaşık 45 dakika sürer. Kitabın asıl amacı 2, 3, 4 ve 8. sorulardadır. Büyüyen bir örüntünün kuralını bir harfle yazar, bu kuralla 100. adımı bulur ve bir kuralı bir ızgara üzerinde noktalar olarak çizersiniz.
+Kitabın sonuna geldiniz. Bu değerlendirmede bütün bölümlerden 15 soru var. Kurşun kalem, kâğıt ve cetvel kullanın, hesap makinesi kullanmayın. Yaklaşık 45 dakika sürer. Kitabın asıl amacı 2, 3, 4 ve 8. sorulardadır. Büyüyen bir örüntünün kuralını bir harfle yazar, bu kuralla 100. adımı bulur ve bir kuralı bir ızgara üzerinde noktalar olarak çizersiniz.
 
 ## Sorular
 
@@ -19,7 +19,7 @@ Bir çubuk örüntüsü. Her adım 2 kare yüksekliğindedir ve sonraki adım bi
 
 3. 2\. sorudaki kuralınızı kullanarak 100. adımdaki çubuk sayısını bulun.
 4. Örüntünün hangi adımında 77 çubuk vardır?
-5. $n = 5$ iken $4n - 3$ ve $2 \times (n + 4)$ ifadelerini bulun.
+5. $n = 5$ iken $4n - 3$ ve $2 \times (n + 4)$ ifadelerinin değerini bulun.
 6. Bir makine 1, 2, 3 ve 4 girdilerini 2, 5, 8 ve 11 çıktılarına dönüştürüyor. Makinenin kuralını ve 20 girdisi için çıktıyı bulun.
 7. @fig:s8-mile-grid içindeki ızgaraya bakın. (a) A, B ve C noktalarının koordinatlarını yazın. (b) ABCD bir dikdörtgen olsun diye D noktası nereye konmalıdır?
 
@@ -38,7 +38,7 @@ Bir ızgara üzerinde üç nokta.
 24 çocuğun seçtiği spor dalları.
 :::
 
-14. Bir torbada 3 kırmızı, 5 mavi ve 2 yeşil pul var. Bakmadan bir pul çekiyorsunuz. (a) Mavi gelme olabilirliği nedir? (b) Yeşil olmayan bir pul gelme olabilirliği nedir? (c) Kırmızı gelmesi olası mı, az olası mı?
+14. Bir torbada 3 kırmızı, 5 mavi ve 2 yeşil pul var. Bakmadan bir pul çekiyorsunuz. (a) Mavi gelme olasılığı nedir? (b) Yeşil olmayan bir pul gelme olasılığı nedir? (c) Kırmızı gelmesi çok olası mı, az olası mı?
 15. 8 arkadaş buluşuyor ve her arkadaş diğerlerinin her biriyle bir kez el sıkışıyor. Kaç el sıkışma olur?
 
 ## Nasıl geçti?

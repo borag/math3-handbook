@@ -28,8 +28,8 @@ $n$ harfi bir sayıdır. Örüntünün adım numarasıdır, bu yüzden 1, 2, 3, 
 @sec:grw-steps kısmındaki Canan'ın artılarında $n$. adımda bir orta karo ve $n$'er karoluk 4 kol var. Sözcüklerle: “Adım numarasını 4 ile çarpın ve 1 ekleyin.” Harfle: $4 \times n + 1$.
 :::
 
-::: example ex:ltr-corners (Kim'in köşeleri)
-Kim'in köşelerinde bir köşe noktası ve $n$'er noktalık 2 kol var. Genel kural $2 \times n + 1$'dir.
+::: example ex:ltr-corners (Kim'in L şekilleri)
+Kim'in L şekillerinde bir köşe noktası ve $n$'er noktalık 2 kol var. Genel kural $2 \times n + 1$'dir.
 :::
 
 Genel kural, adım kuralıyla aynı şey değildir. Çubukların adım kuralı “4'ten başlayın ve her seferinde 3 ekleyin” der. Sonraki adımı kendinden önceki adımdan verir. $3 \times n + 1$ genel kuralı ise herhangi bir adımı, önceki adımlar olmadan, adım numarasından verir.

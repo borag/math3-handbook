@@ -14,7 +14,7 @@ Bölüm 2, tek bir veri kümesini bir sayı doğrusu üzerinde çizdi. S14, her 
 
 ## S21 Sayma ve Olasılık
 
-Bölüm 7 ve 9, eş olasılıklı çıktıları bir listede, bir tabloda ya da bir ağaçta saydı. Binlerce çıktı olduğunda hepsini çizmek çok uzun sürer. S21 bunları sıralamalar ve seçimler için kurallarla sayar ve örneğin 5 kâğıtlık bir elde tam iki as olma olasılığını bulur. Ayrıca görülenden yola çıkarak bir nedenin olabilirliğini bulmak için bir ağacı ters çevirir.
+Bölüm 7 ve 9, eş olasılıklı çıktıları bir listede, bir tabloda ya da bir ağaçta saydı. Binlerce çıktı olduğunda hepsini çizmek çok uzun sürer. S21 bunları sıralamalar ve seçimler için kurallarla sayar ve örneğin 5 kâğıtlık bir elde tam iki as olma olasılığını bulur. Ayrıca görülenden yola çıkarak bir nedenin olasılığını bulmak için bir ağacı ters çevirir.
 
 ## S22 İstatistik
 
@@ -26,4 +26,4 @@ Bölüm 8'deki bağıl sıklıklar, deneme sayısı arttıkça bir değere oturu
 
 ## Yeniden başlayan yetişkinler için
 
-Matematiğe yeniden başlamak için bu kitaba geldiyseniz artık haberlerdeki ortalamaları, anketleri ve olabilirlikleri dikkatle okuyabilirsiniz. Bir haber aritmetik ortalama verdiğinde aykırı değerlerin onu çekip çekmediğini sorun ve ortancaya bakın. Bir anket yüzde verdiğinde örneklemin nasıl seçildiğini sorun. Bir oyun ya da bir teklif ödül vaat ettiğinde, para ödemeden önce beklenen değeri bulun.
+Matematiğe yeniden başlamak için bu kitaba geldiyseniz artık haberlerdeki ortalamaları, anketleri ve olasılıkları dikkatle okuyabilirsiniz. Bir haber aritmetik ortalama verdiğinde aykırı değerlerin onu çekip çekmediğini sorun ve ortancaya bakın. Bir anket yüzde verdiğinde örneklemin nasıl seçildiğini sorun. Bir oyun ya da bir teklif ödül vaat ettiğinde, para ödemeden önce beklenen değeri bulun.

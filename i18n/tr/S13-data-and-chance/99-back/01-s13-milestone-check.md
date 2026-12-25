@@ -21,7 +21,7 @@ Bu kontrol, kitabın dönüm noktasını sınar. Eş olasılıklı çıktılarda
 6. 2, 10, 11, 12, 13, 14, 15, 16, 30 için beş sayı özetini bulun. Sınırları bulun ve 1.5 × çeyrekler açıklığı kuralıyla aykırı değerleri belirtin. Kutu grafiğinin bıyıkları nerede biter?
 7. A grubunun puanlarının beş sayı özeti 20, 30, 38, 45, 60, B grubununki 25, 40, 47, 52, 58'dir. İki grubu karşılaştırın. B grubunun 45'in üzerindeki puanları hakkında kesin olarak ne söyleyebilirsiniz?
 
-## Örneklemler ve olabilirlik
+## Örneklemler ve olasılık
 
 8. Bir kasabanın 8000 kişisinden rastgele seçilen 200 kişilik bir örneklemde işe yürüyerek giden 46 kişi var. Kasabada işe yürüyerek giden kişi sayısını tahmin edin. Bir spor salonunda seçilen 200 kişilik bir örneklem neden daha kötü bir seçim olurdu?
 9. Bir torbada 4 kırmızı, 5 mavi ve 3 yeşil bilye var. Bakmadan bir bilye çekiyorsunuz. Mavi gelme, mavi gelmeme ve kırmızı ya da yeşil gelme olasılıklarını bulun.
@@ -37,4 +37,4 @@ Bu kontrol, kitabın dönüm noktasını sınar. Eş olasılıklı çıktılarda
 
 ## Nereden başlamalı
 
-13 ya da daha fazla doğru yaptıysanız S14 Doğrusal Fonksiyonlar'a hazırsınız. Bir soruyu yanlış yaparsanız cevabın belirttiği kısmı okuyun ve o bölümün alıştırmalarını 2. düzeyde çözün. Sonra soruyu yeniden çözün. 9, 10 ya da 12. soruları yanlış yaparsanız devam etmeden önce Bölüm 7 ile 9'u yeniden okuyun, çünkü olabilirlikle ilgili sonraki her kitap eş olasılıklı çıktıları, ağaç şemalarını ve tabloları kullanır.
+13 ya da daha fazla doğru yaptıysanız S14 Doğrusal Fonksiyonlar'a hazırsınız. Bir soruyu yanlış yaparsanız cevabın belirttiği kısmı okuyun ve o bölümün alıştırmalarını 2. düzeyde çözün. Sonra soruyu yeniden çözün. 9, 10 ya da 12. soruları yanlış yaparsanız devam etmeden önce Bölüm 7 ile 9'u yeniden okuyun, çünkü olasılıkla ilgili sonraki her kitap eş olasılıklı çıktıları, ağaç şemalarını ve tabloları kullanır.

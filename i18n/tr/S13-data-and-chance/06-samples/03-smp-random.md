@@ -11,10 +11,10 @@ Mai 40 öğrencisini nasıl seçmeli? Bazı öğrencileri öne çıkaran her yol
 ## Rastgele seçmek
 
 ::: definition def:smp-random (Rastgele örneklem) {lean="none: the school description of a random sample by a fair draw in which every group of the same size has the same chance, before probability is defined"}
-$n$ üyeli bir **rastgele örneklem**, evrenin $n$ üyeli her grubuna örneklem olmak için aynı olabilirliği veren bir yöntemle seçilir. Böyle bir yöntem şudur: her adı eşit bir karta yazın, kartları bir kutuda iyice karıştırın ve bakmadan $n$ kart çekin.
+$n$ üyeli bir **rastgele örneklem**, evrenin $n$ üyeli her grubuna örneklem olmak için aynı olasılığı veren bir yöntemle seçilir. Böyle bir yöntem şudur: her adı eşit bir karta yazın, kartları bir kutuda iyice karıştırın ve bakmadan $n$ kart çekin.
 :::
 
-Bölüm 7 “aynı olabilirlik” sözünün tam olarak ne demek olduğunu anlatır. Şimdilik bir kutudan yapılan adil çekiliş bizim modelimizdir.
+Bölüm 7 “aynı olasılık” sözünün tam olarak ne demek olduğunu anlatır. Şimdilik bir kutudan yapılan adil çekiliş bizim modelimizdir.
 
 600 öğrenci için kart hazırlamak yavaştır. Bunun yerine Mai her öğrenciye 001 ile 600 arasında bir numara verir ve rastgele rakamlar kullanır. Rastgele rakam tablosu, on parçalı adil bir çark gibi şansa dayalı bir yöntemle üretilmiş rakamları sıralar. Bir hesap makinesi ya da bir bilgisayar da rastgele sayılar üretebilir. @fig:smp-digits, rastgele rakam tablosunun bir kısmını üçerli gruplar hâlinde okunmak üzere gösteriyor.
 

@@ -53,7 +53,7 @@ Adım 3. Minh, sınıfındaki öğrencilerin ne kadar harçlık aldığını ö�
 :::
 
 ::: example ex:smp-not-biased (Örnek olmayan bir durum: küçük ama yanlı değil)
-Kim, 7. sınıfın 60 öğrencisinin adlarını eşit kartlara yazıyor, bir kutuda karıştırıyor ve bakmadan 5 kart çekiyor. Örneklemi küçüktür ve aritmetik ortalaması 70'ten çok uzak olabilir. Ama yanlı değildir: bu seçme yolunda her öğrencinin seçilme olabilirliği aynıdır. Küçük olmak ile yanlı olmak farklı kusurlardır. Küçük bir örneklem tesadüfen, herhangi bir yönde yanılabilir. Yanlı bir örneklem ise tekrar tekrar aynı yönde yanılır.
+Kim, 7. sınıfın 60 öğrencisinin adlarını eşit kartlara yazıyor, bir kutuda karıştırıyor ve bakmadan 5 kart çekiyor. Örneklemi küçüktür ve aritmetik ortalaması 70'ten çok uzak olabilir. Ama yanlı değildir: bu seçme yolunda her öğrencinin seçilme olasılığı aynıdır. Küçük olmak ile yanlı olmak farklı kusurlardır. Küçük bir örneklem tesadüfen, herhangi bir yönde yanılabilir. Yanlı bir örneklem ise tekrar tekrar aynı yönde yanılır.
 :::
 
 ::: pitfall pit:smp-bigger-biased (Daha büyük yanlı örneklem de yanlıdır)

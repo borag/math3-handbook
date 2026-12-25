@@ -1,5 +1,5 @@
 ---
-title: Tahmin et, kontrol et, iyileştir
+title: Tahmin edin, kontrol edin, düzeltin
 source: content/S8-patterns-rules-and-data/07-missing-number/04-mbx-guess.md
 source_hash: "881bcf54"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -9,7 +9,7 @@ reviewed_by: ""
 Kim bir sayı tutuyor. Sayıyı kendisiyle çarpıyor, sonra sonuca sayının kendisini ekliyor. 90 buluyor. Sayısı kaç? Denklem $\square \times \square + \square = 90$. Burada kutu üç yerde duruyor, bu yüzden geri alınacak tek bir adım yok. Eren başka bir yöntem kullanıyor: tahmin etme, kontrol etme ve düzeltme. Kutuya bir tahmin koyuyor ve sol tarafı hesaplıyor. Sonuç çok küçükse daha büyük bir sayı deniyor. Sonuç çok büyükse daha küçük bir sayı deniyor. @fig:mbx-guess içindeki resim Eren'in tahminlerini gösteriyor.
 
 ::: figure fig:mbx-guess {fig=s8-mbx-guess width=1}
-$\square \times \square + \square = 90$ için tahmin, kontrol ve düzeltme. (a) Tahminlerin ve sonuçlarının tablosu. (b) Dört tahmin bir sayı doğrusu üzerinde: her tahmin 9'a biraz daha yaklaşıyor.
+$\square \times \square + \square = 90$ için tahmin, kontrol ve düzeltme. (a) Tahminlerin ve sonuçlarının tablosu. (b) Dört tahmin bir sayı doğrusu üzerinde: tahminler 9'a iki yandan yaklaşıyor.
 :::
 
 İlk tahmini 5: $5 \times 5 + 5 = 30$, çok küçük. İkinci tahmini 10: $10 \times 10 + 10 = 110$, çok büyük. Demek ki sayı 5 ile 10 arasında. 8'i deniyor: $64 + 8 = 72$, çok küçük. 9'u deniyor: $81 + 9 = 90$. Bu doğru, yani Kim'in sayısı 9.

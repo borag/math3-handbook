@@ -12,7 +12,7 @@ Eren, @fig:grw-sticks içindeki gibi kibrit çöpleriyle yan yana kareler yapıy
 Kibrit çöplerinden yapılmış 1, 2, 3 ve 4 karelik sıralar. Bunlar için 4, 7, 10 ve 13 çöp gerekir.
 :::
 
-Çöp sayıları 4, 7, 10, 13'tür. Liste 3'er 3'er artar: her yeni kare için bir üst, bir alt ve bir yan gerekir. Canan ve Eren 4 karelik sırayı iki ayrı biçimde görüyor, @fig:grw-two-ways içindeki gibi.
+Çöp sayıları 4, 7, 10, 13'tür. Liste üçer üçer artar: her yeni kare için bir üst, bir alt ve bir yan gerekir. Canan ve Eren 4 karelik sırayı iki ayrı biçimde görüyor, @fig:grw-two-ways içindeki gibi.
 
 ::: figure fig:grw-two-ways {fig=s8-grw-two-ways width=1}
 4 karenin 13 çöpünü saymanın iki yolu. (a) Canan bir ilk kare görüyor, sonra öbür 3 karenin her biri için 3 çöp. (b) Eren solda bir çöp görüyor, sonra 4 karenin her biri için 3 çöp.

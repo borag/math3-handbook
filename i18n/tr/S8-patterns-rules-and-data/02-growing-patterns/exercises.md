@@ -19,7 +19,7 @@ Alıştırmalar için resimler. (a) Bir boşluğun çevresinde karolardan kare �
 :::
 
 ::: exercise exr:grw-parts {level=1}
-@fig:grw-dots içindeki Kim'in köşelerinde 3, 5, 7 ve 9 nokta var. Hangi parça aynı kalıyor? Hangi parçalar büyüyor?
+@fig:grw-dots içindeki Kim'in L şekillerinde 3, 5, 7 ve 9 nokta var. Hangi parça aynı kalıyor? Hangi parçalar büyüyor?
 :::
 
 ::: exercise exr:grw-squares-list {level=1}
@@ -63,7 +63,7 @@ $1 + 3 = 4$, $3 + 6 = 9$ ve $6 + 10 = 16$ eşitliklerine bakın. Her seferinde a
 :::
 
 ::: exercise exr:grw-ladder {level=3}
-Kim kibrit çöpünden karelerle 2 satırlı bir merdiven yapıyor. Üst üste 1'er kare için 7 çöp gerekir. Üst üste 2'şer kare için 12 çöp, üst üste 3'er kare için 17 çöp gerekir. Üst üste 10'ar karelik bir merdiven için kaç çöp gerekir? Nasıl gördüğünüzü söyleyin.
+Kim kibrit çöpünden karelerle 2 satırlı bir şekil yapıyor. İki satır üst üstedir ve kare sayıları eşittir. Her satırda 1 kare varsa 7 çöp, 2 kare varsa 12 çöp, 3 kare varsa 17 çöp gerekir. Her satırda 10 kare varsa kaç çöp gerekir? Nasıl gördüğünüzü söyleyin.
 :::
 
 ::: exercise exr:grw-frame-ways {level=3}

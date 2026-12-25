@@ -7,8 +7,8 @@ reviewed_by: ""
 ---
 
 ::: answer chk:grw-steps
-1. 5\. adımda bir orta karo ve 5'er karoluk 4 kol var: 21 karo.
-2. 6\. adımda bir köşe noktası ve 6'şar noktalık 2 kol var: 13 nokta.
+1. 5\. adımda bir orta karo ve beşer karoluk 4 kol var: 21 karo.
+2. 6\. adımda bir köşe noktası ve altışar noktalık 2 kol var: 13 nokta.
 3. Her adım, her kola bir tane olmak üzere 3 nokta ekler: 3, 6, 9, 12. 4. adımda 12 nokta var.
 :::
 
@@ -69,7 +69,7 @@ Bir yol: solda 1 duvar ve her ev için 5 çöp (taban, tavan, sağ duvar ve iki 
 :::
 
 ::: solution exr:grw-ben-double
-Hayır. 20 evlik bir sıra için $1 + 5 \times 20 = 101$ çöp gerekir. Uç uca konan 10'ar evlik iki sıra bir duvarı paylaşır, bu yüzden iki katını almak o duvarı iki kez sayar.
+Hayır. 20 evlik bir sıra için $1 + 5 \times 20 = 101$ çöp gerekir. Uç uca konan onar evlik iki sıra bir duvarı paylaşır, bu yüzden iki katını almak o duvarı iki kez sayar.
 :::
 
 ::: solution exr:grw-odd
@@ -89,7 +89,7 @@ $10 + 15 = 25$ ve $15 + 21 = 36$. 4 satırlı karede, bir çaprazdaki noktaları
 :::
 
 ::: solution exr:grw-ladder
-Bir yol: solda 2 çöp dik durur ve her sütun 3 yatay çöp ve 2 düşey çöp ekler, yani 5 çöp. Üst üste 10'ar karelik merdiven için $2 + 5 \times 10 = 52$ çöp gerekir.
+Bir yol: solda 2 çöp dik durur ve her sütun 3 yatay çöp ve 2 düşey çöp ekler, yani 5 çöp. Her satırda 10 kare olan şekil için $2 + 5 \times 10 = 52$ çöp gerekir.
 :::
 
 ::: solution exr:grw-frame-ways
@@ -97,5 +97,5 @@ Bir yol: solda 2 çöp dik durur ve her sütun 3 yatay çöp ve 2 düşey çöp 
 :::
 
 ::: solution exr:grw-make
-Birçok cevap olabilir. Birinde solda 2 karo aynı kalır ve yanlarındaki 5 sütun büyür, $n$. adımda her sütunda $n$ karo var. 10. adımda $2 + 5 \times 10 = 52$ karo var. Bir başkasında 4'er karoluk 3 satırdan oluşan bir dikdörtgen ortada aynı kalır ve 4 kol büyür: $12 + 4 \times 10 = 52$.
+Birçok cevap olabilir. Birinde solda 2 karo aynı kalır ve yanlarındaki 5 sütun büyür, $n$. adımda her sütunda $n$ karo var. 10. adımda $2 + 5 \times 10 = 52$ karo var. Bir başkasında dörder karoluk 3 satırdan oluşan bir dikdörtgen ortada aynı kalır ve 4 kol büyür: $12 + 4 \times 10 = 52$.
 :::

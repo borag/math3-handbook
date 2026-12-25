@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Mai'nin torbasında 6 pul var ve bunların 3'ü kırmızı. S8'de kırmızı gelme olabilirliğinin “6'da 3” olduğunu söylemiştiniz. Yani kırmızı pullar bütün pulların yarısıdır ve birçok çekilişin yaklaşık yarısında kırmızı gelmelidir. Şimdi bu sayıya bir ad ve bir işaret veriyoruz.
+Mai'nin torbasında 6 pul var ve bunların 3'ü kırmızı. S8'de kırmızı gelme olasılığının “6'da 3” olduğunu söylemiştiniz. Yani kırmızı pullar bütün pulların yarısıdır ve birçok çekilişin yaklaşık yarısında kırmızı gelmelidir. Şimdi bu sayıyı kesin biçimde tanımlıyor ve ona bir işaret veriyoruz.
 
 ## Bir olayın olasılığı
 

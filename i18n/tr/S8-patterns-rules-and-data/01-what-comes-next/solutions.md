@@ -26,7 +26,7 @@ reviewed_by: ""
 
 ::: answer chk:nxt-find-jump
 1. Sıçrama 8'dir. Sonraki sayılar 41 ve 49'dur.
-2. Liste 6'şar 6'şar azalıyor: 40, 34, 28, 22, 16.
+2. Liste altışar altışar azalıyor: 40, 34, 28, 22, 16.
 3. 8'den 32'ye 3 sıçrama var. $32 - 8 = 24$ ve $24 \div 3 = 8$. Böylece liste 8, 16, 24, 32'dir.
 :::
 
@@ -57,7 +57,7 @@ Tekrar eden birim koyu, açık, beyazdır. Gizli karolar 6, 7 ve 8. karolardır:
 :::
 
 ::: solution exr:nxt-gap
-(a) Sıçrama 7'dir, bu yüzden eksik sayı 18'dir. (b) Liste 8'er 8'er azalıyor: eksik sayılar 48 ve 32'dir.
+(a) Sıçrama 7'dir, bu yüzden eksik sayı 18'dir. (b) Liste sekizer sekizer azalıyor: eksik sayılar 48 ve 32'dir.
 :::
 
 ::: solution exr:nxt-shape-30

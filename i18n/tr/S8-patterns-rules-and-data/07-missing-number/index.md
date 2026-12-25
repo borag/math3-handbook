@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim'in Eren için bir bilmecesi var. Bir terazinin bir kefesine içinde küpler olan kapalı bir torba ve yanına 7 tek küp koyuyor. Öbür kefeye 15 küp koyuyor. Terazi, @fig:mbx-opening içindeki gibi dengede. “Torbada kaç küp var?” diye soruyor. Eren $\square + 7 = 15$ yazıyor ve “8 küp var” diyor.
+Kim'in Eren için bir bulmacası var. Bir terazinin bir kefesine içinde küpler olan kapalı bir torba ve yanına 7 tek küp koyuyor. Öbür kefeye 15 küp koyuyor. Terazi, @fig:mbx-opening içindeki gibi dengede. “Torbada kaç küp var?” diye soruyor. Eren $\square + 7 = 15$ yazıyor ve “8 küp var” diyor.
 
 ::: figure fig:mbx-opening {fig=s8-mbx-opening width=1}
 Dengede bir terazi. Sol kefede: içinde gizli sayıda küp olan bir torba ve 7 küp. Sağ kefede: 15 küp. Eren $\square + 7 = 15$ cümlesini yazıyor.
@@ -30,5 +30,5 @@ Bu bölümde şunları öğreneceksiniz:
 Bir şeridin eksik parçasını (@sec:find-a-part) ve çarpım tablolarındaki eksik çarpanı (@sec:divide-with-the-tables) bulabilirsiniz. Bir makineyi geriye doğru çalıştırabilirsiniz (@sec:iro-backwards). Bir harfin bir sayının yerine geçtiğini biliyorsunuz (@sec:ltr-number).
 
 ::: note {for=parents}
-Bu bölüm, bilinmeyen sayı için bir kutu ya da harf kullanılan ilk denklemleri çözer. İki fikir vardır. Eşittir işareti, dengede bir terazi gibi, iki tarafın aynı sayı olduğunu söyler; bu yüzden iki tarafa da aynı işlemi yapabilirsiniz. Ayrıca adımlar ters sırayla geri alınır. Sık görülen hatalar şunlardır: “=” işaretini “cevap şimdi geliyor” diye okumak, adımları yanlış sırayla geri almak ve kontrol etmeyi unutmak. Nasıl yardım edebilirsiniz: arabada ya da yemekte “Sayı tutma” oyununu oynayın ve her zaman “Bunu nasıl kontrol edebilirsin?” diye sorun. Bir mutfak tartısı ve birkaç madenî para da iyi bir terazi olur.
+Bu bölüm, bilinmeyen sayı için bir kutu ya da harf kullanılan ilk denklemleri çözer. İki fikir vardır. Eşittir işareti, dengede bir terazi gibi, iki tarafın aynı sayı olduğunu söyler; bu yüzden iki tarafa da aynı işlemi yapabilirsiniz. Ayrıca adımlar ters sırayla geri alınır. Sık görülen hatalar şunlardır: “=” işaretini “cevap şimdi geliyor” diye okumak, adımları yanlış sırayla geri almak ve kontrol etmeyi unutmak. Nasıl yardım edebilirsiniz: arabada ya da yemekte “Sayı tutma” oyununu oynayın ve her zaman “Bunu nasıl kontrol edebilirsin?” diye sorun. İki kefeli bir terazi ve birkaç madenî para da işe yarar.
 :::

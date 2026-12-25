@@ -15,11 +15,11 @@ Her kuralı $n$ harfiyle, kısa yazımla yazın. (a) Adım numarasını 5 ile ç
 :::
 
 ::: exercise exr:ltr-work-out {level=1}
-$4n + 3$ kuralını $n = 1$, 2, 3, 10 ve 100 için hesaplayın.
+$4n + 3$ ifadesinin değerini $n = 1$, 2, 3, 10 ve 100 için bulun.
 :::
 
 ::: exercise exr:ltr-short {level=1}
-(a) $6 \times n + 2$'yi ve $n + n + n + n + n$'yi kısa yazımla yazın. (b) $n = 7$ için $9n$'yi hesaplayın.
+(a) $6 \times n + 2$'yi ve $n + n + n + n + n$'yi kısa yazımla yazın. (b) $n = 7$ için $9n$ ifadesinin değerini bulun.
 :::
 
 ::: exercise exr:ltr-triangles {level=1}
@@ -55,15 +55,15 @@ Her birindeki hatayı bulun ve doğru sonucu yazın. (a) Eren $2n + 1$'i $n = 10
 :::
 
 ::: exercise exr:ltr-legs {level=2}
-Bir karıncanın 6 bacağı, bir örümceğin 8 bacağı var. Bir kutuda $a$ karınca ve $s$ örümcek var. Kutuda neden $6a + 8s$ bacak olduğunu açıklayın. $a = 3$ ve $s = 2$ için kaç bacak var?
+Bir karıncanın 6 bacağı, bir örümceğin 8 bacağı var. Bir kutuda $k$ karınca ve $s$ örümcek var. Kutuda neden $6k + 8s$ bacak olduğunu açıklayın. $k = 3$ ve $s = 2$ için kaç bacak var?
 :::
 
 ::: exercise exr:ltr-same-rule {level=3}
-Kim @ex:ltr-chairs örneğindeki sandalyeleri, biri masaların üstünde, biri altında olmak üzere $t + 1$'er sandalyelik iki sıra olarak görüyor. Bu yüzden $2 \times (t + 1)$ yazıyor. Onun kuralının ve $2t + 2$'nin $t = 1$, 2 ve 3 için aynı sayıları verdiğini kontrol edin. İkisinin neden her zaman aynı sonucu verdiğini açıklayın.
+Kim @ex:ltr-chairs örneğindeki sandalyeleri, biri masaların bir yanında, öbürü karşı yanında olmak üzere $m + 1$'er sandalyelik iki sıra olarak görüyor. Bu yüzden $2 \times (m + 1)$ yazıyor. Onun kuralının ve $2m + 2$'nin $m = 1$, 2 ve 3 için aynı sayıları verdiğini kontrol edin. İkisinin neden her zaman aynı sonucu verdiğini açıklayın.
 :::
 
 ::: exercise exr:ltr-take-away {level=3}
-1, 4, 7, 10 listesi 3'er 3'er artıyor. 1'den bir sıçrama geri gidince 0'ın altına inersiniz. Listeyi $3n$ ile karşılaştırın ve liste için bir genel kural bulun.
+1, 4, 7, 10 listesi üçer üçer artıyor. 1'den bir sıçrama geri gidince 0'ın altına inersiniz. Listeyi $3n$ ile karşılaştırın ve liste için bir genel kural bulun.
 :::
 
 ::: exercise exr:ltr-make-list {level=3}
@@ -71,12 +71,12 @@ Kuralı $7n + 3$ olan listenin ilk 4 sayısını yazın. Hangi adım 73'ü verir
 :::
 
 ::: exercise exr:ltr-children {level=3}
-Bir okul gezisinde her yetişkine 8 çocuk düşüyor. Yetişkin sayısına $a$, çocuk sayısına $c$ deyin. Eren $a = 8c$ yazıyor. Onun kuralını 2 yetişkinle deneyin. Doğru kuralı yazın.
+Bir okul gezisinde her yetişkine 8 çocuk düşüyor. Yetişkin sayısına $y$, çocuk sayısına $\text{ç}$ deyin. Eren $y = 8\text{ç}$ yazıyor. Onun kuralını 2 yetişkinle deneyin. Doğru kuralı yazın.
 :::
 
 ## Konuşalım
 
 - 100\. adımı bulmak istediğinizde harfli bir kural neden bir adım kuralından daha iyidir?
 - $n = 5$ için $3n$'nin neden 35 değil 15 olduğunu bir arkadaşınıza açıklayın.
-- “$5c$, 5 kedi demektir” sözünde yanlış olan ne? Bunu nasıl daha iyi söylersiniz?
+- “$5k$, 5 kedi demektir” sözünde yanlış olan ne? Bunu nasıl daha iyi söylersiniz?
 - Evde bir örüntü bulun, örneğin masaların çevresindeki sandalyeler ya da hayvanların bacakları, ve onun kuralını bir harfle yazın.

@@ -45,4 +45,4 @@ Paralel $\ell$ ve $m$ doğruları ve ikisini de kesen bir doğru. $A$ noktasınd
 
 ## Bu kitaptan sonra
 
-Sıradaki kitap, S13 Veri ve Olabilirlik'ten sonra gelen S14 Doğrusal Fonksiyonlar'dır. S14, Bölüm 6'daki benzer üçgenlerle bir doğrunun eğiminin her yerde aynı olduğunu ispatlar. İki doğrunun ne zaman paralel ya da dik olduğunu söylemek için Bölüm 1'deki paralel doğruları, Bölüm 4'teki çeyrek dönmeyi ve Bölüm 10'daki uzaklığı kullanır. Daha sonra S15, ikinci dereceden denklemleri çözmek için Bölüm 7 ve 8'deki karekökleri kullanır. S16 Öklid Geometrisi ise bu kitabın geometrisini kısa bir aksiyom listesinden yeniden kurar.
+Sıradaki kitap, S13 Veri ve Olasılık'tan sonra gelen S14 Doğrusal Fonksiyonlar'dır. S14, Bölüm 6'daki benzer üçgenlerle bir doğrunun eğiminin her yerde aynı olduğunu ispatlar. İki doğrunun ne zaman paralel ya da dik olduğunu söylemek için Bölüm 1'deki paralel doğruları, Bölüm 4'teki çeyrek dönmeyi ve Bölüm 10'daki uzaklığı kullanır. Daha sonra S15, ikinci dereceden denklemleri çözmek için Bölüm 7 ve 8'deki karekökleri kullanır. S16 Öklid Geometrisi ise bu kitabın geometrisini kısa bir aksiyom listesinden yeniden kurar.

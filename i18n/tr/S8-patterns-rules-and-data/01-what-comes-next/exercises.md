@@ -79,4 +79,4 @@ Eren 1, 2, 4 yazıyor ve “Sonraki sayı 8” diyor. Kim ise “7” diyor. İk
 - Evde ya da okulda tekrarlayan örüntüleri nerede görüyorsunuz? Her birinin tekrar eden birimi nedir?
 - 40\. boncuğu bulmak için neden çarpma değil de bölme gerekir?
 - Bir takvimde bir kutunun iki çaprazındaki tarihlerin toplamının neden hep aynı olduğunu bir arkadaşınıza açıklayın.
-- Tekrarlayan bir örüntüyle bir kolye ya da renkli kâğıttan bir şerit yapın. Ailenize gösterin ve onlardan 50. boncuğun rengini sorun.
+- Tekrarlayan bir örüntüyle bir kolye ya da renkli kâğıttan bir şerit yapın. Ailenize gösterin ve onlara 50. boncuğun rengini sorun.

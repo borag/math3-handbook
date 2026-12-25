@@ -37,5 +37,5 @@ Her hikâyeye en uygun grafik hangisidir?
 1. 5 futbol takımının bu sezonki gol sayıları.
 2. Kim'in saç uzunluğu, bir yıl boyunca her ay.
 3. Bir okulun parasını kitaplara, yemeğe, ısınmaya ve başka şeylere nasıl harcadığı.
-4. Tanesi 3'ten 1'den 10'a kadar otobüs biletinin fiyatı.
+4. Tanesi 3 lira olan otobüs biletlerinden 1, 2, 3, ..., 10 tane alınca ödenen para.
 :::

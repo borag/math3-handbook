@@ -19,11 +19,11 @@ Alıştırmalar için grafikler. (a) Bir kuralın grafiği. (b) $P$, $Q$ ve $R$ 
 :::
 
 ::: exercise exr:drw-scale {level=1}
-Bir tablonun çıktıları 10, 20, 30, 40 ve 50'dir. Düşey çizgi için hangi adımı seçersiniz? Açıklayın.
+Bir tablonun çıktıları 10, 20, 30, 40 ve 50'dir. Düşey eksende her aralık kaçı göstersin? Açıklayın.
 :::
 
 ::: exercise exr:drw-stair {level=1}
-$5n + 2$ kuralının her basamağı ne kadar yüksektir? Kuralın doğrusu düşey çizgiyi nerede keser?
+$5n + 2$ kuralının her basamağı ne kadar yüksektir? Kuralın doğrusu düşey ekseni nerede keser?
 :::
 
 ::: exercise exr:drw-plot-rule {level=1}
@@ -39,7 +39,7 @@ $2n + 3$ için 0'dan 5'e kadar olan girdilerle bir tablo yapın ve noktalarını
 :::
 
 ::: exercise exr:drw-backwards {level=2}
-@fig:drw-read içindeki taksinin grafiğini kullanın. Hangi yolculuk 17 tutar? Kuralla kontrol edin.
+@fig:drw-read içindeki taksinin grafiğini kullanın. Hangi yolculuk 17 lira tutar? Kuralla kontrol edin.
 :::
 
 ::: exercise exr:drw-cross {level=2}
@@ -47,7 +47,7 @@ $4n$ ve $2n + 6$ kurallarını 0'dan 5'e kadar olan girdiler için aynı ızgara
 :::
 
 ::: exercise exr:drw-join-or-not {level=2}
-Noktaları birleştirir misiniz, birleştirmez misiniz? Her cevabı açıklayın. (a) Bir bitkinin her hafta ölçülen boyu. (b) 1, 2, 3 ve 4 bisikletteki tekerlek sayısı. (c) Her hafta 2 eklediğiniz bir kavanozdaki para.
+Noktaları birleştirir misiniz, birleştirmez misiniz? Her cevabı açıklayın. (a) Bir bitkinin her hafta ölçülen boyu. (b) 1, 2, 3 ve 4 bisikletteki tekerlek sayısı. (c) Her hafta 2 lira eklediğiniz bir kavanozdaki para.
 :::
 
 ::: exercise exr:drw-down {level=2}
@@ -55,11 +55,11 @@ Bir şişede 12 bardak meyve suyu var. Eren her gün 2 bardak içiyor. 0'dan 6'y
 :::
 
 ::: exercise exr:drw-phone {level=2}
-Telefon tarifesi A ayda 10, her film için 1 tutuyor. B tarifesinin aylık ücreti yok, her film için 3 tutuyor. Her iki kuralı 0'dan 8'e kadar film için çizin. Kaç film için B tarifesi daha ucuzdur?
+Telefon tarifesi A ayda 10 lira ve her film için 1 lira. B tarifesinin aylık ücreti yok, her film için 3 lira. Her iki kuralı 0'dan 8'e kadar film için çizin. Kaç film için B tarifesi daha ucuzdur?
 :::
 
 ::: exercise exr:drw-through-two {level=3}
-Bir doğru $(1, 6)$ ve $(3, 12)$ noktalarından geçiyor ve kuralı “$\times d$, sonra $+ c$” biçiminde. Kuralı bulun. Doğru, düşey çizgiyi nerede keser?
+Bir doğru $(1, 6)$ ve $(3, 12)$ noktalarından geçiyor ve kuralı “$\times d$, sonra $+ c$” biçiminde. Kuralı bulun. Doğru, düşey ekseni nerede keser?
 :::
 
 ::: exercise exr:drw-same-start {level=3}

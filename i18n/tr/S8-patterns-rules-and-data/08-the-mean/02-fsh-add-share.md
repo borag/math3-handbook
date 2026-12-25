@@ -1,5 +1,5 @@
 ---
-title: Önce topla, sonra paylaştır
+title: Önce toplayın, sonra paylaştırın
 source: content/S8-patterns-rules-and-data/08-the-mean/02-fsh-add-share.md
 source_hash: "df5e2f7a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -23,7 +23,7 @@ Eren'in beş yazım sınavındaki puanları 8, 6, 9, 7 ve 10'dur. Toplam $8 + 6 
 :::
 
 ::: example ex:fsh-decimal (Doğal sayı olmayan bir ortalama)
-Beş ailenin 1, 2, 2, 0 ve 3 çocuğu var. Toplam 8'dir ve 5 aile var, bu yüzden aritmetik ortalama $8 \div 5 = 1.6$ çocuktur. Hiçbir ailenin 1.6 çocuğu yoktur ama ortalama yine de adil bir paydır: 8 çocuk 5 aile arasında paylaştırılmıştır.
+Beş ailenin 1, 2, 2, 0 ve 3 çocuğu var. Toplam 8'dir ve 5 aile var, bu yüzden aritmetik ortalama $8 \div 5 = 1.6$ çocuktur. Hiçbir ailenin 1.6 çocuğu yoktur ama ortalama yine de eşit bir paydır: 8 çocuk 5 aile arasında paylaştırılmıştır.
 :::
 
 @fig:fsh-goals içindeki resimde Eren'in takımının beş maçta attığı gollere bakın. 2. maçta takım gol atmadı, bu yüzden kulesinde küp yok.

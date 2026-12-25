@@ -1,5 +1,5 @@
 ---
-title: Eşit toplamlı kareler
+title: Sihirli kareler
 source: content/S8-patterns-rules-and-data/11-puzzles-with-rules/01-pzr-squares.md
 source_hash: "f3d206f5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -18,7 +18,7 @@ Bir karenin 8 çizgisi vardır: 3 satır, 3 sütun ve 2 köşegen. Kim, 8 çizgi
 Şimdi ortadan geçen 4 çizgiyi alalım: ortadaki satır, ortadaki sütun ve 2 köşegen. Bunların toplamı $4 \times 15 = 60$ eder. Bu çizgiler her sayıyı bir kez içerir, ama ortadaki $m$ sayısını dört kez içerir, yani 3 kez fazla. Buradan $45 + 3 \times m = 60$ bulunur. Öyleyse $3 \times m = 15$ ve $m = 5$ olur.
 :::
 
-Ortada 5 varken, ortadan geçen her çizginin iki ucunun toplamı $15 - 5 = 10$ olur. Bu yüzden çiftler şunlardır: 1 ile 9, 2 ile 8, 3 ile 7, 4 ile 6. @fig:pzr-square içinde çözülmüş bir kare görülüyor.
+Ortada 5 varken, ortadan geçen her çizginin iki ucunun toplamı $15 - 5 = 10$ olur. Bu yüzden karşılıklı sayılar şunlardır: 1 ile 9, 2 ile 8, 3 ile 7, 4 ile 6. @fig:pzr-square içinde çözülmüş bir kare görülüyor.
 
 ::: figure fig:pzr-square {fig=s8-pzr-square width=0.9}
 (a) Çözülmüş bir kare: 8 çizginin her birinin toplamı 15'tir. (b) Aynı renkteki hücreler, ortadan geçen bir çizginin iki ucudur. Toplamları 10'dur.

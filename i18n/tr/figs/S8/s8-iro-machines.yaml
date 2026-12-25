@@ -1,6 +1,6 @@
 # The labels of figs/S8/s8-iro-machines.py in Turkish.
-'in': 'gir'
-'out': 'çık'
+'in': 'giren'
+'out': 'çıkan'
 '(a)~multiply by 4': '(a)~4 ile çarpın'
 '(b)~add 7': '(b)~7 ekleyin'
 'input': 'girdi'

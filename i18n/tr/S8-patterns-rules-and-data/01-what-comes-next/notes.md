@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=history}
-Biliyor musunuz? Takvimimizin de yıllardan oluşan bir örüntüsü var. Çoğu yıl 365 gündür ama her dördüncü yıl 366 gündür ve bir 29 Şubat içerir. Yani yılların tekrar eden birimi 4 yıldır: üç kısa yıl ve bir uzun yıl. Kuralın iki parçası daha var. 00 ile biten bir yıl, 1900 gibi, kısa bir yıldır. Ama 400'e tam bölünen bir yıl, 2000 gibi, uzun bir yıldır. Bu kuralı 1582'de Papa XIII. Gregorius koydu ve bugün çoğu ülke onu kullanıyor.
+Biliyor musunuz? Takvimimizin de yıllardan oluşan bir örüntüsü var. Çoğu yıl 365 gündür ama her dördüncü yıl 366 gündür ve bir 29 Şubat içerir. Yani yılların tekrar eden birimi 4 yıldır: 365 günlük üç yıl ve 366 günlük bir yıl. 366 günlük yıla artık yıl denir. Kuralın iki parçası daha var. 00 ile biten bir yıl, 1900 gibi, kısa bir yıldır. Ama 400'e tam bölünen bir yıl, 2000 gibi, uzun bir yıldır. Bu kuralı 1582'de Papa XIII. Gregorius koydu ve bugün çoğu ülke onu kullanıyor.
 :::
 
 ## Buradan nereye

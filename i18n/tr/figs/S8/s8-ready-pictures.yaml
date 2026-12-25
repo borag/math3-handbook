@@ -1,8 +1,8 @@
 # The labels of figs/S8/s8-ready-pictures.py in Turkish.
-'dog': 'köpek'
-'cat': 'kedi'
-'fish': 'balık'
-'bird': 'kuş'
+'dog': '$\scriptstyle\text{köpek}$'
+'cat': '$\scriptstyle\text{kedi}$'
+'fish': '$\scriptstyle\text{balık}$'
+'bird': '$\scriptstyle\text{kuş}$'
 '(a)~pets of class 5A': '(a)~5A sınıfının hayvanları'
 'day': 'gün'
 'cm': 'cm'

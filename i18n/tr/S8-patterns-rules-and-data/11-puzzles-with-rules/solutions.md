@@ -32,8 +32,8 @@ reviewed_by: ""
 
 ::: answer chk:pzr-backwards
 1. “16, 17”. Kim, kazandıran 17 sayısını söyler.
-2. 3'er 3'er geriye doğru gidin: 21, 18, 15, 12, 9, 6 ve 3. İlk oyuncu 3'ü söyleyemez, bu yüzden ikinci oyuncu kazanır.
-3. 4'er 4'er geriye doğru gidin: 30, 26, 22, 18, 14, 10, 6 ve 2. İlk oynayın ve “1, 2” deyin.
+2. Üçer üçer geriye doğru gidin: 21, 18, 15, 12, 9, 6 ve 3. İlk oyuncu 3'ü söyleyemez, bu yüzden ikinci oyuncu kazanır.
+3. Dörder dörder geriye doğru gidin: 30, 26, 22, 18, 14, 10, 6 ve 2. İlk oynayın ve “1, 2” deyin.
 :::
 
 ::: solution exr:pzr-fill-a
@@ -93,5 +93,5 @@ Geriye doğru gidin. 3 pul bırakırsanız diğer oyuncu 1 ya da 2 alır, kalan�
 :::
 
 ::: solution exr:pzr-to-21
-İki oyuncu bir turda her zaman 5 sayı söyleyebilir. 5'er 5'er geriye doğru gidin: 21, 16, 11, 6 ve 1. İlk oynayın ve 1'i söyleyin.
+İki oyuncu bir turda her zaman 5 sayı söyleyebilir. Beşer beşer geriye doğru gidin: 21, 16, 11, 6 ve 1. İlk oynayın ve 1'i söyleyin.
 :::

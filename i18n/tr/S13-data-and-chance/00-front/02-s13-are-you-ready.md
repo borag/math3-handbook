@@ -32,7 +32,7 @@ Bu test, bu kitabın önceki kitaplardan kullandığı becerileri kontrol eder. 
 12. Bir daire grafiği, bir sınıftaki 40 öğrencinin okula nasıl geldiğini gösteriyor. Otobüs dilimi için açı $90^\circ$'dir. Kaç öğrenci otobüsle geliyor?
 13. Her veri kümesi için bir sütun grafiği, bir çizgi grafiği ya da bir daire grafiği seçin ve nedenini söyleyin. (a) Bir ayın her günü öğle vaktindeki sıcaklık. (b) Bir ailenin yiyecek, kira ve ulaşım için bütçe payları. (c) Dört sınıftaki öğrenci sayıları.
 
-## Olabilirlik
+## Olasılık
 
-14. Bir çark 8 eşit parçaya ayrılmıştır ve bunların 3'ü kırmızıdır. Kırmızı gelme olabilirliği nedir? Kırmızı olmayan bir renk gelme olabilirliği nedir? Kırmızı gelmesi olası mı, olası değil mi?
+14. Bir çark 8 eşit parçaya ayrılmıştır ve bunların 3'ü kırmızıdır. Kırmızı gelme olasılığı nedir? Kırmızı olmayan bir renk gelme olasılığı nedir? Kırmızı gelmesi çok olası mı, az olası mı?
 15. İki zar atıyorsunuz. 36 yolun kaçında iki zarın toplamı 4'e eşittir?

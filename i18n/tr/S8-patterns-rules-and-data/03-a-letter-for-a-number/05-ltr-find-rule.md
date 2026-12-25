@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bazen elinizde yalnızca bir örüntünün listesi vardır, resim yoktur. Genel kuralı bulabilir misiniz? 7, 10, 13, 16 listesine bakın. Liste 3'er 3'er artıyor, bu yüzden kuralın içinde $3n$ var: liste her adımda 3 artar, tıpkı 3'ün çarpım tablosu gibi.
+Bazen elinizde yalnızca bir örüntünün listesi vardır, resim yoktur. Genel kuralı bulabilir misiniz? 7, 10, 13, 16 listesine bakın. Liste üçer üçer artıyor, bu yüzden kuralın içinde $3n$ var: liste her adımda 3 artar, tıpkı 3'ün çarpım tablosu gibi.
 
 Şimdi listeyi 3'ün çarpım tablosuyla karşılaştırın:
 
@@ -36,7 +36,7 @@ Artılar 5, 9, 13, 17 listesini verir. Sıçrama 4'tür ve 5'ten bir sıçrama g
 :::
 
 ::: example ex:ltr-jump-two (2'lik sıçrama)
-11, 13, 15, 17 listesi 2'şer 2'şer artar. 11'den bir sıçrama geriye gidince 9 bulunur. Kural $2n + 9$'dur. $n = 3$ ile kontrol edin: $6 + 9 = 15$. Doğru.
+11, 13, 15, 17 listesi ikişer ikişer artar. 11'den bir sıçrama geriye gidince 9 bulunur. Kural $2n + 9$'dur. $n = 3$ ile kontrol edin: $6 + 9 = 15$. Doğru.
 :::
 
 ::: pitfall pit:ltr-start (İlk sayı aynı kalan parça değildir)

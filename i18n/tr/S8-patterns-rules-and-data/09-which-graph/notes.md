@@ -12,7 +12,7 @@ Biliyor musunuz? William Playfair ile S3 ve S6'da tanışmıştınız. Orada tic
 
 ## Buradan nereye
 
-Bölüm 10'da bir oyunun kaç farklı biçimde gidebileceğini sayarsınız. Bu sayımlardan bazıları güzel sütun grafikleri olur. S9'da (Oran ve Birimli Oran) bir daire grafiğinin dilimleri bütünün yüzdeleri olur. S13'te (Veri ve Olabilirlik) nokta grafikleri gibi daha çok grafikle tanışırsınız ve verinin ortasını dikkatle seçersiniz. Bu bölümdeki hilelerin daha fazlasını da orada bulursunuz.
+Bölüm 10'da bir oyunun kaç farklı biçimde gidebileceğini sayarsınız. Bu sayımlardan bazıları güzel sütun grafikleri olur. S9'da (Oran ve Birimli Oran) bir daire grafiğinin dilimleri bütünün yüzdeleri olur. S13'te (Veri ve Olasılık) nokta grafikleri gibi daha çok grafikle tanışırsınız ve verinin ortasını dikkatle seçersiniz. Bu bölümdeki hilelerin daha fazlasını da orada bulursunuz.
 
 ## Çocukla birlikte okuyan yetişkin için
 

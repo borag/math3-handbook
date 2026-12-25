@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-S8'de olayları imkânsızdan kesine uzanan bir olabilirlik doğrusu üzerine yerleştirmiştiniz. Leo bir zar atıyor ve beş olay hakkında soru soruyor: A, 7 gelmesi; B, 6 gelmesi; C, çift sayı gelmesi; D, 6'dan küçük bir sayı gelmesi; E, 7'den küçük bir sayı gelmesi. A olayı hiç gerçekleşmez, E olayı ise her zaman gerçekleşir. Öbür üçü bu ikisinin arasında bir yerdedir. Olasılıklar, bu beş olayı sayılarla tek bir doğru üzerine yerleştirir.
+S8'de olayları imkânsızdan kesine uzanan bir olasılık doğrusu üzerine yerleştirmiştiniz. Leo bir zar atıyor ve beş olay hakkında soru soruyor: A, 7 gelmesi; B, 6 gelmesi; C, çift sayı gelmesi; D, 6'dan küçük bir sayı gelmesi; E, 7'den küçük bir sayı gelmesi. A olayı hiç gerçekleşmez, E olayı ise her zaman gerçekleşir. Öbür üçü bu ikisinin arasında bir yerdedir. Olasılıklar, bu beş olayı sayılarla tek bir doğru üzerine yerleştirir.
 
 ## İmkânsız ve kesin olaylar
 

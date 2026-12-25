@@ -23,7 +23,7 @@ Bunlar kitabın başındaki testin cevaplarıdır. Her cevaptan sonra, parantez 
 11. Beş sayının toplamı $5 \times 8 = 40$'tır. Dört sayının toplamı 31'dir, bu yüzden beşinci sayı $40 - 31 = 9$'dur. (S8, Bölüm 8.)
 12. $90^\circ$, $360^\circ$'nin dörtte biridir, bu yüzden 40 öğrencinin dörtte biri, yani 10 öğrenci otobüsle gelir. (S8, Bölüm 9.)
 13. (a) Çizgi grafiği, çünkü sıcaklığın günden güne nasıl değiştiğini gösterir. (b) Daire grafiği, çünkü bir bütünün parçalarını gösterir. (c) Sütun grafiği, çünkü ayrı sayıları karşılaştırır. (S3, Bölüm 10, S6, Bölüm 11 ve S8, Bölüm 9.)
-14. Kırmızı gelme olabilirliği $\tfrac{3}{8}$, kırmızı gelmeme olabilirliği $\tfrac{5}{8}$'tir. Kırmızı gelmesi az olasıdır, çünkü $\tfrac{3}{8}$, $\tfrac{1}{2}$'den küçüktür. (S8, Bölüm 10.)
+14. Kırmızı gelme olasılığı $\tfrac{3}{8}$, kırmızı gelmeme olasılığı $\tfrac{5}{8}$'tir. Kırmızı gelmesi az olasıdır, çünkü $\tfrac{3}{8}$, $\tfrac{1}{2}$'den küçüktür. (S8, Bölüm 10.)
 15. 3 yolla: 1 ve 3, 2 ve 2, 3 ve 1. (S8, Bölüm 10.)
 
 ## Kitap sonu değerlendirmesi

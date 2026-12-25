@@ -16,7 +16,7 @@ Biliyor musunuz? 1955'te RAND Corporation, bir milyon rastgele rakamdan oluşan 
 
 ## Buradan nereye
 
-Bölüm 7, “aynı olabilirlik” sözünü bir olayın olasılığıyla kesinleştirir. Bölüm 8 ise bir olasılığı bir deneyin bağıl sıklığıyla karşılaştırır. İstatistik üzerine sonraki ciltlerde büyük sayılar yasası, daha büyük rastgele örneklemlerin neden daha az değiştiğini açıklar. Standart hata da bir rastgele örneklemin ortalamasının evrenin ortalamasından büyük olasılıkla ne kadar uzak olduğunu ölçer. Bütün ülkelerde yapılan anketler örneklemlerini aşamalı seçer: önce kentler, sonra sokaklar, sonra evler. Bugün bilgisayarlar, basılı tabloların yerine rastgele rakamlar üretir.
+Bölüm 7, “aynı olasılık” sözünün anlamını kesinleştirir. Bölüm 8 ise bir olasılığı bir deneyin bağıl sıklığıyla karşılaştırır. İstatistik üzerine sonraki ciltlerde büyük sayılar yasası, daha büyük rastgele örneklemlerin neden daha az değiştiğini açıklar. Standart hata da bir rastgele örneklemin ortalamasının evrenin ortalamasından büyük olasılıkla ne kadar uzak olduğunu ölçer. Bütün ülkelerde yapılan anketler örneklemlerini aşamalı seçer: önce kentler, sonra sokaklar, sonra evler. Bugün bilgisayarlar, basılı tabloların yerine rastgele rakamlar üretir.
 
 ## Başka kitaplar
 

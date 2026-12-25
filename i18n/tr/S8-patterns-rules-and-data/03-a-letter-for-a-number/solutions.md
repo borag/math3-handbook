@@ -14,7 +14,7 @@ reviewed_by: ""
 
 ::: answer chk:ltr-hundredth
 1. $6 \times 10 + 3 = 63$ ve $6 \times 100 + 3 = 603$.
-2. 7, 9, 11 ve 13. Liste 2'şer 2'şer artıyor.
+2. 7, 9, 11 ve 13. Liste ikişer ikişer artıyor.
 3. Önce toplamış: $4 \times 21 = 84$. Önce çarpın: $4 \times 20 + 1 = 80 + 1 = 81$.
 :::
 
@@ -27,7 +27,7 @@ reviewed_by: ""
 ::: answer chk:ltr-number
 1. $8s$ bacak. $s = 7$ için: 56 bacak.
 2. $6b$, $b$ kutudaki yumurta sayısıdır. $b = 5$ için: 30 yumurta.
-3. Harf bir sayıdır, bir kedi değil. $c$ kedi sayısıysa ve her kedi günde 5 bisküvi yiyorsa, $5c$ kedilerin bir günde yediği bisküvi sayısıdır.
+3. Harf bir sayıdır, bir kedi değil. $k$ kedi sayısıysa ve her kedi günde 5 bisküvi yiyorsa, $5k$ kedilerin bir günde yediği bisküvi sayısıdır.
 :::
 
 ::: answer chk:ltr-find-rule
@@ -81,11 +81,11 @@ $61 - 1 = 60$ ve $60 \div 3 = 20$. Bu, 20 karelik sıradır.
 :::
 
 ::: solution exr:ltr-legs
-$a$ karıncanın $6a$ bacağı, $s$ örümceğin $8s$ bacağı var, yani hepsinde birlikte $6a + 8s$ bacak var. $a = 3$ ve $s = 2$ için: $18 + 16 = 34$ bacak.
+$k$ karıncanın $6k$ bacağı, $s$ örümceğin $8s$ bacağı var, yani hepsinde birlikte $6k + 8s$ bacak var. $k = 3$ ve $s = 2$ için: $18 + 16 = 34$ bacak.
 :::
 
 ::: solution exr:ltr-same-rule
-$t = 1$, 2 ve 3 için iki kural da 4, 6 ve 8 verir. $t + 1$'er sandalyelik iki sıra $t + 1 + t + 1$ sandalye eder: iki tane $t$ ve iki tane 1, yani $2t + 2$.
+$m = 1$, 2 ve 3 için iki kural da 4, 6 ve 8 verir. $m + 1$'er sandalyelik iki sıra $m + 1 + m + 1$ sandalye eder: iki tane $m$ ve iki tane 1, yani $2m + 2$.
 :::
 
 ::: solution exr:ltr-take-away
@@ -97,5 +97,5 @@ $3n$ listesi 3, 6, 9, 12'dir. Listenin her sayısı 2 eksiktir, bu yüzden kural
 :::
 
 ::: solution exr:ltr-children
-2 yetişkin olduğunda 16 çocuk vardır, yani $a = 2$ ve $c = 16$. Eren'in kuralı $8c = 128$ yetişkin verir, 2 değil. Eren harfleri sözcükler gibi okumuş: “her yetişkine 8 çocuk”. Çocuk sayısı yetişkin sayısının 8 katıdır, bu yüzden doğru kural $c = 8a$'dır.
+2 yetişkin olduğunda 16 çocuk vardır, yani $y = 2$ ve $\text{ç} = 16$. Eren'in kuralı $8\text{ç} = 128$ yetişkin verir, 2 değil. Eren harfleri sözcükler gibi okumuş: “her yetişkine 8 çocuk”. Çocuk sayısı yetişkin sayısının 8 katıdır, bu yüzden doğru kural $\text{ç} = 8y$'dir.
 :::

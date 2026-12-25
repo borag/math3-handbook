@@ -1,12 +1,12 @@
 ---
-title: Dengeyi eşit tutun
+title: Dengeyi koruyun
 source: content/S8-patterns-rules-and-data/07-missing-number/02-mbx-balance.md
 source_hash: "890b1c50"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim'in terazisi, eşittir işaretinin ne demek olduğunu gösterir. İki kefede aynı ağırlık varsa terazi dengededir. Bütün küpler aynı ağırlıktadır ve her torbada aynı sayıda gizli küp vardır. (Boş torbalar neredeyse hiçbir şey çekmez.)
+Kim'in terazisi, eşittir işaretinin ne demek olduğunu gösterir. İki kefede aynı ağırlık varsa terazi dengededir. Bütün küpler aynı ağırlıktadır ve her torbada aynı sayıda gizli küp vardır. (Boş torbaların ağırlığı yok denecek kadar azdır.)
 
 Şimdi Kim sol kefeye 3 torba ve 2 tek küp, sağ kefeye 14 küp koyuyor. Terazi, @fig:mbx-balance (a) içindeki gibi dengededir. Bir torbada $\square$ küp varsa $3 \times \square + 2 = 14$ olur. Eren, (b) resmindeki gibi her iki taraftan 2 küp alıyor. Her taraf 2 küp hafifler, bu yüzden terazi dengede kalır ve $3 \times \square = 12$ olur. Sonra her tarafı 3 eşit parçaya ayırıyor. (c) resminde görüldüğü gibi, bir torba 12 küpün üçte birine, yani 4 küpe denk gelir. Demek ki her torbada 4 küp var.
 

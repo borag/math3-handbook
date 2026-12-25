@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:wgr-read-a {level=1}
-@fig:wgr-practice içindeki (a) daire grafiğine bakın. 40 çocuktan kaçının hangi evcil hayvanı var?
+@fig:wgr-practice içindeki (a) daire grafiğine bakın. Her evcil hayvandan kaç çocukta var?
 :::
 
 ::: figure fig:wgr-practice {fig=s8-wgr-practice width=0.8}
@@ -27,7 +27,7 @@ Hangi grafik hangi hikâyeye en iyi uyar? (a) Bir yavru köpeğin her haftaki k�
 :::
 
 ::: exercise exr:wgr-plants {level=2}
-@fig:wgr-practice içindeki (b) sütun grafiğine bakın. (a) C'nin sütunu, A'nın sütununun kaç katı uzunlukta görünüyor? (b) C bitkisi gerçekten A bitkisinin o kadar katı boyda mı? (c) Grafiği adil yapmak için neyi değiştirmelisiniz?
+@fig:wgr-practice içindeki (b) sütun grafiğine bakın. (a) C'nin sütunu, A'nın sütununun kaç katı uzunlukta görünüyor? (b) C bitkisi gerçekten A bitkisinin o kadar katı boyda mı? (c) Grafiğin yanıltmaması için neyi değiştirmelisiniz?
 :::
 
 ::: exercise exr:wgr-draw-a {level=2}
@@ -59,7 +59,7 @@ Beş arkadaş 3, 6, 5, 2 ve 9 kitap okudu. Aritmetik ortalamayı bulun. Aritmeti
 :::
 
 ::: exercise exr:wgr-picture-b {level=3}
-Bir afişte, 1 ton pirinç üreten A kasabası için bir torba pirinç, 3 ton üreten B kasabası için ise 3 kat uzun ve 3 kat geniş bir torba gösteriliyor. B'nin torbası kaç kat büyük görünüyor? Adil bir afişi nasıl çizebilirsiniz?
+Bir afişte, 1 ton pirinç üreten A kasabası için bir torba pirinç, 3 ton üreten B kasabası için ise boyu da genişliği de 3 katı olan bir torba gösteriliyor. B'nin torbası A'nınkinin kaç katı büyüklükte görünüyor? Yanıltmayan bir afişi nasıl çizebilirsiniz?
 :::
 
 ::: exercise exr:wgr-wrong-pie {level=3}
@@ -78,5 +78,5 @@ Bu toplamlardan hangileri için her çocuğa düşen açı, derece cinsinden bir
 
 - Bir daire grafiği için bütün neden gereklidir? İki daire grafiğinin sizi yanılttığı bir örnek verin.
 - Sütun grafiği ne zaman daire grafiğinden daha iyidir? Daire grafiği ne zaman daha iyidir?
-- Bir gazetede ya da bir paketin üzerinde bir grafik bulun. Adil mi? Size neyi düşündürmek istiyor?
+- Bir gazetede ya da bir paketin üzerinde bir grafik bulun. Yanıltıyor mu? Size neyi düşündürmek istiyor?
 - Bir çizgi grafiğinin ölçeği neden ölçümlere yakın bir yerden başlayabilir, ama bir sütun grafiğinin ölçeği neden 0'dan başlamak zorundadır?

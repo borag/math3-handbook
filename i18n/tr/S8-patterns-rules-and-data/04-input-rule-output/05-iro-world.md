@@ -1,18 +1,18 @@
 ---
-title: Dünyadaki kurallar
+title: Günlük hayattaki kurallar
 source: content/S8-patterns-rules-and-data/04-input-rule-output/05-iro-world.md
 source_hash: "ce443437"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Birçok fiyat iki adımlı bir kurala uyar. Canan'ın kasabasında taksiye binmek 3 tutuyor ve her kilometre için 2 ekleniyor. @fig:iro-taxi ücretleri gösteriyor.
+Birçok fiyat iki adımlı bir kurala uyar. Canan'ın kasabasında taksinin açılış ücreti 3 lira, kilometre ücreti 2 lira. @fig:iro-taxi ücretleri gösteriyor.
 
 ::: figure fig:iro-taxi {fig=s8-iro-taxi width=1}
-Taksinin ücretleri: binişte 3, her kilometre için 2. Girdi kilometre sayısıdır, çıktı ise ücrettir.
+Taksinin ücretleri: açılışta 3 lira, her kilometre için 2 lira. Girdi kilometre sayısıdır, çıktı ise ücrettir.
 :::
 
-Kural “$\times 2$, sonra $+ 3$” biçimindedir. Kilometre sayısına $k$ dersek kural $2k + 3$ olur. 4 km'lik bir yolculuk $2 \times 4 + 3 = 11$ tutar. 10 km'lik bir yolculuk 23 tutar.
+Kural “$\times 2$, sonra $+ 3$” biçimindedir. Kilometre sayısına $k$ dersek kural $2k + 3$ olur. 4 km'lik bir yolculuk $2 \times 4 + 3 = 11$ lira tutar. 10 km'lik bir yolculuk 23 lira tutar.
 
 ::: example ex:iro-taxi-back (Ne kadar yol gitti?)
 Kim bir taksi yolculuğu için 19 ödedi. Kuralı tersten çalıştırın: $19 - 3 = 16$ ve $16 \div 2 = 8$. Kim 8 km yol gitti.
@@ -22,8 +22,8 @@ Kim bir taksi yolculuğu için 19 ödedi. Kuralı tersten çalıştırın: $19 -
 Bir tarif “Tavuğu her kilogram için 40 dakika, sonra 20 dakika daha pişirin” diyor. Kural “$\times 40$, sonra $+ 20$” biçimindedir. 2 kg'lık bir tavuk $80 + 20 = 100$ dakikada pişer.
 :::
 
-::: pitfall pit:iro-start (Biniş ücretini unutmak)
-Eren “1 km 2 tutuyor, o hâlde 5 km 10 tutar” diyor. Binişteki 3'ü unuttu. 5 km'lik bir yolculuk $10 + 3 = 13$ tutar.
+::: pitfall pit:iro-start (Açılış ücretini unutmak)
+Eren “1 km 2 lira, o hâlde 5 km 10 lira tutar” diyor. Açılıştaki 3 lirayı unuttu. 5 km'lik bir yolculuk $10 + 3 = 13$ lira tutar.
 :::
 
 ## Oyun: Kuralı tahmin etme
@@ -42,6 +42,6 @@ Kâğıt, kalem ve iki oyuncu ya da iki takım gerekir.
 
 ::: check chk:iro-world
 1. @fig:iro-game içindeki oyunda kural nedir? 10 için çıktı nedir?
-2. Bir spor salonuna üye olmak 10 tutuyor, her gidiş de 5 tutuyor. Kuralı yazın ve 6 gidişin ne tuttuğunu bulun.
+2. Bir spor salonunun üyelik ücreti 10 lira, her gidiş de 5 lira. Kuralı yazın ve 6 gidişin kaç lira tuttuğunu bulun.
 3. Canan'ın taksisinde bir yolculuk 27 tuttu. Yolculuk kaç kilometreydi?
 :::

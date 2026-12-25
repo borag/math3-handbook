@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Yüzlük tablonun her satırında 10 sayı vardır. Bu yüzden bir sayının altındaki sayı 10 fazladır, sağındaki sayı ise 1 fazladır. Canan, 2, 5, 8, 11 diye devam eden listeyi bir yüzlük tabloda boyuyor. Liste 3'er 3'er artıyor. @fig:nxt-square sonucu gösteriyor.
+Yüzlük tablonun her satırında 10 sayı vardır. Bu yüzden bir sayının altındaki sayı 10 fazladır, sağındaki sayı ise 1 fazladır. Canan, 2, 5, 8, 11 diye devam eden listeyi bir yüzlük tabloda boyuyor. Liste üçer üçer artıyor. @fig:nxt-square sonucu gösteriyor.
 
 ::: figure fig:nxt-square {fig=s8-nxt-square width=0.62}
 Bir yüzlük tabloda boyanmış 2, 5, 8, 11 diye devam eden liste. Boyalı hücreler sola doğru aşağı inen eğik çizgiler oluşturuyor.

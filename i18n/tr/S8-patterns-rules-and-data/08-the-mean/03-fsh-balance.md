@@ -20,7 +20,7 @@ Herhangi bir sayı listesinde, sayıların ortalamanın üstünde kaldığı mik
 Kuleleri eşitlediğinizde çizginin üstündeki küpler yer değiştiren küplerdir, çizginin altındaki boş yerler de onların gideceği yerlerdir. Yer değiştiren her küp bir boş yeri doldurur. Sonunda çizginin üstünde küp, altında boş yer kalmaz. Demek ki çizginin üstünde kaç küp varsa, altında o kadar boş yer vardır.
 :::
 
-Ortalamanın bir denge noktası olmasının nedeni budur. @fig:fsh-seesaw içindeki gibi bir cetvelin 3, 4, 6 ve 7 noktalarına birer ağırlık koyun. Cetvel, ortalama olan 5 noktasındaki bir kamanın üzerinde dengede durur. 6 ve 7'deki ağırlıklar 5'in sırasıyla 1 ve 2 sağındadır, 4 ve 3'teki ağırlıklar ise 1 ve 2 solundadır.
+Ortalamanın bir denge noktası olmasının nedeni budur. @fig:fsh-seesaw içindeki gibi bir cetvelin 3, 4, 6 ve 7 noktalarına birer ağırlık koyun. Cetvel, ortalama olan 5 noktasındaki bir kamanın üzerinde dengede durur. 6 ve 7'deki ağırlıklar 5'in sırasıyla 1 ve 2 birim sağındadır, 4 ve 3'teki ağırlıklar ise 1 ve 2 birim solundadır.
 
 ::: figure fig:fsh-seesaw {fig=s8-fsh-seesaw width=1}
 Bir cetvelin 3, 4, 6 ve 7 noktalarında ağırlıklar duruyor. Cetvel, ortalamaları olan 5 noktasındaki bir kamanın üzerinde dengede durur.
@@ -29,7 +29,7 @@ Bir cetvelin 3, 4, 6 ve 7 noktalarında ağırlıklar duruyor. Cetvel, ortalamal
 Bu kural, ortalamanın hiçbir zaman en büyük sayıdan büyük, en küçük sayıdan küçük olmadığını da söyler. Bütün sayılar ortalamanın altında olsaydı, onları dengelemek için üstünde hiçbir şey olmazdı.
 
 ::: example ex:fsh-estimate (Önce ortalamayı tahmin edin)
-48, 52, 47 ve 53 sayılarının hepsi 50'ye yakındır. 50'yi kuralla kontrol edin: 48, 2 altta; 52, 2 üstte; 47, 3 altta; 53, 3 üsttedir. Üstteki ve alttaki miktarların ikisi de 5'tir, bu yüzden ortalama 50'dir. Kontrol edin: $48 + 52 + 47 + 53 = 200$ ve $200 \div 4 = 50$.
+48, 52, 47 ve 53 sayılarının hepsi 50'ye yakındır. 50'yi kuralla kontrol edin: 48, 2 eksik; 52, 2 fazla; 47, 3 eksik; 53, 3 fazladır. Üstteki ve alttaki miktarların ikisi de 5'tir, bu yüzden ortalama 50'dir. Kontrol edin: $48 + 52 + 47 + 53 = 200$ ve $200 \div 4 = 50$.
 :::
 
 ::: pitfall pit:fsh-middle (Ortalama, en küçük ile en büyüğün ortası değildir)

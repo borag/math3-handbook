@@ -9,12 +9,12 @@ reviewed_by: ""
 Eren'in, elmaların hepsini saymadan onları paylaştırmak için bir yolu var. Her çocuk için bir küp kulesi yapar, her elma için bir küp koyar. Sonra bütün kuleler aynı yüksekliğe gelene kadar uzun kulelerden kısa kulelere küp taşır. @fig:fsh-level içinde onun hamleleri görülüyor.
 
 ::: figure fig:fsh-level {fig=s8-fsh-level width=1}
-(a) 7, 3, 6 ve 4 küplük kuleler. Eren, çember içindeki 2 küpü Kim'in kulesinden kendi kulesine, çember içindeki küpü de Mai'nin kulesinden Sam'in kulesine taşır. Kesikli kareler küplerin nereye gideceğini gösterir. (b) Hamlelerden sonra dört kulenin hepsi 5 küp yüksekliğindedir.
+(a) 7, 3, 6 ve 4 küplük kuleler. Eren, kalın çerçeveli 2 küpü Kim'in kulesinden kendi kulesine, kalın çerçeveli küpü de Mai'nin kulesinden Sam'in kulesine taşır. Kesikli kareler küplerin nereye gideceğini gösterir. (b) Hamlelerden sonra dört kulenin hepsi 5 küp yüksekliğindedir.
 :::
 
 Kim'in kulesinde 2 küp fazla, Eren'in kulesinde 2 küp eksik var. Bu yüzden 2 küp Kim'den Eren'e gider. Mai'nin kulesinde 1 küp fazla, Sam'in kulesinde 1 küp eksik var. Bu yüzden 1 küp Mai'den Sam'e gider. Şimdi her kule 5 küp yüksekliğinde.
 
-Kuleler eşitlendikten sonraki yüksekliğe sayıların **aritmetik ortalama**sı denir. 7, 3, 6 ve 4 sayılarının aritmetik ortalaması 5'tir. Aritmetik ortalama adil paydır: toplam eşit olarak paylaştırıldığında her birine düşen miktardır. İnsanlar aritmetik ortalamaya çoğu zaman sadece ortalama der.
+Kuleler eşitlendikten sonraki yüksekliğe sayıların **aritmetik ortalama**sı denir. 7, 3, 6 ve 4 sayılarının aritmetik ortalaması 5'tir. Aritmetik ortalama eşit paydır: toplam eşit olarak paylaştırıldığında her birine düşen miktardır. İnsanlar aritmetik ortalamaya çoğu zaman sadece ortalama der.
 
 ::: example ex:fsh-three (Üç kule)
 2, 9 ve 7 küplük kuleler. 9 küplük kule, 2 küplük kuleye 3 küp verir. 7 küplük kule de ona 1 küp verir. Şimdi kuleler 6, 6 ve 6 küp olur. 2, 9 ve 7 sayılarının aritmetik ortalaması 6'dır.

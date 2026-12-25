@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bilmecede A, B ve C adlı 3 çubuk var. A çubuğunda farklı büyüklükte bazı diskler var ve en büyüğü en altta. Bütün diskleri C çubuğuna taşıyın. İki kural var:
+Bulmacada A, B ve C adlı 3 çubuk var. A çubuğunda farklı büyüklükte bazı diskler var ve en büyüğü en altta. Bütün diskleri C çubuğuna taşıyın. İki kural var:
 
 1. Her seferinde bir diski, bir çubuktan başka bir çubuğa taşıyın.
 2. Büyük bir diski asla küçük bir diskin üstüne koymayın.
@@ -30,11 +30,11 @@ Her yeni disk aynı biçimde çalışır. Önce üstündeki diskleri, sonra yeni
 | Hamle | 1 | 3 | 7 | 15 | 31 | 63 |
 
 ::: proposition prop:pzr-moves (Kulelerin hamleleri)
-Adım kuralı “iki katını alın ve 1 ekleyin”dir. Her hamle sayısına 1 ekleyin: 2, 4, 8, 16, 32 ve 64 elde edersiniz ve bunların her biri kendinden öncekinin iki katıdır. Bu yüzden $n$ disk için hamle sayısı, $n$ tane ikinin çarpımı olan $2 \times 2 \times \dots \times 2$ sayısından 1 eksiktir: $2 \times 2 \times \dots \times 2 - 1$.
+Kural “1'den başlayın, her seferinde iki katını alın ve 1 ekleyin”dir. Her hamle sayısına 1 ekleyin: 2, 4, 8, 16, 32 ve 64 elde edersiniz ve bunların her biri kendinden öncekinin iki katıdır. Bu yüzden $n$ disk için hamle sayısı, $n$ tane ikinin çarpımı olan $2 \times 2 \times \dots \times 2$ sayısından 1 eksiktir: $2 \times 2 \times \dots \times 2 - 1$.
 :::
 
 ::: example ex:pzr-ten (On disk)
-10 diskle 10 tane ikiyi çarpın: $2 \times 2 \times \dots \times 2 = 1024$. Bilmece $1024 - 1 = 1023$ hamle sürer.
+10 diskle 10 tane ikiyi çarpın: $2 \times 2 \times \dots \times 2 = 1024$. Bulmaca $1024 - 1 = 1023$ hamle sürer.
 :::
 
 ::: pitfall pit:pzr-add-two (Hamleler aynı sıçramayla artmaz)

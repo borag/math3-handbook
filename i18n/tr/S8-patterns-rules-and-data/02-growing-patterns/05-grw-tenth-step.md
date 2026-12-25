@@ -21,15 +21,15 @@ Canan artıları için bir tablo yapıyor. 1, 2, 3, 4, 5. adımlarda 5, 9, 13, 1
 Eren'in 10. adım için başka bir fikri var. “5. adımda 16 çöp var. 10. adım, 5. adımın iki katı, yani $2 \times 16 = 32$ çöp var.” Tablo ise 31 diyor. @fig:grw-double fazla çöpün nereden geldiğini gösteriyor.
 
 ::: figure fig:grw-double {fig=s8-grw-double width=1}
-5'er karelik iki sırada $16 + 16 = 32$ çöp var. Onları uç uca koyun: birinci sıranın sağ çöpü aynı zamanda ikinci sıranın sol çöpüdür. Böylece 10 karelik bir sırada 31 çöp var.
+Beşer karelik iki sırada $16 + 16 = 32$ çöp var. Onları uç uca koyun: birinci sıranın sağ çöpü aynı zamanda ikinci sıranın sol çöpüdür. Böylece 10 karelik bir sırada 31 çöp var.
 :::
 
-::: pitfall pit:grw-double (10. adım, 5. adımın iki katı değildir)
-Çoğu büyüyen örüntüde 10. adım, 5. adımın iki katı değildir. 5 karenin iki katını aldığınızda soldaki çöpün de iki katını alırsınız. Ama 10 karelik bir sırada solda yalnızca bir çöp var. İki katını almayın, örüntüyü gördüğünüz yolu kullanın.
+::: pitfall pit:grw-double (Çoğu örüntüde 10. adımdaki sayı, 5. adımdakinin iki katı değildir)
+Çoğu büyüyen örüntüde 10. adımdaki sayı, 5. adımdakinin iki katı değildir. 5 karenin iki katını aldığınızda soldaki çöpün de iki katını alırsınız. Ama 10 karelik bir sırada solda yalnızca bir çöp var. İki katını almayın, örüntüyü gördüğünüz yolu kullanın.
 :::
 
 ::: example ex:grw-double-squares (Kare sayıların iki katı)
-5\. kare sayı 25'tir. 10. kare sayı $10 \times 10 = 100$'dür, $2 \times 25 = 50$ değil. 10 satırlı bir karenin satır sayısı 5 satırlı karenin iki katıdır ve her satır da iki kat uzundur.
+5\. kare sayı 25'tir. 10. kare sayı $10 \times 10 = 100$'dür, $2 \times 25 = 50$ değil. 10 satırlı bir karenin satır sayısı 5 satırlı karenin iki katıdır ve her satırın uzunluğu da iki katıdır.
 :::
 
 ## Oyun: Kurma ve tahmin
@@ -48,6 +48,6 @@ Kare karolar ya da sayma pulları ve iki oyuncu gerekir. Bir oyuncu kurucu, öb�
 
 ::: check chk:grw-tenth-step
 1. @fig:grw-game içindeki oyunda 10. adımda kaç karo var? Siz bunu nasıl görüyorsunuz?
-2. Kim'in köşeleri için bu tablonun boşluklarını doldurun: 1, 2, 3, 10, 30. adımlarda 3, 5, $\square$, $\square$, $\square$ nokta var.
+2. Kim'in L şekilleri için bu tablonun boşluklarını doldurun: 1, 2, 3, 10, 30. adımlarda 3, 5, $\square$, $\square$, $\square$ nokta var.
 3. Eren “Artıların 3. adımında 13 karo var, o hâlde 6. adımda 26 karo var” diyor. Haklı mı? Açıklayın.
 :::

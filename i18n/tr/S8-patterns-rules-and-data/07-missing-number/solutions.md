@@ -31,7 +31,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:mbx-stories
-1. $20 - 5 \times \square = 5$. Çıkartmalar $20 - 5 = 15$ tutar, yani $5 \times \square = 15$ ve bir çıkartma 3 tutar. Kontrol: $20 - 15 = 5$.
+1. $20 - 5 \times \square = 5$. Çıkartmalar $20 - 5 = 15$ lira tutar, yani $5 \times \square = 15$ ve bir çıkartmanın fiyatı 3 liradır. Kontrol: $20 - 15 = 5$.
 2. $29 + 3 = 32$ ve $32 \div 4 = 8$. Eren'in sayısı 8'di.
 3. $4 \times \square + 5 = 41$. Sonra $41 - 5 = 36$ ve $36 \div 4 = 9$. Eren 9 yaşındadır. Kontrol: $4 \times 9 + 5 = 41$.
 :::
@@ -73,7 +73,7 @@ Kontrol: $2 \times 5 + 10 = 20$, 60 değil, yani 2 yanlıştır. Eren önce içt
 :::
 
 ::: solution exr:mbx-trip
-Bir biletin fiyatına $\square$ deyin. O zaman $30 \times \square + 90 = 240$ olur. “$+ 90$” adımını geri alın: 150. “$\times 30$” adımını geri alın: 5. Bir bilet 5 tutar. Kontrol: $30 \times 5 + 90 = 240$.
+Bir biletin fiyatına $\square$ deyin. O zaman $30 \times \square + 90 = 240$ olur. “$+ 90$” adımını geri alın: 150. “$\times 30$” adımını geri alın: 5. Bir biletin fiyatı 5 liradır. Kontrol: $30 \times 5 + 90 = 240$.
 :::
 
 ::: solution exr:mbx-cube
@@ -97,5 +97,5 @@ Hayır. Kutu 3 iken sonuç 9 olur, bu çok küçüktür. Kutu 4 iken sonuç 11 o
 :::
 
 ::: solution exr:mbx-story
-Örneğin: “Kim, aynı fiyattan 4 kitap ve 3 tutan bir çanta alıyor. 31 ödüyor. Bir kitap kaç tutar?” O zaman $31 - 3 = 28$ ve $28 \div 4 = 7$. Bir kitap 7 tutar. Kontrol: $4 \times 7 + 3 = 31$.
+Örneğin: “Kim, aynı fiyattan 4 kitap ve fiyatı 3 lira olan bir çanta alıyor. 31 lira ödüyor. Bir kitabın fiyatı kaç liradır?” O zaman $31 - 3 = 28$ ve $28 \div 4 = 7$. Bir kitabın fiyatı 7 liradır. Kontrol: $4 \times 7 + 3 = 31$.
 :::

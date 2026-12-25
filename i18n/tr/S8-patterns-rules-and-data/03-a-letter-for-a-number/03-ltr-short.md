@@ -32,6 +32,6 @@ Bir toplamın parçalarının sırası toplamı değiştirmez. Bu yüzden $3n + 
 
 ::: check chk:ltr-short
 1. Kısa yazımla yazın: $8 \times n + 1$, $n \times 4$, $n + n + n + n$.
-2. $n = 6$ için $7n$'yi ve $7n + 3$'ü hesaplayın.
+2. $n = 6$ için $7n$ ve $7n + 3$ ifadelerinin değerini bulun.
 3. Kim, $n = 4$ için $2n$'nin 24 olduğunu söylüyor. Haklı mı?
 :::

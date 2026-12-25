@@ -10,13 +10,13 @@ Bu kitap kurallarla ilgilidir. Çevrenizdeki birçok şey gizli bir kurala uyar:
 
 Bu kitabı kendi başınıza okuyabilirsiniz. Her sayfada sorular vardır ve cevaplar kitabın içindedir, bu yüzden kendi çalışmanızı kontrol edebilirsiniz. Kitabı bir arkadaşınızla da okuyun: örüntüleri birlikte kurun, bir resmi birbirinize anlatın ve oyunları oynayın.
 
-Bu kitabı okuyanların bir kısmı yetişkindir. Belki okulda $x$ ve $y$ ile tanıştınız ama onlarla hiç ısınamadınız. Belki sizin için “aritmetik ortalama” hesap makinesindeki bir tuştur. Bu kitap sizin için de yazıldı. Çocuklar için yazılmış metni olduğu gibi okuyun. Her harf, bir resimde görebileceğiniz bir sayının yerine geçer ve her kural saydığınız şeylerden çıkar. Aileler ve öğretmenler için bir not (@sec:s8-for-parents) kitabın planını daha ayrıntılı anlatır.
+Bu kitabı okuyanların bir kısmı yetişkindir. Belki okulda $x$ ve $y$ ile tanıştınız ama onlara bir türlü ısınamadınız. Belki sizin için “aritmetik ortalama” hesap makinesindeki bir tuştur. Bu kitap sizin için de yazıldı. Çocuklar için yazılmış metni olduğu gibi okuyun. Her harf, bir resimde görebileceğiniz bir sayının yerine geçer ve her kural saydığınız şeylerden çıkar. Aileler ve öğretmenler için bir not (@sec:s8-for-parents) kitabın planını daha ayrıntılı anlatır.
 
 ## Neden okumalı
 
 Eren kibrit çöpleriyle yan yana kareler yapıyor. 100 kare için kaç kibrit çöpü gerekir? Onları tek tek sayabilirsiniz ama bu uzun sürer. Bu kitapta cevabı birkaç saniyede veren bir kural bulursunuz.
 
-Kitabı bitirdiğinizde büyüyen bir örüntünün kuralını bir harfle yazabilirsiniz. Kuralı kullanarak 100. adımı bulabilirsiniz. Kuralı bir ızgara üzerinde noktalar olarak da çizebilirsiniz. Ayrıca bir sayı kümesinin aritmetik ortalamasını bulabilir, bir hikâye için en uygun grafiği seçebilir ve bir olayın ne kadar olası olduğunu söyleyebilirsiniz.
+Kitabı bitirdiğinizde büyüyen bir örüntünün kuralını bir harfle yazabilirsiniz. Kuralı kullanarak 100. adımı bulabilirsiniz. Kuralı bir ızgara üzerinde noktalar olarak da çizebilirsiniz. Ayrıca bir veri grubunun aritmetik ortalamasını bulabilir, bir hikâye için en uygun grafiği seçebilir ve bir olayın ne kadar olası olduğunu söyleyebilirsiniz.
 
 ## Bir kural, üç resim
 
@@ -30,7 +30,7 @@ Bir kural, üç resim. (a) Kibrit çöplerinden yapılmış 1, 2 ve 3 karelik s�
 - Tablo her adımın sayılarını bir satıra koyar. Kuralı tabloda görebilir ve onu bir harfle yazabilirsiniz. Bölüm 3 ve 4 tablolar ve harfler hakkındadır.
 - Izgaradaki noktalar aynı sayıları bir kez daha gösterir. Burada noktalar bir doğru üzerinde durur. Bölüm 5 ve 6 noktalar ve ızgaralar hakkındadır.
 
-Bölüm 7, eksik bir sayıyı bulmak için kuralları kullanır. Bölüm 8-10 veri ve olabilirlik hakkındadır. Bölüm 11'de kitaptaki her şeyi kullanan bulmacalar var.
+Bölüm 7, eksik bir sayıyı bulmak için kuralları kullanır. Bölüm 8-10 veri ve olasılık hakkındadır. Bölüm 11'de kitaptaki her şeyi kullanan bulmacalar var.
 
 ## Canan, Eren ve Kim ile tanışın
 
@@ -41,7 +41,7 @@ Canan, Eren ve Kim üç arkadaştır. Onlarla önceki kitaplarda tanışmıştı
 Örüntüleri elinizle kurduğunuzda anlamak daha kolaydır. @fig:s8-front-tools en çok işe yarayan şeyleri gösteriyor.
 
 ::: figure fig:s8-front-tools {fig=s8-front-tools width=1}
-Kitap için gerekenler: kare karolar, sayma pulları, kibrit çöpleri ya da kürdanlar, kareli kâğıt, bir zar, bir madenî para ve bir çark.
+Kitap için gerekenler: kare karolar, sayma pulları, kibrit çöpleri ya da kürdanlar, kareli kâğıt, iki zar, bir madenî para ve bir çark.
 :::
 
 - Kare karolar ya da sayma pulları, yaklaşık 50 tane. Kartondan küçük kareler de olur.

@@ -19,11 +19,11 @@ Sağa ve yukarı doğru 0'dan 6'ya kadar giden bir ızgara çizin. $(3, 1)$, $(0
 :::
 
 ::: exercise exr:pog-which-first {level=1}
-Eren “$(2, 7)$ noktası 2 yukarıda ve 7 sağda” diyor. Onun sözünü düzeltin.
+Eren “$(2, 7)$ noktası 2 birim yukarıda ve 7 birim sağda” diyor. Onun sözünü düzeltin.
 :::
 
 ::: exercise exr:pog-on-line {level=1}
-$(0, 6)$, $(6, 0)$, $(3, 3)$ ve $(0, 0)$ noktalarından hangileri alttaki sayı doğrusu üzerindedir? Hangileri soldaki sayı doğrusu üzerindedir?
+$(0, 6)$, $(6, 0)$, $(3, 3)$ ve $(0, 0)$ noktalarından hangileri yatay eksen üzerindedir? Hangileri düşey eksen üzerindedir?
 :::
 
 ::: exercise exr:pog-rectangle {level=1}
@@ -39,7 +39,7 @@ Bir karenin alt kenarı $(3, 1)$ noktasından $(6, 1)$ noktasına gider. Karenin
 :::
 
 ::: exercise exr:pog-distance {level=2}
-Her çiftteki noktalar birbirinden ne kadar uzaktır? (a) $(2, 7)$ ve $(9, 7)$ (b) $(4, 1)$ ve $(4, 8)$ (c) $(0, 3)$ ve $(5, 3)$
+Verilen iki nokta birbirinden ne kadar uzaktır? (a) $(2, 7)$ ve $(9, 7)$ (b) $(4, 1)$ ve $(4, 8)$ (c) $(0, 3)$ ve $(5, 3)$
 :::
 
 ::: exercise exr:pog-slide-square {level=2}
@@ -79,4 +79,4 @@ Bir karenin üç köşesi $(3, 1)$, $(5, 3)$ ve $(3, 5)$ noktalarındadır. Kena
 - Bir ızgaranın bir noktasını adlandırmak için neden bir sayı değil, iki sayı gerekir?
 - $(2, 5)$ ve $(5, 2)$ noktalarının neden farklı noktalar olduğunu bir arkadaşınıza açıklayın.
 - Izgaraları dünyada nerelerde görüyorsunuz: haritalar, sinemadaki koltuklar, bir satranç tahtası? Bir yeri nasıl adlandırırlar?
-- “Gizli gemiler” oyununu oynayın. Bir isabetten sonra hangi atışlar iyidir? Neden?
+- “Amiral Battı” oyununu oynayın. Bir isabetten sonra hangi atışlar iyidir? Neden?

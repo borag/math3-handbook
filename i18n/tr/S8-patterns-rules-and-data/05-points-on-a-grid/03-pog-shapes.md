@@ -12,7 +12,7 @@ Canan dört nokta işaretliyor: $(1, 1)$, $(5, 1)$, $(5, 3)$ ve $(1, 3)$. Noktal
 (a) Köşeleri $(1, 1)$, $(5, 1)$, $(5, 3)$ ve $(1, 3)$ olan dikdörtgen. Alt kenarının uzunluğu $5 - 1 = 4$, sol kenarının uzunluğu $3 - 1 = 2$'dir. (b) Bir karenin üç köşesi. Dördüncü köşe nerede?
 :::
 
-Alt kenar ne kadar uzun? Uçlarının, $(1, 1)$ ve $(5, 1)$'in, ikinci koordinatları aynı, bu yüzden kenar dümdüz sağa gider. 1 sağda başlar ve 5 sağda biter. Yani $5 - 1 = 4$ kare uzunluğundadır. Sol kenar $(1, 1)$ noktasından $(1, 3)$ noktasına yukarı doğru gider. Yani $3 - 1 = 2$ kare uzunluğundadır.
+Alt kenar ne kadar uzun? Uçlarının, $(1, 1)$ ve $(5, 1)$'in, ikinci koordinatları aynı, bu yüzden kenar dümdüz sağa gider. 1'de başlar ve 5'te biter. Yani $5 - 1 = 4$ kare uzunluğundadır. Sol kenar $(1, 1)$ noktasından $(1, 3)$ noktasına yukarı doğru gider. Yani $3 - 1 = 2$ kare uzunluğundadır.
 
 ::: proposition prop:pog-length (Sağa ve yukarı giden kenarlar)
 İkinci koordinatları aynı olan iki nokta bir yatay çizgi üzerindedir. Aralarındaki uzaklık, büyük birinci koordinattan küçük olanı çıkarınca bulunur. Aynı biçimde, birinci koordinatları aynı olan iki nokta bir düşey çizgi üzerindedir ve aralarındaki uzaklık ikinci koordinatlarının farkıdır.
@@ -27,7 +27,7 @@ Canan'ın dikdörtgeni 4 kare uzunluğunda ve 2 kare yüksekliğindedir. Alanı 
 :::
 
 ::: example ex:pog-fourth (Dördüncü köşe)
-@fig:pog-shapes (b) içinde bir karenin köşeleri $(2, 1)$, $(4, 1)$ ve $(4, 3)$'tür. Alt kenarın uzunluğu $4 - 2 = 2$'dir. Bu yüzden sol kenar $(2, 1)$'den 2 yukarı gider ve dördüncü köşe $(2, 3)$ olur.
+@fig:pog-shapes (b) içinde bir karenin köşeleri $(2, 1)$, $(4, 1)$ ve $(4, 3)$'tür. Alt kenarın uzunluğu $4 - 2 = 2$'dir. Bu yüzden sol kenar $(2, 1)$'den 2 birim yukarı gider ve dördüncü köşe $(2, 3)$ olur.
 :::
 
 ::: pitfall pit:pog-count-points (Noktaları değil, kareleri sayın)
