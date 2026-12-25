@@ -29,7 +29,7 @@ Parça, bütünün $\tfrac{a}{w}$ kesri kadardır. @prop:pct-fraction uyarınca 
 Demek ki yüzdeyi bulmak için $\tfrac{\text{parça}}{\text{bütün}}$ kesrini yazın ve onu 100 ile çarpın.
 
 ::: example ex:pct-what-1 (Bir harcama)
-Mai'nin parası 250 ve Mai bunun 40'ını bir kitaba harcıyor. Parasının yüzde kaçını harcıyor?
+Mai'nin 250 lirası var ve Mai bunun 40 lirasını bir kitaba harcıyor. Parasının yüzde kaçını harcıyor?
 
 $\tfrac{40}{250} \times 100 = 16$. Mai parasının %16'sını harcıyor. Bütünü 100 de yapabilirsiniz: 40'ı ve 250'yi 2.5'e bölün, 16 ve 100 bulursunuz.
 :::
@@ -37,12 +37,12 @@ $\tfrac{40}{250} \times 100 = 16$. Mai parasının %16'sını harcıyor. Bütün
 ::: example ex:pct-what-2 (Doğal sayı olmayan bir yüzde)
 Bir koşucu 9 km'lik bir yarışın 7 km'sini bitiriyor. Yarışın yüzde kaçını koşmuştur?
 
-$\tfrac{7}{9} \times 100 = \tfrac{700}{9} = 77\tfrac{7}{9}$. Bir ondalık basamağa yuvarlarsak yarışın %77.8'ini koşmuştur.
+$\tfrac{7}{9} \times 100 = \tfrac{700}{9} = 77\tfrac{7}{9}$. Onda birler basamağına yuvarlarsak yarışın %77.8'ini koşmuştur.
 :::
 
 ## Birimler ve sözcüklerin sırası
 
-Bölmeden önce parçayı ve bütünü @sec:order-and-units kısmındaki gibi aynı birimle yazın. Sorudaki sözcükler bütünü söyler: “$A$, $B$'nin yüzde kaçıdır?” sorusunda bütün $B$, parça $A$'dır.
+Bölmeden önce parçayı ve bütünü aynı birimle yazın (bkz. @sec:order-and-units). Sorudaki sözcükler bütünü söyler: “$A$, $B$'nin yüzde kaçıdır?” sorusunda bütün $B$, parça $A$'dır.
 
 ::: example ex:pct-what-units (İki birim)
 350 g, 2 kg'ın yüzde kaçıdır?
@@ -76,5 +76,5 @@ Son üç kısım aynı üç nicelikle üç problem çözdü: $a$ parçası, $w$ 
 1. 12, 80'in yüzde kaçıdır?
 2. Bir sınıfta 32 öğrenci var ve bunların 24'ünün evcil hayvanı var. Sınıfın yüzde kaçının evcil hayvanı var?
 3. 45 cm, 1.5 m'nin yüzde kaçıdır?
-4. Bir gömleğin fiyatı geçen yıl 40'tı, şimdi 46. Yeni fiyat, eski fiyatın yüzde kaçıdır?
+4. Bir gömleğin fiyatı geçen yıl 40 liraydı, şimdi 46 lira. Yeni fiyat, eski fiyatın yüzde kaçıdır?
 :::

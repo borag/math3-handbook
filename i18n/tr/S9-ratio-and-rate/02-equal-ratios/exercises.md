@@ -70,7 +70,7 @@ Leo şöyle diyor: “$2 : 5$ ve $5 : 8$ aynı boya karışımıdır, çünkü h
 :::
 
 ::: exercise exr:eqr-build-up {level=2}
-5 defter 12 madenî para tutuyor. Bir oran tablosunda adım adım ilerleme yöntemini kullanarak 15 defterin, 1 defterin ve 18 defterin fiyatını bulun.
+5 defter 12 lira tutuyor. Bir oran tablosunda adım adım ilerleme yöntemini kullanarak 15 defterin, 1 defterin ve 18 defterin fiyatını bulun.
 :::
 
 ::: exercise exr:eqr-add-columns {level=2}
@@ -117,7 +117,7 @@ Bir sütun yanlış. Onu bulun, Mai'nin ne yaptığını söyleyin ve düzeltin.
 :::
 
 ::: exercise exr:eqr-simplest-proof {level=3}
-Mai, $60 : 84$ oranını 4'e bölüyor ve $15 : 21$ buluyor. $15 : 21$ oranının neden en sade biçimde olmadığını açıklayın. Sonra @prop:eqr-gcf önermesi için verilen ispatı kullanarak en büyük ortak bölene bölmenin neden her zaman tek adımda en sade biçimi verdiğini açıklayın.
+Mai, $60 : 84$ oranını 4'e bölüyor ve $15 : 21$ buluyor. $15 : 21$ oranının neden en sade biçimde olmadığını açıklayın. Sonra @prop:eqr-gcf için verilen ispatı kullanarak en büyük ortak bölene bölmenin neden her zaman tek adımda en sade biçimi verdiğini açıklayın.
 :::
 
 ::: exercise exr:eqr-same-value-proof {level=3}

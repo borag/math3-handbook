@@ -1,3 +1,4 @@
 # The labels of figs/S9/s9-spd-convert.py in Turkish.
 'metres': 'metre'
 'seconds': 'saniye'
+'$36{,}000$': '$36\,000$'

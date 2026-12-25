@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Mai'nin odası 4 m'ye 3 m ve odanın $1 : 50$ ölçekli planı 8 cm'ye 6 cm. Odanın alanı planın alanının 50 katı mıdır? Planın alanı $8 \times 6 = 48$ cm²'dir. Odanın alanı $400 \times 300 = 120\,000$ cm²'dir. $120\,000 \div 48 = 2500$ eder. Demek ki alan 50 kat değil, $2500 = 50 \times 50$ kat daha büyüktür.
+Mai'nin odası 4 m'ye 3 m ve odanın $1 : 50$ ölçekli planı 8 cm'ye 6 cm. Odanın alanı planın alanının 50 katı mıdır? Planın alanı $8 \times 6 = 48$ cm²'dir. Odanın alanı $400 \times 300 = 120\,000$ cm²'dir. $120\,000 \div 48 = 2500$ eder. Demek ki odanın alanı, planın alanının 50 katı değil, $2500 = 50 \times 50$ katıdır.
 
 ## Alan
 
@@ -29,7 +29,7 @@ Aynısı her şekil için doğrudur, çünkü bir şekil küçük karelerle dold
 ::: example ex:scl-carpet (Planda bir halı)
 $1 : 50$ ölçekli bir planda bir halı 12 cm² yer kaplıyor. Gerçek halının alanı kaçtır?
 
-Plandan odaya ölçek çarpanı 50'dir. Bu yüzden alan $50 \times 50 = 2500$ kat daha büyüktür: $2500 \times 12 = 30\,000$ cm². 1 m² $100 \times 100 = 10\,000$ cm² olduğundan halı 3 m² yer kaplar.
+Plandan odaya ölçek çarpanı 50'dir. Bu yüzden gerçek alan, plandaki alanın $50 \times 50 = 2500$ katıdır: $2500 \times 12 = 30\,000$ cm². 1 m² $100 \times 100 = 10\,000$ cm² olduğundan halı 3 m² yer kaplar.
 :::
 
 ## Hacim
@@ -37,7 +37,7 @@ Plandan odaya ölçek çarpanı 50'dir. Bu yüzden alan $50 \times 50 = 2500$ ka
 Bir kutunun maketi de bir kutudur. @fig:scl-volume, kenarı 1 olan bir küpü ve kenarı 2 olan bir küpü gösteriyor.
 
 ::: figure fig:scl-volume {fig=s9-scl-volume width=1}
-Kenarı 1 olan bir küp ve onun 2 ölçek çarpanıyla büyütülmüş kopyası. Büyük küpte küçük küpün $2 \times 2 \times 2 = 8$ kopyası vardır: 4'er tane olan 2 katman.
+Kenarı 1 olan bir küp ve onun 2 ölçek çarpanıyla büyütülmüş kopyası. Büyük küpte küçük küpün $2 \times 2 \times 2 = 8$ kopyası vardır: dörder tane olan 2 katman.
 :::
 
 ::: proposition prop:scl-volume (Ölçekte hacim)
@@ -51,17 +51,17 @@ Kutunun uzunluğu $a$, genişliği $b$, yüksekliği $c$ olsun. Hacmi $a \times 
 ::: example ex:scl-model-tank (Bir su deposunun maketi)
 Bir su deposunun maketi $1 : 10$ ölçekle yapılıyor. Maket 2 L alıyor. Gerçek depo ne kadar alır?
 
-Maketten depoya ölçek çarpanı 10'dur. Bu yüzden hacim $10 \times 10 \times 10 = 1000$ kat daha büyüktür: $1000 \times 2 = 2000$ L.
+Maketten depoya ölçek çarpanı 10'dur. Bu yüzden gerçek hacim, maketin hacminin $10 \times 10 \times 10 = 1000$ katıdır: $1000 \times 2 = 2000$ L.
 :::
 
-Demek ki uzunluklar, alanlar ve hacimler üç farklı çarpanla değişir: $k$, $k \times k$ ve $k \times k \times k$. $1 : 100$ ölçekli bir maket geminin uzunlukları 100 kat, güvertesi $10\,000$ kat küçüktür ve gövdesi $1\,000\,000$ kat daha az alır.
+Demek ki uzunluklar, alanlar ve hacimler üç farklı çarpanla değişir: $k$, $k \times k$ ve $k \times k \times k$. $1 : 100$ ölçekli bir maket gemide uzunluklar gerçek gemidekinin 100'de 1'i, güvertenin alanı $10\,000$'de 1'i, gövdenin aldığı miktar ise $1\,000\,000$'da 1'idir.
 
 ::: pitfall pit:scl-area-factor (Alan, ölçek çarpanıyla çarpılmaz)
-10 cm'ye 15 cm'lik bir fotoğraf 2 ölçek çarpanıyla büyütülüyor. Leo yeni fotoğrafın iki kat kâğıt istediğini söylüyor. Ama iki kenar da iki katına çıkar, yani fotoğraf 20 cm'ye 30 cm olur ve alanı $600$ cm²'dir, bu da $150$ cm²'nin 4 katıdır.
+10 cm'ye 15 cm'lik bir fotoğraf 2 ölçek çarpanıyla büyütülüyor. Leo yeni fotoğrafın iki katı kâğıt istediğini söylüyor. Ama iki kenar da iki katına çıkar, yani fotoğraf 20 cm'ye 30 cm olur ve alanı $600$ cm²'dir, bu da $150$ cm²'nin 4 katıdır.
 :::
 
 ::: check chk:scl-area
-1. Kenarı 3 cm olan bir kare 4 ölçek çarpanıyla büyütülüyor. Kopyanın alanını ve kaç kat daha büyük olduğunu bulun.
+1. Kenarı 3 cm olan bir kare 4 ölçek çarpanıyla büyütülüyor. Kopyanın alanını ve bunun ilk karenin alanının kaç katı olduğunu bulun.
 2. Bir oda, $1 : 100$ ölçekli bir planda 24 cm² yer kaplıyor. Gerçek alan metrekare cinsinden kaçtır?
 3. Kenarı 5 cm olan bir küp $\tfrac{1}{5}$ ölçek çarpanıyla küçültülüyor. Kopyanın hacmi kaçtır ve ilk küpü kaç kopya doldurur?
 :::

@@ -14,7 +14,7 @@ Kitap çarpımsal akıl yürütmeyi kurar. İki nicelik aynı çarpanla birlikte
 
 Kitap üç aracı tekrar tekrar kullanır: oran tablosu, çift sayı doğrusu ve grafik. Önceki kitaplardaki şerit modeli, oranda paylaştırma ve yüzde için geri döner. Sonunda öğrenci $y = kx$ kuralını yazar ve $k$ sabitini kullanır. Bu, cebire ilk adımdır. Denklemlerin kendisi S11 İfadeler ve Denklemler cildini bekler.
 
-## Üç sık güçlük
+## Sık karşılaşılan üç güçlük
 
 ### İkisine de aynı sayıyı eklemek
 

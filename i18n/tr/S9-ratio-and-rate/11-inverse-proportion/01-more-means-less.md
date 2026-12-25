@@ -1,5 +1,5 @@
 ---
-title: Daha çok demek daha az demek
+title: Biri artınca öbürü azalır
 source: content/S9-ratio-and-rate/11-inverse-proportion/01-more-means-less.md
 source_hash: "75af57d4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -39,7 +39,7 @@ Eşit paylaşmak, miktarı her kişiye bir tane olmak üzere $n$ eşit paya böl
 
 Birçok hikâye “biri artınca öteki azalır” biçimindedir. Ama bunların bazıları kurabiyelere benzemez. İşte aynı görünen ama farklı olan bir hikâye.
 
-::: example ex:ivp-tank (Örnek olmayan bir durum: su deposu)
+::: example ex:ivp-tank (Ters orantılı olmayan bir durum: su deposu)
 Bir depoda 60 litre su var. Alttaki bir musluk her dakika 10 litre su akıtıyor. 1 dakika sonra 50 litre, 2 dakika sonra 40 litre kalır ve 6 dakika sonra depo boşalır. @fig:ivp-tank kalan suyu gösteriyor.
 
 Süre arttıkça kalan su azalır. Ama iki niceliği çarpın: 1 dakika sonra $1 \times 50 = 50$, 2 dakika sonra $2 \times 40 = 80$, 3 dakika sonra $3 \times 30 = 90$. Çarpım değişiyor. Su dakikalar arasında paylaşılmıyor. Her dakika aynı miktarı, yani 10 litreyi götürür. Bu yüzden kalan su bölmeyle değil, çıkarmayla azalır.

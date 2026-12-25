@@ -26,7 +26,7 @@ Bu yüzden oranın yanına her zaman adları yazın. “Oran $1 : 4$” demeyin,
 
 ## İki nicelik için tek birim
 
-Mai'nin 50 cm'lik bir çubuğu ve 2 m'lik bir ipi var. Çubuğun uzunluğunun ipin uzunluğuna oranını istiyor. $50 : 2$ yazarsa oran, çubuğun ipten 25 kat uzun olduğunu söyler. Bu yanlıştır: çubuk daha kısadır. @fig:rat-units nedenini gösteriyor. İki uzunluk farklı birimlerdedir.
+Mai'nin 50 cm'lik bir çubuğu ve 2 m'lik bir ipi var. Çubuğun uzunluğunun ipin uzunluğuna oranını istiyor. $50 : 2$ yazarsa oran, çubuğun ipin 25 katı uzunlukta olduğunu söyler. Bu yanlıştır: çubuk daha kısadır. @fig:rat-units nedenini gösteriyor. İki uzunluk farklı birimlerdedir.
 
 ::: figure fig:rat-units {fig=s9-rat-units width=1}
 50 cm'lik bir çubuk ve 2 m'lik bir ip, santimetre cinsinden bir cetvelin üzerinde aynı ölçekle çizilmiş. İp 200 cm'dir ve boyunca dört çubuk sığar. Yani uzunlukların oranı $50 : 200$'dür, $50 : 2$ değil.

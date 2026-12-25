@@ -61,13 +61,13 @@ Ortak terim. (a) A sürahisi $6 : 9$ olarak. (b) B sürahisi $6 : 10$ olarak. Ş
 Şurup aynıysa, suyu az olan sürahi daha koyudur. A sürahisinde 9 bardak, B sürahisinde 10 bardak su vardır. Yani A sürahisi daha koyudur ve bu, değerlerle uyuşur. İkinci terimleri de aynı yapabilirsiniz: $2 : 3 = 10 : 15$ ve $3 : 5 = 9 : 15$. Su aynıyken A sürahisinde şurup daha çoktur.
 
 ::: example ex:eqr-compare-common (İki sınıf)
-X sınıfında her 15 erkeğe karşılık 12 kız var. Y sınıfında her 10 erkeğe karşılık 8 kız var. Sınıfların kız erkek karışımı aynı mı?
+X sınıfında her 15 erkeğe karşılık 12 kız var. Y sınıfında her 10 erkeğe karşılık 8 kız var. İki sınıfta kızların erkeklere oranı aynı mı?
 
 Adım 1. Bir ortak terim seçin. İlk terimler 12 ve 8'dir, 24 de bir ortak kattır.
 
 Adım 2. İki oranı da ölçekleyin. $12 : 15 = 24 : 30$ ve $8 : 10 = 24 : 30$.
 
-Adım 3. Karşılaştırın. Oranlar aynıdır, bu yüzden sınıfların karışımı aynıdır. En sade biçimde ikisi de $4 : 5$'tir.
+Adım 3. Karşılaştırın. Oranlar aynıdır, yani iki sınıfta kızların erkeklere oranı aynıdır. En sade biçimde ikisi de $4 : 5$'tir.
 :::
 
 ::: pitfall pit:eqr-one-term (Tek bir terimi karşılaştırmayın)

@@ -37,7 +37,7 @@ Haritadaki 1 cm yerde $25\,000$ cm'dir. $25\,000$ cm, 250 m'dir. Yani haritadaki
 Çizimin her uzunluğu, gerçek uzunlukla aynı $1 : n$ oranındadır. Bu yüzden gerçek uzunluklar, çizimdeki uzunluklarla orantılıdır ve orantı sabiti $n$'dir. @fig:scl-lines Mai'nin planını bir çift sayı doğrusu üzerinde gösteriyor.
 
 ::: figure fig:scl-lines {fig=s9-scl-lines width=1}
-$1 : 50$ ölçeği bir çift sayı doğrusu üzerinde. Üstteki doğru plandaki uzunluğu santimetre cinsinden, alttaki doğru gerçek uzunluğu santimetre cinsinden gösterir. 1 cm'nin üstünde 50 cm, 4 cm'nin üstünde 200 cm, 8 cm'nin üstünde 400 cm vardır.
+$1 : 50$ ölçeği bir çift sayı doğrusu üzerinde. Üstteki doğru plandaki uzunluğu santimetre cinsinden, alttaki doğru gerçek uzunluğu santimetre cinsinden gösterir. 1 cm'nin altında 50 cm, 4 cm'nin altında 200 cm, 8 cm'nin altında 400 cm vardır.
 :::
 
 ::: proposition prop:scl-lengths (Ölçekte uzunluklar)
@@ -63,7 +63,7 @@ Bir duvar 6 m uzunluğunda. Bir planda 12 cm uzunluğunda. Planın ölçeği ned
 :::
 
 ::: pitfall pit:scl-mixed-units (Ölçekte aynı birimler)
-6 m'lik bir duvar planda 12 cm. Leo ölçeği $12 : 6$ diye yazıyor, bu da $2 : 1$ eder. Bu, planın duvarın iki katı büyük olduğunu söyler. Bir uzunluk için santimetre, öbürü için metre kullandı. Önce ikisini de santimetreye çevirin: $12 : 600$, yani $1 : 50$.
+6 m'lik bir duvar planda 12 cm. Leo ölçeği $12 : 6$ diye yazıyor, bu da $2 : 1$ eder. Bu, planın duvarın iki katı büyüklükte olduğunu söyler. Bir uzunluk için santimetre, öbürü için metre kullandı. Önce ikisini de santimetreye çevirin: $12 : 600$, yani $1 : 50$.
 :::
 
 ::: check chk:scl-scale

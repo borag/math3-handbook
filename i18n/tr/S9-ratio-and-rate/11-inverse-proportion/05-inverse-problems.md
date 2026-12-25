@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir okul kampında 6 kişiye 10 gün yetecek yiyecek var. 2 gün sonra gruba 2 kişi daha katılıyor. Yiyecek kaç gün daha yeter? Bu problemde ortada bir değişiklik var, bu yüzden $y = c \div x$ formülü tek başına yetmez. Ama tek bir fikir bu problemi ve bu kısımdaki bütün öbür problemleri çözer: önce toplamı bulun.
+Bir okul kampında 6 kişiye 10 gün yetecek yiyecek var. 2 gün sonra gruba 2 kişi daha katılıyor. Yiyecek kaç gün daha yeter? Bu problemde ortada bir değişiklik var, bu yüzden $y = c \div x$ formülü tek başına yetmez. Ama tek bir fikir bu problemi ve bu kısımdaki bütün öbür problemleri çözer: önce sabit çarpımı bulun.
 
-## Önce toplamı bulun
+## Önce sabit çarpımı bulun
 
-Bir ters orantının sabit çarpımı, hikâyenin toplamıdır. Toplamı bildiğinizde her soru bir bölmeye dönüşür.
+Ters orantıda sabit çarpım, hikâyedeki işin, yolun ya da yiyeceğin tamamıdır. Sabit çarpımı bildiğinizde her soru bir bölmeye dönüşür.
 
-::: proposition prop:ivp-total-first (Önce toplamı bulun)
+::: proposition prop:ivp-total-first (Önce sabit çarpımı bulun)
 $x$ ve $y$ ters orantılı olsun ve bir $(x_1, y_1)$ ikilisi bilinsin. O hâlde birinci niceliğin her $x_2$ değeri için ikinci niceliğin karşılık gelen değeri $y_2 = (x_1 \times y_1) \div x_2$ olur.
 :::
 
@@ -20,7 +20,7 @@ $x$ ve $y$ ters orantılı olsun ve bir $(x_1, y_1)$ ikilisi bilinsin. O hâlde 
 Nicelikler ters orantılıdır, bu yüzden çarpım her ikili için aynıdır: $x_2 \times y_2 = x_1 \times y_1$. İki tarafı 0'dan büyük olan $x_2$'ye bölün. Bu, $y_2 = (x_1 \times y_1) \div x_2$ sonucunu verir.
 :::
 
-Yöntemin üç adımı vardır. Önce cevabın daha büyük mü, daha küçük mü olması gerektiğini sorun. Sonra $x_1 \times y_1$ toplamını bulun ve birimini adlandırın. Son olarak toplamı yeni değere bölün. “işçi-gün” ya da “kişi-gün” gibi bir birim, toplamın ne anlama geldiğini görmenize yardım eder.
+Yöntemin üç adımı vardır. Önce cevabın daha büyük mü, daha küçük mü olması gerektiğini sorun. Sonra $x_1 \times y_1$ çarpımını bulun ve birimini yazın. Son olarak bu çarpımı yeni değere bölün. “işçi-gün” ya da “kişi-gün” gibi bir birim, çarpımın ne anlama geldiğini görmenize yardım eder.
 
 ## İşçiler ve günler
 
@@ -29,7 +29,7 @@ Altı duvarcı bir duvarı 8 günde örüyor. 4 duvarcı kaç günde örer? Büt
 
 Adım 1. Daha az duvarcı daha çok zaman alır, bu yüzden cevap 8 günden büyüktür.
 
-Adım 2. Toplam $6 \times 8 = 48$ duvarcı-gündür. Duvardaki iş budur.
+Adım 2. Toplam iş $6 \times 8 = 48$ duvarcı-gündür. Duvardaki iş budur.
 
 Adım 3. Dört duvarcı bunu paylaşır: $48 \div 4 = 12$ gün.
 
@@ -43,7 +43,7 @@ Bir tren bir şehirden ötekine 90 km/sa hızla 4 saatte gidiyor. Hatta çalış
 
 Adım 1. Daha yavaş bir tren daha çok zaman alır, bu yüzden cevap 4 saatten büyüktür.
 
-Adım 2. Toplam yoldur: $90 \times 4 = 360$ km.
+Adım 2. Sabit çarpım, yolun tamamıdır: $90 \times 4 = 360$ km.
 
 Adım 3. 60 km/sa hızla: $360 \div 60 = 6$ saat.
 
@@ -76,7 +76,7 @@ Burada yanlış yol, $60 \div 8 = 7.5$ gün diye hesaplamaktır. Bu hesap, ötek
 
 ## Karoların boyutu ve sayısı
 
-Bir zeminin karoları başka türden bir toplam verir: bir alan. Bir boydaki karolar zemini kaplar; daha büyük karolar zemini daha az parçayla kaplar. @fig:ivp-tiles, üç boy karoyla tek bir zemini gösteriyor.
+Bir zeminin karoları başka türden bir sabit çarpım verir: bir alan. Bir boydaki karolar zemini kaplar; daha büyük karolar zemini daha az parçayla kaplar. @fig:ivp-tiles, üç boy karoyla tek bir zemini gösteriyor.
 
 ::: figure fig:ivp-tiles {fig=s9-ivp-tiles width=1}
 Kare karolarla döşenmiş 120 cm'ye 180 cm'lik bir zemin. (a) Kenarı 20 cm olan karolar: 6'ya 9, yani 54 karo. (b) Kenarı 30 cm olan karolar: 4'e 6, yani 24 karo. (c) Kenarı 60 cm olan karolar: 2'ye 3, yani 6 karo.
@@ -105,8 +105,8 @@ Bu kısımdaki her problem bir varsayıma dayanır. Varsayımı cevapla birlikte
 
 Bir varsayım yanlışsa cevap yalnızca bir tahmindir. 1000 duvarcı bir duvarı birkaç dakikada öremez, çünkü hepsi duvarın yanına sığmaz.
 
-::: pitfall pit:ivp-wrong-total (Yanlış toplam)
-Rosa şunu okuyor: “3 musluk bir depoyu 20 dakikada dolduruyor. 5 musluk kaç dakikada doldurur?” $3 + 20 = 23$ ve $23 \div 5 = 4.6$ dakika diye hesaplıyor. Bir ters orantının toplamı bir çarpımdır, bir toplam değil. Toplam $3 \times 20 = 60$ musluk-dakikadır ve 5 musluk $60 \div 5 = 12$ dakikada doldurur.
+::: pitfall pit:ivp-wrong-total (Çarpmak yerine toplamak)
+Rosa şunu okuyor: “3 musluk bir depoyu 20 dakikada dolduruyor. 5 musluk kaç dakikada doldurur?” $3 + 20 = 23$ ve $23 \div 5 = 4.6$ dakika diye hesaplıyor. Ters orantıda sabit kalan, iki sayının çarpımıdır, toplamı değil. Bütün iş $3 \times 20 = 60$ musluk-dakikadır ve 5 musluk $60 \div 5 = 12$ dakikada doldurur.
 :::
 
 ::: check chk:ivp-problems

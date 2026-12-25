@@ -24,7 +24,7 @@ Yüzde şeridi bir çift sayı doğrusudur, bu yüzden @sec:two-scales kısmınd
 
 ## Adım adım
 
-%10, %5 ve %1'lik adımlarla her doğal sayı yüzdeye ulaşılır. %10, bütünün 10'a bölünmesidir; %5, %10'un yarısıdır ve %1, bütünün 100'e bölünmesidir. @fig:pct-steps içindeki resim 60'ın %35'ini bu yolla buluyor.
+%10, %5 ve %1'lik adımlarla %1, %2, %3 gibi bütün yüzdeler bulunabilir. %10, bütünün 10'a bölünmesidir; %5, %10'un yarısıdır ve %1, bütünün 100'e bölünmesidir. @fig:pct-steps içindeki resim 60'ın %35'ini bu yolla buluyor.
 
 ::: figure fig:pct-steps {fig=s9-pct-steps width=1}
 Adım adım 60'ın %35'i. 60'ın %10'u 6'dır, bu yüzden %30'u 18'dir. %5, %10'un yarısıdır, yani 3'tür. Böylece %35, $18 + 3 = 21$ eder.
@@ -33,9 +33,9 @@ Adım adım 60'ın %35'i. 60'ın %10'u 6'dır, bu yüzden %30'u 18'dir. %5, %10'
 Adımlar @prop:dnl-add önermesini kullanır: uç uca konan %30'luk bir adım ile %5'lik bir adım 18 ile 3'ün üstündedir, bu yüzden %35, $18 + 3 = 21$'in üstündedir. Adımlar büyüklük için bir kontrol de verir: %35, üçte birden biraz fazladır ve 21 de 60'ın üçte birinden biraz fazladır.
 
 ::: example ex:pct-steps-tip (Bir fiyatın bir parçası)
-Bir montun fiyatı 80. Bir dükkân fiyatın %15'ini hediye kartı olarak geri veriyor. Hediye kartının değeri ne kadar?
+Bir montun fiyatı 80 lira. Bir dükkân fiyatın %15'ini hediye kartı olarak geri veriyor. Hediye kartının değeri ne kadar?
 
-80'in %10'u 8'dir. %5, bunun yarısıdır, yani 4'tür. Böylece %15, $8 + 4 = 12$ eder. Hediye kartının değeri 12'dir.
+80 liranın %10'u 8 liradır. %5, bunun yarısıdır, yani 4 liradır. Böylece %15, $8 + 4 = 12$ lira eder. Hediye kartının değeri 12 liradır.
 :::
 
 ::: example ex:pct-steps-one (%1'lik adımlar)

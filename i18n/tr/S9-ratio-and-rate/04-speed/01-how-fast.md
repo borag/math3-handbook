@@ -27,12 +27,12 @@ Bir şey, yolculuğun her parçasında süre ile yol aynı oranda kalıyorsa **s
 Demek ki hız, Bölüm 3'teki gibi bir [[unit-rate|birim orandır]]: bir zaman birimi için yolun zamana [[rate|birimli oranıdır]]. Hızı, yol birimi, bir eğik çizgi ve zaman birimiyle yazarız. Araba her saatte 60 km gidiyor, bu yüzden hızı 60 km/sa olur ve “saatte 60 kilometre” diye okunur. “Saatte” sözü “her saatte” ya da “her saat için” demektir. Mai her dakikada 200 m koşuyor, bu yüzden hızı 200 m/dk'dır ve “dakikada 200 metre” diye okunur.
 
 ::: example ex:spd-speeds (Sabit hızlar)
-- @fig:spd-opening içinde Mai her 3 dakikada 0.24 km yürüyor. 15 dakikada 5 böyle adım atar ve 1.2 km yol alır. Bir dakikada $1.2 \div 15 = 0.08$ km, yani 80 m gider. Hızı 80 m/dk'dır.
+- @fig:spd-opening içinde Mai her 3 dakikada 0.24 km yürüyor. 15 dakikada böyle 5 aralık vardır ve Mai 1.2 km yol alır. Bir dakikada $1.2 \div 15 = 0.08$ km, yani 80 m gider. Hızı 80 m/dk'dır.
 - Leo 12 dakikada 3 km bisiklet sürüyor. Bir dakikada $3 \div 12 = 0.25$ km, yani 250 m gider. Hızı 250 m/dk'dır.
-- Ses havada her saniyede yaklaşık 340 m gider. Hızı yaklaşık 340 m/s'dir ve “saniyede metre” diye okunur.
+- Ses havada her saniyede yaklaşık 340 m gider. Hızı yaklaşık 340 m/s'dir ve “saniyede 340 metre” diye okunur.
 :::
 
-Gerçek yolculukların çoğu sabit değildir. Otobüs köşelerde yavaşlar ve insanlar için durur. @fig:spd-not-steady aynı beş dakikada bir arabayı ve bir otobüsü gösteriyor.
+Gerçek yolculukların çoğu sabit değildir. Otobüs virajlarda yavaşlar, duraklarda yolcu almak için durur. @fig:spd-not-steady aynı beş dakikada bir arabayı ve bir otobüsü gösteriyor.
 
 ::: figure fig:spd-not-steady {fig=s9-spd-not-steady width=1}
 Bir arabanın ve bir otobüsün her dakikadan sonra bulunduğu yerler, aynı ölçekle. Arabanın aralıkları eşittir: her dakikada 1 km gider. Otobüsün aralıkları eşit değildir ve ikinci dakikada hiç ilerlemez.
@@ -42,11 +42,11 @@ Bir arabanın ve bir otobüsün her dakikadan sonra bulunduğu yerler, aynı öl
 @fig:spd-not-steady içindeki beş dakikada otobüs 0.5, 0, 0.8, 0.3 ve 0.8 km gidiyor. Eşit sürelerde farklı yollar alıyor, bu yüzden otobüs sabit hızla hareket etmiyor. Otobüs için “bir dakikadaki yol”un tek bir cevabı yoktur. @sec:average-speed kısmında böyle bir yolculuk için hangi hızın verileceğini görürsünüz.
 :::
 
-## Daha hızlı demek daha uzağa ve daha önce demektir
+## Hızlı olan daha uzağa gider ve daha erken varır
 
 Leo'nun hızı daha büyükse Leo'nun Mai'den daha hızlı olduğunu söyleriz: her zaman biriminde daha uzağa gider. Aşağıdaki önerme, bunun insanların günlük hayatta karşılaştırma yaptığı iki yolla uyuştuğunu gösteriyor.
 
-::: proposition prop:spd-faster (Daha hızlı demek daha uzağa ve daha önce demektir)
+::: proposition prop:spd-faster (Hızlı olan daha uzağa gider ve daha erken varır)
 Mai ve Leo sabit hızlarla hareket ediyor ve Leo'nun hızı Mai'nin hızından büyük. O zaman Leo her sürede Mai'den daha uzağa gider. Ayrıca her yol için Leo'nun ihtiyacı olan süre Mai'nin ihtiyacı olan süreden azdır.
 :::
 

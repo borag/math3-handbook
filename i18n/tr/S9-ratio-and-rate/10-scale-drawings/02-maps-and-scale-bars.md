@@ -55,7 +55,7 @@ Kopya bütün uzunlukları $c$ ile çarpsın ve $c$, 0'dan büyük olsun. Harita
 @fig:scl-copy iki katı büyüklükte kopyalanmış bir haritayı gösteriyor.
 
 ::: figure fig:scl-copy {fig=s9-scl-copy width=1}
-Bir harita ve iki katı büyüklükte bir kopyası. Kopyada patika iki kat uzundur, 3 cm yerine 6 cm, ama çizgi ölçek de iki kat uzundur. İkisinde de patika aynı işarete, 750 m'ye ulaşır.
+Bir harita ve iki katı büyüklükte bir kopyası. Kopyada patika iki katı uzunluktadır, 3 cm yerine 6 cm, ama çizgi ölçek de iki katı uzunluktadır. İkisinde de patika aynı işarete, 750 m'ye ulaşır.
 :::
 
 ::: pitfall pit:scl-old-scale (Kopyalanmış haritanın ölçeği)

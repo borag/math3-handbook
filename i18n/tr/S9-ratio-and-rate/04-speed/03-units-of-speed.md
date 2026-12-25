@@ -12,13 +12,13 @@ Bir çita kısa bir süre için yaklaşık 30 m/s hızla koşabilir. Bir taşra 
 
 Hız, bir zaman biriminde alınan yoldur. Bu yüzden hız biriminde bir uzunluk birimi ve bir zaman birimi bulunur. Üç birim yaygındır.
 
-- Saatte kilometre, km/sa: arabalar, trenler ve uzun yolculuklar için.
-- Saniyede metre, m/s: koşucular, rüzgâr, ses ve bilim için.
-- Dakikada metre, m/dk: yürüyenler ve kısa yolculuklar için.
+- km/sa (kilometre/saat): arabalar, trenler ve uzun yolculuklar için.
+- m/s (metre/saniye): koşucular, rüzgâr, ses ve bilim için.
+- m/dk (metre/dakika): yürüyenler ve kısa yolculuklar için.
 
 Bir hızın sayısı birimle değişir ama hızın kendisi değişmez. @sec:how-fast kısmında Mai her dakikada 80 m yürür. 60 dakikada $60 \times 80 = 4800$ m yürür, bu da 4.8 km eder. Yani onun hızı 80 m/dk ve aynı zamanda 4.8 km/sa'tir.
 
-## Saatte kilometreden saniyede metreye
+## km/sa'ten m/s'ye
 
 ::: proposition prop:spd-kmh-ms (36 km/sa, 10 m/s eder)
 36 km/sa hız, 10 m/s hızla aynıdır. Genel olarak, bir hızı km/sa biriminden m/s birimine çevirmek için onu 3.6'ya bölün. Bir hızı m/s biriminden km/sa birimine çevirmek için onu 3.6 ile çarpın.
@@ -27,7 +27,7 @@ Bir hızın sayısı birimle değişir ama hızın kendisi değişmez. @sec:how-
 ::: proof
 36 km/sa hız, her saatte 36 km demektir. Bir kilometre 1000 m'dir, bu yüzden 36 km, $36 \times 1000 = 36\,000$ m eder. Bir saat, 60 saniyelik 60 dakikadır, bu yüzden 1 saat, $60 \times 60 = 3600$ saniye eder. Demek ki hız, her 3600 saniye için 36 000 m'dir. Sabit hızda eşit zamanlarda eşit yollar alınır, bu yüzden bir saniyede alınan yol $36\,000 \div 3600 = 10$ m'dir. Bu da 10 m/s eder.
 
-Aynı adımlar her hız için işler. $v$ km/sa hız, her 3600 saniye için $1000 \times v$ m'dir. Bir saniyede $1000 \times v \div 3600$ m eder. $3600 \div 1000 = 3.6$ olduğundan bu, her saniyede $v \div 3.6$ m eder. Geri dönersek, $w$ m/s hız, her saniyede $w$ m'dir. Bir saatte $3600 \times w$ m eder, bu da bir saatte $3600 \times w \div 1000 = 3.6 \times w$ km'dir.
+Aynı adımlar her hız için işler. $v$ km/sa hız, her 3600 saniye için $1000 \times v$ m'dir. Bir saniyede $1000 \times v \div 3600$ m eder. $3600 \div 1000 = 3.6$ olduğundan bu, her saniyede $v \div 3.6$ m eder. Tersine, $w$ m/s hız, her saniyede $w$ m demektir. Bir saatte $3600 \times w$ m eder, bu da bir saatte $3600 \times w \div 1000 = 3.6 \times w$ km'dir.
 :::
 
 @fig:spd-convert, ispatı bir [[ratio-table]] olarak gösteriyor. İlk sütun, 3600 saniye için 36 000 m'dir. İki sayıyı da 60'a bölün, 60 saniye için 600 m bulursunuz: bir dakikalık yol. İkisini yine 60'a bölün, 1 saniye için 10 m bulursunuz: bir saniyelik yol. Metrenin saniyeye oranı her sütunda aynı kalır, çünkü her adım iki satırı da aynı sayıya böler.
@@ -39,7 +39,7 @@ Metre ve saniyeden oluşan bir oran tablosu olarak 36 km/sa hız. Her ok iki sat
 3.6 sayısı bir dönüşüm çarpanıdır: bir hızın sayısını bir birimden başka bir birime çevirir. Bölüm 5 her türlü dönüşüm çarpanı hakkındadır. @fig:spd-chart, 3.6 çarpanını bir çift sayı doğrusu olarak gösteriyor ve onu bir çizelge gibi kullanabilirsiniz.
 
 ::: figure fig:spd-chart {fig=s9-spd-chart width=1}
-Hızların bir çizelgesi: üst doğruda saniyede metre, alt doğruda saatte kilometre. Alt doğrudaki her sayı, üstündeki sayının 3.6 katıdır. 10 m/s ve 36 km/sa ikilisi işaretlenmiştir.
+Hızların bir çizelgesi: üst doğruda m/s, alt doğruda km/sa cinsinden hızlar. Alt doğrudaki her sayı, üstündeki sayının 3.6 katıdır. 10 m/s ve 36 km/sa ikilisi işaretlenmiştir.
 :::
 
 ::: example ex:spd-units (İki birimle hızlar)

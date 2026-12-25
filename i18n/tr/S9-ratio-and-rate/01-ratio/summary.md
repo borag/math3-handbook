@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Birincinin her $a$ birimi için ikincinin $b$ birimi varsa iki nicelik $a : b$ oranındadır ve “$a$'ya $b$” diye okunur.
+- Birincinin her $a$ birimi için ikincinin $b$ birimi varsa iki nicelik $a : b$ oranındadır ve “$a$'nın $b$'ye oranı” diye okunur.
 - Oran, tekrar eden bir gruptur. $n$ grupla $n \times a$ ve $n \times b$ birim olur: iki nicelik de aynı miktarla değil, aynı çarpanla büyür.
 - Farkla karşılaştırma çıkarma kullanır (“8 m daha uzun”). Oranla karşılaştırma bölme kullanır (“3 katı kadar uzun”). Hangisine ihtiyacınız olduğunu hikâye söyler.
 - Parçanın parçaya oranı, bir bütünün iki parçasını karşılaştırır. Parçanın bütüne oranı, bir parçayı bütünle karşılaştırır.
@@ -21,4 +21,4 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $a : b$ | iki niceliğin oranı, “$a$'ya $b$” diye okunur | @sec:for-every |
+| $a : b$ | iki niceliğin oranı, “$a$'nın $b$'ye oranı” diye okunur | @sec:for-every |

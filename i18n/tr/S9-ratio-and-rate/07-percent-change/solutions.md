@@ -15,23 +15,23 @@ reviewed_by: ""
 ::: answer chk:pch-decrease
 1. İki adımda: 360'ın %25'i 90 eder ve $360 - 90 = 270$. Tek adımda: $0.75 \times 360 = 270$.
 2. 0.95, 0.6 ve 0.38.
-3. İndirimli fiyat $0.88 \times 300 = 264$'tür. Tasarruf, 300'ün %12'sidir, yani 36.
+3. İndirimli fiyat $0.88 \times 300 = 264$ liradır. Tasarruf, 300 liranın %12'sidir, yani 36 lira.
 :::
 
 ::: answer chk:pch-change
 1. Değişim 8 cm'dir ve $\tfrac{8}{25} = 0.32$. Bitki %32 büyüdü.
-2. Değişim $-1800$'dür ve $\tfrac{-1800}{9000} = -0.2$. Fiyat %20 düştü.
+2. Değişim $-1800$ liradır ve $\tfrac{-1800}{9000} = -0.2$. Fiyat %20 düştü.
 3. Değişim çarpanı $\tfrac{140}{80} = 1.75$'tir. Yüzde değişim $1.75 - 1 = 0.75$'tir, yani %75 artış.
 :::
 
 ::: answer chk:pch-back
 1. $1.5 \div 1.25 = 1.2$ kg.
-2. Değişim çarpanı 0.6'dır ve $72 \div 0.6 = 120$.
+2. Değişim çarpanı 0.6'dır ve $72 \div 0.6 = 120$ lira.
 3. $5400 \div 1.08 = 5000$ kişi.
 :::
 
 ::: answer chk:pch-row
-1. $1.2 \times 0.8 = 0.96$, bu yüzden son fiyat $0.96 \times 500 = 480$'dir. Toplam değişim %4 azalıştır.
+1. $1.2 \times 0.8 = 0.96$, bu yüzden son fiyat $0.96 \times 500 = 480$ liradır. Toplam değişim %4 azalıştır.
 2. $1.1 \times 1.1 = 1.21$. Toplam değişim %21 artıştır.
 3. Hayır. Değişim çarpanı $0.9 \times 0.9 = 0.81$'dir, yani %19 indirim. İkinci %10, daha düşük bir fiyattan düşülür.
 :::
@@ -70,7 +70,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pch-discount
-Değişim çarpanı 0.8'dir. İndirimli fiyatlar $0.8 \times 45 = 36$, $0.8 \times 120 = 96$, $0.8 \times 35 = 28$ ve $0.8 \times 260 = 208$'dir.
+Değişim çarpanı 0.8'dir. İndirimli fiyatlar $0.8 \times 45 = 36$ lira, $0.8 \times 120 = 96$ lira, $0.8 \times 35 = 28$ lira ve $0.8 \times 260 = 208$ liradır.
 :::
 
 ::: solution exr:pch-find-simple
@@ -81,25 +81,25 @@ Değişim çarpanı 0.8'dir. İndirimli fiyatlar $0.8 \times 45 = 36$, $0.8 \tim
 :::
 
 ::: solution exr:pch-mai-error
-Mai, %10'u 10 sanarak fiyata 10 ekledi. Oysa 60'ın %10'u 6'dır. Yeni fiyat $60 + 6 = 66$'dır.
+Mai, %10'u 10 lira sanarak fiyata 10 lira ekledi. Oysa 60 liranın %10'u 6 liradır. Yeni fiyat $60 + 6 = 66$ liradır.
 :::
 
 ::: solution exr:pch-wage
-İlk zamdan sonra: $1.03 \times 2000 = 2060$. İkinci zamdan sonra: $1.05 \times 2060 = 2163$. İki yıl boyunca değişim çarpanı $1.03 \times 1.05 = 1.0815$'tir, bu yüzden yüzde değişim %8.15'tir. Bu, $\%(3 + 5) = \%8$'den fazladır.
+İlk zamdan sonra: $1.03 \times 2000 = 2060$ lira. İkinci zamdan sonra: $1.05 \times 2060 = 2163$ lira. İki yıl boyunca değişim çarpanı $1.03 \times 1.05 = 1.0815$'tir, bu yüzden yüzde değişim %8.15'tir. Bu, $\%(3 + 5) = \%8$'den fazladır.
 :::
 
 ::: solution exr:pch-back-price
-1. $46 \div 1.15 = 40$.
-2. Değişim çarpanı 0.65'tir ve $91 \div 0.65 = 140$.
+1. $46 \div 1.15 = 40$ lira.
+2. Değişim çarpanı 0.65'tir ve $91 \div 0.65 = 140$ lira.
 3. Değişim çarpanı 0.96'dır ve $480 \div 0.96 = 500$ koyun.
 :::
 
 ::: solution exr:pch-town
-Düşüşten sonra: $0.96 \times 12\,500 = 12\,000$ kişi. Geri büyüme 500 kişidir ve $\tfrac{500}{12000} \approx 0.04167$. Kasaba yaklaşık %4.17 geri büyüdü, yani %4'ten fazla, çünkü bütün artık daha küçüktür.
+Düşüşten sonra: $0.96 \times 12\,500 = 12\,000$ kişi. Nüfus yeniden 500 kişi artmıştır ve $\tfrac{500}{12000} \approx 0.04167$. Artış yaklaşık %4.17'dir, yani %4'ten fazladır, çünkü bütün artık daha küçüktür.
 :::
 
 ::: solution exr:pch-shops
-A dükkânı: $0.75 \times 80 = 60$. B dükkânı: $0.9 \times 70 = 63$. C dükkânı: $0.7 \times 90 = 63$. A dükkânı en ucuzdur, oysa ne ilk fiyatı en düşüktür ne de indirimi en büyüktür.
+A dükkânı: $0.75 \times 80 = 60$ lira. B dükkânı: $0.9 \times 70 = 63$ lira. C dükkânı: $0.7 \times 90 = 63$ lira. A dükkânı en ucuzdur, oysa ne ilk fiyatı en düşüktür ne de indirimi en büyüktür.
 :::
 
 ::: solution exr:pch-baby
@@ -109,7 +109,7 @@ A dükkânı: $0.75 \times 80 = 60$. B dükkânı: $0.9 \times 70 = 63$. C dükk
 :::
 
 ::: solution exr:pch-two-discounts
-Değişim çarpanı $0.6 \times 0.75 = 0.45$'tir, bu yüzden son fiyat $0.45 \times 200 = 90$'dır. $\%(100 - 45) = \%55$'lik tek bir indirim aynı fiyatı verir.
+Değişim çarpanı $0.6 \times 0.75 = 0.45$'tir, bu yüzden son fiyat $0.45 \times 200 = 90$ liradır. $\%(100 - 45) = \%55$'lik tek bir indirim aynı fiyatı verir.
 :::
 
 ::: solution exr:pch-back-and-forth
@@ -121,11 +121,11 @@ Geçme oranı $50 - 40 = 10$ yüzde puan arttı. Yüzde değişim $\tfrac{10}{40
 :::
 
 ::: solution exr:pch-half
-İlk fiyat: $1.5 \times 100 = 150$, sonra $0.5 \times 150 = 75$. İkinci fiyat: $0.5 \times 100 = 50$, sonra $1.5 \times 50 = 75$. İkisi de 75'te biter. Bu, @prop:pch-up-down önermesinin söylediği gibi %25'lik bir kayıptır. %50 düşüşten sonra fiyat eski fiyatın yarısıdır. Eski fiyata dönmek için iki katına çıkması gerekir, bu yüzden %100 artış gerekir.
+İlk fiyat: $1.5 \times 100 = 150$ lira, sonra $0.5 \times 150 = 75$ lira. İkinci fiyat: $0.5 \times 100 = 50$ lira, sonra $1.5 \times 50 = 75$ lira. İkisi de 75 lirada biter. Bu, @prop:pch-up-down uyarınca %25'lik bir kayıptır. %50 düşüşten sonra fiyat eski fiyatın yarısıdır. Eski fiyata dönmek için iki katına çıkması gerekir, bu yüzden %100 artış gerekir.
 :::
 
 ::: solution exr:pch-undo
-$r = \tfrac{p}{100}$ olsun. Düşüşün değişim çarpanı $1 - r$'dir. @prop:pch-back uyarınca eski değer, yeni değerin $1 - r$'ye bölünmesiyle bulunur, bu yüzden geri artışın değişim çarpanı $\tfrac{1}{1 - r}$'dir. Ayrıca $\tfrac{1}{1 - r} = \tfrac{(1 - r) + r}{1 - r} = 1 + \tfrac{r}{1 - r}$. Demek ki artış, değerin $\tfrac{r}{1 - r}$ kadarıdır, bu da $\%(\tfrac{r}{1 - r} \times 100)$'dür. $\tfrac{r}{1 - r}$'nin payını ve paydasını 100 ile çarpın: $\tfrac{p}{100 - p}$ olur. Yani artış $\%\tfrac{100 \times p}{100 - p}$'dir.
+$r = \tfrac{p}{100}$ olsun. Düşüşün değişim çarpanı $1 - r$'dir. @prop:pch-back uyarınca eski değer, yeni değerin $1 - r$'ye bölünmesiyle bulunur, bu yüzden eski değere döndüren artışın değişim çarpanı $\tfrac{1}{1 - r}$'dir. Ayrıca $\tfrac{1}{1 - r} = \tfrac{(1 - r) + r}{1 - r} = 1 + \tfrac{r}{1 - r}$. Demek ki artış, değerin $\tfrac{r}{1 - r}$ kadarıdır, bu da $\%(\tfrac{r}{1 - r} \times 100)$'dür. $\tfrac{r}{1 - r}$'nin payını ve paydasını 100 ile çarpın: $\tfrac{p}{100 - p}$ olur. Yani artış $\%\tfrac{100 \times p}{100 - p}$'dir.
 
 %20 düşüş için: $\%\tfrac{2000}{80} = \%25$. %75 düşüş için: $\%\tfrac{7500}{25} = \%300$.
 :::
@@ -135,7 +135,7 @@ Alan, uzunluk çarpı genişliktir. Yeni uzunluk eski uzunluğun $1.2$ katı, ye
 :::
 
 ::: solution exr:pch-three-years
-Bir yıl sonra: $11\,000$. İki yıl sonra: $1.1 \times 11\,000 = 12\,100$. Üç yıl sonra: $1.1 \times 12\,100 = 13\,310$. Değişim %30 değildir. Değişim çarpanı $1.1 \times 1.1 \times 1.1 = 1.331$'dir, yani değişim %33.1 artıştır.
+Bir yıl sonra: $11\,000$ lira. İki yıl sonra: $1.1 \times 11\,000 = 12\,100$ lira. Üç yıl sonra: $1.1 \times 12\,100 = 13\,310$ lira. Değişim %30 değildir. Değişim çarpanı $1.1 \times 1.1 \times 1.1 = 1.331$'dir, yani değişim %33.1 artıştır.
 :::
 
 ::: solution exr:pch-find-p

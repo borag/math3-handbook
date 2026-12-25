@@ -31,9 +31,9 @@ $y - x$ değişimi, $x$ bütününün bir parçasıdır. @prop:pct-what uyarınc
 Ayçiçeğinde değişim 12 cm'dir ve $\tfrac{12}{40} = 0.3$ olur. Yani ayçiçeği %30 büyüdü. Değişim çarpanıyla: $\tfrac{52}{40} = 1.3$ ve $1.3 - 1 = 0.3$, bu da %30'dur.
 
 ::: example ex:pch-fall (Düşen bir fiyat)
-Bir telefonun fiyatı geçen yıl 250'ydi. Şimdi 200. Yüzde değişim kaçtır?
+Bir telefonun fiyatı geçen yıl 250 liraydı. Şimdi 200 lira. Yüzde değişim kaçtır?
 
-Değişim $200 - 250 = -50$'dir. $\tfrac{-50}{250} = -0.2$ olur, bu da $\%(-20)$'dir. Fiyat %20 azaldı. Değişim çarpanıyla: $\tfrac{200}{250} = 0.8$ ve $0.8 - 1 = -0.2$.
+Değişim $200 - 250 = -50$ liradır. $\tfrac{-50}{250} = -0.2$ olur, bu da $\%(-20)$'dir. Fiyat %20 azaldı. Değişim çarpanıyla: $\tfrac{200}{250} = 0.8$ ve $0.8 - 1 = -0.2$.
 :::
 
 ::: example ex:pch-class (İki sınıf)
@@ -45,7 +45,7 @@ A sınıfı: değişim 5'tir ve $\tfrac{5}{20} = 0.25$ olur, yani %25. B sınıf
 Yüzde değişim, farklı büyüklükteki niceliklerin değişimlerini karşılaştırır. 5 öğrencilik bir değişim 20 kişilik bir sınıf için büyük, 600 kişilik bir okul için küçük bir değişimdir.
 
 ::: pitfall pit:pch-wrong-whole (Eski değere bölün)
-Bir fiyat 40'tan 50'ye çıkıyor. Leo değişimi yeni fiyata bölüyor: $\tfrac{10}{50} = 0.2$, yani %20. Oysa bir değişimin bütünü eski değerdir. Doğru cevap $\tfrac{10}{40} = 0.25$, yani %25'tir. Şunu sorun: “Neyden değişim?” “-den” ekini alan değer bütündür.
+Bir fiyat 40 liradan 50 liraya çıkıyor. Leo değişimi yeni fiyata bölüyor: $\tfrac{10}{50} = 0.2$, yani %20. Oysa bir değişimin bütünü eski değerdir. Doğru cevap $\tfrac{10}{40} = 0.25$, yani %25'tir. Şunu sorun: “Neyden değişim?” “-den” ekini alan değer bütündür.
 :::
 
 ::: pitfall pit:pch-points (Yüzde ve yüzde puan)
@@ -54,6 +54,6 @@ Bir banka geçen yıl yıllık %2 faiz ödedi, bu yıl yıllık %3 ödüyor. Ora
 
 ::: check chk:pch-change
 1. Bir bitki 25 cm'den 33 cm'ye büyüyor. Yüzde değişimi bulun.
-2. Bir arabanın fiyatı 9000'di, şimdi 7200. Yüzde değişimi bulun.
+2. Bir arabanın fiyatı 9000 liraydı, şimdi 7200 lira. Yüzde değişimi bulun.
 3. 80'den 140'a değişim için değişim çarpanını ve yüzde değişimi bulun.
 :::

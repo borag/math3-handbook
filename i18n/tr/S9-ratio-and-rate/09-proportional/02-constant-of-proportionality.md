@@ -17,17 +17,17 @@ $y$, $x$ ile doğru orantılı olsun. $x$'i 0 olmayan ikililerin $y \div x$ değ
 Sabit, 1 birim $x$ için $y$ miktarıdır. Yani Bölüm 3'teki birim orandır (@def:urt-unit-rate) ve $y : x$ oranının değeridir (@def:eqr-value). Elmalar için $k = 4$'tür: 1 kg'ın fiyatı. Bir tankı sabit hızla dolduran bir musluk için $k$, her dakikadaki litre sayısıdır.
 
 ::: proposition prop:prp-equation ($y = k \times x$ denklemi)
-$k$ bir sayı olsun. $y$'nin $x$ ile $k$ sabitiyle doğru orantılı olması için gerek ve yeter koşul, birlikte giden her değer ikilisinin şu eşitliği sağlamasıdır:
+$k$ bir sayı olsun. $y$'nin $x$ ile $k$ sabitiyle doğru orantılı olması için gerek ve yeter koşul, birbirine karşılık gelen her değer ikilisinin şu eşitliği sağlamasıdır:
 $$y = k \times x.$$
 :::
 
 ::: proof
-$y$, $x$ ile $k$ sabitiyle doğru orantılı olsun. $x$'i 0 olmayan bir ikili için $y \div x = k$ olur. İki tarafı $x$ ile çarpalım: $y = k \times x$. $x = 0$ olan bir ikilide $y : 0$ oranı, diğer oranlara ancak $y = 0$ iken denktir ve bu durumda $y = k \times 0$ de doğrudur.
+$y$, $x$ ile $k$ sabitiyle doğru orantılı olsun. $x$'i 0 olmayan bir ikili için $y \div x = k$ olur. İki tarafı $x$ ile çarpalım: $y = k \times x$. $x = 0$ olan bir ikilide $y : 0$ oranı, diğer oranlara ancak $y = 0$ iken denktir ve bu durumda $y = k \times 0$ da doğrudur.
 
-Şimdi her ikili için $y = k \times x$ olsun. $x$'i 0 olmayan bir ikilide iki tarafı $x$'e bölelim: $y \div x = k$. Yani bütün ikililerin değeri aynı $k$'dır ve @prop:eqr-values uyarınca $y : x$ oranları denktir.
+Şimdi her ikili için $y = k \times x$ olsun. $x$'i 0 olmayan bir ikilide iki tarafı $x$'e bölelim: $y \div x = k$. Yani bütün ikililerin değeri aynı $k$'dir ve @prop:eqr-values uyarınca $y : x$ oranları denktir.
 :::
 
-Denklem, bütün tabloyu yazmanın kısa bir yoludur. Elmalar için “fiyat $= 4 \times$ kütle” her kütlenin fiyatını verir: 7 kg $4 \times 7 = 28$, 2.5 kg $4 \times 2.5 = 10$ tutar.
+Denklem, bütün tabloyu yazmanın kısa bir yoludur. Elmalar için “fiyat $= 4 \times$ kütle” her kütlenin fiyatını verir: 7 kg $4 \times 7 = 28$ lira, 2.5 kg $4 \times 2.5 = 10$ lira tutar.
 
 @fig:prp-k içindeki resim sabiti bir çift sayı doğrusunda gösteriyor. Alttaki doğrudaki her sayı, üstündeki sayının $k$ katıdır.
 
@@ -42,12 +42,12 @@ Litre cinsinden su miktarı $w$, dakika cinsinden süre $t$ ile doğru orantıl�
 :::
 
 ::: example ex:prp-from-one-pair (Bir ikiliden sabit)
-$y$, $x$ ile doğru orantılıdır ve $x = 4$ iken $y = 14$'tür. $k$'yı bulun ve $x = 10$ iken $y$'yi bulun.
+$y$, $x$ ile doğru orantılıdır ve $x = 4$ iken $y = 14$'tür. $k$'yi bulun ve $x = 10$ iken $y$'yi bulun.
 
 $k = 14 \div 4 = 3.5$. Yani $y = 3.5 \times x$ ve $x = 10$ için $y = 35$.
 :::
 
-İlişkinin doğru orantılı olduğunu biliyorsanız $k$'yı bulmak için bir ikili yeter. Ama bir ikili, ilişkinin doğru orantılı olduğunu söyleyemez. Bunun için hikâyeye ya da daha fazla ikiliye ihtiyaç vardır.
+İlişkinin doğru orantılı olduğunu biliyorsanız $k$'yi bulmak için bir ikili yeter. Ama bir ikili, ilişkinin doğru orantılı olduğunu söyleyemez. Bunun için hikâyeye ya da daha fazla ikiliye ihtiyaç vardır.
 
 ## Öbür yönden
 
@@ -58,17 +58,17 @@ $y$, $x$ ile $k$ sabitiyle doğru orantılı olsun ve $k$ 0 olmasın. O zaman $x
 :::
 
 ::: proof
-Her ikili için $y = k \times x$ olur. İki tarafı $k$'ya bölelim: $x = \tfrac{1}{k} \times y$. @prop:prp-equation uyarınca $x$, $y$ ile $\tfrac{1}{k}$ sabitiyle doğru orantılıdır.
+Her ikili için $y = k \times x$ olur. İki tarafı $k$'ye bölelim: $x = \tfrac{1}{k} \times y$. @prop:prp-equation uyarınca $x$, $y$ ile $\tfrac{1}{k}$ sabitiyle doğru orantılıdır.
 :::
 
-Elmalar için kütle $\tfrac{1}{4} \times$ fiyat $= 0.25 \times$ fiyattır. Ödediğiniz her 1 için 0.25 kg alırsınız.
+Elmalar için kütle $\tfrac{1}{4} \times$ fiyat $= 0.25 \times$ fiyattır. Ödediğiniz her 1 lira için 0.25 kg alırsınız.
 
 ::: pitfall pit:prp-which-k (Hangi nicelik $x$?)
-Bir tarif 4 kek için 200 g un kullanıyor. Leo $k = 4 \div 200 = 0.02$ yazıyor, Mai ise $k = 200 \div 4 = 50$ yazıyor. İkisi de doğrudur ama farklı soruları cevaplar. Mai'nin $k$'sı 1 kek için gereken undur, 50 g: un $= 50 \times$ kek. Leo'nun $k$'sı 1 g una düşen kek sayısıdır: kek $= 0.02 \times$ un. $k$'yı bulmadan önce hangi niceliğin $y$, hangisinin $x$ olduğunu söyleyin.
+Bir tarif 4 kek için 200 g un kullanıyor. Leo $k = 4 \div 200 = 0.02$ yazıyor, Mai ise $k = 200 \div 4 = 50$ yazıyor. İkisi de doğrudur ama farklı soruları cevaplar. Mai'nin $k$'si 1 kek için gereken undur, 50 g: un $= 50 \times$ kek. Leo'nun $k$'si 1 g una düşen kek sayısıdır: kek $= 0.02 \times$ un. $k$'yi bulmadan önce hangi niceliğin $y$, hangisinin $x$ olduğunu söyleyin.
 :::
 
 ::: check chk:prp-constant
-1. $y$, $x$ ile doğru orantılıdır ve $x = 6$ iken $y = 21$'dir. $k$'yı bulun, denklemi yazın ve $x = 10$ iken $y$'yi bulun.
+1. $y$, $x$ ile doğru orantılıdır ve $x = 6$ iken $y = 21$'dir. $k$'yi bulun, denklemi yazın ve $x = 10$ iken $y$'yi bulun.
 2. Bir yazıcı sabit hızla 3 dakikada 24 sayfa basıyor. $t$ dakikadaki $p$ sayfa için denklemi yazın. 120 sayfa kaç dakikada basılır?
 3. İpin fiyatı uzunluğuyla doğru orantılıdır ve her metre için $k = 6$'dır. Uzunluğu fiyatın bir katı olarak yazın.
 :::

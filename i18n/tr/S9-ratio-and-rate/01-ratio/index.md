@@ -1,5 +1,5 @@
 ---
-title: "Her iki yumurta için üç su bardağı un: oran"
+title: "Her 2 yumurtaya 3 su bardağı un: oran"
 source: content/S9-ratio-and-rate/01-ratio/index.md
 source_hash: "29cc0873"
 translator: agent:tr-claude-sonnet-5-5-2026-12

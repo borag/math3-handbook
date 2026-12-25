@@ -6,28 +6,28 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir sınıfta 12 kız ve 18 erkek öğrenci var. Kızların erkeklere oranı $12 : 18$'dir. Bu oran doğrudur ama gözünüzde canlandırmak zordur. İki terimi de 2'ye bölün, $6 : 9$ elde edersiniz. İki terimi de 3'e bölün, $2 : 3$ elde edersiniz. Şimdi resim kolay: her 2 kıza karşılık 3 erkek var. Üç oranın hepsi @prop:eqr-same-mix ile denktir ve en küçük sayılar $2 : 3$ oranındadır.
+Bir sınıfta 12 kız ve 18 erkek öğrenci var. Kızların erkeklere oranı $12 : 18$'dir. Bu oran doğrudur ama gözünüzde canlandırmak zordur. İki terimi de 2'ye bölün, $6 : 9$ elde edersiniz. İki terimi de 3'e bölün, $2 : 3$ elde edersiniz. Şimdi resim kolay: her 2 kıza karşılık 3 erkek var. @prop:eqr-same-mix gereğince bu üç oran birbirine denktir ve en küçük sayılarla yazılmış olanı $2 : 3$'tür.
 
 ## En büyük ortak bölen
 
-$12 : 18$ oranından $2 : 3$ oranına tek adımda gidebilirsiniz. 12 ile 18'in en büyük ortak böleni 6'dır. @fig:eqr-gcf içindeki gibi kızları 6'şarlı kutulara, erkekleri de 6'şarlı kutulara koyun. 2 kız kutusu ve 3 erkek kutusu olur. Demek ki $12 : 18 = 2 : 3$.
+$12 : 18$ oranından $2 : 3$ oranına tek adımda gidebilirsiniz. 12 ile 18'in en büyük ortak böleni 6'dır. @fig:eqr-gcf içindeki gibi kızları altışarlı kutulara, erkekleri de altışarlı kutulara koyun. 2 kız kutusu ve 3 erkek kutusu olur. Demek ki $12 : 18 = 2 : 3$.
 
 ::: figure fig:eqr-gcf {fig=s9-eqr-gcf width=0.85}
-12 kız ve 18 erkek, 6'şarlı kutularda. 2 kız kutusu ve 3 erkek kutusu var, yani $12 : 18 = 2 : 3$. Kutularda 6 bulunur, çünkü 6, 12 ile 18'in en büyük ortak bölenidir.
+12 kız ve 18 erkek, altışarlı kutularda. 2 kız kutusu ve 3 erkek kutusu var, yani $12 : 18 = 2 : 3$. Kutularda 6 bulunur, çünkü 6, 12 ile 18'in en büyük ortak bölenidir.
 :::
 
 ::: definition def:eqr-simplest (En sade biçim) {lean="none: school language; the proposition below gives the content"}
 Terimlerinin 1'den büyük bir ortak böleni yoksa, doğal sayılardan oluşan bir oran **en sade biçim**indedir.
 :::
 
-$2 : 3$ oranı en sade biçimdedir, çünkü 2 ile 3'ün tek ortak böleni 1'dir. $6 : 9$ oranı en sade biçimde değildir, çünkü 3, 6 ile 9'un ortak bölenidir. $4 : 9$ oranı, 4 de 9 da asal sayı olmadığı hâlde, en sade biçimdedir. 4'ün çarpanları 1, 2 ve 4'tür, 9'un çarpanları 1, 3 ve 9'dur ve iki listede de yalnızca 1 vardır.
+$2 : 3$ oranı en sade biçimdedir, çünkü 2 ile 3'ün tek ortak böleni 1'dir. $6 : 9$ oranı en sade biçimde değildir, çünkü 3, 6 ile 9'un ortak bölenidir. $4 : 9$ oranı, 4 de 9 da asal sayı olmadığı hâlde, en sade biçimdedir. 4'ün çarpanları 1, 2 ve 4'tür, 9'un çarpanları 1, 3 ve 9'dur ve iki listede de bulunan tek sayı 1'dir.
 
 ::: proposition prop:eqr-gcf (En büyük ortak bölenle bölün)
 $a$ ve $b$, 0'dan büyük doğal sayılar olsun ve $g$ bunların en büyük ortak böleni olsun. O zaman $a \div g : b \div g$ oranı $a : b$ oranına denktir ve en sade biçimdedir.
 :::
 
 ::: proof
-$a \div g : b \div g$ oranı, iki terimi de aynı sayıya böldüğümüz için @prop:eqr-same-mix ile $a : b$ oranına denktir. Şimdi terimlerinin hâlâ 1'den büyük bir $f$ ortak böleni olduğunu varsayalım. O zaman $a \div g$, bir doğal sayının $f$ katıdır, dolayısıyla $a$, bir doğal sayının $f \times g$ katıdır. Aynı biçimde $b$ de bir doğal sayının $f \times g$ katıdır. Yani $f \times g$, $a$ ile $b$'nin bir ortak bölenidir ve $g$'den büyüktür. Bu mümkün değildir, çünkü $g$ en büyük ortak bölendir. Demek ki terimlerin 1'den büyük bir ortak böleni yoktur.
+$a \div g : b \div g$ oranı, iki terimi de aynı sayıya böldüğümüz için @prop:eqr-same-mix gereğince $a : b$ oranına denktir. Şimdi terimlerinin hâlâ 1'den büyük bir $f$ ortak böleni olduğunu varsayalım. O zaman $a \div g$, bir doğal sayının $f$ katıdır, dolayısıyla $a$, bir doğal sayının $f \times g$ katıdır. Aynı biçimde $b$ de bir doğal sayının $f \times g$ katıdır. Yani $f \times g$, $a$ ile $b$'nin bir ortak bölenidir ve $g$'den büyüktür. Bu mümkün değildir, çünkü $g$ en büyük ortak bölendir. Demek ki terimlerin 1'den büyük bir ortak böleni yoktur.
 :::
 
 ::: example ex:eqr-simplify (Bir oranı sadeleştirmek)
@@ -35,7 +35,7 @@ $24 : 36$ oranını en sade biçimde yazın.
 
 Adım 1. En büyük ortak böleni bulun. 24'ün çarpanları 1, 2, 3, 4, 6, 8, 12, 24'tür. 36'nın çarpanları 1, 2, 3, 4, 6, 9, 12, 18, 36'dır. En büyük ortak bölen 12'dir.
 
-Adım 2. İki terimi de ona bölün. $24 \div 12 = 2$ ve $36 \div 12 = 3$.
+Adım 2. İki terimi de 12'ye bölün. $24 \div 12 = 2$ ve $36 \div 12 = 3$.
 
 Adım 3. Cevabı yazın. $24 : 36 = 2 : 3$.
 :::
@@ -67,7 +67,7 @@ Adım 3. Kontrol edin. $0.6 \div 2 = 0.3$ ve $1.5 \div 5 = 0.3$, yani iki ip de 
 Nicelikler farklı birimlerdeyse, @sec:order-and-units kısmında olduğu gibi önce hepsini tek bir birime çevirin. 50 cm'nin 2 m'ye oranı $50 : 200$'dür ve bu, en sade biçimde $1 : 4$'tür.
 
 ::: pitfall pit:eqr-stop-early (Çok erken durmayın)
-Leo $18 : 27$ oranını sadeleştiriyor ve iki terimi de 3'e bölüyor. $6 : 9$ buluyor ve duruyor. Ama 6 ile 9'un hâlâ 3 ortak böleni var, bu yüzden $6 : 9$ en sade biçimde değildir. En sade biçim $2 : 3$'tür. En büyük ortak bölenle bölün ya da durmadan önce cevapta ortak bölen olup olmadığını kontrol edin.
+Leo $18 : 27$ oranını sadeleştiriyor ve iki terimi de 3'e bölüyor. $6 : 9$ buluyor ve duruyor. Ama 3, hâlâ 6 ile 9'un ortak bölenidir, bu yüzden $6 : 9$ en sade biçimde değildir. En sade biçim $2 : 3$'tür. En büyük ortak bölenle bölün ya da durmadan önce cevapta ortak bölen olup olmadığını kontrol edin.
 :::
 
 ::: check chk:eqr-simplest-form

@@ -62,7 +62,7 @@ Her tablo için $x$ ve $y$'nin doğru orantılı mı, ters orantılı mı, yoksa
 ::: exercise exr:ivp-what-is-fixed {level=2}
 Hangi niceliğin sabit olduğunu ve diğer ikisinin doğru orantılı mı, ters orantılı mı olduğunu söyleyin.
 
-1. Bir bisikletli okula her zaman, evden 6 km uzaklığa gidiyor ama farklı hızlarla.
+1. Bir bisikletli evden 6 km uzaktaki okula her gün farklı bir hızla gidiyor.
 2. Bir yürüyüşçü farklı günlerde 5 km/sa hızla, farklı sürelerle yürüyor.
 3. Bir yüzücü her gün 30 dakika, farklı hızlarla yüzüyor.
 :::
@@ -114,6 +114,6 @@ $x \times y = 48$ olan bütün $(x, y)$ doğal sayı ikililerini bulun. Hangi ik
 ## Konuşalım
 
 - Mai şöyle diyor: “Yağmur yağınca parka daha az kişi geliyor. O hâlde yağmur ile kişi sayısı ters orantılıdır.” Haklı mı? Neyi kontrol etmeniz gerekir?
-- Evde ya da okulda “biri artınca öteki azalır” türünden bir hikâye bulun. Paylaşılan bir toplam var mı? Varsa onun adını ve birimini söyleyin. Yoksa onun yerine neyin sabit kaldığını söyleyin.
+- Evde ya da okulda “biri artınca öteki azalır” türünden bir hikâye bulun. Paylaşılan bir bütün (iş, yol ya da yiyecek gibi) var mı? Varsa onun adını ve birimini söyleyin. Yoksa onun yerine neyin sabit kaldığını söyleyin.
 - Bir arkadaşınıza bir niceliği iki katına çıkarmanın öbürünü neden yarıya indirdiğini öğretin. Kareli kâğıt kullanın: @fig:ivp-double-half içindeki gibi 4 kareye 6 kare boyutunda bir dikdörtgeni iki yarıya kesin ve arkadaşınızın yarıları birleştirmesini isteyin. Sonra aynısını 3 kareye 10 kare boyutunda bir dikdörtgenle yapmasını isteyin.
 - Küçük proje: 60 kâğıt peçeteyi 1, 2, 3 ve 4 kişiyle katlayın (ya da 60 kartı ayırın) ve her ekibin süresini ölçün. Kişi sayısı ile sürenin tablosunu yapın ve çarpımları hesaplayın. Noktaları işaretleyin. Çarpımlar aynı kalıyor mu? Kalmıyorsa bu bölümün hangi varsayımı tutmuyor ve neden?

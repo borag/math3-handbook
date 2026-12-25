@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir kek tarifi her 2 yumurta için 3 su bardağı un istiyor. Sizin 6 yumurtanız var. Ne kadar una ihtiyacınız var? Bir araba 60 km/sa hızla gidiyor. 150 km yolu ne kadar sürede alır? Bir fiyat 80'den 92'ye çıkıyor. Fiyat yüzde kaç arttı? Bu kitap, bu türden soruları cevaplamayı ve her cevabın neden doğru olduğunu bilmeyi öğretir.
+Bir kek tarifi her 2 yumurta için 3 su bardağı un istiyor. Sizin 6 yumurtanız var. Ne kadar una ihtiyacınız var? Bir araba 60 km/sa hızla gidiyor. 150 km yolu ne kadar sürede alır? Bir fiyat 80 liradan 92 liraya çıkıyor. Fiyat yüzde kaç arttı? Bu kitap, bu türden soruları cevaplamayı ve her cevabın neden doğru olduğunu bilmeyi öğretir.
 
 ## Neden okumalı
 
@@ -44,11 +44,11 @@ Her bölümün parçaları aynıdır, böylece nerede olduğunuzu her zaman bili
 
 Yanınızda bir kalem ve kareli kâğıtla okuyun. Metin bir tablo ya da bir çift sayı doğrusu çizdiğinde siz de çizin. Çözümlü bir örnek bir adım verdiğinde, adımı okumadan önce kendiniz yapın. Hesap makinesi, kontroller için ve sonraki bölümlerdeki büyük sayılar için yararlıdır ama her kısmın ilk örneklerini elle yapın. Amaç, her adımın neden işe yaradığını görmektir ve sayılar bunu görebilmeniz için seçilmiştir.
 
-Bir cetvel, ölçekli bir harita ve bir mutfak terazisi da yararlıdır. Bölüm 10 sizden bir haritayı ölçmenizi ve bir odanın planını çizmenizi ister. Bazı alıştırmalar kendi gününüzden fiyatlar ya da süreler toplamanızı ister.
+Bir cetvel, ölçekli bir harita ve bir mutfak terazisi de yararlıdır. Bölüm 10 sizden bir haritayı ölçmenizi ve bir odanın planını çizmenizi ister. Bazı alıştırmalar kendi gününüzden fiyatlar ya da süreler toplamanızı ister.
 
 ## Para, birimler ve adlar
 
-Kitap metrik birimleri kullanır: metre, kilogram, litre, saniye ve saat. Bu kitapta paranın bir adı yoktur. 36 fiyatı, ülkenizin parasından 36 birim demektir ve kitabın kullandığı madenî paralar 1, 2, 5, 10, 20, 50 ve 100 değerindedir. Böylece bütün fiyatlar doğal sayıdır ve sayılar her ülkede doğru kalır. Ondalık gösterimler uzunluklardan, kütlelerden ve sürelerden gelir.
+Kitap metrik birimleri kullanır: metre, kilogram, litre, saniye ve saat. Fiyatlar lira ile yazılır. Bunlar dükkânlardaki gerçek fiyatlar değildir; hesabı kolaylaştırmak için seçilmiş sayılardır. Kitabın kullandığı paralar 1, 2, 5, 10, 20, 50 ve 100 liralıktır. Böylece bütün fiyatlar doğal sayıdır ve sayılar her ülkede doğru kalır. Ondalık gösterimler uzunluklardan, kütlelerden ve sürelerden gelir.
 
 Mai ve Leo adlı iki arkadaş birçok bölümde görünür. Yemek yaparlar, yolculuk ederler, alışveriş yaparlar ve para biriktirirler. Her zaman doğru cevabı bulamazlar. Biri bir hata yaptığında hatayı bulun, neyin yanlış gittiğini söyleyin ve nasıl düzeltileceğini söyleyin. Bu, öğrenmenin en iyi yollarından biridir.
 
@@ -60,4 +60,4 @@ Kitabı tek başınıza okuyabilirsiniz ama onun hakkında konuştuğunuzda daha
 
 Bölüm 1 ve 2, oran fikrini ve denk oranlar fikrini kurar. Sonraki her bölüm bunları kullanır, bu yüzden önce bunları okuyun. Bölüm 3, 4 ve 5, kilogram başına fiyatlar ve hızlar gibi birimli oranlar ve çift sayı doğrusu hakkındadır. Bölüm 6, 7 ve 8, yüzde hakkındadır: bir miktarın yüzdesi, bir yüzde değişim ve faiz. Bölüm 9 bütün bu fikirleri $y = kx$ kuralında toplar. Bölüm 10 ve 11 bu kuralı haritalar ve modeller için, ayrıca birinin artmasının diğerinin azalması demek olduğu nicelikler için kullanır.
 
-Kitabın sonunda, “Hazır mısınız?” testiyle aynı boyutta bir ara durak testi vardır. Bunu yapabiliyorsanız sonraki kitaplara hazırsınız: S11 İfadeler ve Denklemler ile S13 Veri ve Olasılık.
+Kitabın sonunda, “Hazır mısınız?” testiyle aynı uzunlukta bir kitap sonu değerlendirmesi vardır. Bunu yapabiliyorsanız sonraki kitaplara hazırsınız: S11 İfadeler ve Denklemler ile S13 Veri ve Olasılık.

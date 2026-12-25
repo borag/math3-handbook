@@ -7,13 +7,13 @@ reviewed_by: ""
 ---
 
 ::: answer chk:dnl-two-scales
-1. Üst doğruda 0, 2 ve 4 su bardağı var. İki su bardağı, 4 su bardağının yarısıdır, bu yüzden 6 yumurtanın yarısıyla eşleşir. Çentikler şöyledir: 0 su bardağının üstünde 0 yumurta, 2 su bardağının üstünde 3 yumurta, 4 su bardağının üstünde 6 yumurta.
+1. Üst doğruda 0, 2 ve 4 su bardağı var. İki su bardağı, 4 su bardağının yarısıdır, bu yüzden 6 yumurtanın yarısıyla eşleşir. Çentikler şöyledir: 0 su bardağının altında 0 yumurta, 2 su bardağının altında 3 yumurta, 4 su bardağının altında 6 yumurta.
 2. Yürüyen kişi 20 dakikada 5 km gider, bu yüzden 10 km iki katı kadar sürer, yani 40 dakika. Leo, 10 km'nin altına 30 dakika yazdı. 5 ile 20 ve 10 ile 30 ikilileri aynı oranda değildir.
 3. Bir dakika, 3 dakikanın üçte biridir, bu yüzden su da 18 L'nin üçte biridir: $18 \div 3 = 6$ L.
 :::
 
 ::: answer chk:dnl-finding
-1. Bire inin: $45 \div 3 = 15$ sayfa 1 dakikada. O zaman 4 dakika $4 \times 15 = 60$ sayfa, 7 dakika $7 \times 15 = 105$ sayfa verir.
+1. Önce 1 birimi bulun: 1 dakikada $45 \div 3 = 15$ sayfa. O zaman 4 dakika $4 \times 15 = 60$ sayfa, 7 dakika $7 \times 15 = 105$ sayfa verir.
 2. 8 m ve 2 kg'ı yarıya bölün: 4 m ve 1 kg elde edersiniz. 12 m, 8 m ile 4 m'dir, bu yüzden kütlesi $2 + 1 = 3$ kg olur.
 3. Yarıya bölün: 2 hafta ve 3 cm elde edersiniz. 6 hafta, 4 hafta ile 2 haftadır, bu yüzden bitki $6 + 3 = 9$ cm uzar. Leo iki doğruya da 2 ekledi: 2 hafta fazla ve 2 cm fazla. 2 haftalık bir adım 3 cm'lik bir adımla eşleşir, 2 cm'lik adımla değil.
 :::
@@ -32,9 +32,9 @@ reviewed_by: ""
 :::
 
 ::: solution exr:dnl-read
-1. 6 kg'ın üstünde 15 var, bu yüzden 15 öder.
-2. 10'un altında 4 kg var, bu yüzden 4 kg alabilirsiniz.
-3. 12 kg, 4 kg'lık 3 adımdır ve 4 kg 10 tutar. O hâlde 12 kg, $3 \times 10 = 30$ tutar.
+1. 6 kg'ın altında 15 lira var, bu yüzden 15 lira öder.
+2. 10 liranın üstünde 4 kg var, bu yüzden 4 kg alabilirsiniz.
+3. 12 kg, 4 kg'lık 3 adımdır ve 4 kg 10 lira tutar. O hâlde 12 kg, $3 \times 10 = 30$ lira tutar.
 :::
 
 ::: solution exr:dnl-draw
@@ -74,7 +74,7 @@ Her adım, üst doğruda $8 \div 4 = 2$ torba, alt doğruda $100 \div 4 = 25$ kg
 :::
 
 ::: solution exr:dnl-tap
-Bire inin: $20 \div 4 = 5$ L 1 dakikada. O zaman 6 dakika $6 \times 5 = 30$ L, 9 dakika $9 \times 5 = 45$ L verir.
+Önce 1 birimi bulun: 1 dakikada $20 \div 4 = 5$ L. O zaman 6 dakika $6 \times 5 = 30$ L, 9 dakika $9 \times 5 = 45$ L verir.
 :::
 
 ::: solution exr:dnl-recipe
@@ -88,7 +88,7 @@ Bire inin: $20 \div 4 = 5$ L 1 dakikada. O zaman 6 dakika $6 \times 5 = 30$ L, 9
 :::
 
 ::: solution exr:dnl-hours-to-min
-Mai haklı. Saatten dakikaya dönüşüm çarpanı 60'tır, bu yüzden 0.85 saat $0.85 \times 60 = 51$ dakikadır ve 1.85 saat 1 saat 51 dakikadır. Leo noktadan sonraki rakamları dakika olarak okudu ama bunlar saatin yüzde biridir.
+Mai'nin dediği doğru. Saatten dakikaya dönüşüm çarpanı 60'tır, bu yüzden 0.85 saat $0.85 \times 60 = 51$ dakikadır ve 1.85 saat 1 saat 51 dakikadır. Leo noktadan sonraki rakamları dakika olarak okudu ama bunlar saatin yüzde birleridir.
 :::
 
 ::: solution exr:dnl-speed-units
@@ -99,29 +99,29 @@ Mai haklı. Saatten dakikaya dönüşüm çarpanı 60'tır, bu yüzden 0.85 saat
 :::
 
 ::: solution exr:dnl-backwards
-Üst doğruya cıvataları, alt doğruya dakikaları yazın; 8'in üstünde 360 olsun. Yarıya bölün: 4'ün üstünde 180. Bire inin: 1 dakikanın üstünde $360 \div 8 = 45$ cıvata. O zaman 225 cıvata, $180 + 45$ cıvatadır, bu yüzden $4 + 1 = 5$ dakika sürer.
+Üst doğruya cıvataları, alt doğruya dakikaları yazın; 8'in üstünde 360 olsun. Yarıya bölün: 4'ün üstünde 180. 1 dakikayı bulun: 1 dakikanın üstünde $360 \div 8 = 45$ cıvata. O zaman 225 cıvata, $180 + 45$ cıvatadır, bu yüzden $4 + 1 = 5$ dakika sürer.
 :::
 
 ::: solution exr:dnl-cloth
-İki uzunluğu da metreyle yazın: 175 cm, 1.75 m'dir. Mai $1.75 \times 8 = 14$ öder. Leo $2.25 \times 8 = 18$ öder. Leo daha çok öder, $18 - 14 = 4$ fazla.
+İki uzunluğu da metreyle yazın: 175 cm, 1.75 m'dir. Mai $1.75 \times 8 = 14$ lira öder. Leo $2.25 \times 8 = 18$ lira öder. Leo daha çok öder, $18 - 14 = 4$ lira fazla.
 :::
 
 ::: solution exr:dnl-choose
 1. Şeritler, çünkü hikâye bir toplamı paylaştırıyor. $3 + 4 = 7$ kutu vardır ve bir kutu $84 \div 7 = 12$ cm'dir. Parçalar $3 \times 12 = 36$ cm ve $4 \times 12 = 48$ cm'dir.
-2. Çift sayı doğrusu, çünkü 30 saniye, 80 saniyenin tam katı değildir. 8'e bölün: 10 saniyenin üstünde 50 m. O zaman 30 saniye, 10 saniyelik 3 adımdır, bu yüzden koşucu $3 \times 50 = 150$ m koşar.
+2. Çift sayı doğrusu, çünkü 30 saniye, 80 saniyenin tam katı değildir. 8'e bölün: 10 saniyenin altında 50 m. O zaman 30 saniye, 10 saniyelik 3 adımdır, bu yüzden koşucu $3 \times 50 = 150$ m koşar.
 3. Oran tablosu, çünkü sayılar büyük. İki satırı da $24\,000 \div 4000 = 6$ ile çarpın: çiftlikte $6 \times 3 = 18$ işçi var.
 :::
 
 ::: solution exr:dnl-not-ratio
-Doğru ücret $30 + 3 \times 20 = 90$'dır. Çift sayı doğrusu, 0'ın üstünde 0 ister ama 0 saat iş 0 değil 30 tutar. Ayrıca 2 saat $30 + 40 = 70$ tutar ve bu, 50'nin iki katı değildir. Ücret ile saatler bir oran içinde değildir.
+Doğru ücret $30 + 3 \times 20 = 90$ liradır. Çift sayı doğrusu, 0'ın üstünde 0 ister ama 0 saat iş 0 lira değil 30 lira tutar. Ayrıca 2 saat $30 + 40 = 70$ lira tutar ve bu, 50 liranın iki katı değildir. Ücret ile saatler orantılı değildir.
 :::
 
 ::: solution exr:dnl-why-add
-Bire inin: 1'in üstünde $15 \div 6 = 2.5$ vardır, bu yüzden 10'un üstünde $10 \times 2.5 = 25$ vardır. @prop:dnl-add ile: 4 ile 10 ikilisi doğrunun üzerindedir, çünkü 2 ile 5 ikilisinin 2 katıdır ve 2 ile 5, 6 ile 15 ikilisinin 3'e bölünmüş hâlidir. 6 ile 15 ve 4 ile 10 ikililerini toplayın: $6 + 4 = 10$ ile $15 + 10 = 25$ elde edersiniz.
+Önce 1 birimi bulun: 1'in altında $15 \div 6 = 2.5$ vardır, bu yüzden 10'un altında $10 \times 2.5 = 25$ vardır. @prop:dnl-add ile: 4 ile 10 ikilisi doğrunun üzerindedir, çünkü 2 ile 5 ikilisinin 2 katıdır ve 2 ile 5, 6 ile 15 ikilisinin 3'e bölünmüş hâlidir. 6 ile 15 ve 4 ile 10 ikililerini toplayın: $6 + 4 = 10$ ile $15 + 10 = 25$ elde edersiniz.
 :::
 
 ::: solution exr:dnl-two-factors
-$x$ birim A, @prop:dnl-convert ile $f \times x$ birim B'dir. Bu da $g \times (f \times x) = (f \times g) \times x$ birim C eder. Yani 1 birim A, $f \times g$ birim C'dir ve $f \times g$, A'dan C'ye dönüşüm çarpanıdır. Saatten saniyeye: $60 \times 60 = 3600$. Kilometreden santimetreye: $1000 \times 100 = 100\,000$.
+@prop:dnl-convert gereğince $x$ birim A, $f \times x$ birim B'dir. Bu da $g \times (f \times x) = (f \times g) \times x$ birim C eder. Yani 1 birim A, $f \times g$ birim C'dir ve $f \times g$, A'dan C'ye dönüşüm çarpanıdır. Saatten saniyeye: $60 \times 60 = 3600$. Kilometreden santimetreye: $1000 \times 100 = 100\,000$.
 :::
 
 ::: solution exr:dnl-snail

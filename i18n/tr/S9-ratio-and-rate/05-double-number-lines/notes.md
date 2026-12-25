@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Sayı doğruları, oranlarla karşılaştırıldığında gençtir. Sayıların büyüklükleriyle orantılı aralıklarla yerleştirildiği bir doğru fikri, cetvellerin ve haritaların ölçeklerinden ve yapı ustalarının ölçü çubuklarından doğdu. Çift ölçek, adından daha eskidir. Eski cetvellerin bir kenarında inç, öbür kenarında santimetre vardı. Eski termometrelerde iki ölçek yan yanaydı: biri Celsius derece, biri Fahrenheit derece. Termometre, “0'ın altına 0” kuralının neden önemli olduğunu gösterir: 0 °C, 32 °F'dir. Bu yüzden iki sıcaklık ölçeği bir oran içinde değildir ve çift sayı doğrusu onlara uymaz.
+Sayı doğruları, oranlara göre çok daha yenidir. Sayıların büyüklükleriyle orantılı aralıklarla yerleştirildiği bir doğru fikri, cetvellerin ve haritaların ölçeklerinden ve yapı ustalarının ölçü çubuklarından doğdu. Çift ölçek, adından daha eskidir. Eski cetvellerin bir kenarında inç, öbür kenarında santimetre vardı. Eski termometrelerde iki ölçek yan yanaydı: biri santigrat (Celsius), öbürü Fahrenheit. Termometre, “0'ın altına 0” kuralının neden önemli olduğunu gösterir: 0 °C, 32 °F'dir. Bu yüzden iki sıcaklık ölçeği orantılı değildir ve çift sayı doğrusu onlara uymaz.
 
 Çift sayı doğrusu, yirminci yüzyılın sonlarında okullarda yaygın bir araç oldu. Birçok ders kitabı bugün onu şerit modeli ile grafik arasında bir köprü olarak kullanıyor [@vandewalle2019].
 

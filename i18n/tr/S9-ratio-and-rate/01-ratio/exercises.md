@@ -125,7 +125,7 @@ Bir torbadaki madenî paralardan 1'liklerin 2'liklere oranı $2 : 3$, 2'liklerin
 :::
 
 ::: exercise exr:rat-two-jugs {level=3}
-A sürahisinde meyve suyu ve suyun $1 : 3$ oranında olduğu 8 litre içecek var. B sürahisinde meyve suyu ve suyun $3 : 5$ oranında olduğu 8 litre içecek var. Mai iki sürahiyi de büyük bir kaseye boşaltıyor. Kasedeki meyve suyunun suya oranı nedir? Kasedeki içeceğin kaçta kaçı meyve suyudur?
+A sürahisinde meyve suyu ve suyun $1 : 3$ oranında olduğu 8 litre içecek var. B sürahisinde meyve suyu ve suyun $3 : 5$ oranında olduğu 8 litre içecek var. Mai iki sürahiyi de büyük bir kâseye boşaltıyor. Kâsedeki meyve suyunun suya oranı nedir? Kâsedeki içeceğin kaçta kaçı meyve suyudur?
 :::
 
 ::: exercise exr:rat-same-shares {level=3}
@@ -134,7 +134,7 @@ Herhangi bir miktarı $2 : 4$ oranında paylaştırmanın, $1 : 2$ oranında pay
 
 ## Konuşalım
 
-- Mai şöyle diyor: “Boyada mavi ve sarı $2 : 3$ oranında, yani mavi boyanın $\tfrac{2}{5}$ kadarıdır.” Leo şöyle diyor: “Hayır, mavi boyanın $\tfrac{2}{3}$ kadarıdır.” Hangisi haklı? Açıklamak için @fig:rat-paint içindeki resmi kullanın.
+- Mai şöyle diyor: “Boyada mavi ve sarı $2 : 3$ oranında, yani mavi, boyanın $\tfrac{2}{5}$ kadarıdır.” Leo şöyle diyor: “Hayır, mavi, boyanın $\tfrac{2}{3}$ kadarıdır.” Kimin dediği doğru? Açıklamak için @fig:rat-paint içindeki resmi kullanın.
 - Gününüzden iki karşılaştırma bulun: biri, nesneler büyürken farkın aynı kaldığı, öbürü oranın aynı kaldığı bir karşılaştırma olsun. Hangi tür daha yaygındır?
 - Bir arkadaşınıza @fig:rat-share içindeki çıkartmalarla eşit kutular yöntemini öğretin. Sonra ona payların farkının bilindiği kendi problemlerinizden birini verin ve çözmesini izleyin.
 - Küçük proje: beğendiğiniz, 4 kişilik bir tarif bulun. Malzemelerinden ikisinin oranını yazın. Sonra 8 kişi ve 12 kişi için miktarları yazın. Bu kişi sayılarından biri için tarifi ailenizle ya da arkadaşlarınızla pişirin ve nasıl geçtiğini diğerlerine anlatın.

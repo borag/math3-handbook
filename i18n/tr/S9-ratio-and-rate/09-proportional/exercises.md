@@ -33,9 +33,9 @@ Orantılı bir ilişkinin doğrusu $(3, 12)$ noktasından geçiyor. $k$ değerin
 ::: exercise exr:prp-stories {level=1}
 İkinci nicelik birinciyle orantılı mı? Bir gerekçe verin.
 
-1. Bilet sayısı ve tutar; bileti 7.
+1. Bilet sayısı ve tutar; bileti 7 lira.
 2. Bir ağacın yaşı ve boyu.
-3. Mai'nin çalıştığı saat sayısı ve kazancı; saati 12.
+3. Mai'nin çalıştığı saat sayısı ve kazancı; saati 12 lira.
 4. Sabah sıcaklığı ve öğle sıcaklığı.
 :::
 
@@ -63,7 +63,7 @@ Hangi denklemler orantılı bir ilişki verir? Veren her biri için $k$ değerin
 :::
 
 ::: exercise exr:prp-gym {level=2}
-A spor salonu üyelik için 30, sonra her giriş için 5 istiyor. B spor salonu üyelik için hiçbir şey istemiyor, her giriş için 8 istiyor.
+A spor salonu üyelik için 30 lira, sonra her giriş için 5 lira istiyor. B spor salonu üyelik için hiçbir şey istemiyor, her giriş için 8 lira istiyor.
 
 1. Her salonda $v$ girişin tutarını yazın.
 2. Hangi tutar giriş sayısıyla orantılıdır?
@@ -91,7 +91,7 @@ Leo şöyle diyor: “Bir grafikteki doğru her zaman orantılı bir ilişki gö
 :::
 
 ::: exercise exr:prp-sum {level=3}
-$y$, $x$ ile orantılıdır. $(x_1, y_1)$ ve $(x_2, y_2)$ ikilileri birlikte gidiyor. $x_1 + x_2$ ile $y_1 + y_2$ değerlerinin de birlikte gittiğini gösterin. Bölümün başındaki elmalarla bir örnek verin.
+$y$, $x$ ile orantılıdır. $(x_1, y_1)$ ve $(x_2, y_2)$ ikililerinde $x$ ve $y$ değerleri birbirine karşılık geliyor. $x_1 + x_2$ ile $y_1 + y_2$ değerlerinin de birbirine karşılık geldiğini gösterin. Bölümün başındaki elmalarla bir örnek verin.
 :::
 
 ::: exercise exr:prp-chain {level=3}

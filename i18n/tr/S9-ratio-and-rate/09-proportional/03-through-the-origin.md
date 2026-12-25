@@ -6,12 +6,12 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$(x, y)$ değer ikilisi bir ızgara üzerinde bir noktadır: $x$ kadar sağa, $y$ kadar yukarı gidin. İki eksenin kesiştiği $(0, 0)$ noktasına ızgaranın orijini denir. Bölüm 4'te sabit bir hızın noktaları orijinden geçen bir doğru üzerinde duruyordu. Bu, her doğru orantı için geçerlidir.
+$(x, y)$ değer ikilisi bir ızgara üzerinde bir noktadır: $x$ kadar sağa, $y$ kadar yukarı gidin. İki eksenin kesiştiği $(0, 0)$ noktasına ızgaranın orijini denir. Bölüm 4'te sabit bir hızın noktaları orijinden geçen bir doğru üzerindeydi. Bu, her doğru orantı için geçerlidir.
 
 ## 0'dan geçen bir doğru
 
 ::: proposition prop:prp-line (Grafik, orijinden geçen bir doğrudur)
-$y = k \times x$ olsun ve $k$, 0'dan büyük olsun. O zaman $(x, y)$ noktaları orijinden geçen bir doğru üzerinde durur. Sağa doğru atılan her 1 birimlik adım için doğru $k$ birim yukarı çıkar. Doğru $(1, k)$ noktasından geçer.
+$y = k \times x$ olsun ve $k$, 0'dan büyük olsun. O zaman $(x, y)$ noktaları orijinden geçen bir doğru üzerindedir. Sağa doğru atılan her 1 birimlik adım için doğru $k$ birim yukarı çıkar. Doğru $(1, k)$ noktasından geçer.
 :::
 
 ::: proof
@@ -21,7 +21,7 @@ $x = 0$ için $y = k \times 0 = 0$ olur, bu yüzden orijin grafiğin üzerindedi
 @fig:prp-steps içindeki resim, $y = 1.5 \times x$ için adımları gösteriyor. Her adım 1 birim sağa ve 1.5 birim yukarı gider, adımlar da doğrunun altında bir merdiven oluşturur.
 
 ::: figure fig:prp-steps {fig=s9-prp-steps width=1}
-$y = 1.5 \times x$ grafiği. Sağa doğru her 1 birimlik adım 1.5 birim yukarı çıkar. Bütün adımlar aynıdır, bu yüzden noktalar orijinden ve $(1, 1.5)$ noktasından geçen tek bir doğru üzerinde durur.
+$y = 1.5 \times x$ grafiği. Sağa doğru her 1 birimlik adım 1.5 birim yukarı çıkar. Bütün adımlar aynıdır, bu yüzden noktalar orijinden ve $(1, 1.5)$ noktasından geçen tek bir doğru üzerindedir.
 :::
 
 ## Bir grafikten $k$ değerini okumak
@@ -48,8 +48,8 @@ Sabit hızla giden iki arabanın süreye göre aldığı yol. A arabası $(2, 16
 
 Karşıtı da doğrudur: orijinden geçen bir doğru her zaman bir doğru orantının grafiğidir.
 
-::: proposition prop:prp-line-converse (Orijinden geçen bir doğru orantılıdır)
-Bir ilişkinin $(x, y)$ noktaları orijinden geçen bir doğru üzerinde dursun ve bu doğru düşey eksen olmasın. O zaman $y$, $x$ ile orantılıdır.
+::: proposition prop:prp-line-converse (Orijinden geçen bir doğru, orantılı bir ilişkinin grafiğidir)
+Bir ilişkinin $(x, y)$ noktaları orijinden geçen bir doğru üzerinde olsun ve bu doğru düşey eksen olmasın. O zaman $y$, $x$ ile orantılıdır.
 :::
 
 ::: proof
@@ -57,7 +57,7 @@ Doğru düşey eksen değildir, bu yüzden $x = 1$ üzerindeki düşey doğruyu 
 :::
 
 ::: pitfall pit:prp-straight-not-enough (Bir doğru olması yetmez)
-Orijinden geçmeyen bir doğru, bir doğru orantının grafiği değildir. @sec:same-ratio-every-time kısmındaki taksinin noktaları $(1, 7)$, $(2, 9)$ ve $(3, 11)$'dir. Bunlar bir doğru üzerinde durur ama doğru düşey ekseni 0'da değil, 5'te keser. İkisini de kontrol edin: bir doğru olması ve orijinden geçmesi.
+Orijinden geçmeyen bir doğru, bir doğru orantının grafiği değildir. @sec:same-ratio-every-time kısmındaki taksinin noktaları $(1, 7)$, $(2, 9)$ ve $(3, 11)$'dir. Bunlar bir doğru üzerindedir ama doğru düşey ekseni 0'da değil, 5'te keser. İkisini de kontrol edin: bir doğru olması ve orijinden geçmesi.
 :::
 
 ::: check chk:prp-graph

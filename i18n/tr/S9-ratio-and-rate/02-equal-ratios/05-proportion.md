@@ -6,15 +6,15 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Mai'nin her zamanki şurubunda 5 bardak suya 3 bardak şurup konur. Okuldaki bir parti için büyük bir kasesi var ve 40 bardak su kullanmak istiyor. Kaç bardak şurup koymalı? $3 : 5$ ile aynı karışım olan ? : 40 oranına ihtiyacı var. İki oranın eşit olduğunu söyleyen bir ifadenin kendine ait bir adı vardır.
+Mai'nin her zamanki şurubunda 5 bardak suya 3 bardak şurup konur. Okuldaki bir parti için büyük bir kâsesi var ve 40 bardak su kullanmak istiyor. Kaç bardak şurup koymalı? $3 : 5$ ile aynı karışım olan ? : 40 oranına ihtiyacı var. İki oranın eşit olduğunu söyleyen bir ifadenin kendine ait bir adı vardır.
 
 ## İki eşit oran
 
 ::: definition def:eqr-proportion (Orantı) {lean="none: school language for the statement that two ratios are equivalent; the proposition below gives the test"}
-İki oranın eşit olduğunu söyleyen $a : b = c : d$ ifadesine **orantı** denir. Bunu “$a$, $b$'ye nasıl ise $c$, $d$'ye öyledir” diye okuruz.
+İki oranın eşit olduğunu söyleyen $a : b = c : d$ ifadesine **orantı** denir. Bunu “$a$'nın $b$'ye oranı, $c$'nin $d$'ye oranına eşittir” diye okuruz.
 :::
 
-$2 : 3 = 4 : 6$ ifadesi bir orantıdır ve doğrudur. $2 : 3 = 4 : 5$ ifadesi de bir orantıdır ama yanlıştır, çünkü oranlar denk değildir. Mai'nin kasesi, bir terimi eksik olan $3 : 5 = ? : 40$ orantısını verir. Görevi, bu orantıyı doğru yapan sayıyı bulmaktır.
+$2 : 3 = 4 : 6$ ifadesi bir orantıdır ve doğrudur. $2 : 3 = 4 : 5$ ifadesi de bir orantıdır ama yanlıştır, çünkü oranlar denk değildir. Mai'nin kâsesi, bir terimi eksik olan $3 : 5 = ? : 40$ orantısını verir. Görevi, bu orantıyı doğru yapan sayıyı bulmaktır.
 
 Bir orantıdaki dört sayının yerleri sabittir. $a : b = c : d$ içinde $a$ ve $c$ birinci niceliğin miktarlarıdır, $b$ ve $d$ ikinci niceliğin miktarlarıdır. $a$ şurupsa $c$ de şurup olmalıdır.
 
@@ -50,7 +50,7 @@ $3 : 4 = 5 : 6$ için dış çarpım $3 \times 6 = 18$, iç çarpım $4 \times 5
 
 ## Eksik terimi bulmak
 
-Artık bir orantının eksik terimini bulmak için üç yolunuz var: oran tablosu, oranın değeri ve çarpım testi. Bunları Mai'nin kasesinde, $3 : 5 = ? : 40$ orantısında kullanın.
+Artık bir orantının eksik terimini bulmak için üç yolunuz var: oran tablosu, oranın değeri ve çarpım testi. Bunları Mai'nin kâsesinde, $3 : 5 = ? : 40$ orantısında kullanın.
 
 Oran tablosuyla: @fig:eqr-missing içindeki gibi 3 ile 5'i ilk sütuna, 40'ı boş kutunun altına yazın. 5'ten 40'a geçiş $\times 8$'dir. Üst satırda aynı adım $3 \times 8 = 24$ verir. Demek ki Mai'nin 24 bardak şuruba ihtiyacı var.
 
@@ -77,7 +77,7 @@ Adım 4. Çarpımlarla kontrol edin. $4 \times 15 = 60$ ve $6 \times 10 = 60$.
 Bu örnek bir oranın içindeki çarpanı, 1.5'i kullandı. Oran tablosu ise iki oran arasındaki çarpanı, 8'i kullanmıştı. İkisi de işe yarar. Doğal sayı olan ya da kolay bir ondalık gösterim olan çarpanı seçin.
 
 ::: pitfall pit:eqr-places (Nicelikleri yerlerinde tutun)
-Leo, Mai'nin kasesini $3 : 5 = 40 : ?$ diye yazıyor. Bu, suyu şurubun yerine koyar ve yaklaşık 66.7 bardak olan cevabı yanlıştır. Bir orantı yazmadan önce niceliklerin adlarını sırayla söyleyin: “şurup, suya nasıl ise şurup suya öyledir”. Sonra her sayıyı yerine koyun.
+Leo, Mai'nin kâsesini $3 : 5 = 40 : ?$ diye yazıyor. Bu, suyu şurubun yerine koyar ve yaklaşık 66.7 bardak olan cevabı yanlıştır. Bir orantı yazmadan önce niceliklerin adlarını sırayla söyleyin: “şurubun suya oranı, şurubun suya oranına eşittir”. Sonra her sayıyı yerine koyun.
 :::
 
 ::: check chk:eqr-proportion

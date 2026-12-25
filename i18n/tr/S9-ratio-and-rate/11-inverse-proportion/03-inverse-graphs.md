@@ -57,7 +57,7 @@ $x$ ve $y$, sabit çarpımı $c$ olan ters orantılı nicelikler olsun. O hâlde
 ::: proof
 Düşey eksendeki bir noktada $x = 0$ olur. O zaman $y$ ne olursa olsun $x \times y = 0 \times y = 0$ olur. Oysa çarpım $c$ olmalıdır ve $x$ ile $y$ sıfırdan büyük olduğu için $c$ sıfırdan büyüktür. Bu yüzden grafiğin hiçbir noktasında $x = 0$ değildir. Aynı biçimde, $y = 0$ olan bir noktada çarpım 0 olur, bu yüzden grafiğin hiçbir noktası yatay eksen üzerinde değildir.
 
-Şimdi grafiğin üç noktasını alın: $(1, c)$, $(2, c \div 2)$ ve $(4, c \div 4)$. Birinci noktadan ikinciye $x$ 1 artar ve $y$ de $c \div 2$ azalır. İkinci noktadan üçüncüye $x$ 2 artar, yani iki kat fazla. Bir doğru üzerinde $y$ bu kez $2 \times (c \div 2) = c$ azalırdı. Oysa $y$ yalnızca $c \div 2 - c \div 4 = c \div 4$ azalır. Demek ki üç nokta aynı doğru üzerinde değildir.
+Şimdi grafiğin üç noktasını alın: $(1, c)$, $(2, c \div 2)$ ve $(4, c \div 4)$. Birinci noktadan ikinciye $x$ 1 artar ve $y$ de $c \div 2$ azalır. İkinci noktadan üçüncüye $x$ 2 artar, yani öncekinin iki katı kadar. Bir doğru üzerinde $y$ bu kez $2 \times (c \div 2) = c$ azalırdı. Oysa $y$ yalnızca $c \div 2 - c \div 4 = c \div 4$ azalır. Demek ki üç nokta aynı doğru üzerinde değildir.
 :::
 
 Birinci kısmı hikâyede de görebilirsiniz. Sıfır boyacı çiti hiçbir zaman boyamaz, bu yüzden $x = 0$ için bir nokta yoktur. Hiçbir boyacı ekibi de 0 saatte işi bitirmez. Boyacı sayısı arttıkça süre gitgide küçülür ama hiçbir zaman 0 olmaz. Eğri yatay eksene gitgide yaklaşır ve ona hiç değmez.
@@ -77,7 +77,7 @@ Birinci kısmı hikâyede de görebilirsiniz. Sıfır boyacı çiti hiçbir zama
 | Grafiğin biçimi | bir doğru | bir eğri |
 | $(0, 0)$'dan geçer mi? | evet | hayır, hiçbir eksenle kesişmez |
 
-::: example ex:ivp-line-down (Örnek olmayan bir durum: alçalan bir doğru)
+::: example ex:ivp-line-down (Ters orantılı olmayan bir durum: alçalan bir doğru)
 @fig:ivp-tank içindeki depoda kalan su da zaman arttıkça azalır. Ama noktaları bir doğru üzerindedir ve bu doğru iki eksenle de kesişir: musluk açıldığında $(0, 60)$ noktasında, depo boşaldığında $(6, 0)$ noktasında. Alçalan bir grafik her zaman ters orantı değildir. Noktalar bir doğru üzerindeyse ya da grafik bir eksenle buluşuyorsa nicelikler ters orantılı değildir.
 :::
 

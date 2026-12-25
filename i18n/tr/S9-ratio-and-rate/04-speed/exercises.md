@@ -60,7 +60,7 @@ Bir tren 09:40'ta kalkıyor ve 12:10'da varıyor. Yolculuk 200 km. Trenin ortala
 :::
 
 ::: exercise exr:spd-two-forty-five {level=2}
-Bir yolculuk sabit 60 km/sa hızla 2 saat 45 dakika sürüyor. Leo $2.45 \times 60 = 147$ km buluyor. Leo'nun hatasını ve doğru yolu bulun.
+Bir yolculuk 60 km/sa sabit hızla 2 saat 45 dakika sürüyor. Leo $2.45 \times 60 = 147$ km buluyor. Leo'nun hatasını ve yolun doğru uzunluğunu bulun.
 :::
 
 ::: exercise exr:spd-thunder {level=2}
@@ -75,7 +75,7 @@ Bir otobüs 10 dakikada 4 km gidiyor, bir durakta 5 dakika bekliyor ve 15 dakika
 :::
 
 ::: exercise exr:spd-there-back-again {level=2}
-Bir kamyonet bir pazara 45 km/sa hızla 90 km gidiyor ve aynı yoldan 90 km/sa hızla dönüyor. Gidiş dönüş için ortalama hızı bulun. Bu, iki hızın aritmetik ortalamasından fazla mı, az mı?
+Bir kamyonet bir pazara 45 km/sa hızla 90 km gidiyor ve aynı yoldan 90 km/sa hızla dönüyor. Gidiş dönüş için ortalama hızı bulun. Bu, iki hızın aritmetik ortalamasından büyük mü, küçük mü?
 :::
 
 ::: exercise exr:spd-draw-graph {level=2}
@@ -112,6 +112,6 @@ Bir gidiş dönüş yolculuğunda bir yönde 60 km/sa, öbür yönde 40 km/sa h�
 ## Konuşalım
 
 - Leo'nun babası şöyle diyor: “Oraya 60 km/sa hızla gittim, 40 km/sa hızla döndüm, yani ortalama hızım 50 km/sa.” Bunun neden yanlış olduğunu açıklamak için @fig:spd-there-back içindeki resmi kullanın. Yolculuğu, 50 km/sa doğru olacak şekilde nasıl değiştirebilirsiniz?
-- 1 km/dk mi, 50 km/sa mı daha hızlı? Nasıl karar verdiğinizi ve ikisini karşılaştırmak için hangi birimi seçtiğinizi konuşun.
+- Hangi hız daha yüksek: 1 km/dk mi, 50 km/sa mı? Nasıl karar verdiğinizi ve ikisini karşılaştırmak için hangi birimi seçtiğinizi konuşun.
 - Bir arkadaşınıza 36 km/sa hızın neden 10 m/s olduğunu @fig:spd-convert içindeki oran tablosuyla öğretin. 3.6 sayısını en sona kadar kullanmayın. Sonra arkadaşınızdan 54 km/sa hızı aynı yolla m/s cinsine çevirmesini isteyin.
 - Küçük proje: kendi yürüme hızınızı bulun. Örneğin bir atletizm pistinde 100 m ölçün ve normal adımlarınızla yürürken süreyi tutun. Hızınızı m/s ve km/sa cinsinden bulun. Sonra sık yürüyerek gittiğiniz bir yer seçin, uzaklığını bir haritadan bulun ve yürüyüşün ne kadar süreceğini tahmin edin. Oraya yürüyün, süreyi tutun ve süreyi tahmininizle karşılaştırın.

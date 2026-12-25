@@ -12,7 +12,7 @@ Mai, bahçedeki bir tankı musluktan doldurur. 3 dakika sonra tankta 12 litre su
 Bir musluk bir tankı dolduruyor. 0, 1, 2 ve 3 dakika sonra tankta 0, 4, 8 ve 12 litre su var. Her dakika aynı 4 litre eklenir.
 :::
 
-Su ve zaman bir oran oluşturur: her 3 dakikada 12 litre. Ama bu oran, Bölüm 1'deki oranlara benzemez. Orada iki uzunluğu aynı birimle yazabiliyordunuz, örneğin santimetre cinsinden $50 : 200$. Burada niceliklerden biri litre cinsinden bir kapasite, öbürü dakika cinsinden bir zamandır. Hiçbir birim ikisini birden ölçemez. Bu yüzden iki birimi de cümlede tutmanız gerekir: 3 dakikada 12 litre.
+Su ve zaman bir oran oluşturur: her 3 dakikada 12 litre. Ama bu oran, Bölüm 1'deki oranlara benzemez. Orada iki uzunluğu aynı birimle yazabiliyordunuz, örneğin santimetre cinsinden $50 : 200$. Burada niceliklerden biri litre cinsinden su miktarı, öbürü dakika cinsinden zamandır. Hiçbir birim ikisini birden ölçemez. Bu yüzden iki birimi de cümlede tutmanız gerekir: 3 dakikada 12 litre.
 
 ## Birimli oran nedir
 
@@ -24,7 +24,7 @@ Her birinin kendi birimi olan, farklı türde iki niceliğin oranına **birimli 
 
 ::: example ex:urt-rates (Günlük hayatta birimli oranlar)
 - Bir araba 2 saatte 150 km gider. Birimli oran 2 saatte 150 km'dir. Bölüm 4, yolun zamana birimli oranına hız der.
-- Bir dükkân 3 kg elmayı 12'ye satıyor. Birimli oran 3 kg için 12'lik bir fiyattır.
+- Bir dükkân 3 kg elmayı 12 liraya satıyor. Birimli oran 3 kg için 12 liralık bir fiyattır.
 - Leo 4 dakikada 180 sözcük yazıyor. Birimli oran 4 dakikada 180 sözcüktür.
 - Bir araba her 100 km'de 6 litre yakıt harcıyor. Birimli oran 100 km'de 6 L'dir.
 - Bir kalp 15 saniyede 18 kez atıyor. Birimli oran 15 saniyede 18 attır.
@@ -43,14 +43,14 @@ Mai 12 yaşında ve boyu 150 cm. “12 yılda 150 cm” bir birimli oran mıdır
 Sabit bir birimli oranda ikinci niceliği eşit parçalara bölebilirsiniz, birinci nicelik de aynı sayıda eşit parçaya bölünür.
 
 ::: proposition prop:urt-steady (Sabit bir birimli oranı bölmek)
-Sabit bir birimli oran, ikinci niceliğin $b$ biriminde birinci niceliğin $a$ birimidir. $b$ birimi $n$ eşit parçaya bölün. O zaman her parça, birinci niceliğin $a \div n$ birimiyle birlikte gider.
+Sabit bir birimli oran, ikinci niceliğin $b$ biriminde birinci niceliğin $a$ birimidir. $b$ birimi $n$ eşit parçaya bölün. O zaman her parçaya birinci niceliğin $a \div n$ birimi karşılık gelir.
 :::
 
 ::: proof
-İkinci niceliğin $n$ parçası eşittir. Birimli oran sabit olduğu için ikinci niceliğin eşit parçaları birinci niceliğin eşit miktarlarıyla birlikte gider. Bu $n$ eşit miktar birlikte bütün $a$ birimi oluşturur. Bu yüzden her biri, $a$'nın $n$ eşit parçaya bölünmüş hâlidir, yani $a \div n$ birimdir.
+İkinci niceliğin $n$ parçası eşittir. Birimli oran sabit olduğu için ikinci niceliğin eşit parçalarına birinci niceliğin eşit miktarları karşılık gelir. Bu $n$ eşit miktar birlikte bütün $a$ birimi oluşturur. Bu yüzden her biri, $a$'nın $n$ eşit parçaya bölünmüş hâlidir, yani $a \div n$ birimdir.
 :::
 
-Musluk için 3 dakika, 1 dakikalık 3 eşit parçadır. Bu yüzden her dakika $12 \div 3 = 4$ litreyle birlikte gider. @fig:urt-tap bunu gösteriyor. Bu önerme, bir sonraki kısmın 3 dakikada 12 litreden 1 dakikada 4 litreye geçebilmesinin nedenidir.
+Musluk için 3 dakika, 1 dakikalık 3 eşit parçadır. Bu yüzden her dakikaya $12 \div 3 = 4$ litre karşılık gelir. @fig:urt-tap bunu gösteriyor. Bu önerme, bir sonraki kısmın 3 dakikada 12 litreden 1 dakikada 4 litreye geçebilmesinin nedenidir.
 
 ## Birimli oranı yazmak
 
@@ -63,7 +63,7 @@ Adım 1. Nicelikleri ve birimlerini adlandırın. Birinci nicelik sayfa sayısı
 
 Adım 2. Birimli oranı hikâyenin sırasıyla yazın: 3 dakikada 90 sayfa.
 
-Adım 3. Zamanı 1 dakikalık parçalara bölün. 3 dakika 3 eşit parçadır, bu yüzden @prop:urt-steady uyarınca her dakika $90 \div 3 = 30$ sayfayla birlikte gider.
+Adım 3. Zamanı 1 dakikalık parçalara bölün. 3 dakika 3 eşit parçadır, bu yüzden @prop:urt-steady uyarınca her dakikaya $90 \div 3 = 30$ sayfa karşılık gelir.
 
 Adım 4. Cevabı birimleriyle verin. Yazıcı dakika başına 30 sayfa basar, yani 30 sayfa/dk.
 :::
@@ -78,5 +78,5 @@ Bir tren 1 saat 30 dakikada 120 km gidiyor. Leo zamanı 1.3 saat diye yazıyor. 
 1. Bunlardan hangileri birimli orandır? (a) Her 2 yumurta için 3 su bardağı un. (b) 40 cm'lik bir çubuk ve 3 m'lik bir ip. (c) 5 dakikada 25 litre su.
 2. Bir pompa sabit bir birimli oranla 4 dakikada 600 litre taşıyor. 1 dakikada kaç litre taşır?
 3. 2 saat 15 dakikayı saat cinsinden ondalık gösterimle yazın.
-4. Bir dükkân 5 kg patatesi 20'ye satıyor. Bu birimli oranı “başına” sözüyle yazın.
+4. Bir dükkân 5 kg patatesi 20 liraya satıyor. Bu birimli oranı “başına” sözüyle yazın.
 :::

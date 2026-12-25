@@ -32,7 +32,7 @@ reviewed_by: ""
 1. Toplam yol $150 + 50 = 200$ km'dir. Mola dâhil toplam süre $2 + 0.5 + 0.5 = 3$ saattir. Ortalama hız $200 \div 3 = 66\tfrac{2}{3}$ km/sa, yaklaşık 66.7 km/sa'tir.
 2. Tekne 2 saatte $10 + 20 = 30$ km gider, yani ortalama hız 15 km/sa'tir.
 3. İlk bölüm $20 \div 10 = 2$ saat, ikinci bölüm $20 \div 20 = 1$ saat sürer. Tekne 3 saatte 40 km gider, yani ortalama hız $40 \div 3 = 13\tfrac{1}{3}$ km/sa, yaklaşık 13.3 km/sa'tir.
-4. 2\. soruda süreler eşittir, bu yüzden ortalama hız, hızların aritmetik ortalamasıdır. 3. soruda tekne yavaş hızda 2 saat, hızlı hızda yalnızca 1 saat geçirir, bu yüzden ortalama hız aritmetik ortalamadan azdır.
+4. 2\. soruda süreler eşittir, bu yüzden ortalama hız, hızların aritmetik ortalamasıdır. 3. soruda tekne düşük hızla 2 saat, yüksek hızla yalnızca 1 saat gider, bu yüzden ortalama hız aritmetik ortalamadan küçüktür.
 :::
 
 ::: answer chk:spd-graphs
@@ -66,7 +66,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:spd-steady-or-not
-A bisikletlisi her dakikada 300 m gider, yani A sabit 300 m/dk hızla gider. B bisikletlisi sırayla 400, 200, 400 ve 200 m gider, bu yüzden B sabit hızla gitmez.
+A bisikletlisi her dakikada 300 m gider, yani A 300 m/dk sabit hızla gider. B bisikletlisi sırayla 400, 200, 400 ve 200 m gider, bu yüzden B sabit hızla gitmez.
 :::
 
 ::: solution exr:spd-who-faster
@@ -96,7 +96,7 @@ Toplam yol $4 + 6 = 10$ km'dir. Toplam süre $10 + 5 + 15 = 30$ dakikadır, yani
 :::
 
 ::: solution exr:spd-there-back-again
-Gidiş $90 \div 45 = 2$ saat sürer. Dönüş $90 \div 90 = 1$ saat sürer. Kamyonet 3 saatte 180 km gider, yani ortalama hız $180 \div 3 = 60$ km/sa'tir. İki hızın aritmetik ortalaması $(45 + 90) \div 2 = 67.5$ km/sa'tir. Ortalama hız, @prop:spd-equal-distances önermesindeki önermenin söylediği gibi aritmetik ortalamadan azdır.
+Gidiş $90 \div 45 = 2$ saat sürer. Dönüş $90 \div 90 = 1$ saat sürer. Kamyonet 3 saatte 180 km gider, yani ortalama hız $180 \div 3 = 60$ km/sa'tir. İki hızın aritmetik ortalaması $(45 + 90) \div 2 = 67.5$ km/sa'tir. Ortalama hız, @prop:spd-equal-distances'in söylediği gibi aritmetik ortalamadan küçüktür.
 :::
 
 ::: solution exr:spd-draw-graph
@@ -125,5 +125,5 @@ Trenler arasındaki uzaklık her saatte $80 + 120 = 200$ km azalır. 300 km'lik 
 ::: solution exr:spd-any-distance
 Her yöne 60 km ile: süreler $60 \div 60 = 1$ saat ve $60 \div 40 = 1.5$ saattir. Yolculuk 2.5 saatte 120 km'dir ve $120 \div 2.5 = 48$ km/sa'tir. Her yöne 240 km ile: süreler 4 saat ve 6 saattir. Yolculuk 10 saatte 480 km'dir ve $480 \div 10 = 48$ km/sa'tir.
 
-Nedeni: her yön $n$ kat uzunsa, aynı hızla her bölüm $n$ kat uzun sürer. Bu yüzden toplam yol ve toplam süre ikisi de $n$ ile çarpılır. Bölüm 1'deki gibi aynı oranda kalırlar, dolayısıyla toplam yolun toplam süreye bölümü değişmez.
+Nedeni: her yön $n$ katı uzunluktaysa, aynı hızla her bölüm $n$ katı kadar sürer. Bu yüzden toplam yol ve toplam süre ikisi de $n$ ile çarpılır. Bölüm 1'deki gibi aynı oranda kalırlar, dolayısıyla toplam yolun toplam süreye bölümü değişmez.
 :::

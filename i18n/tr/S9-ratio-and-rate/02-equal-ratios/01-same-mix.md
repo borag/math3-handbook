@@ -10,13 +10,13 @@ Mai, içeceğini her 3 bardak su için 2 bardak şurupla yapmayı sever. Bugün 
 
 ## Kutuları bölmek ve grupları tekrarlamak
 
-Mai'nin her zamanki karışımını şeritlerle çizin: 2 kutu şurup ve 3 kutu su, her kutuda 1 bardak. Şimdi @fig:eqr-same-mix içindeki gibi her kutuyu 2 eşit parçaya bölün. Her parça yarım bardak tutar. Şerbet şeridinde 4 parça, su şeridinde 6 parça vardır. İçecekte hiçbir şey değişmedi: şeritlere yalnızca daha fazla çizgi çizdik. Yani 4 yarım bardak şurupla 6 yarım bardak su, $2 : 3$ ile aynı karışımdır.
+Mai'nin her zamanki karışımını şeritlerle çizin: 2 kutu şurup ve 3 kutu su, her kutuda 1 bardak. Şimdi @fig:eqr-same-mix içindeki gibi her kutuyu 2 eşit parçaya bölün. Her parça yarım bardak tutar. Şurup şeridinde 4 parça, su şeridinde 6 parça vardır. İçecekte hiçbir şey değişmedi: şeritlere yalnızca daha fazla çizgi çizdik. Yani 4 yarım bardak şurupla 6 yarım bardak su, $2 : 3$ ile aynı karışımdır.
 
 ::: figure fig:eqr-same-mix {fig=s9-eqr-same-mix width=0.85}
 (a) Şeritlerle gösterilen $2 : 3$ karışımı. (b) Her kutusu ikiye bölünmüş aynı şeritler. Şimdi 4 parça şurup ve 6 parça su var, bu yüzden $4 : 6$, $2 : 3$ ile aynı karışımdır.
 :::
 
-Mai'nin büyük sürahisinde 4 tam bardak şurup ve 6 tam bardak su var. Bu, @prop:rat-groups önermesindeki gibi, $2 : 3$ oranından 2 gruptur. Her grubun tadı her zamanki bardağıyla aynıdır ve ikisi birlikte dökülünce de tat aynı kalır. Bu yüzden $2 : 3$ ve $4 : 6$ oranları aynı karışımı anlatır. Bu oranlara denk deriz.
+Mai'nin büyük sürahisinde 4 tam bardak şurup ve 6 tam bardak su var. Bu, @prop:rat-groups içindeki gibi, $2 : 3$ oranından 2 gruptur. Her grubun tadı her zamanki bardağıyla aynıdır ve ikisi birlikte dökülünce de tat aynı kalır. Bu yüzden $2 : 3$ ve $4 : 6$ oranları aynı karışımı anlatır. Bu oranlara denk deriz.
 
 ::: definition def:eqr-equivalent (Denk oranlar) {lean="none: school language for a ratio as a scaled pair; the proposition below gives the rule"}
 $a : b$ oranının her iki terimini aynı sayıyla çarparak $c : d$ oranını elde edebiliyorsanız $a : b$ ve $c : d$ oranlarına **denk oran**lar denir. $a : b$ oranının $c : d$ oranına denk olduğunu da söyleriz ve $a : b = c : d$ yazarız.
@@ -50,14 +50,14 @@ Her içeceğin şurup olan kısmı. (a) $2 : 3$ karışımı: şurup içeceğin 
 
 Ortak payda 45 ile $\tfrac{2}{5} = \tfrac{18}{45}$ ve $\tfrac{4}{9} = \tfrac{20}{45}$ olur. Yani Leo'nun sürahisi Mai'nin bardağından daha yoğundur. Her iki terime aynı miktarı eklemek denk bir oran vermez.
 
-::: example ex:eqr-not-equivalent (Örnek olmayan bir durum)
+::: example ex:eqr-not-equivalent (Denk olmayan oranlar)
 $3 : 4$ oranı $5 : 6$ oranına denk mi? 3'ten 5'e 2 ekliyorsunuz, 4'ten 6'ya da 2 ekliyorsunuz. Ama 3'ten 5 elde etmek için $\tfrac{5}{3}$ ile çarpmanız gerekir ve $4 \times \tfrac{5}{3} = \tfrac{20}{3}$, bu da 6 değildir. $3 : 4$ oranının iki terimini birden $5 : 6$ oranının terimlerine götüren tek bir sayı yoktur. Yani bu oranlar denk değildir.
 :::
 
 İki oranı sınamak için, birinci terimi birinci terime götüren sayıyı bulun. Sonra aynı sayının ikinci terimi ikinci terime götürüp götürmediğini sınayın.
 
 ::: example ex:eqr-test (İki oranı sınamak)
-Bir boya karışımında her 4 litre mavi için 6 litre beyaz var. $15 : 10$ karışımı aynı renk mi?
+Bir boya karışımında her 6 litre beyaz için 4 litre mavi var. Beyazın maviye oranı $15 : 10$ olan karışım aynı renk mi?
 
 Adım 1. Birinci terimlerin ölçek çarpanını bulun. $15 \div 6 = 2.5$.
 
@@ -73,6 +73,6 @@ $1 : 2$ ve $11 : 12$ karışımlarının her terimi arasında 10 fark vardır. A
 ::: check chk:eqr-same-mix
 1. $3 : 5$ oranına denk üç oran yazın.
 2. $4 : 10$ oranı $6 : 15$ oranına denk mi? Ölçek çarpanını verin ya da böyle bir çarpan olmadığını gösterin.
-3. Leo şöyle diyor: “$5 : 8$ oranı $7 : 10$ oranına denktir, çünkü her terime 2 ekledim.” Leo haklı mı? Açıklayın.
+3. Leo şöyle diyor: “$5 : 8$ oranı $7 : 10$ oranına denktir, çünkü her terime 2 ekledim.” Leo'nun dediği doğru mu? Açıklayın.
 4. Bir tarif her 2 su bardağı un için 3 yumurta kullanıyor. Her 3 su bardağı un için 4.5 yumurta aynı tarif mi?
 :::

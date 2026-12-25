@@ -39,7 +39,7 @@ Okul için: $w = 42 \times \tfrac{100}{30} = 42 \div 0.3 = 140$. Şeridin adıml
 ::: example ex:pct-whole-1 (Bir su deposu)
 Bir depo %40 dolu ve içinde 18 L su var. Depo doluyken içinde kaç litre su olur?
 
-Şeritte %40'ın üstünde 18 L vardır. %10, %40'ın dörtte biridir, yani $18 \div 4 = 4.5$ L eder. Dolu depo 10 adımdır: $10 \times 4.5 = 45$ L. Kuralla: $18 \div 0.4 = 45$ L.
+Şeritte %40'ın altında 18 L vardır. %10, %40'ın dörtte biridir, yani $18 \div 4 = 4.5$ L eder. Dolu depo 10 adımdır: $10 \times 4.5 = 45$ L. Kuralla: $18 \div 0.4 = 45$ L.
 :::
 
 ::: example ex:pct-whole-2 (Geriye kalan parça)

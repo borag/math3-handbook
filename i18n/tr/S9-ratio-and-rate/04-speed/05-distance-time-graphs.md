@@ -22,7 +22,7 @@ Sabit yer çoğu zaman yolculuğun başlangıcıdır ve zaman, yolculuk başlay�
 
 Bisiklet doğrusunu okuyun. 1 saat sonra bisiklet başlangıçtan 12 km uzaktadır, bu yüzden $(1, 12)$ noktası doğru üzerindedir. 1.5 saat sonra başlangıçtan $12 \times 1.5 = 18$ km uzaktadır, bu yüzden $(1.5, 18)$ de doğru üzerindedir. Her nokta, @fig:spd-steady içindeki çift sayı doğrusunda olduğu gibi, bir zaman ve bir uzaklık ikilisidir.
 
-::: proposition prop:spd-straight-line (Sabit hız bir doğrudur)
+::: proposition prop:spd-straight-line (Sabit hızın grafiği bir doğrudur)
 Sabit bir hızda yol-zaman grafiği, $(0, 0)$ noktasından geçen bir doğrudur. Sağa doğru her bir zaman birimi için doğru, hız kadar yukarı çıkar. Bu yüzden daha büyük bir hız daha dik bir doğru verir.
 :::
 
@@ -68,14 +68,14 @@ Mai evinden 5 km/sa hızla yürüyor. Aynı anda Leo 12 km uzaktan ona doğru 15
 
 Aynı yerde aynı anda bulundukları noktada, yani her iki doğru üzerindeki noktada, doğruların kesiştiği yerde buluşurlar. @fig:spd-meet içinde bu, 36 dakika sonra, Mai'nin evinden 3 km uzaktadır.
 
-Bunu üç bilgiyle kontrol edebilirsiniz. 36 dakikada, yani 0.6 saatte Mai $5 \times 0.6 = 3$ km yürür. Leo $15 \times 0.6 = 9$ km gider, bu yüzden Mai'nin evinden $12 - 9 = 3$ km uzaktadır. Grafiksiz bir yol da var. Her saat aralarındaki mesafe $5 + 15 = 20$ km kısalır. Mesafe 12 km'dir, bu yüzden $12 \div 20 = 0.6$ saat, yani 36 dakika sonra kapanır.
+Bunu üç bağıntıyla kontrol edebilirsiniz. 36 dakikada, yani 0.6 saatte Mai $5 \times 0.6 = 3$ km yürür. Leo $15 \times 0.6 = 9$ km gider, bu yüzden Mai'nin evinden $12 - 9 = 3$ km uzaktadır. Grafiksiz bir yol da var. Her saat aralarındaki mesafe $5 + 15 = 20$ km kısalır. Mesafe 12 km'dir, bu yüzden $12 \div 20 = 0.6$ saat, yani 36 dakika sonra kapanır.
 
 ::: pitfall pit:spd-not-a-map (Grafik yolun resmi değildir)
 Leo, @fig:spd-graph-stop içindeki doğruya bakıp şöyle diyor: “Önce bir tepeye çıktım, sonra düz zeminde gittim, sonra bir tepeye daha çıktım.” Ama grafik tepeleri göstermez. Yukarı çıkan bir doğru, evden uzaklığın arttığı anlamına gelir. Yatay bir parça düz zemin değil, bir mola demektir. @fig:spd-meet içindeki Leo'nun doğrusu gibi aşağı inen bir doğru, sabit yere yaklaşmak demektir, yokuş aşağı gitmek değil. Bir grafiği okumadan önce eksenlerinin adlarını okuyun.
 :::
 
 ::: check chk:spd-graphs
-1. Sabit bir yolculuğun yol-zaman grafiği, zaman saat ve uzaklık km cinsinden olmak üzere $(0, 0)$ ve $(3, 45)$ noktalarından geçiyor. Hızı bulun.
+1. Hızı sabit olan bir yolculuğun yol-zaman grafiği, zaman saat ve uzaklık km cinsinden olmak üzere $(0, 0)$ ve $(3, 45)$ noktalarından geçiyor. Hızı bulun.
 2. 0'dan geçen iki doğru iki bisikletliyi gösteriyor. Bir doğru daha dik. Hangi bisikletli daha hızlıdır?
 3. Bir grafikte 10. dakikadan 25. dakikaya kadar yatay bir parça var. Yolcu o sırada ne yapıyor?
 4. Aralarında 10 km olan iki arkadaş birbirine doğru 4 km/sa ve 6 km/sa hızla yürüyor. Ne kadar sonra buluşurlar?

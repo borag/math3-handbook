@@ -63,7 +63,7 @@ Bir şeklin 4 cm'lik kenarı kopyada 10 cm uzunluğundadır. Ölçek çarpanın�
 :::
 
 ::: exercise exr:scl-area-plan {level=2}
-$1 : 100$ ölçekli bir planda bir oda 4.5 cm'ye 3 cm'dir. Gerçek uzunluğu ve genişliğini, gerçek alanı da metrekare cinsinden bulun. Plandaki alanı santimetrekare cinsinden bulun. Gerçek alan kaç kat daha büyüktür?
+$1 : 100$ ölçekli bir planda bir oda 4.5 cm'ye 3 cm'dir. Gerçek uzunluğu ve genişliğini, gerçek alanı da metrekare cinsinden bulun. Plandaki alanı santimetrekare cinsinden bulun. Gerçek alan, plandaki alanın kaç katıdır?
 :::
 
 ::: exercise exr:scl-model-boat {level=2}
@@ -79,7 +79,7 @@ Kenarı 2 cm olan bir tahta küpün kütlesi 6 g'dır ve onu 0.5 mL boya kaplar.
 :::
 
 ::: exercise exr:scl-giant {level=3}
-1.8 m boyundaki bir kişi, bir hikâyedeki dev gibi, her uzunlukta 6 kat büyütülüyor. Devin kütlesi kaç kat büyür? Bir bacak kemiğinin kesit alanı kaç kat büyür? Cevaplarınızı kullanarak kemiğin her santimetrekaresinin neden 6 kat daha fazla kütle taşıması gerektiğini açıklayın.
+1.8 m boyundaki bir kişi, bir hikâyedeki dev gibi, her uzunluğu 6 katına çıkarılarak büyütülüyor. Devin kütlesi, kişinin kütlesinin kaç katıdır? Bir bacak kemiğinin kesit alanı kaç katına çıkar? Cevaplarınızı kullanarak kemiğin her santimetrekaresinin neden 6 katı kadar kütle taşıması gerektiğini açıklayın.
 :::
 
 ::: exercise exr:scl-copy-scale {level=3}

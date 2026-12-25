@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Anapara, borç alınan ya da biriktirilen paradır. Faiz, bu paranın kullanımı için ödenen paradır. Faiz oranı, anaparanın yüzdesi olarak bir yıllık faizdir.
+- Anapara, borç alınan ya da bankaya yatırılan paradır. Faiz, bu paranın kullanımı için ödenen paradır. Faiz oranı, anaparanın yüzdesi olarak bir yıllık faizdir.
 - Bir yıllık faiz $P \times \tfrac{r}{100}$ olur; bu, anaparanın bir yüzdesidir.
 - Basit faiz yalnızca anapara üzerinden ödenir, bu yüzden her yıl aynıdır: $I = P \times \tfrac{r}{100} \times t$. Sondaki tutar $A = P + I$ olur.
 - Basit faiz; süreyle, anaparayla ve oranla orantılıdır.

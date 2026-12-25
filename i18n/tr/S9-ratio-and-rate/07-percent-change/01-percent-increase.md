@@ -41,9 +41,9 @@ Artış, @prop:pct-of gereği $x$'in $\%p$'sidir, yani $\tfrac{p}{100} \times x$
 %15 artışın değişim çarpanı $1 + 0.15 = 1.15$'tir. %25 artışın değişim çarpanı 1.25, %100 artışın değişim çarpanı 2'dir: %100 artan bir nicelik iki katına çıkar. Bir artış %100'den fazla da olabilir. 4 cm'den 14 cm'ye büyüyen bir bitki %250 artmıştır ve değişim çarpanı 3.5'tir.
 
 ::: example ex:pch-salary (Artan bir maaş)
-Mai ayda 1500 kazanıyor. Maaşı %4 artıyor. Yeni maaşı kaçtır?
+Mai ayda 1500 lira kazanıyor. Maaşı %4 artıyor. Yeni maaşı kaç liradır?
 
-Değişim çarpanı $1 + 0.04 = 1.04$'tür. Yeni maaşı $1.04 \times 1500 = 1560$'tır. İki adımla kontrol edin: 1500'ün %4'ü 60'tır ve $1500 + 60 = 1560$.
+Değişim çarpanı $1 + 0.04 = 1.04$'tür. Yeni maaşı $1.04 \times 1500 = 1560$ liradır. İki adımla kontrol edin: 1500 liranın %4'ü 60 liradır ve $1500 + 60 = 1560$ lira eder.
 :::
 
 ::: example ex:pch-train (Daha uzun bir tren)

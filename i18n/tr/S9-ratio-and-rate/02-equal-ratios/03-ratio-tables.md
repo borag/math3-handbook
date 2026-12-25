@@ -20,7 +20,7 @@ Bölüm 1'deki krepler her 3 su bardağı un için 2 yumurta kullanır. Mai 2 ki
 Her 3 su bardağı un için 2 yumurta kullanan bir oran tablosu. İşaretli sütun tariftir. Her sıçrama iki satırı da aynı sayıyla çarpar ya da böler, bu yüzden her sütun $2 : 3$ oranındadır.
 :::
 
-Bir sıçrama her zaman bütün sütuna uygulanır. Yumurtayı 2 ile çarptığınızda su bardağı sayısını da 2 ile çarpmanız gerekir. Bu, @prop:eqr-same-mix önermesindeki kuraldır, bu yüzden her yeni sütun eskisiyle aynı orandadır. Sütunların sıralı olması gerekmez ve tablonun tarifle başlaması gerekmez.
+Bir sıçrama her zaman bütün sütuna uygulanır. Yumurtayı 2 ile çarptığınızda su bardağı sayısını da 2 ile çarpmanız gerekir. Bu kural @prop:eqr-same-mix içinde verilmiştir, bu yüzden her yeni sütun eskisiyle aynı orandadır. Sütunların sıralı olması gerekmez ve tablonun tarifle başlaması gerekmez.
 
 Üçüncü bir hamle daha var. 4 yumurtalı ve 6 yumurtalı sütunlara bakın. Birincisi $4 : 6$, ikincisi $6 : 9$'dur. Bunları toplayın: $4 + 6 = 10$ yumurta ve $6 + 9 = 15$ su bardağı. $10 : 15$ sütunu da tablodadır. @fig:eqr-add-columns bu toplamı gösteriyor.
 
@@ -49,22 +49,22 @@ Böylece bir oran tablosunun üç hamlesi vardır:
 Eksik bir değeri bulmak için hamleleri kullanabilirsiniz. Bildiğiniz sütundan başlayın ve istediğiniz sayıya doğru ilerleyin.
 
 ::: example ex:eqr-build-up (Kalemler)
-4 kalem 10 madenî para tutuyor. 14 kalem kaç madenî para tutar?
+4 kalem 10 lira tutuyor. 14 kalem kaç lira tutar?
 
-Adım 1. Bilinen sütunu yazın: 4 kalem ve 10 madenî para. Bütün tabloyu @fig:eqr-build-up gösteriyor.
+Adım 1. Bilinen sütunu yazın: 4 kalem ve 10 lira. Bütün tabloyu @fig:eqr-build-up gösteriyor.
 
-Adım 2. Kolay toplanan sütunlar oluşturun. $\times 2$ hamlesi 8 kalem ve 20 madenî para verir. Bunu 4'e bölerek 2 kalem ve 5 madenî para bulun.
+Adım 2. Kolay toplanan sütunlar oluşturun. $\times 2$ hamlesi 8 kalem ve 20 lira verir. Bunu 4'e bölerek 2 kalem ve 5 lira bulun.
 
 Adım 3. Kalem sayıları toplamı 14 olan sütunları bulun. $14 = 8 + 4 + 2$.
 
-Adım 4. Bu sütunları toplayın. $20 + 10 + 5 = 35$, yani 14 kalem 35 madenî para tutar.
+Adım 4. Bu sütunları toplayın. $20 + 10 + 5 = 35$, yani 14 kalem 35 lira tutar.
 :::
 
 ::: figure fig:eqr-build-up {fig=s9-eqr-build-up width=1}
-Adım adım ilerleme yöntemi. 10 madenî paraya 4 kalemden, 20 madenî paraya 8 kalem ve 5 madenî paraya 2 kalem yapın. 14 kalem $8 + 4 + 2$'dir, bu yüzden $20 + 10 + 5 = 35$ madenî para tutar.
+Adım adım ilerleme yöntemi. 10 liraya 4 kalem alındığını biliyoruz. Buradan 20 liraya 8 kalem, 5 liraya 2 kalem sütunlarını bulun. 14 kalem $8 + 4 + 2$'dir, bu yüzden $20 + 10 + 5 = 35$ lira tutar.
 :::
 
-14'e ulaşmanın başka yolları da var. $4 : 10$'u 2'ye bölüp 5 madenî paraya 2 kalem bulabilir, sonra 7 ile çarpıp 35 madenî paraya 14 kalem elde edebilirsiniz. İyi bir yol çoğu zaman önce 1'e inmektir: 1 kalem $10 \div 4 = 2.5$ madenî para tutar, bu yüzden 14 kalem $14 \times 2.5 = 35$ madenî para tutar. Bütün yollar aynı cevabı verir, çünkü her hamle oranı korur.
+14'e ulaşmanın başka yolları da var. $4 : 10$'u 2'ye bölüp 5 liraya 2 kalem bulabilir, sonra 7 ile çarpıp 35 liraya 14 kalem elde edebilirsiniz. İyi bir yol çoğu zaman önce 1'e inmektir: 1 kalem $10 \div 4 = 2.5$ lira tutar, bu yüzden 14 kalem $14 \times 2.5 = 35$ lira tutar. Bütün yollar aynı cevabı verir, çünkü her hamle oranı korur.
 
 ::: example ex:eqr-table-flour (Bir sınıf için krep)
 Her 3 su bardağı una 2 yumurta düşerse 30 yumurta için ne kadar un gerekir?
@@ -84,7 +84,7 @@ Adım 3. Oranı kontrol edin. $30 \div 2 = 15$ ve $45 \div 3 = 15$, yani sütun 
 | --- | --- | --- | --- | --- |
 | ikinci satır | 3 | 5 | 7 | 9 |
 
-Her sütun iki sayıya da 2 ekler. İlk sütun $2 : 3$'tür ama ikinci sütun $4 : 5$, @sec:same-mix kısmında gösterildiği gibi $2 : 3$'e denk değildir. Bu yüzden bu bir oran tablosu değildir. Bir tabloyu sınamak için ikinci satırdaki her sayıyı üstündeki sayıya bölün. Bir oran tablosunda bu bölme sonuçlarının hepsi aynıdır.
+Her sütun iki sayıya da 2 ekler. İlk sütun $2 : 3$'tür ama ikinci sütun $4 : 5$, @sec:same-mix içinde gösterildiği gibi $2 : 3$'e denk değildir. Bu yüzden bu bir oran tablosu değildir. Bir tabloyu sınamak için ikinci satırdaki her sayıyı üstündeki sayıya bölün. Bir oran tablosunda bu bölme sonuçlarının hepsi aynıdır.
 
 ::: pitfall pit:eqr-table-add (Hamleler iki satıra birden uygulanır)
 Mai'nin 4 yumurta ve 6 su bardaklık bir sütunu var. 5 yumurta istiyor, bu yüzden 1 yumurta ve 1 su bardağı ekleyip 5 ve 7 yazıyor. Bu, @pit:eqr-add-same içindeki toplamsal hatadır. Toplama, ancak tablonun bütün bir sütununu eklediğinizde bir hamledir. Burada 1 yumurta ve 1.5 su bardaklık sütunu ekleyip 5 yumurta ve 7.5 su bardağı bulabilir.
@@ -93,6 +93,6 @@ Mai'nin 4 yumurta ve 6 su bardaklık bir sütunu var. 5 yumurta istiyor, bu yüz
 ::: check chk:eqr-ratio-tables
 1. 3 su bardağı pirince 5 su bardağı su düşen oran tablosunu kopyalayıp tamamlayın: pirinç 3, 6, 9, 1.5, 30; su 5, ?, ?, ?, ?.
 2. Bir oran tablosunda $6 : 4$ ve $9 : 6$ sütunları var. Tek bir hamleyle üst satırı 15 olan bir sütun yapın.
-3. 6 şişe meyve suyu 15 madenî para tutuyor. Adım adım ilerleme yöntemiyle 10 şişenin fiyatını bulun.
+3. 6 şişe meyve suyu 15 lira tutuyor. Adım adım ilerleme yöntemiyle 10 şişenin fiyatını bulun.
 4. Bu bir oran tablosu mu? Üst satır 2, 3, 4; alt satır 6, 9, 13.
 :::

@@ -9,17 +9,17 @@ reviewed_by: ""
 ::: answer chk:ivp-more-less
 1. 3 kişinin her birine $24 \div 3 = 8$ çıkartma düşer, 4 kişinin her birine 6, 8 kişinin her birine 3 düşer.
 2. Mum 0, 1, 2 ve 3 saat sonra 20, 18, 16 ve 14 cm uzunluğundadır. Süre ile uzunluğun çarpımları 0, 18, 32 ve 42'dir. Bunlar aynı değildir. Mum çıkarma ile kısalır: her saat 2 cm.
-3. 2'şerli gruplar: 15 grup. 3'erli gruplar: 10 grup. 5'erli gruplar: 6 grup. 6'şarlı gruplar: 5 grup. 10'arlı gruplar: 3 grup. Grup sayısı ile bir grubun büyüklüğünün çarpımı her zaman 30'dur, yani öğrenci sayısıdır.
+3. İkişerli gruplar: 15 grup. Üçerli gruplar: 10 grup. Beşerli gruplar: 6 grup. Altışarlı gruplar: 5 grup. Onarlı gruplar: 3 grup. Grup sayısı ile bir grubun büyüklüğünün çarpımı her zaman 30'dur, yani öğrenci sayısıdır.
 :::
 
 ::: answer chk:ivp-product
 1. Sabit çarpım $6 \times 8 = 48$'dir. $x = 4$ için $y = 12$. $x = 12$ için $y = 4$. $x = 16$ için $y = 3$.
 2. Sabit çarpım $80 \times 3 = 240$'tır. Bu, yolculuğun uzunluğudur, yani 240 km. 60 km/sa hızla yolculuk $240 \div 60 = 4$ saat sürer.
-3. Dikdörtgeni uzun kenarı boyunca 3'e 4'lük iki parçaya kesin. Parçaları yan yana koyarak 6'ya 4'lük bir dikdörtgen yapın. 3 olan genişlik 2 katına çıkıp 6 oldu, 8 olan yükseklik yarıya inip 4 oldu. Bu, $n = 2$ için @prop:ivp-double-half önermesidir.
+3. Dikdörtgeni uzun kenarına dik olarak kesip 3'e 4'lük iki parçaya ayırın. Parçaları yan yana koyarak 6'ya 4'lük bir dikdörtgen yapın. 3 olan genişlik 2 katına çıkıp 6 oldu, 8 olan yükseklik yarıya inip 4 oldu. Bu, @prop:ivp-double-half için $n = 2$ durumudur.
 :::
 
 ::: answer chk:ivp-graphs
-1. $y$ değerleri 36, 18, 12, 9, 6, 4, 3, 2 ve 1'dir. Noktalar, sağa doğru alçalan ve düzleşen bir eğri üzerinde durur.
+1. $y$ değerleri 36, 18, 12, 9, 6, 4, 3, 2 ve 1'dir. Noktalar, sağa doğru alçalan ve düzleşen bir eğri üzerindedir.
 2. $(0, 10)$ noktasında çarpım $0 \times 10 = 0$'dır. Ters orantıda çarpım, 0'dan büyük bir $c$ sayısıdır. Bu yüzden nokta grafikte olamaz.
 3. $(2, 9)$, $(6, 3)$ ve $(9, 2)$ eğri üzerindedir. $(3, 5)$ değildir, çünkü $3 \times 5 = 15$. $(18, 0)$ değildir, çünkü $18 \times 0 = 0$.
 :::
@@ -28,13 +28,13 @@ reviewed_by: ""
 1. Çarpımlar $2 \times 10$, $4 \times 5$ ve $5 \times 4$'tür, hepsi 20. Ters orantılıdır, sabit çarpım 20'dir.
 2. $6 \div 2$, $12 \div 4$ ve $15 \div 5$ oranlarının hepsi 3'tür. Doğru orantılıdır, oran 3'tür.
 3. Çarpımlar 24, 32 ve 30, oranlar ise 6, 2 ve 1.2'dir. Hiçbiri.
-4. Ters orantılıdır. Dolu havuzdaki su, hortum-dakika cinsinden toplamdır. Varsayım, her hortumun her dakika aynı miktarda su vermesidir; diğer hortumlar çalışırken de.
+4. Ters orantılıdır. Sabit çarpım, dolu havuzdaki suyun hortum-dakika cinsinden miktarıdır. Varsayım, her hortumun her dakika aynı miktarda su vermesidir; diğer hortumlar çalışırken de.
 :::
 
 ::: answer chk:ivp-problems
-1. Toplam $8 \times 15 = 120$ işçi-gündür. On iki işçi $120 \div 12 = 10$ günde bitirir. Varsayım, bütün işçilerin aynı hızla kazmasıdır.
+1. Toplam iş $8 \times 15 = 120$ işçi-gündür. On iki işçi $120 \div 12 = 10$ günde bitirir. Varsayım, bütün işçilerin aynı hızla kazmasıdır.
 2. Yol $75 \times 2 = 150$ km'dir. 1.5 saatte varmak için otobüs $150 \div 1.5 = 100$ km/sa hızla gitmelidir.
-3. Toplam $20 \times 30 = 600$ denizci-gündür. 10 günde 20 denizci bunun 200'ünü yer, geriye 400 kalır. Şimdi 16 denizci var, bu yüzden yiyecek $400 \div 16 = 25$ gün daha yeter.
+3. Toplam yiyecek $20 \times 30 = 600$ denizci-gündür. 10 günde 20 denizci bunun 200'ünü yer, geriye 400 kalır. Şimdi 16 denizci var, bu yüzden yiyecek $400 \div 16 = 25$ gün daha yeter.
 4. Duvarın alanı $72 \times 100 = 7200$ santimetrekaredir. 20 cm'lik bir karonun alanı 400 santimetrekaredir, bu yüzden duvarı $7200 \div 400 = 18$ karo kaplar.
 :::
 
@@ -51,7 +51,7 @@ Sabit çarpım $5 \times 12 = 60$'tır. Yani $y = 60 \div 2 = 30$, $y = 60 \div 
 :::
 
 ::: solution exr:ivp-sort-stories
-1. Bütün aşçılar aynı hızla soyuyorsa ters orantılıdır. Toplam, 100 patatesin işidir.
+1. Bütün aşçılar aynı hızla soyuyorsa ters orantılıdır. Sabit çarpım, 100 patatesi soyma işinin tamamıdır.
 2. Hiçbiri. Kalan yakıt çıkarma ile azalır ve kullanılan yakıt ile kalan yakıtın toplamı aynıdır.
 3. Doğru orantılıdır, oran her kutu için 12 kalemdir.
 4. Ters orantılıdır. Genişlik çarpı uzunluk alandır, yani 36.
@@ -70,11 +70,11 @@ Dikdörtgenler 1'e 18, 2'ye 9, 3'e 6, 6'ya 3, 9'a 2 ve 18'e 1'dir. Genişlik ça
 :::
 
 ::: solution exr:ivp-pumps
-Toplam $3 \times 8 = 24$ pompa-saattir. Dört pompa $24 \div 4 = 6$ saatte, 6 pompa $24 \div 6 = 4$ saatte bitirir.
+Toplam iş $3 \times 8 = 24$ pompa-saattir. Dört pompa $24 \div 4 = 6$ saatte, 6 pompa $24 \div 6 = 4$ saatte bitirir.
 :::
 
 ::: solution exr:ivp-error
-Leo doğru orantı yöntemini kullanıyor. Daha çok boyacı daha uzun değil, daha kısa sürede bitirmelidir. Toplam $5 \times 10 = 50$ boyacı-saattir, bu yüzden 10 boyacı $50 \div 10 = 5$ saatte bitirir.
+Leo doğru orantı yöntemini kullanıyor. Daha çok boyacı daha uzun değil, daha kısa sürede bitirmelidir. Toplam iş $5 \times 10 = 50$ boyacı-saattir, bu yüzden 10 boyacı $50 \div 10 = 5$ saatte bitirir.
 :::
 
 ::: solution exr:ivp-graph-plot
@@ -128,7 +128,7 @@ Toplam iş $10 \times 12 = 120$ işçi-gündür. 4 günde 10 işçi 40 işçi-g�
 :::
 
 ::: solution exr:ivp-many-builders
-Toplam 100 duvarcı-gündür. Bu bölümün yöntemine göre 100 duvarcı 1 günde, 1000 duvarcı $100 \div 1000 = 0.1$ günde, yani 2 saat 24 dakikada bitirir. Ama 1000 duvarcı bir bahçe duvarının yanına sığmaz ve sonraki sıra konmadan önce tuğlaların kuruması gerekir. Her duvarcının diğerlerinin işine engel olmadan aynı hızla çalıştığı varsayımı tutmaz. 100 duvarcı için bile şüphelidir.
+Toplam iş 100 duvarcı-gündür. Bu bölümün yöntemine göre 100 duvarcı 1 günde, 1000 duvarcı $100 \div 1000 = 0.1$ günde, yani 2 saat 24 dakikada bitirir. Ama 1000 duvarcı bir bahçe duvarının yanına sığmaz ve sonraki sıra konmadan önce tuğlaların kuruması gerekir. Her duvarcının diğerlerinin işine engel olmadan aynı hızla çalıştığı varsayımı tutmaz. 100 duvarcı için bile şüphelidir.
 :::
 
 ::: solution exr:ivp-not-a-line
@@ -138,7 +138,7 @@ Toplam 100 duvarcı-gündür. Bu bölümün yöntemine göre 100 duvarcı 1 gün
 :::
 
 ::: solution exr:ivp-quadruple
-$x \times y = c$ olsun. Yeni $x$, $4 \times x$'tir. $y \div 4$ sayısı $(4 \times x) \times (y \div 4) = x \times y = c$ verir ve $4 \times x$ ile çarpımı $c$ olan yalnızca bir sayı vardır. Yani yeni $y$, $y \div 4$'tür. Karelerle: 2'ye 12'lik dikdörtgeni uzun kenarı boyunca 2'ye 3'lük 4 şeride kesin. 4 şeridi yan yana koyun. Yeni dikdörtgen 8'e 3'lüktür: genişlik 4 ile çarpıldı, yükseklik 4'e bölündü ve alan hâlâ 24'tür.
+$x \times y = c$ olsun. Yeni $x$, $4 \times x$'tir. $y \div 4$ sayısı $(4 \times x) \times (y \div 4) = x \times y = c$ verir ve $4 \times x$ ile çarpımı $c$ olan yalnızca bir sayı vardır. Yani yeni $y$, $y \div 4$'tür. Karelerle: 2'ye 12'lik dikdörtgeni uzun kenarına dik olarak kesip 2'ye 3'lük 4 parçaya ayırın. 4 parçayı yan yana koyun. Yeni dikdörtgen 8'e 3'lüktür: genişlik 4 ile çarpıldı, yükseklik 4'e bölündü ve alan hâlâ 24'tür.
 :::
 
 ::: solution exr:ivp-two-taps

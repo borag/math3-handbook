@@ -15,7 +15,7 @@ reviewed_by: ""
 ::: answer chk:scl-map
 1. 1 cm, $50\,000$ cm, yani 500 m eder. Bu yüzden 7 cm, $7 \times 500 = 3500$ m, yani 3.5 km eder.
 2. 3 km, $300\,000$ cm eder. Haritada bu uzunluk $300\,000 \div 25\,000 = 12$ cm olur.
-3. 1 km, $100\,000$ cm eder. Ölçek $4 : 100\,000$'dür. İki terimi de 4'e bölün: $1 : 25\,000$.
+3. 1 km, $100\,000$ cm eder. Ölçek $4 : 100\,000$'dir. İki terimi de 4'e bölün: $1 : 25\,000$.
 :::
 
 ::: answer chk:scl-draw
@@ -25,8 +25,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:scl-area
-1. Kopyanın kenarı $4 \times 3 = 12$ cm, alanı $12 \times 12 = 144$ cm²'dir. İlk karenin alanı 9 cm²'dir, bu yüzden kopya $144 \div 9 = 16 = 4 \times 4$ kat büyüktür.
-2. Plandan odaya ölçek çarpanı 100'dür, bu yüzden alan $100 \times 100 = 10\,000$ kat büyür: $240\,000$ cm². Bu, $240\,000 \div 10\,000 = 24$ m² eder.
+1. Kopyanın kenarı $4 \times 3 = 12$ cm, alanı $12 \times 12 = 144$ cm²'dir. İlk karenin alanı 9 cm²'dir, bu yüzden kopyanın alanı, ilk karenin alanının $144 \div 9 = 16 = 4 \times 4$ katıdır.
+2. Plandan odaya ölçek çarpanı 100'dür, bu yüzden alan $100 \times 100 = 10\,000$ katına çıkar: $240\,000$ cm². Bu, $240\,000 \div 10\,000 = 24$ m² eder.
 3. Kopyanın kenarı 1 cm, hacmi 1 cm³'tür. İlk küpün hacmi $5 \times 5 \times 5 = 125$ cm³'tür, bu yüzden onu 125 kopya doldurur.
 :::
 
@@ -83,23 +83,23 @@ Gerçek yol $6 \times 500 = 3000$ m, yani 3 km, yani $300\,000$ cm uzunluğundad
 :::
 
 ::: solution exr:scl-area-plan
-$1 : 100$ ölçeğinde 1 cm, 1 m eder. Yani oda 4.5 m'ye 3 m boyutundadır ve alanı $4.5 \times 3 = 13.5$ m²'dir. Planda alan $4.5 \times 3 = 13.5$ cm²'dir. 1 m², $10\,000$ cm² eder, bu yüzden gerçek alan $135\,000$ cm²'dir ve bu, $10\,000 = 100 \times 100$ kat büyüktür.
+$1 : 100$ ölçeğinde 1 cm, 1 m eder. Yani oda 4.5 m'ye 3 m boyutundadır ve alanı $4.5 \times 3 = 13.5$ m²'dir. Planda alan $4.5 \times 3 = 13.5$ cm²'dir. 1 m², $10\,000$ cm² eder, bu yüzden gerçek alan $135\,000$ cm²'dir ve bu, plandaki alanın $10\,000 = 100 \times 100$ katıdır.
 :::
 
 ::: solution exr:scl-model-boat
-Tekne $20 \times 45 = 900$ cm, yani 9 m uzunluğundadır. Alan $20 \times 20 = 400$ kat büyür, bu yüzden yelken $400 \times 300 = 120\,000$ cm² kaplar. Bu, $120\,000 \div 10\,000 = 12$ m² eder.
+Tekne $20 \times 45 = 900$ cm, yani 9 m uzunluğundadır. Alan $20 \times 20 = 400$ katına çıkar, bu yüzden yelken $400 \times 300 = 120\,000$ cm² kaplar. Bu, $120\,000 \div 10\,000 = 12$ m² eder.
 :::
 
 ::: solution exr:scl-leo-copy
-Leo haklı değil. Kopyada her uzunluk, plandaki uzunluğun yarısıdır. Yani kopyada 1 cm, planda 2 cm, odada 100 cm eder. Kopyanın ölçeği $1 : 100$'dür ve duvar $5 \times 100 = 500$ cm, yani 5 m'dir.
+Leo'nun dediği doğru değil. Kopyada her uzunluk, plandaki uzunluğun yarısıdır. Yani kopyada 1 cm, planda 2 cm, odada 100 cm eder. Kopyanın ölçeği $1 : 100$'dür ve duvar $5 \times 100 = 500$ cm, yani 5 m'dir.
 :::
 
 ::: solution exr:scl-cube
-Hacim $3 \times 3 \times 3 = 27$ kat büyür. Tahta aynıdır, bu yüzden kütle de 27 kat büyür: $27 \times 6 = 162$ g. Boya yüzeyi, yani bir alanı kaplar ve alan $3 \times 3 = 9$ kat büyür: $9 \times 0.5 = 4.5$ mL. Kütle hacmi, boya alanı izler. Bu yüzden ikisi farklı çarpanlarla büyür.
+Hacim $3 \times 3 \times 3 = 27$ katına çıkar. Tahta aynıdır, bu yüzden kütle de 27 katına çıkar: $27 \times 6 = 162$ g. Boya yüzeyi, yani bir alanı kaplar ve alan $3 \times 3 = 9$ katına çıkar: $9 \times 0.5 = 4.5$ mL. Kütle hacmi, boya alanı izler. Bu yüzden ikisi farklı çarpanlarla büyür.
 :::
 
 ::: solution exr:scl-giant
-Kütle hacmi izler, bu yüzden $6 \times 6 \times 6 = 216$ kat büyüktür. Kesit bir alandır, bu yüzden $6 \times 6 = 36$ kat büyüktür. Kemiğin her santimetrekaresine düşen kütle $216 \div 36 = 6$ kat büyüktür. Dev 10.8 m boyundadır ama kemikleri bizimkilerden 6 kat dayanıklı olmalıdır.
+Kütle hacmi izler, bu yüzden $6 \times 6 \times 6 = 216$ katı büyüklüktedir. Kesit bir alandır, bu yüzden $6 \times 6 = 36$ katı büyüklüktedir. Kemiğin her santimetrekaresine düşen kütle $216 \div 36 = 6$ katı büyüklüktedir. Dev 10.8 m boyundadır ama kemikleri bizimkilerin 6 katı dayanıklılıkta olmalıdır.
 :::
 
 ::: solution exr:scl-copy-scale
@@ -107,7 +107,7 @@ Planda $d$ uzunluğu, gerçekte $n \times d$ uzunluğunu gösterir. Kopyada bu u
 :::
 
 ::: solution exr:scl-park-area
-Haritadan araziye ölçek çarpanı $10\,000$'dir. Bu yüzden alan $10\,000 \times 10\,000 = 100\,000\,000$ kat büyür. Park $600\,000\,000$ cm² kaplar. 1 m², $10\,000$ cm² eder, bu yüzden bu $60\,000$ m²'dir. Tarla için 4 cm² alanlı bir karenin kenarı 2 cm'dir. Tarlanın kenarı 1 km, yani $100\,000$ cm'dir. Ölçek $2 : 100\,000$, yani $1 : 50\,000$'dir.
+Haritadan araziye ölçek çarpanı $10\,000$'dir. Bu yüzden alan $10\,000 \times 10\,000 = 100\,000\,000$ katına çıkar. Park $600\,000\,000$ cm² kaplar. 1 m², $10\,000$ cm² eder, bu yüzden bu $60\,000$ m²'dir. Tarla için 4 cm² alanlı bir karenin kenarı 2 cm'dir. Tarlanın kenarı 1 km, yani $100\,000$ cm'dir. Ölçek $2 : 100\,000$, yani $1 : 50\,000$'dir.
 :::
 
 ::: solution exr:scl-yard

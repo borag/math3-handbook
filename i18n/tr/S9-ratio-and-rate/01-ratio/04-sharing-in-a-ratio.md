@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Mai ile Leo birlikte çıkartma biriktiriyor. 35 çıkartmalık bir paket için Mai 3 madenî para, Leo 4 madenî para ödedi. Çıkartmaları her birinin ödediği paranın oranında, yani $3 : 4$ oranında paylaşmaya karar veriyorlar. Her biri kaç çıkartma alır? Yarı yarıya paylaşmak adil değildir, çünkü Leo daha fazla ödedi. 3 ve 4 çıkartmalık bir pay ise 35 çıkartmanın yalnızca 7'sini kullanır. 35 çıkartmanın hepsini kullanan ve $3 : 4$ oranını koruyan paylara ihtiyacımız var.
+Mai ile Leo birlikte çıkartma biriktiriyor. 35 çıkartmalık bir paket için Mai 3 lira, Leo 4 lira ödedi. Çıkartmaları her birinin ödediği paranın oranında, yani $3 : 4$ oranında paylaşmaya karar veriyorlar. Her biri kaç çıkartma alır? Yarı yarıya paylaşmak hakça olmaz, çünkü Leo daha fazla ödedi. 3 ve 4 çıkartmalık bir pay ise 35 çıkartmanın yalnızca 7'sini kullanır. 35 çıkartmanın hepsini kullanan ve $3 : 4$ oranını koruyan paylara ihtiyacımız var.
 
 ## Eşit kutular yöntemi
 
@@ -35,13 +35,13 @@ Bir $T$ miktarı $a : b$ oranında paylaştırılıyor. $u = T \div (a + b)$ ols
 $u$ sayısı bir kutunun büyüklüğüdür. Çıkartmalarda $u = 35 \div 7 = 5$ idi. İspat, yöntemin neden her miktar için işe yaradığını da söyler: kutular her zaman bütünü verir, çünkü $a + b$ tanedir ve her biri bütünün $\tfrac{1}{a + b}$ kadarıdır. Bu, yine @prop:rat-part-to-whole ile aynı şeydir.
 
 ::: example ex:rat-share-money (Ödülü paylaşmak)
-Üç arkadaş bir yarışmada 120 madenî paralık ödül kazanıyor. Ödülü, her birinin verdiği cevap sayısına göre $1 : 2 : 3$ oranında paylaşıyorlar. Her arkadaş ne kadar alır?
+Üç arkadaş bir yarışmada 120 liralık ödül kazanıyor. Ödülü, her birinin verdiği cevap sayısına göre $1 : 2 : 3$ oranında paylaşıyorlar. Her arkadaş ne kadar alır?
 
 Adım 1. Kutuları sayın. Oranda toplam $1 + 2 + 3 = 6$ kutu vardır.
 
-Adım 2. Bir kutunun büyüklüğünü bulun. $120 \div 6 = 20$, yani bir kutu 20 madenî paradır.
+Adım 2. Bir kutunun büyüklüğünü bulun. $120 \div 6 = 20$, yani bir kutu 20 liradır.
 
-Adım 3. Her terimi bir kutunun büyüklüğü ile çarpın. Paylar $1 \times 20 = 20$, $2 \times 20 = 40$ ve $3 \times 20 = 60$ madenî paradır.
+Adım 3. Her terimi bir kutunun büyüklüğü ile çarpın. Paylar $1 \times 20 = 20$, $2 \times 20 = 40$ ve $3 \times 20 = 60$ liradır.
 
 Adım 4. Kontrol edin. $20 + 40 + 60 = 120$ ve $20 : 40 : 60$, $1 : 2 : 3$'ün 20 katıdır.
 :::
@@ -57,7 +57,7 @@ Adım 4. Kontrol edin. $20 + 40 + 60 = 120$ ve $20 : 40 : 60$, $1 : 2 : 3$'ün 2
 Bazen problem toplamı değil, payların farkını verir. Mai ile Leo deniz kabuklarını $5 : 3$ oranında topluyor ve Mai'nin Leo'dan 12 kabuğu fazla. Her birinin kaç kabuğu var? @fig:rat-share-known (a) içindeki şeritleri çizin. Mai'nin şeridi Leo'nunkinden 2 kutu fazladır ve bu 2 kutu, fazla olan 12 kabuktur.
 
 ::: figure fig:rat-share-known {fig=s9-rat-share-known width=1}
-Toplamı verilmeyen problemler. (a) Kabuklar $5 : 3$ oranında ve Mai'nin 12 fazlası var: fazla 2 kutu 12 eder, yani bir kutu 6'dır. (b) Para $2 : 5$ oranında ve Leo'nun 14'ü var: Leo'nun 2 kutusu 14 eder, yani bir kutu 7'dir.
+Toplamı verilmeyen problemler. (a) Kabuklar $5 : 3$ oranında ve Mai'nin 12 fazlası var: fazla 2 kutu 12 eder, yani bir kutu 6'dır. (b) Para $2 : 5$ oranında ve Leo'nun 14 lirası var: Leo'nun 2 kutusu 14 lira eder, yani bir kutu 7 liradır.
 :::
 
 ::: example ex:rat-share-difference (Deniz kabukları)
@@ -72,7 +72,7 @@ Adım 4. Kontrol edin. $30 - 18 = 12$ ve 30 ile 18, sırasıyla 5'lik 6 grup ve 
 
 ## Bir pay bilindiğinde
 
-Bazen problem bir payı verir. Leo'nun parasının Mai'nin parasına oranı $2 : 5$ ve Leo'nun 14 madenî parası var. Mai'nin ne kadar parası var, ikisinin birlikte ne kadar parası var? @fig:rat-share-known (b) içinde Leo'nun 2 kutusu 14 madenî para tutar, yani bir kutu $14 \div 2 = 7$ madenî paradır. Mai'nin 5 kutusu var, bu $5 \times 7 = 35$ madenî para eder. Birlikte 7 kutuları var, bu $7 \times 7 = 49$ madenî para eder.
+Bazen problem bir payı verir. Leo'nun parasının Mai'nin parasına oranı $2 : 5$ ve Leo'nun 14 lirası var. Mai'nin ne kadar parası var, ikisinin birlikte ne kadar parası var? @fig:rat-share-known (b) içinde Leo'nun 2 kutusu 14 lira tutar, yani bir kutu $14 \div 2 = 7$ liradır. Mai'nin 5 kutusu var, bu $5 \times 7 = 35$ lira eder. Birlikte 7 kutuları var, bu $7 \times 7 = 49$ lira eder.
 
 Bu kısımdaki üç problemin tek bir yöntemi var. Bilinen sayının hangi kutuları doldurduğunu bulun: bütün kutuları mı, fazla kutuları mı, yoksa bir payın kutularını mı. Bir kutuyu bulmak için bölün. Sonra sorunun istediğini bulmak için çarpın.
 

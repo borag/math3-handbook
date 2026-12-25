@@ -24,7 +24,7 @@ reviewed_by: ""
 ::: answer chk:eqr-ratio-tables
 1. Su satırı 5, 10, 15, 2.5, 50'dir.
 2. İki sütunu toplayın: $6 + 9 = 15$ ve $4 + 6 = 10$. Yeni sütun $15 : 10$'dur.
-3. $6 : 15$'i 3'e bölün, 5 madenî para için 2 şişe elde edersiniz. Sonra $10 = 6 + 2 + 2$ olduğundan 10 şişe $15 + 5 + 5 = 25$ madenî para eder.
+3. $6 : 15$'i 3'e bölün, 5 lira için 2 şişe elde edersiniz. Sonra $10 = 6 + 2 + 2$ olduğundan 10 şişe $15 + 5 + 5 = 25$ lira eder.
 4. Hayır. Bölme sonuçları $6 \div 2 = 3$, $9 \div 3 = 3$ ve $13 \div 4 = 3.25$'tir. Son sütun $1 : 3$ oranında değildir.
 :::
 
@@ -92,7 +92,7 @@ $2 : 5$ oranının değeri 0.4, $5 : 8$ oranının değeri 0.625'tir. Değerler 
 :::
 
 ::: solution exr:eqr-build-up
-$5 : 12$ oranını 3 ile çarpın, 36 madenî para için 15 defter elde edersiniz. $5 : 12$ oranını 5'e bölün, 2.4 madenî para için 1 defter elde edersiniz. Sonra $18 = 15 + 1 + 1 + 1$ olduğundan 18 defter $36 + 2.4 + 2.4 + 2.4 = 43.2$ madenî para eder. 1 defterin sütununu 18 ile de çarpabilirsiniz.
+$5 : 12$ oranını 3 ile çarpın, 36 lira için 15 defter elde edersiniz. $5 : 12$ oranını 5'e bölün, 2.4 lira için 1 defter elde edersiniz. Sonra $18 = 15 + 1 + 1 + 1$ olduğundan 18 defter $36 + 2.4 + 2.4 + 2.4 = 43.2$ lira eder. 1 defterin sütununu 18 ile de çarpabilirsiniz.
 :::
 
 ::: solution exr:eqr-add-columns
@@ -129,7 +129,7 @@ Ortak bir ilk terim 12'dir. P karışımı $3 : 8 = 12 : 32$, Q karışımı $4 
 :::
 
 ::: solution exr:eqr-simplest-proof
-15 ile 21'in hâlâ 3 ortak böleni vardır, bu yüzden $15 : 21$ en sade biçimde değildir. En sade biçimi $5 : 7$'dir. 60 ile 84'ün en büyük ortak böleni 12'dir ve $60 \div 12 = 5$, $84 \div 12 = 7$'dir. $5 : 7$'nin hâlâ 1'den büyük bir ortak böleni $f$ olsaydı, $f \times 12$, 60 ile 84'ün 12'den büyük bir ortak böleni olurdu. Bu mümkün değildir, bu yüzden en büyük ortak bölene bir kez bölmek her zaman yeter.
+3, 15 ile 21'in hâlâ bir ortak bölenidir, bu yüzden $15 : 21$ en sade biçimde değildir. En sade biçimi $5 : 7$'dir. 60 ile 84'ün en büyük ortak böleni 12'dir ve $60 \div 12 = 5$, $84 \div 12 = 7$'dir. $5 : 7$'nin hâlâ 1'den büyük bir ortak böleni $f$ olsaydı, $f \times 12$, 60 ile 84'ün 12'den büyük bir ortak böleni olurdu. Bu mümkün değildir, bu yüzden en büyük ortak bölene bir kez bölmek her zaman yeter.
 :::
 
 ::: solution exr:eqr-same-value-proof

@@ -60,14 +60,14 @@ Adım 1. Bütündeki kutu sayısını bulun. Parçalar 3 kutu ve 5 kutudur, yani
 
 Adım 2. Kesri yazın. Mango suyu 8 kutunun 5'idir, yani içeceğin $\tfrac{5}{8}$'idir.
 
-Adım 3. Miktarın kesir kadarını bulun. 2 litre 2000 mL'dir ve 2000 mL'nin $\tfrac{1}{8}$'i 250 mL'dir. Bu yüzden 2000 mL'nin $\tfrac{5}{8}$'i $5 \times 250 = 1250$ mL'dir.
+Adım 3. Miktarın bu kesre karşılık gelen kısmını bulun. 2 litre 2000 mL'dir ve 2000 mL'nin $\tfrac{1}{8}$'i 250 mL'dir. Bu yüzden 2000 mL'nin $\tfrac{5}{8}$'i $5 \times 250 = 1250$ mL'dir.
 
 Adım 4. Cevabı yazın ve kontrol edin. 1250 mL mango suyu vardır, bu da 1.25 litredir. Portakal suyu $3 \times 250 = 750$ mL'dir ve $1250 + 750 = 2000$ mL eder.
 :::
 
 ## Öbür yön: bütünden parçalara
 
-Parçanın bütüne oranından parçanın parçaya oranına da dönebilirsiniz. 20 kalemlik bir kutuda 15 kalem mavi, diğerleri kırmızıdır. Mavinin hepsine oranı $15 : 20$'dir. Kırmızı kalemler $20 - 15 = 5$ tanedir, yani mavinin kırmızıya oranı $15 : 5$'tir ve bu, $3 : 1$ ile aynı karşılaştırmadır. İkinci parça, bütünden birinci parçanın çıkarılmasıyla bulunur.
+Parçanın bütüne oranından parçanın parçaya oranına da dönebilirsiniz. 20 kalemlik bir kutuda 15 kalem mavi, diğerleri kırmızıdır. Mavi kalemlerin bütün kalemlere oranı $15 : 20$'dir. Kırmızı kalemler $20 - 15 = 5$ tanedir, yani mavinin kırmızıya oranı $15 : 5$'tir ve bu, $3 : 1$ ile aynı karşılaştırmadır. İkinci parça, bütünden birinci parçanın çıkarılmasıyla bulunur.
 
 ::: example ex:rat-from-whole (Filizlenen tohumlar)
 Leo 40 tohum ekiyor ve bunların 30'u filizleniyor. Filizlenen tohumların filizlenmeyen tohumlara oranını yazın.
@@ -84,7 +84,7 @@ Boyada mavi ile sarı $2 : 3$ oranındadır. Leo şöyle diyor: “Demek ki boya
 :::
 
 ::: check chk:rat-part-whole
-1. Bir torbada 5 kırmızı ve 7 yeşil şeker var. Kırmızının yeşile, kırmızının hepsine ve yeşilin hepsine oranını yazın.
+1. Bir torbada 5 kırmızı ve 7 yeşil şeker var. Kırmızı şekerlerin yeşil şekerlere, kırmızı şekerlerin bütün şekerlere ve yeşil şekerlerin bütün şekerlere oranını yazın.
 2. Bir kuruyemiş karışımında badem ile yer fıstığı $1 : 4$ oranındadır. Karışımın kaçta kaçı bademdir?
 3. Bir sınıfta öğrencilerin $\tfrac{3}{5}$'ü okula yürüyerek gidiyor, diğerleri otobüse biniyor. Yürüyenlerin otobüse binenlere oranını yazın.
 :::

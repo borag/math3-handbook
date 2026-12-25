@@ -18,8 +18,8 @@ Biliyor musunuz? Tahterevalli bir kaldıraçtır. Ortadan 2 m uzağa oturan 30 k
 
 ## Buradan nereye
 
-Bu bölümde $x \times y = c$ çarpımı hep bir hikâyedeki toplamdı. S11 İfadeler ve Denklemler cildinde $6 \times x = 48$ gibi denklemleri çözeceksiniz. Bu, “toplamı yeni değere bölün” adımının bir harfle yazılmış hâlidir. Sonraki ciltlerde $y = c \div x$ bir fonksiyondur. Grafiği hiperbol adlı bir eğridir ve bu eğrinin eksenlere neden gitgide yaklaşıp onlarla hiç kesişmediğini inceleyeceksiniz. Bilimde aynı örüntü sık görülür: sabit sıcaklıktaki bir gazın basıncı ile hacmi ya da bir ses dalgasının frekansı ile dalga boyu.
+Bu bölümde $x \times y = c$ çarpımı hep bir hikâyedeki işin, yolun, yiyeceğin ya da alanın tamamıydı. S11 İfadeler ve Denklemler cildinde $6 \times x = 48$ gibi denklemleri çözeceksiniz. Bu, “sabit çarpımı yeni değere bölün” adımının bir harfle yazılmış hâlidir. Sonraki ciltlerde $y = c \div x$ bir fonksiyondur. Grafiği hiperbol adlı bir eğridir ve bu eğrinin eksenlere neden gitgide yaklaşıp onlarla hiç kesişmediğini inceleyeceksiniz. Bilimde aynı örüntü sık görülür: sabit sıcaklıktaki bir gazın basıncı ile hacmi ya da bir ses dalgasının frekansı ile dalga boyu.
 
 ## Başka kitaplar
 
-Rusczyk, Patrick ve Boppana [@rusczyk2011], “kişi-gün” gibi bir toplam fikriyle birçok iş problemini ve hız problemini çözer. Lang [@lang1971], daha büyük okurlar için ters orantıyı kısaca ele alır. Wu [@wu2016] öğretmenler için yazar; hızlar ve orantı hakkında, bir yöntemin işleyebilmesi için nelerin aynı kalması gerektiğini anlatır.
+Rusczyk, Patrick ve Boppana [@rusczyk2011], “kişi-gün” ile ölçülen toplam iş fikriyle birçok iş problemini ve hız problemini çözer. Lang [@lang1971], daha büyük okurlar için ters orantıyı kısaca ele alır. Wu [@wu2016] öğretmenler için yazar; hızlar ve orantı hakkında, bir yöntemin işleyebilmesi için nelerin aynı kalması gerektiğini anlatır.

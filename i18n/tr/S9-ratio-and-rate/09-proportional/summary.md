@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Birlikte giden bütün değer ikilileri $y : x$ biçiminde denk oranlarsa iki nicelik orantılıdır.
+- Birbirine karşılık gelen bütün değer ikilileri $y : x$ biçiminde denk oranlarsa iki nicelik orantılıdır.
 - Bir tabloyu her sütunda tek bir bölme yaparak kontrol edin: $y \div x$ değeri her sütunda aynı olmalıdır.
 - $y$, $x$ ile doğru orantılıysa ve $x$, $n$ ile çarpılırsa $y$ de $n$ ile çarpılır.
 - Orantı sabiti $k$, $y \div x$ değeridir. Bu, birim orandır: $x$'in 1 birimi için $y$ miktarı.

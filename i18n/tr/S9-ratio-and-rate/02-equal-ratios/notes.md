@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Öklid'in *Elemanlar* adlı eserinin V. Kitabı, aynı olan iki oranın tanımını verir. Beşinci tanım, birinci büyüklüğün ikinciye oranının üçüncünün dördüncüye oranıyla ne zaman aynı olduğunu söyler. Altıncı tanım ise böyle büyüklüklere orantılı der [@joyce1996v]. Öklid sayıları değil, uzunlukları ve alanları karşılaştırdı. Onun sınaması, birinci ile üçüncünün herhangi eşit katlarını ve ikinci ile dördüncünün herhangi eşit katlarını alır. Sonra bunların her zaman aynı biçimde karşılaştırılmasını ister. Bu, @sec:same-mix kısmındaki gruplar gibi gruplarla yapılan bir sınamadır.
+Öklid'in *Elemanlar* adlı eserinin V. Kitabı, aynı olan iki oranın tanımını verir. Beşinci tanım, birinci büyüklüğün ikinciye oranının üçüncünün dördüncüye oranıyla ne zaman aynı olduğunu söyler. Altıncı tanım ise böyle büyüklüklere orantılı der [@joyce1996v]. Öklid sayıları değil, uzunlukları ve alanları karşılaştırdı. Onun sınaması, birinci ile üçüncünün herhangi eşit katlarını ve ikinci ile dördüncünün herhangi eşit katlarını alır. Sonra bu karşılaştırmaların her zaman aynı sonucu vermesini ister. Bu, @sec:same-mix kısmındaki gruplar gibi gruplarla yapılan bir sınamadır.
 
 Pisalı Leonardo, *Liber Abaci* kitabında Bölüm 8'de üçlü kuralı verir [@sigler2002, Bölüm 8]. Bir tüccar bir malın belli bir miktarının fiyatını bilir ve başka bir miktarının fiyatını öğrenmek ister. Leonardo bilinen üç sayıyı belirli bir düzende yazar, bunlardan ikisini çarpar ve üçüncüye böler. Bu, eksik bir terimi bulmak için kullanılan @sec:proportion kısmındaki çarpım testidir.
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir yol levhası, sonraki kasabanın 2.4 km uzakta olduğunu söylüyor. Bu kaç metre eder? Bir koşucu yarışı 2.4 saatte bitiriyor. Bu 2 saat 40 dakika mıdır? Çift sayı doğrusu her iki soruyu da cevaplar, çünkü aynı niceliğin iki birimi sabit bir oran içindedir.
+Bir yol levhası, sonraki kasabanın 2.4 km uzakta olduğunu söylüyor. Bu kaç metre eder? Bir koşucu yarışı 2.4 saatte bitiriyor. Bu 2 saat 40 dakika mıdır? Çift sayı doğrusu her iki soruyu da cevaplar, çünkü aynı niceliğin iki birimi arasındaki oran sabittir.
 
 ## Dönüşüm çarpanı
 
@@ -29,7 +29,7 @@ A biriminden B birimine dönüşüm çarpanı $f$ olsun. O zaman $x$ birim A ola
 :::
 
 ::: proof
-Üst doğruda A birimi, alt doğruda B birimi olan bir çift sayı doğrusu çizin. Üzerindeki bir çift, iki birimle ölçülmüş tek bir niceliktir. Bu yüzden 0, 0'ın üstündedir ve 1'in $f$'nin üstünde olması bilinen çifttir. @prop:dnl-same-ratio ile $a = 1$ ve $b = f$ alınırsa, $x$'in alt doğrudaki eşi $\tfrac{f}{1} \times x = f \times x$ olur. İkinci iddia için, $y$'nin eşi olan $x$ için $y = f \times x$ olduğundan $x = y \div f$ bulunur. Özel olarak $1$ birim B, $1 \div f = \tfrac{1}{f}$ birim A eder ve bu, B'den A'ya dönüşüm çarpanıdır.
+Üst doğruda A birimi, alt doğruda B birimi olan bir çift sayı doğrusu çizin. Üzerindeki bir çift, iki birimle ölçülmüş tek bir niceliktir. Bu yüzden 0, 0'ın üstündedir ve 1'in $f$'nin üstünde olması bilinen çifttir. @prop:dnl-same-ratio uyarınca, $a = 1$ ve $b = f$ alınırsa, $x$'in alt doğrudaki eşi $\tfrac{f}{1} \times x = f \times x$ olur. İkinci iddia için, $y$'nin eşi olan $x$ için $y = f \times x$ olduğundan $x = y \div f$ bulunur. Özel olarak $1$ birim B, $1 \div f = \tfrac{1}{f}$ birim A eder ve bu, B'den A'ya dönüşüm çarpanıdır.
 :::
 
 Küçük bir sınama, çarpmanız mı yoksa bölmeniz mi gerektiğini söyler. Büyük bir birimde çok sayıda küçük birim vardır. Bu yüzden küçük birimle ifade edilen niceliğin sayısı daha büyüktür. 2.4 km, 2400 m eder: küçük birime geçerken sayı büyür. 650 m, 0.65 km eder: büyük birime geçerken sayı küçülür.
@@ -42,7 +42,7 @@ Zaman en çok hataya yol açan birimdir, çünkü bir saatte 100 değil 60 dakik
 Üst doğruda saat, alt doğruda dakika. 1 saat, 60 dakikanın üstündedir. Bir saatin dörtte biri olan 0.25 saat, 15 dakikanın üstündedir. 0.4 saat, 24 dakikanın üstünde; 2.4 saat ise 144 dakikanın üstündedir.
 :::
 
-Koşucu 2.4 saat sürdü. Saatten dakikaya dönüşüm çarpanı 60'tır, bu yüzden 2.4 saat $2.4 \times 60 = 144$ dakika eder. Bu 120 dakika ve 24 dakika daha, yani 2 saat 24 dakikadır. Bölümün başındaki sorunun cevabı hayırdır.
+Koşucu yarışı 2.4 saatte bitirdi. Saatten dakikaya dönüşüm çarpanı 60'tır, bu yüzden 2.4 saat $2.4 \times 60 = 144$ dakika eder. Bu 120 dakika ve 24 dakika daha, yani 2 saat 24 dakikadır. Bu kısmın başındaki sorunun cevabı hayırdır.
 
 ::: pitfall pit:dnl-decimal-hours (Noktadan sonraki rakamlar dakika değildir)
 2.4 saat, 2 saat 40 dakika değildir. Noktadan sonraki 4 rakamı bir saatin onda dördü demektir ve bir saatin onda biri $60 \div 10 = 6$ dakikadır. Bu yüzden 0.4 saat, $4 \times 6 = 24$ dakikadır. Aynı şekilde 1.5 saat, 1 saat 50 dakika değil, 1 saat 30 dakikadır. Saat cinsinden bir zamanı kontrol etmek için dakikaları 60 çarpanıyla bulun.
@@ -64,7 +64,7 @@ Demek ki 36 km/sa, 10 m/s eder. @fig:dnl-speed iki birimin daha fazla çiftini g
 Üst doğruda km/sa, alt doğruda m/s cinsinden hızlar. 36 km/sa, 10 m/s'nin üstündedir ve 18 km/sa'lik her adım, 5 m/s'lik bir adımın üstündedir. Böylece 72 km/sa, 20 m/s; 90 km/sa, 25 m/s eder.
 :::
 
-Adımlar 18 km/sa'in 5 m/s olduğunu gösterir. km/sa cinsinden her hız, m/s cinsinden değerinin $18 \div 5 = 3.6$ katıdır. Yani m/s'den km/sa'e dönüşüm çarpanı 3.6'dır ve km/saatten m/s'ye dönüşüm çarpanı $\tfrac{1}{3.6}$'dır.
+Adımlar 18 km/sa'in 5 m/s olduğunu gösterir. km/sa cinsinden her hız, m/s cinsinden değerinin $18 \div 5 = 3.6$ katıdır. Yani m/s'den km/sa'e dönüşüm çarpanı 3.6'dır ve km/sa'ten m/s'ye dönüşüm çarpanı $\tfrac{1}{3.6}$'dır.
 
 ::: example ex:dnl-sprinter (Bir sprinter)
 Bir sprinter 100 m'yi 10 saniyede koşuyor. Hızı km/sa cinsinden kaçtır?
@@ -73,9 +73,9 @@ Hızı $100 \div 10 = 10$ m/s'dir. m/s'den km/sa'e dönüşüm çarpanı 3.6 old
 :::
 
 ::: example ex:dnl-fabric (Her metre için bir fiyat)
-Bir dükkân kumaşı her metre için 6 fiyatla satıyor. Mai'nin 350 cm kumaşa ihtiyacı var. Ne öder?
+Bir dükkân kumaşın metresini 6 liraya satıyor. Mai'nin 350 cm kumaşa ihtiyacı var. Ne öder?
 
-Fiyat metre içindir, bu yüzden uzunluğu metre olarak yazın. Santimetreden metreye dönüşüm çarpanı $\tfrac{1}{100}$'dir, bu yüzden 350 cm, $350 \div 100 = 3.5$ m eder. Mai $3.5 \times 6 = 21$ öder.
+Fiyat metre içindir, bu yüzden uzunluğu metre olarak yazın. Santimetreden metreye dönüşüm çarpanı $\tfrac{1}{100}$'dir, bu yüzden 350 cm, $350 \div 100 = 3.5$ m eder. Mai $3.5 \times 6 = 21$ lira öder.
 :::
 
 ::: check chk:dnl-units

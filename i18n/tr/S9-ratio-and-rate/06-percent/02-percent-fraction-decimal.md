@@ -47,7 +47,7 @@ Yüzlük karede üç kesir. (a) Karenin yarısı 50 hücredir, yani $\tfrac{1}{2
 | %75 | $\tfrac{3}{4}$ | 0.75 |
 | %100 | 1 | 1 |
 
-Bazı kesirlerin yüzdesi bir doğal sayı olmaz. Üçte bir, $\%(\tfrac{1}{3} \times 100) = \%33\tfrac{1}{3}$ eder, üçte iki ise $\%66\tfrac{2}{3}$ eder. Bir ondalık basamak yeterliyse bunları %33.3 ve %66.7 olarak yuvarlayabilirsiniz.
+Bazı kesirlerin yüzdesi bir doğal sayı olmaz. Üçte bir, $\%(\tfrac{1}{3} \times 100) = \%33\tfrac{1}{3}$ eder, üçte iki ise $\%66\tfrac{2}{3}$ eder. Onda birler basamağına yuvarlamak yeterliyse bunları %33.3 ve %66.7 olarak yazabilirsiniz.
 
 ::: example ex:pct-convert (Üç biçim)
 $\tfrac{7}{20}$ kesrini yüzde ve ondalık gösterim olarak yazın. %64'ü en sade biçimde kesir olarak yazın.

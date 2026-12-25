@@ -14,7 +14,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:rat-part-whole
-1. Kırmızının yeşile oranı $5 : 7$'dir. Kırmızının hepsine oranı $5 : 12$, yeşilin hepsine oranı $7 : 12$'dir.
+1. Kırmızının yeşile oranı $5 : 7$'dir. Kırmızının bütüne oranı $5 : 12$, yeşilin bütüne oranı $7 : 12$'dir.
 2. Karışım $1 + 4 = 5$ kutudur ve bademler bunlardan 1'ini doldurur. Yani bademler karışımın $\tfrac{1}{5}$ kadarıdır.
 3. Otobüsle gelenler sınıfın $1 - \tfrac{3}{5} = \tfrac{2}{5}$ kadarıdır. Yürüyen her 3 öğrenciye karşılık otobüsle gelen 2 öğrenci vardır, bu yüzden yürüyenlerin otobüsle gelenlere oranı $3 : 2$'dir.
 :::
@@ -99,7 +99,7 @@ Leo fark yoluyla karşılaştırıyor, oysa bir tarif oran ister. Dört yumurta,
 
 ::: solution exr:rat-paint-change
 1. Boya $2 + 3 = 5$ kutudur ve $15 \div 5 = 3$ litre. Yani Mai $2 \times 3 = 6$ litre mavi ve $3 \times 3 = 9$ litre sarı kullanır.
-2. Şimdi mavinin sarıya oranı $7 : 9$'dur. Bu farklı bir yeşildir. Önceden mavi boyanın $\tfrac{6}{15} = \tfrac{2}{5}$ kadarıydı. Şimdi boyanın $\tfrac{7}{16}$ kadarıdır ve bu $\tfrac{2}{5}$'den fazladır ($\tfrac{35}{80}$ ile $\tfrac{32}{80}$'si karşılaştırın), bu yüzden yeni yeşil daha mavidir.
+2. Şimdi mavinin sarıya oranı $7 : 9$'dur. Bu farklı bir yeşildir. Önceden mavi boyanın $\tfrac{6}{15} = \tfrac{2}{5}$ kadarıydı. Şimdi boyanın $\tfrac{7}{16}$ kadarıdır ve bu $\tfrac{2}{5}$'den fazladır ($\tfrac{35}{80}$ ile $\tfrac{32}{80}$'yi karşılaştırın), bu yüzden yeni yeşil daha mavidir.
 :::
 
 ::: solution exr:rat-gears
@@ -127,7 +127,7 @@ Başlangıçta Mai'nin Leo'dan 2 kutu fazlası vardır. Mai, Leo'ya 6 bilye veri
 :::
 
 ::: solution exr:rat-two-jugs
-A sürahisinde 2 litrelik 4 kutu vardır: 2 litre meyve suyu ve 6 litre su. B sürahisinde 1 litrelik 8 kutu vardır: 3 litre meyve suyu ve 5 litre su. Kasede $2 + 3 = 5$ litre meyve suyu ve $6 + 5 = 11$ litre su vardır. Meyve suyunun suya oranı $5 : 11$'dir ve meyve suyu kasenin $\tfrac{5}{16}$ kadarıdır.
+A sürahisinde 2 litrelik 4 kutu vardır: 2 litre meyve suyu ve 6 litre su. B sürahisinde 1 litrelik 8 kutu vardır: 3 litre meyve suyu ve 5 litre su. Kâsede $2 + 3 = 5$ litre meyve suyu ve $6 + 5 = 11$ litre su vardır. Meyve suyunun suya oranı $5 : 11$'dir ve meyve suyu kâsenin $\tfrac{5}{16}$ kadarıdır.
 :::
 
 ::: solution exr:rat-same-shares

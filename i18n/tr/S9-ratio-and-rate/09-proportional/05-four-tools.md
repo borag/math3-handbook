@@ -18,7 +18,7 @@ Bir ilişki dört bakışla. Sözle: her saat için 15 km. Tabloyla: $(1, 15)$, 
 
 $k = 15$ sabiti her bakışta vardır. Sözel anlatımda, bir birim için olan miktardır. Tabloda, her sütunun $y \div x$ değeridir. Denklemde, $x$ ile çarpılan sayıdır. Grafikte, doğrunun $x = 1$ üzerindeki yüksekliğidir.
 
-| bakış | $k$'yı bulmak için | ne görürsünüz |
+| bakış | $k$'yi bulmak için | ne görürsünüz |
 | --- | --- | --- |
 | sözel | bir birim için miktar | “her saat için 15 km” |
 | tablo | herhangi bir sütunda $y \div x$ | $30 \div 2 = 15$ |
@@ -62,7 +62,7 @@ Leo bir grafikte $(2, 30)$ noktasını okuyor ve $k = 2 \div 30$ diyor. $x$'i $y
 :::
 
 ::: check chk:prp-four
-1. Bir dükkân kumaşın metresini 8'e satıyor. Denklemi yazın, 1, 2, 5 ve 10 m için bir tablo yapın ve grafiğin doğrusunun 1 m üzerinde nereden geçtiğini söyleyin.
+1. Bir dükkân kumaşın metresini 8 liraya satıyor. Denklemi yazın, 1, 2, 5 ve 10 m için bir tablo yapın ve grafiğin doğrusunun 1 m üzerinde nereden geçtiğini söyleyin.
 2. $y$, $x$ ile doğru orantılıdır ve $x = 16$ iken $y = 12$'dir. $x = 4$, 8, 20 ve 40 için bir tablo doldurun.
 3. $y = 0.5 \times x$ için bir hikâye yazın.
 :::

@@ -31,7 +31,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:prp-four
-1. Tutar $c = 8 \times l$'dir. 1, 2, 5 ve 10 m için 8, 16, 40 ve 80 olur. Doğru $(1, 8)$ noktasından geçer; 1 m'nin üstünde 8 yüksekliğindedir.
+1. Tutar $c = 8 \times l$'dir. 1, 2, 5 ve 10 m için 8, 16, 40 ve 80 lira olur. Doğru $(1, 8)$ noktasından geçer; 1 m'nin üstünde 8 yüksekliğindedir.
 2. $k = 12 \div 16 = 0.75$. $x = 4$, 8, 20 ve 40 için $y$ sırasıyla 3, 6, 15 ve 30'dur.
 3. Bir hikâye: her bardağa 0.5 L süt sığar; $x$ bardak sayısı, $y$ ise litre cinsinden süttür.
 :::
@@ -85,9 +85,9 @@ $f = 300 \times n$ ve $n = \tfrac{1}{300} \times f$. 7.5 kg, 7500 g'dır, bu yü
 :::
 
 ::: solution exr:prp-gym
-1. A salonu: $30 + 5 \times v$. B salonu: $8 \times v$.
-2. B salonundaki tutar giriş sayısıyla orantılıdır ve $k = 8$. A salonundaki tutar orantılı değildir, çünkü 0 giriş 30 tutar.
-3. B salonu her girişte 3 fazla tutar ve 30 aşağıdan başlar. Bu yüzden tutarlar $30 \div 3 = 10$ girişte eşit olur; o zaman her biri 80 tutar.
+1. A salonu: $30 + 5 \times v$ lira. B salonu: $8 \times v$ lira.
+2. B salonundaki tutar giriş sayısıyla orantılıdır ve $k = 8$. A salonundaki tutar orantılı değildir, çünkü 0 giriş 30 lira tutar.
+3. B salonu her girişte 3 lira fazla tutar ve 30 lira aşağıdan başlar. Bu yüzden tutarlar $30 \div 3 = 10$ girişte eşit olur; o zaman her biri 80 lira tutar.
 :::
 
 ::: solution exr:prp-recipe
@@ -111,11 +111,11 @@ $5 + 2 \times d$ taksi ücretinin grafiği bir doğrudur ama doğru orijinden de
 :::
 
 ::: solution exr:prp-sum
-@prop:prp-equation uyarınca $y_1 = k \times x_1$ ve $y_2 = k \times x_2$. Toplayın: dağılma özelliğinden $y_1 + y_2 = k \times x_1 + k \times x_2 = k \times (x_1 + x_2)$. Bu yüzden $(x_1 + x_2, y_1 + y_2)$ ikilisi de $y = k \times x$ eşitliğini sağlar. Elmalar için: 2 kg 8, 3 kg 12 tutar, bu yüzden 5 kg $8 + 12 = 20$ tutar.
+@prop:prp-equation uyarınca $y_1 = k \times x_1$ ve $y_2 = k \times x_2$. Toplayın: dağılma özelliğinden $y_1 + y_2 = k \times x_1 + k \times x_2 = k \times (x_1 + x_2)$. Bu yüzden $(x_1 + x_2, y_1 + y_2)$ ikilisi de $y = k \times x$ eşitliğini sağlar. Elmalar için: 2 kg 8 lira, 3 kg 12 lira tutar, bu yüzden 5 kg $8 + 12 = 20$ lira tutar.
 :::
 
 ::: solution exr:prp-chain
-$z = 4 \times y = 4 \times (3 \times x) = 12 \times x$. Bu yüzden $z$, $x$ ile doğru orantılıdır ve sabit $4 \times 3 = 12$'dir. Bir hikâye: bir kutuda 3 torba var ve bir torba 4 tutuyor. O zaman $x$ kutuda $3 \times x$ torba vardır ve bunlar $12 \times x$ tutar.
+$z = 4 \times y = 4 \times (3 \times x) = 12 \times x$. Bu yüzden $z$, $x$ ile doğru orantılıdır ve sabit $4 \times 3 = 12$'dir. Bir hikâye: bir kutuda 3 torba var ve bir torba 4 lira tutuyor. O zaman $x$ kutuda $3 \times x$ torba vardır ve bunlar $12 \times x$ lira tutar.
 :::
 
 ::: solution exr:prp-k-from-two
@@ -129,5 +129,5 @@ $x$'in $\%p$'si $\tfrac{p}{100} \times x$'tir (@prop:pct-of). Sabit bir $p$ içi
 :::
 
 ::: solution exr:prp-make-a-table
-Bir tablo: $(1, 3)$, $(2, 6)$, $(3, 7)$, $(4, 8)$. $x = 1$'den $x = 2$'ye $x$ iki katına çıkar ve $y$ de iki katına çıkar. Ama $x = 2$'den $x = 4$'e $x$ iki katına çıkarken $y$ 6'dan 8'e gider. $y \div x$ değerleri 3, 3, yaklaşık 2.33 ve 2'dir. Hepsi eşit değildir, bu yüzden tablo orantılı değildir. Tutan tek bir iki katına çıkma yetmez.
+Bir tablo: $(1, 3)$, $(2, 6)$, $(3, 7)$, $(4, 8)$. $x = 1$'den $x = 2$'ye $x$ iki katına çıkar ve $y$ de iki katına çıkar. Ama $x = 2$'den $x = 4$'e $x$ iki katına çıkarken $y$ 6'dan 8'e gider. $y \div x$ değerleri 3, 3, yaklaşık 2.33 ve 2'dir. Hepsi eşit değildir, bu yüzden tablo orantılı değildir. $x$ bir kez iki katına çıkınca $y$'nin de iki katına çıkması yetmez.
 :::

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-MÖ 300 civarında yazılan Öklid'in Elementler'inde bütün bir kitap orantıya ayrılmıştır: V. Kitap. Bu kitap, doğal sayı olmayan uzunluk oranlarını karşılaştırmanın bir yolunu bulan Eudoksos'un çalışmasına dayanır. Öklid için bir orantı, dört nicelik hakkında bir ifadeydi: $a$, $b$'ye nasılsa $c$, $d$'ye öyledir. Bir niceliğin bir başkasına bağlı olması fikri, yani $y$'nin $x$'e bağlı olması, çok daha sonra ortaya çıktı. On dördüncü yüzyılda Nicole Oresme, bir niceliği bir zaman doğrusunun üzerinde bir yükseklik olarak çizdi. Bu, grafiğin erken bir biçimidir. On yedinci yüzyılda René Descartes ve Pierre de Fermat sayılarla bir düzlemin noktalarını birleştirdi ve $y = k \times x$ grafiği orijinden geçen bir doğru oldu.
+MÖ 300 civarında yazılan Öklid'in Elemanlar'ında bütün bir kitap orantıya ayrılmıştır: V. Kitap. Bu kitap, doğal sayı olmayan uzunluk oranlarını karşılaştırmanın bir yolunu bulan Eudoksos'un çalışmasına dayanır. Öklid için bir orantı, dört nicelik hakkında bir ifadeydi: $a$'nın $b$'ye oranı, $c$'nin $d$'ye oranına eşittir. Bir niceliğin bir başkasına bağlı olması fikri, yani $y$'nin $x$'e bağlı olması, çok daha sonra ortaya çıktı. On dördüncü yüzyılda Nicole Oresme, bir niceliği bir zaman doğrusunun üzerinde bir yükseklik olarak çizdi. Bu, grafiğin erken bir biçimidir. On yedinci yüzyılda René Descartes ve Pierre de Fermat sayılarla bir düzlemin noktalarını birleştirdi ve $y = k \times x$ grafiği orijinden geçen bir doğru oldu.
 
 ::: note {for=history}
 Biliyor musunuz? İngilizcede “proportion” (orantı) sözcüğü, Latince “pro portione” sözünden gelir. Bu söz “payına göre” anlamına gelir. Her parça için bir pay, doğru orantının fikridir: $x$'in her birimi, $y$'nin aynı $k$ payını alır.

@@ -35,12 +35,12 @@ Toplam zamana her duruş ve her yavaş bölüm dâhildir. Sabit hızla yapılan 
 60 km/sa ve 40 km/sa hızlarındaki yolculuklar, saatlerden oluşan şeritler olarak. Her kutu bir saattir ve içinde o saatin kilometreleri vardır. (a) Eşit yollar, her yönde 120 km: 5 saatte 240 km, ortalama 48 km/sa. (b) Eşit zamanlar, her hızda 1 saat: 2 saatte 100 km, ortalama 50 km/sa.
 :::
 
-Yolculuğun tamamı 5 saatte 240 km'dir. Bu yüzden ortalama hız $240 \div 5 = 48$ km/sa'tir, 50 km/sa değil. Kutular nedenini gösterir. Aile 40 km/sa hızla 3 saat, 60 km/sa hızla yalnızca 2 saat geçirir. Bu yüzden ortalama yavaş hıza doğru çekilir.
+Yolculuğun tamamı 5 saatte 240 km'dir. Bu yüzden ortalama hız $240 \div 5 = 48$ km/sa'tir, 50 km/sa değil. Kutular nedenini gösterir. Aile 40 km/sa hızla 3 saat, 60 km/sa hızla yalnızca 2 saat geçirir. Bu yüzden ortalama düşük hıza doğru çekilir.
 
-@fig:spd-there-back (b) içinde zamanlar eşittir: 60 km/sa hızla 1 saat ve 40 km/sa hızla 1 saat. O zaman ortalama $100 \div 2 = 50$ km/sa olur, yani iki hızın tam ortasıdır. Sonraki iki önerme, iki hızın ortalamasının, yani toplamlarının 2'ye bölümünün, ne zaman ortalama hız olduğunu söyler.
+@fig:spd-there-back (b) içinde zamanlar eşittir: 60 km/sa hızla 1 saat ve 40 km/sa hızla 1 saat. O zaman ortalama $100 \div 2 = 50$ km/sa olur, yani iki hızın tam ortasıdır. Sonraki iki önerme, iki hızın aritmetik ortalamasının, yani toplamlarının 2'ye bölümünün, ne zaman ortalama hız olduğunu söyler.
 
 ::: proposition prop:spd-equal-times (Eşit zamanlar)
-Bir yolculuk iki bölümden oluşur. İlk bölüm $u$ sabit hızıyla, ikinci bölüm $v$ sabit hızıyla yapılır ve iki bölüm eşit zaman sürer. O zaman yolculuğun ortalama hızı, iki hızın ortalaması olan $(u + v) \div 2$ sayısıdır.
+Bir yolculuk iki bölümden oluşur. İlk bölüm $u$ sabit hızıyla, ikinci bölüm $v$ sabit hızıyla yapılır ve iki bölüm eşit zaman sürer. O zaman yolculuğun ortalama hızı, iki hızın aritmetik ortalaması olan $(u + v) \div 2$ sayısıdır.
 :::
 
 ::: proof
@@ -48,16 +48,16 @@ Her bölüm $t$ zamanı sürsün. İlk bölümde $u \times t$, ikinci bölümde 
 :::
 
 ::: proposition prop:spd-equal-distances (Eşit yollar)
-Bir yolculuk, yolları eşit olan iki bölümden oluşur. İlk bölüm $u$ sabit hızıyla, ikinci bölüm $v$ sabit hızıyla yapılır ve $v$, $u$'dan küçüktür. O zaman yolculuğun ortalama hızı, iki hızın ortalamasından küçüktür.
+Bir yolculuk, yolları eşit olan iki bölümden oluşur. İlk bölüm $u$ sabit hızıyla, ikinci bölüm $v$ sabit hızıyla yapılır ve $v$, $u$'dan küçüktür. O zaman yolculuğun ortalama hızı, iki hızın aritmetik ortalamasından küçüktür.
 :::
 
 ::: proof
 İki bölümün yolu aynıdır ve ikinci bölüm daha yavaştır, bu yüzden daha çok zaman alır (@prop:spd-faster). Yavaş bölümü iki parçaya ayırın. İlk parça hızlı bölümle aynı zamanı alır. İkinci parça fazladan zamandır.
 
-Hızlı bölümün ve yavaş bölümün ilk parçasının zamanları eşittir. Bu yüzden @prop:spd-equal-times gereği bunların ortalama hızı $m = (u + v) \div 2$ ortalamasıdır. Yolculuk fazladan zaman boyunca da $m$ hızıyla sürseydi ortalaması yine $m$ kalırdı. Ama fazladan zamanda $m$'den küçük olan $v$ hızıyla gider, yani bu sürede $m$ hızıyla alacağından daha kısa bir yol alır. Bu yüzden yolculuğun tamamı, aynı toplam zamanda sabit $m$ hızıyla yapılan yolculuktan daha kısa bir yol alır. Toplam yolun toplam zamana bölümü $m$'den küçüktür.
+Hızlı bölümün ve yavaş bölümün ilk parçasının zamanları eşittir. Bu yüzden @prop:spd-equal-times gereği bunların ortalama hızı $m = (u + v) \div 2$ aritmetik ortalamasıdır. Yolculuk fazladan zaman boyunca da $m$ hızıyla sürseydi ortalaması yine $m$ kalırdı. Ama fazladan zamanda $m$'den küçük olan $v$ hızıyla gider, yani bu sürede $m$ hızıyla alacağından daha kısa bir yol alır. Bu yüzden yolculuğun tamamı, aynı toplam zamanda sabit $m$ hızıyla yapılan yolculuktan daha kısa bir yol alır. Toplam yolun toplam zamana bölümü $m$'den küçüktür.
 :::
 
-Demek ki iki hızın ortalaması, zamanlar eşit olduğunda ortalama hızdır. Yollar eşit olduğunda, gidiş dönüş yolculuğunda olduğu gibi, fazla büyük çıkar.
+Demek ki iki hızın aritmetik ortalaması, süreler eşit olduğunda ortalama hıza eşittir. Yollar eşit olduğunda, gidiş dönüş yolculuğunda olduğu gibi, fazla büyük çıkar.
 
 ::: example ex:spd-there-back (Gidiş dönüş)
 Mai bir yokuşu 12 km boyunca 8 km/sa hızla bisikletle çıkıyor ve aynı yoldan 24 km/sa hızla geri iniyor. Ortalama hızını bulun.
@@ -68,11 +68,11 @@ Adım 2. Toplam yolu ve toplam zamanı bulun. Yol $12 + 12 = 24$ km'dir. Zaman $
 
 Adım 3. Bölün. Ortalama hız $24 \div 2 = 12$ km/sa'tir.
 
-Adım 4. Kontrol için ortalamayla karşılaştırın. 8 ile 24'ün ortalaması 16'dır. 12 km/sa olan ortalama hız bundan küçüktür, tıpkı @prop:spd-equal-distances önermesinin söylediği gibi. Mai yavaş hızda 1.5 saat, hızlı hızda yalnızca 0.5 saat geçirir.
+Adım 4. Kontrol için aritmetik ortalamayla karşılaştırın. 8 ile 24'ün aritmetik ortalaması 16'dır. 12 km/sa olan ortalama hız bundan küçüktür, tıpkı @prop:spd-equal-distances'in söylediği gibi. Mai düşük hızla 1.5 saat, yüksek hızla yalnızca 0.5 saat gider.
 :::
 
-::: pitfall pit:spd-mean-of-speeds (Hızların ortalamasını almak)
-Leo'nun annesi 60 km'yi 30 km/sa hızla, sonra 60 km'yi 90 km/sa hızla gidiyor. Leo, ortalama hızının $(30 + 90) \div 2 = 60$ km/sa olduğunu söylüyor. Ama ilk bölüm 2 saat, ikinci bölüm yalnızca $\tfrac{2}{3}$ saat sürer. Yolculuk $2\tfrac{2}{3}$ saatte 120 km'dir ve $120 \div 2\tfrac{2}{3} = 45$ km/sa'tir. Zamanlar eşit değilse hızların ortalamasını almayın. Duruşlar dâhil toplam yolu ve toplam zamanı bulun ve bölün.
+::: pitfall pit:spd-mean-of-speeds (Hızların aritmetik ortalamasını almak)
+Leo'nun annesi 60 km'yi 30 km/sa hızla, sonra 60 km'yi 90 km/sa hızla gidiyor. Leo, ortalama hızının $(30 + 90) \div 2 = 60$ km/sa olduğunu söylüyor. Ama ilk bölüm 2 saat, ikinci bölüm yalnızca $\tfrac{2}{3}$ saat sürer. Yolculuk $2\tfrac{2}{3}$ saatte 120 km'dir ve $120 \div 2\tfrac{2}{3} = 45$ km/sa'tir. Zamanlar eşit değilse hızların aritmetik ortalamasını almayın. Duruşlar dâhil toplam yolu ve toplam zamanı bulun ve bölün.
 :::
 
 ::: check chk:spd-average

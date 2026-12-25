@@ -12,7 +12,7 @@ Bir bisikletli, bir kasabadan diğerine 120 km yol gidiyor. 20 km/sa hızla yolc
 Dört farklı hızla 120 km'lik bir yolculuk. Hız bir sayıyla çarpılınca (tablonun üstündeki oklar), süre aynı sayıya bölünür (tablonun altındaki oklar). Her sütunda hız çarpı zaman 120'dir.
 :::
 
-Boyacılar, kurabiyeler ve yolculuk aynı örüntüyü izler. Her hikâyede iki nicelik vardır ve çarpımları sabit bir toplamdır: 24 saatlik boyama, 12 kurabiye, 120 km. Bu örüntünün bir adı var.
+Boyacılar, kurabiyeler ve yolculuk aynı örüntüyü izler. Her hikâyede iki nicelik vardır ve çarpımları sabittir: 24 saatlik boyama, 12 kurabiye, 120 km. Bu örüntünün bir adı var.
 
 ## Tanım
 
@@ -22,7 +22,7 @@ $$x \times y = c.$$
 $c$ sayısı sabit çarpımdır. $x$ ile $y$ arasında **ters orantı** vardır da deriz.
 :::
 
-Sabit çarpım, hikâyenin toplamıdır. Boyacılarda bu, işin kendisidir: 24 saatlik boyama. Yolculukta yoldur: 120 km. Bir yiyecek stokunda yiyeceğin kendisidir ve “bir kişinin kaç günlük yiyeceği” olarak sayılır.
+Sabit çarpım, hikâyedeki işin, yolun ya da yiyeceğin tamamıdır. Boyacılarda bu, işin kendisidir: 24 saatlik boyama. Yolculukta yoldur: 120 km. Bir yiyecek stokunda yiyeceğin kendisidir ve “bir kişinin kaç günlük yiyeceği” olarak sayılır.
 
 $x \times y = c$ eşitliğinden her $x$ için $y$'yi bulabilirsiniz: iki tarafı $x$'e bölün, $y = c \div x$ olur. Aynı biçimde $x = c \div y$ olur. Yani sabit çarpımı ve iki niceliğin birini biliyorsanız diğerini bulabilirsiniz.
 
@@ -32,7 +32,7 @@ Beş pompa bir havuzu 12 saatte boşaltıyor. Bütün pompalar aynı. 6 pompa ha
 Sabit çarpım $5 \times 12 = 60$ pompa-saattir. Bu, havuzun gerektirdiği iştir. Altı pompa bu işi paylaşır, bu yüzden her biri $60 \div 6 = 10$ saat çalışır. 6 pompa havuzu 10 saatte boşaltır.
 :::
 
-::: example ex:ivp-not-inverse (Örnek olmayan bir durum: iki kız kardeşin yaşları)
+::: example ex:ivp-not-inverse (Ters orantılı olmayan bir durum: iki kız kardeşin yaşları)
 Ayşe 4 yaşında, kız kardeşi 10 yaşında. Gelecek yıl 5 ve 11, ondan sonraki yıl 6 ve 12 yaşında olacaklar. Çarpımlar $4 \times 10 = 40$, $5 \times 11 = 55$ ve $6 \times 12 = 72$'dir. Bunlar aynı değildir, bu yüzden yaşlar ters orantılı değildir. Burada fark sabit kalır: kız kardeş her zaman 6 yaş büyüktür. İki yaş da artar, yani bu bir “biri artınca öteki azalır” hikâyesi bile değildir.
 :::
 

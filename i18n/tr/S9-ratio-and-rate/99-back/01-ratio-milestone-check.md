@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kontrol, kitabın dönüm noktasını sınar: oranlar, birimli oranlar ve yüzde değişim hakkındaki her problemi bir tabloyla, bir çift sayı doğrusuyla ya da $y = kx$ denklemiyle çözebilirsiniz. Kontrolde 15 soru var, her bölümden bir ya da iki soru. Kitaptaki araçlardan istediğinizi kullanın, büyük sayılar için de hesap makinesi kullanın. Çoğu kişinin yaklaşık 45 dakikaya ihtiyacı olur. Cevaplar @sec:ratio-test-answers kısmındadır ve her cevap, gerekirse yeniden okuyacağınız bölümü belirtir.
+Bu değerlendirme, kitabın asıl amacına ulaşıp ulaşmadığınızı gösterir: oranlar, birimli oranlar ve yüzde değişim hakkındaki her problemi bir tabloyla, bir çift sayı doğrusuyla ya da $y = kx$ denklemiyle çözebilirsiniz. Değerlendirmede 15 soru var, her bölümden bir ya da iki soru. Kitaptaki araçlardan istediğinizi kullanın, büyük sayılar için de hesap makinesi kullanın. Çoğu kişinin yaklaşık 45 dakikaya ihtiyacı olur. Cevaplar @sec:ratio-test-answers kısmındadır ve her cevap, gerekirse yeniden okuyacağınız bölümü belirtir.
 
-13 ya da daha fazla soruyu doğru yaparsanız sonraki kitaplara hazırsınız. Bir soruyu kaçırırsanız cevabın belirttiği bölümü okuyun ve o bölümün 2. düzeydeki alıştırmalarını yapın.
+13 ya da daha fazla soruyu doğru yaparsanız sonraki kitaplara hazırsınız. Bir soruyu yanlış yaparsanız cevapta yazan bölümü okuyun ve o bölümün ★★ işaretli alıştırmalarını yapın.
 
 ## Oran
 
@@ -19,7 +19,7 @@ Bu kontrol, kitabın dönüm noktasını sınar: oranlar, birimli oranlar ve yü
 
 ## Birimli oranlar ve hız
 
-5. Bir dükkân 5 kg patatesi 35'e satıyor. Başka bir dükkân 3 kg patatesi 24'e satıyor. Hangisinden almak daha uygundur? Birim fiyatları yazın.
+5. Bir dükkân 5 kg patatesi 35 liraya satıyor. Başka bir dükkân 3 kg patatesi 24 liraya satıyor. Hangisinden almak daha uygundur? Birim fiyatları yazın.
 6. Bir tren, sabit hızla 150 km'yi 1 saat 15 dakikada gidiyor. Hızı kaç km/sa'tir?
 7. Leo 24 km/sa hızla 12 km bisiklet sürüyor, sonra 6 km/sa hızla 3 km yürüyor. Bütün yolculuktaki ortalama hızı kaçtır?
 8. Dört litre boya, $30\ \text{m}^2$ duvarı kaplıyor. Bir çift sayı doğrusu çizin ve 7 litrenin kapladığı alanı bulun.
@@ -27,13 +27,13 @@ Bu kontrol, kitabın dönüm noktasını sınar: oranlar, birimli oranlar ve yü
 ## Yüzde
 
 9. 260'ın %35'ini bulun. Sonra %24'ü 18 olan sayıyı bulun.
-10. Bir fiyat 80'den 92'ye çıkıyor. Yüzde artış kaçtır? %20 indirimden sonra bir paltonun fiyatı 96'dır. İndirimden önceki fiyat kaçtı?
+10. Bir fiyat 80 liradan 92 liraya çıkıyor. Yüzde artış kaçtır? %20 indirimden sonra bir paltonun fiyatı 96 liradır. İndirimden önceki fiyat kaçtı?
 11. Bir fiyat %20 artıyor, sonra yeni fiyat %20 azalıyor. İlk fiyattan son fiyata değişim yüzde kaçtır?
-12. Mai 600'ü yıllık %3 basit faiz oranıyla biriktiriyor. 4 yılda ne kadar faiz alır ve o zaman ne kadar parası olur?
+12. Mai 600 lirayı yıllık %3 basit faizle bankaya yatırıyor. 4 yılda ne kadar faiz alır ve o zaman ne kadar parası olur?
 
 ## Orantı ve ölçek
 
-13. Bu tabloda $y$, $x$ ile orantılı mı? Öyleyse $k$'yı bulun ve $y = kx$ kuralını yazın.
+13. Bu tabloda $y$, $x$ ile orantılı mı? Öyleyse $k$'yi bulun ve $y = kx$ kuralını yazın.
 
 | $x$ | 2 | 5 | 8 |
 | --- | --- | --- | --- |

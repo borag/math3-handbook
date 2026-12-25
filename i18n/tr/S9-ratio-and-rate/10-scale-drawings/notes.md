@@ -11,7 +11,7 @@ reviewed_by: ""
 MS 150 civarında İskenderiyeli Batlamyus *Geographia* adlı kitabı yazdı. Kitap, bilinen dünyanın enlem ve boylam çizgilerinden oluşan bir ağla düz bir kâğıda nasıl çizileceğini anlatır [@berggren2000]. Dünya yuvarlak olduğu için, bütün yeryüzünün bir haritasında her uzunluk aynı oranda korunamaz. Ama bir kasaba gibi küçük bir bölgenin haritası, ölçekli bir çizime çok yakındır.
 
 ::: note {for=history}
-Biliyor musunuz? Galileo Galilei 1638'de, kemikleri kırılacağı için bir devin bir insanla aynı biçimde olamayacağını savundu [@galilei1914]. Kısım 4'teki bilgiler bunun nedenini verir. Bir insanın her uzunluğunu 10 kat büyütün. Kütle hacimle birlikte, yani $10 \times 10 \times 10 = 1000$ kat büyür. Ama bir kemiğin dayanıklılığı kesitinin alanıyla birlikte, yalnızca $10 \times 10 = 100$ kat büyür. Galileo bu nedenle büyük bir hayvanın kemiğini çok daha kalın çizdi.
+Biliyor musunuz? Galileo Galilei 1638'de, kemikleri kırılacağı için bir devin bir insanla aynı biçimde olamayacağını savundu [@galilei1914]. Kısım 4'teki bilgiler bunun nedenini verir. Bir insanın her uzunluğunu 10 katına çıkarın. Kütle hacimle birlikte, yani $10 \times 10 \times 10 = 1000$ katına çıkar. Ama bir kemiğin dayanıklılığı kesitinin alanıyla birlikte, yalnızca $10 \times 10 = 100$ katına çıkar. Galileo bu nedenle büyük bir hayvanın kemiğini çok daha kalın çizdi.
 :::
 
 ## Buradan nereye

@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir oran için artık üç aracınız var: Bölüm 1'deki şerit modeli, oran tablosu ve çift sayı doğrusu. Her biri aynı bilgileri gösterir ama her biri farklı bilgilerin kolayca görülmesini sağlar. @fig:dnl-three-tools bir problemi üç araçla da çözüyor: 5 defter 35 tutuyor, peki 8 defter kaç tutar?
+Bir oran için artık üç aracınız var: Bölüm 1'deki şerit modeli, oran tablosu ve çift sayı doğrusu. Her biri aynı bilgileri gösterir ama her biri farklı bilgilerin kolayca görülmesini sağlar. @fig:dnl-three-tools bir problemi üç araçla da çözüyor: 5 defter 35 lira tutuyor, peki 8 defter kaç lira tutar?
 
 ::: figure fig:dnl-three-tools {fig=s9-dnl-three-tools width=1}
-Bir problem, üç araç. (a) Şeritler: 5 kutu 35 eder, bu yüzden bir kutu 7 eder ve 8 kutu 56 eder. (b) Bir oran tablosu: iki satırı da 5'e bölün, sonra 8 ile çarpın. (c) 7, 35 ve 56 değerlerinin üstünde 1, 5 ve 8 defter işaretleri olan bir çift sayı doğrusu.
+Bir problem, üç araç. (a) Şeritler: 5 kutu 35 lira eder, bu yüzden bir kutu 7 lira eder ve 8 kutu 56 lira eder. (b) Bir oran tablosu: iki satırı da 5'e bölün, sonra 8 ile çarpın. (c) 7, 35 ve 56 liranın üstünde 1, 5 ve 8 defter işaretleri olan bir çift sayı doğrusu.
 :::
 
-Üç araç da aynı fikri kullanır. 1 defterin fiyatını bulurlar, $35 \div 5 = 7$, sonra bunun 8 katını alırlar, $8 \times 7 = 56$. Aralarındaki fark, yol boyunca neyi gösterdikleridir.
+Üç araç da aynı fikri kullanır. 1 defterin fiyatını bulurlar, $35 \div 5 = 7$ lira, sonra bunun 8 katını alırlar, $8 \times 7 = 56$ lira. Aralarındaki fark, yol boyunca neyi gösterdikleridir.
 
 ## Her araç neyi en iyi gösterir
 
@@ -49,7 +49,7 @@ Bir boyacı her 40 metrekare duvar için 3 L boya kullanıyor. 70 metrekare içi
 Bir çift sayı doğrusunun alt doğrusunu, 0'ı üst doğrunun 0'ında olacak şekilde dik çevirin. O zaman her değer çifti iki koordinatlı bir nokta olur. Defterler için (1, 7), (5, 35) ve (8, 56) noktalarının hepsi (0, 0) noktasından geçen tek bir doğru üzerindedir. Bölüm 9 bu grafiği ve onun $y = 7 \times x$ denklemini bir oran için dördüncü araç olarak kullanır.
 
 ::: note {for=teachers}
-Çok sayıda çift sayı doğrusu çizmiş öğrenciler, doğru orantının grafiğine az çabayla geçer. Çevrilmiş doğrunun adımı, çift sayı doğrusundaki adımla aynıdır. Onlara grafiğin hangi noktasının “bire git” çiftini gösterdiğini sorun, orantı sabitini $x = 1$ noktasındaki yükseklik olarak bulurlar.
+Çok sayıda çift sayı doğrusu çizmiş öğrenciler, doğru orantının grafiğine az çabayla geçer. Çevrilmiş doğrunun adımı, çift sayı doğrusundaki adımla aynıdır. Onlara grafiğin hangi noktasının “önce 1 birimi bulun” adımındaki çifti gösterdiğini sorun, orantı sabitini $x = 1$ noktasındaki yükseklik olarak bulurlar.
 :::
 
 ::: check chk:dnl-choose

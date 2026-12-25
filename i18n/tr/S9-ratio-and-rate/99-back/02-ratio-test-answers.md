@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Hazır mısınız?
 
-Bunlar kitabın başındaki testin cevaplarıdır. Her cevaptan sonra parantez içinde, o beceriyi öğreten bölüm yazılıdır. Bir soruyu kaçırdıysanız o bölümü okuyun, sonra soruyu yeniden yapın.
+Bunlar kitabın başındaki testin cevaplarıdır. Her cevaptan sonra parantez içinde, o beceriyi öğreten bölüm yazılıdır. Bir soruyu yanlış yaptıysanız o bölümü okuyun, sonra soruyu yeniden yapın.
 
 1. $7 \times 8 = 56$ ve $72 \div 9 = 8$. (S3, Bölüm 5 ve 6.)
 2. $936 \div 12 = 78$, çünkü $12 \times 78 = 936$. (S4, Bölüm 6.)
@@ -34,14 +34,14 @@ Bunlar kitap sonu değerlendirmesinin cevaplarıdır. Her cevaptan sonra parante
 2. $3 + 4 = 7$ kutu vardır ve $84 \div 7 = 12$'dir. Mai 36 madenî para, Leo 48 madenî para alır. (Bölüm 1.)
 3. 1.2 kg, 1200 g'dır. $1200 : 400$ oranının en sade biçimi $3 : 1$'dir. (Bölüm 1 ve 2.)
 4. Evet: ikisi de $2 : 3$'e eşittir. Eksik sayı 20'dir, çünkü $35 = 7 \times 5$ ve $4 \times 5 = 20$. (Bölüm 2.)
-5. Birinci dükkân patatesin kilogramını $35 \div 5 = 7$'ye, ikinci dükkân $24 \div 3 = 8$'e satıyor. Birinci dükkândan almak daha uygundur. (Bölüm 3.)
+5. Birinci dükkân patatesin kilogramını $35 \div 5 = 7$ liraya, ikinci dükkân $24 \div 3 = 8$ liraya satıyor. Birinci dükkândan almak daha hesaplıdır. (Bölüm 3.)
 6. 1 saat 15 dakika 1.25 saattir ve $150 \div 1.25 = 120$'dir. Hız 120 km/sa'tir. (Bölüm 4.)
 7. Bisiklet yolu $12 \div 24 = 0.5$ saat, yürüyüş $3 \div 6 = 0.5$ saat sürer. Yolculuk 1 saatte 15 km'dir, bu yüzden ortalama hız 15 km/sa'tir. (Bölüm 4.)
 8. Bir litre $30 \div 4 = 7.5\ \text{m}^2$ alanı kaplar, bu yüzden 7 litre $7 \times 7.5 = 52.5\ \text{m}^2$ alanı kaplar. (Bölüm 5.)
 9. 260'ın %35'i $0.35 \times 260 = 91$'dir. %24 18 ise %1, $18 \div 24 = 0.75$'tir ve %100, 75'tir. (Bölüm 6.)
-10. Artış 12'dir ve $12 \div 80 = 0.15$'tir, bu yüzden fiyat %15 arttı. Paltonun fiyatı eski fiyatın %80'idir. Bu yüzden %1, $96 \div 80 = 1.2$'dir ve eski fiyat 120'ydi. (Bölüm 7.)
+10. Artış 12 liradır ve $12 \div 80 = 0.15$'tir, bu yüzden fiyat %15 arttı. Paltonun fiyatı eski fiyatın %80'idir. Bu yüzden %1, $96 \div 80 = 1.2$ liradır ve eski fiyat 120 liraydı. (Bölüm 7.)
 11. Değişim çarpanları 1.2 ve 0.8'dir ve $1.2 \times 0.8 = 0.96$'dır. Son fiyat ilk fiyatın %96'sıdır: %4'lük bir azalış. (Bölüm 7.)
-12. Bir yıllık faiz 600'ün %3'üdür, yani 18'dir. 4 yılda faiz $4 \times 18 = 72$ olur. Bu yüzden Mai'nin o zaman 672'si olur. (Bölüm 8.)
+12. Bir yıllık faiz 600 liranın %3'üdür, yani 18 liradır. 4 yılda faiz $4 \times 18 = 72$ lira olur. Bu yüzden Mai'nin o zaman 672 lirası olur. (Bölüm 8.)
 13. Evet. Her sütunda $y : x$ oranı $7 : 2$'dir, çünkü $7 \div 2 = 17.5 \div 5 = 28 \div 8 = 3.5$. Yani $k = 3.5$ ve $y = 3.5x$. (Bölüm 9.)
 14. Gerçek patika $6.4 \times 25\,000 = 160\,000$ cm'dir, bu da 1.6 km'dir. (Bölüm 10.)
 15. Duvar $6 \times 10 = 60$ işçi-gün iş ister. Bu yüzden 4 işçiye $60 \div 4 = 15$ gün gerekir. (Bölüm 11.)

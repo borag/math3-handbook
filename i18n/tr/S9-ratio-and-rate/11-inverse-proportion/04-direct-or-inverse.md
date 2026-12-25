@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir fırıncı ekmek satıyor. On ekmek 30'a, 20 ekmek 60'a satılıyor. Bir öğretmen 30 öğrenciyi takımlara ayırıyor. On takımda 3'er öğrenci, 15 takımda 2'şer öğrenci var. İki hikâyede de bir nicelik 10'dan daha büyük bir sayıya geçiyor. İlk hikâyede öbür nicelik de büyüyor. İkinci hikâyede küçülüyor. Elinizdeki hikâyenin hangi türden olduğuna nasıl karar verirsiniz? Bir tabloya bakın ve neyin aynı kaldığını test edin.
+Bir fırıncı ekmek satıyor. On ekmek 30 liraya, 20 ekmek 60 liraya satılıyor. Bir öğretmen 30 öğrenciyi takımlara ayırıyor. On takımda üçer öğrenci, 15 takımda ikişer öğrenci var. İki hikâyede de bir nicelik 10'dan daha büyük bir sayıya geçiyor. İlk hikâyede öbür nicelik de büyüyor. İkinci hikâyede küçülüyor. Elinizdeki hikâyenin hangi türden olduğuna nasıl karar verirsiniz? Bir tabloya bakın ve neyin aynı kaldığını test edin.
 
 ## İki test
 
@@ -54,16 +54,16 @@ Zaman sabit olunca hikâye değişir. Bir araba 2 saat gidiyor. 50 km/sa hızla 
 
 ## Paylar ve payın büyüklüğü
 
-600'lük bir ödül eşit olarak paylaştırılıyor. Kazananların sayısı ile her payın büyüklüğü ters orantılıdır ve sabit çarpım 600'dür. İki kazanan 300'er, 3 kazanan 200'er, 5 kazanan 120'şer alır.
+600 liralık bir ödül eşit olarak paylaştırılıyor. Kazananların sayısı ile her payın büyüklüğü ters orantılıdır ve sabit çarpım 600'dür. İki kazanan üç yüzer lira, 3 kazanan iki yüzer lira, 5 kazanan yüz yirmişer lira alır.
 
-Her kazanan aynı sabit miktarı, örneğin 50'yi alıyorsa hikâye doğru orantılıdır. Kazananların sayısı ile ödenen toplam para doğru orantılıdır: 2 kazanan 100'e, 3 kazanan 150'ye mal olur. Yine şunu sorun: sabit olan toplam mı, yoksa payın büyüklüğü mü?
+Her kazanan aynı sabit miktarı, örneğin 50 lirayı alıyorsa hikâye doğru orantılıdır. Kazananların sayısı ile ödenen toplam para doğru orantılıdır: 2 kazanan 100 liraya, 3 kazanan 150 liraya mal olur. Yine şunu sorun: sabit olan toplam para mı, yoksa payın büyüklüğü mü?
 
 ## İkisi de olmayan hikâyeler
 
 Birçok hikâye ne doğru orantılıdır ne ters orantılı. İşte üç örnek.
 
 ::: example ex:ivp-neither (Ne doğru ne ters orantı)
-1. Bir taksinin açılış ücreti 30, her kilometre için ücret 10. 1 km'nin tutarı 40, 2 km'nin tutarı 50'dir. $40 \div 1$ ve $50 \div 2$ oranları farklıdır ve $1 \times 40$ ile $2 \times 50$ çarpımları da farklıdır.
+1. Bir taksinin açılış ücreti 30 lira, her kilometre için ücret 10 lira. 1 km'nin tutarı 40 lira, 2 km'nin tutarı 50 liradır. $40 \div 1$ ve $50 \div 2$ oranları farklıdır ve $1 \times 40$ ile $2 \times 50$ çarpımları da farklıdır.
 2. Bir çocuğun yaşı ve boyu: birlikte büyürler ama yaş iki katına çıkınca boy iki katına çıkmaz.
 3. @fig:ivp-tank içindeki depoda kalan su: zaman büyürken azalır ama çarpım aynı değildir.
 :::

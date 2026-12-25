@@ -7,10 +7,10 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:dnl-read {level=1}
-Bir çift sayı doğrusunun üst doğrusunda kilogram cinsinden elma, alt doğrusunda fiyat var. Çentikler 0, 2, 4, 6 ve 8 kg ile bunların altındaki 0, 5, 10, 15 ve 20'dir.
+Bir çift sayı doğrusunun üst doğrusunda kilogram cinsinden elma, alt doğrusunda fiyat var. Çentikler 0, 2, 4, 6 ve 8 kg ile bunların altındaki 0, 5, 10, 15 ve 20 liradır.
 
 1. 6 kg elma kaç eder?
-2. 10 ile kaç kilogram alabilirsiniz?
+2. 10 liraya kaç kilogram alabilirsiniz?
 3. 12 kg elma kaç eder? Resimde olan bir adımı kullanın.
 :::
 
@@ -75,7 +75,7 @@ Bir kamyonet her 100 km için 9 L yakıt kullanıyor.
 :::
 
 ::: exercise exr:dnl-hours-to-min {level=2}
-Bir film 1.85 saat sürüyor. Leo filmin 1 saat 85 dakika, yani 2 saat 25 dakika sürdüğünü söylüyor. Mai ise 1 saat 51 dakika sürdüğünü söylüyor. Hangisi haklı? Bir dönüşüm çarpanıyla açıklayın.
+Bir film 1.85 saat sürüyor. Leo filmin 1 saat 85 dakika, yani 2 saat 25 dakika sürdüğünü söylüyor. Mai ise 1 saat 51 dakika sürdüğünü söylüyor. Kimin dediği doğru? Bir dönüşüm çarpanıyla açıklayın.
 :::
 
 ::: exercise exr:dnl-speed-units {level=2}
@@ -92,7 +92,7 @@ Bir makine sabit bir oranla 8 dakikada 360 cıvata yapıyor. Bir çift sayı do�
 :::
 
 ::: exercise exr:dnl-cloth {level=2}
-Kumaşın metresi 8. Mai 175 cm, Leo 2.25 m kumaş alıyor. Her biri ne öder? Hangisi daha çok öder ve ne kadar fazla öder?
+Kumaşın metresi 8 lira. Mai 175 cm, Leo 2.25 m kumaş alıyor. Her biri ne öder? Hangisi daha çok öder ve ne kadar fazla öder?
 :::
 
 ::: exercise exr:dnl-choose {level=2}
@@ -104,7 +104,7 @@ Her problem için hangi aracı kullanacağınızı söyleyin: şeritler, oran ta
 :::
 
 ::: exercise exr:dnl-not-ratio {level=2}
-Bir tesisatçı eve gelmek için 30, her çalışma saati için 20 ücret alıyor. Leo, 1 saatin altında 50 yazan bir çift sayı doğrusu çiziyor. 3 saatin altında 150 okuyor. 3 saat için doğru ücreti bulun ve bu hikâyeye çift sayı doğrusunun neden uymadığını açıklayın.
+Bir tesisatçı eve gelmek için 30 lira, her çalışma saati için 20 lira ücret alıyor. Leo, 1 saatin altında 50 lira yazan bir çift sayı doğrusu çiziyor. 3 saatin altında 150 lira okuyor. 3 saat için doğru ücreti bulun ve bu hikâyeye çift sayı doğrusunun neden uymadığını açıklayın.
 :::
 
 ::: exercise exr:dnl-why-add {level=3}

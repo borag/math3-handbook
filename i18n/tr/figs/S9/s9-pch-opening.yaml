@@ -1,3 +1,5 @@
 # The labels of figs/S9/s9-pch-opening.py in Turkish.
 'old': 'ilk'
 'new': 'son'
+'$100\,\%$': '$\%100$'
+'$125\,\%$': '$\%125$'

@@ -11,7 +11,7 @@ Mai limonata yapıyor. Her 2 limon için 5 bardak su kullanıyor. Bir parti içi
 ## Orantılı nicelikler
 
 ::: definition def:prp-proportional (Doğru orantı) {lean="none: school name for y = k x; the proposition of section 2 states the content"}
-$x$ ve $y$ gibi iki niceliğin birlikte giden bütün değer ikilileri $y : x$ biçiminde denk oranlarsa bu iki nicelik arasında **doğru orantı** vardır. Buna “$y$, $x$ ile orantılıdır” ya da “$x$ ile $y$ orantılıdır” da deriz.
+$x$ ve $y$ gibi iki niceliğin birbirine karşılık gelen bütün değer ikilileri $y : x$ biçiminde denk oranlarsa bu iki nicelik arasında **doğru orantı** vardır. Buna “$y$, $x$ ile orantılıdır” ya da “$x$ ile $y$ orantılıdır” da deriz.
 :::
 
 Bunu kontrol etmenin yeri bir oran tablosudur. $x$ değerlerini bir satıra, $y$ değerlerini öbür satıra yazın. Her sütun aynı orandaysa nicelikler orantılıdır. @prop:eqr-values sayesinde bunu her sütunda tek bir bölmeyle kontrol edebilirsiniz: $y \div x$ değeri her sütunda aynı olmalıdır. @fig:prp-table içindeki resim, baştaki elmaları kontrol ediyor.
@@ -26,7 +26,7 @@ Mai'nin tablosunda (limon, bardak su) ikilileri $(2, 5)$, $(4, 10)$, $(6, 15)$ v
 $y \div x$ değerleri $5 \div 2 = 2.5$, $10 \div 4 = 2.5$, $15 \div 6 = 2.5$ ve $25 \div 10 = 2.5$'tir. Hepsi eşittir, yani evet. Her limon için 2.5 bardak su vardır.
 :::
 
-## Örnek olmayan bir durum
+## Orantılı olmayan bir ilişki
 
 Leo 5 yaşında, ağabeyi Eren 8 yaşında. Leo 10 yaşında olunca Eren 13 yaşında olur. Leo 20 yaşında olunca Eren 23 yaşında olur. İki yaş da artıyor. Orantılılar mı? @fig:prp-not-table içindeki resim bunu kontrol ediyor.
 
@@ -39,7 +39,7 @@ Değerler eşit değildir, bu yüzden yaşlar orantılı değildir. İki yaş da
 ## Birini çarpınca öbürü de çarpılır
 
 ::: proposition prop:prp-times (İkisini de aynı sayıyla çarpın)
-$y$, $x$ ile orantılı olsun ve değerler 0 olmasın. $x$'in bir değeri 0'dan büyük bir $n$ sayısıyla çarpılırsa onunla birlikte giden $y$ değeri de $n$ ile çarpılır. Özellikle $x$ iki katına çıkarsa $y$ de iki katına çıkar.
+$y$, $x$ ile orantılı olsun ve değerler 0 olmasın. $x$'in bir değeri 0'dan büyük bir $n$ sayısıyla çarpılırsa ona karşılık gelen $y$ değeri de $n$ ile çarpılır. Özellikle $x$ iki katına çıkarsa $y$ de iki katına çıkar.
 :::
 
 ::: proof
@@ -49,7 +49,7 @@ $(x_1, y_1)$ bir ikili, $(n \times x_1, y_2)$ de birinci değeri $n \times x_1$ 
 Bu, hızlı bir kontrol yolu verir. Bir niceliği iki katına çıkardığınızda öbürü iki katına çıkmıyorsa, ikisi orantılı değildir. Leo'nun yaşı 5'ten 10'a iki katına çıkar ama Eren'in yaşı 8'den 16'ya değil, 13'e geçer.
 
 ::: pitfall pit:prp-both-grow (İkisinin de artması orantılı olmak demek değildir)
-Bir taksi açılış için 5, her kilometre için 2 alıyor. Leo şöyle diyor: “Yolculuk uzadıkça daha çok öderim, yani fiyat mesafeyle orantılıdır.” Ama 1 km 7, 2 km 9 tutar. Mesafe iki katına çıkıyor, fiyat çıkmıyor. Fiyat mesafeyle orantılı değildir.
+Bir taksi açılış için 5 lira, her kilometre için 2 lira alıyor. Leo şöyle diyor: “Yolculuk uzadıkça daha çok öderim, yani fiyat mesafeyle orantılıdır.” Ama 1 km 7 lira, 2 km 9 lira tutar. Mesafe iki katına çıkıyor, fiyat çıkmıyor. Fiyat mesafeyle orantılı değildir.
 :::
 
 ::: check chk:prp-same-ratio

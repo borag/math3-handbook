@@ -121,16 +121,14 @@
 <use xlink:href="#glyph-2-1" x="129.06" y="8.921"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-3-0" x="113.64" y="103.583"/>
-<use xlink:href="#glyph-3-1" x="118.16" y="103.583"/>
-<use xlink:href="#glyph-3-2" x="122.153" y="103.583"/>
-<use xlink:href="#glyph-3-3" x="126.619" y="103.583"/>
-<use xlink:href="#glyph-3-4" x="129.04" y="103.583"/>
+<use xlink:href="#glyph-2-0" x="114.508" y="103.583"/>
+<use xlink:href="#glyph-2-1" x="119.064" y="103.583"/>
 </g>
 <g fill="#892c96">
-<use xlink:href="#glyph-2-0" x="133.384" y="103.583"/>
-</g>
-<g fill="#892c96">
-<use xlink:href="#glyph-2-1" x="139.923" y="103.583"/>
+<use xlink:href="#glyph-3-0" x="125.451" y="103.583"/>
+<use xlink:href="#glyph-3-1" x="129.971" y="103.583"/>
+<use xlink:href="#glyph-3-2" x="133.964" y="103.583"/>
+<use xlink:href="#glyph-3-3" x="138.431" y="103.583"/>
+<use xlink:href="#glyph-3-4" x="140.852" y="103.583"/>
 </g>
 </svg>
