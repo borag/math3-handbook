@@ -7,7 +7,7 @@ reviewed_by: "Bora Gonul"
 ---
 
 ::: exercise exr:how-which-kind {level=1}
-Her denklem için tek bir çözüm, hiç çözüm ya da her sayının çözüm olması durumlarından hangisinin geçerli olduğunu söyleyin. Tek bir çözüm varsa onu verin.
+Her denklem için tek çözüm olması, çözüm olmaması ya da her sayının çözüm olması durumlarından hangisinin geçerli olduğunu söyleyin. Tek bir çözüm varsa onu verin.
 
 1. $5x + 2 = 17$
 2. $5x + 2 = 5x + 7$
@@ -54,7 +54,7 @@ $4x + 3 = \square x + \square$ denklemindeki iki kutuyu sayılarla doldurun. Öy
 :::
 
 ::: exercise exr:how-lost-zero {level=2}
-Bir öğrenci $x^2 = -4x$ denkleminin iki tarafını da $x$'e böler ve $x = -4$ yazar. Bütün çözüm kümesini bulun ve bölme işleminin kaybettiği çözümü belirtin. Sonra $5x^2 = 2x$ denklemini iki duruma ayırarak çözün.
+Bir öğrenci $x^2 = -4x$ denkleminin iki tarafını da $x$'e böler ve $x = -4$ yazar. Bütün çözüm kümesini bulun ve $x$'e böldüğü için kaybettiği çözümü belirtin. Sonra $5x^2 = 2x$ denklemini iki duruma ayırarak çözün.
 :::
 
 ::: exercise exr:how-square-adds {level=2}
@@ -81,7 +81,7 @@ Diofantos $4 = 4x + 20$ denklemine “saçma” demiştir. Denklemi çözün. $0
 :::
 
 ::: exercise exr:how-puzzle {level=2}
-Paylaşılacak bilmece. Bir arkadaşınızdan şu özellikte bir sayı bulmasını isteyin: ona $4$ ekleyip sonucu $3$ ile çarparak $12$ çıkardığınızda sayının üç katını elde ediyorsunuz. Arkadaşınız bir tane bulunca bir tane daha bulmasını isteyin. Bu özellikte kaç sayı vardır? Cevabınızı bir denklemle ispatlayın.
+Paylaşılacak bulmaca. Bir arkadaşınızdan şu özellikte bir sayı bulmasını isteyin: ona $4$ ekleyip sonucu $3$ ile çarparak $12$ çıkardığınızda sayının üç katını elde ediyorsunuz. Arkadaşınız bir tane bulunca bir tane daha bulmasını isteyin. Bu özellikte kaç sayı vardır? Cevabınızı bir denklemle ispatlayın.
 :::
 
 ::: exercise exr:how-two-solutions {level=3}

@@ -17,15 +17,15 @@ Bir denklemin bir, iki, daha fazla çözümü olabilir ya da hiç çözümü olm
 ## Bütün çözümlerin kümesi
 
 ::: definition def:bal-solution-set (Çözüm kümesi)
-Bir denklemin **çözüm kümesi**, o denklemin bütün çözümlerinin kümesidir. Bir kümeyi, üyelerinin listesini küme parantezleri içine alarak yazarız.
+Bir denklemin **çözüm kümesi**, o denklemin bütün çözümlerinin kümesidir. Bir kümeyi, elemanlarını küme parantezleri içine yazarak gösteririz.
 :::
 
 ::: lean def:bal-solution-set
 :::
 
-$2x + 1 = 7$ denkleminin çözüm kümesi $\{3\}$'tür; bu, tek üyeli bir kümedir. $x^2 = 9$ denkleminin çözüm kümesi $\{-3, 3\}$'tür. Küme parantezleri içindeki üyelerin sırası önemli değildir, bu yüzden $\{3, -3\}$ aynı kümedir.
+$2x + 1 = 7$ denkleminin çözüm kümesi $\{3\}$'tür; bu, tek elemanlı bir kümedir. $x^2 = 9$ denkleminin çözüm kümesi $\{-3, 3\}$'tür. Küme parantezleri içindeki elemanların sırası önemli değildir, bu yüzden $\{3, -3\}$ aynı kümedir.
 
-Bir kümenin hiç üyesi de olmayabilir. Ona boş küme deriz ve $\{\ \}$ diye yazarız; bu, içinde hiçbir şey olmayan bir küme parantezi çiftidir. @fig:bal-sets, dört çözüm kümesini sayı doğruları üzerinde gösteriyor.
+Bir kümenin hiç elemanı da olmayabilir. Ona boş küme deriz ve $\{\ \}$ diye yazarız; bu, içinde hiçbir şey olmayan bir küme parantezi çiftidir. @fig:bal-sets, dört çözüm kümesini sayı doğruları üzerinde gösteriyor.
 
 ::: figure fig:bal-sets {fig=s11-bal-sets width=0.9}
 Dört denklemin çözüm kümeleri. Noktalar çözümleri gösterir. $x + 1 = x$ için olan doğruda hiç nokta yoktur. $x + x = 2x$ için olan doğru baştan sona işaretlidir, çünkü her sayı bir çözümdür.

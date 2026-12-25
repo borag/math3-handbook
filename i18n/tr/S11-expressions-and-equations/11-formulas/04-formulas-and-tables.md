@@ -6,7 +6,7 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: "Bora Gonul"
 ---
 
-Bazı insanlar santigrat dereceyi kafadan Fahrenheit'a çevirmek için yaklaşık bir kural kullanır: iki katını alın, sonra $30$ ekleyin. Kural ne kadar iyi? @fig:for-temp-table, gerçek $1.8C + 32$ formülü ile yaklaşık $2C + 30$ kuralı için bir [[table-of-values|değer tablosu]] oluşturuyor.
+Bazı insanlar santigrat dereceyi zihinden Fahrenheit'a çevirmek için yaklaşık bir kural kullanır: iki katını alın, sonra $30$ ekleyin. Kural ne kadar iyi? @fig:for-temp-table, gerçek $1.8C + 32$ formülü ile yaklaşık $2C + 30$ kuralı için bir [[table-of-values|değer tablosu]] oluşturuyor.
 
 ::: figure fig:for-temp-table {fig=s11-for-temp-table width=0.9}
 Sekiz $C$ sıcaklığı için $1.8C + 32$ ve $2C + 30$ ifadelerinin değerleri. İki satır yalnızca işaretli sütunda, $C = 10$ için aynı değeri verir. $10$'dan uzakta aralarındaki fark büyüktür.
@@ -20,24 +20,24 @@ Yaklaşık kural ve formül $C = 10$ için aynı değeri verir. Bu, kuralın do�
 
 ## Tabloyu tersten okumak
 
-$F = 1.8C + 32$ formülünün değer tablosu, üst satırdaki her $C$ için $F$ değerini verir. Onu tersten de okuyabilirsiniz. İkinci satırda $F = 86$ değerini bulun ve üstündeki $C$ değerini okuyun: $C = 30$. Tersten okumak, değişkeni yalnız bırakmaktır. $C = \frac{F - 32}{1.8}$ formülü aynı cevabı verir: $\frac{86 - 32}{1.8} = \frac{54}{1.8} = 30$.
+$F = 1.8C + 32$ formülünün değer tablosu, üst satırdaki her $C$ için $F$ değerini verir. Onu tersten de okuyabilirsiniz. İkinci satırda $F = 86$ değerini bulun ve üstündeki $C$ değerini okuyun: $C = 30$. Tersten okumak, öteki harfi yalnız bırakmaktır. $C = \frac{F - 32}{1.8}$ formülü aynı cevabı verir: $\frac{86 - 32}{1.8} = \frac{54}{1.8} = 30$.
 
 ::: remark rem:for-same-table (Bir tablo, iki formül)
-$F = 1.8C + 32$ ve $C = \frac{F - 32}{1.8}$ formülleri aynı tabloyu verir. İlk formül tabloyu $C$'den $F$'ye, ikinci formül $F$'den $C$'ye okur. @prop:for-linear-subject ile söylenen budur: iki denklem de aynı sayı ikilileri için doğrudur.
+$F = 1.8C + 32$ ve $C = \frac{F - 32}{1.8}$ formülleri aynı tabloyu verir. İlk formül tabloyu $C$'den $F$'ye, ikinci formül $F$'den $C$'ye okur. @prop:for-linear-subject ile söylenen budur: iki denklem de aynı sıralı ikililer için doğrudur.
 :::
 
 ## Grafiği tersten okumak
 
-Tablonun her sütunu $C$ ve $F$ sayılarından oluşan bir ikilidir. Her ikiliyi, $C$ sağa ve $F$ yukarı doğru olacak şekilde bir nokta olarak çizin. Noktalar bir doğru üzerinde durur. Bu doğru, @fig:for-temp-graph içindeki formülün grafiğidir.
+Tablonun her sütunu $C$ ve $F$ sayılarından oluşan bir sıralı ikilidir. Her sıralı ikiliyi, $C$ sağa ve $F$ yukarı doğru olacak şekilde bir nokta olarak çizin. Noktalar bir doğru üzerinde durur. Bu doğru, @fig:for-temp-graph içindeki formülün grafiğidir.
 
 ::: figure fig:for-temp-graph {fig=s11-for-temp-graph width=0.7}
 $F = 1.8C + 32$ formülünün grafiği. $F = 86$ değerinden tersten okumak için önce doğruya kadar yatay ilerleyin, sonra $C$ eksenine doğru aşağı inin. $C = 30$ değerine ulaşırsınız.
 :::
 
-Grafik, tablonun sütunları arasındaki bütün değerleri de gösterir. Verilen bir $F$ için $C$'yi bulmak istediğinizde $F$'den doğruya kadar yatay ilerler, sonra aşağı inersiniz. Bu, aynı değişkeni yalnız bırakma işleminin cetvelle yapılmasıdır.
+Grafik, tablonun sütunları arasındaki bütün değerleri de gösterir. Verilen bir $F$ için $C$'yi bulmak istediğinizde $F$'den doğruya kadar yatay ilerler, sonra aşağı inersiniz. Bu, aynı işlemin, yani öteki harfi yalnız bırakmanın cetvelle yapılmasıdır.
 
-::: example ex:for-taxi-backward (19 avroya kaç kilometre)
-Bir taksi yolculuğunun tutarı $C = 3 + 2k$ formülüne göre $19$ avro. Yolculuk kaç kilometreydi?
+::: example ex:for-taxi-backward (19 liraya kaç kilometre)
+Bir taksi yolculuğunun tutarı $C = 3 + 2k$ formülüne göre $19$ lira. Yolculuk kaç kilometreydi?
 
 Grafikten. @fig:for-taxi-graph içinde $19$'dan bir noktaya kadar yatay ilerleyin, sonra aşağı inin. Nokta $k = 8$ değerinin üzerindedir.
 

@@ -28,7 +28,7 @@ Adım 4. Leo 8, Mia 24 yaşındadır. Kontrol: $24 = 3 \cdot 8$ ve $8 + 24 = 32$
 
 ## Bir toplam ve bir fark
 
-İki sayının toplamı 50'dir ve büyük sayı küçük sayıdan 14 fazladır. Bu sayılar nelerdir? Euler, bu tür bir problemi kendi problem listesinin başına koymuştur [@euler1984, Part I, Section IV, Chapter III]. @fig:wor-sum-diff şeritleri gösteriyor.
+İki sayının toplamı 50'dir ve büyük sayı küçük sayıdan 14 fazladır. Bu sayılar kaçtır? Euler, bu tür bir problemi kendi problem listesinin başına koymuştur [@euler1984, Part I, Section IV, Chapter III]. @fig:wor-sum-diff şeritleri gösteriyor.
 
 ::: figure fig:wor-sum-diff {fig=s11-wor-sum-diff width=0.7}
 Büyük şerit, küçük şerit ve 14 fazlasıdır. 14'ü kesip çıkarırsanız geriye iki eşit şerit kalır ve bunlar $50 - 14 = 36$ eder.
@@ -44,36 +44,36 @@ Adım 3. 14 çıkarın: $2s = 36$. 2'ye bölün: $s = 18$.
 Adım 4. Sayılar 18 ve 32'dir. Kontrol: $18 + 32 = 50$ ve $32 - 18 = 14$.
 :::
 
-Şeritler, denklemdeki adımların aynısını gösterir. 14'ü kesip çıkarmak “14 çıkarın” adımı, iki eşit şeridi yarıya bölmek de “2'ye bölün” adımıdır.
+Şeritler, denklemdeki adımların aynısını gösterir. 14'ü kesip çıkarmak “14 çıkarın” adımı, iki eşit şeridin yarısını almak da “2'ye bölün” adımıdır.
 
 ## İki katı
 
-Sam'in parası Tia'nınkinin iki katı. Sam, Tia'ya 10 avro veriyor ve sonra paraları eşit oluyor. Her birinin başlangıçta ne kadar parası vardı? Burada bilinmeyen, Bölüm 7'deki gibi denklemin iki tarafında da yer alır. @fig:wor-twice, hediyeden önceki ve sonraki şeritleri gösteriyor.
+Sam'in parası Tia'nınkinin iki katı. Sam, Tia'ya 10 lira veriyor ve sonra paraları eşit oluyor. Her birinin başlangıçta ne kadar parası vardı? Burada bilinmeyen, Bölüm 7'deki gibi denklemin iki tarafında da yer alır. @fig:wor-twice, hediyeden önceki ve sonraki şeritleri gösteriyor.
 
 ::: figure fig:wor-twice {fig=s11-wor-twice width=0.85}
-(a) Önce: Sam'in iki şeridi, Tia'nın bir şeridi var. (b) Sonra: Sam ikinci şeridinden Tia'ya 10 avro verir. İki sıra artık eşittir, bu yüzden Sam'in ikinci şeridi 10 avroluk iki parçadır.
+(a) Önce: Sam'in iki şeridi, Tia'nın bir şeridi var. (b) Sonra: Sam ikinci şeridinden Tia'ya 10 lira verir. İki sıra artık eşittir, bu yüzden Sam'in ikinci şeridi 10 liralık iki parçadır.
 :::
 
 ::: example ex:wor-twice (Sam ve Tia)
-Adım 1. Tia'nın avro cinsinden parası $t$ olsun. O zaman Sam'in $2t$ avrosu vardır.
+Adım 1. Tia'nın lira cinsinden parası $t$ olsun. O zaman Sam'in $2t$ lirası vardır.
 
-Adım 2. Hediyeden sonra Sam'in $2t - 10$ avrosu, Tia'nın $t + 10$ avrosu olur. Bunlar eşittir, bu yüzden model $2t - 10 = t + 10$ olur.
+Adım 2. Hediyeden sonra Sam'in $2t - 10$ lirası, Tia'nın $t + 10$ lirası olur. Bunlar eşittir, bu yüzden model $2t - 10 = t + 10$ olur.
 
 Adım 3. İki taraftan da $t$ çıkarın: $t - 10 = 10$. 10 ekleyin: $t = 20$.
 
-Adım 4. Tia'nın 20 avrosu, Sam'in 40 avrosu vardı. Kontrol: hediyeden sonra Sam'in 30 avrosu ve Tia'nın 30 avrosu olur.
+Adım 4. Tia'nın 20 lirası, Sam'in 40 lirası vardı. Kontrol: hediyeden sonra Sam'in 30 lirası ve Tia'nın 30 lirası olur.
 :::
 
-Resim, denklem olmadan da cevabı verir. (b) panelinde Sam'in ikinci şeridi Tia'nın şeridiyle aynı uzunluktadır, yani $t$'dir. Aynı zamanda 10 avroluk iki parçadır. Böylece $t = 20$ olur.
+Resim, denklem olmadan da cevabı verir. (b) panelinde Sam'in ikinci şeridi Tia'nın şeridiyle aynı uzunluktadır, yani $t$'dir. Aynı zamanda 10 liralık iki parçadır. Böylece $t = 20$ olur.
 
 Ölçekli çizilmemiş bir şerit modeli sizi yanıltabilir. Mia'nın şeridini Leo'nunkinden kısa çizerseniz resim Mia'nın daha küçük yaşta olduğunu söyler ve yanlışlıkla $\ell = 3m$ yazabilirsiniz. Denklemi okumadan önce şeritleri doğru büyüklük sırasıyla çizin.
 
 ::: pitfall pit:wor-more-than (“Fazla” ve “katı” ifadelerini doğru yönde okuyun)
-“Ayşe'nin parası Eren'inkinden 5 avro fazladır” ifadesi $a = b + 5$ anlamına gelir, $b = a + 5$ değil. “Mia'nın yaşı Leo'nunkinin 3 katıdır” ifadesi $m = 3\ell$ anlamına gelir, $\ell = 3m$ değil. Denkleminizi küçük bir sayıyla deneyin. Leo 1 yaşında ise Mia 3 yaşındadır ve $m = 3\ell$ denklemi $3 = 3 \cdot 1$ verir. Öbür denklem $1 = 3 \cdot 3$ verir ki bu yanlıştır.
+“Ayşe'nin parası Eren'inkinden 5 lira fazladır” ifadesi $a = b + 5$ anlamına gelir, $b = a + 5$ değil. “Mia'nın yaşı Leo'nunkinin 3 katıdır” ifadesi $m = 3\ell$ anlamına gelir, $\ell = 3m$ değil. Denkleminizi küçük bir sayıyla deneyin. Leo 1 yaşında ise Mia 3 yaşındadır ve $m = 3\ell$ denklemi $3 = 3 \cdot 1$ verir. Öbür denklem $1 = 3 \cdot 3$ verir ki bu yanlıştır.
 :::
 
 ::: check chk:wor-bars
 1. Kim'in çıkartma sayısı Lou'nunkinin 4 katı. Birlikte 45 çıkartmaları var. Şeritleri çizin ve iki sayıyı bulun.
 2. İki sayının toplamı 30'dur ve biri diğerinden 6 fazladır. Bu sayıları bulun.
-3. Bir sınıfta kızların sayısı erkeklerin sayısından 7 fazladır. Kız sayısı $g$ ve erkek sayısı $b$ ise hangi denklem doğrudur: $g = b + 7$ mi, $b = g + 7$ mi?
+3. Bir sınıfta kızların sayısı erkeklerin sayısından 7 fazladır. Kız sayısı $k$ ve erkek sayısı $e$ ise hangi denklem doğrudur: $k = e + 7$ mi, $e = k + 7$ mi?
 :::

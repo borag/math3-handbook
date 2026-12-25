@@ -51,7 +51,7 @@ $x$ için, katsayısının pozitif olacağı tarafı seçin. Böylece bir eksi i
 $5x - 3 = 2x + 9$ denklemini çözün.
 
 $$
-\begin{aligned} 5x - 3 &= 2x + 9 && \text{ilk denklem} \\ 5x - 2x &= 9 + 3 && \text{taşıyın: } 2x \text{ sola, } -3 \text{ sağa; işaretleri değiştirin} \\ 3x &= 12 && \text{benzer terimleri birleştirin} \\ x &= 4 && \text{iki tarafı da 3'e bölün} \end{aligned}
+\begin{aligned} 5x - 3 &= 2x + 9 && \text{ilk denklem} \\ 5x - 2x &= 9 + 3 && 2x \text{ terimini sola, } -3 \text{ terimini sağa taşıyın, işaretleri değiştirin} \\ 3x &= 12 && \text{benzer terimleri birleştirin} \\ x &= 4 && \text{iki tarafı da 3'e bölün} \end{aligned}
 $$
 
 Kontrol: $5 \cdot 4 - 3 = 17$ ve $2 \cdot 4 + 9 = 17$.
@@ -85,10 +85,10 @@ Adım 4. 4'e bölün: $x = \frac{2}{4} = \frac{1}{2}$.
 Adım 5. Kontrol: $6 \cdot \frac{1}{2} + 5 = 8$ ve $2 \cdot \frac{1}{2} + 7 = 8$.
 :::
 
-Kural, $+$ ya da $-$ ile bağlanan parçalar olan terimleri taşır. Bir çarpanı taşımaz. Bu karşı örnek farkı gösterir.
+Kural, $+$ ya da $-$ ile bağlanan parçalar olan terimleri taşır. Bir çarpanı taşımaz. Şu örnek farkı gösterir.
 
 ::: pitfall pit:bot-coefficient (Çarpan, terim gibi taşınmaz)
-$3x = 12$ denkleminde 3, $3x$ teriminin bir çarpanıdır. Terim değildir. Bu yüzden $3x = 12$ denkleminden $x = 12 - 3$ elde edilmez. “3 ile çarpma” işlemini geri almak için [[inverse-operation|ters işlem]]i kullanın: iki tarafı da 3'e bölün. Böylece $x = 4$ elde edilir.
+$3x = 12$ denkleminde 3, $3x$ teriminin bir çarpanıdır. Terim değildir. Bu yüzden $3x = 12$ denkleminden $x = 12 - 3$ elde edilmez. “3 ile çarpma” için [[inverse-operation|ters işlem]]i kullanın: iki tarafı da 3'e bölün. Böylece $x = 4$ elde edilir.
 :::
 
 Bu bölümde en sık yapılan hata, bir terimin taşınırken işaretinin aynı kalmasıdır.

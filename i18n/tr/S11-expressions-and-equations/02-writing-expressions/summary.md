@@ -12,7 +12,7 @@ reviewed_by: "Bora Gonul"
 - “$n$'den 5 eksik” bir sayıdır. “5, $n$'den küçüktür” ise $5 < n$ biçiminde yazılan, doğru ya da yanlış olan bir cümledir.
 - Bir şerit modeli, bir problemdeki her sayıyı bir şeritle gösterir. Eşit sayılar eşit şeritlerle gösterilir ve bir toplam, yan yana dizilmiş şeritlerden oluşur.
 - Parantezler sözcüklerin sırasına uyar. “3 ekleyin, sonra iki katını alın” $2(n + 3)$, “iki katını alın, sonra 3 ekleyin” $2n + 3$ demektir.
-- $n$ bir tam sayı olmak üzere, bir çift sayı $2n$, bir tek sayı ise $2n + 1$ biçimindedir.
+- $n$ bir tam sayı olmak üzere, çift sayılar $2n$, tek sayılar $2n + 1$ biçimindedir.
 - İki tek sayının toplamı çifttir. İspatta her tek sayı için ayrı bir harf kullanılır.
 - Ardışık tam sayılar $n$, $n + 1$, $n + 2$ biçimindedir. Toplamları $3(n + 1)$ olur; bu, ortadaki sayının 3 katıdır.
 

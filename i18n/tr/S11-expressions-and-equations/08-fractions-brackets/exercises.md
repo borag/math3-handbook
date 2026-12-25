@@ -32,7 +32,7 @@ Paydalardan kurtulun ve çözün.
 :::
 
 ::: exercise exr:fra-decimals-1 {level=1}
-Ondalık sayılardan kurtulun ve çözün.
+Ondalık gösterimden kurtulun ve çözün.
 
 1. $0.3x + 1.2 = 3$
 2. $0.05x = 2.5$
@@ -51,7 +51,7 @@ Her orantıyı çözün.
 Bir denklem yazın ve çözün.
 
 1. Bir sayının $\%25$'i 18'dir. Sayıyı bulun.
-2. Bir fiyat $\%10$ artarak 33 avro oluyor. Artıştan önceki fiyatı bulun.
+2. Bir fiyat $\%10$ artarak 33 lira oluyor. Artıştan önceki fiyatı bulun.
 :::
 
 ::: exercise exr:fra-every-term {level=2}
@@ -76,11 +76,11 @@ Bu denklemlerin hangilerinde hemen içler dışlar çarpımı yapabilirsiniz? D�
 :::
 
 ::: exercise exr:fra-rhind {level=2}
-Rhind papirüsündeki 24. problem şöyle der: Bir miktar ile o miktarın dörtte birinin toplamı 15'tir. Miktar nedir? İki yolla çözün: paydalardan kurtularak ve 4 tahminiyle yanlış konum yöntemini kullanarak (notlara bakın).
+Rhind papirüsündeki 24. problem şöyle der: Bir miktar ile o miktarın dörtte birinin toplamı 15'tir. Bu miktar kaçtır? İki yolla çözün: paydalardan kurtularak ve 4 tahminiyle yanlış yolu ile çözüm yöntemini kullanarak (notlara bakın).
 :::
 
 ::: exercise exr:fra-bill {level=2}
-Üç arkadaş bir hesabı paylaşıyor. Ayşe dörtte birini, Eren üçte birini ödüyor. Chris de 25 avro olan geri kalanı ödüyor. Bir denklem yazın ve hesabın tutarını bulun. Her arkadaş ne kadar ödüyor?
+Üç arkadaş bir hesabı paylaşıyor. Ayşe dörtte birini, Eren üçte birini ödüyor. Chris de 25 lira olan geri kalanı ödüyor. Bir denklem yazın ve hesabın tutarını bulun. Her arkadaş ne kadar ödüyor?
 :::
 
 ::: exercise exr:fra-class {level=2}
@@ -88,7 +88,7 @@ Bir sınıfta öğrencilerin $\frac{3}{8}$'ü okula yürüyerek gidiyor, $\frac{
 :::
 
 ::: exercise exr:fra-sale {level=2}
-$\%30$ indirimden sonra bir ceketin fiyatı 63 avrodur. İndirimden önceki fiyatı bulun. Sonra $63 + \%30$ yazmanın, yani 63'e 63'ün $\%30$'unu eklemenin neden cevap olmadığını açıklayın.
+$\%30$ indirimden sonra bir ceketin fiyatı 63 liradır. İndirimden önceki fiyatı bulun. Sonra $63 + \%30$ yazmanın, yani 63'e 63'ün $\%30$'unu eklemenin neden cevap olmadığını açıklayın.
 :::
 
 ::: exercise exr:fra-map {level=2}
@@ -104,16 +104,16 @@ $\frac{5}{x - 1} = \frac{3}{x + 1}$ denklemini çözün. $x$ hangi değerleri al
 :::
 
 ::: exercise exr:fra-why-not-zero {level=3}
-1. Öyle $a$, $b$, $c$ ve $d$ sayıları bulun ki $ad = bc$ olsun ama $\frac{a}{b} = \frac{c}{d}$ anlamsız olsun. @prop:fra-cross içindeki koşullardan hangisi sağlanmaz?
+1. Öyle $a$, $b$, $c$ ve $d$ sayıları bulun ki $ad = bc$ olsun ama $\frac{a}{b} = \frac{c}{d}$ tanımsız olsun. @prop:fra-cross içindeki koşullardan hangisi sağlanmaz?
 2. $b \ne 0$, $d \ne 0$ ve $\frac{a}{b} = \frac{c}{d}$ olduğunu varsayın. $\frac{a + b}{b} = \frac{c + d}{d}$ olduğunu gösterin.
 :::
 
 ::: exercise exr:fra-up-down {level=3}
-Bir dükkân bir fiyatı $\%20$ artırıyor. Daha sonra yeni fiyatı $\%20$ düşürüyor. Son fiyat 96 avro. İlk fiyatı bulun. Son fiyat ilk fiyatla aynı mı? Açıklayın.
+Bir dükkân bir fiyatı $\%20$ artırıyor. Daha sonra yeni fiyatı $\%20$ düşürüyor. Son fiyat 96 lira. İlk fiyatı bulun. Son fiyat ilk fiyatla aynı mı? Açıklayın.
 :::
 
 ::: exercise exr:fra-puzzle {level=3}
-Paylaşılacak bilmece. Bir sayı tutun. Yarısı, üçte biri ve dörtte birinin toplamı, sayıdan 13 fazladır. Sayı nedir? Çözün, sonra bir arkadaşınızdan harf kullanmadan çözmesini isteyin.
+Paylaşılacak bulmaca. Bir sayı tutun. Yarısı, üçte biri ve dörtte birinin toplamı, sayıdan 13 fazladır. Bu sayı kaçtır? Çözün, sonra bir arkadaşınızdan harf kullanmadan çözmesini isteyin.
 :::
 
 ## Konuşalım

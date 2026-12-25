@@ -58,7 +58,7 @@ Mia'nın Leo'dan 7 kart eksiği var ve ikisinin toplam 41 kartı var. @fig:wri-b
 :::
 
 ::: exercise exr:wri-third {level=2}
-İşte Rhind papirüsü tarzında bir problem. Bir miktar ile onun üçte birinin toplamı 24'tür. Bir şerit modeli çizin ve miktarı bulun. Sonra yanlış konum yöntemiyle çözün: önce 3'ü deneyin ve cevabınızı değiştirin.
+İşte Rhind papirüsü tarzında bir problem. Bir miktar ile onun üçte birinin toplamı 24'tür. Bir şerit modeli çizin ve miktarı bulun. Sonra yanlış yolu ile çözüm yöntemini kullanın: önce 3'ü deneyin ve cevabınızı değiştirin.
 :::
 
 ::: exercise exr:wri-two-readings {level=2}
@@ -82,7 +82,7 @@ Leo iki çift sayının toplamının çift olduğunu ispatlamak istiyor. $2n + 2
 :::
 
 ::: exercise exr:wri-puzzle {level=2}
-Paylaşılacak bilmece. Bir arkadaşınızdan üç ardışık tam sayı seçmesini ve size yalnızca toplamlarını söylemesini isteyin. Siz hemen üç sayıyı söylersiniz. Bunu nasıl yaparsınız? Oyunu harflerle yazın ve neden her zaman işe yaradığını açıklayın.
+Paylaşılacak bulmaca. Bir arkadaşınızdan üç ardışık tam sayı seçmesini ve size yalnızca toplamlarını söylemesini isteyin. Siz hemen üç sayıyı söylersiniz. Bunu nasıl yaparsınız? Oyunu harflerle yazın ve neden her zaman işe yaradığını açıklayın.
 :::
 
 ::: exercise exr:wri-three-odd {level=3}

@@ -6,13 +6,13 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: "Bora Gonul"
 ---
 
-Ayşe'nin kumbarasında 4 avro var ve her hafta 3 avro biriktiriyor. Eren'in 10 avrosu var ve her hafta 1 avro biriktiriyor. $x$ hafta sonra Ayşe'nin $3x + 4$ avrosu, Eren'in $x + 10$ avrosu olur. Ne zaman aynı miktarda paraları olur? Bu, yine $3x + 4 = x + 10$ sorusudur, Mia'nın bilyelerinin denklemi. @fig:bot-table bu soruyu bir [[table-of-values|değer tablosu]] ile cevaplar.
+Ayşe'nin kumbarasında 4 lira var ve her hafta 3 lira biriktiriyor. Eren'in 10 lirası var ve her hafta 1 lira biriktiriyor. $x$ hafta sonra Ayşe'nin $3x + 4$ lirası, Eren'in $x + 10$ lirası olur. Ne zaman aynı miktarda paraları olur? Bu, yine $3x + 4 = x + 10$ sorusudur, Mia'nın bilyelerinin denklemi. @fig:bot-table bu soruyu bir [[table-of-values|değer tablosu]] ile cevaplar.
 
 ::: figure fig:bot-table {fig=s11-bot-table width=0.85}
-Ayşe ve Eren'in hafta hafta birikimleri. 3. haftada ikisinin de 13 avrosu var. Son satır, Ayşe'nin parasının Eren'inkinden farkını gösterir: fark her hafta 2 artar, bu yüzden yalnızca 3. haftada 0 olur.
+Ayşe ve Eren'in hafta hafta birikimleri. 3 hafta sonra ikisinin de 13 lirası var. Son satır, Ayşe'nin parasının Eren'inkinden farkını gösterir: fark her hafta 2 artar, bu yüzden yalnızca 3 hafta sonra 0 olur.
 :::
 
-Tabloyu soldan sağa okuyun. Başlangıçta Eren'in 6 avro fazlası var. Ayşe her hafta Eren'den 2 avro daha fazla biriktirdiği için fark 2 azalır. 3 hafta sonra fark 0 olur ve ikisinin de 13 avrosu olur. Ondan sonra Ayşe'nin daha fazla parası olur. Böylece $x = 3$ çözümdür ve son satır başka bir çözüm olmadığını gösterir.
+Tabloyu soldan sağa okuyun. Başlangıçta Eren'in 6 lira fazlası var. Ayşe her hafta Eren'den 2 lira daha fazla biriktirdiği için fark 2 azalır. 3 hafta sonra fark 0 olur ve ikisinin de 13 lirası olur. Ondan sonra Ayşe'nin daha fazla parası olur. Böylece $x = 3$ çözümdür ve son satır başka bir çözüm olmadığını gösterir.
 
 ## Tablo yöntemi
 
@@ -33,7 +33,7 @@ Adım 3. Satırlar arasındaki farka bakın. Fark, bir sütundan sonrakine geçe
 $3x + 4 = x + 10$ denkleminin her iki tarafını da birer doğru olarak çizebiliriz. Ayşe için $(x, 3x + 4)$ noktalarını, Eren için $(x, x + 10)$ noktalarını alın. Her nokta kümesi, @fig:bot-graph içindeki gibi bir doğru üzerinde durur. İki doğru tek bir noktada kesişir.
 
 ::: figure fig:bot-graph {fig=s11-bot-graph width=0.7}
-$y = 3x + 4$ ve $y = x + 10$ doğruları $(3, 13)$ noktasında kesişir. $x = 3$ çözümünü okumak için kesişme noktasından $x$ eksenine bir doğru indirin.
+$y = 3x + 4$ ve $y = x + 10$ doğruları $(3, 13)$ noktasında kesişir. $x = 3$ çözümünü okumak için kesişme noktasından $x$ eksenine bir dikme indirin.
 :::
 
 Kesişme noktasında iki doğrunun da yüksekliği aynıdır. Bu yüzden kesişme noktasının birinci koordinatı denklemin bir çözümü, ikinci koordinatı da iki tarafın ortak değeridir.
@@ -56,7 +56,7 @@ Grafik de aynı şeyi gösterir: doğrular, ızgara çizgilerinin arasında kesi
 
 ## Hiç kesişmeyen doğrular
 
-İşte olumsuz bir örnek: hiçbir tablonun ve hiçbir grafiğin çözemeyeceği bir denklem. $x + 2 = x + 5$ denklemini alın. Sağ taraf her zaman sol taraftan 3 fazladır. @fig:bot-parallel, $y = x + 5$ ve $y = x + 2$ doğrularını gösterir.
+Şimdi çözümü olmayan bir denkleme bakalım. $x + 2 = x + 5$ denklemini alın. Sağ taraf her zaman sol taraftan 3 fazladır. @fig:bot-parallel, $y = x + 5$ ve $y = x + 2$ doğrularını gösterir.
 
 ::: figure fig:bot-parallel {fig=s11-bot-parallel width=0.7}
 $y = x + 5$ ve $y = x + 2$ doğrularının eğimleri aynıdır. Aralarındaki fark her $x$ için 3'tür, bu yüzden hiçbir zaman kesişmezler.

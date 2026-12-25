@@ -65,7 +65,7 @@ Bazı öğrenciler $3n$'yi herhangi bir uzunlukta tek bir uzun şerit olarak çi
 :::
 
 ::: check chk:wri-bars
-1. Sara'nın $s$ avrosu var. Tim'in parası Sara'nınkinin iki katı, Uma'nın parası ise Sara'nınkinden 4 avro eksik. Şeritleri çizin ve üç arkadaşın toplam parasını yazın.
+1. Sara'nın $s$ lirası var. Tim'in parası Sara'nınkinin iki katı, Uma'nın parası ise Sara'nınkinden 4 lira eksik. Şeritleri çizin ve üç arkadaşın toplam parasını yazın.
 2. @fig:wri-bar-compare içinde Leo'nun 20 kartı var. Mia'nın kaç kartı var?
 3. Şerit modeli kullanın: bir sayı ile onun üçte biri 20 ediyor. Sayıyı bulun.
 :::

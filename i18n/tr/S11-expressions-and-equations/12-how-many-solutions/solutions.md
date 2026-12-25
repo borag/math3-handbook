@@ -80,7 +80,7 @@ Sol taraf sağ tarafa denktir, bu yüzden denklem bir özdeşliktir.
 :::
 
 ::: solution exr:how-lost-zero
-$x = 0$ durumu: $0 = 0$, yani $0$ bir çözümdür. $x \ne 0$ durumu: $x$'e bölün ve $x = -4$ elde edin. Çözüm kümesi $\{-4, 0\}$ olur. Bölme işlemi $0$ çözümünü kaybetti. $5x^2 = 2x$ için: $x = 0$ durumu $0 = 0$ verir, yani $0$ bir çözümdür. $x \ne 0$ durumu $5x = 2$ verir, yani $x = \frac{2}{5}$. Çözüm kümesi $\{0, \frac{2}{5}\}$ olur.
+$x = 0$ durumu: $0 = 0$, yani $0$ bir çözümdür. $x \ne 0$ durumu: $x$'e bölün ve $x = -4$ elde edin. Çözüm kümesi $\{-4, 0\}$ olur. $x$'e böldüğümüz için $0$ çözümünü kaybettik. $5x^2 = 2x$ için: $x = 0$ durumu $0 = 0$ verir, yani $0$ bir çözümdür. $x \ne 0$ durumu $5x = 2$ verir, yani $x = \frac{2}{5}$. Çözüm kümesi $\{0, \frac{2}{5}\}$ olur.
 :::
 
 ::: solution exr:how-square-adds
@@ -126,5 +126,5 @@ Kareler $2x = x + 3$ veya $2x = -(x + 3)$ olduğunda eşittir. Birincisi $x = 3$
 :::
 
 ::: solution exr:how-divide-expression
-$x = 1$ durumu: iki taraf da $0$ olur, yani $1$ bir çözümdür. $x \ne 1$ durumu: her iki tarafı $x - 1$'e bölün; bu ifade $0$ değildir. $x + 2 = 3$, yani $x = 1$ elde edersiniz. Ama bu durumda $x \ne 1$ olduğu için buradan çözüm gelmez. Çözüm kümesi $\{1\}$ olur. Öğrencinin cevabı burada doğrudur ama yöntem güvenli değildir. $(x - 1)(x + 2) = 4(x - 1)$ için aynı bölme yalnızca $x = 2$ verir ve $1$ çözümünü kaybeder.
+$x = 1$ durumu: iki taraf da $0$ olur, yani $1$ bir çözümdür. $x \ne 1$ durumu: her iki tarafı $x - 1$'e bölün; bu ifade $0$ değildir. $x + 2 = 3$, yani $x = 1$ elde edersiniz. Ama bu durumda $x \ne 1$ olduğu için buradan çözüm gelmez. Çözüm kümesi $\{1\}$ olur. Öğrencinin cevabı burada doğrudur ama yöntem güvenli değildir. $(x - 1)(x + 2) = 4(x - 1)$ için aynı şekilde bölersek yalnızca $x = 2$ elde ederiz ve $1$ çözümünü kaybederiz.
 :::

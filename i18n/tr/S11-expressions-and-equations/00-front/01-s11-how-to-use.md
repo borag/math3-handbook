@@ -16,7 +16,7 @@ Bu kitapta bir harf bir sayının yerine geçer. Harflerle bütün sayılar içi
 
 ## Bu kitap kimler için
 
-Kitap, okulun altıncı, yedinci ve sekizinci yıllarındaki öğrenciler ve matematiğe yeniden başlamak isteyen yetişkinler için yazıldı. Birçok yetişkin matematiği harflerin girdiği noktada bıraktı. Siz de öyleyseniz yeniden başlamak için burası iyi bir yer. Önce sonraki sayfalardaki @sec:s11-are-you-ready testini yapın. Test yaklaşık 20 dakika sürer. Bölüm 1 ile başlayıp başlayamayacağınızı ya da önce önceki bir kitabın hangi bölümünü okumanız gerektiğini söyler.
+Kitap, altıncı, yedinci ve sekizinci sınıf öğrencileri ve matematiğe yeniden başlamak isteyen yetişkinler için yazıldı. Birçok yetişkin matematiği harflerin girdiği noktada bıraktı. Siz de öyleyseniz yeniden başlamak için burası iyi bir yer. Önce sonraki sayfalardaki @sec:s11-are-you-ready testini yapın. Test yaklaşık 20 dakika sürer. Bölüm 1 ile başlayıp başlayamayacağınızı ya da önce önceki bir kitabın hangi bölümünü okumanız gerektiğini söyler.
 
 Negatif sayılarla ve kesirlerle dört işlemi, işlem önceliğini, oranı ve yüzdeyi bilmeniz gerekir. Bunlar S10 Tam Sayılar ve Rasyonel Sayılar kitabından ve S9 Oran ve Birimli Oran kitabından gelir. Test bunların her birini kontrol eder.
 
@@ -24,7 +24,7 @@ Negatif sayılarla ve kesirlerle dört işlemi, işlem önceliğini, oranı ve y
 
 Her bölüm aynı kısımlardan oluşur, böylece nerede olduğunuzu her zaman bilirsiniz.
 
-1. Günlük hayattan bir soru ya da bir bilmece. Bölüm buna cevap verir.
+1. Günlük hayattan bir soru ya da bir bulmaca. Bölüm buna cevap verir.
 2. Aileler ve öğretmenler için bir not. Siz de okuyabilirsiniz. Bölümün neyi öğrettiğini söyler ve sık yapılan hataları belirtir.
 3. Hedefler: bölümden sonra neler yapabileceğiniz.
 4. Başlamadan önce: önceki bölümlerden ve kitaplardan neye ihtiyacınız olduğu.
@@ -34,22 +34,22 @@ Her bölüm aynı kısımlardan oluşur, böylece nerede olduğunuzu her zaman b
 8. Her kısmın sonunda “Kendinizi sınayın”: iki ile dört arasında kısa soru. Devam etmeden önce bunları yapın. Cevaplar bölümün sonundadır.
 9. Notlar: biraz tarih, fikirlerin nereye vardığı ve okunacak başka kitaplar.
 10. Bölümün özeti ve yeni sembollerin listesi.
-11. Üç basamaklı bir merdiven üzerinde alıştırmalar. Bir yıldız (★) bir kısmın doğrudan uygulamasıdır. İki yıldız (★★) bir yöntem seçmeyi gerektirir. Üç yıldız (★★★) bir fikir gerektirir. Her alıştırmanın bölümün sonunda bir cevabı ya da tam çözümü vardır.
+11. Kolaydan zora doğru üç düzeyde alıştırmalar. Bir yıldız (★) bir kısmın doğrudan uygulamasıdır. İki yıldız (★★) bir yöntem seçmeyi gerektirir. Üç yıldız (★★★) bir fikir gerektirir. Her alıştırmanın bölümün sonunda bir cevabı ya da tam çözümü vardır.
 12. “Konuşalım”: bir arkadaşınızla ya da bir grupla tartışacağınız sorular ve başkasına açıklayacağınız bir fikir.
 
 ## Kalemle okuyun
 
-Yanınızda kalem ve kâğıtla okuyun. Çözümlü bir örnek bir adım verdiğinde, adımı okumadan önce kendiniz yapın. Metin bir terazi ya da şerit modeli çizdiğinde siz de çizin. Sonra her çözümü kontrol edin: sayıyı ilk denklemde yerine koyun ve iki tarafın uyup uymadığına bakın. Bu kontrol birkaç saniye sürer ve hataların çoğunu bulur.
+Yanınızda kalem ve kâğıtla okuyun. Çözümlü bir örnek bir adım verdiğinde, adımı okumadan önce kendiniz yapın. Metin bir terazi ya da şerit modeli çizdiğinde siz de çizin. Sonra her çözümü kontrol edin: sayıyı ilk denklemde yerine koyun ve iki tarafın eşit olup olmadığına bakın. Bu kontrol birkaç saniye sürer ve hataların çoğunu bulur.
 
 Hesap makinesi kontroller için ve sözel problemlerdeki büyük sayılar için yararlıdır. Her çözümün adımlarını elle yapın. Bu kitabın becerisi bir sonraki adımı seçmektir ve bunu ancak her adımı kendiniz seçtiğinizde öğrenirsiniz.
 
 ## Denklemler için resimler
 
-Üç resim birçok bölümde geri gelir. Terazi bir denklemi gösterir: iki kefe iki taraftır, kolun dengede durması da iki tarafın eşit olduğu anlamına gelir. Şerit modeli, bir sözel problemin parçalarını uzunluklar olarak gösterir. Sayı doğrusu bir eşitsizliğin çözümlerini gösterir. Yeni bir problem türüne başlarken resmi kullanın. Adımlardan emin olduğunuzda resmi çizmeyebilirsiniz.
+Üç resim birçok bölümde yeniden karşınıza çıkar. Terazi bir denklemi gösterir: iki kefe iki taraftır, kolun dengede durması da iki tarafın eşit olduğu anlamına gelir. Şerit modeli, bir sözel problemin parçalarını uzunluklar olarak gösterir. Sayı doğrusu bir eşitsizliğin çözümlerini gösterir. Yeni bir problem türüne başlarken resmi kullanın. Adımlardan emin olduğunuzda resmi çizmeyebilirsiniz.
 
 ## Başkalarıyla öğrenin
 
-Kitabı tek başınıza okuyabilirsiniz ama onun hakkında konuştuğunuzda daha çok öğrenirsiniz. Çözümlü bir örneği bir arkadaşınıza anlatın. Bir arkadaşınızdan bir alıştırmaya verdiğiniz çözümü kontrol etmesini isteyin. “Bir sayı tutun” türünde bir bilmece yazın ve birine verin. Her bölümün sonundaki “Konuşalım” bunun için size fikir verir.
+Kitabı tek başınıza okuyabilirsiniz ama onun hakkında konuştuğunuzda daha çok öğrenirsiniz. Çözümlü bir örneği bir arkadaşınıza anlatın. Bir arkadaşınızdan bir alıştırmaya verdiğiniz çözümü kontrol etmesini isteyin. “Bir sayı tutun” türünde bir bulmaca yazın ve birine verin. Her bölümün sonundaki “Konuşalım” bunun için size fikir verir.
 
 ## Bölümlerin sırası
 

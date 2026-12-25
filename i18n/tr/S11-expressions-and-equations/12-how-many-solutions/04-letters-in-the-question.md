@@ -23,9 +23,9 @@ $ax = 6$ denkleminde $a$ harfi parametre, $x$ harfi bilinmeyendir. Parametreli b
 ::: example ex:how-ax-six (ax = 6 denklemi)
 Adım 1: özel değerleri bulun. $x$'in katsayısı $a$'dır. Yalnızca $a = 0$ için $0$ olur.
 
-Adım 2: $a \ne 0$ durumu. Teoremin (a) bendine göre tek çözüm $x = \frac{6}{a}$ olur.
+Adım 2: $a \ne 0$ durumu. Teoremin (a) maddesine göre tek çözüm $x = \frac{6}{a}$ olur.
 
-Adım 3: $a = 0$ durumu. Denklem $0x = 6$ olur. (b) bendine göre çözüm yoktur.
+Adım 3: $a = 0$ durumu. Denklem $0x = 6$ olur. (b) maddesine göre çözüm yoktur.
 :::
 
 @fig:how-param-table, parametrenin bazı değerleri için çözümleri listeler. Ayrıca parametresi $k$ olan ikinci bir denklemi, $(k - 2)x = k - 2$ denklemini de listeler.
@@ -50,7 +50,7 @@ Böylece bu denklemin cevabında iki durum vardır: her $k \ne 2$ için tek çö
 $mx + 4 = 2x + m$ denklemini, $m$ parametresinin her değeri için $x$ bilinmeyenine göre çözün.
 
 $$
-\begin{aligned} mx + 4 &= 2x + m && \text{denklem} \\ mx - 2x + 4 &= m && \text{Adım 1: her iki taraftan } 2x \text{ çıkarın} \\ (m - 2)x &= m - 4 && \text{Adım 2: her iki taraftan } 4 \text{ çıkarın, ortak çarpan: } x \end{aligned}
+\begin{aligned} mx + 4 &= 2x + m && \text{denklem} \\ mx - 2x + 4 &= m && \text{Adım 1: her iki taraftan } 2x \text{ çıkarın} \\ (m - 2)x &= m - 4 && \text{Adım 2: her iki taraftan } 4 \text{ çıkarın, } x \text{ parantezine alın} \end{aligned}
 $$
 
 Adım 3: $m \ne 2$ durumu. Tek çözüm $x = \frac{m - 4}{m - 2}$ olur. Örneğin $m = 6$ için $x = \frac{2}{4} = \frac{1}{2}$ olur. Kontrol: $6 \cdot \frac{1}{2} + 4 = 7$ ve $2 \cdot \frac{1}{2} + 6 = 7$.
@@ -58,9 +58,9 @@ Adım 3: $m \ne 2$ durumu. Tek çözüm $x = \frac{m - 4}{m - 2}$ olur. Örneği
 Adım 4: $m = 2$ durumu. Denklem $0x = -2$ olur, bu yüzden çözüm yoktur.
 :::
 
-Planın dört adımı vardır. Denklemi $ax = b$ biçimine getirin. Burada $a$ ve $b$, parametre cinsinden ifadelerdir. $a$'yı $0$ yapan parametre değerlerini bulun. Diğer değerler için $a$'ya bölün. Her özel değer için $b$'ye bakın ve teoremin (b) ya da (c) bendini kullanın.
+Planın dört adımı vardır. Denklemi $ax = b$ biçimine getirin. Burada $a$ ve $b$, parametre cinsinden ifadelerdir. $a$'yı $0$ yapan parametre değerlerini bulun. Diğer değerler için $a$'ya bölün. Her özel değer için $b$'ye bakın ve teoremin (b) ya da (c) maddesini kullanın.
 
-::: example ex:how-not-parameter (Örnek olmayan durum: bilinmeyenle aynı harf)
+::: example ex:how-not-parameter (a harfi bu kez parametre değil, bilinmeyen)
 $ax = 6$ hakkında yeni bir soru sorun: $x = 2$, hangi $a$ için bir çözümdür? Şimdi $x$, $2$'de sabittir ve $2a = 6$ denklemini $a$ için çözersiniz. Cevap $a = 3$'tür. Bu soruda $a$ bilinmeyendir, parametre değildir. Bir harfin parametre mi bilinmeyen mi olduğunu adı değil, soru belirler.
 :::
 

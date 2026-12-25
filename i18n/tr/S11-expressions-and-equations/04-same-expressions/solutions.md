@@ -100,7 +100,7 @@ $(a - b)^2 = (a - b)(a - b) = a(a - b) - b(a - b) = a^2 - ab - ab + b^2 = a^2 - 
 :::
 
 ::: solution exr:sam-three-values
-$x = 0, 1, 2$ için $x(x - 1)(x - 2)$ çarpımının bir çarpanı sıfırdır, bu yüzden iki ifade de $2x + 1$ olur. $x = 3$ için değerler $7$ ve $7 + 6 = 13$ olur. İkinci ifade birinci dereceden değildir, çünkü çarpım $x \cdot x \cdot x$ içerir. Bu yüzden @prop:sam-two-values burada uygulanamaz. Son kısım için bir cevap: $2x + 1 + x(x - 1)(x - 2)(x - 3)(x - 4)$.
+$x = 0, 1, 2$ için $x(x - 1)(x - 2)$ çarpımının bir çarpanı sıfırdır, bu yüzden iki ifade de $2x + 1$ olur. $x = 3$ için değerler $7$ ve $7 + 6 = 13$ olur. İkinci ifade birinci dereceden değildir, çünkü çarpım $x \cdot x \cdot x$ içerir. Bu yüzden @prop:sam-two-values burada uygulanamaz. Son madde için bir cevap: $2x + 1 + x(x - 1)(x - 2)(x - 3)(x - 4)$.
 :::
 
 ::: solution exr:sam-rectangle

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu test, bu kitabın önceki kitaplardan kullandığı becerileri kontrol eder. Testte 15 soru var. Soruları kurşun kalemle, hesap makinesi kullanmadan yapın. Çoğu kişinin yaklaşık 20 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:s11-answers içinde yer alır ve her cevap, o beceriyi öğreten önceki kitabın bölümünü belirtir.
 
-13 ya da daha fazla soruyu doğru yaparsanız Bölüm 1 ile başlayın. Bir soruyu kaçırırsanız cevabında belirtilen bölümü okuyun, sonra soruyu yeniden yapın. Negatif sayılar ve kesirler bu kitaptaki hemen her denklemde vardır, bu yüzden önce 1 ile 8 arasındaki sorulardan emin olun.
+13 ya da daha fazla soruyu doğru yaparsanız Bölüm 1 ile başlayın. Bir soruyu doğru yapamazsanız cevabında belirtilen bölümü okuyun, sonra soruyu yeniden yapın. Negatif sayılar ve kesirler bu kitaptaki hemen her denklemde vardır, bu yüzden önce 1 ile 8 arasındaki sorulardan emin olun.
 
 ## Negatif sayılar
 
@@ -30,7 +30,7 @@ Bu test, bu kitabın önceki kitaplardan kullandığı becerileri kontrol eder. 
 ## Oran ve yüzde
 
 9. Bir içecek için her 3 bardak suya 2 bardak meyve suyu konuyor. 12 bardak suya kaç bardak meyve suyu gider?
-10. 70'in %30'unu bulun. 80 olan bir fiyat %15 artıyor. Yeni fiyat kaçtır?
+10. 70'in %30'unu bulun. 80 lira olan bir fiyat %15 artıyor. Yeni fiyat kaçtır?
 11. Bir tren sabit hızla 3 saatte 240 km gidiyor. Hızı kaçtır? Bu hızla 200 km gitmesi ne kadar sürer?
 12. $y$ sayısı $x$ ile doğru orantılıdır ve $x = 4$ olduğunda $y = 10$'dur. $y = kx$ eşitliğindeki $k$ sabitini bulun. Sonra $x = 7$ olduğunda $y$'yi bulun.
 

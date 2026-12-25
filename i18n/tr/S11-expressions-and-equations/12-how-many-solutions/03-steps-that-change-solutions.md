@@ -16,7 +16,7 @@ Bu adım, tek çözümden bütün sayılara geçti. Çözüm ekledi. Bir adım �
 
 ## 0 ile çarpmak
 
-$0 \cdot (x + 1) = 0 \cdot 4$ denklemi $0 = 0$ der. Her sayı bu denklemi sağlar. İleri yöndeki adım doğrudur: $x + 1 = 4$ ise $0 \cdot (x + 1) = 0 \cdot 4$ olur. Ama geri yöndeki adım mümkün değildir, çünkü hiçbir sayı $0$ ile çarpmayı geri alamaz. Bu yüzden yeni denklemin ilk denklemden daha fazla çözümü vardır.
+$0 \cdot (x + 1) = 0 \cdot 4$ denklemi $0 = 0$ der. Her sayı bu denklemi sağlar. İleri yöndeki adım doğrudur: $x + 1 = 4$ ise $0 \cdot (x + 1) = 0 \cdot 4$ olur. Ama geri yöndeki adım mümkün değildir, çünkü $0$ ile çarpmanın ters işlemi yoktur. Bu yüzden yeni denklemin ilk denklemden daha fazla çözümü vardır.
 
 ::: pitfall pit:how-times-zero (İki tarafı da asla 0 ile çarpmayın)
 İki tarafı da $0$ ile çarpmak her denklemi $0 = 0$ biçimine dönüştürür. Yeni denklem bir özdeşliktir, bu yüzden çözüm kümesi size ilk denklem hakkında hiçbir şey söylemez. Bazı sayılar için değeri $0$ olan bir ifadeyle çarptığınızda da aynı şey olur. Bunu @exr:how-times-zero ile çalışın.
@@ -44,7 +44,7 @@ $x = 0$ olduğunda $x$'e bölmek, $0$'a bölmektir. Bölüm 5'teki teorem yalnı
 İki tarafı da bilinmeyen içeren bir ifadeye böldüğünüzde, ifadeyi $0$ yapan sayılardan çözüm olanların hepsini kaybedersiniz. Bölmeden önce şunu sorun: ifade hangi sayılar için $0$ olur? Bu sayıları ilk denklemde deneyin. Bunu @exr:how-lost-zero ile çalışın.
 :::
 
-::: example ex:how-safe-divide (Örnek olmayan durum: güvenli bir bölme)
+::: example ex:how-safe-divide (Çözüm kaybettirmeyen bir bölme)
 $(x^2 + 1) \cdot x = (x^2 + 1) \cdot 5$ denklemini çözün. $x^2 + 1$ ifadesi hiçbir zaman $0$ olmaz, çünkü $x^2$, $0$'a eşit ya da daha büyüktür. Bu yüzden $x^2 + 1$, $1$'e eşit ya da daha büyüktür. Demek ki her $x$ sayısı için iki tarafı da $x^2 + 1$ ifadesine bölebilirsiniz. $x = 5$ elde edersiniz ve hiçbir çözüm kaybolmaz. Çözüm kümesi $\{5\}$ olur.
 :::
 

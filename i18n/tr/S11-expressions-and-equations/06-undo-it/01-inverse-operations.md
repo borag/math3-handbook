@@ -13,12 +13,12 @@ reviewed_by: "Bora Gonul"
 :::
 
 ::: definition def:und-inverse (Ters işlem) {lean="none: a word for a pair of operations; the facts are in the proposition below"}
-Bir işlemi geri alan işleme o işlemin **ters işlem**i denir. Bir sayı eklemek ve aynı sayıyı çıkarmak **ters işlemler**dir. $0$'dan farklı bir sayıyla çarpmak ve aynı sayıya bölmek ters işlemlerdir.
+Bir işlemin sonucundan başlangıçtaki sayıya geri götüren işleme o işlemin **ters işlem**i denir. Bir sayı eklemek ve aynı sayıyı çıkarmak **ters işlemler**dir. $0$'dan farklı bir sayıyla çarpmak ve aynı sayıya bölmek ters işlemlerdir.
 :::
 
-Ters işlem iki yönde de çalışır. 7 çıkarmak 7 eklemeyi geri alır, 7 eklemek de 7 çıkarmayı geri alır. Aynı şekilde 3'e bölmek 3 ile çarpmayı geri alır, 3 ile çarpmak da 3'e bölmeyi geri alır.
+Ters işlem iki yönde de çalışır. 7 çıkarmak 7 eklemenin, 7 eklemek de 7 çıkarmanın ters işlemidir. Aynı şekilde 3'e bölmek 3 ile çarpmanın, 3 ile çarpmak da 3'e bölmenin ters işlemidir.
 
-::: proposition prop:und-undo (Ters işlemler birbirini geri alır)
+::: proposition prop:und-undo (Bir işlem ve ardından tersi, sayıyı değiştirmez)
 $x$ ve $a$ birer sayı olsun. O zaman
 
 $$
@@ -41,9 +41,9 @@ $a$ çıkarmak, $-a$ eklemek demektir. Bu yüzden $(x + a) - a = x + (a + (-a)) 
 
 ## Tek adımlı denklemler
 
-$x + 7 = 12$ gibi bir [[equation|denklem]], [[unknown|bilinmeyene]] bir adım uygulandığını söyler: 7 eklemek. $x$'i bulmak için bu adımı geri alırız. Ters işlem olan 7 çıkarmayı eşitliğin iki tarafına da uygularız. Bölüm 5, bu hamlenin [[solution-set|çözüm kümesini]] değiştirmediğini ispatladı (@thm:bal-moves). Böylece yeni denklem, ilk denklemle [[equivalent-equations|denk]]tir ve aynı çözüme sahiptir.
+$x + 7 = 12$ gibi bir [[equation|denklem]], [[unknown|bilinmeyene]] bir adım uygulandığını söyler: 7 eklemek. $x$'i bulmak için bu adımın ters işlemini yaparız: eşitliğin iki tarafından da 7 çıkarırız. Bölüm 5, bu hamlenin [[solution-set|çözüm kümesini]] değiştirmediğini ispatladı (@thm:bal-moves). Böylece yeni denklem, ilk denklemle [[equivalent-equations|denk]]tir ve aynı çözüme sahiptir.
 
-::: example ex:und-add (Bir toplamayı geri alın)
+::: example ex:und-add (Toplamanın ters işlemini kullanın)
 $x + 7 = 12$ denklemini çözün.
 
 $$
@@ -59,7 +59,7 @@ Sayı doğrusunda $x + 7 = 12$ denklemi, $x$'ten sağa doğru atılan 7 birimlik
 $x$'ten sağa atılan 7 birimlik sıçrama 12'ye ulaşır. 12'den sola atılan kesik çizgili 7 birimlik sıçrama $x = 5$ noktasına ulaşır.
 :::
 
-::: example ex:und-subtract (Bir çıkarmayı geri alın)
+::: example ex:und-subtract (Çıkarmanın ters işlemini kullanın)
 $x - 4 = 9$ denklemini çözün.
 
 $$
@@ -75,7 +75,7 @@ $4x = 28$ denklemi, $x$'in 4 ile çarpıldığını söyler. Ters işlem 4'e bö
 (a) Her biri $x$ olan dört eşit parça, 28'lik bir şerit oluşturur. (b) 28'lik şeridi 4 eşit parçaya ayırın: bir parça 7'dir.
 :::
 
-::: example ex:und-multiply (Bir çarpmayı geri alın)
+::: example ex:und-multiply (Çarpmanın ters işlemini kullanın)
 $4x = 28$ denklemini çözün.
 
 $$
@@ -85,7 +85,7 @@ $$
 Kontrol: $4 \cdot 7 = 28$.
 :::
 
-::: example ex:und-divide (Bir bölmeyi geri alın)
+::: example ex:und-divide (Bölmenin ters işlemini kullanın)
 $\frac{x}{5} = 3$ denklemini çözün.
 
 $$
@@ -103,12 +103,12 @@ Herhangi bir sayıyı 0 ile çarpınca 0 elde edersiniz. Bu yüzden $1 \cdot 0$,
 1, 2, 3 ve 4 sayılarının hepsi 0 ile çarpıldığında 0'a gider. 0'dan geriye tek bir dönüş yolu yoktur.
 :::
 
-::: example ex:und-zero (Örnek olmayan bir durum: 0 ile çarpma)
-0 ile çarpma işlemi hiçbir işlemle geri alınamaz. 0'ı başlangıca geri götüren bir işlem olsaydı, bu işlemin aynı anda 1, 2, 3 ve 4 vermesi gerekirdi. Bu yüzden asla 0'a bölmeyiz. Bölüm 5'teki iki hamlede de çarpma yapılırken 0'dan farklı bir sayı gerekir.
+::: example ex:und-zero (Ters işlemi olmayan bir işlem: 0 ile çarpma)
+0 ile çarpmanın ters işlemi yoktur. 0'ı başlangıca geri götüren bir işlem olsaydı, bu işlemin aynı anda 1, 2, 3 ve 4 vermesi gerekirdi. Bu yüzden asla 0'a bölmeyiz. Bölüm 5'teki iki hamlede de çarpma yapılırken 0'dan farklı bir sayı gerekir.
 :::
 
-::: pitfall pit:und-same-sign (Aynı adımla değil, ters işlemle geri alın)
-$x - 4 = 9$ denklemini çözmek için bazı öğrenciler yeniden 4 çıkarır ve $x = 5$ yazar. Ama 4 çıkarmak, 4 çıkarmayı geri almaz: toplamda 8 çıkarır. “4 çıkar” adımının tersi “4 ekle” adımıdır, bu yüzden $x = 13$ olur. Kontrol hatayı ortaya çıkarır: $5 - 4 = 1$, $9$ değil.
+::: pitfall pit:und-same-sign (Aynı adımı değil, ters işlemi uygulayın)
+$x - 4 = 9$ denklemini çözmek için bazı öğrenciler yeniden 4 çıkarır ve $x = 5$ yazar. Ama 4 çıkarmak, 4 çıkarmanın ters işlemi değildir: böylece toplamda 8 çıkarılmış olur. “4 çıkar” adımının tersi “4 ekle” adımıdır, bu yüzden $x = 13$ olur. Kontrol hatayı ortaya çıkarır: $5 - 4 = 1$, $9$ değil.
 :::
 
 ::: check chk:und-inverse

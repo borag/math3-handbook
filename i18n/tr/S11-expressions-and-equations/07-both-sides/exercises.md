@@ -46,7 +46,7 @@ Her denklemi $ax + b = cx + d$ biçiminde yazın ve $a$, $b$, $c$, $d$ sayılar�
 :::
 
 ::: exercise exr:bot-move-one {level=1}
-Adı verilen terimi diğer tarafa taşıyın ve yeni denklemi yazın.
+Verilen terimi diğer tarafa taşıyın ve yeni denklemi yazın.
 
 1. $2x + 5 = 11$ denklemindeki $5$ terimini.
 2. $3x - 4 = 8$ denklemindeki $-4$ terimini.
@@ -84,11 +84,11 @@ Her denklemi çözün ve cevabınızı kontrol edin.
 :::
 
 ::: exercise exr:bot-phones {level=2}
-A telefon tarifesi ayda 20 avro, ayrıca her gigabayt veri için 2 avro tutuyor. B tarifesi ayda 8 avro, ayrıca her gigabayt için 5 avro tutuyor. Kaç gigabayt veri kullanımında iki tarifenin tutarı aynı olur? Daha fazla veri için hangi tarife daha ucuzdur?
+A telefon tarifesi ayda 20 lira, ayrıca her gigabayt veri için 2 lira tutuyor. B tarifesi ayda 8 lira, ayrıca her gigabayt için 5 lira tutuyor. Kaç gigabayt veri kullanımında iki tarifenin tutarı aynı olur? Daha fazla veri için hangi tarife daha ucuzdur?
 :::
 
 ::: exercise exr:bot-candles {level=2}
-Paylaşılacak bilmece. @fig:bot-candles içindeki gibi iki mum aynı anda yakılıyor. Uzun mum 30 cm'dir ve her saat 2 cm kısalır. Kısa mum 18 cm'dir ve her saat 1 cm kısalır. Kaç saat sonra mumların boyları eşit olur? O anda uzunlukları kaç santimetredir?
+Paylaşılacak bulmaca. @fig:bot-candles içindeki gibi iki mum aynı anda yakılıyor. Uzun mum 30 cm'dir ve her saat 2 cm kısalır. Kısa mum 18 cm'dir ve her saat 1 cm kısalır. Kaç saat sonra mumların boyları eşit olur? O anda uzunlukları kaç santimetredir?
 :::
 
 ::: figure fig:bot-candles {fig=s11-bot-candles width=0.3}

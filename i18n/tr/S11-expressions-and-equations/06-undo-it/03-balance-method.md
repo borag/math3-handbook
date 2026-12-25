@@ -15,7 +15,7 @@ Bölüm 5, bir denklemi dengede duran bir terazi olarak gösterdi. Sol kefe sol 
 Şimdi üç kutu 15 birimi dengeliyor. @fig:und-balance-two ikinci adımı gösteriyor. Her kefedekileri üç eşit paya ayırın ve her kefeden bir pay tutun. Bir kutu 5 birimi dengeler.
 
 ::: figure fig:und-balance-two {fig=s11-und-balance-two width=0.8}
-(a) Üç kutu 15 birimi dengeler. (b) Her kefenin üçte biri: bir kutu 5 birimi dengeler, böylece $x = 5$.
+(a) Üç kutu 15 birimi dengeler. (b) Her kefedekilerin üçte biri: bir kutu 5 birimi dengeler, böylece $x = 5$.
 :::
 
 Terazi adımları, önceki kısmın makine adımlarıyla aynıdır. Terazi, her adımın neden iki kefeyi de değiştirmesi gerektiğini gösterir: dengedeki bir terazi, yalnızca iki kefede de aynı değişiklik yapıldığında dengede kalır.
@@ -60,7 +60,7 @@ $$
 Kontrol: $-5 + 9 = 4$.
 
 $$
-\begin{aligned} -2x &= 10 && \text{denklem} \\ x &= -5 && \text{iki tarafı da şu sayıya bölme: } -2 \end{aligned}
+\begin{aligned} -2x &= 10 && \text{denklem} \\ x &= -5 && \text{iki tarafı da } -2\text{'ye bölün} \end{aligned}
 $$
 
 Kontrol: $-2 \cdot (-5) = 10$.
@@ -74,7 +74,7 @@ $$
 Kontrol: $7 - 4 = 3$. Son satırdaki $4 = x$, $x = 4$ ile aynı şeyi söyler.
 :::
 
-Kutulu ve birimli terazi $x = -5$ cevabını gösteremez, çünkü bir kefe sıfırdan daha az birim tutamaz. Sayı doğrusu ve Bölüm 5'teki hamleler her sayı için işe yarar. Bu yüzden cevap negatif olduğunda da adımlar aynı kalır.
+Kutulu ve birimli terazi $x = -5$ cevabını gösteremez, çünkü bir kefede sıfırdan daha az birim bulunamaz. Sayı doğrusu ve Bölüm 5'teki hamleler her sayı için işe yarar. Bu yüzden cevap negatif olduğunda da adımlar aynı kalır.
 
 ## Cevap olarak kesirler
 

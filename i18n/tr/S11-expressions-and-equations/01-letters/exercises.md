@@ -70,7 +70,7 @@ Bir öğrenci $4x + 5$ ifadesinin $x = 6$ için değerini buldu ve $4 \cdot 6 = 
 :::
 
 ::: exercise exr:let-phone {level=2}
-Bir telefon tarifesi her ay 10 avro, her kısa mesaj için de 5 sent tutuyor. $t$ mesajlı bir ayın avro cinsinden tutarını yazın. 120 mesajlı bir ayın tutarını bulun.
+Bir telefon tarifesi her ay 10 lira, her kısa mesaj için de 5 kuruş tutuyor. $t$ mesajlı bir ayın lira cinsinden tutarını yazın. 120 mesajlı bir ayın tutarını bulun.
 :::
 
 ::: exercise exr:let-two-ways {level=2}
@@ -78,7 +78,7 @@ Bir telefon tarifesi her ay 10 avro, her kısa mesaj için de 5 sent tutuyor. $t
 :::
 
 ::: exercise exr:let-puzzle-share {level=2}
-Paylaşılacak bilmece. Bir arkadaşınızdan bir sayı tutmasını, 4 eklemesini, sonucu iki katına çıkarmasını, 6 çıkarmasını, sonucu yarıya bölmesini ve ilk tuttuğu sayıyı çıkarmasını isteyin. Ona cevabı söyleyin. Sonra @fig:let-opening içindeki gibi kutular ve birimlerle cevabın her sayı için aynı olduğunu ispatlayın.
+Paylaşılacak bulmaca. Bir arkadaşınızdan bir sayı tutmasını, 4 eklemesini, sonucu iki katına çıkarmasını, 6 çıkarmasını, sonucu 2'ye bölmesini ve ilk tuttuğu sayıyı çıkarmasını isteyin. Ona cevabı söyleyin. Sonra @fig:let-opening içindeki gibi kutular ve birimlerle cevabın her sayı için aynı olduğunu ispatlayın.
 :::
 
 ::: exercise exr:let-border-other {level=3}
@@ -90,7 +90,7 @@ Gizli sayıyı bulan bir oyun. Bir arkadaşınızdan bir sayı tutmasını, onu 
 :::
 
 ::: exercise exr:let-diophantus {level=3}
-Eski bir bilmece Diofantos'un hayatı hakkında şunu söyler. Çocukluğu ömrünün $\frac{1}{6}$ kadarı sürdü. Ömrünün $\frac{1}{12}$ kadarı daha geçince sakalı çıktı. $\frac{1}{7}$ kadarı daha geçince evlendi ve 5 yıl sonra oğlu doğdu. Oğlu, babasının yarısı kadar yaşadı. Diofantos oğlundan 4 yıl sonra öldü. 84 yıllık bir ömrün her satıra uyduğunu gösterin. Sonra ömrünün uzunluğunun neden 6, 12, 7 ve 2'nin her birine tam bölünen bir doğal sayı olması gerektiğini açıklayın.
+Eski bir bulmaca Diofantos'un hayatı hakkında şunu söyler. Çocukluğu ömrünün $\frac{1}{6}$ kadarı sürdü. Ömrünün $\frac{1}{12}$ kadarı daha geçince sakalı çıktı. $\frac{1}{7}$ kadarı daha geçince evlendi ve 5 yıl sonra oğlu doğdu. Oğlu, babasının yarısı kadar yaşadı. Diofantos oğlundan 4 yıl sonra öldü. 84 yıllık bir ömrün her satıra uyduğunu gösterin. Sonra ömrünün uzunluğunun neden 6, 12, 7 ve 2'nin her birine tam bölünen bir doğal sayı olması gerektiğini açıklayın.
 :::
 
 ::: exercise exr:let-pattern-break {level=3}

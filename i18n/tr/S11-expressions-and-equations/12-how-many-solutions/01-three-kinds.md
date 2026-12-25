@@ -9,17 +9,17 @@ reviewed_by: "Bora Gonul"
 Kartlardaki üç denklemi alın: $2x + 3 = 5$, $2x + 3 = 2x + 5$ ve $2(x + 3) = 2x + 6$. @fig:how-tables içindeki gibi her taraf için bir [[table-of-values|değer tablosu]] yapın. İki satırın aynı değeri verdiği bir sütun bir çözüm verir.
 
 ::: figure fig:how-tables {fig=s11-how-tables width=0.8}
-Her denklemin iki tarafı için $x = -1$ ile $3$ arasında değer tabloları. Çerçeveli sütunlar, iki tarafın aynı değeri verdiği sütunlardır. (a) Yalnızca bir sütun uyuşur. (b) Hiçbir sütun uyuşmaz. (c) Her sütun uyuşur.
+Her denklemin iki tarafı için $x = -1$ ile $3$ arasında değer tabloları. Çerçeveli sütunlar, iki tarafın aynı değeri verdiği sütunlardır. (a) Değerler yalnızca bir sütunda aynıdır. (b) Hiçbir sütunda aynı değildir. (c) Her sütunda aynıdır.
 :::
 
 \(a) tablosunda iki satır yalnızca $x = 1$ için aynı değeri verir. (b) tablosunda alt satır her zaman üst satırdan $2$ fazladır. (c) tablosunda iki satır aynı satırdır. Bir tablo yalnızca birkaç sayıyı dener, bu yüzden cevabı sezdirir ama ispatlamaz. Bu kısımda her durumu her sayı için ispatlıyoruz.
 
 ## Tek çözüm ve çözüm olmaması
 
-$2x + 3 = 5$ denklemi, alışılmış türde bir [[linear-equation|birinci dereceden denklem]]dir. İki taraftan da $3$ çıkarın ve iki tarafı da $2$'ye bölün:
+$2x + 3 = 5$ denklemi, alışılmış türdeki [[linear-equation|birinci dereceden denklem]]lerden biridir. İki taraftan da $3$ çıkarın ve iki tarafı da $2$'ye bölün:
 
 $$
-\begin{aligned} 2x + 3 &= 5 && \text{denklem} \\ 2x &= 2 && \text{Adım 1: iki taraftan da } 3 \text{ çıkarın} \\ x &= 1 && \text{Adım 2: iki tarafı da şuna bölün: } 2 \end{aligned}
+\begin{aligned} 2x + 3 &= 5 && \text{denklem} \\ 2x &= 2 && \text{Adım 1: iki taraftan da } 3 \text{ çıkarın} \\ x &= 1 && \text{Adım 2: iki tarafı da } 2 \text{'ye bölün} \end{aligned}
 $$
 
 Her adım [[solution-set|çözüm kümesi]]ni korur, bu yüzden çözüm kümesi $\{1\}$'dir.
@@ -74,12 +74,12 @@ Adım 3: Karşılaştırın. Sol taraf, sağ taraf olan $4x - 6$ ifadesine denkt
 Bütün terimleri bir tarafa geçirirseniz bir özdeşlik $0 = 0$ hâlini alır. Örneğin, $2x + 6 = 2x + 6$ denkleminin iki tarafından da $2x + 6$ çıkarın. $0 = 0$ cümlesi her sayı için doğrudur, bu yüzden çözüm kümesi bütün sayıların kümesidir.
 
 ::: example ex:how-not-identity (Özdeşlik değil: iki sayı için doğru, her sayı için değil)
-$x^2 = 3x - 2$ bir özdeşlik midir? $x = 1$ ile deneyin: $1 = 1$. $x = 2$ ile deneyin: $4 = 4$. İki deneme de aynı değeri verir ama $x = 0$ ile deneyin: sol taraf $0$, sağ taraf $-2$ olur. Tarafların farklı olduğu tek bir sayı bir karşı örnektir. Böylece denklem bir özdeşlik değildir. Çözüm kümesi $\{1, 2\}$'dir ve bu bir birinci dereceden denklem değildir.
+$x^2 = 3x - 2$ bir özdeşlik midir? $x = 1$ ile deneyin: $1 = 1$. $x = 2$ ile deneyin: $4 = 4$. İki deneme de aynı değeri verir ama $x = 0$ ile deneyin: sol taraf $0$, sağ taraf $-2$ olur. Tarafların farklı olduğu tek bir sayı bir karşı örnektir. Böylece denklem bir özdeşlik değildir. Çözüm kümesi $\{1, 2\}$'dir ve bu, birinci dereceden bir denklem değildir.
 :::
 
 ## Üç tür yan yana
 
-Bir birinci dereceden denklem için üç tür şunlardır:
+Birinci dereceden bir denklem için üç tür şunlardır:
 
 - tek çözüm: işlemler $x = 1$ gibi bir denklemle biter;
 - çözüm yok: işlemler $3 = 5$ gibi yanlış bir cümleyle biter ve çözüm kümesi $\{\ \}$'dir;
@@ -93,8 +93,8 @@ Bir birinci dereceden denklem için üç tür şunlardır:
 Her adım doğruysa, işlemler $3 = 5$ ile bittiğinde bir hata yapmış olmazsınız. Sonuç, denklemin çözümü olmadığını söyler. Adımlarınızı bir kez kontrol edin, sonra $\{\ \}$ çözüm kümesini yazın. $x = 0$ yazmayın: $0$ sayısı $2x + 3 = 2x + 5$ denkleminin çözümü değildir, çünkü $3 \ne 5$.
 :::
 
-::: pitfall pit:how-table-not-proof (Uyuşan bir tablo ispat değildir)
-$x^2 = 3x - 2$ denklemi $x = 1$ ve $x = 2$ için aynı değeri verir ama bir özdeşlik değildir. Bir tablo, bir denklemin özdeşlik olmadığını gösterebilir: uyuşmayan tek bir sütun yeterlidir. Özdeşlik olduğunu göstermek için, denk ifadelerden oluşan bir zincir gibi, her sayı için geçerli bir gerekçeye ihtiyacınız vardır.
+::: pitfall pit:how-table-not-proof (Aynı değerleri veren bir tablo ispat değildir)
+$x^2 = 3x - 2$ denklemi $x = 1$ ve $x = 2$ için aynı değeri verir ama bir özdeşlik değildir. Bir tablo, bir denklemin özdeşlik olmadığını gösterebilir: değerlerin farklı olduğu tek bir sütun yeterlidir. Özdeşlik olduğunu göstermek için, denk ifadelerden oluşan bir zincir gibi, her sayı için geçerli bir gerekçeye ihtiyacınız vardır.
 :::
 
 ::: check chk:how-three-kinds

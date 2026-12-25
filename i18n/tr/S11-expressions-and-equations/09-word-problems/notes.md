@@ -8,11 +8,11 @@ reviewed_by: "Bora Gonul"
 
 ## Tarihçe
 
-Sözel problemler, sayılar için harf kullanımından daha eskidir. Mısır'daki Rhind papirüsü, kâtip Ahmes tarafından yaklaşık 3600 yıl önce kopyalandı ve içindeki problemlerin çoğu bilinmeyen bir büyüklük hakkında hikâyelerdir [@oconnor1997]. Onun 24. problemini ve yanlış konum yöntemini @ex:und-false-position içinde gördünüz. Ahmes, 24 ile 29 arasındaki problemlerde aynı yöntemi kullandı [@oconnor2000c]. Bilinmeyen için bir harfi olmadığından her problemi ve her çözümü sözcüklerle yazdı.
+Sözel problemler, sayılar için harf kullanımından daha eskidir. Mısır'daki Rhind papirüsü, kâtip Ahmes tarafından yaklaşık 3600 yıl önce kopyalandı ve içindeki problemlerin çoğu bilinmeyen bir büyüklük hakkında hikâyelerdir [@oconnor1997]. Onun 24. problemini ve yanlış yolu ile çözüm yöntemini @ex:und-false-position içinde gördünüz. Ahmes, 24 ile 29 arasındaki problemlerde aynı yöntemi kullandı [@oconnor2000c]. Bilinmeyen için bir harfi olmadığından her problemi ve her çözümü sözcüklerle yazdı.
 
-Leonhard Euler, *Elements of Algebra* kitabını Almanca yazdı ve kitap 1770'te yayımlandı [@euler1984]. Euler, denklem kurallarından sonra çözülecek uzun bir soru listesi verir. İlki, 7'yi öyle iki parçaya ayırmayı ister ki büyük parça küçük parçadan 3 fazla olsun. 21. soru, çocuklarının parasını tuhaf bir biçimde paylaştığı bir baba hakkındadır. Bu soruyu @exr:wor-euler-heirs içinde çözebilirsiniz [@euler1984, Part I, Section IV, Chapter III].
+Leonhard Euler, *Cebirin Elemanları* kitabını Almanca yazdı ve kitap 1770'te yayımlandı [@euler1984]. Euler, denklem kurallarından sonra çözülecek uzun bir soru listesi verir. İlki, 7'yi öyle iki parçaya ayırmayı ister ki büyük parça küçük parçadan 3 fazla olsun. 21. soru, çocuklarının parasını tuhaf bir biçimde paylaştığı bir baba hakkındadır. Bu soruyu @exr:wor-euler-heirs içinde çözebilirsiniz [@euler1984, Part I, Section IV, Chapter III].
 
-George Polya, *How to Solve It* kitabını 1945'te yazdı. Bir problem üzerindeki çalışmayı dört aşamaya ayırdı: problemi anlamak, bir plan yapmak, planı uygulamak ve cevaba geri dönüp bakmak [@polya2014]. Bu bölümdeki dört adım, tek bir denkleme götüren problemler için aynı düşünceyi izler.
+George Polya, *How to Solve It* (“Nasıl Çözülür?”) adlı kitabını 1945'te yazdı. Bir problem üzerindeki çalışmayı dört aşamaya ayırdı: problemi anlamak, bir plan yapmak, planı uygulamak ve cevaba geri dönüp bakmak [@polya2014]. Bu bölümdeki dört adım, tek bir denkleme götüren problemler için aynı düşünceyi izler.
 
 ## Buradan nereye
 

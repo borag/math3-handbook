@@ -14,8 +14,8 @@ On pul 5 ikili oluşturur, bu yüzden $10 = 2 \cdot 5$. On bir pul 5 ikili ve fa
 
 Bir sayının pulları hiç artan kalmadan ikililer oluşturuyorsa sayı çifttir. Bu durumda sayı, ikili sayısının 2 katıdır. Bir pul artıyorsa sayı tektir. Bir harfle bütün çift sayıları ve bütün tek sayıları aynı anda yazabiliriz. Bu kısımda harfler tam sayıların yerine geçer.
 
-- Bir çift sayı, $n$ bir tam sayı olmak üzere $2n$ biçimindedir. $n = 0, 1, 2, 3$ için bu, $0, 2, 4, 6$ sayılarını verir.
-- Bir tek sayı, $n$ bir tam sayı olmak üzere $2n + 1$ biçimindedir. $n = 0, 1, 2, 3$ için bu, $1, 3, 5, 7$ sayılarını verir.
+- Her çift sayı, $n$ bir tam sayı olmak üzere $2n$ biçimindedir. $n = 0, 1, 2, 3$ için bu, $0, 2, 4, 6$ sayılarını verir.
+- Her tek sayı, $n$ bir tam sayı olmak üzere $2n + 1$ biçimindedir. $n = 0, 1, 2, 3$ için bu, $1, 3, 5, 7$ sayılarını verir.
 
 $n$ harfi ikilileri sayar. Negatif bir $n$ için de aynı ifadeler geçerlidir: $2 \cdot (-3) = -6$ çifttir, $2 \cdot (-3) + 1 = -5$ ise tektir.
 
@@ -47,7 +47,7 @@ $a = 3$ ile $7 = 2a + 1$ tek sayısı ve $b = 2$ ile $5 = 2b + 1$ tek sayısı. 
 :::
 
 ::: pitfall pit:wri-one-letter (İki sayı için tek harf)
-Bazı öğrenciler iki tek sayıyı da $2n + 1$ diye yazar. O zaman toplam $(2n + 1) + (2n + 1) = 4n + 2$ olur. Bu, $7 + 7$ örneğindeki gibi, bir tek sayıyla aynı tek sayının toplamının çift olduğunu gösterir. $7 + 5$ hakkında hiçbir şey söylemez. Kendi başına değişebilen her sayıya yeni bir harf verin.
+Bazı öğrenciler iki tek sayıyı da $2n + 1$ diye yazar. O zaman toplam $(2n + 1) + (2n + 1) = 4n + 2$ olur. Bu, $7 + 7$ örneğindeki gibi, bir sayı tek ise o sayının kendisiyle toplamının çift olduğunu gösterir. $7 + 5$ hakkında hiçbir şey söylemez. Kendi başına değişebilen her sayıya yeni bir harf verin.
 :::
 
 ## Ardışık tam sayılar

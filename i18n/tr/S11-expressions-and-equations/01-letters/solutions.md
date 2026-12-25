@@ -8,14 +8,14 @@ reviewed_by: "Bora Gonul"
 
 ::: answer chk:let-variable
 1. $24$, sonra $30$, sonra $15$, sonra $15 - 12 = 3$. Evet.
-2. $2t$ avro.
+2. $2t$ lira.
 3. Hayır. kg harfleri “kilogram”ın kısaltmasıdır, yani bir birimdir. Bir sayının yerine geçmezler.
-4. “6 ekleyin” adımını “10 ekleyin” olarak değiştirin. O zaman yarıya bölmek $n + 5$ verir ve cevap $5$ olur.
+4. “6 ekleyin” adımını “10 ekleyin” olarak değiştirin. O zaman 2'ye bölmek $n + 5$ verir ve cevap $5$ olur.
 :::
 
 ::: answer chk:let-writing
 1. $5x$, $4y$, $t$, $m^2$.
-2. $6p + 80$ sent.
+2. $6p + 80$ kuruş.
 3. Hayır. Bu, iki ifadenin aynı değere sahip olduğunu söyleyen bir cümledir. Bir ifade “$=$” işaretini içermez.
 4. $2n = 6$, $n + 2 = 5$, $n^2 = 9$.
 :::
@@ -71,7 +71,7 @@ $x^2 - 2x = (-3)^2 - 2 \cdot (-3) = 9 + 6 = 15$. $-x^2 = -(-3)^2 = -9$: kare $9$
 
 ::: solution exr:let-find-rule
 1. Adım $3$'tür. $n = 1$ için $3n = 3$ ve değer $2$'dir, bu yüzden ifade $3n - 1$'dir. Kontrol: $3 \cdot 4 - 1 = 11$.
-2. Değerler $2$'şer azalıyor, bu yüzden adım $-2$'dir. $n = 1$ için $-2n = -2$ ve değer $10$'dur, yani $12$ fazladır. İfade $12 - 2n$'dir. Kontrol: $12 - 2 \cdot 4 = 4$.
+2. Değerler ikişer azalıyor, bu yüzden adım $-2$'dir. $n = 1$ için $-2n = -2$ ve değer $10$'dur, yani $12$ fazladır. İfade $12 - 2n$'dir. Kontrol: $12 - 2 \cdot 4 = 4$.
 :::
 
 ::: solution exr:let-triangles
@@ -83,7 +83,7 @@ $x^2 - 2x = (-3)^2 - 2 \cdot (-3) = 9 + 6 = 15$. $-x^2 = -(-3)^2 = -9$: kare $9$
 :::
 
 ::: solution exr:let-phone
-$5$ sent $0.05$ avrodur, bu yüzden tutar $10 + 0.05t$ avrodur. $t = 120$ için: $10 + 6 = 16$ avro.
+$5$ kuruş $0.05$ liradır, bu yüzden tutar $10 + 0.05t$ liradır. $t = 120$ için: $10 + 6 = 16$ lira.
 :::
 
 ::: solution exr:let-two-ways
@@ -91,11 +91,11 @@ $5$ sent $0.05$ avrodur, bu yüzden tutar $10 + 0.05t$ avrodur. $t = 120$ için:
 :::
 
 ::: solution exr:let-puzzle-share
-Cevap $1$'dir. Bir $n$ kutusuyla başlayın. 4 ekleyin: $n + 4$. İki katını alın: iki kutu ve 8 birim, $2n + 8$. 6 çıkarın: $2n + 2$. Yarıya bölün: bir kutu ve bir birim, $n + 1$. Kutuyu çıkarın: geriye $1$ birim kalır. Kutunun içine hiç bakmadık, bu yüzden cevap her sayı için $1$'dir.
+Cevap $1$'dir. Bir $n$ kutusuyla başlayın. 4 ekleyin: $n + 4$. İki katını alın: iki kutu ve 8 birim, $2n + 8$. 6 çıkarın: $2n + 2$. 2'ye bölün: bir kutu ve bir birim, $n + 1$. Kutuyu çıkarın: geriye $1$ birim kalır. Kutunun içine hiç bakmadık, bu yüzden cevap her sayı için $1$'dir.
 :::
 
 ::: solution exr:let-border-other
-Büyük kare $(n + 2)^2$ karo içerir ve havuz bunların $n^2$ tanesini kaplar, bu yüzden çevrede $(n + 2)^2 - n^2$ karo vardır. $n = 1, 2, 3, 4, 5$ için bu sayılar $9 - 1 = 8$, $16 - 4 = 12$, $25 - 9 = 16$, $36 - 16 = 20$, $49 - 25 = 24$'tür ve $4n + 4$ de aynı sayıları verir. Çizim: iki sayım da aynı karoları sayar. Sayımlardan biri bütün kareyi alır ve havuzu çıkarır. Öbürü kenarların yanındaki $n$ karoluk dört sırayı alır ve dört köşeyi ekler. Dikkatli bir denetçi, her karonun iki yolun her birinde bir kez sayıldığını gösteren bir çizim arar.
+Büyük kare $(n + 2)^2$ karo içerir ve havuz bunların $n^2$ tanesini kaplar, bu yüzden çevrede $(n + 2)^2 - n^2$ karo vardır. $n = 1, 2, 3, 4, 5$ için bu sayılar $9 - 1 = 8$, $16 - 4 = 12$, $25 - 9 = 16$, $36 - 16 = 20$, $49 - 25 = 24$'tür ve $4n + 4$ de aynı sayıları verir. Çizim: iki sayım da aynı karoları sayar. Sayımlardan biri bütün kareyi alır ve havuzu çıkarır. Öbürü kenarların yanındaki $n$ karoluk dört sırayı alır ve dört köşeyi ekler. İyi bir çizim, her karonun iki yolda da yalnızca bir kez sayıldığını gösterir.
 :::
 
 ::: solution exr:let-read-mind

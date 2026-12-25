@@ -86,7 +86,7 @@ Bu özellik, bir çarpanla bir toplamın çarpımı içindir. $3 \cdot (2x)$ ifa
 $-(x - 4)$ ifadesi, $x - 4$ ifadesinin ters işaretlisidir. Bu ifade $(-1)(x - 4)$ biçiminde yazılabilir, bu yüzden dağılma özelliği $(-1) \cdot x + (-1) \cdot (-4) = -x + 4$ verir. Parantezdeki her terimin işareti değişir. Karolarla, @fig:lik-minus-bracket içindeki gibi her karoyu ters işaretlisine çevirirsiniz.
 
 ::: figure fig:lik-minus-bracket {fig=s11-lik-minus-bracket width=0.7}
-$x - 4$ ifadesinin karoları ve (b) kısmında her karonun ters işaretlisi. $x - 4$ ifadesinin ters işaretlisi $-x + 4$ olur: bir $-x$ karosu ve dört birim karo.
+$x - 4$ ifadesinin karoları ve (b)'de her karonun ters işaretlisi. $x - 4$ ifadesinin ters işaretlisi $-x + 4$ olur: bir $-x$ karosu ve dört birim karo.
 :::
 
 ::: example ex:lik-minus (Parantezi kaldırın)

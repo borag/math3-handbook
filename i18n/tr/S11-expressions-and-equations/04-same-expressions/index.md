@@ -24,7 +24,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir değer tablosuyla iki ifadenin denk olup olamayacağına karar vermek;
 - dikkatle kontrol edilmiş tek bir karşı örnekle denklik iddiasını çürütmek;
-- Birinci dereceden iki ifadenin denk olup olmadığını iki değerle denemek ve bu denemenin neden işe yaradığını açıklamak;
+- birinci dereceden iki ifadenin denk olup olmadığını iki değerle denemek ve bu denemenin neden işe yaradığını açıklamak;
 - her adımı bir kuralla adlandırılan bir adım zinciriyle iki ifadenin denk olduğunu ispatlamak;
 - bir alan modeliyle $(a + b)^2$ ve $a^2 + b^2$ ifadelerinin neden farklı olduğunu açıklamak.
 

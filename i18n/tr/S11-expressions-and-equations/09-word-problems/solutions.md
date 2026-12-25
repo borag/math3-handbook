@@ -15,7 +15,7 @@ reviewed_by: "Bora Gonul"
 ::: answer chk:wor-bars
 1. Lou'nun bir şeridi, Kim'in dört şeridi var, böylece 5 şerit 45 eder. Bir şerit 9'dur. Lou'nun 9, Kim'in 36 çıkartması var.
 2. Küçük sayı $s$ olmak üzere $s + (s + 6) = 30$, buradan $2s = 24$ ve $s = 12$. Sayılar 12 ve 18'dir.
-3. $g = b + 7$. Bir sayıyla deneyin: 1 erkek çocuk varsa 8 kız çocuk vardır ve $8 = 1 + 7$.
+3. $k = e + 7$. Bir sayıyla deneyin: 1 erkek çocuk varsa 8 kız çocuk vardır ve $8 = 1 + 7$.
 :::
 
 ::: answer chk:wor-shapes
@@ -32,9 +32,9 @@ reviewed_by: "Bora Gonul"
 :::
 
 ::: answer chk:wor-money
-1. $0.75p = 30$, buradan $p = 40$ avro.
-2. $1.2p = 54$, buradan $p = 45$ avro.
-3. $25 + 5w = 60 - 2w$. $2w$ ekleyin: $25 + 7w = 60$, buradan $7w = 35$ ve $w = 5$. 5 hafta sonra ikisinin de 50 avrosu olur.
+1. $0.75p = 30$, buradan $p = 40$ lira.
+2. $1.2p = 54$, buradan $p = 45$ lira.
+3. $25 + 5w = 60 - 2w$. $2w$ ekleyin: $25 + 7w = 60$, buradan $7w = 35$ ve $w = 5$. 5 hafta sonra ikisinin de 50 lirası olur.
 :::
 
 ::: solution exr:wor-name-unknown
@@ -68,14 +68,14 @@ Genişlik cm cinsinden $w$ olsun. Uzunluk $2w$, çevre de $w + 2w + w + 2w = 6w 
 Oğlun yaşı $s$ olsun. Baba $4s$ yaşındadır. 20 yıl sonra baba $4s + 20$, oğul $s + 20$ yaşında olur.
 
 $$
-\begin{aligned} 4s + 20 &= 2(s + 20) && \text{model} \\ 4s + 20 &= 2s + 40 && \text{parantezi açın} \\ 2s &= 20 && \text{şunları çıkarın: } 2s \text{ ve } 20 \\ s &= 10 && \text{şuna bölün: } 2 \end{aligned}
+\begin{aligned} 4s + 20 &= 2(s + 20) && \text{model} \\ 4s + 20 &= 2s + 40 && \text{parantezi açın} \\ 2s &= 20 && \text{iki taraftan da } 2s \text{ ve } 20 \text{ çıkarın} \\ s &= 10 && \text{iki tarafı da } 2 \text{'ye bölün} \end{aligned}
 $$
 
 Oğul 10, baba 40 yaşındadır. Kontrol: 20 yıl sonra 30 ve 60 yaşında olurlar ve $60 = 2 \cdot 30$.
 :::
 
 ::: solution exr:wor-more-than
-Ayşe'nin $b + 5$ avrosu var. Küçük bir sayıyla deneyin: Eren'in 1 avrosu varsa Ayşe'nin 6 avrosu olur, bu da 5 avro fazladır. Model $b + (b + 5) = 27$, buradan $2b = 22$ ve $b = 11$. Eren'in 11 avrosu, Ayşe'nin 16 avrosu var. Kontrol: $11 + 16 = 27$.
+Ayşe'nin $b + 5$ lirası var. Küçük bir sayıyla deneyin: Eren'in 1 lirası varsa Ayşe'nin 6 lirası olur, bu da 5 lira fazladır. Model $b + (b + 5) = 27$, buradan $2b = 22$ ve $b = 11$. Eren'in 11 lirası, Ayşe'nin 16 lirası var. Kontrol: $11 + 16 = 27$.
 :::
 
 ::: solution exr:wor-buses-2
@@ -91,13 +91,13 @@ Minibüs sayısı $m$ olmak üzere $12m = 157$ denklemi, iki ondalık basamağa 
 :::
 
 ::: solution exr:wor-discount-2
-Şeritlerle: tam fiyat, $\%25$'lik 4 parçadan oluşur, indirimli fiyat ise bu parçaların 3 tanesidir. Böylece 3 parça 36 avro, bir parça 12 avro ve tam fiyat $4 \cdot 12 = 48$ avro olur. Denklemle: $0.75p = 36$, buradan $p = 48$. Kontrol: 48'in $\%25$'i 12'dir ve $48 - 12 = 36$.
+Şeritlerle: tam fiyat, $\%25$'lik 4 parçadan oluşur, indirimli fiyat ise bu parçaların 3 tanesidir. Böylece 3 parça 36 lira, bir parça 12 lira ve tam fiyat $4 \cdot 12 = 48$ lira olur. Denklemle: $0.75p = 36$, buradan $p = 48$. Kontrol: 48'in $\%25$'i 12'dir ve $48 - 12 = 36$.
 :::
 
 ::: solution exr:wor-puzzle-share
-1. Top 10 sentse sopa ondan 1 avro daha pahalıdır, yani 1.10 avrodur. Birlikte 1.20 avro tutarlar, 1.10 avro değil. Demek ki 10 sent yanlıştır.
-2. Topun avro cinsinden fiyatı $b$ olsun. Sopanın fiyatı $b + 1$ olur. Model $b + (b + 1) = 1.10$, buradan $2b + 1 = 1.10$, $2b = 0.10$ ve $b = 0.05$. Topun fiyatı 5 senttir. Kontrol: sopa 1.05 avro tutar ve $0.05 + 1.05 = 1.10$.
-3. Örneğin: bir kalemle bir kitap birlikte 13 avro tutar ve kitap kalemden 9 avro daha pahalıdır. O zaman $2p + 9 = 13$, böylece kalem 2 avro, kitap 11 avro tutar.
+1. Top 10 kuruşsa sopa ondan 1 lira daha pahalıdır, yani 1.10 liradır. Birlikte 1.20 lira tutarlar, 1.10 lira değil. Demek ki 10 kuruş yanlıştır.
+2. Topun lira cinsinden fiyatı $b$ olsun. Sopanın fiyatı $b + 1$ olur. Model $b + (b + 1) = 1.10$, buradan $2b + 1 = 1.10$, $2b = 0.10$ ve $b = 0.05$. Topun fiyatı 5 kuruştur. Kontrol: sopa 1.05 lira tutar ve $0.05 + 1.05 = 1.10$.
+3. Örneğin: bir kalemle bir kitap birlikte 13 lira tutar ve kitap kalemden 9 lira daha pahalıdır. O zaman $2p + 9 = 13$, böylece kalem 2 lira, kitap 11 lira tutar.
 :::
 
 ::: solution exr:wor-catch-up
@@ -108,7 +108,7 @@ Saat 10:00'dan sonra geçen süre saat cinsinden $t$ olsun. Bisikletli $15t$ km 
 Bütün para sterlin cinsinden $z$, her çocuğun payı da $x$ olsun. Birinci çocuk $x = 100 + \frac{z - 100}{10}$ alır. Sonra geriye $z - x$ kalır ve ikinci çocuk $x = 200 + \frac{z - x - 200}{10}$ alır. İki denklemi de 10 ile çarpın.
 
 $$
-\begin{aligned} 10x &= z + 900 && \text{birinci çocuk} \\ 10x &= z - x + 1800 && \text{ikinci çocuk} \\ z + 900 &= z - x + 1800 && \text{iki pay eşittir} \\ x &= 900 && \text{şunu ekleyin: } x \text{, şunu çıkarın: } z + 900 \end{aligned}
+\begin{aligned} 10x &= z + 900 && \text{birinci çocuk} \\ 10x &= z - x + 1800 && \text{ikinci çocuk} \\ z + 900 &= z - x + 1800 && \text{iki pay eşittir} \\ x &= 900 && \text{iki tarafa da } x \text{ ekleyin, iki taraftan da } z + 900 \text{ çıkarın} \end{aligned}
 $$
 
 Sonra $9000 = z + 900$, buradan $z = 8100$. $\frac{8100}{900} = 9$ çocuk vardı ve her biri 900 sterlin aldı. Euler'in cevabı budur. Kontrol: birinci çocuk $100 + 800 = 900$ alır ve geriye 7200 kalır. İkinci çocuk $200 + 700 = 900$ alır ve geriye 6300 kalır. Dokuzuncu çocuk 900 alır ve geriye hiçbir şey kalmaz.
@@ -119,8 +119,8 @@ $t$ saatte birinci musluk deponun $\frac{t}{6}$ kadarını, ikinci musluk $\frac
 :::
 
 ::: solution exr:wor-coins
-1. 2 avroluk madenî paraların sayısı $t$ olsun. O zaman $20 - t$ madenî para 50 sentliktir ve bunların değeri $0.5(20 - t)$ avrodur. Model $2t + 0.5(20 - t) = 25$, buradan $1.5t + 10 = 25$, $1.5t = 15$ ve $t = 10$. Her türden 10 madenî para vardır. Kontrol: $20 + 5 = 25$ avro.
-2. Hayır. $1.5t + 10 = 30$ modeli $t = \frac{40}{3}$ verir; bu bir doğal sayı olmadığı için madenî para sayısı olamaz.
+1. 2 liralık pulların sayısı $t$ olsun. O zaman $20 - t$ pul 50 kuruşluktur ve bunların değeri $0.5(20 - t)$ liradır. Model $2t + 0.5(20 - t) = 25$, buradan $1.5t + 10 = 25$, $1.5t = 15$ ve $t = 10$. Her türden 10 pul vardır. Kontrol: $20 + 5 = 25$ lira.
+2. Hayır. $1.5t + 10 = 30$ modeli $t = \frac{40}{3}$ verir; bu bir doğal sayı olmadığı için pul sayısı olamaz.
 :::
 
 ::: solution exr:wor-average-speed
@@ -128,11 +128,11 @@ Gidiş $\frac{120}{60} = 2$ saat, dönüş $\frac{120}{40} = 3$ saat sürer. Yol
 :::
 
 ::: solution exr:wor-make-story
-1. Örneğin: “Aynı fiyatlı üç kitap ve 5 avroluk bir çanta toplam 26 avro tutuyor. Bir kitap kaç avrodur?” O zaman $3x = 21$ ve $x = 7$: bir kitap 7 avrodur.
+1. Örneğin: “Aynı fiyatlı üç kitap ve 5 liralık bir çanta toplam 26 lira tutuyor. Bir kitap kaç liradır?” O zaman $3x = 21$ ve $x = 7$: bir kitap 7 liradır.
 2. Örneğin: “10 kişilik bir grupta 5 yetişkin var ve çocuklar aynı büyüklükte 2 takım oluşturuyor. Her takımda kaç çocuk var?” O zaman $2x = 5$ ve $x = 2.5$; bu bir doğal sayı olmadığı için çocuk sayısı olamaz. Hikâyeye uyan bir grup yoktur.
 :::
 
 ::: solution exr:wor-up-down
 1. Zamdan sonra fiyat $1.1p$ olur. İndirimden sonra $0.9 \cdot 1.1p = 0.99p$ olur. Bu, eski fiyattan $\%1$ daha azdır, çünkü indirim daha büyük bir tutarın $\%10$'udur.
-2. $0.99p = 198$, buradan $p = 200$ avro. Kontrol: fiyat $200$'den $220$'ye çıkar, 220'nin $\%10$'u 22 olduğundan $198$'e iner.
+2. $0.99p = 198$, buradan $p = 200$ lira. Kontrol: fiyat $200$'den $220$'ye çıkar, 220'nin $\%10$'u 22 olduğundan $198$'e iner.
 :::

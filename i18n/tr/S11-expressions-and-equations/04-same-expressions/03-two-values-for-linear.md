@@ -6,7 +6,7 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: "Bora Gonul"
 ---
 
-Bir tablo, iki ifadenin denk olduğunu ispatlayamaz. Bir ifade türü için kısa bir tablo bunu ispatlayabilir. Şunu anımsayın: bir [[linear-expression|birinci dereceden ifade]] $ax + b$ biçiminde yazılabilir; burada $a$ ve $b$ birer sayıdır. Birinci dereceden ifadelerde bile tek değer yeterli değildir. @fig:sam-lines-meet, $2x + 3$ ve $x + 5$ ifadelerini gösterir. Bu ifadeler $x = 2$ için aynı değeri alır, ikisi de $7$ olur; başka hiçbir yerde uyuşmazlar.
+Bir tablo, iki ifadenin denk olduğunu ispatlayamaz. Bir ifade türü için kısa bir tablo bunu ispatlayabilir. Şunu anımsayın: [[linear-expression|birinci dereceden ifade]], $a$ ve $b$ birer sayı olmak üzere $ax + b$ biçiminde yazılabilen bir ifadedir. Birinci dereceden ifadelerde bile tek değer yeterli değildir. @fig:sam-lines-meet, $2x + 3$ ve $x + 5$ ifadelerini gösterir. Bu ifadeler $x = 2$ için aynı değeri alır, ikisi de $7$ olur; başka hiçbir yerde aynı değeri almazlar.
 
 ::: figure fig:sam-lines-meet {fig=s11-sam-lines-meet width=0.6}
 $2x + 3$ ve $x + 5$ ifadelerinin noktaları iki doğru üzerinde durur. Doğrular tek bir noktada, $(2, 7)$ noktasında kesişir. $x = 2$ dışında değerler farklıdır.
@@ -40,7 +40,7 @@ Adım 2. $x = 0$ alın. Birinci ifade $5 \cdot (-1) + 2 \cdot 3 = 1$ olur. İkin
 
 Adım 3. $x = 1$ alın. Birinci ifade $5 \cdot 0 + 2 \cdot 2 = 4$ olur. İkinci ifade $3 + 1 = 4$ olur.
 
-Adım 4. İki kontrolde de değerler uyuştuğu için @prop:sam-two-values gereğince ifadeler denktir. İlk ifadeyi [[simplify|sadeleştirdiğinizde]] de $3x + 1$ elde edersiniz.
+Adım 4. İki kontrolde de değerler aynı olduğu için @prop:sam-two-values gereğince ifadeler denktir. İlk ifadeyi [[simplify|sadeleştirdiğinizde]] de $3x + 1$ elde edersiniz.
 :::
 
 Test için 1. adım gereklidir. Bir ifade birinci dereceden değilse iki değer hiçbir şeyi belirlemez.
@@ -50,7 +50,7 @@ Test için 1. adım gereklidir. Bir ifade birinci dereceden değilse iki değer 
 :::
 
 ::: figure fig:sam-curve-table {fig=s11-sam-curve-table width=0.65}
-$3x + 2$ ve $x^2 + 2x + 2$ ifadeleri, $x = 0$ ve $x = 1$ için çerçeveli sütunlarda uyuşur. Diğer sütunlar denk olmadıklarını gösterir.
+$3x + 2$ ve $x^2 + 2x + 2$ ifadeleri çerçeveli sütunlarda, yani $x = 0$ ve $x = 1$ için aynı değeri alır. Diğer sütunlar denk olmadıklarını gösterir.
 :::
 
 ::: pitfall pit:sam-not-linear (İfadelerin birinci dereceden olduğunu kontrol edin)

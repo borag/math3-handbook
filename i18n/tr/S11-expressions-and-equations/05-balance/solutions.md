@@ -15,7 +15,7 @@ reviewed_by: "Bora Gonul"
 
 ::: answer chk:bal-scales
 1. $4x + 2 = 2x + 8$.
-2. Her iki kefeden 2 kutu alın: $2x + 2 = 8$. Her iki kefeden 2 birim alın: $2x = 6$. Her iki kefeyi yarıya bölün: $x = 3$. Kontrol: $4 \cdot 3 + 2 = 14$ ve $2 \cdot 3 + 8 = 14$.
+2. Her iki kefeden 2 kutu alın: $2x + 2 = 8$. Her iki kefeden 2 birim alın: $2x = 6$. Her iki kefedekilerin de yarısını alın: $x = 3$. Kontrol: $4 \cdot 3 + 2 = 14$ ve $2 \cdot 3 + 8 = 14$.
 3. Sol kefe $4 + 2 = 6$, sağ kefe $2 + 8 = 10$ gelir. Sağ kefe aşağı iner.
 :::
 
@@ -64,7 +64,7 @@ $x = 0, 1, 2, 3, 4, 5, 6$ için sol tarafın, yani $3x - 2$ ifadesinin değerler
 :::
 
 ::: solution exr:bal-scale-solve
-Denklem $5x + 1 = 2x + 13$'tür. Her iki kefeden 2 kutu alın: $3x + 1 = 13$. Her iki kefeden 1 birim alın: $3x = 12$. Her iki kefeyi üç eşit parçaya bölün ve bir parçayı tutun: $x = 4$. Kontrol: $5 \cdot 4 + 1 = 21$ ve $2 \cdot 4 + 13 = 21$.
+Denklem $5x + 1 = 2x + 13$'tür. Her iki kefeden 2 kutu alın: $3x + 1 = 13$. Her iki kefeden 1 birim alın: $3x = 12$. Her iki kefedekileri de üç eşit parçaya ayırın ve birer parçayı bırakın: $x = 4$. Kontrol: $5 \cdot 4 + 1 = 21$ ve $2 \cdot 4 + 13 = 21$.
 :::
 
 ::: solution exr:bal-chain-fix
@@ -84,10 +84,10 @@ $2x + 6 = 10$ denkleminin çözüm kümesi $\{2\}$'dir. 1, 3 ve 4. denklemlerin 
 :::
 
 ::: solution exr:bal-name-move
-1. İki tarafa da $5$ ekleyin. Evet, (a) bendi.
-2. İki tarafı da $\frac{1}{4}$ ile çarpın, yani $4$'e bölün. Evet, (b) bendi.
-3. İki tarafı da $3$ ile çarpın. Evet, (b) bendi.
-4. İki tarafı da $0$ ile çarpın. Hayır. (b) bendi $0$ olmayan bir sayı ister. Çözüm kümesi $\{4\}$'ten bütün sayılara dönüşür.
+1. İki tarafa da $5$ ekleyin. Evet, (a) maddesi.
+2. İki tarafı da $\frac{1}{4}$ ile çarpın, yani $4$'e bölün. Evet, (b) maddesi.
+3. İki tarafı da $3$ ile çarpın. Evet, (b) maddesi.
+4. İki tarafı da $0$ ile çarpın. Hayır. (b) maddesi $0$ olmayan bir sayı ister. Çözüm kümesi $\{4\}$'ten bütün sayılara dönüşür.
 :::
 
 ::: solution exr:bal-find-error
@@ -120,5 +120,5 @@ Pek çok cevap doğrudur. Örneğin:
 :::
 
 ::: solution exr:bal-scale-limit
-İki taraftan da $7$ çıkarın: $2x = -4$. İki tarafı da $\frac{1}{2}$ ile çarpın: $x = -2$. Kontrol: $2 \cdot (-2) + 7 = 3$. Bir kutu $-2$ kilogram gelemez ve 3 birim tutan bir kefeden 7 birim alamazsınız. Teorem bütün sayılar için, negatif sayılar için de doğrudur. Bu yüzden teoremdeki hamleler yine de doğru çözüm kümesini, $\{-2\}$'yi verir.
+İki taraftan da $7$ çıkarın: $2x = -4$. İki tarafı da $\frac{1}{2}$ ile çarpın: $x = -2$. Kontrol: $2 \cdot (-2) + 7 = 3$. Bir kutu $-2$ kilogram gelemez ve içinde 3 birim olan bir kefeden 7 birim alamazsınız. Teorem bütün sayılar için, negatif sayılar için de doğrudur. Bu yüzden teoremdeki hamleler yine de doğru çözüm kümesini, $\{-2\}$'yi verir.
 :::

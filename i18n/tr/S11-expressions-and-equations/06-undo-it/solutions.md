@@ -17,7 +17,7 @@ reviewed_by: "Bora Gonul"
 1. 1 çıkarın: $4x = 28$. 4'e bölün: $x = 7$. Kontrol: $28 + 1 = 29$.
 2. 12 ekleyin: $5x = 35$. 5'e bölün: $x = 7$. Kontrol: $35 - 12 = 23$.
 3. 2 ekleyin: $\frac{x}{3} = 6$. 3 ile çarpın: $x = 18$. Kontrol: $6 - 2 = 4$.
-4. 5'e bölme, ileri yöndeki son adımdır, bu yüzden önce onu geri alın. 5 ile çarpın: $x - 6 = 10$. 6 ekleyin: $x = 16$. Kontrol: $(16 - 6) \div 5 = 2$.
+4. 5'e bölme, ileri yöndeki son adımdır, bu yüzden önce onun ters işlemini yapın. 5 ile çarpın: $x - 6 = 10$. 6 ekleyin: $x = 16$. Kontrol: $(16 - 6) \div 5 = 2$.
 :::
 
 ::: answer chk:und-balance
@@ -34,7 +34,7 @@ reviewed_by: "Bora Gonul"
 :::
 
 ::: solution exr:und-inverse-name
-12 çıkarın. $0.5$ ekleyin. 8'e bölün. 4 ile çarpın. Yine $-1$ ile çarpın: $-1 \cdot (-1 \cdot x) = x$, yani bu adım kendisini geri alır. $-1$'e bölmek de aynı sonucu verir.
+12 çıkarın. $0.5$ ekleyin. 8'e bölün. 4 ile çarpın. Yine $-1$ ile çarpın: $-1 \cdot (-1 \cdot x) = x$, yani bu adımın ters işlemi yine kendisidir. $-1$'e bölmek de aynı sonucu verir.
 :::
 
 ::: solution exr:und-one-step
@@ -83,7 +83,7 @@ $3$ için: $6 \cdot 3 - 7 = 11$ ve $11 \ne 17$. $4$ için: $6 \cdot 4 - 7 = 17$.
 :::
 
 ::: solution exr:und-wrong-order
-Kontrol: $2 \cdot 7 + 8 = 22$ ve $22 \ne 30$. Öğrenci, “8 ekleme” olan son adımdan önce, “2 ile çarpma” olan ilk adımı geri almış. Sol tarafı 2'ye bölmek için iki terimi de bölmeniz gerekir; bu da $x + 4 = 15$ verir, sonuçta $+8$ olmaz. Önce son adımı geri alın: 8 çıkarın, böylece $2x = 22$; sonra 2'ye bölün, böylece $x = 11$. Kontrol: $22 + 8 = 30$.
+Kontrol: $2 \cdot 7 + 8 = 22$ ve $22 \ne 30$. Öğrenci, son adım olan “8 ekleme”nin ters işleminden önce, ilk adım olan “2 ile çarpma”nın ters işlemini yapmış. Sol tarafı 2'ye bölmek için iki terimi de bölmeniz gerekir; bu da $x + 4 = 15$ verir, sonuçta $+8$ olmaz. Önce son adımın ters işlemini yapın: 8 çıkarın, böylece $2x = 22$; sonra 2'ye bölün, böylece $x = 11$. Kontrol: $22 + 8 = 30$.
 :::
 
 ::: solution exr:und-one-side-ex
@@ -95,9 +95,9 @@ Kontrol: $2 \cdot 7 + 8 = 22$ ve $22 \ne 30$. Öğrenci, “8 ekleme” olan son
 :::
 
 ::: solution exr:und-puzzle-share
-1. “7 ekleyin” adımını, ardından “5 ile çarpın” adımını geri alın: $42 - 7 = 35$ ve $35 \div 5 = 7$. Kontrol: $5 \cdot 7 + 7 = 42$.
+1. Önce “7 ekleyin” adımının, ardından “5 ile çarpın” adımının ters işlemini yapın: $42 - 7 = 35$ ve $35 \div 5 = 7$. Kontrol: $5 \cdot 7 + 7 = 42$.
 2. Sayı $\frac{r - 7}{5}$ olur.
-3. Cevaplar değişebilir. Örneğin: 2 ekleyin, 3 ile çarpın, 4 çıkarın. Sonuç 17 ise ters sırada geri alın: $17 + 4 = 21$, $21 \div 3 = 7$, $7 - 2 = 5$. Kontrol: $(5 + 2) \cdot 3 - 4 = 17$.
+3. Cevaplar değişebilir. Örneğin: 2 ekleyin, 3 ile çarpın, 4 çıkarın. Sonuç 17 ise ters işlemleri ters sırayla yapın: $17 + 4 = 21$, $21 \div 3 = 7$, $7 - 2 = 5$. Kontrol: $(5 + 2) \cdot 3 - 4 = 17$.
 :::
 
 ::: solution exr:und-machine-design

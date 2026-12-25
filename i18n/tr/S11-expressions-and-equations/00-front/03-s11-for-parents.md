@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap, okulun altıncı, yedinci ve sekizinci yıllarındaki öğrenciler ve matematiğe yeniden başlayan yetişkinler için yazılmıştır. Bu yaştaki bir öğrenci metni kendi başına okur. Sizin göreviniz onunla metin üzerine konuşmaktır: “Nereden biliyorsun?” diye sormak, her cevabın kontrol edilmesini istemek ve gerekçeleri dinlemek.
+Bu kitap, altıncı, yedinci ve sekizinci sınıf öğrencileri ve matematiğe yeniden başlayan yetişkinler için yazılmıştır. Bu yaştaki bir öğrenci metni kendi başına okur. Sizin göreviniz onunla metin üzerine konuşmaktır: “Nereden biliyorsun?” diye sormak, her cevabın kontrol edilmesini istemek ve gerekçeleri dinlemek.
 
 ## Kitap ne öğretiyor
 
@@ -28,14 +28,14 @@ Bu kitaptaki en yaygın hata, bir terim öbür tarafa geçerken yapılan işaret
 
 ### Bir eşitsizliği negatif bir sayıyla çarpmak
 
-Bir eşitsizliğin iki tarafını da negatif bir sayıyla çarptığınızda ya da böldüğünüzde işaret dönmelidir: $-2x < 6$ eşitsizliği $x > -3$ verir. Eşitsizlikleri denklemler gibi çözen öğrenciler bunu unutur. Bölüm 10 nedenini sayı doğrusuyla gösterir: $-1$ ile çarpmak 0'a göre bir yansımadır ve yansıma sıralamayı tersine çevirir. Öğrenciden cevaptan bir sayı seçip ilk eşitsizlikte denemesini isteyin.
+Bir eşitsizliğin iki tarafını da negatif bir sayıyla çarptığınızda ya da böldüğünüzde eşitsizliğin yönü değişir: $-2x < 6$ eşitsizliği $x > -3$ verir. Eşitsizlikleri denklemler gibi çözen öğrenciler bunu unutur. Bölüm 10 nedenini sayı doğrusuyla gösterir: $-1$ ile çarpmak 0'a göre bir yansımadır ve yansıma sıralamayı tersine çevirir. Öğrenciden cevaptan bir sayı seçip ilk eşitsizlikte denemesini isteyin.
 
 ## Nasıl yardım edebilirsiniz
 
 - Her cevabın kontrol edilmesini isteyin. Kontrol çözümün bir parçasıdır ve bu kitabın en çok kazandırmak istediği alışkanlıktır.
 - Her adımın gerekçesini isteyin. “İki tarafa ne yaptın?” bu kitaptaki en yararlı sorudur.
 - Öğrencinin çizmesine izin verin. Terazi ya da şerit modeli geriye atılmış bir adım değildir. Adımlar anlamını bu yolla kazanır.
-- “Bir sayı tutun” bilmeceleri verin ve öğrenciden sizin için bilmeceler hazırlamasını isteyin. Her bilmece bir denklemdir.
+- “Bir sayı tutun” bulmacaları verin ve öğrenciden sizin için bulmacalar hazırlamasını isteyin. Her bulmaca bir denklemdir.
 - “Kendinizi sınayın” sorularını ve “Konuşalım” sorularını ikili ya da küçük gruplar hâlinde yapın.
 
 ## Kaynaklar

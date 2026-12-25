@@ -33,7 +33,7 @@ $$
 Her adım, bir önceki denklemle aynı çözümlere sahip bir denklem verir. Açma işlemi bir ifadeyi denk bir ifadeye dönüştürür, bu yüzden çözümleri değiştirmez. Bir [[table-of-values|değer tablosu]] aynı cevabı başka bir yolla gösterir. @fig:fra-brackets-table, iki tarafın bazı sayılar için değerlerini listeliyor. Bunlar yalnızca bir yerde aynıdır.
 
 ::: figure fig:fra-brackets-table {fig=s11-fra-brackets-table width=0.7}
-$3(x - 2)$ ve $2(x + 1)$ ifadelerinin $x = 5$ ile $10$ arasındaki değerleri. İlk satırdaki değerler 3'er, ikinci satırdakiler 2'şer artar, bu yüzden ilk satır ikinciye yetişir. Yalnızca $x = 8$ için eşittirler.
+$3(x - 2)$ ve $2(x + 1)$ ifadelerinin $x = 5$ ile $10$ arasındaki değerleri. İlk satırdaki değerler üçer, ikinci satırdakiler ikişer artar, bu yüzden ilk satır ikinciye yetişir. Yalnızca $x = 8$ için eşittirler.
 :::
 
 ## Parantezin önündeki eksi işareti
@@ -44,7 +44,7 @@ Parantezin önündeki eksi işareti, parantezdeki her terimi $-1$ ile çarpar. B
 $5 - 2(x - 3) = x + 2$ denklemini çözün.
 
 $$
-\begin{aligned} 5 - 2(x - 3) &= x + 2 && \text{denklem} \\ 5 - 2x + 6 &= x + 2 && \text{açın: } -2 \cdot (-3) = 6 \\ 11 - 2x &= x + 2 && \text{benzer terimleri toplayın} \\ 9 &= 3x && \text{iki tarafa da } 2x \text{ ekleyip iki taraftan şunu çıkarın: } 2 \\ x &= 3 && \text{iki tarafı da şu sayıya bölün: } 3 \end{aligned}
+\begin{aligned} 5 - 2(x - 3) &= x + 2 && \text{denklem} \\ 5 - 2x + 6 &= x + 2 && \text{açın: } -2 \cdot (-3) = 6 \\ 11 - 2x &= x + 2 && \text{benzer terimleri toplayın} \\ 9 &= 3x && \text{iki tarafa da } 2x \text{ ekleyin, iki taraftan da } 2 \text{ çıkarın} \\ x &= 3 && \text{iki tarafı da } 3\text{'e bölün} \end{aligned}
 $$
 
 Kontrol: $5 - 2(3 - 3) = 5 - 0 = 5$ ve $3 + 2 = 5$.

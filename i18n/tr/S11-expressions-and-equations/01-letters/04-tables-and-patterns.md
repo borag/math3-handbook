@@ -26,7 +26,7 @@ $3n + 1$ ifadesinin değer tablosu. $n$ 1 artınca değer 3 artar. $n$'nin önü
 
 ## Tablodan resme
 
-Bir tablonun her sütunu bir sayı ikilisidir: $n$ ve değer. Her ikiliyi, $n$ sağa doğru ve değer yukarı doğru olacak şekilde bir nokta olarak çizerseniz @fig:let-points ortaya çıkar. Noktalar bir doğru üzerinde durur. Bunun nedeni tablonun adımıdır: sağa doğru atılan her 1 birimlik adım 3 birim yukarı çıkar ve bu her noktada aynıdır.
+Bir tablonun her sütunu bir sıralı ikilidir: $n$ ve değer. Her ikiliyi, $n$ sağa doğru ve değer yukarı doğru olacak şekilde bir nokta olarak çizerseniz @fig:let-points ortaya çıkar. Noktalar bir doğru üzerinde durur. Bunun nedeni tablonun adımıdır: sağa doğru atılan her 1 birimlik adım 3 birim yukarı çıkar ve bu her noktada aynıdır.
 
 ::: figure fig:let-points {fig=s11-let-points width=0.6}
 $n$ sağa doğru, $3n + 1$ yukarı doğru alınarak $n = 0$ ile $6$ arasında çizilen noktalar. Sağa doğru her $1$ birimlik adım $3$ birim yukarı çıkar, bu yüzden noktalar tek bir doğru üzerinde durur.
@@ -39,7 +39,7 @@ Bir tablonun değerleri her seferinde aynı adımla artıyorsa, bu değerler iç
 ::: example ex:let-find-rule (Bir tablonun kuralını bulun)
 Bir tabloda $n = 1, 2, 3, 4$ sayıları ve $5, 9, 13, 17$ değerleri var. Bu değerler için bir ifade bulun.
 
-Adım 1. Adımı bulun. Değerler her seferinde $4$ artıyor, bu yüzden ifade $4n$ ile başlar.
+Adım 1. Artış miktarını bulun. Değerler her seferinde $4$ artıyor, bu yüzden ifade $4n$ ile başlar.
 
 Adım 2. Karşılaştırın. $n = 1$ için $4n$ ifadesi $4$ eder ama değer $5$'tir. Değer, $4n$'den $1$ fazladır.
 

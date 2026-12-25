@@ -58,7 +58,7 @@ $2(a + b) - a$ ifadesinin $a + 2b$ ifadesine denk olduğunu ispatlayın. İki if
 :::
 
 ::: exercise exr:sam-puzzle-share {level=2}
-Paylaşılacak bilmece. $6, 7, 8$ gibi üç ardışık doğal sayı alın. Ortadakinin karesini alın ve diğer ikisinin çarpımını çıkarın: $49 - 48 = 1$. Üç sayıdan oluşan iki sıra daha deneyin. Sonra ortadaki sayıya $n$ deyin ve sonucun her zaman $1$ olduğunu ispatlayın. @prop:sam-square-of-sum ispatındaki gibi dağılma özelliğini iki kez kullanın.
+Paylaşılacak bulmaca. $6, 7, 8$ gibi üç ardışık doğal sayı alın. Ortadakinin karesini alın ve diğer ikisinin çarpımını çıkarın: $49 - 48 = 1$. Üç sayıdan oluşan iki sıra daha deneyin. Sonra ortadaki sayıya $n$ deyin ve sonucun her zaman $1$ olduğunu ispatlayın. @prop:sam-square-of-sum ispatındaki gibi dağılma özelliğini iki kez kullanın.
 :::
 
 ::: exercise exr:sam-check-chain {level=2}

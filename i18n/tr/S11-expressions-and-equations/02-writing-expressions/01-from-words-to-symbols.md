@@ -57,7 +57,7 @@ Adım 2. Sonraki adımı toplamın tamamına uygulayın. $a + b$'nin tamamını 
 Adım 3. Sayılarla deneyin. $a = 3$ ve $b = 4$ için toplam 7'dir ve 7'nin iki katı 14'tür. İfade $2(3 + 4) = 2 \cdot 7 = 14$ verir. $2a + b$ dizisi $6 + 4 = 10$ verir, demek ki $2a + b$ farklı bir ifadedir: yalnızca $a$'yı iki katına çıkarır.
 :::
 
-Bu bölümün 3. kısmı, @sec:brackets-and-order, parantez gerektiren daha başka söz öbekleri gösterir.
+@sec:brackets-and-order, parantez gerektiren daha başka söz öbekleri gösterir.
 
 ## İfade olmayan bir söz öbeği
 

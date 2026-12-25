@@ -99,7 +99,7 @@ Bir öğrenci $4x + 3 = 15$ denklemini şöyle çözüyor: $4x = 18$, buradan $x
 :::
 
 ::: exercise exr:bal-brick {level=2}
-Paylaşılacak bilmece. Bir tuğlanın ağırlığı, 1 kilogram ile yarım tuğlanın ağırlığının toplamıdır. Bir tuğla kaç kilogramdır? Bir denklem yazın, iki tarafta da hamleler yaparak çözün ve son adımdaki denge terazisini çizin.
+Paylaşılacak bulmaca. Bir tuğlanın ağırlığı, 1 kilogram ile yarım tuğlanın ağırlığının toplamıdır. Bir tuğla kaç kilogramdır? Bir denklem yazın, iki tarafta da hamleler yaparak çözün ve son adımdaki denge terazisini çizin.
 :::
 
 ::: exercise exr:bal-square-proof {level=3}
@@ -132,4 +132,4 @@ $2x + 7 = 3$ denklemini çözün. Sonra kutular ve birimlerden oluşan bir denge
 - Arkadaşınız şöyle diyor: “$5 = 2 + 3$ yanlıştır, çünkü cevap sağa yazılır.” Arkadaşınıza ne söylersiniz? Cevabınızda bir denge terazisi kullanın.
 - Bir denklemin çözümü yok. Bu kötü bir denklem midir, yoksa onu çözen kişi hata mı yapmıştır? $x + 1 = x$ üzerine konuşun.
 - Bir arkadaşınıza, iki tarafa da aynı sayıyı eklemenin çözümleri neden koruduğunu ve iki tarafı da $0$ ile çarpmanın neden korumadığını öğretin. Bir terazi ve bir tablo kullanın.
-- Küçük proje: pazarcının bilmecesindeki gibi, kutular ve birimlerle bir arkadaşınız için bir denge bilmecesi hazırlayın. Önce bir kutunun ağırlığını seçin, sonra dengede duran iki kefe kurun. Arkadaşınızdan iki kefede de hamleler yaparak ağırlığı bulmasını isteyin ve hamleleri birlikte kontrol edin.
+- Küçük proje: pazarcının bulmacasındaki gibi, kutular ve birimlerle bir arkadaşınız için bir denge bulmacası hazırlayın. Önce bir kutunun ağırlığını seçin, sonra dengede duran iki kefe kurun. Arkadaşınızdan iki kefede de hamleler yaparak ağırlığı bulmasını isteyin ve hamleleri birlikte kontrol edin.

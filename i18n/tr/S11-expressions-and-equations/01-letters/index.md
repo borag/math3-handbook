@@ -6,10 +6,10 @@ translator: agent:tr-claude-2026-12
 reviewed_by: "Bora Gonul"
 ---
 
-Bir arkadaşınızla deneyebileceğiniz bir oyun var. Arkadaşınızdan bir sayı tutmasını ve bu sayıyı kimseye söylememesini isteyin. Sonra sayıyı iki katına çıkarmasını, 6 eklemesini, sonucu yarıya bölmesini ve ilk tuttuğu sayıyı çıkarmasını isteyin. Şimdi cevabı söyleyin: 3. Onun sayısını bilmiyorsunuz ama cevabı biliyorsunuz. @fig:let-opening, gizli sayının yerine bir kutu koyarak oyunun neden işe yaradığını gösteriyor.
+Bir arkadaşınızla deneyebileceğiniz bir oyun var. Arkadaşınızdan bir sayı tutmasını ve bu sayıyı kimseye söylememesini isteyin. Sonra sayıyı iki katına çıkarmasını, 6 eklemesini, sonucu 2'ye bölmesini ve ilk tuttuğu sayıyı çıkarmasını isteyin. Şimdi cevabı söyleyin: 3. Onun sayısını bilmiyorsunuz ama cevabı biliyorsunuz. @fig:let-opening, gizli sayının yerine bir kutu koyarak oyunun neden işe yaradığını gösteriyor.
 
 ::: figure fig:let-opening {fig=s11-let-opening width=0.9}
-“Bir sayı tutun” oyunu resimlerle. Kutu gizli sayı $n$'yi tutar ve her küçük kare 1'dir. Son adımdan sonra yalnızca üç kare kalır, bu yüzden kutudaki her sayı için cevap 3'tür.
+“Bir sayı tutun” oyunu resimlerle. Kutunun içinde gizli sayı $n$ vardır ve her küçük kare 1'dir. Son adımdan sonra yalnızca üç kare kalır, bu yüzden kutudaki her sayı için cevap 3'tür.
 :::
 
 Bu bölümde kutuyu bir harfle yazmayı öğreneceksiniz. Bir sayının yerine geçen bir harf, bütün sayılardan aynı anda söz etmenizi sağlar. Harflerle bir kural yazabilir, bu kuralla her sayı için hesap yapabilir ve bir örüntünün neden sonsuza kadar sürdüğünü görebilirsiniz.

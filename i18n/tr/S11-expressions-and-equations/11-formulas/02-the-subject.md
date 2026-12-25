@@ -18,7 +18,7 @@ Sayıları formülde yerlerine koyarız: $24 = 6w$. Burada tek bilinmeyenli bir 
 Bir formülün bir tarafında, genellikle sol tarafında, tek başına duran harf, formülün **yalnız bırakılan değişken**idir. Bir formülü, başka bir harfin yalnız bırakılan değişken olduğu denk bir formüle dönüştürmeye **değişkeni yalnız bırakmak** denir.
 :::
 
-$A = lw$ formülünde yalnız bırakılan değişken $A$'dır. $F = 1.8C + 32$ formülünde yalnız bırakılan değişken $F$'dir. Diğer harfleri bildiğinizde formül, yalnız bırakılan değişkeni verir. Başka bir harfi bulmak için değişkeni yalnız bırakırsınız.
+$A = lw$ formülünde yalnız bırakılan değişken $A$'dır. $F = 1.8C + 32$ formülünde yalnız bırakılan değişken $F$'dir. Diğer harfleri bildiğinizde formül, yalnız bırakılan değişkeni verir. Başka bir harfi bulmak için o harfi yalnız bırakırsınız.
 
 ## Harfler ve sayılar yan yana
 
@@ -30,12 +30,12 @@ Aynı adımlar sayılarla ve harflerle. (a) Başlangıç. (b) İki tarafı da $w
 
 Böylece $w = \frac{A}{l}$ elde edilir. Halı için, önceki gibi, $w = \frac{24}{6} = 4$ m bulunur. Şeklin her satırında iki sütun da aynı biçimdedir. “İki tarafı da $l$'ye bölün” adımı için $l \ne 0$ gerekir; “5'e bölün” adımı için $5 \ne 0$ gerektiği gibi. Bir dikdörtgende $l > 0$ olduğundan bu adım yapılabilir.
 
-## Adımları ters sırayla geri alın
+## Ters işlemleri ters sırayla yapın
 
-$F = 1.8C + 32$ formülü $C$'den $F$'yi iki adımda verir: önce $1.8$ ile çarpar, sonra $32$ ekler. $C$'yi geri bulmak için adımları ters işlemlerle ve ters sırayla geri alırız. @fig:for-temp-machine iki makine sırasını gösteriyor.
+$F = 1.8C + 32$ formülü $C$'den $F$'yi iki adımda verir: önce $1.8$ ile çarpar, sonra $32$ ekler. $C$'yi yeniden bulmak için adımların ters işlemlerini ters sırayla yaparız. @fig:for-temp-machine iki makine sırasını gösteriyor.
 
 ::: figure fig:for-temp-machine {fig=s11-for-temp-machine width=0.75}
-(a) $F = 1.8C + 32$ formülü iki makine olarak ve onları ters sırayla geri alan makineler. (b) $C = 100$ için iki sıra: ileri yönde $212$, geri yönde $100$.
+(a) $F = 1.8C + 32$ formülü iki makine olarak ve bunların ters işlemlerini ters sırayla yapan makineler. (b) $C = 100$ için iki sıra: ileri yönde $212$, geri yönde $100$.
 :::
 
 ::: example ex:for-temp-subject (C değişkenini yalnız bırakın)
@@ -69,14 +69,14 @@ $F = 1.8C + 32$ için $a = 1.8$ ve $b = 32$ alın. Önerme yine $C = \frac{F - 3
 $P = 2l + 2w$ formülünde $w$ değişkenini yalnız bırakın.
 
 $$
-\begin{aligned} P&=2l+2w&& \text{başlangıç}\\ P-2l&=2w&& \text{çıkarma: } 2l\\ \frac{P-2l}{2}&=w&& \text{2'ye bölme}\\ w&=\frac{P-2l}{2}&& \text{çevirme} \end{aligned}
+\begin{aligned} P&=2l+2w&& \text{başlangıç}\\ P-2l&=2w&& 2l \text{ çıkarma}\\ \frac{P-2l}{2}&=w&& \text{2'ye bölme}\\ w&=\frac{P-2l}{2}&& \text{çevirme} \end{aligned}
 $$
 
 @fig:for-rectangle ile deneyin: $P = 16$ ve $l = 5$ için $w = \frac{16 - 10}{2} = 3$ olur. Bu doğrudur.
 :::
 
-::: pitfall pit:for-wrong-order (Önce son adımı geri alın)
-Bazı öğrenciler $C = \frac{F}{1.8} - 32$ yazar. Bu yazım önce çarpmayı, en son da toplamayı geri alır. Sıra yanlıştır. $F = 212$ ile deneyin: $\frac{212}{1.8} - 32 \approx 85.8$ bulursunuz; bu $100$ değildir. $F = 1.8C + 32$ formülünde son adım “32 ekleme”dir, bu yüzden geri dönüşteki ilk adım “32 çıkarma”dır.
+::: pitfall pit:for-wrong-order (Önce son adımın ters işlemini yapın)
+Bazı öğrenciler $C = \frac{F}{1.8} - 32$ yazar. Bu yazımda önce çarpmanın, en son da toplamanın ters işlemi yapılır. Sıra yanlıştır. $F = 212$ ile deneyin: $\frac{212}{1.8} - 32 \approx 85.8$ bulursunuz; bu $100$ değildir. $F = 1.8C + 32$ formülünde son adım “32 ekleme”dir, bu yüzden geri dönüşteki ilk adım “32 çıkarma”dır.
 :::
 
 ::: check chk:for-subject

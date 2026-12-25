@@ -9,7 +9,7 @@ reviewed_by: "Bora Gonul"
 Ayşe ve Tom çıkartma biriktiriyor. Tom'un Ayşe'den 3 fazla çıkartması var ve ikisinin toplam 25 çıkartması var. Ayşe'nin kaç çıkartması var? Ayşe'nin çıkartma sayısını bilmiyorsunuz, bu yüzden ona $n$ deyin. Bölüm 1'deki @fig:let-bags bir sayıyı kutu olarak çizmişti. Burada ise onu @fig:wri-opening içindeki gibi bir şerit olarak çiziyoruz.
 
 ::: figure fig:wri-opening {fig=s11-wri-opening width=0.7}
-Ayşe'nin $n$ çıkartması var. Tom'un şeridi, Ayşe'nin şeridinin uzunluğu artı 3'tür. Şeritler birlikte $2n + 3$ eder ve hikâye bunun $25$ olduğunu söyler. 3'ü çıkarıp kalanı yarıya bölün: Ayşe'nin $11$ çıkartması vardır.
+Ayşe'nin $n$ çıkartması var. Tom'un şeridi, Ayşe'nin şeridinin uzunluğu artı 3'tür. Şeritler birlikte $2n + 3$ eder ve hikâye bunun $25$ olduğunu söyler. 3'ü çıkarıp kalanı 2'ye bölün: Ayşe'nin $11$ çıkartması vardır.
 :::
 
 Resim sözcükleri bir ifadeye, $2n + 3$'e dönüştürür ve sonra sayıyı bulmanıza yardım eder. Bu bölümde sözcükleri özenle ifadelere dönüştürmeyi öğreneceksiniz: hangi sayının önce geldiğini, parantezlerin nereye konacağını ve bir şeridin bütün hikâyeyi nasıl gösterebileceğini.

@@ -18,7 +18,7 @@ Bu işaretler hemen yaygınlaşmadı. Yıllarca yazarlar “büyük” ve “kü
 
 ## Buradan nereye
 
-Eşitsizlikler ileriki matematiğin her yerinde karşımıza çıkar. Bölüm 12'de hiç çözümü olmayan ya da her sayının çözüm olduğu denklemlerle karşılaşacaksınız. Eşitsizlikler de aynı biçimlerde davranabilir. Sonraki ciltlerde, @sec:solving-inequalities içindeki karşı örnekte olduğu gibi $x^2$ içeren eşitsizlikler ve iki harfli eşitsizlikler çözülür. İki harfli eşitsizliklerin çözüm kümeleri düzlemdeki bölgelerdir. Eşitsizlikler ayrıca bir sayının başka bir sayıya ne kadar yakın olduğunu söyler ve limitlerin incelenmesinin başlangıcı da budur. Lean kütüphanesi Mathlib'de @prop:ine-moves içindeki işlemler, sıralı cisimlerle ilgili lemmalardır. Oradaki `linarith` adlı araç, bu bölümde yaptığınız türden doğrusal adım zincirlerini kontrol eder [@mathlib2026].
+Eşitsizlikler ileriki matematiğin her yerinde karşımıza çıkar. Bölüm 12'de hiç çözümü olmayan ya da her sayının çözüm olduğu denklemlerle karşılaşacaksınız. Eşitsizlikler de aynı biçimlerde davranabilir. Sonraki ciltlerde, @sec:solving-inequalities içindeki $x^2 < 4$ örneğinde olduğu gibi $x^2$ içeren eşitsizlikler ve iki harfli eşitsizlikler çözülür. İki harfli eşitsizliklerin çözüm kümeleri düzlemdeki bölgelerdir. Eşitsizlikler ayrıca bir sayının başka bir sayıya ne kadar yakın olduğunu söyler ve limitlerin incelenmesinin başlangıcı da budur. Lean kütüphanesi Mathlib'de @prop:ine-moves içindeki işlemler, sıralı cisimlerle ilgili lemmalardır. Oradaki `linarith` adlı araç, bu bölümde yaptığınız türden doğrusal adım zincirlerini kontrol eder [@mathlib2026].
 
 ## Başka kitaplar
 

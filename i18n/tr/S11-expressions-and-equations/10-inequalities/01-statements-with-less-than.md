@@ -39,7 +39,7 @@ Buna göre “$2x + 3 < 11$”, $x$ içeren bir eşitsizliktir. $x = 3$ için do
 $x = 2$ gibi bir denklemin tek çözümü vardır. $x < 2$ eşitsizliğinin ise pek çok çözümü vardır: $1$, $0$, $-7$, $1.9$ ve $1.999$ sayılarının hepsi çözümdür. Hiçbir liste bunların hepsini içeremez, bu yüzden onları çizeriz. @fig:ine-four-signs, $2$ sayısıyla kurulan dört eşitsizliği gösterir.
 
 ::: figure fig:ine-four-signs {fig=s11-ine-four-signs width=0.6}
-$x < 2$, $x > 2$, $x \le 2$ ve $x \ge 2$ eşitsizliklerinin çözüm kümeleri. Her küme, $2$'den başlayan bir ışındır. Açık nokta, $2$'nin çözüm olmadığını gösterir. Kapalı nokta, $2$'nin çözüm olduğunu gösterir.
+$x < 2$, $x > 2$, $x \le 2$ ve $x \ge 2$ eşitsizliklerinin çözüm kümeleri. Her küme, $2$'den başlayan bir ışındır. İçi boş nokta, $2$'nin çözüm olmadığını gösterir. İçi dolu nokta, $2$'nin çözüm olduğunu gösterir.
 :::
 
 ::: example ex:ine-read-set (Bir çözüm kümesini okuyun)
@@ -47,7 +47,7 @@ $-3$, $0$, $2$, $2.5$ ve $10$ sayılarından hangileri $x \ge 2$ eşitsizliğini
 
 Adım 1. Her sayıyı deneyin: $-3 \ge 2$ yanlıştır, $0 \ge 2$ yanlıştır, $2 \ge 2$ doğrudur, $2.5 \ge 2$ doğrudur, $10 \ge 2$ doğrudur.
 
-Adım 2. Çözümler $2$, $2.5$ ve $10$'dur. Bunlar @fig:ine-four-signs içindeki $x \ge 2$ ışını üzerinde yer alır ve $2$, kapalı noktanın altında bulunur.
+Adım 2. Çözümler $2$, $2.5$ ve $10$'dur. Bunlar @fig:ine-four-signs içindeki $x \ge 2$ ışını üzerinde yer alır ve $2$, içi dolu noktanın altında bulunur.
 :::
 
 ## Sayıları bir tabloda deneyin
@@ -62,8 +62,8 @@ Tablo yalnızca yedi sayıyı dener. Aralarında $3.5$ gibi başka çözümler d
 
 Şunlar eşitsizlik değildir. $2x + 1 = 9$ cümlesi bir denklemdir. $2x + 1$ dizisi bir [[expression|ifade]]dir: karşılaştırma işareti yoktur, bu yüzden doğru ya da yanlış olmaz. $5 < 3$ cümlesi ise bir eşitsizliktir, ama harf içermez ve yanlıştır.
 
-::: pitfall pit:ine-open-closed (Açık nokta mı, kapalı nokta mı)
-$x < 2$ eşitsizliğinin çözüm kümesi $2$'yi içermez, çünkü $2 < 2$ yanlıştır. $2$'de açık bir nokta çizin. $x \le 2$ eşitsizliğinin çözüm kümesi $2$'yi içerir, çünkü $2 \le 2$ doğrudur. Kapalı bir nokta çizin. Karar vermek için uçtaki sayıyı eşitsizlikte yerine koyun ve kontrol edin.
+::: pitfall pit:ine-open-closed (İçi boş mu, içi dolu mu)
+$x < 2$ eşitsizliğinin çözüm kümesi $2$'yi içermez, çünkü $2 < 2$ yanlıştır. $2$'de içi boş bir nokta çizin. $x \le 2$ eşitsizliğinin çözüm kümesi $2$'yi içerir, çünkü $2 \le 2$ doğrudur. İçi dolu bir nokta çizin. Karar vermek için uçtaki sayıyı eşitsizlikte yerine koyun ve kontrol edin.
 :::
 
 ::: pitfall pit:ine-read-backward (Harften başlayarak okuyun)

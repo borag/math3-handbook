@@ -84,11 +84,11 @@ Bir öğrenci $4x + 12 = 28$ denkleminin iki tarafını da 4'e bölüyor ve $x +
 :::
 
 ::: exercise exr:und-puzzle-share {level=2}
-Paylaşılacak bilmece. Bir arkadaşınızdan bir sayı tutmasını, onu 5 ile çarpmasını, 7 eklemesini ve sonucu size söylemesini isteyin. Adımları geri alarak sayıyı bulun.
+Paylaşılacak bulmaca. Bir arkadaşınızdan bir sayı tutmasını, onu 5 ile çarpmasını, 7 eklemesini ve sonucu size söylemesini isteyin. Adımların ters işlemlerini sondan başa doğru yaparak sayıyı bulun.
 
 1. Sonuç 42. Sayı kaçtı?
 2. Herhangi bir $r$ sonucundan sayıyı veren bir kural yazın.
-3. Arkadaşınız için üç adımlı bir bilmece hazırlayın. Ondan, geri alma yoluyla sizin sayınızı bulmasını isteyin.
+3. Arkadaşınız için üç adımlı bir bulmaca hazırlayın. Ondan, ters işlemleri kullanarak sizin sayınızı bulmasını isteyin.
 :::
 
 ::: exercise exr:und-machine-design {level=3}
@@ -108,11 +108,11 @@ Bir dikdörtgenin uzun kenarı, kısa kenarından 3 cm uzundur. Çevresi 46 cm'd
 :::
 
 ::: exercise exr:und-false-position {level=3}
-Her problemi, Ahmes'in yaptığı gibi tahmin ve ölçekleme ile çözün.
+Her problemi, Ahmes'in yaptığı gibi bir tahminle başlayıp tahmini aynı oranda büyüterek çözün.
 
 1. Bir miktar ve onun üçte biri 20 eder. Miktarı bulun.
 2. Bir miktar, onun yarısı ve dörtte biri 21 eder. Miktarı bulun.
-3. Tahmin ve ölçekleme neden $3x + 2 = 20$ için yanlış bir cevap verir? $x = 1$ tahminiyle deneyin.
+3. Tahmini aynı oranda büyütmek neden $3x + 2 = 20$ için yanlış bir cevap verir? $x = 1$ tahminiyle deneyin.
 :::
 
 ::: exercise exr:und-zero {level=3}
@@ -134,4 +134,4 @@ $a \ne 0$ olsun. Bir öğrenci $ax + b = c$ denklemini yanlış sırayla çözü
 - Arkadaşınız şöyle diyor: “Bir denklemi çözmek için tersini yapmak gerekir.” Bu yeterli mi? Adımların sırası ve 0 ile çarpma üzerine konuşun.
 - Neden ilk denklemde yapılan bir kontrol, son satırda yapılan bir kontrolden daha fazla hatayı bulur?
 - Bir arkadaşınıza $3x + 5 = 20$ denklemini iki sıra makineyle nasıl çözeceğini öğretin. Sonra ondan $2x - 1 = 9$ denklemini çözmesini ve her adımı size açıklamasını isteyin.
-- Küçük proje: arkadaşlarınızdan ya da ailenizden beş “Bir sayı tuttum” bilmecesi toplayın. Her birini bir denklem olarak yazın, geri alarak çözün ve makinelerin ileri ve geri sıralarını gösteren bir poster hazırlayın.
+- Küçük proje: arkadaşlarınızdan ya da ailenizden beş “Bir sayı tuttum” bulmacası toplayın. Her birini bir denklem olarak yazın, ters işlemlerle çözün ve makinelerin ileri ve geri sıralarını gösteren bir poster hazırlayın.

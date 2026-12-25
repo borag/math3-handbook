@@ -6,9 +6,9 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: "Bora Gonul"
 ---
 
-- Bilinmeyen iki tarafta da olduğunda, iki taraftan da aynı sayıda bilinmeyen çıkarın. Böylece bilinmeyen yalnızca bir tarafta kalır.
+- Bilinmeyen iki tarafta da olduğunda, iki taraftan da aynı $x$'li terimi çıkarın. Böylece bilinmeyen yalnızca bir tarafta kalır.
 - İki tarafa da aynı işlemi uygulamak, aynı çözümlere sahip denk bir denklem verir. Bu, $x$'li bir terim eklediğinizde ya da çıkardığınızda da doğrudur.
-- Terazi yöntemi: iki taraftan da, az olan taraftaki kadar bilinmeyen çıkarın; sonra birimleri çıkarın ve kalan bilinmeyen sayısına bölün.
+- Terazi yöntemi: iki taraftan da katsayısı küçük olan $x$'li terimi çıkarın; sonra birimleri çıkarın ve $x$'in katsayısına bölün.
 - Birinci dereceden denklem $ax + b = cx + d$ biçimindedir ya da her iki tarafı sadeleştirildiğinde bu biçimi alır.
 - $a \ne c$ ise $ax + b = cx + d$ denkleminin tam olarak bir çözümü vardır: $x = \frac{d - b}{a - c}$. Bu çözüm bir kesir ya da negatif bir sayı olabilir.
 - Bir terim, işaretini değiştirerek diğer tarafa geçebilir. Bu, iki tarafa da aynı terimi eklemenin kısa yoludur.

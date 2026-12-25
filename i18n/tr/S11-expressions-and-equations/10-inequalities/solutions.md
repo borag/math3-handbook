@@ -14,15 +14,15 @@ reviewed_by: "Bora Gonul"
 :::
 
 ::: answer chk:ine-moves
-1. $-6 > -14$. $-2$ sayısı negatif olduğu için işaretin yönü değişir.
+1. $-6 > -14$. $-2$ sayısı negatif olduğu için eşitsizliğin yönü değişir.
 2. $\frac{x}{-4} \le -1$, yani $-\frac{x}{4} \le -1$.
-3. $-5$'e bölün ve işaretin yönünü değiştirin: $x < -4$. $x = -5$ için kontrol edin: $25 > 20$ doğrudur.
-4. Hayır. $10$ çıkarınca $-11 < -8$ elde edilir ve işaretin yönü değişmez.
+3. $-5$'e bölün ve eşitsizliğin yönünü değiştirin: $x < -4$. $x = -5$ için kontrol edin: $25 > 20$ doğrudur.
+4. Hayır. $10$ çıkarınca $-11 < -8$ elde edilir ve eşitsizliğin yönü değişmez.
 :::
 
 ::: answer chk:ine-solve
 1. $4x \le 16$, buradan $x \le 4$. $4$'te içi dolu bir nokta ve sola uzanan bir ışın çizin.
-2. $-3x > -6$. $-3$'e bölün ve işaretin yönünü değiştirin: $x < 2$.
+2. $-3x > -6$. $-3$'e bölün ve eşitsizliğin yönünü değiştirin: $x < 2$.
 3. $4x$ çıkarın: $-2x - 5 \ge 1$. $5$ ekleyin: $-2x \ge 6$. $-2$'ye bölün: $x \le -3$. Önce $2x$ ve $1$ de çıkarabilirsiniz: $-6 \ge 2x$, buradan $x \le -3$.
 4. Evet. $3 \cdot 4.9 - 4 = 10.7$ ve $10.7 < 11$. Bu sonuç $4.9 < 5$ eşitsizliğinden de çıkar.
 :::
@@ -36,7 +36,7 @@ reviewed_by: "Bora Gonul"
 
 ::: answer chk:ine-limits
 1. Kütle $m$ kilogram ise $m \le 23$.
-2. $3p \le 20$, buradan $p \le 6.66$ ve biraz fazlası. $18$ avroya $6$ kalem alabilirsiniz. Yedi kalem $21$ avro tutar.
+2. $3p \le 20$, buradan $p \le 6.66$ ve biraz fazlası. $18$ liraya $6$ kalem alabilirsiniz. Yedi kalem $21$ lira tutar.
 3. $29 + 3w \ge 45$, buradan $3w \ge 16$ ve $w \ge 5.33$ ve biraz fazlası. Yukarı yuvarlayın: $6$ hafta sonra. Kontrol: $5$ hafta sonra kulübün $44$ üyesi, $6$ hafta sonra $47$ üyesi olur.
 :::
 
@@ -61,21 +61,21 @@ reviewed_by: "Bora Gonul"
 :::
 
 ::: solution exr:ine-negative-step
-(a) $-1$ ile çarpın ve işaretin yönünü değiştirin: $x > -4$. $x = 0$ için kontrol edin: $0 < 4$ doğrudur.
+(a) $-1$ ile çarpın ve eşitsizliğin yönünü değiştirin: $x > -4$. $x = 0$ için kontrol edin: $0 < 4$ doğrudur.
 
-(b) $-5$'e bölün ve işaretin yönünü değiştirin: $x \le -3$. $x = -4$ için kontrol edin: $20 \ge 15$ doğrudur.
+(b) $-5$'e bölün ve eşitsizliğin yönünü değiştirin: $x \le -3$. $x = -4$ için kontrol edin: $20 \ge 15$ doğrudur.
 
-(c) $-2$ ile çarpın ve işaretin yönünü değiştirin: $x < -6$. $x = -8$ için kontrol edin: $-\frac{-8}{2} = 4$ ve $4 > 3$ doğrudur.
+(c) $-2$ ile çarpın ve eşitsizliğin yönünü değiştirin: $x < -6$. $x = -8$ için kontrol edin: $-\frac{-8}{2} = 4$ ve $4 > 3$ doğrudur.
 :::
 
 ::: solution exr:ine-find-error
-1\. adım doğrudur. 2. adımda öğrenci $-2$'ye bölüyor ve işaretin yönünü değiştirmiyor. $x = 0$ ile deneyin: ilk eşitsizlik $4 > 10$ verir ve bu yanlıştır, ama cevaptaki $0 > -3$ eşitsizliği doğrudur. Demek ki cevap, çözüm olmayan bir sayı içeriyor. $-2$'ye bölmek işaretin yönünü değiştirir: $x < -3$. $x = -4$ için kontrol edin: $4 + 8 = 12$ ve $12 > 10$ doğrudur.
+1\. adım doğrudur. 2. adımda öğrenci $-2$'ye bölüyor ve eşitsizliğin yönünü değiştirmiyor. $x = 0$ ile deneyin: ilk eşitsizlik $4 > 10$ verir ve bu yanlıştır, ama cevaptaki $0 > -3$ eşitsizliği doğrudur. Demek ki cevap, çözüm olmayan bir sayı içeriyor. $-2$'ye bölmek eşitsizliğin yönünü değiştirir: $x < -3$. $x = -4$ için kontrol edin: $4 + 8 = 12$ ve $12 > 10$ doğrudur.
 :::
 
 ::: solution exr:ine-two-step
 (a) $2x \le -6$, buradan $x \le -3$: $-3$'te içi dolu bir nokta ve sola uzanan bir ışın.
 
-(b) $-3x > 6$. $-3$'e bölün ve işaretin yönünü değiştirin: $x < -2$. $-2$'de içi boş bir nokta ve sola uzanan bir ışın.
+(b) $-3x > 6$. $-3$'e bölün ve eşitsizliğin yönünü değiştirin: $x < -2$. $-2$'de içi boş bir nokta ve sola uzanan bir ışın.
 
 (c) $\frac{x}{4} \ge 3$, buradan $x \ge 12$: $12$'de içi dolu bir nokta ve sağa uzanan bir ışın.
 :::
@@ -97,19 +97,19 @@ reviewed_by: "Bora Gonul"
 :::
 
 ::: solution exr:ine-taxi
-Ücret $3 + 2k$ ve en fazla $20$'dir: $3 + 2k \le 20$. Buradan $2k \le 17$ ve $k \le 8.5$. $8$ tam kilometre yolculuk yapabilirsiniz. Kontrol: $3 + 16 = 19 \le 20$ ve $3 + 18 = 21 > 20$.
+Ücret $3 + 2k$ lira ve en fazla $20$ liradır: $3 + 2k \le 20$. Buradan $2k \le 17$ ve $k \le 8.5$. $8$ tam kilometre yolculuk yapabilirsiniz. Kontrol: $3 + 16 = 19 \le 20$ ve $3 + 18 = 21 > 20$.
 :::
 
 ::: solution exr:ine-puzzle-share
-$3n + 4 > 25$ eşitsizliğinden: $3n > 21$, buradan $n > 7$. $2n - 1 < 17$ eşitsizliğinden: $2n < 18$, buradan $n < 9$. $7 < n < 9$ koşulunu sağlayan doğal sayı $8$'dir. Kontrol: $28 > 25$ ve $15 < 17$. Bu tür iyi bir bilmece, ışınları tek bir doğal sayı içeren bir doğru parçasında kesişen iki eşitsizlikten oluşur.
+$3n + 4 > 25$ eşitsizliğinden: $3n > 21$, buradan $n > 7$. $2n - 1 < 17$ eşitsizliğinden: $2n < 18$, buradan $n < 9$. $7 < n < 9$ koşulunu sağlayan doğal sayı $8$'dir. Kontrol: $28 > 25$ ve $15 < 17$. Bu tür iyi bir bulmaca, ışınları tek bir doğal sayı içeren bir doğru parçasında kesişen iki eşitsizlikten oluşur.
 :::
 
 ::: solution exr:ine-pocket
-$w$ hafta sonra Lea'nın $35 + 6w$ avrosu olur. $35 + 6w > 100$ olması gerekir. Buradan $6w > 65$ ve $w > 10.83$ ve biraz fazlası. Yukarı yuvarlayın: $11$ hafta. Kontrol: $10$ hafta sonra $95$ avrosu, $11$ hafta sonra $101$ avrosu olur.
+$w$ hafta sonra Lea'nın $35 + 6w$ lirası olur. $35 + 6w > 100$ olması gerekir. Buradan $6w > 65$ ve $w > 10.83$ ve biraz fazlası. Yukarı yuvarlayın: $11$ hafta. Kontrol: $10$ hafta sonra $95$ lirası, $11$ hafta sonra $101$ lirası olur.
 :::
 
 ::: solution exr:ine-plans
-$v$ ziyaret için kart $30 + 2v$ avro, kartsız ziyaretler $5v$ avro tutar. Kartın daha ucuz olması için $30 + 2v < 5v$ gerekir. $2v$ çıkarın: $30 < 3v$. Buradan $v > 10$ ve en küçük doğal sayı $11$'dir. Kontrol: $10$ ziyarette ikisi de $50$ avro tutar. $11$ ziyarette kart $52$ avro, diğer seçenek $55$ avro tutar.
+$v$ ziyaret için kart $30 + 2v$ lira, kartsız ziyaretler $5v$ lira tutar. Kartın daha ucuz olması için $30 + 2v < 5v$ gerekir. $2v$ çıkarın: $30 < 3v$. Buradan $v > 10$ ve en küçük doğal sayı $11$'dir. Kontrol: $10$ ziyarette ikisi de $50$ lira tutar. $11$ ziyarette kart $52$ lira, diğer seçenek $55$ lira tutar.
 :::
 
 ::: solution exr:ine-why-turn

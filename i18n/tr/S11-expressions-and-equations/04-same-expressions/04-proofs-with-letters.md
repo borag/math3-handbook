@@ -9,7 +9,7 @@ reviewed_by: "Bora Gonul"
 İki öğrenci, yan yana duran $n$ karedeki kibritleri sayıyor. Sara her kare için 4 kibrit sayar, bu da $4n$ verir. Sonra her paylaşılan kenarın iki kez sayıldığını fark eder. $n - 1$ paylaşılan kenar vardır, bu yüzden bunları bir kez çıkarır ve $4n - (n - 1)$ elde eder. Tom sol kenar için 1 kibrit ve her kare için 3 kibrit daha sayar, bu da $3n + 1$ verir. @fig:sam-shared, $n = 4$ durumunu gösteriyor.
 
 ::: figure fig:sam-shared {fig=s11-sam-shared width=0.45}
-Yan yana 4 kare. $4 \cdot 4$ sayımı her paylaşılan kibriti iki kez sayar. Paylaşılan $4 - 1 = 3$ kibrit bir kez çıkarılınca 13 elde edilir; bu, sıradaki kibrit sayısıdır.
+Yan yana 4 kare. $4 \cdot 4$ sayımı her paylaşılan kibriti iki kez sayar. Paylaşılan $4 - 1 = 3$ kibrit bir kez çıkarılınca 13 elde edilir; bu, sıradaki kibritlerin sayısıdır.
 :::
 
 İki sayım da $n = 4$ için 13 verir. Bu iki ifade denk midir? İkisi de birinci dereceden ifadedir, bu yüzden iki değer testi işe yarar. Harflerle yapılan bir ispat ise birinci dereceden olsun ya da olmasın her ifade için geçerlidir, bu yüzden burada onu kullanırız.
@@ -61,7 +61,7 @@ $(a + b)^2$, $(a + b)(a + b)$ demektir. İlk parantez için dağılma özelliği
 Kenarı $a + b$ olan bir karenin alan modeli. Dört parçası vardır: $a^2$, iki $ab$ dikdörtgeni ve $b^2$.
 :::
 
-Bölüm 1'deki oyun da bir zincirdir. $n$ tutun, iki katını alın, 6 ekleyin, yarıya bölün ve $n$'yi çıkarın. Harflerle bu, $\frac{2n + 6}{2} - n$ olur. $2n + 6$ ifadesini yarıya bölmek $n + 3$ verir ve $n + 3 - n = 3$ olur. Demek ki ifade, her $n$ sayısı için $3$'e denktir.
+Bölüm 1'deki oyun da bir zincirdir. $n$ tutun, iki katını alın, 6 ekleyin, 2'ye bölün ve $n$'yi çıkarın. Harflerle bu, $\frac{2n + 6}{2} - n$ olur. $2n + 6$ ifadesini 2'ye bölmek $n + 3$ verir ve $n + 3 - n = 3$ olur. Demek ki ifade, her $n$ sayısı için $3$'e denktir.
 
 ::: pitfall pit:sam-minus-bracket (Parantezin önünde eksi)
 Bir öğrenci $4n - (n - 1) = 4n - n - 1 = 3n - 1$ yazar. $n = 1$ için kontrol edin: ilk ifade $4 - 0 = 4$ eder ama $3n - 1$ ifadesi $2$ eder. Parantezin önündeki eksi işareti, $n - 1$ ifadesinin tamamını çıkarır. $-1$ çıkarmak $1$ eklemekle aynıdır, bu yüzden doğru satır $4n - n + 1$ olur.

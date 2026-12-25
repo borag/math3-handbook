@@ -9,7 +9,7 @@ reviewed_by: "Bora Gonul"
 Bir yolculuk $120$ km uzunluğunda. Yolculuğun süresi hıza bağlıdır. Saatte $60$ km hızla $2$ saat, saatte $40$ km hızla $3$ saat sürer. @fig:for-speed-table başka hızları da gösteriyor.
 
 ::: figure fig:for-speed-table {fig=s11-for-speed-table width=0.85}
-$120$ km'lik bir yolculukta, km/saat cinsinden $v$ hızı ve saat cinsinden $t$ süresi. Her sütunda $v \cdot t = 120$. $v = 0$ için bir süre yoktur: araba asla varmaz.
+$120$ km'lik bir yolculukta, km/sa cinsinden $v$ hızı ve saat cinsinden $t$ süresi. Her sütunda $v \cdot t = 120$. $v = 0$ için bir süre yoktur: araba asla varmaz.
 :::
 
 Hız, yolun süreye bölümüdür: $v = \frac{d}{t}$. Tablonun her sütununda $v \cdot t = 120$. Demek ki süre, yolun hıza bölümüdür: $t = \frac{120}{v}$. Şimdi bu değişkeni yalnız bırakma işlemini harflerle gösterelim.
@@ -18,7 +18,7 @@ Hız, yolun süreye bölümüdür: $v = \frac{d}{t}$. Tablonun her sütununda $v
 $v = \frac{d}{t}$ formülünde $t$ değişkenini yalnız bırakın. Burada $t > 0$ ve $v > 0$.
 
 $$
-\begin{aligned} v&=\frac{d}{t}&& \text{başlangıç}\\ vt&=d&& \text{şununla çarpın: } t\\ t&=\frac{d}{v}&& \text{şuna bölün: } v \end{aligned}
+\begin{aligned} v&=\frac{d}{t}&& \text{başlangıç}\\ vt&=d&& \text{iki tarafı da } t \text{ ile çarpın}\\ t&=\frac{d}{v}&& \text{iki tarafı da } v \text{'ye bölün} \end{aligned}
 $$
 
 Tabloyla deneyin: $d = 120$ ve $v = 40$ değerleri $t = \frac{120}{40} = 3$ verir. Sağ tarafı kapatın ve adımları yeniden yapın.
@@ -48,7 +48,7 @@ Birçok öğrenci @fig:for-triangle içindeki üçgeni çizer. Yalnız bırakmak
 Üçgen hatırlamanıza yardım eder ama gerekçe değildir. Gerekçe, ispattaki iki işlemdir: iki tarafı çarpmak ve iki tarafı bölmek. Üçgen yalnızca $d = vt$ ya da $A = lw$ gibi iki harfin bir çarpımını içeren formüllerde işe yarar. $F = 1.8C + 32$ için işe yaramaz, çünkü bu formülde ayrıca bir sayı eklenir. İki tarafa uygulanan işlemler her formülde işe yarar.
 
 ::: pitfall pit:for-divide-zero (0 olabilen bir harfe bölmeyin)
-Şu yanlış akıl yürütmeye bakın: $0 \cdot 2 = 0 \cdot 5$, öyleyse iki tarafı da $0$'a bölün ve $2 = 5$ elde edin. Yanlış adım $0$'a bölmedir. İki tarafı da bir harfe böldüğünüzde bu harf $0$ olmamalıdır. $A = lw$ formülünden $w = \frac{A}{l}$ sonucunu yalnızca $l \ne 0$ için çıkarabiliriz. Yolculukta, @fig:for-speed-table içindeki son sütunun gösterdiği gibi, $t = \frac{120}{v}$ ifadesinin $v = 0$ için değeri yoktur.
+Şu yanlış akıl yürütmeye bakın: $0 \cdot 2 = 0 \cdot 5$, öyleyse iki tarafı da $0$'a bölün ve $2 = 5$ elde edin. Yanlış adım $0$'a bölmedir. İki tarafı da bir harfe böldüğünüzde bu harf $0$ olmamalıdır. $A = lw$ formülünden $w = \frac{A}{l}$ sonucunu yalnızca $l \ne 0$ için çıkarabiliriz. Yolculukta, @fig:for-speed-table içindeki son sütunun gösterdiği gibi, $t = \frac{120}{v}$ ifadesi $v = 0$ için tanımsızdır.
 :::
 
 ::: pitfall pit:for-wrong-inverse (Doğru ters işlemi kullanın)
@@ -59,7 +59,7 @@ Bazı öğrenciler $v = \frac{d}{t}$ ifadesinden $t = dv$ ya da $t = \frac{v}{d}
 $a$ ve $b$ notlarının ortalaması $m = \frac{a + b}{2}$'dir. $b$ değişkenini yalnız bırakın.
 
 $$
-\begin{aligned} m&=\frac{a+b}{2}&& \text{başlangıç}\\ 2m&=a+b&& \text{2 ile çarpın}\\ 2m-a&=b&& \text{şunu çıkarın: } a\\ b&=2m-a&& \text{iki tarafı değiştirin} \end{aligned}
+\begin{aligned} m&=\frac{a+b}{2}&& \text{başlangıç}\\ 2m&=a+b&& \text{2 ile çarpın}\\ 2m-a&=b&& \text{iki taraftan da } a \text{ çıkarın}\\ b&=2m-a&& \text{iki tarafı değiştirin} \end{aligned}
 $$
 
 Deneme: $a = 12$ ise ve $m = 15$ ortalamasını istiyorsanız $b = 30 - 12 = 18$ gerekir. Kontrol: $\frac{12 + 18}{2} = 15$.

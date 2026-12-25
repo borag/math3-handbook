@@ -51,7 +51,7 @@ Her satır bir ifadedir.
 - $3n + 2$, @fig:let-bags içindeki şekerler.
 - $2a + 2b$, kenarları $a$ ve $b$ olan bir dikdörtgenin çevresi.
 - $n^2$, kenarı $n$ olan bir karedeki küçük karelerin sayısı.
-- $\frac{p}{4}$, $p$ avroyu paylaşan 4 arkadaştan her birinin payı.
+- $\frac{p}{4}$, $p$ lirayı paylaşan 4 arkadaştan her birinin payı.
 - $7$, harf içermeyen bir ifade. Değeri her zaman 7'dir.
 :::
 
@@ -62,15 +62,15 @@ Her satır bir ifadedir.
 Bir kuraldan ifade yazmak için değişen sayıya bir harf seçin, harfin neyin yerine geçtiğini söyleyin, sonra kuralın her adımını yazın.
 
 ::: example ex:let-words (Kuraldan ifadeye)
-Bir sinema bileti 9 avro, bir içecek 3 avro. $g$ kişilik bir arkadaş grubunda herkes bir bilet ve bir içecek alıyor. Toplam tutarı yazın.
+Bir sinema bileti 9 lira, bir içecek 3 lira. $g$ kişilik bir arkadaş grubunda herkes bir bilet ve bir içecek alıyor. Toplam tutarı yazın.
 
 Adım 1. Harf: $g$, arkadaş sayısıdır.
 
-Adım 2. Bir arkadaş $9 + 3 = 12$ avro öder.
+Adım 2. Bir arkadaş $9 + 3 = 12$ lira öder.
 
-Adım 3. Grup $12$ avroyu $g$ kez öder, bu da $12g$ avro eder.
+Adım 3. Grup $12$ lirayı $g$ kez öder, bu da $12g$ lira eder.
 
-Biletleri ve içecekleri ayrı ayrı toplarsanız $9g + 3g$ avro bulursunuz. Bu, her $g$ için aynı sayıdır. Bunu bir bakışta nasıl göreceğinizi Bölüm 3 gösterir.
+Biletleri ve içecekleri ayrı ayrı toplarsanız $9g + 3g$ lira bulursunuz. Bu, her $g$ için aynı sayıdır. Bunu bir bakışta nasıl göreceğinizi Bölüm 3 gösterir.
 :::
 
 ::: pitfall pit:let-three-forms (Birbirine benzeyen üç ifade)
@@ -79,7 +79,7 @@ $2n$, $n + 2$ ve $n^2$ ifadeleri birbirinden farklıdır. $n = 5$ için değerle
 
 ::: check chk:let-writing
 1. Kısa yazımla yazın: $5 \times x$, $y \times 4$, $1 \times t$, $m \times m$.
-2. Bir kurşun kalem $p$ sent. 6 kurşun kalemle 80 sent tutan bir cetvelin toplam fiyatını yazın.
+2. Bir kurşun kalem $p$ kuruş. 6 kurşun kalemle 80 kuruş tutan bir cetvelin toplam fiyatını yazın.
 3. $4 + 5 = 9$ bir ifade midir?
 4. $n = 3$ için $2n$, $n + 2$ ve $n^2$ değerlerini hesaplayın.
 :::

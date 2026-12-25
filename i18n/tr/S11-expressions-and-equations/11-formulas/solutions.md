@@ -8,7 +8,7 @@ reviewed_by: "Bora Gonul"
 
 ::: answer chk:for-formulas
 1. $P = 2 \cdot 7 + 2 \cdot 4 = 22$ m ve $A = 7 \cdot 4 = 28$ metrekare.
-2. $C = 3 + 2 \cdot 10 = 23$ avro.
+2. $C = 3 + 2 \cdot 10 = 23$ lira.
 3. $C = 0$ için $F = 32$ ve $C = 100$ için $F = 180 + 32 = 212$ olur. Bunlar şekildeki iki kesikli çizgidir.
 4. $90$ dakika $1.5$ saattir, bu yüzden $d = 5 \cdot 1.5 = 7.5$ km.
 :::
@@ -38,7 +38,7 @@ $P = 2 \cdot 8 + 2 \cdot 2.5 = 16 + 5 = 21$ cm ve $A = 8 \cdot 2.5 = 20$ santime
 :::
 
 ::: solution exr:for-taxi-cost
-$k = 4$ için: $C = 3 + 2 \cdot 4 = 11$ avro. $k = 15$ için: $C = 3 + 30 = 33$ avro.
+$k = 4$ için: $C = 3 + 2 \cdot 4 = 11$ lira. $k = 15$ için: $C = 3 + 30 = 33$ lira.
 :::
 
 ::: solution exr:for-fahrenheit
@@ -99,7 +99,7 @@ Her iki tarafı 2 ile çarpın: $2A = (a + b)h$. Her iki tarafı, bir yamuk içi
 :::
 
 ::: solution exr:for-divide-zero
-Bu adım her iki tarafı $l$'ye böler, bu yüzden $l = 0$ için yapılamaz. $l = 0$ ve $A = 0$ olduğunda $A = lw$ denklemi $0 = 0 \cdot w$ olur. Bu, her $w$ sayısı için doğrudur, bu yüzden formül tek bir genişlik veremez. $v = 0$ için $\frac{120}{v}$ ifadesinin değeri yoktur: hız $0$ olduğunda araba $120$ km'yi asla kat etmez.
+Bu adım her iki tarafı $l$'ye böler, bu yüzden $l = 0$ için yapılamaz. $l = 0$ ve $A = 0$ olduğunda $A = lw$ denklemi $0 = 0 \cdot w$ olur. Bu, her $w$ sayısı için doğrudur, bu yüzden formül tek bir genişlik veremez. $\frac{120}{v}$ ifadesi $v = 0$ için tanımsızdır: hız $0$ olduğunda araba $120$ km'yi asla kat etmez.
 :::
 
 ::: solution exr:for-mean-three

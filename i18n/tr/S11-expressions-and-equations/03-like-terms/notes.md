@@ -8,13 +8,13 @@ reviewed_by: "Bora Gonul"
 
 ## Tarihçe
 
-Muhammed bin Musa el-Harezmi yaklaşık 780 ile 850 yılları arasında yaşadı. Bağdat'taki Bilgelik Evi'nde çalışan bir bilgindi. Halife el-Memun için, bilinmeyen bir sayı içeren problemlerin çözümü üzerine bir kitap yazdı [@oconnor1999a]. Kitabın adındaki iki sözcük, çalışmanın iki adımını anlatır. El-cebr sözcüğü “tamamlama” demektir: bir denklemden negatif terimleri kaldırırsınız. El-mukabele sözcüğü “dengeleme” demektir: iki tarafta bulunan aynı üslü terimleri sadeleştirirsiniz. Bu adımla $50 + 3x + x^2 = 29 + 10x$ denklemi $21 + x^2 = 7x$ olur [@oconnor1999a]. Buna benzer terimleri toplamak denir. Kitap bütün bunları sembol kullanmadan, sözcüklerle yapıyordu. “Cebir” sözcüğü de kitabın adındaki el-cebr'den gelir [@oconnor1999a].
+Muhammed bin Musa el-Harezmi yaklaşık 780 ile 850 yılları arasında yaşadı. Bağdat'taki Bilgelik Evi'nde çalışan bir bilgindi. Halife el-Memun için, bilinmeyen bir sayı içeren problemlerin çözümü üzerine bir kitap yazdı [@oconnor1999a]. Kitabın adındaki iki sözcük, çalışmanın iki adımını anlatır. El-cebr sözcüğü “tamamlama” demektir: bir denklemden negatif terimleri kaldırırsınız. El-mukabele sözcüğü “dengeleme” demektir: iki tarafta bulunan aynı üslü terimleri sadeleştirirsiniz. Bu adımla $50 + 3x + x^2 = 29 + 10x$ denklemi $21 + x^2 = 7x$ olur [@oconnor1999a]. Buna “benzer terimleri toplamak” denir. Kitap bütün bunları sembol kullanmadan, sözcüklerle yapıyordu. “Cebir” sözcüğü de kitabın adındaki el-cebr'den gelir [@oconnor1999a].
 
 ::: note {for=history}
 Biliyor musunuz? “Algoritma” sözcüğü de el-Harezmi'den, onun adından gelir [@oconnor1999a]. Bir algoritma, her zaman cevapla sonuçlanan bir adım listesidir. @sec:simplifying içindeki sadeleştirme adımları buna bir örnektir.
 :::
 
-Leonhard Euler, ilk adımlardan başlayan *Elements of Algebra* kitabını yazdı. Almanca özgün basımı 1770'te çıktı ve İngilizce bir çevirisinin baskısı hâlâ bulunuyor [@euler1984]. Kitap, harflerin toplamları ve çarpımlarıyla ilgili kuralları, örneğin dağılma özelliğini, çok sayıda çözülmüş örnekle öğretir.
+Leonhard Euler, ilk adımlardan başlayan *Cebirin Elemanları* kitabını yazdı. Almanca özgün basımı 1770'te çıktı ve İngilizce bir çevirisinin baskısı hâlâ bulunuyor [@euler1984]. Kitap, harflerin toplamları ve çarpımlarıyla ilgili kuralları, örneğin dağılma özelliğini, çok sayıda çözülmüş örnekle öğretir.
 
 ## Buradan nereye
 

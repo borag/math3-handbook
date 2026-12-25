@@ -6,7 +6,7 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: "Bora Gonul"
 ---
 
-@fig:bot-form içindeki $5x - 3 = 2x + 9$ denklemine bakın. Her iki taraf da bir [[linear-expression|birinci dereceden ifade]]dir: bir sayı çarpı $x$, artı bir sayı. Böylece denklemi dört sayı belirler: $x$'in iki [[coefficient|katsayı]]sı ve iki [[constant-term|sabit terim]].
+@fig:bot-form içindeki $5x - 3 = 2x + 9$ denklemine bakın. Her iki taraf da [[linear-expression|birinci dereceden ifade]]dir: bir sayı çarpı $x$, artı bir sayı. Böylece denklemi dört sayı belirler: $x$'in iki [[coefficient|katsayı]]sı ve iki [[constant-term|sabit terim]].
 
 ::: figure fig:bot-form {fig=s11-bot-form width=0.5}
 $5x - 3 = 2x + 9$ denklemi $ax + b = cx + d$ biçimindedir. Kutular $a = 5$, $b = -3$, $c = 2$ ve $d = 9$ olan dört sayıyı gösterir.
@@ -15,7 +15,7 @@ $5x - 3 = 2x + 9$ denklemi $ax + b = cx + d$ biçimindedir. Kutular $a = 5$, $b 
 Bu bölümdeki her denklem bu biçimdedir. Ona bir ad verelim.
 
 ::: definition def:bot-linear-equation (Birinci dereceden denklem)
-Bilinmeyeni $x$ olan bir **birinci dereceden denklem**, $a$, $b$, $c$ ve $d$ sayı olmak üzere $ax + b = cx + d$ biçimindeki bir denklemdir. Her iki tarafı sadeleştirdiğinizde bu biçimi alan denklemlere de birinci dereceden denklem denir.
+Bilinmeyeni $x$ olan **birinci dereceden denklem**, $a$, $b$, $c$ ve $d$ sayı olmak üzere $ax + b = cx + d$ biçimindeki bir denklemdir. Her iki tarafı sadeleştirdiğinizde bu biçimi alan denklemlere de birinci dereceden denklem denir.
 :::
 
 ::: lean def:bot-linear-equation
@@ -47,7 +47,7 @@ $x^2 = 2x$ denkleminin iki tarafı $x = 0$ ve $x = 2$ için aynı değeri alır.
 
 ## Tek çözüm
 
-Terazi yöntemi, $a \ne c$ olan, yani iki tarafında farklı sayıda bilinmeyen bulunan her birinci dereceden denklem için işe yarar. Tam olarak bir çözüm verir ve bu çözümü dört sayıyla yazabiliriz.
+Terazi yöntemi, $a \ne c$ olan, yani iki tarafında $x$'in katsayıları farklı olan her birinci dereceden denklem için işe yarar. Tam olarak bir çözüm verir ve bu çözümü dört sayıyla yazabiliriz.
 
 ::: proposition prop:bot-one-solution (Katsayılar farklıysa tek çözüm)
 $a$, $b$, $c$, $d$, $a \ne c$ koşulunu sağlayan sayılar olsun. O zaman $ax + b = cx + d$ denkleminin tam olarak bir çözümü vardır: $x = \frac{d - b}{a - c}$ sayısı.
@@ -79,7 +79,7 @@ Bir terazi negatif sayıda bilyeyi gösteremez ama semboller gösterebilir. Bund
 $a = c$ ise ne olur? O zaman bilinmeyenler iki taraftan aynı anda gider ve $5 = 2$ ya da $4 = 4$ gibi bilinmeyen içermeyen bir denklem elde edersiniz. Böyle bir denklemin size ne söylediğini Bölüm 12 gösterir.
 
 ::: pitfall pit:bot-linear-look (Ortadan kalkan bir kare)
-$x(x + 1) = x^2 + 5$ denklemi birinci dereceden değildir, çünkü iki tarafında da $x^2$ karesi vardır. Vazgeçmeyin. Sol tarafı açın: $x^2 + x = x^2 + 5$. Her iki taraftan $x^2$ çıkarın: $x = 5$. Bu, ilk denkleme denk bir birinci dereceden denklemdir, bu yüzden tek çözüm $5$'tir. Kontrol edin: $5 \cdot 6 = 30$ ve $25 + 5 = 30$.
+$x(x + 1) = x^2 + 5$ denklemi birinci dereceden değildir, çünkü iki tarafında da $x^2$ karesi vardır. Vazgeçmeyin. Sol tarafı açın: $x^2 + x = x^2 + 5$. Her iki taraftan $x^2$ çıkarın: $x = 5$. Bu, ilk denkleme denk olan birinci dereceden bir denklemdir, bu yüzden tek çözüm $5$'tir. Kontrol edin: $5 \cdot 6 = 30$ ve $25 + 5 = 30$.
 :::
 
 ::: check chk:bot-linear

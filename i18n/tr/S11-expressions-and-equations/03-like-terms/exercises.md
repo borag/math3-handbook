@@ -103,11 +103,11 @@ Bir dikdörtgenin kenarları $x + 3$ ve $2x - 1$ santimetredir. Çevresini birin
 :::
 
 ::: exercise exr:lik-trick {level=2}
-Bir sayı tutun. $5$ ekleyin, $2$ ile çarpın, $4$ çıkarın, sonucu yarıya bölün ve tuttuğunuz sayıyı çıkarın. Cevabın her sayı için aynı olduğunu bir harf kullanarak gösterin. Cevap hangi sayıdır?
+Bir sayı tutun. $5$ ekleyin, $2$ ile çarpın, $4$ çıkarın, sonucu $2$'ye bölün ve tuttuğunuz sayıyı çıkarın. Cevabın her sayı için aynı olduğunu bir harf kullanarak gösterin. Cevap hangi sayıdır?
 :::
 
 ::: exercise exr:lik-pyramid {level=2}
-Paylaşılacak bilmece. @fig:lik-pyramid içindeki sayı piramidinde her tuğla, altındaki iki tuğlanın toplamıdır. Tuğlaları doldurun ve her ifadeyi sadeleştirin. En üstteki tuğlanın her $x$ doğal sayısı için $3$'ün bir katı olduğunu gösterin. Sonra bir arkadaşınızdan $x$'i seçmesini isteyin ve o hesaplamadan önce en üstteki tuğlayı ona söyleyin.
+Paylaşılacak bulmaca. @fig:lik-pyramid içindeki sayı piramidinde her tuğla, altındaki iki tuğlanın toplamıdır. Tuğlaları doldurun ve her ifadeyi sadeleştirin. En üstteki tuğlanın her $x$ doğal sayısı için $3$'ün bir katı olduğunu gösterin. Sonra bir arkadaşınızdan $x$'i seçmesini isteyin ve o hesaplamadan önce en üstteki tuğlayı ona söyleyin.
 :::
 
 ::: figure fig:lik-pyramid {fig=s11-lik-pyramid width=0.45}

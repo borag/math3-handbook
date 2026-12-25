@@ -11,7 +11,7 @@ Her hikâye için bilinmeyenin ne olduğunu söyleyin, ona bir harf verin ve bir
 
 1. 3 m uzunluğunda bir kalas iki parçaya kesiliyor ve parçalardan biri diğerinden 40 cm daha uzun. Kısa parça ne kadar uzunluktadır?
 2. Bir araba 60 km/sa hızla 150 km yol alıyor. Yolculuk ne kadar sürer?
-3. 2 avroluk kaç madenî para 18 avro eder?
+3. 2 liralık kaç pul 18 lira eder?
 :::
 
 ::: exercise exr:wor-write-eq {level=1}
@@ -19,7 +19,7 @@ Bir sayı tutuyorum. Onu 4 ile çarpıp 7 ekliyorum ve 43 buluyorum. Bir denklem
 :::
 
 ::: exercise exr:wor-tickets {level=1}
-Bir müze bileti 8 avro. Bir sınıf biletler için 96 avro ödüyor. Sınıf kaç bilet aldı? Dört adımı kullanın.
+Bir müze bileti 8 lira. Bir sınıf biletler için 96 lira ödüyor. Sınıf kaç bilet aldı? Dört adımı kullanın.
 :::
 
 ::: exercise exr:wor-consecutive-1 {level=1}
@@ -40,7 +40,7 @@ Bir babanın yaşı, oğlunun yaşının 4 katıdır. 20 yıl sonra babanın ya�
 :::
 
 ::: exercise exr:wor-more-than {level=2}
-Ayşe'nin Eren'den 5 avro fazla parası var ve ikisinin toplam 27 avrosu var. Eren'in avro cinsinden parasını $b$ ile gösteren modeli yazın ve her birinin ne kadar parası olduğunu bulun. Önce modelinizi küçük bir sayıyla deneyin.
+Ayşe'nin Eren'den 5 lira fazla parası var ve ikisinin toplam 27 lirası var. Eren'in lira cinsinden parasını $b$ ile gösteren modeli yazın ve her birinin ne kadar parası olduğunu bulun. Önce modelinizi küçük bir sayıyla deneyin.
 :::
 
 ::: exercise exr:wor-buses-2 {level=2}
@@ -56,15 +56,15 @@ Bir ikizkenar üçgende eşit olan iki açının her biri üçüncü açının i
 :::
 
 ::: exercise exr:wor-discount-2 {level=2}
-$\%25$ indirimden sonra bir çift ayakkabının fiyatı 36 avro oluyor. İndirimsiz fiyatı iki yolla bulun: 4 eşit parçadan oluşan bir şerit modeliyle ve bir denklemle.
+$\%25$ indirimden sonra bir çift ayakkabının fiyatı 36 lira oluyor. İndirimsiz fiyatı iki yolla bulun: 4 eşit parçadan oluşan bir şerit modeliyle ve bir denklemle.
 :::
 
 ::: exercise exr:wor-puzzle-share {level=2}
-Paylaşılacak bilmece. Bir sopayla bir topun toplam fiyatı 1.10 avrodur. Sopa, toptan 1 avro daha pahalıdır. Top kaç avrodur? Arkadaşlarınıza sorun ve her birinin verdiği ilk cevabı yazın.
+Paylaşılacak bulmaca. Bir sopayla bir topun toplam fiyatı 1.10 liradır. Sopa, toptan 1 lira daha pahalıdır. Top kaç liradır? Arkadaşlarınıza sorun ve her birinin verdiği ilk cevabı yazın.
 
-1. Birçok kişi 10 sent der. Bu cevabı hikâyedeki iki bilgiyle de kontrol edin.
+1. Birçok kişi 10 kuruş der. Bu cevabı hikâyedeki iki bilgiyle de kontrol edin.
 2. Topun fiyatı için bir denklem yazın, çözün ve cevabınızı kontrol edin.
-3. Sayıları değiştirin ve bir arkadaşınız için aynı türden bir bilmece hazırlayın.
+3. Sayıları değiştirin ve bir arkadaşınız için aynı türden bir bulmaca hazırlayın.
 :::
 
 ::: exercise exr:wor-catch-up {level=2}
@@ -72,7 +72,7 @@ Bir yaya saat 9:00'da bir köyden ayrılıyor ve 5 km/sa hızla yürüyor. Saat 
 :::
 
 ::: exercise exr:wor-euler-heirs {level=3}
-Bu, Euler'in *Elements of Algebra* adlı kitabındaki 21. sorudur [@euler1984, Part I, Section IV, Chapter III]. Bir baba çocuklarına bir miktar para bırakıyor. İlk çocuk 100 sterlin ve geriye kalanın onda birini alıyor. Sonra ikinci çocuk 200 sterlin ve yeni kalanın onda birini alıyor. Üçüncü çocuk 300 sterlin ve geriye kalanın onda birini alıyor, bu böyle sürüyor. Sonunda bütün çocukların payı eşit oluyor. Toplam ne kadar para vardı, kaç çocuk vardı ve her çocuk ne kadar aldı? İpucu: her çocuğun payına $x$ deyin ve ilk iki çocuğun paylarını karşılaştırın.
+Bu, Euler'in *Cebirin Elemanları* adlı kitabındaki 21. sorudur [@euler1984, Part I, Section IV, Chapter III]. Bir baba çocuklarına bir miktar para bırakıyor. İlk çocuk 100 sterlin ve geriye kalanın onda birini alıyor. Sonra ikinci çocuk 200 sterlin ve yeni kalanın onda birini alıyor. Üçüncü çocuk 300 sterlin ve geriye kalanın onda birini alıyor, bu böyle sürüyor. Sonunda bütün çocukların payı eşit oluyor. Toplam ne kadar para vardı, kaç çocuk vardı ve her çocuk ne kadar aldı? İpucu: her çocuğun payına $x$ deyin ve ilk iki çocuğun paylarını karşılaştırın.
 :::
 
 ::: exercise exr:wor-tank {level=3}
@@ -80,10 +80,10 @@ Bir musluk bir depoyu 6 saatte, ikinci musluk 3 saatte dolduruyor. İki musluk b
 :::
 
 ::: exercise exr:wor-coins {level=3}
-Bir kutuda 20 madenî para var. Bazıları 2 avroluk, diğerleri 50 sentlik madenî paralardır. Toplam değerleri 25 avrodur.
+Bir kutuda 20 pul var. Bazıları 2 liralık, diğerleri 50 kuruşluk pullardır. Toplam değerleri 25 liradır.
 
-1. Kutuda her türden kaç madenî para var?
-2. Bu iki türden 20 madenî paranın toplam değeri 30 avro olabilir mi? Bir gerekçe gösterin.
+1. Kutuda her türden kaç pul var?
+2. Bu iki türden 20 pulun toplam değeri 30 lira olabilir mi? Bir gerekçe gösterin.
 :::
 
 ::: exercise exr:wor-average-speed {level=3}
@@ -99,7 +99,7 @@ Max, evinden 120 km uzaktaki bir göle 60 km/sa hızla bisikletle gidiyor ve ayn
 Bir dükkân bir bisikletin fiyatını $\%10$ artırıyor. Bir ay sonra yeni fiyatı $\%10$ azaltıyor.
 
 1. Bisikletin fiyatı şimdi eski fiyatıyla aynı mı? Son fiyatı, eski fiyat $p$ ile karşılaştırın.
-2. İki değişiklikten sonra bisikletin fiyatı 198 avro. Eski fiyatı neydi?
+2. İki değişiklikten sonra bisikletin fiyatı 198 lira. Eski fiyatı neydi?
 :::
 
 ## Konuşalım

@@ -12,7 +12,7 @@ Mia'nın dört torba bilyesi var ve her torbada aynı sayıda bilye var. Bir ter
 Sol kefede her biri $x$ bilye içeren üç torba ve 4 bilye vardır. Sağ kefede bir torba ve 10 bilye vardır. Kefeler dengededir, bu yüzden $3x + 4 = x + 10$.
 :::
 
-Bölüm 6'da bilinmeyen yalnızca bir taraftaydı ve işlemleri tek tek geri alıyordunuz. Burada bilinmeyen iki tarafta da var. Yeni fikir, iki kefeden de birer torba almaktır. Bundan sonra denklemde bilinmeyen bir tarafta kalır ve nasıl bitireceğinizi bilirsiniz.
+Bölüm 6'da bilinmeyen yalnızca bir taraftaydı ve ters işlemleri tek tek uyguluyordunuz. Burada bilinmeyen iki tarafta da var. Yeni fikir, iki kefeden de birer torba almaktır. Bundan sonra denklemde bilinmeyen bir tarafta kalır ve nasıl bitireceğinizi bilirsiniz.
 
 ::: note {for=teachers}
 Bu bölüm, öğrenciye bilinmeyenin iki tarafta da olduğu $ax + b = cx + d$ denklemini çözmeyi öğretir. Yöntem terazidir: iki tarafa da aynı işlemi yapın; böylece her yeni denklemin çözümleri aynı olur. “Bir terimi karşıya taşı ve işaretini değiştir” kısa yolu teraziden sonra gelir. Biz bunu iki tarafta yapılan bir işlem olarak açıklarız. Şu sık hatalara dikkat edin. Öğrenci bir terimi taşıyıp işaretini aynı bırakır, böylece $5x - 3 = 2x + 9$ denklemi $5x - 2x = 9 - 3$ hâline gelir. Öğrenci işlemi yalnızca bir tarafta yapar. Öğrenci katsayıya bölmek yerine onu çıkarır, böylece $3x = 12$ denklemi $x = 9$ olur. Öğrenci cevabı ilk denklemde kontrol etmez. Öğrenci kısa yolu güvenle kullanana kadar, ondan işlemi iki tarafta da yazmasını isteyin. Wu [@wu2020], bu işlemlerin çözümleri neden koruduğunu açıklar.

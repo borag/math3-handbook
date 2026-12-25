@@ -15,7 +15,7 @@ $C$ santigrat ölçeği ve $F$ Fahrenheit ölçeği yan yana. Buz bir ölçekte 
 $C$'den $F$'yi veren bir kural vardır: $F = 1.8C + 32$. Bu kural Sam için ters yönde çalışır. Sam $F$'yi biliyor ve $C$'ye ihtiyacı var. Bu bölümde bir kuralı tersine çevirmeyi, böylece istediğiniz harfi vermesini öğreneceksiniz. Adımlar, sayılarla bir denklemi çözerken kullandığınız adımların aynısıdır.
 
 ::: note {for=teachers}
-Bu bölüm formülleri birkaç harf içeren denklemler olarak ele alır; değişkeni yalnız bırakmayı da denklemi bu harflerden biri için çözmek olarak görür. Öğrenci, önceki bölümlerdeki çözümleri koruyan hamleleri kullanır. Sık görülen dört hataya dikkat edin. Öğrenci adımları yanlış sırayla geri alır ve $C = \frac{F}{1.8} - 32$ yazar. Öğrenci yanlış ters işlemi kullanır ve $v = \frac{d}{t}$ eşitliğini $t = dv$ ya da $t = \frac{v}{d}$ biçimine dönüştürür. Öğrenci 0 olabilecek bir harfe böler. Öğrenci birimleri karıştırır; örneğin kilometre/saat cinsinden verilen bir hızla dakika cinsinden verilen bir süreyi birlikte kullanır. Öğrenciden her yeni formülü bildiği sayılarla denemesini isteyin.
+Bu bölüm formülleri birkaç harf içeren denklemler olarak ele alır; değişkeni yalnız bırakmayı da denklemi bu harflerden biri için çözmek olarak görür. Öğrenci, önceki bölümlerdeki çözümleri koruyan hamleleri kullanır. Sık görülen dört hataya dikkat edin. Öğrenci ters işlemleri yanlış sırayla yapar ve $C = \frac{F}{1.8} - 32$ yazar. Öğrenci yanlış ters işlemi kullanır ve $v = \frac{d}{t}$ eşitliğini $t = dv$ ya da $t = \frac{v}{d}$ biçimine dönüştürür. Öğrenci 0 olabilecek bir harfe böler. Öğrenci birimleri karıştırır; örneğin km/sa cinsinden verilen bir hızla dakika cinsinden verilen bir süreyi birlikte kullanır. Öğrenciden her yeni formülü bildiği sayılarla denemesini isteyin.
 :::
 
 ## Hedefler
@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Bölüm 1'deki gibi, sayıları [[substitution|yerine koyarak]] bir ifadenin değerini bulabilmeniz gerekir. Bölüm 5'ten bir [[equation|denklem]]in ve çözümlerinin ne olduğunu ve [[equivalent-equations|denk denklemler]] veren hamleleri bilmeniz gerekir. Bölüm 6'daki gibi bir adımı [[inverse-operation|ters işlem]]iyle geri alabilmeniz ve bir [[table-of-values|değer tablosu]] okuyabilmeniz gerekir.
+Bölüm 1'deki gibi, sayıları [[substitution|yerine koyarak]] bir ifadenin değerini bulabilmeniz gerekir. Bölüm 5'ten bir [[equation|denklem]]in ve çözümlerinin ne olduğunu ve [[equivalent-equations|denk denklemler]] veren hamleleri bilmeniz gerekir. Bölüm 6'daki gibi bir adımın [[inverse-operation|ters işlem]]ini yapabilmeniz ve bir [[table-of-values|değer tablosu]] okuyabilmeniz gerekir.

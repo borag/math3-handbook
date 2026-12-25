@@ -55,23 +55,23 @@ $-3 < 2x - 1 \le 4$ eşitsizliğinin çözümü olan tam sayıları listeleyin.
 :::
 
 ::: exercise exr:ine-taxi {level=2}
-Bir taksi yolculuğu binişte $3$ avro ve her kilometre için $2$ avro tutar. $20$ avronuz var. Kilometre sayısı $k$ için bir eşitsizlik yazın, onu çözün ve kaç tam kilometre yolculuk yapabileceğinizi söyleyin.
+Bir taksi yolculuğu binişte $3$ lira ve her kilometre için $2$ lira tutar. $20$ liranız var. Kilometre sayısı $k$ için bir eşitsizlik yazın, onu çözün ve kaç tam kilometre yolculuk yapabileceğinizi söyleyin.
 :::
 
 ::: exercise exr:ine-puzzle-share {level=2}
-Paylaşılacak bilmece. Ben bir doğal sayıyım. Üç katım artı $4$, $25$'ten büyüktür. İki katım eksi $1$, $17$'den küçüktür. Ben hangi sayıyım? Aynı türden bir bilmece hazırlayın ve bir arkadaşınıza verin.
+Paylaşılacak bulmaca. Ben bir doğal sayıyım. Üç katım artı $4$, $25$'ten büyüktür. İki katım eksi $1$, $17$'den küçüktür. Ben hangi sayıyım? Aynı türden bir bulmaca hazırlayın ve bir arkadaşınıza verin.
 :::
 
 ::: exercise exr:ine-pocket {level=3}
-Lea'nın $35$ avrosu var ve her hafta $6$ avro biriktiriyor. Bir bisiklet için $100$ avrodan fazla para biriktirmek istiyor. Kaç tam hafta sonra yeterli parası olur? Eşitsizliği yazın, çözün ve cevabınızı kontrol edin.
+Lea'nın $35$ lirası var ve her hafta $6$ lira biriktiriyor. Bir bisiklet için $100$ liradan fazla para biriktirmek istiyor. Kaç tam hafta sonra yeterli parası olur? Eşitsizliği yazın, çözün ve cevabınızı kontrol edin.
 :::
 
 ::: exercise exr:ine-plans {level=3}
-Bir yüzme havuzu $30$ avroya bir kart satıyor, sonra her ziyaret $2$ avro tutuyor. Kartsız her ziyaret $5$ avro. Kart kaç ziyaret için daha ucuzdur? Kartın daha ucuz olduğu en küçük tam ziyaret sayısını verin.
+Bir yüzme havuzu $30$ liraya bir kart satıyor, sonra her ziyaret $2$ lira tutuyor. Kartsız her ziyaret $5$ lira. Kart kaç ziyaret için daha ucuzdur? Kartın daha ucuz olduğu en küçük tam ziyaret sayısını verin.
 :::
 
 ::: exercise exr:ine-why-turn {level=3}
-$-1 < 3$ ile başlayın ve iki tarafı da $-2$ ile çarpın. Dört sayıyı tek bir sayı doğrusu üzerinde çizin ve eşitsizlik işaretinin neden yön değiştirdiğini resmi kullanarak açıklayın.
+$-1 < 3$ ile başlayın ve iki tarafı da $-2$ ile çarpın. Dört sayıyı tek bir sayı doğrusu üzerinde çizin ve eşitsizliğin yönünün neden değiştiğini resmi kullanarak açıklayın.
 :::
 
 ::: exercise exr:ine-no-solution {level=3}
@@ -90,5 +90,5 @@ Sara şöyle diyor: “$a < b$ ise $a^2 < b^2$ olur.” Bu bütün sayılar içi
 
 - Arkadaşınız şöyle diyor: “Eşitsizlik, işareti farklı bir denklemdir, bu yüzden aynı şekilde çözülür.” Arkadaşınız nerede haklı, nerede haksız?
 - Tek bir sayıyla yapılan kontrol neden cevabın doğru olduğunu ispatlamaz? Çözüm kümesinin içinden bir sayıyla ve dışından bir sayıyla yapılan kontrol size ne söyler?
-- Negatif bir sayıyla çarpınca eşitsizlik işaretinin neden yön değiştirdiğini bir arkadaşınıza öğretin. @fig:ine-mirror içindeki aynayı ve $2$ ile $5$ sayılarını kullanın.
+- Negatif bir sayıyla çarpınca eşitsizliğin yönünün neden değiştiğini bir arkadaşınıza öğretin. @fig:ine-mirror içindeki aynayı ve $2$ ile $5$ sayılarını kullanın.
 - Küçük proje: hız sınırı, asansör, telefon tarifesi ya da uçaktaki bir bagaj gibi, hayatınızdan üç sınır bulun. Her birini bir eşitsizlik olarak yazın, her biriyle ilgili bir soru çözün ve her biri için sayı doğrusu içeren bir poster hazırlayın.

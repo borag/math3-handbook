@@ -14,7 +14,7 @@ reviewed_by: "Bora Gonul"
 :::
 
 ::: answer chk:wri-bars
-1. Sara'nın şeridi $s$, Tim'in şeridi $s$'nin iki kopyası, Uma'nın şeridi ise $s$'den 4'lük bir parça çıkarılmış hâlidir. Birlikte $s + 2s + (s - 4)$ avroları vardır. Şeritlerin toplamı, dört tane $s$'nin 4 eksiğidir. Bu yüzden toplam $4s - 4$ avrodur.
+1. Sara'nın şeridi $s$, Tim'in şeridi $s$'nin iki kopyası, Uma'nın şeridi ise $s$'den 4'lük bir parça çıkarılmış hâlidir. Birlikte $s + 2s + (s - 4)$ liraları vardır. Şeritlerin toplamı, dört tane $s$'nin 4 eksiğidir. Bu yüzden toplam $4s - 4$ liradır.
 2. Mia'nın $20 - 7 = 13$ kartı vardır.
 3. Sayının şeridini üç eşit parçaya bölün. Bunun üçte biri bir parça daha eder, böylece dört parça 20 yapar. Bir parça 5'tir ve sayı $3 \cdot 5 = 15$ olur. Kontrol: $15 + 5 = 20$.
 :::
@@ -30,7 +30,7 @@ reviewed_by: "Bora Gonul"
 1. $2n - 2$ ve $2n - 1$.
 2. Toplam ortadaki sayının 3 katıdır, bu yüzden ortadaki sayı $51 \div 3 = 17$ olur. Sayılar 16, 17 ve 18'dir.
 3. $n$, $n + 1$, $n + 2$, $n + 3$. Dört tane $n$ ve $1 + 2 + 3 = 6$ birim vardır, bu yüzden toplam $4n + 6$ olur.
-4. Her iki sayı için de aynı harfi kullanır, böylece yalnızca bir tek sayı ile aynı tek sayının toplamının çift olduğunu ispatlar. Birbirinden farklı olabilen iki tek sayı için iki harf gerekir: $2a + 1$ ve $2b + 1$.
+4. Her iki sayı için de aynı harfi kullanır, böylece yalnızca şunu ispatlar: bir sayı tek ise o sayının kendisiyle toplamı çifttir. Birbirinden farklı olabilen iki tek sayı için iki harf gerekir: $2a + 1$ ve $2b + 1$.
 :::
 
 ::: solution exr:wri-phrases
@@ -58,7 +58,7 @@ $k$'den sonraki iki tam sayı $k + 1$ ve $k + 2$'dir. $k$'den önceki tam sayı 
 :::
 
 ::: solution exr:wri-say-it
-$3x - 1$: $x$'i 3 ile çarpın, sonra 1 çıkarın. $3(x - 1)$: $x$'ten 1 çıkarın, sonra 3 ile çarpın. $\frac{x}{2} + 4$: $x$'i yarıya bölün, sonra 4 ekleyin. $x^2 - 1$: $x$'in karesini alın, sonra 1 çıkarın.
+$3x - 1$: $x$'i 3 ile çarpın, sonra 1 çıkarın. $3(x - 1)$: $x$'ten 1 çıkarın, sonra 3 ile çarpın. $\frac{x}{2} + 4$: $x$'i 2'ye bölün, sonra 4 ekleyin. $x^2 - 1$: $x$'in karesini alın, sonra 1 çıkarın.
 :::
 
 ::: solution exr:wri-ages
@@ -74,7 +74,7 @@ Leo'nun şeridi $n$, Mia'nın şeridi ise $n$'den 7'lik bir parça çıkarılmı
 :::
 
 ::: solution exr:wri-third
-Miktarın şeridini üç eşit parçaya bölün. Üçte biri bir parça daha eder, böylece dört parça 24 yapar. Bir parça 6'dır ve miktar $3 \cdot 6 = 18$ olur. Yanlış konum yöntemi: 3'ü deneyin. O zaman $3 + 1 = 4$ olur. Gerçek toplam 24'tür ve bu, 4'ün 6 katıdır. Bu yüzden miktar 3'ün 6 katı, yani 18'dir. Kontrol: $18 + 6 = 24$.
+Miktarın şeridini üç eşit parçaya bölün. Üçte biri bir parça daha eder, böylece dört parça 24 yapar. Bir parça 6'dır ve miktar $3 \cdot 6 = 18$ olur. Yanlış yolu ile çözüm yöntemi: 3'ü deneyin. O zaman $3 + 1 = 4$ olur. Gerçek toplam 24'tür ve bu, 4'ün 6 katıdır. Bu yüzden miktar 3'ün 6 katı, yani 18'dir. Kontrol: $18 + 6 = 24$.
 :::
 
 ::: solution exr:wri-two-readings
@@ -90,7 +90,7 @@ Uzun kenar $w + 3$'tür. Çevre $2(w + (w + 3))$ olur. $w = 5$ için: uzun kenar
 :::
 
 ::: solution exr:wri-fix-proof
-Leo her iki sayı için de aynı harfi kullanır, bu yüzden yalnızca bir çift sayının kendisiyle toplamının çift olduğunu ispatlar. Doğru ispat: iki çift sayıyı $2a$ ve $2b$ olarak yazın; burada $a$ ve $b$ tam sayıdır. Toplam $2a + 2b = 2(a + b)$ olur, çünkü $a$ ikili ile $b$ ikili, $a + b$ ikili eder. $a + b$ sayısı bir tam sayıdır, bu yüzden toplam çifttir.
+Leo her iki sayı için de aynı harfi kullanır, bu yüzden yalnızca şunu ispatlar: bir sayı çift ise o sayının kendisiyle toplamı çifttir. Doğru ispat: iki çift sayıyı $2a$ ve $2b$ olarak yazın; burada $a$ ve $b$ tam sayıdır. Toplam $2a + 2b = 2(a + b)$ olur, çünkü $a$ ikili ile $b$ ikili, $a + b$ ikili eder. $a + b$ sayısı bir tam sayıdır, bu yüzden toplam çifttir.
 :::
 
 ::: solution exr:wri-sum-99

@@ -45,7 +45,7 @@ Böylece içler dışlar çarpımı yapmak bir [[equivalent-equations|denk denkl
 Bir içecekte 5 su bardağı su için 2 su bardağı şurup kullanılır. 20 su bardağı suya ne kadar şurup gerekir? Şurubun suya oranı aynı kalır, bu yüzden $\frac{x}{20} = \frac{2}{5}$ olur.
 
 $$
-\begin{aligned} \frac{x}{20} &= \frac{2}{5} && \text{orantı} \\ 5x &= 40 && \text{içler dışlar çarpımı: } x \cdot 5 = 20 \cdot 2 \\ x &= 8 && \text{şuna bölün: } 5 \end{aligned}
+\begin{aligned} \frac{x}{20} &= \frac{2}{5} && \text{orantı} \\ 5x &= 40 && \text{içler dışlar çarpımı: } x \cdot 5 = 20 \cdot 2 \\ x &= 8 && \text{iki tarafı da } 5 \text{'e bölün} \end{aligned}
 $$
 
 Kontrol: $\frac{8}{20} = \frac{2}{5}$, çünkü ikisi de $0.4$'tür. Yani 8 su bardağı şurup gerekir.
@@ -57,7 +57,7 @@ Harf paydada da bulunabilir. O zaman bazı sayılara izin verilmez, çünkü pay
 $\frac{3}{x + 1} = \frac{2}{x}$ denklemini çözün. $x + 1$ ve $x$ paydaları 0 olamaz, bu yüzden $x \ne -1$ ve $x \ne 0$ olmalıdır.
 
 $$
-\begin{aligned} \frac{3}{x + 1} &= \frac{2}{x} && \text{orantı} \\ 3x &= 2(x + 1) && \text{içler dışlar çarpımı} \\ 3x &= 2x + 2 && \text{açın} \\ x &= 2 && \text{şunu çıkarın: } 2x \end{aligned}
+\begin{aligned} \frac{3}{x + 1} &= \frac{2}{x} && \text{orantı} \\ 3x &= 2(x + 1) && \text{içler dışlar çarpımı} \\ 3x &= 2x + 2 && \text{açın} \\ x &= 2 && \text{iki taraftan da } 2x \text{ çıkarın} \end{aligned}
 $$
 
 2 sayısı uygundur. Kontrol: $\frac{3}{2 + 1} = 1$ ve $\frac{2}{2} = 1$.

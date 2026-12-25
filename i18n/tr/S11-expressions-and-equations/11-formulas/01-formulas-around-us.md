@@ -22,7 +22,7 @@ Buna göre $P = 2l + 2w$ ve $A = lw$ birer formüldür. Bu formüller $l = 5$ cm
 
 ## Günlük hayattan formüller
 
-Bir taksi şirketi yolculuğun başlangıcında 3 avro, her kilometre için de 2 avro ister. $k$ km'lik bir yolculuğun avro cinsinden tutarı
+Bir taksi şirketi yolculuğun başlangıcında 3 lira, her kilometre için de 2 lira ister. $k$ km'lik bir yolculuğun lira cinsinden tutarı
 
 $$
 C = 3 + 2k
@@ -31,7 +31,7 @@ $$
 @fig:for-taxi, 6 km'lik bir yolculuğun tutarını bir şeritle gösteriyor.
 
 ::: figure fig:for-taxi {fig=s11-for-taxi width=0.8}
-$6$ km'lik bir taksi yolculuğunun tutarı. Gri kısım başlangıç ücretidir: $3$ avro. Her renkli kısım bir kilometredir: $2$ avro. Şeridin tamamı $3 + 2 \cdot 6 = 15$ avrodur.
+$6$ km'lik bir taksi yolculuğunun tutarı. Gri kısım başlangıç ücretidir: $3$ lira. Her renkli kısım bir kilometredir: $2$ lira. Şeridin tamamı $3 + 2 \cdot 6 = 15$ liradır.
 :::
 
 Bir araba saatte $v = 60$ km'lik sabit bir hızla ilerliyor. $t$ saatte $d = vt$ kilometre yol alır. @fig:for-distance her saatin sonundaki mesafeyi gösteriyor: her saat $60$ km ekleniyor.
@@ -41,13 +41,13 @@ $t = 0, 1, 2, 3, 4$ saat için bir yolda alınan $d = 60t$ mesafesi. Her saat ay
 :::
 
 ::: example ex:for-use-formula (Adım adım formül kullanımı)
-Sıcaklık $C = 25$ santigrat derecedir. $F = 1.8C + 32$ formülüyle bunu derece Fahrenheit cinsinden bulun.
+Sıcaklık $C = 25$ santigrat derecedir. $F = 1.8C + 32$ formülüyle bunu Fahrenheit derece cinsinden bulun.
 
 $$
 \begin{aligned} F&=1.8 \cdot (25)+32&& \text{parantezle yerine koyma}\\ &=45+32&& \text{önce çarpma}\\ &=77&& \text{sonra toplama} \end{aligned}
 $$
 
-Böylece $25$ santigrat derece $77$ derece Fahrenheit olur. Sağ tarafı kapatın ve adımları $C = 10$ için yeniden yapın. $50$ bulursunuz.
+Böylece $25$ santigrat derece $77$ Fahrenheit derece olur. Sağ tarafı kapatın ve adımları $C = 10$ için yeniden yapın. $50$ bulursunuz.
 :::
 
 ::: example ex:for-distance (Birimlerle mesafe)
@@ -62,7 +62,7 @@ $d = vt$ formülünde $v$ saatte km cinsinden olduğunda $t$ de saat cinsinden o
 
 ::: check chk:for-formulas
 1. Uzunluğu $l = 7$ m ve genişliği $w = 4$ m olan bir dikdörtgen için $P$ ve $A$ değerlerini bulun. Birimleri belirtin.
-2. $C = 3 + 2k$ formülüne göre $10$ km'lik bir yolculuk kaç avro tutar?
+2. $C = 3 + 2k$ formülüne göre $10$ km'lik bir yolculuk kaç lira tutar?
 3. $C = 0$ ve $C = 100$ için $F$ değerini bulun. @fig:for-opening ile karşılaştırın.
 4. Bir yürüyüşçü saatte $5$ km hızla $90$ dakika yürüyor. Ne kadar yol alır?
 :::

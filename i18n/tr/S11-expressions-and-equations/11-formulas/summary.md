@@ -10,7 +10,7 @@ reviewed_by: "Bora Gonul"
 - Örnekler: bir dikdörtgen için $P = 2l + 2w$ ve $A = lw$, bir taksi için $C = 3 + 2k$, bir yolculuk için $d = vt$, bir sıcaklık için $F = 1.8C + 32$.
 - Bir formülü kullanmak için sayıları formülün birimleriyle ve parantez içinde yerine koyun, sonra her zamanki sırayla hesaplayın.
 - Formülün yalnız bırakılan değişkeni, bir tarafta tek başına duran harftir. Değişkeni yalnız bırakmak için denklemlerdeki adımları kullanın: iki tarafa da aynı işlemi yapın.
-- Bir formülün adımlarını ters sırada, her adımın ters işlemiyle geri alın: $F = 1.8C + 32$ formülünden $C = \frac{F - 32}{1.8}$ elde ederiz.
+- Bir formüldeki adımların ters işlemlerini ters sırayla yapın: $F = 1.8C + 32$ formülünden $C = \frac{F - 32}{1.8}$ elde ederiz.
 - $a \ne 0$ iken $y = ax + b$ denklemi ancak ve ancak $x = \frac{y - b}{a}$ doğruysa doğrudur.
 - İki tarafı da asla $0$ olabilen bir harfe bölmeyin.
 - $d$, $v$, $t$ üçgeni bir hatırlatıcıdır. Gerekçe ise iki tarafa yapılan işlemlerdir.

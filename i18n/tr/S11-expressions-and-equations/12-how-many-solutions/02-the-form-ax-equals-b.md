@@ -59,7 +59,7 @@ Bazı öğrenciler $0x = 5$ denkleminden $x = \frac{5}{0}$ yazar. Ama $\frac{5}{
 
 ## Her birinci dereceden denklem bu biçime getirilebilir
 
-Bir birinci dereceden denklemin her iki tarafında da bir [[linear-expression|birinci dereceden ifade]] bulunur. Bölüm 5'teki hamlelerle onu $ax = b$ biçimine getirebilirsiniz:
+Birinci dereceden bir denklemin her iki tarafında da [[linear-expression|birinci dereceden ifade]] bulunur. Bölüm 5'teki hamlelerle onu $ax = b$ biçimine getirebilirsiniz:
 
 - her iki tarafta parantezleri açın ve benzer terimleri toplayın;
 - sağ taraftaki $x$'li terimi her iki taraftan çıkarın;
@@ -83,7 +83,7 @@ Aynı adımlar $3(x + 2) - x = 2x + 1$ denklemini $0x = -5$ biçimine getirir; b
 Üç birinci dereceden denklem ve hamlelerin verdiği $ax = b$ biçimi. $a$ ve $b$ sayıları çözümleri belirler.
 :::
 
-::: example ex:how-not-linear (Örnek olmayan bir durum: ax = b biçimine getirilemeyen bir denklem)
+::: example ex:how-not-linear (ax = b biçimine getirilemeyen bir denklem)
 $x^2 = 4$ denklemi birinci dereceden değildir, çünkü $x$'in karesini içerir. Bölüm 5'teki hiçbir hamle onu $ax = b$ biçimine getiremez ve teorem uygulanmaz. İki çözümü vardır: $-2$ ve $2$. Birinci dereceden bir denklemin ise tam olarak iki çözümü olamaz.
 :::
 

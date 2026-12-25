@@ -32,7 +32,7 @@ $\frac{x + 1}{2} - \frac{x}{5} = 2$ denklemini çözün.
 Paydalar 2 ve 5'tir. En küçük ortak katları 10'dur.
 
 $$
-\begin{aligned} \frac{x + 1}{2} - \frac{x}{5} &= 2 && \text{denklem} \\ 5(x + 1) - 2x &= 20 && \text{her terimi şu sayıyla çarpın: } 10 \\ 5x + 5 - 2x &= 20 && \text{parantezi açın} \\ 3x + 5 &= 20 && \text{benzer terimleri toplayın} \\ 3x &= 15 && \text{şu sayıyı çıkarın: } 5 \\ x &= 5 && \text{şu sayıya bölün: } 3 \end{aligned}
+\begin{aligned} \frac{x + 1}{2} - \frac{x}{5} &= 2 && \text{denklem} \\ 5(x + 1) - 2x &= 20 && \text{her terimi } 10 \text{ ile çarpın} \\ 5x + 5 - 2x &= 20 && \text{parantezi açın} \\ 3x + 5 &= 20 && \text{benzer terimleri toplayın} \\ 3x &= 15 && \text{iki taraftan da } 5 \text{ çıkarın} \\ x &= 5 && \text{iki tarafı da } 3\text{'e bölün} \end{aligned}
 $$
 
 Kontrol: $\frac{5 + 1}{2} - \frac{5}{5} = 3 - 1 = 2$.

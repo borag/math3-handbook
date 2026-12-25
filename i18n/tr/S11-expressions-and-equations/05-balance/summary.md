@@ -21,4 +21,4 @@ reviewed_by: "Bora Gonul"
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $\ne$ | eşit değildir | @sec:true-or-false |
-| $\{3\}$, $\{\ \}$ | üyesi $3$ olan küme; boş küme | @sec:solution-sets |
+| $\{3\}$, $\{\ \}$ | elemanı $3$ olan küme; boş küme | @sec:solution-sets |

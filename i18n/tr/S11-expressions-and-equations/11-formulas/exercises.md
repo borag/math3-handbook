@@ -11,7 +11,7 @@ Bir dikdörtgenin uzunluğu $l = 8$ cm, genişliği $w = 2.5$ cm'dir. Çevresini
 :::
 
 ::: exercise exr:for-taxi-cost {level=1}
-Bir taksinin $k$ km'lik yolculuğu $C = 3 + 2k$ avro tutar. $4$ km'lik ve $15$ km'lik yolculukların tutarını bulun.
+Bir taksinin $k$ km'lik yolculuğu $C = 3 + 2k$ lira tutar. $4$ km'lik ve $15$ km'lik yolculukların tutarını bulun.
 :::
 
 ::: exercise exr:for-fahrenheit {level=1}
@@ -66,15 +66,15 @@ $F = 1.8C + 32$ formülünden yola çıkan bir arkadaşınız $C = \frac{F}{1.8}
 :::
 
 ::: exercise exr:for-table-taxi {level=2}
-$C = 3 + 2k$ için $k = 0$ ile $6$ arasındaki değer tablosunu yapın. Tabloyu tersten okuyun: hangi yolculuk $11$ avro tutar? $k = \frac{C - 3}{2}$ formülüyle kontrol edin.
+$C = 3 + 2k$ için $k = 0$ ile $6$ arasındaki değer tablosunu yapın. Tabloyu tersten okuyun: hangi yolculuk $11$ lira tutar? $k = \frac{C - 3}{2}$ formülüyle kontrol edin.
 :::
 
 ::: exercise exr:for-class-trip {level=2}
-$n$ öğrenci için bir sınıf gezisi $C = 200 + 15n$ avro tutar: otobüs için $200$ avro ve her bilet için $15$ avro. $n$'yi yalnız bırakın. Gezi $500$ avro tutarsa kaç öğrenci gider?
+$n$ öğrenci için bir sınıf gezisi $C = 200 + 15n$ lira tutar: otobüs için $200$ lira ve her bilet için $15$ lira. $n$'yi yalnız bırakın. Gezi $500$ lira tutarsa kaç öğrenci gider?
 :::
 
 ::: exercise exr:for-puzzle-share {level=2}
-Paylaşılacak bilmece. Bir arkadaşınıza sorun: santigrat ve Fahrenheit ölçeklerinde değeri aynı sayı olan bir sıcaklık var mı? $F = 1.8C + 32$ formülünde $F = C$ yazın, denklemi çözün ve cevabınızı formülle kontrol edin.
+Paylaşılacak bulmaca. Bir arkadaşınıza sorun: santigrat ve Fahrenheit ölçeklerinde değeri aynı sayı olan bir sıcaklık var mı? $F = 1.8C + 32$ formülünde $F = C$ yazın, denklemi çözün ve cevabınızı formülle kontrol edin.
 :::
 
 ::: exercise exr:for-trapezium {level=3}
@@ -98,7 +98,7 @@ Bir dikdörtgenin çevresi $P = 20$ cm, uzunluğu $l = 6$ cm'dir. Önce genişli
 :::
 
 ::: exercise exr:for-interest {level=3}
-Bir banka basit faiz ödüyor. $P$ avro, yüzde $r$ faiz oranıyla $t$ yılda $I = \frac{Prt}{100}$ avro faiz getirir. $r$'yi yalnız bırakın. Hangi faiz oranı $500$ avronun $3$ yılda $60$ avro kazandırmasını sağlar?
+Bir banka basit faiz ödüyor. $P$ lira, yüzde $r$ faiz oranıyla $t$ yılda $I = \frac{Prt}{100}$ lira faiz getirir. $r$'yi yalnız bırakın. Hangi faiz oranı $500$ liranın $3$ yılda $60$ lira kazandırmasını sağlar?
 :::
 
 ::: exercise exr:for-rough-error {level=3}
@@ -108,6 +108,6 @@ Bir banka basit faiz ödüyor. $P$ avro, yüzde $r$ faiz oranıyla $t$ yılda $I
 ## Konuşalım
 
 - Bir arkadaşınız şöyle diyor: “Formüller için ihtiyacım olan tek şey $d$, $v$ ve $t$ üçgeni.” Üçgenin işe yaramadığı bir formül ve bu durumda ne yaptığınız üzerine konuşun.
-- Bir formülde neden önce son adımı geri almanız gerekir? Çorap ve ayakkabı giyme ve çıkarma adımlarını kullanın.
+- Bir formülde neden önce son adımın ters işlemini yapmanız gerekir? Çorap ve ayakkabı giyme ve çıkarma adımlarını kullanın.
 - Bir arkadaşınıza $F = 1.8C + 32$ formülünde $C$'yi yalnız bırakmayı öğretin. Formülün yanına $50 = 1.8C + 32$ gibi sayısal bir denklem yazın ve her adımı ikisinde de yapın.
 - Küçük proje: bir yemek kitabında, bir spor kuralında ya da bir telefon faturasında üç formül bulun. Her biri için büyüklükleri ve birimlerini adlandırın, başka bir harfi yalnız bırakın ve yeni formülü sayılarla deneyin.

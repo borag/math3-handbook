@@ -6,11 +6,11 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: "Bora Gonul"
 ---
 
-- Bir birinci dereceden denklemin tek bir çözümü vardır, hiç çözümü yoktur ya da her sayı onun çözümüdür.
+- Birinci dereceden bir denklemin tek bir çözümü vardır, hiç çözümü yoktur ya da her sayı onun çözümüdür.
 - Özdeşlik, her sayının sağladığı bir denklemdir. İki tarafı denk ifadelerdir ve hamleler onu $0 = 0$ biçimine getirir.
 - Hamleler $3 = 5$ gibi yanlış bir cümleyle sonuçlandığında çözüm kümesi $\{\ \}$ olur. $x = 0$ yazmayın.
 - $ax = b$ denkleminin $a \ne 0$ ise tek çözümü $x = \frac{b}{a}$ olur; $a = 0$ ve $b \ne 0$ ise çözümü yoktur; $a = 0$ ve $b = 0$ ise her sayı çözümdür.
-- Bölüm 5'teki hamleler her birinci dereceden denklemi $ax = b$ biçimine getirir. Bu yüzden bir birinci dereceden denklemin asla tam olarak iki çözümü olmaz.
+- Bölüm 5'teki hamleler her birinci dereceden denklemi $ax = b$ biçimine getirir. Bu yüzden birinci dereceden bir denklemin asla tam olarak iki çözümü olmaz.
 - İki tarafı da $0$ ile çarpmak her denklemi bir özdeşliğe dönüştürür.
 - İki tarafı da bilinmeyeni içeren bir ifadeye bölmek bir çözümün kaybolmasına yol açabilir. İfadeyi $0$ yapan sayıları ayrı bir durum olarak ele alın.
 - İki tarafın da karesini almak her çözümü korur ama yeni çözümler ekleyebilir.

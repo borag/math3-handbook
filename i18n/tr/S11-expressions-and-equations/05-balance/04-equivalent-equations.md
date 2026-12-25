@@ -44,10 +44,10 @@ $A = B$ bir denklem ve $c$ bir sayı olsun.
 ::: lean thm:bal-moves
 :::
 
-$c$ çıkarmak, $-c$ eklemek demektir. Bu yüzden (a) bendi, her iki taraftan aynı sayıyı çıkarmayı da kapsar. $c$'ye bölmek, $\frac{1}{c}$ ile çarpmak demektir. Bu yüzden (b) bendi de her iki tarafı $0$ olmayan bir sayıya bölmeyi kapsar.
+$c$ çıkarmak, $-c$ eklemek demektir. Bu yüzden (a) maddesi, her iki taraftan aynı sayıyı çıkarmayı da kapsar. $c$'ye bölmek, $\frac{1}{c}$ ile çarpmak demektir. Bu yüzden (b) maddesi de her iki tarafı $0$ olmayan bir sayıya bölmeyi kapsar.
 
 ::: proof
-Her bent için, birinci denklemin her çözümünün ikinciyi de sağladığını, ikinci denklemin her çözümünün de birinciyi sağladığını gösteririz.
+Her madde için, birinci denklemin her çözümünün ikinciyi de sağladığını, ikinci denklemin her çözümünün de birinciyi sağladığını gösteririz.
 
 (a) Bir sayı $A = B$ denklemini sağlasın. Bu sayı için $A$ ve $B$ aynı değere sahiptir. Eşit iki değere $c$ eklerseniz eşit değerler elde edersiniz, bu yüzden $A + c = B + c$ doğrudur. Şimdi bir sayı $A + c = B + c$ denklemini sağlasın. Her iki tarafa $-c$ ekleyelim. O zaman $A + c - c = B + c - c$ doğrudur ve bu da $A = B$ demektir. Böylece iki çözüm kümesi aynıdır.
 

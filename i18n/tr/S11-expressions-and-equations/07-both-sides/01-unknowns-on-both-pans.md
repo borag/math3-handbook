@@ -6,13 +6,13 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: "Bora Gonul"
 ---
 
-@fig:bot-opening içindeki teraziyle Mia'nın bilmecesini çözelim. Bir torbadaki bilye sayısına $x$ deyin. Sol kefede $3x + 4$, sağ kefede $x + 10$ bilye vardır. Kefeler dengededir, bu yüzden denklem şudur:
+@fig:bot-opening içindeki teraziyle Mia'nın bulmacasını çözelim. Bir torbadaki bilye sayısına $x$ deyin. Sol kefede $3x + 4$, sağ kefede $x + 10$ bilye vardır. Kefeler dengededir, bu yüzden denklem şudur:
 
 $$
 3x + 4 = x + 10.
 $$
 
-Bilinmeyen denklemin iki tarafında da var. İşlemleri tek tek geri alamayız, çünkü $x$ değiştiğinde sağ taraf da değişir. Ama iki kefeden de aynı şeyi aldığımızda dengedeki terazi dengede kalır. Bu yüzden @fig:bot-take-x içindeki gibi her kefeden bir torba alırız.
+Bilinmeyen denklemin iki tarafında da var. Ters işlemleri tek tek uygulayamayız, çünkü $x$ değiştiğinde sağ taraf da değişir. Ama iki kefeden de aynı şeyi aldığımızda dengedeki terazi dengede kalır. Bu yüzden @fig:bot-take-x içindeki gibi her kefeden bir torba alırız.
 
 ::: figure fig:bot-take-x {fig=s11-bot-take-x width=1.0}
 Her kefeden bir torba alın. (a)'da üzeri çizili torbalar alınır. (b)'de sol kefede $2x + 4$, sağ kefede $10$ vardır ve terazi hâlâ dengededir.
@@ -51,18 +51,18 @@ Her hamle, Bölüm 5'teki bir hamledir ve iki tarafa da uygulanır. İki tarafa 
 ::: algorithm alg:bot-balance (Terazi yöntemi)
 Bilinmeyenin iki tarafta da olduğu bir denklemi çözmek için:
 
-1. Daha az bilinmeyenin olduğu tarafı bulun. İki taraftan da o sayıda bilinmeyen çıkarın.
+1. $x$'in katsayısının küçük olduğu tarafı bulun. O taraftaki $x$'li terimi iki taraftan da çıkarın.
 2. Bilinmeyenlerin yanındaki birimleri iki taraftan da çıkarın ya da iki tarafa da ekleyin.
-3. İki tarafı da kalan bilinmeyenlerin sayısına bölün.
+3. İki tarafı da $x$'in katsayısına bölün.
 4. Kontrol: bulduğunuz cevabı ilk denklemin her iki tarafında da yerine koyun.
 :::
 
-Daha az olan bilinmeyen sayısı kadar çıkarırız. Böylece kalan bilinmeyenler bir tarafta olur ve sayıları sıfırdan büyüktür.
+Katsayısı küçük olan $x$'li terimi çıkarırız. Böylece $x$ yalnızca bir tarafta kalır ve katsayısı sıfırdan büyük olur.
 
 ::: example ex:bot-five-two (Beş torbaya karşı iki torba)
 $5x + 1 = 2x + 7$ denklemini çözün.
 
-Adım 1. Sağ tarafta daha az bilinmeyen var. İki taraftan da $2x$ çıkarın: $3x + 1 = 7$.
+Adım 1. $x$'in katsayısı sağ tarafta daha küçüktür. İki taraftan da $2x$ çıkarın: $3x + 1 = 7$.
 
 Adım 2. İki taraftan da 1 çıkarın: $3x = 6$.
 
@@ -76,7 +76,7 @@ Bilinmeyenler sağ tarafta da kalabilir. Bu sorun değildir: $6 = 2x$ denklemi, 
 ::: example ex:bot-right-side (Bilinmeyenler sağ tarafta kalıyor)
 $x + 9 = 4x$ denklemini çözün.
 
-Adım 1. Sol tarafta daha az bilinmeyen var. İki taraftan da $x$ çıkarın: $9 = 3x$.
+Adım 1. $x$'in katsayısı sol tarafta daha küçüktür. İki taraftan da $x$ çıkarın: $9 = 3x$.
 
 Adım 2. $3x$'in yanında birim yok, bu yüzden çıkarılacak bir şey yok.
 

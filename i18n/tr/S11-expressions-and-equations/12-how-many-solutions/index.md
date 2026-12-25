@@ -6,7 +6,7 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: "Bora Gonul"
 ---
 
-Üç kartın her biri bir sayı gizliyor. A kartı şöyle diyor: “Sayımı iki katına çıkarın ve 3 ekleyin, 5 elde edersiniz.” B kartı şöyle diyor: “Sayımı iki katına çıkarın ve 3 ekleyin. Sayımı iki katına çıkarıp 5 eklediğinizde elde ettiğinizle aynı sonucu elde edersiniz.” C kartı şöyle diyor: “Sayıma 3 ekleyin ve sonucu iki katına çıkarın. Sayımı iki katına çıkarıp 6 eklediğinizde elde ettiğinizle aynı sonucu elde edersiniz.” Her kart hangi sayıyı gizliyor? @fig:how-opening bu üç bilmeceyi eşit kollu terazilerle gösteriyor. İlk terazi, kutunun tek bir ağırlık değeri için dengededir. İkinci terazi hiçbir zaman dengeye gelmez. Üçüncü terazi her ağırlık için dengededir.
+Üç kartın her biri bir sayı gizliyor. A kartı şöyle diyor: “Gizlediğim sayının 2 katına 3 eklerseniz 5 elde edersiniz.” B kartı şöyle diyor: “Gizlediğim sayının 2 katına 3 ekleyin. Aynı sayının 2 katına 5 eklediğinizde de aynı sonucu elde edersiniz.” C kartı şöyle diyor: “Gizlediğim sayıya 3 ekleyin ve sonucu iki katına çıkarın. Aynı sayının 2 katına 6 eklediğinizde de aynı sonucu elde edersiniz.” Her kart hangi sayıyı gizliyor? @fig:how-opening bu üç bulmacayı eşit kollu terazilerle gösteriyor. İlk terazi, kutunun tek bir ağırlık değeri için dengededir. İkinci terazi hiçbir zaman dengeye gelmez. Üçüncü terazi her ağırlık için dengededir.
 
 ::: figure fig:how-opening {fig=s11-how-opening width=0.9}
 Eşit kollu terazilerle gösterilen üç denklem. (a) $2x + 3 = 5$ denklemi $x = 1$ olduğunda dengededir. (b) $2x + 3 = 2x + 5$ denkleminde her zaman sağ kefe aşağı iner, çünkü sağ kefede iki birim daha fazla vardır. (c) $2(x + 3) = 2x + 6$ denkleminde iki kefede de aynı şeyler vardır, bu yüzden her $x$ için dengededir.
@@ -22,9 +22,9 @@ Bu bölüm birinci dereceden denklemlerin üç türünü bir araya getirir: tek 
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-- bir birinci dereceden denklem için tek çözüm, hiç çözüm ya da her sayının çözüm olması durumlarından hangisinin geçerli olduğunu belirlemek;
+- birinci dereceden bir denklem için tek çözüm olması, çözüm olmaması ya da her sayının çözüm olması durumlarından hangisinin geçerli olduğunu belirlemek;
 - iki tarafının denk ifadeler olduğunu göstererek bir denklemin özdeşlik olduğunu ispatlamak;
-- bir birinci dereceden denklemi $ax = b$ biçimine getirmek ve çözüm kümesini $a$ ile $b$'den okumak;
+- birinci dereceden bir denklemi $ax = b$ biçimine getirmek ve çözüm kümesini $a$ ile $b$'den okumak;
 - bir çözümü kaybettiren ya da yeni bir çözüm ekleyen adımları bulmak ve cevaplarınızı bunlar açısından kontrol etmek;
 - parametre içeren bir denklemde her durumu veren parametre değerlerini bulmak.
 

@@ -28,7 +28,7 @@ reviewed_by: "Bora Gonul"
 ::: answer chk:bot-tables
 1. $2x + 1$ satırı $1, 3, 5, 7, 9, 11$ olur. $x + 4$ satırı $4, 5, 6, 7, 8, 9$ olur. İki satır da $x = 3$ için 7 değerini alır.
 2. $4x - 1 = 2x + 5$ denklemini çözün: $2x = 6$, buradan $x = 3$. Sonra $y = 4 \cdot 3 - 1 = 11$. Doğrular $(3, 11)$ noktasında kesişir.
-3. Hayır. $2x + 1 = 2x - 3$ denkleminin her iki tarafından $2x$ çıkarın: $1 = -3$ elde edersiniz ve bu yanlıştır. Denklemin çözümü yoktur, bu yüzden doğrular kesişmez. Eğimleri aynıdır ve aralarındaki uzaklık 4'tür.
+3. Hayır. $2x + 1 = 2x - 3$ denkleminin her iki tarafından $2x$ çıkarın: $1 = -3$ elde edersiniz ve bu yanlıştır. Denklemin çözümü yoktur, bu yüzden doğrular kesişmez. Eğimleri aynıdır ve her $x$ için aralarındaki düşey uzaklık 4'tür.
 :::
 
 ::: solution exr:bot-balance-read
@@ -93,7 +93,7 @@ $4x - 2$ satırı $-2, 2, 6, 10, 14, 18$ olur. $2x + 4$ satırı $4, 6, 8, 10, 1
 :::
 
 ::: solution exr:bot-phones
-$g$ gigabayt için A tarifesi $20 + 2g$ avro, B tarifesi $8 + 5g$ avro tutar. $20 + 2g = 8 + 5g$ denklemini çözün: $12 = 3g$, buradan $g = 4$. 4 gigabayt için iki tarife de 28 avro tutar. Daha fazla veri için A tarifesi daha ucuzdur: 5 gigabayt için A 30 avro, B 33 avro tutar.
+$g$ gigabayt için A tarifesi $20 + 2g$ lira, B tarifesi $8 + 5g$ lira tutar. $20 + 2g = 8 + 5g$ denklemini çözün: $12 = 3g$, buradan $g = 4$. 4 gigabayt için iki tarife de 28 lira tutar. Daha fazla veri için A tarifesi daha ucuzdur: 5 gigabayt için A 30 lira, B 33 lira tutar.
 :::
 
 ::: solution exr:bot-candles
@@ -121,7 +121,7 @@ $7x - 2 = 3x + 10$ için: $a = 7$, $b = -2$, $c = 3$, $d = 10$, buradan $x = \fr
 
 $2x + 5 = 6x - 3$ için: $a = 2$, $b = 5$, $c = 6$, $d = -3$, buradan $x = \frac{-3 - 5}{2 - 6} = \frac{-8}{-4} = 2$. Kontrol: $9 = 9$.
 
-$4x + 1 = 4x + 6$ için $a = c = 4$ olur, dolayısıyla $a - c = 0$. Formül 0'a bölmeyi gerektirir ve bunun anlamı yoktur. Her iki taraftan $4x$ çıkarın: $1 = 6$ yanlıştır, bu yüzden denklemin çözümü yoktur.
+$4x + 1 = 4x + 6$ için $a = c = 4$ olur, dolayısıyla $a - c = 0$. Formül 0'a bölmeyi gerektirir ve bu tanımsızdır. Her iki taraftan $4x$ çıkarın: $1 = 6$ yanlıştır, bu yüzden denklemin çözümü yoktur.
 :::
 
 ::: solution exr:bot-make

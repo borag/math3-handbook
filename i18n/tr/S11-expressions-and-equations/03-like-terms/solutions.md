@@ -103,7 +103,7 @@ Dikdörtgenin yüksekliği $4$, genişliği $x + 5$'tir. Parçaların alanları 
 :::
 
 ::: solution exr:lik-trick
-Sayıya $n$ deyin. $5$ eklemek $n + 5$ verir. $2$ ile çarpmak $2n + 10$ verir. $4$ çıkarmak $2n + 6$ verir. Yarıya bölmek $n + 3$ verir. $n$'yi çıkarmak $3$ verir. Cevap her sayı için $3$'tür.
+Sayıya $n$ deyin. $5$ eklemek $n + 5$ verir. $2$ ile çarpmak $2n + 10$ verir. $4$ çıkarmak $2n + 6$ verir. $2$'ye bölmek $n + 3$ verir. $n$'yi çıkarmak $3$ verir. Cevap her sayı için $3$'tür.
 :::
 
 ::: solution exr:lik-pyramid
