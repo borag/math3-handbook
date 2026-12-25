@@ -66,7 +66,7 @@ Beş günde gece yarısı ölçülen sıcaklıklar $-3$, $-7$, $0$, $2$ ve $-2$ 
 ::: exercise exr:idv-diver {level=2}
 Bir dalgıç, 0 olarak alınan su yüzeyinden sabit bir hızla 4 dakikada $-36$ m'ye iniyor.
 
-1. Her dakikadaki derinlik değişimini bulun.
+1. Dalgıcın konumunun her dakikada ne kadar değiştiğini bulun.
 2. Aynı hızla su yüzeyinden $-54$ m'ye inmek kaç dakika sürer?
 :::
 

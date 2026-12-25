@@ -6,7 +6,7 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: ""
 ---
 
-Salı sabahı sıcaklık $-7$ °C, pazar sabahı ise $-2$ °C idi. Hangi sabah daha soğuktu? Cevabı termometreden biliyorsunuz: $-7$ °C sıfırın daha çok altındadır, bu yüzden salı daha soğuktu. Leo emin değil. Şöyle diyor: “7, 2'den büyüktür, öyleyse $-7$, $-2$'den büyüktür.” Kimin dediği doğru ve [[negative-number|negatif sayılar]] için “daha büyük” ne anlama gelir?
+Salı sabahı sıcaklık $-7$ °C, sonraki haftanın pazar sabahı ise $-2$ °C idi. Hangi sabah daha soğuktu? Cevabı termometreden biliyorsunuz: $-7$ °C sıfırın daha çok altındadır, bu yüzden salı daha soğuktu. Leo emin değil. Şöyle diyor: “7, 2'den büyüktür, öyleyse $-7$, $-2$'den büyüktür.” Kimin dediği doğru ve [[negative-number|negatif sayılar]] için “daha büyük” ne anlama gelir?
 
 ## Soldaki daha küçüktür
 

@@ -23,7 +23,7 @@ $A$'nın $x$ eksenine göre ayna görüntüsü, $A$ ile aynı düşey doğru üz
 @fig:quad-mirror, $A(3, 2)$ noktasının üç görüntüsünü gösterir. Dört nokta, merkezi orijinde olan bir dikdörtgenin köşelerini oluşturur.
 
 ::: figure fig:quad-mirror {fig=s10-quad-mirror width=0.62}
-$A(3, 2)$ noktası ve ayna görüntüleri: $x$ eksenine göre $(3, -2)$, $y$ eksenine göre $(-3, 2)$; orijine göre simetriği ise $(-3, -2)$. Kesikli çizgiler katlama çizgilerini gösterir.
+$A(3, 2)$ noktası ve ayna görüntüleri: $x$ eksenine göre $(3, -2)$, $y$ eksenine göre $(-3, 2)$; orijine göre simetriği ise $(-3, -2)$. Kesikli çizgiler $A$ noktasını görüntüleriyle birleştirir. Katlama çizgileri eksenlerdir.
 :::
 
 ::: example ex:quad-mirror (Ayna görüntüleri)

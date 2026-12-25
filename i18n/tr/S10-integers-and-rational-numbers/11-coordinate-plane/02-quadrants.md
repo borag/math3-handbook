@@ -26,7 +26,7 @@ $(a, b)$, bir eksen üzerinde olmayan bir nokta olsun. Nokta; $a > 0$ ve $b > 0$
 $y$ ekseni, birinci koordinatı 0 olan noktaların oluşturduğu düşey doğrudur. Sağındaki noktaların birinci koordinatı pozitif, solundaki noktaların birinci koordinatı negatiftir. $x$ ekseni, ikinci koordinatı 0 olan noktaların oluşturduğu yatay doğrudur. Üstündeki noktaların ikinci koordinatı pozitif, altındaki noktaların ikinci koordinatı negatiftir. I. bölge, $y$ ekseninin sağında ve $x$ ekseninin üstünde kalan parçadır; bu yüzden noktalarında $a > 0$ ve $b > 0$ olur. Diğer üç bölge için de sonuç, konumlarından aynı biçimde çıkar. $a = 0$ olan bir nokta $y$ ekseni, $b = 0$ olan bir nokta $x$ ekseni üzerindedir. Bölgeler eksenleri içermediğinden böyle bir nokta hiçbir bölgede değildir.
 :::
 
-Düzlemin her noktası şu altı yerden tam olarak birindedir: dört bölgeden biri, bir eksenin pozitif ya da negatif kısmı veya orijin. İspatta $a$ ve $b$ sayılarının her biri pozitif, negatif veya 0 olduğundan $3 \times 3 = 9$ işaret durumu vardır. Dört durum bölgeleri, dört durum eksenlerin yarılarını verir; $a = 0$, $b = 0$ durumu da orijini verir.
+Düzlemin her noktası şu dokuz yerden tam olarak birindedir: dört bölgeden biri, eksenlerin pozitif ya da negatif dört kısmından biri veya orijin. İspatta $a$ ve $b$ sayılarının her biri pozitif, negatif veya 0 olduğundan $3 \times 3 = 9$ işaret durumu vardır. Dört durum bölgeleri, dört durum eksenlerin yarılarını verir; $a = 0$, $b = 0$ durumu da orijini verir.
 
 ::: example ex:quad-quadrant (Bölgeyi bulma)
 1. $A(-3, 2)$: birinci koordinat negatif, ikinci koordinat pozitiftir; bu yüzden $A$, II. bölgededir.
