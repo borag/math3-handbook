@@ -1,7 +1,7 @@
 ---
 title: "Poincaré dualitesi"
 source: content/G5-algebraic-topology/11-poincare-duality/05-pdual-duality.md
-source_hash: "59180a52"
+source_hash: "8c538ee8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $I$ bir [[directed-set|yönlendirilmiş küme]] olsun.
 Değişmeli grupların $I$ üzerinde bir **yönlendirilmiş sistem**i (directed system), $f_{ii} = \mathrm{id}$ ve $f_{jk} f_{ij} = f_{ik}$ olmak üzere, $G_i$ gruplarının ve $i \le j$ için $f_{ij} \colon G_i \to G_j$ homomorfizmalarının bir ailesidir. Bunun $\varinjlim G_i$ **direkt limit**i (direct limit), $\bigoplus_i G_i$'nin, $a - f_{ij}(a)$ elemanlarının ürettiği alt gruba göre bölüm grubudur. İndüklenen dönüşümler için $g_i \colon G_i \to \varinjlim G_i$ yazın.
 :::
 
-::: lemma lem:pdual-direct-limit (Direkt limitler)
+::: lemma lem:pdual-direct-limit (Direkt limitler) {lean="none: this library has not stated it yet"}
 1. $\varinjlim G_i$'nin her elemanı, bir $i$ ve bir $a \in G_i$ için $g_i(a)$'dır ve ancak ve ancak bir $j \ge i$ için $f_{ij}(a) = 0$ ise $g_i(a) = 0$'dır.
 2. $f_{ij}$'lerle değişmeli dönüşümlerle, $A_i \to B_i \to C_i$ tam dizilerinin bir direkt limiti tamdır. İzomorfizmaların bir direkt limiti bir izomorfizmadır.
 3. $u \colon J \to I$, yönlendirilmiş kümelerin, sırayı koruyan ve görüntüsü kofinal olan bir dönüşümü olsun: her $i$ bir $u(j)$'nin altındadır. O zaman indüklenen $\varinjlim_J G_{u(j)} \to \varinjlim_I G_i$ dönüşümü bir izomorfizmadır.
@@ -34,7 +34,7 @@ Değişmeli grupların $I$ üzerinde bir **yönlendirilmiş sistem**i (directed 
 
 $M$ bir $n$-manifold olsun. İçermeyle sıralanan kompakt alt kümeleri yönlendirilmiş bir küme oluşturur, çünkü iki kompakt kümenin birleşimi kompakttır. $K \subseteq L$ için $(M, M \setminus L) \to (M, M \setminus K)$ içerme dönüşümü $H^k(M \mid K; R) \to H^k(M \mid L; R)$ kısıtlamalarını verir.
 
-::: definition def:pdual-compact-supports (Kompakt destekli kohomoloji)
+::: definition def:pdual-compact-supports (Kompakt destekli kohomoloji) {lean="none: the definition uses singular cohomology, which Mathlib does not have"}
 $M$'nin **kompakt destekli kohomoloji**si (cohomology with compact supports) şudur:
 $$ H^k_c(M; R) = \varinjlim_K H^k(M \mid K; R) , $$
 yani $K \subseteq M$ kompakt kümeleri üzerinden alınan direkt limittir.
@@ -50,14 +50,14 @@ $U \subseteq V$ açık kümeleri ve kompakt bir $K \subseteq U$ için eksizyon $
 
 $M$, Kısım 11.3'teki $\mu_K \in H_n(M \mid K; R)$ sınıflarıyla, $R$-yönlendirilmiş olsun. @eq:pdual-cap-relative gereğince $a \mapsto a \frown \mu_K$, $H^k(M \mid K; R)$'yi $H_{n-k}(M; R)$'ye gönderir. $K \subseteq L$ için $a'$, $a$'nın $L$'ye kısıtlaması olsun. $\mu_L$ sınıfının kısıtlaması $\mu_K$'dir, dolayısıyla $(M, M \setminus L) \to (M, M \setminus K)$ birim dönüşümü için doğallık (@prop:pdual-cap-cup) gereğince $a' \frown \mu_L = a \frown \mu_K$'dir.
 
-::: definition def:pdual-duality-map (Dualite dönüşümü)
+::: definition def:pdual-duality-map (Dualite dönüşümü) {lean="none: the definition uses cohomology with compact supports, which Mathlib does not have"}
 $R$-yönlendirilmiş bir $M$ $n$-manifoldunun **Poincaré dualite dönüşümü** (Poincaré duality map) şu homomorfizmadır:
 $$ D_M \colon H^k_c(M; R) \to H_{n-k}(M; R) , \qquad D_M(g_K(a)) = a \frown \mu_K . $$ {#eq:pdual-duality-map}
 :::
 
 Kısıtlanmış yönlendirmesiyle açık bir $U \subseteq M$ için, $U$'nun $\mu_K$ sınıfı eksizyon altında $M$'nin $\mu_K$ sınıfına gider. Demek ki doğallık, $D_M$'nin genişleme dönüşümüyle bileşkesinin, $D_U$ ve ardından içerme dönüşümü olduğunu gösterir.
 
-::: theorem thm:pdual-duality (Poincaré dualitesi)
+::: theorem thm:pdual-duality (Poincaré dualitesi) {lean="none: the statement uses cohomology with compact supports, which Mathlib does not have"}
 $M$, $R$-yönlendirilmiş bir $n$-manifold olsun. O zaman $D_M \colon H^k_c(M; R) \to H_{n-k}(M; R)$ her $k$ için bir izomorfizmadır.
 :::
 
@@ -72,7 +72,7 @@ Bir sonraki alt kısım @lem:pdual-mv lemmasını ispatlar, ondan sonraki alt k�
 
 ## Mayer-Vietoris adımı
 
-::: lemma lem:pdual-mv (Dualite ve Mayer-Vietoris)
+::: lemma lem:pdual-mv (Dualite ve Mayer-Vietoris) {lean="none: the statement uses cohomology with compact supports, which Mathlib does not have"}
 $U$ ve $V$ açık olmak üzere $M = U \cup V$ olsun. Şu tam dizi vardır:
 $$ \cdots \to H^k_c(U \cap V) \to H^k_c(U) \oplus H^k_c(V) \to H^k_c(M) \to H^{k+1}_c(U \cap V) \to \cdots , $$ {#eq:pdual-hc-mv}
 burada katsayılar $R$'dedir. $D_{U \cap V}$, $(D_U, - D_V)$ ve $D_M$ dönüşümleri onu, $n - k$ derecelerinde, @thm:exc-mayer-vietoris teoremindeki Mayer-Vietoris dizisine gönderir ve kareler işaret farkıyla değişmelidir. Demek ki $D_U$, $D_V$ ve $D_{U \cap V}$ bütün derecelerde izomorfizma ise $D_M$ de öyledir.
@@ -110,7 +110,7 @@ $M$'nin yönlendirmesini sabitleyin ve her açık alt kümeye kısıtlanmış y�
 
 ## Kapalı manifoldlar
 
-::: theorem thm:pdual-closed (Kapalı manifoldlar için Poincaré dualitesi)
+::: theorem thm:pdual-closed (Kapalı manifoldlar için Poincaré dualitesi) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $M$, temel sınıfı $[M]$ olan kapalı ve $R$-yönlendirilmiş bir $n$-manifold olsun. O zaman
 $$ D \colon H^k(M; R) \to H_{n-k}(M; R) , \qquad D(a) = a \frown [M] , $$ {#eq:pdual-closed}
 her $k$ için bir izomorfizmadır. $R = \mathbb{Z}/2$ ile bu, her kapalı manifold için geçerlidir.

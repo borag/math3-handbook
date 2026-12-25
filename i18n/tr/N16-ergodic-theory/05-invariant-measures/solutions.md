@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/N16-ergodic-theory/05-invariant-measures/solutions.md
-source_hash: "bbaa0786"
+source_hash: "e7163d3a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -93,7 +93,7 @@ Bir $j \ge 0$ için $4^j \le n + 1 < 2 \cdot 4^j$ ise $x_n = 1$, değilse $x_n =
 :::
 
 ::: solution exr:uqe-odometer-mixing
-Odometre @prop:uqe-odometer gereğince minimaldir. $f(x) = (-1)^{x_0}$ olsun. $\tau$ dönüşümü ilk basamağı her zaman değiştirir, dolayısıyla $f \circ \tau = -f$'dir. Bu $f$, $-1$ özdeğeri için bir özfonksiyondur ve hemen her yerde bir sabite eşit değildir, çünkü $[0]$ ve $[1]$ silindirlerinin her ikisinin de ölçüsü $\frac12$'dir. @thm:wmx-eigenfunctions gereğince $\tau$ zayıf karıştırıcı değildir.
+Odometre @prop:uqe-odometer gereğince minimaldir. $f(x) = (-1)^{x_0}$ olsun. $\tau$ dönüşümü ilk basamağı her zaman değiştirir, dolayısıyla $f \circ \tau = -f$'dir. Bu $f$, $-1$ özdeğeri için bir özfonksiyondur ve hemen her yerde bir sabite eşit olan bir fonksiyon değildir, çünkü $[0]$ ve $[1]$ silindirlerinin her ikisinin de ölçüsü $\frac12$'dir. @thm:wmx-eigenfunctions gereğince $\tau$ zayıf karıştırıcı değildir.
 
 $e^{2\pi i/8}$ için, $r_3(x) = x_0 + 2x_1 + 4x_2$ olmak üzere $f(x) = e^{2\pi i r_3(x) / 8}$ alın. $r_3(x)$, $8$ modülünde bir sayı olduğundan bu iyi tanımlıdır ve $8$ modülünde $r_3(\tau(x)) = r_3(x) + 1$'dir.
 :::

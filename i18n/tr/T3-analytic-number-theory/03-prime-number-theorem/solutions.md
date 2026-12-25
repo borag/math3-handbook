@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/T3-analytic-number-theory/03-prime-number-theorem/solutions.md
-source_hash: "bd14e94a"
+source_hash: "381d3ee1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Grafiksel çözümleme
 source: content/N10-dynamical-systems/01-orbits/04-orb-cobweb.md
-source_hash: "0e4791e6"
+source_hash: "a2e5f818"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ return pts
 @fig:orb-cobweb içindeki resim, lojistik dönüşümün $p_\mu = 1 - 1/\mu$ sabit noktası yakınındaki iki örümcek ağını gösterir. Orada $f_\mu'(x) = \mu (1 - 2x)$ olduğundan $f_\mu'(p_\mu) = 2 - \mu$ olur. $\mu = 2.8$ için eğim $-0.8$'dir ve yol $p_\mu$ çevresinde küçülen bir kare sarmalla dolanır. $\mu = 3.3$ için eğim $-1.3$'tür ve sarmal büyür. Sabit noktadaki eğim $0$ ile $1$ arasındaysa yol, dolanmadan sabit noktaya doğru çıkan ya da inen bir merdiven olur.
 
 ::: figure fig:orb-cobweb {fig=n10-orb-cobweb panels=2 width=1.0}
-Lojistik dönüşümün köşegenle (kesik çizgi) birlikte örümcek ağı diyagramları. (a) $\mu = 2.8$, $x_0 = 0.15$ ile: $p = \frac{9}{14}$ sabit noktasında $f'(p) = -0.8$ olur ve yol içe doğru sarmallanır. (b) $\mu = 3.3$, $x_0 = 0.69$ ile: $p = \frac{23}{33}$ sabit noktasında $f'(p) = -1.3$ olur ve yol bir $2$-çevrime doğru dışa sarmallanır.
+Lojistik dönüşümün köşegenle (kesik çizgi) birlikte örümcek ağı diyagramları. (a) $\mu = 2.8$, $x_0 = 0.2$ ile: $p = \frac{9}{14}$ sabit noktasında $f'(p) = -0.8$ olur ve yol içe doğru sarmallanır. (b) $\mu = 3.3$, $x_0 = 0.69$ ile: $p = \frac{23}{33}$ sabit noktasında $f'(p) = -1.3$ olur ve yol bir $2$-çevrime doğru dışa sarmallanır.
 :::
 
 ## Çeken ve iten sabit noktalar

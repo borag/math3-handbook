@@ -1,7 +1,7 @@
 ---
 title: "Tekil homoloji"
 source: content/G5-algebraic-topology/06-singular-homology/04-shom-singular.md
-source_hash: "9a71cb42"
+source_hash: "2856893a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Demek ki homeomorf uzayların homoloji grupları izomorftur: $f$'nin tersi $g$ i
 
 Bir tekil simpleksin görüntüsü yol bağlantılıdır, çünkü $\Delta^n$ dışbükeydir. Demek ki $X$'in tek bir yol bileşeninde bulunur (@def:tcon-path-component). Bu, zincir kompleksini parçalar.
 
-::: lemma lem:shom-components (Homoloji yol bileşenlerine ayrılır)
+::: lemma lem:shom-components (Homoloji yol bileşenlerine ayrılır) {lean="none: this library has not stated it yet"}
 $X_\alpha$, $X$'in yol bileşenleri ve $i_\alpha \colon X_\alpha \to X$ içerme dönüşümleri olsun. O zaman $(i_\alpha)_*$ dönüşümleri şu izomorfizmayı verir:
 $$ \bigoplus_\alpha H_n(X_\alpha) \cong H_n(X) . $$
 :::
@@ -83,7 +83,7 @@ burada $\partial_1 = 0$, $\partial_2 = 1$, $\partial_3 = 0$ vb. olur. $n$ tek sa
 
 Bir noktanın $0$ derecesindeki $\mathbb{Z}$ grubu can sıkıcıdır: bir uzayın homolojisi ancak uzay boşsa bütün derecelerde aşikârdır. İndirgenmiş homoloji bu grubu ortadan kaldırır.
 
-::: definition def:shom-reduced (İndirgenmiş homoloji)
+::: definition def:shom-reduced (İndirgenmiş homoloji) {lean="none: Mathlib has singular homology, but not reduced homology"}
 $X$ boş olmayan bir uzay olsun. $\tilde{C}(X)$ genişletilmiş zincir kompleksi her $n \ne -1$ derecesinde $C(X)$ ile aynıdır, $\tilde{C}_{-1}(X) = \mathbb{Z}$'dir ve $\partial_0$ olarak $\varepsilon \colon C_0(X) \to \mathbb{Z}$, $\varepsilon(\sum m_x x) = \sum m_x$ genişletme dönüşümü alınır. Homolojisi, $X$'in $\tilde{H}_n(X)$ **indirgenmiş homoloji**sidir (reduced homology).
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Silindirler, koniler ve süspansiyonlar
 source: content/G5-algebraic-topology/01-homotopy/05-htpy-cylinder.md
-source_hash: "a56a4a5f"
+source_hash: "b9283cb1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ G1'deki üç yapıştırma, bir $X$ uzayından ve aralıktan yeni uzaylar kurar.
 
 ## Dönüşüm silindiri
 
-::: definition def:htpy-mapping-cylinder (Dönüşüm silindiri)
+::: definition def:htpy-mapping-cylinder (Dönüşüm silindiri) {lean="none: Mathlib has no mapping cylinder"}
 $f \colon X \to Y$ bir dönüşüm olsun. @def:spq-adjunction tanımındaki $(X \times I) \cup_g Y$ yapıştırma uzayına $f$'nin **dönüşüm silindiri** (mapping cylinder) denir ve $M_f$ ile gösterilir. Burada $X \times \{ 1 \}$ kapalı kümesi, $g(x, 1) = f(x)$ ile $Y$'ye eklenir.
 :::
 
 Yani $M_f$, $X \times I$ silindirinin $X \times \{ 1 \}$ üst yüzünün $f$ boyunca $Y$'ye yapıştırılmasıyla elde edilir. $(x, s)$ noktasının sınıfını $[x, s]$ ile yazarız, böylece $[x, 1] = f(x)$ olur. Alt yüz $X \times \{ 0 \}$, $j(x) = [x, 0]$ dönüşümüyle $M_f$ içinde $X$'in bir kopyasını verir. @fig:htpy-mapping-cylinder içindeki resim, çemberin $z \mapsto z^2$ dönüşümünün dönüşüm silindirini gösterir: $z$ üzerindeki her dikey doğru parçası, üst çemberin $z^2$ noktasında biter. Yani üst çemberin her noktasına iki doğru parçası ulaşır.
 
-::: theorem thm:htpy-mapping-cylinder (Dönüşüm silindirinden hedef uzayına retraksiyon)
+::: theorem thm:htpy-mapping-cylinder (Dönüşüm silindirinden hedef uzayına retraksiyon) {lean="none: the statement uses the mapping cylinder, which Mathlib does not have"}
 $f \colon X \to Y$ bir dönüşüm olsun. O zaman $Y$, şu homotopi ile $M_f$'nin bir deformasyon retraktıdır:
 $$ H([x, s], t) = [x, (1 - t) s + t] , \qquad H(y, t) = y . $$
 Yani $M_f \simeq Y$.
@@ -36,7 +36,7 @@ $r = H_1$ retraksiyonu $[x, s]$ noktasını $f(x)$ noktasına gönderir, yani $r
 
 G1'de @def:spq-adjunction tanımından sonra olduğu gibi, bir $X$ uzayı için $C X = (X \times I) / (X \times \{ 1 \})$ uzayına $X$ üzerindeki koni denir; bu, **uzay üzerinde koni** (cone on a space) kavramıdır. $X \times \{ 1 \}$ kümesinin sınıfı koninin tepe noktasıdır. Koni, $X$'ten bir noktaya giden dönüşümün dönüşüm silindiridir (@exr:htpy-cone-cylinder). $(p, t) \mapsto (1 - t) p$ dönüşümü, kompakt bir uzaydan Hausdorff bir uzaya giden sürekli ve birebir örten bir $C S^n \to D^{n+1}$ dönüşümü verir. Bu yüzden @thm:tcpt-homeomorphism gereğince $C S^n \cong D^{n+1}$ olur. $n = 1$ için bu, @exr:spq-cone-suspension alıştırmasıdır.
 
-::: proposition prop:htpy-cone-contractible (Koniler büzülebilirdir)
+::: proposition prop:htpy-cone-contractible (Koniler büzülebilirdir) {lean="none: Mathlib has no cone on a space"}
 Her $X$ uzayı için $C X$ konisinin tepe noktası üzerine bir deformasyon retraksiyonu vardır. Yani $C X$ büzülebilirdir.
 :::
 
@@ -50,7 +50,7 @@ $X$ uzayının kendisinin büzülebilir olması gerekmez: $C S^1$ büzülebilird
 
 $X \times [-1, 1]$ uzayında $X \times \{ 1 \}$ bir noktaya, $X \times \{ -1 \}$ başka bir noktaya çökertilerek elde edilen $S X$ uzayına $X$'in süspansiyonu denir; bu, **uzayın süspansiyonu** (suspension of a space) kavramıdır. Bu, $X$ üzerindeki iki koninin alt yüzleri boyunca yapıştırılmasıdır (@fig:htpy-cone-suspension).
 
-::: proposition prop:htpy-suspension-sphere (Kürelerin süspansiyonları)
+::: proposition prop:htpy-suspension-sphere (Kürelerin süspansiyonları) {lean="none: Mathlib has no suspension of a space"}
 $n \ge 0$ için $S(S^n)$ süspansiyonu $S^{n+1}$'e homeomorftur.
 :::
 

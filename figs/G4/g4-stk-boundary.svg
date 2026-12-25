@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.56pt" height="131.62pt" viewBox="0 0 379.56 131.62">
-<!-- figure g4-stk-boundary from figs/G4/g4-stk-boundary.py, function boundary; no label -->
-<metadata id="m3-figure">{"name": "g4-stk-boundary", "source": "figs/G4/g4-stk-boundary.py", "function": "boundary", "labels": [], "sha256": "c67e2726a97ecc5006a57a12b698fc85d5040dc48b0ac06ef9e7f1fac6f462b8", "alt": "Three panels. On the left, a disc whose edge runs counterclockwise, with an outward arrow and a tangent arrow at four points. In the middle, a ring whose outer edge runs counterclockwise and inner edge clockwise. On the right, a solid cylinder with arrows on its top and bottom circles and a small circular arrow on its side."}</metadata>
+<!-- figure g4-stk-boundary from figs/G4/g4-stk-boundary.py, function boundary; fig:stk-boundary -->
+<metadata id="m3-figure">{"name": "g4-stk-boundary", "source": "figs/G4/g4-stk-boundary.py", "function": "boundary", "labels": ["fig:stk-boundary"], "sha256": "c67e2726a97ecc5006a57a12b698fc85d5040dc48b0ac06ef9e7f1fac6f462b8", "alt": "Three panels. On the left, a disc whose edge runs counterclockwise, with an outward arrow and a tangent arrow at four points. In the middle, a ring whose outer edge runs counterclockwise and inner edge clockwise. On the right, a solid cylinder with arrows on its top and bottom circles and a small circular arrow on its side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

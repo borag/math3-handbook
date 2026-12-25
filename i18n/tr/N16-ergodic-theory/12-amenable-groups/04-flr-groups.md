@@ -1,7 +1,7 @@
 ---
 title: "Hangi gruplar?"
 source: content/N16-ergodic-theory/12-amenable-groups/04-flr-groups.md
-source_hash: "e0c95e6d"
+source_hash: "1bed07b2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Bu bir çelişkidir. İkinci ifade @prop:flr-closure içindeki madde 1'den çık
 Serbest grup, iki yoldan iki kümenin birleşimi olarak, en çok dört harfli kelimeler üzerinde. Solda: $W(a)$ (koyu) ve $aW(a^{-1})$ (açık). Sağda: $W(b)$ ve $bW(b^{-1})$. $w$'den $wa$'ya giden ayrıt sağa, $wb$'ye giden ayrıt yukarı gider.
 :::
 
-Bu iki birleşim $F$'nin bir [[paradoxical-decomposition|paradoksal ayrışımıdır]] (@def:riem-paradoxical) ve @eq:flr-one-two, @prop:riem-paradox-no-measure önermesidir. Bu, Banach ve Tarski paradoksunu (@thm:riem-banach-tarski) açıklar. Hausdorff teoremi gereğince uzayın iki dönmesi bir serbest grup üretir. Düzlemde bu olamaz. $\Gamma$, düzlemin $x \mapsto Ux + c$ izometrilerinden oluşan sayılabilir bir grup olsun. $\Gamma$'daki ötelemeler değişmeli bir normal alt grup oluşturur. Bölüm grubu, $U$ ortogonal matrislerinden oluşan bir gruptur. Bunun dönmeleri değişmeli bir normal alt grup oluşturur ve bölüm grubunun en çok iki elemanı vardır. Demek ki @cor:flr-abelian gereğince $\Gamma$ amenabldır.
+Bu iki birleşim $F$'nin bir [[paradoxical-decomposition|paradoksal ayrışımıdır]] (@def:riem-paradoxical) ve @eq:flr-one-two, @prop:riem-paradox-no-measure önermesidir. Bu, Banach ve Tarski paradoksunu (@thm:riem-banach-tarski) açıklar. Hausdorff teoremi gereğince uzayın bir serbest grup üreten iki dönmesi vardır. Düzlemde bu olamaz. $\Gamma$, düzlemin $x \mapsto Ux + c$ izometrilerinden oluşan sayılabilir bir grup olsun. $\Gamma$'daki ötelemeler değişmeli bir normal alt grup oluşturur. Bölüm grubu, $U$ ortogonal matrislerinden oluşan bir gruptur. Bunun dönmeleri değişmeli bir normal alt grup oluşturur ve bölüm grubunun en çok iki elemanı vardır. Demek ki @cor:flr-abelian gereğince $\Gamma$ amenabldır.
 
 ::: theorem thm:flr-tarski (Tarski, ispatsız)
 Sayılabilir bir grup, ancak ve ancak kendi elemanlarıyla soldan çarpmalar altında paradoksal ayrışımı yoksa amenabldır [@tarski1938].

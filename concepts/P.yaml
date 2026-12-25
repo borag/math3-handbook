@@ -5194,6 +5194,7 @@
   term:
     en: Shannon entropy
     vi: entropy Shannon
+    tr: Shannon entropisi
   forms:
     en: [Shannon entropies]
     vi: []
@@ -5203,6 +5204,7 @@
   term:
     en: bit of information
     vi: bit thông tin
+    tr: bilgi biti
   forms:
     en: [bits of information]
     vi: []
@@ -5212,6 +5214,7 @@
   term:
     en: Gibbs' inequality
     vi: bất đẳng thức Gibbs
+    tr: Gibbs eşitsizliği
   forms:
     en: []
     vi: []
@@ -5221,6 +5224,7 @@
   term:
     en: joint entropy
     vi: entropy đồng thời
+    tr: ortak entropi
   forms:
     en: [joint entropies]
     vi: []
@@ -5230,6 +5234,7 @@
   term:
     en: conditional entropy of a random variable
     vi: entropy có điều kiện của biến ngẫu nhiên
+    tr: rastgele değişkenin koşullu entropisi
   forms:
     en: [conditional entropies of random variables]
     vi: []
@@ -5239,6 +5244,7 @@
   term:
     en: chain rule for entropy
     vi: quy tắc dây chuyền cho entropy
+    tr: entropi için zincir kuralı
   forms:
     en: []
     vi: []
@@ -5248,6 +5254,7 @@
   term:
     en: grouping rule for entropy
     vi: quy tắc nhóm cho entropy
+    tr: entropi için gruplama kuralı
   forms:
     en: []
     vi: []
@@ -5258,15 +5265,18 @@
   term:
     en: divergence of two laws
     vi: độ phân kỳ của hai phân phối
+    tr: iki dağılımın ıraksaması
   forms:
     en: [divergence, divergences]
     vi: [độ phân kỳ]
+    tr: [ıraksama]
   home: P5/02-divergence-information/02-mutu-divergence
   prerequisites: [probability-mass-function]
 - id: log-sum-inequality
   term:
     en: log sum inequality
     vi: bất đẳng thức tổng lôgarit
+    tr: log-toplam eşitsizliği
   forms:
     en: []
     vi: []
@@ -5276,6 +5286,7 @@
   term:
     en: mutual information
     vi: thông tin tương hỗ
+    tr: karşılıklı bilgi
   forms:
     en: []
     vi: []
@@ -5285,6 +5296,7 @@
   term:
     en: conditional mutual information
     vi: thông tin tương hỗ có điều kiện
+    tr: koşullu karşılıklı bilgi
   forms:
     en: []
     vi: []
@@ -5294,15 +5306,18 @@
   term:
     en: Markov triple of random variables
     vi: bộ ba Markov của các biến ngẫu nhiên
+    tr: rastgele değişkenlerin Markov üçlüsü
   forms:
     en: [Markov triple, Markov triples]
     vi: [bộ ba Markov]
+    tr: [Markov üçlüsü]
   home: P5/02-divergence-information/05-mutu-data-processing
   prerequisites: [conditional-mutual-information]
 - id: data-processing-inequality
   term:
     en: data processing inequality
     vi: bất đẳng thức xử lý dữ liệu
+    tr: veri işleme eşitsizliği
   forms:
     en: [data processing inequalities]
     vi: []
@@ -5312,6 +5327,7 @@
   term:
     en: strong data processing inequality
     vi: bất đẳng thức xử lý dữ liệu mạnh
+    tr: güçlü veri işleme eşitsizliği
   forms:
     en: [strong data processing inequalities]
     vi: []
@@ -5321,6 +5337,7 @@
   term:
     en: Stein's lemma for tests
     vi: bổ đề Stein cho kiểm định
+    tr: testler için Stein lemması
   forms:
     en: []
     vi: []
@@ -5330,6 +5347,7 @@
   term:
     en: law of maximum entropy
     vi: phân phối có entropy cực đại
+    tr: maksimum entropi dağılımı
   forms:
     en: [laws of maximum entropy]
     vi: []
@@ -5339,6 +5357,7 @@
   term:
     en: information projection
     vi: phép chiếu thông tin
+    tr: bilgi izdüşümü
   forms:
     en: [information projections]
     vi: []

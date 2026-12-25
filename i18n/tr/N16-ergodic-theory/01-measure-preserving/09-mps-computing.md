@@ -1,7 +1,7 @@
 ---
 title: "Sistemlerle hesap"
 source: content/N16-ergodic-theory/01-measure-preserving/09-mps-computing.md
-source_hash: "8deeca0d"
+source_hash: "0322cd18"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ func ExactOrbit(a, q uint64, n int) []uint64 {
 }
 ```
 
-Çıktı, $x$'e uzaklığı en çok $\frac{1}{2q}$ olan bir noktanın kesin yörüngesidir. $n$ adım sonra $x$'in yörüngesine uzaklık $\frac{2^n}{2q}$ olabilir, dolayısıyla $q \approx 2^{62}$ için iki yörünge yaklaşık $60$ adım sonra birbirinden ayrılır. Ama yörünge $0$'da bitmez. Periyodiktir ve $a$ ile $q$'nun ortak çarpanı yoksa periyodu $2$'nin $q$ modülündeki mertebesidir.
+Çıktı, $x$'e uzaklığı en çok $\frac{1}{2q}$ olan bir noktanın kesin yörüngesidir. $n$ adım sonra $x$'in yörüngesine uzaklık $\frac{2^n}{2q}$ olabilir, dolayısıyla $q \approx 2^{62}$ için iki yörünge yaklaşık $60$ adım sonra birbirinden ayrılır. Ama $a \ne 0$ için yörünge $0$'da bitmez. Periyodiktir ve $a$ ile $q$'nun ortak çarpanı yoksa periyodu $2$'nin $q$ modülündeki mertebesidir.
 
 $p$ asal olmak üzere bir $q = 2p + 1$ asalı alın. @thm:fermat-little gereğince mertebe $2p$'yi böler ve $q > 3$ ise $1$ ya da $2$ değildir. Demek ki en az $p$'dir. $q = 2^{62} - 10565 = 4611686018427377339$ sayısı böyle bir asaldır ve periyot $2 \cdot 10^{18}$'den büyüktür. $x = 0.1$ için ilk $10^6$ noktanın $[0, 1)$'in dört çeyreğindeki oranları $0.2504$, $0.2500$, $0.2500$ ve $0.2496$'dır.
 

@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: dolanım sayıları"
 source: content/G5-algebraic-topology/02-fundamental-group/07-fgrp-link-n2.md
-source_hash: "388fcfef"
+source_hash: "b62d95a5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ N2, kapalı bir eğrinin bir noktanın etrafında kaç kez döndüğünü eğris
 
 N2, kapalı ve parçalı pürüzsüz bir $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^2$ eğrisinin, izi üzerinde olmayan bir $\mathbf{p}$ noktası etrafındaki $w(\boldsymbol{\gamma}, \mathbf{p})$ dolanım sayısını, açı alanının eğrisel integralinin $1/2\pi$ katı olarak tanımlar (@def:winding-number, @eq:li-winding). $\hat{\gamma}(s) = \boldsymbol{\gamma}(a + s(b - a)) - \mathbf{p}$ olsun; bu, $\mathbb{R}^2 \setminus \{ 0 \}$'da bir ilmektir.
 
-::: proposition prop:fgrp-winding-degree (Dolanım sayısı ve derece)
+::: proposition prop:fgrp-winding-degree (Dolanım sayısı ve derece) {lean="none: the statement uses the winding number of a loop in the plane around a point, which Mathlib does not have"}
 $w(\boldsymbol{\gamma}, \mathbf{p}) = \deg \hat{\gamma}$ olur; sağ taraf, $\hat{\gamma}$'nın $0$ etrafındaki derecesidir.
 :::
 

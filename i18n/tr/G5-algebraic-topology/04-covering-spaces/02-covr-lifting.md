@@ -1,7 +1,7 @@
 ---
 title: "Örtü dönüşümleri ve yükseltme"
 source: content/G5-algebraic-topology/04-covering-spaces/02-covr-lifting.md
-source_hash: "56b4610f"
+source_hash: "feab6263"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $p \colon \tilde{X} \to X$ bir dönüşüm olsun. $U \subseteq X$ açık kümesi
 Düzgün örtülen bir küme. $X$ tabanı, bir $U$ açık kümesiyle birlikte alttadır. Onun üstünde $p^{-1}(U)$, üç ayrık açık kümenin, $V_1$, $V_2$ ve $V_3$'ün birleşimidir ve oklar, $p$'nin bunların her birini $U$ üzerine gönderdiğini gösterir. $U$'nun $x$ noktasının her yaprakta bir ters görüntüsü vardır.
 :::
 
-::: lemma lem:covr-sheets-constant (Yaprak sayısı)
+::: lemma lem:covr-sheets-constant (Yaprak sayısı) {lean="none: this library has not stated it yet"}
 $p \colon \tilde{X} \to X$ bir örtü dönüşümü olsun. $p^{-1}(x)$ lifinin nokta sayısı $x$'e göre yerel sabittir. $X$ bağlantılıysa bu sayı her $x \in X$ için aynıdır; ayrıca $\tilde{X}$ de boş değilse $p$ örtendir.
 :::
 
@@ -102,7 +102,7 @@ $\tilde{f}$, $\tilde{x}_0$'da $p_* [\tilde{f}] = 1$ olan bir ilmek olsun. O zama
 $f$'nin $\tilde{x}_0$'dan başlayan $\tilde{f}$ yükseltmesi bir ilmek ise $[f] = p_* [\tilde{f}]$, $H$ içindedir. Tersine, $\tilde{x}_0$'daki bir $\tilde{g}$ ilmeği için $[f] = p_* [\tilde{g}]$ olsun. $p \circ \tilde{g}$'nin $\tilde{x}_0$'dan başlayan yükseltmesi $\tilde{g}$'dir ve bu bir ilmektir. $\partial I$'ya göre $f \simeq p \circ \tilde{g}$ olduğundan, @cor:covr-path-homotopy gereğince $f$'nin $\tilde{x}_0$'dan başlayan yükseltmesi aynı $\tilde{x}_0$ noktasında biter.
 :::
 
-::: proposition prop:covr-sheets (Yaprak sayısı)
+::: proposition prop:covr-sheets (Yaprak sayısı) {lean="none: this library has not stated it yet"}
 $p \colon (\tilde{X}, \tilde{x}_0) \to (X, x_0)$, $\tilde{X}$ ve $X$ yol bağlantılı olmak üzere bir örtü dönüşümü olsun ve $H = p_* \pi_1(\tilde{X}, \tilde{x}_0)$ olsun. $H [f] \mapsto \tilde{x}_0 \cdot [f]$ dönüşümü, $H$'nin $\pi_1(X, x_0)$ içindeki sağ yan kümelerinin kümesinden $p^{-1}(x_0)$ lifine birebir örten bir dönüşümdür. Demek ki $p$'nin yaprak sayısı $[\pi_1(X, x_0) : H]$ indeksidir.
 :::
 
@@ -120,7 +120,7 @@ Sekiz şeklinin üzerindeki ağaç için $\Gamma$ kendi maksimal ağacıdır, bu
 
 $H$ alt grubu, lifteki $\tilde{x}_0$ noktasının seçimine bağlıdır, ama bu bağlılık yalnızca eşleniklik farkıyladır.
 
-::: lemma lem:covr-conjugate (Lifteki noktayı değiştirmek)
+::: lemma lem:covr-conjugate (Lifteki noktayı değiştirmek) {lean="none: this library has not stated it yet"}
 $p \colon \tilde{X} \to X$ bir örtü dönüşümü, $\tilde{x}_0, \tilde{x}_1 \in p^{-1}(x_0)$ ve $\tilde{x}_1 = \tilde{x}_0 \cdot [g]$ olsun. O zaman
 $$ p_* \pi_1(\tilde{X}, \tilde{x}_1) = [g]^{-1} \, p_* \pi_1(\tilde{X}, \tilde{x}_0) \, [g] . $$ {#eq:covr-conjugate}
 $\tilde{X}$ yol bağlantılıysa, lifin $\tilde{x}$ noktaları için $p_* \pi_1(\tilde{X}, \tilde{x})$ alt grupları, $\pi_1(X, x_0)$'ın alt gruplarının tam bir eşlenik sınıfını oluşturur.

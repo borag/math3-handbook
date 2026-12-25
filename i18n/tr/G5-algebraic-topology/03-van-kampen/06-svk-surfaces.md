@@ -1,7 +1,7 @@
 ---
 title: "Yüzeyler ve düğümler"
 source: content/G5-algebraic-topology/03-van-kampen/06-svk-surfaces.md
-source_hash: "7d72667f"
+source_hash: "2012a31d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Sınırında bir kelime olan bir çokgen, G1'deki gibi yapıştırılır (@fig:s
 Kelimeleriyle birlikte dört çokgen; kelimeler işaretli köşeden başlayarak saat yönünün tersine okunur. (a) Simit, $a b a^{-1} b^{-1}$. (b) Projektif düzlem, $a a$ ile disk: her sınır noktası karşısındaki noktaya yapıştırılır. (c) Klein şişesi, $a b a b^{-1}$. (d) Cinsi $2$ olan yüzey, $a_1 b_1 a_1^{-1} b_1^{-1} a_2 b_2 a_2^{-1} b_2^{-1}$ ile sekizgen. Her çokgende bütün köşeler tek bir noktaya yapıştırılır.
 :::
 
-::: proposition prop:svk-surfaces (Yüzeylerin grupları)
+::: proposition prop:svk-surfaces (Yüzeylerin grupları) {lean="none: the proof needs the theorem of Seifert and van Kampen, which Mathlib does not have"}
 Şu çokgenler bütün köşelerini tek bir noktaya yapıştırır ve yapıştırılmış uzayların grupları gösterildiği gibidir.
 
 1. $T^2$ simidi, $a b a^{-1} b^{-1}$ ile kare: $\langle a, b \mid a b a^{-1} b^{-1} \rangle \cong \mathbb{Z}^2$.
@@ -46,7 +46,7 @@ G1 ve Bölüm 1, $\mathbb{R}P^2$'yi $a b a b$ kelimesiyle kare olarak da verir. 
 
 @prop:svk-surfaces önermesindeki gruplar sunumlarla verilir ve iki sunumun aynı grubu verip vermediğine karar vermek genel olarak zordur. Değişmelileştirmelerini karşılaştırmak ise kolaydır. Bir $r$ kelimesi ve bir $s$ harfi için $e_s(r)$ üs toplamı, $r$'deki $s$ üslerinin toplamıdır. Demek ki $e_a(a b a b^{-1}) = 2$ ve $e_b(a b a b^{-1}) = 0$'dır.
 
-::: lemma lem:svk-abelianize (Bir sunumun değişmelileştirmesi)
+::: lemma lem:svk-abelianize (Bir sunumun değişmelileştirmesi) {lean="none: Mathlib has presented groups and the abelianization, but not the abelianization of a presentation"}
 $G = \langle S \mid R \rangle$ olsun. O zaman $G / G'$ değişmelileştirmesi $\mathbb{Z}^S / L$'ye izomorftur; burada $L$, $r \in R$ için $(e_s(r))_{s \in S}$ vektörlerinin ürettiği alt gruptur.
 :::
 
@@ -66,7 +66,7 @@ Sonlu $S$ ve $R$ için üs toplamlarını, her bağıntı için bir satırı ve 
 
 `examples/G5/freegroup/freegroup.go` dosyasındaki `Abelianize` fonksiyonu bu algoritmayı izler. Bağıntı sözcüklerini karakter dizileri olarak alır; küçük harf bir üreteci, büyük harf onun tersini gösterir, yani `abaB`, $a b a b^{-1}$'dir. Testleri sonraki sonucun dört grubunu kontrol eder. Klein şişesi $1$ rankını ve $2$ burulmasını, simit $2$ rankını, cinsi $2$ olan yüzey $4$ rankını ve $\langle x, y \mid x^2 y^{-3} \rangle$ grubu $1$ rankını verir.
 
-::: corollary cor:svk-abelianization-distinguishes (Yüzeyler farklıdır)
+::: corollary cor:svk-abelianization-distinguishes (Yüzeyler farklıdır) {lean="none: the proof needs the groups of the surfaces, which this library has not stated yet"}
 $S^2$, $M_g$ ve $N_h$'nin gruplarının değişmelileştirmeleri sırayla şunlardır:
 $$ 0, \qquad \mathbb{Z}^{2g}, \qquad \mathbb{Z}^{h-1} \oplus \mathbb{Z}/2 . $$
 Demek ki $S^2$, $g \ge 1$ için $M_g$ ve $h \ge 1$ için $N_h$ uzaylarından hiçbir ikisinin homotopi tipi aynı değildir ve hiçbir ikisi homeomorf değildir. Özellikle $T^2$, $\mathbb{R}P^2$, $K$ ve $S^2$ birbirinden farklıdır.
@@ -90,7 +90,7 @@ bu, $S^3 \setminus \{ p_\infty \}$'dan $\mathbb{R}^3$ üzerine bir homeomorfizma
 
 Bir nokta çıkarmak bu tümleyenlerin grubunu değiştirmez. $O$, $S^3$'ün yol bağlantılı açık bir alt kümesi ve $p \in O$ olsun. $O$'da $p$ çevresindeki küçük bir $B$ açık yuvarı, $\mathbb{R}^3$'teki açık bir yuvara homeomorftur. Demek ki $B \setminus \{ p \}$ yol bağlantılıdır, homotopi tipi $S^2$'ninkidir ve basit bağlantılıdır (@prop:htpy-punctured-space, @prop:fgrp-sphere). $O \setminus \{ p \}$ kümesi de yol bağlantılıdır. $O \setminus \{ p \}$'nin iki noktası arasında $O$'da bir yol alın. Yolun $p$'de olduğu anlar kompakt bir küme oluşturur ve bu küme, $B$'nin ters görüntüsünün sonlu sayıda bileşeniyle örtülür. Böyle her bileşende, bu anları içeren ve uçları $B \setminus \{ p \}$'ye giden kapalı bir aralık alın. Bu aralıkta yolun yerine, $B \setminus \{ p \}$'de uçları aynı olan bir yol koyun. Şimdi @thm:svk-van-kampen teoremini, taban noktası $B \setminus \{ p \}$'de olmak üzere $O \setminus \{ p \}$ ve $B$'ye uygulayın. Hem $\pi_1(B)$ hem $\pi_1(B \setminus \{ p \})$ aşikârdır, dolayısıyla $\pi_1(O \setminus \{ p \}) \cong \pi_1(O)$ olur.
 
-::: proposition prop:svk-circle-complement (Bir çemberin tümleyeni)
+::: proposition prop:svk-circle-complement (Bir çemberin tümleyeni) {lean="none: the proof needs the theorem of Seifert and van Kampen, which Mathlib does not have"}
 $\mathbb{R}^3$'te yuvarlak bir çemberin tümleyeninin grubu $\mathbb{Z}$'dir.
 :::
 
@@ -100,7 +100,7 @@ $\mathbb{R}^3$'ün bir benzerlik dönüşümü çemberi $\sigma(C_2)$'ye taşır
 
 Bir üreteç, parmaktaki bir yüzük gibi, çemberin çevresinde bir kez dolanan küçük bir ilmektir. @exr:svk-two-lines bir çember yerine iki doğru çıkarır. Şimdi $k$, $T$ üzerindeki $\theta \mapsto (e^{2 i \theta}, e^{3 i \theta}) / \sqrt{2}$ eğrisi olsun. $\mathbb{R}^3$'teki $\sigma(k)$ görüntüsü, @fig:svk-trefoil içindeki yonca düğümüdür.
 
-::: proposition prop:svk-trefoil (Yonca düğümünün grubu)
+::: proposition prop:svk-trefoil (Yonca düğümünün grubu) {lean="none: the proof needs the theorem of Seifert and van Kampen, which Mathlib does not have"}
 $k$ yonca düğümünün $S^3$'teki tümleyeninin ve $\sigma(k)$'nin $\mathbb{R}^3$'teki tümleyeninin grubu $\langle x, y \mid x^2 = y^3 \rangle$'tür.
 :::
 

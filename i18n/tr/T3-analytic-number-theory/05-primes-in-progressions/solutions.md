@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/T3-analytic-number-theory/05-primes-in-progressions/solutions.md
-source_hash: "a2eb67a0"
+source_hash: "24358de8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -144,7 +144,7 @@ ve mutlak değer en çok $\frac{3C}{\log x}$'tir. Demek ki seri Cauchy ölçüt�
 :::
 
 ::: solution exr:anpr-error-constant
-$Y = \sqrt q \log q$ olsun. @thm:anch-polya-vinogradov gereğince $\sum_{n \le N} \chi(n)$ toplamları en çok $2Y$'dir. Kısmi toplama, $y \ge 1$ için $\big| \sum_{m > y} \frac{\chi(m)}{m} \big| \le \frac{4Y}{y}$ verir. $1 \le y \le Y$ için $y < m \le Y$ üzerinden toplam en çok $1 + \log Y$'dir, dolayısıyla kalanın tamamı $O(\log q)$'dur.
+$Y = \sqrt q \log q$ olsun. @thm:anch-polya-vinogradov gereğince $\sum_{n \le N} \chi(n)$ toplamları mutlak değerce en çok $2Y$'dir. Kısmi toplama, $y \ge 1$ için $\big| \sum_{m > y} \frac{\chi(m)}{m} \big| \le \frac{4Y}{y}$ verir. $1 \le y \le Y$ için $y < m \le Y$ üzerinden toplam en çok $1 + \log Y$'dir, dolayısıyla kalanın tamamı $O(\log q)$'dur.
 
 1. $\frac{\chi(n) \log n}{n}$'nin toplamında $n \le Y$ olan terimlerin toplamı $O(\log^2 q)$'dur. $\frac{\log t}{t}$ fonksiyonu $t \ge e$ için azalır, dolayısıyla kısmi toplamayla öbürleri $O\big( Y \cdot \frac{\log Y}{Y} \big) = O(\log q)$ verir. Şimdi bu toplamı @thm:anpr-dirichlet teoreminin ispatının 2. adımındaki gibi yazın. Bunun değeri, $L(1, \chi)\, T_\chi(x)$'ten $\frac{\chi(d) \Lambda(d)}{d} \sum_{m > x/d} \frac{\chi(m)}{m}$'nin toplamı çıkarılınca elde edilir. $d \le \frac xY$ için bu terimlerin toplamı en çok $\frac{4Y}{x} \psi\big( \frac xY \big) \le 16$'dır. $\frac xY < d \le x$ için toplamları en çok $O(\log q) \sum_{x/Y < d \le x} \frac{\Lambda(d)}{d} = O(\log q)(\log Y + O(1)) = O(\log^2 q)$'dur.
 2. $L(1, \chi) \ge \frac{c}{\sqrt q \log q}$'ya bölün.
@@ -170,7 +170,7 @@ $$ F(s) = \sum_n \frac{a_n}{n^s} = \frac{1}{\varphi(q)} \sum_\chi \overline{\chi
 :::
 
 ::: solution exr:anpr-dirichlet-memoir
-Okuma için notlar. $a$, 0 ile $p$ arasındaki kareleri, $b$ de kare olmayanları dolaşsın.
+Okuma için notlar. $a$, $p$ modülündeki kareleri, $b$ de $p$ modülünde kare olmayanları dolaşsın; her ikisi de 0 ile $p$ arasında olsun.
 
 1. $p = 4k + 3$ için Dirichlet $L(1, \chi) = \frac{\pi}{p \sqrt p} \big( \sum b - \sum a \big)$ bulur. $\sum a + \sum b = \frac{p(p - 1)}{2}$ toplamı tek sayıdır. Demek ki fark da tek sayıdır ve 0 değildir. $p = 4k + 1$ için $L(1, \chi) = \frac{1}{\sqrt p} \log \frac{\prod \sin(\pi b/p)}{\prod \sin(\pi a/p)}$ bulur. Şimdi Gauss'un bir teoremi yardım eder. $\zeta = e^{2\pi i/p}$ ile, tam sayı katsayılı öyle $Y$, $Z$ polinomları vardır ki $2 \prod (X - \zeta^a) = Y - Z \sqrt p$, $2 \prod (X - \zeta^b) = Y + Z \sqrt p$ olur. $X = 1$'de ikisinin çarpımı, $g = Y(1)$ ve $h = Z(1)$ ile, $g^2 - p h^2 = 4p$'dir. Demek ki $g = pj$ ve $h^2 - p j^2 = -4$'tür. İki sinüs çarpımı eşit olsaydı $h = 0$ ve $p j^2 = 4$ olurdu. Bu, bir $p = 4k + 1$ asalı için imkânsızdır.
 2. Gerçek $s = 1 + \rho$ için bütün L-fonksiyonlarının logaritmalarını toplar. Toplam negatif değildir ve esas olan, $\log \frac1\rho$ ile sınırlı bir terim verir. Karmaşık bir fonksiyonun 1'de bir sıfırı olsaydı eşleniğinin de olurdu ve ikisi en çok $-2 \log \frac1\rho$ ile sınırlı bir terim verirdi. Bu, @prop:anpr-complex önermesinin akıl yürütmesidir.

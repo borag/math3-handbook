@@ -1,7 +1,7 @@
 ---
 title: Ladner teoremi
 source: content/D14-computational-complexity/02-np-revisited/04-npcr-ladner.md
-source_hash: "fe5ac5a6"
+source_hash: "ec36db30"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Demek ki $|\varphi| \geq n_1$ için $\psi$ formülü $\varphi$'den kısadır. Bu
 $\mathrm{P} = \mathrm{NP}$ ise $S$ kümesi yine vardır ama $\mathrm{P}$'dedir ve $H$ bir değerde durur. İspat görelileşir, çünkü yalnızca makineleri çalıştırır ve atamaları ya da $\mathrm{SAT}$'ın yerine bir makinenin yollarını dener.
 
 ::: example ex:npcr-ladner (Küçük bir modelde H'nin ilk sıçramaları)
-Gerçek değerler hesaplanamayacak kadar büyüktür. Bu yüzden $\mathrm{SAT}$'ın yerine palindromların geçtiği bir model alırız. $P_i$ makinesi, $v$'nin $1 \leq |v| < i$ koşulunu sağlayan bir palindrom olduğu $v \, 0 \, 1^{|v|}$ kelimelerini kabul eder, başka hiçbir kelimeyi kabul etmez. $\Pi$'nin, uzunluğu $l$ olan bir kelime için cevapları karşılaştırırken $2^l$ adım atmasını kabul ederiz.
+Sıçramaların gerçek yerleri hesaplanamayacak kadar büyüktür. Bu yüzden $\mathrm{SAT}$'ın yerine palindromların geçtiği bir model alırız. $P_i$ makinesi, $v$'nin $1 \leq |v| < i$ koşulunu sağlayan bir palindrom olduğu $v \, 0 \, 1^{|v|}$ kelimelerini kabul eder, başka hiçbir kelimeyi kabul etmez. $\Pi$'nin, uzunluğu $l$ olan bir kelime için cevapları karşılaştırırken $2^l$ adım atmasını kabul ederiz.
 
 *Aşama 1.* $P_1$ hiçbir şeyi kabul etmez. $S$'nin ilk kelimesi $001$'dir, çünkü $0$ bir palindromdur ve $1^{H(1)} = 1$'dir. En çok iki harfli kelimeler $1 + 4 + 16 = 21$ adım tutar, $000$ ve $001$ kelimelerinin her biri $8$ adım tutar. Bu yüzden $1$ aşaması $37$ adımdan sonra biter ve $H(37) = 2$ olur.
 

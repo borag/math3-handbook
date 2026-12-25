@@ -1,7 +1,7 @@
 ---
 title: "Temel grup ve H₁"
 source: content/G5-algebraic-topology/06-singular-homology/06-shom-hurewicz.md
-source_hash: "234dad76"
+source_hash: "1b57fdc5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bir ilmek, uçları eşit olan bir $I \to X$ dönüşümüdür ve bir tekil $1$-
 
 $\Delta^1$'i @sec:shom-singular kısmındaki gibi $I$ ile özdeşleştiririz; böylece her $f$ yolu, $\partial f = f(1) - f(0)$ olan bir tekil $1$-simplekstir. Bölüm 2'deki gibi, $x$'teki sabit yol için $c_x$, yolların çarpımı için $f \cdot g$ ve ters yol için $\bar{f}$ yazarız. İki $1$-zincirin farkı bir sınır olduğunda $a \sim b$ yazarız.
 
-::: lemma lem:shom-paths (Sınırlar farkıyla yollar)
+::: lemma lem:shom-paths (Sınırlar farkıyla yollar) {lean="none: this library has not stated it yet"}
 $f$ ve $g$, $X$'te yollar olsun.
 
 1. Her $c_x$ sabit yolu bir sınırdır.
@@ -41,13 +41,13 @@ Madde 3'teki $\tau$ dönüşümü, $f \cdot g$'nin, üçgenin $[e_0, e_2]$ ayrı
 
 ## Hurewicz teoremi
 
-::: definition def:shom-hurewicz (Hurewicz homomorfizması)
+::: definition def:shom-hurewicz (Hurewicz homomorfizması) {lean="none: Mathlib has no Hurewicz homomorphism"}
 $x_0 \in X$ olsun. Bir ilmeğin yol sınıfını, bir $1$-çevrim olarak o ilmeğin homoloji sınıfına gönderen $h \colon \pi_1(X, x_0) \to H_1(X)$, $h[f] = [f]$ dönüşümüne **Hurewicz homomorfizması** (Hurewicz homomorphism) denir.
 :::
 
 Dönüşüm @lem:shom-paths lemmasının 2. maddesi gereğince iyi tanımlıdır ve 3. maddesi gereğince bir homomorfizmadır: $h([f][g]) = [f \cdot g] = [f] + [g]$. $H_1(X)$ grubu değişmelidir. Demek ki @prop:hom-abelianization gereğince $h$, $\pi_1(X, x_0)^{\mathrm{ab}} = \pi_1(X, x_0) / [\pi_1, \pi_1]$ değişmelileştirmesi üzerinden çarpanlara ayrılır.
 
-::: theorem thm:shom-hurewicz (Hurewicz)
+::: theorem thm:shom-hurewicz (Hurewicz) {lean="none: Mathlib has no theorem of Hurewicz"}
 $X$ yol bağlantılı ve $x_0 \in X$ olsun. O zaman $h \colon \pi_1(X, x_0) \to H_1(X)$ örtendir ve çekirdeği komütatör alt grubudur. Demek ki $h$ şu izomorfizmayı indükler:
 $$ \pi_1(X, x_0)^{\mathrm{ab}} \cong H_1(X) . $$
 :::
@@ -76,7 +76,7 @@ $X$ yol bağlantılı değilse @lem:shom-components $H_1(X)$'i, yol bileşenleri
 
 Hurewicz teoremi, grubunu bildiğimiz her uzayın $H_1$'ini verir. @thm:shom-h0 ile birlikte ilk iki homoloji grubunu verir.
 
-::: corollary cor:shom-h1-examples (Geri gelen uzayların birinci homolojisi)
+::: corollary cor:shom-h1-examples (Geri gelen uzayların birinci homolojisi) {lean="none: the proof needs the theorem of Hurewicz, which Mathlib does not have"}
 Aşağıdaki uzayların birinci homoloji grupları gösterildiği gibidir.
 
 1. Çember: $H_1(S^1) \cong \mathbb{Z}$; $n \ge 2$ için $S^n$ küresi: $H_1(S^n) = 0$.

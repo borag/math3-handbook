@@ -1,0 +1,7 @@
+# The labels of figs/D14/d14-phie-speedup.py in Turkish.
+'$t \text{ steps, cut into } k \text{ parts}$': '$t \text{ adım, } k \text{ parçaya bölünmüş}$'
+'$C_{\mathrm{start}}$': '$C_{\mathrm{baş}}$'
+'$C_{\mathrm{acc}}$': '$C_{\mathrm{kab}}$'
+'$t/k \text{ steps}$': '$t/k \text{ adım}$'
+'the second player picks': 'ikinci oyuncu'
+'one of the parts': 'parçalardan birini seçer'

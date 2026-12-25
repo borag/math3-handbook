@@ -1,12 +1,12 @@
 ---
 title: "Koşullu beklenen değer ve ergodik ayrışım"
 source: content/N16-ergodic-theory/10-ergodic-decomposition/index.md
-source_hash: "c1fd899c"
+source_hash: "cc69b5ce"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Ergodik olmayan bir sistemin, hiçbir yörüngenin terk etmediği bir parçası vardır. Bu parça ergodik değilse yeniden kesebiliriz. Bu süreç biter mi ve ergodik sistemlerle mi biter? Simidin $(x, y) \mapsto (x, y + x)$ dönüşümü zorluğu gösterir. Bu dönüşüm @fig:edc-opening resmindeki her çemberi korur ve hemen hemen her biri üzerinde ergodiktir. Ama sayılamaz çoklukta çember vardır ve her birinin ölçüsü $0$'dır.
+Ergodik olmayan bir sistemin, ölçüsü kesin olarak $0$ ile $1$ arasında olan ve hiçbir yörüngenin terk etmediği bir parçası vardır. Bu parça ergodik değilse yeniden kesebiliriz. Bu süreç biter mi ve ergodik sistemlerle mi biter? Simidin $(x, y) \mapsto (x, y + x)$ dönüşümü zorluğu gösterir. Bu dönüşüm @fig:edc-opening resmindeki her çemberi korur ve hemen hemen her biri üzerinde ergodiktir. Ama sayılamaz çoklukta çember vardır ve her birinin ölçüsü $0$'dır.
 
 Bu bölümde koşullu beklenen değerlerden her parça üzerinde bir ölçü kuruyoruz. Standart bir uzay üzerindeki her sistem, ergodik sistemlerin bir ortalamasıdır ve bu yalnız bir biçimde olur. Her çarpan üzerinde bir sistem, liflerdeki ölçülerin bir ailesidir. Bu, bir çarpan üzerindeki birleştirmelere ve skalerleri çarpanın fonksiyonları olan bir doğrusal cebire götürür. Bölüm 11, Furstenberg teoremini bu araçlarla ispatlar.
 

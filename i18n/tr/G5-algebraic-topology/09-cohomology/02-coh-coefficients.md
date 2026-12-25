@@ -1,7 +1,7 @@
 ---
 title: "Tensör çarpımları ve katsayılar"
 source: content/G5-algebraic-topology/09-cohomology/02-coh-coefficients.md
-source_hash: "bf0c77e1"
+source_hash: "224cd29e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ $\mathbb{Z}/2$ üzerinde bir zincir sonlu bir simpleksler kümesidir ve sınır�
 $\mathbb{R}P^2$'nin Kısım 6.3'teki Delta kompleksini alın (@prop:shom-rp2). $v$ ve $w$ olmak üzere iki köşesi, $a$, $b$, $c$ olmak üzere üç ayrıtı ve $\sigma$ ve $\tau$ olmak üzere iki üçgeni vardır ve sınırlar şunlardır:
 $$ \partial \sigma = b - a + c , \quad \partial \tau = a - b + c , \quad \partial a = \partial b = w - v , \quad \partial c = 0 . $$ {#eq:coh-rp2-boundary}
 
-::: proposition prop:coh-rp2 (Katsayıları $\mathbb{Z}/2$'de olan projektif düzlem)
+::: proposition prop:coh-rp2 (Katsayıları $\mathbb{Z}/2$'de olan projektif düzlem) {lean="none: the statement uses simplicial homology with coefficients, which this library has not defined yet"}
 Bu Delta kompleksi için $n = 0, 1, 2$ iken $H^\Delta_n(\mathbb{R}P^2; \mathbb{Z}/2) \cong \mathbb{Z}/2$'dir ve $n \ge 3$ için gruplar $0$'dır. $2$ derecesindeki sınıf $\sigma + \tau$'nun sınıfıdır.
 :::
 

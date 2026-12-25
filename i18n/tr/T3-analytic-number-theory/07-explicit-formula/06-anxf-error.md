@@ -1,7 +1,7 @@
 ---
 title: "Hata terimiyle birlikte asal sayı teoremi"
 source: content/T3-analytic-number-theory/07-explicit-formula/06-anxf-error.md
-source_hash: "c65963ad"
+source_hash: "746b0b04"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Bir $\frac{x^\rho}{\rho}$ dalgasının büyüklüğü $\frac{x^{\beta_\rho}}{|\r
 | $10^5$ | $51.6$ | $3360.5$ | $41915$ |
 | $10^6$ | $413.4$ | $24308.7$ | $190868$ |
 
-Üçüncü sütundaki fonksiyon her $A$ ve büyük $x$ için $\frac{x}{\log^A x}$'ten küçük, ama $x^{0.99}$'dan büyüktür. Bu biçimde bir hata ispatlayacağız. Son sütun Riemann hipotezine aittir. $x \le 10^6$ için en büyükleri odur ve ancak yaklaşık $2.3 \cdot 10^9$'dan itibaren kazanır (@fig:anxf-error). Gerçek hata ikisinin de çok altındadır.
+Üçüncü sütundaki fonksiyon her $A$ ve büyük $x$ için $\frac{x}{\log^A x}$'ten küçük, ama bir noktadan sonraki bütün $x$'ler için $x^{0.99}$'dan büyüktür. Bu biçimde bir hata ispatlayacağız. Son sütun Riemann hipotezine aittir. $x \le 10^6$ için en büyükleri odur ve ancak yaklaşık $2.3 \cdot 10^9$'dan itibaren kazanır (@fig:anxf-error). Gerçek hata ikisinin de çok altındadır.
 
 ::: figure fig:anxf-error {fig=t3-anxf-error width=0.85}
 Logaritmik eksenlerde: $10 \le y \le x$ için $|\psi(y) - y|$'nin en büyük değeri (basamaklar), $x e^{-\sqrt{\log x}}$ (kesikli) ve $\sqrt x \log^2 x$ (noktalı). İki sınırın buradaki sabiti $1$'dir; bunu ispatlamıyoruz.

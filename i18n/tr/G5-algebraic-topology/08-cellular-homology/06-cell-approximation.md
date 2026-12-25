@@ -1,7 +1,7 @@
 ---
 title: "Hücresel yaklaşım"
 source: content/G5-algebraic-topology/08-cellular-homology/06-cell-approximation.md
-source_hash: "9a3ff2db"
+source_hash: "57e197b7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,13 +18,13 @@ Hücresel bir $f$ dönüşümü her $(X^n, X^{n-1})$ çiftini $(Y^n, Y^{n-1})$'i
 
 Örneğin $f \colon S^n \to S^n$, bir $v$ köşesi ve bir $n$-hücresi olan yapı için hücresel olsun. O zaman $f_n \colon \mathbb{Z} \to \mathbb{Z}$, $\deg f$ ile çarpmadır. Hücrenin sınırına yakın bütün $x$ için $f(x) = v$ ise $f_n$, açık hücrenin içindeki yerel derecelerle okunabilir.
 
-::: theorem thm:cell-approximation (Hücresel yaklaşım)
+::: theorem thm:cell-approximation (Hücresel yaklaşım) {lean="none: the proof is long and is left to a later pass"}
 $f \colon X \to Y$, CW kompleksleri arasında bir dönüşüm olsun. O zaman $f$ hücresel bir dönüşüme homotoptur. $f$, $X$'in bir $A$ alt kompleksi üzerinde zaten hücresel ise homotopi $A$ üzerinde sabit seçilebilir.
 :::
 
 Buna **hücresel yaklaşım teoremi** (cellular approximation theorem) deriz ve onu burada ispatlamayız [@hatcher2002, Teorem 4.8]. İspat $X$'in iskeletlerinde yukarı doğru ilerler. $f$'nin $X^{n-1}$ üzerinde hücresel olduğunu varsayın ve $e$, $X$'in bir $n$-hücresi olsun. Kapalı hücresinin görüntüsü kompakttır, dolayısıyla $Y$'nin sonlu sayıda hücresiyle kesişir (@thm:cw-compact-finite). Bunlardan boyutu en büyük olan birini alın, boyutu $k$ olsun ve $k > n$ olduğunu varsayın. $n$ boyutlu bir yuvar, $k$ boyutlu bir hücreyi denetimli bir biçimde dolduramaz. $f$'nin hücre üzerinde, sınır küresine göre bir homotopisinden sonra, $e^k$'nin bir $y$ noktası görüntüde olmaz. Bu adımın ispatı, Bölüm 12'nin konusu olan simpleksel yaklaşımı kullanır. O zaman $e^k \setminus y$'nin sınırı üzerine radyal deformasyonu görüntüyü $e^k$'nin dışına iter. Sonlu sayıda adımdan sonra $f$, kapalı hücreyi $Y^n$'nin içine gönderir. CW çiftlerinin homotopi genişleme özelliği (@thm:cw-hep) her homotopiyi $X$'in tamamına genişletir.
 
-::: corollary cor:cell-spheres-homotopy (Bir küreden daha büyük bir küreye dönüşümler)
+::: corollary cor:cell-spheres-homotopy (Bir küreden daha büyük bir küreye dönüşümler) {lean="none: the proof needs cellular approximation, which this library has not stated yet"}
 $0 \le k < n$ olsun. Her $f \colon S^k \to S^n$ dönüşümü sabit bir dönüşüme homotoptur.
 :::
 

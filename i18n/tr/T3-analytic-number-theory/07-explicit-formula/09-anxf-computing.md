@@ -1,7 +1,7 @@
 ---
 title: "Sıfırlarla hesaplama"
 source: content/T3-analytic-number-theory/07-explicit-formula/09-anxf-computing.md
-source_hash: "cd132ebe"
+source_hash: "f5bcb399"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Ortalama değer"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/03-anbv-mean-value.md
-source_hash: "df3ae4f9"
+source_hash: "100d7335"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $$ \sum_{r \le Q} \frac{r}{\varphi(r)} {\sum_{\chi \bmod r}}^{\!\!*} \, \max_{y 
 Sabit hesaplanabilir.
 :::
 
-@fig:anbv-mean-terms bu üç terimi karşılaştırıyor. Bunlar $Q = x^{1/6}$ ve $Q = x^{1/3}$'te kesişir.
+@fig:anbv-mean-terms bu üç terimi karşılaştırıyor. En büyük terim $Q = x^{1/6}$'da ve $Q = x^{1/3}$'te değişir.
 
 ::: figure fig:anbv-mean-terms {fig=t3-anbv-mean-terms width=0.85}
 Teoremin üç teriminin, $x = 10^6$ için ve $\log^4 x$ çarpanı olmadan, $Q$'ya göre grafiği; iki eksen de logaritmiktir. Düz: $x$. Kesikli: $x^{5/6} Q$. Noktalı: $x^{1/2} Q^2$. Noktalar, yukarıdaki tablonun toplamlarıdır; bunlara $r = 1$ için $\psi(x)$ terimi eklenmiştir.
@@ -50,7 +50,7 @@ $r$ modülündeki bir ilkel karakterin ağırlığı $\frac{r}{\varphi(r)}$'dir 
 
 *Adım 3: kısa toplam.* $|T_1| \le 4U$'dur ve bu terimlerin hepsi birlikte en çok $4UQ^2$'dir.
 
-*Adım 4: logaritmalı birinci toplam.* $r > 1$ modülündeki ilkel $\chi$ için $\chi(m)$'nin $m \le t$ üzerinden toplamı en çok $\sqrt r \log r$'dir (@thm:anch-polya-vinogradov). Artan $\log m$ çarpanıyla kısmi toplama en çok $2 \log x$ çarpanına mal olur, dolayısıyla $|T_2| \le 2 U \sqrt r \, \log r \, \log x$'tir. Bu terimlerin hepsi birlikte en çok $2 U Q^{5/2} L^2$'dir.
+*Adım 4: logaritmalı birinci toplam.* $r > 1$ modülündeki ilkel $\chi$ için $\chi(m)$'nin $m \le t$ üzerinden toplamı mutlak değerce en çok $\sqrt r \log r$'dir (@thm:anch-polya-vinogradov). Artan $\log m$ çarpanıyla kısmi toplama en çok $2 \log x$ çarpanına mal olur, dolayısıyla $|T_2| \le 2 U \sqrt r \, \log r \, \log x$'tir. Bu terimlerin hepsi birlikte en çok $2 U Q^{5/2} L^2$'dir.
 
 *Adım 5: $c_k$'li toplam.* $k \le U$ için yine Pólya-Vinogradov sınırını kullanırız. Bu $k$'ler her $\chi$ için en çok $U L \sqrt r \log r$, toplamda $U Q^{5/2} L^2$ verir. Bunu bütün $k \le U^2$ için yapsaydık kaybederdik. Bu yüzden $U < k \le U^2$ aralığını, $K = 2^i U < U^2$ olmak üzere $K < k \le 2K$ bloklarına ayırırız. Bir blok, $k \le 2K$, $h \le \frac xK$ ve $kh \le y$ koşullu çift doğrusal bir toplamdır. $c_k$ ve 1 katsayılarının kareler toplamları $A^2 \le 2K L^2$ ve $B^2 \le \frac xK$'dir. @thm:anls-bilinear gereğince bloğun, bütün karakterler üzerinden, maliyeti şudur:
 $$ O\Big( \sqrt{K + Q^2} \, \sqrt{\frac xK + Q^2} \, \sqrt x \, L \cdot L \Big) = O\Big( \sqrt x \, L^2 \Big( \sqrt x + Q \sqrt K + Q \sqrt{\frac xK} + Q^2 \Big) \Big) . $$

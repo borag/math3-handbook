@@ -1,7 +1,7 @@
 ---
 title: "Hesaplamak"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/09-anrh-computing.md
-source_hash: "ed1aae43"
+source_hash: "bf5e4434"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Birinci aralık fazla kısadır. $x_m = 1010$ ile $U < 650$'dir. @alg:anrh-turin
 
 $t$ yüksekliğinin yakınında sıfırların ortalama uzaklığı yaklaşık $\frac{2\pi}{\log(t/2\pi)}$'dir. Normalleştiririz:
 $$ \delta_n = (\gamma_{n+1} - \gamma_n) \, \frac{1}{2\pi} \log \frac{\gamma_n}{2\pi} . $$ {#eq:anrh-spacing}
-1000'e kadar olan 649 sıfır için $\delta_n$'nin ortalaması 0.998'dir. En küçük değer $\gamma_n = 750.656$'da 0.236, en büyük değer $\gamma_n = 650.669$'da 2.201'dir. 648 değerden yalnızca 45'i $\frac12$'nin altındadır. Bağımsız rastgele noktalar için orada yaklaşık 255 tane beklenirdi. Sıfırlar birbirini itiyor gibi görünür (@fig:anrh-spacing).
+1000'e kadar olan 649 sıfır, $\delta_n$ için 648 değer verir. Bunların ortalaması 0.998'dir. En küçük değer $\gamma_n = 750.656$'da 0.236, en büyük değer $\gamma_n = 650.669$'da 2.201'dir. 648 değerden yalnızca 45'i $\frac12$'nin altındadır. Bağımsız rastgele noktalar için orada yaklaşık 255 tane beklenirdi. Sıfırlar birbirini itiyor gibi görünür (@fig:anrh-spacing).
 
 ::: figure fig:anrh-spacing {fig=t3-anrh-spacing width=0.9}
 İlk 1000 sıfırın normalleştirilmiş $\delta_n$ aralıkları. Düz eğri: $\frac{32}{\pi^2} u^2 e^{-4u^2/\pi}$ yoğunluğu. Bu, rastgele Hermite matrislerinin özdeğerlerinin en yakın komşuları için Wigner formülüdür ve kesin yasanın iyi bir yaklaşımıdır. Kesikli eğri: bağımsız noktalar için $e^{-u}$.

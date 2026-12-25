@@ -1,7 +1,7 @@
 ---
 title: "Kup çarpımı"
 source: content/G5-algebraic-topology/10-cup-products/02-cup-product.md
-source_hash: "2ac4c5b4"
+source_hash: "325eaecb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $\sigma \colon \Delta^n \to X$ bir tekil simpleks olsun ve $\Delta^n$'nin $e_i$ 
 $$ \sigma | [v_{i_0}, \ldots, v_{i_k}] = \sigma \circ [e_{i_0}, \ldots, e_{i_k}] , $$
 Kısım 6.3'teki $[e_{i_0}, \ldots, e_{i_k}] \colon \Delta^k \to \Delta^n$ afin dönüşümüyle, bir tekil $k$-simpleks olsun. $n = p + q$ için $\sigma$'nın ön $p$-yüzü $\sigma | [v_0, \ldots, v_p]$, arka $q$-yüzü $\sigma | [v_p, \ldots, v_{p+q}]$'dur. $v_p$ köşesi ikisinde de vardır (@fig:cup-front-back).
 
-::: definition def:cup-cup (Kup çarpımı)
+::: definition def:cup-cup (Kup çarpımı) {lean="none: the definition uses singular cochains, which Mathlib does not have"}
 $\varphi \in C^p(X; R)$ ve $\psi \in C^q(X; R)$ olsun. $\varphi \smile \psi \in C^{p+q}(X; R)$ **kup çarpımı** (cup product), her $\sigma$ tekil $(p+q)$-simpleksi için
 $$ (\varphi \smile \psi)(\sigma) = \varphi(\sigma | [v_0, \ldots, v_p]) \, \psi(\sigma | [v_p, \ldots, v_{p+q}]) $$ {#eq:cup-cup}
 olan kozincirdir; çarpım $R$'de alınır. Bir $X$ Delta kompleksi için aynı formül simpleksel kozincirlerin kup çarpımını tanımlar. Orada $x \in X_{p+q}$'nun ön yüzü $d_{p+1} \cdots d_{p+q} x$, arka yüzü ise $d_0^{\, p} x$, yani $p$ kez uygulanan $d_0$ yüzüdür.
@@ -32,7 +32,7 @@ Kozincirler üzerinde değişmeli değildir: $1$-kozincirler için $\varphi \smi
 
 @eq:coh-coboundary ile verilen kosınır $\delta \varphi = \varphi \circ \partial$'dır, dolayısıyla $(\delta \varphi)(\sigma) = \sum_i (-1)^i \varphi(\sigma | [v_0, \ldots, \hat{v}_i, \ldots, v_{n}])$'dir; burada şapka, $v_i$'nin atlandığı anlamına gelir.
 
-::: proposition prop:cup-leibniz (Leibniz formülü)
+::: proposition prop:cup-leibniz (Leibniz formülü) {lean="none: the statement uses singular cochains, which Mathlib does not have"}
 $\varphi \in C^p(X; R)$ ve $\psi \in C^q(X; R)$ için
 $$ \delta (\varphi \smile \psi) = \delta \varphi \smile \psi + (-1)^p \, \varphi \smile \delta \psi . $$ {#eq:cup-leibniz}
 Aynısı bir Delta kompleksi üzerindeki simpleksel kozincirler için de geçerlidir.
@@ -53,7 +53,7 @@ iyi tanımlı bir $H^p(X; R) \times H^q(X; R) \to H^{p+q}(X; R)$ çarpımıdır.
 
 Bir dereceli halka, değişmeli grupların bir direkt toplamı olan ve $A^p A^q \subseteq A^{p+q}$ koşulunu sağlayan bir $A = \bigoplus_{n \ge 0} A^n$ halkasıdır. $A^n$'nin elemanları $n$ dereceli homojen elemanlardır ve $|a| = n$ yazarız.
 
-::: definition def:cup-ring (Kohomoloji halkası)
+::: definition def:cup-ring (Kohomoloji halkası) {lean="none: the definition uses singular cohomology, which Mathlib does not have"}
 Bir $X$ uzayının, katsayıları $R$'de olan **kohomoloji halkası** (cohomology ring), sınıfların kup çarpımını çift doğrusal olarak genişleten çarpımla,
 $$ H^*(X; R) = \bigoplus_{n \ge 0} H^n(X; R) , $$
 dereceli halkasıdır. Birim elemanı olan bir $A$ dereceli halkası, her $a \in A^p$ ve $b \in A^q$ için $a b = (-1)^{p q} \, b a$ ise bir **dereceli değişmeli halka**dır (graded commutative ring).
@@ -61,7 +61,7 @@ dereceli halkasıdır. Birim elemanı olan bir $A$ dereceli halkası, her $a \in
 
 Bir $(X, A)$ çifti için $H^*(X, A; R)$ bağıl halkası aynı biçimde oluşturulur. Dereceli halkaların bir homomorfizması dereceleri, toplamları, çarpımları ve birim elemanı korur. $\mathbb{Z}$ üzerinde $H^*(X) = H^*(X; \mathbb{Z})$ yazarız. Bir vektör uzayının $\Lambda V$ dış cebiri (@def:wedge-exterior-algebra), @prop:wedge-product-rules önermesinin 2. maddesi gereğince dereceli değişmelidir. $x$'in derecesi çift olmak üzere bir $R[x]$ polinom halkası dereceli değişmelidir; $x$'in derecesi ne olursa olsun $\mathbb{Z}/2[x]$ de öyledir.
 
-::: theorem thm:cup-properties (Kup çarpımının özellikleri)
+::: theorem thm:cup-properties (Kup çarpımının özellikleri) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $R$, birim elemanı $1$ olan değişmeli bir halka olsun.
 
 1. *Halka.* $H^*(X; R)$, birim elemanı $1$ kozincirinin sınıfı olan birleşmeli bir halkadır ve çarpım $R$ üzerinde çift doğrusaldır.
@@ -85,7 +85,7 @@ Sınıfların çarpımı işaret farkıyla değişmelidir. İspat her simpleksi 
 $$ \varepsilon_n = (-1)^{n(n+1)/2} , \qquad \kappa(\sigma) = \varepsilon_n \, \bar{\sigma} . $$ {#eq:cup-reverse}
 $\varepsilon_n$ işareti, $n + 1$ harfi ters sıraya koyan permütasyonun işaretidir; bu permütasyon, komşuların $n(n+1)/2$ transpozisyonunun bir çarpımıdır.
 
-::: theorem thm:cup-commutative (Dereceli değişmelilik)
+::: theorem thm:cup-commutative (Dereceli değişmelilik) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $a \in H^p(X; R)$ ve $b \in H^q(X; R)$ için
 $$ a \smile b = (-1)^{p q} \, b \smile a . $$
 Demek ki $H^*(X; R)$ dereceli değişmeli bir halkadır. Aynısı $H^*(X, A; R)$ için de geçerlidir.

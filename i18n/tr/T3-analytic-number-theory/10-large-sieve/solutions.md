@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/T3-analytic-number-theory/10-large-sieve/solutions.md
-source_hash: "8cb440a6"
+source_hash: "25b0a7ad"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Tam sayı olmayan bir $\frac aq$ kesrinin 0'a uzaklığı en az $\frac1q \ge \fr
 1. $a_n = e(-n\alpha_1)$ alın. O zaman $|S(\alpha_1)|^2 = N^2 = N \sum |a_n|^2$, dolayısıyla $\Delta \ge N$ olur. Şimdi 0'dan farklı yalnız bir katsayı alın. O zaman her $r$ için $|S(\alpha_r)|^2 = \sum |a_n|^2$, dolayısıyla $\Delta \ge R$ olur.
 2. $R = \lfloor \frac1\delta \rfloor \ge 2$ ve $\alpha_r = \frac rR$ olsun. Uzaklıklar en az $\frac1R \ge \delta$'dır. 1. madde gereğince $\Delta \ge R > \frac1\delta - 1$'dir.
 
-Demek ki uzaklığı $\delta$ olan bütün noktalar için doğru olan bir sabit en az $\max(N, \frac1\delta - 1)$'dir. Bu, $N + \frac1\delta - 1$ sabitinin en az yarısıdır.
+Demek ki uzaklıkları en az $\delta$ olan bütün noktalar için doğru olan bir sabit en az $\max(N, \frac1\delta - 1)$'dir. Bu, $N + \frac1\delta - 1$ sabitinin en az yarısıdır.
 :::
 
 ::: solution exr:anls-two-rows
@@ -145,7 +145,7 @@ $k \ge 1$ olan terimler $\frac1{\sqrt p} (k + \frac ap)^{-1/2}$'dir. $K$'ye kada
 $$ \sum_{\chi \bmod p} \Big| \sum_a \chi(a) w_a \Big|^2 = (p - 1) \sum_{a = 1}^{p - 1} w_a^2 . $$
 Burada $\sum_a w_a^2 = \sum_a \frac1a + O\big( p^{-1/2} \sum_a a^{-1/2} \big) + O(1) = \log p + O(1)$'dir. Esas karakter $\big( \sum_a w_a \big)^2 = O(\sqrt p)^2 = O(p)$ verir. Bunu çıkarır ve $p \log p + O(p)$ elde ederiz.
 
-Demek ki karakterler üzerinden kareler ortalaması bakımından $|L(\frac12, \chi)|$ yaklaşık $\sqrt{\log p}$'dir; $\zeta$ da doğru üzerinde böyledir.
+Demek ki $|L(\frac12, \chi)|$'nin karakterler üzerinden karesel ortalaması yaklaşık $\sqrt{\log p}$'dir; doğru üzerinde $\zeta$ için de böyledir.
 :::
 
 ::: solution exr:anls-one-modulus

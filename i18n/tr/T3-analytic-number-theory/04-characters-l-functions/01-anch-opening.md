@@ -1,7 +1,7 @@
 ---
 title: "4 modülünde iki sınıf"
 source: content/T3-analytic-number-theory/04-characters-l-functions/01-anch-opening.md
-source_hash: "0d8d33ff"
+source_hash: "81a03774"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $$ \log L(s) = \sum_{p = 4k + 1} \frac{1}{p^s} - \sum_{p = 4k + 3} \frac{1}{p^s}
 $s$ azalarak $1$'e yaklaşsın. @eq:anch-l-four içindeki serinin işaretleri alterne, terimleri azalandır, dolayısıyla bütün $s > 1$ için $\frac23 = 1 - \frac13 < L(s) < 1$ olur. Demek ki $\log L(s)$ sınırlıdır ve @eq:anch-log-l-four içindeki iki toplamın farkı da sınırlıdır. Ama iki toplamın toplamı $\sum_{p > 2} p^{-s}$'dir. $\sum_p \frac1p$ ıraksadığından bu, sonsuza ıraksar. Demek ki iki toplam da sonsuza ıraksar ve her sınıf sonsuz sayıda asal içerir.
 :::
 
-Bu, Dirichlet'nin $q = 4$ için ispatıdır. $L$ hakkında kullandığı yalnız bir olgu vardır: $s = 1$ yakınında $L$, $0$'a yakın değildir.
+Bu, Dirichlet'nin $q = 4$ için ispatıdır. İspatın $L$ hakkında kullandığı yalnız bir olgu vardır: $s = 1$ yakınında fonksiyon $0$'a yakın değildir.
 
 ## Başka bir modül için aynısı
 

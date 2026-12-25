@@ -1,7 +1,7 @@
 ---
 title: "Hopf değişmezi"
 source: content/G5-algebraic-topology/10-cup-products/07-cup-hopf.md
-source_hash: "def93248"
+source_hash: "9f4d3471"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,14 +12,14 @@ $S^3$ ve $S^2$'nin homolojileri farklı derecelerdedir, dolayısıyla homoloji b
 
 $n \ge 2$ olsun ve $f \colon S^{2n-1} \to S^n$ bir dönüşüm olsun. $S^n$'ye $f$ ile bir $2n$-hücre yapıştırın ve $C_f = S^n \cup_f e^{2n}$ olsun. Bu, $0$, $n$ ve $2n$ boyutlarının her birinde bir hücresi olan bir CW kompleksidir. $n \ge 2$ olduğundan hücresel sınır dönüşümleri $0$'dır, dolayısıyla $k = 0, n, 2n$ için $H^k(C_f) \cong \mathbb{Z}$, öteki durumlarda $H^k(C_f) = 0$'dır. $a$, $H^n(C_f)$'yi ve $b$, $H^{2n}(C_f)$'yi üretsin.
 
-::: definition def:cup-hopf-invariant (Hopf değişmezi)
+::: definition def:cup-hopf-invariant (Hopf değişmezi) {lean="none: the definition uses singular cohomology, which Mathlib does not have"}
 $f$'nin **Hopf değişmezi** (Hopf invariant), şu koşulu sağlayan $H(f)$ tam sayısıdır:
 $$ a \smile a = H(f) \, b . $$ {#eq:cup-hopf}
 :::
 
 $b$'nin işareti $H(f)$'yi $- H(f)$'ye çevirir, dolayısıyla $H(f)$ işaret farkıyla tanımlıdır. $f$ ve $f'$ homotop ise $C_f$ ve $C_{f'}$, $S^n$ üzerinde birim dönüşüm olan bir dönüşümle homotopi denktir [@hatcher2002, Önerme 0.18], dolayısıyla $| H(f) | = | H(f') |$'dür.
 
-::: proposition prop:cup-hopf-basic (İlk özellikler)
+::: proposition prop:cup-hopf-basic (İlk özellikler) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $n \ge 2$ ve $f \colon S^{2n-1} \to S^n$ olsun.
 
 1. $n$ tek sayı ise $H(f) = 0$'dır.
@@ -43,7 +43,7 @@ $h$'nin bir nokta üzerindeki lifi $\{ (\lambda z_1, \lambda z_2) : |\lambda| = 
 $h \colon S^3 \to S^2$'nin, $S^3$'ün bir noktasından stereografik izdüşümle $\mathbb{R}^3$'te çizilmiş lifleri. Her lif bir çemberdir, bunlardan sonsuzdaki noktadan geçen biri düşey eksendir ve herhangi iki lif birbirine bir kez geçmiştir.
 :::
 
-::: theorem thm:cup-hopf-map (Hopf'un dönüşümü)
+::: theorem thm:cup-hopf-map (Hopf'un dönüşümü) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $C_h$ uzayı $\mathbb{C}P^2$'dir ve $H(h) = \pm 1$'dir. Demek ki $h$ sıfıra homotop değildir.
 :::
 

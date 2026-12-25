@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.47pt" height="87.66pt" viewBox="0 0 302.47 87.66">
-<!-- figure n10-hors-henon-attractor from figs/N10/n10-hors-henon-attractor.py, function attractor; no label -->
-<metadata id="m3-figure">{"name": "n10-hors-henon-attractor", "source": "figs/N10/n10-hors-henon-attractor.py", "function": "attractor", "labels": [], "sha256": "ea7a5acd368da2f5a1334defdc654f9606dc6bf7bf5885366950cb8d0d574bdf", "alt": "Two panels. Left: a dashed quadrilateral, a shaded crescent inside it, and inside that a thin boomerang of dark curves, the Hénon attractor, with a small box marked near its right fold. Right: the box magnified, showing groups of nearly parallel dark curves, one, two and three side by side, and a dot on one of them."}</metadata>
+<!-- figure n10-hors-henon-attractor from figs/N10/n10-hors-henon-attractor.py, function attractor; fig:hors-henon-attractor -->
+<metadata id="m3-figure">{"name": "n10-hors-henon-attractor", "source": "figs/N10/n10-hors-henon-attractor.py", "function": "attractor", "labels": ["fig:hors-henon-attractor"], "sha256": "ea7a5acd368da2f5a1334defdc654f9606dc6bf7bf5885366950cb8d0d574bdf", "alt": "Two panels. Left: a dashed quadrilateral, a shaded crescent inside it, and inside that a thin boomerang of dark curves, the Hénon attractor, with a small box marked near its right fold. Right: the box magnified, showing groups of nearly parallel dark curves, one, two and three side by side, and a dot on one of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

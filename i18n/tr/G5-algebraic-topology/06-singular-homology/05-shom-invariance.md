@@ -1,7 +1,7 @@
 ---
 title: "Homotopi değişmezliği"
 source: content/G5-algebraic-topology/06-singular-homology/05-shom-invariance.md
-source_hash: "7696508a"
+source_hash: "de9b89a3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $\mathbb{R}^{n+1} \times \mathbb{R}$'de $v_i = (e_i, 0)$ ve $w_i = (e_i, 1)$ al�
 Simplekslere bölünmüş $\Delta^1 \times I$ ve $\Delta^2 \times I$ prizmaları. Solda iki üçgen, $[v_0, w_0, w_1]$ ve $[v_0, v_1, w_1]$. Sağda üç dörtyüzlü, $[v_0, w_0, w_1, w_2]$, $[v_0, v_1, w_1, w_2]$ ve $[v_0, v_1, v_2, w_2]$; her biri prizmanın kendi kopyasında boyalıdır.
 :::
 
-::: proposition prop:shom-prism (Prizma operatörü)
+::: proposition prop:shom-prism (Prizma operatörü) {lean="none: Mathlib has the chain homotopy of a homotopy, but not its formula by the prism operator"}
 $F \colon X \times I \to Y$, $f$'den $g$'ye bir homotopi olsun. Bir $\sigma \colon \Delta^n \to X$ tekil simpleksi için
 $$ P \sigma = \sum_{i=0}^{n} (-1)^i \, F \circ (\sigma \times \mathrm{id}) \circ [v_0, \ldots, v_i, w_i, \ldots, w_n] , $$ {#eq:shom-prism}
 alın ve $P$'yi zincirlere doğrusal olarak genişletin. O zaman $P \colon C_n(X) \to C_{n+1}(Y)$ şu eşitliği sağlar:

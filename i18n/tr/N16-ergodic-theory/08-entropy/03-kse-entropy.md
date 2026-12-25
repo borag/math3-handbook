@@ -1,7 +1,7 @@
 ---
 title: "Bir dönüşümün entropisi"
 source: content/N16-ergodic-theory/08-entropy/03-kse-entropy.md
-source_hash: "4dcc722c"
+source_hash: "d325ecdb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -67,5 +67,5 @@ Karşıtı, sonlu sayıda sembollü iki yönlü Bernoulli kaydırmaları için g
 ::: check chk:kse-entropy
 1. Birim dönüşümün entropisi nedir?
 2. Bir sistem için $H(\xi_0^{0}) = 1$ ve $H(\xi_0^{1}) = 1.4$ bittir. $h_\mu(T, \xi)$ için $a_1$'den, $a_2$'den ve $b_1$'den gelen en iyi üst sınırlar nelerdir?
-3. $\xi$ ve bütün $T^{-j}\xi$ görüntüleri bağımsız olsun. $h_\mu(T, \xi)$ nedir?
+3. $\xi$ ve bütün $T^{-j}\xi$ ters görüntüleri bağımsız olsun. $h_\mu(T, \xi)$ nedir?
 :::

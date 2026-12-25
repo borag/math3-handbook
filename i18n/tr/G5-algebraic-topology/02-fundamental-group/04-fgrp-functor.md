@@ -1,7 +1,7 @@
 ---
 title: "İndüklenmiş homomorfizmalar"
 source: content/G5-algebraic-topology/02-fundamental-group/04-fgrp-functor.md
-source_hash: "0d554734"
+source_hash: "3f747fcc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Kurallar şimdiden bazı dönüşümlerin var olmadığını gösterir. $A \subs
 
 $F$, $f$'den $g \colon X \to Y$'ye bir homotopi ve $x_0 \in X$ olsun. $h(t) = F(x_0, t)$ yolu taban noktasının izlediği yoldur ve $f(x_0)$'dan $g(x_0)$'a gider. $f_*$ ve $g_*$ homomorfizmaları iki farklı noktadaki gruplara gider ve izlenen yol bunları karşılaştırır.
 
-::: theorem thm:fgrp-homotopy-invariance (Homotopi değişmezliği)
+::: theorem thm:fgrp-homotopy-invariance (Homotopi değişmezliği) {lean="none: Mathlib has the equivalence of fundamental groupoids of a homotopy equivalence, but not the isomorphism of the fundamental groups"}
 1. $F$, $f$'den $g \colon X \to Y$'ye bir homotopi ve $h(t) = F(x_0, t)$ olsun. O zaman $\pi_1(X, x_0)$'dan $\pi_1(Y, g(x_0))$'a giden homomorfizmalar olarak $g_* = \beta_h \circ f_*$ olur.
 2. $f \colon X \to Y$ bir homotopi denkliği ise her $x_0 \in X$ için $f_* \colon \pi_1(X, x_0) \to \pi_1(Y, f(x_0))$ bir izomorfizmadır.
 :::
@@ -50,7 +50,7 @@ Demek ki Bölüm 1'deki her değişmezin artık bir grubu vardır. @prop:htpy-pu
 
 $\mathrm{pr}_X \colon X \times Y \to X$ ve $\mathrm{pr}_Y \colon X \times Y \to Y$ iki izdüşüm olsun.
 
-::: proposition prop:fgrp-product (Bir çarpımın temel grubu)
+::: proposition prop:fgrp-product (Bir çarpımın temel grubu) {lean="none: Mathlib has the product of fundamental groupoids, but not the isomorphism of the fundamental groups"}
 $x_0 \in X$ ve $y_0 \in Y$ olsun. Şu dönüşüm
 $$ \pi_1(X \times Y, (x_0, y_0)) \to \pi_1(X, x_0) \times \pi_1(Y, y_0) , \qquad [\gamma] \mapsto ((\mathrm{pr}_X)_* [\gamma], (\mathrm{pr}_Y)_* [\gamma]) $$
 bir izomorfizmadır.

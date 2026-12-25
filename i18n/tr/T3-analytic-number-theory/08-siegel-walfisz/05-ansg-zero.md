@@ -1,7 +1,7 @@
 ---
 title: "Sıfırın uzaklığı"
 source: content/T3-analytic-number-theory/08-siegel-walfisz/05-ansg-zero.md
-source_hash: "6e19fcbd"
+source_hash: "0eef1ebb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,5 +46,5 @@ Siegel teoreminin iki biçimi aynı şeyi söyler. $q$ modülüne göre bütün 
 
 ::: check chk:ansg-zero
 1. Bir $q \ge 8$ için $L(1, \chi) \ge \frac{1}{10 \log q}$ olduğunu varsayın. Gerçek sıfırlar için bundan hangi sınır çıkar?
-2. Geri dönüş yolu, sıfırların $1$'den, yalnızca $1 - \eta$ noktasında değil, $[1 - \eta, 1]$ aralığının tamamında uzak durmasını neden gerektirir?
+2. Geri dönüş yolu, yalnızca $1 - \eta$ noktasında değil, $[1 - \eta, 1]$ aralığının tamamında hiç sıfır bulunmamasını neden gerektirir?
 :::

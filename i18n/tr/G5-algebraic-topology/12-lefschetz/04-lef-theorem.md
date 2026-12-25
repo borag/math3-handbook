@@ -1,7 +1,7 @@
 ---
 title: "Sabit nokta teoremi"
 source: content/G5-algebraic-topology/12-lefschetz/04-lef-theorem.md
-source_hash: "7fbc1baf"
+source_hash: "0de83635"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bu kısım, $L(f) \neq 0$ olan bir dönüşümün bir sabit noktası olduğunu i
 
 Sonlu simpleksel kompleksler CW kompleksleridir. $|\mathcal{L}|$'nin hücreleri açık simpleksleridir ve bir $s$ simpleksinin karakteristik dönüşümü, standart bir simpleksten, aynı boyutlu bir disk olan $|s|$ üzerine afin dönüşümdür. Teorem bu uzayların retraktları için geçerlidir: sonlu bir $\mathcal{K}$ simpleksel kompleksi için $r i = \mathrm{id}_X$ olan $i \colon X \to |\mathcal{K}|$ ve $r \colon |\mathcal{K}| \to X$ dönüşümleri varsa, $X$ uzayı böyle bir retrakttır (@def:htpy-retraction).
 
-::: theorem thm:lef-lefschetz (Lefschetz sabit nokta teoremi)
+::: theorem thm:lef-lefschetz (Lefschetz sabit nokta teoremi) {lean="none: Mathlib has no Lefschetz fixed point theorem"}
 $X$, sonlu bir simpleksel kompleksin bir retraktı ve $f \colon X \to X$, $L(f) \neq 0$ olan bir dönüşüm olsun. O zaman $f$'nin bir sabit noktası vardır.
 :::
 
@@ -39,7 +39,7 @@ Her kompakt manifold ve her sonlu CW kompleksi, sonlu bir simpleksel kompleksin 
 
 Her $X \to X$ dönüşümünün bir sabit noktası varsa, $X$ uzayının **sabit nokta özelliği** (fixed point property) vardır.
 
-::: proposition prop:lef-brouwer (Yine Brouwer teoremi)
+::: proposition prop:lef-brouwer (Yine Brouwer teoremi) {lean="none: the proof needs the Lefschetz fixed point theorem, which Mathlib does not have"}
 $X$, $H_0(X; \mathbb{Q}) \cong \mathbb{Q}$ ve $k > 0$ için $H_k(X; \mathbb{Q}) = 0$ olan, sonlu bir simpleksel kompleksin bir retraktı olsun. O zaman $X$'in sabit nokta özelliği vardır. Özel olarak bu, $X$, $D^n$ diski gibi büzülebilir olduğunda geçerlidir.
 :::
 
@@ -53,7 +53,7 @@ Kompaktlıktan vazgeçilemez. $\mathbb{R}$ doğrusu ve $(0, 1)$ açık aralığ�
 
 Sabit nokta özelliği retraktlara geçer. $r \colon X \to A$, bir $A$ alt uzayı üzerine bir retraksiyon (@def:htpy-retraction) ve $f \colon A \to A$ bir dönüşüm olsun. $X$'in sabit nokta özelliği varsa $f r \colon X \to X$ bir $x$'i sabit bırakır. Bu $x = f(r(x))$, $A$'dadır, dolayısıyla $r(x) = x$ ve $f(x) = x$'tir. $z \mapsto -z$ her noktayı yerinden oynattığından çemberin bu özelliği yoktur. Demek ki $S^1$, $D^2$'nin bir retraktı değildir; bu, bir kez daha @cor:fgrp-no-retraction sonucudur.
 
-::: proposition prop:lef-even-projective (Boyutu çift olan projektif uzaylar)
+::: proposition prop:lef-even-projective (Boyutu çift olan projektif uzaylar) {lean="none: the proof needs the Lefschetz fixed point theorem, which Mathlib does not have"}
 $n \ge 1$ olsun. $\mathbb{R}P^{2n}$ ve $\mathbb{C}P^{2n}$ uzaylarının sabit nokta özelliği vardır. $\mathbb{R}P^{2n-1}$ ve $\mathbb{C}P^{2n-1}$ uzaylarının yoktur.
 :::
 
@@ -75,7 +75,7 @@ $x^2 + y^2 \le 1$ diski olarak projektif düzlem; bir $(x, y)$ noktası $(x, y, 
 
 ## Kürelerin dönüşümleri
 
-::: proposition prop:lef-sphere-degree (Kürelerin dönüşümleri)
+::: proposition prop:lef-sphere-degree (Kürelerin dönüşümleri) {lean="none: the proof needs the Lefschetz fixed point theorem, which Mathlib does not have"}
 $n \ge 1$ ve $f \colon S^n \to S^n$, $\deg f \neq (-1)^{n+1}$ olan bir dönüşüm olsun. O zaman $f$'nin bir sabit noktası vardır. $n$ çift ise $S^n$'nin her $f$ dönüşümü için, $f(x) = x$ ya da $f(x) = -x$ olan bir $x$ noktası vardır.
 :::
 

@@ -1,12 +1,12 @@
 ---
 title: "Özet"
 source: content/T3-analytic-number-theory/09-exponential-sums/summary.md
-source_hash: "863a201a"
+source_hash: "27b3a1f0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-- $e(n\alpha)$'nın bir toplamı en çok $\frac{1}{2 \lVert \alpha \rVert}$'dır (@lem:anex-geometric) ve $\alpha$'ya yakın bir $\frac aq$ kesri, böyle sınırların bir toplamını denetler (@lem:anex-sum-minima). Tam sayılardan uzak duran monoton bir türev, $N$'nin bulunmadığı bir sınır verir (@thm:anex-kusmin-landau).
+- $e(n\alpha)$'nın bir toplamı mutlak değerce en çok $\frac{1}{2 \lVert \alpha \rVert}$'dır (@lem:anex-geometric) ve $\alpha$'ya yakın bir $\frac aq$ kesri, böyle sınırların bir toplamını denetler (@lem:anex-sum-minima). Tam sayılardan uzak duran monoton bir türev, $N$'nin bulunmadığı bir sınır verir (@thm:anex-kusmin-landau).
 - Weyl, faz doğrusal oluncaya kadar toplamın karesini alır (@thm:anex-weyl).
 - Van der Corput yalnız kısa farkları kullanır (@lem:anex-van-der-corput). Bu, türev testlerini verir (@thm:anex-second-derivative, @thm:anex-kth-derivative).
 - Bunlar $\zeta(\frac12 + it) = O(t^{1/6} \log t)$'yi (@thm:anex-zeta-half), daha geniş bir sıfırsız bölgeyi (@thm:anex-littlewood) ve bölen ile çember problemlerindeki $\frac13$ üssünü (@thm:anex-divisor) ispatlar.

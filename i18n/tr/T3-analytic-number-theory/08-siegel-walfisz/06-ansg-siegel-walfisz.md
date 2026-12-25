@@ -1,7 +1,7 @@
 ---
 title: "Siegel ve Walfisz teoremi"
 source: content/T3-analytic-number-theory/08-siegel-walfisz/06-ansg-siegel-walfisz.md
-source_hash: "9dec7674"
+source_hash: "fa875e2f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

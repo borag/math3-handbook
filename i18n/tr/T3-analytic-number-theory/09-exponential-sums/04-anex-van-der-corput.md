@@ -1,7 +1,7 @@
 ---
 title: "Van der Corput yöntemi"
 source: content/T3-analytic-number-theory/09-exponential-sums/04-anex-van-der-corput.md
-source_hash: "969fef95"
+source_hash: "6bc4ace5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $\lambda \ge \frac14$ ise ilk terim en az $\frac32 N$'dir ve aşikâr sınır ye
 
 $\delta = \sqrt{\lambda / \pi}$ koyun; demek ki $\delta < \frac12$'dir. Bir $k$ tam sayısı için $|f'(x) - k| < \delta$ olan noktalar, varsa, bir aralık oluşturur. $f'' \ge \lambda$ olduğundan bu aralığın uzunluğu en çok $\frac{2\delta}{\lambda}$'dır. Demek ki içinde en çok $\frac{2\delta}{\lambda} + 1$ tam sayı vardır ve orada aşikâr sınırı kullanırız. En çok $L + 1 + 2\delta \le L + 2$ tane $k$ tam sayısı ortaya çıkar.
 
-Öbür noktalar, her birinde bir $k$ için $k + \delta \le f'(x) \le k + 1 - \delta$ olan en çok $L + 2$ aralıkta bulunur. Bunların her biri üzerinde @thm:anex-kusmin-landau en çok $\frac{2}{\pi\delta}$ verir. Bizim $\delta$'mızla hem $\frac{2\delta}{\lambda}$ hem $\frac{2}{\pi\delta}$, $\frac{2}{\sqrt{\pi\lambda}}$'ya eşittir. $1 < \frac{1}{2\sqrt\lambda}$ olduğundan toplam en çok $(R \lambda N + 2) (\frac{4}{\sqrt{\pi\lambda}} + 1) \le (R\lambda N + 2) \frac{2.8}{\sqrt\lambda}$'dır. Bu, sınırı ispatlar.
+Öbür noktalar, her birinde bir $k$ için $k + \delta \le f'(x) \le k + 1 - \delta$ olan en çok $L + 2$ aralıkta bulunur. Bunların her biri üzerinde @thm:anex-kusmin-landau en çok $\frac{2}{\pi\delta}$ verir. Bizim $\delta$'mızla hem $\frac{2\delta}{\lambda}$ hem $\frac{2}{\pi\delta}$, $\frac{2}{\sqrt{\pi\lambda}}$'ya eşittir. $1 < \frac{1}{2\sqrt\lambda}$ olduğundan toplamın mutlak değeri en çok $(R \lambda N + 2) (\frac{4}{\sqrt{\pi\lambda}} + 1) \le (R\lambda N + 2) \frac{2.8}{\sqrt\lambda}$'dır. Bu, sınırı ispatlar.
 :::
 
 İlk terim, $f'$'nün rastladığı $k$ tam sayılarını sayar; bunlardan yaklaşık $\lambda N$ tane vardır. Her biri, hemen hemen aynı yönde olan yaklaşık $\frac{1}{\sqrt\lambda}$ terim verir.
@@ -54,7 +54,7 @@ $$ \Big|\sum_{n = a}^b e(f(n)) \Big| \le 6 R^{2/K} N \lambda^{\frac{1}{2K - 2}} 
 6 ve 8 sabitleri $k$'ye bağlı değildir. Sonraki kısım buna gerek duyar. $k = 3$ için sabitler biraz daha iyidir.
 
 ::: theorem thm:anex-third-derivative (Üçüncü türev testi)
-@thm:anex-kth-derivative teoreminde $k = 3$ olsun; demek ki $[a, b]$ üzerinde $\lambda \le f''' \le R\lambda$ ya da $\lambda \le -f''' \le R\lambda$'dır. O zaman $e(f(n))$'nin $a \le n \le b$ üzerinden toplamı en çok $5 \sqrt R \, N \lambda^{1/6} + 7 \sqrt N \, \lambda^{-1/6}$'dır.
+@thm:anex-kth-derivative teoreminde $k = 3$ olsun; demek ki $[a, b]$ üzerinde $\lambda \le f''' \le R\lambda$ ya da $\lambda \le -f''' \le R\lambda$'dır. O zaman $e(f(n))$'nin $a \le n \le b$ üzerinden toplamı mutlak değerce en çok $5 \sqrt R \, N \lambda^{1/6} + 7 \sqrt N \, \lambda^{-1/6}$'dır.
 :::
 
 ::: proof
@@ -72,7 +72,7 @@ $k \ge 3$, dolayısıyla $K \ge 4$ olsun ve sınırın $k - 1$ için $C_1$ ve $C
 $$ |S|^2 \le (2 + 4 \sqrt2 \, C_1) R^{4/K} N^2 \lambda^{\frac{1}{K - 1}} + 8 C_2 N^{2 - \frac 4K} \lambda^{- \frac{1}{K - 1}} . $$
 Karekök alın ve $\sqrt{u + v} \le \sqrt u + \sqrt v$'yi kullanın. Bu, $\sqrt{2 + 4 \sqrt2 \, C_1}$ ve $\sqrt{8 C_2}$ sabitleriyle $k$ için sınırdır.
 
-*Adım 5: sabitler.* $C_1 = 3$ ve $C_2 = 6$'dan $\sqrt{18.98} < 5$ ve $\sqrt{48} < 7$ elde ederiz. Bu, @thm:anex-third-derivative teoremidir. $C_1 \le 6$ ve $C_2 \le 8$ ise $2 + 4\sqrt2 \cdot 6 < 36$ ve $8 \cdot 8 = 64$'tür, dolayısıyla yeni sabitler yine en çok 6 ve 8'dir. Bu, @thm:anex-kth-derivative teoremini bütün $k$'ler için ispatlar.
+*Adım 5: sabitler.* $C_1 = 3$ ve $C_2 = 6$'dan $\sqrt{2 + 12\sqrt2} < 5$ ve $\sqrt{48} < 7$ elde ederiz. Bu, @thm:anex-third-derivative teoremidir. $C_1 \le 6$ ve $C_2 \le 8$ ise $2 + 4\sqrt2 \cdot 6 < 36$ ve $8 \cdot 8 = 64$'tür, dolayısıyla yeni sabitler yine en çok 6 ve 8'dir. Bu, @thm:anex-kth-derivative teoremini bütün $k$'ler için ispatlar.
 :::
 
 ::: example ex:anex-zeta-block (Bir zeta toplamının bir bloğu)

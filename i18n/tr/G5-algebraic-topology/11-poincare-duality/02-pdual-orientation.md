@@ -1,7 +1,7 @@
 ---
 title: "Yönlendirmeler"
 source: content/G5-algebraic-topology/11-poincare-duality/02-pdual-orientation.md
-source_hash: "52b37fc3"
+source_hash: "52974f58"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,13 +16,13 @@ ve $A = \{ x \}$ iken $H_k(M \mid x; R)$ yazın. $R = \mathbb{Z}$ iken $R$'yi ya
 
 @prop:exc-manifold-local gereğince $H_n(M \mid x) \cong \mathbb{Z}$ ve $k \ne n$ için $H_k(M \mid x) = 0$'dır. $\mathbb{R}^n$'de sınır dönüşümü bir $H_n(\mathbb{R}^n \mid x) \to \tilde{H}_{n-1}(\mathbb{R}^n \setminus x)$ izomorfizmasıdır, dolayısıyla bir üreteç, $x$'in çevresindeki küçük bir kürenin $H_{n-1}$'inin bir üretecinin bir seçimidir. $n = 2$ için bu, $x$'in çevresinde bir dönme yönüdür.
 
-::: definition def:pdual-local-orientation (Yerel yönlendirme)
+::: definition def:pdual-local-orientation (Yerel yönlendirme) {lean="none: the definition uses local homology, which Mathlib does not have"}
 $M$'nin bir $x$ noktasındaki bir **yerel yönlendirme**si (local orientation), $H_n(M \mid x)$ sonsuz devirli grubunun bir $\mu_x$ üretecidir.
 :::
 
 Yakın noktalardaki yerel yönlendirmeleri karşılaştırmak için yuvarlar kullanıyoruz. $M$'de bir yuvar, $h \colon U \to h(U)$ bir harita ve $D$, kapanışı $h(U)$'nun içinde olan bir açık yuvar olmak üzere, bir $B = h^{-1}(D)$ açık kümesidir. Yuvarlar $M$'nin topolojisinin bir tabanını oluşturur.
 
-::: lemma lem:pdual-convex (Dışbükey kümeler)
+::: lemma lem:pdual-convex (Dışbükey kümeler) {lean="none: the statement uses relative homology, which Mathlib does not have"}
 $K$, $\mathbb{R}^n$'nin sınırlı ve dışbükey bir alt kümesi ve $y \in K$ olsun. O zaman $H_k(\mathbb{R}^n \mid K; R) \to H_k(\mathbb{R}^n \mid y; R)$ kısıtlaması her $k$ için bir izomorfizmadır. Demek ki $H_n(\mathbb{R}^n \mid K; R) \cong R$'dir ve öteki gruplar $0$'dır. Aynısı $M$'de, bir $B$ yuvarı ve bir $y \in B$ noktası için de geçerlidir.
 :::
 
@@ -36,7 +36,7 @@ Demek ki bir $B$ yuvarı için $H_n(M \mid B)$'nin her $\mu_B$ üreteci, $B$'nin
 Bir yüzeyin yerel yönlendirmeleri. Bir $B$ yuvarı, $H_2(M \mid B)$'nin bir $\mu_B$ üretecini taşır. Bunun $B$'nin $x$ ve $y$ noktalarındaki görüntüleri, aynı dönme yönlü küçük çemberler olarak çizilmiş $\mu_x$ ve $\mu_y$ yerel yönlendirmeleridir.
 :::
 
-::: definition def:pdual-orientation (Yönlendirme)
+::: definition def:pdual-orientation (Yönlendirme) {lean="none: the definition uses local homology, which Mathlib does not have"}
 $M$'nin bir **homolojik yönlendirme**si (homological orientation), kısaca bir yönlendirmesi, her $x$ noktasına bir $\mu_x$ yerel yönlendirmesi atayan ve yerel olarak tutarlı olan bir $x \mapsto \mu_x$ fonksiyonudur. Bu, her noktanın, bütün $y \in B$ için $(\mu_B)_y = \mu_y$ olan bir $B$ yuvarı ve bir $\mu_B \in H_n(M \mid B)$ sınıfı olduğu anlamına gelir. Manifoldun bir yönlendirmesi varsa manifold yönlendirilebilirdir, bir yönlendirme seçildiğinde de yönlendirilmiştir.
 :::
 
@@ -46,13 +46,13 @@ $\mathbb{R}^n$ uzayı yönlendirilebilirdir. $D_r$, $0$ merkezli ve $r$ yarıça
 
 Homoloji için evrensel katsayı teoremi (@thm:coh-uct-homology) gereğince $H_n(M \mid x; R) \cong \mathbb{Z} \otimes R \cong R$'dir. $R$'nin $R$-modül olarak bir üreteci $R$'nin tersinir bir elemanıdır.
 
-::: definition def:pdual-r-orientation (Katsayılı yönlendirme)
+::: definition def:pdual-r-orientation (Katsayılı yönlendirme) {lean="none: the definition uses local homology, which Mathlib does not have"}
 Bir $R$ halkası için bir **halka katsayılı yönlendirme** (orientation with coefficients in a ring), yani bir $R$-yönlendirmesi, her $\mu_x$, $H_n(M \mid x; R)$'yi $R$-modül olarak üretecek biçimde bir $x \mapsto \mu_x$ fonksiyonudur. Bu fonksiyon ayrıca @def:pdual-orientation tanımındaki gibi yerel olarak tutarlı olmalıdır.
 :::
 
 Bir yönlendirme, $\mathbb{Z} \to R$ dönüşümüyle, bir $R$-yönlendirmesi verir. $R = \mathbb{Z}/2$ için üreteçler üzerindeki koşul boştur, çünkü $1$ tek tersinir elemandır.
 
-::: proposition prop:pdual-z2-orientable (Her manifold Z/2 üzerinde yönlendirilebilirdir)
+::: proposition prop:pdual-z2-orientable (Her manifold Z/2 üzerinde yönlendirilebilirdir) {lean="none: the statement uses orientations, which this library has not defined yet"}
 Her manifoldun tek bir $\mathbb{Z}/2$-yönlendirmesi vardır.
 :::
 
@@ -66,7 +66,7 @@ $\hat{M}$, $x \in M$ ve $\mu_x$, $x$'te bir yerel yönlendirme olmak üzere $(x,
 $$ U(\mu_B) = \{ (y, (\mu_B)_y) : y \in B \} . $$
 $(y, \mu_y)$, $U(\mu_B)$'de ve $U(\mu_{B'})$'de ise $B \cap B'$'nün içinde, $y$'yi içeren bir $B''$ yuvarı alın ve $\mu_{B''}$, $\mu_B$'nin görüntüsü olsun. @lem:pdual-convex gereğince $\mu_{B''}$ ile $\mu_{B'}$'nün görüntüsü aynıdır, çünkü ikisi de $\mu_y$'ye gider. Demek ki $U(\mu_{B''})$ iki kümenin de içindedir ve $U(\mu_B)$ kümeleri $\hat{M}$ üzerinde bir topolojinin tabanıdır.
 
-::: proposition prop:pdual-orientation-cover (Yönlendirme çift örtüsü)
+::: proposition prop:pdual-orientation-cover (Yönlendirme çift örtüsü) {lean="none: the statement uses orientations, which this library has not defined yet"}
 1. $p \colon \hat{M} \to M$ dönüşümü iki yapraklı bir örtü dönüşümüdür.
 2. $M$'nin bir yönlendirmesi, $p$'nin bir kesitiyle, yani $p \circ s = \mathrm{id}$ olan bir $s \colon M \to \hat{M}$ dönüşümüyle aynı şeydir.
 3. $M$ bağlantılı olsun. O zaman $M$ ancak ve ancak $\hat{M}$ bağlantılı değilse yönlendirilebilirdir ve bu durumda $M$'nin tam olarak iki yönlendirmesi vardır.

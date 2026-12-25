@@ -1,7 +1,7 @@
 ---
 title: Retraksiyonlar ve deformasyon retraksiyonları
 source: content/G5-algebraic-topology/01-homotopy/04-htpy-retraction.md
-source_hash: "97b7f0c0"
+source_hash: "3459a24f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Böylece bir noktası çıkarılmış simit ile bir noktası çıkarılmış Kle
 
 Büzülebilir bir uzayın bazı noktaları üzerine bir deformasyon retraksiyonu vardır, ama belki hepsi üzerine yoktur.
 
-::: proposition prop:htpy-comb-no-retraction (Tarak uzayı ve (0, 1) noktası)
+::: proposition prop:htpy-comb-no-retraction (Tarak uzayı ve (0, 1) noktası) {lean="none: this library has not stated it yet"}
 $P$ tarak uzayının $(0, 1)$ noktası üzerine bir deformasyon retraksiyonu yoktur.
 :::
 
@@ -80,7 +80,7 @@ Yani tarak uzayı büzülebilirdir ve $(0, 0)$ üzerine bir deformasyon retraksi
 
 $\Theta$ teta çizgesinin $p$ ve $q$ olmak üzere iki köşesi ve $p$'den $q$'ya giden $a$, $b$, $c$ olmak üzere üç ayrıtı vardır. Bir uzay olarak, üç $0$ noktasının $p$'ye ve üç $1$ noktasının $q$'ya gittiği, $I$'nın üç kopyasının bölüm uzayıdır.
 
-::: proposition prop:htpy-theta (Teta çizgesi ve sekiz şekli)
+::: proposition prop:htpy-theta (Teta çizgesi ve sekiz şekli) {lean="none: this library has no graphs as spaces yet"}
 Teta çizgesi ile sekiz şekli aynı homotopi tipine sahiptir.
 :::
 

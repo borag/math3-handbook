@@ -1,7 +1,7 @@
 ---
 title: Tek dönüşümün ötesi
 source: content/N16-ergodic-theory/12-amenable-groups/08-flr-beyond.md
-source_hash: "daa269a7"
+source_hash: "0f7316a4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $p_S = 0$ ise $X$ üzerinde $\varphi_S = 0$'dır. $p_S \ne 0$ ise $\varphi_S$, $
 ::: proof
 Her $x_u$ biti, sonlu sayıda serbest bitin $2$ modülünde toplamıdır. Bunu $x_{i,j} + x_{i+1,j} + x_{i,j+1} = 0$ kuralını tekrar tekrar kullanarak buluruz. Değerler aynı kuralı, $p_{i,j} + p_{i+1,j} + p_{i,j+1} = 0$'ı sağlar. Demek ki $X$ üzerinde $\varphi_S = \varphi_W$ ve $p_S = p_W$ olan, serbest yerlerden oluşan sonlu bir $W$ kümesi vardır.
 
-Serbest yerlerin değerleri $i \in \mathbb{Z}$ için $a^i$ ve $j < 0$ için $(1 + a)^j$'dir. Bunlardan sonlu sayıda farklı değerin hiçbir toplamı $0$ değildir: $j < 0$ olan bir $(1 + a)^j$ kuvveti geçiyorsa toplamın $a = 1$'de bir kutbu vardır, geçmiyorsa toplam $a$'nın farklı kuvvetlerinin toplamıdır. Demek ki $p_W = 0$, ancak ve ancak $W$ boşsa doğrudur. Bu durumda $\varphi_W = 0$'dır. $W$ boş değilse $\varphi_W$, bağımsız hilesiz bitlerin $2$ modülünde toplamıdır, dolayısıyla hilesiz bir bittir.
+Serbest yerlerin değerleri $i \in \mathbb{Z}$ için $a^i$ ve $j < 0$ için $(1 + a)^j$'dir. Bunlardan bir ya da daha çok (sonlu sayıda) farklı değerin hiçbir toplamı $0$ değildir. $j < 0$ olan bir $(1 + a)^j$ kuvveti geçiyorsa toplamın $a = 1$'de bir kutbu vardır. Geçmiyorsa toplam, $a$'nın farklı kuvvetlerinin toplamıdır. Demek ki $p_W = 0$, ancak ve ancak $W$ boşsa doğrudur. Bu durumda $\varphi_W = 0$'dır. $W$ boş değilse $\varphi_W$, bağımsız hilesiz bitlerin $2$ modülünde toplamıdır, dolayısıyla hilesiz bir bittir.
 :::
 
 ::: proposition prop:flr-ledrappier (Ledrappier)

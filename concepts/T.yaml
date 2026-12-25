@@ -4443,65 +4443,76 @@
   term:
     en: auxiliary polynomial
     vi: đa thức phụ trợ
+    tr: yardımcı polinom
   home: T8/07-siegels-lemma/01-dsie-opening
   prerequisites: [auxiliary-function, siegel-lemma]
 - id: bombieri-vaaler-theorem
   term:
     en: Bombieri-Vaaler theorem
     vi: định lý Bombieri-Vaaler
+    tr: Bombieri-Vaaler teoremi
   home: T8/07-siegels-lemma/02-dsie-siegel
   prerequisites: [siegel-lemma, successive-minima, minkowski-second-theorem]
 - id: index-of-polynomial
   term:
     en: index of a polynomial
     vi: chỉ số của một đa thức
+    tr: polinomun indeksi
   home: T8/07-siegels-lemma/03-dsie-index
   prerequisites: []
 - id: thue-theorem-approximation
   term:
     en: Thue's theorem on approximation
     vi: định lý Thue về xấp xỉ
+    tr: yaklaşım üzerine Thue teoremi
   home: T8/07-siegels-lemma/06-dsie-thue
   prerequisites: [liouville-inequality, irrationality-exponent, auxiliary-polynomial, siegel-lemma]
 - id: gap-principle
   term:
     en: gap principle
     vi: nguyên lý khoảng trống
+    tr: boşluk ilkesi
   home: T8/07-siegels-lemma/07-dsie-ineffective
   prerequisites: [irrationality-exponent]
 - id: effective-bound
   term:
     en: effective bound
     vi: cận hữu hiệu
+    tr: etkin sınır
   home: T8/07-siegels-lemma/07-dsie-ineffective
   prerequisites: [thue-theorem-approximation]
 - id: dyson-theorem
   term:
     en: Dyson's theorem
     vi: định lý Dyson
+    tr: Dyson teoremi
   home: T8/07-siegels-lemma/08-dsie-more
   prerequisites: [thue-theorem-approximation, index-of-polynomial]
 - id: roth-approximation-theorem
   term:
     en: Roth's theorem on approximation
     vi: định lý Roth về xấp xỉ
+    tr: yaklaşım üzerine Roth teoremi
   home: T8/08-roth/01-drot-opening
   prerequisites: [irrationality-exponent, siegel-lemma]
 - id: roth-lemma
   term:
     en: Roth's lemma
     vi: bổ đề Roth
+    tr: Roth lemması
   home: T8/08-roth/06-drot-lemma
   prerequisites: [generalized-wronskian]
 - id: generalized-wronskian
   term:
     en: generalized Wronskian
     vi: định thức Wronski suy rộng
+    tr: genelleştirilmiş Wronskiyen
   home: T8/08-roth/06-drot-lemma
   prerequisites: [wronskian]
 - id: ridout-theorem
   term:
     en: Ridout's theorem
     vi: định lý Ridout
+    tr: Ridout teoremi
   home: T8/08-roth/08-drot-places
   prerequisites: [roth-approximation-theorem]

@@ -1,7 +1,7 @@
 ---
 title: "Küreler"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/04-exc-spheres.md
-source_hash: "78a6fbe9"
+source_hash: "a0c44f30"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Eksizyon teoremi, süspansiyon aracılığıyla bütün kürelerin homolojisini 
 
 Bölüm 1'deki $C X = (X \times I) / (X \times \{ 1 \})$ konisini ve $S X$ süspansiyonunu hatırlayın (@prop:htpy-cone-contractible, @prop:htpy-suspension-sphere). $X$'i, koninin $X \times \{ 0 \}$ tabanı olarak görürüz.
 
-::: proposition prop:exc-suspension (Süspansiyon homolojiyi kaydırır)
+::: proposition prop:exc-suspension (Süspansiyon homolojiyi kaydırır) {lean="none: Mathlib has no suspension of a space"}
 Boş olmayan her $X$ uzayı ve her $k$ için $\tilde{H}_{k+1}(S X) \cong \tilde{H}_k(X)$'tir.
 :::
 
@@ -22,7 +22,7 @@ $$ 0 \to H_{k+1}(C X, X) \xrightarrow{\partial} \tilde{H}_k(X) \to 0 , $$
 dolayısıyla $\partial$ bir izomorfizmadır.
 :::
 
-::: theorem thm:exc-spheres (Kürelerin homolojisi)
+::: theorem thm:exc-spheres (Kürelerin homolojisi) {lean="none: the proof needs excision, which Mathlib does not have"}
 $n \ge 0$ için $k = n$ ise $\tilde{H}_k(S^n) \cong \mathbb{Z}$, $k \ne n$ ise $\tilde{H}_k(S^n) = 0$'dır.
 :::
 
@@ -34,7 +34,7 @@ $n$ üzerinden tümevarım. $S^0$ küresi iki noktadır, dolayısıyla $H_0(S^0)
 
 ## Sabit nokta teoremi
 
-::: corollary cor:exc-brouwer (Brouwer sabit nokta teoremi)
+::: corollary cor:exc-brouwer (Brouwer sabit nokta teoremi) {lean="none: the proof needs the homology of spheres, which this library has not stated yet"}
 $n \ge 1$ olsun.
 
 1. Hiçbir $r \colon D^n \to S^{n-1}$ retraksiyonu yoktur.
@@ -52,7 +52,7 @@ $n = 1$ için madde 2 ara değer teoremidir, $n = 2$ için ise @thm:fgrp-brouwer
 
 N3, Bölüm 6, bir noktası çıkarılmış $\mathbb{R}$ bağlantılı olmadığından, $\mathbb{R}$ ile $\mathbb{R}^2$'nin homeomorf olmadığını gösterir. $\mathbb{R}^2$ ile $\mathbb{R}^3$'ü cebirsel topolojiye bırakır. Homoloji argümanı tamamlar: $\mathbb{R}^n$'nin bir noktasını çevreleyen $S^{n-1}$ küresini görür.
 
-::: corollary cor:exc-invariance-dimension (Boyutun değişmezliği)
+::: corollary cor:exc-invariance-dimension (Boyutun değişmezliği) {lean="none: the proof needs the homology of spheres, which this library has not stated yet"}
 $U \subseteq \mathbb{R}^m$ ve $V \subseteq \mathbb{R}^n$ boş olmayan açık kümeler olsun. $U$ ve $V$ homeomorf ise $m = n$'dir. Özellikle $m \ne n$ için $\mathbb{R}^m$ ve $\mathbb{R}^n$ homeomorf değildir.
 :::
 

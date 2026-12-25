@@ -1,7 +1,7 @@
 ---
 title: "Zaman nerede?"
 source: content/N16-ergodic-theory/12-amenable-groups/01-flr-opening.md
-source_hash: "895c1eb6"
+source_hash: "c26c0b85"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Bölüm 3'te $x$ ve $Tx$'teki ortalamalar yalnızca iki terimde farklıydı. Kar
 
 ## Sınırı büyük olan bir grup
 
-Şimdi $S$ ve $T$, aralarında hiçbir bağıntı olmayan tersinir dönüşümler olsun. Zamanlar $S$, $T$ ve terslerinden oluşan kelimelerdir. Bunlar iki harfli, $a, b$ üzerindeki $F$ serbest grubunu oluşturur (@fig:riem-free-group). Doğal bir sonlu küme, en çok $n$ harfli indirgenmiş kelimelerin $B_n$ yuvarıdır.
+Şimdi $S$ ve $T$, aralarında hiçbir bağıntı olmayan tersinir dönüşümler olsun. Zamanlar $S$, $T$ ve terslerinden oluşan kelimelerdir. Bunlar iki harfli, $a, b$ üzerindeki $F$ serbest grubunu oluşturur; burada $a$ harfi $S$'nin, $b$ harfi $T$'nin yerini tutar (@fig:riem-free-group). Doğal bir sonlu küme, en çok $n$ harfli indirgenmiş kelimelerin $B_n$ yuvarıdır.
 
 ::: example ex:flr-free-balls (Serbest grubun yuvarları)
 $n \ge 1$ için tam olarak $n$ harfli $4 \cdot 3^{n-1}$ indirgenmiş kelime vardır. Demek ki $\lvert B_n \rvert = 1 + 4(1 + 3 + \dots + 3^{n-1}) = 2 \cdot 3^n - 1$'dir. $B_n$'nin bütün kelimelerini soldan $a$ ile çarpın. Bir kelime, $n$ harfliyse ve $a^{-1}$ ile başlamıyorsa yuvardan çıkar. $n \ge 1$ için bunlar $n$ harfli kelimelerin dörtte üçüdür, yani $3^n$ tanedir. $aB_n$'de aynı sayıda yeni kelime vardır. $A \triangle B$, $A$ ve $B$'nin tam olarak birinde olan noktaların kümesi olsun. O zaman $\lvert aB_n \triangle B_n \rvert / \lvert B_n \rvert = 2 \cdot 3^n / (2 \cdot 3^n - 1)$'dir. $n = 1, 2, 3$ için bu $\frac65$, $\frac{18}{17}$ ve $\frac{54}{53}$'tür. $0$'a değil, $1$'e yakınsar.

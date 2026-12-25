@@ -1,7 +1,7 @@
 ---
 title: "Simpleksel yaklaşım"
 source: content/G5-algebraic-topology/12-lefschetz/03-lef-simplicial-approximation.md
-source_hash: "639d2a67"
+source_hash: "de0a3551"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $\mathcal{K}$ ve $\mathcal{L}$ sonlu simpleksel kompleksler olsun. Bir $g \colon
 
 $|g|$ dönüşümü, $e_v$'yi $e_{g(v)}$'ye gönderen doğrusal dönüşümün kısıtlamasıdır, dolayısıyla süreklidir. Her kapalı simpleks üzerinde afindir ve $|s|$'yi $|g(s)|$ üzerine gönderir; $|g(s)|$, boyutu daha küçük olabilen bir simplekstir. $|g|$ yerine $g$ yazıyoruz. Bir simpleksel dönüşüm, hücreleri açık simpleksler olan yapılar için hücreseldir, çünkü $k$-simpleksleri, boyutu en çok $k$ olan simplekslerin birleşiminin içine gönderir.
 
-::: definition def:lef-star (Açık yıldız)
+::: definition def:lef-star (Açık yıldız) {lean="none: the definition uses the space of a simplicial complex, which Mathlib does not have"}
 $\mathcal{K}$'nin bir $v$ köşesinin **açık yıldız**ı (open star) $\operatorname{St} v = \{ x \in |\mathcal{K}| : x_v > 0 \}$ kümesidir.
 :::
 
@@ -28,7 +28,7 @@ $x_v$ koordinatı süreklidir, dolayısıyla $\operatorname{St} v$, $|\mathcal{K
 (a) Üçgenlenmiş bir disk ve $v$ köşesinin, boyalı olarak gösterilen açık yıldızı. $v$'deki açık üçgenleri ve ayrıtları ve $v$ noktasını içerir, ama bu üçgenlerin dış ayrıtlarını içermez. (b) Yıldız koşulu: bir $f$ dönüşümü $v$'nin açık yıldızını $g(v)$ köşesinin açık yıldızının içine gönderir.
 :::
 
-::: lemma lem:lef-stars (Kesişen yıldızlar)
+::: lemma lem:lef-stars (Kesişen yıldızlar) {lean="none: the statement uses open stars, which this library has not defined yet"}
 $w_0, \ldots, w_k$, $\mathcal{L}$'nin köşeleri olsun. Bir $y$ noktası, ancak ve ancak $w_0, \ldots, w_k$, $y$'nin taşıyıcısının köşeleri ise $\operatorname{St} w_0 \cap \cdots \cap \operatorname{St} w_k$'dedir. Demek ki kesişim, ancak ve ancak $\{ w_0, \ldots, w_k \}$, $\mathcal{L}$'nin bir simpleksi ise boş değildir.
 :::
 
@@ -38,12 +38,12 @@ Birinci ifade tanımdır: her $i$ için $y_{w_i} > 0$'dır. $y$ kesişimde ise $
 
 ## Simpleksel yaklaşımlar
 
-::: definition def:lef-simplicial-approximation (Simpleksel yaklaşım)
+::: definition def:lef-simplicial-approximation (Simpleksel yaklaşım) {lean="none: the definition uses open stars, which Mathlib does not have"}
 $f \colon |\mathcal{K}| \to |\mathcal{L}|$ bir dönüşüm olsun. $\mathcal{K}$'nin köşelerinden $\mathcal{L}$'nin köşelerine giden ve aşağıdaki koşulu sağlayan bir $g$ dönüşümüne $f$ için bir **simpleksel yaklaşım** (simplicial approximation) denir:
 $$ f(\operatorname{St} v) \subseteq \operatorname{St} g(v) \qquad \text{her } v \text{ köşesi için, kompleks: } \mathcal{K} . $$ {#eq:lef-star-condition}
 :::
 
-::: lemma lem:lef-approximation-close (Bir simpleksel yaklaşım yakındır)
+::: lemma lem:lef-approximation-close (Bir simpleksel yaklaşım yakındır) {lean="none: the statement uses simplicial approximation, which this library has not defined yet"}
 $g$, $f \colon |\mathcal{K}| \to |\mathcal{L}|$ için bir simpleksel yaklaşım olsun. O zaman $g$ bir simpleksel dönüşümdür. Her $x \in |\mathcal{K}|$ için $f(x)$ ve $g(x)$ noktaları, $f(x)$'in $t$ taşıyıcısının $|t|$ kapalı simpleksindedir. $f$ ve $g$ dönüşümleri $h_s(x) = (1 - s) f(x) + s \, g(x)$ ile homotoptur.
 :::
 
@@ -59,7 +59,7 @@ $\operatorname{Sd} \mathcal{K}$ barisentrik altbölüntüsü, köşeleri $\mathc
 $$ \operatorname{mesh} \operatorname{Sd}^r \mathcal{K} \le \Big( \frac{n}{n+1} \Big)^r \operatorname{mesh} \mathcal{K} , $$
 ve bu, $r \to \infty$ iken $0$'a yakınsar.
 
-::: theorem thm:lef-simplicial-approximation (Simpleksel yaklaşım)
+::: theorem thm:lef-simplicial-approximation (Simpleksel yaklaşım) {lean="none: the statement uses simplicial approximation, which this library has not defined yet"}
 $\mathcal{K}$ ve $\mathcal{L}$ sonlu simpleksel kompleksler ve $f \colon |\mathcal{K}| \to |\mathcal{L}|$ bir dönüşüm olsun. O zaman bir $r \ge 0$ ve $f$ için bir $g \colon \operatorname{Sd}^r \mathcal{K} \to \mathcal{L}$ simpleksel yaklaşımı vardır ve $g \simeq f$'dir. Ayrıca $r$, $\operatorname{mesh} \operatorname{Sd}^r \mathcal{K}$'nin, $|\mathcal{K}|$'nin $f^{-1}(\operatorname{St} w)$ kümeleriyle örtüsünün bir Lebesgue sayısından küçük olduğu herhangi bir tam sayı olabilir.
 :::
 

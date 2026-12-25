@@ -1,12 +1,12 @@
 ---
 title: "Kaydırmalar"
 source: content/N16-ergodic-theory/01-measure-preserving/04-mps-shifts.md
-source_hash: "c71ca82f"
+source_hash: "3ff45a50"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Bir madenî parayı tekrar tekrar atın ve sonuçları yazın. Bir gün geçtiğinde liste bir yer sonra başlar ve dağılımı aynıdır. Bu, ölçü koruyan bir dönüşümdür.
+Bir madenî parayı günde bir kez atın ve sonuçları yazın. Bir gün geçtiğinde liste bir yer sonra başlar ve dağılımı aynıdır. Bu, ölçü koruyan bir dönüşümdür.
 
 $\Sigma_k$, sembolleri $\{0, \dots, k - 1\}$ içinde olan $x = (x_0, x_1, x_2, \dots)$ dizilerinin uzayı olsun. $\Sigma_k^{\pm}$, iki yönlü $(x_i)_{i \in \mathbb{Z}}$ dizilerinin uzayı olsun. [[shift-map|Kaydırma]] her ikisinde de $(\sigma x)_i = x_{i+1}$'dir. Bir $w = w_0 w_1 \dots w_{n-1}$ kelimesi için $[w]$ [[cylinder-set|silindiri]], $0 \le i < n$ için $x_i = w_i$ olan $x$'lerin kümesidir. Her iki uzay da kompakt ve metriktir. $\Sigma_k$'de iki silindir ya ayrıktır ya da biri ötekini içerir. Demek ki silindirler ve $\emptyset$ bir π-sistemi oluşturur ve Borel kümelerini üretirler.
 

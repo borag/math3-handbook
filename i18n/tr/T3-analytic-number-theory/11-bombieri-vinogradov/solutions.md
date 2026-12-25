@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/solutions.md
-source_hash: "a704b49a"
+source_hash: "c2223fe3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -187,7 +187,7 @@ $10^7$'ye kadar $664\,579$ asal vardır.
 | 1000 | 73 059 | $\%11.0$ | $\%35.0$ |
 | 3162 | 172 293 | $\%25.9$ | |
 
-Aynı $Q$ için pay yaklaşık 3 çarpanıyla küçülür; bu çarpan $\sqrt{10}$'dur. $Q = \sqrt x$'te pay, $10^6$ için $\%35.0$ ve $10^7$ için $\%25.9$'dur. `examples` klasöründeki `go test -v ./T3/average -run TestLevel -args -level 10000000` komutu bu tabloyu yazdırır.
+Aynı $Q$ için pay, yaklaşık $\sqrt{10} = 3.16\dots$ çarpanıyla küçülür ($10^6$ değerinden $10^7$ değerine geçerken). $Q = \sqrt x$'te pay, $10^6$ için $\%35.0$ ve $10^7$ için $\%25.9$'dur. `examples` klasöründeki `go test -v ./T3/average -run TestLevel -args -level 10000000` komutu bu tabloyu yazdırır.
 :::
 
 ::: solution exr:anbv-lean

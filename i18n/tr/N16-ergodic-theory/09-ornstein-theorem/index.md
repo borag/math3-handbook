@@ -1,7 +1,7 @@
 ---
 title: "İzomorfizma, Bernoulli kaydırmaları ve Ornstein teoremi"
 source: content/N16-ergodic-theory/09-ornstein-theorem/index.md
-source_hash: "1ce67f82"
+source_hash: "8aa7fa7c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

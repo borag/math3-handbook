@@ -1,12 +1,12 @@
 ---
 title: "Weyl yöntemi"
 source: content/T3-analytic-number-theory/09-exponential-sums/03-anex-weyl.md
-source_hash: "f2c6a659"
+source_hash: "41a3928f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-$n^2\alpha$ fazı $n$'den $n + 1$'e $(2n + 1)\alpha$ kadar değişir ve bu değişim, 1 modülünde bütün değerleri dolaşır. Weyl'in düşüncesi $S$ yerine $|S|^2$'ye bakmaktır. Karede iki terimin çarpımlarını buluruz ve bunların fazı bir farktır.
+$n^2\alpha$ fazı $n$'den $n + 1$'e $(2n + 1)\alpha$ kadar değişir ve irrasyonel $\alpha$ için bu değişim, 1 modülünde her değerin yakınına gelir. Weyl'in düşüncesi $S$ yerine $|S|^2$'ye bakmaktır. Karede iki terimin çarpımlarını buluruz ve bunların fazı bir farktır.
 
 ## Bir toplamın karesi
 
@@ -44,7 +44,7 @@ $K = 2^{k - 1}$ olsun. $q > N^k$ ise parantezin içi 1'den büyüktür ve aşik�
 
 *Adım 1: doğrusal toplamlar.* @lem:anex-differencing ve @lem:anex-geometric gereğince $|S|^K$ en çok, $\min(N, \frac12 \lVert k! \, h_1 \cdots h_{k - 1} \alpha \rVert^{-1})$'in $h_i$'ler üzerinden toplamının $(2N)^{K - k}$ katıdır.
 
-*Adım 2: bir değişken.* $h_i$'lerin çarpımı 0 ise bunlardan biri 0'dır. Böyle en çok $(k - 1) (2N)^{k - 2}$ seçim vardır ve her biri $N$ verir. Öbür terimlerde $m = k! \, |h_1 \cdots h_{k - 1}|$ koyun; demek ki $1 \le m \le k! \, N^{k - 1}$'dir. Her $|h_i|$, $m$'yi böldüğünden, verilen bir $m$ en çok $2^{k - 1} \tau(m)^{k - 1}$ seçimden gelir. Bu, her $\varepsilon > 0$ için $\tau(m) = O_\varepsilon(m^\varepsilon)$ olan *bölen sınırı* gereğince $O_{k, \varepsilon}(N^\varepsilon)$'dur. (İspat: $\tau(m) m^{-\varepsilon}$, $m$'deki $p^j$ asal kuvvetleri üzerinden $\frac{j + 1}{p^{j\varepsilon}}$ sayılarının çarpımıdır. $p^\varepsilon \ge 2$ ise böyle bir sayı en çok $\frac{j + 1}{2^j} \le 1$'dir. Sonlu çokluktaki öbür asalların her biri için bu sayı sınırlıdır.) Buradan, toplam $m \le k! \, N^{k - 1}$ üzerinden olmak üzere, $|S|^K = O_{k, \varepsilon}(N^{K - k + \varepsilon} (N^{k - 1} + \sum_m \min(N, \frac{1}{2 \lVert m\alpha \rVert})))$ elde edilir.
+*Adım 2: bir değişken.* $h_i$'lerin çarpımı 0 ise bunlardan en az biri 0'dır. Böyle en çok $(k - 1) (2N)^{k - 2}$ seçim vardır ve her biri $N$ verir. Öbür terimlerde $m = k! \, |h_1 \cdots h_{k - 1}|$ koyun; demek ki $1 \le m \le k! \, N^{k - 1}$'dir. Her $|h_i|$, $m$'yi böldüğünden, verilen bir $m$ en çok $2^{k - 1} \tau(m)^{k - 1}$ seçimden gelir. Bu, her $\varepsilon > 0$ için $\tau(m) = O_\varepsilon(m^\varepsilon)$ olan *bölen sınırı* gereğince $O_{k, \varepsilon}(N^\varepsilon)$'dur. (İspat: $\tau(m) m^{-\varepsilon}$, $m$'deki $p^j$ asal kuvvetleri üzerinden $\frac{j + 1}{p^{j\varepsilon}}$ sayılarının çarpımıdır. $p^\varepsilon \ge 2$ ise böyle bir sayı en çok $\frac{j + 1}{2^j} \le 1$'dir. Sonlu çokluktaki öbür asalların her biri için bu sayı sınırlıdır.) Buradan, toplam $m \le k! \, N^{k - 1}$ üzerinden olmak üzere, $|S|^K = O_{k, \varepsilon}(N^{K - k + \varepsilon} (N^{k - 1} + \sum_m \min(N, \frac{1}{2 \lVert m\alpha \rVert})))$ elde edilir.
 
 *Adım 3: minimumların toplamı.* @lem:anex-sum-minima (a) gereğince $m$ üzerinden toplam en çok $(k! \, N^{k - 1} q^{-1} + 1) (3N + q \log 8q)$'dur. Bu, $O_{k, \varepsilon}(N^\varepsilon (N^k q^{-1} + N^{k - 1} + N + q))$'dur, çünkü $q \le N^k$ ve $N \ge 2$ için $\log 8q = O_{k, \varepsilon}(N^\varepsilon)$ olur. ($N = 1$ için teorem hiçbir şey söylemez.) $k \ge 2$ olduğundan $N$ terimi en çok $N^{k - 1}$'dir. Hepsi birlikte:
 $$ |S|^K = O_{k, \varepsilon}\Big( N^{K + 2\varepsilon} \Big( \frac1q + \frac1N + \frac{q}{N^k} \Big) \Big) . $$

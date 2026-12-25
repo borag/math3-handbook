@@ -1,0 +1,10 @@
+# The labels of figs/T8/t8-drot-plan.py in Turkish.
+'start': 'başlangıç'
+'variables': 'değişkenler'
+'fractions': 'kesirler'
+'degrees': 'dereceler'
+'small values': 'küçük değerler'
+'$\mathrm{ind}\,P > \varepsilon/40$': '$\mathrm{ind}\,P > \varepsilon/40$'
+'Roth''s lemma': 'Roth lemması'
+'$\mathrm{ind}\,P \leq \varepsilon/40$': '$\mathrm{ind}\,P \leq \varepsilon/40$'
+'contradiction': 'çelişki'

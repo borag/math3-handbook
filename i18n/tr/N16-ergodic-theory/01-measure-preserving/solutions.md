@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/N16-ergodic-theory/01-measure-preserving/solutions.md
-source_hash: "98c7ebc8"
+source_hash: "10263223"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:mps-constructions
-1. $\varphi : X' \to Y$ ve $\psi : Y' \to Z$ çarpan dönüşümleri olsun ve $X'' = \{ x \in X' : \varphi(x) \in Y' \}$ olsun. O zaman $\mu(X'') = \nu(Y') = 1$'dir. $x \in X''$ ise $Tx \in X'$ ve $\varphi(Tx) = S\varphi(x) \in SY' \subseteq Y'$'dür, dolayısıyla $Tx \in X''$'dür. $X''$ üzerinde $\psi \circ \varphi$ dönüşümü sistemlerin dönüşümleriyle değişmelidir ve $\mu$'yü $Z$'nin ölçüsüne gönderir.
+1. $\varphi : X' \to Y$ ve $\psi : Y' \to Z$ çarpan dönüşümleri olsun ve $X'' = \{ x \in X' : \varphi(x) \in Y' \}$ olsun. O zaman $\mu(X'') = \nu(Y') = 1$'dir. $x \in X''$ ise $Tx \in X'$ ve $\varphi(Tx) = S\varphi(x) \in SY' \subseteq Y'$'dür, dolayısıyla $Tx \in X''$'dür. $X''$ üzerinde $\psi \circ \varphi$ dönüşümü iki sistemin dönüşümleriyle değişmelidir ve $\mu$'yü $Z$'nin ölçüsüne gönderir.
 2. Sıfır ölçülü kümeler farkıyla, sistemin kendisidir. $T$, $\mu(X') = 1$ olan $X'$'nün birebir örten bir dönüşümü olsun. Hemen hemen her geçmişin bütün koordinatları $X'$'dedir ve o zaman $x_i = T^{-i}x_0$'dır. Demek ki $\varphi$, tam ölçülü bir küme üzerinde birebirdir ve tersi $x \mapsto (x, T^{-1}x, T^{-2}x, \dots)$'tir.
 3. $p$'nin iki yönlü Bernoulli kaydırması. Bir geçmiş, $\Sigma_k$'nin noktalarının, $\sigma x^{(i+1)} = x^{(i)}$ olan bir $x^{(0)}, x^{(1)}, \dots$ dizisidir. Her adım sola bir sembol ekler. Demek ki geçmişler iki yönlü dizilerdir ve $x^{(i)}$, $-i$ yerinde başlayan parçadır. İki yönlü ölçü altında $x^{(i)}$'nin dağılımı $\mu_p$'dir, dolayısıyla @thm:mps-natural-extension teoreminin 1. maddesi ölçülerin uyuştuğunu gösterir.
 :::
@@ -143,7 +143,7 @@ $T$ ikiye katlama dönüşümü olsun.
 
 *Birebir.* $z = (x, y)$ olsun ve $\varepsilon_1, \varepsilon_2, \dots$, $\varepsilon_1 = \lfloor 2y \rfloor$ ve benzeri olmak üzere $y$'nin ikili basamakları olsun. $B^{-1}$'in formülü ikinci koordinatın ilk basamağını siler ve onu birinci koordinatın önüne koyar. Demek ki $x_n = \Phi(z)_n$ koordinatları $x_0 = x$ ve $x_n = \frac{x_{n-1} + \varepsilon_n}{2}$ eşitliklerini sağlar ve $\varepsilon_n = \lfloor 2 x_n \rfloor$'dir. Buradan $\Phi(z)$, $x$'i ve $y$'nin bütün basamaklarını belirler.
 
-*Görüntü.* Bir $y \in [0, 1)$ sayısının $\lfloor 2y \rfloor, \dots$ basamaklarının bir yerden sonra hepsi $1$ olamaz ve başka her basamak dizisi tam olarak bir $y$'ye aittir. Demek ki $\Phi$'nin görüntüsü, $\lfloor 2 x_n \rfloor$ basamakları bir yerden sonra hep $1$ olan geçmişler dışındaki bütün geçmişlerin Borel kümesidir. Ölçüsü $\widehat{\mu}(\Phi[0,1)^2) = m([0, 1)^2) = 1$'dir. $x_0$, $y = \sum_{n \ge 1} \lfloor 2 x_n \rfloor 2^{-n}$ ters dönüşümü ölçülebilirdir.
+*Görüntü.* Bir $y \in [0, 1)$ sayısının $\lfloor 2y \rfloor, \dots$ basamaklarının bir yerden sonra hepsi $1$ olamaz ve başka her basamak dizisi tam olarak bir $y$'ye aittir. Demek ki $\Phi$'nin görüntüsü, $\lfloor 2 x_n \rfloor$ basamakları bir yerden sonra hep $1$ olan geçmişler dışındaki bütün geçmişlerin Borel kümesidir. Ölçüsü $\widehat{\mu}(\Phi[0,1)^2) = m([0, 1)^2) = 1$'dir. Bir geçmişi, $y = \sum_{n \ge 1} \lfloor 2 x_n \rfloor 2^{-n}$ olmak üzere $(x_0, y)$ noktasına gönderen ters dönüşüm ölçülebilirdir.
 :::
 
 ::: solution exr:mps-piecewise-linear

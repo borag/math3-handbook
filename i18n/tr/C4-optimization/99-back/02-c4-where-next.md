@@ -1,7 +1,7 @@
 ---
 title: Bundan sonra nereye
 source: content/C4-optimization/99-back/02-c4-where-next.md
-source_hash: "f1a61a6b"
+source_hash: "9139feb4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Bölüm 1, 2, 4 ve 10 $\mathbb{R}^n$ içinde çalışır. C17 dışbükeyliği s
 
 ## Oyunlar, finans ve kontrol
 
-C21 Oyun Teorisi, Bölüm 5'in doğrusal programların dualitesiyle ispatladığı von Neumann'ın minimaks teoremiyle başlayacak. Sonra çok oyunculu oyunların ve bütün ekonomilerin dengelerine geçecek. C22 Matematiksel Finans, sözleşmeleri arbitrajın yokluğuyla fiyatlayacak. Bu, Bölüm 1'deki Farkas lemması gibi bir alternatif teoremidir. Bölüm 3 ve 4'ün Markowitz portföyü için yaptığı gibi, portföyleri dualiteyle kuracak. C24 Kontrol Teorisi noktalar yerine eğriler üzerinde optimizasyon yapacak. Orada doğrusal kuadratik düzenleyici bir kuadratik problem olacak ve Pontryagin'in maksimum ilkesi, KKT koşullarının noktalar için oynadığı rolü eğriler için oynayacak. C21, P3 Olasılık Teorisi'ni; C22, P6 Stokastik Kalkülüs'ü; C24 ise N10 Dinamik Sistemler ve P4 Stokastik Süreçler'i bu kitabın yanı sıra gerektirecek. P4 ve P6 da henüz yazılmamıştır.
+C21 Oyun Teorisi, Bölüm 5'in doğrusal programların dualitesiyle ispatladığı von Neumann'ın minimaks teoremiyle başlayacak. Sonra çok oyunculu oyunların ve bütün ekonomilerin dengelerine geçecek. C22 Matematiksel Finans, sözleşmeleri arbitrajın yokluğuyla fiyatlayacak. Bu, Bölüm 1'deki Farkas lemması gibi bir alternatif teoremidir. Bölüm 3 ve 4'ün Markowitz portföyü için yaptığı gibi, portföyleri dualiteyle kuracak. C24 Kontrol Teorisi noktalar yerine eğriler üzerinde optimizasyon yapacak. Orada doğrusal kuadratik düzenleyici bir kuadratik problem olacak ve Pontryagin'in maksimum ilkesi, KKT koşullarının noktalar için oynadığı rolü eğriler için oynayacak. C21, P3 Olasılık Teorisi'ni; C22, P6 Stokastik Kalkülüs'ü; C24 ise N10 Dinamik Sistemler ve P4 Stokastik Süreçler'i bu kitabın yanı sıra gerektirecek. P6 da henüz yazılmamıştır.
 
 ## Bu kitabın yanında
 

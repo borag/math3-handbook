@@ -1,7 +1,7 @@
 ---
 title: "Dualitenin sonuçları"
 source: content/G5-algebraic-topology/11-poincare-duality/06-pdual-consequences.md
-source_hash: "8da78fd8"
+source_hash: "c128c103"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $M$ kapalı bir $n$-manifold olsun. Her kompakt manifoldun homolojisi sonlu üre
 
 @prop:pdual-cap-cup önermesinin 2. maddesi gereğince $\langle a \smile b, [M] \rangle = \langle b, a \frown [M] \rangle$'dir. Demek ki kup çarpımlarının eşleşmesi, dualite dönüşümü ve ardından değerlendirmedir.
 
-::: theorem thm:pdual-pairing (Kup çarpımı eşleşmesi)
+::: theorem thm:pdual-pairing (Kup çarpımı eşleşmesi) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $M$, kapalı ve $R$-yönlendirilmiş bir $n$-manifold olsun ve şunu ele alın:
 $$ H^k(M; R) \times H^{n-k}(M; R) \to R , \qquad (a, b) \mapsto \langle a \smile b, [M] \rangle . $$ {#eq:pdual-pairing}
 1. $R$ bir cisim ise eşleşme dejenere değildir. Her $a \ne 0$ için $\langle a \smile b, [M] \rangle \ne 0$ olan bir $b$ ve her $b \ne 0$ için aynı özelliği taşıyan bir $a$ vardır.
@@ -30,7 +30,7 @@ $F = \mathbb{Z}/2$ ile madde 1 her kapalı manifold için geçerlidir. $\mathbb{
 
 ## Betti sayıları ve Euler karakteristiği
 
-::: corollary cor:pdual-betti-symmetry (Betti sayılarının simetrisi)
+::: corollary cor:pdual-betti-symmetry (Betti sayılarının simetrisi) {lean="none: the proof needs Poincaré duality, which Mathlib does not have"}
 $M$ kapalı, bağlantılı ve yönlendirilebilir bir $n$-manifold olsun. O zaman her $k$ için $b_k = b_{n-k}$'dir ve $H_k(M)$ ile $H_{n-k-1}(M)$'nin burulma alt grupları izomorftur. Kapalı her $M$ için $\dim H_k(M; \mathbb{Z}/2) = \dim H_{n-k}(M; \mathbb{Z}/2)$'dir.
 :::
 
@@ -52,7 +52,7 @@ $\alpha_1, \alpha_2, \alpha_3$ ve $\alpha_{23}, \alpha_{13}, \alpha_{12}$ tabanl
 
 Kapalı bir manifoldun [[euler-characteristic-cw|Euler karakteristiği]] $\chi(M) = \sum_k (-1)^k b_k$'dir. @thm:cell-euler-invariance gereğince, $M$ sonlu bir CW kompleksi iken bu, @def:cell-euler tanımındaki sayıdır.
 
-::: proposition prop:pdual-odd-euler (Boyut tek sayı iken)
+::: proposition prop:pdual-odd-euler (Boyut tek sayı iken) {lean="none: the proof needs Poincaré duality, which Mathlib does not have"}
 $M$ kapalı bir $n$-manifold olsun. O zaman $\chi(M) = \sum_k (-1)^k \dim H_k(M; \mathbb{Z}/2)$'dir. $n$ tek sayı ise $\chi(M) = 0$'dır.
 :::
 
@@ -66,7 +66,7 @@ $t_k$, $H_k(M)$'nin mertebesi çift sayı olan devirli toplam terimlerinin sayı
 
 $M$, çift $n = 2m$ boyutlu, kapalı ve yönlendirilmiş bir manifold olsun ve $\mathcal{T}^m$, $H^m(M)$'nin burulma alt grubu olsun.
 
-::: definition def:pdual-intersection-form (Kesişim formu)
+::: definition def:pdual-intersection-form (Kesişim formu) {lean="none: the definition uses singular cohomology, which Mathlib does not have"}
 $M$'nin **kesişim formu** (intersection form) şu çift doğrusal formdur:
 $$ Q_M \colon H^m(M) / \mathcal{T}^m \times H^m(M) / \mathcal{T}^m \to \mathbb{Z} , \qquad Q_M(a, b) = \langle a \smile b, [M] \rangle . $$ {#eq:pdual-intersection-form}
 :::
@@ -99,7 +99,7 @@ $a_1$, $b_1$, $a_2$, $b_2$ eğrileriyle, cinsi $2$ olan yüzey. Her $a_i$, $b_i$
 
 ## Projektif uzayların halkası
 
-::: proposition prop:pdual-cpn (Dualiteyle projektif uzayların halkaları)
+::: proposition prop:pdual-cpn (Dualiteyle projektif uzayların halkaları) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 1. $x$, $H^2(\mathbb{C}P^n)$'nin bir üreteci olmak üzere $H^*(\mathbb{C}P^n) \cong \mathbb{Z}[x] / (x^{n+1})$'dir.
 2. $\alpha$, $H^1(\mathbb{R}P^n; \mathbb{Z}/2)$'nin üreteci olmak üzere $H^*(\mathbb{R}P^n; \mathbb{Z}/2) \cong \mathbb{Z}/2[\alpha] / (\alpha^{n+1})$'dir.
 :::
@@ -114,7 +114,7 @@ $n$ üzerinde tümevarımla, $k \le n$ için $x^k$'nin $H^{2k}(\mathbb{C}P^n)$'y
 
 Bu ispat yalnızca kup çarpımını ve dualiteyi kullanır, Kısım 10.5'teki @thm:cup-projective teoreminin geometrisini kullanmaz.
 
-::: proposition prop:pdual-wedge (Manifold olmayan bir kama toplamı)
+::: proposition prop:pdual-wedge (Manifold olmayan bir kama toplamı) {lean="none: the proof needs the cup product, which Mathlib does not have"}
 $\mathbb{C}P^2$, $S^2 \vee S^4$'e homotopi denk değildir. Daha genel olarak, $S^2 \vee S^4$ hiçbir kapalı $4$-manifolda homotopi denk değildir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "L-fonksiyonlarını hesaplamak"
 source: content/T3-analytic-number-theory/04-characters-l-functions/09-anch-computing.md
-source_hash: "62174de5"
+source_hash: "aa1ff4c4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Kondüktör için, $d$ modülünde $n \equiv 1$ olan bütün tersinir $n$'ler i�
 
 1. $1 \le a \le q$ ve $\gcd(a, q) = 1$ olan her $a$ için, $\zeta(s, \frac aq)$'ya ait @eq:anch-hurwitz-em içindeki toplamı ve onun hatası için sınırı hesaplayın. $\frac{x^{1 - s}}{s - 1}$ yerine $\frac{x^{1 - s} - 1}{s - 1}$ kullanın.
 2. Bu toplamları $\chi(a)$ ağırlıklarıyla toplayın ve sınırları toplayın.
-3. İki sonucu da $q^{-s}$ ile ve $q^{-\sigma}$ ile çarpın.
+3. İlk sonucu $q^{-s}$ ile, ikincisini $q^{-\sigma}$ ile çarpın.
 
 **Çıktı:** $L(s, \chi)$ ve, yuvarlama dışında, hata için bir sınır.
 :::

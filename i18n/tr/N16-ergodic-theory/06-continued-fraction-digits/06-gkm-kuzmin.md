@@ -1,7 +1,7 @@
 ---
 title: "Gauss'un problemi"
 source: content/N16-ergodic-theory/06-continued-fraction-digits/06-gkm-kuzmin.md
-source_hash: "6285eb9c"
+source_hash: "2fbd33cf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $$ \lvert m(G^{-n}E) - \mu(E) \rvert \le \theta^n \log 2 \cdot \mu(E) . $$ {#eq:
 $\nu$'nün $G^n$ altındaki görüntüsünün $\mu$'ye göre yoğunluğu $f_n = P^n f_0$'dır. Demek ki $\int f_n \, d\mu = 1$'dir. $f_n$ fonksiyonu süreklidir, dolayısıyla bir $z$ için $f_n(z) = 1$ olur. @lem:gkm-contraction ve ortalama değer teoremi gereğince her $x$ için $\lvert f_n(x) - 1 \rvert \le \lVert f_n' \rVert_\infty \le \theta^n \lVert f_0' \rVert_\infty$ olur. Bunun $E$ üzerinde $\mu$'ye göre integralini alın. $\nu = m$ için $f_0(x) = (1 + x) \log 2$ ve $f_0' = \log 2$'dir.
 :::
 
-Basamakların limit yasasını **Gauss-Kuzmin teoremi** (Gauss-Kuzmin theorem) verir. $E = I(k)$ ile, $a_{n+1} = k$ olma olasılığı $c_k$'den en çok $\theta^n c_k \log 2$ farklıdır. Teorem, $G$'nin koruduğu, $[0; 1, 1, 1, \dots]$'deki nokta kütlesi için yanlıştır.
+Basamakların limit yasasını **Gauss-Kuzmin teoremi** (Gauss-Kuzmin theorem) verir. $E = I(k)$ ile, $a_{n+1} = k$ olma olasılığı $c_k$'den en çok $\theta^n c_k \log 2$ farklıdır. Teoremin vardığı sonuç, $G$'nin koruduğu, $[0; 1, 1, 1, \dots]$'deki nokta kütlesi için yanlıştır.
 
 Gerçek çarpan $\theta$'dan küçüktür. Wirsing 1974'te, hatanın $\lambda = 0.3036630028\dots$ ile $(-\lambda)^n$ çarpı $n$'ye bağlı olmayan bir fonksiyon gibi davrandığını ispatladı [@wirsing1974]. Bunu ispatlamıyoruz (@fig:gkm-kuzmin).
 

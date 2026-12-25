@@ -1,12 +1,12 @@
 ---
 title: "İki sonuç ve daha fazlası"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/08-anrh-consequences.md
-source_hash: "4064c1de"
+source_hash: "e869563c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Hipotez, sıfırlardan söz etmeyen problemlerde güçlü sınırlar verir. Bir örneği ispatlıyor, öbürlerini kaynaklarıyla ifade ediyoruz.
+Hipotez, sıfırlardan söz etmeyen problemlerde güçlü sınırlar verir. Sonuçlarından ikisini ispatlıyoruz. Biri, bir karakterin $1$ olmadığı ilk asal için bir sınır, öbürü ise en küçük karesel kalan olmayan için bir sınırdır. Öbür sonuçları kaynaklarıyla ifade ediyoruz.
 
 ## En küçük kalan olmayan
 

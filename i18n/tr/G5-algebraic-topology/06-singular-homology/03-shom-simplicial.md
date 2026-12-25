@@ -1,7 +1,7 @@
 ---
 title: "Simpleksel kompleksler ve Delta kompleksleri"
 source: content/G5-algebraic-topology/06-singular-homology/03-shom-simplicial.md
-source_hash: "603a615a"
+source_hash: "27c51e20"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -96,7 +96,7 @@ bir çevrimdir ve çevrimleri üretir. $3$-simpleks yoktur, dolayısıyla $H^\De
 
 Aşağıdaki her yüzey, bir köşegenle iki üçgene bölünmüş ve kenarları yapıştırılmış bir karedir. Karenin köşeleri $(0, 0)$, $(1, 0)$, $(1, 1)$ ve $(0, 1)$'dir. $c$ köşegeni $(0, 0)$'dan $(1, 1)$'e gider. Alttaki $\sigma$ üçgeninin ve üstteki $\tau$ üçgeninin köşeleri, bütün oklarla uyuşan bir sıradadır. Demek ki her yüzey, iki $2$-simpleksi ve $a$, $b$, $c$ diye üç $1$-simpleksi olan bir Delta kompleksinin uzayıdır. Her durumda iki üçgen kelimesinin ailesi, @def:cw-polygon-word anlamında bir kelime ailesidir, dolayısıyla @prop:cw-word-surface uzayın kapalı bir yüzey olduğunu verir.
 
-::: proposition prop:shom-torus (Simidin homolojisi)
+::: proposition prop:shom-torus (Simidin homolojisi) {lean="none: the proof needs the homology by the Smith normal form, which this library has not stated yet"}
 @fig:shom-torus-delta içindeki Delta kompleksi için simidin homolojisi $H^\Delta_0 \cong \mathbb{Z}$, $H^\Delta_1 \cong \mathbb{Z}^2$, $H^\Delta_2 \cong \mathbb{Z}$ ve $n \ge 3$ için $H^\Delta_n = 0$'dır.
 :::
 
@@ -110,7 +110,7 @@ $$ \partial \sigma = a + b - c , \qquad \partial \tau = a + b - c . $$
 $\partial_1 = 0$ olduğundan $H^\Delta_0 = \mathbb{Z} v$ elde ederiz. $1$ derecesindeki çevrimler $\mathbb{Z}^3$'ün tamamıdır ve sınırlar $a + b - c$'nin katlarıdır. $a$, $b$, $a + b - c$ vektörleri $\mathbb{Z}^3$'ün bir tabanını oluşturur, dolayısıyla $H^\Delta_1 \cong \mathbb{Z}^2$'dir ve $a$ ile $b$'nin sınıfları bir tabandır. Bir $m \sigma + n \tau$ $2$-zincirinin sınırı $(m + n)(a + b - c)$'dir ve bu, ancak ve ancak $n = -m$ ise $0$'dır. Demek ki $H^\Delta_2 = \mathbb{Z} (\sigma - \tau) \cong \mathbb{Z}$'dir.
 :::
 
-::: proposition prop:shom-rp2 (Projektif düzlemin homolojisi)
+::: proposition prop:shom-rp2 (Projektif düzlemin homolojisi) {lean="none: the proof needs the homology by the Smith normal form, which this library has not stated yet"}
 @fig:shom-rp2-delta içindeki Delta kompleksi için projektif düzlemin homolojisi $H^\Delta_0 \cong \mathbb{Z}$, $H^\Delta_1 \cong \mathbb{Z}/2$ ve $n \ge 2$ için $H^\Delta_n = 0$'dır.
 :::
 
@@ -124,7 +124,7 @@ $$ \partial \sigma = b - a + c , \qquad \partial \tau = a - b + c . $$
 $\partial_1$'in görüntüsü $\mathbb{Z} (w - v)$'dir, dolayısıyla $H^\Delta_0 \cong \mathbb{Z}^2 / \mathbb{Z} (w - v) \cong \mathbb{Z}$'dir. $x a + y b + z c$ $1$-çevrimleri, $x + y = 0$ olanlardır. Bunlar, tabanı $a - b$ ve $c$ olan bir serbest grup oluşturur. Bu tabanda $\partial \sigma = -(a - b) + c$ ve $\partial \tau = (a - b) + c$'dir. Sütunları $(-1, 1)$ ve $(1, 1)$ olan matrisin determinantı $-2$, Smith biçimi $\operatorname{diag}(1, 2)$'dir. Demek ki $H^\Delta_1 \cong \mathbb{Z}/2$'dir ve onu $c$'nin sınıfı üretir. Son olarak $\partial (m \sigma + n \tau) = (n - m)(a - b) + (m + n) c$ yalnızca $m = n = 0$ için $0$'dır, dolayısıyla $H^\Delta_2 = 0$'dır.
 :::
 
-::: proposition prop:shom-klein (Klein şişesinin homolojisi)
+::: proposition prop:shom-klein (Klein şişesinin homolojisi) {lean="none: the proof needs the homology by the Smith normal form, which this library has not stated yet"}
 @fig:shom-klein-delta içindeki Delta kompleksi için Klein şişesinin homolojisi $H^\Delta_0 \cong \mathbb{Z}$, $H^\Delta_1 \cong \mathbb{Z} \oplus \mathbb{Z}/2$ ve $n \ge 2$ için $H^\Delta_n = 0$'dır.
 :::
 

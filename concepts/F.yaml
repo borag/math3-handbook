@@ -7534,6 +7534,7 @@
   term:
     en: continuum function
     vi: hàm continuum
+    tr: süreklilik fonksiyonu
   forms:
     en: [continuum functions]
     vi: [các hàm continuum]
@@ -7543,6 +7544,7 @@
   term:
     en: Easton function
     vi: hàm Easton
+    tr: Easton fonksiyonu
   forms:
     en: [Easton functions]
     vi: [các hàm Easton]
@@ -7552,6 +7554,7 @@
   term:
     en: Easton support
     vi: giá Easton
+    tr: Easton desteği
   forms:
     en: [Easton supports]
     vi: [các giá Easton]
@@ -7561,24 +7564,28 @@
   term:
     en: Easton's theorem
     vi: định lý Easton
+    tr: Easton teoremi
   home: F9/08-easton/06-east-theorem
   prerequisites: [easton-support, generic-filter, generalized-continuum-hypothesis]
 - id: class-forcing
   term:
     en: class forcing
     vi: forcing bằng lớp
+    tr: sınıf zorlaması
   home: F9/08-easton/07-east-class
   prerequisites: [easton-theorem]
 - id: singular-cardinals-hypothesis
   term:
     en: singular cardinals hypothesis
     vi: giả thuyết về bản số kỳ dị
+    tr: tekil kardinaller hipotezi
   home: F9/08-easton/08-east-singular
   prerequisites: [singular-cardinal, cardinal-exponentiation]
 - id: linear-monoidal-category
   term:
     en: linear monoidal category
     vi: phạm trù monoidal tuyến tính
+    tr: doğrusal monoidal kategori
   forms:
     en: [linear monoidal categories]
     vi: [các phạm trù monoidal tuyến tính]
@@ -7588,6 +7595,7 @@
   term:
     en: Eckmann-Hilton argument
     vi: lập luận Eckmann-Hilton
+    tr: Eckmann-Hilton argümanı
   forms:
     en: [Eckmann-Hilton arguments]
     vi: [các lập luận Eckmann-Hilton]
@@ -7597,6 +7605,7 @@
   term:
     en: scalar of a monoidal category
     vi: vô hướng của phạm trù monoidal
+    tr: monoidal kategorinin skaleri
   forms:
     en: [scalars of a monoidal category]
     vi: [các vô hướng của phạm trù monoidal]
@@ -7606,6 +7615,7 @@
   term:
     en: oplax monoidal functor
     vi: hàm tử monoidal đối lỏng
+    tr: oplax monoidal funktör
   forms:
     en: [oplax monoidal functors]
     vi: [các hàm tử monoidal đối lỏng]
@@ -7615,6 +7625,7 @@
   term:
     en: monoidal natural transformation
     vi: phép biến đổi tự nhiên monoidal
+    tr: monoidal doğal dönüşüm
   forms:
     en: [monoidal natural transformations]
     vi: [các phép biến đổi tự nhiên monoidal]
@@ -7624,6 +7635,7 @@
   term:
     en: monoidal equivalence
     vi: tương đương monoidal
+    tr: monoidal denklik
   forms:
     en: [monoidal equivalences, monoidally equivalent]
     vi: [các tương đương monoidal, tương đương monoidal với nhau]
@@ -7633,15 +7645,18 @@
   term:
     en: 3-cocycle of a group
     vi: 3-đối chu trình của nhóm
+    tr: grubun 3-koçevrimi
   forms:
     en: [3-cocycles of a group, 3-cocycle, 3-cocycles]
     vi: [các 3-đối chu trình của nhóm, 3-đối chu trình, các 3-đối chu trình]
+    tr: [3-koçevrim]
   home: F14/01-monoidal-categories/07-mnct-cocycle
   prerequisites: [group, monoidal-category]
 - id: free-monoidal-category
   term:
     en: free monoidal category
     vi: phạm trù monoidal tự do
+    tr: serbest monoidal kategori
   forms:
     en: [free monoidal categories]
     vi: [các phạm trù monoidal tự do]
@@ -7652,6 +7667,7 @@
   term:
     en: formal diagram
     vi: biểu đồ hình thức
+    tr: formel diyagram
   forms:
     en: [formal diagrams]
     vi: [các biểu đồ hình thức]
@@ -7661,6 +7677,7 @@
   term:
     en: strict monoidal category
     vi: phạm trù monoidal ngặt
+    tr: katı monoidal kategori
   forms:
     en: [strict monoidal categories]
     vi: [các phạm trù monoidal ngặt]
@@ -7670,6 +7687,7 @@
   term:
     en: strictification
     vi: phép ngặt hóa
+    tr: katılaştırma
   forms:
     en: [strictifications]
     vi: [các phép ngặt hóa]
@@ -7679,6 +7697,7 @@
   term:
     en: associahedron
     vi: đa diện kết hợp
+    tr: asosiyahedron
   forms:
     en: [associahedra]
     vi: [các đa diện kết hợp]

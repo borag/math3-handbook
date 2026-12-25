@@ -1,7 +1,7 @@
 ---
 title: "Entropi ve Kolmogorov-Sinai teoremi"
 source: content/N16-ergodic-theory/08-entropy/index.md
-source_hash: "bec9db57"
+source_hash: "553aee67"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

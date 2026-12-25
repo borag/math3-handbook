@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.75pt" height="169.58pt" viewBox="0 0 334.75 169.58">
-<!-- figure g4-vff-bracket-gap from figs/G4/g4-vff-bracket-gap.py, function bracket_gap; no label -->
-<metadata id="m3-figure">{"name": "g4-vff-bracket-gap", "source": "figs/G4/g4-vff-bracket-gap.py", "function": "bracket_gap", "labels": [], "sha256": "f9e76616088f7e52b30346e3ad42ac532ea03240140d07065a631c35f8bbe8b8", "alt": "Two panels. On the left, a path of four arrows in the plane: right, then up, then left, then down a shorter distance, so that it ends well above its start; a black arrow from the start to the end of the path, longer than the last arrow of the path, shows the gap. On the right, six points on a straight line of slope 2 in a log-log plot of the gap against the time."}</metadata>
+<!-- figure g4-vff-bracket-gap from figs/G4/g4-vff-bracket-gap.py, function bracket_gap; fig:vff-bracket-gap -->
+<metadata id="m3-figure">{"name": "g4-vff-bracket-gap", "source": "figs/G4/g4-vff-bracket-gap.py", "function": "bracket_gap", "labels": ["fig:vff-bracket-gap"], "sha256": "f9e76616088f7e52b30346e3ad42ac532ea03240140d07065a631c35f8bbe8b8", "alt": "Two panels. On the left, a path of four arrows in the plane: right, then up, then left, then down a shorter distance, so that it ends well above its start; a black arrow from the start to the end of the path, longer than the last arrow of the path, shows the gap. On the right, six points on a straight line of slope 2 in a log-log plot of the gap against the time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

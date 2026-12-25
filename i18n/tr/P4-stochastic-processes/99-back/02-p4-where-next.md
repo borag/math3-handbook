@@ -1,7 +1,7 @@
 ---
 title: "Sonraki adım"
 source: content/P4-stochastic-processes/99-back/02-p4-where-next.md
-source_hash: "754a64b3"
+source_hash: "1db96d2e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Artık bir süreci sonlu boyutlu dağılımlarından kurabilir, sayılabilir bir
 
 ## P6 Stokastik Kalkülüs
 
-Bir Brown yolunun türevi yoktur, dolayısıyla N1'in analizi onun üzerinde işlemez. P6 stokastik integrali, Itô formülünü ve çözümleri difüzyonlar olan stokastik diferansiyel denklemleri kurar. Bölüm 10-12'nin sürekli zamanlı martingallerinden, güçlü Markov özelliğinden ve yansıma ilkesinden başlar. Kısım 12.7'nin Dynkin formülü onun bir üretece ilk örneği, Bölüm 9'un Ornstein-Uhlenbeck süreci ise ilk difüzyonudur. Dönüm noktası, parabolik bir denklemin çözümünü yollar üzerinden bir ortalama olarak yazan Feynman ve Kac formülüdür. N7 Fonksiyonel Analiz de gerekir.
+Bir Brown yolunun türevi yoktur, dolayısıyla N1'in analizi onun üzerinde işlemez. P6 sürekli yarımartingallere göre stokastik integrali kurar, Itô formülünü ispatlar ve çözümleri difüzyonlar olan stokastik diferansiyel denklemleri çözer. Bölüm 10-12'nin sürekli zamanlı martingallerinden, güçlü Markov özelliğinden ve yansıma ilkesinden başlar; ilk bölümü ise Kısım 11.8'in karesel değişiminden başlar. Kısım 12.7'nin Dynkin formülü onun bir üretece ilk örneği, Bölüm 9'un Ornstein-Uhlenbeck süreci ise ilk difüzyonudur. Girsanov teoremi, yerel zaman, stokastik kontrol ve Black ve Scholes formülüyle devam eder. Dönüm noktası, parabolik bir denklemin çözümünü yollar üzerinden bir ortalama olarak yazan Feynman ve Kac formülüdür. N7 Fonksiyonel Analiz de gerekir.
 
 ## P14 Karışma Zamanları
 

@@ -1,7 +1,7 @@
 ---
 title: "Hücrelerden uzay kurmak"
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/01-cw-examples.md
-source_hash: "0d4b76ce"
+source_hash: "895aded4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $X$ bir uzay, $J$ bir küme olsun ve her $\alpha \in J$ için $\varphi_\alpha \c
 $$ Y = X \cup_\varphi \bigsqcup_{\alpha \in J} D^n_\alpha $$
 yapıştırma uzayı tanımlıdır. $Y$, $X$'ten $D^n_\alpha$ $n$-hücrelerini $\varphi_\alpha$ dönüşümleri boyunca yapıştırarak elde edilir deriz. $S^{-1}$ boş olduğundan $0$-hücreler yapıştırmak bir nokta kümesi ekler. Bir $1$-hücre yapıştırmak, bir aralığın iki ucunu $X$'in, eşit olabilen iki noktasına yapıştırır. Bir $2$-hücre yapıştırmak, @sec:svk-cells kısmındaki anlamda bir [[cell-attachment|hücre yapıştırmaktır]].
 
-::: lemma lem:cw-attach (Hücreler yapıştırdıktan sonraki uzay)
+::: lemma lem:cw-attach (Hücreler yapıştırdıktan sonraki uzay) {lean="none: Mathlib has no space made by attaching cells"}
 $Y$, $X$'ten $D^n_\alpha$ $n$-hücrelerini yapıştırarak elde edilsin ve $q$, $X \sqcup \bigsqcup_\alpha D^n_\alpha$'dan $Y$ üzerine bölüm dönüşümü olsun.
 
 1. $q$'nun $X$'e kısıtlaması, $Y$'nin kapalı bir alt kümesi üzerine bir homeomorfizmadır.
@@ -36,7 +36,7 @@ Madde 3, bölüm topolojisinin tanımıdır, çünkü bir küme ayrık bir birle
 
 Bundan sonra $X$'i $q(X)$ görüntüsüyle özdeşleştiriyoruz, böylece $X$, $Y$'nin kapalı bir alt uzayı olur. Sonraki lemma, bilinen bir uzayın içinde bir yapıştırma uzayını tanır.
 
-::: lemma lem:cw-recognize (Bir yapıştırma uzayını tanımak)
+::: lemma lem:cw-recognize (Bir yapıştırma uzayını tanımak) {lean="none: Mathlib has no space made by attaching cells"}
 $X$ kompakt, $J$ sonlu ve $Z$ bir Hausdorff uzayı olsun. $g \colon X \sqcup \bigsqcup_{\alpha \in J} D^n_\alpha \to Z$ sürekli ve örten olsun ve $g(x) = g(y)$ eşitliğinin, ancak ve ancak $x$ ve $y$, $Y = X \cup_\varphi \bigsqcup_\alpha D^n_\alpha$ içinde yapıştırılıyorsa sağlandığını varsayın. O zaman $g$, $Y$'den $Z$ üzerine bir homeomorfizma indükler.
 :::
 

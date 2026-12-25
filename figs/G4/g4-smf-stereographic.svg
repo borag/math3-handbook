@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.42pt" height="142.71pt" viewBox="0 0 377.42 142.71">
-<!-- figure g4-smf-stereographic from figs/G4/g4-smf-stereographic.py, function stereo; no label -->
-<metadata id="m3-figure">{"name": "g4-smf-stereographic", "source": "figs/G4/g4-smf-stereographic.py", "function": "stereo", "labels": [], "sha256": "1c530578f57ad1bb31c839490bf1e71407c76fd366b7f507280b4e87fc9d8182", "alt": "Two panels. On the left, a sphere stands with its centre in a horizontal plane, drawn as a grey square. A line from the north pole N passes through a point p of the sphere and meets the plane at the point phi N of p; a line from the south pole S through p meets the plane at phi S of p, nearer the centre. On the right, the same in a section: a unit circle, a horizontal axis, the poles N and S, and the two lines through p, which meet the axis at the distances r and 1 over r from the centre."}</metadata>
+<!-- figure g4-smf-stereographic from figs/G4/g4-smf-stereographic.py, function stereo; fig:smf-stereographic -->
+<metadata id="m3-figure">{"name": "g4-smf-stereographic", "source": "figs/G4/g4-smf-stereographic.py", "function": "stereo", "labels": ["fig:smf-stereographic"], "sha256": "1c530578f57ad1bb31c839490bf1e71407c76fd366b7f507280b4e87fc9d8182", "alt": "Two panels. On the left, a sphere stands with its centre in a horizontal plane, drawn as a grey square. A line from the north pole N passes through a point p of the sphere and meets the plane at the point phi N of p; a line from the south pole S through p meets the plane at phi S of p, nearer the centre. On the right, the same in a section: a unit circle, a horizontal axis, the poles N and S, and the two lines through p, which meet the axis at the distances r and 1 over r from the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

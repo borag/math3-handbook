@@ -1,7 +1,7 @@
 ---
 title: "Fazı yavaş olan toplamlar"
 source: content/T3-analytic-number-theory/09-exponential-sums/02-anex-slow.md
-source_hash: "675e3a92"
+source_hash: "b804cbd4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $\alpha$ bir tam sayıysa minimum $N$'dir.
 :::
 
 ::: proof
-$N$ sınırı aşikâr sınırdır. $\alpha$ bir tam sayı olmasın ve $a, a + 1, \dots, a + M - 1$, $I$'daki tam sayılar olsun. Toplam $e(a\alpha) \frac{e(M\alpha) - 1}{e(\alpha) - 1}$'dir. $|e(\alpha) - 1| = 2 |\sin \pi\alpha| = 2 \sin(\pi \lVert \alpha \rVert)$ ve $|e(M\alpha) - 1| \le 2$ olur. Demek ki toplam en çok $\frac{1}{\sin \pi \lVert \alpha \rVert}$'dır. $0 \le y \le \frac12$ için sinüs içbükeydir, dolayısıyla $\sin \pi y \ge 2y$'dir.
+$N$ sınırı aşikâr sınırdır. $\alpha$ bir tam sayı olmasın ve $a, a + 1, \dots, a + M - 1$, $I$'daki tam sayılar olsun. Toplam $e(a\alpha) \frac{e(M\alpha) - 1}{e(\alpha) - 1}$'dir. $|e(\alpha) - 1| = 2 |\sin \pi\alpha| = 2 \sin(\pi \lVert \alpha \rVert)$ ve $|e(M\alpha) - 1| \le 2$ olur. Demek ki toplam mutlak değerce en çok $\frac{1}{\sin \pi \lVert \alpha \rVert}$'dır. $0 \le y \le \frac12$ için sinüs içbükeydir, dolayısıyla $\sin \pi y \ge 2y$'dir.
 :::
 
 Bu bölümün ispatlarının çoğu, fazı $m\alpha$ olan birçok doğrusal toplama götürür. $m\alpha$ ne sıklıkla bir tam sayıya yakındır? $\alpha$, bir $\frac aq$ kesrine yakınsa ardışık $q$ nokta, paydası $q$ olan birbirinden farklı $q$ kesre yakındır. @fig:anex-minima bunu gösterir.
@@ -65,7 +65,7 @@ $a = b$ ise toplamın büyüklüğü 1'dir ve $\cot \frac{\pi\lambda}{2} \ge \co
 *Adım 2: teleskopik bir toplam.* $a \le n < b$ için $e_n = e(f(n))$ ve $g_n = f(n + 1) - f(n)$ yazın. Ortalama değer teoremine göre $g_n$, $f'$'nün $(n, n + 1)$'deki bir değeridir. Demek ki $\lambda \le g_a \le g_{a + 1} \le \dots \le g_{b - 1} \le 1 - \lambda$'dır. $e_n - e_{n + 1} = e_n (1 - e(g_n))$ olduğundan, $C_n = \frac{1}{1 - e(g_n)} = \frac12 (1 + i \cot \pi g_n)$ olmak üzere $e_n = (e_n - e_{n + 1}) \, C_n$ olur. Bunları $a \le n < b$ için toplayın, $e_b$'yi ekleyin ve her $e_n$'nin çarpanlarını bir araya getirin:
 $$ \sum_{n = a}^b e_n = e_a C_a + \sum_{n = a + 1}^{b - 1} e_n (C_n - C_{n - 1}) + e_b (1 - C_{b - 1}) . $$ {#eq:anex-telescoping}
 
-*Adım 3: büyüklükler.* Kotanjant $(0, \pi)$ üzerinde azalır, dolayısıyla $\cot \pi g_n$ sayıları azalır. Ortadaki toplam en çok $\frac12 (\cot \pi g_a - \cot \pi g_{b - 1})$'dir. Ayrıca $|C_a| = \frac{1}{2 \sin \pi g_a}$ ve $|1 - C_{b - 1}| = \frac{1}{2 \sin \pi g_{b - 1}}$'dir. $\frac{1 + \cos y}{\sin y} = \cot \frac y2$ ve $\frac{1 - \cos y}{\sin y} = \tan \frac y2$ formülleri toplamda şunu verir:
+*Adım 3: büyüklükler.* Kotanjant $(0, \pi)$ üzerinde azalır, dolayısıyla $\cot \pi g_n$ sayıları azalır. Ortadaki toplam mutlak değerce en çok $\frac12 (\cot \pi g_a - \cot \pi g_{b - 1})$'dir. Ayrıca $|C_a| = \frac{1}{2 \sin \pi g_a}$ ve $|1 - C_{b - 1}| = \frac{1}{2 \sin \pi g_{b - 1}}$'dir. $\frac{1 + \cos y}{\sin y} = \cot \frac y2$ ve $\frac{1 - \cos y}{\sin y} = \tan \frac y2$ formülleri toplamda şunu verir:
 $$ \Big|\sum_{n = a}^b e_n \Big| \le \frac12 \cot \frac{\pi g_a}{2} + \frac12 \tan \frac{\pi g_{b - 1}}{2} \le \frac12 \cot \frac{\pi\lambda}{2} + \frac12 \tan\Big( \frac\pi2 - \frac{\pi\lambda}{2} \Big) = \cot \frac{\pi\lambda}{2} . $$
 Teoremin son eşitsizliği, $0 \le y < \frac\pi2$ için $\tan y \ge y$ olmasıdır.
 :::

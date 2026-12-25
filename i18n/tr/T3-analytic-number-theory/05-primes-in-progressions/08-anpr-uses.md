@@ -1,7 +1,7 @@
 ---
 title: "Kullanımlar"
 source: content/T3-analytic-number-theory/05-primes-in-progressions/08-anpr-uses.md
-source_hash: "e4abc933"
+source_hash: "d1b3e7d6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Polinomların bir çarpımı için sonuç yanlıştır: $(X^2 + 1)(X^2 - 2)(X^2 
 
 ## Daha büyük bir teorem
 
-Tam sayı katsayılı herhangi bir $f$ polinomunu alın ve onun kaç asal için $p$ modülünde doğrusal çarpanlara ayrıldığını sorun. Sonlu sayıda asalı dışarıda bırakın. O zaman $X^2 - n$ için cevap $p$'nin $4n$ modülündeki sınıfına bağlıdır, ama $X^3 - 2$ için hiçbir modül buna karar vermez. Chebotarev teoremi soruyu her $f$ için cevaplar; $X^q - 1$ için bu asallar, $p \equiv 1 \pmod q$ olanlardır. A5 cildi onu ispatsız ifade eder.
+Tam sayı katsayılı herhangi bir $f$ polinomunu alın ve onun hangi $p$ asalları için $p$ modülünde doğrusal çarpanlara ayrıldığını sorun. Sonlu sayıda asalı dışarıda bırakın. O zaman $X^2 - n$ için cevap $p$'nin $4n$ modülündeki sınıfına bağlıdır, ama $X^3 - 2$ için hiçbir modül buna karar vermez. Chebotarev teoremi soruyu her $f$ için cevaplar; $X^q - 1$ için bu asallar, $p \equiv 1 \pmod q$ olanlardır. A5 cildi onu ispatsız ifade eder.
 
 ::: check chk:anpr-uses
 1. $\big( \frac{-1}{p} \big) = 1$, $\big( \frac 2p \big) = -1$ ve $\big( \frac 3p \big) = -1$ olan en küçük $p$ asalını bulun.

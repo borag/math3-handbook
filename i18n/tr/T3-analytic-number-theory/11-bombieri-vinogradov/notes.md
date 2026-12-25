@@ -1,14 +1,14 @@
 ---
 title: "Notlar"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/notes.md
-source_hash: "56abc7ea"
+source_hash: "6365f592"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Tarihçe
 
-Hipotezin ortalama olarak geçerli olup olmadığı sorusu teoremden eskidir. A. Rényi 1948'de, çift sayıları bir asal ile az sayıda asal çarpanı olan bir sayının toplamı olarak yazmak için modüller üzerinden bir ortalama kullandı [@renyi1948]. M. B. Barban sıfırların yoğunluğuyla bir yöntem geliştirdi [@barban1966]. 1965'te E. Bombieri bu bölümün teoremini kendi büyük eleğiyle ispatladı [@bombieri1965]. Aynı yıl A. I. Vinogradov onu, $x^{1/2 - \varepsilon}$'a kadar olan modüller için, Barban'ın yolundan giderek yayımladı [@vinogradov1965]. P. X. Gallagher 1968'de sıfırlara gerek duymayan daha kısa bir ispat verdi [@gallagher1968]. R. C. Vaughan $\frac{L'}{L}$ kullanımının yerine kendi özdeşliğini koydu [@vaughan1980]; metindeki ispat budur.
+Hipotezin ortalama olarak geçerli olup olmadığı sorusu teoremden eskidir. A. Rényi 1948'de, çift sayıları bir asal ile az sayıda asal çarpanı olan bir sayının toplamı olarak yazmak için modüller üzerinden bir ortalama kullandı [@renyi1948]. M. B. Barban sıfırların yoğunluğuyla bir yöntem geliştirdi [@barban1966]. 1965'te E. Bombieri bu bölümün teoremini kendi büyük eleğiyle ispatladı [@bombieri1965]. Aynı yıl A. I. Vinogradov onu, $x^{1/2 - \varepsilon}$'a kadar olan modüller için, Barban'ın yöntemiyle yayımladı [@vinogradov1965]. P. X. Gallagher 1968'de sıfırlara gerek duymayan daha kısa bir ispat verdi [@gallagher1968]. R. C. Vaughan $\frac{L'}{L}$ kullanımının yerine kendi özdeşliğini koydu [@vaughan1980]; metindeki ispat budur.
 
 H. Davenport ve H. Halberstam kareler ortalaması teoremini 1966'da ispatladı [@davenporthalberstam1966]. Teoremin adı Barban'ı da onurlandırır [@barban1966]. E. C. Titchmarsh, $\sum \tau(p - 1)$ için olan sabiti 1930'da, genelleştirilmiş hipotez altında buldu [@titchmarsh1930]. Yu. V. Linnik formülü hiçbir hipotez olmadan, kendi dispersiyon yöntemiyle ispatladı [@linnik1963]. P. D. T. A. Elliott ve H. Halberstam sanılarını 1970'te yayımlanan bir makalede ortaya koydu [@elliotthalberstam1970].
 

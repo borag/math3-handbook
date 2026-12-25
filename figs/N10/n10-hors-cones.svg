@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.08pt" height="177.05pt" viewBox="0 0 364.08 177.05">
-<!-- figure n10-hors-cones from figs/N10/n10-hors-cones.py, function cones; no label -->
-<metadata id="m3-figure">{"name": "n10-hors-cones", "source": "figs/N10/n10-hors-cones.py", "function": "cones", "labels": [], "sha256": "ae1d17b71cc978cb444ec2a9909233032852ed44e069ce895f5d48f8f0dc6f53", "alt": "Two panels. Left: a square with two shaded vertical bands near its left and right sides, many small dots inside the bands, and at two dots on the diagonal a small bow tie of a shaded horizontal double cone and an outlined vertical double cone. Right: a horizontal double cone of half angle 45 degrees, lightly shaded, a thin darker double wedge inside it sloping gently down to the right, and a dashed line along the wedge."}</metadata>
+<!-- figure n10-hors-cones from figs/N10/n10-hors-cones.py, function cones; fig:hors-cones -->
+<metadata id="m3-figure">{"name": "n10-hors-cones", "source": "figs/N10/n10-hors-cones.py", "function": "cones", "labels": ["fig:hors-cones"], "sha256": "ae1d17b71cc978cb444ec2a9909233032852ed44e069ce895f5d48f8f0dc6f53", "alt": "Two panels. Left: a square with two shaded vertical bands near its left and right sides, many small dots inside the bands, and at two dots on the diagonal a small bow tie of a shaded horizontal double cone and an outlined vertical double cone. Right: a horizontal double cone of half angle 45 degrees, lightly shaded, a thin darker double wedge inside it sloping gently down to the right, and a dashed line along the wedge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

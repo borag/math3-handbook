@@ -1,7 +1,7 @@
 ---
 title: "Thue-Morse dizisi, ispatla ve hesapla"
 source: content/N16-ergodic-theory/07-spectral-theory/09-kpm-morse.md
-source_hash: "1fe9e123"
+source_hash: "c36d6f08"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $\sigma$ ölçüsünün atomu yoktur ve $\sigma$, Lebesgue ölçüsüne göre te
 ::: proof
 *Atom yoktur.* $S(N) = \sum_{n<N} \gamma(n)^2$ ve $C(N) = \sum_{n<N} \gamma(n)\gamma(n + 1)$ olsun. @eq:kpm-morse-rules gereğince
 $$ S(2N) = S(N) + \tfrac14 \sum_{n<N} \big( \gamma(n) + \gamma(n + 1) \big)^2 = \tfrac32 S(N) + \tfrac12 C(N) + \tfrac14 \big( \gamma(N)^2 - 1 \big) $$ {#eq:kpm-morse-sum}
-ve $C(2N) = \sum_{n<N} \gamma(2n + 1) (\gamma(n) + \gamma(n + 1)) = -\frac12 \sum_{n<N} (\gamma(n) + \gamma(n + 1))^2 \le 0$'dır. $\lvert \gamma(N) \rvert \le 1$ olduğundan, çift sayı olan her $N$ için $S(2N) \le \frac32 S(N)$ elde ederiz. Demek ki $N$'den $2N$'ye geçerken $\frac1N S(N)$ ortalaması en çok $\frac34$ katına iner ve $2$'nin kuvvetleri boyunca $0$'a yakınsar. @thm:kpm-wiener gereğince atom yoktur.
+ve $C(2N) = \sum_{n<N} \gamma(2n + 1) (\gamma(n) + \gamma(n + 1)) = -\frac12 \sum_{n<N} (\gamma(n) + \gamma(n + 1))^2 \le 0$'dır. $\lvert \gamma(N) \rvert \le 1$ olduğundan, çift sayı olan her $N$ için $S(2N) \le \frac32 S(N)$ elde ederiz. Demek ki $\frac1N S(N)$ ortalaması $N$'den $2N$'ye geçerken en çok $\frac34$ ile çarpılır ve $2$'nin kuvvetleri boyunca $0$'a yakınsar. @thm:kpm-wiener gereğince atom yoktur.
 
 *Ölçü için iki kural.* $\mathbb{T}$ üzerinde $D(x) = 2x$ olsun. $D_*\sigma$'nın katsayıları $\hat\sigma(2n) = \hat\sigma(n)$'dir, dolayısıyla @thm:kpm-herglotz gereğince $D_*\sigma = \sigma$'dır. $x \in [0, 1)$ ve $i = 0, 1$ için $\tau_i(x) = \frac{x + i}{2}$ ve $\rho = \frac12 \big( (\tau_0)_*\sigma + (\tau_1)_*\sigma \big)$ olsun. O zaman $\hat\rho(2n) = \hat\sigma(n)$ ve $\hat\rho(2n + 1) = 0$'dır. $(1 - \cos 2\pi x)\rho$ ölçüsünün katsayıları $\hat\rho(k) - \frac12 ( \hat\rho(k - 1) + \hat\rho(k + 1) )$'dir. @eq:kpm-morse-rules gereğince bunlar $\hat\sigma(k)$ sayılarıdır, dolayısıyla
 $$ \sigma = (1 - \cos 2\pi x) \cdot \tfrac12 \big( (\tau_0)_*\sigma + (\tau_1)_*\sigma \big) . $$ {#eq:kpm-morse-measure}

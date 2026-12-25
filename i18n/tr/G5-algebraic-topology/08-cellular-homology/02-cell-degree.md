@@ -1,14 +1,14 @@
 ---
 title: "Küreler arası dönüşümün derecesi"
 source: content/G5-algebraic-topology/08-cellular-homology/02-cell-degree.md
-source_hash: "878843b2"
+source_hash: "e07d60f9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 @thm:exc-spheres gereğince $n \ge 1$ için $H_n(S^n) \cong \mathbb{Z}$'dir. Bir $\mathbb{Z} \to \mathbb{Z}$ homomorfizması bir tam sayıyla çarpmadır ve bu tam sayı üreteç seçimine bağlı değildir, çünkü bir üretecin $-1$ katı, ondan başka tek üreteçtir. Demek ki her $S^n \to S^n$ dönüşümü bir tam sayıyla birlikte gelir.
 
-::: definition def:cell-degree (Derece)
+::: definition def:cell-degree (Derece) {lean="none: the definition uses the homology of spheres, which Mathlib does not have"}
 1. $n \ge 1$ olsun ve $f \colon S^n \to S^n$ bir dönüşüm olsun. $f$'nin derecesi, her $\alpha \in H_n(S^n)$ için $f_*(\alpha) = (\deg f) \, \alpha$ olan $\deg f$ tam sayısıdır. Bu sayıya **küreler arası dönüşümün derecesi** (degree of a map of spheres) denir.
 2. $X$ ve $Y$, $H_n(X) \cong H_n(Y) \cong \mathbb{Z}$ olan uzaylar olsun; $H_n(X)$'in bir $[X]$ üretecini ve $H_n(Y)$'nin bir $[Y]$ üretecini seçin. Bir $f \colon X \to Y$ dönüşümünün derecesi, $f_*[X] = (\deg f) [Y]$ olan $\deg f$ tam sayısıdır.
 :::
@@ -21,7 +21,7 @@ $n = 1$ için derece, Bölüm 2'deki ilmek derecesidir. $f(1) = 1$ olsun ve $\om
 
 Bir $f \colon S^n \to S^n$ dönüşümünün *süspansiyonu*, $S(S^n) \cong S^{n+1}$'in, $(x, t)$ noktasını $(f(x), t)$'ye gönderen $S f$ dönüşümüdür. Küre üzerinde son koordinatı korur ve $f$'yi, birim küreye ölçeklenmiş her yatay dilime uygular.
 
-::: theorem thm:cell-degree-properties (Derecenin özellikleri)
+::: theorem thm:cell-degree-properties (Derecenin özellikleri) {lean="none: the statement uses the degree of a map of spheres, which this library has not defined yet"}
 $n \ge 1$ olsun ve $f, g \colon S^n \to S^n$ dönüşümler olsun.
 
 1. $\deg \mathrm{id} = 1$ ve $\deg (g \circ f) = \deg g \cdot \deg f$'dir.
@@ -48,7 +48,7 @@ $S^2$'nin, merkezden geçen düşey düzleme göre $r$ yansıması. Düzlemin sa
 
 $a(x) = -x$ antipodal dönüşümü, koordinat hiperdüzlemlerine göre $n + 1$ yansımanın bileşkesidir. Bu onun derecesini verir ve derece de sabit noktasız her dönüşümü belirler.
 
-::: proposition prop:cell-antipodal (Antipodal dönüşüm)
+::: proposition prop:cell-antipodal (Antipodal dönüşüm) {lean="none: the statement uses the degree of a map of spheres, which this library has not defined yet"}
 $n \ge 1$ olsun ve $a \colon S^n \to S^n$ antipodal dönüşüm olsun.
 
 1. $\deg a = (-1)^{n+1}$'dir.
@@ -64,7 +64,7 @@ $f$'den $a$'ya bir homotopidir. Madde 3, $f(x)$'ten $x$'e giden doğru parçası
 
 $n$ çift iken $a$'nın derecesi $-1$'dir, dolayısıyla $a$ birim dönüşüme homotop değildir. $n$ tek iken homotoptur: $S^{2k-1} \subseteq \mathbb{C}^k$ üzerindeki karmaşık koordinatlarla, $0 \le t \le 1$ için $x \mapsto e^{i \pi t} x$ dönüşümleri birim dönüşümden $a$'ya bir homotopi oluşturur. Aynı koordinatlar, boyutu tek sayı olan her küre üzerinde bir teğet alan verir.
 
-::: proposition prop:cell-hairy-ball (Küreler üzerinde teğet alanlar)
+::: proposition prop:cell-hairy-ball (Küreler üzerinde teğet alanlar) {lean="none: the proof needs the degree of the antipodal map, which this library has not stated yet"}
 $n \ge 1$ olsun. $S^n$ küresinin, sıfırı olmayan sürekli bir teğet vektör alanı, yani bütün $x$ için $v(x) \perp x$ ve $v(x) \neq 0$ olan bir $v \colon S^n \to \mathbb{R}^{n+1}$ dönüşümü, ancak ve ancak $n$ tek sayı ise vardır.
 :::
 
@@ -90,13 +90,13 @@ $S^n$'nin bir $U$ açık kümesinin her $x$ noktası için şu dönüşümler
 $$ H_n(S^n) \xrightarrow{j} H_n(S^n, S^n \setminus x) \xleftarrow{k} H_n(U, U \setminus x) $$ {#eq:cell-local-groups}
 izomorfizmadır. $j$ dönüşümü, $S^n \setminus x \cong \mathbb{R}^n$ büzülebilir olduğundan, çiftin dizisi (@prop:exc-pair-sequence) gereğince izomorfizmadır. $k$ dönüşümü, $S^n \setminus U$ kapalı kümesi $S^n \setminus x$ açık kümesinden çıkarılarak, eksizyon (@thm:exc-excision) gereğince izomorfizmadır. Demek ki $H_n(S^n)$'nin seçilen üreteci, her $H_n(U, U \setminus x)$ yerel grubunun bir üretecini verir.
 
-::: definition def:cell-local-degree (Yerel derece)
+::: definition def:cell-local-degree (Yerel derece) {lean="none: the definition uses relative homology, which Mathlib does not have"}
 Bu durumda $f$'nin $x_i$'deki $\deg f |_{x_i}$ **yerel derece**si (local degree), $\alpha_i$ ve $\beta$, $H_n(U_i, U_i \setminus x_i)$ ve $H_n(V, V \setminus y)$'nin @eq:cell-local-groups ile verilen üreteçleri olmak üzere, $f_*(\alpha_i) = d \, \beta$ olan $d$ tam sayısıdır.
 :::
 
 Daha küçük $U_i$ ve $V$ kümeleri aynı tam sayıyı verir, çünkü daha küçük çiftlerin içerme dönüşümleri @eq:cell-local-groups içindeki dönüşümlerle değişmelidir. Demek ki yerel derece yalnızca $f$'nin $x_i$ yakınındaki davranışına bağlıdır. $f$, $x_i$ yakınında $S^n$'nin bir $h$ homeomorfizmasıyla aynıysa $\deg f |_{x_i}$, $h$'nin $x_i$'deki yerel derecesidir. $h$ her noktayı bir kez örttüğünden, sıradaki lemma gereğince bu $\deg h = \pm 1$'dir.
 
-::: lemma lem:cell-local-sum (Derece, yerel derecelerin toplamıdır)
+::: lemma lem:cell-local-sum (Derece, yerel derecelerin toplamıdır) {lean="none: the statement uses the local degree, which this library has not defined yet"}
 Bu durumda $\deg f = \sum_{i=1}^{m} \deg f |_{x_i}$'dir.
 :::
 

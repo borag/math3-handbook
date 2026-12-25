@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.43pt" height="179.62pt" viewBox="0 0 377.43 179.62">
-<!-- figure n10-hors-henon-square from figs/N10/n10-hors-henon-square.py, function henon_square; no label -->
-<metadata id="m3-figure">{"name": "n10-hors-henon-square", "source": "figs/N10/n10-hors-henon-square.py", "function": "henon_square", "labels": [], "sha256": "0a7c1e42e48d07324d5450b44c245ab4c57f09a6ff3a9a68e9aeb75553c58c97", "alt": "Two panels. Left: a dashed square centred at the origin and a shaded band shaped like a parabola opening to the left, whose two arms cross the square near its top and bottom edges. Right: the square with two curved horizontal strips near its top and bottom and two curved vertical strips near its left and right sides, drawn as outlines; where they cross, four small curved boxes hold many dots."}</metadata>
+<!-- figure n10-hors-henon-square from figs/N10/n10-hors-henon-square.py, function henon_square; fig:hors-henon-square -->
+<metadata id="m3-figure">{"name": "n10-hors-henon-square", "source": "figs/N10/n10-hors-henon-square.py", "function": "henon_square", "labels": ["fig:hors-henon-square"], "sha256": "0a7c1e42e48d07324d5450b44c245ab4c57f09a6ff3a9a68e9aeb75553c58c97", "alt": "Two panels. Left: a dashed square centred at the origin and a shaded band shaped like a parabola opening to the left, whose two arms cross the square near its top and bottom edges. Right: the square with two curved horizontal strips near its top and bottom and two curved vertical strips near its left and right sides, drawn as outlines; where they cross, four small curved boxes hold many dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

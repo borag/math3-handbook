@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.88pt" height="162.03pt" viewBox="0 0 360.88 162.03">
-<!-- figure g3-geo-shooting from figs/G3/g3-geo-shooting.py, function shooting; no label -->
-<metadata id="m3-figure">{"name": "g3-geo-shooting", "source": "figs/G3/g3-geo-shooting.py", "function": "shooting", "labels": [], "sha256": "d2ff66f005958e9950df63a6c12e898366c7196a5fbb8342363539addb67eb23", "alt": "(a) A torus with dots p and q; grey trial curves, some dashed, leave p, a few winding round the tube, and a bold one reaches q. (b) The miss on a log scale with ticks 1, 10 to the minus 4, minus 8 and minus 12, against step 0 to 7: near 1 for steps 0 to 3, with a bump at step 1, then falling ever faster to about 10 to the minus 14."}</metadata>
+<!-- figure g3-geo-shooting from figs/G3/g3-geo-shooting.py, function shooting; fig:geo-shooting -->
+<metadata id="m3-figure">{"name": "g3-geo-shooting", "source": "figs/G3/g3-geo-shooting.py", "function": "shooting", "labels": ["fig:geo-shooting"], "sha256": "d2ff66f005958e9950df63a6c12e898366c7196a5fbb8342363539addb67eb23", "alt": "(a) A torus with dots p and q; grey trial curves, some dashed, leave p, a few winding round the tube, and a bold one reaches q. (b) The miss on a log scale with ticks 1, 10 to the minus 4, minus 8 and minus 12, against step 0 to 7: near 1 for steps 0 to 3, with a bump at step 1, then falling ever faster to about 10 to the minus 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

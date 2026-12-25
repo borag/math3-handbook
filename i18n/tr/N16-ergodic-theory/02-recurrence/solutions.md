@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/N16-ergodic-theory/02-recurrence/solutions.md
-source_hash: "a8980620"
+source_hash: "af0dcd2e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -95,7 +95,7 @@ Bir $r$ ve bir $k$ için şunu varsayın: her $N$ için $1, \dots, N$'nin, tek r
 :::
 
 ::: solution exr:prc-colorings
-$c_i$, $i$'nin rengi olsun. Renklerin yerlerini değiştirdikten sonra $c_5 = \mathrm{R}$'dir.
+$c_i$, $i$'nin rengi olsun. Gerekirse renklerin yerlerini değiştirdikten sonra $c_5 = \mathrm{R}$'dir.
 
 *$c_4 = \mathrm{R}$ durumu.* $3, 4, 5$ ve $4, 5, 6$ aritmetik dizileri $c_3 = c_6 = \mathrm{B}$ olmasını zorunlu kılar. Geriye kalan koşullar şunlardır: $c_2, c_8$'in ikisi birden R değildir ($2, 5, 8$'den), $c_1, c_7$'nin ikisi birden R değildir ($1, 4, 7$'den), $c_7, c_8$'in ikisi birden B değildir ($6, 7, 8$'den) ve $c_1, c_2$'nin ikisi birden B değildir ($1, 2, 3$'ten). $c_8 = \mathrm{R}$ ise $c_2 = \mathrm{B}$, $c_1 = \mathrm{R}$ ve $c_7 = \mathrm{B}$'dir. $c_8 = \mathrm{B}$ ise $c_7 = \mathrm{R}$, $c_1 = \mathrm{B}$ ve $c_2 = \mathrm{R}$'dir. Bu, RBBRRBBR ve BRBRRBRB'yi verir.
 

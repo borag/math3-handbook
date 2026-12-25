@@ -1,7 +1,7 @@
 ---
 title: "Euler ve Maclaurin toplaması"
 source: content/T3-analytic-number-theory/02-zeta-critical-strip/03-anzf-euler-maclaurin.md
-source_hash: "043ebc78"
+source_hash: "f3a9c2e8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ $$ |R_K| \le \frac{|s + 2K + 1|}{\sigma + 2K + 1} \, |T_{K + 1}(s, N)| . $$ {#eq
 @eq:anzf-zeta-em formülünün sağ tarafı $\sigma > -2K - 1$ için meromorftur ve yalnız bir kutbu, $1$'deki kutbu vardır. Demek ki formül, fonksiyonel denklem olmadan $\zeta$'yı bütün düzleme devam ettirir.
 :::
 
-Gerçek $s > -2K - 1$ için @eq:anzf-em-bound içindeki kesir $1$'dir: hata en çok, dışarıda bıraktığımız ilk terim kadardır. @eq:anzf-by-hand formülünde bu terim $T_2 = -\frac{1}{720} \cdot 2 \cdot 3 \cdot 4 \cdot 2^{-5} = -0.00104$'tür, gerçek hata ise $0.0009$'dur.
+Gerçek $s > -2K - 1$ için @eq:anzf-em-bound içindeki kesir $1$'dir: hata en çok, dışarıda bıraktığımız ilk terim kadardır. @eq:anzf-by-hand formülünde bu terim $T_2 = -\frac{1}{720} \cdot 2 \cdot 3 \cdot 4 \cdot 2^{-5} = -0.00104$'tür, gerçek hata ise $-0.0009$'dur.
 
 ::: proof
 Formülü $\sigma > 1$ için ispatlarız, özdeşlik teoremiyle genişletiriz ve sonra integrali sınırlarız.

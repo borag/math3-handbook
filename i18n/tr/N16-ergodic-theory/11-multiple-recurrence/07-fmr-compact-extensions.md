@@ -1,7 +1,7 @@
 ---
 title: Kompakt genişlemeler
 source: content/N16-ergodic-theory/11-multiple-recurrence/07-fmr-compact-extensions.md
-source_hash: "c1223784"
+source_hash: "01b78178"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ $\mu(A) > 0$ olan bir $A \in \mathcal{Z}$ alalım ve $k \ge 2$ olsun. $k = 1$ i�
 
 *Tek lif.* $n \ge 1$ ve $V_n = B \cap T^{-n}B \cap \dots \cap T^{-(K-1)n}B$ olsun. Hemen hemen her $x \in V_n$ ve bütün $j < K$ için $\mu_x(T^{-jn}A) = \mu_{T^{jn}x}(A) > \frac\delta2$'dir. $i$, $\lVert U^{jn} 1_A - g_i \rVert_x < \varepsilon$ olan en küçük indisse $j$'ye $i$ rengini verelim. $a, a + d, \dots, a + (k-1)d$ tek renkli bir aritmetik dizi olsun. O zaman $s < k$ için
 $$ \mu_x\big( T^{-an}A \mathbin{\triangle} T^{-(a+sd)n}A \big) = \lVert U^{an} 1_A - U^{(a+sd)n} 1_A \rVert_x^2 < 4\varepsilon^2 . $$
-$T^{-an}A$'dan, öbür $k - 1$ kümenin birinde olmayan noktaları çıkarırız. Bu şunu verir:
+$T^{-an}A$'dan, öbür $k - 1$ kümenin en az birinde bulunmayan noktaları çıkarırız. Bu şunu verir:
 $$ \mu_x\Big( \bigcap_{s<k} T^{-(a+sd)n}A \Big) \ge \frac\delta2 - 4(k-1)\varepsilon^2 \ge \frac\delta4 . $$ {#eq:fmr-one-fiber}
 
 *Bütün lifler.* $(a, d)$ ikilisi $x$'e bağlıdır. Bu yüzden, $a \ge 0$, $d \ge 1$ ve $a + (k-1)d < K$ olan bütün ikililer üzerinden toplam alırız. Hemen hemen her $x \in V_n$ için @eq:fmr-one-fiber eşitsizliğinin sol taraflarının toplamı en az $\frac\delta4$'tür. $V_n$ üzerinde integral alırız. $p(m) = \mu(A \cap T^{-m}A \cap \dots \cap T^{-(k-1)m}A)$ olsun. $T^{an}$, $\mu$'yü koruduğundan $(a, d)$ teriminin integrali en çok $p(dn)$'dir. Her $d$ için en çok $K$ tane $a$ sayısı vardır, dolayısıyla

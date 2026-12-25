@@ -1,7 +1,7 @@
 ---
 title: "Açık formül"
 source: content/T3-analytic-number-theory/07-explicit-formula/index.md
-source_hash: "0e596a46"
+source_hash: "17e69767"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ Asal sayı teoremi $\frac{\psi(x)}{x} \to 1$ olduğunu söyler. @fig:anxf-openin
 $2 \le x \le 100$ için $\psi(x) - x$ farkı (sıçramaları olan ince siyah çizgi). Turuncu kesikli eğri $\zeta(s)$'nin ilk 10 sıfır çiftinden, mavi düz eğri ise ilk 50 çiftten elde edilmiştir. İki eğri için hiçbir asal kullanılmamıştır.
 :::
 
-İki pürüzsüz eğri gürültüyü yakından izler. Bunlar, asallardan söz etmeyen bir listeden gelir: $\zeta(s)$'nin kritik şeritteki sıfırlarının $14.1347$, $21.0220$, $25.0109, \dots$ yükseklikleri. Her sıfır çifti tek bir dalga verir ve eğrilerden biri 10, öteki 50 dalganın toplamıdır. Bir fonksiyonun sıfırları asalları nasıl bilebilir?
+İki pürüzsüz eğri gürültüyü yakından izler. Bunlar, asallardan söz etmeyen bir listeden gelir: $\zeta(s)$'nin kritik şeritteki sıfırlarının $14.1347$, $21.0220$, $25.0109, \dots$ yükseklikleri. Her sıfır çifti tek bir dalga verir ve eğrilerden biri ilk 10, öteki ilk 50 dalgayı kullanır. Bir fonksiyonun sıfırları asalları nasıl bilebilir?
 
-Riemann cevabı 1859'da bir formül olarak yazdı ve von Mangoldt onu 1895'te ispatladı. Bu bölümde onu, sonlu sayıda sıfır üzerinden bir toplam için bir hata terimiyle birlikte ispatlıyoruz. O zaman asallar üzerine sorular, sıfırların yeri üzerine sorulara dönüşür. Sıfırı olmayan bir bölge, asal sayı teoreminde bir hata terimi verir ve Riemann hipotezi, bu yöntemin verebileceği en iyi hata ile aynı şeydir.
+Riemann cevabı 1859'da bir formül olarak yazdı ve von Mangoldt onu 1895'te ispatladı. Bu bölümde onu, sonlu sayıda sıfır üzerinden bir toplam için bir hata terimiyle birlikte ispatlıyoruz. O zaman asallar üzerine sorular, sıfırların yeri üzerine sorulara dönüşür. Sıfırı olmayan bir bölge, asal sayı teoreminde bir hata terimi verir ve Riemann hipotezi, bu yöntemin verebileceği en iyi hata terimine denktir.
 
 ## Hedefler
 

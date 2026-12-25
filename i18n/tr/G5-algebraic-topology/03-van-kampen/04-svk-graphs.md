@@ -1,7 +1,7 @@
 ---
 title: "Çizgeler ve buketler"
 source: content/G5-algebraic-topology/03-van-kampen/04-svk-graphs.md
-source_hash: "1030526f"
+source_hash: "9c875178"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bölüm 1, bağlantılı sonlu bir çizgenin homotopi tipinin çemberlerin bir k
 
 ## Çizgeler ve ağaçlar
 
-::: definition def:svk-graph (Çizge)
+::: definition def:svk-graph (Çizge) {lean="none: this library has no graphs as spaces yet"}
 Bir köşeler kümesi $X^0$, bir ayrıtlar kümesi $E$ ve her $e$ ayrıtı için $X^0$'da, eşit olabilen bir başlangıç ve bir bitiş ile verilen $X$'e **topolojik çizge** (topological graph) denir. Uzay olarak $X$, $X^0$'ın ve her ayrıt için $I$'nın bir $I_e$ kopyasının ayrık birleşiminin bir bölüm uzayıdır. Bu uzayda $0 \in I_e$, $e$'nin başlangıcına, $1 \in I_e$ ise bitişine yapıştırılır. $I_e$'nin görüntüsü kapalı $e$ ayrıtıdır.
 :::
 
@@ -18,13 +18,13 @@ Bölüm topolojisinin tanımı gereğince bir $W \subseteq X$ kümesi ancak ve a
 
 Bir *ağaç*, Bölüm 1'deki gibi, uzunluğu pozitif olan hiçbir kapalı yürüyüşün farklı ayrıtlardan geçmediği bağlantılı bir çizgedir. Sonlu bir ağaç büzülebilirdir (@lem:htpy-tree). Sonsuz sayıda ayrıtı olan bir ağaç da büzülebilirdir. @lem:htpy-tree lemmasındaki tümevarım artık sona ermez; @exr:svk-tree-contractible bütün ağaçlar için başka bir ispat verir [@hatcher2002, Kısım 1.A].
 
-::: definition def:svk-maximal-tree (Maksimal ağaç)
+::: definition def:svk-maximal-tree (Maksimal ağaç) {lean="none: Mathlib has spanning trees only for simple graphs"}
 Bir $X$ çizgesinin, ağaç olan ve $X$'in her köşesini içeren bir alt çizgesine **maksimal ağaç** (maximal tree) denir.
 :::
 
 $X$'te her köşeyi içeren bir $T$ ağacı, $X$'in ağaç olan alt çizgeleri arasında maksimaldir. $X$'in $T$ dışındaki bir ayrıtının iki ucu da $T$'dedir, bu yüzden onu $T$'ye eklemek farklı ayrıtlardan geçen kapalı bir yürüyüş oluşturur. Bunun karşıtı sonraki lemmadır; bu lemma maksimal ağaçların var olduğunu da ispatlar.
 
-::: lemma lem:svk-maximal-tree (Maksimal ağaçlar vardır)
+::: lemma lem:svk-maximal-tree (Maksimal ağaçlar vardır) {lean="none: Mathlib has spanning trees only for simple graphs"}
 Her bağlantılı $X$ çizgesinin bir maksimal ağacı vardır.
 :::
 
@@ -42,7 +42,7 @@ $5$ köşesi ve $7$ ayrıtı olan bir çizge. Kalın dört ayrıt bir $T$ maksim
 
 $X$ bağlantılı bir çizge, $T$ bir maksimal ağaç ve $x_0$ bir köşe olsun. $T$'nin dışındaki her $e$ ayrıtı için $\gamma_e$, $x_0$'daki şu ilmek olsun. $T$'de $e$'nin başlangıcına, sonra $e$ boyunca, sonra da $T$'de $e$'nin bitişinden $x_0$'a geri gider. $T$'deki yollar, uçları sabit homotopi farkıyla tektir. Gerçekten, $T$ büzülebilirdir (@exr:svk-tree-contractible), dolayısıyla grubu aşikârdır (@thm:fgrp-homotopy-invariance). $T$'de uçları aynı olan $p$ ve $p'$ yolları için $p \cdot \bar{p}'$ ilmeği sıfıra homotoptur, dolayısıyla $p \simeq p'$ olur. Böylece $[\gamma_e]$ sınıfı yalnızca $e$'ye bağlıdır.
 
-::: theorem thm:svk-graph-free (Bir çizgenin grubu serbesttir)
+::: theorem thm:svk-graph-free (Bir çizgenin grubu serbesttir) {lean="none: the proof needs the theorem of Seifert and van Kampen, which Mathlib does not have"}
 $X$, bir $T$ maksimal ağacı olan bağlantılı bir çizge olsun. O zaman $\pi_1(X, x_0)$, $X$'in $T$'de olmayan $e$ ayrıtları için $[\gamma_e]$ tabanıyla serbest gruptur.
 :::
 
@@ -54,7 +54,7 @@ $T$'nin dışındaki her $e$ ayrıtı için $A_e = N(T \cup e) = N(T) \cup e$ ol
 
 A3'ün notlarında söz verdiği ispat budur: bir çizgenin temel grubu serbesttir.
 
-::: corollary cor:svk-graph-rank (Bir çizgenin rankı)
+::: corollary cor:svk-graph-rank (Bir çizgenin rankı) {lean="none: the proof needs the group of a graph, which this library has not stated yet"}
 $V$ köşesi ve $E$ ayrıtı olan bağlantılı sonlu bir çizgenin grubu $F_{E - V + 1}$'dir. Bağlantılı sonlu iki çizgenin homotopi tipi ancak ve ancak $E - V$ sayıları aynıysa aynıdır.
 :::
 
@@ -64,7 +64,7 @@ Bir maksimal ağacın $V - 1$ ayrıtı vardır, dolayısıyla $E - V + 1$ ayrıt
 
 @fig:svk-maximal-tree içindeki çizgenin $7 - 5 + 1 = 3$ serbest üreteci vardır. $4$ köşeli tam çizgede $E = 6$ ve $V = 4$'tür, dolayısıyla grubu $F_3$'tür. Teta çizgesinde $E = 3$ ve $V = 2$'dir ve grubu, @ex:svk-figure-eight ile uyumlu olarak $F_2$'dir.
 
-::: definition def:svk-bouquet (Çember buketi)
+::: definition def:svk-bouquet (Çember buketi) {lean="none: Mathlib has no bouquet of circles"}
 Bir $J$ kümesiyle indekslenmiş $\bigvee_{j \in J} S^1$ kama toplamına **çember buketi** (bouquet of circles) denir. Çizge olarak tek bir köşesi ve her $j \in J$ için, iki ucu da bu köşede olan bir ayrıtı vardır.
 :::
 

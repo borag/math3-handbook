@@ -1,7 +1,7 @@
 ---
 title: İki kolay durum
 source: content/N16-ergodic-theory/11-multiple-recurrence/03-fmr-extremes.md
-source_hash: "7e6c9784"
+source_hash: "401476f1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Zayıf karıştırıcı bir dönüşüm ve ölçüsü $0.1$ olan bir küme için
 
 ## İspatın planı
 
-Genel bir sistem ne kompakttır ne de zayıf karıştırıcıdır. @ex:kpm-skew içindeki $F(x, y) = (x + \alpha, y + x)$ çarpık çarpımında $x$'in fonksiyonlarının yörüngeleri tümüyle sınırlıdır, $e^{2\pi i y}$ dalgası ise bütün görüntülerine ortogonaldir. Ama sabit tutulan her $x$ üzerinde $e^{2\pi i y}$'nin görüntüleri tek bir fonksiyonun katlarıdır. Demek ki $F$, birinci koordinatına göre kompakttır. Furstenberg'in fikri, her sistemi, bir önceki basamağa göre kompakt ya da zayıf karıştırıcı olan basamaklarla kurmaktır (@fig:fmr-tower).
+Genel bir sistem ne kompakttır ne de zayıf karıştırıcıdır. @ex:kpm-skew içindeki $F(x, y) = (x + \alpha, y + x)$ çarpık çarpımında $x$'in fonksiyonlarının yörüngeleri tümüyle sınırlıdır, $e^{2\pi i y}$ dalgası ise $F^n$ altındaki, $n \ne 0$ olan görüntülerinin her birine ortogonaldir. Ama sabit tutulan her $x$ üzerinde $e^{2\pi i y}$'nin görüntüleri tek bir fonksiyonun katlarıdır. Demek ki $F$, birinci koordinatına göre kompakttır. Furstenberg'in fikri, her sistemi, bir önceki basamağa göre kompakt ya da zayıf karıştırıcı olan basamaklarla kurmaktır (@fig:fmr-tower).
 
 ::: figure fig:fmr-tower {fig=n16-fmr-tower width=0.8}
 Kule. Tek noktalı çarpanla başlar. $\mathcal{Y}$'den $\mathcal{B}$'ye genişleme zayıf karıştırıcı olmadığı sürece $\mathcal{Y}$'nin kompakt bir $\mathcal{Z}$ genişlemesi vardır. Bir limit basamağında zincirin ürettiği σ-cebiri alırız.

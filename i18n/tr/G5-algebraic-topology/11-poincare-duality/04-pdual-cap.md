@@ -1,7 +1,7 @@
 ---
 title: "Kap çarpımı"
 source: content/G5-algebraic-topology/11-poincare-duality/04-pdual-cap.md
-source_hash: "7f7452b4"
+source_hash: "cf648ff2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Kup çarpımı iki kozinciri çarpar. Kap çarpımı ise bir kozincirin bir zinc
 
 Kısım 10.2'deki gibi, bir $\sigma \colon \Delta^n \to X$ tekil simpleksinin ön $p$-yüzü için $\sigma | [v_0, \ldots, v_p]$, arka $(n - p)$-yüzü için $\sigma | [v_p, \ldots, v_n]$ yazıyoruz.
 
-::: definition def:pdual-cap (Kap çarpımı)
+::: definition def:pdual-cap (Kap çarpımı) {lean="none: the definition uses singular cochains, which Mathlib does not have"}
 $\varphi \in C^p(X; R)$ olsun ve $\sigma$, $n \ge p$ olmak üzere bir tekil $n$-simpleks olsun. $\varphi$ ile $\sigma$'nın **kap çarpımı** (cap product) şu zincirdir:
 $$ \varphi \frown \sigma = \varphi(\sigma | [v_0, \ldots, v_p]) \, \sigma | [v_p, \ldots, v_n] \in C_{n-p}(X; R) . $$ {#eq:pdual-cap}
 Doğrusal olarak bir $C^p(X; R) \times C_n(X; R) \to C_{n-p}(X; R)$ dönüşümüne genişler.
@@ -27,7 +27,7 @@ Bir $\varphi$ $1$-kozinciri ile bir $\sigma$ $2$-simpleksinin kap çarpımı. Ko
 
 ## Sınır formülü
 
-::: proposition prop:pdual-cap-boundary (Bir kap çarpımının sınırı)
+::: proposition prop:pdual-cap-boundary (Bir kap çarpımının sınırı) {lean="none: the statement uses the cap product, which this library has not defined yet"}
 $\varphi \in C^p(X; R)$ ve $\sigma \in C_n(X; R)$ için
 $$ \partial (\varphi \frown \sigma) = (-1)^p \left( \varphi \frown \partial \sigma - \delta \varphi \frown \sigma \right) . $$ {#eq:pdual-cap-boundary}
 :::
@@ -49,7 +49,7 @@ Dualitenin kullandığı biçim, kompakt bir $K$ kümesi için $A = M \setminus 
 
 ## Doğallık ve kup çarpımı
 
-::: proposition prop:pdual-cap-cup (Doğallık ve kup çarpımı)
+::: proposition prop:pdual-cap-cup (Doğallık ve kup çarpımı) {lean="none: the statement uses the cap product, which this library has not defined yet"}
 $f \colon X \to Y$ bir dönüşüm, $\varphi \in C^p(Y; R)$, $\psi \in C^q(X; R)$ ve $\sigma \in C_n(X; R)$ olsun.
 
 1. *Doğallık.* $f_\sharp(f^\sharp \varphi \frown \sigma) = \varphi \frown f_\sharp \sigma$'dır. Demek ki sınıflar için $f_*(f^* a \frown x) = a \frown f_* x$'tir ve aynısı iki bağıl biçimde de çiftlerin dönüşümleri için geçerlidir.

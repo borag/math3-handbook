@@ -1,7 +1,7 @@
 ---
 title: "İstisnai sıfırlar seyrektir"
 source: content/T3-analytic-number-theory/06-zero-free-regions/06-anzr-rare.md
-source_hash: "8e1cbc5e"
+source_hash: "81c85b3d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $\chi_{-67}$ ve $\chi_{-163}$'ü alın. Çarpımları, $D = 67 \cdot 163 = 10921
 $L(s, \chi_{-67})$'nin $0.999$'daki bir sıfırı son satıra $-\frac{1}{0.011} = -91$ eklerdi. Her iki fonksiyonun $0.999$'daki sıfırları $-182$ eklerdi ve öbür pozitif terimler bunu karşılayamayacak kadar küçüktür.
 :::
 
-$1$'in yakınındaki bir sıfır, öbürlerinin hepsini uzağa iter (@fig:anzr-repulsion). Bu etkiye *itme* denir ve Kısım 8.3 onun üzerine kurulur.
+$1$'in yakınındaki bir gerçek sıfır, öbür gerçek ilkel karakterlerin gerçek sıfırlarını uzağa iter (@fig:anzr-repulsion). Bu etkiye *itme* denir ve Kısım 8.3 onun üzerine kurulur.
 
 ::: figure fig:anzr-repulsion {fig=t3-anzr-repulsion width=0.6}
 İki gerçek sıfır ve Landau'nun sınırı. Eksenler $1 - \beta_1$ ve $1 - \beta_2$'yi $\frac{c}{\log(q_1 q_2)}$ birimiyle gösterir. Gölgeli kare yasaktır: iki sıfırdan biri $1$'e yakın olabilir, ama ikisi birden olamaz.
@@ -47,10 +47,10 @@ Böyle bir karakter varsa $\chi$ gerçektir, sıfır basittir ve $L(s, \chi)$'ni
 :::
 
 ::: proof
-$1 < q \le Q$ olsun. $2q \le 2Q < Q^2$ olduğundan $\frac{c}{2 \log Q} < \frac{c}{\log 2q}$'dur. Demek ki @eq:anzr-page içindeki gibi bir sıfır, $q$ modülü için @thm:anzr-characters teoreminin bölgesindedir. Buradan $\chi$ gerçektir, sıfır da basittir ve $L(s, \chi)$'nin böyle biricik sıfırıdır. $q = 1$ için fonksiyon, bölgede gerçek sıfırı olmayan $\zeta(s)$'dir. $q_1$ ve $q_2$ modüllerinde iki farklı karakterin böyle sıfırları olduğunu varsayalım. @thm:anzr-landau gereğince bunlardan biri en çok $1 - \frac{c}{\log(q_1 q_2)} \le 1 - \frac{c}{2 \log Q}$'dur, çünkü $q_1 q_2 \le Q^2$'dir. Bu bir çelişkidir.
+$1 < q \le Q$ olsun. $2q \le 2Q < Q^2$ olduğundan $\frac{c}{2 \log Q} < \frac{c}{\log 2q}$'dur. Demek ki @eq:anzr-page içindeki gibi bir sıfır, $q$ modülü için @thm:anzr-characters teoreminin bölgesindedir. Buradan $\chi$ gerçektir, sıfır da basittir ve $L(s, \chi)$'nin bu bölgedeki biricik sıfırıdır. $q = 1$ için fonksiyon, bölgede gerçek sıfırı olmayan $\zeta(s)$'dir. $q_1$ ve $q_2$ modüllerinde iki farklı karakterin böyle sıfırları olduğunu varsayalım. @thm:anzr-landau gereğince bunlardan biri en çok $1 - \frac{c}{\log(q_1 q_2)} \le 1 - \frac{c}{2 \log Q}$'dur, çünkü $q_1 q_2 \le Q^2$'dir. Bu bir çelişkidir.
 :::
 
-Demek ki $Q$'ya kadar bütün modüller üzerine bir teoremde en çok bir kötü ilkel karakter vardır. O zaman kötü modüller, onun $q_1$ modülünün katlarıdır. Yeterince küçük bir sabitle, her istisnai modül bir öncekinin verilen bir kuvvetinden büyüktür (@exr:anzr-powers). $q_1$'in büyük olduğunu görmek için tek bir sıfır için bir sınır gerekir.
+Demek ki $Q$'ya kadar bütün modüller üzerine bir teoremde en çok bir kötü ilkel karakter vardır. O zaman kötü modüller, onun $q_1$ modülünün katlarıdır. Yeterince küçük bir sabitle, istisnai bir ilkel karakterin her modülü bir öncekinin verilen bir kuvvetinden büyüktür (@exr:anzr-powers). $q_1$'in büyük olduğunu görmek için tek bir sıfır için bir sınır gerekir.
 
 ::: check chk:anzr-rare
 1. İki farklı $q_1$ ve $q_2$ modülünün ikisi de aynı ilkel karakter yüzünden istisnai olabilir mi?

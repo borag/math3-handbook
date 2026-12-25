@@ -1,7 +1,7 @@
 ---
 title: "Teta fonksiyonu için Poisson formülü"
 source: content/T3-analytic-number-theory/02-zeta-critical-strip/02-anzf-poisson.md
-source_hash: "a75288a6"
+source_hash: "3ff9f166"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ ve iki seri de mutlak yakınsar. Özel olarak $\sum_n f(n) = \sum_n \hat f(n)$'d
 :::
 
 ::: proof
-*Adım 1: ötelemelerin toplamı.* $F(x) = \sum_n f(n + x)$ olsun. $A \ge 1$ ve $|x| \le A$ olsun. $|n| \ge 2A$ için $|n + x| \ge \frac{|n|}{2}$'dir, dolayısıyla $f(n + x)$, $f'(n + x)$ ve $f''(n + x)$ en çok $\frac{4C}{4 + n^2}$'dir. M-testi gereğince $\sum f(n + x)$, $\sum f'(n + x)$ ve $\sum f''(n + x)$ serilerinin üçü de $[-A, A]$ üzerinde mutlak ve düzgün yakınsar. Demek ki ilk ikisinin kısmi toplamları $C^1[-A, A]$ içinde Cauchy dizileri oluşturur. İki kez kullanılan @prop:nsp-derivative-limit gereğince $F$, $C^2$ sınıfındandır ve türevleri öteki iki toplamdır. Burada $A$ keyfîdir ve $F$'nin periyodu $1$'dir.
+*Adım 1: ötelemelerin toplamı.* $F(x) = \sum_n f(n + x)$ olsun. $A \ge 1$ ve $|x| \le A$ olsun. $|n| \ge 2A$ için $|n + x| \ge \frac{|n|}{2}$'dir, dolayısıyla $f(n + x)$, $f'(n + x)$ ve $f''(n + x)$ mutlak değerce en çok $\frac{4C}{4 + n^2}$'dir. M-testi gereğince $\sum f(n + x)$, $\sum f'(n + x)$ ve $\sum f''(n + x)$ serilerinin üçü de $[-A, A]$ üzerinde mutlak ve düzgün yakınsar. Demek ki ilk ikisinin kısmi toplamları $C^1[-A, A]$ içinde Cauchy dizileri oluşturur. İki kez kullanılan @prop:nsp-derivative-limit gereğince $F$, $C^2$ sınıfındandır ve türevleri öteki iki toplamdır. Burada $A$ keyfîdir ve $F$'nin periyodu $1$'dir.
 
 *Adım 2: katsayıları.* $F$'nin serisi $[0, 1]$ üzerinde düzgün yakınsar, dolayısıyla @prop:nsp-integral-limit gereğince
 $$ \int_0^1 F(x) \, e(-kx) \, dx = \sum_{n \in \mathbb{Z}} \int_0^1 f(n + x) \, e(-kx) \, dx = \sum_{n \in \mathbb{Z}} \int_n^{n + 1} f(u) \, e(-ku) \, du = \hat f(k) . $$

@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/D14-computational-complexity/02-np-revisited/solutions.md
-source_hash: "e9e7d5d2"
+source_hash: "fd40112a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -136,7 +136,7 @@ Listelerde bir bölmeden sonra en çok $2(B + 1)$ kelime vardır ve sonunda en �
 :::
 
 ::: solution exr:npcr-slow-growth
-(a) $n^{h(n)} \geq 2^{h(n) \log n} \geq 2^n$ olur. Bir $w$ kelimesi verildiğinde, $n = |\varphi|$ olmak üzere $\varphi$'yi ve birlerin sayısı $e$'yi bulun, $h(n)$'yi hesaplayın ve $e = n^{h(n)}$ olduğunu kontrol edin; burada çarpma, sonuç $e$'yi aştığında durur. Bu doğruysa $|w| > 2^n$ olur ve en çok $2^n$ atama vardır. Dolayısıyla hepsini $|w|$'ye göre polinom zamanda test edebiliriz. $n = 1$ için bir tablo kullanın.
+(a) $n^{h(n)} = 2^{h(n) \log n} \geq 2^n$ olur. Bir $w$ kelimesi verildiğinde, $n = |\varphi|$ olmak üzere $\varphi$'yi ve birlerin sayısı $e$'yi bulun, $h(n)$'yi hesaplayın ve $e = n^{h(n)}$ olduğunu kontrol edin; burada çarpma, sonuç $e$'yi aştığında durur. Bu doğruysa $|w| > 2^n$ olur ve en çok $2^n$ atama vardır. Dolayısıyla hepsini $|w|$'ye göre polinom zamanda test edebiliriz. $n = 1$ için bir tablo kullanın.
 
 (b) Durum 1 bunu kullanır. $S \in \mathrm{P}$ ise $H$ bir noktadan sonra sabittir ve dolayısıyla $\varphi$'yi doldurulmuş kelimeye götüren dönüşüm polinom zaman alır. $h(n) = \lceil \log \log n \rceil$ ile doldurulmuş kelimenin yaklaşık $n^{\log \log n}$ harfi vardır. $S_h \in \mathrm{P}$ ise yalnızca $\mathrm{SAT}$'a $n^{O(\log \log n)}$ zamanda karar verilebileceğini elde ederiz. Bu, $\mathrm{P} \neq \mathrm{NP}$ ile çelişmez, dolayısıyla $S_h \notin \mathrm{P}$ olduğunu gösteremeyiz. Durum 2, $h$ için de işler, çünkü $h$ sonsuza gider.
 
@@ -240,5 +240,5 @@ theorem same_set {A B : Set (List Bool)} {f g : List Bool → List Bool}
   exact ⟨h, hb, fun x => (hR x).1, fun x => (hR x).2⟩
 ```
 
-Teorem, $h$ ve $h^{-1}$'in polinom zamanda hesaplanabildiğini söylemez. Bunun için $f$ ile $g$'nin terslerinin hesaplanabilmesi ve zincirlerin kısa olması gerekir.
+Teorem, $h$ ve $h^{-1}$'in polinom zamanda hesaplanabildiğini söylemez. Bunun için $f$ ile $g$'nin terslerinin polinom zamanda hesaplanabilmesi ve zincirlerin kısa olması gerekir.
 :::

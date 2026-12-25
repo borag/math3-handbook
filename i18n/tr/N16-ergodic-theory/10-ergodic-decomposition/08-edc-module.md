@@ -1,7 +1,7 @@
 ---
 title: "Skaler olarak çarpanın fonksiyonları"
 source: content/N16-ergodic-theory/10-ergodic-decomposition/08-edc-module.md
-source_hash: "18b210d9"
+source_hash: "b6b1d36c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $\lVert H \rVert_\infty$, $H$'nin $L^\infty(\lambda)$ içindeki normu olsun.
 Son iki sonuç, $T \times T$ altında değişmez olan bir $H$ çekirdeği hakkındadır.
 
 ::: lemma lem:edc-kernel-detects (Bir çekirdek bir fonksiyon bulur)
-$T$ ve $S$ tersinir, $T$ ergodik olsun. $H$ sınırlı olsun, $\lambda$ için hemen her yerde $H \circ (T \times T) = H$ olsun ve $H$'nin, hemen her yerde bir sabite eşit bir fonksiyon olmadığını varsayın. O zaman bir sınırlı $g$ için $F = H * g - \mathbb{E}[H * g \mid \mathcal{Y}] \ne 0$'dır. Üstelik, hemen her yerde $H' \circ (T \times T) = H'$ olan bir sınırlı $H'$ için $F = H' * g$'dir.
+$T$ ve $S$ tersinir, $T$ ergodik olsun. $H$ sınırlı olsun, $\lambda$ için hemen her yerde $H \circ (T \times T) = H$ olsun ve $H$'nin, hemen her yerde bir sabite eşit olan bir fonksiyon olmadığını varsayın. O zaman bir sınırlı $g$ için $F = H * g - \mathbb{E}[H * g \mid \mathcal{Y}] \ne 0$'dır. Üstelik, hemen her yerde $H' \circ (T \times T) = H'$ olan bir sınırlı $H'$ için $F = H' * g$'dir.
 :::
 
 ::: proof

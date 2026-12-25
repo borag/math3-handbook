@@ -1,7 +1,7 @@
 ---
 title: "Sonraki adım"
 source: content/T3-analytic-number-theory/99-back/02-t3-where-next.md
-source_hash: "27e83fb5"
+source_hash: "c996beb7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ T2, Dirichlet teoremini başka bir yolla ispatlar. $q$. birim köklerin cisminin
 
 ## T6 Sınıf Cisimleri Teorisi
 
-$q$ modülündeki bir sınıf, $q$. birim köklerin cisminin bir simetrisidir ve Dirichlet teoremi her simetrinin sonsuz sayıda asala ait olduğunu söyler. Chebotarev teoremi aynısını bir sayı cisminin her Galois genişlemesi için söyler. T6 için T5 Yerel Cisimler ve A10 Homolojik Cebir gerekir.
+$q$ modülündeki, $q$ ile aralarında asal bir sınıf, $q$. birim köklerin cisminin bir simetrisidir ve Dirichlet teoremi her simetrinin sonsuz sayıda asala ait olduğunu söyler. Chebotarev teoremi aynısını bir sayı cisminin her Galois genişlemesi için söyler. T6 için T5 Yerel Cisimler ve A10 Homolojik Cebir gerekir.
 
 ## N8 Fourier Analizi ve N10 Dinamik Sistemler
 

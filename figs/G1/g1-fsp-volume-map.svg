@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.99pt" height="116.78pt" viewBox="0 0 355.99 116.78">
-<!-- figure g1-fsp-volume-map from figs/G1/g1-fsp-volume-map.py, function volume_map; no label -->
-<metadata id="m3-figure">{"name": "g1-fsp-volume-map", "source": "figs/G1/g1-fsp-volume-map.py", "function": "volume_map", "labels": [], "sha256": "2cdc31ed5cb90608904f3c1d2623839eb01665f659f6b9d5db67485290fc2d01", "alt": "Four boxes in a row, Part I to Part IV of the volume, with their chapters and a few words on each, joined by arrows from left to right. Below them three boxes: F6 and F9, G4 and G5, and N6, N7 and N10. Arrows go down from the parts to the volumes that use them: from Part I to the first and second box, from Part II to the second and third, from Part III to the first, and from Part IV to the second and third."}</metadata>
+<!-- figure g1-fsp-volume-map from figs/G1/g1-fsp-volume-map.py, function volume_map; fig:fsp-volume-map -->
+<metadata id="m3-figure">{"name": "g1-fsp-volume-map", "source": "figs/G1/g1-fsp-volume-map.py", "function": "volume_map", "labels": ["fig:fsp-volume-map"], "sha256": "2cdc31ed5cb90608904f3c1d2623839eb01665f659f6b9d5db67485290fc2d01", "alt": "Four boxes in a row, Part I to Part IV of the volume, with their chapters and a few words on each, joined by arrows from left to right. Below them three boxes: F6 and F9, G4 and G5, and N6, N7 and N10. Arrows go down from the parts to the volumes that use them: from Part I to the first and second box, from Part II to the second and third, from Part III to the first, and from Part IV to the second and third."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

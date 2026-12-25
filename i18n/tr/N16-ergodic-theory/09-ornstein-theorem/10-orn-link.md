@@ -1,14 +1,14 @@
 ---
 title: "Bağlantı: topolojide, olasılıkta ve uygulamada kodlar"
 source: content/N16-ergodic-theory/09-ornstein-theorem/10-orn-link.md
-source_hash: "23ab39cc"
+source_hash: "1823cbe0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Ölçülerden yörüngelere {#sec:orn-link-n10 link=N10}
 
-N10 aynı kaydırmaları ölçüsüz inceler. Orada bir eşleniklik, kaydırmayla değişmeli olan bir homeomorfizmadır, dolayısıyla iki yönde de bir kayan blok kodudur. @thm:chao-entropy-conjugacy gereğince topolojik entropiyi korur. Demek ki $4$ ve $5$ sembollü tam kaydırmalar orada farklıdır. Bir ölçü, sıfır ölçülü bir kümeyi unutmamıza izin verir ve geriye kalanın üzerinde ikisi aynıdır.
+N10 aynı kaydırmaları ölçüsüz inceler. Orada bir eşleniklik, kaydırmayla değişmeli olan bir homeomorfizmadır, dolayısıyla iki yönde de bir kayan blok kodudur. @thm:chao-entropy-conjugacy gereğince topolojik entropiyi korur. Demek ki $4$ ve $5$ sembollü tam kaydırmalar orada farklıdır. Bir ölçü, sıfır ölçülü bir kümeyi unutmamıza izin verir. @fig:orn-opening içindeki iki dağılımla, iki sistem geriye kalanın üzerinde aynıdır.
 
 ## Bağımsızlık ve martingaller {#sec:orn-link-p3 link=P3}
 

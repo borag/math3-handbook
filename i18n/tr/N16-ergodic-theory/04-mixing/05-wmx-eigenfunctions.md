@@ -1,7 +1,7 @@
 ---
 title: "Özfonksiyonlar"
 source: content/N16-ergodic-theory/04-mixing/05-wmx-eigenfunctions.md
-source_hash: "5ee9770e"
+source_hash: "15040f63"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Bir dönme, dalgaları yüzünden zayıf karıştırıcı değildir: $e_1 \circ R_\alpha = e^{2 \pi i \alpha} e_1$. Zayıf karıştırmanın önündeki tek engel böyle fonksiyonlardır.
 
 ::: definition def:wmx-eigenfunction (Özfonksiyon)
-Bir **sistemin özfonksiyonu** (eigenfunction of a system), bir $\lambda \in \mathbb{C}$ sayısı için hemen her yerde $f \circ T = \lambda f$ olan bir $f \in L^2(\mu)$ fonksiyonudur; $f$'nin hemen her yerde $0$'a eşit olmasına izin verilmez. $\lambda$ sayısı sistemin bir özdeğeridir.
+Bir **sistemin özfonksiyonu** (eigenfunction of a system), $\lVert f \rVert_2 > 0$ olan ve bir $\lambda \in \mathbb{C}$ sayısı için hemen her yerde $f \circ T = \lambda f$ olan bir $f \in L^2(\mu)$ fonksiyonudur. $\lambda$ sayısı sistemin bir özdeğeridir.
 :::
 
 Sabit fonksiyonlar $\lambda = 1$ ile özfonksiyonlardır. Her özdeğer için $\lvert \lambda \rvert = 1$'dir, çünkü $\lVert f \circ T \rVert = \lVert f \rVert$'dir. Farklı $\lambda, \kappa$ özdeğerlerinin $f, g$ özfonksiyonları ortogonaldir: $\langle f, g \rangle = \langle Uf, Ug \rangle = \lambda \overline{\kappa} \langle f, g \rangle$ ve $\lambda \overline{\kappa} \ne 1$.
@@ -23,7 +23,7 @@ Sistem, tersinir olsun ya da olmasın, ergodik olsun.
 :::
 
 ::: proof
-1\. ve 2. maddeler @exr:wmx-simple alıştırmasıdır. 3. madde için $f \circ T = \lambda f$ ve $g \circ T = \kappa g$ olsun. 1. madde gereğince iki fonksiyon da sınırlıdır ve hemen her yerde $0$'dan farklıdır, dolayısıyla $f \overline{g}$ bir özfonksiyondur ve özdeğeri $\lambda \overline{\kappa} = \lambda \kappa^{-1}$'dir.
+1\. ve 2. maddeler @exr:wmx-simple alıştırmasıdır. 3. madde için $f \circ T = \lambda f$ ve $g \circ T = \kappa g$ olsun. 1. madde gereğince iki fonksiyon da sınırlıdır ve hemen hemen her noktada $0$'dan farklıdır, dolayısıyla $f \overline{g}$ bir özfonksiyondur ve özdeğeri $\lambda \overline{\kappa} = \lambda \kappa^{-1}$'dir.
 :::
 
 İrrasyonel bir dönme için dalgalar, özfonksiyonlardan oluşan bir ortonormal tabandır, dolayısıyla ortogonallikten özdeğerleri $n \in \mathbb{Z}$ olmak üzere $e^{2 \pi i n \alpha}$ sayılarıdır. Bölüm 7, standart bir uzay üzerinde böyle bir tabanı olan ergodik bir sistemin bu grupla belirlendiğini gösterir.
@@ -37,7 +37,7 @@ $T$ zayıf karıştırıcı olsun ve $f \ne 0$ ile $f \circ T = \lambda f$ olsun
 
 Şimdi $T$ zayıf karıştırıcı olmasın. Sabit olmayan bir özfonksiyonu dört adımda buluruz.
 
-*Değişmez bir çekirdek.* @thm:wmx-forms gereğince, ölçüsü $0$ ile $1$'in kesin olarak arasında olan ve $(T \times T)^{-1}E = E$ olan bir $E \subseteq X \times X$ kümesi vardır. $F = 1_E$, $k_1(x, y) = F(x, y) + F(y, x)$ ve $k_2(x, y) = i ( F(x, y) - F(y, x) )$ olsun. $F = \frac12 (k_1 - i k_2)$, hemen her yerde bir sabite eşit bir fonksiyon olmadığından, $k_1$ ile $k_2$'den en az biri de böyle bir sabite eşit değildir; ona $k_0$ diyelim. $k_0(y, x) = \overline{k_0(x, y)}$ sağlanır, dolayısıyla integrali gerçektir. $k = k_0 - \int k_0 \, d(\mu \times \mu)$ olsun. O zaman $k$ sınırlıdır, hemen her yerde $0$'a eşit bir fonksiyon değildir ve bütün $x, y$ için
+*Değişmez bir çekirdek.* @thm:wmx-forms gereğince, ölçüsü $0$ ile $1$'in kesin olarak arasında olan ve $(T \times T)^{-1}E = E$ olan bir $E \subseteq X \times X$ kümesi vardır. $F = 1_E$, $k_1(x, y) = F(x, y) + F(y, x)$ ve $k_2(x, y) = i ( F(x, y) - F(y, x) )$ olsun. $F = \frac12 (k_1 - i k_2)$, hemen her yerde bir sabite eşit bir fonksiyon olmadığından, aynısı bu iki fonksiyondan biri için de geçerlidir; ona $k_0$ diyelim. $k_0(y, x) = \overline{k_0(x, y)}$ sağlanır, dolayısıyla integrali gerçektir. $k = k_0 - \int k_0 \, d(\mu \times \mu)$ olsun. O zaman $k$ sınırlıdır, $\lVert k \rVert_2 > 0$'dır ve bütün $x, y$ için
 $$ k(y, x) = \overline{k(x, y)} , \qquad k(Tx, Ty) = k(x, y) , \qquad \int k \, d(\mu \times \mu) = 0 . $$ {#eq:wmx-kernel}
 
 *Kompakt bir operatör.* $f \in L^2(\mu)$ için $Kf(x) = \int k(x, y) f(y) \, d\mu(y)$ olsun. Cauchy-Schwarz eşitsizliği, $k$'nin normu $L^2(\mu \times \mu)$ içinde olmak üzere, $\lVert Kf \rVert \le \lVert k \rVert \lVert f \rVert$ verir. Fubini teoremi ve @eq:wmx-kernel gereğince $K$ öz eşleniktir. @lem:wmx-pi-dense gereğince, dikdörtgenlerin gösterge fonksiyonlarının $\lVert k - k^{(j)} \rVert \to 0$ olan $k^{(j)}$ doğrusal bileşimleri vardır. Bunların operatörlerinin rankı sonludur ve operatörler normda $K$'ye yakınsar, dolayısıyla @prop:fred-ideal gereğince $K$ kompakttır. $K$, $0$ değildir: yoksa bütün dikdörtgenler için $\int_{A \times B} k \, d(\mu \times \mu) = \langle K 1_B, 1_A \rangle = 0$ olurdu ve $k$ hemen her yerde $0$ olurdu.

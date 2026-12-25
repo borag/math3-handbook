@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N16-ergodic-theory/12-amenable-groups/solutions.md
-source_hash: "f1738a54"
+source_hash: "fcecb7de"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -166,7 +166,7 @@ Zayıf sınır gereğince sağ taraf, ölçüsü en çok $(C + 1)\varepsilon / \
 ::: solution exr:flr-intermediate
 *1.* Kelimelerin uzunluğu üzerinden tümevarım kullanırız. Boş kelime için ispatlanacak bir şey yoktur. $b^2(0w) = 0a^2(w)$ ve $b^2(1w) = 1c^2(w)$'dir; $c$ ve $d$ için de aynı biçimdedir. Demek ki dört kare birim dönüşümdür. Sonra, daha kısa kelimeler için varsayım gereğince $bc(0w) = 0a^2(w) = 0w = d(0w)$ ve $bc(1w) = 1cd(w) = 1b(w) = d(1w)$'dir. Ayrıca $cd(0w) = 0a(w) = b(0w)$, $cd(1w) = 1db(w) = 1c(w) = b(1w)$ ve $db(0w) = 0a(w) = c(0w)$, $db(1w) = 1bc(w) = 1d(w) = c(1w)$'dir. Tersler $cb = d$, $dc = b$, $bd = c$ verir.
 
-Bir eleman, kelimelerindeki $a$ harflerinin sayısı çiftse $H$'dedir. Demek ki $H$, $b, c, d$ ve $aba, aca, ada$ tarafından üretilir. Şunları buluruz:
+Bir eleman, ancak ve ancak kelimelerindeki $a$ harflerinin sayısı çift ise $H$'dedir. Demek ki $H$, $b, c, d$ ve $aba, aca, ada$ tarafından üretilir. Şunları buluruz:
 $$ b \mapsto (a, c) , \quad c \mapsto (a, d) , \quad d \mapsto (1, b) , \quad aba \mapsto (c, a) , \quad aca \mapsto (d, a) , \quad ada \mapsto (b, 1) . $$
 Demek ki $g_0$ ve $g_1$, $G$'dedir. $gh(0w) = 0g_0(h_0(w))$ olduğundan dönüşüm bir homomorfizmadır. $g_0$ ve $g_1$ $g$'yi belirlediğinden dönüşüm birebirdir.
 

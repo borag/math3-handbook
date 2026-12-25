@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.09pt" height="162.18pt" viewBox="0 0 350.09 162.18">
-<!-- figure g4-vbd-whitney-sum from figs/G4/g4-vbd-whitney-sum.py, function whitney; no label -->
+<!-- figure g4-vbd-whitney-sum from figs/G4/g4-vbd-whitney-sum.py, function whitney; fig:vbd-whitney-sum -->
 <metadata id="m3-figure">{"name": "g4-vbd-whitney-sum", "source": "figs/G4/g4-vbd-whitney-sum.py", "function": "whitney", "labels": ["fig:vbd-whitney-sum"], "sha256": "2b35189ab89285782d0828f86e668d69ade642c1964bd4bff410ba76cf095eb2", "alt": "Two panels, each with a sphere. On the left, six dots on the sphere, each with a blue arrow along the surface and an orange arrow pointing straight out of the sphere. On the right, a faint sphere with six black arrows that start at its centre."}</metadata>
 <defs>
 <g>

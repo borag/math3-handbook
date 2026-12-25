@@ -1,7 +1,7 @@
 ---
 title: "Gauss ölçüsü"
 source: content/N16-ergodic-theory/06-continued-fraction-digits/03-gkm-gauss-measure.md
-source_hash: "10f23d83"
+source_hash: "1e851bff"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ $(1 + xy)^{-2}$ yoğunluğu $x$ ve $y$'ye göre simetriktir. Demek ki basamaklar
 @fig:gkm-extension içinde görüldüğü gibi $\widehat{G}$, @prop:mps-baker içindeki fırıncı dönüşümü gibi, ama sonsuz çoklukta şeritle işler.
 
 ::: figure fig:gkm-extension {fig=n16-gkm-extension width=0.95}
-Sol: üzerlerinde $\widehat\mu$'nün yoğunluğunun sabit olduğu çizgilerle ve $a_1(x) = 1, 2, 3$ şeritleriyle kare. Sağ: bunların $\widehat{G}$ altındaki görüntüleri; bunlar $a_1(y) = 1, 2, 3$ şeritleridir. Bir şerit ile görüntüsünün ölçüsü aynıdır.
+Sol: üzerlerinde $\widehat\mu$'nün yoğunluğunun sabit olduğu eğrilerle ve $a_1(x) = 1, 2, 3$ şeritleriyle kare. Sağ: bunların $\widehat{G}$ altındaki görüntüleri; bunlar $a_1(y) = 1, 2, 3$ şeritleridir. Bir şerit ile görüntüsünün ölçüsü aynıdır.
 :::
 
 @eq:gkm-matrix içindeki çarpanlar simetriktir. Demek ki satırları $(p_{n-1}, q_{n-1})$ ve $(p_n, q_n)$ olan devrik çarpım, ters sırada alınan basamaklara ait çarpımdır. İkinci sütunu şunu verir:

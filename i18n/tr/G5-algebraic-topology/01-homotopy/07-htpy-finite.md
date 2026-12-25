@@ -1,7 +1,7 @@
 ---
 title: Sonlu uzaylar
 source: content/G5-algebraic-topology/01-homotopy/07-htpy-finite.md
-source_hash: "6aa4016d"
+source_hash: "84ca4d48"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $f$ sürekli olsun ve $x \le y$ olsun. $f^{-1}(U_{f(y)})$ kümesi açıktır ve 
 
 Sonlu bir uzaya giden $f, g \colon X \to Y$ dönüşümleri için her $x$'te $f(x) \le g(x)$ olduğunda $f \le g$ yazın.
 
-::: lemma lem:htpy-finite-order-homotopy (Karşılaştırılabilir dönüşümler homotoptur)
+::: lemma lem:htpy-finite-order-homotopy (Karşılaştırılabilir dönüşümler homotoptur) {lean="none: this library has not stated it yet"}
 $X$ bir uzay, $Y$ sonlu bir uzay ve $f, g \colon X \to Y$, $f \le g$ olan dönüşümler olsun. O zaman $f$ ile $g$, $f$ ile $g$'nin çakıştığı noktalar kümesine göre homotoptur.
 :::
 
@@ -40,7 +40,7 @@ $$ H^{-1}(V) = \bigl( f^{-1}(V) \times [0, 1) \bigr) \cup \bigl( g^{-1}(V) \time
 Böylece $H$, $f$'den $g$'ye bir homotopidir. $f(x) = g(x)$ olan bir $x$ noktası için her $t$'de $H(x, t) = f(x)$ olur.
 :::
 
-::: lemma lem:htpy-finite-fence (Sonlu uzayların homotopileri çitlerdir)
+::: lemma lem:htpy-finite-fence (Sonlu uzayların homotopileri çitlerdir) {lean="none: this library has not stated it yet"}
 $X$ ve $Y$ sonlu uzaylar olsun. $f, g \colon X \to Y$ dönüşümleri, ancak ve ancak her $i$ için $f_{i-1} \le f_i$ ya da $f_{i-1} \ge f_i$ olacak biçimde $f = f_0, f_1, \dots, f_n = g$ dönüşümleri varsa homotoptur.
 :::
 
@@ -58,7 +58,7 @@ Sonlu bir $T_0$ uzayının bir $x$ noktası, $\hat{U}_x$ kümesinin bir [[greate
 
 Hasse diyagramında, $x$'ten aşağı tek bir ayrıt iniyorsa $x$ aşağı vuruş noktasıdır. $x$'ten yukarı tek bir ayrıt çıkıyorsa $x$ yukarı vuruş noktasıdır.
 
-::: proposition prop:htpy-beat-point-removal (Bir vuruş noktasını çıkarmak)
+::: proposition prop:htpy-beat-point-removal (Bir vuruş noktasını çıkarmak) {lean="none: the proof needs that comparable maps into a finite space are homotopic, which this library has not stated yet"}
 $x$, sonlu bir $T_0$ uzayı olan $X$'in bir vuruş noktası olsun. O zaman $X \setminus \{ x \}$, $X$'in bir deformasyon retraktıdır.
 :::
 
@@ -74,7 +74,7 @@ Her sonlu $T_0$ uzayının bir çekirdeği vardır: bir vuruş noktası bulundu�
 
 ## Stong teoremi
 
-::: lemma lem:htpy-minimal-identity (Birim dönüşüme yakın dönüşümler)
+::: lemma lem:htpy-minimal-identity (Birim dönüşüme yakın dönüşümler) {lean="none: this library has not stated it yet"}
 $X$ bir minimal sonlu uzay olsun ve $f \colon X \to X$, $f \le \mathrm{id}_X$ ya da $f \ge \mathrm{id}_X$ olan bir dönüşüm olsun. O zaman $f = \mathrm{id}_X$.
 :::
 
@@ -82,7 +82,7 @@ $X$ bir minimal sonlu uzay olsun ve $f \colon X \to X$, $f \le \mathrm{id}_X$ ya
 $f \le \mathrm{id}_X$ olsun. $f(x) = x$ olduğunu $U_x$'in nokta sayısı üzerinden tümevarımla gösteririz. Her $z < x$ için $f(z) = z$ olduğunu varsayın. $f(x) \ne x$ ise $f(x) < x$ olur, yani $f(x) \in \hat{U}_x$. Her $z \in \hat{U}_x$ için $z = f(z) \le f(x)$ olur. Demek ki $f(x)$, $\hat{U}_x$'in en büyük elemanıdır ve $x$ bir aşağı vuruş noktasıdır. Bu mümkün değildir, dolayısıyla $f(x) = x$. $f \ge \mathrm{id}_X$ durumu, sıralama ters çevrilerek aynı biçimde gösterilir.
 :::
 
-::: theorem thm:htpy-stong (Stong)
+::: theorem thm:htpy-stong (Stong) {lean="none: the statement uses the core of a finite space, which this library has not defined yet"}
 İki minimal sonlu uzay, ancak ve ancak homeomorfsa aynı homotopi tipindedir. Dolayısıyla iki sonlu $T_0$ uzayı, ancak ve ancak çekirdekleri homeomorfsa aynı homotopi tipindedir.
 :::
 
@@ -100,7 +100,7 @@ Adım 2. $h_{n-1}$ dönüşümü $\mathrm{id}_X$ ile karşılaştırılabilirdir
 Adım 3. $X_c$ ve $Y_c$, sonlu $T_0$ uzayları $X$ ve $Y$'nin çekirdekleri olsun. O zaman $X \simeq X_c$ ve $Y \simeq Y_c$. $X \simeq Y$ ise $X_c \simeq Y_c$ olur ve çekirdekler 2. adım gereğince homeomorftur. Tersine, $X_c \cong Y_c$ ise $X \simeq X_c \simeq Y_c \simeq Y$.
 :::
 
-::: corollary cor:htpy-core-unique (Çekirdek tektir)
+::: corollary cor:htpy-core-unique (Çekirdek tektir) {lean="none: the statement uses the core of a finite space, which this library has not defined yet"}
 Sonlu bir $T_0$ uzayının bütün çekirdekleri homeomorftur. Sonlu bir $T_0$ uzayı, ancak ve ancak çekirdeği tek bir noktaysa büzülebilirdir.
 :::
 

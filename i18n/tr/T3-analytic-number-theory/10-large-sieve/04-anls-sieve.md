@@ -1,7 +1,7 @@
 ---
 title: "Elek"
 source: content/T3-analytic-number-theory/10-large-sieve/04-anls-sieve.md
-source_hash: "fdc79214"
+source_hash: "7f4cb612"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Yalnız uğranmayan sınıfların sayısı önemlidir. Daha büyük bir $Q$, hem
 :::
 
 ::: example ex:anls-squares (Sınıfların yarısı)
-$\mathcal Z$'nin, tek sayı olan her $p \le \sqrt N$ asalı modülünde en az $\frac{p - 1}2$ sınıfa hiç uğramadığını varsayın. Karelerin bu özelliği vardır. Burada $\frac{\nu(p)}{p - \nu(p)} = \frac{p - 1}{p + 1}$, 1'e yakındır, dolayısıyla $L$ yaklaşık $Q$ kadar büyüktür. Ayrıntılı olarak: $q$ tek sayı ve karesizse $f(q)$, $\frac{p - 1}{p + 1}$'in $p \mid q$ üzerinden çarpımı, aksi hâlde $f(q) = 0$ olsun. O zaman $g$ çarpımsal olmak üzere $f = 1 * g$'dir. Tek sayı olan $p$ için $g(p) = -\frac2{p + 1}$, $g(p^2) = -\frac{p - 1}{p + 1}$ ve sonrasında yalnız sıfırlar vardır. Ayrıca $g(2) = -1$ ve $k \ge 2$ için $g(2^k) = 0$'dır. Demek ki $\sum \frac{|g(n)|}n$ yakınsar ve @thm:ands-mean-value $L \sim cQ$ verir; burada $c = \frac12 \prod_{p > 2} \big(1 - \frac1p\big) \big(1 + \frac{p - 1}{p(p + 1)}\big) = 0.307\dots$'dir. $Q = \lfloor \sqrt N \rfloor$ ile teorem $Z = O(\sqrt N)$ verir. Kareler, $\sqrt N$ mertebesinin doğru olduğunu gösterir. $10^4$'e kadar kareler için en iyi $Q$ 113'tür ve sınır 627.6'dır. Karelerin gerçekteki sayısı 100'dür.
+$\mathcal Z$'nin, tek sayı olan her $p \le \sqrt N$ asalı modülünde en az $\frac{p - 1}2$ sınıfa hiç uğramadığını varsayın. Karelerin bu özelliği vardır. Burada $\frac{\nu(p)}{p - \nu(p)} = \frac{p - 1}{p + 1}$, büyük $p$ için 1'e yakındır, dolayısıyla $L$ yaklaşık $Q$ kadar büyüktür. Ayrıntılı olarak: $q$ tek sayı ve karesizse $f(q)$, $\frac{p - 1}{p + 1}$'in $p \mid q$ üzerinden çarpımı, aksi hâlde $f(q) = 0$ olsun. O zaman $g$ çarpımsal olmak üzere $f = 1 * g$'dir. Tek sayı olan $p$ için $g(p) = -\frac2{p + 1}$, $g(p^2) = -\frac{p - 1}{p + 1}$ ve sonrasında yalnız sıfırlar vardır. Ayrıca $g(2) = -1$ ve $k \ge 2$ için $g(2^k) = 0$'dır. Demek ki $\sum \frac{|g(n)|}n$ yakınsar ve @thm:ands-mean-value $L \sim cQ$ verir; burada $c = \frac12 \prod_{p > 2} \big(1 - \frac1p\big) \big(1 + \frac{p - 1}{p(p + 1)}\big) = 0.307\dots$'dir. $Q = \lfloor \sqrt N \rfloor$ ile teorem $Z = O(\sqrt N)$ verir. Kareler, $\sqrt N$ mertebesinin doğru olduğunu gösterir. $10^4$'e kadar kareler için en iyi $Q$ 113'tür ve sınır 627.6'dır. Karelerin gerçekteki sayısı 100'dür.
 :::
 
 ## Bir aralıktaki asallar
@@ -81,7 +81,7 @@ Montgomery ve Vaughan hata terimini kaldırdı: sol taraf bütün $y > q$ için 
 
 Tablo $q = 1$ alır. İkinci sütun, $\frac{y + Q^2}L$'nin $Q$ üzerinden en küçük değeridir ve bütün $x \ge Q$ için $(x, x + y]$ içindeki asalları sınırlar. Son sütun, $10^6 \le x \le 1.1 \cdot 10^6$ için gerçekte görülen en büyük sayıdır.
 
-| $y$ | Elek sınırı | hangi $Q$ ile | $2y/\log y$ | $10^6$ yakınındaki en büyük sayı |
+| $y$ | Elek sınırı | hangi $Q$ ile | $2y/\log y$ | $10^6$ yakınında asalların en büyük sayısı |
 | --- | --- | --- | --- | --- |
 | $10^2$ | 41.8 | 6 | 43.4 | 15 |
 | $10^3$ | 295.8 | 15 | 289.5 | 92 |

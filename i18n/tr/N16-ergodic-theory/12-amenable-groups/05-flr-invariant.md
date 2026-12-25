@@ -1,7 +1,7 @@
 ---
 title: Değişmez ölçüler
 source: content/N16-ergodic-theory/12-amenable-groups/05-flr-invariant.md
-source_hash: "64fa2f91"
+source_hash: "0f2c039a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Sayılabilir bir $\Gamma$ grubu, ancak ve ancak $\Gamma$'nın boş olmayan kompa
 $$ \lvert A_{F_n}(f \circ T_h)(x) - A_{F_n}f(x) \rvert \le \max \lvert f \rvert \cdot \frac{\lvert hF_n \triangle F_n \rvert}{\lvert F_n \rvert} \to 0 . $$ {#eq:flr-almost-invariant}
 Demek ki bütün $f \in C(X)$ ve $h \in \Gamma$ için $\int f \circ T_h \, d\mu = \int f \, d\mu$'dür. @prop:mps-integral gereğince her $T_h$, $\mu$'yü korur.
 
-*$\Gamma$ amenabl olmasın.* O zaman Reiter koşulu sağlanmaz. $K$, $\varphi_s$ ve $\delta$, @lem:flr-separation içindeki gibi olsun ve $M$ bütün $\lvert \varphi_s \rvert$'ler için bir sınır olsun. $Z = \big( [-M, M]^{\Gamma} \big)^K$'nin bir $x$ noktası, $x_s : \Gamma \to [-M, M]$ fonksiyonlarının bir ailesidir. $Z$ çarpımının sayılabilir sayıda çarpanı vardır, dolayısıyla $Z$, her koordinatta yakınsaklık için kompakt bir metrik uzaydır. $(T_hx)_s(k) = x_s(kh)$ dönüşümleri süreklidir ve @eq:flr-shift içindeki kaydırmada olduğu gibi $T_gT_h = T_{gh}$'dir. $y = (\varphi_s)_{s \in K}$ olsun ve $Y$, onun $\{T_hy : h \in \Gamma\}$ yörüngesinin kapanışı olsun. O zaman $\Gamma$ kompakt $Y$ kümesi üzerinde etki eder.
+*$\Gamma$'nın amenabl olmadığını varsayalım.* O zaman Reiter koşulu sağlanmaz. $K$, $\varphi_s$ ve $\delta$, @lem:flr-separation içindeki gibi olsun ve $M$ bütün $\lvert \varphi_s \rvert$'ler için bir sınır olsun. $Z = \big( [-M, M]^{\Gamma} \big)^K$'nin bir $x$ noktası, $x_s : \Gamma \to [-M, M]$ fonksiyonlarının bir ailesidir. $Z$ çarpımının sayılabilir sayıda çarpanı vardır, dolayısıyla $Z$, her koordinatta yakınsaklık için kompakt bir metrik uzaydır. $(T_hx)_s(k) = x_s(kh)$ dönüşümleri süreklidir ve @eq:flr-shift içindeki kaydırmada olduğu gibi $T_gT_h = T_{gh}$'dir. $y = (\varphi_s)_{s \in K}$ olsun ve $Y$, onun $\{T_hy : h \in \Gamma\}$ yörüngesinin kapanışı olsun. O zaman $\Gamma$ kompakt $Y$ kümesi üzerinde etki eder.
 
 $\Phi(x) = \sum_{s \in K} \big( x_s(s) - x_s(1) \big)$ fonksiyonu $Z$ üzerinde süreklidir. Yörünge üzerinde $\Phi(T_hy) = \sum_s (\varphi_s(sh) - \varphi_s(h)) \ge \delta$'dır. Demek ki $Y$ üzerinde $\Phi \ge \delta$'dır. $\mu$'nün $Y$ üzerinde bir değişmez olasılık ölçüsü olduğunu varsayalım ve $e_s(x) = x_s(1)$ olsun. O zaman $x_s(s) = e_s(T_sx)$'tir, dolayısıyla $\int \Phi \, d\mu = \sum_s \big( \int e_s \circ T_s \, d\mu - \int e_s \, d\mu \big) = 0$'dır. Bu, $\Phi \ge \delta$ ile çelişir.
 :::
