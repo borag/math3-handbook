@@ -4319,18 +4319,21 @@
   term:
     en: Hilbert's seventh problem
     vi: bài toán thứ bảy của Hilbert
+    tr: "Hilbert'in yedinci problemi"
   home: T8/05-gelfond-schneider/01-dgsc-opening
   prerequisites: [transcendental-number, algebraic-number]
 - id: gelfond-schneider-theorem
   term:
     en: Gelfond-Schneider theorem
     vi: định lý Gelfond-Schneider
+    tr: Gelfond-Schneider teoremi
   home: T8/05-gelfond-schneider/01-dgsc-opening
   prerequisites: [transcendental-number, algebraic-number, complex-exponential]
 - id: liouville-inequality
   term:
     en: Liouville's inequality
     vi: bất đẳng thức Liouville
+    tr: Liouville eşitsizliği
   forms:
     en: [Liouville inequality]
   home: T8/05-gelfond-schneider/02-dgsc-sizes
@@ -4339,6 +4342,7 @@
   term:
     en: Siegel's lemma
     vi: bổ đề Siegel
+    tr: Siegel lemması
   forms:
     en: [Siegel lemma]
   home: T8/05-gelfond-schneider/03-dgsc-siegel
@@ -4347,6 +4351,7 @@
   term:
     en: interpolation determinant
     vi: định thức nội suy
+    tr: interpolasyon determinantı
   forms:
     en: [interpolation determinants]
   home: T8/05-gelfond-schneider/04-dgsc-real
@@ -4355,6 +4360,7 @@
   term:
     en: six exponentials theorem
     vi: định lý sáu hàm mũ
+    tr: altı üstel teoremi
   home: T8/05-gelfond-schneider/08-dgsc-six
   prerequisites: [gelfond-schneider-theorem, transcendental-number]
 # T8 Diophantine Approximation, Chapter 6
@@ -4362,6 +4368,7 @@
   term:
     en: linear form in logarithms
     vi: dạng tuyến tính của các lôgarit
+    tr: logaritmalarda doğrusal form
   forms:
     en: [linear forms in logarithms]
   home: T8/06-linear-forms-in-logarithms/01-dbak-opening
@@ -4370,24 +4377,28 @@
   term:
     en: Baker's theorem
     vi: định lý Baker
+    tr: Baker teoremi
   home: T8/06-linear-forms-in-logarithms/01-dbak-opening
   prerequisites: [linear-form-in-logarithms, transcendental-number, linear-independence]
 - id: absolute-weil-height
   term:
     en: absolute Weil height
     vi: độ cao Weil tuyệt đối
+    tr: mutlak Weil yüksekliği
   home: T8/06-linear-forms-in-logarithms/02-dbak-height
   prerequisites: [logarithmic-weil-height]
 - id: logarithmic-weil-height
   term:
     en: logarithmic Weil height
     vi: độ cao Weil lôgarit
+    tr: logaritmik Weil yüksekliği
   home: T8/06-linear-forms-in-logarithms/02-dbak-height
   prerequisites: [algebraic-number, place-of-number-field, product-formula]
 - id: mahler-measure
   term:
     en: Mahler measure
     vi: độ đo Mahler
+    tr: Mahler ölçüsü
   forms:
     en: [Mahler measures]
   home: T8/06-linear-forms-in-logarithms/02-dbak-height
@@ -4396,29 +4407,34 @@
   term:
     en: Northcott's theorem
     vi: định lý Northcott
+    tr: Northcott teoremi
   home: T8/06-linear-forms-in-logarithms/02-dbak-height
   prerequisites: [logarithmic-weil-height, mahler-measure]
 - id: lehmer-problem
   term:
     en: Lehmer's problem
     vi: bài toán Lehmer
+    tr: Lehmer problemi
   home: T8/06-linear-forms-in-logarithms/02-dbak-height
   prerequisites: [mahler-measure, root-of-unity]
 - id: baker-wustholz-theorem
   term:
     en: Baker-Wüstholz theorem
     vi: định lý Baker-Wüstholz
+    tr: Baker-Wüstholz teoremi
   home: T8/06-linear-forms-in-logarithms/06-dbak-explicit
   prerequisites: [linear-form-in-logarithms, logarithmic-weil-height]
 - id: matveev-theorem
   term:
     en: Matveev's theorem
     vi: định lý Matveev
+    tr: Matveev teoremi
   home: T8/06-linear-forms-in-logarithms/06-dbak-explicit
   prerequisites: [linear-form-in-logarithms, logarithmic-weil-height]
 - id: baker-davenport-reduction
   term:
     en: Baker-Davenport reduction
     vi: phép rút gọn Baker-Davenport
+    tr: Baker-Davenport indirgemesi
   home: T8/06-linear-forms-in-logarithms/07-dbak-reduction
   prerequisites: [linear-form-in-logarithms, continued-fraction]

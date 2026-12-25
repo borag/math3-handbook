@@ -7442,15 +7442,18 @@
   term:
     en: κ-chain condition
     vi: điều kiện κ-xích
+    tr: κ-zincir koşulu
   forms:
     en: [θ-chain condition, chain condition, chain conditions]
     vi: [điều kiện θ-xích, điều kiện xích, các điều kiện xích]
+    tr: [θ-zincir koşulu, zincir koşulu, zincir koşulları]
   home: F9/07-chain-conditions/02-pcar-chain-condition
   prerequisites: [forcing-poset, compatible-conditions]
 - id: closed-poset
   term:
     en: κ-closed poset
     vi: poset κ-đóng
+    tr: κ-kapalı kısmi sıralı küme
   forms:
     en: [κ-closed, κ-closed posets, σ-closed poset]
     vi: [κ-đóng, các poset κ-đóng, poset σ-đóng, σ-đóng]
@@ -7460,6 +7463,7 @@
   term:
     en: κ-distributive poset
     vi: poset κ-phân phối
+    tr: κ-dağılmalı kısmi sıralı küme
   forms:
     en: [κ-distributive, κ-distributive posets]
     vi: [κ-phân phối, các poset κ-phân phối]
@@ -7469,6 +7473,7 @@
   term:
     en: product forcing
     vi: forcing tích
+    tr: çarpım zorlaması
   forms:
     en: [product of posets, products of posets]
     vi: [tích của các poset, tích của hai poset]
@@ -7478,6 +7483,7 @@
   term:
     en: Knaster property
     vi: tính chất Knaster
+    tr: Knaster özelliği
   forms:
     en: [property of Knaster]
     vi: [tính chất của Knaster]
@@ -7487,6 +7493,7 @@
   term:
     en: collapsing poset
     vi: poset làm sụp bản số
+    tr: çökerten kısmi sıralı küme
   forms:
     en: [collapsing posets]
     vi: [các poset làm sụp bản số]
@@ -7496,6 +7503,7 @@
   term:
     en: Lévy collapse
     vi: phép sụp Lévy
+    tr: Lévy çökertmesi
   forms:
     en: [collapse of Lévy]
     vi: [phép sụp của Lévy]
@@ -7505,6 +7513,7 @@
   term:
     en: Kurepa tree
     vi: cây Kurepa
+    tr: Kurepa ağacı
   forms:
     en: [Kurepa trees]
     vi: [các cây Kurepa]
@@ -7514,6 +7523,7 @@
   term:
     en: proper forcing
     vi: forcing thích đáng
+    tr: has zorlama
   forms:
     en: [proper poset, proper posets]
     vi: [poset thích đáng, các poset thích đáng]
