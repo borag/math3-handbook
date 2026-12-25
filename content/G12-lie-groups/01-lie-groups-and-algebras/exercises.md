@@ -19,7 +19,7 @@ Find the centers of $U(n)$ and $SO(4)$. For $SU(n)$ see @ex:gliea-center-sun.
 :::
 
 ::: exercise exr:gliea-gl-components {level=2}
-1. Show that $GL(n, \mathbb{C})$ is connected. Hint: for $A \in GL(n, \mathbb{C})$, how many zeros has $z \mapsto \det(I + z(A - I))$?
+1. Show that $GL(n, \mathbb{C})$ is connected. Hint: for $A \in GL(n, \mathbb{C})$, how many zeros does $z \mapsto \det(I + z(A - I))$ have?
 2. Show that $GL(n, \mathbb{R})$ has two components.
 :::
 
@@ -90,4 +90,7 @@ example {n : Type*} [Fintype n] [DecidableEq n] (g : (Matrix n n ℝ)ˣ)
         (g : Matrix n n ℝ) * Y * (↑g⁻¹ : Matrix n n ℝ)⁆ := by
   sorry
 ```
+:::
+
+::: lean exr:gliea-lean
 :::

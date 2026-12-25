@@ -57,7 +57,7 @@ A curvature tensor on $\mathbb{R}^3$ is a form $R(x, y, z, w)$, linear in each v
 :::
 
 ::: exercise exr:sutw-triple {level=3}
-For which $a, b, c$ has $V_a \otimes V_b \otimes V_c$ an invariant vector $v \ne 0$? Show that it is unique up to a factor, and write it as a polynomial in $z, w, u \in \mathbb{C}^2$.
+For which $a, b, c$ does $V_a \otimes V_b \otimes V_c$ have an invariant vector $v \ne 0$? Show that it is unique up to a factor, and write it as a polynomial in $z, w, u \in \mathbb{C}^2$.
 :::
 
 ::: exercise exr:sutw-hermite {level=4 source=hermite1854}
@@ -87,4 +87,7 @@ example (m : ℕ) (t : ℝ) (ht : sin t ≠ 0) :
       sin ((m + 2) * t) / sin t + sin (m * t) / sin t := by
   sorry
 ```
+:::
+
+::: lean exr:sutw-lean
 :::

@@ -24,6 +24,9 @@ Let $T$ be the group of the diagonal matrices in $U(n)$. Then $i\mathfrak{t}$ co
 An element $t$ of a torus $T$ is a **topological generator** of $T$ if the set of its powers $t^n$, $n \in \mathbb{Z}$, is dense in $T$.
 :::
 
+::: lean def:mtor-generator
+:::
+
 ::: theorem thm:mtor-kronecker (Kronecker's theorem) {lean="none: Mathlib has no Kronecker theorem for tori"}
 Let $T$ be a torus of dimension $r$, and let $t = \exp(2\pi i\sum_j x_jH_j)$ with $x \in \mathbb{R}^r$.
 
@@ -57,6 +60,9 @@ Let $G$ be a compact Lie group. A torus in $G$ is a closed subgroup of $G$ that 
 A **maximal torus of a compact group** $G$ is a torus $T \subseteq G$ such that no torus in $G$ contains $T$ except $T$.
 :::
 
+::: lean def:mtor-maximal-torus
+:::
+
 ::: proposition prop:mtor-maximal (Maximal tori and maximal abelian subalgebras) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 Let $G$ be a compact Lie group.
 
@@ -87,7 +93,7 @@ The bracket of $\mathfrak{so}(3)$ is the cross product, so two elements commute 
 Three maximal tori of $SO(3)$. A turn by $\theta$ about the unit vector $u$ is drawn as the point $\theta u$ of a ball of radius $\pi$. Opposite points of the sphere are the same rotation, so each diameter is a closed curve. A rotation $g$ takes the torus of the axis $u$ to the torus of the axis $gu$.
 :::
 
-::: pitfall pit:mtor-four-group (A commutative group can lie in no torus)
+::: pitfall pit:mtor-four-group (A commutative group need not lie in a torus)
 The four matrices $\operatorname{diag}(\pm1, \pm1, \pm1)$ with determinant $1$ form an abelian subgroup of $SO(3)$. The three of them that are not $I$ are the turns by $180^\circ$ about the three coordinate axes. A maximal torus of $SO(3)$ contains one turn by $180^\circ$ and no other. So no torus contains this group, and the theorems below fail for commutative subgroups that are not connected.
 :::
 

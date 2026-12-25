@@ -8,6 +8,9 @@ $L^2(G)$ is a sum of representations of finite dimension. The same is true for e
 A [unitary representation]{.idx} of $G$ on a Hilbert space $H$ is a homomorphism from $G$ to the group of the unitary operators of $H$ such that $g \mapsto gv$ is continuous for each $v \in H$.
 :::
 
+::: lean def:pewe-unitary
+:::
+
 Continuity in the operator norm would be too much to ask. In the regular representation of the circle let $a = e^{i\pi/m}$. Then $R_a$ takes $e^{imt}$ to its negative, so $\lVert R_a - I \rVert = 2$, although $a \to 1$ as $m \to \infty$.
 
 $H$ is the orthogonal sum of closed subspaces $H_1, H_2, \dots$ if these are pairwise orthogonal and the finite sums of their elements are dense in $H$. Then each $v \in H$ is a convergent sum $\sum_j v_j$, where $v_j$ is the orthogonal projection of $v$ onto $H_j$.
@@ -38,7 +41,7 @@ Let $H$ be a unitary representation of a compact group $G$ on a separable Hilber
 
 $H$ is separable, so there is a sequence $s_1, s_2, \dots$ in $S$ that is dense in $H$. Each $s_n$ lies in a finite-dimensional invariant subspace $F_n$. Let $E_0 = \{0\}$ and $E_n = F_1 + \dots + F_n$. The orthogonal complement of $E_{n-1}$ in $E_n$ is an invariant subspace of finite dimension, so it is an orthogonal sum of irreducible subspaces (@sec:pewe-orthogonality). All these subspaces for $n = 1, 2, \dots$ are pairwise orthogonal, and their finite sums contain each $s_n$.
 
-2\. Let $H_1, H_2, \dots$ be the subspaces, and let $S \colon V \to H$ be a $G$-map. Its composite with the projection onto $H_j$ is a $G$-map. By Schur's lemma it is $0$ if $H_j \not\cong V$, and a multiple $c_jS_j$ of a fixed isometry $S_j \colon V \to H_j$ if $H_j \cong V$. So $\lVert Sv \rVert^2 = \sum_j |c_j|^2\lVert v \rVert^2$. If there are finitely many such $j$, the numbers $c_j$ are arbitrary, and the dimension is their number. If there are infinitely many, then the $S_j$ are independent, and the dimension is infinite.
+2\. Let $H_1, H_2, \dots$ be the subspaces, and let $T \colon V \to H$ be a $G$-map. Its composite with the projection onto $H_j$ is a $G$-map. By Schur's lemma it is $0$ if $H_j \not\cong V$, and a multiple $c_jS_j$ of a fixed isometry $S_j \colon V \to H_j$ if $H_j \cong V$. So $\lVert Tv \rVert^2 = \sum_j |c_j|^2\lVert v \rVert^2$. If there are finitely many such $j$, the numbers $c_j$ are arbitrary, and the dimension is their number. If there are infinitely many, then the $S_j$ are independent, and the dimension is infinite.
 :::
 
 We call this number the multiplicity of $V$ in $H$.

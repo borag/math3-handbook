@@ -1,7 +1,7 @@
 ---
 title: "Hệ số ma trận"
 source: content/G12-lie-groups/07-peter-weyl-theorem/02-pewe-orthogonality.md
-source_hash: "733ee2e5"
+source_hash: "56c11e67"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Trong chương này, một nhóm compact là một [[metric-space|không gian me
 
 - Một nhóm Lie compact là một nhóm compact, vì theo định lý Whitney, nó là một đa tạp con của một $\mathbb{R}^N$ nào đó và lấy khoảng cách từ đó (@prop:pou-compact-embedding).
 - Một nhóm con đóng của một nhóm compact là một nhóm compact.
-- Tích của đếm được đường tròn, với metric $\sum_i 2^{-i}|z_i - w_i|$, và các số nguyên $p$-adic $\mathbb{Z}_p$ là các nhóm compact, và chúng không phải là các nhóm Lie (@ex:gexp-small-subgroups).
+- Tích của vô hạn đếm được đường tròn, với metric $\sum_i 2^{-i}|z_i - w_i|$, và các số nguyên $p$-adic $\mathbb{Z}_p$ là các nhóm compact, và chúng không phải là các nhóm Lie (@ex:gexp-small-subgroups).
 
 Một nhóm như vậy có một độ đo Haar trái. Với một nhóm Lie, đó là @thm:lhaa-haar. Với các nhóm compact khác, ta lấy sự tồn tại và tính duy nhất từ @thm:rmk-haar, mà N6 phát biểu không kèm chứng minh. Ta chuẩn hóa độ đo để tổng khối lượng là $1$, gọi nó là $\mu_G$, và viết $dg$ cho nó. Vậy $\int_G f \, dg$ là trung bình của $f$. Hữu hạn tịnh tiến của một tập mở khác rỗng phủ $G$, nên một tập như vậy có độ đo dương.
 
@@ -26,6 +26,9 @@ Ta cần [[schur-lemma|bổ đề Schur]], với chứng minh của @prop:sutw-s
 Cho $V$ là một biểu diễn của một nhóm compact $G$ với một tích vô hướng bất biến. Với $v, w \in V$, hàm
 $$ \varphi_{v,w} \colon G \to \mathbb{C} , \qquad \varphi_{v,w}(g) = \langle v, gw \rangle $$ {#eq:pewe-coefficient}
 là một **hệ số ma trận của một biểu diễn**, cụ thể là của $V$. Không gian sinh bởi mọi $\varphi_{v,w}$ với $v, w \in V$ là $\mathcal{M}(V) \subseteq C(G)$. Một tổng các hệ số ma trận của hữu hạn biểu diễn là một **hàm biểu diễn**, và $\mathcal{R}(G)$ là tập tất cả các hàm đó.
+:::
+
+::: lean def:pewe-matrix-coefficient
 :::
 
 Nếu $e_1, \dots, e_d$ là một cơ sở trực chuẩn của $V$ thì $\varphi_{e_i, e_j}(g) = \langle e_i, ge_j \rangle$ là phần tử $(i, j)$ của ma trận của $g$. $d^2$ phần tử này sinh ra $\mathcal{M}(V)$. $\mathcal{M}(V)$ cũng là không gian sinh bởi các hàm $g \mapsto \ell(gw)$ với các dạng tuyến tính $\ell$. Vậy nó không phụ thuộc vào tích vô hướng, và $\mathcal{M}(V) = \mathcal{M}(V')$ nếu $V \cong V'$.

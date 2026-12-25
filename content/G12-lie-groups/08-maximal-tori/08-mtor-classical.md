@@ -40,6 +40,9 @@ The groups $SO(2n+1)$ and $Sp(n)$ have the same dimension, the same rank and iso
 A **regular element of a compact group** $G$, with $G$ a connected Lie group, is an element that lies in exactly one maximal torus of $G$. The other elements are [singular]{.idx}.
 :::
 
+::: lean def:mtor-regular
+:::
+
 ::: lemma lem:mtor-regular (Regular elements of a torus) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 For $x \in T$ the following are equivalent: $x$ is regular; $e^\alpha(x) \ne 1$ for all $\alpha \in \Phi$; the identity component of $Z_G(x)$ is $T$.
 :::
@@ -69,7 +72,7 @@ By @thm:mtor-conjugacy each singular element is $gsg^{-1}$ with $s \in T$, and $
 ::: example ex:mtor-singular (Two singular sets)
 *$SU(2)$.* Here $\alpha = 2\theta$ and $U_\alpha = \{I, -I\}$. The group $S_\alpha$ is trivial and $K_\alpha = G$. So the singular set consists of the two points $\pm I$, and $0 = 3 - 3$.
 
-*$SU(3)$.* For $\alpha = \theta_1 - \theta_2$ the group $U_\alpha$ consists of the matrices $\operatorname{diag}(z, z, z^{-2})$. It is a circle, and $K_\alpha \cong U(2)$. The space $G/K_\alpha$ is the complex projective plane of dimension $4$. So the singular matrices are those with a double eigenvalue, and they form a set of dimension $5 = 8 - 3$. In the torus $T$ the singular elements form three circles (@fig:mtor-singular).
+*$SU(3)$.* For $\alpha = \theta_1 - \theta_2$ the group $U_\alpha$ consists of the matrices $\operatorname{diag}(z, z, z^{-2})$. It is a circle, and $K_\alpha \cong U(2)$. The space $G/K_\alpha$ is the complex projective plane of dimension $4$. So the singular matrices are those with at least two equal eigenvalues, and they form a set of dimension $5 = 8 - 3$. In the torus $T$ the singular elements form three circles (@fig:mtor-singular).
 :::
 
 ::: figure fig:mtor-singular {fig=g12-mtor-singular width=0.95}

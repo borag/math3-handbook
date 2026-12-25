@@ -18,6 +18,9 @@ $$ X = x , \qquad Y(x, y) = \int_{y_0}^yf(x, s)\,ds $$ {#eq:cano-darboux-planar}
 are canonical coordinates on $R$: the map $(X, Y)$ is a diffeomorphism of $R$ onto an open set, and $dX \wedge dY = \sigma$.
 :::
 
+::: lean prop:cano-darboux-planar
+:::
+
 You prove this in @exr:cano-darboux-planar. The integral stays in $R$, and this is why we take a rectangle. In a general $U$ the vertical segment from $(x, y_0)$ to $(x, y)$ can leave $U$.
 
 ::: example ex:cano-darboux-planar (Straight strips of area)
@@ -34,7 +37,7 @@ On the unit sphere use the longitude $\varphi$ and the latitude $\beta$, with $\
 
 ## The general theorem
 
-::: theorem thm:cano-darboux (Darboux's theorem)
+::: theorem thm:cano-darboux (Darboux's theorem) {lean="none: Mathlib does not have the theorem of Darboux, and the book gives only the idea of the proof here"}
 Let $\omega$ be a closed nondegenerate $2$-form on a manifold $N$ of dimension $2n$. Then each point of $N$ has a neighborhood with canonical coordinates, that is, a chart with $\omega = \sum_i dq^i \wedge dp_i$.
 :::
 

@@ -43,7 +43,7 @@ Let $G$ be a compact Lie group. Use a faithful representation to find a countabl
 :::
 
 ::: exercise exr:pewe-infinite-torus {level=2}
-Let $G$ be the product of countably many circles. Find $\widehat G$, and show that $G$ has no faithful representation.
+Let $G$ be the product of countably infinitely many circles. Find $\widehat G$, and show that $G$ has no faithful representation.
 :::
 
 ::: exercise exr:pewe-even {level=2}
@@ -86,4 +86,7 @@ Let each turn have the angle $60^\circ$. Compute the first $12$ factors $r_l$, a
 
 ::: exercise exr:pewe-lean {level=1 lean=true}
 Let $G$ be a finite group with a representation $\rho$ on a complex space $V$ in which only $0$ is fixed by all $g$. Prove in Lean that $\sum_g f(\rho(g)v) = 0$ for each linear form $f$ and each $v \in V$.
+:::
+
+::: lean exr:pewe-lean
 :::

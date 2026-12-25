@@ -11,7 +11,7 @@ Which of the numbers $2, 6, 7, 8$ are cubes in $\mathbb{Q}_7$?
 :::
 
 ::: exercise exr:lhen-factor-three {level=1}
-Factor $x^3 - x + 6$ modulo $3$, and find the factors of the lift to $\mathbb{Z}_3[x]$ modulo $27$.
+Factor $x^3 - x + 6$ modulo $3$, and find the factors of the lifted factorization in $\mathbb{Z}_3[x]$ modulo $27$.
 :::
 
 ::: exercise exr:lhen-no-simple-root {level=1}
@@ -94,6 +94,9 @@ Use a prime for which the reduction has no multiple factor. How many factors do 
 
 ::: exercise exr:lhen-lean-simple-root {level=2 lean=true}
 In Lean with Mathlib, let `f : Polynomial ℤ_[p]` and `a : ℤ_[p]` with `‖f.eval a‖ < 1` and `‖f.derivative.eval a‖ = 1`. Prove that there is a `z : ℤ_[p]` with `f.eval z = 0` and `‖z - a‖ < 1`. Use `hensels_lemma`.
+:::
+
+::: lean exr:lhen-lean-simple-root
 :::
 
 ## Talk about it

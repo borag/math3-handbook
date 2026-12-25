@@ -10,6 +10,9 @@ The sizes of the roots of $g(x)$ can be read from the sizes of its coefficients.
 The **Newton polygon** of $g(x)$ is the lower border of the convex hull of the points $(i, v(a_i))$ with $a_i \neq 0$. It is the graph of the largest convex function $h$ on $[0, n]$ with $h(i) \leq v(a_i)$ for all $i$. Its *sides* are the maximal segments of the graph. A side has a *slope* and a *length*, which is the length of its projection to the horizontal axis.
 :::
 
+::: lean def:lext-newton-polygon
+:::
+
 The slopes increase from left to right, and the lengths have the sum $n$. The end points of the sides are called *vertices*. Each vertex is one of the points $(i, v(a_i))$.
 
 ::: theorem thm:lext-newton-polygon (Sides and roots) {lean="none: the proof needs the slopes of the Newton polygon, which Mathlib does not have"}
@@ -62,7 +65,7 @@ We show that $g(x) = x^5 + 6x^2 + 12x + 36$ is irreducible over $\mathbb{Q}$.
 - For $p = 2$ the points are $(0, 2)$, $(1, 2)$, $(2, 1)$, $(5, 0)$. The polygon has sides of slope $-\frac12$ and length $2$, and of slope $-\frac13$ and length $3$. Neither side can be cut. So each factor of $g(x)$ over $\mathbb{Q}$ has the degree $2$, $3$ or $5$.
 - For $p = 3$ the points are $(0, 2)$, $(1, 1)$, $(2, 1)$, $(5, 0)$. The polygon has sides of slope $-1$ and length $1$, and of slope $-\frac14$ and length $4$. So each factor over $\mathbb{Q}$ has the degree $1$, $4$ or $5$.
 
-Only the degree $5$ is possible for both primes. Over $\mathbb{Q}_2$ and over $\mathbb{Q}_3$ the polynomial is reducible, by @cor:lext-slopes. So neither prime decides without the other.
+Only the degree $5$ is possible for both primes at once. Over $\mathbb{Q}_2$ and over $\mathbb{Q}_3$ the polynomial is reducible, by @cor:lext-slopes. So neither prime decides without the other.
 :::
 
 ## The residual polynomial

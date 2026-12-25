@@ -8,6 +8,9 @@ In this section $K$ is a [[local-field|local field]] with uniformizer $\pi$ and 
 A point $a = (a_1, \dots, a_n) \in \mathcal{O}^n$ is primitive if $\max \lvert a_i \rvert = 1$, that is, if some $a_i$ is a unit. Let $f \in \mathcal{O}[x_1, \dots, x_n]$ be a form, that is, a homogeneous polynomial of degree at least $1$. A **primitive zero of a form** is a primitive point $a$ with $f(a) = 0$. A primitive zero modulo $\pi^m$ is a primitive point with $f(a) \equiv 0 \pmod{\pi^m}$.
 :::
 
+::: lean def:lhen-primitive
+:::
+
 Every nonzero zero of a form in $K^n$ becomes primitive after division by a coordinate with the largest absolute value.
 
 ::: proposition prop:lhen-compactness (Congruences decide) {lean="none: the proof is long and is left to a later pass"}
@@ -52,7 +55,7 @@ Left: the $8$ zeros of $y^2 = x^3 + x + 1$ modulo $5$. Right: the $25$ points mo
 :::
 
 ::: example ex:lhen-node (A singular point)
-The equations $y^2 = x^3 + x^2$ and $y^2 = x^3 + x^2 + 5$ agree modulo $5$. They have $4$ zeros there, the three smooth ones $(3, \pm1)$ and $(4, 0)$ and the singular one $(0, 0)$. Over $(0, 0)$ the first equation has all $25$ lifts as zeros modulo $25$, and $225$ zeros modulo $125$. The second has none, since for $x = 5s$ and $y = 5t$ the two sides differ by $5$ modulo $25$ (@fig:lhen-node). Over a singular zero the number of lifts depends on the next digits of the coefficients. A zero modulo $\pi$ gives no conclusion there.
+The equations $y^2 = x^3 + x^2$ and $y^2 = x^3 + x^2 + 5$ agree modulo $5$. They have $4$ zeros there, the three smooth ones $(3, \pm1)$ and $(4, 0)$ and the singular one $(0, 0)$. Over $(0, 0)$ the first equation has all $25$ lifts as zeros modulo $25$, and $225$ zeros modulo $125$. The second has none over $(0, 0)$, since for $x = 5s$ and $y = 5t$ the two sides differ by $5$ modulo $25$ (@fig:lhen-node). Over a singular zero the number of lifts depends on the next digits of the coefficients. A zero modulo $\pi$ gives no conclusion there.
 :::
 
 ::: figure fig:lhen-node {fig=t5-lhen-node width=0.95}

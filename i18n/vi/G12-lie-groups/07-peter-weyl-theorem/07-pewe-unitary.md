@@ -1,7 +1,7 @@
 ---
 title: "Biểu diễn unita"
 source: content/G12-lie-groups/07-peter-weyl-theorem/07-pewe-unitary.md
-source_hash: "d89bbacd"
+source_hash: "daf7bba9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $L^2(G)$ là một tổng của các biểu diễn có số chiều hữu hạn.
 
 ::: definition def:pewe-unitary (Biểu diễn unita)
 Một [biểu diễn unita]{.idx} của $G$ trên một không gian Hilbert $H$ là một đồng cấu từ $G$ vào nhóm các toán tử unita của $H$ sao cho $g \mapsto gv$ liên tục với mỗi $v \in H$.
+:::
+
+::: lean def:pewe-unitary
 :::
 
 Đòi hỏi tính liên tục theo chuẩn toán tử là quá nhiều. Trong biểu diễn chính quy của đường tròn, cho $a = e^{i\pi/m}$. Khi đó $R_a$ đưa $e^{imt}$ đến số đối của nó, nên $\lVert R_a - I \rVert = 2$, mặc dù $a \to 1$ khi $m \to \infty$.
@@ -42,7 +45,7 @@ Cho $H$ là một biểu diễn unita của một nhóm compact $G$ trên một 
 
 $H$ khả li, nên có một dãy $s_1, s_2, \dots$ trong $S$ trù mật trong $H$. Mỗi $s_n$ nằm trong một không gian con bất biến hữu hạn chiều $F_n$. Cho $E_0 = \{0\}$ và $E_n = F_1 + \dots + F_n$. Phần bù trực giao của $E_{n-1}$ trong $E_n$ là một không gian con bất biến có số chiều hữu hạn, nên nó là một tổng trực giao của các không gian con bất khả quy (@sec:pewe-orthogonality). Tất cả các không gian con này với $n = 1, 2, \dots$ đôi một trực giao, và các tổng hữu hạn của chúng chứa mỗi $s_n$.
 
-2\. Cho $H_1, H_2, \dots$ là các không gian con ấy, và cho $S \colon V \to H$ là một $G$-ánh xạ. Hợp thành của nó với phép chiếu lên $H_j$ là một $G$-ánh xạ. Theo bổ đề Schur, hợp thành này là $0$ nếu $H_j \not\cong V$, và là tích $c_jS_j$ của một số và một phép đẳng cự cố định $S_j \colon V \to H_j$ nếu $H_j \cong V$. Vậy $\lVert Sv \rVert^2 = \sum_j |c_j|^2\lVert v \rVert^2$. Nếu có hữu hạn $j$ như vậy thì các số $c_j$ là tùy ý, và số chiều là số các chỉ số đó. Nếu có vô hạn thì các $S_j$ độc lập tuyến tính, và số chiều là vô hạn.
+2\. Cho $H_1, H_2, \dots$ là các không gian con ấy, và cho $T \colon V \to H$ là một $G$-ánh xạ. Hợp thành của nó với phép chiếu lên $H_j$ là một $G$-ánh xạ. Theo bổ đề Schur, hợp thành này là $0$ nếu $H_j \not\cong V$, và là tích $c_jS_j$ của một số và một phép đẳng cự cố định $S_j \colon V \to H_j$ nếu $H_j \cong V$. Vậy $\lVert Tv \rVert^2 = \sum_j |c_j|^2\lVert v \rVert^2$. Nếu có hữu hạn $j$ như vậy thì các số $c_j$ là tùy ý, và số chiều là số các chỉ số đó. Nếu có vô hạn thì các $S_j$ độc lập tuyến tính, và số chiều là vô hạn.
 :::
 
 Ta gọi số này là bội của $V$ trong $H$.

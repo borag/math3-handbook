@@ -8,6 +8,9 @@ Completeness was used in this chapter for one purpose, to make sequences converg
 Let $A$ be a commutative local ring with maximal ideal $\mathfrak{m}$ and residue field $k$. It is a **henselian ring** if for every monic $f \in A[x]$ each simple root of $\bar f$ in $k$ is the reduction of a root of $f$ in $A$. A nonarchimedean absolute value on a field $K$ is henselian if its valuation ring $\mathcal{O}_K$ is a henselian ring.
 :::
 
+::: lean def:lhen-henselian
+:::
+
 The lifted root is unique in every local ring. If $b$ and $b + h$ are roots with $h \in \mathfrak{m}$ and $f'(b)$ is a unit, then $0 = f(b + h) = h(f'(b) + gh)$ with $g \in A$, and the second factor is a unit.
 
 Every complete local ring is henselian by @prop:acmp-hensel of A7. The valuation ring of a complete field is henselian by @prop:lhen-newton, for a dense value group too. The ring $\mathbb{Z}_{(p)}$ is not henselian. The polynomial $x^2 + x + p$ has the simple roots $0$ and $-1$ modulo $p$. It has no rational root, because its discriminant $1 - 4p$ is negative.
@@ -62,7 +65,7 @@ The elements of $\mathbb{Q}_p$ that are algebraic over $\mathbb{Q}$ form a field
 
 Let $f \in A[x]$ be monic with a simple root modulo $p$. By @thm:padl-hensel it lifts to a root $\xi \in \mathbb{Z}_p$. The element $\xi$ is algebraic over $K_0$, and $K_0$ is algebraic over $\mathbb{Q}$, so $\xi$ is algebraic over $\mathbb{Q}$ and lies in $A$. So $A$ is henselian.
 
-There are only countably many algebraic elements, and $\mathbb{Z}_p$ is not countable. So $A \neq \mathbb{Z}_p$. The set $A$ contains $\mathbb{Z}$, which is dense in $\mathbb{Z}_p$. A complete subset would be closed and equal to $\mathbb{Z}_p$, so $A$ is not complete.
+There are only countably many algebraic elements, and $\mathbb{Z}_p$ is not countable. So $A \neq \mathbb{Z}_p$. The set $A$ contains $\mathbb{Z}$, which is dense in $\mathbb{Z}_p$. A complete subset that contains $\mathbb{Z}$ would be closed and equal to $\mathbb{Z}_p$, so $A$ is not complete.
 :::
 
 @fig:lhen-henselian compares three rings for $p = 7$. The ring $\mathbb{Z}_{(7)}$ contains the root of $3x - 1$, and only $A$ and $\mathbb{Z}_7$ contain the roots of $x^2 - 2$. The number $\sum_n 7^{n!}$ lies in $\mathbb{Z}_7$. It is not algebraic, by the argument of Liouville (@exr:lhen-liouville). So $A$ does not contain it.

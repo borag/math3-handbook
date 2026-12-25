@@ -32,7 +32,7 @@ Let $K$ be complete with a discrete valuation. Let $L/K$ be totally ramified of 
 :::
 
 ::: exercise exr:lunr-cubic-seven {level=2}
-Show that $x^3 - 2$ and $x^3 - 5$ define the same extension of $\mathbb{Q}_7$, and write $\sqrt[3]5$ with $\sqrt[3]2$. Do $x^3 - 7$ and $x^3 - 14$ define the same extension? How many extensions of degree $3$ has $\mathbb{Q}_7$?
+Show that $x^3 - 2$ and $x^3 - 5$ define the same extension of $\mathbb{Q}_7$, and write $\sqrt[3]5$ with $\sqrt[3]2$. Do $x^3 - 7$ and $x^3 - 14$ define the same extension? How many extensions of degree $3$ does $\mathbb{Q}_7$ have?
 :::
 
 ::: exercise exr:lunr-quartic-five {level=2}
@@ -84,6 +84,9 @@ Write a program for @alg:lunr-roots, or use the package. List the totally ramifi
 
 ::: exercise exr:lunr-lean-cube-roots {level=2 lean=true}
 Prove in Lean that $x^2 + x + 1$ is irreducible over $\mathbb{Q}_2$. Then the roots generate the unramified quadratic extension.
+:::
+
+::: lean exr:lunr-lean-cube-roots
 :::
 
 ## Talk about it

@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm cổ điển và tập kỳ dị"
 source: content/G12-lie-groups/08-maximal-tori/08-mtor-classical.md
-source_hash: "fe518d0b"
+source_hash: "3cd7c2cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Các nhóm $SO(2n+1)$ và $Sp(n)$ có cùng số chiều, cùng hạng và các 
 Cho $G$ là một nhóm Lie compact liên thông. Một **phần tử chính quy của nhóm compact** $G$ là một phần tử nằm trong đúng một xuyến tối đại của $G$. Các phần tử khác là [kỳ dị]{.idx}.
 :::
 
+::: lean def:mtor-regular
+:::
+
 ::: lemma lem:mtor-regular (Các phần tử chính quy của một xuyến) {lean="none: phát biểu dùng các nghiệm của một nhóm Lie compact, mà thư viện này chưa định nghĩa"}
 Với $x \in T$, các điều sau tương đương: $x$ chính quy; $e^\alpha(x) \ne 1$ với mọi $\alpha \in \Phi$; thành phần đơn vị của $Z_G(x)$ là $T$.
 :::
@@ -73,7 +76,7 @@ Theo @thm:mtor-conjugacy, mỗi phần tử kỳ dị là $gsg^{-1}$ với $s \i
 ::: example ex:mtor-singular (Hai tập kỳ dị)
 *$SU(2)$.* Ở đây $\alpha = 2\theta$ và $U_\alpha = \{I, -I\}$. Nhóm $S_\alpha$ tầm thường và $K_\alpha = G$. Vậy tập kỳ dị gồm hai điểm $\pm I$, và $0 = 3 - 3$.
 
-*$SU(3)$.* Với $\alpha = \theta_1 - \theta_2$, nhóm $U_\alpha$ gồm các ma trận $\operatorname{diag}(z, z, z^{-2})$. Nó là một đường tròn, và $K_\alpha \cong U(2)$. Không gian $G/K_\alpha$ là mặt phẳng xạ ảnh phức có số chiều $4$. Vậy các ma trận kỳ dị là các ma trận có một trị riêng kép, và chúng tạo thành một tập có số chiều $5 = 8 - 3$. Trong xuyến $T$, các phần tử kỳ dị tạo thành ba đường tròn (@fig:mtor-singular).
+*$SU(3)$.* Với $\alpha = \theta_1 - \theta_2$, nhóm $U_\alpha$ gồm các ma trận $\operatorname{diag}(z, z, z^{-2})$. Nó là một đường tròn, và $K_\alpha \cong U(2)$. Không gian $G/K_\alpha$ là mặt phẳng xạ ảnh phức có số chiều $4$. Vậy các ma trận kỳ dị là các ma trận có ít nhất hai trị riêng bằng nhau, và chúng tạo thành một tập có số chiều $5 = 8 - 3$. Trong xuyến $T$, các phần tử kỳ dị tạo thành ba đường tròn (@fig:mtor-singular).
 :::
 
 ::: figure fig:mtor-singular {fig=g12-mtor-singular width=0.95}

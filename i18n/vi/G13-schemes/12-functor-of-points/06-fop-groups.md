@@ -1,7 +1,7 @@
 ---
 title: "Lược đồ nhóm"
 source: content/G13-schemes/12-functor-of-points/06-fop-groups.md
-source_hash: "b470bf80"
+source_hash: "30710a84"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:fop-group-scheme (Lược đồ nhóm)
 Một **lược đồ nhóm** trên $S$ là một $S$-lược đồ $G$ cùng với một cấu trúc nhóm trên $G(T)$ với mỗi $S$-lược đồ $T$, sao cho các ánh xạ $G(T) \to G(T')$ là các đồng cấu. Một *đồng cấu của các lược đồ nhóm* $G \to H$ là một $S$-cấu xạ sao cho mọi ánh xạ $G(T) \to H(T)$ là đồng cấu nhóm.
+:::
+
+::: lean def:fop-group-scheme
 :::
 
 Theo bổ đề Yoneda, cho một cấu trúc như vậy cũng là cho ba cấu xạ. Các phép nhân $G(T) \times G(T) \to G(T)$ tạo thành một ánh xạ tự nhiên từ hàm tử của $G \times_S G$ đến $h_G$ (@eq:fpr-functor-base). Vậy chúng đến từ một cấu xạ $m : G \times_S G \to G$. Các phần tử đơn vị đến từ một cấu xạ $e : S \to G$, và các nghịch đảo đến từ một cấu xạ $G \to G$. Các luật của nhóm trở thành các đẳng thức giữa các cấu xạ, chẳng hạn $m \circ (m \times \operatorname{id}) = m \circ (\operatorname{id} \times m)$. Nếu $S = \operatorname{Spec} k$ thì theo @thm:fop-rings chỉ cần cho các nhóm $G(A)$ với các $k$-đại số $A$. Với $G = \operatorname{Spec} B$ afin, cấu xạ $m$ là một đồng cấu $B \to B \otimes_k B$.
@@ -35,7 +38,7 @@ Các điểm của không gian $\mathbb{G}_a = \mathbb{A}^1_k$ không có phép 
 
 Với một đồng cấu $f : G \to H$, các nhóm $\ker(G(T) \to H(T))$ là các giá trị của tích thớ $G \times_H S$ của $f$ và $e : S \to H$. Vậy hạt nhân của $f$ lại là một lược đồ nhóm. Nếu $H$ tách thì đó là thớ đóng của $f$ trên phần tử đơn vị.
 
-::: definition def:fop-mu (Các căn của đơn vị)
+::: definition def:fop-mu (Các căn của đơn vị) {lean="none: Mathlib có nhóm các căn của đơn vị của một vành, nhưng không có lược đồ"}
 Cho $n \ge 1$. **Lược đồ các căn bậc n của đơn vị** $\mu_n$ trên $S$ là hạt nhân của $\mathbb{G}_m \to \mathbb{G}_m$, $a \mapsto a^n$. Vậy
 $$ \mu_n(A) = \{ a \in A : a^n = 1 \} , \qquad \mu_n = \operatorname{Spec} k[x]/(x^n - 1) \quad\text{với } S = \operatorname{Spec} k . $$ {#eq:fop-mu}
 :::
@@ -62,7 +65,7 @@ Trên một trường đặc số $p$, lược đồ $\mu_p = \operatorname{Spec
 Cho $k$ là một trường đặc số $0$ và $G$ là một lược đồ nhóm kiểu hữu hạn địa phương trên $k$. Khi đó $G$ trơn trên $k$.
 :::
 
-Bạn có thể đọc một chứng minh trong [@stacksproject2026, Tag 047N]. Ý tưởng là các phép tịnh tiến dời $e$ đến mọi điểm khác, nên bó các vi phân là tự do, và trong đặc số $0$ một bó vi phân tự do cho tính trơn. Vậy một hệ phương trình đa thức trên $\mathbb{Q}$ có các nghiệm tạo thành một nhóm trong mọi $\mathbb{Q}$-đại số thì xác định một lược đồ trơn. Ta không phải tính một đạo hàm nào.
+Bạn có thể đọc một chứng minh trong [@stacksproject2026, Tag 047N]. Ý tưởng là sau khi đổi cơ sở lên một bao đóng đại số của $k$, các phép tịnh tiến dời $e$ đến mọi điểm đóng khác, nên bó các vi phân là tự do, và trong đặc số $0$ một bó vi phân tự do cho tính trơn. Vậy một hệ phương trình đa thức trên $\mathbb{Q}$ có các nghiệm tạo thành một nhóm trong mọi $\mathbb{Q}$-đại số thì xác định một lược đồ trơn. Ta không phải tính một đạo hàm nào.
 
 Không gian tiếp xúc $T_eG$ của một lược đồ nhóm trên $k$ là một không gian vectơ, và theo @ex:fop-tangent-groups nó gồm mọi ma trận với $\operatorname{GL}_n$. Hoán tử của các ma trận cũng đến từ nhóm, và nó làm cho $T_eG$ thành một đại số Lie (A9).
 

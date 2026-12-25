@@ -1,7 +1,7 @@
 ---
 title: "Gần một vị trí cân bằng"
 source: content/C8-classical-mechanics/04-small-oscillations/01-sosc-opening.md
-source_hash: "23d86641"
+source_hash: "03134963"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,9 +16,6 @@ Cho $(Q, L)$ là một hệ cơ học tự nhiên với $L = T - U$. Ma trận $
 Điểm $p \in Q$ là một vị trí cân bằng của $L = T - U$ khi và chỉ khi $p$ là một điểm tới hạn của $U$, tức là $dU(p) = 0$. Các không điểm của trường $Z$ là các điểm $(p, 0)$ với $dU(p) = 0$.
 :::
 
-::: lean prop:sosc-equilibria
-:::
-
 Bạn chứng minh điều này trong @exr:sosc-equilibria. Con lắc kép của @ex:lagm-double-pendulum có $U = -2\cos\theta_1 - \cos\theta_2$. Các điểm tới hạn có $\sin\theta_1 = \sin\theta_2 = 0$. Vậy có bốn vị trí cân bằng trên hình xuyến, với mỗi thanh hướng xuống hoặc hướng lên.
 
 ## Một cực tiểu là ổn định
@@ -27,9 +24,6 @@ Tính ổn định là một tính chất của trạng thái, nên nó nói v�
 
 ::: theorem thm:sosc-lagrange-dirichlet (Lagrange và Dirichlet)
 Nếu thế năng $U$ của một hệ cơ học tự nhiên có một cực tiểu địa phương ngặt tại $p$, thì $p$ là một vị trí cân bằng ổn định.
-:::
-
-::: lean thm:sosc-lagrange-dirichlet
 :::
 
 Đây là **định lý Lagrange-Dirichlet**. Ý tưởng là năng lượng là một [[lyapunov-function|hàm Lyapunov]] (@def:lyap-function). Lấy
@@ -58,13 +52,10 @@ Gần $0$ có các hằng số $c, C > 0$ với $2T \ge c\lVert v\rVert^2$, và 
 Cho $G$ là tập các điểm của $B_r$ với $V > 0$. Nó mở. Với $s > 0$ nhỏ và $x \ne 0$ bất kỳ, điểm $(sx, sx)$ nằm trong $G$, vì $V(sx, sx) = s^2\sum g_{ij}(sx)x^i x^j > 0$. Vậy mỗi hình cầu quanh $(0, 0)$ đều cắt $G$. Trên $G$ cả $V$ và $\dot{V}$ đều dương, và tại các điểm biên của $G$ trong $B_r$ ta có $V = 0$ do tính liên tục. Vậy $(0, 0)$ không ổn định.
 :::
 
-::: lean prop:sosc-maximum-unstable
-:::
-
 Con lắc kép với cả hai thanh hướng lên là không ổn định theo mệnh đề này. Tại hai vị trí cân bằng còn lại của nó, ma trận Hesse có một phần tử dương và một phần tử âm, và không kết quả nào áp dụng được. Mục 4.3 trở lại với chúng.
 
 ::: pitfall pit:sosc-converse (Điều mà định lý không nói)
-Cực tiểu phải là ngặt. Với $Q = \mathbb{R}$, $L = \frac12v^2$ và $U = 0$, mọi điểm đều là cực tiểu địa phương. Nhưng các chuyển động là $q = a + bt$, và với $b \ne 0$ chúng rời mọi lân cận. Vậy không điểm nào ổn định.
+Cực tiểu phải là ngặt. Với $Q = \mathbb{R}$, $L = \frac12v^2$ và $U = 0$, mọi điểm đều là cực tiểu địa phương. Nhưng các chuyển động là $q = a + bt$, và với $b \ne 0$ chúng rời mọi lân cận bị chặn. Vậy không điểm nào ổn định.
 
 Mệnh đề đảo là sai. Cho $U(q) = e^{-1/q^2}\cos(1/q)$ với $q \ne 0$ và $U(0) = 0$. Hàm này trơn, và nó nhận các giá trị âm ở gần $0$ tùy ý, nên $0$ không là một cực tiểu địa phương. Tuy vậy $0$ vẫn ổn định. Tại các điểm $\pm a$ với $a = 1/(2\pi k)$, $k \ge 1$, thế năng có giá trị $h = e^{-1/a^2}$, và $\lvert U\rvert \le h$ ở giữa chúng. Một chuyển động xuất phát ở giữa chúng với năng lượng nhỏ hơn $h$ không bao giờ đến $\pm a$, và $\frac12v^2 = E - U(q) < 2h$. Khi $k$ tăng, cả $a$ và $h$ đều tiến đến $0$.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Đa thức bậc bốn
 source: content/A5-galois-theory/10-computing-galois-groups/03-cgal-quartics.md
-source_hash: "421bb86e"
+source_hash: "b4ea0cd6"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $$ \theta_1 = \alpha_1\alpha_2 + \alpha_3\alpha_4, \qquad \theta_2 = \alpha_1\al
 **Giải thức bậc ba** của $f$ là $R = (x - \theta_1)(x - \theta_2)(x - \theta_3)$.
 :::
 
+::: lean def:cgal-resolvent-cubic
+:::
+
 Một hoán vị các nghiệm hoán vị ba cách ghép cặp, nên nó hoán vị các $\theta_i$. Vậy các hệ số của $R$ đối xứng theo các nghiệm, và theo @cor:splf-symmetric-roots, chúng nằm trong $K$. Khai triển chúng theo các đa thức đối xứng sơ cấp, ta được
 $$ R = x^3 - bx^2 + (ac - 4d)x - (a^2d - 4bd + c^2) . $$
 Với $x^4 + px^2 + qx + r$, đây là $x^3 - px^2 - 4rx + 4pr - q^2$. @exr:kumm-lagrange-quartic của Chương 8 đã gặp chính đa thức bậc ba này, với cùng các nghiệm, ở đó được viết là $p - \theta_i$ với các $\theta_i$ của @thm:kumm-quartic.
@@ -62,7 +65,7 @@ Mỗi $\sigma \in S_4$ hoán vị ba cách ghép cặp, và điều này cho m�
 Một đa thức bậc ba trong $K[x]$ có hai nghiệm trong $K$ thì có nghiệm thứ ba cũng trong $K$, vì tổng các nghiệm nằm trong $K$. Vậy ba trường hợp bao quát mọi $R$.
 :::
 
-Trường hợp 3 cần thêm một phép thử. Trong $C_4$, phần tử $(1324)^2 = (12)(34)$ chẵn, còn các phần tử cấp 4 khác lẻ.
+Trường hợp 3 cần thêm một phép thử. Trong $C_4$, phần tử $(1324)^2 = (12)(34)$ chẵn, còn hai phần tử cấp 4 thì lẻ.
 
 ::: proposition prop:cgal-c4-d4 (Phân biệt C4 với D4) {lean="none: phép thử dựa vào phép phân trường hợp cho nhóm của một đa thức bậc bốn, phần này được để lại cho một lượt sau"}
 Trong trường hợp 3 của @thm:cgal-quartic, cho $t \in K$ là nghiệm của $R$. Khi đó $\Delta$ không phải là một bình phương trong $K$. Gọi $u \in K$ là tốt nếu $u = 0$, hoặc $u$ là một bình phương trong $K$, hoặc $u\Delta$ là một bình phương trong $K$. Khi đó $G = C_4$ đúng khi $t^2 - 4d$ và $a^2 - 4(b - t)$ đều tốt. Điều này xảy ra đúng khi $f$ phân tích được trên $K(\sqrt\Delta)$.

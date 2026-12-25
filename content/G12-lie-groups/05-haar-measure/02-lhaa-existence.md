@@ -10,6 +10,9 @@ For $g \in G$ and $A \subseteq G$ let $gA = \{ ga : a \in A \}$ and $Ag = \{ ag 
 A **left Haar measure** on $G$ is a Radon measure $\mu \ne 0$ on $G$ with $\mu(gA) = \mu(A)$ for all $g \in G$ and all Borel sets $A$. A right Haar measure has $\mu(Ag) = \mu(A)$ instead.
 :::
 
+::: lean def:lhaa-left-haar
+:::
+
 This is the [[haar-measure|Haar measure]] of N6 for a Lie group. For a function this means $\int_G f(gx) \, d\mu(x) = \int_G f(x) \, d\mu(x)$ for each Borel function $f \ge 0$ and each $g \in G$. In $\mathbb{R}^n$ the group is commutative, and Lebesgue measure is an example.
 
 ::: example ex:lhaa-axb (The maps $ax + b$)
@@ -63,11 +66,14 @@ $$ \int_G f \, d\mu = \int_G \varphi \, d\mu \cdot \int_G \frac{f(y^{-1})}{D(y^{
 The last factor does not contain $\mu$. The same formula holds with $\nu$ in place of $\mu$. Since $\int\varphi \, d\mu > 0$ and $\int\varphi \, d\nu > 0$, we have $\int f \, d\nu = c\int f \, d\mu$ with $c = \int\varphi \, d\nu/\int\varphi \, d\mu$ for all $f$. So $\nu = c\mu$ by the uniqueness in @thm:rmk-riesz.
 :::
 
+::: lean thm:lhaa-haar
+:::
+
 N6 states the same theorem for all locally compact groups (@thm:rmk-haar). For them the existence needs another construction, because there are no forms.
 
 Why did no sign appear? The maps $L_g$ preserve $\omega$ and the orientation that it defines. A right translation can reverse this orientation, for example the one by a reflection in $O(2)$. But $|\omega|$ contains only absolute values, so such a map changes the measure by a positive factor. Section 5.3 finds this factor.
 
-From now on $\mu_G$ is a left Haar measure on $G$. If $G$ is compact, we choose the one with $\mu_G(G) = 1$. If $G$ is discrete and infinite, we take the number of the elements. In an integral over $G$ we also write $dg$ for $d\mu_G(g)$.
+From now on $\mu_G$ is a left Haar measure on $G$. If $G$ is compact, we choose the one with $\mu_G(G) = 1$. If $G$ is discrete and infinite, we take the counting measure. In an integral over $G$ we also write $dg$ for $d\mu_G(g)$.
 
 ::: check chk:lhaa-existence
 1. Where does the proof of part 2 use that the measures are σ-finite?

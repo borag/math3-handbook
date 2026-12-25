@@ -32,6 +32,9 @@ $$ \theta_1 = \alpha_1\alpha_2 + \alpha_3\alpha_4, \qquad \theta_2 = \alpha_1\al
 The **resolvent cubic** of $f$ is $R = (x - \theta_1)(x - \theta_2)(x - \theta_3)$.
 :::
 
+::: lean def:cgal-resolvent-cubic
+:::
+
 A permutation of the roots permutes the three pairings, so it permutes the $\theta_i$. So the coefficients of $R$ are symmetric in the roots, and by @cor:splf-symmetric-roots they lie in $K$. Expanding them in the elementary symmetric polynomials gives
 $$ R = x^3 - bx^2 + (ac - 4d)x - (a^2d - 4bd + c^2) . $$
 For $x^4 + px^2 + qx + r$ this is $x^3 - px^2 - 4rx + 4pr - q^2$. @exr:kumm-lagrange-quartic of Chapter 8 met the same cubic, with the same roots, written there as $p - \theta_i$ for the $\theta_i$ of @thm:kumm-quartic.
@@ -58,7 +61,7 @@ Each $\sigma \in S_4$ permutes the three pairings, and this gives a homomorphism
 A cubic in $K[x]$ with two roots in $K$ has its third root in $K$ too, since the sum of the roots lies in $K$. So the three cases cover every $R$.
 :::
 
-Case 3 needs one more test. In $C_4$ the element $(1324)^2 = (12)(34)$ is even, and the other elements of order 4 are odd.
+Case 3 needs one more test. In $C_4$ the element $(1324)^2 = (12)(34)$ is even, and the two elements of order 4 are odd.
 
 ::: proposition prop:cgal-c4-d4 (Telling C4 from D4) {lean="none: the test rests on the case analysis of the group of a quartic, which is left to a later pass"}
 In case 3 of @thm:cgal-quartic, let $t \in K$ be the root of $R$. Then $\Delta$ is not a square in $K$. Call $u \in K$ good if $u = 0$, or $u$ is a square in $K$, or $u\Delta$ is a square in $K$. Then $G = C_4$ exactly when $t^2 - 4d$ and $a^2 - 4(b - t)$ are both good. This happens exactly when $f$ factors over $K(\sqrt\Delta)$.

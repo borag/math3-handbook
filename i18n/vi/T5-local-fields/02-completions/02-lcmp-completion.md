@@ -1,7 +1,7 @@
 ---
 title: "Phép bổ sung đầy đủ giữ lại những gì"
 source: content/T5-local-fields/02-completions/02-lcmp-completion.md
-source_hash: "133615b8"
+source_hash: "649de74d"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ Giả sử $a_n \to x$ và $b_n \to y$. Khi đó $a_n + b_n \to x + y$ và $a_nb
 Theo cách dựng, ảnh nằm trong bao đóng của $\sigma(K)$. Vì $\hat\sigma$ bảo toàn khoảng cách, ảnh là một không gian đầy đủ, nên nó đóng trong $L$. Nó chứa $\sigma(K)$, nên nó là toàn bộ bao đóng.
 :::
 
+::: lean prop:lcmp-extension
+:::
+
 ::: corollary cor:lcmp-recognize (Cách nhận ra một bổ sung đầy đủ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $L$ là một trường đầy đủ và $K$ là một trường con trù mật, với giá trị tuyệt đối của $L$. Khi đó phép bao hàm thác triển thành một đẳng cấu $\hat K \cong L$ bảo toàn giá trị tuyệt đối.
 :::
@@ -70,7 +73,7 @@ Theo bổ đề Hensel, đa thức $x^2 + 1$ có hai nghiệm trong $\mathbb{Q}_
 Trong cả hai trường hợp, ảnh chứa tập trù mật $\mathbb{Q}$. Theo @cor:lcmp-recognize, bổ sung đầy đủ của $\mathbb{Q}(i)$ cả hai lần đều là $\mathbb{Q}_5$. Hai chỗ có các bổ sung đầy đủ đẳng cấu với nhau, nhưng chúng đến từ hai ánh xạ khác nhau vào cùng một trường.
 :::
 
-::: pitfall pit:lcmp-abstract (Một đẳng cấu trường là chưa đủ)
+::: pitfall pit:lcmp-abstract (Một phép nhúng trường là chưa đủ)
 @prop:lcmp-extension cần điều kiện $\lvert \sigma(x) \rvert = \lvert x \rvert$, hoặc ít nhất là $\sigma$ liên tục. Phép bao hàm $\mathbb{Q} \to \mathbb{R}$ là một đồng cấu trường, và $\mathbb{R}$ đầy đủ. Với giá trị tuyệt đối 5-adic trên $\mathbb{Q}$, nó không thác triển được thành một ánh xạ liên tục $\mathbb{Q}_5 \to \mathbb{R}$. Các số $5^n$ tiến tới 0 trong $\mathbb{Q}_5$, còn ảnh của chúng thì không.
 :::
 

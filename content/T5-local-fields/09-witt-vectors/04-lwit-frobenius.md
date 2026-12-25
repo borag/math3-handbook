@@ -9,6 +9,9 @@ The **Verschiebung** is the map
 $$ V: W(A) \to W(A) , \qquad V(x_0, x_1, x_2, \ldots) = (0, x_0, x_1, \ldots) . $$ {#eq:lwit-verschiebung}
 :::
 
+::: lean def:lwit-verschiebung
+:::
+
 The word is German for "shift". We have
 $$ w_0(Vx) = 0 , \qquad w_n(Vx) = \sum_{i = 1}^{n} p^ix_{i - 1}^{p^{n - i}} = p\,w_{n - 1}(x) \quad (n \geq 1) . $$ {#eq:lwit-ghost-v}
 For the shift to the left we need polynomials $f_n$ with $w_n(f_0, \dots, f_n) = w_{n + 1}(X_0, \dots, X_{n + 1})$.
@@ -29,7 +32,7 @@ The map $F: W(A) \to W(A)$ with $F(x) = (f_0(x), f_1(x), \ldots)$ is called the 
 $$ [a] = (a, 0, 0, \ldots) \in W(A) , \qquad w_n([a]) = a^{p^n} . $$ {#eq:lwit-teichmuller}
 Later we will see that for $W(\mathbb{F}_p) = \mathbb{Z}_p$ this is the Teichmüller representative.
 
-::: proposition prop:lwit-frobenius (Rules for F, V and [a])
+::: proposition prop:lwit-frobenius (Rules for F, V and [a]) {lean="none: this library has stated only two of the rules in part 2"}
 Let $A$ be a ring, $x, y \in W(A)$ and $a, b \in A$.
 
 1. $F$ is a ring homomorphism, and $V$ is a homomorphism of additive groups. Both commute with $W(h)$ for each homomorphism $h$ of rings.
@@ -88,7 +91,7 @@ is a chain of ideals with intersection $0$. The quotient $V^nW(A)/V^{n + 1}W(A)$
 The ideals $V^nW(A)$ as nested boxes for $n = 0, 1, 2, 3$. Each step has the quotient $A$ as an additive group. The brackets show the rings $W_1(A) = A$, $W_2(A)$ and $W_3(A)$ as quotients of $W(A)$.
 :::
 
-The product with $x \in W(A)$ on the quotient $V^nW(A)/V^{n + 1}W(A)$ is not the product with $x_0$. From $x\,V^n(y) = V^n(F^n(x)y)$ we see that it is the product with $w_n(x)$, which is $x_0^{p^n}$ if $pA = 0$.
+The product with $x \in W(A)$ on the quotient $V^nW(A)/V^{n + 1}W(A)$ is in general not the product with $x_0$. From $x\,V^n(y) = V^n(F^n(x)y)$ we see that it is the product with $w_n(x)$, which is $x_0^{p^n}$ if $pA = 0$.
 
 In terms of @eq:lwit-expansion each vector is $x = \sum_{i \geq 0} V^i[x_i]$. The sum is infinite, and it means that $x$ and the partial sum up to $i = n - 1$ differ by an element of $V^nW(A)$ for each $n$.
 

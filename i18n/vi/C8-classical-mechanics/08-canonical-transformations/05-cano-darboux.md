@@ -1,7 +1,7 @@
 ---
 title: "Định lý Darboux"
 source: content/C8-classical-mechanics/08-canonical-transformations/05-cano-darboux.md
-source_hash: "e9c3ab44"
+source_hash: "e612aadd"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ X = x , \qquad Y(x, y) = \int_{y_0}^yf(x, s)\,ds $$ {#eq:cano-darboux-planar}
 là các tọa độ chính tắc trên $R$: ánh xạ $(X, Y)$ là một vi phôi từ $R$ lên một tập mở, và $dX \wedge dY = \sigma$.
 :::
 
+::: lean prop:cano-darboux-planar
+:::
+
 Bạn chứng minh điều này trong @exr:cano-darboux-planar. Tích phân ở lại trong $R$, và đó là lý do ta lấy một hình chữ nhật. Trong một $U$ tổng quát, đoạn thẳng đứng từ $(x, y_0)$ đến $(x, y)$ có thể ra khỏi $U$.
 
 ::: example ex:cano-darboux-planar (Các dải diện tích thẳng)
@@ -38,7 +41,7 @@ Trên mặt cầu đơn vị, dùng kinh độ $\varphi$ và vĩ độ $\beta$, 
 
 ## Định lý tổng quát
 
-::: theorem thm:cano-darboux (Định lý Darboux)
+::: theorem thm:cano-darboux (Định lý Darboux) {lean="none: Mathlib không có định lý Darboux, và ở đây sách chỉ cho ý tưởng của chứng minh"}
 Cho $\omega$ là một $2$-dạng đóng không suy biến trên một đa tạp $N$ có số chiều $2n$. Khi đó mỗi điểm của $N$ có một lân cận với các tọa độ chính tắc, tức là một bản đồ với $\omega = \sum_i dq^i \wedge dp_i$.
 :::
 

@@ -20,6 +20,9 @@ $k((t))$ is a complete field with a discrete valuation. Its ring of integers is 
 *The completion.* A polynomial $g \neq 0$ in $k[t]$ has the same order at 0 as a polynomial and as a series. So the inclusion $k[t] \to k((t))$ extends to an embedding of $k(t)$ that keeps the absolute value of the place $t$. The sums $\sum_{m \leq i \leq n} a_it^i$ are in $k(t)$ and converge to $\sum_{i \geq m} a_it^i$. So $k(t)$ is dense, and @cor:lcmp-recognize gives the claim.
 :::
 
+::: lean prop:lcmp-laurent-field
+:::
+
 Here $S = k$ is a set of representatives that is a field. The expansion of @thm:lcmp-expansion in $\pi = t$ is the series itself, and digits are added and multiplied without carries.
 
 ## The other places
@@ -33,7 +36,7 @@ Let $x = \frac{1}{1 - t}$ in $k(t)$. At $t = 0$ it is $1 + t + t^2 + \cdots$ At 
 At a place of a monic irreducible polynomial $P$ of degree $d > 1$ the digits are the polynomials of degree less than $d$, and they do have carries, as in @ex:lcmp-f9. In that example one can choose better digits.
 
 ::: example ex:lcmp-better-digits (The field $\mathbb{F}_9$ inside a completion)
-Let $K$ be the completion of $\mathbb{F}_3(t)$ at $P = t^2 + 1$. The rule of @sec:lcmp-opening finds a square root $w \in \mathbb{F}_3[[P]]$ of $1 - P$ with constant term 1, because 2 is invertible in $\mathbb{F}_3$. Its first terms are $w = 1 + P + P^2 + \cdots$ Put $\iota = \frac tw$. Then
+Let $K$ be the completion of $\mathbb{F}_3(t)$ at $P = t^2 + 1$. The rule of @sec:lcmp-opening finds a square root $w \in \mathbb{F}_3[[P]]$ of $1 - P$ with constant term 1, because 2 is invertible in $\mathbb{F}_3$. Its first terms are $w = 1 + P + P^2 + 2P^3 + \cdots$. Put $\iota = \frac tw$. Then
 $$ \iota^2 = \frac{t^2}{w^2} = \frac{P - 1}{1 - P} = -1 . $$
 So $K$ contains the field $\mathbb{F}_3(\iota) = \mathbb{F}_9$. Its nine elements $a + b\iota$ are a set of representatives, since $\iota \equiv t \pmod P$. With these digits there are no carries, and $K = \mathbb{F}_9((P))$. Chapter 4 proves that such a choice exists for each complete field of characteristic $p$ with a discrete valuation and a finite residue field.
 :::

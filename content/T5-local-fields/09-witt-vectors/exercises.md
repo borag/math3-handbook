@@ -39,7 +39,7 @@ Let $pA = 0$.
 
 1. Show that $V^iW(A) \cdot V^jW(A) \subseteq V^{i + j}W(A)$.
 2. Show that $x \in W(A)$ is a unit if and only if $x_0$ is a unit of $A$.
-3. How many units has $W_n(\mathbb{F}_q)$?
+3. How many units does $W_n(\mathbb{F}_q)$ have?
 :::
 
 ::: exercise exr:lwit-v-additive {level=2}
@@ -95,6 +95,9 @@ Compute $S_0, \dots, S_4$ for $p = 2$. Count the terms and find the largest abso
 
 ::: exercise exr:lwit-lean {level=2 lean=true}
 In Lean with Mathlib, state that `WittVector p (ZMod p)` and `ℤ_[p]` are isomorphic rings, and prove it with `WittVector.equiv`. Then prove that this isomorphism takes `verschiebung x` to `p` times the image of `x`.
+:::
+
+::: lean exr:lwit-lean
 :::
 
 ## Talk about it

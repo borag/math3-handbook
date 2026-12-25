@@ -12,9 +12,6 @@ Let $(Q, L)$ be a natural mechanical system with $L = T - U$. The matrix $(g_{ij
 The point $p \in Q$ is an equilibrium of $L = T - U$ exactly when $p$ is a critical point of $U$, that is $dU(p) = 0$. The zeros of the field $Z$ are the points $(p, 0)$ with $dU(p) = 0$.
 :::
 
-::: lean prop:sosc-equilibria
-:::
-
 You prove this in @exr:sosc-equilibria. The double pendulum of @ex:lagm-double-pendulum has $U = -2\cos\theta_1 - \cos\theta_2$. The critical points have $\sin\theta_1 = \sin\theta_2 = 0$. So there are four equilibria on the torus, with each rod down or up.
 
 ## A minimum is stable
@@ -23,9 +20,6 @@ Stability is a property of the state, so it speaks about the position and the ve
 
 ::: theorem thm:sosc-lagrange-dirichlet (Lagrange and Dirichlet)
 If the potential energy $U$ of a natural mechanical system has a strict local minimum at $p$, then $p$ is a stable equilibrium.
-:::
-
-::: lean thm:sosc-lagrange-dirichlet
 :::
 
 This is the **Lagrange-Dirichlet theorem**. The idea is that the energy is a [[lyapunov-function|Lyapunov function]] (@def:lyap-function). Take
@@ -54,13 +48,10 @@ Near $0$ there are constants $c, C > 0$ with $2T \ge c\lVert v\rVert^2$, and the
 Let $G$ be the set of the points of $B_r$ with $V > 0$. It is open. For small $s > 0$ and any $x \ne 0$ the point $(sx, sx)$ lies in $G$, since $V(sx, sx) = s^2\sum g_{ij}(sx)x^i x^j > 0$. So each ball about $(0, 0)$ meets $G$. On $G$ both $V$ and $\dot{V}$ are positive, and at the boundary points of $G$ in $B_r$ we have $V = 0$ by continuity. So $(0, 0)$ is unstable.
 :::
 
-::: lean prop:sosc-maximum-unstable
-:::
-
 The double pendulum with both rods up is unstable by this proposition. At its other two equilibria the Hessian has one positive and one negative entry, and neither result applies. Section 4.3 comes back to them.
 
 ::: pitfall pit:sosc-converse (What the theorem does not say)
-The minimum must be strict. For $Q = \mathbb{R}$, $L = \frac12v^2$ and $U = 0$, every point is a local minimum. But the motions are $q = a + bt$, and with $b \ne 0$ they leave every neighborhood. So no point is stable.
+The minimum must be strict. For $Q = \mathbb{R}$, $L = \frac12v^2$ and $U = 0$, every point is a local minimum. But the motions are $q = a + bt$, and with $b \ne 0$ they leave every bounded neighborhood. So no point is stable.
 
 The converse is false. Let $U(q) = e^{-1/q^2}\cos(1/q)$ for $q \ne 0$ and $U(0) = 0$. This function is smooth, and it takes negative values as near to $0$ as you like, so $0$ is not a local minimum. Still $0$ is stable. At the points $\pm a$ with $a = 1/(2\pi k)$, $k \ge 1$, the potential has the value $h = e^{-1/a^2}$, and $\lvert U\rvert \le h$ between them. A motion that starts between them with an energy less than $h$ never reaches $\pm a$, and $\frac12v^2 = E - U(q) < 2h$. As $k$ grows, both $a$ and $h$ tend to $0$.
 :::

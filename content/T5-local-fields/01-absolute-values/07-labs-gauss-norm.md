@@ -13,7 +13,7 @@ For $r = 1$ we write $\lVert g \rVert$, the largest size of a coefficient.
 ::: example ex:labs-gauss-two (The norms of $2x^2 + x + 2$)
 Let $K = \mathbb{Q}_2$ and $g = 2x^2 + x + 2$. The three terms have the sizes $\frac12$, $r$ and $\frac{r^2}{2}$. So
 $$ \lVert g \rVert_r = \begin{cases} \frac12 & \text{if } r \leq \frac12 , \\ r & \text{if } \frac12 \leq r \leq 2 , \\ \frac{r^2}{2} & \text{if } r \geq 2 . \end{cases} $$
-At $r = \frac12$ the terms $2$ and $x$ are equally large, and at $r = 2$ the terms $x$ and $2x^2$ are. For all other $r$ exactly one term is the largest. On a logarithmic scale the norm is a chain of three straight lines with the slopes $0$, $1$, $2$ (@fig:labs-gauss-norm).
+At $r = \frac12$ the terms $2$ and $x$ are equally large, and at $r = 2$ the terms $x$ and $2x^2$ are. For all other $r$ exactly one term is the largest. On a logarithmic scale the norm is a chain of three straight pieces with the slopes $0$, $1$, $2$ (@fig:labs-gauss-norm).
 :::
 
 ::: figure fig:labs-gauss-norm {fig=t5-labs-gauss-norm width=0.8}
@@ -30,6 +30,9 @@ Let $K$ be a nonarchimedean valued field and $r > 0$.
 1. We have $\lVert gh \rVert_r = \lVert g \rVert_r \lVert h \rVert_r$ and $\lVert g + h \rVert_r \leq \max(\lVert g \rVert_r, \lVert h \rVert_r)$ for all $g, h \in K[x]$. Hence $\bigl\lVert \frac gh \bigr\rVert_r = \frac{\lVert g \rVert_r}{\lVert h \rVert_r}$ is a well-defined nonarchimedean absolute value on $K(x)$. It extends the one of $K$, and $\lVert x \rVert_r = r$.
 2. Let $\lvert f \rvert'$ be a nonarchimedean absolute value on $K(x)$ that extends the one of $K$, with $\lvert x \rvert' \leq r$. Then $\lvert g \rvert' \leq \lVert g \rVert_r$ for all $g \in K[x]$.
 3. For $r = 1$ the residue field of $K(x)$ is $k(\bar x)$, where $k$ is the residue field of $K$, and $\bar x$ is transcendental over $k$.
+:::
+
+::: lean thm:labs-gauss-norm
 :::
 
 This absolute value is the **Gauss norm** for the radius $r$. Only the product rule needs an idea. The products in a coefficient of $gh$ could cancel. So we look for a coefficient in which one product is larger than all others.
@@ -60,6 +63,9 @@ Let $K$ be a nonarchimedean valued field, let $g \in \mathcal{O}_K[x]$ be monic,
 
 ::: proof
 A monic polynomial has a coefficient $1$, so $\lVert g_1 \rVert \geq 1$ and $\lVert g_2 \rVert \geq 1$. The product is $\lVert g \rVert = 1$. So both norms are $1$.
+:::
+
+::: lean cor:labs-monic-factors
 :::
 
 ::: pitfall pit:labs-max-points (The norm is not the largest value)

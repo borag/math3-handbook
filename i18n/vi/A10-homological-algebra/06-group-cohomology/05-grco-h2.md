@@ -1,7 +1,7 @@
 ---
 title: "Nhóm thứ hai và các mở rộng"
 source: content/A10-homological-algebra/06-group-cohomology/05-grco-h2.md
-source_hash: "118bdd10"
+source_hash: "66f84c08"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $A$ là một $G$-môđun. Một **mở rộng với hạt nhân abel** $A$ và nhóm thương $G$ là một nhóm $E$ với một dãy khớp
 $$ 1 \to A \to E \xrightarrow{\ \pi\ } G \to 1 $$ {#eq:grco-extension}
-sao cho $xax^{-1} = \pi(x)a$ với mọi $x \in E$ và $a \in A$. Vậy tác động của $G$ lên $A$ được cho trước, và $E$ phải cảm sinh nó. Như trong @def:sdp-split, ta gọi $E$ là một mở rộng của $A$ bởi $G$. Hai mở rộng $E$ và $E'$ là *tương đương* khi có một đẳng cấu $E \to E'$ là ánh xạ đồng nhất trên $A$ và trên $G$.
+sao cho $xax^{-1} = \pi(x)a$ với mọi $x \in E$ và $a \in A$. Vậy tác động của $G$ lên $A$ được cho trước, và $E$ phải cảm sinh nó. Như trong @def:sdp-split, ta gọi $E$ là một mở rộng của $A$ bởi $G$. Đây là thứ tự thường dùng của các từ này với nhóm. Trong @sec:exto-extensions và trong Chương 7, thứ tự là ngược lại: ở đó đối tượng đứng sau từ "bởi" là hạt nhân. Hai mở rộng $E$ và $E'$ là *tương đương* khi có một đẳng cấu $E \to E'$ là ánh xạ đồng nhất trên $A$ và trên $G$.
 
 Chọn một *lát cắt*: một phần tử $u(g) \in E$ với $\pi(u(g)) = g$ cho mỗi $g \in G$. Khi đó $u(g)u(h)$ và $u(gh)$ có cùng ảnh trong $G$. Vậy
 $$ u(g)u(h) = f(g, h) \, u(gh) $$ {#eq:grco-factor-set}
@@ -122,6 +122,9 @@ Cho $E$ là một nhóm hữu hạn có một nhóm con chuẩn tắc abel $A$ m
 
 ::: proof
 Cho $G = E/A$. Nó tác động lên $A$ bằng phép liên hợp, và $\lvert G \rvert$ nguyên tố cùng nhau với $\lvert A \rvert$. Vậy phép nhân với $\lvert G \rvert$ là song ánh trên $A$, và $H^2(G, A) = 0$ và $H^1(G, A) = 0$. Theo @thm:grco-extensions, mở rộng chẻ ra, nên $E \cong A \rtimes G$. Theo @thm:grco-complements, mọi phần bù đều liên hợp với nhau.
+:::
+
+::: lean thm:grco-schur-zassenhaus
 :::
 
 A3 chứng minh rằng có một phần bù ngay cả khi hạt nhân không abel (@thm:sdp-schur-zassenhaus). Phần mới là các phần bù liên hợp với nhau, và cả hai phần đến từ cùng một giá trị trung bình. @exr:grco-coprime đi từ trường hợp abel đến mọi hạt nhân cho phần bù, và đến các hạt nhân giải được cho tính liên hợp.

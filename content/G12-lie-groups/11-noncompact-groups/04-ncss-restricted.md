@@ -8,6 +8,9 @@ For $X \in \mathfrak{p}$ the map $\operatorname{ad} X$ is symmetric for $\kappa_
 Let $\mathfrak{a}$ be a maximal abelian subspace of $\mathfrak{p}$. For a linear form $\alpha$ on $\mathfrak{a}$ let $\mathfrak{g}_\alpha$ be the space of the $X \in \mathfrak{g}$ with $[H, X] = \alpha(H)X$ for all $H \in \mathfrak{a}$. A form $\alpha \ne 0$ with $\mathfrak{g}_\alpha \ne 0$ is a **restricted root**, and $m_\alpha = \dim\mathfrak{g}_\alpha$ is its *multiplicity*. The set of the restricted roots is $\Phi$.
 :::
 
+::: lean def:ncss-restricted-roots
+:::
+
 ::: example ex:ncss-roots-sln (The group $SL(n, \mathbb{R})$)
 Here $\mathfrak{a}$ is the space of the diagonal matrices $H = \operatorname{diag}(t_1, \dots, t_n)$ of trace $0$. As $[H, E_{ij}] = (t_i - t_j)E_{ij}$, the restricted roots are $t_i - t_j$ for $i \ne j$, all with multiplicity $1$. They form the system $A_{n - 1}$. For $SL(n, \mathbb{C})$ the space $\mathfrak{a}$ is the same, but $E_{ij}$ and $iE_{ij}$ span $\mathfrak{g}_\alpha$ over $\mathbb{R}$, so $m_\alpha = 2$.
 :::
@@ -54,6 +57,9 @@ For part 1 take $Z = 0$ in @lem:ncss-maximum. For part 2 choose a maximal abelia
 The **real rank** of $\mathfrak{g}$, and of $G$, is $\dim\mathfrak{a}$.
 :::
 
+::: lean def:ncss-real-rank
+:::
+
 It depends only on $\mathfrak{g}$, by @thm:ncss-a-conjugate and @thm:ncss-conjugate. It is $0$ exactly if $\mathfrak{p} = 0$, so exactly if $\mathfrak{g}$ is compact.
 
 ## A root system {#sec:ncss-root-system}
@@ -77,7 +83,7 @@ Let $\mathfrak{a} \ne 0$.
 
 *Part 2.* If $\alpha \in \Phi$ is not in $\Phi_0$, then $\frac12\alpha \in \Phi$, and $\frac14\alpha \notin \Phi$ by part 1. So $\frac12\alpha \in \Phi_0$, and it has the same reflection. Hence $\Phi_0$ spans $\mathfrak{a}^*$ and gives the same $W$. By part 1 it is finite, $s_\alpha$ keeps it, and the integers are there. If $\alpha$ and $c\alpha$ are in $\Phi_0$, then $c = \pm1$.
 
-*Part 3, the image contains $W$.* The kernel of the action of $N_K(\mathfrak{a})$ is $Z_K(\mathfrak{a})$, and the image contains all $s_\alpha$. We must show that the image $w$ of each $k \in N_K(\mathfrak{a})$ lies in $W$. It permutes $\Phi$, so it permutes the chambers of $\Phi_0$ in $\mathfrak{a}$. The group $W$ acts transitively on the chambers (@thm:wgrp-regular). So we may multiply $k$ by elements $k_\alpha$ and assume that $w$ keeps a chamber $\mathfrak{a}^+$. We show that then $w = 1$. The set $\Phi$ is finite and spans $\mathfrak{a}^*$, so $w$ has a finite order $r$. Take a point $H$ of the convex cone $\mathfrak{a}^+$. Then $H_0 = \sum_{j = 1}^r w^jH$ lies in $\mathfrak{a}^+$ and $\operatorname{Ad}(k)H_0 = H_0$.
+*Part 3, the image is $W$.* The kernel of the action of $N_K(\mathfrak{a})$ is $Z_K(\mathfrak{a})$, and the image contains all $s_\alpha$. We must show that the image $w$ of each $k \in N_K(\mathfrak{a})$ lies in $W$. It permutes $\Phi$, so it permutes the chambers of $\Phi_0$ in $\mathfrak{a}$. The group $W$ acts transitively on the chambers (@thm:wgrp-regular). So we may multiply $k$ by elements $k_\alpha$ and assume that $w$ keeps a chamber $\mathfrak{a}^+$. We show that then $w = 1$. The set $\Phi$ is finite and spans $\mathfrak{a}^*$, so $w$ has a finite order $r$. Take a point $H$ of the convex cone $\mathfrak{a}^+$. Then $H_0 = \sum_{j = 1}^r w^jH$ lies in $\mathfrak{a}^+$ and $\operatorname{Ad}(k)H_0 = H_0$.
 
 *The torus.* The space $\mathfrak{u} = \mathfrak{k} \oplus i\mathfrak{p}$ is a real Lie algebra in $\mathfrak{g}_{\mathbb{C}}$, and $\kappa$ is negative definite on it. Let $U$ be the identity component of $\operatorname{Aut}(\mathfrak{u})$. It is a closed subgroup of an orthogonal group, so it is compact, and its Lie algebra is $\operatorname{ad}\mathfrak{u}$. The connected group $\operatorname{Ad}(K)$ acts on $\mathfrak{g}_{\mathbb{C}}$ and keeps $\mathfrak{u}$, so it acts on $\mathfrak{u}$ by elements of $U$. The closure $S$ of the group $\{e^{t\operatorname{ad} iH_0}\}$ in $U$ is a torus, and $\operatorname{Ad}(k)$ commutes with it. By @thm:mtor-centralizer the centralizer $Z_U(S)$ is connected. Its Lie algebra is $\operatorname{ad}$ of the space of all $X \in \mathfrak{u}$ with $[H_0, X] = 0$. As $H_0$ is regular, this space is $\mathfrak{m} \oplus i\mathfrak{a}$, and it commutes with $\mathfrak{a}$. So each element of $Z_U(S)$ fixes each point of $i\mathfrak{a}$. In particular $w = 1$.
 :::

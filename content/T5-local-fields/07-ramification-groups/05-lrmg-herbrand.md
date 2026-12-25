@@ -37,6 +37,9 @@ The **Herbrand function** of $L/K$ is
 $$ \varphi_{L/K}(u) = \int_0^u \frac{dt}{[G_0 : G_t]} \quad (u \geq 0) , \qquad \varphi_{L/K}(u) = u \quad (-1 \leq u \leq 0) . $$ {#eq:lrmg-herbrand}
 :::
 
+::: lean def:lrmg-herbrand
+:::
+
 For $-1 < t \leq 0$ we have $G_t = G_0$, so both parts use the same integrand. The function is continuous and strictly increasing, and its slope only becomes smaller. It maps $[-1, \infty)$ onto $[-1, \infty)$, because the slope is at least $\frac1{\lvert G_0 \rvert}$. For a whole number $m \geq 0$ we have
 $$ \varphi_{L/K}(m) = \frac1{\lvert G_0 \rvert} \bigl( \lvert G_1 \rvert + \lvert G_2 \rvert + \dots + \lvert G_m \rvert \bigr) . $$ {#eq:lrmg-herbrand-sum}
 We write $\psi_{L/K}$ for the inverse function. Do not mix $\varphi_{L/K}$ with Euler's function $\varphi(m)$ or with a Frobenius automorphism: this one always carries the name of an extension.
@@ -88,7 +91,7 @@ By Herbrand's theorem $(G/H)_w \cong G_u/(G_u \cap H) = G_u/H_u$. So the product
 :::
 
 ::: check chk:lrmg-herbrand
-1. Compute $\varphi_{L/M}$ for $L = \mathbb{Q}_2(\zeta_8)$ and $M = \mathbb{Q}_2(i)$. Which number has the image of $G_1$ in $\operatorname{Gal}(M/\mathbb{Q}_2)$?
+1. Compute $\varphi_{L/M}$ for $L = \mathbb{Q}_2(\zeta_8)$ and $M = \mathbb{Q}_2(i)$. Which number does the image of $G_1$ in $\operatorname{Gal}(M/\mathbb{Q}_2)$ have?
 2. Let $L/M$ be tame with $e(L/M) = e'$. What is $\varphi_{L/M}(u)$ for $u \geq 0$?
 3. Check @eq:lrmg-quotient-sum for $L = \mathbb{Q}_3(\zeta_9)$, $M = \mathbb{Q}_3(\zeta_3)$ and the nontrivial $s$.
 :::

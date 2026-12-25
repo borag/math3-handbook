@@ -1,7 +1,7 @@
 ---
 title: "Độ đo Haar trái"
 source: content/G12-lie-groups/05-haar-measure/02-lhaa-existence.md
-source_hash: "a1fe573f"
+source_hash: "0dac4e95"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Với $g \in G$ và $A \subseteq G$, cho $gA = \{ ga : a \in A \}$ và $Ag = \{ 
 
 ::: definition def:lhaa-left-haar (Độ đo Haar trái và phải)
 Một **độ đo Haar trái** trên $G$ là một độ đo Radon $\mu \ne 0$ trên $G$ với $\mu(gA) = \mu(A)$ với mọi $g \in G$ và mọi tập Borel $A$. Một độ đo Haar phải thì thay vào đó có $\mu(Ag) = \mu(A)$.
+:::
+
+::: lean def:lhaa-left-haar
 :::
 
 Đó là [[haar-measure|độ đo Haar]] của N6 cho một nhóm Lie. Với một hàm, điều này nghĩa là $\int_G f(gx) \, d\mu(x) = \int_G f(x) \, d\mu(x)$ với mỗi hàm Borel $f \ge 0$ và mỗi $g \in G$. Trong $\mathbb{R}^n$, nhóm giao hoán, và độ đo Lebesgue là một ví dụ.
@@ -67,11 +70,14 @@ $$ \int_G f \, d\mu = \int_G \varphi \, d\mu \cdot \int_G \frac{f(y^{-1})}{D(y^{
 Nhân tử cuối không chứa $\mu$. Cùng công thức đó đúng với $\nu$ thay cho $\mu$. Vì $\int\varphi \, d\mu > 0$ và $\int\varphi \, d\nu > 0$, ta có $\int f \, d\nu = c\int f \, d\mu$ với $c = \int\varphi \, d\nu/\int\varphi \, d\mu$ cho mọi $f$. Vậy $\nu = c\mu$ theo tính duy nhất trong @thm:rmk-riesz.
 :::
 
+::: lean thm:lhaa-haar
+:::
+
 N6 phát biểu cùng định lý này cho mọi nhóm compact địa phương (@thm:rmk-haar). Với các nhóm đó, sự tồn tại cần một cách dựng khác, vì không có các dạng.
 
 Vì sao không có dấu nào xuất hiện? Các ánh xạ $L_g$ bảo toàn $\omega$ và định hướng mà nó xác định. Một phép tịnh tiến phải có thể đảo ngược định hướng này, ví dụ phép tịnh tiến phải bởi một phép phản xạ trong $O(2)$. Nhưng $|\omega|$ chỉ chứa các giá trị tuyệt đối, nên một ánh xạ như vậy làm độ đo thay đổi với một nhân tử dương. Mục 5.3 tìm nhân tử này.
 
-Từ đây trở đi, $\mu_G$ là một độ đo Haar trái trên $G$. Nếu $G$ compact, ta chọn độ đo với $\mu_G(G) = 1$. Nếu $G$ rời rạc và vô hạn, ta lấy số phần tử. Trong một tích phân trên $G$, ta cũng viết $dg$ cho $d\mu_G(g)$.
+Từ đây trở đi, $\mu_G$ là một độ đo Haar trái trên $G$. Nếu $G$ compact, ta chọn độ đo với $\mu_G(G) = 1$. Nếu $G$ rời rạc và vô hạn, ta lấy độ đo đếm. Trong một tích phân trên $G$, ta cũng viết $dg$ cho $d\mu_G(g)$.
 
 ::: check chk:lhaa-existence
 1. Chứng minh của phần 2 dùng ở đâu việc các độ đo σ-hữu hạn?

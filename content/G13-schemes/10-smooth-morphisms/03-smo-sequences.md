@@ -6,7 +6,7 @@ title: Two exact sequences
 
 A chain of rings $A \to B \to C$ gives three modules of differentials. How are they related? The first sequence below is the chain rule. The second one describes a closed subscheme.
 
-::: theorem thm:smo-sequences (Two exact sequences)
+::: theorem thm:smo-sequences (Two exact sequences) {lean="none: this library has only the first exact sequence"}
 Let $A \to B \to C$ be homomorphisms of rings.
 
 1. The sequence of $C$-modules
@@ -37,11 +37,11 @@ So $D$ is an $A$-derivation $B \to J/J^2$ with $D(b) = b$ for $b \in J$. It give
 
 The kernel of the first kind is visible on the cusp itself. In $\Omega_{B/k}$ consider
 $$ \omega = 3y\,dx - 2x\,dy, \qquad y\,\omega = 3x^3dx - x(2y\,dy) = 3x^3dx - 3x^3dx = 0 . $$ {#eq:smo-torsion}
-Still, $\omega \neq 0$. Otherwise $(3y, -2x) = c\,(-3x^2, 2y)$ for some $c \in B$. In $k[t]$ this gives $c = -1/t$, from the second entry if $2 \neq 0$ in $k$ and from the first if $2 = 0$. But $-1/t \notin B$. So $\Omega_{B/k}$ has a torsion element, although $B$ is a domain. The map to $k(t) \otimes \Omega_{B/k}$ kills it.
+Still, $\omega \neq 0$. Otherwise $(3y, -2x) = c\,(-3x^2, 2y)$ for some $c \in B$. In $k(t)$ this gives $c = -1/t$, from the second entry if $2 \neq 0$ in $k$ and from the first if $2 = 0$. But $-1/t \notin B$. So $\Omega_{B/k}$ has a torsion element, although $B$ is a domain. The map to $k(t) \otimes \Omega_{B/k}$ kills it.
 
 ## Localization and base change
 
-::: proposition prop:smo-base-change (Localization and base change)
+::: proposition prop:smo-base-change (Localization and base change) {lean="none: this library has the base change in part 3, but not the localizations in parts 1 and 2"}
 Let $A \to B$ be a homomorphism of rings.
 
 1. Let $T$ be a multiplicative subset of $B$. Then $T^{-1}\Omega_{B/A} \to \Omega_{T^{-1}B/A}$ is an isomorphism.
