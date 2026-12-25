@@ -75,9 +75,9 @@ $3 : 4$ oranının değeri $\tfrac{3}{4} = 0.75$'tir. $7 : 2$ oranının değeri
 :::
 
 ::: solution exr:eqr-product-test
-1. Doğru: $3 \times 21 = 63$ ve $7 \times 9 = 63$.
-2. Yanlış: $4 \times 16 = 64$ ve $5 \times 12 = 60$.
-3. Doğru: $1.5 \times 8 = 12$ ve $2 \times 6 = 12$.
+1. Oluşturur: $3 \times 21 = 63$ ve $7 \times 9 = 63$.
+2. Oluşturmaz: $4 \times 16 = 64$ ve $5 \times 12 = 60$.
+3. Oluşturur: $1.5 \times 8 = 12$ ve $2 \times 6 = 12$.
 :::
 
 ::: solution exr:eqr-decimals

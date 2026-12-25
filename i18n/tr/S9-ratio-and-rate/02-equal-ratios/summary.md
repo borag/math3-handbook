@@ -14,7 +14,7 @@ reviewed_by: ""
 - Adım adım ilerleme yöntemi eksik değeri bulur: kolay sütunlar yapın ve istediğiniz sayıya ulaşmak için bu sütunları toplayın.
 - $a : b$ oranının değeri $\tfrac{a}{b}$'dir. İki oran, ancak ve ancak değerleri eşitse denktir.
 - Aynı sıradaki iki oranı karşılaştırmak için değerlerini karşılaştırın ya da bir terimi her ikisinde aynı yapın.
-- $a : b = c : d$ orantısı iki oranın eşit olduğunu söyler. Bu, ancak ve ancak $a \times d = b \times c$ ise doğrudur.
+- $a : b = c : d$ orantısı iki oranın eşit olduğunu söyler. İki oran, ancak ve ancak $a \times d = b \times c$ ise bir orantı oluşturur.
 - Eksik bir terimi bulmak için bir oran tablosundan, bilinen oranın değerinden ya da çarpım testinden yararlanın.
 
 ## Semboller

@@ -11,7 +11,7 @@ Bir telefondaki kedi fotoğrafı küçüktür ama fotoğraftaki kedi gerçek ked
 ## Ölçekli çizimler ve ölçekler
 
 ::: definition def:scl-drawing (Ölçekli çizim) {lean="none: the name of a kind of picture; the propositions of this chapter state the facts about the lengths"}
-**Ölçekli çizim**, bir nesnenin her uzunluğunu, gerçek uzunluğun aynı sayıyla çarpımı olarak gösteren çizimidir. Haritalar, oda planları ve gemi maketleri ölçekli çizimlerdir.
+**Ölçekli çizim**, bir nesnenin her uzunluğunu, gerçek uzunluğun aynı sayıyla çarpımı olarak gösteren çizimidir. Haritalar ve oda planları ölçekli çizimlerdir. Gemi maketleri de aynı biçimde, belli bir ölçekle yapılır.
 :::
 
 ::: definition def:scl-scale (Ölçek) {lean="none: school name for the ratio of two lengths; the propositions state the facts"}

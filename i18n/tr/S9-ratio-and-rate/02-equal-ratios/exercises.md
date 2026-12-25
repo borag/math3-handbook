@@ -49,11 +49,11 @@ Her oranın değerini kesir ve ondalık gösterim olarak bulun: $3 : 4$, $7 : 2$
 :::
 
 ::: exercise exr:eqr-product-test {level=1}
-Çarpım testini kullanarak her orantının doğru olup olmadığını söyleyin.
+Çarpım testini kullanarak iki oranın bir orantı oluşturup oluşturmadığını söyleyin.
 
-1. $3 : 7 = 9 : 21$.
-2. $4 : 5 = 12 : 16$.
-3. $1.5 : 2 = 6 : 8$.
+1. $3 : 7$ ve $9 : 21$.
+2. $4 : 5$ ve $12 : 16$.
+3. $1.5 : 2$ ve $6 : 8$.
 :::
 
 ::: exercise exr:eqr-decimals {level=2}

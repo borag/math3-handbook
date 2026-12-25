@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Mai'nin her zamanki şurubunda 5 bardak suya 3 bardak şurup konur. Okuldaki bir parti için büyük bir kâsesi var ve 40 bardak su kullanmak istiyor. Kaç bardak şurup koymalı? $3 : 5$ ile aynı karışım olan ? : 40 oranına ihtiyacı var. İki oranın eşit olduğunu söyleyen bir ifadenin kendine ait bir adı vardır.
+Mai, okuldaki bir parti için 5 bardak suya 3 bardak şurup koyduğu bir karışım hazırlıyor. Büyük bir kâsesi var ve 40 bardak su kullanmak istiyor. Kaç bardak şurup koymalı? $3 : 5$ ile aynı karışım olan ? : 40 oranına ihtiyacı var. İki oranın eşit olduğunu söyleyen bir ifadenin kendine ait bir adı vardır.
 
 ## İki eşit oran
 
@@ -14,39 +14,39 @@ Mai'nin her zamanki şurubunda 5 bardak suya 3 bardak şurup konur. Okuldaki bir
 İki oranın eşit olduğunu söyleyen $a : b = c : d$ ifadesine **orantı** denir. Bunu “$a$'nın $b$'ye oranı, $c$'nin $d$'ye oranına eşittir” diye okuruz.
 :::
 
-$2 : 3 = 4 : 6$ ifadesi bir orantıdır ve doğrudur. $2 : 3 = 4 : 5$ ifadesi de bir orantıdır ama yanlıştır, çünkü oranlar denk değildir. Mai'nin kâsesi, bir terimi eksik olan $3 : 5 = ? : 40$ orantısını verir. Görevi, bu orantıyı doğru yapan sayıyı bulmaktır.
+$2 : 3$ ve $4 : 6$ oranları denktir, bu yüzden bir orantı oluşturur: $2 : 3 = 4 : 6$. $2 : 3$ ve $4 : 5$ oranları ise denk değildir, bu yüzden bir orantı oluşturmaz. Mai'nin kâsesi, bir terimi eksik olan $3 : 5 = ? : 40$ orantısını verir. Görevi, iki oranı eşit yapan sayıyı bulmaktır.
 
 Bir orantıdaki dört sayının yerleri sabittir. $a : b = c : d$ içinde $a$ ve $c$ birinci niceliğin miktarlarıdır, $b$ ve $d$ ikinci niceliğin miktarlarıdır. $a$ şurupsa $c$ de şurup olmalıdır.
 
 ## Çarpımlarla bir test
 
-Bir orantıyı sınamanın hızlı bir yolu var. $2 : 3 = 4 : 6$ orantısına bakın. Birinci oranın ilk terimini ikinci oranın ikinci terimiyle çarpın: $2 \times 6 = 12$. Diğer iki terimi çarpın: $3 \times 4 = 12$. İki çarpım eşittir. @fig:eqr-cross bunları 12 kareden oluşan iki dikdörtgen olarak gösteriyor.
+İki oranın bir orantı oluşturup oluşturmadığını sınamanın hızlı bir yolu var. $2 : 3 = 4 : 6$ orantısına bakın. Birinci oranın ilk terimini ikinci oranın ikinci terimiyle çarpın: $2 \times 6 = 12$. Diğer iki terimi çarpın: $3 \times 4 = 12$. İki çarpım eşittir. @fig:eqr-cross bunları 12 kareden oluşan iki dikdörtgen olarak gösteriyor.
 
 ::: figure fig:eqr-cross {fig=s9-eqr-cross width=0.85}
 $2 : 3 = 4 : 6$ orantısının iki çarpımı. (a) 2'ye 6 boyutundaki dikdörtgen 12 kare içerir. (b) 3'e 4 boyutundaki dikdörtgen de 12 kare içerir.
 :::
 
 ::: proposition prop:eqr-products (Çarpım testi)
-$a$, $b$, $c$ ve $d$, 0'dan büyük sayılar olsun. O zaman $a : b = c : d$ orantısı, ancak ve ancak $a \times d = b \times c$ ise doğrudur.
+$a$, $b$, $c$ ve $d$, 0'dan büyük sayılar olsun. O zaman $a : b$ ve $c : d$ oranları, ancak ve ancak $a \times d = b \times c$ ise bir orantı oluşturur.
 :::
 
 ::: proof
-@prop:eqr-values gereğince orantı, ancak ve ancak değerler eşitse doğrudur: $\tfrac{a}{b} = \tfrac{c}{d}$. İki kesri de $b \times d$ ortak paydasıyla yazalım. $\tfrac{a}{b}$ kesrinin payını ve paydasını $d$ ile çarparsak $\tfrac{a \times d}{b \times d}$ bulunur. $\tfrac{c}{d}$ kesrinin payını ve paydasını $b$ ile çarparsak $\tfrac{b \times c}{b \times d}$ bulunur. Paydaları aynı olan iki kesir, ancak ve ancak payları eşitse eşittir. Demek ki değerler, ancak ve ancak $a \times d = b \times c$ ise eşittir.
+@prop:eqr-values gereğince iki oran, ancak ve ancak değerleri eşitse bir orantı oluşturur: $\tfrac{a}{b} = \tfrac{c}{d}$. İki kesri de $b \times d$ ortak paydasıyla yazalım. $\tfrac{a}{b}$ kesrinin payını ve paydasını $d$ ile çarparsak $\tfrac{a \times d}{b \times d}$ bulunur. $\tfrac{c}{d}$ kesrinin payını ve paydasını $b$ ile çarparsak $\tfrac{b \times c}{b \times d}$ bulunur. Paydaları aynı olan iki kesir, ancak ve ancak payları eşitse eşittir. Demek ki değerler, ancak ve ancak $a \times d = b \times c$ ise eşittir.
 :::
 
 İki çarpım, dış terimlerin çarpımı ($a$ ve $d$) ile iç terimlerin çarpımıdır ($b$ ve $c$). S11'de bu test [[cross-multiplication>|içler dışlar çarpımı]] olarak karşımıza çıkar.
 
-::: example ex:eqr-product-test (Bir orantıyı sınamak)
-$6 : 8 = 9 : 12$ doğru mu?
+::: example ex:eqr-product-test (Bu iki oran bir orantı oluşturur mu?)
+$6 : 8$ ve $9 : 12$ oranları bir orantı oluşturur mu?
 
 Adım 1. Dış terimleri çarpın. $6 \times 12 = 72$.
 
 Adım 2. İç terimleri çarpın. $8 \times 9 = 72$.
 
-Adım 3. Karşılaştırın. Çarpımlar eşit, bu yüzden orantı doğrudur.
+Adım 3. Karşılaştırın. Çarpımlar eşit, bu yüzden iki oran bir orantı oluşturur.
 :::
 
-$3 : 4 = 5 : 6$ için dış çarpım $3 \times 6 = 18$, iç çarpım $4 \times 5 = 20$'dir. Çarpımlar eşit değil, bu yüzden bu orantı yanlıştır. Bu, @sec:same-mix kısmındaki karşı örnektir.
+$3 : 4$ ve $5 : 6$ oranları için dış çarpım $3 \times 6 = 18$, iç çarpım $4 \times 5 = 20$'dir. Çarpımlar eşit değil, bu yüzden bu iki oran bir orantı oluşturmaz. Bu, @sec:same-mix kısmındaki karşı örnektir.
 
 ## Eksik terimi bulmak
 
@@ -81,8 +81,8 @@ Leo, Mai'nin kâsesini $3 : 5 = 40 : ?$ diye yazıyor. Bu, suyu şurubun yerine 
 :::
 
 ::: check chk:eqr-proportion
-1. $5 : 7 = 15 : 21$ doğru bir orantı mı? Çarpım testini kullanın.
-2. $4 : 9 = 6 : 13$ doğru bir orantı mı?
+1. $5 : 7$ ve $15 : 21$ oranları bir orantı oluşturur mu? Çarpım testini kullanın.
+2. $4 : 9$ ve $6 : 13$ oranları bir orantı oluşturur mu?
 3. Eksik terimi bulun: $2 : 5 = ? : 35$.
 4. Bir tarif her 2 yumurta için 250 g un kullanıyor. 7 yumurta için ne kadar un gerekir?
 :::

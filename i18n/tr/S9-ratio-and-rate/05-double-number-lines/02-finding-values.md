@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir musluk bir depoyu sabit bir hızla dolduruyor: 8 dakikada 12 L su. 5 dakikada ne kadar su akar? 5 sayısı 8'in çarpanı değildir, bu yüzden (8 dakika, 12 L) ikilisinin hiçbir doğal sayıda kopyası 5 dakika vermez. Çift sayı doğrusu, güvenebileceğiniz küçük adımlarla 5 dakikaya ulaşmanızı sağlar.
+Bir musluk bir depoyu sabit bir hızla dolduruyor: 8 dakikada 12 L su. 5 dakikada ne kadar su akar? 5 sayısı 8'in katı değildir, bu yüzden (8 dakika, 12 L) ikilisinin hiçbir doğal sayıda kopyası 5 dakika vermez. Çift sayı doğrusu, güvenebileceğiniz küçük adımlarla 5 dakikaya ulaşmanızı sağlar.
 
 ## Dört hamle
 

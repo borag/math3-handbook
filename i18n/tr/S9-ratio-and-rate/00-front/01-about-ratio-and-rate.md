@@ -48,7 +48,7 @@ Bir cetvel, ölçekli bir harita ve bir mutfak terazisi de yararlıdır. Bölüm
 
 ## Para, birimler ve adlar
 
-Kitap metrik birimleri kullanır: metre, kilogram, litre, saniye ve saat. Fiyatlar lira ile yazılır. Bunlar dükkânlardaki gerçek fiyatlar değildir; hesabı kolaylaştırmak için seçilmiş sayılardır. Kitabın kullandığı paralar 1, 2, 5, 10, 20, 50 ve 100 liralıktır. Böylece bütün fiyatlar doğal sayıdır ve sayılar her ülkede doğru kalır. Ondalık gösterimler uzunluklardan, kütlelerden ve sürelerden gelir.
+Kitap metrik birimleri kullanır: metre, kilogram, litre, saniye ve saat. Fiyatlar lira ile yazılır. Bunlar dükkânlardaki gerçek fiyatlar değildir; hesabı kolaylaştırmak için seçilmiş sayılardır. Kitabın kullandığı paralar 1, 2, 5, 10, 20, 50 ve 100 liralıktır. Böylece etiketlerdeki fiyatlar doğal sayıdır. Hesapla bulunan bir birim fiyat ise 2.5 gibi bir sayı olabilir. Öbür ondalık gösterimler uzunluklardan, kütlelerden ve sürelerden gelir.
 
 Mai ve Leo adlı iki arkadaş birçok bölümde görünür. Yemek yaparlar, yolculuk ederler, alışveriş yaparlar ve para biriktirirler. Her zaman doğru cevabı bulamazlar. Biri bir hata yaptığında hatayı bulun, neyin yanlış gittiğini söyleyin ve nasıl düzeltileceğini söyleyin. Bu, öğrenmenin en iyi yollarından biridir.
 

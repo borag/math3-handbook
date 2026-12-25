@@ -31,4 +31,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-[[equivalent-ratios|Denk oranları]], [[double-number-line|çift sayı doğrusunu]] (@sec:two-scales) ve $y = k \times x$ denklemini (@prop:prp-equation) bilmeniz gerekir. Uzunluk birimlerini de bilmeniz gerekir: 1 cm'de 10 mm, 1 m'de 100 cm ve 1 km'de 1000 m. Kısım 4, dikdörtgenin alanını ve kutunun hacmini kullanır (S6).
+[[equivalent-ratios|Denk oranları]], [[double-number-line|çift sayı doğrusunu]] (@sec:two-scales) ve $y = k \times x$ denklemini (@prop:prp-equation) bilmeniz gerekir. Uzunluk birimlerini de bilmeniz gerekir: 1 cm'de 10 mm, 1 m'de 100 cm ve 1 km'de 1000 m. Kısım 4, dikdörtgenin alanını ve kutunun hacmini kullanır (S7).

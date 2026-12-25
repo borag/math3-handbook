@@ -128,7 +128,7 @@ Toplam iş $10 \times 12 = 120$ işçi-gündür. 4 günde 10 işçi 40 işçi-g�
 :::
 
 ::: solution exr:ivp-many-builders
-Toplam iş 100 duvarcı-gündür. Bu bölümün yöntemine göre 100 duvarcı 1 günde, 1000 duvarcı $100 \div 1000 = 0.1$ günde, yani 2 saat 24 dakikada bitirir. Ama 1000 duvarcı bir bahçe duvarının yanına sığmaz ve sonraki sıra konmadan önce tuğlaların kuruması gerekir. Her duvarcının diğerlerinin işine engel olmadan aynı hızla çalıştığı varsayımı tutmaz. 100 duvarcı için bile şüphelidir.
+Toplam iş 100 duvarcı-gündür. Bu bölümün yöntemine göre 100 duvarcı 1 günde, 1000 duvarcı $100 \div 1000 = 0.1$ günde, yani 2 saat 24 dakikada bitirir. Ama 1000 duvarcı bir bahçe duvarının yanına sığmaz ve sonraki sıra konmadan önce harcın kuruması gerekir. Her duvarcının diğerlerinin işine engel olmadan aynı hızla çalıştığı varsayımı tutmaz. 100 duvarcı için bile şüphelidir.
 :::
 
 ::: solution exr:ivp-not-a-line
