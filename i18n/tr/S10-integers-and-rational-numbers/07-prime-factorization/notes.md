@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Yaklaşık 2300 yıl önce Yunanca yazılan Öklid'in *Elementler* adlı eseri, bu bölümdeki konuların çoğunu içerir. VII. Kitap, 30. Önerme, bir asal sayı iki sayının çarpımını bölüyorsa bu sayılardan birini de böldüğünü söyler [@joyce1996d]. Bu, @prop:prm-euclid ile verilen önermedir. IX. Kitap, 20. Önerme, verilen herhangi bir asal sayı listesinden daha fazla asal sayı bulunduğunu söyler [@joyce1996b]. Başka bir deyişle, asal sayıların listesi hiç bitmez. @exr:prm-endless içinde Öklid'in gerekçesini izlemeniz istenir.
+Yaklaşık 2300 yıl önce Yunanca yazılan Öklid'in *Elemanlar* adlı eseri, bu bölümdeki konuların çoğunu içerir. VII. Kitap, 30. Önerme, bir asal sayı iki sayının çarpımını bölüyorsa bu sayılardan birini de böldüğünü söyler [@joyce1996d]. Bu, @prop:prm-euclid ile verilen önermedir. IX. Kitap, 20. Önerme, verilen herhangi bir asal sayı listesinden daha fazla asal sayı bulunduğunu söyler [@joyce1996b]. Başka bir deyişle, asal sayıların listesi hiç bitmez. @exr:prm-endless içinde Öklid'in gerekçesini izlemeniz istenir.
 
 Öklid, @thm:prm-fundamental ile verilen teoremi bu bölümdeki biçimiyle ifade etmez. Hardy ve Wright [@hardy2008], @sec:only-one-way içindekiyle aynı yolla, teoremin ispatını @prop:prm-euclid ile verilen önermeden yola çıkarak verir.
 

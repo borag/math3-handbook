@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Brahmagupta, 628 tarihli kitabında servetleri ve borçları çarpma kurallarının yanında bölme kuralları da verdi [@smith1925]. Bugünkü dille, bir servetin bir servete ya da bir borcun bir borca bölünmesi bir servet verir. Bir servetin bir borca bölünmesi bir borç verir. Bunlar @thm:idv-sign-rules ile verilen kurallardır.
 
-Brahmagupta sıfırla bölme hakkında da yazdı [@smith1925]. Sıfırın sıfıra bölümünün sıfır olduğunu söyledi. Bu bölüm, matematikçilerin bugün $0 \div 0$ işlemine neden bir değer vermediğini gösterir: her sayı kontrolden geçer, bu yüzden tek bir sayı bölüm olamaz.
+Brahmagupta sıfıra bölme hakkında da yazdı [@smith1925]. Sıfırın sıfıra bölümünün sıfır olduğunu söyledi. Bu bölüm, matematikçilerin bugün $0 \div 0$ işlemine neden bir değer vermediğini gösterir: her sayı kontrolden geçer, bu yüzden tek bir sayı bölüm olamaz.
 
 ::: note {for=history}
 Biliyor musunuz? 0'a bölmek zorunda kalan bir elektronik tablo bir sayı vermez. Bunun yerine hücrede “#DIV/0!” gibi kısa bir hata iletisi gösterir. Hesap makineleri de hata gösterir. Makineler bu bölümle aynı kuralı izler: $a \div 0$ işleminin değeri yoktur.
@@ -22,4 +22,4 @@ Bölüm 9, bu bölümün kurallarını negatif kesirler için kullanır. Kesir �
 
 ## Başka kitaplar
 
-Wu [@wu2020], bölmeyi eksik çarpan olarak tanımlar ve işaret kurallarını bu bölümle aynı biçimde ispatlar. Rusczyk ve ortak yazarları [@rusczyk2011], negatif sayılarla bölümler ve ortalamalar üzerine birçok problem sunar. Kodaira [@kodaira1992], açılış sorusundaki gibi değişim hızlarını kullanır. Lang [@lang1971], bölmeyi ve 0'ın neden çarpmaya göre tersinin olmadığını kısaca ele alır. Van de Walle ve diğerleri [@vandewalle2019], 0'a bölmenin çocuklara nasıl öğretileceğini tartışır.
+Wu [@wu2020], bölmeyi verilmeyen çarpan olarak tanımlar ve işaret kurallarını bu bölümle aynı biçimde ispatlar. Rusczyk ve ortak yazarları [@rusczyk2011], negatif sayılarla bölümler ve ortalamalar üzerine birçok problem sunar. Kodaira [@kodaira1992], açılış sorusundaki gibi değişim hızlarını kullanır. Lang [@lang1971], bölmeyi ve 0'ın neden çarpmaya göre tersinin olmadığını kısaca ele alır. Van de Walle ve diğerleri [@vandewalle2019], 0'a bölmenin çocuklara nasıl öğretileceğini tartışır.

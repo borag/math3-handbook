@@ -17,7 +17,7 @@ Park 3 tabela batıda ve 2 tabela kuzeydedir. “Batı”yı bir sayıyla nasıl
 Bu bölüm, bu haritayı bütün matematik için kurar. İki sayı doğrusu 0 noktalarında kesişir ve koordinat düzlemini oluşturur. İki doğru, düzlemi bölge adı verilen dört parçaya ayırır. İki sayının işaretleri, bir noktanın hangi parçada olduğunu söyler. Bir işareti değiştirmek, noktanın ayna görüntüsünü verir. Bölüm 4'teki uzaklık kuralları, düzlemdeki bir dikdörtgenin kenar uzunluklarını verir.
 
 ::: note {for=teachers}
-Bu bölüm, öğrencilerin daha önce koordinatlarla karşılaştığını varsaymaz. Bir ızgara üzerindeki noktalarla en baştan başlar ve sonra ızgarayı her iki yönde de negatif sayıları içerecek şekilde genişletir. Ana sonuç, düzlemin her noktasının tam olarak bir koordinat ikilisi olması ve her ikilinin de tam olarak bir noktaya karşılık gelmesidir. İspat, her sayıya sayı doğrusu üzerinde yalnızca bir noktanın karşılık gelmesini kullanır. Bölüm kendi metninde iki sayıya $a$ ve $b$ der, $x$ ve $y$ adlarını ise eksenler için saklar. Harflerin bilinmeyen olarak kullanımı S11'e kalır. İki koordinatın yerini değiştirmek, önce yukarı sonra yana saymak, bir eksen üzerindeki noktayı bir bölgeye koymak ve bir uzaklıkta mutlak değeri unutmak sık görülen hatalardır.
+Bu bölüm, öğrencilerin daha önce koordinatlarla karşılaştığını varsaymaz. Bir ızgara üzerindeki noktalarla en baştan başlar ve sonra ızgarayı her iki yönde de negatif sayıları içerecek şekilde genişletir. Ana sonuç, düzlemin her noktasına tam olarak bir sıralı ikilinin, her sıralı ikiliye de tam olarak bir noktanın karşılık gelmesidir. İspat, her sayıya sayı doğrusu üzerinde yalnızca bir noktanın karşılık gelmesini kullanır. Bölüm kendi metninde iki sayıya $a$ ve $b$ der, $x$ ve $y$ adlarını ise eksenler için saklar. Harflerin bilinmeyen olarak kullanımı S11'e kalır. İki koordinatın yerini değiştirmek, önce yukarı sonra yana saymak, bir eksen üzerindeki noktayı bir bölgeye koymak ve bir uzaklıkta mutlak değeri unutmak sık görülen hatalardır.
 :::
 
 ## Hedefler
@@ -27,7 +27,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - iki ekseni ve orijiniyle koordinat düzlemini çizmek ve bir noktanın koordinatlarını okumak;
 - koordinatları verilen bir noktayı, koordinatlarından biri ya da ikisi negatif olduğunda da düzlemde işaretlemek;
 - bir noktanın hangi bölgede olduğunu koordinatlarının işaretlerine bakarak söylemek;
-- bir noktanın bir eksene ve orijine göre ayna görüntüsünü bulmak;
+- bir noktanın bir eksene ve orijine göre simetriğini bulmak;
 - yatay ya da düşey bir doğru üzerindeki iki nokta arasındaki uzaklığı ve düzlemdeki bir dikdörtgenin kenar uzunluklarını, alanını ve çevresini bulmak;
 - negatif değerler içeren basit bir grafiği, örneğin 0'ın altındaki sıcaklıkların grafiğini okumak ve çizmek.
 

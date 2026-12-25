@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Artık bütün rasyonel sayılarla, pozitif ve negatif olanlarla hesap yapabilirsiniz: doğal sayılar, kesirler ve ondalık sayılar. İşaret kurallarının neden böyle olması gerektiğini biliyorsunuz, bir doğal sayıyı asal çarpanlara ayırabiliyorsunuz ve düzlemin dört bölgesinde de nokta bulabiliyorsunuz. Bu beceriler üç yol açar.
+Artık bütün rasyonel sayılarla, pozitif ve negatif olanlarla hesap yapabilirsiniz: doğal sayılar, kesirler ve ondalık gösterimler. İşaret kurallarının neden böyle olması gerektiğini biliyorsunuz, bir doğal sayıyı asal çarpanlara ayırabiliyorsunuz ve düzlemin dört bölgesinde de nokta bulabiliyorsunuz. Bu beceriler üç yol açar.
 
 ## S11 İfadeler ve Denklemler
 
@@ -14,7 +14,7 @@ Bu kitapta $a$ gibi bir harf, $a + (-a) = 0$ örneğindeki gibi bir kuralda “h
 
 ## S12 Geometri ve Dönüşümler
 
-Bölüm 11'de eksenlere ve orijine göre ayna görüntüleri çizdiniz. S12, düzlemdeki şekilleri öteler, yansıtır ve döndürür; herhangi iki nokta arasındaki uzaklığı da Pisagor bağıntısıyla bulur. S12'deki karekökler, Bölüm 10'daki karelerden gelir.
+Bölüm 11'de noktaların eksenlere ve orijine göre simetriklerini çizdiniz. S12, düzlemdeki şekilleri öteler, yansıtır ve döndürür; herhangi iki nokta arasındaki uzaklığı da Pisagor bağıntısıyla bulur. S12'deki karekökler, Bölüm 10'daki karelerden gelir.
 
 ## S13 Veri ve Olasılık
 

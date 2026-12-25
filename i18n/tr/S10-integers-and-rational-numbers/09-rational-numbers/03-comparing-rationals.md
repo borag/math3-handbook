@@ -27,7 +27,7 @@ Bütün $p$ ve $q$ rasyonel sayıları için: $p < q$ ise $-q < -p$ olur.
 :::
 
 ::: proof
-Ters işaretli sayı, 0'a göre ayna görüntüsüdür ve ayna görüntüsü solu sağa çevirir. $p$ sayısı $q$ sayısının solundaysa $p$'nin görüntüsü, $q$'nün görüntüsünün sağındadır. Böylece $-p$, $-q$'nün sağındadır; bu da $-q < -p$ demektir.
+Ters işaretli sayı, sayının 0'a göre simetriğidir ve simetri solu sağa çevirir. $p$ sayısı $q$ sayısının solundaysa $p$'nin simetriği, $q$'nün simetriğinin sağındadır. Böylece $-p$, $-q$'nün sağındadır; bu da $-q < -p$ demektir.
 :::
 
 Bu yüzden iki negatif sayıyı karşılaştırmak için mutlak değerlerini karşılaştırın ve cevabı tersine çevirin. Bu, Bölüm 2'deki kuraldır: iki negatif sayıdan [[absolute-value-as-distance|mutlak değer]]i daha büyük olan daha küçüktür.
@@ -61,11 +61,11 @@ Adım 4. Böylece en alçak olandan başlayan sıralama $-\tfrac{3}{4}$, $-0.7$,
 Ortak payda da işe yarar. Payda 120 olduğunda dört sayı $-\tfrac{84}{120}$, $-\tfrac{80}{120}$, $-\tfrac{90}{120}$ ve $-\tfrac{75}{120}$ olur. @prop:rq-same-denominator gereğince sıralama $-90 < -84 < -80 < -75$ eşitsizliğinden çıkar. 120 sayısı 10, 3, 4 ve 8'in [[lcm-of-numbers|en küçük ortak kat]]ıdır.
 
 ::: pitfall pit:rq-digits (Rakamlar büyük, sayı küçük)
-Pozitif ondalık sayılarda $0.75 > 0.7$ olur. Negatif ondalık sayılarda sıralama tersine döner: $-0.75 < -0.7$. Negatif sayıları rakamlarına bakarak sıralamayın. Hangi sayının doğru üzerinde daha solda olduğunu sorun.
+Ondalık gösterimle yazılmış pozitif sayılarda $0.75 > 0.7$ olur. Ondalık gösterimle yazılmış negatif sayılarda sıralama tersine döner: $-0.75 < -0.7$. Negatif sayıları rakamlarına bakarak sıralamayın. Hangi sayının doğru üzerinde daha solda olduğunu sorun.
 :::
 
 ::: check chk:rq-comparing-rationals
-1. Hangisi daha küçüktür: $-\tfrac{4}{5}$ mi, $-\tfrac{5}{6}$ mı?
+1. Hangisi daha küçüktür: $-\tfrac{4}{5}$ mü, $-\tfrac{5}{6}$ mi?
 2. En küçükten başlayarak sıralayın: $-1.2$, $-\tfrac{5}{4}$, $-1\tfrac{1}{10}$, $-0.9$.
 3. $-\tfrac{1}{2}$ ile $-\tfrac{1}{3}$ arasında bir rasyonel sayı bulun.
 4. Şafakta sıcaklık $-2.5$ derece, gece ise $-3.2$ derecedir. Hava ne zaman daha soğuktur?

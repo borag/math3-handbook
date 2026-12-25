@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:quad-mirror-images
-1. $x$ eksenine göre ayna görüntüsü $(2, 7)$, $y$ eksenine göre ayna görüntüsü $(-2, -7)$ ve orijine göre ayna görüntüsü $(-2, 7)$ olur.
+1. $x$ eksenine göre ayna görüntüsü $(2, 7)$, $y$ eksenine göre ayna görüntüsü $(-2, -7)$ ve orijine göre simetriği $(-2, 7)$ olur.
 2. $(-6, -1)$, çünkü $y$ eksenine göre ayna görüntüsünde birinci koordinat yeniden 6 olur.
 3. IV. bölgede, çünkü iki işaret de değişir: $(-, +)$ işaretleri $(+, -)$ olur.
 4. $x$ ekseni üzerindeki noktalar, yani $(a, 0)$ noktaları; çünkü $-0 = 0$.
@@ -30,7 +30,7 @@ reviewed_by: ""
 ::: answer chk:quad-distances-and-shapes
 1. $|-6 - 2| = 8$ ve $|-8 - (-2)| = |-6| = 6$.
 2. Kenarlar $|-2 - 3| = 5$ ve $|-1 - 4| = 5$ olduğundan bu bir karedir. Alanı $5 \times 5 = 25$ birim kare ve çevresi $4 \times 5 = 20$ birimdir.
-3. 0, 3, 6, 9 ve 21. saatlerde.
+3. Saat 0, 3, 6, 9 ve 21'de.
 4. Hayır. İki noktanın birinci koordinatları da ikinci koordinatları da farklıdır, bu yüzden aynı yatay ya da düşey doğru üzerinde değildirler.
 :::
 
@@ -106,7 +106,7 @@ $AB$ yataydır ve uzunluğu $|-3 - 5| = 8$ olur. $AC$ düşeydir ve uzunluğu $|
 :::
 
 ::: solution exr:quad-mirror-shape
-Üçgenin $y$ eksenine göre ayna görüntüsünün köşeleri $(-1, 2)$, $(-4, 2)$ ve $(-4, 5)$ noktalarıdır; bu görüntü II. bölgededir. Orijine göre ayna görüntüsünün köşeleri $(-1, -2)$, $(-4, -2)$ ve $(-4, -5)$ noktalarıdır; bu görüntü III. bölgededir.
+Üçgenin $y$ eksenine göre ayna görüntüsünün köşeleri $(-1, 2)$, $(-4, 2)$ ve $(-4, 5)$ noktalarıdır; bu görüntü II. bölgededir. Orijine göre simetriğinin köşeleri $(-1, -2)$, $(-4, -2)$ ve $(-4, -5)$ noktalarıdır; bu görüntü III. bölgededir.
 :::
 
 ::: solution exr:quad-halfway
@@ -133,11 +133,11 @@ Her koordinat $-2$, $-1$, 0, 1 ve 2 sayılarından biridir, bu yüzden $5 \times
 :::
 
 ::: hint exr:quad-twice
-Her ayna görüntüsünden sonra elde edilen noktayı yazın. İkinci kısım için $(-a, -b)$ ile $(a, b)$ ikililerini koordinat koordinat karşılaştırın.
+Her ayna görüntüsünden sonra elde edilen noktayı yazın. İkinci madde için $(-a, -b)$ ile $(a, b)$ ikililerini koordinat koordinat karşılaştırın.
 :::
 
 ::: solution exr:quad-twice
-Önce $x$ eksenine göre: $(a, b)$ noktası $(a, -b)$ olur, sonra $y$ eksenine göre $(-a, -b)$ olur. Önce $y$ eksenine göre: $(a, b)$ noktası $(-a, b)$ olur, sonra $x$ eksenine göre $(-a, -b)$ olur. İki sıralama da $(-a, -b)$ verir. İkinci kısım için $(-a, -b) = (a, b)$ olduğunu varsayalım. İki ikilinin eşit olması için koordinatlarının eşit olması gerekir, bu yüzden $-a = a$ ve $-b = b$ olur. $-a = a$ eşitliğinden $a + a = 0$, dolayısıyla $2 \times a = 0$ ve $a = 0$ elde ederiz. Aynı şekilde $b = 0$ olur. Demek ki nokta orijindir. Orijinin ayna görüntüsü kendisidir, çünkü $-0 = 0$.
+Önce $x$ eksenine göre: $(a, b)$ noktası $(a, -b)$ olur, sonra $y$ eksenine göre $(-a, -b)$ olur. Önce $y$ eksenine göre: $(a, b)$ noktası $(-a, b)$ olur, sonra $x$ eksenine göre $(-a, -b)$ olur. İki sıralama da $(-a, -b)$ verir. İkinci madde için $(-a, -b) = (a, b)$ olduğunu varsayalım. İki ikilinin eşit olması için koordinatlarının eşit olması gerekir, bu yüzden $-a = a$ ve $-b = b$ olur. $-a = a$ eşitliğinden $a + a = 0$, dolayısıyla $2 \times a = 0$ ve $a = 0$ elde ederiz. Aynı şekilde $b = 0$ olur. Demek ki nokta orijindir. Orijinin ayna görüntüsü kendisidir, çünkü $-0 = 0$.
 :::
 
 ::: hint exr:quad-diamond

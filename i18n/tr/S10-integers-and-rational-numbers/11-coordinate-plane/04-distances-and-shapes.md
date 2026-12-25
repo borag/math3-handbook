@@ -54,13 +54,13 @@ Adım 4. Çevre $2 \times (7 + 3) = 20$ birimdir.
 
 ## Sıfırın altına inen grafikler
 
-Düzlem, bir ölçünün nasıl değiştiğini de gösterir. Bir hava istasyonu bir kış günü sıcaklığı her 3 saatte bir ölçüyor. Gece yarısı olan 0. saatte sıcaklık $-4$ °C'dir. 3. saatte $-6$ °C, 6. saatte $-5$ °C ve 9. saatte $-1$ °C'dir. 12. saatte 3 °C, 15. saatte 4 °C, 18. saatte 1 °C ve 21. saatte $-2$ °C'dir. Her ölçüm bir nokta verir: zaman yatay eksende, sıcaklık düşey eksendedir. Böylece ilk nokta $(0, -4)$, ikinci nokta $(3, -6)$ olur. @fig:quad-temperature, doğru parçalarıyla birleştirilmiş sekiz noktayı gösteriyor.
+Düzlem, bir ölçünün nasıl değiştiğini de gösterir. Bir hava istasyonu bir kış günü sıcaklığı her 3 saatte bir ölçüyor. Gece yarısı, yani saat 0'da sıcaklık $-4$ °C'dir. Saat 3'te $-6$ °C, saat 6'da $-5$ °C ve saat 9'da $-1$ °C'dir. Saat 12'de 3 °C, saat 15'te 4 °C, saat 18'de 1 °C ve saat 21'de $-2$ °C'dir. Her ölçüm bir nokta verir: zaman yatay eksende, sıcaklık düşey eksendedir. Böylece ilk nokta $(0, -4)$, ikinci nokta $(3, -6)$ olur. @fig:quad-temperature, doğru parçalarıyla birleştirilmiş sekiz noktayı gösteriyor.
 
 ::: figure fig:quad-temperature {fig=s10-quad-temperature width=0.85}
 Bir kış gününde her 3 saatte bir ölçülen sıcaklık. Saat cinsinden zaman yatay eksende, °C cinsinden sıcaklık düşey eksendedir. Zaman ekseninin altındaki noktalar, sıcaklığın 0'ın altında olduğu zamanlardır.
 :::
 
-Grafik yalnızca I. ve IV. bölgelerle eksenleri kullanır, çünkü zaman hiçbir zaman negatif değildir. En alttaki $(3, -6)$ noktası en soğuk ölçümü gösterir. 9. ve 12. saatler arasında çizgi zaman eksenini keser: sıcaklık yükselirken 0'ı geçer. 3. saat ile 15. saat arasındaki sıcaklık artışı $4 - (-6) = 10$ derecedir.
+Grafik yalnızca I. ve IV. bölgelerle eksenleri kullanır, çünkü zaman hiçbir zaman negatif değildir. En alttaki $(3, -6)$ noktası en soğuk ölçümü gösterir. Saat 9 ile saat 12 arasında çizgi zaman eksenini keser: sıcaklık yükselirken 0'ı geçer. Saat 3'ten saat 15'e kadar sıcaklık artışı $4 - (-6) = 10$ derecedir.
 
 ::: pitfall pit:quad-scale (Her eksenin ölçeğini okuyun)
 Sıcaklık grafiğinde yatayda bir birim 3 saat, düşeyde bir birim 1 derecedir. Bir grafiğin iki ekseninin ölçekleri farklı olabilir. Bir noktayı okumadan önce her zaman eksenlerdeki sayıları okuyun. İlk üç kısımda kullanılan düzlemde her iki eksende de birim aynıdır. Böylece yatay ve düşey uzaklıklar karşılaştırılabilir.

@@ -6,7 +6,7 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: ""
 ---
 
-Açılıştaki soruya dönelim: $2 + 3 \times 4$ ifadesi 20'ye mi, 14'e mi eşittir? Bir dükkân düşünün. Tanesi 1'den 2 kalem ve tanesi 4'ten 3 kutu alıyorsunuz. Toplam $2 + 3 \times 4$ olur ve her dükkân sahibi 14 bulur: 3 kutu birlikte 12 tutar, sonra kalemler buna 2 ekler. Bir çarpım tek bir tutardır, bu yüzden toplamadan önce onu hesaplarız. Matematikte herkes bu konuda ve birkaç kuralda daha anlaşmıştır.
+Açılıştaki soruya dönelim: $2 + 3 \times 4$ ifadesi 20'ye mi, 14'e mi eşittir? Bir dükkân düşünün. Tanesi 1 liradan 2 kalem ve tanesi 4 liradan 3 kutu alıyorsunuz. Toplam $2 + 3 \times 4$ olur ve her dükkân sahibi 14 lira bulur: 3 kutu birlikte 12 lira tutar, sonra kalemler buna 2 lira ekler. Bir çarpım tek bir tutardır, bu yüzden toplamadan önce onu hesaplarız. Matematikte herkes bu konuda ve birkaç kuralda daha anlaşmıştır.
 
 ::: definition def:pwr-order (İşlem önceliği) {lean="none: a convention of school notation for reading expressions; in Lean the parser fixes the precedence of + and * and ^, and Mathlib gives each expression a tree"}
 Bir ifadenin değerini bulmak için şu sırayla çalışın:

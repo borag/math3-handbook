@@ -22,8 +22,8 @@ reviewed_by: ""
 
 ::: answer chk:prm-only-one-way
 1. Örneğin, $180 = 10 \times 18 = (2 \times 5) \times (2 \times 3 \times 3)$ ve $180 = 4 \times 45 = (2 \times 2) \times (3 \times 3 \times 5)$. İkisi de $2^2 \times 3^2 \times 5$ verir.
-2. Hayır. İkinci sayının çarpanları arasında 7 asalı vardır, birinci sayınınkiler arasında yoktur. @thm:prm-fundamental uyarınca birbirine eşit iki sayı aynı asal sayıları içerir.
-3. 14 $= 2 \times 7$ bu sayıyı böler, çünkü 2 ve 7 asal çarpanlara ayrılışta yer alır. 21 $= 3 \times 7$ bölmez, çünkü 3 orada yer almaz.
+2. Hayır. İkinci sayının asal çarpanları arasında 7 vardır, birinci sayınınkiler arasında yoktur. @thm:prm-fundamental uyarınca birbirine eşit iki sayı aynı asal sayıları içerir.
+3. 14 $= 2 \times 7$ bu sayıyı böler, çünkü 2 ve 7 bu sayının asal çarpanları arasındadır. 21 $= 3 \times 7$ bölmez, çünkü 3 bunların arasında değildir.
 4. 16 bir dünya asalı değildir, çünkü $16 = 4 \times 4$. 28 de dünya asalı değildir, çünkü $28 = 4 \times 7$.
 :::
 
@@ -115,7 +115,7 @@ Yalnızca $6k + 1$ ve $6k + 5$. $6k$, $6k + 2$ ve $6k + 4$ sayıları çifttir, 
 
 ::: solution exr:prm-errors
 1. $51 = 3 \times 17$, bu yüzden 51 bileşik bir sayıdır.
-2. 9 asal değildir. Asal çarpanlara ayrılışı $2^2 \times 3^2$ biçimindedir.
+2. 9 asal değildir. Asal çarpanlarına ayrılmış hâli $2^2 \times 3^2$ biçimindedir.
 3. Üsler 3 ve 1 olduğundan bölen sayısı $(3 + 1) \times (1 + 1) = 8$ olur.
 4. Bir asal sayı 1'den büyük olmalıdır. 1 sayısının yalnızca bir böleni vardır, bu yüzden asal değildir.
 :::
@@ -125,17 +125,17 @@ $360 = 2^3 \times 3^2 \times 5$. Tek sayı olan bir bölende 2 çarpanı yoktur,
 :::
 
 ::: hint exr:prm-endless
-1\. bentte 2, 3, 5 ve 7 asal sayılarının her biri çarpımı böler; bu yüzden çarpımın 1 fazlasını böldüğünde kalan 1 olur. 2. bentte @prop:prm-prime-divisor kullanın.
+1\. maddede 2, 3, 5 ve 7 asal sayılarının her biri çarpımı böler; bu yüzden çarpımın 1 fazlasını böldüğünde kalan 1 olur. 2. maddede @prop:prm-prime-divisor kullanın.
 :::
 
 ::: solution exr:prm-endless
 1. $2 \times 3 \times 5 \times 7 + 1 = 211$. 2, 3, 5 ve 7'nin her biri 210'u böler, bu yüzden her biri 211'i böldüğünde kalan 1 olur.
-2. Listedeki bütün asal sayıları çarpın ve 1 ekleyin. Sonuca $N$ deyin. 1. bentte olduğu gibi, listedeki hiçbir asal sayı $N$'yi bölmez. Ama $N$, 1'den büyüktür; bu yüzden @prop:prm-prime-divisor uyarınca bir asal böleni vardır. Bu asal sayı listede yoktur.
+2. Listedeki bütün asal sayıları çarpın ve 1 ekleyin. Sonuca $N$ deyin. 1. maddede olduğu gibi, listedeki hiçbir asal sayı $N$'yi bölmez. Ama $N$, 1'den büyüktür; bu yüzden @prop:prm-prime-divisor uyarınca bir asal böleni vardır. Bu asal sayı listede yoktur.
 3. Hayır. Bu gerekçe $N$'nin asal olduğunu söylemez. $N$'nin, listede olmayan bir asal böleni olduğunu söyler. Burada 59 ve 509 asal sayıları 2, 3, 5, 7, 11, 13 listesinde yoktur.
 :::
 
 ::: hint exr:prm-twelve
-12'yi, 1'den büyük sayıların çarpımı olarak bütün yollarla yazın: 12, $6 \times 2$, $4 \times 3$ ve $3 \times 2 \times 2$. Her yol, asal çarpanlara ayrılışın $p^2 \times q \times r$ gibi bir biçimini verir.
+12'yi, 1'den büyük sayıların çarpımı olarak bütün yollarla yazın: 12, $6 \times 2$, $4 \times 3$ ve $3 \times 2 \times 2$. Her yol, sayının asal çarpanlarına ayrılmış hâli için $p^2 \times q \times r$ gibi bir biçim verir.
 :::
 
 ::: solution exr:prm-twelve

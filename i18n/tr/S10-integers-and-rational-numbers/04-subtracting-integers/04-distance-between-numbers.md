@@ -80,7 +80,7 @@ Adım 4. Açıklık iki değer arasındaki uzaklıktır, bu yüzden 12 derecedir
 :::
 
 ::: pitfall pit:isb-same-side (Aynı taraf ya da farklı taraflar)
-İki sayı 0'ın farklı taraflarındaysa aralarındaki uzaklık, büyüklüklerinin toplamıdır: $-3$ ile 5 arasında $3 + 5 = 8$. İki sayı 0'ın aynı tarafındaysa aralarındaki uzaklık, büyük olan büyüklükten küçük olanın çıkarılmasıyla bulunur: $-7$ ile $-2$ arasında $7 - 2 = 5$. $\lvert a - b \rvert$ kuralı iki durumda da işe yarar, bu yüzden emin değilseniz onu kullanın.
+İki sayı 0'ın farklı taraflarındaysa aralarındaki uzaklık, mutlak değerlerinin toplamıdır: $-3$ ile 5 arasında $3 + 5 = 8$. İki sayı 0'ın aynı tarafındaysa aralarındaki uzaklık, büyük mutlak değerden küçük mutlak değerin çıkarılmasıyla bulunur: $-7$ ile $-2$ arasında $7 - 2 = 5$. $\lvert a - b \rvert$ kuralı iki durumda da işe yarar, bu yüzden emin değilseniz onu kullanın.
 :::
 
 ::: check chk:isb-distance-between-numbers

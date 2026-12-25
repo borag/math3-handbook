@@ -16,7 +16,7 @@ Kitap sayı doğrusunu simetrik hâle getirir. Öğrenci doğrunun 0'dan başlay
 
 Bölüm 7 ve 8 yeniden doğal sayılarla çalışır. Öğrenci çarpan ağaçları kurar, bir sayının her ağacının aynı asal sayılarla bittiğini görür ve en büyük ortak bölenleri ile en küçük ortak katları bulmak için asal çarpanlara ayırmayı kullanır. Ayrışımın tekliği belirtilir ve küçük durumlar için sözle anlatılan bir gerekçeyle kullanılır. Tam ispatı üniversite cildi F1'e bırakılmıştır. Bölüm 9 dört işlemi negatif kesirlere ve ondalık gösterimlere genişletir, böylece öğrenci her rasyonel sayıyla hesap yapabilir. Bölüm 10 ve 11, S11 İfadeler ve Denklemler cildine hazırlık yapar: işaretli sayılarla kuvvetler ve işlem önceliği, ve dört bölgeli koordinat düzlemi.
 
-## Dört sık güçlük
+## Sık karşılaşılan dört güçlük
 
 ### $-3 - 5$
 
@@ -24,7 +24,7 @@ Birçok öğrenci $2$ ya da $-2$ der, çünkü iki sayı ve bir işaret görür 
 
 ### $-(-4)$
 
-Çizginin üç görevi vardır: negatif bir sayıyı işaretler, “ters işaretlisi” anlamına gelir ve “çıkar” anlamına gelir. Bölüm 2, ilk ikisinin aynı görev olduğunu gösterir, çünkü $-4$ sayısı 4'ün ters işaretli sayısıdır. O hâlde $-(-4)$, 4'ün ters işaretlisinin ters işaretlisidir ve bu 4'tür. Öğrenciden her çizgiyi anlamıyla birlikte sesli okumasını isteyin.
+Eksi işaretinin üç görevi vardır: negatif bir sayıyı işaretler, “ters işaretlisi” anlamına gelir ve “çıkar” anlamına gelir. Bölüm 2, ilk ikisinin aynı görev olduğunu gösterir, çünkü $-4$ sayısı 4'ün ters işaretli sayısıdır. O hâlde $-(-4)$, 4'ün ters işaretlisinin ters işaretlisidir ve bu 4'tür. Öğrenciden her eksi işaretini anlamıyla birlikte sesli okumasını isteyin.
 
 ### $(-3)^2$ ve $-3^2$
 
@@ -32,7 +32,7 @@ $(-3)^2 = 9$ ama $-3^2 = -9$, çünkü kuvvet, ters işaretlisini almaktan önce
 
 ### Bir bölümün işareti
 
-Çarpımların işaretlerini bilen öğrenci bölümlerin işaretlerini de bulabilir, çünkü bölme çarpmayı geri alır. Bölüm 6, herhangi bir kural vermeden önce “$-3$ ile çarpınca $12$ veren sayı nedir?” diye sorar. Öğrenciden her bölümü geriye doğru çarparak kontrol etmesini isteyin.
+Çarpımların işaretlerini bilen öğrenci bölümlerin işaretlerini de bulabilir, çünkü bölme, çarpmanın ters işlemidir. Bölüm 6, herhangi bir kural vermeden önce “$-3$ ile çarpınca $12$ veren sayı nedir?” diye sorar. Öğrenciden her bölümü çarpma yaparak kontrol etmesini isteyin.
 
 ## Nasıl yardım edebilirsiniz
 

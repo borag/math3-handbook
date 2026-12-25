@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Hazır mısınız?
 
-Bunlar kitabın başındaki testin cevaplarıdır. Her cevabın ardından parantez içinde gelen bölüm, o beceriyi öğretir. Bir soruyu kaçırdıysanız o bölümü okuyun, sonra soruyu yeniden çözün.
+Bunlar kitabın başındaki testin cevaplarıdır. Her cevabın ardından parantez içinde gelen bölüm, o beceriyi öğretir. Bir soruyu yanlış yaptıysanız o bölümü okuyun, sonra soruyu yeniden çözün.
 
 1. $63 - 28 = 35$ ve $1000 - 457 = 543$. (S2, Bölüm 5 ve 6.)
 2. $24 \times 15 = 360$ ve $168 \div 7 = 24$. (S4, Bölüm 5 ve 6.)

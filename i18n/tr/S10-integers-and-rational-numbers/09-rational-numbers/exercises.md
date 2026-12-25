@@ -73,11 +73,11 @@ En küçükten başlayarak sıralayın: $-\tfrac{7}{10}$, $-\tfrac{2}{3}$, $-0.6
 :::
 
 ::: exercise exr:rq-repeat {level=2}
-$-\tfrac{1}{6}$, $-\tfrac{4}{9}$ ve $-\tfrac{3}{11}$ sayılarının ondalık gösterimlerini uzun bölmeyle bulun. Her biri için hangi rakamların tekrar ettiğini söyleyin ve devir uzunluğunun @prop:rq-repeat ile verilen sınırı aşmadığını kontrol edin.
+$-\tfrac{1}{6}$, $-\tfrac{4}{9}$ ve $-\tfrac{3}{11}$ sayılarının ondalık gösterimlerini yazılı bölmeyle bulun. Her biri için hangi rakamların tekrar ettiğini söyleyin ve devir uzunluğunun @prop:rq-repeat ile verilen sınırı aşmadığını kontrol edin.
 :::
 
 ::: exercise exr:rq-lake {level=2}
-Gölün korucusu beş güne ait seviyeleri metre cinsinden yazıyor: $-\tfrac{1}{4}$, $-\tfrac{3}{5}$, $\tfrac{1}{10}$, $-\tfrac{1}{2}$, $-\tfrac{3}{4}$.
+Göldeki görevli beş güne ait seviyeleri metre cinsinden yazıyor: $-\tfrac{1}{4}$, $-\tfrac{3}{5}$, $\tfrac{1}{10}$, $-\tfrac{1}{2}$, $-\tfrac{3}{4}$.
 
 1. Su hangi gün en alçaktı? Hangi gün en yüksekti?
 2. Her günden bir sonraki güne olan değişimi bulun.
@@ -129,12 +129,12 @@ $p$ ve $q$, $p < q$ koşulunu sağlayan iki rasyonel sayı olsun. $\tfrac{p + q}
 :::
 
 ::: exercise exr:rq-ends {level=3}
-$\tfrac{a}{b}$ en sade hâlde bir kesir olsun ve $b$'nin asal çarpanlara ayrılışında 2 ve 5 dışında asal çarpan bulunmasın. Bu kesrin ondalık gösteriminin sonlu olduğunu gösterin. Sonra $-\tfrac{7}{40}$ ve $-\tfrac{3}{125}$ sayılarının ondalık gösterimlerini uzun bölme yapmadan bulun.
+$\tfrac{a}{b}$ en sade hâlde bir kesir olsun ve $b$'nin asal çarpanlarına ayrılmış hâlinde 2 ve 5 dışında asal çarpan bulunmasın. Bu kesrin ondalık gösteriminin sonlu olduğunu gösterin. Sonra $-\tfrac{7}{40}$ ve $-\tfrac{3}{125}$ sayılarının ondalık gösterimlerini yazılı bölme yapmadan bulun.
 :::
 
 ## Konuşalım
 
 - Ayşe $-\tfrac{3}{4}$, Eren $\tfrac{-3}{4}$ ve Chen $\tfrac{3}{-4}$ yazar. Hangi biçimi okumak size en kolay gelir? Kesirleri toplarken hangi biçim en çok yardımcı olur?
 - Negatif sayıları sıralamak neden pozitif sayıları sıralamaktan daha zordur? Hangi resim size yardımcı olur?
-- @fig:rq-add içindeki hareketleri kullanarak, tam sayılar için işaret kurallarının neden kesirler ve ondalık sayılar için de geçerli olduğunu bir arkadaşınıza öğretin.
-- Küçük proje: gelgit tablosu, hava durumu raporu ya da bir gölün derinlikleri gibi negatif ondalık sayıların ölçüldüğü bir yer bulun. On değer toplayın, bunları sıralayın ve ortalamalarını bulun.
+- @fig:rq-add içindeki hareketleri kullanarak, tam sayılar için işaret kurallarının neden kesirler ve ondalık gösterimler için de geçerli olduğunu bir arkadaşınıza öğretin.
+- Küçük proje: gelgit tablosu, hava durumu raporu ya da bir gölün derinlikleri gibi, ondalık gösterimle yazılan negatif sayıların ölçüldüğü bir yer bulun. On değer toplayın, bunları sıralayın ve ortalamalarını bulun.

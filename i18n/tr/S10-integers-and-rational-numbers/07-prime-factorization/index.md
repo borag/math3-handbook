@@ -25,8 +25,8 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - bir sayının asal olup olmadığına, $p \times p$ çarpımı o sayıdan büyük olmayan $p$ asal sayılarını deneyerek karar vermek;
 - bir sayıyı, bir çarpan ağacıyla ya da en küçük asal sayıya tekrar tekrar bölerek asal çarpanlarına ayırmak;
 - tekrarlanan asal çarpanları, $360 = 2^3 \times 3^2 \times 5$ örneğindeki gibi kuvvetlerle yazmak;
-- bir sayının asal çarpanlara ayrılışının her çarpan ağacı için neden aynı olduğunu açıklamak ve bunun geçerli olmadığı bir sayı dünyasına örnek vermek;
-- bir sayının asal çarpanlara ayrılışından yola çıkarak bütün bölenlerini bulmak, bölenlerini saymak ve sayının tam kare olup olmadığına karar vermek.
+- bir sayının asal çarpanlarına ayrılmış hâlinin her çarpan ağacı için neden aynı olduğunu açıklamak ve bunun geçerli olmadığı bir sayı dünyasına örnek vermek;
+- bir sayının asal çarpanlarına ayrılmış hâlinden yola çıkarak bütün bölenlerini bulmak, bölenlerini saymak ve sayının tam kare olup olmadığına karar vermek.
 
 ## Başlamadan önce
 

@@ -6,7 +6,7 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: ""
 ---
 
-Mai 3 arkadaşının her birine 4 borçlu. Toplam borcu ne kadar? Toplam $4 + 4 + 4 = 12$ borcu var. İşaretli sayı olarak her borç $-4$'tür ve bakiyesi $(-4) + (-4) + (-4) = -12$ olur. 4 tutarındaki üç borç, 12 tutarında bir borç eder. Önceki kitaplarda $3 \times 4$, $4 + 4 + 4$ anlamına geliyordu. Bu yüzden $3 \times (-4) = -12$ yazmak mantıklıdır.
+Mai 3 arkadaşının her birine 4 lira borçlu. Toplam borcu ne kadar? Toplam $4 + 4 + 4 = 12$ lira borcu var. İşaretli sayı olarak her borç $-4$'tür ve bakiyesi $(-4) + (-4) + (-4) = -12$ lira olur. 4 liralık üç borç, 12 liralık bir borç eder. Önceki kitaplarda $3 \times 4$, $4 + 4 + 4$ anlamına geliyordu. Bu yüzden $3 \times (-4) = -12$ yazmak mantıklıdır.
 
 ## Tekrarlı toplama
 
@@ -25,7 +25,7 @@ $n$ bir doğal sayı ve $b$ herhangi bir sayı olmak üzere $n \times b$ çarpı
 Pullarla $-4$, 4 negatif puldan oluşan bir gruptur. Böyle üç grup, @fig:imu-counters içindeki gibi 12 negatif pul eder. Pozitif pul olmadığı için hiç [[zero-pair|sıfır çifti]] yoktur ve değer $-12$'dir.
 
 ::: figure fig:imu-counters {fig=s10-imu-counters width=0.85}
-Pullarla $3 \times (-4)$. 4'er negatif pullu üç grup 12 negatif pul eder, bu yüzden $3 \times (-4) = -12$.
+Pullarla $3 \times (-4)$. Dörder negatif pullu üç grup 12 negatif pul eder, bu yüzden $3 \times (-4) = -12$.
 :::
 
 ::: proposition prop:imu-whole-times-negative (Bir doğal sayı ile negatif bir sayının çarpımı)

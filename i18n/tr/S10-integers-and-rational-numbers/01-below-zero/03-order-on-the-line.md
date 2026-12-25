@@ -6,7 +6,7 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: ""
 ---
 
-Salı sabahı sıcaklık $-7$ °C, pazar sabahı ise $-2$ °C idi. Hangi sabah daha soğuktu? Cevabı termometreden biliyorsunuz: $-7$ °C sıfırın daha çok altındadır, bu yüzden salı daha soğuktu. Leo emin değil. Şöyle diyor: “7, 2'den büyüktür, öyleyse $-7$, $-2$'den büyüktür.” Kim haklı ve [[negative-number|negatif sayılar]] için “daha büyük” ne anlama gelir?
+Salı sabahı sıcaklık $-7$ °C, pazar sabahı ise $-2$ °C idi. Hangi sabah daha soğuktu? Cevabı termometreden biliyorsunuz: $-7$ °C sıfırın daha çok altındadır, bu yüzden salı daha soğuktu. Leo emin değil. Şöyle diyor: “7, 2'den büyüktür, öyleyse $-7$, $-2$'den büyüktür.” Kimin dediği doğru ve [[negative-number|negatif sayılar]] için “daha büyük” ne anlama gelir?
 
 ## Soldaki daha küçüktür
 
@@ -32,7 +32,7 @@ Negatif sayılar 0'ın solunda, pozitif sayılar 0'ın sağında yer alır. Böy
 
 Leo'nun yanıldığı nokta 3. kuraldır. $-7$ sayısının rakamları, onun 0'a uzaklığını söyler: 7 birim. Negatif tarafta 0'a daha büyük uzaklık, daha küçük sayı demektir. Böylece negatif sayıların sıralaması, rakamlarının sıralamasının tersidir: $3 < 7$, ama $-7 < -3$.
 
-Kurallar kesirler ve ondalık sayılar için de geçerlidir. @fig:bz-halves beş sayıyı aynı doğru üzerinde gösterir. Soldan sağa okuyunca şu elde edilir:
+Kurallar, kesirle ya da ondalık gösterimle yazılan sayılar için de geçerlidir. @fig:bz-halves beş sayıyı aynı doğru üzerinde gösterir. Soldan sağa okuyunca şu elde edilir:
 $$-5 < -1.5 < -\frac{1}{2} < 0 < 2.$$
 
 ::: figure fig:bz-halves {fig=s10-bz-halves width=1}

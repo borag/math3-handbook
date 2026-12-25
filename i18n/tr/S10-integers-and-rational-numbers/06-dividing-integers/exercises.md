@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:idv-check-back {level=1}
-Her bölümü bulun ve geri çarparak kontrol edin.
+Her bölümü bulun ve çarpma yaparak kontrol edin.
 
 1. $(-20) \div 4$.
 2. $20 \div (-4)$.
@@ -64,10 +64,10 @@ Beş günde gece yarısı ölçülen sıcaklıklar $-3$, $-7$, $0$, $2$ ve $-2$ 
 :::
 
 ::: exercise exr:idv-diver {level=2}
-Bir dalgıç, 0 olarak alınan su yüzeyinden sabit bir hızla 4 dakikada $-36$ m derinliğe iniyor.
+Bir dalgıç, 0 olarak alınan su yüzeyinden sabit bir hızla 4 dakikada $-36$ m'ye iniyor.
 
 1. Her dakikadaki derinlik değişimini bulun.
-2. Aynı hızla su yüzeyinden $-54$ m derinliğe inmek kaç dakika sürer?
+2. Aynı hızla su yüzeyinden $-54$ m'ye inmek kaç dakika sürer?
 :::
 
 ::: exercise exr:idv-evening {level=2}
@@ -127,10 +127,10 @@ Her satırda bir hata var. Hatayı bulun ve doğru sonucu yazın.
 :::
 
 ::: exercise exr:idv-savings {level=2}
-Altı ayda Ayşe'nin kumbarasındaki paranın toplam değişimi $-90$ oldu. Bazı aylarda kumbaraya bozuk para koydu, bazı aylarda kumbaradan bozuk para çıkardı.
+Altı ayda Ayşe'nin kumbarasındaki paranın toplam değişimi $-90$ lira oldu. Bazı aylarda kumbaraya bozuk para koydu, bazı aylarda kumbaradan bozuk para çıkardı.
 
 1. Aylık ortalama değişimi bulun.
-2. Beş aydaki değişimler $20$, $-50$, $-10$, $30$ ve $-40$ oldu. Altıncı aydaki değişimi bulun.
+2. Beş aydaki değişimler $20$, $-50$, $-10$, $30$ ve $-40$ lira oldu. Altıncı aydaki değişimi bulun.
 :::
 
 ::: exercise exr:idv-chain {level=3}
@@ -148,7 +148,7 @@ Ayşe şöyle diyor: “$0 \div 0$ bölümü 1'dir, çünkü bir sayının kendi
 
 ## Konuşalım
 
-- “Bölme, çarpmayı geri alır” demek neden “bölme, paylaşmaktır” demekten daha iyidir? Paylaşmanın açıklayamayacağı bir bölüm bulun.
+- “Bölme, çarpmanın ters işlemidir” demek neden “bölme, paylaşmaktır” demekten daha iyidir? Paylaşmanın açıklayamayacağı bir bölüm bulun.
 - İşaret kuralları çarpımlar ve bölümler için aynıdır. Bu şaşırtıcı mı? Neden böyle olması gerektiğini açıklayın.
 - Bir arkadaşınıza, “kural böyle” sözlerini kullanmadan $5 \div 0$ işleminin neden bir değeri olmadığını öğretin. Çarpma sorusunu ya da @fig:idv-zero ile gösterilen şekli kullanın.
 - Küçük proje: bir hava durumu raporundan ya da bir internet sitesinden, soğuk bir yerde bir hafta boyunca her günün en düşük sıcaklığını bulun. Ortalamayı bulun. Sonra her değerden ortalamayı çıkarın ve farkların toplamının 0 olduğunu kontrol edin.

@@ -1,5 +1,5 @@
 ---
-title: Bölme çarpmayı geri alır
+title: Bölme, çarpmanın ters işlemidir
 source: content/S10-integers-and-rational-numbers/06-dividing-integers/01-division-undoes-multiplication.md
 source_hash: "fc4ac31d"
 translator: agent:tr-kimi-k3.1-pro-2026-12
@@ -12,7 +12,7 @@ Ayşe'nin 12 negatif pulu var. Bunları 3 eşit gruba ayırıyor. Her gruba 4 ne
 On iki negatif pulun 3 eşit gruba paylaştırılması. Her grubun değeri $-4$ olduğu için $(-12) \div 3 = -4$ olur.
 :::
 
-Paylaştırma, bir doğal sayıya bölerken işe yarar. Ama $-3$ gruba nasıl paylaştırabiliriz? Burada paylaştırmanın bir anlamı yoktur. Bütün sayılar için işe yarayan daha iyi bir fikir var: bölme çarpmayı geri alır. Önceki kitaplarda $12 \div 3 = 4$ olmasının nedeni $4 \times 3 = 12$ olmasıydı. Bu anlamı bütün sayılar için koruyoruz.
+Paylaştırma, bir doğal sayıya bölerken işe yarar. Ama $-3$ gruba nasıl paylaştırabiliriz? Burada paylaştırmanın bir anlamı yoktur. Bütün sayılar için işe yarayan daha iyi bir fikir var: bölme, çarpmanın ters işlemidir. Önceki kitaplarda $12 \div 3 = 4$ olmasının nedeni $4 \times 3 = 12$ olmasıydı. Bu anlamı bütün sayılar için koruyoruz.
 
 ::: definition def:idv-quotient (Bölüm) {lean="none: the school meaning of a / b as the missing factor; Mathlib defines division on Rat as multiplication by the inverse"}
 $a$ ve $b$ iki sayı ve $b$ sıfırdan farklı olmak üzere, $a \div b$ bölümü $c \times b = a$ eşitliğini sağlayan $c$ sayısıdır.
@@ -45,12 +45,12 @@ Bir eşitlik ailesi. Üstteki $-12$ çarpımı, alttaki sayılardan birine böl�
 :::
 
 ::: example ex:idv-quotient-non (Örnek olmayan bir durum)
-Eren, $12 \div 3 = 4$ olduğu için $(-12) \div 3 = 4$ yazıyor. Geri çarparak kontrol ediyor: $4 \times 3 = 12$. Ama onun $-12$'yi bulması gerekir, 12'yi değil. Demek ki 4 bölüm değildir. Doğru bölüm $-4$'tür ve $(-4) \times 3 = -12$ olur.
+Eren, $12 \div 3 = 4$ olduğu için $(-12) \div 3 = 4$ yazıyor. Çarpma yaparak kontrol ediyor: $4 \times 3 = 12$. Ama onun $-12$'yi bulması gerekir, 12'yi değil. Demek ki 4 bölüm değildir. Doğru bölüm $-4$'tür ve $(-4) \times 3 = -12$ olur.
 :::
 
 ## Bir yöntem: çarpma sorusunu sorun
 
-::: example ex:idv-method-check (Geri çarparak bölüm bulma)
+::: example ex:idv-method-check (Bölümü çarpmayla kontrol etme)
 $(-35) \div 7$ bölümünü bulun.
 
 Adım 1. Çarpma sorusunu yazın: “7 ile hangi sayının çarpımı $-35$ eder?”.
@@ -67,7 +67,7 @@ Adım 4. Bölümü yazın ve kontrol edin: $(-35) \div 7 = -5$ ve $(-5) \times 7
 :::
 
 ::: check chk:idv-division-undoes-multiplication
-1. $(-24) \div 6$ bölümünü bulun ve geri çarparak kontrol edin.
+1. $(-24) \div 6$ bölümünü bulun ve çarpma yaparak kontrol edin.
 2. $(-9) \times 5 = -45$ eşitliğinden iki bölme eşitliği yazın.
 3. Mia, $(-20) \div 4 = 5$ olduğunu söylüyor. Yanıldığını göstermek için çarpmayı kullanın.
 4. $(-9) \div 2$ ve $2 \div (-8)$ bölümlerini bulun.

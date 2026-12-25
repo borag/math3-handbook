@@ -7,8 +7,8 @@ reviewed_by: ""
 ---
 
 - Bir sayının ters işaretli sayısı, 0'dan aynı uzaklıkta, öbür tarafta bulunan sayıdır. $a$ sayısının ters işaretli sayısını $-a$ diye yazarız. 0'ın ters işaretli sayısı 0'dır.
-- Ters işaretli sayının ters işaretli sayısı, sayının kendisidir: $-(-a) = a$. Bir sayının önünde çift sayıda kısa çizgi varsa sayının kendisi, tek sayıda kısa çizgi varsa ters işaretli sayısı elde edilir.
-- Kısa çizginin üç görevi vardır: negatif işareti, ters işaretli sayı ve çıkarma. İlk ikisi tek bir görevdir, çünkü $-4$, $4$'ün ters işaretli sayısıdır.
+- Ters işaretli sayının ters işaretli sayısı, sayının kendisidir: $-(-a) = a$. Bir sayının önünde çift sayıda eksi işareti varsa sayının kendisi, tek sayıda eksi işareti varsa ters işaretli sayısı elde edilir.
+- Eksi işaretinin üç görevi vardır: negatif işareti, ters işaretli sayı ve çıkarma. İlk ikisi tek bir görevdir, çünkü $-4$, $4$'ün ters işaretli sayısıdır.
 - $-a$ sayısı her zaman negatif değildir. $a$ negatif olduğunda $-a$ pozitiftir.
 - Bir sayının mutlak değeri, onun 0'a uzaklığıdır. Bunu $\lvert a \rvert$ diye yazarız. Böylece $\lvert -5 \rvert = \lvert 5 \rvert = 5$ olur.
 - Bir mutlak değer asla negatif değildir ve yalnızca 0 sayısı için 0'dır. Bir sayı ile ters işaretli sayısının mutlak değerleri aynıdır.

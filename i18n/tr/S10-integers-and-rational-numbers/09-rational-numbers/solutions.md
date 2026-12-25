@@ -8,14 +8,14 @@ reviewed_by: ""
 
 ::: answer chk:rq-negative-fractions
 1. $\tfrac{11}{4} = 2\tfrac{3}{4}$, bu yüzden $-\tfrac{11}{4} = -2\tfrac{3}{4}$. Bu sayı $-3$ ile $-2$ arasındadır.
-2. $\tfrac{9}{-12} = -\tfrac{9}{12} = -\tfrac{3}{4}$; pay ve payda $\gcd(9, 12) = 3$'e bölünür.
+2. $\tfrac{9}{-12} = -\tfrac{9}{12} = -\tfrac{3}{4}$; pay ve payda $\operatorname{EBOB}(9, 12) = 3$'e bölünür.
 3. Pozitiftir: iki eksi işareti birbirini götürür, bu yüzden $\tfrac{-4}{-5} = \tfrac{4}{5}$.
 4. $-1\tfrac{1}{2} = -1 - \tfrac{1}{2} = -\tfrac{3}{2}$.
 :::
 
 ::: answer chk:rq-the-rational-numbers
 1. $-7 = \tfrac{-7}{1}$, $0.6 = \tfrac{6}{10} = \tfrac{3}{5}$ ve $-2\tfrac{2}{3} = \tfrac{-8}{3}$.
-2. $-0.45 = \tfrac{-45}{100} = -\tfrac{9}{20}$; pay ve payda $\gcd(45, 100) = 5$'e bölünür.
+2. $-0.45 = \tfrac{-45}{100} = -\tfrac{9}{20}$; pay ve payda $\operatorname{EBOB}(45, 100) = 5$'e bölünür.
 3. $-\tfrac{5}{6} = -0.8333\ldots$ Devreder: 8'den sonra 3 rakamı sonsuza kadar gelir.
 4. İlk kısım doğrudur: $n = \tfrac{n}{1}$. İkinci kısım yanlıştır: $-\tfrac{1}{2}$ bir rasyonel sayıdır ama tam sayı değildir.
 :::
@@ -160,5 +160,5 @@ $2 \times 5 = 10$ eşitliğini kullanın. Pay ve paydayı, paydadaki 2 ve 5 çar
 :::
 
 ::: solution exr:rq-ends
-$b$ sayısının $m$ tane 2 ve $n$ tane 5 çarpanı olduğunu kabul edin; $k$ de $m$ ile $n$'den büyük olanı olsun. Pay ve paydayı $k - m$ tane ek 2 çarpanı ve $k - n$ tane ek 5 çarpanıyla çarpın. Böylece payda, $k$ tane 2 ve $k$ tane 5 çarpanının, yani $k$ tane 10'un çarpımı olur. Bu paydaya sahip bir kesir, ondalık noktadan sonra $k$ basamağı olan bir ondalık sayıdır, dolayısıyla sonludur. $-\tfrac{7}{40}$ için: $40 = 2^3 \times 5$ olduğundan $5^2 = 25$ ile çarpılır ve $-\tfrac{7}{40} = -\tfrac{175}{1000} = -0.175$ elde edilir. $-\tfrac{3}{125}$ için: $125 = 5^3$ olduğundan $2^3 = 8$ ile çarpılır ve $-\tfrac{3}{125} = -\tfrac{24}{1000} = -0.024$ elde edilir.
+$b$ sayısının $m$ tane 2 ve $n$ tane 5 çarpanı olduğunu kabul edin; $k$ de $m$ ile $n$'den büyük olanı olsun. Pay ve paydayı $k - m$ tane ek 2 çarpanı ve $k - n$ tane ek 5 çarpanıyla çarpın. Böylece payda, $k$ tane 2 ve $k$ tane 5 çarpanının, yani $k$ tane 10'un çarpımı olur. Bu paydaya sahip bir kesrin ondalık gösteriminde noktadan sonra $k$ basamak vardır, dolayısıyla bu gösterim sonludur. $-\tfrac{7}{40}$ için: $40 = 2^3 \times 5$ olduğundan $5^2 = 25$ ile çarpılır ve $-\tfrac{7}{40} = -\tfrac{175}{1000} = -0.175$ elde edilir. $-\tfrac{3}{125}$ için: $125 = 5^3$ olduğundan $2^3 = 8$ ile çarpılır ve $-\tfrac{3}{125} = -\tfrac{24}{1000} = -0.024$ elde edilir.
 :::

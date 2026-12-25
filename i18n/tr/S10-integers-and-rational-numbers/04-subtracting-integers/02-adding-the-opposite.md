@@ -82,5 +82,5 @@ Kuralı kullanmak için iki değişiklik yapın. Eksi işareti artı işareti ol
 1. Her farkı bir toplam olarak yazın ve sonucu bulun: $3 - 8$, $-5 - 4$ ve $0 - 7$.
 2. $2.5 - 6$ ve $-\tfrac{1}{4} - \tfrac{1}{2}$ farklarını bulun.
 3. $1 - 4$ işlemini pullarla gösterin. Kaç sıfır çifti eklemeniz gerekir?
-4. Mai şöyle diyor: “$a - b = a + (-b)$ kuralı yalnızca $b$ pozitifken geçerlidir.” Haklı mı? İspata bakın.
+4. Mai şöyle diyor: “$a - b = a + (-b)$ kuralı yalnızca $b$ pozitifken geçerlidir.” Dediği doğru mu? İspata bakın.
 :::

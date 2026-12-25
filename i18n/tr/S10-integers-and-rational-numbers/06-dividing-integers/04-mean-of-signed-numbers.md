@@ -37,9 +37,9 @@ Sıcaklıkların $-3$'ten farkları $-3$, $1$, $4$, $-1$ ve $-1$'dir. Bunların 
 Leo, $-6$, $-2$, $1$, $-4$ ve $-4$ sayılarının aritmetik ortalamasını buluyor. İşaretleri atıyor ve $6 + 2 + 1 + 4 + 4 = 17$ buluyor. Sonra bölüyor: $17 \div 5 = 3.4$. Ama günler soğuktu ve beş değerin dördü 0'ın altındaydı. 3.4 derecelik bir aritmetik ortalama doğru olamaz. İşaretler sayıların bir parçasıdır ve doğru aritmetik ortalama $-3$'tür.
 :::
 
-## Eksik bir değeri bulmak
+## Verilmeyen bir değeri bulmak
 
-::: example ex:idv-method-mean (Eksik bir sıcaklık)
+::: example ex:idv-method-mean (Verilmeyen bir sıcaklık)
 Dört günde saat 06:00'daki sıcaklıkların aritmetik ortalaması $-2$ dereceydi. Günlerin üçünde sıcaklıklar $-5$, $1$ ve $-3$ dereceydi. Dördüncü günün sıcaklığını bulun.
 
 Adım 1. Aritmetik ortalamanın gerektirdiği toplamı bulun: $4 \times (-2) = -8$.

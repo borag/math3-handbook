@@ -115,9 +115,9 @@ reviewed_by: ""
 :::
 
 ::: solution exr:imu-account
-1. $-15$.
-2. $6 \times (-15) = -90$.
-3. Daha fazlaydı. Dört hafta önceden şimdiye değişim $4 \times (-15) = -60$ olduğundan, 4 hafta önce birikimleri 60 daha fazlaydı. Tek bir çarpımla: $(-4) \times (-15) = 60$.
+1. $-15$ lira.
+2. $6 \times (-15) = -90$ lira.
+3. Daha fazlaydı. Dört hafta önceden şimdiye değişim $4 \times (-15) = -60$ lira olduğundan, 4 hafta önce birikimleri 60 lira daha fazlaydı. Tek bir çarpımla: $(-4) \times (-15) = 60$ lira.
 :::
 
 ::: solution exr:imu-largest
@@ -136,7 +136,7 @@ Altı çarpım şunlardır: $(-5) \times (-2) = 10$, $(-5) \times 3 = -15$, $(-5
 ::: solution exr:imu-squares
 1. $36$, $36$ ve $0$.
 2. İki çarpan aynı sayıdır, bu yüzden işaretleri aynıdır. Sayı 0 değilse çarpım pozitiftir. Sayı 0 ise çarpım 0'dır.
-3. Hayır. 2. kısma göre $a \times a$ hiçbir zaman negatif değildir, $-9$ ise negatiftir.
+3. Hayır. 2. maddeye göre $a \times a$ hiçbir zaman negatif değildir, $-9$ ise negatiftir.
 :::
 
 ::: hint exr:imu-direct

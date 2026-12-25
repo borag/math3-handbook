@@ -8,12 +8,12 @@ reviewed_by: ""
 
 Bir öğretmen 72 sandalyeyi eşit sıralar hâlinde dizmek istiyor. Kaç farklı sıra sayısı mümkündür? Olası her sıra sayısı 72'nin bir bölenidir. 1'den 72'ye kadar her sayıyı deneyebiliriz. [[factorization-into-primes|Asal çarpanlara ayırma]] daha hızlı bir yol verir. $72 = 2^3 \times 3^2$ olduğundan, 72'nin her böleni bu asal sayıların bazılarının çarpımıdır.
 
-::: proposition prop:prm-divisors (Asal çarpanlara ayırmadan bölenler)
+::: proposition prop:prm-divisors (Asal çarpanlar yardımıyla bölenleri bulma)
 $n$, 1'den büyük bir doğal sayı olsun. Bir $d$ doğal sayısının $n$'yi bölmesi için gerekli ve yeterli koşul, $d$'nin her asal çarpanının $n$'nin asal çarpanları arasında olması ve her asal çarpanın $d$'de en fazla $n$'deki kadar bulunmasıdır.
 :::
 
 ::: proof
-$d$'nin $n$'yi böldüğünü varsayalım, yani $n = d \times e$ olsun. $d$'nin asal çarpanlara ayrılışının yanına $e$'nin asal çarpanlara ayrılışını yazalım. Bunlar birlikte, asal sayıların $n$'ye eşit bir çarpımını verir. @thm:prm-fundamental gereğince bu, $n$'nin asal çarpanlara ayrılışıdır. Böylece $d$'nin her asal çarpanı, $n$'nin çarpanlara ayrılışında en az $d$'deki kadar bulunur. Öte yandan, $d$'nin asal çarpanlarının $n$'nin asal çarpanlarının bir parçası olduğunu varsayalım. $n$'nin geriye kalan asal çarpanlarının çarpımı $e$ olsun. O zaman $d \times e = n$ olur, yani $d$, $n$'yi böler.
+$d$'nin $n$'yi böldüğünü varsayalım, yani $n = d \times e$ olsun. $d$'nin asal çarpanlarının çarpımının yanına $e$'nin asal çarpanlarının çarpımını yazalım. Bunlar birlikte, asal sayıların $n$'ye eşit bir çarpımını verir. @thm:prm-fundamental gereğince bu, $n$'nin asal çarpanlarına ayrılmış hâlidir. Böylece $d$'nin her asal çarpanı, $n$'nin asal çarpanlarına ayrılmış hâlinde en az $d$'deki kadar bulunur. Öte yandan, $d$'nin asal çarpanlarının $n$'nin asal çarpanlarının bir parçası olduğunu varsayalım. $n$'nin geriye kalan asal çarpanlarının çarpımı $e$ olsun. O zaman $d \times e = n$ olur, yani $d$, $n$'yi böler.
 :::
 
 Demek ki $72 = 2^3 \times 3^2$ sayısının bir böleni $2^i \times 3^j$ biçimindedir; burada $i$, 0, 1, 2 veya 3, $j$ ise 0, 1 veya 2'dir. $2^0$ ve $3^0$ burada 1 anlamına gelir: o asal sayı kullanılmaz. @fig:prm-divisors bütün bölenleri bir tabloda gösterir. Toplam $4 \times 3 = 12$ bölen vardır, yani öğretmenin 12 seçeneği vardır.
@@ -32,14 +32,14 @@ $n = p^a \times q^b$ ve $p$ ile $q$ iki farklı asal sayıysa, $n$'nin $(a + 1) 
 
 ## Tam kareler
 
-Bir doğal sayı, bir $m$ doğal sayısı için $m \times m$'ye eşitse ona tam kare denir; örneğin $36 = 6 \times 6$. Asal çarpanlara ayrılışlarına bakın: $36 = 2^2 \times 3^2$ ve $144 = 2^4 \times 3^2$. Bütün üsler çifttir.
+Bir doğal sayı, bir $m$ doğal sayısı için $m \times m$'ye eşitse ona tam kare denir; örneğin $36 = 6 \times 6$. Asal çarpanlarına ayrılmış hâllerine bakın: $36 = 2^2 \times 3^2$ ve $144 = 2^4 \times 3^2$. Bütün üsler çifttir.
 
 ::: proposition prop:prm-square (Tam karenin üsleri çifttir)
-1'den büyük bir doğal sayının tam kare olması için gerekli ve yeterli koşul, asal çarpanlara ayrılışındaki her üssün çift olmasıdır.
+1'den büyük bir doğal sayının tam kare olması için gerekli ve yeterli koşul, asal çarpanlarına ayrılmış hâlindeki her üssün çift olmasıdır.
 :::
 
 ::: proof
-$n = m \times m$ ise $n$'nin asal çarpanlara ayrılışı, $m$'nin asal çarpanlara ayrılışının iki kez yazılmasıdır. Böylece her asal çarpan çift sayıda bulunur. Öte yandan $n$'nin her üssü çiftse, her asal çarpanın yarısını $m$'ye koyun. O zaman $m \times m = n$ olur.
+$n = m \times m$ ise $n$'nin asal çarpanlarına ayrılmış hâli, $m$'nin asal çarpanlarının çarpımının iki kez yazılmasıdır. Böylece her asal çarpan çift sayıda bulunur. Öte yandan $n$'nin her üssü çiftse, her asal çarpanın yarısını $m$'ye koyun. O zaman $m \times m = n$ olur.
 :::
 
 ::: example ex:prm-divisors (Bölenler ve tam kareler)

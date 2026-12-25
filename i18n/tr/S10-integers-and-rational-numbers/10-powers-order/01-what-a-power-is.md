@@ -11,7 +11,7 @@ Açılıştaki hücrelerin sayısı her saat iki katına çıkar. 5 saat sonra s
 ::: definition def:pwr-power (Kuvvet, taban ve üs) {lean="none: the school definition as a repeated product for a whole exponent of at least 1; Mathlib defines Monoid.npow by recursion, with pow_succ"}
 $a$ bir sayı ve $n \ge 1$ olmak üzere $n$ bir doğal sayı olsun. $a^{n}$ **kuvvet**i, her biri $a$'ya eşit olan $n$ çarpanın çarpımıdır:
 $$a^{n} = a \times a \times \cdots \times a \quad (n \text{ çarpan}).$$
-$a$ sayısına kuvvetin **taban**ı, $n$ sayısına da **üs** denir. $n = 1$ için çarpımda tek çarpan vardır, dolayısıyla $a^{1} = a$ olur.
+$a$ sayısına kuvvetin **taban**ı, $n$ sayısına da **üs** denir. $a^{n}$ biçimindeki ifadelere üslü ifade denir. $n = 1$ için çarpımda tek çarpan vardır, dolayısıyla $a^{1} = a$ olur.
 :::
 
 $2^{5}$ ifadesini “2 üssü 5” ya da “2'nin 5. kuvveti” diye okuruz. Üssü 2 olan bir kuvvete kare, üssü 3 olan bir kuvvete küp denir. @fig:pwr-square-cube içinde gösterildiği gibi, bu adlar geometriden gelir. Kenarı 4 olan bir karede $4^{2} = 16$ birim kare, ayrıtı 2 olan bir küpte $2^{3} = 8$ birim küp vardır.

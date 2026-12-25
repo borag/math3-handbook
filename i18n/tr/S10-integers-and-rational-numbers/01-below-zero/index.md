@@ -24,10 +24,10 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - sıfır düzeyinin altındaki sıcaklıkları, yükseklikleri ve katları negatif sayılarla okuyup yazmak;
 - bir sayının pozitif mi, negatif mi, yoksa hiçbiri mi olduğunu söylemek;
-- tam sayıları, ondalık sayıları ve kesirleri iki yönlü bir sayı doğrusuna yerleştirmek;
+- tam sayıları, ondalık gösterimle verilen sayıları ve kesirleri iki yönlü bir sayı doğrusuna yerleştirmek;
 - iki sayıyı $<$ ve $>$ ile karşılaştırmak ve bir sayı listesini sıralamak;
 - yukarı ya da aşağı bir değişimi işaretli bir sayıyla ifade etmek ve 0'dan geçen bir değişimi sayarak bulmak.
 
 ## Başlamadan önce
 
-Doğal sayılar, kesirler ve ondalık sayılar için sayı doğrusunu (S5, Bölüm 2) ve 0'a eşit ya da 0'dan büyük sayılar için $<$ ve $>$ işaretlerini (S6, Bölüm 3) bilmeniz gerekir. Ayrıca cetvelde ya da ölçü kabında olduğu gibi bir ölçeği okuyabilmeniz gerekir. Emin değilseniz kitabın başındaki “Hazır mısınız?” testini yapın.
+Doğal sayılar, kesirler ve ondalık gösterimler için sayı doğrusunu (S5, Bölüm 2) ve 0'a eşit ya da 0'dan büyük sayılar için $<$ ve $>$ işaretlerini (S6, Bölüm 3) bilmeniz gerekir. Ayrıca cetvelde ya da ölçü kabında olduğu gibi bir ölçeği okuyabilmeniz gerekir. Emin değilseniz kitabın başındaki “Hazır mısınız?” testini yapın.

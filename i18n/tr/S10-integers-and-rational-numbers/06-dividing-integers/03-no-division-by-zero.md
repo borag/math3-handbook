@@ -13,7 +13,7 @@ Hesap makinesine $5 \div 0$ yazın. Hesap makinesi bir hata ya da E harfi göste
 :::
 
 ::: proposition prop:idv-no-zero (Sıfıra bölmede bölüm yoktur)
-$a$, 0 olmayan bir sayı olsun. O zaman hiçbir $c$ sayısı $c \times 0 = a$ eşitliğini sağlamaz. Bu yüzden $a \div 0$ ifadesinin değeri yoktur.
+$a$, 0 olmayan bir sayı olsun. O zaman hiçbir $c$ sayısı $c \times 0 = a$ eşitliğini sağlamaz. Bu yüzden $a \div 0$ ifadesinin değeri yoktur. Böyle ifadelere tanımsız denir.
 :::
 
 ::: proof
@@ -51,7 +51,7 @@ $1 \div 0$ ifadesinin değeri olarak neden çok büyük bir sayı seçmiyoruz? B
 | --- | --- | --- | --- | --- | --- | --- |
 | $1 \div$ bölen | $10$ | $100$ | $1000$ | $-1000$ | $-100$ | $-10$ |
 
-Bölen 0'a sağdan yaklaşırken bölümler sınırsızca büyür. Soldan yaklaşırken bölümler negatiftir ve büyüklükleri sınırsızca artar. Hiçbir sayı $1 \div 0$ ifadesinin değeri olamaz. “Çok büyük bir sayı” düşüncesi bile işe yaramaz, çünkü iki tarafta işaret farklıdır.
+Bölen 0'a sağdan yaklaşırken bölümler sınırsızca büyür. Soldan yaklaşırken bölümler negatiftir ve mutlak değerleri sınırsızca artar. Hiçbir sayı $1 \div 0$ ifadesinin değeri olamaz. “Çok büyük bir sayı” düşüncesi bile işe yaramaz, çünkü iki tarafta işaret farklıdır.
 
 ::: example ex:idv-method-zero (Bölümün değeri var mı?)
 $(-6) \div (2 - 2)$ ve $(2 - 2) \div (-6)$ ifadelerinin değeri olup olmadığına karar verin.

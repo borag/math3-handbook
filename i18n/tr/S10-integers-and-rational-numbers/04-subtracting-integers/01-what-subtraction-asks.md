@@ -8,7 +8,7 @@ reviewed_by: ""
 
 $7 - 3$ kaçtır? Cevabın 4 olduğunu biliyorsunuz, ama neden? Nedenlerden biri $3 + 4 = 7$ olmasıdır. $7 - 3$ farkı, 7 elde etmek için 3'e eklediğiniz sayıdır. Önceki kitaplarda bu düşünceyi bir çıkarmayı toplamayla kontrol etmek için kullandınız. Bu kısımda bu düşünce, bütün sayılar için çıkarmanın anlamı olur.
 
-## Eksik toplanan
+## Verilmeyen toplanan
 
 Doğal sayılarda bazı çıkarmaların cevabı yoktur. 2 elde etmek için 5'e ekleyebileceğiniz bir doğal sayı yoktur. Ama artık negatif sayıları biliyoruz. 5'e $-3$ eklerseniz $5 + (-3) = 2$ elde edersiniz. Böylece “2 elde etmek için 5'e ne eklemeliyim?” sorusunun bir cevabı vardır ve cevap $-3$'tür.
 

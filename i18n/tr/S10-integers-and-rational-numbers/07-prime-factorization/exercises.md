@@ -21,7 +21,7 @@ Her sayı için, asal olup olmadığına karar vermek için denemeniz gereken as
 :::
 
 ::: exercise exr:prm-trees {level=1}
-Her sayının çarpan ağacını çizin ve asal çarpanlara ayrılışını kuvvetlerle yazın.
+Her sayının çarpan ağacını çizin ve sayıyı asal çarpanlarının çarpımı olarak kuvvetlerle yazın.
 
 1. 48.
 2. 75.
@@ -36,7 +36,7 @@ Her sayıyı, her adımda en küçük asal bölenine bölerek asal çarpanların
 :::
 
 ::: exercise exr:prm-back {level=1}
-Asal çarpanlara ayrılışı verilen her sayıyı bulun.
+Asal çarpanlarına ayrılmış hâli verilen her sayıyı bulun.
 
 1. $2^2 \times 3 \times 5$.
 2. $2 \times 3^3$.
@@ -60,7 +60,7 @@ Her çarpımı, çarpanları sıralı olacak biçimde kuvvetler kullanarak yazı
 :::
 
 ::: exercise exr:prm-divides {level=2}
-$n = 2^3 \times 3 \times 5^2$ olsun. Bu sayılardan hangileri $n$'yi böler? Bölme işlemi yerine asal çarpanlara ayrılışları kullanın.
+$n = 2^3 \times 3 \times 5^2$ olsun. Bu sayılardan hangileri $n$'yi böler? Bölme işlemi yerine sayıların asal çarpanlarına ayrılmış hâllerini kullanın.
 
 8, 9, 25, 12, 16, 50.
 :::
@@ -111,19 +111,19 @@ Her doğal sayı, bir $k$ doğal sayısı için $6k$, $6k + 1$, $6k + 2$, $6k + 
 Her önerme yanlıştır. Nedenini açıklayın ve önermeyi düzeltin.
 
 1. 51 asaldır.
-2. 36'nın asal çarpanlara ayrılışı $2^2 \times 9$'dur.
+2. 36'nın asal çarpanlarına ayrılmış hâli $2^2 \times 9$'dur.
 3. $2^3 \times 3$ sayısının $3 \times 1 = 3$ böleni vardır.
 4. 1 asal sayıdır, çünkü onu 1 ve kendisi dışında hiçbir sayı bölmez.
 :::
 
 ::: exercise exr:prm-odd-divisors {level=2}
-360'ın tek sayı olan bölenlerini listeleyin. Bunları asal çarpanlara ayrılıştan nasıl bulabilirsiniz?
+360'ın tek sayı olan bölenlerini listeleyin. Bunları 360'ın asal çarpanlarına ayrılmış hâlinden nasıl bulabilirsiniz?
 :::
 
 ::: exercise exr:prm-endless {level=3}
 1. 2, 3, 5 ve 7 asal sayılarını çarpın ve 1 ekleyin. 2, 3, 5 ve 7'nin hiçbirinin sonucu bölmediğini gösterin.
 2. Birinin size bir asal sayı listesi verdiğini varsayın. Neden listede olmayan bir asal sayı olduğunu açıklayın.
-3. $2 \times 3 \times 5 \times 7 \times 11 \times 13 + 1$ sayısı $30\,031 = 59 \times 509$'dur. Yani asal değildir. Bu, 2. bentteki gerekçenizi geçersiz kılar mı?
+3. $2 \times 3 \times 5 \times 7 \times 11 \times 13 + 1$ sayısı $30\,031 = 59 \times 509$'dur. Yani asal değildir. Bu, 2. maddedeki gerekçenizi geçersiz kılar mı?
 :::
 
 ::: exercise exr:prm-twelve {level=3}

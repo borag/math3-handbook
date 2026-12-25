@@ -111,13 +111,13 @@ reviewed_by: ""
 :::
 
 ::: solution exr:isb-account
-1. $-15 - (-40) = 25$. Değişim pozitiftir, yani 25 biriktirdi.
-2. $-20 - 30 = -50$. Değişim $-50$'dir, yani 50 harcadı.
+1. $-15 - (-40) = 25$. Değişim pozitiftir, yani 25 lira biriktirdi.
+2. $-20 - 30 = -50$. Değişim $-50$ liradır, yani 50 lira harcadı.
 3. $-25 - (-10) = -25 + 10 = -15$. Bir borcu silmek bakiyeyi büyütür.
 :::
 
 ::: solution exr:isb-errors
-1. İlk çizgi $-3$'ün işaretidir, bu yüzden yalnızca bir çıkarma vardır. Doğru cevap $-3 + (-5) = -8$.
+1. İlk eksi işareti $-3$ sayısının işaretidir, bu yüzden yalnızca bir çıkarma vardır. Doğru cevap $-3 + (-5) = -8$.
 2. Leo ilk sayının işaretini değiştirdi. Doğru cevap $4 + (-9) = -5$.
 3. Leo yalnızca bir değişiklik yaptı: $-2$ sayısını aynen bıraktı. $-2$'nin ters işaretlisi 2'dir, bu yüzden doğru cevap $-6 + 2 = -4$.
 :::
@@ -157,7 +157,7 @@ $(a + b) + (-a + (-b)) = 0$ olduğunu gösterin. Sonra bir sayıyla toplandığ�
 
 ::: solution exr:isb-opposite-sum
 1. Değişme ve birleşme özelliklerine göre $(a + b) + (-a + (-b)) = (a + (-a)) + (b + (-b)) = 0 + 0 = 0$. Bölüm 3'e göre, bir sayıyla toplandığında 0 veren yalnızca bir sayı vardır: onun ters işaretlisi. Bu yüzden $-a + (-b)$, $a + b$'nin ters işaretlisidir. Kontrol: $-(5 + (-8)) = -(-3) = 3$ ve $-5 + 8 = 3$.
-2. @thm:isb-add-opposite ve 1. kısma göre $-(a - b) = -(a + (-b)) = -a + (-(-b)) = -a + b$. Değişme özelliği gereğince bu $b + (-a)$ olur; bu da $b - a$ demektir.
+2. @thm:isb-add-opposite ve 1. maddeye göre $-(a - b) = -(a + (-b)) = -a + (-(-b)) = -a + b$. Değişme özelliği gereğince bu $b + (-a)$ olur; bu da $b - a$ demektir.
 :::
 
 ::: hint exr:isb-triangle

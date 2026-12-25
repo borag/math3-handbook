@@ -6,7 +6,7 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: ""
 ---
 
-Bir asansör 4 kat yukarı, sonra 4 kat aşağı gider. Bir dalgıç 6 m aşağı, sonra 6 m yukarı gider. Bir banka hesabına 50 yatırılır, sonra hesaptan 50 çekilir. Her durumda ikinci hareket birincisini geri alır ve başladığınız yere dönersiniz. Bu tür hareketler, birbirine ait çiftlerdir. Sayı doğrusunda $4$ ile bu şekilde eşleşen sayı hangisidir?
+Bir asansör 4 kat yukarı, sonra 4 kat aşağı gider. Bir dalgıç 6 m aşağı, sonra 6 m yukarı gider. Bir banka hesabına 50 lira yatırılır, sonra hesaptan 50 lira çekilir. Her durumda ikinci hareket birincinin tam tersidir ve başladığınız yere dönersiniz. Bu tür hareketler, birbirine ait çiftlerdir. Sayı doğrusunda $4$ ile bu şekilde eşleşen sayı hangisidir?
 
 ## 0'a göre ayna görüntüsü
 
@@ -30,7 +30,7 @@ Yani $4$'ün ters işaretli sayısı $-4$, $-4$'ün ters işaretli sayısı $4$'
 :::
 
 ::: example ex:opp-not-opposite (Örnek olmayan bir durum)
-Leo şöyle diyor: “4'ün ters işaretli sayısı $\tfrac{1}{4}$'dir, çünkü onu baş aşağı çevirirsiniz.” Ama $\tfrac{1}{4}$, 0'ın 4 ile aynı tarafındadır ve 0'dan aynı uzaklıkta değildir. Bu yüzden $\tfrac{1}{4}$, 4'ün ters işaretli sayısı değildir. O, 4'ün başka bir eşidir; adı 4'ün çarpmaya göre tersidir ve onunla kesirlerde bölmeyi öğrenirken karşılaşmıştınız.
+Leo şöyle diyor: “4'ün ters işaretli sayısı $\tfrac{1}{4}$'dir, çünkü onu baş aşağı çevirirsiniz.” Ama $\tfrac{1}{4}$, 0'ın 4 ile aynı tarafındadır ve 0'dan aynı uzaklıkta değildir. Bu yüzden $\tfrac{1}{4}$, 4'ün ters işaretli sayısı değildir. $\tfrac{1}{4}$, 4'ün çarpmaya göre tersidir. Bununla kesirlerde bölmeyi öğrenirken karşılaşmıştınız.
 :::
 
 ## Ters işaretli sayının ters işaretli sayısı
@@ -50,11 +50,11 @@ $$-(-a) = a.$$
 $-a$ ters işaretli sayısı, $a$ ile 0'dan aynı uzaklıkta, öbür taraftadır. $-a$'nın ters işaretli sayısı da yine 0'dan aynı uzaklıkta, $-a$'nın öbür tarafındadır. Bu, $a$'nın tarafıdır. Yani $a$'nın tarafında, 0'dan uzaklığı $a$'nın 0'dan uzaklığına eşit olan noktadır; bu nokta $a$'nın kendisidir. $a$ 0 olduğunda, her iki ters işaretli sayı da 0'dır.
 :::
 
-Bir ayna görüntüsünün ayna görüntüsü ilk resmi geri verir. Aynı şekilde ikinci adım birincisini geri alır; tıpkı bu kısmın başındaki asansör ve dalgıç örneğinde olduğu gibi.
+Bir ayna görüntüsünün ayna görüntüsü ilk resmi geri verir. Aynı şekilde ikinci adım sizi ilk sayıya geri götürür; tıpkı bu kısmın başındaki asansör ve dalgıç örneğinde olduğu gibi.
 
-## Kısa çizginin üç görevi
+## Eksi işaretinin üç görevi
 
-Kısa yatay çizginin bu kitapta üç görevi vardır.
+Eksi işaretinin bu kitapta üç görevi vardır.
 
 1. $-4$ yazımında negatif işaretidir. Sayının 0'ın 4 birim solunda olduğunu söyler.
 2. $-a$ ve $-(-3)$ yazımlarında “ters işaretli sayısı” anlamına gelir. 0'a göre ayna görüntüsünü almanızı söyler.
@@ -71,16 +71,16 @@ Adım 2. Sonraki ters işaretli sayıyı alın. $7$'nin ters işaretli sayısı 
 
 Adım 3. Cevabı yazın. $-(-(-7)) = -7$.
 
-Ters işaretli sayıyı her alışta sayı 0'ın öbür tarafına geçer. Çift sayıda çizgi onu başladığı tarafa geri getirir, tek sayıda çizgi ise öbür tarafta bırakır.
+Ters işaretli sayıyı her alışta sayı 0'ın öbür tarafına geçer. Çift sayıda eksi işareti onu başladığı tarafa geri getirir, tek sayıda eksi işareti ise öbür tarafta bırakır.
 :::
 
 ::: pitfall pit:opp-negative (Bir sayının ters işaretli sayısı negatif olmak zorunda değildir)
-Leo, $-a$ ifadesini “negatif bir sayı” diye okur. Bu yalnızca $a$ pozitifken doğrudur. $a = -4$ ise $-a = -(-4) = 4$ olur ve bu pozitiftir. $-a$ içindeki çizgi “0'ın sol tarafı” değil, “0'ın öbür tarafı” demektir. Böylece $-a$, $a$ pozitifken negatif, $a$ negatifken pozitif, $a$ 0 iken de 0'dır.
+Leo, $-a$ ifadesini “negatif bir sayı” diye okur. Bu yalnızca $a$ pozitifken doğrudur. $a = -4$ ise $-a = -(-4) = 4$ olur ve bu pozitiftir. $-a$ ifadesindeki eksi işareti “0'ın sol tarafı” değil, “0'ın öbür tarafı” demektir. Böylece $-a$, $a$ pozitifken negatif, $a$ negatifken pozitif, $a$ 0 iken de 0'dır.
 :::
 
 ::: check chk:opp-opposites
 1. Her sayının ters işaretli sayısını yazın: $12$, $-0.4$, $-\tfrac{2}{3}$, $0$.
 2. $-(-15)$ ve $-(-(-2.5))$ ifadelerinin değerini bulun.
 3. $-a$ ifadesi hangi $a$ sayısı için $a$'ya eşittir?
-4. $8 - (-3)$ içindeki her çizginin görevini söyleyin.
+4. $8 - (-3)$ işlemindeki her eksi işaretinin görevini söyleyin.
 :::

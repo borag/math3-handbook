@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kış sabahı hava sıfırın 4 derece altında. Öğlen hava 6 derece daha sıcak. Öğlen sıcaklık kaç derece? Bir dalgıç deniz yüzeyinin 12 m altında ve 5 m daha aşağı iniyor. Şimdi neredesi? Bir arkadaşınıza 30 borcunuz var ve 20 ödüyorsunuz. Hâlâ ne kadar borcunuz var? Bu soruların her biri sıfırdan küçük sayılar ister. Bu kitap size bu sayılarla hesap yapmayı ve her kuralın neden doğru olduğunu bilmeyi öğretir.
+Kış sabahı hava sıfırın 4 derece altında. Öğlen hava 6 derece daha sıcak. Öğlen sıcaklık kaç derece? Bir dalgıç deniz yüzeyinin 12 m altında ve 5 m daha aşağı iniyor. Şimdi nerede? Bir arkadaşınıza 30 lira borcunuz var ve 20 lira ödüyorsunuz. Hâlâ ne kadar borcunuz var? Bu soruların her biri sıfırdan küçük sayılar ister. Bu kitap size bu sayılarla hesap yapmayı ve her kuralın neden doğru olduğunu bilmeyi öğretir.
 
 ## Neden okumalı
 
@@ -22,7 +22,7 @@ Kitabın iki konusu daha var. Bölüm 7 ve 8 doğal sayılara döner. 1'den büy
 
 ## Bu kitap kimler için
 
-Kitap, okulun altıncı ve yedinci yıllarındaki öğrenciler ve matematiğe yeniden başlamak isteyen yetişkinler için. Pek çok yetişkin buradan başlar, çünkü okul matematiğinin kuralları negatif sayılarda nedensiz numaralara benzemeye başlamıştır. Siz de böyleyseniz sonraki sayfalardaki “Hazır mısınız?” testini çözün. Yaklaşık 20 dakika sürer. Bölüm 1 ile başlayıp başlayamayacağınızı ya da önce daha önceki bir kitabın hangi bölümünü okumanız gerektiğini söyler.
+Kitap, okulun altıncı ve yedinci yıllarındaki öğrenciler ve matematiğe yeniden başlamak isteyen yetişkinler için. Pek çok yetişkin buradan başlar, çünkü okul matematiğinin kuralları negatif sayılarda, nedeni söylenmeyen ezber kurallara benzemeye başlamıştır. Siz de böyleyseniz sonraki sayfalardaki “Hazır mısınız?” testini çözün. Yaklaşık 20 dakika sürer. Bölüm 1 ile başlayıp başlayamayacağınızı ya da önce daha önceki bir kitabın hangi bölümünü okumanız gerektiğini söyler.
 
 Doğal sayıları, kesirleri ve ondalık gösterimleri, hepsi 0 ya da 0'dan büyük olmak üzere, toplamayı, çıkarmayı, çarpmayı ve bölmeyi bilmeniz gerekir. Doğal sayılar için işlem önceliğini, çarpanları, katları ve asal sayıları bilmeniz gerekir. Ayrıca bir ızgara üzerine nokta yerleştirebilmelisiniz. Test bunların her birini denetler.
 
@@ -50,9 +50,9 @@ Yanınızda bir kalem ve kareli kâğıtla okuyun. Metin bir sayı doğrusu çiz
 
 ## İşaretler, para ve birimler
 
-Negatif bir sayının önünde küçük bir çizgi vardır: $-4$, “negatif dört” diye okunur. Aynı çizgi “çıkar” anlamına da gelir. Bölüm 2, tek bir işaretin neden iki işi birden yapabildiğini açıklar. Bu kitapta hesaplamalardaki negatif bir sayı çoğu zaman $5 \times (-3)$ gibi parantez içinde durur, böylece iki işaret hiçbir zaman yan yana gelmez.
+Negatif bir sayının önünde eksi işareti vardır: $-4$, “negatif dört” diye okunur. Aynı işaret “çıkar” anlamına da gelir. Bölüm 2, tek bir işaretin neden iki işi birden yapabildiğini açıklar. Bu kitapta hesaplamalardaki negatif bir sayı çoğu zaman $5 \times (-3)$ gibi parantez içinde durur, böylece iki işaret hiçbir zaman yan yana gelmez.
 
-Kitap metrik birimleri kullanır: metre, kilogram, litre, saniye ve Celsius derece. Kitapta paranın bir adı yoktur. 36 fiyatı, ülkenizin parasından 36 birim demektir ve madenî paralar 1, 2, 5, 10, 20, 50 ve 100 değerindedir. 30 borç, bir banka hesabında $-30$ diye yazılır. Ondalık gösterimler uzunluklardan, kütlelerden, zamanlardan ve sıcaklıklardan gelir.
+Kitap metrik birimleri kullanır: metre, kilogram, litre, saniye ve santigrat derece. Fiyatlar ve borçlar lira ile yazılır. Bunlar gerçek fiyatlar değildir; hesabı kolaylaştırmak için seçilmiş sayılardır. 30 liralık bir borç, bir banka hesabında $-30$ diye yazılır. Ondalık gösterimler uzunluklardan, kütlelerden, zamanlardan ve sıcaklıklardan gelir.
 
 Mai ve Leo adlı iki arkadaş pek çok bölümde yer alır. Yolculuk ederler, oyun oynarlar, puan tutarlar ve küçük bir dükkâna bakarlar. Her zaman doğru cevabı bulamazlar. Biri hata yaptığında hatayı bulun, neyin yanlış gittiğini söyleyin ve nasıl düzeltileceğini söyleyin. Bu, öğrenmenin en iyi yollarından biridir.
 
@@ -64,4 +64,4 @@ Kitabı tek başınıza okuyabilirsiniz ama hakkında konuştuğunuzda daha çok
 
 Bölüm 1 ve 2 tam sayıları kurar: doğal sayıları, onların ters işaretli sayılarını ve 0'ı, tek bir doğru üzerinde sıralı olarak. Bölüm 3 ile 6 arası, dört işlemi işaretlerle verir, her bölümde bir işlem. Onları sırayla okuyun, çünkü her bölüm kendinden öncekini kullanır. Bölüm 7 ve 8 asal sayılar, ortak bölenler ve ortak katlar hakkındadır. Bunları Bölüm 2'den sonra istediğiniz zaman okuyabilirsiniz. Bölüm 9 kesirleri ve ondalık gösterimleri negatif yana getirir, Bölüm 10 kuvvetleri ve işlem önceliğini ekler. Bölüm 11 iki sayı doğrusunu bir araya getirerek tam koordinat düzlemini oluşturur.
 
-Kitabın sonunda “Hazır mısınız?” testiyle aynı boyutta bir ara durak testi var. Bunu yapabiliyorsanız bir sonraki kitaba hazırsınız: S11 İfadeler ve Denklemler.
+Kitabın sonunda “Hazır mısınız?” testiyle aynı uzunlukta bir kitap sonu değerlendirmesi var. Bunu yapabiliyorsanız bir sonraki kitaba hazırsınız: S11 İfadeler ve Denklemler.

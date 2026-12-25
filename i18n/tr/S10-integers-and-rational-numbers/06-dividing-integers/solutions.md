@@ -131,8 +131,8 @@ Dört sıcaklığın toplamı $4 \times (-3) = -12$ olur. Bilinen üç sıcaklı
 :::
 
 ::: solution exr:idv-savings
-1. Her ay için $(-90) \div 6 = -15$.
-2. Beş değişimin toplamı $20 + (-50) + (-10) + 30 + (-40) = -50$ olur. Böylece altıncı değişim $-90 - (-50) = -40$ olur.
+1. Her ay için $(-90) \div 6 = -15$ lira.
+2. Beş değişimin toplamı $20 + (-50) + (-10) + 30 + (-40) = -50$ lira olur. Böylece altıncı değişim $-90 - (-50) = -40$ lira olur.
 :::
 
 ::: hint exr:idv-chain

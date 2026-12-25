@@ -12,7 +12,7 @@ reviewed_by: ""
 - Bir sayı ile ters işaretli sayısının toplamı 0'dır: $a + (-a) = 0$. Bir pul grubuna sıfır çiftleri koymak ya da onları gruptan çıkarmak, grubun değerini değiştirmez.
 - Aynı işaretli iki sayıyı toplamak için mutlak değerlerini toplayın ve işareti koruyun: $-3 + (-5) = -8$.
 - Farklı işaretli iki sayıyı toplamak için büyük mutlak değerden küçük mutlak değeri çıkarın ve mutlak değeri büyük olan sayının işaretini alın: $-7 + 4 = -3$.
-- Değişme ve birleşme özellikleri bütün sayılar için geçerlidir. Birçok sayının toplamı, sıra ve gruplama nasıl olursa olsun tek bir değeri vardır.
+- Değişme ve birleşme özellikleri bütün sayılar için geçerlidir. Birçok sayının toplamının, sıra ve gruplama nasıl olursa olsun, tek bir değeri vardır.
 - Uzun bir listedeki sayıları toplamak için pozitif sayıları ve negatif sayıları gruplayın, her grubu toplayın, sonra iki sonucu toplayın. Her sayı kendi işaretini korur.
 
 ## Semboller

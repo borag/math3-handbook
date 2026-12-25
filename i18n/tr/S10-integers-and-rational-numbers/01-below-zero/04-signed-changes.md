@@ -25,7 +25,7 @@ $-6$ ile $6$ arasındaki bir ölçekte iki değişim. (a) $-4$'ten $2$'ye yukar�
 ::: example ex:bz-changes (Günlük hayatta değişimler)
 1. Bir asansör $-2$. kattan $3$. kata gider. 0. kata kadar 2 kat yukarı, oradan da 3 kat daha yukarı çıkar. Değişim $+5$ kattır.
 2. $-12$ m'deki bir dalgıç, $0$ m'deki tekneye çıkar. Değişim $+12$ m'dir.
-3. Leo'nun hesabında 20 var ve 35 harcıyor. Bakiye 0'a kadar 20, sonra 15 daha aşağı iner. Yeni bakiye $-15$, değişim ise $-35$'tir.
+3. Leo'nun hesabında 20 lira var ve 35 lira harcıyor. Bakiye 0'a kadar 20 lira, sonra 15 lira daha aşağı iner. Yeni bakiye $-15$ lira, değişim ise $-35$ liradır.
 4. Bir futbol takımı 1 gol atar ve kalesinde 4 gol görür. Bu maçtaki gol farkı $-3$'tür.
 :::
 

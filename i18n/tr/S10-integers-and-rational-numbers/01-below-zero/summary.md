@@ -9,7 +9,7 @@ reviewed_by: ""
 - Termometre gibi ortasında sıfır olan bir ölçek iki yönde devam eder. Böyle bir ölçekteki bir ölçüm değeri, 0'dan bir uzaklık ve bir taraf gerektirir.
 - Pozitif sayı, 0'ın 1 ile aynı tarafında bulunur. Negatif sayı öbür taraftadır ve $-4$ örneğindeki gibi negatif işaretiyle yazılır. 0 sayısı ne pozitif ne de negatiftir.
 - Bir ölçüm değerini sayıyla yazmak için sıfır düzeyini seçin, pozitif tarafı seçin ve 0'dan uzaklığı, o tarafın işaretiyle birlikte yazın.
-- Sayı doğrusunun tamamı, yarı doğru ile onun 0'a göre ayna görüntüsünden oluşur. Pozitif sayılar sağda, negatif sayılar soldadır.
+- Sayı doğrusunun tamamı, yarı doğru ile onun 0'a göre simetriğinden oluşur. Pozitif sayılar sağda, negatif sayılar soldadır.
 - Tam sayılar, $0, 1, 2, \dots$ doğal sayıları ile $-1, -2, -3, \dots$ negatif sayılarıdır. Bunlar, 0'dan tam adımlarla ulaşılan noktalardır.
 - Doğru üzerindeki iki sayıdan solda olan daha küçüktür. Her negatif sayı 0'dan ve her pozitif sayıdan küçüktür.
 - İki negatif sayıdan 0'a daha uzak olan daha küçüktür: $-7 < -2$. Rakamları karşılaştırmayın.

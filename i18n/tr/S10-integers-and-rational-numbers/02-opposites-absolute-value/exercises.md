@@ -132,5 +132,5 @@ Cevaplarınızı sayı doğrusuyla açıklayın.
 
 - Leo şöyle diyor: “Mutlak değer eksi işaretini kaldırır.” Bu kural ne zaman doğru cevabı, ne zaman yanlış cevabı verir? Cevabınızda $-\lvert -4 \rvert$ ifadesini kullanın.
 - $\lvert x \rvert = 3$ sorusunun neden iki cevabı, $\lvert x \rvert = 0$ sorusunun neden bir cevabı vardır ve $\lvert x \rvert = -3$ sorusunun neden hiç cevabı yoktur?
-- Bir arkadaşınıza @fig:opp-double ile $-(-3) = 3$ olduğunu öğretin. Sonra arkadaşınızdan $-(-(-(-(-1))))$ ifadesinin değerini bulmasını ve kısa çizgileri sayarak cevabı açıklamasını isteyin.
+- Bir arkadaşınıza @fig:opp-double ile $-(-3) = 3$ olduğunu öğretin. Sonra arkadaşınızdan $-(-(-(-(-1))))$ ifadesinin değerini bulmasını ve eksi işaretlerini sayarak cevabı açıklamasını isteyin.
 - Küçük proje: bir kavanozu kuru fasulye ya da düğmelerle doldurun ve bunları sayın. On kişiden sayıyı tahmin etmelerini isteyin. Her tahminin hatasını işaretiyle birlikte yazın, hataları @fig:opp-guesses benzeri bir sayı doğrusu üzerinde gösterin ve en iyi tahmini bulun. Fazla tahmin edenler mi çoktu, az tahmin edenler mi?

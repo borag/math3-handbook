@@ -103,7 +103,7 @@ $-8 + (-5) + 9 + (-3)$. Negatif sayılar $-16$ eder ve $-16 + 9 = -7$. Sonunda $
 :::
 
 ::: solution exr:iad-account
-Bakiyeler sırasıyla $25 + (-40) = -15$, sonra $-15 + 10 = -5$, sonra $-5 + (-15) = -20$, sonra $-20 + 30 = 10$ olur. Tek bir toplam olarak: $25 + (-40) + 10 + (-15) + 30$. Pozitif sayılar 65, negatif sayılar $-55$ eder. Böylece son bakiye, önceki gibi $65 + (-55) = 10$ olur.
+Bakiyeler sırasıyla $25 + (-40) = -15$ lira, sonra $-15 + 10 = -5$ lira, sonra $-5 + (-15) = -20$ lira, sonra $-20 + 30 = 10$ lira olur. Tek bir toplam olarak: $25 + (-40) + 10 + (-15) + 30$. Pozitif sayılar 65, negatif sayılar $-55$ eder. Böylece son bakiye, önceki gibi $65 + (-55) = 10$ lira olur.
 :::
 
 ::: solution exr:iad-golf
@@ -155,5 +155,5 @@ Sayma pullarını düşünün. Sayma pullarının bazıları ne zaman sıfır ç
 
 ::: solution exr:iad-abs-sum
 1. $a = 3, b = 5$ için: $\lvert 8 \rvert = 8$ ve $3 + 5 = 8$. $a = -3, b = -5$ için: $\lvert -8 \rvert = 8$ ve $3 + 5 = 8$. $a = -3, b = 5$ için: $\lvert 2 \rvert = 2$, ama $3 + 5 = 8$.
-2. Bu ikisi, $a$ ve $b$ aynı işaretli olduğunda ya da bunlardan biri 0 olduğunda eşittir. Sayma pullarıyla düşünürsek iki gruptaki sayma pulu sayısı $\lvert a \rvert + \lvert b \rvert$ olur. Bütün sayma pulları aynı türdense hiçbiri birbirini götürmez ve toplamın büyüklüğü $\lvert a \rvert + \lvert b \rvert$ olur. İki grupta farklı türden sayma pulları varsa ve gruplardan hiçbiri boş değilse, en az bir sıfır çifti birbirini götürür ve toplamın büyüklüğü daha küçük olur.
+2. Bu ikisi, $a$ ve $b$ aynı işaretli olduğunda ya da bunlardan biri 0 olduğunda eşittir. Sayma pullarıyla düşünürsek iki gruptaki sayma pulu sayısı $\lvert a \rvert + \lvert b \rvert$ olur. Bütün sayma pulları aynı türdense hiçbiri birbirini götürmez ve toplamın mutlak değeri $\lvert a \rvert + \lvert b \rvert$ olur. İki grupta farklı türden sayma pulları varsa ve gruplardan hiçbiri boş değilse, en az bir sıfır çifti birbirini götürür ve toplamın mutlak değeri daha küçük olur.
 :::

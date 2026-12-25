@@ -38,7 +38,7 @@ Her noktanın hangi bölgede olduğunu söyleyin. Eksen üzerindeyse bunu belirt
 :::
 
 ::: exercise exr:quad-images {level=1}
-Her noktanın $x$ eksenine, $y$ eksenine ve orijine göre ayna görüntüsünü yazın.
+Her noktanın $x$ eksenine, $y$ eksenine ve orijine göre simetriğini yazın.
 
 1. $(5, 2)$.
 2. $(-1, 6)$.
@@ -88,7 +88,7 @@ Bir üçgenin köşeleri $A(-3, -1)$, $B(5, -1)$ ve $C(-3, 4)$ noktalarıdır. $
 :::
 
 ::: exercise exr:quad-mirror-shape {level=2}
-Bir üçgenin köşeleri $(1, 2)$, $(4, 2)$ ve $(4, 5)$ noktalarıdır. $y$ eksenine göre ayna görüntüsünün köşelerini yazın. Sonra orijine göre ayna görüntüsünün köşelerini yazın. İki görüntü hangi bölgelerdedir?
+Bir üçgenin köşeleri $(1, 2)$, $(4, 2)$ ve $(4, 5)$ noktalarıdır. $y$ eksenine göre ayna görüntüsünün köşelerini yazın. Sonra orijine göre simetriğinin köşelerini yazın. İki görüntü hangi bölgelerdedir?
 :::
 
 ::: exercise exr:quad-halfway {level=2}
@@ -96,12 +96,12 @@ $(-5, 3)$ ile $(1, 3)$ noktalarının orta noktasını bulun. Sonra $(2, -7)$ il
 :::
 
 ::: exercise exr:quad-weather {level=2}
-Bir dağ kulübesinde sıcaklık, 0. saatten 12. saate kadar her 2 saatte bir ölçülüyor: $-8$, $-9$, $-7$, $-3$, $1$, $2$ ve $-1$ °C.
+Bir dağ kulübesinde sıcaklık, saat 0'dan saat 12'ye kadar her 2 saatte bir ölçülüyor: $-8$, $-9$, $-7$, $-3$, $1$, $2$ ve $-1$ °C.
 
 1. Ölçümleri, zaman yatay eksende ve sıcaklık düşey eksende olacak şekilde noktalar olarak yazın.
 2. Grafiği çizin. Yatay eksende 2 saat için bir birim kullanın.
 3. En alttaki nokta hangisidir? Noktalar hangi bölgelerdedir?
-4. Sıcaklık 2. saatten 10. saate kadar kaç derece yükselir?
+4. Sıcaklık saat 2'den saat 10'a kadar kaç derece yükselir?
 :::
 
 ::: exercise exr:quad-grid-move {level=2}
@@ -113,7 +113,7 @@ Koordinatlarının ikisi de $-2$ ile 2 arasındaki tam sayılar olan bütün nok
 :::
 
 ::: exercise exr:quad-twice {level=3}
-$(a, b)$ noktasının önce $x$ eksenine, sonra $y$ eksenine göre ayna görüntüsünü almanın, görüntüleri ters sırada almakla aynı noktayı verdiğini gösterin. Sonra orijine göre kendi ayna görüntüsüne eşit olan tek noktanın orijin olduğunu gösterin.
+$(a, b)$ noktasının önce $x$ eksenine, sonra $y$ eksenine göre ayna görüntüsünü almanın, görüntüleri ters sırada almakla aynı noktayı verdiğini gösterin. Sonra orijine göre simetriği kendisi olan tek noktanın orijin olduğunu gösterin.
 :::
 
 ::: exercise exr:quad-diamond {level=3}

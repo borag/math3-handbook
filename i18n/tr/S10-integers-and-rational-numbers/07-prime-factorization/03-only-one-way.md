@@ -35,14 +35,14 @@ Teorem apaçık mı? Daha az sayı içeren bir dünyaya bakın. Yalnızca 1, 4, 
 Şimdi 100'e bakın. $100 = 3 \times 33 + 1$ olduğu için bu dünyadadır. Ayrıca $100 = 4 \times 25 = 10 \times 10$. Bunlar, @fig:prm-world içindeki gibi, 100'ü dünya asallarının çarpımı olarak yazmanın iki farklı yoludur. Demek ki bu dünyada teorem geçerli değildir. Dünya asalı 10, bu dünyada $4 \times 25$ çarpımını böler, ama ne 4'ü ne de 25'i böler. Böylece @prop:prm-euclid de bu dünyada geçersizdir. Teorem, bu dünyada bulunmayan bir özellik sayesinde doğal sayılar için doğrudur.
 
 ::: example ex:prm-one-way (Tek biçimde yazılıştan yararlanmak)
-1. $2^4 \times 3$ ve $3^2 \times 5$ farklı sayılardır, çünkü asal çarpanlara ayrılışları farklıdır. Kontrol: 48 ve 45.
-2. 3'ün hiçbir kuvveti çift değildir. 2, $3^5$ sayısını bölseydi, $3^5$ sayısının asal çarpanlara ayrılışında bir 2 bulunurdu. Oysa bu sayının tek bir asal çarpanlara ayrılışı vardır: $3 \times 3 \times 3 \times 3 \times 3$.
-3. 7, $2^{10}$ sayısını bölmez, çünkü $2^{10}$ sayısının asal çarpanlara ayrılışında 7 yoktur.
-4. $15$, $2 \times 3^2 \times 5$ sayısını böler, çünkü $3 \times 5$, asal çarpanlara ayrılışın bir parçasıdır. Bölüm $2 \times 3 = 6$ olur.
+1. $2^4 \times 3$ ve $3^2 \times 5$ farklı sayılardır, çünkü asal çarpanlarına ayrılmış hâlleri farklıdır. Kontrol: 48 ve 45.
+2. 3'ün hiçbir kuvveti çift değildir. 2, $3^5$ sayısını bölseydi, $3^5$ sayısının asal çarpanları arasında 2 de bulunurdu. Oysa bu sayı asal çarpanlarına yalnızca bir biçimde ayrılır: $3 \times 3 \times 3 \times 3 \times 3$.
+3. 7, $2^{10}$ sayısını bölmez, çünkü $2^{10}$ sayısının asal çarpanları arasında 7 yoktur.
+4. $15$, $2 \times 3^2 \times 5$ sayısını böler, çünkü $3 \times 5$, bu sayının asal çarpanlarına ayrılmış hâlinin bir parçasıdır. Bölüm $2 \times 3 = 6$ olur.
 :::
 
 ::: example ex:prm-one-way-non (Örnek olmayan bir durum: 1 neden asal sayı değildir)
-1'e asal sayı deseydik, $6 = 2 \times 3 = 1 \times 2 \times 3 = 1 \times 1 \times 2 \times 3$ olurdu ve 6'nın asal çarpanlara pek çok ayrılışı olurdu. Teorem geçersiz olurdu. 1'e asal sayı dememek için iyi nedenlerden biri budur.
+1'e asal sayı deseydik, $6 = 2 \times 3 = 1 \times 2 \times 3 = 1 \times 1 \times 2 \times 3$ olurdu ve 6, asal çarpanlarına pek çok biçimde ayrılabilirdi. Teorem geçersiz olurdu. 1'e asal sayı dememek için iyi nedenlerden biri budur.
 :::
 
 ## Bir yöntem: bir sayı diğerini böler mi?
@@ -52,15 +52,15 @@ $n = 2^3 \times 3^2 \times 7$ sayısının 30'a bölünüp bölünmediğine kara
 
 Adım 1. 30'u asal çarpanlarına ayırın: $30 = 2 \times 3 \times 5$.
 
-Adım 2. 30'un her asal çarpanını $n$'nin asal çarpanlara ayrılışında arayın. 2 ve 3 vardır ama 5 yoktur.
+Adım 2. 30'un her asal çarpanını $n$'nin asal çarpanları arasında arayın. 2 ve 3 vardır ama 5 yoktur.
 
-Adım 3. 30, $n$'yi bölseydi $n = 30 \times m$ olurdu ve $n$'nin asal çarpanlara ayrılışında bir 5 bulunurdu. Ama @thm:prm-fundamental gereğince bu ayrılışta 5 yoktur.
+Adım 3. 30, $n$'yi bölseydi $n = 30 \times m$ olurdu ve $n$'nin asal çarpanları arasında 5 de bulunurdu. Ama @thm:prm-fundamental gereğince 5 bunların arasında yoktur.
 
 Adım 4. Demek ki 30, $n$'yi bölmez. Kontrol: $n = 504$ ve $504 \div 30 = 16.8$; bu bir doğal sayı değildir.
 :::
 
-::: pitfall pit:prm-order (Sıra değişince yeni bir ayrılış oluşmaz)
-$2 \times 3 \times 2$ ve $2^2 \times 3$, 12 sayısının aynı asal çarpanlara ayrılışıdır; yalnızca yazım sıraları farklıdır. “Yalnızca bir biçimde”, aynı asal sayıların her birinin aynı sayıda bulunması demektir. Aynı sıralama ya da aynı çarpan ağacı demek değildir.
+::: pitfall pit:prm-order (Çarpanların sırası değişince yeni bir çarpım oluşmaz)
+$2 \times 3 \times 2$ ve $2^2 \times 3$, 12 sayısının asal çarpanlarına ayrılmış aynı hâlidir; yalnızca yazım sıraları farklıdır. “Yalnızca bir biçimde”, aynı asal sayıların her birinin aynı sayıda bulunması demektir. Aynı sıralama ya da aynı çarpan ağacı demek değildir.
 :::
 
 ::: check chk:prm-only-one-way

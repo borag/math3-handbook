@@ -10,7 +10,7 @@ reviewed_by: ""
 1. $-12$, $0.4$, $\tfrac{2}{3}$ ve $0$.
 2. $-(-15) = 15$. İkincisi için $-(-2.5) = 2.5$ olur ve bunun ters işaretli sayısı $-2.5$'tir. Buna göre $-(-(-2.5)) = -2.5$.
 3. Yalnızca $a = 0$ için. Diğer her sayının ters işaretli sayısı 0'ın öbür tarafındadır.
-4. İlk çizgi 8 ile parantezlerin arasında durur, bu yüzden “çıkarma” anlamına gelir. İkinci çizgi $-3$'ün negatif işaretidir; $-3$ aynı zamanda 3'ün ters işaretli sayısıdır.
+4. İlk eksi işareti 8 ile parantezlerin arasında durur, bu yüzden “çıkarma” anlamına gelir. İkinci eksi işareti $-3$'ün negatif işaretidir; $-3$ aynı zamanda 3'ün ters işaretli sayısıdır.
 :::
 
 ::: answer chk:opp-absolute-value
@@ -34,7 +34,7 @@ $-6$, $13$, $-0.8$, $\tfrac{7}{2}$, $0$ ve $1000$.
 ::: solution exr:opp-chains
 1. $11$.
 2. $-(-4) = 4$ ve 4'ün ters işaretli sayısı $-4$'tür.
-3. Dört çizgi, yani çift sayıda çizgi, sayıyı olduğu gibi verir: $1.5$.
+3. Dört eksi işareti, yani çift sayıda eksi işareti, sayıyı olduğu gibi verir: $1.5$.
 4. $-20$'nin ters işaretli sayısı $20$, $20$'nin ters işaretli sayısı da $-20$'dir.
 :::
 
@@ -115,11 +115,11 @@ Negatif olan ya da 0'a eşit olan $a$ sayıları için. Deneme: $a = 5$ için $\
 :::
 
 ::: hint exr:opp-mirror-order
-0 noktasına göre ayna görüntüsü doğruyu ters çevirir: solda olan sağa geçer. Her durumu 2 ve 5, $-5$ ve $-2$, $-3$ ve 4 gibi sayı çiftleriyle kontrol edin.
+0 noktasına göre simetri doğruyu ters çevirir: solda olan sağa geçer. Her durumu 2 ve 5, $-5$ ve $-2$, $-3$ ve 4 gibi sayı çiftleriyle kontrol edin.
 :::
 
 ::: solution exr:opp-mirror-order
-İki sayı da pozitifse $a$, 0'a $b$'den daha yakındır. Bunların ters işaretli sayıları $-a$ ve $-b$ negatiftir; $-b$, 0'dan daha uzakta olduğu için $-b < -a$ olur. İki sayı da negatifse $a$, 0'a $b$'den daha uzaktır. Ters işaretli sayıları pozitiftir ve $-a$, 0'dan daha uzakta olduğu için $-a > -b$ olur. $a$ negatif ya da 0, $b$ pozitif ya da 0 ise $-b$ negatif ya da 0, $-a$ da pozitif ya da 0 olur. İkisi birden 0 olmadığı için $-b < -a$ olur. Her durumda 0 noktasına göre ayna görüntüsü sıralamayı ters çevirir. Örneğin $2 < 5$ ve $-5 < -2$; $-5 < -2$ ve $2 < 5$; $-3 < 4$ ve $-4 < 3$.
+İki sayı da pozitifse $a$, 0'a $b$'den daha yakındır. Bunların ters işaretli sayıları $-a$ ve $-b$ negatiftir; $-b$, 0'dan daha uzakta olduğu için $-b < -a$ olur. İki sayı da negatifse $a$, 0'a $b$'den daha uzaktır. Ters işaretli sayıları pozitiftir ve $-a$, 0'dan daha uzakta olduğu için $-a > -b$ olur. $a$ negatif ya da 0, $b$ pozitif ya da 0 ise $-b$ negatif ya da 0, $-a$ da pozitif ya da 0 olur. İkisi birden 0 olmadığı için $-b < -a$ olur. Her durumda 0 noktasına göre simetri sıralamayı ters çevirir. Örneğin $2 < 5$ ve $-5 < -2$; $-5 < -2$ ve $2 < 5$; $-3 < 4$ ve $-4 < 3$.
 :::
 
 ::: hint exr:opp-larger-of-two

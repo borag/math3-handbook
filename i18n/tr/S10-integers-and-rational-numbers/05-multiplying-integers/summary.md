@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - $n$ bir doğal sayı olmak üzere $n \times b$ çarpımı, her biri $b$'ye eşit olan $n$ sayının toplamıdır. Böylece $3 \times (-4) = (-4) + (-4) + (-4) = -12$.
-- Negatif sayıların çarpımları, değişme, birleşme ve dağılma özellikleri ile 1 kuralı geçerli olmaya devam edecek biçimde seçilir. Bu özellikler her çarpım için yalnızca bir seçenek bırakır.
+- Negatif sayıların çarpımları, değişme, birleşme, dağılma ve etkisiz eleman özellikleri geçerli olmaya devam edecek biçimde seçilir. Bu özellikler her çarpım için yalnızca bir seçenek bırakır.
 - Her $a$ sayısı için $0 \times a = 0$ ve $(-1) \times a = -a$. Bu iki eşitlik de dağılma özelliğinden çıkar.
 - Dağılma özelliği, $(-1) \times (-1) = 1$ olduğunu ispatlar.
 - Bütün $a$ ve $b$ sayıları için: $(-a) \times b = -(a \times b)$, $a \times (-b) = -(a \times b)$ ve $(-a) \times (-b) = a \times b$.

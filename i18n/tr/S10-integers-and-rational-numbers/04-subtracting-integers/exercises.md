@@ -109,9 +109,9 @@ Yükseklikler deniz seviyesinden ölçülür ve deniz seviyesinin altındaki der
 ::: exercise exr:isb-account {level=2}
 Canan birikimlerinin kaydını tutuyor. Borç, negatif bir bakiyedir.
 
-1. Bakiyesi $-40$'tan $-15$'e değişiyor. Değişimi bulun. Para mı biriktirdi, yoksa harcadı mı?
-2. Bakiyesi 30'dan $-20$'ye değişiyor. Değişimi bulun.
-3. Bakiyesi $-25$'tir. Erkek kardeşi, Canan'ın ona olan 10 birimlik borcunu geri ödemesine gerek olmadığını söylüyor. Böylece bu borç siliniyor. Yeni bakiyeyi bir fark olarak yazın ve farkı bulun.
+1. Bakiyesi $-40$ liradan $-15$ liraya değişiyor. Değişimi bulun. Para mı biriktirdi, yoksa harcadı mı?
+2. Bakiyesi 30 liradan $-20$ liraya değişiyor. Değişimi bulun.
+3. Bakiyesi $-25$ liradır. Erkek kardeşi, Canan'ın ona olan 10 liralık borcunu geri ödemesine gerek olmadığını söylüyor. Böylece bu borç siliniyor. Yeni bakiyeyi bir fark olarak yazın ve farkı bulun.
 :::
 
 ::: exercise exr:isb-errors {level=2}
@@ -153,7 +153,7 @@ Soğuk bir kasabada beş günün en yüksek sıcaklıkları $-2$, $-7$, 1, $-4$ 
 
 ::: exercise exr:isb-opposite-sum {level=3}
 1. Bütün $a$ ve $b$ sayıları için $-(a + b) = -a + (-b)$ olduğunu gösterin. $a = 5$ ve $b = -8$ ile kontrol edin.
-2. 1\. kısmı kullanarak $-(a - b) = b - a$ eşitliğini başka bir yolla gösterin.
+2. 1\. maddeyi kullanarak $-(a - b) = b - a$ eşitliğini başka bir yolla gösterin.
 :::
 
 ::: exercise exr:isb-triangle {level=3}

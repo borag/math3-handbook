@@ -25,7 +25,7 @@ $A(-2, 3)$ noktası: orijinden başlayın, 2 birim sola, sonra 3 birim yukarı i
 :::
 
 ::: proposition prop:quad-one-pair (Bir nokta, bir ikili)
-Koordinat düzlemindeki her noktanın tam olarak bir $(a, b)$ koordinat ikilisi vardır. Rasyonel sayılardan oluşan her $(a, b)$ ikilisi tam olarak bir nokta verir.
+Koordinat düzlemindeki her noktaya tam olarak bir $(a, b)$ sıralı ikilisi karşılık gelir. Rasyonel sayılardan oluşan her $(a, b)$ ikilisi tam olarak bir nokta verir.
 :::
 
 ::: proof
@@ -38,7 +38,7 @@ Bir $A$ noktası alın. $A$'dan geçen tam olarak bir düşey doğru vardır ve 
 1. Orijin $O(0, 0)$ noktasıdır.
 2. $C(4, 0)$ noktası $x$ ekseni üzerinde, orijinin 4 birim sağındadır. $x$ ekseni üzerindeki her noktanın ikinci koordinatı 0'dır.
 3. $D(0, -2)$ noktası $y$ ekseni üzerinde, orijinin 2 birim altındadır. $y$ ekseni üzerindeki her noktanın birinci koordinatı 0'dır.
-4. $E(-1.5, -2.5)$ noktası 1.5 birim solda ve 2.5 birim aşağıdadır. Koordinatlar ondalık sayılar ve kesirler de olabilir.
+4. $E(-1.5, -2.5)$ noktası 1.5 birim solda ve 2.5 birim aşağıdadır. Koordinatlar ondalık gösterimle ya da kesirle de yazılabilir.
 5. $(\tfrac{1}{2}, -\tfrac{3}{4})$ noktası yarım birim sağda ve dörtte üç birim aşağıdadır.
 :::
 

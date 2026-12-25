@@ -13,7 +13,7 @@ $+$ ve $-$ işaretleri basılı olarak ilk kez, Johann Widman'ın ticari aritmet
 Mutlak değeri gösteren iki düşey çizgi daha da sonra ortaya çıktı. Cajori, Karl Weierstrass'ın 1841 tarihli, ancak 1894'te basılan bir makalesinde mutlak değer için $\lvert z \rvert$ gösterimini kullandığını bildirir [@cajori1928].
 
 ::: note {for=history}
-Biliyor musunuz? Birçok hesap makinesinde negatif sayı tuşu, çıkarma tuşuyla aynı değildir. $-4$ girmek için $(-)$ ya da $+/-$ işaretli tuşa, çıkarma yapmak için ise $-$ tuşuna basarsınız. Hesap makinesi, kısa çizginin ilk iki görevini üçüncüsünden ayrı tutar. Yakınınızdaki bir hesap makinesine bakın. Önce $-$ tuşuna, sonra 4 tuşuna basarsanız ne olur?
+Biliyor musunuz? Birçok hesap makinesinde negatif sayı tuşu, çıkarma tuşuyla aynı değildir. $-4$ girmek için $(-)$ ya da $+/-$ işaretli tuşa, çıkarma yapmak için ise $-$ tuşuna basarsınız. Hesap makinesi, eksi işaretinin ilk iki görevini üçüncüsünden ayrı tutar. Yakınınızdaki bir hesap makinesine bakın. Önce $-$ tuşuna, sonra 4 tuşuna basarsanız ne olur?
 :::
 
 ## Buradan nereye
@@ -22,4 +22,4 @@ Ters işaretli sayı, sonraki iki bölümün temel aracıdır. Bölüm 3'te bir 
 
 ## Başka kitaplar
 
-Wu [@wu2020], bizim yaptığımız gibi ters işaretli sayıyı ve mutlak değeri sayı doğrusu üzerinde tanımlar ve bunların kurallarını aynı biçimde ispatlar. Rusczyk ve ortak yazarları [@rusczyk2011], mutlak değerle ilgili, harfler de içeren daha zor problemler sunar. Kodaira [@kodaira1992], mutlak değeri düz bir yol üzerindeki uzaklıklarla tanıtır. Lang [@lang1971], mutlak değeri daha büyük yaştaki okurlar için ele alır. Van de Walle ve diğerleri [@vandewalle2019], öğrencilerin kısa çizginin görevlerini neden birbirine karıştırdığını ve onlara nasıl yardımcı olunacağını tartışır.
+Wu [@wu2020], bizim yaptığımız gibi ters işaretli sayıyı ve mutlak değeri sayı doğrusu üzerinde tanımlar ve bunların kurallarını aynı biçimde ispatlar. Rusczyk ve ortak yazarları [@rusczyk2011], mutlak değerle ilgili, harfler de içeren daha zor problemler sunar. Kodaira [@kodaira1992], mutlak değeri düz bir yol üzerindeki uzaklıklarla tanıtır. Lang [@lang1971], mutlak değeri daha büyük yaştaki okurlar için ele alır. Van de Walle ve diğerleri [@vandewalle2019], öğrencilerin eksi işaretinin görevlerini neden birbirine karıştırdığını ve onlara nasıl yardımcı olunacağını tartışır.

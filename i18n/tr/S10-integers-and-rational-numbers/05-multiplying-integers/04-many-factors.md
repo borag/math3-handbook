@@ -24,7 +24,7 @@ Birkaç sayının çarpımında:
 :::
 
 ::: proof
-Birleşme özelliği sayesinde soldan sağa, her seferinde bir çarpan olacak şekilde çarpabiliriz. Birinci bent için: ara çarpımlar bir adımda 0 çarpanına ulaşır. O adımdaki çarpım, bir sayının 0 ile çarpımıdır; @prop:imu-zero ve değişme özelliği gereğince bu 0'dır. Bundan sonra her adım 0'ı bir sayıyla çarpar ve 0 verir. İkinci bent için ilk çarpanla başlayalım. @thm:imu-sign-rules gereğince pozitif bir çarpanla çarpmak işareti korur, negatif bir çarpanla çarpmak ise değiştirir. Hiçbir çarpan alınmadan önce işaret pozitiftir ve her negatif çarpan için bir kez değişir. Çift sayıda değişimden sonra pozitif, tek sayıda değişimden sonra negatif olur.
+Birleşme özelliği sayesinde soldan sağa, her seferinde bir çarpan olacak şekilde çarpabiliriz. 1. madde için: ara çarpımlar bir adımda 0 çarpanına ulaşır. O adımdaki çarpım, bir sayının 0 ile çarpımıdır; @prop:imu-zero ve değişme özelliği gereğince bu 0'dır. Bundan sonra her adım 0'ı bir sayıyla çarpar ve 0 verir. 2. madde için ilk çarpanla başlayalım. @thm:imu-sign-rules gereğince pozitif bir çarpanla çarpmak işareti korur, negatif bir çarpanla çarpmak ise değiştirir. Hiçbir çarpan alınmadan önce işaret pozitiftir ve her negatif çarpan için bir kez değişir. Çift sayıda değişimden sonra pozitif, tek sayıda değişimden sonra negatif olur.
 :::
 
 ::: example ex:imu-many (Çok sayıda çarpanın çarpımları)

@@ -18,7 +18,7 @@ Biliyor musunuz? Pek çok binada asansör düğmeleri, @fig:bz-scales içindeki 
 
 ## Buradan nereye
 
-Bir sonraki bölüm, @fig:bz-line-build içindeki ayna görüntüsünü bir araç olarak kullanır. Bir sayının ters işaretli sayısı, 0'a göre ayna görüntüsüdür; mutlak değeri de 0'dan uzaklığıdır. Bölüm 3, @sec:signed-changes içindeki iki parçalı sayımı tam sayılarla toplama işlemine dönüştürür. Bölüm 4 ise bir ölçüm değerinden ötekine olan değişimi çıkarma işlemine dönüştürür. Bölüm 9'da her kesrin ve her ondalık sayının da bir ayna görüntüsü olur. Bölüm 11, iki yönlü iki sayı doğrusunu bir araya getirerek koordinat düzleminin tamamını oluşturur.
+Bir sonraki bölüm, @fig:bz-line-build içindeki ayna görüntüsünü bir araç olarak kullanır. Bir sayının ters işaretli sayısı, 0'a göre ayna görüntüsüdür; mutlak değeri de 0'dan uzaklığıdır. Bölüm 3, @sec:signed-changes içindeki iki parçalı sayımı tam sayılarla toplama işlemine dönüştürür. Bölüm 4 ise bir ölçüm değerinden ötekine olan değişimi çıkarma işlemine dönüştürür. Bölüm 9'da her kesrin ve ondalık gösterimle yazılan her sayının da bir ayna görüntüsü olur. Bölüm 11, iki yönlü iki sayı doğrusunu bir araya getirerek koordinat düzleminin tamamını oluşturur.
 
 ## Başka kitaplar
 

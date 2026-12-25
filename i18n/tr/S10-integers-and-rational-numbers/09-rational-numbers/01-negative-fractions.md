@@ -6,7 +6,7 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: ""
 ---
 
-Pazartesi günü gölün seviyesi $-\tfrac{3}{4}$ metredir. Bu sayı sayı doğrusunda nerededir? $\tfrac{3}{4}$ ile başlayın. Bu sayı 0 ile 1 arasında, 0'ın dörtte üç birim sağındadır. Onun [[opposite-number|ters işaretli sayısı]] olan $-\tfrac{3}{4}$, 0'a göre ayna görüntüsüdür. Böylece, @fig:rq-opening içinde gösterildiği gibi, $-1$ ile 0 arasında, 0'ın dörtte üç birim solundadır. Aynı düşünce her negatif kesrin yerini belirler.
+Pazartesi günü gölün seviyesi $-\tfrac{3}{4}$ metredir. Bu sayı sayı doğrusunda nerededir? $\tfrac{3}{4}$ ile başlayın. Bu sayı 0 ile 1 arasında, 0'ın dörtte üç birim sağındadır. Onun [[opposite-number|ters işaretli sayısı]] olan $-\tfrac{3}{4}$, 0'a göre simetriğidir. Böylece, @fig:rq-opening içinde gösterildiği gibi, $-1$ ile 0 arasında, 0'ın dörtte üç birim solundadır. Aynı düşünce her negatif kesrin yerini belirler.
 
 ::: definition def:rq-negative-fraction (Negatif kesir) {lean="none: school language for the opposite of a positive fraction; in Mathlib it is the negation of a positive element of Rat"}
 Negatif kesir, pozitif bir kesrin ters işaretli sayısıdır. $a$ ve $b$ 0'dan büyük doğal sayılar olmak üzere, $-\tfrac{a}{b}$ sayısı 0'ın solunda ve 0'dan $\tfrac{a}{b}$ uzaklıktaki noktadır.
@@ -16,13 +16,13 @@ Dolayısıyla, her sayı ve onun ters işaretli sayısı için olduğu gibi, $\l
 
 ::: example ex:rq-negative-fractions (Sayı doğrusunda negatif kesirler)
 1. $-\tfrac{1}{2}$, $-1$ ile 0'ın tam ortasındadır.
-2. $-\tfrac{5}{2} = -2\tfrac{1}{2}$, $-3$ ile $-2$'nin tam ortasındadır. Ondalık sayı olarak $-2.5$ yazılır.
+2. $-\tfrac{5}{2} = -2\tfrac{1}{2}$, $-3$ ile $-2$'nin tam ortasındadır. Ondalık gösterimi $-2.5$'tir.
 3. $-\tfrac{6}{8} = -\tfrac{3}{4}$, çünkü $\tfrac{6}{8} = \tfrac{3}{4}$ ve eşit sayıların ters işaretli sayıları da eşittir.
 4. $-\tfrac{8}{4} = -2$. Bazı negatif kesirler bir tam sayıya eşittir.
 :::
 
 ::: example ex:rq-negative-fractions-non (Örnek olmayan bir durum)
-Leo, 3 ve 4 rakamlarını gördüğü için $-\tfrac{3}{4}$ sayısını $-3$ ile $-4$ arasına yerleştiriyor. Ama $\tfrac{3}{4}$, 1'den küçüktür. Bu yüzden ayna görüntüsü $-\tfrac{3}{4}$'ün 0'a uzaklığı 1 birimden azdır. Bu sayı $-1$ ile 0 arasındadır, $-4$ ile $-3$ arasında değil.
+Leo, 3 ve 4 rakamlarını gördüğü için $-\tfrac{3}{4}$ sayısını $-3$ ile $-4$ arasına yerleştiriyor. Ama $\tfrac{3}{4}$, 1'den küçüktür. Bu yüzden 0'a göre simetriği olan $-\tfrac{3}{4}$'ün 0'a uzaklığı 1 birimden azdır. Bu sayı $-1$ ile 0 arasındadır, $-4$ ile $-3$ arasında değil.
 :::
 
 ## Negatif kesri yazmanın üç yolu
@@ -47,7 +47,7 @@ Böylece eksi işareti kesrin önünden payına ya da paydasına taşınabilir. 
 ::: example ex:rq-three-ways (Eksi işaretini taşımak)
 1. $\tfrac{-5}{8} = \tfrac{5}{-8} = -\tfrac{5}{8}$.
 2. $\tfrac{-6}{-10} = \tfrac{6}{10} = \tfrac{3}{5}$.
-3. $\tfrac{7}{-21} = -\tfrac{7}{21} = -\tfrac{1}{3}$. Sadeleştirmek için, Bölüm 8'deki gibi $\gcd(7, 21) = 7$'ye bölün.
+3. $\tfrac{7}{-21} = -\tfrac{7}{21} = -\tfrac{1}{3}$. Sadeleştirmek için, Bölüm 8'deki gibi $\operatorname{EBOB}(7, 21) = 7$'ye bölün.
 4. $-\tfrac{-2}{3} = \tfrac{2}{3}$, çünkü $-\tfrac{2}{3}$ sayısının ters işaretli sayısı $\tfrac{2}{3}$'dir.
 :::
 
@@ -60,7 +60,7 @@ Adım 1. İşareti bir an için unutun ve $\tfrac{7}{3}$ kesrini tam sayılı ke
 
 Adım 2. $\tfrac{7}{3}$ sayısını yerleştirin: 2 ile 3 arasında, 2'den 3'e olan uzaklığın üçte biri kadar ileridedir.
 
-Adım 3. 0'a göre ayna görüntüsünü alın. Böylece $-\tfrac{7}{3}$, $-3$ ile $-2$ arasında, $-2$'den $-3$'e olan uzaklığın üçte biri kadar ileridedir.
+Adım 3. 0'a göre simetriğini alın. Böylece $-\tfrac{7}{3}$, $-3$ ile $-2$ arasında, $-2$'den $-3$'e olan uzaklığın üçte biri kadar ileridedir.
 
 Adım 4. Kontrol edin: $-\tfrac{7}{3} = -2\tfrac{1}{3}$ ve $-3 < -2\tfrac{1}{3} < -2$.
 :::

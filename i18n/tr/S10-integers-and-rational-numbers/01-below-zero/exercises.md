@@ -12,7 +12,7 @@ Her ölçüm değerini, işaret gerekiyorsa işaretiyle birlikte bir sayıyla ya
 1. Sıfırın 12 derece altı.
 2. 0\. kat olan zemin katın 3 kat altı.
 3. Deniz seviyesinin 1500 m üstü.
-4. 80 tutarında bir borç.
+4. 80 liralık bir borç.
 5. Deniz seviyesinin 65 m altında bir mağara.
 :::
 
@@ -74,7 +74,7 @@ Bir asansör $5$ numaralı kattan başlıyor. Önce $-2$ numaralı kata, sonra $
 :::
 
 ::: exercise exr:bz-account {level=2}
-Mai'nin hesabında 50 var. Bir palto için 80 ödüyor ve ertesi gün doğum günü hediyesi olarak 45 alıyor. Her olaydan sonra hesabın bakiyesini bir sayı olarak yazın. Her değişimi işaretiyle birlikte yazın.
+Mai'nin hesabında 50 lira var. Bir palto için 80 lira ödüyor ve ertesi gün doğum günü hediyesi olarak 45 lira alıyor. Her olaydan sonra hesabın bakiyesini bir sayı olarak yazın. Her değişimi işaretiyle birlikte yazın.
 :::
 
 ::: exercise exr:bz-halfway {level=2}
@@ -124,7 +124,7 @@ $a$ ve $b$, $a < b$ olacak şekilde pozitif sayılar olsun. Neden $-b < -a$ oldu
 
 ::: exercise exr:bz-no-largest {level=3}
 1. En büyük negatif tam sayı var mı? Varsa hangisidir?
-2. Kesirleri ve ondalık sayıları da kabul edersek, en büyük negatif sayı var mı? Açıklayın.
+2. Kesirleri ve ondalık gösterimleri de kabul edersek, en büyük negatif sayı var mı? Açıklayın.
 :::
 
 ## Konuşalım

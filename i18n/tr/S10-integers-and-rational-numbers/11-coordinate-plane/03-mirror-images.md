@@ -11,9 +11,9 @@ Kareli bir kâğıdı, $(3, 2)$ noktasında bir damla yaş mürekkep varken $x$ 
 ::: proposition prop:quad-mirror (Bir noktanın ayna görüntüleri)
 $A(a, b)$, koordinat düzleminde bir nokta olsun.
 
-1. $A$'nın $x$ eksenine göre ayna görüntüsü $(a, -b)$ noktasıdır.
+1. $A$'nın $x$ eksenine göre ayna görüntüsü, yani simetriği $(a, -b)$ noktasıdır.
 2. $A$'nın $y$ eksenine göre ayna görüntüsü $(-a, b)$ noktasıdır.
-3. $A$'nın orijine göre ayna görüntüsü $(-a, -b)$ noktasıdır. Bu, $A$'nın önce bir eksene, sonra diğer eksene göre görüntüsünün alınmasıyla elde edilir.
+3. $A$'nın orijine göre simetriği $(-a, -b)$ noktasıdır. Bu, $A$'nın önce bir eksene, sonra diğer eksene göre görüntüsünün alınmasıyla elde edilir.
 :::
 
 ::: proof
@@ -23,20 +23,20 @@ $A$'nın $x$ eksenine göre ayna görüntüsü, $A$ ile aynı düşey doğru üz
 @fig:quad-mirror, $A(3, 2)$ noktasının üç görüntüsünü gösterir. Dört nokta, merkezi orijinde olan bir dikdörtgenin köşelerini oluşturur.
 
 ::: figure fig:quad-mirror {fig=s10-quad-mirror width=0.62}
-$A(3, 2)$ noktası ve ayna görüntüleri: $x$ eksenine göre $(3, -2)$, $y$ eksenine göre $(-3, 2)$ ve orijine göre $(-3, -2)$. Kesikli çizgiler katlama çizgilerini gösterir.
+$A(3, 2)$ noktası ve ayna görüntüleri: $x$ eksenine göre $(3, -2)$, $y$ eksenine göre $(-3, 2)$; orijine göre simetriği ise $(-3, -2)$. Kesikli çizgiler katlama çizgilerini gösterir.
 :::
 
 ::: example ex:quad-mirror (Ayna görüntüleri)
 1. $(4, 1)$ noktasının $x$ eksenine göre görüntüsü $(4, -1)$ noktasıdır.
 2. $(-5, 3)$ noktasının $y$ eksenine göre görüntüsü $(5, 3)$ noktasıdır, çünkü $-5$'in ters işaretli sayısı 5'tir.
-3. $(-2, -6)$ noktasının orijine göre görüntüsü $(2, 6)$ noktasıdır.
+3. $(-2, -6)$ noktasının orijine göre simetriği $(2, 6)$ noktasıdır.
 4. $(0, 4)$ noktasının $y$ eksenine göre görüntüsü yine $(0, 4)$ noktasıdır. Ayna çizgisi üzerindeki bir nokta, $-0 = 0$ olduğu için kendi görüntüsüdür.
 :::
 
-Görüntüler bir noktayı bir bölgeden başka bir bölgeye de taşır. $x$ eksenine göre görüntü, ikinci koordinatın işaretini değiştirir. Bu yüzden I. bölgedeki bir noktayı IV. bölgeye, II. bölgedeki bir noktayı III. bölgeye taşır. Orijine göre görüntü iki işareti de değiştirir; bu yüzden I. bölgeyi III. bölgeye, II. bölgeyi IV. bölgeye taşır.
+Görüntüler bir noktayı bir bölgeden başka bir bölgeye de taşır. $x$ eksenine göre görüntü, ikinci koordinatın işaretini değiştirir. Bu yüzden I. bölgedeki bir noktayı IV. bölgeye, II. bölgedeki bir noktayı III. bölgeye taşır. Orijine göre simetri iki işareti de değiştirir; bu yüzden I. bölgeyi III. bölgeye, II. bölgeyi IV. bölgeye taşır.
 
 ::: example ex:quad-mirror-non (Örnek olmayan bir durum)
-Sara, $(3, 2)$ noktasının orijine göre görüntüsünün $(2, 3)$ olduğunu söylüyor. İki koordinatın yerini değiştiriyor. Ama $(2, 3)$ noktası hâlâ I. bölgededir; iki eksene göre de $(3, 2)$ ile aynı taraftadır. Orijine göre ayna görüntüsü her iki eksenin de diğer tarafındadır, bu yüzden iki işaret de değişmelidir. Görüntü $(-3, -2)$ noktasıdır.
+Sara, $(3, 2)$ noktasının orijine göre simetriğinin $(2, 3)$ olduğunu söylüyor. İki koordinatın yerini değiştiriyor. Ama $(2, 3)$ noktası hâlâ I. bölgededir; iki eksene göre de $(3, 2)$ ile aynı taraftadır. Orijine göre simetriği her iki eksenin de diğer tarafındadır, bu yüzden iki işaret de değişmelidir. Simetriği $(-3, -2)$ noktasıdır.
 :::
 
 ## Ayna görüntüleri için bir yöntem
@@ -60,8 +60,8 @@ $x$ eksenine göre görüntü birinci koordinatı değil, ikinci koordinatı de�
 :::
 
 ::: check chk:quad-mirror-images
-1. $(2, -7)$ noktasının $x$ eksenine, $y$ eksenine ve orijine göre görüntülerini yazın.
+1. $(2, -7)$ noktasının $x$ eksenine, $y$ eksenine ve orijine göre simetriklerini yazın.
 2. Bir noktanın $y$ eksenine göre görüntüsü $(6, -1)$ noktasıdır. Noktanın kendisi nedir?
-3. Bir nokta II. bölgede. Orijine göre görüntüsü hangi bölgededir?
+3. Bir nokta II. bölgede. Orijine göre simetriği hangi bölgededir?
 4. Hangi noktalar $x$ eksenine göre kendi görüntüleridir?
 :::

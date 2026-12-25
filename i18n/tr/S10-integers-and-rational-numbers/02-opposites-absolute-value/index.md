@@ -23,7 +23,7 @@ Bir sayının ters işaretli sayısı, sayı doğrusunda 0'a göre ayna görünt
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - herhangi bir sayının ters işaretli sayısını bulmak ve ters işaretli sayının ters işaretli sayısının neden sayının kendisi olduğunu açıklamak;
-- kısa çizginin görevlerini birbirinden ayırt etmek: negatif işareti, ters işaretli sayı ve çıkarma;
+- eksi işaretinin görevlerini birbirinden ayırt etmek: negatif işareti, ters işaretli sayı ve çıkarma;
 - bir sayının mutlak değerini, onun 0'a uzaklığı olarak bulmak;
 - iki sayıyı, bunlar iki negatif sayı olduğunda da, mutlak değerleriyle karşılaştırmak;
 - mutlak değeri verilen bütün sayıları bulmak ve 0'a uzaklığı verilen bir uzaklığı aşmayan sayıları anlatmak.

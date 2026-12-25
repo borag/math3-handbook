@@ -95,7 +95,7 @@ Bir dalgıç $-8$ m'den harekete başlıyor. Önce 5 m aşağı iniyor, sonra 9 
 :::
 
 ::: exercise exr:iad-account {level=2}
-Mai'nin hesabında 25 var. 40 ödüyor, 10 alıyor, 15 ödüyor ve 30 alıyor. Her adımdan sonraki bakiyeyi yazın. Sonra son bakiye için tek bir toplam yazın ve aynı cevabı verdiğini kontrol edin.
+Mai'nin hesabında 25 lira var. 40 lira ödüyor, 10 lira alıyor, 15 lira ödüyor ve 30 lira alıyor. Her adımdan sonraki bakiyeyi yazın. Sonra son bakiye için tek bir toplam yazın ve aynı cevabı verdiğini kontrol edin.
 :::
 
 ::: exercise exr:iad-golf {level=2}

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: answer chk:bz-colder-than-zero
-1. $-9$ °C; $250$ m, bunu $+250$ m olarak da yazabiliriz; $-2$. kat; $-45$.
+1. $-9$ °C; $250$ m, bunu $+250$ m olarak da yazabiliriz; $-2$. kat; $-45$ lira.
 2. Pozitif: $7$, $+3$ ve $\tfrac{2}{5}$. Negatif: $-0.5$ ve $-12$. Ne pozitif ne negatif: $0$.
 3. Su yüzeyi sıfır düzeyi ve yukarı yön pozitif olduğundan balık $-40$ m'dedir.
 4. Hayır. $-3$ °C sıfırın 3 derece altında, $3$ °C ise sıfırın 3 derece üstündedir. Dolayısıyla $3$ °C daha sıcaktır; fark 6 derecedir.
@@ -38,7 +38,7 @@ reviewed_by: ""
 1. $-12$ °C.
 2. $-3$. kat.
 3. $1500$ m ya da $+1500$ m.
-4. $-80$.
+4. $-80$ lira.
 5. $-65$ m.
 :::
 
@@ -56,11 +56,11 @@ $-7$ noktası 0'ın 7 cm solunda, $-8$'in bir santimetre sağındadır. $-3.5$ n
 
 ::: solution exr:bz-compare
 1. $-4 < 4$, çünkü negatif bir sayı pozitif bir sayıdan küçüktür.
-2. $-15 > -51$, çünkü $-51$ 0'dan daha uzaktır.
+2. $-15 > -51$, çünkü $-51$'in 0'a uzaklığı daha büyüktür.
 3. $0 > -2$.
-4. $-1 < -0.5$, çünkü $-1$ 0'dan daha uzaktır.
-5. $-3.2 < -3.02$, çünkü $3.2 > 3.02$ olduğundan $-3.2$ 0'dan daha uzaktır.
-6. $-\tfrac{1}{2} < -\tfrac{1}{3}$, çünkü $\tfrac{1}{2} > \tfrac{1}{3}$ olduğundan $-\tfrac{1}{2}$ 0'dan daha uzaktır.
+4. $-1 < -0.5$, çünkü $-1$'in 0'a uzaklığı daha büyüktür.
+5. $-3.2 < -3.02$, çünkü $3.2 > 3.02$ olduğundan $-3.2$'nin 0'a uzaklığı daha büyüktür.
+6. $-\tfrac{1}{2} < -\tfrac{1}{3}$, çünkü $\tfrac{1}{2} > \tfrac{1}{3}$ olduğundan $-\tfrac{1}{2}$'nin 0'a uzaklığı daha büyüktür.
 :::
 
 ::: solution exr:bz-order
@@ -92,19 +92,19 @@ $$-12 < -9 < -2.5 < -2 < 0 < 1.5 < 7.$$
 :::
 
 ::: solution exr:bz-account
-Palto alındıktan sonra: 50'den 0'a inmek 50, 30 daha inmek toplam 80 eder. Böylece bakiye $-30$, değişim $-80$ olur. Doğum gününden sonra: $-30$'dan 0'a çıkmak 30, 15 daha çıkmak toplam 45 eder. Böylece bakiye $15$, değişim $+45$ olur.
+Palto alındıktan sonra: 50 liradan 0'a inmek 50 lira, 30 lira daha inmek toplam 80 lira eder. Böylece bakiye $-30$ lira, değişim $-80$ lira olur. Doğum gününden sonra: $-30$ liradan 0'a çıkmak 30 lira, 15 lira daha çıkmak toplam 45 lira eder. Böylece bakiye $15$ lira, değişim $+45$ lira olur.
 :::
 
 ::: solution exr:bz-halfway
 1. $-7$ ile $-3$ arası 4 birimdir, bu yüzden orta nokta her iki uçtan 2 birim uzaktadır: $-5$.
 2. $-6$ ile $2$ arası $6 + 2 = 8$ birimdir, bu yüzden orta nokta her iki uçtan 4 birim uzaktadır: $-2$.
 3. $-0.5$, yani $-\tfrac{1}{2}$.
-4. $0$, çünkü $-5$ ve $5$ 0'a eşit uzaklıktadır.
+4. $0$, çünkü $-5$'in ve $5$'in 0'a uzaklıkları eşittir.
 :::
 
 ::: solution exr:bz-true-false
 1. Yanlış. 0 tam sayısı ne pozitif ne de negatiftir.
-2. Doğru. Negatif tam sayılar $-1, -2, -3, \dots$ şeklindedir ve $-1$ 0'a en yakın olanıdır, bu yüzden en büyüğüdür.
+2. Doğru. Negatif tam sayılar $-1, -2, -3, \dots$ şeklindedir. Bunların 0'a en yakın olanı $-1$'dir, bu yüzden en büyüğü de $-1$'dir.
 3. Yanlış. Her negatif tam sayı için onun daha solunda, 0'dan bir adım daha uzakta bir tam sayı vardır. Bu yüzden $-1, -2, -3, \dots$ listesinin sonu yoktur.
 4. Doğru. $-0.5$, 0'a $-1$'den daha yakındır, bu yüzden $-1$'in sağındadır.
 :::
@@ -114,7 +114,7 @@ $-18$ °C'den $-6$ °C'ye çıkmak 12 derecedir, bu yüzden ilk değişim $+12$ 
 :::
 
 ::: solution exr:bz-tower
-1. Sokak yeni sıfır düzeyidir. Kulenin tepesi sokağın $120 - 20 = 100$ m üzerindedir, bu yüzden konumu $100$ m'dir. Sokağın konumu $0$ m'dir. Otoparkın zemini sokağın 20 m ve 5 m daha altındadır, bu yüzden konumu $-25$ m'dir.
+1. Sokak yeni sıfır düzeyidir. Kulenin tepesi sokağın $120 - 20 = 100$ m üzerindedir, bu yüzden konumu $100$ m'dir. Sokağın konumu $0$ m'dir. Otoparkın zemini sokağın $20 + 5 = 25$ m altındadır, bu yüzden konumu $-25$ m'dir.
 2. Denizden başlayan ölçekte: 20'den 0'a inmek 20 m, $-5$'e inmek de 5 m daha eder, bu yüzden değişim $-25$ m'dir. Sokaktan başlayan ölçekte: 0'dan $-25$'e inmek de $-25$ m'dir. @prop:bz-change-reference içinde belirtildiği gibi değişim aynıdır.
 :::
 
@@ -123,7 +123,7 @@ A takımı: 9 gol attı ve 5 gol yedi, yani $+4$. B takımı: 6 ve 8, yani $-2$.
 :::
 
 ::: solution exr:bz-day
-Ölçümler sırayla $-6$, $-8$, $-5$, $-1$, $3$, $4$, $0$, $-3$ şeklindedir. Böylece değişimler $-2$, $+3$, $+4$, $+4$, $+1$, $-4$ ve $-3$ olur. En büyük yükseliş $+4$ derecedir ve iki kez gerçekleşir: sabah 6'dan 9'a ve sabah 9'dan öğlene. En büyük düşüş $-4$ derecedir ve akşam 3'ten 6'ya gerçekleşir.
+Ölçümler sırayla $-6$, $-8$, $-5$, $-1$, $3$, $4$, $0$, $-3$ şeklindedir. Böylece değişimler $-2$, $+3$, $+4$, $+4$, $+1$, $-4$ ve $-3$ olur. En büyük yükseliş $+4$ derecedir ve iki kez gerçekleşir: sabah 6'dan 9'a ve sabah 9'dan öğlene. En büyük düşüş $-4$ derecedir ve öğleden sonra 3 ile akşam 6 arasında gerçekleşir.
 :::
 
 ::: hint exr:bz-next-left

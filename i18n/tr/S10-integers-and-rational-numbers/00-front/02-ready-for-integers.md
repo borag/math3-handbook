@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu test, kitabın önceki kitaplardan kullandığı becerileri denetler. 15 soru var. Soruları kurşun kalemle ve hesap makinesi olmadan çözün. Çoğu kişi için yaklaşık 20 dakika yeter. Cevaplar kitabın sonunda, @sec:integers-test-answers içinde yer alır ve her cevap, o beceriyi öğreten bölümü gösterir.
 
-13 ya da daha fazla soruyu doğru yaparsanız Bölüm 1 ile başlayın. Bir konuda iki ya da daha fazla soruyu kaçırırsanız, önce cevapların o konu için gösterdiği bölümü okuyun. İhtiyacınız olan zamanı ayırın. Şimdi kesirlerle geçireceğiniz bir hafta, Bölüm 9'u çok daha kolay hâle getirir.
+13 ya da daha fazla soruyu doğru yaparsanız Bölüm 1 ile başlayın. Bir konuda iki ya da daha fazla soruyu yanlış yaparsanız, önce cevapların o konu için gösterdiği bölümü okuyun. İhtiyacınız olan zamanı ayırın. Şimdi kesirlerle geçireceğiniz bir hafta, Bölüm 9'u çok daha kolay hâle getirir.
 
 ## Doğal sayılar
 

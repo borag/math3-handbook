@@ -24,7 +24,7 @@ Aynı işaretli iki sayı. (a) 0'dan başlayan $+3$ ve $+5$ hareketleri $8$'de b
 Sayma pullarını düşünün. $-3$ sayısı 3 negatif pul, $-5$ sayısı 5 negatif puldur. Birlikte $3 + 5 = 8$ negatif pul olur. Pozitif pul olmadığı için çıkarılacak [[zero-pair|sıfır çifti]] yoktur. Sekiz negatif pulun değeri $-8$'dir. Aynı akıl yürütme herhangi iki negatif sayı için de işe yarar: iki gruptaki pulların hepsi aynı türdendir ve pul sayısı iki büyüklüğün toplamıdır.
 :::
 
-Kesirler ve ondalık sayılar için sayma pulları daha az kullanışlıdır ama hareketler aynı şekilde işler. Sola doğru, büyüklükleri 1.5 ve 2.25 olan iki hareket sizi $1.5 + 2.25 = 3.75$ birim sola götürür. Böylece $-1.5 + (-2.25) = -3.75$ olur.
+Kesirler ve ondalık gösterimler için sayma pulları daha az kullanışlıdır ama hareketler aynı şekilde işler. Sola doğru, büyüklükleri 1.5 ve 2.25 olan iki hareket sizi $1.5 + 2.25 = 3.75$ birim sola götürür. Böylece $-1.5 + (-2.25) = -3.75$ olur.
 
 ## Farklı işaretli iki sayı
 
@@ -39,7 +39,7 @@ Pozitif bir sayıyla negatif bir sayıyı toplamak için küçük mutlak değeri
 :::
 
 ::: proof
-İki sayıyı sayma pullarıyla gösterin: bir grup pozitif pul ve bir grup negatif pul. Küçük gruptaki her pul, büyük gruptaki bir pulla bir sıfır çifti oluşturur. Böylece sıfır çiftlerinin sayısı küçük olan büyüklüğe eşittir. Geriye kalan pulların hepsi büyük gruptan gelir, bu yüzden onun türündendir. Bu pulların sayısı, büyük büyüklükten küçük büyüklüğün çıkarılmasıyla bulunur. İki büyüklük eşitse her pul bir sıfır çiftindedir ve toplam 0'dır.
+İki sayıyı sayma pullarıyla gösterin: bir grup pozitif pul ve bir grup negatif pul. Küçük gruptaki her pul, büyük gruptaki bir pulla bir sıfır çifti oluşturur. Böylece sıfır çiftlerinin sayısı küçük mutlak değere eşittir. Geriye kalan pulların hepsi büyük gruptan gelir, bu yüzden onun türündendir. Bu pulların sayısı, büyük mutlak değerden küçük mutlak değerin çıkarılmasıyla bulunur. İki mutlak değer eşitse her pul bir sıfır çiftindedir ve toplam 0'dır.
 :::
 
 ::: example ex:iad-rules (Kuralları kullanmak)

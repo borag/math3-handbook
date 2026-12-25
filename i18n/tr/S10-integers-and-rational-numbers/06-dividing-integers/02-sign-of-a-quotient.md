@@ -12,7 +12,7 @@ $(-18) \div (-6)$ kaçtır? Çarpma sorusunu sorun: “$-6$ ile hangi sayının 
 $-6$'lık üç hareket 0'ı $-18$'e götürür. Böylece $3 \times (-6) = -18$ ve $(-18) \div (-6) = 3$ olur.
 :::
 
-Tablo, 12 ve 3'ün bütün işaret seçimleriyle elde edilen dört bölümünü gösteriyor. Her bölüm, geri çarpılarak kontrol ediliyor.
+Tablo, 12 ve 3'ün bütün işaret seçimleriyle elde edilen dört bölümünü gösteriyor. Her bölüm, çarpma yapılarak kontrol ediliyor.
 
 | Bölüm | Değer | Kontrol |
 | --- | --- | --- |
@@ -38,7 +38,7 @@ Birinci kural için $(-c) \times b = -(c \times b) = -a$. Yani $-c$ çarpı $b$,
 Üçüncü kural için $c \times (-b) = -(c \times b) = -a$. Yani $c$ çarpı $-b$, $-a$ verir ve $(-a) \div (-b) = c$ olur.
 :::
 
-Sözle ifade edersek: iki sayıyı bölmek için bu sayıların [[absolute-value-as-distance|mutlak değerlerini]] bölün. İki işaret aynıysa bölüm pozitif, farklıysa negatiftir. Bu kurallar çarpımlardaki kurallarla aynıdır. Bu bir rastlantı değildir: bölüm eksik bir çarpandır, bu yüzden çarpım kurallarına uymak zorundadır.
+Sözle ifade edersek: iki sayıyı bölmek için bu sayıların [[absolute-value-as-distance|mutlak değerlerini]] bölün. İki işaret aynıysa bölüm pozitif, farklıysa negatiftir. Bu kurallar çarpımlardaki kurallarla aynıdır. Bu bir rastlantı değildir: bölüm, verilmeyen bir çarpandır, bu yüzden çarpım kurallarına uymak zorundadır.
 
 ::: example ex:idv-sign-rules (Kuralları kullanmak)
 1. $(-18) \div (-6) = 18 \div 6 = 3$.
@@ -65,7 +65,7 @@ Adım 2. Mutlak değerleri bölün: $84 \div 12 = 7$.
 
 Adım 3. İşaretle büyüklüğü birleştirin: $(-84) \div (-12) = 7$ ve $(-84) \div 12 = -7$.
 
-Adım 4. Geri çarparak kontrol edin: $7 \times (-12) = -84$ ve $(-7) \times 12 = -84$.
+Adım 4. Çarpma yaparak kontrol edin: $7 \times (-12) = -84$ ve $(-7) \times 12 = -84$.
 :::
 
 Çarpımlar ve bölümler birlikte geldiğinde aynı düşünce işe yarar. $((-6) \times 4) \div (-3)$ işleminde önce $(-6) \times 4 = -24$, sonra $(-24) \div (-3) = 8$ olur. Sayılardan ikisi negatif olduğu için sonuç pozitiftir.

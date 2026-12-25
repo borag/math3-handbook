@@ -1,5 +1,5 @@
 ---
-title: Özellikler karar verir
+title: Kuralları özellikler belirler
 source: content/S10-integers-and-rational-numbers/05-multiplying-integers/02-the-laws-decide.md
 source_hash: "930abf39"
 translator: agent:tr-kimi-k3.1-pro-2026-12
@@ -10,17 +10,17 @@ $(-4) \times 3$ kaçtır? Tekrarlı toplama olarak bu, “$3$'ün $-4$ kez topla
 
 ## Özellikleri koruyun
 
-Önceki kitaplarda çarpmanın bütün doğal sayılar, kesirler ve ondalık sayılar için şu özellikleri vardı:
+Önceki kitaplarda çarpmanın bütün doğal sayılar, kesirler ve ondalık gösterimle verilen sayılar için şu özellikleri vardı:
 
 - değişme özelliği, $a \times b = b \times a$;
 - birleşme özelliği, $(a \times b) \times c = a \times (b \times c)$;
 - dağılma özelliği, $a \times (b + c) = a \times b + a \times c$;
-- 1 kuralı, $1 \times a = a$.
+- etkisiz eleman özelliği, $1 \times a = a$.
 
 Bu özellikler, parantezli hesapların, alt alta çarpmanın ve zihinden hesap yöntemlerinin neden işe yaradığını açıklar. Bunların negatif sayılar için de geçerli olmasını istiyoruz. Bu yüzden bir anlaşma yapıyoruz.
 
 ::: remark rem:imu-keep-laws (Anlaşma)
-Negatif sayıların çarpımları, değişme, birleşme ve dağılma özellikleri ile 1 kuralı bütün sayılar için (pozitif, negatif ve 0) geçerli olacak biçimde seçilir.
+Negatif sayıların çarpımları, değişme, birleşme ve dağılma özellikleri ile etkisiz eleman özelliği bütün sayılar için (pozitif, negatif ve 0) geçerli olacak biçimde seçilir.
 :::
 
 Bu bölümün geri kalanı, bu anlaşmanın başka seçenek bırakmadığını gösterir. Her çarpımın, özellikleri koruyan tek bir değeri vardır.
@@ -44,7 +44,7 @@ $0 + 0 = 0$ olduğundan dağılma özelliği $0 \times a = (0 + 0) \times a = 0 
 
 ## Eksi bir ile bir sayının çarpımı
 
-Bir sayıyı $-1$ ile çarpmak, o sayının [[opposite-number|ters işaretli sayısını]] verir. Sayı doğrusunda bu işlem, @fig:imu-mirror içindeki gibi, her sayıyı 0 noktasına göre ayna görüntüsüne götürür.
+Bir sayıyı $-1$ ile çarpmak, o sayının [[opposite-number|ters işaretli sayısını]] verir. Sayı doğrusunda bu işlem, @fig:imu-mirror içindeki gibi, her sayıyı 0 noktasına göre simetriğine götürür.
 
 ::: figure fig:imu-mirror {fig=s10-imu-mirror width=1}
 $-1$ ile çarpmak ters işaretli sayıyı verir. Doğrunun üstündeki ok, 3'ü $(-1) \times 3 = -3$'e götürür. Doğrunun altındaki ok, $-2$'yi $(-1) \times (-2) = 2$'ye götürür.
@@ -56,7 +56,7 @@ $$(-1) \times a = -a.$$
 :::
 
 ::: proof
-$a + (-1) \times a$ toplamına bakın. 1 kuralına göre $a = 1 \times a$. Dağılma özelliğine göre $1 \times a + (-1) \times a = (1 + (-1)) \times a$. Bu, $0 \times a$'dır ve @prop:imu-zero gereğince 0'dır. Demek ki $(-1) \times a$, $a$ ile toplandığında 0 veren bir sayıdır. Bölüm 3'e göre bunu yapan yalnızca bir sayı vardır ve o sayı $-a$'dır. Sonuç olarak $(-1) \times a = -a$.
+$a + (-1) \times a$ toplamına bakın. Etkisiz eleman özelliğine göre $a = 1 \times a$. Dağılma özelliğine göre $1 \times a + (-1) \times a = (1 + (-1)) \times a$. Bu, $0 \times a$'dır ve @prop:imu-zero gereğince 0'dır. Demek ki $(-1) \times a$, $a$ ile toplandığında 0 veren bir sayıdır. Bölüm 3'e göre bunu yapan yalnızca bir sayı vardır ve o sayı $-a$'dır. Sonuç olarak $(-1) \times a = -a$.
 :::
 
 Pozitif bir $a$ sayısı için bu, bildiklerimizle uyuşur: $(-1) \times 5 = 5 \times (-1) = -5$. Negatif bir $a$ sayısı için ise yeni bir şey söyler. Örneğin $(-1) \times (-5) = -(-5) = 5$. Sonraki kısım bunu daha yakından inceler.

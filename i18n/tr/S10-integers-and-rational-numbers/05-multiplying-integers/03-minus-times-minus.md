@@ -28,7 +28,7 @@ $$(-1) \times (-1) = 1.$$
 ::: proof
 @prop:imu-zero ve değişme özelliği gereğince $(-1) \times 0 = 0$. 0'ı $1 + (-1)$ biçiminde yazın. O zaman dağılma özelliğiyle
 $$0 = (-1) \times (1 + (-1)) = (-1) \times 1 + (-1) \times (-1),$$
-olur. 1 kuralı gereğince $(-1) \times 1 = -1$. Böylece $0 = -1 + (-1) \times (-1)$ elde ederiz. Bu eşitlik, $(-1) \times (-1)$ ifadesinin $-1$ ile toplandığında 0 veren bir sayı olduğunu söyler. Bunu yapan tek sayı, $-1$'in ters işaretli sayısı olan 1'dir. Öyleyse $(-1) \times (-1) = 1$.
+olur. Etkisiz eleman özelliği gereğince $(-1) \times 1 = -1$. Böylece $0 = -1 + (-1) \times (-1)$ elde ederiz. Bu eşitlik, $(-1) \times (-1)$ ifadesinin $-1$ ile toplandığında 0 veren bir sayı olduğunu söyler. Bunu yapan tek sayı, $-1$'in ters işaretli sayısı olan 1'dir. Öyleyse $(-1) \times (-1) = 1$.
 :::
 
 İspat yalnızca Bölüm 3'teki özellikleri ve kuralları kullanır. Negatif sayılar için de bu özelliklerin geçerli olması isteniyorsa başka seçenek yoktur: $(-1) \times (-1)$, 1 olmalıdır. Bununla işaretli sayıların bütün çarpımları bulunur.
@@ -41,7 +41,7 @@ $$(-a) \times b = -(a \times b), \qquad a \times (-b) = -(a \times b), \qquad (-
 ::: proof
 @prop:imu-minus-one gereğince $-a = (-1) \times a$ ve $-b = (-1) \times b$. Birinci kural için birleşme özelliğine göre $(-a) \times b = ((-1) \times a) \times b = (-1) \times (a \times b)$ olur ve @prop:imu-minus-one gereğince bu da $-(a \times b)$ eder. İkinci kural, değişme özelliğiyle birinci kuraldan çıkar. Üçüncü kural için değişme ve birleşme özellikleri iki $-1$ çarpanını bir araya getirmemizi sağlar:
 $$(-a) \times (-b) = ((-1) \times a) \times ((-1) \times b) = ((-1) \times (-1)) \times (a \times b) = 1 \times (a \times b) = a \times b.$$
-Son adımlarda @thm:imu-minus-one-squared ve 1 kuralı kullanılır.
+Son adımlarda @thm:imu-minus-one-squared ve etkisiz eleman özelliği kullanılır.
 :::
 
 Sözle ifade edersek: iki sayıyı çarpmak için sayıların [[absolute-value-as-distance|mutlak değerlerini]] çarpın. İşaretler aynıysa çarpım pozitif, farklıysa negatiftir. @fig:imu-grid, $-3$ ile 3 arasındaki sayıların çarpımlarını gösterir. Negatif çarpımlar, çarpanların işaretlerinin farklı olduğu iki köşeyi doldurur.
@@ -71,7 +71,7 @@ Adım 1. İşareti belirleyin. $(-12) \times (-15)$ çarpımında işaretler ayn
 
 Adım 2. Mutlak değerleri çarpın: $12 \times 15 = 180$.
 
-Adım 3. İşaretle büyüklüğü birleştirin: $(-12) \times (-15) = 180$ ve $(-12) \times 15 = -180$.
+Adım 3. İşaretle mutlak değeri birleştirin: $(-12) \times (-15) = 180$ ve $(-12) \times 15 = -180$.
 
 Adım 4. Dağılma özelliğiyle kontrol edin: $(-12) \times (-15) + (-12) \times 15 = (-12) \times 0 = 0$. İki çarpım, olması gerektiği gibi, ters işaretli sayılardır.
 :::

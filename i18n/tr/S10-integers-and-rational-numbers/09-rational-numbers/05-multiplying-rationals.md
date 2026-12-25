@@ -78,7 +78,7 @@ Adım 4. Böylece $(-\tfrac{5}{6}) \div \tfrac{10}{9} = -\tfrac{3}{4}$. Kontrol:
 :::
 
 ::: pitfall pit:rq-reciprocal-opposite (Çarpmaya göre ters, ters işaretli sayı değildir)
-$-2$ ile 2 ters işaretli sayılardır, çünkü $(-2) + 2 = 0$. $-2$'nin çarpmaya göre tersi $-\tfrac{1}{2}$'dir, çünkü $(-2) \times (-\tfrac{1}{2}) = 1$. Ters işaretli sayıya geçmek işareti değiştirir ve büyüklüğü korur. Çarpmaya göre ters ise işareti korur ve kesri ters çevirir.
+$-2$ ile 2 ters işaretli sayılardır, çünkü $(-2) + 2 = 0$. $-2$'nin çarpmaya göre tersi $-\tfrac{1}{2}$'dir, çünkü $(-2) \times (-\tfrac{1}{2}) = 1$. Ters işaretli sayıya geçmek işareti değiştirir ve mutlak değeri korur. Çarpmaya göre ters ise işareti korur ve kesri ters çevirir.
 :::
 
 ::: check chk:rq-multiplying-rationals

@@ -6,7 +6,7 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: ""
 ---
 
-Bir termometre, dik duran bir sayı doğrusudur. Önceki kitaplardaki sayı doğruları yatay durur ve 0'dan başlar. Peki yatay bir sayı doğrusunda [[negative-number|negatif sayılar]] nereye yerleşir? 0'dan başlayıp iki yönde de 1'er adım ilerlersek hangi sayıları elde ederiz?
+Bir termometre, dik duran bir sayı doğrusudur. Önceki kitaplardaki sayı doğruları yatay durur ve 0'dan başlar. Peki yatay bir sayı doğrusunda [[negative-number|negatif sayılar]] nereye yerleşir? 0'dan başlayıp iki yönde de birer adım ilerlersek hangi sayıları elde ederiz?
 
 ## Yarı doğrunun ayna görüntüsü
 
@@ -31,7 +31,7 @@ $-8$ ile $8$ arasındaki tam sayılar, tam adımlardaki noktalardır. $-2.5$, $\
 :::
 
 ::: example ex:bz-integers (Tam sayılar ve tam sayı olmayanlar)
-$-7$, $0$, $15$ ve $-100$ sayıları tam sayıdır. $-2.5$ sayısı tam sayı değildir: $-3$ ile $-2$'nin tam ortasında yer alır. $\tfrac{1}{2}$ sayısı da $3.75$ sayısı da tam sayı değildir. Negatif işareti bir sayıyı tam sayı yapmaz, tam sayı olmasını da engellemez.
+$-7$, $0$, $15$ ve $-100$ sayıları tam sayıdır. $-2.5$ sayısı tam sayı değildir: $-3$ ile $-2$'nin tam ortasında yer alır. $\tfrac{1}{2}$ sayısı da $3.75$ sayısı da tam sayı değildir. Eksi işareti bir sayıyı tam sayı yapmaz, tam sayı olmasını da engellemez.
 :::
 
 ::: example ex:bz-not-integer (Örnek olmayan bir durum)

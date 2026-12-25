@@ -23,7 +23,7 @@ Bölüm 3 ve 4'teki kurallar bütün rasyonel sayılar için geçerlidir:
 :::
 
 ::: proof
-Bölüm 3 ve 4'te kurallar, toplama işleminin özelliklerinden, $q + (-q) = 0$ eşitliğinden ve çıkarmanın eksik sayıyı bulma anlamından geliyordu. Bölüm 3, toplama işleminin özelliklerinin kesirler ve ondalık sayılar için de geçerli olduğunu doğru üzerindeki hareketlerle göstermişti. İspatlarda bundan başka hiçbir şey kullanılmadı. Sayıların doğal sayı olduğu da kullanılmadı. Bu yüzden aynı ispatlar, kelimesi kelimesine, bütün rasyonel sayılar için de işe yarar.
+Bölüm 3 ve 4'te kurallar, toplama işleminin özelliklerinden, $q + (-q) = 0$ eşitliğinden ve çıkarmanın eksik sayıyı bulma anlamından geliyordu. Bölüm 3, toplama işleminin özelliklerinin kesirler ve ondalık gösterimle yazılan sayılar için de geçerli olduğunu doğru üzerindeki hareketlerle göstermişti. İspatlarda bundan başka hiçbir şey kullanılmadı. Sayıların tam sayı olduğu da kullanılmadı. Bu yüzden aynı ispatlar, kelimesi kelimesine, bütün rasyonel sayılar için de işe yarar.
 :::
 
 Kesirler için bir araç daha vardır. Ortak payda pozitif bir $d$ sayısı olduğunda paylar tam sayıdır ve
@@ -49,7 +49,7 @@ $-\tfrac{5}{6} - (-\tfrac{3}{8})$ işleminin sonucunu bulun.
 
 Adım 1. Çıkarmayı, ters işaretli sayıyla toplamaya dönüştürün: $-\tfrac{5}{6} - (-\tfrac{3}{8}) = -\tfrac{5}{6} + \tfrac{3}{8}$.
 
-Adım 2. Ortak payda bulun. $\operatorname{lcm}(6, 8) = 24$ olduğundan $-\tfrac{5}{6} = \tfrac{-20}{24}$ ve $\tfrac{3}{8} = \tfrac{9}{24}$ olur.
+Adım 2. Ortak payda bulun. $\operatorname{EKOK}(6, 8) = 24$ olduğundan $-\tfrac{5}{6} = \tfrac{-20}{24}$ ve $\tfrac{3}{8} = \tfrac{9}{24}$ olur.
 
 Adım 3. Payları tam sayı olarak toplayın: $(-20) + 9 = -11$.
 

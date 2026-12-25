@@ -1,12 +1,12 @@
 ---
-title: Toplama kuralları
+title: Toplama işleminin özellikleri
 source: content/S10-integers-and-rational-numbers/03-adding-integers/04-laws-of-adding.md
 source_hash: "edcc102f"
 translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: ""
 ---
 
-Leo bir haftalık banka hesabı hareketlerine bakıyor. Pazartesi günü bir komşusuna yardım ettiği için 12 alıyor. Salı günü bir kitap için 5, çarşamba günü bir bilet için 8 ödüyor. Perşembe günü bir arkadaşından 3 geri alıyor, cuma günü de öğle yemeği için 6 ödüyor. Haftaya 0 ile başlamıştı. Hesabı şimdi kaçta? Sayıları tek tek toplayabilir. Daha hızlı bir yol var mı?
+Leo bir haftalık banka hesabı hareketlerine bakıyor. Pazartesi günü bir komşusuna yardım ettiği için 12 lira alıyor. Salı günü bir kitap için 5 lira, çarşamba günü bir bilet için 8 lira ödüyor. Perşembe günü bir arkadaşından 3 lira geri alıyor, cuma günü de öğle yemeği için 6 lira ödüyor. Haftaya 0 lira ile başlamıştı. Hesabında şimdi ne kadar var? Sayıları tek tek toplayabilir. Daha hızlı bir yol var mı?
 
 ## Sıra ve gruplama önemli değildir
 
@@ -25,13 +25,13 @@ Pozitif, negatif ya da 0 olabilen bütün $a$, $b$ ve $c$ sayıları için:
 :::
 
 ::: proof
-Tam sayıları pul grupları olarak düşünün. $a + b$ toplamı, $a$'nın pullarıyla $b$'nin pullarını bir araya getirdiğinizde elde ettiğiniz gruptur. $b$'nin pullarını $a$'nınkilerle birleştirmek, $a$'nın pullarını $b$'ninkilerle birleştirmekle aynı yığını verir. Böylece $a + b = b + a$. Üç sayıda üç grubu bir araya getirirsiniz. Önce hangi ikisini birleştirdiğiniz önemli değildir, çünkü son yığında aynı pullar olur. Böylece $(a + b) + c = a + (b + c)$. 0 eklemek hiç pul eklememek demektir, bu yüzden $a + 0 = a$. Kesirler ve ondalık sayılar için hareketleri kullanın: bir hareket zincirinin bittiği nokta yalnızca toplamda ne kadar sağa ve ne kadar sola gittiğinize bağlıdır.
+Tam sayıları pul grupları olarak düşünün. $a + b$ toplamı, $a$'nın pullarıyla $b$'nin pullarını bir araya getirdiğinizde elde ettiğiniz gruptur. $b$'nin pullarını $a$'nınkilerle birleştirmek, $a$'nın pullarını $b$'ninkilerle birleştirmekle aynı yığını verir. Böylece $a + b = b + a$. Üç sayıda üç grubu bir araya getirirsiniz. Önce hangi ikisini birleştirdiğiniz önemli değildir, çünkü son yığında aynı pullar olur. Böylece $(a + b) + c = a + (b + c)$. 0 eklemek hiç pul eklememek demektir, bu yüzden $a + 0 = a$. Kesirler ve ondalık gösterimler için hareketleri kullanın: bir hareket zincirinin bittiği nokta yalnızca toplamda ne kadar sağa ve ne kadar sola gittiğinize bağlıdır.
 :::
 
 Bu özellikler, birçok sayının toplamının sıra ve gruplama ne olursa olsun tek bir değeri olduğunu söyler. Bu yüzden $-2 + 5 + (-4)$ ifadesini gruplama için parantez kullanmadan yazabiliriz ve sayılarını istediğimiz sırayla toplayabiliriz.
 
 ::: example ex:iad-laws (Özellikleri kullanarak hızlı toplama)
-1. $-37 + 59 + 37$. Ters işaretli sayıları bir araya getirin: $-37 + 37 = 0$. Böylece toplam $0 + 59 = 59$ olur.
+1. $-37 + 59 + 37$. Toplamaya göre birbirinin tersi olan sayıları bir araya getirin: $-37 + 37 = 0$. Böylece toplam $0 + 59 = 59$ olur.
 2. $-6 + 13 + (-4)$. Negatif sayıları bir araya getirin: $-6 + (-4) = -10$. Sonra $-10 + 13 = 3$.
 3. $2.5 + (-7) + 7.5$. $2.5$ ve $7.5$'i toplayın: $10$. Sonra $10 + (-7) = 3$.
 :::
@@ -57,7 +57,7 @@ Adım 2. Negatif sayıları bir araya getirin. Aynı işaretli sayılar için ku
 
 Adım 3. İki sonucu toplayın. $15 + (-19)$ toplamındaki sayılar farklı işaretlidir. $19 - 15 = 4$ ve $-19$'un mutlak değeri daha büyüktür. Bu yüzden toplam $-4$'tür.
 
-Adım 4. Soruyu cevaplayın. Leo'nun hesabı $-4$'tedir: 4 borcu vardır. @fig:iad-chain aynı bitiş noktasını gösterir.
+Adım 4. Soruyu cevaplayın. Leo'nun hesabında $-4$ lira vardır, yani 4 lira borcu vardır. @fig:iad-chain aynı bitiş noktasını gösterir.
 :::
 
 Bu yöntemde farklı işaretli sayılar için kural yalnızca bir adımda gerekir. Her grupta aynı işaretli sayılar vardır ve bunları toplamak kolaydır.

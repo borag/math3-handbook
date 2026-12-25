@@ -52,20 +52,20 @@ Sayı doğrusunun resmi üç kuralı aynı anda verir.
 
 3\. kural ilk bakışta garip görünür: $\lvert a \rvert = -a$ nasıl pozitif olabilir? @sec:opposites içindeki yanılgıyı hatırlayın. $a$ negatifken $-a$ pozitiftir. Örneğin $a = -6$ ise $-a = 6$ olur ve $\lvert -6 \rvert = 6$'dır.
 
-::: example ex:opp-abs-method (Mutlak değer çizgileri ve kısa çizgilerle çalışmak)
+::: example ex:opp-abs-method (Mutlak değer çizgileri ve eksi işaretleriyle çalışmak)
 $-\lvert -9 \rvert$ ifadesinin değerini bulun.
 
 Adım 1. Önce çizgilerin içini hesaplayın. $-9$ sayısı 0'dan 9 birim uzakta olduğu için $\lvert -9 \rvert = 9$.
 
-Adım 2. Çizgilerin önündeki kısa çizgiyi uygulayın. Bu çizgi ters işaretli sayıyı almak demektir. $9$'un ters işaretli sayısı $-9$'dur.
+Adım 2. Mutlak değerin önündeki eksi işaretini uygulayın. Bu işaret ters işaretli sayıyı almak demektir. $9$'un ters işaretli sayısı $-9$'dur.
 
-Adım 3. Cevabı yazın. $-\lvert -9 \rvert = -9$. Çizgiler sayıyı pozitif yaptı, sonra kısa çizgi onu yeniden negatif yaptı.
+Adım 3. Cevabı yazın. $-\lvert -9 \rvert = -9$. Mutlak değer sayıyı pozitif yaptı, sonra eksi işareti onu yeniden negatif yaptı.
 :::
 
 Aynı şekilde $\lvert -(-4) \rvert = \lvert 4 \rvert = 4$ ve $-\lvert 4 \rvert = -4$ olur. Parantezlerde olduğu gibi önce içeriyi hesaplayın.
 
 ::: pitfall pit:opp-remove-sign (Çizgiler silgi değildir)
-“Mutlak değer eksiyi kaldırır” sözü, 3. kuralı söylemenin kısa bir yoludur ama hatalara yol açar. Bu söz $-\lvert -4 \rvert = 4$ sonucunu verir ki bu yanlıştır: çizgilerin dışındaki kısa çizgi içeride değildir, bu yüzden mutlak değer çizgileri ona dokunmaz. Uzaklığı düşünün: $\lvert -4 \rvert$ değeri 4'tür ve onun ters işaretli sayısı $-4$'tür.
+“Mutlak değer eksiyi kaldırır” sözü, 3. kuralı söylemenin kısa bir yoludur ama hatalara yol açar. Bu söz $-\lvert -4 \rvert = 4$ sonucunu verir ki bu yanlıştır: çizgilerin dışındaki eksi işareti içeride değildir, bu yüzden mutlak değer çizgileri ona dokunmaz. Uzaklığı düşünün: $\lvert -4 \rvert$ değeri 4'tür ve onun ters işaretli sayısı $-4$'tür.
 :::
 
 ::: check chk:opp-absolute-value

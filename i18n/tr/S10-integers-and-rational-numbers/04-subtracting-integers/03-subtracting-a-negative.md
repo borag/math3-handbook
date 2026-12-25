@@ -40,7 +40,7 @@ Pullar üçüncü bir bakış açısı sunar. $2 - (-3)$ farkını bulmak için 
 $2 - (-3)$ işleminin pullarla gösterimi. (a) 2 sayısının 5 pozitif ve 3 negatif pulla gösterimi. (b) 3 negatif pul çıkarılır ve 5 pozitif pul kalır. Böylece $2 - (-3) = 5$.
 :::
 
-@fig:isb-take-negative ve @fig:isb-take-positive içindeki gruplar başlangıçta aynıdır. Pozitif pulları çıkardığınızda değer azalır. Negatif pulları çıkardığınızda değer artar. Para da aynı hikâyeyi anlatır. Negatif bir pulu 1 birimlik bir borç olarak düşünün. 3 birimlik bir borç silinirse 3 birim daha zengin olursunuz.
+@fig:isb-take-negative ve @fig:isb-take-positive içindeki gruplar başlangıçta aynıdır. Pozitif pulları çıkardığınızda değer azalır. Negatif pulları çıkardığınızda değer artar. Para da aynı hikâyeyi anlatır. Negatif bir pulu 1 liralık bir borç olarak düşünün. 3 liralık bir borç silinirse 3 lira daha zengin olursunuz.
 
 ::: example ex:isb-minus-negative (Negatif sayıları çıkarmak)
 1. $5 - (-2) = 5 + 2 = 7$.
@@ -51,7 +51,7 @@ $2 - (-3)$ işleminin pullarla gösterimi. (a) 2 sayısının 5 pozitif ve 3 neg
 :::
 
 ::: example ex:isb-minus-non (Örnek olmayan bir durum)
-Leo $-3 - 5 = 2$ yazıyor ve şöyle diyor: “İki eksi bir artı eder.” Ama $-3 - 5$ ifadesinde yalnızca bir çıkarma vardır. İlk çizgi $-3$ negatif sayısının işaretidir ve “negatif üç” diye okunur. İkinci çizgi “eksi”dir. Burada “eksi negatif” yoktur. Kurala göre $-3 - 5 = -3 + (-5) = -8$. Sayı doğrusunda 5'ten $-3$'e hareket 8 birim sola gider.
+Leo $-3 - 5 = 2$ yazıyor ve şöyle diyor: “İki eksi bir artı eder.” Ama $-3 - 5$ ifadesinde yalnızca bir çıkarma vardır. İlk eksi işareti $-3$ negatif sayısının işaretidir ve “negatif üç” diye okunur. İkinci eksi işareti “eksi” diye okunur. Burada negatif bir sayı çıkarılmıyor. Kurala göre $-3 - 5 = -3 + (-5) = -8$. Sayı doğrusunda 5'ten $-3$'e hareket 8 birim sola gider.
 :::
 
 ## Birden çok toplama ve çıkarma işlemi
@@ -72,8 +72,8 @@ Adım 4. İki sonucu toplayın: $19 + (-17) = 2$.
 Adım 5. Soldan sağa kontrol edin: $7 - 12 = -5$, sonra $-5 - (-3) = -2$, sonra $-2 + (-5) = -7$, sonra $-7 - (-9) = 2$. İki cevap aynı.
 :::
 
-::: pitfall pit:isb-minus-five (Her çizgiyi sesli okuyun)
-$-3 - 5$ ve $-3 - 6$ işlemlerinin cevapları $-8$ ve $-9$'dur. Bunlar 2, $-2$, 3 ya da $-3$ değildir. Çizgileri sesli okuyun: “negatif üç eksi beş”. Yalnızca “eksi negatif”, “artı”ya dönüşür. Bir çizgi ifadenin başındaysa sayıya aittir.
+::: pitfall pit:isb-minus-five (Her işareti sesli okuyun)
+$-3 - 5$ ve $-3 - 6$ işlemlerinin cevapları $-8$ ve $-9$'dur. Bunlar 2, $-2$, 3 ya da $-3$ değildir. İşaretleri sesli okuyun: “negatif üç eksi beş”. Yalnızca negatif bir sayıyı çıkarmak toplamaya dönüşür: $5 - (-3) = 5 + 3$. Bir eksi işareti ifadenin başındaysa sayıya aittir.
 :::
 
 ::: check chk:isb-subtracting-a-negative
