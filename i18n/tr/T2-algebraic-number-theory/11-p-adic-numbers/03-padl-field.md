@@ -1,7 +1,7 @@
 ---
 title: "p-adik sayılar cismi"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/03-padl-field.md
-source_hash: "8958d24c"
+source_hash: "9711bb79"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -102,7 +102,7 @@ $\mathbb{Q}_5$'te $\frac13$ ile $\frac72$'nin toplamı ve çarpımı, altı basa
 
 Bir bilgisayar sonlu sayıda basamak tutar. @alg:padl-arithmetic içinde bir $x$ sayısı, $u$, $p^n$ modülünde bilinmek üzere, $p^v u$ olarak saklanır. $u$ bir birimse $n$, doğru basamakların sayısıdır. Bir toplam basamak yitirebilir: $x$ ve $y$ birimleri altı basamakla biliniyorsa ve $x + y$'nin değerlemesi $4$ ise $x + y$'nin bilinen iki basamağı vardır.
 
-::: algorithm alg:padl-arithmetic (Belirtilen duyarlıkla aritmetik)
+::: algorithm alg:padl-arithmetic (Belirtilen duyarlıkla aritmetik) {lean="none: this library has not stated the count of the certain digits yet"}
 Girdi: `Num` tipinin biçiminde, $p^v(u + O(p^n))$ olarak verilen iki $p$-adik sayı. Çıktı: kesin olan basamaklarla toplamları ve çarpımları.
 
 ```go file=examples/T2/padic/padic.go region=arithmetic
@@ -121,9 +121,6 @@ func (x Num) Mul(y Num) Num {
     return reduce(x.P, x.V+y.V, min(x.N, y.N), u)
 }
 ```
-:::
-
-::: lean alg:padl-arithmetic
 :::
 
 ::: check chk:padl-field

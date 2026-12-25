@@ -1,7 +1,7 @@
 ---
 title: "Sonlu bir cisim üzerindeki GL2'nin karakterleri"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/06-mck-gl2.md
-source_hash: "a8169232"
+source_hash: "86249b7c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ Doğrular üzerindeki etki iki kat geçişlidir, çünkü $G$, bağımsız vekt�
 $\pi = \operatorname{Ind}_B^G 1$, $q + 1$ doğru üzerindeki permütasyon karakteri olsun. $G$'nin, karakteri $\mathrm{St} = \pi - 1$ olan indirgenemez temsiline **Steinberg temsili** (Steinberg representation) denir.
 :::
 
+::: lean def:mck-steinberg
+:::
+
 ::: proposition prop:mck-steinberg (Steinberg karakterinin değerleri) {lean="none: the statement is a computation in GL2 over a finite field, which is long and left to a later pass"}
 $\mathrm{St}$ karakteri indirgenemezdir ve derecesi $q$'dur. Skaler, tek bloklu, parçalanmış ve eliptik sınıflardaki değerleri $q$, $0$, $1$ ve $-1$'dir.
 :::
@@ -71,6 +74,9 @@ $B$'nin doğrusal bir karakteridir, çünkü üçgensel matrislerin çarpımın�
 
 ::: definition def:mck-principal-series (Esas seri)
 $W(\alpha, \beta)$ **esas seri temsili** (principal series representation), derecesi $[G : B] = q + 1$ olan $\operatorname{Ind}_B^G(\alpha \otimes \beta)$'dır. Karakteri için de $W(\alpha, \beta)$ yazarız.
+:::
+
+::: lean def:mck-principal-series
 :::
 
 ::: theorem thm:mck-principal-series (Esas seri) {lean="none: the statement is a computation in GL2 over a finite field, which is long and left to a later pass"}
@@ -98,6 +104,9 @@ Buraya kadarki listede derecesi $1$ olan $q - 1$ tane $\alpha(\det)$ karakteri, 
 
 ::: definition def:mck-cuspidal (Kuspidal temsil)
 $G$'nin indirgenemez bir $V$ temsilinde $V$'nin sıfırdan farklı hiçbir vektörünü $U$ sabit bırakmıyorsa $V$'ye **kuspidal temsil** (cuspidal representation) denir.
+:::
+
+::: lean def:mck-cuspidal
 :::
 
 ::: theorem thm:mck-gl2-degrees (GL2'nin indirgenemez karakterleri) {lean="none: the statement is a computation in GL2 over a finite field, which is long and left to a later pass"}

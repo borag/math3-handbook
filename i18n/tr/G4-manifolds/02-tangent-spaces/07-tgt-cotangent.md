@@ -1,7 +1,7 @@
 ---
 title: Kotanjant vektörler
 source: content/G4-manifolds/02-tangent-spaces/07-tgt-cotangent.md
-source_hash: "6daa07b9"
+source_hash: "44919388"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $M$ üzerinde pürüzsüz bir $f$ fonksiyonunun her noktada bir diferansiyeli $d
 
 ::: definition def:tgt-cotangent-space (Kotanjant uzay)
 $M$'nin $p$ noktasındaki **kotanjant uzay**ı (cotangent space), $T_pM$'nin [[dual-space|dual uzay]]ı $T_p^*M$'dir, yani $T_pM \to \mathbb{R}$ doğrusal dönüşümlerinin uzayıdır (@def:dual-space). Elemanlarına $p$ noktasındaki **kovektör**ler (covector) denir.
+:::
+
+::: lean def:tgt-cotangent-space
 :::
 
 Pürüzsüz bir $f$ fonksiyonu için $T_{f(p)}\mathbb{R}$ uzayını $c \, d/dt \mapsto c$ ile $\mathbb{R}$ ile özdeşleştirin. O zaman $df_p$ şu kovektör olur:
@@ -58,6 +61,9 @@ Bu resim koordinat değişimine uyar. Düzlemi $x$ yönünde $2$ katına uzatın
 
 ::: definition def:tgt-cotangent-bundle (Kotanjant demet)
 Kotanjant uzayların ayrık birleşimi olan $T^*M = \bigsqcup_{p \in M} T_p^*M$ kümesine, $\pi(p, \omega) = p$ izdüşümüyle birlikte, $M$'nin **kotanjant demet**i (cotangent bundle) denir. Pürüzsüz bir $(U, (x^i))$ haritası için doğal haritası, $\big( p, \sum_i \xi_i \, dx^i|_p \big)$ noktasını $(x^1(p), \dots, x^n(p), \xi_1, \dots, \xi_n)$ noktasına gönderir.
+:::
+
+::: lean def:tgt-cotangent-bundle
 :::
 
 @thm:tgt-tangent-bundle teoreminin ispatı kelimesi kelimesine yine işler. Tek değişiklik geçiş dönüşümündedir; bu dönüşüm artık şudur:

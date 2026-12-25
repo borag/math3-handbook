@@ -1,7 +1,7 @@
 ---
 title: Nilpotent ideali olmayan Artin halkaları
 source: content/A6-modules/11-artin-wedderburn/05-artw-nilpotent.md
-source_hash: "4d245e9c"
+source_hash: "625cdffd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ olacak şekildeki $J$ sol ideallerinin kümesi olsun. $R$ bu kümededir, dolayı
 $J \neq 0$ olsun. O zaman $J$, kendi içindeki sıfırdan farklı sol ideallerin bir minimal elemanı olan bir $L$ minimal sol idealini içerir. @lem:artw-brauer gereğince $e^2 = e$ olmak üzere $L = Re$ olur. $J' = J \cap R(1 - e)$ olsun. Her $x \in J$ için $x = xe + x(1 - e)$ yazılır. Burada $xe \in L \subseteq J$ olduğundan $x(1 - e) \in J'$ olur. $y = re = s(1 - e)$ elemanı $L \cap J'$ içinde yer alırsa $y = ye = s(1 - e)e = 0$ olur. Böylece $J = L \oplus J'$ olur ve şu eşitlik elde edilir:
 $$ R = L_1 \oplus \dots \oplus L_m \oplus L \oplus J' . $$
 Dolayısıyla $J' \in \mathcal{J}$ olur ve $L \neq 0$ olduğundan $J' \subsetneq J$ olur. Bu, $J$'nin seçimiyle çelişir. Öyleyse $J = 0$ olur ve $R$, basit sol modüller olan minimal sol ideallerin direkt toplamıdır. Yani $R$ yarı basittir. İkinci ifade, yukarıda gösterilen karşıtı ekler.
+:::
+
+::: lean thm:artw-no-nilpotent
 :::
 
 Her halkada sol ideal ve iki yanlı ideal sürümleri örtüşür. $L^m = 0$ olan nilpotent bir $L$ sol ideali için $LR$ iki yanlı bir idealdir ve $RL \subseteq L$ olduğundan $(LR)^m \subseteq L^m R = 0$ olur. Dolayısıyla sonlu boyutlu bir cebir için @thm:artw-no-nilpotent, Wedderburn'ün koşuludur. Artin koşulu olmadan teorem geçersizdir: $\mathbb{Z}$'nin $0$ dışında nilpotent ideali yoktur ve $\mathbb{Z}$ yarı basit değildir. Bölüm 12, bir Artin halkasının en büyük nilpotent idealini, yani Jacobson radikalini inceler.

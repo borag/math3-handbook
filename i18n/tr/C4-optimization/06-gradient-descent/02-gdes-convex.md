@@ -1,7 +1,7 @@
 ---
 title: L-pürüzsüz dışbükey fonksiyonlar için hız
 source: content/C4-optimization/06-gradient-descent/02-gdes-convex.md
-source_hash: "de10805c"
+source_hash: "0fdb0106"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bu kısımda $f$ dışbükey ve L-pürüzsüzdür ve bir $x^*$ minimum noktası 
 
 ## Yinelemeler uzaklaşmaz
 
-::: proposition prop:gdes-monotone-distance (Yinelemeler bir minimum noktasından uzaklaşmaz)
+::: proposition prop:gdes-monotone-distance (Yinelemeler bir minimum noktasından uzaklaşmaz) {lean="none: the proof needs the co coercivity of the gradient, which Mathlib does not have"}
 $f$ dışbükey ve L-pürüzsüz olsun, $x^*$ da $f$'nin bir minimum noktası olsun ve $0 < t \le 2/L$ olsun. O zaman $t_k = t$ için @eq:gdes-iteration yinelemeleri şunu sağlar:
 $$ \lVert x_{k+1} - x^* \rVert^2 \le \lVert x_k - x^* \rVert^2 - t \Big( \frac{2}{L} - t \Big) \lVert \nabla f(x_k) \rVert^2 . $$ {#eq:gdes-monotone-distance}
 Özel olarak $\lVert x_{k+1} - x^* \rVert \le \lVert x_k - x^* \rVert$ olur.
@@ -28,7 +28,7 @@ Demek ki her $x^*$ minimum noktası için bütün yinelemeler, merkezi $x^*$ ve 
 
 ## Hız
 
-::: theorem thm:gdes-convex-rate (Dışbükey fonksiyonlar için gradyan inişinin hızı)
+::: theorem thm:gdes-convex-rate (Dışbükey fonksiyonlar için gradyan inişinin hızı) {lean="none: Mathlib has no convergence rates for gradient descent, and the proof needs a long telescoping argument"}
 $f$ dışbükey ve L-pürüzsüz olsun ve bir $x^*$ minimum noktası olsun. Sabit $t = 1/L$ adımıyla gradyan inişi her $k \ge 1$ için şunu sağlar:
 $$ f(x_k) - f^* \le \frac{L \lVert x_0 - x^* \rVert^2}{2k} . $$ {#eq:gdes-convex-rate}
 :::

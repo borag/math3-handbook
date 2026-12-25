@@ -1,7 +1,7 @@
 ---
 title: Düşük mertebeli etkiler ve durdurma
 source: content/C4-optimization/06-gradient-descent/07-gdes-practice.md
-source_hash: "104528cf"
+source_hash: "73e64f3a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Her adımda tek bir koordinatı değiştiren yönteme **koordinat inişi** (coor
 $$ f\Bigl( x - \frac{g_i}{A_{ii}} e_i \Bigr) = f(x) - \frac{g_i^2}{2 A_{ii}} . $$ {#eq:gdes-coordinate-decrease}
 Adım için $A$'nın tek bir satırı yeter, bu yüzden $n$ koordinat adımı, yani bir tarama, yaklaşık bir gradyan adımı kadar maliyetlidir.
 
-::: algorithm alg:gdes-coordinate (Kuadratik bir fonksiyon üzerinde koordinat inişi)
+::: algorithm alg:gdes-coordinate (Kuadratik bir fonksiyon üzerinde koordinat inişi) {lean="none: the routine may draw random coordinates and works with floating point numbers, so its output has no exact value to prove"}
 Girdi: simetrik pozitif tanımlı bir $n \times n$ boyutlu $A$ matrisi, bir $b$ vektörü, bir $x_0$ başlangıç noktası, $N$ adım sayısı ve bir sıra (devirli ya da rastgele).
 1. $x \leftarrow x_0$ ve $k \leftarrow 0$ olsun
 2. $k = N$ ise: durun
@@ -67,7 +67,7 @@ x[i] -= gi / q.A[i][i]               // the minimum of f along the coordinate i
 
 Nesterov bu türden hızları rastgele sıra için ispatladı [@nesterov2012].
 
-::: proposition prop:gdes-coordinate (Rastgele koordinat inişinin hızı)
+::: proposition prop:gdes-coordinate (Rastgele koordinat inişinin hızı) {lean="none: the claim is about expected values for random coordinates, which needs probability that Mathlib does not link to this method"}
 $A$ simetrik pozitif tanımlı olmak üzere $f(x) = \frac12 x^{\mathsf T} A x - b^{\mathsf T} x$, $\mu = \lambda_{\min}(A)$ ve $L_{\max} = \max_i A_{ii}$ olsun. Rastgele sırayla koordinat inişi şunu sağlar:
 $$ \mathbb{E} \bigl[ f(x_{k+1}) - f^* \bigm| x_k \bigr] \le \Bigl( 1 - \frac{\mu}{n L_{\max}} \Bigr) \bigl( f(x_k) - f^* \bigr) , $$ {#eq:gdes-coordinate-rate}
 dolayısıyla $\mathbb{E} \bigl[ f(x_k) - f^* \bigr] \le \bigl( 1 - \mu / (n L_{\max}) \bigr)^k \bigl( f(x_0) - f^* \bigr)$ olur.

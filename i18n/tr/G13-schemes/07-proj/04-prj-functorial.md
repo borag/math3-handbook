@@ -1,7 +1,7 @@
 ---
 title: "Dönüşümler ve taban değişimi"
 source: content/G13-schemes/07-proj/04-prj-functorial.md
-source_hash: "8b46c79c"
+source_hash: "2441eb0f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 İki değişkenli, aynı dereceden üç $F_0, F_1, F_2$ formu, hepsinin birden $0$ olmadığı yerde, doğrudan düzleme bir $(s : t) \mapsto (F_0 : F_1 : F_2)$ dönüşümü tanımlar. Halkalar cinsinden bu, dereceleri bir sabitle çarpan bir $x_i \mapsto F_i$ homomorfizmasıdır.
 
-::: proposition prop:prj-maps (Homomorfizmalardan morfizmalar)
+::: proposition prop:prj-maps (Homomorfizmalardan morfizmalar) {lean="none: Mathlib has the morphism only for elements of degree one, and not the uniqueness"}
 $\varphi : S_\bullet \to T_\bullet$ halkaların bir homomorfizması ve $d \ge 1$, bütün $n$'ler için $\varphi(S_n) \subseteq T_{dn}$ olacak biçimde olsun. $U$, $\varphi(S_+) \not\subseteq \mathfrak{q}$ olan $\mathfrak{q} \in \operatorname{Proj} T_\bullet$'lerin kümesi olsun.
 
 1. $U$ açıktır ve şu özelliği taşıyan yalnız bir $\psi : U \to \operatorname{Proj} S_\bullet$ morfizması vardır. Pozitif dereceli bütün homojen $f \in S_\bullet$'ler için $\psi^{-1}(D_+(f)) = D_+(\varphi(f))$'dir ve bu küme üzerinde $\psi$, $S_{(f)} \to T_{(\varphi(f))}$, $a/f^m \mapsto \varphi(a)/\varphi(f)^m$ ile verilir.

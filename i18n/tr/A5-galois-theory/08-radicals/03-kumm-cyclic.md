@@ -1,7 +1,7 @@
 ---
 title: Devirli genişlemeler
 source: content/A5-galois-theory/08-radicals/03-kumm-cyclic.md
-source_hash: "f3caae3a"
+source_hash: "7cfaced1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ reviewed_by: ""
 ::: definition def:kumm-resolvent (Lagrange rezolventi)
 $L/K$, grubu $\sigma$ tarafından üretilen $n$ mertebeli devirli bir grup olan bir Galois genişlemesi olsun. $\zeta \in K$ için $\zeta^n = 1$ olsun ve $\theta \in L$ olsun. $\theta$'nın $\zeta$'ya göre **Lagrange rezolventi** (Lagrange resolvent) şu toplamdır:
 $$ (\zeta, \theta) = \theta + \zeta\sigma(\theta) + \zeta^2\sigma^2(\theta) + \dots + \zeta^{n-1}\sigma^{n-1}(\theta) . $$
+:::
+
+::: lean def:kumm-resolvent
 :::
 
 Rezolvent, $\theta$'nın eşleniklerinin toplamıdır ve her eşleniğin ağırlığı bir birim köktür (@fig:kumm-resolvent). $\sigma$'yı uygulamak her eşleniği bir yer kaydırır. $\sigma$, $\zeta \in K$ elemanını sabit bıraktığı için, ayrıca $\sigma^n = 1$ ve $\zeta^n = 1$ olduğu için,
@@ -33,6 +36,9 @@ $K$, karakteristiği 0 olan ve ilkel bir $n$. dereceden birim kök $\zeta$ içer
 $\sigma$, $\operatorname{Gal}(L/K)$ grubunu üretsin. $1, \sigma, \dots, \sigma^{n-1}$ otomorfizmaları birbirinden farklıdır ve her biri $L^\times$ grubunun bir $L^\times \to L^\times$ karakterine kısıtlanır. Katsayılarının hepsi 0 olmadığı için Dedekind teoremi (@thm:ftgt-dedekind) gereğince şu birleşim $L^\times$ üzerinde özdeş olarak 0 değildir:
 $$ \theta \mapsto \theta + \zeta\sigma(\theta) + \dots + \zeta^{n-1}\sigma^{n-1}(\theta) $$
 Bu yüzden $\beta = (\zeta, \theta) \neq 0$ olacak biçimde bir $\theta \in L^\times$ vardır. Yukarıda hesaplandığı gibi her $j$ için $\sigma^j(\beta) = \zeta^{-j}\beta$ ve $\beta^n \in K$ olur. $\zeta$ ilkel ve $\beta \neq 0$ olduğundan $j = 0, \dots, n - 1$ için $\zeta^{-j}\beta$ elemanları birbirinden farklıdır. Bu yüzden $\operatorname{Gal}(L/K)$ içinde $\beta$'yı yalnızca birim eleman sabit bırakır. Temel teorem (@thm:ftgt-fundamental) gereğince $\operatorname{Gal}(L/K(\beta)) = 1$ olması $K(\beta) = L$ demektir.
+:::
+
+::: lean thm:kumm-cyclic
 :::
 
 @thm:kumm-pure ve @thm:kumm-cyclic birlikte şunu söyler. Karakteristiği 0 olan ve ilkel bir $n$. dereceden birim kök içeren bir cisim üzerinde, derecesi $n$ olan devirli genişlemeler tam olarak $x^n - a$ indirgenemez olacak biçimdeki $K(\sqrt[n]{a})$ cisimleridir. İspat ayrıca $\sqrt[n]{a}$ elemanının nasıl bulunacağını da söyler: $(\zeta, \theta)$ rezolventlerinden biri 0 olmayana kadar deneyin. Çoğu zaman $\theta$, $L$ cisminin bir üreteci olabilir.

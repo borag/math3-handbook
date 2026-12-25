@@ -1,7 +1,7 @@
 ---
 title: Yerine koyma
 source: content/F7-type-theory/01-untyped-lambda/03-ulc-substitution.md
-source_hash: "0e875282"
+source_hash: "96ead81d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $x$ bir değişken, $N$ bir terim olsun. Her $M$ terimi için $M[x := N]$ terimi
 5. $y \neq x$, $x \in \operatorname{FV}(P)$ ve $y \in \operatorname{FV}(N)$ ise $(\lambda y.P)[x := N] = \lambda z.(P[y := z][x := N])$. Burada $z$, $y', y'', y''', \dots$ dizisinde $x$'ten farklı olan ve $\operatorname{FV}(P) \cup \operatorname{FV}(N)$ içinde bulunmayan ilk addır.
 
 Bu işleme **yakalamasız yerine koyma** (capture-avoiding substitution) denir.
+:::
+
+::: lean def:ulc-substitution
 :::
 
 Tanım Curry ve Feys'i [@curry1958] izler. 3. madde $x$'i bağlayan bir $\lambda$'da durur. Böylece @def:fol-term-substitution tanımının 3. maddesindeki gibi yalnızca $x$'in serbest bulunuşları değiştirilir. 5. madde yeniden adlandırmadır. 5. maddede $P[y := z]$ terimi $P$ ile aynı boyuttadır, çünkü bir değişken bir değişkenin yerine geçer. Bu yüzden özyineleme daha küçük terimler üzerindedir ve biter. Yeni $z$ adı $N$'de serbest değildir, bu yüzden $N$'nin hiçbir serbest değişkeni yakalanmaz. $P$'de de serbest değildir, bu yüzden $P$'nin hiçbir serbest değişkeni de yakalanmaz. $z$ için başka bir seçim α-denk bir sonuç verir. @sec:ulc-terms kısmındaki anlaşmayla $M$'nin bağlı değişkenleri $\operatorname{FV}(N) \cup \{ x \}$ dışından seçilebilir. Böylece yalnızca 1'den 4'e kadar olan maddeler gerekir.

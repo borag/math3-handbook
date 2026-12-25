@@ -1,7 +1,7 @@
 ---
 title: Proksimal operatör
 source: content/C4-optimization/10-proximal-methods/02-prox-operator.md
-source_hash: "a8551ee9"
+source_hash: "d05090f0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ \operatorname{prox}_{\lambda f}(v) = \operatorname*{argmin}_{x \in \mathbb{R}
 
 $\operatorname{prox}_{\lambda f}(v)$ noktası iki isteği dengeler: $f$'nin küçük bir değeri ve $v$'den küçük bir uzaklık. $\lambda$ sayısı dengeyi belirler. $\lambda \to 0$ iken nokta $v$'ye yakınsar, $\lambda$ büyüdükçe $f$'nin bir minimum noktasına doğru hareket eder. Bu ad, bu noktaya $v$'nin proksimal noktası diyen J. Moreau'dan [@moreau1965] gelir. Bu dönüşüme proksimal dönüşüm de denir. $\lambda = 1$ için $\operatorname{prox}_f$ yazarız.
 
-::: proposition prop:prox-well-defined (Proksimal operatör iyi tanımlıdır)
+::: proposition prop:prox-well-defined (Proksimal operatör iyi tanımlıdır) {lean="none: the existence of the minimizer needs an affine lower bound for a closed convex function, which Mathlib gives only when its domain is closed"}
 $f$ has, dışbükey ve kapalı olsun ve $\lambda > 0$ olsun. Her $v \in \mathbb{R}^n$ için $h(x) = f(x) + \frac{1}{2\lambda} \lVert x - v \rVert^2$ fonksiyonunun tek bir minimum noktası vardır.
 :::
 

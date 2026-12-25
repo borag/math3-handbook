@@ -1,7 +1,7 @@
 ---
 title: "Zaman ve enerji"
 source: content/C8-classical-mechanics/05-symmetry-noether/05-symn-time.md
-source_hash: "f8160fa0"
+source_hash: "a5417ad8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ O zaman $\sum_i \frac{\partial L}{\partial v^i}X^i - f$ her hareket boyunca sabi
 $U$, bütün noktalar aynı vektör kadar kaydırıldığında değişmemek üzere, $L = \frac12\sum_i m_i\lvert\mathbf{v}_i\rvert^2 - U(\mathbf{x})$ olsun. $m = \sum_i m_i$ olsun. $\mathbf{u} \in \mathbb{R}^3$ için $h_s(\mathbf{x}_i) = \mathbf{x}_i + st\mathbf{u}$ olsun. Her eğri boyunca $h_s$, $L$'yi
 $$ \frac{d}{dt}\Bigl( s\,m\mathbf{X} \cdot \mathbf{u} + \tfrac12s^2m\lvert\mathbf{u}\rvert^2t \Bigr) , $$ {#eq:symn-boost}
 kadar değiştirir ve her hareket boyunca, $\mathbf{K} = m\mathbf{X} - t\mathbf{P}$ olmak üzere, $\mathbf{K} \cdot \mathbf{u}$ sabittir.
+:::
+
+::: lean prop:symn-boost
 :::
 
 İspat @exr:symn-boost alıştırmasıdır. $\mathbf{K}$'nin formülünde $t$ vardır. Demek ki $\mathbf{K}$, $TQ \times \mathbb{R}$ üzerinde bir fonksiyondur, $TQ$ üzerindeki $Z$ alanının bir ilk integrali değildir.

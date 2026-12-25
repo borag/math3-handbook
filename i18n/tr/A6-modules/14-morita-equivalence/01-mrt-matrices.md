@@ -1,7 +1,7 @@
 ---
 title: Matris halkası üzerinde modüller
 source: content/A6-modules/14-morita-equivalence/01-mrt-matrices.md
-source_hash: "fffdac64"
+source_hash: "9b0b6fa6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ olur; burada $Ax$, $S$-modülü $(E_{11}N)^n$ içindeki çarpımdır. Demek ki $
 3. $L^n$ bir alt modüldür ve $\{m : (m, 0, \dots, 0) \in L^n\} = L$ olur. $U$, $M^n$'nin bir alt modülü olsun ve $L$, $(m, 0, \dots, 0) \in U$ olan $m$ elemanlarının kümesi olsun. $(rE_{11})(m, 0, \dots, 0) = (rm, 0, \dots, 0)$ olduğundan $L$ bir alt modüldür. $u \in U$ için $E_{1i}u$ sütunu $(u_i, 0, \dots, 0)$ olur, bu yüzden $u_i \in L$ olur. Tersine, $E_{i1}$ matrisi $(m, 0, \dots, 0)$ sütununu, $i$. yerinde $m$ bulunan sütuna taşır. Böylece $U = L^n$ olur ve iki dönüşüm birbirinin tersidir. İkisi de içermeleri korur.
 
 $f$ $R$-doğrusal olduğundan $f^n$ matrislerle değişmelidir; $g$ ise her matrisle değişmelidir, bu yüzden $E_{11}N$'yi $E_{11}N'$ içine gönderir ve $g\varphi_N = \varphi_{N'}g^n$ olur.
+:::
+
+::: lean thm:mrt-matrix
 :::
 
 Madde 3 gereğince $M$, ancak ve ancak $M^n$ basit ise basittir; projektif modüller için aynısını @thm:mrt-keeps teoreminin 4. maddesi gösterir. `examples/A6/morita` içindeki `Glue` fonksiyonu, matrislerle verilen modüller için $\varphi_N$ dönüşümünü hesaplar (@alg:mrt-columns).

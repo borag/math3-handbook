@@ -1,7 +1,7 @@
 ---
 title: "Bir alt gruptan gruba"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/01-indr-opening.md
-source_hash: "e9971088"
+source_hash: "0d27d83e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bölüm boyunca $G$ sonlu bir grup, $H$ bir alt gruptur; temsiller $\mathbb{C}$ 
 
 ::: definition def:indr-restriction (Kısıtlama)
 $\rho: G \to \mathrm{GL}(V)$ bir temsil olsun. $H$'nin aynı $V$ uzayı üzerindeki $\operatorname{Res}^G_H \rho = \rho|_H$ temsiline $\rho$'nun $H$'ye kısıtlaması, yani **temsilin kısıtlaması** (restriction of a representation) denir. $\rho$'nun karakteri $\chi$ ise kısıtlanmış temsilin karakteri, kısıtlanmış karakter olan $\operatorname{Res}^G_H \chi = \chi|_H$'dir. $G$ üzerindeki bir $\varphi$ sınıf fonksiyonu için de aynı biçimde $\operatorname{Res}^G_H \varphi = \varphi|_H$'dir.
+:::
+
+::: lean def:indr-restriction
 :::
 
 A6'nın diliyle $\operatorname{Res}^G_H V$, skalerleri $\mathbb{C}[H]$'ye kısıtlanmış $V$ $\mathbb{C}[G]$-modülüdür; A6 bu modülü $\operatorname{Res} V$ diye yazar. Hangi gruplar oldukları açıksa $G$ ve $H$'yi gösterimde yazmayız.

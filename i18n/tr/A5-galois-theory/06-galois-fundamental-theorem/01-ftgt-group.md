@@ -1,7 +1,7 @@
 ---
 title: Galois grubu
 source: content/A5-galois-theory/06-galois-fundamental-theorem/01-ftgt-group.md
-source_hash: "6195019b"
+source_hash: "eb1e2026"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \operatorname{Gal}(L/K) = \operatorname{Aut}(L/K) $$
 grubudur.
 :::
 
+::: lean def:ftgt-galois-group
+:::
+
 Bu ad çoğunlukla $L/K$ bir Galois genişlemesi olduğunda kullanılır. Galois genişlemesi @sec:ftgt-galois kısmında tanımlanır ve bazı kitaplar adı başka hiçbir durumda kullanmaz. Diğer genişlemeler için grup, pek bir şey söyleyemeyecek kadar küçüktür. $L = \mathbb{Q}(\sqrt[3]{2})$ için $[L : \mathbb{Q}] = 3$ olduğu hâlde grup aşikârdır (@ex:splf-cbrt2-trivial). @prop:sepn-aut-equality gereğince her zaman $\lvert\operatorname{Gal}(L/K)\rvert \le [L : K]$ olur. Eşitlik ancak ve ancak $L/K$ normal ve ayrılabilir ise sağlanır.
 
 $\operatorname{Gal}(L/K)$'nın bir elemanı, skalerleri sabit bıraktığı için $L$'nin $K$ üzerinde bir vektör uzayı olarak doğrusal bir dönüşümüdür. Aynı zamanda çarpımlara saygı gösterir. Yani hem bir halka otomorfizmasıdır hem de $K$-doğrusal bir dönüşümdür ve iki bakış da yararlıdır. Doğrusal bakış, $\lvert\operatorname{Gal}(L/K)\rvert \le [L : K]$ sınırına, Dedekind'in bağımsızlık teoremiyle ikinci bir ispat verir (@exr:ftgt-dedekind-embeddings).
@@ -26,6 +29,9 @@ Uygulamadaki Galois gruplarının çoğu bir polinomdan gelir. Parçalanma cismi
 
 ::: definition def:ftgt-poly-group (Bir polinomun Galois grubu)
 $f \in K[x]$ ayrılabilir bir polinom ve $L$, $f$'nin $K$ üzerindeki bir parçalanma cismi olsun. $\operatorname{Gal}(f) = \operatorname{Gal}(L/K)$ grubuna $f$'nin $K$ üzerindeki Galois grubu, kısaca **polinomun Galois grubu** (Galois group of a polynomial) denir. Cisim önemli olduğunda $\operatorname{Gal}_K(f)$ yazarız.
+:::
+
+::: lean def:ftgt-poly-group
 :::
 
 Başka bir $L'$ parçalanma cismi izomorf bir grup verir: @thm:splf-uniqueness gereğince $K$ üzerinde bir $\varphi \colon L \to L'$ izomorfizması vardır ve $\sigma \mapsto \varphi\sigma\varphi^{-1}$, $\operatorname{Gal}(L/K)$'dan $\operatorname{Gal}(L'/K)$'ya bir izomorfizmadır.
@@ -48,6 +54,9 @@ $f \in K[x]$, $n$ dereceli ayrılabilir bir polinom olsun. Kökleri bir $L$ par�
 1. $\alpha, \beta$, $g$'nin kökleri olsun. @thm:splf-extension gereğince $K$ üzerinde $\alpha \mapsto \beta$ olacak biçimde bir $K(\alpha) \to K(\beta)$ izomorfizması vardır. $L$, $f$'nin hem $K(\alpha)$ hem $K(\beta)$ üzerinde bir parçalanma cismidir, bu yüzden @thm:splf-uniqueness gereğince bu izomorfizma $L$'nin bir $\sigma$ otomorfizmasına genişler. $\sigma$ $K$'yı sabit bırakır, yani $\sigma \in G$ ve $\sigma(\alpha) = \beta$. Demek ki $g$'nin kökleri aynı yörüngede yer alır. Tersine, her $\sigma \in G$, $g$'nin bir kökünü $g$'nin bir köküne gönderir (@prop:splf-roots-permuted). Dolayısıyla yörünge tam olarak $g$'nin kökleri kümesidir.
 2. $f$ indirgenemez ise madde 1, $g = f$ için etkinin geçişli olduğunu söyler. Şimdi $g, h$ pozitif dereceli olmak üzere $f = gh$ olduğunu varsayalım ve $g_1$, $g$'nin indirgenemez bir çarpanı olsun. Madde 1'e göre $g_1$'in kökleri bir yörünge oluşturur. $f$ ayrılabilir olduğu için $h$'nin kökleri $g_1$'in kökü değildir. Bu yüzden yörünge köklerin tamamı değildir ve etki geçişli değildir.
 3. Yörünge-sabitleyen teoremi (A3, @thm:act-orbit-stabilizer) gereğince $\lvert G\rvert$, $\alpha_1$'in sabitleyeninin mertebesinin $n$ katıdır.
+:::
+
+::: lean prop:ftgt-transitive
 :::
 
 Yani bir [[transitive-action|geçişli]] permütasyon grubu, indirgenemez bir polinomun işaretidir. @ex:rcc-quartic örneğindeki $f = x^4 - x - 1$ için grup, $S_4$'ün geçişli bir alt grubudur ve mertebesi 4'ün katıdır. Bölüm 10 bunun $S_4$'ün tamamı olduğunu bulur.

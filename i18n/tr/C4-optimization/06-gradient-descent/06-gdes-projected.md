@@ -1,7 +1,7 @@
 ---
 title: İzdüşümlü gradyan
 source: content/C4-optimization/06-gradient-descent/06-gdes-projected.md
-source_hash: "5a194d39"
+source_hash: "9396106d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ x_{k+1} = P_C \big( x_k - t \nabla f(x_k) \big) , \qquad k = 0, 1, 2, \dots $
 
 Yöntemi 1964'te A. Goldstein önerdi [@goldstein1964]; 1966'da E. Levitin ve B. Polyak inceledi [@levitin1966]. $C = \mathbb{R}^n$ olduğunda yöntem gradyan inişidir. @prop:kkt-fixed-point gereğince yöntemin sabit noktaları @eq:kkt-variational koşulunu sağlayan noktalardır; bu yüzden dışbükey bir $f$ için sabit noktalar, $f$'nin $C$ üzerindeki minimum noktalarıdır.
 
-::: algorithm alg:gdes-projected (İzdüşümlü gradyan yöntemi)
+::: algorithm alg:gdes-projected (İzdüşümlü gradyan yöntemi) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Girdi: $f$ ve gradyanı, $P_C$ izdüşümü, bir $x_0$ başlangıç noktası, bir $t > 0$ adımı ve bir $n$ adım sayısı.
 1. $x = P_C(x_0)$ olsun
 2. $k = 0, 1, \dots, n - 1$ için:
@@ -49,7 +49,7 @@ $$ G_t(x) = \frac{1}{t} \Big( x - P_C \big( x - t \nabla f(x) \big) \Big) , \qqu
 
 O hâlde @eq:gdes-projected, $x_{k+1} = x_k - t \, G_t(x_k)$ demektir ve $C = \mathbb{R}^n$ iken $G_t = \nabla f$ olur. Dışbükey bir $f$ için, ancak ve ancak $x$, $f$'yi $C$ üzerinde minimize ediyorsa $G_t(x) = 0$ olur. Ayrıca @prop:cvxs-nonexpansive gereğince $\lVert G_t(x) \rVert \le \lVert \nabla f(x) \rVert$ olur (@exr:gdes-mapping-zero). Sonraki eşitsizlik @eq:gdes-basic yerine geçer.
 
-::: proposition prop:gdes-gradient-mapping (İzdüşümlü gradyan yönteminin bir adımı)
+::: proposition prop:gdes-gradient-mapping (İzdüşümlü gradyan yönteminin bir adımı) {lean="none: Mathlib has no results on the gradient mapping, and the proof needs a long chain of bounds"}
 $f$, $\mathbb{R}^n$ üzerinde dışbükey ve L-pürüzsüz olsun. $t = 1/L$, $x \in C$, $G = G_t(x)$ ve $x^{+} = x - t G$ alalım. O zaman her $z \in C$ için şu eşitsizlik geçerlidir:
 $$ f(x^{+}) \le f(z) + \langle G , x - z \rangle - \frac{t}{2} \lVert G \rVert^2 . $$ {#eq:gdes-key}
 :::
@@ -62,7 +62,7 @@ $$ f(x^{+}) \le f(z) + \langle g , x^{+} - z \rangle + \frac{t}{2} \lVert G \rVe
 Şimdi $x^{+} = P_C(x - tg)$ ve $(x - tg) - x^{+} = t (G - g)$ olduğundan @eq:cvxs-obtuse, $z \in C$ için $\langle g , x^{+} - z \rangle \le \langle G , x^{+} - z \rangle$ eşitsizliğini verir. Bunu son sınırda yerine koyun ve $\langle G , x^{+} - z \rangle = \langle G , x - z \rangle - t \lVert G \rVert^2$ eşitliğini kullanın.
 :::
 
-::: theorem thm:gdes-projected-rate (İzdüşümlü gradyan yönteminin hızı)
+::: theorem thm:gdes-projected-rate (İzdüşümlü gradyan yönteminin hızı) {lean="none: Mathlib has no convergence rates for the projected gradient method"}
 $f$, $\mathbb{R}^n$ üzerinde dışbükey ve L-pürüzsüz olsun. $x^*$, $f$'yi $C$ üzerinde minimize etsin ve $f^* = f(x^*)$ olsun. İzdüşümlü gradyan yöntemini $t = 1/L$ ile $x_0 \in C$ noktasından çalıştırın.
 
 1. $f(x_k)$ değerleri artmaz ve $k \ge 1$ için şu eşitsizlik geçerlidir:
@@ -98,7 +98,7 @@ $f(x) = \frac12 \lVert Ax - b \rVert^2$ ve $C = \{ x \ge 0 \}$ ile yöntem, nega
 $$ s_k \in \operatorname*{arg\,min}_{s \in C} \, \langle \nabla f(x_k) , s \rangle , \qquad x_{k+1} = x_k + \gamma_k (s_k - x_k) , \qquad \gamma_k = \frac{2}{k + 2} . $$ {#eq:gdes-frank-wolfe}
 $x_{k+1}$ noktası $C$ içinde kalır. Standart simpleks üzerinde $s_k$, gradyanın en küçük elemanına karşılık gelen $e_j$ köşesidir.
 
-::: algorithm alg:gdes-frank-wolfe (Simpleks üzerinde Frank-Wolfe yöntemi)
+::: algorithm alg:gdes-frank-wolfe (Simpleks üzerinde Frank-Wolfe yöntemi) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Girdi: $f$ ve gradyanı, $\mathbb{R}^n$'nin standart simpleksinde bir $x_0$ başlangıç noktası ve bir $N$ adım sayısı.
 1. $x = x_0$ olsun
 2. $k = 0, 1, \dots, N - 1$ için:
@@ -128,7 +128,7 @@ x[j] += gamma
 Burada $x^*$, $f$'yi $C$ üzerinde minimize eder ve $f^* = f(x^*)$ olur. $\langle \nabla f(x_k) , x_k - s_k \rangle$ Frank-Wolfe boşluğu ek bir maliyet getirmez ve dışbükeylik ile $s_k$ seçimi gereğince hatayı sınırlar:
 $$ f(x_k) - f^* \le \langle \nabla f(x_k) , x_k - x^* \rangle \le \langle \nabla f(x_k) , x_k - s_k \rangle . $$ {#eq:gdes-fw-gap}
 
-::: proposition prop:gdes-frank-wolfe (Frank-Wolfe yönteminin hızı)
+::: proposition prop:gdes-frank-wolfe (Frank-Wolfe yönteminin hızı) {lean="none: Mathlib has no convergence rate for the Frank Wolfe method"}
 $C$, çapı $D = \max_{x, y \in C} \lVert x - y \rVert$ olan kompakt ve dışbükey bir küme olsun. $f$ dışbükey ve L-pürüzsüz olsun ve $f^* = \min_C f$ olsun. @eq:gdes-frank-wolfe Frank-Wolfe yöntemi $k \ge 1$ için şunu sağlar:
 $$ f(x_k) - f^* \le \frac{2 L D^2}{k + 2} . $$
 :::

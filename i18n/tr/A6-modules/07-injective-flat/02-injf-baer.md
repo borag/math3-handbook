@@ -1,7 +1,7 @@
 ---
 title: Baer ölçütü
 source: content/A6-modules/07-injective-flat/02-injf-baer.md
-source_hash: "3af680c5"
+source_hash: "1073466f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\mathbb{Z}/4$-modülü $\mathbb{Z}/2$ bu sınamadan geçemez. $f(2) = 1$ olan $
 
 ::: theorem thm:injf-baer (Baer ölçütü)
 $R$ bir halka ve $E$ bir sol $R$-modül olsun. O zaman $E$, ancak ve ancak $R$'nin her sol ideali $I$ için her $R$-doğrusal $f: I \to E$ dönüşümü bir $R$-doğrusal $R \to E$ dönüşümüne genişliyorsa injektiftir. Denk olarak, böyle her $f$ için, öyle bir $e \in E$ vardır ki her $a \in I$ için $f(a) = ae$ olur.
+:::
+
+::: lean thm:injf-baer
 :::
 
 Koşulun iki biçimi birbirine denktir, çünkü bir $R$-doğrusal $g: R \to E$ dönüşümü $r \mapsto r\,g(1)$ biçimindedir. Dolayısıyla $g$, ancak ve ancak $e = g(1)$ için $I$ üzerinde $f(a) = ae$ ise $f$'yi genişletir.
@@ -40,6 +43,9 @@ $\mathbb{Z}$ üzerinde Baer koşulunu okumak kolaydır. Sıfırdan farklı bir i
 $R$ bir tamlık bölgesi olsun. Her $d \in D$ ve sıfırdan farklı her $r \in R$ için $rx = d$ olan bir $x \in D$ varsa, yani her $r \neq 0$ için $rD = D$ ise $R$-modülü $D$'ye **bölünebilir modül** (divisible module) denir. Bölünebilir bir $\mathbb{Z}$-modüle bölünebilir grup denir.
 :::
 
+::: lean def:injf-divisible
+:::
+
 ::: theorem thm:injf-pid-divisible (İnjektif olmak bölünebilir olmaktır)
 $R$ bir tamlık bölgesi ve $E$ bir $R$-modül olsun.
 
@@ -51,6 +57,9 @@ $R$ bir tamlık bölgesi ve $E$ bir $R$-modül olsun.
 1. $d \in E$ ve $r \neq 0$ olsun. $R$ bir tamlık bölgesi olduğundan $sr = 0$ yalnızca $s = 0$ için olur, dolayısıyla $f: Rr \to E$, $f(sr) = sd$, iyi tanımlı bir doğrusal dönüşümdür. @thm:injf-baer gereğince $Rr$ üzerinde $f(a) = ae$ olan bir $e$ vardır. $a = r$ için $re = d$ bulunur.
 
 2. $I$ bir ideal ve $f: I \to E$ doğrusal olsun. O zaman bir $a$ için $I = (a)$ olur. $a = 0$ ise $0$ dönüşümü $f$'yi genişletir. $a \neq 0$ ise $ae = f(a)$ olacak biçimde bir $e$ seçin. O zaman her $sa \in I$ için $f(sa) = s f(a) = (sa)e$ olur. @thm:injf-baer gereğince $E$ injektiftir.
+:::
+
+::: lean thm:injf-pid-divisible
 :::
 
 ::: example ex:injf-divisible-groups (Bölünebilir gruplar)

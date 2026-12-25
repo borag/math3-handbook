@@ -1,7 +1,7 @@
 ---
 title: Basit modüller
 source: content/A6-modules/10-semisimple-modules/01-ssm-simple.md
-source_hash: "d2727376"
+source_hash: "af8c8b8e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bölüm 9, basit modülleri bir bileşim serisinin çarpanları olarak kullandı
 
 ::: definition def:ssm-simple-module (Basit modül)
 Bir sol $R$-modül $S$ için $S \neq 0$ ise ve tek alt modülleri $0$ ile $S$ ise $S$ modülüne **basit modül** (simple module) denir.
+:::
+
+::: lean def:ssm-simple-module
 :::
 
 Bir basit modül, sıfırdan farklı her elemanı tarafından üretilir. $s \in S$ ve $s \neq 0$ ise $Rs$, $s = 1s$ elemanını içeren bir alt modüldür, dolayısıyla $Rs = S$ olur. Özellikle basit modül devirlidir. Sonraki sonuç, basit olan bütün devirli modülleri bulur.
@@ -26,13 +29,16 @@ Bir sol ideal $I$ için $R/I$ modülünün alt modülleri, @thm:modh-isomorphism
 $S$ basit ve $s \neq 0$ olsun. $R \to S$, $r \mapsto rs$ dönüşümü $R$-doğrusaldır ve görüntüsü $Rs$, yani $S$'dir. Çekirdeği $\operatorname{Ann}(s)$'dir. Dolayısıyla $R/\operatorname{Ann}(s) \cong S$ olur ve birinci paragrafa göre $\operatorname{Ann}(s)$ bir maksimal sol idealdir.
 :::
 
+::: lean prop:ssm-simple-cyclic
+:::
+
 ## Tam sayılar, polinomlar ve matrisler
 
 $\mathbb{Z}$ üzerinde maksimal idealler, $p$ asal olmak üzere $(p)$ biçimindedir. Yani basit $\mathbb{Z}$-modüller $\mathbb{Z}/p$ grupları, yani mertebesi asal olan gruplardır. Bir $k$ cismi üzerinde $k[x]$ halkasının maksimal idealleri, $p$ indirgenemez olmak üzere $(p)$ biçimindedir (@prop:ufd-pid-irreducible-maximal). Yani basit $k[x]$-modüller, $p$ monik ve indirgenemez olmak üzere $k[x]/(p)$ modülleridir ve $k$ üzerinde boyutları $\deg p$'dir. $k = \mathbb{C}$ için bunlar, üzerinde $x$'in $\lambda$ olarak etki ettiği $\mathbb{C}[x]/(x - \lambda)$ doğrularıdır. $k = \mathbb{R}$ için ayrıca $b^2 < 4c$ olmak üzere $\mathbb{R}[x]/(x^2 + bx + c)$ düzlemleri vardır. $1, x$ tabanıyla $\mathbb{R}[x]/(x^2 + 1)$ üzerinde değişken, dik açılı dönme olarak etki eder ve değişmez kalan hiçbir doğru yoktur.
 
 Değişmeli olmayan bir halka üzerindeki bir modül basit olabilir ve bir bölme halkası üzerinde $1$'den büyük boyuta sahip olabilir. $D$ bir bölme halkası ve $R = M_n(D)$ olsun. Sütun modülü $D^n$, bir matrisin bir sütunla çarpımı yoluyla bir sol $R$-modüldür.
 
-::: proposition prop:ssm-matrix-simple (Bir matris halkasının sütunları)
+::: proposition prop:ssm-matrix-simple (Bir matris halkasının sütunları) {lean="none: this library has not stated that the column module is simple"}
 $D$ bir bölme halkası ve $n \geq 1$ olsun.
 
 1. Sütun modülü $D^n$, basit bir sol $M_n(D)$-modüldür.
@@ -63,6 +69,9 @@ $M \neq 0$ bir devirli sol $R$-modül olsun. O zaman $M$'nin, $M/K$ basit olacak
 
 ::: proof
 Bir üreteç $m$ için $I = \operatorname{Ann}(m)$ olmak üzere $M \cong R/I$ yazın (@prop:modh-cyclic). $M \neq 0$ olduğundan $I \neq R$ olur. $P$, $I \subseteq L$ ve $1 \notin L$ olan $L$ sol ideallerinin kümesi olsun ve kapsama ile sıralansın. $P$, $I$'yı içerir. $P$ içindeki bir zincirin birleşimi, $I$'yı içeren ve $1$'i içermeyen bir sol idealdir, dolayısıyla $P$ içinde bir üst sınırdır. Zorn lemması (@thm:fld-zorn) gereğince $P$'nin bir maksimal elemanı $\mathfrak{m}$ vardır. $1$'i içeren bir sol ideal $R$'dir, dolayısıyla $\mathfrak{m}$ bir maksimal sol idealdir. O zaman $K = \mathfrak{m}/I$ için $M/K \cong R/\mathfrak{m}$ olur ve bu, @prop:ssm-simple-cyclic gereğince basittir.
+:::
+
+::: lean cor:ssm-simple-quotient
 :::
 
 ::: pitfall pit:ssm-no-simple-quotient (Basit bölüm modülü olmayan bir modül)

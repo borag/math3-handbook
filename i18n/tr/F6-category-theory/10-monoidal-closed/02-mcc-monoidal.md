@@ -1,7 +1,7 @@
 ---
 title: "Monoidal kategoriler"
 source: content/F6-category-theory/10-monoidal-closed/02-mcc-monoidal.md
-source_hash: "ec6aa0b6"
+source_hash: "b7e897a7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ Son örnek, vektör uzaylarının birleştiricilerini koordinatlarda açıklar. 
 2. $0 \le i < n$, $0 \le j < m$, $0 \le k < p$ ve $0 \le l < q$ için:
 3. | $c_{i p + k, j q + l} = a_{ij} b_{kl}$ yazın
 4. $C$'yi döndürün
+:::
+
+::: lean alg:mcc-kronecker
 :::
 
 Algoritma $n m p q$ çarpma kullanır. $e_i$ ve $f_k$, $A$ ve $B$'nin hedeflerinin tabanları, $e'_j$ ve $f'_l$ de kaynaklarının tabanları olsun. $C$'nin $i p + k$ satırı $e_i \otimes f_k$'ye, $j q + l$ sütunu da $e'_j \otimes f'_l$'ye aittir. Demek ki $C$, $A \otimes B$'nin Kronecker sırasındaki matrisidir.

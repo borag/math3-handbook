@@ -1,7 +1,7 @@
 ---
 title: Kapalı bir dışbükey kümeye izdüşüm
 source: content/C4-optimization/01-convex-sets/04-cvxs-projection.md
-source_hash: "d43e49b2"
+source_hash: "0d8717e1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ $$ \Big\langle \frac{d}{\lVert d \rVert}, z - x \Big\rangle = \Big\langle \frac{
 
 İlk iki durum birkaç satır koddur. `convex` paketinin `ProjectBox` ve `ProjectBall` fonksiyonları bunları yapar. `TestNonexpansive` testi, yuvar, bir kutu ve aşağıdaki simpleks için @prop:cvxs-nonexpansive önermesini 500 rastgele nokta çiftinde kontrol eder.
 
-::: algorithm alg:cvxs-project-box-ball (Bir kutuya ve bir yuvara izdüşüm)
+::: algorithm alg:cvxs-project-box-ball (Bir kutuya ve bir yuvara izdüşüm) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 1. kutu: $i = 1, \dots, n$ için: $x_i \leftarrow \min(\max(y_i, l_i), u_i)$
 2. yuvar: $d \leftarrow y - c$
 3. $\lVert d \rVert \le r$ ise: $y$ döndürün, değilse $c + r d / \lVert d \rVert$ döndürün
@@ -84,7 +84,7 @@ for i, v := range y {
 
 @eq:cvxs-simplex içindeki standart $\Delta_n$ simpleksi için bu türden bir formül yoktur, ama izdüşümü hemen hemen aynı ölçüde ucuzdur. Bütün koordinatları tek bir $\tau$ sayısı kadar aşağı kaydırır ve negatif olanları keser.
 
-::: proposition prop:cvxs-simplex-projection (Simplekse izdüşüm)
+::: proposition prop:cvxs-simplex-projection (Simplekse izdüşüm) {lean="none: the formula for the projection on the simplex needs a long sorting argument that Mathlib does not have"}
 $y \in \mathbb{R}^n$ olsun. $\sum_{i=1}^n \max(y_i - \tau, 0) = 1$ eşitliğini sağlayan tek bir $\tau$ sayısı vardır ve
 $$ P_{\Delta_n}(y)_i = \max(y_i - \tau, 0) \qquad (i = 1, \dots, n) . $$ {#eq:cvxs-simplex-projection}
 $u_1 \ge u_2 \ge \dots \ge u_n$, $y$'nin koordinatlarının azalan sıradaki dizilişi ve $S_k = u_1 + \dots + u_k$ olsun. $u_k > (S_k - 1)/k$ koşulunu sağlayan $k$ sayıları, bir $k^* \ge 1$ için $1, 2, \dots, k^*$'dır ve $\tau = (S_{k^*} - 1)/k^*$ olur.
@@ -102,7 +102,7 @@ dolayısıyla $h$ artmayandır ve $h(k) > 0$ olan $k$ sayıları $1, \dots, k^*$
 
 $y = (1, 1, 1)$ için $k^* = 3$, $\tau = \frac23$ ve $P(y) = (\frac13, \frac13, \frac13)$ olur. $y = (0.5, 1.5, -1)$ için $k^* = 1$, $\tau = \frac12$ ve $P(y) = (0, 1, 0)$ olur. Bu kural, M. Held, P. Wolfe ve H. Crowder'ın alt gradyan yöntemleri üzerine bir makalesinde yer aldı [@held1974].
 
-::: algorithm alg:cvxs-project-simplex (Sıralama ile standart simplekse izdüşüm)
+::: algorithm alg:cvxs-project-simplex (Sıralama ile standart simplekse izdüşüm) {lean="none: the routine works with floating point numbers and sorts them, and Mathlib has no specification for its output"}
 1. $y$'nin koordinatlarını $u_1 \ge \dots \ge u_n$ olacak şekilde sıralayın; $S \leftarrow 0$
 2. $k = 1, \dots, n$ için:
 3. | $S \leftarrow S + u_k$, $t \leftarrow (S - 1)/k$

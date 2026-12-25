@@ -1,7 +1,7 @@
 ---
 title: "Markov özelliği ve Blumenthal yasası"
 source: content/P4-stochastic-processes/11-brownian-paths/02-bpth-blumenthal.md
-source_hash: "e8e88d26"
+source_hash: "cd6842c9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $A$, $B$'nin her $(t, t + \varepsilon)$ aralığında $B_t$'nin üstünde bir de
 
 Sıradaki önerme, ilk ana bakmanın, sonrasında ne geleceğini kestirmeye yardım etmediğini söyler.
 
-::: proposition prop:bpth-markov (Sağ limitle Markov özelliği)
+::: proposition prop:bpth-markov (Sağ limitle Markov özelliği) {lean="none: this library has the law of the shifted path, but not the independence from the past"}
 $B$ bir Brown hareketi ve $s \ge 0$ olsun. O zaman $W_t = B_{s+t} - B_s$, $t \ge 0$, bir Brown hareketidir ve $\mathcal{F}_{s+}$'dan bağımsızdır.
 :::
 
@@ -35,9 +35,6 @@ $$ \mathbb{E}\big[\mathbf{1}_A \, f(W^n_{t_1}, \ldots, W^n_{t_m})\big] = \mathbb
 $$ \mathbb{E}\big[\mathbf{1}_A \, f(W_{t_1}, \ldots, W_{t_m})\big] = \mathbb{P}(A) \, \mathbb{E}\big[f(W_{t_1}, \ldots, W_{t_m})\big] . $$ {#eq:bpth-markov-test}
 
 $F \subseteq \mathbb{R}^m$ kapalı olsun ve boş olmasın ve $f_k(x) = \max(0, 1 - k \operatorname{dist}(x, F))$ olsun. Bu fonksiyonlar sınırlı ve süreklidir ve $\mathbf{1}_F$'ye azalırlar. Dolayısıyla @eq:bpth-markov-test, yine baskın yakınsaklık gereğince, $f$'nin yerinde $\mathbf{1}_F$ ile geçerlidir. Bütün sonlu an aileleri ve bütün kapalı $F$ kümeleriyle $\{(W_{t_1}, \ldots, W_{t_m}) \in F\}$ olayları bir π-sistemi oluşturur ve $\sigma(W_t : t \ge 0)$'ı üretir. @thm:indep-pi-system gereğince $\mathcal{F}_{s+}$ ve $\sigma(W_t : t \ge 0)$ bağımsızdır.
-:::
-
-::: lean prop:bpth-markov
 :::
 
 İspat, yolların sağdan sürekliliğini tek bir adımda kullanır: $s_n$'den sonraki artımlar $s$'den sonraki artımlara yakınsar. $s = 0$'da gelecek bütün yoldur ve $0+$'ya kadarki geçmiş onun bir parçasıdır. Dolayısıyla $\mathcal{F}_{0+}$ kendisinden bağımsızdır. Bu, P3'ün ispatsız ifade ettiği (@prop:brown-blumenthal) **Blumenthal 0-1 yasası**dır (Blumenthal's 0-1 law) [@blumenthal1957].

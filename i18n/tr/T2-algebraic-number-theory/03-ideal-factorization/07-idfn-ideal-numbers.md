@@ -1,7 +1,7 @@
 ---
 title: "İdeal sayılar"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/07-idfn-ideal-numbers.md
-source_hash: "91eebd30"
+source_hash: "1f0ab81b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,9 +14,6 @@ $K \subseteq L$ sayı cisimleri olsun. $\mathcal{O}_K$'nin bir $\mathfrak{a}$ id
 
 ::: lemma lem:idfn-extension (Genişletme hiçbir şey yitirmez)
 $K \subseteq L$ sayı cisimleri ve $\mathfrak{a}$, $\mathcal{O}_K$'nin sıfırdan farklı bir kesirli ideali olsun. O zaman $\mathfrak{a}\mathcal{O}_L \cap K = \mathfrak{a}$ olur. Demek ki $\mathcal{O}_K$'nin farklı idealleri $\mathcal{O}_L$'nin farklı ideallerini üretir.
-:::
-
-::: lean lem:idfn-extension
 :::
 
 İspat @exr:idfn-extension alıştırmasıdır. Keyfî bir halka genişlemesi için lemma yanlıştır: $\mathbb{Z}$'nin sıfırdan farklı her ideali $\mathbb{Q}$ halkasının tamamını üretir.

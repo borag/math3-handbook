@@ -1,7 +1,7 @@
 ---
 title: "Kuadratik formlar ve kompakt bölümler"
 source: content/G12-lie-groups/12-lattices/07-mahl-cocompact.md
-source_hash: "0ae37d91"
+source_hash: "ce4aa8b7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $x, y, z$, $x^2 + y^2 = 3z^2$ olan tam sayılarsa $x = y = z = 0$'dır.
 
 ::: proof
 $(0, 0, 0)$'dan başka bir çözüm olsun ve $\max(|x|, |y|, |z|)$'si olabildiğince küçük olan bir çözüm alın. Bir karenin $3$ ile bölümünden kalan $0$ ya da $1$'dir. Demek ki $3 \mid x^2 + y^2$ yalnızca $3 \mid x$ ve $3 \mid y$ ise olabilir. O zaman $9 \mid 3z^2$, dolayısıyla $3 \mid z$'dir. Şimdi $(x/3, y/3, z/3)$ daha küçük bir çözümdür; bu bir çelişkidir.
+:::
+
+::: lean lem:mahl-no-zero
 :::
 
 $Q$, $n$ değişkenli, katsayıları tam sayı olan bir kuadratik form olsun ve $H$ şu grup olsun:

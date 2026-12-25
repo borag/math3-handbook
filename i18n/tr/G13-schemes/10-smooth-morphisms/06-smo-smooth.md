@@ -1,7 +1,7 @@
 ---
 title: "Pürüzsüz morfizmalar"
 source: content/G13-schemes/10-smooth-morphisms/06-smo-smooth.md
-source_hash: "9ab98553"
+source_hash: "507d95eb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $f = (f_1, \dots, f_r)$, $n$ değişkenli $r$ fonksiyon olsun. Analizde $f = c$ 
 $A$ üzerinde bir $B$ cebiri şuna izomorf ise *standart pürüzsüzdür*:
 $$ A[x_1, \dots, x_n]/(f_1, \dots, f_r) \quad\text{, öyle ki}\quad 0 \le r \le n \quad\text{ve}\quad \det\Bigl(\frac{\partial f_i}{\partial x_j}\Bigr)_{1 \le i, j \le r} \in B^\times . $$ {#eq:smo-standard}
 $f(U) \subseteq V$ olan ve $B$'nin $A$ üzerinde standart pürüzsüz olduğu $U = \operatorname{Spec} B \ni x$ ve $V = \operatorname{Spec} A$ afin açık kümeleri varsa şemaların bir $f : X \to S$ morfizması $x \in X$'te *pürüzsüzdür*. $n - r$ sayısı $f$'nin $x$'teki **göreli boyut**udur (relative dimension). Morfizma her noktada pürüzsüz ise bir **şemaların pürüzsüz morfizması**dır (smooth morphism of schemes); ayrıca her noktada $n - r = d$ ise *göreli boyutu $d$ olan pürüzsüz* bir morfizmadır.
+:::
+
+::: lean def:smo-smooth
 :::
 
 $f$'nin pürüzsüz olduğu noktaların kümesi açıktır. Bir sonraki önerme $n - r$'nin sunuma bağlı olmadığını gösterir. [@grothendieck1967] içindeki tanım farklıdır: $f$ yerel olarak sonlu sunumludur ve @sec:smo-lifting kısmının kaldırma özelliğini taşır. Oradaki denk bir biçim “düz, yerel olarak sonlu sunumlu, lifleri geometrik olarak düzenli”dir. Pürüzsüz morfizmaların düz olduğu Bölüm 11'deki @thm:flm-smooth teoremidir ve onu daha önce kullanmayız.
@@ -30,6 +33,9 @@ dizisi tamdır ve küçük açık kümeler üzerinde parçalanır.
 2. Soru yereldir. Demek ki @def:smo-smooth gereğince $S = \operatorname{Spec} A$, $Y = \operatorname{Spec} B$ ve $C = B[x_1, \dots, x_n]/(f_1, \dots, f_r)$, $B$ üzerinde standart pürüzsüz olmak üzere $X = \operatorname{Spec} C$ alabiliriz. $D : B \to M$ bir $C$-modülüne giden bir $A$-türetmesi olsun. $D(x_{r + 1}) = \dots = D(x_n) = 0$ için $D(x_1), \dots, D(x_r)$ elemanları
 $$ f_i^D(x) + \sum_{j = 1}^{r} \frac{\partial f_i}{\partial x_j}\,D(x_j) = 0 \qquad (i = 1, \dots, r), $$
 sistemini çözmelidir; burada $f_i^D$'nin katsayıları, $f_i$'ninkilere $D$ uygulanarak elde edilir. Matris $C$ üzerinde tersinirdir, dolayısıyla bir çözüm vardır ve $D$, $C$'ye genişler. @thm:smo-sequences gereğince birinci dönüşüm birebirdir ve parçalanır.
+:::
+
+::: lean prop:smo-locally-free
 :::
 
 Tek bir noktada $0$ olmayan bir minör yeter, çünkü onu tersinir yapabiliriz.
@@ -65,6 +71,9 @@ $B = \mathbb{Z}[x, y]/(y^2 - x^3 + x)$ ve $X = \operatorname{Spec} B$ olsun. @ex
 ::: proposition prop:smo-permanence (Taban değişimi ve bileşke)
 1. $X \to S$ göreli boyutu $d$ olan pürüzsüz bir morfizma ve $S' \to S$ herhangi bir morfizma ise $X \times_S S' \to S'$ göreli boyutu $d$ olan pürüzsüz bir morfizmadır. Özel olarak $X_s$ lifleri $\kappa(s)$ cisimleri üzerinde pürüzsüzdür.
 2. $f : X \to Y$, $x$'te ve $g : Y \to S$, $f(x)$'te pürüzsüz ise $g \circ f$, $x$'te pürüzsüzdür. Göreli boyutlar toplanır.
+:::
+
+::: lean prop:smo-permanence
 :::
 
 1\. maddenin ispatı kısadır: $B$'nin $A$ üzerindeki bir @eq:smo-standard sunumu, $B \otimes_A A'$'nün $A'$ üzerindeki bir sunumudur ve halkaların bir homomorfizması tersinir elemanları tersinir elemanlara gönderir. 2\. maddenin ispatı @exr:smo-composition alıştırmasıdır.

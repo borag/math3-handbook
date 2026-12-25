@@ -1,7 +1,7 @@
 ---
 title: "Homolojik funktörler"
 source: content/A10-homological-algebra/11-triangulated-categories/04-tria-homological.md
-source_hash: "dc90bffc"
+source_hash: "a92811ad"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $\mathcal{T}$ ve $\mathcal{T}'$ üçgenlenmiş kategoriler olsun.
 
 1. $\mathcal{T}$'den bir Abel kategorisine giden toplamsal bir $H$ funktörüne, her $X \to Y \to Z \to X[1]$ seçkin üçgeni için $H(X) \to H(Y) \to H(Z)$ tam ise **homolojik funktör** (homological functor) denir.
 2. Bir **üçgenlenmiş funktör** (triangulated functor), doğal bir $\varphi_X\colon F(X[1]) \to F(X)[1]$ izomorfizmasıyla birlikte toplamsal bir $F\colon \mathcal{T} \to \mathcal{T}'$ funktörüdür; öyle ki her $(u, v, w)$ seçkin üçgeni için $(Fu,\ Fv,\ \varphi_X \circ Fw)$ seçkindir.
+:::
+
+::: lean def:tria-homological
 :::
 
 TR2 gereğince homolojik bir funktör şu uzun tam diziyi verir:
@@ -46,6 +49,9 @@ $$ (Gu, v', w') \longrightarrow (Gu,\ Gv,\ \psi_X G(w)) . $$
 $c^\flat$'nin bir izomorfizma olduğunu gösterelim. $\operatorname{Hom}(S, -)$ uygulayın. Birinci üçgen bir tam dizi verir. Eşleniklik ve $\psi$ gereğince ikincisi, $W = FS$ ve $(u, v, w)$ üçgeni için @eq:tria-hom-out dizisini verir. O da tamdır. Beş lemması gereğince $\operatorname{Hom}(S, c^\flat)$ her $S$ için birebir örtendir, dolayısıyla $c^\flat$ bir izomorfizmadır. TR1 gereğince ikinci üçgen seçkindir.
 
 Üçgenlenmiş bir kategorinin karşıt kategorisi, ters kaydırmayla, üçgenlenmiştir. Dolayısıyla sol eşlenik için olan ifade de çıkar.
+:::
+
+::: lean thm:tria-adjoint
 :::
 
 ## Kompakt nesneler

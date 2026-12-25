@@ -1,7 +1,7 @@
 ---
 title: Modüllerin yerelleştirilmesi
 source: content/A6-modules/07-injective-flat/05-injf-localization.md
-source_hash: "dfa3a118"
+source_hash: "9c566958"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bu kısımda ve bir sonrakinde $R$ bir değişmeli halkadır. A4, bir tamlık b�
 $R$ bir değişmeli halka, $S$ de $R$'nin bir çarpımsal kümesi ve $M$ bir $R$-modül olsun. $M \times S$ üzerinde, $S$'de bir $u$ için $u(s'm - sm') = 0$ iken $(m, s) \sim (m', s')$ yazın. **Yerelleştirilmiş modül** (localized module) $S^{-1}M$, çiftlerin $m/s$ sınıflarından oluşan kümedir ve işlemleri şöyledir:
 $$ \frac{m}{s} + \frac{m'}{s'} = \frac{s'm + sm'}{ss'}, \qquad \frac{r}{t} \cdot \frac{m}{s} = \frac{rm}{ts} . $$ {#eq:injf-operations}
 $R$'nin bir asal ideali $\mathfrak{p}$ için $M_{\mathfrak{p}}$, $S = R \setminus \mathfrak{p}$ olmak üzere $S^{-1}M$ demektir. $R = \mathbb{Z}$ ve bir $p$ asalı için $M_{p\mathbb{Z}}$ yerine $M_{(p)}$ yazarız.
+:::
+
+::: lean def:injf-localized-module
 :::
 
 Bu bağıntı geçişkendir. $u(s'm - sm') = 0$ ve $v(s''m' - s'm'') = 0$ ise şu eşitlik vardır:
@@ -44,6 +47,9 @@ $\beta(r/s, m) = rm/s$ dönüşümü iyi tanımlıdır: $u(s'r - sr') = 0$ ise $
 $\psi(m/s) = (1/s) \otimes m$ olsun. $u(s'm - sm') = 0$ ise şu eşitlikler vardır:
 $$ \frac1s \otimes m = \frac{us'}{uss'} \otimes m = \frac{1}{uss'} \otimes us'm = \frac{1}{uss'} \otimes usm' = \frac{1}{s'} \otimes m' , $$
 Yani $\psi$ iyi tanımlıdır. $\psi$ toplamsaldır, çünkü $(1/ss') \otimes (s'm + sm') = (1/s) \otimes m + (1/s') \otimes m'$ olur. Şimdi $\varphi\psi(m/s) = m/s$ ve $\psi\varphi((r/s) \otimes m) = (1/s) \otimes rm = (r/s) \otimes m$ olur. Saf tensörler $S^{-1}R \otimes_R M$'yi üretir, bu yüzden $\psi\varphi$ birim dönüşümdür. @eq:injf-operations gereğince $\varphi$, $S^{-1}R$-doğrusaldır.
+:::
+
+::: lean thm:injf-localization-tensor
 :::
 
 Yani $S = \mathbb{Z} \setminus \{0\}$ için $\mathbb{Q} \otimes M \cong S^{-1}M$ olur ve bu, @prop:tnsm-q-torsion önermesinin bulduğu gibi $M$'nin burulmasını sıfırlar. $p \nmid m$ olmak üzere $n = p^e m$ olsun. @prop:snf-crt-split gereğince $\mathbb{Z}/n \cong \mathbb{Z}/p^e \oplus \mathbb{Z}/m$ olur. $m$ sayısı $S = \mathbb{Z} \setminus p\mathbb{Z}$ içindedir ve $\mathbb{Z}/m$'yi sıfırlar, bu yüzden $(\mathbb{Z}/m)_{(p)} = 0$ olur. Her $s \in S$, $p^e$ modülünde tersinirdir, bu yüzden $\lambda: \mathbb{Z}/p^e \to (\mathbb{Z}/p^e)_{(p)}$ birebirdir. $x/s = s^{-1}x/1$ olduğundan örtendir de. @prop:tnsm-direct-sums gereğince yerelleştirme direkt toplamları korur. Dolayısıyla şu izomorfizmalar vardır:
@@ -85,6 +91,9 @@ $R$ bir değişmeli halka ve $S$ bir çarpımsal küme olsun. Doğrusal bir $f: 
 1. $gf = 0$ olduğundan $S^{-1}g\, S^{-1}f = 0$ olur. $S^{-1}C$ içinde $g(b)/s = 0$ olsun. O zaman $S$'de bir $u$ için $u\,g(b) = 0$ olur, yani $g(ub) = 0$ ve bir $a \in A$ için $ub = f(a)$ olur. Böylece $b/s = ub/(us) = S^{-1}f(a/(us))$ olur.
 
 2. $f: A \to B$ birebir olsun. @thm:injf-localization-tensor ve $A \otimes S^{-1}R$'den $S^{-1}R \otimes A$'ya giden $a \otimes x \mapsto x \otimes a$ izomorfizması gereğince $f \otimes 1$ dönüşümü $S^{-1}f$ olur. 1. madde, $0 \to A \to B$ tam dizisiyle birlikte, $S^{-1}f$ dönüşümünün birebir olduğunu verir.
+:::
+
+::: lean prop:injf-localization-exact
 :::
 
 Yani $\mathbb{Z}_{(p)}$, $\mathbb{Z}[1/2]$ ve $\mathbb{Q}$ düz $\mathbb{Z}$-modüllerdir ve hiçbiri projektif değildir (@prop:injf-q-not-projective, @exr:injf-zp-not-projective). Bu, @lem:injf-finite kullanılmadan $\mathbb{Q}$'nun düz olduğunun ikinci bir ispatını verir.

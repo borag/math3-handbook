@@ -1,7 +1,7 @@
 ---
 title: Serbest olmayan projektif modüller
 source: content/A6-modules/03-projective-modules/03-proj-examples.md
-source_hash: "0237201c"
+source_hash: "3584fba3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $R = \mathbb{Z}/6$ üzerinde modüller olarak, $3R = \{0, 3\} \cong \mathbb{Z}/2
 
 ::: proof
 $R$'de $3^2 = 9 = 3$, $4^2 = 16 = 4$, $3 + 4 = 1$ ve $3 \cdot 4 = 0$ olur. Yani $3$ bir idempotenttir ve $4 = 1 - 3$'tür. @eq:proj-ring-split ise $R = 3R \oplus 4R$ verir ve iki toplam terimi de projektiftir. Rankı $n$ olan serbest bir $R$-modülünün $6^n$ elemanı vardır, $3R$ ve $4R$'nin ise $2$ ve $3$ elemanı vardır. Dolayısıyla bunlar serbest değildir.
+:::
+
+::: lean prop:proj-crt-summands
 :::
 
 @fig:proj-crt içindeki resim iki idempotenti gösteriyor. Sıfırdan farklı iki halkanın her $R = R_1 \times R_2$ çarpımı için aynısı geçerlidir: $R_1 \times 0$ sol ideali projektiftir ve $R_1$ ile $R_2$ sonlu olduğunda, yukarıdaki gibi elemanları sayarak, serbest olmadığı görülür.
@@ -52,6 +55,9 @@ $R$ bir esas ideal bölgesi olsun. Sonlu üreteçli her projektif $R$-modülü s
 
 ::: proof
 $P$ sonlu üreteçli ve projektif olsun. @thm:proj-equivalent gereğince $P$, bir $R^n$'nin direkt toplam terimidir, dolayısıyla $R^n$'nin bir alt modülüdür. Bir esas ideal bölgesi üzerinde $R^n$'nin her alt modülü serbesttir (@thm:snf-submodule-free).
+:::
+
+::: lean thm:proj-pid-free
 :::
 
 Yani $\mathbb{Z}$ üzerinde, $k[x]$ üzerinde ve bir cisim üzerinde sonlu üreteçli projektif modüller serbest olanlardır ve $n \geq 2$ için $\mathbb{Z}/n$ gibi bir modül projektif değildir. Teorem “sonlu üreteçli” koşulu olmadan da geçerlidir, çünkü bir esas ideal bölgesi üzerinde herhangi bir serbest modülün alt modülü serbesttir; ancak A4 yalnızca sonlu durumu ispatladı. Yukarıdaki örnekler, $R$'nin $0$ ve $1$ dışında idempotentleri olduğunda, örneğin bir halka çarpımında ya da bir matris halkasında teoremin geçersiz olabileceğini gösterir. Sonraki kısım, esas ideal bölgesi olmayan bir bölge için de geçersiz olduğunu gösterir.

@@ -1,7 +1,7 @@
 ---
 title: "Serbest cisim"
 source: content/C8-classical-mechanics/06-rigid-bodies/05-rigb-euler-poinsot.md
-source_hash: "fc837fed"
+source_hash: "4ecd6e2e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Serbest bir cismin sabit bir nokta etrafındaki hareketine **Euler-Poinsot harek
 
 ::: definition def:rigb-polhode (Polhod)
 Euler denklemlerinin sabit olmayan bir çözümünde $\mathbf{M}(t)$'nin cisim çatısında üzerinde hareket ettiği eğriye **polhod** (polhode) denir. $\boldsymbol{\Omega} = \mathbb{I}^{-1}\mathbf{M}$'nin eğrilerinin adı da aynıdır.
+:::
+
+::: lean def:rigb-polhode
 :::
 
 $I_1 < I_2 < I_3$ ve $\mathbf{M} \ne \mathbf{0}$ olsun. Küre üzerinde $2E$, $\pm\lvert\mathbf{M}\rvert\mathbf{e}_3$'teki $\lvert\mathbf{M}\rvert^2/I_3$ ile $\pm\lvert\mathbf{M}\rvert\mathbf{e}_1$'deki $\lvert\mathbf{M}\rvert^2/I_1$ arasındadır. @fig:rigb-polhodes eğrileri gösteriyor. $2E > \lvert\mathbf{M}\rvert^2/I_2$ olanlar birinci eksenin, $2E < \lvert\mathbf{M}\rvert^2/I_2$ olanlar üçüncü eksenin etrafını dolaşır. $2E = \lvert\mathbf{M}\rvert^2/I_2$ için, $2E$'den $\lvert\mathbf{M}\rvert^2/I_2$'yi çıkarın:
@@ -30,6 +33,9 @@ $I = (1, 2, 3)$ cisminin $\lvert\mathbf{M}\rvert = 1$ küresi üzerindeki polhod
 Euler denklemlerinin bir çözümü, ancak ve ancak $\boldsymbol{\Omega} = \mathbf{0}$ ise ya da $\boldsymbol{\Omega}$ bir asal eksen üzerindeyse sabittir. O zaman $R(t) = R(0)e^{t\hat{\boldsymbol{\Omega}}}$'dır: cisim, hem uzayda hem cisimde sabit olan bir eksen etrafında sabit bir hızla döner.
 :::
 
+::: lean prop:rigb-stationary
+:::
+
 İspat @exr:rigb-stationary alıştırmasıdır. $I_1 < I_2 < I_3$ ise üç eksen vardır. İki moment eşitse, düzlemlerindeki sıfırdan farklı her vektör $\mathbb{I}$'nın bir özvektörüdür, dolayısıyla düzlemdeki her eksen bir asal eksendir. @fig:rigb-polhodes içindeki polhodlar hangi eksenlerin kararlı olduğunu sezdirir.
 
 ::: theorem thm:rigb-stability (Kararlı ve kararsız eksenler)
@@ -44,6 +50,9 @@ $V = 0$ ise $\Omega_2 = \Omega_3 = 0$ ve $\Omega_1^2 = c^2$'dir. Demek ki $\math
 İkinci eksen, $\mathbf{p} = (0, c, 0)$. $c > 0$ ve $V = -\Omega_1\Omega_3$ olsun. @eq:rigb-euler-components gereğince
 $$ V' = \Omega_2\Bigl(\frac{I_3 - I_2}{I_1}\,\Omega_3^2 + \frac{I_2 - I_1}{I_3}\,\Omega_1^2\Bigr) . $$ {#eq:rigb-chetaev}
 $B$, $\mathbf{p}$ merkezli ve $c/2$ yarıçaplı yuvar, $G$ ise onun $V > 0$ olan noktalarının kümesi olsun. $G$'de $\Omega_2 > 0$ ve $\Omega_1, \Omega_3 \ne 0$'dır, dolayısıyla $V' > 0$'dır. $G$'nin $B$ içindeki sınırında $V = 0$'dır. $G$'nin $\mathbf{p}$'ye istediğimiz kadar yakın noktaları vardır. Demek ki Chetaev teoremi (@thm:lyap-chetaev) gereğince $\mathbf{p}$ kararsızdır. $c < 0$ için $V = \Omega_1\Omega_3$'ü kullanın.
+:::
+
+::: lean thm:rigb-stability
 :::
 
 Bir hata ne kadar hızlı büyür? $(0, c, 0)$'ın yakınında, birinci ve üçüncü denklemde $\Omega_2 = c$ koyun. $\Omega_1$ ve $\Omega_3$ için doğrusal denklemlerin çözümleri $e^{\pm\sigma\lvert c\rvert t}$'dir; burada
@@ -78,6 +87,9 @@ $\mathbf{M}_s$ ve $E$ sabit olduğundan düzlem sabittir. $\mathbf{x}$'in cisim 
 $\mathbf{y}$, $R\mathcal{E}$'nin, cisim bileşenleri $\mathbf{v}$ olan bir noktası olsun. O zaman
 $$ \mathbf{y} \cdot \mathbf{M}_s = \mathbf{v} \cdot \mathbb{I}\boldsymbol{\Omega} = \sqrt{2E}\;\mathbb{I}\mathbf{v} \cdot \mathbf{w} , \qquad 0 \le \mathbb{I}(\mathbf{v} - \mathbf{w}) \cdot (\mathbf{v} - \mathbf{w}) = 2 - 2\,\mathbb{I}\mathbf{v} \cdot \mathbf{w} . $$
 Demek ki $\mathbf{y} \cdot \mathbf{M}_s \le \sqrt{2E}$'dir ve eşitlik yalnızca $\mathbf{v} = \mathbf{w}$ için geçerlidir. Elipsoit $\Pi$'nin bir yanındadır ve onunla yalnızca $\mathbf{x}$'te buluşur. @prop:rigb-velocities gereğince $\mathbf{x}$'teki cisim noktasının hız vektörü $\boldsymbol{\Omega}_s \times \mathbf{x} = \mathbf{0}$'dır.
+:::
+
+::: lean prop:rigb-poinsot
 :::
 
 Değme noktası elipsoit üzerinde bir eğri çizer. Bu, $\boldsymbol{\Omega}$'nın polhodunun $\sqrt{2E}$'ye bölünmüşüdür. Düzlem üzerinde ise başka bir eğri, @fig:rigb-poinsot içindeki resimde görülen herpolhodu çizer. Bir ayırıcı eğri üzerinde olmadıkça polhod kapalıdır. Herpolhod genel olarak kapalı değildir ve o zaman cisim eski konumuna dönmez.

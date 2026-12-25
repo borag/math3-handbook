@@ -1,7 +1,7 @@
 ---
 title: Ayırma ve destek hiperdüzlemleri
 source: content/C4-optimization/01-convex-sets/05-cvxs-separation.md
-source_hash: "1222172c"
+source_hash: "4e355309"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -99,7 +99,7 @@ noktası, $c$'den $w$'ya giden doğru parçasının $w$'dan farklı bir noktası
 
 Bir destek hiperdüzlemi, bir küpün yüzü gibi, kümeye bütün bir yüz boyunca değebilir. Destek hiperdüzlemi teoreminden, ayrık herhangi iki dışbükey kümenin ayrılması çıkar; bu ayırma kesin değildir ve kapalılık koşulu da gerektirmez.
 
-::: proposition prop:cvxs-disjoint-separation (İki ayrık dışbükey kümenin ayrılması)
+::: proposition prop:cvxs-disjoint-separation (İki ayrık dışbükey kümenin ayrılması) {lean="none: the statement uses relative interiors, and Mathlib separates only when one set is open or has interior points"}
 $C_1, C_2 \subseteq \mathbb{R}^n$ boş olmayan, dışbükey ve ayrık olsun. O zaman öyle bir $a \ne 0$ vardır ki
 $$ \langle a, x_1 \rangle \le \langle a, x_2 \rangle \qquad \text{şu noktaların her biri için: } x_1 \in C_1 , \ x_2 \in C_2 . $$
 Dolayısıyla $\beta = \sup_{x_1 \in C_1} \langle a, x_1 \rangle$ ile $\langle a, x \rangle = \beta$ hiperdüzlemi $C_1$ ile $C_2$'yi ayırır.

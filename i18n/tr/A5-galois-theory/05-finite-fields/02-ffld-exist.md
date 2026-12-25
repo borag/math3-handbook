@@ -1,7 +1,7 @@
 ---
 title: Varlık ve teklik
 source: content/A5-galois-theory/05-finite-fields/02-ffld-exist.md
-source_hash: "dea8c57a"
+source_hash: "d299889f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ x^q - x = \prod_{a \in F} (x - a) \quad \text{şu halkada: } F[x] . $$
 
 ::: proof
 $F^\times$ grubunun mertebesi $q - 1$'dir. Lagrange teoremine göre her $a \in F^\times$ elemanının mertebesi $q - 1$'i böler, bu yüzden $a^{q-1} = 1$ ve $a^q = a$ olur. Ayrıca $0^q = 0$ olur. Böylece $F$'nin $q$ elemanının her biri $x^q - x$ polinomunun köküdür ve her $a$ için $x - a$ bu polinomu böler. Bu çarpanlar farklıdır ve moniktir, bu yüzden çarpımları $x^q - x$ polinomunu böler. İki taraf da $q$ dereceli monik polinomdur, bu yüzden eşittirler.
+:::
+
+::: lean prop:ffld-roots-xq
 :::
 
 $F = \mathbb{F}_p$ için bu önerme, $a^p = a$ biçimindeki Fermat'nın küçük teoremidir (@cor:idom-fermat). @ex:ffld-f4 örneğindeki $\mathbb{F}_4$ için $x^4 - x = x(x + 1)(x + \alpha)(x + \alpha + 1)$ olduğunu söyler. Bunu çarpımı açarak kontrol edebilirsiniz.
@@ -35,6 +38,9 @@ $R$, $L$'nin bir alt cismidir. $\psi(a) = a^q$ dönüşümü, A4'teki $a \mapsto
 Böylece $R$, $\mathbb{F}_p$'yi içeren bir cisimdir ve $f$ polinomu $R$ üzerinde parçalanır. Bir parçalanma cismi köklerle üretilir, bu yüzden $L = R$ olur ve $L$'nin $q$ elemanı vardır.
 :::
 
+::: lean thm:ffld-existence
+:::
+
 İspat, $n$ dereceli bir indirgenemez polinom seçmeden cismi buldu. Bunun bedeli, elemanların koordinatlarla verilmemesidir. Hesap yapmak için yine $n$ dereceli bir indirgenemez $f$ seçer ve $\mathbb{F}_p[x]/(f)$ içinde çalışırsınız.
 
 ## Teklik
@@ -45,6 +51,9 @@ $F$ ve $F'$, aynı $q$ sayıda elemanı olan sonlu cisimler olsun. O zaman $F \c
 
 ::: proof
 Her iki cismin karakteristiği $p$'dir, burada $q = p^n$'dir ve her ikisi de $\mathbb{F}_p$ asal cismini içerir. @prop:ffld-roots-xq gereğince $x^q - x$ polinomu $F$ üzerinde parçalanır ve kökleri $F$'nin tamamıdır. Bu yüzden $F$, $\mathbb{F}_p$ üzerinde bu köklerle üretilir ve $F$, $\mathbb{F}_p$ üzerinde $x^q - x$ polinomunun bir parçalanma cismidir. Aynısı $F'$ için de geçerlidir. $\mathbb{F}_p$ üzerinde bir polinomun herhangi iki parçalanma cismi izomorftur (@cor:splf-unique-over-k).
+:::
+
+::: lean thm:ffld-uniqueness
 :::
 
 Bu yüzden $q$ elemanlı cisimden söz edebiliriz ve onu $\mathbb{F}_q$ diye yazarız. Eski kitaplar Galois cismi anlamında $\mathrm{GF}(q)$ yazar. İzomorfizma tek değildir. Örneğin $\mathbb{F}_4$ cisminin $\alpha \mapsto \alpha + 1$ otomorfizması vardır ve @sec:ffld-frobenius bütün otomorfizmaları bulur.

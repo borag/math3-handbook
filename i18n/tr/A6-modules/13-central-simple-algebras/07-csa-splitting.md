@@ -1,7 +1,7 @@
 ---
 title: Parçalanma cisimleri
 source: content/A6-modules/13-central-simple-algebras/07-csa-splitting.md
-source_hash: "4d3f8a2f"
+source_hash: "a0ab17e5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir cebirsel kapanış üzerinde her merkezî basit cebir bir matris halkası ol
 
 ::: definition def:csa-splitting-field (Cebirin parçalanma cismi)
 $A$, $k$ üzerinde derecesi $n$ olan bir merkezî basit cebir olsun. $K \supseteq k$ bir cisim olsun. $K$ üzerinde cebirler olarak $A \otimes K \cong M_n(K)$ ise $K$ cismi $A$'yı parçalar. Böyle bir cisme $A$ için bir **cebirin parçalanma cismi** (splitting field of an algebra) denir.
+:::
+
+::: lean def:csa-splitting-field
 :::
 
 Bir $\bar k$ cebirsel kapanışı, @prop:csa-dimension-square gereğince her $A$'yı parçalar. $k$ cismi $A$'yı ancak ve ancak $A \cong M_n(k)$ ise, yani $\operatorname{Br}(k)$ içinde $[A] = 1$ ise parçalar. $K$ cismi $A$'yı parçalıyorsa ve $L \supseteq K$ daha büyük bir cisimse, $L$ cismi de $A$'yı parçalar, çünkü $A \otimes_k L \cong (A \otimes_k K) \otimes_K L \cong M_n(K) \otimes_K L \cong M_n(L)$ olur.

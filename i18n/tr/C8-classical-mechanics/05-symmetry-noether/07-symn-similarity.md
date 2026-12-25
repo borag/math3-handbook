@@ -1,7 +1,7 @@
 ---
 title: "Benzerlik ve virial teoremi"
 source: content/C8-classical-mechanics/05-symmetry-noether/07-symn-similarity.md
-source_hash: "f3865613"
+source_hash: "6341753b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ de bir çözümdür. Hız vektörleri eskilerin $c^{k/2}$ katı, enerjisi eskisi
 
 ::: proof
 @eq:symn-homogeneous eşitliğinin $\mathbf{x}_i$'ye göre türevini alın. Bu $c\,\partial_iU(c\mathbf{x}) = c^k\,\partial_iU(\mathbf{x})$ verir, dolayısıyla $\partial_iU(\mathbf{y}(t)) = c^{k-1}\,\partial_iU(\mathbf{x}(t/\lambda))$'dır. Öte yandan $\mathbf{y}_i'' = c\lambda^{-2}\mathbf{x}_i''(t/\lambda)$ ve $c\lambda^{-2} = c^{k-1}$'dir. Demek ki $m_i\mathbf{y}_i'' = -\partial_iU(\mathbf{y})$'dir. Hız vektörünün çarpanı $c/\lambda = c^{k/2}$'dir. Öbür çarpanlar bundan çıkar.
+:::
+
+::: lean prop:symn-similarity
 :::
 
 Buna **mekanik benzerlik** (mechanical similarity) denir. Bir hareket $T$ periyoduyla periyodikse benzer olanın periyodu $c^{1 - k/2}T$'dir.
@@ -53,6 +56,9 @@ $U$, $Q$ üzerinde pürüzsüz ve $k$'inci dereceden homojen olsun. $\mathbf{x}(
 $$ 2\langle T\rangle_\tau - k\langle U\rangle_\tau \to 0 \qquad (\tau \to \infty) , $$ {#eq:symn-virial}
 ve fark, bir $C$ sabiti için en çok $C/\tau$'dur. $k \ne -2$ ise her iki ortalamanın da limiti vardır ve
 $$ 2\langle T\rangle = k\langle U\rangle , \qquad \langle T\rangle = \frac{k}{k + 2}E , \qquad \langle U\rangle = \frac{2}{k + 2}E . $$ {#eq:symn-virial-energy}
+:::
+
+::: lean prop:symn-virial
 :::
 
 Bu, **virial teoremi**dir (virial theorem). İspatı @exr:symn-virial alıştırmasıdır. İspat, türevi $2T - kU$ olan $G = \sum_i m_i\mathbf{x}_i \cdot \mathbf{x}_i'$'ye bakar. Fonksiyon sınırlı olduğunda bir türevin ortalaması küçüktür.

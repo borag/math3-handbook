@@ -1,7 +1,7 @@
 ---
 title: Gradyan ve müzikal izomorfizmalar
 source: content/G4-manifolds/07-tensors-lie-derivative/04-tlie-gradient.md
-source_hash: "984ad5ad"
+source_hash: "8ab36cab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $\mathbb{R}^n$ üzerindeki $\bar{g}$ için $g_{ij} = \delta_{ij}$ olur, bu yüzd
 ::: definition def:tlie-gradient (Gradyan)
 $(M, g)$ bir Riemann manifoldu ve $f \in C^\infty(M)$ olsun. $f$'nin **Riemann gradyanı** (Riemannian gradient), $\operatorname{grad} f = (df)^\sharp$ pürüzsüz vektör alanıdır. Yani her $p$ noktasında şu eşitlik geçerlidir:
 $$ \langle \operatorname{grad} f(p), v \rangle_g = df_p(v) = v f \qquad \text{şu vektörlerin her biri için: } v \in T_pM . $$ {#eq:tlie-gradient}
+:::
+
+::: lean def:tlie-gradient
 :::
 
 Bir haritada @eq:tlie-musical ve $df$'nin $\partial f/\partial x^j$ bileşenleri şunu verir:

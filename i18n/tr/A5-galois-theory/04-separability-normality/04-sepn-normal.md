@@ -1,7 +1,7 @@
 ---
 title: Normal genişlemeler
 source: content/A5-galois-theory/04-separability-normality/04-sepn-normal.md
-source_hash: "385d6f14"
+source_hash: "ef095cc5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $\mathbb{Q}(\sqrt[3]{2})$ cismi $\mathbb{R}$ içinde yer alır. $x^3 - 2$ polino
 
 ::: definition def:sepn-normal (Normal genişleme)
 $K[x]$ içindeki, $L$'de bir kökü bulunan her indirgenemez polinom $L$ üzerinde parçalanıyorsa, cebirsel bir $L/K$ genişlemesine **normal genişleme** (normal extension) denir.
+:::
+
+::: lean def:sepn-normal
 :::
 
 Başka bir deyişle, her $\alpha \in L$ elemanıyla birlikte $L$ cismi $m_\alpha$ polinomunun bütün köklerini içerir. @fig:sepn-normal içindeki resim, 2'nin küpköklerini iki cisimle karşılaştırır.
@@ -34,6 +37,9 @@ $L$ cismi, $K$ üzerinde $f$ polinomunun bir parçalanma cismi olsun. $g \in K[x
 @thm:splf-extension gereğince $K$'yi sabit bırakan ve $\beta$ elemanını $\beta'$ elemanına gönderen bir $\tau \colon K(\beta) \to K(\beta')$ izomorfizması vardır. $L$ cismi $\beta$ elemanını içerir ve $f$ polinomunun kökleriyle üretilir, dolayısıyla $K(\beta)$ üzerinde $f$ polinomunun bir parçalanma cismidir. Aynı biçimde $L(\beta')$ cismi de $K(\beta')$ üzerinde $f$ polinomunun bir parçalanma cismidir. $\tau$ dönüşümü $f$ polinomunun katsayılarını sabit bıraktığı için @thm:splf-uniqueness, $\tau$ dönüşümünü bir $L \to L(\beta')$ izomorfizmasına genişletir. Böylece $[L : K(\beta)] = [L(\beta') : K(\beta')]$ olur.
 
 $K(\beta)$ ve $K(\beta')$ cisimlerinin ikisi de $K$ üzerinde $\deg g$ derecesine sahiptir (@thm:fext-degree-minpoly). Kule yasasına göre $[L : K] = [L(\beta') : K]$ olur. $L \subseteq L(\beta')$ olduğundan kule yasası $[L(\beta') : L] = 1$ verir, yani $\beta' \in L$. $g$ polinomunun her kökü $L$ içindedir ve $g$ polinomu $L$ üzerinde parçalanır.
+:::
+
+::: lean thm:sepn-normal-splitting
 :::
 
 ::: example ex:sepn-normal-examples (Normal olanlar ve olmayanlar)
@@ -64,6 +70,9 @@ Normal olmayan sonlu bir genişleme, normal olan bir genişlemenin içinde yer a
 
 ::: definition def:sepn-normal-closure (Normal kapanış)
 $L/K$ sonlu bir genişleme ve $M$, $L$ cisminin bir genişlemesi olsun. $M/K$ normalse ve $L \subseteq N \subsetneq M$ koşulunu sağlayan hiçbir $N$ cismi $K$ üzerinde normal değilse $M$ cismine $L/K$ için bir **genişlemenin normal kapanışı** (normal closure of an extension) denir.
+:::
+
+::: lean def:sepn-normal-closure
 :::
 
 Bir tane kurmak için $L = K(\alpha_1, \dots, \alpha_n)$ yazın ve $M$ cismini, $L$ üzerinde $f = m_{\alpha_1}\cdots m_{\alpha_n}$ polinomunun, yani $K$ üzerindeki minimal polinomların çarpımının, bir parçalanma cismi olarak alın. $\alpha_i$ elemanları $f$ polinomunun kökleri arasındadır, bu yüzden $M$ cismi $K$ üzerinde $f$ polinomunun kökleriyle üretilir. Böylece $M$, $K$ üzerinde $f$ polinomunun bir parçalanma cismidir ve @thm:sepn-normal-splitting gereğince normaldir. $N/K$ normal olacak biçimde $L \subseteq N \subseteq M$ ise her $m_{\alpha_i}$ polinomunun $N$ içinde $\alpha_i$ kökü vardır, bu yüzden $N$ üzerinde parçalanır. O zaman $N$, $f$ polinomunun her kökünü içerir ve $N = M$ olur.

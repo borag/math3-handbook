@@ -1,7 +1,7 @@
 ---
 title: "Kapalı alt şemalar ve nilpotentler"
 source: content/G13-schemes/02-spectrum-of-a-ring/05-aff-nilpotents.md
-source_hash: "9e3715b2"
+source_hash: "03cee3d8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $\operatorname{Spec} A$'nın bir kapalı kümesi, bir $I$ ideali için $V(I)$'dır ve birçok ideal aynı kümeyi verir. $k$ üzerindeki doğrunun $0$ noktası için $(x)$, $(x^2)$ ya da $(x^3)$ alabiliriz. Halka olarak $k[x]/(x)$, $k[x]/(x^2)$ ve $k[x]/(x^3)$ farklıdır. Demek ki $\operatorname{Spec} A/I$, kapalı kümeden daha ince bir nesnedir. @cor:aff-duality gereğince $A \to A/I$ bölüm dönüşümü bir $i : \operatorname{Spec} A/I \to \operatorname{Spec} A$ morfizması verir. Bu morfizmayla birlikte $\operatorname{Spec} A/I$'ya, *$\operatorname{Spec} A$'nın $I$ idealinin kapalı alt şeması* deriz. Bölüm 4 tanımı bütün şemalar için verir.
 
-::: proposition prop:aff-closed (Bir idealin kapalı alt şeması)
+::: proposition prop:aff-closed (Bir idealin kapalı alt şeması) {lean="none: this library has the closed set of part 1, but not the sheaf map and the universal property"}
 $I$, $A$'nın bir ideali olsun, $X = \operatorname{Spec} A$, $Z = \operatorname{Spec} A/I$ olsun ve $i : Z \to X$, $A \to A/I$'nın morfizması olsun.
 
 1. $i$, $Z$'den $V(I)$ kapalı kümesinin üzerine bir homeomorfizmadır.
@@ -31,6 +31,9 @@ Demek ki $\operatorname{Spec} A$'nın kapalı alt şemaları yalnızca idealin r
 Bir $R$ halkası üzerindeki **dual sayılar** (dual numbers) halkası, $\varepsilon$, $x$'in sınıfı olmak üzere $R[\varepsilon] = R[x]/(x^2)$'dir. Demek ki $\varepsilon^2 = 0$'dır ve her eleman, biricik $a, b \in R$ ile $a + b\varepsilon$'dur.
 
 $I$, bir $A$ halkasının bir nilpotent ideali olsun, yani bir $n \ge 1$ için $I^n = 0$ olsun. O zaman $\operatorname{Spec} A$'ya, $\operatorname{Spec} A/I$ kapalı alt şemasının bir **sonsuz küçük kalınlaştırma**sı (infinitesimal thickening) denir. $I^2 = 0$ ise *birinci mertebeden* bir kalınlaştırmadır.
+:::
+
+::: lean def:aff-thickening
 :::
 
 Nilpotent bir ideal her asal idealin içindedir, dolayısıyla $V(I) = \operatorname{Spec} A$'dır. Bir kapalı alt şemanın ve kalınlaştırmasının noktaları ve açık kümeleri aynıdır; yalnızca fonksiyonları farklıdır. $\operatorname{Spec} k[\varepsilon]$ ve $\operatorname{Spec}\mathbb{Z}/9$ şemaları, $(\varepsilon)$ ve $(3)$ idealleriyle, $\operatorname{Spec} k$ ve $\operatorname{Spec}\mathbb{F}_3$'ün birinci mertebeden kalınlaştırmalarıdır. $\mathbb{Z}/9$ halkası $k[\varepsilon]$ biçiminde değildir. $k$ cismi $\mathbb{F}_3$ kalan sınıfı cismi olurdu ve o zaman $k[\varepsilon]$'da $3 = 0$ olurdu. Ama $\mathbb{Z}/9$'da $3 \ne 0$'dır.

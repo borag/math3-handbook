@@ -1,7 +1,7 @@
 ---
 title: "Denklikler ve çözümler"
 source: content/T5-local-fields/03-hensels-lemma/06-lhen-congruences.md
-source_hash: "64ac0550"
+source_hash: "624efed7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bu kısımda $K$, yerel üreteci $\pi$ olan ve $k$ kalan sınıfı cisminde $q$ 
 
 ::: definition def:lhen-primitive (İlkel sıfırlar)
 Bir $a = (a_1, \dots, a_n) \in \mathcal{O}^n$ noktası, $\max \lvert a_i \rvert = 1$ ise, yani bir $a_i$ bir birimse ilkeldir. $f \in \mathcal{O}[x_1, \dots, x_n]$ bir form, yani derecesi en az $1$ olan homojen bir polinom olsun. $f(a) = 0$ olan ilkel bir $a$ noktasına bir **formun ilkel sıfırı** (primitive zero of a form) denir. $\pi^m$ modülünde bir ilkel sıfır, $f(a) \equiv 0 \pmod{\pi^m}$ olan ilkel bir noktadır.
+:::
+
+::: lean def:lhen-primitive
 :::
 
 Bir formun $K^n$'deki sıfırdan farklı her sıfırı, mutlak değeri en büyük olan bir koordinata bölününce ilkel olur.

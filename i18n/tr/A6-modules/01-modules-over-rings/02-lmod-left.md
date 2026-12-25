@@ -1,7 +1,7 @@
 ---
 title: Herhangi bir halka üzerinde sol modüller
 source: content/A6-modules/01-modules-over-rings/02-lmod-left.md
-source_hash: "463f897c"
+source_hash: "d783ddfa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $R$ bir halka olsun. $R$ üzerinde bir **sol modül** (left module), yani bir so
 2. $(r + s)m = rm + sm$;
 3. $(rs)m = r(sm)$;
 4. $1m = m$.
+:::
+
+::: lean def:lmod-left-module
 :::
 
 Aksiyomlar, kelimesi kelimesine A4, @def:modh-module içindekilerdir. Yeni olan, $rs$ ile $sr$'nin farklı olabilmesidir ve 3. aksiyom sırayı belirler: $rs$ ile etki etmek için önce $s$ ile, sonra $r$ ile etki edin. İşaret kuralları aynı ispatla geçerlidir (A4, @prop:modh-signs). Halkanın bir ada ihtiyacı olduğunda ${}_R M$ yazarız. Aksini söylemedikçe bu kitapta “modül” sol modül demektir.
@@ -42,9 +45,12 @@ $G$ sonlu bir grup ve $k$ bir cisim olsun. **Grup cebiri** (group algebra) $k[G]
 $$ \Bigl(\sum_{g} a_g g\Bigr)\Bigl(\sum_{h} b_h h\Bigr) = \sum_{g, h} a_g b_h \, gh . $$
 :::
 
+::: lean def:lmod-group-algebra
+:::
+
 $G$'nin birim elemanı $k[G]$'nin $1$'idir ve $k$, $k[G]$ içinde $1$'in katları olarak yer alır. $k[G]$'nin birleşme özelliği $G$'ninkinden gelir, dolayısıyla $k[G]$, $k$ üzerinde $|G|$ boyutlu bir halkadır. Ancak ve ancak $G$ değişmeli ise değişmelidir. $C_n = \langle g \rangle$ devirli grubu için $x \mapsto g$ ile verilen $k[x] \to k[C_n]$ dönüşümü örtendir ve çekirdeği $(x^n - 1)$'dir, dolayısıyla $k[C_n] \cong k[x]/(x^n - 1)$.
 
-::: proposition prop:lmod-group-action (Bir grup cebiri üzerindeki modüller)
+::: proposition prop:lmod-group-action (Bir grup cebiri üzerindeki modüller) {lean="none: this library has only the direction from a representation to a module"}
 $G$ sonlu bir grup ve $k$ bir cisim olsun. Bir sol $k[G]$-modül, $k$ üzerinde bir $V$ vektör uzayı ile bir $\rho: G \to \mathrm{GL}(V)$ grup homomorfizmasından oluşan yapıyla aynı şeydir. İki yapı $gv = \rho(g)v$ ve $\bigl(\sum a_g g\bigr)v = \sum a_g \rho(g)v$ ile ilişkilidir.
 :::
 
@@ -79,6 +85,9 @@ $$ \partial X - X \partial = 1 . $$ {#eq:lmod-weyl}
 **Weyl cebiri** (Weyl algebra) $A_1(k)$, $\operatorname{End}_k(k[x])$ halkasının $k$, $X$ ve $\partial$ tarafından üretilen alt halkasıdır. Elemanları, polinom katsayılı $\sum_{i} f_i(x) \partial^i$ diferansiyel operatörleridir ve $k[x]$ bir sol $A_1(k)$-modüldür.
 :::
 
+::: lean def:lmod-weyl-algebra
+:::
+
 Her $\partial$, @eq:lmod-weyl ile sağa taşındığında $X$ ve $\partial$'nin her çarpımı bu biçimi alır.
 
 ::: proposition prop:lmod-weyl-no-finite (Weyl cebiri için küçük modül yoktur)
@@ -87,6 +96,9 @@ $k$ karakteristiği 0 olan bir cisim olsun. Sıfırdan farklı her sol $A_1(k)$-
 
 ::: proof
 $V$, $n$ boyutlu bir modül olsun ve $P$ ile $Q$, $\partial$ ile $X$'in onun üzerinde etki ettiği matrisler olsun. @eq:lmod-weyl gereğince $PQ - QP = I$ olur. $PQ - QP$'nin izi $0$'dır ve $I$'nın izi $n$'dir. Böylece $k$ içinde $n = 0$ olur ve karakteristik 0 olduğundan $n = 0$ bulunur.
+:::
+
+::: lean prop:lmod-weyl-no-finite
 :::
 
 ::: pitfall pit:lmod-order (Çarpanların sırası)

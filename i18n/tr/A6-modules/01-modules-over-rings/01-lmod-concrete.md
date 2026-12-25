@@ -1,7 +1,7 @@
 ---
 title: Tanıdığınız modüller
 source: content/A6-modules/01-modules-over-rings/01-lmod-concrete.md
-source_hash: "232a018b"
+source_hash: "0d27e411"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $n \geq 1$ olsun. Bir $\mathbb{Z}/n$-modül, her $a \in A$ için $na = 0$ olan b
 
 ::: proof
 $A$ bir $\mathbb{Z}/n$-modül ise $\mathbb{Z} \to \mathbb{Z}/n$ üzerinden bir $\mathbb{Z}$-modüldür. Bu yüzden $ka$, $a$'nın $k$-ıncı katıdır ve $na = (n + n\mathbb{Z})a = 0 \cdot a = 0$ olur. Tersine, her $a$ için $na = 0$ ise $ka$ yalnızca $k + n\mathbb{Z}$'ye bağlıdır, çünkü $(k + nt)a = ka + t(na) = ka$. Bu yüzden $(k + n\mathbb{Z})a = ka$ çarpımı iyi tanımlıdır. Modülün dört aksiyomu da $\mathbb{Z}$'nin çarpımı için geçerli oldukları için sağlanır.
+:::
+
+::: lean prop:lmod-zn-modules
 :::
 
 Demek ki $\mathbb{Z}/4 \oplus \mathbb{Z}/2$, $\mathbb{Z}/4$ ve $\mathbb{Z}/8$ üzerinde bir modüldür ama $\mathbb{Z}/2$ üzerinde değildir, çünkü $2 \cdot (1, 0) \neq 0$. Bir $p$ asalı için $\mathbb{Z}/p$ üzerinde bir modül, $\mathbb{F}_p$ cismi üzerinde bir vektör uzayıdır.
@@ -42,7 +45,7 @@ $k = \mathbb{Q}$ ve $V = \mathbb{Q}^2$ alın.
 
 İki değişkenli polinomların $k[x, y]$ halkası yeni bir modül türü verir. İki değişkeni birbiriyle değişmeli olduğu için etkileri de birbiriyle değişmeli olmak zorundadır.
 
-::: proposition prop:lmod-commuting-pairs (k[x, y] üzerinde modüller)
+::: proposition prop:lmod-commuting-pairs (k[x, y] üzerinde modüller) {lean="none: this library has only one direction, and only for part 1"}
 $k$ bir cisim ve $V$, $k$ üzerinde bir vektör uzayı olsun.
 
 1. $V$ üzerinde bir $k[x, y]$-modül yapısı, $XY = YX$ olan bir $X, Y: V \to V$ doğrusal dönüşüm çiftiyle aynı şeydir. Çarpım $f \cdot v = f(X, Y)v$ ile verilir.

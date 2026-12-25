@@ -1,7 +1,7 @@
 ---
 title: "Yeterince değişken"
 source: content/T5-local-fields/10-positive-characteristic/07-lpos-c2.md
-source_hash: "a96d95ea"
+source_hash: "f55fd0b5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Derecesi $d \geq 1$ olan bir *form*, bu dereceden homojen bir polinomdur. Her fo
 
 ::: definition def:lpos-cr ($C_r$ özelliği)
 $r \geq 0$ bir tam sayı olsun. Her $d \geq 1$ için, $k$ üzerinde derecesi $d$ olan ve $d^r$'den çok değişkeni olan her formun $k$'de aşikâr olmayan bir sıfırı varsa $k$ cismine bir **$C_r$ cismi** ($C_r$ field) denir.
+:::
+
+::: lean def:lpos-cr
 :::
 
 $r = 0$ için bu, iki değişkenli her formun aşikâr olmayan bir sıfırı olduğunu söyler ve bu, tam olarak cebirsel kapalı cisimler için geçerlidir. $C_r$ özelliği olan bir cismin $C_{r + 1}$ özelliği de vardır.
@@ -32,9 +35,12 @@ $y \in \mathbb{F}_q$ için $y^{q - 1}$ kuvveti $y \neq 0$ ise $1$, $y = 0$ ise $
 $N(x)$'in derecesi en çok $(q - 1)(d_1 + \dots + d_m) < (q - 1)n$'dir. Demek ki $N(x)$'in her $x_1^{a_1} \cdots x_n^{a_n}$ tek terimlisinde bir $a_j$ üssü $q - 1$'den küçüktür. Tek terimlinin $\mathbb{F}_q^n$ üzerinden toplamı $s_{a_1} \cdots s_{a_n}$ çarpımıdır ve $s_{a_j}$ çarpanı $0$'dır. Demek ki bütün toplam $0$'dır.
 :::
 
+::: lean thm:lpos-chevalley-warning
+:::
+
 Bu, **Chevalley-Warning teoremi**dir (Chevalley-Warning theorem). Onu çoğunlukla formlar için kullanıyoruz.
 
-::: corollary cor:lpos-common-zero (Sonlu bir cisim üzerindeki formlar)
+::: corollary cor:lpos-common-zero (Sonlu bir cisim üzerindeki formlar) {lean="none: this library has the statement only for one form, not for a system of forms"}
 $f_1, \dots, f_m$, $\mathbb{F}_q$ üzerinde formlarsa ve derecelerinin toplamı değişken sayısından küçükse aşikâr olmayan ortak bir sıfırları vardır. Özel olarak $\mathbb{F}_q$ bir $C_1$ cismidir.
 :::
 

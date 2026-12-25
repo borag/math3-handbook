@@ -1,7 +1,7 @@
 ---
 title: Alt gradyanlar
 source: content/C4-optimization/02-convex-functions/05-cvxf-subgradients.md
-source_hash: "af98903a"
+source_hash: "4c5b8ec9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Bölüm 1'in diliyle, $\{ (y, s) : s = f(x) + \langle g, y - x \rangle \}$ hiper
 
 $\partial f(x)$ alt diferansiyeli, her $y$ için bir tane olmak üzere $\mathbb{R}^n$ içindeki kapalı yarı uzayların kesişimidir. Bu yüzden kapalı ve dışbükeydir. Tanım kümesinin bir noktasında boş olabilir: $x \ge 0$ için $f(x) = -\sqrt{x}$ ve $x < 0$ için $+\infty$ olan fonksiyonun $0$ noktasında alt gradyanı yoktur, çünkü küçük $x > 0$ için $-\sqrt{x} \ge gx$ sağlanmaz.
 
-::: theorem thm:cvxf-subgradient-exists (Alt gradyanlar iç noktalarda vardır)
+::: theorem thm:cvxf-subgradient-exists (Alt gradyanlar iç noktalarda vardır) {lean="none: Mathlib has no existence result for subgradients of convex functions"}
 $x$, $\operatorname{dom} f$ kümesinin bir iç noktası olsun. O zaman $\partial f(x)$ boş değildir ve sınırlıdır.
 :::
 
@@ -66,7 +66,7 @@ Bu küme, $C$ kümesinin $x$ noktasındaki normal konisidir ve Bölüm 3 onu inc
 
 ## Alt diferansiyellerin hesabı
 
-::: proposition prop:cvxf-subdifferential-rules (Alt diferansiyel kuralları)
+::: proposition prop:cvxf-subdifferential-rules (Alt diferansiyel kuralları) {lean="none: the sum rule needs a separation argument for subdifferentials that Mathlib does not have"}
 $f_1, f_2$ fonksiyonları tüm $\mathbb{R}^n$ üzerinde dışbükey ve sonlu olsun ve $c > 0$ olsun.
 
 1. $\partial (c f_1)(x) = c \, \partial f_1(x)$.

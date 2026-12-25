@@ -1,7 +1,7 @@
 ---
 title: Bir genişlemenin otomorfizmaları
 source: content/A5-galois-theory/02-splitting-fields/06-splf-automorphisms.md
-source_hash: "5b739ec3"
+source_hash: "6909f572"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Karmaşık eşlenik alma, yani $a + bi \mapsto a - bi$, toplamları ve çarpıml
 
 ::: definition def:splf-automorphism (Bir genişlemenin otomorfizması)
 $L/K$ bir genişleme olsun. Her $c \in K$ için $\sigma(c) = c$ koşulunu sağlayan bir $\sigma \colon L \to L$ cisim izomorfizmasına $L/K$ için bir **genişlemenin otomorfizması** (automorphism of an extension) ya da $L$'nin bir **K-otomorfizma**sı (K-automorphism) denir. $L$'nin K-otomorfizmaları bileşke işlemiyle bir grup oluşturur ve bu grup $\operatorname{Aut}(L/K)$ ile yazılır.
+:::
+
+::: lean def:splf-automorphism
 :::
 
 Birim dönüşüm bir K-otomorfizmadır, iki K-otomorfizmanın bileşkesi $K$'yi sabit bırakır ve bir K-otomorfizmanın tersi de öyledir. Bu yüzden $\operatorname{Aut}(L/K)$, $L$'nin bütün [[automorphism|otomorfizmalarının]] grubunun bir alt grubudur. Bir K-otomorfizma, $K$ üzerinde bir vektör uzayı olarak görülen $L$'nin doğrusal bir dönüşümüdür de, çünkü $\sigma(c\beta) = \sigma(c)\sigma(\beta) = c\,\sigma(\beta)$.
@@ -28,6 +31,9 @@ $\sigma \in \operatorname{Aut}(L/K)$ ve $f \in K[x]$ olsun.
 3. Kısıtlama bileşkeyi korur, bu yüzden bir homomorfizmadır. 2. madde gereğince birebirdir.
 :::
 
+::: lean prop:splf-roots-permuted
+:::
+
 Bu yüzden, derecesi $n$ olan bir polinomun parçalanma cismi için $\operatorname{Aut}(L/K)$, $S_n$'nin bir alt grubuna izomorftur (A3, @def:grp-symmetric-group). Lagrange teoremine göre (A3, @thm:cos-lagrange) mertebesi $n!$'i böler. Sıradaki teorem daha keskin bir sınır verir.
 
 ::: theorem thm:splf-aut-bound (Otomorfizma grubunun mertebesi)
@@ -36,6 +42,9 @@ $L$, $f \in K[x]$ polinomunun $K$ üzerindeki bir parçalanma cismi olsun. O zam
 
 ::: proof
 $K' = K$, $L' = L$ ve $\sigma$ birim dönüşüm alarak @thm:splf-uniqueness uygulanır. $K$'nin birim dönüşümünü genişleten $L \to L$ izomorfizmaları, $\operatorname{Aut}(L/K)$ grubunun elemanlarıdır.
+:::
+
+::: lean thm:splf-aut-bound
 :::
 
 ## Üç grup

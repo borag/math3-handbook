@@ -1,7 +1,7 @@
 ---
 title: "Kan genişlemesi olarak eşlenikler"
 source: content/F6-category-theory/11-kan-extensions/04-kan-adjoints.md
-source_hash: "3f7dd0cc"
+source_hash: "a8225472"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ burada birim $\eta$, kobirim $\varepsilon$'dur.
 
 ::: proof
 $S \colon \mathcal{D} \to \mathcal{E}$ bir funktör, $\alpha \colon A \Rightarrow S F$ olsun. $\beta F \circ A \eta = \alpha$ olan $\beta$ dönüşümü $\beta_Y = S(\varepsilon_Y) \circ \alpha_{G(Y)}$'dir. @thm:adj-unit-counit teoremindeki iki üçgen özdeşliği, bunun @eq:kan-left eşitliğini sağladığını ve bunu sağlayan tek dönüşüm olduğunu gösterir; @exr:kan-prove-adjoints bunu ayrıntısıyla yazar. $A = 1_{\mathcal{C}}$ için bu, @eq:kan-adjoints içindeki birinci yarıdır. İkinci yarı, $G^{\mathrm{op}} \dashv F^{\mathrm{op}}$ eşlenikliği için dual ifadedir.
+:::
+
+::: lean thm:kan-adjoints
 :::
 
 Teoremdeki gibi her $A$ funktörünün koruduğu bir Kan genişlemesine mutlak denir. @eq:kan-adjoints içindeki ikinci yarının bir karşıtı geçerlidir. Bir $G \colon \mathcal{D} \to \mathcal{C}$ funktörünün bir sol eşleniği, ancak ve ancak $\operatorname{Ran}_G 1_{\mathcal{D}}$ var ve $G$ onu koruyor ise vardır ve o zaman sol eşlenik $\operatorname{Ran}_G 1_{\mathcal{D}}$'dir [@maclane1998, Kısım X.7].

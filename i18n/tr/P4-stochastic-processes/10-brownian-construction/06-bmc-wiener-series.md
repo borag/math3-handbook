@@ -1,7 +1,7 @@
 ---
 title: "Wiener serisi"
 source: content/P4-stochastic-processes/10-brownian-construction/06-bmc-wiener-series.md
-source_hash: "991ffda7"
+source_hash: "c68b2547"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Adım 2, bloklar için bir maksimal eşitsizliktir. Bir bloğun varyansı $2^{-n
 Simüle edilmiş tek bir $\xi_0, \xi_1, \ldots$ dizisi için, numpy tohumu $6$ ile, Wiener serisinin (a) $k = 4$, (b) $k = 16$ ve (c) $k = 256$'ya kadarki sinüslerle kısmi toplamları. (a) ve (b)'deki gri yol, (c)'nin toplamıdır. İlk terimler büyük biçimi belirler, sonrakiler ayrıntı ekler.
 :::
 
-::: algorithm alg:bmc-wiener (Hızlı bir sinüs dönüşümüyle kısmi toplamlar)
+::: algorithm alg:bmc-wiener (Hızlı bir sinüs dönüşümüyle kısmi toplamlar) {lean="none: this library has not stated the discrete Fourier transform of the algorithm yet"}
 $j/m$ anlarındaki toplamlar, $\sin(k \pi j / m) = \operatorname{Im} e^{2 \pi i j k / (2m)}$ olduğundan, uzunluğu $2m$ olan tek bir ayrık Fourier dönüşümünün sanal kısımlarıdır. $k \ge 2m$ olan bir terim için $k - 2m$ kullanın, çünkü iki sinüs bütün bu anlarda uyuşur. Dolayısıyla $m$ anda $n$ terim, $n m$ değil, $n + m \log m$ mertebesinde işlem alır. Paketin `fourier` fonksiyonu bilinen özyinelemeli dönüşümdür.
 
 ```go file=examples/P4/brownian/brownian.go region=wiener
@@ -87,9 +87,6 @@ func WienerPath(xi []float64, m int) []float64 {
     return b
 }
 ```
-:::
-
-::: lean alg:bmc-wiener
 :::
 
 ::: example ex:bmc-half-variance (Hâlâ eksik olan varyans)

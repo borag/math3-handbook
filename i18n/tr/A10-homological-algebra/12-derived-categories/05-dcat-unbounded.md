@@ -1,7 +1,7 @@
 ---
 title: "Sınırsız kompleksler"
 source: content/A10-homological-algebra/12-derived-categories/05-dcat-unbounded.md
-source_hash: "de5cf251"
+source_hash: "cb6186d7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Sınırsız kompleksler için projektif terimler yetmez. Gereken şey @prop:dcat
 
 ::: definition def:dcat-k-injective (K-injektif ve K-projektif)
 Bir $I$ kompleksine, her asiklik $N$ kompleksi için $\operatorname{Hom}^\bullet(N, I)$ asiklik ise **K-injektif kompleks** (K-injective complex) denir. Bir $P$ kompleksine, her asiklik $N$ için $\operatorname{Hom}^\bullet(P, N)$ asiklik ise **K-projektif kompleks** (K-projective complex) denir.
+:::
+
+::: lean def:dcat-k-injective
 :::
 
 @thm:chcx-hom-cohomology gereğince bu, her $N \to I$ ya da $P \to N$ morfizmasının $0$'a homotop olduğunu söyler. İki örnek ailemiz vardır. İnjektif nesnelerin alttan sınırlı kompleksleri K-injektiftir (@lem:resl-acyclic-maps), projektif nesnelerin üstten sınırlı kompleksleri de K-projektiftir (@cor:resl-complex-projective).

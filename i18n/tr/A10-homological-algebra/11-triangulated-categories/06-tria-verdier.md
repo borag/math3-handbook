@@ -1,7 +1,7 @@
 ---
 title: "Verdier'nin bölümü"
 source: content/A10-homological-algebra/11-triangulated-categories/06-tria-verdier.md
-source_hash: "4ddae7a0"
+source_hash: "ae498ce4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,11 +12,14 @@ reviewed_by: ""
 Üçgenlenmiş bir $\mathcal{T}$ kategorisinin bir *üçgenlenmiş alt kategorisi* $\mathcal{N}$, $0$'ı içeren ve izomorfizmalar ile $[1]$ ve $[-1]$ kaydırmaları altında kapalı olan bir tam alt kategoridir. Seçkin bir üçgenin ilk iki nesnesini içeriyorsa üçüncüsünü de içerir. $X \oplus Y$'yi içerdiği her durumda $X$'i ve $Y$'yi de içeriyorsa ona **kalın alt kategori** (thick subcategory) denir.
 :::
 
+::: lean def:tria-thick
+:::
+
 O zaman TR2 gereğince, seçkin bir üçgenin herhangi iki nesnesini içeriyorsa üç nesnesini de içerir. Bir $\mathcal{A}$ Abel kategorisi için asiklik kompleksler $\mathsf{K}(\mathcal{A})$'nın kalın bir alt kategorisini oluşturur. Daha genel olarak, @exr:tria-kernel bunu her homolojik funktör için yapar.
 
 $\mathcal{N}$'nin nesnelerini sıfır yapmak istiyoruz. O zaman, üçüncü nesnesi $\mathcal{N}$'de olan morfizmalar, @prop:tria-five gereğince, izomorfizma olmak zorundadır. $S_{\mathcal{N}}$, $N \in \mathcal{N}$ olan bir $X \xrightarrow{s} Y \to N \to X[1]$ seçkin üçgeni bulunan $s\colon X \to Y$ morfizmalarının sınıfı olsun. Asiklik kompleksler için $S_{\mathcal{N}}$, kuazi izomorfizmaların sınıfıdır (@cor:lexh-cone-qis).
 
-::: theorem thm:tria-verdier-quotient (Verdier bölümü)
+::: theorem thm:tria-verdier-quotient (Verdier bölümü) {lean="none: this library has not stated the quotient category and its universal property yet"}
 $\mathcal{N}$, $\mathcal{T}$'nin üçgenlenmiş bir alt kategorisi olsun.
 
 1. $S_{\mathcal{N}}$ bir kesirler hesabına izin verir.

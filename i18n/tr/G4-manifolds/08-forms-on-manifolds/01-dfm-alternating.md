@@ -1,7 +1,7 @@
 ---
 title: Alterne tensörler
 source: content/G4-manifolds/08-forms-on-manifolds/01-dfm-alternating.md
-source_hash: "1440aa47"
+source_hash: "80838d58"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $V$, $n$ boyutlu bir gerçek vektör uzayı olsun. Bölüm 7'de $V$ üzerindeki 
 $V$ üzerinde bir kovaryant $k$-tensör $\alpha$, argümanlarından ikisinin yeri her değiştiğinde işaret değiştiriyorsa bu tensöre **alterne tensör** (alternating tensor) denir:
 $$ \alpha(v_1, \dots, v_i, \dots, v_j, \dots, v_k) = -\alpha(v_1, \dots, v_j, \dots, v_i, \dots, v_k) . $$
 Alterne $k$-tensörler, $T^k(V^*)$ uzayının bir alt uzayı olan $\Lambda^k(V^*)$ uzayını oluşturur. $\Lambda^0(V^*) = \mathbb{R}$ alırız. $k = 1$ için koşul boş olduğundan $\Lambda^1(V^*) = V^*$ olur.
+:::
+
+::: lean def:dfm-alternating-tensor
 :::
 
 Bir alterne tensör, A2'deki anlamda bir alterne dönüşümdür (@def:wedge-alternating): iki argüman eşitse değeri $0$'dır. Gerçekten, $v_i = v_j$ ise yer değiştirme $\alpha = -\alpha$ verir. Tersine, işaret kuralını bulmak için $\alpha(\dots, v + w, \dots, v + w, \dots) = 0$ ifadesini açın. $\{1, \dots, k\}$ kümesinin bir $\sigma$ permütasyonu için, yer değiştirmelerin bir çarpımı şunu verir:
@@ -87,6 +90,9 @@ Bir $v$ vektörü, bir $k$-tensörü bir $(k - 1)$-tensöre dönüştürür: $v$
 $v \in V$ ve $k \ge 1$ için $\alpha \in \Lambda^k(V^*)$ olsun. Şu alterne $(k - 1)$-tensöre $v$ ile $\alpha$'nın **içsel çarpım**ı (interior product) denir:
 $$ (i_v \alpha)(v_1, \dots, v_{k-1}) = \alpha(v, v_1, \dots, v_{k-1}) . $$
 $k = 0$ için $i_v \alpha = 0$ alırız.
+:::
+
+::: lean def:dfm-interior-product
 :::
 
 Kovektörler için @eq:dfm-wedge-det determinantını ilk sütun boyunca açın:

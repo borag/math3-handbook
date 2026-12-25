@@ -1,7 +1,7 @@
 ---
 title: "Modüllerden demetlere"
 source: content/G13-schemes/08-quasi-coherent-sheaves/03-qcoh-tilde.md
-source_hash: "9616243c"
+source_hash: "99359347"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $M$ bir $A$ halkası üzerinde bir modül ve $X = \operatorname{Spec} A$ olsun.
 *Taban üzerinde bir demet.* $D(f)$ kümeleri, $X$'in sonlu kesişimler altında kapalı bir tabanıdır. $D(g) \subseteq D(f)$ ise $f$, $A_g$'de tersinirdir (@lem:aff-basic-inclusion), dolayısıyla $A$-modüllerinin yalnız bir kanonik $M_f \to M_g$ dönüşümü vardır. $D(f) = D(g)$ için bu bir izomorfizmadır ve $\widetilde{M}(D(f)) = M_f$ koyabiliriz. (@eq:aff-values ile değer, $f$ seçilmeden tanımlanır.) $D(f)$, $D(f_1), \dots, D(f_n)$'nin birleşimi olsun. $f_i$'lerin görüntüleri $A_f$'nin birim idealini üretir. Demek ki $A_f$ halkası ve $M_f$ modülü için @thm:aff-exact, bu örtü için demet koşuludur. Her $D(f)$ kuazi kompakttır. @prop:lrs-finite-covers gereğince sonlu örtüler yeter, dolayısıyla taban üzerinde bir demetimiz vardır.
 
 *Genişletme.* @thm:lrs-basis gereğince bu, $X$ üzerinde, biricik bir izomorfizma farkıyla biricik olan ve sapı $\varinjlim_{f \notin \mathfrak{p}} M_f = M_{\mathfrak{p}}$ olan bir demete genişler. Bir $U$ açık kümesi için $U$ üzerindeki bir kesit, $D(f) \subseteq U$'lar için kısıtlamayla uyumlu bir $m_f \in M_f$ elemanları ailesidir. Bir $a \in \mathcal{O}_X(U)$ fonksiyonu onu $a|_{D(f)} \in A_f$ ile çarpar. Bu, $\widetilde{M}$'yi bir $\mathcal{O}_X$-modülü yapar. 2\. maddenin izomorfizması doğrusaldır, çünkü $D(f)$ kümeleri üzerinde doğrusaldır. $f = 1$ ile $\Gamma(X, \widetilde{M}) = M$'yi elde ederiz.
+:::
+
+::: lean thm:qcoh-tilde
 :::
 
 $\widetilde{M}$, **modüle eşlik eden demet**tir (sheaf associated with a module); ona $M$'ye eşlik eden demet deriz. $M = A$ için bu $\mathcal{O}_X$'tir.
@@ -56,6 +59,9 @@ birebir örtendir. Özel olarak $M$ ve $N$ $A$-modülleri için $\operatorname{H
 
 ::: proof
 $u : M \to \Gamma(X, \mathcal{F})$ doğrusal olsun. $\mathcal{F}(D(f))$ üzerinde $f$ fonksiyonu bir birebir eşleme olarak etki eder. Demek ki $u$, $m/f^n \mapsto f^{-n}\, u(m)|_{D(f)}$ olan tam olarak bir $A_f$-doğrusal $M_f \to \mathcal{F}(D(f))$ dönüşümü verir. Bu dönüşümler kısıtlamayla değişmelidir. @thm:lrs-basis teoreminin 3. maddesi gereğince tam olarak bir $\widetilde{M} \to \mathcal{F}$ morfizmasından gelirler ve bu, $D(f)$ kümeleri üzerinde doğrusal olduğundan doğrusaldır.
+:::
+
+::: lean prop:qcoh-tilde-functor
 :::
 
 ::: proposition prop:qcoh-tilde-rules (Bir modülün demeti için kurallar) {lean="none: the proof is long and is left to a later pass"}

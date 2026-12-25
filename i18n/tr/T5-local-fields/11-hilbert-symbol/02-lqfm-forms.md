@@ -1,7 +1,7 @@
 ---
 title: "Bir cisim üzerinde kuadratik formlar"
 source: content/T5-local-fields/11-hilbert-symbol/02-lqfm-forms.md
-source_hash: "5e028318"
+source_hash: "b6ee4dab"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $Q$, $V$ üzerinde dejenere olmayan bir kuadratik form olsun.
 1. $Q$'nun bir *sıfırı*, $Q(x) = 0$ olan bir $x \neq 0$ vektörüdür. Bir sıfırı olan forma **izotrop form** (isotropic form) denir. Hiçbir sıfırı olmayan bir form *anizotroptur*.
 2. Bir $x \in V$ için $Q(x) = a$ ise $Q$, $a \in K^\times$'i *temsil eder*. $K^\times$'in her elemanını temsil eden forma **evrensel form** (universal form) denir.
 3. $H$, $K^2$ üzerindeki $xy$ formu olsun. $H$'nin $m \geq 0$ kopyasının $H^m = H \perp \dots \perp H$ ortogonal toplamına denk olan forma **hiperbolik form** (hyperbolic form) denir.
+:::
+
+::: lean def:lqfm-isotropic
 :::
 
 $H$ formunun matrisinde köşegende $0$, öteki iki konumda $\frac12$ vardır. Demek ki $d(H) = -\frac14 = -1$'dir. $xy = \bigl(\frac{x + y}2\bigr)^2 - \bigl(\frac{x - y}2\bigr)^2$ eşitliğinden $H \cong \langle 1, -1 \rangle$ olduğunu görürüz.

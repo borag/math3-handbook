@@ -1,7 +1,7 @@
 ---
 title: Eski demetlerden yeni demetler
 source: content/G4-manifolds/06-vector-bundles/04-vbd-constructions.md
-source_hash: "abebb3a9"
+source_hash: "a527f6b1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Burada nokta, $\mathbb{R}^k$'nin iç çarpımıdır. Her terim negatif olmayan s
 ::: definition def:vbd-whitney-sum (Whitney toplamı)
 $E$ ve $F$, $M$ üzerinde rankları $k$ ve $l$ olan vektör demetleri olsun. Bunların **Whitney toplamı** (Whitney sum) $E \oplus F$, $p$ noktasındaki lifi $E_p \oplus F_p$ olan demettir. $E$ ile $F$'nin aynı örtüdeki geçiş fonksiyonları $g_{\alpha\beta}$ ve $h_{\alpha\beta}$ ise, $E \oplus F$, rankı $k + l$ olan ve geçiş fonksiyonları şunlar olan demettir:
 $$ \begin{pmatrix} g_{\alpha\beta} & 0 \\ 0 & h_{\alpha\beta} \end{pmatrix} . $$ {#eq:vbd-sum-transition}
+:::
+
+::: lean def:vbd-whitney-sum
 :::
 
 Blok matrisler @eq:vbd-cocycle koşulunu sağlar, çünkü her blok sağlar. Bu yüzden @thm:vbd-cocycle uygulanır. İki demet için her zaman tek bir örtü kullanabiliriz: iki örtünün $U_\alpha \cap V_\beta$ kesişimlerini alın. $\Phi_\alpha \oplus \Psi_\alpha$ aşikârlaştırmaları $E_p \oplus F_p$ ile $\mathbb{R}^k \times \mathbb{R}^l$ uzayını özdeşleştirir ve geçiş fonksiyonları @eq:vbd-sum-transition olur.
@@ -69,6 +72,9 @@ Pürüzsüz bir $f \colon N \to M$ dönüşümü, $M$ üzerindeki bir demeti $N$
 $\pi \colon E \to M$ rankı $k$ olan bir vektör demeti ve $f \colon N \to M$ pürüzsüz bir dönüşüm olsun. **Geri çekme demeti** (pullback bundle)
 $$ f^*E = \{ (q, v) \in N \times E : f(q) = \pi(v) \} , \qquad (q, v) \mapsto q , $$ {#eq:vbd-pullback}
 olarak tanımlanır ve lifi $(f^*E)_q = \{ q \} \times E_{f(q)}$'dir. $E$'nin $(U_\alpha)$ örtüsündeki geçiş fonksiyonları $g_{\alpha\beta}$ ise, $f^*E$ demetinin $(f^{-1}(U_\alpha))$ örtüsündeki geçiş fonksiyonları $g_{\alpha\beta} \circ f$ olur.
+:::
+
+::: lean def:vbd-pullback
 :::
 
 Yerel aşikârlaştırmalar $f^{-1}(U_\alpha)$ üzerinde $(q, v) \mapsto (q, \mathrm{pr}_2 \Phi_\alpha(v))$ dönüşümleridir ve geçiş fonksiyonları $g_{\alpha\beta}(f(q))$'dur. Bunlar bir koçevrim oluşturur, bu yüzden pürüzsüz yapıyı @thm:vbd-cocycle verir. $(q, v) \mapsto v$ dönüşümü, $f$ üzerinde her lifte izomorfizma olan bir $f^*E \to E$ demet homomorfizmasıdır.

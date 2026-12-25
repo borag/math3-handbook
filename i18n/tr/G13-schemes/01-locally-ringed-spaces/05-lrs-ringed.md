@@ -1,7 +1,7 @@
 ---
 title: "Halkalı uzaylar"
 source: content/G13-schemes/01-locally-ringed-spaces/05-lrs-ringed.md
-source_hash: "ffc1ca91"
+source_hash: "69ffb2ad"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bir **halkalı uzay** (ringed space), bir $X$ topolojik uzayı ile $X$ üzerinde
 
 *Halkalı uzayların bir morfizması* $(X, \mathcal{O}_X) \to (Y, \mathcal{O}_Y)$, sürekli bir $f : X \to Y$ dönüşümü ile $Y$ üzerindeki halka demetlerinin şöyle bir morfizmasının oluşturduğu $(f, f^\flat)$ ikilisidir:
 $$ f^\flat : \mathcal{O}_Y \to f_\ast\mathcal{O}_X . $$
+:::
+
+::: lean def:lrs-ringed
 :::
 
 Demek ki her açık $V \subseteq Y$ için bir $f^\flat_V : \mathcal{O}_Y(V) \to \mathcal{O}_X(f^{-1}(V))$ halka homomorfizması vardır ve bunlar kısıtlamalarla değişmelidir. $f^\flat(h)$'yi, $h$'nin $f$ boyunca geri çekmesi olarak düşünürüz. Fonksiyonlar dönüşüm olduğunda bu çoğu zaman $h \circ f$'dir. Genel olarak $f$, $f^\flat$'ı belirlemez.

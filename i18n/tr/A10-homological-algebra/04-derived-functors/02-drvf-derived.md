@@ -1,7 +1,7 @@
 ---
 title: "Türetilmiş funktörler"
 source: content/A10-homological-algebra/04-derived-functors/02-drvf-derived.md
-source_hash: "4af9f025"
+source_hash: "c78d71e4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ R^iF(A) = H^i(F(I)) , $$ {#eq:drvf-right}
 ve bu funktör $a\colon A \to A'$ morfizmasını $H^i(F(\tilde a))$'ya gönderir; burada $\tilde a\colon I \to I'$, $a$'nın seçilen çözülümlere bir kaldırmasıdır.
 :::
 
+::: lean def:drvf-right
+:::
+
 Demek ki ilk adım $A$'yı unutmak ve $I^0 \to I^1 \to I^2 \to \cdots$ kompleksini tutmaktır. @fig:drvf-recipe içindeki resim üç adımı gösterir.
 
 ::: figure fig:drvf-recipe {fig=a10-drvf-recipe width=0.95}
@@ -26,9 +29,12 @@ $F(M) = \{m \in M : 2m = 0\}$ ve $M = \mathbb{Z}$ için tarif. Üstte: $\mathbb{
 $\mathcal{A}$'da yeterince projektif nesne bulunsun. $F$'nin $i$ dereceli sol **türetilmiş funktör**ünün (left derived functor) değeri, $P \to A$ seçilen bir projektif çözülüm olmak üzere $L_iF(A) = H_i(F(P))$'dir; bu funktör $a$'yı, bir $\tilde a\colon P \to P'$ kaldırması için $H_i(F(\tilde a))$'ya gönderir.
 :::
 
+::: lean def:drvf-left
+:::
+
 Bu, ilk tanımın karşıt kategorilerdeki hâlidir, dolayısıyla aşağıdaki her teoremin bir duali vardır. $\mathcal{A}$ üzerindeki kontravaryant bir funktör, $\mathcal{A}^{\mathrm{op}}$ üzerindeki bir funktördür. $\mathcal{A}^{\mathrm{op}}$'taki bir injektif çözülüm, $\mathcal{A}$'daki bir projektif çözülümdür. Demek ki $\operatorname{Hom}(-, N)$ gibi soldan tam kontravaryant bir funktörün sağ türetilmiş funktörleri projektif çözülümlerle bulunur.
 
-::: proposition prop:drvf-independent (Çözülümden bağımsızlık)
+::: proposition prop:drvf-independent (Çözülümden bağımsızlık) {lean="none: this library has not stated that the derived functors do not depend on the resolution yet"}
 $F\colon \mathcal{A} \to \mathcal{B}$ toplamsal olsun ve $\mathcal{A}$'da yeterince injektif nesne bulunsun.
 
 1. $R^iF$ iyi tanımlı bir toplamsal funktördür. Çözülümlerin başka bir seçimi, $1_A$ birim morfizmalarının kaldırmalarından gelen izomorfizmalarla, izomorf bir funktör verir.

@@ -1,7 +1,7 @@
 ---
 title: Modül kategorilerinin denklikleri
 source: content/A6-modules/14-morita-equivalence/02-mrt-equivalences.md
-source_hash: "59ab08fe"
+source_hash: "c6393040"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $R\text{-Mod}$, sol $R$-modüllerinin kategorisini göstersin. Bir $F \colon R\t
 Toplamsal $F \colon R\text{-Mod} \to S\text{-Mod}$ ve $G \colon S\text{-Mod} \to R\text{-Mod}$ funktörleri ile $\eta \colon 1 \to GF$ ve $\varepsilon \colon FG \to 1$ doğal izomorfizmaları varsa $R$ ve $S$ halkaları **Morita denk** (Morita equivalent) halkalardır. O zaman $F$ ve $G$ birer denkliktir. Değişmeli bir $k$ halkası üzerindeki cebirler için, $F$ ve $G$ her dönüşüm kümesi üzerinde $k$-doğrusal seçilebiliyorsa halkalar $k$ üzerinde Morita denktir. Bunu $R \sim S$ ile yazarız.
 :::
 
+::: lean def:mrt-equivalence
+:::
+
 İzomorf halkalar Morita denktir. @thm:mrt-matrix gereğince $R$ ile $M_n(R)$ de Morita denktir. Doğal izomorfizmaların bileşkesi de doğal izomorfizma olduğu için bu bağıntı yansıyan, simetrik ve geçişkendir.
 
 Bir $F$, $G$, $\eta$, $\varepsilon$ denkliği seçin. $f \colon M \to M'$ için $\eta$'nın doğallığı $GF(f) = \eta_{M'} f \eta_M^{-1}$ olduğunu söyler. Bu yüzden $F(f) = 0$ ise $f = 0$ olur ve $F$ her dönüşüm kümesi üzerinde birebirdir. $h \colon FM \to FM'$ için $f = \eta_{M'}^{-1}G(h)\eta_M$ alın. O zaman $GF(f) = G(h)$ olur. $G$ de aynı nedenle, bu kez $\varepsilon$ ile, dönüşümler üzerinde birebirdir. Dolayısıyla $F(f) = h$ olur. Böylece $F$ tam sadıktır: toplamsal olan $\operatorname{Hom}_R(M, M') \to \operatorname{Hom}_S(FM, FM')$ birebir örten eşlemelerini verir. Her $S$-modülü $N$, $\varepsilon_N$ ile $F(GN)$'ye izomorftur.
@@ -24,7 +27,7 @@ Bir $F$, $G$, $\eta$, $\varepsilon$ denkliği seçin. $f \colon M \to M'$ için 
 
 Her $F$ denkliği, özelliği taşıyan modülleri özelliği taşıyan modüllere götürüyorsa, modüllerin bir özelliği Morita değişmezidir.
 
-::: theorem thm:mrt-keeps (Denklikler modül teorisini korur)
+::: theorem thm:mrt-keeps (Denklikler modül teorisini korur) {lean="none: this library has stated only part 1, on injective and surjective maps"}
 $F \colon R\text{-Mod} \to S\text{-Mod}$, yukarıdaki gibi $G$, $\eta$, $\varepsilon$ ile bir denklik olsun ve $f \colon M \to M'$ $R$-doğrusal olsun.
 
 1. $f$, ancak ve ancak $F(f)$ birebir ise birebirdir; $f$, ancak ve ancak $F(f)$ örten ise örtendir.

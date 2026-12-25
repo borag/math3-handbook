@@ -1,7 +1,7 @@
 ---
 title: "Yapı demeti"
 source: content/G13-schemes/02-spectrum-of-a-ring/03-aff-structure-sheaf.md
-source_hash: "137196bc"
+source_hash: "6b75ba0c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $f, g \in A$ olsun. Aşağıdakiler denktir.
 
 ::: proof
 İlk iki koşulun denkliği @exr:prsp-basic-open alıştırmasıdır. $f^n = bg$ ise $A_f$'de $g \cdot b/f^n = 1$'dir. Tersine, $A_f$'de $g \cdot b/f^m = 1$ olsun. O zaman bir $r \ge 0$ için $A$'da $f^r(gb - f^m) = 0$'dır, dolayısıyla $f^{r + m} = f^r b \cdot g$'dir. $r + m = 0$ ise $f$ ile çarpın. Bu, 2. koşuldur.
+:::
+
+::: lean lem:aff-basic-inclusion
 :::
 
 Demek ki bir fonksiyonun $D(f)$ üzerinde, ancak ve ancak orada sıfırı yoksa bir çarpmaya göre tersi vardır. Bu, $f$ harfini hiç kullanmayan bir tanım düşündürür. Bir $U$ temel açık kümesi için
@@ -93,7 +96,7 @@ Her $i$ için $g_i m = \sum_j c_j g_i b_j = \sum_j c_j g_j b_i = b_i$ elde ederi
 
 ## Demet
 
-::: theorem thm:aff-structure-sheaf (Bir spektrumun yapı demeti)
+::: theorem thm:aff-structure-sheaf (Bir spektrumun yapı demeti) {lean="none: this library has not stated the sections over the basic open sets yet"}
 $A$ bir halka ve $X = \operatorname{Spec} A$ olsun.
 
 1. $X$ üzerinde, bütün $f \in A$ için $\mathcal{O}_X(D(f)) = A_f$ olan ve bu halkalar arasındaki kısıtlama dönüşümleri $A$'dan gelen homomorfizmalara uyan bir $\mathcal{O}_X$ halka demeti vardır. Biricik bir izomorfizma farkıyla biriciktir. Özel olarak $\Gamma(X, \mathcal{O}_X) = A$'dır.
@@ -118,6 +121,9 @@ Aynı ispat bir modül için de çalışır. $\mathcal{O}(U)$'nun yerine $M(U)$ 
 @thm:aff-structure-sheaf teoreminin $\mathcal{O}_X$ demetine, $X = \operatorname{Spec} A$ için **spektrumun yapı demeti** (structure sheaf of a spectrum) denir. Bundan sonra $\operatorname{Spec} A$, $(\operatorname{Spec} A, \mathcal{O}_{\operatorname{Spec} A})$ yerel halkalı uzayı demektir. Bir **afin şema** (affine scheme), bir $A$ halkası için $\operatorname{Spec} A$'ya izomorf olan bir yerel halkalı uzaydır. *Afin şemaların bir morfizması*, yerel halkalı uzayların bir morfizmasıdır.
 :::
 
+::: lean def:aff-affine-scheme
+:::
+
 Sıfır halkası, biricik fonksiyonlar halkası sıfır halkası olan boş uzayı verir. Demek ki bu halkayla birlikte boş uzay bir afin şemadır: $\operatorname{Spec} 0 = \varnothing$. Bir $k$ cismi, halkası $k$ olan tek bir nokta verir. İzomorf cisimler izomorf şemalar verir, ama $\operatorname{Spec}\mathbb{Q}$ ile $\operatorname{Spec}\mathbb{R}$, her biri tek bir nokta olduğu hâlde, farklıdır.
 
 ::: proposition prop:aff-basic-affine (Temel açık kümeler afindir)
@@ -128,6 +134,9 @@ $X = \operatorname{Spec} A$ ve $f \in A$ olsun. $(D(f), \mathcal{O}_X|_{D(f)})$ 
 $A \to A_f$ boyunca daraltma, $\operatorname{Spec} A_f$'den $f$'yi içermeyen asalların kümesine, yani $D(f)$'ye bir birebir eşlemedir (@thm:lclz-prime-correspondence). Süreklidir (@prop:prsp-functorial). $f$ tersinir olduğundan $a/f^n$'nin $\operatorname{Spec} A_f$'deki temel açık kümesi $a/1$'inkidir ve görüntüsü $D(a) \cap D(f) = D(af)$'dir; bu bir açık kümedir. Demek ki birebir eşleme bir homeomorfizmadır.
 
 $D(g) \subseteq D(f)$ olan $D(g)$ kümeleri, $D(f)$'nin, kesişimler altında kapalı bir tabanını oluşturur. İki demetin bunun üzerindeki değerleri $\mathcal{O}_X(D(g)) = A_g$ ve $(A_f)_g = A_{fg}$'dir. $D(fg) = D(g)$ olduğundan bunlar @lem:aff-canonical gereğince kanonik olarak izomorftur ve izomorfizmalar kısıtlamalara uyar. @thm:lrs-basis gereğince demetler izomorftur.
+:::
+
+::: lean prop:aff-basic-affine
 :::
 
 ::: pitfall pit:aff-section-formula (Bir açık küme üzerindeki bir fonksiyon bir kesir olmak zorunda değildir)

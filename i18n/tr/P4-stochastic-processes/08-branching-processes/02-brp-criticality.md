@@ -1,7 +1,7 @@
 ---
 title: "Kritiklik"
 source: content/P4-stochastic-processes/08-branching-processes/02-brp-criticality.md
-source_hash: "62b478c9"
+source_hash: "5e30d7cd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Bir dallanma süreci, $m < 1$ ise bir **kritik altı dallanma süreci** (subcrit
 ::: lean def:brp-criticality
 :::
 
-::: theorem thm:brp-criticality (Tükenme ya da sonsuza büyüme)
+::: theorem thm:brp-criticality (Tükenme ya da sonsuza büyüme) {lean="none: this library has only the smallest fixed point, not the process and its extinction"}
 $p_1 < 1$ olsun. Hemen hemen kesin olarak ya bütün büyük $n$'ler için $Z_n = 0$'dır ya da $Z_n \to \infty$'dur. Birinci hâlin olasılığı $q$'dur. Kritik altı ve kritik hâlde $q = 1$'dir. Kritik üstü hâlde $q < 1$'dir.
 :::
 
@@ -35,9 +35,6 @@ $p_1 < 1$ olsun. Hemen hemen kesin olarak ya bütün büyük $n$'ler için $Z_n 
 Zincirin her $k \ge 1$ durumunun geçici olduğunu gösteririz. $p_0 > 0$ ise zincir $k$'den $0$'a tek adımda $p_0^k > 0$ olasılıkla gider ve sonra $k$'ye hiç dönmez. $p_0 = 0$ ise her bireyin en az bir çocuğu vardır, dolayısıyla büyüklükler hiç azalmaz. Zincir $k$'den tek adımda $1 - p_1^k > 0$ olasılıkla ayrılır ve sonra $k$'nin üstünde kalır.
 
 Geçici bir durum, hemen hemen kesin olarak, yalnızca sonlu kez ziyaret edilir (@prop:markov-returns-geometric). İstisna olaylarının $k = 1, 2, \ldots$ üzerinden birleşimini alın. Hemen hemen kesin olarak, her $K$ için zincir $\{1, \ldots, K\}$'de yalnızca sonlu kez bulunur. Hiç $0$ olmazsa, her $K$ için bütün büyük $n$'lerde $Z_n > K$'dir; bu da $Z_n \to \infty$ demektir. Öteki önermeler P1'in @thm:extinction-probability teoremidir.
-:::
-
-::: lean thm:brp-criticality
 :::
 
 Demek ki hiçbir soy, ortalama ne olursa olsun, orta bir büyüklükte sonsuza kadar yaşamaz. Kritik hâlde ortalama büyüklük her kuşakta 1'dir ve soy yine de tükenir: birkaç büyük soy ortalamayı 1'de tutar.

@@ -1,7 +1,7 @@
 ---
 title: "Euler denklemleri"
 source: content/C8-classical-mechanics/06-rigid-bodies/04-rigb-euler.md
-source_hash: "5ddfa8f6"
+source_hash: "18b43415"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Buradan $\mathbf{M}' = -\boldsymbol{\Omega} \times \mathbf{M} = \mathbf{M} \time
 Karşıtı için: aynı $R(0)$ ve $R'(0)$ ile başlayan hareket, @eq:rigb-euler denklemini aynı başlangıçla çözen bir $\boldsymbol{\Omega}$ verir. Çözümlerin biricikliği (@thm:exu-picard-lindelof) gereğince bu, verilen $\boldsymbol{\Omega}$'dır. O zaman iki dönme de $R' = R\hat{\boldsymbol{\Omega}}$ doğrusal denklemini aynı başlangıçla çözer, dolayısıyla eşittir.
 :::
 
+::: lean thm:rigb-euler-equations
+:::
+
 Bunlara **katı cismin Euler denklemleri** (Euler's equations of a rigid body) denir [@euler1765; @arnold1989, §29]. Bu denklemler $R$'yi içermez. Demek ki önce $\boldsymbol{\Omega}$'yı, sonra $R$'yi bulabilirsiniz. @exr:rigb-lagrange-so3 alıştırmasında onları Lagrange denklemlerinden, Noether teoremi olmadan türetirsiniz.
 
 ::: pitfall pit:rigb-sign (İşaret çatıya bağlıdır)
@@ -52,6 +55,9 @@ Bunu @exr:rigb-torque alıştırmasında d'Alembert ilkesinden ispatlarsınız. 
 $I_1, I_2, I_3 > 0$ olsun. Şu fonksiyonlar Euler denklemlerinin ilk integralleridir:
 $$ 2E = I_1\Omega_1^2 + I_2\Omega_2^2 + I_3\Omega_3^2 , \qquad \lvert\mathbf{M}\rvert^2 = I_1^2\Omega_1^2 + I_2^2\Omega_2^2 + I_3^2\Omega_3^2 $$ {#eq:rigb-integrals}
 Bütün çözümler her $t \in \mathbb{R}$ için vardır.
+:::
+
+::: lean prop:rigb-integrals
 :::
 
 İspat @exr:rigb-integrals alıştırmasıdır. $E$'nin değeri $T$ enerjisidir. $\lvert\mathbf{M}\rvert = \lvert\mathbf{M}_s\rvert$ uzunluğu, cismin sabit $\mathbf{M}_s$ vektöründen görebildiği her şeydir, çünkü cisim kendi konumunu bilmez.

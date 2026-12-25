@@ -1,7 +1,7 @@
 ---
 title: "Uçlar ve kouçlar"
 source: content/F6-category-theory/11-kan-extensions/06-kan-coends.md
-source_hash: "dfdbc710"
+source_hash: "6796d95b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ yani $\mathcal{C}^{\mathrm{op}} \times \mathcal{C}$ üzerindeki $(c', c) \mapsto
 
 ::: proof
 Ucun bir elemanı bir $\alpha_c \in \mathcal{D}(F(c), G(c))$ ailesidir. $f \colon c \to c'$ için $H(c, f)$ fonksiyonu $\alpha_c$'yi $G(f) \circ \alpha_c$'ye, $H(f, c')$ de $\alpha_{c'}$'yü $\alpha_{c'} \circ F(f)$'ye gönderir. Demek ki aile üzerindeki koşul $G(f) \circ \alpha_c = \alpha_{c'} \circ F(f)$'dir; bu, $\alpha$'nın doğallığıdır.
+:::
+
+::: lean prop:kan-end-nat
 :::
 
 ## Kouç olarak noktasal formül

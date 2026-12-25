@@ -1,7 +1,7 @@
 ---
 title: "Gauss normu"
 source: content/T5-local-fields/01-absolute-values/07-labs-gauss-norm.md
-source_hash: "24143c49"
+source_hash: "9257e51b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $K$, Arşimetçi olmayan bir değerlemeli cisim ve $r > 0$ olsun.
 3. $r = 1$ için $K(x)$'in kalan sınıfı cismi $k(\bar x)$'tir; burada $k$, $K$'nin kalan sınıfı cismidir ve $\bar x$, $k$ üzerinde aşkındır.
 :::
 
+::: lean thm:labs-gauss-norm
+:::
+
 Bu mutlak değere $r$ yarıçapı için **Gauss normu** (Gauss norm) denir. Yalnızca çarpım kuralı bir fikir gerektirir. $gh$'nin bir katsayısındaki çarpımlar birbirini götürebilir. Bu yüzden, bir çarpımın ötekilerin hepsinden büyük olduğu bir katsayı arıyoruz.
 
 ::: proof
@@ -64,6 +67,9 @@ $K$, Arşimetçi olmayan bir değerlemeli cisim, $g \in \mathcal{O}_K[x]$ monik 
 
 ::: proof
 Monik bir polinomun bir katsayısı $1$'dir, dolayısıyla $\lVert g_1 \rVert \geq 1$ ve $\lVert g_2 \rVert \geq 1$ olur. Çarpım $\lVert g \rVert = 1$'dir. Demek ki her iki norm da $1$'dir.
+:::
+
+::: lean cor:labs-monic-factors
 :::
 
 ::: pitfall pit:labs-max-points (Norm en büyük değer değildir)

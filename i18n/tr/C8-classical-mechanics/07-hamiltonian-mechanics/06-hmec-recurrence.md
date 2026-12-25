@@ -1,7 +1,7 @@
 ---
 title: "Poincaré geri dönüş teoremi"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/06-hmec-recurrence.md
-source_hash: "289c04f8"
+source_hash: "da1ba0ae"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $D \subseteq \mathbb{R}^d$ açık ve sınırlı olsun. $\Phi \colon D \to D$ bir
     $K_i$ yuvarları iç içe ve kompakttır, dolayısıyla ortak bir $y$ noktaları vardır. $i \ge 2$ için $y$ ve $\Phi^{k_i}(y)$'nin ikisi de $K_{i-1}$'dedir, dolayısıyla aralarındaki uzaklık en çok $2/(i - 1)$'dir. Buradan $\Phi^{k_i}(y) \to y$ çıkar. $y \in U$ ve $U$ açık olduğundan, yeterince büyük bütün $i$'ler için $\Phi^{k_i}(y) \in U$'dur.
 :::
 
+::: lean thm:hmec-poincare-recurrence
+:::
+
 $U$ herhangi bir açık küme olduğundan, 2. maddenin $y$ noktaları $D$'de yoğundur. Teorem bütün noktaların geri döndüğünü söylemez. Poincaré daha fazlasını söyledi: $U$'ya yalnızca sonlu kez geri gelen noktalar istisnadır [@poincare1890, §8]. Bu ifade, Jordan ölçülebilir olmayabilen kümeler için bir ölçü gerektirir ve bu ölçü N6'da vardır.
 
 İspat yalnızca hacmi, $V$ sınırını ve $\Phi$'nin sürekli ve birebir olduğunu kullanır. Demek ki bir simit ya da bir silindir üzerinde de, kutunun yerine $D$'yi içeren bir bölgenin hacmiyle, işler.
@@ -46,6 +49,9 @@ $H$, açık bir $P \subseteq \mathbb{R}^{2n}$ kümesi üzerinde, içinde $t$ olm
 
 ::: proof
 $H$ fonksiyonu her hareket boyunca sabittir, dolayısıyla $D$'de başlayan bir hareket $D$'de kalır. @thm:exu-blowup gereğince sonlu bir anda biten bir hareket $P$'nin her kompakt alt kümesinden çıkar. Demek ki akış $D$ üzerinde bütün zamanlar için tanımlıdır ve $\Phi_\tau$, $D$'yi $D$'nin içine gönderir. Birebirdir ve @thm:hmec-liouville gereğince determinantı $1$'dir, çünkü @eq:hmec-symplectic-matrix $(\det X)^2 = 1$ verir ve $\det X$ zamana göre süreklidir ve başlangıçta $1$'dir. Şimdi @thm:hmec-poincare-recurrence uygulanır.
+:::
+
+::: lean cor:hmec-recurrence-energy
 :::
 
 Her iki varsayım da önemlidir. Doğru üzerindeki $H = \frac12p^2$ serbest noktası için $\{H < E\}$ kümeleri sınırlı değildir ve $p > 0$ olan bir durum hiçbir zaman geri gelmez. Sönümlü sarkaçta hacim küçülür ve durgun durumlardan uzaktaki küçük bir açık küme bir daha dönmemek üzere ayrılabilir.

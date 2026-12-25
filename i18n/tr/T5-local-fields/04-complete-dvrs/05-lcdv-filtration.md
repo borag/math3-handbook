@@ -1,14 +1,14 @@
 ---
 title: "Birimlerin filtrasyonu"
 source: content/T5-local-fields/04-complete-dvrs/05-lcdv-filtration.md
-source_hash: "88af8ad0"
+source_hash: "9b822030"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 @prop:lcmp-units gereğince $U_K$'yi biliyorsak $K^\times$'i biliriz. Bölüm 2, $U_K^{(n)} = 1 + \pi^n\mathcal{O}_K$ alt gruplarını tanımladı. $n \geq 1$ için $U_K^{(n)}$'ye $K$'nin $n$-inci **yüksek birim grubu** (higher unit group) deriz. $U_K^{(1)}$'in elemanlarına *esas birimler* denir. $u \neq 1$ olan bir $u \in U_K$'nin düzeyi $v_K(u - 1)$, yani $u \in U_K^{(n)}$ olan en büyük $n$'dir.
 
-::: proposition prop:lcdv-filtration (Filtrasyonun bölüm grupları)
+::: proposition prop:lcdv-filtration (Filtrasyonun bölüm grupları) {lean="none: this library has stated only part 1, on the first quotient"}
 1. İndirgeme bir $U_K/U_K^{(1)} \cong k^\times$ izomorfizması verir.
 2. $n \geq 1$ için $1 + \pi^nx \mapsto \bar x$ dönüşümü, $U_K^{(n)}/U_K^{(n + 1)}$ ile toplamsal $k$ grubu arasında bir izomorfizma verir.
 3. $k$'nin $q$ elemanı varsa $n \geq 1$ için $U_K^{(n)}$'nin $U_K$'deki indeksi $(q - 1)q^{n - 1}$'dir.

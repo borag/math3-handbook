@@ -1,7 +1,7 @@
 ---
 title: Dual aracılığıyla çözülen iki problem
 source: content/C4-optimization/04-lagrange-duality/07-ldual-applications.md
-source_hash: "8eee3b31"
+source_hash: "054a4063"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ burada değişkenler $w \in \mathbb{R}^n$ ve $\beta \in \mathbb{R}$'dir. Yeni bi
 
 Problem, $n + 1$ değişkenli ve $N$ kısıtlı dışbükey kuadratik bir programdır. Nokta sayısı $N$ çoğu zaman $n$'den çok büyüktür ve noktalar duale yalnızca iç çarpımları yoluyla girer.
 
-::: proposition prop:ldual-svm-dual (SVM'nin duali)
+::: proposition prop:ldual-svm-dual (SVM'nin duali) {lean="none: the computation of the dual and the existence of optimal points need strong duality, which Mathlib does not have"}
 @eq:ldual-svm probleminin duali şudur:
 $$ \text{maksimize edin: } \sum_k \lambda_k - \frac12 \Big\lVert \sum_k \lambda_k y_k a_k \Big\rVert^2 \quad \text{kısıtlar:} \quad \lambda \ge 0 , \quad \sum_k \lambda_k y_k = 0 . $$ {#eq:ldual-svm-dual}
 İki sınıf da boş değilse ve bir hiperdüzlem onları kesin olarak ayırıyorsa, iki problemin de optimal noktaları vardır, değerleri eşittir ve $w^* = \sum_k \lambda^*_k y_k a_k$ olur.
@@ -32,7 +32,7 @@ $$ \tfrac12 \lVert w \rVert^2 + \sum_k \lambda_k \big( 1 - y_k (\langle w, a_k \
 $\beta$'li terim yalnızca $\sum_k \lambda_k y_k = 0$ iken alttan sınırlıdır. $w$'li kısmın minimumu $w = \sum_k \lambda_k y_k a_k$ noktasındadır ve orada değeri $-\frac12 \lVert w \rVert^2$ olur. Bu, @eq:ldual-svm-dual problemini verir. Ölçeklenmiş kesin bir ayırıcı, bir $(w, \beta)$ ile kısıtları sağlar. O zaman $(2w, 2\beta)$ kısıtları kesin olarak sağlar ve bu bir Slater noktasıdır. Amaç fonksiyonu $0$ ile alttan sınırlıdır, bu yüzden @thm:ldual-strong-duality değerlerin eşitliğini ve dual optimal bir $\lambda^*$ verir. Primal problemin bir minimum noktası vardır. $+1$ etiketli bir nokta $\beta$'yı $1 - \langle w, a_k \rangle$ ile alttan, $-1$ etiketli bir nokta $-1 - \langle w, a_k \rangle$ ile üstten sınırlar. Bu yüzden bir olurlu $(w_0, \beta_0)$ için $\lVert w \rVert \le \lVert w_0 \rVert$ koşulunu sağlayan olurlu noktalar kompakt bir küme oluşturur ve amaç fonksiyonunun bu kümede bir minimumu vardır. @prop:ldual-kkt-gap gereğince Lagrange fonksiyonunun $w$'ye göre gradyanı $(w^*, \lambda^*)$ noktasında sıfırdır ve bu, $w^*$ için verilen formüldür.
 :::
 
-::: proposition prop:ldual-support-vectors (Destek vektörleri)
+::: proposition prop:ldual-support-vectors (Destek vektörleri) {lean="none: the proof needs strong duality for this problem, which Mathlib does not have"}
 $(w^*, \beta^*)$, @eq:ldual-svm problemini, $\lambda^*$ de @eq:ldual-svm-dual problemini çözsün. $\lambda^*_k > 0$ ise $y_k (\langle w^*, a_k \rangle + \beta^*) = 1$'dir, yani $a_k$ şeridin kenarındadır ve $\beta^* = y_k - \langle w^*, a_k \rangle$'dir.
 :::
 
@@ -60,7 +60,7 @@ Yeni değişkenler duali tek bir yerde değiştirir. $\eta_k \ge 0$, $\xi_k \ge 
 
 Dualde tek bir denklem ve bir kutu vardır; bu da her seferinde iki çarpanı değiştirmeyi akla getirir. $\lambda_i$'yi $y_i t$ kadar, $\lambda_j$'yi $-y_j t$ kadar kaydırın. Bu, $\sum_k \lambda_k y_k$ değerini sabit tutar ve $w$, $t (a_i - a_j)$ kadar kayar. Bu doğru boyunca dual amaç fonksiyonu, ikinci türevi $-\lVert a_i - a_j \rVert^2$ olan, $t$'nin içbükey kuadratik bir fonksiyonudur. Bu yüzden en iyi $t$ bir formülle bulunur ve kutuya göre kırpılır. Bu, J. Platt'ın *ardışık minimal optimizasyon* denen yöntemidir. Burada bütün çiftler sırayla alınır [@platt1998].
 
-::: algorithm alg:ldual-svm-coordinate (SVM duali için çiftli koordinat artırma)
+::: algorithm alg:ldual-svm-coordinate (SVM duali için çiftli koordinat artırma) {lean="none: the routine is an iterative method on floating point numbers with a tolerance, and Mathlib has no specification for its output"}
 Girdi: $a_k$ noktaları, $y_k$ etiketleri, $C$ sınırı (ya da $+\infty$), bir tolerans.
 1. $\lambda \leftarrow 0$, $w \leftarrow 0$
 2. $a_i \ne a_j$ olan her $i \ne j$ çifti için:
@@ -100,7 +100,7 @@ $$ \text{maksimize edin: } H(p) \quad \text{kısıtlar:} \quad p \in \Delta_N , 
 $-H$ fonksiyonu, dışbükey $p_k \log p_k$ fonksiyonlarının toplamı olarak dışbükeydir. Şunları tanımlayın:
 $$ Z(\theta) = \sum_k e^{\langle \theta, f_k \rangle} , \qquad p_\theta(k) = \frac{e^{\langle \theta, f_k \rangle}}{Z(\theta)} , \qquad \theta \in \mathbb{R}^d . $$
 
-::: proposition prop:ldual-max-entropy (Dual aracılığıyla en büyük entropi)
+::: proposition prop:ldual-max-entropy (Dual aracılığıyla en büyük entropi) {lean="none: Mathlib has no maximum entropy result for exponential families, and the proof needs long gradient computations"}
 Ortalamaları $m$ olan her $p$ dağılımı ve her $\theta$ için şu sağlanır:
 $$ H(p) \le \log Z(\theta) - \langle \theta, m \rangle . $$ {#eq:ldual-entropy-bound}
 $\theta^*$, $\phi(\theta) = \log Z(\theta) - \langle \theta, m \rangle$ dışbükey fonksiyonunu minimize ederse $p_{\theta^*}$ dağılımının ortalamaları $m$'dir ve bu dağılım @eq:ldual-max-entropy probleminin tek çözümüdür.
@@ -116,7 +116,7 @@ $\log Z$ fonksiyonu, $\theta$'nın doğrusal fonksiyonlarının log-sum-exp'idir
 
 @eq:ldual-entropy-bound sınırı zayıf dualitedir ve $\phi$, dual fonksiyonun negatifidir. Ortalamalar için $-\theta$ çarpanını, $\sum_k p_k = 1$ için en iyi çarpanı alın. O zaman Lagrange fonksiyonunun infimumu $\langle \theta, m \rangle - \log Z(\theta)$ olur (@exr:ldual-die). Primal problemin $N$ bilinmeyeni vardır, dualin yalnızca $d$ tanesi. Cevap bir Gibbs dağılımı biçimindedir: özelliklerin doğrusal bir fonksiyonunun üstelidir. @exr:kkt-entropy bunu KKT koşullarından bulmuştu. Dual pürüzsüz ve dışbükeydir ve Hesse matrisi $p_\theta$ altında özelliklerin kovaryans matrisidir, bu yüzden Newton yöntemi ona uygundur.
 
-::: algorithm alg:ldual-max-entropy (Dual üzerinde Newton yöntemiyle en büyük entropi)
+::: algorithm alg:ldual-max-entropy (Dual üzerinde Newton yöntemiyle en büyük entropi) {lean="none: the routine is an iterative Newton method on floating point numbers, and Mathlib has no specification for its output"}
 Girdi: $f_1, \dots, f_N \in \mathbb{R}^d$ özellikleri, $m$ ortalamaları, bir tolerans.
 1. $\theta \leftarrow 0$
 2. $p_\theta$'yı, $g = \sum_k p_\theta(k) f_k - m$ gradyanını ve $\bar f = g + m$ olmak üzere $H = \sum_k p_\theta(k) (f_k - \bar f)(f_k - \bar f)^{\mathsf T}$ kovaryansını hesaplayın

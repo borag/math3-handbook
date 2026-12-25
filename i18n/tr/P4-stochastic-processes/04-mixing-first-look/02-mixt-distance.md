@@ -1,7 +1,7 @@
 ---
 title: "Durağanlığa uzaklık"
 source: content/P4-stochastic-processes/04-mixing-first-look/02-mixt-distance.md
-source_hash: "eabdd797"
+source_hash: "7603d8fc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $x$ başlangıcından $X_t$'nin dağılımı için $P^t(x, \cdot)$ yazarız ve �
 $$ d(t) = \max_{x \in S} d_{TV}(P^t(x, \cdot), \pi) , \qquad \bar d(t) = \max_{x, y \in S} d_{TV}(P^t(x, \cdot), P^t(y, \cdot)) . $$ {#eq:mixt-d}
 Birincisi istediğimiz niceliktir. İkincisi iki başlangıcı karşılaştırır, $\pi$'den söz etmez ve cebiri daha iyidir.
 
-::: proposition prop:mixt-submultiplicative (İki uzaklık)
+::: proposition prop:mixt-submultiplicative (İki uzaklık) {lean="none: this library has only that the distance does not increase in time"}
 Bütün $s, t \ge 0$ için:
 
 1. $d(t) \le \bar d(t) \le 2 d(t)$;
@@ -34,9 +34,6 @@ $$ d_{TV}(\mu P^t, \nu P^t) \le d_{TV}(\mu, \nu) \, \bar d(t) . $$ {#eq:mixt-con
 Bu, $\delta = 0$ için de geçerlidir. $\mu = P^s(x, \cdot)$ ve $\nu = P^s(y, \cdot)$ ile ikinci iddiadır.
 
 3. @eq:mixt-contraction içinde $\mu = P^s(x, \cdot)$ ve $\nu = \pi$ alın. $\pi P^t = \pi$ olduğundan bu, $d(s + t) \le d(s) \, \bar d(t)$ verir. $\bar d(1) \le 1$ ile tek adımlık hâl birinci iddiadır.
-:::
-
-::: lean prop:mixt-submultiplicative
 :::
 
 Bir zincirin hızını tek bir sayının betimlemesinin nedeni 2. maddedir. Bir $s$ için $\bar d(s) \le e^{-1}$ ise her $k$ için $\bar d(ks) \le e^{-k}$'dir. Demek ki $s$ anından sonra uzaklık, $s$ adımlık her dönemde en az $e$ çarpanıyla küçülür.

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A5-galois-theory/06-galois-fundamental-theorem/exercises.md
-source_hash: "842d3505"
+source_hash: "3a0a23c2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ example (K L : Type*) [Field K] [Field L] [Algebra K L] [FiniteDimensional K L]
     Nat.card (L ≃ₐ[K] L) = 6 := by
   sorry
 ```
+:::
+
+::: lean exr:ftgt-lean-card-aut
 :::
 
 ::: exercise exr:ftgt-dedekind-embeddings {level=3}

@@ -1,7 +1,7 @@
 ---
 title: "Sayfalar"
 source: content/A10-homological-algebra/08-spectral-sequences/02-spsq-pages.md
-source_hash: "0ecf7f68"
+source_hash: "a2c2aefe"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ d_r\colon E_r^{p,q} \to E_r^{p+r,\,q-r+1} $$ {#eq:spsq-bidegree}
 $$ E_{r+1}^{p,q} \cong \ker\left( d_r\colon E_r^{p,q} \to E_r^{p+r,\,q-r+1} \right) \big/ \operatorname{im}\left( d_r\colon E_r^{p-r,\,q+r-1} \to E_r^{p,q} \right) . $$ {#eq:spsq-next-page}
 
 Spektral dizilerin bir $f\colon E \to E'$ *morfizması*, $d_r$'lerle değişmeli olan $f_r\colon E_r^{p,q} \to E_r'^{p,q}$ morfizmalarının, $f_{r+1}$, $f_r$'nin kohomoloji üzerinde indüklediği morfizma olacak biçimde bir ailesidir.
+:::
+
+::: lean def:spsq-spectral-sequence
 :::
 
 Demek ki $d_r$ sağa $r$ adım ve aşağı $r - 1$ adım gider ve toplam dereceyi $1$ artırır. @fig:spsq-arrows ilk dört sayfayı gösterir. Bir sayfa, diferansiyeliyle birlikte, sıradaki sayfayı belirler, ama sıradaki diferansiyeli belirlemez. Diferansiyeller her sayfada yeni bilgidir ve işin zor kısmıdır. 3\. maddedeki izomorfizmalar verinin parçasıdır ve onları eşitlik olarak kullanırız.

@@ -1,7 +1,7 @@
 ---
 title: "Zamanla değişen hızlar"
 source: content/P4-stochastic-processes/05-poisson-processes/06-ppp-nonhomogeneous.md
-source_hash: "eca71cec"
+source_hash: "3ddb7ba6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Sabit $r$ hızı için logaritma $n \ln r - r (b - a)$'dır ve en büyük değer
 $$ \ell(c) = n_1 \ln \frac{n_1}{c - a} + n_2 \ln \frac{n_2}{b - c} - n . $$ {#eq:ppp-profile}
 Komşu iki nokta arasında $n_1$ ve $n_2$ değişmez ve $\ell$, $-\ln$ konveks olduğundan, $c$'ye göre konvekstir. Demek ki en büyük değeri boşluğun bir ucundadır ve yalnızca $x_i$ noktalarını, bir kez $x_i$ değişimden önce, bir kez de sonra sayılarak, denememiz gerekir.
 
-::: algorithm alg:ppp-changepoint (Tek değişimli bir hızı uydurmak)
+::: algorithm alg:ppp-changepoint (Tek değişimli bir hızı uydurmak) {lean="none: this library has not stated the loop over the change times yet"}
 ```go file=examples/P4/pointproc/pointproc.go region=changepoint
 // TwoLevel is a fitted rate with the value R1 on [a, C) and R2 on [C, b].
 type TwoLevel struct {
@@ -69,9 +69,6 @@ func FitTwoLevel(x []float64, a, b float64) TwoLevel {
     return best
 }
 ```
-:::
-
-::: lean alg:ppp-changepoint
 :::
 
 ::: example ex:ppp-coal (Kömür madenleri ne zaman daha güvenli oldu?)

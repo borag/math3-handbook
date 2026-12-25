@@ -1,7 +1,7 @@
 ---
 title: Jacobson radikali
 source: content/A6-modules/12-jacobson-radical/01-jrad-radical.md
-source_hash: "79cba4ea"
+source_hash: "ddc6787e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,13 +18,16 @@ $\mathbb{Z}/72$'nin $72$ elemanı, her biri $12$ elemanlı altı satırda göste
 Bir $R$ halkasının **Jacobson radikali** (Jacobson radical) $J(R)$, $R$'nin bütün maksimal sol ideallerinin kesişimidir.
 :::
 
+::: lean def:jrad-jacobson-radical
+:::
+
 $R \neq 0$ ise $R$, basit bölüm modülü $R/\mathfrak{m}$ olan devirli bir modüldür (@cor:ssm-simple-quotient). Dolayısıyla $R$'nin bir $\mathfrak{m}$ maksimal sol ideali vardır ve $J(R) \neq R$ olur. Tanım sol idealleri kullanır. Aşağıda maksimal sağ ideallerin aynı kümeyi verdiğini ve $J(R)$'nin iki yanlı bir ideal olduğunu göstereceğiz.
 
 ## Radikalin betimlemeleri
 
 Bir $S$ sol modülü için $\operatorname{Ann}(S) = \{ r \in R : rS = 0 \}$ sıfırlayanı iki yanlı bir idealdir: $rS = 0$ ise $(ar)S = 0$ ve $(ra)S \subseteq rS = 0$ olur.
 
-::: theorem thm:jrad-characterizations (Radikalin karakterizasyonları)
+::: theorem thm:jrad-characterizations (Radikalin karakterizasyonları) {lean="none: this library has only the equivalence of conditions 1 and 3"}
 Bir $R$ halkasındaki $x$ için aşağıdakiler denktir.
 
 1. $x \in J(R)$.
@@ -56,7 +59,7 @@ $\mathbb{Z}/72$ içinde basit modüller $\mathbb{Z}/2$ ve $\mathbb{Z}/3$'tür ve
 
 ## Tersinir elemanlar ve nilpotent elemanlar
 
-::: proposition prop:jrad-unit-criterion (Radikal modülünde tersinir elemanlar)
+::: proposition prop:jrad-unit-criterion (Radikal modülünde tersinir elemanlar) {lean="none: this library has not stated the test in the quotient by the radical yet"}
 $R$ bir halka olsun.
 
 1. $x \in R$ nilpotent ise $1 - x$ tersinir elemandır.
@@ -77,6 +80,9 @@ $f : R \to R'$ örten bir halka homomorfizması olsun. O zaman $f(J(R)) \subsete
 
 ::: proof
 $\mathfrak{m}'$, $R'$'nün maksimal bir sol ideali ise $R/f^{-1}(\mathfrak{m}') \cong R'/\mathfrak{m}'$ basittir, dolayısıyla $f^{-1}(\mathfrak{m}')$ maksimal bir sol idealdir. Bu ideal $J(R)$'yi içerir, yani $f(J(R)) \subseteq \mathfrak{m}'$ olur. İkinci ifade için, $R/I$'nın maksimal sol idealleri, $R$ içinde maksimal olan $\mathfrak{m}$ sol idealleri için $\mathfrak{m}/I$ biçimindeki sol ideallerdir (@thm:modh-isomorphism-theorems). Her $\mathfrak{m}$ ideali $I$'yı içerir, dolayısıyla $\mathfrak{m}/I$ ideallerinin kesişimi $J(R)/I$ olur.
+:::
+
+::: lean prop:jrad-quotient
 :::
 
 ::: check chk:jrad-radical

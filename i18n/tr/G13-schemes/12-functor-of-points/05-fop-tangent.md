@@ -1,7 +1,7 @@
 ---
 title: "Teğet uzaylar"
 source: content/G13-schemes/12-functor-of-points/05-fop-tangent.md
-source_hash: "1e91a23d"
+source_hash: "8167b8a2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $k$ bir cisim ve $F$, $k$-cebirlerinden kümelere giden bir kovaryant funktör, 
 ::: definition def:fop-tangent (Bir funktörün teğet uzayı)
 $x \in F(k)$ olsun. $F$'nin $x$'teki teğet uzayı, yani **funktörün teğet uzayı** (tangent space of a functor), şu kümedir:
 $$ T_xF = \{ v \in F(k[\varepsilon]) : v \mapsto x \text{, şu dönüşüm altında: } \varepsilon \mapsto 0 \} . $$ {#eq:fop-tangent}
+:::
+
+::: lean def:fop-tangent
 :::
 
 Vektör uzayı yapısı nereden gelir? $c \in k$ için $\varepsilon \mapsto c\varepsilon$ homomorfizması bir $T_xF \to T_xF$ dönüşümü, yani $c$ ile çarpmayı verir. Toplamlar için, $\varepsilon_1^2 = \varepsilon_1\varepsilon_2 = \varepsilon_2^2 = 0$ olan $D = k[\varepsilon_1, \varepsilon_2]$ halkasına ihtiyacımız vardır. Her $v, w \in T_xF$ vektör ikilisinin, $\varepsilon_2 \mapsto 0$ için $v$ ve $\varepsilon_1 \mapsto 0$ için $w$ olmak üzere, $F(D)$'nin yalnız bir elemanından geldiğini varsayalım. O zaman $v + w$, bu elemanın $\varepsilon_1, \varepsilon_2 \mapsto \varepsilon$ altındaki görüntüsüdür. Şemalar için bu koşul geçerlidir.

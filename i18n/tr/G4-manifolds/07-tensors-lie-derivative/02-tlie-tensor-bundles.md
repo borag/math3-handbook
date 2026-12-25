@@ -1,7 +1,7 @@
 ---
 title: Tensör demetleri
 source: content/G4-manifolds/07-tensors-lie-derivative/02-tlie-tensor-bundles.md
-source_hash: "d8a968ae"
+source_hash: "ca7127b1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $k = 1$ için bu, kovektörler için @eq:tgt-covector-change kuralının öbür 
 
 ::: definition def:tlie-tensor-field (Tensör alanı)
 $M$ üzerinde $k$. mertebeden bir kovaryant **tensör alanı** (tensor field), $T^kT^*M$ demetinin bir $A$ kesitidir: her $p$ noktasına, $T_pM$ üzerinde bir $k$-tensör $A_p$ karşılık getirir. $M \to T^kT^*M$ dönüşümü olarak pürüzsüzse pürüzsüzdür ve her $A_p$ simetrikse simetriktir.
+:::
+
+::: lean def:tlie-tensor-field
 :::
 
 Bir haritada bir tensör alanı şöyledir:

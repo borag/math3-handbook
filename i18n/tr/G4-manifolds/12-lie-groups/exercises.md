@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G4-manifolds/12-lie-groups/exercises.md
-source_hash: "b9446200"
+source_hash: "72604282"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -132,4 +132,7 @@ example : ContMDiff (𝓡 1) (𝓡 1) ω (fun z : Circle => z⁻¹) := by
 example (w : Circle) : ContMDiff (𝓡 1) (𝓡 1) ω (fun z : Circle => w * z) := by
   sorry
 ```
+:::
+
+::: lean exr:lgp-lean
 :::

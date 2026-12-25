@@ -1,7 +1,7 @@
 ---
 title: Lie grupları
 source: content/G4-manifolds/12-lie-groups/01-lgp-lie-groups.md
-source_hash: "65f1fbed"
+source_hash: "e7e46638"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $S^1 = \{ z \in \mathbb{C} : |z| = 1 \}$ birim çemberi hem bir manifolddur hem 
 
 ::: definition def:lgp-lie-group (Lie grubu)
 Çarpma $m \colon G \times G \to G$, $m(g, h) = gh$, ve ters alma $i \colon G \to G$, $i(g) = g^{-1}$, pürüzsüz dönüşümler olacak biçimde pürüzsüz bir manifold yapısı taşıyan bir $G$ grubuna **Lie grubu** (Lie group) denir.
+:::
+
+::: lean def:lgp-lie-group
 :::
 
 Pürüzsüz dönüşümler sürekli olduğundan, bir Lie grubu @def:spq-topological-group anlamında bir topolojik gruptur. Birim elemanı $e$ ile gösteririz. İki koşul birlikte kontrol edilebilir. $(g, h) \mapsto gh^{-1}$ pürüzsüz ise, $g \mapsto g^{-1}$ bunun $\{ e \} \times G$ üzerine kısıtlaması olarak pürüzsüzdür ve $gh = g (h^{-1})^{-1}$ pürüzsüz dönüşümlerin bileşkesidir.
@@ -44,6 +47,9 @@ Bir Lie grubunda her eleman, çarpma yoluyla bütün grubu yerinden oynatır.
 
 ::: definition def:lgp-left-translation (Sol öteleme)
 $g \in G$ için $g$ ile sol öteleme, $L_g \colon G \to G$, $L_g(h) = gh$ dönüşümüdür ve sağ öteleme $R_g(h) = hg$'dir.
+:::
+
+::: lean def:lgp-left-translation
 :::
 
 $L_g$ dönüşümü, $h \mapsto (g, h)$ ile $m$'nin bileşkesi olarak pürüzsüzdür. Pürüzsüz tersi $L_{g^{-1}}$'dir, dolayısıyla bir difeomorfizmadır ve $L_g \circ L_h = L_{gh}$. $e$'yi $g$'ye gönderir, bu yüzden diferansiyeli $d(L_g)_e \colon T_eG \to T_gG$ doğrusal bir izomorfizmadır. Ötelemeler, bir Lie grubunun her noktasının yakınında aynı görünmesini sağlar.

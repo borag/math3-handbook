@@ -1,7 +1,7 @@
 ---
 title: "Alt gruplar"
 source: content/A10-homological-algebra/06-group-cohomology/06-grco-subgroups.md
-source_hash: "760c08b8"
+source_hash: "a2de1ed8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Birinci izomorfizma, $H$'ye kısıtlama ve ardından $H$-modüllerinin $\varphi 
 
 ::: proof
 $P \to \mathbb{Z}$, $\mathbb{Z}[G]$ üzerinde bir projektif çözülüm olsun. $\Phi \in \operatorname{Hom}_G(P_n, \operatorname{Coind}_H^GB)$'ye $\Psi(p) = \Phi(p)(1)$'i karşılık getirin. Bu $H$-doğrusaldır, çünkü $\Phi(hp)(1) = (h\Phi(p))(1) = \Phi(p)(h) = h\Phi(p)(1)$'dir. Tersine, $\Psi$, $H$-doğrusal olsun ve $\Phi(p)(x) = \Psi(xp)$ koyun. O zaman $\Phi(p)(hx) = h\Phi(p)(x)$ ve $\Phi(gp)(x) = \Psi(xgp) = (g\Phi(p))(x)$'tir. İki karşılık getirme birbirinin tersidir, çünkü $\Phi(p)(x) = (x\Phi(p))(1) = \Phi(xp)(1)$'dir. Diferansiyellerle değişmelidirler. Demek ki $\operatorname{Hom}_G(P, \operatorname{Coind}_H^GB)$ ve $\operatorname{Hom}_H(P, B)$ kompleksleri izomorftur ve izomorfizma son iddiadaki izomorfizmadır. Homoloji için $P \otimes_G (\mathbb{Z}[G] \otimes_H B) = P \otimes_H B$'dir.
+:::
+
+::: lean thm:grco-shapiro
 :::
 
 ::: corollary cor:grco-coinduced-acyclic (Koindüklenmiş modüller asikliktir) {lean="none: the proof is long and is left to a later pass"}

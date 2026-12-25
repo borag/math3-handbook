@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G13-schemes/04-fibre-products/exercises.md
-source_hash: "13cd41d3"
+source_hash: "5d32b3ef"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -98,6 +98,9 @@ $K$ ve $L$, $k$'nin, aşkınlık dereceleri sonlu ya da sonsuz $m$ ve $n$ olan g
 
 ::: exercise exr:fpr-lean {level=2 lean=true}
 @lem:fpr-affine lemmasını Lean'de ifade edin ve ispatlayın. Mathlib, tensör çarpımının değişmeli halkaların bir ileri itmesi olduğunu bilir.
+:::
+
+::: lean exr:fpr-lean
 :::
 
 ## Konuşalım

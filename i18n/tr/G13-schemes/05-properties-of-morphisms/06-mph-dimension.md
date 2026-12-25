@@ -1,7 +1,7 @@
 ---
 title: "Boyut"
 source: content/G13-schemes/05-properties-of-morphisms/06-mph-dimension.md
-source_hash: "05c80903"
+source_hash: "135a3c00"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Düzlemde nokta, eğri, düzlem gibi zincirler vardır. Adımların sayısı $2$
 $X$ bir şema olsun. $X$'in indirgenemez kapalı alt kümelerinin bir $Z_0 \subsetneq Z_1 \subsetneq \dots \subsetneq Z_n$ zincirinin var olduğu $n$ sayılarının $\dim X$ supremumuna $X$ için **şemanın boyutu** (dimension of a scheme) denir. $\dim\varnothing = -\infty$ koyarız.
 
 $Z \subseteq X$ indirgenemez kapalı bir alt küme olsun. $Z_0 = Z$ olan böyle bir zincirin var olduğu $n$'lerin $\operatorname{codim}(Z, X)$ supremumuna $Z$'nin $X$'teki koboyutu, yani **kapalı alt kümenin koboyutu** (codimension of a closed subset) denir.
+:::
+
+::: lean def:mph-dimension
 :::
 
 ::: proposition prop:mph-dimension-local (Boyut ve yerel halkalar) {lean="none: the proof is long and is left to a later pass"}

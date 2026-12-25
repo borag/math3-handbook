@@ -1,7 +1,7 @@
 ---
 title: "Tutarlılık ve monoidal funktörler"
 source: content/F6-category-theory/10-monoidal-closed/03-mcc-coherence.md
-source_hash: "fe28db01"
+source_hash: "d0b1b8ae"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Vektör uzayları için paket, beşgeni matrislerle kontrol eder.
 2. $P = \alpha_{U, V, W \otimes X} \, \alpha_{U \otimes V, W, X}$ olsun
 3. $\otimes$, @alg:mcc-kronecker ile hesaplanmak üzere $Q = (1_U \otimes \alpha_{V, W, X}) \, \alpha_{U, V \otimes W, X} \, (\alpha_{U, V, W} \otimes 1_X)$ olsun
 4. $P = Q$ olup olmadığını döndürün
+:::
+
+::: lean alg:mcc-pentagon
 :::
 
 $N$ dört boyutun çarpımı olmak üzere, üç matris çarpımı $O(N^3)$ işlem tutar. @sec:mcc-monoidal gereğince cevap bütün boyutlar için “evet”tir ve `Pentagon` fonksiyonu bunu @fig:mcc-pentagon için ve @sec:mcc-braided kısmındaki dereceli uzaylar için doğrular.

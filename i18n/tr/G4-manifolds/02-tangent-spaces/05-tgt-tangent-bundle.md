@@ -1,7 +1,7 @@
 ---
 title: Teğet demet
 source: content/G4-manifolds/02-tangent-spaces/05-tgt-tangent-bundle.md
-source_hash: "5ac22154"
+source_hash: "553e1fde"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $M$'nin her noktasının kendi teğet uzayı vardır. Bölüm 5'in konusu olan b
 Pürüzsüz bir $M$ manifoldunun teğet uzaylarının ayrık birleşimine, $\pi \colon TM \to M$, $\pi(p, v) = p$ izdüşümüyle birlikte, $M$'nin **teğet demet**i (tangent bundle) denir:
 $$ TM = \bigsqcup_{p \in M} T_pM = \{ (p, v) : p \in M , \ v \in T_pM \} , $$
 burada $\pi^{-1}(p)$ lifi, $T_pM$ teğet uzayıdır.
+:::
+
+::: lean def:tgt-tangent-bundle
 :::
 
 $p$ açıkça belli olduğunda çoğu zaman $(p, v)$ yerine $v$ yazarız. Bir harita, $TM$'nin onun üzerindeki parçasında koordinatlar verir. $(U, \varphi) = (x^i)$, $M$'nin pürüzsüz bir haritası olsun. $p \in U$ olan her $v \in T_pM$ için @eq:tgt-components içindeki $v^i = v(x^i)$ bileşenleri vardır. Şunu tanımlayın:
@@ -36,6 +39,9 @@ $D\tau(\mathbf{x})$'in elemanları $\mathbf{x}$'e göre pürüzsüzdür, bu yüz
 5. $TM$ içinde $\xi \ne \eta$ olsun. $\pi(\xi) = \pi(\eta)$ ise ikisini de içeren bir harita tanım kümesi vardır. Değilse $M$ Hausdorff olduğundan $\pi(\xi)$ ve $\pi(\eta)$ ayrık $U$ ve $V$ harita tanım kümelerinde yer alır ve o zaman $\pi^{-1}(U)$ ile $\pi^{-1}(V)$ ayrıktır.
 
 Böylece $TM$ topolojik bir $2n$-manifolddur ve doğal haritalar pürüzsüz bir atlas oluşturur. Doğal haritada ve $\varphi$ haritasında $\pi$'nin yerel temsilcisi $(\mathbf{x}, \mathbf{v}) \mapsto \mathbf{x}$'tir ve bu pürüzsüzdür.
+:::
+
+::: lean thm:tgt-tangent-bundle
 :::
 
 @eq:tgt-bundle-transition geçiş dönüşümü her lif üzerinde doğrusaldır. Taban noktasını $\tau$ ile, vektörü $D\tau(\mathbf{x})$ matrisiyle taşır. Bu, Bölüm 6'da genel olarak tanımlanan vektör demetinin örüntüsüdür.
@@ -70,6 +76,9 @@ $F \colon M \to N$ pürüzsüz olsun. $dF \colon TM \to TN$, $dF(p, v) = \big( F
 Doğal haritalarda, @eq:tgt-differential-coordinates gereğince $dF$'nin yerel temsilcisi şudur:
 $$ (\mathbf{x}, \mathbf{v}) \mapsto \big( \hat{F}(\mathbf{x}), \, D\hat{F}(\mathbf{x}) \mathbf{v} \big) , $$
 ve $D\hat{F}(\mathbf{x})$'in elemanları pürüzsüz olduğundan bu dönüşüm pürüzsüzdür. Bileşke kuralı, her noktada @thm:tgt-chain-rule ile verilir.
+:::
+
+::: lean prop:tgt-global-differential
 :::
 
 Örneğin $\iota \colon S^2 \to \mathbb{R}^3$ içerme dönüşümünün diferansiyeli, $(\mathbf{p}, v)$'yi $(\mathbf{p}, d\iota_{\mathbf{p}}(v))$'ye götüren $TS^2 \to T\mathbb{R}^3 = \mathbb{R}^3 \times \mathbb{R}^3$ dönüşümüdür. Görüntüsü yukarıdaki ikililerin kümesidir ve $TS^2$'nin $\mathbb{R}^6$ içinde bir küme olması bu anlamdadır. $S^2$'nin bir $A$ dönmesinin diferansiyeli $(\mathbf{p}, \mathbf{v}) \mapsto (A\mathbf{p}, A\mathbf{v})$'dir.

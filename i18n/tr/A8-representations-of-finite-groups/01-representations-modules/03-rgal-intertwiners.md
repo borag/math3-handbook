@@ -1,7 +1,7 @@
 ---
 title: "Örgüleyen dönüşümler"
 source: content/A8-representations-of-finite-groups/01-representations-modules/03-rgal-intertwiners.md
-source_hash: "f55e5780"
+source_hash: "9f60d392"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ reviewed_by: ""
 $(V, \rho)$ ve $(W, \sigma)$, $G$'nin $k$ üzerinde temsilleri olsun. Bütün $g \in G$ için $f\rho(g) = \sigma(g)f$ olan bir $f: V \to W$ doğrusal dönüşümüne **örgüleyen dönüşüm** (intertwining map) denir. Bunlar $\operatorname{Hom}(V, W)$'nin bir $\operatorname{Hom}_G(V, W)$ alt uzayını oluşturur. Birebir örten bir örgüleyen dönüşüm varsa $V$ ile $W$'ye **denk temsiller** (equivalent representations) denir ve $V \cong W$ yazarız.
 :::
 
+::: lean def:rgal-intertwining
+:::
+
 Tabanlar cinsinden, derecesi $n$ olan $\rho$ ve $\sigma$ matris temsilleri, $\sigma(g) = P\rho(g)P^{-1}$ eşitliğini bütün $g$ için sağlayan, $g$'ye bağlı olmayan bir tersinir $P$ matrisi varsa denktir. Demek ki üçgenin @sec:rgal-opening kısmındaki iki matris biçimi denktir. Derecesi $1$ olan iki temsil yalnızca eşitlerse denktir, çünkü $1 \times 1$ matrisler birbiriyle değişmelidir. Örneğin $\omega = e^{2\pi i/3}$ olmak üzere $C_3$'ün $g \mapsto \omega$ ve $g \mapsto \omega^2$ temsilleri denk değildir.
 
 ::: definition def:rgal-subrepresentation (Alt temsil)
 Bütün $g \in G$ için $\rho(g)U \subseteq U$ olan bir $U$ alt uzayına $(V, \rho)$'nun bir **alt temsil**i (subrepresentation) denir.
+:::
+
+::: lean def:rgal-subrepresentation
 :::
 
 $\rho(g)$ dönüşümleri $U$'ya kısıtlanır ve $G$'nin $U$ üzerinde bir temsilini verir. $S_n$'nin permütasyon etkisiyle $k^n$ içinde, $(1, \dots, 1)$'in gerdiği doğru ve @sec:rgal-examples kısmındaki $V_0$ alt uzayı alt temsillerdir.
@@ -28,10 +34,16 @@ $f: V \to W$ bir örgüleyen dönüşüm olsun. O zaman $\ker f$, $V$'nin bir al
 $f(v) = 0$ ise $f(\rho(g)v) = \sigma(g)f(v) = 0$ olur, dolayısıyla $\rho(g)v \in \ker f$. $w = f(v)$ ise $\sigma(g)w = f(\rho(g)v)$, $\operatorname{im} f$ içindedir. $f$ birebir örten ise $f^{-1}\sigma(g) = f^{-1}\sigma(g)ff^{-1} = f^{-1}f\rho(g)f^{-1} = \rho(g)f^{-1}$ olur.
 :::
 
+::: lean prop:rgal-kernel-image
+:::
+
 ## İndirgenemez temsiller
 
 ::: definition def:rgal-irreducible (İndirgenemez temsil)
 Bir $V$ temsilinde $V \ne 0$ ise ve $V$'nin alt temsilleri yalnızca $0$ ve $V$ ise $V$'ye **indirgenemez temsil** (irreducible representation) denir.
+:::
+
+::: lean def:rgal-irreducible
 :::
 
 Derecesi $1$ olan her temsil indirgenemezdir. $n \ge 2$ için $k^n$ permütasyon temsili indirgenemez değildir, çünkü $(1, \dots, 1)$'in gerdiği doğruyu içerir. Üçgenin düzlemi, bir argüman gerektiren ilk durumdur.

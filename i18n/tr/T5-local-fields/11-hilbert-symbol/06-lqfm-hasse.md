@@ -1,7 +1,7 @@
 ---
 title: "Hasse değişmezi"
 source: content/T5-local-fields/11-hilbert-symbol/06-lqfm-hasse.md
-source_hash: "be1669f8"
+source_hash: "a221f0bc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $n = 1$ için çarpım boştur ve $\varepsilon(Q) = 1$'dir.
 Bir eleman bir kareyle çarpılarak değişirse hiçbir sembol değişmez. Şimdi $\langle a_1, a_2 \rangle \cong \langle b_1, b_2 \rangle$ olsun ve iki formda da öteki elemanlar $c_3, \dots, c_n$ olsun. $c = c_3 \cdots c_n$ koyuyoruz. @thm:lqfm-symbol gereğince
 $$ \prod_{i < j}(a_i, a_j) = (a_1, a_2) \cdot (a_1a_2, c) \cdot \prod_{3 \leq i < j}(c_i, c_j) , $$
 ve aynısı öteki form için de geçerlidir. Son çarpan iki çarpımda da aynıdır. Ortadaki çarpan da aynıdır, çünkü $a_1a_2$ ve $b_1b_2$'nin ikisi de rankı $2$ olan formun diskriminantıdır. Birinci çarpan ancak ve ancak $\langle a_1, a_2 \rangle$, $1$'i temsil ediyorsa $1$'dir. Bu yalnızca formun sınıfına bağlıdır. Demek ki $(a_1, a_2) = (b_1, b_2)$'dir.
+:::
+
+::: lean def:lqfm-hasse
 :::
 
 Ortadaki çarpan çift çarpımsal kuralı gerektirir. @pit:lqfm-any-field içindeki, $\mathbb{Q}$ üzerindeki işaretle ispat orada bozulur.

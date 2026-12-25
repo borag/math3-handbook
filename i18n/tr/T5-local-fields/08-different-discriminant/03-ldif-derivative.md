@@ -1,7 +1,7 @@
 ---
 title: "Türev"
 source: content/T5-local-fields/08-different-discriminant/03-ldif-derivative.md
-source_hash: "60afc2ff"
+source_hash: "a3a8c7c8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ R^\vee = g'(x)^{-1}R . $$ {#eq:ldif-dual-order}
 *Madde 1.* $R \subseteq \mathcal{O}_L$'den $\mathcal{O}_L^\vee \subseteq R^\vee = g'(x)^{-1}R \subseteq g'(x)^{-1}\mathcal{O}_L$ elde ederiz. Demek ki $g'(x)\mathcal{O}_L^\vee \subseteq \mathcal{O}_L$'dir ve bu, $g'(x) \in \mathfrak{D}_{L/K}$ demektir.
 
 *Madde 2.* $R = \mathcal{O}_L$ ise @eq:ldif-dual-order, $\mathcal{O}_L^\vee = g'(x)^{-1}\mathcal{O}_L$'dir. Tersine $\mathfrak{D}_{L/K} = g'(x)\mathcal{O}_L$ olsun. O zaman $g'(x)^{-1}\mathcal{O}_L = \mathcal{O}_L^\vee \subseteq g'(x)^{-1}R$ ve dolayısıyla $\mathcal{O}_L \subseteq R$'dir.
+:::
+
+::: lean prop:ldif-derivative
 :::
 
 $\ell/k$ ayrılabilir ise @thm:lrmg-monogenic gereğince $\mathcal{O}_L = \mathcal{O}_K[x]$ olan bir $x$ vardır. Demek ki tek bir türev diferenti hesaplar. Bir yerel cisim için bu her zaman olanaklıdır. $x = x_1, x_2, \dots, x_n$, $g(X)$'in $\bar K$'deki kökleri olsun. O zaman $g'(x) = \prod_{i \geq 2}(x - x_i)$'dir ve
@@ -64,6 +67,9 @@ $V = \mathcal{O}_L/\pi\mathcal{O}_L$ olsun. Bu, $k$ üzerinde boyutu $n$ olan bi
 *$e > 1$ olsun.* $\Pi$'nin $y$ sınıfı $V$'de $0$ değildir ve $y^e = 0$'dır. Demek ki her $z \in V$ için $yz$ ile çarpma nilpotenttir ve izi $0$'dır. Form dejeneredir.
 
 *$e = 1$ olsun.* O zaman $V = \ell$'dir. $\ell/k$ ayrılabilir ise A7, @lem:intx-trace-form gereğince form dejenere değildir. Şimdi $\ell/k$, $p$ karakteristiğinde ayrılmaz olsun. Her $y \in \ell$'nin izinin $0$ olduğunu gösteriyoruz. Bu iz, $[\ell : k(y)]$ ile $y$'nin $k(y)/k$ için izinin çarpımıdır. $y$, $k$ üzerinde ayrılabilir ise $\ell/k(y)$ ayrılmazdır ve $p$ onun derecesini böler. $y$, $k$ üzerinde ayrılabilir değilse minimal polinomu $X^p$'ye göre bir polinomdur. Demek ki ikinci katsayısı $0$'dır ve bu, izin negatifidir. O hâlde form $0$'dır.
+:::
+
+::: lean thm:ldif-unramified
 :::
 
 ::: check chk:ldif-derivative

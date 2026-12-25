@@ -9387,6 +9387,7 @@
   forms:
     en: [cohomology of a group, group homology, homology of a group]
     vi: [đối đồng điều nhóm, đồng điều của nhóm, đồng điều nhóm]
+    tr: [grup homolojisi]
   home: A10/06-group-cohomology/02-grco-definition
   prerequisites: [derived-functor, invariants-coinvariants]
   mathlib: groupCohomology
@@ -9549,6 +9550,7 @@
   forms:
     en: [Hochschild complex]
     vi: [phức Hochschild]
+    tr: [Hochschild kompleksi]
   home: A10/07-lie-hochschild/06-lieh-hochschild
   prerequisites: [enveloping-algebra-associative, ext-functor]
 - id: derivation-into-module

@@ -1,7 +1,7 @@
 ---
 title: Yılan lemması
 source: content/A6-modules/02-exact-sequences/03-exsq-snake.md
-source_hash: "79c29659"
+source_hash: "3e1bd946"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \begin{array}{ccccccccc} & & A & \xrightarrow{f} & B & \xrightarrow{g} & C & 
 Öyle bir $\delta: \ker c \to \operatorname{coker} a$ homomorfizması vardır ki şu dizi tamdır:
 $$ \ker a \xrightarrow{\ f\ } \ker b \xrightarrow{\ g\ } \ker c \xrightarrow{\ \delta\ } \operatorname{coker} a \xrightarrow{\ \bar f'\ } \operatorname{coker} b \xrightarrow{\ \bar g'\ } \operatorname{coker} c $$ {#eq:exsq-snake}
 $f$ birebir ise $\ker a \to \ker b$ de birebirdir. $g'$ örten ise $\operatorname{coker} b \to \operatorname{coker} c$ de örtendir.
+:::
+
+::: lean thm:exsq-snake
 :::
 
 Kısa tam satırlarda her iki ek koşul da sağlanır ve @eq:exsq-snake, her iki ucunda $0$ bulunan altı terimli bir tam dizi olur. @fig:exsq-opening içindeki resim diziyi bir yılan olarak çizer: yılan çekirdekler boyunca ilerler, diyagramdan aşağı döner ve koçekirdekler boyunca ilerler.
@@ -68,6 +71,9 @@ Girdi: devirli grupların toplamı olarak yazılmış $A, B, C, A', B', C'$ sonl
 2. $a$, $b$, $c$ dönüşümlerinin çekirdeklerini her elemanı deneyerek listeleyin. Koçekirdekleri, görüntünün her yan kümesinin en küçük elemanıyla listeleyin.
 3. Her $z \in \ker c$ için $B$ içinde $g(y) = z$ olan bir $y$ arayın ve $A'$ içinde $f'(x) = b(y)$ olan bir $x$ arayın. $\delta(z)$, $x + \operatorname{im} a$ kümesinin en küçük elemanı olsun.
 4. Altı terimin her birinde tamlığı kontrol edin.
+:::
+
+::: lean alg:exsq-snake
 :::
 
 Adım 3'ün döngüsü `examples/A6/exact` içinde şöyledir:

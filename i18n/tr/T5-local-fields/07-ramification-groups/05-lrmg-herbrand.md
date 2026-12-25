@@ -1,7 +1,7 @@
 ---
 title: "Bölüm grupları ve Herbrand fonksiyonu"
 source: content/T5-local-fields/07-ramification-groups/05-lrmg-herbrand.md
-source_hash: "9d05d5d0"
+source_hash: "07930227"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ değerlemelerinin aynı olduğudur. Her birinin ötekini $\mathcal{O}_L$'de böl
 ::: definition def:lrmg-herbrand (Herbrand fonksiyonu)
 $L/K$'nin **Herbrand fonksiyonu** (Herbrand function) şudur:
 $$ \varphi_{L/K}(u) = \int_0^u \frac{dt}{[G_0 : G_t]} \quad (u \geq 0) , \qquad \varphi_{L/K}(u) = u \quad (-1 \leq u \leq 0) . $$ {#eq:lrmg-herbrand}
+:::
+
+::: lean def:lrmg-herbrand
 :::
 
 $-1 < t \leq 0$ için $G_t = G_0$'dır, dolayısıyla iki parça da aynı integrandı kullanır. Fonksiyon sürekli ve kesin artandır ve eğimi yalnızca küçülür. $[-1, \infty)$'u $[-1, \infty)$ üzerine gönderir, çünkü eğim en az $\frac1{\lvert G_0 \rvert}$'dır. Bir $m \geq 0$ tam sayısı için şu geçerlidir:

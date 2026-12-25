@@ -1,7 +1,7 @@
 ---
 title: "Cebirsel tam sayılar"
 source: content/A8-representations-of-finite-groups/07-burnside-paqb/02-bpq-integers.md
-source_hash: "67219bc3"
+source_hash: "608eff6e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $i$, $\sqrt 2$ ve $\omega = e^{2\pi i/3}$ sayıları tam sayı değildir, ama he
 
 ::: definition def:bpq-algebraic-integer (Cebirsel tam sayı)
 $\alpha$ bir karmaşık sayı olsun. $n \ge 1$ ve $a_0, \dots, a_{n-1} \in \mathbb{Z}$ olmak üzere monik bir $f = x^n + a_{n-1}x^{n-1} + \dots + a_0$ polinomu için $f(\alpha) = 0$ ise $\alpha$'ya **cebirsel tam sayı** (algebraic integer) denir.
+:::
+
+::: lean def:bpq-algebraic-integer
 :::
 
 Her $m$ tam sayısı bir cebirsel tam sayıdır, $x - m$'nin köküdür. $\varepsilon^n = 1$ olan her $\varepsilon$ birim kökü bir cebirsel tam sayıdır, $x^n - 1$'in köküdür. $\varphi = \frac{1 + \sqrt 5}{2}$ altın oranı bir cebirsel tam sayıdır, $x^2 - x - 1$'in köküdür. Her cebirsel tam sayı bir [[algebraic-number|cebirsel sayıdır]], ama her cebirsel sayının cebirsel tam sayı olduğu doğru değildir.
@@ -45,6 +48,9 @@ $\alpha \in \mathbb{C}$ için aşağıdakiler denktir.
 (2), (1)'i gerektirir. $f_i \in \mathbb{Z}[x]$ olmak üzere $f_1(\alpha), \dots, f_s(\alpha)$, $\mathbb{Z}[\alpha]$'yı üretsin ve $K$, her $f_i$'nin derecesinden büyük olsun. O zaman $c_i$ tam sayılarıyla $\alpha^K = \sum_i c_if_i(\alpha)$ olur. Demek ki $\alpha$, $x^K - \sum_i c_if_i$'nin köküdür; bu polinom moniktir ve katsayıları tam sayıdır.
 :::
 
+::: lean prop:bpq-module-criterion
+:::
+
 ## Toplamlar ve çarpımlar
 
 ::: theorem thm:bpq-ring (Cebirsel tam sayılar bir halka oluşturur)
@@ -53,6 +59,9 @@ $\alpha$ ve $\beta$ cebirsel tam sayılar ise $\alpha + \beta$, $\alpha\beta$ ve
 
 ::: proof
 $\alpha$ ve $\beta$, $\mathbb{Z}[x]$'in dereceleri $n$ ve $m$ olan monik polinomlarının kökleri olsun. $M$, $0 \le i < n$ ve $0 \le j < m$ olmak üzere $nm$ tane $\alpha^i\beta^j$ sayısının $\mathbb{Z}$ üzerinde gerdiği modül olsun. O zaman $1 \in M$ olur. @prop:bpq-module-criterion önermesinin ispatındaki gibi $\alpha^n$, $1, \dots, \alpha^{n-1}$'in tam sayı katsayılı bir bileşimidir, dolayısıyla $\alpha M \subseteq M$ olur. Aynı şekilde $\beta M \subseteq M$ olur. Demek ki $(\alpha + \beta)M \subseteq M$ ve $\alpha\beta M \subseteq M$'dir ve @prop:bpq-module-criterion önermesinin 3. maddesi $\alpha + \beta$'ya ve $\alpha\beta$'ya uygulanır. Son olarak $\alpha$, $f$'nin bir kökü ise $-\alpha$, $(-1)^nf(-x)$'in bir köküdür.
+:::
+
+::: lean thm:bpq-ring
 :::
 
 İspat bir polinom vermez. $\sqrt 2 + \sqrt 3$ için iki kez kare almak $(x^2 - 5)^2 = 24$ verir, dolayısıyla bu sayı $x^4 - 10x^2 + 1$'in bir köküdür.
@@ -71,6 +80,9 @@ $\alpha$ bir cebirsel tam sayı olsun.
 2. Rasyonel $\alpha$ için $m = x - \alpha$'dır. 1. madde gereğince $\alpha \in \mathbb{Z}$ olur.
 :::
 
+::: lean prop:bpq-rational
+:::
+
 Demek ki tam sayı katsayılı monik bir polinomun kökü olan bir rasyonel sayı bir tam sayıdır ve $\frac12$ bir cebirsel tam sayı değildir.
 
 ## Karakter değerleri
@@ -81,6 +93,9 @@ $\chi$, $G$'nin bir karakteri olsun. Her $\chi(g)$ değeri bir cebirsel tam say�
 
 ::: proof
 @prop:chor-basic önermesinin 2. maddesi gereğince $\chi(g)$ birim köklerinin bir toplamıdır. Her birim kökü bir cebirsel tam sayıdır, @thm:bpq-ring gereğince toplam da öyledir. İkinci iddia, @prop:bpq-rational önermesinin 2. maddesidir.
+:::
+
+::: lean prop:bpq-character-values
 :::
 
 $A_5$'in derecesi $3$ olan bir karakterinin $\varphi$ değeri (@thm:ctab-a5), rasyonel olmayan bir cebirsel tam sayıdır. Derecesi $2$ olan bir karakter, mertebesi $5$ olan bir elemanda, iki beşinci birim kökü için $\varepsilon_1 + \varepsilon_2$ değerini alır. @fig:bpq-sums olanaklı $15$ değeri gösterir. Mutlak değerleri $2$, $\varphi$ ve $\varphi - 1$'dir.

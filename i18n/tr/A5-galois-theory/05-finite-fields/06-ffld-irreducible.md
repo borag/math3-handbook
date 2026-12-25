@@ -1,7 +1,7 @@
 ---
 title: İndirgenemez polinomlar
 source: content/A5-galois-theory/05-finite-fields/06-ffld-irreducible.md
-source_hash: "ebbff3eb"
+source_hash: "6f8b01c5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ olur. Burada $g$, derecesi $n$'yi bölen ve $\mathbb{F}_p$ üzerinde tanımlı m
 @prop:ffld-roots-xq gereğince $x^{p^n} - x$, $a \in \mathbb{F}_{p^n}$ için $x - a$ çarpanlarının çarpımıdır. Çarpanları, $a$'nın $\mathbb{F}_p$ üzerindeki minimal polinomuna göre gruplayın. @prop:ffld-conjugates gereğince her grup, derecesi $n$'yi bölen monik indirgenemez bir $g$ polinomudur ve gruplar ayrıktır. Böylece $x^{p^n} - x$, bu türden farklı $g$ polinomlarının çarpımıdır.
 
 Tersine, $g$, derecesi $n$'yi bölen bir $d$ sayısı olan monik indirgenemez bir polinom olsun. O zaman $\mathbb{F}_p[x]/(g)$, $p^d$ elemanlı bir cisimdir. $x$'in sınıfı orada $x^{p^d} = x$ eşitliğini sağlar, bu yüzden $g$, $x^{p^d} - x$ polinomunu böler. @thm:ffld-subfields teoreminin ispatındaki gibi $x^{p^d} - x$, $x^{p^n} - x$ polinomunu böler. Böylece $g$ çarpımda yer alır.
+:::
+
+::: lean thm:ffld-factor-xq
 :::
 
 Dereceleri karşılaştırmak, @thm:irrt-count teoremindeki Gauss formülü $\sum_{d \mid n} d\,N_p(d) = p^n$ eşitliğini verir. Burada $N_p(d)$, $d$ dereceli monik indirgenemez polinomların sayısıdır. Möbius ters çevirme formülü bunu çözer:
@@ -55,6 +58,9 @@ $f \in \mathbb{F}_p[x]$, $n \geq 1$ dereceli monik bir polinom olsun. O zaman $f
 $f$ indirgenemez olsun. 1. koşul @thm:ffld-factor-xq gereğince sağlanır. 2. koşul için, en büyük ortak bölen $f$'yi böler, bu yüzden 1 ya da $f$'dir. $f$ olsaydı $f$, $x^{p^{n/\ell}} - x$ polinomunu bölerdi ve teorem gereğince $n$, $n/\ell$'yi bölerdi. Bu imkânsızdır.
 
 Tersine, 1. ve 2. koşullar sağlansın. 1. koşula ve teoreme göre $f$, dereceleri $n$'yi bölen farklı indirgenemez polinomların çarpımıdır. Bunlardan birinin, örneğin $g$'nin, derecesinin $d < n$ olduğunu varsayalım. O zaman $n/d > 1$'in bir $\ell$ asal çarpanı vardır ve $d$, $n/\ell$'yi böler. Böylece $g$, $x^{p^{n/\ell}} - x$ polinomunu ve $f$'yi böler. Bu, 2. koşula aykırıdır. Demek ki her çarpanın derecesi $n$'dir ve $f$ indirgenemezdir.
+:::
+
+::: lean prop:ffld-rabin
 :::
 
 ::: algorithm alg:ffld-rabin (İndirgenemezlik için Rabin testi)

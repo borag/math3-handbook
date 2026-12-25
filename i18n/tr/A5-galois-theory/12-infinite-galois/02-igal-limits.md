@@ -1,7 +1,7 @@
 ---
 title: Ters limitler ve profinit gruplar
 source: content/A5-galois-theory/12-infinite-galois/02-igal-limits.md
-source_hash: "b0c0bfdd"
+source_hash: "37ad2386"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,10 +18,16 @@ $$ \varprojlim G_i = \Big\{ (g_i)_{i \in I} \in \prod_{i \in I} G_i : \pi_{ij}(g
 $\pi_i \colon \varprojlim G_i \to G_i$ dönüşümü $i$. bileşeni alır.
 :::
 
+::: lean def:igal-inverse-limit
+:::
+
 Her $\pi_{ij}$ bir homomorfizma olduğu için $\pi_{ij}(g_j) = g_i$ koşulu çarpma ve ters alma altında kapalıdır. Dolayısıyla ters limit bir alt gruptur. Halka homomorfizmalarıyla verilen bir halkalar ters sisteminin ters limiti de aynı biçimde bir halkadır.
 
 ::: definition def:igal-profinite-group (Profinit grup)
 Sonlu $G_i$ gruplarından oluşan bir ters sistem için $\varprojlim G_i$ biçimindeki, $\pi_i$ dönüşümlerinin çekirdekleriyle birlikte alınan gruba **profinit grup** (profinite group) denir.
+:::
+
+::: lean def:igal-profinite-group
 :::
 
 Çekirdekler önemlidir, çünkü gruba biçimini onlar verir. İki eleman çok sayıda $G_i$ içinde aynıysa, yani birinin tersiyle diğerinin çarpımı küçük bir çekirdeğin içindeyse, bu iki eleman yakındır. @sec:igal-krull bunu bir topolojiye dönüştürür.

@@ -1,7 +1,7 @@
 ---
 title: Whitney gömme teoremi
 source: content/G4-manifolds/04-partitions-whitney/05-pou-whitney.md
-source_hash: "b32959d1"
+source_hash: "15cdab96"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $F$ birebirdir. $F(p) = F(q)$ olsun ve $p \in V_i$ olacak şekilde bir $i$ alal�
 $F$ bir daldırmadır. $p \in V_i$ olsun. $p$ yakınında $\rho_i$ fonksiyonu $1$'dir, bu yüzden $F$'nin $\rho_i \varphi_i$ bileşenleri $p$ yakınında $\varphi_i$ ile aynıdır. $d(\varphi_i)_p$ diferansiyeli bir izomorfizma olduğundan $dF_p$ birebirdir.
 
 Son olarak $M$ kompakt ve $\mathbb{R}^N$ Hausdorff olduğundan, sürekli ve birebir olan $F$, @thm:tcpt-homeomorphism gereğince görüntüsü üzerine bir homeomorfizmadır. Yani $F$ pürüzsüz bir gömmedir.
+:::
+
+::: lean prop:pou-compact-embedding
 :::
 
 Bu, G1'deki @thm:ury-manifold-embedding ispatının pürüzsüz tümsek fonksiyonlarıyla yapılmış hâlidir. $N = k(n + 1)$ sınırı harita sayısına bağlıdır. İki stereografik haritalı $S^2$ için $N = 6$ çıkar, oysa $S^2$, $\mathbb{R}^3$ içinde yer alır.

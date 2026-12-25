@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A5-galois-theory/01-field-extensions/exercises.md
-source_hash: "420bcfa4"
+source_hash: "3b26cbe4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -72,6 +72,9 @@ example (F K L : Type*) [Field F] [Field K] [Field L] [Algebra F K] [Algebra K L
 ```
 
 Bu ifade, bölümdeki hangi örneği kapsar?
+:::
+
+::: lean exr:fext-lean-tower
 :::
 
 ::: exercise exr:fext-simple-structure-direct {level=3}

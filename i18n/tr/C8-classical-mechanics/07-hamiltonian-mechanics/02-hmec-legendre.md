@@ -1,7 +1,7 @@
 ---
 title: "Dışbükey bir fonksiyonun Legendre dönüşümü"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/02-hmec-legendre.md
-source_hash: "c6724471"
+source_hash: "7cfabbe1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $f \colon \mathbb{R}^n \to \mathbb{R}$, $C^1$ sınıfından olsun. Bu kısımda 
 ::: definition def:hmec-legendre-transform (Dışbükey bir fonksiyonun dönüşümü)
 $f$'nin Legendre dönüşümü şu fonksiyondur:
 $$ g(p) = \sup_{v \in \mathbb{R}^n} \bigl( p \cdot v - f(v) \bigr) , \qquad p \in \mathbb{R}^n . $$ {#eq:hmec-transform}
+:::
+
+::: lean def:hmec-legendre-transform
 :::
 
 $n = 1$ için resmi @fig:hmec-legendre veriyor. $p \cdot v - f(v)$ sayısı, $0$'dan geçen $p$ eğimli doğrunun $f$'nin grafiğinden yüksekliğidir. Aralığın en büyük olduğu yeri ararız. Orada grafiğin teğetinin eğimi $p$'dir.
@@ -51,6 +54,9 @@ $f$, $C^1$ sınıfından ve kesin dışbükey olsun ve her doğrusal fonksiyonda
 4. $\nabla f$'nin türevi, tersinir olan Hesse matrisidir. @thm:inverse-function gereğince $\nabla g$ ters dönüşümü pürüzsüzdür ve $p$'deki türevi ters matristir.
 :::
 
+::: lean prop:hmec-legendre-involution
+:::
+
 ::: corollary cor:hmec-young (Young eşitsizliği)
 $\mathbb{R}^n$'deki bütün $v$ ve $p$'ler için
 $$ p \cdot v \le f(v) + g(p) , $$ {#eq:hmec-young}
@@ -59,6 +65,9 @@ ve eşitlik ancak ve ancak $p = \nabla f(v)$ ise geçerlidir.
 
 ::: proof
 Bu, $g(p)$'nin bir supremum olarak tanımıdır; eşitlik için @prop:hmec-legendre-involution önermesinin 1. maddesi kullanılır.
+:::
+
+::: lean cor:hmec-young
 :::
 
 ::: example ex:hmec-quadratic (Bir kuadratik form)

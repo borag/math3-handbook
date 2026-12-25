@@ -1,7 +1,7 @@
 ---
 title: Wedderburn teoremi
 source: content/A6-modules/11-artin-wedderburn/03-artw-wedderburn.md
-source_hash: "36a66c6f"
+source_hash: "aff4008f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $M_n(D)$ matris halkaları basittir ve sol Artin halkasıdır. Wedderburn 1908'd
 
 ::: theorem thm:artw-wedderburn (Wedderburn teoremi)
 $R$, sol Artin olan bir basit halka olsun. O zaman bir bölme halkası $D$ ve bir $n \geq 1$ tam sayısı için $R \cong M_n(D)$ olur. $n$ tam sayısı tek türlü belirlidir ve $D$ izomorfizma farkıyla tektir.
+:::
+
+::: lean thm:artw-wedderburn
 :::
 
 İspat dört adımdan oluşur (@fig:artw-wedderburn-plan). $R$ halkasının bir minimal sol ideali $L$ vardır. Sonra ${}_R R$, $L$'nin kopyalarının toplamıdır. ${}_R R$'nin endomorfizmaları $R^{\mathrm{op}}$ halkasıdır ve $L^n$'nin endomorfizmaları matrislerdir.

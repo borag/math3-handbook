@@ -1,7 +1,7 @@
 ---
 title: Clifford cebirleri
 source: content/A6-modules/08-tensor-algebras/06-talg-clifford.md
-source_hash: "06759ab1"
+source_hash: "4f317267"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Clifford, $v^2$ ifadesini $v$'ye bağlı bir sayıya eşitledi [@clifford1878]. 
 
 ::: definition def:talg-clifford-algebra (Clifford cebiri)
 $(V, q)$ çiftinin **Clifford cebiri** (Clifford algebra) $\operatorname{Cl}(V, q) = T(V)/J_q$ cebiridir. Burada $J_q$, $v \in V$ için $v \otimes v - q(v) \cdot 1$ elemanlarının ürettiği idealdir. Yani $\operatorname{Cl}(V, q)$ içinde $v^2 = q(v)$ olur.
+:::
+
+::: lean def:talg-clifford-algebra
 :::
 
 $(u + v)^2 = q(u + v)$ eşitliğini açarsak şu kuralı elde ederiz:
@@ -30,6 +33,9 @@ Burada $e_1^2 = e_2^2 = -1$ ve $B_q(e_1, e_2) = q(1, 1) + 2 = 0$ olur, dolayıs�
 $f(a, b) = ai + bj \in \mathbb{H}$ olsun. @eq:rng-hamilton-rules gereğince şu eşitlik vardır:
 $$ f(a, b)^2 = a^2 i^2 + ab(ij + ji) + b^2 j^2 = -a^2 - b^2 = q(a, b) . $$
 Böylece $f$, $\Phi(e_1 e_2) = k$ olan bir $\Phi: \operatorname{Cl}(\mathbb{R}^2, q) \to \mathbb{H}$ dönüşümüne genişler. $\Phi$, boyutu $4$ olan $\mathbb{H}$ üzerine örtendir, dolayısıyla bir izomorfizmadır.
+:::
+
+::: lean prop:talg-clifford-quaternions
 :::
 
 @fig:talg-clifford iki tabloyu karşılaştırıyor. Soldaki tablo Hamilton'ın hiçbir kuralını kullanmaz: örneğin $(e_1 e_2)^2 = -e_1 e_1 e_2 e_2 = -1$.
@@ -54,6 +60,9 @@ $$ c_i(e_S) = (-1)^{|\{s \in S : s < i\}|} \, b \, e_{S \triangle \{i\}} , \qqua
 $c_i^2$ içinde işaret iki kez, $a_i$ bir kez görünür, dolayısıyla $c_i^2 = a_i$ olur. $i < j$ için $c_i$ önce etki ettiğinde $c_j$'nin işareti $i$'yi sayar, $c_i$'nin işareti ise $j$'yi hiç saymaz. Bu yüzden $c_i c_j = -c_j c_i$ olur. Böylece $f(\sum_i x_i e_i) = \sum_i x_i c_i$ için şu eşitlik vardır:
 $$ f(v)^2 = \sum_i a_i x_i^2 + \sum_{i < j} x_i x_j (c_i c_j + c_j c_i) = q(v) . $$
 Dolayısıyla $f$, bir $\Phi: \operatorname{Cl}(V, q) \to \operatorname{End}(\Lambda(V))$ dönüşümüne genişler. Her $c_{s_l}$, $e_{\{s_{l+1}, \dots, s_k\}}$ üzerine $+1$ işaretiyle ve hiçbir $a_i$ çarpanı olmadan etki eder, yani $\Phi(e_S)(1) = e_S$ olur. Böylece $\operatorname{Cl}(V, q)$ içindeki bir $\sum_S \lambda_S e_S = 0$ bağıntısı aynı bağıntıyı $\Lambda(V)$ içinde de verir ve her $\lambda_S = 0$ olur. $1 + 1 \neq 0$ ise @thm:form-orthogonal-basis bir ortogonal taban verir.
+:::
+
+::: lean thm:talg-clifford-dimension
 :::
 
 $\mathbb{R}^2$ üzerinde $q = x^2 + y^2$ için $e_1^2 = e_2^2 = 1$ ve $e_{12}^2 = -1$ olur. Ayrıca $\operatorname{Cl}(\mathbb{R}^2, q) \cong M_2(\mathbb{R})$ elde edilir, burada $e_1 \mapsto \operatorname{diag}(1, -1)$ ve $e_2 \mapsto E_{12} + E_{21}$ olur.

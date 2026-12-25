@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/A8-representations-of-finite-groups/02-maschke/exercises.md
-source_hash: "9a523e63"
+source_hash: "1e613d00"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -75,6 +75,9 @@ example {k G V : Type*} [Field k] [Group G] [Finite G] [NeZero (Nat.card G : k)]
     ∃ q : Submodule (MonoidAlgebra k G) V, IsCompl p q := by
   sorry
 ```
+:::
+
+::: lean exr:msk-lean
 :::
 
 ::: exercise exr:msk-regular-wedderburn {level=3}

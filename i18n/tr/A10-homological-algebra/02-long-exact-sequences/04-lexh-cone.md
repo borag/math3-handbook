@@ -1,7 +1,7 @@
 ---
 title: "Koni"
 source: content/A10-homological-algebra/02-long-exact-sequences/04-lexh-cone.md
-source_hash: "e980fdf0"
+source_hash: "00f78a37"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $f\colon A \to B$ bir toplamsal kategoride komplekslerin bir morfizması olsun. 
 $$ \operatorname{cone}(f)^i = A^{i+1} \oplus B^i, \qquad d(a, b) = (-da,\ fa + db) . $$ {#eq:lexh-cone}
 Koni, komplekslerin şu iki morfizmasıyla birlikte gelir:
 $$ B \xrightarrow{\ \iota\ } \operatorname{cone}(f) \xrightarrow{\ \pi\ } A[1], \qquad \iota(b) = (0, b), \qquad \pi(a, b) = a . $$ {#eq:lexh-iota-pi}
+:::
+
+::: lean def:lexh-cone
 :::
 
 Bölüm 1'deki gibi $a$ ve $b$ harfleri bir $X$ nesnesinden gelen morfizmaları gösterir. $d^2(a, b) = (d^2a,\ -fda + dfa + d^2b) = 0$'dır. Bunu sağlayan, birinci bileşendeki eksi işaretidir ve bu aynı zamanda $A[1]$ kaydırılmışının işaretidir. Demek ki $\iota$ ve $\pi$ diferansiyellerle değişmelidir ve @sec:chcx-shift kısmında söz verildiği gibi $A[1]$ kendi diferansiyeliyle ortaya çıkar. @fig:lexh-cone üç oku gösterir.
@@ -50,6 +53,9 @@ Bir Abel kategorisinde komplekslerin bir $f$ morfizması, ancak ve ancak $\opera
 
 ::: proof
 @eq:lexh-cone-long dizisinde bütün $H^i(\operatorname{cone}(f))$'ler ancak ve ancak bütün $H^i(f)$'ler izomorfizma ise $0$'dır.
+:::
+
+::: lean cor:lexh-cone-qis
 :::
 
 Bu, daha kısa bir ispatla, yine @lem:chcx-row-cone lemmasıdır.

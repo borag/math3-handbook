@@ -1,7 +1,7 @@
 ---
 title: Totolojik demet
 source: content/G4-manifolds/06-vector-bundles/06-vbd-tautological.md
-source_hash: "8584381f"
+source_hash: "f2ef30aa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\mathbb{R}P^n$ uzayının bir noktası, $\mathbb{R}^{n+1}$ uzayının orijinind
 $\mathbb{R}P^n$ üzerindeki **totolojik demet** (tautological bundle)
 $$ \gamma^1_n = \{ ([\mathbf{x}], \mathbf{v}) \in \mathbb{R}P^n \times \mathbb{R}^{n+1} : \mathbf{v} \in \mathbb{R}\mathbf{x} \} , \qquad ([\mathbf{x}], \mathbf{v}) \mapsto [\mathbf{x}] . $$ {#eq:vbd-tautological}
 ile verilir. $[\mathbf{x}]$ noktasının üzerindeki lif, $\mathbb{R}\mathbf{x}$ doğrusunun kendisidir. Daha genel olarak, @def:smf-grassmannian içindeki $\mathrm{Gr}(k, \mathbb{R}^n)$ Grassmann manifoldu üzerindeki $\gamma^k(\mathbb{R}^n)$ totolojik demetinin $S$ noktası üzerindeki lifi $S$'dir.
+:::
+
+::: lean def:vbd-tautological
 :::
 
 $\gamma^1_n$ demeti, $\mathbb{R}P^n \times \mathbb{R}^{n+1}$ çarpımının bir doğru altdemetidir. @eq:smf-affine-chart ile verilen $U_i = \{ x^i \ne 0 \}$ afin haritası üzerinde

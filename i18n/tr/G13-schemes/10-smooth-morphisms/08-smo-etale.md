@@ -1,7 +1,7 @@
 ---
 title: "Étale ve dallanmamış morfizmalar"
 source: content/G13-schemes/10-smooth-morphisms/08-smo-etale.md
-source_hash: "b3606d3c"
+source_hash: "8601092b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\mathbb{C}$'nin $z \mapsto z^2$ dönüşümü $0$'ın dışında bir örtüdür
 
 ::: definition def:smo-etale (Étale ve dallanmamış)
 Bir $f : X \to S$ morfizması, $x$'te göreli boyutu $0$ olan pürüzsüz bir morfizma ise $x$'te *étaledir*. $x$'in yakınında yerel olarak sonlu tipli ve $(\Omega_{X/S})_x = 0$ ise $x$'te *dallanmamıştır*. Her noktada böyle ise bir **étale morfizma**dır (étale morphism) ya da bir **şemaların dallanmamış morfizması**dır (unramified morphism of schemes).
+:::
+
+::: lean def:smo-etale
 :::
 
 Demek ki étale, $X$'in yerel olarak $n$ bilinmeyenli $n$ denklemle, tersinir bir Jacobi determinantıyla verildiği anlamına gelir. @prop:smo-locally-free gereğince bir étale morfizma dallanmamıştır. Stacks Project “dallanmamış” için, bizim gibi, “yerel olarak sonlu tipli” olmasını ister [@stacksproject2026], [@grothendieck1967] ise “yerel olarak sonlu sunumlu” olmasını ister. Yerel olarak Noether olan bir taban üzerinde bu aynıdır.

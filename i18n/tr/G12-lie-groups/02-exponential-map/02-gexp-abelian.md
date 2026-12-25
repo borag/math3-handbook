@@ -1,7 +1,7 @@
 ---
 title: "Değişmeli gruplar"
 source: content/G12-lie-groups/02-exponential-map/02-gexp-abelian.md
-source_hash: "74984dc6"
+source_hash: "ddaad7a0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Önce parantezlerin sıfır olduğunu varsayalım. Bölüm 1'deki iki olgu bütün bölümde kullanılır (@thm:gliea-ad, @eq:gliea-ad-exp). $g \in G$ ve $X \in \mathfrak{g}$ için $g \exp(X) g^{-1} = \exp(\operatorname{Ad}(g) X)$'tir ve
 $$ \operatorname{Ad}(\exp X) = e^{\operatorname{ad} X} , \qquad \operatorname{ad} X(Y) = [X, Y] . $$ {#eq:gexp-ad}
 
-::: lemma lem:gexp-commuting (Birbiriyle değişmeli elemanlar)
+::: lemma lem:gexp-commuting (Birbiriyle değişmeli elemanlar) {lean="none: Mathlib has the exponential map only for matrices and normed algebras, not for a Lie group"}
 $X, Y \in \mathfrak{g}$ ve $[X, Y] = 0$ olsun. O zaman $\exp X \exp Y = \exp(X + Y) = \exp Y \exp X$'tir.
 :::
 
@@ -33,6 +33,9 @@ $\Gamma$, $\mathbb{R}^n$'nin ayrık bir alt grubu olsun. O zaman $\Gamma = \math
 *$p(\Gamma)$ grubu $W$ içinde ayrıktır.* $p(\gamma) \ne 0$ olan bir $\gamma \in \Gamma$ alın. $\gamma$'dan, $m \in \mathbb{Z}$ olmak üzere bir $m v_1$ katını, $\gamma$'nın $v_1$ boyunca kısmının uzunluğu en çok $\frac{1}{2} |v_1|$ olacak biçimde çıkarın. Bu, $p(\gamma)$'yı değiştirmez ve $\gamma$ yine $0$ değildir. $v_1$ en kısa bir vektör olduğundan $|v_1|^2 \le |\gamma|^2 \le |p(\gamma)|^2 + \frac{1}{4} |v_1|^2$'dir. Demek ki $|p(\gamma)| \ge \frac{\sqrt{3}}{2} |v_1|$'dir.
 
 *Bir taban.* Tümevarım gereğince, $p(v_2), \dots, p(v_k)$ bağımsız olacak ve $p(\Gamma)$'yı $\mathbb{Z}$ üzerinde gerecek biçimde $v_2, \dots, v_k \in \Gamma$ vardır. O zaman $v_1, \dots, v_k$ bağımsızdır. $\gamma \in \Gamma$ için $p(\gamma) = \sum_{i \ge 2} m_i p(v_i)$ olan $m_i$ tam sayıları vardır, dolayısıyla $\delta = \gamma - \sum_{i \ge 2} m_i v_i$, $\Gamma \cap \mathbb{R} v_1$ içindedir. $v_1$'in bir $m_1 v_1$ katını, uzunluğu en çok $\frac{1}{2} |v_1|$ olan bir vektör kalacak biçimde çıkarın. Bu vektör $\Gamma$ içindedir, dolayısıyla $0$'dır. Demek ki $\gamma = \sum_{i \ge 1} m_i v_i$'dir.
+:::
+
+::: lean lem:gexp-discrete
 :::
 
 @fig:gexp-discrete içindeki resim $v_1$'den $v_2$'ye geçiş adımını gösterir. Lemma, $\Gamma$'nın ayrık olmasını gerektirir. $\mathbb{R}$'nin $\mathbb{Z} + \mathbb{Z}\sqrt{2}$ alt grubu her $m \ge 1$ için $(\sqrt{2} - 1)^m$'yi içerir ve bu elemanlar $0$'a yakınsar. A4, $\mathbb{Z}^n$'nin her alt grubunun, rankı en çok $n$ olan serbest bir grup olduğunu ispatlar (@thm:snf-submodule-free). Burada $\Gamma$ bir $\mathbb{Z}^n$ grubunun içinde verilmiş değildir.

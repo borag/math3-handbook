@@ -1,7 +1,7 @@
 ---
 title: "Durağan süreçler"
 source: content/P4-stochastic-processes/09-gaussian-processes/03-gpr-stationary.md
-source_hash: "8b1d833d"
+source_hash: "c23d2ad2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Bütün $t$'ler için $\mathbb{E}[X_t^2] < \infty$ ise, $\mathbb{E}[X_t]$ ortala
 
 $r$ fonksiyonuna da $X$'in kovaryansı denir. $r$ çift fonksiyondur, $r(0)$ her $X_t$'nin varyansıdır ve Cauchy-Schwarz eşitsizliği gereğince $|r(h)| \le r(0)$'dır.
 
-::: proposition prop:gpr-stationary (İki tür durağanlık)
+::: proposition prop:gpr-stationary (İki tür durağanlık) {lean="none: this library has not stated the part on Gaussian processes yet"}
 1. $\mathbb{E}[X_t^2] < \infty$ olan durağan bir süreç zayıf durağandır.
 2. Zayıf durağan bir Gauss süreci durağandır.
 :::
@@ -32,9 +32,6 @@ $r$ fonksiyonuna da $X$'in kovaryansı denir. $r$ çift fonksiyondur, $r(0)$ her
 ::: proof
 1. $X_t$'nin dağılımı ve $(X_s, X_t)$'nin dağılımı ortak bir kaydırma altında değişmez, dolayısıyla ortalama sabittir ve kovaryans yalnızca $t - s$'ye bağlıdır.
 2. $(X_{t_i + h})_i$ ve $(X_{t_i})_i$ vektörleri Gauss vektörleridir. Ortalama vektörleri aynıdır ve elemanları $r(t_j - t_i)$ olan kovaryans matrisleri de aynıdır. Dolayısıyla dağılımları aynıdır (@def:lind-gaussian-vector).
-:::
-
-::: lean prop:gpr-stationary
 :::
 
 Madde 2 Gauss varsayımını gerektirir. $X_t$, $t \in \mathbb{Z}$, bağımsız olsun; çift sayı olan $t$'ler için dağılımı $\mathcal{N}(0, 1)$ olsun, tek sayı olan $t$'ler için ise $\pm 1$ değerlerinin her birini $\frac12$ olasılıkla alsın. Ortalama $0$'dır ve $r(h) = \mathbf{1}\{h = 0\}$'dır, ama $X_0$ ile $X_1$'in dağılımları farklıdır.

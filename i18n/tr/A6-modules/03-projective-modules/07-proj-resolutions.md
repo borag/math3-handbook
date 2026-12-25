@@ -1,7 +1,7 @@
 ---
 title: Çözülümler
 source: content/A6-modules/03-projective-modules/07-proj-resolutions.md
-source_hash: "461eac02"
+source_hash: "66bf385c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \cdots \to P_2 \xrightarrow{d_2} P_1 \xrightarrow{d_1} P_0 \xrightarrow{\vare
 Her $P_i$ serbest olduğunda buna serbest çözülüm denir. $P_t \neq 0$ ve $i > t$ için $P_i = 0$ ise çözülümün uzunluğu $t$'dir.
 :::
 
+::: lean def:proj-resolution
+:::
+
 $M$'yi dışarıda bırakın. O zaman $P$, @def:exsq-chain-complex anlamında bir zincir kompleksidir ve tamlık, $k \geq 1$ için $H_k(P) = 0$ ve $H_0(P) = P_0 / \operatorname{im} d_1 \cong M$ olduğunu söyler. Yani bir çözülüm, $M$'yi aynı homolojiye sahip projektif modüllerden oluşan bir kompleksle değiştirir. A10 bu tür komplekslerle hesap yapar.
 
 Her modülün bir serbest çözülümü vardır. Serbest bir modülden $M$'ye örten bir $\varepsilon: F_0 \to M$ dönüşümü seçin (@prop:modh-quotient-of-free). Serbest bir $F_1$ modülünden $\ker \varepsilon$'a örten bir dönüşüm seçin ve $d_1$, bu dönüşümün $\ker \varepsilon \to F_0$ kapsama dönüşümüyle bileşkesi olsun. O zaman $\operatorname{im} d_1 = \ker \varepsilon$ olur. Aynı işlemi $\ker d_1$ ile sürdürün ve böyle devam edin. $R$ değişmeli ve Noether halkası, $M$ de sonlu üreteçli ise her çekirdek sonlu üreteçlidir, dolayısıyla her $F_i$ için $R^{n_i}$ alınabilir.
@@ -28,7 +31,7 @@ Yani bir esas ideal bölgesi üzerinde her sonlu üreteçli modülün, uzunluğu
 
 Smith normal biçimi $d_1$'i bulur. $P$ ve $Q$ tersinir, $D$ de rankı $r$ olan köşegen bir matris olmak üzere $D = PAQ$ ise $AQ = P^{-1}D$ olur. İlk $r$ sütundan sonraki sütunları $0$'dır. İlk $r$ sütunu ise $d_j \neq 0$ olmak üzere $d_je_j$ vektörlerine $P^{-1}$ uygulanarak bulunur, dolayısıyla doğrusal bağımsızdır. $Q$ tersinir olduğundan $AQ$ ile $A$'nın görüntüleri aynıdır.
 
-::: algorithm alg:proj-resolution (Bir Öklid bölgesi üzerinde serbest çözülüm)
+::: algorithm alg:proj-resolution (Bir Öklid bölgesi üzerinde serbest çözülüm) {lean="none: this library has not stated the steps of the algorithm yet"}
 Girdi: $\mathbb{Z}$ ya da $\mathbb{Q}[x]$ üzerinde $n \times m$ türünde bir $A$ matrisi. Çıktı: sütunları doğrusal bağımsız olan ve $A$ ile aynı görüntüye sahip $n \times r$ türünde bir $d_1$ matrisi; böylece $0 \to R^r \xrightarrow{d_1} R^n \to R^n/AR^m \to 0$ bir serbest çözülüm olur.
 
 1. $D = PAQ$ Smith normal biçimini ve rankı $r$'yi hesaplayın.

@@ -1,7 +1,7 @@
 ---
 title: Test problemi olarak en küçük kareler
 source: content/C4-optimization/06-gradient-descent/04-gdes-least-squares.md
-source_hash: "99ee6dd8"
+source_hash: "5f530597"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $A$, $m \times n$ boyutunda bir matris ve $b \in \mathbb{R}^m$ olsun ve şunu al
 $$ f(x) = \frac12 \lVert Ax - b \rVert^2 , \qquad \nabla f(x) = A^{\mathsf T} (Ax - b) , \qquad \nabla^2 f(x) = A^{\mathsf T} A . $$ {#eq:gdes-ls}
 $f$'nin minimum noktaları, $Ax = b$ sisteminin [[least-squares-solution|en küçük kareler çözümleri]]dir. $\sigma_1 \ge \sigma_2 \ge \dots \ge \sigma_n \ge 0$ sayıları $A$'nın [[singular-value|tekil değerleri]] olsun; $m < n$ ise $i > m$ için $\sigma_i = 0$ alınır.
 
-::: proposition prop:gdes-least-squares-constants (En küçük karelerin sabitleri)
+::: proposition prop:gdes-least-squares-constants (En küçük karelerin sabitleri) {lean="none: the proof needs singular values of matrices, which Mathlib does not link to smoothness constants"}
 @eq:gdes-ls ile verilen $f$ fonksiyonu dışbükeydir ve $L = \sigma_1^2$ ile L-pürüzsüzdür. Bu, böyle $L$ değerlerinin en küçüğüdür. $f$, ancak ve ancak $A$'nın rankı $n$ ise kuvvetli dışbükeydir; bu durumda en iyi modül $\mu = \sigma_n^2$ olur, dolayısıyla
 $$ \kappa = \frac{L}{\mu} = \Big( \frac{\sigma_1}{\sigma_n} \Big)^2 . $$
 :::

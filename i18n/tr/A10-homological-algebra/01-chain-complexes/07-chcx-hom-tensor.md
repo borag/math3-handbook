@@ -1,7 +1,7 @@
 ---
 title: "Hom kompleksi ve tensör çarpımı"
 source: content/A10-homological-algebra/01-chain-complexes/07-chcx-hom-tensor.md
-source_hash: "f4b3ec4f"
+source_hash: "db5967c9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Morfizmaların ve homotopilerin ortak bir yuvası vardır. $A^i \to B^{i+n}$ mor
 ::: definition def:chcx-hom-complex (Hom kompleksi)
 $A$ ve $B$ bir toplamsal kategoride kompleksler olsun. $\operatorname{Hom}^\bullet(A, B)$ **Hom kompleksi** (Hom complex), değişmeli grupların şu kompleksidir:
 $$ \operatorname{Hom}^n(A, B) = \prod_{i \in \mathbb{Z}} \operatorname{Hom}(A^i, B^{i+n}), \qquad d(f) = d_B f - (-1)^n f d_A \ \text{ şunun için: } f \in \operatorname{Hom}^n(A, B) . $$ {#eq:chcx-hom-complex}
+:::
+
+::: lean def:chcx-hom-complex
 :::
 
 İşaret $d^2 = 0$ olmasını sağlar: $d(d(f))$'de iki $d_B f d_A$ teriminin işaretleri terstir (@exr:chcx-signs). Bu işaret *işaret kuralına* uyar: derecesi $p$ olan bir sembol, derecesi $q$ olan bir sembolün öbür yanına geçtiğinde $(-1)^{pq}$ işareti ortaya çıkar. Diferansiyelin derecesi $1$'dir. Elemanlarla yazıldığında @eq:chcx-hom-complex şunu söyler:

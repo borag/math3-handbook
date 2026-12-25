@@ -1,7 +1,7 @@
 ---
 title: "Üç kare"
 source: content/T5-local-fields/12-hasse-minkowski/06-lhmk-three-squares.md
-source_hash: "ebe685e1"
+source_hash: "d19bef46"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Hangi sayılar üç karenin toplamıdır? İlk sayıları deneyin: $1$, $2 = 1 +
 $1$'den $256$'ya kadar olan sayılar, satırları sekizerlik olan dört blokta. Her satırın solunda onun ilk sayısı vardır. Dolu bir hücre, üç karenin toplamı olmayan bir sayıdır. $7$, $15$, $23$ ve benzerlerinin sütunu doludur. Öteki dolu hücreler böyle sayıların $4$ ve $16$ katlarıdır.
 :::
 
-::: theorem thm:lhmk-three-squares (Üç kare)
+::: theorem thm:lhmk-three-squares (Üç kare) {lean="none: this library has only one direction, for one class of numbers modulo 8"}
 $n \geq 1$ bir tam sayı olsun. O zaman $n = x^2 + y^2 + z^2$'nin, ancak ve ancak $n$, $a, b \geq 0$ ile $4^a(8b + 7)$ biçiminde değilse, $x, y, z \in \mathbb{Z}$ olan bir çözümü vardır.
 :::
 

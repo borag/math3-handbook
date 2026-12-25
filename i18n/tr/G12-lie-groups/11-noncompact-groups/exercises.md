@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G12-lie-groups/11-noncompact-groups/exercises.md
-source_hash: "3a0503b4"
+source_hash: "7f6521e8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -89,4 +89,7 @@ $SL(3, \mathbb{R})$'de $a = \exp\operatorname{diag}(1, \frac14, -\frac54)$ için
 
 ::: exercise exr:ncss-lean {level=2 lean=true}
 $F$ bir cisim ve $g \in SL(2, F)$ olsun. $g$'nin üst üçgen olduğunu ya da $w = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ ve determinantı $1$ olan üst üçgen $b, b'$ ile $g = bwb'$ olduğunu Lean'de ispatlayın.
+:::
+
+::: lean exr:ncss-lean
 :::

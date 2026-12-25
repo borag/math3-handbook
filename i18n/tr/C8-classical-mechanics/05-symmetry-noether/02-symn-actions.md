@@ -1,7 +1,7 @@
 ---
 title: "Q üzerinde etki eden gruplar"
 source: content/C8-classical-mechanics/05-symmetry-noether/02-symn-actions.md
-source_hash: "85a34405"
+source_hash: "6efed370"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bir karenin simetrisi, karenin kendisine bir dönüşümüdür. Mekanik bir sist
 ::: definition def:symn-tangent-lift (Teğet yükseltme)
 $h \colon Q \to Q$ pürüzsüz bir dönüşüm olsun. Onun **teğet yükseltme**si (tangent lift) şu dönüşümdür:
 $$ Th \colon TQ \to TQ , \qquad Th(p, v) = \bigl( h(p), dh_p(v) \bigr) . $$ {#eq:symn-tangent-lift}
+:::
+
+::: lean def:symn-tangent-lift
 :::
 
 Bir haritada, $Dh$ Jacobi matrisiyle, $Th(q, v) = (h(q), Dh(q)v)$'dir. Tanımın hareketler için bir anlamı vardır. $\gamma$, $Q$'da bir eğriyse, zincir kuralı (@thm:tgt-chain-rule) gereğince $h \circ \gamma$ eğrisinin hız vektörü $dh_{\gamma(t)}(\gamma'(t))$'dir. Demek ki $h \circ \gamma$'nın yükseltmesi, $\gamma$'nın yükseltmesine uygulanan $Th$'dir. Zincir kuralı $T(h \circ k) = Th \circ Tk$'yi de verir. @fig:symn-tangent-lift içinde dönüşüm ızgarayı büker ve hız vektörünü eğriyle birlikte taşır.
@@ -31,6 +34,9 @@ $$ L\bigl( h(p), dh_p(v) \bigr) = L(p, v) \qquad \text{şunların her biri için
 $L$, $t$'ye bağlıysa bu, her $t$ anında, aynı $h$ dönüşümüyle sağlanmalıdır.
 :::
 
+::: lean def:symn-symmetry
+:::
+
 İki simetrinin bileşkesi bir simetridir, bir simetrinin tersi de öyle. Demek ki simetriler bir grup oluşturur.
 
 ::: proposition prop:symn-maps-motions (Bir simetri hareketleri hareketlere götürür)
@@ -41,6 +47,9 @@ $h$, $(Q, L)$'nin bir simetrisi ve $\gamma$ bir hareket olsun. O zaman $h \circ 
 $(V, q)$, $\gamma$'nın uğradığı bir harita olsun. O zaman $q \circ h^{-1}$, $h(V)$ üzerinde bir haritadır. Bu iki haritada $h$'nin koordinat biçimi $q \mapsto q$'dur ve teğet yükseltmesinin doğal haritalardaki biçimi $(q, v) \mapsto (q, v)$'dir. @eq:symn-symmetry gereğince $L$ her ikisinde de aynı $L(q, v, t)$ fonksiyonudur. Demek ki $\gamma$'nın birinci haritadaki koordinatları ile $h \circ \gamma$'nın ikinci haritadaki koordinatları aynı eğridir ve aynı denklemleri sağlar. @thm:lagm-coordinate-free gereğince denklemler o zaman $h \circ \gamma$ için her haritada geçerlidir.
 :::
 
+::: lean prop:symn-maps-motions
+:::
+
 Mekaniğin sistemleri için koşul, gözle kontrol edebileceğiniz iki parçaya ayrılır.
 
 ::: proposition prop:symn-natural (Doğal bir sistemin simetrileri)
@@ -49,6 +58,9 @@ $L(p, v) = \frac12\lvert v\rvert_g^2 - U(p)$ bir [[natural-mechanical-system|do�
 
 ::: proof
 $h$ bir izometriyse ve $U$'yu koruyorsa $L$'nin her iki terimini de korur. Tersine, @eq:symn-symmetry içinde $v = 0$ koyun. Bu $U(h(p)) = U(p)$ verir. Demek ki bütün $v$'ler için $\lvert dh_p(v)\rvert_g = \lvert v\rvert_g$'dir. $4\langle v, w\rangle = \lvert v + w\rvert^2 - \lvert v - w\rvert^2$ özdeşliği gereğince $dh_p$ dönüşümü bütün iç çarpımları da korur.
+:::
+
+::: lean prop:symn-natural
 :::
 
 Kütleler $g$ metriğinin bir parçasıdır. Uzayda $T = \frac12\sum_i m_i\lvert\mathbf{x}_i'\rvert^2$ olan noktalar için, her noktayı aynı $\mathbf{b}$ kadar kaydıran dönüşüm bir izometridir. Her noktayı aynı $R \in SO(3)$ ile döndüren dönüşüm de öyle. $U$ yalnızca noktalar arasındaki uzaklıklara bağlıysa ikisi de simetridir.

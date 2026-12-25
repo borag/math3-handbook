@@ -1,7 +1,7 @@
 ---
 title: Cebirlerin tensör çarpımı
 source: content/A6-modules/05-tensor-modules/06-tnsm-algebras.md
-source_hash: "aa42c062"
+source_hash: "bdf38368"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:tnsm-algebra (Değişmeli bir halka üzerinde cebir)
 $R$ değişmeli bir halka olsun. Görüntüsü $A$'nın merkezinde bulunan, yani her $r \in R$ ve $a \in A$ için $\iota(r)a = a\iota(r)$ koşulunu sağlayan bir $\iota : R \to A$ halka homomorfizmasıyla birlikte verilen bir $A$ halkasına **halka üzerinde cebir** (algebra over a ring), açıkça $R$ üzerinde bir cebir ya da kısaca bir **$R$-cebiri** ($R$-algebra) denir. $R$-cebirlerinin bir $A \to B$ homomorfizması, her $r$ için $f(\iota_A(r)) = \iota_B(r)$ olan bir $f$ halka homomorfizmasıdır.
+:::
+
+::: lean def:tnsm-algebra
 :::
 
 $A$ bir $R$-cebiri ise $ra = \iota(r)a$ ile $A$ bir $R$-modüldür ve $\iota(r)$ merkezde olduğu için çarpımı $R$-çift doğrusaldır. Tersine, birleşmeli çift doğrusal bir çarpımı ve bir $1$ birimi olan bir $R$-modül, $\iota(r) = r1$ ile bir $R$-cebiridir.
@@ -40,6 +43,9 @@ $$ h\bigl((a \otimes b)(a' \otimes b')\bigr) = f(aa')g(bb') = f(a)g(b) \cdot f(a
 Çift doğrusallıkla her yerde $h(ww') = h(w)h(w')$ olur ve $h(1 \otimes 1) = 1$'dir. Böyle her $h$ için $h(a \otimes b) = h(a \otimes 1)h(1 \otimes b) = f(a)g(b)$ olur, bu yüzden $h$ tektir.
 :::
 
+::: lean thm:tnsm-algebra
+:::
+
 Bir $R$-cebiri $A$'nın $S \otimes_R A$ baz değişimi bir $S$-cebiridir. @ex:tnsm-gaussian-mod-p içindeki $\mathbb{Z}[i]/(p)$ buna bir örnektir.
 
 ::: example ex:tnsm-polynomials (İki polinom halkası)
@@ -62,6 +68,9 @@ $$ \kappa\bigl((A \otimes B)(C \otimes D)\bigr) = \kappa(AC \otimes BD) = AC \ot
 bu yüzden $\kappa$ çift doğrusallıkla çarpımsaldır ve $\kappa(I_m \otimes I_n) = I_{mn}$'dir. @def:tp-kronecker gereğince $\kappa(E_{ij} \otimes E_{kl})$, $(i - 1)n + k$ satırı ile $(j - 1)n + l$ sütunundaki matris birimidir. Bu, $M_{mn}(k)$'nin her matris birimini bir kez verir. Böylece $\kappa$, kaynağın $E_{ij} \otimes E_{kl}$ tabanını (@thm:tnsm-free) bir tabana götürür.
 :::
 
+::: lean prop:tnsm-matrix-algebras
+:::
+
 Örneğin $(E_{12} \otimes E_{21})(E_{21} \otimes E_{11}) = E_{11} \otimes E_{21}$. @fig:tnsm-kronecker içinde bu, $M_4(k)$'de $E_{23}E_{31} = E_{21}$ olarak okunur.
 
 ::: figure fig:tnsm-kronecker {fig=a6-tnsm-kronecker width=0.8}
@@ -82,6 +91,9 @@ Ayrıca $\psi(e_1) = (1, 0)$ ve $\psi(e_2) = (0, 1)$ olur.
 $f(z) = (z, z)$ ve $g(w) = (w, \bar w)$ dönüşümleri $\mathbb{R}$-cebiri homomorfizmalarıdır, bu yüzden @thm:tnsm-algebra teoreminin 3. maddesi $\psi(z \otimes w) = f(z)g(w)$'yi bir homomorfizma yapar. Gerçek taban üzerinde şunu verir:
 $$ \psi(1 \otimes 1) = (1, 1), \quad \psi(1 \otimes i) = (i, -i), \quad \psi(i \otimes 1) = (i, i), \quad \psi(i \otimes i) = (-1, 1) . $$
 Birincinin ve sonuncunun farkının yarısı ile toplamının yarısı $\psi(e_1) = (1, 0)$ ve $\psi(e_2) = (0, 1)$ verir. Ortadaki ikisi aynı biçimde $(i, 0)$ ve $(0, i)$ verir. Böylece $\psi$ örtendir. İki tarafın da $\mathbb{R}$ üzerinde boyutu $4$ olduğu için $\psi$ bir izomorfizmadır. O zaman $e_1$ ve $e_2$, görüntüleri bu özelliklere sahip olduğu için belirtilen özelliklere sahiptir.
+:::
+
+::: lean prop:tnsm-cc
 :::
 
 @fig:tnsm-cc, $\psi$'nin iki koordinatını gösteriyor. $\psi$, $\mathbb{C} \times \mathbb{C}$ üzerine bir halka izomorfizması olduğu için $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C}$'nin sıfır bölenleri vardır: $(i \otimes 1 - 1 \otimes i)(i \otimes 1 + 1 \otimes i) = -1 \otimes 1 + 1 \otimes 1 = 0$.

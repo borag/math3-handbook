@@ -1,7 +1,7 @@
 ---
 title: "Kleisli ve Eilenberg-Moore kategorileri"
 source: content/F6-category-theory/08-monads/04-mnd-kleisli.md
-source_hash: "365ec511"
+source_hash: "9860b141"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Belki monadının Kleisli kategorisi, kümelerin ve kısmi fonksiyonların $\mat
 $X$'ten $Y$'ye her kısmi fonksiyon tek bir $X \to Y + 1$ fonksiyonundan gelir, bu yüzden funktör her hom-kümesi üzerinde birebir örtendir. $\eta_X$ birim morfizması, her yerde tanımlı olan $X \to X + 1$ içermesidir. $f \colon X \to Y + 1$ ve $g \colon Y \to Z + 1$ olsun. $T(g)$ fonksiyonu $Y$ üzerinde $g$'dir ve $\ast$'ı dıştaki yeni noktaya gönderir, $\mu_Z$ ise iki yeni noktayı birleştirir. Demek ki $(g \circ_T f)(x)$, $f(x) \in Y$ olduğunda $g(f(x))$'tir ve $f(x) = \ast$ olduğunda $\ast$'dır. Bu, kısmi fonksiyonların bileşkesidir: $f$, $x$'te tanımlı ve $g$, $f(x)$'te tanımlı olduğunda $x$'te tanımlıdır.
 :::
 
+::: lean prop:mnd-maybe-partial
+:::
+
 @fig:mnd-kleisli içindeki resim, kısmi fonksiyonların bir bileşkesini bu yolla hesaplar.
 
 ::: figure fig:mnd-kleisli {fig=f6-mnd-kleisli width=0.95}
@@ -50,6 +53,9 @@ $X = \{0, 1, 2, 3\}$ üzerindeki belki monadı için iki kısmi fonksiyonun Klei
 2. her $x \in X$ için:
 3. | $h(x) = \mu_Z(T(g)(f(x)))$ olsun
 4. $h$'yi döndürün
+:::
+
+::: lean alg:mnd-kleisli
 :::
 
 Maliyet, $O(|T(Y)| + |T(T(Z))|)$ adım alan adım 1'in tablolarından sonra $O(|X|)$ adımdır. Döngü şudur.

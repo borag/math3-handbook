@@ -1,7 +1,7 @@
 ---
 title: Bir cebirsel kapanışın varlığı ve tekliği
 source: content/A5-galois-theory/11-algebraic-closure/02-aclo-closure.md
-source_hash: "724ce950"
+source_hash: "d1ae02dc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\mathbb{F}_p$ ya da $\mathbb{F}_p(t)$ gibi bir cisim bilinen hiçbir cebirsel k
 
 ::: definition def:aclo-closure (Cebirsel kapanış)
 $K$ bir cisim olsun. $L$, $K$ üzerinde cebirsel ve $L$ cebirsel kapalı ise bir $L/K$ genişlemesine $K$'nin bir **cebirsel kapanış**ı (algebraic closure) denir. $K$'nin bir cebirsel kapanışını $\overline{K}$ ile yazarız.
+:::
+
+::: lean def:aclo-closure
 :::
 
 @prop:aclo-qbar-closed gereğince $\overline{\mathbb{Q}}$, $\mathbb{Q}$'nun bir cebirsel kapanışıdır. $[\mathbb{C} : \mathbb{R}] = 2$ olduğundan $\mathbb{C}$, $\mathbb{R}$'nin bir cebirsel kapanışıdır, ama $\pi$, $\mathbb{Q}$ üzerinde cebirsel olmadığından $\mathbb{Q}$'nun bir cebirsel kapanışı değildir.
@@ -36,6 +39,9 @@ olur. $g_i$ yalnızca sonlu sayıda değişken kullanır. @thm:splf-existence ge
 **Adım 2: tekrar.** Adım 1'i $E_1$'e uygulayıp $E_2$'yi, sonra $E_2$'ye uygulayıp $E_3$'ü elde edin ve böyle sürdürün. Bu, $K \subseteq E_1 \subseteq E_2 \subseteq \cdots$ zincirini verir. Bu zincirde $E_n$ üzerinde derecesi en az 1 olan her polinomun $E_{n+1}$ içinde bir kökü vardır. $E$, zincirin birleşimi olsun. Herhangi iki eleman ortak bir $E_n$ içinde yer aldığından $E$ bir cisimdir.
 
 **Adım 3: $E$ bir cebirsel kapanıştır.** Her $E_{n+1}$, $E_n$ üzerinde cebirseldir, dolayısıyla @thm:fext-algebraic-tower ve tümevarımla her $E_n$, $K$ üzerinde cebirseldir. Yani $E$, $K$ üzerinde cebirseldir. $f \in E[x]$ derecesi en az 1 olan bir polinom olsun. Sonlu sayıdaki katsayıları bir $E_n$ içinde yer alır, bu yüzden $f$'nin $E_{n+1} \subseteq E$ içinde bir kökü vardır. Demek ki $E$ cebirsel kapalıdır.
+:::
+
+::: lean thm:aclo-existence
 :::
 
 @fig:aclo-artin içindeki resim, $K = \mathbb{Q}$ için 1. adımı gösterir.
@@ -73,6 +79,9 @@ $M \neq L$ olsun ve $\alpha \in L \setminus M$ alın. Bu eleman $M$ üzerinde ce
 Son ifade için $C = L'$ alın ve $\sigma$, $K \to L'$ içerme dönüşümü olsun. $L'$, $K$ üzerinde cebirseldir, dolayısıyla 2. madde uygulanır.
 :::
 
+::: lean thm:aclo-uniqueness
+:::
+
 Teoremdeki izomorfizma tek değildir. $K = \mathbb{R}$ ve $L = L' = \mathbb{C}$ için hem birim dönüşüm hem de karmaşık eşlenik alma $\mathbb{R}$ üzerinde izomorfizmadır; $\overline{\mathbb{Q}}$'nun ise $\mathbb{Q}$ üzerinde sayılamaz sayıda otomorfizması vardır (@exr:aclo-galois-qbar). Bu yüzden $\overline{K}$ bir cebirsel kapanışı yalnızca sabitlemediğimiz bir izomorfizma farkıyla adlandırır.
 
 Teoremin 1. maddesi gereğince $K$'nin her cebirsel genişlemesi $K$ üzerinde $\overline{K}$ içine gömülür, böylece bunların hepsine aynı cismin alt cisimleri gibi bakabiliriz.
@@ -93,6 +102,9 @@ $\Omega$, $\mathbb{F}_p$'nin bir cebirsel kapanışı olsun.
 1. $x^{p^m} - x$ polinomu $\Omega$ üzerinde parçalanır ve türevi $-1$'dir, bu yüzden $p^m$ farklı kökü vardır. Bu kökler @thm:ffld-existence gereğince bir cisim oluşturur. $F^\times$'in mertebesi $p^m - 1$ olduğundan, $p^m$ elemanlı her $F$ alt cismi her $a \in F$ için $a^{p^m} = a$ eşitliğini sağlar. Yani $F$, köklerin kümesinin içindedir ve iki kümenin eleman sayısı aynıdır.
 2. Bu, @thm:ffld-subfields sonucunun $\mathbb{F}_{p^n}$ cismine uygulanmasıdır, çünkü iki cisim de $\Omega$ içinde yer alır ve her biri kendi büyüklüğündeki tek alt cisimdir.
 3. $n! \mid (n + 1)!$ olduğundan 2. madde gereğince bu cisimler bir zincir oluşturur. $\alpha \in \Omega$ olsun. O, $\mathbb{F}_p$ üzerinde bir $m$ derecesiyle cebirseldir, bu yüzden $\mathbb{F}_p(\alpha)$ cisminin $p^m$ elemanı vardır ve 1. madde gereğince $\mathbb{F}_{p^m}$'ye eşittir. $m \mid m!$ olduğundan 2. madde $\alpha \in \mathbb{F}_{p^{m!}}$ sonucunu verir.
+:::
+
+::: lean prop:aclo-fpbar
 :::
 
 @fig:aclo-fpbar içindeki resim, 3. maddedeki zinciri ve $m \mid 12$ için $\mathbb{F}_{p^m}$ alt cisimlerini gösterir.

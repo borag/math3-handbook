@@ -1,7 +1,7 @@
 ---
 title: "Morfizmaların özellikleri"
 source: content/G13-schemes/05-properties-of-morphisms/02-mph-permanence.md
-source_hash: "f5e2c6ae"
+source_hash: "84f61445"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ $V$ afin ve $y \in V$ olsun. $y \in V_i$ olan bir $i$ seçin. @prop:schm-basis �
 Bir $f : X \to Y$ morfizması, $Y$'nin her $V$ afin açık kümesi için $f^{-1}(V)$ kuazi kompakt ise bir **kuazi kompakt morfizma**dır (quasi-compact morphism). Her $f^{-1}(V)$ kuazi ayrılmış bir şema ise bir *kuazi ayrılmış morfizmadır* (@def:schm-qcqs).
 :::
 
+::: lean def:mph-quasi-compact
+:::
+
 Bu, @prop:fpr-image önermesinin gerektirdiği koşuldur. $X$ bir Noether şeması ise $X$'in her alt kümesi kuazi kompakttır, dolayısıyla $X$'ten çıkan her morfizma kuazi kompakt ve kuazi ayrılmıştır. Demek ki koşullar yalnızca Noether dünyasının dışında ya da sonsuz birleşimler için sağlanmayabilir.
 
 ::: example ex:mph-quasi-compact (Kuazi kompakt olmayan iki morfizma)
@@ -58,6 +61,9 @@ Bu, @prop:fpr-image önermesinin gerektirdiği koşuldur. $X$ bir Noether şemas
 
 ::: definition def:mph-affine (Afin morfizma)
 Bir $f : X \to Y$ morfizması, $Y$'nin her $V$ afin açık kümesi için $f^{-1}(V)$ afin ise bir **afin morfizma**dır (affine morphism).
+:::
+
+::: lean def:mph-affine
 :::
 
 Her $\operatorname{Spec} B \to \operatorname{Spec} A$ morfizması afindir, çünkü bir $V$ afin açık kümesinin ters görüntüsü $\operatorname{Spec} B \times_{\operatorname{Spec} A} V$ afin şemasıdır (@lem:fpr-affine). Kapalı daldırmalar @cor:fpr-closed-pieces gereğince afindir. $\mathbb{A}^n_S \to S$ izdüşümü afindir.
@@ -91,6 +97,9 @@ Kuazi kompakt, kuazi ayrılmış ve afin özellikleri bileşke altında ve taban
 *Bileşke.* $f : X \to Y$ ve $g : Y \to S$ morfizmalar, $V \subseteq S$ de afin ve açık olsun. $f$ ve $g$ afin ise $g^{-1}(V)$ afindir, $f^{-1}(g^{-1}(V))$ da öyledir. $f$ ve $g$ kuazi kompakt ise $g^{-1}(V)$, $V_j$ afin açık kümelerinin sonlu bir birleşimidir. Demek ki $f^{-1}(g^{-1}(V))$, $f^{-1}(V_j)$ kuazi kompakt kümelerinin sonlu birleşimidir. Kuazi ayrılmış morfizmalar için @exr:mph-quasi-compact-base-change alıştırmasının 2. maddesi bileşkeyi ve taban değişimini ele alır.
 
 *Taban değişimi.* $X \to S$ özelliği taşısın ve $S' \to S$ bir morfizma olsun. $S'$'yü, görüntüleri $S$'nin $V_i$ afin açık kümelerinde olan $T_i$ afin açık kümeleriyle örtün. $T_i$'nin $X_{S'}$'deki ters görüntüsü $X_i \times_{V_i} T_i$'dir; burada $X_i$, $V_i$'nin $X$'teki ters görüntüsüdür. @thm:mph-affine-local gereğince tek bir $i$'ye bakmak yeter. Demek ki $S = \operatorname{Spec} A$ ve $S' = \operatorname{Spec} A'$ olsun. $X = \operatorname{Spec} B$ ise $X_{S'} = \operatorname{Spec}(B \otimes_A A')$ afindir. Kuazi kompakt durum @exr:mph-quasi-compact-base-change alıştırmasının 1. maddesidir.
+:::
+
+::: lean prop:mph-permanence
 :::
 
 ::: check chk:mph-permanence

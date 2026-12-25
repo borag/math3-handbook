@@ -1,7 +1,7 @@
 ---
 title: Parçalanma cisimleri
 source: content/A5-galois-theory/02-splitting-fields/03-splf-splitting.md
-source_hash: "c6df892d"
+source_hash: "9038dc60"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $f \in K[x]$ polinomunun derecesi $n \geq 1$ olsun. $f$, $L$ üzerinde $c(x - \alpha_1) \cdots (x - \alpha_n)$ biçiminde parçalanıyorsa ve $L = K(\alpha_1, \dots, \alpha_n)$ ise $L/K$ genişlemesine $f$'nin $K$ üzerindeki **parçalanma cismi** (splitting field) denir.
 :::
 
+::: lean def:splf-splitting-field
+:::
+
 Demek ki @thm:splf-existence, her $f$ için bir parçalanma cismi olduğunu söyler. $f$ büyük bir $M \supseteq K$ cismi üzerinde zaten parçalanıyorsa, $\alpha_1, \dots, \alpha_n$ kökleri $M$ içindedir ve $K(\alpha_1, \dots, \alpha_n) \subseteq M$ bir parçalanma cismidir. $K = \mathbb{Q}$ için her zaman $M = \mathbb{C}$ alırız, çünkü cebirin temel teoremine göre her polinom $\mathbb{C}$ üzerinde parçalanır. Bir $L$ parçalanma cismi, aynı zamanda $f$'nin parçalandığı en küçük cisimdir: $f$, $K \subseteq E \subseteq L$ koşulunu sağlayan bir $E$ üzerinde parçalanıyorsa $E$ bütün kökleri içerir, dolayısıyla $E = L$ olur.
 
 ::: proposition prop:splf-degree-bound (Bir parçalanma cisminin derecesi)
@@ -20,6 +23,9 @@ $L$, $n$ dereceli $f \in K[x]$ polinomunun bir parçalanma cismi olsun. O zaman 
 
 ::: proof
 Sınır, @thm:splf-existence içindeki ikinci iddiadır. $p$, $d$ dereceli bir indirgenemez çarpan ise @prop:splf-split-factors gereğince $p$, $L$ üzerinde parçalanır, bu yüzden $p$'nin $L$ içinde bir $\alpha$ kökü vardır. $\alpha$'nın minimal polinomu, $p$'nin baş katsayısına bölünmüş hâlidir, dolayısıyla $[K(\alpha) : K] = d$ olur ve @cor:fext-degree-divides gereğince $d$, $[L : K]$ sayısını böler.
+:::
+
+::: lean prop:splf-degree-bound
 :::
 
 $L$ içindeki her eleman $K$ üzerinde cebirselse $L/K$ genişlemesine **cebirsel genişleme** (algebraic extension) denir. Sonlu bir genişleme cebirseldir (@thm:fext-finite-algebraic). Yani bir parçalanma cismi, sonlu dereceli bir cebirsel genişlemedir. Cebirsel sayılar cismi $\overline{\mathbb{Q}}$, $\mathbb{Q}$ üzerinde cebirseldir ve sonlu değildir.

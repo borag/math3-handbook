@@ -1,7 +1,7 @@
 ---
 title: "Oktonyonlar ve G2 grubu"
 source: content/G12-lie-groups/10-compact-classification/08-ccls-g2.md
-source_hash: "3e68d9a6"
+source_hash: "d9a7ddab"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ En küçük istisnai grubun boyutu $14$'tür. Onu Lie cebirleri olmadan kurabili
 Şu çarpımı taşıyan $\mathbb{O} = \mathbb{H} \times \mathbb{H}$ gerçek vektör uzayına **oktonyonlar** (octonions) denir:
 $$ (a, b)(c, d) = (ac - \bar db, \; da + b\bar c) . $$ {#eq:ccls-octonion-product}
 $x = (a, b)$'nin eşleniği $\bar x = (\bar a, -b)$, normu ise $N(x) = |a|^2 + |b|^2$'dir.
+:::
+
+::: lean def:ccls-octonions
 :::
 
 $(a, 0)$ yerine $a$ yazarız ve $\ell = (0, 1)$ deriz. O zaman $(a, b) = a + b\ell$'dir ve @eq:ccls-octonion-product, $a, b \in \mathbb{H}$ için şunu söyler:
@@ -28,7 +31,7 @@ Yedi birimin çarpımları. Biri çember olarak çizilmiş yedi doğru, $(1,2,3)
 
 Daha zayıf bir kural ayakta kalır. $\langle\ , \ \rangle$, $\mathbb{O} = \mathbb{R}^8$ üzerindeki standart iç çarpım olsun, dolayısıyla $N(x) = \langle x, x\rangle$'tir. Bir oktonyon $1$'e ortogonalse, yani $\bar x = -x$ ise sanaldır.
 
-::: lemma lem:ccls-octonion-rules (Oktonyonlar için kurallar)
+::: lemma lem:ccls-octonion-rules (Oktonyonlar için kurallar) {lean="none: this library has stated only part 1, on the norm and the conjugate of a product"}
 Bütün $x, y, z \in \mathbb{O}$ için:
 
 1. $N(xy) = N(x)N(y)$ ve $\overline{xy} = \bar y\bar x$'tir;

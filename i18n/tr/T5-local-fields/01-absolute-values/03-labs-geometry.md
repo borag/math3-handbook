@@ -1,7 +1,7 @@
 ---
 title: "Diskler ve üçgenler"
 source: content/T5-local-fields/01-absolute-values/03-labs-geometry.md
-source_hash: "04943801"
+source_hash: "957f5c98"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ $K$, Arşimetçi olmayan bir değerlemeli cisim olsun.
 3. $A$, yarıçapı $r$ olan bir disk olsun. $c \in A$ ise 1. madde gereğince $D^{-}(c, r) \subseteq A$'dır, dolayısıyla $A$ açıktır. $c \notin A$ ise $D^{-}(c, r)$, $A$'dan ayrıktır. Aksi hâlde ikisinin ortak bir $d$ noktası vardır ve 1. madde $c \in D^{-}(c, r) = D^{-}(d, r) \subseteq A$ verir. Demek ki $A$'nın tümleyeni açık, $A$ ise kapalıdır.
 
 4. $a, a' \in A$ ve $b \in B$ olsun, $r$ de $A$'nın yarıçapı olsun. $a$, $A$'nın bir merkezi ve $b \notin A$ olduğundan, her iki durumda da, yani kapalı disk için de açık disk için de, $\lvert a - a' \rvert < \lvert a - b \rvert$ olur. Demek ki $\lvert a' - b \rvert = \lvert (a' - a) + (a - b) \rvert = \lvert a - b \rvert$'dir. Aynı biçimde $b$'yi $B$'nin içinde hareket ettirebiliriz.
+:::
+
+::: lean prop:labs-discs
 :::
 
 Adlardaki “açık” ve “kapalı” sözcükleri hangi eşitsizliği aldığımızı söyler. Topolojide her iki tür de açık ve kapalıdır. @fig:labs-discs içindeki boşluklar, 4. madde gereğince, gerçektir.

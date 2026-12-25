@@ -1,7 +1,7 @@
 ---
 title: "Bir Brown yolunun içinde bir yürüyüş"
 source: content/P4-stochastic-processes/13-donsker/06-dnsk-skorokhod.md
-source_hash: "c7ca3631"
+source_hash: "df906581"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $\mu$'nün değerleri, $0.4, 0.4, 0.2$ olasılıklarıyla, $-1, 0, 2$ olsun. Ort
 Rastgele düzeylerle, $4$ numpy tohumuyla simüle edilmiş Skorokhod gömmeleri. (a) @ex:dnsk-three-values örneğindeki dağılım, $-1$ ve $2$ düzeyleriyle: çıkış zamanlarına kadar üç yol. (b) $[-1, 1]$ üzerinde düzgün dağılım: her biri, yolun renginde çizilen kendi düzey çiftiyle birlikte üç yol.
 :::
 
-::: algorithm alg:dnsk-embed (Sonlu sayıda değeri olan bir dağılımı gömmek)
+::: algorithm alg:dnsk-embed (Sonlu sayıda değeri olan bir dağılımı gömmek) {lean="none: this library has only one identity of the weights, not the embedding"}
 `Pair`, düzeyleri @eq:dnsk-pair-law ile çeker. `Embed`, @alg:ctm-exit algoritmasındaki, iki ızgara anı arasında geçiş testiyle, yolu çıkışına kadar izler.
 
 ```go file=examples/P4/donsker/donsker.go region=embed
@@ -95,9 +95,6 @@ func Embed(rng *rand.Rand, u, v, h float64) (t, level float64) {
     }
 }
 ```
-:::
-
-::: lean alg:dnsk-embed
 :::
 
 $0.01$ zaman adımı ve $3$ tohumuyla $20000$ çalıştırmada $-1, 0, 2$ değerleri 0.4013, 0.4009 ve 0.1977 oranlarıyla gelir ve $\tau$'nun ortalaması 1.199'dur. Program $\tau$ olarak zaman adımının sonunu verir; bu, biraz geçtir.

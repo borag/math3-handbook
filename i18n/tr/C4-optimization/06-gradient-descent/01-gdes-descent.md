@@ -1,7 +1,7 @@
 ---
 title: İniş yöntemleri
 source: content/C4-optimization/06-gradient-descent/01-gdes-descent.md
-source_hash: "1f25f9c7"
+source_hash: "2b7d612a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ $L = 0.45$ olan $f(x) = \log(1 + e^x) + \frac{1}{10} x^2$ fonksiyonunda $t = 1/L
 
 ## Sabit adım uzunluklu algoritma
 
-::: algorithm alg:gdes-fixed (Sabit adım uzunluklu gradyan inişi)
+::: algorithm alg:gdes-fixed (Sabit adım uzunluklu gradyan inişi) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Girdi: $f$ ve gradyanı, bir $x_0$ başlangıç noktası, bir $t > 0$ adımı ve bir $n$ adım sayısı.
 1. $x = x_0$ ve $g = \nabla f(x)$ olsun; $f(x)$ ve $\lVert g \rVert$ değerlerini kaydedin
 2. $k = 0, 1, \dots, n - 1$ için:

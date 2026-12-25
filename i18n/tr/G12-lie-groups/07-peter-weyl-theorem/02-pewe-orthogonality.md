@@ -1,7 +1,7 @@
 ---
 title: "Matris katsayıları"
 source: content/G12-lie-groups/07-peter-weyl-theorem/02-pewe-orthogonality.md
-source_hash: "9fef2232"
+source_hash: "56c11e67"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $G$'nin $V$ üzerindeki bir temsili, @def:sutw-representation tanımındaki gibi
 $V$, kompakt bir $G$ grubunun, üzerinde değişmez bir iç çarpım bulunan bir temsili olsun. $v, w \in V$ için
 $$ \varphi_{v,w} \colon G \to \mathbb{C} , \qquad \varphi_{v,w}(g) = \langle v, gw \rangle $$ {#eq:pewe-coefficient}
 fonksiyonuna bir **temsilin matris katsayısı** (matrix coefficient of a representation) denir; buradaki temsil $V$'dir. $v, w \in V$ olan bütün $\varphi_{v,w}$'lerin germesi $\mathcal{M}(V) \subseteq C(G)$'dir. Sonlu sayıda temsilin matris katsayılarının bir toplamına **temsil fonksiyonu** (representative function) denir ve $\mathcal{R}(G)$ bunların hepsinin kümesidir.
+:::
+
+::: lean def:pewe-matrix-coefficient
 :::
 
 $e_1, \dots, e_d$, $V$'nin bir ortonormal tabanı ise $\varphi_{e_i, e_j}(g) = \langle e_i, ge_j \rangle$, $g$'nin matrisinin $(i, j)$ elemanıdır. Bu $d^2$ eleman $\mathcal{M}(V)$'yi gerer. Aynı biçimde $\mathcal{M}(V)$, $\ell$ doğrusal form olmak üzere $g \mapsto \ell(gw)$ fonksiyonlarının germesidir. Demek ki iç çarpıma bağlı değildir ve $V \cong V'$ ise $\mathcal{M}(V) = \mathcal{M}(V')$'dür.

@@ -1,7 +1,7 @@
 ---
 title: "Bir taban üzerindeki şemalar"
 source: content/G13-schemes/04-fibre-products/02-fpr-base.md
-source_hash: "7ff554e5"
+source_hash: "92fd1c03"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\mathbb{R}$ üzerinde bir cebir, $\mathbb{R}$'den bir homomorfizması olan bir 
 
 ::: definition def:fpr-over (Bir taban üzerinde şema)
 $S$ bir şema olsun. Bir $X \to S$ morfizmasıyla, yani *yapı morfizmasıyla* birlikte bir $X$ şemasına bir **S-şeması** (S-scheme) denir. $X$'ten $Y$'ye bir *$S$-morfizması*, $Y \to S$ ile bileşkesi $X$'in yapı morfizması olan bir $h : X \to Y$ morfizmasıdır. $S$-morfizmalarının kümesi için $\operatorname{Hom}_S(X, Y)$ yazarız. $S = \operatorname{Spec} A$ ise *$A$-şeması* ve *$A$-morfizması* da deriz.
+:::
+
+::: lean def:fpr-over
 :::
 
 @thm:aff-adjunction gereğince bir $A$-şeması, bir $A \to \Gamma(X, \mathcal{O}_X)$ homomorfizmasıyla birlikte bir $X$ şemasıdır. Demek ki bütün $\mathcal{O}_X(U)$ halkaları $A$-cebirleridir ve kısıtlamalar $A$-doğrusaldır. Bir morfizma, ancak ve ancak fonksiyonları geri çekmesi $A$-doğrusal ise bir $A$-morfizmasıdır. Bir cisim için bu, @rem:lrs-linear koşuludur. $S = \operatorname{Spec} k$ için @sec:schm-points kısmının $k$-şemalarını ve $k$-morfizmalarını elde ederiz. Her şema yalnız bir biçimde bir $\mathbb{Z}$-şemasıdır (@cor:aff-canonical-map) ve bütün morfizmalar $\mathbb{Z}$-morfizmalarıdır.
@@ -34,6 +37,9 @@ $X$ ve $Y$, $S$-şemaları olsun. Noktaları, $X$'in bir noktası ile $Y$'nin bi
 
 ::: definition def:fpr-fibre-product (Şemaların lif çarpımı)
 $f : X \to S$ ve $g : Y \to S$ şemaların morfizmaları olsun. $X$ ve $Y$ için $S$ üzerinde bir **şemaların lif çarpımı** (fibre product of schemes), $f \circ p = g \circ q$ olan ve şu evrensel özelliği taşıyan $p : X \times_S Y \to X$ ve $q : X \times_S Y \to Y$ morfizmalarıyla birlikte bir $X \times_S Y$ şemasıdır. Her $T$ şeması ve $f \circ a = g \circ b$ olan bütün $a : T \to X$ ve $b : T \to Y$ morfizmaları için $p \circ h = a$ ve $q \circ h = b$ olan yalnız bir $h : T \to X \times_S Y$ morfizması vardır. $h = (a, b)$ yazarız.
+:::
+
+::: lean def:fpr-fibre-product
 :::
 
 Tanım, @fig:fpr-square içindeki karenin şemalar kategorisinde bir geri çekme olduğunu söyler. Değerleri $T$'de olan noktalar cinsinden, her $T$ şeması için bir

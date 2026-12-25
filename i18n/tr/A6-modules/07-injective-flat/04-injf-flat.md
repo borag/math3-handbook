@@ -1,7 +1,7 @@
 ---
 title: Düz modüller
 source: content/A6-modules/07-injective-flat/04-injf-flat.md
-source_hash: "a4e98378"
+source_hash: "9350e71b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bölüm 5, $\mathbb{Z} \xrightarrow{2} \mathbb{Z}$ birebir dönüşümünün $\m
 
 ::: definition def:injf-flat (Düz modül)
 $R$ bir halka olsun. Sağ $R$-modüllerinin her birebir doğrusal dönüşümü $f: A \to B$ için $f \otimes 1: A \otimes_R N \to B \otimes_R N$ dönüşümü birebir ise, sol $R$-modül $N$'ye **düz modül** (flat module) denir.
+:::
+
+::: lean def:injf-flat
 :::
 
 @thm:tnsm-right-exact gereğince, $N$ ancak ve ancak $- \otimes_R N$ her kısa tam diziyi bir kısa tam diziye götürüyorsa düzdür.
@@ -34,6 +37,9 @@ $R$ bir halka olsun.
 2. @prop:tnsm-direct-sums gereğince $A \otimes \bigoplus_j N_j \cong \bigoplus_j (A \otimes N_j)$ olur ve bu izomorfizma $f \otimes 1$'i her koordinatta etki eden $(f \otimes 1_{N_j})_j$ dönüşümüne çevirir. Böyle bir dönüşüm ancak ve ancak her koordinattaki dönüşüm birebir ise birebirdir.
 
 3. Serbest modül, $R$'nin kopyalarının direkt toplamıdır. Projektif modül ise serbest bir modülün toplam terimidir (@thm:proj-equivalent). 1 ile 2'yi uygulayın.
+:::
+
+::: lean prop:injf-projective-flat
 :::
 
 ## Esas ideal bölgesi üzerinde düz modüller
@@ -59,12 +65,18 @@ $R$ bir tamlık bölgesi ve $N$ bir $R$-modül olsun.
 Birinci madde yukarıdaki argümandır. İkinci madde için $N_0$, $N$'nin sonlu üreteçli bir alt modülü olsun. $N_0$ sonlu üreteçlidir ve burulması yoktur, bu yüzden @cor:snf-torsion-free gereğince serbesttir ve @prop:injf-projective-flat gereğince düzdür. @lem:injf-finite uygulanırsa ($N' = N_0$ alınarak) $N$ düzdür.
 :::
 
+::: lean thm:injf-flat-torsion-free
+:::
+
 ::: proposition prop:injf-q-not-projective (Rasyonel sayılar düzdür, projektif değildir)
 $\mathbb{Z}$ üzerinde $\mathbb{Q}$ grubu düzdür ve injektiftir, ama projektif değildir.
 :::
 
 ::: proof
 $\mathbb{Q}$'nun burulması yoktur, bu yüzden @thm:injf-flat-torsion-free gereğince düzdür. Ayrıca bölünebilirdir, bu yüzden injektiftir (@ex:injf-divisible-groups). $\mathbb{Q}$'nun projektif olduğunu varsayalım. @thm:proj-equivalent gereğince, $(e_k)$ tabanlı serbest bir $F$ grubunun toplam terimidir. Bir $F \to \mathbb{Z}$ koordinat fonksiyonu, $\mathbb{Q}$ üzerinde sıfırdan farklıdır ve bu, sıfırdan farklı bir $\mathbb{Q} \to \mathbb{Z}$ homomorfizması verir. Ama $\operatorname{Hom}(\mathbb{Q}, \mathbb{Z}) = 0$'dır (@ex:injf-first).
+:::
+
+::: lean prop:injf-q-not-projective
 :::
 
 @exr:proj-q-not-projective ikinci bir ispat vermişti. @thm:injf-flat-torsion-free gereğince tam sayı dizilerinin $\mathbb{Z}^{\mathbb{N}}$ grubu da düzdür. Bu grup serbest değildir (@thm:pidm-baer-specker), dolayısıyla projektif de değildir (@sec:injf-table).
@@ -81,6 +93,9 @@ $R$ değişmeli bir halka ve $N$ bir $R$-modül olsun. O zaman $N$ ancak ve anca
 $f: A \to B$ birebir olsun. $R$ değişmeli olduğundan $a \otimes n \mapsto n \otimes a$, iki yönde de uygulanan @thm:tnsm-universal gereğince bir $A \otimes N \cong N \otimes A$ izomorfizmasıdır ve $f \otimes 1$'i $1 \otimes f$'ye çevirir. @thm:hadj-adjunction teoremini $S = \mathbb{Z}$, $N$ çift modülü ve $P = \mathbb{Q}/\mathbb{Z}$ ile uygulayın:
 $$ (N \otimes_R A)^+ = \operatorname{Hom}_{\mathbb{Z}}(N \otimes_R A, \mathbb{Q}/\mathbb{Z}) \cong \operatorname{Hom}_R(A, N^+) . $$
 O teoremin 3. maddesi gereğince bu izomorfizmalar $(1 \otimes f)^+$'yı $f^*: \operatorname{Hom}_R(B, N^+) \to \operatorname{Hom}_R(A, N^+)$'a çevirir. @prop:injf-character önermesinin 2. maddesi gereğince $1 \otimes f$ ancak ve ancak $(1 \otimes f)^+$ örten ise, yani $f^*$ örten ise birebirdir. Demek ki $1 \otimes f$ her birebir $f$ için ancak ve ancak her $f^*$ örten ise, yani $N^+$ injektif ise birebirdir.
+:::
+
+::: lean prop:injf-lambek
 :::
 
 $N = \mathbb{Z}$ için $N^+ = \mathbb{Q}/\mathbb{Z}$ injektiftir ve $\mathbb{Z}$ düzdür. $N = \mathbb{Z}/n$ için $N^+ \cong \mathbb{Z}/n$ injektif değildir ve $\mathbb{Z}/n$ düz değildir. $N = \mathbb{Q}$ için test, $\mathbb{Q}^+ = \operatorname{Hom}(\mathbb{Q}, \mathbb{Q}/\mathbb{Z})$ grubunun bölünebilir olduğunu söyler. Bunu doğrudan kontrol etmek de kolaydır: $\varphi \in \mathbb{Q}^+$ ve $n \geq 1$ için $\psi(x) = \varphi(x/n)$ dönüşümünde $n\psi = \varphi$ olur. Değişmeli olmayan bir halka için aynı ispat, bir sol modül $N$'nin ancak ve ancak sağ modül $N^+$ injektif ise düz olduğunu gösterir [@lambek1964].

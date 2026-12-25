@@ -1,7 +1,7 @@
 ---
 title: "Bir demetin kohomolojisi"
 source: content/A10-homological-algebra/04-derived-functors/06-drvf-sheaf.md
-source_hash: "3a6d8daf"
+source_hash: "2fcd8088"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ 0 \to \Gamma(X, \mathcal{F}) \to \Gamma(X, \mathcal{G}) \to \Gamma(X, \mathca
 Bir $X$ uzayının, değerleri bir $\mathcal{F}$ değişmeli grup demetinde olan **demet kohomolojisi** (sheaf cohomology) şudur:
 $$ H^i(X, \mathcal{F}) = R^i\Gamma(X, -)(\mathcal{F}) . $$
 Bir $A$ değişmeli grubu için, $\underline{A}$ [[constant-sheaf|sabit demet]] olmak üzere, $H^i(X, \underline{A})$ yerine $H^i(X, A)$ yazarız.
+:::
+
+::: lean def:drvf-sheaf-cohomology
 :::
 
 Demek ki $H^0(X, \mathcal{F}) = \mathcal{F}(X)$'tir ve @thm:drvf-long-exact gereğince demetlerin bir kısa tam dizisi şu uzun tam diziyi verir:

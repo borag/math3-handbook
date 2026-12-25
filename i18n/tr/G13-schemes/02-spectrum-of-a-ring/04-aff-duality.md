@@ -1,7 +1,7 @@
 ---
 title: "Halkalar ve afin şemalar"
 source: content/G13-schemes/02-spectrum-of-a-ring/04-aff-duality.md
-source_hash: "3d67640b"
+source_hash: "363d7feb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ $$ A_{\mathfrak{p}} \to \mathcal{O}_{X,x} , \qquad b/s \mapsto \varphi_x(b) \var
 $s \notin \mathfrak{p}$ için $\varphi_x(s)$ filizi $\mathfrak{m}_x$'te değildir, dolayısıyla tersinirdir. $b \in \mathfrak{p}$ için $\varphi_x(b)$ filizi $\mathfrak{m}_x$'tedir. Demek ki $\mathfrak{p}A_{\mathfrak{p}}$, $\mathfrak{m}_x$'in içine gider ve homomorfizma yereldir. Bu yüzden $f$, yerel halkalı uzayların bir morfizmasıdır.
 :::
 
+::: lean thm:aff-adjunction
+:::
+
 Yerel halkalar iki yerde kullanılır. $\mathcal{O}_{X,x}$'in bir yerel halka olması bize bir asal ideal, dolayısıyla bir $f(x)$ noktası verir. Bir morfizmanın saplar üzerinde yerel olması $f(x)$'i bu nokta olmaya zorlar. İkinci koşul olmadan teorem yanlıştır.
 
 ::: pitfall pit:aff-not-local (Halkalı uzayların, hiçbir homomorfizmanın vermediği morfizmaları)
@@ -71,6 +74,9 @@ $R$, kesirler cismi $K$ olan bir ayrık değerleme halkası olsun. $\operatornam
 2. $\operatorname{Spec}$ funktörü $\varphi$'yi birinci maddenin morfizmasına gönderir ve yönü ters çevirir. Birinci madde gereğince tam sadıktır. Her afin şema, tanım gereği, bir $\operatorname{Spec} A$'ya izomorftur. Demek ki @thm:eqv-criterion gereğince bir dual denkliktir (@def:eqv-dual). Bir $X \cong \operatorname{Spec} A$ afin şeması için $\Gamma(X, \mathcal{O}_X)$ halkası $A$'ya izomorftur ve $f \mapsto f^\flat$, morfizmalar üzerindeki terstir.
 :::
 
+::: lean cor:aff-duality
+:::
+
 ::: corollary cor:aff-canonical-map (Bir afin şemaya giden kanonik dönüşüm)
 $X$ bir yerel halkalı uzay ve $B = \Gamma(X, \mathcal{O}_X)$ olsun. $B$'nin birim dönüşümü bir $u_X : X \to \operatorname{Spec} B$ morfizması verir. $X$ uzayı, ancak ve ancak $u_X$ bir izomorfizma ise bir afin şemadır. Ayrıca $\operatorname{Spec}\mathbb{Z}$ her yerel halkalı uzaydan yalnız bir morfizma alır ve $\operatorname{Spec} 0 = \varnothing$'den her yerel halkalı uzaya yalnız bir morfizma vardır.
 :::
@@ -79,6 +85,9 @@ $X$ bir yerel halkalı uzay ve $B = \Gamma(X, \mathcal{O}_X)$ olsun. $B$'nin bir
 $u_X$ bir izomorfizma ise $X$, tanım gereği afindir. Tersine, $g : X \to \operatorname{Spec} A$ bir izomorfizma olsun. O zaman $\varphi = g^\flat : A \to B$ halkaların bir izomorfizmasıdır ve bir $h : \operatorname{Spec} B \to \operatorname{Spec} A$ izomorfizması verir. $h \circ u_X$ bileşkesi, $g$ gibi, $\varphi$'ye aittir. Demek ki $h \circ u_X = g$'dir ve $u_X = h^{-1} \circ g$ bir izomorfizmadır.
 
 $\mathbb{Z}$'den her halkaya yalnız bir homomorfizma vardır, dolayısıyla yalnız bir $X \to \operatorname{Spec}\mathbb{Z}$ morfizması vardır. Boş uzaydan her $Y$ uzayına yalnız bir sürekli dönüşüm vardır ve $f^\flat$'ın hedefi yalnızca sıfır halkasıdır.
+:::
+
+::: lean cor:aff-canonical-map
 :::
 
 Demek ki her yerel halkalı uzay $\operatorname{Spec}\mathbb{Z}$'nin üzerinde yalnız bir biçimde durur. Bir $x$ noktası, $p = \operatorname{char}\kappa(x)$ olmak üzere $(p)$ asalına, karakteristik $0$ ise $(0)$'a gider. $\operatorname{Spec}\mathbb{Z}[x]$ için bunlar @fig:aff-zx içindeki liflerdir.

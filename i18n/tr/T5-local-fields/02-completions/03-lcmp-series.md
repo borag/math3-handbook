@@ -1,7 +1,7 @@
 ---
 title: "Seriler"
 source: content/T5-local-fields/02-completions/03-lcmp-series.md
-source_hash: "5d948a2f"
+source_hash: "001e4695"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ \lvert s_m - s_n \rvert = \lvert a_{n + 1} + \cdots + a_m \rvert \leq \max_{n
 Demek ki kısmi toplamlar bir Cauchy dizisi oluşturur ve yakınsar. $M = \max_n \lvert a_n \rvert$ olsun; bu, $a_n \to 0$ olduğundan vardır. Bütün kısmi toplamlar $\lvert s_n \rvert \leq M$ eşitsizliğini sağlar, limit de sağlar. Tam olarak bir $a_j$ terimi için $\lvert a_j \rvert = M$ ise öteki terimlerin toplamının mutlak değeri $M$'den küçüktür, çünkü maksimumları $M$'den küçüktür. O zaman @eq:padl-isosceles gereğince $\lvert s \rvert = M$ olur.
 
 2. $\varepsilon$ ve $N$, 1. maddedeki gibi olsun ve $s$ toplam olsun. @eq:lcmp-cauchy gereğince $\lvert s - s_N \rvert \leq \varepsilon$'dur. Büyük $n$ için $\sigma(0), \ldots, \sigma(n)$ indisleri $0, \ldots, N$'nin hepsini içerir. Aralarındaki öteki terimler için $\lvert a_i \rvert \leq \varepsilon$'dur. Demek ki $a_{\sigma(0)} + \cdots + a_{\sigma(n)}$'nin $s_N$'den farkı en çok $\varepsilon$, $s$'den farkı da en çok $\varepsilon$'dur.
+:::
+
+::: lean prop:lcmp-series
 :::
 
 $K$ tam değilse terimleri 0'a yakınsayan bir serinin $\hat K$'de bir toplamı vardır ve bu toplam $K$'nin dışında olabilir.
@@ -57,6 +60,9 @@ Sabit tutulan $i$ ve $j \to \infty$ için $b_{ij} \to 0$'dır, dolayısıyla $r_
 $\varepsilon > 0$ olsun ve $\lvert b_{ij} \rvert > \varepsilon$ olan bütün çiftlerde $i, j \leq N$ olacak biçimde bir $N$ seçin. $S = \sum_{i, j \leq N} b_{ij}$ sonlu toplamı olsun. Serinin geri kalanı, büyüklüğü en çok $\varepsilon$ olan terimlerden oluşur, dolayısıyla $\lvert s - S \rvert \leq \varepsilon$ olur. $n \geq N$ için $r_0 + \cdots + r_n$ toplamının $S$'den farkı, terimlerinin büyüklüğü en çok $\varepsilon$ olan $n + 1$ yakınsak serinin bir toplamıdır. Demek ki $\lvert r_0 + \cdots + r_n - S \rvert \leq \varepsilon$ ve $\lvert r_0 + \cdots + r_n - s \rvert \leq \varepsilon$ olur.
 :::
 
+::: lean lem:lcmp-double-series
+:::
+
 ::: pitfall pit:lcmp-rows (0'a yakınsayan satırlar ve sütunlar)
 $b_{ii} = 1$, $b_{i, i + 1} = -1$ ve öteki bütün $b_{ij} = 0$ olsun. Her satırda ve her sütunda 0 olmayan en çok iki terim vardır. Bütün satır toplamları 0'dır, dolayısıyla bunların toplamı 0'dır. Birinci sütunun toplamı 1, öteki bütün sütunların toplamı 0'dır, dolayısıyla bunların toplamı 1'dir. @lem:lcmp-double-series lemmasının varsayımı sağlanmaz, çünkü sonsuz sayıda terimin mutlak değeri 1'dir.
 :::
@@ -68,6 +74,9 @@ $$ \Bigl( \sum_i a_i \Bigr) \Bigl( \sum_j b_j \Bigr) = \sum_{n \geq 0} \; \sum_{
 
 ::: proof
 $M$, bütün $\lvert a_i \rvert$ ve $\lvert b_j \rvert$'ler için ortak bir sınır olsun. $\lvert a_ib_j \rvert > \varepsilon$ ise $\lvert a_i \rvert > \frac{\varepsilon}{M}$ ve $\lvert b_j \rvert > \frac{\varepsilon}{M}$ olur ($M = 0$ için ispatlanacak bir şey yoktur). Bu, sonlu sayıda çift için geçerlidir. Lemma gereğince satır satır toplam, yani sol taraf, herhangi bir sırayla alınan toplamdır. Sağ tarafta çiftler $i + j$ sırasıyla gelir.
+:::
+
+::: lean cor:lcmp-product
 :::
 
 Gerçek seriler için iki çarpanın yakınsaması son formül için yeterli değildir. Burada yeterlidir. @sec:lcmp-opening kısmında onu kullandık ve bunu söylemedik: @fig:lcmp-opening içindeki $c_n$ toplamları, @eq:lcmp-cauchy-product eşitliğinin iç toplamlarıdır.

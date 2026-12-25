@@ -1,7 +1,7 @@
 ---
 title: Yerel halkalar
 source: content/A6-modules/09-length-krull-schmidt/06-flen-local.md
-source_hash: "dd640dcb"
+source_hash: "a3d0e798"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir halkanın tersinir elemanının iki yandan tersi vardır (@def:rng-unit). Pa
 
 ::: definition def:flen-local-ring (Yerel halka)
 Bir $R \neq 0$ halkasında tersinir olmayan herhangi iki elemanın toplamı da tersinir değilse bu halkaya **yerel halka** (local ring) denir.
+:::
+
+::: lean def:flen-local-ring
 :::
 
 ::: figure fig:flen-local {fig=a6-flen-local width=0.85}

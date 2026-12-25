@@ -1,7 +1,7 @@
 ---
 title: "Çekirdekler ve sınır değerleri"
 source: content/N13-harmonic-analysis/01-maximal-function/08-hmx-kernels.md
-source_hash: "6e57b9f7"
+source_hash: "1561b558"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,10 @@ $$ P_t(x) = c_n \frac{t}{(t^2 + |x|^2)^{(n+1)/2}} , \qquad c_n = \frac{\Gamma\bi
 $1 \le p \le \infty$ ve $f \in L^p(\mathbb{R}^n)$ için $f$'nin Poisson genişlemesi $u(x, t) = P_t * f(x)$'tir.
 :::
 
-::: proposition prop:hmx-poisson (Poisson çekirdeğinin özellikleri)
+::: lean def:hmx-poisson
+:::
+
+::: proposition prop:hmx-poisson (Poisson çekirdeğinin özellikleri) {lean="none: this library has only the positivity of the kernel"}
 1. $P_t > 0$, $\int P_t \, dx = 1$ ve $\hat{P_t}(\xi) = e^{-2\pi t |\xi|}$'dir.
 2. $f \in L^p(\mathbb{R}^n)$, $1 \le p \le \infty$ için $u$ fonksiyonu $\mathbb{R}^{n+1}_+$'da harmoniktir.
 3. $f \in L^p(\mathbb{R}^n)$ ve her $x$ için $\sup_{t > 0} |u(x, t)| \le Mf(x)$'tir.

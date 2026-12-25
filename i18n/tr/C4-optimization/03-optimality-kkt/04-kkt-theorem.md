@@ -1,7 +1,7 @@
 ---
 title: KKT teoremi
 source: content/C4-optimization/03-optimality-kkt/04-kkt-theorem.md
-source_hash: "485db961"
+source_hash: "4cfef9b5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ \mathcal{F}(x) = \{ d : \langle \nabla g_i(x), d \rangle \le 0 \text{ şu de�
 
 Aktif olmayan bir kısıtta $g_i(x) < 0$'dır ve süreklilik gereğince kısıt $x$ yakınında da sağlanır; dolayısıyla $S$'nin yerel biçimine hiçbir etkisi yoktur. Doğrusallaştırılmış koni her aktif kısıtın yerine onun teğet yarı uzayını koyar. Bu koni çokyüzlü bir konidir ve $T_S(x)$'ten farklı olarak yalnızca gradyanlardan hesaplanır. Açılış probleminin $(2, 1)$ köşesinde iki kısıt da aktiftir ve $\mathcal{F}(2, 1) = \{ d : 4d_1 + 2d_2 \le 0 , \ d_2 \le 0 \}$, yani @fig:kkt-tangent-cone içindeki resimdeki konidir.
 
-::: proposition prop:kkt-tangent-linearized (Teğet doğrultular doğrusallaştırılmış doğrultulardır)
+::: proposition prop:kkt-tangent-linearized (Teğet doğrultular doğrusallaştırılmış doğrultulardır) {lean="none: the equality under LICQ needs the implicit function theorem in a form that Mathlib does not give directly"}
 $x \in S$ olsun. O zaman $T_S(x) \subseteq \mathcal{F}(x)$'tir. $i \in \mathcal{A}(x)$ için $\nabla g_i(x)$ gradyanları ve her $j$ için $\nabla h_j(x)$ gradyanları doğrusal bağımsızsa $T_S(x) = \mathcal{F}(x)$'tir.
 :::
 
@@ -50,7 +50,7 @@ MFCQ'nun $d$ yönü her aktif eşitsizliğin kesin olarak içine, denklemlerin i
 
 ## Teorem
 
-::: theorem thm:kkt-licq (Karush, Kuhn ve Tucker teoremi)
+::: theorem thm:kkt-licq (Karush, Kuhn ve Tucker teoremi) {lean="none: Mathlib has Lagrange multipliers only for equality constraints, with no sign result for inequality constraints"}
 $x^*$, @eq:kkt-problem probleminin LICQ'nun sağlandığı bir yerel minimum noktası olsun. O zaman şu koşulları sağlayan $\lambda \in \mathbb{R}^m$ ve $\nu \in \mathbb{R}^p$ vardır ve bunlar tektir:
 $$ \begin{aligned} & \nabla f(x^*) + \textstyle\sum_{i=1}^m \lambda_i \nabla g_i(x^*) + \sum_{j=1}^p \nu_j \nabla h_j(x^*) = 0 , \\ & g_i(x^*) \le 0 , \quad h_j(x^*) = 0 , \quad \lambda_i \ge 0 , \quad \lambda_i \, g_i(x^*) = 0 \quad \text{şu değerlerin her biri için: } i, j . \end{aligned} $$ {#eq:kkt-conditions}
 :::
@@ -85,7 +85,7 @@ Açılış bölgesinin $(2, 1)$ köşesi. İki aktif kısıtın $(4, 2)$ ve $(0,
 
 Sivri noktada $f(x, y) = x$ fonksiyonunu minimize edin. Minimum noktası $(0, 0)$'dır ve @eq:kkt-conditions için $(1, 0) + \lambda_1 (0, -1) + \lambda_2 (0, 1) = 0$ gerekirdi; bu imkânsızdır. Yine de bir şey doğru kalır, ama $f$ için sıfır olabilen bir çarpanla.
 
-::: theorem thm:kkt-fritz-john (Fritz John koşulları)
+::: theorem thm:kkt-fritz-john (Fritz John koşulları) {lean="none: Mathlib has Lagrange multipliers only for equality constraints, with no sign result for inequality constraints"}
 $x^*$, @eq:kkt-problem probleminin bir yerel minimum noktası olsun. O zaman en az biri sıfırdan farklı olan $\lambda_0 \ge 0$, $\lambda \in \mathbb{R}^m$ ve $\nu \in \mathbb{R}^p$ vardır; bunlar için $\lambda \ge 0$, her $i$ için $\lambda_i g_i(x^*) = 0$ ve şu eşitlik sağlanır:
 $$ \lambda_0 \nabla f(x^*) + \textstyle\sum_{i=1}^m \lambda_i \nabla g_i(x^*) + \sum_{j=1}^p \nu_j \nabla h_j(x^*) = 0 . $$
 :::
@@ -100,7 +100,7 @@ $V = \{ d : \langle \nabla h_j(x^*), d \rangle = 0 \text{ şu değerlerin her bi
 
 @thm:kkt-fritz-john içindeki koşullara **Fritz John koşulları** (Fritz John conditions) denir. $\lambda_0 > 0$ ise ona bölünerek KKT koşulları elde edilir. $\lambda_0 = 0$ ise koşullar $f$ hakkında hiçbir şey söylemez. Sivri noktada bir çarpan farkıyla tek seçim $\lambda_0 = 0$ ve $\lambda_1 = \lambda_2 = 1$'dir. Bir kısıt nitelemesi, tam da $\lambda_0 = 0$ durumunu dışlayan şeydir.
 
-::: proposition prop:kkt-mfcq (MFCQ çarpanları verir)
+::: proposition prop:kkt-mfcq (MFCQ çarpanları verir) {lean="none: the main part needs the KKT theorem under a constraint qualification, which Mathlib does not have"}
 1. $x \in S$ noktasında LICQ sağlanıyorsa $x$ noktasında MFCQ da sağlanır.
 2. Bir $x^*$ yerel minimum noktasında MFCQ sağlanıyorsa $x^*$ bir KKT noktasıdır.
 :::

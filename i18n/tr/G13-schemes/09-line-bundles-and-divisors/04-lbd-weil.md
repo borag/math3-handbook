@@ -1,7 +1,7 @@
 ---
 title: "Weil bölenleri"
 source: content/G13-schemes/09-line-bundles-and-divisors/04-lbd-weil.md
-source_hash: "9d8c5146"
+source_hash: "c35c1e28"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu kısımda $X$, fonksiyon cismi $K = K(X)$ olan, Noether ve normal bir tamlık
 
 ::: definition def:lbd-weil (Asal bölen, Weil böleni)
 Bir $X$ şeması için **şema üzerinde asal bölen** (prime divisor on a scheme), koboyutu $1$ olan ve tamlık şeması olan bir $Y$ kapalı alt şemasıdır. $X$ üzerinde bir **Weil böleni** (Weil divisor), asal bölenler üzerindeki $\operatorname{Div}(X)$ serbest değişmeli grubunun bir $D = \sum_Y n_Y Y$ elemanıdır: $n_Y \in \mathbb{Z}$'dir ve yalnızca sonlu sayıda $n_Y$, $0$'dan farklıdır. Bütün $n_Y \geq 0$ ise $D$ böleni *efektiftir*, $D \geq 0$.
+:::
+
+::: lean def:lbd-weil
 :::
 
 Tamlık şeması olan bir kapalı alt şemayı jenerik noktası belirler. Demek ki asal bölenler, $\dim\mathcal{O}_{X, y} = 1$ olan $y$ noktalarına karşılık gelir. Böyle bir yerel halka Noether'dir ve tam kapalıdır. Demek ki, bir $v_Y : K^\times \to \mathbb{Z}$ değerlemesiyle, bir ayrık değerleme halkasıdır (@thm:dede-dvr). $v_Y(f)$'ye $f$'nin $Y$ boyunca *mertebesi* deriz. Pozitif ise $f$'nin $Y$ boyunca bir sıfırı, negatif ise bir kutbu vardır.

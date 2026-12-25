@@ -1,7 +1,7 @@
 ---
 title: Pürüzsüz dönüşümün rankı
 source: content/G4-manifolds/03-submersions-immersions/01-sie-rank.md
-source_hash: "7d499399"
+source_hash: "07c7ce62"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Pürüzsüz bir dönüşümün $dF_p$ diferansiyeli, teğet uzaylar arasında bi
 $F \colon M \to N$, manifoldlar arasında pürüzsüz bir dönüşüm ve $p \in M$ olsun. $dF_p \colon T_pM \to T_{F(p)}N$ doğrusal dönüşümünün [[rank-of-map|rankına]] $F$'nin $p$ noktasındaki **pürüzsüz dönüşümün rankı** (rank of a smooth map) denir ve bu sayı $\operatorname{rank}_p F$ diye yazılır. $M$'nin her $p$ noktasında $\operatorname{rank}_p F = r$ ise $F$ dönüşümünün **sabit rank**ı (constant rank) $r$'dir.
 :::
 
+::: lean def:sie-rank
+:::
+
 @prop:tgt-jacobian gereğince, $dF_p$ diferansiyelinin koordinat teğet vektörlerindeki matrisi, $\hat{F} = \psi \circ F \circ \varphi^{-1}$ yerel temsilcisinin $\varphi(p)$ noktasındaki Jacobi matrisidir. Bu yüzden $\operatorname{rank}_p F$ bu matrisin rankıdır ve onu herhangi bir harita çiftinde hesaplayabiliriz. Başka bir harita çifti, matrisi her iki yandan geçiş dönüşümlerinin tersinir Jacobi matrisleriyle çarpar. Bu da rankını değiştirmez.
 
 $M$'nin boyutu $m$, $N$'nin boyutu $n$ olsun. $dF_p$, boyutu $m$ olan bir uzaydan boyutu $n$ olan bir uzaya gittiği için rankı en çok $\min(m, n)$'dir. En büyük rankın iki durumunun adları vardır.
@@ -22,8 +25,14 @@ $M$'nin boyutu $m$, $N$'nin boyutu $n$ olsun. $dF_p$, boyutu $m$ olan bir uzayda
 Pürüzsüz bir $F \colon M \to N$ dönüşümü, her $p \in M$ noktasında $dF_p$ birebir ise, yani her $p$ için $\operatorname{rank}_p F = \dim M$ ise bu dönüşüme **daldırma** (immersion) denir.
 :::
 
+::: lean def:sie-immersion
+:::
+
 ::: definition def:sie-submersion (Batırma)
 Pürüzsüz bir $F \colon M \to N$ dönüşümü, her $p \in M$ noktasında $dF_p$ örten ise, yani her $p$ için $\operatorname{rank}_p F = \dim N$ ise bu dönüşüme **batırma** (submersion) denir.
+:::
+
+::: lean def:sie-submersion
 :::
 
 Koşul yalnızca $p$ noktasında sağlandığında da $F$, $p$ noktasında daldırmadır ya da $p$ noktasında batırmadır deriz. Daldırma için $m \le n$, batırma için $m \ge n$ gerekir. Her ikisi birden olan dönüşüm, ters fonksiyon teoremi (@thm:tgt-inverse-function) gereğince bir yerel difeomorfizmadır.

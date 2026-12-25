@@ -1,7 +1,7 @@
 ---
 title: Skalerlerin genişletilmesi
 source: content/A6-modules/05-tensor-modules/05-tnsm-scalars.md
-source_hash: "d949de67"
+source_hash: "9a99423d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $\varphi : R \to S$, değişmeli halkalar arasında bir homomorfizma olsun. O za
 ::: definition def:tnsm-extension-of-scalars (Skalerlerin genişletilmesi)
 $\varphi : R \to S$, değişmeli halkalar arasında bir homomorfizma ve $M$ bir $R$-modül olsun. $s'(s \otimes m) = s's \otimes m$ ile tanımlı $S \otimes_R M$ $S$-modülüne, $M$ için $\varphi$ boyunca **skalerlerin genişletilmesi** (extension of scalars) denir. Buna $M$'nin $S$'ye **baz değişimi** (base change) de denir. Bir $R$-doğrusal $f : M \to N$ dönüşümü için, $f$'nin baz değişimi şu dönüşümdür:
 $$ \mathrm{id}_S \otimes f : S \otimes_R M \to S \otimes_R N, \qquad s \otimes m \mapsto s \otimes f(m) . $$
+:::
+
+::: lean def:tnsm-extension-of-scalars
 :::
 
 $\mathrm{id}_S \otimes f$ dönüşümü $S$-doğrusaldır, çünkü $s's \otimes m$ elemanını $s's \otimes f(m)$ elemanına gönderir. $m \mapsto 1 \otimes m$ dönüşümünün birebir olması gerekmez: sonlu bir değişmeli grup $M$ için @prop:tnsm-q-torsion, $\mathbb{Q} \otimes_{\mathbb{Z}} M = 0$ verir.

@@ -1,7 +1,7 @@
 ---
 title: "Bir sayı cisminin yerleri"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/07-padl-places.md
-source_hash: "94a3e4e3"
+source_hash: "1b7821f4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Demek ki $h_{\mathfrak{p}}(x)$'ler $h(x)$'in farklı indirgenemez çarpanlarıd�
 
 Bir $\sigma \colon K \to \mathbb{C}$ gömmesi $\lvert \sigma(x) \rvert$ mutlak değerini verir ve eşlenik gömme de aynısını verir. Çarpım formülü için, gerçek bir $\sigma$ için $\lvert x \rvert_\sigma = \lvert \sigma(x) \rvert$ ve karmaşık bir $\sigma$ için $\lvert x \rvert_\sigma = \lvert \sigma(x) \rvert^2$ koyuyoruz. Kare bir mutlak değer değildir (@pit:padl-square), ama iki eşlenik gömmeyi de sayar.
 
-::: theorem thm:padl-places ($K$'nin yerleri ve çarpım formülü)
+::: theorem thm:padl-places ($K$'nin yerleri ve çarpım formülü) {lean="none: this library has the product formula, but not the list of all places"}
 1. $K$ üzerindeki aşikâr olmayan her mutlak değer, tek bir $\mathfrak{p}$ asalı için $\lvert x \rvert_{\mathfrak{p}}$'ye ya da eşlenik olma farkıyla biricik olan tek bir $\sigma$ gömmesi için $\lvert \sigma(x) \rvert$'e denktir.
 2. $x \in K^\times$ olsun. O zaman sonlu sayıda yer dışında bütün $v$ yerleri için $\lvert x \rvert_v = 1$ ve $\prod_v \lvert x \rvert_v = 1$'dir. Burada $v$, asalları ve eşlenik olma farkıyla gömmeleri dolaşır.
 :::
@@ -69,9 +69,6 @@ Bir $\sigma \colon K \to \mathbb{C}$ gömmesi $\lvert \sigma(x) \rvert$ mutlak d
 
     *Biriciklik.* Bütün $x \in K$ için $\lvert \sigma(x) \rvert = \lvert \tau(x) \rvert^s$ olsun. $x = 2$ ile $s = 1$ elde ederiz. $\lvert \sigma(a + 1) \rvert^2$ ile $\lvert \tau(a + 1) \rvert^2$'yi karşılaştırıyor ve $\sigma(a)$ ile $\tau(a)$'nın gerçek kısımlarının aynı olduğunu görüyoruz. Demek ki eşit ya da eşleniktirler.
 2. $K^\times$'in her elemanı böyle elemanların bir oranı olduğundan $x \in \mathcal{O}_K$ almak yeterlidir. Yalnızca $(x)$'i bölen asallar için $\lvert x \rvert_{\mathfrak{p}} \neq 1$'dir. İdeallerin normu çarpımsaldır (@thm:idfn-norm-multiplicative). Demek ki bütün asallar üzerinden çarpım $1/\operatorname{N}(x\mathcal{O}_K)$'dir ve @prop:idfn-norm-principal gereğince bu, $1/\lvert \operatorname{N}(x) \rvert$'dir. @prop:nrmd-embeddings gereğince gömmeler üzerinden çarpım $\lvert \operatorname{N}(x) \rvert$'dir.
-:::
-
-::: lean thm:padl-places
 :::
 
 Demek ki $K$'nin yerleri $\mathbb{Q}$'nun yerlerinin üstündedir ve bunların her birinin üstünde yerel derecelerin toplamı $n$'dir (@fig:padl-places). $\infty$ için bu, $r_1$ gerçek gömme ve $r_2$ karmaşık gömme çiftiyle $r_1 + 2r_2 = n$'dir.

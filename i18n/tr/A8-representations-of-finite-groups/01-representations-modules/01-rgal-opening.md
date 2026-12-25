@@ -1,7 +1,7 @@
 ---
 title: "Üçgen"
 source: content/A8-representations-of-finite-groups/01-representations-modules/01-rgal-opening.md
-source_hash: "e7e33218"
+source_hash: "2d6b1a11"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Aynı grup üç köşeyi permüte eder. $P(g)$, $P(g)e_i = e_{g(i)}$ olan $3 \ti
 
 ::: definition def:rgal-representation (Temsil)
 $G$ bir grup, $k$ bir cisim olsun. $k$ üzerinde bir $V$ vektör uzayı ile $V$'nin tersinir doğrusal dönüşümlerinin grubuna giden bir $\rho: G \to \mathrm{GL}(V)$ homomorfizmasına $G$'nin $k$ üzerinde bir **temsil**i (representation) denir. $\dim V$ sayısına **temsilin derecesi** (degree of the representation) denir.
+:::
+
+::: lean def:rgal-representation
 :::
 
 $\rho$ belli olduğunda $V$ bir temsildir deriz ve $\rho(g)v$ yerine $gv$ yazarız. Bir homomorfizma $\rho(1) = I$ ve $\rho(g^{-1}) = \rho(g)^{-1}$ verir (@exr:rgal-lean-inverse). Başka türlü söylemedikçe bu kitapta $G$ sonlu, $V$ de sonlu boyutludur. $V$'nin bir $e_1, \dots, e_n$ tabanı her $\rho(g)$'yi bir matrise çevirir ve böylece bir $G \to \mathrm{GL}_n(k)$ homomorfizması, yani derecesi $n$ olan bir matris temsili verir. Üçgen, $S_3$'ün derecesi $2$ olan bir temsilini, köşeler ise derecesi $3$ olan bir temsilini verir.

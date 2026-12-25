@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/T5-local-fields/02-completions/exercises.md
-source_hash: "a8379985"
+source_hash: "260aade9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -100,6 +100,9 @@ example {K : Type*} [NormedField K] [IsUltrametricDist K] [CompleteSpace K]
     ∃ s, Tendsto (fun n => ∑ i ∈ Finset.range n, a i) atTop (𝓝 s) := by
   sorry
 ```
+:::
+
+::: lean exr:lcmp-lean
 :::
 
 ## Konuşalım

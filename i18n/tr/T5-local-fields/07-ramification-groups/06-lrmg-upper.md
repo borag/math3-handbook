@@ -1,7 +1,7 @@
 ---
 title: "Üst numaralama"
 source: content/T5-local-fields/07-ramification-groups/06-lrmg-upper.md
-source_hash: "6449a50f"
+source_hash: "d8bb2f93"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Alt numaralar $L$'ye aittir ve alt gruplar için doğrudur. Herbrand teoremi, b�
 $L/K$'nin dallanma gruplarının **üst numaralama**sı (upper numbering) şudur:
 $$ G^v = G_{\psi_{L/K}(v)} \quad (v \geq -1) , \qquad \text{yani} \quad G^{\varphi_{L/K}(u)} = G_u . $$ {#eq:lrmg-upper}
 Bir $v$ sayısı, bütün $\varepsilon > 0$ için $G^v \neq G^{v + \varepsilon}$ ise üst numaralamadaki bir sıçramadır.
+:::
+
+::: lean def:lrmg-upper
 :::
 
 Bu, başka etiketlerle aynı gruplar zinciridir. $G^{-1} = G$ ve $G^0 = G_0$'dır. Üst numaralamadaki sıçramalar, alt numaralamadaki $t$ sıçramaları için $\varphi_{L/K}(t)$ sayılarıdır. $\mathbb{Q}_2(\zeta_8)$ için bunlar $1$ ve $2$'dir, $\mathbb{Q}_3(\zeta_9)$ için $0$ ve $\frac{3 + 3}6 = 1$'dir.

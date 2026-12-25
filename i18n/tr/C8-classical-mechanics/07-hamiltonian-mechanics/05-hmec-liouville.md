@@ -1,7 +1,7 @@
 ---
 title: "Faz uzayının hacmi sabittir"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/05-hmec-liouville.md
-source_hash: "276a938d"
+source_hash: "823b1b3c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ $\Phi_t$ akışı kompakt ve Jordan ölçülebilir bir $D$ kümesi üzerinde tan
 
 ::: proof
 İlk terimler, $\lvert p\rvert^2/(2m) + U$'nun, diverjansı $0$ olan Hamilton denklemleridir. $-cp_i$ terimleri her $i$ için $-c$ ekler. Demek ki diverjans $-nc$ sabitidir ve @prop:dep-volume önermesinin 2. maddesi iddiayı verir.
+:::
+
+::: lean prop:hmec-damped
 :::
 
 Burada $p = mq'$'dür ve sürtünme kuvveti $-cmq'$'dür. $-bq'$ olarak yazılırsa $c = b/m$'dir. $p$ yerine $v = p/m$ ile bütün hacimler aynı $m^{-n}$ çarpanıyla değişir, dolayısıyla oran $e^{-nct}$ olarak kalır. @fig:hmec-damped bir bölgeyi dört anda gösteriyor.

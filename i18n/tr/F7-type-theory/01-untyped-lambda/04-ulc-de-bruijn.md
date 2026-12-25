@@ -1,7 +1,7 @@
 ---
 title: De Bruijn indisleri
 source: content/F7-type-theory/01-untyped-lambda/04-ulc-de-bruijn.md
-source_hash: "38c6974b"
+source_hash: "0f19c458"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -66,6 +66,9 @@ $\lambda$ altında eşik $1$ artar, çünkü eşiğin altındaki indisler artık
 2. kaydırma: $M$'nin ağacında dolaşın. $i \ge c$ olan bir indiste $i + d$ yazın. Bir $\lambda$'nın altında $c + 1$ ile devam edin
 3. yerine koyma: $M$'nin ağacında dolaşın. $j$ indisinde $N$ yazın. Bir $\lambda$'nın altında $j + 1$ ve $\mathrm{shift}^1_0(N)$ ile devam edin
 4. β: $(\lambda.M) N$ için $\mathrm{shift}^{-1}_0(M[0 := \mathrm{shift}^1_0(N)])$ sonucunu döndürün
+:::
+
+::: lean alg:ulc-subst
 :::
 
 ```go file=examples/F7/ulc/subst.go region=shift

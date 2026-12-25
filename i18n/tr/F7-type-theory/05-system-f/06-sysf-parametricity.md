@@ -1,7 +1,7 @@
 ---
 title: "Parametriklik"
 source: content/F7-type-theory/05-system-f/06-sysf-parametricity.md
-source_hash: "7bdd2ff4"
+source_hash: "daee767f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Bir $\rho$ ortamı, sonlu bir $\operatorname{dom}(\rho)$ kümesindeki her $X$ ti
 3. bütün $B$, $C$ kapalı tipleri ve bütün $R : B \leftrightarrow C$ bağıntıları için $(f\,[B], g\,[C]) \in [\![A]\!]\rho[X \mapsto R]$ ise $(f, g) \in [\![\forall X.A]\!]\rho$.
 
 Burada $\rho[X \mapsto R]$, $X$'in $B$, $C$ ve $R$'ye gönderildiği $\rho$'dur. Kapalı bir $A$ tipi için, herhangi bir $\rho$ ile $[\![A]\!]\rho$ yerine $[\![A]\!]$ yazarız.
+:::
+
+::: lean def:sysf-relation
 :::
 
 Tanımdaki 3. madde, ilişkili çok biçimli terimlerin, herhangi iki tipte, bu iki tip arasındaki her bağıntı için, ilişkili örnekler verdiğini söyler. @fig:sysf-relation, 2. maddeyi $X \to X$ tipi için çizer.
@@ -40,6 +43,9 @@ Her madde $A$ üzerinde tümevarımla yapılır.
 1. $X$ için bu, $\rho X$ bir bağıntı olduğundan doğrudur. $(f, g) \in [\![A \to B]\!]\rho$ ve $f =_\beta f'$, $g =_\beta g'$ ise $f'\,a =_\beta f\,a$ ve $g'\,b =_\beta g\,b$ olur; böylece $B$ için tümevarım hipotezi $(f'\,a, g'\,b) \in [\![B]\!]\rho$ verir. $\forall$ durumu da aynıdır; burada $f'\,[B] =_\beta f\,[B]$ kullanılır.
 2. Bir tipin bağıntısı yalnızca $\rho$'nun o tipin serbest değişkenlerindeki değerlerine bağlıdır.
 3. $A = X$ için iki taraf da $[\![B]\!]\rho$'dur; başka bir değişken için ikisi de o değişkenin değeridir. $\to$ durumu tümevarım hipotezinden çıkar. $A = \forall Y.D$ için $Y$'yi, $Y \ne X$, $Y \notin \operatorname{dom}(\rho)$ ve $Y \notin \operatorname{FTV}(B)$ olacak biçimde yeniden adlandırın. O zaman $A[X := B] = \forall Y.D[X := B]$ olur ve her $R$ için tümevarım hipotezi $[\![D[X := B]]\!]\rho[Y \mapsto R] = [\![D]\!]\rho[Y \mapsto R][X \mapsto [\![B]\!]\rho[Y \mapsto R]]$ verir. 2. madde gereğince $[\![B]\!]\rho[Y \mapsto R] = [\![B]\!]\rho$ olur ve $X \ne Y$ olduğundan iki güncelleme değişmelidir.
+:::
+
+::: lean lem:sysf-relation
 :::
 
 ## Soyutlama teoremi

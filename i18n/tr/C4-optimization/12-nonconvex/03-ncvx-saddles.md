@@ -1,7 +1,7 @@
 ---
 title: "İkinci mertebeden koşullar ve eyer noktaları"
 source: content/C4-optimization/12-nonconvex/03-ncvx-saddles.md
-source_hash: "9b601c50"
+source_hash: "804957f6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Hesse matrisi $\operatorname{diag}(1, 3y^2 - 1)$ olan şu fonksiyon,
 $$ f(x, y) = \frac12 x^2 - \frac12 y^2 + \frac14 y^4 $$ {#eq:ncvx-saddle}
 bu bölümün modelidir (@fig:ncvx-opening).
 
-::: proposition prop:ncvx-saddle-example (Eyer noktalı bir fonksiyonda gradyan inişi)
+::: proposition prop:ncvx-saddle-example (Eyer noktalı bir fonksiyonda gradyan inişi) {lean="none: the claims on the critical points and the runs of gradient descent need a long analysis of this function"}
 @eq:ncvx-saddle fonksiyonu için:
 
 1. Kritik noktalar, bir kesin eyer noktası olan $(0, 0)$ ve $f = -\frac14$ olan iki global minimum noktası $(0, \pm 1)$'dir.

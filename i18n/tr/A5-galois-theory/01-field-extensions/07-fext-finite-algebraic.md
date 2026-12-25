@@ -1,7 +1,7 @@
 ---
 title: Cebirsel üzerinde cebirsel
 source: content/A5-galois-theory/01-field-extensions/07-fext-finite-algebraic.md
-source_hash: "eecc6afb"
+source_hash: "240fc032"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $L/K$, derecesi $n$ olan sonlu bir genişleme olsun. O zaman her $\alpha \in L$ 
 
 ::: proof
 Boyutu $n$ olan $L$ uzayında $1, \alpha, \dots, \alpha^n$ biçimindeki $n + 1$ eleman $K$ üzerinde doğrusal bağımlıdır. En az bir $c_i \neq 0$ olmak üzere $c_0 + c_1\alpha + \dots + c_n\alpha^n = 0$ bağımlılığı, kökü $\alpha$ olan sıfırdan farklı bir polinom verir. Derece, @cor:fext-degree-divides gereğince $n$'yi böler.
+:::
+
+::: lean thm:fext-finite-algebraic
 :::
 
 İspat aynı zamanda bir yöntemdir. $\alpha$'nın kuvvetlerini $L$'nin bir tabanında yazın ve kendinden öncekilere bağımlı olan ilk kuvvette durun. Bu bağımlılığın katsayıları minimal polinomdur, çünkü daha küçük dereceli hiçbir polinomun kökü $\alpha$ değildir.
@@ -76,6 +79,9 @@ $$ [L : K] \le \prod_{i=1}^r \deg m_{\alpha_i, K} . $$
 $L/K$ sonluysa bir $\alpha_1, \dots, \alpha_r$ tabanı $L$'yi üretir ve bu elemanlar @thm:fext-finite-algebraic gereğince cebirseldir. Tersine, $K_0 = K$ ve $K_i = K_{i-1}(\alpha_i)$ olsun. O zaman @prop:fext-adjoin-quotients gereğince $K_r = L$ olur. $\alpha_i$ elemanı, katsayıları $K \subseteq K_{i-1}$ içinde olan $m_{\alpha_i, K}$ polinomunun bir köküdür. Bu yüzden $K_{i-1}$ üzerindeki minimal polinomu $m_{\alpha_i, K}$'yi böler ve @thm:fext-degree-minpoly gereğince $[K_i : K_{i-1}] \le \deg m_{\alpha_i, K}$ olur. Kule yasası bu sınırları çarpar.
 :::
 
+::: lean prop:fext-finite-generated
+:::
+
 ## Cebirsel elemanlar bir cisim oluşturur
 
 ::: theorem thm:fext-algebraic-subfield (Cebirsel elemanlar bir alt cisim oluşturur)
@@ -84,6 +90,9 @@ $L/K$ bir genişleme olsun. $L$'nin $K$ üzerinde cebirsel olan elemanları, $L/
 
 ::: proof
 @prop:fext-finite-generated gereğince $K(\alpha, \beta)$ cismi $K$ üzerinde sonludur ve derecesi en çok $de$'dir. Bu cisim dört elemanı da içerir ve bu elemanlar @thm:fext-finite-algebraic gereğince cebirseldir, dereceleri en çok $de$'dir. $K$'nin elemanları cebirsel olduğundan küme $K$'yi içerir ve cisim işlemleri altında kapalıdır.
+:::
+
+::: lean thm:fext-algebraic-subfield
 :::
 
 Teorem, $\alpha + \beta$ elemanının polinomunun ne olduğunu söylemez. Yalnızca derecesi en çok $de$ olan bir polinomun var olduğunu söyler. Onu bulmak için @alg:fext-minpoly algoritmasını $K(\alpha, \beta)$ içinde, $\alpha^i\beta^j$ çarpımlarından oluşan tabanla çalıştırın. `numfield`, $\sqrt 2 + \sqrt[3]{3}$ sayısının altıncı dereceden polinomunu böyle bulur (@exr:fext-sqrt2-cbrt3-minpoly). $de$ sınırına ulaşılmayabilir: $\sqrt 2 + (-\sqrt 2) = 0$ sayısının derecesi 1'dir.
@@ -108,6 +117,9 @@ $K \subseteq E \subseteq L$ cisimler olsun. $E$'nin her elemanının $K$ üzerin
 
 ::: proof
 $c_i$ katsayıları $E$ içinde olmak üzere $m_{\alpha, E} = x^n + c_{n-1}x^{n-1} + \dots + c_0$ olsun. Bu katsayılar $K$ üzerinde cebirseldir, bu yüzden $E' = K(c_0, \dots, c_{n-1})$ cismi, @prop:fext-finite-generated gereğince $K$ üzerinde sonludur. $\alpha$ elemanı katsayıları $E'$ içinde olan bir polinomun köküdür, bu yüzden $E'(\alpha)$ cismi $E'$ üzerinde sonludur. Kule yasası gereğince $E'(\alpha)$ cismi $K$ üzerinde sonludur ve @thm:fext-finite-algebraic gereğince $\alpha$, $K$ üzerinde cebirseldir.
+:::
+
+::: lean thm:fext-algebraic-tower
 :::
 
 ::: example ex:fext-nested-root (İç içe bir karekök)

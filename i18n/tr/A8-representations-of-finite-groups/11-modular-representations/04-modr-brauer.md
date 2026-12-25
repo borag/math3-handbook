@@ -1,7 +1,7 @@
 ---
 title: "Brauer karakterleri"
 source: content/A8-representations-of-finite-groups/11-modular-representations/04-modr-brauer.md
-source_hash: "421c5af8"
+source_hash: "62d322ae"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $k$, $F$'yi içeren bir cisim olsun. $V$ bir $k[G]$-modülü ve $g$ $p$-düzenli
 $V$'nin **Brauer karakteri** (Brauer character), $G$'nin $p$-düzenli elemanları üzerindeki $\varphi_V(g) = \iota(\lambda_1) + \dots + \iota(\lambda_d)$ fonksiyonudur.
 :::
 
+::: lean def:modr-brauer-character
+:::
+
 Bu, $\varphi_V(1) = \dim V$ olan bir sınıf fonksiyonudur. Bir $U$ alt modülü, $\rho(g)$'nin blok üçgensel olduğu bir taban verir, dolayısıyla $\varphi_V = \varphi_U + \varphi_{V/U}$ olur. Demek ki $\varphi_V$, bileşim çarpanlarının Brauer karakterlerinin toplamıdır. $F$'nin $\mathbb{F}_p$ gibi bir alt cismi üzerindeki bir modülün skalerleri önce $F$'ye genişletilir.
 
 $G = C_7 = \langle g \rangle$ ve $p = 2$ için, $g$'nin $\bar x$ olarak etki ettiği $F$ modülü $\varphi(g^j) = \zeta^j$ verir. $\mathbb{F}_2$ üzerinde aynı $F$ uzayı, boyutu $3$ olan bir basit $\mathbb{F}_2[G]$-modülüdür. $F$ üzerinde $g$'nin özdeğerleri $\bar x$, $\bar x^2$ ve $\bar x^4$'tür, dolayısıyla $\varphi(g) = \zeta + \zeta^2 + \zeta^4 = (-1 + i\sqrt 7)/2$ olur. Modül $\mathbb{F}_2$ üzerinde tanımlıdır, ama Brauer karakteri gerçek değildir.
@@ -40,6 +43,9 @@ Bir $\rho: G \to \mathrm{GL}_d(\mathbb{C})$ temsili, elemanları $R$'de olan mat
 
 ::: definition def:modr-reduction (Mod p indirgeme)
 $\rho$'nun matrisleri $\mathrm{GL}_d(R)$'de olsun. O zaman $\bar\rho = \theta \circ \rho: G \to \mathrm{GL}_d(F)$'ye, $\rho$ için, bir **temsilin mod p indirgemesi** (reduction modulo p of a representation) denir. Modülü $F^d$'dir ya da $k \supseteq F$ için $k^d$'dir.
+:::
+
+::: lean def:modr-reduction
 :::
 
 ::: proposition prop:modr-reduction-character (Bir indirgemenin Brauer karakteri) {lean="none: Mathlib has no theory of Brauer characters and modular representations of finite groups, and the proof is left to a later pass"}

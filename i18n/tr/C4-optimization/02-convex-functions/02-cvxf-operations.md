@@ -1,7 +1,7 @@
 ---
 title: Dışbükeyliği koruyan işlemler
 source: content/C4-optimization/02-convex-functions/02-cvxf-operations.md
-source_hash: "ac3d052e"
+source_hash: "13cb396e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Buna göre $\lVert Ax - b \rVert$, $\lambda \ge 0$ için $\lVert Ax - b \rVert^2
 
 ## Maksimumlar ve supremumlar
 
-::: proposition prop:cvxf-supremum (Dışbükey fonksiyonların supremumu dışbükeydir)
+::: proposition prop:cvxf-supremum (Dışbükey fonksiyonların supremumu dışbükeydir) {lean="none: Lean has only real valued functions whose supremum is finite at each point of a convex set, not the case with the value +infinity"}
 Sonsuz da olabilen bir $I$ kümesindeki her $i$ için $f_i$ dışbükey olsun. O zaman $f(x) = \sup_{i \in I} f_i(x)$ dışbükeydir.
 :::
 
@@ -61,7 +61,7 @@ Boş olmayan bir dışbükey $C$ kümesine olan uzaklık bir örnektir. $f(x, y)
 
 ## Perspektif
 
-::: proposition prop:cvxf-perspective (Dışbükey bir fonksiyonun perspektifi)
+::: proposition prop:cvxf-perspective (Dışbükey bir fonksiyonun perspektifi) {lean="none: Lean has only a real valued convex function on the whole space, not a function with the value +infinity"}
 $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ dışbükey olsun. O zaman perspektifi $g(x, s) = s f(x / s)$, $s > 0$ için $\mathbb{R}^n \times (0, \infty)$ üzerinde dışbükeydir.
 :::
 

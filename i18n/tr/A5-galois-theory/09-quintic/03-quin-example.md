@@ -1,7 +1,7 @@
 ---
 title: x⁵ − 4x + 2 polinomu
 source: content/A5-galois-theory/09-quintic/03-quin-example.md
-source_hash: "a59728c5"
+source_hash: "34bb2185"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $f = x^5 - 4x + 2$ polinomunun tam üç gerçek kökü vardır ve bunlar $(-2, -
 
 ::: proof
 $f(-2) = -22$, $f(-1) = 5$, $f(0) = 2$, $f(1) = -1$ ve $f(2) = 26$ değerleri üç aralığın her birinde işaret değiştirir. Ara değer teoremine göre (@thm:intermediate-value) $f$'nin bu aralıkların her birinde bir kökü vardır. $f$'nin $a < b < c < d$ biçiminde dört gerçek kökü olsaydı, Rolle teoremine göre (@thm:rolle) $f'$ türevi $(a, b)$, $(b, c)$ ve $(c, d)$ aralıklarında, üç farklı noktada sıfır olurdu. Oysa $f'(x) = 5x^4 - 4$ türevinin yalnızca iki gerçek sıfırı vardır: $\pm(4/5)^{1/4}$. Demek ki $f$'nin tam üç gerçek kökü vardır.
+:::
+
+::: lean prop:quin-real-roots
 :::
 
 Diğer iki kök gerçek değildir. $f$'nin katsayıları gerçek olduğu için $f(\bar z) = \overline{f(z)}$ olur, bu yüzden iki kök bir eşlenik çifti $z, \bar z$ oluşturur. Sayısal olarak kökler yaklaşık $-1.5185$, $0.5085$, $1.2436$ ve $-0.1168 \pm 1.4384\,i$ değerleridir (@fig:quin-x5-roots).
@@ -69,6 +72,9 @@ $f \in \mathbb{Q}[x]$ ayrılabilir olsun ve parçalanma cismi $L \subseteq \math
 $z \mapsto \bar z$ eşlenik alma dönüşümü, $\mathbb{C}$'nin $\mathbb{Q}$'yu sabit bırakan bir otomorfizmasıdır. $f$'nin katsayıları rasyonel olduğu için her $\alpha$ kökü için $f(\bar\alpha) = \overline{f(\alpha)} = 0$ olur, bu yüzden eşlenik alma kökleri permüte eder. $L$ cismi köklerle üretildiğinden eşlenik alma $L$'yi $L$'nin içine gönderir. Eşlenik alma kendisinin tersidir, bu yüzden $L$'yi örten biçimde $L$'ye gönderir ve kısıtlaması $L$'nin $\mathbb{Q}$ üzerinde bir otomorfizmasıdır. Bir kök, ancak ve ancak gerçekse sabit kalır. Gerçek olmayan tam iki kök varsa $c$ onların yerini değiştirir ve geri kalanları sabit bırakır.
 :::
 
+::: lean prop:quin-conjugation
+:::
+
 ## Bir devir ve bir transpozisyon
 
 ::: proposition prop:quin-cycle-transposition (Bir $p$-devir ve bir transpozisyon $S_p$'yi üretir)
@@ -77,6 +83,9 @@ $p$ bir asal olsun. Bir $p$-devir ve herhangi bir transpozisyon $S_p$'yi üretir
 
 ::: proof
 $\sigma$ bir $p$-devir ve $\tau = (a\ b)$ bir transpozisyon olsun. $\sigma$'nın kuvvetleri $\{1, \dots, p\}$ üzerinde geçişli etki eder, bu yüzden $0 < k < p$ olan bir $k$ için $\sigma^k(a) = b$ olur. $p$ asal olduğundan $\sigma^k$'nin mertebesi $p$'dir, yani o da bir $p$-devirdir. $\sigma$ ile aynı devirli grubu üretir, bu yüzden $\sigma$ ve $\tau$, $\sigma^k$ ve $\tau$ ile aynı grubu üretir. Noktaları $\sigma^k = (1\ 2\ \dots\ p)$ olacak biçimde yeniden adlandırın; böylece $a = 1$ ve $b = 2$ olur. Eşleme $\sigma^{kj}(1\ 2)\sigma^{-kj} = (1 + j\ \ 2 + j)$ verir (@eq:alt-relabel). Böylece grup $(1\ 2), (2\ 3), \dots, (p - 1\ \ p)$ komşu transpozisyonlarının hepsini içerir ve bunlar $S_p$'yi üretir (@prop:alt-transpositions-generate).
+:::
+
+::: lean prop:quin-cycle-transposition
 :::
 
 Asallık koşulu önemlidir. $S_4$ içinde $(1\ 2\ 3\ 4)$ 4-devri ile $(1\ 3)$ transpozisyonu, mertebesi 8 olan dihedral grubu, yani köşeleri $1, 2, 3, 4$ olan bir karenin simetrilerini üretir (@exr:quin-s4-not-generated). @fig:quin-generate ispatı $p = 5$ için gösteriyor.
@@ -111,6 +120,9 @@ $f = x^5 - 4x + 2$ polinomunun $\mathbb{Q}$ üzerindeki Galois grubu, beş kök 
 
 ::: proof
 $G = \operatorname{Gal}(L/\mathbb{Q})$, beş kökün permütasyonlarından oluşan bir grup olarak görülsün. $f$ 5. dereceden indirgenemez olduğu için 5, $\lvert G\rvert$'yi böler (@prop:ftgt-transitive). Cauchy teoremine göre (@thm:act-cauchy) $G$'nin mertebesi 5 olan bir elemanı vardır. $S_5$ içinde mertebesi 5 olan bir eleman bir 5-devirdir, çünkü devir uzunluklarının en küçük ortak katı 5'tir. @prop:quin-real-roots gereğince $f$'nin gerçek olmayan tam iki kökü vardır, bu yüzden @prop:quin-conjugation gereğince $G$ bir transpozisyon içerir. @prop:quin-cycle-transposition gereğince $G = S_5$ olur. $S_5$ çözülebilir olmadığı için (@thm:solv-sn), Galois ölçütüne göre (@thm:kumm-criterion) $f$ köklerle çözülebilir değildir.
+:::
+
+::: lean thm:quin-example
 :::
 
 Yani $[L : \mathbb{Q}] = 120$ olur. Bir kökün cismi olan $\mathbb{Q}(\alpha_1)$ 5. derecedendir ve $L$ bundan çok daha büyüktür. $L$'nin her elemanı köklerin bir polinomudur ve $\mathbb{Q}$ üzerinde $\alpha_1$'i içeren bir kök kulesi yoktur. $\alpha_1$'i içeren bir kök genişlemesi, bir Galois kök genişlemesinin içinde yer alırdı (@prop:kumm-radical-galois-closure). Bu genişleme de $f$'nin her kökünü, dolayısıyla $L$'yi içerirdi.

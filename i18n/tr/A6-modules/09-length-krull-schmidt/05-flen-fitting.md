@@ -1,7 +1,7 @@
 ---
 title: Fitting lemması
 source: content/A6-modules/09-length-krull-schmidt/05-flen-fitting.md
-source_hash: "985924a5"
+source_hash: "2b6bde61"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ burada birinci terim $\ker f^n$ içinde, ikinci terim $f^n(M)$ içindedir. Demek
 $f^n(x) = 0$ ise $f^n(f(x)) = 0$ olur. Ayrıca $f(f^n(M)) = f^{n+1}(M) \subseteq f^n(M)$ geçerlidir. Böylece $f$, iki toplam terimini de kendi içine gönderir ve $f^n$, $\ker f^n$ üzerinde $0$'dır. $f^n(M)$ üzerinde $f$ örtendir, çünkü $f(f^n(M)) = f^{n+1}(M) = f^n(M)$. Aynı zamanda birebirdir, çünkü $\ker f \cap f^n(M) \subseteq \ker f^n \cap f^n(M) = 0$.
 :::
 
+::: lean thm:flen-fitting
+:::
+
 ::: example ex:flen-fitting-matrix ($3 \times 3$ bir matris)
 $A = \begin{bmatrix} 2 & 1 & 1 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{bmatrix}$ matrisi $\mathbb{Q}^3$ üzerinde etki etsin. O zaman $A^2 = \begin{bmatrix} 4 & 2 & 3 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{bmatrix}$ ve $A^3 = 2A^2$ olur. $A, A^2, A^3$ matrislerinin rankları $2, 1, 1$'dir. Bu yüzden zincirler $n = 2$'de durur ve şunlar elde edilir:
 $$ \ker A^2 = \{(a, b, c) : 4a + 2b + 3c = 0\} , \qquad A^2(\mathbb{Q}^3) = \mathbb{Q}e_1 . $$
@@ -38,7 +41,7 @@ $\ker A^2$ düzleminde, $u = (0, 3, -2)$ ve $Au = (1, -2, 0)$ tabanıyla, $A$ ş
 @ex:flen-fitting-matrix örneğindeki $A$ matrisi için zincirler. Solda: $\ker A^k$ çekirdeğinin $1, 2, 2, \dots$ boyutları artar ve $k = 2$'de durur. Sağda: $A^k(\mathbb{Q}^3)$'ün $2, 1, 1, \dots$ boyutları azalır ve $k = 2$'de durur. $k = 2$'den itibaren çekirdek ile görüntü yalnızca $0$'da kesişir ve birlikte $\mathbb{Q}^3$'ü gererler.
 :::
 
-::: algorithm alg:flen-fitting (Ranklarla Fitting ayrışımı)
+::: algorithm alg:flen-fitting (Ranklarla Fitting ayrışımı) {lean="none: this library has not stated the loop on the ranks yet"}
 Girdi: $\mathbb{Q}$ üzerinde $d \times d$ bir $A$ matrisi. Çıktı: @eq:flen-fitting eşitliğindeki $n$ ile $\ker A^n$ ve $A^n(\mathbb{Q}^d)$ için tabanlar.
 
 1. $P \gets I$, $r_0 \gets d$, $k \gets 0$ olsun
@@ -69,6 +72,9 @@ for {
 $M \neq 0$ ise ve $M = N \oplus K$ eşitliği $N = 0$ ya da $K = 0$ olmasını gerektiriyorsa $M$ modülüne **ayrışmaz modül** (indecomposable module) denir.
 :::
 
+::: lean def:flen-indecomposable
+:::
+
 @thm:lmod-summands-idempotents gereğince $M \neq 0$ modülü ancak ve ancak $\operatorname{End}_R(M)$'nin tek idempotentleri $0$ ve $1$ ise ayrışmazdır. Basit bir modül ayrışmazdır. $\mathbb{Z}$ de öyledir, çünkü sıfırdan farklı iki alt grup $a\mathbb{Z}$ ve $b\mathbb{Z}$ için kesişim $ab \neq 0$ elemanını içerir. $\mathbb{Z}/6 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/3$ grubu ayrışmaz değildir. $3$ ile çarpma, $\operatorname{End}(\mathbb{Z}/6)$'nın bir idempotentidir, çünkü $\mathbb{Z}/6$ içinde $9 = 3$ olur.
 
 ::: corollary cor:flen-nilpotent-or-unit (Nilpotent ya da tersinir)
@@ -77,6 +83,9 @@ $M$, sonlu uzunluklu ve ayrışmaz bir modül olsun. O zaman $M$'nin her endomor
 
 ::: proof
 @eq:flen-fitting eşitliğinde toplam terimlerinden biri $0$'dır. $f^n(M) = 0$ ise $f$ nilpotenttir. $\ker f^n = 0$ ise $M = f^n(M)$ olur ve $f$ bir otomorfizmadır.
+:::
+
+::: lean cor:flen-nilpotent-or-unit
 :::
 
 Sonlu uzunluk gereklidir. Ayrışmaz $\mathbb{Z}$ modülünde $2$ ile çarpma ne nilpotenttir ne de örtendir. Zincirleri hiç durmaz: her $k$ için $\ker 2^k = 0$ olur ve $2^k\mathbb{Z}$ görüntüleri sonsuza kadar küçülür.

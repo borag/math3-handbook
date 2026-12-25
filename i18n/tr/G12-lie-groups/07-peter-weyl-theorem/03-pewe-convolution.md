@@ -1,7 +1,7 @@
 ---
 title: "Evrişim operatörleri"
 source: content/G12-lie-groups/07-peter-weyl-theorem/03-pewe-convolution.md
-source_hash: "1718a3ef"
+source_hash: "d151da9e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $G$ grubu, $G$ üzerindeki fonksiyonlara iki taraftan etki eder. $a \in G$ için
 $$ (L_ah)(g) = h(a^{-1}g) , \qquad (R_ah)(g) = h(ga) . $$ {#eq:pewe-translations}
 O zaman $L_aL_b = L_{ab}$ ve $R_aR_b = R_{ab}$'dir ve her $L_a$ her $R_b$ ile değişmelidir. $\mu_G$ iki taraftan da değişmez olduğundan bu dönüşümler $L^2(G)$'de üniterdir.
 
-::: definition def:pewe-regular (Düzenli temsil)
+::: definition def:pewe-regular (Düzenli temsil) {lean="none: this library has the action only on functions, not on the square integrable classes"}
 $G$'nin $R_a$ dönüşümleriyle etkisine **$L^2(G)$ üzerinde düzenli temsil** (regular representation on $L^2(G)$) denir. Sol düzenli temsil, $L_a$ dönüşümleriyle etkidir.
 :::
 
@@ -21,6 +21,9 @@ Bu etkiler süreklidir: her $h \in L^2(G)$ için $G$'den $L^2(G)$'ye $a \mapsto 
 ::: definition def:pewe-convolution (Evrişim)
 $f, h \in L^2(G)$ için şu fonksiyona **kompakt grup üzerinde evrişim** (convolution on a compact group) denir:
 $$ (f * h)(g) = \int_G f(x)\,h(x^{-1}g) \, dx = \int_G f(gy^{-1})\,h(y) \, dy . $$ {#eq:pewe-convolution}
+:::
+
+::: lean def:pewe-convolution
 :::
 
 İkinci biçim $x = gy^{-1}$'den gelir ve bu değişken değiştirme $\mu_G$'yi korur. $f, h \ge 0$, $G$'nin bağımsız iki rastgele elemanı olan $g_2$ ve $g_1$'in yoğunlukları ise $f * h$, $g_2g_1$'in yoğunluğudur.

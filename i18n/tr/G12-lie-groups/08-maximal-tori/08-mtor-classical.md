@@ -1,7 +1,7 @@
 ---
 title: "Klasik gruplar ve tekil küme"
 source: content/G12-lie-groups/08-maximal-tori/08-mtor-classical.md
-source_hash: "4edc44d0"
+source_hash: "3cd7c2cd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $SO(2n+1)$ ve $Sp(n)$ gruplarının boyutları aynı, rankları aynı ve Weyl gr
 
 ::: definition def:mtor-regular (Düzenli eleman)
 $G$, bağlantılı bir Lie grubu olan kompakt bir grup olmak üzere, $G$'nin tam olarak bir maksimal simidinde bulunan bir elemana **kompakt grubun düzenli elemanı** (regular element of a compact group) denir. Öteki elemanlara [tekil]{.idx} denir.
+:::
+
+::: lean def:mtor-regular
 :::
 
 ::: lemma lem:mtor-regular (Bir simidin düzenli elemanları) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}

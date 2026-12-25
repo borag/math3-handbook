@@ -1,7 +1,7 @@
 ---
 title: "Hilbert sembolü"
 source: content/T5-local-fields/11-hilbert-symbol/04-lqfm-symbol.md
-source_hash: "c7f142c4"
+source_hash: "629ba8d2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $K$, karakteristiği $2$ olmayan bir yerel cisim ya da $K = \mathbb{R}$ ya da $K = \mathbb{C}$ olsun. $a, b \in K^\times$ için **Hilbert sembolü** (Hilbert symbol) şudur:
 $$ (a, b) = \begin{cases} 1 & \text{eğer } z^2 = ax^2 + by^2 \text{ denkleminin şöyle bir çözümü varsa: } (x, y, z) \neq (0, 0, 0) \text{, uzay: } K^3 , \\ -1 & \text{yoksa.} \end{cases} $$ {#eq:lqfm-symbol}
 $\mathbb{Q}$'nun bir $v$ yeri ve $a, b \in \mathbb{Q}^\times$ için, $\mathbb{Q}_\infty = \mathbb{R}$ olmak üzere, $\mathbb{Q}_v$'deki sembolü $(a, b)_v$ ile yazıyoruz.
+:::
+
+::: lean def:lqfm-symbol
 :::
 
 Demek ki $(a, b) = 1$, $\langle a, b, -1 \rangle$ formunun izotrop olduğunu söyler. @cor:lqfm-represents gereğince bu, $\langle a, b \rangle$ formunun $1$'i temsil etmesiyle aynıdır. Üç kural hemen görülür. Sembol simetriktir: $(a, b) = (b, a)$. Yalnızca $a$ ve $b$'nin kareler modülündeki sınıflarına bağlıdır. Ayrıca bütün $b$'ler için $(1, b) = 1$'dir. Rank $3$ için şu kural geçerlidir:

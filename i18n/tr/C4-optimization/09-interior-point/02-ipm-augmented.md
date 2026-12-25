@@ -1,7 +1,7 @@
 ---
 title: Genişletilmiş Lagrange fonksiyonu
 source: content/C4-optimization/09-interior-point/02-ipm-augmented.md
-source_hash: "1eb51861"
+source_hash: "2840beed"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ L_\rho(x, \nu) = f(x) + \langle \nu, h(x) \rangle + \frac{\rho}{2} \lVert h(x
 
 Bu, @eq:kkt-lagrange-function ile verilen Lagrange fonksiyonuna karesel ceza eklenmiş hâlidir. $x$'e göre gradyanı $\nabla f(x) + J(x)^{\mathsf T} (\nu + \rho h(x))$ ifadesidir. Dolayısıyla $x_+$, $L_\rho(\cdot, \nu)$ fonksiyonunu minimize ediyorsa, $x_+$ Lagrange koşulunu $\nu + \rho h(x_+)$ çarpanıyla sağlar ve yalnızca $h(x_+) = 0$ kısıtı sağlanmayabilir. Bu, çarpanların güncellenmesini akla getirir.
 
-::: algorithm alg:ipm-multipliers (Çarpanlar yöntemi)
+::: algorithm alg:ipm-multipliers (Çarpanlar yöntemi) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Girdi: türevleriyle birlikte $f$ ve $h$, bir başlangıç noktası $x_0$, bir ilk çarpan $\nu_0$, bir ceza $\rho > 0$ ve tur sayısı $N$.
 1. $x = x_0$ ve $\nu = \nu_0$ olsun
 2. $k = 0, 1, \dots, N - 1$ için:

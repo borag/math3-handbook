@@ -1,7 +1,7 @@
 ---
 title: Ağır top
 source: content/C4-optimization/07-acceleration/01-nest-heavy-ball.md
-source_hash: "7de5e07f"
+source_hash: "90803980"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $f(x) = \frac12 x^2$ üzerinde $\alpha = 0.1$ ve $\beta = 0.7$ ile, $x_0 = x_{-1
 
 @fig:nest-heavy-ball içindeki örnekte indirgeme bağıntısı $x_{k+1} = 1.6 x_k - 0.7 x_{k-1}$ olur. Bu bağıntının $z^2 - 1.6 z + 0.7$ karakteristik polinomunun modülü $\sqrt{0.7} \approx 0.837$ olan iki karmaşık kökü vardır; bu yüzden $x_k$ sönümlü bir salınımdır.
 
-::: algorithm alg:nest-heavy-ball (Ağır top yöntemi)
+::: algorithm alg:nest-heavy-ball (Ağır top yöntemi) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Girdi: $f$ ve gradyanı, bir $x_0$ başlangıç noktası, bir $\alpha > 0$ adımı, bir $\beta \in [0, 1)$ momentumu ve bir $n$ adım sayısı.
 1. $x = x_0$ ve $x_{\text{prev}} = x_0$ olsun; $f(x)$ ve $\lVert \nabla f(x) \rVert$ değerlerini kaydedin
 2. $k = 0, 1, \dots, n - 1$ için:
@@ -57,7 +57,7 @@ Böylece $T$ matrisinin özdeğerleri şu karakteristik polinomların kökleridi
 $$ z^2 - (1 + \beta - \alpha \lambda) z + \beta , \qquad \lambda = \lambda_1, \dots, \lambda_n . $$ {#eq:nest-char}
 İki kökün çarpımı $\beta$'dır. $(1 + \beta - \alpha \lambda)^2 \le 4\beta$ olduğunda kökler karmaşık eşleniktir ya da eşittir ve ikisinin de modülü $\sqrt{\beta}$'dır.
 
-::: theorem thm:nest-heavy-ball-quadratic (Kuadratik bir fonksiyonda ağır topun hızı)
+::: theorem thm:nest-heavy-ball-quadratic (Kuadratik bir fonksiyonda ağır topun hızı) {lean="none: the proof needs the spectral analysis of the iteration matrix, which Mathlib does not have for this method"}
 $f(x) = \frac12 x^{\mathsf T} A x - b^{\mathsf T} x$ olsun; burada $A$ simetriktir ve bütün özdeğerleri $0 < \mu \le L$ olmak üzere $[\mu, L]$ aralığındadır. $\kappa = L / \mu$ olsun. Ağır top yöntemini şu parametrelerle çalıştırın:
 $$ \alpha = \frac{4}{(\sqrt{L} + \sqrt{\mu})^2} , \qquad \beta = \Big( \frac{\sqrt{L} - \sqrt{\mu}}{\sqrt{L} + \sqrt{\mu}} \Big)^2 . $$ {#eq:nest-heavy-ball-parameters}
 O zaman @eq:nest-pair içindeki $T$ matrisinin her özdeğerinin modülü $\sqrt{\beta}$'dır, dolayısıyla şu eşitlik geçerlidir:
@@ -83,7 +83,7 @@ Hatanın bir ondalık basamağı ağır topla $\log 10 / \log \frac{11}{9} \appr
 
 Kuadratik bir fonksiyonda $T$ matrisi her adımda aynıdır. Diğer fonksiyonlarda matris değişir ve tek tek matrislerin özdeğerleri çarpımı kontrol etmez. Lessard, Recht ve Packard tek değişkenli bir örnek buldu [@lessard2016].
 
-::: proposition prop:nest-heavy-ball-fails (Ağır top döngüye girebilir)
+::: proposition prop:nest-heavy-ball-fails (Ağır top döngüye girebilir) {lean="none: the claim needs a long analysis of the iterates on a piecewise quadratic function"}
 $f : \mathbb{R} \to \mathbb{R}$ şu fonksiyon olsun:
 $$ f(x) = \begin{cases} \frac{25}{2} x^2 , & x < 1 , \\ \frac12 x^2 + 24 x - 12 , & 1 \le x < 2 , \\ \frac{25}{2} x^2 - 24 x + 36 , & x \ge 2 . \end{cases} $$ {#eq:nest-lrp}
 O zaman $f$, $\mu = 1$ ile kuvvetli dışbükeydir, $L = 25$ ile L-pürüzsüzdür ve $x^* = 0$'dır. @eq:nest-heavy-ball-parameters parametreleri $\alpha = \frac19$ ve $\beta = \frac49$ olur. Bu parametrelerle ağır top yönteminin $3$ periyotlu şu döngüsü vardır:

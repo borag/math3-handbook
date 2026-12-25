@@ -1,7 +1,7 @@
 ---
 title: Endomorfizma halkaları
 source: content/A6-modules/01-modules-over-rings/05-lmod-endomorphisms.md
-source_hash: "5397cebf"
+source_hash: "0a426ee5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,11 +14,14 @@ Bir modülden kendisine giden homomorfizmalar toplanabilir ve bileşkesi alınab
 $M$ bir sol $R$-modül olsun. $(\varphi + \psi)(m) = \varphi(m) + \psi(m)$ toplamı ve $\varphi\psi = \varphi \circ \psi$ çarpımıyla birlikte $\operatorname{Hom}_R(M, M)$ kümesine $M$'nin **endomorfizma halkası** (endomorphism ring) denir ve $\operatorname{End}_R(M)$ ile gösterilir.
 :::
 
+::: lean def:lmod-endomorphism-ring
+:::
+
 İki homomorfizmanın bileşkesi bir homomorfizmadır. Bileşke işlemi birleşmelidir ve toplam üzerine dağılır, bu yüzden $\operatorname{End}_R(M)$, birimi $\mathrm{id}_M$ olan bir halkadır. $M$ modülü, $\varphi \cdot m = \varphi(m)$ ile $\operatorname{End}_R(M)$ üzerinde bir sol modüldür. $\varphi(rm) = r\varphi(m)$ koşulu da iki etkinin birbiriyle değişmeli olduğunu söyler.
 
 $R = k$ ve $M = k^n$ için $\operatorname{End}_k(k^n)$ halkası $M_n(k)$'dir. $R = k[x]$ ve $M$, bir $A$ matrisinin modülü ise bir endomorfizma, $XA = AX$ koşulunu sağlayan bir $X$ matrisidir. Dolayısıyla $\operatorname{End}_{k[x]}(M)$, $A$'nın komütantıdır. @sec:lmod-concrete içinde küçük $A$ matrisleri için komütantın boyutunu saydık. @alg:lmod-commutant ise herhangi bir matris listesinin komütantı için bir taban bulur.
 
-::: algorithm alg:lmod-commutant (Bir matris listesinin komütantı)
+::: algorithm alg:lmod-commutant (Bir matris listesinin komütantı) {lean="none: this library has the linear system, but not the row reduction and the basis"}
 Girdi: bir $k$ cismi üzerinde $n \times n$ boyutlu $A_1, \dots, A_s$ matrisleri. Çıktı: $\{X : XA_i = A_iX \text{ şu değerlerin her biri için: } i\}$ kümesinin bir tabanı.
 
 1. $X$'i $n^2$ bilinmeyen elemanla yazın. Her $XA_i - A_iX = 0$ denklemi, bilinmeyenlerde $n^2$ doğrusal denklem verir.
@@ -61,6 +64,9 @@ $R^{\mathrm{op}} \to \operatorname{End}_R({}_R R)$, $a \mapsto \rho_a$ ($\rho_a(
 Yukarıdaki paragraf dönüşümün örten olduğunu gösterir. $\rho_a(1) = a$ olduğundan dönüşüm birebirdir. Dönüşüm toplamsaldır ve $\rho_{a * b} = \rho_{ba} = \rho_a\rho_b$ olduğundan $R^{\mathrm{op}}$ halkasından giden bir halka homomorfizmasıdır.
 :::
 
+::: lean thm:lmod-end-of-r
+:::
+
 ::: figure fig:lmod-endomorphism {fig=a6-lmod-endomorphism width=0.9}
 $R = \mathbb{Z}/6$ için ${}_R R$'nin endomorfizmaları, 6 noktalı saat üzerinde çizilmiştir. Solda: $r = 5$'in sol etkisi, $1$ ile $5$'in ve $2$ ile $4$'ün yerini değiştirir. Sağda: bir endomorfizma, $1$'in görüntüsü $a$ ile belirlenir ve $a$ ile sağ çarpmadır. Oklar $\rho_2$'yi gösterir. Önce $\rho_a$, sonra $\rho_b$ yapmak, sağdan okunan $ab$ ile sağ çarpmadır. Bu da karşıt halkanın $b * a$ çarpımıdır.
 :::
@@ -73,6 +79,9 @@ $n \geq 1$ için $\operatorname{End}_R(R^n) \cong M_n(R^{\mathrm{op}})$.
 
 ::: proof
 $e_1, \dots, e_n$ standart taban olsun ve $R^n$ elemanlarını $(r_1, \dots, r_n) = \sum r_i e_i$ satırları olarak yazalım. Bir $\varphi$ endomorfizması, $\varphi(e_i) = \sum_j a_{ij} e_j$ satırlarıyla belirlenir, çünkü $\varphi(\sum r_i e_i) = \sum_i r_i\varphi(e_i)$. Yani $\varphi$, $r \mapsto rA$ dönüşümüdür: $r$ satırı ile $A = (a_{ij})$ matrisinin çarpımı. Her $A \in M_n(R)$ bu biçimde bir endomorfizma verir. $\varphi$ dönüşümü $r \mapsto rA$ ve $\psi$ dönüşümü $r \mapsto rB$ ise $\varphi\psi$ dönüşümü $r \mapsto rBA$ olur. Böylece $\operatorname{End}_R(R^n)$, çarpımı tersine çevrilmiş $M_n(R)$, yani $M_n(R)^{\mathrm{op}}$'dir. Son olarak devrik, $M_n(R)^{\mathrm{op}} \to M_n(R^{\mathrm{op}})$ için bir izomorfizmadır: $(BA)^{\mathsf{T}}$'nin $(i, j)$ elemanı $\sum_k b_{jk}a_{ki} = \sum_k a_{ki} * b_{jk}$'dir. Bu da $A^{\mathsf{T}}$ ile $B^{\mathsf{T}}$'nin $M_n(R^{\mathrm{op}})$ içindeki çarpımının $(i, j)$ elemanıdır.
+:::
+
+::: lean thm:lmod-end-free
 :::
 
 $n = 1$ için bu, @thm:lmod-end-of-r teoremidir. $R = k$ bir cisim ise tanıdık $\operatorname{End}_k(k^n) \cong M_n(k)$ sonucudur.
@@ -93,6 +102,9 @@ $M$ bir sol $R$-modülü olsun.
 1. $eM$ ve $(1 - e)M$ kümeleri $e$ ve $1 - e$ homomorfizmalarının görüntüleridir, bu yüzden alt modüllerdir. Her $m$, $em + (1 - e)m$ olduğundan $M = eM + (1 - e)M$ olur. $m = ex = (1 - e)y$ ise $m = ex = e^2 x = e(1 - e)y = (e - e^2)y = 0$ olur. Yani toplam direkttir. Son olarak $e(1 - e) = 0$ olduğundan $(1 - e)M \subseteq \ker e$ olur ve $m \in \ker e$ ise $m = (1 - e)m$ olur.
 2. $e(n + k) = n$ izdüşümü bir homomorfizmadır ve $n \in N$ için $e(n) = n$ olduğundan $e^2 = e$'dir. Görüntüsü $N$, çekirdeği $K$'dır.
 3. $e$'den başlarsak madde 1 $(eM, \ker e)$ ikilisini verir ve $\ker e$ boyunca $eM$ üzerine izdüşüm yine $e$'dir. $(N, K)$'dan başlarsak madde 2 $eM = N$ ve $\ker e = K$ olan $e$'yi verir.
+:::
+
+::: lean thm:lmod-summands-idempotents
 :::
 
 ::: figure fig:lmod-idempotent-summand {fig=a6-lmod-idempotent-summand width=0.85}

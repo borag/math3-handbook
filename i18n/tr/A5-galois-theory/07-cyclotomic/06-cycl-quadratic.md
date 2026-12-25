@@ -1,7 +1,7 @@
 ---
 title: Kuadratik cisimler ve Abel genişlemeleri
 source: content/A5-galois-theory/07-cyclotomic/06-cycl-quadratic.md
-source_hash: "95653845"
+source_hash: "a7cc34c5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $\lvert d\rvert = 2^k p_1 \cdots p_r$ yazın; burada $k \in \{0, 1\}$ ve $p_j$ t
 
 ::: definition def:cycl-abelian-extension (Abel genişlemesi)
 Galois grubu $\operatorname{Gal}(L/K)$ değişmeli olan sonlu bir Galois genişlemesi $L/K$ için, bu genişlemeye **Abel genişlemesi** (abelian extension) denir.
+:::
+
+::: lean def:cycl-abelian-extension
 :::
 
 $\mathbb{Q}(\zeta_n)$ cisminin her alt cismi $E$, $\mathbb{Q}$ üzerinde bir Abel genişlemesidir. Grubu, @thm:ftgt-fundamental teoreminin 3. maddesi gereğince, değişmeli $(\mathbb{Z}/n\mathbb{Z})^\times$ grubunun bir bölüm grubudur. Kuadratik cisimler, $\mathbb{Q}(\cos(2\pi/7))$ ve $\mathbb{Q}(\zeta_{17})$ içindeki 4. dereceden $\mathbb{Q}(\xi_0)$ cismi örnektir. $x^3 - 2$ polinomunun parçalanma cismi bir Abel genişlemesi değildir: grubu $S_3$'tür (@prop:ftgt-s3). Bu yüzden hiçbir siklotomik cismin içinde bulunmaz.

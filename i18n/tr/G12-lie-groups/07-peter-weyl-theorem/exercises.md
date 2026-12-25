@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G12-lie-groups/07-peter-weyl-theorem/exercises.md
-source_hash: "b0d21239"
+source_hash: "c8020cfb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -90,4 +90,7 @@ Her dönmenin açısı $60^\circ$ olsun. İlk $12$ $r_l$ çarpanını ve $n = 1,
 
 ::: exercise exr:pewe-lean {level=1 lean=true}
 $G$, karmaşık bir $V$ uzayı üzerinde, bütün $g$'lerin sabit bıraktığı tek vektörün $0$ olduğu bir $\rho$ temsili olan sonlu bir grup olsun. Her $f$ doğrusal formu ve her $v \in V$ için $\sum_g f(\rho(g)v) = 0$ olduğunu Lean'de ispatlayın.
+:::
+
+::: lean exr:pewe-lean
 :::

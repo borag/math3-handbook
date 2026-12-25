@@ -1,7 +1,7 @@
 ---
 title: Düzgün çokgenler
 source: content/A5-galois-theory/03-ruler-compass/06-rcc-polygons.md
-source_hash: "99e62c51"
+source_hash: "1605df0b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Dolayısıyla düzgün beşgen çizilebilir.
 $\zeta = e^{2\pi i/5}$ olsun. $\zeta^5 = 1$ ve $\zeta \neq 1$ olduğundan $\zeta^5 - 1$ ifadesini $\zeta - 1$ ifadesine bölmek $1 + \zeta + \zeta^2 + \zeta^3 + \zeta^4 = 0$ verir. $\eta = \zeta + \zeta^4 = 2\cos 72^\circ$ ve $\eta' = \zeta^2 + \zeta^3 = 2\cos 144^\circ$ olsun. O zaman $\eta + \eta' = -1$ olur ve
 $$ \eta\eta' = \zeta^3 + \zeta^4 + \zeta^6 + \zeta^7 = \zeta^3 + \zeta^4 + \zeta + \zeta^2 = -1 . $$
 Böylece $\eta$ ve $\eta'$, $x^2 + x - 1$ polinomunun kökleridir. Bu kökler $\frac{-1 \pm \sqrt 5}{2}$ sayılarıdır. $\cos 72^\circ > 0$ olduğundan $\eta = \frac{\sqrt 5 - 1}{2}$ ve $\cos 72^\circ = \eta/2$ bulunur.
+:::
+
+::: lean prop:rcc-pentagon
 :::
 
 İspat, $\zeta^k$ köklerini ikişerli gruplayıp toplamlar için bir ikinci dereceden denklem buldu. Gauss bu gruplamayı bir yönteme dönüştürdü ve Bölüm 7 bu yöntemi 17-gen için kullanır. @fig:rcc-pentagon içindeki resim formülü bir çizime dönüştürür.
@@ -39,6 +42,9 @@ $$ \eta_1\eta_2 = \eta_1 + \eta_3, \qquad \eta_2\eta_3 = \eta_1 + \eta_2, \qquad
 Örneğin $\eta_1\eta_2 = \zeta^3 + \zeta^6 + \zeta^8 + \zeta^{11} = \zeta^3 + \zeta^6 + \zeta + \zeta^4$. Üç çarpımın toplamı $2(\eta_1 + \eta_2 + \eta_3) = -2$ eder. Son olarak $\eta_1\eta_2\eta_3 = (\eta_1 + \eta_3)\eta_3 = \eta_2 + \eta_3 + \eta_3^2$ ve $\eta_3^2 = \zeta^6 + 2 + \zeta^8 = \eta_1 + 2$ olur. Böylece çarpım $\eta_1 + \eta_2 + \eta_3 + 2 = 1$ eder. Vieta formülleri (@eq:splf-vieta) gereğince $\eta_k$ sayıları şu polinomun kökleridir:
 $$ x^3 + x^2 - 2x - 1 . $$
 Rasyonel bir kök $\pm 1$ olurdu ve bunlar $-1$ ile $1$ değerini verir. Dolayısıyla bu üçüncü dereceden polinom @thm:irrt-degree-three gereğince indirgenemezdir ve $\eta_1$ sayısının derecesi 3'tür. @thm:rcc-wantzel gereğince $\cos(2\pi/7) = \eta_1/2$ çizilebilir değildir.
+:::
+
+::: lean prop:rcc-heptagon
 :::
 
 @fig:rcc-heptagon içindeki resim, üç $\eta_k/2$ sayısını düşey kirişlerin ayakları olarak gösterir.
@@ -63,10 +69,16 @@ $$ \Phi(x) \equiv \frac{(x - 1)^{p^a}}{(x - 1)^{p^{a-1}}} = (x - 1)^{p^{a-1}(p-1
 Yani $\Phi(x + 1)$ polinomunun baş katsayı dışındaki her katsayısı $p$ ile bölünür. $x = 1$ için $y = 1$ olduğundan sabit terim $\Phi(1) = p$'dir ve $p^2$ onu bölmez. @thm:irrt-eisenstein gereğince $\Phi(x + 1)$ indirgenemezdir, dolayısıyla $\Phi$ da indirgenemezdir. Böylece $\Phi$, $\zeta$ sayısının minimal polinomudur.
 :::
 
+::: lean lem:rcc-prime-power
+:::
+
 $a = 1$ için bu, A4'teki $1 + x + \dots + x^{p-1}$ polinomunun indirgenemezliğidir (@prop:irrt-cyclotomic-prime). Düzgün çokgenlerin izin verdiği asalların özel bir biçimi vardır.
 
 ::: definition def:rcc-fermat-prime (Fermat asalı)
 $k \geq 0$ olmak üzere $2^{2^k} + 1$ biçimindeki asal sayıya **Fermat asalı** (Fermat prime) denir.
+:::
+
+::: lean def:rcc-fermat-prime
 :::
 
 $k = 0, 1, 2, 3, 4$ için $2^{2^k} + 1$ sayıları 3, 5, 17, 257 ve 65 537'dir ve hepsi asaldır. Fermat bu biçimdeki bütün sayıların asal olduğunu sanmıştı. Euler, $2^{32} + 1 = 641 \cdot 6\,700\,417$ olduğunu buldu. Başka hiçbir Fermat asalı bilinmiyor.

@@ -1,7 +1,7 @@
 ---
 title: Riemann metrikleri
 source: content/G4-manifolds/07-tensors-lie-derivative/03-tlie-metrics.md
-source_hash: "86ec1ed4"
+source_hash: "1c7a3911"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Bir vektör uzayındaki [[inner-product|iç çarpım]], uzunlukları ve açılar
 Bir pürüzsüz $M$ manifoldu üzerinde **Riemann metriği** (Riemannian metric), her noktada pozitif tanımlı olan pürüzsüz simetrik kovaryant $2$-tensör alanı $g$'dir: her $p \in M$ ve $T_pM$ içindeki her $v \ne 0$ için $g_p(v, v) > 0$.
 :::
 
+::: lean def:tlie-riemannian-metric
+:::
+
 ::: definition def:tlie-riemannian-manifold (Riemann manifoldu)
 Bir pürüzsüz $M$ manifoldundan ve $M$ üzerindeki bir $g$ Riemann metriğinden oluşan $(M, g)$ ikilisine **Riemann manifoldu** (Riemannian manifold) denir.
+:::
+
+::: lean def:tlie-riemannian-manifold
 :::
 
 $v, w \in T_pM$ için $\langle v, w \rangle_g = g_p(v, w)$ ve $\lvert v \rvert_g = \sqrt{g_p(v, v)}$ yazarız. Bir haritada şu eşitlik geçerlidir:
@@ -88,6 +94,9 @@ $S^1$ üzerinde, $\theta$ açısında iki haritadan yapıştırılmış bir metr
 $(M, g)$ bir Riemann manifoldu ve $\gamma \colon [a, b] \to M$ parçalı pürüzsüz olsun. Eğrinin uzunluğu şudur:
 $$ L_g(\gamma) = \int_a^b \lvert \gamma'(t) \rvert_g \, dt , $$ {#eq:tlie-length}
 yani $\gamma$'nın pürüzsüz olduğu bir bölüntünün aralıkları üzerindeki integrallerin toplamı.
+:::
+
+::: lean def:tlie-length
 :::
 
 Bir haritada $\lvert \gamma'(t) \rvert_g = \big( \sum_{i, j} g_{ij}(\gamma(t)) \, (\gamma^i)'(t) \, (\gamma^j)'(t) \big)^{1/2}$ olur. Parametre değişimi, değişken değiştirme kuralı gereğince uzunluğu değiştirmez, çünkü hız $\lvert \phi'(s) \rvert$ ile çarpılır. $\mathbb{R}^N$'nin bir altmanifoldunun indüklenmiş metriği için $\lvert \gamma'(t) \rvert_g$, $\gamma'(t)$'nin Öklid uzunluğudur. Dolayısıyla $L_g(\gamma)$, $\gamma$'nın $\mathbb{R}^N$ içindeki bir eğri olarak [[arc-length|yay uzunluğu]]dur. G3'teki bir yüzeyde ise @def:ffm-length uzunluğudur. Stereografik haritada, $0$ merkezli $\rho$ yarıçaplı çember $t \mapsto (\rho\cos t, \rho\sin t)$ olarak dolaşılırsa, düzlemde hızı $\rho$ olur. @eq:tlie-round-metric metriği için hızı $2\rho/(1 + \rho^2)$ olur. Dolayısıyla $S^2$ üzerindeki uzunluğu $4\pi\rho/(1 + \rho^2)$'dir. Bu bir enlem çemberidir ve birim çember, uzunluğu $2\pi$ olan ekvatordur.
@@ -174,6 +183,9 @@ $(M, g)$ bağlantılı bir Riemann manifoldu olsun. $p, q \in M$ noktalarının 
 $$ d_g(p, q) = \inf \{ L_g(\gamma) : \gamma \text{ parçalı pürüzsüz bir eğri, başlangıcı } p \text{, bitişi } q \} . $$ {#eq:tlie-distance}
 :::
 
+::: lean def:tlie-riemannian-distance
+:::
+
 $\bar{g}$ ile $\mathbb{R}^n$ üzerinde, doğru parçası en kısa eğri olduğundan $d_g(p, q) = \lVert p - q \rVert$ olur. Yuvarlak $S^2$ üzerinde uzaklık, iki nokta arasındaki $\arccos(p \cdot q)$ açısıdır; bu, bir büyük çemberin kısa yayının uzunluğudur (@exr:tlie-sphere-distance). @fig:tlie-distance içindeki resim bu yayı, aynı iki nokta arasındaki başka bir eğriyle karşılaştırır.
 
 ::: figure fig:tlie-distance {fig=g4-tlie-distance width=1.0}
@@ -203,6 +215,9 @@ $W$ içinde $q \ne p$ için $\varphi(q) \ne 0$ olur. $q \notin W$ için ise biri
 
 ::: definition def:tlie-isometry (İzometri)
 $(M, g)$ ve $(N, h)$ Riemann manifoldları olsun. $F^*h = g$ olan bir $F \colon M \to N$ difeomorfizmasına **Riemann manifoldlarının izometrisi** (isometry of Riemannian manifolds) denir; yani her $p$ ve her $v, w \in T_pM$ için $\langle dF_p v, dF_p w \rangle_h = \langle v, w \rangle_g$ olur. $F^*h = g$ olan bir yerel difeomorfizma ise yerel izometridir.
+:::
+
+::: lean def:tlie-isometry
 :::
 
 İzometri eğrilerin uzunluklarını korur, çünkü $\lvert (F \circ \gamma)'(t) \rvert_h = \lvert dF(\gamma'(t)) \rvert_h = \lvert \gamma'(t) \rvert_g$ olur. $p$'den $q$'ya giden eğrileri $F(p)$'den $F(q)$'ya giden eğrilerin üzerine gönderir, dolayısıyla uzaklıkları korur: $d_h(F(p), F(q)) = d_g(p, q)$. $(M, g)$'nin kendi üzerine izometrileri, bileşke altında bir grup oluşturur.

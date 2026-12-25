@@ -1,7 +1,7 @@
 ---
 title: "Karşılaştırma teoremi"
 source: content/A10-homological-algebra/03-resolutions/03-resl-comparison.md
-source_hash: "3099a245"
+source_hash: "299aee72"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,11 +18,17 @@ $A \xrightarrow{f} B \xrightarrow{g} C$ bir Abel kategorisinde $B$'de tam ve $P$
 $x$ morfizması $\ker g$ üzerinden çarpanlara ayrılır ve $\ker g = \operatorname{im} f$'dir. $A \to \operatorname{im} f$ morfizması epidir, dolayısıyla $P \to \operatorname{im} f$, $A$'ya kaldırılır.
 :::
 
+::: lean lem:resl-lift
+:::
+
 ::: theorem thm:resl-comparison (Karşılaştırma teoremi)
 $f\colon M \to N$ bir $\mathcal{A}$ Abel kategorisinde bir morfizma olsun.
 
 1. $P$, $i > 0$ için $P^i = 0$ olan, projektif nesnelerin bir kompleksi ve $\varepsilon\colon P \to M$ komplekslerin bir morfizması olsun. $\eta\colon Q \to N$, $i > 0$ için $Q^i = 0$ olan bir kompleksten çıkan bir kuazi izomorfizma olsun. O zaman $\eta\varphi = f\varepsilon$ olan, komplekslerin bir $\varphi\colon P \to Q$ morfizması vardır ve böyle herhangi iki morfizma homotoptur.
 2. $I$, $i < 0$ için $I^i = 0$ olan, injektif nesnelerin bir kompleksi ve $\eta\colon N \to I$ komplekslerin bir morfizması olsun. $\varepsilon\colon M \to Q$, $i < 0$ için $Q^i = 0$ olan bir komplekse giden bir kuazi izomorfizma olsun. O zaman $\varphi\varepsilon = \eta f$ olan, komplekslerin bir $\varphi\colon Q \to I$ morfizması vardır ve böyle herhangi iki morfizma homotoptur.
+:::
+
+::: lean thm:resl-comparison
 :::
 
 Bu, **çözülümler için karşılaştırma teoremi**dir (comparison theorem for resolutions). Madde 1'de $Q$'nun terimlerinin projektif olması ve $P$'nin tam olması gerekmez. @fig:resl-lift ispatın bir adımını gösterir.
@@ -45,6 +51,9 @@ Demek ki $\theta_n - s_{n-1}d$, $s_n\colon P_n \to Q_{n+1}$'e kaldırılır. $s^
 
 ::: corollary cor:resl-unique (Bir nesnenin iki çözülümü)
 $P$ ve $P'$, $M$'nin projektif çözülümleri olsun. $\varepsilon'\varphi = \varepsilon$ olan bir $\varphi\colon P \to P'$ homotopi denkliği vardır ve homotopi farkıyla biriciktir. $M$'nin iki $I$ ve $I'$ injektif çözülümü için de, $\varphi\eta = \eta'$ olan bir $\varphi\colon I \to I'$ homotopi denkliğiyle, aynısı geçerlidir.
+:::
+
+::: lean cor:resl-unique
 :::
 
 @exr:resl-unique ispatı ister. $\mathcal{A}$'da yeterince projektif nesne olsun ve her $M$ nesnesi için bir $P_M$ projektif çözülümü seçin. Kaldırmaların bir bileşkesi bileşkenin bir kaldırmasıdır. Demek ki $P_M \to P_N$ kaldırmalarının sınıfları bir $\mathcal{A} \to \mathsf{K}(\mathcal{A})$ toplamsal funktörü oluşturur ve çözülümlerin başka bir seçimi izomorf bir funktör verir. İnjektif çözülümler için de aynısı geçerlidir.

@@ -1,7 +1,7 @@
 ---
 title: "Siegel kümeleri"
 source: content/G12-lie-groups/12-lattices/04-mahl-siegel.md
-source_hash: "6a803c1c"
+source_hash: "0f79b6b4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ $n = 2$ için, işaret farkıyla, hemen hemen her yörüngeyle bir kez kesişen 
 ::: definition def:mahl-siegel-set (Siegel kümesi)
 $SL(n, \mathbb{R})$'nin [[siegel-set|**Siegel kümesi**]] (Siegel set), $k \in K$, $a \in A$, $n \in N$ olan ve şunu sağlayan $g = kan$ çarpımlarının $\mathfrak{S}$ kümesidir:
 $$ \frac{a_i}{a_{i + 1}} \le \frac{2}{\sqrt3} \quad (1 \le i < n) , \qquad |n_{ij}| \le \frac12 \quad (i < j) . $$ {#eq:mahl-siegel-set}
+:::
+
+::: lean def:mahl-siegel-set
 :::
 
 Koşullar birbirinden bağımsızdır. Bu, $\mathfrak{S}$ üzerinde integral almayı kolaylaştırır. $g$'nin sütunlarındaki $v_1, \dots, v_n$ tabanı cinsinden $a_i$ sayısı, $v_i$'nin $v_1, \dots, v_{i - 1}$'in gerdiği uzaya uzaklığıdır. Birinci koşul, bu uzaklıkların fazla hızlı azalmadığını söyler.

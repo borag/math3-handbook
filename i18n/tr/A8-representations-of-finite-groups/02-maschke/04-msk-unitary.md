@@ -1,7 +1,7 @@
 ---
 title: "Değişmez iç çarpımlar"
 source: content/A8-representations-of-finite-groups/02-maschke/04-msk-unitary.md
-source_hash: "76d1ed47"
+source_hash: "9b90555b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,10 +20,16 @@ $$ \langle \rho(h)u, \rho(h)v \rangle_G = \frac{1}{|G|}\sum_{g \in G} \langle \r
 olur, çünkü $g$, $G$'yi tararken $gh$ de tarar.
 :::
 
+::: lean thm:msk-invariant-inner-product
+:::
+
 $\mathbb{R}$ üzerinde aynı ispat değişmez bir gerçek iç çarpım verir.
 
 ::: definition def:msk-unitary (Üniter temsil)
 $\rho$, $G$'nin karmaşık bir $V$ iç çarpım uzayı üzerinde bir temsili olsun. Her $\rho(g)$ üniter bir operatör ise (A2, @def:cip-unitary), yani $\langle \rho(g)u, \rho(g)v \rangle = \langle u, v \rangle$ ise $\rho$'ya $G$'nin bir **üniter temsil**i (unitary representation) denir. Bir matris temsili, her $g$ için $\rho(g)^*\rho(g) = I$ ise üniterdir.
+:::
+
+::: lean def:msk-unitary
 :::
 
 @thm:msk-invariant-inner-product gereğince $\mathbb{C}$ üzerindeki her temsil $\langle \cdot , \cdot \rangle_G$ için üniterdir. $\langle \cdot , \cdot \rangle_G$ için ortonormal olan bir tabanda matrisler, A2, @thm:cip-unitary-equivalent gereğince üniterdir. Böyle bir tabanı Gram-Schmidt yöntemi (A2, @alg:cip-gram-schmidt) bulur. Demek ki sonlu bir grubun $\mathbb{C}$ üzerindeki her matris temsili üniter bir temsile denktir.
@@ -34,6 +40,9 @@ $V$ üniter bir temsil ve $W$ bir alt temsil olsun. O zaman $W^{\perp}$ ortogona
 
 ::: proof
 $u \in W^{\perp}$, $w \in W$ ve $g \in G$ olsun. O zaman $\rho(g)^{-1}w \in W$ olur; $\rho(g)^{-1}$'in üniter olmasını kullanarak $\langle w, \rho(g)u \rangle = \langle \rho(g)^{-1}w, u \rangle = 0$ buluruz. Demek ki $\rho(g)u \in W^{\perp}$ olur. $V = W \oplus W^{\perp}$ toplamı her iç çarpım uzayında geçerlidir.
+:::
+
+::: lean cor:msk-unitary-complement
 :::
 
 ## Üniter yapılmış üçgen
@@ -58,6 +67,9 @@ $\rho$, $G$'nin $\mathbb{C}$ üzerinde bir temsili ve $g \in G$, mertebesi $n$ o
 
 ::: proof
 $\rho(g)^n = \rho(g^n) = I$ olduğundan $\rho(g)$'nin minimal polinomu $x^n - 1$'i böler. Bu polinomun $\mathbb{C}$'de birbirinden farklı $n$ kökü, $e^{2\pi i j/n}$ sayıları, vardır. Demek ki minimal polinom, birbirinden farklı köklerle doğrusal çarpanlara ayrılır ve A2, @thm:minp-diagonalizable gereğince $\rho(g)$ köşegenleştirilebilirdir. Her özdeğer minimal polinomun bir köküdür, dolayısıyla bir $n$. birim köküdür.
+:::
+
+::: lean prop:msk-diagonalizable
 :::
 
 @fig:msk-eigen, $S_4$'ün $\mathbb{C}^4$ üzerindeki $24$ permütasyon matrisinin özdeğerlerini, her devir tipi için bir panelle gösterir. Her iz, sabit noktaların sayısıdır: bir $3$-devir için $1 + 1 + \omega + \omega^2 = 1$ olur. $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ kayması köşegenleştirilebilir değildir; dolayısıyla $\mathbb{C}$ üzerinde hiçbir sonlu grup için $\rho(g)$ olamaz.

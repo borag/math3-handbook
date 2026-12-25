@@ -1,7 +1,7 @@
 ---
 title: "Hangi temsiller gerçektir"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/01-fsi-opening.md
-source_hash: "a5886a25"
+source_hash: "397a21cd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $V$, $G$'nin $\mathbb{C}$ üzerinde, karakteri $\chi$ olan bir indirgenemez tems
 1. $V$'nin bir tabanı bütün $\rho(g)$ matrislerini gerçek yapıyorsa $V$, **gerçek tip**lidir (real type).
 2. $\chi$ gerçek değerli değilse $V$, **karmaşık tip**lidir (complex type).
 3. $\chi$ gerçek değerliyse ve $V$ gerçek tipli değilse $V$, **kuaterniyonik tip**lidir (quaternionic type).
+:::
+
+::: lean def:fsi-type
 :::
 
 Her indirgenemez temsilin tam olarak bir tipi vardır. $V$'nin tipine $\chi$'nin tipi de deriz. Aşikâr karakter gerçek tiplidir; değerleri $\pm 1$ olan her karakter de öyledir. Yukarıdaki akıl yürütmeye göre $D_4$'ün $\psi$ karakteri gerçek tipli, $Q_8$'in $\psi$ karakteri kuaterniyonik tiplidir. Bu ad @thm:fsi-real-realizable teoreminden gelir: kuaterniyonik tipli bir temsil, $\mathbb{H}$ kuaterniyonları üzerinde bir modüldür.

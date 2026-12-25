@@ -1,7 +1,7 @@
 ---
 title: Uzayda düzlem alanları
 source: content/G4-manifolds/11-frobenius/01-frb-plane-fields.md
-source_hash: "a8ca1f42"
+source_hash: "eb6c4d30"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $\ker(dz - y \, dx)$ düzlemleri. (a) $y = 0$ olan $x$ ekseni boyunca bütün d�
 
 ::: definition def:frb-distribution (Distribüsyon)
 $M$, $n$ boyutlu bir pürüzsüz manifold olsun ve $1 \le k \le n$ olsun. Her $p \in M$ noktasında $k$ boyutlu bir $\mathcal{D}_p \subseteq T_pM$ doğrusal alt uzayının, aşağıdaki anlamda pürüzsüz olan bir seçimine $M$ üzerinde $k$ rankında bir **teğet distribüsyon** (distribution on a manifold) denir. $M$'nin her noktasının bir $U$ komşuluğu ve $U$ üzerinde, her $q \in U$ için $\mathcal{D}_q$'nun bir tabanı olan $X_1, \dots, X_k$ pürüzsüz vektör alanları vardır. Bu alanlar $\mathcal{D}$'nin bir yerel çatısıdır. Bir $U$ açık kümesi üzerinde tanımlı bir $X$ vektör alanı, her $q \in U$ için $X_q \in \mathcal{D}_q$ ise $\mathcal{D}$ içinde yer alır.
+:::
+
+::: lean def:frb-distribution
 :::
 
 $\mathcal{D}_p$ uzaylarının birleşimi, @sec:vbd-constructions kısmındaki gibi, $TM$'nin $k$ rankında bir altdemetidir ve $TM$'nin her altdemeti bu yolla ortaya çıkar. Rankı $1$ olan bir distribüsyon bir doğru alanıdır, rankı $2$ olan bir distribüsyon ise bir düzlem alanıdır. Bu sözcüğün analizdeki dağılımlarla bir ilgisi yoktur.

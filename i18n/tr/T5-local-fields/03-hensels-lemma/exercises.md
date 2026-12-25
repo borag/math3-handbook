@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/T5-local-fields/03-hensels-lemma/exercises.md
-source_hash: "1a2b137a"
+source_hash: "77fab421"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -98,6 +98,9 @@ $$ x^{12} + 2x^{10} + 3x^9 + x^8 + 15x^7 - x^6 + 9x^5 + 20x^4 + 16x^3 + 4x^2 + 5
 
 ::: exercise exr:lhen-lean-simple-root {level=2 lean=true}
 Mathlib ile Lean'de `‖f.eval a‖ < 1` ve `‖f.derivative.eval a‖ = 1` olmak üzere `f : Polynomial ℤ_[p]` ve `a : ℤ_[p]` olsun. `f.eval z = 0` ve `‖z - a‖ < 1` olan bir `z : ℤ_[p]` olduğunu ispatlayın. `hensels_lemma` teoremini kullanın.
+:::
+
+::: lean exr:lhen-lean-simple-root
 :::
 
 ## Konuşalım

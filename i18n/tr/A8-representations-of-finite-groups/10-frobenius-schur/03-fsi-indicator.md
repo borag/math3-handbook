@@ -1,7 +1,7 @@
 ---
 title: "Frobenius-Schur göstergesi"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/03-fsi-indicator.md
-source_hash: "7314c4c6"
+source_hash: "174bcba3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Kısım 4.8, tabloda kuvvet dönüşümünün, yani $g$'nin sınıfını $g^2$'n
 ::: definition def:fsi-indicator (Frobenius-Schur göstergesi)
 $\chi$, $G$'nin bir karakteri olsun. Bunun **Frobenius-Schur göstergesi** (Frobenius-Schur indicator) şudur:
 $$ \nu(\chi) = \frac{1}{|G|}\sum_{g \in G}\chi(g^2). $$
+:::
+
+::: lean def:fsi-indicator
 :::
 
 Sınıflar $C_1, \dots, C_r$ ve $g_t \in C_t$ olmak üzere $\nu(\chi) = \frac{1}{|G|}\sum_t |C_t|\,\chi(g_t^2)$'dir ve $\chi(g_t^2)$, $g_t^2$'nin sınıfının sütunundaki elemandır.

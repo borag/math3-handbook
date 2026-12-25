@@ -1,7 +1,7 @@
 ---
 title: "Bir döngüsel koordinatla indirgeme"
 source: content/C8-classical-mechanics/05-symmetry-noether/06-symn-routh.md
-source_hash: "607017a1"
+source_hash: "4f4210c3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ R(\bar{q}, \bar{v}, t) = L(\bar{q}, \psi, \bar{v}, t) - c\,\psi $$ {#eq:symn-
 fonksiyonuna $L$'nin $p_1 = c$ düzeyindeki **Routh fonksiyonu** (Routh's function) denir. Ona Routhian da denir.
 :::
 
+::: lean def:symn-routhian
+:::
+
 ::: proposition prop:symn-routh (Routh indirgemesi)
 $q^1$ döngüsel, $\partial^2L/\partial(v^1)^2 \ne 0$ ve $R$, $p_1 = c$ düzeyindeki Routh fonksiyonu olsun.
 
@@ -31,6 +34,9 @@ $q^1$ döngüsel, $\partial^2L/\partial(v^1)^2 \ne 0$ ve $R$, $p_1 = c$ düzeyin
 $y$, $a \ge 2$ olmak üzere $q^a$, $v^a$ değişkenlerinden biri olsun. Zincir kuralı gereğince $v^1 = \psi$'de
 $$ \frac{\partial R}{\partial y} = \frac{\partial L}{\partial y} + \Bigl( \frac{\partial L}{\partial v^1} - c \Bigr)\frac{\partial\psi}{\partial y} = \frac{\partial L}{\partial y} $$ {#eq:symn-routh-derivative}
 çünkü orada parantez $0$'dır. Demek ki $(q^1)' = \psi$ olan bir eğri boyunca $R$'nin $q^a$ için denklemleri, $L$'nin $q^a$ için denklemleridir. Bu, 1. maddedir. 2. maddede eğri için $(q^1)' = \psi$'dir, dolayısıyla eğri $a \ge 2$ için $L$'nin denklemlerini sağlar. $q^1$ için denklem $\frac{d}{dt}p_1 = 0$'dır ve $p_1 = c$ olduğundan sağlanır.
+:::
+
+::: lean prop:symn-routh
 :::
 
 Serbestlik derecesi $n$ olan bir sistem, serbestlik derecesi $n - 1$ olan bir sistem oldu. Sonunda tek bir integral, çıkarılan koordinatı verir.

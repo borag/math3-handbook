@@ -1,7 +1,7 @@
 ---
 title: "İki kopyanın bağlaşımı"
 source: content/P4-stochastic-processes/04-mixing-first-look/03-mixt-coupling.md
-source_hash: "696925d4"
+source_hash: "ffa6571c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,16 +10,13 @@ reviewed_by: ""
 $$ T_{x, y} = \min \{ t \ge 0 : X_s = Y_s \text{ şu değerlerin hepsi için: } s \ge t \} $$
 ondan itibaren uyuştukları an olsun; bu, iki kopyanın ondan itibaren hep uyuştuğu andır. Böyle bir an yoksa $T_{x, y} = \infty$'dur.
 
-::: theorem thm:mixt-coupling-bound (Bağlaşım sınırı)
+::: theorem thm:mixt-coupling-bound (Bağlaşım sınırı) {lean="none: this library has the coupling inequality for two laws, but not the coupling of the chain"}
 Her $x, y$ durum çifti için zincirin $x$ ve $y$'den bir bağlaşımının olduğunu varsayın. O zaman
 $$ d(t) \le \bar d(t) \le \max_{x, y \in S} \mathbb{P}(T_{x, y} > t) . $$
 :::
 
 ::: proof
 $(X_t, Y_t)$ ikilisi, $P^t(x, \cdot)$ ve $P^t(y, \cdot)$ dağılımlarının bir bağlaşımıdır. P1'deki bağlaşım eşitsizliği (@lem:coupling-inequality) $d_{TV}(P^t(x, \cdot), P^t(y, \cdot)) \le \mathbb{P}(X_t \ne Y_t)$ verir. $X_t \ne Y_t$ ise $T_{x, y} > t$'dir. $x$ ve $y$ üzerinden maksimumu alın ve $d(t) \le \bar d(t)$'yi kullanın.
-:::
-
-::: lean thm:mixt-coupling-bound
 :::
 
 Bir bağlaşım çoğunlukla adım adım kurulur: bir kural ikiliyi hareket ettirir ve ikisinden her biri, ona tek başına bakarsak, $P$ ile hareket eder. Kural, iki yürüyüşü buluştuktan sonra birlikte hareket ettirebilir. O zaman $T_{x, y}$, $X_t = Y_t$ olan ilk andır. Teorem, bir matrisin incelenmesini bir kuralın tasarımına çevirir ve iyi bir kural iki kopyayı hızla buluşturur.

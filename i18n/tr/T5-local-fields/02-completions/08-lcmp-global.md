@@ -1,7 +1,7 @@
 ---
 title: "Yerel cisimler nereden gelir"
 source: content/T5-local-fields/02-completions/08-lcmp-global.md
-source_hash: "73e792e8"
+source_hash: "d3a76c16"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $c < 1$, $\lvert K^\times \rvert$'i üretsin. $y \in L^\times$ için $\lvert y \
 
 ::: definition def:lcmp-global-field (Global cisim)
 Bir sayı cismine ya da bir $\mathbb{F}_q$ sonlu cismi için $\mathbb{F}_q(t)$ cisminin sonlu bir genişlemesine **global cisim** (global field) denir.
+:::
+
+::: lean def:lcmp-global-field
 :::
 
 ::: proposition prop:lcmp-global (Global cisimlerin tamlamaları) {lean="none: the proof needs the finiteness of the residue fields of a global field, which this library has not stated yet"}

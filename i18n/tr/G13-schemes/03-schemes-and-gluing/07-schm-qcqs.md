@@ -1,7 +1,7 @@
 ---
 title: "Paydalı fonksiyonlar"
 source: content/G13-schemes/03-schemes-and-gluing/07-schm-qcqs.md
-source_hash: "9de15d66"
+source_hash: "8764fdd1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir $\operatorname{Spec} A$ afin şeması üzerinde $D(f)$ üzerindeki fonksiyon
 
 ::: definition def:schm-qcqs (Kuazi kompakt ve kuazi ayrılmış)
 Bir $X$ şeması, $X$'in her açık örtüsünün sonlu bir alt örtüsü varsa *kuazi kompakttır*. $X$'in herhangi iki kuazi kompakt açık alt kümesinin kesişimi kuazi kompakt ise bir **kuazi ayrılmış şema**dır (quasi-separated scheme).
+:::
+
+::: lean def:schm-qcqs
 :::
 
 Bir şema, ancak ve ancak afin açık kümelerin sonlu bir birleşimi ise kuazi kompakttır (@exr:schm-quasi-compact). Bir afin şema kuazi ayrılmıştır: $\operatorname{Spec} A$'nın bir kuazi kompakt açık kümesi, $D(f)$ temel açık kümelerinin sonlu bir birleşimidir ve $D(f) \cap D(g) = D(fg)$'dir. Başka şemalar için, test etmeye sonlu bir örtü yeter.
@@ -50,6 +53,9 @@ $X = U_1 \cup \dots \cup U_r$, $U_i$'ler afin açık kümeler olmak üzere veril
 @eq:schm-qcqs içinde birebirlik 1. maddedir: $a|_{X_f}f^{-n} = 0$ ise bir $r$ için $f^ra = 0$'dır ve $a/f^n = 0$'dır. Örtenlik 2. maddedir.
 :::
 
+::: lean lem:schm-qcqs
+:::
+
 Kuazi kompaktlık bırakılamaz (@exr:schm-no-qc).
 
 ## Bir şema ne zaman afindir?
@@ -68,6 +74,9 @@ Tersine, böyle $f_i$'ler verilsin. *Bir örtü verirler.* $A$'da $1 = \sum_i c_
 *$X$ şeması kuazi kompakt ve kuazi ayrılmıştır.* $X_{f_i} \cap X_{f_j}$ kümesi, $f_j|_{X_{f_i}}$'nin $X_{f_i}$ afin şemasındaki temel açık kümesidir. Demek ki afindir ve kuazi kompakttır. Şimdi @lem:schm-qs-test lemmasını kullanın.
 
 *Kanonik dönüşüm bir izomorfizmadır.* @eq:aff-preimage gereğince $u_X^{-1}(D(f_i)) = X_{f_i}$'dir. $X_{f_i} \to D(f_i) = \operatorname{Spec} A_{f_i}$ kısıtlaması afin şemaların bir morfizmasıdır ve $A_{f_i} \to \mathcal{O}_X(X_{f_i})$ homomorfizmasına aittir. @lem:schm-qcqs gereğince bu bir halka izomorfizmasıdır, dolayısıyla $X_{f_i} \to D(f_i)$ bir izomorfizmadır (@cor:aff-duality). $f_i$'ler $A$'yı ürettiğinden $D(f_i)$ kümeleri $\operatorname{Spec} A$'yı örter. Demek ki $u_X$ bir izomorfizmadır.
+:::
+
+::: lean thm:schm-affine-criterion
 :::
 
 $f_i$'lerin $A$'yı üretmesi koşulu gereklidir. $U$ delinmiş düzleminde $x$ ve $y$ fonksiyonlarının, $U$'yu örten $U_x$ ve $U_y$ afin kümeleri vardır. Ama $x$ ve $y$, $k[x, y]$'yi üretmez ve $U$ afin değildir.

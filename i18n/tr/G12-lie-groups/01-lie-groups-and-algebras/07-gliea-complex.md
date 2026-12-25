@@ -1,7 +1,7 @@
 ---
 title: "Karmaşık gruplar ve gerçek formlar"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/07-gliea-complex.md
-source_hash: "885b4398"
+source_hash: "80cbf538"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ $\mathbb{C}^m$ ve $\mathbb{C}^n$'nin açık kümeleri arasındaki pürüzsüz bi
 $\mathbb{C}^n$'nin açık kümelerine giden ve $G$'yi örten haritaları olan bir $G$ Lie grubunda harita değişimleri, çarpma ve ters alma holomorf ise, $G$'ye **karmaşık Lie grubu** (complex Lie group) denir.
 :::
 
+::: lean def:gliea-complex-lie-group
+:::
+
 O zaman $\mathfrak{g} = T_eG$ karmaşık bir vektör uzayıdır. Her $C_g$ holomorftur, dolayısıyla $\operatorname{Ad}(g)$ karmaşık doğrusaldır. @eq:gliea-ad gereğince $[X, Y]$ parantezi $Y$'ye göre, dolayısıyla $X$'e göre de karmaşık doğrusaldır. Demek ki $\mathfrak{g}$ karmaşık bir Lie cebiridir.
 
 $GL(n, \mathbb{C})$, $SL(n, \mathbb{C})$, $O(n, \mathbb{C})$ ve $Sp(2n, \mathbb{C})$ grupları karmaşıktır. Daha genel olarak, $G$, $GL(n, \mathbb{C})$'nin, $\mathfrak{g}$ Lie cebiri $M(n, \mathbb{C})$'nin karmaşık bir alt uzayı olan kapalı bir alt grubu olsun. $h \in G$ ve $\mathfrak{g}$ içinde $0$'ın yakınındaki $X$ için $X \mapsto he^X$ dönüşümleri haritaların tersleridir. Bir harita değişimi $X \mapsto \log(h'^{-1}he^X)$'tir. $\exp$ bir kuvvet serisi, $\log$ ise onun $I$'nın yakınındaki tersi olduğundan bu holomorftur. Aynı argüman çarpım ve ters için de işler. $U(n)$ için Lie cebiri karmaşık bir alt uzay değildir: $X$ ve $iX$'in ikisi de çarpık Hermitsel ise $X = 0$'dır.
 
 ::: definition def:gliea-real-form (Gerçek form)
 $\mathfrak{h}$ karmaşık bir Lie cebiri olsun. Gerçek bir vektör uzayı olarak $\mathfrak{h} = \mathfrak{g} \oplus i\mathfrak{g}$ olan gerçek bir $\mathfrak{g}$ Lie alt cebirine $\mathfrak{h}$'nin bir **gerçek form**u (real form) denir.
+:::
+
+::: lean def:gliea-real-form
 :::
 
 O zaman $X + iY \mapsto X + iY$, $\mathfrak{g}_{\mathbb{C}}$ [[complexification|karmaşıklaştırmasından]] $\mathfrak{h}$'ye bir izomorfizmadır. Örneğin $\mathfrak{u}(n)$, $\mathfrak{gl}(n, \mathbb{C})$'nin bir gerçek formudur, çünkü

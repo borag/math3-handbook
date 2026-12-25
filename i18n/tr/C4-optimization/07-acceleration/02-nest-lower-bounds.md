@@ -1,7 +1,7 @@
 ---
 title: Birinci mertebeden yöntemler için alt sınırlar
 source: content/C4-optimization/07-acceleration/02-nest-lower-bounds.md
-source_hash: "59c2b486"
+source_hash: "66f4d059"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Bir fonksiyon sınıfı sabitleyelim: örneğin, $x_0$'a en çok $R$ uzaklıkta 
 
 Sınır bir zincirden gelir: her koordinat iki komşusuna bağlıdır ve doğrusal terimi yalnızca ilki hisseder.
 
-::: proposition prop:nest-worst-function (En kötü fonksiyon)
+::: proposition prop:nest-worst-function (En kötü fonksiyon) {lean="none: the eigenvalue bounds and the formula for the minimizer of this quadratic need long matrix algebra"}
 $L > 0$ ve $n \ge 1$ olsun ve şu fonksiyonu alalım:
 $$ f_n(x) = \frac{L}{4} \Big( \frac12 \Big( x_1^2 + \sum_{i=1}^{n-1} (x_i - x_{i+1})^2 + x_n^2 \Big) - x_1 \Big) , \qquad x \in \mathbb{R}^n . $$ {#eq:nest-worst}
 1. $f_n(x) = \frac12 x^{\mathsf T} A_n x - b^{\mathsf T} x$ olur; burada $A_n = \frac{L}{4} T_n$, $T_n$ köşegeninde $2$, köşegenin yanlarında $-1$ olan üç köşegenli matris ve $b = \frac{L}{4} e_1$'dir.
@@ -46,7 +46,7 @@ $$ f_n(x) = \frac{L}{4} \Big( \frac12 \Big( x_1^2 + \sum_{i=1}^{n-1} (x_i - x_{i
 5. $x_{k+1} = \dots = x_n = 0$ iken $(x_k - x_{k+1})^2$ karesi $x_k^2$ olur, sonraki kareler ve $x_n^2$ sıfırdır ve @eq:nest-worst, $f_k$ formülüne dönüşür.
 :::
 
-::: algorithm alg:nest-worst (En kötü fonksiyon ve minimum noktası)
+::: algorithm alg:nest-worst (En kötü fonksiyon ve minimum noktası) {lean="none: the routine builds the matrix and the minimizer in floating point, and Mathlib has no specification for its output"}
 Girdi: bir $n$ boyutu ve bir $L > 0$ sabiti.
 1. $A$, $n \times n$ sıfır matrisi olsun
 2. $i = 1, \dots, n$ için:
@@ -61,7 +61,7 @@ Girdi: bir $n$ boyutu ve bir $L > 0$ sabiti.
 
 ## Her gradyanda bir koordinat
 
-::: proposition prop:nest-krylov-zeros (Her gradyan bir koordinatı açığa çıkarır)
+::: proposition prop:nest-krylov-zeros (Her gradyan bir koordinatı açığa çıkarır) {lean="none: the proof needs the band structure of the matrix with the span condition, which is long to write in Lean"}
 $f = f_n$, @eq:nest-worst fonksiyonu olsun ve birinci mertebeden bir yöntem $x_0 = 0$ noktasında başlasın. O zaman her $k < n$ için $y_k$ ve $x_k$ noktalarının $k + 1, \dots, n$ koordinatlarındaki elemanları sıfırdır.
 :::
 
@@ -81,7 +81,7 @@ Nesterov yönteminin (@sec:nest-method) $L = 1$ iken en kötü $f_{20}$ fonksiyo
 
 ## Dışbükey fonksiyonlar için sınır
 
-::: theorem thm:nest-lower-convex (Dışbükey fonksiyonlar için alt sınır)
+::: theorem thm:nest-lower-convex (Dışbükey fonksiyonlar için alt sınır) {lean="none: Mathlib has no lower complexity bounds for first order methods"}
 $L > 0$, $k \ge 1$ ve $n \ge 2k + 1$ olsun ve $x_0 \in \mathbb{R}^n$ alalım. $\mathbb{R}^n$ üzerinde, bir $x^*$ minimum noktası olan ve $x_0$ noktasında başlayan her birinci mertebeden yöntemin şu eşitsizliği sağladığı dışbükey L-pürüzsüz bir $f$ fonksiyonu vardır:
 $$ f(x_k) - f^* \ge \frac{3L \lVert x_0 - x^* \rVert^2}{32 (k + 1)^2} . $$ {#eq:nest-lower-convex}
 :::
@@ -106,7 +106,7 @@ $n \ge 2k + 1$ koşulu önemlidir: $\mathbb{R}^n$ üzerindeki kuadratik bir fonk
 
 Kuvvetli dışbükey fonksiyonlarda, birim matrisin bir katıyla kaydırılmış aynı zincir buna uyan sınırı verir. Bu fonksiyonun minimum noktasının sonsuz sayıda sıfırdan farklı elemanı vardır, bu yüzden $\sum x_i^2 < \infty$ olan gerçek $x = (x_1, x_2, \dots)$ dizilerinin $\ell^2$ uzayında çalışırız.
 
-::: theorem thm:nest-lower-strong (Kuvvetli dışbükey fonksiyonlar için alt sınır)
+::: theorem thm:nest-lower-strong (Kuvvetli dışbükey fonksiyonlar için alt sınır) {lean="none: Mathlib has no lower complexity bounds for first order methods"}
 $0 < \mu < L$, $\kappa = L/\mu$ ve $q = (\sqrt{\kappa} - 1)/(\sqrt{\kappa} + 1)$ olsun. $\ell^2$ üzerinde, $\mu$ modülüyle kuvvetli dışbükey, L-pürüzsüz, $x^*$ minimum noktasına sahip ve $x_0 = 0$ noktasında başlayan her birinci mertebeden yöntemin her $k \ge 0$ için şu eşitsizlikleri sağladığı bir $f$ fonksiyonu vardır:
 $$ \lVert x_k - x^* \rVert^2 \ge q^{2k} \lVert x_0 - x^* \rVert^2 , \qquad f(x_k) - f^* \ge \frac{\mu}{2} q^{2k} \lVert x_0 - x^* \rVert^2 . $$ {#eq:nest-lower-strong}
 :::

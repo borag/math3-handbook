@@ -1,7 +1,7 @@
 ---
 title: Gömülü altmanifoldlar
 source: content/G4-manifolds/03-submersions-immersions/04-sie-submanifolds.md
-source_hash: "a916e61c"
+source_hash: "b26fde05"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $S \subseteq M$ olsun. $M$'nin şu koşulu sağlayan bir $(U, \varphi)$ haritas�
 $$ \varphi(U \cap S) = \varphi(U) \cap (\mathbb{R}^k \times 0) . $$ {#eq:sie-slice}
 :::
 
+::: lean def:sie-slice-chart
+:::
+
 Bir dilim haritasında $S$, son $m - k$ koordinatın sıfır olduğu kümedir. Düzlemden $\{(x, 0) : x \le 0\}$ ışını çıkarılınca kalan kümede $\varphi(x, y) = (\theta, r - 1)$, $S^1 \subseteq \mathbb{R}^2$ birim çemberi için bir dilim haritasıdır. Burada $(r, \theta)$, $-\pi < \theta < \pi$ olan kutupsal koordinatlardır. Çember, $r - 1 = 0$ kümesidir. @fig:sie-slice içindeki resim bunu gösterir.
 
 ::: figure fig:sie-slice {fig=g4-sie-slice width=1.0}
@@ -25,6 +28,9 @@ Bir dilim haritasında $S$, son $m - k$ koordinatın sıfır olduğu kümedir. D
 
 ::: definition def:sie-embedded-submanifold (Gömülü altmanifold)
 Alt uzay topolojisi ve $k$ boyutlu bir pürüzsüz yapı ile donatılmış, $\iota \colon S \to M$ içerme dönüşümü bir pürüzsüz gömme olan bir $S \subseteq M$ alt kümesine $M$'nin $k$ boyutlu bir **gömülü altmanifold**u (embedded submanifold) denir. Koboyutu $m - k$'dir.
+:::
+
+::: lean def:sie-embedded-submanifold
 :::
 
 Başka kitaplar bunlara regüler altmanifold der. Alt uzay topolojisi tanımın parçasıdır, bu yüzden içerme dönüşümü kendi görüntüsü üzerine kendiliğinden bir homeomorfizmadır ve koşul, $\iota$'nın bir daldırma olmasıdır.

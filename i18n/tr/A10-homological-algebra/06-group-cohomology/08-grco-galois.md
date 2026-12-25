@@ -1,7 +1,7 @@
 ---
 title: "Galois kohomolojisi"
 source: content/A10-homological-algebra/06-group-cohomology/08-grco-galois.md
-source_hash: "ec7b9e51"
+source_hash: "98550b88"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $L/k$, grubu $G$ olan sonlu bir Galois genişlemesi olsun. O zaman $H^1(G, L^\ti
 $L^\times$'i çarpmayla yazın ve $f$ çaprazlanmış bir homomorfizma olsun, yani $f(\sigma\tau) = f(\sigma) \, \sigma(f(\tau))$ olsun. Dedekind teoremi gereğince $L^\times$ üzerindeki $\sum_{\tau} f(\tau)\tau$ fonksiyonu $0$ değildir. Demek ki $b = \sum_{\tau \in G} f(\tau) \, \tau(c) \neq 0$ olan bir $c \in L^\times$ vardır. O zaman
 $$ \sigma(b) = \sum_{\tau} \sigma(f(\tau)) \, \sigma\tau(c) = f(\sigma)^{-1} \sum_{\tau} f(\sigma\tau) \, \sigma\tau(c) = f(\sigma)^{-1} b . $$
 Demek ki $f(\sigma) = b/\sigma(b) = \sigma(b^{-1})/b^{-1}$'dir ve $f$ esastır.
+:::
+
+::: lean thm:grco-hilbert-90
 :::
 
 $G$, $\sigma$ üreteciyle devirliyse @thm:grco-cyclic, teoremi şu önermeye çevirir: normu $1$ olan bir eleman $\sigma(c)/c$ biçimindedir. Bu, Hilbert'in biçimidir (@thm:kumm-hilbert90). İspat, ağırlıkları $\tau(c)$ sayıları olan, önceki kısımlardaki ortalama değerdir. $k$'nin karakteristiği $\lvert G \rvert$'yi bölebilir, dolayısıyla eşit ağırlıklar iş görmezdi.

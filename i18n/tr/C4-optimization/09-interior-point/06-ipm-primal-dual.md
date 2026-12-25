@@ -1,7 +1,7 @@
 ---
 title: Uygulamada primal-dual yöntemler
 source: content/C4-optimization/09-interior-point/06-ipm-primal-dual.md
-source_hash: "2ca1ff9f"
+source_hash: "9407e11f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ ve $y$ ile $s$ da $\alpha_d$ adımıyla hareket ederse aynı biçimde $r_d^+ = (
 
 Bir $(x, y, s)$ noktasında afin adım, @eq:ipm-newton-system sisteminin $\sigma = 0$ için çözümüdür. Bu adım doğrusal programın çözümünü hedefler ve ne kadar ileri gidebildiği, $\mu$'nün bu adımda ne kadar azalabileceğini söyler. İleri gidebiliyorsa hedef küçüktür. Tam afin adım, $0$ değil, $(x_j + \Delta x_j^a)(s_j + \Delta s_j^a) = \Delta x_j^a \Delta s_j^a$ çarpımlarını verir ve düzeltici adım bu ikinci mertebeden terimi ortadan kaldırır.
 
-::: algorithm alg:ipm-primal-dual (Mehrotra'nın öngörücü-düzeltici yöntemi)
+::: algorithm alg:ipm-primal-dual (Mehrotra'nın öngörücü-düzeltici yöntemi) {lean="none: the routine works with floating point numbers and a tolerance, and Mathlib has no specification for its output"}
 Girdi: $A$, $b$, $c$, $x > 0$ ve $s > 0$ olan bir nokta ve bir tolerans $\varepsilon > 0$.
 1. tekrarlayın:
 2. | $r_p$, $r_d$ ve $\mu = \langle x, s \rangle / n$ değerlerini hesaplayın; $\mu$, $\lVert r_p \rVert$ ve $\lVert r_d \rVert$, $b$ ve $c$'ye göre $\varepsilon$'un altındaysa durun

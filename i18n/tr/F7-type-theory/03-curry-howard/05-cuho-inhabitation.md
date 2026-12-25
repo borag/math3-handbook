@@ -1,7 +1,7 @@
 ---
 title: Doluluk
 source: content/F7-type-theory/03-curry-howard/05-cuho-inhabitation.md
-source_hash: "6fc875e3"
+source_hash: "3fa7b328"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Girdi: $\vee$ içermeyen bir $A$ formülü. Çıktı: $A$'nın kapalı bir norma
 6. Hiçbir durum terim vermezse başarısızlık bildirin.
 
 3'ten 5'e kadar olan adımlarda, $\Gamma \vdash A$ hedefi, başlattığı aramalar için üstteki hedeflerin listesine eklenir.
+:::
+
+::: lean alg:cuho-inhabit
 :::
 
 ```go file=examples/F7/cuho/inhabit.go region=cuho-inhabit

@@ -1,7 +1,7 @@
 ---
 title: İkinci mertebeden koşullar
 source: content/C4-optimization/03-optimality-kkt/05-kkt-second-order.md
-source_hash: "abd1f3d1"
+source_hash: "ab343136"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ \mathcal{C}(x^*, \lambda^*) = \{ d \in \mathcal{F}(x^*) : \langle \nabla g_i(
 
 Yukarıdaki hesaba göre $\mathcal{C}(x^*, \lambda^*)$, $\langle \nabla f(x^*), d \rangle = 0$ olan $d \in \mathcal{F}(x^*)$ elemanlarının kümesidir. $\lambda^*_i > 0$ olan bir aktif kısıt, kritik bir yön boyunca aktif kalmalıdır. $\lambda^*_i = 0$ olan bir aktif kısıtın ise yalnızca sağlanmaya devam etmesi gerekir.
 
-::: theorem thm:kkt-second-order (İkinci mertebeden koşullar)
+::: theorem thm:kkt-second-order (İkinci mertebeden koşullar) {lean="none: Mathlib has no second order conditions for constrained problems"}
 $x^*$, $(\lambda^*, \nu^*)$ çarpanlarıyla bir KKT noktası olsun ve $H = \nabla^2_{xx} \mathcal{L}(x^*, \lambda^*, \nu^*)$, Lagrange fonksiyonunun $x$'e göre Hesse matrisi olsun.
 
 1. $x^*$ bir yerel minimum noktasıysa ve $x^*$ noktasında LICQ sağlanıyorsa, her $d \in \mathcal{C}(x^*, \lambda^*)$ için $d^{\mathsf T} H d \ge 0$'dır.

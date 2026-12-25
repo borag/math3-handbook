@@ -1,7 +1,7 @@
 ---
 title: "Tam sayılar halkası bir Dedekind bölgesidir"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/02-idfn-dedekind.md
-source_hash: "71defc95"
+source_hash: "cee1d806"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -52,9 +52,6 @@ $\mathcal{O}_K$'nin sıfırdan farklı $\mathfrak{a}$ ve $\mathfrak{b}$ kesirli 
 
 ::: proof
 $\mathfrak{c} = \mathfrak{a}\mathfrak{b}^{-1}$ olsun. $\mathfrak{a} \subseteq \mathfrak{b}$ ise $\mathfrak{c} \subseteq \mathfrak{b}\mathfrak{b}^{-1} = \mathcal{O}_K$ olur, dolayısıyla $\mathfrak{c}$, $\mathcal{O}_K$'nin bir idealidir ve $\mathfrak{a} = \mathfrak{b}\mathfrak{c}$'dir. Tersine $\mathfrak{b}\mathfrak{c} \subseteq \mathfrak{b}$'dir. Demek ki 1 ile 2 denktir. A7, @thm:dede-factorization teoreminin birinci maddesi gereğince $\mathcal{O}_K$'nin bir $\mathfrak{c}$ idealinin üsleri en az $0$'dır ve üsleri böyle olan bir çarpım $\mathcal{O}_K$'nin bir idealidir. Bu, 2 ile 3'ün denkliğini verir. Son ifade $\mathfrak{a} = \alpha\mathcal{O}_K$ durumudur.
-:::
-
-::: lean prop:idfn-divides
 :::
 
 Bu yüzden $\mathfrak{a} \subseteq \mathfrak{b}$ olduğunda $\mathfrak{b}$'nin $\mathfrak{a}$'yı böldüğünü söyleriz. Bölen, büyük olan idealdir. A7, @eq:dede-exponents kuralları şimdi $\mathbb{Z}$'deki gibi okunur: çarpımlar üsleri toplar, $\mathfrak{a} + \mathfrak{b}$ toplamı en büyük ortak bölendir ve $\mathfrak{a} \cap \mathfrak{b}$ kesişimi en küçük ortak kattır. İki ideal ancak ve ancak hiçbir asal ikisini birden bölmüyorsa [[coprime-ideals|aralarında asaldır]], yani $\mathfrak{a} + \mathfrak{b} = \mathcal{O}_K$'dir.

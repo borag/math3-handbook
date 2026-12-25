@@ -1,14 +1,14 @@
 ---
 title: "Projektif uzay hastır"
 source: content/G13-schemes/07-proj/05-prj-proper.md
-source_hash: "f06be387"
+source_hash: "cc25b9c0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Hareketli noktalarla ispat
 
-::: theorem thm:prj-space-proper (Projektif uzay hastır)
+::: theorem thm:prj-space-proper (Projektif uzay hastır) {lean="none: Mathlib has no projective space over a scheme"}
 $S$ bir şema ve $n \ge 0$ olsun. $\mathbb{P}^n_S \to S$ morfizması hastır.
 :::
 

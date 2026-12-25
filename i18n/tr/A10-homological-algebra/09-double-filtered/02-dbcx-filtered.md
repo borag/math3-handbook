@@ -1,7 +1,7 @@
 ---
 title: "Filtrelenmiş bir kompleks"
 source: content/A10-homological-algebra/09-double-filtered/02-dbcx-filtered.md
-source_hash: "11c4963e"
+source_hash: "df9393c2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Bir **filtrelenmiş kompleks** (filtered complex), $p \in \mathbb{Z}$ için $F^p
 3. $\bigcup_p F^pC = C$ ise *tüketen* bir filtrasyondur.
 
 Filtrelenmiş komplekslerin bir morfizması, her $p$ için $f(F^pC) \subseteq F^pC'$ olan bir $f\colon C \to C'$ kompleks morfizmasıdır.
+:::
+
+::: lean def:dbcx-filtered
 :::
 
 $s$ ve $t$ sayıları $n$'ye bağlı olabilir. Sınırlı bir filtrasyon alttan sınırlıdır ve tüketendir. @fig:dbcx-filtration katmanları gösterir. $C$'nin filtrasyonu kohomolojinin bir filtrasyonunu verir:

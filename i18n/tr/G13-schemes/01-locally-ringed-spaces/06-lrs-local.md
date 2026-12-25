@@ -1,7 +1,7 @@
 ---
 title: "Yerel halkalı uzaylar"
 source: content/G13-schemes/01-locally-ringed-spaces/06-lrs-local.md
-source_hash: "91fa1ed8"
+source_hash: "04987eb3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ A6'dan hatırlayın: değişmeli bir $A$ halkası, $A \ne 0$ olduğunda ve tersi
 
 ::: definition def:lrs-local-hom (Yerel homomorfizma)
 $A$ ve $B$, maksimal idealleri $\mathfrak{m}_A$ ve $\mathfrak{m}_B$ olan yerel halkalar olsun. Bir $\varphi : A \to B$ halka homomorfizmasına, $\varphi(\mathfrak{m}_A) \subseteq \mathfrak{m}_B$ ise **yerel halkaların yerel homomorfizması** (local homomorphism of local rings) denir.
+:::
+
+::: lean def:lrs-local-hom
 :::
 
 ::: lemma lem:lrs-local-hom (Koşulun üç biçimi)
@@ -30,12 +33,18 @@ Bu durumda $\varphi$, cisimlerin bir $A/\mathfrak{m}_A \to B/\mathfrak{m}_B$ hom
 Tersinir elemanlar her halka homomorfizmasında tersinir elemanlara gider, dolayısıyla $\varphi^{-1}(\mathfrak{m}_B)$ hiçbir tersinir eleman içermez ve $\varphi^{-1}(\mathfrak{m}_B) \subseteq \mathfrak{m}_A$'dır. 1. koşul öteki kapsamadır, dolayısıyla 1. ve 2. koşullar denktir. Bu kapsama, tersinir olmayan bir $a$'nın $\varphi(a)$ görüntüsünün tersinir olmadığını söyler; bu, 3. koşuldur. Son iddia $\varphi(\mathfrak{m}_A) \subseteq \mathfrak{m}_B$'den çıkar.
 :::
 
+::: lean lem:lrs-local-hom
+:::
+
 $\mathbb{Z}_{(p)} \to \mathbb{Q}$ içermesi yerel değildir, çünkü $p$ tersinir olur. $\mathbb{Z}_{(p)} \to \mathbb{F}_p$ indirgemesi yereldir.
 
 ::: definition def:lrs-locally-ringed (Yerel halkalı uzay)
 Bir **yerel halkalı uzay** (locally ringed space), her $x \in X$ için $\mathcal{O}_{X,x}$ sapı bir yerel halka olan bir $(X, \mathcal{O}_X)$ halkalı uzayıdır. Onun maksimal ideali için $\mathfrak{m}_x$, kalan sınıfı cismi için $\kappa(x) = \mathcal{O}_{X,x}/\mathfrak{m}_x$ yazarız. Bir $h \in \mathcal{O}_X(U)$ fonksiyonu ve $x \in U$ için $h(x) \in \kappa(x)$ *değeri*, $h_x$ filizinin sınıfıdır.
 
 *Yerel halkalı uzayların bir morfizması*, her $x \in X$ için $f^\flat_x : \mathcal{O}_{Y,f(x)} \to \mathcal{O}_{X,x}$'i yerel bir homomorfizma olan, halkalı uzayların bir $(f, f^\flat) : X \to Y$ morfizmasıdır.
+:::
+
+::: lean def:lrs-locally-ringed
 :::
 
 Yerel halkalı bir uzayın hiçbir sapı sıfır halkası değildir. Demek ki boş olmayan her $U$ açık kümesi için $\mathcal{O}_X(U)$'da $1 \ne 0$'dır. $\mathcal{O}_X(\varnothing)$ halkası sıfırdır, ama boş kümenin hiç sapı yoktur. Demek ki boş uzay da bir yerel halkalı uzaydır.

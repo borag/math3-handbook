@@ -1,7 +1,7 @@
 ---
 title: Kuvvetli dışbükey durum
 source: content/C4-optimization/07-acceleration/04-nest-strong.md
-source_hash: "3cf02d90"
+source_hash: "18be8ab7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $\mu$-kuvvetli dışbükey bir $f$ için gradyan inişinin çarpanı $1 - 1/\kap
 
 ## Sabit momentum
 
-::: algorithm alg:nest-agd-strong (Sabit momentumlu Nesterov yöntemi)
+::: algorithm alg:nest-agd-strong (Sabit momentumlu Nesterov yöntemi) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Girdi: $f$ ve gradyanı, $L$ ve $\mu$ sabitleri, bir $x_0$ başlangıç noktası ve bir $n$ adım sayısı.
 1. $\kappa = L/\mu$ olmak üzere $\beta = (\sqrt{\kappa} - 1)/(\sqrt{\kappa} + 1)$ ve $x = y = x_0$ olsun; $f(x)$ değerini kaydedin
 2. $k = 0, 1, \dots, n - 1$ için:
@@ -33,7 +33,7 @@ for i := range x {
 
 ## Doğrusal hız
 
-::: theorem thm:nest-strong-rate (Kuvvetli dışbükey fonksiyonlar için Nesterov yönteminin hızı)
+::: theorem thm:nest-strong-rate (Kuvvetli dışbükey fonksiyonlar için Nesterov yönteminin hızı) {lean="none: Mathlib has no convergence rates for accelerated methods"}
 $f$, minimum noktası $x^*$ olan $\mu$-kuvvetli dışbükey ve L-pürüzsüz bir fonksiyon olsun ve @eq:nest-agd-strong yöntemini $x_{-1} = x_0$ ile çalıştıralım. O zaman her $k \ge 0$ için şu eşitsizlik geçerlidir:
 $$ f(x_k) - f^* \le \Big( 1 - \frac{1}{\sqrt{\kappa}} \Big)^k \Big( f(x_0) - f^* + \frac{\mu}{2} \lVert x_0 - x^* \rVert^2 \Big) . $$ {#eq:nest-strong-rate}
 :::

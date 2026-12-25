@@ -1,7 +1,7 @@
 ---
 title: Alt gradyan yöntemi
 source: content/C4-optimization/10-proximal-methods/01-prox-subgradient.md
-source_hash: "c3ee8827"
+source_hash: "21ff13ec"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $f \colon \mathbb{R}^n \to \mathbb{R}$ dışbükey ve her yerde sonlu olsun, ama
 $$ x_k = x_{k-1} - \alpha_k g_{k-1} . $$ {#eq:prox-subgradient-step}
 Yöntemi 1960'larda N. Shor, büyük planlama problemleri için önerdi [@shor1985].
 
-::: algorithm alg:prox-subgradient (Alt gradyan yöntemi)
+::: algorithm alg:prox-subgradient (Alt gradyan yöntemi) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Girdi: $f$ ve her noktada bir alt gradyan döndüren bir kural, bir $x_0$ başlangıç noktası, $R$ ve $G$ sabitleri ve bir adım sayısı $n$.
 1. $x = x_0$ ve $f_{\mathrm{best}} = f(x_0)$ olsun
 2. $k = 1, 2, \dots, n$ için:
@@ -34,7 +34,7 @@ $\alpha_k$ yeterince küçük olduğunda ortadaki terim ağır basar ve adım he
 
 ## Hız
 
-::: theorem thm:prox-subgradient-rate (Alt gradyan yönteminin hızı)
+::: theorem thm:prox-subgradient-rate (Alt gradyan yönteminin hızı) {lean="none: Mathlib has no convergence rates for the subgradient method"}
 $f$, $\mathbb{R}^n$ üzerinde dışbükey olsun ve bir $x^*$ minimum noktası olsun. $\lVert x_0 - x^* \rVert \le R$ olsun ve yöntemin kullandığı her alt gradyan için $\lVert g_{k-1} \rVert \le G$ olsun. O zaman her $k \ge 1$ için şu eşitsizlik geçerlidir:
 $$ \min_{0 \le j \le k} f(x_j) - f^* \le \frac{R^2 + G^2 \sum_{j=1}^k \alpha_j^2}{2 \sum_{j=1}^k \alpha_j} . $$ {#eq:prox-subgradient-rate}
 $j = 1, \dots, k$ için $\alpha_j = R/(G \sqrt{k})$ sabit adımıyla sınır $RG/\sqrt{k}$ olur. $\alpha_j = R/(G \sqrt{j})$ ile sınır en çok $RG (2 + \ln k)/(2 \sqrt{k})$ olur.

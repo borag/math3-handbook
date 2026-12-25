@@ -1,7 +1,7 @@
 ---
 title: "Bir lif çarpımının noktaları"
 source: content/G13-schemes/04-fibre-products/04-fpr-points.md
-source_hash: "42ab38b8"
+source_hash: "a2877408"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ Bir cismin spektrumundan çıkan bir morfizma üçüncü durumu açıklar. $k$ �
 ::: definition def:fpr-fibre (Bir morfizmanın lifi)
 $f : X \to S$ bir morfizma ve $s \in S$ olsun. $f$ için $s$ üzerindeki **morfizmanın lifi** (fibre of a morphism), şu $\kappa(s)$-şemasıdır:
 $$ X_s = X \times_S \operatorname{Spec}\kappa(s) . $$ {#eq:fpr-fibre}
+:::
+
+::: lean def:fpr-fibre
 :::
 
 $\operatorname{Spec}\kappa(s)$'nin biricik noktasına uygulanan @prop:fpr-points gereğince $X_s$'nin noktaları, $f(x) = s$ olan $x \in X$ noktalarıdır; her $x$ için yalnız bir nokta vardır ve kalan sınıfı cisimleri aynıdır. $X_s \to X$ izdüşümü $f^{-1}(s)$ üzerine bir homeomorfizmadır. Bunu topoloji için kontrol etmek üzere $\operatorname{Spec} R \ni s$ ve $\operatorname{Spec} B \subseteq f^{-1}(\operatorname{Spec} R)$ afin açık kümelerini alın. $X_s$'nin $\operatorname{Spec} B$ üzerindeki açık parçası $\operatorname{Spec}(B \otimes_R \kappa(s))$'dir ve @prop:aff-fibre ona uygulanır. Demek ki yeni lif, afin parçalar üzerinde @sec:aff-fibres kısmının lifidir. Özel olarak, ancak ve ancak $s$, $f$'nin görüntüsünde değilse $X_s = \varnothing$'dir.

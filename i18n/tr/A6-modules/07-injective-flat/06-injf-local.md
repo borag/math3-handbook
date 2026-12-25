@@ -1,7 +1,7 @@
 ---
 title: Yerel özellikler
 source: content/A6-modules/07-injective-flat/06-injf-local.md
-source_hash: "303fa501"
+source_hash: "c048b419"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $R$ değişmeli bir halka ve $M$ bir $R$-modül olsun.
 1. $x \in M$ ve $x \neq 0$ olsun. $I = \{r \in R : rx = 0\}$ kümesi bir idealdir ve $1 \notin I$'dir. @prop:rquo-maximal-exists gereğince $I$ bir $\mathfrak{m}$ maksimal idealinin içinde yer alır. $M_{\mathfrak{m}}$ içinde $x/1 = 0$ ise bir $u \notin \mathfrak{m}$ için $ux = 0$ olur. Ama o zaman $u \in I \subseteq \mathfrak{m}$ olur ve bu mümkün değildir. Demek ki $x/1 \neq 0$ ve $M_{\mathfrak{m}} \neq 0$'dır.
 
 2. $K = \ker f$ olsun. $0 \to K \to M \xrightarrow{f} N$ dizisi tamdır. Bu yüzden @prop:injf-localization-exact gereğince $0 \to K_{\mathfrak{m}} \to M_{\mathfrak{m}} \to N_{\mathfrak{m}}$ dizisi de tamdır ve $\ker f_{\mathfrak{m}} \cong K_{\mathfrak{m}}$'dir. $f$ birebir ise $K = 0$ olur ve her $K_{\mathfrak{m}} = 0$ olur. Her $f_{\mathfrak{m}}$ birebir ise her $K_{\mathfrak{m}} = 0$ olur ve 1. madde gereğince $K = 0$'dır. Örten dönüşümler için $C = N/f(M)$ olsun. $M \to N \to C \to 0$ tam dizisi $M_{\mathfrak{m}} \to N_{\mathfrak{m}} \to C_{\mathfrak{m}} \to 0$ tam dizisini verir. Bu yüzden $f_{\mathfrak{m}}$ ancak ve ancak $C_{\mathfrak{m}} = 0$ ise örtendir. İspatı, daha önceki gibi 1. madde tamamlar.
+:::
+
+::: lean thm:injf-local-global
 :::
 
 $\mathbb{Z}$'nin maksimal idealleri $p\mathbb{Z}$ idealleridir. Bu yüzden her $A_{(p)}$ için $A_{(p)} = 0$ ise bir değişmeli grup $0$'dır. Değişmeli gruplar arasındaki bir homomorfizma da her asalda birebir ya da örten ise birebir ya da örtendir. Tek bir asal yetmez: $\mathbb{Z}/3$ için $(\mathbb{Z}/3)_{(2)} = 0$'dır.

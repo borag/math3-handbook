@@ -1,7 +1,7 @@
 ---
 title: "Funktör olarak aileler"
 source: content/G13-schemes/12-functor-of-points/07-fop-moduli.md
-source_hash: "1bd832c7"
+source_hash: "062e3251"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -70,6 +70,9 @@ Ters giden ne oldu? Bir doğru demetinin otomorfizmaları vardır: tersinir elem
 
 ::: definition def:fop-moduli (İnce modül uzayı)
 $F$, bir $T$ şemasını, belirli bir türden nesnelerin $T$ üzerindeki ailelerinin izomorfizma sınıflarının kümesine gönderen bir funktör olsun. Bir $h_M \cong F$ izomorfizmasıyla birlikte bir $M$ şemasına bu nesneler için bir **ince modül uzayı** (fine moduli space) denir. $M$ üzerindeki, $\operatorname{id}_M$'ye ait olan aile *evrensel ailedir*.
+:::
+
+::: lean def:fop-moduli
 :::
 
 Yoneda lemması gereğince $T$ üzerindeki her aile, evrensel ailenin yalnız bir $T \to M$ morfizması boyunca geri çekmesidir. Grassmann şemaları, projektif uzaylar ve Hilbert şemaları ince modül uzaylarıdır. Bunların nesneleri, sabit tutulan bir nesnenin alt nesneleri ya da bölüm nesneleridir ve böyle nesnelerin otomorfizmaları yoktur.

@@ -1,7 +1,7 @@
 ---
 title: "L(D) uzayı"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/03-divl-spaces.md
-source_hash: "2021ab8d"
+source_hash: "24cf3fb9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -135,7 +135,7 @@ func Basis(g, n int) []Monomial {
 
 Bir $f = a(x) + b(x) \, y \neq 0$ fonksiyonu için $N = f \cdot (f \circ \sigma) = a^2 - b^2 h$ normu $x$'in bir polinomudur. $f$'nin sıfırlarının yerini o belirler. $a$ ve $b$'nin ortak kökü olmadığını varsayalım ve $r$, $N$'nin katlılığı $k$ olan bir kökü olsun. $b(r) = 0$ olsaydı $a(r)^2 = N(r) = 0$ olurdu, ama bu dışlanmıştır. Demek ki $b(r) \neq 0$'dır ve $f$, $x = r$'nin üzerinde $P = (r, - a(r)/b(r))$ noktasında sıfır olur, başka hiçbir yerde sıfır olmaz. $h(r) \neq 0$ ise $f(\sigma(P)) \neq 0$'dır ve $x - r$'nin $P$'deki mertebesi $1$'dir, dolayısıyla $\operatorname{ord}_P f = \operatorname{ord}_P N(x) = k$'dir. $h(r) = 0$ ise $\sigma(P) = P$'dir ve $x - r$'nin $P$'deki mertebesi $2$'dir, dolayısıyla $2 \operatorname{ord}_P f = 2k$ ve yine $\operatorname{ord}_P f = k$'dir. İki durumda da $P$, $k$ mertebeli bir sıfırdır.
 
-::: algorithm alg:divl-divisor (Bir fonksiyonun böleni)
+::: algorithm alg:divl-divisor (Bir fonksiyonun böleni) {lean="none: this library has only the orders of functions of x, not the case a + b y"}
 Girdi: $p$ ve $q$ sıfırdan farklı polinomlar olmak üzere $\mathbb{P}^1$ üzerinde rasyonel bir $p/q$ fonksiyonu ya da $\deg h = 2g + 1$ ve $h$'nin kökleri birbirinden farklı olmak üzere $y^2 = h(x)$ üzerinde bir $a(x) + b(x) \, y \neq 0$ fonksiyonu. Bütün katsayılar rasyoneldir.
 
 Çıktı: mertebeleriyle birlikte noktaların bir listesi olarak bölen.
@@ -145,9 +145,6 @@ Girdi: $p$ ve $q$ sıfırdan farklı polinomlar olmak üzere $\mathbb{P}^1$ üze
 3. $G$'nin katlılığı $m$ olan her $r$ kökü için: $h(r) \neq 0$ ise iki $(r, \pm \sqrt{h(r)})$ noktasındaki mertebelere $m$ ekleyin. $h(r) = 0$ ise $(r, 0)$'daki mertebeye $2m$ ekleyin.
 4. $N_1 = a_1^2 - b_1^2 h$'nin katlılığı $k$ olan her $r$ kökü için: $(r, - a_1(r)/b_1(r))$'deki mertebeye $k$ ekleyin.
 5. Adım 3 ve 4'ün noktalarını mertebeleriyle ve $\infty$'u $- \max(2 \deg a, \, 2 \deg b + 2g + 1)$ mertebesiyle çıktı olarak verin; burada sıfır polinomu maksimumun dışında bırakılır.
-:::
-
-::: lean alg:divl-divisor
 :::
 
 Program en büyük ortak bölenleri ve katlılıkları kesin olarak, yalnızca kökleri sayısal olarak hesaplar. Örneğin $y^2 = x^5 - 1$ üzerinde $f = x - 1 + y$'nin normu şudur:

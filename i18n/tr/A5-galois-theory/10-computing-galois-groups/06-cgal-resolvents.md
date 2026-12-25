@@ -1,7 +1,7 @@
 ---
 title: Rezolventler
 source: content/A5-galois-theory/10-computing-galois-groups/06-cgal-resolvents.md
-source_hash: "3d6419aa"
+source_hash: "5ea5e716"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $F \in K[x_1, \dots, x_n]$ ve $\tau \in S_n$ için, $F(x_{\tau(1)}, \dots, x_{\t
 $f \in K[x]$, kökleri $\alpha_1, \dots, \alpha_n$ olan $n$. dereceden ayrılabilir bir polinom olsun. $F \in K[x_1, \dots, x_n]$ polinomunun $S_n$ içindeki sabitleyeni $H$ olsun ve $\tau_1H, \dots, \tau_mH$, $H$'nin yan kümeleri olsun. $f$'nin $F$ için **rezolvent polinomu** (resolvent polynomial) şudur:
 $$ R_F(y) = \prod_{k=1}^m \big(y - (\tau_kF)(\alpha_1, \dots, \alpha_n)\big) , $$
 derecesi $m = [S_n : H]$'dir.
+:::
+
+::: lean def:cgal-resolvent
 :::
 
 Her $\sigma \in S_n$, $\tau_kH$ yan kümelerini soldan çarpmayla permüte eder. Bu yüzden $R_F$'nin katsayıları $\alpha_i$'lerin simetrik polinomlarıdır ve @cor:splf-symmetric-roots gereğince $K$ içindedir. $F = \delta = \prod_{i<j}(x_i - x_j)$ için sabitleyen $A_n$'dir, yan kümeler $\pm\delta$ verir ve $R_F = y^2 - \delta^2$ olur. Bu, monik $f$ için $y^2 - \Delta$'dır. $F = x_1x_2 + x_3x_4$ için sabitleyen, @sec:cgal-quartics içindeki $D_4$'tür ve $R_F$ kübik rezolventtir.

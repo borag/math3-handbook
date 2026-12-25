@@ -1,7 +1,7 @@
 ---
 title: Saf λ-terimleri
 source: content/F7-type-theory/01-untyped-lambda/02-ulc-terms.md
-source_hash: "8a0a0f0f"
+source_hash: "9b39bc45"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -75,6 +75,9 @@ $M =_\alpha N$ olan iki terim α-denktir.
 1. 1'den 3'e kadar olan maddeler simetrik olduğu için yansıma ve simetri, boyut üzerinde tümevarımla çıkar. Geçişkenlik için $M =_\alpha N$ ve $N =_\alpha P$ olsun ve $M$'nin boyutu üzerinde tümevarım yapın. 3. maddede, üç terimin hiçbirinde bulunmayan bir $z$ değişkeni seçin. Seçim önemli olmadığı için bu değişken iki çift için de yeter ve tümevarım hipotezi yeniden adlandırılmış gövdeleri birleştirir.
 2. $M$'nin boyutu üzerinde tümevarımla. 3. maddede $z$, $M$'de bulunmadığı için $\operatorname{FV}(\lambda x.M) = \operatorname{FV}(M\{z/x\}) \setminus \{ z \}$ olur ve aynısı $\lambda y.N$ için de geçerlidir. Tümevarım hipotezi $\operatorname{FV}(M\{z/x\}) = \operatorname{FV}(N\{z/y\})$ eşitliğini verir.
 3. Önce şunu gösterelim: $A =_\alpha B$ ise ve bir $v$ değişkeni ne $A$'da ne $B$'de bulunuyorsa, her $u$ değişkeni için $A\{v/u\} =_\alpha B\{v/u\}$ olur. Bunu $A$'nın boyutu üzerinde tümevarımla gösteririz ve 3. maddede $u$ ile $v$'den farklı yeni bir değişken alırız. Şimdi $M$'nin boyutu üzerinde tümevarım yapın. Bir değişkenin bağlı değişkeni yoktur. $M = P Q$ ise tümevarım hipotezi $X$ kümesi için bir $P' =_\alpha P$ verir. Sonra $X$'e $P'$'nin değişkenleri eklenerek elde edilen küme için bir $Q' =_\alpha Q$ verir ve 2. madde $P' Q' =_\alpha P Q$ sonucunu verir. $M = \lambda x.P$ ise ne $M$'de ne $X$'te bulunan bir $z$ değişkeni alın. Değişkenler kümesi sonsuz olduğu için böyle bir değişken vardır. $P\{z/x\}$ teriminin boyutu $P$'nin boyutuna eşittir, bu yüzden tümevarım hipotezi, bağlı değişkenleri birbirinden ve $X \cup \{ z \}$'den farklı olan bir $P' =_\alpha P\{z/x\}$ verir. O zaman 3. maddeye göre $\lambda z.P' =_\alpha \lambda x.P$ olur: iki terimin hiçbirinde bulunmayan bir $w$ değişkeni için, bu maddenin başındaki olgu $P'\{w/z\} =_\alpha P\{z/x\}\{w/z\} = P\{w/x\}$ sonucunu verir.
+:::
+
+::: lean prop:ulc-alpha
 :::
 
 Bundan sonra α-denk terimleri eşit sayarız ve $M =_\alpha N$ yerine $M = N$ yazarız. @prop:ulc-alpha önermesinin 3. maddesiyle birlikte Barendregt'in anlaşmasını da izleriz [@barendregt1984, Kısım 2.1]. Sonlu sayıda terim içeren bir ispatta ya da tanımda, bu terimlerin bağlı değişkenleri birbirinden ve serbest değişkenlerinden farklı seçilir. Aşağıdaki her tanım, α-denk terimler üzerinde α-denk sonuçlar verir, bu yüzden anlaşma güvenlidir. @sec:ulc-de-bruijn bunu, α-denk terimlerin aynı olduğu bir gösterimle kesinleştirir.

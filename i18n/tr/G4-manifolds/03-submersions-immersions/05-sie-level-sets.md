@@ -1,7 +1,7 @@
 ---
 title: Regüler değerler ve seviye kümeleri
 source: content/G4-manifolds/03-submersions-immersions/05-sie-level-sets.md
-source_hash: "4dcf004f"
+source_hash: "ae03eb25"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ N2, $\mathbb{R}^m$ üzerindeki pürüzsüz bir dönüşümün $\mathbf{G} = \mat
 $F \colon M \to N$ pürüzsüz bir dönüşüm olsun. $dF_p \colon T_pM \to T_{F(p)}N$ örten değilse $p \in M$ noktasına bu **pürüzsüz dönüşümün kritik noktası** (critical point of a smooth map), $dF_p$ örten ise $F$'nin bir regüler noktası denir. $F^{-1}(c)$ seviye kümesi bir kritik nokta içeriyorsa $c \in N$ noktasına bu **pürüzsüz dönüşümün kritik değeri** (critical value of a smooth map) denir.
 :::
 
+::: lean def:sie-critical-point
+:::
+
 ::: definition def:sie-regular-value (Regüler değer)
 $F^{-1}(c)$ kümesinin her noktası $F \colon M \to N$ pürüzsüz dönüşümünün bir regüler noktası ise $c \in N$ noktasına bu **pürüzsüz dönüşümün regüler değeri** (regular value of a smooth map) denir. Bir regüler değerin $F^{-1}(c)$ seviye kümesine **regüler seviye kümesi** (regular level set) denir.
+:::
+
+::: lean def:sie-regular-value
 :::
 
 Yani $F$ ancak ve ancak $M$'nin her noktası regüler nokta ise bir batırmadır. $F(M)$ görüntüsünün dışındaki bir $c$ noktası regüler değerdir, çünkü $F^{-1}(c) = \varnothing$ üzerindeki koşul boştur. $\dim M < \dim N$ ise hiçbir $dF_p$ örten değildir. Bu yüzden $M$'nin her noktası kritiktir ve regüler değerler $F(M)$'nin dışındaki noktalardır. $f \colon M \to \mathbb{R}$ fonksiyonu için $p$ noktası ancak ve ancak $df_p = 0$ ise kritiktir, çünkü $\mathbb{R}$'ye giden doğrusal bir dönüşüm sıfır olmadıkça örtendir. @ex:sie-torus-height örneğindeki simitte yüksekliğin dört kritik noktası vardır ve kritik değerleri $3, 1, -1, -3$'tür.

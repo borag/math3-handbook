@@ -1,14 +1,14 @@
 ---
 title: "Kısıtlama, süperpozisyon, dönüşüm ve seyreltme"
 source: content/P4-stochastic-processes/05-poisson-processes/04-ppp-mapping.md
-source_hash: "44a9863d"
+source_hash: "130c0cf8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 P3, doğru üzerinde iki Poisson sürecini birleştirdi ve bir süreci sabit yanlılıkta madenî paralarla ikiye ayırdı. İki işlem de her Polonya uzayı üzerinde çalışır; bir üçüncüsü ise noktaları bir dönüşümle taşır.
 
-::: proposition prop:ppp-restriction (Kısıtlama ve süperpozisyon)
+::: proposition prop:ppp-restriction (Kısıtlama ve süperpozisyon) {lean="none: this library has not stated the independence of the restrictions yet"}
 1. $N$, yoğunluğu $\Lambda$ olan bir Poisson nokta süreci ve $B_1, B_2, \ldots$ ayrık Borel kümeleri olsun. $N(\cdot \cap B_1), N(\cdot \cap B_2), \ldots$ kısıtlamaları, yoğunlukları $\Lambda(\cdot \cap B_j)$ olan bağımsız Poisson nokta süreçleridir.
 2. $N_1, N_2, \ldots$, $S$ üzerinde, yoğunlukları $\Lambda_1, \Lambda_2, \ldots$ olan bağımsız Poisson nokta süreçleri ve $\Lambda = \sum_j \Lambda_j$ σ-sonlu olsun. O zaman $\sum_j N_j$, yoğunluğu $\Lambda$ olan bir Poisson nokta sürecidir.
 :::
@@ -17,9 +17,6 @@ P3, doğru üzerinde iki Poisson sürecini birleştirdi ve bir süreci sabit yan
 1. Her kısıtlama @def:ppp-poisson tanımını sağlar. Bağımsızlık için sonlu sayıda kısıtlama ve her birinin sonlu sayıda sayısını almak yeter, çünkü bu sayılar σ-cebirlerini üreten π-sistemleri verir (@thm:indep-pi-system). $B_j$'nin içinde kullanılan kümeler $B_j$'yi sonlu sayıda ayrık parçaya böler. Parçaların sayıları, bütün $j$'ler için birlikte, bağımsızdır. Demek ki farklı $j$'ler için sayı grupları @thm:indep-grouping gereğince bağımsızdır.
 
 2. $N = \sum_j N_j$ olsun. @lem:ppp-poisson-sum gereğince $N(A) \sim \operatorname{Poisson}(\Lambda(A))$'dır. Ayrık $A_1, \ldots, A_k$ için bütün $N_j(A_i)$ değişkenleri bağımsızdır, dolayısıyla $j$ üzerinden toplamlar bağımsızdır. $S_n$, $\Lambda(S_n) < \infty$ ile $S$'ye artıyorsa, hemen hemen kesin olarak $N(S_n) < \infty$'dur ve @thm:ppp-existence ispatının Adım 2'sindeki gibi, bütün $N_j$'lerin noktaları tek bir liste oluşturur. Demek ki $N$ bir nokta sürecidir.
-:::
-
-::: lean prop:ppp-restriction
 :::
 
 2\. madde, @prop:mkv-superposition önermesini herhangi bir Polonya uzayı üzerinde sayılabilir çoklukta sürece genişletir.

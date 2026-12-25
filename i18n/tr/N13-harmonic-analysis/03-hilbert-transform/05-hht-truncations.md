@@ -1,7 +1,7 @@
 ---
 title: "Kesilmeler ve bir noktadaki değerler"
 source: content/N13-harmonic-analysis/03-hilbert-transform/05-hht-truncations.md
-source_hash: "7740d2a8"
+source_hash: "4019f14c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $K$, $\mathbb{R}^n \setminus \{0\}$ üzerinde $|K(x)| \le A |x|^{-n}$ olan ölçülebilir bir fonksiyon olsun, $\varepsilon > 0$ olsun ve $1 \le p < \infty$ olmak üzere $f \in L^p(\mathbb{R}^n)$ olsun. $f$'nin $K$ çekirdekli **kesilmiş tekil integral**i (truncated singular integral) şudur:
 $$ T_\varepsilon f(x) = \int_{|x - y| > \varepsilon} K(x - y) f(y) \, dy \qquad (x \in \mathbb{R}^n) . $$ {#eq:hht-truncation}
 Doğru üzerinde $K(x) = \frac{1}{\pi x}$ için $H_\varepsilon f$ yazarız. $f$'nin **maksimal Hilbert dönüşümü** (maximal Hilbert transform) $H^* f(x) = \sup_{\varepsilon > 0} |H_\varepsilon f(x)|$'tir.
+:::
+
+::: lean def:hht-truncation
 :::
 
 $|x|^{-n} 1_{\{|x| > \varepsilon\}}$ fonksiyonu her $p' > 1$ için, $p' = \infty$ için de, $L^{p'}$'dedir. Demek ki Hölder eşitsizliği gereğince integral her $x$ için mutlak yakınsar. $x$'in sürekli bir fonksiyonudur, çünkü öteleme $L^p$'de süreklidir (@prop:lsp-translation). Demek ki $H^* f$ sürekli fonksiyonların bir supremumudur ve $\{ H^* f > \alpha \}$ kümeleri açıktır. @prop:plch-principal-value önermesinin kesilmesi $|x - y| \ge \frac1\varepsilon$'u da dışarıda bırakır.

@@ -1,7 +1,7 @@
 ---
 title: Dengeli dönüşümler
 source: content/A6-modules/05-tensor-modules/01-tnsm-balanced.md
-source_hash: "557f8db0"
+source_hash: "90f1a924"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $R$ bir halka, $M$ bir sağ $R$-modül, $N$ bir sol $R$-modül ve $A$ bir deği�
 1. $\beta(m + m', n) = \beta(m, n) + \beta(m', n)$;
 2. $\beta(m, n + n') = \beta(m, n) + \beta(m, n')$;
 3. $\beta(mr, n) = \beta(m, rn)$.
+:::
+
+::: lean def:tnsm-balanced-map
 :::
 
 1 ve 2. kurallar, $\beta$'nın her değişkende toplamsal olduğunu söyler. Bu kurallar $\beta(0, n) = \beta(m, 0) = 0$ ve her $k$ tam sayısı için $\beta(km, n) = k\, \beta(m, n) = \beta(m, kn)$ eşitliklerini verir. 3. kural bir skaleri virgülün öbür yanına taşır.

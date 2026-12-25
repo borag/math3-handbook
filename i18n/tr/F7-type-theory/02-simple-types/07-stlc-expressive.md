@@ -1,7 +1,7 @@
 ---
 title: Tipli terimlerin hesapladığı fonksiyonlar
 source: content/F7-type-theory/02-simple-types/07-stlc-expressive.md
-source_hash: "b8ae35be"
+source_hash: "4c06b93a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $N = (o \to o) \to o \to o$ tipindeki kapalı normal Church biçimindeki terimle
 
 ::: proof
 Soyutlama olmayan bir normal terim, başında bir $y$ değişkeni olan $y\,M_1 \cdots M_m$ uygulamasıdır, çünkü başta bir $\lambda$ olsaydı redeks oluşurdu. Kapalı bir terimin serbest değişkeni yoktur. Bu yüzden kapalı bir normal terim bir soyutlamadır ve @prop:stlc-generation gereğince $\lambda f{:}o \to o.P$ biçimindedir. Burada $f : o \to o \vdash P : o \to o$ ve $P$ normaldir. $P$ soyutlama değilse $P = y\,P_1 \cdots P_m$ ve bağlamdaki tek değişken $f$ olduğundan $y = f$'dir. $f$ ile $P$ aynı $o \to o$ tipinde olduğundan $m = 0$ ve $P = f$ olur. $P = \lambda x{:}o.Q$ ise $Q$, $f : o \to o, x : o$ bağlamında $o$ tipinde normal bir terimdir. $o$ bir ok tipi olmadığından $Q$ soyutlama değildir. Yani $Q = y\,Q_1 \cdots Q_m$. $y = x$ ise $x$'in tipi $o$ olduğundan $m = 0$'dır. $y = f$ ise $m = 1$ ve $Q = f\,Q_1$ olur. Burada $Q_1$, $Q$ ile aynı türdendir. $Q$'nun boyutu üzerinde tümevarımla, bir $n$ için $Q = f^n x$ bulunur ve $\lambda f{:}o \to o.\lambda x{:}o.f^n x = \overline{n}$'dir.
+:::
+
+::: lean lem:stlc-closed-normal
 :::
 
 $\lambda f{:}o \to o.f$ terimi, $\overline{1}$'in η-kısa biçimidir ve bir sayı değildir. Aşağıda rol oynar.
@@ -117,6 +120,9 @@ eşitliğini bunların hepsi için birden sağlayan, $N \to N \to N$ tipinde kap
 $E$ böyle bir terim olsun. $\mathit{succ} = \lambda n{:}N.\lambda f{:}o \to o.\lambda x{:}o.f(n\,f\,x)$ ardıl fonksiyonu olsun ve $D = \lambda n{:}N.\mathit{succ}\,(E\,n\,n)$ olsun. O zaman $D$ kapalıdır ve $\vdash D : N \to N$. $d = \ulcorner D \urcorner$ olsun. Varsayım şunu verir:
 $$ E\,\overline{d}\,\overline{d} =_\beta D\,\overline{d} =_\beta \mathit{succ}\,(E\,\overline{d}\,\overline{d}). $$
 $E\,\overline{d}\,\overline{d}$ terimi $N$ tipindedir. Bu yüzden @thm:stlc-strong-normalization ve @thm:stlc-subject-reduction gereğince kapalı ve $N$ tipinde bir $P$ normal biçimi vardır. @lem:stlc-closed-normal gereğince $P$, bir $k$ için $\overline{k}$ ya da $\lambda f{:}o \to o.f$'dir. İlk durumda $\mathit{succ}\,\overline{k}$ terimi $\overline{k + 1}$'e indirgenir. İkinci durumda $\mathit{succ}\,(\lambda f{:}o \to o.f)$ terimi $\lambda f{:}o \to o.\lambda x{:}o.f(f x) = \overline{2}$'ye indirgenir. Her iki durumda da $P$, farklı bir normal terime β-çevrilebilirdir: $\overline{k + 1}$ ya da $\overline{2}$. Bu, normal biçimlerin tekliğiyle çelişir. Teklik, Church-Rosser teoreminden çıkar (@prop:ulc-unique-normal-form).
+:::
+
+::: lean prop:stlc-no-interpreter
 :::
 
 Tipsiz hesapta, hesaplanabilir bir kodlama için böyle bir $E$ terimi vardır, çünkü bu hesap hesaplanabilir her fonksiyonu hesaplar. Argüman orada geçersizdir. $E\,\overline{d}\,\overline{d}$'nin normal biçimi olmayabilir ve $X =_\beta \mathit{succ}\,X$ denkleminin çözümü $X = Y\,\mathit{succ}$'tır, bunun normal biçimi yoktur. Yani her terimin normalleştiği bir hesap kendisini yorumlayamaz. Kendisini yorumlayan bir hesabın da normalleşmeyen terimleri vardır. Lean bu anlamda tamdır, çünkü `partial` ve `unsafe` olanlar dışında, kontrol edilen tanımlar sonlanmak zorundadır. Çekirdeği ise Lean'in dışında yazılmıştır.

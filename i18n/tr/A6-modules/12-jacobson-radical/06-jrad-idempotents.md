@@ -1,7 +1,7 @@
 ---
 title: İdempotentleri kaldırma
 source: content/A6-modules/12-jacobson-radical/06-jrad-idempotents.md
-source_hash: "032a20a2"
+source_hash: "7ec9427c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $N$, $R$'nin nil iki yanlı bir ideali olsun ve $a \in R$ için $n = a^2 - a \in
 Tümevarımla gösteririz: $a_i - a \in N$ ve $a_i^2 - a_i = n^{2^i} u_i$ olur; burada $u_i$, $a$'nın tam sayı katsayılı bir polinomudur. $i = 0$ için $u_0 = 1$ alın. $i$ için doğruysa $n_i = a_i^2 - a_i \in N$ olsun. Yukarıdaki hesap $a_{i+1} - a_i = n_i(1 - 2a_i) \in N$ olduğunu ve şu eşitliği verir:
 $$ a_{i+1}^2 - a_{i+1} = n_i^2(4n_i - 3) = n^{2^{i+1}} u_i^2 (4n_i - 3) . $$
 Böylece $e = a_k$ için $e - a \in N$ ve $e^2 - e = n^{2^k} u_k = 0$ olur.
+:::
+
+::: lean thm:jrad-lifting-idempotents
 :::
 
 $a = 3$ ile $\mathbb{Z}/72$ içinde adımlar $3 \mapsto 45 \mapsto 9$ şeklindedir (@fig:jrad-lifting). $a_i^2 - a_i$ hataları $6$, $36$ ve $0$'dır ve gerçekten $6^2 = 36$ ve $36^2 = 0$ olur. $9$ idempotenti ve onun tümleyeni $1 - 9 = 64$, $\mathbb{Z}/72 \cong \mathbb{Z}/8 \times \mathbb{Z}/9$ ayrışımını verir, çünkü $9 \equiv 1 \pmod 8$ ve $9 \equiv 0 \pmod 9$. Bunlar, $\mathbb{Z}/6 \cong \mathbb{Z}/2 \times \mathbb{Z}/3$ halkasının $3$ ve $4$ idempotentlerinin kaldırmalarıdır.
@@ -63,12 +66,18 @@ $N$, $R$'nin nil iki yanlı bir ideali olsun ve $\bar e_1, \dots, \bar e_r$, $\b
 $r$ üzerinden tümevarım. $r = 1$ için $\bar e_1 = 1$ ve $e_1 = 1$ olur. $r \geq 2$ için $\bar e_1$'i @thm:jrad-lifting-idempotents gereğince bir $e_1$ idempotentine kaldırın ve $f = 1 - e_1$ olsun. $S = fRf$ halkasının birimi $f$'dir ve elemanları olan $y$ için $e_1 y = y e_1 = 0$ olur. $S \to \bar f \bar R \bar f$ dönüşümü örtendir ve çekirdeği $S \cap N = fNf$'dir; bu, $S$'nin nil bir idealidir. $\bar f = 1 - \bar e_1$ ve $\bar e_1\bar e_i = \bar e_i\bar e_1 = 0$ olduğundan $\bar e_2, \dots, \bar e_r$ elemanları $\bar f \bar R \bar f$ içinde yer alır. Orada toplamı $\bar f$ olan tam ortogonal idempotentlerdir. Tümevarım gereğince bunlar, $S$'nin toplamı $f$ olan tam ortogonal $e_2, \dots, e_r$ idempotentlerine kaldırılır. O zaman $e_1, \dots, e_r$ ortogonaldir ve toplamları $e_1 + f = 1$ olur.
 :::
 
+::: lean prop:jrad-lift-orthogonal
+:::
+
 ## Esas ayrışmaz modüller
 
 $e$, $R$'nin bir idempotenti olsun ve $e = f + f'$ olsun; burada $f, f' \neq 0$ ortogonal idempotentlerdir. O zaman $Re = Rf \oplus Rf'$ olur. Burada $f = fe$ olduğundan $Rf \subseteq Re$ ve aynı biçimde $Rf' \subseteq Re$ olur. Ayrıca $x \in Re$ için $x = xe = xf + xf'$ olur ve $y = rf = sf'$ ise $y = yf = sf'f = 0$ olur. Tersine, $Re = A \oplus B$ ve $A, B \neq 0$ olsun ve $e = f + f'$ yazalım; burada $f \in A$ ve $f' \in B$. $x \in A$ için $x = xe = xf + xf'$ olur ve $xf \in A$, $xf' \in B$ olduğundan $xf = x$ ve $xf' = 0$ bulunur. $x = f$ alınca $f^2 = f$ ve $ff' = 0$ elde edilir. Her $x \in A$ için $xf = x$ ve $A \neq 0$ olduğundan $f \neq 0$ olur. Aynısı $B$ için de geçerlidir, bu yüzden $f$ ve $f'$ sıfırdan farklı ortogonal idempotentlerdir.
 
 ::: definition def:jrad-principal-indecomposable (Esas ayrışmaz modüller)
 Bir $e \neq 0$ idempotenti sıfırdan farklı iki ortogonal idempotentin toplamı değilse, yani $Re$ ayrışmazsa, $e$'ye **ilkel idempotent** (primitive idempotent) denir. Sol Artin bir $R$ halkası için, $e$ bir ilkel idempotent olmak üzere $Re$ biçimindeki bir sol modüle **esas ayrışmaz modül** (principal indecomposable module) denir.
+:::
+
+::: lean def:jrad-principal-indecomposable
 :::
 
 $R$ sol Artin olsun ve $J = J(R)$ olsun. Yarı basit $\bar R = R/J$ halkasını basit sol ideallerin direkt toplamı olarak yazın: $\bar R = \bar R \bar e_1 \oplus \dots \oplus \bar R \bar e_r$; burada $\bar e_i$ tam ortogonal idempotentlerdir. @prop:jrad-lift-orthogonal gereğince bunlar $e_1, \dots, e_r$ idempotentlerine kaldırılır ve $R = Re_1 \oplus \dots \oplus Re_r$ olur. Bir $e$ idempotenti için $Re \to \bar R \bar e$ dönüşümü örtendir ve çekirdeği $Re \cap J = Je$'dir, çünkü $x \in Re$ için $x = xe$. Yani $Re/Je \cong \bar R \bar e$ olur. Bu bölüm modülü $Re$'nin tepesidir.

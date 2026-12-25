@@ -1,7 +1,7 @@
 ---
 title: Güçlü dualite
 source: content/C4-optimization/04-lagrange-duality/04-ldual-strong.md
-source_hash: "fde6bef5"
+source_hash: "deb7d82d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $\mathcal{G}$ dışbükey olduğunda destek hiperdüzlemi teoremi, $(0, p^*)$ s�
 
 ## Teorem
 
-::: theorem thm:ldual-strong-duality (Dışbükey problemler için güçlü dualite)
+::: theorem thm:ldual-strong-duality (Dışbükey problemler için güçlü dualite) {lean="none: Mathlib has no strong duality theorem for convex programs"}
 $f, g_1, \dots, g_m \colon \mathbb{R}^n \to \mathbb{R}$ dışbükey olsun. Eşitlik kısıtları $p \times n$ boyutlu bir $A$ matrisi için $Ax = b$ olsun ve $A \bar x = b$ eşitliğini sağlayan bir $\bar x$ için her $i$ için $g_i(\bar x) < 0$ olsun. $p^*$ sonlu ise $d^* = p^*$ olur ve dual problemin bir optimal ikilisi vardır.
 :::
 

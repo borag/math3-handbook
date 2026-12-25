@@ -1,7 +1,7 @@
 ---
 title: "Kurulumlar"
 source: content/A8-representations-of-finite-groups/01-representations-modules/05-rgal-constructions.md
-source_hash: "b24b1c56"
+source_hash: "4b2fb74c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Doğrusal cebirin kurulumları eski temsillerden yenilerini yapar. $(V, \rho)$ v
 
 ::: definition def:rgal-dual (Dual temsil)
 $V^{*} = \operatorname{Hom}(V, k)$ dual uzayına, $(\rho^{*}(g)\alpha)(v) = \alpha(\rho(g^{-1})v)$ ile birlikte, $V$'nin **dual temsil**i (dual representation) denir.
+:::
+
+::: lean def:rgal-dual
 :::
 
 Ters eleman, çarpımların sırası için gereklidir: $\rho^{*}(g)\rho^{*}(h)\alpha$, $v$'yi $\alpha(\rho(h^{-1})\rho(g^{-1})v) = \alpha(\rho((gh)^{-1})v)$'ye gönderir, dolayısıyla $\rho^{*}(g)\rho^{*}(h) = \rho^{*}(gh)$ olur. $V^{*}$, bir vektör uzayı olarak, A6, @def:hadj-dual-module tanımındaki dual modülün $k$ cismi üzerindeki hâlidir. $e_1^{*}, \dots, e_n^{*}$ dual tabanında $\rho^{*}(g)$'nin matrisi $\rho(g^{-1})^{\mathsf{T}}$'dir. Gerçekten, $(\rho^{*}(g)e_j^{*})(e_i) = e_j^{*}(\rho(g^{-1})e_i)$, $\rho(g^{-1})$'in $(j, i)$ elemanıdır.
@@ -28,6 +31,9 @@ $C_3$'ün bir temsili ve duali. Solda üreteç $\mathbb{C}$ üzerinde $\omega$ i
 $g(v \otimes w) = \rho(g)v \otimes \sigma(g)w$ ile birlikte $V \otimes W$ uzayına **temsillerin tensör çarpımı** (tensor product of representations) denir. Tabanlar cinsinden $g$'nin matrisi, $\rho(g) \otimes \sigma(g)$ Kronecker çarpımıdır (A2, @def:tp-kronecker).
 :::
 
+::: lean def:rgal-tensor
+:::
+
 Bu bir temsildir, çünkü $(A \otimes B)(C \otimes D) = AC \otimes BD$. Derecesi $\dim V \cdot \dim W$'dir. $A \otimes B$'nin köşegen blokları $a_{ii}B$ olduğundan $g$'deki izi $\operatorname{tr}\rho(g) \cdot \operatorname{tr}\sigma(g)$'dir. Örneğin $S_3$'ün işaret temsilinin üçgenin düzlemiyle tensör çarpımının matrisleri $\operatorname{sgn}(g)\rho(g)$'dir.
 
 ## Doğrusal dönüşümler
@@ -41,6 +47,9 @@ $\Phi(\alpha \otimes w)(v) = \alpha(v)w$ olan $\Phi: V^{*} \otimes W \to \operat
 ::: proof
 A2, @thm:tp-hom gereğince $\Phi$ doğrusal bir izomorfizmadır. Geriye onun bir örgüleyen dönüşüm olduğunu göstermek kalır ve bunu $V^{*} \otimes W$'yi geren $\alpha \otimes w$ tensörleri üzerinde kontrol etmek yeterlidir. $v \in V$ için
 $$ \Phi\bigl(g(\alpha \otimes w)\bigr)(v) = \alpha(\rho(g^{-1})v)\,\sigma(g)w = \sigma(g)\bigl(\Phi(\alpha \otimes w)(\rho(g^{-1})v)\bigr) = \bigl(g\Phi(\alpha \otimes w)\bigr)(v). $$
+:::
+
+::: lean prop:rgal-dual-tensor-hom
 :::
 
 ## İki kare

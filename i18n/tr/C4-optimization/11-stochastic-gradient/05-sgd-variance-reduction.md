@@ -1,7 +1,7 @@
 ---
 title: "Varyans azaltma"
 source: content/C4-optimization/11-stochastic-gradient/05-sgd-variance-reduction.md
-source_hash: "4c67cb82"
+source_hash: "83681436"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ v = \nabla f_i(x) - \nabla f_i(\tilde x) + \nabla f(\tilde x) . $$ {#eq:sgd-s
 SVRG yöntemi dönemler hâlinde çalışır. Her dönem $\nabla f(\tilde x)$'i hesaplar, $x_0 = \tilde x$ noktasından başlar, $x_t$'deki @eq:sgd-svrg-gradient gradyanıyla ve her adımda yeni bir düzgün dağılımlı $i_t$ indisiyle $m$ tane $x_{t+1} = x_t - \eta v_t$ adımı atar ve sonra yeni bir anlık görüntü belirler.
 :::
 
-::: algorithm alg:sgd-svrg (SVRG)
+::: algorithm alg:sgd-svrg (SVRG) {lean="none: the routine draws random indices, so its output is random and has no exact value to prove"}
 Girdi: $f_1, \dots, f_n$ terimleri ve $\nabla f_i$ için bir kural, bir $\tilde x_0$ başlangıç noktası, bir $\eta$ adımı, iç adımların $m$ sayısı ve dönemlerin $S$ sayısı.
 1. $\tilde x = \tilde x_0$ olsun
 2. $s = 1, \dots, S$ için:
@@ -44,7 +44,7 @@ for j := range x { // v = ∇f_i(x) − ∇f_i(x̃) + ∇f(x̃)
 
 Satır 8, uygulamada alışılmış olduğu gibi, son iç yinelemeyi yeni anlık görüntü olarak alır. Aşağıdaki ispat yöntemin biraz farklı bir biçimini kullanır: yeni anlık görüntü, $\{0, \dots, m - 1\}$ kümesinden düzgün dağılımla çekilen bir $t$ indisi için $x_t$'dir.
 
-::: proposition prop:sgd-svrg-variance (SVRG gradyanı)
+::: proposition prop:sgd-svrg-variance (SVRG gradyanı) {lean="none: the variance bound needs the co coercivity of smooth convex functions, which Mathlib does not have"}
 Her $f_i$ dışbükey ve L-pürüzsüz olsun ve $x^*$, $f$'yi minimize etsin. Düzgün dağılımlı bir indisle @eq:sgd-svrg-gradient SVRG gradyanı $\mathbb{E}\, v = \nabla f(x)$ eşitliğini ve şunu sağlar:
 $$ \mathbb{E} \lVert v \rVert^2 \le 4L \big( f(x) - f^* + f(\tilde x) - f^* \big) . $$ {#eq:sgd-svrg-variance}
 :::
@@ -61,7 +61,7 @@ Demek ki $x$ ve $\tilde x$, $x^*$'a yakınsadığında SVRG gradyanının normun
 
 ## Doğrusal hız
 
-::: theorem thm:sgd-svrg-rate (SVRG'nin doğrusal hızı)
+::: theorem thm:sgd-svrg-rate (SVRG'nin doğrusal hızı) {lean="none: Mathlib has no convergence rates for variance reduced methods"}
 Her $f_i$ dışbükey ve L-pürüzsüz olsun ve $f$, $\mu$ modülüyle kuvvetli dışbükey olsun. SVRG'yi bir $\eta < 1/(2L)$ adımıyla, $m$ iç adımla ve $x_0, \dots, x_{m-1}$ iç yinelemelerinden düzgün dağılımla çekilen yeni anlık görüntüyle çalıştırın. Eğer
 $$ \rho = \frac{1}{\mu \eta (1 - 2L\eta) m} + \frac{2L\eta}{1 - 2L\eta} < 1 , $$ {#eq:sgd-svrg-rho}
 ise anlık görüntüler $\mathbb{E} f(\tilde x_s) - f^* \le \rho^s \big( f(\tilde x_0) - f^* \big)$ eşitsizliğini sağlar.
@@ -74,7 +74,7 @@ ise anlık görüntüler $\mathbb{E} f(\tilde x_s) - f^* \le \rho^s \big( f(\til
 
 $\eta = 1/(10L)$ ve $m = 50L/\mu$ seçimi $\rho = \frac14 + \frac14 = \frac12$ verir. $\kappa = L/\mu$ oranı, terimlerin $L$ sabitiyle, bir koşul sayısının rolünü oynar.
 
-::: corollary cor:sgd-total-cost (SVRG'nin maliyeti)
+::: corollary cor:sgd-total-cost (SVRG'nin maliyeti) {lean="none: the proof needs the convergence rate of SVRG, which Mathlib does not have"}
 @thm:sgd-svrg-rate koşulları altında $\kappa = L/\mu$, $\eta = 1/(10L)$ ve $m \ge 50\kappa$ olsun. O zaman $s = \lceil \log_2(1/\varepsilon) \rceil$ dönemden sonra, $(n + 2m) s$ terim gradyanı maliyetiyle, $\mathbb{E} f(\tilde x_s) - f^* \le \varepsilon \big( f(\tilde x_0) - f^* \big)$ olur. $m = \lceil 50 \kappa \rceil$ ile bu maliyet $O\big( (n + \kappa) \log(1/\varepsilon) \big)$'dur.
 :::
 

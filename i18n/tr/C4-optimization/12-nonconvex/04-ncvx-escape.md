@@ -1,7 +1,7 @@
 ---
 title: "Eyer noktalarından kaçış"
 source: content/C4-optimization/12-nonconvex/04-ncvx-escape.md
-source_hash: "75f2ddc2"
+source_hash: "cf16ba5d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 J. D. Lee, M. Simchowitz, M. I. Jordan ve B. Recht bunu 2016'da ispatladı [@lee2016].
 
-::: theorem thm:ncvx-saddle-measure-zero (Gradyan inişi kesin eyer noktalarından kaçınır)
+::: theorem thm:ncvx-saddle-measure-zero (Gradyan inişi kesin eyer noktalarından kaçınır) {lean="none: Mathlib has no stable manifold theorem"}
 $f \colon \mathbb{R}^n \to \mathbb{R}$, gradyanı L-Lipschitz olan, $C^2$ sınıfından bir fonksiyon olsun ve $0 < t < 1/L$ olsun. $x^*$, $f$'nin bir kesin eyer noktası olsun. $t$ adımlı gradyan inişinin $x^*$'a yakınsadığı $x_0$ başlangıçlarının kümesinin Lebesgue ölçüsü sıfırdır. $f$'nin kritik noktaları yalıtılmışsa, bir olasılık yoğunluğundan çekilen bir başlangıç için yinelemelerin bir kesin eyer noktasına yakınsama olasılığı $0$'dır.
 :::
 
@@ -28,7 +28,7 @@ Teorem ne yinelemelerin yakınsadığını ne de bunun ne kadar sürdüğünü s
 
 Bir ε-durağan noktada küçük rastgele bir itme, yinelemeyi kararlı manifolddan, çok küçük olmayan bir uzaklık kadar dışarı taşır ve kaçış o zaman sınırlı bir süre alır. İtmeden sonra $f$ düşmezse nokta ikinci mertebeden bir durağan noktaya yakındı.
 
-::: algorithm alg:ncvx-perturbed (Pertürbasyonlu gradyan inişi)
+::: algorithm alg:ncvx-perturbed (Pertürbasyonlu gradyan inişi) {lean="none: the routine draws random perturbations, so its output is random and has no exact value to prove"}
 Girdi: $f$ ve gradyanı, bir $x_0$ başlangıç noktası, bir $t$ adımı, bir $\varepsilon$ toleransı, bir $r$ yarıçapı, bir $f_{\mathrm{drop}}$ azalması ve bir $T$ bekleme süresi.
 1. $x = x_0$ olsun ve henüz pertürbasyon yapılmadığını işaretleyin
 2. $k = 0, 1, 2, \dots$ için:
@@ -71,7 +71,7 @@ for i := range x {
 
 C. Jin, R. Ge, P. Netrapalli, S. M. Kakade ve M. I. Jordan'ın çözümlemesi parametreleri $L$, $\rho$, $\varepsilon$, $n$ boyutu ve bir $\delta$ başarısızlık olasılığının fonksiyonları olarak belirler [@jin2017]. İtme, kararlı manifoldun çevresindeki ince bir dilime küçük bir olasılıkla düşer ve dilimin dışından başlayınca negatif eğrilik $f$'yi $T$ adım içinde $f_{\mathrm{drop}}$ kadar düşürür. $f$ toplamda en çok $f(x_0) - f_{\inf}$ kadar düşebildiğinden az sayıda itme vardır.
 
-::: theorem thm:ncvx-perturbed (Pertürbasyonlu gradyan inişi)
+::: theorem thm:ncvx-perturbed (Pertürbasyonlu gradyan inişi) {lean="none: the claim is about a random method, and Mathlib has no results on its runs"}
 $f$ L-pürüzsüz ve alttan sınırlı olsun ve Hesse matrisi $\rho$-Lipschitz olsun. Her $\varepsilon \le L^2/\rho$ ve $\delta \in (0, 1)$ için satır 4'teki eşiğin, $r$'nin, $f_{\mathrm{drop}}$'un ve $T$'nin, sabitleri [@jin2017] çalışmasındaki gibi olan, şu özellikte seçimleri vardır. $t = 1/L$ adımıyla @alg:ncvx-perturbed, en az $1 - \delta$ olasılıkla ikinci mertebeden ε-durağan bir nokta döndürür; bunun için gereken adım sayısı şudur:
 $$ O \Big( \frac{L \big( f(x_0) - f_{\inf} \big)}{\varepsilon^2} \log^4 \Big( \frac{n L \big( f(x_0) - f_{\inf} \big)}{\varepsilon^2 \delta} \Big) \Big) $$ {#eq:ncvx-perturbed}
 :::
@@ -82,7 +82,7 @@ Logaritma farkıyla bu, yalnızca küçük bir gradyanı garanti eden @thm:ncvx-
 
 Newton yöntemi $\nabla f(x) = 0$ denklemini çözer ve bir eyer noktası onu bir minimum noktası kadar iyi çözer.
 
-::: proposition prop:ncvx-newton-saddle (Newton yöntemi eyer noktasına yakınsar)
+::: proposition prop:ncvx-newton-saddle (Newton yöntemi eyer noktasına yakınsar) {lean="none: the proof needs a long analysis of the Newton iterates for this function"}
 @eq:ncvx-saddle üzerinde $x^+ = x - \nabla^2 f(x)^{-1} \nabla f(x)$ Newton yöntemi (@def:qnwt-newton-step), $\lvert y_0 \rvert < 1/\sqrt5$ olan her başlangıçtan $(0, 0)$ eyer noktasına yakınsar.
 :::
 

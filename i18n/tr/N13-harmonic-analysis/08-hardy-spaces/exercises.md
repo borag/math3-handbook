@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N13-harmonic-analysis/08-hardy-spaces/exercises.md
-source_hash: "8204095c"
+source_hash: "6c13ac63"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -78,6 +78,9 @@ $N = 1, 10, \dots, 10^6$ için $\lVert Hf_N \rVert_1$'i @alg:hhs-hilbert-l1 ile 
 
 ::: exercise exr:hhs-lean {level=2 lean=true}
 $\mu$ bir ölçü olsun ve $a_1, \dots, a_m$, $\int a_j \, d\mu = 0$ ve $\int |a_j| \, d\mu \le 1$ olan integrallenebilir fonksiyonlar olsun. $\sum_j c_j a_j$'nin integralinin $0$ ve $L^1$'deki normunun en çok $\sum_j |c_j|$ olduğunu Lean'de ispatlayın. Mathlib'de integrallenebilir olmayan bir fonksiyonun integrali $0$'dır. İntegrallenebilir sözcüğü çıkarılabilir mi?
+:::
+
+::: lean exr:hhs-lean
 :::
 
 ## Konuşalım

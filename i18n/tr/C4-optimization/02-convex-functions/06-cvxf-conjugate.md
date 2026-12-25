@@ -1,7 +1,7 @@
 ---
 title: Dışbükey eşlenik
 source: content/C4-optimization/02-convex-functions/06-cvxf-conjugate.md
-source_hash: "edb9299f"
+source_hash: "2da6d3dd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Eşitlik, her $z$ için $\langle y, x \rangle - f(x) \ge \langle y, z \rangle - 
 
 $f^*$'ın eşleniği, *çift eşlenik* $f^{**}$'dır. @eq:cvxf-fenchel-young gereğince her $y$ için $\langle x, y \rangle - f^*(y) \le f(x)$ olur, dolayısıyla $f^{**} \le f$ olur. $f$'nin altında kalan bir afin fonksiyon varsa, $f^{**}$ bu tür bütün fonksiyonların supremumudur. @fig:cvxf-conjugate (b) içindeki çift kuyu için bu, dışbükey zarftır, yani $f$'nin altında kalan en büyük dışbükey fonksiyondur. $[-1, 1]$ üzerinde kuyu $0$'ın üstündedir ve $0$ yatay doğrusu orada en iyi afin alt sınırdır. Epigrafı kapalı bir küme olan fonksiyona *kapalı* denir. Fenchel-Moreau teoremi, $f^{**} = f$ için gerekenin tam da dışbükeylik ve kapalılık olduğunu söyler.
 
-::: theorem thm:cvxf-biconjugate (Fenchel-Moreau)
+::: theorem thm:cvxf-biconjugate (Fenchel-Moreau) {lean="none: Mathlib writes a closed convex function as a supremum of affine maps only when its domain is closed, so the general form needs more work"}
 $f$ has, dışbükey ve kapalı olsun. O zaman $f^{**} = f$ olur.
 :::
 

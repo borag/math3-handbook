@@ -1,7 +1,7 @@
 ---
 title: "Maschke teoremi"
 source: content/A8-representations-of-finite-groups/02-maschke/02-msk-maschke.md
-source_hash: "c52a18c4"
+source_hash: "f58fa3ae"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \rho(h)\,\bar{\pi}\,\rho(h)^{-1} = \frac{1}{|G|} \sum_{g \in G} \rho(hg)\,\pi
 olur, çünkü $g$, $G$'yi tararken $hg$ de tarar. Demek ki $\bar{\pi}$ bir örgüleyen dönüşümdür ve $U = \ker\bar{\pi}$, @prop:rgal-kernel-image gereğince bir alt temsildir. Her $v \in V$, $\bar{\pi}v + (v - \bar{\pi}v)$'dir; birinci parça $W$'de, ikinci parça $U$'dadır ve $\bar{\pi}$, $W$ üzerinde birim dönüşüm olduğundan $W \cap U = 0$ olur. Demek ki $V = W \oplus U$ olur.
 
 Son iddia için $\dim V$ üzerinde tümevarım kullanın. $V = 0$ ise $V$ boş toplamdır. Değilse $W$, sıfırdan farklı alt temsiller arasında boyutu en küçük olan bir alt temsil olsun; bu alt temsil indirgenemezdir. O zaman $\dim U < \dim V$ olmak üzere $V = W \oplus U$ olur ve tümevarımla $U$, indirgenemez alt temsillerin direkt toplamıdır.
+:::
+
+::: lean thm:msk-maschke
 :::
 
 Modüller dilinde bu, A6, @exr:ssm-maschke1899 alıştırmasının verdiği adımdır: bir izdüşümün ortalamasını almak onu $k[G]$-doğrusal yapar. Teorem, A6'nın, bu kitabın Maschke teoremini ispatlayacağı sözünü tutar.
@@ -92,6 +95,9 @@ $\operatorname{char} k$, $|G|$'yi bölmüyorsa $k[G]$ yarı basit bir halkadır.
 
 ::: proof
 Düzenli temsil, kendi üzerinde bir modül olarak $k[G]$'dir ve boyutu sonludur, $|G|$'dir. @thm:msk-maschke gereğince basit alt modüllerin direkt toplamıdır, dolayısıyla $k[G]$ yarı basit bir halkadır (A6, @def:ssm-semisimple-ring). Gerisi A6, @thm:ssm-ring-modules teoremidir.
+:::
+
+::: lean cor:msk-semisimple
 :::
 
 Karakteristik üzerindeki koşul hiçbir grup için kaldırılamaz.

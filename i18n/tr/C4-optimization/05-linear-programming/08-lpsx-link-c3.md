@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: bir pivotun maliyeti"
 source: content/C4-optimization/05-linear-programming/08-lpsx-link-c3.md
-source_hash: "54118ad9"
+source_hash: "e56e3f57"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 $$ A_B x_B = b , \qquad A_B^{\mathsf T} y = c_B , \qquad \bar c_j = c_j - \langle y, A_j \rangle , \qquad A_B d = A_s . $$ {#eq:lpsx-revised}
 Gözden geçirilmiş simpleks yöntemi $B$ tabanını ve $A_B$'nin bir ayrışımını tutar, bu vektörleri gerektiğinde hesaplar. $A_B^{-1} A$ matrisini hiçbir zaman oluşturmaz.
 
-::: algorithm alg:lpsx-revised (Gözden geçirilmiş simpleks yöntemi)
+::: algorithm alg:lpsx-revised (Gözden geçirilmiş simpleks yöntemi) {lean="none: the routine works with floating point factors and a tolerance, and Mathlib has no specification for its output"}
 Girdi: $A$, $b$, $c$, bir olurlu taban $B$, bir pivot kuralı ve bir tolerans $\tau > 0$.
 1. kısmi pivotlamayla $A_B = LU$ ayrışımını yapın
 2. ayrışım çarpanlarıyla $A_B x_B = b$ ve $A_B^{\mathsf T} y = c_B$ sistemlerini çözün

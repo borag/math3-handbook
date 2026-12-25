@@ -1,7 +1,7 @@
 ---
 title: "Brauer'in sayımı"
 source: content/A8-representations-of-finite-groups/11-modular-representations/03-modr-count.md
-source_hash: "34356e17"
+source_hash: "dc14b30e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\mathbb{C}$ üzerinde indirgenemez temsillerin sayısı sınıfların sayısıd
 
 ::: definition def:modr-p-regular (p-düzenli elemanlar)
 $p$ bir asal olsun. $p$, bir $g \in G$ elemanının mertebesini bölmüyorsa $g$'ye **p-düzenli eleman** (p-regular element) denir. Elemanları $p$-düzenli olan bir sınıf da $p$-düzenlidir.
+:::
+
+::: lean def:modr-p-regular
 :::
 
 Her $g$, $g$'nin birbiriyle değişmeli kuvvetlerinin bir $g = g_pg_{p'}$ çarpımıdır; burada $g_p$'nin mertebesi $p$'nin bir kuvvetidir ve $g_{p'}$ $p$-düzenlidir. Gerçekten, $g$'nin mertebesi $p \nmid c$ olmak üzere $p^bc$ olsun ve $up^b + vc = 1$ olan $u, v$ tam sayılarını alın. $g_{p'} = g^{up^b}$ ve $g_p = g^{vc}$ koyun.

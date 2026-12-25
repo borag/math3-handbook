@@ -1,14 +1,14 @@
 ---
 title: "Kökler"
 source: content/T5-local-fields/03-hensels-lemma/04-lhen-roots.md
-source_hash: "2523cbaf"
+source_hash: "72ede4fb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Kökler için, türevin $\mathfrak{m}$'de olabildiği, T2'deki daha güçlü biçim elimizdedir. Bu biçim aynı ispatla her tam cisim üzerinde geçerlidir.
 
-::: proposition prop:lhen-newton (Newton yöntemi)
+::: proposition prop:lhen-newton (Newton yöntemi) {lean="none: Mathlib has the statement only for the p-adic integers"}
 $K$ tam olsun ve $f \in \mathcal{O}[x]$ ile $a \in \mathcal{O}$ için şu geçerli olsun:
 $$ \lvert f(a) \rvert < \lvert f'(a) \rvert^2 . $$ {#eq:lhen-newton}
 O zaman $f(x)$'in $\lvert \xi - a \rvert < \lvert f'(a) \rvert$ olan tam olarak bir $\xi \in \mathcal{O}$ kökü vardır. Bu kök $\lvert \xi - a \rvert = \lvert f(a)/f'(a) \rvert$ ve $\lvert f'(\xi) \rvert = \lvert f'(a) \rvert$ eşitliklerini sağlar. $t = \lvert f(a) \rvert/\lvert f'(a) \rvert^2$ olsun. $a_0 = a$, $a_{n + 1} = a_n - f(a_n)/f'(a_n)$ dizisi tanımlıdır ve $\lvert \xi - a_n \rvert \leq \lvert f'(a) \rvert\,t^{2^n}$ olur.
@@ -54,7 +54,7 @@ Demek ki $\mathbb{Q}_p$, mertebesi $p - 1$ olan birim kökleri, $\mathbb{F}_q((t
 
 ## Kuvvetler
 
-::: proposition prop:lhen-powers ($1$'e yakın elemanlar kuvvettir)
+::: proposition prop:lhen-powers ($1$'e yakın elemanlar kuvvettir) {lean="none: this library has the statement only for the p-adic integers"}
 $K$ tam olsun ve $m \geq 1$, $K$'de $0$ olmayan bir tam sayı olsun. $\lvert u - 1 \rvert < \lvert m \rvert^2$ ise $v^m = u$ ve $\lvert v - 1 \rvert < \lvert m \rvert$ olan tam olarak bir $v \in K$ vardır. Bu eleman $\lvert v - 1 \rvert = \lvert u - 1 \rvert/\lvert m \rvert$ eşitliğini sağlar. Demek ki aşikâr olmayan bir mutlak değer için $m$-inci kuvvetlerin $K^{\times m}$ grubu $K^\times$'te açıktır.
 :::
 

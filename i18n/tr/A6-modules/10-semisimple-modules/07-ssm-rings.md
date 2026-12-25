@@ -1,7 +1,7 @@
 ---
 title: Yarı basit halkalar
 source: content/A6-modules/10-semisimple-modules/07-ssm-rings.md
-source_hash: "6e41b2f8"
+source_hash: "12772ac2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bazı halkalarda her modül yarı basittir. Bir cisim üzerinde bu, her alt uzay
 
 ::: definition def:ssm-semisimple-ring (Yarı basit halka)
 ${}_R R$ sol $R$-modülü yarı basit olduğunda $R$ halkasına **yarı basit halka** (semisimple ring) denir.
+:::
+
+::: lean def:ssm-semisimple-ring
 :::
 
 ::: theorem thm:ssm-ring-modules (Yarı basit bir halka üzerindeki modüller)
@@ -30,7 +33,10 @@ Bir $R$ halkası için aşağıdakiler denktir.
 3'ten 1'e. $L$ bir sol ideal olsun. $R/L$ modülü projektiftir, bu yüzden $0 \to L \to R \to R/L \to 0$ tam dizisi parçalanır (@thm:proj-equivalent). Dolayısıyla $L$'nin $R$ içinde bir tümleyeni vardır ve @thm:ssm-equivalent gereğince $R$ yarı basittir.
 :::
 
-::: corollary cor:ssm-ring-finite (Yarı basit bir halka sonlu bir toplamdır)
+::: lean thm:ssm-ring-modules
+:::
+
+::: corollary cor:ssm-ring-finite (Yarı basit bir halka sonlu bir toplamdır) {lean="none: this library has not stated the finite direct sum and the finite number of simple modules yet"}
 $R$ yarı basit bir halka olsun. O zaman sonlu sayıda basit sol $L_a$ ideali için $R = L_1 \oplus \dots \oplus L_N$ olur. Her basit sol $R$-modülü bir $L_a$'ya izomorftur, bu yüzden $R$'nin izomorfizma farkıyla yalnızca sonlu sayıda basit modülü vardır.
 :::
 
@@ -53,6 +59,9 @@ burada $D_i = \operatorname{End}_R(S_i)$ olur. Bölüm 11 bunu Artin-Wedderburn 
 1. @prop:ssm-matrix-simple ispatında, her $C_j \cong D^n$ basit olmak üzere $M_n(D) = C_1 \oplus \dots \oplus C_n$ olur.
 
 2. $R = R_1 \times \dots \times R_r$ olsun ve $e_i$, $i$. yerinde $1$, diğer yerlerde $0$ olan eleman olsun. O zaman sol modül olarak $R = Re_1 \oplus \dots \oplus Re_r$ olur ve $Re_i = 0 \times \dots \times R_i \times \dots \times 0$ olur. $R$ halkası $Re_i$ üzerinde $R_i$ çarpanı aracılığıyla etki eder, bu yüzden $Re_i$'nin $R$-alt modülleri $R_i$'nin sol idealleridir. $R_i$ yarı basit olduğundan $Re_i$ basit $R$-modüllerinin toplamıdır, dolayısıyla $R$ de öyledir.
+:::
+
+::: lean prop:ssm-matrix-ring
 :::
 
 Yani her sonlu $\prod M_{n_i}(D_i)$ çarpımı yarı basittir. Cisimler yarı basittir. Her $n$ için $\mathbb{Q}[C_n]$ ve kare çarpanı olmayan $n$ için $\mathbb{Z}/n$ de cisimlerin çarpımı olarak yarı basittir. @thm:ssm-ring-modules gereğince bunlar üzerindeki her modül yarı basittir. $\mathbb{Z}/4$ halkası yarı basit değildir (@fig:ssm-simple), $\mathbb{F}_2[C_2]$ de değildir (@prop:ssm-f2-c2).

@@ -1,7 +1,7 @@
 ---
 title: Konfluentlik
 source: content/F7-type-theory/01-untyped-lambda/06-ulc-confluence.md
-source_hash: "0f2d45ca"
+source_hash: "15e3e522"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -221,6 +221,9 @@ $M \to_\eta N_1$ ve $M \to_\eta N_2$ ise $N_1 = N_2$ olur ya da $N_1 \to_\eta P$
 
 ::: proof
 İlk iddia @exr:ulc-eta alıştırmasıdır. Bu iddia, “$M \to_\eta N$ ya da $M = N$” bağıntısının elmas özelliğini taşıdığını söyler. Bu bağıntının sıfır ya da daha fazla adımı $\to_\eta$ bağıntısının sıfır ya da daha fazla adımıyla aynıdır, bu yüzden @lem:ulc-tiling ikinci iddiayı verir.
+:::
+
+::: lean prop:ulc-eta-confluent
 :::
 
 $\to_{\beta\eta}$ bağıntısı da konfluenttir. İspat, $\twoheadrightarrow_\beta$ ile $\twoheadrightarrow_\eta$ bağıntılarının birbiriyle değişmeli olduğunu gösterir, sonra iki konfluent bağıntıyı birleştirir. Bkz. Barendregt [@barendregt1984, Bölüm 3]. Böylece bir terimin en çok bir βη-normal biçimi vardır ve $M =_{\beta\eta} N$ eşitliği ancak ve ancak bir $P$ için $M \twoheadrightarrow_{\beta\eta} P$ ve $N \twoheadrightarrow_{\beta\eta} P$ ise sağlanır.

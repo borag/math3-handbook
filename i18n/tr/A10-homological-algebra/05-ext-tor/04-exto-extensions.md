@@ -1,7 +1,7 @@
 ---
 title: "Genişlemeler"
 source: content/A10-homological-algebra/05-ext-tor/04-exto-extensions.md
-source_hash: "b5699fa6"
+source_hash: "ea42a699"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $\xi$ dizisi, $M = A$ için @eq:exto-ext-long içinde bir $\delta\colon \operato
 
 ::: definition def:exto-class (Bir genişlemenin sınıfı)
 $\xi$ genişlemesinin *sınıfı* $c(\xi) = \delta(1_A) \in \operatorname{Ext}^1(A, B)$'dir.
+:::
+
+::: lean def:exto-class
 :::
 
 Sınıf, ancak ve ancak $1_A$, $\operatorname{Hom}(A, E)$'den geliyorsa, yani $\xi$ parçalanıyorsa $0$'dır. Demek ki $c(\xi)$, bir parçalanmanın önündeki engeldir. Sıradaki lemma onu hesaplar.
@@ -72,6 +75,9 @@ $(b, e, a)$, $A$'nın $B$ ile bir $\xi$ genişlemesinden $A'$'nın $B'$ ile bir 
 
 ::: proof
 Genişlemelerin morfizması, $\operatorname{Hom}(A, -)$'nin uzun tam dizilerinin bir morfizmasını verir. Demek ki $\delta'\colon \operatorname{Hom}(A, A') \to \operatorname{Ext}^1(A, B')$ için $b_\ast\delta(1_A) = \delta'(a)$'dır. $a$ ile bileşke, bir $\operatorname{Hom}(A', -) \to \operatorname{Hom}(A, -)$ doğal dönüşümüdür ve bağlantı morfizmaları onunla değişmelidir. Demek ki $\delta'(a) = \delta'(a^\ast 1_{A'}) = a^\ast c(\xi')$'dir. Son iddialar $a = 1$ ve $b = 1$ durumlarıdır.
+:::
+
+::: lean prop:exto-morphism
 :::
 
 @sec:exto-opening kısmındaki $E$ genişlemesi, $0 \to \mathbb{Z} \xrightarrow{6} \mathbb{Z} \to \mathbb{Z}/6 \to 0$ dizisinin $g$ boyunca geri çekmesidir.

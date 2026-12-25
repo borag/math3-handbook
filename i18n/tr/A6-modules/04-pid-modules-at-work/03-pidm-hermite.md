@@ -1,7 +1,7 @@
 ---
 title: Hermite normal biçimi
 source: content/A6-modules/04-pid-modules-at-work/03-pidm-hermite.md
-source_hash: "28000e2a"
+source_hash: "b1a5525a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $m \times n$ boyutlu bir tam sayı matrisi $H$, bir $r \geq 0$ için şu koşull
 2. $i$ numaralı satırın sıfırdan farklı ilk elemanı, yani pivotu, $j_i$ sütunundadır ve $j_1 < j_2 < \dots < j_r$ olur;
 3. her pivot pozitiftir;
 4. her pivotun üstündeki elemanlar indirgenmiştir: $k < i$ için $0 \leq h_{k j_i} < h_{i j_i}$.
+:::
+
+::: lean def:pidm-hermite-form
 :::
 
 Koşul 1 ve koşul 2 bir basamak yapısı oluşturur, dolayısıyla her pivotun altındaki elemanlar $0$'dır. $r$ tam sayısı $H$'nin rankıdır ve sıfırdan farklı satırlar doğrusal bağımsızdır. $\mathbb{Z}$ üzerinde bir pivot genel olarak satır işlemleriyle $1$ yapılamaz ve koşul 4, “pivotun üstündeki elemanlar $0$'dır” ifadesini “pivota göre kalanlardır” ifadesiyle değiştirir.
@@ -104,7 +107,7 @@ $\mathbb{Z}^3$ içinde aynı sayım üst üçgen matrislerle işler. @exr:pidm-h
 
 Smith normal biçimi doğrusal denklemleri tam sayılarda çözer. $R$ bir esas ideal bölgesi, $A$ onun üzerinde $m \times n$ boyutlu bir matris ve $b \in R^m$ olsun. $Ax = b$ olan tüm $x \in R^n$ vektörlerini arıyoruz.
 
-::: theorem thm:pidm-integer-systems (Bir esas ideal bölgesi üzerinde doğrusal sistemler)
+::: theorem thm:pidm-integer-systems (Bir esas ideal bölgesi üzerinde doğrusal sistemler) {lean="none: this library has not stated the divisibility test and the form of the solutions yet"}
 $D = PAQ$, $A$'nın sıfırdan farklı köşegen elemanları $d_1, \dots, d_r$ olan Smith normal biçimi ve $c = Pb$ olsun.
 
 1. $Ax = b$ sisteminin ancak ve ancak $i \leq r$ için $d_i \mid c_i$ ve $r < i \leq m$ için $c_i = 0$ ise $R^n$ içinde çözümü vardır.

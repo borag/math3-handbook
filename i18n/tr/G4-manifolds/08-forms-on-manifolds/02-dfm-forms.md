@@ -1,7 +1,7 @@
 ---
 title: Manifoldlar üzerinde diferansiyel formlar
 source: content/G4-manifolds/08-forms-on-manifolds/02-dfm-forms.md
-source_hash: "a016d52d"
+source_hash: "f13fea9d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Katsayılar, Jacobi matrisinin $k \times k$ minörleridir ve kesişim üzerinde 
 
 ::: definition def:dfm-k-form (Diferansiyel form)
 $\Lambda^kT^*M$ demetinin pürüzsüz bir $\omega$ kesitine, yani her $p$ noktasında $T_pM$ üzerinde $p$'ye göre pürüzsüz değişen alterne bir $k$-tensör $\omega_p$ veren kesite, derecesi $k$ olan bir **manifold üzerinde diferansiyel form** (differential form on a manifold) ya da $M$ üzerinde bir $k$-form denir. Bir $0$-form, pürüzsüz bir fonksiyondur. $M$ üzerindeki $k$-formların vektör uzayını $\Omega^k(M)$ ile gösteririz.
+:::
+
+::: lean def:dfm-k-form
 :::
 
 Yani bir $k$-form, $k$ mertebeli alterne bir kovaryant tensör alanıdır (@def:tlie-tensor-field). Bir haritada şu biçimdedir:

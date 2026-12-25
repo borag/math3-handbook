@@ -1,7 +1,7 @@
 ---
 title: "Has morfizmalar"
 source: content/G13-schemes/06-separated-and-proper/06-vlc-proper.md
-source_hash: "bdb2d8df"
+source_hash: "7f2f5245"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $f : X \to S$ şemaların bir morfizması olsun.
 2. Ayrılmış, sonlu tipli ve evrensel kapalı ise $f$'ye **has morfizma** (proper morphism) denir. O zaman $X$, *$S$ üzerinde hastır* deriz.
 :::
 
+::: lean def:vlc-proper
+:::
+
 Topolojide sürekli bir dönüşüm, kompakt kümelerin ters görüntüleri kompakt ise [[proper-map|hastır]] (@def:tcpt-proper). Yerel kompakt bir Hausdorff uzayına giden has bir dönüşüm kapalıdır (@prop:tcpt-proper-closed) ve bir taban değişiminden sonra da öyle kalır. Şemalar için tanım bu sonucu tutar ve onu koşul yapar. G7'deki [[complete-variety|tam varyete]] tanımı $X \times Y \to Y$ izdüşümlerinin kapalı olmasını ister. Orada @def:mrat-complete kuazi projektif varyeteleri, @sec:vspc-complete ise bütün varyeteleri ele alır. Bu, taban değişimleri olarak varyetelerle, $S = \operatorname{Spec} k$ durumudur. @exr:vlc-g7 alıştırmasında, bir varyetenin, şeması $k$ üzerinde has ise tam olduğunu gösterirsiniz.
 
 ::: proposition prop:vlc-finite-proper (Sonlu morfizmalar ve afin doğru)
@@ -35,6 +38,9 @@ Topolojide sürekli bir dönüşüm, kompakt kümelerin ters görüntüleri komp
 2. $s \in S$ ve $k = \kappa(s)$ olsun. $\mathbb{A}^n_S \to S$ has ise $\operatorname{Spec} k[y] \to \operatorname{Spec} k \to S$ boyunca taban değişimi kapalıdır. Bu, $\operatorname{Spec} k[x_1, \dots, x_n, y] \to \operatorname{Spec} k[y]$ izdüşümüdür. $V(x_1y - 1)$'in görüntüsü $D(y)$'dir ve bu kapalı değildir.
 :::
 
+::: lean prop:vlc-finite-proper
+:::
+
 Sonlu bir morfizmanın lifleri sonludur, $\mathbb{P}^1_k \to \operatorname{Spec} k$'nin ise sonsuz bir lifi vardır. @sec:vlc-valuative-proper kısmında has olduğunu göreceğiz. Öte yandan kaynağı ve hedefi afin olan has bir morfizma sonludur [@stacksproject2026, Etiket 01WN]. @exr:vlc-proper-affine alıştırmasında bunu bir cisim üzerinde ispatlarsınız. Demek ki bir cisim üzerinde, sonlu tipli ve pozitif boyutlu bir afin şemanın sonsuzda her zaman eksik noktaları vardır.
 
 ::: proposition prop:vlc-proper-rules (Has morfizmalar için kurallar)
@@ -45,6 +51,9 @@ Sonlu bir morfizmanın lifleri sonludur, $\mathbb{P}^1_k \to \operatorname{Spec}
 ::: proof
 1. 1\. madde ayrılmış morfizmalar ve sonlu tipli morfizmalar için geçerlidir (@prop:vlc-separated-rules, @prop:mph-finite-type-permanence). $S$'nin bir açık örtüsü için, $S$'nin bir alt kümesi, her üyedeki parçası orada kapalı ise kapalıdır. Demek ki “evrensel kapalı” hedefte yereldir. Bir taban değişiminin taban değişimi, ilk morfizmanın bir taban değişimidir. Kapalı morfizmaların bir bileşkesi kapalıdır. $g \circ f$'nin taban değişimi, $f$'nin ve $g$'nin taban değişimlerinin bileşkesidir.
 2. @prop:vlc-graph gereğince $u$ morfizması, bir kapalı daldırma ile ardından $X \to S$'nin bir taban değişimidir. İkisi de hastır.
+:::
+
+::: lean prop:vlc-proper-rules
 :::
 
 ::: proposition prop:vlc-image (Has şemaların görüntüleri) {lean="none: the proof is long and is left to a later pass"}

@@ -1,7 +1,7 @@
 ---
 title: "Dört diferansiyel"
 source: content/G6-riemann-surfaces/03-forms-on-surfaces/01-sdf-examples.md
-source_hash: "3015544f"
+source_hash: "ece699d3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,15 +18,12 @@ Kısım 3.3 bunu G4'ün formlarıyla kesinleştirir. $dz/dw$ çarpanı holomorft
 
 $\Lambda \subset \mathbb{C}$ bir kafes olsun. $\mathbb{C}/\Lambda$'nın haritaları bölüm dönüşümünün yerel tersleridir ve bunların ikisinin farkı, kesişimin her bağlantılı parçası üzerinde sabit bir $\lambda \in \Lambda$'dır (@ex:rsurf-torus). $d(z + \lambda) = dz$ olduğundan $dz$ ifadesi bu haritaların hepsinde aynıdır.
 
-::: proposition prop:sdf-torus-dz (Bir simit üzerindeki $dz$ diferansiyeli)
+::: proposition prop:sdf-torus-dz (Bir simit üzerindeki $dz$ diferansiyeli) {lean="none: this library has only the lattice, not the torus as a complex manifold"}
 $\mathbb{C}$ üzerindeki $dz$ diferansiyeli $\mathbb{C}/\Lambda$ üzerinde sıfırı ve kutbu olmayan bir diferansiyele iner. $\mathbb{C}/\Lambda$ üzerinde kutbu olmayan her diferansiyel, bir $c \in \mathbb{C}$ sabiti için $c \, dz$'dir.
 :::
 
 ::: proof
 Birinci iddia yukarıdaki gözlemdir. $\omega$, kutbu olmayan bir diferansiyel olsun. Simidin haritalarında $\omega = f \, dz$'dir ve $dz/dw = 1$ ile @eq:sdf-substitution, $f$ fonksiyonlarının kesişimlerde uyuştuğunu söyler. Demek ki $f$, $\mathbb{C}/\Lambda$ üzerinde holomorf bir fonksiyondur ve @thm:rsurf-compact-constant gereğince sabittir.
-:::
-
-::: lean prop:sdf-torus-dz
 :::
 
 Küre üzerinde aynı ifade başka türlü davranır.

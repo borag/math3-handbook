@@ -1,7 +1,7 @@
 ---
 title: Dışbükey bir küme üzerinde minimizasyon
 source: content/C4-optimization/03-optimality-kkt/03-kkt-convex-set.md
-source_hash: "a72e0fdd"
+source_hash: "6a78f33c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Bu, Bölüm 2'deki @eq:cvxf-normal-cone kümesidir; orada gösterge fonksiyonunu
 Bir beşgenin normal konileri, bulundukları noktalarda çizilmiştir. Bir kenarın iç noktasında koni, kenarın dış normali boyunca uzanan ışındır. Bir köşede, orada birleşen iki kenarın normalleri arasındaki renkli kamadır. Kamalar ve kenarların ışınlarının taradığı şeritler beşgenin dışındaki düzlemi örter, çünkü dışarıdaki her $z$ noktası, $x = P_C(z)$ izdüşümü için $x + N_C(x)$ içindedir.
 :::
 
-::: proposition prop:kkt-normal-cone-examples (Üç normal koni)
+::: proposition prop:kkt-normal-cone-examples (Üç normal koni) {lean="none: the three computations of normal cones are not in Mathlib and need long coordinate arguments"}
 1. $l_i < u_i$ olmak üzere $C = \{ x : l \le x \le u \}$ kutusu için, bir $g$ vektörü ancak ve ancak $x_i = l_i$ olan yerlerde $g_i \le 0$, $x_i = u_i$ olan yerlerde $g_i \ge 0$ ve $l_i < x_i < u_i$ olan yerlerde $g_i = 0$ ise $N_C(x)$ içindedir.
 2. $C = \{ x : \lVert x \rVert \le r \}$ yuvarı ve $\lVert x \rVert = r$ için $N_C(x) = \{ s x : s \ge 0 \}$'dır.
 3. $\Delta_n$ standart simpleksi için, bir $g$ vektörü ancak ve ancak $x_i > 0$ olan yerlerde $g_i = s$ ve $x_i = 0$ olan yerlerde $g_i \le s$ olacak biçimde bir $s$ sayısı varsa $N_{\Delta_n}(x)$ içindedir.

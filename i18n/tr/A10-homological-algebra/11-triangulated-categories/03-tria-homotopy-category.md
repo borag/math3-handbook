@@ -1,7 +1,7 @@
 ---
 title: "Homotopi kategorisi üçgenlenmiştir"
 source: content/A10-homological-algebra/11-triangulated-categories/03-tria-homotopy-category.md
-source_hash: "22548d59"
+source_hash: "ec6eaebb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ $$ \begin{aligned} (dH + Hd)(x', y', x, z) &= (dx,\ -ux,\ x,\ 0) + (x' - dx,\ 0,
 Demek ki $\psi$ bir homotopi denkliğidir. Son olarak $\psi\iota = g$ ve $\pi\sigma = h$'dir. Dolayısıyla $(1, 1, \psi)$, $\mathsf{K}(\mathcal{A})$'da $f$'nin koni üçgeninden $(f, g, h)$'ye bir izomorfizmadır.
 
 Sınırlı komplekslerin bir konisi aynı yandan sınırlıdır, dolayısıyla ispat üç alt kategori için de geçerlidir.
+:::
+
+::: lean thm:tria-homotopy-category
 :::
 
 Sekizyüzlü, kompleksler için tam anlamıyla sağlanan eşitliklerle geçerlidir. Yalnızca son adım bir homotopi gerektirir.

@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N13-harmonic-analysis/04-singular-integrals/exercises.md
-source_hash: "e09b5cfb"
+source_hash: "75b2eb6a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -80,6 +80,9 @@ Simit üzerinde $s = \sin^2 \pi x_1 + \sin^2 \pi x_2$ olsun. $f_\varepsilon$, $(
 
 ::: exercise exr:hcz-lean {level=3 lean=true}
 $a_j \ge 0$ rasyonel sayılarından bir tablo verilmiştir. Lean'de, uzunluğu $2^m$ olan bir bloğun içinde, ortalaması $\alpha$'nın üstünde olan en büyük dyadik blokları bulan özyinelemeli bir fonksiyon yazın. Her ortalamanın $\alpha$'nın üstünde olduğunu, bloğun tümü üzerindeki ortalama en çok $\alpha$ ise en çok $2\alpha$ olduğunu ve blokların dışında $a_j \le \alpha$ olduğunu ispatlayın. Onu @ex:hcz-one-cube üzerinde test edin.
+:::
+
+::: lean exr:hcz-lean
 :::
 
 ## Konuşalım

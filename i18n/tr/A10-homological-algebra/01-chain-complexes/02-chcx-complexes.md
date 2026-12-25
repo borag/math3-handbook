@@ -1,7 +1,7 @@
 ---
 title: "Bir Abel kategorisinde kompleksler"
 source: content/A10-homological-algebra/01-chain-complexes/02-chcx-complexes.md
-source_hash: "32920b73"
+source_hash: "69257e85"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu kitapta $\mathcal{A}$ bir Abel kategorisidir; örneğin bir halka üzerindeki
 
 ::: definition def:chcx-complex (Kompleks ve komplekslerin morfizması)
 $\mathcal{A}$ bir [[additive-category|toplamsal kategori]] olsun. $\mathcal{A}$'da bir $C$ **kozincir kompleksi** (cochain complex), bütün $i \in \mathbb{Z}$ için $C^i$ nesnelerinden ve $d^i\colon C^i \to C^{i+1}$ morfizmalarından oluşan, her $i$ için $d^{i+1} d^i = 0$ olan bir ailedir. $d^i$'ler *diferansiyellerdir*. Bir $f\colon A \to B$ **komplekslerin morfizması** (morphism of complexes), her $i$ için $f^{i+1} d_A^i = d_B^i f^i$ olan $f^i\colon A^i \to B^i$ morfizmalarından oluşan bir ailedir. $\mathcal{A}$'daki kompleksler ve morfizmaları bir $\mathsf{Ch}(\mathcal{A})$ kategorisi oluşturur.
+:::
+
+::: lean def:chcx-complex
 :::
 
 Her diferansiyel için $d$ yazarız; o zaman iki koşul $d^2 = 0$ ve $fd = df$ diye okunur. Dereceler önemli olduğunda $C$ yerine $C^\bullet$ yazarız. Diferansiyel dereceyi $1$ artırır. A6'daki gibi bir zincir kompleksinde $d_i\colon C_i \to C_{i-1}$ vardır ve bu, dereceyi azaltır. Onu şu kuralla bir kozincir kompleksi olarak okuruz:
@@ -26,6 +29,9 @@ Bir kompleks, yeterince küçük bütün $i$'ler için $C^i = 0$ ise *alttan sı
 $C$ bir Abel kategorisinde bir kompleks olsun. $i$ derecesindeki *koçevrimler* ve *kosınırlar*, $C^i$'nin şu alt nesneleridir:
 $$ Z^i(C) = \ker d^i, \qquad B^i(C) = \operatorname{im} d^{i-1} $$
 $d^i d^{i-1} = 0$ olduğundan $B^i(C) \subseteq Z^i(C)$'dir. $C$'nin $i$ derecesindeki *kohomolojisi* $H^i(C) = Z^i(C)/B^i(C)$'dir. Her $i$ için $H^i(C) = 0$ ise $C$ kompleksine **asiklik kompleks** (acyclic complex) denir.
+:::
+
+::: lean def:chcx-cohomology
 :::
 
 Demek ki $C$, ancak ve ancak bir tam dizi ise asikliktir. Bir zincir kompleksi için $H_i(C) = H^{-i}(C)$'dir. Bir $f\colon A \to B$ morfizması $Z^i(A)$'yı $Z^i(B)$'nin içine ve $B^i(A)$'yı $B^i(B)$'nin içine gönderir. Demek ki $H^i(f)\colon H^i(A) \to H^i(B)$'yi indükler ve $H^i$ bir $\mathsf{Ch}(\mathcal{A}) \to \mathcal{A}$ toplamsal funktörüdür. @fig:chcx-anatomy parçaların birbirinin içinde nasıl durduğunu gösterir. Onları şu kısa tam diziler birleştirir:
@@ -53,6 +59,9 @@ $\mathcal{A}$ bir Abel kategorisi olsun. O zaman $\mathsf{Ch}(\mathcal{A})$ bir 
 Morfizmalar her derecede toplanır ve biçarpımın terimleri $A^i \oplus B^i$'dir. $f\colon A \to B$ bir morfizma ve $k^i\colon K^i \to A^i$, $f^i$'nin bir çekirdeği olsun. O zaman $f^{i+1} d k^i = d f^i k^i = 0$'dır, dolayısıyla $k^{i+1} d_K = d k^i$ olan biricik bir $d_K\colon K^i \to K^{i+1}$ vardır. $k\, d_K d_K = d^2 k = 0$ ve $k$ her derecede mono olduğundan $K$ bir komplekstir. $fh = 0$ olan bir $h\colon X \to A$ morfizması her derecede tek bir $u^i\colon X^i \to K^i$ üzerinden çarpanlara ayrılır. $k$ mono olduğundan $u^i$'ler diferansiyellerle değişmelidir. Demek ki $K$, $f$'nin bir çekirdeğidir. Dual argüman koçekirdekleri verir.
 
 $f$, $\mathsf{Ch}(\mathcal{A})$'da mono ise çekirdeği $0$'dır; dolayısıyla her $f^i$ monodur ve $f^i$, koçekirdeğinin çekirdeğidir. İkisi de her derecede ayrı ayrı alındığından $f$, koçekirdeğinin çekirdeğidir. Bir epi için bunun duali geçerlidir. Demek ki $\mathsf{Ch}(\mathcal{A})$ bir Abel kategorisidir. Görüntüler koçekirdeklerin çekirdekleridir, dolayısıyla onlar da her derecede ayrı ayrı alınır ve tamlık, bir görüntüyü bir çekirdekle karşılaştırır.
+:::
+
+::: lean prop:chcx-abelian
 :::
 
 ## Euler karakteristiği ve hesap

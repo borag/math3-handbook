@@ -1,7 +1,7 @@
 ---
 title: "Darboux teoremi"
 source: content/C8-classical-mechanics/08-canonical-transformations/05-cano-darboux.md
-source_hash: "8a8402e9"
+source_hash: "e612aadd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \omega_z(e_i, e_j) = 0 , \qquad \omega_z(f_i, f_j) = 0 , \qquad \omega_z(e_i,
 $f$, açık bir $U \subseteq \mathbb{R}^2$ kümesi üzerinde sıfırı olmayan pürüzsüz bir fonksiyon ve $\sigma = f\,dx \wedge dy$ olsun. Açık $R = (x_0 - a, x_0 + a) \times (y_0 - b, y_0 + b)$ dikdörtgeni $U$'nun içinde olsun. O zaman
 $$ X = x , \qquad Y(x, y) = \int_{y_0}^yf(x, s)\,ds $$ {#eq:cano-darboux-planar}
 $R$ üzerinde kanonik koordinatlardır: $(X, Y)$ dönüşümü $R$'den açık bir küme üzerine bir difeomorfizmadır ve $dX \wedge dY = \sigma$'dır.
+:::
+
+::: lean prop:cano-darboux-planar
 :::
 
 Bunu @exr:cano-darboux-planar alıştırmasında ispatlarsınız. İntegral $R$'de kalır; bir dikdörtgen almamızın nedeni budur. Genel bir $U$'da $(x, y_0)$'dan $(x, y)$'ye giden düşey doğru parçası $U$'dan çıkabilir.

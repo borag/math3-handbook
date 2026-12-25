@@ -1,7 +1,7 @@
 ---
 title: Stone-Čech kompaktlaştırması
 source: content/F6-category-theory/07-adjoint-functor-theorems/05-aft-stone-cech.md
-source_hash: "c0a8c33a"
+source_hash: "8d1c8988"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $Y$, [[dense-subset|yoğun alt kümesi]] $D$ olan bir Hausdorff uzayı olsun. O 
 $y \in Y$ için $\tau(y) = \{ U \cap D : U \text{ açık}, \ y \in U \}$ olsun; bu, $D$'nin alt kümelerinden oluşan bir kümedir. Yani $\tau$ bir $Y \to \mathcal{P}(\mathcal{P}(D))$ fonksiyonudur ve $\tau$'nun birebir olduğunu göstermek yeterlidir.
 
 $y \ne z$ olsun ve $U \ni y$ ile $V \ni z$ ayrık açık kümeler olsun. O zaman $U \cap D \in \tau(y)$ olur. $U \cap D \in \tau(z)$ olduğunu varsayalım; yani $z$'yi içeren bir $W$ açık kümesi için $U \cap D = W \cap D$ olsun. $W \cap V$ açık kümesi $z$'yi içerir, bu yüzden yoğun $D$ kümesiyle bir $d$ noktasında kesişir. O zaman $d \in W \cap D = U \cap D$ olur, yani $d \in U \cap V$ olur ve bu küme boştur. Demek ki $U \cap D \notin \tau(z)$ ve $\tau(y) \ne \tau(z)$.
+:::
+
+::: lean lem:aft-dense-bound
 :::
 
 Hausdorff koşulu gereklidir. Herhangi büyüklükte aşikâr bir $Y$ uzayında her $y \in Y$ için $\{y\}$ yoğun bir alt kümedir ve $\tau$ sabittir. @fig:aft-stone-cech içindeki resmin arkasındaki program, bu türden en küçük başarısızlıkları bulur: $2$ noktalı aşikâr uzay ve açık kümeleri $\varnothing$, $\{1\}$, $\{0, 1\}$ olan, $D = \{1\}$ alınan Sierpiński uzayı $\{0, 1\}$.

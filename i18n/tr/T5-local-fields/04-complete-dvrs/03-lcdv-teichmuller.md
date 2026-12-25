@@ -1,7 +1,7 @@
 ---
 title: "Teichmüller temsilcileri"
 source: content/T5-local-fields/04-complete-dvrs/03-lcdv-teichmuller.md
-source_hash: "baa2fd6b"
+source_hash: "f2a0e13b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $k$'nin karakteristiği $p > 0$ olsun ve $x, y \in \mathcal{O}_K$, bir $n \geq 1
 
 ::: proof
 $s = 1$ durumunu ele almak yeterlidir. $x = y + \pi^nz$ yazın. $x^p$ için binom formülünde, $1 \leq i \leq p - 1$ olmak üzere $(\pi^nz)^i$ içeren terimlerin $p$'ye bölünen bir katsayısı vardır, dolayısıyla bunlar $\pi^{n + 1}$'e bölünür. Son terim $\pi^{pn}$'ye bölünür ve $pn \geq n + 1$'dir.
+:::
+
+::: lean lem:lcdv-congruence
 :::
 
 Bir $b \in k$ elemanının iki yükseltmesi farklıysa bunların $p^n$-inci kuvvetleri birbirine yakındır. Bu, yükseltmenin seçimini ortadan kaldırır. Bedeli, sınıfın da $p^n$-inci kuvvetinin alınmasıdır, dolayısıyla $k$'deki bir $p^n$-inci kökten başlamamız gerekir. Karakteristiği $p$ olan bir $k$ cismi, ancak ve ancak her $a \in k$'nin $k$'de bir $p$-inci kökü varsa [[perfect-field|mükemmeldir]]. Kök biriciktir ve $p^n$-inci kök için $a^{1/p^n}$ yazıyoruz. Her sonlu cisim mükemmeldir.
@@ -38,6 +41,9 @@ $y_n$, $b^{1/p^n}$'nin sınıfındaysa $x_ny_n$, $(ab)^{1/p^n}$'nin sınıfında
 $s: k \to \mathcal{O}_K$, 1. maddedeki gibi bir dönüşüm olsun. O zaman $s(a) = s(a^{1/p^n})^{p^n}$'dir ve $s(a^{1/p^n})$, $x_n$ için olanaklı bir seçimdir. Demek ki bütün $n$'ler için $s(a) \equiv [a] \pmod{\pi^{n + 1}}$ ve $s(a) = [a]$ olur.
 
 Madde 3 için, $[a] = [a^{1/p^n}]^{p^n}$'dir. Tersine, her $n$ için $y_n \in \mathcal{O}_K$ ile $x = y_n^{p^n}$ olsun ve $a$, $x$'in sınıfı olsun. O zaman $y_n$, $a^{1/p^n}$'nin sınıfındadır. Madde 2 gereğince sabit $x$ dizisinin limiti $[a]$'dır.
+:::
+
+::: lean thm:lcdv-teichmuller
 :::
 
 $[a]$ elemanına $a$'nın **Teichmüller temsilcisi** (Teichmüller representative) denir. $[0] = 0$ ve $[1] = 1$'dir. Demek ki $[a]$ elemanları, $0$'ı içeren bir temsilciler kümesidir ve @thm:lcmp-expansion uygulanır: her $x \in \mathcal{O}_K$ şu biçimde bir toplamdır:

@@ -1,7 +1,7 @@
 ---
 title: Devirli grupların grup cebirleri
 source: content/A6-modules/10-semisimple-modules/05-ssm-cyclic.md
-source_hash: "41152a0a"
+source_hash: "67c98fe8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $C_n = \langle g \rangle$, $n$ mertebeli devirli grup ve $k$ bir cisim olsun. Bölüm 1'e göre $k[C_n] \cong k[x]/(x^n - 1)$ ve $g \mapsto x$ olur (@def:lmod-group-algebra). Bir $k[C_n]$-modülü, $g$'nin etkisi olan bir $A$ operatörüyle birlikte bir $V$ vektör uzayıdır ve $A^n = I$ sağlanır (@prop:lmod-group-action). Alt modülleri, $A$-değişmez alt uzaylardır. Bu yüzden operatörlerle ilgili sonuçlar burada da geçerlidir.
 
-::: theorem thm:ssm-cyclic-group (Devirli bir grubun grup cebiri)
+::: theorem thm:ssm-cyclic-group (Devirli bir grubun grup cebiri) {lean="none: this library has only one direction of part 1, and not the splitting over the rational numbers"}
 $k$ bir cisim ve $n \geq 1$ olsun.
 
 1. $k[C_n]$, ancak ve ancak $\operatorname{char} k$ sayısı $n$'yi bölmüyorsa kendi üzerinde yarı basit bir modüldür.

@@ -1,7 +1,7 @@
 ---
 title: Zayıf başlangıç kümelerinden başlangıç nesneleri
 source: content/F6-category-theory/07-adjoint-functor-theorems/02-aft-initial.md
-source_hash: "1152bc19"
+source_hash: "550805a2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -81,6 +81,9 @@ Bir ön sıralamada her endomorfizma bir birim morfizmadır, bu yüzden @thm:aft
 3. $m$, $W$ kümesinin en büyük alt sınırı olsun; yoksa durun
 4. bir $x \in P$ için $m \not\le x$ ise durun
 5. $m$ döndürün
+:::
+
+::: lean alg:aft-initial
 :::
 
 $W$ zayıf başlangıç ise ve $m$ varsa, her $x$ bir $w \in W$ elemanının, dolayısıyla $m$ elemanının üstündedir. Bu yüzden adım 4 hiçbir zaman durdurmaz ama program onu kontrol eder. Adım 2, $O(|P| \, |W|)$ karşılaştırma yapar ve `Meet` fonksiyonu $O(|P| \, |W|)$ karşılaştırma daha yapar. Döngü şöyledir.

@@ -1,7 +1,7 @@
 ---
 title: Lie parantezi
 source: content/G4-manifolds/05-vector-fields-flows/06-vff-bracket.md
-source_hash: "8552664a"
+source_hash: "316b8c04"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $$ X(Yf) = \frac{\partial}{\partial x}\Big( x \frac{\partial f}{\partial y} \Big
 ::: definition def:vff-lie-bracket (Lie parantezi)
 $X$ ve $Y$, $M$ üzerinde pürüzsüz vektör alanları olsun. $C^\infty(M)$ üzerinde şöyle verilen $[X, Y]$ operatörüne bunların **Lie parantezi** (Lie bracket) denir:
 $$ [X, Y] f = X(Yf) - Y(Xf) . $$ {#eq:vff-bracket}
+:::
+
+::: lean def:vff-lie-bracket
 :::
 
 $[X, Y]$ operatörü doğrusaldır ve çarpım kuralına uyar: $X(Y(fg)) - Y(X(fg))$ açıldığında, her çarpanda bir türev bulunan terimler ikişer ikişer birbirini götürür; @exr:vff-bracket-derivation alıştırması bunu kontrol etmenizi ister. Böylece @prop:vff-derivation gereğince $[X, Y]$ pürüzsüz bir vektör alanıdır, bu alana $X$ ve $Y$ **vektör alanlarının Lie parantezi** denir. Bir noktada $[X, Y]_p f = X_p(Yf) - Y_p(Xf)$ olur.
@@ -48,6 +51,9 @@ $$ YZXh - YXZh - ZXYh + XZYh , \qquad ZXYh - ZYXh - XYZh + YXZh . $$
 $X$, $Y$, $Z$'nin altı sıralamasının her biri iki kez, her işaretle bir kez görünür. Bu yüzden toplam $0$'dır.
 3. $[fX, gY]$ ifadesini $h$ üzerine uygulayın. Çarpım kuralı gereğince $fX(gYh) = fg \, XYh + f \, (Xg) \, Yh$ ve $gY(fXh) = gf \, YXh + g \, (Yf) \, Xh$ olur. Farkı alın.
 4. @lem:vff-related-functions iki kez uygulanırsa $X_1 X_2 (f \circ F) = X_1 \big( (Y_2 f) \circ F \big) = (Y_1 Y_2 f) \circ F$ olur. $1$ ile $2$'nin yerleri değiştirilmiş aynı ifadeyi çıkarın ve @lem:vff-related-functions lemmasını bir kez daha uygulayın.
+:::
+
+::: lean thm:vff-bracket-jacobi
 :::
 
 Madde 4, bir difeomorfizma için $F_*[X, Y] = [F_*X, F_*Y]$ olduğunu söyler. Demek ki @eq:vff-bracket-coordinates bir harita kullansa da parantez haritadan bağımsızdır. 3. madde, parantezin $C^\infty(M)$ üzerinde doğrusal olmadığını gösterir: $f$ ve $g$'nin türevleri işe karışır. Çarpık simetrik olan ve @eq:vff-jacobi eşitliğine uyan çift doğrusal bir çarpımı olan bir vektör uzayına Lie cebiri denir. Böylece $\mathfrak{X}(M)$ parantezle bir Lie cebiridir ve $\dim M \ge 1$ olduğunda sonsuz boyutludur.

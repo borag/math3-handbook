@@ -1,7 +1,7 @@
 ---
 title: Uzunluk
 source: content/A6-modules/09-length-krull-schmidt/04-flen-length.md
-source_hash: "0efcfd78"
+source_hash: "f7ac277c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ B = P_0 \supset \dots \supset P_s = N_0 \supset \dots \supset N_r = 0 $$
 $B$'nin bir bileşim serisidir ve uzunluğu $s + r = \ell(C) + \ell(A)$'dır.
 :::
 
+::: lean thm:flen-length-additive
+:::
+
 $B$'nin bileşim çarpanları, $A$'nın ve $C$'nin bileşim çarpanlarının birleşimidir. Bundan üç kural çıkar.
 
 ::: corollary cor:flen-length-rules (Uzunluk için kurallar)
@@ -33,6 +36,9 @@ $M$ ve $N$ sonlu uzunluklu olsun.
 
 ::: proof
 Madde 1, $0 \to M \to M \oplus N \to N \to 0$ için @eq:flen-additive eşitliğidir. 2. maddede $\ell(M/N) = 0$ olduğundan $M/N = 0$. 3. madde için $0 \to \ker f \to M \to f(M) \to 0$ dizisi $\ell(M) = \ell(\ker f) + \ell(f(M))$ verir. $f$ birebir ise $\ell(f(M)) = \ell(M)$ olur ve 2. madde gereğince $f(M) = M$. $f$ örten ise $\ell(\ker f) = 0$ olur, yani $\ker f = 0$.
+:::
+
+::: lean cor:flen-length-rules
 :::
 
 Madde 3, $\mathbb{Z}$ için bozulur: 2 ile çarpma birebirdir ama örten değildir. $\mathbb{Z}(p^\infty)$ içinde $p$ ile çarpma, grup bölünebilir olduğundan örtendir ama birebir değildir.
@@ -99,6 +105,9 @@ $D$ bir bölme halkası olsun.
 
 ::: proof
 $D$'nin $L \neq 0$ olan bir sol ideali, $d \neq 0$ olan bir $d$ içerir; dolayısıyla $d^{-1}d = 1$ de içerir ve $L = D$ olur. Bu, 1. maddedir. 2. madde, @cor:flen-length-rules sonucunun 1. maddesinden ve @thm:flen-jordan-holder teoreminin 2. maddesinden çıkar.
+:::
+
+::: lean prop:flen-vector-space
 :::
 
 Yani $D$ üzerinde bir uzayın boyutu, cisimlerde olduğu gibi, onun uzunluğudur. Bu, @thm:lmod-ibn-division teoreminin gösterdiği gibi, bir bölme halkasının değişmez taban sayısına sahip olduğunu bir kez daha verir.

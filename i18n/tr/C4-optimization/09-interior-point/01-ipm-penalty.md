@@ -1,7 +1,7 @@
 ---
 title: Karesel ceza yöntemi
 source: content/C4-optimization/09-interior-point/01-ipm-penalty.md
-source_hash: "0b1dd82b"
+source_hash: "e01d696c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $$ P_\rho(x) = f(x) + \frac{\rho}{2} \lVert h(x) \rVert^2 . $$ {#eq:ipm-penalty}
 Artan bir $\rho$ değerleri dizisi için $P_\rho$ fonksiyonunu, her seferinde bir önceki minimum noktasından başlayarak minimize eden yönteme **karesel ceza yöntemi** (quadratic penalty method) denir. Bir $g_i(x) \le 0$ eşitsizliği $\frac{\rho}{2} \max(0, g_i(x))^2$ terimini ekler.
 :::
 
-::: algorithm alg:ipm-penalty (Karesel ceza yöntemi)
+::: algorithm alg:ipm-penalty (Karesel ceza yöntemi) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Girdi: türevleriyle birlikte $f$ ve $h$, bir başlangıç noktası $x_0$, bir ilk ceza $\rho_0 > 0$, bir $\kappa > 1$ çarpanı ve $N$ tur sayısı.
 1. $x = x_0$ ve $\rho = \rho_0$ olsun
 2. $k = 0, 1, \dots, N - 1$ için:
@@ -32,7 +32,7 @@ $x^2 + y^2$ fonksiyonunun $x + y = 1$ kısıtıyla ceza fonksiyonunun, $\rho = 1
 
 ## Yakınsama
 
-::: theorem thm:ipm-penalty-convergence (Ceza yönteminin yakınsaması)
+::: theorem thm:ipm-penalty-convergence (Ceza yönteminin yakınsaması) {lean="none: Mathlib has no convergence results for penalty methods, and the proof of all three parts is long"}
 $f$ ve $h$ sürekli olsun ve $x^*$, $\{ h = 0 \}$ kümesinde $f$ fonksiyonunun bir global minimum noktası olsun. $0 < \rho_0 < \rho_1 < \dots$ ve $\rho_k \to \infty$ olsun, $x_k$ da $P_{\rho_k}$ fonksiyonunun bir global minimum noktası olsun.
 1. $P_{\rho_k}(x_k)$ ve $f(x_k)$ değerleri $k$ arttıkça artar, en çok $f(x^*)$ kadardır ve $\lVert h(x_k) \rVert$ azalır.
 2. $(x_k)$ dizisinin her yığılma noktası, $\{ h = 0 \}$ kümesinde $f$ fonksiyonunun bir global minimum noktasıdır.
@@ -46,7 +46,7 @@ $f$ ve $h$ sürekli olsun ve $x^*$, $\{ h = 0 \}$ kümesinde $f$ fonksiyonunun b
 
 Uygulamada $x_k$ bir global minimum noktası değil, bir durağan noktadır. O zaman @alg:ipm-penalty algoritmasının 4. adımındaki kestirim çarpanları verir.
 
-::: proposition prop:ipm-penalty-multiplier (Ceza, çarpanları kestirir)
+::: proposition prop:ipm-penalty-multiplier (Ceza, çarpanları kestirir) {lean="none: the limit of the multipliers needs a long argument with the rank of the Jacobian matrix"}
 $f$ ve $h$ fonksiyonları $C^1$ sınıfından olsun ve $h$'nin Jacobi matrisi $J(x)$ olsun. $\rho_k \to \infty$, $\nabla P_{\rho_k}(x_k) = 0$ ve $x_k \to \bar x$ olsun; burada $J(\bar x)$ matrisinin rankı $p$'dir. O zaman $\nu_k = \rho_k h(x_k)$ bir $\nu^*$ vektörüne yakınsar ve şunlar sağlanır:
 $$ h(\bar x) = 0 , \qquad \nabla f(\bar x) + J(\bar x)^{\mathsf T} \nu^* = 0 . $$
 :::
@@ -59,7 +59,7 @@ Gradyan denkleminin limiti $\nabla f(\bar x) + J(\bar x)^{\mathsf T} \nu^* = 0$ 
 
 Demek ki $\bar x$ noktası @eq:kkt-conditions koşullarını $\nu^*$ çarpanıyla sağlar ve $h(x_k)$ yaklaşık $\nu^* / \rho_k$ kadardır. Kısıtı $\varepsilon$ toleransıyla sağlamak için yöntemin $\lVert \nu^* \rVert / \varepsilon$ mertebesinde bir $\rho$ değerine ihtiyacı vardır. Büyük bir $\rho$'nun bedeli vardır.
 
-::: proposition prop:ipm-penalty-conditioning (Büyük cezalar kötü koşullanma verir)
+::: proposition prop:ipm-penalty-conditioning (Büyük cezalar kötü koşullanma verir) {lean="none: the eigenvalue bounds need spectral theory of symmetric matrices in a form that is long to use"}
 $H$ simetrik bir $n \times n$ matris olsun, $J$ rankı $p < n$ ve en küçük tekil değeri $s_p > 0$ olan $p \times n$ bir matris olsun ve $\rho > 0$ olsun. $\lambda_1 \ge \dots \ge \lambda_n$, $H + \rho J^{\mathsf T} J$ matrisinin özdeğerleri olsun. O zaman $\lambda_p \ge \rho s_p^2 - \lVert H \rVert$ olur ve $\lambda_{p+1}, \dots, \lambda_n$ değerleri $[-\lVert H \rVert, \lVert H \rVert]$ aralığındadır.
 :::
 

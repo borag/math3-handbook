@@ -1,7 +1,7 @@
 ---
 title: "TQ üzerinde Lagranjiyen sistemler"
 source: content/C8-classical-mechanics/02-lagrangian-mechanics/04-lagm-tq.md
-source_hash: "d9b51554"
+source_hash: "e7770b92"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -77,9 +77,6 @@ burada $a = (a^i)$, $\sum_j W_{ij}a^j = \partial L/\partial q^i - \sum_j (\parti
 İki doğal haritada $L(q, v) = \tilde{L}(\tau(q), D\tau(q)v)$'dir, dolayısıyla $W = D\tau^{\mathsf T}\,\tilde{W}\,D\tau$'dur ve varsayım haritaya bağlı değildir. Cramer kuralı gereğince $a(q, v)$ pürüzsüzdür. Demek ki @eq:lagm-second-order her doğal haritanın tanım kümesinde pürüzsüz bir alan tanımlar. Bu alanın integral eğrileri $(q^i)' = v^i$ ve $(v^i)' = a^i(q, v)$'yi sağlar. Birinci denklemler eğrinin $q(t)$'nin yükseltmesi olduğunu söyler, ikinciler ise @eq:lagm-expanded denklemleridir. Demek ki haritadaki integral eğrileri, haritadaki hareketlerin yükseltmeleridir.
 
 İki doğal harita $(p, v)$'yi içersin. $\gamma$, birinci haritada $(p, v)$'den geçen hareket olsun. @thm:lagm-coordinate-free gereğince ikinci haritada da bir harekettir. Demek ki yükseltmesi her iki alanın da bir integral eğrisidir ve $(p, v)$'de ikisinin de değeri $\frac{d}{dt}(\gamma, \gamma')$'dür. Alanlar ortak tanım kümesinde aynıdır ve birlikte $TQ$ üzerinde bir $Z$ alanı oluşturur. Bu alan biriciktir, çünkü her noktadan geçen integral eğrisi bellidir. Son ifade, $Z$ için @thm:vff-integral-curves teoremidir.
-:::
-
-::: lean prop:lagm-second-order-field
 :::
 
 @eq:lagm-second-order biçimindeki bir alan ikinci mertebeden bir vektör alanıdır: $(p, v)$'de $Q$'ya izdüşümü $v$'dir. Bir doğal sistem için $W = (g_{ij})$ pozitif tanımlıdır, dolayısıyla önerme geçerlidir. O zaman başlangıçtaki konum ve hız vektörü hareketi belirler. Çift sarkaç için

@@ -1,7 +1,7 @@
 ---
 title: Simetrik polinomlar
 source: content/A5-galois-theory/02-splitting-fields/07-splf-symmetric.md
-source_hash: "f6220216"
+source_hash: "b630643f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ (\pi p)(x_1, \dots, x_n) = p(x_{\pi(1)}, \dots, x_{\pi(n)}) . $$
 Her $\pi \in S_n$ için $\pi p = p$ ise $p \in R[x_1, \dots, x_n]$ polinomuna **simetrik polinom** (symmetric polynomial) denir. Şu polinomlara **temel simetrik polinom**lar (elementary symmetric polynomials) denir:
 $$ e_k = \sum_{i_1 < i_2 < \dots < i_k} x_{i_1}x_{i_2}\cdots x_{i_k}, \qquad k = 1, \dots, n , $$
 burada $e_0 = 1$ ve $k > n$ için $e_k = 0$ alınır. $k \geq 1$ için $p_k = x_1^k + x_2^k + \dots + x_n^k$ polinomlarına **kuvvet toplamı** (power sums) denir.
+:::
+
+::: lean def:splf-symmetric
 :::
 
 $n = 3$ için, $x, y, z$ değişkenleriyle şunlar bulunur:
@@ -45,6 +48,9 @@ $R[x_1, \dots, x_n]$ içindeki her simetrik $p$ polinomu, katsayıları $R$ içi
 Varlık. $p \neq 0$, toplam derecesi $d$ ve baş terimi $c\,x^a$ olan simetrik bir polinom olsun. 1. olgu gereğince $a_1 \geq \dots \geq a_n$ olur. $b_i = a_i - a_{i+1}$ ile $p' = p - c\,e_1^{b_1}\cdots e_n^{b_n}$ alın. 2. olgu gereğince $p'$ içinde $x^a$ terimi yoktur, dolayısıyla $p'$ sıfırdır ya da baş üssü $a$'dan küçüktür. $p'$ simetriktir ve toplam derecesi en çok $d$'dir, çünkü $e_1^{b_1}\cdots e_n^{b_n}$, $b_1 + 2b_2 + \dots + nb_n = a_1 + \dots + a_n \le d$ dereceli homojen bir polinomdur. Toplam derecesi en çok $d$ olan üslerin sayısı sonludur, bu yüzden adımı tekrarlamak sonlu adımda 0'a ulaşır. Çıkarılan terimleri toplamak, $p$'yi $e_k$'ler cinsinden bir polinom olarak yazar.
 
 Teklik. $q \neq 0$ için $q(e_1, \dots, e_n) \neq 0$ olduğunu göstermek yeterlidir. $q = \sum c_b\,y^b$ olsun. 2. olgu gereğince $b \mapsto (b_1 + \dots + b_n, b_2 + \dots + b_n, \dots, b_n)$ dönüşümü $e^b = e_1^{b_1}\cdots e_n^{b_n}$ çarpımının baş üssüdür ve bu dönüşüm birebirdir. Dolayısıyla $c_b \neq 0$ olan $e^b$ çarpımlarının baş üsleri farklıdır. Bunların en büyüğü yalnızca bir $e^b$ içinde, $c_b \neq 0$ katsayısıyla bulunur ve başka hiçbir terim onu yok etmez.
+:::
+
+::: lean thm:splf-symmetric-fundamental
 :::
 
 İspat bir algoritmadır. @fig:splf-symmetric-reduction bu algoritmayı $x^3 + y^3 + z^3$ üzerinde çalıştırır.
@@ -122,6 +128,9 @@ $$ -tE'(t) \equiv E(t)\,(p_1t + p_2t^2 + \dots + p_mt^m) \pmod{t^{m+1}} . $$
 Sol tarafta $t^m$ katsayısı $-m(-1)^m e_m$ olur. Sağ tarafta bu katsayı $\sum_{k=0}^{m-1}(-1)^k e_k p_{m-k}$ olur. Her şeyi bir tarafa taşımak özdeşliği verir.
 :::
 
+::: lean prop:splf-newton-identities
+:::
+
 $m = 1, 2, 3$ durumları şöyle yazılır:
 $$ p_1 = e_1, \qquad p_2 = e_1p_1 - 2e_2 = e_1^2 - 2e_2, \qquad p_3 = e_1p_2 - e_2p_1 + 3e_3 = e_1^3 - 3e_1e_2 + 3e_3 . $$
 Sonuncusu @ex:splf-sum-cubes ile uyumludur. $m > n$ için son terim 0'dır ve her $p_m$, önceki $n$ tanesinin bir bileşimidir. Tersinden okunduğunda, $R$ içinde $m$'ye bölebildiğimizde, örneğin $\mathbb{Q}$ içinde, özdeşlikler $p_1, \dots, p_m$'den $e_m$'yi verir.
@@ -167,6 +176,9 @@ Doğrudan hesapla $1 + 4 + 9 = 14$, $1 + 8 + 27 = 36$ ve $1 + 16 + 81 = 98$ bulu
 ::: definition def:splf-resultant (Resültant)
 $f = a\prod_{i=1}^m(x - \alpha_i)$ ve $g = b\prod_{j=1}^n(x - \beta_j)$ polinomlarının dereceleri $m, n \geq 1$ olsun ve bütün kökleri bir $L \supseteq K$ cisminde bulunsun. $f$ ile $g$'nin **resültant**ı (resultant) şu ifadedir:
 $$ \operatorname{Res}(f, g) = a^n\prod_{i=1}^m g(\alpha_i) = a^nb^m\prod_{i=1}^m\prod_{j=1}^n(\alpha_i - \beta_j) . $$
+:::
+
+::: lean def:splf-resultant
 :::
 
 $\prod_i g(\alpha_i)$ çarpımı, $\alpha_i$'lerin katsayıları $K$ içinde olan simetrik bir polinomudur. Bu yüzden $f/a$ için uygulanan @cor:splf-symmetric-roots gereğince $\operatorname{Res}(f, g)$, $K$ içindedir. Resültant, ancak ve ancak bir $\alpha_i$ bir $\beta_j$'ye eşitse, yani $f$ ile $g$'nin ortak bir kökü varsa 0 olur. Örneğin $\operatorname{Res}((x - 1)(x - 2), x^2 + 1) = g(1)g(2) = 2 \cdot 5 = 10$.

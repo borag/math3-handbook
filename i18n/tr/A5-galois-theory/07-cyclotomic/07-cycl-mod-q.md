@@ -1,7 +1,7 @@
 ---
 title: Asal sayı modülünde siklotomik polinomlar
 source: content/A5-galois-theory/07-cyclotomic/07-cycl-mod-q.md
-source_hash: "d3e89a7c"
+source_hash: "28499eaa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $F$, $x^n - 1$ polinomunun $\mathbb{F}_q$ üzerindeki bir parçalanma cismi olsu
 $\beta \in F$ elemanının mertebesi $n$ olsun. @prop:ffld-conjugates gereğince, $\beta$'nın $\mathbb{F}_q$ üzerindeki eşlenikleri $\beta, \beta^q, \beta^{q^2}, \dots$ elemanlarıdır, yani $\beta$'nın Frobenius otomorfizması altındaki yörüngesidir. Şimdi $\beta^{q^k} = \beta$ eşitliği ancak ve ancak $q^k \equiv 1 \pmod n$ ise sağlanır, bu yüzden yörüngenin $e$ elemanı vardır. Yani $\beta$'nın minimal polinomunun derecesi $e$'dir. $\bar\Phi_n$'nin her indirgenemez çarpanı köklerinden birinin minimal polinomudur, dolayısıyla derecesi $e$'dir. $x^n - 1$ polinomunun katlı kökü olmadığı için çarpanlar birbirinden farklıdır. Sayıları $\varphi(n)/e$'dir.
 
 Madde 1 $e = 1$ durumudur. Madde 2 $e = \varphi(n)$ durumudur: bu durumda $q$'nun kuvvetleri $\varphi(n)$ mertebeli grubu doldurur.
+:::
+
+::: lean thm:cycl-mod-q
 :::
 
 İspat, Galois eşlemesinin küçük bir örneğidir. $F$'nin Frobenius otomorfizması ilkel köklere $\beta \mapsto \beta^q$ olarak etki eder, bu da $q \in (\mathbb{Z}/n\mathbb{Z})^\times$ elemanının etkisidir. $\bar\Phi_n$'nin çarpanları, $q$'nun ürettiği alt grubun yan kümelerine karşılık gelir.
@@ -78,6 +81,9 @@ Teoremin 1. maddesinin, $\Phi_n$ polinomunun tam sayılardaki değerleri için b
 1. $\bar a \in \mathbb{F}_q$ sınıfı $\bar\Phi_n$ polinomunun bir köküdür. @thm:cycl-mod-q teoreminin ispatı gereğince $\mathbb{F}_q^\times$ içinde mertebesi $n$'dir. Lagrange teoremi gereğince $n$, $q - 1$ sayısını böler.
 
 2. $n = 1$ için her asal uygundur, bu yüzden $n \geq 2$ olsun. $q_1, \dots, q_r$ sayılarının $\equiv 1 \pmod n$ olan bütün asallar olduğunu varsayalım ve $a = nq_1 \cdots q_r$ alalım. $\Phi_n(0) = 1$ olduğundan, $a$'nın her asal çarpanı modülünde $\Phi_n(a) \equiv 1$ olur. Ayrıca $\lvert\Phi_n(a)\rvert > 1$'dir: her ilkel $\zeta$ kökü 1'den farklıdır, bu yüzden $\lvert a - \zeta\rvert^2 = a^2 - 2a\operatorname{Re}\zeta + 1 > (a - 1)^2 \geq 1$ olur. $q$, $\Phi_n(a)$ sayısının bir asal çarpanı olsun. O zaman $q \nmid a$ olur, dolayısıyla $q \nmid n$ ve $q$, $q_i$ sayılarının hiçbiri değildir. Madde 1'den $q \equiv 1 \pmod n$ bulunur, bu bir çelişkidir.
+:::
+
+::: lean prop:cycl-primes-1-mod-n
 :::
 
 $n = 7$ ve $a = 7$ için $\Phi_7(7) = (7^7 - 1)/6 = 137\,257 = 29 \cdot 4733$ olur ve iki çarpan da $\equiv 1 \pmod 7$'dir. `TestPrimeFactors` testi 1. maddeyi pek çok $n$ ve $a$ için denetler. Dirichlet teoremi, $\gcd(a, n) = 1$ olan her $a, a + n, a + 2n, \dots$ aritmetik dizisinde sonsuz sayıda asal olduğunu söyler. İspatı analiz ister, oysa $a = 1$ durumu için yalnızca $\Phi_n$ yeterliydi.

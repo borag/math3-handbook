@@ -1,7 +1,7 @@
 ---
 title: "Yeterince injektif nesne"
 source: content/A10-homological-algebra/03-resolutions/05-resl-enough-injectives.md
-source_hash: "e42dbaff"
+source_hash: "331dd61f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -64,10 +64,16 @@ Modüllerde ve demetlerde yeterince injektif nesne bulunmasının ortak bir nede
 Bir **Grothendieck kategorisi** (Grothendieck category), bütün koçarpımların bulunduğu, filtreli kolimitlerin tam olduğu ve bir üreteci olan bir Abel kategorisidir.
 :::
 
+::: lean def:resl-grothendieck-category
+:::
+
 Bir $R$ halkası üzerindeki modüller için $R$ modülü bir üreteçtir. $X$ üzerindeki demetler için, bütün açık $U$'lar üzerinden $\mathbb{Z}_U$ demetlerinin direkt toplamı bir üreteçtir, çünkü $\operatorname{Hom}(\mathbb{Z}_U, \mathcal{F}) \cong \mathcal{F}(U)$'dur. Bu, her uzayın her açık $U$'su için geçerlidir: bir morfizma, @exr:resl-finite-space alıştırmasının çözümündeki gibi, $U$ üzerindeki $1$ kesitinin görüntüsüyle verilir. Demetlerin filtreli kolimitleri tamdır, çünkü saplarla değişmelidirler ve değişmeli gruplar için tamdırlar.
 
 ::: theorem thm:resl-grothendieck (Grothendieck, ispatsız)
 Her Grothendieck kategorisinde yeterince injektif nesne vardır [@grothendieck1957].
+:::
+
+::: lean thm:resl-grothendieck
 :::
 
 ::: check chk:resl-enough-injectives

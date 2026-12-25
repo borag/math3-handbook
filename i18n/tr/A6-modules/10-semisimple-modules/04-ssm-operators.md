@@ -1,7 +1,7 @@
 ---
 title: Yarı basit operatörler
 source: content/A6-modules/10-semisimple-modules/04-ssm-operators.md
-source_hash: "e3954af0"
+source_hash: "0ffff617"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $A$, $k$ cismi üzerinde sonlu boyutlu $V \neq 0$ uzayında minimal polinomu $m_
 @thm:snf-elementary gereğince $V_A \cong \bigoplus_{j} k[x]/(p_j^{e_j})$ olur; burada her $p_j$ monik indirgenemez ve $e_j \geq 1$'dir. $m_A$ polinomu $V_A$'nın sıfırlayanını üretir (@prop:canf-annihilator-minpoly), yani son değişmez çarpandır. @thm:snf-elementary teoreminin 2. maddesi gereğince $p$'nin bu çarpandaki üssü, $p_j = p$ olan en büyük $e_j$'dir. Bu yüzden $m_A$, ancak ve ancak her $e_j = 1$ ise farklı indirgenemez polinomların çarpımıdır.
 
 Her $e_j = 1$ ise $V_A$, $k[x]/(p_j)$ basit modüllerinin direkt toplamıdır, dolayısıyla yarı basittir. Şimdi bir $e = e_j \geq 2$ olsun ve $p = p_j$ alalım. $U = k[x]/(p^e)$ toplam terimi $V_A$'nın bir alt modülüdür. @thm:modh-isomorphism-theorems içindeki karşılık gereğince onun alt modülleri $0 \leq i \leq e$ için $(p^i)/(p^e)$ biçimindedir ve bir zincir oluşturur. Bunlar içinde tek basit olan $(p^{e-1})/(p^e)$, $U$'nun tamamı değildir. Bu yüzden $U$ yarı basit değildir ve @prop:ssm-sub-quotient gereğince $V_A$ da değildir.
+:::
+
+::: lean thm:ssm-operator
 :::
 
 $\mathbb{C}$ üzerinde her indirgenemez polinomun derecesi $1$'dir. Bu yüzden $V_A$, ancak ve ancak $A$ köşegenleştirilebilir ise yarı basittir (@prop:canf-diagonalizable). $\mathbb{R}$ üzerinde dik açılı dönmenin minimal polinomu $m_A = x^2 + 1$'dir, dolayısıyla bu dönme yarı basittir, ama özvektörü yoktur.
@@ -43,6 +46,9 @@ Girdi: $\mathbb{Q}$ üzerinde $n \times n$ bir $A$ matrisi, $n \geq 1$. Çıktı
 2. $g \gets \gcd(m, m')$ olsun; Öklid algoritmasıyla bulun ve monik yapın
 3. $r \gets m / g$
 4. $m$'yi, $r$'yi ve $g = 1$ olup olmadığını döndürün
+:::
+
+::: lean alg:ssm-test
 :::
 
 Değişmez çarpanlar, $V_A$'yı sunan $\mathbb{Q}[x]$ üzerindeki $xI - A$ matrisinin Smith biçiminden gelir (@thm:canf-presentation). `examples/A6/semisimple` içindeki `Test` fonksiyonu, A4'ün `canonical` paketinin değişmez çarpanlarıyla algoritmayı izler:

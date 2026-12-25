@@ -1,7 +1,7 @@
 ---
 title: "Aynı anda birkaç yer"
 source: content/T5-local-fields/01-absolute-values/05-labs-approximation.md
-source_hash: "1b7bbe65"
+source_hash: "f0607ee7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -48,11 +48,17 @@ $\lvert a \rvert_n \leq 1$ ise $a^mb$ alıyoruz. Büyüklüğü birinci yerde $1
 $\lvert a \rvert_n > 1$ ise $c_m = \frac{a^m}{1 + a^m}\,b$ alıyoruz. @eq:labs-switch gereğince birinci çarpan $1$ ve $n$ yerlerinde $1$'e, ötekilerde $0$'a yakınsar. Demek ki $\lvert c_m \rvert_1 \to \lvert b \rvert_1 > 1$, $\lvert c_m \rvert_n \to \lvert b \rvert_n < 1$ ve $2 \leq i \leq n - 1$ için $\lvert c_m \rvert_i \to 0$ olur. Yine büyük bir $m$ işe yarar.
 :::
 
+::: lean lem:labs-separate
+:::
+
 ## Teorem
 
 ::: theorem thm:labs-weak-approximation (Zayıf yaklaşım)
 $K$ bir cisim, $\lvert x \rvert_1, \dots, \lvert x \rvert_n$, $K$ üzerinde hiçbir ikisi denk olmayan, aşikâr olmayan mutlak değerler ve $a_1, \dots, a_n \in K$ olsun. Her $\varepsilon > 0$ için şunu sağlayan bir $x \in K$ vardır:
 $$ \lvert x - a_i \rvert_i < \varepsilon \quad \text{şu değerler için: } i = 1, \dots, n . $$ {#eq:labs-weak-approximation}
+:::
+
+::: lean thm:labs-weak-approximation
 :::
 
 Buna **zayıf yaklaşım teoremi** (weak approximation theorem) denir. Çin kalan teoreminde olduğu gibi, $i$ yerinde $1$'e, öteki bütün yerlerde $0$'a yakın olan $u_i$ elemanlarını arıyoruz. O zaman cevap $\sum_i a_iu_i$'dir.
@@ -71,6 +77,9 @@ $v_1, \dots, v_n$, $K$'nin farklı yerleri, $K_1, \dots, K_n$ de tamlamaları ol
 
 ::: proof
 $(y_1, \dots, y_n)$ çarpımda ve $\varepsilon > 0$ olsun. $K$, $K_i$'de yoğun olduğundan $\lvert y_i - a_i \rvert_i < \frac{\varepsilon}{2}$ olan $a_i \in K$ vardır. Teorem, bütün $i$'ler için $\lvert x - a_i \rvert_i < \frac{\varepsilon}{2}$ olan bir $x \in K$ verir ve o zaman $\lvert x - y_i \rvert_i < \varepsilon$ olur.
+:::
+
+::: lean cor:labs-dense
 :::
 
 $\mathbb{Q}$ için bu, orada denkliklerle ispatlanan @exr:padl-density alıştırmasıdır. Sonuç, @sec:labs-opening kısmının ikinci sorusunu yanıtlar: sonlu sayıda yer bağımsızdır. Çarpım formülü buna bir çelişki değildir. O, bütün yerlerden söz eder ve denetlemediğimiz yerlerdeki büyüklükler çarpımı $1$ yapar. Örneğimizde $73$ böyle bir yerdir: $\lvert \frac{2657}{5329} \rvert_{73} = 73^2$.

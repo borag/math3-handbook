@@ -1,7 +1,7 @@
 ---
 title: Stratejiler
 source: content/F7-type-theory/01-untyped-lambda/07-ulc-strategies.md
-source_hash: "c0891a5b"
+source_hash: "da1da171"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Girdi: bir $M$ terimi, bir strateji ve adım sayısı için bir $n$ sınırı. �
 1. $M$'nin redeksi yoksa durun: $M$ normal biçimdedir.
 2. Normal sırada en soldaki redeksi seçin. Bu redeks en dıştadır, çünkü başka bir redeksi içeren redeks onun solunda başlar. Uygulamalı sırada en soldaki en içteki redeksi seçin.
 3. Seçilen redeksi indirgeyin ve $n$ adım tamamlanmadıysa yeni terimle 1. adıma gidin.
+:::
+
+::: lean alg:ulc-reduce
 :::
 
 ```go file=examples/F7/ulc/reduce.go region=reduce

@@ -1,7 +1,7 @@
 ---
 title: "S4'ün tablosu"
 source: content/A8-representations-of-finite-groups/04-character-tables/01-ctab-opening.md
-source_hash: "530eef18"
+source_hash: "afd0724e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $G$, eşlenik sınıfları $C_1, \dots, C_r$ olan sonlu bir grup olsun ve $g_i \
 
 ::: definition def:ctab-table (Karakter tablosu)
 Elemanları $X_{ij} = \chi_i(g_j)$ olan $r \times r$'lik $X$ matrisine $G$'nin **karakter tablosu** (character table) denir. Satırları indirgenemez karakterler, sütunları sınıflardır. $\chi_1 = 1$ ve $C_1 = \{1\}$ alırız; bu yüzden birinci satırın bütün elemanları $1$'dir ve birinci sütun dereceleri içerir. Sınıf büyüklükleri sütunların üstüne ya da altına yazılır.
+:::
+
+::: lean def:ctab-table
 :::
 
 Tablo, satırların ve sütunların sırasına bağlıdır, başka hiçbir şeye bağlı değildir. Her satır, sınıflar üzerinde bir fonksiyondur ve $C_i$'den $g_i$'nin seçimi onu değiştirmez. Satırların bir permütasyonu ile sütunların bir permütasyonu iki tablodan birini ötekine dönüştürüyorsa ve sütun permütasyonu sınıf büyüklüklerini koruyorsa iki tablo aynıdır.

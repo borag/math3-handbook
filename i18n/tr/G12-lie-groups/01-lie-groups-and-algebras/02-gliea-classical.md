@@ -1,7 +1,7 @@
 ---
 title: "Klasik gruplar"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/02-gliea-classical.md
-source_hash: "ff1ecc9c"
+source_hash: "d7b48689"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $n = 1$ ve $|P|^2 + |Q|^2 = 1$ için bunlar $SU(2)$'nin matrisleridir. Birim kua
 
 ::: definition def:gliea-sp (Kompakt simplektik grup)
 $\mathbb{H}^n$ üzerindeki $v^*w$ formunu koruyan matrislerin $Sp(n) = \{ A \in M(n, \mathbb{H}) : A^*A = I \}$ grubuna **kompakt simplektik grup** (compact symplectic group) denir.
+:::
+
+::: lean def:gliea-sp
 :::
 
 Demek ki $Sp(1) = SU(2)$'dir. $Sp(2n, \mathbb{R})$ ve $Sp(2n, \mathbb{C})$ grupları, $A^{\mathsf{T}} J_n A = J_n$ olan gerçek ve karmaşık $2n \times 2n$ matrislerden oluşur; burada $J_n$'nin birinci satırındaki bloklar $0, I$, ikinci satırındaki bloklar $-I, 0$'dır.

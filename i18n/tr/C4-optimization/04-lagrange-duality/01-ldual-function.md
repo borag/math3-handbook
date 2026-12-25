@@ -1,7 +1,7 @@
 ---
 title: Dual fonksiyon
 source: content/C4-optimization/04-lagrange-duality/01-ldual-function.md
-source_hash: "1455c9bc"
+source_hash: "4b08b86b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Bu, $\nu$'nün kısıtsız, içbükey kuadratik bir fonksiyonudur.
 $$ q(\lambda) = -\tfrac12 \langle c + A^{\mathsf T} \lambda, Q^{-1} (c + A^{\mathsf T} \lambda) \rangle - \langle b, \lambda \rangle . $$ {#eq:ldual-qp-dual}
 Dual yine kuadratik bir problemdir, yalnızca $Ax \le b$ yerine basit $\lambda \ge 0$ kısıtları vardır. Bir program $q$'yu tek bir doğrusal sistemi çözerek hesaplayabilir.
 
-::: algorithm alg:ldual-dual-value (İç minimizasyonla dual fonksiyon)
+::: algorithm alg:ldual-dual-value (İç minimizasyonla dual fonksiyon) {lean="none: the routine solves a linear system in floating point, and Mathlib has no specification for its output"}
 Girdi: $Q$ pozitif tanımlı, $c$, $A$, $b$ ve $\lambda \ge 0$ fiyatları.
 1. $Q x = -(c + A^{\mathsf T} \lambda)$ sistemini çözün
 2. $q \leftarrow \frac12 \langle x, Qx \rangle + \langle c, x \rangle + \langle \lambda, Ax - b \rangle$ olsun
@@ -87,7 +87,7 @@ $$ \mathcal{L}(x, \nu) = \langle x, Wx \rangle + \sum_i \nu_i (x_i^2 - 1) = \lan
 Bir kuadratik form ancak ve ancak matrisi [[positive-semidefinite|pozitif yarı tanımlı]] ise alttan sınırlıdır ve o zaman infimumu $0$'dır. Dolayısıyla
 $$ q(\nu) = \begin{cases} -\sum_i \nu_i & \text{eğer } W + \operatorname{diag} \nu \text{ pozitif yarı tanımlı ise,} \\ -\infty & \text{aksi hâlde.} \end{cases} $$ {#eq:ldual-partition-dual}
 
-::: proposition prop:ldual-partition-bound (Bölüntüleme için özdeğer sınırı)
+::: proposition prop:ldual-partition-bound (Bölüntüleme için özdeğer sınırı) {lean="none: the eigenvalue bound on the quadratic form needs spectral theory of symmetric matrices in a form that is long to use"}
 $\lambda_{\min}$, $W$'nin en küçük özdeğeri olsun. Burada $\lambda_{\min}$ ve $W$'nin $\lambda_k$ özdeğerleri çarpan değildir. O zaman her $x \in \{ -1, 1 \}^n$ için $\langle x, Wx \rangle \ge n \lambda_{\min}$ olur ve $\nu = -\lambda_{\min} (1, \dots, 1)$ noktasında $q(\nu) = n \lambda_{\min}$ olur.
 :::
 

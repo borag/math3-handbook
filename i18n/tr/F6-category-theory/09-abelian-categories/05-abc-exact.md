@@ -1,7 +1,7 @@
 ---
 title: "Tam diziler ve iki yandan tam funktörler"
 source: content/F6-category-theory/09-abelian-categories/05-abc-exact.md
-source_hash: "5eb916e2"
+source_hash: "2696d943"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Paket, sonlu değişmeli gruplar arasındaki dönüşümlerden oluşan bir dizin
 2. | $I = \{f_k(x) : x \in A_k\}$ ve $N = \{y \in A_{k + 1} : f_{k + 1}(y) = 0\}$ olsun
 3. | $I \ne N$ ise yanlış döndürün
 4. doğru döndürün
+:::
+
+::: lean alg:abc-exact
 :::
 
 Adım 2, $f_k$'yi $A_k$'nin $|A_k|$ elemanına ve $f_{k + 1}$'i $A_{k + 1}$'in $|A_{k + 1}|$ elemanına uygular. Demek ki maliyet, matrislerin $O(|A_1| + \dots + |A_m|)$ kez uygulanmasıdır. Bir kısa tam dizi için ayrıca $f_1$'in mono ve $f_m$'nin epi olması gerekir; bunları `IsMono` ve `IsEpi` metotları test eder. Döngü şudur.

@@ -1,13 +1,16 @@
 ---
 title: "Dallanmamış genişlemeler"
 source: content/T5-local-fields/06-unramified-ramified/02-lunr-unramified.md
-source_hash: "88f317fd"
+source_hash: "178ce5ab"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ::: definition def:lunr-unramified (Dallanmamış genişleme)
 $e(L/K) = 1$ ise ve $\ell/k$ kalan sınıfı cismi genişlemesi ayrılabilir ise sonlu bir $L/K$ genişlemesine **dallanmamış genişleme** (unramified extension) denir. $K$'nin cebirsel bir genişlemesi, içindeki, $K$'nin her sonlu genişlemesi dallanmamış ise dallanmamıştır.
+:::
+
+::: lean def:lunr-unramified
 :::
 
 $k$ mükemmel ise, örneğin sonlu ise, ikinci koşul her zaman geçerlidir. @thm:lext-ef gereğince, kalan sınıfı cismi genişlemesi ayrılabilir olan $n$ dereceli sonlu bir genişleme ancak ve ancak $f = n$ ise dallanmamıştır.

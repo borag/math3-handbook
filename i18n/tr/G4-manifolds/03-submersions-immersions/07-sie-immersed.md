@@ -1,7 +1,7 @@
 ---
 title: Daldırılmış altmanifoldlar
 source: content/G4-manifolds/03-submersions-immersions/07-sie-immersed.md
-source_hash: "b079ade2"
+source_hash: "32eb231a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Sekiz şekli ile yoğun doğru gömülü altmanifold değildir, ama birebir dald
 
 ::: definition def:sie-immersed-submanifold (Daldırılmış altmanifold)
 Alt uzay topolojisi olması gerekmeyen bir topoloji ve bir pürüzsüz yapı ile donatılmış, $\iota \colon S \to M$ içerme dönüşümü bir pürüzsüz daldırma olan bir $S \subseteq M$ alt kümesine $M$'nin bir **daldırılmış altmanifold**u (immersed submanifold) denir.
+:::
+
+::: lean def:sie-immersed-submanifold
 :::
 
 Her gömülü altmanifold bir daldırılmış altmanifolddur. $F \colon P \to M$ birebir bir daldırma ise görüntüsü $F(P)$ bir daldırılmış altmanifolddur: $F(P)$'ye, $F \colon P \to F(P)$ birebir örten dönüşümünü bir difeomorfizma yapan topolojiyi ve pürüzsüz yapıyı verin. O zaman $F(P)$'nin içerme dönüşümü $F \circ F^{-1}$ olur ve bir daldırmadır. Tersine, her daldırılmış altmanifold, birebir $\iota$ daldırmasının görüntüsüdür. Yani daldırılmış altmanifoldlar, yapısı taşınmış olarak, birebir daldırmaların görüntüleridir.

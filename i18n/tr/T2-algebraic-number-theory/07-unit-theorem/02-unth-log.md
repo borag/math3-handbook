@@ -1,20 +1,17 @@
 ---
 title: "Logaritmik gömme"
 source: content/T2-algebraic-number-theory/07-unit-theorem/02-unth-log.md
-source_hash: "9ee5b7aa"
+source_hash: "bd4d9386"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 @def:geon-embedding tanımındaki gibi, $\sigma_1, \dots, \sigma_{r_1}$, $K$'nin gerçek gömmeleri, $\sigma_{r_1+1}, \dots, \sigma_{r_1+r_2}$ ise her çiftten yalnız biri alınan karmaşık gömmeler olsun. @eq:geon-norm gereğince $\alpha$'nın normu, işaret farkıyla, $\lvert\sigma_i(\alpha)\rvert$'ların çarpımıdır; burada bir karmaşık gömmenin mutlak değeri iki kez bulunur. Bu $2$ çarpanını tanımın içine koyarız.
 
-::: definition def:unth-log (Logaritmik gömme)
+::: definition def:unth-log (Logaritmik gömme) {lean="none: Mathlib has the logarithmic map only on units, with one coordinate left out"}
 $K$'nin **logaritmik gömme**si (logarithmic embedding), şu $\operatorname{Log}_K \colon K^{\times} \to \mathbb{R}^{r_1+r_2}$ dönüşümüdür:
 $$ \operatorname{Log}_K(\alpha) = \bigl( e_1\log\lvert\sigma_1(\alpha)\rvert, \dots, e_{r_1+r_2}\log\lvert\sigma_{r_1+r_2}(\alpha)\rvert \bigr) , $$
 burada bir $\sigma_i$ gerçek gömmesi için $e_i = 1$, bir karmaşık gömme için $e_i = 2$'dir.
-:::
-
-::: lean def:unth-log
 :::
 
 Dönüşüm çarpımları toplamlara dönüştürür: $\operatorname{Log}_K(\alpha\beta) = \operatorname{Log}_K(\alpha) + \operatorname{Log}_K(\beta)$. Her çiftteki seçime bağlı değildir, çünkü $\lvert\bar z\rvert = \lvert z\rvert$'dir. “Gömme” adı gelenekseldir, ama dönüşüm birebir değildir: $\alpha$ ile $-\alpha$'nın görüntüleri aynıdır. @eq:geon-norm gereğince $\operatorname{Log}_K(\alpha)$'nın koordinatlarının toplamı $\log\lvert\operatorname{N}(\alpha)\rvert$'dır. Bir birim için bu $0$'dır. Demek ki birimler şu uzaya gider:

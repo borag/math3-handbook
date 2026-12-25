@@ -1,7 +1,7 @@
 ---
 title: "Devirli gruplar ve serbest gruplar"
 source: content/A10-homological-algebra/06-group-cohomology/03-grco-cyclic.md
-source_hash: "2b9ffe51"
+source_hash: "639ed23a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ H_{2i-1}(G, A) \cong A^G/NA , \qquad H_{2i}(G, A) \cong {}_NA/(s-1)A . $$
 $x = \sum x_i s^i \in \mathbb{Z}[G]$ olsun. O zaman ancak ve ancak bütün $x_i$'ler eşitse, yani $x = x_0N$ ise $sx = x$'tir. Demek ki $s - 1$'in çekirdeği $N$'nin görüntüsüdür. Sonra, $Nx = \varepsilon(x)N$'dir. Demek ki $N$'nin çekirdeği $I_G$, yani $\varepsilon$'un çekirdeğidir. Onu $s^i - 1$ elemanları gerer ve bunların her biri $s - 1$'in bir katıdır. Demek ki $I_G$, $s - 1$'in görüntüsüdür ve kompleks tamdır.
 
 $\operatorname{Hom}_G(-, A)$ uygulayın. $\operatorname{Hom}_G(\mathbb{Z}[G], A) = A$ olduğundan, $0$ derecesinde başlayan $A \xrightarrow{s-1} A \xrightarrow{N} A \xrightarrow{s-1} \cdots$ kompleksini elde ederiz. $s - 1$'in $A$ üzerindeki çekirdeği $A^G$'dir. Bu, kohomolojiyi verir. Homoloji için $- \otimes_G A$ uygulayın. Kompleks $\cdots \xrightarrow{N} A \xrightarrow{s^{-1}-1} A$'dır, çünkü $s$ sağda $s^{-1}$ olarak etki eder. $s^{-1} - 1 = -s^{-1}(s - 1)$ elemanının çekirdeği ve görüntüsü $s - 1$'inkilerle aynıdır.
+:::
+
+::: lean thm:grco-cyclic
 :::
 
 $n = 2$ için ve $s$ ile yazılan $A$ için bu, @eq:drvf-c2-complex kompleksidir. Demek ki Bölüm 4'teki $T^1(A)$ grubu $H^1(C_2, A)$'dır ve @sec:grco-opening kısmındaki $T^2(A)$ grubu $H^2(C_2, A)$'dır.

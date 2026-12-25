@@ -1,7 +1,7 @@
 ---
 title: Kararlı serbest modüller
 source: content/A6-modules/03-projective-modules/06-proj-stably-free.md
-source_hash: "6db6f234"
+source_hash: "b8573e00"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:proj-stably-free (Kararlı serbest modül)
 Bir sol $R$-modül $P$ için bazı $m$ ve $n$ sayılarıyla $P \oplus R^m \cong R^n$ oluyorsa $P$'ye **kararlı serbest modül** (stably free module) denir.
+:::
+
+::: lean def:proj-stably-free
 :::
 
 Rankı sonlu olan bir serbest modül, $m = 0$ alınarak, kararlı serbesttir. Kararlı serbest bir modül de $R^n$'nin bir direkt toplam terimi olduğu için projektiftir. @sec:proj-ideal içindeki $I$ ideali projektiftir ve kararlı serbest değildir. @thm:proj-steinitz içindeki madde 3'ü $I \oplus R^m = R^{(m + 1) - 1} \oplus I$ ve $R^n = R^{n - 1} \oplus R$ için uygularsak, $I \oplus R^m \cong R^n$ izomorfizması $n = m + 1$ ve $I = \lambda R$ gerektirir. $I$ ise esas değildir. Bu yüzden üç sınıf birbirinden farklıdır:

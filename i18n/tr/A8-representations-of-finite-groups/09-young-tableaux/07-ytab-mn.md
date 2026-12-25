@@ -1,7 +1,7 @@
 ---
 title: "Murnaghan-Nakayama kuralı"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/07-ytab-mn.md
-source_hash: "da2ccbf8"
+source_hash: "d03b98e4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\nu \subseteq \lambda$, $\nu$'nün diyagramı $\lambda$'nınkinin içinde olmak
 
 ::: definition def:ytab-border-strip (Sınır şeridi)
 Bir $\gamma = \lambda/\nu$ çarpık diyagramı şu özellikleri taşıyorsa ona $\lambda$'nın bir **sınır şeridi** (border strip) denir. Boş değildir, herhangi iki kutusu $\gamma$'nın komşu kutularından oluşan bir zincirle birbirine bağlıdır ve kutulardan oluşan hiçbir $2 \times 2$ kare içermez. $|\gamma|$ büyüklüğü kutularının sayısı, $\operatorname{ht}(\gamma)$ yüksekliği de satırlarının sayısının $1$ eksiğidir.
+:::
+
+::: lean def:ytab-border-strip
 :::
 
 Sınır şeridine kenar kancası da denir. $\lambda$'nın sağ alt kenarı boyunca uzanır ve onu çıkarmak geriye $\nu$ diyagramını bırakır. @fig:ytab-border-strips, $(4, 3, 2, 1)$'in büyüklüğü $3$ olan üç sınır şeridini gösterir.

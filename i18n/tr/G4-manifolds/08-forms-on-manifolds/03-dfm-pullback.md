@@ -1,7 +1,7 @@
 ---
 title: Geri çekme
 source: content/G4-manifolds/08-forms-on-manifolds/03-dfm-pullback.md
-source_hash: "e4372a2e"
+source_hash: "fbb3c5b5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $S^1$ üzerinde bir $1$-form ve onun $\mathbb{R}$'ye geri çekmesi. (a) $x \, dy
 $F \colon M \to N$ pürüzsüz bir dönüşüm ve $\omega \in \Omega^k(N)$ olsun. $M$ üzerinde şu eşitliği sağlayan $F^*\omega$ $k$-formuna, $\omega$ için $F$ ile alınan **formun geri çekmesi** (pullback of a form) denir:
 $$ (F^*\omega)_p(v_1, \dots, v_k) = \omega_{F(p)}\big( dF_p(v_1), \dots, dF_p(v_k) \big) , \qquad v_1, \dots, v_k \in T_pM . $$ {#eq:dfm-pullback}
 Bir fonksiyon için $F^* f = f \circ F$ olur.
+:::
+
+::: lean def:dfm-pullback
 :::
 
 Bu, @eq:tlie-pullback-tensor içindeki tensör alanı geri çekmesinin alterne bir tensör alanına uygulanmasıdır. $v_i$ ile $v_j$'nin yer değiştirmesi $dF_p(v_i)$ ile $dF_p(v_j)$'nin yer değiştirmesine yol açar, bu yüzden $F^*\omega$ alternedir. Bölüm 7, bunun pürüzsüz olduğunu gösterdi. $F$'nin difeomorfizma olması ya da aynı boyutlu manifoldlar arasında olması gerekmez: formlar her pürüzsüz dönüşümle geri çekilir. Vektör alanları ise geri çekilmez.

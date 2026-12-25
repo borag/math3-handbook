@@ -1,7 +1,7 @@
 ---
 title: "Stokastik gradyan inişi"
 source: content/C4-optimization/11-stochastic-gradient/02-sgd-method.md
-source_hash: "31429b7f"
+source_hash: "de1e98e9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $f$, @eq:sgd-finite-sum biçiminde sonlu bir toplam olsun. Bir $x_0$ noktasında
 $$ x_{k+1} = x_k - \alpha_k \nabla f_{i_k}(x_k) . $$ {#eq:sgd-step}
 :::
 
-::: algorithm alg:sgd-basic (Stokastik gradyan inişi)
+::: algorithm alg:sgd-basic (Stokastik gradyan inişi) {lean="none: the routine draws random indices, so its output is random and has no exact value to prove"}
 Girdi: $f_1, \dots, f_n$ terimleri ve $\nabla f_i$ için bir kural, bir $x_0$ başlangıç noktası, $\alpha_k$ adımları, bir $K$ adım sayısı ve bir rastgele indis kaynağı.
 1. $x = x_0$ olsun
 2. $k = 0, 1, \dots, K - 1$ için:
@@ -46,7 +46,7 @@ Bu, yalnızca $i_0, \dots, i_{k-1}$ indislerine bağlı olan her $v_k$ vektörü
 @sec:sgd-finite-sums kısmındaki ortalama örneğinde her şey hesaplanabilir. SGD'nin bir adımı $x_k$'yi $a_{i_k}$ sayısına doğru hareket ettirir:
 $$ x_{k+1} = (1 - \alpha_k) x_k + \alpha_k a_{i_k} . $$
 
-::: proposition prop:sgd-mean-example (n sayının ortalamasında SGD)
+::: proposition prop:sgd-mean-example (n sayının ortalamasında SGD) {lean="none: the claim is about expected values over random index sequences, which needs probability that is long to set up in Lean"}
 Ortalama örneğinde SGD'yi $x_0$ noktasından çalıştırın ve $e_0 = (x_0 - \bar a)^2$ olsun.
 
 1. $\alpha_k = 1/(k + 1)$ adımlarıyla, $k \ge 1$ için $x_k$ yinelemesi o ana kadar çekilen sayıların $\frac1k (a_{i_0} + \dots + a_{i_{k-1}})$ ortalamasıdır ve $\mathbb{E} (x_k - \bar a)^2 = \sigma^2/k$ olur.

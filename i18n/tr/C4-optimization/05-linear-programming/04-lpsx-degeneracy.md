@@ -1,7 +1,7 @@
 ---
 title: Dejenerelik ve döngüye girme
 source: content/C4-optimization/05-linear-programming/04-lpsx-degeneracy.md
-source_hash: "df5799cd"
+source_hash: "2bf4a70e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ E. Beale, Dantzig kuralının döngüye girdiği, $7$ değişkenli ve $3$ denkle
 $$ \begin{aligned} \text{minimize edin: } \ & -\tfrac34 x_4 + 20 x_5 - \tfrac12 x_6 + 6 x_7 \\ \text{kısıtlar: } \ & x_1 + \tfrac14 x_4 - 8 x_5 - x_6 + 9 x_7 = 0 , \\ & x_2 + \tfrac12 x_4 - 12 x_5 - \tfrac12 x_6 + 3 x_7 = 0 , \\ & x_3 + x_6 = 1 , \qquad x \ge 0 . \end{aligned} $$ {#eq:lpsx-beale}
 $x_1, x_2, x_3$ tabanının temel olurlu çözümü $x = (0, 0, 1, 0, 0, 0, 0)$'dır. Bu çözüm dejeneredir, çünkü $x_1 = x_2 = 0$.
 
-::: proposition prop:lpsx-beale-cycles (Beale örneği döngüye girer)
+::: proposition prop:lpsx-beale-cycles (Beale örneği döngüye girer) {lean="none: the claim is about a run of the simplex method, which has no Lean version in Mathlib"}
 @alg:lpsx-tableau algoritmasını @eq:lpsx-beale üzerinde $x_1, x_2, x_3$ tabanından başlatın. Girecek değişken için Dantzig kuralını, oran testindeki beraberlikte ise en küçük indisi kullanın. O zaman şu altı pivot
 
 | Pivot | 1 | 2 | 3 | 4 | 5 | 6 |
@@ -53,7 +53,7 @@ Girecek $x_s$ değişkenini $\bar c_s < 0$ olanlar arasından en küçük $s$ in
 
 Kural R. Bland'e aittir [@bland1977]. @alg:lpsx-tableau algoritmasının 2. ve 4. adımlarındaki kuraldır ve iki yerde de en küçük indis kullanılır. Beale örneğinde ilk üç pivotu Dantzig kuralıyla aynı yapar. Dördüncü tabanda Dantzig kuralı $x_7$'yi getirirken o $x_1$'i getirir ve altı pivottan sonra optimal noktada biter.
 
-::: theorem thm:lpsx-bland (Bland kuralı döngüye girmez)
+::: theorem thm:lpsx-bland (Bland kuralı döngüye girmez) {lean="none: the claim is about runs of the simplex method, which has no Lean version in Mathlib"}
 Bland kuralıyla @alg:lpsx-tableau hiçbir tabana iki kez uğramaz. Bu yüzden en çok $\binom{n}{m}$ pivottan sonra durur; ya optimal bir temel olurlu çözümle ya da $p^* = -\infty$ olduğunun ispatıyla.
 :::
 

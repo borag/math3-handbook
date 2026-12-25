@@ -1,7 +1,7 @@
 ---
 title: "Noktalar ve topoloji"
 source: content/G13-schemes/02-spectrum-of-a-ring/02-aff-points.md
-source_hash: "ecea1261"
+source_hash: "ddbbfd96"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $\mathfrak{p}_x$ asalının bir kalan sınıfı cismi vardır (@def:lclz-residue
 $x$, $\operatorname{Spec} A$'nın, asal ideali $\mathfrak{p} = \mathfrak{p}_x$ olan bir noktası olsun. Bu $x$ için **noktanın kalan sınıfı cismi** (residue field of a point),
 $$ \kappa(x) = A_{\mathfrak{p}}/\mathfrak{p}A_{\mathfrak{p}} , $$
 cismidir; bu, $A/\mathfrak{p}$'nin kesirler cismidir. Bir $f \in A$ elemanının $x$'teki $f(x) \in \kappa(x)$ *değeri*, $f$'nin $A \to A/\mathfrak{p} \to \kappa(x)$ altındaki görüntüsüdür.
+:::
+
+::: lean def:aff-residue-field
 :::
 
 $A \to \kappa(x)$'in çekirdeği $\mathfrak{p}_x$'tir. Demek ki $f(x) = 0$ olması, ancak ve ancak $f \in \mathfrak{p}_x$ ise doğrudur. A7'deki gibi $V(I)$, $I$'nın elemanlarının ortak sıfırlarının kümesi, $D(f)$ ise $f$'nin sıfır olmadığı kümedir. Bir $a/s \in A_{\mathfrak{p}}$ kesrinin de $x$'te bir değeri vardır; $s(x) \ne 0$ olduğundan bu, $a(x)/s(x)$ oranıdır. $\mathfrak{p}$ bir maksimal ideal ise $A/\mathfrak{p}$ zaten bir cisimdir ve $\kappa(x)$'tir. Maksimal idealler kapalı noktalardır, çünkü $x$'in kapanışı $V(\mathfrak{p}_x)$'tir (@ex:prsp-closure-point).

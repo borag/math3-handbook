@@ -1,7 +1,7 @@
 ---
 title: Simpleks yöntemi
 source: content/C4-optimization/05-linear-programming/03-lpsx-simplex.md
-source_hash: "1fc01328"
+source_hash: "6fec4bb2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Bir $\bar c_s < 0$ varsa @eq:lpsx-cost-identity şunu söyler: $x_s$ değişkeni
 $$ x'_B = x_B - \theta d , \qquad x'_s = \theta , \qquad \langle c, x' \rangle = \langle c, x \rangle + \theta \, \bar c_s . $$ {#eq:lpsx-edge}
 Bu noktalar, $x_B - \theta d \ge 0$ olduğu sürece $P$ içinde kalır. Geometrik olarak, $\theta \ge 0$ olan noktalar $x$'ten çıkan bir ışın oluşturur ve bu ışın boyunca $j \in N$, $j \ne s$ için bütün $x_j = 0$ kısıtları aktif kalır. Bunlar $n - m - 1$ bağımsız kısıttır. Bu yüzden $x$, tam $n - m$ elemanı sıfır olan bir köşeyse ışın $P$'nin bir ayrıtı boyunca ilerler.
 
-::: proposition prop:lpsx-ratio-test (Oran testi)
+::: proposition prop:lpsx-ratio-test (Oran testi) {lean="none: the proof that the new list is a feasible basis needs long matrix algebra that Mathlib does not have"}
 $B$ olurlu bir taban olsun, $\bar c_s < 0$ olsun ve $d = A_B^{-1} A_s$ vektörünün pozitif bir elemanı bulunsun. $\theta^*$ şu sayı olsun:
 $$ \theta^* = \min \Big\{ \frac{x_{B(i)}}{d_i} : d_i > 0 \Big\} , $$ {#eq:lpsx-ratio}
 $r$ de minimuma ulaşılan bir indis olsun. O zaman $B(r)$ yerine $s$ konarak elde edilen $B'$ listesi olurlu bir tabandır. Temel çözümü, $\theta = \theta^*$ için @eq:lpsx-edge noktasıdır ve maliyeti $\langle c, x \rangle + \theta^* \bar c_s$ olur. Bu maliyet, $\theta^* > 0$ ise $\langle c, x \rangle$'ten düşüktür.
@@ -75,7 +75,7 @@ $$ \begin{array}{c|c} A_B^{-1} A & A_B^{-1} b \\ \hline \bar c^{\mathsf T} & -\l
 
 Üst kısmın $j$ sütunu $A_B^{-1} A_j$ olduğundan $s$ sütunu, oran testindeki $d$ vektörüdür ve temel sütunlar bir birim matris oluşturur. $(r, s)$ elemanı üzerindeki pivot, Gauss-Jordan yok etmesinin bir adımıdır. $r$ satırını $d_r$'ye böler ve $s$ sütununun öbür elemanlarını sıfırlamak için bu satırın katlarını öbür satırlardan, alt satır dahil, çıkarır.
 
-::: proposition prop:lpsx-pivot (Pivot bir sonraki tabloyu verir)
+::: proposition prop:lpsx-pivot (Pivot bir sonraki tabloyu verir) {lean="none: the proof that the pivot gives the new tableau needs long row operation algebra"}
 $B'$, @prop:lpsx-ratio-test içindeki taban olsun. $(r, s)$ elemanı üzerindeki pivot, $B$'nin tablosunu $B'$'nin tablosuna dönüştürür.
 :::
 
@@ -85,7 +85,7 @@ Satır işlemleri üst kısmı soldan tersinir bir $E$ matrisiyle çarpar. Yeni 
 
 $s$ seçimi kuralına pivot kuralı denir. Dantzig kuralı, indirgenmiş maliyeti en negatif olan sütunu alır. Bu, $x_s$'nin birimi başına en dik iniş kuralıdır. @sec:lpsx-degeneracy içindeki Bland kuralı, indirgenmiş maliyeti negatif olan ilk sütunu alır.
 
-::: algorithm alg:lpsx-tableau (Tablo ile simpleks yöntemi)
+::: algorithm alg:lpsx-tableau (Tablo ile simpleks yöntemi) {lean="none: Mathlib has no simplex method, and a Lean version with a proof of correctness would be long"}
 Girdi: olurlu bir $B$ tabanının tablosu ve bir pivot kuralı.
 1. her $j$ için $\bar c_j \ge 0$ ise: durun, $x$ optimaldir
 2. pivot kuralıyla $\bar c_s < 0$ olan bir $s$ seçin
@@ -174,7 +174,7 @@ Kesilmiş küp üzerinde simpleks yöntemi: orijinden, $x + 2y + 3z$ ifadesinin 
 
 $\theta^* > 0$ olan her pivot maliyeti düşürür. $\theta^* = 0$ ise taban değişir ama nokta yerinde kalır. Bu ancak bir temel değişken $0$ olduğunda olabilir.
 
-::: theorem thm:lpsx-simplex-finite (Simpleks yöntemi sona erer)
+::: theorem thm:lpsx-simplex-finite (Simpleks yöntemi sona erer) {lean="none: the claim is about runs of the simplex method, which has no Lean version in Mathlib"}
 @eq:lpsx-standard probleminin her temel olurlu çözümünde $x_B > 0$ olsun. O zaman @alg:lpsx-tableau, herhangi bir pivot kuralıyla, sonlu sayıda pivottan sonra ya optimal bir temel olurlu çözümle ya da $p^* = -\infty$ olduğunu kanıtlayan bir sütunla durur.
 :::
 

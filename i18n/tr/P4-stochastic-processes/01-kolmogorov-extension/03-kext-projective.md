@@ -1,7 +1,7 @@
 ---
 title: "Projektif aileler"
 source: content/P4-stochastic-processes/01-kolmogorov-extension/03-kext-projective.md
-source_hash: "19727540"
+source_hash: "338f69fe"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Kovaryansı $\min(s, t)$ olan Gauss ailesinin iki marjinali uyuşur. (a) $\mu_{\
 
 $\mathcal{N}(0, K_J)$'den örneklemek için $L$ alt üçgensel olmak üzere $K_J = L L^{\mathsf T}$ çarpanlara ayrılışını bulun ve bağımsız standart normal $Z_i$'ler için $LZ$'yi alın. Bu, @prop:lind-gaussian-linear önermesinin 1. maddesidir.
 
-::: algorithm alg:kext-gaussian-sample (Bir Gauss ailesini sonlu sayıda anda örnekleme)
+::: algorithm alg:kext-gaussian-sample (Bir Gauss ailesini sonlu sayıda anda örnekleme) {lean="none: this library has not stated the Cholesky factor and its correctness yet"}
 ```go file=examples/P4/projective/projective.go region=gaussian
 // CovMatrix returns the matrix K with K[i][j] = k(t[i], t[j]).
 func CovMatrix(t []float64, k func(s, u float64) float64) [][]float64 {
@@ -114,9 +114,6 @@ func GaussianSample(rng *rand.Rand, L [][]float64) []float64 {
 }
 
 ```
-:::
-
-::: lean alg:kext-gaussian-sample
 :::
 
 $1, 2, 3$ anlarında $\min(s, t)$ için $L$ çarpanının satırları $(1)$, $(1, 1)$ ve $(1, 1, 1)$'dir. Dolayısıyla $LZ = (Z_1, Z_1 + Z_2, Z_1 + Z_2 + Z_3)$, açılıştaki Gauss yürüyüşüdür.

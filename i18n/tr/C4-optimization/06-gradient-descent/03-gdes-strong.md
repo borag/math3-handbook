@@ -1,7 +1,7 @@
 ---
 title: Kuvvetli dışbükeylik ve doğrusal yakınsama
 source: content/C4-optimization/06-gradient-descent/03-gdes-strong.md
-source_hash: "2340aff3"
+source_hash: "683ed2e6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ $t = 1/L$ ile gradyan inişinin, $\frac12 (x^2 + \kappa y^2)$ üzerinde $(1, 1)$
 
 $C^2$ sınıfından bir fonksiyon için gradyan inişinin adımı, $\mathbb{R}^n$ üzerinde bir [[metric-contraction|büzülme dönüşümü]]dür ve Banach'ın sabit nokta teoremi (@thm:cmap-banach) uzaklığın hızını verir.
 
-::: proposition prop:gdes-contraction (Gradyan inişinin adımı bir büzülme dönüşümüdür)
+::: proposition prop:gdes-contraction (Gradyan inişinin adımı bir büzülme dönüşümüdür) {lean="none: Mathlib has no Hessian bounds for functions of several variables"}
 $f$, $C^2$ sınıfından olsun ve her $x$ için $\mu I \preceq \nabla^2 f(x) \preceq L I$ sağlansın; burada $0 < \mu \le L$ olsun. $t > 0$ için $T(x) = x - t \nabla f(x)$ olsun. O zaman $T$, şu sabitle Lipschitz'tir:
 $$ q(t) = \max \big( \lvert 1 - t\mu \rvert , \lvert 1 - tL \rvert \big) . $$ {#eq:gdes-contraction-factor}
 $0 < t < 2/L$ için $q(t) < 1$ olur ve $t$ adımıyla gradyan inişinin yinelemeleri şunu sağlar:
@@ -70,7 +70,7 @@ En iyi adım, çoğu zaman bilinmeyen $\mu$ değerini gerektirir; kesin doğru a
 
 ## Bir tolerans için adımlar
 
-::: corollary cor:gdes-iteration-count (Bir tolerans için adımlar)
+::: corollary cor:gdes-iteration-count (Bir tolerans için adımlar) {lean="none: the proof needs the convergence rates of gradient descent, which Mathlib does not have"}
 $\varepsilon > 0$ ve $\delta > 0$ olsun.
 
 1. $f$ dışbükey ve L-pürüzsüzse ve bir $x^*$ minimum noktası varsa, $t = 1/L$ ile gradyan inişi için $k \ge L \lVert x_0 - x^* \rVert^2 / (2\varepsilon)$ olan her $k$ değerinde $f(x_k) - f^* \le \varepsilon$ olur.

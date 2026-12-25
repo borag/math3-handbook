@@ -1,7 +1,7 @@
 ---
 title: "Birçok sunucu"
 source: content/P4-stochastic-processes/06-chains-queues/07-ctq-mmc.md
-source_hash: "503798aa"
+source_hash: "29d2b5d0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $c = \infty$ iken her müşteri için bir sunucu vardır ve bütün $k$'ler içi
 
 ## Durağan dağılımlar {#sec:ctq-mmc-law}
 
-::: proposition prop:ctq-mmc (M/M/c kuyruğunun durağan dağılımı)
+::: proposition prop:ctq-mmc (M/M/c kuyruğunun durağan dağılımı) {lean="none: this library has only the algebra of the balance equations, not the recurrence"}
 Hızları @eq:ctq-mmc-rates ile verilen zincir patlamaz.
 
 1. $c < \infty$ olsun. $\rho < 1$ ise zincir pozitif kalıcıdır ve durağan dağılımı şudur:
@@ -27,9 +27,6 @@ $n$ sıçramadan sonra durum en çok $Y_0 + n$'dir, dolayısıyla $q(Y_n) \le \l
 $k \le c$ için çarpım $a^k / k!$'dir. $c < \infty$ için sonraki her çarpan $\lambda / (c \mu) = \rho$'dur, dolayısıyla $k = c$'den itibaren toplam $\frac{a^c}{c!} \sum_{i \ge 0} \rho^i$'dir. Bu toplam ancak ve ancak $\rho < 1$ ise sonludur ve o zaman $\frac{a^c}{c! (1 - \rho)}$'dır. $c = \infty$ için bütün $a^k/k!$'lerin toplamı $e^a$'dır, dolayısıyla $\pi(k) = e^{-a} a^k / k!$'dir.
 :::
 
-::: lean prop:ctq-mmc
-:::
-
 Destek hattı için $a = 2$, $c = 3$ ve $\rho = \frac23$'tür. Dolayısıyla $1/\pi(0) = 1 + 2 + 2 + \frac{8}{6} \cdot 3 = 9$ ve $\pi = \frac19 (1, 2, 2, \frac43, \frac89, \ldots)$'dir (@fig:ctq-mmc). $c = 1$ için önerme, @thm:mkv-mm1 teoreminin geometrik dağılımını verir.
 
 ::: figure fig:ctq-mmc {fig=p4-ctq-mmc width=1.0 panels=3}
@@ -40,7 +37,7 @@ Destek hattı için $a = 2$, $c = 3$ ve $\rho = \frac23$'tür. Dolayısıyla $1/
 
 Bir müşteri, geldiği anda $c$ sunucunun hepsi meşgulse bekler (@fig:ctq-erlang).
 
-::: proposition prop:ctq-erlang-c (Bekleme için Erlang formülü)
+::: proposition prop:ctq-erlang-c (Bekleme için Erlang formülü) {lean="none: this library has only part 3"}
 $c < \infty$ ve $\rho = a / c < 1$ olsun. Şunu tanımlayın:
 $$ C(c, a) = \sum_{k \ge c} \pi(k) = \frac{a^c}{c! \, (1 - \rho)} \, \pi(0) . $$ {#eq:ctq-erlang-c}
 
@@ -61,9 +58,6 @@ burada önce $i \ge j$ üzerinden topladık. Bu, $C(c, a) e^{-c \mu (1 - \rho) s
 (3) $G_k = \sum_{j \le k} a^j / j!$ ve $b_k = (a^k / k!) / G_k$ olsun. O zaman $b_0 = 1$ ve $1/b_k = 1 + G_{k-1} \, k! / a^k = 1 + k / (a \, b_{k-1})$'dir. Bu, $B_k$'nin indirgeme bağıntısıdır, dolayısıyla $B_k = b_k$'dir. @prop:ctq-mmc gereğince
 $$ \frac{1}{C(c, a)} = 1 + (1 - \rho) \frac{G_{c-1}}{a^c / c!} = 1 + (1 - \rho) \Big( \frac{1}{B_c} - 1 \Big) , $$
 ve bu, iddianın kendisidir.
-:::
-
-::: lean prop:ctq-erlang-c
 :::
 
 İndirgeme bağıntısında $B_k$, $(0, 1]$'de kalır. @eq:ctq-erlang-c içindeki kuvvetler ve faktöriyeller birkaç yüz sunucuda taşardı.

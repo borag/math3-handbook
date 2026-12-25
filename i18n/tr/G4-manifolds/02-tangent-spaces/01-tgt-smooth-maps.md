@@ -1,7 +1,7 @@
 ---
 title: Pürüzsüz dönüşümler
 source: content/G4-manifolds/02-tangent-spaces/01-tgt-smooth-maps.md
-source_hash: "59504dea"
+source_hash: "c85edc78"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $M$ pürüzsüz bir $m$-manifold, $N$ pürüzsüz bir $n$-manifold olsun. Bir $F
 $M$ ve $N$, boyutları $m$ ve $n$ olan pürüzsüz manifoldlar olsun. Her $p \in M$ noktasının $p$'de bir $(U, \varphi)$ pürüzsüz haritası ve $F(p)$'de $F(U) \subseteq V$ olacak şekilde bir $(V, \psi)$ pürüzsüz haritası varsa ve
 $$ \hat{F} = \psi \circ F \circ \varphi^{-1} \colon \varphi(U) \to \psi(V) $$ {#eq:tgt-local-rep}
 yerel temsilcisi $\mathbb{R}^m$ ve $\mathbb{R}^n$'nin açık kümeleri arasında bir dönüşüm olarak pürüzsüzse, $F \colon M \to N$ dönüşümüne **pürüzsüz dönüşüm** (smooth map) denir. $\mathbb{R}$'nin haritası $\mathrm{id}$ alınmak üzere, pürüzsüz bir $f \colon M \to \mathbb{R}$ dönüşümüne **manifold üzerinde pürüzsüz fonksiyon** (smooth function on a manifold) denir. $M$ üzerindeki pürüzsüz fonksiyonlar $C^\infty(M)$ kümesini oluşturur.
+:::
+
+::: lean def:tgt-smooth-map
 :::
 
 @fig:tgt-smooth-in-charts içindeki resim, @eq:tgt-local-rep içindeki dönüşümler karesini çizer. $F$ dönüşümü üstten geçer, haritalar aşağı iner ve $\hat{F}$ alttan geçer. Bir $f$ fonksiyonu için $\mathbb{R}$'nin haritası birim dönüşümdür ve yerel temsilci $\hat{f} = f \circ \varphi^{-1}$ olur.
@@ -38,6 +41,9 @@ $F \colon M \to N$ ve $G \colon N \to P$ pürüzsüz dönüşümler olsun. O zam
 $p \in M$ olsun. $G(F(p))$'de bir $(W, \chi)$ haritası, $F(p)$'de $G(V) \subseteq W$ olan bir $(V, \psi)$ haritası ve $p$'de $F(U) \subseteq V$ olan bir $(U, \varphi)$ haritası alın. Bunlar yukarıdaki gibi süreklilikle vardır. O zaman
 $$ \chi \circ (G \circ F) \circ \varphi^{-1} = (\chi \circ G \circ \psi^{-1}) \circ (\psi \circ F \circ \varphi^{-1}) $$
 ifadesi, Öklid uzaylarının açık kümeleri arasındaki pürüzsüz dönüşümlerin bileşkesidir, dolayısıyla pürüzsüzdür. Birim dönüşüm için, $\varphi$ ve $\varphi$ haritalarındaki yerel temsilci $\varphi(U)$'nun birim dönüşümüdür. Bir $\varphi$ haritası için $U$'ya $\varphi$ haritasını, $\varphi(U)$'ya $\mathrm{id}$ haritasını verin. O zaman $\varphi$ ve $\varphi^{-1}$'in her iki yerel temsilcisi de $\varphi(U)$'nun birim dönüşümüdür.
+:::
+
+::: lean prop:tgt-composition
 :::
 
 Son ifade, yeni dilde pürüzsüz bir haritanın tersi pürüzsüz olan pürüzsüz bir dönüşüm olduğunu söyler. Şimdi tanımı Bölüm 1'in uzayları üzerinde test edelim.
@@ -70,6 +76,9 @@ $F \colon SO(3) \to S^2$, $F(A) = A\mathbf{e}_3$ olsun; bu, kuzey kutbunun gör�
 
 ::: definition def:tgt-diffeomorphism (Difeomorfizma)
 Birebir örten olan ve tersi $F^{-1} \colon N \to M$ pürüzsüz olan pürüzsüz bir $F \colon M \to N$ dönüşümüne **manifoldların difeomorfizması** (diffeomorphism of manifolds) denir. Aralarında bir difeomorfizma bulunan iki manifolda **difeomorf** (diffeomorphic) denir.
+:::
+
+::: lean def:tgt-diffeomorphism
 :::
 
 Birim haritalarıyla $\mathbb{R}^n$'nin açık kümeleri için bu, N2'nin [[diffeomorphism|difeomorfizması]]dır. Difeomorf manifoldlar analiz açısından aynıdır. Bir difeomorfizma bir homeomorfizmadır ve @prop:tgt-composition iki difeomorfizmanın bileşkesinin ve bir difeomorfizmanın tersinin difeomorfizma olduğunu gösterir. Her pürüzsüz $\varphi \colon U \to \varphi(U)$ haritası, @prop:tgt-composition gereğince bir difeomorfizmadır.

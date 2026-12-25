@@ -1,7 +1,7 @@
 ---
 title: Lie cebiri
 source: content/G4-manifolds/12-lie-groups/03-lgp-lie-algebra.md
-source_hash: "ed97c227"
+source_hash: "1ca81017"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ [E_1, E_2] = DE_2 \cdot E_1 - DE_1 \cdot E_2 = \begin{pmatrix} 0 & 0 \\ 1 & 0
 Bir $G$ Lie grubu üzerindeki bir $X$ vektör alanı her $g, h \in G$ için $d(L_g)_h X(h) = X(gh)$ koşulunu sağlıyorsa, $X$'e **sol değişmez vektör alanı** (left-invariant vector field) denir. Başka bir deyişle, $X$ her $g$ için kendisiyle $L_g$-ilişkilidir.
 :::
 
+::: lean def:lgp-left-invariant
+:::
+
 $S^1$ üzerinde sol değişmez alanlar $\partial_\theta$'nın sabit katlarıdır, çünkü bir dönme bir noktadaki $\partial_\theta$'yı başka bir noktadaki $\partial_\theta$'ya taşır. Afin grupta $L_{(c, d)}$'nin Jacobi matrisi $cI$'dır, bu yüzden bir sol değişmez alan $X(ca, cb + d) = c X(a, b)$ eşitliğini sağlar. $(a, b) = (1, 0)$ ile bu, $X(c, d) = c X(1, 0)$ demektir. Dolayısıyla sol değişmez alanlar, $u$ ve $v$ sabit olmak üzere $u E_1 + v E_2$ bileşimleridir. @fig:lgp-left-invariant her grupta bir alan çizer.
 
 ::: figure fig:lgp-left-invariant {fig=g4-lgp-left-invariant width=1.0}
@@ -27,6 +30,9 @@ $v \in T_eG$ için $v^L(g) = d(L_g)_e v$ alanını $v^L$ ile gösteririz. Bunlar
 ::: definition def:lgp-lie-algebra (Lie cebiri)
 Çarpık simetrik, yani $[y, x] = -[x, y]$ olan ve aşağıdaki Jacobi özdeşliğini sağlayan bir $[\cdot, \cdot] \colon \mathfrak{g} \times \mathfrak{g} \to \mathfrak{g}$ çift doğrusal dönüşümüyle (parantezle) birlikte bir $\mathfrak{g}$ gerçek vektör uzayına **Lie cebiri** (Lie algebra) denir. Jacobi özdeşliği şudur:
 $$ [x, [y, z]] + [y, [z, x]] + [z, [x, y]] = 0 . $$
+:::
+
+::: lean def:lgp-lie-algebra
 :::
 
 Bir manifold üzerindeki pürüzsüz vektör alanları $\mathfrak{X}(M)$, @thm:vff-bracket-jacobi gereğince sonsuz boyutlu bir Lie cebiri oluşturur. Vektörel çarpımla birlikte $\mathbb{R}^3$ uzayı, vektörel çarpımın @prop:vff-rotation-brackets ispatındaki Jacobi özdeşliği gereğince bir Lie cebiridir. Parantezi $0$ olan her vektör uzayı değişmeli bir Lie cebiridir. $[A, B] = AB - BA$ komütatörüyle birlikte $M(n, \mathbb{R})$ uzayı bir Lie cebiridir: Jacobi özdeşliğinin on iki çarpımını açın, altı çift hâlinde sadeleşirler.
@@ -45,6 +51,9 @@ $$ d(L_g)_h \, v^L(h) = d(L_g)_h \, d(L_h)_e \, v = d(L_{gh})_e \, v = v^L(gh) ,
 yani $v^L$ sol değişmezdir. $X$ sol değişmezse $X(g) = X(g e) = d(L_g)_e X(e) = X(e)^L(g)$ olur. $v \mapsto v^L$ dönüşümü doğrusaldır, $v^L(e) = v$ olduğundan birebirdir ve ispatladığımız üzere sol değişmez alanların üzerine örtendir.
 2. $X$ ve $Y$ sol değişmez olsun. Her $g$ için ikisi de kendileriyle $L_g$-ilişkilidir. @thm:vff-bracket-jacobi içindeki 4. madde gereğince $[X, Y]$ kendisiyle $L_g$-ilişkilidir, yani sol değişmezdir.
 3. 1\. ve 2. maddeler gereğince, $u = [v^L, w^L](e) = [v, w]$ için $[v^L, w^L] = u^L$ olur. Yani 1. maddedeki izomorfizma, $T_eG$'nin parantezini alanların parantezine taşır. Alanların parantezi çift doğrusal ve çarpık simetriktir, Jacobi özdeşliğini de sağlar (@thm:vff-bracket-jacobi), dolayısıyla $T_eG$'nin parantezi de bunları sağlar.
+:::
+
+::: lean thm:lgp-lie-algebra
 :::
 
 Bu parantezle birlikte $T_eG$ uzayına $G$ **Lie grubunun Lie cebiri** (Lie algebra of a Lie group) denir ve bu cebir $\mathfrak{g}$ ya da $\operatorname{Lie}(G)$ ile gösterilir. Boyutu $G$'nin boyutudur. Afin grup için kısmın başındaki hesap, $(1, 0)$ noktasında $v_1 = \partial/\partial a$ ve $v_2 = \partial/\partial b$ için $[v_1, v_2] = v_2$ olduğunu söyler. $T^n$ gibi değişmeli bir grupta sol değişmez alanlar, parantezleri sıfır olan açı alanlarının sabit bileşimleridir. Bu yüzden $\mathfrak{t}^n = \mathbb{R}^n$'nin parantezi $0$'dır.
@@ -78,6 +87,9 @@ $\mathbf{w} \mapsto \hat{\mathbf{w}}$ dönüşümü, $\mathbb{R}^3$'ten $\mathfr
 ::: proof
 Çarpık simetrik bir $3 \times 3$ matrisin köşegen üstünde üç serbest elemanı vardır. Bunlar işaret farkıyla $\mathbf{w}$'nin elemanlarıdır, dolayısıyla dönüşüm bir izomorfizmadır. $\mathbf{x} \in \mathbb{R}^3$ için vektörel çarpımın Jacobi özdeşliği şunu verir:
 $$ [\hat{\mathbf{a}}, \hat{\mathbf{b}}] \mathbf{x} = \mathbf{a} \times (\mathbf{b} \times \mathbf{x}) - \mathbf{b} \times (\mathbf{a} \times \mathbf{x}) = (\mathbf{a} \times \mathbf{b}) \times \mathbf{x} . $$
+:::
+
+::: lean prop:lgp-so3-cross
 :::
 
 $A_1 = \hat{\mathbf{e}}_1$, $A_2 = \hat{\mathbf{e}}_2$, $A_3 = \hat{\mathbf{e}}_3$ ile bu şöyle yazılır:

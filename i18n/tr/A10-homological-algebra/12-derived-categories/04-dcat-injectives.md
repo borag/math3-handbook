@@ -1,7 +1,7 @@
 ---
 title: "İnjektif ve projektif kompleksler"
 source: content/A10-homological-algebra/12-derived-categories/04-dcat-injectives.md
-source_hash: "dece9be1"
+source_hash: "d0cdf681"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $\mathcal{A}$'nın yeterince injektif nesnesi olsun ve $\mathsf{K}^+(\operatorna
 
 ::: proof
 Madde 1, @lem:resl-acyclic-maps ile @prop:dcat-hom önermesidir. Dolayısıyla madde 2'deki funktör tam sadıktır. $\mathsf{D}^+(\mathcal{A})$'nın bir nesnesi, @eq:dcat-truncation gereğince, alttan sınırlı bir $X$ kompleksine izomorftur. @thm:resl-complex-injective gereğince $X$'ten, injektif nesnelerin alttan sınırlı bir kompleksine bir kuazi izomorfizma vardır. Dolayısıyla her nesne görüntüdeki bir nesneye izomorftur. $\mathsf{K}^+(\operatorname{Inj}\mathcal{A})$'daki bir morfizmanın konisinin terimleri injektiftir ve koni alttan sınırlıdır; dolayısıyla $\mathsf{K}^+(\operatorname{Inj}\mathcal{A})$ üçgenlenmiş bir alt kategoridir ve funktör, $Q$'nun kısıtlamasıdır.
+:::
+
+::: lean thm:dcat-injectives
 :::
 
 @fig:dcat-injectives teoremin içeriğini gösterir.

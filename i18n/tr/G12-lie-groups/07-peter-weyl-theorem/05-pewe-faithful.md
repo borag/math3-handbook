@@ -1,7 +1,7 @@
 ---
 title: "Sadık bir temsil"
 source: content/G12-lie-groups/07-peter-weyl-theorem/05-pewe-faithful.md
-source_hash: "36e30e12"
+source_hash: "87428af4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Her kompakt Lie grubu bir matris grubu mudur? Kompakt olmayan Lie grupları içi
 
 ::: definition def:pewe-faithful (Sadık temsil)
 Kompakt bir $G$ grubunun, yalnızca $e$'nin birim dönüşüm olarak etki ettiği bir temsiline **kompakt grubun sadık temsili** (faithful representation of a compact group) denir.
+:::
+
+::: lean def:pewe-faithful
 :::
 
 Bir temsilin çekirdeği kapalı bir normal alt gruptur. $K_1$ ve $K_2$, $V_1$ ve $V_2$'nin çekirdekleri ise $K_1 \cap K_2$, $V_1 \oplus V_2$'nin çekirdeğidir. Bu yüzden çekirdek istediğimiz kadar küçük oluncaya kadar temsil ekleriz.

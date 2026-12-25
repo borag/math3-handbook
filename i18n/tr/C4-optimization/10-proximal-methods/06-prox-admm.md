@@ -1,7 +1,7 @@
 ---
 title: ADMM
 source: content/C4-optimization/10-proximal-methods/06-prox-admm.md
-source_hash: "b2cca48a"
+source_hash: "0355377e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ $u_k$ vektörü artıkların birikimli toplamıdır: $u_k = u_0 + \sum_{j=1}^k r
 
 Yöntemi durdurmak için iki sayı gerekir. Primal artık $r_k = Ax_k + Bz_k - c$ kısıtı ölçer. Dual artık $s_k = \rho A^{\mathsf T} B (z_k - z_{k-1})$, $x$ için optimallik koşulunu ölçer: $x_{k+1}$'in minimallik özelliği gereğince $-A^{\mathsf T} y_{k+1} + s_{k+1}$ vektörü $f$'nin $x_{k+1}$'deki bir alt gradyanıdır ve bir çözümde $-A^{\mathsf T} y_{k+1}$ olurdu. $z$ için koşul her adımdan sonra sağlanır: $-B^{\mathsf T} y_{k+1} \in \partial g(z_{k+1})$.
 
-::: theorem thm:prox-admm-convergence (ADMM'nin yakınsaması)
+::: theorem thm:prox-admm-convergence (ADMM'nin yakınsaması) {lean="none: Mathlib has no convergence results for the ADMM method"}
 $f$ ve $g$ has, dışbükey ve kapalı olsun, @eq:prox-admm içindeki minimizasyonların çözümleri olsun ve @eq:prox-admm-problem probleminin Lagrange fonksiyonu $\mathcal{L}_0$'ın bir eyer noktası $(x^*, z^*, y^*)$ olsun. O zaman her $\rho > 0$ için $k \to \infty$ iken:
 
 1. artıklar $0$'a yakınsar: $r_k \to 0$ ve $s_k \to 0$;
@@ -53,7 +53,7 @@ $f$ ve $g$ has, dışbükey ve kapalı olsun, @eq:prox-admm içindeki minimizasy
 
 $V_k$ enerjisi, @prop:nest-lyapunov önermesindeki $E_k$ enerjisinin rolünü oynar. Teorem her $\rho$ için geçerlidir ama $\rho$ hızı değiştirir. Uygulamada ADMM birkaç on adımda orta düzeyde bir doğruluğa ulaşır, sonra yavaşlar.
 
-::: algorithm alg:prox-admm (Ölçekli biçimde ADMM)
+::: algorithm alg:prox-admm (Ölçekli biçimde ADMM) {lean="none: the routine works with floating point numbers and a tolerance, and Mathlib has no specification for its output"}
 Girdi: @eq:prox-admm-problem problemi ve @eq:prox-admm-scaled içindeki iki minimizasyon için çözücüler, bir $\rho > 0$ parametresi, bir $\varepsilon$ toleransı ve bir $n$ adım sayısı.
 1. $z = z_0$ ve $u = 0$ olsun
 2. $k = 0, 1, \dots, n - 1$ için:

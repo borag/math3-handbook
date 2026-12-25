@@ -1,7 +1,7 @@
 ---
 title: Tensör-Hom eşleniklği
 source: content/A6-modules/06-hom-adjunction/04-hadj-adjunction.md
-source_hash: "b558673f"
+source_hash: "ed99ae86"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $$ \beta(mr, n) = g(n)(mr) = (rg(n))(m) = g(rn)(m) = \beta(m, rn) . $$
 Böylece $\beta$ dengelidir (@def:tnsm-balanced-map) ve @thm:tnsm-universal, $\Psi(g)(m \otimes n) = g(n)(m)$ olan toplamsal bir $\Psi(g)$ dönüşümü verir. Bu dönüşüm $S$-doğrusaldır, çünkü $\Psi(g)(sm \otimes n) = g(n)(sm) = s\, g(n)(m)$ ve saf tensörler $M \otimes_R N$'yi üretir. Şimdi tanımlar gereğince $\Phi(\Psi(g)) = g$ olur ve $\Psi(\Phi(f))$, saf tensörler üzerinde $f$ ile aynı değerleri alır, yani $f$'ye eşittir. Son olarak $\Phi$ toplamsaldır.
 
 3. İki taraf da $n' \in N'$ elemanını $m \mapsto v\bigl(f(m \otimes u(n'))\bigr)$ dönüşümüne gönderir.
+:::
+
+::: lean thm:hadj-adjunction
 :::
 
 $\Phi$ izomorfizmasına **tensör-Hom eşlenikliği** (tensor-Hom adjunction) denir. 3. madde, $\Phi$'nin $N$ ve $P$ değişkenlerindeki dönüşümlerle uyumlu olduğunu söyler. @sec:hadj-functors bunu tam dizileri karşılaştırmak için kullanır. $R$ değişmeli ve $S = R$ olduğunda, her $R$-modül $M$, $mr = rm$ ile bir $(R, R)$-çift modüldür. O zaman teorem şöyle olur:

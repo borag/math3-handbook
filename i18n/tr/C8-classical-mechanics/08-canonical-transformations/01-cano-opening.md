@@ -1,7 +1,7 @@
 ---
 title: "Faz uzayında koordinat değiştirmek"
 source: content/C8-classical-mechanics/08-canonical-transformations/01-cano-opening.md
-source_hash: "5a9e2a08"
+source_hash: "b74b3aac"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ Gerçek bir $2n \times 2n$ $P$ matrisi için şunlar denktir:
 3. $PJP^{\mathsf T} = J$'dir.
 
 Bu durumda $P^{-1} = -JP^{\mathsf T}J$ ve $\det P = 1$'dir. $n = 1$ için $\det P = 1$ koşulu aynı zamanda yeterlidir.
+:::
+
+::: lean prop:cano-linear
 :::
 
 Bunu @exr:cano-linear alıştırmasında ispatlarsınız. $n \ge 2$ için determinant karar vermez: $(q^1, q^2, p_1, p_2)$ sırasıyla $\operatorname{diag}(2, \frac12, 1, 1)$'in determinantı $1$'dir, ama $dq^1 \wedge dp_1$'i $2\,dq^1 \wedge dp_1$'e çevirir. Lean'in Mathlib'inde `Matrix.J` matrisi $-J$'dir. 2 ve 3 koşulları $-J$ ve $J$ için aynıdır.

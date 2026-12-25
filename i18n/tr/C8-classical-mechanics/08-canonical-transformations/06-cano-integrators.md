@@ -1,7 +1,7 @@
 ---
 title: "Simplektik integratörler"
 source: content/C8-classical-mechanics/08-canonical-transformations/06-cano-integrators.md
-source_hash: "a3d80291"
+source_hash: "11c5f4c4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,11 +17,17 @@ $h > 0$ ile **simplektik Euler yöntemi**nin (symplectic Euler method) adımı, 
 $$ p_+ = p - h\nabla U(q) , \qquad q_+ = q + h\nabla T(p_+) . $$ {#eq:cano-symplectic-euler}
 :::
 
+::: lean def:cano-symplectic-euler
+:::
+
 Euler yönteminden (@alg:euler-method) tek farkı, ikinci formülün yeni momentumu kullanmasıdır. Önce $q$'yu değiştiren, sonra darbede yeni konumu kullanan ikinci bir biçimi vardır. Bu bölümde sayılar @eq:cano-symplectic-euler içindekine aittir.
 
 ::: definition def:cano-stormer-verlet (Störmer-Verlet yöntemi)
 $h > 0$ ile **Störmer-Verlet yöntemi**nin (Störmer-Verlet method) adımı şudur:
 $$ p_{1/2} = p - \frac{h}{2}\nabla U(q) , \qquad q_+ = q + h\nabla T(p_{1/2}) , \qquad p_+ = p_{1/2} - \frac{h}{2}\nabla U(q_+) . $$ {#eq:cano-verlet}
+:::
+
+::: lean def:cano-stormer-verlet
 :::
 
 Yönteme leapfrog (birdirbir) yöntemi de denir. Bir tek adımlı yöntemin bir Hamilton sistemi için her adımı, adımın tanımlı olduğu açık küme üzerinde, kanonik bir dönüşümse yönteme **simplektik integratör** (symplectic integrator) denir.
@@ -76,10 +82,16 @@ Son algoritmada $U$'nun iki gradyanı geçer, ama ikincisi bir sonraki adımın 
 $U$ açık bir $W \subseteq \mathbb{R}^n$ kümesi üzerinde, $T$ $\mathbb{R}^n$ üzerinde pürüzsüz olsun. Her $h$ için @eq:cano-symplectic-euler dönüşümü, $W \times \mathbb{R}^n$'den $\mathbb{R}^{2n}$'nin açık bir alt kümesi üzerine kanonik bir difeomorfizmadır.
 :::
 
+::: lean prop:cano-euler-canonical
+:::
+
 Bunu @exr:cano-euler-canonical alıştırmasında ispatlarsınız.
 
 ::: proposition prop:cano-verlet-canonical (Störmer-Verlet kanoniktir)
 $U$ ve $T$ önceki gibi olmak üzere $S_h$, $q_+ \in W$ olan bütün $(q, p) \in W \times \mathbb{R}^n$'lerin açık kümesi üzerinde @eq:cano-verlet adımı olsun. O zaman $S_h$ görüntüsü üzerine kanonik bir difeomorfizmadır ve tersi $S_{-h}$'dir, yani $h$ yerine $-h$ konmuş aynı formüldür.
+:::
+
+::: lean prop:cano-verlet-canonical
 :::
 
 Bunu @exr:cano-verlet-composition alıştırmasında ispatlarsınız. $n = 1$ için açık Euler adımı $(q + hT'(p), p - hU'(q))$ ile karşılaştırın. Türevinin determinantı $1 + h^2T''(p)U''(q)$'dur. Sarkaç için bu $1 + h^2\cos q$'dur ve $1$ değildir. Kararlı durgun noktanın yakınında her adım alanları büyütür.

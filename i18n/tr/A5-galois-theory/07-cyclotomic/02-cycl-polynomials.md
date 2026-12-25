@@ -1,7 +1,7 @@
 ---
 title: Siklotomik polinomlar
 source: content/A5-galois-theory/07-cyclotomic/02-cycl-polynomials.md
-source_hash: "8675f603"
+source_hash: "dca09fc3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \Phi_n(x) = \prod_{\substack{1 \leq a \leq n \\ \gcd(a, n) = 1}} (x - \zeta_n
 yani $\mathbb{C}$ içindeki ilkel $n$. dereceden birim kökler $\zeta$ üzerinden $x - \zeta$ çarpanlarının çarpımı.
 :::
 
+::: lean def:cycl-cyclotomic-polynomial
+:::
+
 Demek ki $\Phi_n$ monik ve derecesi $\varphi(n)$'dir. $p$ asal ise 1'den farklı her $p$. dereceden birim kök ilkeldir, dolayısıyla
 $$ \Phi_p(x) = \frac{x^p - 1}{x - 1} = x^{p-1} + x^{p-2} + \dots + x + 1 . $$
 Bu, A4'teki polinomdur (@prop:irrt-cyclotomic-prime). Ayrıca $\Phi_1 = x - 1$, $\Phi_2 = x + 1$ ve $\Phi_4 = (x - i)(x + i) = x^2 + 1$ olur.
@@ -27,6 +30,9 @@ $$ x^n - 1 = \prod_{d \mid n} \Phi_d(x) . $$
 
 ::: proof
 $\mathbb{C}$ içinde $x^n - 1$, $n$ tane birim kök $a$ üzerinden $x - a$ çarpanlarının çarpımıdır. Her $a$ kökünün bir mertebesi $d$ vardır ve $d \mid n$ olur. O zaman $a$, ilkel bir $d$. dereceden birim köktür. Tersine, $d \mid n$ olan her ilkel $d$. dereceden kök bir $n$. dereceden köktür. $x - a$ çarpanlarını $a$'nın mertebesine göre gruplamak, $\Phi_d$ polinomlarının çarpımını verir.
+:::
+
+::: lean prop:cycl-product
 :::
 
 Dereceleri karşılaştırmak $\sum_{d \mid n} \varphi(d) = n$ verir. Bu, @prop:cos-phi-sum ile aynı sonuçtur. $n = 12$ için formül şöyle yazılır:
@@ -49,6 +55,9 @@ Her $n \geq 1$ için $\Phi_n$, $\mathbb{Z}[x]$ içinde monik bir polinomdur.
 $n$ üzerinden güçlü tümevarım kullanırız. $n = 1$ için $\Phi_1 = x - 1$ olur. $n > 1$ olsun ve her $d < n$ için $\Phi_d \in \mathbb{Z}[x]$ olduğunu varsayalım. @prop:cycl-product gereğince $x^n - 1 = \Phi_n g$ olur ve burada
 $$ g = \prod_{d \mid n, \ d < n} \Phi_d . $$
 Tümevarım gereğince $g$ monik ve katsayıları tam sayıdır. Monik bir polinoma bölmek katsayıların bölünmesini gerektirmez. Bu yüzden $x^n - 1 = qg + r$ ve $\deg r < \deg g$ olacak biçimde $q, r \in \mathbb{Z}[x]$ vardır. $\mathbb{C}[x]$ içinde bölüm ve kalan tektir ve $x^n - 1 = \Phi_n g + 0$ olur. Demek ki $\Phi_n = q$ ve bu, $\mathbb{Z}[x]$ içindedir.
+:::
+
+::: lean thm:cycl-integer-coeffs
 :::
 
 İspat bir algoritmadır. $x^n - 1$ ile başlayın ve $n$'nin her has böleni $d$ için, küçükten büyüğe doğru, $\Phi_d$'ye bölün. Her bölme tamdır ve $\mathbb{Z}[x]$ içinde kalır.

@@ -1,7 +1,7 @@
 ---
 title: İspatların normalleşmesi
 source: content/F7-type-theory/03-curry-howard/04-cuho-normalization.md
-source_hash: "e9d8fd1e"
+source_hash: "51a7dba6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ Girdi: $\Gamma \vdash M : A$ olan bir $M$ ispat terimi ve adım sayısı için b
 1. $M$ bir dolambaçsa onu @def:cuho-detour içindeki gibi indirgenmiş terimiyle değiştirin. $\bot$ türünün indirgenmiş terimi $M$'nin tipini kullanır, bu tipi $\Gamma$ bağlamı verir.
 2. Aksi hâlde $M$'nin parçaları içinde en soldaki en dıştaki dolambacı bulun. Arama bir $\lambda$'nın altına ya da bir case'in dalına inerse $\Gamma$'yı bağlı değişkenle genişletin. Dolambacı değiştirin.
 3. Dolambaç kalmayıncaya ya da sınıra ulaşılıncaya kadar tekrarlayın.
+:::
+
+::: lean alg:cuho-normalize
 :::
 
 ```go file=examples/F7/cuho/normalize.go region=cuho-detour
@@ -213,10 +216,16 @@ burada omurgalardaki $N$ argümanları da normaldir.
 Normal $M$ terimi üzerinde tümevarımla. $M$ bir değişken ya da giriş ise biçimlerden birindedir ve parçaları normaldir. $M$ bir eleme ise ana kısmı olan $P$ normaldir. $P$ bir giriş değildir, çünkü o zaman $M$ birinci türden bir dolambaç olurdu (tipli bir terim başka bir bağlacın girişini eleyemez). $P$ bir abort ya da case değildir, çünkü o zaman $M$ ikinci ya da üçüncü türden bir dolambaç olurdu. Bu yüzden tümevarım hipotezi gereğince $P$ bir omurgadır ve $M$ daha uzun bir omurga, ya da $\operatorname{abort}_A P$, ya da $P$ üzerinde bir case'tir.
 :::
 
+::: lean lem:cuho-normal-shape
+:::
+
 ## Alt formül özelliği
 
 ::: theorem thm:cuho-subformula (Alt formül özelliği)
 $N$ normal olmak üzere $\Gamma \vdash N : A$ olsun. O zaman $N$'nin her alt teriminin, bulunduğu bağlamdaki tipi, $A$'nın ya da $\Gamma$'nın bir formülünün alt formülüdür. Özel olarak, $A$'nın normal bir türetimindeki her formül, $A$'nın ya da bir açık varsayımın alt formülüdür.
+:::
+
+::: lean thm:cuho-subformula
 :::
 
 Yani normal terimler **alt formül özelliği**ne (subformula property) sahiptir: normal bir türetim, sonucunun ya da açık varsayımlarının parçası olmayan hiçbir formülü kullanmaz. [[subformula|Alt formüller]] F2'dekilerdir: $\operatorname{Sub}(A)$ kümesi $A$'yı içerir ve $A$, $B \wedge C$, $B \vee C$ ya da $B \to C$ ise $\operatorname{Sub}(B)$ ve $\operatorname{Sub}(C)$ kümelerini de içerir.
@@ -248,6 +257,9 @@ $\vdash_{\mathrm{i}} A \vee B$ ise $\vdash_{\mathrm{i}} A$ ya da $\vdash_{\mathr
 
 ::: proof
 $A \vee B$'nin kapalı bir terimini ve onun $N$ normal biçimini alın. Son ispattaki gibi $N$ bir omurga, abort ya da case değildir, çünkü bunların serbest bir değişkeni vardır. Yani $N$, $A \vee B$ tipinde bir giriştir: $\vdash N_1 : A$ olan $\operatorname{inl}_B N_1$ ya da $\vdash N_2 : B$ olan $\operatorname{inr}_A N_2$. @thm:cuho-curry-howard gereğince birinci durumda $\vdash_{\mathrm{i}} A$, ikinci durumda $\vdash_{\mathrm{i}} B$ olur.
+:::
+
+::: lean prop:cuho-disjunction
 :::
 
 **Disjonksiyon özelliği** (disjunction property), $\vee$'nın BHK okumasının gerçekleşmesidir: $A \vee B$'nin bir ispatı hangi tarafın geçerli olduğunu söyler ve ispatın normal biçimi hangisi olduğunu gösterir. Klasik mantık bu özelliğe sahip değildir: klasik olarak $\vdash p \vee \neg p$ geçerlidir ama ne $p$ ne de $\neg p$ türetilebilir, çünkü her biri bir değerlemede yanlıştır.

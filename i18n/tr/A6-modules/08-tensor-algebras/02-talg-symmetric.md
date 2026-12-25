@@ -1,7 +1,7 @@
 ---
 title: Simetrik cebir
 source: content/A6-modules/08-tensor-algebras/02-talg-symmetric.md
-source_hash: "3c39997a"
+source_hash: "33cd430c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Bir $M$ modülü için $S(M) = T(M)/I$ cebirine **simetrik cebir** (symmetric al
 $$ S(M) = \bigoplus_{k \geq 0} S^k(M) , \qquad S^0(M) = R , \qquad S^1(M) = M . $$
 :::
 
+::: lean def:talg-symmetric-algebra
+:::
+
 $M$'nin elemanları değişmelidir ve $S(M)$'yi üretir, bu yüzden $S(M)$ değişmelidir. Bir $V$ vektör uzayı için $S^k(V)$, @def:wedge-symmetric-power içindeki simetrik kuvvettir.
 
 ## Polinomlar
@@ -29,6 +32,9 @@ $M$'nin elemanları değişmelidir ve $S(M)$'yi üretir, bu yüzden $S(M)$ deği
 ::: proof
 1. @thm:talg-universal içindeki homomorfizma $F: T(M) \to A$ olsun. $A$ değişmeli olduğundan $F(x \otimes y - y \otimes x) = f(x)f(y) - f(y)f(x) = 0$ olur. Demek ki $I \subseteq \ker F$ ve $F$, @prop:rquo-universal içindeki gibi bir $S(M) \to A$ homomorfizması verir. $M$, $S(M)$'yi ürettiği için bu homomorfizma tektir.
 2. Birinci madde, $\Phi(e_i) = x_i$ olan $\Phi: S(M) \to R[x_1, \dots, x_n]$ dönüşümünü verir. @prop:pring-universal her değişken için bir kez uygulanınca $\Psi(x_i) = e_i$ olan ters yönlü $\Psi$ dönüşümünü verir. İki bileşke de üreteçleri sabit bıraktığı için birim dönüşümdür. $\Phi$, $S^k(M)$'yi $\sum a_i = k$ olan $x_1^{a_1} \cdots x_n^{a_n}$ tek terimlilerinin gerdiği alt modülün üzerine götürür. Böyle bir tek terimli, $k$ yıldız ve $n - 1$ çubuktan oluşan bir sıradır. Bunlardan $\binom{n+k-1}{k}$ tane vardır.
+:::
+
+::: lean thm:talg-polynomials
 :::
 
 Demek ki $S(R^n)$, değişken seçimi yapmadan elde edilen polinom halkasıdır (@fig:talg-symmetric).

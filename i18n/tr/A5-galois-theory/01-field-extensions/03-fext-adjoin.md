@@ -1,7 +1,7 @@
 ---
 title: Eleman eklemek
 source: content/A5-galois-theory/01-field-extensions/03-fext-adjoin.md
-source_hash: "44a8cd96"
+source_hash: "85a910e1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:fext-adjoin (Eleman eklemek)
 $L/K$ bir genişleme olsun ve $S \subseteq L$ olsun. $K(S)$ cismi, $L$'nin $K$'yi ve $S$'yi içeren bütün alt cisimlerinin kesişimidir. $S = \{\alpha_1, \dots, \alpha_n\}$ için $K(\alpha_1, \dots, \alpha_n)$ yazarız ve $K(S)$'nin $S$'yi $K$'ye ekleyerek elde edildiğini söyleriz. Bir $\alpha$ elemanı için $L = K(\alpha)$ ise $L/K$ genişlemesine **basit genişleme** (simple extension) denir.
+:::
+
+::: lean def:fext-adjoin
 :::
 
 @sec:fext-extensions kısmında gördüğümüz gibi alt cisimlerin kesişimi bir alt cisimdir. Bu yüzden $K(S)$, $L$'nin $K$'yi ve $S$'yi içeren en küçük alt cismidir: kesişimdeki cisimlerden biridir ve her birinin içinde yer alır. Cisim, $L$'ye yalnızca $S$'nin elemanları aracılığıyla bağlıdır: $L \subseteq L'$ ise $K(S)$, aşağıdaki @prop:fext-adjoin-quotients gereğince $L$'de ve $L'$'de aynıdır.
@@ -32,6 +35,9 @@ $L/K$ bir genişleme olsun ve $\alpha_1, \dots, \alpha_n \in L$ olsun.
 3. Her $K(T)$, $K(S)$'nin içinde yer alır. $K(T)$'lerin birleşimi $U$ bir alt cisimdir, çünkü $U$'nun herhangi iki elemanı ortak bir $K(T \cup T')$ içinde yer alır. $U$, $K$'yi ve $S$'yi içerir, bu yüzden $U = K(S)$.
 :::
 
+::: lean prop:fext-adjoin-quotients
+:::
+
 Önermenin 2. maddesi, elemanları tek tek ve herhangi bir sırayla ekleyebileceğimizi söyler. Böylece $\mathbb{Q}(\sqrt 2, \sqrt 3) = \mathbb{Q}(\sqrt 2)(\sqrt 3)$, @sec:fext-examples içindeki cisimdir: $u, v \in \mathbb{Q}(\sqrt 2)$ olmak üzere $u + v\sqrt 3$ biçimindeki sayılardan oluşan bu cisim, $\mathbb{Q}(\sqrt 2)$'yi ve $\sqrt 3$'ü içerir ve onları içeren her alt cismin içinde yer alır. Aynı biçimde $\mathbb{Q}(\sqrt[3]{2})$, $a + b\sqrt[3]{2} + c\sqrt[3]{4}$ sayılarının cismidir ve $\mathbb{F}_2(\alpha) = \mathbb{F}_4$'tür.
 
 ## İki üreteçli ve tek üreteçli bir cisim
@@ -46,6 +52,9 @@ $$ \theta^3 = 2\sqrt 2 + 3 \cdot 2 \cdot \sqrt 3 + 3 \cdot \sqrt 2 \cdot 3 + 3\s
 Böylece $\theta^3 - 9\theta = 2\sqrt 2$ ve $11\theta - \theta^3 = 2\sqrt 3$ olur, yani
 $$ \sqrt 2 = \frac{\theta^3 - 9\theta}{2}, \qquad \sqrt 3 = \frac{11\theta - \theta^3}{2} . $$ {#eq:fext-sqrt2-from-theta}
 İkisi de $\mathbb{Q}(\theta)$ içinde yer alır, bu yüzden $\mathbb{Q}(\sqrt 2, \sqrt 3) \subseteq \mathbb{Q}(\theta)$ olur.
+:::
+
+::: lean prop:fext-sqrt2-sqrt3
 :::
 
 İspatın fikri birçok durumda işe yarar. $\theta$'nın kuvvetleri, boyutu 4 olan $\mathbb{Q}(\sqrt 2, \sqrt 3)$ uzayında vektörlerdir. $1, \theta, \theta^2, \theta^3$ doğrusal bağımsız olduklarında uzayı gerer ve her eleman $\theta$'nın bir polinomudur. @sec:fext-finite-algebraic bunu bir programa dönüştürür. Bölüm 4 ilkel eleman teoremini ispatlar: karakteristiği 0 olan cisimlerde her sonlu genişleme basittir. Örneğin @sec:fext-finite-algebraic içindeki program, $\mathbb{Q}(\sqrt[3]{2}, \omega) = \mathbb{Q}(\sqrt[3]{2} + \omega)$ olduğunu gösterir.

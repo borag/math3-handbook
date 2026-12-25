@@ -1,7 +1,7 @@
 ---
 title: Oyunun kuralları
 source: content/A5-galois-theory/03-ruler-compass/01-rcc-rules.md
-source_hash: "7f1ece69"
+source_hash: "42e00eee"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cebiri kullanmak için düzleme koordinatlar koyarız ve $(x, y)$ noktasını $x
 
 ::: definition def:rcc-constructible-number (Çizilebilir sayı)
 $z$ noktasına 0 ve 1 noktalarından cetvel ve pergelle sonlu sayıda adımda ulaşılabiliyorsa $z$ karmaşık sayısına **çizilebilir sayı** (constructible number) denir. Bir gerçek sayı, karmaşık sayı olarak çizilebiliyorsa çizilebilirdir.
+:::
+
+::: lean def:rcc-constructible-number
 :::
 
 Düzlemin ikinci bir eksene ihtiyacı vardır ve onu çizebiliriz. 0 ve 1'den geçen doğru gerçek eksendir, bu doğrunun 0'daki dikmesi ise sanal eksendir (@prop:cns-perpendiculars). Merkezi 0 olan ve 1'den geçen çember, sanal eksenle $i$ ve $-i$ noktalarında kesişir, bu yüzden $i$ çizilebilir bir sayıdır. $z = x + iy$ noktasından iki eksene dikmeler indiririz. Bunlar $x$ ve $iy$ noktalarını verir ve merkezi 0 olan, $iy$'den geçen çember gerçek eksen üzerinde $y$'yi verir. $x$ ve $y$'den $z$'ye dönmek için $x$ noktasında ve $iy$ noktasında dikmeler çizeriz ve bunların kesişim noktasını alırız. Böylece:

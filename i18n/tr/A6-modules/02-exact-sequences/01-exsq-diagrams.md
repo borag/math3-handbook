@@ -1,7 +1,7 @@
 ---
 title: Tam diziler ve diyagramlar
 source: content/A6-modules/02-exact-sequences/01-exsq-diagrams.md
-source_hash: "a8229cfd"
+source_hash: "d4190ed3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Bir modül diyagramının köşelerinde modüller, oklarında homomorfizmalar va
 
 ::: definition def:exsq-commutative-diagram (Değişmeli diyagram)
 Aynı başlangıcı ve aynı sonu olan herhangi iki yol aynı bileşkeyi veriyorsa, modüllerden ve homomorfizmalardan oluşan bir diyagrama *değişmeli diyagram* denir.
+:::
+
+::: lean def:exsq-commutative-diagram
 :::
 
 Üstte ve altta $f: A \to B$, $g: C \to D$, yanlarda $a: A \to C$, $b: B \to D$ olan bir kare için koşul $bf = ga$'dır. Kısa tam dizilerin bir dönüşümü, satırları tam olan

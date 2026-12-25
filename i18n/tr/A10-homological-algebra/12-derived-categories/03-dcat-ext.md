@@ -1,7 +1,7 @@
 ---
 title: "İçerideki Abel kategorisi"
 source: content/A10-homological-algebra/12-derived-categories/03-dcat-ext.md
-source_hash: "614948af"
+source_hash: "b904b16a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Bir nesneyi $0$ derecesine koyan $\mathcal{A} \to \mathsf{D}(\mathcal{A})$ funkt
 $H^0$ funktörü, $\mathcal{A}$'daki $f\colon A \to B$ için $Q(f)$'yi $f$'ye gönderir. Dolayısıyla funktör sadıktır. Gerisi için $A \xleftarrow{s} W \xrightarrow{g} B$ bir çatı olsun. $i > 0$ için $H^i(W) \cong H^i(A) = 0$ olduğundan $\tau^{\le 0}W \to W$ içermesi bir kuazi izomorfizmadır ve $W$ yerine $\tau^{\le 0}W$ koyabiliriz. Bu yüzden $i > 0$ için $W^i = 0$ olsun. $W$'den $0$ derecesindeki bir nesneye bir morfizma, $d^{-1}$'in görüntüsü üzerinde $0$ olan bir $W^0 \to B$ morfizmasıdır. Dolayısıyla kanonik $c\colon W \to W^0/\operatorname{im} d^{-1} = H^0(W)$ morfizması üzerinden çarpanlara ayrılır. $s = \bar{s}c$ ve $g = \bar{g}c$ olsun. O zaman $\bar{s} = H^0(s)$, $\mathcal{A}$'nın bir izomorfizmasıdır ve $c$ bir kuazi izomorfizmadır. Dolayısıyla $Q(g)Q(s)^{-1} = Q(\bar{g}\bar{s}^{-1})$'dir ve funktör tamdır.
 
 $i \neq 0$ için $H^i(X) = 0$ ise $X \leftarrow \tau^{\le 0}X \to H^0(X)$, @prop:chcx-truncation gereğince kuazi izomorfizmalardır.
+:::
+
+::: lean thm:dcat-embedding
 :::
 
 Bu yüzden bir nesne için de onun kompleksi için de $A$ yazarız. $A$ ile kaydırılmış bir $B[n]$ nesnesi arasında yeni morfizmalar olabilir ve onları tanıyoruz.
@@ -44,6 +47,9 @@ Son izomorfizma $Q(\varepsilon)^{-1}$ ile bileşkedir. Bir injektif çözülüml
 *Madde 3.* $\varepsilon\colon P \to A$ bir projektif çözülüm, $i\colon B \to E$ içerme olsun, $\lambda\colon P_0 \to E$ ve $k\colon P_1 \to B$ de @lem:exto-class içindeki gibi olsun, dolayısıyla $ik = \lambda d_1$ ve $c(\xi) = -[k]$'dir. $(k, \lambda)$ çifti bir $P \to \operatorname{cone}(i)$ morfizmasıdır. $\varphi\colon \operatorname{cone}(i) \to A$ ile bileşkesi $\varepsilon$, $\pi\colon \operatorname{cone}(i) \to B[1]$ ile bileşkesi $k$'dir. Dolayısıyla $h = Q(\pi)Q(\varphi)^{-1} = Q(k)Q(\varepsilon)^{-1}$'dir; bu da $[k] = -c(\xi)$'dir.
 
 Şimdi $\mathcal{A}$'nın yalnızca yeterince injektif nesnesi olsun. $\eta\colon B \to I$ ve $\eta'\colon A \to K$ injektif çözülümler, $p$ de $E \to A$ morfizması olsun. @thm:resl-horseshoe gereğince $E$'nin, terimleri $I^j \oplus K^j$, diferansiyeli $d(x, y) = (dx + \tau y, dy)$ ve birinci morfizması, $\mu i = \eta$ olmak üzere, $e \mapsto (\mu e, \eta'pe)$ olan bir çözülümü vardır. O zaman $d\mu + \tau\eta'p = 0$'dır. $1_A$'nın $(0, \eta')$ kaldırmasının kosınırı $\tau\eta'$'dür, dolayısıyla $c(\xi) = \delta(1_A) = -[g]$'dir; burada $g\colon A \to I^1$, $gp = d\mu$ eşitliğini sağlar. $\operatorname{cone}(i)$ üzerindeki $m(b, e) = \mu e$ dönüşümleri $dm + md = \eta[1]\pi - g\varphi$ eşitliğini sağlar, çünkü $d$'nin $I[1]$'deki işareti $-1$'dir. Dolayısıyla $Q(\eta[1])h = Q(g)$'dir ve $h$, $[g] = -c(\xi)$'dir.
+:::
+
+::: lean thm:dcat-ext
 :::
 
 Madde 3'teki işaret, konideki terimlerin sırasından gelir. Her genişleme için $-1$'dir, bu yüzden çoğu zaman yazılmaz. Bu ciltte yerinde kalır ve kompleksler için $H^i(h) = -\delta$ ile uyuşur.

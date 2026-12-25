@@ -1,7 +1,7 @@
 ---
 title: Sabit cisimler
 source: content/A5-galois-theory/06-galois-fundamental-theorem/02-ftgt-fixed.md
-source_hash: "8fd25b6b"
+source_hash: "18d8e52c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Galois grubu cisimlerden gruplara gider: $K$ ile $L$ arasındaki bir $E$ cismi, 
 ::: definition def:ftgt-fixed-field (Sabit cisim)
 $L$ bir cisim ve $H$, $L$'nin otomorfizmalarından oluşan bir küme olsun. $H$'ye ait **sabit cisim** (fixed field) şudur:
 $$ L^H = \{ a \in L : h(a) = a \text{ şu elemanların her biri için: } h \in H \} . $$
+:::
+
+::: lean def:ftgt-fixed-field
 :::
 
 $L^H$, $L$'nin bir alt cismidir. 0 ve 1'i içerir. $h(a) = a$ ve $h(b) = b$ ise $h(a - b) = a - b$, $h(ab) = ab$ olur ve $a \neq 0$ için $h(a^{-1}) = a^{-1}$ olur. $H \subseteq \operatorname{Gal}(L/K)$ ise $K \subseteq L^H$ olur. Böylece $L^H$, $L/K$ genişlemesinin bir ara cismidir. Bir kümenin sabit cismi, o kümenin ürettiği alt grubun sabit cismidir. Bu yüzden $H$'nin bir alt grup olduğunu varsayabiliriz.
@@ -57,6 +60,9 @@ Artin teoreminin ispatı $L$ üzerinde doğrusal cebir kullanır ve bir gruptan 
 $G$ bir grup ve $L$ bir cisim olsun. $L$'nin çarpımsal grubuna giden bir $\chi \colon G \to L^\times$ grup homomorfizmasına $G$'nin $L$ içindeki bir karakteri, kısaca bir **grubun karakteri** (character of a group) denir.
 :::
 
+::: lean def:ftgt-character
+:::
+
 Her $\sigma \colon L \to M$ cisim homomorfizması, bir $L^\times \to M^\times$ karakterine kısıtlanır, çünkü $\sigma(ab) = \sigma(a)\sigma(b)$ ve $a \neq 0$ için $\sigma(a) \neq 0$ olur. Değerleri $L$ içinde olan karakterler, $G \to L$ fonksiyonları olarak toplanabilir ve $L$'nin elemanlarıyla çarpılabilir. Karakterler arasındaki bir bağıntı, $c_i \in L$ olmak üzere $c_1\chi_1 + \dots + c_n\chi_n = 0$ denklemidir. Bu, her $g \in G$ için $\sum c_i\chi_i(g) = 0$ demektir. Sıradaki teorem, yani **karakterlerin bağımsızlığı** (independence of characters), aşikâr bağıntıdan başka bağıntı olmadığını söyler.
 
 ::: theorem thm:ftgt-dedekind (Karakterlerin bağımsızlığı için Dedekind teoremi)
@@ -73,6 +79,9 @@ $$ \sum_{i=1}^m c_i\chi_i(h)\chi_i(g) = 0 \quad \text{şu elemanların her biri 
 İlk bağıntıyı $\chi_m(h)$ ile çarpın ve çıkarın:
 $$ \sum_{i=1}^{m-1} c_i\bigl(\chi_i(h) - \chi_m(h)\bigr)\chi_i(g) = 0 \quad \text{şu elemanların her biri için: } g . $$
 $i = m$ terimi düştü ve $\chi_1$'in katsayısı $c_1(\chi_1(h) - \chi_m(h)) \neq 0$ olur. Bu, sıfırdan farklı katsayısı $m$'den az olan aşikâr olmayan bir bağıntıdır ve bu bir çelişkidir.
+:::
+
+::: lean thm:ftgt-dedekind
 :::
 
 Otomorfizmalar için teorem şunu söyler. $\sigma_1, \dots, \sigma_n$, $L$'nin farklı otomorfizmaları ise ve her $a \in L$ için $\sum c_i\sigma_i(a) = 0$ ise, her $c_i$ sıfırdır. Teoremi $G = L^\times$ ile uygulayın. $a = 0$ durumu bir şey eklemez.
@@ -110,6 +119,9 @@ $\tau \in H$ olsun. $i$ satırının denklemine $\tau$ uygulandığında $\sum_j
 Şimdi $\sigma_1 = 1$ olan satıra bakın: $\sum_j w_jx_j = 0$, burada $x_j \in F$ ve $x_1 = 1$. Yani $w_1, \dots, w_{n+1}$, $F$ üzerinde bağımlıdır. Dolayısıyla $[L : F] \le n$ olur ve madde 1 ispatlanmıştır.
 
 Madde 2 için, $H$'nin her elemanı $F$'yi sabit bırakır, bu yüzden $H \subseteq \operatorname{Gal}(L/F)$ olur. @prop:sepn-aut-equality gereğince $\lvert\operatorname{Gal}(L/F)\rvert \le [L : F] = n = \lvert H\rvert$ olur. Böylece iki grup eşittir.
+:::
+
+::: lean thm:ftgt-artin
 :::
 
 ::: figure fig:ftgt-artin {fig=a5-ftgt-artin width=0.8}

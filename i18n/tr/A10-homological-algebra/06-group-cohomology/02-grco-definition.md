@@ -1,7 +1,7 @@
 ---
 title: "Değişmezler ve türetilmiş funktörleri"
 source: content/A10-homological-algebra/06-group-cohomology/02-grco-definition.md
-source_hash: "4c67407b"
+source_hash: "03a27b6f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,8 +18,14 @@ $G$-modüllerinin bir $\mathbb{Z} \to A$ homomorfizması bir değişmezin seçim
 $H^n(G, A)$ **grup kohomolojisi** (group cohomology), $A \mapsto A^G$'nin $G$-modülleri kategorisi üzerindeki $n$ dereceli sağ türetilmiş funktörünün $A$'daki değeridir.
 :::
 
+::: lean def:grco-cohomology
+:::
+
 ::: definition def:grco-homology (Grup homolojisi)
 $H_n(G, A)$ **grup homolojisi** (group homology), $A \mapsto A_G$'nin $n$ dereceli sol türetilmiş funktörünün $A$'daki değeridir.
+:::
+
+::: lean def:grco-homology
 :::
 
 Demek ki $H^0(G, A) = A^G$ ve $H_0(G, A) = A_G$'dir ve $G$-modüllerinin bir kısa tam dizisi ikisi için de uzun tam diziler verir. @def:exto-ext ve @def:exto-tor gereğince
@@ -51,6 +57,9 @@ $dd(g_0, \dots, g_n)$'de, $i < j$ elemanlarını içermeyen demet iki kez görü
 Değişmeli grupların homomorfizmalarını, $\mathbb{Z}$ üzerinde $h(1) = (1)$ ve $F_n$ üzerinde $h(g_0, \dots, g_n) = (1, g_0, \dots, g_n)$ ile tanımlayın. $dh(g_0, \dots, g_n)$'de $i = 0$ terimi $(g_0, \dots, g_n)$'dir, ötekiler ise $-hd(g_0, \dots, g_n)$'dir; burada $n = 0$ için $d$'nin yerini $\varepsilon$ alır. Demek ki $dh + hd = 1$'dir ve kompleks, değişmeli grupların bir kompleksi olarak büzülebilirdir. Demek ki tamdır.
 
 $G$ grubu $F_n$'nin $G^{n+1}$ tabanını permüte eder ve her yörüngede, ilk elemanı $1$ olan yalnız bir demet vardır. Böyle her demet, yalnız bir $(g_1, \dots, g_n)$ için $[g_1 | \cdots | g_n]$'dir. Demek ki bu elemanlar $\mathbb{Z}[G]$ üzerinde bir tabandır. $[g_1 | \cdots | g_n]$'nin $1$ elemanını atarsak $(g_1, g_1g_2, \dots) = g_1(1, g_2, g_2g_3, \dots)$ elde ederiz. $0 < i < n$ olmak üzere $g_1 \cdots g_i$ elemanını atarsak, onun sol komşusundan sağ komşusuna adım $g_ig_{i+1}$'dir. Son eleman $g_n$'yi de götürür.
+:::
+
+::: lean thm:grco-bar
 :::
 
 Bu, **bar çözülümü**dür (bar resolution); adı, gösterimdeki çubuklardan (bar) gelir. $G$-modüllerinin bir $F_n \to A$ homomorfizması tabandaki değerleriyle verilir. Demek ki $\operatorname{Hom}_G(F_n, A)$, bütün $f\colon G^n \to A$ fonksiyonlarının, yani *kozincirlerin* $C^n(G, A)$ grubudur ve $H^n(G, A)$, şu diferansiyelli kompleksin kohomolojisidir:
@@ -110,6 +119,9 @@ $$ H_1(G, \mathbb{Z}[G]) \to H_1(G, \mathbb{Z}) \to (I_G)_G \to \mathbb{Z}[G]_G 
 Birinci grup $0$'dır, çünkü $\mathbb{Z}[G]$ projektiftir. $\mathbb{Z}[G]_G = \mathbb{Z}[G]/I_G$ modülü $\mathbb{Z}$'dir, dolayısıyla son dönüşüm bir izomorfizmadır. Demek ki $H_1(G, \mathbb{Z}) \cong (I_G)_G = I_G/I_G^2$'dir.
 
 $I_G/I_G^2$'de $gh - 1 = (g-1)(h-1) + (g-1) + (h-1) \equiv (g - 1) + (h - 1)$'dir. Demek ki $g \mapsto g - 1$, $G$'den değişmeli bir gruba bir homomorfizmadır ve $G^{\mathrm{ab}}$ üzerinden çarpanlara ayrılır. Tersine, $\psi\colon I_G \to G^{\mathrm{ab}}$, $g - 1$'i $g$'nin sınıfına gönderen toplamsal dönüşüm olsun. $I_G^2$ grubunu $(g-1)(h-1) = (gh - 1) - (g-1) - (h-1)$ çarpımları üretir ve $\psi$ onları $0$'a gönderir. İki dönüşüm birbirinin tersidir.
+:::
+
+::: lean prop:grco-h1-homology
 :::
 
 ::: check chk:grco-definition

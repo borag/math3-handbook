@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/T5-local-fields/09-witt-vectors/exercises.md
-source_hash: "38e58059"
+source_hash: "88b4500b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -99,6 +99,9 @@ $p = 2$ için $S_0, \dots, S_4$'ü hesaplayın. Terimleri sayın ve bir katsayı
 
 ::: exercise exr:lwit-lean {level=2 lean=true}
 Mathlib ile Lean'de `WittVector p (ZMod p)` ve `ℤ_[p]`'nin izomorf halkalar olduğunu ifade edin ve bunu `WittVector.equiv` ile ispatlayın. Sonra bu izomorfizmanın `verschiebung x`'i, `x`'in görüntüsünün `p` katına götürdüğünü ispatlayın.
+:::
+
+::: lean exr:lwit-lean
 :::
 
 ## Konuşalım

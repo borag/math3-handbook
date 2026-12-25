@@ -1,7 +1,7 @@
 ---
 title: Basit halkalar
 source: content/A6-modules/11-artin-wedderburn/02-artw-simple-rings.md
-source_hash: "eea60ebd"
+source_hash: "a0d360fc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $R$ halkasının bir iki yanlı ideali $I$ için $M_n(I)$ kümesi toplama altın
 $J$, $M_n(R)$ halkasının bir iki yanlı ideali olsun ve $I = \{ a \in R : a E_{11} \in J \}$ alalım. $(rE_{11})(aE_{11})(sE_{11}) = ras E_{11}$ olduğundan $I$ bir iki yanlı idealdir. $A \in J$ için
 $$ E_{1k} \, A \, E_{l1} = a_{kl} E_{11} \in J , $$
 olur. Böylece $A$ matrisinin her elemanı $I$ içindedir ve $J \subseteq M_n(I)$ elde edilir. Tersine, $A \in M_n(I)$ için $A = \sum_{k,l} E_{k1}(a_{kl} E_{11}) E_{1l}$ toplamının her terimi $J$ içindedir, dolayısıyla $M_n(I) \subseteq J$ olur.
+:::
+
+::: lean prop:artw-matrix-ideals
 :::
 
 Böylece $M_2(\mathbb{Z})$ halkasının iki yanlı idealleri $n \geq 0$ için $M_2(n\mathbb{Z})$ idealleridir ve $\mathbb{Z}$ halkasının idealleri gibi sıralanırlar (@fig:artw-two-sided). Sol idealler çok daha fazladır. Satırları $\mathbb{Z} \cdot (1, 2)$ içinde olan matrisler, @prop:artw-left-ideals içindeki argümanla bir sol ideal oluşturur ve bu ideal $M_2(I)$ biçiminde değildir.
@@ -63,6 +66,9 @@ $R$, bir minimal sol ideali $L$ olan basit bir halka olsun. O zaman $R$ yarı ba
 
 ::: proof
 $r \in R$ için $L \to R$, $x \mapsto xr$ dönüşümü, görüntüsü $Lr$ olan bir sol modül dönüşümüdür. $L$ basit olduğundan çekirdeği $0$ ya da $L$'dir. Demek ki $Lr$ ya $0$'dır ya da $L$ ile izomorftur. $\sum_{r \in R} Lr$ toplamı bir sol idealdir ve $(Lr)s = L(rs)$ olduğundan sağdan çarpma altında kapalıdır. Dolayısıyla bir iki yanlı idealdir. $L = L \cdot 1 \neq 0$ idealini içerir, o hâlde $R$ halkasına eşittir. Böylece ${}_R R$, her biri $L$ ile izomorf olan basit alt modüllerin toplamıdır ve $R$ yarı basittir. @thm:ssm-equivalent ve @cor:ssm-ring-finite gereğince $R$, bazı $Lr$ alt modüllerinin sonlu bir direkt toplamıdır, yani $R \cong L^n$. Son iddia @cor:ssm-ring-finite sonucudur.
+:::
+
+::: lean lem:artw-minimal-semisimple
 :::
 
 ::: check chk:artw-simple-rings

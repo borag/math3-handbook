@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G13-schemes/10-smooth-morphisms/exercises.md
-source_hash: "1cc0b63b"
+source_hash: "fb83c8d8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ $X$ ve $Y$, $S$ üzerinde şemalar, $p$ ve $q$, $X \times_S Y$'nin izdüşümler
 
 ::: exercise exr:smo-lean {level=2 lean=true}
 Bir $R[x_i : i \in I]$ polinom halkasının $R$ üzerindeki diferansiyeller modülünün serbest olduğunu Lean'de ifade edin ve ispatlayın.
+:::
+
+::: lean exr:smo-lean
 :::
 
 ::: exercise exr:smo-fifty {level=2 compute=true}

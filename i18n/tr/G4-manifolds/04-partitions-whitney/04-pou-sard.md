@@ -1,7 +1,7 @@
 ---
 title: Sıfır ölçü ve Sard teoremi
 source: content/G4-manifolds/04-partitions-whitney/04-pou-sard.md
-source_hash: "2c827ac7"
+source_hash: "64f7cfa9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ N2 ve N3, sıfır ölçülü kümeleri kutularla ya da aralıklarla yapılan say
 
 ::: definition def:pou-measure-zero (Sıfır ölçülü küme)
 Her $\varepsilon > 0$ için $A$ kümesini örten ve $\sum_j \operatorname{vol}(Q_j) < \varepsilon$ olan sayılabilir çoklukta kapalı küp $Q_1, Q_2, \dots$ varsa, $A \subseteq \mathbb{R}^n$ kümesi sıfır ölçülüdür. Pürüzsüz bir $n$-manifold $M$ içindeki bir $A$ alt kümesi, $M$'nin her pürüzsüz haritası $(U, \varphi)$ için $\varphi(A \cap U)$ kümesi $\mathbb{R}^n$ içinde sıfır ölçülü olduğunda $M$ içinde sıfır ölçülüdür. Bu, **manifoldda sıfır ölçülü** (measure zero in a manifold) olma kavramıdır.
+:::
+
+::: lean def:pou-measure-zero
 :::
 
 Kutular ve küpler aynı sıfır ölçülü kümeleri verir, çünkü bir kutu, toplam hacmi kendi hacmine istediğimiz kadar yakın olan sonlu sayıda küçük küple örtülebilir. Açık ve kapalı küpler de aynı kümeleri verir: her küpü biraz büyütün. $\mathbb{R}^n$ içinde üç olgu tekrar tekrar kullanılır.
@@ -34,6 +37,9 @@ $U \subseteq \mathbb{R}^n$ açık olsun, $F \colon U \to \mathbb{R}^n$ bir $C^1$
 $U$ açık kümesi, aynı merkezli biraz daha büyük bir $K'$ kapalı küpü de $U$ içinde kalacak biçimdeki $K$ kapalı küplerinin sayılabilir bir birleşimidir. İkinci olgu gereğince, böyle tek bir $K$ için $F(A \cap K)$ kümesinin sıfır ölçülü olduğunu göstermek yeterlidir. $K'$ küpü kompakt ve dışbükeydir, $DF$ türevi de onun üzerinde süreklidir; bu yüzden bir $L$ için $K'$ üzerinde $\lVert DF \rVert \le L$ olur. Ortalama değer eşitsizliğine (@thm:mean-value-inequality) göre $\mathbf{x}, \mathbf{y} \in K'$ için $\lVert F(\mathbf{x}) - F(\mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$ olur.
 
 $\varepsilon > 0$ olsun ve $A \cap K$ kümesini toplam hacmi $\varepsilon$'dan küçük $Q_j$ kapalı küpleriyle örtün. Her kenarı, $K$ ile $K'$ küpünün sınırı arasındaki uzaklıktan küçük alabilir ve $K$'ya değmeyen küpleri atabiliriz. O zaman her $Q_j$ kümesi $K'$ içinde kalır. Kenarı $s$ olan bir küpün çapı $\sqrt{n} \, s$ olduğundan görüntüsü yarıçapı $L \sqrt{n} \, s$ olan bir yuvarın, dolayısıyla kenarı $2L\sqrt{n} \, s$ olan bir küpün içinde kalır. Böylece $F(A \cap K)$, toplam hacmi $(2L\sqrt{n})^n \varepsilon$'dan küçük küplerle örtülür. $\varepsilon$ keyfî olduğundan $F(A \cap K)$ sıfır ölçülüdür.
+:::
+
+::: lean prop:pou-measure-zero-invariant
 :::
 
 $\mathcal{A}$, $M$'nin pürüzsüz bir atlası olsun ve $\mathcal{A}$'nın her haritası için $\varphi(A \cap U)$ sıfır ölçülü olsun. $(V, \psi)$ herhangi bir pürüzsüz harita olsun. İkinci sayılabilirlik sayesinde $\mathcal{A}$'nın sayılabilir çoklukta $(U_i, \varphi_i)$ haritası $M$'yi örter ve
@@ -68,6 +74,9 @@ $K \subseteq \mathbb{R} \times \mathbb{R}^{n-1}$ kompakt olsun ve her $K_t = \{ 
 
 ::: proof
 $K \subseteq [a, b] \times \mathbb{R}^{n-1}$ ve $\varepsilon > 0$ olsun. Her $K_t$ dilimi kompakttır, bu yüzden toplam hacmi $\varepsilon$'dan küçük sonlu sayıda açık küple örtülür; bunların birleşimine $O_t$ deyin. Kompakt $K$ kümesi, kapalı $\{ t \} \times (\mathbb{R}^{n-1} \setminus O_t)$ kümesiyle kesişmez, bu yüzden ona pozitif uzaklıktadır. Dolayısıyla $K \cap (I_t \times \mathbb{R}^{n-1}) \subseteq I_t \times O_t$ olacak biçimde $t$'yi içeren bir $I_t$ açık aralığı vardır. Sonlu sayıda $I_t$, $[a, b]$ aralığını örter ve $[a, b]$ içindeki her nokta en çok ikisinde kalana dek aralıkları atabiliriz. Her birinin uzunluğu en çok $1$ ise toplam uzunlukları en çok $2(b - a + 2)$ olur. $I_t \times O_t$ kutuları $K$'yı örter ve toplam hacimleri $2(b - a + 2)\varepsilon$'dan küçüktür.
+:::
+
+::: lean lem:pou-fubini
 :::
 
 ::: theorem thm:pou-sard (Sard teoremi) {lean="none: Mathlib has Sard's theorem only for maps of a vector space to itself"}

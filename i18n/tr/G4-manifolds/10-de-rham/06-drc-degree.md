@@ -1,7 +1,7 @@
 ---
 title: Bir dönüşümün derecesi
 source: content/G4-manifolds/10-de-rham/06-drc-degree.md
-source_hash: "a0d29102"
+source_hash: "d79c89ad"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -114,6 +114,9 @@ $n \ge 1$ olan her $p(z) = z^n + c_{n-1} z^{n-1} + \dots + c_0$ karmaşık polin
 
 ::: proof
 $t \in \mathbb{R}$ için $p_t(z) = z^n + t(c_{n-1} z^{n-1} + \dots + c_0)$ olsun ve $p_t(\infty) = \infty$ olsun. Her iki yanda da $\infty$ yakınında $u = 1/z$ haritasında $p_t$, $u \mapsto u^n / (1 + t c_{n-1} u + \dots + t c_0 u^n)$ dönüşümüdür ve bu, $u = 0$ yakınında $(u, t)$ için pürüzsüzdür. Yani $(z, t) \mapsto p_t(z)$, $S^2$'nin dönüşümlerinin $z^n$'den $p$'ye pürüzsüz bir homotopisidir ve $\deg p = n \ge 1$'dir. $p$'nin kökü olmasaydı $0$ değerini almazdı ve derecesi @prop:drc-degree-count gereğince $0$ olurdu.
+:::
+
+::: lean prop:drc-fundamental-algebra
 :::
 
 İkinci uygulama Gauss dönüşümüdür. $M \subset \mathbb{R}^{n+1}$, dış normali $N \colon M \to S^n$ olan kompakt, bağlantılı bir hiperyüzey olsun (@thm:stk-jordan-brouwer). $S^n$'nin hacim formunun $N$ ile geri çekmesi, Gauss-Kronecker eğriliği $K$ çarpı $M$'nin hacim formudur. Dolayısıyla @eq:drc-degree şunu verir:

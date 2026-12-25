@@ -1,7 +1,7 @@
 ---
 title: "Haslık ölçütü"
 source: content/G13-schemes/06-separated-and-proper/07-vlc-valuative-proper.md
-source_hash: "c957fb5a"
+source_hash: "b8e9b683"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $x \in X$ ve $s'$, $s = f(x)$'in bir özelleşmesi olsun. $K = \kappa(x)$ ve $\s
 $Z = \overline{\{\xi\}} \subseteq X_R$, indirgenmiş yapısıyla alınsın. Bu, fonksiyon cismi $K$ olan bir tamlık şemasıdır. $f$ evrensel kapalı olduğundan $Z$'nin $\operatorname{Spec} R$'deki görüntüsü kapalıdır. Jenerik noktayı içerir, dolayısıyla kapalı noktayı da içerir. $z \in Z$, kapalı noktanın üzerinde bir nokta ve $O = \mathcal{O}_{Z,z}$ olsun. O zaman
 $$ R \subseteq O \subseteq K , \qquad \mathfrak{m}_R \subseteq \mathfrak{m}_O . $$ {#eq:vlc-domination}
 $O = R$ olduğunu iddia ediyoruz. $e \in O$, $e \notin R$ olacak biçimde olsun. $R$ bir değerleme halkası olduğundan $e^{-1} \in \mathfrak{m}_R \subseteq \mathfrak{m}_O$'dur. O zaman $1 = e \cdot e^{-1} \in \mathfrak{m}_O$ olur; bu bir çelişkidir. Demek ki $z$ noktasının kanonik morfizması, $\operatorname{Spec} R$ üzerinde bir $\operatorname{Spec} R = \operatorname{Spec} O \to Z \to X_R$ morfizmasıdır. Jenerik noktada $a'$'dür. Demek ki $a'$'nün ve $\operatorname{Spec} R$'nin birim dönüşümünün diyagramının bir kaldırmasıdır. @lem:vlc-lifts gereğince $X_R \to X$ ile bileşkesi $(a, b)$'nin bir kaldırmasıdır.
+:::
+
+::: lean thm:vlc-proper
 :::
 
 Bu, **haslık için değerleme ölçütü**dür (valuative criterion of properness). İspat her varsayımın ne yaptığını gösterir.

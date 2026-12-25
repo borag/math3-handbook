@@ -1,7 +1,7 @@
 ---
 title: İlkel eleman teoremi
 source: content/A5-galois-theory/04-separability-normality/06-sepn-primitive.md
-source_hash: "8752962e"
+source_hash: "cccff2b7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $L/K$ bir genişleme olsun. $L = K(\gamma)$ olacak şekilde bir $\gamma \in L$ e
 
 ::: theorem thm:sepn-primitive-element (İlkel eleman teoremi)
 Her sonlu ayrılabilir $L/K$ genişlemesinin bir ilkel elemanı vardır. Daha açık söylersek, $L = K(\alpha, \beta)$ sonlu olsun, $\beta$ elemanı $K$ üzerinde ayrılabilir olsun ve $K$ sonsuz olsun. O zaman sonlu sayıda $c \in K$ dışında bütün $c \in K$ için $L = K(\alpha + c\beta)$ olur.
+:::
+
+::: lean thm:sepn-primitive-element
 :::
 
 Bu, **ilkel eleman teoremi**dir (primitive element theorem). İkinci ifadede yalnızca $\beta$'nın ayrılabilir olması gerekir. $\alpha$ herhangi bir cebirsel eleman olabilir.

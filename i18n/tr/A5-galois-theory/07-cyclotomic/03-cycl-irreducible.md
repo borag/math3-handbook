@@ -1,7 +1,7 @@
 ---
 title: Rasyonel sayılar üzerinde indirgenemezlik
 source: content/A5-galois-theory/07-cyclotomic/03-cycl-irreducible.md
-source_hash: "9b4b63e3"
+source_hash: "2f14ecac"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ A4, bir $p$ asalı için $\Phi_p$ polinomunun indirgenemez olduğunu, bir kaydı
 
 ::: theorem thm:cycl-irreducible (Siklotomik polinomlar indirgenemezdir)
 Her $n \geq 1$ için $\Phi_n$ polinomu $\mathbb{Q}$ üzerinde indirgenemezdir. Yani $\Phi_n$, her ilkel $n$. dereceden birim kökün minimal polinomudur ve $[\mathbb{Q}(\zeta_n) : \mathbb{Q}] = \varphi(n)$ olur.
+:::
+
+::: lean thm:cycl-irreducible
 :::
 
 İspat üç adımdan oluşur. $\zeta$ ilkel bir $n$. dereceden birim kök ve $f$ onun $\mathbb{Q}$ üzerindeki minimal polinomu olsun. Birinci adım $f$'yi $\mathbb{Z}[x]$ içine koyar. İkinci adım, $p \nmid n$ olan her $p$ asalı için $\zeta^p$'nin $f$'nin bir kökü olduğunu gösterir. Üçüncü adım, bu tür $p$. kuvvetlerden oluşan bir zincirle her ilkel köke ulaşır.

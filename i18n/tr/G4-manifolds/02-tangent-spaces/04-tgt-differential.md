@@ -1,7 +1,7 @@
 ---
 title: Koordinatlarda diferansiyel
 source: content/G4-manifolds/02-tangent-spaces/04-tgt-differential.md
-source_hash: "0fe59812"
+source_hash: "dfdc75c5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Pürüzsüz bir dönüşüm eğrileri eğrilere taşır, bu yüzden teğet vekt�
 ::: definition def:tgt-differential (Diferansiyel)
 $F \colon M \to N$ pürüzsüz bir dönüşüm ve $p \in M$ olsun. Şu denklemle verilen $dF_p \colon T_pM \to T_{F(p)}N$ dönüşümüne $F$'nin $p$ noktasındaki **diferansiyel**i (differential) denir:
 $$ dF_p(v)(f) = v(f \circ F) \qquad \text{şu değerler için: } v \in T_pM , \ f \in C^\infty(N) . $$ {#eq:tgt-differential}
+:::
+
+::: lean def:tgt-differential
 :::
 
 $f \circ F$ fonksiyonu @prop:tgt-composition gereğince $M$ üzerinde pürüzsüzdür, bu yüzden sağ taraf anlamlıdır. $dF_p(v)$ dönüşümü $f$'ye göre doğrusaldır ve $F(p)$ noktasında bir türetmedir:
@@ -33,6 +36,9 @@ Ayrıca $d(\mathrm{id}_M)_p = \mathrm{id}_{T_pM}$. $F$ bir difeomorfizma ise $dF
 $v \in T_pM$ ve $f \in C^\infty(P)$ için şu eşitlik vardır:
 $$ d(G \circ F)_p(v)(f) = v(f \circ G \circ F) = dF_p(v)(f \circ G) = dG_{F(p)}\big( dF_p(v) \big)(f) . $$
 Birim dönüşüm $d(\mathrm{id})_p(v)(f) = v(f)$ verir. $F$'nin pürüzsüz bir tersi $F^{-1}$ varsa @eq:tgt-chain-rule denklemini $F^{-1} \circ F = \mathrm{id}_M$ ve $F \circ F^{-1} = \mathrm{id}_N$ eşitliklerine uygulayın.
+:::
+
+::: lean thm:tgt-chain-rule
 :::
 
 Bunu N2'deki zincir kuralıyla karşılaştırın: orada ispat için kalan terimlere ilişkin kestirimler gerekiyordu. Burada bütün analiz @thm:tgt-basis içindedir ve zincir kuralı tanımın biçimsel bir sonucudur. Analiz, $dF_p$'yi koordinatlarda hesaplarken geri gelir.
@@ -72,6 +78,9 @@ $(U, \varphi)$ haritasının $p$ noktasındaki **koordinat teğet vektörleri** 
 $$ \frac{\partial}{\partial x^i}\Big|_p = (d\varphi_p)^{-1}\Big( \frac{\partial}{\partial x^i}\Big|_{\varphi(p)} \Big) , \qquad i = 1, \dots, n . $$
 Bunlar, $p$ yakınında tanımlı bir $f$ fonksiyonuna, yerel temsilcisinin kısmi türevleriyle etki eder:
 $$ \frac{\partial}{\partial x^i}\Big|_p f = \frac{\partial \hat{f}}{\partial x^i}\big( \varphi(p) \big) , \qquad \hat{f} = f \circ \varphi^{-1} . $$ {#eq:tgt-coordinate-vector}
+:::
+
+::: lean def:tgt-coordinate-vectors
 :::
 
 Formül, $F = \varphi^{-1}$ ile @eq:tgt-differential denkleminden çıkar, çünkü $(d\varphi_p)^{-1} = d(\varphi^{-1})_{\varphi(p)}$. @cor:tgt-dimension ve ispatı gereğince, $p$ noktasındaki koordinat teğet vektörleri $T_pM$'nin bir tabanını oluşturur. Her $v \in T_pM$ için şu eşitlik vardır:
@@ -139,6 +148,9 @@ $M$ içinde pürüzsüz bir eğri, açık bir $J$ aralığı üzerinde pürüzs�
 $\gamma \colon J \to M$ pürüzsüz bir eğri ve $t_0 \in J$ olsun. Şu vektöre $\gamma$ eğrisinin $t_0$ anındaki hızı denir; **bir eğrinin hızı** (velocity of a curve) böyle tanımlanır:
 $$ \gamma'(t_0) = d\gamma_{t_0}\Big( \frac{d}{dt}\Big|_{t_0} \Big) \in T_{\gamma(t_0)}M . $$
 Bu vektör fonksiyonlara $\gamma'(t_0) f = (f \circ \gamma)'(t_0)$ ile etki eder.
+:::
+
+::: lean def:tgt-velocity
 :::
 
 $(x^i)$ haritasında eğrinin bileşenleri $\hat{\gamma}^i = x^i \circ \gamma$'dir ve @eq:tgt-differential-coordinates, $\gamma'(t_0) = \sum_i (\hat{\gamma}^i)'(t_0) \, \partial/\partial x^i|_{\gamma(t_0)}$ verir. $M$, $\mathbb{R}^n$'nin açık bir kümesiyse bu, N1 ve N2'deki olağan hız vektörüdür.

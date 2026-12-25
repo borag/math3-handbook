@@ -1,7 +1,7 @@
 ---
 title: Sadak temsilleri
 source: content/A6-modules/01-modules-over-rings/06-lmod-quivers.md
-source_hash: "9ee87a59"
+source_hash: "c154087d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Bir **sadak** (quiver) $Q$ yönlü bir çizgedir: sonlu bir köşe kümesi, sonl
 $Q$ bir sadak ve $k$ bir cisim olsun. $Q$ sadağının $k$ üzerinde bir **sadak temsili** (representation of a quiver), her $i$ köşesi için bir $V_i$ vektör uzayı ve her $a$ oku için bir $V_a : V_{s(a)} \to V_{t(a)}$ doğrusal dönüşümü seçmektir. Temsiller arasında bir $f : V \to W$ morfizması, her $a$ oku için $f_{t(a)} V_a = W_a f_{s(a)}$ olacak şekilde $f_i : V_i \to W_i$ doğrusal dönüşümlerinin seçilmesidir. $V$'nin boyut vektörü $\dim V_i$ sayılarını listeler.
 :::
 
+::: lean def:lmod-quiver-representation
+:::
+
 Bütün $V_i$ uzayları sonlu boyutluysa temsil, her ok için uygun boyutlarda bir matris içeren bir listedir. Döngü sadağının bir temsili, tek bir $A : V \to V$ matrisi olan bir $V$ uzayıdır, yani bir $k[x]$-modülüdür. Bir morfizma, $fA = Bf$ koşulunu sağlayan bir $f$ matrisidir, yani $k[x]$-modüllerinin bir homomorfizmasıdır. Kronecker sadağının bir temsili, hiçbir koşula bağlı olmayan bir $A, B : V_1 \to V_2$ matris çiftidir.
 
 Direkt toplamlar köşe köşe oluşturulur: $(V \oplus W)_i = V_i \oplus W_i$ ve oklar üzerinde blok köşegen matrisler alınır. Bir temsil sıfır değilse ve sıfırdan farklı iki temsilin direkt toplamı değilse ayrışmazdır.
@@ -28,7 +31,7 @@ Direkt toplamlar köşe köşe oluşturulur: $(V \oplus W)_i = V_i \oplus W_i$ v
 
 $A_2$ sadağının temsilleri $A : V_1 \to V_2$ matrisleridir. Burada hepsini listeleyebiliriz (@fig:lmod-quiver).
 
-::: proposition prop:lmod-two-vertex (Tek okun temsilleri)
+::: proposition prop:lmod-two-vertex (Tek okun temsilleri) {lean="none: this library has not stated the direct sum yet"}
 $A_2$ sadağının sonlu boyutlu her $A : V_1 \to V_2$ temsili, üç ayrışmaz temsilin kopyalarının direkt toplamıdır:
 $$
 S_1 = (k \to 0), \qquad S_2 = (0 \to k), \qquad P_1 = (k \xrightarrow{1} k).

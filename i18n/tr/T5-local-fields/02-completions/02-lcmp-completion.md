@@ -1,7 +1,7 @@
 ---
 title: "Tamlamanın korudukları"
 source: content/T5-local-fields/02-completions/02-lcmp-completion.md
-source_hash: "d371e419"
+source_hash: "649de74d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ $\sigma$ dönüşümü uzaklıkları korur, çünkü $\lvert \sigma(x) - \sigma(
 $a_n \to x$ ve $b_n \to y$ olsun. O zaman $a_n + b_n \to x + y$ ve $a_nb_n \to xy$ olur ve $L$'nin işlemleri süreklidir. Demek ki $\hat\sigma(x + y) = \hat\sigma(x) + \hat\sigma(y)$ ve $\hat\sigma(xy) = \hat\sigma(x)\hat\sigma(y)$'dir. Ayrıca $\hat\sigma(1) = 1$ ve $\lvert \hat\sigma(x) \rvert = \lim \lvert a_n \rvert = \lvert x \rvert$ olur.
 
 Görüntü, kuruluşu gereğince $\sigma(K)$'nin kapanışının içindedir. $\hat\sigma$ uzaklıkları koruduğundan görüntü tam bir uzaydır, dolayısıyla $L$'de kapalıdır. $\sigma(K)$'yi içerir, dolayısıyla kapanışın tamamıdır.
+:::
+
+::: lean prop:lcmp-extension
 :::
 
 ::: corollary cor:lcmp-recognize (Bir tamlama nasıl tanınır) {lean="none: the proof is long and is left to a later pass"}

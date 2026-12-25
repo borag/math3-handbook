@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G4-manifolds/07-tensors-lie-derivative/exercises.md
-source_hash: "785f383d"
+source_hash: "4a92b872"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -126,4 +126,7 @@ example {B : Type*} [TopologicalSpace B] {F : Type*} [NormedAddCommGroup F] [Nor
     ∃ g' : Bundle.RiemannianMetric E, ∀ b (v w : E b), g'.inner b v w = 2 * g.inner b v w := by
   sorry
 ```
+:::
+
+::: lean exr:tlie-lean
 :::

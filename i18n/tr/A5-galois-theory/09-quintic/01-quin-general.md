@@ -1,7 +1,7 @@
 ---
 title: Genel polinom
 source: content/A5-galois-theory/09-quintic/01-quin-general.md
-source_hash: "fda89988"
+source_hash: "8f558783"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ Madde 3, $f$'nin katsayılarının bağımsız harfler gibi davrandığını sö
 $K$ bir cisim olsun ve $s_1, \dots, s_n$ belirsizler olsun. $K(s_1, \dots, s_n)[x]$ içindeki
 $$ g = x^n - s_1x^{n-1} + s_2x^{n-2} - \dots + (-1)^ns_n $$
 polinomuna $K$ üzerinde $n$. dereceden **genel polinom** (general polynomial) denir.
+:::
+
+::: lean def:quin-general-polynomial
 :::
 
 @thm:quin-general-group içindeki 3. madde gereğince, $s_i \mapsto e_i$ ile verilen $K[s_1, \dots, s_n] \to K[e_1, \dots, e_n]$ halka dönüşümü örtendir ve çekirdeği 0'dır. Bu bir izomorfizmadır, bu yüzden $g$'yi $f$'ye gönderen bir $K(s_1, \dots, s_n) \to E$ cisim izomorfizmasına genişletilir. Parçalanma cisimlerinin tekliğine (@thm:splf-uniqueness) göre, $g$ genel polinomunun $K(s_1, \dots, s_n)$ üzerindeki Galois grubu $S_n$'dir. Kökleri $t_1, \dots, t_n$ gibi $n$ yeni elemandır ve bunların her permütasyonu bir otomorfizmadır.

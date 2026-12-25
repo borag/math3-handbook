@@ -1,7 +1,7 @@
 ---
 title: Tam alanlar
 source: content/G4-manifolds/05-vector-fields-flows/04-vff-complete.md
-source_hash: "acd2838b"
+source_hash: "a83d799d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Kürenin dönmesi bütün zamanlar boyunca sürer, $x^2 \, \partial/\partial x$ 
 
 ::: definition def:vff-complete (Tam alan)
 $M$ üzerindeki pürüzsüz bir $X$ vektör alanının her maksimal integral eğrisi $\mathbb{R}$'nin tamamında tanımlıysa, yani $\mathcal{D} = \mathbb{R} \times M$ ise $X$'e **tam vektör alanı** (complete vector field) denir.
+:::
+
+::: lean def:vff-complete
 :::
 
 @sec:vff-fields içindeki $S^1$, $S^2$, $T^2$ ve $S^3$ alanları tamdır, çünkü eğrilerini $\mathbb{R}$ üzerinde bulduk. $\mathbb{R}$ üzerindeki $x^2 \, \partial/\partial x$ alanı tam değildir. $(0, 1)$ üzerindeki $\partial/\partial x$ alanı da tam değildir, oysa aynı formül $\mathbb{R}$ üzerinde tam bir alan verir. Demek ki tamlık, formüle olduğu kadar manifolda da bağlıdır.

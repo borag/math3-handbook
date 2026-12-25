@@ -1,7 +1,7 @@
 ---
 title: İzomorfizmaları genişletmek
 source: content/A5-galois-theory/02-splitting-fields/04-splf-extend.md
-source_hash: "b2f8132b"
+source_hash: "b35f6c40"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ K(\alpha) \longrightarrow K[x]/(m) \longrightarrow K'[x]/(m^\sigma) \longrigh
 Birincisi $f + (m) \mapsto f(\alpha)$ dönüşümünün tersidir. Üçüncüsü $g + (m^\sigma) \mapsto g(\alpha')$ dönüşümüdür (@thm:fext-simple-structure). Ortadaki $f + (m) \mapsto f^\sigma + (m^\sigma)$ dönüşümüdür. İyi tanımlıdır ve birebir örtendir, çünkü $f \mapsto f^\sigma$ bir halka izomorfizmasıdır ve $(m)$ idealini $(m^\sigma)$ idealinin üzerine götürür. Bileşke $\tau$, $c \in K$ elemanını $\sigma(c)$ elemanına, $\alpha$ elemanını $\alpha'$ elemanına götürür.
 
 $K(\alpha)$ cisminin her elemanı, $c_i \in K$ olmak üzere $\sum_{i<n} c_i\alpha^i$ biçimindedir. $K$ üzerinde $\sigma$ ile uyuşan bir $\rho$ homomorfizması bu elemanı $\sum \sigma(c_i)\rho(\alpha)^i$ elemanına götürür. Dolayısıyla $\rho(\alpha)$ değeri $\rho$'yu belirler ve bu, $\tau$'nun tek olduğunu ispatlar. Bu değer $m^\sigma$ polinomunun bir köküdür, çünkü $0 = \rho(m(\alpha)) = m^\sigma(\rho(\alpha))$. Tersine, $m^\sigma$ polinomunun $M$ içindeki her $\alpha'$ kökü, teoremin ilk kısmı gereğince böyle bir homomorfizma verir. Böylece homomorfizmalar, $m^\sigma$ polinomunun $M$ içindeki farklı kökleriyle karşılık gelir ve en çok $\deg m^\sigma = \deg m$ kök vardır.
+:::
+
+::: lean thm:splf-extension
 :::
 
 @fig:splf-extend, teoremi bir kare olarak çiziyor. Dikey çizgiler içerme dönüşümleridir. Yatay oklar altta $\sigma$, üstte onun genişlemesi $\tau$'dur.

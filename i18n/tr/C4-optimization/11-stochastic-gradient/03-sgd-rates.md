@@ -1,7 +1,7 @@
 ---
 title: "Yakınsama hızları"
 source: content/C4-optimization/11-stochastic-gradient/03-sgd-rates.md
-source_hash: "57419c39"
+source_hash: "eed792fd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Stokastik gradyanların normlarının karelerinin ortalaması üzerinde, çalı�
 $$ \mathbb{E} \lVert \nabla f_{i_k}(x_k) \rVert^2 \le G^2 \quad \text{şu değerlerin her biri için: } k . $$ {#eq:sgd-bounded}
 @eq:sgd-variance-shortcut gereğince sol taraf $\mathbb{E} \lVert \nabla f(x_k) \rVert^2 + \mathbb{E}\, \sigma^2(x_k)$'dir: sınır hem gradyanı hem gürültüyü kapsar. Kuvvetli dışbükey bir $f$ için $\lVert \nabla f(x) \rVert \ge \mu \lVert x - x^* \rVert$ olur, bu yüzden @eq:sgd-bounded, $\mathbb{R}^d$'nin bütün noktaları için sağlanamaz. Yinelemeler sınırlı bir kümede kaldığında, örneğin her yineleme $x^*$'ı içeren bir yuvara izdüşürüldüğünde sağlanır. İzdüşüm $x^*$'a uzaklığı artırmaz (@prop:cvxs-nonexpansive), bu yüzden aşağıdaki ispatlar onunla da geçerlidir.
 
-::: proposition prop:sgd-one-step (SGD'nin bir adımı)
+::: proposition prop:sgd-one-step (SGD'nin bir adımı) {lean="none: the claim is about expected values over random index sequences, which needs probability that is long to set up in Lean"}
 $f$, @eq:sgd-finite-sum biçiminde, bir $x^*$ minimum noktası olan sonlu bir toplam olsun ve @eq:sgd-step ile verilen SGD'yi çalıştırın. O zaman
 $$ \mathbb{E} \lVert x_{k+1} - x^* \rVert^2 = \mathbb{E} \lVert x_k - x^* \rVert^2 - 2 \alpha_k \mathbb{E} \langle \nabla f(x_k), x_k - x^* \rangle + \alpha_k^2 \mathbb{E} \lVert \nabla f_{i_k}(x_k) \rVert^2 . $$ {#eq:sgd-one-step-identity}
 $f$ dışbükeyse ve @eq:sgd-bounded sağlanıyorsa
@@ -33,7 +33,7 @@ Ortalama alın. $x_k - x^*$ vektörü yalnızca $i_0, \dots, i_{k-1}$ indislerin
 
 ## Dışbükey fonksiyonlar
 
-::: theorem thm:sgd-convex-rate (Dışbükey fonksiyonlar için SGD'nin hızı)
+::: theorem thm:sgd-convex-rate (Dışbükey fonksiyonlar için SGD'nin hızı) {lean="none: Mathlib has no convergence rates for stochastic gradient descent"}
 $f$, bir $x^*$ minimum noktası olan dışbükey bir sonlu toplam olsun, $\lVert x_0 - x^* \rVert \le R$ olsun ve @eq:sgd-bounded sağlansın. Bir $K$ adım sayısı sabitleyin, SGD'yi $\alpha = R/(G \sqrt{K})$ sabit adımıyla çalıştırın ve $\bar x_K = \frac1K (x_0 + \dots + x_{K-1})$ olsun. O zaman
 $$ \mathbb{E} f(\bar x_K) - f^* \le \frac{RG}{\sqrt{K}} . $$ {#eq:sgd-convex-rate}
 :::
@@ -51,7 +51,7 @@ Bölüm 10'dan farkı maliyettedir. $\varepsilon$ farkına ulaşmak için SGD'ye
 
 Kuvvetli dışbükey bir $f$ için adımlar, ortalama örneğinde olduğu üzere, $1/k$ gibi küçülebilir.
 
-::: theorem thm:sgd-strong-rate (Kuvvetli dışbükey fonksiyonlar için SGD'nin hızı)
+::: theorem thm:sgd-strong-rate (Kuvvetli dışbükey fonksiyonlar için SGD'nin hızı) {lean="none: Mathlib has no convergence rates for stochastic gradient descent"}
 $f$, $\mu$ modülüyle kuvvetli dışbükey olan ve minimum noktası $x^*$ olan sonlu bir toplam olsun ve @eq:sgd-bounded sağlansın. SGD'yi, bir $k_0 \ge 1$ sayısı için $\alpha_k = 1/\big(\mu (k + k_0)\big)$ adımlarıyla çalıştırın. O zaman her $k \ge 1$ için
 $$ \mathbb{E} \lVert x_k - x^* \rVert^2 \le \frac{C}{k + k_0 - 1} , \qquad C = \max\Big( (k_0 - 1) \lVert x_0 - x^* \rVert^2 , \frac{G^2}{\mu^2} \Big) . $$ {#eq:sgd-strong-rate}
 $k_0 = 1$ için sınır $G^2/(\mu^2 k)$'dir. $f$ ayrıca L-pürüzsüzse $\mathbb{E} f(x_k) - f^* \le \frac{L}{2} \mathbb{E} \lVert x_k - x^* \rVert^2$ olur.
@@ -68,7 +68,7 @@ $1/k$ hızı dışbükey durumdaki $1/\sqrt{k}$'den iyidir ama $\mu$'yü gerekti
 
 Sabit bir adım yakınsamaz ama uygulamada yaygın seçim odur.
 
-::: theorem thm:sgd-constant-step (Sabit adımlı SGD)
+::: theorem thm:sgd-constant-step (Sabit adımlı SGD) {lean="none: Mathlib has no convergence rates for stochastic gradient descent"}
 $f$, $\mu$ modülüyle kuvvetli dışbükey olan ve minimum noktası $x^*$ olan sonlu bir toplam olsun ve @eq:sgd-bounded sağlansın. SGD'yi sabit bir $0 < \alpha \le 1/(2\mu)$ adımıyla çalıştırın. O zaman her $k \ge 0$ için
 $$ \mathbb{E} \lVert x_k - x^* \rVert^2 \le (1 - 2 \alpha \mu)^k \lVert x_0 - x^* \rVert^2 + \frac{\alpha G^2}{2 \mu} . $$ {#eq:sgd-constant-step}
 :::

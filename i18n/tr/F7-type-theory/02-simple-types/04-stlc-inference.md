@@ -1,7 +1,7 @@
 ---
 title: Tip çıkarımı
 source: content/F7-type-theory/02-simple-types/04-stlc-inference.md
-source_hash: "60a9d4fe"
+source_hash: "6a05e682"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -67,6 +67,9 @@ Girdi: kapalı bir saf $M$ terimi. Çıktı: $M$'nin esas tipi ya da $M$'nin tip
 6. Değilse, $A = A_1 \to A_2$ ve $B = B_1 \to B_2$ ise $A_1 = B_1$ ve $A_2 = B_2$ denklemlerini $E$'nin başına koyun.
 7. Değilse başarısız olun: denklem bir temel tipi başka bir temel tipe ya da bir oka eşitliyor.
 8. 2\. adıma gidin.
+:::
+
+::: lean alg:stlc-infer
 :::
 
 5\. adım bir değişkeni çözen adımdır ve içindeki test, bulunma kontrolüdür (occurs check). $\lambda x.x x$ teriminin $t_1 = t_1 \to t_2$ denklemi burada başarısız olur: hiçbir ağaç, kendisini öz parça olarak içeren bir ağaca eşit olamaz. 4'ten 7'ye kadar olan adımlar, her adımda günlüğüne bir satır yazan `Unify` fonksiyonudur: 4. adım için “drop”, 5. adım için “put”, 6. adım için “split” ve başarısızlıkta “fail”.

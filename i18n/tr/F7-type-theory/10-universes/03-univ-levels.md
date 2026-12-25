@@ -1,7 +1,7 @@
 ---
 title: "Düzey ifadeleri"
 source: content/F7-type-theory/10-universes/03-univ-levels.md
-source_hash: "dc09eda5"
+source_hash: "b694d8d7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ Girdi: $u_1, \dots, u_n$ değişkenlerinde $l$ ve $m$ düzey ifadeleri. Çıktı
 4. Adım 3 her durumda başarılı olursa evet döndürün.
 :::
 
+::: lean alg:univ-levels
+:::
+
 ::: theorem thm:univ-level-decidable (Düzey kısıtlarına karar verilebilir)
 @alg:univ-levels, $l \le m$ olup olmadığına karar verir. Demek ki düzey ifadeleri arasındaki $l \le m$ ve $l \equiv m$ bağıntılarına karar verilebilir.
 :::
@@ -72,6 +75,9 @@ Girdi: $u_1, \dots, u_n$ değişkenlerinde $l$ ve $m$ düzey ifadeleri. Çıktı
 Bir $Z$ durumunda, bu durumun her $\rho$ değerlemesi için adım 2'nin biçimi ifadeyle aynı değeri alır. Bunu ifade üzerinde tümevarımla görürüz. $\mathrm{imax}\,l\,m$ için $m$'nin biçimi $0$'dır ya da bir $u + k$ parçası ya da $c \ge 1$ sabiti vardır. Birinci durumda $m$'nin değeri 0'dır. Öteki durumlarda değer en az 1'dir, çünkü bu durumda $u \ge 1$'dir. Yani adım 2'nin kuralı @def:univ-imax ile uyuşur. $c$'yi atmak değeri korur, çünkü $u + k \ge k + 1 \ge c$.
 
 Adım 3 başarılı olursa, durumun her $\rho$ değerlemesi için birinci biçimin her parçası ikincinin bir parçasından büyük değildir, yani orada $l \le m$ olur. Adım 3'ün başarısız olduğunu varsayalım. Bir $u + k$ parçası için $k' \ge k$ olan bir $u + k'$ parçası yoksa, $u = N$ alın ve $Z$ dışındaki öteki değişkenleri 1 alın. Birinci biçim en az $N + k$ olur. İkinci biçim en çok, bir sabit ile $N + k - 1$ değerinin büyüğüdür; $u$ yoksa en çok bir sabittir. Büyük $N$ için bu, $[\![l]\!]_\rho > [\![m]\!]_\rho$ verir. $c$ başarısız olursa, $Z$ dışındaki bütün değişkenleri 1 alın: birinci biçim en az $c$ olur, ikinci biçim ise $\max(d, 1 + k'_1, \dots) < c$ olur. Böylece $l \le m$ ancak ve ancak adım 3, $2^n$ durumun her birinde başarılı ise geçerlidir.
+:::
+
+::: lean thm:univ-level-decidable
 :::
 
 Adım 3'ün denetimi `examples/F7/univ` içindeki `leq` fonksiyonudur:

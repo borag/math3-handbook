@@ -1,7 +1,7 @@
 ---
 title: Proksimal gradyan yöntemi
 source: content/C4-optimization/10-proximal-methods/04-prox-gradient.md
-source_hash: "97aee278"
+source_hash: "4a0830cc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ $$ F(x) - F(y^+) \ge \frac{L}{2} \lVert y^+ - y \rVert^2 + L \langle y^+ - y, y 
 
 $f$ aynı zamanda $\mu$-kuvvetli dışbükey ise (@def:cvxf-strongly-convex), dışbükeylik sınırı $\frac{\mu}{2} \lVert x - y \rVert^2$ terimini kazanır ve @eq:prox-basic eşitsizliğinin sağ yanı da onu kazanır.
 
-::: theorem thm:prox-gradient-rate (Proksimal gradyan yönteminin hızı)
+::: theorem thm:prox-gradient-rate (Proksimal gradyan yönteminin hızı) {lean="none: Mathlib has no convergence rates for the proximal gradient method"}
 $f$ dışbükey ve L-pürüzsüz, $g$ has, dışbükey ve kapalı olsun ve $x^*$, $F = f + g$ fonksiyonunu minimize etsin. @eq:prox-gradient yöntemini $x_0 \in \operatorname{dom} g$ noktasından çalıştırın.
 
 1. $F(x_k)$ değerleri artmaz ve $k \ge 1$ için şu eşitsizlik geçerlidir:
@@ -80,7 +80,7 @@ Bölüm 4 aynı sayıyı dualden bulmuştu. $\lambda$ için bir arama buradan ba
 
 $L$ sabiti bilinmiyor olabilir ya da çözüm yakınındaki eğrilikten büyük olabilir. Geri izleme, modele uygulanan @alg:gdes-backtracking testiyle işe yarayan bir adım bulur.
 
-::: algorithm alg:prox-ista (Geri izlemeli proksimal gradyan yöntemi)
+::: algorithm alg:prox-ista (Geri izlemeli proksimal gradyan yöntemi) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Girdi: $f$ ve gradyanı, $\operatorname{prox}_{\lambda g}$ operatörü, bir $x_0$ başlangıç noktası, bir $L_0 > 0$ ilk tahmini, bir $\eta > 1$ çarpanı ve bir $n$ adım sayısı.
 1. $x = x_0$ ve $L = L_0$ olsun
 2. $k = 0, 1, \dots, n - 1$ için:
@@ -114,7 +114,7 @@ L *= eta
 
 Uygulamada lassoyu birçok $\lambda$ değeri için çözer ve birini, yeni verilere uyumuna göre seçeriz (@sec:prox-link-p2). Her çözüm bir önceki çözümden başlar; buna sıcak başlangıç denir.
 
-::: algorithm alg:prox-lasso-path (Lasso yolu)
+::: algorithm alg:prox-lasso-path (Lasso yolu) {lean="none: the routine works with floating point numbers and a tolerance, and Mathlib has no specification for its output"}
 Girdi: $A$, $b$, bir $N$ ağırlık sayısı, bir $\theta \in (0, 1)$ oranı, bir $\varepsilon$ toleransı.
 1. $\lambda_{\max} = \lVert A^{\mathsf T} b \rVert_\infty$, $L = \lVert A \rVert^2$ ve $x = 0$ olsun
 2. $j = 0, 1, \dots, N$ için:

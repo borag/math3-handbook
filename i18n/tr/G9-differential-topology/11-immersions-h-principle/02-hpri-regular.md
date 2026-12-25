@@ -1,7 +1,7 @@
 ---
 title: Düzenli homotopi
 source: content/G9-differential-topology/11-immersions-h-principle/02-hpri-regular.md
-source_hash: "940722fa"
+source_hash: "6c2d32d1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ $c$, bir açısı $u$ olan regüler bir kapalı eğri olsun.
 :::
 
 ::: example ex:hpri-turning (Dönme sayıları)
-$k \neq 0$ için $e^{2\pi i k s}$ eğrisi çemberin çevresini $k$ kez dolanır; $k < 0$ ise bunu negatif yönde yapar. Türevi $2\pi i k \, e^{2\pi i k s}$ olduğundan dönme sayısı $k$'dir. Özel olarak, çemberin ve ters yönlü çemberin dönme sayıları $1$ ve $-1$'dir. @prop:hpri-turning gereğince düzlemdeki hiçbir düzenli homotopi çemberin içini dışına çevirmez.
+$k \neq 0$ için $e^{2\pi i k s}$ eğrisi çemberin çevresini $|k|$ kez dolanır; $k < 0$ ise bunu negatif yönde yapar. Türevi $2\pi i k \, e^{2\pi i k s}$ olduğundan dönme sayısı $k$'dir. Özel olarak, çemberin ve ters yönlü çemberin dönme sayıları $1$ ve $-1$'dir. @prop:hpri-turning gereğince düzlemdeki hiçbir düzenli homotopi çemberin içini dışına çevirmez.
 
 $c(s) = \bigl( \sin 2\pi s, \sin 4\pi s \bigr)$ sekiz eğrisi için $c'(s) = 2\pi (\cos 2\pi s, 2\cos 4\pi s)$ olur. $\cos 2\pi s = 0$ ise $\cos 4\pi s = -1$ olur, bu yüzden $c$ regülerdir. Ayrıca $c'(-s) = c'(s)$ olur. Bu yüzden $u(-s) - u(s)$ sabittir ve $s = 0$'da değeri $0$'dır. Bu, $u(1/2) = u(-1/2)$ verir ve dönme sayısı $0$'dır. @fig:hpri-turning dört farklı dönme sayısına sahip eğriler gösteriyor.
 :::

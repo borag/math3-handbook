@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A5-galois-theory/08-radicals/exercises.md
-source_hash: "0aad1f74"
+source_hash: "114901af"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ open Polynomial in
 example : Group.IsSolvable ((X ^ 5 - C (2 : ℚ)).Gal) := by
   sorry
 ```
+:::
+
+::: lean exr:kumm-lean-x5-minus-2
 :::
 
 ::: exercise exr:kumm-xp-minus-a {level=3}

@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/T5-local-fields/10-positive-characteristic/exercises.md
-source_hash: "42101e3b"
+source_hash: "75004aec"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -109,6 +109,9 @@ $q$ tek sayı olsun ve $g \in \mathbb{F}_q[t]$ monik, karesiz ve derecesi $3$ ol
 
 ::: exercise exr:lpos-lean {level=2 lean=true}
 Sonlu bir cisim üzerinde $d$'den çok değişkenli, derecesi $d \geq 1$ olan bir formun aşikâr olmayan bir sıfırı olduğunu Lean'de ispatlayın. Mathlib'de Chevalley ve Warning'in teoremi `char_dvd_card_solutions` adıyla vardır.
+:::
+
+::: lean exr:lpos-lean
 :::
 
 ## Konuşalım

@@ -1,7 +1,7 @@
 ---
 title: "Bir çözülümün uzunluğu"
 source: content/A10-homological-algebra/03-resolutions/07-resl-length.md
-source_hash: "7c42c332"
+source_hash: "62303bbb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $0 \to \Omega_{n+1}(P) \to P_n \to \Omega_n(P) \to 0$ satırları bütün $n \ge
 
 ::: definition def:resl-dimension (Projektif ve injektif boyut)
 $\operatorname{pd} M$ **projektif boyut**u (projective dimension), $M$'nin uzunluğu en çok $n$ olan bir projektif çözülümü bulunan en küçük $n \geq 0$'dır. $\operatorname{id} M$ **injektif boyut**u (injective dimension), $M$'nin uzunluğu en çok $n$ olan bir injektif çözülümü bulunan en küçük $n \geq 0$'dır. Böyle bir $n$ yoksa boyut $\infty$'dur.
+:::
+
+::: lean def:resl-dimension
 :::
 
 Demek ki ancak ve ancak $M$ projektif ise $\operatorname{pd} M = 0$'dır ve $\operatorname{pd} 0 = 0$'dır. Kısa bir çözülüm bir üst sınır verir. Sonraki teorem, tek bir çözülümün belirleyici olduğunu söyler.

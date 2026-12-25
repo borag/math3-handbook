@@ -1,7 +1,7 @@
 ---
 title: "Çekirdekler ve normal alt gruplar"
 source: content/A8-representations-of-finite-groups/04-character-tables/03-ctab-kernels.md
-source_hash: "e230b76b"
+source_hash: "52eb4f73"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir $\rho$ temsilinin bir $\ker\rho$ çekirdeği vardır; bu, $G$'nin bir normal
 
 ::: definition def:ctab-kernel (Bir karakterin çekirdeği)
 $G$'nin bir $\chi$ karakteri verilsin. $\ker\chi = \{g \in G : \chi(g) = \chi(1)\}$ kümesine **karakterin çekirdeği** (kernel of a character) denir. Çekirdeği $\{1\}$ olan bir karakter sadıktır.
+:::
+
+::: lean def:ctab-kernel
 :::
 
 ::: proposition prop:ctab-kernel (Çekirdek satırdan okunur)
@@ -26,6 +29,9 @@ $\chi$, bir $\rho$ temsilinin karakteri olsun.
 2. Maschke teoremi gereğince $\rho$, her $i$ için, karakteri $\chi_i$ olan bir $\rho_i$ temsilinin $a_i$ kopyasının direkt toplamına denktir. Blok köşegen bir matris ancak ve ancak her bloğu $I$ ise $I$'dır. Demek ki $\ker\rho = \bigcap_i \ker\rho_i$ olur ve 1. madde bunu iddiaya dönüştürür.
 :::
 
+::: lean prop:ctab-kernel
+:::
+
 $\chi$'nin tablodaki satırı, $\chi$'nin $\chi(1)$ değerini aldığı sınıfları gösterir. Bunların birleşimi $\ker\chi$, büyüklüklerinin toplamı $|\ker\chi|$'dir. $S_4$ için $\chi_2 = 2, 0, 2, -1, 0$ satırı $1$'in ve $(1\ 2)(3\ 4)$'ün sınıflarında $2$ değerini alır. Demek ki $\ker\chi_2$'nin $1 + 3 = 4$ elemanı vardır. Bu, $V_4$ Klein dörtlü grubudur.
 
 ## Yükseltilmiş karakterler
@@ -34,6 +40,9 @@ $N$, $G$'nin bir normal alt grubu ve $\pi: G \to G/N$ bölüm dönüşümü olsu
 
 ::: definition def:ctab-lift (Bir karakterin yükseltmesi)
 Bir **karakterin yükseltmesi** (lift of a character) şöyle tanımlanır: $G/N$'nin bir $\psi$ karakterinin $G$'ye yükseltmesi, $\tilde{\chi}(g) = \psi(gN)$ olan $\tilde{\chi} = \psi \circ \pi$ karakteridir.
+:::
+
+::: lean def:ctab-lift
 :::
 
 ::: proposition prop:ctab-lift (Yükseltme birebir örten bir dönüşümdür) {lean="none: the proof needs that a representation of G/N is irreducible exactly when its lift to G is, which is left to a later pass"}

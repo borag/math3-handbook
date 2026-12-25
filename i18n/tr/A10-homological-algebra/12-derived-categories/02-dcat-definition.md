@@ -1,7 +1,7 @@
 ---
 title: "Türetilmiş kategori"
 source: content/A10-homological-algebra/12-derived-categories/02-dcat-definition.md
-source_hash: "184e57ff"
+source_hash: "3c3f4187"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\mathcal{A}$ bir Abel kategorisi, $\mathcal{N}$ de $\mathsf{K}(\mathcal{A})$'da
 $\mathcal{A}$'nın **türetilmiş kategori**si (derived category) şu Verdier bölümüdür:
 $$ \mathsf{D}(\mathcal{A}) = \mathsf{K}(\mathcal{A})/\mathcal{N} , \qquad Q\colon \mathsf{K}(\mathcal{A}) \to \mathsf{D}(\mathcal{A}) . $$ {#eq:dcat-quotient}
 $\mathsf{D}^+(\mathcal{A})$, $\mathsf{D}^-(\mathcal{A})$ ve $\mathsf{D}^b(\mathcal{A})$ tam alt kategorileri, sırasıyla, kohomolojisi alttan sınırlı, üstten sınırlı ve sınırlı olan komplekslerden oluşur. Bir $R$ halkası için, sol modüllerle, $\mathsf{D}(\mathsf{Mod}_R)$ yerine $\mathsf{D}(R)$ yazarız.
+:::
+
+::: lean def:dcat-derived-category
 :::
 
 $s$'si bir kuazi izomorfizma olan bir $A \xleftarrow{s} W \xrightarrow{f} B$ çiftine $A$'dan $B$'ye bir **çatı** (roof) denir ve bu çift $Q(f)Q(s)^{-1}$ morfizmasının yerini tutar. İki çatının bileşkesini almak için, @fig:dcat-roof içindeki gibi, orta kısım bir kareye tamamlanır.
@@ -36,6 +39,9 @@ $s$'si bir kuazi izomorfizma olan bir $A \xleftarrow{s} W \xrightarrow{f} B$ çi
 *Madde 3.* $H^i$ kuazi izomorfizmaları izomorfizmalara gönderir, dolayısıyla $Q$ üzerinden çarpanlara ayrılır. Bütün $H^i(Q(f)Q(s)^{-1})$'ler izomorfizma ise bütün $H^i(f)$'ler de öyledir, dolayısıyla $Q(f)$ bir izomorfizmadır. Son ifade, kalın $\mathcal{N}$ alt kategorisi için @prop:tria-verdier-kernel önermesidir.
 :::
 
+::: lean prop:dcat-roofs
+:::
+
 Madde 3 bir morfizma gerektirir. Kohomolojileri izomorf olan iki kompleks izomorf olmayabilir, çünkü izomorfizmaları indükleyen hiçbir morfizma bulunmayabilir.
 
 ## Üçgenler
@@ -50,6 +56,9 @@ dizide doğal olan seçkin bir üçgendir. Kohomolojide $H^i(h) = -\delta$'dır.
 Birinci cümle, @thm:tria-homotopy-category teoremindeki üçgenlenmiş $\mathsf{K}(\mathcal{A})$ kategorisiyle, @thm:tria-verdier-quotient teoremidir.
 
 $A \xrightarrow{f} B \xrightarrow{\iota} \operatorname{cone}(f) \xrightarrow{\pi} A[1]$ üçgeni $\mathsf{K}(\mathcal{A})$'da seçkindir, dolayısıyla görüntüsü seçkindir. @prop:lexh-ses-cone gereğince $\varphi$ bir kuazi izomorfizmadır ve $\varphi\iota = g$'dir. Dolayısıyla $(1, 1, Q(\varphi))$ bu görüntüden @eq:dcat-triangle üçgenine bir izomorfizmadır. Kısa tam dizilerin bir morfizması, konilerin $\varphi$ ve $\pi$ ile değişmeli olan bir morfizmasını verir, dolayısıyla $h$ doğaldır. @eq:lexh-sign gereğince $H^i(h) = H^i(\pi)H^i(\varphi)^{-1} = -\delta$'dır.
+:::
+
+::: lean thm:dcat-triangulated
 :::
 
 $\mathsf{K}(\mathcal{A})$'da kısa bir tam dizi, her derecede parçalanıyorsa bir üçgen verir, ama genel olarak vermez. Şimdi her kısa tam dizi bir üçgen verir. Tek bir $X$ kompleksi için @prop:chcx-truncation şu *kesme üçgenini* verir:
@@ -78,6 +87,9 @@ birebir örtendir. Aynı biçimde, her asiklik $N$ için $\operatorname{Hom}_{\m
 
 ::: proof
 $s\colon W \to P$, konisi $N$ olan bir kuazi izomorfizma olsun. $P \to N$ dönüşümü $0$'dır, dolayısıyla $1_P$, $\mathsf{K}(\mathcal{A})$'da $su = 1$ olan bir $u\colon P \to W$'ye kaldırılır (@prop:tria-long-exact). O zaman $P$'den $X$'e bir $(s, f)$ çatısı $Q(f)Q(s)^{-1} = Q(f)Q(u) = Q(fu)$'dur, dolayısıyla $Q$ örtendir. $Q(f) = 0$ ise böyle bir $s$ için $fs = 0$ ve $f = fsu = 0$ olur. İkinci ifade, $\mathcal{A}^{\mathrm{op}}$ için birinci ifadedir.
+:::
+
+::: lean prop:dcat-hom
 :::
 
 ::: check chk:dcat-definition

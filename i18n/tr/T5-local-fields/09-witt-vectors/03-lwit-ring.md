@@ -1,7 +1,7 @@
 ---
 title: "W(A) halkası"
 source: content/T5-local-fields/09-witt-vectors/03-lwit-ring.md
-source_hash: "5f0dfc14"
+source_hash: "da9b6f7c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ x + y = (S_n(x, y))_{n \geq 0} , \qquad xy = (P_n(x, y))_{n \geq 0} , \qquad 
 burada $S_n(x, y)$, $S_n$'nin $X_i = x_i$ ve $Y_i = y_i$ için değeridir ve $P_n$ ile $I_n$ için de durum aynıdır. $0 = (0, 0, 0, \ldots)$ ve $1 = (1, 0, 0, \ldots)$ koyuyoruz.
 
 $w_n(x) = w_n(x_0, \dots, x_n) \in A$ elemanına $x$'in $n$-inci **hayalet bileşen**i (ghost component) denir. $w(x) = (w_0(x), w_1(x), \ldots)$ olan $w: W(A) \to A^{\mathbb{N}}$ dönüşümü *hayalet dönüşümdür*.
+:::
+
+::: lean def:lwit-witt-vector
 :::
 
 Polinomlar, bütün $x, y \in W(A)$ ve bütün $n$'ler için şunlar geçerli olsun diye yapıldı:
@@ -44,6 +47,9 @@ Plan, halka yasalarını önce hayalet dönüşümün birebir olduğu yerde ispa
 *Madde 2.* $W(h)$'nin işlemleri koruduğunu teoremden önce gördük. Bileşkeler için iki kural $W(h)$'nin tanımından çıkar.
 :::
 
+::: lean thm:lwit-ring
+:::
+
 2\. madde $W$'nin bir *funktör* olduğunu söyler: halkalar için, her homomorfizma için de bir değeri olan ve bileşkeleri koruyan bir kural. Bu, biçimsel bir açıklamadan fazlasıdır. İspatın aracıdır ve onu sıradaki üç kısmın her birinde yeniden kullanıyoruz. Bileşenleri evrensel polinomlarla verilen Witt vektörleri arasındaki bir özdeşlik, $\mathbb{Z}$ üzerindeki polinom halkaları için geçerliyse bütün halkalar için geçerlidir. Orada hayalet bileşenlerle hesap yapabiliriz.
 
 ::: remark rem:lwit-one-structure (Seçim yoktur)
@@ -60,6 +66,9 @@ $x + y$ ve $xy$'nin indisi $n$'den küçük olan bileşenleri, yalnızca $x$ ve 
 
 ::: definition def:lwit-truncated (Kesilmiş Witt vektörleri)
 $A$ üzerinde, uzunluğu $n \geq 1$ olan bir **kesilmiş Witt vektörü** (truncated Witt vector), $A^n$'nin bir $(x_0, \dots, x_{n - 1})$ elemanıdır. Bunlar, $i < n$ için $S_i, P_i, I_i$ ile verilen işlemlerle $W_n(A)$ halkasını oluşturur.
+:::
+
+::: lean def:lwit-truncated
 :::
 
 $x_n, x_{n + 1}, \ldots$ bileşenlerini unutan $W(A) \to W_n(A)$ dönüşümü örten bir halka homomorfizmasıdır ve bu, $W_n(A)$'daki halka yasalarını da ispatlar. $W_1(A) = A$'dır. Bir Witt vektörü, birbirine uyan kesilmiş vektörlerin bir dizisiyle aynı şeydir, dolayısıyla $W(A)$, $W_n(A)$ halkalarının [[inverse-limit|ters limitidir]].

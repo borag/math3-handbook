@@ -1,7 +1,7 @@
 ---
 title: Involütif distribüsyonlar
 source: content/G4-manifolds/11-frobenius/02-frb-involutive.md
-source_hash: "acb19637"
+source_hash: "3d27a715"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,14 +14,23 @@ Yatay düzlemlerin çatısı $\partial/\partial x$, $\partial/\partial y$ alanla
 $\mathcal{D}$, $M$ üzerinde bir distribüsyon olsun. $\mathcal{D}$'nin **integral manifoldu** (integral manifold), her $p \in S$ için $T_pS = \mathcal{D}_p$ olan daldırılmış bir $S \subseteq M$ altmanifoldudur (@def:sie-immersed-submanifold).
 :::
 
+::: lean def:frb-integral-manifold
+:::
+
 Burada $T_pS$, $S$'nin teğet uzayının içerme dönüşümünün diferansiyeli altındaki görüntüsüdür. $z = c$ düzlemleri $\ker dz$'nin integral manifoldlarıdır ve $0$ merkezli küreler $p^\perp$ düzlemlerinin integral manifoldlarıdır. Bir doğru alanı için, bir yerel çatının integral eğrilerinin görüntüleri integral manifoldlarıdır.
 
 ::: definition def:frb-integrable (İntegrallenebilir distribüsyon)
 $M$ üzerinde bir $\mathcal{D}$ distribüsyonuna, $M$'nin her noktası $\mathcal{D}$'nin bir integral manifoldu üzerinde bulunuyorsa **integrallenebilir distribüsyon** (integrable distribution) denir.
 :::
 
+::: lean def:frb-integrable
+:::
+
 ::: definition def:frb-involutive (İnvolütif distribüsyon)
 $M$ üzerinde bir $\mathcal{D}$ distribüsyonuna, her açık $U$ kümesi için ve $U$ üzerinde $\mathcal{D}$ içinde yer alan her $X$, $Y$ alanı için $[X, Y]$ parantezi de $U$ üzerinde $\mathcal{D}$ içinde yer alıyorsa **involütif** (involutive) denir.
+:::
+
+::: lean def:frb-involutive
 :::
 
 Her noktanın yakınında bir $X_1, \dots, X_k$ yerel çatısını test etmek yeter. $\mathcal{D}$ içindeki her alan, noktanın yakınında $\sum_i f^i X_i$ biçimindedir. @thm:vff-bracket-jacobi teoreminin 3. maddesi gereğince

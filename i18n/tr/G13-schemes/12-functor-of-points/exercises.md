@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G13-schemes/12-functor-of-points/exercises.md
-source_hash: "0decdd46"
+source_hash: "59b3027a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -101,6 +101,9 @@ example (A : Type*) [CommRing A] (u : Aˣ) :
     ∃! f : ℤ[T;T⁻¹] →+* A, f (T 1) = u := by
   sorry
 ```
+:::
+
+::: lean exr:fop-lean
 :::
 
 ## Konuşalım

@@ -1,7 +1,7 @@
 ---
 title: Vektör demetleri
 source: content/G4-manifolds/06-vector-bundles/02-vbd-definition.md
-source_hash: "d24fa2d4"
+source_hash: "9a6adb0e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,8 +17,14 @@ $M$ pürüzsüz bir manifold ve $k \ge 0$ bir tam sayı olsun. $M$ üzerinde $k$
 $E$ manifoldu toplam uzay, $M$ taban ve $\pi$ izdüşümdür. Rankı $1$ olan bir demet bir doğru demetidir.
 :::
 
+::: lean def:vbd-vector-bundle
+:::
+
 ::: definition def:vbd-trivialization (Yerel aşikârlaştırma)
 @def:vbd-vector-bundle tanımındaki 2. koşulda olduğu gibi bir $\Phi$ dönüşümüne, $E$'nin $U$ üzerinde **yerel aşikârlaştırma**sı (local trivialization) denir. $\xi \in E_p$ için $\Phi(\xi) = (\pi(\xi), \Phi_p(\xi))$ yazarız. Böylece $\Phi_p \colon E_p \to \mathbb{R}^k$ doğrusal bir izomorfizmadır. Bütün $M$ üzerinde bir yerel aşikârlaştırma, global bir aşikârlaştırmadır.
+:::
+
+::: lean def:vbd-trivialization
 :::
 
 @fig:vbd-trivialization, üst üste binen aralıklar üzerinde aynı doğru demetinin iki yerel aşikârlaştırmasını çiziyor.
@@ -51,6 +57,9 @@ $$ \Phi_\alpha \circ \Phi_\beta^{-1}(p, v) = \big( p, \, g_{\alpha\beta}(p) \, v
 $g_{\alpha\beta} \colon U_\alpha \cap U_\beta \to \mathrm{GL}(k, \mathbb{R})$ dönüşümüne, $\Phi_\beta$'dan $\Phi_\alpha$'ya **geçiş fonksiyonu** (transition function) denir.
 :::
 
+::: lean def:vbd-transition
+:::
+
 Geçiş fonksiyonu pürüzsüzdür. $p$ noktasındaki $j$. sütunu, $\Phi_\alpha \circ \Phi_\beta^{-1}(p, \mathbf{e}_j)$ ifadesinin ikinci bileşenidir ve bu, $p$'nin pürüzsüz bir fonksiyonudur.
 
 ::: example ex:vbd-tangent-transition (TM'nin geçiş fonksiyonları)
@@ -67,6 +76,9 @@ $\lVert \mathbf{u} \rVert = 1$ olan ekvatorda bu matris $I - 2\mathbf{u}\mathbf{
 1. $(\Phi_\alpha)$, rankı $k$ olan bir vektör demetinin $U_\alpha$ kümeleri üzerindeki yerel aşikârlaştırmaları ve $g_{\alpha\beta}$ de geçiş fonksiyonları olsun. O zaman $p \in U_\alpha$ için $g_{\alpha\alpha}(p) = I$ olur ve şu eşitlik geçerlidir:
 $$ g_{\alpha\beta}(p) \, g_{\beta\gamma}(p) = g_{\alpha\gamma}(p) , \qquad p \in U_\alpha \cap U_\beta \cap U_\gamma . $$ {#eq:vbd-cocycle}
 2. Tersine, $(U_\alpha)$ pürüzsüz bir $n$-manifoldu $M$'nin açık bir örtüsü olsun ve $g_{\alpha\beta} \colon U_\alpha \cap U_\beta \to \mathrm{GL}(k, \mathbb{R})$ pürüzsüz dönüşümleri $g_{\alpha\alpha} = I$ ve @eq:vbd-cocycle koşullarını sağlasın. O zaman, $U_\alpha$ üzerinde yerel aşikârlaştırmaları $\Phi_\alpha$ olan ve geçiş fonksiyonları $g_{\alpha\beta}$ dönüşümleri olan, rankı $k$ olan bir $\pi \colon E \to M$ vektör demeti vardır.
+:::
+
+::: lean thm:vbd-cocycle
 :::
 
 @eq:vbd-cocycle kuralına **koçevrim koşulu** (cocycle condition) denir ve ona uyan bir $(g_{\alpha\beta})$ ailesi bir koçevrimdir. $\gamma = \alpha$ ile bu kural $g_{\alpha\beta} \, g_{\beta\alpha} = I$ verir, yani $g_{\beta\alpha}(p) = g_{\alpha\beta}(p)^{-1}$.
@@ -247,6 +259,9 @@ func InversionJacobian(u Vec2) Mat2 {
 
 ::: definition def:vbd-bundle-map (Demet homomorfizması)
 $\pi \colon E \to M$ ve $\pi' \colon E' \to M'$ vektör demetleri olsun. Pürüzsüz bir $f \colon M \to M'$ dönüşümü üzerinde bir **demet homomorfizması** (bundle homomorphism), $\pi' \circ F = f \circ \pi$ koşulunu sağlayan ve her lifte, $E_p \to E'_{f(p)}$ dönüşümü olarak, doğrusal olan pürüzsüz bir $F \colon E \to E'$ dönüşümüdür. $M' = M$ ve $f = \mathrm{id}$ olduğunda bu, $M$ üzerinde bir demet homomorfizmasıdır. Bir demet izomorfizması, tersi de bir demet homomorfizması olan, $M$ üzerinde bir demet homomorfizmasıdır. İzomorf demetler $E \cong E'$ ile yazılır.
+:::
+
+::: lean def:vbd-bundle-map
 :::
 
 $U$ üzerindeki yerel aşikârlaştırmalarda, $M$ üzerinde bir demet homomorfizması, $U$'dan $k' \times k$ matrislerine giden pürüzsüz bir $A$ dönüşümü için $(p, v) \mapsto (p, A(p) v)$ biçimindedir.

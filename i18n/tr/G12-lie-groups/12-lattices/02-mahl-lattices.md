@@ -1,7 +1,7 @@
 ---
 title: "Kafesler"
 source: content/G12-lie-groups/12-lattices/02-mahl-lattices.md
-source_hash: "c555108c"
+source_hash: "a7a18e1b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $\Gamma$, bir $G$ Lie grubunun ayrık bir alt grubu olsun. $\Gamma$ kapalıdır.
 
 ::: definition def:mahl-lattice (Bir Lie grubunda kafes)
 $G/\Gamma$'nın, $0 < \lambda(G/\Gamma) < \infty$ olan $G$-değişmez bir $\lambda$ Radon ölçüsü varsa, bir $G$ Lie grubunun ayrık bir $\Gamma$ alt grubuna bir **Lie grubunda kafes** (lattice in a Lie group), kısaca $G$'de kafes denir. $G/\Gamma$ kompaktsa kafes *kokompakt*tır.
+:::
+
+::: lean def:mahl-lattice
 :::
 
 Sözle: bir [[lattice-in-lie-group|Lie grubunda kafes]], bölüm uzayının hacmi sonlu olan ayrık bir alt gruptur.

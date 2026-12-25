@@ -1,7 +1,7 @@
 ---
 title: "Temsilleri ayrıştırma"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/04-chor-decompose.md
-source_hash: "5618e8ef"
+source_hash: "db15e522"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ $\chi_{\mathrm{reg}}$, düzenli temsilin karakteri olsun. Her indirgenemez $\chi
 
 ::: proof
 $1$'de $|G|$, başka her yerde $0$ olan bu karaktere **düzenli karakter** (regular character) denir (Kısım 3.1). Demek ki $\langle \chi_{\mathrm{reg}}, \chi \rangle = \frac{1}{|G|}|G|\overline{\chi(1)} = \chi(1)$ olur. @cor:chor-multiplicity gereğince her indirgenemez temsil, düzenli temsilde $\chi(1) \ge 1$ kez geçer. Derecesi $|G|$ olan bir temsilin en çok $|G|$ indirgenemez toplam terimi vardır, bu yüzden indirgenemez karakterlerin sayısı sonludur. Ayrışım $\chi_{\mathrm{reg}} = \sum_\chi \chi(1)\chi$ verir; bunun $1$'deki değeri de $|G| = \sum_\chi \chi(1)^2$ verir.
+:::
+
+::: lean cor:chor-regular
 :::
 
 $S_4$ için $1 + 1 + 4 + 9 + 9 = 24$ olur. Demek ki tablonun beş karakteri $\operatorname{Irr}(S_4)$'ün tamamıdır: altıncı bir karakter toplama en az $1$ eklerdi. A6, @thm:artw-sum-of-squares aynı toplamı $\mathbb{C}[G]$'nin yapısından vermişti. Burada toplam, tek bir iç çarpımdan çıkar.

@@ -1,7 +1,7 @@
 ---
 title: Esas ideal bölgelerinin ötesi
 source: content/A6-modules/04-pid-modules-at-work/07-pidm-beyond.md
-source_hash: "29af274c"
+source_hash: "b9f948aa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Yapı teoreminin (@thm:snf-structure) iki varsayımı vardır: halka bir esas id
 
 $k$ bir cisim, $R = k[x, y]$ ve $\mathfrak{m} = (x, y)$ olsun. $\mathfrak{m}$, sabit terimi $0$ olan polinomların idealidir. Serbest $R$ modülünün sonlu üreteçli bir alt modülüdür ve burulması yoktur. Bir esas ideal bölgesi üzerinde böyle bir modül serbesttir (@thm:snf-submodule-free). $R$ üzerinde serbest değildir.
 
-::: proposition prop:pidm-xy-not-free ($(x, y)$ ideali)
+::: proposition prop:pidm-xy-not-free ($(x, y)$ ideali) {lean="none: this library has not stated that the ideal is indecomposable and not free"}
 $R = k[x, y]$ ve $\mathfrak{m} = (x, y)$ olsun.
 
 1. $\mathfrak{m}$'nin herhangi iki elemanı $R$ üzerinde doğrusal bağımlıdır ve $\mathfrak{m}$ serbest değildir.

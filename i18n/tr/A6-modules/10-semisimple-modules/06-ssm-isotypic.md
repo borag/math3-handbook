@@ -1,7 +1,7 @@
 ---
 title: İzotipik bileşenler ve kaide
 source: content/A6-modules/10-semisimple-modules/06-ssm-isotypic.md
-source_hash: "ac243e55"
+source_hash: "ab78c59a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Yarı basit bir modül, basit modüllerin direkt toplamı olarak birçok biçimd
 $M$ bir sol $R$-modül ve $S$ bir basit sol $R$-modül olsun. $M$ modülünün $S$ tipindeki **izotipik bileşen**i (isotypic component) $M_S$, $M$ içindeki $S$'ye izomorf olan bütün alt modüllerin toplamıdır.
 :::
 
+::: lean def:ssm-isotypic
+:::
+
 ::: proposition prop:ssm-isotypic (İzotipik ayrışım)
 $M = \bigoplus_{i \in I} S_i$ olsun; burada $S_i$ basit alt modüllerdir. $S$ de basit olsun. O zaman
 $$ M_S = \bigoplus_{i \,:\, S_i \cong S} S_i , $$ {#eq:ssm-isotypic}
@@ -22,6 +25,9 @@ ve $M = \bigoplus_S M_S$ olur; burada her izomorfizma sınıfından bir $S$ alı
 
 ::: proof
 $T \subseteq M$, $T \cong S$ olan bir alt modül olsun ve $\pi_i : M \to S_i$ direkt toplamın izdüşümleri olsun. @thm:ssm-schur gereğince, $S_i \cong T \cong S$ değilse $\pi_i$'nin $T$'ye kısıtlaması $0$'dır. Her $t \in T$ elemanı bileşenleri $\pi_i(t)$'nin toplamıdır, dolayısıyla $T \subseteq \bigoplus_{S_i \cong S} S_i$. Bu, @eq:ssm-isotypic eşitliğinin bir içermesini verir, öbürü açıktır. Her $S_i$ tek bir $M_S$ içinde yer alır, bu yüzden $M = \bigoplus_S M_S$.
+:::
+
+::: lean prop:ssm-isotypic
 :::
 
 Demek ki izotipik bileşenler ayrışıma bağlı değildir. $M$ sonlu bir direkt toplam olduğunda, $S_i \cong S$ olan $i$ indislerinin sayısı $n_S$ de ayrışıma bağlı değildir. Basit modüllerin bir $S_1 \oplus \dots \oplus S_r$ direkt toplamının, $S_1 \oplus \dots \oplus S_r \supset S_2 \oplus \dots \oplus S_r \supset \dots \supset 0$ bileşim serisi vardır ve çarpanları $S_1, \dots, S_r$'dir. Jordan-Hölder teoremi (@thm:flen-jordan-holder) gereğince $n_S$, $M$ modülünün $S$'ye izomorf bileşim çarpanlarının sayısıdır. Buna $S$'nin $M$ içindeki *katlılığı* denir ve $M_S \cong S^{n_S}$ olur.
@@ -55,6 +61,9 @@ yani bileşke, matris çarpımıdır. Böylece $f \mapsto (f_{ab})$, $\operatorn
 @thm:ssm-schur gereğince, $T_a$ ve $T_b$ farklı $S_i$'lerin kopyaları ise $f_{ab} = 0$'dır. Bu yüzden matris, @fig:ssm-isotypic içindeki gibi, her $i$ için bir tane olmak üzere köşegen bloklara sahiptir. $S_i$ bloğu, elemanları $\operatorname{Hom}_R(S_i, S_i) = D_i$ içinde olan $n_i \times n_i$ bir matristir ve blokların çarpımı, $D_i$ üzerindeki matrislerin çarpımıdır. Bu, @eq:ssm-end-isotypic eşitliğini verir.
 :::
 
+::: lean thm:ssm-end-isotypic
+:::
+
 ::: figure fig:ssm-isotypic {fig=a6-ssm-isotypic width=0.85}
 $S_1 \not\cong S_2$ olmak üzere $M = S_1^2 \oplus S_2$ modülü ve bir endomorfizmanın matrisi. $S_1$'in iki kopyası arasındaki elemanlar $D_1 = \operatorname{End}(S_1)$ içindedir, $S_2$'nin elemanı $D_2$ içindedir ve $S_1$ ile $S_2$ arasındaki elemanlar Schur lemması gereğince $0$'dır. Yani $\operatorname{End}(M) \cong M_2(D_1) \times D_2$.
 :::
@@ -67,6 +76,9 @@ Yarı basit olmayan bir modülün de en büyük yarı basit alt modülü vardır
 
 ::: definition def:ssm-socle (Kaide)
 Bir $M$ sol $R$-modülünün **kaide**si (socle) $\operatorname{soc}(M)$, $M$ içindeki bütün basit alt modüllerin toplamıdır; hiç basit alt modül yoksa $0$'dır.
+:::
+
+::: lean def:ssm-socle
 :::
 
 Kaide, tanımı gereği yarı basittir ve her yarı basit alt modül onun içinde yer alır. Bu yüzden $M$, ancak ve ancak $\operatorname{soc}(M) = M$ ise yarı basittir. $R$-doğrusal bir $f : M \to N$ dönüşümü her basit alt modülü $0$'a ya da bir basit alt modüle gönderir, dolayısıyla $f(\operatorname{soc} M) \subseteq \operatorname{soc} N$.

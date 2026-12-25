@@ -1,7 +1,7 @@
 ---
 title: Çift merkezleyen teoremi
 source: content/A6-modules/13-central-simple-algebras/04-csa-centralizer.md
-source_hash: "08f24719"
+source_hash: "839c8022"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ A3, sınıf denklemi (@thm:act-class-equation) için bir grupta bir elemanın [[
 ::: definition def:csa-centralizer (Alt cebirin merkezleyeni)
 $B$, bir $A$ cebirinin alt cebiri olsun. $B$'nin $A$ içindeki merkezleyeni, yani **alt cebirin merkezleyeni** (centralizer of a subalgebra), şu kümedir:
 $$ C_A(B) = \{ x \in A : xb = bx \text{ şu elemanların her biri için: } b \in B \} . $$
+:::
+
+::: lean def:csa-centralizer
 :::
 
 $C_A(B)$ kümesi $A$'nın bir alt cebiridir. Ayrıca $C_A(A)$, $A$'nın merkezidir, $C_A(k) = A$ olur ve $B \subseteq B'$ ise $C_A(B') \subseteq C_A(B)$ elde edilir. Her alt cebir, kendi merkezleyeninin merkezleyeni içinde yer alır: $B \subseteq C_A(C_A(B))$. $B$ değişmeli ise $B \subseteq C_A(B)$ olur.

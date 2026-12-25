@@ -1,7 +1,7 @@
 ---
 title: Ayrılabilir polinomlar
 source: content/A5-galois-theory/04-separability-normality/02-sepn-separable.md
-source_hash: "d0269ab0"
+source_hash: "88b1561c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $K$ bir cisim olsun.
 1. Derecesi en az 1 olan bir $f \in K[x]$ polinomunun bir parçalanma cisminde katlı kökü yoksa $f$'ye **ayrılabilir polinom** (separable polynomial) denir. Aksi hâlde $f$'ye **ayrılamaz polinom** (inseparable polynomial) denir.
 2. $L/K$ bir genişleme olsun. $K$ üzerinde cebirsel olan bir $\alpha \in L$ elemanının $K$ üzerindeki minimal polinomu $m_\alpha$ ayrılabilir ise $\alpha$'ya $K$ üzerinde **ayrılabilir eleman** (separable element) denir.
 3. Bir $L/K$ cebirsel genişlemesinde $L$'nin her elemanı $K$ üzerinde ayrılabilir ise bu genişlemeye **ayrılabilir genişleme** (separable extension) denir.
+:::
+
+::: lean def:sepn-separable
 :::
 
 @thm:sepn-multiple-root gereğince $f$ ancak ve ancak $\gcd(f, f') = 1$ ise ayrılabilirdir ve bu, parçalanma cismine bağlı değildir. $x^2 - 2$ polinomu $\mathbb{Q}$ üzerinde ayrılabilirdir. $(x - 1)^2$ polinomu ise hiçbir cisim üzerinde ayrılabilir değildir. Bazı eski kitaplar, indirgenemez çarpanlarının her birinin kökleri farklı ise polinoma ayrılabilir der. O zaman $(x - 1)^2$ de bu tanımdan geçerdi. Biz Mathlib'i izliyoruz: orada `Polynomial.Separable f`, $f$ ile $f'$'nin aralarında asal olduğunu söyler.
@@ -35,6 +38,9 @@ $f \in K[x]$ indirgenemez olsun.
 2. $f = a_nx^n + \dots + a_0$ olsun; $n \geq 1$ ve $a_n \neq 0$ olsun. $f'$ içinde $x^{n-1}$'in katsayısı $na_n$'dir ve karakteristik 0'da bu sayı 0 değildir. Yani $f' \neq 0$ olur ve madde 1 uygulanır. Bir cebirsel genişlemede her minimal polinom indirgenemezdir, dolayısıyla ayrılabilirdir.
 :::
 
+::: lean thm:sepn-char-zero
+:::
+
 Yani $\mathbb{Q}$, $\mathbb{R}$ ve $\mathbb{C}$ üzerinde her indirgenemez polinomun kökleri farklıdır ve her cebirsel genişleme ayrılabilirdir. “İndirgenemez” varsayımı önemlidir: $x^2$ polinomu $\mathbb{Q}$ üzerinde ayrılabilir değildir.
 
 ## Karakteristik $p$
@@ -52,6 +58,9 @@ $K$'nin karakteristiği $p > 0$ olsun ve $f \in K[x]$ olsun.
 1. $f'$ içinde $x^{i-1}$'in katsayısı $ia_i$'dir. Karakteristiği $p$ olan bir cisimde ancak ve ancak $p \mid i$ ise $i \cdot 1 = 0$ olur. Yani ancak ve ancak $a_i = 0$ ya da $p \mid i$ ise $ia_i = 0$ olur. Bu katsayıların hepsi ancak ve ancak $p$ ile aralarında asal olan her $i$ için $a_i = 0$ ise sıfır olur.
 
 2. @thm:sepn-char-zero gereğince indirgenemez ve ayrılamaz bir $f$ için $f' = 0$ olur ve madde 1 uygulanır.
+:::
+
+::: lean prop:sepn-inseparable-form
 :::
 
 Böyle bir $f$, bir sonraki kısmın göstereceği gibi $\mathbb{F}_p$ üzerinde hiçbir zaman indirgenemez olmaz. Daha büyük bir cisme ihtiyacımız var. $K = \mathbb{F}_p(t)$ olsun; bu, $\mathbb{F}_p[t]$'nin kesirler cismidir, yani $t$ değişkenindeki rasyonel fonksiyonların cismidir (A4, @thm:idom-fraction-field).

@@ -1,7 +1,7 @@
 ---
 title: "Dereceler mertebeyi böler"
 source: content/A8-representations-of-finite-groups/07-burnside-paqb/03-bpq-degrees.md
-source_hash: "9d8fad2d"
+source_hash: "b818191a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -65,6 +65,9 @@ $n \le 3$ olmak üzere $|G| = p^n$ olsun. @thm:bpq-degree-divides gereğince her
 
 1. $n = 2$ için her derece $1$ ya da $p$'dir. Derecesi $p$ olan bir karakter ile aşikâr karakter, @cor:chor-sum-squares sonucunda $1 + p^2 > |G|$ verirdi. Demek ki bütün dereceler $1$'dir, $\ell = |G|$ ve $G' = 1$ olur.
 2. $n = 3$ için, $p^4 > p^3$ olduğundan, her derece $1$ ya da $p$'dir. Derecesi $p$ olan $k$ karakter bulunsun; o zaman $p^3 = \ell + kp^2$ olur. $G$ değişmeli olmadığından $G' \ne 1$ ve $\ell < p^3$'tür. Demek ki $k \ge 1$'dir ve $\ell = p^3 - kp^2$, $p^2$'nin $p^3$'ten küçük bir katıdır. Buradan $\ell = p^2$ ve $k = p - 1$ olur.
+:::
+
+::: lean cor:bpq-order-p2
 :::
 
 A3 1. maddeyi merkezle ispatladı (A3, @cor:act-order-p-squared). $p = 2$ için 2. madde, $D_4$'ün ve $Q_8$'in $1, 1, 1, 1, 2$ derecelerini verir.

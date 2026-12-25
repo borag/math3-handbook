@@ -1,7 +1,7 @@
 ---
 title: "Yerel cisimler"
 source: content/T5-local-fields/02-completions/06-lcmp-local-fields.md
-source_hash: "77a12f0f"
+source_hash: "e5da428e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,8 +38,14 @@ Plan şudur: 1'den 2'ye, küçük bir kompakt diski bir çarpmayla büyütürüz
 *3'ten 1'e.* $S$, $0 \in S$ olan sonlu bir temsilciler kümesi olsun. @thm:lcmp-expansion gereğince $\mathcal{O}_K$'nin her elemanı, $s_i \in S$ olan sonlu sayıda $s_0 + s_1\pi + \cdots + s_{n - 1}\pi^{n - 1}$ toplamından birine $\pi^n$ modülünde denktir. Demek ki her $n$ için yarıçapı $\lvert \pi \rvert^n$ olan sonlu sayıda disk $\mathcal{O}_K$'yi örter ve $\mathcal{O}_K$ [[totally-bounded|tümüyle sınırlıdır]]. $K$ tam uzayında kapalıdır, dolayısıyla kompakttır (@cor:cpt-closed-totally-bounded). Her $x \in K$, açık ve kompakt olan $x + \mathcal{O}_K$ kümesinin içindedir.
 :::
 
+::: lean thm:lcmp-locally-compact
+:::
+
 ::: definition def:lcmp-local-field (Yerel cisim)
 @thm:lcmp-locally-compact teoreminin koşullarını sağlayan, aşikâr olmayan ve Arşimetçi olmayan bir mutlak değeri olan bir $K$ cismine **yerel cisim** (local field) denir. Demek ki $K$ tamdır, ayrık bir değerlemesi ve sonlu bir kalan sınıfı cismi vardır. Denk mutlak değerler aynı yerel cismi verir.
+:::
+
+::: lean def:lcmp-local-field
 :::
 
 $\mathbb{Q}_p$ bir yerel cisimdir ve @prop:lcmp-laurent-field gereğince her $\mathbb{F}_q$ sonlu cismi için $\mathbb{F}_q((t))$ de öyledir. @ex:lcmp-f9 örneğindeki $\mathbb{F}_3(t)$'nin tamlaması, kalan sınıfı cisminde dokuz eleman olan bir yerel cisimdir. $\mathbb{C}((t))$ cismi, ayrık bir değerlemeyle tam olduğu hâlde, bir yerel cisim değildir.
@@ -69,6 +75,9 @@ Denk mutlak değerler tek bir yerel cisme aittir ve bunlardan birini seçmek ist
 ::: definition def:lcmp-normalized (Normalleştirilmiş mutlak değer)
 $K$, kalan sınıfı cisminin $q$ elemanı olan bir yerel cisim olsun. $K$ üzerindeki **normalleştirilmiş mutlak değer** (normalized absolute value) şudur:
 $$ \lvert x \rvert_K = q^{-v_K(x)} \quad (x \neq 0) , \qquad \lvert 0 \rvert_K = 0 . $$ {#eq:lcmp-normalized}
+:::
+
+::: lean def:lcmp-normalized
 :::
 
 $\mathbb{Q}_p$ için bu, $\lvert p \rvert_p = \frac1p$ olan alışılmış $\lvert x \rvert_p$'dir. $\mathbb{F}_q((t))$'de $\lvert t \rvert_K = \frac1q$'dur. $\mathbb{F}_3(t)$'nin $P = t^2 + 1$'deki tamlamasında $\lvert P \rvert_K = \frac19$'dur. Bu, $\mathbb{F}_q(t)$'nin çarpım formülünün üssüz geçerli olduğu seçimdir (@prop:labs-product-formula). Sınıfları da sayar: $x \neq 0$ olan $x \in \mathcal{O}_K$ için $\lvert x \rvert_K^{-1}$ sayısı, $x\mathcal{O}_K$'nin $\mathcal{O}_K$'deki indeksidir (@exr:lcmp-index).

@@ -1,7 +1,7 @@
 ---
 title: Doğrusal programlar için dualite
 source: content/C4-optimization/05-linear-programming/06-lpsx-duality.md
-source_hash: "6f28407f"
+source_hash: "3df37494"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Bu, @thm:ldual-weak teoreminin tek satırlık bir ispatla elde edilen özel bir 
 
 ## Dualite teoremi
 
-::: theorem thm:lpsx-duality (Doğrusal programlamanın dualite teoremi)
+::: theorem thm:lpsx-duality (Doğrusal programlamanın dualite teoremi) {lean="none: Mathlib has no duality theorem for linear programs and no proof that a finitely generated cone is closed"}
 @eq:lpsx-standard primal probleminin $p^*$ optimal değeri sonluysa @eq:lpsx-dual dualinin bir optimal çözümü vardır ve $d^* = p^*$ olur. İki optimal değere de ulaşılır.
 :::
 
@@ -63,7 +63,7 @@ için $M y \le h$ sisteminin çözümü yoktur ve @cor:cvxs-farkas-inequalities 
 
 ## Tamamlayıcı gevşeklik ve dört durum
 
-::: proposition prop:lpsx-complementary-slackness (Tamamlayıcı gevşeklik)
+::: proposition prop:lpsx-complementary-slackness (Tamamlayıcı gevşeklik) {lean="none: the direction from optimality needs the duality theorem, which Mathlib does not have"}
 $x$, @eq:lpsx-standard için ve $y$, @eq:lpsx-dual için olurlu olsun. O zaman $x$ ile $y$ ancak ve ancak şu koşul sağlanıyorsa ikisi de optimaldir:
 $$ x_j \, (c - A^{\mathsf T} y)_j = 0 \quad \text{şu değerlerin her biri için: } j . $$ {#eq:lpsx-complementary}
 @eq:lpsx-dual-inequality çifti için koşul, tüm $j$ için $x_j (c - A^{\mathsf T} y)_j = 0$ ve tüm $i$ için $y_i (Ax - b)_i = 0$ olmasıdır.
@@ -79,7 +79,7 @@ Bu, Bölüm 3'teki [[complementary-slackness|tamamlayıcı gevşeklik]] koşulun
 Bir dual problem çifti. (a) Primal problem: $x_1 + x_2 \ge 2$, $x_1 + 3x_2 \ge 3$ ve $x \ge 0$ kısıtlarıyla $2x_1 + 3x_2$ minimize edilsin. Olurlu kümesi sınırsızdır ve $\frac92$ maliyetli kesikli doğru ona $(\frac32, \frac12)$ noktasında değer. (b) Dual problem: $y_1 + y_2 \le 2$, $y_1 + 3y_2 \le 3$ ve $y \ge 0$ kısıtlarıyla $2y_1 + 3y_2$ maksimize edilsin. $\frac92$ değerli kesikli doğru onun olurlu kümesine $(\frac32, \frac12)$ noktasında değer. İki değer de $\frac92$'dir ve tamamlayıcı gevşekliğin dört koşulu sağlanır.
 :::
 
-::: proposition prop:lpsx-four-cases (Dört durum)
+::: proposition prop:lpsx-four-cases (Dört durum) {lean="none: the proof needs the duality theorem, which Mathlib does not have"}
 Bir primal problem @eq:lpsx-standard ve duali @eq:lpsx-dual için aşağıdakilerden tek biri geçerlidir.
 
 1. İkisinin de optimal çözümü vardır ve $p^* = d^*$.
@@ -98,7 +98,7 @@ Dört durum da ortaya çıkar. Diyet problemi durum 1'dir. Durum 2 için “$-x_
 
 Dual çözüm, optimal maliyetin $b$'ye nasıl bağlı olduğunu ölçer. $p^*(b)$, @eq:lpsx-standard probleminin optimal değeri olsun ve sağ taraf $b$'nin fonksiyonu olarak düşünülsün.
 
-::: proposition prop:lpsx-shadow-prices (Gölge fiyatlar)
+::: proposition prop:lpsx-shadow-prices (Gölge fiyatlar) {lean="none: the proof needs the duality theorem and the stability of an optimal basis, which Mathlib does not have"}
 1. $B$, $x_B = A_B^{-1} b > 0$ olan $b$ sağ tarafı için bir optimal taban olsun ve $y = A_B^{-\mathsf T} c_B$ olsun. O zaman $b$'ye yakın tüm $b'$ için $B$ optimal kalır ve $p^*(b') = \langle b', y \rangle$ olur. Özellikle $\partial p^* / \partial b_i = y_i$'dir.
 2. Dual olurlu küme boş değilse, bu kümede $y^1, \dots, y^k$ gibi sonlu sayıda nokta vardır öyle ki $p^*(b)$ sonlu olan her $b$ için $p^*(b) = \max_l \langle b, y^l \rangle$ olur. Dolayısıyla $p^*$ orada dışbükeydir ve parçalı doğrusaldır.
 :::

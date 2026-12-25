@@ -1,7 +1,7 @@
 ---
 title: "Dyadik küpler"
 source: content/N13-harmonic-analysis/01-maximal-function/02-hmx-dyadic.md
-source_hash: "998999dc"
+source_hash: "976dc591"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $x$ noktasının $2^{-k}(j + [0, 1)^n)$'de olması, ancak ve ancak her $i$ için
 3\. madde için $l \le k$ ile $Q \in \mathcal{D}_k$ ve $Q' \in \mathcal{D}_l$ olsun. 2. madde gereğince $Q$, yalnız bir $Q'' \in \mathcal{D}_l$ küpünün içindedir. 1. madde gereğince $Q'' = Q'$ ya da $Q'' \cap Q' = \emptyset$'dir. 4. madde için: verilen bir $Q \in \mathcal{F}$'yi içeren ve kenarı sınırın altında olan yalnızca sonlu sayıda dyadik küp vardır. Bunların $\mathcal{F}$'de olan en büyüğü maksimaldir. İki maksimal küp 3. madde gereğince ayrıktır.
 :::
 
+::: lean prop:hmx-dyadic-cubes
+:::
+
 ## Maksimal fonksiyon
 
 $\mu$, $\mathbb{R}^n$ üzerinde bir [[radon-measure|Radon ölçüsü]] olsun. Bir dyadik küpün kapanışı kompakttır, dolayısıyla ölçüsü sonludur. $f$, $\mu$ için her sınırlı küme üzerinde integrallenebilir olan bir Borel fonksiyonuysa $f \in L^1_{\mathrm{loc}}(\mu)$ yazarız.
@@ -31,6 +34,9 @@ $\mu$, $\mathbb{R}^n$ üzerinde bir [[radon-measure|Radon ölçüsü]] olsun. Bi
 $f \in L^1_{\mathrm{loc}}(\mu)$ olsun. $\mu$ ölçüsü için $f$'nin **dyadik maksimal fonksiyon**u (dyadic maximal function) şudur:
 $$ M_d^\mu f(x) = \sup_{Q \ni x} \frac{1}{\mu(Q)} \int_Q |f| \, d\mu , $$ {#eq:hmx-dyadic-maximal}
 burada $Q$, $x \in Q$ ve $\mu(Q) > 0$ olan dyadik küpleri dolaşır. Lebesgue ölçüsü için $M_d f$ yazarız. Böyle bir küp yoksa değer $0$'dır.
+:::
+
+::: lean def:hmx-dyadic-maximal
 :::
 
 Doğru üzerinde $f = 1_{[0, 1)}$ için, $k \ge 1$ ile $2^{k-1} \le x < 2^k$ olsun. $x$'i içeren ve blokla kesişen en küçük dyadik aralık $[0, 2^k)$'dır. Demek ki orada $M_d f(x) = 2^{-k}$'dir; bu, $\frac{1}{2x}$ ile $\frac1x$ arasında bir sayıdır. $x < 0$ için hiçbir dyadik aralık hem $x$'i içerip hem de blokla kesişmez, dolayısıyla $M_d f(x) = 0$'dır, oysa $Mf(x) = \frac{1}{2(1 - x)}$'tir.

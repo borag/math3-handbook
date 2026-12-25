@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/A10-homological-algebra/05-ext-tor/exercises.md
-source_hash: "3e4e4769"
+source_hash: "1d297ef0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -84,4 +84,7 @@ $I_n \subseteq \mathbb{F}_p[x_1, \dots, x_n]$'yi $x_1x_2, x_2x_3, \dots, x_nx_1$
 
 ::: exercise exr:exto-lean {level=2 lean=true}
 @prop:exto-tor-z gereğince $\operatorname{Tor}_1^{\mathbb{Z}}(\mathbb{Z}/m, \mathbb{Z}/n)$ grubu, $m$'nin $\mathbb{Z}/n$ üzerindeki çekirdeğidir. $n \geq 1$ için bu çekirdeğin $\gcd(m, n)$ elemanı olduğunu Lean'de ifade edin ve ispatlayın.
+:::
+
+::: lean exr:exto-lean
 :::

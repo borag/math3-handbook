@@ -1,7 +1,7 @@
 ---
 title: "Örtülerle takip"
 source: content/A10-homological-algebra/01-chain-complexes/03-chcx-covers.md
-source_hash: "c0b1d0d3"
+source_hash: "dfd13b41"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $f$ epi ve $x\colon X \to B$ olsun. $r = (x, -f)\colon X \oplus A \to B$ alın v
 Tersine, $x = 1_B$ alın. O zaman $fy = p$ epidir, dolayısıyla $f$ epidir.
 :::
 
+::: lean prop:chcx-covers
+:::
+
 $p\colon Y \to X$'e $X$'in bir *örtüsü* deriz ve $x$'in *bir örtüden sonra* $A$'ya kaldırıldığını söyleriz. @fig:chcx-cover ispattaki kareyi ve örneği gösterir.
 
 ::: figure fig:chcx-cover {fig=a10-chcx-cover width=0.95}
@@ -32,6 +35,9 @@ $A \xrightarrow{f} B \xrightarrow{g} C$, $gf = 0$ eşitliğini sağlasın. Bu di
 
 ::: proof
 $j\colon K \to B$, $g$'nin bir çekirdeği olsun ve $e\colon A \to K$ ile $f = je$ yazın. Dizi, ancak ve ancak $e$ epi ise tamdır. $gx = 0$ olan $x$ morfizmaları, $x'\colon X \to K$ olmak üzere $jx'$ morfizmalarıdır ve $j$ mono olduğundan $fy = xp$ ile $ey = x'p$ aynı şeyi söyler. Demek ki önerme, $e$ için @prop:chcx-covers önermesidir.
+:::
+
+::: lean prop:chcx-exact-covers
 :::
 
 Bir takibin morfizma tanımlaması da gerekir.
@@ -71,6 +77,9 @@ Madde 1 için $x\colon X \to A_3$, $a_3 x = 0$ eşitliğini sağlasın. O zaman 
 Madde 2, $\mathcal{A}^{\mathrm{op}}$'ta madde 1'dir. Madde 3 için: bir Abel kategorisinde hem mono hem epi olan bir morfizma bir izomorfizmadır.
 :::
 
+::: lean thm:chcx-five
+:::
+
 F6 bu lemmaları modüller için ispatlar ve onları, ispatlamadığı gömme teoremiyle (@thm:abc-freyd-mitchell) aktarır. Yukarıdaki ispatın bir gömmeye ihtiyacı yoktur.
 
 ## Yılan lemması
@@ -100,6 +109,9 @@ tamdır. $f$ mono ise $\ker a \to \ker b$ de monodur. $g'$ epi ise $\operatornam
 $f$ mono ise $\ker a$'ya kısıtlaması da monodur ve $g'$ hakkındaki iddia bunun dualidir.
 
 *Doğallık.* $\varphi\colon \ker c \to \ker \tilde c$ ve $\psi\colon \operatorname{coker} a \to \operatorname{coker} \tilde a$, bağlantı morfizması $\tilde\delta$ olan ikinci bir diyagrama giden bir morfizmadan gelsin. Kuruluştaki $y$ ve $w$'nin bu morfizmayla bileşkesini alın. $x = \varphi$ ile $\tilde\delta$ için olan kural $\tilde\delta \varphi p = \psi \pi w = \psi \delta p$ verir, dolayısıyla $\tilde\delta\varphi = \psi\delta$ olur.
+:::
+
+::: lean thm:chcx-snake
 :::
 
 @eq:chcx-snake-rule kuralı A6'nın (@thm:exsq-snake) tarifidir: kaldırın, $b$'yi uygulayın, geri çekin, sınıfı alın. İçinde işaret yoktur.

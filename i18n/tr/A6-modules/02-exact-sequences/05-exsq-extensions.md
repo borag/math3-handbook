@@ -1,7 +1,7 @@
 ---
 title: Modüllerin genişlemeleri
 source: content/A6-modules/02-exact-sequences/05-exsq-extensions.md
-source_hash: "696f74ac"
+source_hash: "57b5baae"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ reviewed_by: ""
 ::: definition def:exsq-module-extension (Modül genişlemesi)
 $A$ ve $C$ sol $R$-modüller olsun. Bir $0 \to A \xrightarrow{f} E \xrightarrow{g} C \to 0$ kısa tam dizisine $C$'nin $A$ ile bir **modül genişlemesi** (extension of modules) denir. $C$'nin $A$ ile iki $E$ ve $E'$ genişlemesi için $\varphi f = f'$ ve $g' \varphi = g$ olacak biçimde, yani şu diyagramı değişmeli yapan bir $\varphi: E \to E'$ homomorfizması varsa bu genişlemelere *denk* denir:
 $$ \begin{array}{ccccccccc} 0 & \to & A & \xrightarrow{f} & E & \xrightarrow{g} & C & \to & 0 \\ & & \| & & \downarrow{\scriptstyle \varphi} & & \| & & \\ 0 & \to & A & \xrightarrow{f'} & E' & \xrightarrow{g'} & C & \to & 0 \end{array} $$ {#eq:exsq-equivalence}
+:::
+
+::: lean def:exsq-module-extension
 :::
 
 Kısa beş lemması (@prop:exsq-short-five) gereğince $\varphi$ bir izomorfizmadır ve tersi de yine böyle bir dönüşümdür. Demek ki denklik bir denklik bağıntısıdır: $\varphi = \mathrm{id}$ ile yansıyandır, $\varphi^{-1}$ ile simetriktir ve bileşke ile geçişkendir. *Parçalanan genişleme* $0 \to A \to A \oplus C \to C \to 0$ dizisidir. @thm:modh-split gereğince bir genişleme ancak ve ancak parçalanıyorsa buna denktir.

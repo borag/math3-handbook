@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/A10-homological-algebra/06-group-cohomology/exercises.md
-source_hash: "0d7c987e"
+source_hash: "296e7e46"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -128,4 +128,7 @@ example {K L : Type*} [Field K] [Field L] [Algebra K L]
     ∃ b : Lˣ, ∀ g, g • b / b = f g := by
   sorry
 ```
+:::
+
+::: lean exr:grco-lean-hilbert
 :::

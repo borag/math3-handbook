@@ -1,7 +1,7 @@
 ---
 title: "Notlar"
 source: content/N12-spectral-theory/10-schrodinger-operators/notes.md
-source_hash: "ee0a361d"
+source_hash: "7c7c9cbf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Balmer 1885'te hidrojenin görünen dört çizgisine tek bir formül uydurdu [@b
 
 ## Buradan nereye
 
-Bölüm 11, @prop:schr-mehler-trace önermesinin $e^{-t\bar H}$'si bir örnek olmak üzere iz ideallerini ve @eq:schr-oscillator-multiplicity eşitliğinin açık bir durumu olduğu Weyl yasasını işler. Bölüm 12 saçılmayı işler; saçılma, bu bölümün bir kenara bıraktığı, spektrumun $[0, \infty)$'daki kısmını inceler. N9, Bölüm 7'de, Legendre polinomları, toplama teoremi ve Laplace serisiyle birlikte $S^2$'nin küresel harmonikleri vardır. C14, @sec:schr-stability kısmında ifade edilen Lieb ve Thirring eşitsizliğiyle, maddenin kararlılığını ispatlar.
+Bölüm 11, @prop:schr-mehler-trace önermesinin $e^{-t\bar H}$'si bir örnek olmak üzere iz ideallerini ve @eq:schr-oscillator-multiplicity eşitliğinin açık bir durumu olduğu Weyl yasasını işler. Bölüm 12 saçılmayı işler; saçılma, bu bölümün bir kenara bıraktığı, spektrumun $[0, \infty)$'daki kısmını inceler. N9, Bölüm 7'de, Legendre polinomları, toplama teoremi ve Laplace serisiyle birlikte $S^2$'nin küresel harmonikleri vardır. Planlanan C39 Kuantum Çok Cisim Sistemleri cildi, @sec:schr-stability kısmında ifade edilen Lieb ve Thirring eşitsizliğiyle, maddenin kararlılığını ele alır.
 
 ## Başka kitaplar
 

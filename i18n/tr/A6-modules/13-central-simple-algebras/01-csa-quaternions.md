@@ -1,7 +1,7 @@
 ---
 title: Kuaterniyon cebirleri
 source: content/A6-modules/13-central-simple-algebras/01-csa-quaternions.md
-source_hash: "8e853c63"
+source_hash: "fa904c8e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bu kısımda $k$ içinde $1 + 1 \neq 0$ olsun. A4, Hamilton'ın $ij$ çarpımı 
 
 ::: definition def:csa-quaternion-algebra (Kuaterniyon cebiri)
 $a, b \in k$ sıfırdan farklı olsun ve $k^2$ üzerinde $q(x, y) = ax^2 + by^2$ olsun. $\operatorname{Cl}(k^2, q)$ Clifford cebirine (@def:talg-clifford-algebra) $(a, b)_k$ **kuaterniyon cebiri** (quaternion algebra) denir. $k^2$'nin $e_1$ ve $e_2$ taban vektörlerinin görüntülerine $i$ ve $j$ deriz.
+:::
+
+::: lean def:csa-quaternion-algebra
 :::
 
 Burada $B_q(e_1, e_2) = q(1, 1) - q(1, 0) - q(0, 1) = 0$ olur, yani $e_1, e_2$ ortogonal bir tabandır. @thm:talg-clifford-dimension gereğince $1, i, j, ij$ dört elemanı $(a, b)_k$ cebirinin bir tabanıdır ve @eq:talg-clifford-rule şunu verir:
@@ -34,13 +37,16 @@ $B$ bir cebir olsun ve $u, w \in B$ için $u^2 = a$, $w^2 = b$ ve $wu = -uw$ ols
 $f : k^2 \to B$, $f(e_1) = u$ ve $f(e_2) = w$ olan doğrusal dönüşüm olsun. O zaman $f(x, y)^2 = x^2u^2 + xy(uw + wu) + y^2w^2 = ax^2 + by^2 = q(x, y)$ olur. Böylece $f$, tek bir $\operatorname{Cl}(k^2, q) \to B$ homomorfizmasına genişler.
 :::
 
+::: lean lem:csa-quaternion-maps
+:::
+
 ## Norm
 
 $x = x_0 + x_1 i + x_2 j + x_3 ij$ için eşlenik $\bar x = x_0 - x_1 i - x_2 j - x_3 ij$ olur ve $N(x) = x \bar x$ elemanına $x$'in normu, yani **kuaterniyonun normu** (norm of a quaternion) denir. $x = x_0 + v$ yazın, burada $v = x_1 i + x_2 j + x_3 ij$ olur. O zaman $\bar x = x_0 - v$ ve $x \bar x = x_0^2 - v^2 = \bar x x$ olur. $v^2$ içinde çapraz terimler sadeleşir, çünkü $i$, $j$, $ij$ içinden farklı iki taban vektörü ters değişmelidir. Dolayısıyla
 $$ N(x) = x\bar x = \bar x x = x_0^2 - a x_1^2 - b x_2^2 + ab x_3^2 . $$ {#eq:csa-norm}
 Koordinatların bir fonksiyonu olarak $N$, $k^4$ üzerinde bir kuadratik formdur ve $(a, b)_k$ cebirinin norm formudur.
 
-::: proposition prop:csa-quaternion-norm (Kuaterniyonun normu)
+::: proposition prop:csa-quaternion-norm (Kuaterniyonun normu) {lean="none: this library has stated only part 1, on products, not the units and the division ring"}
 $x, y \in (a, b)_k$ olsun.
 
 1. $\overline{xy} = \bar y \bar x$ ve $N(xy) = N(x)N(y)$.
@@ -108,6 +114,9 @@ Girdi: $1 + 1 \neq 0$ olan sıfırdan farklı $a, b \in k$ ve $x, y \in (a, b)_k
 1. $xy = \sum_{s, t} x_s y_t\, e_s e_t$ olsun; burada $e_0, \dots, e_3$, $1, i, j, ij$ tabanıdır ve her $e_s e_t$ çarpımı @fig:csa-quaternion-table tablosundan okunur
 2. $N(x) = x_0^2 - ax_1^2 - bx_2^2 + abx_3^2$ olsun ve $x\bar x = N(x)$ eşitliğini 1. adımla kontrol edin
 3. $N(x) = 0$ ise durun: $x$ tersinir değildir; değilse $x^{-1} = N(x)^{-1}\bar x$ olsun, $xx^{-1} = x^{-1}x = 1$ eşitliğini kontrol edin ve döndürün
+:::
+
+::: lean alg:csa-quaternion
 :::
 
 Adım 2 ve adım 3, @prop:csa-quaternion-norm önermesidir. `examples/A6/quaternion` içindeki `Mul`, `Norm` ve `Inv` fonksiyonları bunu $\mathbb{Q}$ üzerinde ve $\mathbb{F}_p$ üzerinde izler. Koordinatlara göre toplanmış çarpım şudur:

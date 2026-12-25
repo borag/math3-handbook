@@ -1,13 +1,16 @@
 ---
 title: "Dallanma indeksi ve kalan sınıfı derecesi"
 source: content/T5-local-fields/05-extensions/04-lext-ef.md
-source_hash: "8ee2125a"
+source_hash: "c757194f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ::: definition def:lext-ef (Dallanma indeksi ve kalan sınıfı derecesi)
 $L$, Arşimetçi olmayan değerlemeli bir $K$ cisminin, $K$'ninkini genişleten bir mutlak değeri olan bir genişlemesi olsun. $\lvert K^\times \rvert$ grubunun $\lvert L^\times \rvert$'deki $e = e(L/K)$ indeksine, $L/K$ ile gösterilen **genişlemenin dallanma indeksi** (ramification index of an extension) denir. Kalan sınıfı cisimlerinin derecesi olan $f = f(L/K) = [\ell : k]$ sayısına, $L/K$ ile gösterilen **genişlemenin kalan sınıfı derecesi** (residue degree of an extension) denir.
+:::
+
+::: lean def:lext-ef
 :::
 
 $K$ tam ve $L/K$ sonlu ise $L$'nin mutlak değeri biriciktir, dolayısıyla $e$ ve $f$ yalnızca cisimlere bağlıdır. İki değerleme de ayrık ve yerel üreteçleri $\pi$ ve $\Pi$ ise $\pi\mathcal{O}_L = \Pi^e\mathcal{O}_L$'dir ve $x \in K$ için $v_L(x) = e\,v_K(x)$'tir. Demek ki $e$, T2'deki gibi, $\mathfrak{m}_L$ asalının $\mathfrak{m}_K$ üzerindeki dallanma indeksidir. Derecesi $n$ olan sonlu bir genişleme için $ef \leq n$ olduğunu biliyoruz (@lem:lcmp-ef-bound).
@@ -74,6 +77,9 @@ $n = ef$ eşitliği iki nedenle bozulabilir. Birinci neden, $K$'nin mutlak değe
 
 ::: definition def:lext-defect (Kusur)
 $K$ Arşimetçi olmayan değerlemeli bir cisim ve $L$, $K$'nin mutlak değerinin $L$'ye yalnız bir genişlemesi olacak biçimde, sonlu $n$ dereceli bir genişleme olsun. $\frac{n}{ef}$ sayısına, $L/K$ ile gösterilen **genişlemenin kusuru** (defect of an extension) denir. Bu sayı $1$ ise genişlemenin kusuru yoktur.
+:::
+
+::: lean def:lext-defect
 :::
 
 @thm:lext-ef, ayrık bir değerlemesi olan tam bir cisim üzerinde kusur olmadığını söyler. Ostrowski genel bir sonuç ispatladı; bunu ispatsız ifade ediyor ve kullanmıyoruz. Kusur her zaman $k$'nin karakteristiğinin bir kuvvetidir ve $k$'nin karakteristiği $0$ ise $1$'dir [@ostrowski1935]. Sıradaki iki örnek, “tam” ve “ayrık” varsayımlarından hiçbirinin atılamayacağını gösterir.

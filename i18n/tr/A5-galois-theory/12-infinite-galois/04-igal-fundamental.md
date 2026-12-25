@@ -1,7 +1,7 @@
 ---
 title: Sonsuz genişlemeler için temel teorem
 source: content/A5-galois-theory/12-infinite-galois/04-igal-fundamental.md
-source_hash: "a6f68f65"
+source_hash: "769feaec"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Madde 2. @prop:igal-closed-open gereğince $\operatorname{Gal}(L/F)$ kapalıdır
 Madde 3. $F/K$ sonlu olsun, örneğin $F = K(\alpha_1, \dots, \alpha_r)$. @prop:igal-finite-pieces gereğince $\mathcal{E}$ içinden bir $E$, $F$'yi içerir. O zaman $N_E \subseteq \operatorname{Gal}(L/F)$ olur ve bu grup bu yüzden açıktır. $E$'ye kısıtlama, @prop:igal-extend gereğince $\operatorname{Gal}(E/K)$ üzerine örtendir. Aynı sonuç $F$ üzerinde uygulandığında kısıtlama, $\operatorname{Gal}(L/F)$ grubunu $\operatorname{Gal}(E/F)$ üzerine gönderir. Çekirdek $N_E$, $\operatorname{Gal}(L/F)$ içindedir. Bu yüzden indeks, @thm:ftgt-fundamental gereğince $[\operatorname{Gal}(E/K) : \operatorname{Gal}(E/F)] = [F : K]$ olur. Tersine, $\operatorname{Gal}(L/F) \supseteq N_E$ ise Adım A, $F \subseteq L^{N_E} = E$ sonucunu verir, bu yüzden $F/K$ sonludur.
 
 Madde 4. $F/K$ normal ise her $\sigma \in G$ elemanı, her $\alpha \in F$ elemanını $m_\alpha$ polinomunun bir köküne götürür ve bu kök $F$ içindedir. Yani $\sigma(F) \subseteq F$ olur, aynı şekilde $\sigma^{-1}(F) \subseteq F$ olur, bu yüzden $\sigma(F) = F$. O zaman $\sigma\operatorname{Gal}(L/F)\sigma^{-1} = \operatorname{Gal}(L/\sigma(F)) = \operatorname{Gal}(L/F)$ olur. Tersine, alt grup normal ise $\operatorname{Gal}(L/\sigma(F)) = \operatorname{Gal}(L/F)$ olur ve Adım A gereğince $\sigma(F) = F$ olur. $\alpha \in F$ olsun ve $\beta \in L$, $m_\alpha$ polinomunun bir kökü olsun. @thm:splf-extension gereğince $\alpha \mapsto \beta$ olacak biçimde bir $K(\alpha) \to L$ homomorfizması vardır. Bu homomorfizma bir $\sigma \in G$ elemanına genişler, bu yüzden $\beta = \sigma(\alpha) \in F$ olur. Demek ki $F/K$ normaldir ve $L/K$ ayrılabilir olduğu için ayrılabilirdir. $G \to \operatorname{Gal}(F/K)$ kısıtlamasının çekirdeği $\operatorname{Gal}(L/F)$'dir ve kısıtlama @prop:igal-extend gereğince örtendir.
+:::
+
+::: lean thm:igal-fundamental
 :::
 
 Sonlu bir genişlemede her alt grup kapalıdır, çünkü sonlu bir $G$ grubunun her alt kümesi açıktır: $E = L$ alın. Bu yüzden sayılabilir $L$ için teorem, @thm:ftgt-fundamental sonucunu içerir. Mathlib, teoremi sayılabilir olsun ya da olmasın her Galois genişlemesi için `InfiniteGalois.IntermediateFieldEquivClosedSubgroup` adıyla ispatlar.

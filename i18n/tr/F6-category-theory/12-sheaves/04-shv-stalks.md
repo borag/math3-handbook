@@ -1,7 +1,7 @@
 ---
 title: "Saplar ve filizler"
 source: content/F6-category-theory/12-sheaves/04-shv-stalks.md
-source_hash: "0d33721d"
+source_hash: "c46c6578"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Sonlu bir uzay üzerinde program, sapları ve filizleri üçüncü örneğe gör
 1. bir $x$ noktası için $U_x$, $x$'i içeren en küçük açık küme olsun
 2. $F_x = F(U_x)$ sapını döndürün
 3. $x \in U$ olan bir $s \in F(U)$ kesiti için $[s]_x = s|_{U_x}$ filizini döndürün
+:::
+
+::: lean alg:shv-stalks
 :::
 
 ## Kesitleri filizler belirler

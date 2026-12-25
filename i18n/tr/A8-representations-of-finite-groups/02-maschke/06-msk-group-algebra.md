@@ -1,7 +1,7 @@
 ---
 title: "Karmaşık sayılar üzerinde grup cebiri"
 source: content/A8-representations-of-finite-groups/02-maschke/06-msk-group-algebra.md
-source_hash: "8afee056"
+source_hash: "06e3cbb7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $\mathbb{C}[C_8]$'in Fourier tabanının $U$ matrisi. $j$ satırındaki ve $k$ s
 
 ::: definition def:msk-fourier (Sonlu grup üzerinde Fourier dönüşümü)
 $f : G \to \mathbb{C}$ olsun. $G$'nin her $\rho$ temsilinde $f$'yi $\hat{f}(\rho) = \sum_{g \in G} f(g)\rho(g)$ matrisine gönderen dönüşüme **sonlu grup üzerinde Fourier dönüşümü** (Fourier transform on a finite group) denir. $f$'nin Fourier dönüşümü, $W_i$ üzerindeki $\rho_i$ indirgenemez temsilleri üzerinden $\hat{f}(\rho_1), \dots, \hat{f}(\rho_r)$ listesidir.
+:::
+
+::: lean def:msk-fourier
 :::
 
 $f$, $\mathbb{C}[G]$'de $a = \sum_g f(g)g$ olarak görülürse $\hat{f}(\rho) = \rho(a)$ olur. $\mathbb{C}[G]$'deki çarpım, $(f * h)(g) = \sum_{xy = g} f(x)h(y)$ evrişimidir, dolayısıyla $\widehat{f * h}(\rho) = \hat{f}(\rho)\hat{h}(\rho)$ olur. Fourier dönüşümü cebirlerin bir $\mathbb{C}[G] \to \prod_i \operatorname{End}(W_i)$ izomorfizmasıdır. Birebirdir: bütün $i$ için $\rho_i(a) = 0$ ise @thm:msk-regular gereğince $a$, $\mathbb{C}[G]$ üzerinde $0$ olarak etki eder, dolayısıyla $a = a \cdot 1 = 0$ olur. İki tarafın da boyutu $|G|$'dir. $C_N$ ve $g \mapsto \omega^{-k}$ temsili için $\hat{f}$, $\sqrt{N}X_k$'dir; burada $X$, A2, @def:cip-dft tanımındaki ayrık Fourier dönüşümüdür. Kısım 3.5, Fourier dönüşümünün tersini bir formülle verir.

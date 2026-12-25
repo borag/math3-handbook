@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G13-schemes/03-schemes-and-gluing/exercises.md
-source_hash: "a9a21d99"
+source_hash: "064b65bf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -98,6 +98,9 @@ $X$, bir $k$ cismi üzerinde iki orijinli doğru olsun. $X$'in, fonksiyonların 
 
 ::: exercise exr:schm-lean {level=2 lean=true}
 $U$, bir $X$ şemasının, küme olarak $U = X$ olan bir afin açık kümesi olsun. $X$'in bir afin şema olduğunu Lean'de gösterin.
+:::
+
+::: lean exr:schm-lean
 :::
 
 ## Konuşalım

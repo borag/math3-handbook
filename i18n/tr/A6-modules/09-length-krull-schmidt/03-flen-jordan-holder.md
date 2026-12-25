@@ -1,7 +1,7 @@
 ---
 title: Modüllerin bileşim serileri
 source: content/A6-modules/09-length-krull-schmidt/03-flen-jordan-holder.md
-source_hash: "2a9959d0"
+source_hash: "fba4b725"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $S \neq 0$ olan ve tek alt modülleri $0$ ile $S$ olan bir $S$ modülüne *basit
 Bir $M$ modülünün [[composition-series|bileşim serisi]], her $M_{i-1}/M_i$ çarpanı basit olan şu alt modül zinciridir:
 $$ M = M_0 \supset M_1 \supset \dots \supset M_n = 0 $$
 $n$ sayısı serinin uzunluğudur, çarpanlara ise [[composition-factor|bileşim çarpanları]] denir. İki bileşim serisi aynı uzunluktaysa ve çarpanları arasında her çarpanı izomorf bir çarpanla eşleyen birebir ve örten bir fonksiyon varsa bu serilere [[equivalent-series|denk]] seriler denir.
+:::
+
+::: lean def:flen-composition-series
 :::
 
 Bu, @def:jh-composition-series tanımının alt grupların yerine alt modüllerle yazılmış hâlidir. $\mathbb{Z}$-modüller için iki tanım örtüşür, çünkü bir değişmeli grubun her alt grubu normaldir. Bir bileşim serisi uzatılamaz, çünkü $M_i$ ile $M_{i-1}$ arasına hiçbir alt modül sığmaz. Sıfır modülün uzunluğu $0$ olan $0$ serisi vardır.
@@ -58,10 +61,16 @@ Demek ki $M_i$'lerin bir inceltmesi olan $M_{i,j}$ zinciri ile $L_j$'lerin bir i
 $M_i/M_{i+1}$ basit olduğu için, $M_i = M_{i,0} \supseteq \dots \supseteq M_{i,r} = M_{i+1}$ zincirinde çarpanı sıfırdan farklı olan tek bir adım vardır ve bu çarpan $M_i/M_{i+1}$ olur. Yani birinci inceltmenin sıfırdan farklı tam $n$ tane çarpanı vardır: bileşim çarpanları. @eq:flen-match gereğince ikinci inceltmenin de sıfırdan farklı tam $n$ tane çarpanı vardır ve bunlar izomorfizma farkıyla aynıdır. Her $L_j \supset L_{j+1}$ adımı bunlardan en az birini verir, dolayısıyla $r \leq n$ olur. $L_{j,i}$ zincirinden tekrarlanan terimleri silin. Bütün $L_j$'lerden geçen, $n$ adımlı ve çarpanları $M_i/M_{i+1}$'lere izomorf, yani basit olan bir zincir elde ederiz. Bu, 2. maddedir. $L_j$'ler zaten bir bileşim serisi oluşturuyorsa hiçbir şey eklenmez, yani $r = n$ olur ve çarpanlar eşleşir. Bu, 1. maddedir.
 :::
 
+::: lean thm:flen-jordan-holder
+:::
+
 ## Uzunluk
 
 ::: definition def:flen-length (Bir modülün uzunluğu)
 Bir $M$ modülünün bir bileşim serisi varsa bu modüle **sonlu uzunluklu** (finite length) denir. O zaman $M$ için **modülün uzunluğu** (length of a module) $\ell(M)$ ile yazılır ve bir bileşim serisinin uzunluğudur. $M$'nin bileşim serisi yoksa $\ell(M) = \infty$ alınır.
+:::
+
+::: lean def:flen-length
 :::
 
 @thm:flen-jordan-holder gereğince uzunluk iyi tanımlıdır, bileşim çarpanları ve katlılıkları da öyle. Örneğin $\ell(\mathbb{Z}/60) = 4$. Bir modül ancak ve ancak uzunluğu $1$ ise basittir.
@@ -74,6 +83,9 @@ Bir modül ancak ve ancak Noether modülü ve Artin modülü ise sonlu uzunluklu
 $\ell(M) = n$ ise @thm:flen-jordan-holder teoreminin 2. maddesi gereğince her kesin zincirin en çok $n$ adımı vardır. Demek ki her zincir, iki yönde de durur.
 
 Şimdi $M$ Noether ve Artin modülü olsun ve $M \neq 0$ olsun. $M$ dışındaki alt modüllerin kümesi $0$'ı içerir, dolayısıyla bir $M_1$ maksimal elemanı vardır ve $M/M_1$ basittir. $M_1 \neq 0$ ise @prop:flen-extension gereğince $M_1$ bir Noether modülüdür ve aynı biçimde bir $M_2$ maksimal alt modülü vardır. Çarpanları basit olan $M \supset M_1 \supset M_2 \supset \cdots$ zincirini elde ederiz. $M$ Artin modülü olduğu için zincir durur ve ancak $M_n = 0$'da durabilir. Bu bir bileşim serisidir.
+:::
+
+::: lean thm:flen-finite-length
 :::
 
 Böylece Artin olmayan $\mathbb{Z}$ sonsuz uzunluklu olur ve bu, @prop:jh-z-no-series sonucunu bir kez daha verir. Noether olmayan $\mathbb{Z}(p^\infty)$ grubunun da uzunluğu sonsuzdur.

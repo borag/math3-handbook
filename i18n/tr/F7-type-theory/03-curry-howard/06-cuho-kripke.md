@@ -1,7 +1,7 @@
 ---
 title: Kripke modelleri
 source: content/F7-type-theory/03-curry-howard/06-cuho-kripke.md
-source_hash: "46618b02"
+source_hash: "fe00a5d8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -195,6 +195,9 @@ w0 {}; w1 > w0 {p q}; w2 > w0 {p r}
 $\nvdash_{\mathrm{i}} A$ ise bir sonlu Kripke modelinin $A$'yı zorlamayan bir dünyası vardır. Model, en çok $2^{s}$ dünyalı alınabilir; burada $s$, $\operatorname{Sub}(A)$ içindeki formüllerin sayısıdır.
 :::
 
+::: lean thm:cuho-kripke-complete
+:::
+
 İspat, $S = \operatorname{Sub}(A)$ formüllerinden tek bir model kurar. Sezgici türetimler için zayıflatma ve kesme kullanır: $\Gamma \vdash_{\mathrm{i}} B$ ve $\Gamma \subseteq \Delta$ ise $\Delta \vdash_{\mathrm{i}} B$; ve $\Gamma \vdash_{\mathrm{i}} B$ ile $\Gamma \cup \{B\} \vdash_{\mathrm{i}} C$ ise $\Gamma \vdash_{\mathrm{i}} C$. F2'deki @prop:pnd-weakening ve @prop:pnd-cut ispatları RAA kullanmaz, bu yüzden $\vdash_{\mathrm{i}}$ için de geçerlidir.
 
 Kapalı ($B \in S$ ve $w \vdash_{\mathrm{i}} B$ ise $B \in w$), tutarlı ($w \nvdash_{\mathrm{i}} \bot$) ve asal ($B \vee C \in w$ ise $B \in w$ ya da $C \in w$) olan bir $w \subseteq S$ kümesine $S$'nin bir *asal teorisi* diyelim. $A$'nın *kanonik modeli*nin dünyaları $S$'nin asal teorileridir, sıralaması kapsama bağıntısıdır ve $V(w)$, $w$'nin değişkenleridir.
@@ -207,6 +210,9 @@ $\Delta \subseteq S$ ve $C \in S$ olsun, $\Delta \nvdash_{\mathrm{i}} C$ olsun. 
 $\Delta \subseteq v \subseteq S$ ve $v \nvdash_{\mathrm{i}} C$ olan kümeler arasından, ki $\Delta$ bunlardan biridir, en büyük olanlardan birini, $w$'yi, alın. $S$ sonlu olduğundan böyle bir küme vardır. $w$ kapalıdır: $B \in S$ için $w \vdash_{\mathrm{i}} B$ ve $B \notin w$ ise, $w$ en büyük olduğundan $w \cup \{B\} \vdash_{\mathrm{i}} C$ olur ve kesme $w \vdash_{\mathrm{i}} C$'yi verir. Bu yanlıştır. $w$ tutarlıdır: $w \vdash_{\mathrm{i}} \bot$ ise ${\bot}\mathrm{E}$ ile $w \vdash_{\mathrm{i}} C$ olurdu. $w$ asaldır: $B \vee B' \in w$ iken $B \notin w$ ve $B' \notin w$ ise, $w$ en büyük olduğundan $w \cup \{B\} \vdash_{\mathrm{i}} C$ ve $w \cup \{B'\} \vdash_{\mathrm{i}} C$ olur. ${\vee}\mathrm{E}$ ise $w \vdash_{\mathrm{i}} C$'yi verir.
 :::
 
+::: lean lem:cuho-prime
+:::
+
 ::: lemma lem:cuho-truth (Doğruluk lemması)
 $A$'nın kanonik modelinde, her $w$ asal teorisi ve her $B \in S$ için: ancak ve ancak $B \in w$ ise $w \Vdash B$ olur.
 :::
@@ -215,6 +221,9 @@ $A$'nın kanonik modelinde, her $w$ asal teorisi ve her $B \in S$ için: ancak v
 $B$ üzerinde tümevarımla. Bir değişken için bu, $V$'nin tanımıdır. $\bot$ için: hiçbir dünya $\bot$'yi zorlamaz ve $w$ tutarlı olduğundan $\bot \notin w$. $B \wedge C$ için: $w$ kapalı olduğundan ve $B$ ile $C$, $S$ içinde olduğundan, ${\wedge}\mathrm{E}$ ve ${\wedge}\mathrm{I}$ kuralları, ancak ve ancak $B \in w$ ve $C \in w$ ise $B \wedge C \in w$ olduğunu verir ve tümevarım hipotezi uygulanır. $B \vee C$ için: $B \vee C \in w$ ise $w$ asal olduğundan $B \in w$ ya da $C \in w$ olur. $B \in w$ ise ${\vee}\mathrm{I}$ ile $w \vdash_{\mathrm{i}} B \vee C$ olur, dolayısıyla $B \vee C \in w$. $C$ için de aynısı geçerlidir.
 
 $B \to C$ için, önce $B \to C \in w$ olsun ve $v \supseteq w$ asal teorisi $B$'yi zorlasın. O zaman tümevarım hipotezi gereğince $B \in v$ olur ve $B \to C \in v$ olduğundan ${\to}\mathrm{E}$ ile $v \vdash_{\mathrm{i}} C$ ve $C \in v$ olur. Tümevarım hipotezi gereğince $v \Vdash C$. Yani $w \Vdash B \to C$. Şimdi $B \to C \notin w$ olsun. $w$ kapalı olduğundan $w \nvdash_{\mathrm{i}} B \to C$ olur. Dolayısıyla $w \cup \{B\} \nvdash_{\mathrm{i}} C$ olur, çünkü aksi hâlde ${\to}\mathrm{I}$, $w \vdash_{\mathrm{i}} B \to C$'yi verirdi. @lem:cuho-prime gereğince $v \supseteq w \cup \{B\}$ ve $v \nvdash_{\mathrm{i}} C$ olan bir asal teori $v$ vardır, yani $C \notin v$. Tümevarım hipotezi gereğince $v \Vdash B$ ve $v \nVdash C$ olur ve $v \geq w$. Yani $w \nVdash B \to C$.
+:::
+
+::: lean lem:cuho-truth
 :::
 
 ::: proof

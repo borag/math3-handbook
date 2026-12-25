@@ -1,7 +1,7 @@
 ---
 title: "Kuazi koherent demetler"
 source: content/G13-schemes/08-quasi-coherent-sheaves/04-qcoh-quasi-coherent.md
-source_hash: "4ada192f"
+source_hash: "2fd21511"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Her $A$-modülünün üreteçleri ve bağıntıları vardır. Başka bir deyişl
 $X$ bir şema olsun. $X$ üzerinde bir **kuazi koherent demet** (quasi-coherent sheaf), şu özelliği taşıyan bir $\mathcal{F}$ $\mathcal{O}_X$-modülüdür. Her noktanın, sonlu ya da sonsuz bazı $I$ ve $J$ kümeleri için, bir
 $$ \mathcal{O}_U^{(J)} \longrightarrow \mathcal{O}_U^{(I)} \longrightarrow \mathcal{F}|_U \longrightarrow 0 $$ {#eq:qcoh-presentation}
 tam dizisi olan bir $U$ açık komşuluğu vardır.
+:::
+
+::: lean def:qcoh-quasi-coherent
 :::
 
 Bir yerel serbest demet, $J = \varnothing$ ile, kuazi koherenttir. $\operatorname{Spec} A$ üzerinde $\widetilde{M}$ demeti kuazi koherenttir: @prop:qcoh-tilde-rules önermesini $M$'nin üreteçlerine ve bağıntılarına uygulayın.
@@ -54,6 +57,9 @@ Her noktanın, @eq:qcoh-presentation içindeki gibi bir $U$ kümesinin içinde b
 1. Kanonik morfizma, @eq:qcoh-tilde-hom içinde $M$'nin birim dönüşümüne aittir. $D(f)$ üzerinde bu, $M_f \to \Gamma(D(f), \mathcal{F})$, $m/f^n \mapsto f^{-n}m|_{D(f)}$ dönüşümüdür. @lem:qcoh-affine-extension gereğince birebir ve örtendir. $D(f)$ kümeleri bir tabandır, dolayısıyla morfizma bir izomorfizmadır.
 2. Funktör @prop:qcoh-tilde-functor gereğince tam sadıktır. 1\. madde gereğince her kuazi koherent demet, $M = \Gamma(X, \mathcal{F})$ ile bir $\widetilde{M}$ demetine izomorftur.
 3. $\mathcal{F}$ kuazi koherent ise $\mathcal{F}|_U$ da öyledir ve 1. madde koşulu verir. Tersine koşul, $M = \Gamma(U, \mathcal{F})$ ile $\widetilde{M} \to \mathcal{F}|_U$'nun bütün $D(f)$'ler üzerinde birebir örten olduğunu söyler. Demek ki her afin $U$ için $\mathcal{F}|_U \cong \widetilde{M}$ kuazi koherenttir.
+:::
+
+::: lean thm:qcoh-affine
 :::
 
 Demek ki modüller için bildiğimiz bir özellik, afin şemalar üzerindeki kuazi koherent demetlerin bir özelliğidir. Birinci kullanım, global kesitlerin orada tam olmasıdır.

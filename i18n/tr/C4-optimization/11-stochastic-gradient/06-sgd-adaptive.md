@@ -1,7 +1,7 @@
 ---
 title: "Uyarlamalı adımlar ve momentum"
 source: content/C4-optimization/11-stochastic-gradient/06-sgd-adaptive.md
-source_hash: "acb80c12"
+source_hash: "717e3351"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $g_0, g_1, \dots$, bir çalıştırmanın elemanları $g_{k,j}$ olan stokastik g
 $$ x_{k+1,j} = x_{k,j} - \frac{\eta}{\sqrt{G_{k,j}} + \epsilon}\, g_{k,j} , \qquad G_{k,j} = \sum_{s=0}^{k} g_{s,j}^2 . $$ {#eq:sgd-adagrad}
 :::
 
-::: algorithm alg:sgd-adagrad (AdaGrad)
+::: algorithm alg:sgd-adagrad (AdaGrad) {lean="none: the routine uses random gradients and floating point numbers, so its output has no exact value to prove"}
 Girdi: stokastik gradyanlar için bir kural, bir $x_0$ başlangıç noktası, $\eta$ adımı, $\epsilon$ sayısı ve bir $K$ adım sayısı.
 1. $j = 1, \dots, d$ için $G_{-1,j} = 0$ olsun
 2. $k = 0, \dots, K - 1$ için:
@@ -30,7 +30,7 @@ $j$ koordinatının adımı yaklaşık $\eta / \sqrt{G_{k,j}}$'dir. Gradyanları
 
 [@duchi2011] çalışmasındaki sınır, fonksiyonun her adımda değişebildiği çevrimiçi öğrenme için geçerlidir. Biz onu sabit bir dışbükey fonksiyon için ifade ediyoruz. Sınır, yöntemin izdüşümlü biçimini kullanır. Bu biçim her adımdan sonra yinelemeyi bir $X$ kümesinin en yakın noktasına, Öklid normuna göre değil, karesi $\sum_j \sqrt{G_{k,j}}\, z_j^2$ olan ağırlıklı norma göre taşır. Bir kutu üzerinde bu, koordinat koordinat kırpmadır.
 
-::: theorem thm:sgd-adagrad-rate (AdaGrad'ın hızı)
+::: theorem thm:sgd-adagrad-rate (AdaGrad'ın hızı) {lean="none: Mathlib has no convergence rates for adaptive methods"}
 $f$ dışbükey olsun, $X$ bir $x^*$ minimum noktasını içeren kapalı bir dışbükey küme olsun ve $D_\infty$, $x, y \in X$ için $\lVert x - y \rVert_\infty$ üzerinde bir üst sınır olsun. Bu ağırlıklı normda $X$ üzerine izdüşürülen AdaGrad'ı $\eta = D_\infty / \sqrt{2}$ ile, yansız stokastik gradyanlarla $T$ adım çalıştırın ve $\bar x_T$, $x_0, \dots, x_{T-1}$ noktalarının ortalaması olsun. O zaman
 $$ \mathbb{E} f(\bar x_T) - f^* \le \frac{\sqrt{2}\, D_\infty}{T}\, \mathbb{E} \sum_{j=1}^d \Big( \sum_{k=0}^{T-1} g_{k,j}^2 \Big)^{1/2} . $$ {#eq:sgd-adagrad-rate}
 :::
@@ -49,7 +49,7 @@ $$ x_{k,j} = x_{k-1,j} - \alpha\, \frac{m_{k,j} / (1 - \beta_1^k)}{\sqrt{v_{k,j}
 
 Programların çoğu [@kingma2015] çalışmasındaki $\beta_1 = 0.9$, $\beta_2 = 0.999$ ve $\epsilon = 10^{-8}$ değerlerini kullanır. $m_k$ sayısı geçmiş gradyanların üstel ağırlıklı bir ortalamasıdır, dolayısıyla momentum verir. $v_k$ sayısı RMSProp'un kareler ortalamasıdır. $1 - \beta_1^k$ ve $1 - \beta_2^k$ bölenleri sıfırdan başlamayı düzeltir: bütün $g_k$'ler $g$'ye eşitse $m_k = (1 - \beta_1^k) g$ olur, yani düzeltilmiş ortalama $g$'dir.
 
-::: algorithm alg:sgd-adam (Adam)
+::: algorithm alg:sgd-adam (Adam) {lean="none: the routine uses random gradients and floating point numbers, so its output has no exact value to prove"}
 Girdi: stokastik gradyanlar için bir kural, bir $x_0$ başlangıç noktası, $\alpha$ adımı, $\beta_1$ ve $\beta_2$ ağırlıkları, $\epsilon$ sayısı ve bir $K$ adım sayısı.
 1. $m = 0$ ve $v = 0$ olsun
 2. $k = 1, \dots, K$ için:

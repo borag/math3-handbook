@@ -1,7 +1,7 @@
 ---
 title: Kelimesiz serbest gruplar
 source: content/F6-category-theory/07-adjoint-functor-theorems/04-aft-free-groups.md
-source_hash: "8b4aeb18"
+source_hash: "5439b6dd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $H$ bir grup olsun, $T \subseteq H$ olsun ve $\kappa = \max(|T|, \aleph_0)$ olsu
 
 ::: proof
 @prop:cos-words gereğince, $\langle T \rangle$ içindeki her eleman, $n \ge 0$, $t_i \in T$ ve $\epsilon_i = \pm 1$ olmak üzere $t_1^{\epsilon_1} \cdots t_n^{\epsilon_n}$ biçiminde bir çarpımdır. $A_n$, uzunluğu $n$ olan bu çarpımların kümesi olsun. Bu küme $(T \times \{1, -1\})^n$ kümesinin görüntüsüdür. @thm:crd-hessenberg gereğince $|T \times \{1, -1\}| \le \kappa \cdot \kappa = \kappa$ olur ve $n$ üzerinden tümevarımla $n \ge 1$ için $|A_n| \le \kappa^n = \kappa$ bulunur. Ayrıca $|A_0| = 1$. @thm:crd-union-bound gereğince $|\langle T \rangle| = |\bigcup_n A_n| \le \aleph_0 \cdot \kappa = \kappa$.
+:::
+
+::: lean prop:aft-size-bound
 :::
 
 Sınır iki yönden de keskindir. Sonlu ve boş olmayan bir küme üzerindeki serbest grup sayılabilir sonsuzdur, bu yüzden $\aleph_0$ gereklidir. $\kappa$ tane farklı elemanı olan bir $T$ kümesi en az $\kappa$ eleman verir, bu yüzden $|T|$ gereklidir.
@@ -78,6 +81,9 @@ Sonlu bir $G$ grubu ve bir $\{1, \dots, k\}$ kümesi için `aft` paketi, bütün
 1. her $f \colon \{1, \dots, k\} \to G$ fonksiyonu için, kilometre sayacı sırasıyla:
 2. | $H = \langle f(1), \dots, f(k) \rangle$ alt grubunu, $\{e\}$ kümesinin her $f(i)$ ile soldan çarpma altındaki kapanışı olarak hesaplayın
 3. | $H$ listedeyse sayacına $1$ ekleyin; değilse $H$'yi listeye sayaç $1$ ile ekleyin
+:::
+
+::: lean alg:aft-solution-set
 :::
 
 Sonlu bir grupta, çarpımlar altında kapalı boş olmayan bir alt küme bir alt gruptur, çünkü $g^{-1}$, $g$'nin bir kuvvetidir. Bu yüzden adım 2, $\langle f(1), \dots, f(k) \rangle$ alt grubunu hesaplar. $|G|^k$ fonksiyon vardır ve adım 2 her biri için $O(k \, |G|)$ çarpım alır, bu yüzden algoritma $O(k \, |G|^{k+1})$ çarpım alır. Döngü şöyledir.

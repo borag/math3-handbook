@@ -1,7 +1,7 @@
 ---
 title: Yarı basit modüller
 source: content/A6-modules/10-semisimple-modules/03-ssm-semisimple.md
-source_hash: "ed0103b0"
+source_hash: "b356332e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,11 +14,14 @@ Bir vektör uzayı, bir tabanın doğrularının direkt toplamıdır. Her alt uz
 Bir sol $R$-modülü $M$ basit alt modüllerin toplamı ise $M$ modülüne **yarı basit modül** (semisimple module) denir: $M = \sum_{i \in I} S_i$ olacak biçimde basit alt modüllerden oluşan bir $(S_i)_{i \in I}$ ailesi vardır.
 :::
 
+::: lean def:ssm-semisimple-module
+:::
+
 Aile boş olabilir, bu yüzden $M = 0$ yarı basittir. Toplamın direkt olması gerekmez. $\mathbb{Z}/2 \oplus \mathbb{Z}/2$ grubu, mertebesi $2$ olan üç alt grubunun toplamıdır. Bunlardan herhangi ikisinin toplamı zaten direkttir ve bütün gruba eşittir.
 
 Ana teoremin ispatı bir lemmaya dayanır. Her eleman, sonlu sayıda $s_j \neq 0$ olmak üzere $n + \sum_j s_j$ biçiminde tek bir yolla yazılabiliyorsa, $N + \sum_{j \in J} S_j$ toplamı direkttir. Denk olarak, $0 = n + \sum_j s_j$ eşitliği yalnızca $n = 0$ ve bütün $s_j = 0$ için sağlanır.
 
-::: lemma lem:ssm-complement (Toplam terimlerinden bir tümleyen)
+::: lemma lem:ssm-complement (Toplam terimlerinden bir tümleyen) {lean="none: this library has a complement, but not one that is a sum of members of the family"}
 $M = \sum_{i \in I} S_i$ olsun, burada $S_i$ basit alt modüllerdir, ve $N$, $M$'nin bir alt modülü olsun. O zaman şu eşitliği sağlayan bir $J \subseteq I$ alt kümesi vardır:
 $$ M = N \oplus \bigoplus_{j \in J} S_j . $$ {#eq:ssm-complement}
 :::
@@ -57,6 +60,9 @@ Bir sol $R$-modülü $M$ için aşağıdakiler denktir.
 Şimdi $N$, $M$'nin bütün basit alt modüllerinin toplamı ve $M = N \oplus N'$ olsun. $N' \neq 0$ ise ikinci adım gereğince bir basit alt modülü vardır. Bu alt modül hem $N$'de hem $N'$'de bulunur, oysa bunların kesişimi $0$'dır. Bu imkânsızdır, dolayısıyla $N' = 0$ ve $M = N$.
 :::
 
+::: lean thm:ssm-equivalent
+:::
+
 Bir bölme halkası $D$ üzerindeki bir $V$ vektör uzayı için $Dv$ doğruları basittir ve $V$ bunların toplamıdır. Bu yüzden teorem, $V$'nin bir tabanını verir: direkt toplamın her doğrusundan sıfırdan farklı bir vektör. $N$, bağımsız bir ailenin gerdiği uzay olursa @lem:ssm-complement aileyi bir tabana genişletir. Bu, @thm:fld-basis-exists içindeki argümandır, şimdi bir bölme halkası üzerinde.
 
 ## Örnekler ve kararlılık
@@ -73,6 +79,9 @@ Yarı basit modüllerin alt modülleri, bölüm modülleri ve direkt toplamları
 
 ::: proof
 $M = \sum_i S_i$ yarı basit ve $f : M \to M'$ örten bir homomorfizma olsun. O zaman $M' = \sum_i f(S_i)$ olur. $f$'nin $S_i$ üzerindeki çekirdeği $0$ ya da $S_i$'dir, dolayısıyla $f(S_i)$ basit ya da $0$'dır. Demek ki $M'$, basit alt modüllerin toplamıdır. Bu, bölüm modüllerini kapsar. Bir $N$ alt modülünün @thm:ssm-equivalent gereğince bir $N'$ tümleyeni vardır ve $N \cong M/N'$ bir bölüm modülüdür. Basit alt modüllerin toplamı olan modüllerin direkt toplamı da basit alt modüllerin toplamıdır.
+:::
+
+::: lean prop:ssm-sub-quotient
 :::
 
 ::: check chk:ssm-semisimple

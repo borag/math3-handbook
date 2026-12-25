@@ -1,7 +1,7 @@
 ---
 title: "Tam dallanan genişlemeler"
 source: content/T5-local-fields/06-unramified-ramified/05-lunr-eisenstein.md
-source_hash: "a3b8e505"
+source_hash: "17dd78cd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,11 +12,17 @@ reviewed_by: ""
 Ayrık bir değerlemesi olan tam cisimlerin sonlu bir $L/K$ genişlemesine, $f(L/K) = 1$ ise **tam dallanan genişleme** (totally ramified extension) denir. O zaman $e(L/K) = [L : K]$'dir.
 :::
 
+::: lean def:lunr-totally-ramified
+:::
+
 Açılıştaki altı dallanmış cismin her biri aynı biçimde bir polinomdan geldi.
 
 ::: definition def:lunr-eisenstein (Değerlemeli bir cisim üzerinde Eisenstein polinomu)
 $K$ üzerinde bir **Eisenstein polinomu** (Eisenstein polynomial), şu biçimde monik bir polinomdur:
 $$ g(x) = x^n + a_{n - 1}x^{n - 1} + \dots + a_1x + a_0 , \qquad v_K(a_i) \geq 1 \text{ şunların her biri için: } i , \quad v_K(a_0) = 1 . $$ {#eq:lunr-eisenstein}
+:::
+
+::: lean def:lunr-eisenstein
 :::
 
 $K = \mathbb{Q}_p$ ve $a_i$ tam sayıları için bunlar, [[eisenstein-criterion|Eisenstein ölçütündeki]] (A4, @thm:irrt-eisenstein) monik polinomlardır. Orada bir polinomun indirgenemez olduğunu göstermek için bir araçtırlar. Burada ise genişlemelerin bütün bir sınıfını betimlerler.
@@ -27,7 +33,7 @@ Bir Eisenstein polinomunun Newton çokgeninin, @fig:lunr-eisenstein içindeki gi
 Solda: $\mathbb{Q}_2$ üzerinde $x^5 + 2x^3 + 4x + 2$ Eisenstein polinomunun Newton çokgeni. Uçlar dışında bütün noktalar, eğimi $-\frac15$ olan kenarın yukarısındadır. Sağda: bir $\Pi$ kökünün kuvvetlerinin değerlemeleri. $1, \Pi, \dots, \Pi^4$ elemanları $1$ ile $\pi$ arasındaki düzeyleri doldurur, dolayısıyla tam sayıların bir tabanıdır.
 :::
 
-::: theorem thm:lunr-eisenstein (Tam dallanan genişlemeler)
+::: theorem thm:lunr-eisenstein (Tam dallanan genişlemeler) {lean="none: this library has only the irreducibility of an Eisenstein polynomial, not the extension and its ring of integers"}
 $K$ ayrık bir değerlemeyle tam olsun ve $n \geq 1$ olsun.
 
 1. $g(x)$, $K$ üzerinde, bir $\Pi \in \bar K$ kökü olan $n$ dereceli bir Eisenstein polinomu ve $L = K(\Pi)$ olsun. O zaman $g(x)$ indirgenemezdir, $L/K$, $n$ dereceli tam dallanan bir genişlemedir, $\Pi$, $L$'nin bir yerel üretecidir ve $\mathcal{O}_L = \mathcal{O}_K[\Pi]$'dir.

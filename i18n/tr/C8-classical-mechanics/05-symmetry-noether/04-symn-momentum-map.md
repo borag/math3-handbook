@@ -1,7 +1,7 @@
 ---
 title: "Momentum dönüşümleri"
 source: content/C8-classical-mechanics/05-symmetry-noether/04-symn-momentum-map.md
-source_hash: "b07d319b"
+source_hash: "a7d499ab"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Etkinin **momentum dönüşümü** (momentum map), $\mathfrak{g}$'nin [[dual-spa
 $$ \langle J(p, v), \xi\rangle = \Bigl\langle\frac{\partial L}{\partial v}(p, v), \xi_Q(p)\Bigr\rangle , \qquad \xi \in \mathfrak{g} . $$ {#eq:symn-momentum-map}
 :::
 
+::: lean def:symn-momentum-map
+:::
+
 Her $\xi$ için $\langle J, \xi\rangle$ sayısı, @def:symn-noether-integral tanımının $I_{\xi_Q}$ fonksiyonudur. Tanım, $G$'nin $L$'yi korumasını gerektirmez. Sonraki teorem gerektirir.
 
 ::: theorem thm:symn-momentum-map (Momentum dönüşümü hareketler üzerinde sabittir)
@@ -27,6 +30,9 @@ $G$, $Q$ üzerinde etki etsin ve $L$'yi korusun. O zaman $J$, $(Q, L)$'nin her h
 
 ::: proof
 $\xi \in \mathfrak{g}$'yi sabitleyin. @thm:lgp-exponential gereğince $s \mapsto \exp(s\xi)$, $G$'nin tek parametreli bir alt grubudur. Demek ki $h_s(p) = \exp(s\xi) \cdot p$, üreteci $\xi_Q$ olan tek parametreli bir simetri grubudur. @thm:symn-noether gereğince $\langle J, \xi\rangle$ her hareket boyunca sabittir. Bu, $\mathfrak{g}$'nin bir tabanındaki bütün $\xi$'ler için geçerlidir ve bu sayılar $J$'yi belirler.
+:::
+
+::: lean thm:symn-momentum-map
 :::
 
 ::: example ex:symn-so2 (Düzlemin dönmeleri)
@@ -46,6 +52,9 @@ $G$, $Q$ üzerinde etki etsin ve $L$'yi korusun; $g \cdot (p, v)$, $p \mapsto g 
 $$ \langle J(g \cdot (p, v)), \xi\rangle = \langle J(p, v), \mathrm{Ad}_{g^{-1}}\xi\rangle , \qquad g \in G , \ \xi \in \mathfrak{g} . $$ {#eq:symn-equivariance}
 :::
 
+::: lean prop:symn-equivariance
+:::
+
 Sade sözlerle: önce duruma $g$ ile etki edip sonra $J$'yi alın ya da önce $J$'yi alıp sonra $\mathfrak{g}^*$ üzerinde $g$ ile etki edin. Sonuç aynıdır. Bunu @exr:symn-equivariance alıştırmasında ispatlayacaksınız. Değişmeli bir grup için $\mathrm{Ad}_g$ birim dönüşümdür ve $J$ hiç değişmez. @ex:symn-so2 örneğindeki durum budur.
 
 ::: proposition prop:symn-so3 (Dönmelerin momentum dönüşümü açısal momentumdur)
@@ -60,6 +69,9 @@ $$ \langle J, \hat{\mathbf{w}}\rangle = \sum_i m_i\mathbf{v}_i \cdot (\mathbf{w}
 Bu, birinci formüldür. İkincisi geçerlidir, çünkü $R \in SO(3)$ için $(R\mathbf{a}) \times (R\mathbf{b}) = R(\mathbf{a} \times \mathbf{b})$'dir. $U$ değişmezse $SO(3)$, $L$'yi korur ve @thm:symn-momentum-map son cümleyi verir.
 :::
 
+::: lean prop:symn-so3
+:::
+
 İkinci formül @eq:symn-equivariance ile uyuşur. Matrisler için $R^{-1}\hat{\mathbf{w}}R$, $R^{-1}\mathbf{w}$'nin şapkalısıdır ve $\mathbf{M} \cdot R^{-1}\mathbf{w} = R\mathbf{M} \cdot \mathbf{w}$'dir. Önerme, bir açısal momentumun neden yalnızca $3$ boyutta bir vektör olduğunu da açıklar. $\mathbb{R}^n$'de o, $\mathfrak{so}(n)$'nin dualinin bir elemanıdır; bunun boyutu ise $n(n-1)/2$'dir.
 
 ## On integral
@@ -72,6 +84,9 @@ $Q \subseteq (\mathbb{R}^3)^N$, çarpışmasız konumların kümesi olsun. $U \c
 1. Yasa Galilei dönüşümleri altında değişmezse (@prop:nwtn-galilean-invariance), bütün $R \in SO(3)$ ve $\mathbf{b} \in \mathbb{R}^3$ için $U(R\mathbf{x}_1 + \mathbf{b}, \dots, R\mathbf{x}_N + \mathbf{b}) = U(\mathbf{x}_1, \dots, \mathbf{x}_N)$'dir.
 2. $U$'nun bu özelliği varsa $\mathbf{P}$ ve $\mathbf{M}$'nin bileşenleri ve $E = T + U$ enerjisi her hareket boyunca sabittir. Bunlar $TQ$ üzerinde yedi fonksiyondur.
 3. $m = \sum_i m_i$ ve $\mathbf{X}$ kütle merkezi olmak üzere, $\mathbf{K} = m\mathbf{X} - t\mathbf{P}$'nin üç bileşeni de her hareket boyunca sabittir. Bunlar $t$'ye bağlıdır ve $\mathbf{K} = m\mathbf{X}(0)$'dır.
+:::
+
+::: lean prop:symn-ten-integrals
 :::
 
 Bunu @exr:symn-ten-integrals alıştırmasında ispatlayacaksınız. @prop:symn-boost önermesinin göstereceği gibi, $\mathbf{K}$'yi düzgün hareket dönüşümleri verir. Varsayım bir potansiyeldir. Potansiyeli olmayan kuvvetler için sonucun bazı parçaları yine elimizdedir. Kuvvetler $\mathbf{F}_{ji} = -\mathbf{F}_{ij}$ çiftleri hâlinde geliyorsa $\mathbf{P}$ ve $\mathbf{K}$ sabittir (@prop:nwtn-momentum). Her $\mathbf{F}_{ij}$ ayrıca iki noktadan geçen doğru boyunca yöneliyorsa $\mathbf{M}$ sabittir, çünkü bir çiftin torklarının toplamı $(\mathbf{x}_i - \mathbf{x}_j) \times \mathbf{F}_{ij} = \mathbf{0}$'dır. Enerji daha fazlasını gerektirir: iki nokta arasında, onları birleştiren doğru boyunca olan sürtünme $\mathbf{P}$, $\mathbf{K}$ ve $\mathbf{M}$'yi korur, ama $E$ düşer.

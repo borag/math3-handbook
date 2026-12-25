@@ -1,7 +1,7 @@
 ---
 title: "İzomorfizmalar ve kompakt gerçek form"
 source: content/G12-lie-groups/10-compact-classification/04-ccls-compact-form.md
-source_hash: "300029bd"
+source_hash: "a9a0f106"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ $D$'nin $L$'ye ve $L'$'ye izdüşümleri örtendir, çünkü görüntüler üret
 
 ::: definition def:ccls-compact-form (Kompakt gerçek form)
 $L$ sonlu boyutlu bir karmaşık Lie cebiri olsun. $L$'nin, bir kompakt Lie cebiri olan (@def:lhaa-compact-algebra) bir [[real-form|gerçek formuna]] $L$'nin bir **kompakt gerçek form**u (compact real form) denir.
+:::
+
+::: lean def:ccls-compact-form
 :::
 
 Demek ki $\mathfrak{su}(n)$, $\mathfrak{sl}(n, \mathbb{C})$'nin bir kompakt gerçek formudur. Onda $\sigma X = -X^*$ dönüşümü birim dönüşümdür. $\mathfrak{sl}(n, \mathbb{C})$ üzerinde bu dönüşüm eşlenik doğrusaldır, gerçek Lie cebirinin bir otomorfizmasıdır ve $E_{jk}$ kök vektörünü $-E_{kj}$'ye götürür. Genel durumda böyle bir dönüşüm ararız.

@@ -1,7 +1,7 @@
 ---
 title: El ile grup cebirleri
 source: content/A6-modules/11-artin-wedderburn/06-artw-group-algebras.md
-source_hash: "08890f35"
+source_hash: "57c0ea08"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -72,6 +72,9 @@ Her $C$ sınıfı için bir tane olan $z_C = \sum_{g \in C} g$ sınıf toplamlar
 
 ::: proof
 Maschke teoremi gereğince $\mathbb{C}[G]$ yarı basit bir $\mathbb{C}$-cebiridir. @cor:artw-closed gereğince bir $r$ için $\prod_{i=1}^{r} M_{n_i}(\mathbb{C})$'dir ve $|G| = \sum n_i^2$'dir. $M_n(\mathbb{C})$'nin merkezi $\mathbb{C} I$'dır (@prop:rng-matrix-center), dolayısıyla çarpımın merkezinin boyutu $r$'dir. $x = \sum_g a_g g$ olsun. $h \in G$ için $hxh^{-1} = \sum_g a_g \, hgh^{-1}$. $G$, $\mathbb{C}[G]$'yi gerdiğinden $x$ ancak ve ancak her $h \in G$ ile değişmeliyse merkezîdir. $G$ bir taban olduğundan bu, ancak ve ancak her $g$ ve $h$ için $a_{hgh^{-1}} = a_g$ ise, yani $g \mapsto a_g$ her eşlenik sınıfı üzerinde sabit ise doğrudur (@def:act-conjugacy-class). Sınıf toplamları bu $x$'lerin bir tabanıdır, dolayısıyla $r$ sınıf sayısıdır.
+:::
+
+::: lean thm:artw-sum-of-squares
 :::
 
 Aşikâr modül bir tane $n_i = 1$ verir. 3 sınıfı olan $S_3$ için $6 = 1 + n_2^2 + n_3^2$ eşitliği $1 + 1 + 4$'ü zorunlu kılar. $D_4$ ve $Q_8$ gruplarının ikisinin de büyüklükleri $1, 1, 2, 2, 2$ olan $5$ sınıfı vardır. O zaman $8 = 1 + n_2^2 + \dots + n_5^2$ eşitliği $8 = 1 + 1 + 1 + 1 + 4$'ü zorunlu kılar, yani

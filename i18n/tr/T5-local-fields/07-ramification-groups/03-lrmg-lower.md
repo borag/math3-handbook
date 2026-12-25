@@ -1,7 +1,7 @@
 ---
 title: "Dallanma grupları"
 source: content/T5-local-fields/07-ramification-groups/03-lrmg-lower.md
-source_hash: "b70bf450"
+source_hash: "9352dd89"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,9 +15,12 @@ olsun; burada $i_G(1) = \infty$'dur. Bir $u \geq -1$ gerçek sayısı için $u$ 
 $$ G_u = \{\sigma \in G : i_G(\sigma) \geq u + 1\} . $$ {#eq:lrmg-group}
 :::
 
+::: lean def:lrmg-group
+:::
+
 $i \geq -1$ bir tam sayı ise $G_i$, bütün $y \in \mathcal{O}_L$ için $\sigma(y) \equiv y \pmod{\Pi^{i + 1}}$ olan $\sigma$'lardan oluşur. Bunlar, $\mathcal{O}_L/\Pi^{i + 1}\mathcal{O}_L$ üzerinde birim dönüşüm olarak etki eden otomorfizmalardır. $i_G(\sigma)$ sayıları tam sayıdır, dolayısıyla $i - 1 < u \leq i$ için $G_u = G_i$'dir. Gerçek $u$ sayıları yeni gruplar vermez, ama @sec:lrmg-herbrand kısmından başlayarak yararlıdırlar.
 
-::: proposition prop:lrmg-lower (İlk özellikler)
+::: proposition prop:lrmg-lower (İlk özellikler) {lean="none: this library has only the chain of the ramification groups"}
 1. $\mathcal{O}_L = \mathcal{O}_K[x]$ ise her $\sigma \in G$ için $i_G(\sigma) = v_L(\sigma(x) - x)$'tir.
 2. $\sigma, \tau \in G$ için $i_G(\sigma\tau) \geq \min(i_G(\sigma), i_G(\tau))$ ve $i_G(\tau\sigma\tau^{-1}) = i_G(\sigma)$ olur.
 3. $G_i$'ler, $G = G_{-1} \supseteq G_0 \supseteq G_1 \supseteq \cdots$ olmak üzere $G$'nin normal alt gruplarıdır ve yeterince büyük bütün $i$'ler için $G_i = 1$'dir.
@@ -46,6 +49,9 @@ $G_0$ grubu, $L/K$'nin *eylemsizlik grubu*dur. Sayı cisimleri için T2, bir $\m
 
 ::: definition def:lrmg-wild (Vahşi eylemsizlik grubu ve sıçramalar)
 $G_1$ grubuna $L/K$'nin **vahşi eylemsizlik grubu** (wild inertia group) denir. Bir $t \geq -1$ gerçek sayısı, bütün $\varepsilon > 0$ için $G_t \neq G_{t + \varepsilon}$ ise $L/K$'nin alt numaralamadaki bir **dallanma sıçraması**dır (ramification break).
+:::
+
+::: lean def:lrmg-wild
 :::
 
 Demek ki alt numaralamadaki sıçramalar, $\sigma \neq 1$ olmak üzere $i_G(\sigma) - 1$ tam sayılarıdır. Bir sıçrama, zincirin bir grubunun elemanlarını hâlâ koruduğu son yerdir. İngilizcede *jump* sözcüğü de kullanılır.

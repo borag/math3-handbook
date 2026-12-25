@@ -1,7 +1,7 @@
 ---
 title: "Gizli bir simetri"
 source: content/C8-classical-mechanics/05-symmetry-noether/08-symn-hidden.md
-source_hash: "42af3d95"
+source_hash: "0c3d9d24"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \mathbf{A} \cdot \mathbf{w} = m\bigl( \lvert\mathbf{v}\rvert^2(\mathbf{x} \cd
 $\mathbf{x} = \mathbf{w}$ koyun ve $\mathbf{w}$'ye ortogonal bir $\mathbf{n}$ birim vektörüyle $\mathbf{v} = s\mathbf{n}$ olsun. Sağ taraf $ms^2\lvert\mathbf{w}\rvert^2 - k\lvert\mathbf{w}\rvert$'dir ve bunun $s$'ye göre derecesi $2$'dir. Demek ki iki fonksiyon farklıdır.
 :::
 
+::: lean prop:symn-not-from-space
+:::
+
 Önermedeki $f$ fonksiyonu, @prop:symn-up-to-derivative önermesindeki gibi, $L$'yi bir zaman türevi farkıyla koruyan alanları da kapsar. Orada $X$ ve $f$, $t$'ye de bağlı olabilir ve aynı ispat sabit tutulan her anda geçerlidir. Önerme yalnızca $Q$ üzerindeki alanlardan söz eder. $\mathbf{A}$'nın simetrisi konumlarla hız vektörlerini karıştırır ve Bölüm 7 bunun araçlarını kurar. Bölüm 8, $\mathbf{M}$ ile $\mathbf{A}$'nın, daha büyük bir grubun üreteçleri gibi, Poisson parantezi altında kapandığını gösterir.
 
 ## Tek bir enerjinin yörüngeleri
@@ -33,6 +36,9 @@ $$ \mathbf{M} \cdot \mathbf{D} = 0 , \qquad \lvert\mathbf{M}\rvert^2 + \lvert\ma
 
 ::: proof
 Eksen @thm:nwtn-kepler-orbit içinde verilmiştir ve @prop:nwtn-third-law içindeki $2\pi\sqrt{ma^3/k}$ periyodu yalnızca $a$'ya bağlıdır. $0 \le e < 1$ için, $r = a(1 - e)$ uzaklığında, $\mathbf{x}$'e ortogonal ve $\frac12mv^2 = E + k/r$ olan bir hız vektörüyle başlamak olanaklıdır, çünkü $E + k/r = \frac{k(1 + e)}{2a(1 - e)} > 0$'dır. O zaman $M^2 = m^2r^2v^2 = mka(1 - e^2)$'dir ve @eq:nwtn-p-e, $e$ dış merkezliğini verir. @thm:nwtn-runge-lenz gereğince $\mathbf{A}$ ve $\mathbf{M}$ vektörleri ortogonaldir. @cor:nwtn-orbit-from-a ve @eq:nwtn-p-e gereğince $\lvert\mathbf{A}\rvert^2 = k^2e^2 = k^2 + 2E\lvert\mathbf{M}\rvert^2/m$'dir. Bunu $m/(-2E)$ ile çarpın.
+:::
+
+::: lean prop:symn-same-axis
 :::
 
 Böyle bir yörüngeler ailesi @fig:symn-same-axis içindedir.

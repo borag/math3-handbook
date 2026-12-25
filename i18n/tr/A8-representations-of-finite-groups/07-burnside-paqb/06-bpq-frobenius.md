@@ -1,7 +1,7 @@
 ---
 title: "Frobenius grupları"
 source: content/A8-representations-of-finite-groups/07-burnside-paqb/06-bpq-frobenius.md
-source_hash: "f07bf98a"
+source_hash: "756cd938"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Karakterler, grupların yapısı hakkında ikinci bir teoremi de ispatlar. $F_{2
 $1 \ne H \ne G$ olan ve $g \notin H$ olan her $g \in G$ için $H \cap gHg^{-1} = 1$ koşulunu sağlayan bir $H$ alt grubu bulunan sonlu bir $G$ grubuna **Frobenius grubu** (Frobenius group) denir. $H$ alt grubuna **Frobenius tümleyeni** (Frobenius complement) denir. Şu kümeye ise
 $$ N = \Bigl(G \setminus \bigcup_{g \in G} gHg^{-1}\Bigr) \cup \{1\} $$
 **Frobenius çekirdeği** (Frobenius kernel) denir.
+:::
+
+::: lean def:bpq-frobenius-group
 :::
 
 Frobenius grupları etkilerden gelir. $G$, $|X| > 1$ olan bir $X$ kümesi üzerinde geçişli olarak etki etsin; $1$'den farklı hiçbir eleman iki noktayı sabit bırakmasın ve $1$'den farklı en az bir eleman bir noktayı sabit bıraksın. $H$, $x \in X$'in sabitleyeni olsun. $g \notin H$ için $gHg^{-1}$ grubu $gx \ne x$ noktasının sabitleyenidir. Demek ki $H \cap gHg^{-1}$ iki noktayı sabit bırakır ve $1$'dir. O zaman $G$ bir Frobenius grubudur ve $N$, $1$'den ve hiçbir noktayı sabit bırakmayan elemanlardan oluşur.

@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G13-schemes/09-line-bundles-and-divisors/exercises.md
-source_hash: "61d1f6f3"
+source_hash: "095c8561"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ $k = \mathbb{F}_p$ ve $f, g \in k[t]$, derecesi en çok $8$ olan sıfırdan fark
 
 ::: exercise exr:lbd-lean {level=2 lean=true}
 Bir ayrık değerleme halkasının, $0$'daki değeri $\infty$ olan $v$ mertebesi için $v(ab) = v(a) + v(b)$ olduğunu Lean'de ifade edin ve ispatlayın.
+:::
+
+::: lean exr:lbd-lean
 :::
 
 ::: exercise exr:lbd-cone-n {level=3}

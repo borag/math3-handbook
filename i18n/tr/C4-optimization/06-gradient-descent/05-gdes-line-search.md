@@ -1,7 +1,7 @@
 ---
 title: Doğru araması
 source: content/C4-optimization/06-gradient-descent/05-gdes-line-search.md
-source_hash: "14a5c245"
+source_hash: "39a7dd38"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bu, kesin doğru aramalı gradyan inişidir. Paketteki `Exact` fonksiyonu adım�
 t := gg / convex.Dot(g, mulVec(q.A, g)) // the minimum of the parabola t ↦ f(x − t g)
 ```
 
-::: proposition prop:gdes-exact-line-search (Kesin doğru aramasının hızı)
+::: proposition prop:gdes-exact-line-search (Kesin doğru aramasının hızı) {lean="none: the proof needs the Kantorovich inequality, which Mathlib does not have"}
 $A$ simetrik pozitif tanımlı olmak üzere $f(x) = \frac12 x^{\mathsf T} A x - b^{\mathsf T} x$ olsun. $\mu$ ve $L$, $A$'nın en küçük ve en büyük özdeğeri olsun ve $\kappa = L/\mu$ olsun. @eq:gdes-exact-step adımlarıyla yapılan gradyan inişi şunu sağlar:
 $$ f(x_{k+1}) - f^* \le \Big( \frac{\kappa - 1}{\kappa + 1} \Big)^2 \big( f(x_k) - f^* \big) . $$
 :::
@@ -45,7 +45,7 @@ Koşula yeterli azalma koşulu da denir. $\varphi(t) = f(x + t d)$ ile koşul, $
 
 $t_k$ adımını $f$'nin, bazen de $\nabla f$'nin ışın boyunca aldığı değerlerden seçen bir kurala **doğru araması** (line search) denir. En basit kural bir adım dener ve Armijo koşulu sağlanana kadar onu kısaltır.
 
-::: algorithm alg:gdes-backtracking (Geri izlemeli doğru araması)
+::: algorithm alg:gdes-backtracking (Geri izlemeli doğru araması) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Girdi: $f$ ve gradyanı, $g = \nabla f(x) \ne 0$ olan bir $x$ noktası, bir $t_0 > 0$ deneme adımı, bir $\beta \in (0, 1)$ çarpanı ve bir $c \in (0, 1)$ sabiti.
 1. $t = t_0$ olsun
 2. $f(x - t g) > f(x) - c \, t \lVert g \rVert^2$ iken:
@@ -92,7 +92,7 @@ $c = \frac12$ için sınır $t \ge \min(t_0, \beta/L)$ olur.
 
 Kabul edilen adım $2/L$'den uzun olabilir, çünkü gerçek ışın boyunca eğrilik $L$'den çok daha az olabilir. $\kappa = 10$ olan vadide $(10, 1)$ noktasından başlanınca, $t_0 = 1$ ve $\beta = c = \frac12$ ile adımlar $0.125, 0.5, 0.0625$ örüntüsünü tekrarlar ve hepsi en az $\beta/L = 0.05$'tir (`TestBacktracking`). Değer $k = 18$'de $10^{-3}$'ün altına düşer; sabit $1/L$ adımıyla bu $52$ adım sürer.
 
-::: theorem thm:gdes-backtracking (Geri izlemeyle hızlar)
+::: theorem thm:gdes-backtracking (Geri izlemeyle hızlar) {lean="none: Mathlib has no convergence rates for gradient methods with line search"}
 $f$ L-pürüzsüz olsun ve $c = \frac12$, bir $t_0$ deneme adımı ve bir $\beta$ çarpanı ile her yinelemede @alg:gdes-backtracking algoritmasını kullanan gradyan inişini çalıştırın. $t_{\min} = \min(t_0, \beta/L)$ ve $g_k = \nabla f(x_k)$ olsun.
 
 1. Her adım $t_k \ge t_{\min}$ ve $f(x_{k+1}) \le f(x_k) - \frac{t_{\min}}{2} \lVert g_k \rVert^2$ eşitsizliklerini sağlar.

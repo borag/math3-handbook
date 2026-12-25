@@ -1,7 +1,7 @@
 ---
 title: "Faz uzayında örnekler"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/07-hmec-examples.md
-source_hash: "cb11ce23"
+source_hash: "cc8c9aa9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Kütlesi $m$, yükü $e$ olan bir nokta, @eq:lagm-potentials içindeki, $t$'ye b
 2. $\nabla \times \nabla\chi = 0$ ve $-\nabla(-\partial\chi/\partial t) - \partial(\nabla\chi)/\partial t = 0$ olduğundan alanlar aynıdır. $\omega$'nın geri çekmesi şudur:
     $$ \sum_i dx^i \wedge \Bigl( dp_i + e\sum_j\frac{\partial^2\chi}{\partial x^i\partial x^j}\,dx^j \Bigr) = \omega , $$
     çünkü ikinci türevler $i$ ve $j$'ye göre simetriktir ve $dx^i \wedge dx^j$ çarpımları işaret değiştirir. @prop:lagm-lorentz gereğince $x(t)$ hareketleri, yalnızca alanları içeren bir denklemin çözümleridir. Demek ki iki Lagranjiyenin $x(t)$ hareketleri aynıdır. Bunlardan biri boyunca momentumlar $m\mathbf{v} + e\mathbf{A}$ ve $m\mathbf{v} + e\mathbf{A} + e\nabla\chi$'dir.
+:::
+
+::: lean prop:hmec-magnetic
 :::
 
 Demek ki $m\mathbf{v}$ ölçülebilir, $p$ kanonik momentumu ise $\mathbf{A}$'nın seçimine bağlıdır. Bir manyetik alan iş yapmaz ve @eq:hmec-magnetic bunu gösterir: $H$, kinetik enerji artı $e\phi$'dir.

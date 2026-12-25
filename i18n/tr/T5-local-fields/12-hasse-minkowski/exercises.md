@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/T5-local-fields/12-hasse-minkowski/exercises.md
-source_hash: "e46bbfa0"
+source_hash: "6208aebb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -110,6 +110,9 @@ Mutlak değerleri en çok $N$ olan $a, b, c \neq 0$ tam sayılarıyla $\langle a
 
 ::: exercise exr:lhmk-lean {level=2 lean=true}
 $x^2 + y^2 = 3z^2$'nin tam sayılarda $0$'dan farklı hiçbir çözümü olmadığını Lean'de ispatlayın. $3$ modülündeki kalanları ve $\lvert z \rvert$ üzerinde tümevarımı kullanın. O zaman neden hiçbir rasyonel çözüm de yoktur?
+:::
+
+::: lean exr:lhmk-lean
 :::
 
 ## Konuşalım

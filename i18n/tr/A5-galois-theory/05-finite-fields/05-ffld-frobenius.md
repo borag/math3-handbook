@@ -1,7 +1,7 @@
 ---
 title: Frobenius otomorfizması
 source: content/A5-galois-theory/05-finite-fields/05-ffld-frobenius.md
-source_hash: "6777fb89"
+source_hash: "de48cbf0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ A4'te $\operatorname{Fr}(a) = a^p$ Frobenius dönüşümü, karakteristik $p$ ik
 
 ::: definition def:ffld-frobenius (Frobenius otomorfizması)
 $q = p^n$ olsun. $\mathbb{F}_q$ cisminin **Frobenius otomorfizması** (Frobenius automorphism), $\operatorname{Fr} : \mathbb{F}_q \to \mathbb{F}_q$, $\operatorname{Fr}(a) = a^p$ dönüşümüdür.
+:::
+
+::: lean def:ffld-frobenius
 :::
 
 Bu ad hemen hak edilir. @prop:idom-frobenius-hom gereğince $\operatorname{Fr}$ bir halka homomorfizmasıdır. Cisimler arasındaki her homomorfizma birebir olduğundan (@prop:fext-hom-injective) $\operatorname{Fr}$ de birebirdir. Sonlu bir kümeyi kendisine taşıyan birebir bir dönüşüm örtendir. Fermat'nın küçük teoremi gereğince $\mathbb{F}_p$'nin her elemanını sabit bırakır. Demek ki $\operatorname{Fr}$, $\operatorname{Aut}(\mathbb{F}_q/\mathbb{F}_p)$ grubunun bir elemanıdır. Sonlu cisimlerin mükemmel olmasının nedeni de budur (@thm:sepn-perfect-fields).
@@ -26,6 +29,9 @@ $\operatorname{Fr}^k$ kuvveti $a \mapsto a^{p^k}$ dönüşümüdür. @prop:ffld-
 Öbür yandan $\mathbb{F}_q$, kökleri birbirinden farklı olan $x^q - x$ polinomunun parçalanma cismidir. @thm:splf-aut-bound gereğince $\lvert\operatorname{Aut}(\mathbb{F}_q/\mathbb{F}_p)\rvert \leq [\mathbb{F}_q : \mathbb{F}_p] = n$ olur. $\operatorname{Fr}$'nin $n$ kuvveti grubun tamamını doldurur.
 
 İkinci iddia için: bir otomorfizma $\mathbb{F}_{p^m}$'yi ancak ve ancak, her $a \in \mathbb{F}_{p^m}$ için $a^{p^k} = a$ olacak biçimde bir $\operatorname{Fr}^k$ ise, yani $m \mid k$ ise sabit bırakır. Son adım şu nedenle doğrudur: birinci iddia $\mathbb{F}_{p^m}$'ye uygulanırsa $\operatorname{Fr}$'nin $\mathbb{F}_{p^m}$ üzerindeki mertebesi $m$ çıkar. $m \mid k$ olan $\operatorname{Fr}$ kuvvetleri, $\operatorname{Fr}^m$ tarafından üretilen, mertebesi $n/m$ olan alt grubu oluşturur.
+:::
+
+::: lean thm:ffld-galois-cyclic
 :::
 
 Demek ki $\lvert\operatorname{Aut}(\mathbb{F}_q/\mathbb{F}_p)\rvert = [\mathbb{F}_q : \mathbb{F}_p]$ olur ve @prop:sepn-aut-equality gereğince $\mathbb{F}_q/\mathbb{F}_p$ genişlemesi normal ve ayrılabilirdir. Bunu doğrudan da görebilirdik: $\mathbb{F}_q$ bir parçalanma cismidir ve $\mathbb{F}_p$ mükemmeldir. Bölüm 6 böyle bir genişlemeye Galois genişlemesi diyecek ve bu teorem onun Galois grubunun $\mathbb{Z}/n\mathbb{Z}$ olduğunu söyler.

@@ -1,7 +1,7 @@
 ---
 title: Temel cebirler ve Brauer grubu
 source: content/A6-modules/14-morita-equivalence/06-mrt-basic.md
-source_hash: "35d3fe19"
+source_hash: "b4eac9c9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $R$ sol Artin halkası olsun. O zaman @thm:jrad-hopkins-levitzki gereğince $R$,
 
 ::: definition def:mrt-basic-algebra (Temel halka)
 Bir sol Artin halkası $R$ için, esas ayrışmaz modüllere ayrışım $R = Re_1 \oplus \dots \oplus Re_m$ içinde $Re_i$ modüllerinden hiçbir ikisi izomorf değilse $R$ halkasına **temel halka** (basic ring) denir. Bir cisim üzerinde temel cebir, sonlu boyutlu bir cebir olan temel halkadır.
+:::
+
+::: lean def:mrt-basic-algebra
 :::
 
 Bir bölme halkası $m = 1$ ile temeldir. Bölme halkalarının $D_1 \times \dots \times D_m$ çarpımı da temeldir: $D_i$ halkasının birimi $e_i$, $Re_i = D_i$ üzerinde $1$ olarak, $j \neq i$ için $Re_j$ üzerinde $0$ olarak etki eder. $M_2(k)$ halkası temel değildir: $M_2(k)E_{11} \cong M_2(k)E_{22}$ olur, çünkü ikisi de $k^2$ sütun modülüdür.

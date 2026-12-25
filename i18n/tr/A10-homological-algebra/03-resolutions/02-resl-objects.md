@@ -1,7 +1,7 @@
 ---
 title: "Projektif ve injektif nesneler"
 source: content/A10-homological-algebra/03-resolutions/02-resl-objects.md
-source_hash: "95e2cfc7"
+source_hash: "661739a1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Projektif ve injektif modüllerin yalnızca oklarla yapılan bir tanımı vardı
 $\mathcal{A}$ bir Abel kategorisi olsun. Her $g\colon B \to C$ episi ve her $x\colon P \to C$ için $gy = x$ olan bir $y\colon P \to B$ varsa $P$ nesnesine **projektif nesne** (projective object) denir. Her $f\colon A \to B$ monosu ve her $x\colon A \to I$ için $yf = x$ olan bir $y\colon B \to I$ varsa $I$ nesnesine **injektif nesne** (injective object) denir.
 :::
 
+::: lean def:resl-projective-injective
+:::
+
 $\mathcal{A}$'nın bir injektif nesnesi, $\mathcal{A}^{\mathrm{op}}$ Abel kategorisinin bir projektif nesnesidir. Demek ki projektif nesneler hakkındaki her önermenin bir duali vardır. $P$ nesnesi, ancak ve ancak soldan tam $\operatorname{Hom}(P, -)$ funktörü iki yandan tam ise projektiftir; $I$, ancak ve ancak $\operatorname{Hom}(-, I)$ kısa tam dizileri kısa tam dizilere gönderiyorsa injektiftir (@thm:abc-hom-left-exact). Projektif nesnelerin bir direkt toplamı projektiftir ve bir projektif nesnenin bir direkt toplam terimi de öyledir. İnjektif nesnelerin bir çarpımı injektiftir (@exr:resl-product). Bir injektif nesneden çıkan bir $I \to B$ monosu parçalanır, çünkü $1_I$, $B$'ye genişler; projektif bir nesne üzerine bir epi de parçalanır.
 
 ::: definition def:resl-enough (Yeterince projektif, yeterince injektif nesne)
 Her $A$ nesnesi için projektif bir nesneden gelen bir $P \to A$ episi varsa $\mathcal{A}$ kategorisinde **yeterince projektif nesne** (enough projectives) vardır. Her $A$ nesnesi için injektif bir nesneye giden bir $A \to I$ monosu varsa **yeterince injektif nesne** (enough injectives) vardır.
+:::
+
+::: lean def:resl-enough
 :::
 
 Bir halka üzerindeki modüllerde ikisi de vardır: her modül serbest bir modülün bir bölüm modülüdür ve injektif bir modülün içine gömülür (@thm:injf-enough-injectives). Sonlu değişmeli grupların kategorisinde yalnızca $0$ projektiftir (@exr:resl-finite-groups) ve $\operatorname{Hom}(-, \mathbb{Q}/\mathbb{Z})$ dualitesi gereğince yalnızca $0$ injektiftir. @sec:resl-enough-injectives, yeterince injektif nesnesi olan ve projektif nesneleri çok az olan bir kategori bulur.
@@ -31,6 +37,9 @@ $M$, $0$ derecesinde $M$ olan bir kompleks olarak okunan, $\mathcal{A}$'nın bir
 2. $M$'nin bir **injektif çözülüm**ü (injective resolution), $i < 0$ için $I^i = 0$ olan, injektif nesnelerin bir $I$ kompleksi ve bir $\eta\colon M \to I$ kuazi izomorfizmasıdır.
 
 $i > n$ için $P^{-i}$ ya da $I^i$ terimleri $0$ ise bir çözülümün *uzunluğu* en çok $n$'dir.
+:::
+
+::: lean def:resl-resolution
 :::
 
 A6'daki gibi, bir projektif çözülümün terimleri için $P_n = P^{-n}$, dönüşümleri için $d_n\colon P_n \to P_{n-1}$ yazarız. $\varepsilon$ morfizması ancak ve ancak şu dizi
@@ -56,6 +65,9 @@ $F\colon \mathcal{A} \to \mathcal{B}$ ve $G\colon \mathcal{B} \to \mathcal{A}$, 
 
 ::: proof
 $F$ iki yandan tam, $J$, $\mathcal{B}$'de injektif, $f\colon A \to A'$ mono ve $x\colon A \to G(J)$ olsun. Eşleniklik gereğince $x$'e bir $x'\colon F(A) \to J$ morfizması karşılık gelir. $F(f)$ morfizması monodur, dolayısıyla bir $y'\colon F(A') \to J$ için $x' = y'F(f)$ olur. $y\colon A' \to G(J)$, $y'$'ye karşılık gelsin. Eşleniklik $A$'ya göre doğaldır, dolayısıyla $yf$'ye $y'F(f) = x'$ karşılık gelir. Buradan $yf = x$ çıkar. Madde 2 bunun dual önermesidir.
+:::
+
+::: lean prop:resl-adjoint
 :::
 
 ::: example ex:resl-adjoints (Üç kullanım)

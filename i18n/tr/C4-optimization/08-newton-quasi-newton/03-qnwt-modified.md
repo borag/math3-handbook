@@ -1,7 +1,7 @@
 ---
 title: Değiştirilmiş Newton ve güven bölgeleri
 source: content/C4-optimization/08-newton-quasi-newton/03-qnwt-modified.md
-source_hash: "7acaf820"
+source_hash: "185891dc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ $\lVert p \rVert \le \Delta_k$ yuvarı güven bölgesidir. Yuvar kompakt olduğu
 
 En ucuz yararlı adım, modeli yuvarın içinde $-g$ boyunca minimize eder. Bundan sonra $g = \nabla f(x_k) \ne 0$, $B = B_k$, $\Delta = \Delta_k$ ve $m(p) = g^{\mathsf T} p + \frac12 p^{\mathsf T} B p$ olsun; $f(x_k)$ sabiti yazılmaz.
 
-::: proposition prop:qnwt-cauchy-point (Cauchy noktası)
+::: proposition prop:qnwt-cauchy-point (Cauchy noktası) {lean="none: Mathlib has no trust region results, and the case analysis of the one dimensional model is long"}
 $B$ simetrik, $g \ne 0$ ve $\Delta > 0$ olsun. $g^{\mathsf T} B g \le 0$ ise $\tau = 1$, aksi hâlde $\tau = \min \big( \lVert g \rVert^3 / (\Delta \, g^{\mathsf T} B g), 1 \big)$ alın. O zaman $p^C = -\tau (\Delta / \lVert g \rVert) \, g$ Cauchy noktası, $m$'yi $\{ -s g / \lVert g \rVert : 0 \le s \le \Delta \}$ doğru parçası üzerinde minimize eder ve
 $$ m(0) - m(p^C) \ge \frac12 \lVert g \rVert \min \Big( \Delta, \frac{\lVert g \rVert}{\lVert B \rVert} \Big) , $$ {#eq:qnwt-cauchy-decrease}
 olur; $B = 0$ ise minimum $\Delta$'dır.
@@ -116,7 +116,7 @@ $g = (-1.5, -2)$, $B = \operatorname{diag}(1, 4)$ ve $\Delta = 1.1$ için dogleg
 
 ## Algoritma
 
-::: algorithm alg:qnwt-trust-region (Dogleg güven bölgesi yöntemi)
+::: algorithm alg:qnwt-trust-region (Dogleg güven bölgesi yöntemi) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Girdi: gradyanı ve Hesse matrisiyle $f$, bir başlangıç noktası $x_0$, yarıçaplar $0 < \Delta_0 \le \Delta_{\max}$, $\eta \in [0, \frac14)$ ve bir tolerans $\varepsilon$.
 1. $x = x_0$ ve $\Delta = \Delta_0$ olsun
 2. $\lVert \nabla f(x) \rVert \ge \varepsilon$ iken:

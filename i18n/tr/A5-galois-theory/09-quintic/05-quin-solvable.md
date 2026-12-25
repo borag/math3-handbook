@@ -1,7 +1,7 @@
 ---
 title: Çözülebilir beşinci dereceden polinomlar
 source: content/A5-galois-theory/09-quintic/05-quin-solvable.md
-source_hash: "8fc6bc8c"
+source_hash: "b4001dfb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\mathbb{Q}$ üzerindeki bazı beşinci dereceden polinomlar köklerle çözüle
 
 ::: definition def:quin-transitive-subgroup (Geçişli alt grup)
 $S_n$'nin $\{1, \dots, n\}$ üzerinde geçişli olarak etki eden bir $G$ alt grubuna **geçişli alt grup** (transitive subgroup) denir: her $i$ ve $j$ için $\sigma(i) = j$ olan bir $\sigma \in G$ vardır.
+:::
+
+::: lean def:quin-transitive-subgroup
 :::
 
 $n$ dereceli indirgenemez bir polinomun Galois grubu, kökler numaralandırıldıktan sonra $S_n$ içinde geçişli bir alt gruptur (@prop:ftgt-transitive). Kökleri yeniden numaralandırmak $G$ yerine bir $\pi G \pi^{-1}$ eşleniğini verir. Bu yüzden bir polinomun grubu, $S_n$ içinde eşleniklik farkıyla tanımlıdır.

@@ -1,7 +1,7 @@
 ---
 title: "Üç doğru teoremi"
 source: content/N13-harmonic-analysis/02-interpolation-of-operators/02-hip-three-lines.md
-source_hash: "b89ede52"
+source_hash: "10438806"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $z = x + iy$ ile $|m_0^{z-1} m_1^{-z}| = m_0^{x-1} m_1^{-x}$'tir. Demek ki $G$ s
 Sonra, $S$ üzerinde $\operatorname{Re}(z^2 - 1) = x^2 - 1 - y^2 \le -y^2$'dir, dolayısıyla $|G_\varepsilon(z)| \le |G(z)| \, e^{-\varepsilon y^2}$'dir. $K e^{-\varepsilon R^2} \le 1$ olan bir $R$ seçin. O zaman $0 \le x \le 1$, $|y| \le R$ dikdörtgeninin dört kenarında, @cor:cif-maximum-boundary gereğince içinde de, $|G_\varepsilon| \le 1$'dir. $|y| \ge R$ için aynı sınır, $R$'nin seçimi gereğince geçerlidir. Demek ki her $\varepsilon > 0$ için $S$ üzerinde $|G_\varepsilon| \le 1$'dir.
 
 Sabit tutulan $z$ için $\varepsilon \to 0$ olsun. O zaman $|G(z)| \le 1$, yani $|F(z)| \le m_0^{1-x} m_1^{x}$'tir. Şimdi $\delta \to 0$ olsun.
+:::
+
+::: lean thm:hip-three-lines
 :::
 
 Bu, Hadamard'ın **üç doğru teoremi**dir (three lines theorem). $z \mapsto a + (b - a) z$ değişken değiştirmesinden sonra her $a \le \operatorname{Re} z \le b$ şeridi için geçerlidir. Demek ki, $F$ $0$ değilse, $x \mapsto \log M_x$, $[0, 1]$ üzerinde dışbükeydir.

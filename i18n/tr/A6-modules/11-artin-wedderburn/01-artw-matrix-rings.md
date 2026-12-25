@@ -1,7 +1,7 @@
 ---
 title: Bölme halkaları üzerinde matris halkaları
 source: content/A6-modules/11-artin-wedderburn/01-artw-matrix-rings.md
-source_hash: "d1533e1c"
+source_hash: "47334876"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Böylece $M_n(D)$ halkasının sol idealleri, satır vektörlerinden oluşan $D^
 Bir $R$ halkasının **minimal sol ideal**i (minimal left ideal), $0$ ve $L$ dışında hiçbir sol ideal içermeyen $L \neq 0$ sol idealidir.
 :::
 
+::: lean def:artw-minimal-left-ideal
+:::
+
 Minimal sol ideal, ${}_R R$ modülünün bir basit alt modülü ile aynı şeydir. $M_n(D)$ içinde minimal sol idealler, $\dim W = 1$ olan $L_W$ idealleridir. $W = D e_1$ için bu, @prop:ssm-matrix-simple içindeki gibi, ilk sütunun dışında $0$ olan matrislerin $C_1$ kümesidir. $\mathbb{Z}$ halkasının minimal ideali yoktur, çünkü her $n \geq 1$ için $n\mathbb{Z} \supsetneq 2n\mathbb{Z} \neq 0$ olur.
 
 ## Basit halkalar
@@ -38,6 +41,9 @@ $M_n(D)$ halkasının iki yanlı idealleri, sol ideallerinden çok daha azdır. 
 
 ::: definition def:artw-simple-ring (Basit halka)
 $R \neq 0$ olan ve tek iki yanlı idealleri $0$ ile $R$ olan bir $R$ halkasına **basit halka** (simple ring) denir.
+:::
+
+::: lean def:artw-simple-ring
 :::
 
 Bir bölme halkası basittir, çünkü sıfırdan farklı her eleman tersinirdir. Bir değişmeli halka ancak ve ancak cisim ise basittir (@thm:rng-field-ideals). Basit bir halka, kendi üzerinde basit bir modül olmak zorunda değildir: $M_2(\mathbb{F}_2)$ basit bir halkadır, ama $0$ ve $M_2(\mathbb{F}_2)$ dışında üç sol ideali vardır.
@@ -52,6 +58,9 @@ $$ (a_{kl}^{-1} I) \, E_{ik} \, A \, E_{lj} = a_{kl}^{-1} a_{kl} E_{ij} = E_{ij}
 ve bu eleman $J$ içindedir. Dolayısıyla $I = E_{11} + \dots + E_{nn} \in J$ ve $J = M_n(D)$ olur.
 
 Her sol ideal, $dI$ skaler matrisleri için $M_n(D) \cong D^{n^2}$ uzayının bir sol alt uzayıdır; bu yüzden sol ideallerin kesin azalan bir zincirinin uzunluğu en çok $n^2$'dir. Aynısı sağ idealler için de geçerlidir. Demek ki $M_n(D)$ sol ve sağ Artin halkasıdır (bkz. @def:flen-left-artinian). Son ifadeler @prop:ssm-matrix-ring, @prop:ssm-matrix-simple ve @ex:ssm-end-column ile gösterilir.
+:::
+
+::: lean thm:artw-matrix-simple
 :::
 
 Bu bölümün geri kalanı karşıtını ispatlar. Sol Artin halkası olan basit bir halka bir $M_n(D)$ halkasıdır (@thm:artw-wedderburn) ve yarı basit bir halka bu tür halkaların çarpımıdır (@thm:artw-artin-wedderburn).

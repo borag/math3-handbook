@@ -1,7 +1,7 @@
 ---
 title: Gauss periyotları ve 17 kenarlı çokgen
 source: content/A5-galois-theory/07-cyclotomic/05-cycl-periods.md
-source_hash: "9d6f70c3"
+source_hash: "becc728d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $p$ tek sayı olan bir asal olsun ve $\zeta = \zeta_p$ alalım. @thm:cycl-galois
 ::: definition def:cycl-gauss-period (Gauss periyodu)
 $f \mid p - 1$ olsun ve $H$, $(\mathbb{Z}/p\mathbb{Z})^\times$ grubunun mertebesi $f$ olan alt grubu olsun. $p$ ile aralarında asal olan bir $a$ için, $a$ üzerinden geçen $f$ uzunluklu **Gauss periyodu** (Gauss period) şudur:
 $$ \eta_a = \sum_{h \in H} \zeta^{ah} . $$
+:::
+
+::: lean def:cycl-gauss-period
 :::
 
 $\eta_a$ periyodu yalnızca $aH$ yan kümesine bağlıdır. $p$ modülünde bir $g$ üreteci ve $e = (p - 1)/f$ ile alt grup $H = \langle g^e\rangle$ olur ve yan kümeler $0 \leq i < e$ için $g^iH$ kümeleridir. Demek ki $f$ uzunluklu $e$ tane periyot vardır ve toplamları $\zeta + \zeta^2 + \dots + \zeta^{p-1} = -1$ olur. $p = 7$ ve $f = 3$ için iki periyot @sec:cycl-galois kısmındaki $\eta$ ve $\eta'$ sayılarıdır. $f = 2$ için ise periyotlar üç $2\cos(2\pi k/7)$ sayısıdır.

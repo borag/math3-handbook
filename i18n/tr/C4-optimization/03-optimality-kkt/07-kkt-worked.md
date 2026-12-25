@@ -1,7 +1,7 @@
 ---
 title: Çözümlü problemler
 source: content/C4-optimization/03-optimality-kkt/07-kkt-worked.md
-source_hash: "40ec1b33"
+source_hash: "a109a6d6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ dolayısıyla $\lambda_3 = 2$ ve $\lambda_2 = 3$ bulunur. İkisi de pozitiftir, 
 
 Doğrusal kısıtlı, dışbükey ve ikinci dereceden bir amaç fonksiyonu için her tahmin bir doğrusal sistem verir. Sonraki algoritma bütün tahminleri sırayla dener.
 
-::: algorithm alg:kkt-active-set-qp (Sayarak çalışan bir aktif küme yöntemi)
+::: algorithm alg:kkt-active-set-qp (Sayarak çalışan bir aktif küme yöntemi) {lean="none: the routine solves linear systems in floating point, and Mathlib has no specification for its output"}
 1. eşitsizliklerin her $W$ alt kümesi için, büyüklük sırasıyla:
 2. | $Qx + c + \sum_{i \in W} \lambda_i a_i + E^{\mathsf T} \nu = 0$, $a_i^{\mathsf T} x = b_i$ ($i \in W$ için), $Ex = d$ sistemini çözün
 3. | sistem tekilse: bir sonraki $W$ kümesine geçin
@@ -49,7 +49,7 @@ return false
 
 Bir çözüm bulduğunu ileri süren bir program bir sertifika da vermelidir. @eq:kkt-conditions koşullarının dört artığı herhangi bir aday noktada kolayca hesaplanır.
 
-::: algorithm alg:kkt-check (KKT artıkları)
+::: algorithm alg:kkt-check (KKT artıkları) {lean="none: the routine compares floating point residuals with a tolerance, and Mathlib has no specification for its output"}
 1. $r_{\mathrm{st}} \leftarrow \lVert \nabla f(x) + \sum_i \lambda_i \nabla g_i(x) + \sum_j \nu_j \nabla h_j(x) \rVert_\infty$
 2. $r_{\mathrm{fe}} \leftarrow \max ( \max_i g_i(x), \ \max_j \lvert h_j(x) \rvert, \ 0 )$
 3. $r_{\mathrm{si}} \leftarrow \max ( \max_i (-\lambda_i), 0 )$, $\ r_{\mathrm{sl}} \leftarrow \max_i \lvert \lambda_i g_i(x) \rvert$
@@ -81,7 +81,7 @@ for _, v := range grad {
 @eq:kkt-markowitz problemine dönün, önce $w \ge 0$ işaret kısıtları olmadan. $\Sigma$ pozitif tanımlı olsun, $\mathbf 1 = (1, \dots, 1)$ olsun ve $\mu$, $\mathbf 1$'in katı olmasın. Şunları tanımlayın:
 $$ A = \mathbf 1^{\mathsf T} \Sigma^{-1} \mathbf 1 , \quad B = \mathbf 1^{\mathsf T} \Sigma^{-1} \mu , \quad C = \mu^{\mathsf T} \Sigma^{-1} \mu , \quad D = AC - B^2 . $$
 
-::: proposition prop:kkt-markowitz (En az riskli portföyler)
+::: proposition prop:kkt-markowitz (En az riskli portföyler) {lean="none: Mathlib has no result on this portfolio problem, and the proof needs long matrix algebra"}
 Her $r$ için “$\mu^{\mathsf T} w = r$ ve $\mathbf 1^{\mathsf T} w = 1$ kısıtlarıyla $w^{\mathsf T} \Sigma w$'yi minimize edin” probleminin tek bir minimum noktası vardır:
 $$ w = \Sigma^{-1} (\alpha \mu + \beta \mathbf 1) , \qquad \alpha = \frac{Ar - B}{D} , \quad \beta = \frac{C - Br}{D} , $$
 ve varyansı $\sigma^2(r) = (A r^2 - 2Br + C)/D$'dir. Bütün $r$ değerleri üzerinde en küçük varyans $1/A$'dır ve $r = B/A$ için elde edilir.
@@ -105,7 +105,7 @@ Ağırlıklar $r$'nin afin fonksiyonudur. $w_3$ ağırlığı $r < 0.0661$ için
 
 Bir verici, gürültü düzeyleri $\alpha_i > 0$ olan $n$ kanaldan gönderim yapar ve toplam gücü $P > 0$'dır. $i$ kanalındaki $p_i$ gücü $\log(1 + p_i/\alpha_i)$ hızını verir. En iyi paylaşımı bulmak için $p_i \ge 0$ ve $\sum_i p_i = P$ kısıtlarıyla $-\sum_i \log(\alpha_i + p_i)$'yi minimize edin. Bu fonksiyon, toplam hızın negatifinden bir sabit kadar farklıdır.
 
-::: proposition prop:kkt-water-filling (Su doldurma)
+::: proposition prop:kkt-water-filling (Su doldurma) {lean="none: Mathlib has no result on this allocation problem, and the proof needs a long argument with the multiplier"}
 $\sum_i \max(\nu - \alpha_i, 0) = P$ eşitliğini sağlayan tek bir $\nu$ sayısı vardır ve tek minimum noktası şudur:
 $$ p_i = \max(\nu - \alpha_i, 0) \qquad (i = 1, \dots, n) . $$ {#eq:kkt-water-filling}
 :::
@@ -120,7 +120,7 @@ Yöntemin adı olan **su doldurma** (water-filling) şu resimden gelir. $i$ kana
 $\alpha = (1, 2, 4)$ tabanları ve $3$ toplam gücü için su doldurma. Renkli gösterilen su $\nu = 3$ düzeyinde durur ve ilk iki tabanın üzerindeki derinlikler $2$ ve $1$'dir. Üçüncü taban düzeyin üstündedir ve güç almaz.
 :::
 
-::: algorithm alg:kkt-water-filling (İkiye bölmeyle su doldurma)
+::: algorithm alg:kkt-water-filling (İkiye bölmeyle su doldurma) {lean="none: the routine uses bisection on floating point numbers with a tolerance, and Mathlib has no specification for its output"}
 1. $\ell \leftarrow \min_i \alpha_i$, $u \leftarrow \max_i \alpha_i + P$
 2. $u - \ell >$ tolerans iken:
 3. | $m \leftarrow (\ell + u)/2$; $\sum_i \max(m - \alpha_i, 0) < P$ ise: $\ell \leftarrow m$, değilse $u \leftarrow m$

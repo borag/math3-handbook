@@ -1,7 +1,7 @@
 ---
 title: Sağ modüller ve çift modüller
 source: content/A6-modules/01-modules-over-rings/03-lmod-right.md
-source_hash: "ca546327"
+source_hash: "4f0630f7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,12 +18,18 @@ Tek bir $A$ matrisi, iki etki. Solda: $A$, bir $v$ sütununa soldan etki eder ve
 $R$ bir halka olsun. $R$ üzerinde bir **sağ modül** (right module), $M \times R \to M$ çarpımı olan, bu çarpım $(m, r) \mapsto mr$ ile yazılan ve her $r, s \in R$ ile $m, n \in M$ için $(m + n)r = mr + nr$, $m(r + s) = mr + ms$, $m(rs) = (mr)s$ ve $m1 = m$ eşitliklerini sağlayan bir değişmeli grup $M$'dir. Bir sağ $R$-modülü için $M_R$ yazarız.
 :::
 
+::: lean def:lmod-right-module
+:::
+
 $k^n$ satırları bir sağ $M_n(k)$-modülü oluşturur. $R$ halkası da sağdan çarpmayla kendi üzerinde bir sağ modüldür ve alt modülleri sağ ideallerdir. Matris halkasında sağ idealler, @sec:lmod-left içindeki sol ideallerin sütunlardan oluştuğu gibi satırlardan oluşur. $i$. satır dışında sıfır olan matrislerin kümesi $M_n(k)$'nin bir sağ idealidir ve $k^n$ satırlarının bir kopyasıdır.
 
 Bir sağ modül, başka bir halka üzerinde bir sol modüldür. Tek sorun çarpımın sırasıdır ve bunu $R$'nin çarpımını ters çevirerek gideririz.
 
 ::: definition def:lmod-opposite-ring (Karşıt halka)
 Bir $R$ halkasının **karşıt halka**sı (opposite ring) $R^{\mathrm{op}}$, $R$ değişmeli grubunun $r * s = sr$ çarpımıyla oluşturduğu halkadır.
+:::
+
+::: lean def:lmod-opposite-ring
 :::
 
 $*$ çarpımı birleşmelidir, toplam üzerine dağılır ve birimi $1$'dir; yani $R^{\mathrm{op}}$ bir halkadır. $R$ değişmeli ise $R^{\mathrm{op}} = R$ olur.
@@ -34,6 +40,9 @@ $M$ bir sağ $R$-modülü olsun. O zaman $M$, $r \cdot m = mr$ ile bir sol $R^{\
 
 ::: proof
 Yalnızca 3. aksiyomun denetlenmesi gerekir: $(r * s) \cdot m = m(sr) = (ms)r = r \cdot (s \cdot m)$. Diğer aksiyomlar iki biçimde de aynıdır. Karşıt yön adımları tersine çevirir.
+:::
+
+::: lean prop:lmod-right-is-left
 :::
 
 Böylece sol modüller hakkındaki her teoremin sağ modüller için bir ikizi vardır ve ikisinden yalnızca birini ispatlarız. Bazı halkalar için karşıt halka yeni bir şey değildir.
@@ -56,6 +65,9 @@ $q \mapsto \bar q$ eşlemesi kuaterniyonlar için aynı işi yapar (@exr:lmod-qu
 
 ::: definition def:lmod-bimodule (Çift modül)
 $R$ ve $S$ halkalar olsun. $R$ ve $S$ üzerinde bir **çift modül** (bimodule), yani bir $(R, S)$-çift modülü, hem sol $R$-modülü hem sağ $S$-modülü olan ve her $r \in R$, $m \in M$ ile $s \in S$ için $(rm)s = r(ms)$ eşitliğini sağlayan bir değişmeli grup $M$'dir. ${}_R M_S$ yazarız.
+:::
+
+::: lean def:lmod-bimodule
 :::
 
 ::: example ex:lmod-bimodules (Çift modüller)

@@ -1,7 +1,7 @@
 ---
 title: "Bölüntüler ve sınıflar"
 source: content/A8-representations-of-finite-groups/08-symmetric-group/01-symr-opening.md
-source_hash: "15f480e1"
+source_hash: "d6bf25a5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ $\sigma \in S_n$'nin devir tipi $\lambda$ olsun. O zaman $|C_{S_n}(\sigma)| = z_
 $\tau \in S_n$ için $\tau\sigma\tau^{-1}$ permütasyonunun devirleri, $\sigma$'nın her $(a_1\ a_2\ \dots\ a_k)$ devri için $(\tau a_1\ \tau a_2\ \dots\ \tau a_k)$'dir. Demek ki $\tau$ ancak ve ancak $\sigma$'nın her devrini, devirli sırasıyla birlikte, $\sigma$'nın aynı uzunluktaki bir devri üzerine götürüyorsa $\sigma$ ile değişmelidir. Böyle bir $\tau$ vermek için, her $k$ için uzunluğu $k$ olan $m_k$ devrin bir permütasyonunu, bu devirlerin her biri için de ilk elemanının hedef devirdeki görüntüsünü seçin. Bu seçimler serbesttir ve $\tau$'yu belirler. Demek ki bunlardan $\prod_k m_k!\, k^{m_k}$ tane vardır. Sınıfın büyüklüğü yörünge-sabitleyen teoreminden çıkar (A3, @thm:act-orbit-stabilizer).
 :::
 
+::: lean prop:symr-centralizer-order
+:::
+
 Bu, A3, @prop:alt-class-size ile uyuşur. $S_n$'nin sınıfları grubu doldurur, dolayısıyla
 $$ \sum_{\lambda} \frac{1}{z_\lambda} = 1 , $$
 olur; toplam $n$'nin bölüntüleri üzerinden alınır. $S_n$ üzerindeki $\varphi$ ve $\psi$ sınıf fonksiyonları için, devir tipi $\lambda$ olan bir permütasyondaki değeri $\varphi(\lambda)$ ile gösterelim. O zaman Bölüm 3'ün iç çarpımı şudur:
@@ -66,6 +69,9 @@ $n = 5$ için sınıf büyüklükleri, yukarıdaki listenin $(5)$'ten $(1^5)$'e 
 
 ::: definition def:symr-young-diagram (Young diyagramı)
 $\lambda$, $n$'nin $k$ parçalı bir bölüntüsü olsun. $1 \le i \le k$ ve $1 \le j \le \lambda_i$ olan $(i, j)$ kutularının kümesine $\lambda$'nın **Young diyagramı** (Young diagram) denir. Onu, $i$ satırında $\lambda_i$ kutu olacak, satırlar yukarıdan aşağıya sıralanacak ve bütün satırlar aynı sütunda başlayacak biçimde çizeriz.
+:::
+
+::: lean def:symr-young-diagram
 :::
 
 Diyagramın $j$ sütununda $\lambda'_j = |\{i : \lambda_i \ge j\}|$ kutu vardır. Bu sütun uzunlukları $n$'nin $\lambda'$ eşlenik bölüntüsünü oluşturur ve $\lambda'$'nın diyagramı, $\lambda$'nın diyagramının köşegenine göre yansımasıdır. Örneğin $(3, 1, 1)' = (3, 1, 1)$ ve $(3, 2)' = (2, 2, 1)$'dir. İki kez yansıtmak diyagramı geri verdiğinden $\lambda'' = \lambda$'dır. Çoğu zaman bir bölüntüyü diyagramıyla özdeşleştiririz.

@@ -1,7 +1,7 @@
 ---
 title: "Ayrılmışlık ölçütü"
 source: content/G13-schemes/06-separated-and-proper/05-vlc-valuative-separated.md
-source_hash: "88452dcb"
+source_hash: "8334c2ab"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ $f : X \to S$ kuazi ayrılmış bir morfizma olsun. $f$, ancak ve ancak $f$ içi
 *En çok bir kaldırma ayrılmışlık verir.* @prop:vlc-diagonal önermesinin 3. maddesi gereğince $\Delta_X(X)$'in kapalı olduğunu göstermeliyiz. $f$ kuazi ayrılmış olduğundan $\Delta_X$ morfizması kuazi kompakttır (@prop:vlc-quasi-separated). @thm:vlc-closed-image gereğince $\Delta_X(X)$'in özelleşme altında kararlı olması yeter.
 
 $x \in X$ ve $z \in X \times_S X$, $z_0 = \Delta_X(x)$'in bir özelleşmesi olsun. $K = \kappa(z_0)$ ile @prop:vlc-valuation gereğince $K$'nin bir $R$ değerleme halkası ve bir $h : \operatorname{Spec} R \to X \times_S X$ morfizması vardır. Kapalı noktayı $z$'ye gönderir ve $h \circ j$, $z_0$'ın $i_{z_0}$ kanonik morfizmasıdır. $c = p \circ h$ ve $c' = q \circ h$, $b$ ise $h$'nin $X \times_S X \to S$ ile bileşkesi olsun. $z_0$ noktası $x$'in görüntüsüdür ve $p \circ \Delta_X = \mathrm{id}_X$'tir. Demek ki $\kappa(z_0) \to \kappa(x)$ bir izomorfizmadır ve $i_{z_0}$, $\Delta_X$ üzerinden çarpanlanır. Bu yüzden $c \circ j = c' \circ j$'dir. Bu morfizmaya $a$ deyin. O zaman $c$ ve $c'$, $(a, b)$ diyagramının iki kaldırmasıdır. Varsayım gereğince $c = c'$'dür, dolayısıyla $h = \Delta_X \circ c$'dir. Özellikle, $x'$ kapalı noktanın $c$ altındaki görüntüsü olmak üzere, $z = \Delta_X(x')$'dür.
+:::
+
+::: lean thm:vlc-separated
 :::
 
 Bu teoreme **ayrılmışlık için değerleme ölçütü** (valuative criterion of separatedness) deriz. İspatın birinci yarısı $f$'nin kuazi ayrılmış olduğunu kullanmaz. İkinci yarıda bu koşula yalnızca $\Delta_X$'i kuazi kompakt yapmak için ihtiyaç vardır. Yerel Noether bir şemadan çıkan her morfizma kuazi ayrılmıştır, dolayısıyla orada koşulu unutabilirsiniz.

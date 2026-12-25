@@ -1,7 +1,7 @@
 ---
 title: Kuleler ve bileşik cisimler
 source: content/A5-galois-theory/01-field-extensions/06-fext-tower.md
-source_hash: "49d5788b"
+source_hash: "4c245b34"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $L/K$ sonlu bir genişleme olsun.
 
 ::: proof
 Birinci madde kule yasasının kendisidir. İkinci madde için $E = K(\alpha)$ alın. @thm:fext-degree-minpoly gereğince bu cismin $K$ üzerindeki derecesi $\deg m_{\alpha, K}$'dir.
+:::
+
+::: lean cor:fext-degree-divides
 :::
 
 Demek ki derecesi 4 olan bir cismin her elemanının $\mathbb{Q}$ üzerindeki derecesi 1, 2 ya da 4'tür, hiçbir zaman 3 olmaz. $\mathbb{Q}(\sqrt 2, \sqrt 3)/\mathbb{Q}$ genişlemesinin bir ara cismi $E$'nin derecesi 1, 2 ya da 4'tür. Derece 1 ise $E = \mathbb{Q}$ olur. Derece 4 ise kule yasası gereğince $E = \mathbb{Q}(\sqrt 2, \sqrt 3)$ olur. Bu yüzden öbür ara cisimlerin hepsinin derecesi 2'dir. @sec:fext-extensions bunu vaat etmişti. Derecesi asal olan bir cismin, iki uç dışında ara cismi yoktur (@exr:fext-prime-degree).
@@ -68,6 +71,9 @@ $\mathbb{Q}(\sqrt 2, \sqrt[3]{3})$ cisminin iki kulesi. $\mathbb{Q}(\sqrt 2)$ ü
 $E$ ve $F$, bir $L$ cisminin alt cisimleri olsun. $L$'nin $E$ ve $F$'yi içeren en küçük $EF$ alt cismine **bileşik cisim** (compositum) denir. $EF$, bu özelliği taşıyan bütün alt cisimlerin kesişimidir.
 :::
 
+::: lean def:fext-compositum
+:::
+
 $E = K(\alpha_1, \dots, \alpha_r)$ ve $F = K(\beta_1, \dots, \beta_s)$ ise $EF = K(\alpha_1, \dots, \alpha_r, \beta_1, \dots, \beta_s)$ olur. Dolayısıyla $\mathbb{Q}(\sqrt 2)\mathbb{Q}(\sqrt 3) = \mathbb{Q}(\sqrt 2, \sqrt 3)$'tür. Bileşik cisim $L$'ye bağlıdır: $E$ ve $F$'yi birleştirmeden önce ikisinin tek bir cismin içinde olması gerekir. Derecesini sınırlamak için tamlık bölgeleri hakkında bir lemmaya ihtiyacımız var.
 
 ::: lemma lem:fext-domain-field (Sonlu boyutlu bir tamlık bölgesi bir cisimdir)
@@ -76,6 +82,9 @@ $K$ bir cisim ve $R$, $K$'yi alt halka olarak içeren bir [[integral-domain|taml
 
 ::: proof
 $r \in R$ sıfırdan farklı olsun. $\mu_r \colon R \to R$, $x \mapsto rx$ dönüşümü $K$-doğrusaldır. Bu dönüşüm birebirdir, çünkü bir tamlık bölgesinde $rx = 0$ olması $x = 0$ olmasını gerektirir. Sonlu boyutlu bir uzayın kendisine giden birebir doğrusal dönüşümü örtendir. Bu yüzden bir $x$ için $rx = 1$ olur.
+:::
+
+::: lean lem:fext-domain-field
 :::
 
 ::: proposition prop:fext-compositum-degree (Bileşik cismin derecesi)
@@ -88,6 +97,9 @@ $E$ ve $F$, $L/K$ genişlemesinin ara cisimleri olsun ve $E/K$ sonlu olsun. O za
 ::: proof
 1. $e_1, \dots, e_n$, $E$'nin $K$ üzerindeki bir tabanı olsun. $R$, $f_i \in F$ olmak üzere $\sum_i f_ie_i$ toplamlarının kümesi olsun. Her $e_ie_j$, $E$ içinde olduğu ve $e_k$'lerin $K$ katsayılı bir doğrusal birleşimi olduğu için $R$ çarpma altında kapalıdır. Böylece $R$, $L$'nin $E$ ve $F$'yi içeren bir alt halkasıdır. Bir cismin alt halkası olduğu için tamlık bölgesidir ve $F$ üzerinde boyutu en çok $n$'dir. @lem:fext-domain-field gereğince $R$ bir cisimdir, dolayısıyla $EF \subseteq R$ olur. Diğer kapsama da doğrudur, çünkü $EF$, $f_i$'leri ve $e_i$'leri içeren bir cisimdir. Böylece $EF = R$ ve $[EF : F] \le n$ olur. $F$ üzerindeki kule yasası ikinci sınırı verir.
 2. Birinci madde gereğince $[EF : K]$ sonludur. @cor:fext-degree-divides gereğince $[E : K]$ ve $[F : K]$, $[EF : K]$'yi böler. Bunlar aralarında asal olduğundan çarpımları da böler ve birinci madde derecenin bu çarpımdan büyük olmadığını söyler.
+:::
+
+::: lean prop:fext-compositum-degree
 :::
 
 Önermenin 2. maddesi, $E = \mathbb{Q}(\sqrt 2)$ ve $F = \mathbb{Q}(\sqrt[3]{3})$ ile @ex:fext-sqrt2-cbrt3 içindeki 6 derecesini yeniden verir. Dereceler aralarında asal olmadığında sınıra ulaşılmayabilir.

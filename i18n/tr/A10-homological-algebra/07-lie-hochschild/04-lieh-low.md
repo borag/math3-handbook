@@ -1,7 +1,7 @@
 ---
 title: "Düşük dereceler"
 source: content/A10-homological-algebra/07-lie-hochschild/04-lieh-low.md
-source_hash: "383d92e6"
+source_hash: "56c841d0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $$ f(x, y) = [s(x), s(y)] - s([x, y]) \in M , $$ {#eq:lieh-factor}
 $\mathfrak{g}$ üzerinde bir şerit olarak bir genişleme. $s$ kesiti, $\mathfrak{g}$'nin her noktasının üstünde tek bir nokta seçer. $s(x)$ ile $s(y)$'nin parantezi $[x, y]$'nin üstündedir ve $f(x, y)$, onun $s([x, y])$'ye $M$ yönündeki uzaklığıdır.
 :::
 
-::: theorem thm:lieh-extensions (Değişmeli genişlemeler ve $H^2$)
+::: theorem thm:lieh-extensions (Değişmeli genişlemeler ve $H^2$) {lean="none: Mathlib has no bijection between the extensions of Lie algebras and the second cohomology"}
 $M$ bir $\mathfrak{g}$-modülü olsun. $\mathfrak{e} \mapsto [f]$ dönüşümü, $\mathfrak{g}$'nin $M$ ile, @eq:lieh-action etkisi verilen etkiye eşit olan genişlemelerinin denklik sınıflarından $H^2(\mathfrak{g}, M)$'ye birebir örten bir dönüşümdür. Bir genişleme ancak ve ancak sınıfı $0$ ise parçalanır.
 :::
 

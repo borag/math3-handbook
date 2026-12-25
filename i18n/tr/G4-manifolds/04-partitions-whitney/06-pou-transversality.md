@@ -1,7 +1,7 @@
 ---
 title: Homotopi ve transversallik
 source: content/G4-manifolds/04-partitions-whitney/06-pou-transversality.md
-source_hash: "6acb663f"
+source_hash: "64cd5767"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ G1, homotopiyi sürekli bir $H \colon X \times [0, 1] \to Y$ dönüşümü olara
 $F, G \colon M \to N$ pürüzsüz dönüşümler olsun. $F$'den $G$'ye bir **pürüzsüz homotopi** (smooth homotopy), her $p \in M$ için $H(p, 0) = F(p)$ ve $H(p, 1) = G(p)$ olan pürüzsüz bir $H \colon M \times \mathbb{R} \to N$ dönüşümüdür. $F$'den $G$'ye bir pürüzsüz homotopi varsa $F$ ve $G$ **pürüzsüz homotop**tur. $H_t = H(\cdot, t)$ yazarız.
 :::
 
+::: lean def:pou-smooth-homotopy
+:::
+
 $t$ değeri $[0, 1]$ dışındayken $H$'nin değerlerinin bir rolü yoktur ve onları sabit yapabiliriz. @eq:pou-step ile verilen $h$ basamağıyla, $\tilde{H}(p, t) = H\big( p, h(3t - 1) \big)$ dönüşümü yine $F$'den $G$'ye bir pürüzsüz homotopidir. $t \le 1/3$ için $F$'ye, $t \ge 2/3$ için $G$'ye eşittir. Yani $[0, 1]$'in iki ucunun yakınında durağandır. Bu tür homotopilerle pürüzsüz homotop olmak bir denklik bağıntısıdır (@exr:pou-homotopy-relation): uçlarda durağan olan iki homotopi tek bir pürüzsüz dönüşümde birleştirilebilir.
 
 Herhangi iki $F, G \colon M \to \mathbb{R}^k$ dönüşümü $H(p, t) = (1 - t) F(p) + t G(p)$ ile pürüzsüz homotoptur. Küreye giden dönüşümlerde bu formül küreden çıkabilir ve $S^n$'nin kendisine giden bazı dönüşümleri pürüzsüz homotop değildir. @sec:pou-degree-mod-2, onları birbirinden ayıran bir değişmez bulur.
@@ -28,6 +31,9 @@ $Z$, $N$'nin gömülü bir altmanifoldu olsun (@def:sie-embedded-submanifold). $
 Pürüzsüz bir $F \colon M \to N$ dönüşümü şu koşulu sağlıyorsa, $F$ dönüşümüne gömülü bir $Z \subseteq N$ altmanifolduna **transversal** (transverse) denir:
 $$ dF_p(T_pM) + T_{F(p)}Z = T_{F(p)}N \qquad \text{şu değerlerin her biri için: } p \in F^{-1}(Z) . $$ {#eq:pou-transverse}
 Bunu $F \pitchfork Z$ diye yazarız. $N$'nin gömülü iki altmanifoldu $M, Z$, $M$'nin içerme dönüşümü $Z$'ye transversal olduğunda transversaldır, yani her $q \in M \cap Z$ noktasında $T_qM + T_qZ = T_qN$ olur.
+:::
+
+::: lean def:pou-transverse
 :::
 
 Koşul yalnızca $F^{-1}(Z)$ noktaları hakkındadır. $F(M)$ ile $Z$ kesişmiyorsa $F \pitchfork Z$ olur. Üç örnek tanımın kapsamını gösterir.

@@ -1,7 +1,7 @@
 ---
 title: "Geometrik noktalar"
 source: content/G13-schemes/04-fibre-products/08-fpr-geometric.md
-source_hash: "cb99a978"
+source_hash: "e1c987ad"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,12 +20,18 @@ Cismin bütün genişletilmelerinden sonra kalan bir özellik, denklemler hakkı
 Bir $X$ şeması için, $\Omega$ cebirsel kapalı bir cisim olmak üzere bir $\operatorname{Spec}\Omega \to X$ morfizmasına $X$'in bir **geometrik nokta**sı (geometric point) denir.
 :::
 
+::: lean def:fpr-geometric-point
+:::
+
 Bir geometrik nokta, bir $\kappa(x) \to \Omega$ homomorfizmasıyla birlikte bir $x \in X$ noktasıdır (@prop:schm-points). $k$, bir cebirsel kapanışı $\overline{k}$ olan bir cisim ve $X$, sonlu üreteçli $k$-cebirlerinin spektrumlarıyla bir örtüsü olan bir $k$-şeması olsun. @eq:fpr-base-change gereğince $\operatorname{Spec}\overline{k} \to X$ $k$-morfizmaları $X_{\overline{k}}$'nin $\overline{k}$-rasyonel noktalarıdır. @prop:nlst-residue-fields gereğince bunlar $X_{\overline{k}}$'nin afin parçalarının kapalı noktalarıdır. $X = \operatorname{Spec} k[x_1, \dots, x_n]/(F_1, \dots, F_r)$ için bunlar $\overline{k}^n$'deki çözümlerdir. $X$'in bir $x$ kapalı noktası, her $\kappa(x) \to \overline{k}$ $k$-homomorfizması için bir tane olmak üzere, bunların en çok $[\kappa(x) : k]$ tanesinin görüntüsüdür.
 
 ## Geometrik özellikler
 
 ::: definition def:fpr-geometrically (Geometrik olarak indirgenemez, indirgenmiş, bağlantılı)
 $X$, bir $k$ cismi üzerinde bir şema olsun. $k$'nin her $K$ genişleme cismi için $X_K$ indirgenemez ise $X$'e $k$ üzerinde bir **geometrik olarak indirgenemez şema** (geometrically irreducible scheme) denir. Her $X_K$ indirgenmiş ise *geometrik olarak indirgenmiş*, her $X_K$ bağlantılı ise *geometrik olarak bağlantılıdır*. Her $X_K$ bir tamlık şeması ise *geometrik olarak tamlık şemasıdır*.
+:::
+
+::: lean def:fpr-geometrically
 :::
 
 $k$ cismi tanımın bir parçasıdır. $\operatorname{Spec}\mathbb{C}$ şeması $\mathbb{C}$ üzerinde geometrik olarak indirgenemezdir, ama $\mathbb{R}$ üzerinde değildir. Tanım bütün $K$ cisimlerini ister. $K = \overline{k}$'nin yettiğini gösteriyoruz. Cebir G7'den gelir.

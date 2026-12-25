@@ -1,7 +1,7 @@
 ---
 title: "İki desteli karma"
 source: content/P4-stochastic-processes/04-mixing-first-look/05-mixt-riffle.md
-source_hash: "ebe19b9a"
+source_hash: "d1dccf6f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,15 +25,12 @@ Demek ki üst paketin büyüklüğü, parametreleri $n$ ve $\frac12$ olan binom 
 
 Bir iki desteli karmanın tersini izlemek daha kolaydır. Destenin her kartına hilesiz bir bit verin, biti $0$ olan kartları üste taşıyın ve iki grubun içindeki sırayı koruyun. Bu, aynı bit listesiyle iki desteli karmayı geri alır. Ters karma farklı bir zincirdir, ama aynı hızla karışır.
 
-::: lemma lem:mixt-inverse (Bir karma ve tersi)
+::: lemma lem:mixt-inverse (Bir karma ve tersi) {lean="none: this library has not stated the law of the inverse of a product of steps yet"}
 $g_1, g_2, \ldots$ aynı dağılımlı, bağımsız rastgele permütasyonlar olsun. O zaman her $t$ için $g_1 g_2 \cdots g_t$ ve $g_1^{-1} g_2^{-1} \cdots g_t^{-1}$ çarpımlarının permütasyonlar üzerindeki düzgün dağılıma toplam varyasyon uzaklığı aynıdır; ayrılma uzaklıkları da aynıdır.
 :::
 
 ::: proof
 İkinci çarpım $h = g_t \cdots g_2 g_1$'in tersidir. $g_i$'ler bağımsız ve aynı dağılımlı olduğundan $h$'nin dağılımı $g_1 g_2 \cdots g_t$'ninkidir. Demek ki ikinci çarpımın dağılımı $(g_1 \cdots g_t)^{-1}$'inkidir. $g \mapsto g^{-1}$ dönüşümü $n!$ permütasyonun birebir örten bir dönüşümüdür. Toplam varyasyon uzaklığının $|\mu(g) - \frac{1}{n!}|$ terimlerinin ve ayrılmanın $n! \, \mu(g)$ oranlarının sırasını değiştirir. Demek ki iki uzaklık da değişmez.
-:::
-
-::: lean lem:mixt-inverse
 :::
 
 Bir karma desteye, yerlerin rastgele bir permütasyonunu uygular. $t$ karmadan sonra deste, aynı dağılımlı $t$ bağımsız permütasyonun bir çarpımıyla hareket ettirilmiş ilk destedir. Hangi sırayla çarptığımızın dağılım için önemi yoktur. Başka bir başlangıçtan çarpımlar sabit tutulan bir permütasyonla çarpılır ve bu da birebir örten bir dönüşümdür. Demek ki $d(t)$ ve $s(t)$, iki desteli karma için de tersi için de, lemmadaki uzaklıklardır.

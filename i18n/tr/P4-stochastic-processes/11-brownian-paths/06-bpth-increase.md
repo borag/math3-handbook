@@ -1,7 +1,7 @@
 ---
 title: "Artış noktaları"
 source: content/P4-stochastic-processes/11-brownian-paths/06-bpth-increase.md
-source_hash: "f3a3c4c6"
+source_hash: "c5d1adf6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Dolayısıyla ortalama sayı hiçbir şey ispatlamaz. İkinci fikir, artış nok
 
 @alg:bpth-increase bir yürüyüşün artış noktalarını tek bir geçişte bulur. Hiçbir önceki değerin yasaklamadığı anları tutar ve ardından daha küçük bir değer geldiğinde böyle bir anı siler. Tutulan anlardaki değerler hiçbir zaman azalmaz, dolayısıyla daha küçük değer yalnızca listenin sonundan anlar siler.
 
-::: algorithm alg:bpth-increase (Bir yürüyüşün artış noktaları)
+::: algorithm alg:bpth-increase (Bir yürüyüşün artış noktaları) {lean="none: this library has only a part of the correctness of the algorithm"}
 ```go file=examples/P4/bmpaths/bmpaths.go region=increase
 // PointsOfIncrease returns the times k with b[i] <= b[k] for i <= k and
 // b[k] <= b[j] for j >= k.
@@ -62,9 +62,6 @@ func PointsOfIncrease(b []float64) []int {
     return keep
 }
 ```
-:::
-
-::: lean alg:bpth-increase
 :::
 
 ::: example ex:bpth-increase-count (Artış noktası olan yürüyüşler ne kadar seyrektir?)

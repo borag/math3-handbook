@@ -1,7 +1,7 @@
 ---
 title: "Kurulan temsillerin karakterleri"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/02-chor-constructions.md
-source_hash: "f1d4211a"
+source_hash: "8a7dc6d0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $V$ ve $W$, $G$'nin karakterleri $\chi_V$ ve $\chi_W$ olan temsilleri olsun. O z
 2. @def:rgal-dual gereğince $\rho^{*}(g)$'nin dual tabandaki matrisi $\rho(g^{-1})^{\mathsf{T}}$'dir. Devriğin izi aynıdır, dolayısıyla $\chi_{V^{*}}(g) = \chi_V(g^{-1})$ olur ve bu, @prop:chor-basic gereğince $\overline{\chi_V(g)}$'dir.
 3. @def:rgal-tensor gereğince $g$'nin matrisi, $A = \rho(g)$ ile $B = \sigma(g)$'nin $A \otimes B$ Kronecker çarpımıdır. Köşegen blokları $a_{ii}B$'dir, dolayısıyla izi $\sum_i a_{ii}\operatorname{tr}B = \operatorname{tr}A \cdot \operatorname{tr}B$ olur.
 4. $\operatorname{Hom}(V, W)$, @prop:rgal-dual-tensor-hom gereğince $V^{*} \otimes W$'ye denktir ve denk temsillerin karakteri aynıdır. Şimdi 2. ve 3. maddeleri uygulayın.
+:::
+
+::: lean prop:chor-constructions
 :::
 
 Demek ki $G$'nin temsillerinin karakterleri toplama ve çarpma altında kapalıdır. Örneğin $S_3$'ün işaret temsilinin düzlemle tensör çarpımının karakteri $\operatorname{sgn} \cdot \chi$'dir ve bu yine $2, 0, -1$'dir. $S_3$'ün düzleminin kendisiyle tensör çarpımının karakteri $\chi^2 = 4, 0, 1$'dir.
@@ -57,6 +60,9 @@ Karakterler eşlenik sınıfları üzerinde sabittir, bu yüzden bu özelliği t
 
 ::: definition def:chor-class-function (Sınıf fonksiyonu)
 Her $g, h \in G$ için $\varphi(hgh^{-1}) = \varphi(g)$ olan bir $\varphi: G \to \mathbb{C}$ fonksiyonuna $G$ üzerinde bir **sınıf fonksiyonu** (class function) denir. Sınıf fonksiyonları $\mathcal{C}(G)$ karmaşık vektör uzayını oluşturur.
+:::
+
+::: lean def:chor-class-function
 :::
 
 Bir sınıf fonksiyonu, $G$'nin $C_1, \dots, C_r$ sınıfları üzerindeki değerleriyle belirlidir ve bu değerler serbestçe seçilebilir. Demek ki sınıfların gösterge fonksiyonları $\mathcal{C}(G)$'nin bir tabanıdır ve $\dim \mathcal{C}(G) = r$, yani sınıf sayısıdır. Bu, $S_3$ için $3$, $S_4$ için $5$'tir. @prop:chor-basic gereğince her karakter bir sınıf fonksiyonudur; karakterlerin her toplamı ve her farkı da öyledir. Kısım 3.5, indirgenemez karakterlerin $\mathcal{C}(G)$'nin bir tabanı olduğunu gösterir.

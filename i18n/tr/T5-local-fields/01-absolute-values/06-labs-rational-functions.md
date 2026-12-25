@@ -1,7 +1,7 @@
 ---
 title: "k(t)'nin yerleri"
 source: content/T5-local-fields/01-absolute-values/06-labs-rational-functions.md
-source_hash: "c480dd9c"
+source_hash: "2d4586c5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $k$ bir cisim, $\lvert f \rvert$ de $k(t)$ üzerinde, bütün $a \in k^\times$ i
 2. $\lvert f \rvert$, $\lvert f \rvert_\infty$'a denktir.
 
 Kalan sınıfı cismi birinci durumda $k[t]/(P)$, ikinci durumda $k$'dir.
+:::
+
+::: lean thm:labs-rational-places
 :::
 
 Plan, Ostrowski teoremininkidir. $t$ büyük değilse küçük polinomlar bir asal ideal oluşturur ve bu ideal $P$'yi verir. $t$ büyükse sonucu en yüksek dereceli terim belirler ve sonsuzdayız.
@@ -65,7 +68,7 @@ Neden birkaç nokta tek bir yer verir? $\alpha$ ve $\alpha + 1$, $t^2 + t + 1$'i
 
 ## Çarpım formülü
 
-::: proposition prop:labs-product-formula ($k(t)$ için çarpım formülü)
+::: proposition prop:labs-product-formula ($k(t)$ için çarpım formülü) {lean="none: this library has the formula only for polynomials, not for rational functions"}
 $f \in k(t)^\times$ olsun. O zaman sonlu sayıda $P$ dışında bütün $P$'ler için $\operatorname{ord}_P(f) = 0$'dır ve şu geçerlidir:
 $$ \operatorname{ord}_\infty(f) + \sum_P \deg(P)\operatorname{ord}_P(f) = 0 , \qquad \text{yani} \qquad \lvert f \rvert_\infty \cdot \prod_P \lvert f \rvert_P = 1 . $$ {#eq:labs-product-formula}
 Burada $P$, $k[t]$'deki monik indirgenemez polinomları dolaşır.
