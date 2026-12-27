@@ -3667,6 +3667,8 @@ symbols:
         meaning: 'the symmetry of a symmetric monoidal category, the exchange of two tensor factors'
       - scope: C9/06-discrete-logarithms
         meaning: 'an encoding of Z/qZ by strings in the generic group model'
+      - scope: C9/08-digital-signatures
+        meaning: 'a signature'
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -13331,6 +13333,8 @@ symbols:
         meaning: 'the number of bits of the register of an arithmetic coder'
       - scope: S7/10-volume-of-boxes
         meaning: the width of a box
+      - scope: C9/08-digital-signatures
+        meaning: 'the base of the Winternitz chains'
   - latex: 'X_l'
     meaning: the location of an error
     concept: error-locator-polynomial
@@ -15716,6 +15720,9 @@ symbols:
     meaning: the form of a semibounded operator S, the inner product of u and S v on D(S)
     concept: semibounded-operator
     volume: N12
+    local:
+      - scope: C9/08-digital-signatures
+        meaning: 'the number of signing queries of an adversary'
   - latex: '\bar q'
     meaning: the closure of a closable form q
     concept: closed-sesquilinear-form
@@ -17522,10 +17529,16 @@ symbols:
     meaning: the public key of a public-key encryption scheme
     concept: public-key-encryption
     volume: C9
+    local:
+      - scope: C9/08-digital-signatures
+        meaning: the public key of a signature scheme
   - latex: 'sk'
     meaning: the secret key of a public-key encryption scheme
     concept: public-key-encryption
     volume: C9
+    local:
+      - scope: C9/08-digital-signatures
+        meaning: the secret key of a signature scheme
   - latex: '\mathcal{M}_{pk}'
     meaning: the finite set of messages that the public key pk fixes
     concept: public-key-encryption
@@ -17578,4 +17591,24 @@ symbols:
   - latex: 'q_H'
     meaning: 'the number of queries of an adversary to a random oracle H_2'
     concept: identity-based-encryption
+    volume: C9
+    local:
+      - scope: C9/08-digital-signatures
+        meaning: the number of hash queries of an adversary
+  # C9 Cryptography, Chapter 8
+  - latex: '(\mathrm{Gen}, \mathrm{Sign}, \mathrm{Vrfy})'
+    meaning: a signature scheme, with its algorithms for keys, signing and checking
+    concept: digital-signature
+    volume: C9
+  - latex: '\mathsf{Forge}'
+    meaning: the game of forgery under chosen messages
+    concept: digital-signature
+    volume: C9
+  - latex: 'g^x'
+    meaning: "the public key y = g^x of Schnorr's protocol, with the secret key x"
+    concept: identification-scheme
+    volume: C9
+  - latex: '\mathit{cert}_A'
+    meaning: the certificate of the party A
+    concept: public-key-certificate
     volume: C9
