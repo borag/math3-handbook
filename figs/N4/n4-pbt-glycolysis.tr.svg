@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="196.11pt" height="190.55pt" viewBox="0 0 196.11 190.55">
 <!-- figure n4-pbt-glycolysis from figs/N4/n4-pbt-glycolysis.py, function glycolysis; fig:pbt-glycolysis -->
-<metadata id="m3-figure">{"name": "n4-pbt-glycolysis", "source": "figs/N4/n4-pbt-glycolysis.py", "function": "glycolysis", "labels": ["fig:pbt-glycolysis"], "sha256": "bd6ace35d2b1288a96b025d5c8997fd14901ebe9a4ec00b532caf0c3c8a575e3", "alt": "A grey pentagon fills most of a square window: its left side is on the vertical axis, its bottom on the horizontal axis, its top is horizontal, a slanted side goes down to the right, and a short vertical side closes it. Two dashed humped curves rise from the lower left. A small accent loop sits near the lower left corner; one grey orbit spirals out to it from the equilibrium and another comes in from the middle of the pentagon."}</metadata>
+<metadata id="m3-figure">{"name": "n4-pbt-glycolysis", "source": "figs/N4/n4-pbt-glycolysis.py", "function": "glycolysis", "labels": ["fig:pbt-glycolysis"], "sha256": "ed85e6a397f8e9864885ab3298f1a687e107851cc5a84d5151ab137ddff0197b", "alt": "A grey pentagon fills most of a square window: its left side is on the vertical axis, its bottom on the horizontal axis, its top is horizontal, a slanted side goes down to the right, and a short vertical side closes it. One dashed curve rises from the origin to a hump and falls again, and another falls from the top left corner; both flatten out along the horizontal axis. A small accent loop sits near the lower left corner; one grey orbit spirals out to it from the equilibrium and another comes in from the middle of the pentagon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -139,8 +139,8 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="3.472" y="60.422"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 100.51 40.24 L 93.62 40.24 C 93.07 40.24 92.63 40.68 92.63 41.23 L 92.63 47.37 C 92.63 47.92 93.07 48.36 93.62 48.36 L 100.51 48.36 C 101.05 48.36 101.5 47.92 101.5 47.37 L 101.5 41.23 C 101.5 40.68 101.05 40.24 100.51 40.24 Z"/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 72.68 95.86 L 65.8 95.86 C 65.25 95.86 64.8 96.3 64.8 96.85 L 64.8 102.99 C 64.8 103.54 65.25 103.98 65.8 103.98 L 72.68 103.98 C 73.23 103.98 73.68 103.54 73.68 102.99 L 73.68 96.85 C 73.68 96.3 73.23 95.86 72.68 95.86 Z"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="94.117" y="46.858"/>
+<use xlink:href="#glyph-1-4" x="66.294" y="102.478"/>
 </g>
 </svg>
