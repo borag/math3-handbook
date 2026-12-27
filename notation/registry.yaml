@@ -366,6 +366,8 @@ symbols:
     local:
       - scope: C9/02-pseudorandomness
         meaning: 'a predictor, the adversary of the next-bit test'
+      - scope: C9/09-zero-knowledge
+        meaning: the honest prover
   - latex: '\mathcal{F}(.)'
     meaning: the vector space of the functions from a set S to the real numbers
     concept: vector-space
@@ -1000,6 +1002,8 @@ symbols:
         meaning: a quasilinear elliptic operator with coefficients that depend on the gradient, as Qu
       - scope: N13/10-oscillatory-integrals
         meaning: a sum of squares of the coordinates with signs
+      - scope: C9/09-zero-knowledge
+        meaning: the number of queries to H
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -1344,6 +1348,8 @@ symbols:
         meaning: the corner function r^alpha sin(alpha theta) of a sector
       - scope: C9/07-elliptic-curves
         meaning: 'the master key of the authority in identity-based encryption'
+      - scope: C9/09-zero-knowledge
+        meaning: the secret point of the setup, which must be destroyed
 
   # S22 Chapter 4
   - latex: '\mu'
@@ -5371,6 +5377,8 @@ symbols:
         meaning: the Turán density of a k-uniform hypergraph H, the limit of ex(n, H) / binom(n, k)
       - scope: D7/12-hypergraph-containers
         meaning: 'the Turán density of a graph H, as \pi(H)'
+      - scope: C9/09-zero-knowledge
+        meaning: the graph with the vertices of G renamed by the permutation pi
   - latex: '\theta(.)'
     meaning: Chebyshev's function, the sum of log p over the primes p at most x
     concept: chebyshev-function
@@ -6019,6 +6027,8 @@ symbols:
         concept: shannon-entropy
       - scope: T8/09-subspace-theorem
         meaning: 'the height of a rational subspace S, the covolume of the lattice S \cap \mathbb{Z}^n, as H(S)'
+      - scope: C9/09-zero-knowledge
+        meaning: the hash that replaces the challenge
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -7170,6 +7180,8 @@ symbols:
         meaning: 'the principal function S(q, t) of Hamilton, the action along the motions from a fixed start'
       - scope: N11/10-krylov-safonov
         meaning: the space of the symmetric n x n matrices
+      - scope: C9/09-zero-knowledge
+        meaning: a simulator
   # G1 Topology, Chapter 1
   - latex: '\mathcal{T}'
     meaning: a topology on a set X, the family of its open sets
@@ -8331,6 +8343,8 @@ symbols:
         meaning: a nested set of cuts of a graph that contains the complement of each member
       - scope: T8/04-lindemann-weierstrass
         meaning: 'the ring of the formal sums of exponentials with complex exponents and coefficients'
+      - scope: C9/09-zero-knowledge
+        meaning: the extractor from two transcripts
   - latex: '. ; . \vdash . : .'
     meaning: the judgement that a term has a type in a global environment and a context
     volume: F7
@@ -8917,6 +8931,8 @@ symbols:
         meaning: the exponent in the decay of the set where a supersolution is large
       - scope: F14/04-hopf-algebras
         meaning: 'the counit \varepsilon : C \to I of a comonoid object, a coalgebra or a bialgebra'
+      - scope: C9/09-zero-knowledge
+        meaning: the soundness error
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -11454,6 +11470,8 @@ symbols:
         meaning: the reach of a submanifold of a Euclidean space
       - scope: F14/04-hopf-algebras
         meaning: 'a linear form on an algebra whose kernel contains no left ideal except 0, a Frobenius form'
+      - scope: C9/09-zero-knowledge
+        meaning: a renaming of the three colors
   # P4 Stochastic Processes, Chapter 1
   - latex: 'E^T'
     meaning: the set of all functions from T to E
@@ -11723,6 +11741,8 @@ symbols:
         meaning: 'the σ-algebra in the definition of a Kolmogorov automorphism'
       - scope: N16/11-multiple-recurrence
         meaning: 'the σ-algebra of the Kronecker factor of a system'
+      - scope: C9/09-zero-knowledge
+        meaning: the knowledge extractor
   - latex: 'f_\sharp'
     meaning: the chain map on singular chains induced by a map f
     concept: chain-map
@@ -12960,6 +12980,8 @@ symbols:
         meaning: 'a bicharacter of an abelian group'
       - scope: C9/07-elliptic-curves
         meaning: 'the parameter of a curve of the family BLS12'
+      - scope: C9/09-zero-knowledge
+        meaning: a 3-coloring of a graph
   - latex: 'U_M'
     meaning: the effective potential energy M^2/(2 m r^2) + U(r) of a central field for the angular momentum M
     concept: hamiltonian-function
@@ -14578,6 +14600,9 @@ symbols:
     meaning: the piecewise smooth normal fields along a geodesic that vanish at both ends
     concept: index-form
     volume: G8
+    local:
+      - scope: C9/09-zero-knowledge
+        meaning: the honest verifier
   - latex: '\operatorname{Cut}(p)'
     meaning: the cut locus of the point p
     concept: cut-locus
@@ -17611,4 +17636,35 @@ symbols:
   - latex: '\mathit{cert}_A'
     meaning: the certificate of the party A
     concept: public-key-certificate
+    volume: C9
+  # C9 Cryptography, Chapter 9
+  - latex: '\mathcal{P}^*'
+    macro: '\mathcal{P}^*'
+    meaning: a prover that may cheat
+    concept: interactive-proof
+    volume: C9
+  - latex: '\mathcal{V}^*'
+    macro: '\mathcal{V}^*'
+    meaning: a verifier that may cheat
+    concept: zero-knowledge-proof
+    volume: C9
+  - latex: '\langle \mathcal{P}, \mathcal{V} \rangle(.)'
+    macro: '\langle \mathcal{P}, \mathcal{V} \rangle()'
+    meaning: the output of V after a run with P on the input x
+    concept: interactive-proof
+    volume: C9
+  - latex: '\mathrm{View}_{\mathcal{V}^*}(.)'
+    macro: '\mathrm{View}_{\mathcal{V}^*}()'
+    meaning: the input, advice, random choices and received messages of V*
+    concept: simulator
+    volume: C9
+  - latex: '\mathrm{Com}_{pk}(.)'
+    macro: '\mathrm{Com}_{pk}()'
+    meaning: the box of the message m with the random string r
+    concept: commitment-scheme
+    volume: C9
+  - latex: '\mathbf{g}^{\mathbf{a}}'
+    macro: '\mathbf{g}^{\mathbf{a}}'
+    meaning: the product g_1^{a_1} ... g_n^{a_n}
+    concept: inner-product-argument
     volume: C9
