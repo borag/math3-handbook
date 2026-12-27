@@ -1,7 +1,7 @@
 ---
 title: Bölünebilir gruplar
 source: content/A6-modules/07-injective-flat/03-injf-divisible.md
-source_hash: "2c76568f"
+source_hash: "f8ac78fa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,10 @@ $$ \mathbb{Z}(p^\infty) = \{ a/p^k + \mathbb{Z} : a \in \mathbb{Z},\ k \geq 0 \}
 $k \geq 0$ için $H_k$, $1/p^k$ tarafından üretilen alt grup olsun.
 :::
 
-::: proposition prop:injf-prufer (Prüfer grupları)
+::: lean def:injf-prufer-group
+:::
+
+::: proposition prop:injf-prufer (Prüfer grupları) {lean="none: this library has stated only that the group is divisible, not the list of its subgroups"}
 $p$ bir asal sayı olsun.
 
 1. $\mathbb{Z}(p^\infty)$ bölünebilirdir, dolayısıyla injektif bir $\mathbb{Z}$-modülüdür.
@@ -79,6 +82,9 @@ $$ M^+ = \operatorname{Hom}_{\mathbb{Z}}(M, \mathbb{Q}/\mathbb{Z}) , $$
 Bu grup, $(\varphi r)(m) = \varphi(rm)$ ile bir sağ $R$-modüldür. $u: M \to N$ doğrusal dönüşümü için $u^+: N^+ \to M^+$ dönüşümü $\varphi \mapsto \varphi u$'dur. Bir sağ $R$-modülünün karakter modülü de aynı biçimde bir sol $R$-modülüdür.
 :::
 
+::: lean def:injf-character-module
+:::
+
 Sonlu bir değişmeli $A$ grubu için $A^+ \cong A$ olur (@exr:hadj-pontryagin) ve $\varphi \mapsto \varphi(1)$ ile $\mathbb{Z}^+ \cong \mathbb{Q}/\mathbb{Z}$ olur.
 
 ::: proposition prop:injf-character (Karakterler elemanları ayırır)
@@ -94,6 +100,9 @@ $M$ bir sol $R$-modül olsun.
 2. $u$ birebir ise, $\mathbb{Q}/\mathbb{Z}$ injektif olduğu için her $\varphi: M \to \mathbb{Q}/\mathbb{Z}$ bir $\psi$ ile $\psi u$ biçimindedir. Yani $u^+$ örtendir. $m \neq 0$ için $u(m) = 0$ ise 1. maddedeki gibi bir $\varphi$ alın. Her $\psi u$ dönüşümü $m$'de $0$'dır, dolayısıyla $\varphi$, $\psi u$ biçiminde değildir.
 :::
 
+::: lean prop:injf-character
+:::
+
 ::: theorem thm:injf-enough-injectives (Yeterince injektif modül)
 $R$ bir halka olsun.
 
@@ -105,6 +114,9 @@ $R$ bir halka olsun.
 1. $i: A \to B$ birebir ve $f: A \to \operatorname{Hom}_{\mathbb{Z}}(R, D)$ doğrusal olsun. $f_0(a) = f(a)(1)$ dönüşümü bir $A \to D$ homomorfizmasıdır. $D$ injektif bir $\mathbb{Z}$-modülü olduğundan bir $g_0: B \to D$ homomorfizması için $f_0 = g_0 i$ olur. $g(b)(s) = g_0(sb)$ alın. O zaman $g(rb)(s) = g_0(srb) = g(b)(sr) = (r\,g(b))(s)$ olur, yani $g$ doğrusaldır. $a \in A$ için $g(i(a))(s) = g_0(i(sa)) = f(sa)(1) = (s f(a))(1) = f(a)(s)$ olur, dolayısıyla $gi = f$.
 
 2. $D = \prod_{\varphi \in M^+} \mathbb{Q}/\mathbb{Z}$ olsun; bu, $M$'nin her karakteri için bir tane olmak üzere $\mathbb{Q}/\mathbb{Z}$ kopyalarının çarpımıdır. Her koordinatta bölebildiğimiz için bölünebilirdir. $j: M \to D$, $j(m) = (\varphi(m))_\varphi$ homomorfizması, @prop:injf-character önermesinin 1. maddesi gereğince birebirdir. $J(m)$, $\operatorname{Hom}_{\mathbb{Z}}(R, D)$ içinde $s \mapsto j(sm)$ dönüşümü olsun. O zaman $J(rm)(s) = j(srm) = (r J(m))(s)$ olur, yani $J$ doğrusaldır ve $J(m)(1) = j(m)$ olduğundan $J$ birebirdir. 1. madde gereğince $J$, $M$'yi injektif bir modülün içine yerleştirir.
+:::
+
+::: lean thm:injf-enough-injectives
 :::
 
 Birinci madde, $R$'nin bir $(\mathbb{Z}, R)$-çift modül olarak alındığı @thm:hadj-adjunction eşlenikliğidir: $A \to \operatorname{Hom}_{\mathbb{Z}}(R, D)$ dönüşümleri, $R \otimes_R A \cong A \to D$ dönüşümleriyle eşleşir ve ispat ikinci türü genişletir. $D = \mathbb{Q}/\mathbb{Z}$ için $\operatorname{Hom}_{\mathbb{Z}}(R, D)$ modülü, $R$'nin bir sağ $R$-modülü olarak karakter modülüdür. $R = \mathbb{Z}$ için $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}, D) \cong D$ olur ve ispat $M$'yi $\mathbb{Q}/\mathbb{Z}$ kopyalarının bir çarpımının içine yerleştirir. $M = \mathbb{Z}/n$ için bir karakter yeter: $1 \mapsto 1/n$ dönüşümü birebirdir.

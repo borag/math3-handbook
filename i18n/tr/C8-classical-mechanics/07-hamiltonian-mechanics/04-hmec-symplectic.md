@@ -1,7 +1,7 @@
 ---
 title: "Faz uzayı ve kanonik formu"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/04-hmec-symplectic.md
-source_hash: "1ae4de73"
+source_hash: "8710821e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ $n$ bir birim vektör ve $H(u) = n \cdot u$ olsun. @eq:hmec-sphere-form formuyla
 $\nabla F(u) \times u$ vektörü $u$'ya diktir, dolayısıyla $T_uS^2$'dedir. $b \in T_uS^2$ için
 $$ \det(u, \nabla F \times u, b) = b \cdot \bigl( u \times (\nabla F \times u) \bigr) = b \cdot \bigl( \nabla F - (u \cdot \nabla F)u \bigr) = b \cdot \nabla F = dF(b) . $$
 Demek ki $i_{X_F}\omega = dF$'dir. $F(u) = n \cdot u$ için gradyan $n$'dir. $u' = n \times u$ denklemi $n \cdot u$'yu korur ve $u$'nun $n$'ye dik kısmını, $n$ etrafında pozitif yönde, $1$ açısal hızıyla döndürür. $\omega = d\alpha$ olsaydı, $S^2$'nin sınırı olmadığından, @thm:stk-stokes gereğince $\int_{S^2}\omega = 0$ olurdu. Ama integral, $4\pi$ alanıdır.
+:::
+
+::: lean prop:hmec-sphere
 :::
 
 $T^*Q$ üzerinde kanonik form $-d\lambda$'dır. Demek ki alan formuyla küre, kanonik formuyla bir kotanjant demet değildir. Yine de bir faz uzayıdır: üzerindeki her fonksiyon bir akış verir ve sonraki iki kısmın teoremleri onun için de geçerlidir. $n = e_3$ için önerme @eq:dfm-rotation-interior ile uyuşur ve @fig:hmec-sphere akışı gösterir.

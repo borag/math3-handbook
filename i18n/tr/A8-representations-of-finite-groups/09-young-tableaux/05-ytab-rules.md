@@ -1,7 +1,7 @@
 ---
 title: "Dallanma kuralı ve Young kuralı"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/05-ytab-rules.md
-source_hash: "67b3b40f"
+source_hash: "822b8a40"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ $\mu = (\mu_1, \dots, \mu_l)$, $n$'nin bir bölüntüsü olsun. $\lambda$'nın, 
 
 ::: definition def:ytab-kostka (Kostka sayısı)
 $\lambda$ ve $\mu$, $n$'nin bölüntüleri olsun. $\lambda$'nın, içeriği $\mu$ olan, satırları soldan sağa zayıf biçimde ve sütunları yukarıdan aşağıya kesin biçimde artan doldurmalarının $K_{\lambda\mu}$ sayısına **Kostka sayısı** (Kostka number) denir.
+:::
+
+::: lean def:ytab-kostka
 :::
 
 İçeriği $(1^n)$ olan bir doldurma, $1, \dots, n$ sayılarıyla bir doldurmadır, dolayısıyla $K_{\lambda(1^n)} = f^\lambda$ olur. $\lambda = (3, 1)$ ve $\mu = (2, 1, 1)$ için iki $1$, en üst satırın ilk iki kutusunu doldurur ve doldurmalar $112|3$ ve $113|2$'dir. Demek ki $K_{(3, 1)(2, 1, 1)} = 2$'dir.

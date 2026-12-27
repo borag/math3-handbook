@@ -1,7 +1,7 @@
 ---
 title: "Ağırlıklar ve kapalı alt şemalar"
 source: content/G13-schemes/07-proj/03-prj-examples.md
-source_hash: "e2b17156"
+source_hash: "8cd1216a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ Bundan sonra $S_\bullet$, $S_0$ üzerinde, derecesi $1$ olan sonlu sayıda $x_0,
 $S_\bullet$'nin bir $I$ homojen ideali için **homojen idealin doygunlaştırması** (saturation of a homogeneous ideal) şudur:
 $$ I^{\mathrm{sat}} = \{ a \in S_\bullet : S_+^N a \subseteq I \text{, şu tam sayılardan biri için: } N \ge 0 \} . $$ {#eq:prj-saturation}
 $I = I^{\mathrm{sat}}$ ise $I$ idealine *doygun* denir.
+:::
+
+::: lean def:prj-saturation
 :::
 
 Bu, $I \subseteq I^{\mathrm{sat}}$ olan bir idealdir. Homojendir, çünkü $S_+^N$ homojen $b$ elemanlarıyla üretilir ve $ba \in I$ olması $a$'nın her $a_m$ parçası için $ba_m \in I$ olmasını gerektirir. Derecesi $0$ olan elemanlara izin verilir: $\mathbb{Z}[x_0, \dots, x_n]$'de $(2x_0, \dots, 2x_n)$ idealinin doygunlaştırması $(2)$'dir. Şu geçerlidir:

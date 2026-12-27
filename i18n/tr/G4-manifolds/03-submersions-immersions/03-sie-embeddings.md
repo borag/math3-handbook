@@ -1,7 +1,7 @@
 ---
 title: Gömmeler
 source: content/G4-manifolds/03-submersions-immersions/03-sie-embeddings.md
-source_hash: "88b0ce4e"
+source_hash: "44d1b5a9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir birebir daldırma, $M$'nin bir kopyasını $N$ içine köşesiz ve kendini k
 
 ::: definition def:sie-smooth-embedding (Pürüzsüz gömme)
 Hem bir daldırma hem de bir [[top-embedding|topolojik gömme]], yani $M$'den $N$'nin $F(M)$ alt uzayı üzerine bir homeomorfizma (@def:tmap-embedding) olan pürüzsüz bir $F \colon M \to N$ dönüşümüne **pürüzsüz gömme** (smooth embedding) denir.
+:::
+
+::: lean def:sie-smooth-embedding
 :::
 
 İki koşul birbirinden bağımsızdır. @sec:sie-rank kısmındaki $t \mapsto (t^2, t^3)$ sivri noktalı eğrisi, $\mathbb{R}$'nin $\mathbb{R}^2$ içine topolojik bir gömmesidir, çünkü görüntüsü üzerindeki tersi olan $(x, y) \mapsto y^{1/3}$ süreklidir. Ama $0$ noktasında daldırma değildir. Aşağıdaki iki örnek, topolojik gömme olmayan birebir daldırmalardır.
@@ -68,6 +71,9 @@ $F \colon M \to N$ birebir bir daldırma olsun. $F$ has ise $F$ pürüzsüz bir 
 
 ::: proof
 Bir manifold Hausdorff ve yerel kompakttır. Yerel kompakt bir Hausdorff uzayına giden has bir dönüşüm, @prop:tcpt-proper-closed gereğince kapalıdır. Yani $F$ kapalı kümeleri kapalı kümelere götürür ve $F(M)$ kapalıdır. $F \colon M \to F(M)$ sürekli bir birebir örten dönüşümdür ve $M$'nin kapalı kümelerini $N$ içinde, dolayısıyla $F(M)$ içinde kapalı kümelere götürür. Böylece tersi süreklidir ve $F$, $F(M)$ üzerine bir homeomorfizmadır. $M$ kompaktsa, bir $K$ kompakt kümesinin ters görüntüsü $M$'nin kapalı bir alt kümesidir, çünkü $K$ Hausdorff uzayı $N$ içinde kapalıdır. Dolayısıyla ters görüntü kompakttır ve $F$ hastır.
+:::
+
+::: lean thm:sie-proper-embedding
 :::
 
 Birebir olma koşulu gereklidir. $e^{it} \mapsto (\sin 2t, \sin t)$ ile verilen $S^1 \to \mathbb{R}^2$ dönüşümü kompakt bir manifoldun daldırmasıdır ama birebir değildir, çünkü $e^{i0}$ ve $e^{i\pi}$ ikisi de orijine gider. $X$, @eq:sie-upright-torus içindeki simit olmak üzere, $S^1 \times S^1$'den $\mathbb{R}^3$'e giden $(e^{iu}, e^{iv}) \mapsto X(u, v)$ dönüşümü birebirdir ve $\partial X/\partial u$ ile $\partial X/\partial v$ bağımsız olduğundan bir daldırmadır. @thm:sie-proper-embedding gereğince bu dönüşüm pürüzsüz bir gömmedir.

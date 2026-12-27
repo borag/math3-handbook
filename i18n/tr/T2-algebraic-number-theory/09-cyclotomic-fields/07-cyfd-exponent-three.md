@@ -1,7 +1,7 @@
 ---
 title: "3 üssü"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/07-cyfd-exponent-three.md
-source_hash: "fc9b3ee6"
+source_hash: "68d47778"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $\omega - 1 = -\lambda$ ve $\omega^2 - 1 = -\lambda(1 + \omega)$'dır ve ikisi i
 
 İniş denklemi değiştirir. $x^3 + y^3 = z^3$ ile başlasak bile bir sonraki denklemin sağında bir birim vardır. Demek ki teoremi bütün birimler için birlikte ispatlıyoruz. @fig:cyfd-descent ispatın yinelediği adımı gösterir.
 
-::: theorem thm:cyfd-three (3 üssü)
+::: theorem thm:cyfd-three (3 üssü) {lean="none: this library has the statement only for integers, not for the Eisenstein integers"}
 $u$, $\mathbb{Z}[\omega]$'nın bir birimi olsun. O zaman $x^3 + y^3 = uz^3$ denkleminin $\mathbb{Z}[\omega]$'da $xyz \neq 0$ olan hiçbir çözümü yoktur. Özel olarak, $x^3 + y^3 = z^3$ ve $xyz \neq 0$ olan hiçbir $x, y, z$ tam sayısı yoktur.
 :::
 
@@ -66,9 +66,6 @@ $$ b^3 + \varepsilon c^3 = u_1 a^3 . $$ {#eq:cyfd-descent}
 Sağ taraf $\lambda^3$'e, dolayısıyla $3$'e bölünür. @lem:cyfd-cubes gereğince $\pm1 \pm \varepsilon \equiv 0 \pmod 3$ olur. Demek ki @lem:cyfd-unit-three gereğince $\varepsilon = \pm1$ ve $\varepsilon = \varepsilon^3$ olur. Yeni çözüm $x_1 = b$, $y_1 = \varepsilon c$, $z_1 = a$'dır.
 
 *Durum C: $\lambda \mid x$ ya da $\lambda \mid y$.* Denklem $x$ ve $y$'ye göre simetriktir, dolayısıyla $\lambda \mid x$ olsun. O zaman $\lambda \nmid yz$ ve $uz^3 = x^3 + y^3 \equiv y^3 \pmod{\lambda^3}$ olur. @lem:cyfd-cubes gereğince $\pm u \equiv \pm 1 \pmod 3$ olur, dolayısıyla $u = \pm1$ ve $u = u^3$'tür. Dolayısıyla $(uz)^3 + (-y)^3 = x^3$ olur. Bu, birimi $1$ olan, durum B türünden bir çözümdür. Demek ki durum C de olanaksızdır.
-:::
-
-::: lean thm:cyfd-three
 :::
 
 ::: figure fig:cyfd-descent {fig=t2-cyfd-descent width=0.95}

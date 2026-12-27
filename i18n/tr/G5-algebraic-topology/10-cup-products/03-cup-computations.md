@@ -1,7 +1,7 @@
 ---
 title: "Hesaplamalar"
 source: content/G5-algebraic-topology/10-cup-products/03-cup-computations.md
-source_hash: "33bc5988"
+source_hash: "fe20bb86"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Demek ki $\partial \sigma = \partial \tau = a + b - c$'dir. Bir $2$-simpleks iç
 Simidin Delta kompleksi; karşılıklı kenarları yapıştırılmış, $c$ köşegeni çizilmiş bir kare. $\alpha = a^* + c^*$ koçevrimi, $a$ ve $c$'yi birer kez kesen ve $b$'yi kesmeyen düşey $A'$ eğrisi olarak çizilmiştir. $\beta = b^* + c^*$ koçevrimi yatay $B'$ eğrisidir. Her üçgende düz çizgili bir ok, bir kup çarpımının birinci çarpanının okuduğu ön ayrıtı, kesikli çizgili bir ok ise ikinci çarpanının okuduğu arka ayrıtı gösterir.
 :::
 
-::: proposition prop:cup-torus (Simidin halkası)
+::: proposition prop:cup-torus (Simidin halkası) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $\alpha, \beta \in H^1(T)$, $a$ ve $b$ ilmeklerinin dual tabanı olsun ve $\gamma \in H^2(T)$, $[T] = [\sigma - \tau]$ sınıfı $H_2(T)$'yi üretmek üzere, $\gamma [T] = 1$ olan üreteç olsun. O zaman
 $$ \alpha \smile \alpha = \beta \smile \beta = 0 , \qquad \alpha \smile \beta = \gamma = - \beta \smile \alpha . $$ {#eq:cup-torus}
 :::
@@ -59,7 +59,7 @@ Demek ki $H^1 \times H^1 \to H^2$ kup çarpımının $\alpha$, $\beta$ tabanınd
 
 $x_0 \in X$ ve $y_0 \in Y$, $(X, \{ x_0 \})$ ve $(Y, \{ y_0 \})$ iyi çift olacak biçimde noktalar olsun. $i_X \colon X \to X \vee Y$ ve $i_Y$ içerme dönüşümleri olsun; $r_X \colon X \vee Y \to X$, $Y$'yi $x_0$'a gönderen dönüşüm, $r_Y$ ise $Y$ için aynı dönüşüm olsun.
 
-::: proposition prop:cup-wedge (Bir kama toplamının halkası)
+::: proposition prop:cup-wedge (Bir kama toplamının halkası) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $n \ge 1$ için $(a, b) \mapsto r_X^* a + r_Y^* b$ dönüşümü, tersi $(i_X^*, i_Y^*)$ olan bir $H^n(X; R) \oplus H^n(Y; R) \to H^n(X \vee Y; R)$ izomorfizmasıdır. $p, q \ge 1$ olmak üzere $a \in H^p(X; R)$ ve $b \in H^q(Y; R)$ için
 $$ r_X^* a \smile r_Y^* b = 0 . $$
 Demek ki $n \ge 1$ derecelerinde $X \vee Y$'nin halkası, $X$ ve $Y$'nin halkalarının çarpımıdır.
@@ -69,7 +69,7 @@ Demek ki $n \ge 1$ derecelerinde $X \vee Y$'nin halkası, $X$ ve $Y$'nin halkala
 İçerme dönüşümleri, serbest zincir komplekslerinin bir $C_\bullet(X, x_0) \oplus C_\bullet(Y, y_0) \to C_\bullet(X \vee Y, x_0)$ zincir dönüşümünü verir. Bu, @eq:exc-wedge gereğince homoloji üzerinde bir izomorfizmadır, dolayısıyla @cor:coh-quasi-iso gereğince kohomoloji üzerinde de bir izomorfizmadır. $n \ge 1$ için, çiftin dizisi gereğince, bir $(Z, \text{nokta})$ çiftinin bağıl grupları mutlak gruplara eşittir. Demek ki $(i_X^*, i_Y^*)$, $n \ge 1$ için bir izomorfizmadır. Şimdi $r_X i_X$ birim dönüşümdür ve $r_X i_Y$ sabittir, dolayısıyla $n \ge 1$ derecelerinde $0$ indükler. O hâlde $(i_X^*, i_Y^*)$, $r_X^* a + r_Y^* b$'yi $(a, b)$'ye gönderir ve ters dönüşümdür. Çarpım için $i_X^*(r_X^* a \smile r_Y^* b) = a \smile (r_Y i_X)^* b = 0$'dır ve aynı biçimde çarpımın $i_Y^*$ altındaki görüntüsü $0$'dır. $(i_X^*, i_Y^*)$, $p + q$ derecesinde birebir olduğundan çarpım $0$'dır.
 :::
 
-::: proposition prop:cup-torus-not-wedge (Simit bir kama toplamı değildir)
+::: proposition prop:cup-torus-not-wedge (Simit bir kama toplamı değildir) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $T^2$ simidinin ve $W = S^1 \vee S^1 \vee S^2$'nin kohomoloji grupları izomorftur, ama bu uzaylar homotopi denk değildir. Her $R \ne 0$ katsayı halkasıyla, $1$ dereceli iki sınıfın her çarpımı $H^*(W; R)$'de $0$'dır, ama $H^*(T^2; R)$'de değildir.
 :::
 
@@ -87,7 +87,7 @@ bölüm dönüşümünü verir; bu, $a_i$ ve $b_i$ ilmekleri üzerinde birim dö
 Cinsi $2$ olan $M_2$ yüzeyi. (a) $a_1 b_1 a_1^{-1} b_1^{-1} a_2 b_2 a_2^{-1} b_2^{-1}$ kelimesiyle sekizgen ve onu $P_1$ ve $P_2$'ye kesen köşegen. (b) Yüzey üzerinde, @fig:cup-torus-delta içinde $A'$ ve $B'$'nün $\alpha$ ve $\beta$'yı temsil ettiği gibi, $\alpha_1, \beta_1, \alpha_2, \beta_2$ sınıflarını temsil eden eğriler. $\alpha_i$ ve $\beta_i$'nin eğrileri tek bir noktada kesişir ve farklı kulpların eğrileri kesişmez. Demek ki $\alpha_i \beta_i$ üreteçtir ve iki farklı eğrinin öteki çarpımları $0$'dır.
 :::
 
-::: proposition prop:cup-surfaces (Bir yüzeyin halkası)
+::: proposition prop:cup-surfaces (Bir yüzeyin halkası) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $\alpha_1, \beta_1, \ldots, \alpha_g, \beta_g \in H^1(M_g)$, $a_1, b_1, \ldots, a_g, b_g$ ilmeklerinin dual tabanı olsun ve $\gamma \in H^2(M_g)$, $\gamma [M_g] = 1$ olan üreteç olsun. O zaman
 $$ \alpha_i \beta_i = \gamma = - \beta_i \alpha_i , $$
 ve iki taban elemanının öteki bütün çarpımları $0$'dır. Demek ki $H^1(M_g)$ üzerindeki kup çarpımının matrisi, köşegeninde $g$ tane $\left( \begin{smallmatrix} 0 & 1 \\ -1 & 0 \end{smallmatrix} \right)$ bloğu olan blok matristir.

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A5-galois-theory/03-ruler-compass/exercises.md
-source_hash: "2e0ef206"
+source_hash: "465e4a34"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ $\beta$, $x^4 - 10x^2 + 1$ polinomunun bir kökü olsun. $\beta^2$ için çözer
 example (n : ℕ) : ¬ (3 ∣ 2 ^ n) := by
   sorry
 ```
+:::
+
+::: lean exr:rcc-lean-power-of-two
 :::
 
 ::: exercise exr:rcc-phi-power-two {level=3}

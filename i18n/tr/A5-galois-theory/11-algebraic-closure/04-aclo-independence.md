@@ -1,7 +1,7 @@
 ---
 title: Cebirsel bağımsızlık
 source: content/A5-galois-theory/11-algebraic-closure/04-aclo-independence.md
-source_hash: "3f1f3603"
+source_hash: "aedc1bff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $e$ sayısı aşkındır, $e^2$ de öyledir. Ama ikisi $y = x^2$ denklemiyle bir
 
 ::: definition def:aclo-independent (Cebirsel bağımsız elemanlar)
 $L/K$ bir genişleme olsun. $f(t_1, \dots, t_n) = 0$ koşulunu sağlayan tek $f \in K[x_1, \dots, x_n]$ polinomu $f = 0$ ise $t_1, \dots, t_n \in L$ elemanlarına $K$ üzerinde **cebirsel bağımsız** (algebraically independent) denir. Aksi hâlde cebirsel bağımlıdır. $S \subseteq L$ alt kümesi, $S$'nin farklı elemanlarından oluşan her sonlu liste cebirsel bağımsız ise cebirsel bağımsızdır.
+:::
+
+::: lean def:aclo-independent
 :::
 
 Eşdeğer olarak, $x_i \mapsto t_i$ ile tanımlanan $K[x_1, \dots, x_n] \to L$ homomorfizması birebirdir. O zaman bu, $K[t_1, \dots, t_n]$ üzerine bir izomorfizmadır ve kesirler cisimlerinin şu izomorfizmasına genişler:
@@ -40,6 +43,9 @@ $t$, $K(S)$ üzerinde cebirsel olsun; sıfırdan farklı bir $h \in K(S)[x]$ iç
 Tersine, sıfırdan farklı bir $f$ ve birbirinden farklı $s_i \in S$ için $f(s_1, \dots, s_m, t) = 0$ olsun. $f = \sum_j g_j(x_1, \dots, x_m)\,x^j$ yazın; burada en az bir $g_j$ sıfırdan farklıdır. $S$ bağımsız olduğundan bu $g_j$ için $g_j(s_1, \dots, s_m) \neq 0$ olur. Dolayısıyla $h = \sum_j g_j(s_1, \dots, s_m)\,x^j$, $K(S)[x]$ içinde sıfırdan farklı bir polinomdur ve $h(t) = 0$ olur. Yani $t$, $K(S)$ üzerinde cebirseldir.
 :::
 
+::: lean lem:aclo-adjoin
+:::
+
 Lemma, her seferinde tek bir elemanla çalışan bir test verir. $x$, $x^2$ listesi ikinci adımda başarısız olur, çünkü $x^2$, $\mathbb{Q}(x)$ üzerinde cebirseldir. @ex:aclo-independent içindeki $x$, $\sqrt{x^2 + y^2}$ listesi testi geçer: $\sqrt{x^2 + y^2}$, $\mathbb{Q}(x)$ üzerinde aşkındır, çünkü aksi hâlde $y$, $\mathbb{Q}(x)$ üzerinde cebirsel olurdu.
 
 ## Değişim lemması
@@ -54,6 +60,9 @@ $S \subseteq L$ olsun, $s \in S$ olsun ve $S' = S \setminus \{s\}$ olsun. $t \in
 $t$, $K(S') (s)$ üzerinde cebirsel olduğundan, katsayıları $K(S')$ içinde olan ve $F(s, t) = 0$ koşulunu sağlayan sıfırdan farklı bir $F(y, x)$ polinomu vardır. $s$'nin rasyonel fonksiyonu olan katsayıların paydalarını temizleyin; böylece $F$, $K(S')$ üzerinde $y$ ve $x$ içinde bir polinom olur. Şunu yazın:
 $$ F(y, x) = \sum_i h_i(x)\,y^i , \qquad h_i \in K(S')[x] . $$
 $F$ içinde $y$ bulunmasaydı $F = h_0(x)$, $K(S')$ üzerinde sıfırdan farklı bir polinom olurdu ve $h_0(t) = 0$ olurdu; $t$ da $K(S')$ üzerinde cebirsel olurdu. Demek ki $i \geq 1$ olan bir $h_i$ sıfırdan farklıdır. $t$, $K(S')$ üzerinde aşkın olduğundan $h_i(t) \neq 0$ olur. Böylece $F(y, t)$, $K(S' \cup \{t\})$ üzerinde $y$ içinde sıfırdan farklı bir polinomdur ve $y = s$ için sıfırlanır.
+:::
+
+::: lean prop:aclo-exchange
 :::
 
 @fig:aclo-exchange içindeki resim, işe yarayan bir değişimi ve yaramayan bir değişimi gösterir.

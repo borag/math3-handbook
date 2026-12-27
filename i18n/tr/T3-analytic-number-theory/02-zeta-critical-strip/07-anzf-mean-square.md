@@ -1,7 +1,7 @@
 ---
 title: "Kritik doğrunun sağında ortalama değerler"
 source: content/T3-analytic-number-theory/02-zeta-critical-strip/07-anzf-mean-square.md
-source_hash: "2a16abec"
+source_hash: "c241374f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $$ \lim_{T \to \infty} \frac1T \int_1^T |F(t)|^2 \, dt = \sum_{n = 1}^\infty |a_
 :::
 
 ::: proof
-$F(t) \overline{F(t)} = \sum_{m, n} a_m \overline{a_n} (mn)^{-\sigma} \big( \frac nm \big)^{it}$ çift serisi mutlak ve $t$'ye göre düzgün yakınsar, dolayısıyla onu terim terim integralleyebiliriz. $m = n$ için dalganın ortalaması $1$'e yakınsar. $m \neq n$ için $(\frac nm)^{it}$'nin integrali en çok $\frac{2}{|\log(n/m)|}$'dir, dolayısıyla ortalama $0$'a yakınsar. Bütün ortalamalar mutlak değerce en çok $1$'dir. $T$ değişkenindeki M-testi gereğince limit terim terim alınabilir.
+$F(t) \overline{F(t)} = \sum_{m, n} a_m \overline{a_n} (mn)^{-\sigma} \big( \frac nm \big)^{it}$ çift serisi mutlak ve $t$'ye göre düzgün yakınsar, dolayısıyla onu terim terim integralleyebiliriz. $m = n$ için dalganın ortalaması $1$'e yakınsar. $m \neq n$ için $(\frac nm)^{it}$'nin integrali mutlak değerce en çok $\frac{2}{|\log(n/m)|}$'dir, dolayısıyla ortalama $0$'a yakınsar. Bütün ortalamalar mutlak değerce en çok $1$'dir. $T$ değişkenindeki M-testi gereğince limit terim terim alınabilir.
 :::
 
 Bu, birinci satırı ve bütün $\sigma > 1$'leri ispatlar. $\sigma \le 1$ için seri mutlak yakınsamaz. Bunun yerine @lem:anzf-approximation içindeki sonlu toplamı alır ve $m \neq n$ olan terimleri hesaba katarız.
@@ -49,7 +49,7 @@ $$ \lim_{T \to \infty} \frac1T \int_1^T |\zeta(\sigma + it)|^2 \, dt = \zeta(2\s
 ::: proof
 $\frac12 < \sigma \le 1$ olsun. Bütün sabitler $\sigma$'ya bağlı olabilir. $T \ge 2$ için $[T, 2T]$ üzerindeki integrali hesaplar, sonra böyle aralıkları toplarız.
 
-*Bir aralık.* $T \le t \le 2T$ için @lem:anzf-approximation lemmasını $x = T$ ile kullanın. $\frac{T^{1 - s}}{s - 1}$ teriminin büyüklüğü en çok $\frac{T^{1 - \sigma}}{T}$'dir. Demek ki $P(t) = \sum_{n \le T} n^{-\sigma - it}$ ve $E(t) = O(T^{-\sigma})$ ile $\zeta(\sigma + it) = P(t) + E(t)$'dir. $|P|^2 = P \overline{P}$ çarpımını açın ve integralleyin. $m = n$ olan terimler $T \sum_{n \le T} n^{-2\sigma} = T \zeta(2\sigma) + O(T^{2 - 2\sigma})$ verir. $m \neq n$ olan terimler en çok $4 D(T)$ verir, çünkü $(\frac nm)^{it}$'nin her integrali $m < n$ için en çok $\frac{2}{\log(n/m)}$'dir. @lem:anzf-off-diagonal ve $2 - 2\sigma < 1$ gereğince
+*Bir aralık.* $T \le t \le 2T$ için @lem:anzf-approximation lemmasını $x = T$ ile kullanın. $\frac{T^{1 - s}}{s - 1}$ teriminin büyüklüğü en çok $\frac{T^{1 - \sigma}}{T}$'dir. Demek ki $P(t) = \sum_{n \le T} n^{-\sigma - it}$ ve $E(t) = O(T^{-\sigma})$ ile $\zeta(\sigma + it) = P(t) + E(t)$'dir. $|P|^2 = P \overline{P}$ çarpımını açın ve integralleyin. $m = n$ olan terimler $T \sum_{n \le T} n^{-2\sigma} = T \zeta(2\sigma) + O(T^{2 - 2\sigma})$ verir. $m \neq n$ olan terimler mutlak değerce en çok $4 D(T)$ verir, çünkü $(\frac nm)^{it}$'nin her integrali $m < n$ için mutlak değerce en çok $\frac{2}{\log(n/m)}$'dir. @lem:anzf-off-diagonal ve $2 - 2\sigma < 1$ gereğince
 $$ \int_T^{2T} |P(t)|^2 \, dt = T \zeta(2\sigma) + O\big( T^{2 - 2\sigma} \log^2 T \big) = T \zeta(2\sigma) + o(T) . $$
 Üstelik $\int_T^{2T} |E|^2 = O(T^{1 - 2\sigma})$'dır. Cauchy ve Schwarz eşitsizliği gereğince karışık terimler en çok $2 \big( \int |P|^2 \int |E|^2 \big)^{1/2} = O(T^{1 - \sigma})$'dır. Demek ki $\int_T^{2T} |\zeta(\sigma + it)|^2 \, dt = T \zeta(2\sigma) + o(T)$'dir.
 

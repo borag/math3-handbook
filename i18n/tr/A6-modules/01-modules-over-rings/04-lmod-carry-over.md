@@ -1,7 +1,7 @@
 ---
 title: A4'ten ne taşınır
 source: content/A6-modules/01-modules-over-rings/04-lmod-carry-over.md
-source_hash: "b7607ec8"
+source_hash: "ab50fa76"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Bir $S$ alt kümesinin gerdiği alt modül, $r_i \in R$ ve $s_i \in S$ olmak üz
 
 $M$ sonlu olduğunda ve halka, $M$ üzerinde etki eden birkaç üreteçle verildiğinde, germe, bir kümeyi toplamlar ve üreteçler altında kapatarak hesaplanabilir. Bunu sırayla her eleman için yapmak bütün alt modülleri listeler.
 
-::: algorithm alg:lmod-submodules (Sonlu bir modülün alt modülleri)
+::: algorithm alg:lmod-submodules (Sonlu bir modülün alt modülleri) {lean="none: this library has only one step of the algorithm"}
 Girdi: sonlu bir $M$ değişmeli grubu ve $M$'nin, halkanın etkisini üreten $g_1, \dots, g_s$ dönüşümleri. Çıktı: $M$'nin alt modüllerinin listesi.
 
 1. Listeye sıfır alt modülle başlayın.

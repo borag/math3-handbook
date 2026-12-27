@@ -1,7 +1,7 @@
 ---
 title: "Bloklar"
 source: content/A8-representations-of-finite-groups/11-modular-representations/07-modr-blocks.md
-source_hash: "ac7b9439"
+source_hash: "22444d16"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Merkezî bir $f \ne 0$ idempotenti, sıfırdan farklı iki ortogonal merkezî id
 
 ::: definition def:modr-block (Blok)
 $B_i = k[G]f_i$ iki yanlı idealine, $k[G]$ için, $f_i$'ye karşılık gelen **grup cebirinin bloğu** (block of a group algebra) denir. O zaman halkalar olarak $k[G] = B_1 \times \dots \times B_s$'dir.
+:::
+
+::: lean def:modr-block
 :::
 
 Bir $M$ modülü $f_1M \oplus \dots \oplus f_sM$'dir, dolayısıyla ayrışmaz bir modül tek bir bloktadır: bir $f_i$ onun üzerinde $1$, ötekiler $0$ olarak etki eder. O zaman $f_i$, bütün bileşim çarpanları üzerinde $1$ olarak etki eder. Demek ki her $P_j$ ve çarpanları tek bir bloktadır ve $C$ blok köşegendir.

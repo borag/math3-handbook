@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/T5-local-fields/04-complete-dvrs/exercises.md
-source_hash: "27ce55ea"
+source_hash: "34674f24"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -102,6 +102,9 @@ $K$'nin hangi verilerine gereksiniminiz var? $\mathbb{Q}_p$'lerin satırlarını
 
 ::: exercise exr:lcdv-lean-dvr {level=2 lean=true}
 Mathlib ile Lean'de, sıfırdan farklı her `x : ℤ_[p]`'nin bir `u` birimiyle `u * p ^ n` biçiminde olduğunu ispatlayın ve `ℤ_[p]`'nin bir ayrık değerleme halkası olduğu sonucuna varın. `PadicInt.unitCoeff_spec` ve `IsDiscreteValuationRing.ofHasUnitMulPowIrreducibleFactorization` kullanın.
+:::
+
+::: lean exr:lcdv-lean-dvr
 :::
 
 ## Konuşalım

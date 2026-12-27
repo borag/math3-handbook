@@ -1,7 +1,7 @@
 ---
 title: "Evrensel özellik"
 source: content/A10-homological-algebra/13-total-derived-functors/02-tdrf-universal.md
-source_hash: "aa395457"
+source_hash: "b959d401"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\mathcal{A}$ bir Abel kategorisi, $\mathcal{K}$ de $\mathsf{K}(\mathcal{A})$, $
 $F$'nin sağdan bir **toplam türetilmiş funktör**ü (total derived functor), şu türden bir $\eta\colon F \to \mathbf{R}F \circ Q$ doğal dönüşümü olan bir $\mathbf{R}F\colon \mathcal{D} \to \mathcal{T}$ funktörüdür. Her $G\colon \mathcal{D} \to \mathcal{T}$ funktörü ve her doğal $\theta\colon F \to G \circ Q$ için
 $$ \theta_A = \bar\theta_A \circ \eta_A \quad \text{şu nesnelerin her biri için: } A . $$ {#eq:tdrf-universal}
 olan yalnız bir doğal $\bar\theta\colon \mathbf{R}F \to G$ vardır. Soldan bir toplam türetilmiş funktör, $\varepsilon\colon \mathbf{L}F \circ Q \to F$ ile birlikte, her $G \circ Q \to F$'nin $\varepsilon$ üzerinden yalnız bir biçimde çarpanlara ayrıldığı bir $\mathbf{L}F$ funktörüdür.
+:::
+
+::: lean def:tdrf-right
 :::
 
 ::: figure fig:tdrf-universal {fig=a10-tdrf-universal width=0.9}
@@ -33,7 +36,7 @@ $\mathcal{L}$, $\mathcal{K}$'nin nesnelerinin izomorfizmalar, kaydırmalar ve ü
 Soldan ise kuazi izomorfizmalar $L \to A$'dır.
 :::
 
-::: theorem thm:tdrf-existence (Türetilmiş funktörlerin varlığı)
+::: theorem thm:tdrf-existence (Türetilmiş funktörlerin varlığı) {lean="none: this library has the statement only for injective objects, not for an adapted class"}
 $\mathcal{L}$, $F$'ye sağdan uyarlanmış bir sınıf olsun.
 
 1. $\mathbf{R}F$ vardır, üçgenlenmiş bir funktördür ve $L \in \mathcal{L}$ için $\eta_L$ bir izomorfizmadır.

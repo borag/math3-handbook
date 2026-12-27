@@ -1,7 +1,7 @@
 ---
 title: "Witt polinomları"
 source: content/T5-local-fields/09-witt-vectors/02-lwit-polynomials.md
-source_hash: "70a5b637"
+source_hash: "c13d05e2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -9,6 +9,9 @@ reviewed_by: ""
 ::: definition def:lwit-witt-polynomial (Witt polinomu)
 $n \geq 0$ için, $p$ asalına ait $n$-inci **Witt polinomu** (Witt polynomial) şudur:
 $$ w_n(X_0, \dots, X_n) = \sum_{i = 0}^{n} p^iX_i^{p^{n - i}} . $$ {#eq:lwit-witt-polynomial}
+:::
+
+::: lean def:lwit-witt-polynomial
 :::
 
 İlkleri $w_0 = X_0$, $w_1 = X_0^p + pX_1$ ve $w_2 = X_0^{p^2} + pX_1^p + p^2X_2$'dir. $n \geq 1$ için şu geçerlidir:
@@ -24,6 +27,9 @@ $R$ bir halka ve $J$, $R$'nin $p \in J$ olan bir ideali olsun. $m \geq 1$ ve $x,
 $n = 1$'i ele almak yeterlidir. $z \in J^m$ ile $x = y + z$ yazın. O zaman şu geçerlidir:
 $$ x^p - y^p = \sum_{i = 1}^{p - 1} \binom pi y^{p - i}z^i + z^p . $$
 Toplamdaki binom katsayıları $p \in J$'ye bölünür ve $z^i \in J^m$'dir. Demek ki bu terimler $J^{m + 1}$'dedir. Son terim $J^{pm}$'dedir ve $pm \geq m + 1$'dir.
+:::
+
+::: lean lem:lwit-congruence
 :::
 
 Hangi $u_0, u_1, \ldots$ dizileri, $w_0, w_1, \ldots$ polinomlarının aynı bir $x_0, x_1, \ldots$ dizisindeki değerleridir? $p$'ye bölmemize izin varsa her dizi böyledir. Sıradaki lemma soruyu, bölmemize izin olmayan bir halkada cevaplar. Lemma Dwork'a aittir.
@@ -52,6 +58,9 @@ $$ p^nx_n = u_n - w_{n - 1}(x_0^p, \dots, x_{n - 1}^p) . $$
 $\Phi \in \mathbb{Z}[X, Y]$ olsun. Şunu sağlayan tam olarak bir $\Phi_n \in \mathbb{Z}[X_0, \dots, X_n, Y_0, \dots, Y_n]$, $n = 0, 1, 2, \ldots$, polinom dizisi vardır:
 $$ w_n(\Phi_0, \dots, \Phi_n) = \Phi\big(w_n(X_0, \dots, X_n), \, w_n(Y_0, \dots, Y_n)\big) \qquad \text{bütün değerler için: } n \geq 0 . $$ {#eq:lwit-integral}
 Aynısı, bir bilinmeyenli ya da ikiden çok bilinmeyenli $\Phi$ için de geçerlidir.
+:::
+
+::: lean thm:lwit-integral
 :::
 
 Rasyonel katsayılarla teorem aşikârdır: @eq:lwit-integral eşitliğini birbiri ardına $\Phi_n$ için çözer ve $p^n$'ye böleriz. İçerik, bölmelerin kalan bırakmamasıdır.

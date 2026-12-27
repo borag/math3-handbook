@@ -1,7 +1,7 @@
 ---
 title: "Sonlu toplamlar ve stokastik gradyanlar"
 source: content/C4-optimization/11-stochastic-gradient/01-sgd-finite-sums.md
-source_hash: "1df770ba"
+source_hash: "ea3da37e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ $\log(1 + e^{-m})$'nin türevi $-e^{-m}/(1 + e^{-m}) = -1/(1 + e^m)$'dir. Bunun 
 
 Bir terimin gradyanı, $a_i$'nin bir katı ile cezanın toplamıdır. Marjini büyük olan bir örnek $x$'i az hareket ettirir.
 
-::: proposition prop:sgd-logistic-convex (Lojistik regresyon dışbükey ve pürüzsüzdür)
+::: proposition prop:sgd-logistic-convex (Lojistik regresyon dışbükey ve pürüzsüzdür) {lean="none: the smoothness constant of the sum needs the largest eigenvalue of a matrix, which is long to link to smoothness in Lean"}
 @eq:sgd-logistic toplamının her $f_i$ terimi dışbükeydir ve $\lVert a_i \rVert^2/4 + \lambda$ sabitiyle L-pürüzsüzdür. $f$ toplamı, satırları $a_i$ olan $A$ matrisi için $L = \lambda_{\max}(A^{\mathsf T} A)/(4n) + \lambda$ ile L-pürüzsüzdür. $\lambda > 0$ olduğunda her $f_i$ ve $f$, $\lambda$ modülüyle kuvvetli dışbükeydir.
 :::
 

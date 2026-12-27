@@ -1,7 +1,7 @@
 ---
 title: "Clifford teorisi"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/04-mck-clifford.md
-source_hash: "0fb24c7d"
+source_hash: "3b99d76a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Kısım boyunca $N$, $G$'nin bir normal alt grubudur. Kısım 6.2'ye göre $G$, 
 ::: definition def:mck-inertia (Eylemsizlik grubu)
 $\theta \in \operatorname{Irr}(N)$ olsun. $\theta$'nın şu sabitleyenine **karakterin eylemsizlik grubu** (inertia group of a character) denir:
 $$ I_G(\theta) = \{g \in G : {}^g\theta = \theta\}. $$
+:::
+
+::: lean def:mck-inertia
 :::
 
 Eylemsizlik grubu bir alt gruptur ve $N$'yi içerir, çünkü $n \in N$ için ${}^n\theta = \theta$'dır. Yörünge-sabitleyen teoremi gereğince $\theta$'nın tam olarak $[G : I_G(\theta)]$ farklı eşleniği vardır.

@@ -1,7 +1,7 @@
 ---
 title: "Normalleşme ve kanoniklik"
 source: content/F7-type-theory/13-strength/02-tstr-canonicity.md
-source_hash: "f96a2935"
+source_hash: "5087dc13"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -70,6 +70,9 @@ Girdi: bir ortam ve kapalı bir $t : \mathrm{Nat}$ terimi. Çıktı: $t \equiv \
 3. Sonuç $\mathrm{Nat.zero}$ ise $\underline{k}$ çıktısını verin.
 4. Sonuç $\mathrm{Nat.succ}\,a$ ise $k := k + 1$ ve $t := a$ olsun, 2. adıma gidin.
 5. Aksi hâlde $k$ ve sonucu çıktı olarak verin. Başı bir özyineleyiciyse, onu engelleyen sabit, ana öncülünün başıdır.
+:::
+
+::: lean alg:tstr-canonical
 :::
 
 ```go file=examples/F7/tstr/canonical.go region=tstr-canonical

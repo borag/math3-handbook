@@ -1,12 +1,12 @@
 ---
 title: "Riemann hipotezinin verdiği"
 source: content/T3-analytic-number-theory/07-explicit-formula/08-anxf-riemann.md
-source_hash: "f83b6cc4"
+source_hash: "1443f606"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Bütün sıfırlar için $\beta_\rho = \frac12$ ise her dalganın büyüklüğü $\frac{\sqrt x}{|\rho|}$'dur. [[riemann-hypothesis|Riemann hipotezi]] ispatlanmış değildir. Ama değerinin ne olduğunu ispatlayabiliriz: asallar üzerine bir ifadeyle aynı şeydir.
+Bütün sıfırlar için $\beta_\rho = \frac12$ ise her dalganın büyüklüğü $\frac{\sqrt x}{|\rho|}$'dur. [[riemann-hypothesis|Riemann hipotezi]] ispatlanmış değildir. Ama değerinin ne olduğunu ispatlayabiliriz: asallar üzerine bir ifadeye denktir.
 
 ::: theorem thm:anxf-rh-error (Riemann hipotezi ve hata terimi)
 Aşağıdaki ifadeler birbirine denktir.
@@ -56,7 +56,7 @@ $10 \le x \le 10^6$ için @fig:anxf-oscillation içindeki oran $-0.956$ ile $0.7
 Logaritmik bir eksende $10 \le x \le 10^6$ için $\frac{\psi(x) - x}{\sqrt x}$ oranı. Kesikli doğrular $\pm \frac{1}{|\rho_1|} = \pm 0.0707$'dedir. Teorem gereğince eğri, iki yanda da, sonsuza kadar bu doğruların her komşuluğuna geri döner ya da onları aşar.
 :::
 
-Asalların sayısı için ikinci bir etki vardır. $\psi(x)$ toplamı asalların karelerini de sayar, $\pi(x)$ saymaz. Bu, $\pi(x)$'i $\operatorname{li}(x)$'e göre yaklaşık $\frac{\sqrt x}{\log x}$ kadar düşürür. $\log x$'e bölünen dalgalar aynı mertebededir, ama küçük $x$ için daha küçüktür. Bu yüzden bütün tablolarda $x = 8$'den itibaren $\pi(x) < \operatorname{li}(x)$'tir. Littlewood teoremi, $\pi(x) - \operatorname{li}(x)$'in de, istenildiği kadar büyük $x$'ler için $c \frac{\sqrt x}{\log x} \log\log\log x$'ten büyük, başkaları için ise bunun eksi işaretlisinden küçük olduğunu söyler. Demek ki işaret sonsuz kez değişir.
+Asalların sayısı için ikinci bir etki vardır. $\psi(x)$ toplamı asalların karelerini de sayar, $\pi(x)$ saymaz. Bu, $\pi(x)$'i $\operatorname{li}(x)$'e göre yaklaşık $\frac{\sqrt x}{\log x}$ kadar düşürür. $\log x$'e bölünen dalgalar aynı mertebededir, ama küçük $x$ için daha küçüktür. Bu yüzden bütün tablolarda $x = 8$'den itibaren $\pi(x) < \operatorname{li}(x)$'tir. Littlewood teoremi, $\pi(x) - \operatorname{li}(x)$'in de, istenildiği kadar büyük $x$'ler için $c \frac{\sqrt x}{\log x} \log\log\log x$'ten büyük, istenildiği kadar büyük başka $x$'ler için ise bunun eksi işaretlisinden küçük olduğunu söyler. Demek ki işaret sonsuz kez değişir.
 
 ## Aritmetik diziler
 

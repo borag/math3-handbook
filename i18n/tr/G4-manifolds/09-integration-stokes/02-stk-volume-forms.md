@@ -1,7 +1,7 @@
 ---
 title: Hacim formları ve sınır yönlendirmesi
 source: content/G4-manifolds/09-integration-stokes/02-stk-volume-forms.md
-source_hash: "6895f0a2"
+source_hash: "a7990868"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $S^2$ küresinin $\omega_p(v, w) = \det(p, v, w)$ alan formu (@eq:dfm-area-form)
 
 ::: definition def:stk-volume-form (Hacim formu)
 $n \ge 1$ boyutlu bir $M$ manifoldu üzerinde her $p$ noktasında $\mu_p \ne 0$ olan bir $\mu \in \Omega^n(M)$ $n$-formuna **hacim formu** (volume form) denir. Her $T_pM$ uzayının her pozitif tabanı için $\mu_p(v_1, \dots, v_n) > 0$ ise, $\mu$ formu $M$'nin bir yönlendirmesi için pozitiftir.
+:::
+
+::: lean def:stk-volume-form
 :::
 
 Bir haritada $\mu = f \, dx^1 \wedge \dots \wedge dx^n$ olur; burada $f = \mu(\partial_1, \dots, \partial_n)$ ve $f \ne 0$'dır. $S^2$ üzerinde alan formu, küresel koordinatlarda $\sin\varphi \, d\varphi \wedge d\theta$ biçimindedir (@eq:dfm-area-spherical) ve $\sin\varphi > 0$'dır. $\varphi_N$ haritasında ise $-4(1 + u^2 + v^2)^{-2} \, du \wedge dv$ biçimindedir (@eq:dfm-area-stereo). Dolayısıyla $(\varphi, \theta)$ küresel haritası dış yönlendirme için pozitiftir, $\varphi_N$ ise negatiftir.
@@ -36,6 +39,9 @@ $T^2$ simidi, açı haritalarının $d\theta \wedge d\varphi$ hacim formuna sahi
 $M$ ve $N$ aynı boyutlu yönlendirilmiş manifoldlar ve $F \colon M \to N$ yerel bir difeomorfizma olsun. Her $dF_p$, $T_pM$ uzayının pozitif tabanlarını $T_{F(p)}N$ uzayının pozitif tabanlarına götürüyorsa $F$'ye **yön koruyan** (orientation preserving) dönüşüm, pozitif tabanları negatif tabanlara götürüyorsa yönlendirmeyi tersine çeviren dönüşüm denir.
 :::
 
+::: lean def:stk-orientation-preserving
+:::
+
 $\mu$, $N$ üzerinde pozitif bir hacim formu ise geri çekmenin tanımı gereğince $F$ ancak ve ancak $F^*\mu$ formu $M$ üzerinde pozitif ise yönlendirmeyi korur. $\mathbb{R}^n$ içindeki açık kümeler arasındaki bir dönüşüm için bu, Jacobi determinantının işaretidir (@prop:dfm-top-pullback). Bir harita, $\mathbb{R}^n$'ye giden bir dönüşüm olarak ancak ve ancak yönlendirmeyi koruyorsa pozitiftir. $S^n$ küresinin antipodal dönüşümü, $n$ tek sayı ise dış yönlendirmeyi korur, $n$ çift sayı ise tersine çevirir. Bunu @sec:stk-orientation kısmında gördük.
 
 ## Yönlendirme çift örtüsü
@@ -44,6 +50,9 @@ Yönlendirilemeyen bir manifoldun, yönlendirilebilen iki yapraklı bir örtüs�
 
 ::: definition def:stk-orientation-cover (Yönlendirme çift örtüsü)
 $M$, $n \ge 1$ boyutlu bir manifold olsun. $p \in M$ ve $o$, $T_pM$ uzayının bir yönlendirmesi olmak üzere $(p, o)$ ikililerinin $\widetilde{M}$ kümesine, $\pi(p, o) = p$ dönüşümüyle birlikte, $M$'nin **yönlendirme çift örtüsü** (orientation double cover) denir. $M$'nin her $(U, x)$ haritası için, $o_x(p)$ koordinat tabanının sınıfı olmak üzere $U^\pm = \{(p, \pm o_x(p)) : p \in U\}$ kümeleri, $\widetilde{M}$ üzerindeki $x \circ \pi$ haritalarının tanım kümeleridir.
+:::
+
+::: lean def:stk-orientation-cover
 :::
 
 ::: proposition prop:stk-double-cover (Yönlendirme çift örtüsü) {lean="none: this library has the orientation double cover as a set, but not its smooth structure"}

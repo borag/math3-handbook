@@ -1,7 +1,7 @@
 ---
 title: "Zincir kompleksleri"
 source: content/G5-algebraic-topology/06-singular-homology/02-shom-chain-complex.md
-source_hash: "78bddde5"
+source_hash: "b87ad68f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Zincir homotopisi, $C$'den $D$'ye giden zincir dönüşümleri üzerinde bir den
 
 $C$, $C_n = \mathbb{Z}^{c_n}$ olan ve $n < 0$ ve $n > N$ için $c_n = 0$ olan bir kompleks olsun. O zaman her $\partial_n$, $c_{n-1}$ satırı ve $c_n$ sütunu olan bir $D_n$ tam sayı matrisiyle çarpmadır. $r_n$ rankı, $\mathbb{Q}$ üzerindeki ranktır. @thm:fab-smith gereğince $U$ ve $V$ unimodüler matrisleri vardır, öyle ki $U D_n V$ Smith biçimindedir: köşegen elemanları, pozitif olan $d_1 \mid d_2 \mid \cdots \mid d_{r_n}$ ve onlardan sonra sıfırlardır. Bu $d_i$'ler $D_n$'nin değişmez çarpanlarıdır ve $U D_n V$'nin rankı $D_n$ ile aynı $r_n$ sayısıdır. A4 aynı biçimi her esas ideal bölgesi üzerindeki matrisler için ispatlar (@thm:snf-smith). A4'ün vaadi buydu: Smith normal biçimi homolojiyi hesaplar.
 
-::: theorem thm:shom-snf-homology (Smith normal biçimiyle homoloji)
+::: theorem thm:shom-snf-homology (Smith normal biçimiyle homoloji) {lean="none: Mathlib has the Smith normal form, but not the homology of a chain complex of free groups by it"}
 $C$, $C_n = \mathbb{Z}^{c_n}$ olan bir zincir kompleksi olsun ve $\partial_n$'nin rankı $r_n$ olsun. $d_1, \ldots, d_{r_{n+1}}$, $\partial_{n+1}$'in pozitif değişmez çarpanları olsun. O zaman
 $$ H_n(C) \cong \mathbb{Z}^{c_n - r_n - r_{n+1}} \oplus \mathbb{Z}/d_1 \oplus \cdots \oplus \mathbb{Z}/d_{r_{n+1}} . $$ {#eq:shom-snf-homology}
 :::

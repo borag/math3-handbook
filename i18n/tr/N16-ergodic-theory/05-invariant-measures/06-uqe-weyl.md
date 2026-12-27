@@ -1,7 +1,7 @@
 ---
 title: "Weyl'in polinomlar üzerine teoremi"
 source: content/N16-ergodic-theory/05-invariant-measures/06-uqe-weyl.md
-source_hash: "51e5a5f7"
+source_hash: "dbf123e2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Demek ki $2^{n^2}$ sayıları arasında $1$ basamağının limit oranı $\log_{1
 
 ## Kareler ne kadar eşit dağılır?
 
-$u_1, \dots, u_N$'nin $D_N^*$ yıldız sapması, noktalardan $[0, t)$ aralığında olanların oranı ile $t$ uzunluğu arasındaki farkın bütün $t$'ler üzerinden en küçük üst sınırıdır (@eq:erg-discrepancy). Bir dizi, ancak ve ancak $D_N^* \to 0$ ise eşit dağılımlıdır.
+$u_1, \dots, u_N$'nin $D_N^*$ yıldız sapması, noktalardan $[0, t)$ aralığında olanların oranı ile $t$ uzunluğu arasındaki mutlak farkın bütün $t$'ler üzerinden en küçük üst sınırıdır (@eq:erg-discrepancy). Bir dizi, ancak ve ancak $D_N^* \to 0$ ise eşit dağılımlıdır.
 
 | $N$ | $100$ | $1000$ | $10^4$ | $10^5$ |
 | --- | --- | --- | --- | --- |

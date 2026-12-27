@@ -1,14 +1,14 @@
 ---
 title: "Birim kökler"
 source: content/T5-local-fields/06-unramified-ramified/08-lunr-cyclotomic.md
-source_hash: "c66f184b"
+source_hash: "702ca6d1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Mertebesi $p$ ile aralarında asal olan birim kökler dallanmamış genişlemeler verir. Mertebesi $p$'nin bir kuvveti olan birim kökler karşıt durumu verir.
 
-::: theorem thm:lunr-cyclotomic (Mertebesi $p$'nin bir kuvveti olan birim kökler)
+::: theorem thm:lunr-cyclotomic (Mertebesi $p$'nin bir kuvveti olan birim kökler) {lean="none: this library has only one step of the proof, the shifted cyclotomic polynomial"}
 $p$ bir asal, $n \geq 1$ ve $\zeta \in \bar{\mathbb{Q}}_p$, mertebesi $p^n$ olan bir birim kök olsun. $L = \mathbb{Q}_p(\zeta)$ olsun.
 
 1. $L/\mathbb{Q}_p$, $\varphi(p^n) = p^{n - 1}(p - 1)$ dereceli tam dallanan bir genişlemedir.

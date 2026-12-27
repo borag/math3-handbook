@@ -1,7 +1,7 @@
 ---
 title: "Bilgisayarla Kan genişlemeleri"
 source: content/F6-category-theory/11-kan-extensions/07-kan-compute.md
-source_hash: "3a2be990"
+source_hash: "7680a87c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $K \colon \mathcal{C} \to \mathcal{D}$ sonlu kategoriler arasında bir funktör,
 5. morfizmaların bileşkesini $\mathcal{C}$'deki gibi alın ve kategoriyi döndürün
 :::
 
+::: lean alg:kan-comma
+:::
+
 $(d \downarrow K)$ için nesneler $a \colon d \to K(c)$'yi kullanır ve 4. satırdaki test $K(h) \circ a_i = a_j$'dir.
 
 Nesneler $O(|\mathcal{C}_0| \, |\mathcal{D}_1|)$ adım, morfizmalar da virgül kategorisinin $n$ nesnesi için $O(n^2 \, |\mathcal{C}_1|)$ adım alır.
@@ -35,6 +38,9 @@ Nesneler $O(|\mathcal{C}_0| \, |\mathcal{D}_1|)$ adım, morfizmalar da virgül k
 4. $\mathcal{D}$'nin her $g \colon d \to e$ morfizması için:
 5. | $L(g)[(c, a), x] = [(c, g \circ a), x]$ yazın
 6. $\eta_c(x) = [(c, 1_{K(c)}), x]$ olsun ve $(L, \eta)$'yı döndürün
+:::
+
+::: lean alg:kan-lan
 :::
 
 ```go file=examples/F6/kan/kan.go region=lan
@@ -63,6 +69,9 @@ Algoritmanın 5. satırı iyi tanımlıdır: $(K \downarrow d)$'de $(c, a)$'dan 
 3. $\mathcal{D}$'nin her $g \colon d \to e$ morfizması ve her $t \in R(d)$ ailesi için:
 4. | $R(g)(t)$, $(e \downarrow K)$'nin her $(c, a)$ nesnesindeki bileşeni $t_{(c, a \circ g)}$ olan aile olsun
 5. $\varepsilon_c(t) = t_{(c, 1_{K(c)})}$ olsun ve $(R, \varepsilon)$'u döndürün
+:::
+
+::: lean alg:kan-ran
 :::
 
 `Nats` fonksiyonu, sonlu kümelere giden iki funktör arasındaki doğal dönüşümleri, bütün fonksiyon aileleri üzerinde bir aramayla listeler. `IsLan` bununla, verilen bir $S$ funktörü için, @eq:kan-left içindeki gibi, $\beta \mapsto \beta K \circ \eta$'nın birebir örten olduğunu kontrol eder. `IsRan` fonksiyonu dual $\beta \mapsto \varepsilon \circ \beta K$ fonksiyonunu kontrol eder. Arama $|S(d)|^{|L(d)|}$ gibi büyür, dolayısıyla testler en çok $3$ elemanlı kümeler kullanır.

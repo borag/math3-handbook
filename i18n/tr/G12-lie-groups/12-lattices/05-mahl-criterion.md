@@ -1,7 +1,7 @@
 ---
 title: "Mahler ölçütü"
 source: content/G12-lie-groups/12-lattices/05-mahl-criterion.md
-source_hash: "0061341f"
+source_hash: "bf8bf221"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Son iki kısımda grup verilmişti ve bölüm uzayını inceledik. Şimdi bölü
 
 ::: definition def:mahl-space-of-lattices (Kafeslerin uzayı)
 [[space-of-lattices|**Unimodüler kafeslerin uzayı**]] (space of unimodular lattices) $X_n = SL(n, \mathbb{R})/SL(n, \mathbb{Z})$'dir. $g\,SL(n, \mathbb{Z})$ noktası $g\mathbb{Z}^n$ kafesidir. $\Lambda \in X_n$ için $\ell(\Lambda)$, $\Lambda$'nın sıfırdan farklı en kısa bir vektörünün uzunluğu olsun.
+:::
+
+::: lean def:mahl-space-of-lattices
 :::
 
 *Unimodüler* sözcüğü burada eş hacmin $1$ olduğu anlamına gelir. Topoloji bölüm uzayınınkidir: $\Lambda_k \to \Lambda$ ancak ve ancak $\Lambda_k$'lerin, $\Lambda$'nın bir tabanına yakınsayan tabanları varsa geçerlidir. Bu, @thm:gsub-quotient teoreminin yerel kesitlerinden çıkar. @thm:mahl-finite-volume gereğince $X_n$ uzayının tek bir $SL(n, \mathbb{R})$-değişmez olasılık ölçüsü vardır. Onu $\lambda_1$ ile gösteriyoruz. *Rastgele bir kafes*, $X_n$'nin, dağılımı bu olan rastgele bir noktasıdır.

@@ -1,7 +1,7 @@
 ---
 title: "Kesmeler ve kalpler"
 source: content/A10-homological-algebra/12-derived-categories/07-dcat-t-structures.md
-source_hash: "a4978d8b"
+source_hash: "b0bdac2a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $\mathcal{A}$ kategorisi, kohomolojisi $0$ derecesinde olan kompleksler olarak $
 3. Her $X$ nesnesi, $A$, $\mathcal{T}^{\le 0}$'da, $B$ de $\mathcal{T}^{\ge 1}$'de olmak üzere, seçkin bir $A \to X \to B \to A[1]$ üçgeninde bulunur.
 
 $\mathcal{T}^{\ge 0} = \mathcal{T}^{\ge 1}[1]$ yazarız. $\mathcal{T}^{\le 0} \cap \mathcal{T}^{\ge 0}$'a **t-yapısının kalbi** (heart of a t-structure) denir.
+:::
+
+::: lean def:dcat-t-structure
 :::
 
 $\mathsf{D}(\mathcal{A})$'da, $i > 0$ için $H^i = 0$ olan kompleksleri ve $i < 1$ için $H^i = 0$ olanları alın. Bu, *standart t-yapısıdır* (@exr:dcat-standard). 3\. özellikteki üçgen @eq:dcat-truncation kesme üçgenidir ve kalp, @thm:dcat-embedding gereğince $\mathcal{A}$'dır.

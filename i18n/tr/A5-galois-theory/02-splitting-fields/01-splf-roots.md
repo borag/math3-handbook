@@ -1,7 +1,7 @@
 ---
 title: Kökler nerede?
 source: content/A5-galois-theory/02-splitting-fields/01-splf-roots.md
-source_hash: "cb05d721"
+source_hash: "4712656c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ f = c\,(x - \alpha_1)(x - \alpha_2) \cdots (x - \alpha_n) $$
 olacak biçimde $c \in K$ ve $\alpha_1, \dots, \alpha_n \in L$ varsa $f$, $L$ üzerinde **parçalanır** (splits) denir. $L$ üzerinde parçalanan bir polinoma $L$ üzerinde parçalanan polinom denir.
 :::
 
+::: lean def:splf-splits
+:::
+
 $\alpha_i$'lerin birbirinden farklı olması gerekmez ve $c$, $f$'nin baş katsayısıdır. $f$, $L$ üzerinde parçalanıyorsa $\alpha_1, \dots, \alpha_n$ onun $L$ içindeki ve her daha büyük cisimdeki bütün kökleridir. Daha büyük bir cisimdeki bir $\beta$ kökü $c\prod(\beta - \alpha_i) = 0$ verir, yani $\beta$, $\alpha_i$'lerden biridir. Çarpan teoremine (A4, @prop:pring-factor-theorem) göre $f$, $L$ üzerinde ancak ve ancak $L$ içinde katlılıklarıyla sayıldığında $n$ kökü varsa parçalanır.
 
 ::: proposition prop:splf-split-factors (Parçalanma ve çarpanlar)
@@ -28,6 +31,9 @@ $L/K$ bir genişleme olsun ve $f = gh$ olsun. Burada $g, h \in K[x]$ polinomlar�
 
 ::: proof
 $g$ ve $h$ parçalanıyorsa, çarpanlara ayrılışları çarpılınca $f$'nin bir çarpanlara ayrılışı elde edilir. Tersine, $f$ @def:splf-splits içindeki gibi parçalansın. $L[x]$ halkası bir esas ideal bölgesidir, bu yüzden içinde tek türlü çarpanlama vardır (A4, @thm:ufd-pid-ufd) ve $f$'nin $L[x]$ içindeki indirgenemez çarpanları $x - \alpha_i$'lerdir. Böylece $f$'nin $L[x]$ içindeki her çarpanı, özellikle $g$ ve $h$, bunlardan bazılarının çarpımının bir sabitle çarpılmış hâlidir.
+:::
+
+::: lean prop:splf-split-factors
 :::
 
 ## 2'nin küpkökleri

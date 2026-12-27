@@ -1,7 +1,7 @@
 ---
 title: "Projektif uzaylar ve Grassmann şemaları"
 source: content/G13-schemes/12-functor-of-points/04-fop-grassmannian.md
-source_hash: "93c6bd07"
+source_hash: "f092489f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bir $K$ cismi üzerinde $(a_0 : \dots : a_n)$ noktası, $K$'ye giden $q(v) = \su
 
 ::: definition def:fop-grassmannian (Grassmann funktörü)
 $0 \le r \le n$ olsun. $T$'nin, üzerlerinde $\mathcal{W}|_V$ rankı $r$ olan serbest bir demet ve serbest bir $\mathcal{W}'$ alt modülü ile $\mathcal{O}_V^n = \mathcal{W}|_V \oplus \mathcal{W}'$ olan $V$ kümelerinden oluşan bir açık örtüsü varsa, bir $\mathcal{W} \subseteq \mathcal{O}_T^n$ alt modülü *yerel olarak, rankı* $r$ *olan bir direkt toplam terimidir*. $\operatorname{Gr}(r, n)(T)$ bu alt modüllerin kümesi olsun. Bir $g : T' \to T$ morfizması $\mathcal{W}$'yi $g^\ast\mathcal{W}$'ye gönderir. Bu funktörü temsil eden $\operatorname{Gr}(r, n)$ şemasına **Grassmann şeması** (Grassmannian scheme) denir. Bu şema @thm:fop-grassmannian gereğince vardır.
+:::
+
+::: lean def:fop-grassmannian
 :::
 
 Geri çekme direkt toplam sayesinde tanımlıdır: $g^\ast\mathcal{O}_T^n = \mathcal{O}_{T'}^n$ geri çekmelerin direkt toplamıdır, dolayısıyla $g^\ast\mathcal{W}$ yine bir alt modüldür. $\mathcal{O}_T^n/\mathcal{W}$'nin rankı $n - r$ olan yerel serbest bir demet olmasını istemek yeter. O zaman bölüm dönüşümü yerel olarak parçalanır ve $\mathcal{W}$ yerel olarak bir direkt toplam terimidir, dolayısıyla o da yerel serbesttir (@prop:flt-projective). Bir $K$ cismi için $K$ değerli noktalar, G7'deki gibi (@def:grsm-variety), $K^n$'nin $r$ boyutlu alt uzaylarıdır.

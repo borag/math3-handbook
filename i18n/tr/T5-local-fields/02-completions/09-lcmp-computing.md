@@ -1,7 +1,7 @@
 ---
 title: "Belli bir duyarlıkla hesaplamak"
 source: content/T5-local-fields/02-completions/09-lcmp-computing.md
-source_hash: "9a743823"
+source_hash: "d3eca9cf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -66,6 +66,9 @@ $uw \equiv 1 \pmod{\pi^n}$ ise $w' = w(2 - uw)$, $uw' \equiv 1 \pmod{\pi^{2n}}$ 
 
 ::: proof
 $\lvert h \rvert \leq \lvert \pi \rvert^n$ olmak üzere $uw = 1 + h$ olsun. O zaman $uw' = (1 + h)(1 - h) = 1 - h^2$ ve $\lvert h^2 \rvert \leq \lvert \pi \rvert^{2n}$ olur. 3. adımdaki $\pi^n$ modülünde indirgeme, $uw$'yi yalnızca $\pi^n$'nin bir katı kadar değiştirir. $r$ turdan sonra $n = \min(2^r, N)$'dir.
+:::
+
+::: lean prop:lcmp-inverse
 :::
 
 ```go file=examples/T5/completion/completion.go region=inverse

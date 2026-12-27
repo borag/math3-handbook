@@ -1,7 +1,7 @@
 ---
 title: "İndüklenmiş temsiller"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/02-indr-induced.md
-source_hash: "333267a2"
+source_hash: "772762ed"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ $h \in H$ olmak üzere $g_i$'nin yerine $g_ih$ koyarsak terim değişmez, çünk
 $\psi$, $H$ üzerinde bir sınıf fonksiyonu olsun; $\psi^{\circ}$ de $G$ üzerinde, $H$'de $\psi$'ye, $H$'nin dışında $0$'a eşit olan fonksiyon olsun. İndüklenmiş sınıf fonksiyonu şudur:
 $$ \operatorname{Ind}_H^G \psi(g) = \frac{1}{|H|}\sum_{x \in G}\psi^{\circ}(x^{-1}gx). $$
 $\psi$, $H$'nin bir karakteri ise $\operatorname{Ind}_H^G\psi$'ye **indüklenmiş karakter** (induced character) denir.
+:::
+
+::: lean def:indr-induced-character
 :::
 
 ::: theorem thm:indr-induced-character (İndüklenmiş bir temsilin karakteri) {lean="none: Mathlib has induced representations but not the formula for their characters, and the proof is left to a later pass"}

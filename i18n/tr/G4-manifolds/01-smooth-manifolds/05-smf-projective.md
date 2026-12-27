@@ -1,7 +1,7 @@
 ---
 title: Projektif uzaylar ve Grassmann manifoldları
 source: content/G4-manifolds/01-smooth-manifolds/05-smf-projective.md
-source_hash: "868864ab"
+source_hash: "1c177779"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:smf-real-projective-space (Gerçek projektif uzay)
 **Gerçek projektif uzay** (real projective space) $\mathbb{R}P^n$, $\mathbb{R}^{n+1}$ içinde $0$'dan geçen doğruların kümesidir. $\mathbf{x} \ne \mathbf{0}$ için $\mathbf{x}$'ten geçen doğruyu $[\mathbf{x}] = [x^1 : \dots : x^{n+1}]$ ile yazarız. Böylece her $\lambda \ne 0$ için $[\mathbf{x}] = [\lambda\mathbf{x}]$ olur. Topolojisi, $\mathbf{x} \in S^n$ için birebir örten $\{ \pm \mathbf{x} \} \mapsto [\mathbf{x}]$ dönüşümü aracılığıyla, G1'deki $S^n/\{ \pm 1 \}$ yörünge uzayının topolojisidir.
+:::
+
+::: lean def:smf-real-projective-space
 :::
 
 $x^1, \dots, x^{n+1}$ sayıları $[\mathbf{x}]$ noktasının homojen koordinatlarıdır. Bunlar harita anlamında koordinat değildir, çünkü sıfırdan farklı bütün katları aynı noktayı adlandırır. Haritalar, bunlardan birine bölmekle elde edilir. $i = 1, \dots, n + 1$ için şunlar olsun:
@@ -52,6 +55,9 @@ $0$'dan geçen bir doğru, $1$ boyutlu bir alt uzaydır. Aynı fikirler her boyu
 
 ::: definition def:smf-grassmannian (Grassmann manifoldu)
 $0 < k < n$ olsun. **Grassmann manifoldu** (Grassmannian) $\mathrm{Gr}(k, \mathbb{R}^n)$, $\mathbb{R}^n$'nin $k$ boyutlu doğrusal alt uzaylarının kümesidir.
+:::
+
+::: lean def:smf-grassmannian
 :::
 
 Yani $\mathrm{Gr}(1, \mathbb{R}^{n+1})$ kümesi $\mathbb{R}P^n$'dir. Harita bulmak için $\dim P = k$ ve $\dim Q = n - k$ olacak şekilde bir $\mathbb{R}^n = P \oplus Q$ ayrışımı seçin. $U_Q$, $S \cap Q = \{ \mathbf{0} \}$ olan $k$ boyutlu $S$ alt uzaylarının kümesi olsun. Böyle her $S$, tek bir $A \colon P \to Q$ doğrusal dönüşümünün grafiğidir:

@@ -1,7 +1,7 @@
 ---
 title: Manifoldlar üzerinde vektör alanları
 source: content/G4-manifolds/05-vector-fields-flows/01-vff-fields.md
-source_hash: "8b07a34b"
+source_hash: "e323de33"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ N2'de $\mathbb{R}^n$ içindeki açık bir $U$ kümesi üzerinde bir vektör alan
 
 ::: definition def:vff-vector-field (Vektör alanı)
 $M$, $\pi \colon TM \to M$ teğet demetine sahip pürüzsüz bir manifold olsun. $\pi \circ X = \mathrm{id}_M$ olan bir $X \colon M \to TM$ dönüşümüne $M$ üzerinde bir vektör alanı, kısaca **manifold üzerinde vektör alanı** (vector field on a manifold) denir. Yani $X$, her $p$ noktasına bir $X_p \in T_pM$ teğet vektörü atar. $X$, $M$ ile $TM$ manifoldları arasında pürüzsüz bir dönüşüm olduğunda bu alana pürüzsüz vektör alanı (smooth vector field) denir. $M$ üzerindeki pürüzsüz vektör alanları bir $\mathfrak{X}(M)$ vektör uzayı oluşturur.
+:::
+
+::: lean def:vff-vector-field
 :::
 
 Toplam ve katlar her noktada alınır: $(X + Y)_p = X_p + Y_p$ ve $(cX)_p = c X_p$. Pürüzsüz bir fonksiyonla da çarpabiliriz: $(fX)_p = f(p) X_p$. $X_p = 0$ olan bir nokta $X$'in bir sıfırıdır. Sıfırı olmayan bir alana hiçbir yerde sıfır olmayan alan denir.

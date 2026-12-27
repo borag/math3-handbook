@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G4-manifolds/09-integration-stokes/exercises.md
-source_hash: "fe3e97cb"
+source_hash: "afd6fcb4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -136,4 +136,7 @@ example (f f' : ℝ → ℝ) (a b : ℝ) (hf : ∀ x ∈ Set.uIcc a b, HasDerivA
     ∫ x in a..b, f' x = f b - f a := by
   sorry
 ```
+:::
+
+::: lean exr:stk-lean
 :::

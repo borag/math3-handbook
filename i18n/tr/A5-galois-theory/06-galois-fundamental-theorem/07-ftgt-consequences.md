@@ -1,7 +1,7 @@
 ---
 title: İlk sonuçlar
 source: content/A5-galois-theory/06-galois-fundamental-theorem/07-ftgt-consequences.md
-source_hash: "c19adb4a"
+source_hash: "d0f93be6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Kule yasasına göre $E/\mathbb{R}$ sonludur ve karakteristik 0 olduğu için ay
 Birinci Sylow teoremine (A3, @thm:syl-first) göre $G$'nin mertebesi $2^k$ olan bir $P$ alt grubu vardır. @thm:ftgt-fundamental gereğince sabit cismi $L^P$'nin $\mathbb{R}$ üzerindeki derecesi $[G : P] = m$'dir. Bu derece tek sayıdır, yani $m = 1$ ve $G$ bir 2-grubudur.
 
 Şimdi $H = \operatorname{Gal}(L/\mathbb{C})$ olsun. $[\mathbb{C} : \mathbb{R}] = 2$ olduğu için $H$, $G$'nin mertebesi $2^{k-1}$ olan bir alt grubudur. $k \geq 2$ olduğunu varsayalım. @prop:jh-p-group-series gereğince $H$'nin indeksi 2 olan bir $H_1$ alt grubu vardır. Sabit cismi $L^{H_1}$'in $\mathbb{C}$ üzerindeki derecesi $[H : H_1] = 2$ olur ve bu imkânsızdır. Demek ki $k = 1$ ve $L = \mathbb{C}$. $E \subseteq L$ olduğundan $E = \mathbb{C}$.
+:::
+
+::: lean thm:ftgt-fta
 :::
 
 @fig:ftgt-fta içindeki resim ispatın iki yarısını gösterir. Analiz yalnızca iki olguda görünür. Sylow teoremi derecenin tek sayı olan çarpanını $\mathbb{R}$'ye indirir; orada bu çarpan 1 olmak zorundadır. Geriye kalan 2-grubu ise $\mathbb{C}$'nin ikinci dereceden bir genişlemesini gerektirirdi.

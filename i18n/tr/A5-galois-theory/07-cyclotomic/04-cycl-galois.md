@@ -1,7 +1,7 @@
 ---
 title: Galois grubu
 source: content/A5-galois-theory/07-cyclotomic/04-cycl-galois.md
-source_hash: "00a26c50"
+source_hash: "3574069a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $G = \operatorname{Gal}(\mathbb{Q}(\zeta)/\mathbb{Q})$ olsun. Genişleme Galois 
 $\sigma \in G$ alalım. O zaman $\sigma(\zeta)$, $\zeta$'nın minimal polinomu olan $\Phi_n$'nin bir köküdür. Dolayısıyla $\gcd(a, n) = 1$ olacak biçimde $\sigma(\zeta) = \zeta^a$ yazılır. $\zeta$'nın mertebesi $n$ olduğundan, $a \bmod n$ sınıfı $\sigma$ tarafından belirlenir. Bu sınıfa $\omega(\sigma)$ deyin. Böylece $\omega : G \to (\mathbb{Z}/n\mathbb{Z})^\times$ dönüşümünü elde ederiz.
 
 Bu dönüşüm bir homomorfizmadır. $\sigma(\zeta) = \zeta^a$ ve $\tau(\zeta) = \zeta^b$ ise $\sigma\tau(\zeta) = \sigma(\zeta^b) = \sigma(\zeta)^b = \zeta^{ab}$ olur. Dönüşüm birebirdir, çünkü $\sigma$, $\sigma(\zeta)$ ile belirlenir. İki grubun da $\varphi(n)$ elemanı vardır, bu yüzden $\omega$ bir izomorfizmadır. Tersi $a$'yı $\sigma_a$'ya gönderir.
+:::
+
+::: lean thm:cycl-galois-group
 :::
 
 $(\mathbb{Z}/n\mathbb{Z})^\times$ grubu, A3'teki $U(n)$ grubudur. Yapısı A3'ten bilinir (@prop:fab-units-structure, @cor:fab-units-cyclic). Tek sayı olan bir $p$ asalı için $n$ sayısı $1, 2, 4, p^k$ ya da $2p^k$ ise grup devirlidir. Diğer $n$ değerleri için grup, devirli grupların bir çarpımıdır. Karmaşık eşlenik alma, $\sigma_{-1}$ otomorfizmasıdır, çünkü $\bar\zeta = \zeta^{-1}$.

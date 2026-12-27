@@ -1,7 +1,7 @@
 ---
 title: "Aksiyomlar"
 source: content/A10-homological-algebra/11-triangulated-categories/02-tria-axioms.md
-source_hash: "35221303"
+source_hash: "7605da6f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ X \xrightarrow{u} Y \xrightarrow{i} P \xrightarrow{p} X[1], \qquad Y \xrighta
 O zaman
 $$ fi = kv, \qquad rf = p, \qquad gk = j, \qquad qg = u[1]\,r , $$ {#eq:tria-octahedron}
 eşitliklerini sağlayan $f\colon P \to R$ ve $g\colon R \to Q$ vardır; öyle ki $P \xrightarrow{f} R \xrightarrow{g} Q \xrightarrow{i[1]q} P[1]$ üçgeni seçkindir.
+:::
+
+::: lean def:tria-triangulated
 :::
 
 TR4'e **sekizyüzlü aksiyomu** (octahedral axiom) denir. @fig:tria-triangle TR2 ile dönen bir üçgeni, @fig:tria-fill ise TR3'ü gösterir.
@@ -51,6 +54,9 @@ Boyutları $2$, $3$ ve $5$ olan, iç içe üç alt uzay. Her satır tek bir alt 
 Bir seçkin üçgende $vu = 0$, $wv = 0$ ve $u[1]w = 0$ olur.
 :::
 
+::: lean prop:tria-composites
+:::
+
 İspat @exr:tria-composites alıştırmasıdır.
 
 ::: proposition prop:tria-long-exact (Uzun tam diziler)
@@ -68,6 +74,9 @@ $b\colon W \to Y$, $vb = 0$ eşitliğini sağlasın. TR1 ve TR2 gereğince $W \t
 $b\colon Y \to W$, $bu = 0$ eşitliğini sağlasın. TR1 ve TR2 gereğince $0 \to W \xrightarrow{1} W \to 0$ üçgeni seçkindir. TR3, $X \to 0$ ve $b$ ile, $cv = b$ olan bir $c\colon Z \to W$ verir.
 :::
 
+::: lean prop:tria-long-exact
+:::
+
 ::: proposition prop:tria-five (Üçüncü nesne)
 1. $(a, b, c)$ seçkin üçgenlerin bir morfizması olsun. $a$ ve $b$ izomorfizma ise $c$ de izomorfizmadır.
 2. $u$ üzerindeki bir seçkin üçgenin üçüncü nesnesi izomorfizma farkıyla biriciktir.
@@ -80,9 +89,12 @@ $b\colon Y \to W$, $bu = 0$ eşitliğini sağlasın. TR1 ve TR2 gereğince $0 \t
 3. $Z = 0$ ise $\operatorname{Hom}(W, u)$, @eq:tria-hom-out gereğince her $W$ için birebir örtendir. $u$ bir izomorfizma ise $(1, u)$, $1_X$'in üçgeninden $(u, v, w)$'ye bir morfizmaya genişler ve madde 1 gereğince $0 \cong Z$ olur.
 :::
 
+::: lean prop:tria-five
+:::
+
 Madde 2'deki izomorfizma biricik değildir, çünkü TR3'teki $c$ biricik değildir. @sec:tria-limits kısmı bunun gerçek bir kayıp olduğunu gösterir.
 
-::: proposition prop:tria-mono-splits (Her mono parçalanır)
+::: proposition prop:tria-mono-splits (Her mono parçalanır) {lean="none: this library has not stated the retraction and the section yet"}
 Bir $(u, v, w)$ seçkin üçgeni için şunlar denktir: $u$ monodur; $w = 0$'dır; $ru = 1$ olan bir $r\colon Y \to X$ vardır; $vs = 1$ olan bir $s\colon Z \to Y$ vardır.
 :::
 

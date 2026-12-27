@@ -1,7 +1,7 @@
 ---
 title: Homomorfizmalar ve kapalı alt gruplar
 source: content/G4-manifolds/12-lie-groups/05-lgp-closed-subgroups.md
-source_hash: "7096128f"
+source_hash: "4072ef4b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $\det \colon \mathrm{GL}_n(\mathbb{R}) \to \mathbb{R}^{\times}$ determinant dön
 
 ::: definition def:lgp-homomorphism (Lie grubu homomorfizması)
 Lie grupları arasında, her $g, h \in G$ için $F(gh) = F(g) F(h)$ koşulunu sağlayan pürüzsüz bir $F \colon G \to H$ dönüşümüne **Lie grubu homomorfizması** (Lie group homomorphism) denir. $F$ aynı zamanda bir difeomorfizma ise $F$'ye Lie gruplarının bir izomorfizması denir.
+:::
+
+::: lean def:lgp-homomorphism
 :::
 
 Tek parametreli bir alt grup, bir $\mathbb{R} \to G$ Lie grubu homomorfizmasıdır. $\mathbb{R} \to S^1$, $t \mapsto e^{it}$ dönüşümü, $S^1$ üzerine giden ve çekirdeği $2\pi\mathbb{Z}$ olan bir homomorfizmadır. Her $g \in G$ için $C_g(h) = g h g^{-1}$ eşlemesi, $G$'nin kendi üzerine bir izomorfizmasıdır.

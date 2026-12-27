@@ -1,7 +1,7 @@
 ---
 title: "p - 1 sayısının bölenleri"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/07-anbv-titchmarsh.md
-source_hash: "ecd2870d"
+source_hash: "43654f14"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

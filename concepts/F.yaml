@@ -6969,6 +6969,7 @@
   term:
     en: relativization
     vi: sự tương đối hóa
+    tr: görelileştirme
   forms:
     en: [relativizations, relativized, relativize]
     vi: [tương đối hóa]
@@ -6978,6 +6979,7 @@
   term:
     en: inner model
     vi: mô hình trong
+    tr: iç model
   forms:
     en: [inner models]
     vi: [các mô hình trong]
@@ -6987,6 +6989,7 @@
   term:
     en: hereditary cardinality
     vi: bản số di truyền
+    tr: kalıtsal kardinalite
   forms:
     en: [hereditarily countable]
     vi: [đếm được di truyền]
@@ -6996,6 +6999,7 @@
   term:
     en: absolute formula
     vi: công thức tuyệt đối
+    tr: mutlak formül
   forms:
     en: [absolute formulas, absoluteness, upward absolute, downward absolute]
     vi: [tính tuyệt đối, tuyệt đối đi lên, tuyệt đối đi xuống]
@@ -7005,8 +7009,10 @@
   term:
     en: Δ₀ formula of set theory
     vi: công thức Δ₀ của lý thuyết tập hợp
+    tr: kümeler kuramının Δ₀ formülü
   forms:
     en: [$\Delta_0$ formulas of set theory, $\Delta_0$ formula of set theory, Δ₀ formulas of set theory]
+    tr: [kümeler kuramının $\Delta_0$ formülü]
     vi: [công thức $\Delta_0$ của lý thuyết tập hợp]
   home: F9/01-models-absoluteness/04-absm-delta-zero
   prerequisites: [zfc, transitive-set]
@@ -7014,6 +7020,7 @@
   term:
     en: countable transitive model
     vi: mô hình bắc cầu đếm được
+    tr: sayılabilir geçişken model
   forms:
     en: [countable transitive models]
     vi: [các mô hình bắc cầu đếm được]
@@ -7024,6 +7031,7 @@
   term:
     en: definable power set
     vi: tập lũy thừa định nghĩa được
+    tr: tanımlanabilir kuvvet kümesi
   forms:
     en: [definable power sets]
     vi: [các tập lũy thừa định nghĩa được]
@@ -7033,6 +7041,7 @@
   term:
     en: constructible universe
     vi: vũ trụ xây dựng được
+    tr: inşa edilebilir evren
   forms:
     en: [constructible hierarchy, constructible in the sense of Gödel]
     vi: [phân cấp xây dựng được, xây dựng được theo nghĩa Gödel]
@@ -7042,6 +7051,7 @@
   term:
     en: axiom of constructibility
     vi: tiên đề về tính xây dựng được
+    tr: inşa edilebilirlik aksiyomu
   forms:
     en: ['$\mathbf{V} = \mathbf{L}$']
     vi: ['$\mathbf{V} = \mathbf{L}$']
@@ -7051,6 +7061,7 @@
   term:
     en: relative constructibility
     vi: tính xây dựng được tương đối
+    tr: göreli inşa edilebilirlik
   forms:
     en: [constructible relative to a set]
     vi: [xây dựng được tương đối với một tập]
@@ -7060,6 +7071,7 @@
   term:
     en: ordinal definable set
     vi: tập định nghĩa được từ số thứ tự
+    tr: ordinal tanımlanabilir küme
   forms:
     en: [ordinal definable, ordinal definable sets, definable from ordinals]
     vi: [định nghĩa được từ số thứ tự, các tập định nghĩa được từ số thứ tự]
@@ -7069,6 +7081,7 @@
   term:
     en: hereditarily ordinal definable set
     vi: tập định nghĩa được di truyền từ số thứ tự
+    tr: kalıtsal ordinal tanımlanabilir küme
   forms:
     en: [hereditarily ordinal definable, hereditarily ordinal definable sets]
     vi: [định nghĩa được di truyền từ số thứ tự]
@@ -7079,6 +7092,7 @@
   term:
     en: canonical well-order of L
     vi: thứ tự tốt chính tắc của L
+    tr: "L'nin kanonik iyi sıralaması"
   forms:
     en: ['canonical well-order of $\mathbf{L}$']
     vi: ['thứ tự tốt chính tắc của $\mathbf{L}$']
@@ -7088,6 +7102,7 @@
   term:
     en: condensation lemma
     vi: bổ đề cô đặc
+    tr: yoğunlaşma lemması
   forms:
     en: [condensation]
     vi: [sự cô đặc]
@@ -7097,8 +7112,10 @@
   term:
     en: diamond principle
     vi: nguyên lý kim cương
+    tr: elmas ilkesi
   forms:
     en: [diamond sequence, diamond sequences, Jensen's principle]
+    tr: [elmas dizisi]
     vi: [dãy kim cương]
   home: F9/03-choice-gch-in-l/06-gchl-diamond
   prerequisites: [club-set, stationary-set]
@@ -7106,6 +7123,7 @@
   term:
     en: Suslin line
     vi: đường thẳng Suslin
+    tr: Suslin doğrusu
   forms:
     en: [Suslin lines]
     vi: [các đường thẳng Suslin]
@@ -7115,6 +7133,7 @@
   term:
     en: Suslin's hypothesis
     vi: giả thuyết Suslin
+    tr: Suslin hipotezi
   forms:
     en: [SH]
     vi: [SH]
@@ -7124,6 +7143,7 @@
   term:
     en: tree in set theory
     vi: cây trong lý thuyết tập hợp
+    tr: kümeler kuramında ağaç
   forms:
     en: [trees in set theory]
     vi: [các cây trong lý thuyết tập hợp]
@@ -7133,6 +7153,7 @@
   term:
     en: Aronszajn tree
     vi: cây Aronszajn
+    tr: Aronszajn ağacı
   forms:
     en: [Aronszajn trees]
     vi: [các cây Aronszajn]
@@ -7142,6 +7163,7 @@
   term:
     en: Suslin tree
     vi: cây Suslin
+    tr: Suslin ağacı
   forms:
     en: [Suslin trees]
     vi: [các cây Suslin]
@@ -7152,6 +7174,7 @@
   term:
     en: forcing poset
     vi: poset forcing
+    tr: zorlama kısmi sıralı kümesi
   forms:
     en: [forcing posets]
     vi: [các poset forcing]
@@ -7161,6 +7184,7 @@
   term:
     en: compatible conditions
     vi: các điều kiện tương thích
+    tr: bağdaşan koşullar
   forms:
     en: [incompatible conditions]
     vi: [các điều kiện không tương thích]
@@ -7170,6 +7194,7 @@
   term:
     en: dense subset of a poset
     vi: tập con trù mật của poset
+    tr: kısmi sıralı kümenin yoğun alt kümesi
   forms:
     en: [dense subset of the poset, dense subsets of a poset, open dense set of conditions, predense set]
     vi: [tập con trù mật của một poset, tập điều kiện mở trù mật, tập tiền trù mật]
@@ -7179,6 +7204,7 @@
   term:
     en: generic filter
     vi: bộ lọc generic
+    tr: jenerik filtre
   forms:
     en: [generic filters]
     vi: [các bộ lọc generic]
@@ -7188,6 +7214,7 @@
   term:
     en: Rasiowa-Sikorski lemma
     vi: bổ đề Rasiowa-Sikorski
+    tr: Rasiowa-Sikorski lemması
   forms:
     en: [lemma of Rasiowa and Sikorski]
     vi: [bổ đề của Rasiowa và Sikorski]
@@ -7197,6 +7224,7 @@
   term:
     en: complete Boolean algebra
     vi: đại số Boole đầy đủ
+    tr: tam Boole cebiri
   forms:
     en: [complete Boolean algebras]
     vi: [các đại số Boole đầy đủ]
@@ -7206,6 +7234,7 @@
   term:
     en: separative poset
     vi: poset phân tách
+    tr: ayırıcı kısmi sıralı küme
   forms:
     en: [separative posets]
     vi: [các poset phân tách]
@@ -7215,6 +7244,7 @@
   term:
     en: regular open set
     vi: tập mở chính quy
+    tr: düzenli açık küme
   forms:
     en: [regular open sets, regular open]
     vi: [các tập mở chính quy]
@@ -7224,6 +7254,7 @@
   term:
     en: Boolean completion
     vi: bổ sung đầy đủ Boole
+    tr: Boole tamlaması
   forms:
     en: [completion of a poset, Boolean completions]
     vi: [bổ sung đầy đủ của một poset]
@@ -7233,6 +7264,7 @@
   term:
     en: dense embedding
     vi: phép nhúng trù mật
+    tr: yoğun gömme
   forms:
     en: [dense embeddings]
     vi: [các phép nhúng trù mật]
@@ -7242,6 +7274,7 @@
   term:
     en: weakly homogeneous poset
     vi: poset thuần nhất yếu
+    tr: zayıf homojen kısmi sıralı küme
   forms:
     en: [weakly homogeneous posets, weakly homogeneous]
     vi: [các poset thuần nhất yếu, thuần nhất yếu]
@@ -7252,6 +7285,7 @@
   term:
     en: name in forcing
     vi: tên trong forcing
+    tr: zorlama adı
   forms:
     en: [names in forcing]
     vi: [các tên trong forcing]
@@ -7261,6 +7295,7 @@
   term:
     en: canonical name
     vi: tên chính tắc
+    tr: kanonik ad
   forms:
     en: [canonical names]
     vi: [các tên chính tắc]
@@ -7270,6 +7305,7 @@
   term:
     en: generic extension
     vi: mở rộng generic
+    tr: jenerik genişleme
   forms:
     en: [generic extensions]
     vi: [các mở rộng generic]
@@ -7279,6 +7315,7 @@
   term:
     en: forcing relation
     vi: quan hệ cưỡng bức
+    tr: zorlama bağıntısı
   forms:
     en: [forcing relations]
     vi: [các quan hệ cưỡng bức]
@@ -7288,18 +7325,21 @@
   term:
     en: forcing theorem
     vi: định lý forcing
+    tr: zorlama teoremi
   home: F9/05-forcing-theorem/05-fnam-theorem
   prerequisites: [forcing-relation]
 - id: maximum-principle-forcing
   term:
     en: maximum principle of forcing
     vi: nguyên lý cực đại của forcing
+    tr: zorlamanın maksimum ilkesi
   home: F9/05-forcing-theorem/07-fnam-working
   prerequisites: [forcing-theorem]
 - id: nice-name
   term:
     en: nice name
     vi: tên đẹp
+    tr: güzel ad
   forms:
     en: [nice names]
     vi: [các tên đẹp]
@@ -7309,8 +7349,357 @@
   term:
     en: Boolean value
     vi: giá trị Boole
+    tr: Boole değeri
   forms:
     en: [Boolean values]
     vi: [các giá trị Boole]
   home: F9/05-forcing-theorem/08-fnam-metatheory
   prerequisites: [forcing-theorem, boolean-completion]
+# F9 Chapter 6: the independence of the continuum hypothesis
+- id: delta-system
+  term:
+    en: Δ-system
+    vi: hệ Δ
+    tr: Δ-sistemi
+  forms:
+    en: [Δ-systems]
+    vi: [các hệ Δ]
+  home: F9/06-independence-of-ch/02-cnch-delta-system
+  prerequisites: [finite-set]
+- id: delta-system-lemma
+  term:
+    en: Δ-system lemma
+    vi: bổ đề hệ Δ
+    tr: Δ-sistemi lemması
+  home: F9/06-independence-of-ch/02-cnch-delta-system
+  prerequisites: [delta-system, uncountable-set]
+- id: countable-chain-condition
+  term:
+    en: countable chain condition
+    vi: điều kiện xích đếm được
+    tr: sayılabilir zincir koşulu
+  forms:
+    en: [ccc]
+    vi: [ccc]
+  home: F9/06-independence-of-ch/02-cnch-delta-system
+  prerequisites: [forcing-poset, compatible-conditions]
+- id: independence-of-ch
+  term:
+    en: independence of the continuum hypothesis
+    vi: tính độc lập của giả thuyết continuum
+    tr: süreklilik hipotezinin bağımsızlığı
+  home: F9/06-independence-of-ch/04-cnch-theorem
+  prerequisites: [continuum-hypothesis, forcing-theorem, countable-chain-condition]
+- id: cohen-real
+  term:
+    en: Cohen real
+    vi: số thực Cohen
+    tr: Cohen gerçek sayısı
+  forms:
+    en: [Cohen reals]
+    vi: [các số thực Cohen]
+  home: F9/06-independence-of-ch/07-cnch-cohen-reals
+  prerequisites: [cohen-forcing]
+- id: cohen-forcing
+  term:
+    en: Cohen forcing
+    vi: forcing Cohen
+    tr: Cohen zorlaması
+  home: F9/06-independence-of-ch/07-cnch-cohen-reals
+  prerequisites: [forcing-poset, generic-filter]
+- id: hereditarily-symmetric-name
+  term:
+    en: hereditarily symmetric name
+    vi: tên đối xứng di truyền
+    tr: kalıtsal simetrik ad
+  forms:
+    en: [hereditarily symmetric names]
+    vi: [các tên đối xứng di truyền]
+  home: F9/06-independence-of-ch/08-cnch-symmetric
+  prerequisites: [forcing-name]
+- id: symmetric-submodel
+  term:
+    en: symmetric submodel
+    vi: mô hình con đối xứng
+    tr: simetrik alt model
+  forms:
+    en: [symmetric submodels]
+    vi: [các mô hình con đối xứng]
+  home: F9/06-independence-of-ch/08-cnch-symmetric
+  prerequisites: [hereditarily-symmetric-name, generic-extension]
+- id: dedekind-finite-set
+  term:
+    en: Dedekind-finite set
+    vi: tập hữu hạn Dedekind
+    tr: Dedekind sonlu küme
+  forms:
+    en: [Dedekind-finite sets, Dedekind-finite]
+    vi: [các tập hữu hạn Dedekind]
+  home: F9/06-independence-of-ch/08-cnch-symmetric
+  prerequisites: [countable-choice]
+# F9 Chapter 7: chain conditions and the preservation of cardinals
+- id: chain-condition
+  term:
+    en: κ-chain condition
+    vi: điều kiện κ-xích
+    tr: κ-zincir koşulu
+  forms:
+    en: [θ-chain condition, chain condition, chain conditions]
+    vi: [điều kiện θ-xích, điều kiện xích, các điều kiện xích]
+    tr: [θ-zincir koşulu, zincir koşulu, zincir koşulları]
+  home: F9/07-chain-conditions/02-pcar-chain-condition
+  prerequisites: [forcing-poset, compatible-conditions]
+- id: closed-poset
+  term:
+    en: κ-closed poset
+    vi: poset κ-đóng
+    tr: κ-kapalı kısmi sıralı küme
+  forms:
+    en: [κ-closed, κ-closed posets, σ-closed poset]
+    vi: [κ-đóng, các poset κ-đóng, poset σ-đóng, σ-đóng]
+  home: F9/07-chain-conditions/04-pcar-closed
+  prerequisites: [forcing-poset]
+- id: distributive-poset
+  term:
+    en: κ-distributive poset
+    vi: poset κ-phân phối
+    tr: κ-dağılmalı kısmi sıralı küme
+  forms:
+    en: [κ-distributive, κ-distributive posets]
+    vi: [κ-phân phối, các poset κ-phân phối]
+  home: F9/07-chain-conditions/04-pcar-closed
+  prerequisites: [forcing-poset, dense-subset-of-poset]
+- id: product-forcing
+  term:
+    en: product forcing
+    vi: forcing tích
+    tr: çarpım zorlaması
+  forms:
+    en: [product of posets, products of posets]
+    vi: [tích của các poset, tích của hai poset]
+  home: F9/07-chain-conditions/05-pcar-product
+  prerequisites: [forcing-poset, generic-filter]
+- id: knaster-property
+  term:
+    en: Knaster property
+    vi: tính chất Knaster
+    tr: Knaster özelliği
+  forms:
+    en: [property of Knaster]
+    vi: [tính chất của Knaster]
+  home: F9/07-chain-conditions/06-pcar-knaster
+  prerequisites: [chain-condition]
+- id: collapsing-poset
+  term:
+    en: collapsing poset
+    vi: poset làm sụp bản số
+    tr: çökerten kısmi sıralı küme
+  forms:
+    en: [collapsing posets]
+    vi: [các poset làm sụp bản số]
+  home: F9/07-chain-conditions/07-pcar-collapse
+  prerequisites: [forcing-poset, closed-poset]
+- id: levy-collapse
+  term:
+    en: Lévy collapse
+    vi: phép sụp Lévy
+    tr: Lévy çökertmesi
+  forms:
+    en: [collapse of Lévy]
+    vi: [phép sụp của Lévy]
+  home: F9/07-chain-conditions/07-pcar-collapse
+  prerequisites: [collapsing-poset, inaccessible-cardinal]
+- id: kurepa-tree
+  term:
+    en: Kurepa tree
+    vi: cây Kurepa
+    tr: Kurepa ağacı
+  forms:
+    en: [Kurepa trees]
+    vi: [các cây Kurepa]
+  home: F9/07-chain-conditions/07-pcar-collapse
+  prerequisites: [set-theoretic-tree]
+- id: proper-forcing
+  term:
+    en: proper forcing
+    vi: forcing thích đáng
+    tr: has zorlama
+  forms:
+    en: [proper poset, proper posets]
+    vi: [poset thích đáng, các poset thích đáng]
+  home: F9/07-chain-conditions/08-pcar-proper
+  prerequisites: [forcing-poset, dense-subset-of-poset, elementary-substructure, stationary-set]
+# F9 Chapter 8: Easton's theorem on the continuum function
+- id: continuum-function
+  term:
+    en: continuum function
+    vi: hàm continuum
+    tr: süreklilik fonksiyonu
+  forms:
+    en: [continuum functions]
+    vi: [các hàm continuum]
+  home: F9/08-easton/01-east-opening
+  prerequisites: [cardinal-exponentiation, cofinality]
+- id: easton-function
+  term:
+    en: Easton function
+    vi: hàm Easton
+    tr: Easton fonksiyonu
+  forms:
+    en: [Easton functions]
+    vi: [các hàm Easton]
+  home: F9/08-easton/05-east-product
+  prerequisites: [continuum-function, regular-cardinal]
+- id: easton-support
+  term:
+    en: Easton support
+    vi: giá Easton
+    tr: Easton desteği
+  forms:
+    en: [Easton supports]
+    vi: [các giá Easton]
+  home: F9/08-easton/05-east-product
+  prerequisites: [easton-function, inaccessible-cardinal]
+- id: easton-theorem
+  term:
+    en: Easton's theorem
+    vi: định lý Easton
+    tr: Easton teoremi
+  home: F9/08-easton/06-east-theorem
+  prerequisites: [easton-support, generic-filter, generalized-continuum-hypothesis]
+- id: class-forcing
+  term:
+    en: class forcing
+    vi: forcing bằng lớp
+    tr: sınıf zorlaması
+  home: F9/08-easton/07-east-class
+  prerequisites: [easton-theorem]
+- id: singular-cardinals-hypothesis
+  term:
+    en: singular cardinals hypothesis
+    vi: giả thuyết về bản số kỳ dị
+    tr: tekil kardinaller hipotezi
+  home: F9/08-easton/08-east-singular
+  prerequisites: [singular-cardinal, cardinal-exponentiation]
+- id: linear-monoidal-category
+  term:
+    en: linear monoidal category
+    vi: phạm trù monoidal tuyến tính
+    tr: doğrusal monoidal kategori
+  forms:
+    en: [linear monoidal categories]
+    vi: [các phạm trù monoidal tuyến tính]
+  home: F14/01-monoidal-categories/02-mnct-examples
+  prerequisites: [monoidal-category, vector-space]
+- id: eckmann-hilton-argument
+  term:
+    en: Eckmann-Hilton argument
+    vi: lập luận Eckmann-Hilton
+    tr: Eckmann-Hilton argümanı
+  forms:
+    en: [Eckmann-Hilton arguments]
+    vi: [các lập luận Eckmann-Hilton]
+  home: F14/01-monoidal-categories/04-mnct-scalars
+  prerequisites: [monoid]
+- id: scalar-of-a-monoidal-category
+  term:
+    en: scalar of a monoidal category
+    vi: vô hướng của phạm trù monoidal
+    tr: monoidal kategorinin skaleri
+  forms:
+    en: [scalars of a monoidal category]
+    vi: [các vô hướng của phạm trù monoidal]
+  home: F14/01-monoidal-categories/04-mnct-scalars
+  prerequisites: [monoidal-category]
+- id: oplax-monoidal-functor
+  term:
+    en: oplax monoidal functor
+    vi: hàm tử monoidal đối lỏng
+    tr: oplax monoidal funktör
+  forms:
+    en: [oplax monoidal functors]
+    vi: [các hàm tử monoidal đối lỏng]
+  home: F14/01-monoidal-categories/05-mnct-functors
+  prerequisites: [monoidal-functor]
+- id: monoidal-natural-transformation
+  term:
+    en: monoidal natural transformation
+    vi: phép biến đổi tự nhiên monoidal
+    tr: monoidal doğal dönüşüm
+  forms:
+    en: [monoidal natural transformations]
+    vi: [các phép biến đổi tự nhiên monoidal]
+  home: F14/01-monoidal-categories/05-mnct-functors
+  prerequisites: [monoidal-functor, natural-transformation]
+- id: monoidal-equivalence
+  term:
+    en: monoidal equivalence
+    vi: tương đương monoidal
+    tr: monoidal denklik
+  forms:
+    en: [monoidal equivalences, monoidally equivalent]
+    vi: [các tương đương monoidal, tương đương monoidal với nhau]
+  home: F14/01-monoidal-categories/06-mnct-equivalence
+  prerequisites: [monoidal-functor, equivalence-of-categories]
+- id: three-cocycle
+  term:
+    en: 3-cocycle of a group
+    vi: 3-đối chu trình của nhóm
+    tr: grubun 3-koçevrimi
+  forms:
+    en: [3-cocycles of a group, 3-cocycle, 3-cocycles]
+    vi: [các 3-đối chu trình của nhóm, 3-đối chu trình, các 3-đối chu trình]
+    tr: [3-koçevrim]
+  home: F14/01-monoidal-categories/07-mnct-cocycle
+  prerequisites: [group, monoidal-category]
+- id: free-monoidal-category
+  term:
+    en: free monoidal category
+    vi: phạm trù monoidal tự do
+    tr: serbest monoidal kategori
+  forms:
+    en: [free monoidal categories]
+    vi: [các phạm trù monoidal tự do]
+  home: F14/02-coherence/02-mlch-formal
+  prerequisites: [monoidal-category]
+  mathlib: CategoryTheory.FreeMonoidalCategory
+- id: formal-diagram
+  term:
+    en: formal diagram
+    vi: biểu đồ hình thức
+    tr: formel diyagram
+  forms:
+    en: [formal diagrams]
+    vi: [các biểu đồ hình thức]
+  home: F14/02-coherence/02-mlch-formal
+  prerequisites: [free-monoidal-category]
+- id: strict-monoidal-category
+  term:
+    en: strict monoidal category
+    vi: phạm trù monoidal ngặt
+    tr: katı monoidal kategori
+  forms:
+    en: [strict monoidal categories]
+    vi: [các phạm trù monoidal ngặt]
+  home: F14/02-coherence/02-mlch-formal
+  prerequisites: [monoidal-category]
+- id: strictification
+  term:
+    en: strictification
+    vi: phép ngặt hóa
+    tr: katılaştırma
+  forms:
+    en: [strictifications]
+    vi: [các phép ngặt hóa]
+  home: F14/02-coherence/04-mlch-strictification
+  prerequisites: [strict-monoidal-category, monoidal-functor]
+- id: associahedron
+  term:
+    en: associahedron
+    vi: đa diện kết hợp
+    tr: asosiyahedron
+  forms:
+    en: [associahedra]
+    vi: [các đa diện kết hợp]
+  home: F14/02-coherence/08-mlch-rewriting
+  prerequisites: [monoidal-category]

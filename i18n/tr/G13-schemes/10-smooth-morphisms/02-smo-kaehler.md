@@ -1,7 +1,7 @@
 ---
 title: "Bir cebirin diferansiyelleri"
 source: content/G13-schemes/10-smooth-morphisms/02-smo-kaehler.md
-source_hash: "ddd72b60"
+source_hash: "79445ee9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ d(b + b') = db + db', \qquad d(bb') = b\,db' + b'\,db, \qquad da = 0 $$ {#eq:
 Bağıntılar $b, b' \in B$ için ve $A$'nın elemanlarının bütün $a$ görüntüleri için yazılır. $d : B \to \Omega_{B/A}$ dönüşümü bir $A$-türetmesidir.
 :::
 
+::: lean def:smo-kaehler
+:::
+
 $\Omega_{B/A}$ üzerinde bir doğrusal dönüşüm, $db$'ler için bağıntıları sağlayan bir değerler seçimidir. Demek ki her $B$-modülü $M$ için bir birebir eşlememiz vardır:
 $$ \operatorname{Hom}_B(\Omega_{B/A}, M) \to \operatorname{Der}_A(B, M), \qquad h \mapsto h \circ d . $$ {#eq:smo-universal}
 Her türetme yalnız bir biçimde $d$ üzerinden geçer (@fig:smo-kaehler). G7'de fonksiyon cismi $K$ olan bir eğri için başka bir tanım vardır: bir diferansiyel, $K$'nin türetmeleri üzerinde bir doğrusal formdur (G7, @def:cdiv-differential). $M = K$ ile @eq:smo-universal gereğince türetmeler $\Omega_{K/k}$'nin dual uzayıdır. Bu uzayın boyutu sonludur, dolayısıyla kendi ikinci dualidir. Bu yüzden iki kavram uyuşur ve $df$ aynıdır.
@@ -24,7 +27,7 @@ Her türetme yalnız bir biçimde $d$ üzerinden geçer (@fig:smo-kaehler). G7'd
 $B$'den bir $M$ modülüne giden bir $D$ türetmesi $d$ evrensel türetmesi üzerinden geçer. $h$ doğrusal dönüşümü $db$'yi $D(b)$'ye gönderir ve bunu yapan yalnızca odur.
 :::
 
-::: proposition prop:smo-jacobian (Denklemlerden diferansiyeller)
+::: proposition prop:smo-jacobian (Denklemlerden diferansiyeller) {lean="none: this library has not stated the Jacobian criterion for the quotient by the relations yet"}
 $P = A[x_i : i \in I]$ herhangi bir değişkenler kümesinde bir polinom halkası ve $B = P/(f_j : j \in J)$ olsun. O zaman $\Omega_{P/A}$ serbesttir ve tabanı $(dx_i)_{i \in I}$'dir. $\Omega_{B/A}$ $B$-modülünü, şu bağıntılarla, $dx_i$'ler üretir:
 $$ \sum_i \frac{\partial f_j}{\partial x_i}\,dx_i = 0 \qquad (j \in J) . $$ {#eq:smo-jacobian}
 Demek ki sonlu sayıda değişken ve denklem için $\Omega_{B/A}$, her denklem için bir sütunu olan $(\partial f_j/\partial x_i)$ *Jacobi matrisinin* koçekirdeğidir.
@@ -68,6 +71,9 @@ $$ \delta(bb') = (1 \otimes b)\,\delta(b') + (b' \otimes 1)\,\delta(b) $$
 formülü $\delta : B \to I/I^2$'nin bir $A$-türetmesi olduğunu gösterir. Bu, @eq:smo-diagonal doğrusal dönüşümünü verir. $\sum b_i \otimes c_i \in I$ ise $\sum b_ic_i = 0$'dır, dolayısıyla bu eleman $\sum (b_i \otimes 1)\,\delta(c_i)$'dir. Bu yüzden dönüşüm örtendir.
 
 Tersi için, $\Omega = \Omega_{B/A}$ ile $B \oplus \Omega$, çarpımı $(b, \omega)(b', \omega') = (bb', b\omega' + b'\omega)$ olan halka olsun. $b \otimes c \mapsto (bc, b\,dc)$ dönüşümü halkaların bir $B \otimes_A B \to B \oplus \Omega$ homomorfizmasıdır. $I$'yı $0 \oplus \Omega$'nın içine, dolayısıyla $I^2$'yi $0$'a gönderir. $\delta(b) \mapsto db$ olan bir $I/I^2 \to \Omega$ doğrusal dönüşümü elde ederiz. Bu, @eq:smo-diagonal dönüşümünün tersidir, çünkü $\delta(b)$'ler $I/I^2$'yi, $db$'ler ise $\Omega$'yı üretir.
+:::
+
+::: lean prop:smo-diagonal
 :::
 
 Bu ispattaki halka genel olarak yararlıdır. Bir $B \to C$ homomorfizması ve bir $C$-modülü $M$ için $C \oplus M$, $(c, m)(c', m') = (cc', cm' + c'm)$ olan halka olsun. $M = C$ için bu $C[\varepsilon]$'dur. $B$'den $C \oplus M$'ye giden bir $b \mapsto (b, D(b))$ dönüşümü, ancak ve ancak $D$ bir $A$-türetmesi ise $A$-cebirlerinin bir homomorfizmasıdır. Demek ki bir türetme, değerleri bir modülde olan bir teğet vektördür.

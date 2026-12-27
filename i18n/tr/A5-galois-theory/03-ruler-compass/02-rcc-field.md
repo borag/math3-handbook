@@ -1,7 +1,7 @@
 ---
 title: Çizilebilir sayılar bir cisim oluşturur
 source: content/A5-galois-theory/03-ruler-compass/02-rcc-field.md
-source_hash: "377b9e06"
+source_hash: "bfc76b9c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ Bir çizim bir adımlar zinciridir ve her adım derecesi 1 ya da 2 olan bir geni
 $\mathbb{C}$'nin alt cisimlerinden oluşan ve $i = 1, \dots, n$ için $[K_i : K_{i-1}] = 2$ koşulunu sağlayan
 $$ \mathbb{Q} = K_0 \subset K_1 \subset \dots \subset K_n $$
 biçimindeki bir zincire **ikinci dereceden genişlemeler kulesi** (tower of quadratic extensions) denir. Kule yasası gereğince $[K_n : \mathbb{Q}] = 2^n$ olur.
+:::
+
+::: lean def:rcc-quadratic-tower
 :::
 
 Cisimde $2 \neq 0$ olduğu sürece, derecesi 2 olan bir genişleme her zaman bir karekökle yapılır. $[L : K] = 2$ olsun ve $\alpha \in L \setminus K$ alalım. O zaman $L = K(\alpha)$ olur ve $\alpha$'nın $K$ üzerinde bir minimal polinomu $x^2 + bx + c$ vardır. Tam kareye tamamlarsak $(\alpha + b/2)^2 = b^2/4 - c$ elde ederiz. Yani $L = K(\sqrt d)$ olur; burada $d = b^2/4 - c \in K$ ve $\sqrt d$, $\alpha + b/2$ anlamına gelir.

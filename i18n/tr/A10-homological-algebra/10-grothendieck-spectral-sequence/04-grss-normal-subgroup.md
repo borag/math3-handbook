@@ -1,7 +1,7 @@
 ---
 title: "Bir normal alt grup"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/04-grss-normal-subgroup.md
-source_hash: "0fcc8c28"
+source_hash: "43354d74"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Geriye etkiyi $N$-kozincirleri üzerinde yazmak kalır. Homojen biçimde $\opera
 
 $f$, $Q$'nun $A^N$'de değerli bir kozinciri olsun. Onu $G \to Q$ ile bileştirir ve $G$'nin $A$'da değerli bir kozincirini elde ederiz. Bu, $\operatorname{inf}\colon H^n(Q, A^N) \to H^n(G, A)$ *şişirme*sini tanımlar.
 
-::: corollary cor:grss-inflation-restriction (Şişirme-kısıtlama dizisi)
+::: corollary cor:grss-inflation-restriction (Şişirme-kısıtlama dizisi) {lean="none: Mathlib has only the first three terms, in degree one"}
 $n \geq 1$ olsun ve $0 < q < n$ için $H^q(N, A) = 0$ olsun. O zaman şu dizi tamdır:
 $$ 0 \to H^n(Q, A^N) \xrightarrow{\ \operatorname{inf}\ } H^n(G, A) \xrightarrow{\ \operatorname{res}\ } H^n(N, A)^Q \xrightarrow{\ d_{n+1}\ } H^{n+1}(Q, A^N) \xrightarrow{\ \operatorname{inf}\ } H^{n+1}(G, A) $$ {#eq:grss-inflation-restriction}
 Özel olarak bu, $n = 1$ için $A$ üzerinde bir koşul olmadan geçerlidir.

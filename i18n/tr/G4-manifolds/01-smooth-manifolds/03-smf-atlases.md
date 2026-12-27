@@ -1,7 +1,7 @@
 ---
 title: Pürüzsüz atlaslar
 source: content/G4-manifolds/01-smooth-manifolds/03-smf-atlases.md
-source_hash: "adbffa80"
+source_hash: "2d06fb54"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,10 +15,16 @@ $(U, \varphi)$ ve $(V, \psi)$, bir topolojik $n$-manifold $M$ üzerinde iki hari
 $$ \psi \circ \varphi^{-1} \colon \varphi(U \cap V) \to \psi(U \cap V) . $$
 :::
 
+::: lean def:smf-transition
+:::
+
 $\varphi(U \cap V)$ ve $\psi(U \cap V)$ kümeleri $\mathbb{R}^n$ içinde açıktır, çünkü $U \cap V$ hem $U$ içinde hem $V$ içinde açıktır ve $\varphi$ ile $\psi$ homeomorfizmadır. Geçiş dönüşümü, bu iki küme arasında tersi $\varphi \circ \psi^{-1}$ olan bir homeomorfizmadır. $\mathbb{R}^n$'nin açık kümeleri arasında bir dönüşümdür, bu yüzden pürüzsüz olmasının ne anlama geldiğini N2 söyler.
 
 ::: definition def:smf-compatible (Pürüzsüz uyumlu haritalar)
 Bir topolojik manifoldun $(U, \varphi)$ ve $(V, \psi)$ haritalarına, $U \cap V = \emptyset$ ise ya da $\psi \circ \varphi^{-1}$ ve $\varphi \circ \psi^{-1}$ geçiş dönüşümlerinin ikisi de pürüzsüz ise **pürüzsüz uyumlu** (smoothly compatible) haritalar denir. O zaman her geçiş dönüşümü, $\mathbb{R}^n$'nin açık kümeleri arasında bir [[diffeomorphism|difeomorfizma]]dır.
+:::
+
+::: lean def:smf-compatible
 :::
 
 İki yön de gereklidir. $\mathbb{R}$'den $\mathbb{R}$ üzerine $t \mapsto t^3$ dönüşümü pürüzsüz ve bir homeomorfizmadır, ama tersi $0$ noktasında pürüzsüz değildir.
@@ -49,6 +55,9 @@ $\iota$ dönüşümü, birim çembere göre ters çevirmedir. @fig:smf-transitio
 Bir topolojik $n$-manifold $M$ için **pürüzsüz atlas** (smooth atlas), tanım kümeleri $M$'yi örten ve ikişer ikişer pürüzsüz uyumlu olan $\mathcal{A} = \{ (U_\alpha, \varphi_\alpha) \}$ harita ailesidir.
 :::
 
+::: lean def:smf-atlas
+:::
+
 İki stereografik harita, @prop:smf-stereographic-transition gereğince $S^2$ için bir pürüzsüz atlas oluşturur. Bir uzayın birçok atlası vardır. @sec:smf-four-examples içindeki altı grafik haritası $S^2$ için ikinci bir pürüzsüz atlas oluşturur ve @sec:smf-examples bunun birinciyle aynı analizi verdiğini gösterir. “Aynı”nın ne demek olduğunu söylemek için, bir atlasla uyumlu bütün haritaları toplarız.
 
 ::: lemma lem:smf-compatible-pair (Bir atlasla uyumlu iki harita)
@@ -61,10 +70,16 @@ $$ \psi \circ \varphi^{-1} = (\psi \circ \theta^{-1}) \circ (\theta \circ \varph
 Varsayım gereğince iki çarpan da pürüzsüzdür. Böylece $\psi \circ \varphi^{-1}$ tanım kümesinin her noktasının yakınında pürüzsüzdür ve pürüzsüzlük yerel bir özelliktir. Aynı akıl yürütme $\varphi$ ile $\psi$ yer değiştirerek uygulanırsa $\varphi \circ \psi^{-1}$'in pürüzsüz olduğu görülür.
 :::
 
+::: lean lem:smf-compatible-pair
+:::
+
 Uyumluluk genel olarak geçişken değildir: $\mathbb{R}$'nin $t \mapsto t^3$ ve $t \mapsto t$ haritalarının her biri, $(1, 2)$ açık kümesinin $t \mapsto t^3$ haritasıyla uyumludur ve birbirleriyle uyumlu değildir. Lemma, aradaki haritaların tanım kümelerinin $M$'yi örtmesini ister.
 
 ::: definition def:smf-maximal-atlas (Maksimal atlas)
 $M$'nin bir pürüzsüz atlası $\mathcal{A}$, daha büyük bir pürüzsüz atlasın içinde yer almıyorsa **maksimal atlas** (maximal atlas) olur. O zaman $\mathcal{A}$'nın bütün haritalarıyla pürüzsüz uyumlu olan her harita zaten $\mathcal{A}$'dadır.
+:::
+
+::: lean def:smf-maximal-atlas
 :::
 
 ::: theorem thm:smf-maximal-atlas (Her atlas bir maksimal atlasın içindedir) {lean="none: this library has not stated it yet"}
@@ -86,12 +101,21 @@ Maksimaldir. $(U, \varphi)$, $\overline{\mathcal{A}}$'nın her haritasıyla uyum
 Bir topolojik manifold $M$ üzerinde **pürüzsüz yapı** (smooth structure), $M$'nin maksimal bir pürüzsüz atlasıdır.
 :::
 
+::: lean def:smf-smooth-structure
+:::
+
 ::: definition def:smf-smooth-manifold (Pürüzsüz manifold)
 $n$ boyutlu bir **pürüzsüz manifold** (smooth manifold), bir topolojik $n$-manifold $M$ ile $M$ üzerinde bir pürüzsüz yapıdan oluşur.
 :::
 
+::: lean def:smf-smooth-manifold
+:::
+
 ::: definition def:smf-chart (Pürüzsüz harita)
 $M$ bir pürüzsüz manifold olsun. $M$'nin pürüzsüz yapısında bulunan bir haritaya $M$'nin bir **pürüzsüz harita**sı (smooth chart) denir. $\varphi(U)$ kümesi $\mathbb{R}^n$'nin açık bir yuvarı olan bir $(U, \varphi)$ pürüzsüz haritasının $U$ tanım kümesine pürüzsüz koordinat yuvarı (smooth coordinate ball) denir.
+:::
+
+::: lean def:smf-chart
 :::
 
 Uygulamada maksimal bir atlası hiçbir zaman yazmayız. Fazlasıyla büyüktür: örneğin her pürüzsüz haritanın, tanım kümesinin her açık alt kümesine kısıtlamasını içerir. Biz bir pürüzsüz atlas veririz ve @thm:smf-maximal-atlas onu bir pürüzsüz yapı yapar. Böylece iki stereografik haritasıyla birlikte $S^2$ bir pürüzsüz manifolddur. “$S^2$'nin bir pürüzsüz haritası” dediğimizde bu ikisiyle uyumlu herhangi bir haritayı kastederiz. Bir pürüzsüz manifoldun her noktası bir pürüzsüz koordinat yuvarı içindedir, çünkü bir pürüzsüz haritayı $\varphi(U)$ içinde $\varphi(p)$ çevresindeki bir yuvara kısıtlayabiliriz.

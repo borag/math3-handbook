@@ -1,7 +1,7 @@
 ---
 title: "Kök verisi"
 source: content/G12-lie-groups/10-compact-classification/05-ccls-root-datum.md
-source_hash: "5285c0cc"
+source_hash: "8820fc17"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $X$ ve $X^\vee$ sonlu ranklı serbest Abel grupları olsun. $\langle\ , \ \rangl
 3. $\alpha$'nın $\Phi$'deki rasyonel katları yalnızca $\pm\alpha$'dır.
 
 $T$, bir $G$ kompakt bağlantılı Lie grubunun maksimal simidi olsun. $G$ için, $T$'ye göre **kompakt grubun kök verisi** (root datum of a compact group), $\Phi^\vee$ eş köklerin kümesi olmak üzere $(X^*(T), \Phi, X_*(T), \Phi^\vee)$'dir.
+:::
+
+::: lean def:ccls-root-datum
 :::
 
 $(X, \Phi, X^\vee, \Phi^\vee)$'den $(X_1, \Phi_1, X_1^\vee, \Phi_1^\vee)$'ye bir izomorfizma, şu özelliği taşıyan bir $f \colon X^\vee \to X_1^\vee$ grup izomorfizmasıdır. $f_* \colon X \to X_1$, $\langle f_*\lambda, f(y)\rangle = \langle\lambda, y\rangle$ olan dönüşüm olsun. O zaman $f_*\Phi = \Phi_1$'dir ve her $\alpha \in \Phi$ için $f(\alpha^\vee) = (f_*\alpha)^\vee$'dir.
@@ -65,6 +68,9 @@ $SO(2n + 1)$ ile $Sp(n)$'nin satırları, iki yarının yer değiştirmesiyle bi
 
 ::: definition def:ccls-dual-datum (Dual kök verisi)
 Kök verisi $(X, \Phi, X^\vee, \Phi^\vee)$ olan bir **kompakt grubun dual verisi** (dual datum of a compact group) $(X^\vee, \Phi^\vee, X, \Phi)$'dir.
+:::
+
+::: lean def:ccls-dual-datum
 :::
 
 Demek ki $Sp(n)$'nin verisi $SO(2n + 1)$'in verisinin dualidir. $U(n)$ ve $SO(2n)$'nin verileri kendi duallerine eşittir. @fig:ccls-dual $n = 2$ durumunu gösterir.

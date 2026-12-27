@@ -1,7 +1,7 @@
 ---
 title: Alt cisimler
 source: content/A5-galois-theory/05-finite-fields/04-ffld-subfields.md
-source_hash: "55669365"
+source_hash: "a891c372"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ \{a \in \mathbb{F}_{p^n} : a^{p^m} = a\} . $$
 @prop:ffld-roots-xq gereğince $x^{p^n} - x$ polinomu $\mathbb{F}_{p^n}$ üzerinde farklı köklerle parçalanır. Bu yüzden onun çarpanı olan $x^{p^m} - x$ polinomunun $\mathbb{F}_{p^n}$ içinde $p^m$ farklı kökü vardır. @thm:ffld-existence teoreminin ispatındaki gibi, bu kökler $p^m$ elemanlı bir $E$ alt cismi oluşturur.
 
 Teklik için $E'$, $p^m$ elemanlı herhangi bir alt cisim olsun. @prop:ffld-roots-xq önermesini $E'$ için uygularsak $E'$ cisminin her elemanı $x^{p^m} - x$ polinomunun bir köküdür, yani $E' \subseteq E$ olur. İkisinin de $p^m$ elemanı vardır, bu yüzden $E' = E$ olur.
+:::
+
+::: lean thm:ffld-subfields
 :::
 
 Böylece $\mathbb{F}_{16}$ cismi $\mathbb{F}_2$ ve $\mathbb{F}_4$ cisimlerini içerir, $\mathbb{F}_8$ cismini içermez, çünkü 3, 4'ü bölmez. @ex:ffld-f16 örneğinde $\mathbb{F}_4$ alt cismi, $a^4 = a$ denkleminin çözüm kümesidir: bunlar $0$ ile mertebesi 3'ü bölen elemanlardır, yani $1$, $\alpha^5 = \alpha^2 + \alpha$ ve $\alpha^{10} = \alpha^2 + \alpha + 1$. $\alpha^5$ elemanının $x^2 + x + 1$ polinomunun bir kökü olduğunu kontrol edebilirsiniz. $\mathbb{F}_4 \setminus \mathbb{F}_2$ içindeki bir eleman böyle olmalıdır.

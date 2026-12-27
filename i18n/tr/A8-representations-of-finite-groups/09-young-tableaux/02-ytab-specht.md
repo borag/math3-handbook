@@ -1,7 +1,7 @@
 ---
 title: "Politabloitler ve Specht modülleri"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/02-ytab-specht.md
-source_hash: "cd33599e"
+source_hash: "361b5cf4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ bu, $\mathbb{C}[S_n]$ grup cebirinin bir elemanıdır. $S_n$'nin her temsili üz
 $t$, şekli $\lambda$ olan bir Young tablosu olsun. $M^\lambda$'nın
 $$ e_t = \kappa_t\{t\} = \sum_{q \in C_t} \varepsilon(q)\, \{qt\} $$
 vektörüne $t$'ye karşılık gelen **politabloit** (polytabloid) denir.
+:::
+
+::: lean def:ytab-polytabloid
 :::
 
 Bu toplamdaki $\{qt\}$ tabloitleri birbirinden farklıdır. Gerçekten, $\{qt\} = \{q't\}$ olması $q^{-1}q' \in R_t$ demektir; ayrıca $q^{-1}q' \in C_t$'dir ve $R_t \cap C_t = 1$ olduğundan $q = q'$ olur. Demek ki $e_t \ne 0$'dır ve $\{t\}$'nin $e_t$'deki katsayısı $1$'dir. @fig:ytab-polytabloid, $t = 12|3$ durumunu gösterir. Sütunları $\{1, 3\}$ ve $\{2\}$'dir, dolayısıyla $C_t = \{1, (1\ 3)\}$ ve
@@ -44,6 +47,9 @@ $t$ bir Young tablosu ve $\sigma \in S_n$ olsun.
 
 ::: definition def:ytab-specht (Specht modülü)
 $M^\lambda$'nın, şekli $\lambda$ olan bütün $t$ Young tablolarının $e_t$ politabloitleri tarafından gerilen $S^\lambda$ alt uzayına **Specht modülü** (Specht module) denir.
+:::
+
+::: lean def:ytab-specht
 :::
 
 @lem:ytab-polytabloid-action lemmasının 1. maddesi gereğince $S^\lambda$, $M^\lambda$'nın bir alt modülüdür. $S_n$, şekli $\lambda$ olan tablolar üzerinde geçişli etki ettiğinden herhangi bir politabloit tek başına onu üretir: sabit bir $t$ için $S^\lambda$, $\sigma e_t = e_{\sigma t}$ vektörleri tarafından gerilir. Demek ki $S^\lambda$ devirli bir modüldür. Her $e_t$'nin tabloitler tabanındaki koordinatları tam sayıdır.

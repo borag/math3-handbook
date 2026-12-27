@@ -1,7 +1,7 @@
 ---
 title: Farkas lemması ve alternatif teoremleri
 source: content/C4-optimization/01-convex-sets/06-cvxs-farkas.md
-source_hash: "8e19a44c"
+source_hash: "f06331b2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $Ax = b$ doğrusal denklem sisteminin ya bir çözümü vardır ya da $A^{\maths
 
 ## Farkas lemması
 
-::: theorem thm:cvxs-farkas (Farkas lemması)
+::: theorem thm:cvxs-farkas (Farkas lemması) {lean="none: Mathlib has no matrix form of the Farkas lemma and no proof that a finitely generated cone is closed"}
 $A$, $m \times k$ boyutlu bir matris ve $b \in \mathbb{R}^m$ olsun. Aşağıdaki iki sistemden tek birinin çözümü vardır.
 
 1. $x \in \mathbb{R}^k$ olmak üzere $Ax = b$ ve $x \ge 0$.
@@ -37,7 +37,7 @@ Konisi birinci bölge olan $a_1 = (1, 0)$, $a_2 = (1, 1)$ ve $a_3 = (0, 1)$ süt
 $$ \text{minimize edin: } \lVert Ax - b \rVert \quad \text{kısıtlar: } x \ge 0 . $$ {#eq:cvxs-nnls}
 @lem:cvxs-cone-projection gereğince, $w \ge 0$ için $z = Aw$ alınırsa, bir $x \ge 0$ noktası ancak ve ancak $r = b - Ax$ artığı $A^{\mathsf T} r \le 0$ ve $x^{\mathsf T} A^{\mathsf T} r = 0$ koşullarını sağlıyorsa @eq:cvxs-nnls problemini çözer. Son toplamın her $x_j (A^{\mathsf T} r)_j$ terimi $\le 0$'dır, bu yüzden her biri 0'dır: $x_j > 0$ olan bir sütun için $(A^{\mathsf T} r)_j = 0$ olur. C. Lawson ve R. Hanson'ın yöntemi, kullanımdaki sütunların bir $P$ kümesini tutar. $\lVert Ax - b \rVert$'nin en hızlı azaldığı yön olan, $(A^{\mathsf T} r)_j > 0$ değeri en büyük $j$ sütununu ekler [@lawson1974]. Sonra $P$'deki sütunlar üzerinde bir en küçük kareler problemi çözer ve bir ağırlık negatif olacaksa $x \ge 0$ sınırına geri adım atar.
 
-::: algorithm alg:cvxs-nnls-cone (Sonlu üreteçli bir koniye negatif olmayan en küçük karelerle izdüşüm)
+::: algorithm alg:cvxs-nnls-cone (Sonlu üreteçli bir koniye negatif olmayan en küçük karelerle izdüşüm) {lean="none: the routine is an iterative method on floating point numbers, and Mathlib has no specification for its output"}
 1. $x \leftarrow 0$, $P \leftarrow \emptyset$
 2. yineleyin:
 3. | $r \leftarrow b - Ax$, $w \leftarrow A^{\mathsf T} r$
@@ -57,7 +57,7 @@ $$ \text{minimize edin: } \lVert Ax - b \rVert \quad \text{kısıtlar: } x \ge 0
 
 Bu ciltteki sistemlerin çoğu, $x$'in serbest olduğu $Ax \le b$ eşitsizlikleridir. Bunlar lemmaya indirgenir.
 
-::: corollary cor:cvxs-farkas-inequalities (Eşitsizlikler için Farkas lemması)
+::: corollary cor:cvxs-farkas-inequalities (Eşitsizlikler için Farkas lemması) {lean="none: the proof needs the Farkas lemma, which Mathlib does not have in this form"}
 $A$, $m \times n$ boyutlu bir matris ve $b \in \mathbb{R}^m$ olsun. Aşağıdaki iki sistemden tek birinin çözümü vardır.
 
 1. $x \in \mathbb{R}^n$ olmak üzere $Ax \le b$.
@@ -78,7 +78,7 @@ $u = (1, 1, 0, 1, 0, 0)$ vektörü $\ge 0$'dır ve $A^{\mathsf T} u = (-2 - 1 + 
 
 Kesin eşitsizlikler bir adım daha ister: $Ax < 0$ sistemi ancak ve ancak $Ax \le -\mathbf{1}$ sistemi çözülebilirse çözülebilir; burada $\mathbf{1}$ birlerden oluşan vektördür. Gerçekten, $Ax < 0$ ise yeterince büyük bir $t > 0$ için $tx$, $A(tx) \le -\mathbf{1}$ koşulunu sağlar.
 
-::: corollary cor:cvxs-gordan (Gordan teoremi)
+::: corollary cor:cvxs-gordan (Gordan teoremi) {lean="none: the proof needs the Farkas lemma, which Mathlib does not have in this form"}
 $A$, $m \times n$ boyutlu bir matris olsun. Aşağıdaki iki sistemden tek birinin çözümü vardır.
 
 1. $x \in \mathbb{R}^n$ olmak üzere $Ax < 0$.

@@ -1,7 +1,7 @@
 ---
 title: "Gerçek ve kuaterniyonik temsiller"
 source: content/G12-lie-groups/06-representations-su2/08-sutw-types.md
-source_hash: "92a7f8a2"
+source_hash: "492c3cc4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $V$, bir $G$ grubunun sonlu boyutlu, indirgenemez bir karmaşık temsili olsun. 
 - $V$ üzerinde değişmez alterne bir $b \ne 0$ çift doğrusal formu varsa *kuaterniyonik*.
 
 Değişmez bir $b \ne 0$ çift doğrusal formu yoksa $V$ öz-dual değildir ve tipi *karmaşıktır*.
+:::
+
+::: lean def:sutw-type
 :::
 
 Burada $b$, $b(gv, gw) = b(v, w)$ ise değişmezdir. Değişmez bir $b$, bir $V \to V^*$, $v \mapsto b(v, \cdot)$ $G$-dönüşümüyle aynı şeydir. $V^*$ duali de indirgenemezdir. @prop:sutw-schur gereğince bir $b \ne 0$ dönüşümü birebir örtendir, dolayısıyla $V \cong V^*$ [öz-dual]{.idx}dir ve $b$ bir çarpan farkıyla biriciktir. $b'(v, w) = b(w, v)$ formu da değişmezdir, dolayısıyla $b' = cb$'dir ve $b'' = b$, $c = \pm1$ verir. O hâlde her $V$'nin yalnız bir tipi vardır.

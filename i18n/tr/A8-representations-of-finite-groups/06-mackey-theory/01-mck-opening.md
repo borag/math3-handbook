@@ -1,7 +1,7 @@
 ---
 title: "Çift yan kümeler"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/01-mck-opening.md
-source_hash: "a82f0b33"
+source_hash: "06e57239"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bölüm boyunca $G$ sonlu bir grup, $H$ ve $K$ alt gruplardır; temsiller $\math
 $H$ ve $K$, $G$'nin alt grupları ve $g \in G$ olsun. $g$'nin **çift yan küme**si (double coset) şu kümedir:
 $$ HgK = \{hgk : h \in H, \ k \in K\}. $$
 Bütün çift yan kümelerin kümesi $H \backslash G / K$ ile gösterilir.
+:::
+
+::: lean def:mck-double-coset
 :::
 
 $H \times K$ grubu $G$ üzerinde $(h, k) \cdot g = hgk^{-1}$ ile etki eder ve $g$'nin yörüngesi $HgK$'dir. Demek ki iki çift yan küme ya eşittir ya da ayrıktır ve $G$ onların ayrık birleşimidir. Her çift yan küme ile tam olarak bir ortak elemanı olan bir $S \subseteq G$ kümesi bir temsilciler kümesidir ve $G = \bigsqcup_{s \in S} HsK$ olur. $H = 1$ ise çift yan kümeler $gK$ sol yan kümeleridir. $K = 1$ ise $Hg$ sağ yan kümeleridir.

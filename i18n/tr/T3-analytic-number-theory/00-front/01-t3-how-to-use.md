@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/T3-analytic-number-theory/00-front/01-t3-how-to-use.md
-source_hash: "bb6651f2"
+source_hash: "b3bf7e4c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -65,13 +65,13 @@ Her bölümün parçaları aynıdır.
 9. Bir özet.
 10. Dört basamaklı bir merdivende alıştırmalar. Bir yıldız (★) bir kısmın doğrudan kullanımıdır. İki yıldız (★★) bir yöntem seçimi ya da iki kısmın birlikte kullanımını ister. Üç yıldız (★★★) bir fikir ister ve bazılarının ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir; bunların birçoğu özgün makalelerden alınmıştır. Her alıştırmanın, bölümünün sonunda bir çözümü ya da ipucu vardır.
 
-Bazı teoremler ispatsız ifade edilir, çünkü ispatları başka araçlar ya da kendilerine ait bir kitap gerektirir. Vinogradov ve Korobov'un sıfırsız bölgesi ve Weil'in Kloosterman toplamları için sınırı bunlardan ikisidir. Metin bunların her birini işaretler ve ispatının nerede bulunacağını söyler. On bölüm, başlığı “Bağlantı” ile başlayan bir kısımla biter. Bu kısım, bölümün, dayanılan kitapların dışındaki bir kitapla nerede buluştuğunu gösterir. Bu kitaplar T2 Cebirsel Sayı Teorisi, T9 Elek Yöntemleri, T18 Riemann Zeta Fonksiyonu, N7 Fonksiyonel Analiz, N8 Fourier Analizi ve N10 Dinamik Sistemler'dir. Bu kitabın sonraki hiçbir kısmı bir Bağlantı kısmını kullanmaz.
+Bazı teoremler ispatsız ifade edilir, çünkü ispatları başka araçlar ya da kendilerine ait bir kitap gerektirir. Vinogradov ve Korobov'un sıfırsız bölgesi ve Weil'in Kloosterman toplamları için sınırı bunlardan ikisidir. Metin bunların her birini işaretler ve ispatının nerede bulunacağını söyler. Yedi bölüm, başlığı “Bağlantı” ile başlayan bir kısımla biter; Bölüm 10, 11 ve 12'nin son kısmı ise planlanan bir cilde doğru ileriye bakar. Bu on kısmın her biri, bölümün, dayanılan kitapların dışındaki bir kitapla nerede buluştuğunu gösterir. Bu kitaplar T2 Cebirsel Sayı Teorisi, T9 Elek Yöntemleri, T18 Riemann Zeta Fonksiyonu, N7 Fonksiyonel Analiz, N8 Fourier Analizi ve N10 Dinamik Sistemler'dir. Bu kitabın sonraki hiçbir kısmı bu on kısımdan birini kullanmaz.
 
 ## Nasıl okunur
 
 Bu kitabın ispatlarının çoğu “toplam $x + O(x/\log x)$'tir” gibi bir kestirimle biter. Her ispatı elinizde kalemle okuyun ve her kestirime üç soru sorun.
 
-Birincisi, aşikâr sınırdan daha iyi midir? Mutlak değeri 1 olan $N$ sayının toplamı en çok $N$'dir. Kestirim yalnızca bundan küçük olduğu aralıkta bir şey söyler. İspatı okumadan önce bu aralığı bulun.
+Birincisi, aşikâr sınırdan daha iyi midir? Mutlak değeri 1 olan $N$ sayının toplamı mutlak değerce en çok $N$'dir. Kestirim yalnızca bundan küçük olduğu aralıkta bir şey söyler. İspatı okumadan önce bu aralığı bulun.
 
 İkincisi, sabit neye bağlıdır? Metin, sabitin bir harfe bağlı olduğu yerde $O_A(\cdot)$ ya da $O_\varepsilon(\cdot)$ yazar. İfadede bir $q$ modülü varsa sabitin $q$'ya bağlı olup olmadığını sorun. Bölüm 8'in tamamı bu soru üzerinedir.
 

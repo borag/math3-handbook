@@ -1,7 +1,7 @@
 ---
 title: "Noether teoremi"
 source: content/C8-classical-mechanics/05-symmetry-noether/03-symn-noether.md
-source_hash: "89fccf71"
+source_hash: "a9e2be71"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,10 +20,16 @@ $$ I_X(p, v) = \Bigl\langle\frac{\partial L}{\partial v}(p, v), X(p)\Bigr\rangle
 $X$'in $h_s$ akışı $L$'yi koruyorsa $I_X$, $h_s$'nin Noether integralidir.
 :::
 
+::: lean def:symn-noether-integral
+:::
+
 ::: theorem thm:symn-noether (Noether teoremi)
 $(Q, L)$ Lagranjiyen bir sistem ve $h_s$, üreteci $X$ olan tek parametreli bir simetri grubu olsun. O zaman
 $$ I_X = \Bigl\langle\frac{\partial L}{\partial v}, \frac{d}{ds}\Big|_{s=0} h_s\Bigr\rangle $$
 her hareket boyunca sabittir. $h_s$ yalnızca, $L$'yi koruyan bir $X$ alanının yerel akışıysa da aynısı doğrudur. $L$, $t$'ye bağlı değilse ve $W$ matrisi $TQ$ üzerinde tersinirse $I_X$, hareketlerin $TQ$ üzerindeki $Z$ alanının bir ilk integralidir.
+:::
+
+::: lean thm:symn-noether
 :::
 
 Bu, mekanik için **Noether teoremi**dir (Noether's theorem). İki ispat veriyoruz. Birincisi kısa bir hesaptır. İkincisi sabitin nereden geldiğini gösterir.

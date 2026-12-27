@@ -1,7 +1,7 @@
 ---
 title: "Bir diyagramın doldurmaları"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/01-ytab-opening.md
-source_hash: "a4a4352c"
+source_hash: "bf4accc3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $\lambda$, $n$'nin bir bölüntüsü olsun; onu Young diyagramıyla (@def:symr-y
 $\lambda$'nın diyagramının, her kutuda bir sayı olmak üzere, $1, \dots, n$ sayılarıyla bir doldurmasına şekli $\lambda$ olan bir **Young tablosu** (Young tableau) denir. $(i, j)$ kutusundaki sayı için $t(i, j)$ yazarız.
 :::
 
+::: lean def:ytab-tableau
+:::
+
 Demek ki bir Young tablosu, kutulardan $\{1, \dots, n\}$'ye birebir örten bir dönüşümdür ve her şekil için bunlardan $n!$ tane vardır. Bunlar @def:symr-tabloid tanımındaki doldurmalardır. $S_n$ grubu onların üzerinde etki eder: $\sigma t$, $(\sigma t)(i, j) = \sigma(t(i, j))$ olan tablodur. Bu etki serbest ve geçişlidir; dolayısıyla aynı şekle sahip $t$ ve $s$ tabloları için $s = \sigma t$ olan tek bir $\sigma$ vardır.
 
 ::: definition def:ytab-standard (Standart Young tablosu)
 Sayıları her satır boyunca soldan sağa ve her sütun boyunca yukarıdan aşağıya artan bir Young tablosuna **standart Young tablosu** (standard Young tableau) denir.
+:::
+
+::: lean def:ytab-standard
 :::
 
 Standart bir tabloda $1$ sayısı $(1, 1)$ kutusunda, $n$ sayısı ise hem satırının hem sütununun sonundaki bir kutudadır. Şekli $\lambda$ olan standart tablolar, @sec:symr-lattice kısmının, Young kafesinde $\lambda$'ya giden yollarla eşleştirdiği doldurmalardır. Demek ki sayıları $f^\lambda$'dır. $(3, 2)$ için @fig:ytab-opening içindeki beş standart tablonun satırları şunlardır:
@@ -32,6 +38,9 @@ Bir $t$ tablosu $\{1, \dots, n\}$'yi iki yolla parçalara ayırır: satırların
 
 ::: definition def:ytab-row-column-groups (Satır grubu ve sütun grubu)
 $t$ bir Young tablosu olsun. $R_t$ satır grubu, $t$'nin her satırının sayı kümesini kendi üzerine götüren $\sigma \in S_n$ permütasyonlarının grubudur. $C_t$ sütun grubu, $t$'nin her sütununun sayı kümesini kendi üzerine götüren permütasyonların grubudur.
+:::
+
+::: lean def:ytab-row-column-groups
 :::
 
 $t_0$, $1, \dots, n$ sayılarının satırlar boyunca sırayla yazıldığı tablo olsun. O zaman $R_{t_0}$, @def:symr-young-subgroup tanımındaki $S_\lambda$ Young alt grubudur. Genel olarak $R_t \cong S_{\lambda_1} \times S_{\lambda_2} \times \cdots$ ve $C_t \cong S_{\lambda'_1} \times S_{\lambda'_2} \times \cdots$ olur. Üç olgu tekrar tekrar kullanılır.

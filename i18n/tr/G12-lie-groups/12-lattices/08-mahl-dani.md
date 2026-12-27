@@ -1,7 +1,7 @@
 ---
 title: "Yörüngeler ve kesirlerle yaklaşım"
 source: content/G12-lie-groups/12-lattices/08-mahl-dani.md
-source_hash: "5a69a52e"
+source_hash: "08e965a4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Her irrasyonel $\alpha$ sayısı için $q\,\lVert q\alpha \rVert \le 1/\sqrt3$ o
 
 ::: proof
 $t > 1$ olsun. @cor:mahl-hermite gereğince $g_t\Lambda_\alpha$ kafesinin, $x = q\alpha - p$ ve $e^{2t}x^2 + e^{-2t}q^2 \le 2/\sqrt3$ olan, sıfırdan farklı bir $(e^tx, e^{-t}q)$ vektörü vardır. $q = 0$ ise $|x| \ge 1$'dir; bu yanlıştır, çünkü $e^2 > 2/\sqrt3$'tür. Demek ki $q \ge 1$ alabiliriz. Aritmetik ve geometrik ortalama arasındaki eşitsizlik gereğince $2q|x| \le 2/\sqrt3$'tür. Üstelik $0 < |x| < 2e^{-t}$'dir. $t$ büyükse bu $|x|$, herhangi bir sonlu $q'$ kümesinin sonlu sayıdaki $\lVert q'\alpha \rVert$ sayısından küçüktür. Demek ki tekrar tekrar yeni $q$ sayıları buluruz.
+:::
+
+::: lean prop:mahl-dirichlet
 :::
 
 ::: theorem thm:mahl-dani (Sınırlı yörüngeler) {lean="none: not in Mathlib"}

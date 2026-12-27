@@ -1,7 +1,7 @@
 ---
 title: "Güverte dönüşümleri ve grup etkileri"
 source: content/G5-algebraic-topology/04-covering-spaces/04-covr-deck.md
-source_hash: "7bfaf06f"
+source_hash: "5beb9aa2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ $\operatorname{Deck}(\tilde{X})$, $p$'nin her lifi üzerinde geçişli etki ediy
 
 Bazı kitaplar düzenli örtü der. Güverte dönüşümleri yolların yükseltmelerini yolların yükseltmelerine gönderdiğinden, güverte grubunun tek bir lif üzerinde geçişli etki etmesi yeterlidir. A3'ten, bir $H$ alt grubunun $N(H) = \{ g : g H g^{-1} = H \}$ normalleyenini hatırlayın (@def:act-centralizer). Bu, $\pi_1(X, x_0)$'ın, içinde $H$'nin normal olduğu en büyük alt grubudur.
 
-::: theorem thm:covr-deck-group (Güverte grubu)
+::: theorem thm:covr-deck-group (Güverte grubu) {lean="none: Mathlib has the deck group, but not its description by the normalizer"}
 $p \colon (\tilde{X}, \tilde{x}_0) \to (X, x_0)$, $H = p_* \pi_1(\tilde{X}, \tilde{x}_0)$ olmak üzere yukarıdaki gibi olsun ve $N(H)$, $H$'nin $\pi_1(X, x_0)$ içindeki normalleyeni olsun.
 
 1. Örtü uzayı, ancak ve ancak $H$, $\pi_1(X, x_0)$'ın normal bir alt grubu ise normaldir.
@@ -63,7 +63,7 @@ Bir $G$ grubu bir $Y$ uzayı üzerinde homeomorfizmalarla etki etsin. Her $y \in
 
 $g V \cap h V = g (V \cap g^{-1} h V)$ olduğundan, her $g \ne 1$ için $V \cap g V$'nin boş olması yeterlidir. Bir örtü uzayı etkisi serbesttir: $g y = y$, $g = 1$ olmasını gerektirir. Bazı kitaplar has süreksiz etki der, ama bu adın başka anlamları da vardır.
 
-::: lemma lem:covr-finite-free (Sonlu grupların serbest etkileri)
+::: lemma lem:covr-finite-free (Sonlu grupların serbest etkileri) {lean="none: this library has not stated it yet"}
 Sonlu bir $G$ grubunun Hausdorff bir $Y$ uzayı üzerindeki serbest etkisi bir örtü uzayı etkisidir.
 :::
 
@@ -71,7 +71,7 @@ Sonlu bir $G$ grubunun Hausdorff bir $Y$ uzayı üzerindeki serbest etkisi bir �
 $y \in Y$ ve $G = \{ g_1, \dots, g_k \}$ olsun. Etki serbest olduğundan $g_1 y, \dots, g_k y$ noktaları farklıdır. $Y$ Hausdorff olduğundan $g_i y \in W_i$ olan ikişer ikişer ayrık $W_i$ açık kümeleri vardır: her çifti ayırın ve $W_i$ olarak, $g_i y$'nin çevresindeki $k - 1$ kümenin kesişimini alın. $V = g_1^{-1} W_1 \cap \dots \cap g_k^{-1} W_k$ olsun. Bu, $y$'nin açık bir komşuluğudur ve $g_i V \subseteq W_i$ olur, dolayısıyla $g_i V$ kümeleri ikişer ikişer ayrıktır.
 :::
 
-::: theorem thm:covr-orbit (Örtü uzayı etkilerinin yörünge uzayları)
+::: theorem thm:covr-orbit (Örtü uzayı etkilerinin yörünge uzayları) {lean="none: this library has the covering map of part 1 and part 3, but not the normality and the deck group of part 1, and not part 2"}
 Bir $G$ grubu bir $Y$ uzayı üzerinde örtü uzayı etkisiyle etki etsin ve $q \colon Y \to Y / G$ bölüm dönüşümü olsun.
 
 1. $q$ dönüşümü bir örtü dönüşümüdür. $Y$ yol bağlantılıysa $q$ normal bir örtü dönüşümüdür ve güverte grubu $G$'dir.
@@ -91,7 +91,7 @@ Her $g \in G$, $Y$'nin $q \circ g = q$ olan bir homeomorfizmasıdır, yani bir g
 
 Madde 3'teki izomorfizma, $q(y_0)$'daki bir $f$ ilmeğinin sınıfını $g y_0 = \tilde{f}(1)$ olan $g$ elemanına gönderir; burada $\tilde{f}$, $f$'nin $y_0$'dan başlayan yükseltmesidir.
 
-::: corollary cor:covr-rpn (Projektif uzayın grubu)
+::: corollary cor:covr-rpn (Projektif uzayın grubu) {lean="none: the proof needs that the spheres are simply connected, which this library has not stated yet"}
 $n \ge 2$ için $\pi_1(\mathbb{R}P^n) \cong \mathbb{Z}/2$ olur. Üreteç, $S^n$'de bir noktadan antipodal noktasına giden bir yolun görüntüsünün sınıfıdır.
 :::
 
@@ -117,7 +117,7 @@ $m \ge 2$ olsun ve $r$, $m$ ile aralarında asal bir tam sayı olsun. $\zeta = e
 $$ k \cdot (z_1, z_2) = (\zeta^k z_1, \zeta^{k r} z_2) . $$ {#eq:covr-lens-action}
 $L(m, r) = S^3 / (\mathbb{Z}/m)$ yörünge uzayına **mercek uzayı** (lens space) denir. $m = 2$ ve $r = 1$ için etki $x \mapsto -x$'tir ve $L(2, 1) = \mathbb{R}P^3$ olur.
 
-::: proposition prop:covr-lens (Bir mercek uzayının grubu)
+::: proposition prop:covr-lens (Bir mercek uzayının grubu) {lean="none: the proof needs that the spheres are simply connected, which this library has not stated yet"}
 @eq:covr-lens-action etkisi bir örtü uzayı etkisidir ve $\pi_1(L(m, r)) \cong \mathbb{Z}/m$ olur.
 :::
 

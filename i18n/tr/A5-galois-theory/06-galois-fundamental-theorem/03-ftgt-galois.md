@@ -1,7 +1,7 @@
 ---
 title: Galois genişlemeleri
 source: content/A5-galois-theory/06-galois-fundamental-theorem/03-ftgt-galois.md
-source_hash: "10e04234"
+source_hash: "d21f6462"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bölüm 4, sonlu bir genişleme normal ve ayrılabilir olduğunda tam olarak $[L
 
 ::: definition def:ftgt-galois-extension (Galois genişlemesi)
 Normal ve ayrılabilir olan sonlu bir $L/K$ genişlemesine **Galois genişlemesi** (Galois extension) denir. Bu durumda $L$, $K$ üzerinde Galois'dır da denir.
+:::
+
+::: lean def:ftgt-galois-extension
 :::
 
 ## Dört denk koşul
@@ -37,6 +40,9 @@ Her $\sigma \in G$, $\alpha_i$ elemanlarını permüte eder. Bu yüzden $g$'nin 
 (b) ⇒ (a). $L = K(\alpha_1, \dots, \alpha_n)$ yazın ve $f$, $m_{\alpha_1}, \dots, m_{\alpha_n}$ arasındaki farklı polinomların çarpımı olsun. Her çarpan ayrılabilirdir ve iki farklı monik indirgenemez polinomun ortak kökü yoktur, bu yüzden $f$ ayrılabilirdir. $L/K$ normal olduğundan her çarpan $L$ üzerinde parçalanır. $f$'nin kökleri $\alpha_1, \dots, \alpha_n$ elemanlarını içerir, bu yüzden bu kökler $L$'yi $K$ üzerinde üretir. Böylece $L$, $f$'nin bir parçalanma cismidir.
 :::
 
+::: lean thm:ftgt-galois-equiv
+:::
+
 ::: figure fig:ftgt-galois-diamond {fig=a5-ftgt-galois-diamond width=0.95}
 @thm:ftgt-galois-equiv teoremindeki dört koşul ve ispatındaki gerektirme çevrimi. Her ok daha önceki bir sonucu kullanır. Otomorfizmalar üzerindeki sınır (a) ⇒ (c) verir, Artin teoremi (c) ⇒ (d) verir. Bir yörünge üzerindeki çarpım (d) ⇒ (b) verir, minimal polinomların çarpımı ise (b) ⇒ (a) verir.
 :::
@@ -53,6 +59,9 @@ burada $\beta$, $\sigma \in G$ için farklı $\sigma(\alpha)$ elemanları üzeri
 
 ::: proof
 İlk iddia yukarıdaki (d) ⇒ (b) adımıdır, çünkü $L^G = K$. İkincisi yörünge-sabitleyen teoremidir (A3, @thm:act-orbit-stabilizer).
+:::
+
+::: lean prop:ftgt-orbit-minpoly
 :::
 
 $\alpha$'nın $K$ üzerindeki eşlenikleri, yani $m_\alpha$'nın kökleri, böylece Galois grubu altındaki görüntüleridir. Örneğin $\mathbb{Q}(\sqrt 2, \sqrt 3)$ içinde $\sqrt 2 + \sqrt 3$'ün $V_4$ altındaki yörüngesi $\{\pm\sqrt 2 \pm \sqrt 3\}$ kümesidir. Bu dört elemandır ve dört çarpanın çarpımı $x^4 - 10x^2 + 1$ olur.
@@ -76,6 +85,9 @@ $L/K$ Galois olsun ve $E$ bir ara cisim olsun. O zaman $L/E$ Galois'dır ve $\op
 
 ::: proof
 \(a) koşuluna göre $L$, $K$ üzerinde ayrılabilir bir $f \in K[x]$ polinomunun parçalanma cismidir. O zaman $L$, $E$ üzerinde de $f$'nin kökleriyle üretilir, yani $f$'nin $E$ üzerindeki parçalanma cismidir. Böylece (a) koşuluna göre $L/E$ Galois'dır ve (c) koşuluna göre $\lvert\operatorname{Gal}(L/E)\rvert = [L : E]$. $E$'yi sabit bırakan bir otomorfizma $K$'yı da sabit bırakır, bu yüzden $\operatorname{Gal}(L/E) \subseteq \operatorname{Gal}(L/K)$.
+:::
+
+::: lean prop:ftgt-galois-over-intermediate
 :::
 
 $E$ cisminin kendisinin $K$ üzerinde Galois olması gerekmez: $\mathbb{Q}(\sqrt[3]{2})$, $\mathbb{Q}$'nun Galois genişlemesi olan $\mathbb{Q}(\sqrt[3]{2}, \omega)$ içinde yer alır. Hangi ara cisimlerin $K$ üzerinde Galois olduğu, temel teoremin 3. maddesinin konusudur.

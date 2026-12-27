@@ -1,7 +1,7 @@
 ---
 title: Zayıf karıştırıcı genişlemeler
 source: content/N16-ergodic-theory/11-multiple-recurrence/06-fmr-weak-mixing-extensions.md
-source_hash: "22e9fd21"
+source_hash: "cf40c012"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ $$ \frac1N \sum_{n=0}^{N-1} \Big( \prod_{j=1}^{m} U^{jn} f_j - \prod_{j=1}^{m} U
 :::
 
 ::: proof
-*Madde 1, lifler üzerinde ortalaması olmayan bir fonksiyon.* $m \ge 1$ için şu iddiayı ele alıyoruz: bir $i \le m$ için $\mathbb{E}[f_i \mid \mathcal{Y}] = 0$ ise $u_n = \prod_{j \le m} U^{jn} f_j$'nin ortalamaları $L^2(\mu)$'de $0$'a yakınsar. $m$ için iddia, $m$ için madde 1'i gerektirir. Çünkü @eq:fmr-replace içindeki fark, @lem:fmr-telescope ispatındaki gibi, aynı biçimde $m$ çarpımın toplamıdır. Bunların her birinin bir $U^{jn}(f_j - \mathbb{E}[f_j \mid \mathcal{Y}])$ çarpanı vardır. İddiayı $m$ üzerinden tümevarımla ispatlıyoruz. Bütün $j$'ler için $\lvert f_j \rvert \le 1$ olduğunu varsayabiliriz.
+*Madde 1, lifler üzerinde ortalaması $0$ olan bir fonksiyon.* $m \ge 1$ için şu iddiayı ele alıyoruz: bir $i \le m$ için $\mathbb{E}[f_i \mid \mathcal{Y}] = 0$ ise $u_n = \prod_{j \le m} U^{jn} f_j$'nin ortalamaları $L^2(\mu)$'de $0$'a yakınsar. $m$ için iddia, $m$ için madde 1'i gerektirir. Çünkü @eq:fmr-replace içindeki fark, @lem:fmr-telescope ispatındaki gibi, aynı biçimde $m$ çarpımın toplamıdır. Bunların her birinin bir $U^{jn}(f_j - \mathbb{E}[f_j \mid \mathcal{Y}])$ çarpanı vardır. İddiayı $m$ üzerinden tümevarımla ispatlıyoruz. Bütün $j$'ler için $\lvert f_j \rvert \le 1$ olduğunu varsayabiliriz.
 
 *Tek çarpan.* $m = 1$ için $\int f_1 \, d\mu = \int \mathbb{E}[f_1 \mid \mathcal{Y}] \, d\mu = 0$'dır. $T$ ergodik olduğundan, ortalama ergodik teorem gereğince $U^n f_1$'in ortalamaları $0$'a yakınsar.
 
@@ -65,5 +65,5 @@ Aşikâr $\mathcal{Y}$ için madde 1, @thm:wmx-multiple teoremidir.
 ::: check chk:fmr-weak-mixing-extensions
 1. $F(x, y) = (x + \alpha, y + x)$ çarpık çarpımı, birinci koordinatının zayıf karıştırıcı bir genişlemesi midir?
 2. $m = 2$ için madde 1 neden @lem:fmr-fiber-correlations sonucundan hemen çıkmaz?
-3. İspat, $\gamma_h$'ye $i$'nin katları boyunca ihtiyaç duyar. $i$ sayısı nereden gelir?
+3. İspat, $b_l$'ye $i$'nin katları boyunca ihtiyaç duyar. $i$ sayısı nereden gelir?
 :::

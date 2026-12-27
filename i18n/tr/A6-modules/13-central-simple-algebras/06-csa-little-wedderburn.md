@@ -1,7 +1,7 @@
 ---
 title: Wedderburn'ün küçük teoremi
 source: content/A6-modules/13-central-simple-algebras/06-csa-little-wedderburn.md
-source_hash: "962c33dc"
+source_hash: "78cc5704"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $\mathbb{R}$ üzerinde değişmeli olmayan bir bölme cebiri vardır: kuaterniyo
 
 ::: theorem thm:csa-little-wedderburn (Wedderburn'ün küçük teoremi)
 Her sonlu bölme halkası değişmelidir, yani bir cisimdir.
+:::
+
+::: lean thm:csa-little-wedderburn
 :::
 
 Bu teoreme **Wedderburn'ün küçük teoremi** (Wedderburn's little theorem) denir [@wedderburn1905]. A4, @exr:rng-wedderburn olarak yönlendirmeli bir ispat verdi ve aşağıdaki ispat aynı yolu izler.

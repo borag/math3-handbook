@@ -1,7 +1,7 @@
 ---
 title: "Kareler ortalaması"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/06-anbv-mean-square.md
-source_hash: "8b009769"
+source_hash: "e02d6edc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Bütün $Q \le 1000$ için, $\psi$ ile alınan kareler toplamı; iki eksen de lo
 
 ## Daha büyük modüller neden olanaklı
 
-$Q > \sqrt x$ için bir önceki kısım hiçbir şey söylemez; burada ise $Q$ neredeyse $x$ kadar büyük olabilir. Bunun nedeni sınıfların sayısıdır. $Q$'ya kadar $\sum_{q \le Q} \varphi(q) \approx 0.304 \, Q^2$ sınıf vardır. $Q \ge x (\log x)^{-A}$ için teorem, bir sınıfa düşen kareler ortalamasının en çok $\frac{x \log x}{Q}$'nun sabit bir katı olduğunu söyler; bu, rastgele hataların büyüklüğüdür. Demek ki hemen hemen bütün $q$ ve $a$ ikilileri için hata küçüktür.
+$Q > \sqrt x$ için @thm:anbv-bombieri-vinogradov hiçbir şey söylemez; burada ise $Q$ neredeyse $x$ kadar büyük olabilir. Bunun nedeni sınıfların sayısıdır. $Q$'ya kadar $\sum_{q \le Q} \varphi(q) \approx 0.304 \, Q^2$ sınıf vardır. $Q \ge x (\log x)^{-A}$ için teorem, bir sınıfa düşen kareler ortalamasının en çok $\frac{x \log x}{Q}$'nun sabit bir katı olduğunu söyler; bu, rastgele hataların büyüklüğüdür. Demek ki hemen hemen bütün $q$ ve $a$ ikilileri için hata küçüktür.
 
 En kötü sınıfa geri dönebilir miyiz? En büyük kare en çok bütün karelerin toplamıdır. @eq:anbv-bdh içindeki toplamın, tablonun düşündürdüğü gibi, her $Q$ için $O(Qx \log x)$ olduğunu varsayalım. O zaman Cauchy eşitsizliği gereğince $q \le Q$ için en büyük hataların toplamı $O(Q \sqrt{x \log x})$'tir ve bu, yalnızca $Q < \sqrt x$ için $x$'ten küçüktür. Aynı engelle karşılaşırız. $a = 1$ gibi sabit tutulan tek bir sınıf için ise kareler ortalaması hiçbir şey söylemez.
 

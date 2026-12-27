@@ -1,7 +1,7 @@
 ---
 title: Köklerin ötesinde
 source: content/A5-galois-theory/09-quintic/06-quin-beyond.md
-source_hash: "fc001131"
+source_hash: "69c6a665"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,8 +20,14 @@ $K$, karakteristiği 0 olan bir cisim olsun. $f \in K[x]$, $n$. dereceden indirg
 $\beta = g(\alpha)$ olduğundan $K(\beta) \subseteq K(\alpha)$ olur. İkisinin de $K$ üzerindeki derecesi $n$'dir, bu yüzden kule yasasına göre eşittirler. $L$, $f$'nin bir parçalanma cismi ve $G = \operatorname{Gal}(L/K)$ olsun. $\prod_{\sigma \in G} (x - \sigma(\beta))$ polinomunun katsayıları $L^G = K$ içindedir (@thm:ftgt-fundamental) ve $\beta$ bu polinomun bir köküdür, bu yüzden $\beta$'nın minimal polinomu $h$ onu böler. Dolayısıyla $h$'nin her kökü bir $\sigma \in G$ için $\sigma(\beta) = g(\sigma(\alpha))$ biçimindedir ve $L$ içinde yer alır. Böylece $h$'nin $L$ içindeki parçalanma cismi $M$ için $M \subseteq L$ olur. $K(\beta) = K(\alpha)$ eşitliğine $\sigma$ uygulamak $K(\sigma\beta) = K(\sigma\alpha)$ verir, bu yüzden $M$, $f$'nin her $\sigma(\alpha)$ kökünü içerir. Demek ki $M = L$.
 :::
 
+::: lean prop:quin-bring
+:::
+
 ::: definition def:quin-bring-form (Bring biçimi)
 Bir $a$ sabiti için $x^5 + x + a$ biçiminde olan beşinci dereceden polinomun **Bring biçimi**nde (Bring's form) olduğu söylenir.
+:::
+
+::: lean def:quin-bring-form
 :::
 
 Bring 1786'da, Jerrard ise 1834'te, $g$ polinomu 4. dereceden olan ve her beşinci dereceden denklemi $y^5 + by + c$ biçimine getiren bir $y = g(x)$ yerine koyması buldu. Bu yerine koymanın katsayıları bir ikinci dereceden ve bir üçüncü dereceden denklemden gelir, bu yüzden yalnızca karekök ve küpkök gerektirir. Sonra $\lambda^4 = b$ olacak şekilde $y = \lambda z$ ölçeklemesi $z^5 + z + c/\lambda^5$ verir ve bu Bring biçimindedir. Bu adımlar kök kullanır, bu yüzden @prop:quin-bring ve @thm:quin-abel-ruffini gereğince $a$ bir değişken olduğunda $x^5 + x + a$ beşinci dereceden polinomu köklerle çözülebilir değildir. Geriye tek değişkenli bir fonksiyon kalır: $x^5 + x + a$ polinomunun, küçük $a$ için $-a$ yakınındaki $B(a)$ kökü. Buna Bring radikali denir. Bununla ve köklerle her beşinci dereceden denklem çözülebilir.

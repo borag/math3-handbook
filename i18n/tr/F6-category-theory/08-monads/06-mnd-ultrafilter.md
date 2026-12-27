@@ -1,7 +1,7 @@
 ---
 title: "Ultrafiltre monadı"
 source: content/F6-category-theory/08-monads/06-mnd-ultrafilter.md
-source_hash: "64bf678b"
+source_hash: "fe846e28"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Sonsuz bir küme üzerinde, tümleyeni sonlu olan kümeler bir filtre oluşturur
 3. | her $A \subseteq X$ için: $A$ ve $X \setminus A$'dan $\mathcal{F}$ içinde olanların sayısı bir değilse $\mathcal{F}$'yi eleyin
 4. | her $A, B \subseteq X$ için: $A \in \mathcal{F}$, $A \subseteq B$ ve $B \notin \mathcal{F}$ ise ya da $A, B \in \mathcal{F}$ ve $A \cap B \notin \mathcal{F}$ ise $\mathcal{F}$'yi eleyin
 5. | $\mathcal{F}$'yi kaydedin
+:::
+
+::: lean alg:mnd-ultrafilter
 :::
 
 $2^{2^n}$ aile vardır ve her test $O(4^n)$ adım alır, bu yüzden program $n = 4$'te durur. Tam olarak $n$ ultrafiltre bulur ve hepsi esastır. Alt kümeler bit maskeleri olmak üzere, bir ailenin testi şudur.

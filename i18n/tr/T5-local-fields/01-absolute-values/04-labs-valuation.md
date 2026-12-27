@@ -1,7 +1,7 @@
 ---
 title: "Değerlemeler"
 source: content/T5-local-fields/01-absolute-values/04-labs-valuation.md
-source_hash: "7afcb19f"
+source_hash: "da2a785f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Değerleri $\mathbb{Z}$ olan bir $v$ değerlemesinin düzeyleri. $v \geq 0$ disk
 $K$, Arşimetçi olmayan bir değerlemeli cisim olsun. $\mathcal{O}_K$ halkası $K$'nin değerleme halkasıdır. $k = \mathcal{O}_K/\mathfrak{m}_K$ cismine $K$'nin kalan sınıfı cismi, yani bir **değerlemeli cismin kalan sınıfı cismi** (residue field of a valued field) denir. $x \in \mathcal{O}_K$'nin sınıfı için $\bar x \in k$ yazarız.
 :::
 
+::: lean def:labs-residue-field
+:::
+
 Aşikâr mutlak değer için $\mathcal{O}_K = K$, $\mathfrak{m}_K = 0$ ve $k = K$'dir.
 
 ::: example ex:labs-residue-fields (Üç kalan sınıfı cismi)
@@ -60,6 +63,9 @@ $a > 0$ olsun. $a \notin \Gamma$ ise $a$ ile $2a$ arasında $\Gamma$'nın iki fa
 $a = 0$ olsun. Her $\varepsilon > 0$ için $0 < \gamma < \varepsilon$ olan bir $\gamma \in \Gamma$ vardır. $\gamma$'nın katları, uzunluğu $\varepsilon$ olan her aralıkla kesişir. Demek ki $\Gamma$ yoğundur.
 :::
 
+::: lean prop:labs-value-group
+:::
+
 Aşikâr değilse ve $a > 0$ ile $v(K^\times) = a\mathbb{Z}$ ise mutlak değere *ayrık* denir. O zaman sabit çarpanı, değer grubu $\mathbb{Z}$ olacak biçimde seçebiliriz. Bu normalleştirilmiş değerleme bir [[discrete-valuation|ayrık değerlemedir]] ve onun için $v_K$ yazarız. $v_K(\pi) = 1$ olan bir $\pi$ elemanı bir [[uniformizer|yerel üreteçtir]]. Her $x \in K^\times$, $n = v_K(x)$ ve $\lvert u \rvert = 1$ ile $x = \pi^nu$'dur. $\mathcal{O}_K$ halkası bir ayrık değerleme halkasıdır ve sıfırdan farklı idealleri, $n \geq 0$ olmak üzere $\pi^n\mathcal{O}_K$'dir.
 
 Değer grubu yoğunsa hiçbir yerel üreteç yoktur.
@@ -85,6 +91,9 @@ $\lvert x \rvert_1$ ve $\lvert x \rvert_2$, bir $K$ cismi üzerinde, değerleme 
 1. İki halkadan hiçbiri $K$ olmadığından her iki mutlak değer de aşikâr değildir. $\lvert x \rvert_2 < 1$ ve $x \neq 0$ olsun. O zaman $\lvert x^{-1} \rvert_2 > 1$'dir, dolayısıyla $x^{-1} \notin \mathcal{O}_2$ olur. Demek ki $x^{-1} \notin \mathcal{O}_1$'dir ve bu, $\lvert x \rvert_1 < 1$ demektir. Dolayısıyla, iki mutlak değerin yeri değiştirilmiş olarak, @prop:padl-equivalent önermesinin 3. maddesi geçerlidir. Demek ki bunlar denktir. $\lvert x \rvert$'in bir kuvvetinin birim diski aynıdır, dolayısıyla halkalar eşittir.
 
 2. Denk mutlak değerlerin halkasının aynı olduğunu gördük. Tersine, $\mathcal{O}_1 = \mathcal{O}_2$ olsun. Bu halka $K$ değilse 1. maddeyi kullanırız. $K$ ise bütün $x \neq 0$ için $\lvert x \rvert \leq 1$ ve $\lvert x^{-1} \rvert \leq 1$'dir. Demek ki her iki mutlak değer de aşikârdır ve bunlar eşittir.
+:::
+
+::: lean prop:labs-same-ring
 :::
 
 1\. madde, $\mathcal{O}_1$ ile $K$ arasında bu türden başka hiçbir halka olmadığını söyler. Gerçekte $\mathcal{O}_K$ ile $K$'nin kesin olarak arasında hiçbir halka yoktur. $R \subseteq K$, $\mathcal{O}_K$'yi ve bir $y$ elemanını daha içeren bir halka olsun, dolayısıyla $\lvert y \rvert > 1$'dir. Her $x \in K$ için $\lvert x \rvert \leq \lvert y \rvert^n$ olan bir $n$ vardır. Demek ki $xy^{-n} \in \mathcal{O}_K$ ve $x \in R$'dir. Bunu @exr:labs-rank-two alıştırmasında, hiçbir mutlak değerin vermediği değerleme halkaları bulmak için kullanıyoruz.

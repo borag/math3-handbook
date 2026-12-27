@@ -1,7 +1,7 @@
 ---
 title: "Herhangi bir ölçü"
 source: content/N13-harmonic-analysis/01-maximal-function/05-hmx-besicovitch.md
-source_hash: "8258a983"
+source_hash: "a565f1a0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Merkezler üzerindeki koşul gereklidir. $\mu$, düzlem üzerinde, $0$'da ve bir
 
 ::: theorem thm:hmx-besicovitch (Besicovitch örtü teoremi)
 $N_n = 50^n$ olsun. $A \subseteq \mathbb{R}^n$ sınırlı olsun ve her $x \in A$ için $\bar{B}(x)$, merkezi $x$ ve yarıçapı $r(x) > 0$ olan bir kapalı yuvar olsun. O zaman bu yuvarların $N_n$ tane sayılabilir $\mathcal{G}_1, \dots, \mathcal{G}_{N_n}$ alt ailesi vardır; öyle ki her $\mathcal{G}_i$'nin yuvarları ayrıktır ve bütün $\mathcal{G}_i$'lerin yuvarları birlikte $A$'yı örter.
+:::
+
+::: lean thm:hmx-besicovitch
 :::
 
 Bu, **Besicovitch örtü teoremi**dir (Besicovitch covering theorem). Yuvarları birbiri ardına seçeriz; her seferinde, merkezi henüz örtülmemiş olanlar arasından hemen hemen en büyük olan birini alırız. Seçilen yuvarlar $A$'yı örter. Her biri, kendisinden önce seçilen yuvarların $N_n$'den azıyla kesişir, dolayısıyla yuvarları $N_n$ renkle, aynı renkten yuvarlar ayrık olacak biçimde boyayabiliriz. Bu sayım için, sonraki yuvarla yaklaşık aynı büyüklükte olan bir yuvar hacimle, çok daha büyük olan bir yuvar ise açılarla ele alınır.
@@ -95,6 +98,9 @@ Bir $r > 0$ için $\mu(B_r(x)) = 0$ olan $x$ noktaları, merkezi rasyonel, yarı
 *Madde 2.* $f$ fonksiyonu $L^1_{\mathrm{loc}}(\mu)$'dedir, çünkü $\nu$ sınırlı kümeler üzerinde sonludur. 1. madde gereğince, $\mu$-hemen her $x$ için $\nu_s(B_r(x)) / \mu(B_r(x)) \to 0$ olduğunu göstermek yeter. $Z$, $\mu(Z) = 0$ ve $\nu_s(\mathbb{R}^n \setminus Z) = 0$ olan bir Borel kümesi olsun. $\alpha, \rho > 0$'ı sabit tutalım ve $D$, $x$ çevresindeki bütün yuvarların ölçüsünün pozitif olduğu ve oranın üst limitinin $\alpha$'nın üstünde olduğu $x \in B_\rho(0) \setminus Z$ noktalarının kümesi olsun.
 
 $\varepsilon > 0$ olsun. $\nu_s$ ölçüsü kompakt kümeler üzerinde sonludur, dolayısıyla bir Radon ölçüsüdür (@thm:rmk-regular). $\nu_s(B_\rho(0) \setminus Z) = 0$ olduğundan, $\nu_s(U) < \varepsilon$ olan bir $U \supseteq B_\rho(0) \setminus Z$ açık kümesi vardır. Her $x \in D$ için $\nu_s(B_r(x)) > \alpha \, \mu(B_r(x))$ olan bir $B_r(x) \subseteq U$ yuvarı vardır. @thm:hmx-radon teoreminin ispatındaki gibi, o zaman $U$'da merkezi $x$ olan ve aynı özelliği taşıyan bir kapalı yuvar vardır. @thm:hmx-besicovitch, $D$'yi bu türden ayrık yuvarların $N_n$ ailesiyle örter. Demek ki $D$, $\mu$ ölçüsü en çok $\frac{N_n}{\alpha} \nu_s(U) < \frac{N_n \varepsilon}{\alpha}$ olan bir Borel kümesinin içindedir. Bu, her $\varepsilon$ için geçerlidir, dolayısıyla $D$, sıfır ölçülü bir kümenin alt kümesidir. Son olarak sayılabilir çoklukta $\alpha \to 0$ ve $\rho \to \infty$ alın.
+:::
+
+::: lean cor:hmx-differentiation
 :::
 
 ::: check chk:hmx-besicovitch

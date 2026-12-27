@@ -1,7 +1,7 @@
 ---
 title: Çarpımsal grup
 source: content/A5-galois-theory/05-finite-fields/03-ffld-cyclic.md
-source_hash: "e735b20d"
+source_hash: "34c026f7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:ffld-generator (Üreteç ve ayrık logaritma)
 $\mathbb{F}_q$ bir sonlu cisim olsun. $g^0, g^1, \dots, g^{q-2}$ kuvvetleri $\mathbb{F}_q^\times$ grubunun bütün elemanları olan bir $g$ elemanına **çarpımsal grubun üreteci** (generator of the multiplicative group) denir. Böyle bir $g$ ve $a \in \mathbb{F}_q^\times$ için, $0 \leq k < q - 1$ ve $g^k = a$ koşullarını sağlayan tek $k$ sayısına $a$'nın $g$ tabanına göre **sonlu cisimde ayrık logaritma**sı (discrete logarithm in a finite field) denir. Bunu, T1'in bir asal modülünde yaptığı gibi, $\operatorname{ind}_g(a)$ diye yazarız.
+:::
+
+::: lean def:ffld-generator
 :::
 
 ::: proposition prop:ffld-generators (Çarpımsal grubun üreteçleri)
@@ -26,6 +29,9 @@ $q$ bir asal kuvveti olsun.
 1. $\mathbb{F}_q^\times$, kendisinin sonlu bir alt grubudur, bu yüzden @prop:fab-field-cyclic gereğince devirlidir. $q - 1$ elemanı vardır.
 2. Mertebesi $m$ olan ve $g$ ile üretilen devirli bir grupta $g^k$ elemanının mertebesi $m/\gcd(k, m)$'dir. Yani $g^k$'nin mertebesi ancak ve ancak $\gcd(k, m) = 1$ olduğunda $m$'dir ve $0 \leq k < m$ olan böyle $\varphi(m)$ tane $k$ vardır.
 3. $m = q - 1$ olsun ve $d$, $a$'nın mertebesi olsun; $d$, $m$'yi böler. $d < m$ ise $m/d > 1$ sayısının bir $\ell$ asal çarpanı vardır ve $d$, $m/\ell$'yi böler. O zaman $a^{m/\ell} = 1$ olur. Tersine, bir $\ell$ için $a^{m/\ell} = 1$ ise $d \leq m/\ell < m$ olur.
+:::
+
+::: lean prop:ffld-generators
 :::
 
 Madde 3'teki test yalnızca $q - 1$'i bölen asallara ihtiyaç duyar ve her asal için tek bir kuvvet hesaplar. Rastgele bir eleman $\varphi(q - 1)/(q - 1)$ olasılıkla üreteçtir ve bu olasılık bu bölümdeki her cisim için en az $1/3$'tür. Bu yüzden elemanlar üzerindeki bir arama birkaç denemeden sonra biter.

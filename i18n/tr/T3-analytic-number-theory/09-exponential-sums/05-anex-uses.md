@@ -1,7 +1,7 @@
 ---
 title: "Üç uygulama"
 source: content/T3-analytic-number-theory/09-exponential-sums/05-anex-uses.md
-source_hash: "fa926384"
+source_hash: "ae0631db"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ $$ \Big|\sum_{N < n \le N'} n^{-it} \Big| \le 52 \, N^{1 - 2^{-u - 2}} . $$ {#eq
 :::
 
 ::: proof
-$k = \lfloor u \rfloor + 2$ ve $K = 2^{k - 1}$ olsun; demek ki $k \ge 3$ ve $1 < k - u \le 2$'dir. $[N, 2N]$ üzerinde $f(x) = -\frac{t}{2\pi} \log x$ için @thm:anex-kth-derivative teoremini $\lambda = \frac{(k - 1)! \, t}{2\pi (2N)^k}$ ve $R = 2^k$ ile kullanırız. $t = N^u$ olduğundan $\lambda \le (k - 1)! \, N^{-1}$ ve $\frac1\lambda \le 2\pi \, 2^k \, N^2$ olur. Hem $(k - 1)!$ hem $2\pi \, 2^k$ en çok $4^{K - 1}$'dir ($k = 3$ için bu sayılar 2, 50.3 ve 64'tür). Demek ki bunların $2K - 2$. mertebeden kökleri en çok 2'dir. Ayrıca $R^{2/K} = 2^{2k/K} \le 2^{3/2} \le 3$'tür. Teorem $36 N^{1 - \frac{1}{2K - 2}} + 16 N^{1 - \frac 2K + \frac{1}{K - 1}}$ sınırını verir. Burada $K \ge 4$ olduğundan $\frac2K - \frac{1}{K - 1} = \frac{K - 2}{K (K - 1)} \ge \frac{1}{2K - 2}$'dir. Demek ki toplam en çok $52 N^{1 - \frac{1}{2K - 2}}$'dir. Son olarak $\frac{1}{2K - 2} \ge \frac{1}{2K} = 2^{-k} \ge 2^{-u - 2}$'dir.
+$k = \lfloor u \rfloor + 2$ ve $K = 2^{k - 1}$ olsun; demek ki $k \ge 3$ ve $1 < k - u \le 2$'dir. $[N, 2N]$ üzerinde $f(x) = -\frac{t}{2\pi} \log x$ için @thm:anex-kth-derivative teoremini $\lambda = \frac{(k - 1)! \, t}{2\pi (2N)^k}$ ve $R = 2^k$ ile kullanırız. $t = N^u$ olduğundan $\lambda \le (k - 1)! \, N^{-1}$ ve $\frac1\lambda \le 2\pi \, 2^k \, N^2$ olur. Hem $(k - 1)!$ hem $2\pi \, 2^k$ en çok $4^{K - 1}$'dir ($k = 3$ için bu sayılar 2, 50.3 ve 64'tür). Demek ki bunların $2K - 2$. mertebeden kökleri en çok 2'dir. Ayrıca $R^{2/K} = 2^{2k/K} \le 2^{3/2} \le 3$'tür. Teorem $36 N^{1 - \frac{1}{2K - 2}} + 16 N^{1 - \frac 2K + \frac{1}{K - 1}}$ sınırını verir. Burada $K \ge 4$ olduğundan $\frac2K - \frac{1}{K - 1} = \frac{K - 2}{K (K - 1)} \ge \frac{1}{2K - 2}$'dir. Demek ki toplam mutlak değerce en çok $52 N^{1 - \frac{1}{2K - 2}}$'dir. Son olarak $\frac{1}{2K - 2} \ge \frac{1}{2K} = 2^{-k} \ge 2^{-u - 2}$'dir.
 :::
 
 ::: theorem thm:anex-littlewood (Littlewood)

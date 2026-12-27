@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N13-harmonic-analysis/12-kakeya/exercises.md
-source_hash: "b8160627"
+source_hash: "8618ff8a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -85,6 +85,9 @@ $k = 6$ olsun. Altı eşit $\alpha_6$ oranıyla başlayın ve ağacın kesin ala
 
 ::: exercise exr:hkk-lean {level=2 lean=true}
 $\alpha_k = 1 - \frac{\log k}{k}$ olsun. $k \to \infty$ için $\alpha_k^{2k} + 2(1 - \alpha_k) \to 0$ olduğunu Lean'de ispatlayın.
+:::
+
+::: lean exr:hkk-lean
 :::
 
 ## Konuşalım

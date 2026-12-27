@@ -1,7 +1,7 @@
 ---
 title: "CW kompleksleri"
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/02-cw-complexes.md
-source_hash: "593644ac"
+source_hash: "03a2d20f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $X$ bir CW kompleksi ve $\alpha \in J_n$ olsun. $\alpha$ hücresinin **karakteri
 
 @lem:cw-attach gereğince $\Phi_\alpha$ dönüşümü $\operatorname{int} D^n$'yi homeomorfizmayla $e_\alpha$ üzerine gönderir ve $e_\alpha$, $X^n$ içinde açıktır. Ama $e_\alpha$'nın $X$ içinde açık olması gerekmez, çünkü ona daha yüksek boyutlu hücreler yapışır. Örneğin simidin $a$ $1$-hücresi $T^2$ içinde açık değildir, çünkü $a$'nın bir noktasının çevresindeki her disk $2$-hücreyle kesişir. Kapalı hücre kompakt bir kümenin görüntüsüdür, bu yüzden kompakttır (@thm:tcpt-image). Süreklilik gereğince $e_\alpha$'nın kapanışı içindedir.
 
-::: lemma lem:cw-topology (Bir CW kompleksinin topolojisi)
+::: lemma lem:cw-topology (Bir CW kompleksinin topolojisi) {lean="none: this library has parts 2 and 3 in another form, but not part 1"}
 $X$ bir CW kompleksi olsun.
 
 1. Her $X^n$ iskeleti $X$'in kapalı bir alt kümesidir ve $X^n$'nin topolojisi alt uzay topolojisidir.
@@ -80,7 +80,7 @@ G1, gerçek projektif uzay $\mathbb{R}P^n$'yi $S^n / \{ \pm 1 \}$ yörünge uzay
 
 **Karmaşık projektif uzay** (complex projective space) $\mathbb{C}P^n$, $\mathbb{C}^{n+1}$'in başlangıç noktasından geçen karmaşık doğruların uzayıdır. Bu, $S^{2n+1} \subseteq \mathbb{C}^{n+1}$ birim küresinin, $\lambda \in S^1$'in $z \mapsto \lambda z$ ile etki ettiği çember grubu altındaki yörünge uzayıdır. $z$'nin sınıfı için $[z]$ yazıyoruz, dolayısıyla $|\lambda| = 1$ için $[z] = [\lambda z]$ olur. Aynı akıl yürütmeler $\mathbb{C}P^n$'nin kompakt ve Hausdorff olduğunu gösterir: $w^*$ eşlenik devrik olmak üzere $z z^* = w w^*$ ise $|w^* z| = 1$ ile $z = (w^* z) \, w$ olur. Yine $[z] \mapsto [z, 0]$ ile $\mathbb{C}P^{n-1} \subseteq \mathbb{C}P^n$ olur. $\mathbb{C}P^0$ uzayı tek bir noktadır.
 
-::: proposition prop:cw-projective (Projektif uzaylar)
+::: proposition prop:cw-projective (Projektif uzaylar) {lean="none: Mathlib has no CW structure on the projective spaces"}
 1. $\mathbb{R}P^n$, $0, 1, \ldots, n$ boyutlarının her birinde bir hücresi olan bir CW kompleksidir. $k$-iskeleti $\mathbb{R}P^k$'dir ve $k$-hücrenin yapıştırma dönüşümü $S^{k-1} \to \mathbb{R}P^{k-1}$ bölüm dönüşümüdür.
 2. $\mathbb{C}P^n$, $0, 2, \ldots, 2n$ boyutlarının her birinde bir hücresi olan bir CW kompleksidir. $2k$-iskeleti $\mathbb{C}P^k$'dir ve $2k$-hücrenin yapıştırma dönüşümü $S^{2k-1} \to \mathbb{C}P^{k-1}$ bölüm dönüşümüdür.
 :::
@@ -101,7 +101,7 @@ CW kompleksi olarak $\mathbb{R}P^2$ projektif düzlemi. (a) Her $x$ sınır nokt
 
 Bölüm 4'ün mercek uzaylarının da her boyutta bir hücresi vardır, ama yapıştırma dönüşümleri bölüm dönüşümleri değildir [@hatcher2002, Örnek 2.43]. $n \ge 2$, $m \ge 2$, $\zeta = e^{2 \pi i / m}$ olsun ve $r_1, \ldots, r_n$, $m$ ile aralarında asal tam sayılar olsun. $L$, @exr:covr-lens-higher alıştırmasındaki, $S^{2n-1} \subseteq \mathbb{C}^n$ üzerindeki $k \cdot z = (\zeta^{k r_1} z_1, \ldots, \zeta^{k r_n} z_n)$ etkisinin yörünge uzayı ve $\pi$ yörünge dönüşümü olsun. $n = 2$, $r_1 = 1$ ve $r_2 = r$ için bu, @eq:covr-lens-action içindeki $L(m, r)$ mercek uzayıdır. $m = 2$ için $\mathbb{R}P^{2n-1}$'dir. $k \le n$ için $S^{2k-1}$'i, $S^{2n-1}$'in, $j > k$ için $z_j = 0$ olan noktalarının kümesi olarak görüyoruz.
 
-::: proposition prop:cw-lens (Bir mercek uzayının hücreleri)
+::: proposition prop:cw-lens (Bir mercek uzayının hücreleri) {lean="none: Mathlib has no lens spaces"}
 $L$ uzayı, $0, 1, \ldots, 2n - 1$ boyutlarının her birinde bir hücresi olan bir CW kompleksidir. $1 \le k \le n$ için şunlar sağlanır.
 
 1. $(2k-1)$-iskelet $\pi(S^{2k-1})$'dir.

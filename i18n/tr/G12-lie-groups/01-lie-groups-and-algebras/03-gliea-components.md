@@ -1,7 +1,7 @@
 ---
 title: "Bileşenler ve merkezler"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/03-gliea-components.md
-source_hash: "7fd1e0eb"
+source_hash: "bd4c7331"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $U(1)$ çemberi bir eğridir. $O(2)$ iki eğridir: dönmeler ve $\begin{pmatrix}
 Bir $G$ Lie grubunun $e$'yi içeren bağlantılı bileşenine $G$'nin **birim bileşen**i (identity component) denir ve bu bileşen $G_0$ ile gösterilir.
 :::
 
+::: lean def:gliea-identity-component
+:::
+
 ::: proposition prop:gliea-components (Bileşenler ve normal alt gruplar)
 $G$ bir Lie grubu olsun.
 
@@ -30,6 +33,9 @@ $G$ bir Lie grubu olsun.
 1. Bir manifoldun her noktasının bağlantılı bir komşuluğu vardır, dolayısıyla bütün bileşenler açıktır. $G_0$ kapalıdır, çünkü tümleyeni bileşenlerin bir birleşimidir. $G_0 \times G_0$'ın $(g, h) \mapsto gh^{-1}$ altındaki görüntüsü bağlantılıdır ve $e$'yi içerir, dolayısıyla $G_0$'ın içindedir. Demek ki $G_0$ bir alt gruptur. Aynı biçimde her $g \in G$ için $gG_0g^{-1} \subseteq G_0$'dır, dolayısıyla $G_0$ normaldir. $L_g$ dönüşümü $G$'nin bir homeomorfizmasıdır. Demek ki $e$'nin bileşenini $g$'nin bileşenine götürür ve bu $gG_0$'dır.
 2. $U$ açık bir alt grup olsun. $U$'nun tümleyeni, açık olan $gU$ yan kümelerinin bir birleşimidir. Demek ki $U$ kapalıdır. O zaman $U \cap G_0$, bağlantılı $G_0$ uzayında açık ve kapalıdır ve $e$'yi içerir. Demek ki $G_0$'ın tümüdür.
 3. $n \in N$ olsun. $G \to N$, $g \mapsto gng^{-1}$ dönüşümü süreklidir. Görüntüsü bağlantılıdır ve ayrık bir kümede bağlantılı bir görüntü tek bir noktadır. $g = e$ için bu nokta $n$'dir. Demek ki bütün $g \in G$ için $gng^{-1} = n$'dir.
+:::
+
+::: lean prop:gliea-components
 :::
 
 2\. madde, $e$'nin bir $U$ komşuluğunun bağlantılı bir grubu ürettiğini bir kez daha söyler: $U$'nun ürettiği grup açıktır. @fig:gliea-coset içindeki resimde bunun çember üzerinde gerçekleştiğini ve bir boşlukta nasıl durduğunu görürsünüz.

@@ -1,7 +1,7 @@
 ---
 title: "Üstel toplamlar"
 source: content/T3-analytic-number-theory/09-exponential-sums/index.md
-source_hash: "511dbf1c"
+source_hash: "c8688635"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Düzlemde 1 uzunluğunda adımlarla yürüyün. $x_1, x_2, \dots$ gerçek sayıl
 İlk 1000 tam sayı $n$ ve ilk 1000 asal $p$ için $e(n\alpha)$, $e(n^2\alpha)$ ve $e(p\alpha)$'nın kısmi toplamları. Siyah nokta başlangıç, içi boş nokta bitiştir. Ölçek aynı değildir: çubuğun uzunluğu solda 1, öbür ikisinde 10'dur.
 :::
 
-İlk yürüyüş, yarıçapı 1'den küçük bir çemberin dışına hiç çıkmaz. Öbür ikisi rastgele adımlı yürüyüşlere benzer: 1000 adımdan sonra ikincisi başlangıcından 32.8 uzaktadır ve $\sqrt{1000} = 31.6$'dır. Ama burada hiçbir şey rastgele değildir ve yürüyüşün başlangıcının yakınında kaldığını ispatlamak istiyoruz.
+İlk yürüyüş, yarıçapı 1'den küçük bir diskin dışına hiç çıkmaz. Öbür ikisi rastgele adımlı yürüyüşlere benzer: 1000 adımdan sonra ikincisi başlangıcından 32.8 uzaktadır ve $\sqrt{1000} = 31.6$'dır. Ama burada hiçbir şey rastgele değildir ve yürüyüşün başlangıcının yakınında kaldığını ispatlamak istiyoruz.
 
 Sayılar teorisindeki birçok hata bu türden toplamlardır: Dirichlet bölen problemindeki hata, $\zeta(\frac12 + it)$'nin büyüklüğü ve $p\alpha$ sayılarının 1 modülünde dağılma biçimi. $N$ terim için aşikâr sınır $N$'dir ve bu sınırın her iyileştirilmesi bir teorem verir.
 

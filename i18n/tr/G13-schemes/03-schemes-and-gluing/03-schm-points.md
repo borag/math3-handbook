@@ -1,7 +1,7 @@
 ---
 title: "Noktalar"
 source: content/G13-schemes/03-schemes-and-gluing/03-schm-points.md
-source_hash: "85561527"
+source_hash: "24e6605c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ $X$ bir şema ve $Z \subseteq X$ indirgenemez kapalı bir alt küme olsun. $\ove
 $U$, $Z$ ile kesişen bir afin açık küme olsun. $Z \cap U$ kümesi $Z$'nin boş olmayan açık bir alt kümesidir, dolayısıyla $Z$'de yoğundur ve indirgenemezdir. @thm:prsp-irreducible gereğince $U$'da yalnız bir $\eta$ jenerik noktası vardır. $\{\eta\}$'nın $X$'teki kapanışı $Z \cap U$'yu içerir, dolayısıyla $Z$'dir. Şimdi $\eta'$, $\overline{\{\eta'\}} = Z$ olan herhangi bir nokta olsun. $\eta' \notin U$ ise $\{\eta'\}$, $Z$'den küçük olan $Z \setminus U$ kapalı kümesinin içindedir. Bu olanaksızdır. Demek ki $\eta' \in U$'dur, $\eta'$, $Z \cap U$'nun bir jenerik noktasıdır ve $\eta' = \eta$'dır.
 :::
 
+::: lean prop:schm-generic
+:::
+
 Demek ki $x \mapsto \overline{\{x\}}$, bir şemanın noktalarından onun indirgenemez kapalı alt kümelerine bir birebir eşlemedir. Özel olarak iki farklı noktanın kapanışları farklıdır. $\operatorname{Spec}\mathbb{Z}[t]$ yüzeyi üzerinde indirgenemez kapalı alt kümeler bütün yüzey, indirgenemez eğriler ve kapalı noktalardır.
 
 ## Değerleri bir halkada olan noktalar
@@ -56,6 +59,9 @@ $x^2 + y^2 = 1$ gibi bir denklemin her halkada çözümleri vardır. Sıradaki t
 
 ::: definition def:schm-valued-point (Değerleri bir halkada olan noktalar)
 $X$ bir şema ve $A$ bir halka olsun. Bir $\operatorname{Spec} A \to X$ morfizmasına $X$'in bir **A değerli nokta**sı (A-valued point) denir. Bunların hepsinin kümesi için $X(A)$ yazarız. Daha genel olarak, bir $T$ şeması için $X(T)$, $T \to X$ morfizmalarının kümesidir.
+:::
+
+::: lean def:schm-valued-point
 :::
 
 $k$ bir cisim olsun. Bir *$k$-şeması*, bir $Y \to \operatorname{Spec} k$ morfizmasıyla birlikte bir $Y$ şemasıdır ve bir *$k$-morfizması*, $\operatorname{Spec} k$'ye giden bu morfizmalara uyan bir morfizmadır. Bir $Y$ $k$-şeması için $Y(k)$'yi yalnızca $\operatorname{Spec} k \to Y$ $k$-morfizmaları için yazarız.

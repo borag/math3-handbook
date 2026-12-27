@@ -1,7 +1,7 @@
 ---
 title: "Ortalama alma operatörü"
 source: content/A8-representations-of-finite-groups/02-maschke/03-msk-averaging.md
-source_hash: "9381fa7b"
+source_hash: "8d22de62"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Maschke teoreminin ispatı, bir doğrusal dönüşümün $G$ üzerinden ortalama
 $\operatorname{char} k$, $|G|$'yi bölmesin. $k[G]$'nin aşağıdaki elemanına **ortalama alma elemanı** (averaging element) denir:
 $$ e = \frac{1}{|G|} \sum_{g \in G} g . $$
 Bu elemanın bir $V$ temsili üzerindeki etkisi olan $\rho(e) = \frac{1}{|G|}\sum_g \rho(g)$'ye **ortalama alma operatörü** (averaging operator) denir; buna Reynolds operatörü de denir.
+:::
+
+::: lean def:msk-averaging
 :::
 
 $e$ elemanı, @prop:msk-converse önermesindeki $N$ için $N/|G|$'dir. Üç özelliği vardır.
@@ -39,6 +42,9 @@ $$ \dim V^G = \frac{1}{|G|}\sum_{g \in G} \operatorname{tr}\rho(g) . $$ {#eq:msk
 
 ::: proof
 Üçüncü özellik gereğince $\rho(e)$, görüntüsü $V^G$ olan bir izdüşümdür. $V^G$'nin bir tabanı ile onun ardından gelen, $\ker\rho(e)$'nin bir tabanından oluşan bir tabanda matrisi köşegendir ve köşegeninde önce $\dim V^G$ tane bir, sonra sıfırlar vardır. Demek ki, $k$'nin bir elemanı olarak, $\operatorname{tr}\rho(e) = \dim V^G$ olur. İz doğrusaldır, dolayısıyla $\operatorname{tr}\rho(e) = \frac{1}{|G|}\sum_g \operatorname{tr}\rho(g)$ olur. Karakteristik $0$ iken $\dim V^G$ tam sayısı $k$'deki görüntüsüyle belirlenir.
+:::
+
+::: lean prop:msk-invariants-dim
 :::
 
 Karakteristik $p \nmid |G|$ iken aynı ispat formülü $k$'de bir eşitlik olarak verir, dolayısıyla $\dim V^G$'yi yalnızca $p$ modülünde verir. $g \mapsto \operatorname{tr}\rho(g)$ fonksiyonu $\rho$'nun karakteridir ve burada kitapta ilk kez ortaya çıkar. Bölüm 3, bu fonksiyonun $\mathbb{C}$ üzerinde $V$'yi denklik farkıyla belirlediğini gösterir.

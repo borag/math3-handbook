@@ -1,7 +1,7 @@
 ---
 title: "Sonlu tip"
 source: content/G13-schemes/05-properties-of-morphisms/03-mph-finite-type.md
-source_hash: "242b9da2"
+source_hash: "1999c3d3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ $f : X \to Y$ şemaların bir morfizması olsun. Bütün $V \subseteq Y$ ve $U \
 Bu cebirler sonlu sunumlu ise $f$ *yerel olarak sonlu sunumludur*. Ayrıca kuazi kompakt ve kuazi ayrılmış ise bir **sonlu sunumlu morfizma**dır (morphism of finite presentation).
 :::
 
+::: lean def:mph-finite-type
+:::
+
 ::: proposition prop:mph-finite-type-test (Bir örtü çifti yeter) {lean="none: the proof is long and is left to a later pass"}
 $Y = \bigcup_i V_i$ bir afin açık örtü ve her $i$ için $f^{-1}(V_i) = \bigcup_j U_{ij}$ bir afin açık örtü olsun. Her $\mathcal{O}_X(U_{ij})$, $\mathcal{O}_Y(V_i)$ üzerinde sonlu tipli ise $f$ yerel olarak sonlu tiplidir. Aynısı sonlu sunum için de geçerlidir.
 :::
@@ -70,6 +73,9 @@ Demek ki bir $\operatorname{Spec} B \to \operatorname{Spec} A$ morfizması, anca
 2. Bir açık daldırma için, bir $V$ afin açık kümesinin ters görüntüsü $V$'nin $V_a$ temel açık kümeleriyle örtülür ve $\mathcal{O}_Y(V)_a = \mathcal{O}_Y(V)[x]/(ax - 1)$ sonlu sunumludur. Bir kapalı daldırma, afin parçalar üzerinde $\operatorname{Spec} A/I \to \operatorname{Spec} A$'dır ve afindir.
 3. $W \subseteq S$, $V \subseteq g^{-1}(W)$ ve $U \subseteq f^{-1}(V)$ afin açık kümelerini alın. Sonlu sayıda eleman $\mathcal{O}_X(U)$'yu $\mathcal{O}_S(W)$ üzerinde üretiyorsa onu $\mathcal{O}_Y(V)$ üzerinde de üretir.
 4. Bir Noether halkası üzerindeki sonlu üreteçli bir cebir Noether'dir ve sonlu sunumludur. $Y$ Noether ise $V_i$ afin açık kümelerinin sonlu bir birleşimidir ve $f^{-1}(V_i)$ kuazi kompakttır. Demek ki $X$, Noether halkalarının spektrumlarının sonlu bir birleşimidir.
+:::
+
+::: lean prop:mph-finite-type-permanence
 :::
 
 3\. ve 4. maddeler gereğince, bir $S$ Noether şeması üzerindeki sonlu tipli şemalar arasındaki her $S$-morfizması sonlu tiplidir.
@@ -113,6 +119,9 @@ $Y$ bir Noether şeması ve $f : X \to Y$ sonlu tipli bir morfizma olsun. $C \su
 *Adım 3. Noether tümevarımı.* $f(X)$'in inşa edilebilir olmadığını varsayın. $Y$'nin, $f(X) \cap Z$'nin inşa edilebilir olmadığı $Z$ kapalı alt kümeleri arasında minimal bir tane vardır, çünkü $Y$ bir Noether uzayıdır. Boş küme inşa edilebilirdir, dolayısıyla $Z \ne \varnothing$'dir. Daha küçük kapalı kümelerle $Z = Z_1 \cup Z_2$ ise $f(X) \cap Z$ inşa edilebilir iki kümenin birleşimidir. Demek ki $Z$ indirgenemezdir. Adım 2'den $W$'yi alın. O zaman
 $$ f(X) \cap Z = \big( f(X) \cap W \big) \cup \big( f(X) \cap (Z \setminus W) \big) . $$ {#eq:mph-chevalley}
 Birinci küme $W$ ya da $\varnothing$'dir. İkincisi inşa edilebilirdir, çünkü $Z \setminus W$ daha küçük bir kapalı kümedir. Demek ki $f(X) \cap Z$ inşa edilebilirdir; bu bir çelişkidir.
+:::
+
+::: lean thm:mph-chevalley
 :::
 
 @fig:mph-chevalley ispatı @sec:mph-opening kısmının dönüşümü için izler.

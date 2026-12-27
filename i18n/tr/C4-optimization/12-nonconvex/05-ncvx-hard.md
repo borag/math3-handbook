@@ -1,7 +1,7 @@
 ---
 title: "Zorluk ve global yöntemler"
 source: content/C4-optimization/12-nonconvex/05-ncvx-hard.md
-source_hash: "7b22d612"
+source_hash: "d5e4333e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Buraya kadarki garantiler yereldir. Bu kısım, daha güçlü hiçbir şeyin ned
 
 Her $x \ge 0$ için $x^{\mathsf T} D x \ge 0$ olan simetrik bir $D$ matrisine kopozitif denir. Her pozitif yarı tanımlı matris kopozitiftir, elemanları negatif olmayan her matris de öyledir.
 
-::: theorem thm:ncvx-local-min-hard (Murty ve Kabadi)
+::: theorem thm:ncvx-local-min-hard (Murty ve Kabadi) {lean="none: Mathlib has no theory of NP hardness"}
 $D$, elemanları tam sayı olan simetrik bir $n \times n$ matris olsun. Şu problemler NP-zordur:
 
 1. $0$'ın, $x \ge 0$ kısıtıyla $x^{\mathsf T} D x$'in bir yerel minimum noktası olup olmadığına karar vermek;
@@ -41,7 +41,7 @@ En alçak noktayı bulmak kolaydır. Noktaları sıralayın ve $x_i < x_{i+1}$, 
 $$ x = \frac{x_i + x_{i+1}}{2} + \frac{f_i - f_{i+1}}{2L} , \qquad \ell_k(x) = \frac{f_i + f_{i+1}}{2} - \frac{L (x_{i+1} - x_i)}{2} . $$ {#eq:ncvx-sawtooth-min}
 Yöntem aralıkları ikinci formülle karşılaştırır ve değeri en küçük olan aralığı böler.
 
-::: algorithm alg:ncvx-piyavskii (Piyavskii algoritması)
+::: algorithm alg:ncvx-piyavskii (Piyavskii algoritması) {lean="none: the routine works with floating point numbers and a tolerance, and Mathlib has no specification for its output"}
 Girdi: $[a, b]$ üzerinde $f$, bir $L$ Lipschitz sabiti ve bir $\varepsilon > 0$ toleransı.
 1. $f$'yi $a$ ve $b$'de hesaplayın
 2. tekrarlayın:
@@ -82,7 +82,7 @@ pts = append(pts, x)
 $[2.7, 7.5]$ üzerinde $f(x) = \sin x + \sin(10x/3)$ için $L = \frac{13}{3}$ ile Piyavskii algoritması, $3$, $6$ ve $12$ değerlendirmeden sonra. Fonksiyonun üç yerel minimumu vardır ve $-1.8996$ global minimumu $x = 5.1457$'de alınır. Her panel $f$'yi, altındaki $\ell_k$ testere dişini ve değerlendirilen noktaları gösterir. Yeni nokta her zaman en alçak diştedir. $12$ değerlendirmeden sonra bir nokta, minimum noktasına $0.03$'ten daha yakındır.
 :::
 
-::: proposition prop:ncvx-piyavskii-count (Piyavskii algoritmasının değerlendirmeleri)
+::: proposition prop:ncvx-piyavskii-count (Piyavskii algoritmasının değerlendirmeleri) {lean="none: the count of evaluations and the matching lower bound need a long argument on the runs of the method"}
 $f$, $[a, b]$ üzerinde L-Lipschitz olsun ve $0 < \varepsilon < L(b - a)$ olsun.
 
 1. Piyavskii algoritması $L(b - a)/\varepsilon + 1$'den az değerlendirmeden sonra, $\min f$'ye uzaklığı en çok $\varepsilon$ olan bir değerle durur.
@@ -100,7 +100,7 @@ Demek ki Piyavskii algoritması en kötü durumda $2$ çarpanı farkıyla optima
 
 $n$ değişkende aynı akıl yürütme bir $n$. kuvvete mal olur.
 
-::: proposition prop:ncvx-lower-bound-dimension (Global minimizasyon üstel sayıda değerlendirme gerektirir)
+::: proposition prop:ncvx-lower-bound-dimension (Global minimizasyon üstel sayıda değerlendirme gerektirir) {lean="none: the adversary argument over all methods needs a long construction that Mathlib does not have"}
 $L > 0$ ve $\varepsilon > 0$ olsun ve $M$, $M < L/(2\varepsilon)$ olan pozitif bir tam sayı olsun. Bir yöntem $f$'yi $[0, 1]^n$ küpünün $M^n$'den az noktasında hesaplasın ve bulunan en iyi değeri döndürsün. O zaman küp üzerinde, döndürülen değerin $\min f$'yi $\varepsilon$'dan daha fazla aştığı L-Lipschitz bir $f$ fonksiyonu vardır.
 :::
 
@@ -118,7 +118,7 @@ Bazı problemlerin, global bir yöntemin kullanabileceği bir yapısı vardır: 
 $$ \text{maksimize edin:} \quad 5x_1 + 4x_2 \quad \text{kısıtlar:} \quad x_1 + x_2 \le 5 , \quad 10x_1 + 6x_2 \le 45 , \quad x_1, x_2 \ge 0 \text{ tam sayı} . $$ {#eq:ncvx-integer-program}
 Olurlu kümesi sonlu bir nokta kümesidir ve bu küme dışbükey değildir. $x$'in tam sayı olması koşulunu kaldırın; sonuç bir [[linear-program|doğrusal program]]dır (@def:lpsx-linear-program), yani gevşetmedir. Gevşetmenin olurlu kümesi tam sayı noktalarını içerir, dolayısıyla bir maksimizasyonda optimal değeri bir üst sınırdır.
 
-::: algorithm alg:ncvx-branch-bound (Tam sayılı bir program için dal ve sınır yöntemi)
+::: algorithm alg:ncvx-branch-bound (Tam sayılı bir program için dal ve sınır yöntemi) {lean="none: the routine solves relaxations in floating point, and Mathlib has no specification for its output"}
 Girdi: maksimize edilecek, değişkenleri $\mathrm{lo} \le x \le \mathrm{hi}$ sınırlarını taşıyan tam sayılı bir program.
 1. en iyi değer $v^* = -\infty$ olsun ve ek sınırı olmayan kökü bir yığına (stack) koyun
 2. yığın boş olmadığı sürece:

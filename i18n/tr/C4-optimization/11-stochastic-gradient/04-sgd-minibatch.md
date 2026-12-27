@@ -1,7 +1,7 @@
 ---
 title: "Mini yığınlar ve ortalama alma"
 source: content/C4-optimization/11-stochastic-gradient/04-sgd-minibatch.md
-source_hash: "8f434a28"
+source_hash: "f14624ac"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ g = \frac1b \sum_{l=1}^b \nabla f_{i_l}(x) . $$ {#eq:sgd-minibatch}
 Mini yığınlı SGD, her adımda yeni bir mini yığınla, $\nabla f_{i_k}(x_k)$ yerine $g$ konmuş @eq:sgd-step yöntemidir.
 :::
 
-::: algorithm alg:sgd-minibatch (Mini yığınlı SGD)
+::: algorithm alg:sgd-minibatch (Mini yığınlı SGD) {lean="none: the routine draws random indices, so its output is random and has no exact value to prove"}
 Girdi: $f_1, \dots, f_n$ terimleri, bir $x_0$ başlangıç noktası, $\alpha_k$ adımları, $b$ büyüklüğü, bir $K$ adım sayısı ve iadeli ya da iadesiz seçim tercihi.
 1. $x = x_0$ olsun
 2. $k = 0, 1, \dots, K - 1$ için:
@@ -28,7 +28,7 @@ Girdi: $f_1, \dots, f_n$ terimleri, bir $x_0$ başlangıç noktası, $\alpha_k$ 
 
 `examples/C4/stochastic/` içindeki `Minibatch` fonksiyonu, indisleri rastgele bir karıştırmanın ilk $b$ adımıyla iadesiz olarak çeker.
 
-::: proposition prop:sgd-minibatch-variance (Bir mini yığının varyansı)
+::: proposition prop:sgd-minibatch-variance (Bir mini yığının varyansı) {lean="none: the variance formulas need sums over all mini batches with and without replacement, which are long to prove in Lean"}
 @eq:sgd-minibatch mini yığın gradyanı iki durumda da $\mathbb{E}\, g = \nabla f(x)$ eşitliğini sağlar. İadeli seçimde
 $$ \mathbb{E} \lVert g - \nabla f(x) \rVert^2 = \frac{\sigma^2(x)}{b} , $$ {#eq:sgd-minibatch-variance}
 ve iadesiz seçimde, $b \le n$ için
@@ -70,7 +70,7 @@ SGD'nin son $x_k$ yinelemesi yerine aşağıdaki ortalamayı döndürmeye **yine
 $$ \bar x_k = \frac1k \sum_{j=1}^k x_j , \qquad \text{şöyle hesaplanır:} \quad \bar x_k = \bar x_{k-1} + \frac1k (x_k - \bar x_{k-1}) . $$ {#eq:sgd-average}
 :::
 
-::: algorithm alg:sgd-average (Yinelemelerin ortalamasını alan SGD)
+::: algorithm alg:sgd-average (Yinelemelerin ortalamasını alan SGD) {lean="none: the routine draws random indices, so its output is random and has no exact value to prove"}
 Girdi: @alg:sgd-basic içindeki gibi.
 1. $x = x_0$ ve $\bar x = 0$ olsun
 2. $k = 1, \dots, K$ için:

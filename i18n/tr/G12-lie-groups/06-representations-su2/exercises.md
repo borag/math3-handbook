@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G12-lie-groups/06-representations-su2/exercises.md
-source_hash: "f6981c46"
+source_hash: "99aab3e5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -91,4 +91,7 @@ example (m : ℕ) (t : ℝ) (ht : sin t ≠ 0) :
       sin ((m + 2) * t) / sin t + sin (m * t) / sin t := by
   sorry
 ```
+:::
+
+::: lean exr:sutw-lean
 :::

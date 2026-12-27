@@ -1,7 +1,7 @@
 ---
 title: "Açısal hız"
 source: content/C8-classical-mechanics/06-rigid-bodies/02-rigb-angular-velocity.md
-source_hash: "31226200"
+source_hash: "adf8ec89"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,12 +15,18 @@ $R(t) \in SO(3)$ pürüzsüz olsun. O zaman $R^{\mathsf T}R'$ ve $R'R^{\mathsf T
 $$ R' = R\,\hat{\boldsymbol{\Omega}} = \hat{\boldsymbol{\Omega}}_s\,R , \qquad \text{ve} \qquad \boldsymbol{\Omega}_s = R\,\boldsymbol{\Omega} . $$ {#eq:rigb-angular-velocity}
 :::
 
+::: lean prop:rigb-angular-velocity
+:::
+
 İspat @exr:rigb-angular-velocity alıştırmasıdır. $R^{\mathsf T}R = I$'nın türevini alır ve şu kuralı kullanır:
 $$ R(\mathbf{a} \times \mathbf{b}) = R\mathbf{a} \times R\mathbf{b} \qquad \text{şunun için: } R \in SO(3) . $$ {#eq:rigb-cross-rotation}
 Bu kural geçerlidir, çünkü iki tarafın her $R\mathbf{c}$ ile iç çarpımı aynıdır: iki çarpım $\det(\mathbf{a}, \mathbf{b}, \mathbf{c})$ ve $\det(R\mathbf{a}, R\mathbf{b}, R\mathbf{c})$'dir ve $\det R = 1$'dir.
 
 ::: definition def:rigb-angular-velocity (Açısal hız)
 @eq:rigb-angular-velocity içindeki $\boldsymbol{\Omega}$ vektörüne cisimdeki **açısal hız** (angular velocity), $\boldsymbol{\Omega}_s = R\boldsymbol{\Omega}$ vektörüne ise uzaydaki açısal hız denir.
+:::
+
+::: lean def:rigb-angular-velocity
 :::
 
 Bunlar, aynı okun iki çatıdaki bileşenleridir. $R(t) = R(\mathbf{n}, \nu t)$ sabit bir eksen etrafında dönüyorsa, Rodrigues formülü gereğince $\boldsymbol{\Omega} = \boldsymbol{\Omega}_s = \nu\mathbf{n}$'dir. Bu, Bölüm 2'deki dönen çerçevenin vektörüdür.
@@ -31,6 +37,9 @@ Cismin $\mathbf{x} = R\mathbf{b}$ noktasının uzay çatısındaki hız vektör�
 
 ::: proof
 @eq:rigb-angular-velocity gereğince $\mathbf{x}' = R'\mathbf{b} = \hat{\boldsymbol{\Omega}}_sR\mathbf{b} = \boldsymbol{\Omega}_s \times \mathbf{x}$ ve $\mathbf{x}' = R\hat{\boldsymbol{\Omega}}\mathbf{b} = R(\boldsymbol{\Omega} \times \mathbf{b})$'dir.
+:::
+
+::: lean prop:rigb-velocities
 :::
 
 Demek ki $\boldsymbol{\Omega}_s \ne \mathbf{0}$ olan her anda durgun olan noktalar, $\boldsymbol{\Omega}_s$'nin doğrusu, yani anlık eksen üzerindeki noktalardır. Öbür noktalar bu eksene dik olarak, eksenden uzaklıkla orantılı büyüyen bir hızla hareket eder.
@@ -52,6 +61,9 @@ $$ \begin{aligned} \mathbf{x}' &= R\bigl(\mathbf{b}' + \boldsymbol{\Omega} \time
 
 ::: proof
 Her pürüzsüz $\mathbf{c}(t)$ için çarpım kuralı ve @eq:rigb-angular-velocity, $(R\mathbf{c})' = R(\mathbf{c}' + \boldsymbol{\Omega} \times \mathbf{c})$ verir. $\mathbf{c} = \mathbf{b}$ ile bu, birinci formüldür. Onu bir kez daha, $\mathbf{c} = \mathbf{b}' + \boldsymbol{\Omega} \times \mathbf{b}$ ile alın. O zaman $\mathbf{c}' = \mathbf{b}'' + \boldsymbol{\Omega}' \times \mathbf{b} + \boldsymbol{\Omega} \times \mathbf{b}'$'dür ve $\boldsymbol{\Omega} \times \mathbf{c}$ öbür iki terimi ekler.
+:::
+
+::: lean prop:rigb-coriolis
 :::
 
 $m\mathbf{x}'' = \mathbf{F}_s$ ve $\mathbf{F} = R^{\mathsf T}\mathbf{F}_s$, kuvvetin cisim çatısındaki hâli olsun. O zaman $m\mathbf{b}''$, $\mathbf{F}$'den son üç terimin $m$ katı çıkarılarak elde edilir. Sabit $\boldsymbol{\Omega}$ için bu, $-2m\,\boldsymbol{\Omega} \times \mathbf{b}'$ Coriolis kuvveti ve merkezkaç kuvveti ile @eq:lagm-frame-equation denklemidir. Yeni $-m\,\boldsymbol{\Omega}' \times \mathbf{b}$ terimi, dönmenin kendisi değiştiğinde ortaya çıkar [@arnold1989, §27].

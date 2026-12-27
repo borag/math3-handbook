@@ -1,7 +1,7 @@
 ---
 title: "Simpleksel ve tekil"
 source: content/G5-algebraic-topology/06-singular-homology/07-shom-comparison.md
-source_hash: "465880b7"
+source_hash: "2384dbc6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Artık iki homoloji teorimiz var. Simpleksel homoloji sonlu ve hesaplanabilirdir
 
 $X$, uzayı $|X|$ olan bir Delta kompleksi olsun. Her $x$ $n$-simpleksinin $\sigma_x \colon \Delta^n \to |X|$ karakteristik dönüşümü vardır; bu, $|X|$'in bir tekil simpleksidir. Taban üzerinde $\theta(x) = \sigma_x$ ile $\theta \colon C^\Delta_n(X) \to C_n(|X|)$ dönüşümünü tanımlayın.
 
-::: lemma lem:shom-comparison-chain-map (Karşılaştırma dönüşümü bir zincir dönüşümüdür)
+::: lemma lem:shom-comparison-chain-map (Karşılaştırma dönüşümü bir zincir dönüşümüdür) {lean="none: the statement uses the space of a Delta complex, which this library has not defined yet"}
 Her $x$ $n$-simpleksi ve her $i$ için $\sigma_x \circ \delta_i = \sigma_{d_i x}$ olur. Demek ki $\theta$ bir zincir dönüşümüdür ve $\theta_* \colon H^\Delta_n(X) \to H_n(|X|)$ homomorfizmalarını indükler.
 :::
 
@@ -22,7 +22,7 @@ $$ \partial \theta(x) = \sum_i (-1)^i \sigma_x \circ \delta_i = \sum_i (-1)^i \s
 ve @prop:shom-chain-map-homology $\theta_*$'ı verir.
 :::
 
-::: theorem thm:shom-simplicial-singular (Simpleksel ve tekil homoloji aynıdır)
+::: theorem thm:shom-simplicial-singular (Simpleksel ve tekil homoloji aynıdır) {lean="none: the statement uses the space of a Delta complex, which this library has not defined yet"}
 Her $X$ Delta kompleksi ve her $n$ için $\theta_* \colon H^\Delta_n(X) \to H_n(|X|)$ dönüşümü bir izomorfizmadır.
 :::
 
@@ -45,7 +45,7 @@ $X$, homoloji grupları sonlu üreteçli olan bir uzay olsun. $H_n(X)$'in $b_n(X
 
 @thm:fab-structure gereğince, $1$'den büyük $d_1 \mid d_2 \mid \cdots \mid d_k$ burulma katsayılarıyla $H_n(X) \cong \mathbb{Z}^{b_n(X)} \oplus \mathbb{Z}/d_1 \oplus \cdots \oplus \mathbb{Z}/d_k$'dir. Bu sayılar grubu belirler. $b_n$ Betti sayısı, $H_n(X) \otimes \mathbb{Q}$ vektör uzayının da boyutudur ve sonlu bir kompleks için @thm:shom-snf-homology $b_n = c_n - r_n - r_{n+1}$ verir.
 
-::: proposition prop:shom-euler (Euler karakteristiği)
+::: proposition prop:shom-euler (Euler karakteristiği) {lean="none: this library has not stated it yet"}
 $C$, $C_n = \mathbb{Z}^{c_n}$ olan ve $n < 0$ ve $n > N$ için $c_n = 0$ olan bir zincir kompleksi olsun. O zaman
 $$ \sum_{n=0}^{N} (-1)^n c_n = \sum_{n=0}^{N} (-1)^n \operatorname{rank} H_n(C) . $$
 :::

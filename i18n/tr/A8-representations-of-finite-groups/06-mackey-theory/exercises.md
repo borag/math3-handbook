@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/exercises.md
-source_hash: "0372b737"
+source_hash: "f2afde1e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ example {G : Type*} [Group G] (H K : Subgroup G) (a : G) :
     a ∈ DoubleCoset.doubleCoset a (H : Set G) K := by
   sorry
 ```
+:::
+
+::: lean exr:mck-lean-double-coset
 :::
 
 ::: exercise exr:mck-intertwining-direct {level=3}

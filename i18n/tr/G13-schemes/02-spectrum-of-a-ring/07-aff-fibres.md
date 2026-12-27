@@ -1,7 +1,7 @@
 ---
 title: "Spektrumların bir dönüşümünün lifleri"
 source: content/G13-schemes/02-spectrum-of-a-ring/07-aff-fibres.md
-source_hash: "d22b0439"
+source_hash: "0f92d738"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ morfizması verir ve $i$, alt küme topolojisiyle $f^{-1}(y)$ kümesinin üzerin
 
 ::: proof
 @thm:lclz-fibre gereğince $i$ dönüşümü $f^{-1}(y)$'nin üzerine bir birebir eşlemedir. Topolojileri karşılaştırmamız gerekir. $F = B \otimes_A \kappa(y)$ halkası $B$'den iki adımda ortaya çıkar. $\kappa(y)$ cismi, $A/\mathfrak{p}$'nin sıfırdan farklı elemanlardaki yerelleştirmesidir. Demek ki $F$, $C = B/\mathfrak{p}B$'nin $A \setminus \mathfrak{p}$'nin görüntüsündeki yerelleştirmesidir. @prop:prsp-functorial gereğince $\operatorname{Spec} C \to \operatorname{Spec} B$ kapalı bir alt kümenin üzerine bir homeomorfizmadır. İkinci adım için $j : \operatorname{Spec} F \to \operatorname{Spec} C$ olsun. $\operatorname{Spec} F$'nin $D(c/s)$ temel açık kümesi $D(c/1) = j^{-1}(D(c))$'dir. Demek ki $\operatorname{Spec} F$'nin her açık kümesi bir açık kümenin ters görüntüsüdür ve birebir ve sürekli olan $j$ dönüşümü, görüntüsünün üzerine bir homeomorfizmadır. $\mathfrak{p}$ maksimal ise $\kappa(y) = A/\mathfrak{p}$ ve $F = B/\mathfrak{p}B$'dir.
+:::
+
+::: lean prop:aff-fibre
 :::
 
 Bu bölümde $f$'nin $y$ üzerindeki *lifi*, $\operatorname{Spec}(B \otimes_A \kappa(y))$ afin şemasıdır. Lifteki bir $x$ noktasının lifteki ve $\operatorname{Spec} B$'deki kalan sınıfı cismi aynıdır. Bunun nedeni, $\mathfrak{p}_x$'in içindeki bir ideale göre bölüm halkası almanın ve $\mathfrak{p}_x$'in dışındaki elemanlarda yerelleştirmenin $\kappa(x)$'i değiştirmemesidir. Ama $B$'nin sıfırdan farklı nilpotent elemanı olmadığında da lifin halkasının böyle elemanları olabilir.

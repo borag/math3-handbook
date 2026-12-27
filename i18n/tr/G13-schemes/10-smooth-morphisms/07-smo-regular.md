@@ -1,7 +1,7 @@
 ---
 title: "Pürüzsüz ve düzenli"
 source: content/G13-schemes/10-smooth-morphisms/07-smo-regular.md
-source_hash: "9f85dab2"
+source_hash: "63617c6c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cebirsel kapalı bir cisim üzerindeki bir varyete, bir noktadaki teğet uzayın
 
 ::: definition def:smo-regular (Düzenli şema)
 Yerel olarak Noether olan bir $X$ şeması, $\mathcal{O}_{X,x}$ bir düzenli yerel halka ise (@def:rlr-regular-local) bir $x$ noktasında *düzenlidir*. Her noktada düzenli ise bir **düzenli şema**dır (regular scheme).
+:::
+
+::: lean def:smo-regular
 :::
 
 Demek ki $\operatorname{Spec} A$, ancak ve ancak $A$ bir düzenli halka ise (@def:rlr-regular-ring) düzenlidir. Serre'in bir teoremi gereğince bir Noether şeması üzerinde kapalı noktalar yeter. A7 bu teoremi ispatsız ifade eder (@sec:rlr-regular-rings) ve onu kullanmıyoruz.

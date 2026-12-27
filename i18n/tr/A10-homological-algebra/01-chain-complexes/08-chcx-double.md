@@ -1,7 +1,7 @@
 ---
 title: "Çift kompleksler"
 source: content/A10-homological-algebra/01-chain-complexes/08-chcx-double.md
-source_hash: "bf5b546a"
+source_hash: "349b98ce"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Bir toplamsal kategoride bir $C$ **çift kompleks**i (double complex), $p, q \in
 $$ d_I^2 = 0, \qquad d_{II}^2 = 0, \qquad d_I d_{II} = d_{II} d_I . $$
 Her $n$ için, $p + q = n$ olan $C^{p,q}$'lerden yalnızca sonlu tanesinin sıfırdan farklı olduğunu varsayın. $\operatorname{Tot}(C)$ **toplam kompleks**inin (total complex) terimleri ve diferansiyeli şunlardır:
 $$ \operatorname{Tot}(C)^n = \bigoplus_{p+q=n} C^{p,q}, \qquad D = d_I + (-1)^p d_{II} \ \text{ şurada: } C^{p,q} . $$ {#eq:chcx-total}
+:::
+
+::: lean def:chcx-total
 :::
 
 Birinci indis yataydır ve kareler değişmelidir. İşaret onları ters değişmeli karelere dönüştürür, dolayısıyla $D^2 = 0$ olur: $C^{p,q}$'den $C^{p+1,q+1}$'e giden iki yol $(-1)^{p+1} d_{II}d_I + (-1)^p d_I d_{II} = 0$ verir. Bir köşegen üzerinde sonsuz sayıda terim varsa, kategoride bu sayılabilir toplamlar ve çarpımlar bulunduğunda, iki toplam kompleks vardır: direkt toplamlarla $\operatorname{Tot}^{\oplus}$ ve çarpımlarla $\operatorname{Tot}^{\Pi}$. Bunların kohomolojileri farklı olabilir (@exr:chcx-two-totals). $A \otimes_R B$ tensör çarpımı, $A^p \otimes_R B^q$ çift kompleksinin $\operatorname{Tot}^{\oplus}$'udur. @fig:chcx-total köşegenleri gösterir.

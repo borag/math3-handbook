@@ -1,7 +1,7 @@
 ---
 title: "Grup şemaları"
 source: content/G13-schemes/12-functor-of-points/06-fop-groups.md
-source_hash: "989ff39f"
+source_hash: "30710a84"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:fop-group-scheme (Grup şeması)
 $S$ üzerinde bir **grup şeması** (group scheme), $G(T) \to G(T')$ dönüşümleri homomorfizma olacak biçimde, her $T$ $S$-şeması için $G(T)$ üzerinde bir grup yapısı taşıyan bir $G$ $S$-şemasıdır. *Grup şemalarının bir homomorfizması* $G \to H$, bütün $G(T) \to H(T)$ dönüşümleri grup homomorfizması olan bir $S$-morfizmasıdır.
+:::
+
+::: lean def:fop-group-scheme
 :::
 
 Yoneda lemması gereğince bu, üç morfizmayla aynı şeydir. $G(T) \times G(T) \to G(T)$ çarpmaları, $G \times_S G$'nin funktöründen $h_G$'ye giden bir doğal dönüşüm oluşturur (@eq:fpr-functor-base). Demek ki tek bir $m : G \times_S G \to G$ morfizmasından gelirler. Etkisiz elemanlar bir $e : S \to G$ morfizmasından, tersler ise bir $G \to G$ morfizmasından gelir. Bir grubun yasaları morfizmalar arasında eşitliklere dönüşür, örneğin $m \circ (m \times \operatorname{id}) = m \circ (\operatorname{id} \times m)$. $S = \operatorname{Spec} k$ ise, @thm:fop-rings gereğince, $A$ $k$-cebirleri için $G(A)$ gruplarını vermek yeter. Afin $G = \operatorname{Spec} B$ için $m$ morfizması bir $B \to B \otimes_k B$ homomorfizmasıdır.
@@ -35,7 +38,7 @@ $\mathbb{G}_a = \mathbb{A}^1_k$ uzayının noktalarının işe yarar bir toplama
 
 Bir $f : G \to H$ homomorfizması için $\ker(G(T) \to H(T))$ grupları, $f$'nin ve $e : S \to H$'nin $G \times_H S$ lif çarpımının değerleridir. Demek ki $f$'nin çekirdeği yine bir grup şemasıdır; $H$ ayrılmış ise $f$'nin etkisiz eleman üzerindeki kapalı lifidir.
 
-::: definition def:fop-mu (Birim kökler)
+::: definition def:fop-mu (Birim kökler) {lean="none: Mathlib has the group of roots of unity of one ring, but not the scheme"}
 $n \ge 1$ olsun. $S$ üzerinde $\mu_n$ **$n$. dereceden birim kökler şeması** (scheme of n-th roots of unity), $\mathbb{G}_m \to \mathbb{G}_m$, $a \mapsto a^n$'nin çekirdeğidir. Demek ki
 $$ \mu_n(A) = \{ a \in A : a^n = 1 \} , \qquad \mu_n = \operatorname{Spec} k[x]/(x^n - 1) \quad\text{şu taban için: } S = \operatorname{Spec} k . $$ {#eq:fop-mu}
 :::

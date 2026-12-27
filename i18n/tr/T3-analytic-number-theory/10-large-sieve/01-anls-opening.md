@@ -1,7 +1,7 @@
 ---
 title: "Aynı anda birçok toplam"
 source: content/T3-analytic-number-theory/10-large-sieve/01-anls-opening.md
-source_hash: "75a79f68"
+source_hash: "36b15aa5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Bu büyüklükte bir sınırın bir nedeni şudur. $N$ terimli bir toplam, $\alp
 
 ## Neden bir elektir?
 
-$\mathcal Z$, $(M, M + N]$ aralığındaki tam sayıların bir kümesi olsun; $n \in \mathcal Z$ için $a_n = 1$, aksi hâlde $a_n = 0$ olsun. O zaman $S(0)$ da $\sum |a_n|^2$ de elemanların $Z$ sayısıdır. $\mathcal Z$'nin bütün elemanları tek sayıysa $S(\frac12) = -Z$'dir. Aynı biçimde, $p$ modülünde bir sınıfa hiç uğramayan bir kümenin, bir $a$ için büyük bir $S(\frac ap)$'si vardır. Birçok asal katkı veriyorsa @eq:anls-ls, $Z^2$ çarpı büyük bir şeyin en çok $\Delta Z$ olduğunu söyler. Demek ki $Z$ küçüktür.
+$\mathcal Z$, $(M, M + N]$ aralığındaki tam sayıların bir kümesi olsun; $n \in \mathcal Z$ için $a_n = 1$, aksi hâlde $a_n = 0$ olsun. O zaman $S(0)$ da $\sum |a_n|^2$ de elemanların $Z$ sayısıdır. $\mathcal Z$'nin bütün elemanları tek sayıysa $S(\frac12) = -Z$'dir. Aynı biçimde, $p$ modülünde bir sınıfa hiç uğramayan bir küme için $|S(\frac ap)| \ge \frac{Z}{p - 1}$ eşitsizliği, $p$ ile aralarında asal olan en az bir $a$ için sağlanır. Birçok asal katkı veriyorsa @eq:anls-ls, $Z^2$ çarpı büyük bir şeyin en çok $\Delta Z$ olduğunu söyler. Demek ki $Z$ küçüktür.
 
 Linnik bunu 1941'de buldu [@linnik1941]. Eleği *büyüktü*, çünkü her asal modülünde birçok sınıfı, örneğin sınıfların yarısını eleyebiliyordu.
 

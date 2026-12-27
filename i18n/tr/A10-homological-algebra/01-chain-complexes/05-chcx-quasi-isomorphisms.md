@@ -1,7 +1,7 @@
 ---
 title: "Kuazi izomorfizmalar"
 source: content/A10-homological-algebra/01-chain-complexes/05-chcx-quasi-isomorphisms.md
-source_hash: "904f67ae"
+source_hash: "d3da5d0a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:chcx-quasi-isomorphism (Kuazi izomorfizma)
 $\mathcal{A}$ bir Abel kategorisi olsun. Komplekslerin bir $f\colon A \to B$ morfizmasına, her $i$ için $H^i(f)$ bir izomorfizma ise **kuazi izomorfizma** (quasi-isomorphism) denir.
+:::
+
+::: lean def:chcx-quasi-isomorphism
 :::
 
 Demek ki $C$, ancak ve ancak $0 \to C$ bir kuazi izomorfizma ise asikliktir. Bileşkesi alınabilen iki morfizma ve bunların bileşkesi *üçte iki* özelliğini taşır: bunlardan ikisi kuazi izomorfizma ise üçüncüsü de öyledir. $H^i$, $\mathsf{K}(\mathcal{A})$ üzerinde bir funktör olduğundan bir homotopi denkliği bir kuazi izomorfizmadır. Karşıtı yanlıştır.

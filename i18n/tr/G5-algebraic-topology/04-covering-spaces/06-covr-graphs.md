@@ -1,7 +1,7 @@
 ---
 title: "Çizgelerin örtüleri"
 source: content/G5-algebraic-topology/04-covering-spaces/06-covr-graphs.md
-source_hash: "dab4c1f8"
+source_hash: "80b2ff4d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $S = \{ a_1, \dots, a_k \}$ olsun ve $X_k = \bigvee_S S^1$, @def:svk-bouquet iç
 
 $H$, $F_k$'nin bir alt grubu olsun. $\Sigma_H$ Schreier çizgesinin, @sec:pres-nielsen-schreier kısmındaki gibi, her $H g$ sağ yan kümesi için bir köşesi ve $H g$'den $H g a_i$'ye giden $a_i$ etiketli bir oku vardır. Onu bir topolojik çizge olarak görüyoruz (@def:svk-graph) ve $p \colon \Sigma_H \to X_k$ dönüşümü her köşeyi $x_0$'a göndersin, $a_i$ etiketli her oku da kendi yönünde $a_i$ çemberinin çevresinde bir kez dolandırsın.
 
-::: proposition prop:covr-schreier (Örtü uzayları olarak Schreier çizgeleri)
+::: proposition prop:covr-schreier (Örtü uzayları olarak Schreier çizgeleri) {lean="none: Mathlib has no Schreier graph"}
 $p \colon \Sigma_H \to X_k$ dönüşümü bir örtü dönüşümüdür, $\Sigma_H$ bağlantılıdır ve
 $$ p_* \pi_1(\Sigma_H, H) = H . $$ {#eq:covr-schreier-subgroup}
 $X_k$'nin yol bağlantılı her örtü uzayı bir $\Sigma_H$ Schreier çizgesine izomorftur ve yaprak sayısı $H$'nin indeksidir.
@@ -28,7 +28,7 @@ $\varphi_w$ ilmeğinin $H$ köşesinden başlayan yükseltmesi, $w$'nin harfleri
 
 $n$ yapraklı bir örtü çizgesinin köşelerini, $1$ taban noktası olmak üzere $1, \dots, n$ ile numaralayın. Her $a_i$ etiketi için $a_i$ etiketli oklar, her okun başlangıcını bitişine gönderen bir $\sigma_i$ permütasyonu tanımlar. Tersine, yukarıdaki ispat gereğince $k$ permütasyon bir örtü çizgesi tanımlar. Çizge ancak ve ancak $\sigma_1, \dots, \sigma_k$ geçişli bir grup üretiyorsa bağlantılıdır ve yeni bir numaralama bütün $\sigma_i$'leri tek bir permütasyonla eşler.
 
-::: corollary cor:covr-permutations (Bir buketin sonlu örtüleri)
+::: corollary cor:covr-permutations (Bir buketin sonlu örtüleri) {lean="none: the proof needs the classification of covering spaces, which Mathlib does not have"}
 $\{ 1, \dots, n \}$ kümesinin, geçişli bir grup üreten permütasyonlarından oluşan $(\sigma_1, \dots, \sigma_k)$ $k$-lilerini ele alın. Bütün $\sigma_i$'lerin tek bir permütasyonla eşlenmesi farkıyla bunlar, $X_k$'nin izomorfizma farkıyla bağlantılı $n$ yapraklı örtü uzaylarına karşılık gelir. $F_k$ içindeki $n$ indeksli alt gruplar ise, $1$'i sabit bırakan permütasyonlarla eşleme farkıyla aynı $k$-lilere karşılık gelir. Bir örtü uzayı, ancak ve ancak bütün $\sigma_i$'lerle değişmeli olan permütasyonlar geçişli etki ediyorsa normaldir.
 :::
 
@@ -70,7 +70,7 @@ Girdi: $S^{\pm 1}$ ile yazılmış $w_1, \dots, w_m$ indirgenmiş kelimeleri. Ç
 
 Her adım okların sayısını bir azaltır, bu yüzden algoritma $|w_1| + \dots + |w_m|$'den az katlamadan sonra durur. `examples/G5/covers/covers.go` içindeki `Fold` fonksiyonu köşeleri bir birleştir-bul yapısında tutar ve aynı çizgeyi verir.
 
-::: proposition prop:covr-folding (Katlanmış çizgenin karar verdiği sorular)
+::: proposition prop:covr-folding (Katlanmış çizgenin karar verdiği sorular) {lean="none: Mathlib has no folded graph"}
 $\Gamma_H$, @alg:covr-fold algoritmasının çıktısı olsun ve $V$ köşesi olsun.
 
 1. İndirgenmiş bir $w$ kelimesi, ancak ve ancak $\Gamma_H$ içinde $v_0$'dan başlayan kapalı bir yürüyüş okuyorsa $H$'dedir.
@@ -98,7 +98,7 @@ $H = \langle a^2, b, a b a^{-1} \rangle$ için Stallings katlaması; $a$ etiketl
 
 $s_n$, $F_2$ içindeki $n$ indeksli alt grupların sayısı olsun ve $t_n$, $\{ 1, \dots, n \}$ kümesinin geçişli bir grup üreten permütasyonlarından oluşan $(\sigma, \tau)$ çiftlerinin sayısı olsun. Hall 1949'da $s_n$'yi bir özyinelemeyle hesapladı [@hall1949].
 
-::: proposition prop:covr-hall-count (Hall'un sayımı)
+::: proposition prop:covr-hall-count (Hall'un sayımı) {lean="none: the proof needs the classification of covering spaces, which Mathlib does not have"}
 $n \ge 1$ için $t_n = (n - 1)! \, s_n$ ve
 $$ s_n = n \cdot n! - \sum_{j = 1}^{n - 1} (n - j)! \, s_j . $$ {#eq:covr-hall}
 Dolayısıyla $s_1, \dots, s_5$ sırasıyla $1$, $3$, $13$, $71$ ve $461$'dir.
@@ -136,7 +136,7 @@ $n \ge 2$ olsun ve $\mathrm{Conf}_n$, farklı karmaşık sayılardan oluşan $(z
 $$ B_n = \pi_1(\mathrm{UConf}_n) , $$ {#eq:covr-braid-group}
 saf örgü grubu ise $P_n = \pi_1(\mathrm{Conf}_n)$'dir. $\mathrm{UConf}_n$ içindeki bir ilmek, düzlemde $n$ noktayı hareket ettirir ve kümeyi kendisine geri getirir. Hareketin grafiğini $\mathbb{C} \times I$ içinde çizin: $n$ nokta, A3'teki örgülerde olduğu gibi, hiç kesişmeyen $n$ ip çizer.
 
-::: proposition prop:covr-braids (Örgüler ve permütasyonlar)
+::: proposition prop:covr-braids (Örgüler ve permütasyonlar) {lean="none: Mathlib has no braid group"}
 $q \colon \mathrm{Conf}_n \to \mathrm{UConf}_n$ örtü dönüşümü $n!$ yapraklı ve normaldir ve çekirdeği $q_* P_n \cong P_n$ olan örten bir $B_n \to S_n$ homomorfizması vardır.
 :::
 

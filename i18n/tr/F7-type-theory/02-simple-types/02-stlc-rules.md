@@ -1,7 +1,7 @@
 ---
 title: Basit tipli λ-hesabı
 source: content/F7-type-theory/02-simple-types/02-stlc-rules.md
-source_hash: "bafcd737"
+source_hash: "9f6cb212"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -68,6 +68,9 @@ Girdi: bir $\Gamma$ bağlamı ve Church biçiminde bir $M$ terimi. Çıktı: bir
 1. $M$ bir $x$ değişkeni ise $x$'i $\Gamma$ içinde arayın. $x : A$, $\Gamma$ içindeyse türetim, sonucu $\Gamma \vdash x : A$ olan var kuralıdır. Değilse var kuralında başarısız olun.
 2. $M = \lambda x{:}A.P$ ise bu algoritmayla $\Gamma, x : A \vdash P : B$ türetimini bulun; $x$, $\operatorname{dom}(\Gamma)$ içindeyse önce $x$'i yeniden adlandırın. Altına, sonucu $\Gamma \vdash M : A \to B$ olan ${\to}\mathrm{I}$ kuralını ekleyin.
 3. $M = P Q$ ise $\Gamma \vdash P : C$ ve $\Gamma \vdash Q : A$ türetimlerini bulun. $C$ bir ok tipi değilse ya da $C = A' \to B$ olup $A' \ne A$ ise ${\to}\mathrm{E}$ kuralında başarısız olun. Aksi hâlde iki türetimi ${\to}\mathrm{E}$ kuralının üstüne koyun; sonuç $\Gamma \vdash P Q : B$ olur.
+:::
+
+::: lean alg:stlc-check
 :::
 
 Paketteki `Check` fonksiyonu bu algoritmadır. Bağlamı, aynı adlı daha önceki bir öğeyi sonraki öğenin gizlediği bir liste olarak tutar; bu, 2. adımdaki yeniden adlandırmanın etkisini verir. Bu yüzden yazdırılan bir bağlamda bir ad tekrar edebilir ve geçerli olan sonraki öğedir. Her hata, başarısız olan kuralı ve birbirine uymayan tipleri adlandırır.

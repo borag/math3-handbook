@@ -1,7 +1,7 @@
 ---
 title: "Üreteçler"
 source: content/N16-ergodic-theory/08-entropy/04-kse-generators.md
-source_hash: "5ab1d044"
+source_hash: "49b81b90"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $$ I(\xi_0^{n-1})(x) = -\log \pi_{x_0} - \sum_{j=0}^{n-2} \log P_{x_j x_{j+1}} .
 $(x_j, x_{j+1})$ çiftinin dağılımı $\pi_i P_{ij}$'dir. İntegral $H(\xi_0^{n-1}) = H(\pi) + (n - 1) h$'dir.
 :::
 
-Demek ki hız, $P$'nin satırlarının entropilerinin $\pi_i$ ağırlıklarıyla ortalamasıdır. @ex:kse-rate örneğindeki matris için bu, $\frac56 H(0.9, 0.1) + \frac16 \log 2 = 0.3864$, yani $0.5575$ bittir. Sıklıkları aynı $(\frac56, \frac16)$ olan bağımsız semboller $0.6500$ bit verirdi. Bir adımlık bellek, sembol başına $0.0925$ bite mal olur.
+Demek ki hız, $P$'nin satırlarının entropilerinin $\pi_i$ ağırlıklarıyla ortalamasıdır. @ex:kse-rate örneğindeki matris için bu, $\frac56 H(0.9, 0.1) + \frac16 \log 2 = 0.3864$, yani $0.5575$ bittir. Sıklıkları aynı $(\frac56, \frac16)$ olan bağımsız semboller $0.6500$ bit verirdi. Bir adımlık bellek, entropiyi sembol başına $0.0925$ bit azaltır.
 
 ::: example ex:kse-rotation (Dönmelerin entropisi sıfırdır)
 Çember üzerinde, $m$ ile, $R_\alpha x = x + \alpha$ olsun. $0 < \alpha < 1$ için $\xi = \{ [0, 1 - \alpha), [1 - \alpha, 1) \}$ bölüntüsünü alın. Uçları $1$ modülünde $0$ ve $-\alpha$'dır. Demek ki $\xi_0^{n-1}$'in hücrelerinin uçları $0, -\alpha, -2\alpha, \dots, -n\alpha$ noktalarıdır.

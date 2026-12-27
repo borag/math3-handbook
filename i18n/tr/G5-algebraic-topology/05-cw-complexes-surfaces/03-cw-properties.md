@@ -1,7 +1,7 @@
 ---
 title: "CW komplekslerinin özellikleri"
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/03-cw-properties.md
-source_hash: "b78930fa"
+source_hash: "666ef8b6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bu kısım, CW kompleksleri hakkında cildin geri kalanının kullandığı olgu
 
 ## Kompakt kümeler ve sonlu kompleksler
 
-::: theorem thm:cw-compact-finite (Kompakt kümeler sonlu sayıda hücreyle kesişir)
+::: theorem thm:cw-compact-finite (Kompakt kümeler sonlu sayıda hücreyle kesişir) {lean="none: this library has not stated it yet"}
 $X$ bir CW kompleksi olsun.
 
 1. $X$'in her kompakt $C$ alt kümesi yalnızca sonlu sayıda açık hücreyle kesişir. Özel olarak $C$ bir $X^n$ iskeletinin içindedir.
@@ -30,7 +30,7 @@ Madde 2, "kapanışı sonlu" özelliğidir. Bir uzayın açık hücrelere bazı 
 
 Kompakt bir uzayın hücre yapısı büyük olabilir. Simidin $1$, $2$ ve $1$ hücreli yapısı ve @fig:cw-skeleta içindeki $4$, $8$ ve $4$ hücreli daha ince yapısı vardır. Ama madde 3 gereğince simit üzerindeki her yapı sonludur.
 
-::: proposition prop:cw-finite-hausdorff (Sonlu kompleksler Hausdorff'tur)
+::: proposition prop:cw-finite-hausdorff (Sonlu kompleksler Hausdorff'tur) {lean="none: the statement uses a CW complex as a space of its own, which Mathlib does not have"}
 Sonlu bir CW kompleksi kompakt bir Hausdorff uzayıdır.
 :::
 
@@ -48,7 +48,7 @@ Her CW kompleksi Hausdorff'tur, hatta normaldir. Buna ihtiyacımız yok ve ispat
 
 Kısım 1.6, homotopi genişleme özelliğini bir disk ve sınırı için (@thm:htpy-disc-hep) ve bir çizge ve onun bütün köşeleri içeren bir alt çizgesi için (@lem:htpy-graph-hep) ispatladı. Aynısını bütün CW çiftleri için vaat etti. Aşağıdaki ispat, @lem:htpy-hep-retraction lemmasındaki retraksiyonu, her hücre üzerinde @thm:htpy-disc-hep teoreminin formülüyle, her seferinde bir boyut olmak üzere kurar.
 
-::: theorem thm:cw-hep (CW çiftlerinin homotopi genişleme özelliği vardır)
+::: theorem thm:cw-hep (CW çiftlerinin homotopi genişleme özelliği vardır) {lean="none: the proof needs the homotopy extension property of a disc and its boundary sphere, which this library has not stated yet"}
 $A$, bir $X$ CW kompleksinin bir alt kompleksi olsun. O zaman $X \times \{ 0 \} \cup A \times I$, $X \times I$'nın bir retraktıdır, bu yüzden $(X, A)$ çiftinin homotopi genişleme özelliği vardır.
 :::
 
@@ -72,7 +72,7 @@ $\rho_n$'nin değerleri $R_n$ içindedir. $A$'nın bir hücresi üzerinde bu aç
 
 ## Büzülebilir bir alt kompleksi çökertmek
 
-::: proposition prop:cw-quotient-contractible (Büzülebilir bir alt kompleksi çökertmek)
+::: proposition prop:cw-quotient-contractible (Büzülebilir bir alt kompleksi çökertmek) {lean="none: the proof needs the homotopy extension property of a CW pair, which this library has not stated yet"}
 $A$, bir $X$ CW kompleksinin büzülebilir bir alt kompleksi olsun. O zaman $q \colon X \to X/A$ bölüm dönüşümü bir homotopi denkliğidir.
 :::
 
@@ -88,7 +88,7 @@ $X/A$ bölüm uzayı yine bir CW kompleksidir. Hücreleri, $X$'in $A$ dışında
 
 Çember büzülebilir değildir, çünkü grubu $\mathbb{Z}$'dir (@thm:fgrp-circle). Hiçbir $S^n$ küresi büzülebilir değildir; bu, $n \ge 2$ için homolojiye ihtiyaç duyan bir olgudur. Bütün kürelerin birleşimi olan $S^\infty$ farklıdır.
 
-::: proposition prop:cw-s-infinity (Sonsuz küre büzülebilirdir)
+::: proposition prop:cw-s-infinity (Sonsuz küre büzülebilirdir) {lean="none: Mathlib has no infinite sphere"}
 $S^\infty$ uzayı büzülebilirdir.
 :::
 

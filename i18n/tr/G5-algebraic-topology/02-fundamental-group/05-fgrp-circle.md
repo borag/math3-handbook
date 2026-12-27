@@ -1,7 +1,7 @@
 ---
 title: "Çember"
 source: content/G5-algebraic-topology/02-fundamental-group/05-fgrp-circle.md
-source_hash: "5c65108e"
+source_hash: "c912db2d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ $f$, $S^1$'de bir ilmek ve $\tilde{f}$, $f$'nin bir yükseltmesi olsun. $\deg f 
 
 $p(\tilde{f}(1)) = f(1) = f(0) = p(\tilde{f}(0))$ olduğundan $\deg f$ sayısı bir tam sayıdır. İki yükseltme bir sabitle ayrıldığından (@lem:fgrp-unique-lift) yükseltmeye bağlı değildir. @eq:fgrp-omega içindeki ilmekler için $s \mapsto n s$, $\omega_n$'nin bir yükseltmesidir, bu yüzden $\deg \omega_n = n$ olur. @fig:fgrp-helix içindeki ilmeğin derecesi $2$'dir.
 
-::: lemma lem:fgrp-degree-homotopy (İlmekler üzerinden homotopi)
+::: lemma lem:fgrp-degree-homotopy (İlmekler üzerinden homotopi) {lean="none: this library has not stated it yet"}
 $F \colon I \times I \to S^1$, her $t$ için $F(0, t) = F(1, t)$ olan bir dönüşüm olsun. O zaman $F(\cdot, 0)$ ve $F(\cdot, 1)$ ilmeklerinin derecesi aynıdır.
 :::
 
@@ -90,7 +90,7 @@ $u(s) = (\cos \pi s, \sin \pi s)$ ve $l(s) = (\cos \pi s, -\sin \pi s)$, $S^1$'i
 $\tau(x, y) = (x, -y)$, $S^1$'in $x$ eksenine göre yansıması olsun. $(1, 0)$'ı sabit tutar ve $\tau \circ \omega_n = \omega_{-n}$ olur, dolayısıyla $\tau_*$, $\pi_1(S^1, (1, 0)) \cong \mathbb{Z}$ üzerinde $-1$ ile çarpmadır. $\alpha$ açısıyla $\mathrm{rot}_\alpha$ dönmesi, $(z, t) \mapsto \mathrm{rot}_{t\alpha}(z)$ homotopisiyle $\mathrm{id}_{S^1}$'e homotoptur. $(1, 0)$'ın izlediği yol bir $h$ yayıdır ve @thm:fgrp-homotopy-invariance teoreminin 1. maddesi $(\mathrm{rot}_\alpha)_* = \beta_h$ verir. $d$, $h$ yolunun bir yükseltmesinin değişimi olsun. $\bar{h} \cdot f \cdot h$'nin bir yükseltmesi önce $-d$, sonra $\deg f$, sonra $d$ kadar ilerler. Bu yüzden $\beta_h[f]$'nin derecesi $[f]$'nin derecesidir. Demek ki her dönmenin derecesi $1$, $\tau$'nun derecesi $-1$'dir. Böylece $\tau$ bir dönmeye homotop değildir. $z \mapsto -z$ antipodal dönüşümü $\pi$ açısıyla dönmedir, bu yüzden $S^1$ üzerinde birim dönüşüme homotoptur.
 :::
 
-::: proposition prop:fgrp-circle-classes (Homotopi farkıyla çemberin dönüşümleri)
+::: proposition prop:fgrp-circle-classes (Homotopi farkıyla çemberin dönüşümleri) {lean="none: Mathlib has the winding number of a loop, but not the degree of a map of the circle"}
 İki $S^1 \to S^1$ dönüşümü ancak ve ancak dereceleri aynıysa homotoptur. Demek ki derece, homotopi sınıflarının $[S^1, S^1]$ kümesinden $\mathbb{Z}$ üzerine birebir örten bir dönüşümdür ve $n$ dereceli sınıf $z \mapsto z^n$ dönüşümünü içerir.
 :::
 
@@ -104,7 +104,7 @@ Bu, Bölüm 1'deki $[S^1, S^1]$ kümesini hesaplar. Her $S^1 \to S^1$ dönüşü
 
 ## Simit
 
-::: corollary cor:fgrp-torus (Simidin temel grubu)
+::: corollary cor:fgrp-torus (Simidin temel grubu) {lean="none: the proof needs the fundamental group of a product, which this library has not stated yet"}
 $x_0 = ((1, 0), (1, 0))$ olsun. O zaman $\pi_1(T^2, x_0) \cong \mathbb{Z}^2$ olur ve $(\omega_m, \omega_n)$ ilmeğinin sınıfı $(m, n)$'ye karşılık gelir. @ex:fgrp-torus-loops örneğindeki $a$ ve $b$ ilmekleri $(1, 0)$ ve $(0, 1)$ üreteçlerini verir.
 :::
 

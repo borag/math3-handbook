@@ -1,7 +1,7 @@
 ---
 title: "Zayıf karıştırıcı olup karıştırıcı olmamak"
 source: content/N16-ergodic-theory/04-mixing/07-wmx-chacon.md
-source_hash: "6ad86b8e"
+source_hash: "cd35346e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

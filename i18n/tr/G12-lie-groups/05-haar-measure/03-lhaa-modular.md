@@ -1,7 +1,7 @@
 ---
 title: "Modüler fonksiyon"
 source: content/G12-lie-groups/05-haar-measure/03-lhaa-modular.md
-source_hash: "bf43b111"
+source_hash: "591f891b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $g \in G$ olsun. $(hA)g = h(Ag)$ olduğundan $A \mapsto \mu_G(Ag)$ ölçüsü so
 Bir $G$ Lie grubunun **modüler fonksiyon**u (modular function), bütün $A$ Borel kümeleri için
 $$ \mu_G(Ag) = \Delta_G(g) \, \mu_G(A) $$ {#eq:lhaa-modular}
 olan $\Delta_G \colon G \to (0, \infty)$ fonksiyonudur. $\Delta_G = 1$ ise, yani $\mu_G$ aynı zamanda bir sağ Haar ölçüsüyse, $G$ grubu bir **unimodüler grup**tur (unimodular group).
+:::
+
+::: lean def:lhaa-modular
 :::
 
 $A$'nın gösterge fonksiyonu için $1_A(xg^{-1}) = 1_{Ag}(x)$'tir. Demek ki her $f \ge 0$ Borel fonksiyonu için
@@ -70,6 +73,9 @@ Bir $G$ Lie grubu şu durumların her birinde unimodülerdir:
 3\. Her $\operatorname{ad} X$ nilpotent bir dönüşümdür, dolayısıyla izi $0$'dır. @eq:gliea-ad-exp gereğince $\det\operatorname{Ad}(\exp X) = \det e^{\operatorname{ad} X} = e^{\operatorname{tr}\operatorname{ad} X} = 1$'dir. $\exp X$ elemanları bağlantılı $G$ grubunu üretir (@lem:lgp-generated) ve $\Delta_G$ bir homomorfizmadır.
 
 4\. Bir kümenin elemanlarının sayısı iki yandan da değişmezdir.
+:::
+
+::: lean prop:lhaa-unimodular
 :::
 
 2\. maddede $\operatorname{Ad}(g)$'nin determinantı, $O(4)$'te bir $g$ yansıması için olduğu gibi, $-1$ olabilir. 3. durum, “bağlantılı” sözcüğü olmadan yanlıştır. $G$, $k \in \mathbb{Z}$ ve $b \in \mathbb{R}$ olmak üzere $x \mapsto 2^kx + b$ dönüşümlerinin grubu olsun. Lie cebiri, değişmeli olan $\mathbb{R}$'dir. $\operatorname{Ad}(2^k, b)$ dönüşümü $2^k$ ile çarpmadır, dolayısıyla $\Delta_G(2^k, b) = 2^{-k}$'dir.

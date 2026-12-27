@@ -1,7 +1,7 @@
 ---
 title: Değişmeli durum
 source: content/A6-modules/11-artin-wedderburn/07-artw-commutative.md
-source_hash: "d6621ac2"
+source_hash: "7cca6850"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Değişmeli bir halka için Artin-Wedderburn teoremi daha az şey söyler ve kul
 2. $I^m = 0$ olan bir ideal nilpotent elemanlardan oluşur, bu yüzden $I = 0$ olur. @thm:artw-no-nilpotent gereğince halka yarı basittir ve Madde 1 uygulanır.
 
 3. $f = c \, p_1 \cdots p_m$ olsun ve $p_i$ farklı olsun. $(p_i)$ idealleri ikişer ikişer aralarında asaldır, çünkü $p_i$ ile $p_j$'nin ortak bir çarpanı tersinir eleman olurdu. @thm:rcrt-crt gereğince $k[x]/(f) \cong \prod k[x]/(p_i)$ olur. Bu, cisimlerin çarpımıdır ve @prop:ssm-matrix-ring gereğince yarı basittir. Derecesi en az $1$ olan bir $p$ için $p^2$, $f$'yi bölüyorsa $g = f/p$ olsun. O zaman $g \notin (f)$ ve $g^2 = f \cdot (f/p^2) \in (f)$ olur. Yani $g$'nin sınıfı sıfırdan farklı bir nilpotent elemandır ve onun ürettiği ideal nilpotenttir. @thm:artw-no-nilpotent içindeki karşıt ifade gereğince $k[x]/(f)$ yarı basit değildir.
+:::
+
+::: lean thm:artw-commutative
 :::
 
 Madde 3 hızlı örnekler verir. $\mathbb{Q}$ üzerinde $x^3 - x = x(x - 1)(x + 1)$ olduğundan $\mathbb{Q}[x]/(x^3 - x) \cong \mathbb{Q}^3$ olur. $\mathbb{R}$ üzerinde $x^4 - 1 = (x - 1)(x + 1)(x^2 + 1)$ olduğundan $\mathbb{R}[x]/(x^4 - 1) \cong \mathbb{R} \times \mathbb{R} \times \mathbb{C}$ olur, bu da $\mathbb{R}[C_4]$'tür. $\mathbb{F}_2$ üzerinde $x^3 + 1 = (x + 1)(x^2 + x + 1)$ olduğundan $\mathbb{F}_2[x]/(x^3 + 1) \cong \mathbb{F}_2 \times \mathbb{F}_4$ olur. $\mathbb{Z}/12$ halkası Artin halkasıdır ama cisimlerin çarpımı değildir, çünkü $6^2 = 36 \equiv 0$ olur. Madde 3'teki ispatın aynısı $\mathbb{Z}$ üzerinde de çalışır: $2^2$, $12$'yi böldüğü için $12/2 = 6$ sınıfı sıfırdan farklı bir nilpotent elemandır.

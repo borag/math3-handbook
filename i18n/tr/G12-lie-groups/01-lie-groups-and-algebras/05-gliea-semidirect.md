@@ -1,7 +1,7 @@
 ---
 title: "Yarı direkt çarpımlar"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/05-gliea-semidirect.md
-source_hash: "44bb6eae"
+source_hash: "1f712247"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ A3, iki soyut grubun [[semidirect-product|yarı direkt çarpımını]] kurdu. Bu
 
 Düzlemin bir hareketi, $R \in O(2)$ ve $b \in \mathbb{R}^2$ olmak üzere $x \mapsto Rx + b$'dir. Önce $x \mapsto R'x + b'$, sonra $x \mapsto Rx + b$ yapmak $x \mapsto RR'x + (b + Rb')$ verir. Dönmeler ötelemeler üzerinde etki eder (@fig:gliea-semidirect).
 
-::: definition def:gliea-semidirect (Lie gruplarının yarı direkt çarpımı)
+::: definition def:gliea-semidirect (Lie gruplarının yarı direkt çarpımı) {lean="none: Mathlib has the semidirect product of groups, but not of Lie groups"}
 $N$ ve $H$ Lie grupları olsun. Her $h \in H$ için $\alpha_h$, $N$'nin bir otomorfizması olsun; $\alpha_{hh'} = \alpha_h \circ \alpha_{h'}$ olsun ve $(h, n) \mapsto \alpha_h(n)$ pürüzsüz olsun. $N \times H$ manifoldunun aşağıdaki çarpımla birlikte oluşturduğu $N \rtimes H$ grubuna **Lie gruplarının yarı direkt çarpımı** (semidirect product of Lie groups) denir:
 $$ (n, h)(n', h') = \big( n \, \alpha_h(n'), \, hh' \big) . $$ {#eq:gliea-semidirect}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Dereceli bir halkanın Proj'u"
 source: content/G13-schemes/07-proj/02-prj-proj.md
-source_hash: "7ed7c1e5"
+source_hash: "d0158d14"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ S_{(f)} = \{ a/f^m : m \ge 0, \ a \in S_{md} \} \subseteq S_f . $$ {#eq:prj-d
 Küme olarak $\operatorname{Proj} S_\bullet$, $S_\bullet$'nin $S_+ \not\subseteq \mathfrak{p}$ olan $\mathfrak{p}$ homojen asal ideallerinden oluşur. Bir $I$ homojen ideali ve bir $f$ homojen elemanı için şunları koyarız:
 $$ V_+(I) = \{ \mathfrak{p} : I \subseteq \mathfrak{p} \} , \qquad D_+(f) = \{ \mathfrak{p} : f \notin \mathfrak{p} \} . $$ {#eq:prj-topology}
 $\operatorname{Proj} S_\bullet$'nin kapalı kümeleri $V_+(I)$ kümeleridir.
+:::
+
+::: lean def:prj-proj
 :::
 
 Bu, spektrumun bir alt uzayının topolojisidir. Homojen bir $\mathfrak{p}$ bir ideali, ancak ve ancak onun elemanlarının bütün homojen parçalarını içeriyorsa içerir. Demek ki $V_+(I)$, homojen $f \in I$'ler için $V_+(f)$ kümelerinin kesişimidir ve $D_+(f)$ kümeleri bir tabandır. $f$'nin derecesi *pozitif* olanlar yeter. $f$'nin derecesi $0$ ve $\mathfrak{p} \in D_+(f)$ olsun. Pozitif dereceli, $\mathfrak{p}$'de olmayan homojen bir $g$ vardır ve o zaman $\mathfrak{p} \in D_+(fg) \subseteq D_+(f)$'dir. Asal idealin tanımı gereğince $D_+(f) \cap D_+(g) = D_+(fg)$'dir.
@@ -59,6 +62,9 @@ $a/f^m \in S_{(f)}$, $S_{fg}$'de $0$ olsun. O zaman bir $N$ için $f^Ng^Na = 0$'
 *Madde 3.* $D_+(f)$ üzerinde $\mathcal{O}_f$, $\operatorname{Spec} S_{(f)}$'nin, $\varphi_f$ ile taşınmış yapı demeti olsun. 2\. madde gereğince $\mathcal{O}_f$ ve $\mathcal{O}_g$'nin $D_+(fg)$'ye kısıtlamalarının ikisi de $\mathcal{O}_{fg}$'ye izomorftur. Bir $D_+(fgh)$ kümesi üzerinde bütün bu izomorfizmalar, kesirlerin $S_{(fgh)}$'ye dönüşümleridir. Demek ki yapıştırma koşulunu sağlarlar ve @thm:lrs-glue-sheaves $\mathcal{O}$'yu verir. $D_+(f)$ kümeleri $\operatorname{Proj} S_\bullet$'yi örter, dolayısıyla bu bir şemadır. $S_0 \to S_{(f)}$ dönüşümleri kesirlerle uyumludur ve $\operatorname{Spec} S_0$'a bir morfizmaya yapışırlar (@thm:schm-glue).
 :::
 
+::: lean thm:prj-proj
+:::
+
 $\operatorname{Proj} S_\bullet$ şemasına **dereceli halkanın Proj'u** (Proj of a graded ring) denir. $\mathfrak{p}$'deki yerel halka, $a$ ve $s$ aynı dereceden homojen ve $s \notin \mathfrak{p}$ olmak üzere, $a/s$ kesirlerinden oluşur.
 
 ::: pitfall pit:prj-degree-zero (Derecesi 0 olan elemanlar)
@@ -93,6 +99,9 @@ $g^N \in I$ ise $I$'yı içeren her asal $g$'yi içerir. Tersine $V_+(I) \cap D_
 ::: proof
 1. $D_+(f)$ kümeleriyle örtüyü ve @prop:vlc-cover önermesini kullanırız. $D_+(f) \cap D_+(g) = D_+(fg)$ kesişimi afindir. @eq:prj-fraction gereğince $S_{(fg)}$'nin her elemanı, $S_{(f)}$'nin bir elemanı ile $S_{(g)}$'nin $(g^d/f^e)^{-m} = f^{me}/g^{md}$ elemanının çarpımıdır. Demek ki $S_{(f)} \otimes_{S_0} S_{(g)} \to S_{(fg)}$ örtendir.
 2. $\operatorname{Proj} S_\bullet$ kuazi kompakt ise sonlu sayıda $D_+(f_i)$ onu örter. Tersine, sonlu sayıda $D_+(f_i)$ onu örtüyorsa afin şemaların sonlu bir birleşimidir, dolayısıyla kuazi kompakttır. Bunlar, ancak ve ancak $V_+(f_1, \dots, f_r)$ boş ise örter. @lem:prj-radical gereğince bu, kuvvetler üzerindeki koşuldur.
+:::
+
+::: lean prop:prj-separated
 :::
 
 Derecesi $1$ olan sonsuz sayıda değişkeni olan $k[x_1, x_2, \dots]$ için $\operatorname{Proj}$ şeması kuazi kompakt değildir. Pozitif dereceli sonlu sayıda $f_i$ yalnızca sonlu sayıda değişken, diyelim $x_1, \dots, x_m$, içerir ve $x_{m + 1}$'in hiçbir kuvveti $(x_1, \dots, x_m)$'de değildir.

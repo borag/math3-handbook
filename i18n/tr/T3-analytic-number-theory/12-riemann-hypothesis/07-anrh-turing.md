@@ -1,7 +1,7 @@
 ---
 title: "Sıfırları bir yüksekliğe kadar kontrol etmek"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/07-anrh-turing.md
-source_hash: "8307f72d"
+source_hash: "1de1742b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ $$ -J(T) \le 2 \cdot 1.506 + 1.218 + \tfrac12 \log \frac{T}{2\pi} + \frac{11}{T^
 ## Turing yöntemi
 
 ::: corollary cor:anrh-turing-method (Sıfırların sayısı için üst sınır)
-$14 \le x_0 < x_1 < \dots < x_m$ olsun ve $Z$'nin, komşu olan her $x_{j-1}, x_j$ çiftindeki işaretleri zıt olsun. O zaman şu geçerlidir:
+$14 \le x_0 < x_1 < \dots < x_m$ olsun ve $Z$'nin, komşu olan herhangi iki $x_{j-1}, x_j$ noktasındaki işaretleri zıt olsun. O zaman şu geçerlidir:
 $$ N(x_0) \le \frac{1}{x_m - x_0} \Big( 2 + \tfrac15 \log x_m + \int_{x_0}^{x_m} \Big( 1 + \frac{\vartheta(t)}{\pi} \Big) \, dt - \sum_{j=1}^m (x_m - x_j) \Big) . $$ {#eq:anrh-turing-method}
 :::
 

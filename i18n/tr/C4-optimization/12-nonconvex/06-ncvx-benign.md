@@ -1,7 +1,7 @@
 ---
 title: "İyi huylu dışbükey olmayan problemler"
 source: content/C4-optimization/12-nonconvex/06-ncvx-benign.md
-source_hash: "1cf2cdec"
+source_hash: "bd75c0f4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $R$'nin, küre üzerinde $x$'ten geçen her eğri boyunca türevi $x$'te $0$ ise
 $$ \nabla_S R(x) = 2 \big( Ax - R(x) x \big) , $$ {#eq:ncvx-sphere-gradient}
 $R$'nin küre üzerindeki gradyanıdır. İkinci mertebeyi büyük çemberler boyunca test ederiz: $x$'ten geçen bir büyük çember boyunca $R$'nin $x$'teki ikinci türevi pozitifse, $x$ kritik noktası maksimizasyonun bir kesin eyer noktasıdır.
 
-::: theorem thm:ncvx-rayleigh-landscape (Rayleigh bölümü iyi huyludur)
+::: theorem thm:ncvx-rayleigh-landscape (Rayleigh bölümü iyi huyludur) {lean="none: the critical points on the sphere need Lagrange multipliers and the spectral theorem in a form that is long to use"}
 $A$ simetrik, özdeğerleri birbirinden farklı $\lambda_1 > \lambda_2 > \dots > \lambda_n$ ve birim özvektörleri $v_1, \dots, v_n$ olsun. Birim küre üzerinde:
 
 1. $R(x) = x^{\mathsf T} A x$'in kritik noktaları $2n$ tane $\pm v_i$ noktasıdır;
@@ -52,7 +52,7 @@ Satırları $(2, 1, 0)$, $(1, 3, 1)$ ve $(0, 1, 4)$ olan $A$ matrisinin birim k�
 
 Küre üzerinde izdüşümlü gradyan çıkışı @eq:ncvx-sphere-gradient boyunca $t$ adımını atar ve küreye döner: $y = x + 2t(Ax - R(x)x)$ ile $x \leftarrow y/\lVert y \rVert$. $R(x) > 0$ olsun ve $t = 1/(2R(x))$ adımını alın. O zaman $y = Ax/R(x)$'tir ve adım $x \leftarrow Ax/\lVert Ax \rVert$, yani kuvvet yöntemidir.
 
-::: algorithm alg:ncvx-power (Kuvvet yöntemi)
+::: algorithm alg:ncvx-power (Kuvvet yöntemi) {lean="none: the routine works with floating point numbers and a tolerance, and Mathlib has no specification for its output"}
 Girdi: simetrik bir $A$ matrisi, bir $x_0 \ne 0$ başlangıç noktası ve bir $\varepsilon > 0$ toleransı.
 1. $x = x_0/\lVert x_0 \rVert$ olsun
 2. tekrarlayın:
@@ -90,7 +90,7 @@ $M$ bir $m \times n$ matris ve $r \ge 1$ olsun. Rankı en çok $r$ olan bir matr
 $$ f(U, V) = \lVert U V^{\mathsf T} - M \rVert_F^2 . $$ {#eq:ncvx-factorization}
 Eckart-Young-Mirsky teoremi minimumu verir: kesilmiş $M_r = \sum_{i \le r} \sigma_i u_i v_i^{\mathsf T}$ tekil değer ayrışımı. $f$ fonksiyonu dışbükey değildir ve minimum noktaları yalıtılmış değildir: $(UG, VG^{-\mathsf T})$, tersinir her $r \times r$ $G$ matrisi için aynı değeri verir.
 
-::: proposition prop:ncvx-baldi-hornik (Baldi ve Hornik)
+::: proposition prop:ncvx-baldi-hornik (Baldi ve Hornik) {lean="none: Mathlib has no results on the landscape of matrix factorization, and the proof needs the singular value decomposition"}
 $M$'nin sıfırdan farklı tekil değerleri birbirinden farklı olsun ve $r$ en çok $M$'nin rankı olsun. @eq:ncvx-factorization fonksiyonunun her $(U, V)$ yerel minimum noktası, $UV^{\mathsf T} = M_r$ olan bir global minimum noktasıdır. Öteki her kritik noktada, $\{1, \dots, r\}$'den farklı ve en çok $r$ indisli bir $I$ kümesi için $UV^{\mathsf T} = \sum_{i \in I} \sigma_i u_i v_i^{\mathsf T}$'dir ve nokta bir eyer noktasıdır.
 :::
 

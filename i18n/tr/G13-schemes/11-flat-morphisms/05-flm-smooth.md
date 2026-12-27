@@ -1,7 +1,7 @@
 ---
 title: "Düz ve pürüzsüz"
 source: content/G13-schemes/11-flat-morphisms/05-flm-smooth.md
-source_hash: "dde4f482"
+source_hash: "4074535b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ $$ g = \sum_i p_i\Bigl( u_i - \sum_j a_{ij}v_j \Bigr) \in \mathfrak{p}J' . $$
 $J'$ ideali $R'$ yerel halkası üzerinde sonlu üreteçlidir ve $\mathfrak{p}R'$ maksimal idealin içindedir. Demek ki Nakayama lemması gereğince $J' = 0$'dır. $J$ sonlu üreteçli olduğundan, tek bir $h \in P \setminus \mathfrak{q}$ elemanını tersinir yaptıktan sonra $J$ ve $(f_1, \dots, f_r)$ aynıdır. Demek ki $x$'in yakınında $X$ şeması $\operatorname{Spec} P/(f_1, \dots, f_r)$'nin bir açık alt şemasıdır ve $f$, @lem:smo-minor gereğince, $n - r$ göreli boyutuyla $x$'te pürüzsüzdür.
 :::
 
+::: lean thm:flm-smooth
+:::
+
 Noether olmayan bir taban için teorem, yerel olarak sonlu sunumlu morfizmalar için geçerlidir [@grothendieck1967, Théorème 17.5.1].
 
 Göreli boyut $0$ için teorem, birçok kitaptaki étale morfizma tanımını verir: $S$ ve $f$ yukarıdaki gibi olmak üzere, $f$, $x$'te ancak ve ancak düz ve dallanmamış ise étale'dir. Gerçekten, $\Omega_{X/S} \otimes \kappa(x)$ yalnızca life bağlıdır ve bir cisim üzerinde dallanmamış ile étale aynı şeydir (@prop:smo-unramified).
@@ -62,7 +65,7 @@ Göreli boyut $0$ için teorem, birçok kitaptaki étale morfizma tanımını ve
 
 ## Sonuçlar
 
-::: corollary cor:flm-smooth-locus (Liflerin pürüzsüz olduğu yer)
+::: corollary cor:flm-smooth-locus (Liflerin pürüzsüz olduğu yer) {lean="none: this library has not stated the parts on the smooth locus yet"}
 $S$ yerel Noether ve $f : X \to S$ yerel olarak sonlu tipli olsun.
 
 1. $f$ pürüzsüz ise $f$ düzdür ve açıktır.

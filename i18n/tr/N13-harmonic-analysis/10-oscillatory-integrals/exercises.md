@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N13-harmonic-analysis/10-oscillatory-integrals/exercises.md
-source_hash: "417c1964"
+source_hash: "e2dea7f4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ $C$, bütün $\lambda > 0$, bütün $a < b$ ve $|\varphi''| \ge 1$ olan bütün 
 
 ::: exercise exr:hos-lean {level=1 lean=true}
 Yarıçapı $10$ olan diskin tam olarak $317$ tam sayı noktası içerdiğini Lean'de ispatlayın.
+:::
+
+::: lean exr:hos-lean
 :::
 
 ## Konuşalım

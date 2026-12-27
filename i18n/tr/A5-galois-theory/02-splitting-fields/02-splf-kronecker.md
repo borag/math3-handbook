@@ -1,7 +1,7 @@
 ---
 title: Kronecker kurulumu
 source: content/A5-galois-theory/02-splitting-fields/02-splf-kronecker.md
-source_hash: "6e4a2c87"
+source_hash: "10edc073"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $n$ üzerinden tümevarım uygulayalım. $n = 1$ için $f = c(x - \alpha_1)$ ve 
 
 Sınır için, $L = K(\alpha_1, \dots, \alpha_n)$ böyle herhangi bir cisim olsun ve $K_i = K(\alpha_1, \dots, \alpha_i)$ olsun. $K_{i-1}$ üzerinde $f_i = f/(c(x - \alpha_1) \cdots (x - \alpha_{i-1}))$ polinomunun derecesi $n - i + 1$'dir ve $\alpha_i$ onun köküdür. Böylece $[K_i : K_{i-1}] = \deg m_{\alpha_i, K_{i-1}} \le n - i + 1$ olur. Kule yasası (A2, @thm:fld-tower) şunu verir:
 $$ [L : K] = \prod_{i=1}^{n} [K_i : K_{i-1}] \le n(n-1)\cdots 1 = n! . $$
+:::
+
+::: lean thm:splf-existence
 :::
 
 İspat, köklerin zaten bulunduğu bir cisme ihtiyaç duymaz. Her $K_i$, $K_{i-1}$ üzerindeki bir polinom halkasının bölüm halkasıdır, bu yüzden kurulum $\mathbb{Q}$ üzerinde, $\mathbb{F}_p$ üzerinde ve $\mathbb{F}_p(t)$ üzerinde aynı biçimde işler.

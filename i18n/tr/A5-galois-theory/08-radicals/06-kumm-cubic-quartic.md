@@ -1,7 +1,7 @@
 ---
 title: Kübik ve dördüncü derece denklem yeniden
 source: content/A5-galois-theory/08-radicals/06-kumm-cubic-quartic.md
-source_hash: "831a4acc"
+source_hash: "3b14d44a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $$ r_1 - r_2 = (\omega - \omega^2)(x_2 - x_3), \quad r_1 - \omega r_2 = (1 - \om
 $(1 - \omega)(1 - \omega^2) = 2 - \omega - \omega^2 = 3$ olduğundan çarpım $3(\omega - \omega^2)\delta$ olur.
 2. Madde 1'den $(r_1^3 - r_2^3)^2 = (r_1^3 + r_2^3)^2 - 4(r_1r_2)^3 = 729q^2 + 108p^3$ bulunur. Ayrıca $(\omega - \omega^2)^2 = \omega^2 - 2 + \omega = -3$ olduğundan $(r_1^3 - r_2^3)^2 = -27\delta^2$ olur. $-27$'ye bölünce $\delta^2 = -27q^2 - 4p^3$ çıkar.
 3. $r_1 + r_2$ toplamı $3x_1$'dir. Diğer ikisi, $1 + \omega + \omega^2 = 0$ ve $x_1 + x_2 + x_3 = 0$ eşitliklerinden aynı biçimde çıkar.
+:::
+
+::: lean thm:kumm-cubic
 :::
 
 Teorem, $u = r_1/3$ ve $v = r_2/3$ alınınca Cardano formülünü verir: o zaman @prop:kumm-cardano önermesindeki gibi $uv = -p/3$ ve $u^3 + v^3 = -q$ olur. Teorem ayrıca formülün her adımını grubun bir adımı olarak gösterir (@fig:kumm-cubic). $f$'nin $K$ üzerinde indirgenemez olduğunu, grubunun $S_3$ olduğunu ve $L$'nin parçalanma cismi olduğunu varsayın.
@@ -75,6 +78,9 @@ ve diğer farklar da aynı biçimde kök farklarının çarpımlarıdır. Yani $
 2. $x_2 + x_3 + x_4 = -x_1$ olduğundan açınca $s_1s_2s_3 = x_1(x_2x_3 + x_2x_4 + x_3x_4) + x_2x_3x_4 = e_3 = -q$ bulunur.
 3. Örneğin $s_1 - s_2 - s_3 = x_2 - x_1 - x_3 - x_4 = 2x_2$. Diğerleri de benzerdir.
 4. Her $\theta_i$ yalnızca $\{1, 2, 3, 4\}$ kümesinin iki ikiliye bölünüşüne bağlıdır ve böyle üç bölünüş vardır. Dört indisin bir permütasyonu üç bölünüşü permüte eder ve bu bir $S_4 \to S_3$ homomorfizması verir. $V_4$'ün her elemanı her bölünüşü kendisine gönderir. $(1\,2)$ transpozisyonu ikinci ile üçüncü bölünüşün, $(2\,3)$ ise birinci ile ikinci bölünüşün yerini değiştirir. Yani görüntü $S_3$'ün tamamıdır ve çekirdeğin $24/6 = 4$ elemanı vardır, dolayısıyla çekirdek $V_4$'tür.
+:::
+
+::: lean thm:kumm-quartic
 :::
 
 $x_1x_2 + x_3x_4 = p - \theta_1$ sayısı ve ona benzeyen iki sayı, Bölüm 10'un kübik rezolvent dediği bir kübiğin köküdür. Bu kübik $R$'den $z \mapsto p - z$ kaymasıyla ayrılır ve @exr:kumm-lagrange-quartic onu bulur.

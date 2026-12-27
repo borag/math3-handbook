@@ -1,7 +1,7 @@
 ---
 title: Koniler
 source: content/C4-optimization/01-convex-sets/03-cvxs-cones.md
-source_hash: "46e90832"
+source_hash: "b15cbfa0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $$ \operatorname{cone} \{ a_1, \dots, a_k \} = \{ A x : x \in \mathbb{R}^k , \ x
 
 Carathéodory teoreminin koni sürümü, bağımsız üreteçlerin yeterli olduğunu söyler.
 
-::: lemma lem:cvxs-caratheodory-cone (Koniler için Carathéodory teoremi)
+::: lemma lem:cvxs-caratheodory-cone (Koniler için Carathéodory teoremi) {lean="none: Mathlib has no conic form of the Caratheodory theorem"}
 $\operatorname{cone} \{ a_1, \dots, a_k \}$ konisinin her noktası, $\{ a_1, \dots, a_k \}$ kümesinin doğrusal bağımsız bir alt kümesinin konik bileşimidir. Özel olarak, üreteçlerden en çok $m$ tanesi gerekir.
 :::
 
@@ -42,7 +42,7 @@ Bütün $\lambda_i > 0$ olmak üzere $b = \sum_{i \in I} \lambda_i a_i$ olsun ve
 
 İspat, ağırlıkların toplamının 1 olması koşulu olmadan @thm:cvxs-caratheodory ispatının aynısıdır. Lemma, @sec:cvxs-farkas kısmındaki Farkas lemması ispatının ihtiyaç duyduğu bir özelliği verir.
 
-::: proposition prop:cvxs-cone-closed (Sonlu üreteçli koniler kapalıdır)
+::: proposition prop:cvxs-cone-closed (Sonlu üreteçli koniler kapalıdır) {lean="none: Mathlib has no proof that a finitely generated cone is closed"}
 Her $m \times k$ boyutlu $A$ matrisi için $\{ Ax : x \ge 0 \}$ konisi kapalıdır.
 :::
 
@@ -73,7 +73,7 @@ $(2, 1)$ ve $(1, 2)$ vektörlerinin ürettiği $K$ konisi ve $(2, -1)$ ile $(-1,
 
 Bazı koniler kendi dualleridir. $K^* = K$ olan koniye **öz-dual koni** (self-dual cone) denir.
 
-::: proposition prop:cvxs-self-dual (Üç öz-dual koni)
+::: proposition prop:cvxs-self-dual (Üç öz-dual koni) {lean="none: the parts on the semidefinite cone and the second order cone need much work that Mathlib does not have"}
 $\mathbb{R}^n_+$ ortantı, $\mathcal{Q}_n$ ikinci mertebeden konisi ve $\mathbb{S}^n_+$ konisi öz-dualdir. $\mathbb{S}^n_+$ için $\mathbb{S}^n$ uzayının iç çarpımı $\langle X, Y \rangle = \operatorname{tr}(XY) = \sum_{i,j} x_{ij} y_{ij}$ ifadesidir.
 :::
 

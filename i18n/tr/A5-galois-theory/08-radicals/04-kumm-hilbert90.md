@@ -1,7 +1,7 @@
 ---
 title: Hilbert 90 teoremi
 source: content/A5-galois-theory/08-radicals/04-kumm-hilbert90.md
-source_hash: "80b1beaa"
+source_hash: "5f49a133"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $E = K(\beta)$ olsun, $m$ de $\beta$'nın $K$ üzerindeki $e$ dereceli minimal p
 $\gamma_1, \dots, \gamma_s$, $L$'nin $E$ üzerinde bir tabanı ve $\epsilon_1, \dots, \epsilon_e$, $E$'nin $K$ üzerinde bir tabanı olsun. $\epsilon_i\gamma_j$ çarpımları $L$'nin $K$ üzerinde bir tabanını oluşturur ve $\beta\epsilon_i\gamma_j = (\beta\epsilon_i)\gamma_j$ olur. Bu tabanda $L$ üzerinde $\beta$ ile çarpmanın matrisi blok köşegendir ve $E$ üzerinde $\beta$ ile çarpmanın matrisinin $s$ kopyasından oluşur. Dolayısıyla $N_{L/K}(\beta) = N_{E/K}(\beta)^s$ ve $\operatorname{Tr}_{L/K}(\beta) = s\operatorname{Tr}_{E/K}(\beta)$ olur.
 
 Öbür yandan her $\tau(\beta)$, $m$'nin bir $\beta_j$ köküdür. @thm:ftgt-galois-equiv gereğince $L$, ayrılabilir bir $f$ polinomunun parçalanma cismidir. $m$, $L$ içinde parçalandığından $L$, aynı zamanda $fm$'nin farklı indirgenemez çarpanlarının çarpımının da parçalanma cismidir. Bu yüzden @prop:ftgt-transitive gereğince $m$'nin kökleri $G$'nin tek bir yörüngesini oluşturur. Her $j$ için $\tau(\beta) = \beta_j$ olan $\tau$'lar, $\operatorname{Gal}(L/E)$'nin bir yan kümesini oluşturur ve @prop:ftgt-galois-over-intermediate gereğince bu kümenin $s$ elemanı vardır. Böylece her $\beta_j$, $\tau(\beta)$ değerleri arasında $s$ kez görünür ve $G$ üzerindeki çarpım ile toplam $(\beta_1 \cdots \beta_e)^s$ ve $s(\beta_1 + \dots + \beta_e)$ olur.
+:::
+
+::: lean prop:kumm-norm-product
 :::
 
 Özel olarak, $\sigma \in G$ için $N_{L/K}(\sigma(\gamma)) = N_{L/K}(\gamma)$ olur, çünkü $\tau \mapsto \tau\sigma$ dönüşümü $G$'yi permüte eder. Bu yüzden her $\gamma/\sigma(\gamma)$ bölümünün normu 1'dir.
@@ -47,6 +50,9 @@ $$ \sigma(D) = \sum_{k=0}^{n-1} (S_{k+1} - \beta)\sigma^{k+1}(\theta) = D - \bet
 olur; burada $S_0 = S_n = 0$ ve $\sum_{k=1}^{n} \sigma^k(\theta) = t$ kullanıldı. Böylece $\gamma = D/t$ için $\gamma - \sigma(\gamma) = \beta$ olur.
 :::
 
+::: lean thm:kumm-hilbert90
+:::
+
 Hilbert, birinci maddeyi sayı cisimleri üzerine yazdığı raporda Satz 90 olarak ispatladı [@hilbert1897] ve bu numara adın bir parçası oldu. İkinci madde, **Hilbert 90 teoremi** (Hilbert's Theorem 90) için toplamsal biçimdir. Karakteristik 0'da ikinci madde daha kolaydır, çünkü $\operatorname{Tr}(1) = n \neq 0$ olur ve $\theta = 1$ işe yarar.
 
 Bu teorem, @thm:kumm-cyclic teoremini yeniden verir. $\zeta \in K$ ilkel bir $n$. dereceden birim kök ise her $\tau$, $\zeta$'yı sabit bıraktığından $N_{L/K}(\zeta) = \zeta^n = 1$ olur. Böylece bir $\gamma$ için $\zeta = \gamma/\sigma(\gamma)$ olur ve $\sigma(\gamma) = \zeta^{-1}\gamma$ elde edilir. Bu $\gamma$, @thm:kumm-cyclic ispatındaki $\beta$ rezolventinin rolünü oynar.
@@ -65,6 +71,9 @@ Dolayısıyla $a^2 + b^2 = c^2$ olan her pozitif tam sayı üçlüsü, böyle bi
 $\beta = x + yi$ elemanının normu 1'dir, bu yüzden @thm:kumm-hilbert90 gereğince $\beta = \gamma/\sigma(\gamma)$ olur. $\gamma$'yı sıfırdan farklı bir rasyonel sayıyla çarpmak $\gamma/\sigma(\gamma)$ değerini değiştirmez. Bu yüzden aralarında asal $m, n$ tam sayılarıyla $\gamma = m + ni$ alabiliriz. O zaman
 $$ \beta = \frac{m + ni}{m - ni} = \frac{(m + ni)^2}{m^2 + n^2} = \frac{m^2 - n^2 + 2mni}{m^2 + n^2} . $$
 Üçlü için bunu $(a/c, b/c)$ noktasına uygulayın.
+:::
+
+::: lean prop:kumm-pythagorean
 :::
 
 $(m, n) = (2, 1)$ için nokta $(3/5, 4/5)$'tir, yani $(3, 4, 5)$ üçlüsü. $(3, 2)$ için $(5, 12, 13)$ olur. $(-1, 0)$ noktası $(m, n) = (0, 1)$ değerlerinden gelir.

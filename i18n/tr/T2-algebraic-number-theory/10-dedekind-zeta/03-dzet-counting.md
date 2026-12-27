@@ -1,7 +1,7 @@
 ---
 title: "Kafes noktalarını saymak"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/03-dzet-counting.md
-source_hash: "8d500328"
+source_hash: "cca6084d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Böyle bir kümenin @sec:geon-minkowski kısmındaki anlamda bir hacmi vardır. 
 
 $t > 0$ için $tD = \{ tx : x \in D \}$ olsun.
 
-::: theorem thm:dzet-lattice-count (Büyük bir cisimdeki kafes noktaları)
+::: theorem thm:dzet-lattice-count (Büyük bir cisimdeki kafes noktaları) {lean="none: Mathlib has the limit, but not the error term"}
 $D \subset \mathbb{R}^n$, Lipschitz sınırı olan sınırlı bir küme ve $\Lambda$, $\mathbb{R}^n$'de bir kafes olsun. O zaman bir $C$ sabiti vardır, öyle ki bütün $t \geq 1$ gerçek sayıları için şu geçerlidir:
 $$ \left\lvert \#(\Lambda \cap tD) - \frac{v(D)}{\operatorname{covol}(\Lambda)}\,t^n \right\rvert \leq C\,t^{n-1} . $$
 :::
@@ -44,9 +44,6 @@ $$ tL\,\frac{\sqrt{n-1}}{k} \leq 2L\sqrt{n-1} = \delta . $$
 Çapı en çok $\delta$ olan bir kümede her koordinat, uzunluğu $\delta$ olan bir aralıkta değerler alır. Bu değerlerin tam kısımları en çok $\delta + 2$ farklı tam sayıdır. Demek ki küme en çok $(\delta + 2)^n$ hücreyle kesişir. Dolayısıyla
 $$ N_2 - N_1 \leq J \cdot k^{n-1} \cdot (\delta + 2)^n \leq J(\delta + 2)^n\,t^{n-1} , $$
 olur ve $C = J(\delta + 2)^n$, $t$'ye bağlı değildir.
-:::
-
-::: lean thm:dzet-lattice-count
 :::
 
 @fig:dzet-count ispatı gösterir. Teoremde $0$'ın konumu üzerine bir koşul yoktur ve $D$ dışbükey olmayabilir. Küçük $t$ için sınır geçersiz olabilir: $0 \in D$ ise her $t$ için $0 \in tD$'dir, ama $n \geq 2$ için sağ taraf $0$'a yakınsar.

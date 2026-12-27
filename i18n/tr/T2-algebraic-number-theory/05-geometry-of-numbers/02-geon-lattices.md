@@ -1,7 +1,7 @@
 ---
 title: "Kafesler"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/02-geon-lattices.md
-source_hash: "bc769158"
+source_hash: "16c1df8f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Tabanı $(2, 1)$, $(-1, 2)$ olan kafes ve onun alanı $5$ olan hücresi. Uzun $(
 
 Bir vektörler grubu, bir idealin görüntüsü gibi, çoğu zaman bir taban olmadan verilir. Sıradaki teorem bir kafesi noktalarının uzaklıklarından tanır. $\mathbb{R}^n$'nin bir $\Gamma$ alt grubuna, her yuvar $\Gamma$'nın yalnızca sonlu sayıda noktasını içerdiğinde *ayrık* diyoruz. $0$ çevresindeki tek bir yuvarın $\Gamma$'nın $0$ dışında hiçbir noktasını içermemesi yeter. Çünkü o zaman $\Gamma$'nın iki noktası arasındaki uzaklık en az bu yuvarın yarıçapı olan $\varepsilon$'dur ve sınırlı bir küme böyle noktalardan yalnızca sonlu sayıda içerir.
 
-::: theorem thm:geon-discrete (Ayrık alt gruplar)
+::: theorem thm:geon-discrete (Ayrık alt gruplar) {lean="none: this library has only one direction, for lattices of full rank"}
 $\mathbb{R}^n$'nin bir $\Gamma$ alt grubu, ancak ve ancak $0 \leq r \leq n$ olmak üzere doğrusal bağımsız $v_1, \dots, v_r$ vektörleri için $\Gamma = \mathbb{Z}v_1 + \dots + \mathbb{Z}v_r$ ise ayrıktır. Demek ki $\mathbb{R}^n$'deki kafesler, $\mathbb{R}^n$'yi geren ayrık alt gruplardır.
 :::
 
@@ -60,9 +60,6 @@ Bütün $i$'ler için $0 \leq t_i < 1$ ve $0 < s \leq 1$ olan $\gamma \in \Gamma
 $v_1, \dots, v_r$ vektörleri bağımsızdır, çünkü $s_0 \neq 0$'dır. $\Gamma$'yı ürettiklerini gösteriyoruz. $\gamma \in \Gamma$, @eq:geon-discrete-coordinates eşitliğindeki gibi olsun ve $\lfloor s/s_0 \rfloor v_r$'yi çıkarın. Yeni son koordinat $[0, s_0)$ aralığındadır. Sonra öteki koordinatlar $[0, 1)$ aralığına gelecek biçimde $v_1, \dots, v_{r-1}$'in tam sayı katlarını çıkarın. Elde edilen $\gamma'$, $\Gamma$'dadır. Son koordinatı $0$'dır, çünkü pozitif bir son koordinat $s_0$'ın seçimiyle çelişirdi. Demek ki $\gamma' \in \Gamma \cap V$, $\mathbb{Z}v_1 + \dots + \mathbb{Z}v_{r-1}$'dedir ve $\gamma$, $\mathbb{Z}v_1 + \dots + \mathbb{Z}v_r$'dedir.
 
 Son cümle için: $r = n$, ancak ve ancak $\Gamma$, $\mathbb{R}^n$'yi gererse geçerlidir.
-:::
-
-::: lean thm:geon-discrete
 :::
 
 ::: example ex:geon-not-discrete (Yoğun bir grup)

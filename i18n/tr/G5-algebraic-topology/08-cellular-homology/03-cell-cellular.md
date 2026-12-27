@@ -1,7 +1,7 @@
 ---
 title: "Hücresel homoloji"
 source: content/G5-algebraic-topology/08-cellular-homology/03-cell-cellular.md
-source_hash: "846e45b0"
+source_hash: "bf6d1e1f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $X$, iskeletleri $X^0 \subseteq X^1 \subseteq \cdots$ olan bir CW kompleksi olsu
 
 Her $k \ge 1$ için $H_k(D^k, S^{k-1})$'in bir $\iota_k$ üretecini bir kez seçin ve sabit tutun. Bu grup sonsuz devirlidir, çünkü $D^k$ büzülebilir olduğundan çiftin dizisi $H_k(D^k, S^{k-1}) \cong \tilde{H}_{k-1}(S^{k-1})$ verir. $k = 0$ için $\iota_0$, $D^0$ noktasının sınıfı olsun.
 
-::: lemma lem:cell-skeleta (İskeletlerin homolojisi)
+::: lemma lem:cell-skeleta (İskeletlerin homolojisi) {lean="none: the statement uses relative homology, which Mathlib does not have"}
 $X$ bir CW kompleksi olsun.
 
 1. $H_k(X^k, X^{k-1})$ grubu, tabanı $\alpha \in J_k$ için $e_\alpha = \Phi_{\alpha *}(\iota_k)$ olan serbest Abel grubudur ve $n \neq k$ için $H_n(X^k, X^{k-1}) = 0$'dır.
@@ -42,13 +42,13 @@ O zaman $d_{k-1} d_k = j_{k-2} \, (\partial_{k-1} \, j_{k-1}) \, \partial_k = 0$
 Hücresel sınırı tanımlayan diyagram. Yatay satır, $d_{n+1} = j_n \partial_{n+1}$ ve $d_n = j_{n-1} \partial_n$ ile, hücresel zincir kompleksidir. Çapraz parçalar $(X^{n+1}, X^n)$, $(X^n, X^{n-1})$ ve $(X^{n-1}, X^{n-2})$ çiftlerinin dizilerinin parçalarıdır. $H_n(X^{n-1})$ ve $H_{n-1}(X^{n-2})$ grupları $0$'dır ve $H_n(X^{n+1}) \cong H_n(X)$'tir.
 :::
 
-::: definition def:cell-cellular-complex (Hücresel zincir kompleksi)
+::: definition def:cell-cellular-complex (Hücresel zincir kompleksi) {lean="none: the definition uses relative homology, which Mathlib does not have"}
 $X$ bir CW kompleksi olsun. $X$'in **hücresel zincir kompleksi** (cellular chain complex), grupları $C^{\mathrm{CW}}_k(X) = H_k(X^k, X^{k-1})$ ve sınır dönüşümleri, $d_0 = 0$ olmak üzere, @eq:cell-dk ile verilen $d_k$ olan zincir kompleksidir. $H^{\mathrm{CW}}_k(X)$ homolojisi, $X$'in **hücresel homoloji**sidir (cellular homology).
 :::
 
 @lem:cell-skeleta gereğince $C^{\mathrm{CW}}_k(X)$, $k$-hücreler üzerinde serbest Abel grubudur. Sonlu bir kompleks için, $c_k$ $k$-hücrelerin sayısı olmak üzere, $\mathbb{Z}^{c_k}$'dir. Demek ki hücresel homoloji, Bölüm 6'daki gibi tam sayı matrislerinden hesaplanır, ama her simpleks için değil, her hücre için bir satır ve bir sütunla.
 
-::: theorem thm:cell-cellular-singular (Hücresel ve tekil homoloji aynıdır)
+::: theorem thm:cell-cellular-singular (Hücresel ve tekil homoloji aynıdır) {lean="none: the statement uses the cellular chain complex, which this library has not defined yet"}
 Her $X$ CW kompleksi ve her $n \ge 0$ için $H^{\mathrm{CW}}_n(X) \cong H_n(X)$'tir.
 :::
 
@@ -72,7 +72,7 @@ $d_k$'nin tanımı homolojiyi kullanır ve hesap için yapıştırma dönüşüm
 $$ q_\beta \colon X^{k-1} \to X^{k-1} / (X^{k-1} \setminus e_\beta) \cong S^{k-1}_\beta $$
 dönüşümü, $e_\beta$ açık hücresinin dışındaki her şeyi tek bir noktaya çökertsin. Homeomorfizma, @lem:cell-skeleta ispatındaki gibi, $\Phi_\beta$'dan gelir. $S^{k-1} = \partial D^k$'ye, $\tilde{H}_{k-1}(S^{k-1})$'in $\partial \iota_k$ üretecini verin.
 
-::: theorem thm:cell-boundary-formula (Hücresel sınır formülü)
+::: theorem thm:cell-boundary-formula (Hücresel sınır formülü) {lean="none: the statement uses the cellular chain complex, which this library has not defined yet"}
 $X$ bir CW kompleksi ve $\alpha \in J_k$ olsun.
 
 1. $k \ge 2$ için $d_k(e_\alpha) = \sum_{\beta \in J_{k-1}} d_{\alpha \beta} \, e_\beta$'dır; burada $d_{\alpha \beta}$, $q_\beta \circ \varphi_\alpha \colon S^{k-1} \to S^{k-1}_\beta$ dönüşümünün derecesidir. $d_{\alpha \beta}$'ların yalnızca sonlu sayıda olanı sıfırdan farklıdır.

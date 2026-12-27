@@ -1,14 +1,14 @@
 ---
 title: "Daha ince ızgaralarda yollar"
 source: content/P4-stochastic-processes/10-brownian-construction/01-bmc-opening.md
-source_hash: "139aabd7"
+source_hash: "d0a761e2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Brown hareketinin sonlu boyutlu dağılımları basittir: $B_0 = 0$'dır ve ayrık aralıklar üzerindeki artımlar bağımsızdır, dağılımları da $N(0, t - s)$'dir (@prop:brown-increments). Dolayısıyla bir ızgara üzerindeki bir yol, her adım için tek bir normal değişken gerektirir.
 
-::: algorithm alg:bmc-random-walk (Bir ızgara üzerinde bir Brown yolu)
+::: algorithm alg:bmc-random-walk (Bir ızgara üzerinde bir Brown yolu) {lean="none: this library has only the covariances, not the joint law"}
 $k/n$'deki değer, dağılımı $N(0, 1/n)$ olan $k$ bağımsız adımın toplamıdır. Sonucun ortak dağılımı tam olarak $(B_0, B_{1/n}, \ldots, B_1)$'inkidir.
 
 ```go file=examples/P4/brownian/brownian.go region=walk
@@ -22,9 +22,6 @@ func WalkPath(rng *rand.Rand, n int) []float64 {
     return b
 }
 ```
-:::
-
-::: lean alg:bmc-random-walk
 :::
 
 Bu program ızgara anlarında hiçbir hata yapmaz, ama aralarındaki anlar hakkında hiçbir şey söylemez. Bu yüzden şunu sorarız: sonlu boyutlu dağılımları Brown hareketininkiler olan bir sürecin yolları sürekli midir?

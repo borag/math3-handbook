@@ -1,7 +1,7 @@
 ---
 title: De Rham teoremi
 source: content/G4-manifolds/10-de-rham/07-drc-de-rham-theorem.md
-source_hash: "05d5a28a"
+source_hash: "ae23203d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $S^1$ üzerinde $H_1$ homolojisini çember gerer ve $I$, @eq:drc-circle izomorfi
 
 ::: definition def:drc-good-cover (İyi örtü)
 $M$, $n$ boyutlu bir manifold olsun. Boş olmayan her $U_{\alpha_1} \cap \dots \cap U_{\alpha_r}$ sonlu kesişimi $\mathbb{R}^n$'ye difeomorf olan bir $\{U_\alpha\}$ açık örtüsüne $M$'nin bir **iyi örtü**sü (good cover) denir.
+:::
+
+::: lean def:drc-good-cover
 :::
 
 Her manifoldun bir iyi örtüsü vardır. Bir Riemann metriği seçin ve $M$'yi küçük, jeodezik olarak dışbükey yuvarlarla örtün. Bu tür yuvarların kesişimi yine jeodezik olarak dışbükeydir ve jeodezik olarak dışbükey bir açık küme $\mathbb{R}^n$'ye difeomorftur [@bott1982, Teorem 5.1]. Kompakt bir manifoldun sonlu bir iyi örtüsü vardır. Çemberin üç yaydan oluşan bir iyi örtüsü vardır ama iki yaydan oluşan yoktur, çünkü iki yay iki parçada kesişir.

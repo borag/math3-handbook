@@ -1,7 +1,7 @@
 ---
 title: "Hensel halkaları"
 source: content/T5-local-fields/03-hensels-lemma/07-lhen-henselian.md
-source_hash: "1d0f7b4b"
+source_hash: "61373cda"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Tamlık bu bölümde tek bir amaçla, dizilerin yakınsamasını sağlamak için
 
 ::: definition def:lhen-henselian (Hensel halkaları)
 $A$, maksimal ideali $\mathfrak{m}$ ve kalan sınıfı cismi $k$ olan bir değişmeli yerel halka olsun. Her monik $f \in A[x]$ için $\bar f$'nin $k$'deki her basit kökü $f$'nin $A$'daki bir kökünün indirgemesiyse $A$'ya bir **Hensel halkası** (henselian ring) denir. Bir $K$ cismi üzerindeki Arşimetçi olmayan bir mutlak değere, $\mathcal{O}_K$ değerleme halkası bir Hensel halkasıysa Hensel mutlak değeri denir.
+:::
+
+::: lean def:lhen-henselian
 :::
 
 Yükseltilen kök her yerel halkada biriciktir. $h \in \mathfrak{m}$ ile $b$ ve $b + h$ kökse ve $f'(b)$ bir birimse $g \in A$ ile $0 = f(b + h) = h(f'(b) + gh)$ olur ve ikinci çarpan bir birimdir.

@@ -1,0 +1,5 @@
+# The labels of figs/F9/f9-cstr-arithmetic.py in Turkish.
+'$\text{the even numbers}$': '$\text{çift sayılar}$'
+'$\text{the primes}$': '$\text{asal sayılar}$'
+'$L_\omega:\ \text{finite}$': '$L_\omega:\ \text{sonlu}$'
+'$L_{\omega + 1}:\ \text{arithmetical}$': '$L_{\omega + 1}:\ \text{aritmetik}$'

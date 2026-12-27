@@ -1,7 +1,7 @@
 ---
 title: Proüreteçler
 source: content/A6-modules/14-morita-equivalence/03-mrt-progenerators.md
-source_hash: "88b0171c"
+source_hash: "73c91208"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:mrt-generator (Üreteç)
 Bir sol $R$-modül $P$ için, bir $n \geq 1$ değerinde $R$, $P^n$'nin bir direkt toplam terimine izomorfsa $P$'ye **modül kategorisinin üreteci** (generator of a module category) denir; burada kategori $R\text{-Mod}$'dur. Bu durumda $P$'ye üreteç diyoruz.
+:::
+
+::: lean def:mrt-generator
 :::
 
 ::: lemma lem:mrt-generator (Üreteçler ve bölüm modülleri) {lean="none: the three forms of a generator need direct sums of copies of a module and a lift of the unit, a long argument that is not in Lean yet"}
@@ -32,11 +35,14 @@ Sıfırdan farklı her serbest $R^m$ modülü bir üreteçtir. $\mathbb{Z}$ üze
 Sonlu üreteçli projektif bir üretece **proüreteç** (progenerator) denir.
 :::
 
+::: lean def:mrt-progenerator
+:::
+
 ## Bir idempotentin ürettiği modüller
 
 $e$, $R$'nin bir idempotenti olsun. $R = Re \oplus R(1 - e)$ olduğundan $Re$ sol ideali $R$'nin bir toplam terimidir; bu yüzden sonlu üreteçli ve projektiftir. İki yanlı $ReR$ ideali, $\sum_i a_i e b_i$ toplamlarının kümesidir. $ReR = R$ ise $e$'ye tam diyoruz.
 
-::: proposition prop:mrt-full-idempotent ($Re$ modülü)
+::: proposition prop:mrt-full-idempotent ($Re$ modülü) {lean="none: this library has stated only part 1, on the maps out of the module"}
 $e$, $R$ halkasının bir idempotenti ve $M$ bir sol $R$-modül olsun.
 
 1. $f \mapsto f(e)$ dönüşümü, $\operatorname{Hom}_R(Re, M) \to eM$ biçiminde bir grup izomorfizmasıdır.

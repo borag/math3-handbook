@@ -1,7 +1,7 @@
 ---
 title: "Cebirsel kapanış tam değildir"
 source: content/T5-local-fields/05-extensions/09-lext-complex.md
-source_hash: "2d5fe501"
+source_hash: "bf975e31"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Bir $n$ için $\sigma(a_n) \neq a_n$ olduğunu varsayın ve $m$ bunların en kü
 
 Demek ki bir kez daha tamlıyoruz. Tamlama cebirsel kapalı mıdır, yoksa yeniden mi başlamalıyız? Sıradaki teorem sürecin burada sona erdiğini söyler.
 
-::: theorem thm:lext-complex (Cebirsel kapalı bir cismin tamlaması)
+::: theorem thm:lext-complex (Cebirsel kapalı bir cismin tamlaması) {lean="none: this library has the statement only in characteristic zero"}
 $M$, Arşimetçi olmayan bir mutlak değeri olan cebirsel kapalı bir cisim olsun. O zaman $\hat M$ tamlaması cebirsel kapalıdır.
 :::
 
@@ -38,6 +38,9 @@ Demek ki $\alpha$, $M$'deki bir dizinin limitidir. Tam $\hat M$ cismi $\hat M(\a
 
 ::: definition def:lext-complex ($\mathbb{C}_p$ cismi)
 $\bar{\mathbb{Q}}_p$'nin mutlak değeri için tamlaması olan $\mathbb{C}_p$ cisminin elemanlarına **p-adik karmaşık sayılar** (p-adic complex numbers) denir.
+:::
+
+::: lean def:lext-complex
 :::
 
 Demek ki $\mathbb{C}_p$ tam ve cebirsel kapalıdır ve $\bar{\mathbb{Q}}_p$ onda yoğundur. Değer grubu ve kalan sınıfı cismi $\bar{\mathbb{Q}}_p$'ninkilerle aynıdır (@prop:lcmp-invariants). Değer grubu $p^{\mathbb{Q}}$ ve kalan sınıfı cismi $\bar{\mathbb{F}}_p$'dir. @fig:lext-complex, $\mathbb{Q}$'dan $\mathbb{C}_p$'ye üç adımı gösterir.

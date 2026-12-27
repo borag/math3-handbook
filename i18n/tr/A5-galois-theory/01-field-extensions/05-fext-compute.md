@@ -1,7 +1,7 @@
 ---
 title: K(α) içinde hesaplama
 source: content/A5-galois-theory/01-field-extensions/05-fext-compute.md
-source_hash: "e176bd08"
+source_hash: "367c476c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -90,6 +90,9 @@ $L/K$ sonlu bir genişleme ve $\alpha \in L$ olsun. O zaman $\alpha$, $K$ üzeri
 $f \in K[x]$ için $f(\mu_\alpha)$ operatörü $\mu_{f(\alpha)}$ operatörüdür, çünkü $\mu_\alpha^k = \mu_{\alpha^k}$ ve $\beta \mapsto \mu_\beta$ dönüşümü $K$ üzerinde doğrusaldır. Şimdi $\mu_{f(\alpha)}$, $1$ elemanını $f(\alpha)$ elemanına gönderir, bu yüzden bu operatör ancak ve ancak $f(\alpha) = 0$ ise sıfırdır. Yani operatörü sıfırlayan polinomlar, kökü $\alpha$ olan polinomlardır. $L$ sonlu boyutlu olduğu için operatörün sıfırdan farklı bir minimal polinomu vardır. Bu yüzden $\alpha$ cebirseldir ve iki monik üreteç eşittir. $K(\alpha)$ üzerinde $1$ vektörünün $\mu_\alpha$ altındaki görüntüleri $\alpha, \alpha^2, \dots$ olur. Böylece $1$, $K(\alpha)$ uzayını devirli alt uzay olarak üretir ve $1, \alpha, \dots, \alpha^{n-1}$ tabanındaki matris, A2'deki @thm:rcf-cyclic-companion gereğince $C(m_\alpha)$ olur.
 :::
 
+::: lean prop:fext-operator-minpoly
+:::
+
 $\theta = \sqrt[3]{2}$ için $1, \theta, \theta^2$ elemanlarının görüntüleri $\theta, \theta^2, 2$ olur (@fig:fext-companion), dolayısıyla
 $$ \mu_\theta = \begin{pmatrix} 0 & 0 & 2 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}, \qquad \det(xI - \mu_\theta) = x^3 - 2 . $$
 
@@ -101,6 +104,9 @@ $\mathbb{Q}(\theta)$ cisminin $1, \theta, \theta^2$ tabanında $\theta = \sqrt[3
 
 ::: definition def:fext-norm-trace (Cisim normu ve cisim izi)
 $L/K$ sonlu bir genişleme ve $\beta \in L$ olsun. $\beta$ elemanının **cisim normu** (field norm) $N_{L/K}(\beta) = \det \mu_\beta$ değeridir ve **cisim izi** (field trace) $\operatorname{Tr}_{L/K}(\beta) = \operatorname{tr} \mu_\beta$ değeridir. $N_{L/K}$ dönüşümüne $L$'den $K$'ye norm da deriz.
+:::
+
+::: lean def:fext-norm-trace
 :::
 
 Determinant ve iz tabana bağlı değildir, bu yüzden norm ve iz iyi tanımlıdır ve $K$ içinde yer alır. Cisimler açık olduğunda $N$ ve $\operatorname{Tr}$ yazarız.
@@ -119,6 +125,9 @@ $L/K$, $n$ dereceli sonlu bir genişleme olsun; $\beta, \gamma \in L$ ve $c \in 
 2. $\mu_c$, $n$ boyutlu bir uzayın birim dönüşümünün $c$ katıdır.
 3. $\beta \neq 0$ ise $\mu_{\beta^{-1}}$, $\mu_\beta$ dönüşümünün tersidir, bu yüzden $\det \mu_\beta \neq 0$ olur. Ayrıca $\mu_0 = 0$ olur.
 4. @prop:fext-operator-minpoly gereğince karakteristik polinom $\det(xI - \mu_\alpha)$, $m_\alpha$ polinomudur. Bu polinomun sabit terimi $\det(-\mu_\alpha) = (-1)^n N(\alpha)$ ve $x^{n-1}$ katsayısı $-\operatorname{tr} \mu_\alpha$ olur.
+:::
+
+::: lean prop:fext-norm-multiplicative
 :::
 
 ::: example ex:fext-norms (Normlar ve izler)

@@ -1,7 +1,7 @@
 ---
 title: Merkezî basit cebirler
 source: content/A6-modules/13-central-simple-algebras/02-csa-central-simple.md
-source_hash: "17b4ad7b"
+source_hash: "61637ebd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Kuaterniyon cebirleri, $M_n(k)$ matris halkalarıyla iki özelliği paylaşır: 
 
 ::: definition def:csa-central-simple (Merkezî basit cebir)
 $k$ üzerinde bir $A$ cebiri $k$ üzerinde sonlu boyutlu ise, $A$ bir basit halka (@def:artw-simple-ring) ise ve $A$'nın merkezi $k = k \cdot 1$ ise $A$'ya $k$ üzerinde **merkezî basit cebir** (central simple algebra) denir. $k$ üzerinde sonlu boyutlu olan ve bir bölme halkası olan cebire $k$ üzerinde **bölme cebiri** (division algebra) denir. Merkezi $k$ ise bu cebir merkezîdir.
+:::
+
+::: lean def:csa-central-simple
 :::
 
 Böylece $M_n(k)$, @thm:artw-matrix-simple ve @exr:artw-center-mnd gereğince $k$ üzerinde merkezî basittir. Her $(a, b)_k$ kuaterniyon cebiri, @prop:csa-quaternion-simple gereğince merkezî basittir. $\mathbb{C}$ cismi basittir ama merkezi $\mathbb{C}$'dir, bu yüzden $\mathbb{R}$ üzerinde merkezî basit değildir. $k \times k$ cebirinin merkezi $k \times k$'dir ve bu cebir basit değildir.
@@ -32,6 +35,9 @@ $A$, $B$ ve $C$ cebir olsun ve $f : A \to C$ ile $g : B \to C$, her $a \in A$ ve
 $(a, b) \mapsto f(a)g(b)$ dönüşümü çift doğrusaldır, bu yüzden @thm:tnsm-universal bir $h$ doğrusal dönüşümü verir. O zaman $h(1 \otimes 1) = 1$ ve
 $$ h(a \otimes b)\, h(a' \otimes b') = f(a)g(b)f(a')g(b') = f(a)f(a')g(b)g(b') = h(aa' \otimes bb') . $$
 $h(xy) = h(x)h(y)$ eşitliğinin iki tarafı da $x$ ve $y$ içinde çift doğrusaldır ve saf tensörler $A \otimes B$'yi gerer. Bu yüzden $h$ bir homomorfizmadır. Saf tensörler üzerindeki değerleri belli olduğundan tektir.
+:::
+
+::: lean lem:csa-commuting
 :::
 
 Sonraki teoremde $B$ sonsuz boyutlu olabilir, örneğin bir $K \supseteq k$ cismi.

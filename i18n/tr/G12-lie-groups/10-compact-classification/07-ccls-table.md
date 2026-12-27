@@ -1,7 +1,7 @@
 ---
 title: "Basit kompakt gruplar"
 source: content/G12-lie-groups/10-compact-classification/07-ccls-table.md
-source_hash: "667206a5"
+source_hash: "76bc4a1a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Yarı basit bir grubun kök sistemi indirgenemez parçaların bir birleşimidir.
 
 ::: definition def:ccls-simple (Basit kompakt Lie grubu)
 Lie cebiri değişmeli olmayan ve $0$ ile kendisi dışında ideali olmayan bir kompakt bağlantılı Lie grubuna **basit kompakt Lie grubu** (simple compact Lie group) denir.
+:::
+
+::: lean def:ccls-simple
 :::
 
 Böyle bir grubun normal alt grupları olabilir. Örneğin $SU(n)$'nin merkezi $\mathbb{Z}/n$'dir. Ama bunların hepsi küçüktür.

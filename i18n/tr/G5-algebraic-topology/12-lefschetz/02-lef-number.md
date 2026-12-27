@@ -1,7 +1,7 @@
 ---
 title: "Lefschetz sayısı"
 source: content/G5-algebraic-topology/12-lefschetz/02-lef-number.md
-source_hash: "17504690"
+source_hash: "4f2d579b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ L(f) = \sum_{k \ge 0} (-1)^k \operatorname{tr} \big( f_* \colon H_k(X; \mathb
 
 $T_k$ burulma alt grubu olmak üzere $F_k = H_k(X) / T_k$ olsun; bu, rankı $b_k$ olan serbest bir gruptur. $f_*$ dönüşümü $T_k$'yi $T_k$'nin içine gönderir, dolayısıyla $F_k$'nin, $F_k$'nin bir tabanındaki matrisi bir tam sayı matrisi olan bir dönüşümünü indükler. Bu taban $H_k(X) \otimes \mathbb{Q}$'nun da bir tabanıdır ve $f_*$'ın orada matrisi aynıdır. Demek ki $L(f)$, $f_*$'ın $H_k(X)$'lerin serbest kısımları üzerindeki izlerinin alterne toplamıdır ve bir tam sayıdır.
 
-::: proposition prop:lef-homotopy-invariance (Lefschetz sayısının kuralları)
+::: proposition prop:lef-homotopy-invariance (Lefschetz sayısının kuralları) {lean="none: this library has not stated it yet"}
 $X$ ve $Y$, @def:lef-number tanımındaki gibi olsun.
 
 1. $f \simeq g \colon X \to X$ ise $L(f) = L(g)$'dir.
@@ -40,7 +40,7 @@ $K$ Klein şişesi için, @prop:shom-klein gereğince, $H_1(K; \mathbb{Q}) \cong
 
 Tanım homolojiyi kullanır. Zincir gruplarıyla çalışmak çoğu zaman daha kolaydır, çünkü bir dönüşüm onlar üzerinde açıkça yazılan matrislerle etki eder. Sıradaki lemma doğrusal cebirdir.
 
-::: lemma lem:lef-chain-trace (Bir zincir kompleksi üzerindeki izler)
+::: lemma lem:lef-chain-trace (Bir zincir kompleksi üzerindeki izler) {lean="none: this library has not stated it yet"}
 $C$, $\mathbb{Q}$ üzerinde vektör uzaylarının, bütün $k$'ler için $\dim C_k < \infty$ ve $k < 0$ ve $k > N$ için $C_k = 0$ olan bir zincir kompleksi olsun. $\varphi \colon C \to C$ bir zincir dönüşümü ve $\varphi_*$, $H_k(C)$ üzerinde indüklenen dönüşüm olsun. O zaman
 $$ \sum_{k=0}^{N} (-1)^k \operatorname{tr} \varphi_k = \sum_{k=0}^{N} (-1)^k \operatorname{tr} \varphi_* |_{H_k(C)} . $$ {#eq:lef-chain-trace}
 :::
@@ -53,7 +53,7 @@ burada $\bar{\varphi}_k$, $C_k / Z_k$ üzerinde indüklenen dönüşümdür. $\p
 
 $X$ sonlu bir CW kompleksi ve $f \colon X \to X$ hücresel bir dönüşüm olsun. @def:cell-cellular-map gereğince $f$, $C^{\mathrm{CW}}(X)$ hücresel zincir kompleksinin bir $f_k$ zincir dönüşümünü indükler ve bunun homoloji üzerindeki dönüşümleri, @thm:cell-cellular-singular teoreminin izomorfizması altında $f_*$'dır. Her hücrenin bir yönlendirmesini seçin; o zaman $C^{\mathrm{CW}}_k(X) = \mathbb{Z}^{c_k}$'dir ve $f_k$ bir tam sayı matrisidir.
 
-::: theorem thm:lef-hopf-trace (Hopf iz formülü)
+::: theorem thm:lef-hopf-trace (Hopf iz formülü) {lean="none: the statement uses the cellular chain complex, which this library has not defined yet"}
 $X$, boyutu $N$ olan sonlu bir CW kompleksi ve $f \colon X \to X$ hücresel bir dönüşüm olsun. O zaman
 $$ L(f) = \sum_{k=0}^{N} (-1)^k \operatorname{tr} \big( f_k \colon C^{\mathrm{CW}}_k(X) \to C^{\mathrm{CW}}_k(X) \big) . $$ {#eq:lef-hopf-trace}
 :::

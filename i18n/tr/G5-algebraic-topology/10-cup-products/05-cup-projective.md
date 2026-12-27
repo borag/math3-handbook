@@ -1,14 +1,14 @@
 ---
 title: "Projektif uzaylar"
 source: content/G5-algebraic-topology/10-cup-products/05-cup-projective.md
-source_hash: "fe08b1f0"
+source_hash: "ec4a98c5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bu kısım, bir projektif uzayın her sınıfının, en düşük dereceli sınıfın bir kuvveti olduğunu gösterir.
 
-::: theorem thm:cup-projective (Projektif uzayların halkaları)
+::: theorem thm:cup-projective (Projektif uzayların halkaları) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $n \ge 1$ olsun.
 
 1. $\alpha$'nın derecesi $1$ olmak üzere $H^*(\mathbb{R}P^n; \mathbb{Z}/2) \cong \mathbb{Z}/2[\alpha] / (\alpha^{n+1})$'dir.
@@ -29,7 +29,7 @@ Demek ki $n$ üzerinde tümevarımla şunu ispatlamak yeter. $n \ge 2$ ve $1 \le
 
 $A$, $X$'te açık ve $B$, $Y$'de açık olmak üzere $(X, A)$ ve $(Y, B)$ çiftleri için $a \in H^p(X, A; R)$ ile $b \in H^q(Y, B; R)$'nin bağıl çapraz çarpımı $a \times b = p_1^* a \smile p_2^* b$'dir. @eq:cup-relative gereğince $H^{p+q}(X \times Y, A \times Y \cup X \times B; R)$'dedir.
 
-::: lemma lem:cup-local (Yerel çapraz çarpım)
+::: lemma lem:cup-local (Yerel çapraz çarpım) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $p, q \ge 1$ olsun ve $a$ ve $b$, $H^p(\mathbb{R}^p, \mathbb{R}^p \setminus 0) \cong \mathbb{Z}$ ve $H^q(\mathbb{R}^q, \mathbb{R}^q \setminus 0) \cong \mathbb{Z}$ gruplarını üretsin. O zaman $a \times b$, $H^{p+q}(\mathbb{R}^{p+q}, \mathbb{R}^{p+q} \setminus 0) \cong \mathbb{Z}$'yi üretir.
 :::
 

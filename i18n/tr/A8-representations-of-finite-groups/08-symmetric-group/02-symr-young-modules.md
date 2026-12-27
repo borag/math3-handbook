@@ -1,7 +1,7 @@
 ---
 title: "Young alt grupları ve permütasyon modülleri"
 source: content/A8-representations-of-finite-groups/08-symmetric-group/02-symr-young-modules.md
-source_hash: "6ed3b8e1"
+source_hash: "6a2056db"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ R_1 = \{1, \dots, \lambda_1\}, \quad R_2 = \{\lambda_1 + 1, \dots, \lambda_1 
 $i = 1, \dots, k$ için $\sigma(R_i) = R_i$ olan $\sigma \in S_n$ permütasyonlarının $S_\lambda$ alt grubuna **Young alt grubu** (Young subgroup) denir.
 :::
 
+::: lean def:symr-young-subgroup
+:::
+
 $S_\lambda$'daki bir permütasyon, her blok için bir tane olmak üzere, blokların permütasyonlarının bir listesidir. Demek ki $S_\lambda \cong S_{\lambda_1} \times \dots \times S_{\lambda_k}$ ve $|S_\lambda| = \lambda_1! \cdots \lambda_k!$ olur. Örneğin $S_{(n)} = S_n$, $S_{(1^n)} = 1$ ve $S_{(2, 2)} = \{1, (1\ 2), (3\ 4), (1\ 2)(3\ 4)\}$'tür. $B_1, \dots, B_k$, $\{1, \dots, n\}$'yi $|B_i| = \lambda_i$ olacak biçimde ayıran herhangi bloklar ise $s(R_i) = B_i$ olan bir $s \in S_n$ seçin. O zaman bütün $B_i$'lerin sabitleyeni $sS_\lambda s^{-1}$'dir. Demek ki blokların sırası ve elemanlarının seçimi $S_\lambda$'yı yalnızca bir eşleniğiyle değiştirir.
 
 ## Tabloitler
@@ -25,6 +28,9 @@ $\lambda$'nın diyagramının bir doldurması, $1, \dots, n$ sayılarını diyag
 
 ::: definition def:symr-tabloid (Tabloit)
 $\lambda$'nın iki doldurmasından birinin her satırında, ötekinin aynı satırındaki sayılar kümesi bulunuyorsa bu iki doldurma satırca denktir. Satırca denk doldurmaların bir sınıfına, şekli $\lambda$ olan bir **tabloit** (tabloid) denir. Bir $t$ doldurmasının tabloidini $\{t\}$ ile gösteririz.
+:::
+
+::: lean def:symr-tabloid
 :::
 
 Demek ki bir tabloit, $\{1, \dots, n\}$'yi örten ve $|T_i| = \lambda_i$ olan ayrık kümelerin bir $(T_1, \dots, T_k)$ listesidir: bir doldurmanın satırları, satır içinde bir sıra olmadan. Onu, yalnızca satırların arasında çizgiler bulunan bir doldurma olarak çizeriz. $\sigma\{t\} = \{\sigma t\}$ kuralı iyi tanımlıdır, çünkü $\sigma$ eşit satırları eşit satırlara götürür. Şekli $\lambda$ olan tabloitlerin sayısı şu multinom katsayısıdır:
@@ -39,6 +45,9 @@ $$ \frac{n!}{\lambda_1!\, \lambda_2! \cdots \lambda_k!} , $$
 
 ::: definition def:symr-permutation-module (Young permütasyon modülü)
 $S_n$'nin, şekli $\lambda$ olan tabloitler üzerindeki, $\mathbb{C}$ üzerinde $M^\lambda$ permütasyon temsiline (@def:rgal-permutation) **Young permütasyon modülü** (Young permutation module) denir. Karakteri $\xi^\lambda$ ile gösterilir.
+:::
+
+::: lean def:symr-permutation-module
 :::
 
 $S_n$ doldurmalar üzerinde geçişli olduğundan tabloitler üzerindeki etki de geçişlidir. Satırları $R_1, \dots, R_k$ olan $\{t_0\}$ tabloidinin sabitleyeni $S_\lambda$'dır. @prop:indr-induced-perm gereğince

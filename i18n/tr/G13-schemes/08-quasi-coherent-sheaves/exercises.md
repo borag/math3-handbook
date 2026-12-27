@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G13-schemes/08-quasi-coherent-sheaves/exercises.md
-source_hash: "d5049197"
+source_hash: "009ce39b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ $X = \mathbb{A}^1_k$ ve $U$, $X$'in, $U \ne \varnothing$ ve $U \ne X$ olan bir a
 
 ::: exercise exr:qcoh-lean {level=2 lean=true}
 İki $R$-modülünün $M \oplus N$ direkt toplamının demetinin, iki demetin direkt toplamı olduğunu Lean'de ifade edin ve ispatlayın.
+:::
+
+::: lean exr:qcoh-lean
 :::
 
 ::: exercise exr:qcoh-random-strata {level=2 compute=true}

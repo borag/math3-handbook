@@ -1,7 +1,7 @@
 ---
 title: Schur lemması
 source: content/A6-modules/10-semisimple-modules/02-ssm-schur.md
-source_hash: "7dd93118"
+source_hash: "697a3fbb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $S$ ve $T$ basit sol $R$-modüller ve $f : S \to T$ bir $R$-doğrusal dönüşü
 $\ker f$ çekirdeği $S$'nin bir alt modülüdür, bu yüzden $0$ ya da $S$'dir. $f(S)$ görüntüsü $T$'nin bir alt modülüdür, bu yüzden $0$ ya da $T$'dir. $\ker f = S$ ise $f = 0$ olur. Aksi hâlde $\ker f = 0$ olur. $S \neq 0$ olduğundan $f(S) \neq 0$ çıkar. O zaman $f(S) = T$ olur ve $f$ birebir ve örtendir.
 
 $S = T$ için, sıfırdan farklı her $f \in \operatorname{End}_R(S)$ birebir ve örtendir ve ters dönüşümü $R$-doğrusaldır. Yani $\operatorname{End}_R(S)$ halkasının sıfırdan farklı her elemanının tersi vardır. $S \neq 0$ olduğundan $S$'nin birim dönüşümü $0$ değildir, bu yüzden halka $0$ değildir. Dolayısıyla bu bir bölme halkasıdır.
+:::
+
+::: lean thm:ssm-schur
 :::
 
 Bu sonuca **Schur lemması** (Schur's lemma) denir. Bölme halkalarının modül teorisinde ortaya çıkmasının nedeni budur. Bölme halkaları, basit modüllerin endomorfizma halkaları olarak karşımıza çıkar.
@@ -40,6 +43,9 @@ $k$ cebirsel kapalı bir cisim, $R$ bir $k$-cebiri ve $S$, $\dim_k S$ sonlu olan
 
 ::: proof
 $f$ dönüşümü, sonlu boyutlu ve $S \neq 0$ olan uzayda $k$-doğrusaldır. $k$ cebirsel kapalı olduğundan karakteristik polinomunun $k$ içinde bir kökü $c$ vardır. Yani $f - c \cdot \mathrm{id}$ birebir değildir. Bu dönüşüm $R$-doğrusaldır, bu yüzden @thm:ssm-schur gereğince $0$'dır.
+:::
+
+::: lean prop:ssm-schur-closed
 :::
 
 $k$ üzerindeki koşul gereklidir. $\mathbb{R}$ üzerinde, $x^2 + 1$ indirgenemez olduğundan $S = \mathbb{R}[x]/(x^2 + 1)$ modülü $A = \mathbb{R}[x]$ üzerinde basittir. Onun $A$-doğrusal dönüşümleri, değişmeli $S$ halkasından alınan $a$ için $s \mapsto as$ dönüşümleridir (@thm:lmod-end-of-r, $R = S$ ile, çünkü $A$ modüle $S$ üzerinden etki eder). Yani $\operatorname{End}_A(S) \cong \mathbb{R}[x]/(x^2 + 1) \cong \mathbb{C}$ olur. Bu, $\mathbb{R}$'den büyük bir bölme halkasıdır. $1, x$ tabanında $x$'in sınıfı, dik açılı $J$ dönmesi olarak etki eder. $J$ ile değişmeli olan dönüşümler $a I + b J$ biçimindedir ve $M_2(\mathbb{R})$ içindeki $\mathbb{C}$ kopyasını oluşturur.

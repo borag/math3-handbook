@@ -1,7 +1,7 @@
 ---
 title: "Ayrık değerleme halkalarının bir genişlemesinin diferenti"
 source: content/T5-local-fields/08-different-discriminant/02-ldif-different.md
-source_hash: "5fa81420"
+source_hash: "0a161d7f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ \mathcal{O}_L^\vee = \Pi^{-d}\mathcal{O}_L \quad \text{bir tam sayı ile: } d
 ::: definition def:ldif-different (Diferent ve diskriminant)
 1. $L/K$ için **genişlemenin diferenti** (different of an extension) $\mathfrak{D}_{L/K} = (\mathcal{O}_L^\vee)^{-1} = \Pi^d\mathcal{O}_L$ idealidir. Onun $d$ üssü için $d(L/K)$ yazıyoruz.
 2. $w_1, \dots, w_n$, $\mathcal{O}_L$'nin $\mathcal{O}_K$ üzerinde bir tabanı olsun. $L/K$ için **genişlemenin diskriminantı** (discriminant of an extension), $\mathcal{O}_K$'nin, $\det(\operatorname{Tr}_{L/K}(w_iw_j))$'nin ürettiği $\mathfrak{d}_{L/K}$ idealidir.
+:::
+
+::: lean def:ldif-different
 :::
 
 Başka bir taban, determinantı $\mathcal{O}_K$'nin bir biriminin karesiyle değiştirir. Demek ki diskriminant tabana bağlı değildir. Üstelik determinantın, $K^\times$'de birimlerin kareleri modülünde bir sınıfı vardır ve bu, idealden daha incedir. Bize yalnızca ideal gerekir. Diferent $L$'de, diskriminant $K$'de yaşar.
@@ -30,7 +33,7 @@ $L = \mathbb{Q}_2(\sqrt2)$ için $\mathcal{O}_L$'nin duali. Üst satırda, her d
 
 Resim $d$ üssünden fazlasını gösterir: her idealin izini verir. Sıradaki önermede bu olgu ve iki başka olgu vardır.
 
-::: proposition prop:ldif-rules (Diferent için kurallar)
+::: proposition prop:ldif-rules (Diferent için kurallar) {lean="none: this library has stated only the rule for the different in a tower"}
 1. $v_K(\mathfrak{d}_{L/K}) = f \cdot d(L/K)$'dir. Demek ki $\mathfrak{d}_{L/K}$, $\mathfrak{D}_{L/K}$'nin elemanlarının normlarının ürettiği idealdir.
 2. $M/L$ sonlu ayrılabilir bir genişleme olsun. O zaman
 $$ d(M/K) = d(M/L) + e(M/L)\,d(L/K) , $$ {#eq:ldif-tower}

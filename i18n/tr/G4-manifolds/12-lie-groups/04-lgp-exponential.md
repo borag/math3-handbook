@@ -1,7 +1,7 @@
 ---
 title: Üstel dönüşüm
 source: content/G4-manifolds/12-lie-groups/04-lgp-exponential.md
-source_hash: "0b5098da"
+source_hash: "2a0072e8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $\mathrm{GL}_n(\mathbb{R})$ üzerinde $A$'nın sol değişmez alanı $A^L(g) = g
 
 ::: definition def:lgp-one-parameter-subgroup (Tek parametreli alt grup)
 Bir $G$ Lie grubunda, $\gamma(s + t) = \gamma(s) \gamma(t)$ eşitliğini sağlayan, yani homomorfizma olan pürüzsüz bir $\gamma \colon \mathbb{R} \to G$ dönüşümüne **tek parametreli alt grup** (one-parameter subgroup) denir.
+:::
+
+::: lean def:lgp-one-parameter-subgroup
 :::
 
 Ad geleneseldir: alt grup, görüntüsü değil dönüşümün kendisidir. $S^1$ üzerinde $t \mapsto e^{ict}$ dönüşümleri, $T^2$ üzerinde ise $t \mapsto (e^{iat}, e^{ibt})$ dönüşümleri tek parametreli alt gruplardır. $b/a$ irrasyonel ise ikincisinin görüntüsü $T^2$ içinde yoğundur (@prop:sie-dense-line).

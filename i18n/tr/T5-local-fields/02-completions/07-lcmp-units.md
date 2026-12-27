@@ -1,7 +1,7 @@
 ---
 title: "Çarpımsal grup"
 source: content/T5-local-fields/02-completions/07-lcmp-units.md
-source_hash: "e9cc5948"
+source_hash: "f111f3d5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ $G$ bir topolojik grup ve $H$ bir alt grup olsun.
 
 ::: proof
 $gH$ yan kümeleri, $g$ ile çarpma yoluyla $H$'ye homeomorftur. $H$'nin tümleyeni öteki yan kümelerin birleşimidir. $H$ açıksa bu birleşim açıktır, dolayısıyla $H$ kapalıdır. $G$ kompaktsa yan kümelerden oluşan açık örtünün yalnızca sonlu sayıda üyesi vardır. $H$ kapalı ve indeksi sonluysa tümleyen, kapalı kümelerin sonlu bir birleşimidir, dolayısıyla kapalıdır.
+:::
+
+::: lean lem:lcmp-open-subgroups
 :::
 
 Demek ki $K^\times$'in açık bir $H$ alt grubu bir $U_K^{(n)}$ içerir ve $\pi^n$ modülünde bir hesap, bir birimin $H$'de olup olmadığına karar verir. Örneğin $\mathbb{Q}_2^\times$'teki karelerin indeksi 8'dir ve bunlar $U_K^{(3)}$'ü, yani 8 modülünde 1 olan birimleri içerir (@prop:padl-squares).

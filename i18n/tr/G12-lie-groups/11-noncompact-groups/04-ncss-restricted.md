@@ -1,7 +1,7 @@
 ---
 title: "Kısıtlanmış kökler"
 source: content/G12-lie-groups/11-noncompact-groups/04-ncss-restricted.md
-source_hash: "31196d6c"
+source_hash: "6683d9a6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $X \in \mathfrak{p}$ için $\operatorname{ad} X$ dönüşümü $\kappa_\theta$'y
 
 ::: definition def:ncss-restricted-roots (Kısıtlanmış kökler)
 $\mathfrak{a}$, $\mathfrak{p}$'nin maksimal değişmeli bir alt uzayı olsun. $\mathfrak{a}$ üzerindeki bir $\alpha$ doğrusal formu için $\mathfrak{g}_\alpha$, bütün $H \in \mathfrak{a}$ için $[H, X] = \alpha(H)X$ olan $X \in \mathfrak{g}$'lerin uzayı olsun. $\mathfrak{g}_\alpha \ne 0$ olan bir $\alpha \ne 0$ formuna **kısıtlanmış kök** (restricted root), $m_\alpha = \dim\mathfrak{g}_\alpha$ sayısına da onun *katlılığı* denir. Kısıtlanmış köklerin kümesi $\Phi$'dir.
+:::
+
+::: lean def:ncss-restricted-roots
 :::
 
 ::: example ex:ncss-roots-sln ($SL(n, \mathbb{R})$ grubu)
@@ -56,6 +59,9 @@ Madde 1 için @lem:ncss-maximum içinde $Z = 0$ alın. Madde 2 için $X$'i içer
 
 ::: definition def:ncss-real-rank (Gerçek rank)
 $\dim\mathfrak{a}$ sayısına $\mathfrak{g}$'nin ve $G$'nin **gerçek rank**ı (real rank) denir.
+:::
+
+::: lean def:ncss-real-rank
 :::
 
 @thm:ncss-a-conjugate ve @thm:ncss-conjugate gereğince yalnızca $\mathfrak{g}$'ye bağlıdır. Ancak ve ancak $\mathfrak{p} = 0$ ise, yani ancak ve ancak $\mathfrak{g}$ kompaktsa $0$'dır.

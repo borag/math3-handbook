@@ -1,7 +1,7 @@
 ---
 title: "Zariski demetleri"
 source: content/G13-schemes/12-functor-of-points/03-fop-zariski.md
-source_hash: "8306f248"
+source_hash: "3ade29c6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $F$, $S$-şemalarından kümelere giden bir kontravaryant funktör olsun. Bir $g
 Her $T$ $S$-şeması ve her $T = \bigcup_i T_i$ açık örtüsü için aşağıdaki geçerliyse $F$ funktörüne **Zariski demeti** (Zariski sheaf) denir. Bütün $i, j$ için $\xi_i|_{T_i \cap T_j} = \xi_j|_{T_i \cap T_j}$ olan her $\xi_i \in F(T_i)$ ailesi için, bütün $i$'ler için $\xi|_{T_i} = \xi_i$ olan yalnız bir $\xi \in F(T)$ vardır.
 
 $k$-cebirleri üzerindeki bir $G$ kovaryant funktörü, bir $A$ $k$-cebirinin birim idealini üreten bütün $a_1, \dots, a_r$'ler için aşağıdaki geçerliyse bir *Zariski demetidir*. $G(A) \to \prod_i G(A_{a_i})$ dönüşümü birebirdir. Görüntüsü, bütün $i, j$ için $G(A_{a_ia_j})$'de $\xi_i = \xi_j$ olan ailelerin kümesidir.
+:::
+
+::: lean def:fop-sheaf
 :::
 
 Demek ki $F$, her $T$ şeması üzerinde bir demettir ve bu demetler uyumludur. Boş şema ve boş örtü için koşul, $F(\varnothing)$'nin yalnız bir elemanı olduğunu söyler. Sıfır halkası için $r = 0$ alırız.

@@ -1,7 +1,7 @@
 ---
 title: Dışbükey programlar ve Slater koşulu
 source: content/C4-optimization/03-optimality-kkt/06-kkt-convex.md
-source_hash: "2caa9719"
+source_hash: "89fa5079"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Bir dışbükey programın bir **Slater noktası**, yani $g_i(\bar x) < 0$ eşit
 
 Slater koşulu, problemin bütününün bir özelliğidir ve kontrol etmesi kolaydır: tek bir nokta yeter. Açılış problemi için $(0, 0)$ bir Slater noktasıdır. $-w_i \le 0$ eşitsizliklerini içeren @eq:kkt-markowitz portföy problemi için bir Slater noktası, bütün $w_i > 0$ olan ve ortalama getirisi $r$ olan bir portföydür. $r$, $\mu_i$ değerlerinin en küçüğü ile en büyüğü arasında kesin olarak yer alıyorsa böyle bir portföy vardır.
 
-::: theorem thm:kkt-convex-slater (Dışbükey programlar için KKT teoremi)
+::: theorem thm:kkt-convex-slater (Dışbükey programlar için KKT teoremi) {lean="none: Mathlib has no strong duality theorem for convex programs"}
 $f, g_1, \dots, g_m \colon \mathbb{R}^n \to \mathbb{R}$ dışbükey olsun, eşitlik kısıtı bulunmasın, Slater koşulu sağlansın ve $p^*$ sonlu olsun. O zaman şu eşitliği sağlayan bir $\lambda^* \ge 0$ vardır:
 $$ \inf_{x \in \mathbb{R}^n} \Big( f(x) + \sum_{i=1}^m \lambda^*_i g_i(x) \Big) = p^* . $$ {#eq:kkt-slater-value}
 $x^*$ bir minimum noktası ise her $i$ için $\lambda^*_i g_i(x^*) = 0$'dır ve $x^*$, $\mathcal{L}(\cdot, \lambda^*)$ fonksiyonunu minimize eder. Ayrıca $f$ ve $g_i$ fonksiyonları türevlenebilirse $x^*$, $\lambda^*$ çarpanlarıyla bir KKT noktasıdır.

@@ -1,7 +1,7 @@
 ---
 title: Köklerle çözmek
 source: content/A5-galois-theory/08-radicals/01-kumm-radicals.md
-source_hash: "cc594710"
+source_hash: "40c60d0e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $(-q/2 + d)(-q/2 - d) = q^2/4 - d^2 = -p^3/27$ olduğundan $v^3 = -p^3/(27u^3) =
 $$ a^3 + b^3 + c^3 - 3abc = (a + b + c)(a + \omega b + \omega^2 c)(a + \omega^2 b + \omega c) . $$
 $a = -x$, $b = u$ ve $c = v$ koyun. Sol taraf $-x^3 + u^3 + v^3 + 3uvx = -(x^3 + px + q)$ olur. Sağ taraf $(-x + u + v)(-x + \omega u + \omega^2 v)(-x + \omega^2 u + \omega v)$ olur. İki tarafı $-1$ ile çarpmak şunu verir:
 $$ x^3 + px + q = (x - (u + v))(x - (\omega u + \omega^2 v))(x - (\omega^2 u + \omega v)) . $$
+:::
+
+::: lean prop:kumm-cardano
 :::
 
 @prop:kumm-cardano önermesindeki üç ifadeye **Cardano formülü** (Cardano's formula) denir. Açık yazıldığında ilk kök şudur:
@@ -77,12 +80,18 @@ $$ K = K_0 \subseteq K_1 \subseteq \dots \subseteq K_r $$
 $K$ üzerinde bir kök kulesi için $L = K_r$ ise $L/K$ genişlemesine **kök genişlemesi** (radical extension) denir.
 :::
 
+::: lean def:kumm-radical-extension
+:::
+
 Örneğin $\mathbb{Q}(\sqrt[3]{2}, \omega)$, $\alpha_1 = \omega$, $n_1 = 3$, $\alpha_2 = \sqrt[3]{2}$ ve $n_2 = 3$ ile $\mathbb{Q}$ üzerinde bir kök genişlemesidir. $\mathbb{Q}(\sqrt{1 + \sqrt 2})$ cismi, $\alpha_1 = \sqrt 2$ ve $\alpha_2 = \sqrt{1 + \sqrt 2}$ ile kök genişlemesidir. Bir kök genişlemesinin normal olması gerekmez: $\mathbb{Q}(\sqrt[3]{2})$ kök genişlemesidir ama $\mathbb{Q}$ üzerinde normal değildir.
 
 Her $n_i$ sayısını asal alabiliriz. $\alpha^{ab} \in K$ ise $\beta = \alpha^b$ için $\beta^a \in K$ olur ve $\alpha^b = \beta \in K(\beta)$ olur. Böylece $K \subseteq K(\alpha)$ adımı, üsleri $a$ ve $b$ olan $K \subseteq K(\beta) \subseteq K(\beta, \alpha)$ adımlarına ayrılır. Bunu yinelemek her üssü asal çarpanlarına ayırır.
 
 ::: definition def:kumm-solvable-radicals (Köklerle çözülebilir)
 $K$, karakteristiği 0 olan bir cisim olsun. $f \in K[x]$ olsun. Bir $R/K$ kök genişlemesi ve $f$'nin $K$ üzerinde $L \subseteq R$ koşulunu sağlayan bir $L$ parçalanma cismi varsa $f$'ye $K$ üzerinde **köklerle çözülebilir** (solvable by radicals) polinom denir.
+:::
+
+::: lean def:kumm-solvable-radicals
 :::
 
 Yukarıdaki kule, $\mathbb{C}$'nin bir alt cismi üzerindeki her kübiğin köklerle çözülebilir olduğunu gösterir. Tanım yalnızca köklerin bir kök genişlemesinde bulunmasını ister. Parçalanma cisminin kendisinin kök genişlemesi olması gerekmez; sonraki tuzak bunu gösterir.

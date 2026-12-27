@@ -1,7 +1,7 @@
 ---
 title: "Temel sınıf"
 source: content/G5-algebraic-topology/11-poincare-duality/03-pdual-fundamental-class.md
-source_hash: "eb0df290"
+source_hash: "c86b9776"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Her $\alpha \in H_n(M \mid A; R)$ sınıfı $A$ üzerinde $x \mapsto \alpha_x$ a
 
 Tümevarım kapalı kümelerin birleşimleri üzerinde ilerler. $H_k(M \mid A)$ grupları için bir Mayer-Vietoris dizisi gerektirir.
 
-::: lemma lem:pdual-relative-mv (Çiftler için Mayer-Vietoris)
+::: lemma lem:pdual-relative-mv (Çiftler için Mayer-Vietoris) {lean="none: the statement uses relative homology, which Mathlib does not have"}
 $A$ ve $B$, bir $X$ uzayının kapalı alt kümeleri olsun. Şu uzun tam dizi vardır:
 $$ \begin{gathered} \cdots \to H_{k+1}(X \mid A \cap B) \to H_k(X \mid A \cup B) \xrightarrow{\Phi} H_k(X \mid A) \oplus H_k(X \mid B) \\ \xrightarrow{\Psi} H_k(X \mid A \cap B) \to H_{k-1}(X \mid A \cup B) \to \cdots \end{gathered} $$ {#eq:pdual-relative-mv}
 Burada $\Phi(\alpha) = (\alpha|_A, \alpha|_B)$ ve $\Psi(\beta, \gamma) = \beta|_{A \cap B} - \gamma|_{A \cap B}$'dir; bu dönüşümler kısıtlamalardır. Aynısı $R$ katsayılarıyla da geçerlidir. Kohomolojide şu uzun tam dizi vardır:
@@ -38,7 +38,7 @@ dizisi tamdır. $U$'da ve $V$'de olan bir zincir $U \cap V$'dedir, çünkü $U$'
 
 ## Kompakt kümeler
 
-::: lemma lem:pdual-compact (Kompakt kümeler üzerindeki sınıflar)
+::: lemma lem:pdual-compact (Kompakt kümeler üzerindeki sınıflar) {lean="none: the statement uses relative homology, which Mathlib does not have"}
 $A$, $M$ $n$-manifoldunun kompakt bir alt kümesi olsun.
 
 1. $k > n$ için $H_k(M \mid A; R) = 0$'dır.
@@ -57,7 +57,7 @@ $A$, $M$ $n$-manifoldunun kompakt bir alt kümesi olsun.
 
 ## En üst homoloji grubu
 
-::: theorem thm:pdual-top-homology (Kapalı bir manifoldun en üst homolojisi)
+::: theorem thm:pdual-top-homology (Kapalı bir manifoldun en üst homolojisi) {lean="none: the statement uses local homology, which Mathlib does not have"}
 $M$ kapalı ve bağlantılı bir $n$-manifold olsun.
 
 1. $M$ yönlendirilebilir ise $H_n(M) \to H_n(M \mid x)$ dönüşümü her $x$ için bir izomorfizmadır ve $H_n(M) \cong \mathbb{Z}$'dir.
@@ -75,13 +75,13 @@ $s$, $R = \mathbb{Z}$ ile tutarlı bir aile olsun. Her noktanın yakınında, $\
 
 ## Temel sınıf
 
-::: definition def:pdual-fundamental-class (Temel sınıf)
+::: definition def:pdual-fundamental-class (Temel sınıf) {lean="none: the definition uses local homology, which Mathlib does not have"}
 $M$, bir $\mu$ $R$-yönlendirmesi olan kapalı bir manifold olsun. $M$'nin **temel sınıf**ı (fundamental class), bütün $x \in M$ için $[M]_x = \mu_x$ olan tek $[M] \in H_n(M; R)$ sınıfıdır.
 :::
 
 Bu sınıf, $A = M$ ile @lem:pdual-compact gereğince vardır ve tektir. Daha genel olarak, yönlendirilmiş herhangi bir manifoldda kompakt bir $A \subseteq M$ için, $H_n(M \mid A; R)$'de $A$ üzerinde $(\mu_A)_x = \mu_x$ olan tek sınıf için $\mu_A$ yazıyoruz. $A \subseteq B$ için $\mu_B$ sınıfının kısıtlaması $\mu_A$'dır.
 
-::: theorem thm:pdual-fundamental-class (Temel sınıflar)
+::: theorem thm:pdual-fundamental-class (Temel sınıflar) {lean="none: the statement uses the fundamental class, which this library has not defined yet"}
 $M$ kapalı bir manifold olsun.
 
 1. $M$ bağlantılı ve yönlendirilebilir ise her yönlendirmenin temel sınıfı $H_n(M) \cong \mathbb{Z}$'yi üretir ve bu, iki yönlendirmeden iki üretece birebir örten bir dönüşüm verir.

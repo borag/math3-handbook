@@ -1,7 +1,7 @@
 ---
 title: "Gerçek sınıflar ve gerçek karakterler"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/05-fsi-real-classes.md
-source_hash: "734625f9"
+source_hash: "8647a3a2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:fsi-real-class (Gerçek sınıf)
 $g$, $g^{-1}$'e eşlenikse $g \in G$ elemanına **gerçek eleman** (real element) denir. Elemanlarının terslerini içeren bir eşlenik sınıfına **gerçek sınıf** (real class) denir.
+:::
+
+::: lean def:fsi-real-class
 :::
 
 @sec:ctab-columns kısmına göre $g^{-1}$'in sütunu $g$'nin sütununun eşleniğidir, dolayısıyla bir sınıf ancak ve ancak sütunu gerçekse gerçektir. $\sigma$ ve $\sigma^{-1}$'in devir tipleri aynı olduğundan $S_n$'de her sınıf gerçektir. $A_4$'te $1$ ve $(1\ 2)(3\ 4)$'ün sınıfları gerçektir, $(1\ 2\ 3)$ ve $(1\ 3\ 2)$'nin sınıfları ise birbirinin tersidir. $C_7$'de yalnızca $1$'in sınıfı gerçektir (@fig:fsi-real-classes).

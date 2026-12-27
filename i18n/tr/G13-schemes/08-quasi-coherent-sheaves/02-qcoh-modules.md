@@ -1,7 +1,7 @@
 ---
 title: "Modül demetleri"
 source: content/G13-schemes/08-quasi-coherent-sheaves/02-qcoh-modules.md
-source_hash: "c39fe584"
+source_hash: "2ffa86e8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ (as)|_V = a|_V \, s|_V \qquad \text{şunlar için: } V \subseteq U,\ a \in \m
 $\mathcal{O}_X$-modüllerinin bir $\varphi : \mathcal{F} \to \mathcal{G}$ *morfizması*, her $\varphi_U$, $\mathcal{O}_X(U)$-doğrusal olacak biçimde bir demet morfizmasıdır. $\mathcal{F}$'nin bir $\mathcal{O}_X$-*alt modülü*, her $\mathcal{F}'(U)$, $\mathcal{F}(U)$'nun bir alt modülü olacak biçimde bir $\mathcal{F}'$ alt demetidir.
 :::
 
+::: lean def:qcoh-module
+:::
+
 $\mathcal{O}_X$ yapı demeti bir $\mathcal{O}_X$-modülüdür. $\mathcal{F}_x$ sapı, $a_x s_x = (as)_x$ ile, $\mathcal{O}_{X, x}$ üzerinde bir modüldür. Bir $U$ açık kümesine kısıtlama için $\mathcal{F}|_U$ yazarız. Bu, $\mathcal{O}_U = \mathcal{O}_X|_U$ üzerinde bir modüldür.
 
 Değişmeli grup demetleriyle hangi kuruluşlar $\mathcal{O}_X$-modülleri verir? Bir $\varphi$ morfizmasının çekirdeği $U \mapsto \ker \varphi_U$'dur ve bu bir alt modüldür. Koçekirdek ve görüntü için, $\mathcal{O}_X$-modüllerinin bir $\mathcal{P}$ ön demetinin demetleştirmesine ihtiyacımız vardır. Demetleştirmenin $U$ üzerindeki bir kesiti, yerel olarak $\mathcal{P}$'nin kesitlerinden gelen bir $(p_x)_{x \in U}$ filizler ailesidir (@thm:shv-sheafification). $a \in \mathcal{O}_X(U)$ ise $(a_x p_x)_x$ yine böyle bir ailedir. Demek ki demetleştirme bir $\mathcal{O}_X$-modülüdür ve $\mathcal{P}$'den bir $\mathcal{O}_X$-modülüne giden her morfizma, onun üzerinden doğrusal bir dönüşümle çarpanlanır.
@@ -24,6 +27,9 @@ $X$ bir halkalı uzay olsun. $\mathcal{O}_X$-modüllerinin bir morfizmasının, 
 
 ::: proof
 Birinci iddiayı gördük. Çekirdeğin ve koçekirdeğin evrensel özellikleri doğrusal dönüşümler için geçerlidir, çünkü verdikleri dönüşümler doğrusaldır. Değişmeli grup demetlerinin bir izomorfizması olan bir morfizmanın tersi doğrusaldır. Demek ki bir [[abelian-category|Abel kategorisinin]] aksiyomları değişmeli grup demetleri için olanlardan çıkar, saplar üzerindeki test de öyle (@thm:shv-abelian).
+:::
+
+::: lean prop:qcoh-abelian
 :::
 
 $\bigoplus_i \mathcal{F}_i$ *direkt toplamı*, $U \mapsto \bigoplus_i \mathcal{F}_i(U)$'nun demetleştirmesidir. Sonlu sayıda toplanan için bu ön demet zaten bir demettir. Sapları sapların direkt toplamlarıdır ve ondan bir morfizma, bir $\mathcal{F}_i \to \mathcal{G}$ morfizmaları ailesidir.
@@ -63,6 +69,9 @@ $f : X \to Y$, $f^\flat : \mathcal{O}_Y \to f_\ast \mathcal{O}_X$ homomorfizmas�
 $Y$ üzerindeki bir $\mathcal{G}$ için **modül demetinin geri çekmesi** (pullback of a sheaf of modules), $f : X \to Y$ altında, $f^\ast \mathcal{G} = \mathcal{O}_X \otimes_{f^{-1}\mathcal{O}_Y} f^{-1}\mathcal{G}$ $\mathcal{O}_X$-modülüdür.
 :::
 
+::: lean def:qcoh-pullback
+:::
+
 @eq:lrs-pullback-stalk ve @eq:qcoh-tensor-stalk gereğince sapları şunlardır:
 $$ (f^\ast \mathcal{G})_x = \mathcal{O}_{X, x} \otimes_{\mathcal{O}_{Y, f(x)}} \mathcal{G}_{f(x)} . $$ {#eq:qcoh-pullback-stalk}
 Bir $U$ açık kümesinin kapsaması için geri çekme, $\mathcal{G}|_U$ kısıtlamasıdır. $\mathcal{G}$'nin $V$ üzerindeki bir $t$ kesiti, $f^\ast \mathcal{G}$'nin $f^{-1}(V)$ üzerindeki $f^\ast t = 1 \otimes t$ kesitini verir.
@@ -77,6 +86,9 @@ Bu eşleme $\varphi$'yi $t \mapsto \varphi(f^\ast t)$ morfizmasına gönderir.
 Değişmeli grup demetleri için @thm:shv-image-adjunction, $\psi : \mathcal{G} \to f_\ast \mathcal{F}$ morfizmaları ile $\varphi_0 : f^{-1}\mathcal{G} \to \mathcal{F}$ morfizmaları arasında doğal bir birebir eşleme verir. Filizler üzerinde bu, $x \in X$ için $\varphi_0(t_{f(x)}) = \psi(t)_x$'tir. Şimdi $\psi$, bütün $b, t$ kesitleri için $\psi(bt) = f^\flat(b)\psi(t)$ olduğunda $\mathcal{O}_Y$-doğrusaldır. $\mathcal{F}$'nin iki kesiti, filizleri eşit olduğunda eşittir. Demek ki bu, bütün $x$'ler için $\varphi_0(b_{f(x)} t_{f(x)}) = f^\flat(b)_x\, \varphi_0(t_{f(x)})$ olduğunu, yani $\varphi_0$'ın $f^{-1}\mathcal{O}_Y$ üzerinde doğrusal olduğunu söyler. Tensör çarpımının evrensel özelliği gereğince böyle bir $\varphi_0$, $\varphi(a \otimes t) = a\varphi_0(t)$ ile, $\mathcal{O}_X$-doğrusal bir $\varphi : f^\ast\mathcal{G} \to \mathcal{F}$ dönüşümüyle aynı şeydir.
 :::
 
+::: lean prop:qcoh-adjunction
+:::
+
 ::: proposition prop:qcoh-pullback-rules (Geri çekme için kurallar)
 $f : X \to Y$ halkalı uzayların bir morfizması olsun.
 
@@ -89,6 +101,9 @@ $f : X \to Y$ halkalı uzayların bir morfizması olsun.
 1. Birinci iddia $\mathcal{O}_X \otimes_{f^{-1}\mathcal{O}_Y} f^{-1}\mathcal{O}_Y = \mathcal{O}_X$'tir. @eq:qcoh-adjunction gereğince $f^\ast \mathcal{G}$'den bir morfizma, $\mathcal{G}$'den bir morfizmadır ve koçekirdeklerin ve direkt toplamların evrensel özellikleri onlardan giden morfizmalar hakkındadır.
 2. $(t, t') \mapsto f^\ast t \otimes f^\ast t'$ bilineer dönüşümleri bir $\mathcal{G} \otimes \mathcal{G}' \to f_\ast(f^\ast\mathcal{G} \otimes f^\ast\mathcal{G}')$ morfizması, dolayısıyla $f^\ast(\mathcal{G} \otimes \mathcal{G}')$'den bir morfizma verir. Saplar üzerinde bu, $B \otimes_A (M \otimes_A M') \cong (B \otimes_A M) \otimes_B (B \otimes_A M')$ izomorfizmasıdır. İkinci iddia için $(g \circ f)_\ast = g_\ast f_\ast$'dır ve bir eşlenik funktör izomorfizma farkıyla biriciktir (@thm:adj-unique).
 3. $\mathcal{G}|_V \cong \mathcal{O}_V^r$ ise geri çekme, 1. madde gereğince $f^{-1}(V)$ üzerinde $\mathcal{O}^r$'dir.
+:::
+
+::: lean prop:qcoh-pullback-rules
 :::
 
 Geri çekme çekirdekleri korumaz, çünkü modüllerin tensör çarpımı da korumaz. Direkt görüntü çekirdekleri korur, ama koçekirdekleri korumaz (@prop:lrs-exact, @ex:lrs-not-exact).

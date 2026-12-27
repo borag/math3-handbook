@@ -1,7 +1,7 @@
 ---
 title: "Krasner lemması"
 source: content/T5-local-fields/05-extensions/06-lext-krasner.md
-source_hash: "f87f193d"
+source_hash: "86a27cc7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ O zaman $K(a) \subseteq K(b)$'dir.
 $a''$, $a$'nın $K(b)$ üzerindeki bir eşleniği olsun. $K(b)$ üzerinde, $\sigma(a) = a''$ olan bir $\sigma \colon K(b, a) \to K(b, a'')$ izomorfizması vardır. Bu, mutlak değeri korur (@cor:lext-conjugates), dolayısıyla şu geçerlidir:
 $$ \lvert b - a'' \rvert = \lvert \sigma(b - a) \rvert = \lvert b - a \rvert . $$
 O zaman $\lvert a'' - a \rvert \leq \max(\lvert a'' - b \rvert, \lvert b - a \rvert) = \lvert b - a \rvert$ olur. Ayrıca $a''$, $a$'nın $K$ üzerindeki bir eşleniğidir. @eq:lext-krasner gereğince bu yalnızca $a'' = a$ için olanaklıdır. Demek ki $a$'nın $K(b)$ üzerinde başka eşleniği yoktur. $a$, $K(b)$ üzerinde ayrılabilir olduğundan $K(b)$'dedir.
+:::
+
+::: lean thm:lext-krasner
 :::
 
 **Krasner lemması** (Krasner's lemma), $a$'ya yakın olan bir $b$ noktasının $a$'yı bildiğini söyler: $b$'den ve $K$'nin elemanlarından, $a$'yı cisim işlemleriyle hesaplayabiliriz. @fig:lext-krasner diski gösterir. Disk, içinde başka eşlenik bulunmadan olabileceği kadar büyüktür.

@@ -1,7 +1,7 @@
 ---
 title: "Mükemmel halkalar"
 source: content/T5-local-fields/09-witt-vectors/05-lwit-perfect.md
-source_hash: "a2781c29"
+source_hash: "ee23c49c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Teoremin iki kullanımı vardır. $A'$ mükemmel bir halka olmak üzere $B = W(A
 Karakteristiği $p$ olan mükemmel halkaların bir $h$ homomorfizması ve onun $H = W(h)$ yükseltmesi. Düşey dönüşümler $p$ modülünde indirgemelerdir, $x \mapsto x_0$. Kesikli ok, kareyi değişmeli yapan biricik halka homomorfizmasıdır.
 :::
 
-::: corollary cor:lwit-unramified (Sonlu cisimler)
+::: corollary cor:lwit-unramified (Sonlu cisimler) {lean="none: this library has only the prime field, not the other finite fields"}
 1. $W(\mathbb{F}_p) \cong \mathbb{Z}_p$ ve $W_n(\mathbb{F}_p) \cong \mathbb{Z}/p^n$'dir.
 2. $q = p^f$ olsun ve $K_f$, $\mathbb{Q}_p$'nin derecesi $f$ olan dallanmamış genişlemesi olsun. O zaman $W(\mathbb{F}_q) \cong \mathcal{O}_{K_f}$'dir. İzomorfizma $[a]$'yı $a$'nın Teichmüller temsilcisine, $F$'yi ise @cor:lunr-each-degree sonucundaki, $\operatorname{Gal}(K_f/\mathbb{Q}_p)$'nin $\varphi$ üretecine götürür.
 :::
@@ -81,7 +81,7 @@ $\mathcal{O}_{K_f}$ halkası tamdır, $p$ bir yerel üreteçtir ve sıfır deği
 $\mathbb{F}_4$ üzerinde basamaklar ve bileşenler farklıdır. @ex:lwit-first-carries gereğince $1 + \omega \in \mathbb{Z}_2[\omega]$ elemanının basamakları $a_0 = \omega^2$ ve $a_1 = \omega^2$'dir. Bileşenleri $x_0 = \omega^2$ ve $x_1 = a_1^2 = \omega$'dır. $S_1$ polinomu aynısını verir: $(1, 0) + (\omega, 0)$ için değeri $-1 \cdot \omega = \omega$'dır.
 :::
 
-::: corollary cor:lwit-dvr (Mükemmel cisimler)
+::: corollary cor:lwit-dvr (Mükemmel cisimler) {lean="none: this library has not stated the completeness, the residue field and the uniqueness yet"}
 $k$, karakteristiği $p$ olan mükemmel bir cisim olsun. O zaman $W(k)$, karakteristiği $0$, yerel üreteci $p$ ve kalan sınıfı cismi $k$ olan bir tam [[discrete-valuation-ring|ayrık değerleme halkasıdır]]. Böyle olan başka her $B$ halkası, $k$ üzerinde birim dönüşümü veren tam olarak bir izomorfizmayla $W(k)$'ye izomorftur.
 :::
 

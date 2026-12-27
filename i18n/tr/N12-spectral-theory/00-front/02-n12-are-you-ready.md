@@ -1,14 +1,14 @@
 ---
 title: "Hazır mısınız?"
 source: content/N12-spectral-theory/00-front/02-n12-are-you-ready.md
-source_hash: "3a72ac1e"
+source_hash: "d6053bba"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bu test, bu kitabın N8 Fourier Analizi kitabından ve onun kapanışındaki N6 ve N7'den kullandığı becerileri kontrol eder. Testte 15 soru var. Kalemle çözün, bilgisayar kullanmayın. Çoğu kişinin yaklaşık 60 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:n12-answers içinde yer alır ve her cevap, o beceriyi öğreten kısmı belirtir.
 
-12 ya da daha fazla soruyu doğru yaptıysanız Bölüm 1 ile başlayın. Bir soruyu yapamadıysanız, bu kitabın o soruya ihtiyaç duyan bölümüne gelmeden önce cevabının belirttiği kısmı okuyun. 4, 5, 6 ve 13. sorular Bölüm 1'den itibaren, 2. soru Bölüm 2'den itibaren gerekir. 1, 3, 7, 11 ve 12. sorular Bölüm 3 için, 14. soru Bölüm 5 için gerekir. 8 ve 9. sorular Bölüm 9 için, 15. soru Bölüm 10 için, 10. soru Bölüm 11 için gerekir.
+12 ya da daha fazla soruyu doğru yaptıysanız Bölüm 1 ile başlayın. Bir soruyu yapamadıysanız, bu kitabın o soruya ihtiyaç duyan bölümüne gelmeden önce cevabının belirttiği kısmı okuyun. 2, 4, 5, 7 ve 13. sorular Bölüm 1'den itibaren, 6 ve 15. sorular Bölüm 2'den itibaren gerekir. 1, 3, 8, 11 ve 12. sorular Bölüm 3 için, 10 ve 14. sorular Bölüm 4 için gerekir. 9. soru Bölüm 9 için, 10. sorudaki iz Bölüm 11 için, 14. sorudaki dağılma sınırı Bölüm 12 için gerekir.
 
 ## Ölçü ve integral
 

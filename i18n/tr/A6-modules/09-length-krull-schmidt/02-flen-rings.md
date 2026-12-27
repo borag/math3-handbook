@@ -1,7 +1,7 @@
 ---
 title: Değişmeli olmayan halkalar
 source: content/A6-modules/09-length-krull-schmidt/02-flen-rings.md
-source_hash: "ea2597d2"
+source_hash: "296580f7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir $R$ halkası kendi üzerinde bir sol modüldür ve alt modülleri sol ideall
 
 ::: definition def:flen-left-artinian (Sol ve sağ zincir koşulları)
 Bir $R$ halkası, kendi üzerinde sol modül olarak Noether (Artin) ise *sol Noether* (*sol Artin*) halkadır. Kendi üzerinde sağ modül olarak Noether (Artin) ise *sağ Noether* (*sağ Artin*) halkadır.
+:::
+
+::: lean def:flen-left-artinian
 :::
 
 Bir sağ $R$-modül, $R^{\mathrm{op}}$ karşıt halkası üzerinde bir sol modüldür (@prop:lmod-right-is-left). Bu yüzden @sec:flen-chains sağ modüller için de geçerlidir ve $R$ ancak ve ancak $R^{\mathrm{op}}$ sol Artin ise sağ Artin'dir. Değişmeli bir halkada sol ve sağ idealler, ideallerin ta kendisidir ve iki koşul da A4'teki koşullardır. Genel durumda iki taraf birbirinden farklı olabilir.

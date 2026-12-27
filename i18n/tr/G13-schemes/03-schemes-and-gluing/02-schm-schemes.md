@@ -1,7 +1,7 @@
 ---
 title: "Şemalar"
 source: content/G13-schemes/03-schemes-and-gluing/02-schm-schemes.md
-source_hash: "a9855362"
+source_hash: "7565c3a2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\mathbb{Z}$ üzerindeki, sonsuzdaki noktalarıyla birlikte alınan doğru bir h
 Her noktasının, $(U, \mathcal{O}_X|_U)$ bir [[affine-scheme|afin şema]] olacak biçimde bir $U$ açık komşuluğu olan bir $X$ [[locally-ringed-space|yerel halkalı uzayına]] bir **şema** (scheme) denir. *Şemaların bir morfizması*, yerel halkalı uzayların bir morfizmasıdır.
 
 Bir $U \subseteq X$ açık kümesi, $(U, \mathcal{O}_X|_U)$ bir afin şema ise *afindir*. $X$'in bir *afin açık örtüsü*, afin açık kümelerle bir örtüdür.
+:::
+
+::: lean def:schm-scheme
 :::
 
 Demek ki şemaların bir morfizması, fonksiyonların, sıfırları sıfırlara gönderen bir geri çekmesiyle birlikte sürekli bir dönüşümdür (@prop:lrs-vanish). Bir $X$ şeması ve bir $A$ halkası için @thm:aff-adjunction bütün $X \to \operatorname{Spec} A$ morfizmalarını verir: bunlar $A \to \Gamma(X, \mathcal{O}_X)$ halka homomorfizmalarıdır.
@@ -46,6 +49,9 @@ $X$ bir şema olsun.
 1. $W$ açık ve $x \in W$ olsun. $x$ noktasının bir $U$ afin açık komşuluğu vardır. $U$'nun temel açık kümeleri $U$'nun topolojisinin bir tabanıdır, dolayısıyla bunlardan biri $x$'i içerir ve $W \cap U$'nun içindedir. Bu küme afindir.
 2. Madde 1 gereğince $U$'nun her noktasının $U$'nun içinde bir afin açık komşuluğu vardır.
 3. $x \in U_f \subseteq U \cap V$ olan bir $f \in \mathcal{O}_X(U)$ ve sonra $x \in V_g \subseteq U_f$ olan bir $g \in \mathcal{O}_X(V)$ seçin. $W = V_g$ koyun. $g$'nin $U_f$'ye kısıtlaması $\mathcal{O}_X(U)_f$'nin bir elemanıdır, dolayısıyla $h \in \mathcal{O}_X(U)$ olmak üzere $h/f^n$'dir. $W$ kümesi, $U_f$'nin $g$'nin $0$ olmadığı noktalarından oluşur. $U_f$ üzerinde $f$ fonksiyonu bir tersinir elemandır, dolayısıyla bunlar $U_f$'nin $h$'nin $0$ olmadığı noktalarıdır. Demek ki $W = U_f \cap U_h = U_{fh}$'dir.
+:::
+
+::: lean prop:schm-basis
 :::
 
 $(U, \mathcal{O}_X|_U)$ şemasına $X$'in bir **açık alt şema**sı (open subscheme) denir. Görüntüsü $U$'nun içinde olan bir $Y \to X$ morfizması, @sec:lrs-open kısmında gördüğümüz gibi, bir $Y \to U$ morfizmasıyla aynı şeydir.

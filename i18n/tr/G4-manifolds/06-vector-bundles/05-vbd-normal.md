@@ -1,7 +1,7 @@
 ---
 title: Normal demetler ve tüpler
 source: content/G4-manifolds/06-vector-bundles/05-vbd-normal.md
-source_hash: "497403bf"
+source_hash: "c59a6b1b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $\mathbb{R}^3$ içinde kapalı bir eğri alın ve eğrinin her noktasında, eğr
 ::: definition def:vbd-normal-bundle (Normal demet)
 $M \subseteq \mathbb{R}^n$, $m$ boyutlu gömülü bir altmanifold olsun. $p \in M$ noktasındaki normal uzay $N_pM = (T_pM)^\perp$ ile tanımlanır. Bu, $T_pM$'nin $\mathbb{R}^n$ içindeki ortogonal tümleyenidir. $M$'nin **normal demet**i (normal bundle) şudur:
 $$ NM = \{ (p, v) \in M \times \mathbb{R}^n : v \perp T_pM \} , \qquad (p, v) \mapsto p . $$ {#eq:vbd-normal-bundle}
+:::
+
+::: lean def:vbd-normal-bundle
 :::
 
 ::: proposition prop:vbd-normal-subbundle (Normal demet bir demettir) {lean="none: this library has not stated it yet"}

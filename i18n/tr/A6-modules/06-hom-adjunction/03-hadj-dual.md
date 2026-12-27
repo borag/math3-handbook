@@ -1,7 +1,7 @@
 ---
 title: Dual modüller
 source: content/A6-modules/06-hom-adjunction/03-hadj-dual.md
-source_hash: "e1c63681"
+source_hash: "135a3a69"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu kısımda $R$ değişmeli bir halkadır. A2'de bir vektör uzayının dual uz
 
 ::: definition def:hadj-dual-module (Dual modül)
 $M$, değişmeli bir $R$ halkası üzerinde bir modül olsun. $M^* = \operatorname{Hom}_R(M, R)$ modülüne, $M$ için **dual modül** (dual module) denir. Bir $f: M \to N$ homomorfizması için dual dönüşüm $f^*: N^* \to M^*$, $\varphi \mapsto \varphi f$ dönüşümüdür.
+:::
+
+::: lean def:hadj-dual-module
 :::
 
 Bir cisim üzerinde $M^*$ dual uzaydır ve $f^*$, A2'deki dual dönüşümdür (@def:dual-map).
@@ -45,6 +48,9 @@ $$ f^{**}(\mathrm{ev}_M(m))(\psi) = \mathrm{ev}_M(m)(\psi f) = \psi(f(m)) = \mat
 3. $T$ sonlu olmak üzere $A = \mathbb{Z}^r \oplus T$ yazın (@cor:snf-abelian-groups). 2. maddedeki gibi $\mathrm{ev}_A = \mathrm{ev}_{\mathbb{Z}^r} \oplus \mathrm{ev}_T$. İlk dönüşüm bir izomorfizmadır ve $T^* = 0$ olduğundan $T^{**} = 0$ olur. Yani $\mathrm{ev}_A$ örtendir ve çekirdeği $T$'dir.
 :::
 
+::: lean prop:hadj-double-dual
+:::
+
 @fig:hadj-double-dual, $A = \mathbb{Z} \oplus \mathbb{Z}/2$ için 3. maddeyi gösteriyor. 1. maddedeki kural, $\mathrm{ev}$ dönüşümünün seçimlere bağlı olmadığını söyler. Sonlu bir $A$ değişmeli grubu ile $\operatorname{Hom}(A, \mathbb{Q}/\mathbb{Z})$ duali izomorftur, ama yalnızca üreteçlerin bir seçimi yoluyla (@exr:hadj-pontryagin).
 
 ::: figure fig:hadj-double-dual {fig=a6-hadj-double-dual width=0.85}
@@ -67,6 +73,9 @@ $(\varphi, n) \mapsto (m \mapsto \varphi(m)n)$ dönüşümü $R$-çift doğrusal
 $M = R$ için $\varphi \mapsto \varphi(1)$ ile $R^* \cong R$, $R \otimes N \cong N$ (@prop:tnsm-unit) ve $h \mapsto h(1)$ ile $\operatorname{Hom}(R, N) \cong N$ izomorfizmalarını kullanın (@prop:modh-hom-from-r). Hem $\varphi \otimes n$ hem de $\theta(\varphi \otimes n)$, $\varphi(1)n$'ye gider, dolayısıyla $\theta_R$ bir izomorfizmadır.
 
 $M = M_1 \oplus M_2$ için, @prop:hadj-sums-products ve @prop:tnsm-direct-sums gereğince iki taraf da iki toplam terimine ayrışır. İçerme dönüşümlerine ve izdüşümlere uygulanan $u$ kuralı gereğince $\theta_M = \theta_{M_1} \oplus \theta_{M_2}$. Böylece $M = R^n$ için $\theta$ bir izomorfizmadır. $M \oplus Q \cong R^n$ için $\theta_{R^n} = \theta_M \oplus \theta_Q$ bir izomorfizmadır, dolayısıyla $\theta_M$ de öyledir.
+:::
+
+::: lean thm:hadj-dual-tensor
 :::
 
 $M$ üzerindeki koşul gereklidir. $\mathbb{Z}$ üzerinde $M = N = \mathbb{Z}/2$ için $M^* = 0$ olduğundan $M^* \otimes N = 0$, ama $\operatorname{Hom}(\mathbb{Z}/2, \mathbb{Z}/2) \cong \mathbb{Z}/2$. Sonsuz boyutlu bir vektör uzayı için $\theta$'nın görüntüsü, sonlu ranklı dönüşümlerin kümesidir (@exr:hadj-finite-rank). $M = N = R^n$ için $\theta(e_j^* \otimes e_i)$ matris birimi $E_{ij}$'dir ve $\varphi \otimes m \mapsto \varphi(m)$ dönüşümü $E_{ij}$'yi $\delta_{ij}$'ye gönderir. Yani bu, @prop:tp-trace-contraction içindeki gibi izdir.

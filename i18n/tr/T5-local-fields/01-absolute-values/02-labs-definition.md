@@ -1,7 +1,7 @@
 ---
 title: "Herhangi bir cisim üzerindeki mutlak değerler"
 source: content/T5-local-fields/01-absolute-values/02-labs-definition.md
-source_hash: "a5584144"
+source_hash: "ff1e3cab"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:labs-valued-field (Değerlemeli cisim)
 Üzerindeki bir $\lvert x \rvert$ mutlak değeriyle birlikte bir $K$ cismine **değerlemeli cisim** (valued field) denir. Mutlak değerinin ilgili özelliği varsa ona Arşimetçi olmayan, Arşimetçi, aşikâr ya da tam denir. Burada *tam*, $K$'nin $\lvert x - y \rvert$ uzaklığı için tam olduğu anlamına gelir.
+:::
+
+::: lean def:labs-valued-field
 :::
 
 Bir değerlemeli cismin bir alt cismi, aynı mutlak değerle bir değerlemeli cisimdir. Tersine, $\sigma \colon F \to K$ bir cisim homomorfizması olsun. O zaman $\lvert \sigma(x) \rvert$, $F$ üzerinde bir mutlak değerdir, çünkü $\sigma$ birebirdir.
@@ -39,12 +42,18 @@ $\mathbb{Q}_p$ ve $\mathbb{F}_q((t))$ cisimleri bütün kitapta geri gelecektir.
 3. 1\. madde gereğince karakteristik $0$'dır, dolayısıyla $\mathbb{Q} \subseteq K$'dir. Tam sayılar üzerindeki test yalnızca $\mathbb{Q}$'yu görür, dolayısıyla $\mathbb{Q}$'ya kısıtlama da Arşimetçidir ve özel olarak aşikâr değildir. @thm:padl-ostrowski gereğince bu kısıtlama $0 < s \leq 1$ ile $\lvert x \rvert_\infty^s$'dir. $s$ sayısını $\lvert 2 \rvert = 2^s$ belirler.
 :::
 
+::: lean prop:labs-characteristic-p
+:::
+
 ## Yerler
 
 $K$ üzerindeki iki mutlak değer, biri ötekinin bir kuvvetiyse, yani bir $s > 0$ sayısıyla $\lvert x \rvert_1 = \lvert x \rvert_2^s$ ise denktir (@def:padl-place). Bu tanımda hiçbir şey bir sayı cismi gerektirmez.
 
 ::: definition def:labs-place (Yer)
 $K$ üzerindeki aşikâr olmayan denk mutlak değerlerin bir sınıfına $K$'nin bir yeri, yani bir **cismin yeri** (place of a field) denir. Bir $v$ yeri için, sınıftaki bir mutlak değeri $\lvert x \rvert_v$ ile yazarız. Sonsuz sayıdaki seçimden hangisinin alındığı önemliyse metin hangisini aldığını söyler.
+:::
+
+::: lean def:labs-place
 :::
 
 Bir sayı cismi için bunlar [[place-of-number-field|sayı cisminin yerleridir]]. Aşikâr mutlak değerin sınıfının yalnız bir üyesi vardır ve bu sınıf bir yer değildir. Tam sayılar üzerindeki test $\lvert x \rvert$ için ve $\lvert x \rvert^s$ için aynı cevabı verir, dolayısıyla bir yerin Arşimetçi olduğunu ya da olmadığını söylemek anlamlıdır.

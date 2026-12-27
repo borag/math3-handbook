@@ -1,7 +1,7 @@
 ---
 title: "Durağan noktalar"
 source: content/C4-optimization/12-nonconvex/01-ncvx-stationary.md
-source_hash: "fc6e0e51"
+source_hash: "60927cfd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ $t(1 - Lt/2)$ çarpanı $t = 1/L$'de en büyüktür ve orada $1/(2L)$'dir. Teore
 
 Yöntem ilk ε-durağan yinelemede durur:
 
-::: algorithm alg:ncvx-gd-stationary (Bir ε-durağan noktaya kadar gradyan inişi)
+::: algorithm alg:ncvx-gd-stationary (Bir ε-durağan noktaya kadar gradyan inişi) {lean="none: the routine works with floating point numbers and a tolerance, and Mathlib has no specification for its output"}
 Girdi: $\nabla f$ gradyanı, bir $x_0$ başlangıç noktası, bir $t > 0$ adımı ve bir $\varepsilon > 0$ toleransı.
 1. $k = 0, 1, 2, \dots$ için:
 2. | $g = \nabla f(x_k)$ olsun

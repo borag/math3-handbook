@@ -1,7 +1,7 @@
 ---
 title: Sol tam olma
 source: content/A6-modules/06-hom-adjunction/02-hadj-left-exact.md
-source_hash: "c8187e7e"
+source_hash: "66ca509d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $M$ ve $N$ sol $R$-modülleri olsun.
 2. $hg = 0$ ise $h = 0$ olur, çünkü $g$ örtendir. Sonra $f^* g^* = (gf)^* = 0$. $hf = 0$ olacak biçimde $h: B \to N$ alalım. O zaman $h$, $f(A) = \ker g$ üzerinde $0$'dır. @thm:modh-isomorphism-theorems gereğince $g$ bir $\bar g: B/\ker g \to C$ izomorfizması, $h$ ise bir $\bar h: B/\ker g \to N$ dönüşümü indükler. Böylece $h' = \bar h \bar g^{-1}$ için $h = h'g$ olur.
 :::
 
+::: lean thm:hadj-left-exact
+:::
+
 Kısacası $\operatorname{Hom}(M, -)$ çekirdekleri korur, $\operatorname{Hom}(-, N)$ ise koçekirdekleri çekirdeklere çevirir. Örnek, $\operatorname{Hom}(M, -)$ funktörünün örten dönüşümleri korumak zorunda olmadığını ve $\operatorname{Hom}(-, N)$ funktörünün birebir dönüşümleri örten dönüşümlere çevirmek zorunda olmadığını gösterir.
 
 ## Projektif modüller
@@ -49,6 +52,9 @@ Bir sol $R$-modülü $P$ için aşağıdakiler denktir.
 
 ::: proof
 $f \in \operatorname{Hom}(P, C)$ için $pg = f$ olacak biçimde bir $g$ dönüşümü, $p_*(g) = f$ olan bir $g \in \operatorname{Hom}(P, B)$ elemanıdır. Yani 2, @def:proj-projective tanımıdır. @thm:hadj-left-exact gereğince 2, 3'ü verir. Tersine, örten bir $p: B \to C$ dönüşümü için $0 \to \ker p \to B \to C \to 0$ dizisi tamdır ve 3, $p_*$'yi örten yapar.
+:::
+
+::: lean thm:hadj-projective
 :::
 
 @thm:hadj-projective teoreminde 2. madde @def:proj-projective tanımındaki kaldırma özelliğidir, 3. madde ise yenidir. Böylece @thm:proj-equivalent içindeki dört biçimle birlikte projektifliğin artık beş biçimi vardır. Yukarıdaki örnek, $\mathbb{Z}/2$'nin $\mathbb{Z}$ üzerinde projektif olmadığını bir kez daha gösterir. $\mathbb{Z}/6$ üzerinde $\mathbb{Z}/2$ projektiftir (@prop:proj-crt-summands). Örten $\mathbb{Z}/6 \to \mathbb{Z}/2$ dönüşümü için @prop:hadj-cyclic-hom, $\operatorname{Hom}_{\mathbb{Z}/6}(\mathbb{Z}/2, \mathbb{Z}/6) \cong \{0, 3\}$ ve $\operatorname{Hom}_{\mathbb{Z}/6}(\mathbb{Z}/2, \mathbb{Z}/2) \cong \mathbb{Z}/2$ sonucunu verir ve dönüşüm $3$'ü $1$'e gönderir, yani örtendir. Bölüm 7, $\operatorname{Hom}(-, N)$ funktörünün tam dizileri tam bıraktığı $N$ modüllerini, yani injektif modülleri inceler.

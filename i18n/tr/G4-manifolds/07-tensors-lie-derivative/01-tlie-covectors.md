@@ -1,7 +1,7 @@
 ---
 title: Kovektör alanları
 source: content/G4-manifolds/07-tensors-lie-derivative/01-tlie-covectors.md
-source_hash: "d014ddc5"
+source_hash: "12883678"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bölüm 2, bir manifoldun her $p$ noktasına $T_pM$'nin duali olan $T_p^*M$ kota
 
 ::: definition def:tlie-covector-field (Kovektör alanı)
 $M$ pürüzsüz bir manifold olsun. $M$ üzerinde bir **kovektör alanı** (covector field), $T^*M$ kotanjant demetinin bir $\omega$ kesitidir (@def:vbd-section): her $p$ noktasına bir $\omega_p \in T_p^*M$ kovektörü atar. $\omega \colon M \to T^*M$ pürüzsüz ise bu alana **pürüzsüz kovektör alanı** denir. $M$ üzerindeki pürüzsüz kovektör alanları bir $\mathfrak{X}^*(M)$ vektör uzayı oluşturur.
+:::
+
+::: lean def:tlie-covector-field
 :::
 
 N2'deki gibi kovektör alanlarına bir-form da denir; orada $\mathbb{R}^n$'nin bir açık kümesi üzerindeki bir [[one-form|bir-form]], $\mathbb{R}^n$ üzerindeki doğrusal fonksiyonlardan oluşan bir alandır (@def:differential-1-form). Bir $(U, (x^i))$ haritasında $dx^1|_p, \dots, dx^n|_p$ kovektörleri, $\partial/\partial x^1|_p, \dots, \partial/\partial x^n|_p$ vektörlerinin dual tabanıdır (@prop:tgt-dual-basis). Bu yüzden her kovektör alanının $U$ üzerinde bileşenleri vardır:
@@ -55,6 +58,9 @@ Bir kovektör alanının diferansiyel olup olmadığını test etmek için, N2'd
 ::: definition def:tlie-line-integral (Bir kovektör alanının eğrisel integrali)
 $\omega$, $M$ üzerinde pürüzsüz bir kovektör alanı olsun ve $\gamma \colon [a, b] \to M$, $t_0 < \dots < t_k$ bölüntüsüyle parçalı pürüzsüz olsun. $\omega$'nın $\gamma$ boyunca eğrisel integrali şudur:
 $$ \int_\gamma \omega = \sum_{m=1}^k \int_{t_{m-1}}^{t_m} \omega_{\gamma(t)}\big( \gamma'(t) \big) \, dt . $$ {#eq:tlie-line-integral}
+:::
+
+::: lean def:tlie-line-integral
 :::
 
 $\gamma$ tek bir haritada yatıyorsa @eq:tlie-covector-components şunu verir: $\omega_{\gamma(t)}(\gamma'(t)) = \sum_i \omega_i(\gamma(t)) \, (\gamma^i)'(t)$. Yani eğrisel integral, $(\omega_1, \dots, \omega_n)$ vektör alanının $\gamma$ eğrisi boyunca koordinatlardaki eğrisel integralidir (@def:line-integral-vector anlamında). Tanımdan üç kural çıkar.

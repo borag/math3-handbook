@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A5-galois-theory/10-computing-galois-groups/exercises.md
-source_hash: "5b407248"
+source_hash: "83f439bb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Mathlib, $ax^3 + bx^2 + cx + d$ kübik polinomunu dört alanlı bir `Cubic` yap�
 example : (⟨1, 0, -3, 1⟩ : Cubic ℚ).discr = 81 := by
   sorry
 ```
+:::
+
+::: lean exr:cgal-lean-cubic-disc
 :::
 
 ::: exercise exr:cgal-biquadratic {level=3}

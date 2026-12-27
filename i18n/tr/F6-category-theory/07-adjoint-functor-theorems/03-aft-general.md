@@ -1,7 +1,7 @@
 ---
 title: Genel eşlenik funktör teoremi
 source: content/F6-category-theory/07-adjoint-functor-theorems/03-aft-general.md
-source_hash: "e32a0110"
+source_hash: "b6030b96"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -112,6 +112,9 @@ yani $(x \downarrow G)$ virgül kategorisinin çarpımını, çünkü eşitleyic
 4. | $x \not\le G(m)$ ise durun: sol eşlenik yoktur
 5. | $F(x) = m$ yazın
 6. bütün $x$ ve $y$ için, ancak ve ancak $F(x) \le y$ ise $x \le G(y)$ olduğunu kontrol edin
+:::
+
+::: lean alg:aft-poset
 :::
 
 $G$ en büyük alt sınırları koruduğunda $G(m)$, $G(T_x)$'in en büyük alt sınırıdır, dolayısıyla $x \le G(m)$ olur ve adım 4 durdurmaz. O zaman $m$, $T_x$'in en küçük elemanıdır, bu yüzden @alg:aft-poset, @alg:adj-galois ile aynı fonksiyonu döndürür. Adım 2 her $x$ için $O(|Q|)$ karşılaştırma yapar. Adım 3'te `Meet`, $Q$'nun her elemanını $T_x$'in bütün elemanlarıyla karşılaştırır ve bu $O(|Q|^2)$ karşılaştırma tutar. Adım 6, $O(|P| \, |Q|)$ sürer, yani algoritmanın tamamı $O(|P| \, |Q|^2)$ zamanda çalışır. Döngü şöyledir.

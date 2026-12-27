@@ -1,7 +1,7 @@
 ---
 title: "Büyüklüğü sınırlı tam sayılar"
 source: content/T2-algebraic-number-theory/01-number-fields/06-nfld-house.md
-source_hash: "1483f56a"
+source_hash: "bec80752"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Madde 1 ve 2 her $\lvert \sigma_i(\cdot) \rvert$ için geçerlidir ve @eq:nfld-h
 
 ## Sonlu sayıda tam sayı
 
-::: theorem thm:nfld-bounded (Eşlenikleri sınırlı tam sayılar)
+::: theorem thm:nfld-bounded (Eşlenikleri sınırlı tam sayılar) {lean="none: this library has the statement only for the integers of one number field, not for all algebraic integers of bounded degree"}
 $n \geq 1$ bir tam sayı ve $B \geq 0$ bir gerçek sayı olsun. Derecesi en çok $n$ olan ve bütün eşleniklerinin mutlak değeri en çok $B$ olan cebirsel tam sayıların sayısı sonludur.
 :::
 
@@ -47,9 +47,6 @@ $$ m_\alpha(x) = \prod_{i=1}^{d} (x - \alpha_i) = x^d + a_1x^{d-1} + \dots + a_d
 burada $(-1)^ka_k$, $\alpha_i$'lerden indisleri birbirinden farklı $k$ tanesinin bütün çarpımlarının toplamıdır. Böyle $\binom{d}{k}$ çarpım vardır ve her birinin mutlak değeri en çok $B^k$'dir, dolayısıyla şu geçerlidir:
 $$ \lvert a_k \rvert \leq \binom{d}{k}B^k \qquad (1 \leq k \leq d) . $$ {#eq:nfld-coefficient-bound}
 $a_k$'ler @prop:nfld-minimal-polynomial gereğince rasyonel tam sayılardır. Demek ki her $a_k$ için sonlu sayıda seçenek ve derecesi en çok $n$ olan sonlu sayıda $m_\alpha$ polinomu vardır. Her birinin en çok $n$ kökü vardır.
-:::
-
-::: lean thm:nfld-bounded
 :::
 
 Bütün varsayımlar gereklidir. $\sqrt[k]{2}$ sayılarının hepsinin evi en çok $2$'dir, ama dereceleri büyür. Sınır da bütün eşlenikler için geçerli olmalıdır: $\sqrt 2 - 1$'in kuvvetleri, $(0, 1)$ aralığında, derecesi $2$ olan sonsuz sayıda tam sayıdır. $\alpha$ sayısı bir tam sayı da olmalıdır, çünkü $0$ ile $1$ arasında sonsuz sayıda rasyonel sayı vardır.

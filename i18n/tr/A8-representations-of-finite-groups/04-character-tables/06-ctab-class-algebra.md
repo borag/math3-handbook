@@ -1,7 +1,7 @@
 ---
 title: "Sınıf cebiri"
 source: content/A8-representations-of-finite-groups/04-character-tables/06-ctab-class-algebra.md
-source_hash: "b454e573"
+source_hash: "9e5a87ef"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir $C$ sınıfı için $z_C = \sum_{x \in C} x$, onun $\mathbb{C}[G]$'deki sın
 
 ::: definition def:ctab-class-constants (Sınıf cebiri sabitleri)
 $xy = g_k$ olan $(x, y) \in C_i \times C_j$ ikililerinin $a_{ijk}$ sayısına **sınıf cebiri sabiti** (class algebra constant) denir.
+:::
+
+::: lean def:ctab-class-constants
 :::
 
 Bu sayı, $C_k$'de $g_k$'nin seçimine bağlı değildir. $g_k' = hg_kh^{-1}$ ise $(x, y) \mapsto (hxh^{-1}, hyh^{-1})$, iki ikili kümesi arasında birebir örten bir dönüşümdür. $z_iz_j$'de $g_k$'nin katsayısı $a_{ijk}$'dir, dolayısıyla
@@ -51,6 +54,9 @@ $G$'nin $k$ sınıfı olsun. $xy = yx$ olan $(x, y) \in G \times G$ ikililerinin
 
 ::: proof
 Sabit bir $x$ için $y$'lerin sayısı $|C_G(x)|$'tir. @prop:act-class-size gereğince $x$'in $C$ sınıfının $|G|/|C_G(x)|$ elemanı vardır, dolayısıyla her sınıf $|C| \cdot |G|/|C| = |G|$ katkı yapar. $k$ sınıf vardır.
+:::
+
+::: lean prop:ctab-commuting-pairs
 :::
 
 Tablo ikinci bir ispat verir. @thm:ctab-column-orthogonality gereğince $|C_G(x)| = \sum_\chi |\chi(x)|^2$'dir. $x$ üzerinden toplamak $\sum_\chi |G|\langle \chi, \chi \rangle = k|G|$ verir. @exr:ctab-commuting-proof, Burnside lemması yoluyla üçüncü bir ispat verir. Demek ki birbiriyle değişmeli ikililerin sayısı $S_3$'te $18$, $D_4$ ve $Q_8$'in her birinde $40$, $S_4$'te $120$ ve $A_5$'te $300$'dür.

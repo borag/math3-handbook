@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N13-harmonic-analysis/01-maximal-function/exercises.md
-source_hash: "caab3da2"
+source_hash: "73ee3dc4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -81,6 +81,9 @@ Doğru üzerindeki bir $f$ basamak fonksiyonu için $c(f) = \sup_\alpha \alpha \
 
 ::: exercise exr:hmx-lean {level=2 lean=true}
 $i, j, k, l$ tam sayılarıyla iki $[k 2^{-i}, (k+1) 2^{-i})$ ve $[l 2^{-j}, (l+1) 2^{-j})$ dyadik aralığının iç içe ya da ayrık olduğunu Lean'de ifade edin ve ispatlayın.
+:::
+
+::: lean exr:hmx-lean
 :::
 
 ## Konuşalım

@@ -1,7 +1,7 @@
 ---
 title: "Örnekler"
 source: content/A8-representations-of-finite-groups/01-representations-modules/02-rgal-examples.md
-source_hash: "fbf2c9ac"
+source_hash: "51dcc0a9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,10 +18,16 @@ Her grubun, $V = k$ üzerinde bütün $g$ için $\rho(g) = 1$ ile verilen **aşi
 $G$ sonlu bir $X$ kümesi üzerinde etki etsin. $e_x$, $x \in X$ tabanlı $k^X$ uzayına, $\rho(g)e_x = e_{gx}$ ile birlikte, bu etkinin **permütasyon temsili** (permutation representation) denir.
 :::
 
+::: lean def:rgal-permutation
+:::
+
 Bu bir temsildir, çünkü $\rho(g)\rho(h)e_x = e_{g(hx)} = e_{(gh)x} = \rho(gh)e_x$. Her $\rho(g)$ tabanı permüte eder, bu yüzden matrisi bir permütasyon matrisidir. $x$'teki köşegen elemanı $gx = x$ ise $1$, değilse $0$'dır; dolayısıyla $\operatorname{tr}\rho(g)$, $X$'in $g$'nin sabit bıraktığı noktalarının sayısıdır. Derece $|X|$'tir. Etki geçişli ise, sabitleyeni $G_x$ olan bir $x$ noktası için A3, @thm:act-orbit-stabilizer gereğince $|X| = [G : G_x]$ olur. Üçgenin köşeleri @sec:rgal-opening kısmındaki $P(g)$ matrislerini verir.
 
 ::: definition def:rgal-regular (Düzenli temsil)
 Sonlu bir $G$ grubunun kendi üzerinde soldan çarpma ile etkisinin permütasyon temsiline $G$'nin **düzenli temsil**i (regular representation) denir. Uzayı, tabanı $G$ olan $k[G]$'dir ve $\rho_{\mathrm{reg}}(g)$, soldan $g$ ile çarpmadır.
+:::
+
+::: lean def:rgal-regular
 :::
 
 Derece $|G|$'dir. $gx = x$ ancak $g = 1$ iken olabileceğinden $\rho_{\mathrm{reg}}(g)$'nin izi $g = 1$'de $|G|$, öteki her elemanda $0$'dır. $k[G]$, bir vektör uzayı olarak, A6, @def:lmod-group-algebra tanımındaki grup cebiridir. @fig:rgal-regular, $S_3$ için altı matrisi gösterir.

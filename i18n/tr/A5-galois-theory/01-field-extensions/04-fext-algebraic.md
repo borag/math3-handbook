@@ -1,7 +1,7 @@
 ---
 title: Cebirsel ve aşkın elemanlar
 source: content/A5-galois-theory/01-field-extensions/04-fext-algebraic.md
-source_hash: "078a2c6a"
+source_hash: "86b854c4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,8 +22,14 @@ Cebirsel bir $\alpha$ için $K[x]$'ten $L$'ye $f \mapsto f(\alpha)$ değerlendir
 $L/K$ bir genişleme ve $\alpha \in L$ olsun. Sıfırdan farklı bir $f \in K[x]$ için $f(\alpha) = 0$ ise $\alpha$'ya $K$ üzerinde **cebirsel** (algebraic) denir. Aksi hâlde $\alpha$'ya $K$ üzerinde **aşkın** (transcendental) denir.
 :::
 
+::: lean def:fext-algebraic
+:::
+
 ::: definition def:fext-minimal-polynomial (Bir elemanın minimal polinomu)
 $\alpha$, $K$ üzerinde cebirsel olsun. Bu durumda **bir elemanın minimal polinomu** (minimal polynomial of an element) şöyle tanımlanır: $\alpha$'nın $K$ üzerindeki minimal polinomu, $\operatorname{ev}_\alpha$ dönüşümünün çekirdeğini üreten monik $m_\alpha$ polinomudur. Cisim önemliyse $m_{\alpha, K}$ yazarız. **Cebirsel elemanın derecesi** (degree of an algebraic element) de şöyle tanımlanır: $\alpha$'nın $K$ üzerindeki derecesi $\deg m_\alpha$ sayısıdır.
+:::
+
+::: lean def:fext-minimal-polynomial
 :::
 
 Yani $m_\alpha(\alpha) = 0$ olur ve $f(\alpha) = 0$ koşulunu sağlayan her $f \in K[x]$, $m_\alpha$'nın bir katıdır. “Cebirsel” ve “aşkın” sözcükleri her zaman bir cisme göre söylenir. $\mathbb{Q}$ üzerinde cebirsel olan karmaşık sayılar, okul ciltlerindeki [[algebraic-number|cebirsel sayılar]]dır. Her $\alpha \in K$ elemanı $K$ üzerinde cebirseldir ve $m_\alpha = x - \alpha$ olur. $\pi$ sayısı $\mathbb{Q}$ üzerinde aşkın olduğu hâlde $\mathbb{R}$ üzerinde cebirseldir.
@@ -40,6 +46,9 @@ $\alpha$, $K$ üzerinde cebirsel olsun.
 1. $m_\alpha = gh$ olsun ve $g$ ile $h$ daha küçük dereceli olsun. O zaman $L$ cisminde $g(\alpha)h(\alpha) = 0$ olur, yani $g(\alpha) = 0$ ya da $h(\alpha) = 0$. Bu durumda $m_\alpha$, daha küçük dereceli ve sıfırdan farklı olan $g$ ya da $h$ polinomunu böler. Bu olanaksızdır.
 2. $f$ çekirdekte yer alır, bu yüzden $m_\alpha$ onu böler. $f$ indirgenemez ve $m_\alpha$ sabit olmadığı için $f = c\,m_\alpha$ olur ($c \in K$). İkisi de monik olduğundan $c = 1$ olur.
 3. Kökü $\alpha$ olan sıfırdan farklı her polinom $m_\alpha$'nın bir katıdır, bu yüzden derecesi en az $\deg m_\alpha$ olur.
+:::
+
+::: lean prop:fext-minpoly-unique
 :::
 
 Önermenin 2. maddesi, minimal polinomu bulmanın olağan yolunu verir: kökü $\alpha$ olan monik bir polinom tahmin edin ve onun indirgenemez olduğunu ispatlayın.
@@ -69,6 +78,9 @@ $L/K$ bir genişleme olsun ve $\alpha \in L$, $K$ üzerinde cebirsel olsun. Mini
 $\operatorname{ev}_\alpha$ dönüşümünün çekirdeği $(m)$, görüntüsü $K[\alpha]$'dır. Halkalar için birinci izomorfizma teoremi (A4, @thm:rquo-first-isomorphism) bize $K[x]/(m) \to K[\alpha]$ izomorfizmasını verir. @prop:fext-minpoly-unique gereğince $m$ indirgenemezdir, bu yüzden $K[x]/(m)$ bir cisimdir (A4, @prop:rquo-irreducible-maximal). Böylece $K[\alpha]$ bir cisimdir. $K$'yi ve $\alpha$'yı içerir ve $K$ ile $\alpha$'yı içeren her alt cismin içinde yer alır, bu yüzden $K[\alpha] = K(\alpha)$ olur. Bu, 1. ve 2. maddeleri ispatlar. 3. madde, $K[x]/(m)$ halkasının $1, x, \dots, x^{n-1}$ tabanından çıkar (A4, @thm:rquo-adjoin-root). İzomorfizma bu tabanı $1, \alpha, \dots, \alpha^{n-1}$ elemanlarına götürür.
 :::
 
+::: lean thm:fext-simple-structure
+:::
+
 ::: theorem thm:fext-degree-minpoly (K(α) cisminin derecesi)
 $L/K$ bir genişleme ve $\alpha \in L$ olsun.
 
@@ -81,6 +93,9 @@ $L/K$ bir genişleme ve $\alpha \in L$ olsun.
 2. $\alpha$ cebirsel ise derece 1. madde gereğince sonludur. $[K(\alpha) : K] = n$ sonlu ise $n + 1$ eleman olan $1, \alpha, \dots, \alpha^n$, $K$ üzerinde doğrusal bağımlıdır. En az bir $c_i \neq 0$ olmak üzere $c_0 + c_1\alpha + \dots + c_n\alpha^n = 0$ bağımlılığı, kökü $\alpha$ olan sıfırdan farklı bir polinomdur.
 :::
 
+::: lean thm:fext-degree-minpoly
+:::
+
 Yani $\alpha$ elemanının derecesi ile $K(\alpha)/K$ genişlemesinin derecesi aynı sayıdır. Teorem ayrıca aynı indirgenemez polinomun iki kökünün izomorf cisimler ürettiğini söyler. Örneğin $\mathbb{Q}(\sqrt[3]{2})$ ve $\mathbb{Q}(\omega\sqrt[3]{2})$ cisimlerinin ikisi de $\mathbb{Q}[x]/(x^3 - 2)$ halkasına izomorftur, ama birincisi $\mathbb{R}$ içinde yer alır, ikincisi yer almaz. Bölüm 2 bu izomorfizmaları inceler.
 
 ## Aşkın elemanlar
@@ -91,6 +106,9 @@ $t \in L$, $K$ üzerinde aşkın olsun. O zaman $K[t] \cong K[x]$ olur ve $K(t)$
 
 ::: proof
 $\operatorname{ev}_t$ dönüşümünün çekirdeği $(0)$'dır, bu yüzden $\operatorname{ev}_t$, $K[x]$'ten $K[t]$'ye bir izomorfizmadır. $g \neq 0$ için $g(t) \neq 0$ olur, bu yüzden $f/g \mapsto f(t)/g(t)$ dönüşümü $K(x)$ üzerinde tanımlıdır. İyi tanımlıdır: $f/g = f'/g'$ ise $fg' = f'g$ olur, yani $f(t)g'(t) = f'(t)g(t)$. Bu, bir cisim homomorfizmasıdır, bu yüzden @prop:fext-hom-injective gereğince birebirdir. Görüntüsü, @prop:fext-adjoin-quotients gereğince $K(t)$'dir.
+:::
+
+::: lean prop:fext-transcendental
 :::
 
 Hermite 1873'te $e$ sayısının $\mathbb{Q}$ üzerinde aşkın olduğunu ispatladı [@hermite1873]. Lindemann da 1882'de aynısını $\pi$ için ispatladı [@lindemann1882]. Bu ispatlar analiz kullanır ve bu bölümün kapsamının dışındadır. Bölüm 11, $\sum_{k \geq 1} 10^{-k!}$ sayısının aşkın olduğunu ve cebirsel sayılar sayılabilir bir küme oluşturduğu anlamında gerçek sayıların hemen hemen hepsinin aşkın olduğunu ispatlar.

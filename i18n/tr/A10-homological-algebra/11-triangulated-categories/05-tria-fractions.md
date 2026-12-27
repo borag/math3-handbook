@@ -1,7 +1,7 @@
 ---
 title: "Morfizmaları tersinir yapmak"
 source: content/A10-homological-algebra/11-triangulated-categories/05-tria-fractions.md
-source_hash: "1e793456"
+source_hash: "4a3bf34f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir $R$ halkasının, paydaları bir $S$ kümesinde olan kesirleri vardır. Bir 
 $S$, bir $\mathcal{C}$ kategorisinin morfizmalarının bir sınıfı olsun. $\mathcal{C}$'nin $S$'deki yerelleştirilmesi, yani bir **kategorinin yerelleştirilmesi** (localization of a category), her $s \in S$'yi bir izomorfizmaya gönderen ve evrensel olan bir $Q\colon \mathcal{C} \to \mathcal{C}[S^{-1}]$ funktörüdür. Bu şu demektir: $\mathcal{C}$ üzerinde bu özelliği olan her $F$ funktörü, yalnız bir $\bar{F}$ funktörü için $\bar{F}Q$'dur.
 :::
 
+::: lean def:tria-localization
+:::
+
 $\mathcal{C}[S^{-1}]$'in bir morfizması, $f_1 s_1^{-1} f_2 s_2^{-1}$ gibi, morfizmalardan ve terslerden oluşan bir zincirdir. Genel olarak iki zincirin ne zaman eşit olduğunu görmek zordur. Üç koşul, tek bir paydayı yeterli kılar.
 
 ::: definition def:tria-calculus (Kesirler hesabı)
@@ -22,6 +25,9 @@ $\mathcal{C}[S^{-1}]$'in bir morfizması, $f_1 s_1^{-1} f_2 s_2^{-1}$ gibi, morf
 - **F1.** $S$ birim morfizmaları içerir ve bileşke altında kapalıdır.
 - **F2.** $f\colon X \to Y$ ve $S$'deki $s\colon Y' \to Y$ için, $sf' = ft$ olan, $S$'de bir $t\colon X' \to X$ ve bir $f'\colon X' \to Y'$ vardır.
 - **F3.** $s \in S$ ile $sf = sg$ ise bir $t \in S$ için $ft = gt$ olur.
+:::
+
+::: lean def:tria-calculus
 :::
 
 F2, $s^{-1}f$'yi $f't^{-1}$'e çevirir (@fig:tria-ore). $X$'ten $Y$'ye bir *çatı*, $(s, f)$ diye yazılan bir
@@ -62,6 +68,9 @@ olur ve $\bar{F}$ bir funktördür.
 *Madde 2.* $(1, f)$ ile $(1, g)$'nin bir denkliği, $fa = gb$ olan bir $a = b \in S$ çiftidir.
 
 *Madde 3.* F2 gereğince $X$'ten $Y$'ye iki çatı, ortak paydalı $(r, f)$ ve $(r, g)$ çatılarına denktir. Toplamları $(r, f + g)$'dir. $(r', f')$ ve $(r', g')$ başka bir seçim olsun ve $rc = r'c' \in S$ olsun. O zaman $Q(fc) = Q(f'c')$ ve $Q(gc) = Q(g'c')$'dür. Madde 2 gereğince $fcm = f'c'm$ ve $gcm = g'c'm$ olan bir $m \in S$ vardır ve $(r, f + g) \sim (r', f' + g')$ olur. Bileşke bilineerdir: topladığımız çatıların ortak bir paydası vardır ve $f \mapsto fc$ ile $f \mapsto gf$, $\mathcal{C}$'de toplamsaldır. Dolayısıyla $Q$ toplamsaldır. Sıfır nesnesini ve bir biçarpımın eşitliklerini korur.
+:::
+
+::: lean thm:tria-fractions
 :::
 
 Buradaki koşullar, $fs^{-1}$'deki gibi, sağdaki paydalar içindir. Bütün okları ters çevrilmiş koşullar $s^{-1}f$ kesirlerini verir ve iki koşul takımı da geçerliyse iki kategori aynı yerelleştirmedir.

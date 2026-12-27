@@ -1,7 +1,7 @@
 ---
 title: "Düzenli asallar"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/05-cyfd-regular.md
-source_hash: "55815636"
+source_hash: "ceabe2ee"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Kitapların çoğu düzenli asalı, $p$'nin $\mathbb{Q}(\zeta_p)$'nin sınıf sa
 
 $p$'nin düzenli olduğunu ispatlamanın en kolay yolu, $\mathbb{Z}[\zeta]$'nın bütün ideallerinin esas olduğunu ispatlamaktır. Küçük $p$ için bu, bir bölmeyle olur.
 
-::: proposition prop:cyfd-euclidean (İki Öklid halkası)
+::: proposition prop:cyfd-euclidean (İki Öklid halkası) {lean="none: this library has not stated the norm inequality and the Euclidean property yet"}
 $p$, $3$ ya da $5$ olsun. $\beta \neq 0$ olan bütün $\alpha, \beta \in \mathbb{Z}[\zeta_p]$ için şu koşulu sağlayan bir $\kappa \in \mathbb{Z}[\zeta_p]$ vardır:
 $$ \lvert \operatorname{N}(\alpha - \kappa\beta) \rvert < \lvert \operatorname{N}(\beta) \rvert . $$
 Demek ki $\mathbb{Z}[\zeta_p]$ bir Öklid bölgesidir, her ideali esastır ve $3$ ile $5$ düzenli asallardır.
@@ -44,9 +44,6 @@ Demek ki $\mathbb{Z}[\zeta_p]$ bir Öklid bölgesidir, her ideali esastır ve $3
 
 ::: proof
 Norm çarpımsaldır. Demek ki her $x \in \mathbb{Q}(\zeta_p)$ için $\mathbb{Z}[\zeta_p]$'nin $\lvert\operatorname{N}(x - \kappa)\rvert < 1$ olan bir $\kappa$ elemanını bulmak ve bunu $x = \alpha/\beta$ için kullanmak yeter. $p = 3$ için $x$'in normu $\lvert x \rvert^2$'dir. $\mathbb{Z}[\zeta_3]$ sayıları, düzlemi örten, kenarı $1$ olan eşkenar üçgenlerin köşeleridir (@fig:cyfd-hexagonal). Bir üçgenin, köşelerden en uzak olan noktası $\frac{1}{\sqrt3}$ uzaklığındaki merkezdir. Demek ki $\operatorname{N}(x - \kappa) \leq \frac13$ olan bir $\kappa$ vardır. $p = 5$ için halka düzlemde bir kafes değildir ve $\lvert\sigma(x)\rvert^2$ karelerinin bütün eşlenikler üzerinden toplamıyla çalışılır. @exr:cyfd-euclidean-five bu ispatı ister. Bir Öklid bölgesi bir esas ideal bölgesidir (A4, @thm:ufd-euclidean-pid), dolayısıyla yalnızca tek bir ideal sınıfı vardır.
-:::
-
-::: lean prop:cyfd-euclidean
 :::
 
 ::: figure fig:cyfd-hexagonal {fig=t2-cyfd-hexagonal width=0.8}

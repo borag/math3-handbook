@@ -1,7 +1,7 @@
 ---
 title: Kuvvetli dışbükeylik ve L-pürüzsüzlük
 source: content/C4-optimization/02-convex-functions/04-cvxf-strong-smooth.md
-source_hash: "6ac24374"
+source_hash: "ce1e6679"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Kuvvetli dışbükey bir fonksiyonun tek bir minimum noktası vardır. @eq:cvxf-
 
 Bir matris eşitsizliğinde $A \preceq B$, $B - A$ matrisinin pozitif yarı tanımlı olduğu anlamına gelir.
 
-::: proposition prop:cvxf-hessian-bounds (Hesse matrisiyle kuvvetli dışbükeylik ve pürüzsüzlük)
+::: proposition prop:cvxf-hessian-bounds (Hesse matrisiyle kuvvetli dışbükeylik ve pürüzsüzlük) {lean="none: Mathlib has no Hessian test for convexity in several variables"}
 $f$, $C^2$ sınıfından olsun ve $0 < \mu \le L$ olsun.
 
 1. $f$ fonksiyonu ancak ve ancak her $x$ için $\mu I \preceq \nabla^2 f(x)$ ise $\mu$ modülüyle kuvvetli dışbükeydir.
@@ -86,7 +86,7 @@ En küçük kareler, sonraki bölümlerin ana örneğidir. $f(x) = \frac12 \lVer
 
 Dışbükey ve L-pürüzsüz bir fonksiyonun gradyanı, monotonluktan daha güçlü bir özelliğe sahiptir. Bölüm 6 bunu, kuvvetli dışbükeylik olmadan gradyan inişinin hızını ispatlamak için kullanır.
 
-::: proposition prop:cvxf-cocoercive (Gradyanın ko-koersifliği)
+::: proposition prop:cvxf-cocoercive (Gradyanın ko-koersifliği) {lean="none: the proof needs a chain of bounds on smooth convex functions that Mathlib does not have"}
 $f$ dışbükey ve L-pürüzsüz olsun. O zaman her $x, y$ için
 $$ \langle \nabla f(x) - \nabla f(y), x - y \rangle \ge \frac1L \lVert \nabla f(x) - \nabla f(y) \rVert^2 . $$ {#eq:cvxf-cocoercive}
 :::

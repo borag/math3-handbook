@@ -1,7 +1,7 @@
 ---
 title: "Hücre yapıştırmak"
 source: content/G5-algebraic-topology/03-van-kampen/05-svk-cells.md
-source_hash: "d4d355c1"
+source_hash: "2b93e7ba"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ yani $X \sqcup D^2$'nin, her $z \in S^1$ noktasının $\varphi(z)$'ye yapıştı
 Sekiz şekline bir disk yapıştırmak. (a) Diskin sınır çemberi $a$, $b$, $a^{-1}$ ve $b^{-1}$ etiketli dört yaya bölünmüştür. (b) Yapıştırma dönüşümü dört yayı sırayla $a$ ilmeğinin, $b$ ilmeğinin, ters yönde $a$'nın ve ters yönde $b$'nin çevresine bir kez gönderir. (c) Sonuç simittir. Disk $[a][b][a]^{-1}[b]^{-1}$ sınıfını aşikâr yapar.
 :::
 
-::: theorem thm:svk-attach-cell (Disk yapıştırmak)
+::: theorem thm:svk-attach-cell (Disk yapıştırmak) {lean="none: the proof needs the theorem of Seifert and van Kampen, which Mathlib does not have"}
 $X \to Y$ içerme dönüşümü, çekirdeği $[\varphi]$'nin normal kapanışı olan örten bir $\pi_1(X, x_0) \to \pi_1(Y, x_0)$ homomorfizması indükler. Demek ki $\pi_1(Y, x_0) \cong \pi_1(X, x_0) / \langle\langle [\varphi] \rangle\rangle$ olur.
 :::
 
@@ -38,7 +38,7 @@ Teorem aynı anda birçok disk için de geçerlidir. $\beta \in B$ için $\varph
 
 Bir çokgenin $k$ kenarını okuma sırasıyla $w$'nin harfleriyle etiketleyin. Yapıştırmak bir uzay verir: aynı harfi taşıyan kenarlar, okları örtüşecek biçimde yapıştırılır; burada $x^{-1}$ harfi, okuma yönüne ters bakan bir oku belirtir. Bu, G1'in kare için yaptığı yapıştırmadır (@fig:spq-gluing-words).
 
-::: lemma lem:svk-polygon (Bir çokgen, diskli bir bukettir)
+::: lemma lem:svk-polygon (Bir çokgen, diskli bir bukettir) {lean="none: the proof needs the theorem of Seifert and van Kampen, which Mathlib does not have"}
 $S$'nin her harfi $w$'de bulunsun ve yapıştırmanın, $P$ çokgeninin bütün köşelerini tek bir sınıfa koyduğunu varsayın. O zaman yapıştırılmış $P/{\sim}$ çokgeni $\bigvee_S S^1 \cup_{\varphi_w} D^2$'ye homeomorftur.
 :::
 
@@ -54,7 +54,7 @@ bu, Bölüm 2'nin çarpım formülüyle uyumludur (@prop:fgrp-product, @prop:pre
 
 ## Daha yüksek boyutlu hücreler
 
-::: proposition prop:svk-higher-cells (Boyutu 3 ve daha büyük olan hücreler)
+::: proposition prop:svk-higher-cells (Boyutu 3 ve daha büyük olan hücreler) {lean="none: the proof needs the theorem of Seifert and van Kampen, which Mathlib does not have"}
 $n \ge 3$ olsun, $\varphi \colon S^{n-1} \to X$, yol bağlantılı bir uzaya giden bir dönüşüm olsun ve $Y = X \cup_\varphi D^n$, $x_0 = \varphi(1, 0, \dots, 0)$ olsun. O zaman içerme dönüşümü bir $\pi_1(X, x_0) \cong \pi_1(Y, x_0)$ izomorfizması indükler. Aynısı, boyutları en az $3$ olan hücrelerin herhangi bir ailesi için geçerlidir.
 :::
 
@@ -66,7 +66,7 @@ $n = 2$ için kesişimin grubu $\mathbb{Z}$'dir ve bağıntı oradan gelir. Deme
 
 ## Her grup bir temel gruptur
 
-::: theorem thm:svk-every-group (Her grup bir temel gruptur)
+::: theorem thm:svk-every-group (Her grup bir temel gruptur) {lean="none: the proof needs the theorem of Seifert and van Kampen, which Mathlib does not have"}
 Her $G$ grubu için, bir çember buketinden diskler yapıştırılarak yapılan ve $\pi_1(X_G) \cong G$ olan bir $X_G$ uzayı vardır. $G$'nin sonlu bir sunumu varsa $X_G$'nin sonlu sayıda çemberi ve diski vardır.
 :::
 

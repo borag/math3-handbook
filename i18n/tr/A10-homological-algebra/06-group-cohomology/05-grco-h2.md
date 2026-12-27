@@ -1,7 +1,7 @@
 ---
 title: "İkinci grup ve genişlemeler"
 source: content/A10-homological-algebra/06-group-cohomology/05-grco-h2.md
-source_hash: "0c503dcb"
+source_hash: "66f84c08"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -122,6 +122,9 @@ $E$, mertebesi ve indeksi aralarında asal olan değişmeli bir $A$ normal alt g
 
 ::: proof
 $G = E/A$ olsun. $G$, $A$ üzerinde eşlemeyle etki eder ve $\lvert G \rvert$ ile $\lvert A \rvert$ aralarında asaldır. Demek ki $\lvert G \rvert$ ile çarpma $A$ üzerinde birebir örtendir ve $H^2(G, A) = 0$ ve $H^1(G, A) = 0$'dır. @thm:grco-extensions gereğince genişleme parçalanır, dolayısıyla $E \cong A \rtimes G$'dir. @thm:grco-complements gereğince bütün tümleyenler eşleniktir.
+:::
+
+::: lean thm:grco-schur-zassenhaus
 :::
 
 A3, çekirdek değişmeli olmadığında da bir tümleyen olduğunu ispatlar (@thm:sdp-schur-zassenhaus). Yeni olan, tümleyenlerin eşlenik olması ve iki parçanın da bir tek ortalama değerden gelmesidir. @exr:grco-coprime alıştırması, tümleyen için değişmeli durumdan bütün çekirdeklere, eşleniklik için ise çözülebilir çekirdeklere geçer.

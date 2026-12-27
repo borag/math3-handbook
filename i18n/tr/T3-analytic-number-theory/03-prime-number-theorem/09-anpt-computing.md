@@ -1,7 +1,7 @@
 ---
 title: "π(x)'i hesaplamak"
 source: content/T3-analytic-number-theory/03-prime-number-theorem/09-anpt-computing.md
-source_hash: "2cc0728d"
+source_hash: "e6f5a2de"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ $$ \operatorname{li}(x) = \log \log x - \log \log 2 + \sum_{k = 1}^\infty \frac{
 @eq:anpt-li-expansion açılımının aksine bu seri her $x \ge 2$ için yakınsar ve bütün terimleri $\ge 0$'dır, dolayısıyla birbirini götüren basamak yoktur.
 
 ::: algorithm alg:anpt-li (Logaritmik integral)
-**Girdi:** bir $x \ge 2$ gerçek sayısı ve bir $K$ terim sayısı, örneğin $K = 3 \log x + 50$.
+**Girdi:** bir $x \ge 2$ gerçek sayısı ve bir $K$ terim sayısı, örneğin $K = \lceil 3 \log x \rceil + 50$.
 
 1. $u = \log x$, $a = \log 2$, $r = 1$, $q = 1$ ve $s = \log \frac ua$ alın
 2. $k = 1, \dots, K$ için

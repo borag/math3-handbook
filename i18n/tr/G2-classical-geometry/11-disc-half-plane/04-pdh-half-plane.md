@@ -1,7 +1,7 @@
 ---
 title: Yarı düzlem
 source: content/G2-classical-geometry/11-disc-half-plane/04-pdh-half-plane.md
-source_hash: "07777048"
+source_hash: "82bef605"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ $$\cosh d(z, w) = 1 + \frac{|z - w|^2}{2 \operatorname{Im} z \operatorname{Im} w
 $z = \psi(\zeta)$ ve $w = \psi(\omega)$ olsun. @prop:pdh-cayley-map gereğince
 $$\frac{|z - w|^2}{2 \operatorname{Im} z \operatorname{Im} w} = \frac{4 |\zeta - \omega|^2}{|1 - \zeta|^2 |1 - \omega|^2} \cdot \frac{|1 - \zeta|^2 |1 - \omega|^2}{2 (1 - |\zeta|^2)(1 - |\omega|^2)} = \frac{2 |\zeta - \omega|^2}{(1 - |\zeta|^2)(1 - |\omega|^2)},$$
 olur ve bu, @prop:pdh-distance-disc gereğince $\cosh d(\zeta, \omega) - 1$'e eşittir.
+:::
+
+::: lean thm:pdh-distance-half-plane
 :::
 
 Sanal eksen üzerindeki, $0 < a < b$ olmak üzere $i a$ ve $i b$ noktaları için formül $\cosh d = (a^2 + b^2)/(2ab) = \cosh \ln(b/a)$ verir, yani şu eşitlik geçerlidir:

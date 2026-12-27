@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/N16-ergodic-theory/00-front/01-n16-how-to-use.md
-source_hash: "4dd9e687"
+source_hash: "472f60d3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Karmaşık analize, diferansiyel geometriye ya da doğru üzerindeki Fourier dö
 - N3'ten: Baire teoremi ile Stone ve Weierstrass teoremi.
 - A2'den: Zorn lemması ile Perron ve Frobenius teoremi. G1'den: Tychonoff teoremi. A1'den: sonlu sayıda durumu olan Markov zincirleri.
 
-Bu kitabın kapanışında D1, F1, F3, N1, N2, N4 ve P1 ile okul ciltleri de vardır. Önce @sec:n16-are-you-ready testini çözün. Yaklaşık 60 dakika sürer. Her cevap, o beceriyi öğreten kısmı belirtir; böylece yanlış bir cevap, başlamadan önce neyi okumanız gerektiğini söyler.
+Bu kitabın kapanışı, doğrudan ya da yukarıdaki kitaplar aracılığıyla ihtiyaç duyduğu bütün kitapların kümesidir. Bu kapanışta D1, F1, F3, N1, N2, N4 ve P1 ile okul ciltleri de vardır. Önce @sec:n16-are-you-ready testini çözün. Yaklaşık 60 dakika sürer. Her cevap, o beceriyi öğreten kısmı belirtir; böylece yanlış bir cevap, başlamadan önce neyi okumanız gerektiğini söyler.
 
 ## Bir bölüm nasıl ilerler
 

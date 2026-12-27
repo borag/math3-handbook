@@ -1,14 +1,14 @@
 ---
 title: "Ne kadar hızlı?"
 source: content/N16-ergodic-theory/03-ergodic-theorems/08-bkh-speed.md
-source_hash: "c416c77a"
+source_hash: "221061e6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Ergodik teoremler $A_N f$'nin bir limiti olduğunu söyler. $N$'nin ne kadar büyük olması gerektiğini söylemezler. Bu kısımda sistem ergodiktir ve $\int f \, d\mu = 0$'dır, dolayısıyla $A_N f \to 0$ olur.
 
-@prop:bkh-coboundary gereğince, bütün $N$ için $\lVert A_N f \rVert_2 \le \frac CN$ olan bir $C$ ancak ve ancak $f$, $L^2$ içinde bir eş sınır ise vardır. Hiçbir fonksiyon bundan iyisini yapmaz.
+@prop:bkh-coboundary gereğince, bütün $N$ için $\lVert A_N f \rVert_2 \le \frac CN$ olan bir $C$ ancak ve ancak $f$, $L^2$ içinde bir eş sınır ise vardır. Hiçbir $f \ne 0$ fonksiyonu bundan iyisini yapmaz.
 
 ::: proposition prop:bkh-best-rate (Hiçbir şey $\frac1N$'den hızlı değildir)
 $f \in L^2(\mu)$ ve $N \lVert A_N f \rVert_2 \to 0$ ise hemen her yerde $f = 0$'dır.
@@ -32,7 +32,7 @@ Tablo, Bölüm 1'deki dört sistemin her birinde temel bir fonksiyon için normu
 @fig:bkh-speed üç durumu karşılaştırır.
 
 ::: figure fig:bkh-speed {fig=n16-bkh-speed width=0.95}
-Logaritmik ölçeklerde $\lvert A_N f \rvert$ hatası, $N \le n < 2N$ için en büyük değer olarak. Uzunluğu $\alpha$ olan bir aralıkla (bir eş sınır) ve uzunluğu $\frac12$ olan bir aralıkla $\frac{\sqrt5 - 1}{2}$ kadar dönme ve hilesiz para atışları. Kesikli çizgilerin eğimleri $-1$ ve $-\frac12$'dir.
+Logaritmik ölçeklerde, en büyük $\lvert A_n f \rvert$ hatası, $N \le n < 2N$ için. Uzunluğu $\alpha$ olan bir aralıkla (bir eş sınır) ve uzunluğu $\frac12$ olan bir aralıkla $\frac{\sqrt5 - 1}{2}$ kadar dönme ve hilesiz para atışları. Kesikli çizgilerin eğimleri $-1$ ve $-\frac12$'dir.
 :::
 
 ## Bütün fonksiyonlar için bir hız yoktur

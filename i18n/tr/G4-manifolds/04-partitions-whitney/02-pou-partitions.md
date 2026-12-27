@@ -1,7 +1,7 @@
 ---
 title: Pürüzsüz birimin ayrışımları
 source: content/G4-manifolds/04-partitions-whitney/02-pou-partitions.md
-source_hash: "e7125298"
+source_hash: "c8c538c7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $(U_\alpha)_{\alpha \in A}$, pürüzsüz bir $M$ manifoldunun açık örtüsü o
 3. her $p \in M$ için $\sum_{\alpha \in A} \psi_\alpha(p) = 1$.
 :::
 
+::: lean def:pou-partition
+:::
+
 İkinci koşul gereğince her $p$ noktasının, sonlu sayıda $\psi_\alpha$ dışındaki hepsinin sıfır olduğu bir $W$ komşuluğu vardır. Bu yüzden üçüncü koşuldaki toplam $W$ üzerinde sonlu bir toplamdır ve yakınsaklık sorusu doğurmaz. Daha genel olarak, $U_\alpha$ üzerinde tanımlı herhangi pürüzsüz $f_\alpha$ fonksiyonları için, her terimin $U_\alpha$ dışında $0$ alındığı $\sum_\alpha \psi_\alpha f_\alpha$ toplamı, $W$ üzerinde pürüzsüz fonksiyonların sonlu bir toplamıdır. Dolayısıyla $M$ üzerinde pürüzsüzdür. Birimin ayrışımları parçaları bu yolla yapıştırır.
 
 Birinci koşul, kapalı olan desteğin $U_\alpha$ içinde kalmasını ister. $\psi_\alpha$'nın $U_\alpha$ dışında $0$ olması gibi daha zayıf bir koşul yetmezdi. $\psi_\alpha f_\alpha$ fonksiyonu $U_\alpha$'nın kenarı yakınında pürüzsüz olmalıdır ve orada $f_\alpha$ sınırsız büyüyebilir.
@@ -36,6 +39,9 @@ Her topolojik $M$ manifoldunun, her $j$ için $K_j \subseteq \operatorname{int} 
 Her $p$ noktasının bir $(U, \varphi)$ haritası ve $\varphi(p)$ çevresinde $\bar{B} \subseteq \varphi(U)$ olan bir $B$ yuvarı vardır. $\varphi^{-1}(\bar{B})$ kümesi kompakttır ve $M$ Hausdorff olduğundan kapalıdır. Dolayısıyla kapanışı kompakt olan açık kümeler topolojinin bir tabanını oluşturur. Sayılabilir bir tabanın her açık kümesi bu tür kümelerin birleşimidir. Bu yüzden ikinci sayılabilirlik sayesinde, kapanışları kompakt olan ve $M$'yi örten sayılabilir çoklukta $V_1, V_2, \dots$ açık kümesi seçebiliriz (sayılabilir tabanın, böyle bir kümenin içinde kalan her üyesi $V_i$'lerden biridir).
 
 $K_1 = \bar{V}_1$ olsun. $K_j$ kurulmuş olsun. Bu küme kompakttır ve $V_i$'lerle örtülür, dolayısıyla bir $m$ için $K_j \subseteq V_1 \cup \dots \cup V_m$ olur ve $m \ge j + 1$ alabiliriz. $K_{j+1} = \bar{V}_1 \cup \dots \cup \bar{V}_m$ olsun. Bu küme kompakttır, içi $V_1 \cup \dots \cup V_m \supseteq K_j$ kümesini içerir ve $V_{j+1}$'i de içerir. Böylece $K_j$'lerin birleşimi her $V_i$'yi içerir ve $M$'ye eşittir.
+:::
+
+::: lean lem:pou-compact-exhaustion
 :::
 
 $\mathbb{R}^n$ üzerinde $K_j = \bar{B}_j$ kapalı yuvarları kompakt bir tüketimdir. Kompakt bir manifoldda tüm $j$ için $K_j = M$ alabiliriz. G1'in uzun doğrusunun (@prop:metz-long-line) kompakt tüketimi yoktur, çünkü onun her kompakt kümesi sayılabilir bir başlangıç parçasında kalır.
@@ -58,6 +64,9 @@ $\beta_k$'lerin destekleri yerel sonludur. Bir $p$ noktası bir $i$ için $\oper
 Böylece $\beta = \sum_k \beta_k$, $M$ üzerinde pürüzsüz bir fonksiyondur. Her yerde pozitiftir: her $p$ bir $A_j$ halkasında, dolayısıyla $\beta_q = 1$ olan bir $V_q$ kümesinde yer alır. Şunu tanımlayın:
 $$ \psi_\alpha = \frac{1}{\beta} \sum_{k \, : \, \alpha(k) = \alpha} \beta_k , $$
 burada $\alpha(k) = \alpha$ olan hiçbir $k$ yoksa bu fonksiyon $0$'dır. Her $\psi_\alpha$ pürüzsüzdür, değerleri $[0, 1]$ içindedir ve $\sum_\alpha \psi_\alpha = \beta/\beta = 1$ olur. Yerel sonlu bir kapalı küme ailesinin birleşimi kapalıdır. Bu yüzden $\psi_\alpha$'nın desteği, $\alpha(k) = \alpha$ olan $\beta_k$'lerin desteklerinin birleşiminde yer alır ve bu birleşim $U_\alpha$ içindedir. Son olarak, $\beta_k$'lerin yalnızca sonlu sayıda desteğiyle kesişen bir $p$ komşuluğu, $\psi_\alpha$'ların da yalnızca sonlu sayıda desteğiyle kesişir.
+:::
+
+::: lean thm:pou-partition-exists
 :::
 
 Son adım, $k$ ile indislenen sayılabilir bir aileyi, örtü ile indislenen bir aileye yeniden gruplar. $\beta_k$'lerin destekleri kompakttır ama $\psi_\alpha$'ların destekleri kompakt olmak zorunda değildir. Kompakt bir manifoldun sonlu bir örtüsü için ispat sonlu sayıda fonksiyon verir.

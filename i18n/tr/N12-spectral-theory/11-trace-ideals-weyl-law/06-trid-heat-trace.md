@@ -1,7 +1,7 @@
 ---
 title: "Isı izi"
 source: content/N12-spectral-theory/11-trace-ideals-weyl-law/06-trid-heat-trace.md
-source_hash: "6a90efa1"
+source_hash: "03c68d1a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $T = e^{t\Delta_U/2}$ olsun, dolayısıyla $T = T^*$ ve $T^2 = e^{t\Delta_U}$'du
 $-\Delta_U$'nun $(-\infty, \lambda)$'ya ait spektral izdüşümünün görüntüsü üzerinde $\lVert e^{t\Delta_U} u \rVert \ge e^{-t\lambda} \lVert u \rVert$'dur. Kompakt bir operatör yalnızca sonlu boyutlu bir alt uzay üzerinde alttan sınırlıdır, dolayısıyla bu görüntü sonlu boyutludur, $\sigma_{ess}(-\Delta_U) = \emptyset$'dir ve @cor:essp-compact-resolvent uygulanır.
 :::
 
-Bir alt sınır için bir küpün çekirdeği gerekir. $I = (-r, r)$ üzerinde özfonksiyonlar, özdeğerleri $(k\pi/(2r))^2$ olan $\varphi_k(x) = r^{-1/2} \sin(k\pi (x + r)/(2r))$ fonksiyonlarıdır ve @ex:spub-heat-interval örneğindeki gibi $e^{t\Delta_I}$'nın sürekli $p_I(t, x, y) = \sum_k e^{-t\lambda_k} \varphi_k(x) \varphi_k(y)$ çekirdeği vardır. $Q = I^n$ küpü üzerinde $\varphi_k$'lerin çarpımları, özfonksiyonlardan oluşan bir ortonormal tabandır (@lem:psv-cube), dolayısıyla $p_Q(t, x, y) = \prod_i p_I(t, x_i, y_i)$'dir.
+Bir alt sınır için bir küpün çekirdeği gerekir. $I = (-r, r)$ üzerinde özfonksiyonlar $\varphi_k(x) = r^{-1/2} \sin(k\pi (x + r)/(2r))$ fonksiyonlarıdır, özdeğerleri $\lambda_k = (k\pi/(2r))^2$'dir ve @ex:spub-heat-interval örneğindeki gibi $e^{t\Delta_I}$'nın sürekli $p_I(t, x, y) = \sum_k e^{-t\lambda_k} \varphi_k(x) \varphi_k(y)$ çekirdeği vardır. $Q = I^n$ küpü üzerinde $\Phi_k = \varphi_{k_1}(x_1) \cdots \varphi_{k_n}(x_n)$ çarpımları $\overline{Q}$ üzerinde pürüzsüzdür ve $-\Delta \Phi_k = (\lambda_{k_1} + \cdots + \lambda_{k_n}) \Phi_k$ eşitliğini sağlar. $\varphi_k \in Q_I$ olduğundan bunlar, $I$ üzerindeki test fonksiyonlarının çarpımlarının $H^1$ limitleridir. Demek ki $-\Delta_Q$'nun form tanım kümesindedirler ve @eq:qfrm-dirichlet-domain gereğince özfonksiyonlardır. Fubini teoremi gereğince ortonormaldirler (@thm:fub-fubini, @thm:fub-complete). Ayrıca tamdırlar. $n = 1$ için bu, bir ölçek değişikliğinden sonra @ex:spub-dirichlet-interval örneğidir. $f \in L^2(Q)$ bunların hepsine ortogonal olsun ve $\Psi$, son $n - 1$ değişkene bağlı bir çarpım olsun. Tonelli teoremi (@thm:fub-tonelli) ve Cauchy-Schwarz eşitsizliği gereğince $g(x_1) = \langle f(x_1, \cdot), \Psi \rangle$, $L^2(I)$'dadır ve Fubini teoremi gereğince her $\varphi_k$'ye ortogonaldir, dolayısıyla hemen hemen her $x_1$ için $g(x_1) = 0$'dır. Sayılabilir sayıda $\Psi$ vardır, dolayısıyla hemen hemen her $x_1$ için $f(x_1, \cdot)$ fonksiyonu bunların hepsine ortogonaldir. $n$ üzerinden tümevarımla bu fonksiyon sıfırdır ve böylece $f = 0$'dır. @thm:spub-compact-resolvent gereğince $e^{t\Delta_Q} u = \sum_k e^{-t(\lambda_{k_1} + \cdots + \lambda_{k_n})} \langle u, \Phi_k \rangle \Phi_k$'dir. $|\varphi_k| \le r^{-1/2}$ ve $\sum_k e^{-t\lambda_k} < \infty$ olduğundan $\sum_k e^{-t(\lambda_{k_1} + \cdots + \lambda_{k_n})} \Phi_k(x) \Phi_k(y)$ çekirdek serisi mutlak ve düzgün yakınsar. Bu seri $e^{t\Delta_Q}$'nun çekirdeğidir ve $p_Q(t, x, y) = \prod_i p_I(t, x_i, y_i)$ biçiminde çarpanlarına ayrılır.
 
 ::: lemma lem:trid-interval-kernel (Bir küpün merkezindeki çekirdek)
 $p_I(t, 0, 0) = (4\pi t)^{-1/2} \sum_{j \in \mathbb{Z}} (-1)^j e^{-j^2 r^2/t}$ ve $p_Q(t, 0, 0) \ge (4\pi t)^{-n/2} (1 - 2n e^{-r^2/t})$'dir.

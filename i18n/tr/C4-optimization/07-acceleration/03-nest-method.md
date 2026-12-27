@@ -1,7 +1,7 @@
 ---
 title: Nesterov yöntemi
 source: content/C4-optimization/07-acceleration/03-nest-method.md
-source_hash: "5c07aa31"
+source_hash: "f8e49f9d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ $3$ sayısı @sec:nest-restart kısmındaki diferansiyel denklemde yeniden karş
 
 ## Algoritma
 
-::: algorithm alg:nest-agd (Nesterov yöntemi ve $t_k$ dizisi)
+::: algorithm alg:nest-agd (Nesterov yöntemi ve $t_k$ dizisi) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Girdi: $f$ ve gradyanı, $L$ sabiti, bir $x_0$ başlangıç noktası ve bir $n$ adım sayısı.
 1. $x = y = x_0$ ve $t = 1$ olsun; $f(x)$ değerini kaydedin
 2. $k = 0, 1, \dots, n - 1$ için:
@@ -69,7 +69,7 @@ t = tn
 
 ## Hız
 
-::: theorem thm:nest-convex-rate (Nesterov yönteminin hızı)
+::: theorem thm:nest-convex-rate (Nesterov yönteminin hızı) {lean="none: Mathlib has no convergence rates for accelerated methods"}
 $f$ dışbükey ve L-pürüzsüz olsun ve bir $x^*$ minimum noktası olsun. @eq:nest-agd yinelemeleri her $k \ge 1$ için şunu sağlar:
 $$ f(x_k) - f^* \le \frac{2L \lVert x_0 - x^* \rVert^2}{(k + 1)^2} . $$ {#eq:nest-convex-rate}
 :::
@@ -80,7 +80,7 @@ $$ f(x_k) - f^* \le \frac{2L \lVert x_0 - x^* \rVert^2}{(k + 1)^2} . $$ {#eq:nes
 
 @thm:gdes-convex-rate ispatı $f(x_k)$ değerlerinin azaldığını kullandı; burada ise değerler her zaman azalmaz (@prop:nest-not-monotone). Yinelemelerden hesaplanan, adımdan adıma artmayan ve hatayı sınırlayan bir $E_k$ sayısına **yöntemin Lyapunov fonksiyonu** (Lyapunov function of a method) denir. Bu sayı, sürtünmeli bir sistemin enerjisi gibi davranır.
 
-::: proposition prop:nest-lyapunov (Artmayan bir enerji)
+::: proposition prop:nest-lyapunov (Artmayan bir enerji) {lean="none: Mathlib has no energy bounds for accelerated methods, and the proof is a long chain of bounds"}
 $f$ dışbükey ve L-pürüzsüz olsun, bir $x^*$ minimum noktası olsun, @eq:nest-agd yöntemini çalıştırın ve $v_k = f(x_k) - f^*$ yazın. $k \ge 1$ için şunları tanımlayın:
 $$ u_k = t_{k-1} x_k - (t_{k-1} - 1) x_{k-1} - x^* , \qquad E_k = \frac2L t_{k-1}^2 v_k + \lVert u_k \rVert^2 . $$ {#eq:nest-energy}
 O zaman her $k \ge 1$ için $E_{k+1} \le E_k$ olur ve $E_1 \le \lVert x_0 - x^* \rVert^2$ olur.
@@ -109,7 +109,7 @@ $$ f(x_k) - f^* = v_k \le \frac{L \lVert x_0 - x^* \rVert^2}{2 t_{k-1}^2} \le \f
 
 ## Yöntem monoton değildir
 
-::: proposition prop:nest-not-monotone (Değerler artabilir)
+::: proposition prop:nest-not-monotone (Değerler artabilir) {lean="none: the example needs bounds on nested square roots in the iterates that are long to check in Lean"}
 Nesterov yöntemi bir iniş yöntemi değildir: bir $k$ için $f(x_{k+1}) > f(x_k)$ olan dışbükey L-pürüzsüz fonksiyonlar ve başlangıçlar vardır. Örneğin $\mathbb{R}$ üzerinde $f(x) = \frac12 x^2$ olsun ve $L = 2$, $x_0 = 1$ alın. O zaman $f(x_5) > f(x_4)$ olur.
 :::
 

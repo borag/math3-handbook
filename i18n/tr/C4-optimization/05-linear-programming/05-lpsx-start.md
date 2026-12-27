@@ -1,7 +1,7 @@
 ---
 title: Yönteme başlamak
 source: content/C4-optimization/05-linear-programming/05-lpsx-start.md
-source_hash: "f74e07d3"
+source_hash: "214ea000"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $Ax = b$ sisteminin $b_i < 0$ olan her satırını $-1$ ile çarpın. Bu, ne pro
 $$ \text{minimize edin: } \ \sum_{i=1}^m a_i \quad \text{kısıtlar:} \quad Ax + a = b , \quad x \ge 0 , \quad a \ge 0 . $$ {#eq:lpsx-phase-one}
 $a$'nın sütunları birim matrisi oluşturur, bu yüzden yapay değişkenler bir tabandır ve temel olurlu çözüm $x = 0$, $a = b$ olur. @eq:lpsx-phase-one problemine birinci aşama problemi denir.
 
-::: proposition prop:lpsx-phase-one (Birinci aşama)
+::: proposition prop:lpsx-phase-one (Birinci aşama) {lean="none: the claim is about runs of the simplex method, which has no Lean version in Mathlib"}
 $b \ge 0$ olsun ve @eq:lpsx-phase-one problemini, yapay değişkenlerin tabanından başlayarak Bland kuralıyla @alg:lpsx-tableau ile çözün. Yöntem, değeri $w^* \ge 0$ olan optimal bir tabanla ve $y$ çarpanlarıyla durur.
 
 1. $w^* = 0$ ise son noktanın $x$ kısmı $P = \{ x : Ax = b , \ x \ge 0 \}$ kümesindedir.
@@ -33,7 +33,7 @@ Madde 1'deki durumda, birinci aşamanın sonunda bazı yapay değişkenler $0$ d
 
 ## İki aşamalı yöntem
 
-::: algorithm alg:lpsx-two-phase (İki aşamalı yöntem)
+::: algorithm alg:lpsx-two-phase (İki aşamalı yöntem) {lean="none: Mathlib has no simplex method, and a Lean version with a proof of correctness would be long"}
 Girdi: @eq:lpsx-standard problemindeki $A$, $b$ ve $c$ ile bir pivot kuralı.
 1. $b_i < 0$ olan her satırı $-1$ ile çarpın
 2. birinci aşama: @eq:lpsx-phase-one problemini, yapay değişkenlerin tabanından başlayarak @alg:lpsx-tableau ile çözün
@@ -96,7 +96,7 @@ Diyet probleminde iki aşamalı yöntem. Birinci aşama orijinden $(0, 2)$'ye, $
 $$ u = (-1, -1, 0, 1) , \qquad A^{\mathsf T} u = (0, 0, 1, 1, 0, 1) \ge 0 , \qquad \langle b, u \rangle = -4 - 3 + 6 = -1 . $$
 Bunlar, satır işaretleri farkıyla, @sec:cvxs-farkas kısmındaki sertifikanın çarpanlarıdır. Bir kez daha şunu söylerler: ilk iki gereksinim $3x_1 + 2x_2 \ge 7$ olmasını zorlar, oysa bütçe en çok $6$'ya izin verir. `TestBudgetInfeasible` testi sertifikayı kontrol eder.
 
-::: corollary cor:lpsx-three-outcomes (Her doğrusal program karara bağlanır)
+::: corollary cor:lpsx-three-outcomes (Her doğrusal program karara bağlanır) {lean="none: the claim is about runs of the simplex method, which has no Lean version in Mathlib"}
 Bland kuralıyla iki aşamalı yöntem, @eq:lpsx-standard biçimindeki her problemde sonlu sayıda pivottan sonra durur. Üç yoldan tek biriyle biter: $P$'nin boş olduğunu gösteren bir sertifikayla, $P$ içinde maliyetin $-\infty$'a ıraksadığı bir ışınla ya da optimal bir temel olurlu çözümle.
 :::
 

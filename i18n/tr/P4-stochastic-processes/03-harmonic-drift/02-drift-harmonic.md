@@ -1,7 +1,7 @@
 ---
 title: "Bir zincirin harmonik fonksiyonları"
 source: content/P4-stochastic-processes/03-harmonic-drift/02-drift-harmonic.md
-source_hash: "f9febeef"
+source_hash: "83b56bcd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Sonsuz bir küme üzerinde denklemlerin çoğu zaman birçok çözümü vardır 
 $A \subseteq S$ olsun. $\tau_A$ anından önceki her adımın maliyeti $c(X_k)$, $A$'ya varışın maliyeti $\varphi(X_{\tau_A})$'dır. Ortalama toplam maliyet şudur:
 $$ u(x) = \mathbb{E}_x\Big[ \sum_{k < \tau_A} c(X_k) + \varphi(X_{\tau_A}) \mathbf{1}_{\{\tau_A < \infty\}} \Big] \in [0, \infty] . $$ {#eq:drift-cost}
 
-::: theorem thm:drift-minimal-solution (Negatif olmayan minimal çözüm)
+::: theorem thm:drift-minimal-solution (Negatif olmayan minimal çözüm) {lean="none: this library has the minimal solution, but not its value as a mean cost"}
 $A \subseteq S$ olsun, $c : S \setminus A \to [0, \infty)$ ve $\varphi : A \to [0, \infty)$ olsun. @eq:drift-cost ile verilen $u$ fonksiyonu şunu sağlar:
 $$ u = \varphi \ \text{şurada: } A , \qquad u = c + Pu \ \text{şurada: } S \setminus A . $$ {#eq:drift-system}
 $w : S \to [0, \infty]$ fonksiyonu $A$ üzerinde $w \ge \varphi$ ve $S \setminus A$ üzerinde $w \ge c + Pw$ koşullarını sağlıyorsa $S$ üzerinde $w \ge u$ olur.
@@ -48,9 +48,6 @@ $x \in A$ için $\tau_A = 0$ ve $u(x) = \varphi(x)$'tir. $x \notin A$ olsun. $\m
 $u_n(x)$, $n$ anından önceki ortalama maliyet olsun:
 $$ u_n(x) = \mathbb{E}_x\Big[ \sum_{k < \min(\tau_A, n)} c(X_k) + \varphi(X_{\tau_A}) \mathbf{1}_{\{\tau_A < n\}} \Big] . $$
 O zaman $u_0 = 0$'dır. Yukarıdaki adımın aynısı, $A$ üzerinde $u_{n+1} = \varphi$ ve $A$ dışında $u_{n+1} = c + Pu_n$ verir. Şimdi $w \ge 0 = u_0$'dır. $w \ge u_n$ ise $A$ üzerinde $w \ge \varphi = u_{n+1}$ ve $A$ dışında $w \ge c + Pw \ge c + Pu_n = u_{n+1}$ olur. Demek ki tümevarımla her $n$ için $w \ge u_n$'dir. $n \to \infty$ iken maliyetler tam maliyete doğru artar, dolayısıyla monoton yakınsaklık gereğince $u_n \uparrow u$ olur ve $w \ge u$'dur.
-:::
-
-::: lean thm:drift-minimal-solution
 :::
 
 Demek ki $u$, değerleri $[0, \infty]$ içinde olan bütün çözümler arasında, @eq:drift-system sisteminin **negatif olmayan minimal çözüm**üdür (minimal nonnegative solution). İki hâl tekrar tekrar karşımıza çıkar. $c = 0$ ve $\varphi = 1$ ile $u$ fonksiyonu $h(x) = \mathbb{P}_x(\tau_A < \infty)$ ulaşma olasılığıdır. $c = 1$ ve $\varphi = 0$ ile $\mathbb{E}_x[\tau_A]$ ortalama ulaşma zamanıdır. P1 bu iki hâli sistemin çözümleri için ispatladı (@thm:first-step-analysis). Teoremin, $w$'nin yalnızca eşitsizlikleri sağladığı son cümlesine ihtiyacımız olacak.

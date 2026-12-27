@@ -1,7 +1,7 @@
 ---
 title: "Çokgenlerden yüzeyler"
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/05-cw-surfaces.md
-source_hash: "36e6d0ec"
+source_hash: "8c41ff28"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $k \ge 2$ ve $\varepsilon_i = \pm 1$ olmak üzere, her harfin tam olarak iki kez
 
 Yapıştırma, çokgenlerin köşelerini sınıflara ayırır. Her harf, kenarlarının iki başlangıcını ve iki bitişini yapıştırır. $V$ sınıfların sayısı, $E$ harflerin sayısı ve $F$ kelimelerin sayısı olsun. $\chi(w) = V - E + F$ sayısı ailenin *Euler karakteristiğidir*. Simidin $a b a^{-1} b^{-1}$ karesinin tek bir köşe sınıfı vardır, bu yüzden $\chi = 1 - 2 + 1 = 0$ olur. $\mathbb{R}P^2$'nin $a a$ diski için $\chi = 1 - 1 + 1 = 1$'dir. $\mathbb{R}P^2$'nin $a b a b$ karesinin iki sınıfı vardır (@sec:svk-surfaces), bu yüzden yine $\chi = 2 - 2 + 1 = 1$ olur.
 
-::: proposition prop:cw-word-surface (Bir kelimenin yüzeyi)
+::: proposition prop:cw-word-surface (Bir kelimenin yüzeyi) {lean="none: the statement uses the surface of a word, which this library has not defined yet"}
 $W$ bir kelime ailesi olsun. O zaman $X_W$ kompakt bir Hausdorff uzayıdır ve $V$ tane $0$-hücresi, $E$ tane $1$-hücresi ve $F$ tane $2$-hücresi olan sonlu bir CW kompleksidir. $X_W$'nin her noktasının, bir açık diske homeomorf bir açık komşuluğu vardır. Demek ki $X_W$, $2$ boyutlu bir kapalı manifolddur ve $W$'nin tek bir kelimesi varsa kapalı bir yüzeydir.
 :::
 
@@ -56,7 +56,7 @@ Bölüm 3'ün standart yüzeylerinin artık kelimeleri vardır; sonraki kısımd
 
 Çokgenini bir köşegen boyunca kesip parçaları başka bir kenar çifti boyunca yapıştırdığımızda bir kelimenin yüzeyi değişmez. Bu iki işlem, sınıflandırmanın araçlarıdır.
 
-::: lemma lem:cw-cut-paste (Kesme ve yapıştırma)
+::: lemma lem:cw-cut-paste (Kesme ve yapıştırma) {lean="none: the statement uses the surface of a word, which this library has not defined yet"}
 $W$ bir kelime ailesi olsun ve $A$, $B$, $X$, $Y$ alt kelimeleri göstersin.
 
 1. Yapıştırma: $W$, bir $u$ harfi için $u X$ ve $u^{-1} Y$ kelimelerinin ikisini de içeriyorsa, bunların yerine tek $X Y$ kelimesini koymak $X_{W'} \cong X_W$ olan bir $W'$ ailesi verir.
@@ -74,7 +74,7 @@ Madde 1'de $u$ harfi her üsle bir kez geçmelidir. İki kelime de $u$'yu aynı 
 
 Lemmanın ilk kullanımı bükülmüş bir çifti bir araya getirir.
 
-::: lemma lem:cw-twisted (Bükülmüş bir çifti bir araya getirmek)
+::: lemma lem:cw-twisted (Bükülmüş bir çifti bir araya getirmek) {lean="none: the statement uses the surface of a word, which this library has not defined yet"}
 Bir $x$ harfi ve $A$ ve $B$ alt kelimeleri için, yeni bir $y$ harfiyle şu geçerlidir:
 $$ X_{x A x B} \cong X_{y y A B^{-1}} . $$
 :::
@@ -91,13 +91,13 @@ $x A x B$ çokgenini, dört parçasının uçlarındaki $p_0, p_1, p_2, p_3$ kö
 
 ## Bağlantılı toplam
 
-::: definition def:cw-connected-sum (Bağlantılı toplam)
+::: definition def:cw-connected-sum (Bağlantılı toplam) {lean="none: Mathlib has no connected sum of surfaces"}
 $S_1$ ve $S_2$ kapalı yüzeyler olsun. Bir haritanın tanım kümesi içinde bulunan ve onda bir kapalı disk olan bir $D_i \subseteq S_i$ kapalı diski seçin. $S_1 \# S_2$ **bağlantılı toplam**ı (connected sum), $D_1$ ve $D_2$'nin sınır çemberleri bir homeomorfizmayla yapıştırılmış olarak, $S_1 \setminus \operatorname{int} D_1$ ile $S_2 \setminus \operatorname{int} D_2$'nin birleşimidir.
 :::
 
 $S_1 \# S_2$'nin, homeomorfizma farkıyla, disklerin ya da homeomorfizmanın seçimine bağlı olmadığını ispatsız ifade ediyoruz [@massey1991, Bölüm 1]. İspat, bağlantılı bir yüzeydeki iki diskin bir homeomorfizmayla birbiri üzerine taşınabildiği olgusuna ihtiyaç duyar. İşlem değişmeli ve birleşmelidir ve $S \# S^2 \cong S$ olur. Gerçekten, bir açık diski çıkarılmış $S^2$, bir $D$ kapalı diskidir ve $h \colon \partial D \to \partial D_1$ yapıştırma homeomorfizması, kutupsal koordinatlarla, $D$'den $D_1$ üzerine $t x \mapsto t h(x)$ homeomorfizmasına genişler.
 
-::: proposition prop:cw-sum-words (İki kelimenin bağlantılı toplamı)
+::: proposition prop:cw-sum-words (İki kelimenin bağlantılı toplamı) {lean="none: the statement uses the surface of a word, which this library has not defined yet"}
 $w_1$ ve $w_2$, ortak harfi olmayan çokgen kelimeleri olsun. O zaman $X_{w_1} \# X_{w_2} \cong X_{w_1 w_2}$ olur.
 :::
 
@@ -113,7 +113,7 @@ $u$, $w_1$'in $P_1$ çokgeninin ilk köşesi olsun. $u$ köşesindeki küçük d
 
 ## İki bağıntı
 
-::: proposition prop:cw-klein-rp2 (İki projektif düzlemden Klein şişesi)
+::: proposition prop:cw-klein-rp2 (İki projektif düzlemden Klein şişesi) {lean="none: the statement uses the connected sum, which Mathlib does not have"}
 Klein şişesi iki projektif düzlemin bağlantılı toplamıdır: $K \cong \mathbb{R}P^2 \# \mathbb{R}P^2$.
 :::
 
@@ -129,7 +129,7 @@ Klein şişesi iki projektif düzlemin bağlantılı toplamıdır: $K \cong \mat
 
 @fig:cw-klein-cut kesimi gösterir. Önerme kelimelerden de elde edilir: @prop:cw-sum-words gereğince $\mathbb{R}P^2 \# \mathbb{R}P^2 \cong X_{a a b b}$ ve @lem:cw-twisted gereğince $X_{a a b b} \cong K$ olur. @exr:cw-klein-diagonal, tek bir köşegen kesimiyle üçüncü bir ispat verir.
 
-::: proposition prop:cw-three-crosscaps (Bir kulp ve bir çapraz başlık)
+::: proposition prop:cw-three-crosscaps (Bir kulp ve bir çapraz başlık) {lean="none: the statement uses the connected sum, which Mathlib does not have"}
 $T^2 \# \mathbb{R}P^2 \cong \mathbb{R}P^2 \# \mathbb{R}P^2 \# \mathbb{R}P^2$.
 :::
 

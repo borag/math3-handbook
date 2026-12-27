@@ -1,7 +1,7 @@
 ---
 title: İntegral eğrileri
 source: content/G4-manifolds/05-vector-fields-flows/02-vff-integral-curves.md
-source_hash: "624a5734"
+source_hash: "d26d2b23"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\mathbb{R}^n$ içindeki bir alanın akış çizgisi, hızı kendi her noktasın
 $X$, $M$ üzerinde pürüzsüz bir vektör alanı olsun. Açık bir $J \subseteq \mathbb{R}$ aralığı üzerinde tanımlı ve şu koşulu sağlayan pürüzsüz bir $\gamma \colon J \to M$ eğrisine $X$'in bir **integral eğrisi** (integral curve) denir:
 $$ \gamma'(t) = X_{\gamma(t)} \qquad \text{şu değerlerin her biri için: } t \in J . $$ {#eq:vff-integral-curve}
 $0 \in J$ ise $\gamma(0)$ noktasına eğrinin başlangıç noktası denir.
+:::
+
+::: lean def:vff-integral-curve
 :::
 
 Bir $(U, (x^i))$ haritasında eğrinin koordinatlarını $\hat{\gamma}^i = x^i \circ \gamma$, alanın bileşenlerini ise $\varphi(U)$ üzerinde fonksiyonlar olarak $\hat{X}^i = X^i \circ \varphi^{-1}$ ile yazın. @def:tgt-velocity gereğince $\gamma'(t) = \sum_i (\hat{\gamma}^i)'(t) \, \partial/\partial x^i$ olur. Böylece eğri $U$ içinde kaldığı sürece @eq:vff-integral-curve, şu diferansiyel denklem sistemidir:
@@ -52,6 +55,9 @@ $X$, $M$ üzerinde pürüzsüz bir vektör alanı olsun ve $p \in M$ olsun.
 1. $p$ noktasında bir $(U, \varphi)$ haritası ve $\varphi(U)$ içinde $\varphi(p)$ etrafında kapalı bir $\bar{B}$ yuvarı alın. $\hat{X} = (\hat{X}^1, \dots, \hat{X}^n)$ alanını @lem:vff-cutoff ile keserek $\bar{B}$ üzerinde $\hat{X}$'e eşit, Lipschitz bir $\tilde{X}$ elde edin. $[0, 1]$ üzerinde ve $t \mapsto -t$ değişken değiştirmesinden sonra $[-1, 0]$ üzerinde uygulanan @thm:cmap-picard-lindelof gereğince, $\mathbf{y}' = \tilde{X}(\mathbf{y})$, $\mathbf{y}(0) = \varphi(p)$ probleminin $[-1, 1]$ üzerinde bir çözümü vardır. Çözüm süreklidir, bu yüzden bir $\varepsilon > 0$ için $|t| < \varepsilon$ iken açık $B$ yuvarı içinde kalır. Orada @eq:vff-ode sistemini çözer. Çözüm $C^1$'dir, dolayısıyla $\hat{X}(\mathbf{y}(t))$ de $C^1$'dir, dolayısıyla $\mathbf{y}$ $C^2$'dir ve böyle devam eder: $\mathbf{y}$ pürüzsüzdür. $\gamma = \varphi^{-1} \circ \mathbf{y}$ eğrisi istediğimiz integral eğrisidir.
 2. $\gamma_1$ ve $\gamma_2$, $J_1$ ve $J_2$ üzerinde $t_0$ anında çakışan integral eğrileri olsun. $S$, $\gamma_1(t) = \gamma_2(t)$ olan $t \in J_1 \cap J_2$ değerlerinin kümesi olsun. $S$, $t_0$'ı içerir. $M$ Hausdorff olduğu için $S$, $J_1 \cap J_2$ içinde kapalıdır. $S$ açıktır: $\gamma_1(t_1) = \gamma_2(t_1) = q$ ise $q$ noktasında bir harita ve 1. maddedeki gibi kesilmiş bir $\tilde{X}$ alanı alın. $t_1$ yakınında iki eğri de $\tilde{X} = \hat{X}$ olan yuvarda kalır, yani ikisi de $t_1$ anında aynı değeri alan birer $\mathbf{y}' = \tilde{X}(\mathbf{y})$ çözümüdür. @thm:cmap-picard-lindelof içindeki teklik, $t_1$ yakınında $\gamma_1 = \gamma_2$ verir. $J_1 \cap J_2$ aralığı bağlantılıdır, dolayısıyla $S = J_1 \cap J_2$ olur.
 3. $J_p$, $p$'den başlayan tüm integral eğrilerinin tanım kümelerinin birleşimi olsun. $0$'ı içeren açık aralıkların birleşimi olduğu için $J_p$ açık bir aralıktır. $t \in J_p$ için, tanım kümesi $t$'yi içeren herhangi böyle bir $\gamma$ eğrisi ile $\gamma_p(t) = \gamma(t)$ yazın. 2. madde gereğince bu değer $\gamma$ seçimine bağlı değildir. Her $t$ yakınında $\gamma_p$ bir integral eğrisiyle çakışır, dolayısıyla $\gamma_p$ bir integral eğrisidir.
+:::
+
+::: lean thm:vff-integral-curves
 :::
 
 $\gamma_p$ eğrisine $X$'in $p$'den başlayan maksimal integral eğrisi (maximal integral curve) denir. Maksimal, eğrinin daha büyük bir aralık üzerinde bir integral eğrisine genişletilemeyeceği anlamına gelir. N2'de bir akış çizgisinin yalnızca $C^1$ sınıfından olması istenir, ama 1. maddedeki argümanla pürüzsüz bir alanın akış çizgileri pürüzsüzdür.

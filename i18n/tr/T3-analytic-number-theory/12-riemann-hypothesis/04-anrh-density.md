@@ -1,7 +1,7 @@
 ---
 title: "Doğrunun dışındaki sıfırları saymak"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/04-anrh-density.md
-source_hash: "42269136"
+source_hash: "a7c2afb0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ $$ N(\sigma, T) \le C \, T^{4\sigma(1 - \sigma)} (\log T)^6 . $$ {#eq:anrh-densi
 ::: proof
 $e(\sigma) = 4\sigma(1 - \sigma) = 1 - (2\sigma - 1)^2 \ge 0$ olsun. Bütün sabitler mutlaktır.
 
-*Adım 1: bloklar.* Büyük $T$ için, $T < \gamma_\rho \le 2T$ olan $O(T^{e(\sigma)} \log^5 T)$ sıfır bulmak yeter, çünkü aşağıda $O(\log T)$ tane $\frac T2, \frac T4, \dots$ bloğu vardır. $\sigma < \frac12 + \frac{2}{\log T}$ ise $T^{e(\sigma)} \ge T e^{-16/\log T}$'dir ve bütün sıfırlar için olan $O(T \log T)$ sınırı yeter. Öyleyse $\sigma \ge \frac12 + \frac{2}{\log T}$ olsun ve $\sigma_0 = \sigma - \frac{1}{\log T}$ ile $X = T^{2\sigma_0 - 1}$ koyun. O zaman $e^2 \le X \le T$'dir ve $|e'| \le 4$ olduğundan $T^{e(\sigma_0)} \le e^4 \, T^{e(\sigma)}$'dır.
+*Adım 1: bloklar.* Büyük $T$ için, $T < \gamma_\rho \le 2T$ olan yalnızca $O(T^{e(\sigma)} \log^5 T)$ sıfır bulunduğunu göstermek yeter, çünkü aşağıda $O(\log T)$ tane $\frac T2, \frac T4, \dots$ bloğu vardır. $\sigma < \frac12 + \frac{2}{\log T}$ ise $T^{e(\sigma)} \ge T e^{-16/\log T}$'dir ve bütün sıfırlar için olan $O(T \log T)$ sınırı yeter. Öyleyse $\sigma \ge \frac12 + \frac{2}{\log T}$ olsun ve $\sigma_0 = \sigma - \frac{1}{\log T}$ ile $X = T^{2\sigma_0 - 1}$ koyun. O zaman $e^2 \le X \le T$'dir ve $|e'| \le 4$ olduğundan $T^{e(\sigma_0)} \le e^4 \, T^{e(\sigma)}$'dır.
 
 *Adım 2: lemma.* $h = 1 - f^2 = \zeta P \, (2 - \zeta P)$ olsun. $\zeta$'nın her sıfırı, $h$'nin de en az aynı mertebeden bir sıfırıdır. $h$ için, $a = \sigma_0$ ve $b = 3$ ile ve $h$'nin üzerinde sıfırı olmadığı $T_1 \in [T - 1, T]$ ve $T_2 \in [2T, 2T + 1]$ yükseklikleriyle @eq:anrh-littlewood eşitliğini alın. $\beta_\rho \ge \sigma$ olan bir sıfırın sol tarafa katkısı en az $\frac{2\pi}{\log T}$'dir. Demek ki bloktaki sıfırların sayısı en çok $\frac{\log T}{2\pi}$ çarpı sağ taraftır.
 
@@ -70,7 +70,7 @@ Demek ki sabit tutulan bir $\sigma > \frac12$ için hemen hemen bütün sıfırl
 
 ## Daha iyi üsler
 
-Bir yoğunluk kestirimini $N(\sigma, T) = O_\varepsilon(T^{A(\sigma)(1 - \sigma) + \varepsilon})$ biçiminde yazarız. Carlson'da $A = 4\sigma$'dır. Aşağıdaki sınırlar ispatsız ifade edilmiştir. Ortadaki dört sütun $A(\sigma)(1 - \sigma)$ üssünü gösterir.
+Bir yoğunluk kestirimini $N(\sigma, T) = O_\varepsilon(T^{A(\sigma)(1 - \sigma) + \varepsilon})$ biçiminde yazarız. Carlson'da $A = 4\sigma$'dır. Ingham'ın, Huxley'nin ve Guth ile Maynard'ın sınırları ispatsız ifade edilmiştir. Ortadaki dört sütun $A(\sigma)(1 - \sigma)$ üssünü gösterir.
 
 | Yıl | $A(\sigma)$ | $\sigma = 0.6$ | $0.7$ | $0.8$ | $0.9$ | Kaynak |
 | --- | --- | --- | --- | --- | --- | --- |

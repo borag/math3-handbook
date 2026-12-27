@@ -1,7 +1,7 @@
 ---
 title: "Gevşek demetler ve yapıştırma"
 source: content/A10-homological-algebra/04-derived-functors/07-drvf-flasque.md
-source_hash: "188d8d55"
+source_hash: "c2f7e69e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $H^i(X, \mathcal{F})$'yi hesaplamak için, görür görmez tanıyabileceğimiz a
 
 ::: definition def:drvf-flasque (Gevşek demet)
 Her $U \subseteq X$ açık kümesi için $\mathcal{F}(X) \to \mathcal{F}(U)$ kısıtlaması örten ise $X$ üzerindeki $\mathcal{F}$ demetine **gevşek demet** (flasque sheaf) denir.
+:::
+
+::: lean def:drvf-flasque
 :::
 
 $\mathcal{F}$ gevşek ise her $U$ açık kümesi için $\mathcal{F}|_U$ da öyledir: $V \subseteq U$ üzerindeki bir kesit $X$'e, dolayısıyla $U$'ya genişler. Her demet gevşek bir demetin içindedir. $\prod_{x \in X} x_\ast\mathcal{F}_x$ demetinin $U$ üzerindeki kesitleri $\prod_{x \in U} \mathcal{F}_x$'tir ve $U$ üzerindeki bir kesit $0$ ile genişler. Filizler $\mathcal{F}$'den bu demetin içine bir mono verir. Demek ki her demetin gevşek bir çözülümü, yani @thm:drvf-acyclic teoremindeki gibi, terimleri gevşek demetler olan bir çözülümü vardır. İngilizce ad olan “flasque”, “gevşek” anlamına gelen Fransızca sözcüktür.
@@ -30,6 +33,9 @@ $0 \to \mathcal{F} \to \mathcal{G} \xrightarrow{p} \mathcal{H} \to 0$, $X$ üzer
 *Madde 2.* $\mathcal{G}(X) \to \mathcal{G}(U) \to \mathcal{H}(U)$ bileşkesi, madde 1 gereğince örtendir. $\mathcal{H}(X)$ üzerinden çarpanlara ayrılır, dolayısıyla $\mathcal{H}(X) \to \mathcal{H}(U)$ örtendir.
 
 *Madde 3.* $\mathcal{I}$ injektif olsun ve $u\colon \mathcal{I} \to \mathcal{P}$ gevşek bir demetin içine bir mono olsun. $\mathcal{I}$ injektif olduğundan $ru = 1$ olan bir $r\colon \mathcal{P} \to \mathcal{I}$ vardır. $s \in \mathcal{I}(U)$ için $u(s)$'yi bir $t \in \mathcal{P}(X)$'e genişletin. O zaman $r(t)|_U = r(u(s)) = s$ olur.
+:::
+
+::: lean lem:drvf-flasque-sequence
 :::
 
 ::: figure fig:drvf-flasque {fig=a10-drvf-flasque width=0.95}
@@ -59,6 +65,9 @@ $$ \cdots \to H^i(X, \mathcal{F}) \to H^i(U, \mathcal{F}) \oplus H^i(V, \mathcal
 $\mathcal{F} \to \mathcal{G}$ gevşek bir çözülüm olsun. $s \mapsto (s|_U, s|_V)$ ve $(s, t) \mapsto s|_{U \cap V} - t|_{U \cap V}$ dönüşümleriyle alınan
 $$ 0 \to \mathcal{G}^n(X) \to \mathcal{G}^n(U) \oplus \mathcal{G}^n(V) \to \mathcal{G}^n(U \cap V) \to 0 , $$
 dizileri tamdır. İlk iki yerde bu, $U$ ve $V$ ile örtü için demet koşuludur. Son yerde ise $\mathcal{G}^n$ gevşek olduğundan her kesit $U$'ya genişler. Demek ki komplekslerin bir kısa tam dizisini elde ederiz. @thm:drvf-flasque gereğince bunun uzun tam dizisi iddiadır.
+:::
+
+::: lean thm:drvf-mayer-vietoris
 :::
 
 Bu, **demetler için Mayer-Vietoris dizisi**dir (Mayer-Vietoris sequence for sheaves).

@@ -1,7 +1,7 @@
 ---
 title: Matris grupları
 source: content/G4-manifolds/12-lie-groups/02-lgp-matrix-groups.md
-source_hash: "9f2ac0ef"
+source_hash: "569b13cf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $H$, aynı zamanda gömülü bir altmanifold olan, bir $G$ Lie grubunun alt grub
 
 ::: definition def:lgp-matrix-lie-group (Matris Lie grubu)
 $\mathrm{GL}_n(\mathbb{R})$'nin hem kapalı bir alt kümesi hem de gömülü bir altmanifoldu olan bir alt grubuna **matris Lie grubu** (matrix Lie group) denir.
+:::
+
+::: lean def:lgp-matrix-lie-group
 :::
 
 @sec:lgp-closed-subgroups kısmında görüleceği gibi ikinci koşul birinciden çıkar: $\mathrm{GL}_n(\mathbb{R})$'nin her kapalı alt grubu bir altmanifolddur. Karmaşık bir $A + iB$ matrisi, $\mathbb{C}^n = \mathbb{R}^{2n}$ üzerinde $\begin{pmatrix} A & -B \\ B & A \end{pmatrix}$ gerçek matrisi olarak etki eder. Bu, $\mathrm{GL}_n(\mathbb{C})$'yi $\mathrm{GL}_{2n}(\mathbb{R})$ içine kapalı bir alt grup olarak yerleştirir. Bu yüzden karmaşık matris grupları da matris Lie grubu sayılır.
@@ -68,6 +71,9 @@ $G$ bağlantılı bir Lie grubu ve $U$, $e$'yi içeren açık bir küme olsun. O
 
 ::: proof
 $H$ bu çarpımların kümesi olsun. Bu, $G$'nin bir alt grubudur. $h \in H$ için $hU$ açık kümesi $H$ içindedir, bu yüzden $H$ açıktır. Her $gH$ yan kümesi de açıktır, çünkü $L_g$ difeomorfizması altında $H$'nin görüntüsüdür. $H$'nin tümleyeni yan kümelerin birleşimidir, bu yüzden açıktır ve $H$ kapalıdır. $G$ bağlantılı ve $H \ne \emptyset$ olduğundan $H = G$.
+:::
+
+::: lean lem:lgp-generated
 :::
 
 ## Lorentz grubu ve hiperboloit

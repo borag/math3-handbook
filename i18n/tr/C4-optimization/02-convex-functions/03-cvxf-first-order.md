@@ -1,7 +1,7 @@
 ---
 title: Türevlenebilir dışbükey fonksiyonlar
 source: content/C4-optimization/02-convex-functions/03-cvxf-first-order.md
-source_hash: "07ee8a74"
+source_hash: "a0f8ff19"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ $\langle F(x) - F(y), x - y \rangle \ge 0$ koşulunu sağlayan bir $F \colon C \
 
 ## İkinci mertebeden test
 
-::: proposition prop:cvxf-hessian-test (Hesse matrisi testi)
+::: proposition prop:cvxf-hessian-test (Hesse matrisi testi) {lean="none: Mathlib has the second derivative test for convexity only for functions of one real variable"}
 $f$, $C$ üzerinde $C^2$ sınıfından olsun.
 
 1. $f$ fonksiyonu ancak ve ancak her $x \in C$ için $\nabla^2 f(x)$ pozitif yarı tanımlıysa dışbükeydir.

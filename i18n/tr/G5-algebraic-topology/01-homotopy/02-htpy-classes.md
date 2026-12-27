@@ -1,7 +1,7 @@
 ---
 title: Homotopi sınıfları
 source: content/G5-algebraic-topology/01-homotopy/02-htpy-classes.md
-source_hash: "8d76d5c9"
+source_hash: "891c6170"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Sabit bir dönüşüme homotop olan bir $f \colon X \to Y$ dönüşümüne **sı
 
 Dışbükey ya da yıldız biçimli bir kümeye giden her dönüşüm sıfıra homotoptur. Örten olmayan her $f \colon X \to S^n$ dönüşümü de sıfıra homotoptur. $f$'nin görüntüsü $p$ noktasını içermiyorsa $f$, $S^n \setminus \{ p \}$ kümesine gider. Bu küme, bir dönmeden sonra @prop:tcpt-sphere ispatındaki stereografik izdüşümle $\mathbb{R}^n$'ye homeomorftur ve $\mathbb{R}^n$'de homotopiyi doğru parçası verir. Küreden çıkan dönüşümler için genişletmeyle bir test vardır.
 
-::: proposition prop:htpy-nullhomotopic-extends (Kürelerin sıfıra homotop dönüşümleri)
+::: proposition prop:htpy-nullhomotopic-extends (Kürelerin sıfıra homotop dönüşümleri) {lean="none: the proof needs the disc as the cone on the sphere, which Mathlib does not have"}
 $f \colon S^n \to Y$ dönüşümü, ancak ve ancak bir $F \colon D^{n+1} \to Y$ dönüşümüne genişliyorsa sıfıra homotoptur.
 :::
 

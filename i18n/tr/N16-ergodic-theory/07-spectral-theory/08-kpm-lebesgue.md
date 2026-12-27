@@ -1,12 +1,12 @@
 ---
 title: "Lebesgue spektrumu"
 source: content/N16-ergodic-theory/07-spectral-theory/08-kpm-lebesgue.md
-source_hash: "2ac7eeb1"
+source_hash: "c76200a5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Öbür uçta, operatörü fonksiyonları ortogonal fonksiyonlara götüren sistemler vardır. $L^2_0(\mu) = \{ f \in L^2(\mu) : \int f \, d\mu = 0 \}$ olsun.
+Öbür uçta, operatörü uygun bir tabanın her fonksiyonunu ona ortogonal olan bir fonksiyona götüren sistemler vardır. $L^2_0(\mu) = \{ f \in L^2(\mu) : \int f \, d\mu = 0 \}$ olsun.
 
 ::: definition def:kpm-lebesgue (Sayılabilir Lebesgue spektrumu)
 $L^2_0(\mu)$ içinde, $n \in \mathbb{Z}$ ve $j \ge 1$ için $U^n f_j$ fonksiyonları $L^2_0(\mu)$'nün bir ortonormal tabanını oluşturacak biçimde sonsuz sayıda $f_1, f_2, \dots$ fonksiyonu varsa, tersinir bir sistemin **sayılabilir Lebesgue spektrumu** (countable Lebesgue spectrum) vardır.

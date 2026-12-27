@@ -1,7 +1,7 @@
 ---
 title: Birimin ayrışımının kullanımları
 source: content/G4-manifolds/04-partitions-whitney/03-pou-uses.md
-source_hash: "99a5ce79"
+source_hash: "45bff0ac"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $M$ pürüzsüz bir manifold, $A \subseteq M$ kapalı ve $U \supseteq A$ açık 
 
 ::: proof
 $U$ ve $M \setminus A$ açık kümeleri $M$'yi örter. @thm:pou-partition-exists ile bu örtüye bağlı pürüzsüz bir birimin ayrışımı $(\psi_U, \psi_0)$ alın ve $\psi = \psi_U$ olsun. O zaman $\operatorname{supp} \psi \subseteq U$ olur. $A$ üzerinde $\psi_0 = 0$'dır, çünkü $\operatorname{supp} \psi_0 \subseteq M \setminus A$. Bu yüzden $\psi = 1 - \psi_0 = 1$ olur. İkinci iddia için $U = M \setminus B$ alın.
+:::
+
+::: lean prop:pou-cutoff
 :::
 
 Bu, G1'deki Urysohn lemmasının pürüzsüz biçimidir. Mathlib'de bu `exists_contMDiffMap_zero_one_of_isClosed` adıyla bulunur (@exr:pou-lean).
@@ -40,6 +43,9 @@ $A$ kümesi kapalı olmalıdır. Kapalı olmayan $A = (0, \infty) \subseteq \mat
 
 ::: definition def:pou-exhaustion (Tüketme fonksiyonu)
 Sürekli bir $f \colon M \to \mathbb{R}$ fonksiyonunun her $f^{-1}\big( (-\infty, c] \big)$, $c \in \mathbb{R}$, alt seviye kümesi kompakt ise, $f$ fonksiyonuna **tüketme fonksiyonu** (exhaustion function) denir.
+:::
+
+::: lean def:pou-exhaustion
 :::
 
 Kompakt bir manifold üzerinde her sürekli fonksiyon bir tüketme fonksiyonudur. $\mathbb{R}^n$ üzerinde $f(\mathbf{x}) = \lVert \mathbf{x} \rVert^2$ bir tüketme fonksiyonudur ve alt seviye kümeleri kapalı yuvarlardır. $(0, 1)$ açık aralığında $f(x) = 1/x + 1/(1 - x)$ bir tüketme fonksiyonudur: iki uçta da sonsuza ıraksar. Bir tüketme fonksiyonu, $M$ içinde uzaklarda büyüktür. $M$ üzerinde bir uzaklık olmadan, bir noktanın sabit bir kompakt kümeden ne kadar uzak olduğunu ölçer.
@@ -72,6 +78,9 @@ $$ f = \sum_{j \ge 1} \frac{b_j}{2^j (1 + c_j)} . $$
 Her $\alpha$ çoklu indisi için terimlerin $\partial^\alpha$ kısmi türevlerinin serisi, $j = \lvert \alpha \rvert$ teriminden itibaren $\sum 2^{-j}$ ile sınırlanır. Bu yüzden düzgün yakınsar. @thm:uniform-limit-derivative teoremi her seferinde bir değişkene uygulanınca $f$ pürüzsüz olur ve türevleri, terimlerin türevlerinin toplamıdır. $f$ fonksiyonu, $B_j$ kümelerinin birleşimi olan $W$ üzerinde pozitif, $W$ dışında $0$'dır. Ayrıca $f \le \sum 2^{-j} \le 1$ olur.
 
 Şimdi $M$ bir manifold olsun. $M$'nin $(U_i, \varphi_i)$ harita tanım kümeleriyle açık bir örtüsünü ve ona bağlı pürüzsüz bir birimin ayrışımı $(\psi_i)$'yi alın. $\varphi_i(U_i \setminus A)$ kümesi $\mathbb{R}^n$ içinde açıktır. Bu yüzden ilk adım, bu küme üzerinde pozitif ve dışında $0$ olan pürüzsüz bir $f_i \colon \mathbb{R}^n \to [0, 1]$ verir. $f = \sum_i \psi_i \, (f_i \circ \varphi_i)$ olsun; her terim $U_i$ dışında $0$ alınır. Bu fonksiyon pürüzsüzdür ve değerleri $[0, 1]$ içindedir. $p \in A$ ise her terim $p$'de sıfır olur. $p \notin A$ ise bir $\psi_i(p) > 0$ vardır, dolayısıyla $p \in U_i \setminus A$ ve $f_i(\varphi_i(p)) > 0$ olur. Böylece $f(p) > 0$ bulunur.
+:::
+
+::: lean prop:pou-zero-set
 :::
 
 Demek ki bir manifold üzerinde kapalı kümeler ile pürüzsüz fonksiyonların sıfır kümeleri aynı kümelerdir. Analitik fonksiyonların sıfır kümeleri çok daha özeldir: $\mathbb{R}$ üzerinde ya ayrıktır ya da $\mathbb{R}$'nin tamamıdır.

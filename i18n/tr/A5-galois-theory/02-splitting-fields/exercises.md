@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A5-galois-theory/02-splitting-fields/exercises.md
-source_hash: "bb3650d7"
+source_hash: "bd574225"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -65,6 +65,9 @@ example (K L : Type*) [Field K] [Field L] [Algebra K L] [FiniteDimensional K L] 
 ```
 
 Bu, bir parçalanma cismi için bu bölümün hangi sonucunu verir?
+:::
+
+::: lean exr:splf-lean-algebraic
 :::
 
 ::: exercise exr:splf-extension-count {level=3}

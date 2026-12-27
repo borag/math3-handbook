@@ -1,7 +1,7 @@
 ---
 title: "İz unutmaz"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/01-chor-opening.md
-source_hash: "85198de6"
+source_hash: "26bcd2c9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Demek ki denk temsillerin izleri aynıdır. Bunun karşıtı bu bölümün sorus
 
 ::: definition def:chor-character (Karakter)
 Bir $\rho: G \to \mathrm{GL}(V)$ temsili verilsin. $\chi_\rho(g) = \operatorname{tr}\rho(g)$ olan $\chi_\rho: G \to \mathbb{C}$ fonksiyonuna **temsilin karakteri** (character of a representation) denir. $\chi_V$ de yazarız. $\chi_\rho$'nun derecesi, $\rho$'nun derecesidir. İndirgenemez bir temsilin karakterine **indirgenemez karakter** (irreducible character) denir ve $\operatorname{Irr}(G)$, $G$'nin indirgenemez karakterlerinin kümesidir.
+:::
+
+::: lean def:chor-character
 :::
 
 $f: V \to W$, $\rho$'dan $\sigma$'ya bir denklik ise $\sigma(g) = f\rho(g)f^{-1}$ olur ve yukarıdaki hesap $\chi_\sigma = \chi_\rho$ verir. Bir karakter genel olarak bir homomorfizma değildir, çünkü bir çarpımın izi izlerin çarpımı değildir.
@@ -55,6 +58,9 @@ $\chi$, derecesi $n$ olan bir $\rho: G \to \mathrm{GL}(V)$ temsilinin karakteri 
 2. $\rho(g)^m = \rho(g^m) = I$ olduğundan $\rho(g)$'nin minimal polinomu $x^m - 1$'i böler. Bu polinomun $m$ farklı kökü, $e^{2\pi ik/m}$, vardır; bu yüzden A2, @thm:minp-diagonalizable gereğince $\rho(g)$ köşegenleştirilebilir ve her özdeğer $x^m - 1$'in bir köküdür. İz, özdeğerlerin toplamıdır.
 3. Özvektörlerden oluşan bir tabanda $\rho(g^{-1}) = \rho(g)^{-1}$, elemanları $\lambda_i^{-1}$ olan köşegen matristir. $|\lambda_i| = 1$ olduğundan $\lambda_i^{-1} = \overline{\lambda_i}$ olur ve toplam $\overline{\chi(g)}$'dir.
 4. Üçgen eşitsizliği $|\chi(g)| \le \sum |\lambda_i| = n$ verir. Ayrıca $|\chi(g)|^2 = \sum_{i,j} \lambda_i\overline{\lambda_j}$ olur ve $n^2$ terimin her birinin gerçek kısmı en çok $1$'dir; eşitlik yalnızca $\lambda_i = \lambda_j$ iken geçerlidir. Demek ki $|\chi(g)| = n$ ancak ve ancak bütün $\lambda_i$'ler tek bir $\lambda$'ya eşit ise geçerlidir. O zaman köşegenleştirilebilir $\rho(g)$ dönüşümünün tek özdeğeri $\lambda$'dır, dolayısıyla $\rho(g)$, $\lambda I$'dır. Tersine, $c^m = 1$ olmak üzere $\rho(g) = cI$ ise $|\chi(g)| = n|c| = n$ olur.
+:::
+
+::: lean prop:chor-basic
 :::
 
 Demek ki bir karakter, eşlenik sınıfları üzerinde bir fonksiyondur ve değerleri birim köklerinin toplamlarıdır. @fig:chor-eigenvalues, $S_4$'ün standart temsili için 2. maddeyi gösterir. Uzunluğu $\ell$ olan bir devir, kendi $\ell$ koordinatına $1, \zeta, \dots, \zeta^{\ell - 1}$ özdeğerleriyle etki eder; burada $\zeta = e^{2\pi i/\ell}$. Demek ki bir permütasyonun $\mathbb{C}^4$ üzerindeki özdeğerleri bütün devirlerinin birim kökleridir; $V_0$ üzerindekiler ise bir $1$ özdeğeri çıkarılmış aynı listedir. $(1\ 2\ 3\ 4)$ için geriye $i, -1, -i$ kalır ve toplamları $-1$'dir.

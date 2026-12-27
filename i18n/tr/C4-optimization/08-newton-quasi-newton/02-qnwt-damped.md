@@ -1,7 +1,7 @@
 ---
 title: Sönümlü Newton yöntemi ve Newton azalması
 source: content/C4-optimization/08-newton-quasi-newton/02-qnwt-damped.md
-source_hash: "763dbeb7"
+source_hash: "8214a785"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $$ \lambda(x) = \big( \nabla f(x)^{\mathsf T} \nabla^2 f(x)^{-1} \nabla f(x) \bi
 
 $p$ Newton adımı olmak üzere $\lambda(x)^2 = -\nabla f(x)^{\mathsf T} p = p^{\mathsf T} \nabla^2 f(x) p$ olur. Yani $\lambda(x)$, Newton adımının Hesse matrisinin verdiği $(v^{\mathsf T} \nabla^2 f(x) v)^{1/2}$ normundaki uzunluğudur. Afin değişmezdir: $g(y) = f(Ay + b)$ için @prop:qnwt-affine-invariance ispatındaki formüller $\lambda_g(y) = \lambda_f(Ay + b)$ sonucunu verir (@exr:qnwt-affine-decrement).
 
-::: proposition prop:qnwt-decrement-bound (Azalma, optimal değere kalan farkı ölçer)
+::: proposition prop:qnwt-decrement-bound (Azalma, optimal değere kalan farkı ölçer) {lean="none: the second part needs Hessian bounds for functions of several variables, which Mathlib does not have"}
 $\nabla^2 f(x)$ pozitif tanımlı olsun.
 
 1. $x$ noktasındaki @eq:qnwt-model modeli en küçük değer olarak $f(x) - \frac12 \lambda(x)^2$ değerini alır.
@@ -48,7 +48,7 @@ Birinci madde, $\frac12 \lambda(x)^2$ değerinin modelin öngördüğü azalma o
 
 $\nabla f(x)^{\mathsf T} p = -\lambda(x)^2$ olduğundan, Newton adımı boyunca Armijo koşulu @eq:gdes-armijo $f(x + tp) \le f(x) - \alpha t \lambda(x)^2$ biçimini alır. Geri izleme önce $t = 1$ değerini dener, bu yüzden yöntem, tam Newton adımı $f$'yi yeterince düşürdüğü her durumda o adımı atar.
 
-::: algorithm alg:qnwt-damped-newton (Sönümlü Newton yöntemi)
+::: algorithm alg:qnwt-damped-newton (Sönümlü Newton yöntemi) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Girdi: $f$, gradyanı ve Hesse matrisi, bir başlangıç noktası $x_0$, $\alpha \in (0, \frac12)$ ve $\beta \in (0, 1)$ sabitleri, bir tolerans $\varepsilon > 0$ ve bir adım sayısı $n$.
 1. $x = x_0$ olsun
 2. $k = 0, 1, \dots, n - 1$ için:
@@ -83,7 +83,7 @@ Rosenbrock fonksiyonunda $(-1.2, 1)$ noktasından, $\alpha = 10^{-4}$ ve $\beta 
 
 Boyd ve Vandenberghe'nin yakınsama teorisi [@boyd2004, Kısım 9.5.3] bir çalıştırmayı iki aşamaya böler. Gradyan büyükken her adım $f$'yi en az sabit bir miktar düşürür. Gradyan küçüldüğünde tam adım kabul edilir ve yakınsama karesel olur.
 
-::: theorem thm:qnwt-damped (Sönümlü Newton yönteminin iki aşaması)
+::: theorem thm:qnwt-damped (Sönümlü Newton yönteminin iki aşaması) {lean="none: Mathlib has no convergence results for the damped Newton method"}
 $f \colon \mathbb{R}^n \to \mathbb{R}$ fonksiyonu $C^2$ sınıfından olsun ve $0 < \mu \le M$ ile $L > 0$ sabitleri, her $x, y \in \mathbb{R}^n$ için şu koşulları sağlasın:
 $$ \mu I \preceq \nabla^2 f(x) \preceq M I , \qquad \lVert \nabla^2 f(x) - \nabla^2 f(y) \rVert \le L \lVert x - y \rVert . $$
 @alg:qnwt-damped-newton adımlarını, durma testi olmadan, $\alpha \in (0, \frac12)$ ve $\beta \in (0, 1)$ ile çalıştırın ve şunları tanımlayın:

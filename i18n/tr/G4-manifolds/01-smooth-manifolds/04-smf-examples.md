@@ -1,7 +1,7 @@
 ---
 title: İlk örnekler
 source: content/G4-manifolds/01-smooth-manifolds/04-smf-examples.md
-source_hash: "4f208b58"
+source_hash: "26f73e1b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $M$ pürüzsüz bir $n$-manifold ve $W \subseteq M$ bir açık küme olsun. $M$'
 
 ::: proof
 $W$, $M$'nin bir alt uzayı olarak Hausdorff ve ikinci sayılabilirdir. $U \cap W$ kümesi $U$ içinde açıktır, bu yüzden $\varphi(U \cap W)$ kümesi $\mathbb{R}^n$ içinde açıktır ve $\varphi$ kısıtlandığında $U \cap W$'yi onun üzerine bir homeomorfizma ile götürür. Bu tanım kümeleri $W$'yi örter. İki kısıtlanmış haritanın geçiş dönüşümü, $M$'nin bir geçiş dönüşümünün bir açık kümeye kısıtlamasıdır, dolayısıyla pürüzsüzdür.
+:::
+
+::: lean prop:smf-open-subset
 :::
 
 Böylece $\mathbb{R}^n$'nin her açık kümesi pürüzsüz bir manifolddur. $S^2$'nin her açık kümesi de öyledir, örneğin kutupları çıkarılmış $S^2$.
@@ -58,6 +61,9 @@ $$ \big( U_1 \times \dots \times U_k, \ \varphi_1 \times \dots \times \varphi_k 
 Hausdorff uzayların sonlu çarpımı Hausdorff'tur. İkinci sayılabilir uzayların sonlu çarpımı da ikinci sayılabilirdir: sayılabilir tabanların kümelerinin çarpımları sayılabilir bir taban oluşturur. $\varphi_i \colon U_i \to \varphi_i(U_i)$ homeomorfizmalarının çarpımı, $U_1 \times \dots \times U_k$ açık kümesini $\mathbb{R}^{n_1 + \dots + n_k}$'nin $\varphi_1(U_1) \times \dots \times \varphi_k(U_k)$ açık kümesi üzerine götüren bir homeomorfizmadır. Bu tanım kümeleri çarpımı örter. İki çarpım haritasının geçiş dönüşümü şudur:
 $$ (\psi_1 \times \dots \times \psi_k) \circ (\varphi_1 \times \dots \times \varphi_k)^{-1} = (\psi_1 \circ \varphi_1^{-1}) \times \dots \times (\psi_k \circ \varphi_k^{-1}) , $$
 ve bileşenleri ayrı değişken gruplarının pürüzsüz fonksiyonları olan bir dönüşüm pürüzsüzdür.
+:::
+
+::: lean prop:smf-product
 :::
 
 $S^1$ çemberinin, $n = 1$ için @sec:smf-charts içindeki iki stereografik haritası vardır. Açı haritaları da vardır. $\theta \mapsto (\cos\theta, \sin\theta)$ dönüşümü, $(0, 2\pi)$ aralığından $S^1 \setminus \{ (1, 0) \}$ üzerine ve $(-\pi, \pi)$ aralığından $S^1 \setminus \{ (-1, 0) \}$ üzerine bir homeomorfizmadır. Bunların tersleri olan $\alpha_0$ ve $\alpha_\pi$ birer haritadır. Üst yarım çemberde $\alpha_\pi \circ \alpha_0^{-1}$ geçiş dönüşümü $\theta \mapsto \theta$'dır, alt yarım çemberde ise $\theta \mapsto \theta - 2\pi$'dir. Dolayısıyla pürüzsüzdür ve aynı biçimde tersi de pürüzsüzdür. Açı haritalarının stereografik haritalarla uyumlu olduğu @exr:smf-circle-charts alıştırmasında gösterilir. Böylece dördü de $S^1$ üzerindeki tek bir pürüzsüz yapıda yer alır.

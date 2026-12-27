@@ -1,7 +1,7 @@
 ---
 title: "Hesaplamalar"
 source: content/G5-algebraic-topology/09-cohomology/06-coh-computations.md
-source_hash: "12f18cd4"
+source_hash: "e3c0d887"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bu kısım projektif uzayların, Klein şişesinin, mercek uzaylarının ve homo
 
 ## Gerçek projektif uzaylar
 
-::: proposition prop:coh-rpn (Gerçek projektif uzayların kohomolojisi)
+::: proposition prop:coh-rpn (Gerçek projektif uzayların kohomolojisi) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $n \ge 1$ olsun. Tam sayı katsayılarıyla
 $$ H^k(\mathbb{R}P^n) \cong \begin{cases} \mathbb{Z} & k = 0, \text{ ya da } k = n \text{ tek} , \\ \mathbb{Z}/2 & k \text{ çift}, \ 0 < k \le n , \\ 0 & \text{öteki durumlarda} . \end{cases} $$ {#eq:coh-rpn}
 Katsayılar $\mathbb{Z}/2$'de iken $0 \le k \le n$ için $H^k(\mathbb{R}P^n; \mathbb{Z}/2) \cong \mathbb{Z}/2$'dir ve $k > n$ için gruplar $0$'dır.
@@ -52,7 +52,7 @@ Homoloji $\mathbb{Z}, \mathbb{Z}/m, 0, \mathbb{Z}$'dir ve @eq:coh-uct-z aynı gr
 
 ## Homoloji serbest olduğunda
 
-::: proposition prop:coh-free-case (Homolojisi serbest olan uzaylar)
+::: proposition prop:coh-free-case (Homolojisi serbest olan uzaylar) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $X$, her $H_n(X)$ grubu serbest ve rankı sonlu bir $b_n$ sayısı olan bir uzay olsun. O zaman her $G$ değişmeli grubu ve her $n$ için şu geçerlidir:
 $$ H^n(X; G) \cong \operatorname{Hom}(H_n(X), G) \cong G^{b_n} . $$
 $z_1, \dots, z_{b_n}$, sınıfları $H_n(X)$'in bir tabanını oluşturan çevrimler ise, $i = j$ için $\varphi_j(z_i) = 1$, öteki durumlarda $0$ olan $\varphi_1, \dots, \varphi_{b_n}$ koçevrimleri vardır. Bunların sınıfları $H^n(X)$'in bir tabanını oluşturur.

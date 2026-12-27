@@ -1,7 +1,7 @@
 ---
 title: Projektif modüller
 source: content/A6-modules/03-projective-modules/02-proj-lifting.md
-source_hash: "63d2e604"
+source_hash: "c3cdea63"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:proj-projective (Projektif modül)
 Bir $P$ sol $R$-modülü için, sol $R$-modüllerinin her örten $p: M \to N$ homomorfizması ve her $f: P \to N$ homomorfizması için $pg = f$ olacak biçimde bir $g: P \to M$ homomorfizması varsa $P$'ye **projektif modül** (projective module) denir.
+:::
+
+::: lean def:proj-projective
 :::
 
 @lem:proj-free-lift gereğince her serbest modül projektiftir. Kaldırma genel olarak tek değildir ve tanım yalnızca bir tanesini ister. Projektif olmayan bir modül için bir örten dönüşüm ve kaldırması olmayan bir dönüşüm gerekir. $\mathbb{Z}$ üzerinde $\mathbb{Z}/2$ modülü böyle bir modüldür (@fig:proj-opening içindeki resim): $\mathbb{Z}/2$ modülünün birim dönüşümünün $\mathbb{Z} \to \mathbb{Z}/2$ üzerinden bir kaldırması, $g(1) \neq 0$ olan bir $g: \mathbb{Z}/2 \to \mathbb{Z}$ homomorfizması olurdu, ama $2g(1) = g(0) = 0$ eşitliği $g(1) = 0$ olmasını zorunlu kılar.
@@ -37,6 +40,9 @@ Madde 3'ten madde 1 çıkar. $i: P \to F$ ve $\pi: F \to P$, toplamın içine g�
 Madde 3 ve madde 4, @thm:lmod-summands-idempotents gereğince denktir. $F = P \oplus Q$ ayrışımı, $Q$ boyunca $P$ üzerine izdüşüm olan ve $eF = P$ sağlayan bir idempotent $e$ verir. Bir $e$ idempotenti ise $F = eF \oplus (1 - e)F$ verir.
 :::
 
+::: lean thm:proj-equivalent
+:::
+
 Her biçimin bir kullanımı vardır. Birincisi tanımdır ve bir dönüşüm verildiğinde kontrol edilecek olan odur. İkincisi, bir projektif modül üzerine örten dönüşümün her zaman bir kesiti olduğunu söyler. Üçüncüsü örnekler verir. Dördüncüsü, sonlu üreteçli bir projektif modülü $e^2 = e$ olan bir $e$ kare matrisine dönüştürür ve @sec:proj-idempotents bununla hesap yapar.
 
 İkinci biçim, @sec:proj-free kısmının sonunu da açıklar. $0 \to 2\mathbb{Z} \to \mathbb{Z} \to \mathbb{Z}/2 \to 0$ dizisi parçalanmaz, dolayısıyla $\mathbb{Z}/2$, $\mathbb{Z}$ üzerinde projektif değildir. $S = M_2(k)$ üzerinde $0 \to Se_{22} \to S \to k^2 \to 0$ dizisi parçalanır ve @sec:proj-examples içinde $k^2$ sütun modülünün projektif olduğu görülür.
@@ -55,6 +61,9 @@ Sol $R$-modüllerinin $P = \bigoplus_{i \in I} P_i$ direkt toplamı, ancak ve an
 Her $P_i$ projektif olsun. $p: M \to N$ örten ve $f: P \to N$ olsun. Her $i$ için $f$ dönüşümünün $P_i$ üzerindeki kısıtlaması $f_i$, $pg_i = f_i$ olan bir $g_i: P_i \to M$ dönüşümüne kaldırılır. Bir direkt toplamdan çıkan homomorfizma, toplam terimlerinden çıkan herhangi bir homomorfizma ailesiyle verilir, dolayısıyla her $P_i$ üzerinde $g_i$ ile örtüşen bir $g: P \to M$ vardır. O zaman $pg$ ve $f$ her $P_i$ üzerinde aynıdır, yani $pg = f$ olur.
 
 Tersine, $P$ projektif olsun ve $j$ sabit olsun. Biçim 3 gereğince $F$ serbest olmak üzere $P \oplus Q = F$ yazılır. O zaman $P_j \oplus \bigl(\bigoplus_{i \neq j} P_i \oplus Q\bigr) = F$ olur, dolayısıyla $P_j$, $F$ modülünün bir direkt toplam terimidir ve biçim 3 gereğince projektiftir.
+:::
+
+::: lean prop:proj-direct-sum
 :::
 
 Özel olarak, projektif bir modülün direkt toplam terimi projektiftir ve $P$ ile $Q$ projektifse $P \oplus Q$ projektiftir. $I$ indis kümesi sonsuz olabilir. Sonlu üreteçli olmayan bir projektif modül, sonsuz rankı olan bir serbest modülün toplam terimidir.

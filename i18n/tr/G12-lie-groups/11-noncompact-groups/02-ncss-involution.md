@@ -1,7 +1,7 @@
 ---
 title: "Cartan involüsyonları"
 source: content/G12-lie-groups/11-noncompact-groups/02-ncss-involution.md
-source_hash: "6d71e4c0"
+source_hash: "3ac210f5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Gerçek bir matris, çarpık simetrik bir kısımla simetrik bir kısmın toplam
 $\mathfrak{g}$'nin, $\theta^2 = 1$ olan ve
 $$ \kappa_\theta(X, Y) = -\kappa(X, \theta Y) $$ {#eq:ncss-kappa-theta}
 simetrik formunu pozitif tanımlı yapan bir $\theta$ otomorfizmasına $\mathfrak{g}$'nin bir **Cartan involüsyonu** (Cartan involution) denir. Özuzayları $\mathfrak{k} = \{X : \theta X = X\}$ ve $\mathfrak{p} = \{X : \theta X = -X\}$'tir.
+:::
+
+::: lean def:ncss-cartan-involution
 :::
 
 $\kappa_\theta$ formu simetriktir, çünkü otomorfizmalar $\kappa$'yı korur (@prop:kill-iso). Birim dönüşüm ancak ve ancak $\kappa$ negatif tanımlı ise bir Cartan involüsyonudur. O zaman $\mathfrak{p} = 0$'dır. @thm:lhaa-compact-algebra gereğince bu, kompakt bir Lie cebiri durumudur.

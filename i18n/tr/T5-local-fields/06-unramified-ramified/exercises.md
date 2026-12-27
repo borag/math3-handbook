@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/T5-local-fields/06-unramified-ramified/exercises.md
-source_hash: "314b48a4"
+source_hash: "59ee5131"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -88,6 +88,9 @@ $n = 2$ ve karakteristiği $0$ olan her $K$ yerel cismi için kütle formülün�
 
 ::: exercise exr:lunr-lean-cube-roots {level=2 lean=true}
 Lean'de $x^2 + x + 1$'in $\mathbb{Q}_2$ üzerinde indirgenemez olduğunu ispatlayın. O zaman kökler dallanmamış kuadratik genişlemeyi üretir.
+:::
+
+::: lean exr:lunr-lean-cube-roots
 :::
 
 ## Konuşalım

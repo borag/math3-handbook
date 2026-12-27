@@ -1,7 +1,7 @@
 ---
 title: "Hesaplamalar"
 source: content/G5-algebraic-topology/08-cellular-homology/04-cell-computations.md
-source_hash: "0b68e8bf"
+source_hash: "754fa7cf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Sözle söylersek, derecesi $1$ olan bir simetri yerel dereceyi kopyalar, derece
 
 @prop:cw-projective gereğince $\mathbb{R}P^n$'nin her $0 \le k \le n$ boyutunda bir $e_k$ hücresi vardır ve $e_k$'nin yapıştırma dönüşümü $\varphi \colon S^{k-1} \to \mathbb{R}P^{k-1}$ bölüm dönüşümüdür. Demek ki $0 \le k \le n$ için $C^{\mathrm{CW}}_k(\mathbb{R}P^n) = \mathbb{Z}$'dir ve her $d_k$ bir tam sayıyla çarpmadır.
 
-::: proposition prop:cell-rpn (Gerçek projektif uzaylar)
+::: proposition prop:cell-rpn (Gerçek projektif uzaylar) {lean="none: the statement uses the cellular chain complex, which this library has not defined yet"}
 $d_k \colon C^{\mathrm{CW}}_k(\mathbb{R}P^n) \to C^{\mathrm{CW}}_{k-1}(\mathbb{R}P^n)$ hücresel sınırı $\pm (1 + (-1)^k)$ ile, yani $k$ tek iken $0$ ile, $k$ çift iken $\pm 2$ ile çarpmadır. Demek ki
 $$ H_k(\mathbb{R}P^n) \cong \begin{cases} \mathbb{Z} & k = 0, \text{ ya da } k = n \text{ tek}, \\ \mathbb{Z}/2 & k \text{ tek}, \ 0 < k < n, \\ 0 & \text{öteki durumlarda}. \end{cases} $$
 :::
@@ -37,7 +37,7 @@ $\mathbb{R}P^n$'nin $k$-hücresinin yapıştırma dönüşümü, iki yarım kür
 
 Demek ki $\mathbb{R}P^5$'in homolojisi $\mathbb{Z}$, $\mathbb{Z}/2$, $0$, $\mathbb{Z}/2$, $0$, $\mathbb{Z}$, $\mathbb{R}P^4$'ünki ise $\mathbb{Z}$, $\mathbb{Z}/2$, $0$, $\mathbb{Z}/2$, $0$'dır. $H_n(\mathbb{R}P^n)$ üst grubu $n$ tek iken $\mathbb{Z}$, $n$ çift iken $0$'dır. Bölüm 11 bunu yönlendirilebilirlik olarak okur: $\mathbb{R}P^n$, ancak ve ancak $n$ tek sayı ise yönlendirilebilirdir.
 
-::: proposition prop:cell-cpn (Karmaşık projektif uzaylar)
+::: proposition prop:cell-cpn (Karmaşık projektif uzaylar) {lean="none: the statement uses the cellular chain complex, which this library has not defined yet"}
 $k = 0, 2, \ldots, 2n$ için $H_k(\mathbb{C}P^n) \cong \mathbb{Z}$ ve öteki bütün $k$'ler için $H_k(\mathbb{C}P^n) = 0$'dır.
 :::
 
@@ -72,7 +72,7 @@ ve $H_k(L)$, $k = 0$ ve $k = 2n - 1$ için $\mathbb{Z}$, $0 < k < 2n - 1$ olan $
 
 $w$, $E$ harfli bir çokgen kelimesi (@def:cw-polygon-word) ve $X_w$ onun yüzeyi olsun. @prop:cw-word-surface gereğince $X_w$, $V$ köşesi, $E$ ayrıtı ve bir $2$-hücresi olan bir CW kompleksidir. Bir $x$ harfi $w$'de iki kez aynı üsle geçiyorsa ona $w$'de *bükülmüş* deyin; böylece $w$, hiçbir harfi bükülmüş olmadığında yönlendirilebilirdir.
 
-::: proposition prop:cell-surfaces (Kapalı yüzeyler)
+::: proposition prop:cell-surfaces (Kapalı yüzeyler) {lean="none: the statement uses the cellular chain complex, which this library has not defined yet"}
 $w$, $E$ harfli ve $X_w$ yüzeyinin $V$ köşesi olan bir çokgen kelimesi ve $e$ $2$-hücre olsun.
 
 1. $d_2(e) = \sum \pm 2 x$'tir; toplam, $w$'nin bükülmüş $x$ harfleri üzerindendir ve işaret, $x$ harfi $x \ldots x$ olarak geçtiğinde $+$, $x^{-1} \ldots x^{-1}$ olarak geçtiğinde $-$'dir.

@@ -1,7 +1,7 @@
 ---
 title: Oyunlar, ulaştırma ve karmaşıklık
 source: content/C4-optimization/05-linear-programming/07-lpsx-applications.md
-source_hash: "2f7514c9"
+source_hash: "8010310f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ ve @prop:ldual-minimax-inequality öbür eşitsizliği verir.
 
 Bir oyunu simpleks yöntemiyle çözmek için önce bütün kazançlara bir $k$ sabiti ekleyin, öyle ki $P + k$ matrisinin elemanları $\ge 1$ olsun. Bu, değere $k$ ekler ve değer $\ge 1$ olur. Sonra $u = x / s$ dönüşümünü yapın: sütun oyuncusunun problemi “$\sum_j u_j$ ifadesini maksimize edin; kısıtlar: $(P + k) u \le \mathbf 1$, $u \ge 0$” olur ve $u = 0$ noktasındaki aylak taban olurludur. Optimumda $\sum_j u_j = 1 / s^*$, $x^* = s^* u$ ve $P$'nin değeri $s^* - k$ olur. Satır oyuncusunun stratejisi çarpanlardan gelir.
 
-::: algorithm alg:lpsx-game (Bir matris oyununu çözmek)
+::: algorithm alg:lpsx-game (Bir matris oyununu çözmek) {lean="none: the routine runs the simplex method, which has no Lean version in Mathlib"}
 Girdi: tam sayılardan oluşan $m \times n$ boyutlu bir $P$ matrisi.
 1. $P_{ij} + k \ge 1$ eşitsizliğini her $i, j$ için sağlayan bir $k$ seçin
 2. “$-\sum_j u_j$ ifadesini minimize edin; kısıtlar: $(P + k) u + w = \mathbf 1$, $u, w \ge 0$” problemini, $w$ tabanından başlayarak Bland kuralıyla @alg:lpsx-tableau ile çözün
@@ -96,7 +96,7 @@ Matris çarpık simetriktir, $P^{\mathsf T} = -P$, bu yüzden her $y$ için $\la
 
 ## Ulaştırma
 
-::: proposition prop:lpsx-transport-dual (Ulaştırma probleminin duali)
+::: proposition prop:lpsx-transport-dual (Ulaştırma probleminin duali) {lean="none: the optimality test needs the duality theorem, which Mathlib does not have"}
 @eq:lpsx-transport ulaştırma probleminin duali şudur:
 $$ \text{maksimize edin: } \ \sum_j d_j v_j - \sum_i s_i w_i \quad \text{kısıtlar:} \quad v_j - w_i \le c_{ij} \ \text{şu değerlerin her biri için: } i, j . $$ {#eq:lpsx-transport-dual}
 İkisi de olurlu olan bir $x$ planı ve $(v, w)$ fiyatları ancak ve ancak $x_{ij} > 0$ olan her güzergâhta $v_j - w_i = c_{ij}$ ise optimaldir.
@@ -120,7 +120,7 @@ Ulaştırma probleminin yararlı bir özelliği vardır: arzlar ve talepler tam 
 $$ \text{maksimize edin: } \sum_{j=1}^n 10^{n-j} x_j \quad \text{kısıtlar:} \quad 2 \sum_{j < i} 10^{i-j} x_j + x_i \le 100^{i-1} \ (i = 1, \dots, n) , \quad x \ge 0 . $$ {#eq:lpsx-klee-minty}
 $i$. kısıt $x_i \le 100^{i-1}$ verir. Bu yüzden $x_i = 0$ olan bir noktada $i$. kısıtın sol tarafı en çok $2 \sum_{j < i} 10^{i-j} \, 100^{j-1} < \frac29 \, 100^{i-1}$ olur ve $i$. kısıt ile $x_i \ge 0$ kısıtı hiçbir zaman birlikte aktif olmaz. Bir köşede $n$ aktif kısıt vardır, dolayısıyla her çiftten tek birini içerir. Tersine, her çiftten bir kısıt seçmenin $2^n$ yolunun her biri, ileri yerine koymayla bulunan bir köşe verir. Olurlu küme sıkıştırılmış bir küptür; ona **Klee-Minty küpü** (Klee-Minty cube) denir. Optimumu $x = (0, \dots, 0, 100^{n-1})$ noktasıdır ve değeri $100^{n-1}$'dir.
 
-::: proposition prop:lpsx-klee-minty (Klee-Minty küpü)
+::: proposition prop:lpsx-klee-minty (Klee-Minty küpü) {lean="none: the claim is about runs of the simplex method, which has no Lean version in Mathlib"}
 @eq:lpsx-klee-minty üzerinde, $x = 0$ köşesinden başlayarak Dantzig kuralıyla simpleks yöntemi $2^n - 1$ pivot yapar ve $2^n$ köşenin hepsini gezer.
 :::
 

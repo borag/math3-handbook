@@ -1,7 +1,7 @@
 ---
 title: "Sol Haar ölçüsü"
 source: content/G12-lie-groups/05-haar-measure/02-lhaa-existence.md
-source_hash: "d1a7bb4b"
+source_hash: "0dac4e95"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $g \in G$ ve $A \subseteq G$ için $gA = \{ ga : a \in A \}$ ve $Ag = \{ ag : a 
 
 ::: definition def:lhaa-left-haar (Sol ve sağ Haar ölçüsü)
 $G$ üzerinde bir **sol Haar ölçüsü** (left Haar measure), $G$ üzerinde, bütün $g \in G$ ve bütün $A$ Borel kümeleri için $\mu(gA) = \mu(A)$ olan bir $\mu \ne 0$ Radon ölçüsüdür. Bir sağ Haar ölçüsünde bunun yerine $\mu(Ag) = \mu(A)$ sağlanır.
+:::
+
+::: lean def:lhaa-left-haar
 :::
 
 Bu, N6'daki [[haar-measure|Haar ölçüsünün]] bir Lie grubu için olanıdır. Bir fonksiyon için bu, her $f \ge 0$ Borel fonksiyonu ve her $g \in G$ için $\int_G f(gx) \, d\mu(x) = \int_G f(x) \, d\mu(x)$ demektir. $\mathbb{R}^n$'de grup değişmelidir ve Lebesgue ölçüsü bir örnektir.
@@ -65,6 +68,9 @@ $$ \int_G\!\int_G h\big( (xy)^{-1}x, \, xy \big) \, d\nu(y) \, d\mu(x) = \int_G\
 Burada $h(y^{-1}, xy) = f(y^{-1})\varphi(x)/D(y^{-1})$'dir. Şunu elde ederiz:
 $$ \int_G f \, d\mu = \int_G \varphi \, d\mu \cdot \int_G \frac{f(y^{-1})}{D(y^{-1})} \, d\nu(y) . $$ {#eq:lhaa-ratio}
 Son çarpan $\mu$'yü içermez. Aynı formül $\mu$ yerine $\nu$ ile de geçerlidir. $\int\varphi \, d\mu > 0$ ve $\int\varphi \, d\nu > 0$ olduğundan, $c = \int\varphi \, d\nu/\int\varphi \, d\mu$ ile bütün $f$'ler için $\int f \, d\nu = c\int f \, d\mu$ olur. Demek ki @thm:rmk-riesz içindeki teklik gereğince $\nu = c\mu$'dür.
+:::
+
+::: lean thm:lhaa-haar
 :::
 
 N6 aynı teoremi bütün yerel kompakt gruplar için ifade eder (@thm:rmk-haar). Onlar için varlık başka bir kuruluş gerektirir, çünkü formlar yoktur.

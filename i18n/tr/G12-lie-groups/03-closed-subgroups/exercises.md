@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G12-lie-groups/03-closed-subgroups/exercises.md
-source_hash: "cc4485ec"
+source_hash: "4568de0a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -88,4 +88,7 @@ example {G : Type*} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]
     (H : Subgroup G) (h : IsOpen (H : Set G)) : IsClosed (H : Set G) := by
   sorry
 ```
+:::
+
+::: lean exr:gsub-lean
 :::

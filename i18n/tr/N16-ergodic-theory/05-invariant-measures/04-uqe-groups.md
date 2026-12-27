@@ -1,7 +1,7 @@
 ---
 title: "Kompakt grupların dönmeleri"
 source: content/N16-ergodic-theory/05-invariant-measures/04-uqe-groups.md
-source_hash: "88b1c3f8"
+source_hash: "f842b763"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

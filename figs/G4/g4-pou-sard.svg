@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.42pt" height="204.98pt" viewBox="0 0 289.42 204.98">
 <!-- figure g4-pou-sard from figs/G4/g4-pou-sard.py, function sard; fig:pou-sard -->
-<metadata id="m3-figure">{"name": "g4-pou-sard", "source": "figs/G4/g4-pou-sard.py", "function": "sard", "labels": ["fig:pou-sard"], "sha256": "17a1420bda49486a1346246a5c4dd5f59e4f9dde0c08784a88b4b4e0fa2dfc9e", "alt": "Two panels. On the left, a torus standing upright like a wheel, with four horizontal level curves of the height: near the top and near the bottom one closed curve each, and at two middle heights two closed curves each, one on the front and one on the back of the hole. Four dots mark the top, the bottom, and the top and bottom of the hole. On the right, a vertical axis with the heights 2.75, 1.25, -1.25 and -2.75 marked, and between them the number of circles: none, one, two, one, none."}</metadata>
+<metadata id="m3-figure">{"name": "g4-pou-sard", "source": "figs/G4/g4-pou-sard.py", "function": "sard", "labels": ["fig:pou-sard"], "sha256": "3bc3feb4288bbe794ff81e16dcbc9200674613f16e313554ef8a319f486676ba", "alt": "Two panels. On the left, a torus standing upright like a wheel, with four horizontal level curves of the height: near the top and near the bottom one closed curve each, and at two middle heights two closed curves each, one on each side of the hole. Four dots mark the top, the bottom, and the top and bottom of the hole. On the right, a vertical axis with the heights 2.75, 1.25, -1.25 and -2.75 marked, and between them the number of circles: none, one, two, one, none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -122,6 +122,9 @@
 <clipPath id="clip-19">
 <path clip-rule="nonzero" d="M 33 0.2 L 63 0.2 L 63 25 L 33 25 Z M 33 0.2 "/>
 </clipPath>
+<clipPath id="clip-21">
+<path clip-rule="nonzero" d="M 34 0.2 L 63 0.2 L 63 25 L 34 25 Z M 34 0.2 "/>
+</clipPath>
 <clipPath id="clip-22">
 <path clip-rule="nonzero" d="M 17 0.2 L 47 0.2 L 47 25 L 17 25 Z M 17 0.2 "/>
 </clipPath>
@@ -137,8 +140,11 @@
 <clipPath id="clip-27">
 <path clip-rule="nonzero" d="M 16 0.2 L 46 0.2 L 46 25 L 16 25 Z M 16 0.2 "/>
 </clipPath>
+<clipPath id="clip-28">
+<path clip-rule="nonzero" d="M 36 0.2 L 65 0.2 L 65 25 L 36 25 Z M 36 0.2 "/>
+</clipPath>
 <clipPath id="clip-29">
-<path clip-rule="nonzero" d="M 16 0.2 L 45 0.2 L 45 26 L 16 26 Z M 16 0.2 "/>
+<path clip-rule="nonzero" d="M 16 0.2 L 45 0.2 L 45 25 L 16 25 Z M 16 0.2 "/>
 </clipPath>
 <clipPath id="clip-30">
 <path clip-rule="nonzero" d="M 36 0.2 L 66 0.2 L 66 26 L 36 26 Z M 36 0.2 "/>
@@ -186,10 +192,13 @@
 <path clip-rule="nonzero" d="M 12 0.2 L 42 0.2 L 42 26 L 12 26 Z M 12 0.2 "/>
 </clipPath>
 <clipPath id="clip-47">
-<path clip-rule="nonzero" d="M 42 0.2 L 72 0.2 L 72 27 L 42 27 Z M 42 0.2 "/>
+<path clip-rule="nonzero" d="M 42 0.2 L 72 0.2 L 72 26 L 42 26 Z M 42 0.2 "/>
 </clipPath>
 <clipPath id="clip-48">
 <path clip-rule="nonzero" d="M 12 0.2 L 41 0.2 L 41 27 L 12 27 Z M 12 0.2 "/>
+</clipPath>
+<clipPath id="clip-49">
+<path clip-rule="nonzero" d="M 42 0.2 L 72 0.2 L 72 27 L 42 27 Z M 42 0.2 "/>
 </clipPath>
 <clipPath id="clip-51">
 <path clip-rule="nonzero" d="M 11 0.2 L 41 0.2 L 41 27 L 11 27 Z M 11 0.2 "/>
@@ -206,7 +215,7 @@
 <clipPath id="clip-56">
 <path clip-rule="nonzero" d="M 45 0.2 L 75 0.2 L 75 27 L 45 27 Z M 45 0.2 "/>
 </clipPath>
-<clipPath id="clip-57">
+<clipPath id="clip-58">
 <path clip-rule="nonzero" d="M 10 0.2 L 40 0.2 L 40 27 L 10 27 Z M 10 0.2 "/>
 </clipPath>
 <clipPath id="clip-60">
@@ -1438,7 +1447,7 @@
 </g>
 <path fill="none" stroke-width="0.996" stroke="#b45309" d="M 92.75 -159.68 L 93.23 -160.02 "/>
 </g>
-<g clip-path="url(#clip-19)">
+<g clip-path="url(#clip-21)">
 <path fill="none" stroke-width="0.996" stroke="#b45309" stroke-miterlimit="10" d="M 115.29 -8.45 L 114.61 -8.39 " transform="matrix(0.998, 0, 0, -0.998, -66.306, 2.183)"/>
 </g>
 <path fill="#839eea" stroke-width="0.05" stroke="#1d4ed8" stroke-miterlimit="10" d="M 109.13 -123.42 L 106.95 -119.43 L 100.91 -121.72 L 103.21 -125.94 Z" transform="matrix(0.998, 0, 0, -0.998, -66.306, 2.183)"/>
@@ -1474,7 +1483,7 @@
 <g clip-path="url(#clip-27)">
 <path fill="none" stroke-width="0.996" stroke="#b45309" stroke-miterlimit="10" d="M 97.6 -8.62 L 97.14 -8.67 " transform="matrix(0.998, 0, 0, -0.998, -66.306, 2.183)"/>
 </g>
-<g clip-path="url(#clip-25)">
+<g clip-path="url(#clip-28)">
 <path fill="none" stroke-width="0.996" stroke="#b45309" stroke-miterlimit="10" d="M 117.27 -8.7 L 116.62 -8.62 " transform="matrix(0.998, 0, 0, -0.998, -66.306, 2.183)"/>
 </g>
 <g stroke-miterlimit="10" transform="matrix(0.998, 0, 0, -0.998, -66.306, 2.183)">
@@ -1671,7 +1680,7 @@
 <path fill="#89a3eb" d="M 132.07 -31.58 L 135.39 -29.71 L 134.25 -35.92 L 131.28 -37.59 Z"/>
 </g>
 </g>
-<g clip-path="url(#clip-47)">
+<g clip-path="url(#clip-49)">
 <path fill="none" stroke-width="0.996" stroke="#b45309" stroke-miterlimit="10" d="M 124.33 -9.92 L 123.59 -9.75 " transform="matrix(0.998, 0, 0, -0.998, -66.306, 2.183)"/>
 </g>
 <g clip-path="url(#clip-48)">
@@ -1715,7 +1724,7 @@
 <path fill="none" stroke-width="0.996" stroke="#b45309" stroke-miterlimit="10" d="M 126.57 -10.43 L 125.8 -10.23 " transform="matrix(0.998, 0, 0, -0.998, -66.306, 2.183)"/>
 </g>
 <path fill="#859fea" stroke-width="0.05" stroke="#1d4ed8" stroke-miterlimit="10" d="M 116.42 -55.05 L 118.41 -52.39 L 112.93 -53.89 L 111 -56.5 Z" transform="matrix(0.998, 0, 0, -0.998, -66.306, 2.183)"/>
-<g clip-path="url(#clip-57)">
+<g clip-path="url(#clip-53)">
 <path fill="none" stroke-width="0.996" stroke="#b45309" stroke-miterlimit="10" d="M 91.81 -10.29 L 91.56 -10.43 " transform="matrix(0.998, 0, 0, -0.998, -66.306, 2.183)"/>
 </g>
 <g stroke-miterlimit="10" transform="matrix(0.998, 0, 0, -0.998, -66.306, 2.183)">
@@ -1730,7 +1739,7 @@
 <path fill="#7c98e8" d="M 103.24 -136.75 L 100.41 -133.45 L 95.96 -138.14 L 99.1 -141.76 Z"/>
 </g>
 </g>
-<g clip-path="url(#clip-57)">
+<g clip-path="url(#clip-58)">
 <path fill="none" stroke-width="0.996" stroke="#b45309" stroke-miterlimit="10" d="M 91.56 -10.43 L 91.31 -10.57 " transform="matrix(0.998, 0, 0, -0.998, -66.306, 2.183)"/>
 </g>
 <g clip-path="url(#clip-56)">

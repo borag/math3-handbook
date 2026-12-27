@@ -1,7 +1,7 @@
 ---
 title: Artin-Wedderburn teoremi
 source: content/A6-modules/11-artin-wedderburn/04-artw-artin-wedderburn.md
-source_hash: "ede4019e"
+source_hash: "a9b76889"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir yarı basit halkanın sonlu sayıda basit modülü vardır (@cor:ssm-ring-fi
 $R$ bir yarı basit halka olsun. O zaman
 $$ R \cong M_{n_1}(D_1) \times \dots \times M_{n_r}(D_r) $$ {#eq:artw-product}
 eşitliği, $D_1, \dots, D_r$ bölme halkaları ve $n_i \geq 1$ tam sayıları için sağlanır. Burada $r$, izomorfizma farkıyla basit sol $R$-modüllerin sayısıdır ve $(n_i, D_i)$ ikilileri sıralama ve $D_i$'lerin izomorfizması farkıyla tektir. Tersine, böyle her çarpım bir yarı basit halkadır.
+:::
+
+::: lean thm:artw-artin-wedderburn
 :::
 
 Buna **Artin-Wedderburn teoremi** (Artin-Wedderburn theorem) denir. @fig:artw-blocks içindeki resimde $R$'nin bir elemanı blok köşegen bir matristir ve $i$. bloğun elemanları $D_i$'dedir.
@@ -51,6 +54,9 @@ $k$ cebirsel kapalı bir cisim ve $R$ bir yarı basit $k$-cebiri olsun. O zaman 
 
 ::: proof
 $D$, $k$ üzerinde sonlu boyutlu bir bölme cebiri olsun ve $k$, $D$'nin merkezinde olsun. $d \in D$ için $k[d]$ halkası değişmelidir, sıfır böleni yoktur ve $k$ üzerinde sonlu boyutludur. Dolayısıyla $k$ üzerinde sonlu dereceli bir cisimdir ve $k$'ye eşittir. Böylece $d \in k$ ve $D = k$ olur. Bunu her $D_i$'ye uygulayın ve @eq:artw-dimension eşitliğini kullanın.
+:::
+
+::: lean cor:artw-closed
 :::
 
 $\mathbb{R}$ üzerinde daha çok olanak vardır. Frobenius'un bir teoremine göre [@frobenius1878], $\mathbb{R}$ üzerinde sonlu boyutlu bölme cebirleri $\mathbb{R}$, $\mathbb{C}$ ve $\mathbb{H}$'dir. Dolayısıyla yarı basit bir $\mathbb{R}$-cebiri, $M_n(\mathbb{R})$, $M_n(\mathbb{C})$ ve $M_n(\mathbb{H})$ halkalarının çarpımıdır. @sec:artw-group-algebras kısmında üç türün de grup cebirlerinde ortaya çıktığı gösterilir.

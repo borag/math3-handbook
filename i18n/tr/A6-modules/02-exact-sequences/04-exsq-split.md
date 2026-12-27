@@ -1,7 +1,7 @@
 ---
 title: Parçalanma
 source: content/A6-modules/02-exact-sequences/04-exsq-split.md
-source_hash: "e2610f4f"
+source_hash: "d85e2587"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $D$ bir bölme halkası olsun. Sol $D$-modüllerin her $0 \to N \to M \xrightarr
 
 ::: proof
 Her vektör uzayının bir tabanı olduğunu gösteren A2 ispatı (@thm:fld-basis-exists) Zorn lemmasını, toplamları ve sıfırdan farklı skalerlerin terslerini kullanır. Hiçbir yerde $ab = ba$ kullanmaz, bu yüzden sol $D$-modüller için de geçerlidir: $P$'nin bir tabanı vardır, yani $P$ serbesttir. Serbest bir modülde biten kısa tam dizi parçalanır (A4, @prop:modh-free-splits) ve bu ispat da herhangi bir halka üzerinde geçerlidir: $P$'nin her $e_i$ taban vektörü için $g(m_i) = e_i$ olacak şekilde $m_i$ seçin ve $s(e_i) = m_i$ alın.
+:::
+
+::: lean prop:exsq-division-ring-splits
 :::
 
 Demek ki bir bölme halkası üzerinde her alt modül bir direkt toplam terimidir. Bölüm 10, bir halkanın bütün modüllerinin ancak ve ancak halka yarı basit ise bu özelliğe sahip olduğunu gösterir; $M_n(D)$ ve sonlu grupların $\mathbb{C}[G]$ grup cebirleri yarı basit halkalara örnektir. $\mathbb{Z}$ üzerinde bu özellik geçerli değildir, @eq:exsq-zp2 bunu gösterir.

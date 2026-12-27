@@ -1,7 +1,7 @@
 ---
 title: Diskriminant
 source: content/A5-galois-theory/10-computing-galois-groups/01-cgal-discriminant.md
-source_hash: "82cd980b"
+source_hash: "2aa19453"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Diskriminant, köklerin farkının karesinin, paydaları yok etmek için bir sab
 $K$ bir cisim olsun ve $f = a\prod_{i=1}^n (x - \alpha_i) \in K[x]$, $n \geq 1$ dereceli bir polinom olsun. Kökleri $\alpha_i$ bir parçalanma cismindedir. Şunu tanımlayalım:
 $$ \delta = \prod_{1 \leq i < j \leq n} (\alpha_i - \alpha_j) . $$
 $\Delta(f) = a^{2n-2}\delta^2$ ifadesine bu **polinomun diskriminantı** (discriminant of a polynomial) denir. Hangi $f$ olduğu belli ise $\Delta$ yazarız.
+:::
+
+::: lean def:cgal-discriminant
 :::
 
 Diskriminant ancak ve ancak iki kök çakışıyorsa, yani $f$ ayrılabilir değilse 0 olur. Köklerin bir permütasyonu $\delta$'nın olsa olsa işaretini değiştirir, bu yüzden $\delta^2$ köklerin simetrik bir polinomudur. @cor:splf-symmetric-roots gereğince $\delta^2$, $f/a$ polinomunun katsayılarının bir polinomudur ve böylece $\Delta(f)$, $K$ içindedir. $a^{2n-2}$ çarpanı, $\Delta(f)$ ifadesini, $f$'nin katsayılarının tam sayı katsayılı bir polinomu yapar. $n = 2$ için, yukarıdaki hesaba göre bu ifade $b^2 - 4ac$'dir.
@@ -35,6 +38,9 @@ $$ \prod_i f'(\alpha_i) = (-1)^{n(n-1)/2} a^n \delta^2 , $$
 ve $a^{n-2}$ ile çarpmak birinci formülü verir. @def:splf-resultant gereğince $\operatorname{Res}(f, f') = a^{n-1}\prod_i f'(\alpha_i)$ olur, çünkü karakteristik 0'da $f'$ polinomunun derecesi $n - 1$'dir. Bu ikinci formülü verir.
 
 $x^3 + px + q$ için @thm:kumm-cubic, 2. madde, $\delta^2 = -4p^3 - 27q^2$ değerini hesaplamıştı. Genel bir kübik için $a$'ya bölün ve $x = y - b/(3a)$ yazın. Bu kaydırma köklerin farklarını değiştirmez ve sonuç $p = (3ac - b^2)/(3a^2)$ ve $q = (2b^3 - 9abc + 27a^2d)/(27a^3)$ olmak üzere $y^3 + py + q$ olur. Bu durumda $\Delta = a^4(-4p^3 - 27q^2)$ olur ve açınca formül çıkar.
+:::
+
+::: lean prop:cgal-cubic-formula
 :::
 
 Resültant, Sylvester matrisinin determinantıdır (@exr:splf-sylvester), bu yüzden ikinci formül $\Delta$ değerini kökler olmadan, kesin aritmetikle hesaplar. `galoisgroup` paketi bunu böyle yapar ve Bölüm 2'deki `symmetric` paketinin `Resultant` fonksiyonunu kullanır.
@@ -94,6 +100,9 @@ $K$ cisminin karakteristiği 0 olsun ve $f \in K[x]$, parçalanma cismi $L$ ve g
 1. $\sigma$'yı çarpıma uygulayın: $\sigma(\delta) = \prod_{i < j}(\alpha_{\sigma(i)} - \alpha_{\sigma(j)})$. Her sırasız kök çifti bunun içinde bir kez geçer: $\sigma(i) < \sigma(j)$ ise $\delta$'daki sırayla, $\sigma(i) > \sigma(j)$ ise ters sırayla. İkinci durum $\sigma(1), \dots, \sigma(n)$ listesinin bir inversiyonudur ve bir $-1$ çarpanına mal olur. Böylece $\sigma(\delta) = (-1)^{N(\sigma)}\delta$ olur; burada $N(\sigma)$ inversiyon sayısıdır ve bu, @def:permutation-sign gereğince $\operatorname{sgn}(\sigma)\,\delta$'ya eşittir.
 2. Kökler farklıdır, bu yüzden $\delta \neq 0$ olur ve karakteristik 0'da $\delta \neq -\delta$ olur. 1. madde gereğince $\sigma$, ancak ve ancak çift permütasyon ise $\delta$'yı sabit bırakır. $G$'nin sabit cismi $K$'dir (@thm:ftgt-galois-equiv), dolayısıyla ancak ve ancak $G \subseteq A_n$ ise $\delta \in K$ olur. $a \in K^\times$ olduğundan $\Delta = a^{2n-2}\delta^2$ ifadesi ancak ve ancak $\delta^2$ kare ise $K$ içinde bir karedir ve $\delta^2$'nin $L$ içindeki karekökleri $\pm\delta$'dır. Böylece $\Delta$, ancak ve ancak $\delta \in K$ ise $K$ içinde bir karedir.
 3. 1\. madde gereğince $G$'nin $\delta$'yı sabit bırakan alt grubu $G \cap A_n$ olur. Temel teoreme (@thm:ftgt-fundamental) göre bunun sabit cismi $K(\delta)$ cismidir ve $K(\delta) = K(a^{n-1}\delta) = K(\sqrt\Delta)$ olur.
+:::
+
+::: lean thm:cgal-discriminant-square
 :::
 
 Böylece $G \cap A_n$ alt grubunun $G$ içindeki indeksi 1 ya da 2'dir ve sabit cismi $K$ ya da ikinci dereceden $K(\sqrt\Delta)$ cismidir. @ex:cgal-cubic-discriminants örneğindeki kübiklerden $x^3 - 3x + 1$ polinomunun grubu $A_3$ içindedir, $x^3 - 2$ polinomunun grubu ise değildir. @sec:cgal-cubics ikisini de tamamlar.

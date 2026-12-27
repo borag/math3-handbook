@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N13-harmonic-analysis/11-restriction/exercises.md
-source_hash: "f7b3cf7e"
+source_hash: "b13fe715"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -76,6 +76,9 @@ $1 \le M \le 10^4$ için $N(M)$, $|k|^2 = M$ çemberi üzerindeki tam sayı nokt
 
 ::: exercise exr:hrs-lean {level=2 lean=true}
 $\mathbb{R}^2$'de yarıçapları aynı olan iki farklı çemberin en çok iki ortak noktası olduğunu Lean'de gösterin. Şu biçimi kullanın: $k$ ve $l$ her iki çemberin de üzerindeyse ve $k \ne l$ ise her ortak nokta ya $k$ ya da $l$'dir. Sonra @ex:hrs-circle-five içindeki $396$ sayısını `decide` ile hesaplayın.
+:::
+
+::: lean exr:hrs-lean
 :::
 
 ## Konuşalım

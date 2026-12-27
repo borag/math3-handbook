@@ -1,7 +1,7 @@
 ---
 title: "Yinelenmiş logaritma yasası"
 source: content/P4-stochastic-processes/11-brownian-paths/04-bpth-lil.md
-source_hash: "04abcb4b"
+source_hash: "9e2be3f6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Sonuçtaki sıfır olasılıklı olay $s$'ye bağlıdır. $h$ süresi boyunca bi
 
 Çifte logaritma o kadar yavaş büyür ki sıradan bir simülasyon onun küçücük bir aralığını kapsar. $t = 10^6$'da sınır $\psi(t) = 2.29 \sqrt t$'dir ve $B_t$ onu $0.011$ olasılıkla aşar. $t = 10^{100}$'de $\psi(t) = 3.30 \sqrt t$'dir. Daha ileri gitmek için @alg:bpth-lil, $B_t / \sqrt t$'yi $t = e^{kd}$ anlarında simüle eder. Adımların Gauss dağılımı kesindir.
 
-::: algorithm alg:bpth-lil (Logaritmik bir saatte yasanın oranı)
+::: algorithm alg:bpth-lil (Logaritmik bir saatte yasanın oranı) {lean="none: this library has only one identity, not the law of the path and the program"}
 ```go file=examples/P4/bmpaths/bmpaths.go region=lil
 // LogPath returns B(t)/sqrt(t) at the times t = e^(kd) for k = 0, ..., n.
 // From t to t' the value is multiplied by sqrt(t/t'), and the increment
@@ -93,9 +93,6 @@ func Peaks(x []float64, d float64) []float64 {
     return out
 }
 ```
-:::
-
-::: lean alg:bpth-lil
 :::
 
 $d = \frac1{16}$ ve $2^{21}$ adımla saat $\log t = 2^{17}$'ye ulaşır. $2^j \le \log t < 2^{j+1}$ blokları üzerinden en büyük $B_t / \psi(t)$ oranları, Go tohumu $1$ ile, $j = 4, 8, 12$ ve $16$ için şunlardır:

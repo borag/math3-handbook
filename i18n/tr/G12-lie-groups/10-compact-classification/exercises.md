@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G12-lie-groups/10-compact-classification/exercises.md
-source_hash: "db8931a4"
+source_hash: "c1d735fd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -89,4 +89,7 @@ open Quaternion
 example (a b : ℍ[ℝ]) : normSq (a * b) = normSq a * normSq b := by
   sorry
 ```
+:::
+
+::: lean exr:ccls-lean
 :::

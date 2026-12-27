@@ -1,7 +1,7 @@
 ---
 title: "Frobenius karşılıklılığı"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/03-indr-reciprocity.md
-source_hash: "29e9334b"
+source_hash: "07cee6e9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Kısım 5.2'nin $\operatorname{Ind}_{C_2}^{S_3}\varepsilon = \operatorname{sgn} 
 ::: theorem thm:indr-frobenius-reciprocity (Frobenius karşılıklılığı)
 $\psi$, $H$ üzerinde, $\varphi$ ise $G$ üzerinde bir sınıf fonksiyonu olsun. O zaman
 $$ \langle \operatorname{Ind}_H^G\psi, \varphi \rangle_G = \langle \psi, \operatorname{Res}^G_H\varphi \rangle_H. $$
+:::
+
+::: lean thm:indr-frobenius-reciprocity
 :::
 
 Bu özdeşliğe **Frobenius karşılıklılığı** (Frobenius reciprocity) deriz. $\operatorname{Ind}$ ile $\operatorname{Res}$'in, sınıf fonksiyonlarının iç çarpımlarına göre birbirinin eşlenik operatörü olduğunu söyler.
@@ -66,6 +69,9 @@ $$ \operatorname{Ind}_H^G(\psi \cdot \operatorname{Res}^G_H\varphi) = (\operator
 
 ::: proof
 $x, g \in G$ için $x^{-1}gx \in H$ ise $\varphi(x^{-1}gx) = \varphi(g)$ olur. Demek ki bütün $x$ için $(\psi \cdot \operatorname{Res}\varphi)^{\circ}(x^{-1}gx) = \psi^{\circ}(x^{-1}gx)\varphi(g)$'dir; bu, $x^{-1}gx \notin H$ iken de geçerlidir, çünkü o zaman iki taraf da $0$'dır. $x$ üzerinden toplayın ve $|H|$'ye bölün. İkinci iddia $\psi = 1$ durumudur.
+:::
+
+::: lean prop:indr-push-pull
 :::
 
 Modül biçimi $\operatorname{Ind}(W \otimes \operatorname{Res}V) \cong \operatorname{Ind}W \otimes V$'dir (@exr:indr-push-pull-modules). Örneğin $S_3$'te $H = C_2 = \{1, (1\ 2)\}$ olsun; böylece $\operatorname{Ind}1 = 3, 1, 0$ olur. O zaman

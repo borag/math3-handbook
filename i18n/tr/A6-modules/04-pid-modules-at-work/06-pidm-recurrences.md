@@ -1,7 +1,7 @@
 ---
 title: İndirgeme bağıntıları ve diferansiyel denklemler
 source: content/A6-modules/04-pid-modules-at-work/06-pidm-recurrences.md
-source_hash: "a5a1fbfb"
+source_hash: "b3dd8fd9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,9 +23,12 @@ $$ M = M_1 \oplus \dots \oplus M_s, \qquad M_i = \{ m \in M : f_i m = 0 \} . $$
 Bu, @thm:minp-primary-decomposition içindeki madde 1'in ispatıdır ve yalnızca $f$'nin modülü sıfırladığını kullanır. $q_i = f / f_i$ olsun. Hiçbir indirgenemez polinom bütün $q_i$'leri bölmez, bu yüzden $s_1q_1 + \dots + s_sq_s = 1$ olacak şekilde $s_i$ vardır. $e_i = s_iq_i$ olsun. Her $m \in M$ için $m = \sum e_i m$ olur ve $f_i e_i m = s_i f m = 0$ olduğundan $e_i m \in M_i$ bulunur. $m_i \in M_i$ olmak üzere $m_1 + \dots + m_s = 0$ ise $e_j$ ile çarpalım: $i \neq j$ için $f_i$, $q_j$'yi böler, bu yüzden $e_j m_i = 0$ olur ve $e_j m_j = m_j - \sum_{i \neq j} e_i m_j = m_j$ elde edilir. Demek ki $m_j = 0$ ve toplam direkttir.
 :::
 
+::: lean lem:pidm-primary
+:::
+
 ## Bir doğrusal indirgeme bağıntısının çözümleri
 
-::: theorem thm:pidm-recurrence (Doğrusal indirgeme bağıntıları)
+::: theorem thm:pidm-recurrence (Doğrusal indirgeme bağıntıları) {lean="none: this library has not stated the form of the solutions and their basis yet"}
 $k$, karakteristiği $0$ olan bir cisim olsun ve $f = (x - \lambda_1)^{m_1} \cdots (x - \lambda_s)^{m_s}$ olsun; burada $\lambda_i \in k$ birbirinden ve sıfırdan farklıdır.
 
 1. $S_f = S_{(x - \lambda_1)^{m_1}} \oplus \dots \oplus S_{(x - \lambda_s)^{m_s}}$.

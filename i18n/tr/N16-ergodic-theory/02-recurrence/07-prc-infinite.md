@@ -1,7 +1,7 @@
 ---
 title: "Sonsuz ölçü"
 source: content/N16-ergodic-theory/02-recurrence/07-prc-infinite.md
-source_hash: "3fcbc612"
+source_hash: "563c2fb8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $T$, σ-sonlu $\mu$ ölçüsünü korusun. O zaman $X$, şu koşulları sağlaya
 
 1. Sıfır ölçülü kümeler farkıyla $T^{-1}C = C$ ve $T^{-1}D = D$'dir.
 2. Her $A \in \mathcal{B}$ için $A \cap C$'nin hemen hemen her noktası $A$'ya sonsuz kez geri döner.
-3. $T$ tersinirse öyle bir $W$ gezgin kümesi vardır ki $D$, sıfır ölçülü bir küme farkıyla, $n \in \mathbb{Z}$ olmak üzere $T^n W$ kümelerinin ayrık birleşimidir.
+3. $T$ tersinirse öyle tek bir $W$ gezgin kümesi vardır ki $D$, sıfır ölçülü bir küme farkıyla, $n \in \mathbb{Z}$ olmak üzere $T^n W$ kümelerinin ayrık birleşimidir.
 :::
 
 Bu, $T$'nin $C$ korunumlu kısmına ve $D$ kayıplı kısmına **Hopf ayrışımı**dır (Hopf decomposition). Yalnızca madde 3 bir ters dönüşüm gerektirir ve onu @exr:prc-conservative ispatlar. Geri kalanı için, sonlu bir ölçüyle ölçülen, gezgin kümelerin en büyük birleşimini alırız.

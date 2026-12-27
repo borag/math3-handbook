@@ -1,7 +1,7 @@
 ---
 title: "Formal Laurent serileri"
 source: content/T5-local-fields/02-completions/05-lcmp-laurent.md
-source_hash: "81b46bf3"
+source_hash: "6a222974"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $k((t))$, ayrık değerlemesi olan bir tam cisimdir. Tam sayılar halkası $k[[t
 *Tersler.* Demek ki $k[[t]]$ tamdır ve @prop:lcmp-series ile @eq:lcmp-geometric formülü onda geçerlidir, çünkü ispatları yalnızca $\lvert x \rvert$'in kurallarını kullanır. $x \neq 0$ olsun. O zaman $a \in k^\times$ ve $\lvert h \rvert < 1$ olmak üzere $x = at^m(1 - h)$'dir ve $x^{-1} = a^{-1}t^{-m}\sum_{n \geq 0} h^n$ olur. Demek ki $k((t))$ bir cisimdir. $k[[t]]$, $k$ ve $t$ hakkındaki ifadeler $v$'nin tanımından çıkar.
 
 *Tamlama.* $k[t]$'deki bir $g \neq 0$ polinomunun 0'daki mertebesi, polinom olarak da seri olarak da aynıdır. Demek ki $k[t] \to k((t))$ içermesi, $k(t)$'nin, $t$ yerinin mutlak değerini koruyan bir gömmesine genişler. $\sum_{m \leq i \leq n} a_it^i$ toplamları $k(t)$'dedir ve $\sum_{i \geq m} a_it^i$'ye yakınsar. Demek ki $k(t)$ yoğundur ve @cor:lcmp-recognize iddiayı verir.
+:::
+
+::: lean prop:lcmp-laurent-field
 :::
 
 Burada $S = k$, bir cisim olan bir temsilciler kümesidir. @thm:lcmp-expansion teoreminin $\pi = t$'ye göre açılımı serinin kendisidir ve basamaklar eldesiz toplanır ve çarpılır.

@@ -1,7 +1,7 @@
 ---
 title: "İntegraller ve Poisson teoremi"
 source: content/C8-classical-mechanics/08-canonical-transformations/03-cano-integrals.md
-source_hash: "bbaf27b7"
+source_hash: "10a1b969"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ $$ \{M_i, q^j\} = \sum_k \varepsilon_{ijk}\,q^k , \qquad \{M_i, p_j\} = \sum_k \
 $f$, $\lvert\mathbf{q}\rvert^2$, $\lvert\mathbf{p}\rvert^2$ ve $\mathbf{q} \cdot \mathbf{p}$'nin pürüzsüz bir fonksiyonuysa $i = 1, 2, 3$ için $\{M_i, f\} = 0$'dır. Özel olarak $\{M_i, \lvert\mathbf{M}\rvert^2\} = 0$'dır.
 :::
 
+::: lean prop:cano-angular-brackets
+:::
+
 Bunu @exr:cano-angular alıştırmasında ispatlarsınız. Açıkça yazılırsa $\{M_1, M_2\} = M_3$, $\{M_2, M_3\} = M_1$ ve $\{M_3, M_1\} = M_2$'dir.
 
 ::: example ex:cano-angular-point (Bir noktada parantezler)
@@ -73,6 +76,9 @@ $$ \{M_i, A_j\} = \sum_k \varepsilon_{ijk}A_k , \qquad \{A_i, A_j\} = -\frac{2H}
 $N_-$ üzerinde altı $M_i$, $D_i$ fonksiyonu integraldir, doğrusal bağımsızdır ve
 $$ \{M_i, M_j\} = \sum_k \varepsilon_{ijk}M_k , \quad \{M_i, D_j\} = \sum_k \varepsilon_{ijk}D_k , \quad \{D_i, D_j\} = \sum_k \varepsilon_{ijk}M_k . $$ {#eq:cano-so4}
 Bunların gerdiği uzay parantezle bir Lie cebiridir ve çarpık simetrik $4 \times 4$ matrislerin $\mathfrak{so}(4)$ Lie cebirine, yani $SO(4)$'ün Lie cebirine izomorftur.
+:::
+
+::: lean prop:cano-kepler-algebra
 :::
 
 Bunu @exr:cano-kepler-algebra alıştırmasında ispatlarsınız. Uzayın dönmeleri yalnızca $\mathbf{M}$'yi açıklar. Öbür üç integralin böyle basit bir kaynağı yoktur (@prop:symn-not-from-space), bu yüzden gizli bir simetriden söz edilir. $\mathbf{B}^\pm = \frac12(\mathbf{M} \pm \mathbf{D})$ bileşimleri cebiri ayırır: @eq:cano-so4 gereğince

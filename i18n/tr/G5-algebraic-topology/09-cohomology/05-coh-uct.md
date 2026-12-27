@@ -1,7 +1,7 @@
 ---
 title: "Evrensel katsayı teoremi"
 source: content/G5-algebraic-topology/09-cohomology/05-coh-uct.md
-source_hash: "673c58a4"
+source_hash: "fa8344f1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $C$ bir zincir kompleksi ve $G$ değişmeli bir grup olsun. Bir $\varphi \in \op
 $$ \operatorname{ev} \colon H^n(C; G) \to \operatorname{Hom}(H_n(C), G) , \qquad \operatorname{ev}[\varphi]([z]) = \varphi(z) . $$ {#eq:coh-evaluation}
 Bu doğaldır: bir $f \colon C \to C'$ zincir dönüşümü ve $C'$'nün bir $\varphi$ koçevrimi için $\operatorname{ev}(f^* [\varphi]) = \operatorname{ev}[\varphi] \circ f_*$'dır.
 
-::: theorem thm:coh-uct (Kohomoloji için evrensel katsayı teoremi)
+::: theorem thm:coh-uct (Kohomoloji için evrensel katsayı teoremi) {lean="none: Mathlib has no universal coefficient theorem"}
 $C$ serbest Abel gruplarından oluşan bir zincir kompleksi ve $G$ değişmeli bir grup olsun. Her $n$ için şu kısa tam dizi vardır:
 $$ 0 \to \operatorname{Ext}(H_{n-1}(C), G) \to H^n(C; G) \xrightarrow{\operatorname{ev}} \operatorname{Hom}(H_n(C), G) \to 0 . $$ {#eq:coh-uct}
 Bu dizi, serbest zincir komplekslerinin $C \to C'$ zincir dönüşümlerinde doğaldır. Dizi parçalanır, dolayısıyla şu geçerlidir:
@@ -62,7 +62,7 @@ Serbest parça $n$ derecesinde kalır, burulma ise $n - 1$ derecesinden $n$ dere
 
 $\operatorname{Hom}(\cdot, G)$ yerine $\cdot \otimes G$ ile aynı ispat katsayılı homolojiyi verir.
 
-::: theorem thm:coh-uct-homology (Homoloji için evrensel katsayı teoremi)
+::: theorem thm:coh-uct-homology (Homoloji için evrensel katsayı teoremi) {lean="none: Mathlib has no universal coefficient theorem"}
 $C$ serbest Abel gruplarından oluşan bir zincir kompleksi ve $G$ değişmeli bir grup olsun. Her $n$ için şu doğal kısa tam dizi vardır:
 $$ 0 \to H_n(C) \otimes G \to H_n(C; G) \to \operatorname{Tor}(H_{n-1}(C), G) \to 0 . $$ {#eq:coh-uct-homology}
 Dizi parçalanır, ama parçalanış doğal değildir.
@@ -76,7 +76,7 @@ $$ \cdots \to B_n \otimes G \xrightarrow{i_n \otimes 1} Z_n \otimes G \to H_n(C;
 
 $\mathbb{R}P^2$ ve $G = \mathbb{Z}/2$ için teorem, @prop:coh-rp2 önermesindeki gibi $H_2(\mathbb{R}P^2; \mathbb{Z}/2) \cong 0 \oplus \operatorname{Tor}(\mathbb{Z}/2, \mathbb{Z}/2) \cong \mathbb{Z}/2$ verir. Orada bulunan $\sigma + \tau$ sınıfı $\operatorname{Tor}$ parçasıdır.
 
-::: corollary cor:coh-quasi-iso (Homoloji üzerinde izomorfizma olan zincir dönüşümleri)
+::: corollary cor:coh-quasi-iso (Homoloji üzerinde izomorfizma olan zincir dönüşümleri) {lean="none: the proof needs the universal coefficient theorem, which Mathlib does not have"}
 $f \colon C \to C'$, serbest Abel gruplarından oluşan zincir komplekslerinin, her $n$ için $f_* \colon H_n(C) \to H_n(C')$ bir izomorfizma olacak biçimde bir zincir dönüşümü olsun. O zaman her $G$ değişmeli grubu ve her $n$ için $f^* \colon H^n(C'; G) \to H^n(C; G)$ ve $f_* \colon H_n(C; G) \to H_n(C'; G)$ dönüşümleri izomorfizmadır.
 :::
 

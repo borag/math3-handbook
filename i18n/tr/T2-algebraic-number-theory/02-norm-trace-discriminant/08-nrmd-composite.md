@@ -1,7 +1,7 @@
 ---
 title: "Bileşik cisimler"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/08-nrmd-composite.md
-source_hash: "a1579e90"
+source_hash: "9913cdc0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $K$ ve $L$, $\mathbb{C}$ içinde, tam sayılarını bildiğimiz sayı cisimleri 
 
 $x_1, \dots, x_k$ ve $w_1, \dots, w_l$, $K$'nin ve $L$'nin tam tabanları ise $x_iw_j$ çarpımları $KL$'yi $\mathbb{Q}$ üzerinde gerer. Bunlar ancak ve ancak $[KL : \mathbb{Q}] = kl$ ise bir tabandır. Bunlar tam sayılardır, ama $\mathcal{O}_{KL}$'nin tamamını germeleri gerekmez.
 
-::: theorem thm:nrmd-composite (Bir bileşik cismin tam sayıları)
+::: theorem thm:nrmd-composite (Bir bileşik cismin tam sayıları) {lean="none: this library has the discriminant formula only up to sign, and not the integral basis of products"}
 $K$ ve $L$, dereceleri $k$ ve $l$ olan, $[KL : \mathbb{Q}] = kl$ ve $\gcd(d_K, d_L) = 1$ koşullarını sağlayan sayı cisimleri olsun. $x_1, \dots, x_k$, $K$'nin bir tam tabanı, $w_1, \dots, w_l$ de $L$'nin bir tam tabanı olsun. O zaman $kl$ tane $x_iw_j$ çarpımı $KL$'nin bir tam tabanıdır ve şu geçerlidir:
 $$ d_{KL} = d_K^{\,l}\, d_L^{\,k} . $$ {#eq:nrmd-composite}
 :::
@@ -35,9 +35,6 @@ bir cebirsel tam sayıdır ve $L$'nin içindedir. Demek ki $d_Ky_i = \sum_j \fra
 *Diskriminant.* $\rho_1, \dots, \rho_l$, $L$'nin gömmeleri olsun. $x, x' \in K$ ve $w, w' \in L$ için bütün çiftler üzerinden toplam şunu verir:
 $$ \operatorname{Tr}_{KL/\mathbb{Q}}(xw \cdot x'w') = \sum_{h,g} \sigma_h(xx')\,\rho_g(ww') = \operatorname{Tr}_{K/\mathbb{Q}}(xx')\operatorname{Tr}_{L/\mathbb{Q}}(ww') . $$
 Demek ki çarpımların izler matrisi, büyüklükleri $k$ ve $l$ olan iki $A$ ve $B$ izler matrisinin $A \otimes B$ [[kronecker-product|Kronecker çarpımıdır]]. $A \otimes B = (A \otimes I_l)(I_k \otimes B)$ olur. İkinci çarpan, $k$ tane $B$ bloğu olan bir blok köşegen matristir. Birincisi, satırların ve sütunların sırası aynı biçimde değiştirildikten sonra, $l$ tane $A$ bloğu olan bir blok köşegen matristir. Demek ki determinant $\det(A)^l\det(B)^k = d_K^{\,l}d_L^{\,k}$'dir. Bu, @eq:nrmd-composite eşitliğidir.
-:::
-
-::: lean thm:nrmd-composite
 :::
 
 İspatın son parçası $\gcd(d_K, d_L) = 1$ koşulunu kullanmadı. Demek ki $[KL : \mathbb{Q}] = kl$ olduğunda çarpımların diskriminantı her zaman $d_K^{\,l}d_L^{\,k}$'dir ve $d_{KL}$, bunun bir kareye bölünmesiyle elde edilir. Orta parça da daha fazlasını verir: $r$ sayısı her zaman $\gcd(d_K, d_L)$'yi böler.

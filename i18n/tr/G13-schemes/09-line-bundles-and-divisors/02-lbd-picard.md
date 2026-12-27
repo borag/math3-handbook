@@ -1,7 +1,7 @@
 ---
 title: "Tersinir demetler"
 source: content/G13-schemes/09-line-bundles-and-divisors/02-lbd-picard.md
-source_hash: "a2f5193b"
+source_hash: "65812459"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -79,6 +79,9 @@ biçiminde, A7'nin sınıf grubundan (@def:dede-class-group) bir izomorfizmadır
 *Örtendir.* $\mathcal{L}$ tersinir, $\mathcal{L} = \widetilde{M}$ olsun. $M$ modülü sonlu üreteçlidir (@prop:qcoh-finite-type). Örten bir $A^n \to M$ dönüşümünün çekirdeği yerel olarak $A^n$'nin bir direkt toplam terimidir, dolayısıyla aynı nedenle sonlu üreteçlidir. Demek ki $M$ sonlu sunumlu ve yerel serbesttir, bu yüzden projektiftir (@prop:flt-projective). Burulması yoktur, çünkü bu her asalda geçerlidir. Demek ki $M$, $M \otimes_A K \cong K$'nin bir alt modülüdür ve böyle olduğundan sıfırdan farklı, sonlu üreteçli bir kesirli idealdir. Projektif bir kesirli ideal, A7'de @lem:dede-invertible lemmasından sonra gördüğümüz gibi, tersinirdir.
 
 $A$ bir Dedekind bölgesi ise sıfırdan farklı her kesirli ideal tersinirdir (@thm:dede-invertible).
+:::
+
+::: lean prop:lbd-dedekind
 :::
 
 Bir esas ideal bölgesi için iki grup da $0$'dır. $A = \mathbb{Z}[\sqrt{-5}]$ için sınıf grubunun iki elemanı vardır (@prop:dede-class-z-sqrt-5). Demek ki $\operatorname{Spec}\mathbb{Z}[\sqrt{-5}]$ üzerinde, izomorfizma farkıyla, iki doğru demeti vardır: yapı demeti ve $\widetilde{P}$.

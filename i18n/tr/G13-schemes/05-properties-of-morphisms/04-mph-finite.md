@@ -1,7 +1,7 @@
 ---
 title: "Sonlu, tam ve kuazi sonlu"
 source: content/G13-schemes/05-properties-of-morphisms/04-mph-finite.md
-source_hash: "80a1e97d"
+source_hash: "ed05ea90"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $f : X \to Y$ şemaların bir morfizması olsun.
 3. $f$ sonlu tipli ise ve her lifin sonlu sayıda noktası varsa $f$ bir **kuazi sonlu morfizma**dır (quasi-finite morphism).
 :::
 
+::: lean def:mph-finite
+:::
+
 G7'de bir [[finite-morphism|sonlu morfizma]], afin açık kümeler üzerinde aynı koşulu sağlayan bir varyete morfizmasıdır (@def:vdim-finite). @thm:schm-varieties teoreminin denkliği bir kavramı ötekine taşır.
 
 ::: pitfall pit:mph-finite-words (Sonlu ve sonlu tipli)
@@ -50,6 +53,9 @@ G7'de bir [[finite-morphism|sonlu morfizma]], afin açık kümeler üzerinde ayn
 3. Bu, cebirler için @prop:intx-tower önermesidir: sonlu bir cebir tamdır ve sonlu sayıda üreteci olan tam bir cebir sonludur. Bunu @exr:mph-lean alıştırmasında Lean'de ispatlarsınız.
 :::
 
+::: lean prop:mph-finite-local
+:::
+
 ::: proposition prop:mph-finite-closed (Sonlu morfizmalar kapalıdır ve lifleri sonludur)
 $f : X \to Y$ şemaların bir morfizması olsun.
 
@@ -60,6 +66,9 @@ $f : X \to Y$ şemaların bir morfizması olsun.
 ::: proof
 1. $Y$'nin bir alt kümesi, bir açık örtünün her üyesiyle kesişimi orada kapalı olduğunda kapalıdır. Demek ki $Y = \operatorname{Spec} A$, $X = \operatorname{Spec} B$ ve $Z = V(J)$ olsun. $I$, $J$'nin $A$'daki ters görüntüsü olsun. O zaman $A/I \to B/J$ birebirdir ve $B/J$, $A/I$ üzerinde tamdır. @thm:intx-lying-over gereğince $A$'nın $I$'yı içeren her asalı, $B$'nin $J$'yi içeren bir asalının ters görüntüsüdür. Demek ki $f(Z) = V(I)$'dır; bu, kapalı bir kümedir.
 2. Sonlu bir cebir sonlu tiplidir. $y \in V$ ve $B = \mathcal{O}_X(f^{-1}(V))$ olsun. Lif, $F = B \otimes \kappa(y)$ ile $\operatorname{Spec} F$'dir; $F$, $\kappa(y)$ üzerinde, boyutu en çok $n$ olan bir vektör uzayıdır. $F$'nin bir $\mathfrak{q}$ asalı için $F/\mathfrak{q}$ tamlık bölgesi $\kappa(y)$ cismi üzerinde tamdır, dolayısıyla @prop:intx-field gereğince bir cisimdir. Demek ki bütün asallar maksimaldir ve bütün noktalar kapalıdır. $\mathfrak{q}_1, \dots, \mathfrak{q}_r$ farklı maksimal idealler ise @thm:rcrt-crt gereğince $F \to F/\mathfrak{q}_1 \times \dots \times F/\mathfrak{q}_r$ örtendir. Sağ tarafın boyutu en az $r$'dir, dolayısıyla $r \le n$'dir.
+:::
+
+::: lean prop:mph-finite-closed
 :::
 
 Sonlu bir morfizmanın taban değişimi sonludur, dolayısıyla kapalı bir kümenin görüntüsü her taban değişiminden sonra kapalı kalır. Bölüm 6 bu özelliğe bir ad verir ve has morfizma kavramını onun üzerine kurar.

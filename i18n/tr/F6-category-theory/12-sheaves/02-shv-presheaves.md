@@ -1,7 +1,7 @@
 ---
 title: "Bir uzay üzerinde ön demetler"
 source: content/F6-category-theory/12-sheaves/02-shv-presheaves.md
-source_hash: "9a31db70"
+source_hash: "0a349f9e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -76,6 +76,9 @@ Span uzayı üzerinde açık alt kümelerin ön demeti. Solda: $F(U)$'su $W \sub
 3. her $V \subseteq U$ açık küme çifti için
 4. | $F(U) \to F(V)$ kısıtlama dönüşümünü $n_U$ değerinin listesi olarak saklayın
 5. $U$'dan $U$'ya giden her dönüşümün birim fonksiyon olduğunu ve $U$'dan $V$'ye, sonra $W$'ye kısıtlamanın $U$'dan $W$'ye kısıtlamak olduğunu kontrol edin
+:::
+
+::: lean alg:shv-presheaf
 :::
 
 ```go file=examples/F6/sheaf/sheaf.go region=presheaf

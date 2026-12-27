@@ -1,7 +1,7 @@
 ---
 title: Kesitler ve çatılar
 source: content/G4-manifolds/06-vector-bundles/03-vbd-sections.md
-source_hash: "8c81585c"
+source_hash: "e5c05349"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ Bir $M$ üzerindeki vektör alanı, her noktada bir teğet vektör seçer (@def:
 $\pi \colon E \to M$ bir vektör demeti olsun. $\pi \circ s = \mathrm{id}_M$ olan, yani her $p$ için $s(p) \in E_p$ olan bir $s \colon M \to E$ dönüşümüne $E$ demetinin bir **kesit**i (section of a bundle) denir. $s$ pürüzsüz ise buna pürüzsüz kesit denir. Bir $U$ açık kümesi üzerindeki kesit, $\pi^{-1}(U) \to U$ demetinin bir kesitidir ve yerel kesit adını alır. $E$'nin pürüzsüz kesitleri, işlemler her lifte yapılarak, bir $\Gamma(E)$ vektör uzayı oluşturur. Bu kesitleri pürüzsüz fonksiyonlarla da çarpabiliriz: $(fs)(p) = f(p) s(p)$.
 :::
 
+::: lean def:vbd-section
+:::
+
 Her demetin sıfır kesiti vardır: $p \mapsto 0_p$, yani $E_p$'nin sıfırı. Bu kesit pürüzsüzdür, çünkü bir yerel aşikârlaştırmada $p \mapsto (p, \mathbf{0})$ biçiminde yazılır. Genel olarak, $U$ üzerindeki bir yerel aşikârlaştırma $\Phi$, $U$ üzerindeki bir $s$ kesitini $\Phi(s(p)) = (p, \sigma(p))$ olacak şekilde bir $\sigma \colon U \to \mathbb{R}^k$ dönüşümüne çevirir. $s$, ancak ve ancak $\sigma$ pürüzsüzse pürüzsüzdür. $TM$'nin kesitleri Bölüm 5'teki vektör alanlarıdır. $T^*M$'nin kesitleri ise kovektör alanlarıdır. Bölüm 8 bunlara $1$-form der.
 
 ::: definition def:vbd-frame (Yerel çatı)
 $E$, rankı $k$ olan bir demet olsun. $E$'nin bir $U$ açık kümesi üzerindeki **yerel çatı**sı (local frame), her $p \in U$ için $s_1(p), \dots, s_k(p)$ kümesinin $E_p$'nin bir tabanı olduğu, $U$ üzerindeki $s_1, \dots, s_k$ pürüzsüz kesitlerinin bir ailesidir. $U = M$ ise buna global çatı denir.
+:::
+
+::: lean def:vbd-frame
 :::
 
 ::: example ex:vbd-coordinate-frame (Koordinat çatıları)
@@ -24,6 +30,9 @@ Bir $(U, (x^i))$ haritası, $TM$'nin $U$ üzerindeki $\partial/\partial x^1, \do
 
 ::: definition def:vbd-trivial (Aşikâr demet)
 $M$ üzerindeki rankı $k$ olan bir $E$ vektör demeti, $M \times \mathbb{R}^k$ çarpımına izomorfsa, yani bir global aşikârlaştırması varsa **aşikâr demet** (trivial bundle) adını alır. $M \times \mathbb{R}^k$ çarpım demeti için $\varepsilon^k$ yazarız.
+:::
+
+::: lean def:vbd-trivial
 :::
 
 ::: theorem thm:vbd-frame-trivial (Çatılar ve aşikârlaştırmalar) {lean="none: this library has not stated it yet"}
@@ -40,6 +49,9 @@ Demek ki bir doğru demeti, ancak ve ancak hiçbir yerde sıfır olmayan pürüz
 
 ::: definition def:vbd-parallelizable (Paralelleştirilebilir manifold)
 Pürüzsüz bir $M$ manifoldunun $TM$ teğet demeti aşikârsa, yani $TM$'nin bir global çatısı varsa, $M$'ye **paralelleştirilebilir** (parallelizable) manifold denir.
+:::
+
+::: lean def:vbd-parallelizable
 :::
 
 $\mathbb{R}^n$'nin her açık kümesi, $\partial/\partial x^1, \dots, \partial/\partial x^n$ çatısıyla paralelleştirilebilirdir. Çember, @sec:vbd-pictures içindeki $\partial_\theta$ çatısıyla paralelleştirilebilirdir. @eq:smf-torus ile verilen dönel simitte, $\partial/\partial u$ ve $\partial/\partial v$ açı alanları bütün $T^2$ üzerinde pürüzsüzdür, çünkü iki açı haritası arasındaki fark bir ötelemedir. Bu alanlar her teğet düzlemin bir tabanıdır. Böylece simit paralelleştirilebilirdir (@exr:vbd-tt2). Sıradaki örnek $S^3$ küresidir. $\mathbb{R}^4$'ün bir noktasını $i^2 = j^2 = k^2 = ijk = -1$ olmak üzere $q = x_1 + x_2 i + x_3 j + x_4 k$ kuaterniyonu olarak yazın.

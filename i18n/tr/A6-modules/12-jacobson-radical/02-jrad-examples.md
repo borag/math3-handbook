@@ -1,7 +1,7 @@
 ---
 title: Örnekler
 source: content/A6-modules/12-jacobson-radical/02-jrad-examples.md
-source_hash: "04eba6cd"
+source_hash: "d288edc4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $R$'nin bir $I$ sol idealinin her elemanı nilpotent ise bu ideale **nil ideal** denir. Bir $m \geq 1$ için $I^m = 0$ ise bu ideale **nilpotent ideal** denir. Burada $I^m$, bütün $x_i \in I$ için $x_1 \cdots x_m$ çarpımlarının toplamlarından oluşan kümedir.
 :::
 
+::: lean def:jrad-nil-ideal
+:::
+
 Nilpotent bir sol ideal nildir, çünkü $x^m \in I^m$. Karşıtı doğru değildir. $R = k[x_1, x_2, \dots]/(x_1^2, x_2^3, x_3^4, \dots)$ halkasında $I$, $x_i$'ler tarafından üretilen ideal olsun. $I$'nın her elemanı, sabit terimi $0$ olan ve sonlu sayıda, birbiriyle değişmeli nilpotent elemana bağlı bir polinomdur, bu yüzden nilpotenttir. Ama $x_n^n \neq 0$ elemanı $I^n$ içindedir, bu yüzden her $n$ için $I^n \neq 0$.
 
 ::: proposition prop:jrad-nil-in-radical (Nil idealler radikalin içindedir)
@@ -20,6 +23,9 @@ $R$'nin her nil sol ideali $I$, $J(R)$ içindedir.
 
 ::: proof
 $x \in I$ ve $r \in R$ olsun. O zaman $rx \in I$ nilpotenttir, bu yüzden @prop:jrad-unit-criterion gereğince $1 - rx$ tersinirdir. @thm:jrad-characterizations gereğince $x \in J(R)$.
+:::
+
+::: lean prop:jrad-nil-in-radical
 :::
 
 Değişmeli bir halkada nilpotent elemanlar bir ideal oluşturur, bu yüzden $J(R)$ içindedirler.

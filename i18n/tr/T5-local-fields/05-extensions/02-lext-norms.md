@@ -1,7 +1,7 @@
 ---
 title: "Bir vektör uzayı üzerindeki normlar"
 source: content/T5-local-fields/05-extensions/02-lext-norms.md
-source_hash: "4b02e9dd"
+source_hash: "3b740d9b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ \lVert e_i + w \rVert \geq \rho \quad \text{şunların her biri için: } w \i
 Şimdi $x = \sum x_ie_i \neq 0$ olsun ve $x_j$, mutlak değeri en büyük olan bir koordinat olsun. O zaman $x_j^{-1}x \in e_j + W_j$'dir. Demek ki $\lVert x \rVert \geq \rho\lvert x_j \rvert = \rho\lVert x \rVert_{\max}$ olur.
 
 Demek ki her norm maksimum normuna denktir ve $V$ onun için tamdır.
+:::
+
+::: lean thm:lext-norms
 :::
 
 $K = \mathbb{R}$ ise kompakt birim küreyle daha kısa bir ispat vardır (@prop:nsp-norms-equivalent). Bizim $K$'mizin yerel kompakt olması gerekmez ve ispat yalnızca $K$'nin tam olmasını kullanır.

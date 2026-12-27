@@ -1,7 +1,7 @@
 ---
 title: Frobenius teoremi
 source: content/G4-manifolds/11-frobenius/03-frb-frobenius.md
-source_hash: "9111a5f7"
+source_hash: "2fde2346"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Düz bir harita. (a) $du = yu \, dx + xu \, dy$ düzlemlerinin $\lvert x \rvert,
 
 ::: definition def:frb-flat-chart (Düz harita)
 $\mathcal{D}$, $M$ üzerinde rankı $k$ olan bir distribüsyon olsun. Her $q \in U$ için $\mathcal{D}_q$, $q$ noktasında $\partial/\partial x^1, \dots, \partial/\partial x^k$ tarafından geriliyorsa $(U, (x^i))$ haritasına $\mathcal{D}$ için düz denir.
+:::
+
+::: lean def:frb-flat-chart
 :::
 
 Düz bir haritada $x^{k+1} = c^{k+1}, \dots, x^n = c^n$ dilimleri integral manifoldlarıdır. Bu yüzden her noktada düz haritası olan bir distribüsyon integrallenebilirdir. $\mathbb{R}^3 \setminus \{0\}$ üzerinde, küresel açılar ve yarıçap bu sırayla alındığında, $z$ ekseninden uzakta $p^\perp$ düzlemleri için, eksene yakın yerlerde ise bir dönmeden sonra, düz haritalar verir.

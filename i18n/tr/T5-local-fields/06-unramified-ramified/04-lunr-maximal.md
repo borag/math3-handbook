@@ -1,14 +1,14 @@
 ---
 title: "Maksimal dallanmamış genişleme"
 source: content/T5-local-fields/06-unramified-ramified/04-lunr-maximal.md
-source_hash: "62e0e026"
+source_hash: "8ae855e0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $K$'nin bütün dallanmamış genişlemelerini tek bir cismin içine koyabilir miyiz? Bunun için, dallanmamış genişlemelerin bir bileşik cisminin dallanmamış olması gerekir.
 
-::: proposition prop:lunr-composite (Kuleler ve bileşik cisimler)
+::: proposition prop:lunr-composite (Kuleler ve bileşik cisimler) {lean="none: this library has not stated the parts on the composite of two extensions yet"}
 $K$ ayrık bir değerlemeyle tam olsun ve bütün cisimler $K$'nin $\bar K$'deki sonlu genişlemeleri olsun.
 
 1. $K \subseteq L \subseteq M$ olsun. O zaman $M/K$ ancak ve ancak $L/K$ ve $M/L$ dallanmamış ise dallanmamıştır.

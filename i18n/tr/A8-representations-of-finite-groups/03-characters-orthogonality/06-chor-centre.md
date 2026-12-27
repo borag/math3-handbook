@@ -1,7 +1,7 @@
 ---
 title: "Grup cebirinin merkezi"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/06-chor-centre.md
-source_hash: "ebb7edf1"
+source_hash: "77711d2f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ $\chi \in \operatorname{Irr}(G)$ karakterinin temsili, $V$ üzerindeki $\rho$ ol
 
 ::: definition def:chor-central-character (Merkezî karakter)
 $\chi \in \operatorname{Irr}(G)$ verilsin. $\rho(z) = \omega_\chi(z)I$ olan $\omega_\chi: Z(\mathbb{C}[G]) \to \mathbb{C}$ dönüşümüne $\chi$'nin **merkezî karakter**i (central character) denir.
+:::
+
+::: lean def:chor-central-character
 :::
 
 $\rho$ bir cebir homomorfizması olduğundan $\omega_\chi$ de öyledir. $\rho(z_C) = \omega_\chi(z_C)I$ eşitliğinde iz almak, $g \in C$ için $|C|\chi(g) = \chi(1)\omega_\chi(z_C)$ verir, dolayısıyla

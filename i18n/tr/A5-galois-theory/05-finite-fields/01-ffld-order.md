@@ -1,7 +1,7 @@
 ---
 title: p^n elemanlı cisimler
 source: content/A5-galois-theory/05-finite-fields/01-ffld-order.md
-source_hash: "07ad26d1"
+source_hash: "5345081a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\mathbb{F}_p = \mathbb{Z}/p\mathbb{Z}$ cisimleri, A2 ve A4 içindeki sonlu cisi
 
 ::: definition def:ffld-finite-field (Sonlu cisim)
 Eleman sayısı sonlu olan cisme **sonlu cisim** (finite field) denir. Sonlu cisme **Galois cismi** (Galois field) de denir.
+:::
+
+::: lean def:ffld-finite-field
 :::
 
 Sonlu bir $F$ cismi $\mathbb{Q}$'yu içeremez, bu yüzden karakteristiği bir $p$ asalıdır ve asal cismi $\mathbb{F}_p$'dir. O zaman $F$, $\mathbb{F}_p$ üzerinde sonlu bir $n$ boyutlu vektör uzayıdır ve $p^n$ elemanı vardır. Bu, A2 içindeki @prop:fld-finite-field-size önermesidir. Bölüm 1'in diliyle $F/\mathbb{F}_p$, $n$ dereceli sonlu bir genişlemedir.

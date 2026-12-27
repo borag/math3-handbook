@@ -1,7 +1,7 @@
 ---
 title: Genişlemeyen dönüşümler ve Moreau zarfı
 source: content/C4-optimization/10-proximal-methods/03-prox-moreau.md
-source_hash: "bc364737"
+source_hash: "8e711374"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ $$ M_{\lambda f}(v) = \min_{x \in \mathbb{R}^n} \Big( f(x) + \frac{1}{2\lambda} 
 
 $x = v$ seçimi $M_{\lambda f}(v) \le f(v)$ verir. Zarf, $f = +\infty$ olan yerlerde bile her yerde sonludur. Kapalı dışbükey bir $C$ kümesinin gösterge fonksiyonu için zarf $\frac{1}{2\lambda} d(v, C)^2$ olur. Burada $d(v, C)$, $v$'nin $C$'ye uzaklığıdır.
 
-::: theorem thm:prox-moreau-smooth (Moreau zarfı pürüzsüzdür)
+::: theorem thm:prox-moreau-smooth (Moreau zarfı pürüzsüzdür) {lean="none: the proof of differentiability needs a long two sided estimate that Mathlib does not have"}
 $f$ has, dışbükey ve kapalı olsun ve $\lambda > 0$ olsun. O zaman $M_{\lambda f}$ dışbükeydir, $\mathbb{R}^n$ üzerinde türevlenebilirdir ve gradyanı şudur:
 $$ \nabla M_{\lambda f}(v) = \frac{1}{\lambda} \big( v - \operatorname{prox}_{\lambda f}(v) \big) , $$ {#eq:prox-envelope-gradient}
 Bu gradyan $\frac{1}{\lambda}$-Lipschitz'tir, dolayısıyla $M_{\lambda f}$ fonksiyonu $\frac{1}{\lambda}$-pürüzsüzdür. $M_{\lambda f}$ ile $f$ aynı minimum değere ve aynı minimum noktalarına sahiptir.
@@ -80,7 +80,7 @@ Mutlak değer $\lvert v \rvert$ (düz çizgi) ve $\lambda = \frac12$, $1$ ve $2$
 
 $f$ fonksiyonunun ve onun eşleniği $f^*$ fonksiyonunun (@def:cvxf-conjugate) proksimal operatörleri her vektörü iki parçaya ayırır.
 
-::: proposition prop:prox-moreau-decomposition (Moreau ayrışımı)
+::: proposition prop:prox-moreau-decomposition (Moreau ayrışımı) {lean="none: the proof needs subdifferentials of the conjugate function, which Mathlib does not have"}
 $f$ has, dışbükey ve kapalı olsun. O zaman her $v \in \mathbb{R}^n$ için şu eşitlik geçerlidir:
 $$ v = \operatorname{prox}_f(v) + \operatorname{prox}_{f^*}(v) . $$ {#eq:prox-moreau-decomposition}
 :::

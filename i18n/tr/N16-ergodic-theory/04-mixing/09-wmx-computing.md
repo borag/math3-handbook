@@ -1,7 +1,7 @@
 ---
 title: "Korelasyonları hesaplama"
 source: content/N16-ergodic-theory/04-mixing/09-wmx-computing.md
-source_hash: "860f2167"
+source_hash: "8d5b2f3c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ $n \ge 1$ olsun ve $h_k \ge n$ olan bir $k$ kulesi seçin. $x$, bu kulenin $i$ k
 ::: algorithm alg:wmx-correlation (Korelasyonlar, kesin olarak ve örneklemlerle)
 Girdi: bir $n \ge 1$ anı. Örneklem için ayrıca sonlu bir nokta kümesi üzerinde kesin olan bir $T$ dönüşümü, bir $A$ kümesi, bir $N$ sayısı ve rastgele sayılar.
 
-1. Kesin, Chacon dönüşümü için: $B_0, B_1, \dots$ kelimelerini, uzunluğu $h_k \ge n$ olan ilk $B_k$'ye kadar kurun.
+1. Kesin, Chacon dönüşümü için: $B_0, B_1, \dots$ kelimelerini, uzunluğu $h_k \ge n$ olan ilk $B_k$'ye kadar kurun. $p = 0$ olsun.
 2. $B_k(i) = 0$ olan her $i$ için $i + n$ yerine bakın. Bu yer $B_k$'nin içindeyse ve sembolü $0$ ise $p$'ye $2$ ekleyin. Dışındaysa $B_k$'nin $i + n - h_k$ ve $i + n - h_k - 1$ yerlerindeki her $0$ sembolü için $1$ ekleyin; $-1$ yeri bir ara kat sayılır.
 3. $p / 3^{k+1}$ kesrini çıktı olarak verin.
 4. Örneklem, herhangi bir sistem için: $N$ rastgele $x$ noktası seçin ve bunlardan $x \in A$ ve $T^n x \in A$ olanların $\hat p$ oranını, $\sqrt{\hat p (1 - \hat p) / N}$ standart hatasıyla çıktı olarak verin.

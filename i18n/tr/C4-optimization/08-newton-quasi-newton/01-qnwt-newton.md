@@ -1,7 +1,7 @@
 ---
 title: Minimizasyon için Newton yöntemi
 source: content/C4-optimization/08-newton-quasi-newton/01-qnwt-newton.md
-source_hash: "6e619ced"
+source_hash: "bf4b1429"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $A$ pozitif tanımlı olmak üzere $f(x) = \frac12 x^{\mathsf T} A x - b^{\maths
 
 Gradyan inişi koordinatlara bağlıdır: $z = \sqrt{\kappa} \, y$ ile vadi, gradyan inişinin tek adımda çözdüğü yuvarlak $\frac12 (x^2 + z^2)$ kasesine dönüşür. Newton yöntemi böyle bir değişimi görmez.
 
-::: proposition prop:qnwt-affine-invariance (Afin değişmezlik)
+::: proposition prop:qnwt-affine-invariance (Afin değişmezlik) {lean="none: the proof needs the chain rule for the Hessian, which Mathlib does not give in matrix form"}
 $A$ tersinir bir $n \times n$ matris olsun, $b \in \mathbb{R}^n$ ve $g(y) = f(Ay + b)$ olsun. $y_0 \in \mathbb{R}^n$ ve $x_0 = A y_0 + b$ alalım. $f$'nin $x_0$'dan başlayan Newton yinelemeleri $x_k$ tanımlı ise $g$'nin $y_0$'dan başlayan Newton yinelemeleri $y_k$ de tanımlıdır ve her $k$ için $x_k = A y_k + b$ olur.
 :::
 
@@ -50,7 +50,7 @@ $g$'nin gradyan adımı, $f$'nin koordinatlarında $-t A A^{\mathsf T} \nabla f(
 
 Aşağıda bir matrisin normu, $\lVert H \rVert = \max_{\lVert v \rVert = 1} \lVert H v \rVert$ operatör normudur. Simetrik bir $H$ için bu, $H$'nin özdeğerleri $\lambda$ üzerinden en büyük $\lvert \lambda \rvert$ değeridir.
 
-::: theorem thm:qnwt-local-quadratic (Yerel karesel yakınsama)
+::: theorem thm:qnwt-local-quadratic (Yerel karesel yakınsama) {lean="none: Mathlib has no convergence results for the Newton method in several variables"}
 $\mu > 0$ ve $L > 0$ olsun, $x^* \in \mathbb{R}^n$ alalım ve $f$, $\bar B = \{ x : \lVert x - x^* \rVert \le \mu / (2L) \}$ kapalı yuvarını içeren bir açık küme üzerinde $C^2$ sınıfından olsun. $\nabla f(x^*) = 0$ ve $\nabla^2 f(x^*) \succeq \mu I$ olduğunu ve şu koşulun sağlandığını varsayalım:
 $$ \lVert \nabla^2 f(x) - \nabla^2 f(y) \rVert \le L \lVert x - y \rVert \qquad \text{şu noktaların her biri için: } x, y \in \bar B . $$
 $x_k \in \bar B$ ise $\nabla^2 f(x_k) \succeq \frac{\mu}{2} I$ olur, $x_k$ noktasındaki Newton adımı tanımlıdır ve

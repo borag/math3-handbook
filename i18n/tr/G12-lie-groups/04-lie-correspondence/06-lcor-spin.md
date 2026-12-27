@@ -1,14 +1,14 @@
 ---
 title: "Spin grupları ve küçük boyutlu gruplar"
 source: content/G12-lie-groups/04-lie-correspondence/06-lcor-spin.md
-source_hash: "deb96cfe"
+source_hash: "f5726ae9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 @thm:gsub-pi1-classical gereğince $n \ge 3$ için $\pi_1(SO(n))$ grubunun iki elemanı vardır. Demek ki $SO(n)$'nin evrensel örtüsü iki yapraklıdır.
 
-::: definition def:lcor-spin (Spin grubu)
+::: definition def:lcor-spin (Spin grubu) {lean="none: Mathlib has the spin group from the Clifford algebra, but not as the universal covering group"}
 $n \ge 3$ olsun. $\mathrm{Spin}(n)$ **spin grubu** (spin group), $SO(n)$'nin evrensel örtü grubudur.
 :::
 

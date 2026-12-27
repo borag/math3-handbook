@@ -1,7 +1,7 @@
 ---
 title: "Tek bir atomun kararlılığı"
 source: content/N12-spectral-theory/10-schrodinger-operators/08-schr-stability.md
-source_hash: "33bb1014"
+source_hash: "16771ecf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $R$ yarıçapında bölünen $V = -Z/|x|$ için $N^2 = 4\pi Z^2 R$ ve $\lVert V_
 
 @eq:schr-explicit-bound sınırı en küçük özdeğeri denetler. Lieb ve Thirring'in eşitsizliği [@liebthirring1975] hepsini birden denetler. Öyle bir $L$ sabiti vardır ki $V \in L^2 + L^\infty$ olan ve negatif kısmı $V_- = \max(-V, 0) \in L^{5/2}(\mathbb{R}^3)$ olan her gerçek $V$ için, $-\Delta + V$'nin katlılıklarına göre yinelenen $E_1 \le E_2 \le \cdots$ negatif özdeğerleri şunu sağlar:
 $$ \sum_j |E_j| \le L \int_{\mathbb{R}^3} V_-(x)^{5/2} \, dx . $$ {#eq:schr-lieb-thirring}
-Hidrojen için iki taraf da sonsuzdur: $\sum_n n^2 \cdot \frac{1}{4n^2} = \infty$'dur ve $|x|^{-5/2}$ sonsuzda integrallenebilir değildir. $\frac52$ üssünü @prop:ston-dilation içindeki ölçekleme zorunlu kılar. Maddenin kararlılığını ilk olarak Dyson ve Lenard ispatladı. Lieb ve Thirring, eşitsizliğin dual bir biçimiyle, fermiyonlar için bir kinetik enerji sınırıyla, kısa bir ispat verdi: $N$ elektronun ve yükleri sınırlı $K$ çekirdeğin enerjisi en az $-C(N + K)$'dir. Bunu C14 ele alır; [@liebseiringer2010, Bölüm 4] eşitsizliği ispatlar.
+Hidrojen için iki taraf da sonsuzdur: $\sum_n n^2 \cdot \frac{1}{4n^2} = \infty$'dur ve $|x|^{-5/2}$ sonsuzda integrallenebilir değildir. $\frac52$ üssünü @prop:ston-dilation içindeki ölçekleme zorunlu kılar. Maddenin kararlılığını ilk olarak Dyson ve Lenard ispatladı. Lieb ve Thirring, eşitsizliğin dual bir biçimiyle, fermiyonlar için bir kinetik enerji sınırıyla, kısa bir ispat verdi. Bu ispat, $N$ elektronun ve yükleri sınırlı $K$ çekirdeğin enerjisinin en az $-C(N + K)$ olduğunu gösterir. Bunu, planlanan C39 Kuantum Çok Cisim Sistemleri cildi ele alır; [@liebseiringer2010, Bölüm 4] eşitsizliği ispatlar.
 
 ::: check chk:schr-stability
 1. @eq:schr-stability eşitsizliğini kullanarak, sabit tutulan bir $y \in \mathbb{R}^3$ için $-\Delta - 1/|x| - 1/|x - y|$'nin bir alt sınırını bulun.

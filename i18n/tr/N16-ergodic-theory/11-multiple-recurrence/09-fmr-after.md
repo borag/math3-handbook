@@ -1,7 +1,7 @@
 ---
 title: "Sonrası ve hesaplama"
 source: content/N16-ergodic-theory/11-multiple-recurrence/09-fmr-after.md
-source_hash: "929511ab"
+source_hash: "7d873de5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: example ex:fmr-base-three (3 tabanında iki basamak)
 $S$, 3 tabanında yalnızca $0$ ve $1$ basamakları olan $x \ge 0$ tam sayılarının kümesi olsun. $3^n$'nin altında bunlardan $2^n$ tane vardır. Bunların hiçbir üçü aritmetik dizi oluşturmaz (@exr:fmr-base-three). $1 + S$ ile bu, $r_3(3^n) \ge 2^n$ verir, yani $N = 3^n$ için $r_3(N) \ge N^{\log 2 / \log 3} = N^{0.6309\ldots}$'dur.
 
-$S$ kümesi, $0, 1, 2, \dots$ sayılarından sırayla geçip kendinden öncekilerle bir aritmetik diziyi tamamlamayan her sayıyı aldığımızda elde ettiğimiz kümedir de. Çünkü $x$'in bir $2$ basamağı olsun. $a$'yı bulmak için $x$'in her $2$ basamağının yerine $0$, $b$'yi bulmak için de yerine $1$ koyun. O zaman $a, b \in S$, $a < b < x$ ve $a + x = 2b$'dir.
+$S$ kümesi, $0, 1, 2, \dots$ sayılarından sırayla geçip daha önce alınan sayılarla bir aritmetik diziyi tamamlamayan her sayıyı aldığımızda elde ettiğimiz kümedir de. Çünkü $x$'in bir $2$ basamağı olsun. $a$'yı bulmak için $x$'in her $2$ basamağının yerine $0$, $b$'yi bulmak için de yerine $1$ koyun. O zaman $a, b \in S$, $a < b < x$ ve $a + x = 2b$'dir.
 :::
 
 ## Behrend'in kümeleri

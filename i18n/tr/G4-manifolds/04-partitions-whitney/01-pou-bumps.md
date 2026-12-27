@@ -1,7 +1,7 @@
 ---
 title: Tümsek fonksiyonları
 source: content/G4-manifolds/04-partitions-whitney/01-pou-bumps.md
-source_hash: "72defda3"
+source_hash: "ff93a279"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$ \frac{g^{(k)}(t)}{t} = s \, p_k(s) \, e^{-s} \longrightarrow 0 \qquad (t \to 
 çünkü $e^{s}$, $s$'nin her polinomundan daha hızlı büyür. Böylece $g^{(k+1)}(0) = 0$ olur. Aynı limit, $t \to 0^+$ iken $g^{(k+1)}(t) \to 0$ olduğunu da gösterir, dolayısıyla her türev $0$'da süreklidir.
 :::
 
+::: lean lem:pou-flat
+:::
+
 İlk polinomlar $p_1(s) = s^2$ ve $p_2(s) = s^4 - 2s^3$'tür. Böylece $t > 0$ için $g'(t) = e^{-1/t}/t^2$ ve $g''(t) = (1 - 2t) e^{-1/t}/t^4$ olur. @fig:pou-bump (a) $g$, $g'$ ve $g''$ fonksiyonlarını çizer. Üçü de $0$'da eksenden o kadar yavaş ayrılır ki hiçbir türev köşeyi göremez.
 
 $g$ fonksiyonunun $0$'daki Taylor serisi $0$'dır ve $g$, $t > 0$ için $0$ değildir. Dolayısıyla $g$ pürüzsüzdür ama $0$'da analitik değildir. Bu bir kusur değildir. Bir aralık üzerinde analitik olan ve daha küçük bir açık aralıkta sıfır olan bir fonksiyon, bütün aralıkta sıfırdır. Yani analitik bir fonksiyon, bir noktanın yakınında $1$ ve başka bir noktanın yakınında $0$ olamaz. Bu yüzden tümsek fonksiyonları, analitik olmayan pürüzsüz fonksiyonlar olmak zorundadır. Pürüzsüz manifoldlar teorisinin analitik fonksiyonları değil pürüzsüz fonksiyonları kullanmasının ana nedeni budur.
@@ -48,6 +51,9 @@ Bu durumda $h$ fonksiyonu $\mathbb{R}$ üzerinde pürüzsüzdür, $t \le 0$ içi
 Payda her $t$ için pozitiftir: $t > 0$ için $g(t)$ terimi pozitiftir ve $t \le 0$ için $g(1 - t)$ terimi pozitiftir. Yani $h$, paydası hiçbir yerde $0$ olmayan pürüzsüz fonksiyonların bölümüdür ve pürüzsüzdür. $t \le 0$ için pay $0$'dır. $t \ge 1$ için $g(1 - t) = 0$ ve $h(t) = 1$ olur. $0 < t < 1$ için iki terim de pozitiftir, dolayısıyla $0 < h(t) < 1$ olur. $h(t) + h(1 - t)$ toplamının payı $g(t) + g(1 - t)$'dir ve paydaya eşittir. Son olarak $0 < t < 1$ için $1/h(t) = 1 + g(1 - t)/g(t)$ olur ve $g(1 - t)/g(t) = \exp\big( 1/t - 1/(1 - t) \big)$ oranı $t$ arttıkça azalır.
 :::
 
+::: lean lem:pou-step
+:::
+
 @fig:pou-bump (b) $h$ fonksiyonunu ve türevini çizer. Türev, $(0, 1)$ üzerinde pozitif ve başka yerlerde $0$ olan pürüzsüz bir fonksiyondur ve bütün türevleri $0$ ve $1$ noktalarında $0$'dır.
 
 ## Öklid uzayında tümsek fonksiyonları
@@ -64,6 +70,9 @@ Bir öteleme $b_{r,R}(\mathbf{x} - \mathbf{a})$, $\bar{B}_r(\mathbf{a})$ üzerin
 
 ::: definition def:pou-bump (Tümsek fonksiyonu)
 $M$ pürüzsüz bir manifold, $A \subseteq M$ kapalı bir küme ve $U \supseteq A$ açık bir küme olsun. $A$ için $U$ içinde desteklenen bir **tümsek fonksiyonu** (bump function), $A$ üzerinde $\psi = 1$ ve $\operatorname{supp} \psi \subseteq U$ olan pürüzsüz bir $\psi \colon M \to [0, 1]$ fonksiyonudur.
+:::
+
+::: lean def:pou-bump
 :::
 
 Yani $b_{r,R}$, $\bar{B}_R$'yi içeren her açık kümede desteklenen, örneğin $R' > R$ için $B_{R'}$ içinde desteklenen, $\bar{B}_r$ için bir tümsek fonksiyonudur. @lem:tgt-bump içindeki fonksiyon, bir noktanın kapalı bir komşuluğu için, verilen bir $W$ açık komşuluğunda desteklenen bir tümsek fonksiyonudur. Bir manifold üzerinde noktalar için tümsek fonksiyonları, bir harita aracılığıyla $\mathbb{R}^n$ üzerindeki tümseklerden elde edilir. Keyfî kapalı kümeler için tümsek fonksiyonları aynı anda birçok harita gerektirir ve @prop:pou-cutoff bunları bir birimin ayrışımı ile kurar.

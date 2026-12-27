@@ -1,7 +1,7 @@
 ---
 title: "Newton çokgenleri"
 source: content/T5-local-fields/05-extensions/05-lext-newton-polygon.md
-source_hash: "069f9152"
+source_hash: "133797f9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $g(x)$'in köklerinin büyüklükleri katsayılarının büyüklüklerinden okun
 
 ::: definition def:lext-newton-polygon (Newton çokgeni)
 $a_i \neq 0$ olan $(i, v(a_i))$ noktalarının dışbükey örtüsünün alt sınırına, $g(x)$'in **Newton çokgeni** (Newton polygon) denir. Bu, bütün $i$'ler için $h(i) \leq v(a_i)$ olan, $[0, n]$ üzerindeki en büyük dışbükey $h$ fonksiyonunun grafiğidir. *Kenarları*, grafiğin maksimal doğru parçalarıdır. Bir kenarın bir *eğimi* ve bir *uzunluğu* vardır; uzunluk, kenarın yatay eksene izdüşümünün uzunluğudur.
+:::
+
+::: lean def:lext-newton-polygon
 :::
 
 Eğimler soldan sağa artar ve uzunlukların toplamı $n$'dir. Kenarların uç noktalarına *köşe* denir. Her köşe, $(i, v(a_i))$ noktalarından biridir.

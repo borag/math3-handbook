@@ -1,7 +1,7 @@
 ---
 title: "Üniter temsiller"
 source: content/G12-lie-groups/07-peter-weyl-theorem/07-pewe-unitary.md
-source_hash: "e1bd2ab2"
+source_hash: "daf7bba9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $L^2(G)$, sonlu boyutlu temsillerin bir toplamıdır. Aynısı, kompakt bir grub
 
 ::: definition def:pewe-unitary (Üniter temsil)
 $G$'nin bir $H$ Hilbert uzayı üzerindeki bir [üniter temsil]{.idx}i, $G$'den $H$'nin üniter operatörlerinin grubuna giden ve her $v \in H$ için $g \mapsto gv$ dönüşümünü sürekli kılan bir homomorfizmadır.
+:::
+
+::: lean def:pewe-unitary
 :::
 
 Operatör normunda süreklilik istemek fazla olurdu. Çemberin düzenli temsilinde $a = e^{i\pi/m}$ olsun. O zaman $R_a$, $e^{imt}$'yi onun negatifine götürür, dolayısıyla $m \to \infty$ iken $a \to 1$ olduğu hâlde $\lVert R_a - I \rVert = 2$'dir.

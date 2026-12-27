@@ -1,7 +1,7 @@
 ---
 title: "Yoğunluklar"
 source: content/N16-ergodic-theory/01-measure-preserving/05-mps-density.md
-source_hash: "68a19d45"
+source_hash: "7ba850c7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -43,8 +43,8 @@ $(0, 1)$ üzerinde $Tx = 4x(1 - x)$ ve $0 < y < 1$ olsun. $y$'nin ters görünt�
 :::
 
 ::: example ex:mps-gauss (Gauss dönüşümü)
-$(0, 1)$ üzerinde $Gx = \frac1x - \lfloor \frac1x \rfloor$ olsun; $Gx = 0$ değerinin yerine başka herhangi bir değer konsun. $(\frac{1}{n+1}, \frac1n)$ üzerindeki kol, $n = 1, 2, \dots$ için $y$'nin $x = \frac{1}{n + y}$ ters görüntüsünü verir ve $\lvert G'(x) \rvert = x^{-2} = (n + y)^2$'dir. $\rho(x) = \frac{1}{\ln 2} \cdot \frac{1}{1 + x}$ alın. O zaman
-$$ \mathcal{L} \rho(y) = \frac{1}{\ln 2} \sum_{n \ge 1} \frac{1}{(n + y)^2} \cdot \frac{n + y}{n + y + 1} = \frac{1}{\ln 2} \sum_{n \ge 1} \left( \frac{1}{n + y} - \frac{1}{n + y + 1} \right) = \frac{1}{\ln 2} \cdot \frac{1}{1 + y} . $$
+$(0, 1)$ üzerinde $Gx = \frac1x - \lfloor \frac1x \rfloor$ olsun; $Gx = 0$ değerinin yerine başka herhangi bir değer konsun. $(\frac{1}{n+1}, \frac1n)$ üzerindeki kol, $n = 1, 2, \dots$ için $y$'nin $x = \frac{1}{n + y}$ ters görüntüsünü verir ve $\lvert G'(x) \rvert = x^{-2} = (n + y)^2$'dir. $\rho(x) = \frac{1}{\log 2} \cdot \frac{1}{1 + x}$ alın. O zaman
+$$ \mathcal{L} \rho(y) = \frac{1}{\log 2} \sum_{n \ge 1} \frac{1}{(n + y)^2} \cdot \frac{n + y}{n + y + 1} = \frac{1}{\log 2} \sum_{n \ge 1} \left( \frac{1}{n + y} - \frac{1}{n + y + 1} \right) = \frac{1}{\log 2} \cdot \frac{1}{1 + y} . $$
 Demek ki $\rho$ değişmezdir ve $\int_0^1 \rho \, dm = 1$'dir. Bölüm 6 bu yoğunluğu, sürekli kesirlerin basamaklarını saymak için kullanır.
 :::
 

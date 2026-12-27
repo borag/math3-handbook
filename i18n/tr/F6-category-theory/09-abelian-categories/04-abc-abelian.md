@@ -1,7 +1,7 @@
 ---
 title: "Abel kategorileri"
 source: content/F6-category-theory/09-abelian-categories/04-abc-abelian.md
-source_hash: "48e80455"
+source_hash: "f9700579"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -74,6 +74,9 @@ $\mathsf{Ab}$'nin, sonlu ranklı serbest Abel gruplarından oluşan $\mathcal{F}
 $\mathcal{F}$ kategorisi $0$'ı içerir ve direkt toplamlar altında kapalıdır, dolayısıyla toplamsaldır. $f \colon \mathbb{Z}^k \to \mathbb{Z}^n$ olsun. $\mathsf{Ab}$'deki çekirdeği $\mathbb{Z}^k$'nin bir alt grubudur, dolayısıyla sonlu ranklı bir serbest gruptur (@thm:snf-submodule-free). $\mathcal{F}$'nin içindedir, dolayısıyla $\mathcal{F}$'de bir çekirdektir. Koçekirdek için $S$, bir $a \ne 0$ tam sayısı için $a y \in \operatorname{im} f$ olan $y \in \mathbb{Z}^n$'lerin kümesi olsun. O zaman $S$ bir alt gruptur ve $\mathbb{Z}^n / S$ burulmasızdır, dolayısıyla serbesttir (@cor:snf-torsion-free). $F$ serbest olmak üzere $h \colon \mathbb{Z}^n \to F$ ve $h f = 0$ olsun. $a y \in \operatorname{im} f$ olan $y \in S$ için $a h(y) = 0$ elde ederiz, dolayısıyla $F$ burulmasız olduğundan $h(y) = 0$ olur. Demek ki $h$, $S$ üzerinde sıfırdır ve $\mathbb{Z}^n \to \mathbb{Z}^n / S$ üzerinden tek bir biçimde çarpanlara ayrılır. Demek ki bu dönüşüm $f$'nin $\mathcal{F}$'deki bir koçekirdeğidir.
 
 Şimdi $f = 2 \colon \mathbb{Z} \to \mathbb{Z}$ olsun. Çekirdeği $0$'dır, dolayısıyla @prop:abc-mono-kernel gereğince $f$ monodur. Burada $S = \mathbb{Z}$'dir, dolayısıyla $\mathcal{F}$'deki koçekirdeği $\mathbb{Z} \to 0$'dır ve dual önerme gereğince $f$ epidir. Ama $1 \notin 2 \mathbb{Z}$ olduğundan $f$ bir izomorfizma değildir. @def:abc-abelian ardındaki açıklama gereğince $\mathcal{F}$ bir Abel kategorisi değildir.
+:::
+
+::: lean prop:abc-free-not-abelian
 :::
 
 @thm:abc-coimage-image diliyle, $2$ dönüşümünün koimgesi $\mathbb{Z} / 0 = \mathbb{Z}$, görüntüsü $\ker(\mathbb{Z} \to 0) = \mathbb{Z}$'dir ve $\bar f = 2$ bir izomorfizma değildir. İki kategori türü daha, başka nedenlerle Abel kategorisi değildir.

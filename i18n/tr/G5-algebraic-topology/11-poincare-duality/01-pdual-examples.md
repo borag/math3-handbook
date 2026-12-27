@@ -1,7 +1,7 @@
 ---
 title: "Dual hücreler"
 source: content/G5-algebraic-topology/11-poincare-duality/01-pdual-examples.md
-source_hash: "15da6e66"
+source_hash: "074f8a28"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bu kısım, üçgenlenmiş yüzeyler için dualiteyi Poincaré'nin dual hücrele
 
 $\mathcal{K}$, çokyüzlüsü kapalı bir $M$ yüzeyi olan sonlu bir simpleksel kompleks (@def:shom-simplicial-complex) olsun. Her ayrıtın tam olarak iki üçgende bulunduğunu ve her $v$ köşesindeki üçgenlerin, iki komşunun $v$'de bir ayrıtı paylaştığı tek bir çevrim oluşturduğunu varsayıyoruz. Bölüm 5 ve 6'daki bütün üçgenlemelerin bu iki özelliği vardır. Bir $s$ simpleksinin ağırlık merkezi için $b(s)$ yazın. $\mathcal{K}$'nin barisentrik altbölüntüsünün (@def:exc-subdivision) simpleksleri, $s_0 \subsetneq s_1 \subsetneq \cdots \subsetneq s_m$ olmak üzere $[b(s_0), \ldots, b(s_m)]$'dir.
 
-::: definition def:pdual-dual-cells (Dual hücreler)
+::: definition def:pdual-dual-cells (Dual hücreler) {lean="none: the definition uses the barycentric subdivision of a simplicial complex, which Mathlib does not have"}
 $\mathcal{K}$'nin bir $s$ simpleksinin $s^\vee$ dual hücresi, barisentrik altbölüntünün, $s_0 = s$ olan $[b(s_0), \ldots, b(s_m)]$ simplekslerinin birleşimidir. $s^\vee$ hücreleri $M$'nin **dual hücre ayrışımı**nı (dual cell decomposition) oluşturur.
 :::
 
@@ -24,7 +24,7 @@ Bir yüzey üzerinde üç durum vardır.
 
 Demek ki $d$ ayrıtı olan bir köşe, $d$ kenarlı bir çokgen verir. @fig:pdual-opening içindeki simit üzerinde her köşenin $6$ ayrıtı vardır ve köşelerin dual hücreleri altıgendir.
 
-::: proposition prop:pdual-dual-surface (Üçgenlenmiş bir yüzey için dualite)
+::: proposition prop:pdual-dual-surface (Üçgenlenmiş bir yüzey için dualite) {lean="none: the statement uses dual cells, which this library has not defined yet"}
 $\mathcal{K}$, yukarıdaki gibi, kapalı bir $M$ yüzeyini $V$ köşe, $E$ ayrıt ve $F$ üçgenle üçgenlesin.
 
 1. Dual hücreler, $M$ üzerinde $0$ boyutlu $F$, $1$ boyutlu $E$ ve $2$ boyutlu $V$ hücresi olan bir CW yapısının hücreleridir.

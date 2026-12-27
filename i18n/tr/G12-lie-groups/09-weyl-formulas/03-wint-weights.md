@@ -1,7 +1,7 @@
 ---
 title: "Ağırlıklar ve kafesler"
 source: content/G12-lie-groups/09-weyl-formulas/03-wint-weights.md
-source_hash: "274b062d"
+source_hash: "71698d67"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Bir $T$ simidinin indirgenemez temsilleri, $\lambda \in X^*(T)$ olan $e^\lambda$
 $T$'nin **eş karakter kafesi** (cocharacter lattice) $X_*(T) = \{H \in i\mathfrak{t} : \exp(2\pi iH) = e\}$'dir.
 :::
 
+::: lean def:wint-cocharacter-lattice
+:::
+
 ::: definition def:wint-integral-weights (Tam ağırlıklar)
 $T$ için bir **analitik olarak tam ağırlık** (analytically integral weight), şu kümenin bir elemanıdır:
 $$ X^*(T) = \{\lambda \in i\mathfrak{t}^* : \lambda(H) \in \mathbb{Z} \text{ şunların her biri için: } H \in X_*(T)\} . $$ {#eq:wint-integral}
 Her $\alpha \in \Phi^+$ için $\lambda(\alpha^\vee) \ge 0$ ise ağırlık baskındır.
+:::
+
+::: lean def:wint-integral-weights
 :::
 
 Bunlar @eq:mtor-lattices içindeki kafeslerdir ve ikisinin de rankı $\dim T$'dir. A9'da bir ağırlık, eş kökler üzerindeki değerleri tam sayı ise tamdır. Şöyle yazarız:

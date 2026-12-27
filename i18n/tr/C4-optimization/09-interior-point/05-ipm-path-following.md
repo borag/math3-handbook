@@ -1,14 +1,14 @@
 ---
 title: Doğrusal programlar için yol izleme
 source: content/C4-optimization/09-interior-point/05-ipm-path-following.md
-source_hash: "fd24edde"
+source_hash: "a0766481"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Doğrusal bir program için engel yönteminin daha keskin bir biçimi vardır. @eq:lpsx-standard standart biçimini ve @eq:lpsx-dual dualini alın; dual aylak değişken $s = c - A^{\mathsf T} y$ olsun. $A$'nın rankı $m$ olsun. $x \ge 0$ koşulunun engeli $-\sum_j \log x_j$'dir ve parametreyi $\mu = 1/t$ diye yazarız. Böylece merkezleme problemi “$Ax = b$ koşuluyla $\langle c, x \rangle - \mu \sum_j \log x_j$ ifadesini minimize edin” olur. Optimallik koşulları $x$, $y$ ve $s$'ye aynı biçimde davranır.
 
-::: proposition prop:ipm-relaxed-kkt (Doğrusal programın merkezî yolu)
+::: proposition prop:ipm-relaxed-kkt (Doğrusal programın merkezî yolu) {lean="none: the proof needs Lagrange multipliers for linear constraints with a long argument on the range of the transpose"}
 $\mu > 0$ olsun ve $Ax = b$ koşulunu sağlayan $x > 0$ alın. O zaman $x$, ancak ve ancak şu koşulları sağlayan $y$ ve $s$ varsa $\{ Ax = b \}$ üzerinde $\langle c, x \rangle - \mu \sum_j \log x_j$ ifadesini minimize eder:
 $$ A^{\mathsf T} y + s = c , \qquad x_j s_j = \mu \quad (j = 1, \dots, n) . $$ {#eq:ipm-relaxed-kkt}
 Bu durumda $s > 0$ olur ve çiftin @eq:lpsx-gap boşluğu $\langle c, x \rangle - \langle b, y \rangle = \langle x, s \rangle = n \mu$ değerindedir.
@@ -36,7 +36,7 @@ $\mathcal{N}_2(\theta)$ içinde her $x_j s_j$ çarpımı $(1 - \theta) \mu$ ile 
 $$ \begin{bmatrix} A & 0 & 0 \\ 0 & A^{\mathsf T} & I \\ S & 0 & X \end{bmatrix} \begin{bmatrix} \Delta x \\ \Delta y \\ \Delta s \end{bmatrix} = \begin{bmatrix} r_p \\ r_d \\ r_c \end{bmatrix} , $$ {#eq:ipm-newton-system}
 Burada artıklar $r_p = b - Ax$, $r_d = c - A^{\mathsf T} y - s$ ve $r_c = \sigma \mu e - XSe$'dir. Olurlu bir noktada $r_p = 0$ ve $r_d = 0$ olur. $\sigma = 1$ seçimi, aynı $\mu$'ya sahip yol noktasını hedefler; $\sigma = 0$ ise çözümü hedefler. Kısa adım yöntemi $1$'e yakın bir $\sigma$ ve tam adımı alır.
 
-::: algorithm alg:ipm-short-step (Kısa adımlı yol izleme)
+::: algorithm alg:ipm-short-step (Kısa adımlı yol izleme) {lean="none: the routine works with floating point numbers and a tolerance, and Mathlib has no specification for its output"}
 Girdi: $(x, y, s) \in \mathcal{N}_2(0.4)$ noktası ve bir $\varepsilon > 0$ toleransı.
 1. $\sigma = 1 - 0.4/\sqrt n$ olsun
 2. $\mu = \langle x, s \rangle / n \ge \varepsilon$ iken:
@@ -61,7 +61,7 @@ x, y, s = step(x, 1, dx), step(y, 1, dy), step(s, 1, ds)
 
 Adım, $x_j s_j$ çarpımlarını sistemin belirlediği doğrusal bir kısımla ve ikinci mertebeden $\Delta x_j \Delta s_j$ kısmıyla değiştirir. Analiz, ikinci mertebeden kısmı sınırlar.
 
-::: proposition prop:ipm-newton-stays-near (İkinci mertebeden terim)
+::: proposition prop:ipm-newton-stays-near (İkinci mertebeden terim) {lean="none: the norm bounds on the Newton step need a long chain of estimates that Mathlib does not have"}
 $(x, y, s) \in \mathcal{N}_2(\theta)$ olsun ve $(\Delta x, \Delta y, \Delta s)$, @eq:ipm-newton-system sistemini $r_p = 0$, $r_d = 0$ ve $r_c = \sigma \mu e - XSe$ ile çözsün. O zaman $\langle \Delta x, \Delta s \rangle = 0$ olur ve şu eşitsizlik sağlanır:
 $$ \lVert \Delta X \Delta S e \rVert \le \frac{\theta^2 + n (1 - \sigma)^2}{2^{3/2} (1 - \theta)} \, \mu . $$
 :::
@@ -72,7 +72,7 @@ $$ \lVert \Delta X \Delta S e \rVert \le \frac{\theta^2 + n (1 - \sigma)^2}{2^{3
 2. $\langle u, v \rangle \ge 0$ olan $u$ ve $v$ vektörleri için $u_j v_j \le \frac14 (u_j + v_j)^2$ sınırı, $U = \operatorname{diag}(u)$ ve $V = \operatorname{diag}(v)$ olmak üzere $\lVert UVe \rVert \le 2^{-3/2} \lVert u + v \rVert^2$ sonucunu verir. $D = XS^{-1}$ ile bu sınırı $u = D^{-1/2} \Delta x$ ve $v = D^{1/2} \Delta s$ vektörlerine uygulayın; üçüncü satıra göre bunlar için $u + v = (XS)^{-1/2} r_c$ olur.
 3. $\sum_j x_j s_j = n \mu$ olduğundan $XSe - \mu e$ ve $e$ vektörleri ortogonaldir ve $\lVert r_c \rVert^2 = \lVert XSe - \mu e \rVert^2 + n (1 - \sigma)^2 \mu^2 \le (\theta^2 + n(1 - \sigma)^2) \mu^2$ olur. $\min_j x_j s_j \ge (1 - \theta) \mu$ değerine bölün.
 
-::: theorem thm:ipm-short-step (Kısa adım yöntemi)
+::: theorem thm:ipm-short-step (Kısa adım yöntemi) {lean="none: Mathlib has no convergence results for interior point methods"}
 @alg:ipm-short-step algoritması, $\mu_0$ dualite ölçüsüne sahip $(x_0, y_0, s_0) \in \mathcal{N}_2(0.4)$ noktasından başlasın. O zaman her yineleme $\mathcal{N}_2(0.4)$ içinde yer alır, $k$. yinelemenin dualite ölçüsü $\mu_k = \sigma^k \mu_0$ olur ve şu koşulu sağlayan her $k$ için $\mu_k < \varepsilon$ olur:
 $$ k \ge 2.5 \sqrt n \, \log \frac{\mu_0}{\varepsilon} . $$
 :::

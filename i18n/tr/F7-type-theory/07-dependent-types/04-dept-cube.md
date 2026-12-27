@@ -1,7 +1,7 @@
 ---
 title: "λ-küpü"
 source: content/F7-type-theory/07-dependent-types/04-dept-cube.md
-source_hash: "202ffb9b"
+source_hash: "b79cc738"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ Girdi: bir sistemin sıraları, aksiyomları ve kuralları, bir bağlam ve bir $
 3. $t = \Pi x{:}A.B$ ise $A$'nın $s_1$ sırasını, $x : A$ eklenmiş bağlamda $B$'nin $s_2$ sırasını çıkarın, her ikisini de normalleştirme farkıyla. $(s_1, s_2, s_3) \in \mathcal{R}$ ise $s_3$'ü döndürün, değilse “kural yok” hatasıyla başarısız olun.
 4. $t = \lambda x{:}A.b$ ise $x : A$ bildirimini ekleyin, $b$'nin $B$ tipini çıkarın, 3. adımla $\Pi x{:}A.B$'nin bir sırası olduğunu kontrol edin ve $\Pi x{:}A.B$ tipini döndürün.
 5. $t = f\,a$ ise $f$'nin tipini $\Pi x{:}A.B$ biçimine normalleştirin, $a$'nın $A'$ tipini çıkarın, $A$ ile $A'$ tiplerinin normal biçimlerini karşılaştırın ve $B[x := a]$ tipini döndürün.
+:::
+
+::: lean alg:dept-pts
 :::
 
 Adımlar üretimi izler ve normalleştirme @sec:dept-checking kısmındaki yöntemi kullanır. `pts.go` içindeki 3. adım şöyledir:

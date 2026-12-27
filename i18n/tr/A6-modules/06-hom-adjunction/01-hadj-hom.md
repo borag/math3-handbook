@@ -1,7 +1,7 @@
 ---
 title: Modüllerin Hom'u
 source: content/A6-modules/06-hom-adjunction/01-hadj-hom.md
-source_hash: "6e0ee3a9"
+source_hash: "c6016ebb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ N[I] = \{ n \in N : an = 0 \text{ şu değerlerin her biri için: } a \in I \
 1. $n = f(1 + I)$ olsun. $a \in I$ için $an = f(a + I) = f(0) = 0$ olur, yani $n \in N[I]$. Tersine, $n \in N[I]$ için $f_n(r + I) = rn$ olsun. $r + I = r' + I$ ise $r - r' \in I$ ve $(r - r')n = 0$ olur. Böylece $f_n$ iyi tanımlıdır ve $R$-doğrusaldır. $f(r + I) = rf(1 + I)$ olduğundan $f \mapsto f(1 + I)$ ile $n \mapsto f_n$ dönüşümleri birbirinin tersidir. İkisi de toplamsaldır.
 
 2. Burada $R$ değişmelidir, dolayısıyla $N[I]$ bir alt modüldür ve 1. maddedeki dönüşüm $R$-doğrusaldır. $N = R/(b)$ ve $I = (a)$ olsun. $a = da'$ ve $b = db'$ yazalım; burada $a'$ ile $b'$ aralarında asaldır. $x \in R$ için $b \mid ax$ ancak ve ancak $b' \mid a'x$ ise, yani $b' \mid x$ ise gerçekleşir. Böylece $N[(a)]$, $cb' + (b)$ sınıflarının kümesidir. $R$'den $N[(a)]$'ya giden $c \mapsto cb' + (b)$ örten dönüşümünün çekirdeği $\{c : db' \mid cb'\} = (d)$ olur. 1. madde gereğince $1 + (a)$'yı $cb' + (b)$'ye gönderen homomorfizma $x + (a) \mapsto cb'x + (b)$ dönüşümüdür.
+:::
+
+::: lean prop:hadj-cyclic-hom
 :::
 
 $R = \mathbb{Z}$ için 2. madde @prop:modh-hom-cyclic önermesidir. $\mathbb{Z}/4 \to \mathbb{Z}/6$ için $d = 2$ ve $b/d = 3$ bulunur, yani iki homomorfizma $x \mapsto 0$ ve $x \mapsto 3x$ dönüşümleridir. @fig:hadj-cyclic ikincisini çiziyor. $R = k[x]$ için 2. madde, @sec:hadj-commuting kısmının aracıdır.
@@ -59,6 +62,9 @@ $(M_i)_{i \in I}$ ve $(N_j)_{j \in J}$ sol $R$-modüllerinin aileleri olsun; $M$
 2. Çarpıma giden bir $f$ dönüşümü, koordinatları $\pi_j f$ ile belirlenir. Tersine, $f_j: M \to N_j$ dönüşümleri için $m \mapsto (f_j(m))_j$ dönüşümü $R$-doğrusaldır ve koordinatları $f_j$'dir.
 
 3. Sonlu $J$ için direkt toplam ve çarpım aynı modüldür. 1. ve 2. maddeler gereğince $f$, $f_{ji} = \pi_j f \iota_i$ dönüşümleriyle belirlenir. $\bigoplus_j N_j$'den çıkan bir $g$ için $\sum_j \iota_j \pi_j = 1$ kuralı $\pi_k g f \iota_i = \sum_j (\pi_k g \iota_j)(\pi_j f \iota_i)$ eşitliğini verir.
+:::
+
+::: lean prop:hadj-sums-products
 :::
 
 Üçüncü madde $J$'nin sonlu olmasını ister. Sonsuz $J$ için $\bigoplus_j N_j$'ye giden bir dönüşümün sonsuz sayıda sıfırdan farklı $\pi_j f$ koordinatı olabilir. Bu yüzden $\operatorname{Hom}(M, \bigoplus_j N_j)$, $\bigoplus_j \operatorname{Hom}(M, N_j)$'den büyük olabilir. $M = \bigoplus_{n \geq 1} \mathbb{Z}$ ve $J = \{1, 2, \dots\}$ olsun. $M$'nin birim dönüşümü $\operatorname{Hom}(M, \bigoplus_j \mathbb{Z})$ içindedir ama bütün koordinatları sıfırdan farklıdır, dolayısıyla $\bigoplus_j \operatorname{Hom}(M, \mathbb{Z})$ içinde değildir. Aynı şekilde 1. madde bir toplam değil, bir çarpım verir: $\operatorname{Hom}_{\mathbb{Z}}\bigl(\bigoplus_{n \geq 1} \mathbb{Z}, \mathbb{Z}\bigr) \cong \prod_{n \geq 1} \mathbb{Z}$ ve bu grup sayılabilir değildir.

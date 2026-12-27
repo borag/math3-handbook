@@ -1,7 +1,7 @@
 ---
 title: Fenchel dualitesi
 source: content/C4-optimization/04-lagrange-duality/06-ldual-fenchel.md
-source_hash: "8e295f81"
+source_hash: "f38de433"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Birçok problem, biri veriye, öteki cevabın yapısına karşılık gelen iki d
 
 ## Teorem
 
-::: theorem thm:ldual-fenchel (Fenchel dualitesi)
+::: theorem thm:ldual-fenchel (Fenchel dualitesi) {lean="none: the equality of the two values needs a separation argument that Mathlib does not have in this form"}
 $f \colon \mathbb{R}^n \to \mathbb{R}$ ve $g \colon \mathbb{R}^m \to \mathbb{R}$ dışbükey olsun ve $A$, $m \times n$ boyutlu bir matris olsun. Şunları tanımlayın:
 $$ p^* = \inf_x \big( f(x) + g(Ax) \big) , \qquad d^* = \sup_y \big( -f^*(A^{\mathsf T} y) - g^*(-y) \big) . $$ {#eq:ldual-fenchel}
 O zaman $d^* \le p^*$ olur. $p^*$ sonluysa $d^* = p^*$ olur ve supremuma ulaşılır.

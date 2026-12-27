@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/T5-local-fields/05-extensions/exercises.md
-source_hash: "a6fc710e"
+source_hash: "f53ee5d4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -102,6 +102,9 @@ $1 \leq a, b \leq 10$ ile $g(x) = x^4 + ax + b$ polinomlarını alın. Çift kat
 
 ::: exercise exr:lext-lean-spectral {level=2 lean=true}
 Lean'de, Mathlib ile, `K` Arşimetçi olmayan normlu bir cisim ve `L` cebirsel bir genişleme olsun. `K` tam ise `spectralNorm K L` fonksiyonu, @thm:lext-extension teoremindeki mutlak değerdir. Bunun `K` üzerinde verilmiş değerleri aldığını ve `a ^ 2 = algebraMap K L c` olan bir `a : L` elemanının büyüklüğünün `‖c‖ ^ (1 / 2 : ℝ)` olduğunu ispatlayın.
+:::
+
+::: lean exr:lext-lean-spectral
 :::
 
 ## Konuşalım

@@ -1,7 +1,7 @@
 ---
 title: "İfade ve kanıtlar"
 source: content/T3-analytic-number-theory/12-riemann-hypothesis/01-anrh-opening.md
-source_hash: "89443107"
+source_hash: "65b839f6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Tablo, ispatladıklarımızı yalnızca ifade ettiklerimizden ayırır. İfade e
 
 | Sonuç | Durum | Kısım |
 | --- | --- | --- |
-| Hipotez, $M(x) = O_\varepsilon(x^{1/2 + \varepsilon})$ ile aynıdır | ispatlandı | 12.2 |
+| Hipotez, $M(x) = O_\varepsilon(x^{1/2 + \varepsilon})$ ifadesine denktir | ispatlandı | 12.2 |
 | $\psi$, $\pi$ ve en küçük ortak kat için biçimler | ispatlandı | 12.2 |
 | Robin'in ve Lagarias'ın ölçütleri, Mertens sanısı yanlıştır | ifade edildi | 12.2 |
 | Sonsuz sayıda sıfır doğrunun üzerindedir (Hardy) | ispatlandı | 12.3 |

@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N13-harmonic-analysis/05-littlewood-paley/exercises.md
-source_hash: "d9133f8c"
+source_hash: "0c58996f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -81,6 +81,9 @@ $j \in \mathbb{Z}$ için $I_j = [j, j + 1)$ olsun.
 $S(u)$, $a_j$ rasyonel sayılarının bir listesi için, $(u \pm a_1 \pm \dots \pm a_N)^4$'ün bütün $2^N$ işaret seçimi üzerinden toplamı olsun. Liste üzerinde tümevarımla şunu Lean'de ispatlayın:
 $$ S(u) = 2^N \Big( u^4 + 6 u^2 \sigma^2 + 3 \sigma^4 - 2 \sum_{j=1}^N a_j^4 \Big) , \qquad \sigma^2 = \sum_{j=1}^N a_j^2 . $$
 $u = 0$ için bu, @eq:hlp-fourth-moment eşitliğidir. Tümevarım neden bütün $u$'ları gerektirir?
+:::
+
+::: lean exr:hlp-lean
 :::
 
 ## Konuşalım

@@ -1,7 +1,7 @@
 ---
 title: "Örgüler ve simetri"
 source: content/F6-category-theory/10-monoidal-closed/04-mcc-braided.md
-source_hash: "8bb08f16"
+source_hash: "946651fc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Dereceli bir vektör uzayı, bir $V = V_0 \oplus V_1$ ayrışımı olan bir $V$ 
 $$ (V \otimes W)_0 = (V_0 \otimes W_0) \oplus (V_1 \otimes W_1) , \qquad (V \otimes W)_1 = (V_0 \otimes W_1) \oplus (V_1 \otimes W_0) , $$
 böylece $2$ modülünde $|v \otimes w| = |v| + |w|$ olur. $K$ cismi $K_1 = 0$ ile derecelenir. $\mathsf{Vect}_K$'nin birleştiricisi ve birimleyicileri dereceleri korur, dolayısıyla dereceli vektör uzayları monoidal bir kategori oluşturur.
 
-::: proposition prop:mcc-graded-symmetric (İşaret kuralı)
+::: proposition prop:mcc-graded-symmetric (İşaret kuralı) {lean="none: this library has not stated the hexagon identities yet"}
 $K$ bir cisim olsun. $K$ üzerindeki dereceli vektör uzaylarında, homojen $v$ ve $w$ için
 $$ \sigma_{V, W}(v \otimes w) = (-1)^{|v| |w|} \, w \otimes v $$
 olan doğrusal dönüşümler bir simetri oluşturur. $K$'nin karakteristiği $2$ değilse bu simetri takas değildir.

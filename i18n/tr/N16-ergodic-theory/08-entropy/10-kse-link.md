@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: yörüngeleri saymak ve kelimeleri saymak"
 source: content/N16-ergodic-theory/08-entropy/10-kse-link.md
-source_hash: "d910cd23"
+source_hash: "ced76e67"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

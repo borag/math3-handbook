@@ -1,7 +1,7 @@
 ---
 title: "Varyasyon ilkesi"
 source: content/N16-ergodic-theory/08-entropy/09-kse-variational.md
-source_hash: "8fad2736"
+source_hash: "5ea15c20"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ $$ \limsup_n \frac1n \log s(n, \varepsilon) \le \frac1q H_\mu(\xi_0^{q-1}) . $$
 :::
 
 ::: figure fig:kse-tiling {fig=n16-kse-tiling width=0.85}
-$n = 23$ için $0, \dots, n - 1$ anları ve her $i$ başlangıcı için $q = 5$ uzunluğundaki bloklar. Tek başına duran noktalar, hiçbir bloğun örtmediği anlardır. Her $p \le n - q$ anı, sıraların birindeki tek bir bloğun başlangıcıdır.
+$n = 23$ için $0, \dots, n - 1$ anları ve her $i$ başlangıcı için $q = 5$ uzunluğundaki bloklar. Geriye kalan noktalar, hiçbir bloğun örtmediği anlardır. Her $p \le n - q$ anı, sıraların birindeki tek bir bloğun başlangıcıdır.
 :::
 
 ::: definition def:kse-maximal-entropy (Maksimal entropili ölçü)

@@ -1,7 +1,7 @@
 ---
 title: Sonlu bir cismin cebirsel kapanışı
 source: content/A5-galois-theory/12-infinite-galois/01-igal-closure-fp.md
-source_hash: "d94bf7d0"
+source_hash: "aaf5638b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -119,6 +119,9 @@ $G = \operatorname{Aut}(\overline{\mathbb{F}}_p/\mathbb{F}_p)$ olsun. $\operator
 
 ::: definition def:igal-zhat (Profinit tam sayılar)
 Uyumlu bir aile, $a_n \in \mathbb{Z}/n$ olan ve $m \mid n$ olduğunda her zaman $a_n \equiv a_m \pmod m$ sağlayan bir $(a_n)_{n \geq 1}$ dizisidir. Düzey düzey toplanan ve çarpılan uyumlu ailelere **profinit tam sayılar** (profinite integers) denir ve bunların kümesi $\widehat{\mathbb{Z}}$ ile gösterilir.
+:::
+
+::: lean def:igal-zhat
 :::
 
 $k$ tam sayısı $(k \bmod n)_n$ ailesini verir ve farklı tam sayılar farklı aileler verir, dolayısıyla $\mathbb{Z} \subseteq \widehat{\mathbb{Z}}$. @sec:igal-limits kısmı, $\widehat{\mathbb{Z}}$'nin çok daha fazla elemanı olduğunu gösterir.

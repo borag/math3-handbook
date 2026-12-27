@@ -1,7 +1,7 @@
 ---
 title: "İki takla arasındaki süre"
 source: content/C8-classical-mechanics/06-rigid-bodies/06-rigb-quadrature.md
-source_hash: "c8945ecc"
+source_hash: "e96d0800"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $$ \alpha' = \sigma\sqrt{b^2 - a^2\sin^2\alpha} > 0 $$
 Demek ki $\alpha$ sınırsız büyür. $\Omega_2$ bileşeni, $\alpha$'nın $\pi/2$'nin tek sayı katı olduğu yerde geri döner. Böyle iki açı arasındaki süre, $K$ @eq:nwtn-k içindeki gibi olmak üzere, $\int_{-\pi/2}^{\pi/2}d\alpha/\alpha' = \frac{2}{\sigma b}K(a/b)$'dir. $x = a\sin\alpha$ değişken değiştirmesi öbür integrali verir. $\alpha$, $2\pi$ kadar büyüdükten sonra üç bileşen de eski değerine döner.
 
 Madde 2. Şimdi $\Omega_2' = \pm\sigma(A^2 - \Omega_2^2)$'dir ve $\Omega_1\Omega_3 \ne 0$ olduğu sürece işaret sabittir. @eq:rigb-eliminate gereğince $\Omega_1\Omega_3 = 0$, $\lvert\Omega_2\rvert = A$ ve $\Omega_1 = \Omega_3 = 0$ demektir; bu ise sabit bir çözümdür. Demek ki işaret hiç değişmez ve bu denklemin $\lvert\Omega_2\rvert < A$ olan çözümleri verilenlerdir.
+:::
+
+::: lean prop:rigb-quadrature
 :::
 
 $A = 0$ ya da $B = 0$ ise çözüm, sırasıyla üçüncü ya da birinci eksen etrafında bir durağan dönmedir. Süredeki eliptik integral, Bölüm 1'deki sarkacınkiyle aynı fonksiyondur.

@@ -1,7 +1,7 @@
 ---
 title: "Hataları hesaplamak"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/09-anbv-computing.md
-source_hash: "f4ea6458"
+source_hash: "e3ac626c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Son iki satır uzun çalıştırmalardır. `examples` klasöründeki `go test -v
 
 ## Bölenler üzerinden toplam
 
-::: algorithm alg:anbv-titchmarsh-sum ($p - 1$'in bölenlerinin toplamı)
+::: algorithm alg:anbv-titchmarsh-sum ($p - 1$'in bölen sayılarının toplamı)
 **Girdi:** bir $x$ sınırı.
 
 1. Bütün $n \le x$ için $\tau(n)$'yi, $\sqrt x$'e kadar olan asalları bölerek çıkaran bir elekle, bloklar hâlinde hesaplayın.

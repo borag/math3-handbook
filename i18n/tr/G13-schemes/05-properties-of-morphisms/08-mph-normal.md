@@ -1,7 +1,7 @@
 ---
 title: "Normal şemalar ve normalleştirme"
 source: content/G13-schemes/05-properties-of-morphisms/08-mph-normal.md
-source_hash: "26f0c924"
+source_hash: "c38ff18c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir $k$ cismi üzerindeki $y^2 = x^3$ sivri noktalı eğrisinde $t = y/x$ bölü
 
 ::: definition def:mph-normal (Normal şema)
 Her $x \in X$ için $\mathcal{O}_{X,x}$ yerel halkası tam kapalı bir tamlık bölgesi ise bir $X$ şemasına bir **normal şema** (normal scheme) denir.
+:::
+
+::: lean def:mph-normal
 :::
 
 ::: proposition prop:mph-normal-affine (Afin parçalar üzerinde normal şemalar) {lean="none: the proof is long and is left to a later pass"}

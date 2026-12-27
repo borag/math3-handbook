@@ -1,7 +1,7 @@
 ---
 title: "Euler karakteristiği"
 source: content/G5-algebraic-topology/08-cellular-homology/05-cell-euler.md
-source_hash: "de8d90c0"
+source_hash: "7add8c6f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ \chi(X) = \sum_{k \ge 0} (-1)^k c_k = c_0 - c_1 + c_2 - \cdots . $$
 
 Tanımlandığı biçimiyle $\chi(X)$ hücrelere bağlıdır. Sıradaki teorem onun yalnızca $X$'in homolojisine, dolayısıyla yalnızca homotopi tipine bağlı olduğunu gösterir. Bu, G3, Kısım 10.4'ün vaadidir; orada üçgenlenmiş bir yüzeyin $V - E + F$ sayısının bütün üçgenlemeler için aynı olduğu, eğrilikle ve yalnızca pürüzsüz yüzeyler için gösterilmişti.
 
-::: theorem thm:cell-euler-invariance (Euler karakteristiği bir homotopi değişmezidir)
+::: theorem thm:cell-euler-invariance (Euler karakteristiği bir homotopi değişmezidir) {lean="none: the proof needs cellular homology, which Mathlib does not have"}
 $X$ sonlu bir CW kompleksi olsun. O zaman
 $$ \chi(X) = \sum_{k \ge 0} (-1)^k b_k(X) , $$ {#eq:cell-euler-betti}
 burada $b_k(X)$, @def:shom-betti tanımındaki Betti sayısıdır. Demek ki aynı homotopi tipindeki iki sonlu CW kompleksinin, hücreleri ne olursa olsun, Euler karakteristikleri aynıdır.
@@ -44,7 +44,7 @@ Aynı hesap, herhangi bir sonlu serbest zincir kompleksi için @prop:shom-euler 
 
 $\mathbb{R}^3$'te dışbükey bir $P$ çokyüzlüsünün $V$ köşesi, $E$ ayrıtı ve $F$ yüzü vardır. $P$'nin içinde bir $o$ noktası seçin. Dışbükeylik gereğince $o$'dan çıkan her ışın $\partial P$ sınırıyla tek bir noktada kesişir ve bu, $\partial P$'den $o$ merkezli birim küre üzerine bir homeomorfizma verir. Köşeler, açık ayrıtlar ve açık yüzler, $\partial P$ üzerindeki bir CW yapısının hücreleridir. Her yüz bir dışbükey çokgen, yani sınırı bir ayrıtlar çevrimi olan bir kapalı disktir.
 
-::: corollary cor:cell-euler-polyhedra (Euler formülü)
+::: corollary cor:cell-euler-polyhedra (Euler formülü) {lean="none: the proof needs the invariance of the Euler characteristic, which this library has not stated yet"}
 $V$ köşesi, $E$ ayrıtı ve $F$ yüzü olan bir dışbükey çokyüzlü için $V - E + F = 2$'dir.
 :::
 
@@ -66,7 +66,7 @@ $4$-küpün sınırında $16$ köşe, $32$ ayrıt, $24$ kare ve $8$ küp vardır
 
 Sonlu bir kompleksin $k$ yapraklı bir örtüsü her hücreyi $k$ kez yükseltir. Demek ki her $c_n$ sayısını $k$ ile çarpar.
 
-::: proposition prop:cell-covering-euler (Bir örtünün Euler karakteristiği)
+::: proposition prop:cell-covering-euler (Bir örtünün Euler karakteristiği) {lean="none: this library has not stated it yet"}
 $X$ bağlantılı ve sonlu bir CW kompleksi olsun ve $p \colon \tilde{X} \to X$, $1 \le k < \infty$ olmak üzere $k$ yapraklı bir örtü dönüşümü olsun. O zaman $\tilde{X}$, $c_n$ $X$'in $n$-hücrelerinin sayısı olmak üzere, $n$ boyutlu $k c_n$ hücresi olan sonlu bir CW kompleksidir. Demek ki $\chi(\tilde{X}) = k \, \chi(X)$'tir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G12-lie-groups/12-lattices/exercises.md
-source_hash: "4aea1cb9"
+source_hash: "6974744f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -92,4 +92,7 @@ $\{ g_t\Lambda_A : t \ge 0 \}$'ın $X_{m + n}$'deki kapanışının ancak ve anc
 
 ::: exercise exr:mahl-lean {level=1 lean=true}
 $x^2 + y^2 = 3z^2$ olan tam sayıların hepsinin $0$ olduğunu Lean'de ispatlayın.
+:::
+
+::: lean exr:mahl-lean
 :::

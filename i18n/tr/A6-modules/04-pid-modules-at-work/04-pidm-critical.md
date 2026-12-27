@@ -1,7 +1,7 @@
 ---
 title: Bir çizgenin kritik grubu
 source: content/A6-modules/04-pid-modules-at-work/04-pidm-critical.md
-source_hash: "2f8a1fd3"
+source_hash: "254071fd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $G$, köşeleri $1, \dots, n$ olan, ilmeği bulunmayan bağlantılı bir çizge 
 
 ::: definition def:pidm-chip-firing (Çip ateşleme)
 $G$'nin bir $v$ köşesini **ateşlemek** (fire), $v$ köşesinden ona bağlı her ayrıt boyunca bir çip göndermektir: $v$ köşesi $\deg v$ çip kaybeder ve $v$'nin her komşusu bir çip kazanır. Konfigürasyonlar üzerinde $v$'yi ateşlemek $c \mapsto c - Le_v$ dönüşümüdür. Tekrarlanan ateşleme sürecine **çip ateşleme** (chip firing) denir.
+:::
+
+::: lean def:pidm-chip-firing
 :::
 
 $v$ köşesi, herhangi bir sırayla, $f_v$ kez ateşlenirse sonuç $f = (f_1, \dots, f_n)$ için $c - Lf$ olur, çünkü hamleler toplanır. $L$'nin sütunlarının toplamı $0$ olduğundan çiplerin toplam sayısı korunur. @fig:pidm-chip-firing içindeki resim, $C_5$ döngü çizgesinde beş ateşleme gösterir.
@@ -28,6 +31,9 @@ Bir $q$ köşesi seçin ve $L_q$, $L$ matrisinden $q$'nun satırı ile sütunu s
 
 ::: definition def:pidm-critical-group (Kritik grup)
 $K(G) = \mathbb{Z}^{n-1} / L_q\mathbb{Z}^{n-1}$ grubuna $G$'nin **kritik grup**u (critical group) denir.
+:::
+
+::: lean def:pidm-critical-group
 :::
 
 ::: theorem thm:pidm-critical-order (Kritik grubun mertebesi) {lean="none: the proof needs the matrix tree theorem, which Mathlib does not have"}

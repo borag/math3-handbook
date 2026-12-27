@@ -1,7 +1,7 @@
 ---
 title: Açının üçe bölünmesi
 source: content/A5-galois-theory/03-ruler-compass/04-rcc-trisect.md
-source_hash: "3cd05b16"
+source_hash: "d3ede9e9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $x = 2\cos 20^\circ$ sayısı $x^3 - 3x - 1$ polinomunun bir köküdür ve bu po
 
 ::: proof
 @eq:rcc-triple içinde $\theta = 20^\circ$ alın: $4c^3 - 3c = \cos 60^\circ = \frac12$. 2 ile çarpın ve $x = 2c$ yazın. O zaman $x^3 - 3x - 1 = 0$ olur. Bu monik polinomun bir rasyonel kökü, 1'i bölen bir tam sayı olurdu. Ama $1 - 3 - 1 = -3$ ve $-1 + 3 - 1 = 1$ olduğundan böyle bir kök yoktur ve kübik polinom @thm:irrt-degree-three gereğince indirgenemezdir. $\mathbb{Q}(\cos 20^\circ) = \mathbb{Q}(x)$ olduğundan ikisinin de derecesi 3'tür.
+:::
+
+::: lean prop:rcc-cos20
 :::
 
 $x^3 - 3x - 1$ polinomunun üç kökü $2\cos 20^\circ$, $2\cos 140^\circ$ ve $2\cos 260^\circ$'dir, çünkü bu açıların her birinin üç katı, $360^\circ$'nin bir katı kadar farkla $60^\circ$'dir. @fig:rcc-trisect içindeki resim açıyı ve kübik polinomu gösterir.

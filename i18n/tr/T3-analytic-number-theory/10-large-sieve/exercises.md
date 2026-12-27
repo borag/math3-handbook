@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/T3-analytic-number-theory/10-large-sieve/exercises.md
-source_hash: "da17eb8d"
+source_hash: "3bd36795"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $Q \ge 3$ olsun. Paydaları en çok $Q$ olan ve çember üzerindeki uzaklığı 
 
 ::: exercise exr:anls-lower {level=1}
 1. @eq:anls-ls içindeki en iyi $\Delta$ sabitinin $\Delta \ge N$ ve $\Delta \ge R$'yi sağladığını gösterin.
-2. $0 < \delta \le \frac12$ olsun. Uzaklığı $\delta$ olan öyle noktalar bulun ki her $N$ için $\Delta > \frac1\delta - 1$ olsun.
+2. $0 < \delta \le \frac12$ olsun. Uzaklıkları en az $\delta$ olan öyle noktalar bulun ki her $N$ için $\Delta > \frac1\delta - 1$ olsun.
 :::
 
 ::: exercise exr:anls-two-rows {level=1}

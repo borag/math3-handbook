@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A5-galois-theory/09-quintic/exercises.md
-source_hash: "21ba7f04"
+source_hash: "bc12955a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -68,6 +68,9 @@ Mathlib, $n \ge 5$ için $S_n$ grubunun çözülebilir olmadığını `Equiv.Per
 example (n : ℕ) (hn : 5 ≤ n) : ¬ Group.IsSolvable (Equiv.Perm (Fin n)) := by
   sorry
 ```
+:::
+
+::: lean exr:quin-lean-s5
 :::
 
 ::: exercise exr:quin-transitive-transposition {level=3}

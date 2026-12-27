@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/N16-ergodic-theory/10-ergodic-decomposition/solutions.md
-source_hash: "c875ce75"
+source_hash: "78ac39b9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -133,7 +133,7 @@ Tersine, bütün ölçüler $0$ ya da $1$ olsun ve $\lambda$ bir birleştirme ol
 $$ \mu(x_0 \dots x_{n-1} = w) = \int \theta^k (1 - \theta)^{n - k} \, d\rho(\theta) = \int \nu_\theta(x_0 \dots x_{n-1} = w) \, d\rho(\theta) . $$
 Silindirler σ-cebiri üreten bir π-sistemi oluşturur, dolayısıyla bütün ölçülebilir $A$'lar için $\mu(A) = \int \nu_\theta(A) \, d\rho(\theta)$'dır. Kaydırma her $\nu_\theta$'yı korur, dolayısıyla $\mu$'yü de korur. Her $\nu_\theta$, @prop:mps-bernoulli-ergodic gereğince ergodiktir; bu, $\nu_\theta$'nın bir sabit noktadaki nokta kütlesi olduğu $\theta = 0$ ve $\theta = 1$ için de geçerlidir. $\rho$'nun $\theta \mapsto \nu_\theta$ altındaki $P$ görüntüsü, ergodik ölçüler üzerinde ortalaması $\mu$ olan bir ölçüdür. @prop:edc-unique gereğince bu, ergodik ayrışımdır. Demek ki ergodik parçalar $\nu_\theta$'lardır ve $\theta$, dizideki birlerin oranının limitidir.
 
-Kaydırma $\mu$ için ergodik ise, teklik gereğince $P$, $\mu$'deki nokta kütlesidir, dolayısıyla bir $\theta$ için $\mu = \nu_\theta$'dır. Ergodik ölçülerin hepsi bu türden değildir. $0101\dots$ ve $1010\dots$ dizilerinden oluşan iki dizi üzerindeki düzgün ölçü ergodiktir. $01$ kelimesinin $0, 1$ yerlerindeki olasılığı $\frac12$'dir. $1$ ve $2$ yerlerinin yer değiştirmesi $x_0 x_2 = 01$'e aynı olasılığı verirdi, ama bu olasılık $0$'dır.
+Kaydırma $\mu$ için ergodik ise, teklik gereğince $P$, $\mu$'deki nokta kütlesidir, dolayısıyla bir $\theta$ için $\mu = \nu_\theta$'dır. Bazı ergodik ölçüler bu türden değildir. $0101\dots$ ve $1010\dots$ dizilerinden oluşan iki dizi üzerindeki düzgün ölçü ergodiktir. $01$ kelimesinin $0, 1$ yerlerindeki olasılığı $\frac12$'dir. $1$ ve $2$ yerlerinin yer değiştirmesi $x_0 x_2 = 01$'e aynı olasılığı verirdi, ama bu olasılık $0$'dır.
 :::
 
 ::: solution exr:edc-adjoint

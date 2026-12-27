@@ -1,7 +1,7 @@
 ---
 title: "Polyak-Łojasiewicz eşitsizliği"
 source: content/C4-optimization/12-nonconvex/02-ncvx-pl.md
-source_hash: "2208da50"
+source_hash: "fa2b1113"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Bu @eq:cvxf-pl eşitsizliğidir. Sabit bir $x$ için @eq:cvxf-strong-lower eşit
 
 ## Dışbükey olmayan bir fonksiyon
 
-::: proposition prop:ncvx-pl-example (PL eşitsizliğini sağlayan, dışbükey olmayan bir fonksiyon)
+::: proposition prop:ncvx-pl-example (PL eşitsizliğini sağlayan, dışbükey olmayan bir fonksiyon) {lean="none: the PL bound for this function needs a careful estimate of trigonometric terms that is long in Lean"}
 $\mathbb{R}$ üzerinde $f(x) = x^2 + 3 \sin^2 x$ fonksiyonu $L = 8$ ile L-pürüzsüzdür ve dışbükey değildir. PL eşitsizliğini $\mu = \frac{1}{32}$ sabitiyle sağlar.
 :::
 
@@ -64,7 +64,7 @@ Adım 1, Polyak'ın 1963'te gözlemlediği gibi [@polyak1963], kuvvetli dışbü
 
 PL eşitsizliği, matrisin rankı ne olursa olsun, en küçük kareler için sağlanır; kuvvetli dışbükeylik ise tam sütun rankı gerektirir (@prop:gdes-least-squares-constants).
 
-::: proposition prop:ncvx-least-squares-pl (En küçük kareler PL eşitsizliğini sağlar)
+::: proposition prop:ncvx-least-squares-pl (En küçük kareler PL eşitsizliğini sağlar) {lean="none: the constants need singular values of matrices, which Mathlib does not link to smoothness or the PL inequality"}
 $A$, rankı $r$ ve tekil değerleri $\sigma_1 \ge \dots \ge \sigma_r > 0$ olan, sıfırdan farklı bir $m \times n$ matris, $b \in \mathbb{R}^m$ ve $f(x) = \frac12 \lVert Ax - b \rVert^2$ olsun. O zaman $f$, $L = \sigma_1^2$ ile L-pürüzsüzdür ve PL eşitsizliğini $\mu = \sigma_r^2$ sabitiyle sağlar. $1/\sigma_1^2$ adımlı gradyan inişinin hızı, $\mu/L = (\sigma_r/\sigma_1)^2$ ile @eq:ncvx-pl-linear hızıdır.
 :::
 

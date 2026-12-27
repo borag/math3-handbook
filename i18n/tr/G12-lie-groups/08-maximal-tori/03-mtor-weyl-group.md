@@ -1,7 +1,7 @@
 ---
 title: "Weyl grubu"
 source: content/G12-lie-groups/08-maximal-tori/03-mtor-weyl-group.md
-source_hash: "a21a76e0"
+source_hash: "0ece155e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $G$'nin bir $g$ elemanıyla eşleme, bir $T$ simidini $gTg^{-1}$ simidine götü
 
 ::: definition def:mtor-weyl-group (Weyl grubu)
 $T$, kompakt bir $G$ Lie grubunun bir maksimal simidi olsun. $W = N(T)/T$ bölüm grubuna **maksimal simidin Weyl grubu** (Weyl group of a maximal torus) denir; buradaki maksimal simit $T$'dir.
+:::
+
+::: lean def:mtor-weyl-group
 :::
 
 $w = nT \in W$ olsun. $T$ değişmeli olduğundan $ntn^{-1}$ yalnızca $w$'ye bağlıdır, $n$'nin seçimine bağlı değildir. Demek ki $W$, $T$'ye $wt = ntn^{-1}$ ile, $\mathfrak{t}$ ve $i\mathfrak{t}$'ye $wH = \operatorname{Ad}(n)H$ ile, ağırlıklara da $(w\lambda)(H) = \lambda(w^{-1}H)$ ile etki eder. Bu etkiler birbiriyle uyumludur:

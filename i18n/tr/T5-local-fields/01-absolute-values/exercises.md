@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/T5-local-fields/01-absolute-values/exercises.md
-source_hash: "3d980a66"
+source_hash: "0f43bab4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -100,6 +100,9 @@ example {X : Type*} [PseudoMetricSpace X] [IsUltrametricDist X] (x y z : X)
     dist x z = max (dist x y) (dist y z) := by
   sorry
 ```
+:::
+
+::: lean exr:labs-lean
 :::
 
 ## Konuşalım

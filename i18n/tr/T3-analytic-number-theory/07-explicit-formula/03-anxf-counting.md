@@ -1,7 +1,7 @@
 ---
 title: "Sıfırları saymak"
 source: content/T3-analytic-number-theory/07-explicit-formula/03-anxf-counting.md
-source_hash: "aa70d596"
+source_hash: "2ca756cc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Sağdan limit sayesinde $T$'nin bir sıfırın yüksekliği olmadığını varsa
 
 $m$'yi sınırlamak için şu fonksiyonu ele alalım:
 $$ g(z) = \tfrac12 \big( \zeta(z + iT) + \zeta(z - iT) \big) . $$ {#eq:anxf-backlund}
-Gerçek $z = \sigma$ için iki değer eşleniktir, dolayısıyla $g(\sigma) = \operatorname{Re} \zeta(\sigma + iT)$'dir. $T \ge 2$ için $g$'nin kutuplarının $2$ noktasına uzaklığı $\sqrt{1 + T^2} > 2$'dir. Demek ki $g$, $|z - 2| \le \frac74$ için holomorftur. Orada mutlak bir $C$ ile $|g(z)| \le C T^C$'dir (@cor:anzf-polynomial-growth; küçük yükseklikler için ise fonksiyon kutuptan uzakta sınırlıdır). Merkezde $g(2) \ge 1 - (\zeta(2) - 1) > 0.35$'tir.
+Gerçek $z = \sigma$ için iki değer eşleniktir, dolayısıyla $g(\sigma) = \operatorname{Re} \zeta(\sigma + iT)$'dir. $T \ge 2$ için $g$'nin kutuplarının $2$ noktasına uzaklığı $\sqrt{1 + T^2} > 2$'dir. Demek ki $g$, $|z - 2| \le \frac74$ için holomorftur. Orada mutlak bir $C$ ile $|g(z)| \le C T^C$'dir (@cor:anzf-polynomial-growth; küçük yükseklikler için ise fonksiyon, kutba belli bir uzaklıkta sınırlıdır). Merkezde $g(2) \ge 1 - (\zeta(2) - 1) > 0.35$'tir.
 
 $g$'nin $|z - 2| = R$ çemberi üzerinde sıfırı olmayacak biçimde, $\frac{13}{8} \le R \le \frac74$ olan bir $R$ yarıçapı seçin. Jensen formülü (@thm:ent-jensen) gereğince $g$'nin diskteki $z_k$ sıfırları şunu sağlar:
 $$ \sum_k \log \frac{R}{|z_k - 2|} \le \log (C T^C) - \log 0.35 . $$
@@ -98,7 +98,7 @@ $(\frac q\pi)^{(s + a)/2}$ çarpanı $T \log \frac q\pi$ verir. Gama çarpanı, 
 Geriye $\arg L(s, \chi)$'nin $O(\log qT)$ kadar değiştiğini göstermek kalır. $\sigma = 2$ üzerinde $\operatorname{Re} L(s, \chi) > 0$'dır, dolayısıyla bu kenar en çok $\pi$ verir. $T$ yüksekliğindeki kenar için $g(z) = \frac12 \big( L(z + iT, \chi) + L(z - iT, \bar\chi) \big)$ fonksiyonunu kullanırız; bu, gerçek $z = \sigma$ için $\operatorname{Re} L(\sigma + iT, \chi)$'dir. $|z - 2| \le \frac74$ için $\sigma \ge \frac14$'tür ve @eq:anch-l-tail, $|g(z)| \le 4q (T + 4)$ verir. Ayrıca $g(2) > 0.35$'tir. @prop:anxf-s-bound ispatının geri kalanı değişiklik olmadan geçerlidir. $-T$ yüksekliğindeki kenar, $\bar\chi$ ile aynıdır.
 :::
 
-Gerçek bir karakter için sıfırlar simetriktir, dolayısıyla $0 < \gamma_\rho \le T$ olan $\frac12 N(T, \chi)$ sıfır vardır. İki teorem arasındaki $2$ çarpanının nedeni budur.
+Gerçek bir karakter için sıfırlar gerçek eksene göre simetriktir. $L(s, \chi)$'nin şeritte gerçek sıfırı yoksa $0 < \gamma_\rho \le T$ olan $\frac12 N(T, \chi)$ sıfır vardır. Gerçek bir sıfırın yüksekliği $0$'dır, dolayısıyla $N(T, \chi)$ onu sayar, bu sayı ise saymaz. $L(s, \chi)$ için olan teorem, sıfırları gerçek eksenin iki yanında da sayar ve iki teorem arasındaki $2$ çarpanının nedeni budur.
 
 | $\chi$ | $T$ | $N(T, \chi)$ | $\frac T\pi \log \frac{qT}{2\pi e}$ |
 | --- | --- | --- | --- |

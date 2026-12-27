@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/T3-analytic-number-theory/05-primes-in-progressions/summary.md
-source_hash: "41a03ff5"
+source_hash: "dcb3f386"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ reviewed_by: ""
 - $\frac{\log p}{p}$'nin bir sınıf üzerinden toplamı $\frac{\log x}{\varphi(q)} + O_q(1)$'dir (@thm:anpr-dirichlet) ve $\frac1p$'nin toplamının bir $B(q, a)$ sabiti vardır (@cor:anpr-mertens).
 - $L(1 + it, \chi) \ne 0$'dır (@thm:anpr-line), dolayısıyla $q$ ile aralarında asal olan bütün sınıfların asallardaki payı limitte aynıdır (@thm:anpr-prime-number).
 - Asalların kareleri yalnızca karelerin sınıflarındadır ve büyüklüğü $\frac{\sqrt x}{\log x}$'tir (@prop:anpr-squares).
-- Legendre sembolleri nasıl verilirse verilsin, bu sembollere sahip asallar vardır (@prop:anpr-prescribed-symbols). Hemen hemen bütün asalların modülünde kare olan bir sayı karedir (@cor:anpr-squares).
+- Legendre sembolleri nasıl verilirse verilsin, bu sembollere sahip asallar vardır (@prop:anpr-prescribed-symbols). Sonlu sayıda asal dışında bütün asalların modülünde kare olan bir sayı karedir (@cor:anpr-squares).
 - Bir elek sınıfları sayar ve bütün lider değişimlerini bulur (@alg:anpr-class-count, @alg:anpr-race).
 
 ## Semboller

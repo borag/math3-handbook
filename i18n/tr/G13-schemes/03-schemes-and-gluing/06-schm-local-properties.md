@@ -1,7 +1,7 @@
 ---
 title: "Afin parçalar üzerindeki özellikler"
 source: content/G13-schemes/03-schemes-and-gluing/06-schm-local-properties.md
-source_hash: "4411daf0"
+source_hash: "c7b3c5c3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $X$, bütün $\mathcal{O}_X(U_i)$ halkaları $P$'yi sağlayan bir $X = \bigcup_i
 $V$, halkası $A$ olan bir afin açık küme olsun. Her $x \in V$ için $x \in U_i$ olan bir $i$ seçin. @prop:schm-basis önermesinin 3. maddesi gereğince, $x \in W \subseteq U_i \cap V$ olan ve $U_i$'de ve $V$'de temel olan bir $W$ açık kümesi vardır. Demek ki bir $f \in A$ için $W = V_f$ ve $\mathcal{O}_X(W) = A_f$'dir. Aynı halka, $\mathcal{O}_X(U_i)$'nin tek bir elemandaki yerelleştirmesidir. Koşul 1 gereğince $P$'yi sağlar.
 
 Bu $V_f$ kümeleri $V$'yi örter ve $V$ kuazi kompakttır (@prop:prsp-quasi-compact). Demek ki bunların sonlu sayıda olanı için $V = V_{f_1} \cup \dots \cup V_{f_n}$'dir. $A$'nın hiçbir asalı bütün $f_i$'leri içermez, dolayısıyla bunlar $A$ idealini üretir. Koşul 2 gereğince $A$ halkası $P$'yi sağlar.
+:::
+
+::: lean lem:schm-communication
 :::
 
 İspat önce parçaları küçültür, sonra bunların sonlu sayıda olanını bir araya getirir (@fig:schm-communication).
@@ -58,6 +61,9 @@ $X$ bir şema olsun.
 - Her $U$ afin açık kümesi için $\mathcal{O}_X(U)$ bir Noether halkası ise $X$ *yerel Noether'dir*. Ayrıca kuazi kompakt ise bir **Noether şeması**dır (Noetherian scheme).
 :::
 
+::: lean def:schm-reduced
+:::
+
 İki lemma gereğince bir afin açık örtünün halkalarını kontrol etmek yeter. $X$ indirgenmiş ise bütün $U$ açık kümeleri için $\mathcal{O}_X(U)$ indirgenmiştir, çünkü her afin parça üzerinde $0$ olan bir fonksiyon $0$'dır. Noether halkaları için böyle bir önerme yanlıştır: $\Gamma(X, \mathcal{O}_X)$ halkası Noether halkası olmayan $X$ Noether şemaları vardır. $(x, y, \varepsilon)$ noktası çıkarılmış $\operatorname{Spec} k[x, y, \varepsilon]/(\varepsilon^2, y\varepsilon)$'u alın; bu, $D(x) \cup D(y)$'dir. $D(y)$ üzerinde $\varepsilon = 0$'dır. Demek ki global fonksiyonların halkası $k[x, y] \oplus \varepsilon k[x, 1/x]$'tir. Bunun $\varepsilon k[x, 1/x]$ ideali sonlu üreteçli değildir, çünkü $y$ ve $\varepsilon$ onun üzerinde $0$ olarak etki eder ve $k[x, 1/x]$ sonlu üreteçli bir $k[x]$-modülü değildir.
 
 Bir Noether şeması, Noether halkalarının spektrumlarının sonlu bir birleşimidir, dolayısıyla uzayı bir [[noetherian-space|Noether uzayıdır]] (@prop:prsp-noetherian-space). Özel olarak bütün açık kümeleri kuazi kompakttır ve sonlu sayıda indirgenemez bileşeni vardır (@thm:prsp-components).
@@ -74,6 +80,9 @@ Bir Noether şeması, Noether halkalarının spektrumlarının sonlu bir birleş
 Bir $X$ şemasına, boş değilse ve boş olmayan her $U \subseteq X$ açık kümesi için $\mathcal{O}_X(U)$ bir tamlık bölgesi ise bir **tamlık şeması** (integral scheme) denir.
 :::
 
+::: lean def:schm-integral
+:::
+
 Bu koşul @lem:schm-communication türünden değildir. $\operatorname{Spec}(k \times k)$ şeması, $\operatorname{Spec} k$'nin iki kopyasının birleşimidir ve $k \times k$ bir tamlık bölgesi değildir. Sıradaki sonuç neyin eksik olduğunu gösterir (@fig:schm-integral).
 
 ::: proposition prop:schm-integral (Tamlık şeması, indirgenmiş ve indirgenemez demektir)
@@ -88,6 +97,9 @@ Tersine, $X$ indirgenmiş ve indirgenemez, $U \ne \varnothing$ da açık olsun. 
 $\operatorname{Spec} A$ uzayı, ancak ve ancak $A$'nın yalnız bir minimal asalı varsa indirgenemezdir (@cor:prsp-minimal-components). $A$ ayrıca indirgenmiş ise bütün asalların kesişimi $0$'dır, dolayısıyla bu asal $0$'dır ve $A$ bir tamlık bölgesidir. Tersine, bir tamlık bölgesi indirgenmiştir ve biricik minimal asalı $0$'dır.
 :::
 
+::: lean prop:schm-integral
+:::
+
 ::: figure fig:schm-integral {fig=g13-schm-integral width=0.95}
 Bir $k$ cismi üzerinde dört şema. Parabol bir tamlık şemasıdır. $xy = 0$ olan iki eksen indirgenmiştir ve indirgenebilirdir. $y^2 = 0$ ile verilen doğru indirgenemezdir ve nilpotent bir fonksiyonu vardır. $xy^2 = 0$ şeması ne biridir ne öteki: iki bileşeni vardır ve bunlardan biri kalındır.
 :::
@@ -96,7 +108,7 @@ Bir $k$ cismi üzerinde dört şema. Parabol bir tamlık şemasıdır. $xy = 0$ 
 
 Bir $X$ tamlık şemasının, kapanışı $X$ olan yalnız bir $\eta$ jenerik noktası vardır (@prop:schm-generic) ve $\eta$ boş olmayan her açık kümededir.
 
-::: proposition prop:schm-function-field (Fonksiyon cismi)
+::: proposition prop:schm-function-field (Fonksiyon cismi) {lean="none: this library has not stated that the stalk is a field and the field of fractions of each affine open set"}
 $X$, jenerik noktası $\eta$ olan bir tamlık şeması olsun. $K(X) = \mathcal{O}_{X,\eta}$ sapı bir cisimdir. Boş olmayan her $U$ afin açık kümesi için $\mathcal{O}_X(U)$'nun kesirler cismidir. Boş olmayan her $U$ açık kümesi için $\mathcal{O}_X(U) \to K(X)$ homomorfizması birebirdir. Boş olmayan $V \subseteq U$ açık kümeleri için $\mathcal{O}_X(U) \to \mathcal{O}_X(V)$ kısıtlaması birebirdir.
 :::
 

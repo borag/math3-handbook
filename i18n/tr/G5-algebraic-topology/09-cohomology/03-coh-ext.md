@@ -1,7 +1,7 @@
 ---
 title: "Serbest çözülümler, Ext ve Tor"
 source: content/G5-algebraic-topology/09-cohomology/03-coh-ext.md
-source_hash: "a07e1064"
+source_hash: "fbfa7a94"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $n \ge 1$ olan $\mathbb{Z}/n$ devirli grubu için $0 \to \mathbb{Z} \xrightarrow
 
 Her değişmeli grubun bir serbest çözülümü vardır. $F_0$, $A$'nın elemanları üzerinde serbest olsun ve $q$ her taban elemanını adını taşıdığı elemana göndersin (@prop:modh-quotient-of-free). Çekirdeği $F_1$, @thm:fab-subgroup-free teoremini herhangi ranklı serbest Abel gruplarına genişleten sıradaki önerme gereğince serbesttir.
 
-::: proposition prop:coh-subgroup-free (Serbest Abel gruplarının alt grupları serbesttir)
+::: proposition prop:coh-subgroup-free (Serbest Abel gruplarının alt grupları serbesttir) {lean="none: Mathlib has this result only for free abelian groups of finite rank"}
 Serbest bir Abel grubunun her alt grubu serbesttir.
 :::
 
@@ -54,7 +54,7 @@ grubuna $A$ ve $G$'nin **Tor grubu** (Tor group) denir.
 
 $0 \to \operatorname{Hom}(A, G) \to \operatorname{Hom}(F_0, G) \to \operatorname{Hom}(F_1, G)$ dizisi tamdır: $F_0$ üzerinde, $r(F_1)$'i $0$'a gönderen bir dönüşüm, $A$ üzerinde bir dönüşümdür. $r^*$ dönüşümünün örten olması gerekmez ve $\operatorname{Ext}$, onun örten olmaktan ne kadar uzak olduğunu ölçer. Aynı biçimde $F_1 \otimes G \to F_0 \otimes G \to A \otimes G \to 0$, @lem:coh-right-exact gereğince tamdır ve $\operatorname{Tor}$, $r \otimes 1$'in birebir olmaktan ne kadar uzak olduğunu ölçer.
 
-::: theorem thm:coh-ext-well-defined (Ext ve Tor çözülüme bağlı değildir)
+::: theorem thm:coh-ext-well-defined (Ext ve Tor çözülüme bağlı değildir) {lean="none: this library has not stated it yet"}
 $0 \to F_1 \xrightarrow{r} F_0 \xrightarrow{q} A \to 0$ ve $0 \to F'_1 \xrightarrow{r'} F'_0 \xrightarrow{q'} A' \to 0$ serbest çözülümler olsun ve $\alpha \colon A \to A'$ bir homomorfizma olsun.
 
 1. $q' f_0 = \alpha q$ ve $r' f_1 = f_0 r$ olan $f_0 \colon F_0 \to F'_0$ ve $f_1 \colon F_1 \to F'_1$ dönüşümleri vardır.
@@ -68,7 +68,7 @@ $0 \to F_1 \xrightarrow{r} F_0 \xrightarrow{q} A \to 0$ ve $0 \to F'_1 \xrightar
 3. $1_A$ üzerinde birinci çözülümden ikinciye $(f_0, f_1)$ dönüşümlerini ve geriye $(g_0, g_1)$ dönüşümlerini alın. $(g_0 f_0, g_1 f_1)$ bileşkesi, birinci çözülümün birim dönüşümü gibi, $1_A$ üzerindedir. Madde 2 gereğince ikisi aynı dönüşümü, yani birim dönüşümü indükler. Aynısı öteki sırada da geçerlidir. Demek ki indüklenen dönüşümler birbirinin tersi olan izomorfizmalardır. Madde 2 gereğince seçimlere bağlı değildirler.
 :::
 
-::: proposition prop:coh-ext-cyclic (Devirli grupların Ext grupları)
+::: proposition prop:coh-ext-cyclic (Devirli grupların Ext grupları) {lean="none: the proof needs the independence of Ext and Tor from the resolution, which this library has not stated yet"}
 $A$, $A'$ ve $G$ değişmeli gruplar ve $n \ge 1$ olsun.
 
 1. $A$ serbest ise $\operatorname{Ext}(A, G) = 0$'dır.
@@ -82,7 +82,7 @@ $A$, $A'$ ve $G$ değişmeli gruplar ve $n \ge 1$ olsun.
 3. İki serbest çözülümün direkt toplamı, $A \oplus A'$'nün bir serbest çözülümüdür. Toplamın $r^*$ dönüşümü iki $r^*$ dönüşümünün direkt toplamıdır, koçekirdeği de öyledir.
 :::
 
-::: proposition prop:coh-tor-cyclic (Devirli grupların Tor grupları)
+::: proposition prop:coh-tor-cyclic (Devirli grupların Tor grupları) {lean="none: the proof needs the independence of Ext and Tor from the resolution, which this library has not stated yet"}
 $A$, $A'$ ve $G$ değişmeli gruplar ve $n \ge 1$ olsun.
 
 1. $A$ serbest ise $\operatorname{Tor}(A, G) = 0$'dır.

@@ -1,7 +1,7 @@
 ---
 title: "İdealler ve cebirler"
 source: content/G13-schemes/08-quasi-coherent-sheaves/06-qcoh-ideals.md
-source_hash: "35a70cef"
+source_hash: "4cc78811"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ 0 \to \mathcal{I}_Z \to \mathcal{O}_X \to i_\ast\mathcal{O}_Z \to 0 . $$ {#eq
 Bir $Z$ kapalı alt şemasının, burada bir $X$ düzlemindeki bir eğrinin, tam dizisi. Gölgeli küme ya da kalın eğri, sapın $0$ olmadığı noktaların kümesidir. $\mathcal{I}_Z$ ve $\mathcal{O}_X$ için bu, düzlemdir. $i_\ast\mathcal{O}_Z$ için eğridir. Eğri boyunca $\mathcal{I}_Z$'nin sapı $\mathcal{O}_{X,x}$'in bir öz idealidir, başka yerlerde ise $\mathcal{O}_{X,x}$'in tamamıdır.
 :::
 
-::: theorem thm:qcoh-closed (Kapalı alt şemalar ve idealler)
+::: theorem thm:qcoh-closed (Kapalı alt şemalar ve idealler) {lean="none: this library has only one direction of the bijection"}
 $X$ bir şema olsun. $Z \mapsto \mathcal{I}_Z$ dönüşümü, $X$'in kapalı alt şemaları ile $X$ üzerindeki kuazi koherent ideal demetleri arasında bir birebir eşlemedir. $Z$ kümesi, $\mathcal{I}_{Z, x} \ne \mathcal{O}_{X, x}$ olan $x$ noktalarından oluşur. Ayrıca alt şemalar olarak $Z \subseteq Z'$, ancak ve ancak $\mathcal{I}_{Z'} \subseteq \mathcal{I}_Z$ ise geçerlidir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/A10-homological-algebra/09-double-filtered/exercises.md
-source_hash: "bfd70700"
+source_hash: "982b7650"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -78,4 +78,7 @@ $\mathbb{F}_3$ üzerinde, kareleri değişmeli $100$ rastgele çift kompleks yap
 
 ::: exercise exr:dbcx-lean {level=2 lean=true}
 İki tam satır durumunu Lean'de ispatlayın: $A$ ve $B$, $\ker d = \operatorname{im} d$ olan bir $d$ endomorfizması bulunan değişmeli gruplar olmak üzere, $f\colon A \to B$, $fd = df$ olan bir homomorfizma olsun. O zaman $D(a, b) = (-da, fa + db)$'nin $A \times B$ üzerinde aynı özelliği vardır.
+:::
+
+::: lean exr:dbcx-lean
 :::

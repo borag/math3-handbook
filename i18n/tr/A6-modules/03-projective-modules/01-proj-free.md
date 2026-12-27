@@ -1,7 +1,7 @@
 ---
 title: Yeniden serbest modüller
 source: content/A6-modules/03-projective-modules/01-proj-free.md
-source_hash: "3797ee05"
+source_hash: "4a7fb475"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $F$ serbest bir sol $R$-modül olsun, $p: M \to N$ örten bir homomorfizma olsun
 
 ::: proof
 $(b_j)$, $F$'nin bir tabanı olsun. $p$ örten olduğu için her $j$ için $p(m_j) = f(b_j)$ olacak biçimde bir $m_j \in M$ seçin. $g: F \to M$, $g(b_j) = m_j$ olan homomorfizma olsun. O zaman $pg$ ve $f$ tabanda aynı değeri alır, dolayısıyla @thm:modh-free-universal içindeki teklik gereğince $pg = f$ olur.
+:::
+
+::: lean lem:proj-free-lift
 :::
 
 $g$ kaldırması tek değildir: $m_j + \ker p$ yan kümesinin herhangi bir elemanı işe yarar. @fig:proj-lifting içindeki resim bir durumu gösteriyor.

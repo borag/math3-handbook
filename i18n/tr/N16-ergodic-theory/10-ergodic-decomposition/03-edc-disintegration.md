@@ -1,7 +1,7 @@
 ---
 title: "Lifler üzerinde ölçüler"
 source: content/N16-ergodic-theory/10-ergodic-decomposition/03-edc-disintegration.md
-source_hash: "ead4e869"
+source_hash: "88950ed7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Sol: kare üzerinde yoğunluğu $x + y$ olan ölçü, koyuluk olarak, ve beş d�
 $$ \int \lvert f \circ T \rvert^2 \, d\mu_x = \int \lvert f \rvert^2 \, d\mu_{Tx} \qquad \text{hemen hemen her nokta için: } x . $$ {#eq:edc-fiber-norm}
 
 ::: pitfall pit:edc-atoms (Aynı cevapları veren bütün $x$'lerin kümesi)
-$\mathcal{Y} = \pi^{-1}\mathcal{C}$ için $\mu_x$ ölçüsü $x$'in lifi üzerinde yaşar. Genel bir $\mathcal{Y}$ için, $\mathcal{Y}$'nin $x$'i içeren bütün kümelerinin kesişimi üzerinde yaşamayabilir. $T$ irrasyonel bir dönme ve $\mathcal{Y} = \mathcal{I}$ olsun. $x$'in yörüngesi $\mathcal{I}$'nin bir kümesidir ve ölçüsü $0$'dır. Ama sistem ergodiktir, dolayısıyla hemen hemen her $x$ için $\mu_x = m$'dir.
+$\mathcal{Y} = \pi^{-1}\mathcal{C}$ için $\mu_x$ ölçüsü $x$'in lifi üzerinde yaşar. Genel bir $\mathcal{Y}$ için, $\mathcal{Y}$'nin $x$'i içeren bütün kümelerinin kesişimi üzerinde yaşamayabilir. $T$ irrasyonel bir dönme ve $\mathcal{Y} = \mathcal{I}$ olsun. $x$'in iki yönlü yörüngesi $\mathcal{I}$'nin bir kümesidir ve ölçüsü $0$'dır. Ama sistem ergodiktir, dolayısıyla hemen hemen her $x$ için $\mu_x = m$'dir.
 :::
 
 ::: check chk:edc-disintegration

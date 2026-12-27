@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N13-harmonic-analysis/02-interpolation-of-operators/exercises.md
-source_hash: "bc87c723"
+source_hash: "37c94628"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -81,6 +81,9 @@ $$ \int_Y |Tf| \, d\nu \le 2 \nu(Y) + 2 M_0 \int_X |f| \log^+ |f| \, d\mu + \fra
 
 ::: exercise exr:hip-lean {level=2 lean=true}
 Gerçek $a, b \ge 0$ ve $0 \le \theta \le 1$ için $a^{1-\theta} b^\theta \le (1 - \theta) a + \theta b$ olduğunu Lean'de ifade edin ve ispatlayın. Bu bölüm onu nerede kullanır?
+:::
+
+::: lean exr:hip-lean
 :::
 
 ## Konuşalım

@@ -1,7 +1,7 @@
 ---
 title: "Uzun tam dizi"
 source: content/A10-homological-algebra/02-long-exact-sequences/02-lexh-sequence.md
-source_hash: "b98c9fd2"
+source_hash: "d3f64bda"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ tam olacak biçimde $\delta\colon H^i(C) \to H^{i+1}(A)$ morfizmaları vardır. 
 Bir $X$ kompleksi için $d^i$ diferansiyeli bir $\bar d_X\colon X^i/B^i(X) \to Z^{i+1}(X)$ morfizması indükler. @eq:chcx-four-term gereğince çekirdeği $H^i(X)$, koçekirdeği $H^{i+1}(X)$'tir. Şu diyagramı ele alın:
 $$ \begin{array}{ccccccccc} & & A^i/B^i(A) & \to & B^i/B^i(B) & \to & C^i/B^i(C) & \to & 0 \\ & & \downarrow \bar d_A & & \downarrow \bar d_B & & \downarrow \bar d_C & & \\ 0 & \to & Z^{i+1}(A) & \to & Z^{i+1}(B) & \to & Z^{i+1}(C) & & \end{array} $$ {#eq:lexh-diagram}
 $f$ ve $g$ komplekslerin morfizmaları olduğundan diyagram değişmelidir. Üst satır üç $d^{i-1}$ morfizmasının koçekirdeklerinden, alt satır üç $d^{i+1}$ morfizmasının çekirdeklerinden oluşur. Demek ki, verilen dizinin $d^{i-1}$ ve $d^{i+1}$ diferansiyelleri için @eq:chcx-snake dizisinin iki ucu gereğince, satırlar tamdır. Burada $g$, $i$ derecesinde epi olduğundan üst satır $0$ ile biter; $f$, $i + 1$ derecesinde mono olduğundan alt satır $0$ ile başlar. Şimdi @eq:lexh-diagram için @thm:chcx-snake, @eq:lexh-long-exact dizisinin $H^i(A)$'dan $H^{i+1}(C)$'ye kadarki parçasını ve onun tamlığını verir. $i$ için ve $i + 1$ için olan parçalar, aralarındaki morfizmalar aynı olmak üzere, üç terimde örtüşür. @eq:lexh-long-exact dizisinin her terimi bu parçalardan birinin bir iç terimidir.
+:::
+
+::: lean thm:lexh-long-exact
 :::
 
 ## Bağlantı morfizmasının formülü
@@ -58,6 +61,9 @@ $\delta$ için $C^0$'da $c = 1$ alın. $\mathbb{Z}/4$'te $b = 1$'e kaldırılır
 $(\alpha, \beta, \gamma)$, komplekslerin bir $0 \to A \to B \to C \to 0$ kısa tam dizisinden ikinci bir $0 \to A' \to B' \to C' \to 0$ kısa tam dizisine bir morfizma olsun. O zaman
 $$ \delta' H^i(\gamma) = H^{i+1}(\alpha)\, \delta , $$
 olur; dolayısıyla iki uzun tam dizi ve $H(\alpha)$, $H(\beta)$, $H(\gamma)$ üç ailesi değişmeli bir diyagram oluşturur.
+:::
+
+::: lean prop:lexh-natural
 :::
 
 @exr:lexh-natural ispatı ister. Beş lemmasıyla (@thm:chcx-five) birlikte, sık kullandığımız bir kural verir: $\alpha$, $\beta$ ve $\gamma$'dan ikisi kuazi izomorfizma ise üçüncüsü de öyledir (@exr:lexh-two-of-three).

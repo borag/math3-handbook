@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G13-schemes/06-separated-and-proper/exercises.md
-source_hash: "462b8d26"
+source_hash: "a3f310f5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -91,6 +91,9 @@ $\mathbb{P}^n(\mathbb{Q})$'nun bir noktası için ortak çarpanı olmayan bir ta
 
 ::: exercise exr:vlc-lean {level=2 lean=true}
 Şemaların bir kapalı daldırmasının has olduğunu Lean'de ifade edin ve ispatlayın. Has morfizmalar için bir örnek (instance) kullanmayın: tanımın üç parçasını verin.
+:::
+
+::: lean exr:vlc-lean
 :::
 
 ## Konuşalım

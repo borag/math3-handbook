@@ -1,7 +1,7 @@
 ---
 title: Tam sayılar üzerinde hesaplamalar
 source: content/A6-modules/05-tensor-modules/03-tnsm-over-z.md
-source_hash: "77eca361"
+source_hash: "b518b2ba"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $\mu(a, b) = ab \bmod d$ dönüşümü iyi tanımlıdır, çünkü $d$ sayısı 
 Her saf tensör $a \otimes b = ab\,(1 \otimes 1)$ biçimindedir, yani $1 \otimes 1$ grubu üretir. Bézout'a göre $u, v \in \mathbb{Z}$ için $d = um + vn$ olur ve
 $$ d\,(1 \otimes 1) = u\,(m \otimes 1) + v\,(1 \otimes n) = u\,(0 \otimes 1) + v\,(1 \otimes 0) = 0 . $$
 Böylece grubun en çok $d$ elemanı vardır ve örten $\tilde\mu$ dönüşümü birebir ve örtendir.
+:::
+
+::: lean prop:tnsm-cyclic-groups
 :::
 
 $\mathbb{Z}/4 \otimes \mathbb{Z}/6$ içinde $d = 2$ olur. Bu yüzden $ab$ tek sayı olduğunda $a \otimes b$ saf tensörü $1 \otimes 1$'dir, aksi hâlde $0$'dır (@fig:tnsm-cyclic).
@@ -41,6 +44,9 @@ $T$ bir burulma değişmeli grubu olsun. O zaman $\mathbb{Q} \otimes T = 0$ olur
 ::: proof
 Saf tensörler için $q \otimes t = 0$ olduğunu göstermek yeter. $nt = 0$ olan bir $n \geq 1$ alalım. O zaman
 $$ q \otimes t = \Bigl(n \cdot \frac{q}{n}\Bigr) \otimes t = \frac{q}{n} \otimes nt = \frac{q}{n} \otimes 0 = 0 . $$
+:::
+
+::: lean prop:tnsm-q-torsion
 :::
 
 @fig:tnsm-torsion, $\frac12 \otimes 1$ için zinciri gösterir. İspat yalnızca şunu kullanır: her $n \geq 1$ için $\mathbb{Q}$'nun her elemanı, bir elemanın $n$ katıdır. Bu yüzden $\mathbb{R}$ ya da $\mathbb{Q}/\mathbb{Z}$ gibi bu özelliği olan her $D$ grubu için $D \otimes T = 0$ olduğunu gösterir. Bölüm 7 bu gruplara bölünebilir grup der.
@@ -78,6 +84,9 @@ Sol taraf, @prop:tnsm-bimodule gereğince bir sol $R$-modüldür. $\beta(r + I, 
 Ters için $\psi(m) = (1 + I) \otimes m$ olsun. $a \in I$ için $\psi(am) = (a + I) \otimes m = 0$ olur. Bu yüzden $\psi$, bir $\bar\psi : M/IM \to R/I \otimes_R M$ dönüşümü indükler. O zaman $\varphi\bar\psi(m + IM) = m + IM$ olur ve $\bar\psi\varphi((r + I) \otimes m) = (1 + I) \otimes rm = (r + I) \otimes m$ olur. Böylece $\bar\psi\varphi$ saf tensörler üzerinde, dolayısıyla her yerde birim dönüşümdür.
 :::
 
+::: lean thm:tnsm-quotient
+:::
+
 Değişmeli bir halkanın $I$ ve $J$ idealleri için $M = R/J$ alınırsa $IM = (I + J)/J$ olur. Böylece $R/I \otimes_R R/J \cong R/(I + J)$ bulunur (@thm:modh-isomorphism-theorems). Örneğin $\mathbb{Q}[x]/(x - 1) \otimes_{\mathbb{Q}[x]} \mathbb{Q}[x]/(x + 1) = 0$ olur, çünkü $(x + 1) - (x - 1) = 2$ sayısı $\mathbb{Q}[x]$ içinde tersinir elemandır.
 
 ## Sonlu değişmeli gruplar
@@ -85,7 +94,7 @@ Değişmeli bir halkanın $I$ ve $J$ idealleri için $M = R/J$ alınırsa $IM = 
 Sonlu bir değişmeli grup, $1 < a_1 \mid \dots \mid a_s$ değişmez çarpanlarıyla $A \cong \mathbb{Z}/a_1 \oplus \dots \oplus \mathbb{Z}/a_s$ biçimindedir (@cor:snf-abelian-groups). $B \cong \bigoplus_j \mathbb{Z}/b_j$ ile birlikte, @prop:tnsm-cyclic-groups ve @prop:tnsm-direct-sums (@sec:tnsm-right-exact kısmında ispatlanır) şunu verir:
 $$ A \otimes B \cong \bigoplus_{i, j} \mathbb{Z}/\gcd(a_i, b_j) . $$ {#eq:tnsm-groups}
 
-::: algorithm alg:tnsm-groups (İki sonlu değişmeli grubun tensör çarpımı)
+::: algorithm alg:tnsm-groups (İki sonlu değişmeli grubun tensör çarpımı) {lean="none: this library has only the step for two cyclic groups"}
 Girdi: $A$'nın $a_1 \mid \dots \mid a_s$ ve $B$'nin $b_1 \mid \dots \mid b_t$ değişmez çarpanları. Çıktı: $A \otimes B$'nin değişmez çarpanları.
 
 1. $L \gets$ bütün $(i, j)$ ikilileri için $\gcd(a_i, b_j)$ sayılarının listesi

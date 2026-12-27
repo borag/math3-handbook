@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/A10-homological-algebra/07-lie-hochschild/exercises.md
-source_hash: "58d3102f"
+source_hash: "b5d1a423"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -76,4 +76,7 @@ $4$ boyutlu nilpotent Lie cebirleri şunlardır: değişmeli olan, $\mathfrak{h}
 
 ::: exercise exr:lieh-lean {level=2 lean=true}
 Mathlib'de bir Lie modülünün değişmezleri `LieModule.maxTrivSubmodule` olarak vardır. Lie modüllerinin bir homomorfizmasının değişmezleri değişmezlere gönderdiğini Lean'de ispatlayın.
+:::
+
+::: lean exr:lieh-lean
 :::

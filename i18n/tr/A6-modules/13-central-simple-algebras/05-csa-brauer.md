@@ -1,7 +1,7 @@
 ---
 title: Brauer grubu
 source: content/A6-modules/13-central-simple-algebras/05-csa-brauer.md
-source_hash: "b49cd893"
+source_hash: "8306aed4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir $A$ cebiri için $M_m(A)$ matris halkası, $a \otimes E_{rs} \mapsto aE_{rs}
 
 ::: definition def:csa-brauer-equivalence (Brauer denkliği)
 $k$ üzerinde iki merkezî basit cebir $A$ ve $B$, bazı $m, n \geq 1$ için $M_m(A) \cong M_n(B)$ ise **Brauer denk**tir (Brauer equivalent). $A$'nın sınıfını $[A]$ ile yazarız.
+:::
+
+::: lean def:csa-brauer-equivalence
 :::
 
 $A \cong M_r(D)$ ve $B \cong M_s(D')$ olsun; $D$ ve $D'$ bölme cebirleridir. $M_m(A) \cong M_n(B)$ ise $M_{mr}(D) \cong M_{ns}(D')$ olur ve @thm:artw-wedderburn içindeki teklik gereğince $D \cong D'$ bulunur. Tersine, $D \cong D'$ ise $M_s(A) \cong M_{rs}(D) \cong M_r(B)$ olur. Yani $A$ ve $B$, ancak ve ancak bölme cebirleri izomorf ise Brauer denktir. Bu, Brauer denkliğinin bir denklik bağıntısı olduğunu ve her sınıfın izomorfizma farkıyla tek bir bölme cebiri içerdiğini gösterir. Örneğin $[M_n(k)] = [k]$ ve $[M_n(\mathbb{H})] = [\mathbb{H}]$.

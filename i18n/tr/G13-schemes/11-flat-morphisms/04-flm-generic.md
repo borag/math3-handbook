@@ -1,7 +1,7 @@
 ---
 title: "Jenerik serbestlik ve açık dönüşümler"
 source: content/G13-schemes/11-flat-morphisms/04-flm-generic.md
-source_hash: "fd19071f"
+source_hash: "3c8a7c94"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ $S$ bir yerel Noether şeması ve $f : X \to S$, yerel olarak sonlu tipli olan d
 $U$ kümesi, $S$'nin afin açık kümelerinin içine giden afin açık kümelerin bir birleşimidir ve $f(U)$ görüntülerin birleşimidir. $f$'nin bir açık kümeye kısıtlaması düzdür. Demek ki $A$ Noether ve $B$, $A$ üzerinde sonlu tipli olmak üzere, $X = U = \operatorname{Spec} B$ ve $S = \operatorname{Spec} A$ olduğunu varsayabiliriz.
 
 Chevalley teoremi (@thm:mph-chevalley) gereğince $f(X)$ inşa edilebilirdir. Demek ki tümleyeni $Z = S \setminus f(X)$ de inşa edilebilirdir. $Z$'nin özelleşme altında kararlı olduğunu öne sürüyoruz. $\mathfrak{p}_0 \in Z$ ve $\mathfrak{p}_1 \supseteq \mathfrak{p}_0$ olsun. $\mathfrak{p}_1$, $B$'nin bir $\mathfrak{q}_1$ asalının görüntüsü olsaydı, aşağı inme (@thm:flt-going-down) gereğince bir $\mathfrak{q}_0 \subseteq \mathfrak{q}_1$, $\mathfrak{p}_0$'ın üzerinde olurdu. Bu, $\mathfrak{p}_0 \in Z$ ile çelişir. Demek ki $\mathfrak{p}_1 \in Z$'dir. Bir Noether şemasının özelleşme altında kararlı olan inşa edilebilir bir kümesi kapalıdır (@exr:mph-specialization). Demek ki $f(X)$ açıktır.
+:::
+
+::: lean thm:flm-open
 :::
 
 Noether varsayımı iki kez kullanılır: Chevalley teoreminde ve son adımda. Herhangi bir taban için $f$'nin düz ve yerel olarak sonlu sunumlu olması yeter [@grothendieck1965, Théorème 2.4.6]. Bunu ispatlamıyoruz.

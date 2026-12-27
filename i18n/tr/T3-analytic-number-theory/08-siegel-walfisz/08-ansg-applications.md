@@ -1,14 +1,14 @@
 ---
 title: "İki uygulama"
 source: content/T3-analytic-number-theory/08-siegel-walfisz/08-ansg-applications.md
-source_hash: "87d9dfb1"
+source_hash: "fc44bf5b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Bir asal artı bir karesiz sayı
 
-Her sayı, bir asal artı hiçbir $d^2 > 1$ karesinin bölmediği bir sayı mıdır? $n = 20$ alın ve asalları çıkarın. Bu $18, 17, 15, 13, 9, 7, 3, 1$ verir ve yalnızca $18$ ve $9$ bir kareye bölünür. Demek ki $6$ yol vardır. Büyük bir $n$ için kaç yol beklemeliyiz?
+Her sayı, bir asal artı hiçbir $d^2 > 1$ karesinin bölmediği bir sayı mıdır? $n = 20$ alın ve asalları çıkarın. Bu $18, 17, 15, 13, 9, 7, 3, 1$ verir ve yalnızca $18$ ve $9$ böyle bir kareye bölünür. Demek ki $6$ yol vardır. Büyük bir $n$ için kaç yol beklemeliyiz?
 
 $\ell$ bir asal olsun. $p \equiv n \pmod{\ell^2}$ ise $n - p$ sayısı $\ell^2$'ye bölünür. $\ell$, $n$'yi bölmüyorsa bu, sonsuz sayıda asal içeren $\ell(\ell - 1)$ sınıftan biridir. Demek ki asalların $\frac{1}{\ell(\ell - 1)}$'lik bir kısmı kaybolur. $\ell$, $n$'yi bölüyorsa $\ell^2 \mid n - p$ yalnızca $p = \ell$ için olanaklıdır ve hiçbir şey kaybolmaz.
 
@@ -64,7 +64,7 @@ $$ \theta(x; q, a) \ge \frac{x}{\varphi(q)} - K_1 x e^{-\kappa \sqrt{\log x}} \g
 Son parantez $q \to \infty$ için $1$'e yakınsar. Demek ki öyle bir $q_0(\varepsilon)$ vardır ki bütün $q \ge q_0(\varepsilon)$ için $\theta(x; q, a) > 0$'dır ve sınıf bir $p \le x$ asalı içerir. $q < q_0(\varepsilon)$ olan sonlu sayıda sınıf için @thm:anpr-dirichlet teoremini kullanırız ve $K(\varepsilon)$'u yeterince büyük alırız.
 :::
 
-Bu, gerçek durumdan uzaktır. $q = 100$ için $40$ sınıfın en küçük asallarının en büyüğü $487$'dir, $q = 163$ için ise $4451$'dir, yani $q \log^2 q = 4229.2$'den biraz büyüktür. @fig:ansg-least-prime bunu bütün $q \le 300$ için gösterir.
+Bu, gerçek durumdan uzaktır. $q = 100$ için $40$ sınıf vardır ve bunların en küçük asallarının en büyüğü $487$'dir. $q = 163$ için ise bu $4451$'dir, yani $q \log^2 q = 4229.2$'den biraz büyüktür. @fig:ansg-least-prime bunu bütün $q \le 300$ için gösterir.
 
 ::: figure fig:ansg-least-prime {fig=t3-ansg-least-prime width=0.95}
 $3$'ten $300$'e kadar her $q$ için: $q$ ile aralarında asal sınıflardaki en küçük asalların en büyüğü (noktalar) ve $q \log^2 q$ fonksiyonu (kesikli). $298$ noktanın $18$'i eğrinin üstündedir.

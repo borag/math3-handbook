@@ -1,7 +1,7 @@
 ---
 title: "Eylemsizlik"
 source: content/C8-classical-mechanics/06-rigid-bodies/03-rigb-inertia.md
-source_hash: "46c02ec6"
+source_hash: "178a42c5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cismin $\mathbf{0}$ etrafındaki **eylemsizlik tensörü** (inertia tensor) şu 
 $$ \mathbb{I} = \sum_i m_i\bigl(\lvert\mathbf{b}_i\rvert^2\,I - \mathbf{b}_i\mathbf{b}_i^{\mathsf T}\bigr) . $$ {#eq:rigb-inertia}
 :::
 
+::: lean def:rigb-inertia-tensor
+:::
+
 Demek ki kinetik enerji şudur:
 $$ T = \tfrac12\sum_i m_i\lvert\boldsymbol{\Omega} \times \mathbf{b}_i\rvert^2 = \tfrac12\,\mathbb{I}\boldsymbol{\Omega} \cdot \boldsymbol{\Omega} . $$ {#eq:rigb-kinetic}
 Bir $\mathbf{n}$ birim vektörü için $\mathbb{I}\mathbf{n} \cdot \mathbf{n} = \sum_i m_i\lvert\mathbf{n} \times \mathbf{b}_i\rvert^2$ sayısı, kütlelerin, $\mathbf{n}$'nin doğrusuna uzaklıklarının kareleriyle çarpımlarının toplamıdır. Bu, o eksen etrafındaki eylemsizlik momentidir (@def:moment-of-inertia). $\mathbb{I}$ matrisi sabittir, çünkü $\mathbf{b}_i$'ler sabittir. Uzay çatısında matris $R\,\mathbb{I}R^{\mathsf T}$ olurdu ve bu, cisimle birlikte değişir.
@@ -27,6 +30,9 @@ $\mathbf{M}$ vektörü, cisim çatısındaki açısal momentumdur. Genel olarak 
 
 ::: definition def:rigb-principal-moments (Asal eylemsizlik momentleri)
 $\mathbb{I}$'nın $I_1, I_2, I_3$ özdeğerlerine cismin $\mathbf{0}$ etrafındaki **asal eylemsizlik momentleri** (principal moments of inertia) denir. Özvektörlerden oluşan bir ortonormal tabanın doğruları cismin asal eksenleridir.
+:::
+
+::: lean def:rigb-principal-moments
 :::
 
 @cor:principal-axes gereğince böyle bir taban vardır. Cisim koordinatlarını, eksenler koordinat eksenleri olacak biçimde döndürürüz. O zaman $\mathbb{I} = \operatorname{diag}(I_1, I_2, I_3)$ ve $2T = I_1\Omega_1^2 + I_2\Omega_2^2 + I_3\Omega_3^2$'dir.
@@ -57,10 +63,16 @@ $$ \mathbb{I}_P\mathbf{w} \cdot \mathbf{w} = \sum_i m_i\lvert\mathbf{w} \times \
 Karma terim $2(\mathbf{w} \times \mathbf{a}) \cdot (\mathbf{w} \times \sum_i m_i\mathbf{b}_i) = 0$'dır. Kuadratik formları aynı olan iki simetrik matris eşittir.
 :::
 
+::: lean prop:rigb-parallel-axis
+:::
+
 Demek ki her yön için en küçük moment, kütle merkezinden geçen eksen etrafındaki momenttir ve $d$ uzaklığındaki bir eksen $md^2$ ekler.
 
 ::: proposition prop:rigb-triangle (Hangi momentler olanaklıdır)
 Asal momentler $I_1 + I_2 \ge I_3$, $I_2 + I_3 \ge I_1$ ve $I_3 + I_1 \ge I_2$ eşitsizliklerini sağlar. $I_1 + I_2 = I_3$ eşitliği, ancak ve ancak bütün kütle $b_3 = 0$ düzleminde bulunuyorsa geçerlidir.
+:::
+
+::: lean prop:rigb-triangle
 :::
 
 İspat @exr:rigb-triangle alıştırmasıdır. Demek ki hiçbir cismin momentleri $1, 1, 3$ değildir. $1, 2, 3$ momentleri, düz bir cismin verdiği uç durumdur.

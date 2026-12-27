@@ -1,0 +1,11 @@
+# The labels of figs/F14/f14-mnct-examples.py in Turkish.
+'representations': 'temsiller'
+'graded spaces': 'dereceli uzaylar'
+'matrices': 'matrisler'
+'$K$-spaces': '$K$-uzayları'
+'sets': 'kümeler'
+'relations': 'bağıntılar'
+'$(R, R)$-bimodules': '$(R, R)$-bimodüller'
+'functors on $R$-modules': '$R$-modüllerde funktörler'
+'$\text{free}$': '$\text{serbest}$'
+'$\text{graph}$': '$\text{grafik}$'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.46pt" viewBox="0 0 378.1 162.46">
 <!-- figure n10-rotn-subadditive from figs/N10/n10-rotn-subadditive.py, function subadditive; fig:rotn-subadditive -->
-<metadata id="m3-figure">{"name": "n10-rotn-subadditive", "source": "figs/N10/n10-rotn-subadditive.py", "function": "subadditive", "labels": ["fig:rotn-subadditive"], "sha256": "ef36f923f9ba693ec0d33a2d684ad692e3443d80de2e71782a865d1cb26c5be3", "alt": "Two panels. Left: a shaded band around the line y = 0.28 n for n from 0 to 30, and inside it three rising staircase-like broken lines, the displacements of three points. Right: two sequences of dots against n from 1 to 60, one above and one below a dashed horizontal line at 0.28; both close in on the line."}</metadata>
+<metadata id="m3-figure">{"name": "n10-rotn-subadditive", "source": "figs/N10/n10-rotn-subadditive.py", "function": "subadditive", "labels": ["fig:rotn-subadditive"], "sha256": "3a17b8e69b7cdb22d605831b1eb101c950001928fd777bc67b960d79f00e0d2e", "alt": "Two panels. Left: a shaded band around the line y = 0.28 n for n from 0 to 30, and inside it three rising staircase-like broken lines, the displacements of three points. Right: two sequences of dots against n from 1 to 60, one above and one below a dashed horizontal line at 0.28; both close in on the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -173,6 +173,7 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 218.84 -104.8 L 221.81 -104.8 " transform="matrix(0.997, 0, 0, -0.997, -1.566, 2.55)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 218.84 -62.87 L 221.81 -62.87 " transform="matrix(0.997, 0, 0, -0.997, -1.566, 2.55)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 218.84 -20.95 L 221.81 -20.95 " transform="matrix(0.997, 0, 0, -0.997, -1.566, 2.55)"/>
+<path fill="#1d4ed8" d="M 221.38 12.02 C 221.38 11.46 220.94 11.02 220.39 11.02 C 219.84 11.02 219.39 11.46 219.39 12.02 C 219.39 12.56 219.84 13.01 220.39 13.01 C 220.94 13.01 221.38 12.56 221.38 12.02 Z M 221.38 12.02 "/>
 <path fill="#b45309" d="M 221.38 118.41 C 221.38 117.87 220.94 117.42 220.39 117.42 C 219.84 117.42 219.39 117.87 219.39 118.41 C 219.39 118.96 219.84 119.41 220.39 119.41 C 220.94 119.41 221.38 118.96 221.38 118.41 Z M 221.38 118.41 "/>
 <path fill="#1d4ed8" d="M 223.75 39.05 C 223.75 38.5 223.31 38.06 222.76 38.06 C 222.21 38.06 221.77 38.5 221.77 39.05 C 221.77 39.6 222.21 40.05 222.76 40.05 C 223.31 40.05 223.75 39.6 223.75 39.05 Z M 223.75 39.05 "/>
 <path fill="#b45309" d="M 223.75 109.26 C 223.75 108.71 223.31 108.27 222.76 108.27 C 222.21 108.27 221.77 108.71 221.77 109.26 C 221.77 109.81 222.21 110.25 222.76 110.25 C 223.31 110.25 223.75 109.81 223.75 109.26 Z M 223.75 109.26 "/>

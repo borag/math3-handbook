@@ -1,7 +1,7 @@
 ---
 title: "Sabitin hesaplanması"
 source: content/T3-analytic-number-theory/10-large-sieve/09-anls-computing.md
-source_hash: "9742cb27"
+source_hash: "cb6b81a8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Verilen noktalar ve $N$ için @eq:anls-ls içindeki en iyi $\Delta$ sabitini hes
 
 @lem:anls-duality gereğince $\Delta$, $\sum_n \big|\sum_r b_r e(n\alpha_r)\big|^2$'nin $\sum |b_r|^2 = 1$ küresi üzerindeki en büyük değeridir. $n$ üzerinden toplam, ortadaki frekansı $c = M + \frac{N + 1}2$ olan bir geometrik seridir:
 $$ \sum_{n = M + 1}^{M + N} e(n\theta) = e(c\theta) \, \frac{\sin \pi N\theta}{\sin \pi\theta} . $$
-$b_r e(c\alpha_r)$ yerine $b_r$ yazarsak $e(c(\alpha_r - \alpha_s))$ çarpanı ortadan kalkar. Demek ki $\Delta$, $M$'ye bağlı değildir ve şu gerçek simetrik matrisin en büyük özdeğeridir:
+$e(c(\alpha_r - \alpha_s))$ çarpanı, $b'_r = b_r e(c\alpha_r)$ sayısını $b_r$ yerine koyarsak ortadan kalkar ve $|b'_r| = |b_r|$ olur. Demek ki $\Delta$, $M$'ye bağlı değildir ve şu gerçek simetrik matrisin en büyük özdeğeridir:
 $$ K = (k_{rs}) , \qquad k_{rr} = N , \quad k_{rs} = \frac{\sin \pi N(\alpha_r - \alpha_s)}{\sin \pi(\alpha_r - \alpha_s)} \quad (r \ne s) . $$ {#eq:anls-kernel}
 Bunun formu bir kareler toplamıdır, dolayısıyla hiçbir özdeğer negatif değildir.
 

@@ -1,7 +1,7 @@
 ---
 title: Doğrusal programın geometrisi
 source: content/C4-optimization/05-linear-programming/02-lpsx-geometry.md
-source_hash: "a778e581"
+source_hash: "d05cd1ce"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ $x_B \ge 0$ olan bir temel çözüme **temel olurlu çözüm** (basic feasible s
 
 Bunlar @fig:lpsx-opening içindeki dört köşedir. Diğer altı taban, bölgenin dışında kalan noktalar verir. Örneğin $x_1, x_2, s_2$ tabanı $s_2 = -\frac15$ ile $(\frac65, \frac85)$ noktasını verir: birinci ve üçüncü gereksinimler orada tam karşılanır, ikincisi ise $\frac15$ kadar eksik kalır.
 
-::: proposition prop:lpsx-bfs-extreme (Temel olurlu çözümler uç noktalardır)
+::: proposition prop:lpsx-bfs-extreme (Temel olurlu çözümler uç noktalardır) {lean="none: Mathlib has no link between basic feasible solutions and extreme points, and the proof needs long linear algebra"}
 $x \in P$ olsun ve $S = \{ j : x_j > 0 \}$ onun desteği olsun. Aşağıdakiler denktir.
 
 1. $x$, bir tabana göre temel olurlu çözümdür.
@@ -57,7 +57,7 @@ Bir taban kendi temel çözümünü belirler, ama bir temel olurlu çözüm birk
 
 Politop, sınırlı bir çokyüzlüdür (@prop:cvxs-minkowski-weyl-bounded). Doğrusal programların olurlu kümeleri, diyet bölgesi gibi çoğu zaman sınırsızdır. Bunlar için teoremin, kümenin sonsuza uzandığı yönleri içeren genel biçimine ihtiyacımız var. $d_1, \dots, d_l$ vektörleri için $\operatorname{cone} \{ d_1, \dots, d_l \} = \{ \sum_j \mu_j d_j : \mu \ge 0 \}$ olsun. Bu, onların ürettiği konidir ve $\operatorname{cone} \emptyset = \{ 0 \}$ olur. Bu türden bir koniye sonlu üreteçli denir.
 
-::: lemma lem:lpsx-cone-generated (Çokyüzlü koniler sonlu üreteçlidir)
+::: lemma lem:lpsx-cone-generated (Çokyüzlü koniler sonlu üreteçlidir) {lean="none: Mathlib has no proof that a polyhedral cone is finitely generated"}
 $M$, $k \times n$ boyutlu bir matris olsun. $K = \{ z \in \mathbb{R}^n : Mz \le 0 \}$ konisi sonlu üreteçlidir.
 :::
 
@@ -71,7 +71,7 @@ $\mathbf 1$ birlerden oluşan vektör olmak üzere $g = -M^{\mathsf T} \mathbf 1
 
 Lemma, **Minkowski-Weyl teoremi** (Minkowski-Weyl theorem) sonucunu verir: her çokyüzlü bir politop ile sonlu üreteçli bir koninin toplamıdır ve böyle her toplam bir çokyüzlüdür.
 
-::: theorem thm:lpsx-minkowski-weyl (Minkowski-Weyl teoremi)
+::: theorem thm:lpsx-minkowski-weyl (Minkowski-Weyl teoremi) {lean="none: Mathlib has no Minkowski Weyl theorem"}
 Boş olmayan bir $Q \subseteq \mathbb{R}^n$ kümesi ancak ve ancak şu eşitliği sağlayan, $k \ge 1$ olmak üzere $v_1, \dots, v_k$ noktaları ve $l \ge 0$ olmak üzere $d_1, \dots, d_l$ vektörleri varsa bir çokyüzlüdür:
 $$ Q = \operatorname{conv} \{ v_1, \dots, v_k \} + \operatorname{cone} \{ d_1, \dots, d_l \} . $$ {#eq:lpsx-minkowski-weyl}
 :::
@@ -92,7 +92,7 @@ Diyet bölgesi için $v_i$ olarak dört köşe, yön olarak da $d_1 = (1, 0)$ ve
 
 ## Köşelerden biri optimaldir
 
-::: theorem thm:lpsx-fundamental (Doğrusal programlamanın temel teoremi)
+::: theorem thm:lpsx-fundamental (Doğrusal programlamanın temel teoremi) {lean="none: Mathlib has no fundamental theorem of linear programming"}
 $A$ matrisinin rankı $m$ olmak üzere @eq:lpsx-standard problemini ele alın.
 
 1. $P$ boş değilse $P$ kümesinin bir temel olurlu çözümü vardır.

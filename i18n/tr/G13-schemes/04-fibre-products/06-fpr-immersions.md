@@ -1,7 +1,7 @@
 ---
 title: "Daldırmalar"
 source: content/G13-schemes/04-fibre-products/06-fpr-immersions.md
-source_hash: "bf205c1e"
+source_hash: "dc3636be"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $i : Z \to X$ şemaların bir morfizması olsun.
 3. $i$, bir $Z \to U$ kapalı daldırması ile onun ardından gelen bir $U \to X$ açık daldırmasının bileşkesi ise bir **şemaların daldırması**dır (immersion of schemes).
 
 $X$'in bir **kapalı alt şema**sı (closed subscheme), bir $i : Z \to X$ kapalı daldırmasıdır. Bir $u$ izomorfizması için $i' = i \circ u$ ise $i$ ve $i'$ kapalı daldırmaları aynı kapalı alt şemayı verir.
+:::
+
+::: lean def:fpr-immersions
 :::
 
 Demetlerin bir homomorfizması, bütün saplar üzerinde örten olduğunda örtendir. $i : Z \to i(Z)$, kapalı bir küme üzerine bir homeomorfizma olsun. $i_*\mathcal{O}_Z$'nin $x = i(z)$'deki sapı $\mathcal{O}_{Z, z}$'dir ve $i(Z)$'nin dışındaki bir noktadaki sapı $0$'dır. Demek ki 2. koşulun üçüncü kısmı, her $z \in Z$ için $\mathcal{O}_{X, i(z)} \to \mathcal{O}_{Z, z}$'nin örten olduğunu söyler. Özel olarak $z$ ve $i(z)$'nin kalan sınıfı cismi aynıdır.
@@ -84,6 +87,9 @@ $i^{-1}(U) \to U$ kısıtlaması bir kapalı daldırmadır ve @thm:fpr-closed-af
 3. $V \to Z$ bir açık daldırma ve $Z \to X$ bir kapalı daldırma olsun. $Z$'nin topolojisi $X$'in bir alt kümesinin topolojisi olduğundan, $V = Z \cap O$ olan bir $O \subseteq X$ açık kümesi vardır. O zaman $V \to O$, $Z \to X$'in $O$'ya taban değişimidir, dolayısıyla bir kapalı daldırmadır. Ardından $O \to X$ açık daldırması gelir.
 
 *Madde 2, daldırmaların bileşkesi.* $Y \to V \to Z \to U \to X$ sırasıyla kapalı, açık, kapalı ve açık olsun. 3. madde gereğince $V \to Z \to U$'nun yerine, önce kapalı sonra açık olan $V \to O \to U$'yu koyabiliriz. Şimdi $Y \to V \to O$ bir kapalı daldırma ve $O \to U \to X$ bir açık daldırmadır.
+:::
+
+::: lean prop:fpr-immersions
 :::
 
 Bir daldırmanın tanımındaki sıra önemlidir. 3. madde gereğince öteki sıra da daldırmalar verir. Ama bazı daldırmalar, bir açık daldırma ve onun ardından gelen bir kapalı daldırma biçiminde değildir. Stacks Project'te, Noether olmayan bir $X$ şemasında indirgenmiş olmayan bir $Z$ ile bir karşı örnek vardır [@stacksproject2026, Tag 01QW]. @sec:fpr-reduced kısmında, $Z$ indirgenmiş olduğunda iki sıranın uyuştuğunu görürüz.

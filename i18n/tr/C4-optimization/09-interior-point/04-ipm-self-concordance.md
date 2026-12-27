@@ -1,7 +1,7 @@
 ---
 title: Öz-uyumluluk
 source: content/C4-optimization/09-interior-point/04-ipm-self-concordance.md
-source_hash: "003227c4"
+source_hash: "900b281e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ eşitsizliğini, $x + sv \in D$ olan her $s$ için sağlıyorsa $f$ fonksiyonuna
 
 Doğrusal ve dışbükey kuadratik fonksiyonlar öz-uyumludur, çünkü $\phi''' = 0$. $\phi(s) = -\log s$ için $\phi'' = 1/s^2$ ve $\phi''' = -2/s^3$ bulunur, dolayısıyla @eq:ipm-self-concordant eşitlikle sağlanır. $2$ sabiti bir ölçek seçimidir ve $-\log$ fonksiyonunun eşitliği tam sağlaması için yapılmıştır. $e^s$ fonksiyonu öz-uyumlu değildir, çünkü $\phi'''/\phi''^{3/2} = e^{-s/2}$ sınırlı değildir (@exr:ipm-log-self-concordant).
 
-::: proposition prop:ipm-self-concordant-calculus (Öz-uyumluluk için kurallar)
+::: proposition prop:ipm-self-concordant-calculus (Öz-uyumluluk için kurallar) {lean="none: the three rules need third derivatives of sums and compositions, which are long to handle in Lean"}
 1. $f$ öz-uyumluysa ve $a \ge 1$ ise $a f$ öz-uyumludur.
 2. $f_1$ ve $f_2$ öz-uyumluysa $f_1 + f_2$, tanım kümelerinin kesişiminde öz-uyumludur.
 3. $f$ öz-uyumluysa, her $B$ matrisi ve $d$ vektörü için $x \mapsto f(Bx + d)$ öz-uyumludur.
@@ -30,7 +30,7 @@ Böylece her $t \ge 0$ için $t \langle c, x \rangle - \sum_i \log (b_i - a_i^{\
 
 ## Öz-uyumlu bir fonksiyonda Newton yöntemi
 
-::: theorem thm:ipm-self-concordant-newton (Öz-uyumlu bir fonksiyonda sönümlü Newton)
+::: theorem thm:ipm-self-concordant-newton (Öz-uyumlu bir fonksiyonda sönümlü Newton) {lean="none: Mathlib has no convergence results for the Newton method on self concordant functions"}
 $f$ kesin dışbükey ve öz-uyumlu olsun; alt düzey kümeleri kapalı olsun ve en küçük değeri $p^*$ olsun. @alg:qnwt-damped-newton algoritmasını $\alpha \in (0, \frac12)$ ve $\beta \in (0, 1)$ ile çalıştırın ve şunları tanımlayın:
 $$ \eta = \frac{1 - 2\alpha}{4} , \qquad \gamma = \frac{\alpha \beta \eta^2}{1 + \eta} . $$
 1. $\lambda(x_k) > \eta$ ise $f(x_{k+1}) \le f(x_k) - \gamma$ olur.

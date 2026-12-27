@@ -1,7 +1,7 @@
 ---
 title: Skalerlerin genişletilmesi ve kısıtlanması
 source: content/A6-modules/06-hom-adjunction/05-hadj-scalars.md
-source_hash: "af065292"
+source_hash: "b157117d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \operatorname{Hom}_S(S \otimes_R M, N) \cong \operatorname{Hom}_R(M, \operato
 $\operatorname{Hom}_S(S, N) \to N$, $h \mapsto h(1)$ dönüşümü bir grup izomorfizmasıdır (@prop:modh-hom-from-r). @thm:hadj-adjunction teoreminin 1. maddesindeki modül yapısına göre $R$-doğrusaldır, çünkü $(rh)(1) = h(\varphi(r)) = \varphi(r)h(1)$. Bileşke, $f$'yi $m \mapsto \Phi(f)(m)(1) = f(1 \otimes m)$ dönüşümüne, yani $f\iota$'ya götürür. Ters dönüşüm, $g$'yi $s \otimes m \mapsto h_m(s)$ olan dönüşüme götürür. Burada $h_m(1) = g(m)$ olduğundan $h_m(s) = s\,g(m)$ olur.
 :::
 
+::: lean thm:hadj-scalars
+:::
+
 ::: example ex:hadj-scalars (Halka değişimleri)
 $A$ bir değişmeli grup olsun.
 
@@ -37,6 +40,9 @@ $G$ sonlu bir grup, $H$ bir alt grup ve $k$ bir cisim olsun. O zaman $k[H]$, $k[
 ::: definition def:hadj-induced-module (İndüklenmiş modül)
 $H$, sonlu bir $G$ grubunun alt grubu, $k$ bir cisim ve $V$ bir $k[H]$-modül olsun. Şu $k[G]$-modüle **indüklenmiş modül** (induced module) denir:
 $$ \operatorname{Ind}_H^G V = k[G] \otimes_{k[H]} V , \qquad g(x \otimes v) = gx \otimes v . $$
+:::
+
+::: lean def:hadj-induced-module
 :::
 
 Sol yan kümelerin temsilcilerini seçin: $G = g_1 H \cup \dots \cup g_t H$, $t = [G : H]$. Sağ $k[H]$-modül olarak $k[G] = \bigoplus_i g_i k[H]$ olur ve $x \mapsto g_i x$ bir $k[H] \to g_i k[H]$ izomorfizmasıdır. @prop:tnsm-direct-sums ve @prop:tnsm-unit gereğince şunlar elde edilir:
@@ -58,6 +64,9 @@ $$ \operatorname{Hom}_{k[G]}(\operatorname{Ind}_H^G V, W) \cong \operatorname{Ho
 
 ::: proof
 Bu, $k[H] \to k[G]$ içerme dönüşümü için @thm:hadj-scalars teoremidir.
+:::
+
+::: lean prop:hadj-frobenius-reciprocity
 :::
 
 @ex:hadj-induced-s3 örneğinde, her $g$'nin birim dönüşüm olarak etki ettiği $W = k$ alın. Sağ taraf $\operatorname{Hom}_{k[H]}(k, k) = k$'dir ve boyutu $1$'dir. Sol tarafta, $S_3$-doğrusal bir $f: k^3 \to k$ dönüşümü için her $g$ için $f(x_i) = f(x_{g(i)})$ olur, bu yüzden $f$, $x_i \mapsto 1$ dönüşümünün bir katıdır. Şimdi bunun yerine $g$'nin işaretiyle etki ettiği $W = k$ alın ve $k$'nin karakteristiği $2$'den farklı olsun. Sağ taraf $0$'dır, çünkü $(1\,2)$, $V$ üzerinde $1$ ile, $W$ üzerinde $-1$ ile etki eder. Sol tarafta $f(x_3) = f((1\,2)x_3) = -f(x_3)$ olur, yani $f(x_3) = 0$ ve $x_1 = (1\,3)x_3$, $x_2 = (2\,3)x_3$ olduğundan $f = 0$ çıkar. A8, karakterleri hesaplamak için bu kuraldaki boyutları kullanır.

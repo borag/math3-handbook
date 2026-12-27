@@ -1,7 +1,7 @@
 ---
 title: "Ayrılmış morfizmalar"
 source: content/G13-schemes/06-separated-and-proper/02-vlc-separated.md
-source_hash: "ddc7169c"
+source_hash: "af213d35"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,8 +34,14 @@ $f : X \to S$ şemaların bir morfizması olsun.
 3. Bir kapalı daldırmanın görüntüsü kapalıdır. Tersine $\Delta_X(X)$ kapalı olsun. O zaman $O$ ile $\Delta_X(X)$'in tümleyeni $X \times_S X$'in bir açık örtüsünü oluşturur. 2\. madde gereğince morfizma $O$ üzerinde bir kapalı daldırmadır. Tümleyen üzerinde ise boş şemadan çıkan morfizmadır ve bu da bir kapalı daldırmadır.
 :::
 
+::: lean prop:vlc-diagonal
+:::
+
 ::: definition def:vlc-separated (Ayrılmış morfizma)
 Bir $f : X \to S$ morfizmasına, $\Delta_X : X \to X \times_S X$ köşegeni bir kapalı daldırma ise **ayrılmış morfizma** (separated morphism) denir. O zaman $X$'in *$S$ üzerinde ayrılmış* olduğunu da söyleriz. Bir şema, $\operatorname{Spec}\mathbb{Z}$ üzerinde ayrılmış ise *ayrılmıştır*.
+:::
+
+::: lean def:vlc-separated
 :::
 
 3\. madde gereğince bu, bir alt küme üzerinde bir koşuldur. $A \otimes_R A \to A$'nın çekirdeği $a \otimes 1 - 1 \otimes a$ elemanlarıyla üretilir. Gerçekten $\sum_i a_ib_i = 0$ ise $\sum_i a_i \otimes b_i = \sum_i (a_i \otimes 1)(1 \otimes b_i - b_i \otimes 1)$'dir. $x - y$ doğru için ne idiyse, bu elemanlar da köşegen için odur: köşegenin denklemleri.
@@ -74,6 +80,9 @@ $S = \bigcup_i S_i$ bir açık örtü ve $X_i$, $S_i$'nin $X$'teki ters görünt
 3. $\mathbb{P}^n_R$'nin, @eq:schm-pieces içindeki $A_i = R[x_0/x_i, \dots, x_n/x_i]$ halkalarıyla $U_i$ afin açık kümelerinden oluşan örtüsünü alın. $i$ ve $j$ için kümelerin kesişimi afindir ve halkası, $x_j/x_i$'nin tersi eklenmiş $A_i$'dir (@eq:schm-overlap). Bu ters $x_i/x_j \in A_j$'dir. Demek ki halka, $A_i$ ve $A_j$'nin görüntüleriyle üretilir.
 :::
 
+::: lean prop:vlc-examples
+:::
+
 ::: proposition prop:vlc-separated-rules (Ayrılmış morfizmalar için kurallar)
 1. Ayrılmış morfizmalar hedefte yereldir. Taban değişimi altında ve bileşke altında korunurlar.
 2. $f : X \to Y$ ve $g : Y \to S$ morfizmalar olsun. $g \circ f$ ayrılmış ise $f$ ayrılmıştır.
@@ -82,6 +91,9 @@ $S = \bigcup_i S_i$ bir açık örtü ve $X_i$, $S_i$'nin $X$'teki ters görünt
 ::: proof
 1. @prop:vlc-examples ispatı özelliğin hedefte yerel olduğunu gösterir. Bir $S' \to S$ morfizması ve $X' = X \times_S S'$ için $X' \times_{S'} X'$ şeması, değerleri $T$'de olan noktalardan gördüğünüz gibi, $(X \times_S X) \times_S S'$'dür. Demek ki $\Delta_{X'}$, $\Delta_X$'in taban değişimidir ve kapalı daldırmalar taban değişimi altında korunur (@prop:fpr-immersions). Bileşke @exr:vlc-composition alıştırmasıdır.
 2. $X \times_Y X$'in $T$ değerli noktaları, $X \times_S X$'in $f \circ a = f \circ b$ olan $T$ değerli $(a, b)$ noktalarıdır. Demek ki $m : X \times_Y X \to X \times_S X$ morfizması, $\Delta_Y : Y \to Y \times_S Y$ daldırmasının taban değişimidir. Öyleyse bir daldırmadır ve birebirdir. $\Delta$, $f$'nin köşegeni olmak üzere, $g \circ f$'nin köşegeni $m \circ \Delta$'dır. Demek ki $\Delta(X)$, bir kapalı kümenin $m$ altındaki ters görüntüsüdür ve kapalıdır.
+:::
+
+::: lean prop:vlc-separated-rules
 :::
 
 Bu kurallar gereğince, bir $S$ afin şeması üzerindeki bir şema, ancak ve ancak $\operatorname{Spec}\mathbb{Z}$ üzerinde ayrılmış ise $S$ üzerinde ayrılmıştır. Demek ki afin bir taban için “ayrılmış” sözcüğünün tabanı anması gerekmez.
@@ -98,6 +110,9 @@ Bir $f : X \to S$ morfizması, ancak ve ancak $\Delta_X : X \to X \times_S X$ ku
 $W \subseteq S$ ve $U, V \subseteq f^{-1}(W)$ afin açık kümeleriyle $U \times_S V$ kümeleri afindir ve $X \times_S X$'i örter. $U \times_S V$'nin $\Delta_X$ altındaki ters görüntüsü $U \cap V$'dir. $f$ kuazi ayrılmış ise bütün bu $U \cap V$'ler kuazi kompakttır ve @thm:mph-affine-local gereğince $\Delta_X$ kuazi kompakttır. Tersine $\Delta_X$ kuazi kompakt, $W \subseteq S$ afin ve açık, $P$ ve $Q$ ise $f^{-1}(W)$'nin kuazi kompakt açık alt kümeleri olsun. Bunlar $U_i$ ve $V_j$ afin açık kümelerinin sonlu birleşimleridir. Her $U_i \cap V_j$ bir afin açık kümenin ters görüntüsüdür, dolayısıyla kuazi kompakttır. Demek ki $P \cap Q$ kuazi kompakttır.
 
 Bir kapalı daldırma @cor:fpr-closed-pieces gereğince afindir, dolayısıyla kuazi kompakttır. Bu, son iddiayı verir.
+:::
+
+::: lean prop:vlc-quasi-separated
 :::
 
 ## G7'nin varyeteleri

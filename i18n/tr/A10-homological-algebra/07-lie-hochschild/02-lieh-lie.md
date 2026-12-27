@@ -1,7 +1,7 @@
 ---
 title: "Lie cebirleri ve zarf cebirleri"
 source: content/A10-homological-algebra/07-lie-hochschild/02-lieh-lie.md
-source_hash: "8f90170d"
+source_hash: "a16088b7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ burada $T(\mathfrak{g})$ tensör cebiridir (@def:talg-tensor-algebra) ve $J$, b�
 ::: proof
 1. @thm:talg-universal gereğince $f$, tek bir $T(\mathfrak{g}) \to A$ homomorfizmasına genişler. Bu, $J$'nin üreteçleri üzerinde $0$'dır, dolayısıyla $J$ üzerinde $0$'dır.
 2. @eq:lieh-module gereğince $M$ vektör uzayı üzerindeki bir modül yapısı, 1. maddedeki gibi, $A = \operatorname{End}_k(M)$ olan bir $f$ dönüşümüdür. $U(\mathfrak{g})$'yi $\mathfrak{g}$ ürettiğinden, doğrusal bir dönüşüm ancak ve ancak $U(\mathfrak{g})$ ile değişmeli ise $\mathfrak{g}$ ile değişmelidir.
+:::
+
+::: lean prop:lieh-enveloping
 :::
 
 $k$ aşikâr modülü, $x \in \mathfrak{g}$ için $\varepsilon(x) = 0$ olan $\varepsilon\colon U(\mathfrak{g}) \to k$ *genişletme dönüşümünü* verir. Bunun çekirdeği $U(\mathfrak{g})\mathfrak{g}$ sol idealidir, çünkü $\mathfrak{g}$'nin elemanlarının çarpımları ve $1$ sayısı $U(\mathfrak{g})$'yi gerer.

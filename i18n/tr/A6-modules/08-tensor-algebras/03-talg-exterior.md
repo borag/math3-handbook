@@ -1,7 +1,7 @@
 ---
 title: Halka üzerinde dış cebir
 source: content/A6-modules/08-tensor-algebras/03-talg-exterior.md
-source_hash: "bd24e7b2"
+source_hash: "78371e9c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:talg-exterior-algebra (Halka üzerinde dış cebir)
 $M$ modülünün [[exterior-algebra|dış cebiri]] $\Lambda(M) = T(M)/J$ cebiridir. $x_1 \otimes \dots \otimes x_k$ elemanının sınıfını $x_1 \wedge \dots \wedge x_k$ ile yazarız. $k$ dereceli kısım, $\Lambda^k(M) = T^k(M)/J_k$ [[exterior-power|dış kuvvetidir]].
+:::
+
+::: lean def:talg-exterior-algebra
 :::
 
 $\Lambda(M)$ içinde $x \wedge x = 0$ olur. $(x + y) \wedge (x + y) = 0$ ifadesini açarsak şu eşitliği elde ederiz:
@@ -34,6 +37,9 @@ $M$, $e_1, \dots, e_n$ tabanıyla serbest olsun. $\{1, \dots, n\}$ kümesinin $S
 
 ::: proof
 @lem:talg-words gereğince $e_{i_1} \wedge \dots \wedge e_{i_k}$ çarpımları $\Lambda^k(M)$'yi gerer. İndisi tekrarlanan çarpımlar $0$'dır. Diğerleri @eq:talg-anticommute gereğince $\pm e_S$'dir. Bağımsızlık için $L_S(x_1, \dots, x_k)$, sütunları $x_1, \dots, x_k$ olan matrisin $s_1, \dots, s_k$ satırlarının determinantı olsun. $L_S$ alternedir, bu yüzden $\Lambda^k(M)$ üzerinde doğrusal bir formdur ve $T = S$ ise $L_S(e_T) = 1$, $T \neq S$ ise $0$ olur. $\sum_T c_T e_T = 0$ bağıntısına $L_S$'yi uygularsak $c_S = 0$ buluruz.
+:::
+
+::: lean thm:talg-exterior-basis
 :::
 
 Aynı germe argümanı şunu gösterir: $M$'nin $n$ üreteci varsa $k > n$ için $\Lambda^k(M) = 0$ olur.

@@ -1,12 +1,12 @@
 ---
 title: "Minimal ama tek türlü ergodik değil"
 source: content/N16-ergodic-theory/05-invariant-measures/08-uqe-not-unique.md
-source_hash: "e516d307"
+source_hash: "9fb2ce44"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Tek türlü ergodik bir dönüşümün, boş olmayan her açık kümede pozitif olan bir değişmez ölçüsü varsa dönüşüm minimaldir. Çünkü o zaman $f \ne 0$ olan sürekli bir $f \ge 0$ fonksiyonunun ortalamaları her noktada $\int f \, d\mu > 0$ değerine yakınsar, dolayısıyla her yörünge her açık kümeye uğrar. Tersine, minimal bir dönüşümün yalnız bir değişmez ölçüsü mü vardır? Kompakt grupların dönmeleri ve ilkel yerine koymalar için öyledir, ama genel olarak değil.
+Tek türlü ergodik bir dönüşümün, boş olmayan her açık kümede pozitif olan bir değişmez ölçüsü varsa dönüşüm minimaldir. Çünkü o zaman $f \ne 0$ olan sürekli bir $f \ge 0$ fonksiyonunun ortalamaları her noktada $\int f \, d\mu > 0$ değerine yakınsar, dolayısıyla her yörünge boş olmayan her açık kümeye uğrar. Tersine, minimal bir dönüşümün yalnız bir değişmez ölçüsü mü vardır? Kompakt grupların dönmeleri ve ilkel yerine koymalar için öyledir, ama genel olarak değil.
 
 | | tek türlü ergodik | tek türlü ergodik değil |
 | --- | --- | --- |

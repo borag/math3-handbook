@@ -1,7 +1,7 @@
 ---
 title: "Simitler"
 source: content/G12-lie-groups/08-maximal-tori/02-mtor-tori.md
-source_hash: "0f3be1ce"
+source_hash: "9c42fcf3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $T$, $U(n)$'deki köşegen matrislerin grubu olsun. O zaman $i\mathfrak{t}$ ger�
 
 ::: definition def:mtor-generator (Topolojik üreteç)
 Bir $T$ simidinin bir $t$ elemanının $t^n$, $n \in \mathbb{Z}$, kuvvetlerinin kümesi $T$'de yoğun ise $t$'ye $T$'nin bir **topolojik üreteç**i (topological generator) denir.
+:::
+
+::: lean def:mtor-generator
 :::
 
 ::: theorem thm:mtor-kronecker (Kronecker teoremi) {lean="none: Mathlib has no Kronecker theorem for tori"}
@@ -59,6 +62,9 @@ $G$ kompakt bir Lie grubu olsun. $G$'deki bir simit, $G$'nin simit olan kapalı 
 
 ::: definition def:mtor-maximal-torus (Maksimal simit)
 $T \subseteq G$ bir simit olsun ve $G$'de, $T$'den başka $T$'yi içeren hiçbir simit bulunmasın. Böyle bir $T$ simidine **kompakt grubun maksimal simidi** (maximal torus of a compact group) denir; buradaki grup $G$'dir.
+:::
+
+::: lean def:mtor-maximal-torus
 :::
 
 ::: proposition prop:mtor-maximal (Maksimal simitler ve maksimal değişmeli alt cebirler) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}

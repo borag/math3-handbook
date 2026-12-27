@@ -1,7 +1,7 @@
 ---
 title: Sınırı olan manifoldlar
 source: content/G4-manifolds/01-smooth-manifolds/07-smf-boundary.md
-source_hash: "0e2673bb"
+source_hash: "2256890a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \mathbb{H}^n = \{ (x^1, \dots, x^n) \in \mathbb{R}^n : x^n \ge 0 \} , $$
 Bu kümenin $\mathbb{R}^n$ içindeki içi $x^n > 0$ kümesidir. Sınırı ise $x^n = 0$ hiperdüzlemidir. Bu hiperdüzlemi $\partial \mathbb{H}^n$ ile yazar ve $\mathbb{R}^{n-1}$ ile özdeşleştiririz.
 :::
 
+::: lean def:smf-half-space
+:::
+
 $\mathbb{H}^n$'nin açık kümeleri, $O$ kümesi $\mathbb{R}^n$'de açık olmak üzere $O \cap \mathbb{H}^n$ biçimindeki kümelerdir. Böyle bir küme, $\{ \lVert \mathbf{x} \rVert < 1, x^n \ge 0 \}$ yarım diski gibi, $\partial \mathbb{H}^n$'nin noktalarını içerebilir. Bu küme üzerindeki bir dönüşüm için, tanım kümesine küçük bir yuvarın sığmadığı bu noktalarda pürüzsüzlüğün bir anlamı gerekir.
 
 $A \subseteq \mathbb{R}^n$ kümesinden $\mathbb{R}^k$'ya giden bir $F$ dönüşümü, $A$'nın her noktasının $\mathbb{R}^n$'de bir açık komşuluğu $O$ ve $O \cap A$ üzerinde $F$ ile çakışan pürüzsüz bir $\tilde F \colon O \to \mathbb{R}^k$ dönüşümü varsa pürüzsüzdür. $\mathbb{R}^n$'nin bir açık kümesi $A$ için bu, olağan anlamdır. $\mathbb{H}^n$'nin bir açık kümesi üzerindeki bir dönüşüm için, $\tilde F$'nin $\partial \mathbb{H}^n$'nin bir noktasındaki kısmi türevleri, $F$'nin $\mathbb{H}^n$ içinden alınan fark bölümlerinin limitleridir. Dolayısıyla genişletmeye bağlı değildirler.
@@ -26,10 +29,16 @@ $A \subseteq \mathbb{R}^n$ kümesinden $\mathbb{R}^k$'ya giden bir $F$ dönüş�
 Hausdorff, ikinci sayılabilir ve yerel olarak $\mathbb{H}^n$'ye benzeyen bir $M$ uzayına $n$ boyutlu topolojik **sınırı olan manifold** (manifold with boundary) denir. Yani $M$'nin her noktasının bir açık komşuluğu $U$ ve $U$'dan $\mathbb{H}^n$'nin bir açık kümesi üzerine bir homeomorfizma $\varphi$ vardır. Böyle bir $(U, \varphi)$ ikilisi $M$'nin bir haritasıdır. $M$'nin pürüzsüz atlası, $M$'yi örten ve geçiş dönüşümleri yukarıdaki anlamda pürüzsüz olan haritalardan oluşan bir ailedir. Sınırı olan pürüzsüz manifold, maksimal bir pürüzsüz atlası olan böyle bir uzaydır.
 :::
 
+::: lean def:smf-manifold-with-boundary
+:::
+
 Bir $n$-manifoldun her noktasının $\mathbb{R}^n$'nin bir açık yuvarı üzerine bir haritası vardır ve bir öteleme yuvarı $\mathbb{H}^n$'nin $x^n > 0$ açık kümesine taşır. Böylece her manifold, sınırı olan bir manifolddur. @sec:smf-atlases içindeki sonuçlar aynı ispatlarla geçerlidir: her pürüzsüz atlas tek bir maksimal atlasın içinde yer alır.
 
 ::: definition def:smf-boundary (Sınır ve iç)
 $M$ sınırı olan bir manifold olsun. Bir $p \in M$ noktası, $p$'deki bir harita onu $\mathbb{H}^n$'nin içine, yani $x^n > 0$ kümesine gönderiyorsa bir iç noktadır; bir harita onu $\partial \mathbb{H}^n$'ye gönderiyorsa bir sınır noktasıdır. $M$'nin sınır noktalarının $\partial M$ kümesine **manifoldun sınırı** (boundary of a manifold), iç noktalarının $\operatorname{Int} M$ kümesine **manifoldun içi** (interior of a manifold) denir.
+:::
+
+::: lean def:smf-boundary
 :::
 
 Bu sözcükler, topolojide bir alt kümenin sınırından ve içinden farklıdır; onlar alt kümenin çevresindeki bir uzaya bağlıdır. Açık disk, $\mathbb{R}^2$'nin bir alt kümesi olarak, topolojik sınırı çember olan bir kümedir. Bir manifold olarak sınırı boştur, çünkü birim dönüşüm $\mathbb{R}^2$'ye giden bir haritadır. Kapalı disk $\bar D$ için iki anlam aynı çemberi verir ama bunun nedeni ispat gerektirir: @ex:smf-closed-ball.

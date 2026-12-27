@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/T3-analytic-number-theory/07-explicit-formula/summary.md
-source_hash: "c1eedea1"
+source_hash: "a7178ddd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 - $\psi_0(x)$, $x$ eksi $\frac{x^\rho}{\rho}$'ların toplamı eksi küçük terimlerdir (@thm:anxf-explicit). Pürüzsüz bir ağırlıkla toplam mutlak yakınsar (@thm:anxf-smooth).
 - Sıfırı olmayan bir bölge bir hata terimi verir (@prop:anxf-region-to-error). Klasik bölge $\psi$, $\pi$ ve $M$ için $O(x e^{-c \sqrt{\log x}})$ verir (@thm:anxf-prime-number-error).
 - Bir $\chi \neq \chi_0$ karakteri için $x$ terimi yoktur ve sabitler $q$'ya bağlı değildir (@thm:anxf-explicit-l).
-- Riemann hipotezi $\psi(x) = x + O(\sqrt x \log^2 x)$ ile aynı şeydir (@thm:anxf-rh-error). Fark hiçbir zaman $o(\sqrt x)$ değildir (@thm:anxf-oscillation). Genelleştirilmiş hipotez, $q \le x$ olan bütün aritmetik diziler için bir hata verir (@cor:anxf-grh-progressions).
+- Riemann hipotezi $\psi(x) = x + O(\sqrt x \log^2 x)$ ifadesine denktir (@thm:anxf-rh-error). Fark hiçbir zaman $o(\sqrt x)$ değildir (@thm:anxf-oscillation). Genelleştirilmiş hipotez, $q \le x$ olan bütün aritmetik diziler için bir hata verir (@cor:anxf-grh-progressions).
 - Argümanın değişimi sıfırları bir ispatla sayar (@alg:anxf-zero-count) ve bir sıfır listesi $\psi(x)$'i verir (@alg:anxf-psi-from-zeros).
 
 ## Semboller

@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G13-schemes/07-proj/exercises.md
-source_hash: "7f446aae"
+source_hash: "c6e61b47"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -82,6 +82,9 @@ $\mathbb{F}_p$ üzerinde $C \subset \mathbb{P}^3$, ideali $I = (x_0x_2 - x_1^2, 
 
 ::: exercise exr:prj-lean {level=2 lean=true}
 Lean'de, bir kapalı daldırmanın ve ardından bir has morfizmanın has olduğunu gösterin. $S_\bullet$, $S_0$ üzerinde sonlu üreteçli bir cebir ise $\operatorname{Proj} S_\bullet$'nin bir kapalı alt şemasının $\operatorname{Spec} S_0$ üzerinde has olduğunu çıkarın.
+:::
+
+::: lean exr:prj-lean
 :::
 
 ## Konuşalım

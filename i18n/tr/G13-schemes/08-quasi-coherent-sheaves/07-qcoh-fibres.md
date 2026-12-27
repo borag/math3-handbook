@@ -1,7 +1,7 @@
 ---
 title: "Lifler ve rankları"
 source: content/G13-schemes/08-quasi-coherent-sheaves/07-qcoh-fibres.md
-source_hash: "ed50c06d"
+source_hash: "f02c7d19"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Lif, @eq:qcoh-pullback-stalk gereğince, $\mathcal{F}$'nin $\operatorname{Spec}\
 
 ::: definition def:qcoh-support (Bir demetin desteği)
 Bir $\mathcal{F}$ modül demeti için **demetin desteği** (support of a sheaf), $\mathcal{F}_x \ne 0$ olan $x$ noktalarının $\operatorname{Supp}\mathcal{F}$ kümesidir.
+:::
+
+::: lean def:qcoh-support
 :::
 
 $\widetilde{M}$ için bu, $M$ modülünün desteğidir (@def:lclz-support).

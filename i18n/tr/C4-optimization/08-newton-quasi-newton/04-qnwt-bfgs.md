@@ -1,7 +1,7 @@
 ---
 title: Yarı Newton yöntemleri ve BFGS
 source: content/C4-optimization/08-newton-quasi-newton/04-qnwt-bfgs.md
-source_hash: "947490eb"
+source_hash: "6fa36e58"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Bu güncellemeyi kullanan yarı Newton yöntemine **BFGS yöntemi** (BFGS method
 
 Güncelleme kiriş denklemini sağlar, çünkü $B_{k+1} s_k = B_k s_k - B_k s_k + y_k$ olur. Kiriş denklemini sağlayan simetrik matrisler arasında $B_{k+1}^{-1}$, ağırlıklı bir Frobenius normunda $B_k^{-1}$'e en yakın olandır [@nocedal2006, Kısım 6.1]. Aşağıda $s = s_k$, $y = y_k$ ve $\sigma_k = 1/(y^{\mathsf T} s)$ yazıyoruz.
 
-::: proposition prop:qnwt-bfgs-inverse (Ters güncelleme)
+::: proposition prop:qnwt-bfgs-inverse (Ters güncelleme) {lean="none: the matrix identity for the inverse is long to check in Lean, and Mathlib has no BFGS results"}
 $B_k$ simetrik pozitif tanımlı olsun, $H_k = B_k^{-1}$ olsun ve $s^{\mathsf T} y > 0$ olsun. O zaman @eq:qnwt-bfgs-b ile verilen $B_{k+1}$ tersinirdir ve tersi şudur:
 $$ H_{k+1} = (I - \sigma_k s y^{\mathsf T}) \, H_k \, (I - \sigma_k y s^{\mathsf T}) + \sigma_k s s^{\mathsf T} . $$ {#eq:qnwt-bfgs-h}
 :::
@@ -72,7 +72,7 @@ Eğrilik koşulu fazla kısa olan, sonrasında $\varphi$'nin hâlâ dik düştü
 $\varphi(t) = 1 - 1.35 t + 1.8 t^2 - 0.85 t^3 + 0.125 t^4$ için $c_1 = 0.1$ (doğru görünsün diye büyük) ve $c_2 = 0.5$ ile Wolfe adımları. Eğrilik koşulu $t < 0.220$ için sağlanmaz. @eq:qnwt-armijo-w ile verilen kesikli doğru, $(1.578, 1.8)$ aralığında ve $t > 3.422$ için $\varphi$'nin altındadır. Boyalı adımlar $[0.220, 1.578] \cup [1.8, 3.422]$ kalır.
 :::
 
-::: theorem thm:qnwt-wolfe-exists (Wolfe adımları vardır)
+::: theorem thm:qnwt-wolfe-exists (Wolfe adımları vardır) {lean="none: the proof needs a long argument with the intermediate value and mean value theorems"}
 $f$ sürekli türevlenebilir olsun, $\nabla f(x)^{\mathsf T} p < 0$ olsun ve $\varphi(t) = f(x + tp)$, $(0, \infty)$ üzerinde alttan sınırlı olsun. $0 < c_1 < c_2 < 1$ ise, $t > 0$ adımlarından oluşan bir açık aralık kuvvetli Wolfe koşullarını, dolayısıyla Wolfe koşullarını sağlar.
 :::
 
@@ -84,7 +84,7 @@ $f$ sürekli türevlenebilir olsun, $\nabla f(x)^{\mathsf T} p < 0$ olsun ve $\v
 
 ## Wolfe koşulları için bir doğru araması
 
-::: algorithm alg:qnwt-wolfe-search (Kuvvetli Wolfe koşulları için doğru araması)
+::: algorithm alg:qnwt-wolfe-search (Kuvvetli Wolfe koşulları için doğru araması) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Girdi: $\varphi(t) = f(x + tp)$ ve $\varphi'$ ($\varphi'(0) < 0$) ile $0 < c_1 < c_2 < 1$.
 1. $t_- = 0$ ve $t = 1$ olsun
 2. şunu tekrarlayın:
@@ -104,7 +104,7 @@ Nocedal ve Wright deneme adımlarını bunun yerine interpolasyonla seçer [@noc
 
 ## BFGS yöntemi
 
-::: algorithm alg:qnwt-bfgs (BFGS yöntemi)
+::: algorithm alg:qnwt-bfgs (BFGS yöntemi) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Girdi: $f$ ve gradyanı, bir başlangıç noktası $x_0$ ve bir tolerans $\varepsilon$.
 1. $x = x_0$, $H = I$ ve $g = \nabla f(x)$ olsun
 2. $\lVert g \rVert \ge \varepsilon$ olduğu sürece $k = 0, 1, 2, \dots$ için:
@@ -147,14 +147,14 @@ Daha eski DFP güncellemesi [@davidon1959], @eq:qnwt-bfgs-h eşitliğinde $H$ ye
 
 $x_k \to x^*$ olan bir dizi için $\lVert x_{k+1} - x^* \rVert / \lVert x_k - x^* \rVert \to 0$ ise dizide **süperlineer yakınsama** (superlinear convergence) vardır denir. Bu, her doğrusal hızdan daha hızlıdır.
 
-::: proposition prop:qnwt-dennis-more (Dennis ve Moré)
+::: proposition prop:qnwt-dennis-more (Dennis ve Moré) {lean="none: Mathlib has no results on superlinear convergence"}
 $f$ iki kez sürekli türevlenebilir olsun ve $B_k p_k = -\nabla f(x_k)$, $p_k \ne 0$ olmak üzere $x_{k+1} = x_k + p_k$ olsun. $x_k \to x^*$ olsun; burada $\nabla f(x^*) = 0$ ve $\nabla^2 f(x^*)$ pozitif tanımlıdır. O zaman ancak ve ancak şu eşitlik sağlanıyorsa yakınsama süperlineerdir:
 $$ \lim_{k \to \infty} \frac{\lVert (B_k - \nabla^2 f(x^*)) \, p_k \rVert}{\lVert p_k \rVert} = 0 . $$ {#eq:qnwt-dennis-more}
 :::
 
 Bunu ispatlamıyoruz [@dennis1974]. $B_k$ matrisleri Hesse matrisine yakınsamak zorunda değildir; adımlar boyunca doğru olmaları gerekir.
 
-::: theorem thm:qnwt-bfgs-superlinear (BFGS'nin yakınsaması)
+::: theorem thm:qnwt-bfgs-superlinear (BFGS'nin yakınsaması) {lean="none: Mathlib has no convergence results for the BFGS method"}
 BFGS'yi iki kez sürekli türevlenebilir bir $f$ üzerinde, Wolfe adımlarıyla, $c_1 < \frac12$ alarak ve önce $t = 1$ adımını deneyerek çalıştırın.
 
 1. $\{ x : f(x) \le f(x_0) \}$ düzey kümesi dışbükeyse ve bu küme üzerinde $m > 0$ için $m I \preceq \nabla^2 f(x) \preceq M I$ ise, $x_k$ her simetrik pozitif tanımlı $H_0$ için $x^*$ minimum noktasına yakınsar.

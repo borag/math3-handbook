@@ -1,7 +1,7 @@
 ---
 title: "Ayrılmayan bir kayma"
 source: content/A8-representations-of-finite-groups/02-maschke/01-msk-opening.md
-source_hash: "4c424376"
+source_hash: "162ad18f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Toplam $A$ ile değişmelidir, ama $W$ üzerinde birim dönüşümün $2 = 0$ ka
 
 ::: definition def:msk-completely-reducible (Tam indirgenebilir temsil)
 $G$'nin $k$ üzerinde bir $V$ temsili, indirgenemez alt temsillerin bir $V = V_1 \oplus \dots \oplus V_m$ direkt toplamı ise $V$'ye **tam indirgenebilir temsil** (completely reducible representation) denir. Sıfır temsili boş toplamdır.
+:::
+
+::: lean def:msk-completely-reducible
 :::
 
 @thm:rgal-modules gereğince bir temsil bir $k[G]$-modülüdür ve $V$ ancak ve ancak bu modül yarı basit ise tam indirgenebilirdir. Demek ki A6, @thm:ssm-equivalent uygulanır: $V$ ancak ve ancak $V$'nin her alt temsilinin değişmez bir tümleyeni varsa tam indirgenebilirdir. Yer değiştirme tam indirgenebilirdir, çünkü $\mathbb{R}^2 = W \oplus U$. $\mathbb{F}_2$ üzerindeki kayma tam indirgenebilir değildir, çünkü tek indirgenemez alt temsili $W$'dir ve $W \neq \mathbb{F}_2^2$ olur. A6, @prop:ssm-sub-quotient gereğince tam indirgenebilir bir temsilin bir alt temsili de bir bölüm temsili de tam indirgenebilirdir.

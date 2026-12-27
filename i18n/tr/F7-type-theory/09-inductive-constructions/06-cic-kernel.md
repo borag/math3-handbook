@@ -1,7 +1,7 @@
 ---
 title: "Küçük bir çekirdek"
 source: content/F7-type-theory/09-inductive-constructions/06-cic-kernel.md
-source_hash: "fe3528e5"
+source_hash: "ce17c7ff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Girdi: bir $t$ terimi. Çıktı: $t \twoheadrightarrow t'$ olan, başı redeks o
 3. $h$ bir tanım ise onu bir δ-adımıyla açın ve 1'e gidin. @alg:cic-defeq algoritmasının kullandığı, başta δ yapılmayan sürümde bu adımı atlayın.
 4. $h$, yeterli argümanı olan $T.\mathrm{rec}$ ise ana öncülü zayıf baş normal biçime getirin. Bu öncül, $T$'nin bir $c_j$ kurucusunun bütün argümanlarına uygulanmış hâliyse @def:indt-recursor içindeki ι-adımını atın ve 1'e gidin.
 5. Aksi hâlde $t$ döndürün.
+:::
+
+::: lean alg:cic-whnf
 :::
 
 ::: algorithm alg:cic-defeq (Adımları yazdırılan çevrim) {lean="none: only the answer yes is proved correct; that the answer no means the terms are not convertible needs confluence, which is not yet in Lean"}

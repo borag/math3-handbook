@@ -1,7 +1,7 @@
 ---
 title: "Büyük elek"
 source: content/T3-analytic-number-theory/10-large-sieve/index.md
-source_hash: "baf2063c"
+source_hash: "79a97d45"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 $0 \le \alpha \le 1$ için $\sum_{n \le 100} \Lambda(n) e(n\alpha)$'nın mutlak değeri. Noktalar, paydaları en çok 10 olan 32 kesri gösterir. Bir tepedeki sayı onun kesridir.
 :::
 
-Tek bir noktada $N$ terimli bir toplam, aşikâr sınırın izin verdiği kadar büyük olabilir. Bu bölüm, toplamın birçok noktada birlikte ne kadar büyük olabileceğini sorar. Cevap tek bir eşitsizliktir. $a_n$ katsayıları keyfîdir ve yalnız noktalar arasındaki uzaklık rol oynar. Bundan, kısa bir aralıktaki asalları ve ikiz asalları sınırlarız. Eşitsizlik ayrıca bütün $q \le Q$ modüllerinin bütün karakterlerini aynı anda denetler.
+Tek bir noktada $N$ terimli bir toplam, aşikâr sınırın izin verdiği kadar büyük olabilir. Bu bölüm, toplamın birçok noktada birlikte ne kadar büyük olabileceğini sorar. Cevap tek bir eşitsizliktir. $a_n$ katsayıları keyfîdir ve yalnız noktalar arasındaki uzaklık rol oynar. Bundan, kısa bir aralıktaki asalları ve ikiz asalları sınırlarız. Eşitsizlik ayrıca bütün $q \le Q$ modüllerinin bütün ilkel karakterlerini aynı anda denetler.
 
 ## Hedefler
 

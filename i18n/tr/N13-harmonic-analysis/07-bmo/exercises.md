@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N13-harmonic-analysis/07-bmo/exercises.md
-source_hash: "b31db2f5"
+source_hash: "fa7c5604"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -85,6 +85,9 @@ $[0, 1)$'in $64$ eşit aralığının her birine rastgele bir $1$ ya da $-1$ de�
 
 ::: exercise exr:hbm-lean {level=2 lean=true}
 $\mu$ sonlu bir ölçü, $f$ ortalaması $m$ olan gerçek ve integrallenebilir bir fonksiyon ve $c$ bir gerçek sayı olsun. $\int |f - m| \, d\mu \le 2 \int |f - c| \, d\mu$ olduğunu Lean'de ispatlayın. $\mu \ne 0$ gerekli midir?
+:::
+
+::: lean exr:hbm-lean
 :::
 
 ## Konuşalım

@@ -1,7 +1,7 @@
 ---
 title: Dördüncü dereceden polinomlar
 source: content/A5-galois-theory/10-computing-galois-groups/03-cgal-quartics.md
-source_hash: "e8ae4cf0"
+source_hash: "b4ea0cd6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Köklerin üç eşleştirmesi, parçalanma cisminin üç elemanını verir.
 $f = x^4 + ax^3 + bx^2 + cx + d \in K[x]$ polinomunun kökleri $\alpha_1, \dots, \alpha_4$ olsun. Şunları tanımlayalım:
 $$ \theta_1 = \alpha_1\alpha_2 + \alpha_3\alpha_4, \qquad \theta_2 = \alpha_1\alpha_3 + \alpha_2\alpha_4, \qquad \theta_3 = \alpha_1\alpha_4 + \alpha_2\alpha_3 . $$
 $R = (x - \theta_1)(x - \theta_2)(x - \theta_3)$ polinomuna $f$'nin **kübik rezolvent**i (resolvent cubic) denir.
+:::
+
+::: lean def:cgal-resolvent-cubic
 :::
 
 Köklerin bir permütasyonu üç eşleştirmeyi permüte eder, dolayısıyla $\theta_i$'leri de permüte eder. Bu yüzden $R$'nin katsayıları köklerde simetriktir ve @cor:splf-symmetric-roots gereğince $K$'dedir. Bunları temel simetrik polinomlarla açınca şu bulunur:

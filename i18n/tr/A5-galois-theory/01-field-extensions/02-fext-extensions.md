@@ -1,7 +1,7 @@
 ---
 title: Genişlemeler ve derece
 source: content/A5-galois-theory/01-field-extensions/02-fext-extensions.md
-source_hash: "cf2e1678"
+source_hash: "58a1f4fb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:fext-extension (Cisim genişlemesi)
 Bir $L$ cisminin $0$ ve $1$'i içeren ve toplamlara, ters işaretlilere, çarpımlara ve sıfırdan farklı elemanların terslerine göre kapalı olan bir $K$ alt kümesine **alt cisim** (subfield) denir. Bir $L$ cismi ile onun bir $K$ alt cisminden oluşan $L/K$ ikilisine **cisim genişlemesi** (field extension) denir. $L/K$ gösterimini “$K$ üzerinde $L$” diye okuruz ve $L$'ye $K$'nin bir genişlemesi deriz.
+:::
+
+::: lean def:fext-extension
 :::
 
 Buradaki eğik çizgi bir bölüm yapısı belirtmez. Alt cisim, $L$'nin işlemleriyle bir cisimdir ve $L$'nin her alt cismi, $L$'nin asal cismini, yani $\mathbb{Q}$'nun ya da $\mathbb{F}_p$'nin bir kopyasını içerir (A2, @sec:fld-fields). Yani her cisim, asal cisminin bir genişlemesidir.
@@ -34,6 +37,9 @@ $K$ ve $L$ birer cisim olsun. Her $\sigma \colon K \to L$ halka homomorfizması 
 $\sigma$'nın çekirdeği $K$'nin bir idealidir. Bir cismin yalnızca $(0)$ ve $K$ idealleri vardır (A4, @sec:rng-ideals). $\sigma(1) = 1 \neq 0$ olduğundan çekirdek $K$ değildir. Öyleyse çekirdek $(0)$'dır ve $\sigma$ birebirdir. Görüntü toplamlara, çarpımlara ve ters işaretlilere göre kapalıdır. $\sigma(a)\sigma(a^{-1}) = \sigma(1) = 1$ olduğundan terslere göre de kapalıdır.
 :::
 
+::: lean prop:fext-hom-injective
+:::
+
 Yani bir $K \to L$ homomorfizması, $L$'yi $K$'nin bir kopyasının genişlemesi yapar ve biz onu $K$'nin bir genişlemesi sayarız. A4'teki @thm:rquo-adjoin-root yapısı ana örnektir: indirgenemez bir $f \in K[x]$ için $K[x]/(f)$ cismi, $K$'nin içinde $f$'nin bir kökü bulunan bir genişlemesidir.
 
 ## Derece
@@ -42,6 +48,9 @@ Bir $L/K$ genişlemesi $L$'yi $K$ üzerinde bir vektör uzayı yapar: $L$'nin el
 
 ::: definition def:fext-finite (Sonlu genişleme)
 $[L : K]$ sonlu olduğunda $L/K$ genişlemesine **sonlu genişleme** (finite extension) denir. Aksi hâlde $[L : K] = \infty$ yazarız ve genişleme sonsuzdur.
+:::
+
+::: lean def:fext-finite
 :::
 
 “Sonlu” sözcüğü eleman sayısını değil, boyutu anlatır: $\mathbb{Q}(\sqrt 2)/\mathbb{Q}$, sonsuz cisimlerin sonlu bir genişlemesidir.
@@ -62,12 +71,18 @@ Ancak ve ancak $L = K$ ise $[L : K] = 1$ olur.
 $L = K$ ise $\{1\}$ bir tabandır. $[L : K] = 1$ ise $1 \neq 0$ ve boyut 1 olduğundan $\{1\}$ bir tabandır. Böylece $L$'nin her elemanı, $c \in K$ için $c \cdot 1 = c$ biçimindedir.
 :::
 
+::: lean prop:fext-degree-one
+:::
+
 A2 dereceyi eleman saymak için kullandı: karakteristiği $p$ olan sonlu bir $F$ cisminin $p^n$ elemanı vardır; burada $n = [F : \mathbb{F}_p]$'dir (A2, @prop:fld-finite-field-size). Bölüm 5, her $p$ asalı ve her $n \geq 1$ için $p^n$ elemanlı bir cismin var olduğunu gösterir.
 
 ## Ara cisimler
 
 ::: definition def:fext-intermediate (Ara cisim)
 $L/K$ bir genişleme olsun. $L$'nin $K \subseteq E \subseteq L$ koşulunu sağlayan bir $E$ alt cismine $L/K$ için bir **ara cisim** (intermediate field) denir. Kapsama ile sıralanan ara cisimler, $L/K$'nin **ara cisimler kafesi**ni (lattice of intermediate fields) oluşturur.
+:::
+
+::: lean def:fext-intermediate
 :::
 
 $K$ ve $L$ olmak üzere iki uç da ara cisimdir. Ara cisimlerden oluşan herhangi bir kümenin kesişimi yine bir ara cisimdir, çünkü @def:fext-intermediate içindeki her koşul bunların her birinde geçerlidir. Bu yüzden iki $E$ ve $F$ ara cismi için ikisinin de altında kalan bir en büyük ara cisim vardır: $E \cap F$. İkisinin de üstünde kalan bir en küçük ara cisim de vardır: $E$ ve $F$'yi içeren bütün alt cisimlerin kesişimi. @sec:fext-tower buna $EF$ bileşik cismi der. Bu iki işlem, ara cisimler kümesini A3'teki [[subgroup-lattice|alt grup kafesi]] anlamında bir kafes yapar (A3, @sec:cos-lattice).

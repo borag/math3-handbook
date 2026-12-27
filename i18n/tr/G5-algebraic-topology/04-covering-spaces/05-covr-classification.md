@@ -1,7 +1,7 @@
 ---
 title: "Evrensel örtü ve sınıflandırma"
 source: content/G5-algebraic-topology/04-covering-spaces/05-covr-classification.md
-source_hash: "ad788ede"
+source_hash: "09e15417"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Her $x \in X$ noktasının, $U$ içinde $x$'teki her ilmek $X$'te sıfıra homot
 
 İlmeklerin $U$ içinde sıfıra homotop olması gerekmez. Basit bağlantılı bir uzay, bir manifold ve bir çizge yarı yerel basit bağlantılıdır.
 
-::: lemma lem:covr-slsc-necessary (Basit bağlantılı bir örtü bu koşulu gerektirir)
+::: lemma lem:covr-slsc-necessary (Basit bağlantılı bir örtü bu koşulu gerektirir) {lean="none: this library has not stated it yet"}
 $X$ bağlantılı olsun. $X$'in basit bağlantılı bir örtü uzayı varsa $X$ yarı yerel basit bağlantılıdır.
 :::
 
@@ -24,7 +24,7 @@ $X$ bağlantılı olsun. $X$'in basit bağlantılı bir örtü uzayı varsa $X$ 
 $p \colon \tilde{X} \to X$, $\tilde{X}$ basit bağlantılı olmak üzere bir örtü dönüşümü ve $x \in X$ olsun. $U$, $x$'in düzgün örtülen bir komşuluğu ve $V$, $U$'nun üzerinde bir yaprak olsun. @lem:covr-sheets-constant gereğince $x$'in üzerindeki lif boş değildir, bu yüzden $V$, $x$'in üzerinde bir $\tilde{x}$ noktası içerir. $f$, $U$ içinde $x$'te bir ilmek olsun. O zaman $(p|_V)^{-1} \circ f$, $\tilde{X}$ içinde $\tilde{x}$'te bir ilmektir. $\tilde{X}$ basit bağlantılı olduğundan bu ilmek, sabit ilmeğe $\partial I$'ya göre giden bir $F$ homotopisiyle sıfıra homotoptur. O zaman $p \circ F$, $f$'den $x$'teki sabit ilmeğe $\partial I$'ya göre bir homotopidir.
 :::
 
-::: proposition prop:covr-hawaiian (Hawaii küpesi)
+::: proposition prop:covr-hawaiian (Hawaii küpesi) {lean="none: Mathlib has no Hawaiian earring"}
 $n \ge 1$ için $C_n \subseteq \mathbb{R}^2$, yarıçapı $1/n$ ve merkezi $(1/n, 0)$ olan çember olsun ve $W = \bigcup_{n \ge 1} C_n$, $\mathbb{R}^2$'nin alt uzayı olarak aldığı topolojiyle verilsin. O zaman $W$ yol bağlantılı ve yerel yol bağlantılıdır, ama yarı yerel basit bağlantılı değildir. Dolayısıyla $W$'nin basit bağlantılı bir örtü uzayı yoktur.
 :::
 
@@ -38,7 +38,7 @@ $0$'ın her $U$ komşuluğu, bir $\varepsilon > 0$ için $0$'ın çevresinde $\v
 
 ## Evrensel örtü
 
-::: theorem thm:covr-universal (Evrensel örtü)
+::: theorem thm:covr-universal (Evrensel örtü) {lean="none: Mathlib has no universal cover"}
 $X$ yol bağlantılı, yerel yol bağlantılı ve yarı yerel basit bağlantılı olsun ve $x_0 \in X$ olsun. O zaman $X$'in basit bağlantılı bir $p \colon \tilde{X} \to X$ örtü uzayı vardır. $X$'in basit bağlantılı bir örtü uzayı izomorfizma farkıyla tektir ve $X$'in yol bağlantılı her örtü uzayını örter.
 :::
 
@@ -70,7 +70,7 @@ Teoremdeki örtü uzayına $X$'in **evrensel örtü**sü (universal cover) denir
 
 ## Sınıflandırma
 
-::: theorem thm:covr-classification (Örtü uzaylarının sınıflandırılması)
+::: theorem thm:covr-classification (Örtü uzaylarının sınıflandırılması) {lean="none: Mathlib has no classification of covering spaces"}
 $X$ yol bağlantılı, yerel yol bağlantılı ve yarı yerel basit bağlantılı olsun ve $x_0 \in X$ olsun.
 
 1. $\pi_1(X, x_0)$'ın her $H$ alt grubu için, $X_H$ yol bağlantılı ve $p_{H*} \pi_1(X_H, \tilde{x}_H) = H$ olan bir $p_H \colon (X_H, \tilde{x}_H) \to (X, x_0)$ örtü dönüşümü vardır.

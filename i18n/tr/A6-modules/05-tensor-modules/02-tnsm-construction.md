@@ -1,7 +1,7 @@
 ---
 title: Yapı
 source: content/A6-modules/05-tensor-modules/02-tnsm-construction.md
-source_hash: "a49b7906"
+source_hash: "6ecfe6ca"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Bunlar, @def:tnsm-balanced-map içindeki üç kuraldır ve $0$ olması gereken e
 $R$ bir halka, $M$ bir sağ $R$-modül ve $N$ bir sol $R$-modül olsun. $M$ ile $N$'nin $R$ üzerindeki tensör çarpımı şu değişmeli gruptur:
 $$ M \otimes_R N = F / K, $$
 burada $F$, $M \times N$ üzerindeki serbest Abel grubu, $K$ ise @eq:tnsm-relations elemanlarının ürettiği alt gruptur. Bu gruba **modüllerin tensör çarpımı** (tensor product of modules) denir. $[m, n]$'nin sınıfı $m \otimes n$ diye yazılır ve $\otimes : M \times N \to M \otimes_R N$, $(m, n) \mapsto m \otimes n$ dönüşümüne tensör dönüşümü denir.
+:::
+
+::: lean def:tnsm-tensor-product
 :::
 
 Çoğu zaman $M \otimes N$ yazarız. $m \otimes n$ elemanları, A2'de olduğu gibi [[pure-tensor|saf tensörler]]dir (@def:tp-pure-tensor) ve $M \otimes_R N$'yi üretirler. $M \otimes_R N$ içinde şu eşitlikler geçerlidir:
@@ -52,6 +55,9 @@ $$ \tilde\beta(m \otimes n) = \beta(m, n) \qquad \text{şu değerlerin her biri 
 2. Birinci madde $\varphi$'yi verir. $T$'nin özelliği de $\psi(\tau(m, n)) = m \otimes n$ koşulunu sağlayan bir $\psi : T \to M \otimes_R N$ verir. O zaman $\psi\varphi$ her $m \otimes n$'yi sabit bırakır, bu yüzden birinci maddedeki teklikten $\psi\varphi = \mathrm{id}$ olur. Aynı yolla $\varphi\psi = \mathrm{id}$ olur.
 :::
 
+::: lean thm:tnsm-universal
+:::
+
 2\. maddenin ispatı @thm:tp-universal ispatıyla aynıdır. Örneğin $\mathbb{Z}/2 \times \mathbb{Z}/2$ kümesinden $\mathbb{Z}/2$'ye giden $(a, b) \mapsto ab$ dengeli dönüşümü $(1, 1)$'i $1$'e gönderir. Bu yüzden @ex:tnsm-z2-z2 içinde bulunduğu gibi $1 \otimes 1 \neq 0$ olur.
 
 ## Değişmeli halka üzerinde
@@ -70,6 +76,9 @@ $R$ değişmeli bir halka, $M$ ve $N$ birer $R$-modül olsun.
 $$ \beta_r(ms, n) = (rs)m \otimes n = (sr)m \otimes n = (rm)s \otimes n = (rm) \otimes sn = \beta_r(m, sn), $$
 burada $rs = sr$ kullanıldı. Böylece @thm:tnsm-universal, $\lambda_r(m \otimes n) = (rm) \otimes n$ koşulunu sağlayan $\lambda_r$'yi verir ve $rx = \lambda_r(x)$ koyarız. Modül kuralları saf tensörler için geçerlidir ve iki taraf da $x$'te toplamsal olduğundan her $x$ için geçerlidir. Son olarak $(rm) \otimes n = mr \otimes n = m \otimes rn$ olur.
 2. Birinci maddeye göre tensör dönüşümü çift doğrusaldır. $\beta$ çift doğrusalsa $\tilde\beta(r(m \otimes n)) = \beta(rm, n) = r\tilde\beta(m \otimes n)$ olur ve $\tilde\beta(rx) = r\tilde\beta(x)$ eşitliğinin iki tarafı da $x$'te toplamsaldır.
+:::
+
+::: lean prop:tnsm-commutative
 :::
 
 Demek ki bir cisim üzerinde $M \otimes_R N$, A2'deki tensör çarpımıdır (@def:tp-tensor-product).
@@ -92,6 +101,9 @@ Böylece @thm:tnsm-universal, $\lambda_s(m \otimes n) = (sm) \otimes n$ koşulun
 2. Aynı yolla $(m, n) \mapsto m \otimes (nt)$ dengelidir ve $T$'nin sağ etkisini verir. Saf tensörler üzerinde $(s(m \otimes n))t = (sm) \otimes (nt) = s((m \otimes n)t)$ olur, bu yüzden her yerde $(sx)t = s(xt)$ geçerlidir.
 :::
 
+::: lean prop:tnsm-bimodule
+:::
+
 Her $R$ halkası, iki yandan çarpmayla bir $(R, R)$-çift modüldür.
 
 ::: proposition prop:tnsm-unit (Halkayla tensör çarpımı)
@@ -100,6 +112,9 @@ $R$ bir halka ve $N$ bir sol $R$-modül olsun. $r \otimes n \mapsto rn$ dönüş
 
 ::: proof
 $(r, n) \mapsto rn$ dengeli dönüşümü (@ex:tnsm-balanced örneğindeki 1. madde), $\varphi(r \otimes n) = rn$ koşulunu sağlayan $\varphi$'yi verir. $\varphi$ $R$-doğrusaldır (@prop:tnsm-bimodule), çünkü $\varphi(s(r \otimes n)) = (sr)n = s\varphi(r \otimes n)$. $\psi(n) = 1 \otimes n$ ile $\varphi\psi(n) = n$ ve $\psi\varphi(r \otimes n) = 1 \otimes rn = r \otimes n$ olur. Demek ki $\psi\varphi$ saf tensörler üzerinde, dolayısıyla her yerde birim dönüşümdür. $M \otimes_R R$ durumu aynıdır.
+:::
+
+::: lean prop:tnsm-unit
 :::
 
 ::: check chk:tnsm-construction

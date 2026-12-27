@@ -1,7 +1,7 @@
 ---
 title: "Bir fonksiyon ne kadar büyüktür?"
 source: content/N13-harmonic-analysis/01-maximal-function/03-hmx-weak-spaces.md
-source_hash: "ace0fb83"
+source_hash: "0e939a34"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:hmx-distribution (Dağılım fonksiyonu)
 $\mu$, $X$ üzerinde bir ölçü ve $f$, $X$ üzerinde gerçek, sonsuz ya da karmaşık değerli ölçülebilir bir fonksiyon olsun. Şu fonksiyona, $f$ gibi **ölçülebilir bir fonksiyonun dağılım fonksiyonu** (distribution function of a measurable function) denir:
 $$ d_f(\alpha) = \mu\{x \in X : |f(x)| > \alpha\} , \qquad \alpha > 0 . $$ {#eq:hmx-distribution}
+:::
+
+::: lean def:hmx-distribution
 :::
 
 $d_f$ fonksiyonunun değerleri $[0, \infty]$'dadır. Azalandır ve $\{|f| > \alpha + \frac1i\}$ kümeleri büyüyerek $\{|f| > \alpha\}$'yı doldurduğundan sağdan süreklidir. $d_f$ cinsinden, σ-sonlu bir ölçü için @eq:hmx-layer-cake formülü şudur:
@@ -29,6 +32,9 @@ $$ d_{f + g}(\alpha + \beta) \le d_f(\alpha) + d_g(\beta) . $$ {#eq:hmx-distribu
 $0 < p < \infty$ olsun. $L^{p,\infty}(\mu)$ ile gösterilen **zayıf $L^p$ uzayı** (weak $L^p$ space), hemen her yerde eşitlik farkıyla, şunu sağlayan ölçülebilir $f$ fonksiyonlarının kümesidir:
 $$ \lVert f \rVert_{p,\infty} = \sup_{\alpha > 0} \alpha \, d_f(\alpha)^{1/p} < \infty . $$ {#eq:hmx-weak-norm}
 $L^{\infty,\infty} = L^\infty$ koyarız.
+:::
+
+::: lean def:hmx-weak-lp
 :::
 
 Demek ki $\lVert f \rVert_{p,\infty} \le \lVert f \rVert_p$'dir ve $L^p$, zayıf $L^p$'nin bir alt uzayıdır. Hardy ve Littlewood eşitsizliği $\lVert Mf \rVert_{1,\infty} \le 3^n \lVert f \rVert_1$ olduğunu söyler.

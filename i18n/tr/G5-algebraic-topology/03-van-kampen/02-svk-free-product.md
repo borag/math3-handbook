@@ -1,7 +1,7 @@
 ---
 title: "Serbest çarpımlar"
 source: content/G5-algebraic-topology/03-van-kampen/02-svk-free-product.md
-source_hash: "cabdd988"
+source_hash: "f352a4d5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ $$ G_1 \ast_H G_2 = (G_1 \ast G_2) / N . $$
 
 Gösterim $i_1$ ve $i_2$ dönüşümlerini gizler, ama grup onlara bağlıdır. $H = 1$ için $N$ grubu aşikârdır ve $G_1 \ast_H G_2 = G_1 \ast G_2$ olur. Grubun kendi evrensel özelliği vardır. $\varphi_1 \colon G_1 \to G$ ve $\varphi_2 \colon G_2 \to G$, $\varphi_1 i_1 = \varphi_2 i_2$ olan homomorfizmalar olsun. @thm:svk-free-product-universal gereğince bunlar bir $G_1 \ast G_2 \to G$ homomorfizması verir. Bu homomorfizma her $i_1(h) i_2(h)^{-1}$'i, dolayısıyla $N$'yi birim elemana gönderir. @prop:hom-universal gereğince bölüm grubuna tek bir biçimde geçer. Demek ki $G_1 \ast_H G_2$, F6 anlamında, gruplar kategorisinde $i_1$ ve $i_2$'nin ileri itmesidir.
 
-::: proposition prop:svk-amalgam-presentation (Birleştirilmiş çarpımın bir sunumu)
+::: proposition prop:svk-amalgam-presentation (Birleştirilmiş çarpımın bir sunumu) {lean="none: this library has not stated it yet"}
 $S_1 \cap S_2 = \varnothing$ olmak üzere $G_1 = \langle S_1 \mid R_1 \rangle$ ve $G_2 = \langle S_2 \mid R_2 \rangle$ olsun ve $H$, bir $T$ kümesi tarafından üretilsin. Her $t \in T$ için $u_t$, $S_1$'de $i_1(t)$'yi temsil eden bir kelime ve $v_t$, $S_2$'de $i_2(t)$'yi temsil eden bir kelime olsun. O zaman şu geçerlidir:
 $$ G_1 \ast_H G_2 \cong \langle S_1 \sqcup S_2 \mid R_1 \sqcup R_2 \sqcup \{ u_t v_t^{-1} : t \in T \} \rangle . $$
 :::

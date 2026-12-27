@@ -1,14 +1,14 @@
 ---
 title: "Notlar"
 source: content/T3-analytic-number-theory/04-characters-l-functions/notes.md
-source_hash: "c92f8fe3"
+source_hash: "db77a3eb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Tarihçe
 
-Dirichlet, $q$ modülündeki karakterleri ve $L(s, \chi)$ fonksiyonlarını, dizilerdeki asallar üzerine 1837 tarihli incelemesinde ortaya koydu [@dirichlet1837]. Onları $s > 1$ gerçek sayıları için kullandı. $g(\chi_p)$ toplamları daha eskidir: Gauss'ta, Disquisitiones'te, toplamın karesi vardır [@gauss1801] ve Gauss işaretin ispatını 1811'de yayımladı [@gauss1811]. @thm:anch-quadratic-gauss teoreminin ispatı Dirichlet'nin bir yöntemini izler; Gauss'un polinomlarının yerinde bir Fourier serisi vardır [@davenport2000, Bölüm 2].
+Dirichlet, $q$ modülündeki karakterleri ve $L(s, \chi)$ fonksiyonlarını, dizilerdeki asallar üzerine 1837 tarihli incelemesinde ortaya koydu [@dirichlet1837]. Onları $s > 1$ gerçek sayıları için kullandı. $g(\chi_{p^*})$ toplamları daha eskidir: Gauss'ta, Disquisitiones'te, toplamın karesi vardır [@gauss1801] ve Gauss işaretin ispatını 1811'de yayımladı [@gauss1811]. @thm:anch-quadratic-gauss teoreminin ispatı Dirichlet'nin bir yöntemini izler; Gauss'un polinomlarının yerinde bir Fourier serisi vardır [@davenport2000, Bölüm 2].
 
 Hurwitz, 1882'de, bugün onun adını taşıyan fonksiyonlarla, gerçek karakterler için $L(s, \chi)$'yi devam ettirdi ve fonksiyonel denklemi ispatladı [@hurwitz1882]. Pólya, 1918'de eşitsizliği ilkel karakterler ve büyük $q$ için ispatladı [@polya1918]. Vinogradov onu aynı yıl, bağımsız olarak, buldu. Schur'un, Pólya'nın makalesinin hemen ardından basılan elementer ispatı her ilkel karakter için $1$ sabitini verir [@schur1918] (@exr:anch-schur). Davenport ve Heilbronn 1936'da, Euler çarpımı olmayan bir fonksiyonel denklemin sıfırları $\sigma > 1$'den uzak tutmadığını gösterdi [@davenportheilbronn1936]. @exr:anch-off-line alıştırmasında bu türden bir fonksiyon vardır.
 

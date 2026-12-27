@@ -1,7 +1,7 @@
 ---
 title: "Güçlü durağanlık zamanları"
 source: content/P4-stochastic-processes/04-mixing-first-look/04-mixt-sst.md
-source_hash: "5a58cf0e"
+source_hash: "406cc371"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $$ s(t) = \max_{x, y \in S} \Big( 1 - \frac{P^t(x, y)}{\pi(y)} \Big) . $$
 
 Demek ki $s(t) \le \varepsilon$, bütün $x$ ve $y$ için $P^t(x, y) \ge (1 - \varepsilon) \pi(y)$ olması demektir. Hiçbir durumun olasılığı kendi payından çok daha az değildir. Ayrılma, toplam varyasyondan daha sert bir ölçüdür: bir duruma $t$ adımda ulaşılamıyorsa, $d(t)$ küçük olabildiği hâlde, $s(t) = 1$'dir.
 
-::: theorem thm:mixt-sst-bound (Güçlü durağanlık zamanı sınırı)
+::: theorem thm:mixt-sst-bound (Güçlü durağanlık zamanı sınırı) {lean="none: this library has not stated the bound by strong stationary times yet"}
 Her $x$ başlangıcı için bir $\tau_x$ güçlü durağanlık zamanı olduğunu varsayın. O zaman her $t \ge 0$ için
 $$ d(t) \le s(t) \le \max_{x \in S} \mathbb{P}_x(\tau_x > t) . $$
 :::
@@ -47,9 +47,6 @@ $\pi(y)$'ye bölün. O zaman $1 - P^t(x, y)/\pi(y) \le \mathbb{P}_x(\tau > t)$'d
 *Birinci eşitsizlik.* @eq:mixt-tv gereğince
 $$ d_{TV}(P^t(x, \cdot), \pi) = \sum_y \pi(y) \Big( 1 - \frac{P^t(x, y)}{\pi(y)} \Big)^+ \le s(t) , $$
 çünkü $s(t) \ge 0$'dır: $P^t(x, y)$ ve $\pi(y)$ sayılarının $y$ üzerinden toplamı aynıdır, dolayısıyla bir oran en çok 1'dir.
-:::
-
-::: lean thm:mixt-sst-bound
 :::
 
 ::: example ex:mixt-cube-sst (Yeniden hiperküp)

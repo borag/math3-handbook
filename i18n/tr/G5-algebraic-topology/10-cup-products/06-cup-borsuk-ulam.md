@@ -1,7 +1,7 @@
 ---
 title: "Borsuk-Ulam teoremi"
 source: content/G5-algebraic-topology/10-cup-products/06-cup-borsuk-ulam.md
-source_hash: "f5cc5d4d"
+source_hash: "b4b057be"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Her anda, yeryüzünde sıcaklığın ve basıncın aynı olduğu karşıt iki n
 
 Bütün $x$'ler için $g(-x) = -g(x)$ ise, yani antipodal dönüşümlerle değişmeli ise bir $g \colon S^n \to S^m$ dönüşümüne tek dönüşüm denir.
 
-::: theorem thm:cup-borsuk-ulam (Borsuk-Ulam teoremi)
+::: theorem thm:cup-borsuk-ulam (Borsuk-Ulam teoremi) {lean="none: Mathlib has no Borsuk-Ulam theorem"}
 $n \ge 1$ olsun.
 
 1. Hiçbir $S^n \to S^{n-1}$ dönüşümü tek dönüşüm değildir.
@@ -28,7 +28,7 @@ Bir $f \colon S^2 \to \mathbb{R}^2$ dönüşümü ve $f(x) = f(-x)$ olan bir $x$
 $k \ge 1$ için $\pi \colon S^k \to \mathbb{R}P^k$ bölüm dönüşümü, yani derecesi $2$ olan bir örtü olsun. $\alpha_k$, $H^1(\mathbb{R}P^k; \mathbb{Z}/2) \cong \mathbb{Z}/2$'yi üretsin. @prop:coh-h1-hom gereğince bu, sıfırdan farklı bir $\pi_1(\mathbb{R}P^k) \to \mathbb{Z}/2$ homomorfizmasıdır. @prop:covr-injective ve @prop:covr-sheets gereğince, $S^k$'ye yükseltmeleri kapalı olan ilmekler, indeksi $2$ olan bir alt grup oluşturur. Bu alt grup üzerinde $0$, dışında $1$ olan fonksiyon sıfırdan farklı bir homomorfizmadır ve böyle tek homomorfizmadır. Demek ki
 $$ \alpha_k (\ell) = \begin{cases} 0 & \text{eğer } \ell \text{'nin } S^k \text{'ye yükseltmesi kapalı bir ilmekse,} \\ 1 & \text{eğer bir noktadan antipoduna gidiyorsa.} \end{cases} $$ {#eq:cup-alpha-loop}
 
-::: lemma lem:cup-odd-map (Tek dönüşümler bir dereceli sınıfı korur)
+::: lemma lem:cup-odd-map (Tek dönüşümler bir dereceli sınıfı korur) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $n, m \ge 1$ olmak üzere $g \colon S^n \to S^m$ tek dönüşüm olsun. O zaman $g$, $\bar{g} \pi = \pi g$ olan bir $\bar{g} \colon \mathbb{R}P^n \to \mathbb{R}P^m$ dönüşümü indükler ve $\bar{g}^* \alpha_m = \alpha_n$'dir.
 :::
 
@@ -52,7 +52,7 @@ $n = 1$ için madde 2, $f(x) - f(-x)$'e uygulanan ara değer teoreminden çıkar
 
 $A \subseteq \mathbb{R}^n$ sınırlı ve Lebesgue ölçülebilir bir küme olsun. Sınırı $L$ olan iki kapalı yarı uzayın $A$ ile kesişimlerinin hacmi aynı ise, bir $L$ afin hiperdüzlemi $A$'yı ikiye böler.
 
-::: corollary cor:cup-ham-sandwich (Jambonlu sandviç teoremi)
+::: corollary cor:cup-ham-sandwich (Jambonlu sandviç teoremi) {lean="none: the proof needs the Borsuk-Ulam theorem, which Mathlib does not have"}
 $A_1, \ldots, A_n$, $\mathbb{R}^n$'de sınırlı ölçülebilir kümeler olsun. O zaman bir afin hiperdüzlem $A_i$'lerin her birini ikiye böler.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Asal derece ve gerçek olmayan iki kök
 source: content/A5-galois-theory/09-quintic/04-quin-prime-degree.md
-source_hash: "041b7bd5"
+source_hash: "59ca47e6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $p$ bir asal olsun ve $f \in \mathbb{Q}[x]$, $p$ dereceli indirgenemez bir polin
 
 ::: proof
 $G$, $p$ kök üzerinde etki eden Galois grubu olsun. $f$ indirgenemez olduğundan $p$, $\lvert G\rvert$ sayısını böler (@prop:ftgt-transitive). Bu yüzden $G$'nin mertebesi $p$ olan bir elemanı vardır (@thm:act-cauchy). $S_p$ içinde mertebesi $p$ olan bir eleman bir $p$-devridir, çünkü devir uzunluklarının en küçük ortak katı $p$'dir ve hiçbir devir $p$'den uzun olamaz. Karmaşık eşlenik alma, $G$ içinde bir transpozisyona kısıtlanır (@prop:quin-conjugation). @prop:quin-cycle-transposition gereğince $G = S_p$ bulunur. $p \ge 5$ için $S_p$ çözülebilir değildir (@thm:solv-sn) ve Galois ölçütü (@thm:kumm-criterion) ispatı tamamlar.
+:::
+
+::: lean thm:quin-prime-two-nonreal
 :::
 
 Köklerle ilgili koşul “bazı kökler gerçek değil” biçiminde zayıflatılamaz. Gerçek olmayan dört kök varsa eşlenik alma iki transpozisyonun çarpımıdır ve bir 5-devirle birlikte ürettiği grup, $x^5 - 5x + 12$ örneğinde olduğu gibi $D_5$ olabilir (@sec:quin-solvable). Derecenin asal olması da gerekir. 4. derecede bir 4-devir ve bir transpozisyon, mertebesi 8 olan bir grup üretebilir.

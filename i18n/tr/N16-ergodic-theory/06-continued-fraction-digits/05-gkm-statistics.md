@@ -1,7 +1,7 @@
 ---
 title: "Hemen hemen her sayının basamakları"
 source: content/N16-ergodic-theory/06-continued-fraction-digits/05-gkm-statistics.md
-source_hash: "ffcf0c8e"
+source_hash: "d48559e9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 $$ c_k = \log_2 \frac{1 + \frac1k}{1 + \frac{1}{k+1}} = \log_2 \Big( 1 + \frac{1}{k(k + 2)} \Big) . $$ {#eq:gkm-law}
 
 ::: corollary cor:gkm-frequencies (Basamakların ve kelimelerin sıklıkları)
-Hemen hemen her $x$ için, uzunluğu $r$ olan bütün $w$ kelimelerinde aynı anda, $(a_j, \dots, a_{j+r-1}) = w$ olan $j \le n$ yerlerinin oranı $n \to \infty$ iken $\mu(I(w))$'ye yakınsar. Özel olarak $k$ basamağının sıklığı $c_k$'dir.
+Hemen hemen her $x$ için, bütün $r \ge 1$ uzunluklarındaki bütün $w$ kelimelerinde aynı anda, $(a_j, \dots, a_{j+r-1}) = w$ olan $j \le n$ yerlerinin oranı $n \to \infty$ iken $\mu(I(w))$'ye yakınsar. Özel olarak $k$ basamağının sıklığı $c_k$'dir.
 :::
 
 ::: proof
@@ -60,7 +60,7 @@ $\lvert u - 1 \rvert \le \frac12$ için $\lvert \log u \rvert \le 2 \lvert u - 1
 
 ::: theorem thm:gkm-levy (Lévy sabiti)
 Hemen hemen her $x$ için
-$$ \frac1n \log q_n(x) \to \frac{\pi^2}{12 \log 2} = 1.18656\dots \qquad \text{ve} \qquad \frac1n \log m(I_n(x)) \to -\frac{\pi^2}{6 \log 2} . $$ {#eq:gkm-levy}
+$$ \frac1n \log q_n(x) \to \frac{\pi^2}{12 \log 2} = 1.186569\dots \qquad \text{ve} \qquad \frac1n \log m(I_n(x)) \to -\frac{\pi^2}{6 \log 2} . $$ {#eq:gkm-levy}
 Birinci limite **Lévy sabiti** (Lévy's constant) denir.
 :::
 
@@ -82,7 +82,7 @@ $x$'in $n$ ondalık basamağını bildiğinizi varsayın. Bunlar $x$'i bir $J_n(
 
 ::: theorem thm:gkm-lochs (Lochs teoremi)
 Hemen hemen her $x$ için
-$$ \frac{d_n(x)}{n} \to \frac{6 \log 2 \log 10}{\pi^2} = 0.9702\dots $$ {#eq:gkm-lochs}
+$$ \frac{d_n(x)}{n} \to \frac{6 \log 2 \log 10}{\pi^2} = 0.970270\dots $$ {#eq:gkm-lochs}
 :::
 
 ::: proof

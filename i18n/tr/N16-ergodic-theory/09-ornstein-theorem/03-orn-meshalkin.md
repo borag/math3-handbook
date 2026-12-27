@@ -1,7 +1,7 @@
 ---
 title: "Parantezlerle kodlama"
 source: content/N16-ergodic-theory/09-ornstein-theorem/03-orn-meshalkin.md
-source_hash: "6763215a"
+source_hash: "31f99bd6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Aynısı bir kapama parantezi ve ondan önceki $n$ yer için de geçerlidir. Dem
 :::
 
 ::: proof
-Açma parantezi $0$ yerinde olsun. Ancak ve ancak $1 \le l \le n$ için $t_1 + \dots + t_l \ge 0$ ise $1, \dots, n$ yerleri arasında eşi yoktur. İşaretleri değiştirin: @thm:brown-walk-reflection anlamında, yeni yürüyüşün maksimumu $M_n = 0$'dır. Burada $S_n$, yeni yürüyüşün $n$ adım sonraki yeridir. Bu teorem $\mathbb{P}(M_n = 0) = \mathbb{P}(S_n = 0) + \mathbb{P}(S_n = 1)$ verir. $n$'nin paritesine göre iki terimden yalnız biri pozitiftir. Bu terim $u_n$'dir, çünkü $0$'da ya da $1$'de biten $n$ adımlık bir yürüyüşün aşağı doğru $\lfloor n/2 \rfloor$ adımı vardır. $1, \dots, n$ yerlerindeki işaretler $0$'daki işaretten bağımsızdır, dolayısıyla $0$'daki parantezin açma parantezi olduğu verildiğinde de olasılık aynıdır. Bir kapama parantezi için diziyi geriye doğru okuyun ve bütün işaretleri değiştirin. Bu, dağılımı değiştirmez.
+Açma parantezi $0$ yerinde olsun. Ancak ve ancak $1 \le l \le n$ için $t_1 + \dots + t_l \ge 0$ ise $1, \dots, n$ yerleri arasında eşi yoktur. İşaretleri değiştirin: yeni $S'_l = -(t_1 + \dots + t_l)$ yürüyüşünün maksimumu, @thm:brown-walk-reflection anlamında, $M_n = 0$'dır. Bu teorem $\mathbb{P}(M_n = 0) = \mathbb{P}(S'_n = 0) + \mathbb{P}(S'_n = 1)$ verir. $n$'nin paritesine göre iki terimden yalnız biri pozitiftir. Bu terim $u_n$'dir, çünkü $0$'da ya da $1$'de biten $n$ adımlık bir yürüyüşün aşağı doğru $\lfloor n/2 \rfloor$ adımı vardır. $1, \dots, n$ yerlerindeki işaretler $0$'daki işaretten bağımsızdır, dolayısıyla $0$'daki parantezin açma parantezi olduğu verildiğinde de olasılık aynıdır. Bir kapama parantezi için diziyi geriye doğru okuyun ve bütün işaretleri değiştirin. Bu, dağılımı değiştirmez.
 
 $n$ çift sayı ise $u_n = \frac{(n-1)(n-3) \cdots 1}{n(n-2) \cdots 2}$'dir. $u_n^2 \le \prod_{i \le n/2} \frac{2i-1}{2i} \cdot \frac{2i}{2i+1} = \frac{1}{n+1}$ olduğundan bu, $0$'a yakınsar ve $u_n$, $n$ ile hiçbir zaman artmaz. Demek ki sabit tutulan bir parantezin hemen hemen kesin olarak bir eşi vardır ve sayılabilir çoklukta yer vardır.
 :::

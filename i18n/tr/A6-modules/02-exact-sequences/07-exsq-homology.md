@@ -1,7 +1,7 @@
 ---
 title: Kompleksler ve homoloji
 source: content/A6-modules/02-exact-sequences/07-exsq-homology.md
-source_hash: "3f8c235b"
+source_hash: "0571d557"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \cdots \to C_{k+1} \xrightarrow{d_{k+1}} C_k \xrightarrow{d_k} C_{k-1} \to \c
 $d_k$ dönüşümlerine *sınır dönüşümleri* denir. $\operatorname{im} d_{k+1} \subseteq \ker d_k$ olduğundan şu bölüm modülünü kurabiliriz:
 $$ H_k(C) = \ker d_k / \operatorname{im} d_{k+1}, $$ {#eq:exsq-homology}
 bu bölüm modülüne, $C$ için $k$ derecesinde **kompleksin homolojisi** (homology of a complex) denir. Komplekslerin bir *zincir dönüşümü* $f: A \to B$, her $k$ için $d_k f_k = f_{k-1} d_k$ koşulunu sağlayan $f_k: A_k \to B_k$ homomorfizmalarından oluşan bir ailedir.
+:::
+
+::: lean def:exsq-chain-complex
 :::
 
 Bir kompleks ancak ve ancak $H_k(C) = 0$ ise $C_k$ teriminde tamdır. Bir zincir dönüşümü $\ker d_k$ modülünü $\ker d_k$ içine, $\operatorname{im} d_{k+1}$ modülünü $\operatorname{im} d_{k+1}$ içine gönderir. Bu yüzden bir $H_k(f): H_k(A) \to H_k(B)$ homomorfizması doğurur ve $H_k(f)[x] = [f_k(x)]$ olur. Aşağıdaki komplekslerin çoğunda $k < 0$ için ve büyük $k$ için $C_k = 0$ olur.
@@ -114,6 +117,9 @@ olan ve düşey dönüşümleri $\bar d_k$ olan diyagrama uygulayın. $f$ ve $g$
 @thm:exsq-snake gereğince şu dizi tamdır:
 $$ H_k(A) \to H_k(B) \to H_k(C) \xrightarrow{\delta} H_{k-1}(A) \to H_{k-1}(B) \to H_{k-1}(C) $$
 Çekirdekler arasındaki ve koçekirdekler arasındaki dönüşümler, $f$ ve $g$ tarafından doğurulan dönüşümlerdir. $k$ ve $k + 1$ için diziler üç terimde örtüşür ve birlikte @eq:exsq-long-exact dizisinin her yerinde tamlığı verir.
+:::
+
+::: lean thm:exsq-long-exact
 :::
 
 @sec:exsq-snake kısmındaki dört adım $\delta$'yı doğrudan verir. Bir $[z] \in H_k(C)$ sınıfı için $z$'yi bir $y \in B_k$ elemanına kaldırın, $d$ uygulayın ve $f(x) = d y$ olan $x \in A_{k-1}$ elemanını bulun. O zaman $\delta[z] = [x]$ olur. Uzun tam dizi, homolojinin ana aracıdır. @exr:exsq-mod-two onu $2$ modülünde homoloji hesaplamak için kullanır ve A10, Ext ve Tor için onun sürümlerini ispatlar.

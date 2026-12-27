@@ -1,7 +1,7 @@
 ---
 title: "Yerel homoloji ve bölgenin değişmezliği"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/06-exc-invariance.md
-source_hash: "cbec559a"
+source_hash: "3cb65c63"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Eksizyon, $A$'nın iyice içindeki bir kümeyi kesip çıkardığımızda bir $(
 
 ## Yerel homoloji
 
-::: definition def:exc-local-homology (Yerel homoloji)
+::: definition def:exc-local-homology (Yerel homoloji) {lean="none: the definition uses relative homology, which Mathlib does not have"}
 $X$ bir uzay ve $x \in X$ olsun. $H_n(X, X - x)$ yazdığımız $H_n(X, X \setminus \{ x \})$ gruplarına $X$'in $x$'teki **yerel homoloji grupları** (local homology groups) denir.
 :::
 
@@ -24,7 +24,7 @@ Düzlemde yerel homoloji. (a) $\mathbb{R}^2$'nin bir $x$ noktasında, $x$'i çı
 
 $\mathbb{H}^n = \{ y \in \mathbb{R}^n : y_n \ge 0 \}$, sınır hiperdüzlemi $y_n = 0$ olan kapalı yarı uzay olsun.
 
-::: proposition prop:exc-manifold-local (Bir manifoldun yerel homolojisi)
+::: proposition prop:exc-manifold-local (Bir manifoldun yerel homolojisi) {lean="none: the statement uses relative homology, which Mathlib does not have"}
 $X$ bir Hausdorff uzayı, $x \in X$ ve $n \ge 1$ olsun.
 
 1. $x$'in $\mathbb{R}^n$'ye homeomorf bir açık komşuluğu varsa $H_k(X, X - x)$, $k = n$ için $\mathbb{Z}$, $k \ne n$ için $0$'dır.
@@ -40,7 +40,7 @@ $\mathbb{R}^n$ büzülebilir olduğundan dıştaki gruplar $0$'dır. Demek ki $\
 
 Sınırı olan bir $n$-manifold, her noktasının, $\mathbb{H}^n$'nin bir açık alt kümesine homeomorf bir açık komşuluğu olan bir $M$ Hausdorff uzayıdır. Böyle bir homeomorfizma bir noktayı $y_n > 0$ olan bir noktaya gönderiyorsa o nokta bir iç noktadır, böyle bir homeomorfizma onu $y_n = 0$ olan bir noktaya gönderiyorsa bir sınır noktasıdır. G4, Kısım 1.7 sınırı tanımlamak için sıradaki sonucu kullanır.
 
-::: corollary cor:exc-boundary (Sınır iyi tanımlıdır)
+::: corollary cor:exc-boundary (Sınır iyi tanımlıdır) {lean="none: the proof needs local homology, which Mathlib does not have"}
 $M$, $n \ge 1$ olmak üzere, sınırı olan bir $n$-manifold olsun. $M$'nin hiçbir noktası hem bir iç nokta hem bir sınır noktası değildir. Sınırı olan manifoldların bir homeomorfizması sınır noktalarını sınır noktaları üzerine gönderir.
 :::
 
@@ -52,7 +52,7 @@ Yerel homoloji bir çizgenin köşelerini de görür. $G$ bir çizge ve $v$, hi�
 
 ## Bir kürenin içindeki küreler ve diskler
 
-::: proposition prop:exc-complements (Bir diskin ya da bir kürenin tümleyeni)
+::: proposition prop:exc-complements (Bir diskin ya da bir kürenin tümleyeni) {lean="none: the proof needs the Mayer-Vietoris sequence, which Mathlib does not have"}
 $n \ge 1$ olsun.
 
 1. Her $h \colon I^k \to S^n$ gömmesi için $S^n \setminus h(I^k)$ kümesinde bütün $i$ için $\tilde{H}_i = 0$'dır.
@@ -70,7 +70,7 @@ $k = 1$ ve $n = 3$ için, $S^3$'teki her düğümün tümleyeni bir çemberin ho
 
 ## Jordan-Brouwer teoremi
 
-::: theorem thm:exc-jordan-brouwer (Jordan-Brouwer ayırma teoremi)
+::: theorem thm:exc-jordan-brouwer (Jordan-Brouwer ayırma teoremi) {lean="none: the proof needs the Mayer-Vietoris sequence, which Mathlib does not have"}
 $n \ge 1$ olsun ve $h \colon S^{n-1} \to S^n$, görüntüsü $C$ olan bir gömme olsun. O zaman $S^n \setminus C$'nin tam iki yol bileşeni vardır. Bunlar açıktır ve $C$ her birinin sınırıdır.
 :::
 
@@ -86,7 +86,7 @@ $n = 2$ için Jordan-Brouwer teoremi. Bir noktası çıkarılmış küre olan d�
 
 ## Bölgenin değişmezliği
 
-::: theorem thm:exc-invariance-domain (Bölgenin değişmezliği)
+::: theorem thm:exc-invariance-domain (Bölgenin değişmezliği) {lean="none: Mathlib has no theorem of invariance of domain"}
 $U \subseteq \mathbb{R}^n$ açık ve $f \colon U \to \mathbb{R}^n$ sürekli ve birebir olsun. O zaman $f(U)$ açıktır ve $f$, $U$'dan $f(U)$ üzerine bir homeomorfizmadır.
 :::
 

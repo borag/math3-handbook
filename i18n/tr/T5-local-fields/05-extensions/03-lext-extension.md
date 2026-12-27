@@ -1,7 +1,7 @@
 ---
 title: "Mutlak değerin genişlemesi"
 source: content/T5-local-fields/05-extensions/03-lext-extension.md
-source_hash: "dedf7e0d"
+source_hash: "6ecc57fb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $f(x)$, $a$'nın minimal polinomu ve $a_0$ onun sabit terimi olsun. @eq:lext-nor
 **Mutlak değer.** @eq:lext-extension fonksiyonu çarpımsaldır, yalnızca $0$'da $0$'dır ve $c \in K$ için $\lvert c^n \rvert^{1/n} = \lvert c \rvert$ verir. $\lvert a \rvert \leq \lvert b \rvert$ ve $b \neq 0$ olan $a, b \in L$ alalım. O zaman $\lvert a/b \rvert \leq 1$'dir, dolayısıyla @eq:lext-integral gereğince $a/b \in B$ olur. $B$ kümesi bir halkadır, dolayısıyla $1 + a/b \in B$ ve $\lvert 1 + a/b \rvert \leq 1$ olur. $\lvert b \rvert$ ile çarpıyor ve $\lvert a + b \rvert \leq \lvert b \rvert = \max(\lvert a \rvert, \lvert b \rvert)$ elde ediyoruz. Yine @eq:lext-integral gereğince $\mathcal{O}_L = B$'dir.
 :::
 
+::: lean thm:lext-extension
+:::
+
 Mutlak değer, onu hesapladığımız $L$ cismine bağlı değildir. $a$'nın $K$ üzerindeki minimal polinomu $x^m + \dots + a_0$ ise şu geçerlidir:
 $$ \lvert a \rvert = \lvert a_0 \rvert^{1/m} , \qquad v(a) = \tfrac1m v(a_0) . $$ {#eq:lext-from-minpoly}
 Bu da @eq:lext-norm-power eşitliğinden çıkar. Demek ki mutlak değer, sonlu olsun ya da olmasın, her cebirsel genişlemeye genişler.
@@ -44,6 +47,9 @@ $K$ tam olsun ve Arşimetçi olmasın; $\bar K$, $K$'nin bir [[algebraic-closure
 1. $\bar K$'nin herhangi iki elemanı $K$'nin sonlu bir genişlemesindedir, dolayısıyla @eq:lext-from-minpoly, $\bar K$ üzerinde bir mutlak değer tanımlar. Bu biriciktir, çünkü her sonlu genişleme üzerinde biriciktir.
 2. $x$ ve $\sigma(x)$ elemanlarının $K$ üzerindeki minimal polinomu aynıdır.
 3. @eq:lext-from-minpoly gereğince değerler rasyoneldir. $x^m = \pi$'nin bir kökünün değerlemesi $\frac1m$'dir, dolayısıyla bütün rasyonel sayılar ortaya çıkar.
+:::
+
+::: lean cor:lext-conjugates
 :::
 
 ::: example ex:lext-sizes (Dört büyüklük)

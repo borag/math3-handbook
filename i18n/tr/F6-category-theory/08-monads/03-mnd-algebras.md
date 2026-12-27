@@ -1,7 +1,7 @@
 ---
 title: "Monadın cebirleri"
 source: content/F6-category-theory/08-monads/03-mnd-algebras.md
-source_hash: "d6cab84f"
+source_hash: "b0f62857"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $n \ge 1$ için $L = [[x_1, \dots, x_{n-1}], [x_n]]$ alın. Yasa $a([x_1, \dots,
 $f \colon (X, a) \to (Y, b)$ bir cebir morfizması olsun. $f \circ a = b \circ T(f)$ eşitliği $[\,]$ ve $[x, y]$ üzerinde $f(e) = e$ ve $f(x y) = f(x) f(y)$ verir. Tersine, bir monoid homomorfizması $n$ elemanın çarpımlarını korur, bu yüzden her $w$ listesi için $f(a(w)) = b(T(f)(w))$ olur.
 :::
 
+::: lean thm:mnd-list-monoids
+:::
+
 Böylece liste monadının cebirleri kategorisi, kategorilerin bir izomorfizması farkıyla, monoidlerin $\mathsf{Mon}$ kategorisidir. Üç örnek verelim.
 
 1. Toplamaya göre $\mathbb{Z}/3\mathbb{Z}$, @fig:mnd-algebra içindeki yapı dönüşümünü verir.
@@ -86,6 +89,9 @@ $A \subseteq X$ olsun. $x \in A$ için $\{\{x\}, A\}$ kümesinin birleşimi $A$'
 3. | $T(a) \colon T(T(X)) \to T(X)$ tablosunu hesaplayın
 4. | her $s \in T(T(X))$ için $a(\mu_X(s)) = a(T(a)(s))$ ise $a$'yı kaydedin
 5. kaydedilen fonksiyonları döndürün
+:::
+
+::: lean alg:mnd-algebras
 :::
 
 Adım 2'de en çok $n^{t - n}$ seçim vardır ve her biri $O(|T(T(X))|)$ adım alır. $3$ nokta üzerindeki belki monadı için bu, taban noktasının $3$ seçimini bulur. $2$ nokta üzerindeki kuvvet kümesi monadı için, kümenin zincir olarak $2$ sıralamasını bulur. $3$ nokta üzerindeki $\mathbb{Z}/2 \times -$ için, $\mathbb{Z}/2$'nin $3$ elemanlı bir küme üzerindeki $4$ etkisini bulur. Liste monadı sonsuzdur, bu yüzden `ListAlgebras` fonksiyonu uzunluğu en çok $3$ olan listeleri kullanır ve $2$ nokta üzerinde $4$ monoidi bulur. Adım 4'ün testi şudur.

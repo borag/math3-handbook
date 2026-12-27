@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/A10-homological-algebra/11-triangulated-categories/exercises.md
-source_hash: "e1061568"
+source_hash: "40ed1658"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -76,4 +76,7 @@ $0$ ve $1$ derecelerinde, terimlerinin boyutu en çok $2$ olan rastgele $\mathbb
 
 ::: exercise exr:tria-lean {level=1 lean=true}
 Seçkin bir üçgenin ilk iki morfizmasının bileşkesinin $0$ olduğunu Lean'de Mathlib ile ispatlayın. İddiayı `Pretriangulated.distinguishedTriangles` için ifade edin.
+:::
+
+::: lean exr:tria-lean
 :::

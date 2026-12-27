@@ -1,7 +1,7 @@
 ---
 title: "Çembere giden dönüşümler"
 source: content/G5-algebraic-topology/09-cohomology/07-coh-circle-maps.md
-source_hash: "ba7f5a83"
+source_hash: "0e3dd45e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bu kısım $H^1(X; \mathbb{Z})$'nin, bir $X$ CW kompleksinden $S^1$'e giden dön
 
 ## Birinci kohomoloji grubu
 
-::: proposition prop:coh-h1-hom (Birinci kohomoloji grubu)
+::: proposition prop:coh-h1-hom (Birinci kohomoloji grubu) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $X$, $x_0$ taban noktasıyla yol bağlantılı bir uzay ve $G$ değişmeli bir grup olsun. O zaman şu izomorfizmalar vardır:
 $$ H^1(X; G) \cong \operatorname{Hom}(H_1(X), G) \cong \operatorname{Hom}(\pi_1(X, x_0), G) . $$ {#eq:coh-h1}
 Bir $\varphi$ koçevriminin sınıfı, $x_0$'daki bir $\gamma$ ilmeğinin sınıfını $\varphi(\gamma)$'ya gönderen homomorfizmaya gider; burada $\gamma$ bir tekil $1$-simplekstir.
@@ -30,7 +30,7 @@ $\exp \colon \mathbb{R} \to S^1$, $t \mapsto e^{2 \pi i t}$ örtü dönüşümü
 $$ \deg (\lambda \mu^{-1}) = \deg \lambda - \deg \mu . $$ {#eq:coh-degree-product}
 Ayrıca $f^* u$, @thm:coh-cohomology-axioms teoreminin 1. maddesi gereğince, yalnızca $f$'nin homotopi sınıfına bağlıdır.
 
-::: theorem thm:coh-circle-maps (Çembere giden dönüşümler)
+::: theorem thm:coh-circle-maps (Çembere giden dönüşümler) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $X$ bağlantılı bir CW kompleksi olsun.
 $$ \Theta \colon [X, S^1] \to H^1(X; \mathbb{Z}) , \qquad \Theta[f] = f^* u , $$ {#eq:coh-circle-maps}
 dönüşümü bir grup izomorfizmasıdır.

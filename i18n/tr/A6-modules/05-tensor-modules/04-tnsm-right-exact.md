@@ -1,7 +1,7 @@
 ---
 title: Sağdan tamlık
 source: content/A6-modules/05-tensor-modules/04-tnsm-right-exact.md
-source_hash: "2c971a63"
+source_hash: "4232c536"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ $$ \beta(m'', n) = m \otimes n + L . $$
 Bu, $m$'nin seçimine bağlı değildir: $g(m_1) = m''$ ise bir $m'$ için $m - m_1 = f(m')$ olur, dolayısıyla $(m - m_1) \otimes n \in L$ olur. $\beta$ dönüşümü dengelidir, çünkü $g(m + m_1) = g(m) + g(m_1)$, $g(mr) = g(m)r$ ve $mr \otimes n = m \otimes rn$. Böylece @thm:tnsm-universal, $h(g(m) \otimes n) = m \otimes n + L$ olan bir $h$ verir. O zaman $h\bar g$, $(M \otimes_R N)/L$ modülünü üreten $m \otimes n + L$ sınıflarını sabit bırakır, yani $h\bar g = \mathrm{id}$ olur. Demek ki $\bar g$ birebirdir ve $\ker(g \otimes 1) = L$ olur.
 :::
 
+::: lean thm:tnsm-right-exact
+:::
+
 Böylece $M'' \otimes_R N$, $M \otimes_R N$ modülünün $M' \otimes_R N$ modülünün görüntüsüne göre bölüm modülüdür. Bölüm 7, $- \otimes_R N$ birebir her dönüşümü birebir bırakıyorsa, dolayısıyla her tam diziyi tam bırakıyorsa $N$ modülüne düz der. Yukarıdaki örneğe göre $\mathbb{Z}/2$, $\mathbb{Z}$ üzerinde düz değildir.
 
 ## Direkt toplamlar
@@ -64,6 +67,9 @@ Aynı biçimde, bir sağ $R$-modülü $M$ ve sol $R$-modüllerinden oluşan bir 
 
 ::: proof
 $m = (m_i)_i$ için yalnızca sonlu sayıda $m_i$ sıfırdan farklıdır, dolayısıyla $(m, n) \mapsto (m_i \otimes n)_i$ dönüşümü $\bigoplus_i (M_i \otimes_R N)$ içine giden dengeli bir dönüşümdür. Böylece @thm:tnsm-universal, $\Phi(m \otimes n) = (m_i \otimes n)_i$ olan bir $\Phi$ verir. $\iota_i$ içerme dönüşümleriyle (@def:modh-direct-sum) $\Psi(x) = \sum_i (\iota_i \otimes 1)(x_i)$ olsun. O zaman $\Psi\Phi(m \otimes n) = m \otimes n$ olur ve $x$ yalnızca bir sıfırdan farklı $x_k = m_k \otimes n$ koordinatına sahipse $\Phi\Psi(x) = x$ olur. Bu tür elemanlar direkt toplamı üretir, dolayısıyla $\Phi$ ve $\Psi$ birbirinin tersidir.
+:::
+
+::: lean prop:tnsm-direct-sums
 :::
 
 Örneğin $(\mathbb{Z} \oplus \mathbb{Z}/4) \otimes \mathbb{Z}/10 \cong \mathbb{Z}/10 \oplus \mathbb{Z}/2$.
@@ -84,6 +90,9 @@ $R$ bir halka olsun.
 $$ R^n \otimes_R M \cong \bigoplus_{i = 1}^n (R \otimes_R M) \cong M^n, \qquad (r_i)_i \otimes m \mapsto (r_i \otimes m)_i \mapsto (r_i m)_i . $$
 Her iki dönüşüm de @prop:tnsm-bimodule ile verilen etki için $R$-doğrusaldır.
 2. $E = \bigoplus_i R e_i$ yazın. 1. maddedeki gibi, @prop:tnsm-direct-sums ve @prop:tnsm-unit, $E \otimes_R F \cong \bigoplus_{i \in I} F$ verir ve $e_i \otimes f_j$, $i$ konumundaki $f_j$ elemanına gider. Bu elemanlar $\bigoplus_i F$ için bir tabandır.
+:::
+
+::: lean thm:tnsm-free
 :::
 
 $x = \sum_i x_i e_i$ ve $y = \sum_j y_j f_j$ için $x \otimes y = \sum_{i, j} x_i y_j\, e_i \otimes f_j$ olur ve katsayılar matrisi $x y^{\mathsf T}$'dir. Örneğin $\mathbb{Z}^2 \otimes \mathbb{Z}^3$ içinde $(1, 2) \otimes (3, -1, 4)$ elemanının katsayıları $\begin{pmatrix} 3 & -1 & 4 \\ 6 & -2 & 8 \end{pmatrix}$ matrisidir. Bir saf tensörün katsayılar matrisinin rankı en çok $1$'dir, dolayısıyla $e_1 \otimes f_1 + e_2 \otimes f_2$ bir saf tensör değildir.

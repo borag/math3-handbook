@@ -1,7 +1,7 @@
 ---
 title: "Kanca uzunluğu formülü"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/06-ytab-hooks.md
-source_hash: "ac6c198d"
+source_hash: "4bbac128"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Bir diyagramın $i$ satırındaki ve $j$ sütunundaki kutusu için $(i, j)$ yaz�
 ::: definition def:ytab-hook (Kanca uzunluğu)
 $\lambda$ bir bölüntü ve $(i, j)$, $\lambda$'nın bir kutusu olsun. $(i, j)$'nin kancası, $j' \ge j$ olan $(i, j')$ kutularının ve $i' \ge i$ olan $(i', j)$ kutularının kümesidir. Kancadaki kutuların $h(i, j)$ sayısına **kanca uzunluğu** (hook length) denir:
 $$ h(i, j) = (\lambda_i - j) + (\lambda'_j - i) + 1 . $$
+:::
+
+::: lean def:ytab-hook
 :::
 
 İki terim, $(i, j)$'nin sağındaki kutuları ve altındaki kutuları sayar. Bir kutu için $h(i, j) = 1$ ancak ve ancak kutu bir köşe ise geçerlidir. Köşegene göre yansıma, $(i, j)$'nin $\lambda$'daki kancasını $(j, i)$'nin $\lambda'$'deki kancasına gönderir. @fig:ytab-hooks, $(4, 3, 2, 1)$'in kanca uzunluklarını gösterir.

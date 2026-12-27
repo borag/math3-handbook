@@ -1,7 +1,7 @@
 ---
 title: "Uysal genişlemeler"
 source: content/T5-local-fields/06-unramified-ramified/06-lunr-tame.md
-source_hash: "f358b7de"
+source_hash: "5f0de3e4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $n$ dereceli bir Eisenstein polinomunun $n$ katsayısı vardır. Kalan sınıfı
 
 ::: definition def:lunr-tame (Uysal dallanmış genişleme)
 $K$ ayrık bir değerlemeyle tam olsun ve kalan sınıfı cisminin karakteristiği $p \geq 0$ olsun. $\ell/k$ ayrılabilir ise ve $p$, $e(L/K)$'yi bölmüyorsa sonlu bir $L/K$ genişlemesine **uysal dallanmış genişleme** (tamely ramified extension) denir. $p = 0$ için ikinci koşul her zaman doğrudur.
+:::
+
+::: lean def:lunr-tame
 :::
 
 Kısaca *uysal* deriz. Her dallanmamış genişleme uysaldır. Uysal olmayan bir genişlemeye *vahşi* denir ve Bölüm 7 onun ne kadar vahşi olduğunu ölçer.

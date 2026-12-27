@@ -1,7 +1,7 @@
 ---
 title: "Uzun tam dizi"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/02-exc-long-exact.md
-source_hash: "7ad7391c"
+source_hash: "a2ce3d9f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -64,13 +64,13 @@ Birebir: $x \in A_3$ ve $f_3(x) = 0$ olsun. O zaman $f_4(\alpha_3 x) = \beta_3 f
 
 $A$, $X$'in bir alt uzayı olsun. $A$'nın bir tekil zincirinin sınırı $A$'nın bir zinciridir, dolayısıyla $C_\bullet(A)$, $C_\bullet(X)$'in bir alt kompleksidir (@def:shom-singular).
 
-::: definition def:exc-relative (Bağıl homoloji)
+::: definition def:exc-relative (Bağıl homoloji) {lean="none: Mathlib has singular homology, but not relative homology"}
 Bir $A \subseteq X$ alt uzayı için $C_n(X, A) = C_n(X) / C_n(A)$ bölüm grupları, $\partial$'nın indüklediği sınır dönüşümleriyle, bir zincir kompleksi oluşturur. Onun $H_n(X, A)$ homoloji gruplarına $(X, A)$ çiftinin **bağıl homoloji grupları** (relative homology groups) denir.
 :::
 
 $C_n(X, A)$ grubu, görüntüsü $A$'nın içinde olmayan tekil simpleksler üzerinde serbest Abel grubudur. $H_n(X, A)$'nın bir sınıfı, $X$'in, $\partial z$ sınırı $A$'da olan bir $z$ zinciriyle, yani bir *bağıl çevrimle* verilir. $a$ $A$'nın bir zinciri olmak üzere $z = \partial w + a$ olduğunda sınıfı $0$'dır. *Çiftlerin bir* $f \colon (X, A) \to (Y, B)$ *dönüşümü*, $f(A) \subseteq B$ olan bir $f \colon X \to Y$ dönüşümüdür. $f_\#$ zincir dönüşümü $C_\bullet(A)$'yı $C_\bullet(B)$'nin içine gönderir, dolayısıyla $f_* \colon H_n(X, A) \to H_n(Y, B)$'yi indükler. $F \colon X \times I \to Y$, $F(A \times I) \subseteq B$ olan bir homotopi ise @prop:shom-prism önermesindeki prizma operatörü $A$'nın zincirlerini $B$'nin zincirlerine gönderir. Demek ki $F_0$ ve $F_1$ bölüm komplekslerinin zincir homotop dönüşümlerini, dolayısıyla @prop:shom-chain-homotopy gereğince $H_n(X, A)$ üzerinde aynı dönüşümü indükler.
 
-::: proposition prop:exc-pair-sequence (Bir çiftin ve bir üçlünün dizileri)
+::: proposition prop:exc-pair-sequence (Bir çiftin ve bir üçlünün dizileri) {lean="none: the statement uses relative homology, which Mathlib does not have"}
 $A \subseteq X$ olsun; $i \colon A \to X$ içerme dönüşümü ve $j$ bölüm zincir dönüşümü olsun.
 
 1. $\cdots \to H_n(A) \xrightarrow{i_*} H_n(X) \xrightarrow{j_*} H_n(X, A) \xrightarrow{\partial} H_{n-1}(A) \to \cdots \to H_0(X, A) \to 0$ dizisi tamdır ve bir $z$ bağıl çevrimi için $\partial [z] = [\partial z]$'dir.

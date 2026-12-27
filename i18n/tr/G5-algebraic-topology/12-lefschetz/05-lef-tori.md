@@ -1,7 +1,7 @@
 ---
 title: "Simitlerin dönüşümleri"
 source: content/G5-algebraic-topology/12-lefschetz/05-lef-tori.md
-source_hash: "83244de9"
+source_hash: "bedceec2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $n = 1$ için bu, $A = (d)$ ile $z \mapsto z^d$'dir. $\det A = \pm 1$ iken $f_A$
 
 $0 \le t \le 1$ için $t \mapsto t e_j$ ilmeği, $T^n$'nin $j$-inci çemberidir. Görüntüsü olan $t \mapsto t A e_j$, $0$'dan $A e_j$ sütununa giden yola yükselir, dolayısıyla $\sum_i a_{ij} e_i$'nin ilmeğine homotoptur. Buradan $f_*$, $\pi_1(T^n) \cong \mathbb{Z}^n$ üzerinde, @thm:shom-hurewicz gereğince de $H_1(T^n) \cong \mathbb{Z}^n$ üzerinde $A$ matrisidir.
 
-::: theorem thm:lef-torus (Simitlerin doğrusal dönüşümlerinin sabit noktaları)
+::: theorem thm:lef-torus (Simitlerin doğrusal dönüşümlerinin sabit noktaları) {lean="none: the proof needs the homology of the torus, which this library has not stated yet"}
 $A$, $n \times n$ bir tam sayı matrisi olsun.
 
 1. $L(f_A) = \det(I - A)$'dır.
@@ -43,7 +43,7 @@ $f_A$ dönüşümü $T^2$'nin bir homeomorfizmasıdır. Birim kareyi $\lambda = 
 (a) Birim karenin $A$ altındaki görüntüsü, yani köşeleri $0$, $(2, 1)$, $(3, 2)$, $(1, 1)$ olan paralelkenar. (b) $\mathbb{Z}^2$'nin doğruları boyunca kesilmiş paralelkenar ve tam sayı vektörleriyle birim kareye geri taşınmış parçaları. $\det A = 1$ olduğundan kareyi bir kez doldururlar.
 :::
 
-::: proposition prop:lef-cat-map (Kedi dönüşümü)
+::: proposition prop:lef-cat-map (Kedi dönüşümü) {lean="none: the proof needs the homology of the torus, which this library has not stated yet"}
 @eq:lef-cat-matrix ile verilen $A$ matrisi için $L(f_A) = -1$'dir ve $0$, $f_A$'nın tek sabit noktasıdır. $f_{A^2}$ dönüşümünün $5$ sabit noktası vardır; bunlar, $\mathbb{Z}^2$ modülünde, $k = 0, \ldots, 4$ için $\frac{k}{5}(1, 2)$ noktalarıdır.
 :::
 

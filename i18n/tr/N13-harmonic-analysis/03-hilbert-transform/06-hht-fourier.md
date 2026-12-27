@@ -1,7 +1,7 @@
 ---
 title: "Fourier integralleri ve Fourier serileri"
 source: content/N13-harmonic-analysis/03-hilbert-transform/06-hht-fourier.md
-source_hash: "fe1b35c8"
+source_hash: "ebf5439b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $\mathbb{T} = \mathbb{R} / \mathbb{Z}$, $[0, 1)$ üzerindeki Lebesgue ölçüsü
 ::: definition def:hht-conjugate (Periyodik eşlenik fonksiyon)
 $f \in L^2(\mathbb{T})$'nin **periyodik eşlenik fonksiyon**u (periodic conjugate function), şunu sağlayan $\tilde f \in L^2(\mathbb{T})$ fonksiyonudur:
 $$ c_k(\tilde f) = -i \operatorname{sgn}(k) \, c_k(f) \qquad (k \in \mathbb{Z}) . $$ {#eq:hht-conjugate}
+:::
+
+::: lean def:hht-conjugate
 :::
 
 Demek ki $k \ge 1$ için $\cos 2 \pi k x$'in eşleniği $\sin 2 \pi k x$'tir ve bir sabitin eşleniği $0$'dır. $f$, $c_0(f) = 0$ olan ve $1$ periyoduyla sürdürülen bir trigonometrik polinomsa $\tilde f$, @exr:hht-sine alıştırmasındaki anlamda $Hf$'dir. @exr:hht-cotangent, $\cot \pi x$ çekirdeğini verir.

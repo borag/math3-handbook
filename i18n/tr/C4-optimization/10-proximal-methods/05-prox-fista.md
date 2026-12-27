@@ -1,7 +1,7 @@
 ---
 title: FISTA
 source: content/C4-optimization/10-proximal-methods/05-prox-fista.md
-source_hash: "8ec410ac"
+source_hash: "e2c2f57d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ x_{k+1} = \operatorname{prox}_{g/L} \Big( y_k - \frac1L \nabla f(y_k) \Big) ,
 
 Ad, İngilizcedeki “fast iterative shrinkage-thresholding algorithm” (hızlı yinelemeli büzme-eşikleme algoritması) ifadesinden gelir. $g = 0$ olduğunda yöntem @eq:nest-agd yöntemine dönüşür. Lasso için ilk satır, @eq:prox-ista adımının $y_k$ noktasında atılmasıdır. Bu yüzden FISTA'nın bir adımı, ISTA'nın bir adımıyla aynı sayıda $A$ ve $A^{\mathsf T}$ çarpımına mal olur; buna momentum için $O(n)$ işlem eklenir.
 
-::: theorem thm:prox-fista-rate (FISTA'nın hızı)
+::: theorem thm:prox-fista-rate (FISTA'nın hızı) {lean="none: Mathlib has no convergence rates for accelerated methods"}
 $f$ dışbükey ve L-pürüzsüz olsun, $g$ has, dışbükey ve kapalı olsun ve $x^*$, $F = f + g$ fonksiyonunu minimize etsin. O zaman @eq:prox-fista yinelemeleri, $k \ge 1$ için şunu sağlar:
 $$ F(x_k) - F^* \le \frac{2L \lVert x_0 - x^* \rVert^2}{(k + 1)^2} . $$ {#eq:prox-fista-rate}
 :::
@@ -30,7 +30,7 @@ $g = 0$ bu sınıfta olduğundan, @thm:nest-lower-convex alt sınırı gereğinc
 
 Nesterov yöntemi gibi FISTA da bir iniş yöntemi değildir: $F(x_k)$ değerleri yükselebilir. Uyarlamalı yeniden başlatma (@alg:nest-restart), değerin yükseldiği her adımda momentumu bırakır.
 
-::: algorithm alg:prox-fista (Uyarlamalı yeniden başlatmalı FISTA)
+::: algorithm alg:prox-fista (Uyarlamalı yeniden başlatmalı FISTA) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Girdi: $f$ ve gradyanı, $\operatorname{prox}_{\lambda g}$ operatörü, $L$ sabiti, bir $x_0$ başlangıç noktası ve bir $n$ adım sayısı.
 1. $x = y = x_0$ ve $t = 1$ olsun
 2. $k = 0, 1, \dots, n - 1$ için:

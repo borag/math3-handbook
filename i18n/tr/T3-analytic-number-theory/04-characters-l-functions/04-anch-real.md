@@ -1,12 +1,12 @@
 ---
 title: "Gerçek karakterler"
 source: content/T3-analytic-number-theory/04-characters-l-functions/04-anch-real.md
-source_hash: "7b5bfd28"
+source_hash: "bebf9813"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Değerleri $0$, $1$ ve $-1$ olan bir karaktere **gerçek karakter** (real character) denir. $2$'den farklı her $p$ asalı için $\big( \frac np \big)$ Legendre sembolü bunlardan biridir. Gerçek karakterler Bölüm 5 ve 8'de zor durumdur. Bu yüzden hepsini listeliyoruz.
+Değerlerinin hepsi $0$, $1$ ve $-1$ arasından olan bir karaktere **gerçek karakter** (real character) denir. $2$'den farklı her $p$ asalı için $\big( \frac np \big)$ Legendre sembolü bunlardan biridir. Gerçek karakterler Bölüm 5 ve 8'de zor durumdur. Bu yüzden hepsini listeliyoruz.
 
 ## Yapı taşları
 

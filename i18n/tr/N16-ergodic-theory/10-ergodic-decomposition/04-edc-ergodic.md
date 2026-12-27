@@ -1,7 +1,7 @@
 ---
 title: "Ergodik ayrışım"
 source: content/N16-ergodic-theory/10-ergodic-decomposition/04-edc-ergodic.md
-source_hash: "af84c144"
+source_hash: "82a4e843"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Bütün $f \in D$ için sıfır ölçülü bir tek küme yeter. Demek ki $T_* \m
 Sistem ergodik ise hemen hemen her $x$ için $\mu_x = \mu$'dür.
 
 ::: example ex:edc-third ($\frac13$ kadar dönme)
-Çember üzerinde $T x = x + \frac13$ olsun. Bir $A$ kümesi, $x$ ile birlikte $x + \frac13$ ve $x + \frac23$'ü de içeriyorsa değişmezdir. Demek ki $\mathbb{E}[f \mid \mathcal{I}](x)$, $f$'nin bu üç nokta üzerindeki ortalamasıdır ve
+Çember üzerinde $T x = x + \frac13$ olsun. Bir $A$ kümesi, ancak ve ancak $x$ ile birlikte $x + \frac13$ ve $x + \frac23$'ü de içeriyorsa değişmezdir. Demek ki $\mathbb{E}[f \mid \mathcal{I}](x)$, $f$'nin bu üç nokta üzerindeki ortalamasıdır ve
 $$ \mu_x = \tfrac13 \big( \delta_x + \delta_{x + 1/3} + \delta_{x + 2/3} \big) . $$
 $T$, üç noktası üzerinde bir döngüdür ve bu ergodiktir. Her $x \in [0, \frac13)$ için bir parça vardır.
 :::
@@ -46,7 +46,7 @@ ve öbür yerlerinde sıfırlar olsun. Blokların durağan dağılımları $(\fr
 :::
 
 ::: pitfall pit:edc-mean (Birçok çalıştırma üzerinden ortalama)
-Birden çok ergodik parçası olan bir sistemi birçok kez başlatın ve $f$'nin bütün çalıştırmalar üzerinden ortalamasını alın. Sonuç $\int f \, d\mu$'ye yakındır. Uzun bir tek çalıştırma ise başlangıcının parçası için $\int f \, d\mu_x$'i verir. İki sayı, ancak hemen hemen bütün parçalar üzerindeki integraller eşitse uyuşur.
+Birden çok ergodik parçası olan bir sistemi birçok kez başlatın ve $f$'nin bütün çalıştırmalar üzerinden ortalamasını alın. Sonuç $\int f \, d\mu$'ye yakındır. Uzun bir tek çalıştırma ise başlangıcının parçası için $\int f \, d\mu_x$'i verir. İki sayının hemen hemen her başlangıç için uyuşması, ancak hemen hemen bütün parçalar üzerindeki integraller eşitse olur.
 :::
 
 ::: check chk:edc-ergodic

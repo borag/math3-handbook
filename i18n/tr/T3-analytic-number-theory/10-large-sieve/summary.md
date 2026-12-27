@@ -1,12 +1,12 @@
 ---
 title: "Özet"
 source: content/T3-analytic-number-theory/10-large-sieve/summary.md
-source_hash: "db3ead6c"
+source_hash: "822d92f1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-- Büyük elek eşitsizliği, uzaklığı $\delta$ olan noktalar için $\sum_r |S(\alpha_r)|^2$'yi $(N + \frac1\delta) \sum |a_n|^2$ ile sınırlar (@thm:anls-additive). Paydaları en çok $Q$ olan bütün kesirler için sabit $N + Q^2$'dir (@cor:anls-farey).
+- Büyük elek eşitsizliği, aralarındaki uzaklıklar en az $\delta$ olan noktalar için $\sum_r |S(\alpha_r)|^2$'yi $(N + \frac1\delta) \sum |a_n|^2$ ile sınırlar (@thm:anls-additive). Paydaları en çok $Q$ olan bütün kesirler için sabit $N + Q^2$'dir (@cor:anls-farey).
 - Bir matris için bir sınır, devriği için de bir sınırdır (@lem:anls-duality). İspat bunu ve genelleştirilmiş Hilbert eşitsizliğini kullanır (@thm:anls-hilbert).
 - $p$ modülünde $\nu(p)$ sınıfa hiç uğramayan bir kümenin kesirlerdeki toplamları büyüktür. Bu; eleği (@thm:anls-sieve), bir aralıktaki ya da bir sınıftaki asallar için 2 çarpanını (@thm:anls-brun-titchmarsh) ve ikiz asallar için Brun'un mertebesini (@cor:anls-twin) verir.
 - Gauss toplamları eşitsizliği ilkel karakterlere taşır (@thm:anls-multiplicative). $mn \le u$ üzerinden bir maksimumun bedeli tek bir logaritmadır (@thm:anls-bilinear).

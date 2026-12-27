@@ -1,7 +1,7 @@
 ---
 title: "Permütasyon karakterleri"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/04-indr-permutation.md
-source_hash: "eb9b3804"
+source_hash: "51cd793c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $G$ sonlu bir $X$ kümesi üzerinde etki etsin. @def:rgal-permutation tanımınd
 ::: definition def:indr-permutation-character (Permütasyon karakteri)
 $G$ sonlu bir $X$ kümesi üzerinde etki etsin. $\mathbb{C}X$'in $\pi$ karakterine etkinin **permütasyon karakteri** (permutation character) denir; şöyledir:
 $$ \pi(g) = |\{x \in X : gx = x\}|. $$
+:::
+
+::: lean def:indr-permutation-character
 :::
 
 Etki geçişli, $x_0 \in X$ ve $H$, $x_0$'ın sabitleyeni olsun. $gH \mapsto gx_0$ dönüşümü birebir örten bir $G/H \to X$ dönüşümüdür ve $G$'nin etkisiyle değişmelidir. @prop:indr-induced-perm gereğince
@@ -27,8 +30,14 @@ $G$ grubu $X \times X$ üzerinde $g(x, y) = (gx, gy)$ ile etki eder. $G$, $X$ ü
 $G$ sonlu bir $X$ kümesi üzerinde geçişli olarak etki etsin. $G$'nin $X \times X$ üzerindeki yörüngelerinin sayısına **geçişli etkinin rankı** (rank of a transitive action) denir.
 :::
 
+::: lean def:indr-rank
+:::
+
 ::: definition def:indr-doubly-transitive (İki kat geçişli etki)
 $G$, $|X| \ge 2$ olan sonlu bir $X$ kümesi üzerinde etki etsin. Farklı noktalardan oluşan herhangi iki $(x, y)$ ve $(x', y')$ ikilisi için $gx = x'$ ve $gy = y'$ olan bir $g \in G$ varsa etkiye **iki kat geçişli etki** (doubly transitive action) ya da $2$-geçişli etki denir.
+:::
+
+::: lean def:indr-doubly-transitive
 :::
 
 İki kat geçişli bir etki geçişlidir. Rankı $2$'dir: $X \times X$ üzerindeki yörüngeler, köşegen ile farklı noktalardan oluşan ikililerin kümesidir. Tersine, rankı $2$ olan geçişli bir etki iki kat geçişlidir.
@@ -43,6 +52,9 @@ $$ \langle \pi, \pi \rangle = \frac{1}{|G|}\sum_{g \in G}\pi(g)^2 $$
 sayısı, $G$'nin $X \times X$ üzerindeki yörüngelerinin sayısıdır. İkinci iddia için $\pi = \operatorname{Ind}_H^G 1$ ile karşılıklılığı kullanın:
 $$ \langle \pi, \pi \rangle_G = \langle 1, \operatorname{Res}\pi \rangle_H = \frac{1}{|H|}\sum_{h \in H}\pi(h). $$
 $H$ için Burnside lemması gereğince bu, $H$'nin $X$ üzerindeki yörüngelerinin sayısıdır.
+:::
+
+::: lean prop:indr-rank
 :::
 
 ::: theorem thm:indr-doubly-transitive (İki kat geçişli etkiler) {lean="none: the proof needs that a permutation character of rank 2 is 1 plus an irreducible character, which rests on the decomposition into irreducible characters and is left to a later pass"}

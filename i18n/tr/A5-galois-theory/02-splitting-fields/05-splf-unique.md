@@ -1,7 +1,7 @@
 ---
 title: Parçalanma cisimlerinin tekliği
 source: content/A5-galois-theory/02-splitting-fields/05-splf-unique.md
-source_hash: "7c14287e"
+source_hash: "30dcaacb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,12 +32,18 @@ $$ r \cdot \frac{[L : K]}{d} \le d \cdot \frac{[L : K]}{d} = [L : K] . $$
 $f^\sigma$'nın kökleri farklıysa çarpanı $p^\sigma$'nın kökleri de farklıdır. O zaman $r = d$ olur, yukarıdaki her sayım bir eşitliktir ve sayı $[L : K]$ olur.
 :::
 
+::: lean thm:splf-uniqueness
+:::
+
 ::: corollary cor:splf-unique-over-k (Aynı cisim üzerindeki parçalanma cisimleri)
 $f \in K[x]$ polinomunun $K$ üzerindeki herhangi iki parçalanma cismi $L_1$ ve $L_2$, $K$'nin her elemanını sabit bırakan bir izomorfizmayla izomorftur.
 :::
 
 ::: proof
 $K' = K$ ve $\sigma$ birim dönüşüm alarak @thm:splf-uniqueness uygulanır; bu durumda $f^\sigma = f$ olur.
+:::
+
+::: lean cor:splf-unique-over-k
 :::
 
 Böylece, iki kopya arasındaki izomorfizmanın tek olmadığını aklımızda tutmak koşuluyla, $f$'nin $K$ üzerindeki parçalanma cisminden söz edebiliriz. $\mathbb{Q}$ üzerindeki $f$ için $\mathbb{C}$ içindeki kopyayı alırız.

@@ -1,7 +1,7 @@
 ---
 title: "Yükseltme ölçütü"
 source: content/G5-algebraic-topology/04-covering-spaces/03-covr-criterion.md
-source_hash: "9ebee2fa"
+source_hash: "dfcc009c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ $\exp \colon \mathbb{C} \to \mathbb{C} \setminus \{ 0 \}$ dönüşümü bir ört
 
 Üçüncü uygulama, @prop:svk-surfaces gereğince $\pi_1(\mathbb{R}P^2)$'nin mertebesinin $2$ olmasını kullanır.
 
-::: proposition prop:covr-rp2-circle (Projektif düzlemden çembere dönüşümler)
+::: proposition prop:covr-rp2-circle (Projektif düzlemden çembere dönüşümler) {lean="none: the proof needs the fundamental group of the projective plane, which this library has not stated yet"}
 Her $f \colon \mathbb{R}P^2 \to S^1$ dönüşümü sıfıra homotoptur.
 :::
 
@@ -64,7 +64,7 @@ $\mathbb{R}P^2$ uzayı $S^2$'nin görüntüsü olduğundan yol bağlantılıdır
 
 $p_2 \circ \varphi = p_1$ olan bir $\varphi \colon \tilde{X}_1 \to \tilde{X}_2$ homeomorfizması varsa $p_1 \colon \tilde{X}_1 \to X$ ve $p_2 \colon \tilde{X}_2 \to X$ örtü uzayları izomorftur. $z \mapsto z^2$ dönüşümü ile @ex:covr-sphere-projective içindeki $S^1 \to \mathbb{R}P^1$ dönüşümü, bir $\mathbb{R}P^1 \cong S^1$ homeomorfizmasıyla izomorftur.
 
-::: proposition prop:covr-isomorphic (İki örtü uzayı ne zaman izomorftur)
+::: proposition prop:covr-isomorphic (İki örtü uzayı ne zaman izomorftur) {lean="none: this library has not stated it yet"}
 $X$ yol bağlantılı ve yerel yol bağlantılı olsun; $p_1 \colon (\tilde{X}_1, \tilde{x}_1) \to (X, x_0)$ ve $p_2 \colon (\tilde{X}_2, \tilde{x}_2) \to (X, x_0)$, $\tilde{X}_1$ ve $\tilde{X}_2$ yol bağlantılı olmak üzere örtü dönüşümleri olsun. $\varphi(\tilde{x}_1) = \tilde{x}_2$ olan bir $\varphi$ izomorfizması, ancak ve ancak şu eşitlik sağlanıyorsa vardır:
 $$ p_{1*} \pi_1(\tilde{X}_1, \tilde{x}_1) = p_{2*} \pi_1(\tilde{X}_2, \tilde{x}_2) . $$ {#eq:covr-same-subgroup}
 Taban noktaları olmadan, $\tilde{X}_1$ ile $\tilde{X}_2$ ancak ve ancak bu iki alt grup $\pi_1(X, x_0)$ içinde eşlenik ise izomorftur.

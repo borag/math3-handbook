@@ -1,7 +1,7 @@
 ---
 title: "Taban değişimi"
 source: content/G13-schemes/04-fibre-products/05-fpr-base-change.md
-source_hash: "7a0d5c9f"
+source_hash: "9678c616"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $X \times_S Y$ çarpımında iki çarpanın hakları eşittir. Sık sık onlara 
 
 ::: definition def:fpr-base-change (Taban değişimi)
 $X$ bir $S$-şeması ve $S' \to S$ bir morfizma olsun. $X$ için $S'$'ye **şemanın taban değişimi** (base change of a scheme), yapı morfizması ikinci izdüşüm olan $X_{S'} = X \times_S S'$ $S'$-şemasıdır. $S' = \operatorname{Spec} A$ için $X_A$ yazarız. Bir $u : X \to Y$ $S$-morfizması $u_{S'} = u \times \mathrm{id}_{S'} : X_{S'} \to Y_{S'}$ $S'$-morfizmasını verir.
+:::
+
+::: lean def:fpr-base-change
 :::
 
 $T$ bir $S'$-şeması olsun. Bir $T \to X_{S'}$ $S'$-morfizması, bir $T \to X$ $S$-morfizması ile $T \to S'$ yapı morfizmasının bir ikilisidir. Demek ki

@@ -1,7 +1,7 @@
 ---
 title: "Étalé uzayı"
 source: content/F6-category-theory/12-sheaves/05-shv-etale.md
-source_hash: "d0c00a06"
+source_hash: "ecc877e4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Bir $A$ kümesi için $P_A$ sabit ön demetinin saplarının hepsi $A$'dır ve $
 
 ::: definition def:shv-constant (Sabit ve yerel sabit demetler)
 $A$ bir küme olsun. $U$ üzerindeki kesitleri yerel sabit $U \to A$ fonksiyonları, yani $A$ üzerindeki ayrık topoloji için sürekli dönüşümler olan $X$ üzerindeki $\underline{A}$ demetine **sabit demet** (constant sheaf) denir. Bir $F$ demetine, her noktanın, $F$'nin $U$'nun açık alt kümelerine kısıtlaması bir sabit demete izomorf olacak biçimde bir $U$ açık komşuluğu varsa **yerel sabit demet** (locally constant sheaf) denir.
+:::
+
+::: lean def:shv-constant
 :::
 
 $A$ ayrık olduğunda $\underline{A} = C(-, A)$ olur, bu yüzden @prop:shv-continuous gereğince bir demettir. $U$'nun [[top-component|bileşenleri]] $U_1, \dots, U_n$ ise ve her biri açıksa, yerel sabit bir fonksiyon her bileşen üzerinde bir değer seçmektir ve $\underline{A}(U) \cong A^n$ olur. @fig:shv-etale içindeki resim, $\mathbb{R}$ üzerinde $\underline{\{0, 1\}}$'in étalé uzayını çizer.

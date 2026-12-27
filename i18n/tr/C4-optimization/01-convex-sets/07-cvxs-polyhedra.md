@@ -1,7 +1,7 @@
 ---
 title: Çokyüzlüler ve uç noktaları
 source: content/C4-optimization/01-convex-sets/07-cvxs-polyhedra.md
-source_hash: "224faa7b"
+source_hash: "c9fd151f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $C$ dışbükey olsun. Bir $x \in C$ noktası, $C$ içindeki hiçbir doğru par�
 
 Bir çokgenin uç noktaları köşeleridir, bir diskin uç noktaları da çemberinin noktalarıdır. Bir yarı düzlemin, bir doğrunun ve bir açık diskin uç noktası yoktur. Bir çokyüzlünün uç noktalarına köşe de denir. Bunları bulmak için, $x \in P$ noktasında $a_i^{\mathsf T} x = b_i$ ise $i$ kısıtına bu noktada aktif diyelim ve aktif kısıtların kümesi $I(x)$ olsun.
 
-::: proposition prop:cvxs-extreme-active (Bir çokyüzlünün uç noktaları)
+::: proposition prop:cvxs-extreme-active (Bir çokyüzlünün uç noktaları) {lean="none: the rank condition on the active constraints needs linear algebra on polyhedra that Mathlib does not have"}
 $P = \{ x \in \mathbb{R}^n : Ax \le b \}$ ve $x \in P$ olsun. O zaman $x$ ancak ve ancak $i \in I(x)$ olan $a_i$ satırları arasında $n$ tane doğrusal bağımsız satır varsa $P$'nin bir uç noktasıdır. Özel olarak $P$'nin en çok $\binom{m}{n}$ uç noktası vardır.
 :::
 
@@ -38,7 +38,7 @@ Sınır için: bir uç nokta, $n$ doğrusal bağımsız aktif satırın $n$ denk
 
 Demek ki bir çokyüzlünün uç noktaları bütün durumlar tek tek denenerek bulunabilir. $n$ satırlık her küme için $n$ denklemi çözün. Satırlar doğrusal bağımsızsa ve çözüm $m$ eşitsizliğin hepsini sağlıyorsa, çözüm bir köşedir.
 
-::: algorithm alg:cvxs-vertices (Aktif kümelerin tek tek denenmesiyle bir çokyüzlünün köşeleri)
+::: algorithm alg:cvxs-vertices (Aktif kümelerin tek tek denenmesiyle bir çokyüzlünün köşeleri) {lean="none: the routine enumerates vertices with floating point linear solves, and Mathlib has no specification for its output"}
 1. $V \leftarrow$ boş liste
 2. $A$'nın $n$ satırından oluşan her $J$ kümesi için:
 3. | $a_i$, $i \in J$ satırları doğrusal bağımsızsa:
@@ -51,7 +51,7 @@ Demek ki bir çokyüzlünün uç noktaları bütün durumlar tek tek denenerek b
 
 Bir çokyüzlünün hiç uç noktası olmayabilir. Yarı düzlem bir örnektir ve nedeni bir doğru içermesidir. Tek engel budur.
 
-::: proposition prop:cvxs-pointed (Doğru içermeyen çokyüzlülerin uç noktası vardır)
+::: proposition prop:cvxs-pointed (Doğru içermeyen çokyüzlülerin uç noktası vardır) {lean="none: the link between lines in a polyhedron and its vertices needs polyhedral theory that Mathlib does not have"}
 $P = \{ x : Ax \le b \}$ boş olmasın ve $P$'nin, $d \ne 0$ olmak üzere hiçbir $\{ x + t d : t \in \mathbb{R} \}$ doğrusunu içermediğini varsayın. O zaman $P$'nin bir uç noktası vardır.
 :::
 
@@ -63,7 +63,7 @@ $A$'nın sütunları doğrusal bağımsızsa, $Ad = 0$ yalnızca $d = 0$ için o
 
 ## Minkowski teoremi
 
-::: theorem thm:cvxs-minkowski (Minkowski teoremi)
+::: theorem thm:cvxs-minkowski (Minkowski teoremi) {lean="none: Mathlib has the Krein Milman theorem only with a closure, and not the exact finite dimensional form"}
 $\mathbb{R}^n$ içindeki her kompakt dışbükey $K$ kümesi, uç noktalarının dışbükey örtüsüdür.
 :::
 
@@ -77,7 +77,7 @@ $K$ dışbükey olduğundan $\operatorname{conv}(\operatorname{ext} K) \subseteq
 
 Teorem H. Minkowski'ye aittir [@minkowski1896]. Kompaktlık gereklidir: kapalı bir yarı düzlemin uç noktası yoktur, açık bir diskin de yoktur. @thm:cvxs-caratheodory ile birlikte teorem, $\mathbb{R}^n$ içindeki kompakt bir dışbükey kümenin her noktasının en çok $n + 1$ uç noktanın dışbükey bileşimi olduğunu söyler.
 
-::: proposition prop:cvxs-minkowski-weyl-bounded (Sınırlı kümeler için Minkowski ve Weyl)
+::: proposition prop:cvxs-minkowski-weyl-bounded (Sınırlı kümeler için Minkowski ve Weyl) {lean="none: Mathlib has no proof that a bounded polyhedron is the convex hull of finitely many points"}
 Sınırlı bir çokyüzlü bir politoptur ve bir politop sınırlı bir çokyüzlüdür.
 :::
 

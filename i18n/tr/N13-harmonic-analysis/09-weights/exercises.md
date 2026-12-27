@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N13-harmonic-analysis/09-weights/exercises.md
-source_hash: "3c7657df"
+source_hash: "82082b8f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -83,6 +83,9 @@ Bir $x$ dizisinin ayrık Hilbert dönüşümü $\frac1\pi \sum_{j \ne i} \frac{x
 
 ::: exercise exr:hwt-lean {level=2 lean=true}
 $n \ge 1$ ile $w_1, \dots, w_n > 0$ olsun. $w_i$'lerin ve $\frac{1}{w_i}$'lerin ortalamalarının çarpımının en az $1$ olduğunu ve ancak ve ancak bütün $w_i$'ler eşitse $1$ olduğunu Lean'de ispatlayın.
+:::
+
+::: lean exr:hwt-lean
 :::
 
 ## Konuşalım

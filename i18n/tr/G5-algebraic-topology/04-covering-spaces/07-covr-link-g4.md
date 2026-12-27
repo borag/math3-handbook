@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: dönme grubu"
 source: content/G5-algebraic-topology/04-covering-spaces/07-covr-link-g4.md
-source_hash: "0a476fc1"
+source_hash: "ccc9c658"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ G4, büzülemeyen bir dönme ilmeği bulur; aynı ilmek iki kez gidildiğinde is
 
 G4, birim kuaterniyonlardan $\rho(q)(v) = q v \bar{q}$ ile bir $\rho \colon S^3 \to SO(3)$ dönüşümü kurar (@thm:lgp-su2-so3). Bu, çekirdeği $\{ 1, -1 \}$ olan, $SO(3)$ üzerine bir homomorfizmadır ve $S^3 / \{ \pm 1 \} = \mathbb{R}P^3$'ten $SO(3)$ üzerine bir homeomorfizma indükler.
 
-::: proposition prop:covr-so3 (Dönme grubunun temel grubu)
+::: proposition prop:covr-so3 (Dönme grubunun temel grubu) {lean="none: the proof needs the cover of the rotation group by the sphere of dimension 3, which Mathlib does not have"}
 $\rho$ dönüşümü $2$ yapraklı bir örtü dönüşümüdür, $S^3$, $SO(3)$'ün evrensel örtüsüdür ve $\pi_1(SO(3)) \cong \mathbb{Z}/2$ olur. Aşikâr olmayan sınıf, bir $\mathbf{n}$ ekseni etrafındaki $R(\mathbf{n}, \theta)$, $0 \le \theta \le 2 \pi$ dönmelerinin $\gamma$ ilmeğinin sınıfıdır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Engeller ve merkezî yol
 source: content/C4-optimization/09-interior-point/03-ipm-barrier.md
-source_hash: "48e20777"
+source_hash: "62e2757d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Diğer $x$ için $\varphi(x) = +\infty$ alınır. $A$ matrisinin satırları $a_
 
 $s_i = b_i - a_i^{\mathsf T} x$ sayısı $i$ kısıtının aylaklığıdır. $x$ sınırdaki bir noktaya yaklaşırken bir aylaklık $0$'a gider ve $\varphi(x) \to +\infty$ olur.
 
-::: proposition prop:ipm-barrier-convex (Engel dışbükeydir)
+::: proposition prop:ipm-barrier-convex (Engel dışbükeydir) {lean="none: the Hessian formulas and the test for strict convexity need second derivatives in several variables, which Mathlib does not give in matrix form"}
 1. Her $g_i$ dışbükeyse $\varphi$, $D^\circ$ üzerinde dışbükeydir ve şu eşitlikler geçerlidir:
 $$ \nabla \varphi = \sum_{i=1}^m \frac{\nabla g_i}{-g_i} , \qquad \nabla^2 \varphi = \sum_{i=1}^m \frac{\nabla g_i \nabla g_i^{\mathsf T}}{g_i^2} + \sum_{i=1}^m \frac{\nabla^2 g_i}{-g_i} . $$
 2. Bir çokyüzlü için $\nabla^2 \varphi(x) = A^{\mathsf T} S^{-2} A$ olur, burada $S = \operatorname{diag}(s_1, \dots, s_m)$'dir. Ancak ve ancak $A$'nın rankı $n$ ise $\varphi$ kesin dışbükeydir.
@@ -46,7 +46,7 @@ Buna göre $x^*(1) = (3 - \sqrt5)/2 \approx 0.382$, $x^*(4) \approx 0.191$, $x^*
 $[0, 1]$ aralığının gri çizilen $\varphi(x) = -\log x - \log(1 - x)$ engeli ve $t = 1$, $4$ ve $16$ için $t x + \varphi(x)$ fonksiyonları. Noktalar minimum noktalarını, $x^*(t) \approx 0.382$, $0.191$ ve $0.0586$ değerlerini gösterir. Bunlar $t$ büyüdükçe $0$ çözümüne doğru ilerler.
 :::
 
-::: proposition prop:ipm-central-path-exists (Sınırlı bir çokyüzlünün merkezî yolu)
+::: proposition prop:ipm-central-path-exists (Sınırlı bir çokyüzlünün merkezî yolu) {lean="none: the existence of the minimizer needs a long argument on the growth of the barrier near the boundary"}
 $P = \{ x : Ax \le b \}$ sınırlı olsun ve $Ax < b$ olan bir nokta içersin. O zaman her $c \in \mathbb{R}^n$ ve $t > 0$ için $t \langle c, x \rangle + \varphi(x)$ fonksiyonunun tek bir minimum noktası vardır. Dolayısıyla “$P$ üzerinde $\langle c, x \rangle$'i minimize edin” probleminin merkezî yolu vardır, analitik merkez de vardır.
 :::
 
@@ -82,7 +82,7 @@ $(x^*(t), \lambda^*(t))$ çifti, KKT koşullarını (@eq:kkt-conditions) sağlar
 
 $m/t$ sınırı yöntemi önerir: bir $t$ için merkezleyin, $t$'yi bir çarpanla artırın ve son noktadan başlayarak yeniden merkezleyin.
 
-::: algorithm alg:ipm-barrier (Engel yöntemi)
+::: algorithm alg:ipm-barrier (Engel yöntemi) {lean="none: the routine works with floating point numbers and a tolerance, and Mathlib has no specification for its output"}
 Girdi: kesin olurlu bir $x$, ilk parametre $t_0 > 0$, bir $\kappa > 1$ çarpanı ve bir $\varepsilon > 0$ toleransı.
 1. $t = t_0$ olsun
 2. tekrarlayın:
@@ -105,7 +105,7 @@ t *= kappa
 
 Merkezleme, @def:qnwt-decrement tanımındaki Newton azalmasıyla $\frac12 \lambda(x)^2 \le 10^{-5}$ olduğunda durur. Sönümlü Newton yöntemi $D^\circ$ kümesinden hiç çıkmaz, çünkü dışarıda $\varphi = +\infty$'dir ve geri izleme, kümeden çıkacak her adımı kısaltır.
 
-::: corollary cor:ipm-barrier-count (Merkezleme adımlarının sayısı)
+::: corollary cor:ipm-barrier-count (Merkezleme adımlarının sayısı) {lean="none: the claim is about runs of the barrier method, which has no Lean version in Mathlib"}
 @alg:ipm-barrier algoritmasının her merkezlemesi kesin olsun ve $m / (t_0 \varepsilon) \ge 1$ olsun. O zaman yöntem $k + 1$ merkezleme adımından sonra durur. Burada $k$, $m/(t_0 \kappa^k) < \varepsilon$ koşulunu sağlayan en küçük tam sayıdır, yani $k = \lfloor \log(m/(t_0 \varepsilon)) / \log \kappa \rfloor + 1$. Döndürdüğü noktada $f(x) - p^* < \varepsilon$ olur.
 :::
 

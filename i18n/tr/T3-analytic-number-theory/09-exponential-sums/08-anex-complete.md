@@ -1,7 +1,7 @@
 ---
 title: "Tam toplamlar"
 source: content/T3-analytic-number-theory/09-exponential-sums/08-anex-complete.md
-source_hash: "158312f4"
+source_hash: "4431acf7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ $$ \Big|\sum_{n \in I} g(n) \Big| \le \frac Nq \, |\hat g(0)| + (1 + \log q) \ma
 :::
 
 ::: proof
-$g(n) = \frac1q \sum_{h \bmod q} \hat g(h) e(-\frac{hn}{q})$'dir. $n \in I$ üzerinden toplayın. $h = 0$ sınıfı ilk terimi verir. $1 \le |h| \le \frac q2$ için $e(-\frac{hn}{q})$'nun $n \in I$ üzerinden toplamı, @lem:anex-geometric gereğince en çok $\frac{q}{2|h|}$'dir. Demek ki öbür sınıflar en çok $\max |\hat g(h)| \cdot \sum_{1 \le h \le q/2} \frac1h$ verir ve bu toplam en çok $1 + \log q$'dur.
+$g(n) = \frac1q \sum_{h \bmod q} \hat g(h) e(-\frac{hn}{q})$'dir. $n \in I$ üzerinden toplayın. $h = 0$ sınıfı ilk terimi verir. $1 \le |h| \le \frac q2$ için $e(-\frac{hn}{q})$'nun $n \in I$ üzerinden toplamı, @lem:anex-geometric gereğince mutlak değerce en çok $\frac{q}{2|h|}$'dir. Demek ki öbür sınıflar en çok $\max |\hat g(h)| \cdot \sum_{1 \le h \le q/2} \frac1h$ verir ve bu toplam en çok $1 + \log q$'dur.
 :::
 
 ::: example ex:anex-inverses (Küçük sayıların tersleri)

@@ -1,7 +1,7 @@
 ---
 title: Fitting idealleri
 source: content/A6-modules/08-tensor-algebras/05-talg-fitting.md
-source_hash: "ad9a3c0a"
+source_hash: "d540cea8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $R$ üzerinde bir $B$ matrisi için $I_r(B)$, $r \times r$ minörlerinin üretti
 ::: definition def:talg-fitting-ideal (Fitting idealleri)
 $M$ modülü $m_1, \dots, m_n$ ile üretilsin ve bağıntıların modülü $K$ olsun. $0 \leq j < n$ için **Fitting ideali** (Fitting ideal) $\operatorname{Fitt}_j(M)$, sütunları $K$ içinde olan bütün $n \times p$ matrislerin, bütün $p$ değerleri için, $(n - j) \times (n - j)$ minörlerinin ürettiği idealdir. $j \geq n$ için $\operatorname{Fitt}_j(M) = R$ alın. Böylece şu kapsamalar vardır:
 $$ \operatorname{Fitt}_0(M) \subseteq \operatorname{Fitt}_1(M) \subseteq \operatorname{Fitt}_2(M) \subseteq \dots \subseteq R . $$
+:::
+
+::: lean def:talg-fitting-ideal
 :::
 
 Uygulamada, sütunları $K$'yi üreten bir $A$ sunum matrisi kullanırız (@def:modh-presentation).

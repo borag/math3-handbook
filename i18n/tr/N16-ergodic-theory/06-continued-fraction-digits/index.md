@@ -1,12 +1,12 @@
 ---
 title: "Sürekli kesirler ve Gauss dönüşümü"
 source: content/N16-ergodic-theory/06-continued-fraction-digits/index.md
-source_hash: "8eefce57"
+source_hash: "fa437258"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-$\pi$ sayısı, $3$ artı payı $1$ olan bir kesirdir. Bunun paydası $7$ artı böyle bir kesir, bir sonraki de $15$ artı böyle bir kesirdir. Bu, $1, 292, 1, 1, 1, 2, 1, 3, \dots$ doğal sayılarıyla sürer. Bunların ilk $1000$ tanesi arasında $1$ sayısının oranı $0.413$, $2$ sayısının oranı $0.178$'dir. @fig:gkm-opening, oranları Gauss'un bulduğu bir yasayla karşılaştırır. Bu yasa nereden gelir ve hangi sayılar ona uyar?
+$\pi$ sayısı, $3$ artı payı $1$ olan bir kesirdir. Bunun paydası $7$ artı böyle bir kesir, bir sonraki de $15$ artı böyle bir kesirdir. Bu, $1, 292, 1, 1, 1, 2, 1, 3, \dots$ doğal sayılarıyla sürer. Bütün bu sayıların, $7$'den başlayarak, ilk $1000$ tanesi arasında $1$ sayısının oranı $0.413$, $2$ sayısının oranı $0.178$'dir. @fig:gkm-opening, oranları Gauss'un bulduğu bir yasayla karşılaştırır. Bu yasa nereden gelir ve hangi sayılar ona uyar?
 
 ::: figure fig:gkm-opening {fig=n16-gkm-opening width=0.8}
 Çubuklar: $\pi$'nin sürekli kesrinin $3$'ten sonraki ilk $1000$ basamağı arasında $1$'den $10$'a kadar olan basamakların oranları. Noktalar: Gauss yasası.

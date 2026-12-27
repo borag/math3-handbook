@@ -1,7 +1,7 @@
 ---
 title: "Funktör olarak şemalar"
 source: content/G13-schemes/12-functor-of-points/02-fop-yoneda.md
-source_hash: "a2347d06"
+source_hash: "5cbac9bd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir $S$ taban şemasını sabit tutalım. Bu kısımdaki bütün şemalar $S$-ş
 Bir $X$ $S$-şemasının **noktalar funktörü** (functor of points), $S$-şemalarından kümelere giden ve şu eşitlikle verilen $h_X$ kontravaryant funktörüdür:
 $$ h_X(T) = X(T) = \operatorname{Hom}_S(T, X) . $$ {#eq:fop-points}
 Bu funktör bir $g : T' \to T$ $S$-morfizmasını $X(T) \to X(T')$, $s \mapsto s \circ g$ dönüşümüne gönderir.
+:::
+
+::: lean def:fop-points
 :::
 
 $k$ bir halka olmak üzere $S = \operatorname{Spec} k$ için, $A$ $k$-cebirlerinde $X(A) = X(\operatorname{Spec} A)$ değerlerini de kullanırız. Bir $A \to B$ homomorfizması bir $\operatorname{Spec} B \to \operatorname{Spec} A$ morfizması, dolayısıyla bir $X(A) \to X(B)$ dönüşümü verir. Demek ki funktör halkalar üzerinde kovaryanttır. Bütün bölümde tek bir anlaşma geçerlidir: şemalar üzerindeki funktörler kontravaryant, halkalar üzerindeki funktörler kovaryanttır ve aynı $X$ için bunlar yalnızca $\operatorname{Spec}$ ile farklıdır.

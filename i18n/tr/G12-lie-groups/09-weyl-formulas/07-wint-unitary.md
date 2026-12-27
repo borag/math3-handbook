@@ -1,7 +1,7 @@
 ---
 title: "Üniter grup"
 source: content/G12-lie-groups/09-weyl-formulas/07-wint-unitary.md
-source_hash: "8c84b023"
+source_hash: "b0368f2b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ Yeniden kısıtlarız: $U(n - 2)$'ye ve böyle sürdürerek, bütün indirgeneme
 
 ::: definition def:wint-gelfand-tsetlin (Desen)
 Üst satırı $\lambda = (\lambda_1, \dots, \lambda_n)$ olan bir **Gelfand-Tsetlin deseni** (Gelfand-Tsetlin pattern), tam sayılardan oluşan, satırlarının uzunlukları $n, n - 1, \dots, 1$ ve ilk satırı $\lambda$ olan, komşu herhangi iki satırı @eq:wint-interlace koşulunu sağlayan bir üçgendir.
+:::
+
+::: lean def:wint-gelfand-tsetlin
 :::
 
 Demek ki $V(\lambda)$'nın boyutu, üst satırı $\lambda$ olan desenlerin sayısıdır. @eq:wint-branch-weight gereğince satırları $r_n = \lambda, r_{n-1}, \dots, r_1$ olan desen, ağırlığı $\mu$ olan bir vektöre aittir; burada

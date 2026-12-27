@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N13-harmonic-analysis/06-multipliers/exercises.md
-source_hash: "d90c8632"
+source_hash: "3026d19e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -90,6 +90,9 @@ $1 < p < \infty$ olsun ve $m \in \mathcal{M}_p(\mathbb{R}^n \times \mathbb{R}^l)
 
 ::: exercise exr:hml-lean {level=2 lean=true}
 Mathlib'de Schwartz fonksiyonları üzerindeki $T_g$ operatörü `SchwartzMap.fourierMultiplierCLM` olarak vardır. Yavaş artan iki sembol için $T_g T_h = T_{gh}$ olduğunu ve $T_g$ ile $T_h$'nin birbiriyle değişmeli olduğunu Lean'de ispatlayın.
+:::
+
+::: lean exr:hml-lean
 :::
 
 ## Konuşalım

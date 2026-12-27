@@ -1,7 +1,7 @@
 ---
 title: "Mayer-Vietoris dizisi"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/05-exc-mayer-vietoris.md
-source_hash: "7672becb"
+source_hash: "c4da20f2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Kısım 7.1, $S^2$'nin bir çevrimini, her kalotta bir tane olmak üzere iki par
 
 ## Dizi
 
-::: theorem thm:exc-mayer-vietoris (Mayer-Vietoris dizisi)
+::: theorem thm:exc-mayer-vietoris (Mayer-Vietoris dizisi) {lean="none: the proof needs barycentric subdivision, which Mathlib does not have"}
 1. $A, B \subseteq X$, içleri $X$'i örten alt uzaylar olsun. $i \colon A \cap B \to A$, $j \colon A \cap B \to B$, $k \colon A \to X$ ve $l \colon B \to X$ içerme dönüşümleri olsun. Öyle $\partial \colon H_n(X) \to H_{n-1}(A \cap B)$ homomorfizmaları vardır ki
 $$ \cdots \to H_n(A \cap B) \xrightarrow{\Phi} H_n(A) \oplus H_n(B) \xrightarrow{\Psi} H_n(X) \xrightarrow{\partial} H_{n-1}(A \cap B) \to \cdots \to H_0(X) \to 0 $$
 dizisi, $\Phi(x) = (i_* x, -j_* x)$ ve $\Psi(y, z) = k_* y + l_* z$ ile tamdır. $A \cap B$ boş değilse aynısı indirgenmiş homoloji için geçerlidir.

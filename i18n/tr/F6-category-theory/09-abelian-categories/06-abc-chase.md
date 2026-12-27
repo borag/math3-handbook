@@ -1,7 +1,7 @@
 ---
 title: "Diyagram takipleri"
 source: content/F6-category-theory/09-abelian-categories/06-abc-chase.md
-source_hash: "8985ec66"
+source_hash: "6c2ba419"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -91,6 +91,9 @@ Paket, sonlu gruplar üzerinde $\delta$'yı her kaldırmayı deneyerek hesaplar.
 4. | $e$, $x$'in $A' / \operatorname{im} a$'daki sınıfı olsun
 5. | $d$ yok değilse ve $d \ne e$ ise başarısız olun; değilse $d = e$ alın
 6. $d$'yi döndürün
+:::
+
+::: lean alg:abc-snake
 :::
 
 Adım 3 $A'$'de arama yapar, dolayısıyla maliyet $O(|B| \, |A'|)$ değer hesabıdır, adım 4'teki her sınıf için de $O(|\operatorname{im} a|)$ toplama eklenir. Başarısız olmayan bir çalıştırma, $\delta(z)$'nin kaldırmaya bağlı olmadığını kontrol eder. Döngünün gövdesi şudur.

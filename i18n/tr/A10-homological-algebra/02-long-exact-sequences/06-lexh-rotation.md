@@ -1,7 +1,7 @@
 ---
 title: "Üçgeni döndürmek"
 source: content/A10-homological-algebra/02-long-exact-sequences/06-lexh-rotation.md
-source_hash: "01671bdc"
+source_hash: "a7a5aacb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ d(b', a, b) = (-db',\ -da,\ b' + fa + db) . $$
 Demek ki $\rho d = -d\rho$'dur ve $\rho$, $A[1]$'e giden bir morfizmadır. $\sigma$ için $d\sigma(a) = (dfa,\ -da,\ -fa + fa) = (fda,\ -da,\ 0) = \sigma(-da)$ hesaplarız, dolayısıyla $\sigma$, $A[1]$'den çıkan bir morfizmadır. $\rho\sigma = 1$'dir. $h(b', a, b) = (b, 0, 0)$ alın. O zaman
 $$ \begin{aligned} (dh + hd)(b', a, b) &= (-db,\ 0,\ b) + (b' + fa + db,\ 0,\ 0) \\ &= (b' + fa,\ 0,\ b) = (1 - \sigma\rho)(b', a, b) . \end{aligned} $$
 olur. $\operatorname{cone}(f) \to \operatorname{cone}(\iota)$ morfizması $(a, b) \mapsto (0, a, b)$'dir ve $\rho$ bunu $a$'ya gönderir. $\operatorname{cone}(\iota) \to B[1]$ morfizması $(b', a, b) \mapsto b'$'dür ve $\sigma(a)$'yı $-fa$'ya gönderir.
+:::
+
+::: lean thm:lexh-rotation
 :::
 
 Eksi işareti zorunludur: diferansiyeldeki $b'$ terimi $fa$'yı götürmelidir. @fig:lexh-rotation üç döndürmeyi gösterir.
@@ -56,6 +59,9 @@ $$ \bigl(-d_A u - (-1)^n u d_X,\ fu + d_B v - (-1)^n v d_X\bigr) = (-d(u),\ f_*u
 İkinci dizi için $\pi$ ve $\iota$ ile bileşke alın. Komplekslerin şu dizisi
 $$ 0 \to \operatorname{Hom}^\bullet(A[1], X) \to \operatorname{Hom}^\bullet(\operatorname{cone}(f), X) \to \operatorname{Hom}^\bullet(B, X) \to 0 $$
 her derecede tamdır, çünkü $\operatorname{cone}(f)^i = A^{i+1} \oplus B^i$'dir. Uzun tam dizisi $[B, X[n]] \to [A[1], X[n+1]] = [A, X[n]]$ bağlantı morfizmasını içerir. Derecesi $n$ olan bir $v\colon B \to X$ koçevrimi $(0, v)$'ye kaldırılır ve onun diferansiyelinin $A[1]$ üzerindeki bileşeni $-(-1)^n vf$'dir. Demek ki bu morfizma $v \mapsto (-1)^{n+1} vf$'dir.
+:::
+
+::: lean cor:lexh-hom-sequence
 :::
 
 @eq:lexh-hom-into dizisinin $n = 0$ durumunun doğrudan bir anlamı vardır: bir $v\colon B \to X$ morfizması ancak ve ancak $vf$, $0$'a homotop ise $\operatorname{cone}(f)$'ye genişler. Genişletmeler, $vf = ds + sd$ olan $(s, v)$ ikilileridir.

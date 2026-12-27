@@ -1,7 +1,7 @@
 ---
 title: "Sabit noktalar ve Euler karakteristiği"
 source: content/G5-algebraic-topology/12-lefschetz/06-lef-euler.md
-source_hash: "efc7990d"
+source_hash: "c7c31e81"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Birim dönüşüme homotop olan bir dönüşüm için Lefschetz sayısı Euler k
 
 Sonlu bir simpleksel kompleksin bir $X$ retraktı için $\chi(X) = \sum_k (-1)^k b_k(X)$ alın. $X$ sonlu bir CW kompleksi olduğunda bu, @eq:cell-euler-betti gereğince, @def:cell-euler tanımındaki Euler karakteristiğidir.
 
-::: theorem thm:lef-euler (Birim dönüşüme homotop dönüşümler)
+::: theorem thm:lef-euler (Birim dönüşüme homotop dönüşümler) {lean="none: the proof needs the Lefschetz fixed point theorem, which Mathlib does not have"}
 $X$, sonlu bir simpleksel kompleksin bir retraktı ve $f \colon X \to X$ birim dönüşüme homotop olsun. $\chi(X) \neq 0$ ise $f$'nin bir sabit noktası vardır. Özel olarak, kapalı bir $M$ manifoldunun birim dönüşüme homotop, sabit noktasız bir dönüşümü varsa $\chi(M) = 0$'dır.
 :::
 
@@ -26,7 +26,7 @@ Simit için $\chi = 0$'dır ve Kısım 12.1'in ötelemeleri her noktayı yerinde
 
 Bir $X$ uzayı üzerindeki bir akış, $\varphi_t(x)$ biçiminde yazılan ve $\varphi_0 = \mathrm{id}$ ve $\varphi_{s + t} = \varphi_s \circ \varphi_t$'yi sağlayan bir $\varphi \colon X \times \mathbb{R} \to X$ dönüşümüdür. Bütün $t$'ler için $\varphi_t(x) = x$ ise $x$ noktası durağandır. Kompakt bir manifold üzerindeki otonom bir diferansiyel denklemin çözümleri bir akış verir ve onun durağan noktaları alanın sıfırlarıdır.
 
-::: corollary cor:lef-flow (Akışlar ve Euler karakteristiği)
+::: corollary cor:lef-flow (Akışlar ve Euler karakteristiği) {lean="none: the proof needs the Lefschetz fixed point theorem, which Mathlib does not have"}
 $X$, sonlu bir simpleksel kompleksin, $\chi(X) \neq 0$ olan bir retraktı olsun. O zaman $X$ üzerindeki her akışın bir durağan noktası vardır.
 :::
 
@@ -44,7 +44,7 @@ Demek ki simit üzerindeki bir akışın, @fig:lef-flow içindeki $\varphi_t(x) 
 
 Bütün $x$'ler ve bütün $g \neq 1$'ler için $g x \neq x$ ise bir $G$ grubu $X$ üzerinde serbest etki eder. O zaman $g \neq 1$ olan her $x \mapsto g x$ dönüşümünün sabit noktası yoktur. $G$ sonlu ve $X$ Hausdorff ise $X \to X / G$ bölüm dönüşümü bir örtü dönüşümüdür (@lem:covr-finite-free).
 
-::: proposition prop:lef-free-action (Serbest etkiler)
+::: proposition prop:lef-free-action (Serbest etkiler) {lean="none: the proof needs the Lefschetz fixed point theorem, which Mathlib does not have"}
 Sonlu bir $G$ grubu, sonlu bir simpleksel kompleksin bir $X$ retraktı üzerinde serbest etki etsin.
 
 1. Her $g \neq 1$ için $x \mapsto g x$ dönüşümünün Lefschetz sayısı $L(g) = 0$'dır.

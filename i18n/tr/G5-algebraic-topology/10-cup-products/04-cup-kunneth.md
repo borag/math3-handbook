@@ -1,7 +1,7 @@
 ---
 title: "Künneth formülü"
 source: content/G5-algebraic-topology/10-cup-products/04-cup-kunneth.md
-source_hash: "ed4d7b08"
+source_hash: "dc9a93c2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bu kısım bir $X \times Y$ çarpımının halkasını $X$ ve $Y$'nin halkaları
 
 $p_1 \colon X \times Y \to X$ ve $p_2 \colon X \times Y \to Y$ izdüşümler olsun.
 
-::: definition def:cup-cross (Çapraz çarpım)
+::: definition def:cup-cross (Çapraz çarpım) {lean="none: the definition uses singular cohomology, which Mathlib does not have"}
 $a \in H^p(X; R)$ ve $b \in H^q(Y; R)$ için **kohomolojide çapraz çarpım** (cross product in cohomology) şudur:
 $$ a \times b = p_1^* a \smile p_2^* b \in H^{p+q}(X \times Y; R) . $$
 :::
@@ -23,7 +23,7 @@ Dereceli değişmeli iki $A$ ve $B$ halkasının tensör çarpımı, $(A \otimes
 $$ (a \otimes b)(c \otimes d) = (-1)^{|b| |c|} \, a c \otimes b d . $$
 İşaret, @thm:cup-commutative teoreminin $b$'yi $c$'nin öbür yanına geçirmeye bağladığı işarettir.
 
-::: proposition prop:cup-cross-ring (Çapraz çarpım bir halka dönüşümüdür)
+::: proposition prop:cup-cross-ring (Çapraz çarpım bir halka dönüşümüdür) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 @eq:cup-cross ile verilen $\mu$ dönüşümü dereceli halkaların bir homomorfizmasıdır. $X$'in $a$, $c$ sınıfları ve $Y$'nin $b$, $d$ sınıfları için $(a \times b) \smile (c \times d) = (-1)^{|b| |c|} (a \smile c) \times (b \smile d)$'dir.
 :::
 
@@ -35,7 +35,7 @@ ve doğallık sağ tarafı $(-1)^{|b| |c|} p_1^*(a c) \, p_2^*(b d)$'ye dönüş
 
 ## Formül
 
-::: theorem thm:cup-kunneth (Künneth formülü)
+::: theorem thm:cup-kunneth (Künneth formülü) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $X$ ve $Y$ sonlu CW kompleksleri olsun ve $R$, her $H^k(Y; R)$ sonlu ranklı serbest bir $R$-modül olacak biçimde değişmeli bir halka olsun. O zaman @eq:cup-cross çapraz çarpımı dereceli halkaların bir izomorfizmasıdır:
 $$ H^*(X; R) \otimes_R H^*(Y; R) \cong H^*(X \times Y; R) . $$ {#eq:cup-kunneth}
 :::
@@ -43,7 +43,7 @@ $$ H^*(X; R) \otimes_R H^*(Y; R) \cong H^*(X \times Y; R) . $$ {#eq:cup-kunneth}
 **Künneth formülü** (Künneth formula) adı bu teoremi ve onun $\mathbb{Z}$ üzerindeki, burulma terimli biçimlerini kapsar. $Y$ hakkındaki varsayım, $R$ bir cisim iken, $\mathbb{Z}$ üzerinde ise @prop:coh-free-case gereğince $Y$'nin homolojisi serbest iken sağlanır. İspat, $Y$'nin kozincirlerini kohomolojiye ve kohomolojisi olmayan parçalara ayırır. Bunun için $R$-modüllerin kozincir kompleksleri hakkında bir lemma gerekir; bunların tensör çarpımı $(A \otimes_R B)^n = \bigoplus_{p+q=n} A^p \otimes_R B^q$'dur ve bunun için şu geçerlidir:
 $$ \delta (a \otimes b) = \delta a \otimes b + (-1)^{|a|} \, a \otimes \delta b . $$ {#eq:cup-tensor-delta}
 
-::: lemma lem:cup-split (Kohomolojiyi ayırma)
+::: lemma lem:cup-split (Kohomolojiyi ayırma) {lean="none: this library has not stated it yet"}
 $A$ ve $B$, sonlu üreteçli serbest $R$-modüllerin kozincir kompleksleri olsun ve $k < 0$ ve $k > N$ için $B^k = 0$ olsun. Her $H^k(B)$ serbest ise $[a] \otimes [b] \mapsto [a \otimes b]$ bir $H(A) \otimes_R H(B) \to H(A \otimes_R B)$ izomorfizmasıdır.
 :::
 
@@ -73,7 +73,7 @@ tam dizisi vardır [@hatcher2002, Kısım 3.B]. Dizi parçalanır, ama parçalan
 
 $p_i \colon T^n \to S^1$ izdüşümleriyle $T^n = S^1 \times \cdots \times S^1$ olsun. $u \in H^1(S^1)$, çemberin ilmeğinin duali olan üreteç olsun ve $\alpha_i = p_i^* u$ olsun. $\{ 1, \ldots, n \}$'nin bir $S = \{ i_1 < \cdots < i_k \}$ alt kümesi için, $\alpha_\emptyset = 1$ olmak üzere, $\alpha_S = \alpha_{i_1} \cdots \alpha_{i_k}$ yazın.
 
-::: proposition prop:cup-tn (Simidin halkası)
+::: proposition prop:cup-tn (Simidin halkası) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $|S| = k$ olan $\alpha_S$ sınıfları $H^k(T^n)$'nin bir tabanını oluşturur ve
 $$ \alpha_i \alpha_j = - \alpha_j \alpha_i , \qquad \alpha_i^2 = 0 . $$
 Demek ki $H^*(T^n)$, $\Lambda_{\mathbb{Z}}[\alpha_1, \ldots, \alpha_n]$ dış cebiridir ve $H^k(T^n) \cong \mathbb{Z}^{\binom{n}{k}}$'dir.

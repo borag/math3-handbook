@@ -1,7 +1,7 @@
 ---
 title: Sayılabilir cebirsel sayılar ve Liouville teoremi
 source: content/A5-galois-theory/11-algebraic-closure/03-aclo-countable.md
-source_hash: "be141ad4"
+source_hash: "cea74f68"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Her karmaşık sayı cebirsel midir? Cantor 1874'te sayarak cevap verdi: cebirse
 Bir karmaşık sayı $\mathbb{Q}$ üzerinde cebirsel değilse, yani rasyonel katsayılı sıfırdan farklı hiçbir polinomun kökü değilse bu sayıya **aşkın sayı** (transcendental number) denir.
 :::
 
+::: lean def:aclo-transcendental
+:::
+
 Bu, bir [[transcendental-element|aşkın eleman]] için $K = \mathbb{Q}$, $L = \mathbb{C}$ durumudur (@def:fext-algebraic).
 
 ::: proposition prop:aclo-countable (Cebirsel sayılar sayılabilirdir)
@@ -24,6 +27,9 @@ $\overline{\mathbb{Q}}$ cismi sayılabilirdir. Bu yüzden gerçek aşkın sayıl
 Paydaları eşitleyerek her cebirsel sayının, tam sayı katsayılı sıfırdan farklı bir polinomun kökü olduğunu görürüz. $\mathbb{Z}[x]$ kümesi sayılabilirdir (@ex:card-polynomials). $n$ dereceli sıfırdan farklı bir polinomun $\mathbb{C}$ içinde en çok $n$ kökü vardır. Böylece $\overline{\mathbb{Q}}$, sayılabilir çoklukta sonlu kümenin birleşimidir ve @prop:card-countable-union gereğince sayılabilirdir.
 
 $\mathbb{R}$ kümesi sayılamazdır (@ex:card-reals-uncountable) ve $\mathbb{R} \cap \overline{\mathbb{Q}}$ ile gerçek aşkın sayıların birleşimidir. İkisi de sayılabilir olsaydı $\mathbb{R}$ sayılabilir olurdu. O hâlde gerçek aşkın sayılar sayılamaz bir küme oluşturur.
+:::
+
+::: lean prop:aclo-countable
 :::
 
 Bu ispat hiçbir aşkın sayının adını vermez, ama bir kuruluma dönüştürülebilir. Tam sayı katsayılı bir polinomun yüksekliği, katsayılarının mutlak değerlerinin en büyüğüdür. Gerçek cebirsel sayıları polinomlarının yüksekliğine göre listeleyin ve Cantor'un köşegen yönteminde olduğu gibi (@thm:cantor-diagonal) $k$'inci sayıdan $k$'inci ondalık basamakta farklı olan bir gerçek sayı kurun. Listeyi aşağıdaki algoritma oluşturur.
@@ -124,6 +130,9 @@ $$ \frac{1}{q^d} \leq |f(p/q)| = |f(p/q) - f(\alpha)| = |f'(\xi)|\,\Big|\frac pq
 sağlayan bir $\xi$ vardır. Böylece $|\alpha - p/q| \geq 1/(Mq^d) \geq c/q^d$.
 :::
 
+::: lean thm:aclo-liouville
+:::
+
 $\alpha = \sqrt 2$ için ispat $c = 1/(2\sqrt 2 + 2) \approx 0.207$ verir, @ex:aclo-sqrt2 ise $0.261$ verir. Önemli olan sabit değil, $d$ üssüdür.
 
 ## Liouville sayıları
@@ -131,6 +140,9 @@ $\alpha = \sqrt 2$ için ispat $c = 1/(2\sqrt 2 + 2) \approx 0.207$ verir, @ex:a
 ::: definition def:aclo-liouville (Liouville sayısı)
 Her $n \geq 1$ için şu koşulu sağlayan $p$ ve $q \geq 2$ tam sayıları varsa $x$ gerçek sayısına **Liouville sayısı** (Liouville number) denir:
 $$ 0 < \Big|x - \frac pq\Big| < \frac{1}{q^n} . $$
+:::
+
+::: lean def:aclo-liouville
 :::
 
 ::: corollary cor:aclo-liouville-transcendental (Liouville sayıları aşkındır)
@@ -141,6 +153,9 @@ Her Liouville sayısı aşkındır.
 $x$ bir Liouville sayısı ve $d$ dereceli cebirsel olsun. $c$, @thm:aclo-liouville içindeki sabit olsun ve $2^{n-d} > 1/c$ olacak şekilde $n > d$ seçin. $0 < |x - p/q| < 1/q^n$ olan $p$ ve $q \geq 2$ alın. O zaman $p/q \neq x$ ve
 $$ \frac{c}{q^d} \leq \Big|x - \frac pq\Big| < \frac{1}{q^n} = \frac{1}{q^d\,q^{n-d}} \leq \frac{1}{q^d\,2^{n-d}} < \frac{c}{q^d} . $$
 Bu bir çelişkidir.
+:::
+
+::: lean cor:aclo-liouville-transcendental
 :::
 
 ::: example ex:aclo-liouville-constant (Liouville'in sayısı)

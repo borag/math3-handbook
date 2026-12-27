@@ -1,7 +1,7 @@
 ---
 title: "Bir CW kompleksinin temel grubu"
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/04-cw-fundamental-group.md
-source_hash: "96ed41cd"
+source_hash: "17d47b16"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bölüm 3 bir çizgenin grubunu (@thm:svk-graph-free), diskler yapıştırmanın
 
 ## Bağlantılı kompleksler
 
-::: lemma lem:cw-connected (Bağlantılı kompleksler)
+::: lemma lem:cw-connected (Bağlantılı kompleksler) {lean="none: this library has not stated it yet"}
 Boş olmayan bir $X$ CW kompleksi için şunlar denktir.
 
 1. $X$ bağlantılıdır.
@@ -28,7 +28,7 @@ Yol bağlantılı bir uzay bağlantılıdır, bu yüzden 2, 1'i gerektirir.
 
 ## 2-iskelet
 
-::: theorem thm:cw-two-skeleton (Grup 2-iskelettedir)
+::: theorem thm:cw-two-skeleton (Grup 2-iskelettedir) {lean="none: the proof needs the theorem of Seifert and van Kampen, which Mathlib does not have"}
 $X$ bağlantılı bir CW kompleksi ve $x_0$ bir $0$-hücre olsun. $X^2 \to X$ içerme dönüşümü bir $\pi_1(X^2, x_0) \to \pi_1(X, x_0)$ izomorfizması indükler.
 :::
 
@@ -44,7 +44,7 @@ Asıl nokta, ilmeklerin ve homotopilerin kompaktlığıdır. Sonlu $N$ boyutlu b
 
 $X$ bağlantılı bir CW kompleksi ve $T$, $X^1$ çizgesinin bir maksimal ağacı olsun (@lem:svk-maximal-tree). Bir $x_0$ $0$-hücresini sabitleyin. Bir $v$ köşesi için $p_v$, $T$'de $x_0$'dan $v$'ye giden bir yol olsun. $v$'den $w$'ye giden bir $e$ ayrıtı için $\gamma_e = p_v \cdot e \cdot \bar{p}_w$ ilmeği, @thm:svk-graph-free teoremindeki ilmektir. Bir $\beta$ $2$-hücresi için $X^1$'de $x_0$'dan $\varphi_\beta(1)$'e giden bir $h_\beta$ yolu seçin. $h_\beta \cdot \varphi_\beta \cdot \bar{h}_\beta$'nın $\pi_1(X^1, x_0)$'daki sınıfı, $T$'nin dışındaki $e$ ayrıtları için $[\gamma_e]$ sınıflarında bir $r_\beta$ kelimesidir.
 
-::: proposition prop:cw-presentation (Hücrelerden bir sunum)
+::: proposition prop:cw-presentation (Hücrelerden bir sunum) {lean="none: the proof needs the theorem of Seifert and van Kampen, which Mathlib does not have"}
 Bu gösterimle $\pi_1(X, x_0)$'ın, $T$'nin dışındaki her $e$ ayrıtı için bir üreteci ve her $\beta$ $2$-hücresi için bir $r_\beta$ bağıntısı olan sunumu vardır.
 :::
 
@@ -70,7 +70,7 @@ $$ s_{00} \colon h_{01}^{-1} , \qquad s_{10} \colon h_{10} h_{11}^{-1} , \qquad 
 
 Boyutu en çok $1$ olan bir CW kompleksi bir çizgedir. @thm:cw-hep teoreminin homotopi genişleme özelliği artık sonsuz çizgeleri de kapsar. Sonraki önerme, Bölüm 3'ün çözülmüş @exr:svk-tree-contractible alıştırmasını da kullanır: her ağaç büzülebilirdir.
 
-::: proposition prop:cw-graph-bouquet (Bir çizge homotopi farkıyla bir bukettir)
+::: proposition prop:cw-graph-bouquet (Bir çizge homotopi farkıyla bir bukettir) {lean="none: Mathlib has no bouquet of circles"}
 $X$, boyutu en çok $1$ olan bağlantılı bir CW kompleksi ve $T$ bir maksimal ağaç olsun. O zaman $X$, $T$'nin dışındaki ayrıtlarla indekslenmiş çember buketinin homotopi tipine sahiptir (@def:svk-bouquet).
 :::
 

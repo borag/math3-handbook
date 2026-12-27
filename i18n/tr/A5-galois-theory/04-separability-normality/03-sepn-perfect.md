@@ -1,7 +1,7 @@
 ---
 title: Mükemmel cisimler
 source: content/A5-galois-theory/04-separability-normality/03-sepn-perfect.md
-source_hash: "8b9a3790"
+source_hash: "24860c66"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $\mathbb{F}_p(t)$ üzerinde indirgenemez bir polinomun katlı kökü olabilir. B
 
 ::: definition def:sepn-perfect (Mükemmel cisim)
 $K[x]$ içindeki her indirgenemez polinom ayrılabilir ise $K$ cismine **mükemmel cisim** (perfect field) denir.
+:::
+
+::: lean def:sepn-perfect
 :::
 
 @thm:sepn-char-zero gereğince karakteristiği 0 olan her cisim mükemmeldir. Karakteristik $p$'de @ex:sepn-xp-t örneği, $p$. kökü olmayan bir $t$ elemanından ayrılamaz bir polinom kurdu. Mükemmelliğin bozulmasının tek yolu budur.
@@ -30,6 +33,9 @@ O zaman $f$, $p \geq 2$ olmak üzere bir $p$. kuvvettir ve indirgenemez değildi
 Şimdi bir $a \in K$ elemanı bir $p$. kuvvet olmasın. @ex:sepn-xp-t örneğindeki argüman, $t$ yerine $a$ konarak, $x^p - a$ polinomunun indirgenemez olduğunu gösterir. $1 \leq k \leq p - 1$ olmak üzere derecesi $k$ olan bir monik çarpan, $x^p - a$ polinomunun bir $\beta$ kökünü $K$ içine koyardı ve o zaman $a = \beta^p$ olurdu. $x^p - a$ polinomunun türevi 0 olduğundan ayrılamazdır ve $K$ mükemmel değildir.
 
 3. Sonlu bir cismin karakteristiği bir $p$ asalıdır. @prop:idom-frobenius-hom önermesinin 3. maddesi gereğince bu cismin Frobenius dönüşümü örtendir ve madde 2 uygulanır.
+:::
+
+::: lean thm:sepn-perfect-fields
 :::
 
 Demek ki $\mathbb{F}_p$, $\mathbb{F}_4$, $\mathbb{F}_9$ ve diğer her sonlu cisim mükemmeldir. $\mathbb{F}_p(t)$ ise mükemmel değildir, çünkü $t$'nin $p$. kökü yoktur. A4 aynı olguyla öbür taraftan @pit:idom-frobenius-not-onto uyarısında karşılaştı: $\mathbb{F}_p(t)$'nin Frobenius dönüşümü $t$'yi kaçırır.
@@ -53,6 +59,9 @@ $L/K$ cebirsel olmak üzere $K \subseteq E \subseteq L$ cisimler olsun.
 1. $m_{\alpha, K}$ minimal polinomu $E[x]$ içinde yer alır ve kökü $\alpha$'dır, bu yüzden $m_{\alpha, E}$ onu böler. $m_{\alpha, E}$ polinomunun, $m_{\alpha, K}$ polinomunun bir parçalanma cismindeki kökleri, $m_{\alpha, K}$ polinomunun kökleri arasındadır. Kökleri farklı olan bir polinomun böleninin kökleri de farklıdır.
 
 2. $L$'nin her elemanı $K$ üzerinde ayrılabilirdir, madde 1 gereğince $E$ üzerinde de ayrılabilirdir. $E$'nin her elemanı $L$ içinde yer alır, bu yüzden $K$ üzerinde ayrılabilirdir.
+:::
+
+::: lean prop:sepn-tower
 :::
 
 Karşıtı da doğrudur: $L/E$ ve $E/K$ ayrılabilir ise $L/K$ da ayrılabilirdir. Madde 1 bunu vermez, çünkü $L$'nin bir elemanının $K$ üzerindeki minimal polinomu, $E$ üzerindeki minimal polinomundan daha büyüktür. @cor:sepn-separable-tower bunu, @sec:sepn-embeddings kısmında gömmeleri sayarak ispatlar.

@@ -1,7 +1,7 @@
 ---
 title: "Vaughan özdeşliği"
 source: content/T3-analytic-number-theory/09-exponential-sums/06-anex-vaughan.md
-source_hash: "4de8105d"
+source_hash: "9b214f01"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ $e(dm\alpha)$ yerine $\log m \; e(dm\alpha)$ konursa sınıra $2 \log N$ çarpan
 :::
 
 ::: proof
-@lem:anex-geometric gereğince iç toplam en çok $\min(\frac Nd, \frac{1}{2 \lVert d\alpha \rVert})$'dır. @lem:anex-sum-minima (b)'yi $X = N$ ve $M = D$ ile kullanın. $\log m$ çarpanı için kısmi toplama kullanın. Bütün $y \le Y$ için $|\sum_{m \le y} z_m| \le Z$ ise $|\sum_{m \le Y} z_m \log m| \le 2 Z \log Y$ olur, çünkü $\log m$, 0'dan başlayıp en çok $\log Y$'ye kadar artar.
+@lem:anex-geometric gereğince iç toplam mutlak değerce en çok $\min(\frac Nd, \frac{1}{2 \lVert d\alpha \rVert})$'dır. @lem:anex-sum-minima (b)'yi $X = N$ ve $M = D$ ile kullanın. $\log m$ çarpanı için kısmi toplama kullanın. Bütün $y \le Y$ için $|\sum_{m \le y} z_m| \le Z$ ise $|\sum_{m \le Y} z_m \log m| \le 2 Z \log Y$ olur, çünkü $\log m$, 0'dan başlayıp en çok $\log Y$'ye kadar artar.
 :::
 
 ::: lemma lem:anex-type-two (II. tip)
@@ -68,7 +68,7 @@ $$ \Big|\sum_{M < m \le 2M} \ \sum_{n \le N/m} a_m b_n \, e(mn\alpha) \Big|^2 \l
 ::: proof
 $m$'ye göre Cauchy-Schwarz eşitsizliği gereğince sol taraf en çok şudur:
 $$ \sum_m |a_m|^2 \sum_{M < m \le 2M} \Big|\sum_{n \le N/m} b_n \, e(mn\alpha) \Big|^2 = \sum_m |a_m|^2 \sum_{n, n'} b_n \overline{b_{n'}} \sum_{m \in I(n, n')} e(m (n - n') \alpha) . $$
-Burada $I(n, n')$, $M < m \le \min(2M, \frac Nn, \frac{N}{n'})$ olan tam sayıların kümesidir. Bu bir aralıktır ve $mn \le N$ koşulunun yaptığı tek şey budur. @lem:anex-geometric gereğince iç toplam en çok $\min(M, \frac{1}{2 \lVert (n - n') \alpha \rVert})$'dır. Şimdi $|b_n b_{n'}| \le \frac12 |b_n|^2 + \frac12 |b_{n'}|^2$'dir ve sınır $n$ ile $n'$'ye göre simetriktir. Demek ki üç katlı toplam en çok şudur:
+Burada $I(n, n')$, $M < m \le \min(2M, \frac Nn, \frac{N}{n'})$ olan tam sayıların kümesidir. Bu bir aralıktır ve $mn \le N$ koşulunun yaptığı tek şey budur. @lem:anex-geometric gereğince iç toplam mutlak değerce en çok $\min(M, \frac{1}{2 \lVert (n - n') \alpha \rVert})$'dır. Şimdi $|b_n b_{n'}| \le \frac12 |b_n|^2 + \frac12 |b_{n'}|^2$'dir ve sınır $n$ ile $n'$'ye göre simetriktir. Demek ki üç katlı toplam en çok şudur:
 $$ \sum_n |b_n|^2 \cdot \max_n \sum_{n' \le N/M} \min\Big( M, \frac{1}{2 \lVert (n - n') \alpha \rVert} \Big) \le \sum_n |b_n|^2 \Big( \frac{N}{Mq} + 1 \Big) (3M + q \log 8q) $$
 Burada @lem:anex-sum-minima (a) kullanıldı. Çarpımı açın ve $\log 8q \ge 1$'i kullanın.
 :::

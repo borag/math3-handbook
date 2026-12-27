@@ -1,7 +1,7 @@
 ---
 title: Bir cisimde birim kökler
 source: content/A5-galois-theory/07-cyclotomic/01-cycl-roots.md
-source_hash: "7896f25b"
+source_hash: "e39fed32"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $x^n - 1$ polinomunun $F$ içindeki kökleri en çok $n$ tanedir, bu yüzden $F^
 2. Frobenius dönüşümü sayesinde $F[x]$ içinde $x^n - 1 = (x^m - 1)^{p^k}$ olur. Bu yüzden $a^n = 1$ eşitliği, ancak ve ancak $a^m = 1$ ise sağlanır.
 :::
 
+::: lean prop:cycl-roots-cyclic
+:::
+
 $\mathbb{C}$ içinde grup $\zeta_n = e^{2\pi i/n}$ ile üretilir ve elemanları $0 \leq k < n$ için $\zeta_n^k$ kuvvetleridir. $\mathbb{F}_{13}$ içinde on ikinci dereceden birim kökler sıfırdan farklı on iki elemanın hepsidir ve 2 bunları üretir. $\mathbb{F}_{13}$ içinde dördüncü dereceden birim kökler $1, 5, 12, 8$'dir, yani 5'in kuvvetleridir. $\mathbb{R}$ içinde yalnızca $1$ ve $-1$ birim köktür, çünkü $n \geq 3$ için $x^n - 1$ polinomu $\mathbb{R}$ üzerinde parçalanmaz.
 
 ## İlkel birim kökler
@@ -44,6 +47,9 @@ Her $n$. dereceden birim kök $a$'nın bir mertebesi $d$ vardır ve $d$, $n$'yi 
 
 ::: definition def:cycl-cyclotomic-field (Siklotomik cisim)
 $n \geq 1$ ve $\zeta_n = e^{2\pi i/n}$ olsun. $n$ düzeyindeki **siklotomik cisim** (cyclotomic field), $\mathbb{Q}(\zeta_n) \subset \mathbb{C}$ cismidir.
+:::
+
+::: lean def:cycl-cyclotomic-field
 :::
 
 Ad “çemberi bölen” anlamına gelir, çünkü $\zeta_n^k$ kökleri birim çemberi $n$ eşit yaya böler. $x^n - 1$ polinomunun her kökü $\zeta_n$'nin bir kuvvetidir, bu yüzden $\mathbb{Q}(\zeta_n)$, $x^n - 1$ polinomunun $\mathbb{Q}$ üzerindeki parçalanma cismidir. $x^n - 1$ ayrılabilir bir polinomdur, bu yüzden @thm:ftgt-galois-equiv gereğince $\mathbb{Q}(\zeta_n)$, $\mathbb{Q}$ üzerinde Galois'dır. Herhangi bir ilkel $n$. dereceden kök $\zeta$ aynı cismi üretir, çünkü $\zeta_n$, $\zeta$'nın bir kuvvetidir.

@@ -1,7 +1,7 @@
 ---
 title: "İdealleri saymak"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/04-dzet-ideals.md
-source_hash: "4157e1c8"
+source_hash: "8e74e3ab"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Bir $K$ sayı cismi ve bir $X > 0$ gerçek sayısı için $I_K(X)$, $\mathcal{O}
 Bu sayılar @prop:idfn-finite gereğince sonludur. Şunu koyuyoruz:
 $$ \kappa_K = \frac{2^{r_1}(2\pi)^{r_2}R_K}{w_K\sqrt{\lvert d_K\rvert}} . $$ {#eq:dzet-kappa}
 
-::: theorem thm:dzet-ideal-count (İdeallerin sayısı)
+::: theorem thm:dzet-ideal-count (İdeallerin sayısı) {lean="none: Mathlib has the limit, but not the error term"}
 $K$, derecesi $n$ olan bir sayı cismi olsun. Bir $A$ sabiti vardır, öyle ki $K$'nin her $C$ ideal sınıfı ve bütün $X \geq 1$ için şu geçerlidir:
 $$ \lvert I_C(X) - \kappa_KX \rvert \leq A\,X^{1 - 1/n} . $$
 Demek ki $\lvert I_K(X) - h_K\kappa_KX \rvert \leq h_KA\,X^{1-1/n}$ olur.
@@ -90,9 +90,6 @@ $$ w_K\,I_C(X) = \#\{ \alpha \in \mathfrak{b} : j_K(\alpha) \in F \text{ ve } \m
 $t = (X\operatorname{N}\mathfrak{b})^{1/n}$ olsun. O zaman $t \geq 1$'dir. $\mathcal{N}(tx) = t^n\mathcal{N}(x)$ ve $tF = F$ olduğundan sağdaki küme $j_K(\mathfrak{b}) \cap tF_1$'dir. Şimdi @thm:dzet-lattice-count, $F_1$'e ve eş hacmi $2^{-r_2}\sqrt{\lvert d_K\rvert}\operatorname{N}\mathfrak{b}$ olan (@thm:geon-covolume) $j_K(\mathfrak{b})$ kafesine uygulanır. Ana terim şudur:
 $$ \frac{2^{r_1}\pi^{r_2}R_K}{2^{-r_2}\sqrt{\lvert d_K\rvert}\operatorname{N}\mathfrak{b}} \cdot X\operatorname{N}\mathfrak{b} = w_K\kappa_KX . $$
 Hata en çok bir sabit çarpı $t^{n-1} = (X\operatorname{N}\mathfrak{b})^{1-1/n}$'dir. $w_K$'ye bölüyoruz. Sonlu sayıda sınıf vardır (@thm:fcls-finite), dolayısıyla tek bir $A$ sabiti hepsi için yeter. Son iddia, $h_K$ sınıf üzerinden toplamdır.
-:::
-
-::: lean thm:dzet-ideal-count
 :::
 
 Ana terim sınıfa bağlı değildir. Demek ki limitte $h_K$ sınıfın her biri, ideallerden aynı payı içerir.

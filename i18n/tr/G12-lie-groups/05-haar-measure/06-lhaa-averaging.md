@@ -1,7 +1,7 @@
 ---
 title: "Kompakt bir grup üzerinde ortalamalar"
 source: content/G12-lie-groups/05-haar-measure/06-lhaa-averaging.md
-source_hash: "6bc8b7f0"
+source_hash: "d19c0875"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ Kompakt bir grubun adjoint temsilinin değişmez bir iç çarpımı vardır.
 ::: definition def:lhaa-compact-algebra (Kompakt Lie cebiri)
 Sonlu boyutlu bir $\mathfrak{g}$ gerçek Lie cebirinin şunu sağlayan bir iç çarpımı varsa, $\mathfrak{g}$ bir **kompakt Lie cebiri**dir (compact Lie algebra):
 $$ \langle [X, Y], Z \rangle = -\langle Y, [X, Z] \rangle \qquad \text{şunların hepsi için: } X, Y, Z \in \mathfrak{g} . $$ {#eq:lhaa-invariant}
+:::
+
+::: lean def:lhaa-compact-algebra
 :::
 
 Böyle bir iç çarpıma, @def:kill-invariant tanımında olduğu gibi, değişmez denir. Koşul, her $\operatorname{ad} X$'in çarpık simetrik olduğunu söyler.

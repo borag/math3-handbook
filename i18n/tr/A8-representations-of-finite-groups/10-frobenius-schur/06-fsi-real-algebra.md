@@ -1,7 +1,7 @@
 ---
 title: "Gerçek grup cebiri ve Schur indeksi"
 source: content/A8-representations-of-finite-groups/10-frobenius-schur/06-fsi-real-algebra.md
-source_hash: "89b00249"
+source_hash: "e1463c0d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ $\mathbb{C}$'nin bir $F$ alt cismi, bir temsilin karakterinin değerlerini içer
 
 ::: definition def:fsi-schur-index (Schur indeksi)
 $\chi$, $G$'nin bir indirgenemez karakteri ve $F \subseteq \mathbb{C}$, $\chi$'nin bütün değerlerini içeren bir cisim olsun. $m\chi$'nin $F$ üzerindeki bir temsilin karakteri olduğu en küçük $m \ge 1$ sayısına $\chi$'nin **Schur indeksi** (Schur index) denir ve $m_F(\chi)$ ile gösterilir.
+:::
+
+::: lean def:fsi-schur-index
 :::
 
 Böyle bir $m$ vardır ve $m_F(\chi) \le \chi(1)$'dir. Gerçekten $\chi(g^{-1}) = \overline{\chi(g)} \in F$, dolayısıyla $e_\chi \in F[G]$ olur. $F[G]e_\chi$ sol ideali $F$ üzerinde bir temsildir. $\mathbb{C}$ üzerinde bu, @thm:chor-central-idempotents ve @thm:msk-regular gereğince $V$'nin $\chi(1)$ kopyasını içeren $\mathbb{C}[G]e_\chi$'ye dönüşür. Schur, $m_F(\chi)$'nin $\chi(1)$'i böldüğünü ispatladı [@schur1906].

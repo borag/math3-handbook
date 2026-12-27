@@ -1,7 +1,7 @@
 ---
 title: "Küre üzerindeki fonksiyonlar"
 source: content/G12-lie-groups/06-representations-su2/06-sutw-harmonics.md
-source_hash: "9a51919f"
+source_hash: "b13ada2b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $SO(3)$, $\mathbb{R}^3$ üzerindeki ve $S^2$ birim küresi üzerindeki fonksiyon
 
 ::: definition def:sutw-harmonic-polynomial (Harmonik polinom)
 $l$ dereceli bir **harmonik polinom** (harmonic polynomial), $Lp = 0$ olan homojen bir $p \in \mathcal{P}_l$ polinomudur. Bunların uzayı $\mathcal{H}_l$'dir.
+:::
+
+::: lean def:sutw-harmonic-polynomial
 :::
 
 $\mathcal{H}_l$ uzayı değişmezdir. Bütün sabitler ve bütün doğrusal fonksiyonlar harmoniktir. Bir kuadratik form, matrisinin izi $0$ ise harmoniktir ve $\mathcal{H}_2$'nin bir tabanı $xy$, $yz$, $xz$, $x^2 - y^2$, $2z^2 - x^2 - y^2$'dir (@fig:sutw-harmonics).

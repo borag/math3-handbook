@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N16-ergodic-theory/06-continued-fraction-digits/exercises.md
-source_hash: "605fb79a"
+source_hash: "c9ced4d9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ $x$'in basamakları bir yerden sonra $b_1, \dots, b_r$ periyoduyla yinelensin. B
 :::
 
 ::: exercise exr:gkm-even {level=3}
-Hemen hemen her sayının basamaklarının ne kadarı çift sayıdır? Bunu bir çarpımın $\log_2$'si olarak yazın ve çarpımı $\Gamma(s + 1) = s \, \Gamma(s)$ ve $\frac{\Gamma(n + s)}{\Gamma(n)} n^{-s} \to 1$ formülüyle bulun.
+Hemen hemen her sayının basamaklarının ne kadarı çift sayıdır? Bunu bir çarpımın $\log_2$'si olarak yazın ve çarpımı $\Gamma(s + 1) = s \, \Gamma(s)$ ve $\frac{\Gamma(n + s)}{\Gamma(n)} n^{-s} \to 1$ formülleriyle bulun.
 :::
 
 ::: exercise exr:gkm-bounded {level=3}

@@ -1,7 +1,7 @@
 ---
 title: Eşlenikliğin verdikleri
 source: content/A6-modules/06-hom-adjunction/07-hadj-functors.md
-source_hash: "65dd1f7a"
+source_hash: "2bdc436e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ O teoremin 3. maddesi gereğince, $v = 1_P$ ile, $(1 \otimes b)^*$ dönüşümü
 4. $P$ bir sol $S$-modül ve $H = \operatorname{Hom}_S(M, P)$ olsun. Şu birebir ve örten dönüşümler vardır:
 $$ \operatorname{Hom}_S\bigl(M \otimes \textstyle\bigoplus_i N_i, P\bigr) \cong \operatorname{Hom}_R\bigl(\textstyle\bigoplus_i N_i, H\bigr) \cong \prod_i \operatorname{Hom}_R(N_i, H) \cong \prod_i \operatorname{Hom}_S(M \otimes N_i, P) \cong \operatorname{Hom}_S\bigl(\textstyle\bigoplus_i (M \otimes N_i), P\bigr) , $$
 Bunlar @thm:hadj-adjunction ve @prop:hadj-sums-products sonuçlarından gelir. $f$ dönüşümünü bunların içinden izleyin. @thm:hadj-adjunction teoreminin 3. maddesi gereğince $f$ önce $(\Phi(f)\iota_i)_i = (\Phi(f(1 \otimes \iota_i)))_i$ elemanına, sonra $(f(1 \otimes \iota_i))_i$ elemanına, en sonunda $fu$ dönüşümüne gider. Demek ki bileşke $u^*$ dönüşümüdür ve 2. madde iddiayı verir.
+:::
+
+::: lean prop:hadj-left-adjoint
 :::
 
 Üçüncü ve dördüncü maddeler, @thm:tnsm-right-exact ve @prop:tnsm-direct-sums sonuçlarının ikinci yarısıdır. İlk yarılar, sağ modüller için eşlenikliğin aynı biçimde uygulanmasından çıkar (@exr:hadj-right-adjunction). İspat $M \otimes_R N$'nin kurulumunu hiç kullanmadı. Bu yüzden aynı sonuçlar skalerlerin genişletilmesi ve indüklenmiş modüller için de geçerlidir: $S \otimes_R -$ ve $\operatorname{Ind}_H^G$ koçekirdekleri ve direkt toplamları korur.

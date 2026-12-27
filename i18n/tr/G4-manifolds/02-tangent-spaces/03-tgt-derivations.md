@@ -1,7 +1,7 @@
 ---
 title: Türetmeler
 source: content/G4-manifolds/02-tangent-spaces/03-tgt-derivations.md
-source_hash: "0418dfc5"
+source_hash: "5acd5c74"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,12 +17,18 @@ $M$ bir pürüzsüz manifold ve $p \in M$ olsun. Şu koşulu sağlayan doğrusal
 $$ v(fg) = f(p) \, v(g) + g(p) \, v(f) \qquad \text{şu fonksiyonların her biri için: } f, g \in C^\infty(M) . $$ {#eq:tgt-leibniz}
 :::
 
+::: lean def:tgt-derivation
+:::
+
 @eq:tgt-leibniz denklemi, $p$ noktasındaki çarpım kuralı ya da Leibniz kuralıdır. $f$ ve $g$ fonksiyonlarının değerleri yalnızca $p$ noktasında devreye girer.
 
 ::: definition def:tgt-tangent-space (Teğet uzay)
 $p$ noktasındaki türetmelerin kümesine $M$'nin $p$ noktasındaki teğet uzayı, kısaca **manifoldun teğet uzayı** (tangent space of the manifold) denir ve bu küme $T_pM$ ile gösterilir. $T_pM$, şu işlemlerle bir vektör uzayıdır:
 $$ (v + w)(f) = v(f) + w(f) , \qquad (cv)(f) = c \, v(f) . $$
 $T_pM$ kümesinin bir elemanına $M$'nin $p$ noktasındaki **teğet vektör** (tangent vector) denir.
+:::
+
+::: lean def:tgt-tangent-space
 :::
 
 $p$ noktasındaki iki türetmenin toplamı yine $p$ noktasında bir türetmedir, çünkü @eq:tgt-leibniz denkleminin iki tarafı da $v$ bakımından doğrusaldır. Dolayısıyla $T_pM$, $C^\infty(M)$ uzayının dual uzayının bir alt uzayıdır ve bu dual uzay sonsuz boyutludur. Bu kısmın teoremi, $n$ boyutlu bir manifold için $T_pM$ uzayının boyutunun $n$ olduğunu söyler.
@@ -47,6 +53,9 @@ $v \in T_pM$ olsun. O zaman her sabit $c$ fonksiyonu için $v(c) = 0$ olur. $f(p
 @eq:tgt-leibniz denkleminde $f = g = 1$ alırsak $v(1) = v(1 \cdot 1) = 1 \cdot v(1) + 1 \cdot v(1) = 2v(1)$ buluruz. Yani $v(1) = 0$ ve doğrusallıkla $v(c) = c \, v(1) = 0$ olur. $f(p) = g(p) = 0$ ise @eq:tgt-leibniz denkleminin sağındaki iki terim de sıfırdır.
 :::
 
+::: lean prop:tgt-constants
+:::
+
 ## Türetmeler yereldir
 
 Bir türetme, $M$'nin tamamı üzerindeki fonksiyonlar için tanımlıdır. Yalnızca $f$'nin $p$ yakınındaki değerlerine bağlı olmasını bekleriz. Bunu ispatlamak için $p$ yakınında $1$, $p$'den uzakta $0$ olan fonksiyonlara ihtiyacımız var. Bölüm 4 bu tümsek fonksiyonlarını özenle inceler. Burada ihtiyacımız olanı kuruyoruz.
@@ -61,6 +70,9 @@ $t > 0$ için $g(t) = e^{-1/t}$ ve $t \le 0$ için $g(t) = 0$ olsun. Bu fonksiyo
 $p$ noktasında $U \subseteq W$ ve $\varphi(p) = \mathbf{0}$ olan bir pürüzsüz harita $(U, \varphi)$ alın. Ayrıca $\mathbf{0}$ merkezli kapalı $\bar{B}_{2r}$ yuvarı $\varphi(U)$ içinde kalacak şekilde bir $r > 0$ seçin. Şu fonksiyon
 $$ b(\mathbf{x}) = H\Big( \frac{4r^2 - \lVert \mathbf{x} \rVert^2}{3r^2} \Big) $$
 $\mathbb{R}^n$ üzerinde pürüzsüzdür; $\lVert \mathbf{x} \rVert \le r$ için $1$'e, $\lVert \mathbf{x} \rVert \ge 2r$ için $0$'a eşittir. $U$ üzerinde $\beta = b \circ \varphi$, $U$ dışında $\beta = 0$ olsun. $K = \varphi^{-1}(\bar{B}_{2r})$ kümesi, kompakt bir kümenin sürekli $\varphi^{-1}$ dönüşümü altındaki görüntüsü olarak kompakttır. $M$ Hausdorff olduğundan $K$ kapalıdır. $U$ açık kümesi üzerinde $\beta$, $b$ ile haritanın bileşkesi olarak pürüzsüzdür. $M \setminus K$ açık kümesi üzerinde $\beta = 0$ olur. Bu iki açık küme $M$'yi örter, bu yüzden $\beta$ pürüzsüzdür. $\beta$, $p$'yi içeren $\varphi^{-1}(B_r)$ açık kümesi üzerinde $1$'e eşittir.
+:::
+
+::: lean lem:tgt-bump
 :::
 
 Bir manifoldun Hausdorff koşulunun analiz için önemli olduğu yer burasıdır. İki orijinli doğru üzerinde, bir orijindeki tümsek öbür orijin yakınında sıfır olamaz ve ispat bozulur.

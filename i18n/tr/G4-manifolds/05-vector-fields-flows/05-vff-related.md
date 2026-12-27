@@ -1,7 +1,7 @@
 ---
 title: İlişkili alanlar ve ileri itmeler
 source: content/G4-manifolds/05-vector-fields-flows/05-vff-related.md
-source_hash: "9b298194"
+source_hash: "62b8baca"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Pürüzsüz bir $F \colon M \to N$ dönüşümü, teğet vektörleri diferansiye
 ::: definition def:vff-related (İlişkili alanlar)
 $F \colon M \to N$ pürüzsüz olsun ve $X$ ile $Y$, sırasıyla $M$ ve $N$ üzerinde pürüzsüz vektör alanları olsun. Şu koşul sağlanıyorsa $X$ ile $Y$'ye $F$ ile **ilişkili** (related) ya da $F$-ilişkili alanlar denir:
 $$ dF_p(X_p) = Y_{F(p)} \qquad \text{şu değerlerin her biri için: } p \in M . $$ {#eq:vff-related}
+:::
+
+::: lean def:vff-related
 :::
 
 ::: example ex:vff-related-circle (Doğru ve çember)
@@ -34,6 +37,9 @@ $F$ bir difeomorfizma ise $N$'nin her noktası $M$'nin tek bir noktasının gör
 ::: definition def:vff-pushforward (İleri itme)
 $F \colon M \to N$ bir difeomorfizma ve $X$, $M$ üzerinde pürüzsüz bir vektör alanı olsun. $N$ üzerinde şu eşitlikle tanımlanan $F_*X$ alanına $X$'in $F$ ile ileri itmesi, kısaca **vektör alanının ileri itmesi** (pushforward of a vector field) denir:
 $$ (F_*X)_q = dF_{F^{-1}(q)}\big( X_{F^{-1}(q)} \big) . $$ {#eq:vff-pushforward}
+:::
+
+::: lean def:vff-pushforward
 :::
 
 $N \to TN$ dönüşümü olarak $F_*X = dF \circ X \circ F^{-1}$ olur. Bu, @prop:tgt-global-differential gereğince pürüzsüz dönüşümlerin bir bileşkesidir. Dolayısıyla $F_*X$ pürüzsüzdür. $N$ üzerinde $X$ ile $F$-ilişkili olan tek alan odur. Fonksiyonlar üzerinde @lem:vff-related-functions, $(F_*X)f = \big( X(f \circ F) \big) \circ F^{-1}$ verir. Haritalarda $F_*X$'in $F(p)$ noktasındaki bileşenleri, $F$'nin yerel temsilcisinin Jacobi matrisinin $X$'in $p$ noktasındaki bileşenlerine uygulanmasıyla bulunur.

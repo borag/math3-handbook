@@ -4103,6 +4103,7 @@
   term:
     en: badly approximable vector
     vi: vectơ xấp xỉ kém
+    tr: kötü yaklaşılabilir vektör
   forms:
     en: [badly approximable vectors]
     vi: [các vectơ xấp xỉ kém]
@@ -4112,6 +4113,7 @@
   term:
     en: successive minima
     vi: các cực tiểu liên tiếp
+    tr: ardışık minimumlar
   forms:
     en: [successive minimum]
     vi: [cực tiểu liên tiếp]
@@ -4121,12 +4123,14 @@
   term:
     en: Minkowski's second theorem
     vi: định lý Minkowski thứ hai
+    tr: "Minkowski'nin ikinci teoremi"
   home: T8/01-dirichlet/05-dgeo-second
   prerequisites: [successive-minima, lattice-covolume]
 - id: polar-convex-body
   term:
     en: polar body
     vi: vật đối cực
+    tr: kutupsal cisim
   forms:
     en: [polar bodies]
     vi: [các vật đối cực]
@@ -4136,18 +4140,21 @@
   term:
     en: Khinchin's transference principle
     vi: nguyên lý chuyển của Khinchin
+    tr: Khinchin aktarım ilkesi
   home: T8/01-dirichlet/06-dgeo-transference
   prerequisites: [minkowski-second-theorem, polar-convex-body]
 - id: kronecker-approximation-theorem
   term:
     en: Kronecker's approximation theorem
     vi: định lý xấp xỉ Kronecker
+    tr: Kronecker yaklaşım teoremi
   home: T8/01-dirichlet/07-dgeo-kronecker
   prerequisites: [minkowski-second-theorem, polar-convex-body]
 - id: lll-reduced-basis
   term:
     en: LLL-reduced basis
     vi: cơ sở rút gọn LLL
+    tr: LLL-indirgenmiş taban
   forms:
     en: [LLL-reduced bases]
     vi: [các cơ sở rút gọn LLL]
@@ -4158,12 +4165,14 @@
   term:
     en: Lagrange spectrum
     vi: phổ Lagrange
+    tr: Lagrange spektrumu
   home: T8/02-continued-fractions-revisited/03-dcfr-spectrum
   prerequisites: [continued-fraction, irrational-number]
 - id: markov-spectrum
   term:
     en: Markov spectrum
     vi: phổ Markov
+    tr: Markov spektrumu
   home: T8/02-continued-fractions-revisited/03-dcfr-spectrum
   prerequisites: [lagrange-spectrum]
 - id: markov-number
@@ -4179,18 +4188,21 @@
   term:
     en: Markov's theorem on the spectrum
     vi: định lý Markov về phổ
+    tr: Markov spektrum teoremi
   home: T8/02-continued-fractions-revisited/04-dcfr-markov
   prerequisites: [markov-number, lagrange-spectrum]
 - id: euler-continued-fraction-e
   term:
     en: continued fraction of $e$
     vi: liên phân số của $e$
+    tr: "$e$'nin sürekli kesri"
   home: T8/02-continued-fractions-revisited/05-dcfr-e
   prerequisites: [continued-fraction]
 - id: pade-approximant
   term:
     en: Padé approximant
     vi: xấp xỉ Padé
+    tr: Padé yaklaşımı
   forms:
     en: [Padé approximants]
   home: T8/02-continued-fractions-revisited/05-dcfr-e
@@ -4199,6 +4211,7 @@
   term:
     en: irrationality exponent
     vi: số mũ vô tỉ
+    tr: irrasyonellik üssü
   forms:
     en: [irrationality exponents]
   home: T8/02-continued-fractions-revisited/06-dcfr-exponent
@@ -4207,6 +4220,7 @@
   term:
     en: three-distance theorem
     vi: định lý ba khoảng cách
+    tr: üç uzaklık teoremi
   forms:
     en: [three-gap theorem]
   home: T8/02-continued-fractions-revisited/07-dcfr-three-distances
@@ -4215,6 +4229,7 @@
   term:
     en: Zaremba's conjecture
     vi: giả thuyết Zaremba
+    tr: Zaremba sanısı
   home: T8/02-continued-fractions-revisited/08-dcfr-small
   prerequisites: [partial-quotient]
 # T8 Diophantine Approximation, Chapter 3
@@ -4222,6 +4237,7 @@
   term:
     en: measure of irrationality
     vi: độ đo tính vô tỉ
+    tr: irrasyonellik ölçüsü
   forms:
     en: [measures of irrationality]
   home: T8/03-liouville-e-pi/03-dliu-measure
@@ -4230,6 +4246,7 @@
   term:
     en: auxiliary function
     vi: hàm phụ trợ
+    tr: yardımcı fonksiyon
   forms:
     en: [auxiliary functions]
   home: T8/03-liouville-e-pi/04-dliu-hermite
@@ -4238,18 +4255,21 @@
   term:
     en: Hermite's theorem
     vi: định lý Hermite
+    tr: Hermite teoremi
   home: T8/03-liouville-e-pi/05-dliu-e
   prerequisites: [transcendental-number, auxiliary-function]
 - id: lindemann-theorem-pi
   term:
     en: Lindemann's theorem
     vi: định lý Lindemann
+    tr: Lindemann teoremi
   home: T8/03-liouville-e-pi/06-dliu-pi
   prerequisites: [transcendental-number, hermite-theorem-e]
 - id: transcendence-measure
   term:
     en: measure of transcendence
     vi: độ đo tính siêu việt
+    tr: aşkınlık ölçüsü
   forms:
     en: [measures of transcendence]
   home: T8/03-liouville-e-pi/08-dliu-classes
@@ -4259,12 +4279,14 @@
   term:
     en: Lindemann-Weierstrass theorem
     vi: định lý Lindemann-Weierstrass
+    tr: Lindemann-Weierstrass teoremi
   home: T8/04-lindemann-weierstrass/01-dlwt-opening
   prerequisites: [algebraically-independent, transcendental-number, algebraic-number]
 - id: exponential-sum-algebraic
   term:
     en: exponential sum with algebraic coefficients
     vi: tổng các hàm mũ với hệ số đại số
+    tr: cebirsel katsayılı üstel toplam
   forms:
     en: [exponential sums with algebraic coefficients]
   home: T8/04-lindemann-weierstrass/02-dlwt-ring
@@ -4273,6 +4295,7 @@
   term:
     en: E-function
     vi: hàm E
+    tr: E-fonksiyonu
   forms:
     en: [E-functions]
   home: T8/04-lindemann-weierstrass/07-dlwt-e-functions
@@ -4281,11 +4304,215 @@
   term:
     en: Siegel-Shidlovskii theorem
     vi: định lý Siegel-Shidlovskii
+    tr: Siegel-Shidlovskii teoremi
   home: T8/04-lindemann-weierstrass/07-dlwt-e-functions
   prerequisites: [siegel-e-function, algebraically-independent]
 - id: schanuel-conjecture
   term:
     en: Schanuel's conjecture
     vi: giả thuyết Schanuel
+    tr: Schanuel sanısı
   home: T8/04-lindemann-weierstrass/08-dlwt-schanuel
   prerequisites: [algebraically-independent, transcendence-degree, complex-exponential]
+# T8 Diophantine Approximation, Chapter 5
+- id: hilbert-seventh-problem
+  term:
+    en: Hilbert's seventh problem
+    vi: bài toán thứ bảy của Hilbert
+    tr: "Hilbert'in yedinci problemi"
+  home: T8/05-gelfond-schneider/01-dgsc-opening
+  prerequisites: [transcendental-number, algebraic-number]
+- id: gelfond-schneider-theorem
+  term:
+    en: Gelfond-Schneider theorem
+    vi: định lý Gelfond-Schneider
+    tr: Gelfond-Schneider teoremi
+  home: T8/05-gelfond-schneider/01-dgsc-opening
+  prerequisites: [transcendental-number, algebraic-number, complex-exponential]
+- id: liouville-inequality
+  term:
+    en: Liouville's inequality
+    vi: bất đẳng thức Liouville
+    tr: Liouville eşitsizliği
+  forms:
+    en: [Liouville inequality]
+  home: T8/05-gelfond-schneider/02-dgsc-sizes
+  prerequisites: [number-field, house-of-integer]
+- id: siegel-lemma
+  term:
+    en: Siegel's lemma
+    vi: bổ đề Siegel
+    tr: Siegel lemması
+  forms:
+    en: [Siegel lemma]
+  home: T8/05-gelfond-schneider/03-dgsc-siegel
+  prerequisites: [pigeonhole-principle, number-field]
+- id: interpolation-determinant
+  term:
+    en: interpolation determinant
+    vi: định thức nội suy
+    tr: interpolasyon determinantı
+  forms:
+    en: [interpolation determinants]
+  home: T8/05-gelfond-schneider/04-dgsc-real
+  prerequisites: [determinant, entire-function]
+- id: six-exponentials-theorem
+  term:
+    en: six exponentials theorem
+    vi: định lý sáu hàm mũ
+    tr: altı üstel teoremi
+  home: T8/05-gelfond-schneider/08-dgsc-six
+  prerequisites: [gelfond-schneider-theorem, transcendental-number]
+# T8 Diophantine Approximation, Chapter 6
+- id: linear-form-in-logarithms
+  term:
+    en: linear form in logarithms
+    vi: dạng tuyến tính của các lôgarit
+    tr: logaritmalarda doğrusal form
+  forms:
+    en: [linear forms in logarithms]
+  home: T8/06-linear-forms-in-logarithms/01-dbak-opening
+  prerequisites: [algebraic-number, logarithm, linear-independence]
+- id: baker-theorem-logarithms
+  term:
+    en: Baker's theorem
+    vi: định lý Baker
+    tr: Baker teoremi
+  home: T8/06-linear-forms-in-logarithms/01-dbak-opening
+  prerequisites: [linear-form-in-logarithms, transcendental-number, linear-independence]
+- id: absolute-weil-height
+  term:
+    en: absolute Weil height
+    vi: độ cao Weil tuyệt đối
+    tr: mutlak Weil yüksekliği
+  home: T8/06-linear-forms-in-logarithms/02-dbak-height
+  prerequisites: [logarithmic-weil-height]
+- id: logarithmic-weil-height
+  term:
+    en: logarithmic Weil height
+    vi: độ cao Weil lôgarit
+    tr: logaritmik Weil yüksekliği
+  home: T8/06-linear-forms-in-logarithms/02-dbak-height
+  prerequisites: [algebraic-number, place-of-number-field, product-formula]
+- id: mahler-measure
+  term:
+    en: Mahler measure
+    vi: độ đo Mahler
+    tr: Mahler ölçüsü
+  forms:
+    en: [Mahler measures]
+  home: T8/06-linear-forms-in-logarithms/02-dbak-height
+  prerequisites: [polynomial, jensen-formula]
+- id: northcott-theorem
+  term:
+    en: Northcott's theorem
+    vi: định lý Northcott
+    tr: Northcott teoremi
+  home: T8/06-linear-forms-in-logarithms/02-dbak-height
+  prerequisites: [logarithmic-weil-height, mahler-measure]
+- id: lehmer-problem
+  term:
+    en: Lehmer's problem
+    vi: bài toán Lehmer
+    tr: Lehmer problemi
+  home: T8/06-linear-forms-in-logarithms/02-dbak-height
+  prerequisites: [mahler-measure, root-of-unity]
+- id: baker-wustholz-theorem
+  term:
+    en: Baker-Wüstholz theorem
+    vi: định lý Baker-Wüstholz
+    tr: Baker-Wüstholz teoremi
+  home: T8/06-linear-forms-in-logarithms/06-dbak-explicit
+  prerequisites: [linear-form-in-logarithms, logarithmic-weil-height]
+- id: matveev-theorem
+  term:
+    en: Matveev's theorem
+    vi: định lý Matveev
+    tr: Matveev teoremi
+  home: T8/06-linear-forms-in-logarithms/06-dbak-explicit
+  prerequisites: [linear-form-in-logarithms, logarithmic-weil-height]
+- id: baker-davenport-reduction
+  term:
+    en: Baker-Davenport reduction
+    vi: phép rút gọn Baker-Davenport
+    tr: Baker-Davenport indirgemesi
+  home: T8/06-linear-forms-in-logarithms/07-dbak-reduction
+  prerequisites: [linear-form-in-logarithms, continued-fraction]
+# T8 Diophantine Approximation, Chapter 7
+- id: auxiliary-polynomial
+  term:
+    en: auxiliary polynomial
+    vi: đa thức phụ trợ
+    tr: yardımcı polinom
+  home: T8/07-siegels-lemma/01-dsie-opening
+  prerequisites: [auxiliary-function, siegel-lemma]
+- id: bombieri-vaaler-theorem
+  term:
+    en: Bombieri-Vaaler theorem
+    vi: định lý Bombieri-Vaaler
+    tr: Bombieri-Vaaler teoremi
+  home: T8/07-siegels-lemma/02-dsie-siegel
+  prerequisites: [siegel-lemma, successive-minima, minkowski-second-theorem]
+- id: index-of-polynomial
+  term:
+    en: index of a polynomial
+    vi: chỉ số của một đa thức
+    tr: polinomun indeksi
+  home: T8/07-siegels-lemma/03-dsie-index
+  prerequisites: []
+- id: thue-theorem-approximation
+  term:
+    en: Thue's theorem on approximation
+    vi: định lý Thue về xấp xỉ
+    tr: yaklaşım üzerine Thue teoremi
+  home: T8/07-siegels-lemma/06-dsie-thue
+  prerequisites: [liouville-inequality, irrationality-exponent, auxiliary-polynomial, siegel-lemma]
+- id: gap-principle
+  term:
+    en: gap principle
+    vi: nguyên lý khoảng trống
+    tr: boşluk ilkesi
+  home: T8/07-siegels-lemma/07-dsie-ineffective
+  prerequisites: [irrationality-exponent]
+- id: effective-bound
+  term:
+    en: effective bound
+    vi: cận hữu hiệu
+    tr: etkin sınır
+  home: T8/07-siegels-lemma/07-dsie-ineffective
+  prerequisites: [thue-theorem-approximation]
+- id: dyson-theorem
+  term:
+    en: Dyson's theorem
+    vi: định lý Dyson
+    tr: Dyson teoremi
+  home: T8/07-siegels-lemma/08-dsie-more
+  prerequisites: [thue-theorem-approximation, index-of-polynomial]
+- id: roth-approximation-theorem
+  term:
+    en: Roth's theorem on approximation
+    vi: định lý Roth về xấp xỉ
+    tr: yaklaşım üzerine Roth teoremi
+  home: T8/08-roth/01-drot-opening
+  prerequisites: [irrationality-exponent, siegel-lemma]
+- id: roth-lemma
+  term:
+    en: Roth's lemma
+    vi: bổ đề Roth
+    tr: Roth lemması
+  home: T8/08-roth/06-drot-lemma
+  prerequisites: [generalized-wronskian]
+- id: generalized-wronskian
+  term:
+    en: generalized Wronskian
+    vi: định thức Wronski suy rộng
+    tr: genelleştirilmiş Wronskiyen
+  home: T8/08-roth/06-drot-lemma
+  prerequisites: [wronskian]
+- id: ridout-theorem
+  term:
+    en: Ridout's theorem
+    vi: định lý Ridout
+    tr: Ridout teoremi
+  home: T8/08-roth/08-drot-places
+  prerequisites: [roth-approximation-theorem]

@@ -1,7 +1,7 @@
 ---
 title: Kısıtsız problemler
 source: content/C4-optimization/03-optimality-kkt/02-kkt-unconstrained.md
-source_hash: "a5fbdaa5"
+source_hash: "c0572bb1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $m = p = 0$ iken olurlu küme bütün $\mathbb{R}^n$ uzayıdır. N2, Bölüm 7 b
 
 Fermat kuralı (@thm:fermat-rn), türevlenebilir bir $f$ fonksiyonunun bir $x^*$ yerel minimum noktasında gradyanın sıfır olduğunu söyler. Bu durumda nokta bir [[critical-point|kritik nokta]]dır. İkinci türev daha fazlasını verir.
 
-::: proposition prop:kkt-second-order-unconstrained (Kısıtsız durumda ikinci mertebeden koşullar)
+::: proposition prop:kkt-second-order-unconstrained (Kısıtsız durumda ikinci mertebeden koşullar) {lean="none: Mathlib has no second order conditions for minimizers of functions of several variables"}
 $f \colon \mathbb{R}^n \to \mathbb{R}$ fonksiyonu $C^2$ sınıfından olsun.
 
 1. $x^*$ bir yerel minimum noktası ise $\nabla f(x^*) = 0$'dır ve $\nabla^2 f(x^*)$ pozitif yarı tanımlıdır.

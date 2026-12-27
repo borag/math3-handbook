@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/A8-representations-of-finite-groups/04-character-tables/exercises.md
-source_hash: "ce068c87"
+source_hash: "42ca470d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ example (G : Type*) [Group G] [Finite G] :
     Nat.card {p : G × G // Commute p.1 p.2} = Nat.card (ConjClasses G) * Nat.card G := by
   sorry
 ```
+:::
+
+::: lean exr:ctab-lean-commuting
 :::
 
 ::: exercise exr:ctab-normal-proof {level=3}

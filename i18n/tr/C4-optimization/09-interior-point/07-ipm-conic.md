@@ -1,7 +1,7 @@
 ---
 title: Koni programları
 source: content/C4-optimization/09-interior-point/07-ipm-conic.md
-source_hash: "f406ced9"
+source_hash: "625d2280"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $$ \text{maksimize edin: } \langle b, y \rangle \quad \text{kısıtlar:} \quad S
 
 Doğrusal program, köşegen matrisler durumudur. Dual biçim, $y$'nin afin bir fonksiyonunun $\mathbb{S}^n_+$ içinde değer aldığını söyler. Bu, bir doğrusal matris eşitsizliğidir.
 
-::: theorem thm:ipm-sdp-duality (Yarı tanımlı programlar için dualite)
+::: theorem thm:ipm-sdp-duality (Yarı tanımlı programlar için dualite) {lean="none: the second part needs strong duality for semidefinite programs, which Mathlib does not have"}
 1. $X$, @eq:ipm-sdp için ve $y$, @eq:ipm-sdp-dual için olurlu ise $\langle C, X \rangle - \langle b, y \rangle = \langle X, S \rangle \ge 0$ olur.
 2. İki problemin de $X \succ 0$ ve $S \succ 0$ olan kesin olurlu noktaları varsa, ikisinin de çözümü vardır ve değerleri eşittir.
 :::
@@ -46,7 +46,7 @@ $$ \max_{\lVert \Delta \rVert \le \rho} \lVert (A + \Delta) x - b \rVert = \lVer
 
 $\mathbb{R}^n_+$ konisinin engeli $-\sum_j \log x_j$ fonksiyonudur. Öbür iki koninin engelleri de aynı türdendir.
 
-::: proposition prop:ipm-socp-barrier (İki koninin engelleri)
+::: proposition prop:ipm-socp-barrier (İki koninin engelleri) {lean="none: Mathlib has no convexity result for the logarithm of the determinant"}
 1. $\varphi(x, t) = -\log (t^2 - \lVert x \rVert^2)$ fonksiyonu $\mathcal{Q}_n$ konisinin iç kısmında dışbükeydir ve $s > 0$ için $\varphi(sx, st) = \varphi(x, t) - 2 \log s$ olur.
 2. $\varphi(X) = -\log \det X$ fonksiyonu pozitif tanımlı matrisler üzerinde dışbükeydir ve $\varphi(sX) = \varphi(X) - n \log s$ olur.
 :::

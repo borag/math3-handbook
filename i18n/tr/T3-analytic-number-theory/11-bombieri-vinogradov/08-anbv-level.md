@@ -1,7 +1,7 @@
 ---
 title: "Dağılım düzeyi"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/08-anbv-level.md
-source_hash: "89243c9c"
+source_hash: "2d633570"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ $\frac12$'den büyük hiçbir düzey ispatlanmamıştır. Ama bütün sınıflar
 $Q = x^\theta$'nın $\theta$ üsleri. $\frac12$'ye kadar: Bombieri-Vinogradov teoremi. $\frac12 + \frac{1}{584}$'e kadar: pürüzsüz modüller ve Zhang'a gereken sınıflar. $\frac47$'ye kadar: sabit tutulan tek bir sınıf ve özel ağırlıklar. 1'e kadar: Elliott ve Halberstam'ın sanısı. Alttaki doğru, $\frac12$ yakınındaki parçayı büyütür.
 :::
 
-Bombieri, Friedlander ve Iwaniec tek bir $a \ne 0$ tam sayısını sabit tutar. $\lambda(q)$ ağırlıklarının özel biçimleri olmak üzere, $\lambda(q) \big( \psi(x; q, a) - \frac{x}{\varphi(q)} \big)$'nun $\gcd(a, q) = 1$ olan $q \le Q$'lar üzerinden toplamlarını incelerler. Çarpanlara iyi ayrılan ağırlıklar için $Q = x^{4/7 - \varepsilon}$'a ulaşırlar. $\lambda(q) = 1$ sabit ağırlığı için hatalar birbirini götürebilir ve $B$, $A$'ya bağlı olmak üzere $Q = x (\log x)^{-B}$'ye ulaşırlar. Bu, Titchmarsh'ın probleminde ikinci bir ana terim ve $x$'ten, $\log x$'in herhangi bir kuvveti çarpanıyla küçük bir hata verir [@bfi1986].
+Bombieri, Friedlander ve Iwaniec tek bir $a \ne 0$ tam sayısını sabit tutar. $\lambda(q)$ ağırlıklarının özel biçimleri olmak üzere, $\lambda(q) \big( \psi(x; q, a) - \frac{x}{\varphi(q)} \big)$'nun $\gcd(a, q) = 1$ olan $q \le Q$'lar üzerinden toplamlarını incelerler. Çarpanlara iyi ayrılan ağırlıklar için $Q = x^{4/7 - \varepsilon}$'a ulaşırlar. $\lambda(q) = 1$ sabit ağırlığı için hatalar birbirini götürebilir ve $B$, $A$'ya bağlı olmak üzere $Q = x (\log x)^{-B}$'ye ulaşırlar. Bu, Titchmarsh'ın probleminde ikinci bir ana terim ve $x$'ten, $\log x$'in herhangi bir kuvveti kadar bir çarpanla daha küçük olan bir hata verir [@bfi1986].
 
 ## Asallar arasında küçük boşluklar
 

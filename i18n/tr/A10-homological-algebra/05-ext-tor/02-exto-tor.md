@@ -1,7 +1,7 @@
 ---
 title: "Tor"
 source: content/A10-homological-algebra/05-ext-tor/02-exto-tor.md
-source_hash: "f5f0bb5f"
+source_hash: "fd421853"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bu bölümde $R$ bir halkadır ve başka bir şey söylenmediğinde modül, sol 
 $M$ bir sağ $R$-modülü, $N$ bir sol $R$-modülü olsun. $i$ dereceli **Tor funktörü** (Tor functor), $M \otimes_R -$'nin sol türetilmiş funktörüdür:
 $$ \operatorname{Tor}_i^R(M, N) = L_i(M \otimes_R -)(N) = H_i(M \otimes_R Q) , $$ {#eq:exto-tor}
 burada $Q \to N$ bir projektif çözülümdür.
+:::
+
+::: lean def:exto-tor
 :::
 
 Demek ki $\operatorname{Tor}_0^R(M, N) \cong M \otimes_R N$'dir. Bir $0 \to N' \to N \to N'' \to 0$ kısa tam dizisi
@@ -51,7 +54,7 @@ $R$ değişmeliyse bütün $\operatorname{Tor}_i^R(M, N)$ grupları $R$-modülle
 
 ## Düzlük testi
 
-::: theorem thm:exto-flat (Tor ile düzlük)
+::: theorem thm:exto-flat (Tor ile düzlük) {lean="none: this library has not stated the conditions with Tor yet"}
 Bir $N$ sol $R$-modülü için aşağıdakiler denktir.
 
 1. $N$ düzdür.

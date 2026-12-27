@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/exercises.md
-source_hash: "f64065d2"
+source_hash: "f210501d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -93,6 +93,9 @@ example {k G V : Type*} [Field k] [Group G] [AddCommGroup V] [Module k V]
     ρ.character 1 = Module.finrank k V := by
   sorry
 ```
+:::
+
+::: lean exr:chor-lean-char-one
 :::
 
 ::: exercise exr:chor-orthogonality-proof {level=3}

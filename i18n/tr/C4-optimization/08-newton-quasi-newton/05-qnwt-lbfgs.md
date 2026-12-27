@@ -1,7 +1,7 @@
 ---
 title: Sınırlı bellek
 source: content/C4-optimization/08-newton-quasi-newton/05-qnwt-lbfgs.md
-source_hash: "3f4d0b31"
+source_hash: "a7cec1e9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Yöntem Nocedal'a aittir [@nocedal1980]. $\gamma_k$ sayısı, son adım boyunca 
 
 ## İki döngülü indirgeme
 
-::: proposition prop:qnwt-two-loop (İki döngülü indirgeme)
+::: proposition prop:qnwt-two-loop (İki döngülü indirgeme) {lean="none: the proof that the two loops give the product needs a long induction on the stored pairs"}
 $s_i^{\mathsf T} y_i > 0$ olan, en eskiden başlayarak sıralanmış $(s_i, y_i)$, $i = 1, \dots, m$ çiftleri verilsin. $\sigma_i = 1/(y_i^{\mathsf T} s_i)$ olsun ve $H$, $\gamma I$ matrisine bu çiftlerle bu sırada uygulanan güncellemelerin @eq:qnwt-bfgs-h sonucu olsun. $g \in \mathbb{R}^n$ için $q_m = g$ alın ve $i = m, \dots, 1$ için şunları hesaplayın:
 $$ a_i = \sigma_i s_i^{\mathsf T} q_i , \qquad q_{i-1} = q_i - a_i y_i . $$
 Sonra $r_0 = \gamma q_0$ alın ve $i = 1, \dots, m$ için $r_i = r_{i-1} + (a_i - \sigma_i y_i^{\mathsf T} r_{i-1}) s_i$ hesaplayın. Bu durumda $r_m = H g$ olur. $\sigma_i$ sayıları saklanırsa özyineleme $4mn + n + 2m$ çarpma yapar.
@@ -28,7 +28,7 @@ Sonra $r_0 = \gamma q_0$ alın ve $i = 1, \dots, m$ için $r_i = r_{i-1} + (a_i 
 $$ H = V_m^{\mathsf T} \cdots V_1^{\mathsf T} (\gamma I) V_1 \cdots V_m + \sum_{i=1}^m \sigma_i V_m^{\mathsf T} \cdots V_{i+1}^{\mathsf T} s_i s_i^{\mathsf T} V_{i+1} \cdots V_m . $$
 $V_i q = q - (\sigma_i s_i^{\mathsf T} q) y_i$ olduğundan ilk döngü $q_{i-1} = V_i \cdots V_m g$ değerini hesaplar ve $a_i$, $i$ numaralı terimin $\sigma_i s_i^{\mathsf T} V_{i+1} \cdots V_m g$ çarpanıdır. $V_i^{\mathsf T} r = r - (\sigma_i y_i^{\mathsf T} r) s_i$ olduğundan ikinci döngü $r_i = V_i^{\mathsf T} r_{i-1} + a_i s_i$ değerini oluşturur. Çarpanları içten dışa doğru uygular ve her terimi sırası gelince ekler. Her döngü adımı $2n + 1$ çarpma, ölçekleme ise $n$ çarpma yapar. Ayrıntılar için @exr:qnwt-two-loop-proof alıştırmasına bakın. `TestTwoLoop`, özyinelemeyi $\mathbb{R}^3$ içinde $\gamma I$ matrisinin üç açık güncellemesiyle karşılaştırır ve $10^{-12}$ düzeyinde uyum bulur.
 
-::: algorithm alg:qnwt-lbfgs (L-BFGS)
+::: algorithm alg:qnwt-lbfgs (L-BFGS) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Girdi: $f$ ve gradyanı, bir başlangıç noktası $x_0$, bellek $m$ ve bir tolerans $\varepsilon$.
 1. $x = x_0$ ve $g = \nabla f(x)$ olsun; henüz saklanan çift yoktur
 2. $\lVert g \rVert \ge \varepsilon$ olduğu sürece:

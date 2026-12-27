@@ -1,7 +1,7 @@
 ---
 title: "Kohomoloji"
 source: content/G5-algebraic-topology/09-cohomology/04-coh-cohomology.md
-source_hash: "0978db92"
+source_hash: "bdd3e688"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Kozincir komplekslerinin başlıca kaynağı bir zincir kompleksinin dualidir. $
 $$ \operatorname{Hom}(C, G)^n = \operatorname{Hom}(C_n, G) , \qquad \delta \varphi = \varphi \circ \partial_{n+1} . $$ {#eq:coh-dual}
 O zaman $\delta \delta \varphi = \varphi \circ \partial \circ \partial = 0$'dır, dolayısıyla bu bir kozincir kompleksidir. Kohomolojisi için $H^n(C; G)$ yazarız. Bir $f \colon C \to C'$ zincir dönüşümü, $f^\sharp \varphi = \varphi \circ f$ olan bir $f^\sharp \colon \operatorname{Hom}(C', G) \to \operatorname{Hom}(C, G)$ kozincir dönüşümü verir.
 
-::: lemma lem:coh-dual (Zincir dönüşümlerinin ve dizilerin dualleri)
+::: lemma lem:coh-dual (Zincir dönüşümlerinin ve dizilerin dualleri) {lean="none: this library has not stated it yet"}
 $G$ değişmeli bir grup olsun.
 
 1. $s$, $f, g \colon C \to C'$ zincir dönüşümleri arasında bir zincir homotopisi ise, $s^\sharp \varphi = \varphi \circ s$ olan $s^\sharp$, $f^\sharp$ ile $g^\sharp$ arasında bir kozincir homotopisidir. Demek ki bir $f$ zincir homotopi denkliği $f^* \colon H^n(C'; G) \to H^n(C; G)$ izomorfizmalarını indükler.
@@ -39,7 +39,7 @@ $g f$ ve $f g$ birim dönüşümlere homotop ise $f^\sharp g^\sharp$ ve $g^\shar
 
 ## Tekil kohomoloji
 
-::: definition def:coh-cohomology (Tekil kohomoloji)
+::: definition def:coh-cohomology (Tekil kohomoloji) {lean="none: Mathlib has singular homology, but not singular cohomology"}
 $X$ bir uzay, $A \subseteq X$ bir alt uzay ve $G$ değişmeli bir grup olsun. Tekil $n$-kozincirlerin grubu $C^n(X; G) = \operatorname{Hom}(C_n(X), G)$, yani $X$'in tekil $n$-simplekslerinden $G$'ye giden fonksiyonların grubudur. $X$'in, katsayıları $G$'de olan **tekil kohomoloji**si (singular cohomology) şudur:
 $$ H^n(X; G) = H^n(\operatorname{Hom}(C_\bullet(X), G)) . $$
 $C^n(X, A; G) = \operatorname{Hom}(C_n(X, A), G)$ ile bağıl grup $H^n(X, A; G)$'dir. $H^n(X) = H^n(X; \mathbb{Z})$ yazarız.
@@ -47,7 +47,7 @@ $C^n(X, A; G) = \operatorname{Hom}(C_n(X, A), G)$ ile bağıl grup $H^n(X, A; G)
 
 $C_n(X, A)$, $X$'in $A$ içinde olmayan simpleksleri üzerinde serbest olduğundan, $C^n(X, A; G)$'nin bir kozinciri, $X$ üzerinde, $A$'nın simplekslerinde $0$ olan bir kozincirdir. Bir $f \colon X \to Y$ dönüşümü, $f^\sharp \varphi = \varphi \circ f_\sharp$ kozincir dönüşümünü ve $f^* \colon H^n(Y; G) \to H^n(X; G)$ dönüşümlerini verir. Burada $(g f)^* = f^* g^*$'dır. $0$ derecesinde bir kozincir $X$'in noktalarından $G$'ye giden bir fonksiyondur ve $H^0(X; G)$, $X$'in yol bileşenlerinin kümesinden $G$'ye giden fonksiyonların grubudur (@exr:coh-h0).
 
-::: theorem thm:coh-cohomology-axioms (Tekil kohomolojinin özellikleri)
+::: theorem thm:coh-cohomology-axioms (Tekil kohomolojinin özellikleri) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $G$ değişmeli bir grup olsun.
 
 1. *Homotopi.* $f, g \colon X \to Y$ homotop ise $f^* = g^* \colon H^n(Y; G) \to H^n(X; G)$'dir.
@@ -77,7 +77,7 @@ Bir $X$ Delta kompleksi için $C^\Delta_\bullet(X)$ simpleksel zincirleri $X$'in
 
 Bir $X$ CW kompleksi için Bölüm 8, $C^{\mathrm{CW}}_\bullet(X)$ hücresel zincir kompleksini kurar (@def:cell-cellular-complex). Bu, $n$-hücreler üzerinde serbesttir ve duali $H^n_{\mathrm{CW}}(X; G)$ hücresel kohomolojisini verir.
 
-::: proposition prop:coh-cellular (Simpleksel ve hücresel kohomoloji)
+::: proposition prop:coh-cellular (Simpleksel ve hücresel kohomoloji) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 $G$ değişmeli bir grup olsun.
 
 1. Bir $X$ Delta kompleksi için @thm:shom-simplicial-singular teoremindeki $\theta$ dönüşümü $\theta^* \colon H^n(|X|; G) \to H^n_\Delta(X; G)$ izomorfizmalarını indükler.

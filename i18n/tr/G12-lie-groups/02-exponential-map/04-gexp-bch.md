@@ -1,7 +1,7 @@
 ---
 title: "Baker, Campbell ve Hausdorff'un formülü"
 source: content/G12-lie-groups/02-exponential-map/04-gexp-bch.md
-source_hash: "dfe36b1b"
+source_hash: "61026f32"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -108,6 +108,9 @@ Heisenberg cebiri için (@eq:gliea-heisenberg) $c = 2$'dir ve tam olarak $X * Y 
 
 ::: definition def:gexp-locally-isomorphic (Yerel olarak izomorf gruplar)
 $G$ ve $H$ iki Lie grubu olsun. $e$'nin $G$ ve $H$ içindeki komşulukları arasında, $gh \in U$ olan bütün $g, h \in U$ için $f(gh) = f(g) f(h)$ koşulunu sağlayan bir $f \colon U \to V$ difeomorfizması varsa $G$ ve $H$'ye **yerel olarak izomorf gruplar** (locally isomorphic groups) denir.
+:::
+
+::: lean def:gexp-locally-isomorphic
 :::
 
 ::: corollary cor:gexp-local-group (Yerel izomorfizma) {lean="none: the proof needs the Baker, Campbell and Hausdorff formula, which Mathlib does not have"}

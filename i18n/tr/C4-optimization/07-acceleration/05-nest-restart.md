@@ -1,7 +1,7 @@
 ---
 title: Yeniden başlatma ve hızlandırmanın bedeli
 source: content/C4-optimization/07-acceleration/05-nest-restart.md
-source_hash: "c367ff8d"
+source_hash: "bb9e8b1b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Büyük bir momentum minimum noktasından uzakta yardımcı olur, yakınında za
 O'Donoghue ve Candès'e [@odonoghue2015] ait olan ve @alg:nest-agd algoritmasında yapılan şu değişikliğe fonksiyon değerleriyle **uyarlamalı yeniden başlatma** (adaptive restart) denir. Bir adım $f(x_{k+1}) > f(x_k)$ verirse yöntem $x_{k+1}$ noktasını tutar, $t = 1$ ve $y_{k+1} = x_{k+1}$ yapar ve devam eder.
 :::
 
-::: algorithm alg:nest-restart (Uyarlamalı yeniden başlatmalı Nesterov yöntemi)
+::: algorithm alg:nest-restart (Uyarlamalı yeniden başlatmalı Nesterov yöntemi) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Girdi: $f$ ve gradyanı, $L$ sabiti, bir $x_0$ başlangıç noktası ve bir $n$ adım sayısı.
 1. $x = y = x_0$ ve $t = 1$ olsun; $f(x)$ değerini kaydedin
 2. $k = 0, 1, \dots, n - 1$ için:
@@ -68,7 +68,7 @@ O'Donoghue ve Candès, $\langle \nabla f(y_k), x_{k+1} - x_k \rangle > 0$ olduğ
 
 O'Donoghue ve Candès uyarlamalı yeniden başlatmayı kuadratik fonksiyonlarda inceler. Sabit aralıklarla yeniden başlatmanın doğrusal bir hızı vardır ve bunun ispatı kısadır.
 
-::: proposition prop:nest-restart-linear (Sabit yeniden başlatma)
+::: proposition prop:nest-restart-linear (Sabit yeniden başlatma) {lean="none: the proof needs the convergence rate of the accelerated method, which Mathlib does not have"}
 $f$, minimum noktası $x^*$ olan $\mu$-kuvvetli dışbükey ve L-pürüzsüz bir fonksiyon olsun ve $K \ge 1$ sayısı $K + 1 \ge \sqrt{8 \kappa}$ koşulunu sağlasın. @alg:nest-agd algoritmasını $\hat x_0 = x_0$ noktasından $K$ adım çalıştırın ve son yinelemeye $\hat x_1$ deyin. $\hat x_1$ noktasından $t = 1$ ile yeniden başlatıp $K$ adım daha çalıştırın ve böyle sürdürün. O zaman her $j \ge 0$ için şu eşitsizlik geçerlidir:
 $$ f(\hat x_j) - f^* \le 2^{-j} \big( f(x_0) - f^* \big) . $$ {#eq:nest-restart-linear}
 :::
@@ -91,7 +91,7 @@ Hızlandırma, gradyandaki hatalara gradyan inişinden daha duyarlıdır. Gradya
 
 Adım $0$'a yakınsarken gradyan inişi, $X' = -\nabla f(X)$ gradyan akışını izler. Su, Boyd ve Candès Nesterov yönteminin limitini buldu [@su2016].
 
-::: proposition prop:nest-ode (Nesterov yönteminin diferansiyel denklemi)
+::: proposition prop:nest-ode (Nesterov yönteminin diferansiyel denklemi) {lean="none: the limit of the iterates to the solution of a differential equation is not in Mathlib"}
 $f$ dışbükey ve L-pürüzsüz olsun ve bir $x^*$ minimum noktası olsun. @alg:nest-agd algoritmasını $1/L$ yerine $s \le 1/L$ adımıyla çalıştırın. $s \to 0$ iken $x_k$ yinelemeleri, $t = k \sqrt{s}$ anında şu denklemin $X(t)$ çözümünü izler:
 $$ X'' + \frac{3}{t} X' + \nabla f(X) = 0 , \qquad X(0) = x_0 , \quad X'(0) = 0 . $$ {#eq:nest-ode}
 Her $t > 0$ için şu eşitsizlik geçerlidir:

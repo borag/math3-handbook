@@ -1,7 +1,7 @@
 ---
 title: Katlı kökler ve türev
 source: content/A5-galois-theory/04-separability-normality/01-sepn-derivative.md
-source_hash: "83a616eb"
+source_hash: "015786bd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ N1'de $x^n$ ifadesinin türevi, fark bölümlerinin limiti olarak bulunur ve $nx
 $K$ bir cisim olsun ve $f = a_0 + a_1x + a_2x^2 + \dots + a_nx^n \in K[x]$ olsun. $f$ polinomunun **formal türev**i (formal derivative) şu polinomdur:
 $$ f' = a_1 + 2a_2x + 3a_3x^2 + \dots + na_nx^{n-1} \in K[x] . $$
 Burada $ia_i$, $a_i + \dots + a_i$ toplamı anlamına gelir ve toplamda $i$ terim vardır. Bu, $a_i$ ile $K$ cisminin $i \cdot 1$ elemanının çarpımıdır.
+:::
+
+::: lean def:sepn-formal-derivative
 :::
 
 $\mathbb{R}$ üzerinde bu, kuvvet kuralı ve doğrusallık sayesinde N1'deki türevdir. A4, Bölüm 6 aynı tanımı kullandı ve $Df$ yazdı (@lem:irrt-squarefree). Formal türev limit gerektirmez, bu yüzden limitin hiçbir anlam taşımadığı $\mathbb{F}_p$ üzerinde de çalışır.
@@ -29,6 +32,9 @@ $f, g \in K[x]$, $c \in K$ ve $n \geq 1$ olsun. O zaman
 
 ::: proof
 Madde 1 ve madde 4 tanımdan, katsayı katsayı gelir. Madde 2'nin iki tarafı da sabit $g$ için $f$'de, sabit $f$ için $g$'de doğrusaldır. Bu yüzden madde 2'yi $f = x^i$ ve $g = x^j$ için kontrol etmek yeterlidir. Sol taraf $(i + j)x^{i+j-1}$ olur. Sağ taraf $ix^{i-1}x^j + x^ijx^{j-1}$ olur ve aynıdır. Madde 3, madde 2'den $n$ üzerinden tümevarımla çıkar: $(f^{n+1})' = (f^n)'f + f^nf' = nf^{n-1}f'f + f^nf' = (n + 1)f^nf'$.
+:::
+
+::: lean prop:sepn-derivative-rules
 :::
 
 Analizdeki bazı kurallar geçerli kalır, bazıları kalmaz. Karakteristik 0'da $f'$ polinomunun derecesi $\deg f - 1$'dir, çünkü baş katsayı $na_n$ sıfır değildir. Karakteristik $p$'de $n$ çarpanı sıfır olabilir.
@@ -60,6 +66,9 @@ $m = 1$ ise $f'(\alpha) = g(\alpha) \neq 0$ olur. $m \geq 2$ ise $(x - \alpha)^{
 3. @thm:splf-existence gereğince $f$'nin üzerinde parçalandığı bir $L$ genişlemesi vardır. $\alpha$ bir genişlemede katlı kökse, madde 1 gereğince $x - \alpha$ hem $f$'yi hem $f'$'yi böler, dolayısıyla $d$'yi böler ve $d \neq 1$ olur. $d \neq 1$ ise $d$, $f$'yi böler, bu yüzden $d$, $L$ üzerinde parçalanır (@prop:splf-split-factors). $d$'nin her kökü hem $f$'nin hem $f'$'nin köküdür, dolayısıyla madde 1 gereğince katlı köktür. Aynı argüman, katlı köklerin tam olarak $d$'nin kökleri olduğunu gösterir.
 
 4. $f'$ formülünde ikinci çarpanın $\alpha$'daki değeri $m\,g(\alpha)$'dır. Karakteristik 0'da bu sıfır değildir. Yani $(x - \alpha)^{m-1}$, $f'$'yi böler ve $(x - \alpha)^m$ bölmez.
+:::
+
+::: lean thm:sepn-multiple-root
 :::
 
 Teoremi yararlı kılan şey madde 2'dir. $f$'nin katlı kökü olup olmadığını öğrenmek için $K[x]$ dışına hiç çıkmayız: $f$ ve $f'$ üzerinde Öklid algoritması, elimizde hiçbir kök olmadan soruyu cevaplar.

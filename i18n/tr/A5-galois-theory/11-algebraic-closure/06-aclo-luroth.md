@@ -1,7 +1,7 @@
 ---
 title: Saf aşkın genişlemeler ve Lüroth teoremi
 source: content/A5-galois-theory/11-algebraic-closure/06-aclo-luroth.md
-source_hash: "f65f4394"
+source_hash: "5cdce9de"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Aşkınlık derecesi $n$ olan en basit genişlemeler, rasyonel fonksiyonlar cisi
 
 ::: definition def:aclo-pure (Saf aşkın genişleme)
 $K$ üzerinde cebirsel bağımsız bir $B$ kümesi için $L = K(B)$ ise $L/K$ genişlemesine **saf aşkın genişleme** (purely transcendental extension) denir.
+:::
+
+::: lean def:aclo-pure
 :::
 
 O zaman $B$ bir aşkınlık tabanıdır ve $L$, $x_b$, $b \in B$ değişkenlerindeki rasyonel fonksiyonlar cismine izomorftur. @thm:aclo-degree-invariant gereğince her $L/K$ genişlemesi, saf aşkın bir genişlemenin cebirsel genişlemesidir: @fig:aclo-tower içindeki gibi $K \subseteq K(B) \subseteq L$.
@@ -30,6 +33,9 @@ $m = \max(\deg f, \deg g)$ ve $F(X) = f(X) - u\,g(X)$ olsun. O zaman $F(t) = 0$.
 Geriye $F$'nin $K(u)$ üzerinde indirgenemez olduğunu göstermek kalır. $F$'yi $K[u][X] = K[X][u]$ içinde bir eleman olarak görün. $K[X]$ üzerinde $u$'ya göre bir polinom olarak $F = f(X) - g(X)\,u$'dur; derecesi 1'dir ve katsayıları $f$ ile $g$ aralarında asaldır. $K[X][u]$ içindeki bir çarpanlara ayırmada çarpanlardan birinin $u$'ya göre derecesi 0'dır; bu, hem $f$'yi hem $g$'yi bölen bir $h(X)$ polinomudur. Yani $h$ sabittir ve $F$, $K[u][X]$ içinde indirgenemezdir. $F$, $K[u]$ üzerinde ilkeldir, çünkü katsayılarının ortak bir çarpanı $X$'e göre derecesi 0 olan bir çarpan olurdu. @prop:pring-irreducible-over-fraction-field gereğince $F$, $K(u)[X]$ içinde indirgenemezdir.
 :::
 
+::: lean lem:aclo-rational-degree
+:::
+
 Böylece $[\mathbb{Q}(t) : \mathbb{Q}(t^2)] = 2$ olur ve minimal polinom $X^2 - t^2$'dir. Özel olarak, ancak ve ancak $ad - bc \neq 0$ olmak üzere $u = (at + b)/(ct + d)$ ise $K(u) = K(t)$ olur.
 
 ## Lüroth teoremi
@@ -38,6 +44,9 @@ Sıradaki sonuç, Lüroth'un 1876'da ispatladığı **Lüroth teoremi**dir (Lür
 
 ::: theorem thm:aclo-luroth (Lüroth teoremi)
 $t$, $K$ üzerinde aşkın olsun ve $M$, $K \subsetneq M \subseteq K(t)$ olan bir cisim olsun. O zaman bir $u \in M$ için $M = K(u)$ olur. Yani $M$, $K$ üzerinde aşkınlık derecesi 1 olan saf aşkın bir genişlemedir.
+:::
+
+::: lean thm:aclo-luroth
 :::
 
 İspat, $u$'yu $t$'nin $M$ üzerindeki minimal polinomunun katsayıları arasında bulur. Beş adımda ilerler.
@@ -76,6 +85,9 @@ $$ x = \frac{1 - t^2}{1 + t^2} , \qquad y = \frac{2t}{1 + t^2} . $$
 
 ::: proof
 $t$ elemanı $K(x, y)$ içindedir; $x$ aşkın olduğundan $1 + x \neq 0$ olduğuna dikkat edin. $y = t(1 + x)$ ve $y^2 = 1 - x^2 = (1 - x)(1 + x)$ eşitliklerinden $t^2(1 + x)^2 = (1 - x)(1 + x)$ elde ederiz. $1 + x$'e bölünce $t^2(1 + x) = 1 - x$ olur. Yani $x(1 + t^2) = 1 - t^2$. $1 + t^2$ sıfır olsaydı sol taraf 0 olurdu, sağ taraf ise $1 - t^2 = 2 \neq 0$ olurdu. Demek ki $1 + t^2 \neq 0$ ve $x = (1 - t^2)/(1 + t^2)$, sonra $y = t(1 + x) = 2t/(1 + t^2)$. Yani $x, y \in K(t)$ ve $K(x, y) = K(t)$. Cismin aşkınlık derecesi 1'dir, bu yüzden $t$ aşkındır.
+:::
+
+::: lean prop:aclo-circle
 :::
 
 @fig:aclo-circle içindeki resim, bu doğrulardan üçünü ve verdikleri rasyonel noktaları gösterir.

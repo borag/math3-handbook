@@ -1,7 +1,7 @@
 ---
 title: "Noktasal ergodik teorem"
 source: content/N16-ergodic-theory/03-ergodic-theorems/05-bkh-pointwise.md
-source_hash: "1dd580d1"
+source_hash: "5e911c31"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Sabit tutulan $K$ için son fonksiyon, birinci kısma göre hemen her yerde $0$'
 İkiye katlama dönüşümünün yirmi yörüngesi boyunca $f = 1_{[0, 1/2)}$ fonksiyonunun $A_N f$ ortalamaları; $N$ logaritmik ölçektedir. Hepsi $\frac12$'ye yaklaşır, her biri kendi zamanlarında.
 :::
 
-Bu sistem ergodiktir ve bütün yörüngelerin limiti aynıdır. Sonraki örnekte iki limit vardır.
+Bu sistem ergodiktir ve hemen hemen bütün yörüngelerin limiti aynıdır. Sonraki örnekte iki limit vardır.
 
 ::: example ex:bkh-two-parts (İki ergodik parça)
 $T$, $[0, 1)$'in her yarısını ikiye katlayarak kendisine göndersin: $[0, \frac12)$ üzerinde $Tx = 2x \bmod \frac12$ ve $[\frac12, 1)$ üzerinde $Tx = \frac12 + \big( 2(x - \frac12) \bmod \frac12 \big)$ olsun. Her yarı, ikiye katlama dönüşümünün $\frac12$ ile ölçeklenmiş bir kopyasını taşır. Demek ki $T$, $m$'yi korur ve değişmez bir kümenin her yarıyla kesişimi ya bir sıfır ölçülü kümedir ya da o yarının hemen hemen tümüdür. Sıfır ölçülü kümeler farkıyla $\mathcal{I}$ şunlardan oluşur: $\emptyset$, iki yarı ve $[0, 1)$. Koşullu beklenen değer, $x$'i içeren yarı üzerindeki ortalamadır. $f(x) = x^2$ için bu şunu verir:

@@ -1,7 +1,7 @@
 ---
 title: "İlk uygulamalar"
 source: content/G5-algebraic-topology/02-fundamental-group/06-fgrp-applications.md
-source_hash: "602d1585"
+source_hash: "6b6810b8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Bu, önceki ciltlerin üç iddiasını karara bağlar. G1, Tietze teoreminden (@
 
 ## Sabit noktalar
 
-::: theorem thm:fgrp-brouwer (Düzlemde Brouwer sabit nokta teoremi)
+::: theorem thm:fgrp-brouwer (Düzlemde Brouwer sabit nokta teoremi) {lean="none: the proof needs the retraction of the disc onto its boundary along rays, and it is long"}
 Her $g \colon D^2 \to D^2$ dönüşümünün bir sabit noktası, yani $g(x) = x$ olan bir $x$ noktası vardır.
 :::
 
@@ -66,7 +66,7 @@ dolayısıyla $g_t$'nin $|z| = R$ çemberi üzerinde kökü yoktur. Yine @lem:fg
 
 ## Küreler ve uzayın boyutu
 
-::: proposition prop:fgrp-sphere (Küreler basit bağlantılıdır)
+::: proposition prop:fgrp-sphere (Küreler basit bağlantılıdır) {lean="none: this library has not stated it yet"}
 $n \ge 2$ için $S^n$ küresi basit bağlantılıdır.
 :::
 
@@ -76,7 +76,7 @@ $n \ge 2$ için $S^n$ küresi basit bağlantılıdır.
 $S^2$ üzerinde, bir noktadan uzağa itilen bir ilmek. (a) $x_0$'da, $N$ noktasından geçen bir ilmek. (b) Her kısa parçanın yerine bir büyük çember yayı konduktan sonra ilmek. Yeni ilmek $N$'den geçmez ve düzleme homeomorf olan $S^2 \setminus \{ N \}$'de $x_0$'a büzülür.
 :::
 
-::: corollary cor:fgrp-plane-not-space (Düzlem uzay değildir)
+::: corollary cor:fgrp-plane-not-space (Düzlem uzay değildir) {lean="none: the proof needs that the spheres are simply connected, which this library has not stated yet"}
 $n \ge 3$ için $\mathbb{R}^2$ düzlemi $\mathbb{R}^n$'ye homeomorf değildir.
 :::
 
@@ -90,7 +90,7 @@ Bu, G1'in @prop:tcon-r-r2 önermesinden sonra ve N3'ün @ex:mcon-line-plane örn
 
 Her $z$ için $h(-z) = -h(z)$ ise bir $h \colon S^1 \to S^1$ dönüşümüne tek dönüşüm denir.
 
-::: lemma lem:fgrp-odd-degree (Çemberin tek dönüşümleri)
+::: lemma lem:fgrp-odd-degree (Çemberin tek dönüşümleri) {lean="none: the statement uses the degree of a map of the circle, which this library has not defined yet"}
 Bir $h \colon S^1 \to S^1$ tek dönüşümünün derecesi tek sayıdır.
 :::
 
@@ -99,7 +99,7 @@ $\tilde{f}$, $h \circ \omega_1$'in bir yükseltmesi olsun. $s \in [0, \frac12]$ 
 $$ \deg h = \bigl( \tilde{f}(1) - \tilde{f}(\tfrac12) \bigr) + \bigl( \tilde{f}(\tfrac12) - \tilde{f}(0) \bigr) = (k + \tfrac12) + (k + \tfrac12) = 2k + 1 . $$
 :::
 
-::: theorem thm:fgrp-borsuk-ulam-two (Küre için Borsuk-Ulam teoremi)
+::: theorem thm:fgrp-borsuk-ulam-two (Küre için Borsuk-Ulam teoremi) {lean="none: the proof needs that an odd map of the circle has odd degree, which this library has not stated yet"}
 Her $f \colon S^2 \to \mathbb{R}^2$ dönüşümü için $f(x) = f(-x)$ olan bir $x$ noktası vardır.
 :::
 

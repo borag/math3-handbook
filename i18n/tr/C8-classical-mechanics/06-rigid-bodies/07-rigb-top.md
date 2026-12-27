@@ -1,7 +1,7 @@
 ---
 title: "Ağır topaç"
 source: content/C8-classical-mechanics/06-rigid-bodies/07-rigb-top.md
-source_hash: "73089087"
+source_hash: "d9182989"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Dönen bir topaç, yer çekimi onu aşağı çektiği hâlde devrilmez. Ekseni d
 
 ::: definition def:rigb-heavy-top (Ağır topaç)
 Uzayın sabit $-g\,\mathbf{e}_3$ yer çekiminde bulunan, sabit noktası $\mathbf{0}$ olan ve cisimdeki $\mathbf{c} \ne \mathbf{0}$ kütle merkezi sabit nokta olmayan bir katı cisme **ağır topaç** (heavy top) denir. Sabit nokta etrafındaki asal momentler için $I_1 = I_2$ ve $l > 0$ olmak üzere $\mathbf{c} = l\,\mathbf{e}_3$ ise ona **Lagrange topacı** (Lagrange top) denir.
+:::
+
+::: lean def:rigb-heavy-top
 :::
 
 Potansiyel enerji, kütle merkezinin yüksekliğinin $mg$ katıdır: $U(R) = mg\,(R\mathbf{c}) \cdot \mathbf{e}_3$. $\boldsymbol{\gamma} = R^{\mathsf T}\mathbf{e}_3$, cisim çatısındaki yukarı yön olsun. Yer çekiminin cisimdeki torku $\mathbf{N} = \mathbf{c} \times (-mg\boldsymbol{\gamma})$'dır. Uzayda sabit olan bir vektör cisimde döner, dolayısıyla @eq:rigb-torque ile
@@ -34,6 +37,9 @@ $$ M_3 = \frac{\partial L}{\partial\psi'} = I_3(\psi' + \varphi'\cos\theta) , \q
 Enerji @thm:lagm-energy gereğince sabittir. Öbürleri için, açıların işe yaramadığı $\theta = 0$ ve $\theta = \pi$'de de geçerli olan @eq:rigb-heavy denklemlerini kullanırız. $\mathbf{c} = l\mathbf{e}_3$ ile $\boldsymbol{\gamma} \times \mathbf{c}$'nin üçüncü bileşeni $0$'dır, $\mathbf{M} \times \boldsymbol{\Omega}$'nınki ise $(I_1 - I_2)\Omega_1\Omega_2 = 0$'dır. Demek ki $M_3' = 0$'dır. Uzayda $\mathbf{x} \times (-mg\,\mathbf{e}_3)$ torku $\mathbf{e}_3$'e diktir, dolayısıyla $M_z' = 0$'dır.
 
 $M_3$'ün formülü @eq:rigb-euler-omega içindeki üçüncü satırdır. @eq:rigb-euler-angles gereğince $\boldsymbol{\gamma} = (\sin\theta\sin\psi, \sin\theta\cos\psi, \cos\theta)$'dır, dolayısıyla $I_1(\Omega_1\gamma_1 + \Omega_2\gamma_2) = I_1\varphi'\sin^2\theta$'dır. İki ifade de @eq:rigb-top-lagrangian ile verilen Lagranjiyenin türevleridir.
+:::
+
+::: lean prop:rigb-top-integrals
 :::
 
 ## Bir serbestlik derecesi
@@ -59,6 +65,9 @@ $$ f_e(u) = \frac{2}{I_1}(1 - u^2)(e - mgl\,u) - \frac{(M_z - M_3u)^2}{I_1^2} = 
 Bu, $u$'ya göre başkatsayısı pozitif, derecesi $3$ olan bir polinomdur ve $f_e(1) < 0$ ile $f_e(-1) < 0$'dır. Demek ki bir $u_3 > 1$ sıfırı ve $(-1, 1)$'de, katlılıkla sayıldığında, en çok iki sıfırı vardır. İki uçta da $U_{\mathrm{eff}} \to \infty$ olduğundan $U_{\mathrm{eff}}$'in bir minimumu vardır. $\theta_0$ herhangi bir kritik nokta, $e = U_{\mathrm{eff}}(\theta_0)$ ve $u_0 = \cos\theta_0$ olsun. O zaman $f_e$ ve $f_e'$, $u_0$'da sıfırdır. Demek ki $c > 0$ ile $f_e(u) = c\,(u - u_0)^2(u - u_3)$'tür ve bu, öbür bütün $u \in (-1, 1)$'lerde negatiftir. Demek ki öbür bütün açılarda $U_{\mathrm{eff}} > e$'dir ve $\theta_0$ biricik minimum ve biricik kritik noktadır. $f_e''(u_0) = 2c(u_0 - u_3) < 0$'dan $U_{\mathrm{eff}}''(\theta_0) > 0$ elde ederiz.
 
 Madde 3. $E_* = U_{\mathrm{eff}}(\theta_0)$ ise $\theta = \theta_0$'dır. Aksi hâlde $E_*$ daha büyüktür. 2\. madde gereğince $U_{\mathrm{eff}}$, $(0, \theta_0)$'da azalır, $(\theta_0, \pi)$'de artar, dolayısıyla $E_*$ değerini her iki yanda tam olarak birer noktada, $U_{\mathrm{eff}}' \ne 0$ ile alır. @prop:phpl-period gereğince $\theta$ bu ikisi arasında periyodiktir.
+:::
+
+::: lean prop:rigb-top-reduction
 :::
 
 $\theta$'nın hareketine nütasyon, $\varphi$'nin hareketine presesyon denir. @eq:rigb-top-rates gereğince presesyon, $\cos\theta = M_z/M_3$ olan yerde yön değiştirir. Bu açı kesin olarak $\theta_1$ ile $\theta_2$ arasındaysa eksenin yolunda ilmekler vardır. Dışarıdaysa yol bir dalgadır. $\theta_1$ ise yolun, @fig:rigb-top-nutation içindeki gibi, sivri uçları vardır. $\lvert M_z\rvert = \lvert M_3\rvert$ durumu özen gerektirir, çünkü o zaman eksen düşey olabilir.
@@ -89,6 +98,9 @@ $$ V = \frac{1}{2I_1}\Bigl\lvert\mathbf{x} - \frac p2\mathbf{y}\Bigr\rvert^2 + \
 $p_0^2 \ge 4I_1mgl$ olmak üzere $p_0 = I_3\Omega_3$ olsun ve bir hareket dik dönmenin yakınından başlasın. Hareketin $p$ sabiti $p_0$'a, $V$ ise $0$'a yakındır. $s$'nin katsayısı negatif olabilir, ama en az $-\eta$'dır; burada $\eta \ge 0$ istediğimiz kadar küçüktür. $s \le 2$ olduğundan @eq:rigb-sleeping-v, bütün anlarda, şunu verir:
 $$ \frac{p^2}{8I_1}s^2 \le V + 2\eta , \qquad \frac{1}{2I_1}\Bigl\lvert\mathbf{x} - \frac p2\mathbf{y}\Bigr\rvert^2 \le V + 2\eta $$
 $p_0$'a yakın $p$ için $p^2 \ge p_0^2/2 > 0$ olduğundan önce $s$, sonra $\mathbf{y}$, sonra da $\mathbf{x}$ küçük kalır. Demek ki $\boldsymbol{\gamma}$, $\mathbf{e}_3$'ün, $\boldsymbol{\Omega}$ ise $\Omega_3\mathbf{e}_3$'ün yakınında kalır.
+:::
+
+::: lean prop:rigb-sleeping-top
 :::
 
 Arnold kesin eşitsizliği ifade eder [@arnold1989, §31]. $s^2$'li terim sayesinde eşitlik durumu da kararlıdır.

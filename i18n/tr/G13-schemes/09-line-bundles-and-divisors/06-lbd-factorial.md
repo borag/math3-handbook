@@ -1,7 +1,7 @@
 ---
 title: "İkisi ne zaman uyuşur"
 source: content/G13-schemes/09-line-bundles-and-divisors/06-lbd-factorial.md
-source_hash: "32c86f96"
+source_hash: "91b9fa24"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ tanımlıdır. Toplam @lem:lbd-finite gereğince sonludur, çünkü $U_i$'lerden
 
 ::: definition def:lbd-factorial (Yerel faktöriyel)
 Bir **yerel faktöriyel şema** (locally factorial scheme), $\mathcal{O}_{X, x}$ yerel halkalarının hepsi tek türlü çarpanlama bölgesi olan bir şemadır.
+:::
+
+::: lean def:lbd-factorial
 :::
 
 ::: theorem thm:lbd-factorial (Weil bölenleri ve Cartier bölenleri) {lean="none: the statement uses Cartier divisors, which Mathlib does not have"}

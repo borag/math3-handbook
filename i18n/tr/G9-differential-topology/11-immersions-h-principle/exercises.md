@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/G9-differential-topology/11-immersions-h-principle/exercises.md
-source_hash: "59cd81a1"
+source_hash: "094640a3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -109,7 +109,7 @@ $S^2$ üzerindeki iki regüler kapalı eğri, ancak ve ancak @ex:hpri-sphere-cur
 1. $\psi(1/z)$'nin, $\psi(z)$'nin kürenin bir dönmesi altındaki görüntüsü olduğunu gösterin. Buradan, $\mathbb{C} \setminus \{0\}$ içindeki regüler bir kapalı $c$ eğrisi için $\psi \circ c$ ve $\psi \circ (1/c)$ eğrilerinin küre üzerinde düzenli homotop olduğu sonucunu çıkarın.
 2. $\operatorname{tn}(1/c) = \operatorname{tn}(c) - 2w$ olduğunu gösterin; burada $w$, $c$'nin $0$ etrafındaki dolanım sayısıdır.
 3. $|k| \geq 2$ olsun. Dönme sayısı $k$ ve $0$ etrafındaki dolanım sayısı $1$ olan bir eğri, bir de dönme sayısı $k$ ve dolanım sayısı $-1$ olan bir eğri bulun.
-4. İspatı bitirin. Kuzey kutbundan geçen eğriler nereye gider?
+4. İspatı bitirin. Kuzey kutbundan geçen eğriler için ne yaparsınız?
 :::
 
 ::: exercise exr:hpri-twice-dimension {level=3}

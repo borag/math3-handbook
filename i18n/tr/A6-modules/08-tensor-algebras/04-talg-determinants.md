@@ -1,7 +1,7 @@
 ---
 title: Değişmeli bir halka üzerinde determinantlar
 source: content/A6-modules/08-tensor-algebras/04-talg-determinants.md
-source_hash: "900b21f6"
+source_hash: "a76eb8c8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $A$, $R$ üzerinde bir $n \times n$ matris olsun. $(x_1, \dots, x_k) \mapsto Ax_1 \wedge \dots \wedge Ax_k$ dönüşümü alterne olduğu için $\Lambda^k(R^n)$ üzerinde bir $\Lambda^k(A)$ doğrusal dönüşümü verir ve $\Lambda^k(AB) = \Lambda^k(A)\Lambda^k(B)$ olur. $\Lambda^n(R^n)$ modülü serbesttir ve tabanı $e_{1 \dots n} = e_1 \wedge \dots \wedge e_n$ elemanıdır.
 
-::: proposition prop:talg-det-top (En üst kuvvet üzerinde determinant)
+::: proposition prop:talg-det-top (En üst kuvvet üzerinde determinant) {lean="none: this library has not stated the formula for the wedge product yet"}
 $R$ üzerindeki her $n \times n$ matris $A$ için şu eşitlik vardır:
 $$ Ae_1 \wedge Ae_2 \wedge \dots \wedge Ae_n = (\det A)\, e_1 \wedge e_2 \wedge \dots \wedge e_n . $$ {#eq:talg-det-top}
 Dolayısıyla $R$ üzerindeki bütün $n \times n$ matrisler $A$ ve $B$ için $\det(AB) = \det A \det B$ olur.
@@ -35,12 +35,18 @@ $$ A \operatorname{adj}(A) = \operatorname{adj}(A) A = (\det A)\, I . $$ {#eq:ta
 $X = (x_{ij})$, $P = \mathbb{Z}[x_{11}, \dots, x_{nn}]$ üzerindeki değişkenler matrisi olsun. $X \operatorname{adj}(X) - (\det X) I$ matrisinin her $g$ elemanı bir polinomdur ve $\mathbb{Q}$ üzerinde @prop:adjugate gereğince her tam sayı noktasında sıfır olur. Bu yüzden @thm:pring-roots ve değişken sayısı üzerinden tümevarımla $g = 0$ olur. Şimdi $x_{ij} \mapsto a_{ij}$ ile tanımlanan $P \to R$ homomorfizmasını uygulayın (@prop:pring-universal, her değişken için bir kez uygulanır). Öbür çarpım da aynıdır.
 :::
 
+::: lean prop:talg-adjugate
+:::
+
 ::: proposition prop:talg-det-unit (Tersinir matrisler)
 $R$ üzerindeki bir $n \times n$ matris $A$ için, ancak ve ancak $\det A$, $R$'nin tersinir bir elemanı ise $A$ tersinirdir. O durumda $A^{-1} = (\det A)^{-1} \operatorname{adj}(A)$ olur.
 :::
 
 ::: proof
 $AB = I$ ise @prop:talg-det-top gereğince $\det A \det B = \det I = 1$ olur, yani $\det A$ tersinirdir. $\det A$ tersinir bir $u$ elemanı ise @eq:talg-adjugate eşitliğinden $u^{-1} \operatorname{adj}(A)$, $A$'nın iki yanlı bir tersidir.
+:::
+
+::: lean prop:talg-det-unit
 :::
 
 ::: example ex:talg-adjugate-zt ($\mathbb{Z}[t]$ üzerinde bir matris)
@@ -71,6 +77,9 @@ Soldan $A^k$ ile çarpıp toplayın. Ardışık terimler birbirini götürür:
 $$ \chi_A(A) = \sum_{k=0}^{n} c_k A^k = \sum_{k=0}^{n} \left( A^k B_{k-1} - A^{k+1} B_k \right) = A^0 B_{-1} - A^{n+1} B_n = 0 . $$
 :::
 
+::: lean thm:talg-cayley-hamilton
+:::
+
 @ex:talg-adjugate-zt içindeki $A$ için $\chi_A(x) = (x - t)^3 - 1$ olur, dolayısıyla $(A - tI)^3 = I$ olur. Gerçekten de $A - tI$, bir $3$-devrin matrisidir.
 
 ## Sonlu üreteçli modüllerin örten dönüşümleri
@@ -81,6 +90,9 @@ $M$ sonlu üreteçli bir $R$-modül ve $f: M \to M$ örten bir $R$-doğrusal dö
 
 ::: proof
 $x \cdot m = f(m)$ ile $M$'yi bir $R[x]$-modülü yapın. $m_1, \dots, m_n$, $M$'yi üretsin. $f$ örten olduğu için bazı $b_{ij} \in R$ değerleri için $m_i = \sum_j b_{ij} x \cdot m_j$ olur. $P = (b_{ij}x)$ alırsak $(I - P)$, $m_j$'lerin oluşturduğu sütunu sıfırlar. $\operatorname{adj}(I - P)$ ile çarpın: @eq:talg-adjugate gereğince $\det(I - P)\, m_j = 0$ olur. Şimdi $\det(I - P) = 1 + x q(x)$ olduğundan her $m$ için $m + q(f)(f(m)) = 0$ olur. $f(m) = 0$ ise $m = 0$ olur.
+:::
+
+::: lean prop:talg-surjective-injective
 :::
 
 @prop:injf-prufer içindeki Prüfer grubunda $p$ ile çarpma örtendir ve çekirdeği $p$ elemanlıdır: bu grup sonlu üreteçli değildir. $\mathbb{Z}$ üzerinde $2$ ile çarpma birebirdir ama örten değildir. Sonuç olarak, $R^n$'yi üreten $n$ eleman bir taban oluşturur.

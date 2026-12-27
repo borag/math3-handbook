@@ -1,7 +1,7 @@
 ---
 title: "Homotopi"
 source: content/A10-homological-algebra/01-chain-complexes/04-chcx-homotopy.md
-source_hash: "d65c8bcb"
+source_hash: "186e09e8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ f^i - g^i = d_B^{i-1} s^i + s^{i+1} d_A^i $$ {#eq:chcx-homotopy}
 Böyle bir homotopi varsa $f$ ile $g$'ye *homotop* denir.
 :::
 
+::: lean def:chcx-homotopy
+:::
+
 Kısaca $f - g = ds + sd$'dir. $s^i$'ler $d$ ile değişmeli olmayabilir. Bunlar @fig:chcx-homotopy içindeki köşegen oklardır.
 
 ::: figure fig:chcx-homotopy {fig=a10-chcx-homotopy width=0.95}
@@ -24,6 +27,9 @@ Bir homotopi. $f^i - g^i$ farkı, $A^i$'den $B^i$'ye bir köşegen oktan geçen 
 
 ::: proposition prop:chcx-homotopy-cohomology (Homotop morfizmalar kohomolojide aynıdır)
 $\mathcal{A}$ bir Abel kategorisi ve $f, g\colon A \to B$ homotop olsun. O zaman her $i$ için $H^i(f) = H^i(g)$ olur.
+:::
+
+::: lean prop:chcx-homotopy-cohomology
 :::
 
 Bunun nedeni, $sd$'nin bir koçevrim üzerinde $0$ olması ve $ds$'nin değerlerinin kosınırlarda olmasıdır. @exr:chcx-homotopy-cohomology ispatı ister.
@@ -36,10 +42,16 @@ Homotop olmak, $\operatorname{Hom}_{\mathsf{Ch}(\mathcal{A})}(A, B)$ üzerinde b
 $f - g = ds + sd$ ve $g - g' = ds' + s'd$ ise $g - f = d(-s) + (-s)d$ ve $f - g' = d(s + s') + (s + s')d$ olur. Ayrıca $f - f = d0 + 0d$'dir. $h$ ve $e$, $d$ ile değişmeli olduğundan $h(ds + sd)e = d(hse) + (hse)d$ olur. $ds + sd$ morfizmaları fark alma altında kapalıdır.
 :::
 
+::: lean prop:chcx-homotopy-ideal
+:::
+
 ## Homotopi kategorisi
 
 ::: definition def:chcx-homotopy-category (Homotopi kategorisi)
 $\mathsf{K}(\mathcal{A})$ **komplekslerin homotopi kategorisi** (homotopy category of complexes), nesneleri $\mathcal{A}$'daki kompleksler olan kategoridir; $\operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(A, B)$ ise $\operatorname{Hom}_{\mathsf{Ch}(\mathcal{A})}(A, B)$ grubunun, $0$'a homotop olan morfizmalara göre bölüm grubudur. Komplekslerin bir morfizması $\mathsf{K}(\mathcal{A})$'da bir izomorfizma ise ona *homotopi denkliği* denir. $1_C$, $0$'a homotop ise $C$ kompleksine **büzülebilir kompleks** (contractible complex) denir.
+:::
+
+::: lean def:chcx-homotopy-category
 :::
 
 Bileşke @prop:chcx-homotopy-ideal gereğince iyi tanımlıdır ve $\mathsf{K}(\mathcal{A})$, biçarpımları $\mathsf{Ch}(\mathcal{A})$'nınkiler olan bir toplamsal kategoridir. Demek ki $gf$ ve $fg$ birim morfizmalara homotop olacak biçimde bir $g\colon B \to A$ varsa $f\colon A \to B$ bir homotopi denkliğidir. Bir kompleks, ancak ve ancak $\mathsf{K}(\mathcal{A})$'da $0$'a izomorf ise büzülebilirdir. @prop:chcx-homotopy-cohomology gereğince kohomoloji, $\mathsf{K}(\mathcal{A})$ üzerinde bir funktördür. $\mathsf{Ch}^+$, $\mathsf{Ch}^-$ ve $\mathsf{Ch}^b$ için $\mathsf{K}^+(\mathcal{A})$, $\mathsf{K}^-(\mathcal{A})$ ve $\mathsf{K}^b(\mathcal{A})$ tam alt kategorilerini elde ederiz.
@@ -58,6 +70,9 @@ $F\colon \mathcal{A} \to \mathcal{B}$ toplamsal olsun. $f$ ile $g$, $s$ ile homo
 
 ::: proof
 Bir toplamsal funktör toplamları ve bileşkeleri korur, dolayısıyla $F(f) - F(g) = dF(s) + F(s)d$ olur.
+:::
+
+::: lean prop:chcx-additive-homotopy
 :::
 
 Bu, @sec:chcx-opening kısmının birinci sorusunu yanıtlar. Kohomolojideki bir eşitliğin nedeni bir homotopi ise eşitlik her toplamsal funktörden sonra kalır. Örneğin üçgeni herhangi bir $M$ değişmeli grubuyla tensörlemek, homolojisi $0$ derecesinde $M$, başka yerlerde $0$ olan bir kompleks verir.

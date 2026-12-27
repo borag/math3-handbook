@@ -1,7 +1,7 @@
 ---
 title: "Bir istisnai sıfır ne kadar yaklaşabilir"
 source: content/T3-analytic-number-theory/06-zero-free-regions/07-anzr-siegel-zero.md
-source_hash: "f10f8e88"
+source_hash: "b1377be2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $q \ge 8$ için $c_1 = \frac{1}{355}$ alınabilir.
 ::: proof
 *Türev.* $q \ge 8$ ve $q$ modülündeki her $\chi \neq \chi_0$ karakteri için şunu gösteriyoruz:
 $$ |L'(\sigma, \chi)| \le 3 \log^2 q \qquad \Big( \sigma \ge 1 - \frac{1}{\log q} \Big) . $$ {#eq:anzr-derivative-l}
-$-L'(\sigma, \chi) = \sum_n \chi(n) \, n^{-\sigma} \log n$'dir. $n \le q$ için $n^{-\sigma} \le \frac1n n^{1/\log q} \le \frac en$'dir. @eq:anzr-pole sınırının ispatındaki gibi, $\frac{\log n}{n}$'nin $n \le q$ üzerinden toplamı en çok $\frac12 \log^2 q + \frac1e$'dir. $n > q$ için $n^{-\sigma} \log n$ fonksiyonu azalandır, çünkü $\sigma \log q \ge \log q - 1 > 1$'dir. @eq:anch-trivial-sum gereğince $\chi(n)$'nin aralıklar üzerinden toplamları en çok $q$'dur. Demek ki kısmi toplamayla, $n > q$ olan terimler en çok $q \cdot q^{-\sigma} \log q \le e \log q$ ekler. Birlikte bu en çok $e \big( \frac12 \log^2 q + \frac1e + \log q \big)$'dur. $\log^2 q$'ya bölün. Elde edilen oran $q = 8$ için en büyüktür ve orada $2.90$'dır.
+$-L'(\sigma, \chi) = \sum_n \chi(n) \, n^{-\sigma} \log n$'dir. $n \le q$ için $n^{-\sigma} \le \frac1n n^{1/\log q} \le \frac en$'dir. @eq:anzr-pole sınırının ispatındaki gibi, $\frac{\log n}{n}$'nin $n \le q$ üzerinden toplamı en çok $\frac12 \log^2 q + \frac1e$'dir. $n > q$ için $n^{-\sigma} \log n$ fonksiyonu azalandır, çünkü $\sigma \log q \ge \log q - 1 > 1$'dir. @eq:anch-trivial-sum gereğince $\chi(n)$'nin aralıklar üzerinden toplamları mutlak değerce en çok $q$'dur. Demek ki kısmi toplamayla, $n > q$ olan terimler en çok $q \cdot q^{-\sigma} \log q \le e \log q$ ekler. Birlikte bu en çok $e \big( \frac12 \log^2 q + \frac1e + \log q \big)$'dur. $\log^2 q$'ya bölün. Elde edilen oran $q = 8$ için en büyüktür ve orada $2.90$'dır.
 
 *Ortalama değer teoremi.* $q \ge 8$ olsun. $\beta < 1 - \frac{1}{\log q}$ ise iddia geçerlidir. Aksi hâlde $\beta$ ile $1$ arasındaki bir $\xi$ için $L(1, \chi) = L(1, \chi) - L(\beta, \chi) = (1 - \beta) L'(\xi, \chi)$'dir. @thm:anpr-lower-bound gereğince $L(1, \chi) \ge \frac{1}{16 e^2 \sqrt q \, \log q}$'dur. Bunu $3 \log^2 q$'ya bölün. $48 e^2 < 355$ olduğundan iddiayı elde ederiz. $q < 8$ olan sonlu sayıda karakter vardır ve her biri için $L(1, \chi) \neq 0$'dır. Demek ki daha küçük bir $c_1$ bütün $q$'lar için işler.
 :::

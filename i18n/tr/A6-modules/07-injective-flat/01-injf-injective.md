@@ -1,7 +1,7 @@
 ---
 title: İnjektif modüller
 source: content/A6-modules/07-injective-flat/01-injf-injective.md
-source_hash: "9e0e2a74"
+source_hash: "85ed227e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,9 +16,12 @@ Burada “örten” sözünün ne anlama geldiğine bakın. Birinci $\mathbb{Z}$
 $R$ bir halka olsun. Sol $R$-modüllerinin her birebir $R$-doğrusal $i: A \to B$ dönüşümü boyunca her $R$-doğrusal $f: A \to E$ dönüşümü genişletilebiliyorsa, yani $gi = f$ olacak şekilde bir $R$-doğrusal $g: B \to E$ dönüşümü varsa, bir sol $R$-modül $E$'ye **injektif modül** (injective module) denir.
 :::
 
+::: lean def:injf-injective
+:::
+
 $g$ dönüşümü, $f$'nin $A$'dan daha büyük olan $B$ modülüne genişlemesidir. Tek olması gerekmez. Bu, projektif modül tanımının (@def:proj-projective) okları ters çevrilmiş hâlidir: projektif modül dönüşümleri örten dönüşümler boyunca kaldırır, injektif modül ise dönüşümleri birebir dönüşümler boyunca genişletir. @sec:injf-table kısmındaki @fig:injf-dual-triangles ikisini yan yana gösterir.
 
-::: proposition prop:injf-injective-forms (İnjektifliğin üç biçimi)
+::: proposition prop:injf-injective-forms (İnjektifliğin üç biçimi) {lean="none: this library has only one of the implications"}
 Bir sol $R$-modül $E$ için aşağıdakiler denktir.
 
 1. $E$ injektiftir.

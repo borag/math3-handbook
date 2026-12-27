@@ -1,7 +1,7 @@
 ---
 title: "Ortogonallik bağıntıları"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/03-chor-orthogonality.md
-source_hash: "e2f3d45e"
+source_hash: "fa703a9d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $S_3$'ün indirgenemez karakterleri $1$, $\operatorname{sgn}$ ve düzlemin $2, 0
 ::: definition def:chor-inner-product (Sınıf fonksiyonlarının iç çarpımı)
 **Karakterlerin iç çarpımı** (inner product of characters), daha genel olarak $\varphi, \psi \in \mathcal{C}(G)$ sınıf fonksiyonlarının iç çarpımı şudur:
 $$ \langle \varphi, \psi \rangle = \frac{1}{|G|}\sum_{g \in G}\varphi(g)\overline{\psi(g)}. $$
+:::
+
+::: lean def:chor-inner-product
 :::
 
 Bu, $\mathcal{C}(G)$ üzerinde bir Hermitsel iç çarpımdır, çünkü $\varphi \ne 0$ için $\langle \varphi, \varphi \rangle = \frac{1}{|G|}\sum_g |\varphi(g)|^2 > 0$ olur. Birinci değişkende doğrusal, ikinci değişkende eşlenik doğrusaldır. A2, @def:cip-hermitian-inner-product doğrusal değişkeni ikinci sıraya koyar; bu yüzden buradaki $\langle \varphi, \psi \rangle$, oradaki $\langle \psi, \varphi \rangle$'dir. Sınıflar $C_1, \dots, C_r$ ve $C$ üzerindeki değer $\varphi(C)$ ile gösterilirse
@@ -39,6 +42,9 @@ $$ \frac{1}{|G|}\sum_{g}\rho(g)_{ik}\,\rho(g^{-1})_{jl} = \frac{\delta_{kj}\delt
 $k = i$ ve $l = j$ koyalım, $i$ ve $j$ üzerinden toplayalım. Sol taraf $\langle \chi, \chi \rangle$, sağ taraf $\sum_{i, j}\delta_{ij}/n = n/n = 1$ olur.
 :::
 
+::: lean thm:chor-orthogonality
+:::
+
 İspat, teoremden fazlasını verir: matris elemanlarının kendileri ortogonaldir. @fig:chor-orthogonality, teoremi $S_3$ için kontrol eder. Düzlemin karakterinin normu $\frac{1}{6}(1 \cdot 4 + 3 \cdot 0 + 2 \cdot 1) = 1$'dir.
 
 ::: figure fig:chor-orthogonality {fig=a8-chor-orthogonality width=0.95}
@@ -55,6 +61,9 @@ $G$'nin $V$ ve $W$ temsilleri için $\dim \operatorname{Hom}_G(V, W) = \langle \
 
 ::: proof
 Matrisleri $\tau(g)$ olan bir $U$ temsili için $p = \frac{1}{|G|}\sum_g \tau(g)$ olsun. O zaman her $h$ için $\tau(h)p = p$ olur, dolayısıyla $p$, $U$'yu $U^G$'nin içine götürür; $p$ ayrıca $U^G$'nin her vektörünü sabit bırakır. Demek ki $p$, $U^G$ üzerine bir izdüşümdür ve $\dim U^G = \operatorname{tr}p = \frac{1}{|G|}\sum_g \chi_U(g)$ olur; bu, Bölüm 2'nin formülüdür. @thm:rgal-hom-invariants gereğince $\operatorname{Hom}_G(V, W) = \operatorname{Hom}(V, W)^G$'dir. @prop:chor-constructions gereğince $\operatorname{Hom}(V, W)$'nin karakteri $\overline{\chi_V}\chi_W$'dir. Demek ki $\dim \operatorname{Hom}_G(V, W) = \frac{1}{|G|}\sum_g \chi_W(g)\overline{\chi_V(g)} = \langle \chi_W, \chi_V \rangle$ olur. Bu bir gerçek sayıdır, dolayısıyla karmaşık eşleniği olan $\langle \chi_V, \chi_W \rangle$'ye eşittir.
+:::
+
+::: lean prop:chor-hom-dim
 :::
 
 Maschke teoremi (Bölüm 2) gereğince her $V$ temsili indirgenemez temsillerin direkt toplamıdır. $W_1, \dots, W_k$, karakterleri $\chi_1, \dots, \chi_k$ olan ve hiçbir ikisi denk olmayan indirgenemez temsiller olsun ve $V \cong W_1^{a_1} \oplus \dots \oplus W_k^{a_k}$ olduğunu varsayalım. O zaman @prop:chor-constructions gereğince $\chi_V = a_1\chi_1 + \dots + a_k\chi_k$ olur.
@@ -85,6 +94,9 @@ Bir $V \ne 0$ temsili ancak ve ancak $\langle \chi_V, \chi_V \rangle = 1$ ise in
 
 ::: proof
 Yukarıdaki ayrışımla $\langle \chi_V, \chi_V \rangle = \sum_{i, j}a_ia_j\langle \chi_i, \chi_j \rangle = a_1^2 + \dots + a_k^2$ olur. $a_i$'ler negatif olmayan tam sayılardır ve en az biri $0$'dan farklıdır. Toplam ancak ve ancak $a_i$'lerden biri $1$, ötekiler $0$ ise, yani $V$ indirgenemez ise $1$'dir.
+:::
+
+::: lean thm:chor-irreducibility
 :::
 
 Karenin düzleminin karakteri, $D_4$'ün büyüklükleri $1, 1, 2, 2, 2$ olan $1$, $r^2$, $\{r, r^3\}$, $\{s, sr^2\}$ ve $\{sr, sr^3\}$ sınıfları üzerinde $2, -2, 0, 0, 0$'dır. Normu $\frac{1}{8}(4 + 4) = 1$'dir, bu yüzden düzlem indirgenemezdir. $S_4$'ün standart karakterinin normu $\frac{1}{24}(9 + 6 \cdot 1 + 3 \cdot 1 + 0 + 6 \cdot 1) = 1$'dir, bu yüzden o da indirgenemezdir. Genel olarak normun $2$ olması, denk olmayan iki toplam terimi demektir; normun $4$ olması ise hiçbir ikisi denk olmayan dört indirgenemez toplam terimi ya da iki kez geçen bir indirgenemez toplam terimi demektir.

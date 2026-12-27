@@ -1,7 +1,7 @@
 ---
 title: Temel teorem
 source: content/A5-galois-theory/06-galois-fundamental-theorem/04-ftgt-fundamental.md
-source_hash: "92fd010e"
+source_hash: "168b1dde"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ \operatorname{Gal}(L/\sigma(E)) = \sigma\operatorname{Gal}(L/E)\sigma^{-1}, \
 
 ::: proof
 $\tau \in G$ olsun. $\tau$, $a \in E$ olan her $\sigma(a)$ elemanını ancak ve ancak $\sigma^{-1}\tau\sigma$ her $a \in E$ elemanını sabit bırakıyorsa sabit bırakır. Bu da $\sigma^{-1}\tau\sigma \in \operatorname{Gal}(L/E)$ olmasıyla, yani $\tau \in \sigma\operatorname{Gal}(L/E)\sigma^{-1}$ olmasıyla denktir. İkinci eşitlik için, $\sigma h\sigma^{-1}$ elemanı $b \in L$ elemanını ancak ve ancak $h$, $\sigma^{-1}(b)$ elemanını sabit bırakıyorsa sabit bırakır. Böylece $b$, $\sigma H\sigma^{-1}$ grubunun tüm elemanlarınca ancak ve ancak $\sigma^{-1}(b) \in L^H$ ise, yani $b \in \sigma(L^H)$ ise sabit kalır.
+:::
+
+::: lean prop:ftgt-conjugate-fields
 :::
 
 Demek ki $\operatorname{Gal}(L/E)$ ile eşlenik olan alt gruplar (A3, @def:hom-conjugation), $E$'nin eşlenik cisimleri olan $\sigma(E)$ cisimlerine karşılık gelir. İşte teorem.
@@ -43,6 +46,9 @@ $$ [E : K] = \frac{[L : K]}{[L : E]} = \frac{\lvert G\rvert}{\lvert\operatorname
 Tersine, $H$ normal olsun ve $\sigma \in G$ alalım. @prop:ftgt-conjugate-fields gereğince $\sigma(E) = \sigma(L^H) = L^{\sigma H\sigma^{-1}} = L^H = E$ olur. $a \in E$ olsun. @prop:ftgt-orbit-minpoly gereğince $m_a$, birbirinden farklı $\sigma(a)$ değerleri üzerinden $x - \sigma(a)$ çarpanlarının çarpımıdır ve bu değerlerin hepsi $E$ içindedir. Böylece $m_a$ polinomu $E$ üzerinde farklı köklerle parçalanır. Dolayısıyla $E/K$ normal ve ayrılabilirdir.
 
 Her iki durumda da her $\sigma \in G$ için $\sigma(E) = E$ olur, yani $\sigma|_E$ kısıtlaması $\operatorname{Gal}(E/K)$ içindedir. Kısıtlama bileşkeyi korur, dolayısıyla bir $G \to \operatorname{Gal}(E/K)$ homomorfizmasıdır. Çekirdeği, $E$'yi sabit bırakan $\sigma$ elemanlarının kümesidir, yani $H$'dir. Birinci izomorfizma teoremiyle (A3, @thm:hom-first-isomorphism) görüntünün mertebesi $\lvert G\rvert/\lvert H\rvert = [E : K]$ olur. $E/K$ Galois olduğundan $\lvert\operatorname{Gal}(E/K)\rvert = [E : K]$ de geçerlidir. Bu yüzden kısıtlama örtendir ve $\operatorname{Gal}(E/K) \cong G/H$ olur.
+:::
+
+::: lean thm:ftgt-fundamental
 :::
 
 Teorem, ara cisimlerin kafesini, $G$'nin [[subgroup-lattice|alt grup kafesinin]] (A3, @def:cos-subgroup-lattice) baş aşağı çevrilmiş hâline dönüştürür. Aşikâr grup $L$'ye, $G$ ise $K$'ya gider. $K$ üzerinde derecesi $d$ olan bir cisim, indeksi $d$ olan bir alt gruba gider. Bir cisim zincirindeki $d$ dereceli bir adım, alt grup zincirinde $d$ indeksli bir adım olur.

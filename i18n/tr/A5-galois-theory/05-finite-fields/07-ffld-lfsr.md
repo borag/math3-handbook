@@ -1,7 +1,7 @@
 ---
 title: Kaydırma yazmaçları ve 256 elemanlı cisim
 source: content/A5-galois-theory/05-finite-fields/07-ffld-lfsr.md
-source_hash: "00db5cd7"
+source_hash: "4eaa5d71"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Sonlu cisimler donanımın içine yerleştirilmiştir. Kayan ve geri besleme yap
 ::: definition def:ffld-lfsr (Doğrusal geri beslemeli kaydırma yazmacı)
 $f = x^n + c_{n-1}x^{n-1} + \dots + c_1x + c_0 \in \mathbb{F}_2[x]$ olsun. Geri besleme polinomu $f$ olan **doğrusal geri beslemeli kaydırma yazmacı**nın (linear feedback shift register) $s_0, \dots, s_{n-1}$ diye adlandırılan $n$ hücresi vardır ve her hücre bir bit tutar. Bir adım, $(s_0, \dots, s_{n-1})$ durumunu şu duruma çevirir:
 $$ (c_0s_{n-1},\ s_0 + c_1s_{n-1},\ s_1 + c_2s_{n-1},\ \dots,\ s_{n-2} + c_{n-1}s_{n-1}) . $$
+:::
+
+::: lean def:ffld-lfsr
 :::
 
 Her bit bir hücre yukarı çıkar. Üst hücreden çıkan bit, $c_i = 1$ olan $i$ hücrelerine eklenir. Donanımda bu, bir flip-flop sırası ve birkaç XOR kapısıdır.

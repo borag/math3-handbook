@@ -1,7 +1,7 @@
 ---
 title: "İki tam dizi"
 source: content/G13-schemes/10-smooth-morphisms/03-smo-sequences.md
-source_hash: "28106aab"
+source_hash: "8ffbf4b1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bir $A \to B \to C$ halkalar zinciri üç diferansiyeller modülü verir. Bunlar arasındaki ilişki nedir? Aşağıdaki birinci dizi zincir kuralıdır. İkincisi bir kapalı alt şemayı betimler.
 
-::: theorem thm:smo-sequences (İki tam dizi)
+::: theorem thm:smo-sequences (İki tam dizi) {lean="none: this library has only the first exact sequence"}
 $A \to B \to C$ halkaların homomorfizmaları olsun.
 
 1. $C$-modüllerinin
@@ -45,7 +45,7 @@ Yine de $\omega \neq 0$'dır. Aksi hâlde bir $c \in B$ için $(3y, -2x) = c\,(-
 
 ## Yerelleştirme ve taban değişimi
 
-::: proposition prop:smo-base-change (Yerelleştirme ve taban değişimi)
+::: proposition prop:smo-base-change (Yerelleştirme ve taban değişimi) {lean="none: this library has the base change in part 3, but not the localizations in parts 1 and 2"}
 $A \to B$ halkaların bir homomorfizması olsun.
 
 1. $T$, $B$'nin çarpımsal bir alt kümesi olsun. O zaman $T^{-1}\Omega_{B/A} \to \Omega_{T^{-1}B/A}$ bir izomorfizmadır.

@@ -1,7 +1,7 @@
 ---
 title: Etkiler ve homojen uzaylar
 source: content/G4-manifolds/12-lie-groups/06-lgp-actions.md
-source_hash: "88c4e09f"
+source_hash: "98e35a65"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $SO(3)$ grubu $S^2$'nin noktalarını hareket ettirir ve her noktayı her başka
 
 ::: definition def:lgp-smooth-action (Pürüzsüz etki)
 Her $g, h \in G$ ve $x \in M$ için $e \cdot x = x$ ve $g \cdot (h \cdot x) = (gh) \cdot x$ koşullarını sağlayan pürüzsüz bir $G \times M \to M$, $(g, x) \mapsto g \cdot x$ dönüşümüne, $G$ Lie grubunun $M$ manifoldu üzerinde bir **pürüzsüz etki** (smooth action) denir.
+:::
+
+::: lean def:lgp-smooth-action
 :::
 
 $G \cdot x$ yörüngesi ve $G_x$ sabitleyeni, altta yatan grup etkisinin yörüngesi ve sabitleyenidir (@def:act-stabilizer). Tek bir yörünge varsa etki geçişlidir. Her $g$ için $\theta_g(x) = g \cdot x$ dönüşümü, tersi $\theta_{g^{-1}}$ olan bir difeomorfizmadır. Bazı örnekler:
@@ -38,6 +41,9 @@ Bu örüntü her geçişli etki için geçerlidir.
 
 ::: definition def:lgp-homogeneous-space (Pürüzsüz homojen uzay)
 Bir $G$ Lie grubunun **pürüzsüz homojen uzay**ı (smooth homogeneous space), $G$'nin geçişli bir pürüzsüz etkisi olan bir $M$ manifoldudur. Bu, @def:erl-homogeneous-space anlamında bir homojen uzaydır ve pürüzsüzlük eklenmiştir.
+:::
+
+::: lean def:lgp-homogeneous-space
 :::
 
 ::: theorem thm:lgp-homogeneous (Homojen uzaylar bölümlerdir) {lean="none: the proof needs the closed subgroup theorem, which Mathlib does not have"}

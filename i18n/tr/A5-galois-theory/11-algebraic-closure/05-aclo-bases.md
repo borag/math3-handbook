@@ -1,7 +1,7 @@
 ---
 title: Aşkınlık tabanları ve aşkınlık derecesi
 source: content/A5-galois-theory/11-algebraic-closure/05-aclo-bases.md
-source_hash: "2af9a740"
+source_hash: "2a9003d0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Aşkınlık tabanı, bir vektör uzayının tabanının benzeridir. Bu kısımda
 
 ::: definition def:aclo-basis (Aşkınlık tabanı ve aşkınlık derecesi)
 $L/K$ bir genişleme olsun. $K$ üzerinde cebirsel bağımsız olan ve $L$ cismi $K(B)$ üzerinde cebirsel olacak biçimde seçilen bir $B \subseteq L$ alt kümesine $L/K$ genişlemesinin bir **aşkınlık tabanı** (transcendence basis) denir. Bir aşkınlık tabanının kardinalitesine $L/K$ genişlemesinin **aşkınlık derecesi** (transcendence degree) denir ve bu sayı $\operatorname{trdeg}_K L$ ile gösterilir.
+:::
+
+::: lean def:aclo-basis
 :::
 
 Aşkınlık derecesinin tanımı ancak @thm:aclo-degree-invariant sonrasında anlam kazanır, çünkü bu teorem bütün aşkınlık tabanlarının aynı büyüklükte olduğunu gösterir. Bir aşkınlık tabanı genişlemeyi iki parçaya ayırır (@fig:aclo-tower): rasyonel fonksiyonlar cismine izomorf olan saf aşkın bir parça $K(B)/K$ (@def:aclo-pure) ve cebirsel bir parça $L/K(B)$.
@@ -41,6 +44,9 @@ Böylece $B_k$'nin her elemanı $K(B_{k+1})$ üzerinde cebirseldir ve 1. maddede
 $m > n$ ise tümevarım $k = n$'ye ulaşır ve $B_n = \{c_1, \dots, c_n\}$ bir aşkınlık tabanıdır. O zaman $c_{n+1}$ elemanı $K(c_1, \dots, c_n)$ üzerinde cebirseldir; bu, $C$'nin bağımsızlığına aykırıdır. Yani $m \leq n$. Dolayısıyla her bağımsız küme en çok $n$ elemanlıdır. O zaman diğer her $C$ aşkınlık tabanı sonludur ve $|C| \leq n$ olur; simetri gereğince $n \leq |C|$ elde edilir.
 
 Şimdi $B$ ve $C$ sonsuz aşkınlık tabanları olsun. Her $b \in B$ elemanı $K(C)$ üzerinde cebirseldir, dolayısıyla $C$'nin bir sonlu $C_b \subseteq C$ alt kümesi için $K(C_b)$ üzerinde cebirseldir. $C' = \bigcup_{b \in B} C_b$ olsun. O zaman $B \subseteq \operatorname{cl}(C')$ olur, yani $L$, $K(C')$ üzerinde cebirseldir. Bir $c \in C$ elemanı $C'$ içinde olmasaydı, $c$ elemanı $K(C')$ üzerinde cebirsel olurdu; bu, $C$'nin bağımsızlığına aykırıdır. Demek ki $C = C'$, $|B|$ tane sonlu kümenin birleşimidir ve @thm:crd-union-bound gereğince $|C| \leq |B| \cdot \aleph_0$ olur. $B$ sonsuz olduğundan $|B| \cdot \aleph_0 = |B|$ (@prop:crd-max), yani $|C| \leq |B|$. Simetri gereğince $|B| \leq |C|$ ve Schröder-Bernstein teoremi (@thm:schroeder-bernstein) gereğince $|B| = |C|$.
+:::
+
+::: lean thm:aclo-degree-invariant
 :::
 
 Teoremin 1. maddesi, vektör uzayları için olan @thm:fld-basis-exists teoreminin benzeridir.
@@ -187,6 +193,9 @@ $L$ ve $L'$ aynı karakteristikli cebirsel kapalı cisimler olsun ve $k$ ortak a
 
 ::: proof
 $B$ ve $B'$ sırasıyla $L/k$ ve $L'/k$ genişlemelerinin aşkınlık tabanları olsun ve $\beta \colon B \to B'$ bir birebir örten dönüşüm olsun. $B$ ve $B'$ cebirsel bağımsız olduğundan, @def:aclo-independent sonrasındaki tartışmadaki gibi $\beta$, bir $\sigma \colon k(B) \to k(B')$ izomorfizmasına genişler. $L$, $k(B)$ üzerinde cebirsel ve cebirsel kapalıdır, dolayısıyla $k(B)$'nin bir cebirsel kapanışıdır. Aynı biçimde $L'$, $k(B')$'nin ve $\sigma$ aracılığıyla $k(B)$'nin bir cebirsel kapanışıdır. @thm:aclo-uniqueness gereğince $\sigma$, bir $L \to L'$ izomorfizmasına genişler.
+:::
+
+::: lean prop:aclo-closed-isomorphic
 :::
 
 $\mathbb{C}$ için $\mathbb{Q}$ üzerindeki aşkınlık derecesi, $\mathbb{R}$'nin kardinalitesidir. Bir $B$ aşkınlık tabanı sayılabilir olamaz: o zaman $\mathbb{Q}(B)$ sayılabilir olurdu ve @prop:aclo-countable ispatı gereğince onun üzerinde cebirsel olan elemanlar da sayılabilir olurdu, ama bu elemanlar $\mathbb{C}$'nin tamamıdır. Aynı türden daha keskin bir sayım $|B| = |\mathbb{R}|$ verir.

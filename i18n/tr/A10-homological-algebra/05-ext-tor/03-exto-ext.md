@@ -1,7 +1,7 @@
 ---
 title: "Ext"
 source: content/A10-homological-algebra/05-ext-tor/03-exto-ext.md
-source_hash: "064995d9"
+source_hash: "0b9dc5cc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\mathcal{A}$, yeterince injektif nesnesi olan bir Abel kategorisi olsun, örne�
 $i$ dereceli **Ext funktörü** (Ext functor), $\operatorname{Hom}(M, -)$'nin sağ türetilmiş funktörüdür:
 $$ \operatorname{Ext}_{\mathcal{A}}^i(M, N) = R^i\operatorname{Hom}(M, -)(N) = H^i(\operatorname{Hom}(M, I)) , $$ {#eq:exto-ext}
 burada $N \to I$ bir injektif çözülümdür. $R$-modülleri için $\operatorname{Ext}_R^i(M, N)$ yazarız.
+:::
+
+::: lean def:exto-ext
 :::
 
 Demek ki $\operatorname{Ext}^0(M, N) = \operatorname{Hom}(M, N)$'dir. @thm:drvf-long-exact gereğince bir $0 \to N' \to N \to N'' \to 0$ kısa tam dizisi şunu verir:
@@ -84,7 +87,7 @@ Dört funktörün hepsi iki değişkende de toplamsaldır, dolayısıyla devirli
 
 ## Ext ve projektif boyut
 
-::: proposition prop:exto-dimension (Boyut ve Ext'in 0 olması)
+::: proposition prop:exto-dimension (Boyut ve Ext'in 0 olması) {lean="none: this library has not stated the test with one degree yet"}
 $M$ ve $N$ modüller, $n \geq 0$ olsun.
 
 1. Ancak ve ancak bütün $X$ modülleri için $\operatorname{Ext}_R^{n+1}(M, X) = 0$ ise $\operatorname{pd} M \leq n$'dir. O zaman bütün $i > n$ için $\operatorname{Ext}_R^i(M, X) = 0$'dır.

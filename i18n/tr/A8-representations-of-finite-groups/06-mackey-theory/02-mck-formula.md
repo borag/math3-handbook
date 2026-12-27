@@ -1,7 +1,7 @@
 ---
 title: "Mackey formülü"
 source: content/A8-representations-of-finite-groups/06-mackey-theory/02-mck-formula.md
-source_hash: "42885d98"
+source_hash: "13d5978e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bir $s \in G$ elemanı $H$'yi $sHs^{-1}$ alt grubuna taşır ve $H$'nin temsille
 $\sigma: H \to \mathrm{GL}(W)$ bir temsil ve $s \in G$ olsun. ${}^s\sigma$ **eşlenik temsil**i (conjugate representation), $sHs^{-1}$'in aynı $W$ uzayı üzerinde şöyle verilen temsilidir:
 $$ {}^s\sigma(x) = \sigma(s^{-1}xs) \qquad (x \in sHs^{-1}). $$
 Bu etkiyle birlikte $W$ için ${}^sW$ yazarız. $H$ üzerindeki bir $\psi$ sınıf fonksiyonu için ${}^s\psi$ eşleniği, $sHs^{-1}$ üzerindeki $x \mapsto \psi(s^{-1}xs)$ sınıf fonksiyonudur.
+:::
+
+::: lean def:mck-conjugate
 :::
 
 $x \mapsto s^{-1}xs$ dönüşümü $sHs^{-1}$'den $H$ üzerine bir izomorfizmadır ve ${}^s\sigma$, $\sigma$'nın onunla bileşkesidir. Demek ki ${}^sW$ ancak ve ancak $W$ indirgenemez ise indirgenemezdir ve ${}^s\psi$, ${}^sW$'nin karakteridir. ${}^{st}\psi = {}^s({}^t\psi)$ kuralı geçerlidir, çünkü $(st)^{-1}x(st) = t^{-1}(s^{-1}xs)t$ olur. $h \in H$ için, $\psi$ bir sınıf fonksiyonu olduğundan ${}^h\psi = \psi$'dir. $H$ normal olduğunda $sHs^{-1} = H$'dir; dolayısıyla ${}^s\psi$ yine $H$ üzerinde bir sınıf fonksiyonudur ve $G$, $H$'nin karakterleri üzerinde etki eder.

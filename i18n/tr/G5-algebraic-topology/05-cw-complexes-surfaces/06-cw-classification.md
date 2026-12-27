@@ -1,7 +1,7 @@
 ---
 title: "Yüzeylerin sınıflandırılması"
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/06-cw-classification.md
-source_hash: "233813a3"
+source_hash: "d374b321"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bu kısım, her kapalı yüzeyin bir küre, simitlerin bir bağlantılı toplam�
 
 ## Üçgenlemeler
 
-::: theorem thm:cw-rado (Radó teoremi)
+::: theorem thm:cw-rado (Radó teoremi) {lean="none: the proof needs the Schoenflies theorem, which Mathlib does not have"}
 Her kapalı $S$ yüzeyi, uzunluğu $3$ olan kelimelerden oluşan bir $W$ ailesinin $X_W$ yüzeyine homeomorftur.
 :::
 
@@ -22,7 +22,7 @@ Bir köşegen boyunca kesilmiş $a b a^{-1} b^{-1}$ karesi zaten tek köşeli, i
 Simidin, $a b a^{-1} b^{-1}$ karesi üzerinde çizilmiş, $7$ köşeli, $21$ ayrıtlı ve $14$ üçgenli bir üçgenlemesi. Köşeler $0, 1, \ldots, 6$'dır ve üçgenler, $7$ modülünde $i$ için $\{ i, i + 1, i + 3 \}$ ve $\{ i, i + 2, i + 3 \}$'tür. Her köşe çiftini bir ayrıt birleştirir.
 :::
 
-::: lemma lem:cw-one-polygon (Tek bir çokgen)
+::: lemma lem:cw-one-polygon (Tek bir çokgen) {lean="none: the statement uses the surface of a word, which this library has not defined yet"}
 $W$, $X_W$ yüzeyi bağlantılı olan bir kelime ailesi olsun. O zaman yapıştırma, $X_w \cong X_W$ ve $\chi(w) = \chi(W)$ olan tek bir $w$ kelimesi verir.
 :::
 
@@ -50,7 +50,7 @@ Bir kelimenin iki verisi yüzeyini belirler: Euler karakteristiği ve türü. İ
 
 İspat bir kelimeyi dört hamleyle indirger. Birincisini @lem:cw-twisted verdi. Öteki üçü şunlardır.
 
-::: lemma lem:cw-moves (Bir kelime üzerindeki hamleler)
+::: lemma lem:cw-moves (Bir kelime üzerindeki hamleler) {lean="none: the statement uses the surface of a word, which this library has not defined yet"}
 $A$, $P$, $Q$, $R$, $S$, $U$, $U_1$, $U_2$ alt kelimeleri göstersin ve $c$ ve $d$ yeni harfler olsun.
 
 1. Sadeleştirme: $A$ boş değilse $X_{x x^{-1} A} \cong X_A$ olur.
@@ -72,7 +72,7 @@ Köşe hamlesi köşeleri değiştirir. $v$, $a$ ile $b$ arasındaki, $C$ sını
 
 ## Normal biçim
 
-::: theorem thm:cw-classification (Yüzeylerin sınıflandırılması)
+::: theorem thm:cw-classification (Yüzeylerin sınıflandırılması) {lean="none: the statement uses the surface of a word, which this library has not defined yet"}
 $w$ bir çokgen kelimesi olsun. O zaman $X_w$; $S^2$, $g \ge 1$ için $M_g$ ve $h \ge 1$ için $N_h$ yüzeylerinden tek bir tanesine homeomorftur. $w$ yönlendirilebilir ise bu, $\chi(w) = 2$ için $S^2$ ve $\chi(w) = 2 - 2g$ için $M_g$'dir. $w$ yönlendirilebilir değilse $\chi(w) = 2 - h$ için $N_h$'dir.
 :::
 
@@ -119,7 +119,7 @@ Her adım bir ölçüyü azaltır. Köşe hamleleri seçilen sınıftaki köşel
 
 Radó teoremiyle birlikte @thm:cw-classification, **yüzeyler için sınıflandırma teoremi**ni (classification theorem for surfaces), yani aşağıdaki @cor:cw-distinct-surfaces sonucunu verir. Bu sonuç türü ve Euler karakteristiğini, kelimenin değil yüzeyin özellikleri yapar.
 
-::: proposition prop:cw-surface-groups (Yüzeylerin grupları)
+::: proposition prop:cw-surface-groups (Yüzeylerin grupları) {lean="none: the statement uses the surface of a word, which this library has not defined yet"}
 $w$ bir çokgen kelimesi olsun. $\pi_1(X_w)$ grubunun $2 - \chi(w)$ üreteçli ve bir bağıntılı bir sunumu vardır. Değişmelileştirmesi, $w$ yönlendirilebilir ise $\mathbb{Z}^{2 - \chi(w)}$, değilse $\mathbb{Z}^{1 - \chi(w)} \oplus \mathbb{Z}/2$'dir.
 :::
 
@@ -127,7 +127,7 @@ $w$ bir çokgen kelimesi olsun. $\pi_1(X_w)$ grubunun $2 - \chi(w)$ üreteçli v
 @prop:cw-word-surface gereğince $X_w$; $V$ köşesi, $E$ ayrıtı ve bir $2$-hücresi olan bir CW kompleksidir. $1$-iskeletin bir maksimal ağacının $V - 1$ ayrıtı vardır. Demek ki @prop:cw-presentation, $E - V + 1 = 2 - \chi(w)$ üreteç ve bir bağıntı verir. Değişmelileştirme için @thm:cw-classification, $X_w$'yi $S^2$, $M_g$ ya da $N_h$ ile özdeşleştirir. @cor:svk-abelianization-distinguishes gereğince değişmelileştirmeler $0$, $\mathbb{Z}^{2g}$ ve $\mathbb{Z}^{h-1} \oplus \mathbb{Z}/2$'dir. $\chi = 2$, $2 - 2g$ ve $2 - h$ ile bunlar belirtilen gruplardır.
 :::
 
-::: corollary cor:cw-distinct-surfaces (Kapalı yüzeyleri iki değişmez belirler)
+::: corollary cor:cw-distinct-surfaces (Kapalı yüzeyleri iki değişmez belirler) {lean="none: the proof needs the classification of surfaces, which this library has not stated yet"}
 Her kapalı $S$ yüzeyi $S^2$, $M_g$ ve $N_h$ yüzeylerinden tek bir tanesine homeomorftur. $S$ ve $S'$ kapalı yüzeyleri için şunlar denktir.
 
 1. $S$ ve $S'$ homeomorftur.

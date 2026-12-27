@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/A8-representations-of-finite-groups/09-young-tableaux/exercises.md
-source_hash: "d564aeae"
+source_hash: "39383806"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ import Mathlib.Combinatorics.Young.YoungDiagram
 example (μ ν : YoungDiagram) (h : μ.transpose = ν.transpose) : μ = ν := by
   sorry
 ```
+:::
+
+::: lean exr:ytab-lean-transpose
 :::
 
 ::: exercise exr:ytab-n-cycle-mn {level=2}

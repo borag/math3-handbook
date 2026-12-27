@@ -1,7 +1,7 @@
 ---
 title: "Kapalı kategoriler"
 source: content/F6-category-theory/10-monoidal-closed/06-mcc-closed.md
-source_hash: "4c05f0d4"
+source_hash: "65b5a690"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -78,6 +78,9 @@ $\mathsf{Set}$ kategorisi Kartezyen kapalıdır; $B^A$, bütün $A \to B$ fonksi
 2. $X$ içindeki her $x$ için:
 3. | $\hat{f}(x)$, $y \mapsto f(x, y)$ fonksiyonunun $\sum_y f(x, y) |Z|^y$ kodu olsun
 4. $\hat{f}$'yi döndürün; tersi için bütün $x$ ve $y$'ler için $\operatorname{ev}(g(x), y)$'yi listeleyin
+:::
+
+::: lean alg:mcc-curry
 :::
 
 ```go file=examples/F6/monoidal/monoidal.go region=curry

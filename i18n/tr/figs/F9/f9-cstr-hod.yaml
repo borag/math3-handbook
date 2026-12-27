@@ -1,0 +1,4 @@
+# The labels of figs/F9/f9-cstr-hod.py in Turkish.
+'$\text{if } \mathbf{V} = \mathbf{L}$': '$\mathbf{V} = \mathbf{L} \text{ ise}$'
+'$\text{some extensions } \mathbf{L}[G]$': '$\text{bazı } \mathbf{L}[G] \text{ genişlemeleri}$'
+'$\text{sets coded into } 2^\kappa$': '$2^\kappa \text{ içine kodlanan kümeler}$'

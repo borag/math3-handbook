@@ -1,7 +1,7 @@
 ---
 title: "Frobenius ve Verschiebung"
 source: content/T5-local-fields/09-witt-vectors/04-lwit-frobenius.md
-source_hash: "e7eeaf6a"
+source_hash: "4340a598"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ $x$'in hayalet bileşenleri bir dizi oluşturur. Onu bir konum kaydırırsak ne 
 ::: definition def:lwit-verschiebung (Verschiebung)
 **Verschiebung** şu dönüşümdür:
 $$ V: W(A) \to W(A) , \qquad V(x_0, x_1, x_2, \ldots) = (0, x_0, x_1, \ldots) . $$ {#eq:lwit-verschiebung}
+:::
+
+::: lean def:lwit-verschiebung
 :::
 
 Sözcük Almancadır ve “kaydırma” demektir. Şunlar geçerlidir:
@@ -33,7 +36,7 @@ $F(x) = (f_0(x), f_1(x), \ldots)$ olan $F: W(A) \to W(A)$ dönüşümüne $W(A)$
 $$ [a] = (a, 0, 0, \ldots) \in W(A) , \qquad w_n([a]) = a^{p^n} . $$ {#eq:lwit-teichmuller}
 $W(\mathbb{F}_p) = \mathbb{Z}_p$ için bunun Teichmüller temsilcisi olduğunu daha sonra göreceğiz.
 
-::: proposition prop:lwit-frobenius (F, V ve [a] için kurallar)
+::: proposition prop:lwit-frobenius (F, V ve [a] için kurallar) {lean="none: this library has stated only two of the rules in part 2"}
 $A$ bir halka, $x, y \in W(A)$ ve $a, b \in A$ olsun.
 
 1. $F$ bir halka homomorfizmasıdır, $V$ ise toplamsal grupların bir homomorfizmasıdır. İkisi de her $h$ halka homomorfizması için $W(h)$ ile değişmelidir.

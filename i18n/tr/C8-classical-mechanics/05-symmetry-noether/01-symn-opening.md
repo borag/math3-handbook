@@ -1,7 +1,7 @@
 ---
 title: "Simetriden gelen integraller"
 source: content/C8-classical-mechanics/05-symmetry-noether/01-symn-opening.md
-source_hash: "af1c53df"
+source_hash: "79b8df68"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ fonksiyonu $q^i$ koordinatının genelleştirilmiş momentumudur. $L = \frac12m\
 Doğal haritada $\partial L/\partial q^1 = 0$ ise bir haritanın $q^1$ koordinatına $L$'nin bir **döngüsel koordinat**ı (cyclic coordinate) denir. Ona göz ardı edilebilir koordinat da denir. $v^1$ hızı yine de $L$'de bulunabilir.
 :::
 
+::: lean def:symn-cyclic
+:::
+
 ::: proposition prop:symn-cyclic (Bir döngüsel koordinatın momentumu)
 $q^1$, $L$'nin bir döngüsel koordinatı olsun. O zaman $p_1$, hareket haritada kaldığı sürece, her hareket boyunca sabittir. Tersine, $L$ $t$'ye bağlı olmasın, $W = (\partial^2L/\partial v^i\partial v^j)$ matrisi $TQ$ üzerinde tersinir olsun ve $p_1$ haritadaki her hareket boyunca sabit olsun. O zaman $q^1$ döngüseldir.
 :::
@@ -26,6 +29,9 @@ $q^1$, $L$'nin bir döngüsel koordinatı olsun. O zaman $p_1$, hareket haritada
 Bir hareket boyunca $i = 1$ için @eq:lagm-lagrange Lagrange denklemi şudur:
 $$ \frac{dp_1}{dt} = \frac{\partial L}{\partial q^1}(q, q', t) . $$ {#eq:symn-p-rate}
 $q^1$ döngüselse sağ taraf $0$'dır. Karşıtı için doğal haritanın herhangi bir $(q_0, v_0)$ noktasını alın. @prop:lagm-second-order-field gereğince orada bir hareket başlar. Onun için @eq:symn-p-rate denkleminin sol tarafı başlangıçta $0$'dır, dolayısıyla $(q_0, v_0)$'da $\partial L/\partial q^1 = 0$'dır.
+:::
+
+::: lean prop:symn-cyclic
 :::
 
 $W$ tersinir olduğunda hareketler $TQ$ üzerindeki bir $Z$ alanının integral eğrileridir (@prop:lagm-second-order-field). O zaman $TQ$ üzerinde her hareket boyunca sabit olan bir fonksiyon, @def:exu-first-integral anlamında, $Z$'nin bir [[first-integral|ilk integrali]]dir. Çoğu zaman kısaca integral deriz, $t$'ye bağlı fonksiyonlar için de.

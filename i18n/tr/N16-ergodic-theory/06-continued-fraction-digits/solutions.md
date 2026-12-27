@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/N16-ergodic-theory/06-continued-fraction-digits/solutions.md
-source_hash: "e3033fbd"
+source_hash: "5a2d2560"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -226,7 +226,7 @@ Ondalık basamakları `examples/N16/gauss/gauss.go` içindeki `CubeRootFraction`
 | oran | 0.4173 | 0.1676 | 0.0951 | 0.0636 | 0.0420 |
 | $c_k$ | 0.4150 | 0.1699 | 0.0931 | 0.0589 | 0.0406 |
 
-Geometrik ortalama $2.6534$'tür; buna karşılık $K_0 = 2.6855$'tir. $\frac1n \log q_n$'nin değeri $1.1767$'dir; buna karşılık limit değeri $1.1866$'dır. En büyük basamak, $1990$ numaralı yerdeki $12\,737$'dir. Bütün değerler limitlerin yakınındadır. Bu yere kadar bu istatistikler rastgele bir sayıdan hiçbir fark göstermez. Bu, limitler hakkında hiçbir şey ispatlamaz.
+Geometrik ortalama $2.6534$'tür; buna karşılık $K_0 = 2.6855$'tir. $\frac1n \log q_n$'nin değeri $1.1767$'dir; buna karşılık limit değeri $1.1866$'dır. En büyük basamak, $1990$ numaralı yerdeki $12\,737$'dir. Bütün değerler limitlerin yakınındadır. Bu basamaklar için istatistikler rastgele bir sayıdan hiçbir fark göstermez. Bu, limitler hakkında hiçbir şey ispatlamaz.
 :::
 
 ::: solution exr:gkm-lean

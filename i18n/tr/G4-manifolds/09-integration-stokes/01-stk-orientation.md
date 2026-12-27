@@ -1,7 +1,7 @@
 ---
 title: Yönlendirme
 source: content/G4-manifolds/09-integration-stokes/01-stk-orientation.md
-source_hash: "e758e352"
+source_hash: "761f2500"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,12 +22,18 @@ Bir manifold üzerinde her teğet uzayın bir yönlendirmesini seçeriz ve seçi
 $M$, $n \ge 1$ boyutlu, sınırı olan ya da olmayan pürüzsüz bir manifold olsun. $M$'nin noktasal yönlendirmesi, her $p \in M$ için $T_pM$'nin bir yönlendirmesini seçer. Bir $(U, x)$ haritasının koordinat tabanı $U$'nun her noktasında pozitifse harita pozitiftir, her noktasında negatifse negatiftir. $M$'nin her noktası, pozitif ya da negatif bir haritanın tanım kümesinde yer alıyorsa noktasal yönlendirme süreklidir. Sürekli bir noktasal yönlendirmeye **manifoldun yönlendirmesi** (orientation of a manifold) denir. Yönlendirmesi olan manifolda **yönlendirilebilir** (orientable) denir. Yönlendirilmiş manifold, seçilmiş bir yönlendirmesi olan manifolddur.
 :::
 
+::: lean def:stk-orientation
+:::
+
 $0$-manifold bir nokta kümesidir ve onun yönlendirmesi her noktada bir işaretin seçilmesidir. $M$ bağlantılı ve yönlendirilebilirse tam iki yönlendirmesi vardır. Gerçekten de süreklilik gereğince iki yönlendirme bir açık kümede çakışır ve bir açık kümede çakışmaz, bu kümelerden biri de boştur. Yönlendirilmiş bir $M$'nin ters yönlendirmesi $-M$ ile yazılır.
 
 Haritalar ikinci bir betimleme verir. İki pozitif harita $(U, x)$ ve $(V, y)$, pozitif $(\partial / \partial x^i)$ tabanını pozitif $(\partial / \partial y^j)$ tabanına, $y \circ x^{-1}$ geçişinin Jacobi matrisiyle çevirir. Dolayısıyla geçişin [[jacobian-determinant|Jacobi determinantı]] $x(U \cap V)$ üzerinde pozitiftir.
 
 ::: definition def:stk-oriented-atlas (Yönlendirilmiş atlas)
 Bütün geçiş dönüşümlerinin her noktada pozitif Jacobi determinantı olduğu bir atlasa $M$'nin **yönlendirilmiş atlas**ı (oriented atlas) denir.
+:::
+
+::: lean def:stk-oriented-atlas
 :::
 
 $n \ge 2$ ise ya da $\partial M$ boşsa, bir yönlendirmenin pozitif haritaları bir sonraki paragrafa göre yönlendirilmiş bir atlas oluşturur. Tersine, yönlendirilmiş bir atlas bir yönlendirme tanımlar: $p$ noktasında, atlasın $p$'deki herhangi bir haritasının koordinat tabanının sınıfını alın. Geçişlerin determinantları pozitif olduğu için sınıf haritaya bağlı değildir ve atlasın her haritası pozitiftir. Böylece $n \ge 2$ boyutlu ya da sınırı olmayan bir manifold, ancak ve ancak yönlendirilmiş bir atlası varsa yönlendirilebilirdir.

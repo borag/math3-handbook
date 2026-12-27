@@ -1,7 +1,7 @@
 ---
 title: Yapısal kurallar
 source: content/F7-type-theory/04-cut-elimination/02-cutel-structural.md
-source_hash: "91ab2330"
+source_hash: "833f3cf7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -113,6 +113,9 @@ $A = B \vee D$ ise öncüller $\Gamma, A, B \Rightarrow C$ ve $\Gamma, A, D \Rig
 $A = B \to D$ ise öncüller $\Gamma, A, A \Rightarrow B$ ve $\Gamma, A, D \Rightarrow C$ sekuentleridir. Birincisi böyledir, çünkü $\mathrm{L}{\to}$ kuralının sol öncülü iki kopyayı da korur. Tümevarım hipotezi birinciyi $\Gamma, A \Rightarrow B$ sekuentine çevirir. Terslenme (madde 3) ikinciyi $\Gamma, D, D \Rightarrow C$ sekuentine, tümevarım hipotezi de $\Gamma, D \Rightarrow C$ sekuentine çevirir. Sonra $\mathrm{L}{\to}$ kuralı $\Gamma, A \Rightarrow C$ sekuentini verir.
 
 $A$'nın bir atom ya da $\bot$ olduğu durum burada ortaya çıkamaz, çünkü hiçbir kural solda bir atom ya da $\bot$ üzerinde işlemez. Her durumda yeni türetimin yüksekliği en çok $h$'dir.
+:::
+
+::: lean thm:cutel-admissible
 :::
 
 İspat bir programdır. `Contract` fonksiyonu onu durum durum izler.

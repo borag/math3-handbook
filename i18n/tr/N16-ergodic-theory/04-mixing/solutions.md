@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/N16-ergodic-theory/04-mixing/solutions.md
-source_hash: "15e0931d"
+source_hash: "bee2c0b3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

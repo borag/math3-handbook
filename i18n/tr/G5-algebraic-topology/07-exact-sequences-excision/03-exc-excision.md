@@ -1,7 +1,7 @@
 ---
 title: "Eksizyon"
 source: content/G5-algebraic-topology/07-exact-sequences-excision/03-exc-excision.md
-source_hash: "b9a049d7"
+source_hash: "ccb59689"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bağıl homoloji, alt uzayın çok içinde olanları görmez. $A$'nın iyice iç
 
 ## Teorem
 
-::: theorem thm:exc-excision (Eksizyon)
+::: theorem thm:exc-excision (Eksizyon) {lean="none: the statement uses relative homology, which Mathlib does not have"}
 $Z \subseteq A \subseteq X$ olsun ve $Z$'nin kapanışı $A$'nın içinin içinde olsun. O zaman $(X \setminus Z, A \setminus Z) \to (X, A)$ içerme dönüşümü bütün $n$ için $H_n(X \setminus Z, A \setminus Z) \to H_n(X, A)$ izomorfizmalarını indükler. Buna denk olarak, $A, B \subseteq X$ ise ve $A$ ile $B$'nin içleri $X$'i örtüyorsa $(B, A \cap B) \to (X, A)$ içerme dönüşümü bütün $H_n$'ler üzerinde izomorfizmalar indükler.
 :::
 
@@ -24,7 +24,7 @@ Eksizyon. $X$ uzayı büyük bölge, $A$ alt uzayı boyalı bölge ve $Z$ onun i
 
 $\mathbb{R}^N$'de bir $[v_0, \dots, v_n]$ *simpleksi*, afin bağımsız $n + 1$ noktanın dışbükey örtüsüdür. *Ağırlık merkezi* $b = \frac{1}{n + 1} (v_0 + \dots + v_n)$'dir ve yüzleri, köşelerin boş olmayan alt kümelerinin gerdiği simplekslerdir.
 
-::: definition def:exc-subdivision (Barisentrik altbölüntü)
+::: definition def:exc-subdivision (Barisentrik altbölüntü) {lean="none: Mathlib has no barycentric subdivision of singular chains"}
 Bir $\Delta = [v_0, \dots, v_n]$ simpleksinin **barisentrik altbölüntü**sü (barycentric subdivision), $F_0 \subsetneq F_1 \subsetneq \dots \subsetneq F_k$, $\Delta$'nın yüzlerinin bir zinciri ve $b(F)$, $F$'nin ağırlık merkezi olmak üzere, $[b(F_0), b(F_1), \dots, b(F_k)]$ simplekslerinin kümesidir. Bir simpleksel kompleksin barisentrik altbölüntüsü, simplekslerininkilerin birleşimidir.
 :::
 
@@ -34,7 +34,7 @@ $\Delta$'nın altbölüntüsünün $n$-simpleksleri, $F_n = \Delta$ ve $F_i$'nin
 Bir üçgenin $1$, $2$ ve $3$ düzeylerindeki barisentrik altbölüntüleri. Düzey $1$'in $7$ köşesi, $12$ ayrıtı ve $6$ üçgeni, düzey $2$'nin $25$, $60$ ve $36$, düzey $3$'ün $121$, $336$ ve $216$'sı vardır. Her sayım $V - E + F = 1$ verir. Üçgenler incelir, ama her çap bir öncekinin en çok $\frac{2}{3}$'ü kadardır.
 :::
 
-::: lemma lem:exc-diameter (Küçük simpleksler)
+::: lemma lem:exc-diameter (Küçük simpleksler) {lean="none: the statement uses barycentric subdivision, which Mathlib does not have"}
 Bir $\Delta$ $n$-simpleksinin barisentrik altbölüntüsünün her simpleksinin çapı, $\Delta$'nın çapının en çok $\frac{n}{n + 1}$ katıdır.
 :::
 
@@ -49,7 +49,7 @@ $m$ altbölüntüden sonra simplekslerin çapı en çok $(\frac{n}{n + 1})^m \op
 
 $\mathcal{U}$, $X$'in, içleri $X$'i örten alt uzaylarından oluşan bir aile olsun. $C_n^{\mathcal{U}}(X)$, $C_n(X)$'in, görüntüsü $\mathcal{U}$'nun bir kümesinde bulunan tekil simplekslerin gerdiği alt grubu olsun. Sınır bu zincirleri küçük tutar, dolayısıyla homolojisi $H_n^{\mathcal{U}}(X)$ olan bir alt kompleks oluştururlar. Altbölüntü bir simpleksi küçük simplekslere böler (@fig:exc-small-simplices).
 
-::: proposition prop:exc-small-chains (Küçük zincirler yeter)
+::: proposition prop:exc-small-chains (Küçük zincirler yeter) {lean="none: the proof needs barycentric subdivision, which Mathlib does not have"}
 $\iota \colon C_\bullet^{\mathcal{U}}(X) \to C_\bullet(X)$ içerme dönüşümü $H_n^{\mathcal{U}}(X) \to H_n(X)$ izomorfizmalarını indükler. $\rho \iota = \mathrm{id}$ ve $\partial D + D \partial = \mathrm{id} - \iota \rho$ olan bir $\rho \colon C_\bullet(X) \to C_\bullet^{\mathcal{U}}(X)$ zincir dönüşümü ve $D \colon C_n(X) \to C_{n+1}(X)$ dönüşümleri vardır. Hem $\rho$ hem $D$, $X$'in her alt uzayının zincirlerini o alt uzayın zincirlerine gönderir.
 :::
 
@@ -85,7 +85,7 @@ $A$, $X$'in boş olmayan kapalı bir alt uzayı ise ve içi $A$'yı içeren kapa
 
 Örneğin $(D^n, S^{n-1})$, $V = \{ x : \frac{1}{2} \le |x| \le 1 \}$ ile bir iyi çifttir. Kapalı bir diske homeomorf kapalı bir komşuluğu olan bir $x$ noktası bir $(X, \{ x \})$ iyi çifti verir.
 
-::: proposition prop:exc-good-pair-quotient (İyi çiftler ve bölüm uzayları)
+::: proposition prop:exc-good-pair-quotient (İyi çiftler ve bölüm uzayları) {lean="none: the statement uses relative homology, which Mathlib does not have"}
 Bir $(X, A)$ iyi çifti için $q \colon (X, A) \to (X / A, A / A)$ bölüm dönüşümü, bütün $n$ için $H_n(X, A) \to H_n(X / A, A / A) \cong \tilde{H}_n(X / A)$ izomorfizmalarını indükler.
 :::
 
@@ -99,7 +99,7 @@ $A \to V$ içerme dönüşümü bir homotopi denkliğidir, dolayısıyla Kısım
 
 Kısım 6.7, @thm:shom-simplicial-singular teoreminde, simpleksel ve tekil homolojinin aynı olduğunu ifade etti. İspatın ilk adımı bir simpleks ile sınırının oluşturduğu çifttir. $\mathrm{id}_k$, $\Delta^k$'nin birim dönüşümü olsun; bu bir tekil $k$-simplekstir. $(\Delta^k, \partial \Delta^k)$'nin bir bağıl çevrimidir.
 
-::: lemma lem:exc-simplex-pair (Bir simpleks ve sınırı)
+::: lemma lem:exc-simplex-pair (Bir simpleks ve sınırı) {lean="none: the statement uses relative homology, which Mathlib does not have"}
 $H_n(\Delta^k, \partial \Delta^k)$ grubu, $n = k$ için $[\mathrm{id}_k]$'nin ürettiği sonsuz devirli gruptur, $n \ne k$ için $0$'dır.
 :::
 
@@ -127,7 +127,7 @@ dıştaki dört dönüşüm izomorfizmadır, dolayısıyla ortadaki @prop:exc-fi
 
 Bir $X$ Delta kompleksinin bir $A$ alt kompleksi, yüz dönüşümlerinin birbirinin içine gönderdiği $A_n \subseteq X_n$ alt kümelerinden oluşan bir ailedir. $|A|$ uzayı $|X|$'in kapalı bir alt uzayı, kapalı hücrelerin bir birleşimidir. $A$'nın simpleksel zincirleri $X$'inkilerin bir alt kompleksini oluşturur ve bölüm kompleksi, çiftin $H^\Delta_n(X, A)$ simpleksel homolojisini verir.
 
-::: proposition prop:exc-simplicial-singular (Çiftler için karşılaştırma)
+::: proposition prop:exc-simplicial-singular (Çiftler için karşılaştırma) {lean="none: the statement uses relative homology, which Mathlib does not have"}
 $A$, bir $X$ Delta kompleksinin bir alt kompleksi olsun. O zaman $\theta$ bütün $n$ için $H^\Delta_n(X, A) \to H_n(|X|, |A|)$ izomorfizmalarını indükler. Bunlar çiftin dizilerinin dönüşümleriyle değişmelidir.
 :::
 

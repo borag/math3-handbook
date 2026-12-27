@@ -1,7 +1,7 @@
 ---
 title: "Bir fonksiyonun değerleri"
 source: content/G13-schemes/01-locally-ringed-spaces/08-lrs-values.md
-source_hash: "07427682"
+source_hash: "e9aa2dc5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $X$ bir yerel halkalı uzay ve $f \in \Gamma(X, \mathcal{O}_X)$ olsun. $X_f = \{
 2. $x \in X_f$ olsun. $x$ çevresinde bir $W$ açık kümesi ve $f_x g_x = 1$ olan bir $g \in \mathcal{O}_X(W)$ vardır ve $W$'yi küçülttükten sonra $W$ üzerinde $f|_W \, g = 1$'dir. O zaman bütün $y \in W$'ler için $f_y$ tersinirdir, dolayısıyla $W \subseteq X_f$'dir ve $X_f$ açıktır. $f$'nin bir açık küme üzerindeki bir tersi biriciktir. Demek ki bu $W$ kümeleri üzerindeki tersler, $f$'nin $X_f$ üzerindeki bir tersine yapışır. $U \subseteq X_f$ ise $U$'ya kısıtlama tersinirdir. $f|_U$ tersinir ise bütün filizleri tersinirdir ve $U \subseteq X_f$'dir.
 3. $\kappa(x)$'te bir çarpım, ancak ve ancak iki çarpan da sıfırdan farklı ise sıfırdan farklıdır.
 4. @prop:lrs-vanish gereğince $f(\varphi(y)) \ne 0$ olması, ancak ve ancak $\varphi^\flat(f)(y) \ne 0$ ise doğrudur.
+:::
+
+::: lean prop:lrs-invertible
 :::
 
 Demek ki sıfırı olmayan bir fonksiyon tersinirdir.

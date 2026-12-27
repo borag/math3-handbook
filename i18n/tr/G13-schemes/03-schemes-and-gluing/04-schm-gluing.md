@@ -1,7 +1,7 @@
 ---
 title: "Yapıştırma"
 source: content/G13-schemes/03-schemes-and-gluing/04-schm-gluing.md
-source_hash: "71259f31"
+source_hash: "bc08e8ca"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Bazı $U_{ij}$'ler boş olabilir. İki parça için koşul kendiliğinden sağla
 2. Bu, @thm:lrs-glue-spaces teoreminin 2. maddesidir, çünkü şemaların morfizmaları, yerel halkalı uzayların bütün morfizmalarıdır.
 3. Madde 2'de $Y = \operatorname{Spec}\mathbb{Z}[t]$ alın. @thm:aff-adjunction gereğince bir $X \to Y$ morfizması $\Gamma(X, \mathcal{O}_X)$'in bir elemanıdır ve $\psi_i$ ile bileşke almak fonksiyonların geri çekmesidir. $f_i = f_j \circ \varphi_{ij}$ koşulu $a_i|_{U_{ij}} = \varphi_{ij}^\flat(a_j|_{U_{ji}})$ olur. Her $\psi_i^\flat$ bir halka homomorfizması olduğundan dönüşüm de öyledir.
 4. Bu, $Y = \operatorname{Spec} A$ için 2. maddedir.
+:::
+
+::: lean thm:schm-glue
 :::
 
 @thm:aff-adjunction gereğince 4. maddedeki $\pi_i$'ler $A \to \Gamma(X_i, \mathcal{O}_{X_i})$ halka homomorfizmalarıdır. Demek ki koşul, geçiş dönüşümlerinin $A$-doğrusal olduğunu söyler.

@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G13-schemes/05-properties-of-morphisms/exercises.md
-source_hash: "6b98f7e6"
+source_hash: "06767952"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ $h : \mathbb{A}^2 \to \mathbb{A}^2$, hedefteki $u, v$ koordinatlarıyla, $(x, y)
 
 ::: exercise exr:mph-lean {level=2 lean=true}
 @prop:mph-finite-local önermesinin 3. maddesini Lean'de ifade edin ve ispatlayın: şemaların bir morfizması, ancak ve ancak tam ve yerel olarak sonlu tipli ise sonludur. “Yerel olarak” sözü bir fark yaratmaz, çünkü bir tam morfizma afindir ve bu yüzden kuazi kompakttır.
+:::
+
+::: lean exr:mph-lean
 :::
 
 ::: exercise exr:mph-normal-not-geometric {level=3}

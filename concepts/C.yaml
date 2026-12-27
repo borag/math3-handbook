@@ -5832,6 +5832,7 @@
   term:
     en: symmetric cipher
     vi: hệ mã đối xứng
+    tr: simetrik şifre
   forms:
     en: [secret-key cipher, symmetric ciphers]
   home: C9/01-security-definitions/01-secd-opening
@@ -5840,6 +5841,7 @@
   term:
     en: index of coincidence
     vi: chỉ số trùng hợp
+    tr: çakışma indeksi
   forms:
     en: [indices of coincidence]
   home: C9/01-security-definitions/01-secd-opening
@@ -5848,12 +5850,14 @@
   term:
     en: Kerckhoffs's principle
     vi: nguyên lý Kerckhoffs
+    tr: Kerckhoffs ilkesi
   home: C9/01-security-definitions/01-secd-opening
   prerequisites: [symmetric-cipher]
 - id: perfect-secrecy
   term:
     en: perfect secrecy
     vi: độ mật hoàn hảo
+    tr: mükemmel gizlilik
   forms:
     en: [perfectly secret]
   home: C9/01-security-definitions/02-secd-perfect
@@ -5862,6 +5866,7 @@
   term:
     en: one-time pad
     vi: đệm dùng một lần
+    tr: tek kullanımlık anahtar
   forms:
     en: [one-time pads]
   home: C9/01-security-definitions/02-secd-perfect
@@ -5870,6 +5875,7 @@
   term:
     en: security game
     vi: trò chơi an toàn
+    tr: güvenlik oyunu
   forms:
     en: [security games]
   home: C9/01-security-definitions/03-secd-games
@@ -5878,12 +5884,14 @@
   term:
     en: advantage of an adversary
     vi: lợi thế của kẻ tấn công
+    tr: saldırganın avantajı
   home: C9/01-security-definitions/03-secd-games
   prerequisites: [security-game]
 - id: distinguisher
   term:
     en: distinguisher
     vi: bộ phân biệt
+    tr: ayırt edici
   forms:
     en: [distinguishers]
   home: C9/01-security-definitions/04-secd-distinguish
@@ -5892,6 +5900,7 @@
   term:
     en: hybrid argument
     vi: lập luận lai
+    tr: hibrit argüman
   forms:
     en: [hybrid arguments]
   home: C9/01-security-definitions/04-secd-distinguish
@@ -5900,6 +5909,7 @@
   term:
     en: efficient adversary
     vi: kẻ tấn công hiệu quả
+    tr: verimli saldırgan
   forms:
     en: [efficient adversaries]
   home: C9/01-security-definitions/05-secd-efficient
@@ -5908,6 +5918,7 @@
   term:
     en: negligible function
     vi: hàm không đáng kể
+    tr: ihmal edilebilir fonksiyon
   forms:
     en: [negligible functions]
   home: C9/01-security-definitions/05-secd-efficient
@@ -5916,6 +5927,7 @@
   term:
     en: computational indistinguishability
     vi: tính không phân biệt được về mặt tính toán
+    tr: hesaplamalı ayırt edilemezlik
   forms:
     en: [computationally indistinguishable]
   home: C9/01-security-definitions/05-secd-efficient
@@ -5924,6 +5936,7 @@
   term:
     en: security reduction
     vi: phép quy dẫn chứng minh an toàn
+    tr: güvenlik indirgemesi
   forms:
     en: [security reductions]
   home: C9/01-security-definitions/06-secd-reductions
@@ -5932,6 +5945,7 @@
   term:
     en: semantic security
     vi: độ an toàn ngữ nghĩa
+    tr: anlamsal güvenlik
   forms:
     en: [semantically secure]
   home: C9/01-security-definitions/06-secd-reductions

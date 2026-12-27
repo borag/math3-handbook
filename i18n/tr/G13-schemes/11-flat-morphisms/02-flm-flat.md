@@ -1,7 +1,7 @@
 ---
 title: "Düz morfizmalar"
 source: content/G13-schemes/11-flat-morphisms/02-flm-flat.md
-source_hash: "70588ce1"
+source_hash: "33efadad"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,9 +14,12 @@ $f : X \to S$ şemaların bir morfizması ve $s = f(x)$ olmak üzere $x \in X$ o
 $\mathcal{F}$ bir $\mathcal{O}_X$-modülleri demeti olsun. $\mathcal{F}_x$, $\mathcal{O}_{S,f(x)}$ üzerinde düz bir modül ise $\mathcal{F}$, *$x$'te $S$ üzerinde düzdür*. Bu her $x \in X$'te geçerliyse $\mathcal{F}$, *$S$ üzerinde düzdür*. $\mathcal{O}_X$, $S$ üzerinde düz ise $f$ morfizmasına **düz morfizma** (flat morphism) denir. Bu durumda, $s \in S$ olmak üzere $X_s$ liflerine de $S$ üzerinde bir **düz aile** (flat family) deriz.
 :::
 
+::: lean def:flm-flat
+:::
+
 Hesaplar için afin açık kümelerin halkalarına ihtiyacımız vardır.
 
-::: proposition prop:flm-affine (Afin test)
+::: proposition prop:flm-affine (Afin test) {lean="none: Mathlib has the statement only for the structure sheaf, not for a quasi-coherent sheaf"}
 $f : X \to S$ bir morfizma ve $\mathcal{F}$, $X$ üzerinde bir kuazi koherent demet olsun. Aşağıdakiler denktir.
 
 1. $\mathcal{F}$, $S$ üzerinde düzdür.
@@ -48,10 +51,16 @@ $X = \operatorname{Spec} B$ ve $S = \operatorname{Spec} A$ için morfizma, ancak
 2. $X_T$ şeması, $\operatorname{Spec} B \subseteq X$ ve $\operatorname{Spec} A' \subseteq T$, $\operatorname{Spec} A \subseteq S$'nin içine gitmek üzere, $\operatorname{Spec} B \otimes_A A'$ afin kümeleriyle örtülür. Böyle bir küme üzerinde geri çekme, $M = \mathcal{F}(\operatorname{Spec} B)$ ile $M \otimes_B (B \otimes_A A') = M \otimes_A A'$ modülüne aittir. Bu modül, @prop:flt-base-change önermesinin 1. maddesi gereğince $A'$ üzerinde düzdür.
 :::
 
+::: lean prop:flm-permanence
+:::
+
 Düz bir morfizmanın tabanın her noktasına ulaşması gerekmez.
 
 ::: definition def:flm-faithfully-flat (Sadık düz morfizma)
 Şemaların düz ve örten olan bir morfizmasına **sadık düz morfizma** (faithfully flat morphism) denir.
+:::
+
+::: lean def:flm-faithfully-flat
 :::
 
 @thm:flt-faithful gereğince $\operatorname{Spec} B \to \operatorname{Spec} A$, ancak ve ancak $B$ bir sadık düz $A$-modülü ise sadık düzdür. Örten morfizmalar taban değişimi altında örten kalır (@exr:fpr-surjective), dolayısıyla sadık düz morfizmalar da sadık düz kalır.

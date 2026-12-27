@@ -1,7 +1,7 @@
 ---
 title: "Sol ve sağ Kan genişlemeleri"
 source: content/F6-category-theory/11-kan-extensions/02-kan-definition.md
-source_hash: "f02a0989"
+source_hash: "28c8da92"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ $F \colon \mathcal{C} \to \mathcal{E}$ bir funktör olsun. Bir $T$ nesnesi ile b
 
 ::: proof
 Bir $\alpha \colon F \Rightarrow \Delta S$ dönüşümü, tepe nesnesi $S$ olan bir kokonidir (@def:lim-cone). $\mathsf{1} \to \mathcal{E}$ funktörlerinin bir $T \Rightarrow S$ dönüşümü tek bir $\beta \colon T \to S$ morfizmasıdır ve $\beta ! \circ \eta$'nın bileşenleri $\beta \circ \eta_c$'dir. Demek ki @eq:kan-left, her kokoninin $\eta$ üzerinden tek bir $\beta$ ile çarpanlara ayrıldığını söyler; bu da bir kolimitin tanımıdır (@def:lim-limit). Dual akıl yürütme limitleri verir.
+:::
+
+::: lean prop:kan-limits
 :::
 
 @thm:kan-adjoint ile birlikte önerme, $\mathcal{C}$ biçimindeki bütün kolimitler ve limitler var olduğunda $\operatorname{colim} \dashv \Delta \dashv \lim$ olduğunu söyler. Bu, Kan'ın limitleri @exr:lim-kan alıştırmasındaki betimlemesidir. Üç biçim üç örnek verir.

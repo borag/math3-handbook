@@ -1,7 +1,7 @@
 ---
 title: "Monadlar ve komonadlar"
 source: content/F6-category-theory/08-monads/02-mnd-definition.md
-source_hash: "072dc810"
+source_hash: "4700e9b2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Bir monadın birim yasaları ve birleşme yasası, $X = \{a, b\}$ üzerindeki li
 3. $\mu_X \circ T(\eta_X) \ne 1$ ise durun: sağ birim yasası bozulur
 4. $T(T(T(X)))$ üzerinde $\mu_X \circ T(\mu_X) \ne \mu_X \circ \mu_{T(X)}$ ise durun: birleşme yasası bozulur
 5. doğru döndürün
+:::
+
+::: lean alg:mnd-laws
 :::
 
 Adım 2 ve 3, $O(t)$ adım, adım 4 ise $O(|T(T(T(X)))|)$ adım alır. $2$ nokta üzerindeki kuvvet kümesi monadı için $t = 4$ ve $|T(T(T(X)))| = 2^{16}$ olur. `CheckLaws` fonksiyonu, küçük kümeler arasındaki bütün fonksiyonlar üzerinde doğallığı da kontrol eder. Üç yasa şunlardır.

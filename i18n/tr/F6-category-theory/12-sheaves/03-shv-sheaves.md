@@ -1,7 +1,7 @@
 ---
 title: "Demetler"
 source: content/F6-category-theory/12-sheaves/03-shv-sheaves.md
-source_hash: "6a4047c1"
+source_hash: "bef30663"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -130,6 +130,9 @@ Sonlu bir uzay üzerinde bir program her örtüyü test edebilir. `Covers` fonks
 4. | $s_i \in F(U_i)$'yi kesişimlerde $s_1, \dots, s_{i-1}$ ile uyuşacak biçimde seçerek uyumlu aileleri listeleyin
 5. | uyumlu aileler kesitlerden çoksa yapıştırmanın bozulduğunu bildirin
 6. $F$'nin bir demet olduğunu bildirin
+:::
+
+::: lean alg:shv-check
 :::
 
 ```go file=examples/F6/sheaf/sheaf.go region=check

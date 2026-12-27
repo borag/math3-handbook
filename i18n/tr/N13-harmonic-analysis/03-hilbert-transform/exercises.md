@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N13-harmonic-analysis/03-hilbert-transform/exercises.md
-source_hash: "5086415a"
+source_hash: "3588831f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -81,6 +81,9 @@ $n = 16, 64, 256$ için $|a_k| = n^{-1/2}$ olan ve argümanları rastgele olan $
 Farklı $x, y, z$ gerçek sayıları için şunu Lean'de ispatlayın:
 $$ \frac{1}{(x - y)(y - z)} + \frac{1}{(y - z)(z - x)} + \frac{1}{(z - x)(x - y)} = 0 . $$
 Bu özdeşlik @lem:hht-square lemmasının $2 H(f \, Hf)$ terimine nasıl götürür?
+:::
+
+::: lean exr:hht-lean
 :::
 
 ## Konuşalım

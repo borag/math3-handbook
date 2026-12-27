@@ -1,7 +1,7 @@
 ---
 title: "Temsiller ve karakterler"
 source: content/G12-lie-groups/06-representations-su2/02-sutw-representations.md
-source_hash: "1cb9c52e"
+source_hash: "3054fb76"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu bölümde $dg$, kompakt bir $G$ grubunun toplam kütlesi $1$ olan Haar ölç�
 $G$ bir Lie grubu ve $V$ sonlu boyutlu bir gerçek ya da karmaşık vektör uzayı olsun. $G$'nin $V$ üzerinde bir **sürekli temsil**i (continuous representation), $G$'den $GL(V)$'ye sürekli bir homomorfizmadır. $v \in V$'nin $g \in G$ altındaki görüntüsü için $gv$ yazarız.
 
 $V$ sonsuz boyutlu bir Hilbert uzayıysa her $g$, $(gh)v = g(hv)$ ve $ev = v$ olmak üzere, sınırlı bir doğrusal dönüşümle etki etmelidir. $G$'den $V$'ye $g \mapsto gv$ dönüşümü her $v \in V$ için sürekli olmalıdır.
+:::
+
+::: lean def:sutw-representation
 :::
 
 Sonlu boyutta her $v$ için olan koşul birincisiyle aynıdır: onu bir tabanın vektörlerine uygulayın. Bu bölümde, Kısım 6.6 ve 6.7'deki fonksiyon uzayları dışında, her temsil sonlu boyutludur.
@@ -31,6 +34,9 @@ $V$ ve $W$, $G$'nin sonlu boyutlu indirgenemez karmaşık temsilleri olsun.
 $A$'nın çekirdeği ve görüntüsü değişmezdir. $A \ne 0$ ise çekirdek $0$, görüntü $W$'dir. 2. maddede $c$, $A$'nın bir özdeğeri olsun. O zaman $A - c \cdot 1$, birebir örten olmayan bir $G$-dönüşümüdür, dolayısıyla 1. madde gereğince $0$'dır.
 :::
 
+::: lean prop:sutw-schur
+:::
+
 Bu, gruplar için [[schur-lemma|Schur lemmasıdır]]. $V_i$'ler indirgenemez olmak üzere $V = V_1 \oplus \dots \oplus V_r$ ve $W$ indirgenemez ise, $W \to V$ $G$-dönüşümleri bir uzay oluşturur ve bu uzayın boyutu, $V_i$'lerden $W$'ye izomorf olanların sayısıdır. Demek ki bu sayı yalnızca $V$'ye bağlıdır. Buna $W$'nin $V$'deki katlılığı deriz.
 
 ::: lemma lem:sutw-orthogonal (Ortogonal parçalar) {lean="none: this library has not stated it yet"}
@@ -43,6 +49,9 @@ $W$ üzerine dik izdüşüm bir $G$-dönüşümüdür, çünkü $W$ ve $W^\perp$
 
 ::: definition def:sutw-character (Karakter)
 $V$, $G$'nin sonlu boyutlu bir karmaşık sürekli temsili olsun. $V$ ile verilen bir **sürekli temsilin karakteri** (character of a continuous representation), $\chi_V(g)$, $g$'nin $V$ üzerindeki izi olmak üzere $\chi_V \colon G \to \mathbb{C}$ fonksiyonudur.
+:::
+
+::: lean def:sutw-character
 :::
 
 Karakter süreklidir, $\chi_V(e) = \dim V$ ve $\chi_V(hgh^{-1}) = \chi_V(g)$'dir. Son özelliği olan bir fonksiyona [sınıf fonksiyonu]{.idx} denir. İzomorf temsillerin karakteri aynıdır. Blok matrislerin izlerinden şunu elde ederiz:

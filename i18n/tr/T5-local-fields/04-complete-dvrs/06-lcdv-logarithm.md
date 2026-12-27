@@ -1,14 +1,14 @@
 ---
 title: "Logaritma ve üstel fonksiyon"
 source: content/T5-local-fields/04-complete-dvrs/06-lcdv-logarithm.md
-source_hash: "de8de9dc"
+source_hash: "8d26846a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bu kısımda $K$'nin karakteristiği $0$, $k$'nin karakteristiği $p > 0$'dır. $v_K$ yerine $v$ ve $e_K$ yerine $e$ yazıyoruz. Logaritmanın ve üstel fonksiyonun serilerinin paydaları vardır ve önce onları ölçüyoruz.
 
-::: lemma lem:lcdv-denominators ($n$'nin ve $n!$'in değerlemeleri)
+::: lemma lem:lcdv-denominators ($n$'nin ve $n!$'in değerlemeleri) {lean="none: this library has only the valuation of the factorials, not the bounds for the terms"}
 Her $n \geq 1$ tam sayısı için şu geçerlidir:
 $$ v(n) \leq \frac{e(n - 1)}{p - 1} , \qquad v(n!) = \frac{e(n - s_p(n))}{p - 1} \leq \frac{e(n - 1)}{p - 1} , \qquad v(n) \leq e\log_p n . $$ {#eq:lcdv-denominators}
 Burada $s_p(n) \geq 1$, $n$'nin $p$ tabanındaki basamaklarının toplamı ve $\log_p$, $p$ tabanındaki gerçek logaritmadır.

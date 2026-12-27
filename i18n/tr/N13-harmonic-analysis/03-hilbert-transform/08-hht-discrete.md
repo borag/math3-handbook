@@ -1,7 +1,7 @@
 ---
 title: "Ayrık Hilbert dönüşümü"
 source: content/N13-harmonic-analysis/03-hilbert-transform/08-hht-discrete.md
-source_hash: "5532adca"
+source_hash: "79be99cc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Doğrunun yerine tam sayıları koyarsak $H$'den geriye ne kalır? $\frac{1}{x -
 ::: definition def:hht-discrete (Ayrık Hilbert dönüşümü)
 $1 \le p < \infty$ olsun. $a \in \ell^p(\mathbb{Z})$'nin **ayrık Hilbert dönüşümü** (discrete Hilbert transform) şu dizidir:
 $$ (H_d a)_n = \sum_{m \ne n} \frac{a_m}{n - m} \qquad (n \in \mathbb{Z}) . $$ {#eq:hht-discrete}
+:::
+
+::: lean def:hht-discrete
 :::
 
 Seri Hölder eşitsizliği gereğince mutlak yakınsar, çünkü $p' > 1$ için $\sum_{k \ge 1} k^{-p'} < \infty$'dur. Burada $\frac1\pi$ çarpanı yoktur, dolayısıyla $\ell^2$ üzerinde $\pi$ normunu bekleriz.

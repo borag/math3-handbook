@@ -1,7 +1,7 @@
 ---
 title: "Limitin türetilmiş funktörü"
 source: content/A10-homological-algebra/04-derived-functors/05-drvf-lim.md
-source_hash: "e0a69857"
+source_hash: "61091e26"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Bütün $p^n$'lere bölünebilen bir tam sayı $0$'dır, dolayısıyla $\lim M_n
 
 ::: definition def:drvf-mittag-leffler (Mittag-Leffler koşulu)
 Her $n$ için, her $k \geq m$ için $M_k \to M_n$ ile $M_m \to M_n$'nin görüntüleri aynı olacak biçimde bir $m \geq n$ varsa $M$ kulesi **Mittag-Leffler koşulu**nu (Mittag-Leffler condition) sağlar.
+:::
+
+::: lean def:drvf-mittag-leffler
 :::
 
 $M_k$'lerin $M_n$'deki görüntüleri azalan bir zincir oluşturur ve koşul, bu zincirlerin her birinin bir konumdan sonra sabit olduğunu söyler. Bütün geçiş dönüşümleri örten olduğunda, bütün $M_n$'ler sonlu olduğunda ve sonlu boyutlu vektör uzayları olduğunda sağlanır. @fig:drvf-tower içindeki resmin gösterdiği gibi, @ex:drvf-lim-p örneğinde sağlanmaz.

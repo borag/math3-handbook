@@ -1,7 +1,7 @@
 ---
 title: Sonsuz Galois grupları ve Krull topolojisi
 source: content/A5-galois-theory/12-infinite-galois/03-igal-krull.md
-source_hash: "4e8abbe7"
+source_hash: "84fe6468"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $L/K$ Galois olsun ve $\mathcal{E}$, $E/K$ sonlu Galois olan ara cisimler $E$'ni
 3. $E$'yi bir $f \in K[x]$ polinomunun parçalanma cismi olarak yazın. O zaman $\sigma$, $f$'nin $L$ içindeki köklerini permüte eder, dolayısıyla $\sigma(E) \subseteq E$. Sonlu boyutlu $E$ uzayından kendisine giden birebir $K$-doğrusal dönüşüm örtendir.
 :::
 
+::: lean prop:igal-finite-pieces
+:::
+
 Madde 3 gereğince kısıtlama, her $E \in \mathcal{E}$ için bir $\operatorname{Gal}(L/K) \to \operatorname{Gal}(E/K)$ homomorfizması verir. $\mathcal{E}$'yi kapsamayla sıralayın. Madde 2 gereğince bu bir yönlendirilmiş kümedir ve $E \subseteq E'$ için kısıtlama $\operatorname{Gal}(E'/K) \to \operatorname{Gal}(E/K)$ dönüşümlerini verir.
 
 ::: theorem thm:igal-galois-limit (Ters limit olarak Galois grubu)
@@ -40,6 +43,9 @@ Dolayısıyla $\operatorname{Gal}(L/K)$ bir profinit gruptur.
 $\sigma|_E$ kısıtlamaları uyumludur ve kısıtlama çarpımı korur. Her $\sigma|_E$ birim dönüşüm ise @prop:igal-finite-pieces önermesinin 1. maddesi gereğince $\sigma$, $L$'yi sabit bırakır.
 
 $(\sigma_E)$ uyumlu bir aile olsun. $\alpha \in L$ için $\alpha \in E$ olan bir $E$ seçin ve $\sigma(\alpha) = \sigma_E(\alpha)$ olarak tanımlayın. Ayrıca $\alpha \in E'$ ise $\sigma_{EE'}$ hem $\sigma_E$'ye hem $\sigma_{E'}$'ye kısıtlanır, dolayısıyla iki seçim aynıdır. Herhangi iki eleman ortak bir $E$ içinde yer alır ve orada $\sigma_E$ bir cisim otomorfizmasıdır. Böylece $\sigma$, $K$'yi sabit bırakan bir homomorfizmadır ve $(\sigma_E^{-1})$ ailesi onun tersini verir.
+:::
+
+::: lean thm:igal-galois-limit
 :::
 
 $\overline{\mathbb{F}}_p$ için $\mathcal{E}$ içindeki cisimler $\mathbb{F}_{p^n}$'lerdir ve bu durumda @thm:igal-galois-fp elde edilir.
@@ -60,6 +66,9 @@ $\rho$'yu önce $FM_1$'e, sonra $FM_2$'ye ve böyle devam ederek genişletiriz; 
 Bu dönüşümlerin birleşimi, $K$'yi sabit bırakan bir $\sigma \colon L \to L$ homomorfizmasıdır. @prop:igal-finite-pieces önermesinin 3. maddesindeki gibi her $M_n$'yi $M_n$ içine, dolayısıyla $M_n$ üzerine eşler. Böylece $\sigma$ örtendir.
 :::
 
+::: lean prop:igal-extend
+:::
+
 Sayılamaz bir $L$ için aynı ispat, tümevarım yerine Zorn lemması (@thm:fld-zorn) ile yürür. @thm:aclo-uniqueness teoreminin 1. maddesi bu akıl yürütmeyi verir. $F = E \in \mathcal{E}$ alındığında önerme, $\operatorname{Gal}(L/K) \to \operatorname{Gal}(E/K)$ kısıtlamasının örten olduğunu söyler.
 
 ## Krull topolojisi
@@ -68,6 +77,9 @@ $G = \operatorname{Gal}(L/K)$ olsun. $E \in \mathcal{E}$ için $N_E = \operatorn
 
 ::: definition def:igal-krull (Krull topolojisi)
 $L/K$, grubu $G$ olan bir Galois genişlemesi olsun. $U \subseteq G$ alt kümesi, her $\sigma \in U$ için $\sigma N_E \subseteq U$ olacak şekilde bir $E \in \mathcal{E}$ varsa **Krull topolojisi** (Krull topology) bakımından açıktır. Tümleyeni açık olan alt küme kapalıdır. $A \subseteq G$ kümesinin kapanışı $\overline{A}$, her $\sigma N_E$ kümesinin $A$ ile kesiştiği $\sigma$'ların kümesidir.
+:::
+
+::: lean def:igal-krull
 :::
 
 $\sigma N_E$ kümeleri, $E$ üzerinde $\sigma$ ile örtüşen elemanlardır. Yani $\sigma$, ancak ve ancak her sonlu $E$ parçasında $A$'nın bir elemanı $\sigma$ ile örtüşüyorsa $A$'nın kapanışındadır. Bir $H$ alt grubu için bu şöyle yazılır:
@@ -91,6 +103,9 @@ $L/K$, grubu $G$ olan bir Galois genişlemesi olsun ve $H$ bir alt grup olsun.
 3. Açık bir $H$, $1$'i içerir, dolayısıyla bir $N_E$'yi içerir. Tersine, $N_E \subseteq H$ ise her $\sigma \in H$ için $\sigma N_E \subseteq H$. $H$'nin indeksi en çok $N_E$'nin indeksi kadardır ve bu da en çok $\lvert\operatorname{Gal}(E/K)\rvert$'dir. $\sigma \in \overline{H}$ ise $E$ üzerinde $\sigma$ ile örtüşen bir $h \in H$ vardır, dolayısıyla $\sigma \in hN_E \subseteq H$.
 
 4. $\sigma_1 H, \dots, \sigma_r H$, $H$ dışındaki yan kümeler olsun ve $\tau \in H$ olsun. O zaman $\sigma_i^{-1}\tau \notin H = \overline{H}$. Dolayısıyla her $i$ için $\sigma_i^{-1}\tau N_{E_i}$ kümesi $H$ ile kesişmeyecek biçimde bir $E_i$ vardır, yani $\tau N_{E_i}$ kümesi $\sigma_i H$ ile kesişmez. $E = E_1\cdots E_r$ ile $\tau N_E$ kümesi hiçbir $\sigma_i H$ ile kesişmez, dolayısıyla $\tau N_E \subseteq H$.
+:::
+
+::: lean prop:igal-closed-open
 :::
 
 ## Profinit tam sayıların açık alt grupları

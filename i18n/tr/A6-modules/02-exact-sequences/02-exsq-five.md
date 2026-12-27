@@ -1,7 +1,7 @@
 ---
 title: Beş lemması
 source: content/A6-modules/02-exact-sequences/02-exsq-five.md
-source_hash: "dc355529"
+source_hash: "faa619e8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Diyagram kovalama, bir diyagramın dönüşümleri üzerine bir önermeyi tek bi
 Birebir olduğunu gösterelim: $b(y) = 0$ olsun. O zaman $c(g(y)) = g'(b(y)) = 0$ olur. $c$ birebir olduğu için $g(y) = 0$ bulunur. Tamlıktan dolayı bir $x \in A$ için $y = f(x)$ olur. O zaman $f'(a(x)) = b(f(x)) = 0$ olur. $f'$ ve $a$ birebir olduğundan $x = 0$ ve $y = 0$ bulunur.
 
 Örten olduğunu gösterelim: $y' \in B'$ olsun. $c$ ve $g$ örten olduğu için bir $y \in B$ için $g'(y') = c(g(y))$ olur. O zaman $g'(y' - b(y)) = g'(y') - c(g(y)) = 0$ olur. Bu yüzden bir $x' \in A'$ için $y' - b(y) = f'(x')$ bulunur. $a$ örten olduğu için $x' = a(x)$ yazılır. Böylece $y' = b(y) + f'(a(x)) = b(y + f(x))$ olur.
+:::
+
+::: lean prop:exsq-short-five
 :::
 
 Lemma $b$ dönüşümüne ihtiyaç duyar. Uç terimleri aynı olan iki kısa tam dizinin orta terimleri izomorf olmayabilir: $0 \to \mathbb{Z}/2 \to \mathbb{Z}/4 \to \mathbb{Z}/2 \to 0$ ve $0 \to \mathbb{Z}/2 \to \mathbb{Z}/2 \oplus \mathbb{Z}/2 \to \mathbb{Z}/2 \to 0$ (A4, @ex:modh-split). Uçlarda birim dönüşümler olan değişmeli bir diyagram oluşturan hiçbir $b$ yoktur.
@@ -45,6 +48,9 @@ Madde 1, @fig:exsq-five-chase içindeki resimde gösterilen kovalamadır. $\gamm
 4. $\beta(f_1(w)) = g_1(\alpha(w)) = \beta(y)$ olur ve $\beta$ birebir olduğu için $y = f_1(w)$ bulunur. Üst satır $A_2$ teriminde tam olduğundan $x = f_2(f_1(w)) = 0$ olur.
 
 Madde 2, aynı uzunlukta ve ters yönde bir kovalamadır (@exr:exsq-five-onto).
+:::
+
+::: lean thm:exsq-five
 :::
 
 ::: figure fig:exsq-five-chase {fig=a6-exsq-five-chase width=0.95}

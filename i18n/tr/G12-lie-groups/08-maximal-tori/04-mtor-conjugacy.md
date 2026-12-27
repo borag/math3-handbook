@@ -1,7 +1,7 @@
 ---
 title: "Eşleniklik teoremi"
 source: content/G12-lie-groups/08-maximal-tori/04-mtor-conjugacy.md
-source_hash: "d2e21d99"
+source_hash: "1b0d809e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -81,6 +81,9 @@ Teoremin 2. maddesi gereğince $G$'nin bütün maksimal simitlerinin boyutu ayn�
 
 ::: definition def:mtor-rank (Rank)
 $G$ kompakt bağlantılı bir Lie grubu olsun. $G$'nin maksimal simitlerinin boyutuna **kompakt Lie grubunun rankı** (rank of a compact Lie group), yani $G$'nin rankı denir.
+:::
+
+::: lean def:mtor-rank
 :::
 
 @ex:mtor-classical-tori gereğince $U(n)$, $SO(2n)$, $SO(2n + 1)$ ve $Sp(n)$ gruplarının rankı $n$, $SU(n)$'nin rankı $n - 1$'dir. Maksimal simitlerin bir $T_1 \times T_2$ çarpımı $G_1 \times G_2$'nin bir maksimal simididir, dolayısıyla ranklar toplanır.

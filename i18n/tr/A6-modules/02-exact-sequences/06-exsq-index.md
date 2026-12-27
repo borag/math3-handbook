@@ -1,7 +1,7 @@
 ---
 title: Bir dönüşümün indeksi
 source: content/A6-modules/02-exact-sequences/06-exsq-index.md
-source_hash: "c6de9af8"
+source_hash: "002b6c44"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $f: M \to N$, çekirdeği ve koçekirdeği sonlu olan bir modül homomorfizması
 $$ i(f) = \frac{|\operatorname{coker} f|}{|\ker f|}. $$ {#eq:exsq-index}
 :::
 
+::: lean def:exsq-index
+:::
+
 ::: example ex:exsq-index-n (n ile çarpma)
 $n \neq 0$ olsun ve $f: \mathbb{Z} \to \mathbb{Z}$, $f(x) = nx$ olsun. O zaman $\ker f = 0$ ve $\operatorname{coker} f = \mathbb{Z}/n$ olur, bu yüzden $i(f) = |n|$ bulunur. $\mathbb{Z}/6$ üzerinde 2 ile çarpmanın çekirdeği $\{0, 3\}$, görüntüsü $\{0, 2, 4\}$'tür. Bu yüzden koçekirdeği $\mathbb{Z}/2$ olur ve indeksi $2/2 = 1$ bulunur. @fig:exsq-index iki dönüşümü çiziyor.
 :::
@@ -25,7 +28,7 @@ Solda: $\mathbb{Z}$ üzerinde $3$ ile çarpma. Çekirdeği $0$, koçekirdeği $\
 
 ## Bir tam dizi boyunca mertebeler
 
-::: lemma lem:exsq-alternating-product (Mertebelerin dönüşümlü çarpımı)
+::: lemma lem:exsq-alternating-product (Mertebelerin dönüşümlü çarpımı) {lean="none: this library has only the case of a short exact sequence"}
 $0 \to A_1 \to A_2 \to \cdots \to A_k \to 0$, sonlu modüllerin bir tam dizisi olsun. O zaman şu eşitlik geçerlidir:
 $$ |A_1| \, |A_2|^{-1} \, |A_3| \cdots |A_k|^{(-1)^{k+1}} = 1. $$ {#eq:exsq-alternating-product}
 :::
@@ -68,6 +71,9 @@ $f: M \to N$, sonlu modüllerin bir homomorfizması olsun. O zaman $i(f) = |N| /
 
 ::: proof
 $0 \to \ker f \to M \xrightarrow{f} N \to \operatorname{coker} f \to 0$ dizisi tamdır. @lem:exsq-alternating-product gereğince $|\ker f| \, |N| = |M| \, |\operatorname{coker} f|$ olur.
+:::
+
+::: lean prop:exsq-index-endomorphism
 :::
 
 Bu, $\dim \ker f - \dim \operatorname{coker} f = \dim V - \dim W$ eşitliğinin karşılığıdır. İndeks dönüşümü değil, yalnızca kaynağını ve hedefini görür. Sonsuz modüllerin dönüşümleri herhangi bir indekse sahip olabilir: $\mathbb{Z}$ üzerinde $n$ ile çarpmanın indeksi $|n|$'dir. $\det A \neq 0$ olan bir $A$ kare tam sayı matrisi için @exr:exsq-index-det, $\mathbb{Z}^n$ üzerinde $i(A) = |\det A|$ olduğunu gösterir. O zaman @thm:exsq-index-product bir kez daha $|\det AB| = |\det A| \, |\det B|$ eşitliğini verir.

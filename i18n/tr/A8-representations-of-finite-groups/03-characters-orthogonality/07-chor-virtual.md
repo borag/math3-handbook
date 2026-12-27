@@ -1,7 +1,7 @@
 ---
 title: "Sanal karakterler"
 source: content/A8-representations-of-finite-groups/03-characters-orthogonality/07-chor-virtual.md
-source_hash: "374d176f"
+source_hash: "2787b45d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Karakterlerin toplamları ve çarpımları karakterdir, ama farkları öyle değ
 
 ::: definition def:chor-virtual (Sanal karakter)
 $G$'nin iki karakterinin $\chi - \psi$ farkına $G$'nin bir **sanal karakter**i (virtual character) denir. Sanal karakterler $R(G) \subset \mathcal{C}(G)$ kümesini oluşturur.
+:::
+
+::: lean def:chor-virtual
 :::
 
 Her karakter indirgenemez karakterlerin bir toplamıdır; bu yüzden sanal karakterler, $a_\chi \in \mathbb{Z}$ olmak üzere indirgenemez karakterlerin $\sum_{\chi}a_\chi\chi$ tam sayı katsayılı bileşimleridir. @thm:chor-basis gereğince bu katsayılar tektir. Demek ki $R(G)$, tabanı $\operatorname{Irr}(G)$ olan bir serbest değişmeli gruptur. @prop:chor-constructions gereğince çarpma altında kapalıdır, bu yüzden bir halkadır: sanal karakterler halkası. Bir sanal karakter ancak ve ancak bütün katsayıları en az $0$ ise bir karakterdir.

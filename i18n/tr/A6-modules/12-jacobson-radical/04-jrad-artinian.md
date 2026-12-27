@@ -1,7 +1,7 @@
 ---
 title: Artin halkasının radikali
 source: content/A6-modules/12-jacobson-radical/04-jrad-artinian.md
-source_hash: "591340c9"
+source_hash: "635fef82"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $R$ bir sol Artin halkası ve $J = J(R)$ olsun. O zaman bir $k$ için $J^k = 0$ 
 $J \supseteq J^2 \supseteq J^3 \supseteq \cdots$ sol ideal zinciri durur, dolayısıyla $J^k = J^{k+1} = \cdots$ olacak şekilde bir $k$ vardır. $I = J^k$ olsun, böylece $I^2 = I$ olur ve $I \neq 0$ olduğunu varsayalım. $IL \neq 0$ olan $L$ sol ideallerinin kümesi $R$'yi içerir, bu yüzden minimal bir $L$ elemanı vardır (@def:flen-artinian-module). $IL \neq 0$ olduğundan $Ia \neq 0$ olan bir $a \in L$ vardır. Şimdi $Ia$, $L$'nin içinde bir sol idealdir ve $I(Ia) = I^2 a = Ia \neq 0$ olur. Minimallik gereğince $Ia = L$ olur, yani bir $x \in I \subseteq J$ için $a = xa$ olur. O zaman $(1 - x)a = 0$ olur ve @thm:jrad-characterizations gereğince $1 - x$ tersinir elemandır, dolayısıyla $a = 0$ olur. Bu, $Ia \neq 0$ ile çelişir. Demek ki $J^k = 0$ olur.
 
 Nilpotent bir sol ideal nildir ve nil bir sol ideal @prop:jrad-nil-in-radical gereğince $J$'nin içinde yer alır. $J$ nilpotent olduğundan, iki türden de sol idealler arasında en büyüğüdür.
+:::
+
+::: lean thm:jrad-artinian-nilpotent
 :::
 
 Her basit modülü $J$ sıfırlar, dolayısıyla basit $R$-modülleri, basit $R/J$-modülleridir. Sonraki teorem $R/J$'nin yarı basit olduğunu gösterir, bu yüzden bu modülleri Bölüm 11 listeler.
@@ -33,6 +36,9 @@ $R$ bir sol Artin halkası ve $J = J(R)$ olsun.
 1. $R/J$ halkası, $R$'nin bir bölüm halkası olarak sol Artin halkasıdır (@prop:flen-extension). $L/J$, $R/J$'nin nilpotent bir sol ideali olsun ve $L^m \subseteq J$ olsun. @thm:jrad-artinian-nilpotent ile gelen $J^k = 0$ eşitliğiyle $L^{mk} \subseteq J^k = 0$ olur, yani $L$ nilpotenttir ve $L \subseteq J$ olur. Böylece $L/J = 0$ olur ve @thm:artw-no-nilpotent gereğince $R/J$ yarı basittir.
 
 2. $J = 0$ ise $R \cong R/J$ olur ve madde 1 gereğince yarı basittir. $R$ yarı basitse @thm:jrad-artinian-nilpotent gereğince $J$ nilpotent bir sol idealdir, dolayısıyla @thm:artw-no-nilpotent gereğince $J = 0$ olur.
+:::
+
+::: lean thm:jrad-semisimple-quotient
 :::
 
 Yarı basit bir halka sonlu uzunluğa sahip olduğundan (@cor:ssm-ring-finite), bir halka ancak ve ancak sol Artin halkası olup $J(R) = 0$ ise yarı basittir. İki koşul da gereklidir: $\mathbb{Z}$ için $J = 0$ olur ve Artin halkası değildir, $T_2(k)$ ise Artin halkasıdır ve $J \neq 0$ olur.

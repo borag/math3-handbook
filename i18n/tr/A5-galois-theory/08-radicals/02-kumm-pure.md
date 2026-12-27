@@ -1,7 +1,7 @@
 ---
 title: Saf denklemler
 source: content/A5-galois-theory/08-radicals/02-kumm-pure.md
-source_hash: "5a4adca1"
+source_hash: "46fb98ec"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,8 +30,14 @@ $$ \sigma(\alpha^d) = \zeta^{dk_\sigma}\alpha^d = \alpha^d . $$
 Demek ki $\alpha^d$ bütün grup tarafından sabit bırakılır ve @thm:ftgt-galois-equiv gereğince $\alpha^d \in K$ olur. Son olarak, $x^n - a$ polinomu ancak ve ancak $\alpha$'nın $K$ üzerindeki derecesi $n$ ise, yani $d = n$ ise indirgenemezdir.
 :::
 
+::: lean thm:kumm-pure
+:::
+
 ::: definition def:kumm-kummer (Kummer genişlemesi)
 $K$, ilkel bir $n$. dereceden birim kök içeren, karakteristiği 0 olan bir cisim olsun. $\alpha^n \in K$ olan bir $K(\alpha)/K$ genişlemesine $n$ üslü bir **Kummer genişlemesi** (Kummer extension) denir.
+:::
+
+::: lean def:kumm-kummer
 :::
 
 ::: example ex:kumm-pure-examples (Üç saf denklem)

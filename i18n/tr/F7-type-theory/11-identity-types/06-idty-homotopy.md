@@ -1,7 +1,7 @@
 ---
 title: "Uzaylar olarak tipler"
 source: content/F7-type-theory/11-identity-types/06-idty-homotopy.md
-source_hash: "a1029302"
+source_hash: "ad1ffdf3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -75,6 +75,9 @@ Girdi: $n$ ve $m$ boyutları. Çıktı: $\mathrm{Fin}\,n \to \mathrm{Fin}\,m$ ç
 1. $\mathrm{Fin}\,n \to \mathrm{Fin}\,m$ biçimindeki $m^n$ dönüşümü değer listeleri olarak listeleyin.
 2. Her $f$ dönüşümü için, $n^m$ tane $g : \mathrm{Fin}\,m \to \mathrm{Fin}\,n$ dönüşümü arasında, her $i$ için $g\,(f\,i) = i$ olan bir sol ters ve her $j$ için $f\,(g\,j) = j$ olan bir sağ ters arayın.
 3. İkisi de varsa $f$'yi tutun.
+:::
+
+::: lean alg:idty-equivs
 :::
 
 `Example_equivs` örneği, `false` 0 ve `true` 1 olacak şekilde dört $\mathrm{Bool} \to \mathrm{Bool}$ dönüşümünü, sonra $n, m \le 3$ için $k/M$ sayılarını yazdırır:

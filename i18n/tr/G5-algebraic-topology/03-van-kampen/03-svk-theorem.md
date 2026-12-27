@@ -1,7 +1,7 @@
 ---
 title: "Teorem"
 source: content/G5-algebraic-topology/03-van-kampen/03-svk-theorem.md
-source_hash: "27c07461"
+source_hash: "fd66965e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $X$, her biri $x_0$ taban noktasını içeren $U_\alpha$, $\alpha \in A$, açık
 $$ \Phi \colon \mathop{\ast}_{\alpha} \pi_1(U_\alpha) \to \pi_1(X) . $$
 $\omega \in \pi_1(U_\alpha \cap U_\beta)$ için, $\omega$'yı temsil eden ilmek, onu ister $U_\alpha$'da ister $U_\beta$'da görelim, $X$'te aynı sınıfı verir. Demek ki $j_\alpha i_{\alpha\beta} = j_\beta i_{\beta\alpha}$ olur ve $\Phi$ her $i_{\alpha\beta}(\omega)\, i_{\beta\alpha}(\omega)^{-1}$ elemanını birim elemana gönderir.
 
-::: theorem thm:svk-van-kampen (Seifert ve van Kampen)
+::: theorem thm:svk-van-kampen (Seifert ve van Kampen) {lean="none: Mathlib has no theorem of Seifert and van Kampen"}
 $X$, yol bağlantılı olan ve $x_0$'ı içeren $U_\alpha$ açık kümelerinin birleşimi olsun.
 
 1. Her $U_\alpha \cap U_\beta$ yol bağlantılıysa $\Phi$ örtendir.
@@ -83,7 +83,7 @@ Alt kenarda, $h_i$'nin tanım aralığındaki köşelerin yolları $U_{\alpha_i}
 
 İlk kullanım, uzayların kama toplamıdır (@def:spq-wedge). $X_\alpha$, $x_\alpha$ noktaları olan uzaylar olsun ve her $x_\alpha$'nın, $X_\alpha$'da, $x_\alpha$ üzerine bir deformasyon retraksiyonu olan bir $W_\alpha$ açık komşuluğu bulunduğunu varsayın. Örneğin bir çemberin bir noktası çevresindeki açık bir yayının ya da bir küredeki açık bir yuvarın bu özelliği vardır.
 
-::: proposition prop:svk-wedge (Bir kama toplamının grubu)
+::: proposition prop:svk-wedge (Bir kama toplamının grubu) {lean="none: the proof needs the theorem of Seifert and van Kampen, which Mathlib does not have"}
 Her $X_\alpha$ yol bağlantılı olsun ve $x_\alpha$'nın yukarıdaki gibi bir $W_\alpha$ komşuluğu bulunsun. O zaman $X_\alpha \to \bigvee_\beta X_\beta$ içerme dönüşümleri şu izomorfizmayı indükler:
 $$ \mathop{\ast}_{\alpha} \pi_1(X_\alpha, x_\alpha) \cong \pi_1 \Bigl( \bigvee_\beta X_\beta, x_0 \Bigr) , $$
 burada $x_0$, kama toplamının $x_\alpha$'lardan gelen noktasıdır.

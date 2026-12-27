@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/A10-homological-algebra/13-total-derived-functors/exercises.md
-source_hash: "ecf8fe16"
+source_hash: "04887d88"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -76,4 +76,7 @@ $R$ üzerindeki altı modülün ve $R/ke_{13}$ üzerindeki beş modülün bütü
 
 ::: exercise exr:tdrf-lean {level=2 lean=true}
 $F$'nin sağdan iki toplam türetilmiş funktörünün izomorf olduğunu Mathlib ile Lean'de ifade edin ve ispatlayın. `Functor.IsRightDerivedFunctor` sınıfını kullanın.
+:::
+
+::: lean exr:tdrf-lean
 :::

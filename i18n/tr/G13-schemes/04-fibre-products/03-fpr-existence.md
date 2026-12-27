@@ -1,7 +1,7 @@
 ---
 title: "Lif çarpımları vardır"
 source: content/G13-schemes/04-fibre-products/03-fpr-existence.md
-source_hash: "cc34f4e4"
+source_hash: "255f9be4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $R \to A$ ve $R \to B$ halka homomorfizmaları olsun. O zaman $\operatorname{Spe
 
 ::: proof
 $T$ bir şema ve $\Gamma = \Gamma(T, \mathcal{O}_T)$ olsun. @thm:aff-adjunction gereğince $T \to \operatorname{Spec} A$ ve $T \to \operatorname{Spec} B$ morfizmalarının bir ikilisi, $\alpha : A \to \Gamma$ ve $\beta : B \to \Gamma$ homomorfizmalarının bir ikilisidir. Morfizmalar, ancak ve ancak $\alpha$ ve $\beta$, $R$ üzerinde uyuşuyorsa $\operatorname{Spec} R$ üzerinde uyuşur. @thm:tnsm-algebra teoreminin 3. maddesi gereğince böyle ikililer, $\gamma(a \otimes 1) = \alpha(a)$ ve $\gamma(1 \otimes b) = \beta(b)$ olan $\gamma : A \otimes_R B \to \Gamma$ homomorfizmalarına karşılık gelir. Yine @thm:aff-adjunction gereğince bunlar, bileşkeleri doğru olan $T \to \operatorname{Spec}(A \otimes_R B)$ morfizmalarıdır.
+:::
+
+::: lean lem:fpr-affine
 :::
 
 Burada $T$ test şeması herhangi bir şemadır. Demek ki $\operatorname{Spec}(A \otimes_R B)$ afin şeması evrensel özelliği bütün şemaların kategorisinde taşır. Sıradaki lemma lif çarpımlarını parçalara böler.
@@ -60,6 +63,9 @@ $\psi_i \circ h_i$ morfizmalarının ortak kısımlarda uyuştuğunu göstermek 
 *Adım 4. $S$ herhangi bir şemadır.* Bir $S = \bigcup_i S_i$ afin açık örtüsü alın ve $X_i = f^{-1}(S_i)$ ve $Y_i = g^{-1}(S_i)$ olsun. Adım 3 gereğince $X_i \times_{S_i} Y_i$ çarpımı vardır. Bu, $X_i$ ve $Y$'nin $S$ üzerinde bir lif çarpımıdır. Gerçekten, $a : T \to X_i$ ve $b : T \to Y$, $S$ üzerinde uyuşsun. O zaman $g(b(T)) = f(a(T)) \subseteq S_i$'dir, dolayısıyla $b(T) \subseteq Y_i$'dir. Demek ki bu ikililer, $X_i$'ye ve $Y_i$'ye giden, $S_i$ üzerinde uyuşan morfizmaların ikilileridir. $X_i$ kümeleri $X$'i örter ve Adım 1, $X \times_S Y$'yi verir.
 
 *Madde 2.* @lem:fpr-open gereğince $p^{-1}(U) \cap q^{-1}(V)$ açık alt şeması $U \times_S V$'dir. Bu, $U \times_W V$'dir, çünkü $W$'ye giden iki morfizma, $S$'ye giden morfizmalar olarak eşit olduğunda eşittir. @lem:fpr-affine gereğince $\operatorname{Spec}(A \otimes_R B)$'dir. $z \in X \times_S Y$ olsun. $f(p(z)) = g(q(z))$ çevresinde $W$'yi, sonra $f^{-1}(W)$'nin içinde $p(z)$ çevresinde $U$'yu ve $g^{-1}(W)$'nin içinde $q(z)$ çevresinde $V$'yi seçin. O zaman $z \in p^{-1}(U) \cap q^{-1}(V)$'dir.
+:::
+
+::: lean thm:fpr-existence
 :::
 
 Kuruluş, Adım 2'den sonra bir tensör çarpımına hiç bakmaz (@fig:fpr-gluing). Her parça bir evrensel problemin çözümü olduğu ve böyle bir çözüm biricik olduğu için bütün parçalar ortak kısımlarda uyuşur. Hiçbir geçiş dönüşümü seçilmez.

@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/T3-analytic-number-theory/02-zeta-critical-strip/solutions.md
-source_hash: "7c4ba20c"
+source_hash: "f4972f24"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -113,11 +113,11 @@ $$ \theta_2\big( \tfrac1t \big) = \sqrt t \sum_{n \in \mathbb{Z}} (-1)^n e^{-\pi
 :::
 
 ::: solution exr:anzf-no-zero-six
-@eq:anzf-b-sum gereğince $\sum_\rho \operatorname{Re} \frac1\rho = -B < 0.0231$'dir ve bütün terimler pozitiftir. $\rho = \beta + i\gamma_\rho$, $|\gamma_\rho| \le 6$ olan aşikâr olmayan bir sıfır olsun. Üç durum vardır.
+@eq:anzf-b-sum gereğince $\sum_\rho \operatorname{Re} \frac1\rho = -B < 0.0231$'dir ve bütün terimler pozitiftir. $\rho = \beta_\rho + i\gamma_\rho$, $|\gamma_\rho| \le 6$ olan aşikâr olmayan bir sıfır olsun. Üç durum vardır.
 
-- $\gamma_\rho = 0$ ise $\operatorname{Re} \frac1\rho = \frac1\beta > 1$'dir. Bu fazla büyüktür.
-- $\gamma_\rho \neq 0$ ve $\beta = \frac12$ ise $\rho$ ve $\bar\rho$ iki sıfırdır. Bunlar $\frac{1}{1/4 + \gamma_\rho^2} \ge \frac{1}{36.25} > 0.027$ ekler. Bu fazla büyüktür.
-- $\gamma_\rho \neq 0$ ve $\beta \neq \frac12$ ise @prop:anzf-zeros dört farklı sıfır verir. @prop:anzf-no-low-zero içindeki gibi, bunlar en az $\frac{2}{1 + \gamma_\rho^2} \ge \frac{2}{37} > 0.054$ ekler. Bu fazla büyüktür.
+- $\gamma_\rho = 0$ ise $\operatorname{Re} \frac1\rho = \frac{1}{\beta_\rho} > 1$'dir. Bu fazla büyüktür.
+- $\gamma_\rho \neq 0$ ve $\beta_\rho = \frac12$ ise $\rho$ ve $\bar\rho$ iki sıfırdır. Bunlar $\frac{1}{1/4 + \gamma_\rho^2} \ge \frac{1}{36.25} > 0.027$ ekler. Bu fazla büyüktür.
+- $\gamma_\rho \neq 0$ ve $\beta_\rho \neq \frac12$ ise @prop:anzf-zeros dört farklı sıfır verir. @prop:anzf-no-low-zero içindeki gibi, bunlar en az $\frac{2}{1 + \gamma_\rho^2} \ge \frac{2}{37} > 0.054$ ekler. Bu fazla büyüktür.
 
 Demek ki böyle bir sıfır yoktur.
 :::
@@ -129,7 +129,7 @@ $\log 2\pi - \frac12 \log \pi = \log 2 + \frac12 \log \pi = \frac12 \log 4\pi$ o
 :::
 
 ::: solution exr:anzf-divergent
-$\sum_\rho \frac{1}{|\rho|} = M < \infty$ olduğunu varsayın. O zaman $b = \sum_\rho \frac1\rho$ mutlak yakınsar ve @eq:anzf-product, $\xi(s) = \frac12 e^{(B + b) s} \prod_\rho (1 - \frac s\rho)$ olur. $|1 - \frac s\rho| \le 1 + \frac{|s|}{|\rho|} \le e^{|s|/|\rho|}$ olduğundan çarpım en çok $e^{M|s|}$'dir. Demek ki $\sigma \ge 2$ için $\log \xi(\sigma) \le (|B + b| + M) \sigma$'dır. Ama @lem:anzf-xi-order gereğince $\frac{\log \xi(\sigma)}{\sigma} \to \infty$'dur. Bu çelişki toplamın ıraksadığını gösterir.
+$\sum_\rho \frac{1}{|\rho|} = M < \infty$ olduğunu varsayın. O zaman $b = \sum_\rho \frac1\rho$ mutlak yakınsar ve @eq:anzf-product, $\xi(s) = \frac12 e^{(B + b) s} \prod_\rho (1 - \frac s\rho)$ olur. $|1 - \frac s\rho| \le 1 + \frac{|s|}{|\rho|} \le e^{|s|/|\rho|}$ olduğundan çarpımın mutlak değeri en çok $e^{M|s|}$'dir. Demek ki $\sigma \ge 2$ için $\log \xi(\sigma) \le (|B + b| + M) \sigma$'dır. Ama @lem:anzf-xi-order gereğince $\frac{\log \xi(\sigma)}{\sigma} \to \infty$'dur. Bu çelişki toplamın ıraksadığını gösterir.
 :::
 
 ::: solution exr:anzf-unbounded

@@ -1,7 +1,7 @@
 ---
 title: "Özelleşme"
 source: content/G13-schemes/06-separated-and-proper/04-vlc-specialization.md
-source_hash: "9f6b4400"
+source_hash: "b4f6d6b6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bir özelleşmeler zinciri. Düzlemin $\eta$ jenerik noktası bütün yüzeyi, $
 
 ::: definition def:vlc-specialization (Özelleşme)
 $X$ bir şema ve $x, y \in X$ olsun. $x \in \overline{\{y\}}$ ise $x$ noktasına $y$'nin bir **özelleşme**si (specialization), $y$'ye de $x$'in bir *genelleşmesi* denir. $X$'in bir $T$ alt kümesi, her noktasıyla birlikte bu noktanın bütün özelleşmelerini içeriyorsa *özelleşme altında kararlıdır*.
+:::
+
+::: lean def:vlc-specialization
 :::
 
 $\operatorname{Spec} A$'da $\mathfrak{q}$ asalı, ancak ve ancak $\mathfrak{p} \subseteq \mathfrak{q}$ ise $\mathfrak{p}$'nin bir özelleşmesidir. $x$ bir $U$ açık kümesindeyse $x$'in bütün genelleşmeleri $U$'dadır. Sürekli bir $f$ dönüşümü, $y$'nin bir özelleşmesini $f(y)$'nin bir özelleşmesine götürür.

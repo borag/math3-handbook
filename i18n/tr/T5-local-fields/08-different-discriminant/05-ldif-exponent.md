@@ -1,7 +1,7 @@
 ---
 title: "Hangi üsler olabilir?"
 source: content/T5-local-fields/08-different-discriminant/05-ldif-exponent.md
-source_hash: "53bd1f88"
+source_hash: "2bf6bee4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ d(L/K) = \min_{1 \leq i \leq n} v_L(ia_i\Pi^{i - 1}) = \min_{1 \leq i \leq n}
 
 Demek ki @lem:lunr-discriminant lemmasının, Serre kütle formülünde sayılan $d(L)$ sayısı diferentin üssüdür.
 
-::: theorem thm:ldif-exponent (Üs için sınırlar)
+::: theorem thm:ldif-exponent (Üs için sınırlar) {lean="none: this library has only a lower bound for the exponent"}
 $L/K$, kalan sınıfı cismi genişlemesi ayrılabilir olan sonlu ayrılabilir bir genişleme olsun.
 
 1. $L/K$ uysal ise $d(L/K) = e - 1$'dir.

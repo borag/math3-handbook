@@ -1,7 +1,7 @@
 ---
 title: Simplektik formlar
 source: content/G4-manifolds/08-forms-on-manifolds/08-dfm-symplectic.md
-source_hash: "d68771c7"
+source_hash: "fc98d8d6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ Her $p$ noktasında, $T_pM$'den $T_p^*M$'ye giden $v \mapsto i_v \omega$ dönü�
 ::: definition def:dfm-hamiltonian-field (Hamilton vektör alanı)
 $(M, \omega)$ bir simplektik manifold ve $H$, $M$ üzerinde pürüzsüz bir fonksiyon olsun. Şu koşulu sağlayan $X_H$ vektör alanına $H$'nin **Hamilton vektör alanı** (Hamiltonian vector field) denir:
 $$ i_{X_H} \omega = dH . $$ {#eq:dfm-hamiltonian}
+:::
+
+::: lean def:dfm-hamiltonian-field
 :::
 
 $X_H$ alanı pürüzsüzdür, çünkü izomorfizmanın tersinin bir haritada pürüzsüz bileşenleri vardır. $\omega = \sum_i dq^i \wedge dp_i$ olan kanonik koordinatlarda, yukarıdaki ispat $i_{X} \omega = dH$ koşulunun şu anlama geldiğini gösterir:

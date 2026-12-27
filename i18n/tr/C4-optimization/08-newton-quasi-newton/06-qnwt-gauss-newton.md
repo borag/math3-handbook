@@ -1,7 +1,7 @@
 ---
 title: Doğrusal olmayan en küçük kareler
 source: content/C4-optimization/08-newton-quasi-newton/06-qnwt-gauss-newton.md
-source_hash: "e134987f"
+source_hash: "f77b79e9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $J_k^{\mathsf T} J_k$ matrisi, $\nabla^2 f$ pozitif tanımlı olmadığı yerler
 
 ## Yerel yakınsama
 
-::: theorem thm:qnwt-gauss-newton (Gauss-Newton yönteminin yerel yakınsaması)
+::: theorem thm:qnwt-gauss-newton (Gauss-Newton yönteminin yerel yakınsaması) {lean="none: Mathlib has no convergence results for the Gauss Newton method"}
 $r$, $x^*$ merkezli bir $B$ kapalı yuvarını içeren bir açık kümede sürekli türevlenebilir olsun ve $J(x^*)^{\mathsf T} r(x^*) = 0$ olsun. Her $x, y \in B$ için şunların sağlandığını varsayalım:
 $$ J(x)^{\mathsf T} J(x) \succeq s^2 I , \quad \lVert J(x) - J(y) \rVert \le L \lVert x - y \rVert , \quad \lVert J(x) \rVert \le \beta , \quad \lVert (J(x) - J(x^*))^{\mathsf T} r(x^*) \rVert \le \nu \lVert x - x^* \rVert , $$
 burada $s > 0$ ve $\nu < s^2$'dir. O zaman $x \in B$ için $x_+ = x + d$ Gauss-Newton noktası şunu sağlar:
@@ -58,7 +58,7 @@ Gauss-Newton, gürültülü 14 noktaya bir çember uydurur. Kesikli çember $x_0
 
 $x^*$'dan uzakta ya da $J_k$ rank eksikliğine yakınken Gauss-Newton adımı gereğinden çok uzun olabilir. Levenberg [@levenberg1944] ve Marquardt [@marquardt1963], $J_k^{\mathsf T} J_k$ matrisine birim matrisin bir katını ekledi.
 
-::: proposition prop:qnwt-levenberg-marquardt (Levenberg-Marquardt adımı)
+::: proposition prop:qnwt-levenberg-marquardt (Levenberg-Marquardt adımı) {lean="none: the properties of the damped step need long matrix algebra that Mathlib does not have"}
 $J \in \mathbb{R}^{N \times n}$ ve $J^{\mathsf T} r \ne 0$ olan $r \in \mathbb{R}^N$ olsun. $\lambda > 0$ için şunu tanımlayalım:
 $$ d(\lambda) = -(J^{\mathsf T} J + \lambda I)^{-1} J^{\mathsf T} r . $$ {#eq:qnwt-lm}
 1. $d(\lambda)$, $\lVert J d + r \rVert^2 + \lambda \lVert d \rVert^2$ ifadesinin tek minimum noktasıdır.
@@ -79,7 +79,7 @@ Toplamın her terimi $\lambda$ arttıkça azalır, $c_i \ne 0$ ise kesin olarak 
 
 \(2) gereğince $d(\lambda)$, $\frac12 \lVert J d + r \rVert^2$ modeli için $\lVert d(\lambda) \rVert$ yarıçaplı, @sec:qnwt-modified kısmındaki güven bölgesi adımıdır. Yöntem yarıçap yerine $\lambda$'yı denetler. (3) gereğince büyük bir $\lambda$, $-\nabla f / \lambda$ gradyan adımına yakın kısa bir adım verir, küçük bir $\lambda$ ise Gauss-Newton adımını verir. @eq:qnwt-lm adımlarını atan yönteme **Levenberg-Marquardt yöntemi** (Levenberg-Marquardt method) denir. Bu yöntem, $f$'yi düşüren bir adımdan sonra $\lambda_k$'yi azaltır, düşürmeyen bir adımdan sonra $\lambda_k$'yi artırır ve yeniden dener.
 
-::: algorithm alg:qnwt-gauss-newton (Levenberg-Marquardt; $\lambda_0 = 0$ için Gauss-Newton)
+::: algorithm alg:qnwt-gauss-newton (Levenberg-Marquardt; $\lambda_0 = 0$ için Gauss-Newton) {lean="none: the routine works with floating point numbers, and Mathlib has no specification for its output"}
 Girdi: $r$ ve $J$, bir başlangıç noktası $x_0$, $\lambda_0 \ge 0$ parametresi ve adım sayısı $n$.
 1. $x = x_0$ ve $\lambda = \lambda_0$ olsun
 2. $k = 0, 1, \dots, n - 1$ için:

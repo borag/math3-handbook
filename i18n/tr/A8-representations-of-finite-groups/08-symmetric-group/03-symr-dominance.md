@@ -1,7 +1,7 @@
 ---
 title: "Baskınlık sıralaması"
 source: content/A8-representations-of-finite-groups/08-symmetric-group/03-symr-dominance.md
-source_hash: "1021a369"
+source_hash: "71c2d4da"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\xi^\lambda$'nın hangi indirgenemez bileşenleri olabilir? Yanıt, bölüntül
 $\lambda$ ve $\mu$, $n$'nin bölüntüleri olsun. Şu koşul sağlanıyorsa $\mu$, $\lambda$'ya baskındır deriz ve $\mu \trianglerighteq \lambda$ yazarız:
 $$ \mu_1 + \dots + \mu_i \ge \lambda_1 + \dots + \lambda_i \qquad \text{, şu değerlerin her biri için: } i \ge 1 . $$
 Bu bağıntıya **baskınlık sıralaması** (dominance order) denir. $\mu \trianglerighteq \lambda$ ve $\mu \ne \lambda$ olduğunda $\mu \triangleright \lambda$ yazarız.
+:::
+
+::: lean def:symr-dominance
 :::
 
 Bağıntı yansımalı ve geçişkendir. Kısmi toplamlar parçaları belirlediğinden ters simetriktir. Demek ki bir kısmi sıralamadır. $(n)$ bölüntüsü bütün ötekilere baskındır ve bütün ötekiler $(1^n)$'ye baskındır. $n \le 5$ için herhangi iki bölüntü karşılaştırılabilir, ama $n = 6$ için $(4, 1, 1)$'in kısmi toplamları $4, 5, 6$, $(3, 3)$'ünküler $3, 6, 6$'dır. Hiçbiri ötekine baskın değildir. Aynısı $(4, 1^{n - 4})$ ve $(3, 3, 1^{n - 6})$ için de geçerlidir, dolayısıyla $n \ge 6$ için sıralama tam değildir. @fig:symr-dominance $6$'nın $11$ bölüntüsü üzerindeki sıralamayı gösterir.

@@ -1,7 +1,7 @@
 ---
 title: "Dirichlet serileri"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/02-dzet-series.md
-source_hash: "4367fd0d"
+source_hash: "01718854"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Demek ki @eq:dzet-gauss-coefficients, $\operatorname{Re} s > 1$ için $\sum a_mm
 
 ## Bir sayımdan bir kutba
 
-::: theorem thm:dzet-tauberian-easy (Katsayıların ortalaması rezidüdür)
+::: theorem thm:dzet-tauberian-easy (Katsayıların ortalaması rezidüdür) {lean="none: Mathlib has the limit only along the real axis, but not the holomorphic continuation"}
 $\sum a_mm^{-s}$ bir Dirichlet serisi ve $A(m) = a_1 + \dots + a_m$ olsun. Karmaşık bir $c$ sayısı ve $0 \leq b < 1$ olan $C$ ve $b$ gerçek sayıları olduğunu ve şunun geçerli olduğunu varsayın:
 $$ \lvert A(m) - cm \rvert \leq Cm^b \qquad \text{şu sayıların her biri için: } m \geq 1 . $$
 O zaman seri $\operatorname{Re} s > 1$ için holomorf bir $f$ fonksiyonuna yakınsar ve
@@ -50,9 +50,6 @@ $\operatorname{Re} s > b$ yarı düzlemi üzerinde holomorf bir fonksiyona geni�
 $m^b \leq m$ olduğundan $m \geq 1$ için $\lvert A(m) \rvert \leq (\lvert c \rvert + C)m$ olur. Demek ki @prop:dzet-half-plane önermesinin 1. maddesi gereğince seri $\operatorname{Re} s > 1$ için yakınsar. Bu yarı düzlemde $\zeta(s)$'nin serisi de yakınsar ve şu geçerlidir:
 $$ f(s) = c\,\zeta(s) + \sum_{m=1}^{\infty}\frac{a_m - c}{m^s} . $$ {#eq:dzet-split}
 Son serinin ilk $m$ katsayısının toplamı $A(m) - cm$'dir. @prop:dzet-half-plane önermesinin 1. maddesi gereğince bu seri $\operatorname{Re} s > b$ için yakınsar ve toplamı orada holomorftur. $\zeta(s) - \frac{1}{s-1}$ fonksiyonu $\operatorname{Re} s > 0$ üzerinde holomorf bir fonksiyona genişler (N5, @thm:gz-zeta-continuation). $b \geq 0$ olduğundan $\operatorname{Re} s > b$ üzerinde holomorftur. @eq:dzet-split gereğince $f(s) - \frac{c}{s-1}$ fonksiyonu, bu genişlemenin $c$ katı artı son seridir.
-:::
-
-::: lean thm:dzet-tauberian-easy
 :::
 
 Sınır, $1$'in altında bir $b$ üssüyle geçerli olmalıdır. $A(m)/m \to c$ olmasından, $\operatorname{Re} s > 1$'den daha büyük bir yarı düzlem elde etmeyiz. Geri dönüş yolu, bir kutuptan $A(m)$ toplamlarına, daha zordur. O türden teoremlere *Tauber türü* teoremler denir.

@@ -1,7 +1,7 @@
 ---
 title: "Kaydırma ve kesme"
 source: content/A10-homological-algebra/01-chain-complexes/06-chcx-shift.md
-source_hash: "8b03af46"
+source_hash: "c3fdf333"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $C$ bir kompleks ve $n \in \mathbb{Z}$ olsun. $C$'nin $n$ kadar kaydırılmışı, yani **kompleksin kaydırılması** (shift of a complex), şu $C[n]$ kompleksidir:
 $$ C[n]^i = C^{i+n}, \qquad d_{C[n]} = (-1)^n d_C . $$ {#eq:chcx-shift}
 Bir $f\colon A \to B$ morfizması için $f[n]\colon A[n] \to B[n]$ morfizması $i$ derecesinde, işaretsiz olarak, $f^{i+n}$'dir.
+:::
+
+::: lean def:chcx-shift
 :::
 
 Demek ki $C[1]$, @fig:chcx-shift içindeki gibi, diferansiyeli ters işaretli olan ve bir yer sola taşınmış $C$'dir. $0$ derecesindeki bir $M$ nesnesi, $-n$ derecesinde $M$ olan $M[n]$'ye dönüşür. İşaret çekirdekleri ve görüntüleri değiştirmez, dolayısıyla
