@@ -21,6 +21,8 @@ Bilinmeyeni $x$ olan **birinci dereceden denklem**, $a$, $b$, $c$ ve $d$ sayı o
 ::: lean def:bot-linear-equation
 :::
 
+Birçok ders kitabı, sadeleştirdikten sonra $x$'li bir terimin kalmasını, yani $a \ne c$ olmasını da ister. Bu kitapta bu koşul aranmaz.
+
 Birinci dereceden denklemlere “doğrusal denklem” de denir: @sec:tables-and-graphs içinde, birinci dereceden bir denklemin her iki tarafının grafikte birer doğru verdiğini göreceksiniz.
 
 ::: example ex:bot-linear (Birinci dereceden denklemler)

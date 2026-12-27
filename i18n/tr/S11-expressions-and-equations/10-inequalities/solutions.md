@@ -36,8 +36,8 @@ reviewed_by: "Bora Gonul"
 
 ::: answer chk:ine-limits
 1. Kütle $m$ kilogram ise $m \le 23$.
-2. $3p \le 20$, buradan $p \le 6.66$ ve biraz fazlası. $18$ liraya $6$ kalem alabilirsiniz. Yedi kalem $21$ lira tutar.
-3. $29 + 3w \ge 45$, buradan $3w \ge 16$ ve $w \ge 5.33$ ve biraz fazlası. Yukarı yuvarlayın: $6$ hafta sonra. Kontrol: $5$ hafta sonra kulübün $44$ üyesi, $6$ hafta sonra $47$ üyesi olur.
+2. $3p \le 20$, buradan $p \le \frac{20}{3} \approx 6.67$. $18$ liraya $6$ kalem alabilirsiniz. Yedi kalem $21$ lira tutar.
+3. $29 + 3w \ge 45$, buradan $3w \ge 16$ ve $w \ge \frac{16}{3} \approx 5.33$. Yukarı yuvarlayın: $6$ hafta sonra. Kontrol: $5$ hafta sonra kulübün $44$ üyesi, $6$ hafta sonra $47$ üyesi olur.
 :::
 
 ::: solution exr:ine-true-false
@@ -105,7 +105,7 @@ $3n + 4 > 25$ eşitsizliğinden: $3n > 21$, buradan $n > 7$. $2n - 1 < 17$ eşit
 :::
 
 ::: solution exr:ine-pocket
-$w$ hafta sonra Lea'nın $35 + 6w$ lirası olur. $35 + 6w > 100$ olması gerekir. Buradan $6w > 65$ ve $w > 10.83$ ve biraz fazlası. Yukarı yuvarlayın: $11$ hafta. Kontrol: $10$ hafta sonra $95$ lirası, $11$ hafta sonra $101$ lirası olur.
+$w$ hafta sonra Lea'nın $35 + 6w$ lirası olur. $35 + 6w > 100$ olması gerekir. Buradan $6w > 65$ ve $w > \frac{65}{6} \approx 10.83$. Yukarı yuvarlayın: $11$ hafta. Kontrol: $10$ hafta sonra $95$ lirası, $11$ hafta sonra $101$ lirası olur.
 :::
 
 ::: solution exr:ine-plans

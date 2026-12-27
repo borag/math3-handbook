@@ -15,7 +15,7 @@ reviewed_by: "Bora Gonul"
 - Bir çarpan, terim gibi diğer tarafa geçmez: $3x = 12$ denkleminde 3'e bölün.
 - Cevabı her zaman ilk denklemde yerine koyarak kontrol edin.
 - İki tarafın değer tablosunda çözüm, satırların aynı değeri verdiği sütundur. Grafikte ise iki doğrunun kesiştiği noktanın birinci koordinatıdır.
-- Eğimleri aynı olan iki doğru hiçbir zaman kesişmez ve denklemin çözümü yoktur.
+- Eğimleri aynı olan iki farklı doğru hiçbir zaman kesişmez ve denklemin çözümü yoktur. İki doğru çakışıyorsa her sayı çözümdür.
 
 ## Semboller
 

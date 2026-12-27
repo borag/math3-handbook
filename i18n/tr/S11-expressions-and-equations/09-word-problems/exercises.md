@@ -87,7 +87,7 @@ Bir kutuda 20 pul var. Bazıları 2 liralık, diğerleri 50 kuruşluk pullardır
 :::
 
 ::: exercise exr:wor-average-speed {level=3}
-Max, evinden 120 km uzaktaki bir göle 60 km/sa hızla bisikletle gidiyor ve aynı yoldan 40 km/sa hızla dönüyor. Bütün yolculuk için ortalama hız 50 km/sa midir? Ortalama hızı, toplam mesafenin toplam süreye bölümü olarak bulun.
+Max, evinden 120 km uzaktaki bir göle arabayla 60 km/sa hızla gidiyor ve aynı yoldan 40 km/sa hızla dönüyor. Bütün yolculuk için ortalama hız 50 km/sa midir? Ortalama hızı, toplam mesafenin toplam süreye bölümü olarak bulun.
 :::
 
 ::: exercise exr:wor-make-story {level=3}

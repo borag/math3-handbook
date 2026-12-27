@@ -25,6 +25,8 @@ $x$ cinsinden **birinci dereceden ifade**, $a$ ve $b$ birer sayı olmak üzere $
 ::: lean def:lik-linear-expression
 :::
 
+Birçok ders kitabı bu tanımda $a \ne 0$ olmasını da ister. Bu kitapta $a = 0$ da olabilir.
+
 Örneğin, $3x - 5$, $7 - x$, $\frac{x}{2}$ ve $4$ birinci dereceden ifadelerdir: $7 - x = (-1)x + 7$, $\frac{x}{2} = \frac{1}{2}x + 0$ ve $4 = 0x + 4$. $3(x + 2) - 2(x - 1)$ ifadesi de birinci derecedendir, çünkü $x + 8$ ifadesine eşittir.
 
 $x^2 + 1$ ifadesi birinci dereceden değildir. $x = 0, 1, 2, 3$ için değer tablosunda değerler $1, 2, 5, 10$ olur ve $1, 3, 5$ adımları sabit değildir. $ax + b$ ifadesinin değer tablosunun adımı sabit $a$'dır. $\frac{1}{x}$ ifadesi de birinci dereceden değildir: $x = 0$ için tanımsızdır, oysa $ax + b$ ifadesinin her sayı için bir değeri vardır.

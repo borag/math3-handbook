@@ -15,7 +15,7 @@ $x$ değişkenine bağlı **birinci dereceden eşitsizlik**, iki tarafı da $x$ 
 ::: lean def:ine-linear
 :::
 
-Buna göre $3x - 4 < 11$, $-2x + 1 \ge 7$ ve $5 - x \ge 2x + 8$ birinci dereceden eşitsizliklerdir. Bunları birinci dereceden denklemleri çözdüğümüz gibi çözeriz, yalnızca bir ek kural vardır: negatif bir sayıyla yapılan her işlemde eşitsizliğin yönü değişir.
+Buna göre $3x - 4 < 11$, $-2x + 1 \ge 7$ ve $5 - x \ge 2x + 8$ birinci dereceden eşitsizliklerdir. Bunları birinci dereceden denklemleri çözdüğümüz gibi çözeriz, yalnızca bir ek kural vardır: iki tarafı negatif bir sayıyla çarptığınızda ya da negatif bir sayıya böldüğünüzde eşitsizliğin yönü değişir.
 
 ::: example ex:ine-solve-1 ($3x - 4 < 11$ eşitsizliğini çözün)
 Adım 1. Her iki tarafa $4$ ekleyin: $3x < 15$.
