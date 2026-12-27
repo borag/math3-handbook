@@ -5155,7 +5155,7 @@ Words that need a choice:
 | martingale problem | bài toán martingale |
 | change of measure; density process; Novikov's criterion | phép đổi độ đo; quá trình mật độ; tiêu chuẩn Novikov |
 | Cameron-Martin space; inverse Gaussian distribution | không gian Cameron-Martin; phân phối Gauss nghịch đảo |
-| Brownian filtration; martingale representation theorem | bộ lọc Brown; định lý biểu diễn martingale |
+| Brownian filtration; martingale representation theorem; Itô representation theorem | bộ lọc Brown; định lý biểu diễn martingale; định lý biểu diễn Itô |
 | multiple Wiener-Itô integral; Wiener chaos expansion | tích phân Wiener-Itô bội; khai triển hỗn loạn Wiener. Hỗn loạn is also the chaos of dynamical systems in Section 5.1, and the word Wiener stays next to it |
 | Malliavin derivative; Clark-Ocone formula | đạo hàm Malliavin; công thức Clark-Ocone |
 | local time; occupation times formula | thời gian địa phương; công thức thời gian lưu trú |
@@ -5165,6 +5165,7 @@ Words that need a choice:
 | linear quadratic regulator; optimal stopping | bộ điều chỉnh tuyến tính bậc hai, as in Section 5.1 (N4); dừng tối ưu |
 | option; European call, European put | quyền chọn; quyền chọn mua kiểu châu Âu, quyền chọn bán kiểu châu Âu |
 | strike; maturity; payoff | giá thực hiện; ngày đáo hạn; khoản chi trả |
+| claim (contingent claim, in finance; Chapter 8, and Chapter 11 uses it) | quyền lợi tài chính |
 | portfolio; self-financing strategy; hedge | danh mục đầu tư; chiến lược tự tài trợ; phòng hộ |
 | arbitrage, arbitrage opportunity | kinh doanh chênh lệch giá, cơ hội kinh doanh chênh lệch giá |
 | complete market; equivalent martingale measure; market price of risk | thị trường đầy đủ; độ đo martingale tương đương; giá thị trường của rủi ro |
