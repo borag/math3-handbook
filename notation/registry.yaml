@@ -976,6 +976,8 @@ symbols:
       - scope: P5/11-rate-distortion
         meaning: 'the rate distortion function, the least information of a test channel with a mean distortion of at most D, as R(D)'
         concept: rate-distortion-function
+      - scope: C7/06-matching-polytope
+        meaning: 'the points x >= 0 with at least 1 on each T-cut of a graph, as R(G, T)'
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -1336,6 +1338,8 @@ symbols:
         meaning: 'an S-box'
       - scope: F14/04-hopf-algebras
         meaning: 'the antipode of a Hopf algebra'
+      - scope: C7/06-matching-polytope
+        meaning: 'the slack matrix of a polytope: the entry (i, j) is the slack of inequality i at the point j'
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -3253,6 +3257,8 @@ symbols:
         meaning: 'the largest distance between an empirical distribution function and the true one, as D_n'
       - scope: F8/04-quantifier-elimination
         meaning: 'the predicate for the multiples of n'
+      - scope: C7/06-matching-polytope
+        meaning: 'the set of the doubly stochastic n x n matrices'
   - latex: '\operatorname{Sur}(., .)'
     meaning: the number of surjections from an n-set onto a k-set, as \operatorname{Sur}(n, k)
     concept: surjection-count
@@ -7168,6 +7174,8 @@ symbols:
         meaning: 'the sum of the squared increments of x along a partition pi, as Q(x, pi), and Q_s(M, pi) the sum stopped at the time s'
       - scope: C9/05-rsa-encryption
         meaning: 'the value x^2 - N of the quadratic sieve at x, as Q(x)'
+      - scope: C7/06-matching-polytope
+        meaning: 'the solutions of the linear system of Edmonds for the perfect matchings of a graph, as Q(G)'
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
@@ -16409,6 +16417,8 @@ symbols:
     local:
       - scope: F14/04-hopf-algebras
         meaning: 'the group of the homomorphisms of a finite abelian group G to the units of a field'
+      - scope: C7/06-matching-polytope
+        meaning: 'two copies of a graph G with an edge between each vertex and its copy'
   - latex: 'd_V'
     meaning: 'the dimension of a representation V of a compact group'
     volume: G12
@@ -18834,3 +18844,19 @@ symbols:
   - latex: 'A_X'
     meaning: 'the algebra of the natural endomorphisms of the functor \omega on the subcategory \langle X \rangle'
     volume: F14
+  # C7 Combinatorial Optimization, Chapter 6
+  - latex: '\operatorname{PM}(.)'
+    meaning: 'the perfect matching polytope of a graph G, as \operatorname{PM}(G)'
+    concept: perfect-matching-polytope
+    volume: C7
+  - latex: '\operatorname{M}(.)'
+    meaning: 'the matching polytope of a graph G, as \operatorname{M}(G)'
+    concept: matching-polytope
+    volume: C7
+  - latex: '\operatorname{xc}(.)'
+    meaning: 'the extension complexity of a polytope P, as \operatorname{xc}(P)'
+    concept: extension-complexity
+    volume: C7
+  - latex: '\operatorname{rk}_+(.)'
+    meaning: 'the nonnegative rank of a matrix S with no negative entry, as \operatorname{rk}_+(S)'
+    volume: C7
