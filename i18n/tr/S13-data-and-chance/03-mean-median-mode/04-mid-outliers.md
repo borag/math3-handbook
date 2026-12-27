@@ -73,7 +73,7 @@ Adım 3. 15 olan ortancanın her iki yanında beşer öğrenci vardır. Tipik bi
 :::
 
 ::: pitfall pit:mid-mean-skewed (Çarpık verinin aritmetik ortalamasını tipik değer sanmak)
-Bir gazete şöyle yazar: “Bu sokaktaki dairelerin ortalama fiyatı 900 000 liradır.” Çoğu daire yaklaşık 300 000 liradır ama iki büyük daire birkaç milyona satılır. Aritmetik ortalama doğrudur ama okur onu tipik bir dairenin fiyatı sanır. Çarpık verilerde ortancayı verin ya da ikisini birden verin.
+Bir gazete şöyle yazar: “Bu sokaktaki dairelerin ortalama fiyatı 9 000 000 liradır.” Çoğu daire yaklaşık 3 000 000 liradır ama iki büyük daire on milyonlarca liraya satılır. Aritmetik ortalama doğrudur ama okur onu tipik bir dairenin fiyatı sanır. Çarpık verilerde ortancayı verin ya da ikisini birden verin.
 :::
 
 ::: check chk:mid-outliers

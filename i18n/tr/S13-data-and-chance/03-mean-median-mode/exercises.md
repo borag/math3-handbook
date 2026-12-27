@@ -47,10 +47,10 @@ Aritmetik ortalaması 6, ortancası 5 ve tepe değeri 4 olan 5 doğal sayılık 
 :::
 
 ::: exercise exr:mid-salaries {level=2}
-Küçük bir firmada haftada 300 lira kazanan 9 işçi ve haftada 2700 lira kazanan bir patron vardır.
+Küçük bir firmada ayda 30 000 lira kazanan 9 işçi ve ayda 270 000 lira kazanan bir patron vardır.
 
-1. 10 kişinin haftalık ücretlerinin aritmetik ortalamasını ve ortancasını bulun.
-2. Patron şöyle diyor: “Firmamda ortalama ücret 540 liradır.” Bu doğru mu? Yanıltıcı mı?
+1. 10 kişinin aylık ücretlerinin aritmetik ortalamasını ve ortancasını bulun.
+2. Patron şöyle diyor: “Firmamda ortalama ücret 54 000 liradır.” Bu doğru mu? Yanıltıcı mı?
 3. Bir işçi hangi ölçüyü verirdi? Neden?
 :::
 

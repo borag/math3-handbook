@@ -77,9 +77,9 @@ Ortadaki sıralar 20 ve 21'dir. İlk grup aralığı 1-6. sıraları, ikincisi 7
 :::
 
 ::: solution exr:mid-salaries
-1. Toplam $9 \times 300 + 2700 = 5400$'dür, bu yüzden aritmetik ortalama 540 liradır. 10 tutardan 9'u 300 olduğu için ortanca 300 liradır.
-2. Doğrudur ama yanıltıcıdır. On kişiden dokuzu, 540'tan çok daha az olan 300 lira kazanır. Patronun ücreti, aritmetik ortalamayı yukarı çeken bir aykırı değerdir.
-3. Ortanca olan 300 lira ya da yine 300 lira olan tepe değer. Bunlar tipik bir işçinin ne kazandığını anlatır.
+1. Toplam $9 \times 30\,000 + 270\,000 = 540\,000$'dir, bu yüzden aritmetik ortalama 54 000 liradır. 10 tutardan 9'u 30 000 olduğu için ortanca 30 000 liradır.
+2. Doğrudur ama yanıltıcıdır. On kişiden dokuzu, 54 000'den çok daha az olan 30 000 lira kazanır. Patronun ücreti, aritmetik ortalamayı yukarı çeken bir aykırı değerdir.
+3. Ortanca olan 30 000 lira ya da yine 30 000 lira olan tepe değer. Bunlar tipik bir işçinin ne kazandığını anlatır.
 :::
 
 ::: solution exr:mid-add-one
