@@ -2619,6 +2619,9 @@ symbols:
         meaning: 'the function exp(sqrt(ln N ln ln N)) in the cost of factoring N, as L(N)'
       - scope: N24/04-abel-radon
         meaning: 'the kernel L(x, s) that is left after the second integration of an equation of Abel type'
+      - scope: C7/07-total-unimodularity
+        meaning: 'the value of the Lagrangian relaxation with the prices \lambda, as L(\lambda)'
+        concept: lagrangian-relaxation
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -19061,3 +19064,21 @@ symbols:
     meaning: 'the Neumann-Poincaré operator of a curve with corners, with its value changed at the corners'
     concept: neumann-poincare-operator
     volume: N24
+  # C7 Combinatorial Optimization, Chapter 7
+  - latex: '\operatorname{lp}'
+    meaning: 'the value of the linear relaxation of an integer program'
+    concept: integer-linear-program
+    volume: C7
+  - latex: 'P'''
+    meaning: 'the first closure of a polyhedron P, given by its Chvátal-Gomory cuts'
+    concept: chvatal-gomory-cut
+    volume: C7
+  - latex: 'N_B'
+    meaning: 'the matrix with a row for each vertex and a column for each arc in B'
+    volume: C7
+  - latex: 'K_J'
+    meaning: 'the 0/1 points of a knapsack with zeros outside J'
+    volume: C7
+    local:
+      - scope: P4/01-kolmogorov-extension
+        meaning: 'a covariance function, with K_J its matrix on J'
