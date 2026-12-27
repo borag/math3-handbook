@@ -17,13 +17,13 @@ $ABCD$ bir paralelkenar olsun.
 
 1. Karşılıklı kenarları eşittir: $AB = CD$ ve $BC = DA$.
 2. Karşılıklı açıları eşittir: $\angle A = \angle C$ ve $\angle B = \angle D$.
-3. Köşegenleri birbirini ikiye böler.
+3. Köşegenleri birbirini ortalar.
 :::
 
 @fig:cng-parallelogram ispatın iki adımını gösteriyor.
 
 ::: figure fig:cng-parallelogram {fig=s12-cng-parallelogram width=0.8}
-(a) $AC$ köşegeni paralelkenarı $ABC$ ve $CDA$ üçgenlerine ayırır. Bir ve iki yay, iki iç ters açı çiftini gösterir. (b) Köşegenler $M$'de kesişir ve her biri iki eşit yarıya bölünür.
+(a) $AC$ köşegeni paralelkenarı $ABC$ ve $CDA$ üçgenlerine ayırır. Bir ve iki yay, iki iç ters açı çiftini gösterir. (b) Köşegenler $M$'de kesişir ve her biri iki eş parçaya ayrılır.
 :::
 
 ::: proof
@@ -32,7 +32,7 @@ $ABCD$ bir paralelkenar olsun.
 3\. madde. Köşegenler $M$'de kesişsin. $ABM$ ve $CDM$ üçgenlerini karşılaştırın. 1. madde gereğince $AB = CD$ olur. $AC$ köşegeni $\angle BAM = \angle DCM$ eşitliğini, $BD$ köşegeni de $\angle ABM = \angle CDM$ eşitliğini verir. İkisi de @thm:apl-alternate ile bulunur. @thm:cng-asa gereğince $ABM \cong CDM$ olur. Böylece $AM = CM$ ve $BM = DM$ bulunur.
 :::
 
-1\. kısmın karşıtı da doğrudur. $ABCD$ dörtgeninde $AB = CD$ ve $BC = DA$ ise @thm:cng-sss gereğince $ABC \cong CDA$ olur. Böylece $\angle BAC = \angle DCA$ olur ve @thm:apl-parallel-test, $AB \parallel DC$ sonucunu verir. Aynı biçimde $AD \parallel BC$ olur, yani $ABCD$ bir paralelkenardır.
+1\. maddenin karşıtı da doğrudur. $ABCD$ dörtgeninde $AB = CD$ ve $BC = DA$ ise @thm:cng-sss gereğince $ABC \cong CDA$ olur. Böylece $\angle BAC = \angle DCA$ olur ve @thm:apl-parallel-test, $AB \parallel DC$ sonucunu verir. Aynı biçimde $AD \parallel BC$ olur, yani $ABCD$ bir paralelkenardır.
 
 Paralelkenar için yalnızca bir kenar çiftini kullanan ikinci bir kural vardır.
 
@@ -59,7 +59,7 @@ $ABCD$ bir dikdörtgen olsun. $ABC$ ve $BAD$ üçgenlerini karşılaştırın. O
 :::
 
 ::: proposition prop:cng-kite (Deltoidin köşegenleri)
-$ABCD$, $AB = AD$ ve $CB = CD$ olan bir deltoit olsun. O zaman $AC$ doğrusu, $BD$ köşegeninin orta dikmesidir. Yani köşegenler dik açıyla kesişir ve $AC$, $BD$'yi ikiye böler.
+$ABCD$, $AB = AD$ ve $CB = CD$ olan bir deltoit olsun. O zaman $AC$ doğrusu, $BD$ köşegeninin orta dikmesidir. Yani köşegenler dik kesişir ve $AC$, $BD$'yi ortalar.
 :::
 
 ::: proof
@@ -68,20 +68,20 @@ $A$ noktası $B$'ye ne kadar uzaksa $D$'ye de o kadar uzaktır. @thm:cng-equidis
 
 Eşkenar dörtgenin dört kenarı eşittir. Bu yüzden iki biçimde deltoittir: $AB = AD$ ve $CB = CD$ ile, ayrıca $BA = BC$ ve $DA = DC$ ile. @prop:cng-kite gereğince her köşegen diğerinin orta dikmesidir. Ayrıca karşılıklı kenarları eşittir, yani eşkenar dörtgen bir paralelkenardır.
 
-Karenin dört dik açısı ve dört eşit kenarı vardır. Bu yüzden hem dikdörtgendir hem de eşkenar dörtgendir ve yukarıdaki bütün bilgilere sahiptir. @fig:cng-special üç durumu gösteriyor.
+Karenin dört dik açısı ve dört eşit kenarı vardır. Bu yüzden hem dikdörtgendir hem de eşkenar dörtgendir ve yukarıdaki bütün özelliklere sahiptir. @fig:cng-special üç durumu gösteriyor.
 
 ::: figure fig:cng-special {fig=s12-cng-special width=0.9}
 Köşegenlerinin dört yarısı eşit olan bir dikdörtgen, köşegenleri dik açıyla kesişen bir eşkenar dörtgen ve $AB = AD$, $CB = CD$ olan bir $ABCD$ deltoidi.
 :::
 
 ::: pitfall pit:cng-converse (Bir bilgi ve karşıtı)
-Dikdörtgenin köşegenleri eşittir. Bir öğrenci bunu karşıtından okur: “Köşegenleri eşit olan bir dörtgen dikdörtgendir.” Bu yanlıştır. Birinin orta noktasında, ötekinin bir ucundan 1 cm uzakta dik açıyla kesişen 6 cm'lik iki doğru parçası çizin. Dört uç, köşegenleri eşit olan bir deltoit oluşturur ve bu deltoidin hiç dik açısı yoktur. Karşıtı yalnızca paralelkenar için geçerlidir. @exr:cng-rectangle-test bunu gösterir.
+Dikdörtgenin köşegenleri eşittir. Bir öğrenci bunu karşıtından okur: “Köşegenleri eşit olan bir dörtgen dikdörtgendir.” Bu yanlıştır. 6 cm'lik iki doğru parçasını dik kesişecek biçimde çizin. Kesişme noktası birinin orta noktası olsun, ötekinin ise bir ucundan 1 cm uzakta olsun. Dört uç, köşegenleri eşit olan bir deltoit oluşturur ve bu deltoidin hiç dik açısı yoktur. Karşıtı yalnızca paralelkenar için geçerlidir. @exr:cng-rectangle-test bunu gösterir.
 :::
 
 ::: example ex:cng-rhombus (Eşkenar dörtgenin bir köşegeni)
 $ABCD$ eşkenar dörtgeninin kenarları 5 cm'dir ve $AC$ köşegeni 8 cm'dir. $BD$ köşegeni kaç cm'dir?
 
-Adım 1. Köşegenler $M$ noktasında dik açıyla kesişir ve birbirini ikiye böler. Yani $AM = 4$ cm olur.
+Adım 1. Köşegenler $M$ noktasında dik kesişir ve birbirini ortalar. Yani $AM = 4$ cm olur.
 
 Adım 2. $ABM$ üçgeninin $M$'de dik açısı vardır ve $AB = 5$ cm, $AM = 4$ cm'dir. $AM$'yi çizin, $M$'de ona dik doğruyu çizin ve $A$ merkezli 5 cm yarıçaplı bir yay çizin. Yay, bu dik doğruyu $B$'de keser ve $BM = 3$ cm ölçersiniz. Bölüm 9 bu uzunluğu bir hesapla bulur (@thm:pyth-theorem).
 

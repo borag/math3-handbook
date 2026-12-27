@@ -28,4 +28,4 @@ S14 kitabında orta dikme, eşit uzaklık özelliğiyle birlikte koordinat düzl
 
 ## Başka kitaplar
 
-Kiselev [@kiselev2006] kuralları, bu bölümün yaptığı gibi hareketlerle ispatlar ve bunlarla ilgili çok sayıda alıştırma verir. Jacobs [@jacobs2003], eş üçgenlere tam bir bölüm ayırır ve iki sütunlu birçok kısa ispat verir. Joyce'un [@joyce1996c] Öklid'in web baskısında I. Kitabın 4, 5, 8 ve 26. önermeleri şekillerle ve notlarla yer alır.
+Kiselev [@kiselev2006] kuralları, bu bölümün yaptığı gibi hareketlerle ispatlar ve bunlarla ilgili çok sayıda alıştırma verir. Jacobs [@jacobs2003], eş üçgenlere tam bir bölüm ayırır ve iki sütunlu birçok kısa ispat verir. Joyce'un [@joyce1996c] hazırladığı Öklid web baskısında I. Kitabın 4, 5, 8 ve 26. önermeleri şekillerle ve notlarla yer alır.

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-MÖ 300 civarında yazılan Öklid'in Elemanlar'ı, bir hareketi daha o zaman kullanır. I. Kitabın 4. önermesi, iki kenarı ve bu kenarlar arasındaki açısı eşit olan iki üçgenin tabanlarının da eşit olduğunu söyler. Öklid bunu bir üçgeni öbürünün üzerine koyarak ispatlar: birinci üçgen ikincisine uygulanır ve köşeleri ikincinin köşelerinin üzerine düşer [@joyce1996c]. 4. ortak kavram, birbiriyle çakışan şeylerin birbirine eşit olduğunu söyler [@joyce1996c]. Demek ki bir şeklin üzerine oturan bir aydınger kâğıdı, geometrinin başından beri bir araçtı.
+MÖ 300 civarında yazılan Öklid'in Elemanlar'ı, bir hareketi daha o zaman kullanır. I. Kitabın 4. önermesi, iki kenarı ve bu kenarlar arasındaki açısı eşit olan iki üçgenin tabanlarının da eşit olduğunu söyler. Öklid bunu bir üçgeni öbürünün üzerine koyarak ispatlar: birinci üçgen ikincisine uygulanır ve köşeleri ikincinin köşelerinin üzerine düşer [@joyce1996c]. 4. ortak kavram, birbiriyle çakışan şeylerin birbirine eşit olduğunu söyler [@joyce1996c]. Demek ki bir şeklin üzerine oturan bir kopya, geometrinin başından beri bir araçtı.
 
 Öklid bu yöntemi seyrek kullandı ve sonraki okurlar bir ispatın bir şekli hareket ettirmeye hakkı olup olmadığını sordu. Felix Klein 1872'de bu bölümün izlediği cevabı verdi. Erlangen programında, her geometrinin bir hareket ailesinin koruduğu özellikleri incelediğini söyledi [@kleiner1986]. Bu kitabın geometrisinde hareketler izometrilerdir ve onların koruduğu özellikler uzunluklar, açılar, doğrular ve paralel doğrulardır. Hareket ailesi, grubun ilk örneklerinden biri oldu [@kleiner1986].
 

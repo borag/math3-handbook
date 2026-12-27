@@ -15,7 +15,7 @@ Kenarı 1 m olan kare bir karo ve köşegeni. Köşegen bir kenardan daha uzun, 
 Bu bölümde köşegenin uzunluğunun $\sqrt{2}$ metre olduğunu bulacaksınız. Sonra $\sqrt{2}$'ye eşit bir kesir arayacak, ona yaklaşan kesirler bulacak ama tam doğru olan bir kesir bulamayacaksınız. Bir arama, hiçbir kesrin doğru olmadığını gösteremez, bu yüzden sonra bir ispat okuyacaksınız. İspat, işaretleri istediğiniz kadar sık olan hiçbir cetvelin $\sqrt{2}$ noktasında bir işareti olmadığını gösterir. Sonunda bu tür sayıları sayı doğrusuna yerleştirecek ve gerçek sayılarla tanışacaksınız.
 
 ::: note {for=teachers}
-Bu bölüm $\sqrt{2}$'nin bir kesir olmadığını ispatlar. Bu, çoğu öğrencinin okuduğu ilk olmayana ergi yoluyla ispattır, bu yüzden bölüm yöntemi kullanmadan önce sözcüklerle anlatır. İspat yalnızca çift ve tek sayıları ve bir kesrin en sade biçimini kullanır. Karelerle yapılan ikinci bir ispat ve asal çarpanlarla yapılan üçüncü bir ispat aynı gerçeği başka yönlerden gösterir. Üçüncü ispat genel sonucu verir: bir $n$ doğal sayısı için $\sqrt{n}$ ya bir doğal sayıdır ya da irrasyoneldir. Öğrenciler çoğu kez hesap makinesinde çok ondalık basamaklı bir sayının irrasyonel olduğunu ya da her irrasyonel sayının bir kök olduğunu sanır. Son kısım iki hataya da cevap verir. Kodaira [@kodaira1992b], Japon programının 9. sınıfında irrasyonel sayıları ele alır.
+Bu bölüm $\sqrt{2}$'nin bir kesir olmadığını ispatlar. Bu, olmayana ergi yönteminin açıkça anlatıldığı ilk ispattır, bu yüzden bölüm yöntemi kullanmadan önce sözcüklerle anlatır. İspat yalnızca çift ve tek sayıları ve bir kesrin en sade biçimini kullanır. Karelerle yapılan ikinci bir ispat ve asal çarpanlarla yapılan üçüncü bir ispat aynı gerçeği başka yönlerden gösterir. Üçüncü ispat genel sonucu verir: bir $n$ doğal sayısı için $\sqrt{n}$ ya bir doğal sayıdır ya da irrasyoneldir. Öğrenciler çoğu kez hesap makinesinde çok ondalık basamaklı bir sayının irrasyonel olduğunu ya da her irrasyonel sayının bir kök olduğunu sanır. Son kısım iki hataya da cevap verir. Kodaira [@kodaira1992b], Japon programının 9. sınıfında irrasyonel sayıları ele alır.
 :::
 
 ## Hedefler
@@ -25,7 +25,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - kenarı 1 olan bir karenin köşegeninin neden $\sqrt{2}$ uzunluğunda olduğunu açıklamak;
 - $\sqrt{2}$'ye yaklaşan kesirler bulmak ve bir aramanın neden hiçbir kesrin ona eşit olmadığını ispatlayamayacağını açıklamak;
 - $\sqrt{2}$'nin bir kesir olmadığının ispatını vermek ve her adımı açıklamak;
-- bir doğal sayının kökünün doğal sayı mı yoksa irrasyonel mi olduğuna, sayının asal çarpanlarıyla karar vermek;
+- bir doğal sayının karekökünün doğal sayı mı yoksa irrasyonel mi olduğuna, sayının asal çarpanlarıyla karar vermek;
 - $\sqrt{2}$'yi pergelle sayı doğrusuna yerleştirmek ve sayıları rasyonel ve irrasyonel olarak ayırmak.
 
 ## Başlamadan önce

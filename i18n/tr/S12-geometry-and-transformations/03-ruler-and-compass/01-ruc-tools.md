@@ -10,7 +10,7 @@ S7'de cetvel, gönye ve açıölçerle çizim yaptınız ve uzunlukları ile aç
 
 ## İki araç ve iki hamle
 
-İlk araç işaretsiz cetveldir: işaretlerini kullanmadığımız bir cetvel. İkinci araç bir pergeldir. İngilizcede S7 ona “compass” demişti. İki bacağı vardır: birinin ucu sivridir, öbüründe kalem vardır. İngilizcede bu kitap, ön kısımda olduğu gibi “compasses” der; Türkçede ikisi de “pergel”dir.
+İlk araç işaretsiz cetveldir: işaretlerini kullanmadığımız bir cetvel. İkinci araç bir pergeldir. İki bacağı vardır: birinin ucu sivridir, öbüründe kalem vardır.
 
 Her araç bir hamle yapar. Bu hamleler @fig:ruc-tools içinde gösterilmiştir.
 
@@ -61,7 +61,7 @@ Neden işe yarar: yay, merkezi $P$ ve yarıçapı $AB$ olan çemberin bir parça
 
 Kopyalarla uzunlukları toplayabilir ve çıkarabilirsiniz. Toplamak için $AB$'yi $P$'den $Q$'ya kopyalayın, sonra $CD$'yi $Q$'dan başlayarak aynı doğru üzerinde, $P$'den uzağa doğru kopyalayın. Yeni uç $R$, $PR = AB + CD$ verir. Çıkarmak için $CD$'yi $Q$'dan $P$'ye doğru geriye kopyalayın. O zaman $CD$ daha kısa uzunluksa, $P$'den yeni uca olan uzaklık $AB - CD$ olur.
 
-Aynı yolla bir uzunluğun iki katını çizebilirsiniz. Ama bir uzunluğu henüz ikiye bölemezsiniz. Bunun için @sec:ruc-bisectors içindeki orta nokta çizimi gerekir.
+Aynı yolla bir uzunluğun iki katını çizebilirsiniz. Ama bir uzunluğu henüz iki eş parçaya ayıramazsınız. Bunun için @sec:ruc-bisectors içindeki orta nokta çizimi gerekir.
 
 ::: pitfall pit:ruc-opening (Açıklığı değiştirmeyin)
 Pergel bir uzunluğu ancak açıklığı birinci noktadan ikinci noktaya kadar aynı kalırsa kopyalar. Pergeli üstünden tutun ve bacaklara bastırmayın. Gevşek bir pergel kaldırdığınızda biraz kapanabilir ve sonraki her adım bu hatayı taşır.

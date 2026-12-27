@@ -116,12 +116,12 @@ $P(x, y)$ yazın. $PO^2 = PA^2$ eşitliğinden $x^2 + y^2 = (x - 8)^2 + y^2$ bul
 :::
 
 ::: hint exr:dist-ant
-İki yüzü 6 cm ile $3 + 2 = 5$ cm boyutlarında bir dikdörtgen olacak şekilde açarsanız, üst yüzden ve ön yüzden geçen yol tek bir doğru parçası olur.
+İki yüzü $6$ cm × $(3 + 2)$ cm, yani $6$ cm × $5$ cm boyutlarında bir dikdörtgen olacak şekilde açarsanız, üst yüzden ve ön yüzden geçen yol tek bir doğru parçası olur.
 :::
 
 ::: solution exr:dist-ant
 1. Cisim köşegeni $\sqrt{36 + 9 + 4} = \sqrt{49} = 7$ cm'dir. Bu köşegen kutunun içinden geçer, karınca ise dışarıda kalır.
-2. Açılan üç dikdörtgen 6 ile $3 + 2$, 3 ile $6 + 2$ ve 2 ile $6 + 3$ boyutlarındadır. Köşegenleri $\sqrt{36 + 25} = \sqrt{61} \approx 7.81$, $\sqrt{9 + 64} = \sqrt{73} \approx 8.54$ ve $\sqrt{4 + 81} = \sqrt{85} \approx 9.22$'dir. En kısa yol $\sqrt{61} \approx 7.81$ cm'dir. Bu yol, olması gerektiği gibi cisim köşegeninden daha uzundur.
+2. Açılan üç dikdörtgen $6 \times (3 + 2)$, $3 \times (6 + 2)$ ve $2 \times (6 + 3)$ boyutlarındadır. Köşegenleri $\sqrt{36 + 25} = \sqrt{61} \approx 7.81$, $\sqrt{9 + 64} = \sqrt{73} \approx 8.54$ ve $\sqrt{4 + 81} = \sqrt{85} \approx 9.22$'dir. En kısa yol $\sqrt{61} \approx 7.81$ cm'dir. Bu yol, olması gerektiği gibi cisim köşegeninden daha uzundur.
 :::
 
 ::: hint exr:dist-mid-segment
@@ -137,9 +137,9 @@ Deneme: $M = (4, 1)$ ve $N = (1, 3)$, bu yüzden $MN = \sqrt{9 + 4} = \sqrt{13}$
 :::
 
 ::: hint exr:dist-whole-points
-$x^2$ ve $y^2$ sayılarının ikisi de 50'den büyük olmayan kare sayılardır. 0, 1, 4, 9, 16, 25, 36 ve 49 karelerini sıralayın ve toplamı 50 olan çiftleri bulun.
+$x^2$ ve $y^2$ sayılarının ikisi de 50'den büyük olmayan tam kare sayılardır. 0, 1, 4, 9, 16, 25, 36 ve 49 tam kare sayılarını sıralayın ve toplamı 50 olan çiftleri bulun.
 :::
 
 ::: solution exr:dist-whole-points
-$x^2 \le 50$ olduğundan $x$ sayısı $-7$ ile $7$ arasındadır. $x^2 = 0, 1, 4, 9, 16, 25, 36, 49$ için geriye kalan $50 - x^2$ değerleri $50, 49, 46, 41, 34, 25, 14, 1$'dir. Bunlardan yalnızca 49, 25 ve 1 kare sayıdır. Bu yüzden $x^2$ değeri 1, 25 ya da 49, $y^2$ değeri de buna göre 49, 25 ya da 1'dir. Noktalar, işaretlerin her seçimiyle $(\pm 1, \pm 7)$, $(\pm 5, \pm 5)$ ve $(\pm 7, \pm 1)$ noktalarıdır. Toplam $4 + 4 + 4 = 12$ nokta vardır.
+$x^2 \le 50$ olduğundan $x$ sayısı $-7$ ile $7$ arasındadır. $x^2 = 0, 1, 4, 9, 16, 25, 36, 49$ için geriye kalan $50 - x^2$ değerleri $50, 49, 46, 41, 34, 25, 14, 1$'dir. Bunlardan yalnızca 49, 25 ve 1 tam karedir. Bu yüzden $x^2$ değeri 1, 25 ya da 49, $y^2$ değeri de buna göre 49, 25 ya da 1'dir. Noktalar, işaretlerin her seçimiyle $(\pm 1, \pm 7)$, $(\pm 5, \pm 5)$ ve $(\pm 7, \pm 1)$ noktalarıdır. Toplam $4 + 4 + 4 = 12$ nokta vardır.
 :::

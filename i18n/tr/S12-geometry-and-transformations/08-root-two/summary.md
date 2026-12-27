@@ -12,7 +12,7 @@ reviewed_by: ""
 4. Olmayana ergi yoluyla ispatta bir cümlenin yanlış olduğunu varsayarsınız ve imkânsız bir cümleye ulaşırsınız. O zaman cümle doğrudur.
 5. $\sqrt{2}$ bir kesir değildir. En sade biçimdeki $\frac{p}{q}$ kesri için $p^2 = 2q^2$ olsaydı, $p$ ve $q$ ikisi de çift olurdu.
 6. Sayı doğrusu üzerinde olup rasyonel olmayan sayıya irrasyonel denir. $\sqrt{2}$ irrasyoneldir.
-7. Bir doğal sayı $n$ için $\sqrt{n}$, $n$ bir kare sayı olduğunda doğal sayıdır, olmadığında irrasyoneldir. Asal çarpanlar belirler: bir karenin bütün üsleri çifttir.
+7. Bir doğal sayı $n$ için $\sqrt{n}$, $n$ bir tam kare sayı olduğunda doğal sayıdır, olmadığında irrasyoneldir. Asal çarpanlar belirler: bir tam kare sayının bütün üsleri çifttir.
 8. Rasyonel bir sayı ile irrasyonel bir sayının toplamı irrasyoneldir. 0'dan farklı bir rasyonel sayı ile irrasyonel bir sayının çarpımı da irrasyoneldir. Ama $\sqrt{2} \cdot \sqrt{2} = 2$ rasyoneldir. $\pi$ sayısı irrasyoneldir.
 9. $\sqrt{2}$ sayısını sayı doğrusu üzerine bir pergelle yerleştirebilirsiniz. İki kesir arasında her zaman başka bir kesir vardır ama kesirler boşluklar bırakır.
 10. Rasyonel bir sayının ondalık gösterimi ya sona erer ya da tekrar eder. İrrasyonel bir sayının ondalık gösterimi hiç sona ermez ve hiç tekrar etmez. Gerçek sayılar, rasyonel ve irrasyonel sayıların birlikte oluşturduğu, sayı doğrusunun noktalarıdır. Demek ki $0.25$, $\sqrt{9}$ ve $\frac{1}{3}$ rasyoneldir, $\sqrt{2}$ ise değildir.

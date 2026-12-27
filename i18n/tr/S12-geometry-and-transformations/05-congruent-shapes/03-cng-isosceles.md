@@ -17,7 +17,7 @@ $AB = AC$ olan bir $ABC$ üçgeninde $B$ ve $C$ köşelerindeki açılar eşitti
 İspat, üçgeni kendisiyle karşılaştırır, ama köşeleri başka bir sırayla okur. @fig:cng-isosceles aynı üçgeni iki kez gösteriyor: bir kez $ABC$ olarak, bir kez de $ACB$ olarak.
 
 ::: figure fig:cng-isosceles {fig=s12-cng-isosceles width=0.55}
-(a) $AB = AC$ olan $ABC$ üçgeni. (b) Aynı üçgen, $ACB$ olarak okunmuş. İki okuma, iki kenarda ve aralarındaki açıda uyuşur.
+(a) $AB = AC$ olan $ABC$ üçgeni. (b) Aynı üçgen, $ACB$ olarak okunmuş. İki okumada iki kenar ve aralarındaki açı eşittir.
 :::
 
 ::: proof
@@ -25,10 +25,10 @@ $ABC$ üçgenini $ACB$ üçgeniyle karşılaştırın. Bunlar aynı üç noktad�
 $$
 AB = AC, \qquad AC = AB, \qquad \angle BAC = \angle CAB.
 $$
-Yani iki okuma, iki kenarda ve aralarındaki açıda uyuşur. @thm:cng-sas gereği $ABC \cong ACB$ olur. Karşılıklı açılar @prop:cng-parts gereği eşittir. İlk okumadaki $B$ açısı, ikinci okumadaki $C$ açısına karşılık gelir. Demek ki $\angle B = \angle C$.
+Yani iki okumada iki kenar ve aralarındaki açı eşittir. @thm:cng-sas gereği $ABC \cong ACB$ olur. Karşılıklı açılar @prop:cng-parts gereği eşittir. İlk okumadaki $B$ açısı, ikinci okumadaki $C$ açısına karşılık gelir. Demek ki $\angle B = \angle C$.
 :::
 
-Bu ispat kısadır ama ilk kez gören okuru şaşırtabilir. İkinci bir üçgen çizilmez. İspattaki hareket, $B$'yi $C$'ye ve $C$'yi $B$'ye götüren, simetri doğrusuna göre yansımadır.
+Bu ispat kısadır ama ilk kez gören öğrenciyi şaşırtabilir. İkinci bir üçgen çizilmez. İspattaki hareket, $B$'yi $C$'ye ve $C$'yi $B$'ye götüren, simetri doğrusuna göre yansımadır.
 
 Karşıtı da doğrudur. Burada AKA eşlik kuralı işi görür.
 
@@ -41,7 +41,7 @@ $ABC$ üçgenini yine $ACB$ ile karşılaştırın. Elimizde şunlar var:
 $$
 \angle B = \angle C, \qquad BC = CB, \qquad \angle C = \angle B.
 $$
-Yani iki okuma, bir kenarda ve bu kenarın uçlarındaki iki açıda uyuşur. @thm:cng-asa gereği $ABC \cong ACB$ olur. İlk okumadaki $AB$ kenarı, ikinci okumadaki $AC$ kenarına karşılık gelir, bu yüzden $AB = AC$.
+Yani iki okumada bir kenar ve bu kenarın uçlarındaki iki açı eşittir. @thm:cng-asa gereği $ABC \cong ACB$ olur. İlk okumadaki $AB$ kenarı, ikinci okumadaki $AC$ kenarına karşılık gelir, bu yüzden $AB = AC$.
 :::
 
 Üç kenarı eşit olan bir üçgen üç farklı biçimde ikizkenardır. Bu yüzden @thm:cng-base-angles gereği üç açısı da eşittir. @thm:cng-base-angles-converse gereği üç açısı eşit olan bir üçgenin üç kenarı da eşittir.
@@ -68,7 +68,7 @@ $AB$ bir doğru parçası ve $M$ onun orta noktası olsun.
 ::: proof
 1\. madde. $P = M$ ise $PA = MA = MB = PB$ olur. $P \ne M$ ise $PMA$ ve $PMB$ üçgenlerini karşılaştırın. $PM$ kenarı ortaktır ve $MA = MB$'dir. $M$'deki açıların ikisi de dik açıdır, çünkü $PM$ doğrusu $AB$'ye diktir. @thm:cng-sas gereği $PMA \cong PMB$ olur, bu yüzden $PA = PB$.
 
-2\. madde. $PA = PB$ olsun. $P = M$ ise $P$ orta dikme üzerindedir. $P$ noktası, $AB$ doğrusu üzerinde başka bir yerde olamaz. Doğru parçasının dışında kalan bir nokta uçlardan birine ötekinden daha yakındır. Doğru parçası üzerinde $M$'den farklı bir nokta da öyledir.
+2\. madde. $PA = PB$ olsun. $P = M$ ise $P$ orta dikme üzerindedir. $P$ noktası, $AB$ doğrusu üzerinde başka bir yerde olamaz. Doğrunun, doğru parçası dışında kalan bir noktası uçlardan birine ötekinden daha yakındır. Doğru parçası üzerinde $M$'den farklı bir nokta da öyledir.
 
 O hâlde $P$, $AB$ doğrusunun dışında olsun. $PAB$ üçgeni $PA = PB$ olan bir ikizkenar üçgendir, bu yüzden @thm:cng-base-angles gereği $\angle A = \angle B$ olur. Bu durumda $PMA$ ve $PMB$ üçgenlerinde $PA = PB$, $\angle A = \angle B$ ve $MA = MB$ vardır. @thm:cng-sas gereği $PMA \cong PMB$ olur. Bu yüzden $PMA$ ve $PMB$ açıları eşittir. Bunlar aynı zamanda $AB$ doğrusu üzerinde komşu açılardır, yani toplamları $180^\circ$'dir. Demek ki her biri $90^\circ$'dir ve $PM$ doğrusu $AB$'ye $M$'de diktir. @prop:apl-one-perpendicular gereği böyle yalnızca bir doğru vardır: orta dikme. Yani $P$ onun üzerindedir.
 :::

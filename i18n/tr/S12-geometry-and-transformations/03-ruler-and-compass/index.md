@@ -14,12 +14,12 @@ Bahçıvanlar 4 m'lik bir ipi A kazığına, 3 m'lik bir ipi B kazığına bağl
 4 m'lik ip A kazığının çevresinde, 3 m'lik ip B kazığının çevresinde döner. Üçüncü kazık, iki eğrinin kesiştiği C noktasına çakılır. Böylece AC 4 m, BC 3 m olur.
 :::
 
-İpler bir pergelin işini yapar, A'dan B'ye giden doğru da bir cetvelin işini yapar. Bu bölümde kâğıt üzerinde üçgenleri aynı biçimde çizeceksiniz. Hangi üç uzunluğun üçgen oluşturduğunu, hangilerinin oluşturmadığını öğreneceksiniz. Doğru parçalarını ve açıları kopyalayacak, ikiye bölecek, dikler ve paraleller çizeceksiniz. Yalnızca işaretsiz bir cetvel ve bir pergel kullanacaksınız.
+İpler bir pergelin işini yapar, A'dan B'ye giden doğru da bir cetvelin işini yapar. Bu bölümde kâğıt üzerinde üçgenleri aynı biçimde çizeceksiniz. Hangi üç uzunluğun üçgen oluşturduğunu, hangilerinin oluşturmadığını öğreneceksiniz. Doğru parçalarını ve açıları kopyalayacak, iki eş parçaya ayıracak, dikmeler ve paraleller çizeceksiniz. Yalnızca işaretsiz bir cetvel ve bir pergel kullanacaksınız.
 
-Bahçıvanlar kenarları 5 m, 2 m ve 1 m olan bir tarh da yapabilir mi? Devam etmeden önce zihninizde deneyin.
+Bahçıvanlar kenarları 5 m, 2 m ve 1 m olan bir tarh da yapabilir mi? Devam etmeden önce zihinden deneyin.
 
 ::: note {for=teachers}
-Bu bölüm kurallara uyan çizimlerle ilgilidir. Cetvelle iki noktadan geçen doğruyu çizebilirsiniz. Pergelle merkezi ve yarıçapı verilen bir çember çizebilirsiniz. Öğrenciler açıölçeri ve cetvelin işaretlerini yalnızca kontrol için kullanır. Her çizimin kısa bir gerekçesi vardır ve bu gerekçe çembere dayanır: çemberin her noktası merkezden bir yarıçap kadar uzaktır. Bazı gerekçeler eş üçgenlere ihtiyaç duyar. Bu bilgileri Bölüm 5 ispatlar ve bölüm bunu her seferinde belirtir. Sık yapılan hatalar şunlardır: bir adımın ortasında pergel açıklığını değiştirmek, herhangi üç uzunluğun üçgen oluşturduğunu sanmak ve iki kenarla herhangi bir açının üçgeni belirlediğini sanmak. Kiselev [@kiselev2006] ve Jacobs [@jacobs2003] çizimleri aynı sırayla işler: önce doğru parçaları, sonra üçgenler, sonra açıortaylar ve dikler.
+Bu bölüm kurallara uyan çizimlerle ilgilidir. Cetvelle iki noktadan geçen doğruyu çizebilirsiniz. Pergelle merkezi ve yarıçapı verilen bir çember çizebilirsiniz. Öğrenciler açıölçeri ve cetvelin işaretlerini yalnızca kontrol için kullanır. Her çizimin kısa bir gerekçesi vardır ve bu gerekçe çembere dayanır: çemberin her noktası merkezden bir yarıçap kadar uzaktır. Bazı gerekçeler eş üçgenlere ihtiyaç duyar. Bu bilgileri Bölüm 5 ispatlar ve bölüm bunu her seferinde belirtir. Sık yapılan hatalar şunlardır: bir adımın ortasında pergel açıklığını değiştirmek, herhangi üç uzunluğun üçgen oluşturduğunu sanmak ve iki kenarla herhangi bir açının üçgeni belirlediğini sanmak. Kiselev [@kiselev2006] ve Jacobs [@jacobs2003] çizimleri aynı sırayla işler: önce doğru parçaları, sonra üçgenler, sonra açıortaylar ve dikmeler.
 :::
 
 ## Hedefler
@@ -30,7 +30,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - üç kenarından bir üçgen çizmek ve üç uzunluğun üçgen oluşturup oluşturmadığına üçgen eşitsizliği ile karar vermek;
 - iki kenarı ve aralarındaki açıdan ya da bir kenarı ve iki açıdan bir üçgen çizmek, iki kenar ve başka bir açının neden iki üçgen verebileceğini açıklamak;
 - bir doğru parçasının orta noktasını ve orta dikmesini, bir açının açıortayını çizmek;
-- bir doğruya dik, bir noktadan geçen paralel ve $90^\circ$, $60^\circ$, $45^\circ$ ve $30^\circ$ açılar çizmek.
+- bir doğruya dikme, bir noktadan geçen paralel ve $90^\circ$, $60^\circ$, $45^\circ$ ve $30^\circ$ açılar çizmek.
 
 ## Başlamadan önce
 

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ::: answer chk:cyl-prisms
 1. Taban uçtaki üçgendir, yükseklik de çikolatanın uzunluğudur: 20 cm.
-2. Yüzleri 5 cm ile 4 cm olan taban için yükseklik 3 cm'dir. Yüzleri 4 cm ile 3 cm olan taban için yükseklik 5 cm'dir. Yüzleri 5 cm ile 3 cm olan taban için yükseklik 4 cm'dir.
+2. 5 cm × 4 cm boyutlarındaki yüzler taban alınırsa yükseklik 3 cm'dir. 4 cm × 3 cm boyutlarındaki yüzler taban alınırsa yükseklik 5 cm'dir. 5 cm × 3 cm boyutlarındaki yüzler taban alınırsa yükseklik 4 cm'dir.
 3. Kenarı 4 cm olan bir kare. Alanı $16\ \text{cm}^2$'dir, alt yüzün alanıyla aynıdır.
 :::
 
@@ -32,8 +32,8 @@ reviewed_by: ""
 
 ::: answer chk:cyl-surface
 1. $S = 2 \times 16 + 16 \times 10 = 32 + 160 = 192\ \text{cm}^2$.
-2. Eğri yan yüzün alanı $2\pi \times 2 \times 5 = 20\pi\ \text{cm}^2$'dir. Yüzey alanı $2\pi \times 2^2 + 20\pi = 8\pi + 20\pi = 28\pi\ \text{cm}^2$'dir.
-3. Yalnızca eğri yan yüz: $2\pi \times 2 \times 30 = 120\pi \approx 377\ \text{cm}^2$.
+2. Yanal alan $2\pi \times 2 \times 5 = 20\pi\ \text{cm}^2$'dir. Yüzey alanı $2\pi \times 2^2 + 20\pi = 8\pi + 20\pi = 28\pi\ \text{cm}^2$'dir.
+3. Yalnızca yanal alan: $2\pi \times 2 \times 30 = 120\pi \approx 377\ \text{cm}^2$.
 :::
 
 ::: solution exr:cyl-name-parts
@@ -56,7 +56,7 @@ Tabanın alanı $6 \times 6 - 3 \times 3 = 36 - 9 = 27\ \text{cm}^2$'dir. $V = 2
 :::
 
 ::: solution exr:cyl-practice-d
-$V = \pi \times 2^2 \times 6 = 24\pi \approx 75.4\ \text{cm}^3$. 7.5 cm'lik eğik kenara ihtiyacınız yoktur.
+$V = \pi \times 2^2 \times 6 = 24\pi \approx 75.4\ \text{cm}^3$. 7.5 cm'lik ana doğruya ihtiyacınız yoktur.
 :::
 
 ::: solution exr:cyl-vase
@@ -110,11 +110,11 @@ Tüpün çevresini dolanan kenar, ucunun çevre uzunluğu olan $2\pi r$'dir. $r$
 $$V = \pi \times \left(\frac{15}{\pi}\right)^2 \times 20 = \frac{4500}{\pi} \approx 1432\ \text{cm}^3.$$
 20 cm'lik kenar tüpün çevresini dolanırsa $r = \frac{10}{\pi} \approx 3.18$ cm ve $h = 30$ cm'dir. O zaman
 $$V = \pi \times \left(\frac{10}{\pi}\right)^2 \times 30 = \frac{3000}{\pi} \approx 955\ \text{cm}^3.$$
-Kısa ve geniş tüp daha çok alır. İki tüpün de eğri yan yüzü aynıdır: $600\ \text{cm}^2$'lik tabaka. Bu yüzden eşit yüzeyler farklı hacimler alabilir.
+Kısa ve geniş tüp daha çok alır. İki tüpün de yanal yüzeyi aynıdır: $600\ \text{cm}^2$'lik tabaka. Bu yüzden eşit yüzeyler farklı hacimler alabilir.
 :::
 
 ::: hint exr:cyl-in-cube
-Silindirin genişliği küpün kenarıdır. O hâlde yarıçapı ve yüksekliği nedir?
+Silindirin genişliği küpün ayrıtıdır. O hâlde yarıçapı ve yüksekliği nedir?
 :::
 
 ::: solution exr:cyl-in-cube

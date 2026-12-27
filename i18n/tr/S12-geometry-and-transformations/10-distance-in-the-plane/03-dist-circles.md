@@ -43,7 +43,7 @@ Merkezi $(2, -1)$ ve yarıçapı 3 olan $(x - 2)^2 + (y + 1)^2 = 9$ çemberi. Me
 $(x + 3)^2 + (y - 4)^2 = 16$ denkleminde merkez $(3, -4)$ değildir. $x + 3 = x - (-3)$ diye yazın: merkez $(-3, 4)$'tür. Yarıçap da 16 değildir. Sağ taraf yarıçapın karesidir, bu yüzden yarıçap $\sqrt{16} = 4$'tür.
 :::
 
-Bir çember, merkezinin tam üstünde ya da yanında olmayan noktalardan da geçebilir. @fig:dist-lattice, $x^2 + y^2 = 25$ çemberini gösteriyor. Çember $(3, 4)$ noktasından geçer, çünkü $9 + 16 = 25$. Ayna görüntüleri $(\pm 3, \pm 4)$ ve $(\pm 4, \pm 3)$ de çemberin üzerindedir, $(\pm 5, 0)$ ve $(0, \pm 5)$ noktaları da öyle. Bunlar koordinatları tam sayı olan 12 noktadır.
+Bir çember, merkezinin tam üstünde ya da yanında olmayan noktalardan da geçebilir. @fig:dist-lattice, $x^2 + y^2 = 25$ çemberini gösteriyor. Çember $(3, 4)$ noktasından geçer, çünkü $9 + 16 = 25$. Simetrikleri $(\pm 3, \pm 4)$ ve $(\pm 4, \pm 3)$ de çemberin üzerindedir, $(\pm 5, 0)$ ve $(0, \pm 5)$ noktaları da öyle. Bunlar koordinatları tam sayı olan 12 noktadır.
 
 ::: figure fig:dist-lattice {fig=s12-dist-lattice width=0.45}
 $x^2 + y^2 = 25$ çemberi ve koordinatları tam sayı olan 12 noktası. $(3, 4)$ noktası 3, 4, 5 üçlüsünden gelir.
@@ -62,7 +62,7 @@ $P(x, y)$ bir nokta olsun ve $(x - a)^2 + (y - b)^2$ ile $r^2$'yi karşılaştı
 
 Çözüm. Her uzaklığın karesini $10^2 = 100$ ile karşılaştırın.
 
-- $A$ için: $(8 - 2)^2 + (7 + 1)^2 = 36 + 64 = 100$. Köy çemberin kenarındadır, tam 10 km uzaktadır.
+- $A$ için: $(8 - 2)^2 + (7 + 1)^2 = 36 + 64 = 100$. Köy çemberin üzerindedir, tam 10 km uzaktadır.
 - $B$ için: $(-5 - 2)^2 + (4 + 1)^2 = 49 + 25 = 74$. Bu 100'den küçüktür, bu yüzden $B$ içeridedir ve sinyal alır.
 - $D$ için: $(10 - 2)^2 + (-8 + 1)^2 = 64 + 49 = 113$. Bu 100'den büyüktür, bu yüzden $D$ dışarıdadır ve sinyal almaz.
 

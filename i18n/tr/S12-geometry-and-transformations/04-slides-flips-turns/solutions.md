@@ -15,14 +15,14 @@ reviewed_by: ""
 
 ::: answer chk:mov-slides
 1. $(-3 + 5, \; 4 - 6) = (2, -2)$.
-2. Öteleme $(-2 - 1, \; 5 - 1) = (-3, 4)$ ile yapılır. $(0, 0)$ noktasını $(-3, 4)$ noktasına götürür.
-3. $(-7, 2)$ ile öteleme.
-4. @prop:mov-two-slides uyarınca, $(2 - 5, \; 1 + 3) = (-3, 4)$ ile öteleme.
+2. Öteleme $(-2 - 1, \; 5 - 1) = (-3, 4)$ kadardır. $(0, 0)$ noktasını $(-3, 4)$ noktasına götürür.
+3. $(-7, 2)$ kadar öteleme.
+4. @prop:mov-two-slides uyarınca, $(2 - 5, \; 1 + 3) = (-3, 4)$ kadar öteleme.
 :::
 
 ::: answer chk:mov-flips
 1. $x$ eksenine göre $(3, 5)$, $y$ eksenine göre $(-3, -5)$, $y = x$ doğrusuna göre $(-5, 3)$.
-2. $(2, 6)$ noktasından $(2, -6)$ noktasına giden doğru parçası düşeydir ve orta noktası $(2, 0)$'dır. Ayna doğrusu, $(2, 0)$ noktasından geçen yatay doğrudur: $x$ ekseni.
+2. $(2, 6)$ noktasından $(2, -6)$ noktasına giden doğru parçası düşeydir ve orta noktası $(2, 0)$'dır. Simetri doğrusu, $(2, 0)$ noktasından geçen yatay doğrudur: $x$ ekseni.
 3. Görüntü, koordinatları yer değiştirmiş noktadır, yani bu yansıma $y = x$ doğrusuna göre yansımadır. $(1, 1)$ noktası bu doğru üzerindedir. Doğru parçasının orta noktası $(1.5, 1.5)$ da bu doğru üzerindedir.
 4. $y$ ekseninin noktaları, yani $(0, y)$ noktaları.
 :::
@@ -37,7 +37,7 @@ reviewed_by: ""
 ::: answer chk:mov-what-stays
 1. Hayır. @cor:mov-parallel uyarınca paralel doğruların görüntüleri paraleldir, bu yüzden $k'$ ve $l'$ kesişmez.
 2. Yansıma saat yönünü saat yönünün tersine çevirir, dönme ise korur. Bu yüzden görüntüler saat yönünün tersine döner.
-3. Doğrular arasındaki uzaklık 3 birimdir, bu yüzden bu $(6, 0)$ ile ötelemedir. Kontrol: $(0, 0) \mapsto (2, 0) \mapsto (8 - 2, 0) = (6, 0)$.
+3. Doğrular arasındaki uzaklık 3 birimdir, bu yüzden bu $(6, 0)$ kadar ötelemedir. Kontrol: $(0, 0) \mapsto (2, 0) \mapsto (8 - 2, 0) = (6, 0)$.
 4. $2 \times 60^\circ = 120^\circ$ kadar.
 :::
 
@@ -78,7 +78,7 @@ $(0, 3)$, $(-3, 0)$, $(-5, 2)$, $(-1, -4)$ ve $(3, -2)$.
 2. Orijin etrafında yarım dönüş.
 3. $y = x$ doğrusuna göre yansıma.
 4. Orijin etrafında çeyrek dönüş: $(1, 0) \mapsto (0, 1)$, $(3, 0) \mapsto (0, 3)$ ve $(1, 2) \mapsto (-2, 1)$.
-5. $(3, -1)$ ile öteleme.
+5. $(3, -1)$ kadar öteleme.
 :::
 
 ::: solution exr:mov-fixed
@@ -91,7 +91,7 @@ $(0, 3)$, $(-3, 0)$, $(-5, 2)$, $(-1, -4)$ ve $(3, -2)$.
 ::: solution exr:mov-border
 1. Sağa doğru bir öteleme, düşey bir doğruya göre yansıma ve bir yarım dönüş.
 2. Bir öteleme ile bir yansıma birlikte, @prop:mov-sense uyarınca dönüş yönünü değiştirir. Bu yüzden 3. kopyanın köşeleri, 1. kopyanın köşelerinden ters yönde dolanır. Bir öteleme ya da bir dönme yönü korur, bu yüzden hiçbir öteleme ve hiçbir dönme bunu yapamaz.
-3. Ayna doğrusu, 1. kopyanın bir noktası ile onun 3. kopyadaki görüntüsünün orta dikmesidir. İki bayrak direğinin tam ortasındaki düşey doğrudur.
+3. Simetri doğrusu, 1. kopyanın bir noktası ile onun 3. kopyadaki görüntüsünün orta dikmesidir. İki bayrak direğinin tam ortasındaki düşey doğrudur.
 :::
 
 ::: solution exr:mov-flip-then-flip
@@ -107,7 +107,7 @@ $(p + u, q + v) \mapsto (p - v, q + u)$ kuralını $p = 1$ ve $q = 2$ ile kullan
 :::
 
 ::: solution exr:mov-mirror-line
-Ayna doğrusu, doğru parçasının orta dikmesidir.
+Simetri doğrusu, doğru parçasının orta dikmesidir.
 
 1. Doğru parçası yataydır ve orta noktası $(3, 3)$'tür, yani doğru $x = 3$'tür.
 2. Koordinatlar yer değiştirmiştir, yani doğru $y = x$'tir. Orta noktası $(2, 2)$ bu doğru üzerindedir.
@@ -115,7 +115,7 @@ Ayna doğrusu, doğru parçasının orta dikmesidir.
 :::
 
 ::: solution exr:mov-rigid-or-not
-1. İzometri: $(5, -1)$ ile ötelemedir.
+1. İzometri: $(5, -1)$ kadar ötelemedir.
 2. İzometri değil: $(0, 0)$ ve $(1, 0)$ noktaları birbirinden 1 birim uzaktadır, görüntüleri $(0, 0)$ ve $(3, 0)$ ise birbirinden 3 birim uzaktadır.
 3. İzometri: $y = x$ doğrusuna göre yansımadır.
 4. İzometri değil: $(0, 0)$ ve $(0, 2)$ noktaları birbirinden 2 birim uzaktadır, görüntüleri $(0, 0)$ ve $(0, 4)$ ise birbirinden 4 birim uzaktadır.
@@ -126,7 +126,7 @@ Ayna doğrusu, doğru parçasının orta dikmesidir.
 2. $A'(0, 0)$, $B'(0, 4)$, $C'(2, 0)$. Saat yönünde dolanırlar.
 3. $A'(1, 0)$, $B'(5, 0)$, $C'(1, -2)$. Saat yönünde dolanırlar.
 
-@prop:mov-sense uyarınca yalnızca 1. hareket bir öteleme ya da dönme olabilir. Bu, orijin etrafında çeyrek dönüştür. 2. hareket, $y = x$ doğrusuna göre yansımadır. 3. hareket, $x$ eksenine göre yansıma ve ardından $(1, 0)$ ile ötelemedir.
+@prop:mov-sense uyarınca yalnızca 1. hareket bir öteleme ya da dönme olabilir. Bu, orijin etrafında çeyrek dönüştür. 2. hareket, $y = x$ doğrusuna göre yansımadır. 3. hareket, $x$ eksenine göre yansıma ve ardından $(1, 0)$ kadar ötelemedir.
 :::
 
 ::: solution exr:mov-find-centre-grid
@@ -156,7 +156,7 @@ Dönme için $O$'dan farklı bir $P$ noktası alın. $OP$ ve $OP'$ ışınların
 ::: solution exr:mov-turn-fixed
 Dönme $O$'yu yerinde bırakır. $O$'dan farklı bir $P$ noktası alın. $OP$ ışınından $OP'$ ışınına açı $\theta$'dır ve bu açı $0^\circ$ de değildir, $360^\circ$ de değildir. Yani $OP'$, $O$'dan çıkan ve $OP$'den farklı bir ışındır. $O$'dan çıkan iki farklı ışının ortak noktası yalnızca $O$'dur. $P'$ noktası $O$ değildir, çünkü $OP' = OP$ sıfır değildir. Yani $P'$, $OP$ ışını üzerinde değildir ve $P' \ne P$. Demek ki tek sabit nokta $O$'dur.
 
-Öteleme için sabit bir noktada $x + a = x$ ve $y + b = y$ olur. O zaman $a = 0$ ve $b = 0$ olur, ama öteleme $(0, 0)$ ile değildir. Yani sabit nokta yoktur.
+Öteleme için sabit bir noktada $x + a = x$ ve $y + b = y$ olur. O zaman $a = 0$ ve $b = 0$ olur, ama öteleme $(0, 0)$ kadar değildir. Yani sabit nokta yoktur.
 :::
 
 ::: hint exr:mov-flip-antidiagonal

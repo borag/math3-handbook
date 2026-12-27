@@ -21,7 +21,7 @@ Yani iki doğal sayı arıyoruz: birincisinin karesi, ikincisinin karesinin iki 
 | 12 | 17 | 1.4167 | 289 | 288 | $1$ |
 | 29 | 41 | 1.4138 | 1681 | 1682 | $-1$ |
 
-$\frac{3}{2}$, $\frac{7}{5}$, $\frac{17}{12}$ ve $\frac{41}{29}$ kesirleri $\sqrt{2}$ sayısına gittikçe yaklaşır. Ama her seferinde $p^2$ ile $2q^2$ en az 1 fark eder. Son sütun hiçbir zaman 0 olmaz.
+$\frac{3}{2}$, $\frac{7}{5}$, $\frac{17}{12}$ ve $\frac{41}{29}$ kesirleri $\sqrt{2}$ sayısına gittikçe yaklaşır. Ama her seferinde $p^2$ ile $2q^2$ arasındaki fark en az 1'dir. Son sütun hiçbir zaman 0 olmaz.
 
 ## Aramanın resmi
 
@@ -37,7 +37,7 @@ Doğru bazı noktaların yakınından geçer ama resimde hiçbirine değmez. Bir
 Paydası bir milyona kadar olan hiçbir kesir $\sqrt{2}$ sayısına eşit değildir. Bu, hiçbir kesrin $\sqrt{2}$ sayısına eşit olmadığını göstermez. Paydaların sayısı, bir aramanın deneyebileceğinden her zaman fazladır. Bir şeyin hiçbir zaman olmadığını göstermek için bütün doğal sayılar için aynı anda geçerli olan bir gerekçe gerekir.
 :::
 
-## Kökün ondalık gösterimi
+## Karekökün ondalık gösterimi
 
 Bir hesap makinesi ilk rakamları verir: $\sqrt{2} = 1.41421356\ldots$ Rakamlar tekrar etmiyor gibi görünür. Ama bir kesrin devri uzun olabilir: $\frac{1}{97}$ kesri 96 rakamlık bir devirle tekrar eder ve hesap makinesi yalnızca ilk 8 ya da 10 rakamı gösterir. Bu yüzden hesap makinesindeki rakamlar da $\sqrt{2}$ sayısının bir kesir olup olmadığını söyleyemez.
 

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Merkezi $O$ ve ölçek çarpanı $k$ olan büyütme, her $P$ noktasını $OP$ ışını üzerindeki ve $OP' = k \times OP$ olan $P'$ noktasına götürür. Koordinat düzleminde, orijinden yapılan büyütme $(x, y)$ noktasını $(kx, ky)$ noktasına götürür.
-- Büyütme, her doğru parçasını kendisine paralel ve $k$ kat uzun bir doğru parçasına götürür ve her açıyı korur.
+- Büyütme, her doğru parçasını kendisine paralel ve uzunluğu $k$ katı olan bir doğru parçasına götürür ve her açıyı korur.
 - Merkezi bulmak için karşılıklı noktalardan geçen doğruları çizin. Bu doğrular merkezde kesişir. Ölçek çarpanı, görüntünün bir kenarının karşılık gelen kenara bölümüdür.
 - Ölçek çarpanları aynı, merkezleri farklı olan iki büyütme, bir öteleme kadar farklıdır.
 - Bir büyütme ve ardından bir öteleme, yansıma ve dönme zinciri bir şekli ötekinin üzerine götürüyorsa iki şekil benzerdir. Benzer üçgenlerin açıları eşittir ve kenarları aynı orandadır. Eş şekiller, $k = 1$ olan benzer şekillerdir.

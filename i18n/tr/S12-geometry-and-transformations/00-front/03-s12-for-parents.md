@@ -6,15 +6,15 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitap, okulun yedinci ve sekizinci yıllarındaki öğrenciler ve matematiğe yeniden başlayan yetişkinler için yazılmıştır. Bu yaştaki bir öğrenci metni kendi başına okur. Sizin göreviniz onunla metin üzerine konuşmaktır: “Nereden biliyorsun?” diye sormak, harflerle bir çizim istemek ve gerekçeleri dinlemek.
+Bu kitap, yedinci ve sekizinci sınıf öğrencileri ve matematiğe yeniden başlayan yetişkinler için yazılmıştır. Bu yaştaki bir öğrenci metni kendi başına okur. Sizin göreviniz onunla metin üzerine konuşmaktır: “Nereden biliyorsun?” diye sormak, harflerle bir çizim istemek ve gerekçeleri dinlemek.
 
 ## Kitap ne öğretiyor
 
-Önceki kitaplar geometriyi ölçerek öğretti. Öğrenci üçgenlerin açılarını açıölçerle ölçtü ve toplamlarının yaklaşık $180^\circ$ olduğunu buldu. Bu kitap ilk ispatları sözcüklerle verir. Bir ispat, elimizde zaten olan bilgilerden başlar ve her adımda bir gerekçe verir. İlk bilgi paralel doğrularla ilgilidir: bir doğru iki paralel doğruyu kestiğinde onlarla eşit açılar yapar. Bu tek bilgiden yola çıkarak Bölüm 1 ve 2, ters açıların eşit olduğunu ve her üçgenin açılarının toplamının $180^\circ$ olduğunu ispatlar. Sonraki bölümler eş üçgenler için kuralları, benzer üçgenler için kuralları ve Pisagor bağıntısını ispatlar. İspatlar kısadır ve her biri yalnızca kendinden önceki bilgileri kullanır. S16 Öklid Geometrisi, aynı sonuçları daha sonra bir aksiyom listesinden yeniden kurar.
+Önceki kitaplar geometriyi ölçerek öğretti. Öğrenci üçgenlerin açılarını açıölçerle ölçtü ve toplamlarının yaklaşık $180^\circ$ olduğunu buldu. Bu kitap ilk ispatları sözcüklerle verir. Bir ispat, elimizde zaten olan bilgilerden başlar ve her adımda bir gerekçe verir. İlk bilgi paralel doğrularla ilgilidir: bir doğru iki paralel doğruyu kestiğinde onlarla eşit açılar yapar. Bu bilgiden yola çıkarak Bölüm 1 ve 2, iç ters açıların eşit olduğunu ve her üçgenin açılarının toplamının $180^\circ$ olduğunu ispatlar. Sonraki bölümler eş üçgenler için kuralları, benzer üçgenler için kuralları ve Pisagor bağıntısını ispatlar. İspatlar kısadır ve her biri yalnızca kendinden önceki bilgileri kullanır. S16 Öklid Geometrisi, aynı sonuçları daha sonra bir aksiyom listesinden yeniden kurar.
 
 Kitabı düzlemdeki hareketler bir arada tutar. Öteleme, yansıma ve dönme bir şekli hareket ettirir ve uzunlukları ile açıları korur. Bu hareketlerden biri bir şekli öbürünün üzerine taşıyorsa iki şekil eştir. Bir noktadan büyütme açıları korur ve uzunlukları bir sayıyla çarpar. Bir büyütme ve bir hareket bir şekli öbürünün üzerine taşıyorsa iki şekil benzerdir. Benzer üçgenlerle öğrenci bir gölgeden bir yüksekliği ya da bir kıyıdan bir nehrin genişliğini bulabilir.
 
-Kitabın sayıları kareler ve karekökleridir. Alanı 2 olan bir karenin bir kenarı vardır, ama bu kenar bir kesir değildir. Bölüm 8 bunu ispatlar. Öğrenci ilk kez kesir olmayan bir sayıyla karşılaşır ve ispat çelişkiyle yapılır: ispat önce tersini varsayar ve imkânsız bir ifadeye ulaşır. Sonra Pisagor bağıntısı sayılarla şekilleri birleştirir. Koordinat düzleminde ve bir kutuda iki nokta arasındaki uzaklığı ve bir koninin ana doğrusunu verir. Son iki bölüm prizmaların, silindirlerin, konilerin ve kürelerin hacimlerini ve yüzey alanlarını bulur.
+Kitabın sayıları kareler ve karekökleridir. Alanı 2 olan bir karenin bir kenarı vardır, ama bu kenar bir kesir değildir. Bölüm 8 bunu ispatlar. Öğrenci ilk kez kesir olmayan bir sayıyla karşılaşır ve ispat olmayana ergi yoluyla yapılır: ispat önce tersini varsayar ve imkânsız bir ifadeye ulaşır. Sonra Pisagor bağıntısı sayılarla şekilleri birleştirir. Koordinat düzleminde ve bir dikdörtgenler prizmasında iki nokta arasındaki uzaklığı ve bir koninin ana doğrusunu verir. Son iki bölüm prizmaların, silindirlerin, konilerin ve kürelerin hacimlerini ve yüzey alanlarını bulur.
 
 ## Dört sık güçlük
 
@@ -32,7 +32,7 @@ Pisagor bağıntısı yalnızca dik üçgen için doğrudur ve $c$, dik açını
 
 ### $\sqrt{a^2 + b^2}$ ifadesinin $a + b$ diye yazılması
 
-Bir toplamın karekökü, karekökler toplamı değildir. Dik kenarları 3 ve 4 olan bir dik üçgende hipotenüs $\sqrt{9 + 16} = \sqrt{25} = 5$'tir, $3 + 4 = 7$ değil. Bir çizim hatayı hemen gösterir: hipotenüs, iki dik kenarın toplamından kısadır. Bölüm 7 bir çarpımın kökü için kuralı verir, Bölüm 9 da bu hatayı gösterir. Öğrenciden cevabı ölçekli bir çizimle karşılaştırmasını isteyin.
+Bir toplamın karekökü, karekökler toplamı değildir. Dik kenarları 3 ve 4 olan bir dik üçgende hipotenüs $\sqrt{9 + 16} = \sqrt{25} = 5$'tir, $3 + 4 = 7$ değil. Bir çizim hatayı hemen gösterir: hipotenüs, iki dik kenarın toplamından kısadır. Bölüm 7 bir çarpımın karekökü için kuralı verir, Bölüm 9 da bu hatayı gösterir. Öğrenciden cevabı ölçekli bir çizimle karşılaştırmasını isteyin.
 
 ## Nasıl yardım edebilirsiniz
 

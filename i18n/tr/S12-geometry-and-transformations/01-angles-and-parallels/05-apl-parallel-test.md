@@ -19,7 +19,7 @@ Bir kesen, birbirinden farklı iki doğruyu keser. İki iç ters açı eşitse b
 ::: proof
 $t$ keseni, $l$ doğrusunu $A$'da ve $m$ doğrusunu $B$'de kessin ve iç ters açılar eşit olsun. Öbür iç ters açı çifti bu ikisinin bütünleridir, bu yüzden onlar da eşittir.
 
-$l$ ve $m$ doğrularının @fig:apl-half-turn içindeki gibi bir $P$ noktasında kesiştiğini varsayalım. $P$ noktası $t$ üzerinde değildir, çünkü $l$, $t$ ile yalnızca $A$'da, $m$ ise $t$ ile yalnızca $B$'de kesişir ve $A$ ile $B$ farklıdır. $A$'daki açının $P$ tarafında olduğu iç ters açı çiftini alın. $M$, $AB$ doğru parçasının orta noktası olsun ve bütün şekle $M$ etrafında yarım dönüş yaptırın.
+$l$ ve $m$ doğrularının @fig:apl-half-turn içindeki gibi bir $P$ noktasında kesiştiğini varsayalım. $P$ noktası $t$ üzerinde değildir, çünkü $l$, $t$ ile yalnızca $A$'da, $m$ ise $t$ ile yalnızca $B$'de kesişir ve $A$ ile $B$ farklıdır. $A$'daki açının $P$ tarafında olduğu iç ters açı çiftini alın. $M$, $AB$ doğru parçasının orta noktası olsun ve bütün şekli $M$ etrafında yarım tur döndürün.
 
 Dönüş $A$'yı $B$'ye, $B$'yi $A$'ya götürür, bu yüzden $t$'yi kendi üzerine götürür. $A$'dan $P$'ye giden ışını, $t$'nin öbür tarafında $B$'den çıkan bir ışına götürür ve bu ışın $BA$ ile aynı açıyı yapar. $B$'deki iç ters açı aynı ölçüdedir ve aynı taraftadır, bu yüzden @sec:apl-crossing içindeki açıölçer bilgisine göre yeni ışın $m$'nin bir ışınıdır. Yani dönüş $l$'yi $m$ üzerine götürür. Aynı biçimde $m$'yi $l$ üzerine götürür.
 
@@ -30,7 +30,7 @@ $P$ noktası $l$ üzerinde ve $m$ üzerindedir. Bu yüzden dönüş onu $m$ üze
 $l$ ve $m$ doğruları $P$'de kesişseydi, $M$ etrafındaki yarım dönüş $l$ ile $m$'yi birbiriyle değiştirir ve $P$'yi ikinci bir ortak nokta olan $P'$'ye götürürdü. Şekil, olamayacak bir durumu gösteriyor.
 :::
 
-Bu bir çelişkiyle ispattır. Doğruların kesiştiğini varsaydık ve olamayacak bir sonuca ulaştık, bu yüzden varsayım yanlıştır.
+Bu, olmayana ergi yoluyla ispattır. Doğruların kesiştiğini varsaydık ve olamayacak bir sonuca ulaştık, bu yüzden varsayım yanlıştır.
 
 ::: corollary cor:apl-test-forms (İki test daha)
 Bir kesen, birbirinden farklı iki doğruyu keser. İki yöndeş açı eşitse ya da iki karşı durumlu açının toplamı $180^\circ$ ise bu iki doğru paraleldir.
@@ -42,7 +42,7 @@ Bir kesen, birbirinden farklı iki doğruyu keser. İki yöndeş açı eşitse y
 Şimdi iki karşı durumlu açı $y$ ve $180^\circ - y$ olsun. $y$'nin bulunduğu kesişimde, doğruların arasındaki öbür açı $180^\circ - y$'dir, çünkü bu iki açı bir doğru üzerindedir. Bu açı, öbür kesişimdeki $180^\circ - y$ açısına iç terstir. Yine test paralel doğruları verir.
 :::
 
-Temel bilgi ile test zıt şeyler söyler. Temel bilgi paralel doğrulardan eşit açılara gider, test ise eşit açılardan paralel doğrulara gider. “Eğer” ile “o zaman” yer değiştirmiş bir önermeye, o önermenin karşıtı denir. Doğru bir önermenin karşıtı yanlış olabilir, bu yüzden testin kendi ispatına ihtiyacı vardı.
+Temel bilgi ile test birbirinin karşıtıdır. Temel bilgi paralel doğrulardan eşit açılara gider, test ise eşit açılardan paralel doğrulara gider. “Eğer” ile “o zaman” yer değiştirmiş bir önermeye, o önermenin karşıtı denir. Doğru bir önermenin karşıtı yanlış olabilir, bu yüzden testin kendi ispatına ihtiyacı vardı.
 
 ## Bir noktadan geçen tek bir paralel
 
@@ -66,28 +66,28 @@ $P$'den geçen $m$ doğrusu, $t$ ile $l$'nin yaptığı yöndeş açı $x$'in ay
 
 ## Dikmeler ve paraleller
 
-::: corollary cor:apl-two-perpendiculars (Bir doğruya iki dik)
+::: corollary cor:apl-two-perpendiculars (Bir doğruya iki dikme)
 Aynı doğruya dik olan, birbirinden farklı iki doğru paraleldir.
 :::
 
 ::: proof
-$m$ ve $n$, @fig:apl-perps (a)'daki gibi $l$'ye dik olan farklı doğrular olsun. Bunlar $l$'yi aynı noktada kesmez, çünkü $l$ üzerindeki bir noktada $l$'ye yalnızca bir dik vardır (@prop:apl-one-perpendicular). Yani $l$, $m$ ile $n$'nin kesenidir. İki kesişimdeki yöndeş açıları ikisi de $90^\circ$'dir, bu yüzden @cor:apl-test-forms uyarınca $m \parallel n$.
+$m$ ve $n$, @fig:apl-perps (a)'daki gibi $l$'ye dik olan farklı doğrular olsun. Bunlar $l$'yi aynı noktada kesmez, çünkü $l$ üzerindeki bir noktada $l$'ye yalnızca bir dikme çizilebilir (@prop:apl-one-perpendicular). Yani $l$, $m$ ile $n$'nin kesenidir. İki kesişimdeki yöndeş açıları ikisi de $90^\circ$'dir, bu yüzden @cor:apl-test-forms uyarınca $m \parallel n$.
 :::
 
 ::: figure fig:apl-perps {fig=s12-apl-perps width=0.95}
-(a) $l$'ye dik olan iki doğru paraleldir. (b) $P$'den $l$'ye inen dik, $l$ üzerindeki bir $A$ noktasındaki $k$ dikine $P$'den çizilen paraleldir. (c) $a$ ve $b$ doğruları $P$'de kesişseydi, $P$'den $c$'ye iki paralel olurdu.
+(a) $l$'ye dik olan iki doğru paraleldir. (b) $P$'den $l$'ye inen dikme, $l$ üzerindeki bir $A$ noktasındaki $k$ dikmesine $P$'den çizilen paraleldir. (c) $a$ ve $b$ doğruları $P$'de kesişseydi, $P$'den $c$'ye iki paralel olurdu.
 :::
 
 $m$ doğrusu $l$ doğrusuna dik olduğunda $m \perp l$ yazarız.
 
-::: proposition prop:apl-one-perpendicular-through (Bir noktadan geçen tek dik)
+::: proposition prop:apl-one-perpendicular-through (Bir noktadan geçen tek dikme)
 $l$ bir doğru ve $P$ bir nokta olsun. $P$'den geçen ve $l$'ye dik olan tam olarak bir doğru vardır.
 :::
 
 ::: proof
 $P$, $l$ üzerindeyse bunu @prop:apl-one-perpendicular verir. $P$, $l$ üzerinde olmayan bir nokta olsun.
 
-Bir dik vardır. @fig:apl-perps (b)'deki gibi $l$ üzerinde bir $A$ noktası ve $l$'ye $A$'da dik olan $k$'yı seçin. $P$, $k$ üzerindeyse aradığımız doğru $k$'dır. Değilse $m$, @thm:apl-one-parallel uyarınca $P$'den $k$'ya çizilen paralel olsun. $A$ noktası $k$ üzerindedir, bu yüzden $m$ üzerinde değildir. $l$, $m$ ile kesişmeseydi, $l$ ve $k$ ikisi de $m$'ye paralel olan ve $A$'dan geçen iki farklı doğru olurdu ve @thm:apl-one-parallel bunun olamayacağını söyler. Demek ki $l$, $m$'yi keser ve $l$, $k$ ile $m$'nin kesenidir. Temel bilgiye göre $m$'nin $l$ ile yaptığı açı yöndeş açı olan $90^\circ$'dir, yani $m \perp l$.
+Bir dikme vardır. @fig:apl-perps (b)'deki gibi $l$ üzerinde bir $A$ noktası ve $l$'ye $A$'da dik olan $k$'yı seçin. $P$, $k$ üzerindeyse aradığımız doğru $k$'dır. Değilse $m$, @thm:apl-one-parallel uyarınca $P$'den $k$'ya çizilen paralel olsun. $A$ noktası $k$ üzerindedir, bu yüzden $m$ üzerinde değildir. $l$, $m$ ile kesişmeseydi, $l$ ve $k$ ikisi de $m$'ye paralel olan ve $A$'dan geçen iki farklı doğru olurdu ve @thm:apl-one-parallel bunun olamayacağını söyler. Demek ki $l$, $m$'yi keser ve $l$, $k$ ile $m$'nin kesenidir. Temel bilgiye göre $m$'nin $l$ ile yaptığı açı yöndeş açı olan $90^\circ$'dir, yani $m \perp l$.
 
 Yalnızca bir tane vardır. $P$'den geçen ve $l$'ye dik olan iki farklı doğru @cor:apl-two-perpendiculars uyarınca paralel olurdu. Ama onlar $P$'de kesişir ve paralel doğrular hiç kesişmez.
 :::

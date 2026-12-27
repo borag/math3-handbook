@@ -104,7 +104,7 @@ Yürüyüşün iki parçası bir dik üçgenin dik kenarlarıdır. Düz çizgi $
 :::
 
 ::: solution exr:pyth-equilateral
-1. Yüksekliğin ayağı kenarı 1'lik iki yarıya böler. Bu yüzden yükseklik $\sqrt{4 - 1} = \sqrt{3} \approx 1.73$'tür.
+1. Yüksekliğin ayağı kenarı, uzunluğu 1 olan iki eş parçaya böler. Bu yüzden yükseklik $\sqrt{4 - 1} = \sqrt{3} \approx 1.73$'tür.
 2. Alan $\frac{1}{2} \cdot 2 \cdot \sqrt{3} = \sqrt{3} \approx 1.73$'tür.
 3. $h$ yüksekliği, hipotenüsü $s$ ve diğer dik kenarı $\frac{s}{2}$ olan bir dik üçgenin dik kenarıdır. Bu yüzden $h^2 = s^2 - \frac{s^2}{4} = \frac{3s^2}{4}$ olur ve @thm:sqr-product gereği $h = \frac{\sqrt{3} \cdot s}{2}$'dir.
 :::

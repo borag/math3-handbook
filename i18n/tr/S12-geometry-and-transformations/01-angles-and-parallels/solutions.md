@@ -34,8 +34,8 @@ reviewed_by: ""
 
 ::: answer chk:apl-parallel-test
 1. Evet, paralel doğrular için test (@thm:apl-parallel-test) gereği.
-2. Hayır. Doğrular paralel olsaydı karşı durumlu açıların toplamı @thm:apl-co-interior gereği $180^\circ$ olurdu. Oysa $88 + 93 = 181$.
-3. “Bir şeklin dört dik açısı varsa o şekil karedir.” Karşıtı yanlıştır: $2$ cm × $5$ cm bir dikdörtgenin dört dik açısı vardır ve kare değildir.
+2. Hayır. Doğrular paralel olsaydı karşı durumlu açıların toplamı @thm:apl-co-interior gereği $180^\circ$ olurdu. Oysa $88 + 93 = 181$. Kesenin öbür tarafında kesişirler, çünkü o taraftaki iki açının toplamı $92^\circ + 87^\circ = 179^\circ$'dir.
+3. “Bir şeklin dört dik açısı varsa o şekil karedir.” Karşıtı yanlıştır: $2$ cm × $5$ cm boyutlarındaki bir dikdörtgenin dört dik açısı vardır ve kare değildir.
 4. $\angle CPE = 55^\circ + 25^\circ = 80^\circ$; yardımcı $k$ doğrusu ve iki çift iç ters açı kullanılır.
 :::
 
@@ -57,7 +57,7 @@ $(2y + 10)^\circ$ ve $70^\circ$ açıları iç ters açılardır, bu yüzden @th
 3. Karşı durumlu.
 4. Ters açılar, ikisi de $A$'da.
 5. Yöndeş.
-6. Bunlardan hiçbiri.
+6. Dış ters.
 :::
 
 ::: solution exr:apl-test-yes-no

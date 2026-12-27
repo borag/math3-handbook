@@ -1,3 +1,5 @@
 # The labels of figs/S12/s12-dist-opening.py in Turkish.
 'harbour': 'liman'
 'ship': 'gemi'
+'$H(-3, 1)$': '$L(-3, 1)$'
+'$S(9, 6)$': '$G(9, 6)$'

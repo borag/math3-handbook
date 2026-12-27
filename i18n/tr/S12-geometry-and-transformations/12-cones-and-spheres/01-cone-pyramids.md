@@ -30,15 +30,15 @@ Bir piramit dolusu kum, (b) içindeki gibi prizmayı yüksekliğinin üçte biri
 
 ## Üç piramit bir küp yapar
 
-Kenarı $a$ olan bir küp ve onun bir $V$ köşesini alın. Küpün üç yüzü $V$ noktasında birleşir, diğer üç yüzü $V$'ye değmez. @fig:cone-cube-three (a) içindeki gibi $V$'yi bu üç uzak yüzün bütün köşelerine birleştirin. Doğrular küpü üç piramide böler.
+Ayrıtı $a$ olan bir küp ve onun bir $V$ köşesini alın. Küpün üç yüzü $V$ noktasında birleşir, diğer üç yüzü $V$'ye değmez. @fig:cone-cube-three (a) içindeki gibi $V$'yi bu üç uzak yüzün bütün köşeleriyle birleştirin. Doğrular küpü üç piramide böler.
 
 ::: figure fig:cone-cube-three {fig=s12-cone-cube-three width=1.0}
-(a) Kenarı $a$ olan bir küp. $V$ köşesinden üç uzak yüzün köşelerine çizilen doğrular küpü üç piramide böler. (b) Yan yana konmuş üç piramit. Her birinin tepesi $V$'dir, tabanı küpün bir yüzüdür ve yüksekliği $a$'dır.
+(a) Ayrıtı $a$ olan bir küp. $V$ köşesinden üç uzak yüzün köşelerine çizilen doğrular küpü üç piramide böler. (b) Yan yana konmuş üç piramit. Her birinin tepesi $V$'dir, tabanı küpün bir yüzüdür ve yüksekliği $a$'dır.
 :::
 
 Her piramidin tabanı küpün bir kare yüzüdür ve tepesi $V$'dir. Tabanın alanı $a^2$'dir. Küpün bir ayrıtı $V$'den tabana dik olarak gider, bu yüzden yükseklik $a$'dır. Küpün $V$'den geçen uzun köşegeni etrafında yapılan bir dönme her piramidi bir sonrakinin üzerine taşır. Yani üç piramit birbirinin kopyasıdır ve hacimleri eşittir. Birlikte küpü doldururlar, bu yüzden her birinin hacmi şudur:
 $$\frac{1}{3}a^3 = \frac{1}{3} \times a^2 \times a.$$
-Bu, kumun bize söylediği gibi, tabanın yüksekliğle çarpımının üçte biridir. Şimdi aynı kuralı her piramit için ispatlayalım.
+Bu, kumun bize söylediği gibi, taban alanının yükseklikle çarpımının üçte biridir. Şimdi aynı kuralı her piramit için ispatlayalım.
 
 ## Bir piramidin kesitleri
 

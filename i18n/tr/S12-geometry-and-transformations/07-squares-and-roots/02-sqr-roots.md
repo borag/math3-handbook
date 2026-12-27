@@ -24,7 +24,7 @@ Karesi 49 olan negatif sayıyı istiyorsanız $-\sqrt{49} = -7$ yazın. $\sqrt{\
 $x^2 = 9$ denkleminin iki çözümü vardır: $3$ ve $-3$. Ama $\sqrt{9}$ tek bir sayıdır: $3$. $\sqrt{9} = -3$ yazarsanız sol taraf 0 ya da pozitif, sağ taraf negatiftir, bu yüzden cümle yanlıştır.
 :::
 
-Peki $\sqrt{-4}$ nedir? @prop:sqr-square-nonneg gereğince hiçbir sayının karesi negatif değildir. Bu yüzden bu kitabın sayıları arasında $a < 0$ için $\sqrt{a}$ ifadesinin anlamı yoktur.
+Peki $\sqrt{-4}$ nedir? @prop:sqr-square-nonneg gereğince hiçbir sayının karesi negatif değildir. Bu yüzden bu kitabın sayıları arasında $a < 0$ için $\sqrt{a}$ ifadesi tanımsızdır.
 
 ## Tam olarak bir kök
 
@@ -50,7 +50,7 @@ $x \ge 0$ için $y = x^2$ eğrisi boşluksuz olarak yükselir. $y = 40$ doğrusu
 
 ## Kare almak ve kök almak
 
-Kare almak ile kök almak birbirini geri alır, ama yalnızca 0 ya da pozitif sayılar için. @fig:sqr-machine arka arkaya iki makineyi gösteriyor. (a)'da 7, kare alma makinesine girer ve 49 çıkar. Kök makinesi 49'u yeniden 7'ye götürür. (b)'de $-7$ girer ve 49 çıkar ama kök makinesi $-7$ değil, 7 verir.
+Kare alma ile karekök alma birbirinin ters işlemidir, ama yalnızca 0 ve pozitif sayılar için. @fig:sqr-machine arka arkaya iki makineyi gösteriyor. (a)'da 7, kare alma makinesine girer ve 49 çıkar. Kök makinesi 49'u yeniden 7'ye götürür. (b)'de $-7$ girer ve 49 çıkar ama kök makinesi $-7$ değil, 7 verir.
 
 ::: figure fig:sqr-machine {fig=s12-sqr-machine width=0.95}
 İlk makine karesini alır, ikinci makine karekökünü alır. (a) 7 ile başlayın, 7 geri gelir. (b) $-7$ ile başlayın, $-7$ değil 7 çıkar.
@@ -66,7 +66,7 @@ Her $x$ sayısı için $\sqrt{x^2} = |x|$.
 $|x|$ sayısı 0 ya da pozitiftir. Karesi $x^2$'dir. $x \ge 0$ için bu doğrudur, çünkü $|x| = x$. $x < 0$ için de doğrudur, çünkü $|x| = -x$ ve $(-x)^2 = x^2$. Yani $|x|$, karesi $x^2$ olan, 0 ya da pozitif bir sayıdır. @thm:sqr-one-root gereğince böyle yalnızca bir sayı vardır ve o sayı $\sqrt{x^2}$'dir. Böylece $\sqrt{x^2} = |x|$.
 :::
 
-İspat, @thm:sqr-one-root sonucunun nasıl kullanılacağını gösterir. $\sqrt{a} = b$ olduğunu ispatlamak için $b \ge 0$ ve $b^2 = a$ olduğunu gösterin. O zaman $b$ kök olmak zorundadır. @fig:sqr-abs, $y = \sqrt{x^2}$ grafiğini gösteriyor. Bu, $y = |x|$ grafiğinin V'sidir ve $y = x$ doğrusuyla yalnızca 0'ın sağında uyuşur.
+İspat, @thm:sqr-one-root sonucunun nasıl kullanılacağını gösterir. $\sqrt{a} = b$ olduğunu ispatlamak için $b \ge 0$ ve $b^2 = a$ olduğunu gösterin. O zaman $b$ kök olmak zorundadır. @fig:sqr-abs, $y = \sqrt{x^2}$ grafiğini gösteriyor. Bu, $y = |x|$ grafiğinin V'sidir ve $y = x$ doğrusuyla yalnızca 0'da ve 0'ın sağında çakışır.
 
 ::: figure fig:sqr-abs {fig=s12-sqr-abs width=0.55}
 $y = \sqrt{x^2}$ grafiği, $y = |x|$ grafiğidir. $x = -3$ için değer 3'tür. Kesikli $y = x$ doğrusu 0'ın solunda bunun altından geçer.
@@ -80,5 +80,5 @@ $\sqrt{x^2} = x$ formülü negatif $x$ için yanlıştır. $x = -5$ için sol ta
 1. $\sqrt{81}$, $\sqrt{\frac{4}{25}}$, $\sqrt{0.36}$ ve $\sqrt{900}$ değerlerini bulun.
 2. $\sqrt{(-8)^2}$ ve $\left(\sqrt{8}\right)^2$ değerlerini bulun.
 3. Bir öğrenci $(-4)^2 = 16$ olduğu için $\sqrt{16} = -4$ diyor. Neresi yanlış?
-4. $\sqrt{-9}$ ifadesinin bir anlamı var mı? Açıklayın.
+4. $\sqrt{-9}$ ifadesi tanımlı mı, tanımsız mı? Açıklayın.
 :::

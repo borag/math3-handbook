@@ -59,7 +59,7 @@ Noktalar arasındaki uzaklığı bulun.
 $A(-4, -3)$ ve $B(1, 9)$ noktaları ve $C(1, -3)$ köşesi. Dik kenarlar 5 ve 12, hipotenüs 13'tür.
 :::
 
-Artık bölümün sorusunun bir cevabı var. $H(-3, 1)$ ve $S(9, 6)$ için farklar $9 - (-3) = 12$ ve $6 - 1 = 5$'tir. Böylece $HS = \sqrt{144 + 25} = \sqrt{169} = 13$ olur ve tekne 13 km gider.
+Artık bölümün sorusunun bir cevabı var. $L(-3, 1)$ ve $G(9, 6)$ için farklar $9 - (-3) = 12$ ve $6 - 1 = 5$'tir. Böylece $LG = \sqrt{144 + 25} = \sqrt{169} = 13$ olur ve tekne 13 km gider.
 
 ::: pitfall pit:dist-signs (Negatif bir farkın karesi)
 Bir öğrenci $(-2, 5)$ ve $(3, -7)$ noktaları arasındaki uzaklığı bulurken $(3 - 2)^2 + (-7 - 5)^2$ yazıyor. Birinci fark yanlıştır: $3 - (-2) = 5$ olur, 1 değil. Çıkarmadan önce her negatif koordinatı parantez içine alın. İkinci fark $-12$'dir ve karesi $(-12)^2 = 144$'tür, $-144$ değil. Bir farkın karesi hiçbir zaman negatif olmaz. Doğru cevap $\sqrt{25 + 144} = 13$'tür.
@@ -67,7 +67,7 @@ Bir öğrenci $(-2, 5)$ ve $(3, -7)$ noktaları arasındaki uzaklığı bulurken
 
 ## Orijine olan uzaklık
 
-Noktalardan biri $O(0, 0)$ orijini olduğunda formül kısalır. @fig:dist-origin, $P(x, y)$ noktasını ve $x$ ekseni üzerindeki $F(x, 0)$ dikme ayağınü gösteriyor.
+Noktalardan biri $O(0, 0)$ orijini olduğunda formül kısalır. @fig:dist-origin, $P(x, y)$ noktasını ve $x$ ekseni üzerindeki $F(x, 0)$ dikme ayağını gösteriyor.
 
 ::: figure fig:dist-origin {fig=s12-dist-origin width=0.45}
 $P(x, y)$ noktası, $O$ orijini ve $F(x, 0)$ dikme ayağı. $OFP$ dik üçgeninin dik kenarları $|x|$ ve $|y|$'dir, bu yüzden $OP = \sqrt{x^2 + y^2}$ olur.

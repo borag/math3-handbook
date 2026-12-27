@@ -60,7 +60,7 @@ Her denklemi çözün ya da çözümü olmadığını gösterin.
 :::
 
 ::: exercise exr:sqr-fence {level=2}
-Bölümün başındaki ikinci bahçenin alanı $40\ \text{m}^2$'dir. Kenarını sıkıştırma yoluyla iki ondalık basamağa kadar bulun. Bahçenin çevresine kaç metre çit gerekir? En yakın metreye yuvarlayın.
+Bölümün başındaki ikinci bahçenin alanı $40\ \text{m}^2$'dir. Kenarını sıkıştırma yoluyla yüzde birler basamağına kadar bulun. Bahçenin çevresine kaç metre çit gerekir? En yakın metreye yuvarlayın.
 :::
 
 ::: exercise exr:sqr-use-product {level=2}
@@ -86,7 +86,7 @@ Hesap makinesi kullanmadan en küçükten en büyüğe sıralayın: $\sqrt{50}$,
 :::
 
 ::: exercise exr:sqr-primes {level=2}
-Her sayıyı asal sayıların çarpımı olarak yazın. Sayının kare sayı olup olmadığına karar verin. Kare sayıysa karekökünü bulun.
+Her sayıyı asal sayıların çarpımı olarak yazın. Sayının tam kare olup olmadığına karar verin. Tam kareyse karekökünü bulun.
 
 1. $324$
 2. $1000$
@@ -103,7 +103,7 @@ Kare biçimindeki bir zeminin alanı $30.25\ \text{m}^2$'dir. Zemin, kenarı 25 
 :::
 
 ::: exercise exr:sqr-scale {level=2}
-1. Bir karenin alanı $9\ \text{cm}^2$'dir. İkinci bir karenin alanı bunun 4 katıdır. Kenarı kaç kat uzundur?
+1. Bir karenin alanı $9\ \text{cm}^2$'dir. İkinci bir karenin alanı bunun 4 katıdır. Kenarının uzunluğu, birinci karenin kenar uzunluğunun kaç katıdır?
 2. Bir karenin alanı 100 ile çarpılıyor. Kenarına ne olur?
 3. Bir küpün hacmi 8 ile çarpılıyor. Ayrıtına ne olur? Hacim 1000 ile çarpılırsa ne olur?
 :::
@@ -113,7 +113,7 @@ $a \ge 0$ ve $b \ge 0$ olsun. $\sqrt{a + b} = \sqrt{a} + \sqrt{b}$ eşitliğinin
 :::
 
 ::: exercise exr:sqr-gap {level=3}
-$n$ bir doğal sayı olsun. $n^2$ ile $(n + 1)^2$ arasında (bu iki sayı hariç) kaç doğal sayı vardır? Bunların hiçbirinin kare sayı olmadığını ispatlayın.
+$n$ bir doğal sayı olsun. $n^2$ ile $(n + 1)^2$ arasında (bu iki sayı hariç) kaç doğal sayı vardır? Bunların hiçbirinin tam kare olmadığını ispatlayın.
 :::
 
 ::: exercise exr:sqr-root-size {level=3}
@@ -125,7 +125,7 @@ $a \ge 0$ ve $b \ge 0$ olsun. $\sqrt{ab} \le \frac{a + b}{2}$ olduğunu ispatlay
 :::
 
 ::: exercise exr:sqr-square-and-cube {level=3}
-64 sayısı hem bir karedir, $8^2$, hem de bir küptür, $4^3$. 64'ten sonra hem kare hem küp olan ilk doğal sayıyı bulun. Hangi sayıların ikisi birden olduğunu asal sayılarla açıklayın.
+64 hem bir tam kare sayıdır ($8^2$) hem de bir tam küp sayıdır ($4^3$). 64'ten sonra hem tam kare hem tam küp olan ilk doğal sayıyı bulun. Hangi sayıların hem tam kare hem tam küp olduğunu asal sayılarla açıklayın.
 :::
 
 ## Konuşalım
@@ -133,4 +133,4 @@ $a \ge 0$ ve $b \ge 0$ olsun. $\sqrt{ab} \le \frac{a + b}{2}$ olduğunu ispatlay
 - Arkadaşınız şöyle diyor: “Her sayının iki karekökü vardır, yani $\sqrt{9}$ hem 3 hem $-3$ olur.” Bu cümlede doğru olan nedir, yanlış olan nedir?
 - Negatif bir sayının küpkökünü alabilirsiniz ama karekökünü alamazsınız. Neden? $y = x^2$ ve $y = x^3$ grafiklerini kullanın.
 - Bir öğrenci $\sqrt{a^2 + b^2} = a + b$ yazıyor. Hatayı gösteren sayılar bulun ve hatayı gösteren kareler çizin.
-- Küçük proje: $\sqrt{1}$ ile $\sqrt{20}$ arasındaki karekökler için bir ondalık basamaklı kendi tablonuzu yapın. Yalnızca çarpma ve sıkıştırma kullanın, kök tuşuna basmayın. Sonra her değeri hesap makinesiyle kontrol edin. Tablonuzdaki hangi kökler kesindir?
+- Küçük proje: $\sqrt{1}$ ile $\sqrt{20}$ arasındaki karekökler için bir ondalık basamaklı kendi tablonuzu yapın. Yalnızca çarpma ve sıkıştırma kullanın, kök tuşuna basmayın. Sonra her değeri hesap makinesiyle kontrol edin. Tablonuzdaki hangi kökler tam değerdir?

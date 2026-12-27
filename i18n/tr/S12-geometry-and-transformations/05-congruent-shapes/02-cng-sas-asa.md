@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 3'te iki kenar ve aralarındaki açı bir üçgen verdi. Bir kenar ve uçlarındaki açılar da öyle. Şimdi bu elemanların bir üçgeni, hareketler dışında tek olarak belirlediğini ispatlayacağız.
+Bölüm 3'te iki kenar ve aralarındaki açı bir üçgen verdi. Bir kenar ve uçlarındaki açılar da öyle. Şimdi bu elemanları aynı olan bütün üçgenlerin birbirine eş olduğunu ispatlayacağız.
 
 ## İki kenar ve aralarındaki açı
 
@@ -38,7 +38,7 @@ Artık $C'$ ve $F$, $DE$ doğrusunun aynı tarafındadır. $EDC'$ açısı $\ang
 Hareketler $A$, $B$, $C$ noktalarını $D$, $E$, $F$ noktalarına götürür. @thm:mov-line gereği her kenarı karşılık gelen kenara götürürler. Yani $ABC \cong DEF$.
 :::
 
-Adım 3, bu kitapta yansımaların hareket sayılmasının nedenidir. Yansıma olmasaydı bir üçgen ve ayna görüntüsü aynı kenarlara ve aynı açılara sahip olurdu ama eş sayılmazdı. Yansımayla ispat iki durumda da işler. Bir üçgenin aydınger kopyası, öbür üçgenin üzerine konmadan önce ters çevrilebilir.
+Adım 3, bu kitapta yansımaların hareket sayılmasının nedenidir. Yansıma olmasaydı bir üçgen ile yansıma altındaki görüntüsü aynı kenarlara ve aynı açılara sahip olurdu ama eş sayılmazdı. Yansımayla ispat iki durumda da işler. Bir üçgenin aydınger kopyası, öbür üçgenin üzerine konmadan önce ters çevrilebilir.
 
 İspat ayrıca iki kenar arasındaki açının nerede kullanıldığını gösterir. Açı $DF$ ışınını belirler, ikinci kenar da bu ışın üzerindeki $F$ noktasını belirler. Eşit açı başka bir köşede olsaydı $DF$ ışınını belirlemezdi ve ispat çökerdi. @sec:cng-sss, KKA'nın aslında bir kural olmadığını gösterir.
 
@@ -49,7 +49,7 @@ Bir dik üçgenin dik açısı, iki kısa kenarı olan dik kenarlarının arası
 :::
 
 ::: proof
-Dik açılar dik kenarların arasındadır ve eşittir. Yani iki üçgen iki kenarda ve aralarındaki açıda uyuşur ve @thm:cng-sas uygulanır.
+Dik açılar dik kenarların arasındadır ve eşittir. Yani iki üçgenin iki kenarı ve aralarındaki açı eşittir ve @thm:cng-sas uygulanır.
 :::
 
 @fig:cng-legs bir kareli zeminde böyle iki üçgeni gösteriyor. Her birinin dik kenarları 3 ve 2'dir, bu yüzden üçgenler farklı yönlere bakıyor olsa da uzun kenarları da eşittir.
@@ -93,7 +93,7 @@ Bir haritacı, bir nehrin bir kıyısında, karşı kıyıdaki $T$ ağacının t
 
 Adım 1. $MAT$ ve $MCD$ üçgenlerini karşılaştırın. $MA$ ve $MC$ kenarlarının ikisi de 40 m'dir.
 
-Adım 2. $A$ ve $C$ noktalarındaki açılar dik açıdır. $M$ noktalarındaki açılar ters açılardır, bu yüzden @thm:apl-vertically-opposite gereği eşittir.
+Adım 2. $A$ ve $C$ noktalarındaki açılar dik açıdır. $M$ noktasındaki açılar ters açılardır, bu yüzden @thm:apl-vertically-opposite gereği eşittir.
 
 Adım 3. @thm:cng-asa gereği $MAT \cong MCD$ olur. Yani $AT = CD = 35$ m. Nehir 35 m genişliğindedir.
 :::

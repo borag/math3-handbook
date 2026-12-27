@@ -39,7 +39,7 @@ $C$'den geçen $l$ doğrusu $AB$'ye paraleldir. $A$'daki $a$ açısı, $C$'deki 
 
 $l$ doğrusu üçgenin bir parçası değildir. İspatın işlemesi için onu çizdik. Bu, @ex:apl-zigzag içindeki $k$ doğrusu gibi bir yardımcı doğrudur. Geometrideki birçok ispat iyi bir yardımcı doğruyla başlar.
 
-İspatın nelerden yararlandığına bakın: bir noktadan geçen paralel, eşit iç ters açılar ve bir doğru üzerindeki açılar. Bunların her biri, Bölüm 1'de ya da S7'de paralel doğruların temel bilgisinden ispatlandı. Demek ki üçgenin iç açıları toplamı bu temel bilgiye dayanır. Bu yüzden hiçbir doğrunun paralel olmadığı bir top üzerinde geçerli değildir.
+İspatın nelerden yararlandığına bakın: bir noktadan geçen paralel, eşit iç ters açılar ve bir doğru üzerindeki açılar. İlk ikisi Bölüm 1'de paralel doğruların temel bilgisinden ispatlandı. Doğru üzerindeki açıları S7'den biliyorsunuz. Demek ki üçgenin iç açıları toplamı bu temel bilgiye dayanır. Bu yüzden hiçbir doğrunun paralel olmadığı bir top üzerinde geçerli değildir.
 
 ## İç açılar toplamından beş sonuç
 
@@ -81,7 +81,7 @@ Eşit üç $x$ açısının toplamı $3x = 180^\circ$ olur, yani $x = 60^\circ$.
 
 S7'deki katlama bir resimdir, ispat değildir. Bölüm 5, bir ikizkenar üçgenin taban açılarının eşit olduğunu eş üçgenlerle ispatlar (@thm:cng-base-angles). Bundan sonra @cor:asum-sixty sonucunun ikinci cümlesi yalnızca ispatlara dayanır.
 
-::: corollary cor:asum-one-perpendicular (Bir noktadan tek dik)
+::: corollary cor:asum-one-perpendicular (Bir noktadan tek dikme)
 $l$ bir doğru ve $P$, $l$ üzerinde olmayan bir nokta olsun. O zaman $P$'den geçen ve $l$'ye dik olan yalnızca bir doğru vardır.
 :::
 

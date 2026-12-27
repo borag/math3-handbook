@@ -10,7 +10,7 @@ Pisagor bağıntısı şunu söyler: bir üçgenin $C$ köşesinde dik açı var
 
 ## On iki düğümlü ip
 
-Bölüm 3'ün girişinde iki bahçıvan iplerle kenarları 3 m, 4 m ve 5 m olan bir üçgen yapmıştı. Yapı ustaları da aynı fikri kullanır. Aralarında eşit uzaklıklar olan 12 düğümlü bir ip halkasını üç kazığın çevresinde gerer ve kenarlara 3, 4 ve 5 parça düşürür. @fig:pyth-rope bunu gösteriyor. 3 ve 4 parçalık kenarlar arasındaki köşe bir dik açıdır. Neden?
+Bölüm 3'ün girişinde iki bahçıvan iplerle kenarları 3 m, 4 m ve 5 m olan bir üçgen yapmıştı. Yapı ustaları da aynı fikri kullanır. Aralarında eşit uzaklıklar olan 12 düğümlü bir ip halkasını üç kazığın çevresinde gerer ve kenarlara 3, 4 ve 5 parça düşürür. @fig:pyth-rope bunu gösteriyor. 3 ve 4 parçalık kenarlar arasındaki açı bir dik açıdır. Neden?
 
 ::: figure fig:pyth-rope {fig=s12-pyth-rope width=0.45}
 Aralarında eşit uzaklıklar olan 12 düğümlü bir ip halkası, kenarlarına 3, 4 ve 5 parça düşecek biçimde gerilip üçgen yapılmış. 3 ve 4 parçalık kenarlar arasındaki açı bir dik açıdır.

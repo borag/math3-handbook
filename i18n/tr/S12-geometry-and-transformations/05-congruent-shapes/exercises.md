@@ -62,7 +62,7 @@ $AB$ ve $CD$ doğru parçaları $M$ noktasında kesişiyor ve $M$ her birinin or
 :::
 
 ::: exercise exr:cng-kite-angles {level=2}
-$ABCD$ deltoidinde $AB = AD$ ve $CB = CD$ olsun. $\angle B = \angle D$ olduğunu ve $AC$ köşegeninin $A$ ve $C$ köşelerindeki açıları ikiye böldüğünü ispatlayın.
+$ABCD$ deltoidinde $AB = AD$ ve $CB = CD$ olsun. $\angle B = \angle D$ olduğunu ve $AC$ köşegeninin $A$ ve $C$ köşelerindeki açıları iki eş açıya ayırdığını ispatlayın.
 :::
 
 ::: exercise exr:cng-equilateral {level=2}
@@ -70,7 +70,7 @@ Bir eşkenar üçgenin her açısının $60^\circ$ olduğunu ispatlayın. Bölü
 :::
 
 ::: exercise exr:cng-median {level=2}
-$ABC$ üçgeninde $AB = AC$ olsun ve $M$, $BC$'nin orta noktası olsun. $AM$ doğrusunun $BC$'ye dik olduğunu ve $A$ köşesindeki açıyı ikiye böldüğünü ispatlayın.
+$ABC$ üçgeninde $AB = AC$ olsun ve $M$, $BC$'nin orta noktası olsun. $AM$ doğrusunun $BC$'ye dik olduğunu ve $A$ köşesindeki açıyı iki eş açıya ayırdığını ispatlayın.
 :::
 
 ::: exercise exr:cng-copy-triangle {level=2}
@@ -98,12 +98,12 @@ $P$ noktası $O$ köşesindeki açının açıortayı üzerindedir. $P$'den iki 
 :::
 
 ::: exercise exr:cng-square-test {level=3}
-$ABCD$ dörtgeninin köşegenleri eşittir, birbirini ikiye böler ve dik açıyla kesişir. $ABCD$'nin bir kare olduğunu ispatlayın.
+$ABCD$ dörtgeninin köşegenleri eşittir, birbirini ortalar ve dik kesişir. $ABCD$'nin bir kare olduğunu ispatlayın.
 :::
 
 ## Konuşalım
 
 - Arkadaşınız şöyle diyor: “KKA bir eşlik kuralı değildir, bu yüzden iki kenar ve bir açı eşliği asla ispatlamaz.” Bu doğru mu? KAK üzerine ve @exr:cng-right-leg üzerine konuşun.
 - KKK kuralının ispatı neden ikizkenar üçgenden önce değil de sonra geliyor? Önce gelebilir mi?
-- Öklid, KAK kuralını bir üçgeni diğerinin üzerine koyarak ispatladı. Hilbert onu temel bir bilgi olarak aldı. Hangi yolu tercih edersiniz ve neden?
+- Öklid, KAK kuralını bir üçgeni diğerinin üzerine koyarak ispatladı. Hilbert onu temel bilgi olarak aldı. Hangi yolu tercih edersiniz ve neden?
 - Küçük proje: pipetlerle ve iple ya da karton şeritlerle ve kelebek raptiyelerle çerçeveler yapın. Bir üçgen, bir kare ve bir beşgen yapın. Hangi çerçeveler üzerine bastığınızda biçimini korur? Kareye ve beşgene, biçimlerini koruyana kadar düz destekler ekleyin. Her birinin kaç desteğe ihtiyacı var? KKK kuralıyla açıklayın ve çerçevelerinizi sınıfa gösterin.

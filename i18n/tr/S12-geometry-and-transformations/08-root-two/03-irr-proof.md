@@ -20,10 +20,10 @@ $$
 ve bu sayı tektir. Şimdi $p^2$ çift olsun. $p$ tek olsaydı, ilk kısmın gösterdiği gibi $p^2$ de tek olurdu. Bu yüzden $p$ tek değildir, $p$ çifttir.
 :::
 
-@fig:irr-odd-square ilk kısmı noktalarla gösteriyor. Her satırında $2k + 1$ nokta olan $2k + 1$ satırlık bir kare, $k$'ye $k$ noktalık dört bloktan, $k$ noktalık dört şeritten ve ortadaki bir noktadan oluşur. Ortadaki nokta olmazsa noktalar çiftler oluşturur.
+@fig:irr-odd-square ilk kısmı noktalarla gösteriyor. Her satırında $2k + 1$ nokta olan $2k + 1$ satırlık bir kare, $k \times k$ noktalık dört bloktan, $k$ noktalık dört şeritten ve ortadaki bir noktadan oluşur. Ortadaki nokta olmazsa noktalar çiftler oluşturur.
 
 ::: figure fig:irr-odd-square {fig=s12-irr-odd-square width=0.4}
-$k = 3$ için 7'ye 7 noktalık bir kare. 3'e 3 noktalık dört blok, 3 noktalık dört şerit ve ortada bir nokta. Yani $7^2 = 4 \cdot 9 + 4 \cdot 3 + 1$ tek sayıdır.
+$k = 3$ için $7 \times 7$ noktalık bir kare. $3 \times 3$ noktalık dört blok, 3 noktalık dört şerit ve ortada bir nokta. Yani $7^2 = 4 \cdot 9 + 4 \cdot 3 + 1$ tek sayıdır.
 :::
 
 ## Olmayana ergi yoluyla ispat
@@ -60,7 +60,7 @@ Resimlerle de bir ispat vardır. $p > q \ge 1$ doğal sayıları için $p^2 = 2q
 Kenarı $p$ olan bir kare ve karşılıklı köşelerinde kenarı $q$ olan iki kare. Bunlar kenarı $2q - p$ olan bir karede çakışır ve kenarı $p - q$ olan iki köşe karesini açıkta bırakır.
 :::
 
-Kenarı $q$ olan iki karenin toplam alanı $2q^2 = p^2$'dir, yani büyük karenin alanıdır. Bu yüzden iki kez kapladıkları alan olan ortadaki kare, kaplamadıkları alan olan iki köşe karesine eşittir:
+Kenarı $q$ olan iki karenin toplam alanı $2q^2 = p^2$'dir, yani büyük karenin alanıdır. Bu yüzden iki kez kapladıkları alan, yani ortadaki karenin alanı, kaplamadıkları alana, yani iki köşe karesinin toplam alanına eşittir:
 $$
 (2q - p)^2 = 2(p - q)^2 .
 $$

@@ -19,7 +19,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cone-slant
-1. $l = \sqrt{5^2 + 12^2} = \sqrt{169} = 13$ cm. Eğri yan yüzün alanı $\pi \times 5 \times 13 = 65\pi \approx 204.2\ \text{cm}^2$'dir.
+1. $l = \sqrt{5^2 + 12^2} = \sqrt{169} = 13$ cm. Yanal alan $\pi \times 5 \times 13 = 65\pi \approx 204.2\ \text{cm}^2$'dir.
 2. Açı $\frac{r}{l} \times 360^\circ$'dir, bu yüzden $\frac{r}{10} \times 360 = 144$. Buradan $\frac{r}{10} = 0.4$ ve $r = 4$ cm bulunur.
 3. $S = \pi \times 4^2 + \pi \times 4 \times 9 = 16\pi + 36\pi = 52\pi\ \text{cm}^2$.
 :::
@@ -116,9 +116,9 @@ Kutunun yarıçapı $r$, yüksekliği $3 \times 2r = 6r$'dir. Hacmi $\pi r^2 \ti
 :::
 
 ::: hint exr:cone-ratio
-Her hacmi bir sayı çarpı $\pi r^3$ olarak yazın. İkinci kısım için silindirin eğri yan yüzünü bir dikdörtgen olarak açın.
+Her hacmi bir sayı çarpı $\pi r^3$ olarak yazın. İkinci madde için silindirin yanal yüzeyini bir dikdörtgen olarak açın.
 :::
 
 ::: solution exr:cone-ratio
-Koninin hacmi $\frac{1}{3}\pi r^2 \times 2r = \frac{2}{3}\pi r^3$'tür. Kürenin hacmi $\frac{4}{3}\pi r^3$, silindirin hacmi $\pi r^2 \times 2r = 2\pi r^3 = \frac{6}{3}\pi r^3$'tür. Bu yüzden oran $2 : 4 : 6 = 1 : 2 : 3$'tür. Silindirin eğri yan yüzü, kenarları $2\pi r$ ve $2r$ olan bir dikdörtgen olarak açılır ve alanı $4\pi r^2$'dir. Bu, kürenin yüzey alanıdır.
+Koninin hacmi $\frac{1}{3}\pi r^2 \times 2r = \frac{2}{3}\pi r^3$'tür. Kürenin hacmi $\frac{4}{3}\pi r^3$, silindirin hacmi $\pi r^2 \times 2r = 2\pi r^3 = \frac{6}{3}\pi r^3$'tür. Bu yüzden oran $2 : 4 : 6 = 1 : 2 : 3$'tür. Silindirin yanal yüzeyi, kenarları $2\pi r$ ve $2r$ olan bir dikdörtgen olarak açılır ve alanı $4\pi r^2$'dir. Bu, kürenin yüzey alanıdır.
 :::

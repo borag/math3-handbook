@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Çok az sayının karekökü bir doğal sayıdır. Bunlar kare sayılardır: $\sqrt{49} = 7$ ama $\sqrt{40}$ ve $\sqrt{50}$ doğal sayı değildir. Böyle bir kök için önce onun arasında bulunduğu iki doğal sayıyı buluruz. Bunun için köklerin sıralanışı hakkında bir kurala ihtiyacımız var.
+Çok az sayının karekökü bir doğal sayıdır. Bunlar tam kare sayılardır: $\sqrt{49} = 7$ ama $\sqrt{40}$ ve $\sqrt{50}$ doğal sayı değildir. Böyle bir kök için önce onun arasında bulunduğu iki doğal sayıyı buluruz. Bunun için köklerin sıralanışı hakkında bir kurala ihtiyacımız var.
 
 ::: proposition prop:sqr-root-order (Kökler sıralamayı korur)
 $0 \le a < b$ olsun. O zaman $\sqrt{a} < \sqrt{b}$ olur.
@@ -18,7 +18,7 @@ $\sqrt{a}$ ve $\sqrt{b}$ kökleri 0 ya da pozitiftir. $\sqrt{b} \le \sqrt{a}$ ol
 
 ## 40'ın karekökü
 
-36 ve 49 kare sayılardır ve $36 < 40 < 49$ olur. @prop:sqr-root-order ile
+36 ve 49 tam kare sayılardır ve $36 < 40 < 49$ olur. @prop:sqr-root-order ile
 $$
 \sqrt{36} < \sqrt{40} < \sqrt{49}, \qquad \text{yani} \qquad 6 < \sqrt{40} < 7.
 $$
@@ -32,7 +32,7 @@ Demek ki bölümün başındaki ikinci bahçenin kenarı 6 m ile 7 m arasındad�
 
 ::: algorithm alg:sqr-between (Bir kökün iki yanındaki doğal sayıları bulma)
 $a \ge 0$ bir sayı olsun.
-1. $0, 1, 4, 9, 16$ gibi kare sayılar boyunca yukarı çıkın ve $a$'dan büyük olmayan son kare sayı $n^2$'de durun.
+1. $0, 1, 4, 9, 16$ gibi tam kare sayılar boyunca yukarı çıkın ve $a$'dan büyük olmayan son tam kare sayı $n^2$'de durun.
 2. O zaman $n^2 \le a < (n + 1)^2$ olur, yani $n \le \sqrt{a} < n + 1$.
 3. $n^2 = a$ ise $\sqrt{a} = n$ bir doğal sayıdır.
 :::
@@ -56,14 +56,14 @@ $$
 @fig:sqr-squeeze iki adımı gösteriyor. Her adım aralığı 10 eşit parçaya böler ve bir parçayı tutar. $k$ adımdan sonra $\sqrt{40}$ değerini $k$ ondalık basamağa kadar bilirsiniz.
 
 ::: figure fig:sqr-squeeze {fig=s12-sqr-squeeze width=0.9}
-40'ın karekökü üstteki doğruda 6.3 ile 6.4 arasındadır. Alttaki doğru bu parçayı on kat büyütür ve kök 6.32 ile 6.33 arasındadır.
+40'ın karekökü üstteki doğruda 6.3 ile 6.4 arasındadır. Alttaki doğruda bu parçanın uzunluğu on katına çıkar ve kök 6.32 ile 6.33 arasındadır.
 :::
 
 $\sqrt{40}$ için sıkıştırma hiç bitmez ve ondalık rakamlar sonsuza kadar sürer. Nedeni, $\sqrt{40}$ sayısının bir kesir olmamasıdır. Böyle bir bilginin nasıl ispatlanacağını Bölüm 8 gösterir. $\sqrt{40} \approx 6.32$ yazarız. Burada $\approx$ işareti “yaklaşık eşittir” anlamına gelir.
 
 ## Hesap makinesi
 
-Hesap makinesinde karekök için bir düğme vardır. 40 için $6.32455532$ gösterir. Bu sayı $\sqrt{40}$'ın kendisi değil, 8 ondalık basamağa yuvarlanmış $\sqrt{40}$'tır. Sonucu kontrol edebilirsiniz: $6.32455532^2$, 40'tan biraz azdır, 40'ın kendisi değildir. Hesap makinesini kullanmadan önce kökü doğal sayılarla tahmin edin. O zaman bir yazım hatasını hemen görebilirsiniz.
+Hesap makinesinde karekök için bir düğme vardır. 40 için $6.32455532$ gösterir. Bu sayı $\sqrt{40}$'ın kendisi değil, 8 ondalık basamağa yuvarlanmış $\sqrt{40}$'tır. Sonucu kontrol edebilirsiniz: $6.32455532^2$, 40'tan biraz azdır, 40'ın kendisi değildir. Hesap makinesini kullanmadan önce kökü doğal sayılarla tahmin edin. O zaman yanlış tuşa bastığınızı hemen görebilirsiniz.
 
 ::: example ex:sqr-field (Kare bir tarlanın kenarı)
 Kare biçimindeki bir tarlanın alanı $2000\ \text{m}^2$'dir. Bir kenarı kaç metredir? $44^2 = 1936$ ve $45^2 = 2025$ olduğu için kenar 44 m ile 45 m arasındadır. 2000, 2025'e daha yakın olduğu için kenar 45 m'ye daha yakındır. Hesap makinesi $\sqrt{2000} \approx 44.72$ verir, yani kenar yaklaşık $44.7$ m'dir.

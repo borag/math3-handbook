@@ -37,7 +37,7 @@ Böylece $AB_1C_1$ ile $DEF$ için $AB_1 = DE$ olur ve bu kenarların uçlarınd
 
 Bölüm 2'deki üçgenin iç açıları toplamı neden iki açının yeterli olduğunu açıklar. Bir üçgenin iki açısı başka bir üçgenin iki açısına eşitse, @cor:asum-third-angle gereğince üçüncü açılar da eşittir. Bu yüzden AA kuralı şunu söyler: üç açısı aynı olan üçgenler benzerdir. İki dik üçgen için bir çift daha eşit açı yeterlidir.
 
-Bunu @sec:simf-similar ile karşılaştırın. Dörtgenlerde eşit açılar benzer şekiller vermiyordu. Üçgenlerde veriyor. Kare nasıl dikdörtgene dönüşebiliyorsa, bir üçgen açılarını koruyarak biçimini öyle değiştiremez.
+Bunu @sec:simf-similar ile karşılaştırın. Dörtgenlerde eşit açılar benzer şekiller vermiyordu. Üçgenlerde veriyor. Bir kare, açıları değişmeden dikdörtgene dönüşebilir. Bir üçgen ise açıları değişmeden biçimini değiştiremez.
 
 ## Gölgelerden yükseklikler
 

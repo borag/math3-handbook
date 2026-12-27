@@ -20,13 +20,13 @@ Hipotenüs her zaman üstteki kenar ya da eğik kenar değildir. Dik açıya de�
 
 ## Kareli kâğıtta kareler
 
-Kareli kâğıda, köşeleri hücrelerin köşelerine gelecek biçimde, dik kenarları 4 ve 3 olan bir dik üçgen çizin. Sonra @fig:pyth-grid içindeki gibi her kenarın üzerine, üçgenin dışına doğru bir kare çizin.
+Kareli kâğıda, köşeleri birim karelerin köşelerine gelecek biçimde, dik kenarları 4 ve 3 olan bir dik üçgen çizin. Sonra @fig:pyth-grid içindeki gibi her kenarın üzerine, üçgenin dışına doğru bir kare çizin.
 
 ::: figure fig:pyth-grid {fig=s12-pyth-grid width=0.6}
-Dik kenarları 4 ve 3 olan bir dik üçgen ve her kenarı üzerinde bir kare. Dik kenarlar üzerindeki karelerde 16 ve 9 hücre vardır. Hipotenüs üzerindeki kare eğiktir. Çevresindeki kenarı 7 olan kesikli kare, onun alanını verir: 25.
+Dik kenarları 4 ve 3 olan bir dik üçgen ve her kenarı üzerinde bir kare. Dik kenarlar üzerindeki karelerde 16 ve 9 birim kare vardır. Hipotenüs üzerindeki kare eğiktir. Çevresindeki kenarı 7 olan kesikli kare, onun alanını verir: 25.
 :::
 
-Dik kenarlar üzerindeki kareleri saymak kolaydır: içlerinde $4^2 = 16$ ve $3^2 = 9$ hücre vardır. Hipotenüs üzerindeki kare eğiktir ve hücrelerinin çoğu kesiktir. Alanını bulmak için çevresine kenarı 7 olan kesikli kareyi çizin. Kesikli karenin alanı $7^2 = 49$'dur. Bu karenin içinde, eğik karenin dışında dik kenarları 3 ve 4 olan dört dik üçgen vardır. Her birinin alanı $\frac{1}{2} \cdot 3 \cdot 4 = 6$'dır. Böylece eğik karenin alanı şudur:
+Dik kenarlar üzerindeki kareleri saymak kolaydır: içlerinde $4^2 = 16$ ve $3^2 = 9$ birim kare vardır. Hipotenüs üzerindeki kare eğiktir ve içindeki birim karelerin çoğu kesiktir. Alanını bulmak için çevresine kenarı 7 olan kesikli kareyi çizin. Kesikli karenin alanı $7^2 = 49$'dur. Bu karenin içinde, eğik karenin dışında dik kenarları 3 ve 4 olan dört dik üçgen vardır. Her birinin alanı $\frac{1}{2} \cdot 3 \cdot 4 = 6$'dır. Böylece eğik karenin alanı şudur:
 $$
 49 - 4 \cdot 6 = 25 .
 $$
@@ -54,7 +54,7 @@ Her satır aynı örüntüyü verir. Ama üç satır bir ispat değildir. Bölü
 
 ## Dik açısı olmayan bir üçgen
 
-Örüntü her üçgen için doğru mu? @fig:pyth-not-right dik açısı olmayan iki üçgeni ve kenarları üzerindeki kareleri gösteriyor. Karelerin köşeleri hücrelerin köşelerindedir, bu yüzden alanları @fig:pyth-grid içindeki gibi bulunabilir.
+Örüntü her üçgen için doğru mu? @fig:pyth-not-right dik açısı olmayan iki üçgeni ve kenarları üzerindeki kareleri gösteriyor. Karelerin köşeleri birim karelerin köşelerindedir, bu yüzden alanları @fig:pyth-grid içindeki gibi bulunabilir.
 
 ::: figure fig:pyth-not-right {fig=s12-pyth-not-right width=0.95}
 (a) $C$ köşesindeki açı dardır. $C$ köşesinde birleşen kenarlar üzerindeki karelerin alanları 10 ve 16'dır, üçüncü kenar üzerindeki karenin alanı 18'dir. (b) $C$ köşesindeki açı geniştir. Alanlar 5, 16 ve 29'dur.

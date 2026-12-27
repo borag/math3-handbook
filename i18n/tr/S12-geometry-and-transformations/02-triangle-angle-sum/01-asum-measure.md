@@ -1,5 +1,5 @@
 ---
-title: Ölç, yırt ve kuşkulan
+title: Ölçün, yırtın, kuşku duyun
 source: content/S12-geometry-and-transformations/02-triangle-angle-sum/01-asum-measure.md
 source_hash: "78d410ec"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -21,29 +21,29 @@ Birincisi, ölçtünüz. Canan, Eren ve Kim üç üçgenin açılarını ölçt�
 ::: example ex:asum-measure-error (Hiçbir şey söylemeyen bir ölçüm)
 Eren bir üçgen çizer ve $47^\circ$, $71^\circ$ ve $63^\circ$ ölçer. Toplam $181^\circ$ olur. Üçgeninin açılarının toplamının $181^\circ$ olduğunu söyleyebilir mi?
 
-Hayır. Her okuma, iki yönde de bir dereceye kadar şaşabilir. Bu yüzden gerçek toplam $178^\circ$ ile $184^\circ$ arasında bir yerdedir. Ölçümü $180^\circ$ ile de uyuşur, $181^\circ$ ile de. Bir ölçüm, birbirine bu kadar yakın iki sayı arasında hiçbir zaman karar veremez.
+Hayır. Her okuma, iki yönde de bir dereceye kadar şaşabilir. Bu yüzden gerçek toplam $178^\circ$ ile $184^\circ$ arasında bir yerdedir. Ölçümü $180^\circ$'ye de uyar, $181^\circ$'ye de. Bir ölçüm, birbirine bu kadar yakın iki sayı arasında hiçbir zaman karar veremez.
 :::
 
 ## Üç dik açılı bir üçgen
 
-Bir resim ispat mıdır? Buna kuşkuyla bakmak için bir neden var. Dünya'nın yüzeyi bir topa çok benzer. Bir top üzerinde iki nokta arasındaki en kısa yol, ekvator ya da bir boylam doğrusu gibi bir büyük çember boyunca gider. Bu büyük çemberler topun doğrularıdır.
+Bir resim ispat mıdır? Buna kuşkuyla bakmak için bir neden var. Dünya'nın yüzeyi bir topa çok benzer. Bir top üzerinde iki nokta arasındaki en kısa yol, ekvator ya da bir meridyen gibi bir büyük çember boyunca gider. Bu büyük çemberler topun doğrularıdır.
 
-Bir uçak Kuzey Kutbu'ndaki $N$ noktasından yola çıkar ve @fig:asum-ball içindeki gibi bir boylam doğrusu boyunca güneye uçarak ekvator üzerindeki $A$ noktasına gelir. Orada dik açıyla döner ve ekvator boyunca, Dünya'nın çevresinin dörtte biri kadar doğuya uçarak $B$'ye gelir. $B$'de yine dik açıyla döner ve kuzeye uçarak $N$'ye geri döner. Bu yol, üç düz kenarı olan bir üçgendir. $A$ ve $B$ köşelerindeki açıları dik açıdır. İki boylam doğrusu $N$'de çeyrek dönüşle kesişir, bu yüzden $N$'deki açı da $90^\circ$'dir.
+Bir uçak Kuzey Kutbu'ndaki $K$ noktasından yola çıkar ve @fig:asum-ball içindeki gibi bir meridyen boyunca güneye uçarak ekvator üzerindeki $A$ noktasına gelir. Orada dik açıyla döner ve ekvator boyunca, Dünya'nın çevresinin dörtte biri kadar doğuya uçarak $B$'ye gelir. $B$'de yine dik açıyla döner ve kuzeye uçarak $K$'ye geri döner. Bu yol, üç düz kenarı olan bir üçgendir. $A$ ve $B$ köşelerindeki açıları dik açıdır. İki meridyen $K$'de dik açıyla kesişir, bu yüzden $K$'deki açı da $90^\circ$'dir.
 
 ::: figure fig:asum-ball {fig=s12-asum-ball width=0.45}
-Bir top üzerinde bir üçgen. Kenarları iki boylam doğrusu ve ekvatorun dörtte biridir. Üç açısı da dik açıdır, bu yüzden açılarının toplamı $270^\circ$'dir.
+Bir top üzerinde bir üçgen. Kenarları iki meridyen ve ekvatorun dörtte biridir. Üç açısı da dik açıdır, bu yüzden açılarının toplamı $270^\circ$'dir.
 :::
 
 Bu üçgenin açılarının toplamı $3 \times 90^\circ = 270^\circ$ eder. Bir futbol sahasına çizilen üçgen gibi topun üzerindeki küçük bir üçgenin açı toplamı ise $180^\circ$'den yalnızca biraz fazladır. Sahadaki hiçbir ölçüm farkı göremez. Demek ki $180^\circ$'lik açı toplamı her yüzey için geçerli bir bilgi değildir. Bu, düzlem için geçerli bir bilgidir ve ispatı, düzlemde doğru olan ama bir top üzerinde yanlış olan bir bilgiyi kullanmalıdır.
 
-Bölüm 1 böyle bir bilgi verdi. Bir top üzerinde her iki büyük çember kesişir, bu yüzden hiçbir iki doğru paralel değildir. Düzlemde, bir noktadan bir doğruya tam olarak bir paralel çizilir (@thm:apl-one-parallel) ve paralel doğrular eşit iç ters açılar oluşturur (@thm:apl-alternate). Sonraki kısımdaki ispat bu iki bilgiyi kullanır.
+Bölüm 1 böyle bir bilgi verdi. Bir top üzerinde herhangi iki büyük çember kesişir, bu yüzden paralel doğru yoktur. Düzlemde, bir noktadan bir doğruya tam olarak bir paralel çizilir (@thm:apl-one-parallel) ve paralel doğrular eşit iç ters açılar oluşturur (@thm:apl-alternate). Sonraki kısımdaki ispat bu iki bilgiyi kullanır.
 
 ## S7'deki gerekçenin kabul ettiği şeyler
 
 S7'deki üçüncü yol bir deneme değil, bir gerekçeydi. Ama üç bilgiyi ispatsız kabul etmişti.
 
 1. $C$'den geçen ve $AB$'ye paralel bir doğru vardır.
-2. Paralel doğrular üzerindeki bir Z'nin köşelerindeki iki açı eşittir. S7'de bunu kâğıttan bir Z'yi yarım dönüş çevirdiğinizde görmüştünüz.
+2. Paralel doğrular üzerindeki bir Z'nin köşelerindeki iki açı eşittir. S7'de bunu kâğıttan bir Z'yi yarım tur döndürdüğünüzde görmüştünüz.
 3. $C$'de üç açı yan yana durur ve bir doğru açıyı doldurur.
 
 Bölüm 1, birinci bilgiyi @thm:apl-one-parallel olarak, ikinci bilgiyi @thm:apl-alternate olarak ispatladı. İkisi de paralel doğruların temel bilgisinden çıkar. Üçüncü bilgi, noktaların konumlarıyla ilgili bir bilgidir ve biz onu şekilden okuruz. Bu kitapta konumla ilgili böyle bilgileri, şekil gösterdiği sürece kabul ederiz. S16 Öklid Geometrisi bunları aksiyomlardan ispatlar.

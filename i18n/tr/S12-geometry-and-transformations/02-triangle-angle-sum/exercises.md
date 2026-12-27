@@ -68,7 +68,7 @@ $ABCDE$ düzgün beşgeninde $AC$ köşegenini çizin. $ABC$ üçgeninin açıla
 :::
 
 ::: exercise exr:asum-bisectors {level=3}
-$ABC$ üçgeninde $B$ ve $C$ açılarını iki eşit parçaya bölen doğrular $I$ noktasında kesişiyor. $\angle BIC = 90^\circ + \tfrac{1}{2}\angle A$ olduğunu ispatlayın.
+$ABC$ üçgeninde $B$ ve $C$ açılarını iki eş açıya ayıran doğrular $I$ noktasında kesişiyor. $\angle BIC = 90^\circ + \tfrac{1}{2}\angle A$ olduğunu ispatlayın.
 :::
 
 ::: exercise exr:asum-half-circle {level=3}
@@ -76,7 +76,7 @@ $ABC$ üçgeninde $AB$ kenarı üzerindeki $M$ noktası için $MA = MB = MC$ ols
 :::
 
 ::: exercise exr:asum-any-quadrilateral {level=3}
-Bir dışbükey dörtgenin dört kopyasını kartondan kesin. Bu dört kopyayı, her birinin dört köşesinden biri aynı noktada olacak biçimde, boşluk ve çakışma olmadan bir noktanın çevresine neden yerleştirebileceğinizi açıklayın.
+Bir dışbükey dörtgenin dört kopyasını kartondan kesin. Bu dört kopyayı bir noktanın çevresine, her kopya farklı bir köşesiyle bu noktaya değecek biçimde, boşluk ve çakışma olmadan neden yerleştirebileceğinizi açıklayın.
 :::
 
 ## Konuşalım

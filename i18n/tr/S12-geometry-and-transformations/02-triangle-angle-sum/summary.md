@@ -14,4 +14,4 @@ reviewed_by: ""
 - Beş köşeli bir yıldızın uçlarındaki açıların toplamı $180^\circ$'dir.
 - $n$ kenarlı bir dışbükey çokgenin iç açılarının toplamı $(n - 2) \times 180^\circ$'dir. $n$ kenarlı bir düzgün çokgenin her açısı $(n - 2) \times 180^\circ \div n$'dir.
 - Bir dışbükey çokgenin her köşesinden bir dış açı alınırsa bunların toplamı $360^\circ$ eder. Bu, çokgenin çevresinde yürürken yapılan bir tam dönüştür.
-- Yalnızca eşkenar üçgen, kare ve düzgün altıgen, tek bir düzgün çokgenin kopyalarıyla bir zemini kaplar.
+- Tek bir düzgün çokgenin kopyalarıyla bir zemini yalnızca eşkenar üçgen, kare ya da düzgün altıgen kullanarak kaplayabilirsiniz.

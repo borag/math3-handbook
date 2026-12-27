@@ -10,10 +10,10 @@ reviewed_by: ""
 
 ## Bir kâğıt destesi
 
-Birbirinin aynısı 16 kâğıttan oluşan bir deste alın ve onu düzgünce üst üste koyun: @fig:cyl-paper (a) içindeki gibi bir kutu elde edersiniz. Şimdi desteyi bir yandan itin, böylece her kâğıt altındaki kâğıdın üzerinde biraz kayar. Her kâğıt aynı adım kadar kayarsa deste, (b) içindeki gibi eğik bir prizma olur. Kâğıtlar farklı adımlarla kayarsa destenin kenarları, (c) içindeki gibi eğrilir.
+Birbirinin aynısı 16 kâğıttan oluşan bir deste alın ve onu düzgünce üst üste koyun: @fig:cyl-paper (a) içindeki gibi bir kutu elde edersiniz. Şimdi desteyi bir yandan itin, böylece her kâğıt altındaki kâğıdın üzerinde biraz kayar. Her kâğıt aynı adım kadar kayarsa deste, (b) içindeki gibi eğik bir prizma olur. Kâğıtlar farklı adımlarla kayarsa destenin yan yüzleri, (c) içindeki gibi eğrilir.
 
 ::: figure fig:cyl-paper {fig=s12-cyl-paper width=0.9}
-Aynı 16 kâğıttan oluşan, yükseklikleri aynı üç deste. (a) Düz bir deste bir kutudur. (b) Her kâğıt sağa doğru aynı adım kadar itilir ve deste eğik bir prizma olur. (c) Kâğıtlar farklı adımlarla itilir ve kenarlar eğrilir.
+Aynı 16 kâğıttan oluşan, yükseklikleri aynı üç deste. (a) Düz bir deste bir kutudur. (b) Her kâğıt sağa doğru aynı adım kadar itilir ve deste eğik bir prizma olur. (c) Kâğıtlar farklı adımlarla itilir ve yan yüzler eğrilir.
 :::
 
 Üç destenin hacmi aynıdır. Hepsi aynı kâğıtlardan yapılmıştır ve bir itme bir kâğıdın hacmini değiştirmez. Yükseklikleri de aynıdır ve her kâğıt, kendi yüksekliğinde aynı alana sahip ince bir kesittir.
@@ -22,11 +22,11 @@ Aynı 16 kâğıttan oluşan, yükseklikleri aynı üç deste. (a) Düz bir dest
 
 ## Cavalieri ilkesi
 
-::: proposition prop:cyl-cavalieri (Cavalieri ilkesi, temel bir olgu)
+::: proposition prop:cyl-cavalieri (Cavalieri ilkesi, temel bilgi)
 İki cisim iki paralel düzlem arasında bulunsun. Bu iki düzleme paralel her düzlemin iki cismi alanları eşit kesitlerde kestiğini varsayalım. O zaman iki cismin hacimleri eşittir.
 :::
 
-**Cavalieri ilkesi** bu kitapta ispatsız verilen temel bir olgudur. Kâğıt destesi onu inandırıcı kılar. Bir ispat için eğri yüzlü cisimlerde hacmin dikkatli bir tanımı gerekir ve bu ispat, integralleri içeren sonraki kitaplarda yer alır.
+**Cavalieri ilkesi** bu kitapta ispatsız verilen bir temel bilgidir. Kâğıt destesi onu inandırıcı kılar. Bir ispat için eğri yüzlü cisimlerde hacmin dikkatli bir tanımı gerekir ve bu ispat, integralleri içeren sonraki kitaplarda yer alır.
 
 @fig:cyl-cavalieri ilkeyi nasıl kullandığımızı gösteriyor. İki cismi aynı zemine, zemin alt düzlem olacak şekilde dikin ve zemine paralel her düzlemin kesitlerini karşılaştırın. İki cismin şekilleri farklı olabilir. Yalnızca her yükseklikteki kesitlerin alanları aynı olmalıdır.
 
@@ -49,21 +49,21 @@ Eğik prizmayı bir ucu üzerinde, bir zemine dikin. Yanına, aynı tabana ve ay
 Yani “taban çarpı yükseklik” kuralı, dik ya da eğik her prizma için geçerlidir. Şimdi başlangıçtaki soruyu cevaplayabiliriz. @fig:cyl-opening içindeki iki madenî para yığınının yüksekliği aynıdır ve her yükseklikte ikisinde de aynı büyüklükte birer madenî para vardır. Bu yüzden metal hacimleri aynıdır, beklediğimiz gibi.
 
 ::: example ex:cyl-leaning-block (Eğik duran bir blok)
-Bir tahta blok eğik bir prizmadır. Her ucu 4 cm × 3 cm bir dikdörtgendir ve eğik yan ayrıtları 10 cm uzunluğundadır. Blok eğik durur, bu yüzden üst uç alt ucun yalnızca 8 cm üstündedir. Taban alanı $B = 4 \times 3 = 12\ \text{cm}^2$ ve yükseklik $h = 8$ cm'dir, bu yüzden $V = 12 \times 8 = 96\ \text{cm}^3$ olur.
+Bir tahta blok eğik bir prizmadır. Her ucu 4 cm × 3 cm boyutlarında bir dikdörtgendir ve eğik yan ayrıtları 10 cm uzunluğundadır. Blok eğik durur, bu yüzden üst uç alt ucun yalnızca 8 cm üstündedir. Taban alanı $B = 4 \times 3 = 12\ \text{cm}^2$ ve yükseklik $h = 8$ cm'dir, bu yüzden $V = 12 \times 8 = 96\ \text{cm}^3$ olur.
 :::
 
 ::: pitfall pit:cyl-slant-length (Eğik ayrıt yükseklik değildir)
 @ex:cyl-leaning-block içinde Eren, $12 \times 10 = 120\ \text{cm}^3$ hesaplar. Eğik bir ayrıtın uzunluğunu yükseklik olarak kullanır. Oysa blok, her biri $12\ \text{cm}^2$ olan ince dikdörtgenlerden oluşan itilmiş bir destedir ve deste yalnızca 8 cm yüksekliğindedir. Hacim $96\ \text{cm}^3$'tür.
 :::
 
-İlke, her yükseklikte eşit alan ister. Eşit tabanlar ve eşit yükseklikler yetmez.
+İlke, her yükseklikte eşit alan ister. Eş tabanlar ve eşit yükseklikler yetmez.
 
-::: pitfall pit:cyl-only-base (Eşit tabanlar yetmez)
+::: pitfall pit:cyl-only-base (Eş tabanlar yetmez)
 Kare tabanlı bir piramit ile bir kutunun tabanı aynı karedir ve yükseklikleri aynıdır. Zemindeki kesitlerinin alanları eşittir. Ama piramidin kesitleri yukarı çıktıkça küçülür, kutunun kesitleri ise küçülmez. Bu yüzden Cavalieri ilkesi burada bir şey söylemez ve hacimler farklıdır. Bölüm 12 (@thm:cone-pyramid-volume) piramidin hacminin kutunun hacminin üçte biri olduğunu gösterir.
 :::
 
 ::: example ex:cyl-two-prisms (Farklı şekiller, eşit hacimler)
-Bir prizma dik kenarları 6 cm ve 4 cm olan bir dik üçgenin üzerinde, bir kutu da 4 cm × 3 cm bir dikdörtgenin üzerinde durur. İkisi de 5 cm yüksekliğindedir. Üçgenin alanı $\frac{6 \times 4}{2} = 12\ \text{cm}^2$'dir ve dikdörtgenin alanı da $12\ \text{cm}^2$'dir. Bu yüzden her yükseklikte iki kesitin alanı $12\ \text{cm}^2$'dir ve iki cismin hacmi aynıdır: $12 \times 5 = 60\ \text{cm}^3$.
+Bir prizma dik kenarları 6 cm ve 4 cm olan bir dik üçgenin üzerinde, bir kutu da 4 cm × 3 cm boyutlarında bir dikdörtgenin üzerinde durur. İkisi de 5 cm yüksekliğindedir. Üçgenin alanı $\frac{6 \times 4}{2} = 12\ \text{cm}^2$'dir ve dikdörtgenin alanı da $12\ \text{cm}^2$'dir. Bu yüzden her yükseklikte iki kesitin alanı $12\ \text{cm}^2$'dir ve iki cismin hacmi aynıdır: $12 \times 5 = 60\ \text{cm}^3$.
 :::
 
 ::: check chk:cyl-cavalieri

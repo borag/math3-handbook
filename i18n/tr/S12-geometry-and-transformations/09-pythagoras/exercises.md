@@ -15,7 +15,7 @@ Hipotenüsü ve dik kenarları adlandırın.
 :::
 
 ::: exercise exr:pyth-hypotenuse {level=1}
-Dik kenarları verilen bir dik üçgenin hipotenüsünü bulun. Tam cevabı yazın. Cevap doğal sayı değilse iki ondalık basamağa kadar bir değer de verin.
+Dik kenarları verilen bir dik üçgenin hipotenüsünü bulun. Tam cevabı yazın. Cevap doğal sayı değilse yüzde birler basamağına kadar bir değer de verin.
 
 1. 6 ve 8
 2. 9 ve 12
@@ -57,8 +57,8 @@ Hangi listeler bir dik üçgenin kenarlarıdır? Her dik üçgen için dik açı
 
 ::: exercise exr:pyth-rectangles {level=1}
 1. Kenarları 20 cm ve 21 cm olan bir dikdörtgenin köşegenini bulun.
-2. Kenarı 7 m olan bir karenin köşegenini iki ondalık basamağa kadar bulun.
-3. Bir kapı 2 m yüksekliğinde ve 0.9 m genişliğinde. 2.1 m genişliğindeki düz bir tahtayı köşegen boyunca eğerseniz kapıdan geçirebilir misiniz? Tahtanın kalınlığını düşünmeyin.
+2. Kenarı 7 m olan bir karenin köşegenini yüzde birler basamağına kadar bulun.
+3. Bir kapı 2 m yüksekliğinde ve 0.9 m genişliğinde. 2.1 m genişliğindeki düz bir tahtayı eğik tutup köşegen boyunca kapıdan geçirebilir misiniz? Tahtanın kalınlığını düşünmeyin.
 :::
 
 ::: exercise exr:pyth-walk {level=2}
@@ -66,12 +66,12 @@ Bir yürüyüşçü kuzeye 7 km, sonra doğuya 24 km gidiyor. Yürüyüşçü ba
 :::
 
 ::: exercise exr:pyth-grid {level=2}
-Birim karelerden oluşan bir ızgarada bir doğru parçası, bir hücrenin köşesinden başka bir köşesine gidiyor. Şu durumlarda uzunluğunu bulun:
+Birim karelerden oluşan bir ızgarada bir doğru parçası, bir birim karenin köşesinden başka bir köşeye gidiyor. Şu durumlarda uzunluğunu bulun:
 
-1. 3 hücre sağa ve 1 hücre yukarı gidiyorsa;
-2. 2 hücre sağa ve 2 hücre yukarı gidiyorsa;
-3. 4 hücre sağa ve 3 hücre yukarı gidiyorsa;
-4. 12 hücre sağa ve 5 hücre yukarı gidiyorsa.
+1. 3 birim kare sağa ve 1 birim kare yukarı gidiyorsa;
+2. 2 birim kare sağa ve 2 birim kare yukarı gidiyorsa;
+3. 4 birim kare sağa ve 3 birim kare yukarı gidiyorsa;
+4. 12 birim kare sağa ve 5 birim kare yukarı gidiyorsa.
 
 Bu uzunluklardan hangileri doğal sayıdır?
 :::
@@ -87,12 +87,12 @@ Bir üçgenin kenarları 10, 10 ve 12'dir. İki eşit kenarın arasındaki köş
 Bir eşkenar üçgenin kenarı 2'dir.
 
 1. Yüksekliğini bulun. Yüksekliğin ayağı, @exr:pyth-isosceles içindeki gibi bir kenarın orta noktasıdır.
-2. Alanını tam olarak ve iki ondalık basamağa kadar bulun.
+2. Alanını tam olarak ve yüzde birler basamağına kadar bulun.
 3. Kenarı $s$ olan bir eşkenar üçgenin yüksekliğinin $\frac{\sqrt{3}}{2} s$ olduğunu gösterin.
 :::
 
 ::: exercise exr:pyth-rhombus {level=2}
-Bir eşkenar dörtgenin köşegenleri birbirini dik açıyla ikiye böler. Köşegenleri 6 cm ve 8 cm olan bir eşkenar dörtgenin kenarını ve çevre uzunluğunu bulun.
+Bir eşkenar dörtgenin köşegenleri dik kesişir ve birbirini ortalar. Köşegenleri 6 cm ve 8 cm olan bir eşkenar dörtgenin kenarını ve çevre uzunluğunu bulun.
 :::
 
 ::: exercise exr:pyth-box {level=2}

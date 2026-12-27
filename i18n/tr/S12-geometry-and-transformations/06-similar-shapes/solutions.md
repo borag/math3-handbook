@@ -32,7 +32,7 @@ reviewed_by: ""
 
 ::: answer chk:simf-area-volume
 1. $3^2 \times 4 = 36$ cm$^2$.
-2. Ölçek çarpanı 2'dir, bu yüzden hacim $2^3 = 8$ kat büyür.
+2. Ölçek çarpanı 2'dir, bu yüzden hacim $2^3 = 8$ katına çıkar.
 3. Yeni alan, eski alanın $\bigl(\tfrac{1}{2}\bigr)^2 = \tfrac{1}{4}$'idir: 4 cm$^2$ yerine 1 cm$^2$.
 :::
 
@@ -57,7 +57,7 @@ $k = PQ \div AB = 10 \div 4 = 2.5$. O zaman $QR = 2.5 \times 6 = 15$ cm ve $RP =
 
 ::: solution exr:simf-true-false
 1. Doğru. Kenarlar eşit olacak şekilde bir köşeden büyütün, sonra hareket ettirin.
-2. Yanlış. Bir kare ile 1'e 2 boyutlu bir dikdörtgenin açıları aynıdır ama benzer değildirler.
+2. Yanlış. Bir kare ile $1 \times 2$ boyutlarındaki bir dikdörtgenin açıları aynıdır ama benzer değildirler.
 3. Doğru. Merkezden $k = R \div r$ ile yapılan büyütme ve ardından bir öteleme, bir çemberi ötekinin üzerine götürür.
 4. Doğru. Bütün açıları $60^\circ$'dir, bu yüzden AA benzerlik kuralı uygulanır.
 5. Doğru. Açıları $90^\circ$, $45^\circ$ ve $45^\circ$'dir, bu yüzden AA benzerlik kuralı uygulanır.
@@ -85,17 +85,17 @@ $k = PQ \div AB = 10 \div 4 = 2.5$. O zaman $QR = 2.5 \times 6 = 15$ cm ve $RP =
 :::
 
 ::: solution exr:simf-photo
-$k = 25 \div 10 = 2.5$. Uzun kenar $2.5 \times 15 = 37.5$ cm'dir. Alan $2.5^2 = 6.25$ kat büyür: $25 \times 37.5 = 937.5$ cm$^2$ ve $6.25 \times 150 = 937.5$.
+$k = 25 \div 10 = 2.5$. Uzun kenar $2.5 \times 15 = 37.5$ cm'dir. Alan $2.5^2 = 6.25$ katına çıkar: $25 \times 37.5 = 937.5$ cm$^2$ ve $6.25 \times 150 = 937.5$.
 :::
 
 ::: solution exr:simf-rectangles
-4'e 6 ve 6'ya 9 için: $6 \div 4 = 1.5$ ve $9 \div 6 = 1.5$. $k = 1.5$ ile bir köşeden yapılan büyütme, ilk dikdörtgeni o köşede 6'ya 9 boyutlu bir dikdörtgene götürür ve bir hareket onu ikincinin üzerine koyar. Yani benzerdirler.
+$4 \times 6$ ve $6 \times 9$ için: $6 \div 4 = 1.5$ ve $9 \div 6 = 1.5$. $k = 1.5$ ile bir köşeden yapılan büyütme, ilk dikdörtgeni o köşede $6 \times 9$ boyutlarındaki bir dikdörtgene götürür ve bir hareket onu ikincinin üzerine koyar. Yani benzerdirler.
 
-4'e 6 ve 6'ya 8 için: $6 \div 4 = 1.5$ ama $8 \div 6$ yaklaşık 1.33'tür. Öbür sıra $6 \div 6 = 1$ ve $8 \div 4 = 2$ verir. Kenarlar tek bir oranda değildir, bu yüzden benzer değillerdir.
+$4 \times 6$ ve $6 \times 8$ için: $6 \div 4 = 1.5$ ama $8 \div 6$ yaklaşık 1.33'tür. Öbür sıra $6 \div 6 = 1$ ve $8 \div 4 = 2$ verir. Kenarlar tek bir oranda değildir, bu yüzden benzer değillerdir.
 :::
 
 ::: solution exr:simf-tin-volume
-$k = 12 \div 8 = 1.5$. Hacim $1.5^3 = 3.375$ ile çarpılır, bu yüzden teneke $3.375 \times 0.4 = 1.35$ L alır. Yüzey bir alandır, bu yüzden $1.5^2 = 2.25$ kat metal ister.
+$k = 12 \div 8 = 1.5$. Hacim $1.5^3 = 3.375$ ile çarpılır, bu yüzden teneke $3.375 \times 0.4 = 1.35$ L alır. Yüzey bir alandır, bu yüzden gereken metal $1.5^2 = 2.25$ katına çıkar.
 :::
 
 ::: solution exr:simf-pyramid

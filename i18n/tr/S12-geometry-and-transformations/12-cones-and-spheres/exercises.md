@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Her cevabı birimiyle verin. $\pi \approx 3.14$ değerini ya da hesap makinesinin $\pi$ tuşunu kullanın. Alıştırma istediğinde kesin cevabı $\pi$ ile verin. @fig:cone-practice bazı alıştırmalar için dört geometrik cisim gösteriyor.
+Her cevabı birimiyle verin. $\pi \approx 3.14$ değerini ya da hesap makinesinin $\pi$ tuşunu kullanın. Alıştırma istediğinde tam cevabı $\pi$ ile verin. @fig:cone-practice bazı alıştırmalar için dört geometrik cisim gösteriyor.
 
 ::: figure fig:cone-practice {fig=s12-cone-practice width=1.0}
 Alıştırmalar için dört geometrik cisim. (a) Taban kenarı 6 cm ve yüksekliği 4 cm olan dik bir kare piramit. (b) Yarıçapı 5 cm ve yüksekliği 12 cm olan dik bir koni. (c) Yarıçapı 9 cm olan, yarım küre biçiminde bir kâse. (d) Bir dondurma: 6 cm genişliğinde ve 10 cm yüksekliğinde, dondurmayla dolu bir koni ve üstünde yarım küre biçiminde dondurma.
@@ -26,7 +26,7 @@ Her nesne için piramit, koni, küre ya da yarım küre olduğunu söyleyin. Her
 :::
 
 ::: exercise exr:cone-practice-b {level=1}
-@fig:cone-practice (b) içindeki koninin hacmini, ana doğrusunu ve yüzey alanını bulun. Kesin cevapları $\pi$ ile verin.
+@fig:cone-practice (b) içindeki koninin hacmini, ana doğrusunu ve yüzey alanını bulun. Tam cevapları $\pi$ ile verin.
 :::
 
 ::: exercise exr:cone-practice-c {level=1}
@@ -34,7 +34,7 @@ Her nesne için piramit, koni, küre ya da yarım küre olduğunu söyleyin. Her
 :::
 
 ::: exercise exr:cone-ball-six {level=1}
-Bir topun yarıçapı 6 cm. Hacmini ve yüzey alanını bulun. Kesin cevapları $\pi$ ile verin.
+Bir topun yarıçapı 6 cm. Hacmini ve yüzey alanını bulun. Tam cevapları $\pi$ ile verin.
 :::
 
 ::: exercise exr:cone-practice-d {level=2}
@@ -70,7 +70,7 @@ Bir salonun eğri çatısı yarıçapı 8 m olan bir yarım küredir. Bir litre 
 :::
 
 ::: exercise exr:cone-six-pyramids {level=3}
-Kenarı $a$ olan bir küpün merkezini bütün köşelerine birleştirin. Bunun küpü altı piramide ayırdığını gösterin. Bu piramitlerden birinin hacmini iki yolla bulun: @thm:cone-pyramid-volume ile ve küpün bir parçası olarak.
+Ayrıtı $a$ olan bir küpün merkezini bütün köşelerine birleştirin. Bunun küpü altı piramide ayırdığını gösterin. Bu piramitlerden birinin hacmini iki yolla bulun: @thm:cone-pyramid-volume ile ve küpün bir parçası olarak.
 :::
 
 ::: exercise exr:cone-lampshade {level=3}
@@ -78,16 +78,16 @@ Dik bir koninin yarıçapı 5 cm ve yüksekliği 12 cm. Tabana paralel ve yarı 
 :::
 
 ::: exercise exr:cone-tennis-balls {level=3}
-Yarıçapı $r$ olan üç tenis topu bir kutuya tam sığar: birbirlerine, yan yüzeye, tabana ve kapağa değerler. Kutunun ne kadarı boştur? Cevabın $r$'ye bağlı olmadığını gösterin.
+Yarıçapı $r$ olan üç tenis topu bir kutuya tam sığar: birbirlerine, yanal yüzeye, tabana ve kapağa değerler. Kutunun ne kadarı boştur? Cevabın $r$'ye bağlı olmadığını gösterin.
 :::
 
 ::: exercise exr:cone-ratio {level=3}
-Bir koninin, bir kürenin ve bir silindirin yarıçapı $r$'dir. Koninin ve silindirin yüksekliği $2r$'dir. Hacimlerinin oranının $1 : 2 : 3$ olduğunu gösterin. Sonra kürenin yüzey alanının silindirin eğri yan yüzünün alanına eşit olduğunu gösterin.
+Bir koninin, bir kürenin ve bir silindirin yarıçapı $r$'dir. Koninin ve silindirin yüksekliği $2r$'dir. Hacimlerinin oranının $1 : 2 : 3$ olduğunu gösterin. Sonra kürenin yüzey alanının silindirin yanal alanına eşit olduğunu gösterin.
 :::
 
 ## Konuşalım
 
 - Arkadaşınız şöyle diyor: “Koni, onu saran silindir kadar geniş ve yüksektir, bu yüzden onun yarısı kadar alır.” Ne cevap verirsiniz? Bunu suyla nasıl deneyebilirsiniz?
-- Koninin hacim kuralı neden yüksekliği, eğri yan yüzünün kuralı neden ana doğruyu kullanıyor?
+- Koninin hacim kuralı neden yüksekliği, yanal alanının kuralı neden ana doğruyu kullanıyor?
 - @thm:cone-pyramid-volume ispatı ve kürenin hacmi, ikisi de Cavalieri ilkesini kullanır. Her ispat hangi iki cismi karşılaştırır?
 - Küçük proje: kâğıttan koniler yapın. Yarıçapı 10 cm olan ve açıları $120^\circ$, $180^\circ$ ve $240^\circ$ olan üç daire dilimi kesin ve her birini tabansız bir koni biçiminde sarın. Her koni için yarıçapı yaydan, yüksekliği Pisagor bağıntısıyla ve hacmi bulun. Hangi koni en çok alır? Cevaplarınızı denemek için konileri pirinçle doldurun. Sonra başka açıları deneyin. En iyi bir açı var mı?

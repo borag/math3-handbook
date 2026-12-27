@@ -12,11 +12,11 @@ Mai bir nehrin bir kıyısında duruyor, karşı kıyıda ise bir ağaç var. Ne
 
 Şekilleri öteleyecek, yansıtacak, döndürecek ve büyütecek, her hareketin neyi koruduğunu göreceksiniz. Her üçgenin açılarının toplamının neden $180^\circ$ olduğunu görecek ve Pisagor bağıntısını bir resimle ispatlayacaksınız. Sonra yürüyemeyeceğiniz uzaklıkları ölçebileceksiniz.
 
-Önceki kitaplarda ölçüm yaptınız. Açıölçeri birçok üçgenin köşelerine koydunuz ve her seferinde yaklaşık $180^\circ$ buldunuz. Bu kitapta ispat yapacaksınız. Bir ispat, bir bilginin her üçgen için doğru olduğunu gösterir. Kimsenin çizmediği üçgenler için de bunu gösterir. Bu kitaptaki her ispat kısadır ve her biri yalnızca kendinden önce gelen bilgileri kullanır. Kitabı bitirdiğinizde bilinmeyen açıları bulabilir, cetvel ve pergelle üçgen çizebilirsiniz. İki şeklin aynı mı yoksa yalnızca benzer mi olduğunu söyleyebilir, karekökle işlem yapabilir, bir haritadaki ya da bir odadaki iki nokta arasındaki uzaklığı bulabilirsiniz.
+Önceki kitaplarda ölçüm yaptınız. Açıölçeri birçok üçgenin köşelerine koydunuz ve her seferinde yaklaşık $180^\circ$ buldunuz. Bu kitapta ispat yapacaksınız. Bir ispat, bir bilginin her üçgen için doğru olduğunu gösterir. Kimsenin çizmediği üçgenler için de bunu gösterir. Bu kitaptaki her ispat kısadır ve her biri yalnızca kendinden önce gelen bilgileri kullanır. Kitabı bitirdiğinizde bilinmeyen açıları bulabilir, cetvel ve pergelle üçgen çizebilirsiniz. İki şeklin eş mi yoksa yalnızca benzer mi olduğunu söyleyebilir, karekökle işlem yapabilir, bir haritadaki ya da bir odadaki iki nokta arasındaki uzaklığı bulabilirsiniz.
 
 ## Bu kitap kimler için
 
-Kitap, okulun yedinci ve sekizinci sınıflarındaki öğrenciler ve matematiğe yeniden başlamak isteyen yetişkinler için yazıldı. Önce sonraki sayfalardaki @sec:s12-are-you-ready testini çözün. Yaklaşık 20 dakika sürer. Bölüm 1'e başlayıp başlayamayacağınızı ya da önce önceki kitaplardan hangi bölümü okumanız gerektiğini söyler.
+Kitap, yedinci ve sekizinci sınıf öğrencileri ve matematiğe yeniden başlamak isteyen yetişkinler için yazıldı. Önce sonraki sayfalardaki @sec:s12-are-you-ready testini çözün. Yaklaşık 20 dakika sürer. Bölüm 1'e başlayıp başlayamayacağınızı ya da önce önceki kitaplardan hangi bölümü okumanız gerektiğini söyler.
 
 S7 Şekiller, Alan ve Hacim kitabındaki açılara, şekillere, alanlara ve hacimlere ihtiyacınız var. S9 Oran ve Birimli Oran kitabındaki ölçekli çizimlere de ihtiyacınız var. Ayrıca S10 Tam Sayılar ve Rasyonel Sayılar kitabındaki koordinat düzlemine ve kuvvetlere, S11 İfadeler ve Denklemler kitabındaki denklemlere ihtiyacınız var. Test bunların her birini kontrol eder.
 
@@ -24,7 +24,7 @@ S7 Şekiller, Alan ve Hacim kitabındaki açılara, şekillere, alanlara ve haci
 
 Her bölümün parçaları aynıdır, böylece nerede olduğunuzu hep bilirsiniz.
 
-1. Günlük hayattan bir soru ya da bir bilmece. Bölüm bunu cevaplar.
+1. Günlük hayattan bir soru ya da bir bulmaca. Bölüm bunu cevaplar.
 2. Aileler ve öğretmenler için bir not. Siz de okuyabilirsiniz. Bölümün neyi öğrettiğini söyler ve sık yapılan hataları belirtir.
 3. Hedefler: bölümden sonra neler yapabileceğiniz.
 4. Başlamadan önce: önceki bölümlerden ve kitaplardan neye ihtiyacınız olduğu.
@@ -34,7 +34,7 @@ Her bölümün parçaları aynıdır, böylece nerede olduğunuzu hep bilirsiniz
 8. Her kısmın sonunda “Kendinizi sınayın”: iki ile dört arasında kısa soru. Devam etmeden önce bunları yapın. Cevaplar bölümün sonundadır.
 9. Notlar: biraz tarih, fikirlerin nereye vardığı ve okunacak başka kitaplar.
 10. Bölümün özeti ve yeni sembollerin listesi.
-11. Üç basamaklı bir merdivende alıştırmalar. Bir yıldız (★), bir kısmın doğrudan uygulamasıdır. İki yıldız (★★) bir yöntem seçmeyi gerektirir. Üç yıldız (★★★) bir fikir gerektirir. Her alıştırmanın cevabı ya da tam çözümü bölümün sonundadır.
+11. Üç düzeyde alıştırmalar. Bir yıldız (★), bir kısmın doğrudan uygulamasıdır. İki yıldız (★★) bir yöntem seçmeyi gerektirir. Üç yıldız (★★★) bir fikir gerektirir. Her alıştırmanın cevabı ya da tam çözümü bölümün sonundadır.
 12. “Konuşalım”: bir arkadaşınızla ya da bir grupla tartışmak için sorular ve küçük bir proje.
 
 ## Kalem, cetvel ve pergelle okuyun
@@ -57,7 +57,7 @@ Kitabın dört hareketi tek bir bayrakta. (a) Bir öteleme. (b) Bir doğruya gö
 
 Bölüm 1 ve 2 açılar hakkındadır. Bölüm 1, iki doğrunun kesiştiği yerdeki ve bir doğrunun iki paralel doğruyu kestiği yerdeki açıları bulur. Bölüm 2 bu bilgileri, bir üçgenin açılarının toplamının $180^\circ$ olduğunu ispatlamak için kullanır. Bölüm 3 cetvel ve pergelle üçgen çizer. Bölüm 4 bir şekli öteleyen, yansıtan ve döndüren hareketleri öğretir. Bölüm 5 bu hareketleri iki şeklin ne zaman eş olduğunu söylemek için kullanır, Bölüm 6 ise iki şeklin ne zaman benzer olduğunu söylemek için büyütmeyi ekler.
 
-Bölüm 7 ve 8 sayılar hakkındadır. Bölüm 7 kareleri ve kareköklerini öğretir. Bölüm 8, $\sqrt{2}$ sayısının bir kesir olmadığını ispatlar. Bölüm 9, sayıları ve şekilleri Pisagor bağıntısında bir araya getirir. Bölüm 10 bu bağıntıyı koordinat düzlemindeki iki nokta arasındaki uzaklığı bulmak için kullanır. Bölüm 11 ve 12 prizmaların, silindirlerin, konilerin ve kürelerin hacimlerini ve yüzey alanlarını bulur.
+Bölüm 7 ve 8 sayılar hakkındadır. Bölüm 7 kareleri ve karekökleri öğretir. Bölüm 8, $\sqrt{2}$ sayısının bir kesir olmadığını ispatlar. Bölüm 9, sayıları ve şekilleri Pisagor bağıntısında bir araya getirir. Bölüm 10 bu bağıntıyı koordinat düzlemindeki iki nokta arasındaki uzaklığı bulmak için kullanır. Bölüm 11 ve 12 prizmaların, silindirlerin, konilerin ve kürelerin hacimlerini ve yüzey alanlarını bulur.
 
 Bölümleri sırayla okuyun. Her biri kendinden önceki bölümleri kullanır.
 

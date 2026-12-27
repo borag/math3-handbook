@@ -35,10 +35,10 @@ Birlikte doğru açı oluşturan iki açının bir adı vardır. Açılar bir ko
 (a) Bir doğru üzerindeki iki açı: $50^\circ$ ve $130^\circ$ bütünlerdir. (b) Farklı yerlerdeki bütünler açılar. (c) $35^\circ$ ve $55^\circ$ bir dik açıyı doldurur, bu yüzden tümlerdir.
 :::
 
-Bir açının bütününü bulmak için açıyı $180^\circ$'den çıkarın. $70^\circ$'nin bütünü $180^\circ - 70^\circ = 110^\circ$'dir. Tümünü bulmak için açıyı $90^\circ$'den çıkarın. $70^\circ$'nin tümü $20^\circ$'dir.
+Bir açının bütünlerini bulmak için açının ölçüsünü $180^\circ$'den çıkarın. $70^\circ$'lik açının bütünleri $180^\circ - 70^\circ = 110^\circ$'dir. Tümlerini bulmak için açının ölçüsünü $90^\circ$'den çıkarın. $70^\circ$'lik açının tümleri $20^\circ$'dir.
 
-::: pitfall pit:apl-no-complement (Her açının tümü yoktur)
-$120^\circ$'nin tümü $90^\circ - 120^\circ = -30^\circ$ olurdu. Bir açının ölçüsü negatif olmaz, bu yüzden $120^\circ$'lik bir açının tümü yoktur. Yalnızca $90^\circ$'den küçük bir açının tümü vardır. Aynı biçimde yalnızca $180^\circ$'den küçük bir açının bütünü vardır.
+::: pitfall pit:apl-no-complement (Her açının tümleri yoktur)
+$120^\circ$'lik açının tümleri $90^\circ - 120^\circ = -30^\circ$ olurdu. Bir açının ölçüsü negatif olmaz, bu yüzden $120^\circ$'lik bir açının tümleri yoktur. Yalnızca $90^\circ$'den küçük bir açının tümleri vardır. Aynı biçimde yalnızca $180^\circ$'den küçük bir açının bütünleri vardır.
 :::
 
 ## Bilinmeyen açılar ve denklemler
@@ -46,7 +46,7 @@ $120^\circ$'nin tümü $90^\circ - 120^\circ = -30^\circ$ olurdu. Bir açının 
 Bir açı bilinmiyorsa ölçüsüne $x$ deyin. Açılarla ilgili bir bilgi size bir denklem verir ve denklemi S11'deki adımlarla çözersiniz. Sonunda cevabı şekle geri koyun ve bilgiyi kontrol edin.
 
 ::: example ex:apl-on-a-line (Bir doğru üzerindeki bilinmeyen açı)
-Bir ışın bir doğru üzerinde durur ve $(2x + 30)^\circ$ ile $x^\circ$'lik açıları oluşturur. İki açıyı da bulun.
+Bir doğrunun bir noktasından bir ışın çıkar ve doğruyla $(2x + 30)^\circ$ ve $x^\circ$'lik açılar oluşturur. İki açıyı da bulun.
 
 İki açı bir doğru üzerindedir, bu yüzden bütünlerdir:
 $$(2x + 30) + x = 180.$$
@@ -64,8 +64,8 @@ Benzer terimleri toplayın: $4x + 120 = 360$. O zaman $4x = 240$ ve $x = 60$. D�
 Her örnekteki denklem şeklin görünüşünden değil, bir bilgiden gelir.
 
 ::: check chk:apl-pairs
-1. $34^\circ$'nin bütününü ve tümünü bulun.
+1. $34^\circ$'lik açının bütünlerini ve tümlerini bulun.
 2. $95^\circ$ ve $85^\circ$'lik açılar bütünler midir? Bir kolu paylaşmak zorunda mıdırlar?
 3. Bir doğru üzerindeki iki açı $x^\circ$ ve $(3x - 20)^\circ$'dir. İki açıyı da bulun.
-4. Bir açı, bütününden $30^\circ$ büyüktür. Açıyı bulun.
+4. Bir açı, bütünlerinden $30^\circ$ büyüktür. Açıyı bulun.
 :::

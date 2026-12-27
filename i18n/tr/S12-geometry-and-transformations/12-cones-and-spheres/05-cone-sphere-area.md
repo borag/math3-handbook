@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir topun yüzeyini, koni gibi düz bir açınıma çeviremezsiniz. Bir portakal kabuğuyla deneyin: parçalar kırılır ve düz durmaz. Bu yüzden kürenin alanını başka bir yolla, hacminden buluruz.
+Bir topun yüzeyini, koni gibi düz bir açınıma çeviremezsiniz. Bir portakal kabuğuyla deneyin: parçalar yırtılır ve düz durmaz. Bu yüzden kürenin alanını başka bir yolla, hacminden buluruz.
 
 ## İnce piramitler
 
@@ -31,7 +31,7 @@ Bu akıl yürütme tam bir ispat değildir, çünkü “neredeyse” ifadesi öz
 
 $4\pi r^2$ kuralı, bir topun yüzeyinin, merkezinden geçen bir dairenin $\pi r^2$ alanının dört katı olduğunu söyler. Bunu bir portakalla deneyebilirsiniz. Kâğıda, yarıçapı portakalınkine eşit dört daire çizin. Portakalı soyun ve daireleri kabuk parçalarıyla kaplayın. Kabuk yaklaşık dört daireyi doldurur.
 
-Kural, Arşimet'in gurur duyduğu bir sonucu da verir. @fig:cone-in-cylinder içindeki topu saran silindirin eğri yan yüzünün alanı, @prop:cyl-cylinder-surface uyarınca $2\pi r \times 2r = 4\pi r^2$ olur. Yani topun yüzeyi, onu saran silindirin eğri yan yüzüyle tam olarak aynı alana sahiptir.
+Kural, Arşimet'in gurur duyduğu bir sonucu da verir. @fig:cone-in-cylinder içindeki topu saran silindirin yanal alanı, @prop:cyl-cylinder-surface uyarınca $2\pi r \times 2r = 4\pi r^2$ olur. Yani topun yüzeyi, onu saran silindirin yanal yüzeyiyle tam olarak aynı alana sahiptir.
 
 Yarıçapı 3 cm olan bir top için
 $$S = 4 \times \pi \times 3^2 = 36\pi \approx 113.1\ \text{cm}^2.$$

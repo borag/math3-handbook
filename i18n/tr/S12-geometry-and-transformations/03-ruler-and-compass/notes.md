@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Öklid, MÖ 300 dolaylarında Mısır'daki İskenderiye'de ders verdi [@oconnor1999c]. *Elemanlar* adlı eseri kısa bir postülat listesiyle başlar: okurun en baştan kabul ettiği bilgiler. İlk üç postülat, bu bölümdeki iki hamledir. Herhangi bir noktadan herhangi bir noktaya bir doğru çizilebilir, bir doğru uzatılabilir ve herhangi bir merkez ve herhangi bir yarıçapla bir çember çizilebilir [@joyce1996c].
 
-Bu bölümdeki çizimlerin çoğu *Elemanlar*'ın I. kitabındadır. 1. önerme, @prop:ruc-equilateral içindeki gibi, bir doğru parçası üzerine eşkenar üçgen kurar. 9. ve 10. önermeler bir açıyı ve bir doğru parçasını ikiye böler. 11. ve 12. önermeler iki dikmeyi çizer. 20. önerme üçgen eşitsizliğidir, 22. önerme üç uzunluktan bir üçgen kurar, 23. önerme bir açıyı kopyalar ve 31. önerme bir noktadan geçen bir paralel çizer [@joyce1996c]. Öklid üçgen eşitsizliğini, bu bölümün yaptığı gibi en kısa yola ilişkin bir bilgiden değil, açılara ilişkin bilgilerden ispatlar.
+Bu bölümdeki çizimlerin çoğu *Elemanlar*'ın I. kitabındadır. 1. önerme, @prop:ruc-equilateral içindeki gibi, bir doğru parçası üzerine eşkenar üçgen kurar. 9. ve 10. önermeler bir açıyı iki eş açıya, bir doğru parçasını iki eş parçaya ayırır. 11. ve 12. önermeler iki dikmeyi çizer. 20. önerme üçgen eşitsizliğidir, 22. önerme üç uzunluktan bir üçgen kurar, 23. önerme bir açıyı kopyalar ve 31. önerme bir noktadan geçen bir paralel çizer [@joyce1996c]. Öklid üçgen eşitsizliğini, bu bölümün yaptığı gibi en kısa yola ilişkin bir bilgiden değil, açılara ilişkin bilgilerden ispatlar.
 
 ::: note {for=history}
 Biliyor musunuz? I. kitabın 2. önermesi, bir doğru parçasını yeni bir noktaya uzun bir yoldan, bir eşkenar üçgen ve iki çemberle kopyalar. Birçok okur, Öklid'in pergelinin kâğıttan kaldırılınca açıklığını koruyamadığını düşünür. 2. önerme, böyle bir pergelin de bir uzunluğu kopyalayabildiğini gösterir [@joyce1996c].
@@ -26,7 +26,7 @@ Yunan matematikçiler üç problemi yalnızca cetvel ve pergelle çözmeye çok 
 
 Bölüm 4 yansımaları inceler. @fig:ruc-two-triangles içindeki $C$ ve $C'$ kesişme noktaları, $AB$ doğrusuna göre birbirinin yansımasıdır. Bölüm 5, bu bölümün ispatlamadan kabul ettiği bilgileri ispatlar. Üç kenarı aynı olan iki üçgen, iki kenarı ve aradaki açısı aynı olan iki üçgen ya da bir kenarı ve uçlarındaki iki açısı aynı olan iki üçgen eştir. Bu bilgilerden @prop:ruc-copy-angle ve @prop:ruc-equidistant ispatlanır, böylece bu bölümdeki her çizim de ispatlanmış olur.
 
-Girişteki bahçıvanlar 3 m, 4 m ve 5 m uzunluğunda ipler kullandı ve üçgenlerinin $C$ köşesinde bir dik açı vardır. Bölüm 9, bunun nedenini Pisagor bağıntısıyla açıklar.
+Girişteki bahçıvanlar 3 m ve 4 m uzunluğunda iki ip ve aralarında 5 m olan iki kazık kullandı. Üçgenlerinin $C$ köşesinde bir dik açı vardır. Bölüm 9, bunun nedenini Pisagor bağıntısıyla açıklar.
 
 Orta dikme ve eşit uzaklık özelliği, Bölüm 1'deki paralellerle ve dikmelerle birlikte S14'te yeniden karşımıza çıkar. Bunlarla, @exr:ruc-three-points içindeki gibi, üç noktadan geçen çemberi bulabilirsiniz.
 

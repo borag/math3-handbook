@@ -23,7 +23,7 @@ Alıştırmalar için dört resim. (c)'de ok uçlu doğrular paraleldir. (d)'de 
 :::
 
 ::: exercise exr:apl-name-pairs {level=1}
-@fig:apl-eight içinde her açı çiftini adlandırın: yöndeş, iç ters, karşı durumlu, ters ya da bunların hiçbiri.
+@fig:apl-eight içinde her açı çiftini adlandırın: yöndeş, iç ters, dış ters, karşı durumlu, ters ya da bunların hiçbiri.
 
 1. $1$ ve $5$
 2. $4$ ve $6$
@@ -74,7 +74,7 @@ Her önermenin karşıtını yazın ve karşıtın doğru olup olmadığını s�
 :::
 
 ::: exercise exr:apl-bisector-right-angle {level=3}
-$t$ kesen doğrusu, $l$ ve $m$ paralel doğrularını $A$ ve $B$ noktalarında keser. $t$'nin bir yanında, $A$ köşesindeki karşı durumlu açıyı yarıya bölen ışın ile $B$ köşesindeki karşı durumlu açıyı yarıya bölen ışın, doğruların arasında bir $C$ noktasında kesişir. $\angle ACB = 90^\circ$ olduğunu ispatlayın.
+$t$ kesen doğrusu, $l$ ve $m$ paralel doğrularını $A$ ve $B$ noktalarında keser. $t$'nin bir yanında, $A$ köşesindeki karşı durumlu açının açıortayı ile $B$ köşesindeki karşı durumlu açının açıortayı, doğruların arasında bir $C$ noktasında kesişir. $\angle ACB = 90^\circ$ olduğunu ispatlayın.
 :::
 
 ::: exercise exr:apl-circular-proof {level=3}
@@ -92,5 +92,5 @@ $a$, $b$, $c$ ve $d$ doğrularında $a \parallel b$, $c \parallel d$ ve $a \perp
 
 - Mai şöyle diyor: “Resimde açılar eşit görünüyor, o hâlde eşittir.” Bunu @fig:apl-not-parallel ile konuşun.
 - Bu bölümde temel bilginin ispatı yok. Her ispat neden başlamak için bazı bilgilere ihtiyaç duyar?
-- Bir topun üzerinde boylam doğrularının hepsi Kuzey Kutbu'nda kesişir ve hepsi ekvatoru dik açıyla keser. Bu bölümün hangi sonucu bir topun üzerinde yanlıştır? Bu, temel bilgi hakkında size ne söylüyor?
+- Bir topun üzerinde meridyenlerin hepsi Kuzey Kutbu'nda kesişir ve hepsi ekvatoru dik açıyla keser. Bu bölümün hangi sonucu bir topun üzerinde yanlıştır? Bu, temel bilgi hakkında size ne söylüyor?
 - Küçük proje: kentinizde ya da evinizde iki paralel doğru ve bir kesen bulun, örneğin demiryolu rayları ve bir yol ya da zemindeki çizgiler. Bir açıyı ölçün, diğer yedisini gerekçeleriyle tahmin edin, sonra ölçün.

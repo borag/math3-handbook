@@ -12,7 +12,7 @@ Bir $x$ sayısının karesi $x^2 = x \cdot x$ olur. Bu, $x$ sayısının üssü 
 Kenarları 1, 2, 3, 4 ve 5 olan kareler. Kenarı $n$ olan bir kare, $n$ satırdır ve her satırda $n$ birim kare vardır. Bu yüzden alanı $n^2$ olur.
 :::
 
-Doğal sayıların kareleri $0, 1, 4, 9, 16, 25, 36$ gibi devam eden kare sayılardır. Bu bölümün her kısmında onları kullanırsınız, bu yüzden bilmek işinize yarar. Tablo, $11^2$ ile $20^2$ arasındaki kareleri veriyor.
+Doğal sayıların kareleri $0, 1, 4, 9, 16, 25, 36$ gibi devam eder. Bunlara kare sayı ya da tam kare sayı denir. Bu bölümün her kısmında onları kullanırsınız, bu yüzden bilmek işinize yarar. Tablo, $11^2$ ile $20^2$ arasındaki kareleri veriyor.
 
 | $n$ | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -46,7 +46,7 @@ Bir kesrin karesini almak için payın ve paydanın karesini alın: $\left(\frac
 (a) Kenarı $\frac{2}{3}$ olan kare, birim karenin 9 parçasının 4'ünü kaplar. (b) Kenarı $0.3$ olan kare, birim karenin 100 parçasının 9'unu kaplar.
 :::
 
-Ondalık gösterim, paydası 10, 100 ya da 1000 olan bir kesirdir. @fig:sqr-fraction (b)'de kenar $0.3 = \frac{3}{10}$ olur. Bu yüzden alan $\frac{9}{100} = 0.09$ olur. Karenin ondalık basamak sayısı, sayınınkinin iki katıdır.
+Buradaki ondalık gösterimleri, paydası 10, 100 ya da 1000 olan kesirlerle yazabiliriz. @fig:sqr-fraction (b)'de kenar $0.3 = \frac{3}{10}$ olur. Bu yüzden alan $\frac{9}{100} = 0.09$ olur. Karenin ondalık basamak sayısı, sayınınkinin iki katıdır.
 
 ::: example ex:sqr-squares (Kesirlerin ve ondalık gösterimlerin kareleri)
 $$

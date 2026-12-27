@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-1. $x$'in karesi $x^2 = x \cdot x$ sayısıdır. Kenarı $s$ olan bir karenin alanı $s^2$'dir. Hiçbir kare negatif değildir ve $x$ ile $-x$ sayılarının karesi aynıdır.
+1. $x$'in karesi $x^2 = x \cdot x$ sayısıdır. Kenarı $s$ olan bir karenin alanı $s^2$'dir. Hiçbir sayının karesi negatif değildir ve $x$ ile $-x$ sayılarının karesi aynıdır.
 2. 0 ile 1 arasındaki bir sayının karesi sayının kendisinden küçüktür: $0.3^2 = 0.09$.
 3. $0 \le x < y$ ise $x^2 < y^2$ olur.
 4. $a \ge 0$ olan bir $a$ sayısının karekökü $\sqrt{a}$, 0 ya da pozitif olan ve karesi $a$ olan sayıdır. Her $a \ge 0$ sayısının tam olarak bir karekökü vardır. Negatif bir sayının karekökü yoktur.

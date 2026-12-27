@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir projeksiyon cihazı küçük bir resmi büyük bir perdeye yansıtır. Işık lambadan doğrular boyunca çıkar ve resmin her noktası kendi doğrusu boyunca perdeye düşer. Lambadan iki kat uzaktaki noktalar birbirinden de iki kat uzaktadır. Bu kısmın hareketi budur.
+Bir projeksiyon cihazı küçük bir resmi büyük bir perdeye yansıtır. Işık lambadan doğrular boyunca çıkar ve resmin her noktası kendi doğrusu boyunca perdeye düşer. Lambaya uzaklıkları iki katına çıkan noktaların birbirine uzaklığı da iki katına çıkar. Bu kısmın hareketi budur.
 
 ## Merkez ve ölçek çarpanı
 
@@ -18,13 +18,13 @@ $$
 $O$ noktasına **büyütme merkezi** denir. Bu nokta kendisine gider.
 :::
 
-Kitabın ön kısmı da buna bir noktadan büyütme der. @fig:simf-enlarge-def ölçek çarpanı 2 olan büyütmeyi gösteriyor. $O$'dan çıkıp $A$'dan geçen ışın $A'$'ya kadar devam eder ve $A'$, $O$'ya $A$'dan iki kat uzaktır. Aynı biçimde $OB' = 2 \times OB$ ve $OC' = 2 \times OC$.
+Kitabın ön kısmı da buna bir noktadan büyütme der. @fig:simf-enlarge-def ölçek çarpanı 2 olan büyütmeyi gösteriyor. $O$'dan çıkıp $A$'dan geçen ışın $A'$'ya kadar devam eder ve $A'$ noktasının $O$'ya uzaklığı, $A$'nınkinin iki katıdır. Aynı biçimde $OB' = 2 \times OB$ ve $OC' = 2 \times OC$.
 
 ::: figure fig:simf-enlarge-def {fig=s12-simf-enlarge-def width=0.85}
-$O$ merkezli ve ölçek çarpanı 2 olan büyütme. $ABC$ üçgeninin her köşesi $O$'dan çıkan kendi ışını boyunca, $O$'ya uzaklığının iki katına gider. Görüntü $A'B'C'$ aynı şekle sahiptir ve kenarları iki kat uzundur.
+$O$ merkezli ve ölçek çarpanı 2 olan büyütme. $ABC$ üçgeninin her köşesi $O$'dan çıkan kendi ışını boyunca, $O$'ya uzaklığının iki katına gider. Görüntü $A'B'C'$ aynı şekle sahiptir ve kenarları iki katı uzunluktadır.
 :::
 
-S9'daki [[scale-factor|ölçek çarpanı]], bir şeklin her uzunluğunu çarparak kopyadaki uzunluğu verir (@def:scl-factor). Büyütme bu türden bir kopya verir ve kopyanın nerede olduğunu da belirler. $k$ 1'den büyükse görüntü şekilden büyüktür. $k$ 1'den küçükse görüntü daha küçüktür ve $O$ ile şeklin arasında yer alır. S9 böyle bir kopyaya küçültme demişti. Bu kitapta bu işleme de büyütme diyoruz, böylece tek bir ad her ölçek çarpanını kapsar. $k = 1$ olduğunda her nokta yerinde kalır.
+S9'daki [[scale-factor|ölçek çarpanı]], bir şeklin her uzunluğunu çarparak kopyadaki uzunluğu verir (@def:scl-factor). Büyütme bu türden bir kopya verir ve kopyanın nerede olduğunu da belirler. $k$ 1'den büyükse görüntü şekilden büyüktür. $k$ 1'den küçükse görüntü daha küçüktür ve $O$ ile şeklin arasında yer alır. S9 böyle bir kopyaya küçültme demişti. Bu kitapta bu harekete de büyütme diyoruz, böylece tek bir ad her ölçek çarpanını kapsar. $k = 1$ olduğunda her nokta yerinde kalır.
 
 $k$, 1'den farklıysa büyütme bir [[rigid-motion|izometri]] değildir, çünkü uzunlukları değiştirir. Ama şekli değiştirmez. Sıradaki önerme neyi koruduğunu söyler. Bunu bundan sonra kullanırız ve @sec:simf-parallel-cut içinde ispatlarız.
 
@@ -36,7 +36,7 @@ $$
 Büyütme her açının ölçüsünü korur.
 :::
 
-@fig:simf-enlarge-def içinde bunu bir cetvel ve bir açıölçerle kontrol edebilirsiniz. $A'B'C'$ üçgeninin her kenarı, $ABC$ üçgeninin karşılık gelen kenarına paraleldir ve iki kat uzundur, açılar da aynıdır.
+@fig:simf-enlarge-def içinde bunu bir cetvel ve bir açıölçerle kontrol edebilirsiniz. $A'B'C'$ üçgeninin her kenarı, $ABC$ üçgeninin karşılık gelen kenarına paraleldir ve onun iki katı uzunluktadır, açılar da aynıdır.
 
 ## Koordinat düzleminde büyütme
 
@@ -59,7 +59,7 @@ Adım 1. Her koordinatı 2 ile çarpın. Üçgen $(2, 2)$, $(6, 2)$ ve $(2, 4)$ 
 
 Adım 2. Kenarları kontrol edin. Alt kenar 2 uzunluğundaydı, şimdi 4 uzunluğunda. Düşey kenar 1 uzunluğundaydı, şimdi 2 uzunluğunda. İkisi de iki katına çıktı.
 
-Adım 3. Dikdörtgenin her koordinatını $\tfrac{1}{2}$ ile çarpın. Köşeler $(1, 1)$, $(3, 1)$, $(3, 2)$ ve $(1, 2)$ noktalarına gider. Dikdörtgen 4'e 2 idi, şimdi 2'ye 1.
+Adım 3. Dikdörtgenin her koordinatını $\tfrac{1}{2}$ ile çarpın. Köşeler $(1, 1)$, $(3, 1)$, $(3, 2)$ ve $(1, 2)$ noktalarına gider. Dikdörtgen $4 \times 2$ idi, şimdi $2 \times 1$.
 :::
 
 Orijin olmayan bir $O = (a, b)$ merkezi için bir öteleme kullanın. $(-a, -b)$ kadar öteleme $O$'yu orijine götürür, uzunlukları ve ışınları korur. Bu yüzden önce orijinden büyütün, sonra $(a, b)$ kadar geri öteleyin.

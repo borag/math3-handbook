@@ -14,5 +14,5 @@ reviewed_by: ""
 6. Bir noktanın merkeze uzaklığının karesi $r^2$'den küçükse nokta çemberin içindedir, $r^2$'ye eşitse çemberin üzerindedir, $r^2$'den büyükse çemberin dışındadır.
 7. Kenarların karelerini ve Pisagor bağıntısının karşıtını kullanarak bir üçgenin dik açılı olup olmadığını sınayabilirsiniz. Kenarların kareleri eşitse kenarlar da eşittir.
 8. Bir paralelkenarın köşegenlerinin orta noktası aynıdır. Bu bilgi, üç köşeden dördüncü köşeyi verir.
-9. Ayrıtları $a$, $b$ ve $c$ olan bir kutunun cisim köşegeni $\sqrt{a^2 + b^2 + c^2}$'dir. Kenarı $s$ olan bir küpün cisim köşegeni $s\sqrt{3}$'tür.
+9. Ayrıtları $a$, $b$ ve $c$ olan bir dikdörtgenler prizmasının cisim köşegeni $\sqrt{a^2 + b^2 + c^2}$'dir. Ayrıtı $s$ olan bir küpün cisim köşegeni $s\sqrt{3}$'tür.
 10. Uzaydaki bir noktanın üç koordinatı vardır: $(x, y, z)$. Bu noktanın orijine uzaklığı $\sqrt{x^2 + y^2 + z^2}$'dir.

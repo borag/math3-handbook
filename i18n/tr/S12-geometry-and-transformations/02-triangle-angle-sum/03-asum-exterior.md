@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$ABC$ üçgenini çizin ve $BC$ kenarını $C$'nin ötesine uzatın. $C$ noktasında, üçgenin dışında yeni bir açı oluşur. Bu kısımda bu açının ölçüsünü $A$ ve $B$ köşelerindeki açılardan buluruz, sonra yıldız bilmecesini çözeriz.
+$ABC$ üçgenini çizin ve $BC$ kenarını $C$'nin ötesine uzatın. $C$ noktasında, üçgenin dışında yeni bir açı oluşur. Bu kısımda bu açının ölçüsünü $A$ ve $B$ köşelerindeki açılardan buluruz, sonra yıldız bulmacasını çözeriz.
 
 ## Bir üçgenin dış açısı
 
@@ -48,20 +48,20 @@ Dış açı $a + b$'dir. $a$ ve $b$ açılarının ikisi de $0^\circ$'den büyü
 $C$ köşesindeki dış açı, $A$ ve $B$ köşelerindeki açıların toplamıdır. $C$ köşesindeki açı ile başka bir açının toplamı değildir. $C$ köşesindeki açı dış açının yanındadır ve onun bütünleridir. Toplamadan önce parmağınızı dış açının üzerine koyun ve ondan uzak olan iki açıyı toplayın.
 :::
 
-## Yıldız bilmecesi
+## Yıldız bulmacası
 
 Şimdi @fig:asum-opening içindeki yıldıza dönelim.
 
 ::: proposition prop:asum-star (Bir yıldızın uçları)
-Beş köşeli bir yıldızı, beş doğrusunun her biri diğer ikisini kesecek biçimde kalemi kaldırmadan çizin. O zaman beş ucundaki açıların toplamı $180^\circ$'dir.
+Beş köşeli bir yıldızı, beş çizgisinin her biri diğer dört çizgiden ikisini kesecek biçimde, kalemi kaldırmadan çizin. O zaman beş ucundaki açıların toplamı $180^\circ$'dir.
 :::
 
 ::: proof
 Uçlara, @fig:asum-star içindeki gibi yıldızın çevresinde $A$, $B$, $C$, $D$ ve $E$ adını verin. Kalem $A$'dan $C$'ye, $E$'ye, $B$'ye, $D$'ye gider ve $A$'ya döner. Uçlardaki açılar $a$, $b$, $c$, $d$ ve $e$ olsun. $EB$ doğrusu, $AD$ doğrusunu $X$'te, $AC$ doğrusunu $Y$'de keser.
 
-$DXB$ üçgenine bakın. Onun $D$ ve $B$ köşelerindeki açıları $d$ ve $b$ uçlarıdır. $\angle AXY$ açısı, $DX$ kenarının $XA$ uzantısı ile $XB$ kenarı arasındadır. Yani bu üçgenin bir dış açısıdır ve @thm:asum-exterior gereği $\angle AXY = b + d$ olur.
+$DXB$ üçgenine bakın. Onun $D$ ve $B$ köşelerindeki açılar, yıldızın $d$ ve $b$ açılarıdır. $\angle AXY$ açısı, $DX$ kenarının $XA$ uzantısı ile $XB$ kenarı arasındadır. Yani bu üçgenin bir dış açısıdır ve @thm:asum-exterior gereği $\angle AXY = b + d$ olur.
 
-Aynı biçimde $\angle AYX$, $CYE$ üçgeninin bir dış açısıdır ve komşu olmayan iç açıları $c$ ve $e$ uçlarıdır. Yani $\angle AYX = c + e$.
+Aynı biçimde $\angle AYX$, $CYE$ üçgeninin bir dış açısıdır ve komşu olmayan iç açılar, yıldızın $c$ ve $e$ açılarıdır. Yani $\angle AYX = c + e$.
 
 Şimdi $AXY$ üçgeninin açıları $a$, $b + d$ ve $c + e$'dir. @thm:asum-triangle-sum gereği $a + b + c + d + e = 180^\circ$ bulunur.
 :::
@@ -76,5 +76,5 @@ Demek ki Eren, uçlarındaki açıların toplamı $200^\circ$ olan bir yıldız 
 1. Bir dış açıya komşu olmayan iki iç açı $48^\circ$ ve $67^\circ$'dir. Dış açıyı ve üçgenin üçüncü açısını bulun.
 2. Bir üçgenin bir dış açısı $90^\circ$'dir. Bu nasıl bir üçgendir?
 3. Bir üçgenin bir dış açısına komşu olmayan iç açılardan biri $35^\circ$ ise bu dış açı $20^\circ$ olabilir mi? Hangi sonuç size bunu söyler?
-4. Beş köşeli bir yıldızın dört ucu $40^\circ$, $32^\circ$, $28^\circ$ ve $45^\circ$'dir. Beşinci ucu bulun.
+4. Beş köşeli bir yıldızın dört ucundaki açılar $40^\circ$, $32^\circ$, $28^\circ$ ve $45^\circ$'dir. Beşinci uçtaki açıyı bulun.
 :::

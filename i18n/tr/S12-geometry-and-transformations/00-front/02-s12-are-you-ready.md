@@ -44,4 +44,4 @@ Bu test, bu kitabın önceki kitaplardan kullandığı becerileri kontrol eder. 
 
 ## Doğal sayılar
 
-15. $72$ sayısını asal çarpanların çarpımı olarak yazın. $72$ bir kare sayı mıdır?
+15. $72$ sayısını asal çarpanların çarpımı olarak yazın. $72$ bir tam kare sayı mıdır?

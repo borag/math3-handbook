@@ -35,7 +35,7 @@ Orijin $O$ etrafında yarım dönüş, $(x, y) \mapsto (-x, -y)$ hareketidir.
 $O$'dan farklı bir $P(x, y)$ noktası alın ve $Q = (-x, -y)$ olsun. $O$'dan $P$'ye gitmek için $x$ kadar sağa ve $y$ kadar yukarı gidersiniz. $O$'dan $Q$'ya gitmek için aynı yürüyüşü ters yönde yaparsınız: $x$ kadar sola ve $y$ kadar aşağı. Böylece $Q$, $PO$ doğrusu üzerindedir, $O$'nun öbür tarafındadır ve $OQ = OP$ olur. $OQ$ ışını, $OP$ ışınının tersi yönünü gösterir, bu yüzden $OP$'den $OQ$'ya açı bir doğru açıdır, $180^\circ$. Demek ki $Q$, $P$'nin görüntüsünün iki özelliğine de sahiptir ve $Q = P'$ olur. Orijin $(-0, -0) = (0, 0)$ noktasına gider, yani yerinden oynamaz.
 :::
 
-İspat, $O$'nun her $PP'$ doğru parçasının orta noktası olduğunu gösterir. @fig:mov-half-turn bir üçgeni ve görüntüsünü gösteriyor. Yarım dönüşü S10'daki ayna görüntüleriyle karşılaştırın. $(x, y) \mapsto (-x, -y)$ kuralı, önce $x$ eksenine göre, sonra $y$ eksenine göre yansımadır. S7, Bölüm 4'te aynı bilgiyi görmüştünüz: birbirine dik iki simetri doğrusu bir yarım dönüş verir.
+İspat, $O$'nun her $PP'$ doğru parçasının orta noktası olduğunu gösterir. @fig:mov-half-turn bir üçgeni ve görüntüsünü gösteriyor. Yarım dönüşü S10'daki simetriklerle karşılaştırın. $(x, y) \mapsto (-x, -y)$ kuralı, önce $x$ eksenine göre, sonra $y$ eksenine göre yansımadır. S7, Bölüm 4'te aynı bilgiyi görmüştünüz: birbirine dik iki simetri doğrusu bir yarım dönüş verir.
 
 ::: figure fig:mov-half-turn {fig=s12-mov-half-turn width=0.65}
 Orijin etrafında yarım dönüş, $A(2, 1)$, $B(5, 1)$, $C(3, 3)$ noktalarını $A'(-2, -1)$, $B'(-5, -1)$, $C'(-3, -3)$ noktalarına götürür. Bir noktadan görüntüsüne çizilen her kesikli doğru parçasının orta noktası orijindir.
@@ -50,7 +50,7 @@ Orijin etrafında saat yönünün tersine çeyrek dönüş, $(x, y) \mapsto (-y,
 :::
 
 ::: proof
-$P = (x, y)$ ve $E = (x, 0)$ olsun. $O$'dan $P$'ye gitmek için $x$ ekseni boyunca $O$'dan $E$'ye, sonra $E$'den $P$'ye dik açıyla yürürsünüz. Dönme bu yürüyüşü, $O$'dan $E'$'ye ve $E'$'den $P'$'ye bir yürüyüşe götürür. Hareketlerin temel bilgisine göre iki parçanın uzunlukları aynıdır ve $E'$ köşesi bir dik açıdır.
+$P = (x, y)$ ve $E = (x, 0)$ olsun. $O$'dan $P$'ye gitmek için $x$ ekseni boyunca $O$'dan $E$'ye, sonra $E$'den $P$'ye dik açıyla yürürsünüz. Dönme bu yürüyüşü, $O$'dan $E'$'ye ve $E'$'den $P'$'ye bir yürüyüşe götürür. Hareketlerin temel bilgisine göre iki parçanın uzunlukları aynıdır ve $E'$ köşesindeki açı bir dik açıdır.
 
 Önce @fig:mov-quarter-turn içindeki gibi $x > 0$ ve $y > 0$ olsun. İlk parça $x$ kadar sağa gider, bu yüzden dönmeden sonra $x$ kadar yukarı gider ve $E' = (0, x)$ olur. $E$'de yürüyüş soluna döner ve $y$ kadar yukarı gider. Bir dönme aydınger kâğıdını ters çevirmez, bu yüzden sola dönüş sola dönüş olarak kalır (@prop:mov-sense). $E'$'de yürüyüş yine soluna döner. “Yukarı”nın solu “sola”dır. Böylece $P' = (0 - y, \; x) = (-y, x)$ olur.
 
@@ -64,7 +64,7 @@ Orijin etrafında çeyrek dönüş, $P(4, 2)$ noktasını $P'(-2, 4)$ noktasına
 Çeyrek dönüş, $(1, 0)$ noktasını $(0, 1)$ noktasına götürür, yani pozitif $x$ ekseni üzerindeki bir noktayı pozitif $y$ ekseni üzerindeki bir noktaya. Bu, yönü kontrol etmek için iyi bir yoldur. $(x, y) \mapsto (y, -x)$ kuralı $(1, 0)$ noktasını $(0, -1)$ noktasına götürür: bu, saat yönündeki çeyrek dönüştür, yani saat yönünün tersine $270^\circ$'lik dönmedir.
 
 ::: pitfall pit:mov-quarter-sign (İşaret yeni birinci koordinata konur)
-Bir öğrenci $(3, 5)$ noktasını çeyrek dönüşle döndürür ve $(5, -3)$ yazar. Bu, saat yönündeki dönmedir. $(1, 0)$ ile deneyin: saat yönünün tersine çeyrek dönüş $(0, 1)$ vermelidir. Doğru görüntü $(-5, 3)$'tür: koordinatları değiştirin, sonra yeni birinci koordinatın işaretini değiştirin.
+Bir öğrenci $(3, 5)$ noktasını çeyrek tur döndürür ve $(5, -3)$ yazar. Bu, saat yönündeki dönmedir. $(1, 0)$ ile deneyin: saat yönünün tersine çeyrek dönüş $(0, 1)$ vermelidir. Doğru görüntü $(-5, 3)$'tür: koordinatların yerlerini değiştirin, sonra yeni birinci koordinatın işaretini değiştirin.
 :::
 
 ## Başka bir nokta etrafında dönme
@@ -72,13 +72,13 @@ Bir öğrenci $(3, 5)$ noktasını çeyrek dönüşle döndürür ve $(5, -3)$ y
 Bir dönmenin merkezi orijin olmak zorunda değildir. Merkezi bir öteleme ile orijine taşıyın, orada döndürün ve geri öteleyin.
 
 ::: example ex:mov-turn-about-p ($(2, 1)$ noktası etrafında çeyrek dönüş)
-$A(4, 5)$ noktasını $P(2, 1)$ noktası etrafında çeyrek dönüşle döndürün.
+$A(4, 5)$ noktasını $P(2, 1)$ noktası etrafında çeyrek tur döndürün.
 
-Adım 1. $P$'den $A$'ya gidin: $4 - 2 = 2$ sağa ve $5 - 1 = 4$ yukarı. Yani $P$'den $A$'ya yürüyüş $(2, 4)$'tür.
+Adım 1. $P$'den $A$'ya gidin: $4 - 2 = 2$ sağa ve $5 - 1 = 4$ yukarı. Yani $P$'den $A$'ya $2$ birim sağa ve $4$ birim yukarı gidilir.
 
-Adım 2. Yürüyüşü çeyrek dönüşle döndürün: $(2, 4) \mapsto (-4, 2)$.
+Adım 2. Yürüyüşü çeyrek tur döndürün: $(2, 4) \mapsto (-4, 2)$.
 
-Adım 3. $P$'den $(-4, 2)$ yürüyüşünü yapın: $A' = (2 - 4, \; 1 + 2) = (-2, 3)$.
+Adım 3. $P$'den $4$ birim sola ve $2$ birim yukarı gidin: $A' = (2 - 4, \; 1 + 2) = (-2, 3)$.
 
 Genel olarak, $P(p, q)$ etrafında çeyrek dönüş, $(p + u, \; q + v)$ noktasını $(p - v, \; q + u)$ noktasına götürür.
 :::
@@ -102,8 +102,8 @@ $ABC$ üçgenini $A'B'C'$ üçgenine götüren dönmenin $O$ merkezi, $AA'$ doğ
 :::
 
 ::: check chk:mov-turns
-1. $(5, -2)$ noktasını orijin etrafında bir yarım dönüşle ve bir çeyrek dönüşle döndürün.
+1. $(5, -2)$ noktasını orijin etrafında bir yarım tur, bir de çeyrek tur döndürün.
 2. Orijin etrafında bir çeyrek dönüş bir noktayı $(-3, 7)$ noktasına götürüyor. Bu nokta hangisiydi?
 3. Orijin etrafında iki çeyrek dönüşle aynı işi yapan dönme hangisidir? Kurallarla kontrol edin.
-4. $(6, 1)$ noktasını $(3, 3)$ noktası etrafında bir çeyrek dönüşle döndürün.
+4. $(6, 1)$ noktasını $(3, 3)$ noktası etrafında çeyrek tur döndürün.
 :::

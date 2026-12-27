@@ -1,5 +1,5 @@
 ---
-title: Iki doğruyu kesen bir doğru
+title: İki doğruyu kesen bir doğru
 source: content/S12-geometry-and-transformations/01-angles-and-parallels/03-apl-transversal.md
 source_hash: "db8064be"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -42,7 +42,7 @@ Bir kesenin iki kesişme noktasındaki iki açı, ikisi de iki doğrunun arasın
 - iç ters açılar: $3$ ile $5$, $4$ ile $6$;
 - karşı durumlu açılar: $3$ ile $6$, $4$ ile $5$.
 
-Bazı kitaplar iç ters açılara “ters iç açılar”, karşı durumlu açılara da “aynı yandaki iç açılar” der.
+$1$ ile $7$ ve $2$ ile $8$ numaralı açılara dış ters açılar denir. Bazı kitaplar karşı durumlu açılara “iç karşı durumlu açılar” der.
 
 ## F, Z ve C biçimleri
 
@@ -73,5 +73,5 @@ Bir öğrenci şekilde bir Z görür ve iki açının eşit olduğunu yazar. Z, 
 ::: check chk:apl-transversal
 1. @fig:apl-eight içinde $6$ numaralı açının yöndeşi hangi açıdır? $4$ numaralı açının iç tersi hangi açıdır?
 2. Çiftin adını söyleyin: $3$ ile $6$ numaralı açılar; $5$ ile $1$ numaralı açılar; $5$ ile $7$ numaralı açılar.
-3. Canan şöyle diyor: “@fig:apl-eight içindeki $3$ ve $5$ numaralı açılar iç ters açılardır, bu yüzden eşittir.” Canan haklı mı?
+3. Canan şöyle diyor: “@fig:apl-eight içindeki $3$ ve $5$ numaralı açılar iç ters açılardır, bu yüzden eşittir.” Canan'ın dediği doğru mu?
 :::

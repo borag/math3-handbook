@@ -6,16 +6,16 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir gemi konumunu telsizle limana bildiriyor. @fig:dist-opening içindeki haritada ızgaranın her karesi 1 km $\times$ 1 km büyüklüğündedir. Liman $H(-3, 1)$ noktasında, gemi ise $S(9, 6)$ noktasındadır. Hızlı bir tekne limandan çıkıp doğrudan gemiye gidiyor. Ne kadar yol almalıdır?
+Bir gemi konumunu telsizle limana bildiriyor. @fig:dist-opening içindeki haritada ızgaranın her karesi 1 km $\times$ 1 km büyüklüğündedir. Liman $L(-3, 1)$ noktasında, gemi ise $G(9, 6)$ noktasındadır. Hızlı bir tekne limandan çıkıp doğrudan gemiye gidiyor. Ne kadar yol almalıdır?
 
 ::: figure fig:dist-opening {fig=s12-dist-opening width=0.6}
-1 km'lik ızgarası olan bir harita. Liman $H(-3, 1)$ noktasında, gemi $S(9, 6)$ noktasındadır. Kesikli doğru parçası teknenin düz yoludur.
+1 km'lik ızgarası olan bir harita. Liman $L(-3, 1)$ noktasında, gemi $G(9, 6)$ noktasındadır. Kesikli doğru parçası teknenin düz yoludur.
 :::
 
-$HS$ doğru parçası bir ızgara doğrusunun üzerinde değildir, bu yüzden onun boyunca kareleri sayamazsınız. S10'da yalnızca yatay ya da düşey bir doğru boyunca uzaklıkları buldunuz. Bu bölümde, Bölüm 9'daki Pisagor bağıntısını kullanarak herhangi iki nokta arasındaki uzaklığı koordinatlarından bulacaksınız. Aynı fikirle bir doğru parçasının orta noktasını bulacak, bir çemberin denklemini yazacak ve bir kutuya sığan en uzun çubuğu bulacaksınız.
+$LG$ doğru parçası bir ızgara doğrusunun üzerinde değildir, bu yüzden onun boyunca kareleri sayamazsınız. S10'da yalnızca yatay ya da düşey bir doğru boyunca uzaklıkları buldunuz. Bu bölümde, Bölüm 9'daki Pisagor bağıntısını kullanarak herhangi iki nokta arasındaki uzaklığı koordinatlarından bulacaksınız. Aynı fikirle bir doğru parçasının orta noktasını bulacak, bir çemberin denklemini yazacak ve bir kutuya sığan en uzun çubuğu bulacaksınız.
 
 ::: note {for=teachers}
-Bu bölüm, S10'daki koordinat düzlemini Pisagor bağıntısına bağlar. Uzaklık formülü, dik kenarları ızgara doğruları üzerinde olan tek bir dik üçgenden çıkar. Orta nokta formülü yalnızca söylenmez, ispatlanır: iki yarı, uzaklık formülüne göre eşittir ve nokta, üçgen eşitsizliği sayesinde doğru parçasının üzerindedir. Çember, bu derslerde denklemi olan ilk eğridir; S15 ve S23 onu kullanır. Öğrenciler negatif bir farkın karesini alırken sık sık işareti kaybeder ve $(y + 1)^2$ ifadesini merkez $y = 1$ üzerindeymiş gibi okur. Her hata için bir tuzak kutusu vardır. Kodaira [@kodaira1996] aynı formülleri Japonya'nın 10. sınıfında verir.
+Bu bölüm, S10'daki koordinat düzlemini Pisagor bağıntısına bağlar. Uzaklık formülü, dik kenarları ızgara doğruları üzerinde olan tek bir dik üçgenden çıkar. Orta nokta formülü yalnızca söylenmez, ispatlanır: iki yarı, uzaklık formülüne göre eşittir ve nokta, üçgen eşitsizliği sayesinde doğru parçasının üzerindedir. Çember, bu derslerde denklemi olan ilk eğridir; S15 ve S23 onu kullanır. Öğrenciler negatif bir farkın karesini alırken sık sık işareti kaybeder ve $(y + 1)^2$ ifadesini merkez $y = 1$ üzerindeymiş gibi okur. Her hata için bir “Dikkat” kutusu vardır. Kodaira [@kodaira1996] aynı formülleri Japonya'nın 10. sınıfında verir.
 :::
 
 ## Hedefler

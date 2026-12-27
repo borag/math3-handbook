@@ -10,7 +10,7 @@ Bir kurşun kalem, iki ucu üçgen olan bir çikolata ve bir oda birer prizmadı
 
 ## Taban ve yükseklik
 
-S7, Bölüm 11'de gördüğünüz gibi bir [[prism|prizma]]nın aynı çokgen olan iki ucu ve ucun her kenarı için bir dikdörtgen yüzü vardır. Bu bölümde uçlardan herhangi birine prizmanın tabanı diyoruz. Tabanın alanını $B$ ile yazıyoruz. Prizmanın $h$ yüksekliği, iki ucu arasındaki uzaklıktır.
+S7, Bölüm 11'de gördüğünüz gibi bir [[prism|prizma]]nın birbirine eş çokgenler olan iki ucu ve ucun her kenarı için bir dikdörtgen yüzü vardır. Bu bölümde uçlardan herhangi birine prizmanın tabanı diyoruz. Tabanın alanını $B$ ile yazıyoruz. Prizmanın $h$ yüksekliği, iki ucu arasındaki uzaklıktır.
 
 @fig:cyl-parts içindeki resme bakın. Birinci prizma bir ucunun üzerinde durur, bu yüzden tabanı altta ve üsttedir. İkinci prizma bir ev biçimindedir ve yan yatar. Tabanı evin ucundaki beşgendir, yerdeki dikdörtgen değil. Yüksekliği evin uzunluğudur.
 
@@ -18,7 +18,7 @@ S7, Bölüm 11'de gördüğünüz gibi bir [[prism|prizma]]nın aynı çokgen ol
 (a) Her ucu üçgen olan dik bir prizma. Üst uç bir $B$ tabanıdır ve $h$ yüksekliktir. (b) Yan yatan, ev biçimindeki bir prizma. $B$ tabanı öndeki beşgendir, $h$ yüksekliği de prizmanın uzunluğudur.
 :::
 
-Bir prizmanın tabanını bulmak için aynı çokgen olan ve karşılıklı duran iki yüz arayın. Prizmada böyle birden fazla çift varsa, bir kutuda olduğu gibi, istediğiniz çifti seçebilirsiniz. Bir kutuda üç çift eş dikdörtgen vardır, bu yüzden bir kutunun her yüzü taban olabilir.
+Bir prizmanın tabanını bulmak için birbirine eş çokgenler olan ve karşılıklı duran iki yüz arayın. Prizmada böyle birden fazla çift varsa, bir kutuda olduğu gibi, istediğiniz çifti seçebilirsiniz. Bir kutuda üç çift eş dikdörtgen vardır, bu yüzden bir kutunun her yüzü taban olabilir.
 
 S7'deki prizmaların yan yüzleri dikdörtgendir. Bu prizmalar diktir: yan ayrıtlar uçlarla dik açı yapar. Bu bölümün ilerleyen kısımlarında bir prizmanın üst ucunu yana da iteceğiz. O zaman yan yüzler paralelkenar olur ve prizma eğilir. Böyle bir prizmaya eğik prizma deriz. Yüksekliği yine iki ucunun düzlemleri arasındaki uzaklıktır ve bu düzlemlere dik ölçülür.
 
@@ -33,7 +33,7 @@ Bir cismin **kesit**i, bir düzlemin cismi kestiği yerdeki düz şekildir.
 Bir cismin, onu kesen her düzlem için bir tane olmak üzere birçok kesiti vardır. Bir prizma için en yararlı düzlemler tabana paraleldir. @fig:cyl-cross-section, her ucu düzgün beşgen olan bir prizmayı ve bir silindiri gösteriyor. Tabana paralel bir düzlem her cismi, tabanın bir kopyası olan bir şekilde keser.
 
 ::: figure fig:cyl-cross-section {fig=s12-cyl-cross-section width=0.8}
-Tabana paralel bir düzlemle (kesikli çizgi) kesilen cisimler. (a) Her ucu beşgen olan bir prizmanın kesiti, uçlara eşit bir beşgendir. (b) Bir silindirin kesiti, uçlara eşit bir dairedir.
+Tabana paralel bir düzlemle (kesikli çizgi) kesilen cisimler. (a) Her ucu beşgen olan bir prizmanın kesiti, uçlara eş bir beşgendir. (b) Bir silindirin kesiti, uçlara eş bir dairedir.
 :::
 
 ::: proposition prop:cyl-same-section (Bir prizmanın kesitleri)
@@ -61,6 +61,6 @@ Bir prizmanın başka kesimleri başka biçimlerde olabilir. Bir küpü üç kö
 
 ::: check chk:cyl-prisms
 1. Her ucu üçgen olan ve 20 cm uzunluğunda bir çikolatanın tabanı nedir ve yüksekliği nedir?
-2. Bir kutu 5 cm, 4 cm ve 3 cm boyutlarındadır. Taban olabilecek üç yüz çiftini adlandırın ve her biri için yüksekliği verin.
+2. Bir kutu 5 cm × 4 cm × 3 cm boyutlarındadır. Taban olabilecek üç yüz çiftini adlandırın ve her biri için yüksekliği verin.
 3. Ayrıtları 4 cm olan bir küp, alt yüzüne paralel ve onun 1 cm üstündeki bir düzlemle kesiliyor. Kesitin biçimi nedir ve alanı kaçtır?
 :::

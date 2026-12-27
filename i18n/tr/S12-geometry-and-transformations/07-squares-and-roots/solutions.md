@@ -77,7 +77,7 @@ $(-3)^3 = -27$, $\sqrt[3]{1000} = 10$, $\sqrt[3]{-125} = -5$ ve $\sqrt[3]{0.008}
 :::
 
 ::: solution exr:sqr-fence
-@sec:sqr-between içinde $6.32^2 = 39.9424$ ve $6.33^2 = 40.0689$ değerlerinden $6.32 < \sqrt{40} < 6.33$ bulduk. Yani kenar, iki ondalık basamağa kadar $6.32$ m'dir. Çitin 4 kenarı vardır, bu yüzden uzunluğu $4 \cdot 6.32 = 25.28$ m ile $4 \cdot 6.33 = 25.32$ m arasındadır. En yakın metreye yuvarlanınca bahçeye 25 m çit gerekir.
+@sec:sqr-between içinde $6.32^2 = 39.9424$ ve $6.33^2 = 40.0689$ değerlerinden $6.32 < \sqrt{40} < 6.33$ bulduk. Yani kenar, yüzde birler basamağına kadar $6.32$ m'dir. Çitin 4 kenarı vardır, bu yüzden uzunluğu $4 \cdot 6.32 = 25.28$ m ile $4 \cdot 6.33 = 25.32$ m arasındadır. En yakın metreye yuvarlanınca bahçeye 25 m çit gerekir.
 :::
 
 ::: solution exr:sqr-use-product
@@ -89,7 +89,7 @@ $(-3)^3 = -27$, $\sqrt[3]{1000} = 10$, $\sqrt[3]{-125} = -5$ ve $\sqrt[3]{0.008}
 :::
 
 ::: solution exr:sqr-order
-Her sayıyı bir kök olarak yazın: $7 = \sqrt{49}$ ve $7.2 = \sqrt{51.84}$, ayrıca $\left(\sqrt{7}\right)^2 = 7$. $48 < 49 < 50 < 51.84$ olduğundan @prop:sqr-root-order şunu verir:
+Her sayıyı bir karekök olarak yazın: $7 = \sqrt{49}$ ve $7.2 = \sqrt{51.84}$, ayrıca $\left(\sqrt{7}\right)^2 = 7$. $48 < 49 < 50 < 51.84$ olduğundan @prop:sqr-root-order şunu verir:
 $$
 \sqrt{48} < \left(\sqrt{7}\right)^2 < \sqrt{50} < 7.2.
 $$
@@ -101,9 +101,9 @@ $$
 :::
 
 ::: solution exr:sqr-primes
-1. $324 = 2^2 \cdot 3^4$. Her üs çifttir, bu yüzden 324 bir karedir ve $\sqrt{324} = 2 \cdot 3^2 = 18$.
-2. $1000 = 2^3 \cdot 5^3$. Üsler tek sayıdır, bu yüzden 1000 bir kare değildir. Ayrıca $31^2 = 961$ ve $32^2 = 1024$.
-3. $2025 = 3^4 \cdot 5^2$, bu yüzden bir karedir ve $\sqrt{2025} = 3^2 \cdot 5 = 45$.
+1. $324 = 2^2 \cdot 3^4$. Her üs çifttir, bu yüzden 324 tam karedir ve $\sqrt{324} = 2 \cdot 3^2 = 18$.
+2. $1000 = 2^3 \cdot 5^3$. Üsler tek sayıdır, bu yüzden 1000 tam kare değildir. Ayrıca $31^2 = 961$ ve $32^2 = 1024$.
+3. $2025 = 3^4 \cdot 5^2$, bu yüzden tam karedir ve $\sqrt{2025} = 3^2 \cdot 5 = 45$.
 :::
 
 ::: solution exr:sqr-tiles
@@ -130,11 +130,11 @@ Kenar $\sqrt{30.25} = 5.5$ m'dir, çünkü $5.5^2 = 30.25$. Bu 550 cm'dir ve $55
 :::
 
 ::: hint exr:sqr-gap
-$n^2 + 1$ ile $(n + 1)^2 - 1$ arasındaki sayıları sayın. İkinci kısım için aralarında bir kare sayı $m^2$ alın ve @prop:sqr-root-order sonucunu kullanın.
+$n^2 + 1$ ile $(n + 1)^2 - 1$ arasındaki sayıları sayın. İkinci madde için aralarında bir tam kare sayı $m^2$ alın ve @prop:sqr-root-order sonucunu kullanın.
 :::
 
 ::: solution exr:sqr-gap
-Sayılar $n^2 + 1, n^2 + 2$ ve böyle devam ederek $(n + 1)^2 - 1$'e kadar gider. Bunların sayısı $(n + 1)^2 - 1 - n^2 = 2n$'dir, çünkü $(n + 1)^2 = n^2 + 2n + 1$. Bunlardan birinin, $m \ge 0$ olmak üzere, bir kare sayı $m^2$ olduğunu varsayın. O zaman $n^2 < m^2 < (n + 1)^2$ olur ve @prop:sqr-root-order gereği $n < m < n + 1$. $n$ ile $n + 1$ arasında hiçbir doğal sayı yoktur, bu yüzden bu olanaksızdır.
+Sayılar $n^2 + 1, n^2 + 2$ ve böyle devam ederek $(n + 1)^2 - 1$'e kadar gider. Bunların sayısı $(n + 1)^2 - 1 - n^2 = 2n$'dir, çünkü $(n + 1)^2 = n^2 + 2n + 1$. Bunlardan birinin, $m \ge 0$ olmak üzere, bir tam kare sayı $m^2$ olduğunu varsayın. O zaman $n^2 < m^2 < (n + 1)^2$ olur ve @prop:sqr-root-order gereği $n < m < n + 1$. $n$ ile $n + 1$ arasında hiçbir doğal sayı yoktur, bu yüzden bu olanaksızdır.
 :::
 
 ::: hint exr:sqr-root-size
@@ -158,9 +158,9 @@ Kenarları $a$ ve $b$ olan dikdörtgenin alanı $ab$'dir. Kenarı $\sqrt{ab}$ ol
 :::
 
 ::: hint exr:sqr-square-and-cube
-Bir kareyi ve bir küpü asal sayıların çarpımı olarak yazın. Her üs hakkında ne söyleyebilirsiniz?
+Bir tam kare sayıyı ve bir tam küp sayıyı asal sayıların çarpımı olarak yazın. Her üs hakkında ne söyleyebilirsiniz?
 :::
 
 ::: solution exr:sqr-square-and-cube
-Bir kare sayıda her asalın üssü çifttir. Bir küp sayıda her asalın üssü 3'ün katıdır. İkisi birden olan bir sayıda her üs 6'nın katıdır, yani sayı bir $m$ doğal sayısı için $m^6$ biçimindedir. Bu sayılar $1, 64, 729, 4096$ ve böyle devam eder. Yani 64'ten sonraki sayı $729 = 3^6 = 27^2 = 9^3$'tür.
+Bir tam kare sayıda her asalın üssü çifttir. Bir tam küp sayıda her asalın üssü 3'ün katıdır. İkisi birden olan bir sayıda her üs 6'nın katıdır, yani sayı bir $m$ doğal sayısı için $m^6$ biçimindedir. Bu sayılar $1, 64, 729, 4096$ ve böyle devam eder. Yani 64'ten sonraki sayı $729 = 3^6 = 27^2 = 9^3$'tür.
 :::

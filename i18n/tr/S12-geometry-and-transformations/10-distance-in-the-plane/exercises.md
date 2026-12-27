@@ -55,7 +55,7 @@ Bir öğrenci $(-3, 2)$ ile $(9, -3)$ arasındaki uzaklığı $\sqrt{(9 - 3)^2 +
 
 1. Üç kenarın karelerini bulun.
 2. Üçgen dar açılı mı, dik mi, geniş açılı mı? @thm:pyth-angle-test sonucunu kullanın.
-3. Çevre uzunluğunu bir ondalık basamağa kadar bulun.
+3. Çevre uzunluğunu onda birler basamağına kadar bulun.
 :::
 
 ::: exercise exr:dist-unknown {level=2}
@@ -112,4 +112,4 @@ $x^2 + y^2 = 50$ çemberi üzerindeki koordinatları tam sayı olan bütün nokt
 - İki noktanın sırası neden uzaklığı değiştirmez? Neden farkları değiştirir?
 - İki noktanın uzaklığı $\sqrt{13}$'tür. İki noktanın da koordinatları tam sayı olabilir mi? Koordinatları tam sayı olan iki noktanın uzaklığı $\sqrt{3}$ olabilir mi?
 - Bir çemberin denkleminde neden uzaklıkları değil de uzaklıkların karelerini karşılaştırırız?
-- Küçük proje: sınıfınızın planını kareli kâğıda çizin, 1 kare 50 cm olsun. Orijini bir köşeye koyun. Kapının, sıranızın ve tahtanın koordinatlarını verin. Sıranızdan kapıya olan düz uzaklığı uzaklık formülüyle bulun, sonra şeritmetreyle ölçün. İki değer birbirine ne kadar yakın?
+- Küçük proje: sınıfınızın planını kareli kâğıda çizin, 1 kare 50 cm olsun. Orijini bir köşeye koyun. Kapının, sıranızın ve tahtanın koordinatlarını verin. Sıranızdan kapıya olan düz uzaklığı uzaklık formülüyle bulun, sonra şerit metreyle ölçün. İki değer birbirine ne kadar yakın?

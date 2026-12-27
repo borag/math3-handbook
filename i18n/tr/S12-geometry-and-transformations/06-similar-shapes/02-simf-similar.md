@@ -11,7 +11,7 @@ Bir fotoğrafın ve büyütülmüş hâlinin biçimi aynıdır. Bir haritanın v
 ## Aynı biçim
 
 ::: definition def:simf-similar (Benzer şekiller)
-Bir büyütme ve ardından gelen bir öteleme, yansıma ve dönme zinciri bir şekli ötekinin üzerine taşıyorsa iki şekil benzerdir. Bunlara **benzer şekiller** deriz. Büyütmenin ölçek çarpanı, birinci şekilden ikinci şekle ölçek çarpanıdır.
+Bir büyütme ve ardından gelen bir öteleme, yansıma ve dönme zinciri bir şekli ötekinin üzerine taşıyorsa iki şekil benzerdir. Bunlara **benzer şekiller** deriz. Büyütmenin ölçek çarpanı, ikinci şeklin uzunluklarının birinci şeklin uzunluklarına oranıdır. Buna benzerlik oranı da denir.
 :::
 
 $ABC$ üçgeni $DEF$ üçgenine benzerse ve hareketler $A$'yı $D$'ye, $B$'yi $E$'ye, $C$'yi $F$'ye taşıyorsa $ABC \sim DEF$ yazarız. Bölüm 5'teki $\cong$ gibi, harflerin sırası hangi köşelerin karşılık geldiğini söyler. @fig:simf-chain iki adımı gösteriyor.

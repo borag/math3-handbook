@@ -14,7 +14,7 @@ Her köşesinde bir cıvata olan çubuk çerçeveler. 4, 3 ve 3 uzunluğundaki �
 
 Üç çubuk neden biçimi sabitler, dört çubuk neden sabitlemez? Bir üçgenin üç kenarının uzunluğu, bütün açılarını belirler. Bu bir teoremdir ve bu bölüm onu ispatlar. Köprüler, çatılar ve vinçler bu nedenle çelikten üçgenler kullanır.
 
-Bölüm 3'te üçgenleri üç kenardan, iki kenardan ve aralarındaki açıdan, bir kenardan ve iki açıdan çizdiniz. Her seferinde tek bir üçgen çıktı. Bu bölümde, böyle eşit elemanlara sahip iki üçgenin birbirinin kopyası olduğunu ispatlayacaksınız. Sonra bu kuralları, Bölüm 3'teki çizimleri ve S7'de ölçtüğünüz dörtgenlerle ilgili bilgileri ispatlamak için kullanacaksınız.
+Bölüm 3'te üçgenleri üç kenardan, iki kenardan ve aralarındaki açıdan, bir kenardan ve iki açıdan çizdiniz. Her seferinde tek bir üçgen çıktı. Bu bölümde, böyle eşit elemanlara sahip iki üçgenin birbirinin kopyası olduğunu ispatlayacaksınız. Sonra bu kuralları, Bölüm 3'teki çizimleri ve dörtgenlerin S7'de ölçtüğünüz özelliklerini ispatlamak için kullanacaksınız.
 
 ::: note {for=teachers}
 Ötelemeler, yansımalar ve dönmeler bir şekli ötekinin üzerine taşıyorsa iki şekil eştir. Bölüm iki bilgiyi hazır alır: hareketler uzunlukları ve açıları korur (Bölüm 4) ve açıölçer bilgisi (Bölüm 1). Hareketlerle KAK ve AKA kurallarını, Öklid'in I. Kitabının 4. önermesindeki yolla ispatlar. Sonra ikizkenar üçgenin taban açılarını KAK ile, orta dikmenin özelliğini ve KKK kuralını ispatlar. Sık yapılan hatalar şunlardır: $ABC \cong DEF$ ifadesindeki harfleri yanlış sırayla okumak, AAA ya da KKA'yı bir kural olarak kullanmak ve birbirine benziyor diye iki üçgeni eş saymak. Kiselev [@kiselev2006] kuralları aynı sırayla verir, Jacobs [@jacobs2003] işaretli şekillerle birçok alıştırma sunar.
@@ -28,7 +28,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - iki üçgenin eş olduğunu KAK, AKA ve KKK kurallarıyla ispatlamak, AAA ve KKA'nın neden kural olmadığını açıklamak;
 - ikizkenar üçgenin taban açılarının eşit olduğunu ve bunun karşıtını ispatlamak;
 - bir noktanın, ancak ve ancak $A$'ya ve $B$'ye eşit uzaklıktaysa $AB$ doğru parçasının orta dikmesi üzerinde olduğunu ispatlamak ve bunu Bölüm 3'teki çizimleri açıklamak için kullanmak;
-- paralelkenarların, dikdörtgenlerin, eşkenar dörtgenlerin ve deltoitlerin kenarları, açıları ve köşegenleri hakkındaki bilgileri ispatlamak.
+- paralelkenarların, dikdörtgenlerin, eşkenar dörtgenlerin ve deltoitlerin kenarları, açıları ve köşegenleriyle ilgili özellikleri ispatlamak.
 
 ## Başlamadan önce
 

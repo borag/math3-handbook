@@ -15,7 +15,7 @@ Hiç kesişmeyen iki sokak ve ikisini de kesen bir cadde. $A$'da açı $65^\circ
 Açıyı evde bulabilir. Bu bölümde doğruların kesiştiği yerdeki açıların adlarını ve onları birbirine bağlayan bilgileri öğreneceksiniz. Paralel doğrularla ilgili tek bir bilgi ve birkaç kısa ispatla, ölçülmüş tek bir açı resimdeki sekiz açının hepsini verir.
 
 ::: note {for=teachers}
-Bu, kitaptaki ispatlı ilk bölümdür ve ispatları bilerek kısa tutulmuştur. Bir bilgi ispatsız kabul edilir: paralel doğrularda yöndeş açılar eşittir. Bu, Öklid'in beşinci postülasının bir okul biçimidir [@joyce1996c] ve S16 onu yeniden aksiyomlardan kurar. Bölümdeki her şey bu bilgiden ispatlanır. Sık yapılan bir hata, eşit açıları paralel olmayan doğrularda kullanmaktır. Her açının gerekçesini isteyin: “Onu hangi bilgi veriyor ve doğrular paralel mi?” Bilgilerin sırası Kiselev'i [@kiselev2006] izler. Bu kitapta iki paralel doğru her zaman birbirinden farklı iki doğrudur, yani bir doğru kendisine paralel değildir.
+Bu, kitaptaki ispatlı ilk bölümdür ve ispatları bilerek kısa tutulmuştur. Bir bilgi ispatsız kabul edilir: paralel doğrularda yöndeş açılar eşittir. Bu, Öklid'in beşinci postülatının okul için yazılmış biçimidir [@joyce1996c] ve S16 onu yeniden aksiyomlardan kurar. Paralel doğrularla ilgili öbür sonuçlar bu bilgiden ispatlanır. Sık yapılan bir hata, eşit açıları paralel olmayan doğrularda kullanmaktır. Her açının gerekçesini isteyin: “Onu hangi bilgi veriyor ve doğrular paralel mi?” Bilgilerin sırası Kiselev'i [@kiselev2006] izler. Bu kitapta iki paralel doğru her zaman birbirinden farklı iki doğrudur, yani bir doğru kendisine paralel değildir.
 :::
 
 ## Hedefler
@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-S7'den [[angle-turn|açıları]] ve derece cinsinden ölçülerini, $180^\circ$'lik [[straight-angle]] ile $90^\circ$'lik [[right-angle]] bilmeniz gerekir. Yine S7'den [[perpendicular]] doğruları ve [[parallel]] doğruları, ayrıca gönye ile cetvelle paralel doğru çizmeyi bilmeniz gerekir. S11'den $3x + 30 = 180$ gibi bir [[equation]] çözmeyi bilmeniz gerekir.
+S7'den [[angle-turn|açıları]] ve derece cinsinden ölçülerini, $180^\circ$'lik [[straight-angle]] ile $90^\circ$'lik [[right-angle]] kavramlarını bilmeniz gerekir. Yine S7'den [[perpendicular]] doğruları ve [[parallel]] doğruları, ayrıca gönye ile cetvelle paralel doğru çizmeyi bilmeniz gerekir. S11'den $3x + 30 = 180$ gibi bir [[equation]] çözmeyi bilmeniz gerekir.

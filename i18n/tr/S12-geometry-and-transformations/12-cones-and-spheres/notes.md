@@ -8,11 +8,11 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Bir koninin hacminin, aynı tabanlı silindirin hacminin üçte biri olduğu kuralı eskidir. Yunan düşünür Demokritos, yaklaşık 2400 yıl önce bu kuralı piramit ve koni için söyledi. Yunanlıların sonradan istediği biçimde onu ispatlamadı [@heath1921v1]. Arşimet, her iki kuralı ilk ispatlayanın Eudoksos olduğunu yazar [@heath1897]. Öklid, *Öğeler*'in XII. kitabında bir ispat verir: Kısım 1'de yaptığımız gibi, üçgen tabanlı bir prizmayı hacimleri eşit üç piramide keser [@heath1908].
+Bir koninin hacminin, aynı tabanlı silindirin hacminin üçte biri olduğu kuralı eskidir. Yunan düşünür Demokritos, yaklaşık 2400 yıl önce bu kuralı piramit ve koni için söyledi. Yunanlıların sonradan istediği biçimde onu ispatlamadı [@heath1921v1]. Arşimet, her iki kuralı ilk ispatlayanın Eudoksos olduğunu yazar [@heath1897]. Öklid, *Elemanlar*'ın XII. kitabında bir ispat verir: Kısım 1'de yaptığımız gibi, üçgen tabanlı bir prizmayı hacimleri eşit üç piramide keser [@heath1908].
 
 Çin'de *Matematik Sanatı Üzerine Dokuz Bölüm*, piramitlerin, konilerin ve ucu sivri diğer cisimlerin hacimleri için kurallar içerir. 263 yılında Liu Hui, bir kutuyu piramitlere keserek ve parçaları birbirine uydurarak $\frac{1}{3}$ çarpanını açıkladı [@shen1999]. Yaklaşık iki yüz yıl sonra Zu Geng, bu kitabın Cavalieri ilkesi dediği ilkeyle kürenin hacmini buldu [@oconnor2003zg].
 
-Arşimet, kürenin hacmini ve yüzey alanını *Küre ve Silindir Üzerine* adlı kitabında buldu [@heath1897]. Kürenin hacminin, onu saran silindirin hacminin üçte ikisi olduğunu ve yüzeyinin alanının silindirin eğri yan yüzünün alanına eşit olduğunu ispatladı.
+Arşimet, kürenin hacmini ve yüzey alanını *Küre ve Silindir Üzerine* adlı kitabında buldu [@heath1897]. Kürenin hacminin, onu saran silindirin hacminin üçte ikisi olduğunu ve yüzeyinin alanının silindirin yanal alanına eşit olduğunu ispatladı.
 
 ::: note {for=history}
 Biliyor musunuz? Arşimet, arkadaşlarından mezarına, hacimleri arasındaki oran $2 : 3$ olan, bir silindirin içinde bir küre koymalarını istedi. MÖ 212'de Siraküza'da öldü. Yaklaşık 137 yıl sonra Romalı Cicero mezarı aradı ve çalıların altında buldu, çünkü küçük bir sütunun üzerinde küreyi ve silindiri gördü [@heath1897].

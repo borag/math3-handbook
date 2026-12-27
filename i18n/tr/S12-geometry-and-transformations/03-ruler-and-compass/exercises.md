@@ -73,7 +73,7 @@ Her üçgende her kenarın, öbür iki kenarın farkından uzun olduğunu ispatl
 :::
 
 ::: exercise exr:ruc-three-points {level=3}
-Bir doğru üzerinde olmayan üç nokta, $A$, $B$ ve $C$ işaretleyin. $A$'ya olduğu kadar $B$'ye, $B$'ye olduğu kadar $C$'ye uzak olan bir $O$ noktası çizin. Sonra merkezi $O$ olan ve $A$'dan geçen çemberi çizin. Bu çemberin neden $B$ ve $C$'den de geçtiğini @prop:ruc-equidistant ile açıklayın.
+Bir doğru üzerinde olmayan üç nokta, $A$, $B$ ve $C$ işaretleyin. $A$, $B$ ve $C$ noktalarına eşit uzaklıkta olan $O$ noktasını çizin. Sonra merkezi $O$ olan ve $A$'dan geçen çemberi çizin. Bu çemberin neden $B$ ve $C$'den de geçtiğini @prop:ruc-equidistant ile açıklayın.
 :::
 
 ::: exercise exr:ruc-square {level=3}

@@ -20,7 +20,7 @@ $O$ noktası etrafında bir yarım dönüş $ABC$ üçgenini kesikli çizgili ü
 Bir öteleme, bir yansıma, bir dönme ya da bunlardan birkaçı art arda yapılınca ilk şekil ikinci şeklin üzerine gidiyorsa bu iki şekle **eş şekiller** denir. $F \cong G$ yazarız ve “$F$, $G$'ye eştir” deriz.
 :::
 
-Her hareket uzunlukları ve açıları korur, bunu @prop:mov-basic gösterir. Art arda yapılan hareketler de korur: her adım korur, bütün zincir de korur. Bir hareketler zincirini geri alan hareket yine bir hareketler zinciridir, bunu @sec:mov-what-stays kısmının sonu gösterir. Bu yüzden $F \cong G$ ise $G \cong F$ olur. Ayrıca $F \cong G$ ve $G \cong H$ ise $F \cong H$ olur: önce birinci zinciri, sonra ikinci zinciri uygularız.
+Her hareket uzunlukları ve açıları korur, bunu @prop:mov-basic gösterir. Art arda yapılan hareketler de korur: her adım korur, bütün zincir de korur. Bir hareketler zincirinin tersi yine bir hareketler zinciridir, bunu @sec:mov-what-stays kısmının sonu gösterir. Bu yüzden $F \cong G$ ise $G \cong F$ olur. Ayrıca $F \cong G$ ve $G \cong H$ ise $F \cong H$ olur: önce birinci zinciri, sonra ikinci zinciri uygularız.
 
 Eş iki şekil eşit değildir. Bunlar iki ayrı yerdeki iki ayrı nokta kümesidir. Bu yüzden $F = G$ yazmayız. Uzunluk ve açı ölçüsü gibi sayılar için $=$ yazarız, örneğin $AB = DE$. Şekiller için $\cong$ yazarız, örneğin $F \cong G$. İki doğru parçası ancak uzunlukları aynıysa eştir, bu yüzden doğru parçaları için eşit uzunlukları yazarız.
 
@@ -62,7 +62,7 @@ Adım 3. Eşit kenarlar $AB = PQ$ (bir çizgi), $BC = QR$ (iki çizgi) ve $CA = 
 Aynı eşliğin başka yazılışları da vardır. $BCA \cong QRP$ aynı şeyi söyler, çünkü $B$ yine $Q$'ya, $C$ yine $R$'ye ve $A$ yine $P$'ye gider. Ama $ABC \cong QPR$ başka bir ifadedir ve burada yanlıştır.
 
 ::: pitfall pit:cng-order (Yanlış sırada harfler)
-Bir öğrenci $ABC$ ve $PQR$ gibi iki eş üçgen görür ve harfler alfabe sırasında geldiği için $ABC \cong PQR$ yazar. Harfler hareketleri izlemelidir. Önce eşit açı çiftlerini ya da eşit kenar çiftlerini bulun, sonra harfleri karşılıklı sırayla yazın.
+Bir öğrenci $ABC$ ve $PQR$ gibi iki eş üçgen görür ve harfler alfabe sırasında geldiği için $ABC \cong PQR$ yazar. Oysa eşit açılar $A$ ile $Q$'da, $B$ ile $R$'de, $C$ ile $P$'deyse doğrusu $ABC \cong QRP$'dir. Harfler hareketleri izlemelidir. Önce eşit açı çiftlerini ya da eşit kenar çiftlerini bulun, sonra harfleri karşılıklı sırayla yazın.
 :::
 
 ## Eşlik, eşit elemanların ispatıdır

@@ -13,7 +13,7 @@ Bir fotoğraf 2 ölçek çarpanıyla büyütüldüğünde kâğıdın alanı 2 k
 @fig:simf-area-triangle bir üçgeni ve onun $B$ köşesinden 2 ölçek çarpanıyla yapılan büyütmesini gösteriyor. Taban iki katına çıkar, yükseklik de iki katına çıkar.
 
 ::: figure fig:simf-area-triangle {fig=s12-simf-area-triangle width=0.5}
-$ABC$ üçgeni ve onun $B$ noktasından 2 ölçek çarpanıyla yapılan büyütmesi $A'BC'$. Yüksekliğin ayağı $H$, $H'$ noktasına gider. Taban ve yükseklik ikisi de iki katına çıkar, bu yüzden alan $2 \times 2 = 4$ kat büyür.
+$ABC$ üçgeni ve onun $B$ noktasından 2 ölçek çarpanıyla yapılan büyütmesi $A'BC'$. Yüksekliğin ayağı $H$, $H'$ noktasına gider. Taban ve yükseklik ikisi de iki katına çıkar, bu yüzden alan $2 \times 2 = 4$ katına çıkar.
 :::
 
 ::: theorem thm:simf-area (Benzer şekillerin alanı)
@@ -38,13 +38,13 @@ $$
 Sık yapılan bir hata, alanı $k$ ile çarpmaktır. Uzunluklar $k$ ile değişir, ama bir alan iki yönde uzunluk içerir, bu yüzden $k \times k$ ile değişir.
 
 ::: example ex:simf-photo (Bir fotoğrafı büyütmek)
-Bir fotoğraf 10 cm ile 15 cm boyutlarında. 3 ölçek çarpanıyla büyütülüyor. Büyütme kaç kat kâğıt ister?
+Bir fotoğraf 10 cm × 15 cm boyutlarında. 3 ölçek çarpanıyla büyütülüyor. Büyütme, fotoğrafın kaç katı kâğıt ister?
 
-Adım 1. Büyütme 30 cm ile 45 cm boyutlarındadır.
+Adım 1. Büyütme 30 cm × 45 cm boyutlarındadır.
 
 Adım 2. Alanlar $10 \times 15 = 150$ cm$^2$ ve $30 \times 45 = 1350$ cm$^2$'dir.
 
-Adım 3. $1350 \div 150 = 9 = 3^2$. Büyütme 3 kat değil, 9 kat kâğıt ister.
+Adım 3. $1350 \div 150 = 9 = 3^2$. Büyütme, fotoğrafın 3 katı değil, 9 katı kâğıt ister.
 :::
 
 ## Hacim
@@ -72,7 +72,7 @@ Adım 2. Hacim $2^3 = 8$ ile çarpılır. Büyük teneke $8 \times 0.3 = 2.4$ L 
 
 ## Her çemberin pi sayısı aynıdır
 
-S7'de yuvarlak nesneleri ölçmüş ve çemberin uzunluğunun çapa bölümünün her seferinde yaklaşık 3.14 olduğunu bulmuştunuz (@sec:circum-pi). S7 bir gerekçe vermişti: iki kat büyük çizilen bir çemberin bütün uzunlukları iki kat uzundur. Şimdi bu gerekçeyi kesin hâle getirebiliriz. @fig:simf-same-pi fikri gösteriyor.
+S7'de yuvarlak nesneleri ölçmüş ve çemberin uzunluğunun çapa bölümünün her seferinde yaklaşık 3.14 olduğunu bulmuştunuz (@sec:circum-pi). S7 bir gerekçe vermişti: iki katı büyüklükte çizilen bir çemberin bütün uzunlukları iki katına çıkar. Şimdi bu gerekçeyi kesin hâle getirebiliriz. @fig:simf-same-pi fikri gösteriyor.
 
 ::: figure fig:simf-same-pi {fig=s12-simf-same-pi width=0.4}
 Merkezi aynı $O$ olan ve yarıçapları 1 ile 2 olan iki çember. $O$ noktasından 2 ölçek çarpanıyla yapılan büyütme, küçük çemberi büyük çembere, küçük altıgeni de büyük altıgene götürür.
@@ -87,7 +87,7 @@ Her çember için çemberin uzunluğunun çapa bölümü aynı sayıdır.
 
 Adım 1. $O$ noktasından $k$ ölçek çarpanıyla yapılan büyütme, $O$'ya uzaklığı $\tfrac{1}{2} d$ olan her noktayı uzaklığı $\tfrac{1}{2} D$ olan bir noktaya götürür. Yani küçük çemberi büyük çembere götürür.
 
-Adım 2. Küçük çemberin içine, köşeleri çember üzerinde olacak biçimde $n$ kenarlı bir [[regular-polygon|düzgün çokgen]] çizin. Çevre uzunluğu $p$ olsun. Büyütme köşelerini büyük çembere götürür ve @prop:simf-basic gereği her kenarı $k$ kat uzun bir kenara götürür. Böylece büyük çemberin içinde $n$ kenarlı ve çevre uzunluğu $kp$ olan bir düzgün çokgen elde edilir. İki çokgen aynı oranı verir:
+Adım 2. Küçük çemberin içine, köşeleri çember üzerinde olacak biçimde $n$ kenarlı bir [[regular-polygon|düzgün çokgen]] çizin. Çevre uzunluğu $p$ olsun. Büyütme köşelerini büyük çembere götürür ve @prop:simf-basic gereği her kenarı, uzunluğu $k$ katı olan bir kenara götürür. Böylece büyük çemberin içinde $n$ kenarlı ve çevre uzunluğu $kp$ olan bir düzgün çokgen elde edilir. İki çokgen aynı oranı verir:
 $$
 \frac{kp}{D} = \frac{kp}{kd} = \frac{p}{d}.
 $$
@@ -100,5 +100,5 @@ Bu sayı $\pi$'dir. İspat S7'den bir fikir kullanır: çemberin uzunluğu, içi
 ::: check chk:simf-area-volume
 1. İki üçgen 3 ölçek çarpanıyla benzerdir. Küçüğünün alanı 4 cm$^2$'dir. Büyüğünün alanı kaçtır?
 2. Benzer iki silindirin yükseklikleri 5 cm ve 10 cm'dir. Büyüğünün hacmi küçüğünün hacminin kaç katıdır?
-3. Kenarı 2 cm olan bir kare $\tfrac{1}{2}$ ölçek çarpanıyla büyütülüyor. Yeni alan eski alanın hangi kısmıdır?
+3. Kenarı 2 cm olan bir kare $\tfrac{1}{2}$ ölçek çarpanıyla büyütülüyor. Yeni alan eski alanın kaçta kaçıdır?
 :::

@@ -16,7 +16,7 @@ Yaklaşık iki yüz yıl sonra, gökbilimci Zu Chongzhi'nin oğlu Zu Geng, bu b�
 Biliyor musunuz? Bonaventura Cavalieri 1598'de Milano'da doğdu, 1647'de Bologna'da öldü. 1635 tarihli *Geometria indivisibilibus* adlı kitabında bir cismi, ince yaprakların oluşturduğu bir yığın gibi, bütün düz kesitlerinden oluşmuş olarak düşündü. Bu yüzden ilke Avrupa'da, Zu Geng'den bin yıldan fazla sonra, onun adını aldı [@oconnor2014cav].
 :::
 
-Arşimet, *Küre ve Silindir Üzerine* adlı kitabında bir küreyi, onu saran silindirle karşılaştırdı. Kürenin hacminin silindirin hacminin üçte ikisi olduğunu ve kürenin yüzeyinin, silindirin yan yüzünün alanına eşit olduğunu ispatladı [@heath1897].
+Arşimet, *Küre ve Silindir Üzerine* adlı kitabında bir küreyi, onu saran silindirle karşılaştırdı. Kürenin hacminin silindirin hacminin üçte ikisi olduğunu ve kürenin yüzey alanının, silindirin yanal alanına eşit olduğunu ispatladı [@heath1897].
 
 ## Buradan nereye
 
@@ -28,4 +28,4 @@ Alıştırmaların küçük projesi, $1000\ \text{cm}^3$ alan ve en az metal kul
 
 ## Başka kitaplar
 
-Jacobs [@jacobs2003], cisimlerin hacimleri üzerine bir bölüm içerir; bu bölümde prizmalar, silindirler, Cavalieri ilkesi ve birçok uygulamalı problem vardır. Japonya'nın 7. sınıf kitabı [@kodaira1992], prizmaları ve silindirleri açınımları ve kesitleri üzerinden inceler, hacimlerini ve yüzey alanlarını bulur. Heath'in Arşimet yayını [@heath1897], hacimler hakkında eski bir ispatı görmek isteyen okurlar için *Küre ve Silindir Üzerine* kitabını tam olarak içerir.
+Jacobs [@jacobs2003], cisimlerin hacimleri üzerine bir bölüm içerir; bu bölümde prizmalar, silindirler, Cavalieri ilkesi ve birçok uygulamalı problem vardır. Japonya'nın 7. sınıf kitabı [@kodaira1992], prizmaları ve silindirleri açınımları ve kesitleri üzerinden inceler, hacimlerini ve yüzey alanlarını bulur. Heath'in Arşimet yayını [@heath1897], hacimler hakkında eski bir ispatı görmek isteyen öğrenciler için *Küre ve Silindir Üzerine* kitabını tam olarak içerir.

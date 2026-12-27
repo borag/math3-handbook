@@ -67,15 +67,15 @@ Boyu 1.6 m olan bir kızın gölgesi 2.4 m. Aynı anda bir bayrak direğinin gö
 :::
 
 ::: exercise exr:simf-photo {level=2}
-Bir fotoğraf 10 cm'ye 15 cm. Bir büyütmesinin kısa kenarı 25 cm uzunluğunda. Uzun kenarını, ölçek çarpanını ve alanının kaç katı olduğunu bulun.
+Bir fotoğraf 10 cm × 15 cm boyutlarında. Bir büyütmesinin kısa kenarı 25 cm uzunluğunda. Uzun kenarını, ölçek çarpanını ve alanının kaç katına çıktığını bulun.
 :::
 
 ::: exercise exr:simf-rectangles {level=2}
-4 cm'ye 6 cm'lik dikdörtgen, 6 cm'ye 9 cm'lik dikdörtgene benzer mi? 6 cm'ye 8 cm'lik dikdörtgene benzer mi? Bir köşeden yapılan büyütmeyle açıklayın.
+4 cm × 6 cm boyutlarındaki dikdörtgen, 6 cm × 9 cm boyutlarındaki dikdörtgene benzer mi? 6 cm × 8 cm boyutlarındaki dikdörtgene benzer mi? Bir köşeden yapılan büyütmeyle açıklayın.
 :::
 
 ::: exercise exr:simf-tin-volume {level=2}
-8 cm yüksekliğindeki bir teneke 0.4 L alıyor. Benzer bir teneke 12 cm yüksekliğinde. Bu teneke ne kadar alır? Yüzeyi için kaç kat metal gerekir?
+8 cm yüksekliğindeki bir teneke 0.4 L alıyor. Benzer bir teneke 12 cm yüksekliğinde. Bu teneke ne kadar alır? Yüzeyi için kaç katı metal gerekir?
 :::
 
 ::: exercise exr:simf-pyramid {level=2}
@@ -112,7 +112,7 @@ S7'de bir dairenin alanı $\pi r^2$ idi. Dairenin alanının $r^2$'ye bölümün
 
 ## Konuşalım
 
-1. Bir arkadaşınız şöyle diyor: “2, 3 ve 4 kenarları ile 4, 5 ve 6 kenarları benzer üçgenlere aittir, çünkü her kenar 2 uzadı.” Arkadaşınız haklı mı? Bunu nasıl açıklarsınız?
+1. Bir arkadaşınız şöyle diyor: “2, 3 ve 4 kenarları ile 4, 5 ve 6 kenarları benzer üçgenlere aittir, çünkü her kenar 2 uzadı.” Arkadaşınızın dediği doğru mu? Bunu nasıl açıklarsınız?
 2. AA benzerlik kuralı neden yalnızca iki açı ister, oysa dörtgenler için bir kural daha fazlasını ister?
 3. Bir model araba $1 : 20$ ölçeğinde yapılmış. Modelden hangisini tahmin etmek daha kolaydır: gerçek arabanın uzunluğu, tavanının alanı ya da ağırlığı? Neden?
 4. Mai nehrin genişliğini Bölüm 5'teki eş üçgenlerle de bulabilirdi. Yeni yöntemi ne zaman daha iyidir?

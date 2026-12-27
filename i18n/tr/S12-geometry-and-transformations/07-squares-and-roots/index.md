@@ -32,4 +32,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-[[power-of-number|Kuvvetleri]] ve özellikle bir sayının karesi olan $x^2 = x \cdot x$ ifadesini bilmeniz gerekir. $1, 4, 9, 16, 25$ gibi [[square-number|kare sayıları]] ve bir karenin [[area|alanını]] bilmeniz gerekir. Bir sayının [[absolute-value-as-distance|mutlak değerini]] bilmeniz gerekir: $|a|$, sayının sayı doğrusunda 0'a olan uzaklığıdır. Son kısım için bir [[cube|küpün]] [[volume|hacmini]], yani onu dolduran [[unit-cube|birim küplerin]] sayısını bilmeniz gerekir.
+[[power-of-number|Kuvvetleri]] ve özellikle bir sayının karesi olan $x^2 = x \cdot x$ ifadesini bilmeniz gerekir. $1, 4, 9, 16, 25$ gibi [[square-number|tam kare sayıları]] ve bir karenin [[area|alanını]] bilmeniz gerekir. Bir sayının [[absolute-value-as-distance|mutlak değerini]] bilmeniz gerekir: $|a|$, sayının sayı doğrusunda 0'a olan uzaklığıdır. Son kısım için bir [[cube|küpün]] [[volume|hacmini]], yani onu dolduran [[unit-cube|birim küplerin]] sayısını bilmeniz gerekir.

@@ -55,7 +55,7 @@ Bu bölümdeki çizimlerle bazı açıları açıölçer olmadan tam olarak çiz
 - $30^\circ$: $60^\circ$'lik bir açının açıortayını çizin.
 - $45^\circ$: $90^\circ$'lik bir açının açıortayını çizin.
 
-Bunlardan toplayarak, çıkararak ve yarıya bölerek daha fazla açı elde edersiniz. Yan yana iki $60^\circ$'lik açı $120^\circ$ yapar. $60^\circ$'lik bir açı ile yanındaki $90^\circ$'lik açı $150^\circ$ yapar. $30^\circ$'yi yarıya bölmek $15^\circ$ verir ve $60^\circ + 15^\circ = 75^\circ$ olur.
+Bunlardan toplayarak, çıkararak ve 2'ye bölerek daha fazla açı elde edersiniz. Yan yana iki $60^\circ$'lik açı $120^\circ$ yapar. $60^\circ$'lik bir açı ile yanındaki $90^\circ$'lik açı $150^\circ$ yapar. $30^\circ$'yi 2'ye bölmek $15^\circ$ verir ve $60^\circ + 15^\circ = 75^\circ$ olur.
 
 ::: example ex:ruc-75-triangle (Açıları 75 derece, 60 derece ve 45 derece olan üçgen)
 Açıölçer kullanmadan, $AB$ kenarı 6 cm, $A$'daki açısı $60^\circ$ ve $B$'deki açısı $45^\circ$ olan bir üçgen çizin.

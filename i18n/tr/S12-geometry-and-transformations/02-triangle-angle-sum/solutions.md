@@ -7,9 +7,9 @@ reviewed_by: ""
 ---
 
 ::: answer chk:asum-measure
-1. Her okuma yaklaşık bir derece şaşabilir, bu yüzden gerçek toplam $179^\circ$ ile $185^\circ$ arasında herhangi bir değer olabilir. Onun ölçümü $180^\circ$ ile uyuşuyor. Bir ölçüm, bir üçgenin istisna olduğunu gösteremez ve @thm:asum-triangle-sum hiçbir üçgenin istisna olmadığını gösterir.
+1. Her okuma yaklaşık bir derece şaşabilir, bu yüzden gerçek toplam $179^\circ$ ile $185^\circ$ arasında herhangi bir değer olabilir. Onun ölçümü $180^\circ$'ye uyuyor. Bir ölçüm, bir üçgenin istisna olduğunu gösteremez ve @thm:asum-triangle-sum hiçbir üçgenin istisna olmadığını gösterir.
 2. Hayır. Elli deneme elli üçgeni gösterir, her üçgeni değil. Göz de küçük bir boşluğu göremez.
-3. Hayır. Üçüncü açı $0^\circ$'den büyüktür. @fig:asum-ball içinde bu açı $90^\circ$'dir. $B$ noktası ekvator boyunca $A$ noktasına doğru kayarsa $N$ noktasındaki açı küçülür ama üçgen yine üçgen kalır.
+3. Hayır. Üçüncü açı $0^\circ$'den büyüktür. @fig:asum-ball içinde bu açı $90^\circ$'dir. $B$ noktası ekvator boyunca $A$ noktasına doğru kayarsa $K$ noktasındaki açı küçülür ama üçgen yine üçgen kalır.
 :::
 
 ::: answer chk:asum-proof
@@ -91,7 +91,7 @@ $n$ üçgenin açılar toplamı $n \times 180^\circ$'dir. Bu üçgenlerin $O$ k�
 :::
 
 ::: solution exr:asum-regular-star
-$B$ köşesindeki açı $108^\circ$'dir ve $BA = BC$'dir. Demek ki üçgen ikizkenardır ve taban açıları $(180^\circ - 108^\circ) \div 2 = 36^\circ$'dir. $A$ köşesinde $AC$ ve $AD$ köşegenleri $108^\circ$'lik açıyı üç parçaya böler. $ABC$ üçgeninde ve $AED$ üçgeninde olduğu gibi dıştaki iki parçanın her biri $36^\circ$'dir. Böylece yıldızın $A$ köşesindeki ucu $108^\circ - 36^\circ - 36^\circ = 36^\circ$'dir. Kontrol: $5 \times 36^\circ = 180^\circ$; @prop:asum-star da bunu söyler.
+$B$ köşesindeki açı $108^\circ$'dir ve $BA = BC$'dir. Demek ki üçgen ikizkenardır ve taban açıları $(180^\circ - 108^\circ) \div 2 = 36^\circ$'dir. $A$ köşesinde $AC$ ve $AD$ köşegenleri $108^\circ$'lik açıyı üç parçaya böler. $ABC$ üçgeninde ve $AED$ üçgeninde olduğu gibi dıştaki iki parçanın her biri $36^\circ$'dir. Böylece yıldızın $A$ ucundaki açısı $108^\circ - 36^\circ - 36^\circ = 36^\circ$'dir. Kontrol: $5 \times 36^\circ = 180^\circ$; @prop:asum-star da bunu söyler.
 :::
 
 ::: hint exr:asum-bisectors
@@ -111,9 +111,9 @@ $AMC$ üçgeninde $MA = MC$ olduğundan $A$ ve $C$ köşelerindeki açıları e�
 :::
 
 ::: hint exr:asum-any-quadrilateral
-@thm:asum-polygon-sum teoremini $n = 4$ için kullanın. İki kopyayı yan yana koymak için bir kopyayı, bir kenarın orta noktası çevresinde yarım dönüş yaptırın.
+@thm:asum-polygon-sum teoremini $n = 4$ için kullanın. İki kopyayı yan yana koymak için bir kopyayı, bir kenarın orta noktası çevresinde yarım tur döndürün.
 :::
 
 ::: solution exr:asum-any-quadrilateral
-Dörtgenin dört açısı olan $a$, $b$, $c$ ve $d$ toplamda $360^\circ$ eder. Bu yüzden dört farklı köşe birlikte bir nokta çevresindeki boşluğu doldurur. İlk kopyayı $a$ köşesi noktada olacak şekilde yerleştirin. İkinci kopyayı, $a$ ve $b$ köşeleri arasındaki kenarın orta noktası çevresinde yarım dönüş yaptırın. Bu kopya o kenar boyunca oturur ve $b$ köşesini noktaya getirir. $c$ ve $d$ köşeleri için de sonraki kenarlarla aynısını yapın. Dört köşe tam dönüşü boşluk ve çakışma olmadan doldurur.
+Dörtgenin dört açısı olan $a$, $b$, $c$ ve $d$ toplamda $360^\circ$ eder. Bu yüzden dört farklı köşe birlikte bir nokta çevresindeki boşluğu doldurur. İlk kopyayı $a$ köşesi noktada olacak şekilde yerleştirin. İkinci kopyayı, $a$ ve $b$ köşeleri arasındaki kenarın orta noktası çevresinde yarım tur döndürün. Bu kopya o kenar boyunca oturur ve $b$ köşesini noktaya getirir. $c$ ve $d$ köşeleri için de sonraki kenarlarla aynısını yapın. Dört köşe tam dönüşü boşluk ve çakışma olmadan doldurur.
 :::

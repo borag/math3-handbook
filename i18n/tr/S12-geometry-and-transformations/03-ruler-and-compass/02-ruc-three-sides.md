@@ -54,7 +54,7 @@ $AB$ bir doğru parçası olsun. Merkezi $A$ olan ve $B$'den geçen çemberi, me
 $C$ noktası, merkezi $A$ ve yarıçapı $AB$ olan çemberin üzerindedir. Bu yüzden $AC = AB$. $C$ noktası aynı zamanda merkezi $B$ ve yarıçapı $BA$ olan çemberin üzerindedir. Bu yüzden $BC = BA$. Böylece $AC$, $BC$ ve $AB$ kenarlarının hepsinin uzunluğu $AB$'dir ve $ABC$ üçgeni eşkenardır.
 :::
 
-İspat, çemberin tanımını yalnızca iki kez kullanır. @prop:ruc-equilateral ile açıölçersiz $60^\circ$'lik bir açı elde edersiniz, çünkü eşkenar üçgenin her açısı $60^\circ$'dir. Bölüm 2 bunu ispatlar ve @sec:ruc-perpendiculars bunu kullanır.
+İspat yalnızca çemberin tanımını kullanır ve bunu iki kez yapar. @prop:ruc-equilateral ile açıölçersiz $60^\circ$'lik bir açı elde edersiniz, çünkü eşkenar üçgenin her açısı $60^\circ$'dir. Bölüm 2 bunu ispatlar ve @sec:ruc-perpendiculars bunu kullanır.
 
 ## Üçgen olmadığında
 
@@ -79,12 +79,12 @@ Her kenar, diğer iki kenarın toplamından kısadır.
 :::
 
 ::: proof
-$AB < AC + CB$ olduğunu ispatlayalım. Diğer iki kısım, harflerin sırası değiştirilerek aynı biçimde çıkar. $A$'dan $C$'ye düz bir çizgi boyunca, sonra $C$'den $B$'ye gidin. Bu, $A$'dan $B$'ye uzunluğu $AC + CB$ olan bir yoldur. $C$ noktası üçgenin bir köşesidir, bu yüzden $AB$ doğru parçasının üzerinde değildir. @prop:ruc-shortest-path gereğince $C$'den geçen yol $AB$'den uzundur. Demek ki $AB < AC + CB$.
+$AB < AC + CB$ olduğunu ispatlayalım. Diğer iki eşitsizlik, harflerin sırası değiştirilerek aynı biçimde çıkar. $A$'dan $C$'ye düz bir çizgi boyunca, sonra $C$'den $B$'ye gidin. Bu, $A$'dan $B$'ye uzunluğu $AC + CB$ olan bir yoldur. $C$ noktası üçgenin bir köşesidir, bu yüzden $AB$ doğru parçasının üzerinde değildir. @prop:ruc-shortest-path gereğince $C$'den geçen yol $AB$'den uzundur. Demek ki $AB < AC + CB$.
 :::
 
 @thm:ruc-triangle-inequality ile verilen ifadeye **üçgen eşitsizliği** denir.
 
-Üç uzunluğu denerken üç kısmın hepsini kontrol etmeniz gerekmez. En uzun kenarı kontrol etmek yeterlidir.
+Üç uzunluğu denerken üç eşitsizliğin hepsini kontrol etmeniz gerekmez. En uzun kenarı kontrol etmek yeterlidir.
 
 ::: proposition prop:ruc-longest-test (En uzun kenarı deneyin)
 $a$, $b$ ve $c$ üç uzunluk olsun ve $c$ bunların en uzunu olsun. $c < a + b$ ise $a < b + c$ ve $b < a + c$ de doğrudur.
@@ -97,16 +97,16 @@ $c$ en uzun uzunluk olduğu için $a \le c$ ve $b$, $0$'dan büyük olduğu içi
 Öklid de üç uzunluktan bir üçgen kurdu. Bunu I. Kitabın 22. önermesinde yaptı ve aynı koşulu istedi [@joyce1996c]. Çizimin yapılabilmesi için iki çemberin kesişmesi gerekir. Öklid bunu şekilden aldı ve açıkça söylemedi. Biz bunu ikinci bir temel bilgi olarak kabul ederiz.
 
 ::: proposition prop:ruc-circles-cross (İki çember kesiştiğinde, temel bir bilgi)
-İki çemberin yarıçapları $r$ ve $s$ olsun, merkezleri arasındaki uzaklık da $d$ olsun. $d < r + s$ ise ve $d$, $r$ ile $s$'nin farkından büyükse çemberler iki noktada kesişir. Bu noktalar, merkezlerden geçen doğrunun birer yanındadır.
+İki çemberin yarıçapları $r$ ve $s$ olsun, merkezleri arasındaki uzaklık da $d$ olsun. $d < r + s$ ise ve $d$, $r$ ile $s$'nin farkından büyükse çemberler iki noktada kesişir. Bu noktalar, merkezlerden geçen doğrunun iki farklı yanındadır.
 :::
 
 Bu bilgiyle, en uzun kenar testi bir üçgenin tam olarak ne zaman var olduğunu söyler.
 
 ::: proposition prop:ruc-sss-exists (Üçgen oluşturan üç uzunluk)
-$a$, $b$ ve $c$ uzunluklar olsun ve $c$ en uzunu olsun. $c < a + b$ ise bu üç kenarlı bir üçgen vardır, $c \ge a + b$ ise böyle bir üçgen yoktur.
+$a$, $b$ ve $c$ uzunluklar olsun ve $c$ en uzunu olsun. $c < a + b$ ise kenarları bu üç uzunluk olan bir üçgen vardır, $c \ge a + b$ ise böyle bir üçgen yoktur.
 :::
 
-$c \ge a + b$ ise bu kenarlı bir üçgen @thm:ruc-triangle-inequality ile çelişir, yani böyle bir üçgen yoktur. $c < a + b$ ise $AB = c$ çizin ve $A$ ile $B$ merkezli, yarıçapları $b$ ve $a$ olan çemberleri çizin. Merkezler arasındaki $c$ uzaklığı $a + b$'den küçüktür. $c$ en uzun uzunluk olduğu için $a$ ile $b$'nin farkından da büyüktür. Böylece çemberler @prop:ruc-circles-cross gereğince kesişir ve @ex:ruc-sss içindeki çizim işe yarar.
+$c \ge a + b$ ise kenarları bunlar olan bir üçgen @thm:ruc-triangle-inequality ile çelişir, yani böyle bir üçgen yoktur. $c < a + b$ ise $AB = c$ çizin ve $A$ ile $B$ merkezli, yarıçapları $b$ ve $a$ olan çemberleri çizin. Merkezler arasındaki $c$ uzaklığı $a + b$'den küçüktür. $c$ en uzun uzunluk olduğu için $a$ ile $b$'nin farkından da büyüktür. Böylece çemberler @prop:ruc-circles-cross gereğince kesişir ve @ex:ruc-sss içindeki çizim işe yarar.
 
 ::: example ex:ruc-test-lengths (Hangi uzunluklar üçgen oluşturur?)
 4 cm, 7 cm ve 10 cm uzunluklarını deneyin. En uzunu 10 cm'dir ve $4 + 7 = 11$. $10 < 11$ olduğu için bir üçgen vardır.
@@ -114,8 +114,8 @@ $c \ge a + b$ ise bu kenarlı bir üçgen @thm:ruc-triangle-inequality ile çeli
 4 cm, 6 cm ve 10 cm'yi deneyin. En uzunu 10 cm'dir ve $4 + 6 = 10$. 10, 10'dan küçük olmadığı için üçgen yoktur. Çemberler, @fig:ruc-no-triangle (b)'deki gibi doğru parçasının üzerinde birbirine değer.
 :::
 
-::: pitfall pit:ruc-any-three (Her üç uzunluk bir üçgen oluşturmaz)
-Bir öğrenci, yeterince sıkıştırırsanız her üç çubuğun bir üçgen oluşturduğunu söyler. 5 cm, 2 cm ve 1 cm'lik çubuklar hatayı gösterir. İki kısa çubuk birlikte yalnızca 3 cm'ye erişir ve 2 cm'lik açıklık açık kalır. Bu yüzden açılıştaki bahçıvanlar kenarları 5 m, 2 m ve 1 m olan bir tarh yapamaz.
+::: pitfall pit:ruc-any-three (Her uzunluk üçlüsü bir üçgen oluşturmaz)
+Bir öğrenci, yeterince sıkıştırırsanız herhangi üç çubukla bir üçgen oluşturulabileceğini söyler. 5 cm, 2 cm ve 1 cm'lik çubuklar hatayı gösterir. İki kısa çubuk birlikte yalnızca 3 cm'ye erişir ve 2 cm'lik açıklık açık kalır. Bu yüzden açılıştaki bahçıvanlar kenarları 5 m, 2 m ve 1 m olan bir tarh yapamaz.
 :::
 
 ::: check chk:ruc-three-sides

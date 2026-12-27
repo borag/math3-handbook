@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Her cevabı birimiyle birlikte verin. $\pi \approx 3.14$ değerini ya da hesap makinesinin $\pi$ tuşunu kullanın. Alıştırma isterse $\pi$ ile kesin bir cevap verin. @fig:cyl-practice, bazı alıştırmalar için dört cisim gösteriyor.
+Her cevabı birimiyle birlikte verin. $\pi \approx 3.14$ değerini ya da hesap makinesinin $\pi$ tuşunu kullanın. Alıştırma isterse $\pi$ ile tam cevap verin. @fig:cyl-practice, bazı alıştırmalar için dört cisim gösteriyor.
 
 ::: figure fig:cyl-practice {fig=s12-cyl-practice width=1.0}
-Alıştırmalar için dört cisim. (a) Uzunluğu 10 cm olan bir prizma. Uç yüzleri, dik kenarları 6 cm ve 8 cm, uzun kenarı 10 cm olan dik üçgenlerdir. (b) Yarıçapı 4 cm ve yüksekliği 10 cm olan bir silindir. (c) Yüksekliği 5 cm olan bir prizma. Tabanı kenarı 6 cm olan bir karedir ve bir köşesinden kenarı 3 cm olan bir kare çıkarılmıştır. (d) Yarıçapı 2 cm ve yüksekliği 6 cm olan eğik bir silindir. Eğik kenarının uzunluğu 7.5 cm'dir.
+Alıştırmalar için dört cisim. (a) Uzunluğu 10 cm olan bir prizma. Uç yüzleri, dik kenarları 6 cm ve 8 cm, uzun kenarı 10 cm olan dik üçgenlerdir. (b) Yarıçapı 4 cm ve yüksekliği 10 cm olan bir silindir. (c) Yüksekliği 5 cm olan bir prizma. Tabanı kenarı 6 cm olan bir karedir ve bir köşesinden kenarı 3 cm olan bir kare çıkarılmıştır. (d) Yarıçapı 2 cm ve yüksekliği 6 cm olan eğik bir silindir. Ana doğrusunun uzunluğu 7.5 cm'dir.
 :::
 
 ::: exercise exr:cyl-name-parts {level=1}
@@ -26,7 +26,7 @@ Her cisim için prizma mı, silindir mi, yoksa ikisi de değil mi olduğunu söy
 :::
 
 ::: exercise exr:cyl-practice-b {level=1}
-@fig:cyl-practice (b) içindeki silindirin hacmini bulun. Kesin cevabı $\pi$ ile, ayrıca bir ondalık basamağa yuvarlanmış cevabı verin.
+@fig:cyl-practice (b) içindeki silindirin hacmini bulun. Tam cevabı $\pi$ ile, ayrıca onda birler basamağına yuvarlanmış cevabı verin.
 :::
 
 ::: exercise exr:cyl-practice-c {level=1}
@@ -48,7 +48,7 @@ Bir vazo, iç yarıçapı 5 cm ve iç yüksekliği 20 cm olan bir silindirdir. K
 ::: exercise exr:cyl-sections {level=2}
 Kesiti, ölçüleriyle birlikte anlatın.
 
-1. Kenarı 4 cm olan bir küpün, bir yüzüne paralel bir düzlemle kesilmesi
+1. Ayrıtı 4 cm olan bir küpün, bir yüzüne paralel bir düzlemle kesilmesi
 2. Yarıçapı 3 cm ve yüksekliği 10 cm olan bir silindirin, uçlarına paralel bir düzlemle kesilmesi
 3. Aynı silindirin, ekseninden geçen bir düzlemle kesilmesi
 :::
@@ -82,11 +82,11 @@ Bir inşaat ustası 8 yuvarlak beton direk yapıyor. Her birinin yarıçapı 0.2
 :::
 
 ::: exercise exr:cyl-roll-sheet {level=3}
-Bir kâğıt 20 cm'ye 30 cm boyutlarındadır. Onu iki yolla tüp biçiminde sarabilirsiniz: 30 cm'lik kenar tüpün çevresini dolanacak biçimde ya da 20 cm'lik kenar çevresini dolanacak biçimde. Kâğıdın uçları üst üste binmeden birleşir. Hangi tüp daha fazla alır? İki hacmi de bulun.
+Bir kâğıt 20 cm × 30 cm boyutlarındadır. Onu iki yolla tüp biçiminde sarabilirsiniz: 30 cm'lik kenar tüpün çevresini dolanacak biçimde ya da 20 cm'lik kenar çevresini dolanacak biçimde. Kâğıdın uçları üst üste binmeden birleşir. Hangi tüp daha fazla alır? İki hacmi de bulun.
 :::
 
 ::: exercise exr:cyl-in-cube {level=3}
-Bir silindir, kenarı $a$ olan bir küpün içine tam olarak sığar: bir yüzün üzerinde durur ve eğri yan yüzü dört dik yüze değer. Silindirin hacminin küpün hacminin $\frac{\pi}{4}$ katı olduğunu gösterin. Bu yaklaşık yüzde kaçtır?
+Bir silindir, ayrıtı $a$ olan bir küpün içine tam olarak sığar: bir yüzün üzerinde durur ve yanal yüzeyi dört dik yüze değer. Silindirin hacminin küpün hacminin $\frac{\pi}{4}$ katı olduğunu gösterin. Bu yaklaşık yüzde kaçtır?
 :::
 
 ::: exercise exr:cyl-square-twin {level=3}
@@ -95,7 +95,7 @@ Bir silindirin yarıçapı 2 cm ve yüksekliği 5 cm'dir. Tabanı kare olan bir 
 
 ## Konuşalım
 
-- Arkadaşınız şöyle diyor: “Eğik duran madenî para yığınının yan yüzü daha uzun, o yüzden daha çok metal var.” Ona ne cevap verirsiniz? Kesit sözcüğünü kullanın.
+- Arkadaşınız şöyle diyor: “Eğik duran madenî para yığınının yanal yüzeyi daha uzun, o yüzden daha çok metal var.” Ona ne cevap verirsiniz? Kesit sözcüğünü kullanın.
 - Eğik bir prizmanın yüksekliği neden eğik ayrıtının uzunluğu değildir? Bir kalem ve bir kitapla gösterin.
 - Silindir, çok sayıda küçük yan yüzü olan bir prizma gibidir. Bu bölümde bu fikri nerede kullandık, onun yerine Cavalieri ilkesini nerede kullandık?
 - Küçük proje: $1000\ \text{cm}^3$ alan ve mümkün olduğunca az metal kullanan bir konserve kutusu tasarlayın. $r = 3, 4, 5, 6, 7$ cm yarıçapları için bir tablo yapın. Her yarıçap için $\pi r^2 h = 1000$ denkleminden yüksekliği, sonra $2\pi r^2 + 2\pi r h$ yüzey alanını bulun. Hangi yarıçap en küçük yüzeyi verir? En iyi kutunuzun yüksekliğini genişliğiyle karşılaştırın ve bir dükkândaki konserve kutularına bakın.

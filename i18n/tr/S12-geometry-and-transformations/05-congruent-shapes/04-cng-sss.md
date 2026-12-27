@@ -48,7 +48,7 @@ Bölüm 3 birkaç çizim verdi ve ispatlarını sonraya bıraktı. Bu bölümün
 
 @ex:ruc-copy-angle içindeki açının kopyalanması, üç kenarı aynı olan $OAB$ ve $PA'B'$ üçgenlerini oluşturur. @thm:cng-sss gereği bu üçgenler eştir ve @prop:cng-parts gereği $P$ köşesindeki açı $O$ köşesindeki açıya eşittir. Bu, @prop:ruc-copy-angle önermesini ispatlar.
 
-@ex:ruc-angle-bisector içindeki açıortay çizimi, $OA = OB$, $AC = BC$ ve ortak kenar $OC$ olan $OAC$ ve $OBC$ üçgenlerini oluşturur. @thm:cng-sss gereği $OAC \cong OBC$, bu yüzden $AOC$ ve $BOC$ açıları eşittir. $OC$ ışını açıyı ikiye böler.
+@ex:ruc-angle-bisector içindeki açıortay çizimi, $OA = OB$, $AC = BC$ ve ortak kenar $OC$ olan $OAC$ ve $OBC$ üçgenlerini oluşturur. @thm:cng-sss gereği $OAC \cong OBC$, bu yüzden $AOC$ ve $BOC$ açıları eşittir. $OC$ ışını açının açıortayıdır.
 
 @ex:ruc-perp-bisector içindeki orta dikme çizimi, her biri $A$ ve $B$ noktalarına eşit uzaklıkta olan $P$ ve $Q$ noktalarını verir. @thm:cng-equidistant gereği ikisi de orta dikme üzerindedir, bu yüzden $PQ$ doğrusu orta dikmedir.
 

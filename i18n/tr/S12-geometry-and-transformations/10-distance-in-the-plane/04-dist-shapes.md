@@ -46,16 +46,16 @@ Böyle bir denklemde $x^2$ terimleri her zaman sadeleşir. İki noktaya eşit uz
 
 ## Paralelkenarın dördüncü köşesi
 
-Bir paralelkenarda köşegenler birbirini ikiye böler (@thm:cng-parallelogram). Yani iki köşegenin orta noktası aynıdır. Orta nokta formülüyle bu bilgi dördüncü köşeyi verir.
+Bir paralelkenarda köşegenler birbirini ortalar (@thm:cng-parallelogram). Yani iki köşegenin orta noktası aynıdır. Orta nokta formülüyle bu bilgi dördüncü köşeyi verir.
 
 ::: example ex:dist-parallelogram (Dördüncü köşe)
 $A(-2, -1)$, $B(3, 0)$ ve $D(0, 3)$ noktaları bir $ABCD$ paralelkenarının üç köşesidir. $C$ köşesini bulun.
 
-Çözüm. $BD$ köşegeninin orta noktası $M\left(\frac{3 + 0}{2}, \frac{0 + 3}{2}\right) = M(1.5, 1.5)$'tir. $AC$ köşegeninin orta noktası da aynı olmalıdır. Bu yüzden $C$, @ex:dist-other-end ve @fig:dist-parallelogram içindeki gibi, $A$'dan $M$'ye giden doğru parçasının öbür ucudur:
+Çözüm. $BD$ köşegeninin orta noktası $M\left(\frac{3 + 0}{2}, \frac{0 + 3}{2}\right) = M(1.5, 1.5)$'tir. $AC$ köşegeninin orta noktası da aynı olmalıdır. Bu yüzden $C$, @ex:dist-other-end ve @fig:dist-parallelogram içindeki gibi, $A$'dan başlayıp $M$'den geçen doğru parçasının öbür ucudur:
 $$
 C = (2 \cdot 1.5 - (-2), \ 2 \cdot 1.5 - (-1)) = (5, 4) .
 $$
-Cevabı kontrol edin. $A$'dan $B$'ye 5 sağa ve 1 yukarı gidersiniz. $D$'den $C$'ye de 5 sağa ve 1 yukarı gidersiniz. Yani $DC$, $AB$'nin ötelenmiş hâlidir ve iki kenar eşit ve paraleldir. @prop:cng-para-test gereği $ABCD$ bir paralelkenardır. Uzunluklar da uyuşur: $AB^2 = DC^2 = 26$ ve $AD^2 = BC^2 = 4 + 16 = 20$.
+Cevabı kontrol edin. $A$'dan $B$'ye 5 sağa ve 1 yukarı gidersiniz. $D$'den $C$'ye de 5 sağa ve 1 yukarı gidersiniz. Yani $DC$, $AB$'nin ötelenmiş hâlidir ve iki kenar eşit ve paraleldir. @prop:cng-para-test gereği $ABCD$ bir paralelkenardır. Uzunluklar da bunu doğrular: $AB^2 = DC^2 = 26$ ve $AD^2 = BC^2 = 4 + 16 = 20$.
 :::
 
 ::: figure fig:dist-parallelogram {fig=s12-dist-parallelogram width=0.5}

@@ -8,15 +8,15 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Babil yazıcıları yaklaşık 4000 yıl önce kareler ve karekökler üzerinde çalışıyordu. Kare tabloları vardı ve bir karekökü bulmak için kare tablosuna bakıp onu tersinden okuyorlardı [@oconnor2000z]. Yale Üniversitesi'ndeki YBC 7289 numaralı kil tablet, iki köşegeni çizilmiş bir kareyi gösterir. Merkeze yakın bir yerde 60 tabanında $1;24,51,10$ sayısı yazılıdır [@oconnor2000py]. Bizim 10 tabanımızda bu sayı yaklaşık $1.414213$ eder, 2'nin karekökü ise yaklaşık $1.414214$'tür. İki sayı ilk 5 ondalık basamakta aynıdır.
+Babil kâtipleri yaklaşık 4000 yıl önce kareler ve karekökler üzerinde çalışıyordu. Kare tabloları vardı ve bir karekökü bulmak için kare tablosuna bakıp onu tersinden okuyorlardı [@oconnor2000z]. Yale Üniversitesi'ndeki YBC 7289 numaralı kil tablet, iki köşegeni çizilmiş bir kareyi gösterir. Merkeze yakın bir yerde 60 tabanında $1;24,51,10$ sayısı yazılıdır [@oconnor2000py]. Bizim 10 tabanımızda bu sayı yaklaşık $1.414213$ eder, 2'nin karekökü ise yaklaşık $1.414214$'tür. İki sayı ilk 5 ondalık basamakta aynıdır.
 
-Çin'de yazılan *Matematik Sanatı Üzerine Dokuz Bölüm* adlı kitap yaklaşık İÖ 200 ile MS 50 arasında yazıldı. Dördüncü bölümü olan “Kısa Genişlik”te, alanından bir kare tarlanın kenarını ve hacminden bir küpün ayrıtını bulan problemler vardır. 12. problemden 18. probleme kadar karekök çıkarılır, son problemlerde ise küpkök çıkarılır [@oconnor2003nc]. Yöntem, @sec:sqr-between içindeki sıkıştırmanın yaptığı gibi, rakamları birbiri ardına bulur.
+Çin'de yazılan *Matematik Sanatı Üzerine Dokuz Bölüm* adlı kitap yaklaşık MÖ 200 ile MS 50 arasında yazıldı. Dördüncü bölümü olan “Kısa Genişlik”te, alanından bir kare tarlanın kenarını ve hacminden bir küpün ayrıtını bulan problemler vardır. 12. problemden 18. probleme kadar karekök çıkarılır, son problemlerde ise küpkök çıkarılır [@oconnor2003nc]. Yöntem, @sec:sqr-between içindeki sıkıştırmanın yaptığı gibi, rakamları birbiri ardına bulur.
 
 ::: note {for=history}
-Biliyor musunuz? Eski bir Yunan hikâyesine göre Delos Adası halkı bir veba salgınını nasıl durduracaklarını bir kâhine sormuş. Cevap, Apollon'un küp biçimindeki sunağını iki kat büyütmek olmuş. İşçiler her ayrıtı iki katına çıkarmış ve böylece sunağı iki kat değil, 8 kat büyütmüşler [@heath1921v1, Bölüm VII]. Bir küpü iki katına çıkarmak için, @ex:sqr-double-cube içindeki gibi, $\sqrt[3]{2}$ ayrıtına ihtiyaç vardır.
+Biliyor musunuz? Eski bir Yunan hikâyesine göre Delos Adası halkı bir veba salgınını nasıl durduracaklarını bir kâhine sormuş. Cevap, Apollon'un küp biçimindeki sunağını iki katına çıkarmak olmuş. İşçiler her ayrıtı iki katına çıkarmış ve böylece sunağı iki katına değil, 8 katına çıkarmışlar [@heath1921v1, Bölüm VII]. Bir küpü iki katına çıkarmak için, @ex:sqr-double-cube içindeki gibi, $\sqrt[3]{2}$ ayrıtına ihtiyaç vardır.
 :::
 
-Yunan geometricileri $\sqrt[3]{2}$ ayrıtını cetvel ve pergelle çizmek istedi ama başaramadı. İÖ 300'lü yıllarda yaşayan Menaikmos, yeni eğrilerle bir yol buldu: parabol ve hiperbol. Bu eğrileri küpü iki katına çıkarma problemi üzerinde çalışırken keşfetti [@oconnor1999m].
+Yunan geometricileri $\sqrt[3]{2}$ ayrıtını cetvel ve pergelle çizmek istedi ama başaramadı. MÖ 300'lü yıllarda yaşayan Menaikmos, yeni eğrilerle bir yol buldu: parabol ve hiperbol. Bu eğrileri küpü iki katına çıkarma problemi üzerinde çalışırken keşfetti [@oconnor1999m].
 
 $\sqrt{\phantom{a}}$ işareti basılı olarak ilk kez 1525'te Christoff Rudolff'un *Die Coss* adlı cebir kitabında göründü. Pek çok yazar bu işaretin, Latince “kök” anlamına gelen *radix* sözcüğünün küçük r harfinden geldiğini düşünür. İşaretin altındaki sayının üstündeki çizgi sonradan eklendi ve René Descartes onu 1637'de işarete bağladı [@cajori1928, Cilt 1].
 

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:irr-diagonals {level=1}
-Kenarı aşağıdaki uzunluklarda olan bir karenin köşegeninin kesin uzunluğunu ve iki ondalık basamaklı bir değerini verin.
+Kenarı aşağıdaki uzunluklarda olan bir karenin köşegeninin tam uzunluğunu ve iki ondalık basamaklı bir değerini verin.
 
 1. 3 cm
 2. 10 m
@@ -59,7 +59,7 @@ $\sqrt{\frac{9}{4}}$ rasyonel midir? $\sqrt{\frac{1}{2}}$ rasyonel midir? $\sqrt
 :::
 
 ::: exercise exr:irr-meno-three {level=2}
-Sokrates kenarı 3 olan bir kare çiziyor. @fig:irr-meno içindeki gibi, alanı bunun iki katı olan kareyi çizin ve kenarının kesin uzunluğunu verin.
+Sokrates kenarı 3 olan bir kare çiziyor. @fig:irr-meno içindeki gibi, alanı bunun iki katı olan kareyi çizin ve kenarının tam uzunluğunu verin.
 :::
 
 ::: exercise exr:irr-next {level=2}
@@ -71,7 +71,7 @@ Bir öğrenci @thm:irr-root-two teoreminin ispatını $\sqrt{4}$ için deniyor. 
 :::
 
 ::: exercise exr:irr-paper-a0 {level=2}
-Bir A0 kâğıdının alanı $1\ \text{m}^2$ ve uzun kenarı kısa kenarının $\sqrt{2}$ katıdır. Kısa kenarın yaklaşık 841 mm, uzun kenarın yaklaşık 1189 mm olduğunu gösterin. Sonra, A0'ın dört kez yarıya katlanmasıyla elde edilen A4'ün kenarlarını bulun.
+Bir A0 kâğıdının alanı $1\ \text{m}^2$ ve uzun kenarı kısa kenarının $\sqrt{2}$ katıdır. Kısa kenarın yaklaşık 841 mm, uzun kenarın yaklaşık 1189 mm olduğunu gösterin. Sonra, A0'ın dört kez ikiye katlanmasıyla elde edilen A4'ün kenarlarını bulun.
 :::
 
 ::: exercise exr:irr-pell {level=3}

@@ -30,17 +30,17 @@ Demek ki 3, 4, 5 üçlüsünden 6, 8, 10 ve 9, 12, 15 ve 30, 40, 50 çıkar. Bu 
 
 3, 4, 5 ve 5, 12, 13 üçlülerinde bir örüntü var. Hipotenüs, uzun dik kenardan bir fazladır. Buna benzer daha fazla üçlü bulabilir miyiz?
 
-@fig:pyth-odd-triple içindeki resme bakın. $5 \times 5$ hücrelik bir kare, $4 \times 4$ hücrelik bir karenin iki kenarına $4 + 4 + 1 = 9$ hücrelik bir şerit eklenmiş hâlidir. Şeritte 9 hücre var ve 9, $3^2$ karesidir. Yani $3^2 + 4^2 = 5^2$.
+@fig:pyth-odd-triple içindeki resme bakın. $5 \times 5$ birim karelik bir kare, $4 \times 4$ birim karelik bir karenin iki kenarına $4 + 4 + 1 = 9$ birim karelik bir şerit eklenmiş hâlidir. Şeritte 9 birim kare var ve 9 tam karedir: $3^2$. Yani $3^2 + 4^2 = 5^2$.
 
 ::: figure fig:pyth-odd-triple {fig=s12-pyth-odd-triple width=0.32}
-$5 \times 5$ hücrelik bir kare. Açık renkli karede 16 hücre, çevresindeki koyu şeritte $4 + 4 + 1 = 9$ hücre vardır.
+$5 \times 5$ birim karelik bir kare. Açık renkli karede 16 birim kare, çevresindeki koyu şeritte $4 + 4 + 1 = 9$ birim kare vardır.
 :::
 
-Aynı biçimde, kenarı $b + 1$ olan bir kare, kenarı $b$ olan bir kare ile $2b + 1$ hücrelik bir şeritten oluşur:
+Aynı biçimde, kenarı $b + 1$ olan bir kare, kenarı $b$ olan bir kare ile $2b + 1$ birim karelik bir şeritten oluşur:
 $$
 (b + 1)^2 = b^2 + 2b + 1 .
 $$
-$2b + 1$ hücrelik şerit bir $a^2$ kare sayısı ise $a^2 + b^2 = (b + 1)^2$ olur ve bir üçlü bulmuş oluruz. $2b + 1$ tek sayıdır, bu yüzden $a$ tek sayı olmalıdır.
+Şeritteki birim karelerin sayısı olan $2b + 1$ bir $a^2$ tam karesi ise $a^2 + b^2 = (b + 1)^2$ olur ve bir üçlü bulmuş oluruz. $2b + 1$ tek sayıdır, bu yüzden $a$ tek sayı olmalıdır.
 
 ::: proposition prop:pyth-odd (Tek sayılardan üçlüler)
 $a$, 3 ya da daha büyük bir tek sayı olsun. $b = \dfrac{a^2 - 1}{2}$ ve $c = b + 1$ alın. O zaman $a$, $b$, $c$ bir Pisagor üçlüsüdür.

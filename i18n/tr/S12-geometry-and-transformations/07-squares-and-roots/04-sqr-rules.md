@@ -37,7 +37,7 @@ Kural iki yönde de işler. Soldan sağa okununca büyük bir kökü küçük k�
 4. $\sqrt{3^4 \cdot 7^2} = \sqrt{3^4} \cdot \sqrt{7^2} = 3^2 \cdot 7 = 63$, çünkü $\left(3^2\right)^2 = 3^4$.
 :::
 
-Son örnek, bir sayının kare sayı olup olmadığını anlamanın bir yolunu gösterir. Bir doğal sayıyı asal çarpanlarının çarpımı olarak yazın. Her asal çarpan çift sayıda geçiyorsa sayı bir karedir ve her üssü yarıya bölerek kökünü bulursunuz. Örneğin $576 = 2^6 \cdot 3^2$ olduğundan $\sqrt{576} = 2^3 \cdot 3 = 24$ olur.
+Son örnek, bir sayının tam kare olup olmadığını anlamanın bir yolunu gösterir. Bir doğal sayıyı asal çarpanlarının çarpımı olarak yazın. Her asal çarpan çift sayıda geçiyorsa sayı tam karedir ve her üssü 2'ye bölerek kökünü bulursunuz. Örneğin $576 = 2^6 \cdot 3^2$ olduğundan $\sqrt{576} = 2^3 \cdot 3 = 24$ olur.
 
 ## Bölümün karekökü
 
@@ -81,7 +81,7 @@ Hangi $x$ sayıları için $x^2 = 4$ olur? 2 ve $-2$ sayıları olur. @fig:sqr-e
 $c \ge 0$ olsun. $x^2 = c$ ise @prop:sqr-root-abs sonucuna göre $|x| = \sqrt{x^2} = \sqrt{c}$ olur. Yani $x = \sqrt{c}$ ya da $x = -\sqrt{c}$ olur. İki sayı da birer çözümdür, çünkü $\left(\sqrt{c}\right)^2 = c$ ve $\left(-\sqrt{c}\right)^2 = c$ olur. $c > 0$ için bu sayılar farklıdır, çünkü $\sqrt{c} > 0$ olur. $c = 0$ için ikisi de 0'dır. $c < 0$ ise @prop:sqr-square-nonneg sonucuna göre karesi $c$ olan hiçbir sayı yoktur.
 :::
 
-::: example ex:sqr-equation (Kareli denklemleri çözün)
+::: example ex:sqr-equation ($x^2$'li denklemleri çözün)
 1. $x^2 = 81$ denkleminden $x = 9$ ya da $x = -9$ bulunur.
 2. $2x^2 = 50$ denkleminden $x^2 = 25$ olur, yani $x = 5$ ya da $x = -5$ bulunur.
 3. $x^2 + 7 = 3$ denkleminden $x^2 = -4$ olur. Çözüm yoktur.

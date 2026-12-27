@@ -21,7 +21,7 @@ reviewed_by: ""
 ::: answer chk:irr-proof
 1. Tek, çünkü 15 tek sayıdır. Bu, @prop:irr-odd-square önermesidir.
 2. Her kesrin, değeri aynı olan bir en sade biçimi vardır: pay ile paydayı en büyük ortak bölenlerine bölün. Bu yüzden $\sqrt{2}$ bir kesirse, en sade biçimde de bir kesirdir.
-3. $2q - p = 7$ ve $p - q = 5$. O zaman $(2q - p)^2 = 49$ ve $2(p - q)^2 = 50$. Bunlar eşit değildir, çünkü $17^2 = 289$ sayısı $2 \cdot 12^2 = 288$ sayısına eşit değildir. Resim, eşit alanları yalnızca kesin bir çözüm için verir.
+3. $2q - p = 7$ ve $p - q = 5$. O zaman $(2q - p)^2 = 49$ ve $2(p - q)^2 = 50$. Bunlar eşit değildir, çünkü $17^2 = 289$ sayısı $2 \cdot 12^2 = 288$ sayısına eşit değildir. Resim, eşit alanları yalnızca tam bir çözüm için verir.
 :::
 
 ::: answer chk:irr-other-roots
@@ -33,7 +33,7 @@ reviewed_by: ""
 ::: answer chk:irr-real-line
 1. 0 ile 1 arasındaki doğru parçası üzerine kenarı 1 olan bir kare çizin. Pergelin iğnesini 0'a koyun ve karşı köşeye kadar açın. Sağa doğru aşağı çevirerek $\sqrt{2}$'yi, sola doğru aşağı çevirerek $-\sqrt{2}$'yi işaretleyin.
 2. Ortalama: $\frac{1}{2}\left(\frac{41}{29} + \frac{3}{2}\right) = \frac{1}{2} \cdot \frac{82 + 87}{58} = \frac{169}{116}$.
-3. Rasyonel olanlar: $0.75 = \frac{3}{4}$, $\sqrt{16} = 4$ ve $0.\overline{12} = \frac{4}{33}$. İrrasyonel olanlar: 17 bir kare sayı olmadığı için $\sqrt{17}$ ve @prop:irr-sum ile $2\pi$.
+3. Rasyonel olanlar: $0.75 = \frac{3}{4}$, $\sqrt{16} = 4$ ve $0.\overline{12} = \frac{4}{33}$. İrrasyonel olanlar: 17 tam kare olmadığı için $\sqrt{17}$ ve @prop:irr-sum ile $2\pi$.
 :::
 
 ::: solution exr:irr-diagonals
@@ -48,7 +48,7 @@ reviewed_by: ""
 
 ::: solution exr:irr-sort
 1. Rasyonel: $\sqrt{25} = 5$.
-2. İrrasyonel: 26 bir kare sayı değildir.
+2. İrrasyonel: 26 tam kare değildir.
 3. Rasyonel: $\sqrt{0.36} = 0.6$.
 4. Rasyonel: bir kesirdir.
 5. İrrasyonel: $8 = 2^3$ sayısında üs tek sayıdır.
@@ -72,7 +72,7 @@ Her doğal sayı $3k$, $3k + 1$ ya da $3k + 2$ biçimindedir. Kareleri $(3k + 1)
 :::
 
 ::: solution exr:irr-factors
-$12 = 2^2 \cdot 3$, $48 = 2^4 \cdot 3$, $50 = 2 \cdot 5^2$ ve $1000 = 2^3 \cdot 5^3$ sayılarında tek sayı olan üsler vardır, bu yüzden kökleri irrasyoneldir. $225 = 3^2 \cdot 5^2$ ve $1764 = 2^2 \cdot 3^2 \cdot 7^2$ sayılarında yalnızca çift üsler vardır, bu yüzden $\sqrt{225} = 15$ ve $\sqrt{1764} = 2 \cdot 3 \cdot 7 = 42$ rasyoneldir.
+$12 = 2^2 \cdot 3$, $48 = 2^4 \cdot 3$, $50 = 2 \cdot 5^2$ ve $1000 = 2^3 \cdot 5^3$ sayılarında tek sayı olan üsler vardır, bu yüzden karekökleri irrasyoneldir. $225 = 3^2 \cdot 5^2$ ve $1764 = 2^2 \cdot 3^2 \cdot 7^2$ sayılarında yalnızca çift üsler vardır, bu yüzden $\sqrt{225} = 15$ ve $\sqrt{1764} = 2 \cdot 3 \cdot 7 = 42$ rasyoneldir.
 :::
 
 ::: solution exr:irr-half
@@ -84,7 +84,7 @@ Kenarı 6 olan bir karenin içine kenarı 3 olan dört kare çizin ve dört kö�
 :::
 
 ::: solution exr:irr-next
-Kesirler şunlardır: $\frac{3}{2}$, $\frac{7}{5}$, $\frac{17}{12}$, $\frac{41}{29}$ ve $\frac{99}{70}$. $p^2 - 2q^2$ sayıları $\frac{1}{1}$ için $-1$, sonra $1, -1, 1, -1, 1$ olur. İşaret her adımda değişir ve büyüklük 1 kalır. Bu yüzden kesirler sırayla $\sqrt{2}$'nin sağında ve solundadır.
+Kesirler şunlardır: $\frac{3}{2}$, $\frac{7}{5}$, $\frac{17}{12}$, $\frac{41}{29}$ ve $\frac{99}{70}$. $p^2 - 2q^2$ sayıları $\frac{1}{1}$ için $-1$, sonra $1, -1, 1, -1, 1$ olur. İşaret her adımda değişir ve mutlak değer 1 kalır. Bu yüzden kesirler sırayla $\sqrt{2}$'nin sağında ve solundadır.
 :::
 
 ::: solution exr:irr-four
@@ -92,7 +92,7 @@ $4m^2 = 4q^2$ eşitliğinden $m^2 = q^2$ bulunur, yani $m = q$ ve $p = 2q$. $q$'
 :::
 
 ::: solution exr:irr-paper-a0
-Kısa kenar $s$ metre olsun. Uzun kenar $\sqrt{2}\,s$ olur, bu yüzden alan $\sqrt{2}\,s^2 = 1$ eder. O zaman $s^2 = \frac{1}{\sqrt{2}} \approx 0.7071$ ve $s \approx 0.8409$ m, yani yaklaşık 841 mm. Uzun kenar $\sqrt{2}\,s \approx 1.1892$ m, yani yaklaşık 1189 mm. Her katlama uzun kenarı yarıya böler: A1 yaklaşık 594 mm'ye 841 mm, A2 yaklaşık 420'ye 594, A3 yaklaşık 297'ye 420 ve A4 yaklaşık 210'a 297 olur.
+Kısa kenar $s$ metre olsun. Uzun kenar $\sqrt{2}\,s$ olur, bu yüzden alan $\sqrt{2}\,s^2 = 1$ eder. O zaman $s^2 = \frac{1}{\sqrt{2}} \approx 0.7071$ ve $s \approx 0.8409$ m, yani yaklaşık 841 mm. Uzun kenar $\sqrt{2}\,s \approx 1.1892$ m, yani yaklaşık 1189 mm. Her katlama uzun kenarı iki eş parçaya böler: A1 yaklaşık 594 mm × 841 mm, A2 yaklaşık $420 \times 594$, A3 yaklaşık $297 \times 420$ ve A4 yaklaşık $210 \times 297$ olur.
 :::
 
 ::: hint exr:irr-pell
@@ -116,7 +116,7 @@ $\sqrt{2} + \sqrt{3} = s$ sayısının rasyonel olduğunu varsayın ve $s^2$ de�
 :::
 
 ::: solution exr:irr-two-roots
-$\sqrt{2} + \sqrt{3} = s$ sayısının rasyonel olduğunu varsayın. O zaman @thm:sqr-product ile $s^2 = 2 + 2\sqrt{2}\sqrt{3} + 3 = 5 + 2\sqrt{6}$. Bu yüzden $\sqrt{6} = \frac{s^2 - 5}{2}$ rasyoneldir. Ama 6 bir kare sayı değildir, bu yüzden $\sqrt{6}$ sayısı @thm:irr-whole-root ile irrasyoneldir. Bu bir çelişkidir.
+$\sqrt{2} + \sqrt{3} = s$ sayısının rasyonel olduğunu varsayın. O zaman @thm:sqr-product ile $s^2 = 2 + 2\sqrt{2}\sqrt{3} + 3 = 5 + 2\sqrt{6}$. Bu yüzden $\sqrt{6} = \frac{s^2 - 5}{2}$ rasyoneldir. Ama 6 tam kare değildir, bu yüzden $\sqrt{6}$ sayısı @thm:irr-whole-root ile irrasyoneldir. Bu bir çelişkidir.
 :::
 
 ::: hint exr:irr-between

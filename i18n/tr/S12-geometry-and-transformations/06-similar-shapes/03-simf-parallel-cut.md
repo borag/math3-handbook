@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu kısımda büyütmelerin temel bilgisini (@prop:simf-basic) ispatlıyoruz. Ana adım, bir üçgen ve bir doğru hakkında bir bilgidir ve ispatı alanları kullanır. Öklid de bunu aynı yolla, *Elemanlar*'ın VI. Kitabında ispatlamıştır.
 
-## Paralel kesit
+## Üçgende paralel doğru (Thales teoremi)
 
 @fig:simf-cut bir $ABC$ üçgenini ve $BC$ kenarına paralel bir doğruyu gösteriyor. Doğru, $AB$ kenarını $D$'de, $AC$ kenarını $E$'de keser.
 
@@ -16,14 +16,14 @@ Bu kısımda büyütmelerin temel bilgisini (@prop:simf-basic) ispatlıyoruz. An
 $DE$ doğru parçası $BC$ kenarına paraleldir. Oklar iki paralel doğru parçasını gösterir. Burada $D$ ve $E$, $A$'dan $B$'ye ve $A$'dan $C$'ye giden yolun 0.6'sındadır.
 :::
 
-::: theorem thm:simf-parallel-cut (Paralel kesit)
+::: theorem thm:simf-parallel-cut (Üçgende paralel doğru: Thales teoremi)
 $ABC$ üçgeninde $D$, $A$ ile $B$ arasında bir nokta, $E$ de $A$ ile $C$ arasında bir nokta olsun. $DE$, $BC$'ye paralelse
 $$
 \frac{AD}{AB} = \frac{AE}{AC}.
 $$
 :::
 
-İspat dört üçgenin alanlarını karşılaştırır. S7'deki üçgenin alanı kuralını kullanır: taban çarpı yüksekliğin yarısı (@prop:cutm-triangle). Yükseklikleri aynı olan iki üçgenin alanları, tabanlarının oranındadır. İlk adım @fig:simf-areas içindeki adımdır.
+İspat dört üçgenin alanlarını karşılaştırır. S7'deki üçgenin alanı kuralını kullanır: taban ile yüksekliğin çarpımının yarısı (@prop:cutm-triangle). Yükseklikleri aynı olan iki üçgenin alanlarının oranı, tabanlarının oranına eşittir. İlk adım @fig:simf-areas içindeki adımdır.
 
 ::: figure fig:simf-areas {fig=s12-simf-areas width=0.85}
 (a) $DBE$ üçgeni ve $B$'den $DE$ doğrusuna inen yüksekliği. (b) $DCE$ üçgeni ve $C$'den $DE$ doğrusuna inen yüksekliği. İki üçgenin tabanı $DE$'dir ve yükseklikleri aynıdır, çünkü $BC$, $DE$'ye paraleldir.
@@ -47,7 +47,7 @@ Adım 2 gereği iki sol taraf eşittir. Böylece $AD \div AB = AE \div AC$ olur.
 
 Karşıtı da doğrudur. Bir doğru iki kenarı aynı oranda kesiyorsa üçüncü kenara paraleldir.
 
-::: proposition prop:simf-converse (Paralel kesitin karşıtı)
+::: proposition prop:simf-converse (Thales teoreminin karşıtı)
 $ABC$ üçgeninde $D$, $A$ ile $B$ arasında bir nokta, $E$ de $A$ ile $C$ arasında bir nokta olsun. $AD \div AB = AE \div AC$ ise $DE$, $BC$'ye paraleldir.
 :::
 
@@ -57,7 +57,7 @@ $ABC$ üçgeninde $D$, $A$ ile $B$ arasında bir nokta, $E$ de $A$ ile $C$ aras�
 
 ## Üçüncü kenar
 
-Paralel kesit iki kenardaki oranı verir. Üçüncü kenarda da aynı oran vardır. @fig:simf-third-side ispatın ek doğrusunu gösteriyor.
+Thales teoremi iki kenardaki oranı verir. Üçüncü kenarda da aynı oran vardır. @fig:simf-third-side ispatın ek doğrusunu gösteriyor.
 
 ::: figure fig:simf-third-side {fig=s12-simf-third-side width=0.5}
 $E$'den geçen ve $AB$'ye paralel olan doğru $BC$'yi $F$'de keser. $DBFE$ dörtgeni bir paralelkenardır, bu yüzden $DE = BF$'dir.
@@ -102,7 +102,7 @@ $OA'B'$ üçgeninde @prop:simf-converse, $AB$'nin $A'B'$'ye paralel olduğunu g�
 
 $O$, $A$ ve $B$ aynı doğru üzerindeyse $A'$ ve $B'$ de bu doğru üzerindedir. $A$ ve $B$, $O$'dan çıkan aynı ışın üzerindeyse ve $A$ daha yakınsa $A'B' = OB' - OA' = k \times OB - k \times OA = k \times AB$ olur. Zıt ışınlar üzerindeyseler $A'B' = OA' + OB' = k \times AB$ olur.
 
-Adım 2. Koordinat düzlemi kuralı. @prop:simf-origin önermesini ispatlıyoruz. $P = (x, y)$ olsun. $P$, $x$ ekseni üzerindeyse $P'$ eksenin aynı yarısındadır ve $O$'ya $k$ kat uzaklıktadır, bu yüzden $P' = (kx, 0)$ olur. $y$ ekseni üzerindeki noktalar için de aynı akıl yürütme geçerlidir. Aksi durumda $X = (x, 0)$ olsun, böylece $XP$ düşey bir doğru parçası olur. Büyütme $X$'i $X' = (kx, 0)$ noktasına götürür. Adım 1 gereği $X'P'$, $XP$'ye paraleldir, yani o da düşeydir ve $X'P' = k \times XP$ olur. $P'$ noktası $OP$ ışını üzerindedir ve $x$ ekseninin $P$ ile aynı tarafındadır. Böylece $P' = (kx, ky)$ olur.
+Adım 2. Koordinat düzlemi kuralı. @prop:simf-origin önermesini ispatlıyoruz. $P = (x, y)$ olsun. $P$, $x$ ekseni üzerindeyse $P'$ eksenin aynı yarısındadır ve $O$'ya uzaklığı, $P$'ninkinin $k$ katıdır, bu yüzden $P' = (kx, 0)$ olur. $y$ ekseni üzerindeki noktalar için de aynı akıl yürütme geçerlidir. Aksi durumda $X = (x, 0)$ olsun, böylece $XP$ düşey bir doğru parçası olur. Büyütme $X$'i $X' = (kx, 0)$ noktasına götürür. Adım 1 gereği $X'P'$, $XP$'ye paraleldir, yani o da düşeydir ve $X'P' = k \times XP$ olur. $P'$ noktası $OP$ ışını üzerindedir ve $x$ ekseninin $P$ ile aynı tarafındadır. Böylece $P' = (kx, ky)$ olur.
 
 Adım 2 yalnızca Adım 1'i kullanır. Bu yüzden bundan sonra @prop:simf-origin, @prop:simf-any-centre ve @prop:simf-two-centres önermelerini kullanabiliriz.
 

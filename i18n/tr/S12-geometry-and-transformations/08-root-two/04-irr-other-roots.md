@@ -8,18 +8,18 @@ reviewed_by: ""
 
 $\sqrt{3}$ bir kesir midir? $\sqrt{2}$ için yapılan ispat çift sayıları, yani 2'nin katlarını kullanıyordu. $\sqrt{3}$ için 3'ün katlarına ihtiyacımız var ve asal çarpanlar, her kök için aynı anda işleyen bir ispat verir.
 
-Şunu hatırlayın: $n > 1$ olan her doğal sayının bir asal çarpanlara ayrılışı vardır ve $n$'nin her çarpan ağacı aynı asal sayıları aynı üslerle verir. Bir $m^2$ karesinin ayrılışı, $m$'nin ayrılışının iki kez yazılmasıdır. Bu yüzden bir karenin ayrılışında her üs çifttir ve yalnızca çift üslü bir sayı bir karedir. @fig:irr-pairs bunu asal çarpanlar için kartlarla gösteriyor.
+Şunu hatırlayın: $n > 1$ olan her doğal sayının bir asal çarpanlara ayrılışı vardır ve $n$'nin her çarpan ağacı aynı asal sayıları aynı üslerle verir. Bir $m^2$ tam karesinin ayrılışı, $m$'nin ayrılışının iki kez yazılmasıdır. Bu yüzden bir tam karenin ayrılışında her üs çifttir ve yalnızca bütün üsleri çift olan bir sayı tam karedir. @fig:irr-pairs bunu asal çarpanlar için kartlarla gösteriyor.
 
 ::: figure fig:irr-pairs {fig=s12-irr-pairs width=0.8}
-(a) $36 = 2 \cdot 2 \cdot 3 \cdot 3$ sayısının asal çarpanları ikişer ikişer eşleşir, bu yüzden 36, $2 \cdot 3 = 6$ sayısının karesidir. (b) $40 = 2 \cdot 2 \cdot 2 \cdot 5$ sayısının asal çarpanlarından bir 2 ve bir 5 eşsiz kalır, bu yüzden 40 bir kare değildir.
+(a) $36 = 2 \cdot 2 \cdot 3 \cdot 3$ sayısının asal çarpanları ikişer ikişer eşleşir, bu yüzden 36, $2 \cdot 3 = 6$ sayısının karesidir. (b) $40 = 2 \cdot 2 \cdot 2 \cdot 5$ sayısının asal çarpanlarından bir 2 ve bir 5 eşsiz kalır, bu yüzden 40 tam kare değildir.
 :::
 
 ::: theorem thm:irr-whole-root (Bir doğal sayının kökü)
-$n$ bir doğal sayı olsun. $n$ bir kare sayı ise $\sqrt{n}$ bir doğal sayıdır. $n$ bir kare sayı değilse $\sqrt{n}$ irrasyoneldir.
+$n$ bir doğal sayı olsun. $n$ bir tam kare sayı ise $\sqrt{n}$ bir doğal sayıdır. $n$ bir tam kare sayı değilse $\sqrt{n}$ irrasyoneldir.
 :::
 
 ::: proof
-Bir $m$ doğal sayısı için $n = m^2$ ise $\sqrt{n} = m$ olur. Şimdi $n$, kare olmayan bir doğal sayı olsun, yani $n > 1$. $\sqrt{n}$ sayısının rasyonel olduğunu varsayın. Bu sayı pozitiftir, bu yüzden $p$ ve $q \ge 1$ doğal sayıları için $\sqrt{n} = \frac{p}{q}$ olur. O zaman $p^2 = n q^2$ olur. Bir $r$ asal sayısı alın ve her iki tarafta kaç kez çarpan olarak geçtiğini sayın. $p^2$ içinde ve $q^2$ içinde $r$ çarpanlarının sayısı çifttir. Sağ tarafta $r$ çarpanlarının sayısı, $n$ içindeki sayı ile $q^2$ içindeki çift sayının toplamıdır. İki taraf aynı sayıdır ve aynı ayrılışa sahiptir, bu yüzden $n$ içindeki $r$ çarpanlarının sayısı da çifttir. Bu her $r$ asal sayısı için doğrudur, bu yüzden $n$ bir karedir. Bu, $n$'nin seçimiyle çelişir. Demek ki $\sqrt{n}$ bir kesir değildir ve irrasyoneldir.
+Bir $m$ doğal sayısı için $n = m^2$ ise $\sqrt{n} = m$ olur. Şimdi $n$, tam kare olmayan bir doğal sayı olsun, yani $n > 1$. $\sqrt{n}$ sayısının rasyonel olduğunu varsayın. Bu sayı pozitiftir, bu yüzden $p$ ve $q \ge 1$ doğal sayıları için $\sqrt{n} = \frac{p}{q}$ olur. O zaman $p^2 = n q^2$ olur. Bir $r$ asal sayısı alın ve her iki tarafta kaç kez çarpan olarak geçtiğini sayın. $p^2$ içinde ve $q^2$ içinde $r$ çarpanlarının sayısı çifttir. Sağ tarafta $r$ çarpanlarının sayısı, $n$ içindeki sayı ile $q^2$ içindeki çift sayının toplamıdır. İki taraf aynı sayıdır ve aynı ayrılışa sahiptir, bu yüzden $n$ içindeki $r$ çarpanlarının sayısı da çifttir. Bu her $r$ asal sayısı için doğrudur, bu yüzden $n$ tam karedir. Bu, $n$'nin seçimiyle çelişir. Demek ki $\sqrt{n}$ bir kesir değildir ve irrasyoneldir.
 :::
 
 ::: example ex:irr-roots (Rasyonel mi, irrasyonel mi?)
@@ -51,7 +51,7 @@ Böylece $1 + \sqrt{2}$, $3\sqrt{2}$ ve $\frac{\sqrt{2}}{2}$ irrasyoneldir. Ama 
 
 ## Pi sayısı
 
-[[pi-ratio|Pi sayısı]], $\pi$, bir çemberin çevre uzunluğunun çapına bölümüdür. Bu sayıyı $\pi \approx 3.14$ değeriyle tanımıştınız. O da irrasyoneldir: hiçbir kesir $\pi$'ye eşit değildir. $\frac{22}{7} \approx 3.1429$ kesri yakındır ama eşit değildir. Bu olgunun ispatı bu kitabın sunduğundan çok daha fazlasını gerektirir, bu yüzden onu ispatsız veriyoruz.
+[[pi-ratio|Pi sayısı]], $\pi$, bir çemberin çevre uzunluğunun çapına bölümüdür. Bu sayıyı $\pi \approx 3.14$ değeriyle tanımıştınız. O da irrasyoneldir: hiçbir kesir $\pi$'ye eşit değildir. $\frac{22}{7} \approx 3.1429$ kesri yakındır ama eşit değildir. Bu temel bilginin ispatı bu kitabın sunduğundan çok daha fazlasını gerektirir, bu yüzden onu ispatsız veriyoruz.
 
 ::: pitfall pit:irr-calculator (Ekranda uzun bir ondalık gösterim)
 Bir hesap makinesi $\frac{1}{7} = 0.142857143$ ve $\sqrt{2} = 1.414213562$ gösterir. İkisi de örüntüsü olmayan uzun ondalık gösterimler gibi görünür. Ama $\frac{1}{7}$ rasyoneldir: rakamları 142857 devriyle tekrar eder ve ekran bunu göstermek için çok kısadır. Bir sayının rasyonel olup olmadığını ekrandan anlayamazsınız. Bir ispata ihtiyacınız vardır.

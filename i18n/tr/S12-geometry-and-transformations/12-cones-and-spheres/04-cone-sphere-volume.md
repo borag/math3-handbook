@@ -12,7 +12,7 @@ Bir topun tabanı, tepe noktası ve düz bir yüzü yoktur. Bu yüzden prizmalar
 
 Merkezi $O$ ve yarıçapı $r$ olan bir [[sphere]], $O$'ya uzaklığı en çok $r$ olan bütün noktaların oluşturduğu geometrik cisimdir. Yüzeyi, $O$'ya uzaklığı tam olarak $r$ olan noktalardan oluşur. Günlük dille, küre bir toptur.
 
-Merkezden geçen her düzlem küreyi iki eşit yarıya ayırır. Her yarıya **yarım küre** denir. Yarım kürenin yarıçapı $r$ olan bir daire biçiminde düz bir yüzü ve eğri bir yüzeyi vardır. Bir kâse ve bir kubbe yarım küredir.
+Merkezden geçen her düzlem küreyi iki eş parçaya ayırır. Her parçaya **yarım küre** denir. Yarım kürenin yarıçapı $r$ olan bir daire biçiminde düz bir yüzü ve eğri bir yüzeyi vardır. Bir kâse ve bir kubbe yarım küredir.
 
 ## Arşimet'in fikri
 
@@ -60,7 +60,7 @@ $$V = \frac{4}{3} \times \pi \times 3^3 = \frac{4}{3} \times 27\pi = 36\pi \appr
 
 ## Silindirin içinde bir küre
 
-Yarıçapı $r$ olan bir topu, onu alabilen en küçük kutunun içine koyun, @fig:cone-in-cylinder içindeki gibi. Kutu, yarıçapı $r$ ve yüksekliği $2r$ olan bir silindirdir. Top kutunun tabanına ve kapağına değer, yan yüzüne de çepeçevre değer.
+Yarıçapı $r$ olan bir topu, onu alabilen en küçük kutunun içine koyun, @fig:cone-in-cylinder içindeki gibi. Kutu, yarıçapı $r$ ve yüksekliği $2r$ olan bir silindirdir. Top kutunun tabanına ve kapağına değer, yanal yüzeyine de çepeçevre değer.
 
 ::: figure fig:cone-in-cylinder {fig=s12-cone-in-cylinder width=0.4}
 Yarıçapı $r$ olan bir top, onu tam saran bir silindirin içinde. Silindirin yarıçapı $r$, yüksekliği $2r$'dir.
@@ -83,11 +83,11 @@ yani yarım litreden biraz az.
 :::
 
 ::: pitfall pit:cone-cube-radius (Yarıçapın küpünü alın)
-Eren, yarıçapı 3 cm olan topun hacmini $\frac{4}{3}\pi \times 3^2 = 12\pi$ diye buluyor. Yarıçapın küpünü almak yerine karesini alıyor. Bir hacim için üç uzunluk gerekir, bu yüzden yarıçap üç kez yer alır: $r^3 = r \times r \times r$. Ayrıca bir problem topun çapını veriyorsa önce onu ikiye bölün.
+Eren, yarıçapı 3 cm olan topun hacmini $\frac{4}{3}\pi \times 3^2 = 12\pi$ diye buluyor. Yarıçapın küpünü almak yerine karesini alıyor. Bir hacim için üç uzunluk gerekir, bu yüzden yarıçap üç kez yer alır: $r^3 = r \times r \times r$. Ayrıca bir problem topun çapını veriyorsa önce onu 2'ye bölün.
 :::
 
 ::: check chk:cone-sphere-volume
 1. Yarıçapı 6 cm olan bir topun hacmini bulun. Cevabı $\pi$ ile verin.
-2. Bir cam bilyenin çapı 2 cm'dir. Hacmini bir ondalık basamağa kadar bulun.
+2. Bir cam bilyenin çapı 2 cm'dir. Hacmini onda birler basamağına kadar bulun.
 3. Bir kubbe, yarıçapı 10 m olan bir yarım küredir. İçinde kaç metreküp hava vardır?
 :::

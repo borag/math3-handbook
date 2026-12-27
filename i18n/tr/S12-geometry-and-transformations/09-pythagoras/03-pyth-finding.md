@@ -58,7 +58,7 @@ Bir köşegen dikdörtgeni iki dik üçgene ayırır. Bu yüzden kenarları $a$ 
 ::: example ex:pyth-screen (Bir ekran)
 Bir televizyon ekranının boyutu, köşegeninin uzunluğudur. Bir ekran 89 cm genişliğinde ve 50 cm yüksekliğindedir. Boyutu nedir?
 
-Çözüm. Köşegen $\sqrt{89^2 + 50^2} = \sqrt{7921 + 2500} = \sqrt{10\,421}$ cm'dir. Şimdi $102^2 = 10\,404$ ve $103^2 = 10\,609$ olduğundan köşegen 102 cm'den biraz fazladır. Bir ondalık basamağa kadar $102.1$ cm'dir.
+Çözüm. Köşegen $\sqrt{89^2 + 50^2} = \sqrt{7921 + 2500} = \sqrt{10\,421}$ cm'dir. Şimdi $102^2 = 10\,404$ ve $103^2 = 10\,609$ olduğundan köşegen 102 cm'den biraz fazladır. Onda birler basamağına kadar $102.1$ cm'dir.
 :::
 
 ## İki hata
@@ -80,6 +80,6 @@ $a^2 + b^2 = c^2$ kuralı yalnızca dik üçgen içindir ve $c$ dik açının ka
 ::: check chk:pyth-finding
 1. Dik kenarları 7 ve 24 olan bir dik üçgenin hipotenüsünü bulun.
 2. Hipotenüsü 13 ve bir dik kenarı 12 olan bir dik üçgenin öbür dik kenarını bulun.
-3. Dik kenarları 1 ve 3 olan bir dik üçgenin hipotenüsünü tam olarak ve iki ondalık basamağa kadar bir değerle yazın.
+3. Dik kenarları 1 ve 3 olan bir dik üçgenin hipotenüsünü tam olarak ve yüzde birler basamağına kadar bir değerle yazın.
 4. Bir öğrenci şöyle diyor: “Kenarlar 5, 12 ve 13, bu yüzden $5^2 + 13^2 = 12^2$.” Neresi yanlış?
 :::

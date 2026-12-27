@@ -65,7 +65,7 @@ $AB = 4$ cm tabanını çizin. $A$ ve $B$ merkezli 6 cm yarıçaplı yaylar çiz
 :::
 
 ::: solution exr:ruc-sas-asa
-1. $BC$ yaklaşık 5.9 cm'dir.
+1. $BC$ yaklaşık 6.0 cm'dir.
 2. $R$'deki açı yaklaşık $70^\circ$'dir. Bölüm 2'ye göre $180^\circ - 50^\circ - 60^\circ = 70^\circ$.
 :::
 
@@ -79,9 +79,9 @@ $AB = 4$ cm tabanını çizin. $A$ ve $B$ merkezli 6 cm yarıçaplı yaylar çiz
 
 ::: solution exr:ruc-more-angles
 - $120^\circ$: yan yana iki tane $60^\circ$'lik açı.
-- $15^\circ$: $60^\circ$'yi ikiye bölerek $30^\circ$ elde edin, sonra $30^\circ$'yi ikiye bölün.
+- $15^\circ$: $60^\circ$'lik açıyı iki eş açıya ayırarak $30^\circ$ elde edin, sonra $30^\circ$'lik açıyı iki eş açıya ayırın.
 - $75^\circ$: $60^\circ$'nin yanına $15^\circ$ koyun.
-- $135^\circ$: bir dikme çizin, böylece $90^\circ$ ve onun çevresindeki doğru açı elde edersiniz, iki dik açıdan birini ikiye bölün. Sonra $90^\circ + 45^\circ = 135^\circ$.
+- $135^\circ$: bir dikme çizin, böylece $90^\circ$ ve onun çevresindeki doğru açı elde edersiniz, iki dik açıdan birini iki eş açıya ayırın. Sonra $90^\circ + 45^\circ = 135^\circ$.
 :::
 
 ::: solution exr:ruc-parallelogram

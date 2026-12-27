@@ -6,15 +6,15 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-S7, Bölüm 4'te bir resmi bir doğru boyunca katladınız ve bir şeklin aydınger kâğıdına çizilmiş kopyasını bir nokta etrafında döndürdünüz. Her seferinde yalnızca şekle baktınız. Şimdi bütün sayfaya bakıyoruz. Bir aydınger kâğıdına bir $ABC$ üçgeni ve üçgenin dışında bir $P$ noktası çizin, sonra kâğıdı bir $O$ noktasından bir iğneyle sayfaya tutturun. Kâğıdı @fig:mov-tracing içindeki gibi iğnenin etrafında döndürün. İzin her noktası hareket eder, yalnızca üçgenin köşeleri değil. $P$ noktası da hareket eder, $O$ iğnesi ise olduğu yerde kalır.
+S7, Bölüm 4'te bir resmi bir doğru boyunca katladınız ve bir şeklin aydınger kâğıdına çizilmiş kopyasını bir nokta etrafında döndürdünüz. Her seferinde yalnızca şekle baktınız. Şimdi bütün sayfaya bakıyoruz. Bir aydınger kâğıdına bir $ABC$ üçgeni ve üçgenin dışında bir $P$ noktası çizin, sonra kâğıdı bir $O$ noktasından bir iğneyle sayfaya tutturun. Kâğıdı @fig:mov-tracing içindeki gibi iğnenin etrafında döndürün. Kopyanın her noktası hareket eder, yalnızca üçgenin köşeleri değil. $P$ noktası da hareket eder, $O$ iğnesi ise olduğu yerde kalır.
 
 ::: figure fig:mov-tracing {fig=s12-mov-tracing width=0.9}
-Bütün sayfanın hareketi. (a)'da bir $ABC$ üçgeni ve bir $P$ noktası, $O$ noktasında bir iğneyle tutulan bir kâğıda çizilmiştir. (b)'de kâğıt iğnenin etrafında döndürülmüştür. İzin her noktası sayfanın yeni bir noktasına gelir ve $O$ hareket etmez.
+Bütün sayfanın hareketi. (a)'da bir $ABC$ üçgeni ve bir $P$ noktası, $O$ noktasında bir iğneyle tutulan bir kâğıda çizilmiştir. (b)'de kâğıt iğnenin etrafında döndürülmüştür. Kopyanın her noktası sayfanın yeni bir noktasına gelir ve $O$ hareket etmez.
 :::
 
 ## Her nokta için bir kural
 
-Aydınger kâğıdının bir hareketi bir kural verir: sayfanın her $P$ noktası için, $P$'nin izinin nereye geldiğini söyler.
+Aydınger kâğıdının bir hareketi bir kural verir: sayfanın her $P$ noktası için, $P$'nin kopyasının nereye geldiğini söyler.
 
 ::: definition def:mov-transformation (Dönüşüm, görüntü)
 Düzlemin bir **dönüşüm**ü, düzlemin her $P$ noktası için düzlemin tam olarak bir $P'$ noktasını veren bir kuraldır. $P'$ noktası $P$'nin görüntüsüdür: bir **noktanın görüntüsü**, kuralın o nokta için verdiği noktadır. $P \mapsto P'$ yazarız ve “$P$, $P'$ noktasına gider” deriz. Bir şeklin görüntüsü, o şeklin bütün noktalarının görüntülerinden oluşan şekildir.
@@ -26,25 +26,25 @@ Koordinatlarla verilen bir hareket, koordinatlar için bir kuraldır. Örneğin 
 
 ## İzometriler
 
-Aydınger kâğıdı gerilmez. İzin iki noktası birbirinden 3 cm uzaktaysa görüntüleri de birbirinden 3 cm uzaktadır.
+Aydınger kâğıdı gerilmez. Kopyanın iki noktası birbirinden 3 cm uzaktaysa görüntüleri de birbirinden 3 cm uzaktadır.
 
 ::: definition def:mov-rigid (İzometri)
-Bir hareket, her iki noktanın uzaklığını koruyorsa bir **izometri**dir. Yani her $P$ ve $Q$ noktası için $P'$ ile $Q'$ arasındaki uzaklık, $P$ ile $Q$ arasındaki uzaklığa eşittir. Kısaca $P'Q' = PQ$.
+Bir hareket, herhangi iki nokta arasındaki uzaklığı koruyorsa bir **izometri**dir. Yani her $P$ ve $Q$ noktası için $P'$ ile $Q'$ arasındaki uzaklık, $P$ ile $Q$ arasındaki uzaklığa eşittir. Kısaca $P'Q' = PQ$.
 :::
 
-Her hareket izometri değildir. $(x, y) \mapsto (2x, y)$ kuralı düzlemi genişliğinin iki katına çeker. @fig:mov-not-rigid içinde bu kural kenarları 2 olan bir kareyi, kenarları 4 ve 2 olan bir dikdörtgene götürür. $AB$ kenarı iki katına çıkar, $AD$ kenarı ise uzunluğunu korur. $AC$ köşegeni $AB$ ile $45^\circ$'lik bir açı yapar, ama görüntüsü $A'C'$, $A'B'$ ile daha küçük bir açı yapar. Bu hareket uzunlukları ve açıları değiştirir, bu yüzden izometri değildir.
+Her hareket izometri değildir. $(x, y) \mapsto (2x, y)$ kuralı düzlemi yatayda iki katına uzatır. @fig:mov-not-rigid içinde bu kural kenarları 2 olan bir kareyi, kenarları 4 ve 2 olan bir dikdörtgene götürür. $AB$ kenarı iki katına çıkar, $AD$ kenarı ise uzunluğunu korur. $AC$ köşegeni $AB$ ile $45^\circ$'lik bir açı yapar, ama görüntüsü $A'C'$, $A'B'$ ile daha küçük bir açı yapar. Bu hareket uzunlukları ve açıları değiştirir, bu yüzden izometri değildir.
 
 ::: figure fig:mov-not-rigid {fig=s12-mov-not-rigid width=0.8}
 $(x, y) \mapsto (2x, y)$ kuralı bir izometri değildir. (a)'da kenarları 2 olan bir $ABCD$ karesi. (b)'de onun görüntüsü, kenarları 4 ve 2 olan bir dikdörtgen. $AB$ kenarı ve $AC$ köşegeni uzunluklarını değiştirir.
 :::
 
-Bu bölüm üç tür izometriyi inceler: ötelemeler, yansımalar ve dönmeler. Kâğıt üzerinde bunları bir aydınger izi ile yaparsınız. Öteleme, izi döndürmeden sayfa boyunca kaydırır. Yansıma, izi yüzü aşağı gelecek biçimde çevirir. Dönme, bir noktayı bir iğneyle tutar ve izi onun etrafında döndürür. Bunlar hakkında bir bilgiyi başlangıç noktası olarak alırız.
+Bu bölüm üç tür izometriyi inceler: ötelemeler, yansımalar ve dönmeler. Kâğıt üzerinde bunları aydınger kâğıdındaki bir kopyayla yaparsınız. Öteleme, kopyayı döndürmeden sayfa boyunca kaydırır. Yansıma, kopyayı yüzü aşağı gelecek biçimde çevirir. Dönme, bir noktayı bir iğneyle tutar ve kopyayı onun etrafında döndürür. Bunlar hakkında bir bilgiyi başlangıç noktası olarak alırız.
 
 ::: proposition prop:mov-basic (Hareketlerin temel bilgisi)
 Bir öteleme, bir yansıma ve bir dönme izometridir. Ayrıca her açının ölçüsünü korurlar: bir hareket $A$, $B$, $C$ noktalarını $A'$, $B'$, $C'$ noktalarına götürürse, $A'B'C'$ açısı $ABC$ açısıyla aynı ölçüdedir.
 :::
 
-Bu bilgiyi ispatlamayız. Bir aydınger izinin gösterdiği şey budur: iz, nereye koyarsak koyalım, altındaki sayfayla aynı uzunluklara ve açılara sahiptir. S16'da geometriyi kısa bir temel bilgiler listesinden kurarsınız ve bu, orada kullanabileceğiniz bilgilerden biridir. Bu bölümde onu başka bilgileri ispatlamak için kullanırız.
+Bu bilgiyi ispatlamayız. Aydınger kâğıdındaki bir kopyanın gösterdiği şey budur: kopya, nereye koyarsak koyalım, altındaki sayfayla aynı uzunluklara ve açılara sahiptir. S16'da geometriyi kısa bir temel bilgiler listesinden kurarsınız ve bu, orada kullanabileceğiniz bilgilerden biridir. Bu bölümde onu başka bilgileri ispatlamak için kullanırız.
 
 ::: example ex:mov-fixed (Hangi noktalar yerinde kalır?)
 $(x, y) \mapsto (x, -y)$ hareketinin sabit noktalarını bulun.
@@ -57,7 +57,7 @@ Adım 3. Sabit noktalar $(x, 0)$ noktalarıdır: $x$ ekseninin bütün noktalar�
 :::
 
 ::: pitfall pit:mov-whole-plane (Bir hareket bütün düzlemi hareket ettirir)
-Bir öğrenci şöyle der: “Dönme üçgeni hareket ettiriyor, bu yüzden üçgenin dışındaki $P$ noktası olduğu yerde kalır.” Bu doğru değildir. @fig:mov-tracing içinde bütün izin hareket etmesi gibi, bir hareket düzlemin her noktası için bir kuraldır. Yalnızca kuralın sabit bıraktığı noktalar olduğu yerde kalır.
+Bir öğrenci şöyle der: “Dönme üçgeni hareket ettiriyor, bu yüzden üçgenin dışındaki $P$ noktası olduğu yerde kalır.” Bu doğru değildir. @fig:mov-tracing içinde bütün kopyanın hareket etmesi gibi, bir hareket düzlemin her noktası için bir kuraldır. Yalnızca kuralın sabit bıraktığı noktalar olduğu yerde kalır.
 :::
 
 ::: check chk:mov-moves

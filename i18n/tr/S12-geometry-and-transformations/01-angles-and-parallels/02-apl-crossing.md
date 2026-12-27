@@ -20,7 +20,7 @@ Bir makası açın. İki bıçak vidanın olduğu yerde kesişir ve dört açı 
 İki doğru bir $O$ noktasında kesişir ve $O$ noktasında dört açı oluşturur. Bu açılardan kol paylaşmayan ikisine **ters açılar** denir.
 :::
 
-$c$ açısının kolları, $a$ açısının kollarının $O$ noktasından öteye uzatılmış hâlidir. İngilizcede bu açıların adındaki “vertically” sözcüğü “vertex” (köşe) sözcüğünden gelir. “Yukarı aşağı” anlamına gelmez.
+$c$ açısının kolları, $a$ açısının kollarının $O$ noktasından öteye uzatılmış hâlidir.
 
 ## Teorem ve ispatı
 
@@ -41,7 +41,7 @@ S7'de aynı bilgiyi açıölçerle bulmuştunuz (@prop:prot-opposite). O sonuç 
 ::: example ex:apl-opposite-equation (Ters açılardan bir denklem)
 İki doğru kesişir ve ters açıları $(3x + 10)^\circ$ ve $(5x - 30)^\circ$ olur. Dört açıyı da bulun.
 
-Ters açılar eşittir, bu yüzden $3x + 10 = 5x - 30$. İki taraftan $3x$ çıkarın: $10 = 2x - 30$. İki tarafa $30$ ekleyin: $40 = 2x$, yani $x = 20$. İki açı $3 \cdot 20 + 10 = 70$ derece ve $5 \cdot 20 - 30 = 70$ derecedir. Diğer iki açının her biri $70^\circ$'nin bütünleridir, yani $110^\circ$'dir.
+Ters açılar eşittir, bu yüzden $3x + 10 = 5x - 30$. İki taraftan $3x$ çıkarın: $10 = 2x - 30$. İki tarafa $30$ ekleyin: $40 = 2x$, yani $x = 20$. İki açı $3 \cdot 20 + 10 = 70$ derece ve $5 \cdot 20 - 30 = 70$ derecedir. Diğer iki açının her biri $70^\circ$'lik açının bütünleridir, yani $110^\circ$'dir.
 :::
 
 ::: pitfall pit:apl-opposite-not-next (Ters olmak ile komşu olmak aynı şey değildir)

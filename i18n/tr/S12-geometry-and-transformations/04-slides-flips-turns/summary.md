@@ -16,7 +16,7 @@ reviewed_by: ""
 - Bir dönmenin merkezi, her $PP'$ doğru parçasının orta dikmesi üzerindedir.
 - İzometri, bir doğruyu doğruya, paralel doğruları paralel doğrulara, dik doğruları dik doğrulara götürür.
 - Öteleme ve dönme dönüş yönünü korur. Yansıma ise onu değiştirir.
-- Aralarındaki uzaklık $d$ olan paralel doğrulara göre iki yansıma, $2d$ kadar bir öteleme verir. $\alpha$ açısıyla kesişen doğrulara göre iki yansıma, $2\alpha$ açılı bir dönme verir.
+- Aralarındaki uzaklık $d$ olan paralel doğrulara göre arka arkaya iki yansıma, $2d$ kadar bir ötelemedir. $\alpha$ açısıyla kesişen doğrulara göre arka arkaya iki yansıma, $2\alpha$ açılı bir dönmedir.
 - Bir şeklin simetrisi, şekli kendi üzerine götüren bir izometridir. Bir karenin 8 simetrisi vardır.
 
 ## Semboller

@@ -63,7 +63,7 @@ $x$, @fig:apl-proofs (b)'de $B$ noktasındaki açı olsun. $A$ noktasındaki yö
 ::: example ex:apl-opening-solved (İkinci kesişimdeki açı)
 @fig:apl-opening içinde Göl Sokak ile Nehir Sokak paraleldir ve $A$ noktasındaki $1$ açısı $65^\circ$'dir. Sekiz açıyı, her biri için bir gerekçeyle bulun.
 
-$A$ noktasında: $3$ açısı $1$ açısına ters olduğu için $65^\circ$'dir. $2$ ve $4$ açıları $65^\circ$'nin bütünleridir, bu yüzden $115^\circ$'dir. $B$ noktasında: her açı, temel bilgiye göre $A$ noktasında aynı konumdaki açıya yöndeştir. Bu yüzden $5$ ve $7$ açıları $65^\circ$, $6$ ve $8$ açıları $115^\circ$'dir. $B$ noktasındaki soru işareti $6$ açısı üzerindedir, bu yüzden $115^\circ$'dir. Mai evde kalabilir.
+$A$ noktasında: $3$ açısı $1$ açısına ters olduğu için $65^\circ$'dir. $2$ ve $4$ açıları $65^\circ$'lik açının bütünleridir, bu yüzden $115^\circ$'dir. $B$ noktasında: her açı, temel bilgiye göre $A$ noktasında aynı konumdaki açıya yöndeştir. Bu yüzden $5$ ve $7$ açıları $65^\circ$, $6$ ve $8$ açıları $115^\circ$'dir. $B$ noktasındaki soru işareti $6$ açısı üzerindedir, bu yüzden $115^\circ$'dir. Mai evde kalabilir.
 :::
 
 ::: example ex:apl-parallel-equations (Paralel doğrularda denklemler)

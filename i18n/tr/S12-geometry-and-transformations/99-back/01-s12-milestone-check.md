@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kontrol kitabın son testidir. Kontrolde 15 soru var, her bölümden bir ya da iki soru. Soruları kurşun kalem, cetvel ve pergelle çözün. 13, 14 ve 15. sorularda hesap makinesi kullanabilirsiniz. Çoğu kişi için yaklaşık 30 dakika yeter. Cevaplar @sec:s12-answers içindedir ve her cevap, yeniden okumanız gereken bölümü belirtir.
+Bu değerlendirme kitabın son testidir. Değerlendirmede 15 soru var, her bölümden bir ya da iki soru. Soruları kurşun kalem, cetvel ve pergelle çözün. 13, 14 ve 15. sorularda hesap makinesi kullanabilirsiniz. Çoğu kişi için yaklaşık 30 dakika yeter. Cevaplar @sec:s12-answers içindedir ve her cevap, yeniden okumanız gereken bölümü belirtir.
 
-Kitabın dönüm noktası 9, 10, 11 ve 12. sorulardadır. @fig:s12-mile-proof içindeki karelerle Pisagor bağıntısını ispatlayabiliyorsanız ve bu bağıntıyı düzlemde ve bir kutuda bir uzaklığı bulmak için kullanabiliyorsanız, bu kitabın ana becerisini kazanmışsınız.
+Kitabın asıl amacını 9, 10, 11 ve 12. sorular ölçer. @fig:s12-mile-proof içindeki karelerle Pisagor bağıntısını ispatlayabiliyorsanız ve bu bağıntıyı düzlemde ve bir kutuda bir uzaklığı bulmak için kullanabiliyorsanız, bu kitabın ana becerisini kazanmışsınız.
 
 ## Sorular
 
@@ -27,8 +27,8 @@ Kitabın dönüm noktası 9, 10, 11 ve 12. sorulardadır. @fig:s12-mile-proof i�
 10. Bir dik üçgenin dik kenarları 9 cm ve 12 cm'dir. Hipotenüsünü bulun. Başka bir dik üçgenin hipotenüsü 13 cm ve bir dik kenarı 5 cm'dir. Diğer dik kenarı bulun. Kenarları 7, 8 ve 11 olan bir üçgen dik üçgen midir?
 11. $A(-1, 2)$ ve $B(5, 10)$ noktaları arasındaki uzaklığı ve $AB$'nin orta noktasını bulun. $(4, 5)$ noktası, merkezi $(1, 1)$ ve yarıçapı 5 olan çemberin üzerinde midir?
 12. Bir depo, 12 m uzunluğunda, 4 m genişliğinde ve 3 m yüksekliğinde kutu biçiminde bir salondur. Salona sığan en uzun düz çubuk kaç metredir?
-13. Bir konserve kutusu, yarıçapı 5 cm ve yüksekliği 10 cm olan bir silindirdir. Hacmini litre cinsinden ve eğri yan yüzünün alanını bulun. $\pi$ için $3.14$ kullanın.
-14. Bir koninin yarıçapı 6 cm ve yüksekliği 8 cm'dir. Ana doğrusunu, hacmini ve eğri yan yüzünün alanını bulun. Hacmi ve alanı, bir sayı ile $\pi$'nin çarpımı olarak verin.
+13. Bir konserve kutusu, yarıçapı 5 cm ve yüksekliği 10 cm olan bir silindirdir. Hacmini litre cinsinden ve yanal alanını bulun. $\pi$ için $3.14$ kullanın.
+14. Bir koninin yarıçapı 6 cm ve yüksekliği 8 cm'dir. Ana doğrusunu, hacmini ve yanal alanını bulun. Hacmi ve alanı, bir sayı ile $\pi$'nin çarpımı olarak verin.
 15. Bir topun yarıçapı 3 cm'dir. Hacmini ve yüzey alanını, bir sayı ile $\pi$'nin çarpımı olarak bulun. Hangi sayı daha büyüktür: hacimdeki sayı mı, alandaki sayı mı?
 
 1\. sorudaki doğruları @fig:s12-mile-parallels içinde görebilirsiniz.
@@ -45,4 +45,4 @@ Paralel $\ell$ ve $m$ doğruları ve ikisini de kesen bir doğru. $A$ noktasınd
 
 ## Bu kitaptan sonra
 
-Sıradaki kitap, S13 Veri ve Olasılık'tan sonra gelen S14 Doğrusal Fonksiyonlar'dır. S14, Bölüm 6'daki benzer üçgenlerle bir doğrunun eğiminin her yerde aynı olduğunu ispatlar. İki doğrunun ne zaman paralel ya da dik olduğunu söylemek için Bölüm 1'deki paralel doğruları, Bölüm 4'teki çeyrek dönmeyi ve Bölüm 10'daki uzaklığı kullanır. Daha sonra S15, ikinci dereceden denklemleri çözmek için Bölüm 7 ve 8'deki karekökleri kullanır. S16 Öklid Geometrisi ise bu kitabın geometrisini kısa bir aksiyom listesinden yeniden kurar.
+Sıradaki kitap, S13 Veri ve Olasılık'tan sonra gelen S14 Doğrusal Fonksiyonlar'dır. S14, Bölüm 6'daki benzer üçgenlerle bir doğrunun eğiminin her yerde aynı olduğunu ispatlar. İki doğrunun ne zaman paralel ya da dik olduğunu söylemek için Bölüm 1'deki paralel doğruları, Bölüm 4'teki çeyrek dönüşü ve Bölüm 10'daki uzaklığı kullanır. Daha sonra S15, ikinci dereceden denklemleri çözmek için Bölüm 7 ve 8'deki karekökleri kullanır. S16 Öklid Geometrisi ise bu kitabın geometrisini kısa bir aksiyom listesinden yeniden kurar.

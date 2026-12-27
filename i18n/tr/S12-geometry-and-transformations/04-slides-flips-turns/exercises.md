@@ -37,11 +37,11 @@ Her noktayı $y = x$ doğrusuna göre yansıtın. Hangi nokta yerinden oynamaz?
 :::
 
 ::: exercise exr:mov-half-points {level=1}
-Her noktayı orijin etrafında yarım dönüşle döndürün: $(3, 7)$, $(-2, 5)$, $(0, -4)$, $(-6, -1)$.
+Her noktayı orijin etrafında yarım tur döndürün: $(3, 7)$, $(-2, 5)$, $(0, -4)$, $(-6, -1)$.
 :::
 
 ::: exercise exr:mov-quarter-points {level=1}
-Her noktayı orijin etrafında çeyrek dönüşle, saat yönünün tersine döndürün: $(3, 0)$, $(0, 3)$, $(2, 5)$, $(-4, 1)$, $(-2, -3)$.
+Her noktayı orijin etrafında saat yönünün tersine çeyrek tur döndürün: $(3, 0)$, $(0, 3)$, $(2, 5)$, $(-4, 1)$, $(-2, -3)$.
 :::
 
 ::: exercise exr:mov-name-the-move {level=1}
@@ -68,7 +68,7 @@ Her hareketin bütün sabit noktalarını bulun.
 
 1. Hangi hareket 1. kopyayı 2. kopyaya götürür? 2. kopyayı 3. kopyaya? 3. kopyayı 4. kopyaya?
 2. Hiçbir ötelemenin ve hiçbir dönmenin 1. kopyayı 3. kopyaya götürmediğini açıklayın.
-3. 1\. kopya, tek bir yansımayla 3. kopyaya gidiyor. Ayna doğrusu nerededir?
+3. 1\. kopya, tek bir yansımayla 3. kopyaya gidiyor. Simetri doğrusu nerededir?
 :::
 
 ::: exercise exr:mov-flip-then-flip {level=2}
@@ -80,11 +80,11 @@ Orijin etrafında iki, üç ve dört çeyrek dönüşün kuralını bulun. Kural
 :::
 
 ::: exercise exr:mov-turn-square {level=2}
-$ABCD$ karesinin köşeleri $A(1, 2)$, $B(3, 2)$, $C(3, 4)$ ve $D(1, 4)$'tür. Kareyi $A$ etrafında çeyrek dönüşle döndürün. Dört köşenin görüntülerini bulun ve iki kareyi de çizin.
+$ABCD$ karesinin köşeleri $A(1, 2)$, $B(3, 2)$, $C(3, 4)$ ve $D(1, 4)$'tür. Kareyi $A$ etrafında çeyrek tur döndürün. Dört köşenin görüntülerini bulun ve iki kareyi de çizin.
 :::
 
 ::: exercise exr:mov-mirror-line {level=2}
-Bir yansıma birinci noktayı ikinci noktaya götürüyor. Ayna doğrusunu bulun.
+Bir yansıma birinci noktayı ikinci noktaya götürüyor. Simetri doğrusunu bulun.
 
 1. $(1, 3)$ noktasından $(5, 3)$ noktasına
 2. $(0, 4)$ noktasından $(4, 0)$ noktasına

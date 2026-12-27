@@ -19,14 +19,14 @@ Kutu, tabanı bir dikdörtgen olan bir prizmadır. Şimdi tabanın bir üçgen y
 @fig:cyl-half-box içindeki gibi, 4 cm uzunluğunda, 3 cm genişliğinde ve 2 cm yüksekliğinde bir kutu alın. Onu, alt yüzünün bir köşegeninden geçen dik bir düzlemle kesin. Kesim aşağı inerken üst yüzün de bir köşegeninden geçer ve kutuyu iki parçaya ayırır.
 
 ::: figure fig:cyl-half-box {fig=s12-cyl-half-box width=0.8}
-(a) 4 cm uzunluğunda, 3 cm genişliğinde ve 2 cm yüksekliğinde bir kutu, tabanının bir köşegeninden geçen dik bir düzlemle kesilmiş. (b) İki parça, her iki ucunda bir dik üçgen bulunan prizmalardır ve eşittirler.
+(a) 4 cm uzunluğunda, 3 cm genişliğinde ve 2 cm yüksekliğinde bir kutu, tabanının bir köşegeninden geçen dik bir düzlemle kesilmiş. (b) İki parça, her iki ucunda bir dik üçgen bulunan prizmalardır ve eştirler.
 :::
 
-Her parça, her iki ucunda bir dik üçgen bulunan bir prizmadır. İki parça eşittir: kutunun ortasından geçen dik doğru etrafında yapılan bir yarım dönüş, bir parçayı öbürünün üzerine götürür. Bu yüzden her parçanın hacmi kutunun hacminin yarısıdır:
+Her parça, her iki ucunda bir dik üçgen bulunan bir prizmadır. İki parça eştir: kutunun ortasından geçen dik doğru etrafında yapılan bir yarım dönüş, bir parçayı öbürünün üzerine götürür. Bu yüzden her parçanın hacmi kutunun hacminin yarısıdır:
 $$V = \frac{4 \times 3 \times 2}{2} = 12\ \text{cm}^3.$$
 Her parçanın tabanı, dik kenarları 4 cm ve 3 cm olan bir dik üçgendir. Bu yüzden $B = \frac{4 \times 3}{2} = 6\ \text{cm}^2$ olur ve yükseklik 2 cm'dir. $Bh = 6 \times 2 = 12$ çarpımı aynı hacmi verir. “Taban çarpı yükseklik” kuralı bu iki prizma için doğrudur.
 
-Aynı kesim her kutu için işe yarar. Tabanı $a$ çarpı $b$ ve yüksekliği $h$ olan bir kutu, tabanları dik üçgen olan iki prizma verir. Her birinin hacmi $\frac{abh}{2} = \frac{ab}{2} \times h$'dir ve $\frac{ab}{2}$ üçgenin alanıdır.
+Aynı kesim her kutu için işe yarar. Tabanı $a \times b$ boyutlarında, yüksekliği $h$ olan bir kutu, tabanları dik üçgen olan iki prizma verir. Her birinin hacmi $\frac{abh}{2} = \frac{ab}{2} \times h$'dir ve $\frac{ab}{2}$ üçgenin alanıdır.
 
 ## Herhangi bir üçgen, herhangi bir çokgen
 
@@ -44,7 +44,7 @@ $$V = Bh.$$
 :::
 
 ::: proof
-Önce taban, dik kenarları $a$ ve $b$ olan bir dik üçgen olsun. Böyle iki prizma $a$ çarpı $b$ çarpı $h$ boyutlarında bir kutu oluşturur, bu yüzden prizmanın hacmi $\frac{abh}{2}$'dir. Tabanının alanı $B = \frac{ab}{2}$'dir, yani $V = Bh$.
+Önce taban, dik kenarları $a$ ve $b$ olan bir dik üçgen olsun. Böyle iki prizma $a \times b \times h$ boyutlarında bir kutu oluşturur, bu yüzden prizmanın hacmi $\frac{abh}{2}$'dir. Tabanının alanı $B = \frac{ab}{2}$'dir, yani $V = Bh$.
 
 Sonra taban herhangi bir üçgen olsun. En uzun kenarına inen yükseklik onu alanları $B_1$ ve $B_2$ olan iki dik üçgene ayırır, yani $B = B_1 + B_2$ olur. Bu yükseklikten geçen dik düzlem prizmayı yüksekliği $h$ olan iki prizmaya ayırır. İlk adıma göre hacimleri $B_1 h$ ve $B_2 h$'dir, bu yüzden
 $$V = B_1 h + B_2 h = (B_1 + B_2)h = Bh.$$
@@ -52,7 +52,7 @@ $$V = B_1 h + B_2 h = (B_1 + B_2)h = Bh.$$
 Son olarak taban herhangi bir çokgen olsun. Onu alanları $B_1, B_2, \ldots, B_k$ olan üçgenlere ayırın. Kesim çizgilerinden geçen dik düzlemler prizmayı yüksekliği $h$ olan üçgen prizmalara böler. Hacimlerini toplayın: $V = B_1 h + \cdots + B_k h = (B_1 + \cdots + B_k)h = Bh$.
 :::
 
-İspat, hacim hakkında S7'den bildiğiniz iki gerçeği kullanır. Eş cisimlerin hacimleri eşittir. Bir cismi parçalara keserseniz parçaların hacimleri toplamı cismin hacmine eşittir.
+İspat, hacim hakkında S7'den bildiğiniz iki temel bilgiyi kullanır. Eş cisimlerin hacimleri eşittir. Bir cismi parçalara keserseniz parçaların hacimleri toplamı cismin hacmine eşittir.
 
 ::: example ex:cyl-tent (Bir çadır)
 Bir çadır, yan yatmış bir prizmadır. Ön yüzü altta 2 m genişliğinde ve 1.5 m yüksekliğinde bir üçgendir ve çadır 2.5 m uzunluğundadır. Taban, öndeki üçgendir. Alanı şudur:
