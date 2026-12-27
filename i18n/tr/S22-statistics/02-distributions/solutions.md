@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:dst-variables
-1. Renk nitel, gol sayısı bir sayım, kütle ise bir ölçümdür.
+1. Renk kategorik, gol sayısı bir sayım, kütle ise bir ölçümdür.
 2. $\frac{6}{40} = 0.15$, $\frac{22}{40} = 0.55$ ve $\frac{12}{40} = 0.30$. Toplam $0.15 + 0.55 + 0.30 = 1$.
 3. Örneğin, kesişen gruplar yüzünden bazı değerler iki kez sayılır. Kişi başına birden fazla cevaba izin veren bir soru da aynı etkiyi yapar.
 :::
@@ -41,7 +41,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:dst-kinds
-(a) Nitel. (b) Bir sayım. (c) Bir ölçüm. (d) Nitel: posta kodu bir yerin adıdır ve posta kodlarının ortalamasının bir anlamı yoktur.
+(a) Kategorik. (b) Bir sayım. (c) Bir ölçüm. (d) Kategorik: posta kodu bir yerin adıdır ve posta kodlarının ortalamasının bir anlamı yoktur.
 :::
 
 ::: solution exr:dst-rel-freq

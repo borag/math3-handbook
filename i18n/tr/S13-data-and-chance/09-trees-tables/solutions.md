@@ -17,7 +17,7 @@ reviewed_by: ""
 1. Yollar KK, KE, EK ve EE'dir. Bir kız ve bir erkek KE ya da EK'dir, bu yüzden olasılık $\tfrac{1}{2}$'dir.
 2. İlk aşamada 4 dal, her birinden sonra 3 dal vardır: 12 yol.
 3. A, 3 yolda birinci, 3 yolda ikincidir, bu yüzden olasılık $\tfrac{6}{12} = \tfrac{1}{2}$'dir.
-4. Pullara R, $\text{W}_1$, $\text{W}_2$ ve $\text{W}_3$ deyin. Geri koyarak 16 yol vardır ve 9'unda iki beyaz pul çıkar: $\tfrac{9}{16}$. Geri koymadan 12 yol vardır ve $3 \times 2 = 6$ tanesinde iki beyaz pul çıkar: $\tfrac{6}{12} = \tfrac{1}{2}$.
+4. Pullara K, $\text{B}_1$, $\text{B}_2$ ve $\text{B}_3$ deyin. Geri koyarak 16 yol vardır ve 9'unda iki beyaz pul çıkar: $\tfrac{9}{16}$. Geri koymadan 12 yol vardır ve $3 \times 2 = 6$ tanesinde iki beyaz pul çıkar: $\tfrac{6}{12} = \tfrac{1}{2}$.
 :::
 
 ::: answer chk:tre-product
@@ -30,7 +30,7 @@ reviewed_by: ""
 ::: answer chk:tre-three
 1. $2 \times 6 \times 4 = 48$ çıktı.
 2. En çok bir tura, 0 ya da 1 tura demektir: $\tfrac{1}{8} + \tfrac{3}{8} = \tfrac{1}{2}$.
-3. Üç çocuğun ağaç şemasında 8 yol vardır ve bunlardan biri KKK'dır, bu yüzden olasılık $\tfrac{1}{8}$'dir.
+3. Üç çocuğun ağaç şemasında 8 yol vardır ve bunlardan biri KKK'dir, bu yüzden olasılık $\tfrac{1}{8}$'dir.
 4. Yaklaşık $\tfrac{3}{8} \times 800 = 300$ atış.
 :::
 
@@ -87,15 +87,15 @@ Her iki zar da 1 ile 5 arasında geldiğinde büyük sayı en çok 5'tir ve bu $
 :::
 
 ::: solution exr:tre-two-of-three
-Tam iki gol GGM, GMG ya da MGG'dir. Bunların her biri, üç rakamlı 1000 bloğun $7 \times 7 \times 3 = 147$ tanesinden gelir. Bu yüzden olasılık $\tfrac{3 \times 147}{1000} = 0.441$'dir.
+Tam iki gol GGK, GKG ya da KGG'dir. Bunların her biri, üç rakamlı 1000 bloğun $7 \times 7 \times 3 = 147$ tanesinden gelir. Bu yüzden olasılık $\tfrac{3 \times 147}{1000} = 0.441$'dir.
 :::
 
 ::: solution exr:tre-check-dice
-Adil zarlarda yaklaşık $\tfrac{6}{36} \times 180 = 30$ tane 7 toplamı ve $\tfrac{1}{36} \times 180 = 5$ tane 12 toplamı beklenir. 33 tane 7 toplamı, 30 ile iyi uyuşur. Ama 15 tane 12 toplamı beklenenin üç katıdır: bağıl sıklık yaklaşık 0.083, beklenen ise 0.028'dir. Kontrol, zarların adil olduğundan şüphe etmek için bir neden verir ve Mai bunu kontrol etmek için zarları daha çok atmalıdır.
+Hilesiz zarlarda yaklaşık $\tfrac{6}{36} \times 180 = 30$ tane 7 toplamı ve $\tfrac{1}{36} \times 180 = 5$ tane 12 toplamı beklenir. 33 tane 7 toplamı, 30 ile iyi uyuşur. Ama 15 tane 12 toplamı beklenenin üç katıdır: göreli sıklık yaklaşık 0.083, beklenen ise 0.028'dir. Kontrol, zarların hilesiz olduğundan şüphe etmek için bir neden verir ve Mai bunu kontrol etmek için zarları daha çok atmalıdır.
 :::
 
 ::: solution exr:tre-plates
-$26 \times 26 \times 10 \times 10 \times 10 = 676 \times 1000 = 676\,000$ plaka.
+$29 \times 29 \times 10 \times 10 \times 10 = 841 \times 1000 = 841\,000$ plaka.
 :::
 
 ::: solution exr:tre-at-least-six
@@ -116,7 +116,7 @@ Madenî paraları birer birer ekleyin ve her adımda @thm:tre-product kullanın.
 
 ::: solution exr:tre-n-coins
 1. Bir madenî paranın 2 çıktısı vardır. $k$ madenî paranın $2^k$ çıktısı varsa, bunların her birinden sonra bir sonraki paranın 2 sonucu vardır, bu yüzden @thm:tre-product ile $k + 1$ madenî paranın $2^k \times 2 = 2^{k + 1}$ çıktısı vardır. Adım adım, $n$ madenî paranın $2^n$ çıktısı vardır. Çıktılar eş olasılıklıdır ve yalnızca birinde hiç tura yoktur, bu yüzden $P(\text{hiç tura yok}) = \tfrac{1}{2^n}$.
-2. $P(\text{en az bir tura}) = 1 - \tfrac{1}{2^n}$. Bu olasılık, tam olarak $\tfrac{1}{2^n} < \tfrac{1}{100}$, yani $2^n > 100$ olduğunda 0.99'dan büyüktür. $2^6 = 64$ ve $2^7 = 128$ olduğundan en küçük $n$ 7'dir.
+2. $P(\text{en az bir tura}) = 1 - \tfrac{1}{2^n}$. Bu olasılık ancak ve ancak $\tfrac{1}{2^n} < \tfrac{1}{100}$, yani $2^n > 100$ ise 0.99'dan büyüktür. $2^6 = 64$ ve $2^7 = 128$ olduğundan en küçük $n$ 7'dir.
 :::
 
 ::: hint exr:tre-without-less

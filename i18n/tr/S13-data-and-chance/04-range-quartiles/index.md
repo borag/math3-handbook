@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Minh'in okulunun yakınında iki otobüs hattı durur. Minh 9 gün boyunca her otobüsün kaç dakika geciktiğini yazar. A hattı 5, 5, 6, 6, 6, 6, 6, 7 ve 7 dakika gecikir. B hattı 1, 2, 4, 5, 6, 8, 8, 10 ve 10 dakika gecikir. İki hattın da gecikme aritmetik ortalaması 6 dakikadır ve ikisinin de ortancası 6'dır. Ama @fig:spr-opening içindeki resim, iki hattın hiç de birbirine benzemediğini gösterir.
+Minh'in okulunun yakınından iki otobüs hattı geçiyor. Minh 9 gün boyunca her otobüsün kaç dakika geciktiğini yazar. A hattı 5, 5, 6, 6, 6, 6, 6, 7 ve 7 dakika gecikir. B hattı 1, 2, 4, 5, 6, 8, 8, 10 ve 10 dakika gecikir. İki hattın da gecikme aritmetik ortalaması 6 dakikadır ve ikisinin de ortancası 6'dır. Ama @fig:spr-opening içindeki resim, iki hattın hiç de birbirine benzemediğini gösterir.
 
 ::: figure fig:spr-opening {fig=s13-spr-opening width=1}
 İki otobüs hattının 9 günlük gecikmeleri. İkisinin de aritmetik ortalaması 6 dakikadır. A hattının gecikmeleri birbirine yakındır, B hattınınkiler ise 1 dakikadan 10 dakikaya kadar yayılmıştır.

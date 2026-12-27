@@ -32,14 +32,14 @@ Bu bölüm ilk iki adım hakkındadır. Bölüm 2 veriyi grafiklerle gösterir, 
 Bir ankette, cevapların sayılması kolay olsun diye çoğu zaman cevap seçenekleri veririz. İyi seçeneklerin iki özelliği vardır. Birbiriyle çakışmazlar, yani hiçbir cevap iki seçeneğe birden uymaz. Ayrıca bütün durumları kapsarlar, yani her cevap bir seçeneğe uyar. O zaman her cevap tam olarak bir seçenekte yer alır ve @prop:ask-total geçerli olur: sıklıkların toplamı kişi sayısına eşittir.
 
 ::: example ex:ask-options (Okula gidiş dakikaları için seçenekler)
-Sam şunu soruyor: “Okula gelmek için kaç dakikaya ihtiyacınız var?” Seçenekler: “10'dan az”, “10 ile 19 arası”, “20 ile 29 arası” ve “30 ya da daha fazla”. Dakika sayısı bir doğal sayı olunca her cevap tam olarak bir seçeneğe uyar. Seçenekler çakışmaz ve son seçenek bütün uzun süreleri yakalar.
+Sam şunu soruyor: “Okula kaç dakikada geliyorsunuz?” Seçenekler: “10'dan az”, “10 ile 19 arası”, “20 ile 29 arası” ve “30 ya da daha fazla”. Dakika sayısı bir doğal sayı olunca her cevap tam olarak bir seçeneğe uyar. Seçenekler çakışmaz ve son seçenek bütün uzun süreleri yakalar.
 :::
 
 ::: example ex:ask-bad-options (Örnek olmayan bir durum: çakışan seçenekler)
-Eren şu seçenekleri veriyor: “0 ile 10 dakika arası”, “10 ile 20 dakika arası” ve “20 ile 30 dakika arası”. 10 dakikaya ihtiyacı olan bir öğrenci iki seçeneğe uyar, 35 dakikaya ihtiyacı olan bir öğrenci ise hiçbirine uymaz. Bu yüzden bazı öğrenciler iki kutuyu işaretler, bazıları hiçbirini işaretlemez ve Eren'in tablosunun toplamı öğrenci sayısına eşit olmaz.
+Eren şu seçenekleri veriyor: “0 ile 10 dakika arası”, “10 ile 20 dakika arası” ve “20 ile 30 dakika arası”. Okula 10 dakikada gelen bir öğrenci iki seçeneğe uyar, 35 dakikada gelen bir öğrenci ise hiçbirine uymaz. Bu yüzden bazı öğrenciler iki kutuyu işaretler, bazıları hiçbirini işaretlemez ve Eren'in tablosunun toplamı öğrenci sayısına eşit olmaz.
 :::
 
-Sorunun sözcükleri de önemlidir. “Okul gününün çok uzun olduğuna katılmıyor musunuz?” sorusu insanları “evet” cevabına doğru iter. Adil bir soru bir cevabı akla getirmez: “Okul günü çok uzun mu, çok kısa mı, yoksa tam kararında mı?” Bir sorunun tek bir anlamı da olmalıdır. “Sık sık spor yapıyor musunuz?” sorusu farklı kişiler için farklı anlama gelir. “Geçen hafta kaç saat spor yaptınız?” sorusunun tek bir anlamı vardır.
+Sorunun sözcükleri de önemlidir. “Okul gününün çok uzun olduğuna katılmıyor musunuz?” sorusu insanları “evet” cevabına doğru iter. Tarafsız bir soru bir cevabı akla getirmez: “Okul günü çok uzun mu, çok kısa mı, yoksa tam kararında mı?” Bir sorunun tek bir anlamı da olmalıdır. “Sık sık spor yapıyor musunuz?” sorusu farklı kişiler için farklı anlama gelir. “Geçen hafta kaç saat spor yaptınız?” sorusunun tek bir anlamı vardır.
 
 ## Farklı büyüklükteki grupları karşılaştırmak
 
@@ -52,11 +52,11 @@ Farklı büyüklükte iki sınıf. (a) Sayılar: A sınıfının 30 öğrencisin
 İki oranı karşılaştırmak için ikisini de yüzde olarak yazabiliriz ya da yalnızca doğal sayılarla çalışan bir kural kullanabiliriz.
 
 ::: proposition prop:ask-compare (İki oranı karşılaştırmak)
-Bir grubun $m$ üyesinden $a$ tanesi, başka bir grubun $n$ üyesinden $b$ tanesi bir cevap versin ve $m$ ile $n$, 0'dan büyük olsun. O zaman $\tfrac{a}{m} < \tfrac{b}{n}$ olması için gerek ve yeter koşul $a \times n < b \times m$ olmasıdır.
+Bir grubun $m$ üyesinden $a$ tanesi, başka bir grubun $n$ üyesinden $b$ tanesi bir cevap versin ve $m$ ile $n$, 0'dan büyük olsun. O zaman $\tfrac{a}{m} < \tfrac{b}{n}$ ancak ve ancak $a \times n < b \times m$ ise olur.
 :::
 
 ::: proof
-İki kesri ortak payda olan $m \times n$ ile yazalım: $\tfrac{a}{m} = \tfrac{a \times n}{m \times n}$ ve $\tfrac{b}{n} = \tfrac{b \times m}{m \times n}$. Paydaları aynı ve pozitif olan iki kesir, paylarına göre karşılaştırılır. Böylece $\tfrac{a}{m} < \tfrac{b}{n}$ olması için gerek ve yeter koşul $a \times n < b \times m$ olmasıdır.
+İki kesri ortak payda olan $m \times n$ ile yazalım: $\tfrac{a}{m} = \tfrac{a \times n}{m \times n}$ ve $\tfrac{b}{n} = \tfrac{b \times m}{m \times n}$. Paydaları aynı ve pozitif olan iki kesir, paylarına göre karşılaştırılır. Böylece $\tfrac{a}{m} < \tfrac{b}{n}$ ancak ve ancak $a \times n < b \times m$ ise olur.
 :::
 
 İki sınıf için $a = 12$, $m = 30$, $b = 10$ ve $n = 20$ olur. O zaman $a \times n = 240$ ve $b \times m = 300$ bulunur. $240 < 300$ olduğu için A sınıfında yürüyenlerin oranı daha küçüktür.
@@ -80,6 +80,6 @@ Kim şunu okuyor: “A kasabasında geçen yıl 300 trafik kazası oldu, B kasab
 ::: check chk:ask-plan
 1. Bir veri araştırmasının dört adımını söyleyin.
 2. “1 ya da 2 evcil hayvan”, “2 ya da 3 evcil hayvan” ve “3'ten fazla evcil hayvan” seçeneklerinde ne yanlış? Daha iyi seçenekler yazın.
-3. “Kantin yemeklerinin kötü olduğunu düşünmüyor musunuz?” sorusunu adil bir soru olarak yeniden yazın.
+3. “Kantin yemeklerinin kötü olduğunu düşünmüyor musunuz?” sorusunu tarafsız bir soru olarak yeniden yazın.
 4. C sınıfında 25 öğrencinin 7'si gözlük takıyor. D sınıfında 30 öğrencinin 8'i gözlük takıyor. Hangi sınıfta gözlüklülerin oranı daha büyüktür?
 :::

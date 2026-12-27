@@ -15,9 +15,9 @@ reviewed_by: ""
 - Çarpma kuralı: $m$ sonuç ve her birinden sonra $n$ sonuç, $m \times n$ çıktı verir (@thm:tre-product). Üç aşama için $m \times n \times k$ çıktı vardır (@prop:tre-three).
 - Bütün ikililer eş olasılıklı olduğunda $P(\text{A, sonra B}) = P(\text{A}) \times P(\text{B})$ olur (@prop:tre-multiply). Geri koymadan çekimde bu kural olduğu gibi uygulanmaz.
 - Üç madenî para, 0, 1, 2 ve 3 turayı sırasıyla $\tfrac{1}{8}$, $\tfrac{3}{8}$, $\tfrac{3}{8}$ ve $\tfrac{1}{8}$ olasılıklarıyla verir.
-- Bir olasılığı deneyle kontrol etmek için sayıları öngörün, çok sayıda deneme yapın ve bağıl sıklıkları olasılıklarla karşılaştırın.
+- Bir olasılığı deneyle kontrol etmek için sayıları öngörün, çok sayıda deneme yapın ve göreli sıklıkları olasılıklarla karşılaştırın.
 
 ## Semboller
 
 - $P(\text{A, sonra B})$: birinci aşamada A'nın, sonra ikinci aşamada B'nin olma olasılığı.
-- $\text{R}_1$, $\text{R}_2$: aynı renkten iki pul; birbirinden ayırmak için adlandırılmıştır.
+- $\text{K}_1$, $\text{K}_2$: aynı renkten iki pul; birbirinden ayırmak için adlandırılmıştır.

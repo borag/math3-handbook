@@ -30,7 +30,7 @@ Verinin $n \geq 3$ değeri var. En büyük değer $d$ kadar artarsa aritmetik or
 Verinin toplamı $d$ kadar artar, bu yüzden toplamın $n$'ye bölümü olan aritmetik ortalama $\dfrac{d}{n}$ kadar artar. En büyük değer en büyük olarak kalır, yani son sırada, $n$ numaralı sırada kalır ve diğer değerler sıralarını korur. Ortanca yalnızca ortadaki sıraları kullanır: $n$ tek olduğunda $\dfrac{n + 1}{2}$ numaralı sırayı, $n$ çift olduğunda $\dfrac{n}{2}$ ve $\dfrac{n}{2} + 1$ numaralı sıraları. $n \geq 3$ için bu sıraların hepsi $n$'den küçüktür. Böylece ortanca daha önceki değerleri kullanır ve değişmez.
 :::
 
-Minh için $n = 9$ ve $d = 46 - 10 = 36$. Aritmetik ortalama $36 \div 9 = 4$ kadar artar, 8'den 12'ye çıkar. Ortanca 8'de kalır. Ortancanın aykırı değerlere karşı dirençli olduğunu, aritmetik ortalamanın ise dirençli olmadığını söyleriz.
+Minh için $n = 9$ ve $d = 46 - 10 = 36$. Aritmetik ortalama $36 \div 9 = 4$ kadar artar, 8'den 12'ye çıkar. Ortanca 8'de kalır. Ortanca aykırı değerlerden az etkilenir, aritmetik ortalama ise çok etkilenir.
 
 ::: example ex:mid-not-outlier (Örnek olmayan bir durum: bir kuyruktaki en büyük değer)
 Bölümün başındaki harçlıklarda 25, ilk dokuz miktarın en büyüğüdür. Ama 20'den yalnızca 5 fazladır ve 5 ile 25 arasındaki değerler eşit biçimde dağılmıştır. 25 değeri örüntüye uyar, bu yüzden aykırı değer değildir. 120 değeri ise aykırı değerdir.
@@ -60,20 +60,20 @@ Her ölçü farklı bir soruyu cevaplar.
 
 - Aritmetik ortalama şunu cevaplar: toplam eşit paylaşılsaydı herkese ne kadar düşerdi? Toplamın önemli olduğu ve verinin aykırı değeri ve uzun bir kuyruğu olmadığı durumlarda kullanın.
 - Ortanca şunu cevaplar: grubun ortadaki üyesinde ne kadar vardır? Ev fiyatları ya da harçlıklar gibi çarpık verilerde ve aykırı değeri olan verilerde kullanın.
-- Tepe değer şunu cevaplar: hangi değer en sık görülür? Nitel verilerde ve bir dükkândaki ayakkabı numaraları gibi en yaygın değerin önemli olduğu durumlarda kullanın.
+- Tepe değer şunu cevaplar: hangi değer en sık görülür? Kategorik verilerde ve bir dükkândaki ayakkabı numaraları gibi en yaygın değerin önemli olduğu durumlarda kullanın.
 
 ::: example ex:mid-choose (Harçlıklar için seçim)
 Bölümün başındaki harçlıkları hangi merkezî eğilim ölçüsü en iyi anlatır?
 
 Adım 1. @fig:mid-opening içindeki biçime bakın. Dokuz değer 5 ile 25 arasındadır ve bir değer, 120, aykırı değerdir.
 
-Adım 2. 25 olan aritmetik ortalamayı aykırı değer yukarı çeker. On öğrenciden dokuzu 25'ten azını alır.
+Adım 2. 25 olan aritmetik ortalamayı aykırı değer yukarı çeker. On öğrenciden sekizi 25'ten azını alır.
 
-Adım 3. 15 olan ortancanın her iki yanında beşer öğrenci vardır. Sıradan bir öğrenciyi anlatır, bu yüzden ortancayı seçeriz. Aritmetik ortalamayı da verebilir ve bir öğrencinin diğerlerinden çok daha fazla aldığını söyleyebiliriz.
+Adım 3. 15 olan ortancanın her iki yanında beşer öğrenci vardır. Tipik bir öğrenciyi anlatır, bu yüzden ortancayı seçeriz. Aritmetik ortalamayı da verebilir ve bir öğrencinin diğerlerinden çok daha fazla aldığını söyleyebiliriz.
 :::
 
-::: pitfall pit:mid-mean-skewed (Çarpık verinin aritmetik ortalamasını olağan değer sanmak)
-Bir gazete şöyle yazar: “Bu sokaktaki bir dairenin aritmetik ortalama fiyatı 900 000 madenî paradır.” Çoğu daire yaklaşık 300 000 madenî paradır ama iki büyük daire birkaç milyona satılır. Aritmetik ortalama doğrudur ama okur onu olağan bir dairenin fiyatı sanır. Çarpık verilerde ortancayı verin ya da ikisini birden verin.
+::: pitfall pit:mid-mean-skewed (Çarpık verinin aritmetik ortalamasını tipik değer sanmak)
+Bir gazete şöyle yazar: “Bu sokaktaki dairelerin ortalama fiyatı 900 000 liradır.” Çoğu daire yaklaşık 300 000 liradır ama iki büyük daire birkaç milyona satılır. Aritmetik ortalama doğrudur ama okur onu tipik bir dairenin fiyatı sanır. Çarpık verilerde ortancayı verin ya da ikisini birden verin.
 :::
 
 ::: check chk:mid-outliers

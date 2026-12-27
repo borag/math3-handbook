@@ -28,7 +28,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:box-compare
-1. Ortanca daha büyük olan grup Q'dur: 22'ye karşı 18. Çeyrekler açıklığı daha büyük olan da Q grubudur: $26 - 15 = 11$'e karşı $21 - 14 = 7$.
+1. Ortancası daha büyük olan grup Q'dur: 22'ye karşı 18. Çeyrekler açıklığı daha büyük olan da Q grubudur: $26 - 15 = 11$'e karşı $21 - 14 = 7$.
 2. Q'nun ortancası olan 22, P'nin $Q_3$ değeri olan 21'den büyüktür. Bu yüzden Q'nun değerlerinin en az yarısı 21'den büyüktür.
 3. İki farklı ölçekte sayfadaki aynı yer farklı değerleri gösterir, bu yüzden göz yanlış şeyleri karşılaştırır.
 4. Örneğin: “İki grubun merkezi aynıdır ama ikinci grubun değerleri daha çok yayılmıştır.”
@@ -93,7 +93,7 @@ Kutu grafiğinde kutu 15'ten 20'ye uzanır ve ortanca 18'dedir. Sol bıyık 12'd
 :::
 
 ::: solution exr:box-count
-Her parça 40 öğrencinin yaklaşık dörtte birini, yani yaklaşık 10 öğrenciyi içerir. Yaklaşık 10 öğrencinin 12 dakikadan fazlaya ihtiyacı olmuştur ve yaklaşık 10 öğrencinin 10 ile 12 dakika arasında ihtiyacı olmuştur. Yaklaşık dörtte üçünün, yani 30 öğrencinin 7 dakikadan fazlaya ihtiyacı olmuştur.
+Her parça 40 öğrencinin yaklaşık dörtte birini, yani yaklaşık 10 öğrenciyi içerir. Yaklaşık 10 öğrencinin süresi 12 dakikadan uzundur, yaklaşık 10 öğrencinin süresi ise 10 ile 12 dakika arasındadır. Yaklaşık dörtte üçünün, yani 30 öğrencinin süresi 7 dakikadan uzundur.
 :::
 
 ::: solution exr:box-shape

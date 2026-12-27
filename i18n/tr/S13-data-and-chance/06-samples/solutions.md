@@ -15,9 +15,9 @@ reviewed_by: ""
 
 ::: answer chk:smp-bias
 1. Evet. Otobüs durağındaki öğrencilerin hepsi otobüsle gelir, bu yüzden örneklemde otobüsle gelenler gereğinden fazladır.
-2. Örnekleme yalnızca cevap vermeyi seçen okurlar girer. Bunlar web sitesini ziyaret eden ve ona önem veren okurlardır ve birçoğu siteyi beğenir. Bu yüzden cevap büyük olasılıkla fazla yüksektir.
+2. Örnekleme yalnızca cevap vermeyi seçen okurlar girer. Bunlar web sitesini ziyaret eden ve ona önem veren okurlardır ve birçoğu siteyi beğenir. Bu yüzden cevap büyük olasılıkla gerçek değerden büyüktür.
 3. Aritmetik ortalama $(20 \times 8 + 30 \times 9) \div 50 = 430 \div 50 = 8.6$ saattir.
-4. Kütüphaneden daha çok öğrenci almak, aynı türden daha çok öğrenci almaktır. Yöntem yine yanlıdır, bu yüzden tahmin yine fazla yüksek kalır.
+4. Kütüphaneden daha çok öğrenci almak, aynı türden daha çok öğrenci almaktır. Yöntem yine yanlıdır, bu yüzden tahmin yine gerçek değerden büyük çıkar.
 :::
 
 ::: answer chk:smp-random
@@ -31,7 +31,7 @@ reviewed_by: ""
 1. Hayır. Farklı rastgele örneklemlerin üyeleri farklıdır, bu yüzden aritmetik ortalamaları da farklıdır. Buna örneklem değişkenliği denir.
 2. 4 kişilik örneklemlerin aritmetik ortalamaları $145 - 30 = 115$ dakikalık, 16 kişilik örneklemlerinki ise $85 - 50 = 35$ dakikalık bir aralığa yayılır.
 3. En küçük aritmetik ortalama $(1 + 2) \div 2 = 1.5$, en büyüğü $(4 + 5) \div 2 = 4.5$'tir.
-4. Hayır. 600 öğrencinin tamamından oluşan örneklem bir sayımdır ve @prop:smp-narrow ile gösterilen önermenin 3. kısmına göre aritmetik ortalaması evrenin aritmetik ortalamasıdır.
+4. Hayır. 600 öğrencinin tamamından oluşan örneklem bir sayımdır ve @prop:smp-narrow ile gösterilen önermenin 3. maddesine göre aritmetik ortalaması evrenin aritmetik ortalamasıdır.
 :::
 
 ::: solution exr:smp-name
@@ -73,19 +73,19 @@ Toplam $12 + 5 + 20 + 8 + 15 + 10 + 25 + 9 = 104$'tür ve örneklemin aritmetik 
 :::
 
 ::: solution exr:smp-direction
-1. Fazla yüksek. Spor salonundaki insanlar çoğu kişiden daha fazla spor yapar.
-2. Fazla düşük. Çalışan yetişkinlerin çoğu hafta içi sabah saat 11'de evde değildir, bu yüzden cevap verenler çoğu kişiden daha az saat çalışır.
-3. Fazla yüksek. Öğle yemeğini her gün yiyen öğrencilerin onu beğenmesi olasıdır.
+1. Gerçek değerden büyük çıkar. Spor salonundaki insanlar çoğu kişiden daha fazla spor yapar.
+2. Gerçek değerden küçük çıkar. Çalışan yetişkinlerin çoğu hafta içi sabah saat 11'de evde değildir, bu yüzden cevap verenler çoğu kişiden daha az saat çalışır.
+3. Gerçek değerden büyük çıkar. Öğle yemeğini her gün yiyen öğrencilerin onu beğenmesi olasıdır.
 :::
 
 ::: solution exr:smp-website
-Hayır. Okurlar oy vermeyi kendileri seçti ve onlar bu web sitesinin okurlarıdır, kasabanın tüm insanları değil. Havuz isteyenlerin oy vermeye zahmet etmesi daha olasıdır. Örneklem yanlıdır ve $\%90$ büyük olasılıkla fazla yüksektir. 1000 oy yardımcı olmaz, çünkü daha büyük bir yanlı örneklem yine yanlıdır.
+Hayır. Okurlar oy vermeyi kendileri seçti ve onlar bu web sitesinin okurlarıdır, kasabanın tüm insanları değil. Havuz isteyenlerin oy vermeye zahmet etmesi daha olasıdır. Örneklem yanlıdır ve $\%90$ büyük olasılıkla gerçek değerden büyüktür. 1000 oy yardımcı olmaz, çünkü daha büyük bir yanlı örneklem yine yanlıdır.
 :::
 
 ::: solution exr:smp-plan
 Adım 1. 450 öğrencinin bir listesini alın ve onları 001'den 450'ye kadar numaralandırın.
 
-Adım 2. Rastgele rakamlar tablosunda herhangi bir yerden başlayın ve tabloyu üçer rakam okuyarak ilerleyin.
+Adım 2. Rastgele rakam tablosunda herhangi bir yerden başlayın ve tabloyu üçer rakam okuyarak ilerleyin.
 
 Adım 3. Bir sayı 001 ile 450 arasındaysa ve daha önce gelmediyse tutun. 000'ı, 450'den büyük sayıları ve tekrarları atlayın.
 
@@ -117,7 +117,7 @@ Her $L_n$ bir sonrakinden büyük değildir ve her $H_n$ bir sonrakinden küçü
 :::
 
 ::: solution exr:smp-station
-Tren istasyonundaki insanların trenle yolculuk etmesi, kasabanın diğer çalışanlarına göre daha olasıdır. Örneklem yanlıdır, bu yüzden 15 000 tahmini büyük olasılıkla fazla yüksektir. Ayrıca istasyondaki bazı kişiler kasabanın çalışanı olmayabilir.
+Tren istasyonundaki insanların trenle yolculuk etmesi, kasabanın diğer çalışanlarına göre daha olasıdır. Örneklem yanlıdır, bu yüzden 15 000 tahmini büyük olasılıkla gerçek değerden büyüktür. Ayrıca istasyondaki bazı kişiler kasabanın çalışanı olmayabilir.
 :::
 
 ::: solution exr:smp-median
@@ -125,7 +125,7 @@ Toplam $0 + 20 + 30 + 45 + 60 + 60 + 90 + 120 + 240 = 665$'tir, bu yüzden aritm
 :::
 
 ::: solution exr:smp-size
-50 öğrenciye sormalıdır. @fig:smp-means içinde görüldüğü gibi daha büyük rastgele örneklemlerin aritmetik ortalamaları daha az değişir, bu yüzden tahmini büyük olasılıkla gerçeğe daha yakın olur. Büyük örneklem ona daha çok zamana mal olur: sorulacak soru ve sayılacak cevap beş kat fazladır.
+50 öğrenciye sormalıdır. @fig:smp-means içinde görüldüğü gibi daha büyük rastgele örneklemlerin aritmetik ortalamaları daha az değişir, bu yüzden tahmini büyük olasılıkla gerçeğe daha yakın olur. Büyük örneklem ona daha çok zamana mal olur: sorulacak soru ve sayılacak cevap beş katına çıkar.
 :::
 
 ::: hint exr:smp-three-parts
@@ -145,9 +145,9 @@ $s$, $m_1$, $m_2$ ve $m_3$'ün en küçüğü, $l$ de en büyüğü olsun. Her $
 :::
 
 ::: solution exr:smp-estimate-edge
-Birincisi, $\dfrac{a}{n} \times N - a = \dfrac{a}{n} \times (N - n)$. Bu, yalnızca $a = 0$ ya da $N = n$ olduğunda 0'dır. Yani tahmin, örneklemin hiçbir üyesinde özellik yoksa ya da örneklem bütün evrense $a$'ya eşittir.
+Birincisi, $\dfrac{a}{n} \times N - a = \dfrac{a}{n} \times (N - n)$. Bu, ancak ve ancak $a = 0$ ya da $N = n$ ise 0'dır. Yani tahmin, örneklemin hiçbir üyesinde özellik yoksa ya da örneklem bütün evrense $a$'ya eşittir.
 
-İkincisi, @prop:smp-estimate ile gösterilen önermenin ispatına göre $(N - n + a) - \dfrac{a}{n} \times N = (N - n) \times \left(1 - \dfrac{a}{n}\right)$. Bu, yalnızca $N = n$ ya da $a = n$ olduğunda 0'dır. Yani tahmin, örneklemin her üyesinde özellik varsa ya da örneklem bütün evrense $N - n + a$'ya eşittir.
+İkincisi, @prop:smp-estimate ile gösterilen önermenin ispatına göre $(N - n + a) - \dfrac{a}{n} \times N = (N - n) \times \left(1 - \dfrac{a}{n}\right)$. Bu, ancak ve ancak $N = n$ ya da $a = n$ ise 0'dır. Yani tahmin, örneklemin her üyesinde özellik varsa ya da örneklem bütün evrense $N - n + a$'ya eşittir.
 :::
 
 ::: hint exr:smp-pairs

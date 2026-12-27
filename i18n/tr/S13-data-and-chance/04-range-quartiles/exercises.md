@@ -53,7 +53,7 @@ Açıklığı 10 ve ortancası 7 olan 5 doğal sayılık bir liste yazın.
 Veriler 12, 15, 16, 18, 19, 21, 22, 25'tir.
 
 1. Aritmetik ortalamayı, açıklığı ve çeyrekler açıklığını bulun.
-2. 25 değeri, 61 yerine yapılmış bir yazım hatasıdır. Yanlış veriler için üç sayıyı bulun.
+2. 25 değeri yanlışlıkla 61 diye yazılıyor. Yanlış veriler için üç sayıyı bulun.
 3. Üçünden hangisi değişti? Bu bölümdeki önermelerle açıklayın.
 :::
 
@@ -66,7 +66,7 @@ Bir veri için en küçük değer 12, $Q_1 = 20$, ortanca 25, $Q_3 = 31$ ve en b
 
 1. Açıklığı ve çeyrekler açıklığını bulun.
 2. Verilerin yaklaşık kaçta kaçı 20 ile 31 arasındadır? Yaklaşık kaçta kaçı 31'in üstündedir?
-3. Verilerin üst çeyreği, alt çeyreğinden daha çok yayılmış mıdır?
+3. Verilerin üst dörtte biri, alt dörtte birinden daha çok yayılmış mıdır?
 :::
 
 ::: exercise exr:spr-fourth {level=2}

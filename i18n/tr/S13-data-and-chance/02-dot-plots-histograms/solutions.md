@@ -24,7 +24,7 @@ reviewed_by: ""
 1. 165 cm, 165'ten 170'in altına kadar olan aralıktadır. 164 cm, 160'tan 165'in altına kadar olan aralıktadır.
 2. 0'dan 10'un altına: 3 değer (3, 8, 6). 10'dan 20'nin altına: 5 değer (17, 12, 14, 19, 10). 20'den 30'un altına: 3 değer (25, 22, 28). 30'dan 40'ın altına: 1 değer (31). Toplam $3 + 5 + 3 + 1 = 12$.
 3. Örneğin 5 genişliği: aralıklar “45'ten 50'nin altına kadar” ile başlar, “90'dan 95'in altına kadar” ile biter. Bu 10 aralık verir. 40'tan 100'ün altına kadar giden 10 genişliği 6 aralık verir, bu da uygundur.
-4. Tablo yalnızca her aralıkta kaç değer olduğunu söyler. Bir aralığın içindeki kesin değerler kaybolur.
+4. Tablo yalnızca her aralıkta kaç değer olduğunu söyler. Bir aralığın içindeki tek tek değerler kaybolur.
 :::
 
 ::: answer chk:dph-histograms
@@ -68,7 +68,7 @@ Sütunlarda 0'ın üstünde 4, 1'in üstünde 7, 2'nin üstünde 3, 3'ün üstü
 
 ::: solution exr:dph-bar-or-hist
 1. Sütun grafiği, çünkü meyveler kategorilerdir.
-2. Histogram, çünkü kütleler sayısaldır ve hemen hepsi farklıdır.
+2. Histogram, çünkü kütleler nicel veridir ve hemen hepsi farklıdır.
 3. Histogram, aynı nedenle.
 4. Sütun grafiği, çünkü ülkeler kategorilerdir.
 :::
@@ -78,7 +78,7 @@ Sütunlarda 1'in üstünde 2, 2'nin üstünde 3, 3'ün üstünde 4, 4'ün üstü
 :::
 
 ::: solution exr:dph-party
-Üç küme var: 4'ten 10'a, 35'ten 44'e ve 63'ten 67'ye. Bunlar büyük olasılıkla ailenin çocukları, anne babaları ve büyükanne ve büyükbabalarıdır. Aralarındaki boşluklar, partide kimsenin doğmadığı yaşlardır.
+Üç küme var: 4'ten 10'a, 35'ten 44'e ve 63'ten 67'ye. Bunlar büyük olasılıkla ailenin çocukları, anne babaları ve büyükanne ve büyükbabalarıdır. Aralarındaki boşluklar, partide hiç kimsenin olmadığı yaşlardır.
 :::
 
 ::: solution exr:dph-missing

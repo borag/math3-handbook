@@ -11,7 +11,7 @@ reviewed_by: ""
 Bir ölçümü birçok kez tekrarlayan bilim insanları, sonuçların birbirinden ne kadar ayrıldığını söylemek istedi. Çeyrekler adlarını 1879'da aldı. O yıl doktor ve matematikçi Donald McAlister, geometrik ortalama üzerine yazdığı bir makalede İngilizce “higher quartile” (üst çeyrek) ve “lower quartile” (alt çeyrek) sözcüklerini önerdi [@miller2026q]. Ortancaya da ad veren Francis Galton, 1882'de İngiliz Bilim İlerletme Derneği için hazırladığı, insanların ölçümlerine dair bir raporda “upper quartile” ve “lower quartile” sözcüklerini kullandı [@miller2026q]. Galton çeyrekleri sevdi, çünkü onları sayarak bulabiliyordu. İnsanları boylarına göre sıraya dizdi ve sıranın dörtte birinde duran kişiyi seçti, uzun bir hesap yapmadı.
 
 ::: note {for=history}
-Biliyor musunuz? Galton, çeyrekler arasındaki uzaklığın yarısına ayrı bir ad vermişti: “olası hata”. Bölüm 2'deki Galton tahtasının çanına benzeyen veriler için değerlerin yarısı ortancaya bu uzaklıktan daha yakındır. Astronomlar bunu uzun yıllar boyunca bir ölçümün ne kadar kesin olduğunu söylemek için kullandı.
+Biliyor musunuz? Galton, çeyrekler arasındaki uzaklığın yarısına ayrı bir ad vermişti: “olası hata”. Bölüm 2'deki Galton tahtasının çanına benzeyen veriler için değerlerin yarısı ortancaya bu uzaklıktan daha yakındır. Astronomlar bunu uzun yıllar boyunca bir ölçümün ne kadar hassas olduğunu söylemek için kullandı.
 :::
 
 ## Buradan nereye
@@ -20,4 +20,4 @@ Bölüm 5, bu bölümün beş sayısını, yani en küçük değeri, iki çeyre�
 
 ## Başka kitaplar
 
-Freedman, Pisani ve Purves [@freedman2007] yayılımı standart sapmayla ölçer ve onu aritmetik ortalamadan olan olağan uzaklığın büyüklüğü olarak açıklar. Rusczyk, Patrick ve Boppana [@rusczyk2011] listelerin açıklığını bulur ve tek bir değerdeki değişimin bir listenin ölçülerini nasıl değiştirdiğini sorar. Kodaira [@kodaira1992] verinin yayılımını bir sıklık tablosunun ve bir histogramın açıklığından okur.
+Freedman, Pisani ve Purves [@freedman2007] yayılımı standart sapmayla ölçer ve onu aritmetik ortalamadan olan tipik uzaklığın büyüklüğü olarak açıklar. Rusczyk, Patrick ve Boppana [@rusczyk2011] listelerin açıklığını bulur ve tek bir değerdeki değişimin bir listenin ölçülerini nasıl değiştirdiğini sorar. Kodaira [@kodaira1992] verinin yayılımını bir sıklık tablosunun ve bir histogramın açıklığından okur.

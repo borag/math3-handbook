@@ -55,10 +55,10 @@ Adım 3. Soruyu yazın: “Okulumdaki öğrenciler dün gece kaç saat uyudu?”
 Adım 4. Cevapların değişeceğini kontrol edin. Değişecek: bazı öğrenciler erken yatar, bazıları geç. Demek ki bu bir istatistiksel sorudur. Cevabı Kim'e kaç öğrencinin 9 saatten az uyuduğunu söyleyebilir.
 :::
 
-İyi bir istatistiksel soru ayrıca ne zaman ve nasıl ölçtüğümüzü de söyler. “Dün gece”, “genellikle”den daha iyidir, çünkü bir öğrenci dün geceyi hatırlayabilir. “En yakın yarım saate yuvarlanmış olarak” ise her öğrenciye cevabın ne kadar kesin olması gerektiğini söyler.
+İyi bir istatistiksel soru ayrıca ne zaman ve nasıl ölçtüğümüzü de söyler. “Dün gece”, “genellikle”den daha iyidir, çünkü bir öğrenci dün geceyi hatırlayabilir. “En yakın yarım saate yuvarlanmış olarak” ise her öğrenciye cevabı hangi doğrulukta vermesi gerektiğini söyler.
 
 ::: pitfall pit:ask-one (Tek cevabı olan bir soru)
-Eren sınıfı hakkında veri toplamak istiyor. Her öğrenciye şunu soruyor: “Sınıfımızda kaç öğrenci var?” Öğrencilerin hepsi 28 diyor, yalnızca kendini saymayı unutan biri 27 diyor. Eren'in elinde 28 cevap var ama sorunun doğru cevabı tektir ve Eren onu kendisi sayabilirdi. İstatistiksel bir soru, hepsi doğru olan farklı cevaplar bekler.
+Eren sınıfı hakkında veri toplamak istiyor. Her öğrenciye şunu soruyor: “Sınıfımızda kaç öğrenci var?” Kendini saymayı unutup 27 diyen biri dışında bütün öğrenciler 28 diyor. Eren'in elinde 28 cevap var ama sorunun doğru cevabı tektir ve Eren onu kendisi sayabilirdi. İstatistiksel bir soru, hepsi doğru olan farklı cevaplar bekler.
 :::
 
 ::: check chk:ask-questions

@@ -11,12 +11,12 @@ Mai 40 öğrencisini nasıl seçmeli? Bazı öğrencileri öne çıkaran her yol
 ## Rastgele seçmek
 
 ::: definition def:smp-random (Rastgele örneklem) {lean="none: the school description of a random sample by a fair draw in which every group of the same size has the same chance, before probability is defined"}
-$n$ üyeli bir **rastgele örneklem**, evrenin $n$ üyeli her grubuna örneklem olmak için aynı olasılığı veren bir yöntemle seçilir. Böyle bir yöntem şudur: her adı eşit bir karta yazın, kartları bir kutuda iyice karıştırın ve bakmadan $n$ kart çekin.
+$n$ üyeli bir **rastgele örneklem**, evrenin $n$ üyeli her grubuna örneklem olmak için aynı şansı veren bir yöntemle seçilir. Böyle bir yöntem şudur: her adı eşit bir karta yazın, kartları bir kutuda iyice karıştırın ve bakmadan $n$ kart çekin.
 :::
 
-Bölüm 7 “aynı olasılık” sözünün tam olarak ne demek olduğunu anlatır. Şimdilik bir kutudan yapılan adil çekiliş bizim modelimizdir.
+Bölüm 7 “aynı şans” sözünün tam olarak ne demek olduğunu anlatır. Şimdilik bir kutudan yapılan tarafsız çekiliş bizim modelimizdir.
 
-600 öğrenci için kart hazırlamak yavaştır. Bunun yerine Mai her öğrenciye 001 ile 600 arasında bir numara verir ve rastgele rakamlar kullanır. Rastgele rakam tablosu, on parçalı adil bir çark gibi şansa dayalı bir yöntemle üretilmiş rakamları sıralar. Bir hesap makinesi ya da bir bilgisayar da rastgele sayılar üretebilir. @fig:smp-digits, rastgele rakam tablosunun bir kısmını üçerli gruplar hâlinde okunmak üzere gösteriyor.
+600 öğrenci için kart hazırlamak yavaştır. Bunun yerine Mai her öğrenciye 001 ile 600 arasında bir numara verir ve rastgele rakamlar kullanır. Rastgele rakam tablosu, on eş parçalı bir çark gibi şansa dayalı bir yöntemle üretilmiş rakamları sıralar. Bir hesap makinesi ya da bir bilgisayar da rastgele sayılar üretebilir. @fig:smp-digits, rakamları üçer üçer okunan bir rastgele rakam tablosunun bir kısmını gösteriyor.
 
 ::: figure fig:smp-digits {fig=s13-smp-digits width=0.85}
 Rastgele üç basamaklı sayılardan oluşan bir tablo. Satırlar boyunca okununca boyalı sayılar, 001 ile 600 arasında olan ve daha önce gelmemiş ilk 10 sayıdır.
@@ -27,7 +27,7 @@ Rastgele üç basamaklı sayılardan oluşan bir tablo. Satırlar boyunca okunun
 
 Adım 1. Her öğrenciye 001 ile 600 arasında bir numara verin, örneğin okul listesindeki sıraya göre.
 
-Adım 2. Tabloyu satırlar boyunca üçer rakam üçer rakam okuyun: 482, 917, 056, 733, 482, 260 ve böyle devam eder.
+Adım 2. Tablodaki rakamları satırlar boyunca üçer üçer okuyun: 482, 917, 056, 733, 482, 260 ve böyle devam eder.
 
 Adım 3. Bir sayı 001 ile 600 arasındaysa ve daha önce gelmediyse alın. Çok büyük olan 917 ve 733'ü atlayın, ikinci 482'yi de atlayın. Daha sonra 000'ı atlayın.
 
@@ -57,7 +57,7 @@ $N \geq n$ ve $a \leq n$ olduğundan iki çarpan da en az 0'dır. Bu yüzden tah
 Örneğin Mai'nin 40 öğrencilik rastgele örnekleminde okuma süresinin aritmetik ortalaması 72 dakikadır ve 40 öğrencinin 6'sı okula bisikletle gelir. Mai müdüre şunu söyler: “Öğrencilerin haftada yaklaşık 72 dakika okuduğunu ve 600 öğrencinin yaklaşık 90'ının bisikletle geldiğini tahmin ediyoruz.”
 
 ::: pitfall pit:smp-random-exact (Rastgele örneklem tam cevabı vermez)
-Mai'nin arkadaşı şöyle der: “Örneklemin rastgeleydi, demek ki bisikletlilerin gerçek sayısı 90.” Bu yanlıştır. Rastgele örneklem adildir ama yine de şanssız olabilir. 40 öğrencilik başka bir rastgele örneklem farklı bir tahmin verirdi. Sonraki kısım, rastgele örneklemlerden elde edilen tahminlerin ne kadar değiştiğini gösterir.
+Mai'nin arkadaşı şöyle der: “Örneklemin rastgeleydi, demek ki bisikletlilerin gerçek sayısı 90.” Bu yanlıştır. Rastgele örneklem yanlı değildir ama yine de şanssız olabilir. 40 öğrencilik başka bir rastgele örneklem farklı bir tahmin verirdi. Sonraki kısım, rastgele örneklemlerden elde edilen tahminlerin ne kadar değiştiğini gösterir.
 :::
 
 ::: check chk:smp-random

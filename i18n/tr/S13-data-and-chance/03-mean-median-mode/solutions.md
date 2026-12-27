@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:mid-mode
 1. Sıklığı 3 olan kırmızı.
 2. 4 ve 7 değerlerinin ikisinin de sıklığı 2'dir, bu yüzden iki tepe değer vardır: 4 ve 7.
-3. Numaralar kategoridir. Onları sayabiliriz ama toplayamayız.
+3. Bedenler kategoridir. Onları sayabiliriz ama toplayamayız.
 4. $k = -5$ ile @prop:mid-shift uyarınca yeni aritmetik ortalama 7 derece, yeni ortanca 6 derece olur.
 :::
 
@@ -72,14 +72,14 @@ Toplam $5 \times 6 = 30$, ortadaki değer 5 olmalı ve 4 diğer her değerden da
 
 ::: solution exr:mid-grouped
 Aralıkların ortaları 110, 130, 150 ve 170 g'dır. Tahmin:
-$$\frac{110 \times 6 + 130 \times 15 + 150 \times 14 + 170 \times 5}{40} = \frac{5{,}560}{40} = 139 \text{ g}.$$
+$$\frac{110 \times 6 + 130 \times 15 + 150 \times 14 + 170 \times 5}{40} = \frac{5560}{40} = 139 \text{ g}.$$
 Ortadaki sıralar 20 ve 21'dir. İlk grup aralığı 1-6. sıraları, ikincisi 7-21. sıraları doldurur. Bu yüzden ortanca, 120 g'dan 140 g'ın altına kadar olan aralıktadır.
 :::
 
 ::: solution exr:mid-salaries
-1. Toplam $9 \times 300 + 2700 = 5400$'dür, bu yüzden aritmetik ortalama 540 madenî paradır. 10 tutardan 9'u 300 olduğu için ortanca 300 madenî paradır.
-2. Doğrudur ama adil değildir. On kişiden dokuzu, 540'tan çok daha az olan 300 madenî para kazanır. Patronun ücreti, aritmetik ortalamayı yukarı çeken bir aykırı değerdir.
-3. Ortanca olan 300 madenî para ya da yine 300 madenî para olan tepe değer. Bunlar olağan bir işçinin ne kazandığını anlatır.
+1. Toplam $9 \times 300 + 2700 = 5400$'dür, bu yüzden aritmetik ortalama 540 liradır. 10 tutardan 9'u 300 olduğu için ortanca 300 liradır.
+2. Doğrudur ama yanıltıcıdır. On kişiden dokuzu, 540'tan çok daha az olan 300 lira kazanır. Patronun ücreti, aritmetik ortalamayı yukarı çeken bir aykırı değerdir.
+3. Ortanca olan 300 lira ya da yine 300 lira olan tepe değer. Bunlar tipik bir işçinin ne kazandığını anlatır.
 :::
 
 ::: solution exr:mid-add-one
@@ -98,7 +98,7 @@ A sınıfının notları toplam $20 \times 70 = 1400$, B sınıfınınkiler $30 
 :::
 
 ::: solution exr:mid-move-median
-1. Herhangi bir miktar kadar. Ortanca dördüncü değer olan 9'dur ve @prop:mid-outlier uyarınca daha büyük bir en büyük değer onu oynatmaz.
+1. İstediğiniz kadar. Ortanca dördüncü değer olan 9'dur ve @prop:mid-outlier uyarınca daha büyük bir en büyük değer onu oynatmaz.
 2. Örneğin 9'u 10 yapın. Sıralı veri 3, 5, 8, 10, 12, 14, 20 olur ve ortanca 10'dur.
 3. Toplam $7 \times 11 = 77$ olmalıdır ve şimdi 71'dir. 20'yi 26 yapın. Ortanca 9 kalır.
 :::

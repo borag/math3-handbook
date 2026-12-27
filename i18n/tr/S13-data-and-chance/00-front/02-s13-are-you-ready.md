@@ -16,7 +16,7 @@ Bu test, bu kitabın önceki kitaplardan kullandığı becerileri kontrol eder. 
 2. Bu sayıları en küçüğünden başlayarak sıralayın: $0.35$, $\tfrac{3}{8}$ ve $\%30$.
 3. $\tfrac{1}{4} + \tfrac{1}{6}$ ve $1 - \tfrac{5}{12}$ işlemlerini yapın.
 4. $\tfrac{3}{4} \times \tfrac{2}{5}$ işlemini yapın ve 45'in $\tfrac{2}{3}$'sini bulun.
-5. 7.46 sayısını bir ondalık basamağa yuvarlayın ve $23.4 \div 6$ işlemini yapın.
+5. 7.46 sayısını onda birler basamağına yuvarlayın ve $23.4 \div 6$ işlemini yapın.
 
 ## Oran ve yüzde
 
@@ -35,4 +35,4 @@ Bu test, bu kitabın önceki kitaplardan kullandığı becerileri kontrol eder. 
 ## Olasılık
 
 14. Bir çark 8 eşit parçaya ayrılmıştır ve bunların 3'ü kırmızıdır. Kırmızı gelme olasılığı nedir? Kırmızı olmayan bir renk gelme olasılığı nedir? Kırmızı gelmesi çok olası mı, az olası mı?
-15. İki zar atıyorsunuz. 36 yolun kaçında iki zarın toplamı 4'e eşittir?
+15. İki zar atıyorsunuz. 36 olası durumun kaçında iki zarın toplamı 4'e eşittir?

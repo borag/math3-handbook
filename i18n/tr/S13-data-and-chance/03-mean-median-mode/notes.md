@@ -16,7 +16,7 @@ Biliyor musunuz? Galton, Londra'daki laboratuvarına gelen insanları ölçmeyi 
 
 ## Buradan nereye
 
-İki grubun ortancası aynı olabilir ve yine de birbirinden çok farklı olabilir, çünkü biri yayılmıştır, öbürü yayılmamıştır. Bölüm 4 yayılımı açıklık ve çeyreklerle ölçer, Bölüm 5 ortancanın etrafında kurulan kutu grafiğini çizer. Bölüm 6, bir örneklemin aritmetik ortalamasını ve ortancasını bütün bir evrenin aritmetik ortalaması ve ortancasını tahmin etmek için kullanır. Bölüm 10'da aritmetik ortalama, bir oyunun beklenen değeri olarak geri gelir. İstatistik üzerine sonraki ciltler, aritmetik ortalamanın verilere olan uzaklıkların karelerinin toplamını en küçük yapan sayı olduğunu, ortancanın ise uzaklıkların toplamını en küçük yaptığını ispatlar.
+İki grubun ortancası aynı olabilir ama gruplar yine de birbirinden çok farklı olabilir, çünkü biri yayılmıştır, öbürü yayılmamıştır. Bölüm 4 yayılımı açıklık ve çeyreklerle ölçer, Bölüm 5 ortancanın etrafında kurulan kutu grafiğini çizer. Bölüm 6, bir örneklemin aritmetik ortalamasını ve ortancasını bütün bir evrenin aritmetik ortalaması ve ortancasını tahmin etmek için kullanır. Bölüm 10'da aritmetik ortalama, bir oyunun beklenen değeri olarak geri gelir. İstatistik üzerine sonraki ciltler, aritmetik ortalamanın verilere olan uzaklıkların karelerinin toplamını en küçük yapan sayı olduğunu, ortancanın ise uzaklıkların toplamını en küçük yaptığını ispatlar.
 
 ## Başka kitaplar
 

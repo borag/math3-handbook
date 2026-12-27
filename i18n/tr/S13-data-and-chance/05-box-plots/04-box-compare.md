@@ -12,7 +12,7 @@ Artık iki sınıfın uzun atlama sorusunu cevaplayabiliriz. Her sınıfın beş
 7A ve 7B sınıflarının atlayışları, tek bir ölçek üzerinde kutu grafikleri olarak. 7A'nın ortancası olan 152 cm, 7B'nin kutusunun tamamının sağında kalır.
 :::
 
-## Yan yana kutu grafikleri
+## Paralel kutu grafikleri
 
 ::: definition def:box-parallel (Paralel kutu grafikleri) {lean="none: a school picture of the box plots of several groups above one scale"}
 İki ya da daha fazla grubun aynı ölçek üzerinde alt alta çizilmiş kutu grafiklerine **paralel kutu grafikleri** denir.
@@ -30,7 +30,7 @@ Bütün gruplar için tek bir ölçek olunca göz, parçaların konumlarını ve
 
 Adım 1. 7A'nın beş sayı özeti 128, 142, 152, 163, 182, 7B'nin beş sayı özeti 118, 132, 140, 148, 160'tır. Birim santimetredir.
 
-Adım 2. Merkez. 7A'nın ortancası, 7B'nin ortancasından $152 - 140 = 12$ cm büyüktür. 7A'da olağan bir öğrenci, 7B'de olağan bir öğrenciden daha uzağa atlar.
+Adım 2. Merkez. 7A'nın ortancası, 7B'nin ortancasından $152 - 140 = 12$ cm büyüktür. 7A'da tipik bir öğrenci, 7B'de tipik bir öğrenciden daha uzağa atlar.
 
 Adım 3. Yayılım. 7A'nın çeyrekler açıklığı $163 - 142 = 21$ cm, 7B'ninki $148 - 132 = 16$ cm'dir. Açıklıklar 54 cm ve 42 cm'dir. 7A'nın atlayışları daha çok yayılmıştır.
 
@@ -56,7 +56,7 @@ Kim, 7A'nın kutu grafiğini 120 ile 190 arasındaki bir ölçeğin üstüne, 7B
 :::
 
 ::: pitfall pit:box-every (Daha iyi bir ortanca herkes için daha iyi değildir)
-Sam şöyle diyor: “7A'nın ortancası daha büyük, o hâlde 7A'daki her öğrenci 7B'deki her öğrenciden daha uzağa atlıyor.” Bu yanlıştır. Kutu grafikleri grupları karşılaştırır, tek tek öğrencileri değil. 7B'nin en iyi öğrencisi 160 cm atladı, bu da 7A'dan 10 öğrencinin atlayışından daha uzaktır. “Genel olarak” ya da “olağan bir öğrenci” yazın ve grupların ne kadar örtüştüğünü söyleyin.
+Sam şöyle diyor: “7A'nın ortancası daha büyük, o hâlde 7A'daki her öğrenci 7B'deki her öğrenciden daha uzağa atlıyor.” Bu yanlıştır. Kutu grafikleri grupları karşılaştırır, tek tek öğrencileri değil. 7B'nin en iyi öğrencisi 160 cm atladı, bu da 7A'dan 10 öğrencinin atlayışından daha uzaktır. “Genel olarak” ya da “tipik bir öğrenci” yazın ve grupların ne kadar örtüştüğünü söyleyin.
 :::
 
 ::: check chk:box-compare

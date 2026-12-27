@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Leo, sınıfındaki 30 öğrencinin boyunu en yakın santimetreye yuvarlayarak ölçüyor. Boyları bir listeye yazıyor: 151, 146, 163, 150, 139 ve böyle devam ediyor. Hemen her boy farklı olduğu için bir sıklık tablosunda yaklaşık 30 satır olur ve her satırın sıklığı 1 ya da 2'dir. Leo sınıfı böyle bir tabloda göremez. Boyları 5 cm'lik aralıklara ayırıyor ve @fig:dph-opening içindeki gibi her aralık için bir sütun çiziyor. Şimdi çoğu öğrencinin 145 cm ile 155 cm arasında olduğunu, 140 cm'nin altında ya da 165 cm'nin üstünde çok az öğrenci bulunduğunu bir bakışta görüyor.
+Leo, sınıfındaki 30 öğrencinin boyunu en yakın santimetreye yuvarlayarak ölçüyor. Boyları bir listeye yazıyor: 151, 146, 163, 150, 139 ve böyle devam ediyor. Boyların neredeyse hepsi birbirinden farklı olduğu için bir sıklık tablosunda yaklaşık 30 satır olur ve her satırın sıklığı 1 ya da 2'dir. Leo sınıfı böyle bir tabloda göremez. Boyları 5 cm'lik aralıklara ayırıyor ve @fig:dph-opening içindeki gibi her aralık için bir sütun çiziyor. Şimdi öğrencilerin yarısının 145 cm ile 155 cm arasında olduğunu, 140 cm'nin altında ya da 165 cm'nin üstünde çok az öğrenci bulunduğunu bir bakışta görüyor.
 
 ::: figure fig:dph-opening {fig=s13-dph-opening width=0.6}
 Leo'nun sınıfındaki 30 öğrencinin boyları, 5 cm'lik aralıklarla. 150 ile 155 cm arasındaki sütun en yüksek olanıdır: 8 öğrencinin boyu bu aralıktadır.
@@ -15,7 +15,7 @@ Leo'nun sınıfındaki 30 öğrencinin boyları, 5 cm'lik aralıklarla. 150 ile 
 Leo bir histogram çizmiştir. Bu bölümde nicel verinin iki resmini öğreneceksiniz: az sayıda farklı değeri olan veriler için nokta grafiğini ve çok sayıda farklı değeri olan veriler için histogramı. Ayrıca verinin biçimini resimden okumayı öğreneceksiniz.
 
 ::: note {for=teachers}
-Bu bölüm nicel veriyi çizer. İlk kısım bir nokta grafiği çizer ve bu grafiğin sıklık tablosuyla aynı bilgiyi taşıdığını ispatlar. İkinci kısım bir dağılımın biçimini okur: tepelerini, kümelerini ve boşluklarını, ayrıca simetrik ya da çarpık olup olmadığını. Üçüncü kısım veriyi, sol uçlarını içeren ve sağ uçlarını içermeyen eşit genişlikli grup aralıklarına ayırır ve her değerin tam olarak bir aralığa düştüğünü ispatlar. Dördüncü kısım bir histogram çizer ve sütunlarının alanlarının sıklıklarla orantılı olduğunu ispatlar. Genişlikler eşit değilse yükseklik, her birim için sıklık olmalıdır. Sık görülen hatalar, histogramın sütunları arasında boşluk bırakmak ve sınırdaki bir değeri iki kez saymaktır. Diğerleri, eşit olmayan genişlikli aralıkları yükseklik sıklık olacak biçimde çizmek ve histogramı kategorilerin sütun grafiği gibi okumaktır.
+Bu bölümde nicel verinin grafiğini çizeceğiz. İlk kısım bir nokta grafiği çizer ve bu grafiğin sıklık tablosuyla aynı bilgiyi taşıdığını ispatlar. İkinci kısım bir dağılımın biçimini okur: tepelerini, kümelerini ve boşluklarını, ayrıca simetrik ya da çarpık olup olmadığını. Üçüncü kısım veriyi, sol uçlarını içeren ve sağ uçlarını içermeyen eşit genişlikli grup aralıklarına ayırır ve her değerin tam olarak bir aralığa düştüğünü ispatlar. Dördüncü kısım bir histogram çizer ve sütunlarının alanlarının sıklıklarla orantılı olduğunu ispatlar. Genişlikler eşit değilse yükseklik, her birim için sıklık olmalıdır. Sık görülen hatalar, histogramın sütunları arasında boşluk bırakmak ve sınırdaki bir değeri iki kez saymaktır. Diğerleri, eşit olmayan genişlikli aralıkları yükseklik sıklık olacak biçimde çizmek ve histogramı kategorilerin sütun grafiği gibi okumaktır.
 :::
 
 ## Hedefler

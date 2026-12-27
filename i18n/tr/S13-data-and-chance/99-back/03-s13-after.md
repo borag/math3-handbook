@@ -22,7 +22,7 @@ Bölüm 6, rastgele örneklemlerin aritmetik ortalamalarının değiştiğini ve
 
 ## Daha sonra
 
-Bölüm 8'deki bağıl sıklıklar, deneme sayısı arttıkça bir değere oturur. P1 Olasılık'ta ispatlanan büyük sayılar yasası bunun nedenini söyler. Bölüm 10'daki adil fiyat, rastgele bir niceliğin beklenen değerine dönüşür. Kutu grafikleri ve örneklemler de bilim insanlarının yeni bir ilacın işe yarayıp yaramadığını test etmek için kullandığı yöntemlere dönüşür.
+Bölüm 8'deki göreli sıklıklar, deneme sayısı arttıkça bir değere oturur. P1 Olasılık'ta ispatlanan büyük sayılar yasası bunun nedenini söyler. Bölüm 10'daki adil fiyat, rastgele bir niceliğin beklenen değerine dönüşür. Kutu grafikleri ve örneklemler de bilim insanlarının yeni bir ilacın işe yarayıp yaramadığını test etmek için kullandığı yöntemlere dönüşür.
 
 ## Yeniden başlayan yetişkinler için
 

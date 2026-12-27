@@ -27,7 +27,7 @@ Leo bir oyunu 40 kez oynuyor. 10 oyunda 6, 12 oyunda 2 kazanıyor, 18 oyunda hi�
 :::
 
 ::: exercise exr:fair-price-die {level=1}
-Bir tezgâh, @ex:fair-die içindeki zar oyunu için 4 ücret alıyor. Oyun adil mi? Uzun vadede hangi taraf kazanır ve oyun başına ne kadar?
+Bir tezgâh, @ex:fair-die içindeki zar oyunu için 4 ücret alıyor. Oyun adil mi? Uzun vadede hangi taraf kâr eder ve bu kâr oyun başına ne kadardır?
 :::
 
 ::: exercise exr:fair-next-toss {level=1}
@@ -47,7 +47,7 @@ Bir madenî para art arda 8 kez yazı geldi. Bir sonraki atışta tura gelme ola
 :::
 
 ::: exercise exr:fair-raffle-two {level=2}
-Bir çekilişte 200 bilet var. Bir bilet 100, on bilet 5'er kazandırıyor, diğerleri hiçbir şey kazandırmıyor. Bir biletin adil fiyatını bulun. Biletler 1.5'e satılıyor. Çekiliş ne kadar para elinde tutar?
+Bir çekilişte 200 bilet var. Bir bilet 100, on bilet 5'er kazandırıyor, diğerleri hiçbir şey kazandırmıyor. Bir biletin adil fiyatını bulun. Biletler 1.5'e satılıyor. Çekilişten okula ne kadar para kalır?
 :::
 
 ::: exercise exr:fair-find-win {level=2}
@@ -55,7 +55,7 @@ Bir çarkın dört eşit parçası 8, $x$, 0 ve 0 ödüyor. Bir oyun 3 tutuyor. 
 :::
 
 ::: exercise exr:fair-same-points {level=2}
-İki zar atılıyor. Zarlar aynı sayıyı gösterince Mai, aksi hâlde Leo kazanıyor. Leo her kazanışta 1 puan alıyor. Oyunun adil olması için Mai her kazanışta kaç puan almalı?
+İki zar atılıyor. Zarlar aynı sayıyı gösterince Mai, aksi hâlde Leo kazanıyor. Leo kazandığı her oyun için 1 puan alıyor. Oyunun adil olması için Mai kazandığı her oyun için kaç puan almalı?
 :::
 
 ::: exercise exr:fair-digits {level=2}
@@ -67,7 +67,7 @@ TTYYYTYTTTTY listesinin serilerini ve uzunluklarını yazın. Listede kaç deği
 :::
 
 ::: exercise exr:fair-hot-coin {level=2}
-Art arda beş turadan sonra Mai, paranın “sıcak” olduğunu ve yine tura geleceğini söylüyor. Para adilse bunun neyinin yanlış olduğunu açıklayın. Mai paranın adil olup olmadığını nasıl öğrenebilir?
+Art arda beş turadan sonra Mai, paranın “sıcak” olduğunu ve yine tura geleceğini söylüyor. Para hilesizse bunun neyinin yanlış olduğunu açıklayın. Mai paranın hilesiz olup olmadığını nasıl öğrenebilir?
 :::
 
 ::: exercise exr:fair-bag-game {level=2}

@@ -22,7 +22,7 @@ Bu kitap S13'teki olasılığı kullanır: eş olasılıklı çıktılar, ağaç
 10. Yarın yağmur yağma olasılığı 0.3'tür. Yağmur yağmama olasılığını bulun.
 11. Adil iki zar atılıyor. Bütün çıktıların bir tablosunu çizin. Toplamın 7 olma olasılığını bulun.
 12. Bir torbada 3 kırmızı ve 2 mavi pul var. Art arda iki pul alınıyor ve birinci pul geri konmuyor. Bir ağaç şeması çizin ve iki pulun da kırmızı olma olasılığını bulun.
-13. Bir madenî para 200 kez atılıyor ve 112 kez tura geliyor. Turanın bağıl sıklığını bulun. Paranın adil olmadığı kesin midir?
+13. Bir madenî para 200 kez atılıyor ve 112 kez tura geliyor. Turanın göreli sıklığını bulun. Paranın adil olmadığı kesin midir?
 14. Bir oyun $\frac{1}{5}$ olasılıkla 10, aksi hâlde 0 ödüyor. Kazancın beklenen değerini bulun. 3'lük bir fiyat adil midir?
 15. $A$ kümesi 1'den 10'a kadar olan çift sayıları, $B$ kümesi 1'den 10'a kadar olan ve 6'dan büyük sayıları içeriyor. $A$'nın, $B$'nin ve her ikisinde birden bulunan sayıların elemanlarını yazın.
 
@@ -40,6 +40,6 @@ Bu kitap S13'teki olasılığı kullanır: eş olasılıklı çıktılar, ağaç
 10. $1 - 0.3 = 0.7$. S13, Bölüm 7'ye bakın.
 11. Tabloda eş olasılıklı $6 \cdot 6 = 36$ çıktı vardır. 7 toplamı $(1, 6)$, $(2, 5)$, $(3, 4)$, $(4, 3)$, $(5, 2)$ ve $(6, 1)$ çıktılarından gelir, bu yüzden olasılık $\frac{6}{36} = \frac{1}{6}$'dir. S13, Bölüm 9'a bakın.
 12. İlk pul $\frac{3}{5}$ olasılıkla kırmızıdır. Sonra 4 pul arasında 2 kırmızı kalır, bu yüzden ikinci pul $\frac{2}{4}$ olasılıkla kırmızıdır. İki kırmızı pul olasılığı $\frac{3}{5} \cdot \frac{2}{4} = \frac{3}{10}$'tür. S13, Bölüm 9'a bakın.
-13. Bağıl sıklık $\frac{112}{200} = 0.56$'dır. Paranın adil olmadığı kesin değildir: adil bir para da böyle sonuçlar verir. S13, Bölüm 8'e bakın.
+13. Göreli sıklık $\frac{112}{200} = 0.56$'dır. Paranın adil olmadığı kesin değildir: adil bir para da böyle sonuçlar verir. S13, Bölüm 8'e bakın.
 14. Beklenen değer $10 \cdot \frac{1}{5} + 0 \cdot \frac{4}{5} = 2$'dir. 3'lük fiyat adil değildir, çünkü beklenen kazanç olan 2'den fazladır. S13, Bölüm 10'a bakın.
 15. $A = \{2, 4, 6, 8, 10\}$ ve $B = \{7, 8, 9, 10\}$. Her ikisinde bulunan sayılar 8 ve 10'dur. Küme parantezleriyle yazılan kümeler için S11, Bölüm 5'e bakın. Bu kitapta Bölüm 6 bu kümelere adlarını verir.

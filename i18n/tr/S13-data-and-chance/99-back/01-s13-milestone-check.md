@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kontrol, kitabın dönüm noktasını sınar. Eş olasılıklı çıktılardan oluşan iki ya da üç aşamalı bir olayın olasılığını bir ağaç şemasıyla ya da bir tabloyla bulabilir ve bir deneyle kontrol edebilirsiniz. Kontrolde her bölümden bir ya da iki olmak üzere 15 soru var. Soruları kurşun kalem, kareli kâğıt ve hesap makinesi olmadan çözün. Çoğu kişi için yaklaşık 45 dakika yeter. Cevaplar @sec:s13-answers içindedir ve her cevap, yeniden okumanız gereken kısmı belirtir.
+Bu değerlendirme, kitabın asıl amacını ölçer. Eş olasılıklı çıktılardan oluşan iki ya da üç aşamalı bir olayın olasılığını bir ağaç şemasıyla ya da bir tabloyla bulabilir ve bir deneyle kontrol edebilirsiniz. Değerlendirmede her bölümden bir ya da iki olmak üzere 15 soru var. Soruları kurşun kalem ve kareli kâğıtla, hesap makinesi kullanmadan çözün. Çoğu kişi için yaklaşık 45 dakika yeter. Cevaplar @sec:s13-answers içindedir ve her cevap, yeniden okumanız gereken kısmı belirtir.
 
 ## Veri ve resimleri
 
-1. Bunlardan hangisi istatistiksel bir sorudur? Nedenini söyleyin. (a) Okul müdürümüz kaç yaşında? (b) Sınıfımızdaki öğrenciler gecede kaç saat uyuyor? Bir öğrencinin en sevdiği renk nitel veri midir, nicel veri midir? Ayakkabı numarası nitel veri midir, nicel veri midir?
+1. Bunlardan hangisi istatistiksel bir sorudur? Nedenini söyleyin. (a) Okul müdürümüz kaç yaşında? (b) Sınıfımızdaki öğrenciler gecede kaç saat uyuyor? Bir öğrencinin en sevdiği renk kategorik veri midir, nicel veri midir? Ayakkabı numarası kategorik veri midir, nicel veri midir?
 2. On iki öğrencinin evcil hayvan sayıları şöyle: 0, 1, 1, 2, 0, 1, 3, 1, 2, 0, 1, 6. Verinin nokta grafiğini çizin ve şeklini anlatın.
 3. 2\. sorudaki veri için aritmetik ortalamayı, ortancayı ve tepe değeri bulun. Hangi merkezî eğilim ölçüsü veriyi en iyi anlatır? Nedenini söyleyin.
 
@@ -26,13 +26,13 @@ Bu kontrol, kitabın dönüm noktasını sınar. Eş olasılıklı çıktılarda
 8. Bir kasabanın 8000 kişisinden rastgele seçilen 200 kişilik bir örneklemde işe yürüyerek giden 46 kişi var. Kasabada işe yürüyerek giden kişi sayısını tahmin edin. Bir spor salonunda seçilen 200 kişilik bir örneklem neden daha kötü bir seçim olurdu?
 9. Bir torbada 4 kırmızı, 5 mavi ve 3 yeşil bilye var. Bakmadan bir bilye çekiyorsunuz. Mavi gelme, mavi gelmeme ve kırmızı ya da yeşil gelme olasılıklarını bulun.
 10. İki zar atıyorsunuz. Toplamın 8 olma olasılığını bulun. Toplamın 7 olması neden toplamın 2 olmasından daha olasıdır?
-11. Bir raptiye 200 kez atılıyor ve 76 kez ucu yukarı geliyor. Ucun yukarı gelmesinin bağıl sıklığını bulun. 500 atışta ucun yaklaşık kaç kez yukarı gelmesini beklersiniz?
+11. Bir raptiye 200 kez atılıyor ve 76 kez ucu yukarı geliyor. Ucun yukarı gelmesinin göreli sıklığını bulun. 500 atışta ucun yaklaşık kaç kez yukarı gelmesini beklersiniz?
 
 ## Aşamalar ve oyunlar
 
 12. Bir torbada 3 kırmızı ve 2 mavi top var. Geri koymadan, birbiri ardından iki top çekiyorsunuz. Bir ağaç şeması çizin ve iki topun da kırmızı olma olasılığını ve iki topun farklı renkte olma olasılığını bulun.
 13. Üç madenî para atıyorsunuz. Tam olarak iki tura gelme olasılığını bulun. Bir sınıf deneyinde üç madenî para 80 kez atılıyor ve tam olarak iki tura 33 kez geliyor. Deney cevabınızla uyuşuyor mu?
-14. Bir oyunda bir zar atıyorsunuz. Altı gelirse 12 madenî para kazanıyorsunuz, aksi hâlde hiçbir şey kazanmıyorsunuz. Kazancın beklenen değerini bulun. Oyunu oynamak 3 madenî paraya mal oluyorsa oyun adil midir? Uzun vadede ne olur?
+14. Bir oyunda bir zar atıyorsunuz. Altı gelirse 12 lira kazanıyorsunuz, aksi hâlde hiçbir şey kazanmıyorsunuz. Kazancın beklenen değerini bulun. Oyunu oynamak için 3 lira ödüyorsanız oyun adil midir? Uzun vadede ne olur?
 15. Ayşe ve Eren iki madenî para atıyor. İki para aynı yüzü gösterirse Ayşe, farklı yüzü gösterirse Eren kazanıyor. Oyun adil midir? Eren art arda beş oyun kaybetti ve şimdi kazanma olasılığının daha yüksek olduğunu söylüyor. Haklı mıdır?
 
 ## Nereden başlamalı

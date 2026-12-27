@@ -7,21 +7,21 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:frq-spin {level=1}
-Bir çark 50 kez çevriliyor. Çark 18 kez kırmızı, 20 kez mavi ve 12 kez beyaz veriyor. Her rengin bağıl sıklığını ondalık gösterimle bulun ve toplamlarının 1 ettiğini kontrol edin.
+Bir çark 50 kez çevriliyor. Çark 18 kez kırmızı, 20 kez mavi ve 12 kez beyaz veriyor. Her rengin göreli sıklığını ondalık gösterimle bulun ve toplamlarının 1 ettiğini kontrol edin.
 :::
 
 ::: exercise exr:frq-coin30 {level=1}
-Bir madenî para 30 kez atılıyor ve 17 kez tura geliyor. Turanın ve yazının bağıl sıklığını kesir olarak ve iki ondalık basamağa yuvarlanmış ondalık gösterim olarak bulun.
+Bir madenî para 30 kez atılıyor ve 17 kez tura geliyor. Turanın ve yazının göreli sıklığını kesir olarak ve yüzde birler basamağına yuvarlanmış ondalık gösterim olarak bulun.
 :::
 
 ::: exercise exr:frq-die-rf {level=1}
-@fig:frq-die60 içindeki Leo'nun 60 atışını kullanın. 1'in, çift bir sayının ve “6 olmayan”ın bağıl sıklığını bulun.
+@fig:frq-die60 içindeki Leo'nun 60 atışını kullanın. 1'in, çift bir sayının ve “6 olmayan”ın göreli sıklığını bulun.
 :::
 
 ::: exercise exr:frq-read {level=1}
 @ex:frq-table içindeki tabloyu kullanın.
 
-1. Kaç atıştan sonra Mai'nin ve Leo'nun bağıl sıklıkları birbirinden en uzaktı?
+1. Kaç atıştan sonra Mai'nin ve Leo'nun göreli sıklıkları birbirinden en uzaktı?
 2. 100 atıştan sonra hangi dizi $\tfrac{1}{2}$'den daha uzaktı?
 3. Leo'nun 200 atıştan sonra kaç yazısı vardı?
 :::
@@ -37,31 +37,31 @@ Olasılığı 0.3 olan bir olayı simüle etmek için hangi rastgele rakamları 
 ::: exercise exr:frq-true {level=1}
 Doğru mu, yanlış mı? Bir gerekçe verin.
 
-1. Bir bağıl sıklık 1.2 olabilir.
-2. Adil bir madenî para 10 kez atıldığında turanın bağıl sıklığı her zaman 0.5'tir.
+1. Bir göreli sıklık 1.2 olabilir.
+2. Hilesiz bir madenî para 10 kez atıldığında turanın göreli sıklığı her zaman 0.5'tir.
 3. Aynı raptiyeyi 100 kez atan iki sınıf farklı deneysel olasılıklar bulabilir.
 :::
 
 ::: exercise exr:frq-jump {level=2}
 9 atıştan sonra Mai'nin 4 turası var.
 
-1. 10\. atıştan sonra turanın olabilecek iki bağıl sıklığını bulun.
+1. 10\. atıştan sonra turanın olabilecek iki göreli sıklığını bulun.
 2. Her durumda değişimi bulun ve @prop:frq-jump önermesini kontrol edin.
 :::
 
 ::: exercise exr:frq-kerrich {level=2}
-Kerrich'in ilk 100 atışında 44 tura geldi. Sonraki 900 atışın tam 450 tura verdiğini varsayın. 1000 atıştan sonra turanın bağıl sıklığını bulun. Sonraki atışlar eksik turaları telafi etti mi?
+Kerrich'in ilk 100 atışında 44 tura geldi. Sonraki 900 atışın tam 450 tura verdiğini varsayın. 1000 atıştan sonra turanın göreli sıklığını bulun. Sonraki atışlar eksik turaları telafi etti mi?
 :::
 
 ::: exercise exr:frq-owed {level=2}
-Adil bir zar 15 atışta hiç 6 göstermedi. Mai, 6'nın artık gecikmiş olduğunu, bu yüzden bir sonraki atışta olasılığının $\tfrac{1}{6}$'den büyük olduğunu söylüyor. Leo, bu zarda 6'nın şanssız olduğunu, bu yüzden olasılığının $\tfrac{1}{6}$'den küçük olduğunu söylüyor. Hangisi haklı?
+Hilesiz bir zar 15 atışta hiç 6 göstermedi. Mai, 6'nın artık gecikmiş olduğunu, bu yüzden bir sonraki atışta olasılığının $\tfrac{1}{6}$'den büyük olduğunu söylüyor. Leo, bu zarda 6'nın şanssız olduğunu, bu yüzden olasılığının $\tfrac{1}{6}$'den küçük olduğunu söylüyor. Kimin dediği doğru?
 :::
 
 ::: exercise exr:frq-pool {level=2}
 A grubu bir şişe kapağını 20 kez atıyor ve 12 kez üstü yukarı geliyor. B grubu kapağı 50 kez atıyor ve 33 kez üstü yukarı geliyor.
 
-1. Her grubun bağıl sıklığını ve birleştirilmiş bağıl sıklığı bulun.
-2. Leo iki bağıl sıklığın aritmetik ortalamasını alıyor. Onun sayısı neden birleştirilmiş bağıl sıklık değildir?
+1. Her grubun göreli sıklığını ve birleştirilmiş göreli sıklığı bulun.
+2. Leo iki göreli sıklığın aritmetik ortalamasını alıyor. Onun sayısı neden birleştirilmiş göreli sıklık değildir?
 :::
 
 ::: exercise exr:frq-cap {level=2}
@@ -71,8 +71,8 @@ Bir şişe kapağı 80 atışta 52 kez üstü yukarı geliyor. Üstü yukarı ge
 ::: exercise exr:frq-fair {level=2}
 Leo bir zarı 600 kez atıyor ve 6 yüzü 160 kez geliyor.
 
-1. Adil bir zardan 600 atışta kaç tane 6 beklersiniz?
-2. 6'nın bağıl sıklığını bulun. Zarın adil olduğuna inanıyor musunuz?
+1. Hilesiz bir zardan 600 atışta kaç tane 6 beklersiniz?
+2. 6'nın göreli sıklığını bulun. Zarın hilesiz olduğuna inanıyor musunuz?
 3. 60 atışta 16 tane 6 de sizi aynı ölçüde şüphelendirir mi? Açıklayın.
 :::
 
@@ -87,36 +87,36 @@ Bir otobüs, her okul gününde diğer günlerden bağımsız olarak 0.2 olasıl
 :::
 
 ::: exercise exr:frq-rain {level=2}
-Bir hava durumu raporu şöyle diyor: “Yarın yağmur yağma olasılığı $\%70$.” Yarın yağmur yağmıyor. Rapor yanlış mıydı? Bağıl sıklıklarla açıklayın.
+Bir hava durumu raporu şöyle diyor: “Yarın yağmur yağma olasılığı $\%70$.” Yarın yağmur yağmıyor. Rapor yanlış mıydı? Göreli sıklıklarla açıklayın.
 :::
 
 ::: exercise exr:frq-which {level=2}
 Her olasılık için, eş olasılıklı çıktılardan sayabileceğinizi mi yoksa bir deneye ya da veriye mi ihtiyaç duyduğunuzu söyleyin.
 
-1. İki adil zarla 9 toplamı.
+1. İki hilesiz zarla 9 toplamı.
 2. Mai serbest atış çizgisinden basket atıyor.
 3. Yere atılan bir kaşığın çukur tarafı yukarı geliyor.
-4. EXPERIMENT sözcüğünden rastgele seçilen bir harf E oluyor.
+4. BEKLENEN sözcüğünden rastgele seçilen bir harf E oluyor.
 :::
 
 ::: exercise exr:frq-odd {level=3}
-Tek sayıda atıştan sonra turanın bağıl sıklığının hiçbir zaman tam $\tfrac{1}{2}$ olmadığını ispatlayın. Sonra çift sayıda $n$ atıştan sonra $\tfrac{1}{2}$ olabileceğini gösterin.
+Tek sayıda atıştan sonra turanın göreli sıklığının hiçbir zaman tam $\tfrac{1}{2}$ olmadığını ispatlayın. Sonra çift sayıda $n$ atıştan sonra $\tfrac{1}{2}$ olabileceğini gösterin.
 :::
 
 ::: exercise exr:frq-gap {level=3}
 $n$ atıştan sonra turalar yazılardan $d$ tane fazladır. Burada $d$ negatif olabilir.
 
-1. Turanın bağıl sıklığının $\tfrac{1}{2} + \tfrac{d}{2 \times n}$ olduğunu ispatlayın.
-2. 1'i, 5067 tura gelen Kerrich'in 10 000 atışı için kullanın.
-3. Bağıl sıklık $\tfrac{1}{2}$'e yaklaşırken $d$'nin nasıl büyüyebileceğini açıklayın.
+1. Turanın göreli sıklığının $\tfrac{1}{2} + \tfrac{d}{2 \times n}$ olduğunu ispatlayın.
+2. 1. maddeyi, Kerrich'in 5067 tura gelen 10 000 atışı için kullanın.
+3. Göreli sıklık $\tfrac{1}{2}$'e yaklaşırken $d$'nin nasıl büyüyebileceğini açıklayın.
 :::
 
 ::: exercise exr:frq-mean-pool {level=3}
-İki grup $n_1$ ve $n_2$ deneme yapıyor ve $r_1$ ile $r_2$ bağıl sıklıklarını buluyor. Birleştirilmiş bağıl sıklığın $\tfrac{r_1 + r_2}{2}$ aritmetik ortalamasına eşit olmasının yalnızca ve yalnızca $n_1 = n_2$ ya da $r_1 = r_2$ olduğunda gerçekleştiğini ispatlayın.
+İki grup $n_1$ ve $n_2$ deneme yapıyor ve $r_1$ ile $r_2$ göreli sıklıklarını buluyor. Birleştirilmiş göreli sıklığın $\tfrac{r_1 + r_2}{2}$ aritmetik ortalamasına ancak ve ancak $n_1 = n_2$ ya da $r_1 = r_2$ ise eşit olduğunu ispatlayın.
 :::
 
 ## Konuşalım
 
 1. Leo, olasılığın uzun vadede olan şey olduğunu, bu yüzden çıktıları saymaya hiç gerek olmadığını söylüyor. Mai, olasılığın çıktılardan geldiğini, bu yüzden deneylere hiç gerek olmadığını söylüyor. İkisine de ne söylerdiniz?
-2. Bir zarla hile yapmak, zarın adil olmadığını anlamaktan neden daha kolaydır?
-3. Bir bilgisayar bir simülasyonun bir milyon denemesini bir saniyede yapabilir. Bu, cevabı kesin yapar mı?
+2. Bir zarla hile yapmak, zarın hileli olduğunu anlamaktan neden daha kolaydır?
+3. Bir bilgisayar bir simülasyonun bir milyon denemesini bir saniyede yapabilir. Bu, tam cevabı verir mi?

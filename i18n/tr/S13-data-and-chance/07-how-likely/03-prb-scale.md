@@ -19,11 +19,11 @@ Bir zar için “7 gelmesi” imkânsız bir olaydır, “7'den küçük bir say
 ::: theorem thm:prb-zero-one (Her olasılık 0 ile 1 arasındadır)
 Çıktıları eş olasılıklı bir deney ve bir A olayı alalım. O zaman
 $$0 \leq P(A) \leq 1.$$
-Üstelik $P(A) = 0$ olması için gerek ve yeter koşul A'nın imkânsız bir olay olmasıdır, $P(A) = 1$ olması için gerek ve yeter koşul da A'nın kesin bir olay olmasıdır.
+Üstelik $P(A) = 0$ ancak ve ancak A imkânsız bir olay ise olur, $P(A) = 1$ de ancak ve ancak A kesin bir olay ise olur.
 :::
 
 ::: proof
-Bütün çıktıların sayısına $n$, A'daki çıktıların sayısına $a$ deyin. A olayı çıktıların bir kısmını içerir, bu yüzden $a$ 0 ile $n$ arasında bir doğal sayıdır: $0 \leq a \leq n$. Pozitif $n$ sayısına bölelim: $0 \leq \tfrac{a}{n} \leq 1$, yani $0 \leq P(A) \leq 1$. $\tfrac{a}{n}$ kesri tam olarak $a = 0$ olduğunda, yani A hiçbir çıktı içermediğinde 0'dır. Tam olarak $a = n$ olduğunda, yani A bütün çıktıları içerdiğinde 1'dir.
+Bütün çıktıların sayısına $n$, A'daki çıktıların sayısına $a$ deyin. A olayı çıktıların bir kısmını içerir, bu yüzden $a$ 0 ile $n$ arasında bir doğal sayıdır: $0 \leq a \leq n$. Pozitif $n$ sayısına bölelim: $0 \leq \tfrac{a}{n} \leq 1$, yani $0 \leq P(A) \leq 1$. $\tfrac{a}{n}$ kesri ancak ve ancak $a = 0$ ise, yani A hiçbir çıktı içermiyorsa 0 olur. Ancak ve ancak $a = n$ ise, yani A bütün çıktıları içeriyorsa 1 olur.
 :::
 
 Demek ki olasılıklar 0'dan 1'e uzanan bir doğru üzerinde yer alır. @fig:prb-scale, Leo'nun zarındaki beş olayı bu doğru üzerinde gösteriyor. S8'deki sözcükler doğrunun bölümleriyle eşleşir. Olasılığı $\tfrac{1}{2}$'den küçük olan olay az olasıdır, olasılığı $\tfrac{1}{2}$'den büyük olan olay olasıdır. Yarı yarıya, tam olarak $\tfrac{1}{2}$'dir.

@@ -74,11 +74,11 @@ Toplam 35'tir, bu yüzden aritmetik ortalama 7'dir. 7'ye olan uzaklıklar 4, 2, 
 :::
 
 ::: solution exr:spr-table
-20 öğrenci var. 35 numara 1. ile 3. sıraları, 36 numara 4. ile 7. sıraları, 37 numara 8. ile 13. sıraları, 38 numara 14. ile 18. sıraları, 39 numara 19. ve 20. sıraları doldurur.
+20 öğrenci var. 35 numara 1-3. sıraları, 36 numara 4-7. sıraları, 37 numara 8-13. sıraları, 38 numara 14-18. sıraları, 39 numara 19. ve 20. sıraları doldurur.
 
 Açıklık $39 - 35 = 4$'tür. Ortanca 10. ve 11. sıraları kullanır, ikisi de 37 numaradır, bu yüzden ortanca 37'dir.
 
-Alt yarı 1. ile 10. sıralardır. Bunun ortancası 5. ve 6. sıraları kullanır, ikisi de 36 numaradır, bu yüzden $Q_1 = 36$. Üst yarı 11. ile 20. sıralardır. Bunun ortancası 15. ve 16. sıraları kullanır, ikisi de 38 numaradır, bu yüzden $Q_3 = 38$. Çeyrekler açıklığı $38 - 36 = 2$'dir.
+Alt yarı 1-10. sıralardır. Bunun ortancası 5. ve 6. sıraları kullanır, ikisi de 36 numaradır, bu yüzden $Q_1 = 36$. Üst yarı 11-20. sıralardır. Bunun ortancası 15. ve 16. sıraları kullanır, ikisi de 38 numaradır, bu yüzden $Q_3 = 38$. Çeyrekler açıklığı $38 - 36 = 2$'dir.
 :::
 
 ::: solution exr:spr-outlier-effect
@@ -115,7 +115,7 @@ Her değere $k$ eklemek aritmetik ortalamaya da $k$ ekler, Bölüm 3'te olduğu 
 
 ::: solution exr:spr-choose
 1. Çeyrekler açıklığı. Ev fiyatları sık sık çarpıktır, birkaç yüksek fiyat diğerlerinin çok üstünde kalır ve çeyrekler açıklığı bunlardan etkilenmez. Ortanca ile de iyi gider.
-2. Ortalama mutlak sapma. Aritmetik ortalamadan olan uzaklıkları ölçer ve aykırı değer yokken her notu adil biçimde kullanır.
+2. Ortalama mutlak sapma. Aritmetik ortalamadan olan uzaklıkları ölçer ve aykırı değer yokken her notu eşit biçimde hesaba katar.
 3. Açıklık. En yüksek ve en düşük sıcaklık arasındaki fark bulması kolay ve anlaşılması kolaydır.
 :::
 

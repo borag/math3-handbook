@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Leo'nun 30 boyu 136 cm ile 171 cm arasında değişiyor ve hemen her boy birbirinden farklı. Bu boyların nokta grafiği uzun ve yassı olur, sütunlarında bir ya da iki nokta bulunur. Biçimi görmek için Leo sayı doğrusunu 5 cm uzunluğunda eşit parçalara kesiyor ve her parçadaki boyları sayıyor. @fig:dph-intervals noktaları ve kesimleri gösteriyor.
+Leo'nun ölçtüğü 30 boy 136 cm ile 171 cm arasında değişiyor ve neredeyse hepsi birbirinden farklı. Bu boyların nokta grafiği uzun ve yassı olur, sütunlarında bir ya da iki nokta bulunur. Biçimi görmek için Leo sayı doğrusunu 5 cm uzunluğunda eşit parçalara kesiyor ve her parçadaki boyları sayıyor. @fig:dph-intervals noktaları ve kesimleri gösteriyor.
 
 ::: figure fig:dph-intervals {fig=s13-dph-intervals width=1}
 30 boyun nokta grafiği, 5 cm'lik aralıklara bölünmüş hâlde. Her aralığın üstündeki sayı, o aralıktaki değerlerin sayısıdır. 150 cm gibi bir kesim noktasındaki boy, sağındaki aralığa girer.
@@ -25,7 +25,7 @@ $a$'dan başlayan $w$ genişliğindeki grup aralıklarını alın: $a$'dan $a + 
 :::
 
 ::: proof
-0'dan başlayarak sayılan $k$ numaralı aralık, $a + k \times w$'den $a + (k + 1) \times w$'nin altına kadar gider. $v$ değeri, tam olarak $k \times w \leq v - a < (k + 1) \times w$ olduğunda, yani $k \leq \dfrac{v - a}{w} < k + 1$ olduğunda bu aralığın içindedir. 0 ile $K$ arasındaki bir sayı için bu özelliği sağlayan tam olarak bir $k$ doğal sayısı vardır: $\dfrac{v - a}{w}$ sayısının tam kısmı. Demek ki $v$ tam olarak bir aralığın içindedir.
+0'dan başlayarak sayılan $k$ numaralı aralık, $a + k \times w$'den $a + (k + 1) \times w$'nin altına kadar gider. $v$ değeri ancak ve ancak $k \times w \leq v - a < (k + 1) \times w$ ise, yani $k \leq \dfrac{v - a}{w} < k + 1$ ise bu aralığın içindedir. 0 ile $K$ arasındaki bir sayı için bu özelliği sağlayan tam olarak bir $k$ doğal sayısı vardır: $\dfrac{v - a}{w}$ sayısının tam kısmı. Demek ki $v$ tam olarak bir aralığın içindedir.
 :::
 
 Böylece, Bölüm 1'deki gibi, aralıklar bütün veriyi kapsadığında gruplandırılmış sıklık tablosunun sıklıklarının toplamı veri değerlerinin sayısına eşittir.
@@ -42,15 +42,15 @@ Adım 2. Her aralıktaki boyları @fig:dph-intervals üzerinden sayın. 135'ten 
 Adım 3. Kontrol edin: $2 + 3 + 7 + 8 + 4 + 3 + 2 + 1 = 30$.
 :::
 
-Gruplandırılmış bir tablo bazı bilgileri kaybeder. Tablodan 8 öğrencinin boyunun 150 cm'den 155 cm'nin altına kadar olduğunu biliriz ama kesin boylarını artık bilmeyiz. Karşılığında biçimi görürüz.
+Gruplandırılmış bir tablo bazı bilgileri kaybeder. Tablodan 8 öğrencinin boyunun 150 cm'den 155 cm'nin altına kadar olduğunu biliriz ama tam boylarını artık bilmeyiz. Karşılığında biçimi görürüz.
 
 ::: example ex:dph-bad-intervals (Örnek olmayan bir durum: çakışan aralıklar)
-Sam, 135-140, 140-145, 145-150 ve böyle devam eden aralıkları kullanıyor ve kesim noktasındaki her boyu iki aralığa da koyuyor. Tablosu 150'yi iki kez sayıyor ve toplamı 33 çıkıyor. Bunlar bizim anlamımızda grup aralığı değildir, çünkü 150 ikisine birden aittir. “$a$'dan $b$'nin altına kadar” kuralı bunu önler.
+Sam, 135-140, 140-145, 145-150 ve böyle devam eden aralıkları kullanıyor ve kesim noktasındaki her boyu iki aralığa da koyuyor. Tablosu sınırdaki her boyu iki kez sayıyor ve toplamı 36 çıkıyor. Bunlar bu kitaptaki anlamıyla grup aralığı değildir, çünkü 150 ikisine birden aittir. “$a$'dan $b$'nin altına kadar” kuralı bunu önler.
 :::
 
 ## Aralıkları seçmek
 
-Okul verileri için genellikle 5 ile 10 arası aralık iyi çalışır. Daha az aralık biçimi gizler, daha çok aralık ise 0 ya da 1 değer içeren pek çok aralık bırakır. 2, 5, 10 ya da 20 gibi kolay okunan bir genişlik seçin ve ilk aralığı genişliğin bir katından başlatın. Kötü bir genişlikle ne olduğunu Kısım 4 gösterir.
+Okul verileri için genellikle 5 ile 10 arasında aralık uygundur. Daha az aralık biçimi gizler, daha çok aralık ise 0 ya da 1 değer içeren pek çok aralık bırakır. 2, 5, 10 ya da 20 gibi kolay okunan bir genişlik seçin ve ilk aralığı genişliğin bir katından başlatın. Kötü bir genişlikle ne olduğunu Kısım 4 gösterir.
 
 Veriler yuvarlandığında aralıklara dikkat etmek gerekir. Leo en yakın santimetreye ölçtü, bu yüzden 150 cm diye yazılan bir boy 149.5 cm ile 150.5 cm arasındadır. Okul verilerinde bu yarım santimetreyi yok sayar ve yazılan değerlerle çalışırız.
 

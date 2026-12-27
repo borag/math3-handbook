@@ -19,7 +19,7 @@ $$E = p_1 \times w_1 + p_2 \times w_2 + \ldots + p_k \times w_k.$$
 
 Her kazanç kendi olasılığıyla çarpılır ve çarpımlar toplanır. Tezgâh için 6, 2 ve 0 kazançlarının olasılıkları $\tfrac{1}{4}$, $\tfrac{1}{4}$ ve $\tfrac{1}{2}$'dir, bu yüzden $E = 2$ olur. Sıradaki önerme, beklenen değeri gerçek oyunların ortalama kazancına bağlar.
 
-::: proposition prop:fair-mean (Ortalama kazanç ve bağıl sıklıklar)
+::: proposition prop:fair-mean (Ortalama kazanç ve göreli sıklıklar)
 Bir oyunu $n$ kez oynayın. $w_1$ kazancı $f_1$ kez, $w_2$ kazancı $f_2$ kez gelsin ve böyle devam ederek $w_k$ kazancı $f_k$ kez gelsin. O zaman oyun başına ortalama kazanç şudur:
 $$\tfrac{f_1}{n} \times w_1 + \tfrac{f_2}{n} \times w_2 + \ldots + \tfrac{f_k}{n} \times w_k.$$
 :::
@@ -28,7 +28,7 @@ $$\tfrac{f_1}{n} \times w_1 + \tfrac{f_2}{n} \times w_2 + \ldots + \tfrac{f_k}{n
 $w_1$ kazancını veren $f_1$ oyun birlikte $f_1 \times w_1$ öder. Aynı biçimde, $w_2$ kazancını veren oyunlar $f_2 \times w_2$ öder ve böyle devam eder. Bu yüzden bütün kazançların toplamı $f_1 \times w_1 + f_2 \times w_2 + \ldots + f_k \times w_k$ olur. Ortalama kazanç, bu toplamın $n$'ye bölünmesidir. Her terimi $n$'ye bölmek formülü verir.
 :::
 
-$\tfrac{f_1}{n}, \ldots, \tfrac{f_k}{n}$ sayıları kazançların bağıl sıklıklarıdır. Çok sayıda oyunda her bağıl sıklık, kendi kazancının olasılığına yakın bir değere oturur (@sec:frq-settle). Bu yüzden oyun başına ortalama kazanç da beklenen değere yakın bir değere oturur. @fig:fair-mean, tezgâhta 400 oyunluk bir simülasyonu gösteriyor.
+$\tfrac{f_1}{n}, \ldots, \tfrac{f_k}{n}$ sayıları kazançların göreli sıklıklarıdır. Çok sayıda oyunda her göreli sıklık, kendi kazancının olasılığına yakın bir değere oturur (@sec:frq-settle). Bu yüzden oyun başına ortalama kazanç da beklenen değere yakın bir değere oturur. @fig:fair-mean, tezgâhta 400 oyunluk bir simülasyonu gösteriyor.
 
 ::: figure fig:fair-mean {fig=s13-fair-mean width=0.95}
 Tezgâhın çarkı ve 400 oyunun her birinden sonraki oyun başına ortalama kazanç. Kesikli bir çizgi 2 olan beklenen değeri işaretler.
@@ -43,13 +43,13 @@ $$E = \tfrac{1}{6} \times 1 + \tfrac{1}{6} \times 2 + \ldots + \tfrac{1}{6} \tim
 :::
 
 ::: example ex:fair-not-weighted (Örnek olmayan bir durum: olası kazançların aritmetik ortalaması)
-Leo tezgâh için olası kazançların aritmetik ortalamasını alıyor: $(6 + 2 + 0) \div 3 = \tfrac{8}{3}$. Bu, beklenen değer değildir, çünkü üç kazanç eş olasılıklı değildir. 0 kazancı, 6 kazancından iki kat sık gelir, bu yüzden her kazanç kendi olasılığıyla çarpılmalıdır.
+Leo tezgâh için olası kazançların aritmetik ortalamasını alıyor: $(6 + 2 + 0) \div 3 = \tfrac{8}{3}$. Bu, beklenen değer değildir, çünkü üç kazanç eş olasılıklı değildir. 0 kazancı, 6 kazancının iki katı sıklıkta gelir, bu yüzden her kazanç kendi olasılığıyla çarpılmalıdır.
 :::
 
 ## Beklenen değeri bulmak
 
 ::: example ex:fair-raffle (Bir çekiliş)
-Okul bir çekilişin 100 biletini satıyor. Bir bilet 50, dört bilet 10'ar kazanıyor, öbür biletler hiçbir şey kazanmıyor. Bir biletin kazancının beklenen değerini bulun.
+Okul bir çekilişin 100 biletini satıyor. Bir bilet 50, dört bilet onar kazanıyor, öbür biletler hiçbir şey kazanmıyor. Bir biletin kazancının beklenen değerini bulun.
 
 Adım 1. Kazançları ve olasılıklarını sıralayın: 50 için $\tfrac{1}{100}$, 10 için $\tfrac{4}{100}$ ve 0 için $\tfrac{95}{100}$. Kontrol edin: $1 + 4 + 95 = 100$.
 

@@ -19,7 +19,7 @@ def opening(c):
               numbers=False, at=(3.4, -0.9))
     for k in range(4, 21, 4):
         c.label(P((0, k)), str(k), pos="left", size="scriptsize", gap=2)
-    assert histogram(c, P, [0.5, 1.5, 2.5], [MAI, LEO], k=0.7) == 20
+    assert histogram(c, P, [0.6, 1.4, 1.6, 2.4], [MAI, 0, LEO], k=0.7) == 20
     for x, name, v in ((1, r"\text{Mai}", MAI), (2, r"\text{Leo}", LEO)):
         c.label(P((x, 0)), name, pos="below", size="scriptsize", gap=2)
         c.label(P((x, v)), str(v), pos="above", size="scriptsize", gap=2)

@@ -45,7 +45,7 @@ $p = 0.4$ olan bir evrenden simülasyonla alınan 1000 örneklemin örneklem ora
 Bir evren, bir $n$ büyüklüğü ve rastgele örneklem almanın bir yolunu sabitleyin. Örneklemden hesaplanan bir istatistik bu durumda bir rastgele değişkendir. Bu değişkenin olasılık dağılımına istatistiğin **örnekleme dağılımı** denir.
 :::
 
-Birçok örneklemle yapılan bir simülasyonun histogramı, çok sayıda denemeden sonra bir olayın bağıl sıklığının olasılığına yakın olması gibi, örnekleme dağılımına yakındır. Örneklem oranı için hiç simülasyona gerek yoktur, çünkü dağılımı kesin olarak biliriz: $\hat{p} = \frac{X}{n}$ ve $X$ binom dağılımına uyar. Böylece $\hat{p}$, $\frac{k}{n}$ değerini $\binom{n}{k}p^k(1 - p)^{n - k}$ olasılığıyla alır. Simülasyon bu dağılımı görmemizi sağlar ve dağılımı hesaplaması zor istatistikler için de işe yarar.
+Birçok örneklemle yapılan bir simülasyonun histogramı, çok sayıda denemeden sonra bir olayın göreli sıklığının olasılığına yakın olması gibi, örnekleme dağılımına yakındır. Örneklem oranı için hiç simülasyona gerek yoktur, çünkü dağılımı kesin olarak biliriz: $\hat{p} = \frac{X}{n}$ ve $X$ binom dağılımına uyar. Böylece $\hat{p}$, $\frac{k}{n}$ değerini $\binom{n}{k}p^k(1 - p)^{n - k}$ olasılığıyla alır. Simülasyon bu dağılımı görmemizi sağlar ve dağılımı hesaplaması zor istatistikler için de işe yarar.
 
 ::: example ex:sdi-small-exact (Elle bir örnekleme dağılımı)
 $p = 0.4$ ve $n = 3$ olsun. Bu durumda $\hat{p}$, $0, \frac13, \frac23, 1$ değerlerini şu olasılıklarla alır:

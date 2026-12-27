@@ -26,7 +26,7 @@ Bir öğrenci çok daha uzun çalışsaydı ne olurdu? @fig:spr-outlier en uzun 
 Üstte: 12 ödev süresi, açıklık 24 ve çeyrekler açıklığı 10. Altta: en uzun süre 44 yerine 80. Açıklık 60'a büyür, çeyrekler açıklığı 10 olarak kalır.
 :::
 
-::: proposition prop:spr-iqr-resists (Çeyrekler açıklığı bir aykırı değere direnir)
+::: proposition prop:spr-iqr-resists (Çeyrekler açıklığı bir aykırı değerden etkilenmez)
 Verinin $n \geq 6$ değeri var. En büyük değer $d$ kadar arttığında açıklık $d$ kadar artar; çeyrekler, ortanca ve çeyrekler açıklığı değişmez.
 :::
 
@@ -34,7 +34,7 @@ Verinin $n \geq 6$ değeri var. En büyük değer $d$ kadar arttığında açık
 En küçük değer aynı kalır, en büyük değer $d$ kadar büyür, bu yüzden açıklık $d$ kadar büyür. En büyük değer en büyük olarak kalır, bu yüzden bütün değerler sıralarını korur. Alt yarı ve ortanca son sırayı kullanmaz, bu yüzden $Q_1$ ve ortanca değişmez. $n \geq 6$ olduğundan üst yarıda en az 3 değer vardır. Bu yarının en büyük değeri $d$ kadar büyür ama üst yarının ortancası yalnızca ortadaki sıraları kullanır. 3 ya da daha fazla değer olduğunda ortadaki sıralar son sıra değildir. Böylece $Q_3$ değişmez, $Q_3 - Q_1$ de değişmez.
 :::
 
-Aynı ispat, en küçük değer küçüldüğünde de işler. Demek ki çeyrekler açıklığı, ortanca gibi, aykırı değerlere karşı dirençlidir. Ortanca ile çeyrekler açıklığının iyi bir çift olmasının nedeni budur: verinin ortasını ve ortanın yayılımını anlatırlar ve birkaç garip değer onları yerinden oynatmaz.
+Aynı ispat, en küçük değer küçüldüğünde de işler. Demek ki çeyrekler açıklığı, ortanca gibi, aykırı değerlerden az etkilenir. Ortanca ile çeyrekler açıklığının iyi bir çift olmasının nedeni budur: verinin ortasını ve ortanın yayılımını anlatırlar ve birkaç garip değer onları yerinden oynatmaz.
 
 ::: example ex:spr-compare (İki sınıfı karşılaştırmak)
 Bir atlama testinde A sınıfının çeyrekleri 142 cm ve 168 cm, açıklığı 70 cm'dir. B sınıfının çeyrekleri 150 cm ve 162 cm, açıklığı 80 cm'dir. Hangi sınıf daha düzenli atlıyor?
@@ -56,7 +56,7 @@ Leo şöyle yazıyor: “Çeyrekler açıklığı 26 ile 36 arasıdır.” Bunla
 
 ::: check chk:spr-iqr
 1. 4, 7, 8, 10, 12, 15, 16, 19 verisinin çeyrekler açıklığını bulun.
-2. Bir verinin $Q_1 = 35$ ve çeyrekler açıklığı 18'dir. $Q_3$ değerini bulun.
+2. Bir veride $Q_1 = 35$ ve çeyrekler açıklığı 18'dir. $Q_3$ değerini bulun.
 3. 2, 3, 5, 6, 7, 9, 10 verisinde 10 değeri 50 oluyor. Açıklık ile çeyrekler açıklığından hangisi değişir?
 4. Çeyrekler açıklığı neden hiçbir zaman açıklıktan büyük olmaz?
 :::

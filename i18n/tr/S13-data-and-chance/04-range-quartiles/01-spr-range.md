@@ -43,7 +43,7 @@ Leo şöyle yazıyor: “B hattının açıklığı 1'den 10'a.” Bu, iki ucu v
 :::
 
 ::: pitfall pit:spr-two-values (Açıklık yalnızca iki değeri görür)
-Açıklık yalnızca en küçük ve en büyük değeri kullanır. A hattında 25 dakikalık gecikmeyle geçen kötü bir gün olsaydı, açıklığı 2'den 20'ye fırlardı. Oysa 9 günün 8'inde hiçbir şey değişmedi. Tek bir aykırı değer açıklığı büyük yapabilir. Kısım 3, buna karşı dirençli bir ölçü verir.
+Açıklık yalnızca en küçük ve en büyük değeri kullanır. A hattında 25 dakikalık gecikmeyle geçen kötü bir gün olsaydı, açıklığı 2'den 20'ye fırlardı. Oysa 9 günün 8'inde hiçbir şey değişmedi. Tek bir aykırı değer açıklığı büyük yapabilir. Kısım 3, aykırı değerlerden az etkilenen bir ölçü verir.
 :::
 
 ::: check chk:spr-range

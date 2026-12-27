@@ -16,7 +16,7 @@ Bunlardan hangileri istatistiksel sorudur? Nedenini söyleyin.
 :::
 
 ::: exercise exr:ask-kind {level=1}
-Her veri kümesinin nitel mi nicel mi olduğunu söyleyin. Nicel veriler için bunların sayım mı ölçüm mü olduğunu söyleyin.
+Her veri kümesinin kategorik mi nicel mi olduğunu söyleyin. Nicel veriler için bunların sayım mı ölçüm mü olduğunu söyleyin.
 
 1. Bir bahçedeki ayçiçeklerinin boyları.
 2. Bir parktaki her ağacın türü.
@@ -40,7 +40,7 @@ Bir sınıfın öğrencileri birer kez zar atıyor. Sonuçlar 3, 5, 1, 6, 3, 2, 
 Her soruyu sınıfınızdaki öğrenciler hakkında bir istatistiksel soruya dönüştürün. Veri değerini adlandırın.
 
 1. Sınıfımdaki öğrenciler çok mu televizyon izliyor?
-2. Sınıfımdaki öğrenciler sayıları aklında tutmakta iyi mi?
+2. Sınıfımdaki öğrenciler sayıları akıllarında tutmakta iyi mi?
 :::
 
 ::: exercise exr:ask-options {level=1}
@@ -56,7 +56,7 @@ Sıklık tablosu, 36 öğrencinin öğle teneffüsünü nasıl geçirdiğini gö
 :::
 
 ::: exercise exr:ask-leading {level=2}
-Bir okul velilere şunu soruyor: “Yeni kantin ayda 20 tutuyor. Çocuğunuzun sağlıklı yemek yemesi için bunu öder misiniz?” Sorunun neden adil olmadığını açıklayın ve adil bir soru yazın.
+Bir okul velilere şunu soruyor: “Yeni kantin ayda 20 tutuyor. Çocuğunuzun sağlıklı yemek yemesi için bunu öder misiniz?” Sorunun neden tarafsız olmadığını açıklayın ve tarafsız bir soru yazın.
 :::
 
 ::: exercise exr:ask-shirt {level=2}
@@ -103,5 +103,5 @@ Sam, bir okulda şunun olabileceğini söylüyor. Yürüyerek gelen kızların o
 
 - Bir arkadaşınıza istatistiksel soru ile tek cevabı olan soru arasındaki farkı öğretin. Birlikte her türden üç soru uydurun.
 - Bir sıklık tablosunun seçenekleri neden çakışmamalıdır? Çakışırlarsa ne ters gider?
-- Bir gazetede ya da bir internet sitesinde iki grubu karşılaştıran bir sayı bulun. Sayımları mı yoksa oranları mı karşılaştırıyor? Karşılaştırma adil mi?
+- Bir gazetede ya da bir internet sitesinde iki grubu karşılaştıran bir sayı bulun. Sayımları mı yoksa oranları mı karşılaştırıyor? Karşılaştırma yanıltıcı mı?
 - Küçük proje: sınıfınız hakkında bir istatistiksel soru seçin. Anketi planlayın, cevapları toplayın, kesirli ve yüzdeli bir sıklık tablosu yapın ve cevabınızı dört cümleyle sunun.

@@ -29,7 +29,7 @@ Adım 2. A hattı: 5, 5, 6, 6, 6, 6, 6, 7, 7. Uzaklıklar 1, 1, 0, 0, 0, 0, 0, 1
 
 Adım 3. B hattı: 1, 2, 4, 5, 6, 8, 8, 10, 10. Uzaklıklar 5, 4, 2, 1, 0, 2, 2, 4, 4'tür. Toplamları 24, ortalamaları $24 \div 9 \approx 2.67$ dakikadır.
 
-Adım 4. Olağan bir günde A hattındaki bir otobüs ortalama gecikmesinden yarım dakikadan az uzaktadır, B hattındaki bir otobüs ise ondan 2.5 dakikadan fazla uzaktadır.
+Adım 4. Tipik bir günde A hattındaki bir otobüs ortalama gecikmesinden yarım dakikadan az uzaktadır, B hattındaki bir otobüs ise ondan 2.5 dakikadan fazla uzaktadır.
 :::
 
 ::: example ex:spr-not-signed (Örnek olmayan bir durum: işaretli farklar)
@@ -49,7 +49,7 @@ Bütün değerler $a$'ya eşitse ortalama $a$'dır, her uzaklık 0'dır ve ortal
 ## Hangi yayılım ölçüsü?
 
 - Açıklık hızlıdır ve verinin tam genişliğini gösterir. Tek bir aykırı değer onu çok değiştirebilir.
-- Çeyrekler açıklığı ortancayla birlikte kullanılır. Ortadaki yarıyı anlatır ve aykırı değerlere karşı dirençlidir, bu yüzden çarpık veriye uygundur.
+- Çeyrekler açıklığı ortancayla birlikte kullanılır. Ortadaki yarıyı anlatır ve aykırı değerlerden az etkilenir, bu yüzden çarpık veriye uygundur.
 - Ortalama mutlak sapma aritmetik ortalamayla birlikte kullanılır. Her değeri kullanır, bu yüzden aykırı değeri olmayan veriye uygundur.
 
 Sonraki ciltlerde standart sapmayla karşılaşacaksınız. O da aritmetik ortalamayla birlikte kullanılır. Farkların işaretlerini atmak yerine karelerini alır.

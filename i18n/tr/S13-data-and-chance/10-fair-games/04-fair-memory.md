@@ -6,12 +6,12 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Leo bir madenî parayı beş kez atıyor ve beş kez tura geliyor. Bir sonraki atış için yazı bahis oynuyor, çünkü yazının sırası geldiğini düşünüyor. @sec:frq-settle içinde bu düşüncenin yanlış olduğunu deneylerden görmüştük. Şimdi bunu çarpma kuralıyla ispatlayabiliriz.
+Leo bir madenî parayı beş kez atıyor ve beş kez tura geliyor. Bir sonraki atışta yazı geleceğine bahis oynuyor, çünkü yazının sırası geldiğini düşünüyor. @sec:frq-settle içinde bu düşüncenin yanlış olduğunu deneylerden görmüştük. Şimdi bunu çarpma kuralıyla ispatlayabiliriz.
 
 ## Bir sonraki atış
 
 ::: proposition prop:fair-memory (Bir sonraki atış)
-Hileli olmayan bir madenî parayı $n + 1$ kez atın ve L, $n$ sonuçtan oluşan herhangi bir liste olsun. O zaman “L, sonra tura” ve “L, sonra yazı” çıktılarının her birinin olasılığı $\tfrac{1}{2^{n + 1}}$'dir.
+Hilesiz bir madenî parayı $n + 1$ kez atın ve L, $n$ sonuçtan oluşan herhangi bir liste olsun. O zaman “L, sonra tura” ve “L, sonra yazı” çıktılarının her birinin olasılığı $\tfrac{1}{2^{n + 1}}$'dir.
 :::
 
 ::: proof
@@ -37,7 +37,7 @@ Bir sonuç listesinde **seri**, yan yana duran eşit sonuçlardan oluşan bir bl
 TTYTTTY listesinin serileri TT, Y, TTT ve Y'dir ve uzunlukları 2, 1, 3 ve 1'dir. Değişim, bir sonucun kendinden önceki sonuçtan farklı olduğu yerdir. Bu listede 3 değişim ve $3 + 1 = 4$ seri vardır.
 
 ::: proposition prop:fair-change (Her yerde bir değişim)
-Hileli olmayan bir madenî paranın atışlarında yan yana iki atışın farklı olma olasılığı $\tfrac{1}{2}$'dir.
+Hilesiz bir madenî paranın atışlarında yan yana iki atışın farklı olma olasılığı $\tfrac{1}{2}$'dir.
 :::
 
 ::: proof
@@ -61,7 +61,7 @@ Adım 3. En uzun serileri bulun. Mai'nin listesinde 6 yazılık bir seri var, Le
 :::
 
 ::: pitfall pit:fair-streak-unfair (Bir seri, hileli bir para göstermez)
-Beş turalık bir seriden sonra Mai, paranın hileli olması gerektiğini düşünüyor. Oysa belirli beş atışın hepsinin eşit olma olasılığı $\tfrac{2}{32} = \tfrac{1}{16}$'dir ve 40 atışlık bir listede böyle bir bloğun başlayabileceği 36 yer vardır. Hileli olmayan bir parayla uzun seriler sık görülür. Bir parayı test etmek için çok sayıda atışın bağıl sıklığını kullanın.
+Beş turalık bir seriden sonra Mai, paranın hileli olması gerektiğini düşünüyor. Oysa belirli beş atışın hepsinin eşit olma olasılığı $\tfrac{2}{32} = \tfrac{1}{16}$'dir ve 40 atışlık bir listede böyle bir bloğun başlayabileceği 36 yer vardır. Hilesiz bir parayla uzun seriler sık görülür. Bir parayı test etmek için çok sayıda atışın göreli sıklığını kullanın.
 :::
 
 ::: check chk:fair-memory

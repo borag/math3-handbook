@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Mai'nin yedi arkadaşı ona dün gece kaç dakika kitap okuduklarını söylüyor: 12, 15, 9, 20, 14, 11 ve 18. Mai “olağan bir süre” için tek bir sayı istiyor. Süreleri en kısadan en uzuna doğru sıralıyor: 9, 11, 12, 14, 15, 18, 20. Ortadaki süre 14 dakikadır. Üç arkadaş daha az okumuş, üç arkadaş daha çok okumuş.
+Mai'nin yedi arkadaşı ona dün gece kaç dakika kitap okuduklarını söylüyor: 12, 15, 9, 20, 14, 11 ve 18. Mai “tipik bir süre” için tek bir sayı istiyor. Süreleri en kısadan en uzuna doğru sıralıyor: 9, 11, 12, 14, 15, 18, 20. Ortadaki süre 14 dakikadır. Üç arkadaş daha az okumuş, üç arkadaş daha çok okumuş.
 
 ## Ortadaki değer
 
@@ -45,7 +45,7 @@ Bir sıklık tablosunda değerler zaten sıralıdır. Satırları değil, sıral
 
 Adım 1. $n = 20$ maç var, bu çift bir sayıdır. Ortadaki iki sıra 10 ve 11'dir.
 
-Adım 2. Tabloyu aşağı doğru sayın. 0 değeri 1. ile 3. sıraları doldurur. 1 değeri 4. ile 9. sıraları doldurur. 2 değeri 10. ile 14. sıraları doldurur.
+Adım 2. Tabloyu aşağı doğru sayın. 0 değeri 1-3. sıraları doldurur. 1 değeri 4-9. sıraları doldurur. 2 değeri 10-14. sıraları doldurur.
 
 Adım 3. 10. ve 11. sıraların ikisinde de 2 vardır, bu yüzden ortanca $(2 + 2) \div 2 = 2$ gol olur.
 :::

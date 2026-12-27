@@ -47,10 +47,10 @@ Aritmetik ortalaması 6, ortancası 5 ve tepe değeri 4 olan 5 doğal sayılık 
 :::
 
 ::: exercise exr:mid-salaries {level=2}
-Küçük bir firmada haftada 300 madenî para kazanan 9 işçi ve haftada 2700 madenî para kazanan bir patron vardır.
+Küçük bir firmada haftada 300 lira kazanan 9 işçi ve haftada 2700 lira kazanan bir patron vardır.
 
-1. 10 haftalık ücretin aritmetik ortalamasını ve ortancasını bulun.
-2. Patron şöyle diyor: “Firmamda aritmetik ortalama ücret 540 madenî paradır.” Bu doğru mu? Adil mi?
+1. 10 kişinin haftalık ücretlerinin aritmetik ortalamasını ve ortancasını bulun.
+2. Patron şöyle diyor: “Firmamda ortalama ücret 540 liradır.” Bu doğru mu? Yanıltıcı mı?
 3. Bir işçi hangi ölçüyü verirdi? Neden?
 :::
 
@@ -65,16 +65,16 @@ A sınıfında 20 öğrenci var ve aritmetik ortalama not 70. B sınıfında 30 
 ::: exercise exr:mid-which {level=2}
 Her soru için aritmetik ortalamayı, ortancayı ya da tepe değeri seçin ve nedenini söyleyin.
 
-1. Bir şehirdeki bir evin olağan fiyatı.
+1. Bir şehirdeki bir evin tipik fiyatı.
 2. Bir mağazanın en çok sipariş vermesi gereken ayakkabı numarası.
-3. 12 ile çarpıldığında bütün yılın yağışını vermesi gereken, olağan bir aydaki yağış.
-4. İki öğrenci sınavdan erken çıkmışken, bir sınıftaki öğrencilerin olağan süresi.
+3. 12 ile çarpıldığında bütün yılın yağışını vermesi gereken, tipik bir aydaki yağış.
+4. İki öğrenci sınavdan erken çıkmışken, bir sınıftaki öğrencilerin tipik süresi.
 :::
 
 ::: exercise exr:mid-move-median {level=2}
 Veri 3, 5, 8, 9, 12, 14, 20'dir.
 
-1. 20 değerini ortancayı değiştirmeden en çok ne kadar artırabilirsiniz?
+1. 20 değerini ortancayı değiştirmeden ne kadar artırabilirsiniz?
 2. Ortancayı 10 yapmak için hangi değeri ve nasıl değiştirmelisiniz?
 3. Aritmetik ortalama 11 olsun, ortanca 9 kalsın diye bir değeri değiştirin.
 :::
@@ -84,7 +84,7 @@ Bir doktorun önündeki bekleme sürelerinin dakika cinsinden aritmetik ortalama
 :::
 
 ::: exercise exr:mid-times {level=2}
-5 kitabın madenî para cinsinden fiyatları 40, 50, 50, 60, 100'dür. Bütün fiyatlar $\%20$ artıyor. Zamdan önce ve sonra aritmetik ortalamayı, ortancayı ve tepe değeri bulun.
+5 kitabın lira cinsinden fiyatları 40, 50, 50, 60, 100'dür. Bütün fiyatlar $\%20$ artıyor. Zamdan önce ve sonra aritmetik ortalamayı, ortancayı ve tepe değeri bulun.
 :::
 
 ::: exercise exr:mid-sym-median {level=3}
@@ -92,7 +92,7 @@ Bir veri $c$'ye göre simetriktir. Ortancasının $c$ olduğunu ispatlayın.
 :::
 
 ::: exercise exr:mid-close {level=3}
-Mai şöyle diyor: “Verimin bir değerini değiştirirsem ortanca bir sonraki değere ya da daha azına kayar.” Bunu sıralı 7 değer için, $x_1 \leq x_2 \leq \cdots \leq x_7$, kesin hâle getirin. Bir değeri değiştirdikten sonra yeni ortancanın $x_3$ ile $x_5$ arasında kaldığını ispatlayın.
+Mai şöyle diyor: “Verimin bir değerini değiştirirsem ortanca en çok bir sonraki değere kadar kayar.” Bunu sıralı 7 değer için, $x_1 \leq x_2 \leq \cdots \leq x_7$, tam olarak ifade edin. Bir değeri değiştirdikten sonra yeni ortancanın $x_3$ ile $x_5$ arasında kaldığını ispatlayın.
 :::
 
 ::: exercise exr:mid-least {level=3}
@@ -104,4 +104,4 @@ Mai şöyle diyor: “Verimin bir değerini değiştirirsem ortanca bir sonraki 
 - Bir aykırı değer neden aritmetik ortalamayı kaydırır ama ortancayı kaydırmaz?
 - Bir arkadaşınıza sıklık tablosundan ortancanın nasıl bulunacağını kendi örneğinizle öğretin.
 - Bir haber “ortalama gelir” veriyor. Bu konuda hangi soruları sorardınız?
-- Küçük proje: 15 kişiye okula ya da işe gitmek için kaç dakikaya ihtiyaç duyduklarını sorun. Aritmetik ortalamayı, ortancayı ve tepe değeri bulun, bir nokta grafiği çizin ve hangi ölçünün veriyi en iyi anlattığına karar verin.
+- Küçük proje: 15 kişiye okula ya da işe kaç dakikada gittiklerini sorun. Aritmetik ortalamayı, ortancayı ve tepe değeri bulun, bir nokta grafiği çizin ve hangi ölçünün veriyi en iyi anlattığına karar verin.

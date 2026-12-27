@@ -52,11 +52,11 @@ Okul şenliğinde, @fig:tre-opening içindeki tablonun gösterdiği gibi, $P(\te
 Kural, Bölüm 8'deki Leo'nun penaltılarının simülasyonunu da açıklar. @fig:tre-penalties iki penaltının ağacını ve her yolu veren 00 ile 99 arasındaki rakam ikililerini gösteriyor.
 
 ::: figure fig:tre-penalties {fig=s13-tre-penalties width=0.9}
-İki penaltı. Her biri 0.7 olasılıkla bir gol G, 0.3 olasılıkla bir kaçırma M olur. Gol, 0 ile 6 arasındaki 7 rakamdan biridir. Yapraklar rakam ikililerini sayar: GG için 49, GM için 21, MG için 21 ve MM için 9, toplam 100.
+İki penaltı. Her biri 0.7 olasılıkla gol olur (G), 0.3 olasılıkla kaçar (K). Gol, 0 ile 6 arasındaki 7 rakamdan biridir. Yapraklar rakam ikililerini sayar: GG için 49, GK için 21, KG için 21 ve KK için 9, toplam 100.
 :::
 
 ::: example ex:tre-two-goals (İki gol)
-100 rakam ikilisinin hepsi eş olasılıklıdır. Gol 7 rakamdan biridir, bu yüzden GG, $7 \times 7 = 49$ ikiliden biridir ve $P(\text{GG}) = \tfrac{49}{100} = 0.7 \times 0.7 = 0.49$ olur. Tam olarak bir gol, GM ya da MG'dir ve $21 + 21 = 42$ ikilisi vardır, bu yüzden olasılığı 0.42'dir. Kontrol edin: $0.49 + 0.42 + 0.09 = 1$.
+100 rakam ikilisinin hepsi eş olasılıklıdır. Gol 7 rakamdan biridir, bu yüzden GG, $7 \times 7 = 49$ ikiliden biridir ve $P(\text{GG}) = \tfrac{49}{100} = 0.7 \times 0.7 = 0.49$ olur. Tam olarak bir gol, GK ya da KG'dir ve $21 + 21 = 42$ ikilisi vardır, bu yüzden olasılığı 0.42'dir. Kontrol edin: $0.49 + 0.42 + 0.09 = 1$.
 :::
 
 ::: example ex:tre-no-multiply (Örnek olmayan bir durum: geri koymadan)

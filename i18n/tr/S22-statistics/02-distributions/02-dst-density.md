@@ -26,17 +26,17 @@ Bu sıklıkları sütunların yüksekliği olarak çizersek @fig:dst-unequal (a)
 Çare, alanlar doğru olacak biçimde yükseklikleri seçmektir.
 
 ::: definition def:dst-density (Yoğunluk ölçeği)
-Bir histogram **yoğunluk ölçeği**nde çizildiğinde, bir grubun üzerindeki sütunun yüksekliği, grubun bağıl sıklığının grubun genişliğine bölünmesiyle bulunur. Bu yüksekliğe grubun yoğunluğu denir.
+Bir histogram **yoğunluk ölçeği**nde çizildiğinde, bir grubun üzerindeki sütunun yüksekliği, grubun göreli sıklığının grubun genişliğine bölünmesiyle bulunur. Bu yüksekliğe grubun yoğunluğu denir.
 :::
 
-Bağıl sıklık yüzde olarak alınırsa yüksekliğin birimi “değişkenin her birimi başına yüzde”dir. Ozon için 60 ile 100 arasındaki grupta günlerin %20.7'si vardır ve genişlik 40 ppb'dir, bu yüzden yüksekliği $20.7 \div 40 \approx 0.52$ yüzde/ppb olur. 0 ile 20 arasındaki grubun yüksekliği $28.4 \div 20 = 1.42$ yüzde/ppb'dir. @fig:dst-unequal (b) beş sütunun hepsini gösteriyor.
+Göreli sıklık yüzde olarak alınırsa yüksekliğin birimi “değişkenin her birimi başına yüzde”dir. Ozon için 60 ile 100 arasındaki grupta günlerin %20.7'si vardır ve genişlik 40 ppb'dir, bu yüzden yüksekliği $20.7 \div 40 \approx 0.52$ yüzde/ppb olur. 0 ile 20 arasındaki grubun yüksekliği $28.4 \div 20 = 1.42$ yüzde/ppb'dir. @fig:dst-unequal (b) beş sütunun hepsini gösteriyor.
 
 ::: proposition prop:dst-area (Alan yüzdedir)
-Yoğunluk ölçeğinde her sütunun alanı, grubunun bağıl sıklığıdır ve bütün sütunların alanları toplamı 1'dir. Yüzde olarak, alanlar grupların yüzdeleridir ve toplamları %100'dür.
+Yoğunluk ölçeğinde her sütunun alanı, grubunun göreli sıklığıdır ve bütün sütunların alanları toplamı 1'dir. Yüzde olarak, alanlar grupların yüzdeleridir ve toplamları %100'dür.
 :::
 
 ::: proof
-Genişliği $w_j$ ve bağıl sıklığı $p_j$ olan bir grubun üzerindeki sütun, tabanı $w_j$ ve yüksekliği $\frac{p_j}{w_j}$ olan bir dikdörtgendir. Alanı $w_j \cdot \frac{p_j}{w_j} = p_j$ olur. Toplam alan $\sum_j p_j$ olur ve bu, @prop:dst-relative-sum gereğince 1'dir.
+Genişliği $w_j$ ve göreli sıklığı $p_j$ olan bir grubun üzerindeki sütun, tabanı $w_j$ ve yüksekliği $\frac{p_j}{w_j}$ olan bir dikdörtgendir. Alanı $w_j \cdot \frac{p_j}{w_j} = p_j$ olur. Toplam alan $\sum_j p_j$ olur ve bu, @prop:dst-relative-sum gereğince 1'dir.
 :::
 
 Böylece yoğunluk ölçeği, gözün değerlendirdiği şeyi gözün önüne koyar. Böyle bir histogramın düşey ekseni sıklıkları ya da yüzdeleri göstermez. Verinin ne kadar kalabalık olduğunu gösterir: eksen boyunca her birime düşen yüzde. Grupların genişliği ne olursa olsun, verinin yoğun bölümleri yüksekte, seyrek bölümleri alçakta durur.

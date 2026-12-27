@@ -27,7 +27,7 @@ Bir madenî para ile bir zarın tablosu: 2 satır ve 6 sütun, yani 12 çıktı.
 :::
 
 ::: example ex:tre-two-colours (Örnek olmayan bir durum: renklerin tablosu)
-Bir torbada 2 kırmızı ve 1 mavi pul var. Leo bir pul alıyor, geri koyuyor ve ikinci bir pul alıyor. R ve B satırları ile R ve B sütunlarından oluşan bir tablo çiziyor ve 4 hücrenin her birine $\tfrac{1}{4}$ olasılığını veriyor. Ama kırmızı ve mavi her aşamada eş olasılıklı değildir. Tablo pulları listelemelidir: $\text{R}_1$, $\text{R}_2$ ve B. O zaman $3 \times 3 = 9$ eş olasılıklı hücresi olur.
+Bir torbada 2 kırmızı ve 1 mavi pul var. Leo bir pul alıyor, geri koyuyor ve ikinci bir pul alıyor. K ve M satırları ile K ve M sütunlarından oluşan bir tablo çiziyor ve 4 hücrenin her birine $\tfrac{1}{4}$ olasılığını veriyor. Ama kırmızı ve mavi her aşamada eş olasılıklı değildir. Tablo pulları listelemelidir: $\text{K}_1$, $\text{K}_2$ ve M. O zaman $3 \times 3 = 9$ eş olasılıklı hücresi olur.
 :::
 
 ## İki zarın bir simetrisi
@@ -57,12 +57,12 @@ Adım 4. Olasılık $\tfrac{8}{12} = \tfrac{2}{3}$'dir. “Çift olmayan” ile 
 :::
 
 ::: pitfall pit:tre-order ((1, 2) ve (2, 1) ikilileri iki ayrı çıktıdır)
-Leo iki zarla “bir 1 ve bir 2” gelmesinin olasılığını istiyor. Bir hücre sayıyor ve $\tfrac{1}{36}$ buluyor. Ama birinci zar 1, ikinci zar 2 gösterebilir ya da tersi olabilir. Bunlar iki ayrı hücredir, bu yüzden olasılık $\tfrac{2}{36} = \tfrac{1}{18}$'dir. Bir zarı kırmızıya boyayın, iki çıktıyı ayırt etmek kolaylaşır.
+Leo iki zarla “bir 1 ve bir 2” gelme olasılığını bulmak istiyor. Bir hücre sayıyor ve $\tfrac{1}{36}$ buluyor. Ama birinci zar 1, ikinci zar 2 gösterebilir ya da tersi olabilir. Bunlar iki ayrı hücredir, bu yüzden olasılık $\tfrac{2}{36} = \tfrac{1}{18}$'dir. Bir zarı kırmızıya boyayın, iki çıktıyı ayırt etmek kolaylaşır.
 :::
 
 ::: check chk:tre-table
-1. İki madenî paranın tablosunu çizin. Bir tura ve bir yazı gelmesinin olasılığını bulun.
-2. @fig:tre-coin-die kullanın. Yazı gelmesinin ve 4'ten büyük bir sayı gelmesinin olasılığını bulun.
+1. İki madenî paranın tablosunu çizin. Bir tura ve bir yazı gelme olasılığını bulun.
+2. @fig:tre-coin-die içindeki tabloyu kullanın. Yazı ve 4'ten büyük bir sayı gelme olasılığını bulun.
 3. İki zarla 10 toplamının olasılığını bulun. Hangi başka toplamın olasılığı aynıdır?
 4. İki çarkın her birinde eşit parçalar üzerinde 1, 2 ve 3 sayıları var. İki sayının eşit olma olasılığını bulun.
 :::

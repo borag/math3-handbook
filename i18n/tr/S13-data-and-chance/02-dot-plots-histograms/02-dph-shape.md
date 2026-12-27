@@ -9,7 +9,7 @@ reviewed_by: ""
 Üç sınıf üç farklı soruyu cevaplıyor ve her sınıf bir nokta grafiği çiziyor. @fig:dph-shapes içindeki üç resim birbirinden farklı görünüyor. (a) resminde noktalar ortada bir tepeye kadar yükseliyor ve yeniden alçalıyor, iki yanda da aynı biçimde. (b) resminde noktaların çoğu solda ve birkaçı sağa doğru uzaklara dağılmış. (c) resminde aralarında boş bir yer bulunan iki nokta grubu var. Her biçim, grup hakkında başka bir hikâye anlatır.
 
 ::: figure fig:dph-shapes {fig=s13-dph-shapes width=1}
-Verinin üç biçimi. (a) Simetrik: sol yarı, sağ yarının ayna görüntüsüdür. (b) Sağa çarpık: büyük değerlerden oluşan uzun bir kuyruk var. (c) 5 ile 6 arasında bir boşluk bulunan iki küme.
+Verinin üç biçimi. (a) Simetrik: sol yarı, sağ yarının ayna görüntüsüdür. (b) Sağa çarpık: büyük değerlerden oluşan uzun bir kuyruk var. (c) 5 ve 6 değerlerinde hiç nokta bulunmayan iki küme.
 :::
 
 ## Biçim için sözcükler
@@ -21,7 +21,7 @@ Veriyi anlatırken önce verinin nerede olduğunu ve nasıl dağıldığını s�
 - Boşluk, noktalar arasında doğrunun boş kalan bir parçasıdır.
 - Verinin kuyruğu, bir uçta sütunların gittikçe alçaldığı kısımdır.
 
-Bunlar gündelik sözcüklerdir ve kesin değildir. İki kişi, iki noktanın bir küme oluşturup oluşturmadığı konusunda aynı fikirde olmayabilir. İki biçimin ise kesin adları vardır.
+Bunlar gündelik sözcüklerdir, tanımlı terimler değildir. İki kişi, iki noktanın bir küme oluşturup oluşturmadığı konusunda aynı fikirde olmayabilir. İki biçimin ise belirli adları vardır.
 
 ::: definition def:dph-symmetric (Simetrik veri ve çarpık veri) {lean="none: the school names for data whose dot plot is its own mirror image about a vertical line, and for data with a long tail on one side"}
 Her $d$ sayısı için $c - d$ değerinin sıklığı $c + d$ değerinin sıklığına eşitse veri $c$ değerine göre **simetrik veri**dir. Nokta grafiğinin bir yanında uzun bir kuyruk varsa, diğer yanında yoksa veri **çarpık veri**dir. Uzun kuyruk büyük değerlerdeyse veri sağa çarpık, küçük değerlerdeyse sola çarpıktır.
@@ -29,7 +29,7 @@ Her $d$ sayısı için $c - d$ değerinin sıklığı $c + d$ değerinin sıklı
 
 \(a) resmindeki veri 5'e göre simetriktir. 4 değerinin sıklığı 4'tür, 6 değerinin de öyle. 3 ve 7 değerlerinin ikisinin de sıklığı 3'tür ve böyle sürer. Nokta grafiğini 5'ten geçen düşey bir doğru boyunca katlarsak her sütun, aynı yükseklikteki bir sütunun üzerine düşer.
 
-“Simetrik” sözcüğü kesindir ama gerçek veri nadiren tam simetriktir. İki yan hemen hemen birbirinin ayna görüntüsü ise “yaklaşık simetrik” deriz. “Çarpık” sözcüğü kesin değildir: gözün gördüğünü söyler.
+“Simetrik” sözcüğünün belirli bir tanımı vardır ama gerçek veri nadiren tam simetriktir. İki yan hemen hemen birbirinin ayna görüntüsü ise “yaklaşık simetrik” deriz. “Çarpık” sözcüğünün belirli bir tanımı yoktur: gözün gördüğünü söyler.
 
 ::: example ex:dph-describe (Bir biçimi anlatmak)
 24 öğrencinin okuduğu kitapları gösteren @fig:dph-dot içindeki veriyi anlatın.
@@ -43,7 +43,7 @@ Adım 3. Kuyruk: sütunlar sağa doğru yavaşça alçalır, 2'deki 7 noktadan 6
 Adım 4. Biçim: veri sağa çarpıktır. Boşluk yoktur. Öğrencilerin çoğu 1-3 kitap okumuş, birkaçı çok daha fazla okumuştur.
 :::
 
-Zamanla ya da parayla ilgili verilerin çoğu sağa çarpıktır. Bekleme süreleri, ev fiyatları ve bir sınıfın okuma dakikaları bu türdendir. Hiçbir şey 0'dan küçük olamaz ama birkaç değer diğerlerinin çok üstünde olabilir. Boylar ve büyük bir sınavın notları çoğunlukla yaklaşık simetriktir.
+Zamanla ya da parayla ilgili birçok veri sağa çarpıktır. Bekleme süreleri, ev fiyatları ve bir sınıfın okuma dakikaları bu türdendir. Hiçbir şey 0'dan küçük olamaz ama birkaç değer diğerlerinin çok üstünde olabilir. Boylar ve büyük bir sınavın notları çoğunlukla yaklaşık simetriktir.
 
 ## Biçim bize ne söyler
 

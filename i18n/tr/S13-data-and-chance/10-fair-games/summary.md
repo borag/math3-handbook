@@ -10,12 +10,12 @@ reviewed_by: ""
 - Adil oyun, her oyuncunun kazanma olasılığının aynı olduğu oyundur. İki oyuncu varsa ve beraberlik yoksa bu, her oyuncunun $\tfrac{1}{2}$ olasılıkla kazanması demektir (@prop:fair-half).
 - Bir oyunun adil olup olmadığına karar vermek için eş olasılıklı çıktıları bir tabloda ya da bir ağaçta sıralayın. Sonuç türleri her zaman eş olasılıklı değildir.
 - Kazancın beklenen değeri $E = p_1 \times w_1 + \ldots + p_k \times w_k$ toplamıdır: her kazanç kendi olasılığıyla çarpılır ve sonuçlar toplanır.
-- $n$ oyunun oyun başına ortalama kazancı, olasılıkların yerine $\tfrac{f_i}{n}$ bağıl sıklıklarının konduğu aynı toplamdır (@prop:fair-mean). Çok sayıda oyunda bu ortalama $E$ değerinin yakınında bir değere oturur.
+- $n$ oyunun oyun başına ortalama kazancı, olasılıkların yerine $\tfrac{f_i}{n}$ göreli sıklıklarının konduğu aynı toplamdır (@prop:fair-mean). Çok sayıda oyunda bu ortalama $E$ değerinin yakınında bir değere oturur.
 - Beklenen değer, tek bir oyunun kazancı değildir. Bir zar oyununda $E = 3.5$'tir, ama hiçbir oyun tek başına 3.5 ödemez.
-- Bir oyunun adil fiyatı, onun beklenen değeridir. Adil fiyatta oyuncunun beklenen kazancı ile beklenen kaybı dengelenir (@prop:fair-balance).
+- Bir oyunun adil fiyatı, onun beklenen değeridir. Adil fiyatta oyuncunun beklenen kârı ile beklenen zararı dengelenir (@prop:fair-balance).
 - İki oyunculu adil olmayan bir oyun, puanlar $q : p$ oranında verilirse adil olur (@prop:fair-points).
-- Madenî paranın belleği yoktur: herhangi bir sonuç listesinden sonra bir sonraki atış $\tfrac{1}{2}$ olasılıkla turadır (@prop:fair-memory).
-- Seri, aynı sonuçlardan oluşan bir bloktur. Gerçek atışlarda her iki komşu ikili için yaklaşık bir değişim görülür ve uzun seriler sık rastlanan bir durumdur.
+- Madenî paranın hafızası yoktur: herhangi bir sonuç listesinden sonra bir sonraki atış $\tfrac{1}{2}$ olasılıkla turadır (@prop:fair-memory).
+- Seri, aynı sonuçlardan oluşan bir bloktur. Gerçek atışlarda komşu ikililerin yaklaşık yarısında değişim görülür ve uzun seriler sık rastlanan bir durumdur.
 
 ## Semboller
 
@@ -23,4 +23,4 @@ reviewed_by: ""
 - $w_1, \ldots, w_k$ ve $p_1, \ldots, p_k$: bir oyunun olası kazançları ve bunların olasılıkları.
 - $f_i$: $n$ oyun içinde $w_i$ kazancının görüldüğü oyunların sayısı.
 - $c$: bir oyunun fiyatı.
-- $G$ ve $L$: oyuncunun $c$ fiyatındaki beklenen kazancı ve beklenen kaybı.
+- $G$ ve $L$: oyuncunun $c$ fiyatındaki beklenen kârı ve beklenen zararı.

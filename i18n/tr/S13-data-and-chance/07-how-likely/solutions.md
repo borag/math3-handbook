@@ -7,15 +7,15 @@ reviewed_by: ""
 ---
 
 ::: answer chk:prb-outcomes
-1. M, A, T, H ve S. Beş kart eşittir, bu yüzden beş çıktı eş olasılıklıdır.
-2. Hayır. 2 toplamı 36 yolun 1'inde, 7 toplamı ise 6'sında olur.
+1. M, E, R, A ve K. Beş kart eşittir, bu yüzden beş çıktı eş olasılıklıdır.
+2. Hayır. 2 toplamı 36 olası durumun 1'inde, 7 toplamı ise 6'sında olur.
 3. Onu 4 eşit parçaya bölün. O zaman bunların 3'ü beyazdır.
 4. 6, hem “büyük” içinde hem de “altı” içinde var, bu yüzden iki kez sayılıyor. Liste 1, 2, 3, 4, 5 ve 6 olmalı ve her sayı bir kez yer almalı.
 :::
 
 ::: answer chk:prb-ratio
 1. 5 ve 6 çıktıları 4'ten büyüktür, bu yüzden olasılık $\tfrac{2}{6} = \tfrac{1}{3}$, yani $\%33\tfrac{1}{3}$'dir.
-2. Torbada 10 sayma pulu var. $P(\text{beyaz}) = \tfrac{5}{10} = \tfrac{1}{2}$ ve $P(\text{siyah}) = \tfrac{1}{10}$.
+2. Torbada 10 pul var. $P(\text{beyaz}) = \tfrac{5}{10} = \tfrac{1}{2}$ ve $P(\text{siyah}) = \tfrac{1}{10}$.
 3. $P(\text{mavi}) = \tfrac{4}{8} = 0.5$.
 4. Leo kızları erkeklere böldü, bu da parçanın parçaya oranıdır. Sınıfta $12 + 18 = 30$ öğrenci var, bu yüzden $P(\text{kız}) = \tfrac{12}{30} = \tfrac{2}{5}$.
 :::
@@ -36,7 +36,7 @@ reviewed_by: ""
 
 ::: solution exr:prb-list
 1. 1, 2, 3, 4 ve 5 çıktıları eş olasılıklıdır, çünkü parçalar eşittir.
-2. Altı kart eş olasılıklı çıktılardır. Harfler eş olasılıklı değildir: C iki kartta bulunur, bu yüzden H'nin iki katı kadar olasıdır.
+2. Altı kart eş olasılıklı çıktılardır. Harfler eş olasılıklı değildir: A iki kartta bulunur, bu yüzden S'nin iki katı kadar olasıdır.
 3. Çıktılar beyaz, siyah, gri, kırmızı ve mavi gibi renklerdir. Eş olasılıklı değildir: bazı araba renkleri diğerlerinden çok daha yaygındır.
 :::
 
@@ -45,7 +45,7 @@ $P(\text{3}) = \tfrac{1}{6}$, $P(\text{tek sayı}) = \tfrac{3}{6} = \tfrac{1}{2}
 :::
 
 ::: solution exr:prb-bag
-Torbada 10 sayma pulu var. $P(\text{kırmızı}) = \tfrac{5}{10} = \tfrac{1}{2} = 0.5 = \%50$, $P(\text{yeşil}) = \tfrac{3}{10} = 0.3 = \%30$ ve $P(\text{sarı}) = \tfrac{2}{10} = \tfrac{1}{5} = 0.2 = \%20$.
+Torbada 10 pul var. $P(\text{kırmızı}) = \tfrac{5}{10} = \tfrac{1}{2} = 0.5 = \%50$, $P(\text{yeşil}) = \tfrac{3}{10} = 0.3 = \%30$ ve $P(\text{sarı}) = \tfrac{2}{10} = \tfrac{1}{5} = 0.2 = \%20$.
 :::
 
 ::: solution exr:prb-cards
@@ -57,7 +57,7 @@ $P(\text{mavi}) = \tfrac{4}{8} = \tfrac{1}{2}$, $P(\text{beyaz}) = \tfrac{3}{8}$
 :::
 
 ::: solution exr:prb-not1
-1. $P(\text{değil } A) = 1 - 0.35 = 0.65$.
+1. $P(A \text{ değil}) = 1 - 0.35 = 0.65$.
 2. $P(B) = 1 - \tfrac{3}{8} = \tfrac{5}{8}$.
 3. $\%100 - \%70 = \%30$.
 :::
@@ -71,7 +71,7 @@ Ondalık gösterimle: $\tfrac{7}{20} = 0.35$, $\tfrac{9}{25} = 0.36$ ve $\tfrac{
 :::
 
 ::: solution exr:prb-word
-Harfler P, R, O, B, A, B, I, L, I, T ve Y'dir. B 2 kartta bulunur, bu yüzden $P(\text{B}) = \tfrac{2}{11}$. Ünlüler O, A, I ve I'dır ve 4 kartta bulunur, bu yüzden $P(\text{ünlü}) = \tfrac{4}{11}$ ve $P(\text{ünlü değil}) = 1 - \tfrac{4}{11} = \tfrac{7}{11}$.
+Harfler O, L, A, S, I, L, I ve K'dir. L 2 kartta bulunur, bu yüzden $P(\text{L}) = \tfrac{2}{8} = \tfrac{1}{4}$. Ünlüler O, A, I ve I'dır ve 4 kartta bulunur, bu yüzden $P(\text{ünlü}) = \tfrac{4}{8} = \tfrac{1}{2}$ ve $P(\text{ünlü değil}) = 1 - \tfrac{1}{2} = \tfrac{1}{2}$.
 :::
 
 ::: solution exr:prb-sums
@@ -83,7 +83,7 @@ Tabloda 0 farkı 6 kez, 1 farkı 10 kez, 2 farkı 8 kez, 3 farkı 6 kez, 4 fark�
 :::
 
 ::: solution exr:prb-add-red
-1. 2 kırmızı sayma pulu ekleyin. O zaman torbada 10 pulun 5'i kırmızıdır ve $\tfrac{5}{10} = \tfrac{1}{2}$ olur.
+1. 2 kırmızı pul ekleyin. O zaman torbada 10 pulun 5'i kırmızıdır ve $\tfrac{5}{10} = \tfrac{1}{2}$ olur.
 2. $x$ tane daha kırmızı pulla $P(\text{kırmızı}) = \dfrac{3 + x}{8 + x}$ olur. $4 \times (3 + x) = 3 \times (8 + x)$ olmalıdır, bu yüzden $12 + 4x = 24 + 3x$ ve $x = 12$. Kontrol edin: 20 pulun 15'i kırmızı olunca $\tfrac{15}{20} = \tfrac{3}{4}$ bulunur.
 :::
 
@@ -100,11 +100,11 @@ $30 - 14 - 9 = 7$ öğrenci arabayla gelir, bu yüzden $P(\text{araba}) = \tfrac
 :::
 
 ::: solution exr:prb-or-not
-@prop:prb-or uyarınca $P(A \text{ veya } B) = 0.3 + 0.45 = 0.75$. “Ne A ne B” olayı “değil (A veya B)” olayıdır, bu yüzden @thm:prb-not uyarınca olasılığı $1 - 0.75 = 0.25$'tir.
+@prop:prb-or uyarınca $P(A \text{ veya } B) = 0.3 + 0.45 = 0.75$. “Ne A ne B” olayı “(A veya B) değil” olayıdır, bu yüzden @thm:prb-not uyarınca olasılığı $1 - 0.75 = 0.25$'tir.
 :::
 
 ::: solution exr:prb-design
-Parçalar $360^\circ$'nin $\tfrac{1}{2}$'i, $\tfrac{1}{3}$'i ve $\tfrac{1}{6}$'idir: kırmızı $180^\circ$, mavi $120^\circ$ ve yeşil $60^\circ$. Torba için kesirleri en küçük ortak payda 6 ile yazın: $\tfrac{3}{6}$, $\tfrac{2}{6}$ ve $\tfrac{1}{6}$. En küçük torbada 3 kırmızı, 2 mavi ve 1 yeşil sayma pulu vardır.
+Parçalar $360^\circ$'nin $\tfrac{1}{2}$'i, $\tfrac{1}{3}$'i ve $\tfrac{1}{6}$'idir: kırmızı $180^\circ$, mavi $120^\circ$ ve yeşil $60^\circ$. Torba için kesirleri en küçük ortak payda 6 ile yazın: $\tfrac{3}{6}$, $\tfrac{2}{6}$ ve $\tfrac{1}{6}$. En küçük torbada 3 kırmızı, 2 mavi ve 1 yeşil pul vardır.
 :::
 
 ::: hint exr:prb-seven

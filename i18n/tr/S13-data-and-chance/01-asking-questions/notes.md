@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Kırım Savaşı'nda Florence Nightingale, bugünkü İstanbul'un yakınındaki Üsküdar'da bulunan ordu hastanesine gitti. 4 Kasım 1854'te 38 hemşireyle birlikte geldi [@oconnor2003ng]. Askerlerin nasıl öldüğüne dair veri topladı. Ocak 1855'te 2761 asker bulaşıcı hastalıklardan, 83 asker yaralanmalardan ve 324 asker başka nedenlerden öldü [@oconnor2003ng]. Demek ki hastalık, yaralanmalardan çok daha fazla askeri öldürüyordu. Verileri orduyu hastanelerini temizlemeye ikna etti. Nightingale, yetkili kişilerin hikâyeyi bir bakışta görebilmesi için sayılarını, insanların “coxcomb” dediği yeni türde bir diyagrama çizdi. 1858'de İstatistik Derneği'ne üye seçilen ilk kadın oldu ve 1874'te Amerikan İstatistik Derneği'nin onursal üyesi oldu [@oconnor2003ng].
+Kırım Savaşı'nda Florence Nightingale, bugün İstanbul'un bir ilçesi olan Üsküdar'daki ordu hastanesine gitti. 4 Kasım 1854'te 38 hemşireyle birlikte geldi [@oconnor2003ng]. Askerlerin nasıl öldüğüne dair veri topladı. Ocak 1855'te 2761 asker bulaşıcı hastalıklardan, 83 asker yaralanmalardan ve 324 asker başka nedenlerden öldü [@oconnor2003ng]. Demek ki hastalık, yaralanmalardan çok daha fazla askeri öldürüyordu. Verileri orduyu hastanelerini temizlemeye ikna etti. Nightingale, yetkili kişilerin hikâyeyi bir bakışta görebilmesi için sayılarını, insanların “coxcomb” dediği yeni türde bir diyagrama çizdi. 1858'de İstatistik Derneği'ne üye seçilen ilk kadın oldu ve 1874'te Amerikan İstatistik Derneği'nin onursal üyesi oldu [@oconnor2003ng].
 
 ::: note {for=history}
 Biliyor musunuz? O ocak ayında ölen 3168 askerin 2761'i hastalıktan öldü. Bu, ölümlerin yaklaşık $\%87$'sidir. Nightingale bir istatistiksel soru sordu: “Askerler neden ölüyor?” Cevap, hastanelerin işleyişini değiştirdi.

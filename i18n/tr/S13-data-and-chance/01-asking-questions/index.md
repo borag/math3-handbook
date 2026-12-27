@@ -15,7 +15,7 @@ Mai'nin sınıfındaki 30 öğrencinin okula geliş biçimi: 12 yürüyor, 8 oto
 Ama Mai'nin verisi tek bir sınıf hakkındaki bir soruyu cevaplıyor, müdür ise bütün okulu sordu. Mai'nin sorusu açık mıydı? Her öğrenci tek bir cevap verdi mi? Onun sınıfı diğer sınıflara benziyor mu? Bu bölümde verinin cevaplayabileceği bir soru sormayı, veriyi dikkatle toplamayı ve bir tabloda saymayı öğreneceksiniz.
 
 ::: note {for=teachers}
-Bu bölüm her veri incelemesinin ilk adımını kurar: cevaplarında değişim bekleyen bir soru. İlk kısım istatistiksel soruyu tanımlar ve onu tek cevaplı bir sorudan ayırır. İkinci kısım veriyi nitel ve nicel veri olarak sınıflandırır ve bir sayının bir kategoriyi adlandırabileceği konusunda uyarır. Üçüncü kısım veriyi çetele tablosu ve sıklık tablosuyla sayar, sıklıkların toplamının veri değerlerinin sayısına eşit olduğunu ispatlar ve sıklıkları kesirlere ve yüzdelere çevirir. Dördüncü kısım bir anketi dört adımda planlar ve birbiriyle örtüşmeyen, hiçbir şeyi dışarıda bırakmayan cevap seçenekleri yazar. Sık görülen hatalar tek cevaplı bir soru, kategorilerin aritmetik ortalaması, örtüşen seçenekler ve farklı büyüklükteki grupların sayılarının karşılaştırılmasıdır.
+Bu bölüm her veri incelemesinin ilk adımını kurar: cevaplarında değişkenlik beklenen bir soru. İlk kısım istatistiksel soruyu tanımlar ve onu tek cevaplı bir sorudan ayırır. İkinci kısım veriyi kategorik ve nicel veri olarak sınıflandırır ve bir sayının bir kategoriyi adlandırabileceği konusunda uyarır. Üçüncü kısım veriyi çetele tablosu ve sıklık tablosuyla sayar, sıklıkların toplamının veri değerlerinin sayısına eşit olduğunu ispatlar ve sıklıkları kesirlere ve yüzdelere çevirir. Dördüncü kısım bir anketi dört adımda planlar ve birbiriyle çakışmayan, hiçbir şeyi dışarıda bırakmayan cevap seçenekleri yazar. Sık görülen hatalar tek cevaplı bir soru, kategorilerin aritmetik ortalaması, çakışan seçenekler ve farklı büyüklükteki grupların sayılarının karşılaştırılmasıdır.
 :::
 
 ## Hedefler
@@ -23,7 +23,7 @@ Bu bölüm her veri incelemesinin ilk adımını kurar: cevaplarında değişim 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - istatistiksel bir soruyu tek cevaplı bir sorudan ayırmak;
-- nitel veriyi nicel veriden ayırmak;
+- kategorik veriyi nicel veriden ayırmak;
 - veriyi çetele tablosu ve sıklık tablosuyla saymak ve toplamı kontrol etmek;
 - her sıklığı bütünün bir kesri ve yüzdesi olarak yazmak;
 - açık cevap seçenekleriyle bir anket planlamak ve farklı büyüklükteki grupları yüzdelerle karşılaştırmak.

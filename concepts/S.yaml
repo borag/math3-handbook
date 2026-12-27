@@ -4343,7 +4343,9 @@
   term:
     en: categorical data
     vi: dữ liệu định tính
-    tr: nitel veri
+    tr: kategorik veri
+  aliases:
+    tr: [nitel veri]
   home: S13/01-asking-questions/02-ask-kinds
   prerequisites: [statistical-question]
 
@@ -4686,7 +4688,7 @@
   term:
     en: relative frequency
     vi: tần số tương đối
-    tr: bağıl sıklık
+    tr: göreli sıklık
   forms:
     en: [relative frequencies]
   home: S13/08-experiments/01-frq-relative
@@ -4696,10 +4698,10 @@
   term:
     en: relative frequency graph
     vi: đồ thị tần số tương đối
-    tr: bağıl sıklık grafiği
+    tr: göreli sıklık grafiği
   forms:
     en: [relative frequency graphs]
-    tr: [bağıl sıklık grafikleri]
+    tr: [göreli sıklık grafikleri]
   home: S13/08-experiments/02-frq-settle
   prerequisites: [relative-frequency]
 

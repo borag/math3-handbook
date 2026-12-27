@@ -7,13 +7,13 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:dst-kinds {level=1}
-Her değişken nitel mi, bir sayım mı, yoksa bir ölçüm mü?
+Her değişken kategorik mi, bir sayım mı, yoksa bir ölçüm mü?
 
 (a) Bir hastanın kan grubu. (b) Bir öğrencinin kardeş sayısı. (c) Bir koşucunun 100 m süresi. (d) Bir evin posta kodu.
 :::
 
 ::: exercise exr:dst-rel-freq {level=1}
-Bir sınıftaki 25 öğrenci A, B, C, D ve E notlarını sırasıyla 4, 9, 8, 3 ve 1 sıklıkla alıyor. Bağıl sıklıkları bulun ve toplamlarının 1 olduğunu kontrol edin.
+Bir sınıftaki 25 öğrenci A, B, C, D ve E notlarını sırasıyla 4, 9, 8, 3 ve 1 sıklıkla alıyor. Göreli sıklıkları bulun ve toplamlarının 1 olduğunu kontrol edin.
 :::
 
 ::: exercise exr:dst-density-height {level=1}

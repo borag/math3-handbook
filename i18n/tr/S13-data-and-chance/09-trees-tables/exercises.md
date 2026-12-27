@@ -15,11 +15,11 @@ Mai bir madenî para atıyor ve 1'den 4'e kadar numaralanmış dört eşit parç
 :::
 
 ::: exercise exr:tre-dice-same {level=1}
-İki zar atılıyor. İkisinin aynı sayıyı göstermesi olasılığını ve toplamın 10 olması olasılığını bulun.
+İki zar atılıyor. İkisinin aynı sayıyı gösterme olasılığını ve toplamın 10 olma olasılığını bulun.
 :::
 
 ::: exercise exr:tre-children {level=1}
-Bir ailenin iki çocuğu var ve her çocuk eşit olasılıkla kız ya da erkek. Bir ağaç şeması çizin. İki erkek çocuk olması olasılığını ve en az bir kız çocuk olması olasılığını bulun.
+Bir ailenin iki çocuğu var ve her çocuk eşit olasılıkla kız ya da erkek. Bir ağaç şeması çizin. İki erkek çocuk olma olasılığını ve en az bir kız çocuk olma olasılığını bulun.
 :::
 
 ::: exercise exr:tre-lunch {level=1}
@@ -43,7 +43,7 @@ Bir madenî para atılıyor ve bir zar atılıyor. Önce tura, sonra 6 gelme ola
 :::
 
 ::: exercise exr:tre-bag-without {level=2}
-Bir torbada 3 kırmızı ve 2 mavi pul var. Geri koymadan iki pul çekiliyor. Kaç çıktı vardır? İkisinin kırmızı olması, ikisinin mavi olması ve her renkten birer tane olması olasılıklarını bulun.
+Bir torbada 3 kırmızı ve 2 mavi pul var. Geri koymadan iki pul çekiliyor. Kaç çıktı vardır? İkisinin kırmızı, ikisinin mavi ve her renkten birer tane olma olasılıklarını bulun.
 :::
 
 ::: exercise exr:tre-bag-with {level=2}
@@ -51,23 +51,23 @@ Bir torbada 3 kırmızı ve 2 mavi pul var. Geri koymadan iki pul çekiliyor. Ka
 :::
 
 ::: exercise exr:tre-three-children {level=2}
-Bir ailenin üç çocuğu var. Tam olarak iki kız çocuk olması olasılığını ve en az bir erkek çocuk olması olasılığını bulun.
+Bir ailenin üç çocuğu var. Tam iki kız çocuk olma olasılığını ve en az bir erkek çocuk olma olasılığını bulun.
 :::
 
 ::: exercise exr:tre-dice-max {level=2}
-İki zar atılıyor ve Leo iki sayıdan büyük olanı yazıyor (ikisi eşitse o sayıyı yazıyor). Leo'nun 6 yazması olasılığını ve 1, 2 ya da 3 yazması olasılığını bulun.
+İki zar atılıyor ve Leo iki sayıdan büyük olanı yazıyor (ikisi eşitse o sayıyı yazıyor). Leo'nun 6 yazma olasılığını ve 1, 2 ya da 3 yazma olasılığını bulun.
 :::
 
 ::: exercise exr:tre-two-of-three {level=2}
-Leo, @ex:tre-three-goals örneğindeki gibi bir penaltıyı 0.7 olasılıkla gole çeviriyor. Üç penaltıdan tam olarak ikisini gole çevirmesi olasılığını bulun.
+Leo, @ex:tre-three-goals örneğindeki gibi bir penaltıyı 0.7 olasılıkla gole çeviriyor. Üç penaltıdan tam ikisini gole çevirme olasılığını bulun.
 :::
 
 ::: exercise exr:tre-check-dice {level=2}
-Mai iki zarı 180 kez atıyor. 33 atışta toplam 7, 15 atışta toplam 12 geliyor. Adil zarlar için bu iki sayıyı öngörün ve kontrolün neyi gösterdiğini söyleyin.
+Mai iki zarı 180 kez atıyor. 33 atışta toplam 7, 15 atışta toplam 12 geliyor. Hilesiz zarlar için bu iki sayıyı öngörün ve kontrolün neyi gösterdiğini söyleyin.
 :::
 
 ::: exercise exr:tre-plates {level=2}
-Bir plaka, A'dan Z'ye 26 harf arasından iki harfle ve ardından üç rakamla oluşuyor. Kaç plaka vardır?
+Bir plaka, Türk alfabesinin 29 harfi arasından iki harf ve ardından üç rakamdan oluşuyor. Kaç plaka vardır?
 :::
 
 ::: exercise exr:tre-at-least-six {level=2}
@@ -81,8 +81,8 @@ Bir zar dört kez atılıyor. En az bir kez 6 gelme olasılığının $\tfrac{1}
 ::: exercise exr:tre-n-coins {level=3}
 $n$ madenî para atılıyor.
 
-1. $2^n$ eş olasılıklı çıktı olduğunu ispatlayın ve hiç tura gelmemesi olasılığını bulun.
-2. En az bir tura gelmesi olasılığının 0.99'dan büyük olduğu en küçük $n$ değerini bulun.
+1. $2^n$ eş olasılıklı çıktı olduğunu ispatlayın ve hiç tura gelmeme olasılığını bulun.
+2. En az bir tura gelme olasılığının 0.99'dan büyük olduğu en küçük $n$ değerini bulun.
 :::
 
 ::: exercise exr:tre-without-less {level=3}

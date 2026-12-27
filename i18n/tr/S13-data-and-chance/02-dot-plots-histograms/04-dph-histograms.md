@@ -27,7 +27,7 @@ Adım 3. Kaç öğrencinin 152 cm'den kısa olduğunu söyleyemeyiz. 152 değeri
 :::
 
 ::: example ex:dph-not-histogram (Örnek olmayan bir durum: kategoriler için sütun grafiği)
-Bölüm 1'deki sütun grafiği, öğrencilerin okula nasıl geldiğini gösterir: yürüyerek, otobüsle, bisikletle ve arabayla. Sütunları birbirinden ayrı durur ve onları istediğimiz sıraya koyabiliriz. Bu bir histogram değildir. Veri nitel veridir, bu yüzden sayı doğrusu da aralık da yoktur. Histogram yalnızca nicel veri içindir.
+Bölüm 1'deki sütun grafiği, öğrencilerin okula nasıl geldiğini gösterir: yürüyerek, otobüsle, bisikletle ve arabayla. Sütunları birbirinden ayrı durur ve onları istediğimiz sıraya koyabiliriz. Bu bir histogram değildir. Veri kategorik veridir, bu yüzden sayı doğrusu da aralık da yoktur. Histogram yalnızca nicel veri içindir.
 :::
 
 ## Sütunların alanları
@@ -42,7 +42,7 @@ Hepsinin genişliği $w$ olan $K$ aralıklı ve sıklıkları $f_1, f_2, \ldots,
 $i$ numaralı sütun, genişliği $w$ ve yüksekliği $f_i$ olan bir dikdörtgendir, bu yüzden alanı $w \times f_i$ olur. İki sütun için $\dfrac{w \times f_i}{w \times f_j} = \dfrac{f_i}{f_j}$ olur, çünkü ortak çarpan $w$ sadeleşir. Toplam alan $w \times f_1 + w \times f_2 + \cdots + w \times f_K = w \times (f_1 + f_2 + \cdots + f_K)$ olur. Kısım 3'e göre her değer tam olarak bir aralığa düşer, bu yüzden sıklıkların toplamı $n$ olur. Toplam alan $w \times n$ olur.
 :::
 
-Demek ki verinin bazı aralıklardaki oranı, toplam alanın o aralıklar üzerindeki oranıdır. @fig:dph-opening içinde 145 ile 155 cm arasındaki sütunlar alanın $\dfrac{7 + 8}{30} = \dfrac{1}{2}$'ini kaplar, yani sınıfın yarısı bu aralıktadır.
+Demek ki bazı aralıklardaki verilerin bütün verilere oranı, bu aralıkların alanının toplam alana oranına eşittir. @fig:dph-opening içinde 145 ile 155 cm arasındaki sütunlar alanın $\dfrac{7 + 8}{30} = \dfrac{1}{2}$'ini kaplar, yani sınıfın yarısı bu aralıktadır.
 
 ## Genişliği seçmek
 
@@ -52,20 +52,20 @@ Genişlik resmi değiştirir. @fig:dph-widths aynı 30 boyu üç kez çiziyor.
 Aynı 30 boy, üç farklı genişlikle. (a) 2 cm: sütunlar inip çıkar ve biçim zor görülür. (b) 5 cm: biçim görünür, tek bir tepe vardır. (c) 20 cm: 2, 22 ve 6 değerli üç sütun vardır ve biçim kaybolur.
 :::
 
-2 cm ile sütunların çoğunda 0, 1, 2 ya da 3 öğrenci olur ve verinin küçük rastlantıları resmi belirler. 20 cm ile öğrencilerin neredeyse hepsi tek sütuna düşer ve çok az şey öğreniriz. 5 cm genişliği ikisinin arasında durur. En iyi genişliği veren bir kural yoktur. İki ya da üç genişlik deneyin ve biçimi en iyi gösteren genişliği tutun.
+2 cm ile sütunların çoğunda 0, 1, 2 ya da 3 öğrenci olur ve verinin küçük rastlantıları resmi belirler. 20 cm ile öğrencilerin neredeyse hepsi tek sütuna düşer ve çok az şey öğreniriz. 5 cm genişliği ikisinin arasında durur. En iyi genişliği veren bir kural yoktur. İki ya da üç genişlik deneyin ve biçimi en iyi gösteren genişliği seçin.
 
 ## Genişliği eşit olmayan aralıklar
 
 Bazen aralıkların genişlikleri farklıdır. Bir müze, bir sabah gelen 40 ziyaretçisini yaşa göre sayıyor. 0'dan 10'un altına kadar 8, 10'dan 20'nin altına kadar 10 ziyaretçi var. 20'den 30'un altına kadar 7, 30'dan 60'ın altına kadar 15 ziyaretçi var. @fig:dph-unequal (a) içinde her sütunun yüksekliği kendi sıklığıdır. 30 ile 60 arasındaki geniş sütun, diğerlerinden çok daha büyük görünür. Oysa o sütun 30 yılı kapsar, yani diğerlerinin üç katı genişliktedir.
 
 ::: figure fig:dph-unequal {fig=s13-dph-unequal width=1}
-40 müze ziyaretçisinin yaşları. (a) Yanlış: yükseklik sıklıktır ve geniş sütun gereğinden çok büyük görünür. (b) Doğru: yükseklik her yaş yılı için sıklıktır, bu yüzden her sütunun alanı kendi sıklığıdır.
+40 müze ziyaretçisinin yaşları. (a) Yanlış: yükseklik sıklıktır ve geniş sütun gereğinden çok büyük görünür. (b) Doğru: yükseklik bir yaşa düşen sıklıktır, bu yüzden her sütunun alanı kendi sıklığıdır.
 :::
 
-@prop:dph-area ile gösterildiği gibi göz alanları karşılaştırır. Bu yüzden her sütunun alanını kendi sıklığına eşit yaparız: yükseklik, sıklığın genişliğe bölünmesiyle bulunur. Bu yükseklik bir [[rate|birimli oran]]dır: her yaş yılı için ziyaretçi sayısı. Dört aralık için bu değerler $\dfrac{8}{10} = 0.8$, $\dfrac{10}{10} = 1$, $\dfrac{7}{10} = 0.7$ ve $\dfrac{15}{30} = 0.5$ olur. @fig:dph-unequal (b) içinde son sütun en alçaktır. Her yaş yılı için, müzeye gelen 30 ile 60 yaş arasındaki ziyaretçiler diğer gruplardakinden azdı.
+@prop:dph-area ile gösterildiği gibi göz alanları karşılaştırır. Bu yüzden her sütunun alanını kendi sıklığına eşit yaparız: yükseklik, sıklığın genişliğe bölünmesiyle bulunur. Bu yükseklik bir [[rate|birimli oran]]dır: bir yaşa düşen ziyaretçi sayısı. Dört aralık için bu değerler $\dfrac{8}{10} = 0.8$, $\dfrac{10}{10} = 1$, $\dfrac{7}{10} = 0.7$ ve $\dfrac{15}{30} = 0.5$ olur. @fig:dph-unequal (b) içinde son sütun en alçaktır. 30 ile 60 yaş arasında, bir yaşa düşen ziyaretçi sayısı diğer gruplardakinden azdı.
 
 ::: pitfall pit:dph-unequal (Yüksekliği sıklık olarak çizilen eşit olmayan genişlikler)
-Genişlikler eşit değilse ve yükseklikler sıklıksa, geniş sütunlar gereğinden büyük görünür. Her sıklığı kendi aralığının genişliğine bölün ve bunu yükseklik olarak kullanın. O zaman her alan bir sıklık olur ve resim adil olur. Genişlikler eşitken bütün yükseklikler aynı sayıya bölünür ve biçim değişmez.
+Genişlikler eşit değilse ve yükseklikler sıklıksa, geniş sütunlar gereğinden büyük görünür. Her sıklığı kendi aralığının genişliğine bölün ve bunu yükseklik olarak kullanın. O zaman her alan bir sıklık olur ve resim yanıltmaz. Genişlikler eşitken bütün yükseklikler aynı sayıya bölünür ve biçim değişmez.
 :::
 
 ::: check chk:dph-histograms

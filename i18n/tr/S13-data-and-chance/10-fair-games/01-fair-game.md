@@ -8,10 +8,10 @@ reviewed_by: ""
 
 Mai ile Leo iki madenî para atıyor. Paralar aynı yüzü gösterirse Mai bir puan alıyor, farklı yüzleri gösterirse Leo bir puan alıyor. Leo mutlu değil. Üç sonuç görüyor: iki tura, iki yazı ve her birinden bir tane. Bunlardan ikisi Mai'nin işine yarıyor. Oyun Leo için adil mi?
 
-## Kazanmak için eşit şans
+## Eşit kazanma olasılıkları
 
 ::: definition def:fair-game (Adil oyun) {lean="none: the school name for a game in which the players have equal probabilities of winning"}
-Her oyuncunun kazanma olasılığının aynı olduğu oyuna **adil oyun** denir. Adil olmayan bir oyun adil değildir.
+Her oyuncunun kazanma olasılığının aynı olduğu oyuna **adil oyun** denir. Bu olasılıklar eşit değilse oyun adil değildir.
 :::
 
 Bir oyun, kimse kazanmadığında berabere de bitebilir. Tanım yalnızca kazanma olasılıklarını karşılaştırır.
@@ -23,7 +23,7 @@ Bir oyun, kimse kazanmadığında berabere de bitebilir. Tanım yalnızca kazanm
 :::
 
 ::: proof
-Leo tam olarak Mai kazanmadığında kazanır, bu yüzden “Leo kazanır” olayı “Mai kazanır” olayının tümleyen olayıdır. @sec:prb-not gereğince $P(\text{Leo kazanır}) = 1 - P(\text{Mai kazanır})$ olur. Oyun adilse iki olasılık eşittir. Bu olasılığa $p$ deyin. O zaman $p = 1 - p$ olur, yani $2 \times p = 1$ ve $p = \tfrac{1}{2}$ bulunur. Öte yandan Mai $\tfrac{1}{2}$ olasılıkla kazanıyorsa Leo $1 - \tfrac{1}{2} = \tfrac{1}{2}$ olasılıkla kazanır ve oyun adildir.
+Leo ancak ve ancak Mai kazanmazsa kazanır, bu yüzden “Leo kazanır” olayı “Mai kazanır” olayının tümleyen olayıdır. @sec:prb-not gereğince $P(\text{Leo kazanır}) = 1 - P(\text{Mai kazanır})$ olur. Oyun adilse iki olasılık eşittir. Bu olasılığa $p$ deyin. O zaman $p = 1 - p$ olur, yani $2 \times p = 1$ ve $p = \tfrac{1}{2}$ bulunur. Öte yandan Mai $\tfrac{1}{2}$ olasılıkla kazanıyorsa Leo $1 - \tfrac{1}{2} = \tfrac{1}{2}$ olasılıkla kazanır ve oyun adildir.
 :::
 
 ::: example ex:fair-sum (Bir örnek: çift ve tek toplamlar)

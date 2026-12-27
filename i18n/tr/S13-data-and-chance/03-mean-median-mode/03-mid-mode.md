@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Okul dükkânı tişörtleri S, M, L ve XL bedenlerinde satıyor. Geçen ay S bedeninden 12, M bedeninden 31, L bedeninden 20 ve XL bedeninden 7 tane sattı. Dükkân sahibi yeni tişört siparişi vermek için en çok satan bedeni bilmek istiyor. Beden kategorilerden oluştuğu için bir ortalama beden anlamsızdır. Cevap M'dir, yani sıklığı en büyük olan bedendir.
+Okul dükkânı tişörtleri S, M, L ve XL bedenlerinde satıyor. Geçen ay S bedeninden 12, M bedeninden 31, L bedeninden 20 ve XL bedeninden 7 tane sattı. Dükkân sahibi yeni tişört siparişi vermek için en çok satan bedeni bilmek istiyor. Bedenler kategori olduğu için ortalama bedenin bir anlamı yoktur. Cevap M'dir, yani sıklığı en büyük olan bedendir.
 
 ## En sık görülen değer
 
@@ -14,7 +14,7 @@ Okul dükkânı tişörtleri S, M, L ve XL bedenlerinde satıyor. Geçen ay S be
 Bir veri kümesinin **tepe değer**i, sıklığı en büyük olan değerdir. İki ya da daha fazla değer en büyük sıklığı paylaşıyorsa verinin birden fazla tepe değeri olabilir. Aritmetik ortalama, ortanca ve tepe değerin her birine **merkezî eğilim ölçüsü** denir: verinin ortasının nerede olduğunu söyleyen tek bir sayı.
 :::
 
-Tepe değer hem nitel veriler hem de nicel veriler için kullanılabilir. Aritmetik ortalama ve ortanca ise yalnızca nicel veriler için kullanılabilir, çünkü değerleri toplar ya da sıralar. @fig:mid-table içindeki gollerde tepe değer 6 maçla 1 goldür. Bölümün başındaki harçlıklarda tepe değer 10'dur.
+Tepe değer hem kategorik veriler hem de nicel veriler için kullanılabilir. Aritmetik ortalama ve ortanca ise yalnızca nicel veriler için kullanılabilir, çünkü değerleri toplar ya da sıralar. @fig:mid-table içindeki gollerde tepe değer 6 maçla 1 goldür. Bölümün başındaki harçlıklarda tepe değer 10'dur.
 
 ::: example ex:mid-two-modes (İki tepe değer)
 9 öğrencinin ayakkabı numaraları 35, 36, 36, 37, 38, 38, 39, 40, 41'dir. 36 ve 38 değerlerinin ikisinin de sıklığı 2'dir ve hiçbir değerin sıklığı bundan büyük değildir. Bu yüzden verinin iki tepe değeri vardır: 36 ve 38.
@@ -40,7 +40,7 @@ Veri değerlerinin her birine aynı $k$ sayısı eklendiğinde aritmetik ortalam
 Veri $x_1, x_2, \ldots, x_n$ olsun. Yeni toplam $(x_1 + k) + (x_2 + k) + \cdots + (x_n + k) = (x_1 + x_2 + \cdots + x_n) + n \times k$ olur. $n$'ye bölelim: yeni aritmetik ortalama, eski aritmetik ortalamaya $k$ eklenmiş hâlidir. $k$ eklemek değerlerin sırasını değiştirmez, çünkü $x_i \leq x_j$ olması ile $x_i + k \leq x_j + k$ olması aynı şeydir. Bu yüzden ortadaki sıralarda bulunan değerler, eski değerlere $k$ eklenmiş hâlidir. Ortanca da böyledir, iki değerin aritmetik ortalaması olduğunda da. Son olarak, $x + k$ değeri yeni veride, $x$ değerinin eski veride görüldüğü kadar sık görülür. Bu yüzden sıklığı en büyük olan değerler de $k$ kadar kayar.
 :::
 
-Aynı türden bir ispat, her değeri pozitif bir $k$ sayısıyla çarpmanın aritmetik ortalamayı, ortancayı ve her tepe değeri $k$ ile çarptığını gösterir. Örneğin hepsi $\%10$ artan madenî para cinsinden fiyatlar 1.1 ile çarpılır, onların aritmetik ortalaması ve ortancası da öyle.
+Aynı türden bir ispat, her değeri pozitif bir $k$ sayısıyla çarpmanın aritmetik ortalamayı, ortancayı ve her tepe değeri $k$ ile çarptığını gösterir. Örneğin lira cinsinden bütün fiyatlar $\%10$ artarsa hepsi 1.1 ile çarpılır. Aritmetik ortalama ve ortanca da 1.1 ile çarpılır.
 
 ::: example ex:mid-bonus (Kuralı kullanmak)
 Bir sınavın notlarının aritmetik ortalaması 61, ortancası 58 ve tepe değeri 55'tir. Her öğrenci 3 puan ek alıyor. Veriye bakmadan yeni merkezî eğilim ölçülerini bulun.

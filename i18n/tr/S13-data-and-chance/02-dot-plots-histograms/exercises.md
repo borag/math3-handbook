@@ -37,7 +37,7 @@ Grup aralıkları 10 genişliğindedir ve 0'dan başlar: 0'dan 10'un altına kad
 :::
 
 ::: exercise exr:dph-sym {level=1}
-Bu verilerden hangileri simetrik veridir? Simetrik olanlar için hangi değere göre simetrik olduğunu söyleyin.
+Bu verilerden hangileri simetriktir? Simetrik olanlar için hangi değere göre simetrik olduğunu söyleyin.
 
 1. 1, 2, 2, 3, 3, 3, 4, 4, 5
 2. 2, 4, 4, 6, 6, 6, 8
@@ -74,11 +74,11 @@ Veriler 5, 10, 12, 20, 20, 25, 30'dur. Sam, 0'dan 10'a, 10'dan 20'ye ve 20'den 3
 :::
 
 ::: exercise exr:dph-travel {level=2}
-Bir histogram, 40 öğrencinin okula gitmek için gereken dakikaları gösteriyor. Aralıkların genişliği 5'tir, 0'dan 30'a kadardır ve sıklıklar 6, 11, 9, 7, 4 ve 3'tür.
+Bir histogram, 40 öğrencinin okula kaç dakikada gittiğini gösteriyor. Aralıkların genişliği 5'tir, 0'dan 30'a kadardır ve sıklıklar 6, 11, 9, 7, 4 ve 3'tür.
 
-1. Kaç öğrenci 10 dakikadan az zamana ihtiyaç duyuyor?
-2. Öğrencilerin yüzde kaçı en az 20 dakikaya ihtiyaç duyuyor?
-3. Kaç öğrencinin 12 dakikadan az zamana ihtiyaç duyduğunu söyleyebilir misiniz? Neden?
+1. Kaç öğrenci okula 10 dakikadan kısa sürede gidiyor?
+2. Öğrencilerin yüzde kaçının yolu en az 20 dakika sürüyor?
+3. Kaç öğrencinin yolunun 12 dakikadan kısa sürdüğünü söyleyebilir misiniz? Neden?
 :::
 
 ::: exercise exr:dph-area {level=2}
@@ -97,7 +97,7 @@ Bir göletteki 50 balığın santimetre cinsinden uzunlukları dört aralıkta g
 
 1. Her sütunun alanı sıklığı olacak şekilde her sütunun yüksekliğini bulun.
 2. Balıklar, uzunluğun her santimetresi için en çok hangi aralıkta yığılmıştır?
-3. Sütunları, yükseklik olarak sıklıkları alarak çizin. Son iki sütunun alanlarını karşılaştırın. Bu resim neden adil değildir?
+3. Sütunları, yükseklik olarak sıklıkları alarak çizin. Son iki sütunun alanlarını karşılaştırın. Bu resim neden yanıltıcıdır?
 :::
 
 ::: exercise exr:dph-back {level=2}
@@ -105,11 +105,11 @@ Genişlikleri eşit olmayan bir histogramda her sütunun alanı sıklığıdır.
 :::
 
 ::: exercise exr:dph-two-classes {level=2}
-30'ar öğrencilik iki sınıf boylarını ölçüyor. İkisi de 140'tan 170'e kadar 5 cm'lik aralıklar kullanıyor. Sıklıklar A sınıfı için 1, 4, 8, 9, 5, 3 ve B sınıfı için 0, 2, 5, 9, 8, 6'dır.
+Otuzar öğrencilik iki sınıf boylarını ölçüyor. İkisi de 140'tan 170'e kadar 5 cm'lik aralıklar kullanıyor. Sıklıklar A sınıfı için 1, 4, 8, 9, 5, 3 ve B sınıfı için 0, 2, 5, 9, 8, 6'dır.
 
 1. İki histogramı aynı ölçekte, biri diğerinin üstünde olacak şekilde çizin.
 2. Her sınıftan kaç öğrencinin boyu en az 155 cm'dir?
-3. Genel olarak hangi sınıf daha uzundur? Resimlerden yararlanarak açıklayın.
+3. Genel olarak hangi sınıfın öğrencileri daha uzundur? Resimlerden yararlanarak açıklayın.
 :::
 
 ::: exercise exr:dph-width-one {level=3}

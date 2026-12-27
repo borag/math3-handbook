@@ -22,9 +22,9 @@ reviewed_by: ""
 
 ::: answer chk:fair-price
 1. $\tfrac{1}{4} \times 10 = 2.5$.
-2. Adil fiyat 3.5'tir ve bu, 2 olan fiyattan fazladır. Oyuncular oyun başına yaklaşık $3.5 - 2 = 1.5$ kazanır.
+2. Adil fiyat 3.5'tir ve bu, 2 olan fiyattan fazladır. Oyuncular oyun başına yaklaşık $3.5 - 2 = 1.5$ kâr eder.
 3. $q : p = \tfrac{1}{3} : \tfrac{2}{3}$ olur, bu da $1 : 2$'ye denktir, bu yüzden Leo 2 puan almalıdır.
-4. Oyuncular oyun başına yaklaşık $3 - 2 = 1$ kaybeder, bu yüzden sınıf yaklaşık $400 \times 1 = 400$ kazanır.
+4. Oyuncular oyun başına yaklaşık $3 - 2 = 1$ zarar eder, bu yüzden sınıfa yaklaşık $400 \times 1 = 400$ kalır.
 :::
 
 ::: answer chk:fair-memory
@@ -55,7 +55,7 @@ Kazançların toplamı $10 \times 6 + 12 \times 2 + 18 \times 0 = 84$'tür, bu y
 :::
 
 ::: solution exr:fair-price-die
-Adil fiyat $E = 3.5$'tir ve 4 olan fiyat bundan fazladır. Bu yüzden oyun adil değildir. Tezgâh uzun vadede oyun başına yaklaşık $4 - 3.5 = 0.5$ kazanır.
+Adil fiyat $E = 3.5$'tir ve 4 olan fiyat bundan fazladır. Bu yüzden oyun adil değildir. Tezgâh uzun vadede oyun başına yaklaşık $4 - 3.5 = 0.5$ kâr eder.
 :::
 
 ::: solution exr:fair-next-toss
@@ -75,7 +75,7 @@ Hiç 6 gelmemesi $5 \times 5 = 25$ ikilide olur, bu yüzden en az bir 6 gelmesi 
 :::
 
 ::: solution exr:fair-raffle-two
-$E = \tfrac{1}{200} \times 100 + \tfrac{10}{200} \times 5 = 0.5 + 0.25 = 0.75$, bu yüzden adil fiyat 0.75'tir. 200 bilet $200 \times 1.5 = 300$ getirir, ödüller $100 + 50 = 150$ tutar ve çekiliş 150 kazanır.
+$E = \tfrac{1}{200} \times 100 + \tfrac{10}{200} \times 5 = 0.5 + 0.25 = 0.75$, bu yüzden adil fiyat 0.75'tir. 200 bilet $200 \times 1.5 = 300$ getirir, ödüller $100 + 50 = 150$ tutar ve çekilişten okula 150 kalır.
 :::
 
 ::: solution exr:fair-find-win
@@ -95,11 +95,11 @@ Seriler TT, YYY, T, Y, TTTT ve Y'dir ve uzunlukları 2, 3, 1, 1, 4 ve 1'dir. Lis
 :::
 
 ::: solution exr:fair-hot-coin
-@prop:fair-memory uyarınca adil bir para, beş turadan sonra da diğer her listeden sonra olduğu gibi $\tfrac{1}{2}$ olasılıkla tura verir. Paranın hafızası yoktur, bu yüzden “sıcak” olamaz. Paranın kendisinin adil olup olmadığı ise başka bir sorudur. Mai parayı çok kez atıp turaların bağıl sıklığını $\tfrac{1}{2}$ ile karşılaştırabilir.
+@prop:fair-memory uyarınca hilesiz bir para, beş turadan sonra da diğer her listeden sonra olduğu gibi $\tfrac{1}{2}$ olasılıkla tura verir. Paranın hafızası yoktur, bu yüzden “sıcak” olamaz. Paranın kendisinin hilesiz olup olmadığı ise başka bir sorudur. Mai parayı çok kez atıp turaların göreli sıklığını $\tfrac{1}{2}$ ile karşılaştırabilir.
 :::
 
 ::: solution exr:fair-bag-game
-Pulları $\text{R}_1$, $\text{R}_2$ ve B diye adlandırın. Geri koymadan $3 \times 2 = 6$ yol vardır ve bunların 2'sinde iki pul da kırmızıdır: $\text{R}_1\text{R}_2$ ve $\text{R}_2\text{R}_1$. İki mavi pul gelemez. Bu yüzden Mai $\tfrac{2}{6} = \tfrac{1}{3}$ ile, Leo $\tfrac{2}{3}$ ile kazanır ve oyun adil değildir. $q : p$ oranı $2 : 1$'dir, bu yüzden Mai kazanınca 2 puan, Leo 1 puan alır.
+Pulları $\text{K}_1$, $\text{K}_2$ ve M diye adlandırın. Geri koymadan $3 \times 2 = 6$ yol vardır ve bunların 2'sinde iki pul da kırmızıdır: $\text{K}_1\text{K}_2$ ve $\text{K}_2\text{K}_1$. İki mavi pul gelemez. Bu yüzden Mai $\tfrac{2}{6} = \tfrac{1}{3}$ ile, Leo $\tfrac{2}{3}$ ile kazanır ve oyun adil değildir. $q : p$ oranı $2 : 1$'dir, bu yüzden Mai kazanınca 2 puan, Leo 1 puan alır.
 :::
 
 ::: hint exr:fair-spinner-n

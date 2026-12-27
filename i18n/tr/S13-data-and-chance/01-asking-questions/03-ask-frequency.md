@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kim, sınıfındaki 25 öğrenciye şunu soruyor: “En sevdiğiniz meyve hangisi: elma, muz, mango ya da portakal?” Cevapları aldığı sırayla yazıyor: mango, elma, mango, muz, portakal, elma ve böyle devam ediyor. 25 sözcükten oluşan bir listeyi okumak zordur. Sınıfın neyi sevdiğini görmek için Kim, her meyvenin kaç kez söylendiğini saymalıdır. S2'deki gibi bir çetele tablosu yapıyor: her cevap için bir çizgi çiziyor ve çizgileri beşerli gruplara ayırıyor. Sonra @fig:ask-tally içindeki gibi her sayımı bir sayı olarak yazıyor.
+Kim, sınıfındaki 25 öğrenciye şunu soruyor: “En sevdiğiniz meyve hangisi: elma, muz, mango ya da portakal?” Cevapları aldığı sırayla yazıyor: mango, elma, mango, muz, portakal, elma ve böyle devam ediyor. 25 sözcükten oluşan bir listeyi okumak zordur. Sınıfın neyi sevdiğini görmek için Kim, her meyvenin kaç kez söylendiğini saymalıdır. S2'deki gibi bir çetele tablosu yapıyor: her cevap için bir çizgi çiziyor ve çizgileri beşer beşer grupluyor. Sonra @fig:ask-tally içindeki gibi her sayımı bir sayı olarak yazıyor.
 
 ::: figure fig:ask-tally {fig=s13-ask-tally width=0.85}
 25 öğrencinin en sevdiği meyveler. Solda: her dört çizgilik grubun üzerinden beşinci çizginin geçtiği bir çetele tablosu. Sağda: aynı verinin sıklık tablosu; son satırda toplam var.
@@ -61,7 +61,7 @@ Bütün 100'ü bölmüyorsa yüzdeler doğal sayı olmaz. Onları yuvarlarız ve
 :::
 
 ::: pitfall pit:ask-overlap (Bir öğrenci iki satırda)
-Leo şunu soruyor: “Hangi sporları yapıyorsunuz?” Bazı öğrenciler hem futbol hem yüzme yaptığı için iki satırda sayılıyor. Leo'nun sıklıkları, 28 öğrencilik bir sınıf için 34'e toplanıyor. Bu, @prop:ask-total ile çelişmez, çünkü önerme her veri değerinin tam olarak bir satırda olmasını ister. Ama Leo, sınıfın $\tfrac{12}{34}$'sinin futbol oynadığını söyleyemez. Her spor ayrı bir sorudur: 28 öğrencinin 12'si futbol oynuyor ve bu, sınıfın $\tfrac{12}{28} = \tfrac{3}{7}$'üdür.
+Leo şunu soruyor: “Hangi sporları yapıyorsunuz?” Bazı öğrenciler hem futbol hem yüzme yaptığı için iki satırda sayılıyor. Sınıfta 28 öğrenci var ama Leo'nun sıklıklarının toplamı 34 ediyor. Bu, @prop:ask-total ile çelişmez, çünkü önerme her veri değerinin tam olarak bir satırda olmasını ister. Ama Leo, sınıfın $\tfrac{12}{34}$'sinin futbol oynadığını söyleyemez. Her spor ayrı bir sorudur: 28 öğrencinin 12'si futbol oynuyor ve bu, sınıfın $\tfrac{12}{28} = \tfrac{3}{7}$'üdür.
 :::
 
 ::: check chk:ask-frequency

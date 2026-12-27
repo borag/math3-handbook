@@ -1,3 +1,6 @@
 # The labels of figs/S13/s13-tre-bag.py in Turkish.
 '(a) with replacement': '(a) geri koyarak'
 '(b) without replacement': '(b) geri koymadan'
+'$\mathrm{R}_1$': '$\mathrm{K}_1$'
+'$\mathrm{R}_2$': '$\mathrm{K}_2$'
+'$\mathrm{B}$': '$\mathrm{M}$'

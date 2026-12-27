@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Sınıf, çark tezgâhındaki bir oyun için 3 almak istiyor. Leo fiyatın adil olduğunu söylüyor, çünkü bir oyuncu fiyatın iki katı olan 6 kazanabilir. Uzun vadede hangi taraf kazanır, oyuncular mı sınıf mı?
+Sınıf, çark tezgâhındaki bir oyun için 3 almak istiyor. Leo fiyatın adil olduğunu söylüyor, çünkü bir oyuncu fiyatın iki katı olan 6 kazanabilir. Uzun vadede hangi taraf kâr eder, oyuncular mı sınıf mı?
 
 ## Adil fiyat
 
@@ -14,24 +14,24 @@ Sınıf, çark tezgâhındaki bir oyun için 3 almak istiyor. Leo fiyatın adil 
 Bir oyunun kazancının beklenen değerine, oyunun **adil fiyat**ı denir. Fiyatı adil fiyata eşit olan oyun adildir.
 :::
 
-Her oyunda oyuncu fiyatı öder ve kazancını alır. Kazanç fiyattan fazlaysa oyuncu farkı kazanır, azsa farkı kaybeder. @fig:fair-level içindeki şekil, çarkın dört parçasının kazançlarını ve kayıplarını iki fiyat için gösteriyor.
+Her oyunda oyuncu fiyatı öder ve kazancını alır. Kazanç fiyattan fazlaysa oyuncu aradaki fark kadar kâr, azsa aradaki fark kadar zarar eder. @fig:fair-level, çarkın dört parçasındaki kârı ve zararı iki fiyat için gösteriyor.
 
 ::: figure fig:fair-level {fig=s13-fair-level width=0.95}
-Çarkın dört eşit parçası 6, 2, 0 ve 0 kazandırır ve bir çizgi fiyatı gösterir. Çizginin üstünde bir sütun, oyuncunun fiyatın üzerinde kazandığını gösterir. Çizginin altında bir boşluk, oyuncunun kaybettiğini gösterir. (a) 3 fiyatında kazançlar 3, kayıplar 7 eder. (b) 2 fiyatında ikisi de 4 eder.
+Çarkın dört eşit parçası 6, 2, 0 ve 0 kazandırır ve bir çizgi fiyatı gösterir. Çizginin üstünde bir sütun, oyuncunun kârını gösterir. Çizginin altında bir boşluk, oyuncunun zararını gösterir. (a) 3 fiyatında kârlar 3, zararlar 7 eder. (b) 2 fiyatında ikisi de 4 eder.
 :::
 
-::: proposition prop:fair-balance (Adil fiyatta kazançlar ve kayıplar dengelenir)
-Bir oyun $p_1, \ldots, p_k$ olasılıklarıyla $w_1, \ldots, w_k$ kazançlarını verir ve fiyatı $c$'dir. $G$, $c$'nin üstündeki kazançlar üzerinden $p_i \times (w_i - c)$ toplamı, $L$ ise $c$'nin altındaki kazançlar üzerinden $p_i \times (c - w_i)$ toplamı olsun. O zaman $E = c + G - L$ olur. Buna göre $G = L$ olması, ancak ve ancak $c$'nin adil fiyat olmasıyla eşdeğerdir.
+::: proposition prop:fair-balance (Adil fiyatta kâr ve zarar dengelenir)
+Bir oyun $p_1, \ldots, p_k$ olasılıklarıyla $w_1, \ldots, w_k$ kazançlarını verir ve fiyatı $c$'dir. $G$, $c$'nin üstündeki kazançlar üzerinden $p_i \times (w_i - c)$ toplamı, $L$ ise $c$'nin altındaki kazançlar üzerinden $p_i \times (c - w_i)$ toplamı olsun. O zaman $E = c + G - L$ olur. Buna göre $G = L$ olması, $c$'nin adil fiyat olmasına denktir.
 :::
 
 ::: proof
-Her kazancı fiyatla yazın. $c$'nin üstündeki bir kazanç $w_i = c + (w_i - c)$, $c$'nin altındaki bir kazanç $w_i = c - (c - w_i)$ ve $c$'ye eşit bir kazanç $c$'dir. Bunların her birini kendi $p_i$ olasılığıyla çarpın ve hepsini toplayın. $c$ içeren kısımlar $c \times (p_1 + \ldots + p_k) = c \times 1 = c$ verir. Diğer kısımlar, $c$'nin üstündeki kazançlar için $G$ verir ve $c$'nin altındaki kazançlar için $L$ çıkarır. Böylece $E = c + G - L$ olur. Bu da ancak $G = L$ olduğunda $c$'ye eşittir.
+Her kazancı fiyatla yazın. $c$'nin üstündeki bir kazanç $w_i = c + (w_i - c)$, $c$'nin altındaki bir kazanç $w_i = c - (c - w_i)$ ve $c$'ye eşit bir kazanç $c$'dir. Bunların her birini kendi $p_i$ olasılığıyla çarpın ve hepsini toplayın. $c$ içeren kısımlar $c \times (p_1 + \ldots + p_k) = c \times 1 = c$ verir. Diğer kısımlar, $c$'nin üstündeki kazançlar için $G$ verir ve $c$'nin altındaki kazançlar için $L$ çıkarır. Böylece $E = c + G - L$ olur. Bu da ancak ve ancak $G = L$ ise $c$'ye eşittir.
 :::
 
-$G$ ve $L$, oyuncunun beklenen kazancı ve beklenen kaybıdır. Çarkın her parçasının olasılığı $\tfrac{1}{4}$'dir. 3 fiyatında $G = \tfrac{1}{4} \times 3$ ve $L = \tfrac{1}{4} \times 7$ olur, bu yüzden oyuncu oyun başına ortalama $\tfrac{1}{4} \times 4 = 1$ kaybeder. 400 oyunda sınıf 1200 alır ve yaklaşık 800 öder. 2 fiyatında kazançlar ve kayıplar dengelenir ve oyun adil olur.
+$G$ ve $L$, oyuncunun beklenen kârı ve beklenen zararıdır. Çarkın her parçasının olasılığı $\tfrac{1}{4}$'dir. 3 fiyatında $G = \tfrac{1}{4} \times 3$ ve $L = \tfrac{1}{4} \times 7$ olur, bu yüzden oyuncu oyun başına ortalama $\tfrac{1}{4} \times 4 = 1$ kaybeder. 400 oyunda sınıf 1200 alır ve yaklaşık 800 öder. 2 fiyatında kâr ve zarar dengelenir ve oyun adil olur.
 
 ::: example ex:fair-raffle-price (Bir örnek: çekilişin fiyatı)
-@ex:fair-raffle ile verilen çekilişin adil fiyatı 0.9'dur. Okul biletleri tanesi 2'ye satıyor. 100 bilet 200 getirir, ödüller 90'a mal olur ve okul 110 kazanır. Çekiliş alıcılar için adil değildir ve amacı da budur: para bir okul gezisinin masraflarını karşılar.
+@ex:fair-raffle ile verilen çekilişin adil fiyatı 0.9'dur. Okul biletleri tanesi 2'ye satıyor. 100 bilet 200 getirir, ödüller 90'a mal olur ve okula 110 kalır. Çekiliş alıcılar için adil değildir ve amacı da budur: para bir okul gezisinin masraflarını karşılar.
 :::
 
 ::: example ex:fair-top-prize (Örnek olmayan bir durum: fiyat ve büyük ödül)
@@ -40,10 +40,10 @@ Leo, 3 fiyatını 6 olan büyük ödülle karşılaştırdı. Bu karşılaştır
 
 ## Adil olmayan bir oyun için puanlar
 
-İki oyunculu bir oyunu puanlarla da adil yapabiliriz. Oyuncuların oyun başına puanlarının beklenen değerleri eşitse, puanlı oyuna adil diyoruz. Her kazanç 1 puan veriyorsa bu, @sec:fair-game içindeki adil oyundur.
+İki oyunculu bir oyunu puanlarla da adil yapabiliriz. Oyuncuların oyun başına puanlarının beklenen değerleri eşitse, puanlı oyuna adil diyoruz. Kazanılan her oyun 1 puan veriyorsa bu, @sec:fair-game içindeki adil oyundur.
 
 ::: proposition prop:fair-points (Oyunu adil yapan puanlar)
-İki oyunculu bir oyunda Mai $p$ olasılıkla, Leo $q$ olasılıkla kazanır. Mai bir kazanç için $a$ puan, Leo $b$ puan alır. $a : b$ oranı $q : p$ oranına denkse puanlı oyun adildir.
+İki oyunculu bir oyunda Mai $p$ olasılıkla, Leo $q$ olasılıkla kazanır. Mai kazandığı her oyun için $a$ puan, Leo $b$ puan alır. $a : b$ oranı $q : p$ oranına denkse puanlı oyun adildir.
 :::
 
 ::: proof
@@ -51,11 +51,11 @@ Mai'nin oyun başına puanı $p$ olasılıkla $a$, aksi hâlde 0'dır, bu yüzde
 :::
 
 ::: example ex:fair-make-product (Çarpım oyununu adil yapmak)
-@ex:fair-product içindeki çarpım oyununda her oyuncu bir kazanç için kaç puan almalı?
+@ex:fair-product içindeki çarpım oyununda her oyuncu kazandığı oyun için kaç puan almalı?
 
 Adım 1. Mai $p = \tfrac{3}{4}$ ile, Leo $q = \tfrac{1}{4}$ ile kazanır.
 
-Adım 2. $q : p$ oranı $\tfrac{1}{4} : \tfrac{3}{4}$'tür ve bu $1 : 3$'e denktir. Yani Mai bir kazanç için 1 puan, Leo 3 puan alır.
+Adım 2. $q : p$ oranı $\tfrac{1}{4} : \tfrac{3}{4}$'tür ve bu $1 : 3$'e denktir. Yani Mai kazandığı her oyun için 1 puan, Leo 3 puan alır.
 
 Adım 3. Her biri bir kez olmak üzere 36 ikiliyle kontrol edin. Mai 27 oyun kazanır ve 27 puan alır, Leo 9 oyun kazanır ve $9 \times 3 = 27$ puan alır. İki beklenen değer de $\tfrac{3}{4} \times 1 = \tfrac{1}{4} \times 3 = \tfrac{3}{4}$'tür.
 :::
@@ -66,7 +66,7 @@ Adım 3. Her biri bir kez olmak üzere 36 ikiliyle kontrol edin. Mai 27 oyun kaz
 
 ::: check chk:fair-price
 1. Bir oyun $\tfrac{1}{4}$ olasılıkla 10 öder, aksi hâlde hiçbir şey ödemez. Adil fiyatını bulun.
-2. Bir tezgâh, @ex:fair-die ile verilen zar oyunu için 2 alıyor. Uzun vadede hangi taraf kazanır ve oyun başına ortalama ne kadar?
-3. Mai bir oyunu $\tfrac{2}{3}$ olasılıkla, Leo $\tfrac{1}{3}$ olasılıkla kazanır. Mai bir kazanç için 1 puan alıyor. Leo kaç puan almalı?
-4. Sınıf çark oyunu için 3 alıyor. 400 oyundan sonra sınıf yaklaşık ne kadar kazanır?
+2. Bir tezgâh, @ex:fair-die ile verilen zar oyunu için 2 alıyor. Uzun vadede hangi taraf kâr eder ve oyun başına ortalama ne kadar?
+3. Mai bir oyunu $\tfrac{2}{3}$ olasılıkla, Leo $\tfrac{1}{3}$ olasılıkla kazanır. Mai kazandığı her oyun için 1 puan alıyor. Leo kaç puan almalı?
+4. Sınıf çark oyunu için 3 alıyor. 400 oyundan sonra sınıfa yaklaşık ne kadar para kalır?
 :::

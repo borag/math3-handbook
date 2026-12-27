@@ -34,7 +34,7 @@ Bölüm 8'de bir simülasyon, üç penaltıda üç gol için 0.35 vermişti. Şi
 
 ## Deneyle kontrol
 
-Bir ağaç şeması olasılıkları, bir deney ise bağıl sıklıkları verir. Ağaç şeması doğruysa birçok denemenin bağıl sıklıkları, Bölüm 8'deki gibi, onun olasılıklarına yaklaşmalıdır.
+Bir ağaç şeması olasılıkları, bir deney ise göreli sıklıkları verir. Ağaç şeması doğruysa birçok denemenin göreli sıklıkları, Bölüm 8'deki gibi, onun olasılıklarına yaklaşmalıdır.
 
 ::: example ex:tre-check (Üç madenî paranın ağaç şemasını kontrol etmek)
 @ex:tre-three-coins içindeki olasılıkları bir deneyle kontrol edin.
@@ -43,23 +43,23 @@ Adım 1. Öngörün. Üç madenî paranın 400 atışında yaklaşık $\tfrac{1}
 
 Adım 2. Deneyi yapın. 20 öğrencinin her biri üç madenî parayı 20 kez atar. Sınıf 0 turayı 52 kez, 1 turayı 148 kez, 2 turayı 152 kez ve 3 turayı 48 kez elde eder.
 
-Adım 3. Bağıl sıklıkları bulun: $\tfrac{52}{400} = 0.13$, $\tfrac{148}{400} = 0.37$, $\tfrac{152}{400} = 0.38$ ve $\tfrac{48}{400} = 0.12$.
+Adım 3. Göreli sıklıkları bulun: $\tfrac{52}{400} = 0.13$, $\tfrac{148}{400} = 0.37$, $\tfrac{152}{400} = 0.38$ ve $\tfrac{48}{400} = 0.12$.
 
-Adım 4. Bunları @fig:tre-check içindeki gibi 0.125, 0.375, 0.375 ve 0.125 ile karşılaştırın. Her bağıl sıklık olasılığına en çok 0.01 uzaklıktadır, bu yüzden deney ağaç şemasıyla uyuşur.
+Adım 4. Bunları @fig:tre-check içindeki gibi 0.125, 0.375, 0.375 ve 0.125 ile karşılaştırın. Her göreli sıklık olasılığına en çok 0.01 uzaklıktadır, bu yüzden deney ağaç şemasıyla uyuşur.
 :::
 
 ::: figure fig:tre-check {fig=s13-tre-check width=0.85}
-Sınıfın üç madenî paralık 400 atışı. Sütunlar 0, 1, 2 ve 3 turanın bağıl sıklıklarıdır. Kesikli işaretler ağaç şemasından gelen $\tfrac{1}{8}$, $\tfrac{3}{8}$, $\tfrac{3}{8}$ ve $\tfrac{1}{8}$ olasılıklarıdır.
+Sınıfın üç madenî paralık 400 atışı. Sütunlar 0, 1, 2 ve 3 turanın göreli sıklıklarıdır. Kesikli işaretler ağaç şemasından gelen $\tfrac{1}{8}$, $\tfrac{3}{8}$, $\tfrac{3}{8}$ ve $\tfrac{1}{8}$ olasılıklarıdır.
 :::
 
 ::: example ex:tre-reject (Örnek olmayan bir durum: Leo'nun modeli kontrolden geçemez)
-Leo'nun modeli her tura sayısına 0.25 olasılık verir, bu yüzden 400 atışta yaklaşık 100 atışta 0 tura öngörür. Sınıf 52 elde etti, yani bağıl sıklık 0.13 oldu. Bu, 0.25'ten çok uzaktır ve aynısı 3 tura için de geçerlidir. Deney Leo'nun modeliyle uyuşmaz, ağaç şemasıyla uyuşur.
+Leo'nun modeli her tura sayısına 0.25 olasılık verir, bu yüzden 400 atışta yaklaşık 100 atışta 0 tura öngörür. Sınıf 52 elde etti, yani göreli sıklık 0.13 oldu. Bu, 0.25'ten çok uzaktır ve aynısı 3 tura için de geçerlidir. Deney Leo'nun modeliyle uyuşmaz, ağaç şemasıyla uyuşur.
 :::
 
-Bir deney, bir olasılığın tam doğru olduğunu ispatlayamaz. Ama birçok deneme ile bir öngörü arasındaki büyük bir fark, modelin yanlış olduğunu ya da madenî paraların adil olmadığını gösterir.
+Bir deney, bir olasılığın tam doğru olduğunu ispatlayamaz. Ama birçok deneme ile bir öngörü arasındaki büyük bir fark, modelin yanlış olduğunu ya da madenî paraların hilesiz olmadığını gösterir.
 
 ::: pitfall pit:tre-small-check (Kontrol için çok deneme gerekir)
-Leo üç madenî parayı 8 kez atıyor ve iki kez 3 tura elde ediyor. $\tfrac{1}{8}$ veren ağaç şemasının yanlış olduğunu söylüyor. Ama 8 deneme çok azdır: Bölüm 8'e göre, birkaç denemenin bağıl sıklıkları çok değişir. Kontrol için sınıfın 400 denemesi gibi çok deneme gerekir.
+Leo üç madenî parayı 8 kez atıyor ve iki kez 3 tura elde ediyor. $\tfrac{1}{8}$ veren ağaç şemasının yanlış olduğunu söylüyor. Ama 8 deneme çok azdır: Bölüm 8'e göre, birkaç denemenin göreli sıklıkları çok değişir. Kontrol için sınıfın 400 denemesi gibi çok deneme gerekir.
 :::
 
 ::: check chk:tre-three

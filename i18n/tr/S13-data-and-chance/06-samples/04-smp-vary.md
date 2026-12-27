@@ -20,9 +20,9 @@ Aynı evrenden alınan farklı örneklemlerin aritmetik ortalama ya da ortanca g
 7\. sınıfın 60 öğrencisinden alınan, 4 öğrencilik 30 rastgele örneklemin (üstte) ve 16 öğrencilik 30 rastgele örneklemin (altta) aritmetik ortalamaları. Her biri en yakın 5 dakikaya yuvarlanmıştır. Kesikli çizgi, 60 öğrencinin tamamının aritmetik ortalamasıdır: 70 dakika.
 :::
 
-Resim iki olguyu gösteriyor. Birincisi, örneklemlerin aritmetik ortalamaları 70'in iki yanında yer alır ve bir tarafa yatkınlık yoktur: rastgele örneklemler yanlı değildir. İkincisi, büyük örneklemlerin aritmetik ortalamaları birbirine çok daha yakındır. 4 kişilik örneklemlerin aritmetik ortalamaları 30 ile 145 dakika arasına, 16 kişilik örneklemlerin aritmetik ortalamaları ise yalnızca 50 ile 85 dakika arasına yayılır. Daha büyük bir rastgele örneklem genellikle gerçeğe daha yakın bir tahmin verir.
+Resim iki şey gösteriyor. Birincisi, örneklemlerin aritmetik ortalamaları 70'in iki yanında yer alır ve bir tarafa yatkınlık yoktur: rastgele örneklemler yanlı değildir. İkincisi, büyük örneklemlerin aritmetik ortalamaları birbirine çok daha yakındır. 4 kişilik örneklemlerin aritmetik ortalamaları 30 ile 145 dakika arasına, 16 kişilik örneklemlerin aritmetik ortalamaları ise yalnızca 50 ile 85 dakika arasına yayılır. Daha büyük bir rastgele örneklem genellikle gerçeğe daha yakın bir tahmin verir.
 
-Bu ikinci olgu burada bir deneyim olgusudur. Sonraki ciltler bunu olasılık diliyle ispatlar. Ama bir kısmı şimdi ispatlanabilir: $n$ üyeli örneklemlerin alabileceği aritmetik ortalamalar, $n$ büyüdükçe daralan bir aralıkta bulunur.
+Bu ikincisi burada yalnızca bir gözlemdir. Sonraki ciltler bunu olasılık diliyle ispatlar. Ama bir kısmı şimdi ispatlanabilir: $n$ üyeli örneklemlerin alabileceği aritmetik ortalamalar, $n$ büyüdükçe daralan bir aralıkta bulunur.
 
 ::: proposition prop:smp-narrow (Örneklemlerin olası aritmetik ortalamaları daralır)
 Bir evrenin $N$ değeri var. 1'den $N$'ye kadar her $n$ için $L_n$, en küçük $n$ değerin aritmetik ortalaması, $H_n$ ise en büyük $n$ değerin aritmetik ortalaması olsun. O zaman:

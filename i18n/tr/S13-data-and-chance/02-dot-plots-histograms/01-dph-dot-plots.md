@@ -15,7 +15,7 @@ Mai, sınıfındaki 24 öğrenciye şunu soruyor: “Geçen ay kaç kitap okudun
 ## Nokta grafiği çizmek
 
 ::: definition def:dph-dot-plot (Nokta grafiği) {lean="none: the school name for a picture of numerical data with one dot for each data value above its place on a number line"}
-Nicel verilerin **nokta grafiği**, bir sayı doğrusu çizer ve her veri değeri için doğrunun üstüne, değerin yerine bir nokta koyar. Eşit değerlerin noktaları, eşit adımlarla, üst üste bir sütunda durur.
+Nicel verilerin **nokta grafiği**, bir sayı doğrusundan ve her veri değeri için doğrunun üstünde, değerin yerinde duran bir noktadan oluşur. Eşit değerlerin noktaları, eşit adımlarla, üst üste bir sütunda durur.
 :::
 
 Bir nokta grafiği her veri değerini korur. @fig:dph-dot içinde 24 noktayı sayabilirsiniz ve 7 öğrencinin 2 kitap, bir öğrencinin 6 kitap okuduğunu görebilirsiniz.
@@ -45,7 +45,7 @@ Adım 4. Kontrol edin: $2 + 4 + 5 + 2 + 1 + 1 = 15$, bu da maç sayısıdır.
 5 ile 6'nın üstündeki boş yerler önemlidir. Nokta grafiği sayı doğrusunun ölçeğini korur, bu yüzden 7 gollü maçın diğerlerinden uzak olduğunu gösterir.
 
 ::: example ex:dph-not-dot (Örnek olmayan bir durum: adların nokta grafiği)
-Kim, sınıfındaki öğrencilerin en sevdiği renklerin bir nokta grafiğini çiziyor ve renkleri bir doğru boyunca kırmızı, mavi, yeşil, sarı sırasıyla koyuyor. Bu, sütun grafiği gibi sayımların bir resmidir. Ama bizim anlamımızda bir nokta grafiği değildir, çünkü doğru üzerindeki sıranın ve uzaklıkların bir anlamı yoktur. Yeşili ilk sıraya koyabilirdi ve hiçbir şey değişmezdi. Nokta grafiği, doğrunun bir sayı doğrusu olduğu nicel veriler içindir.
+Kim, sınıfındaki öğrencilerin en sevdiği renklerin bir nokta grafiğini çiziyor ve renkleri bir doğru boyunca kırmızı, mavi, yeşil, sarı sırasıyla koyuyor. Bu, sütun grafiği gibi sayımların bir resmidir. Ama bu kitaptaki anlamıyla bir nokta grafiği değildir, çünkü doğru üzerindeki sıranın ve uzaklıkların bir anlamı yoktur. Yeşili ilk sıraya koyabilirdi ve hiçbir şey değişmezdi. Nokta grafiği, doğrunun bir sayı doğrusu olduğu nicel veriler içindir.
 :::
 
 ::: pitfall pit:dph-uneven (Adımları eşit olmayan sütunlar)

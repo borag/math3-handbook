@@ -37,7 +37,7 @@ Adım 3. Sıklıkları toplayın: $3 + 6 + 5 + 4 + 2 = 20$ maç.
 Adım 4. Bölün: $36 \div 20 = 1.8$. Aritmetik ortalama, maç başına 1.8 gol.
 :::
 
-Hiçbir maçta 1.8 gol atılmadı. Aritmetik ortalamanın bir veri değeri olması gerekmez ve sayımlarda doğal sayı olması da gerekmez. Aritmetik ortalama, 20 maçta atılan 36 golün her maçta 1.8 gol atmakla aynı sayıda gol ettiğini söyler.
+Hiçbir maçta 1.8 gol atılmadı. Aritmetik ortalamanın bir veri değeri olması gerekmez ve sayımlarda doğal sayı olması da gerekmez. Aritmetik ortalama, 20 maçın her birinde 1.8 gol atılsaydı toplamın yine 36 gol olacağını söyler.
 
 ::: example ex:mid-not-table-mean (Örnek olmayan bir durum: birinci sütunun ortalaması)
 Sam birinci sütundaki beş değeri toplar ve 5'e böler: $(0 + 1 + 2 + 3 + 4) \div 5 = 2$. Bu, verinin aritmetik ortalaması değildir. Her gol sayısını sanki tek bir maçta olmuş gibi ele alır. 1 gol atılan 6 maç, veride altı kez sayılır, Sam'in toplamında ise yalnızca bir kez.
@@ -45,7 +45,7 @@ Sam birinci sütundaki beş değeri toplar ve 5'e böler: $(0 + 1 + 2 + 3 + 4) \
 
 ## Gruplandırılmış tablodan aritmetik ortalamayı tahmin etmek
 
-Bölüm 2'de Leo, sınıfının 30 boyunu 5 cm'lik aralıklara ayırdı. Gruplandırılmış tablo, kesin boyları vermez. Ama aritmetik ortalamayı tahmin edebiliriz: her aralıktaki bütün değerler için aralığın ortasını alırız.
+Bölüm 2'de Leo, sınıfının 30 boyunu 5 cm'lik aralıklara ayırdı. Gruplandırılmış tablo, tam boyları vermez. Ama aritmetik ortalamayı tahmin edebiliriz: her aralıktaki bütün değerler için aralığın ortasını alırız.
 
 ::: example ex:mid-estimate (Ortalama boyu tahmin etmek)
 135 cm'den 175 cm'nin altına kadar olan aralıkların sıklıkları 2, 3, 7, 8, 4, 3, 2 ve 1'dir.
@@ -57,7 +57,7 @@ Adım 2. Her ortayı sıklığıyla çarpın ve toplayın: $137.5 \times 2 + 142
 Adım 3. 30'a bölün: $4580 \div 30 \approx 152.7$ cm.
 :::
 
-Bölüm 2'deki kesin boyların toplamı 4560'tır, yani gerçek aritmetik ortalama $4560 \div 30 = 152$ cm'dir. Tahmin gerçeğe yakındır. Yine de yalnızca bir tahmindir, çünkü her aralıkta bazı boylar ortanın altında, bazıları üstündedir.
+Bölüm 2'deki gerçek boyların toplamı 4560'tır, yani gerçek aritmetik ortalama $4560 \div 30 = 152$ cm'dir. Tahmin gerçeğe yakındır. Yine de yalnızca bir tahmindir, çünkü her aralıkta bazı boylar ortanın altında, bazıları üstündedir.
 
 ::: pitfall pit:mid-rows (Satır sayısına bölmek)
 Kim, gol tablosundaki çarpımları toplar ve 36 bulur. Sonra satır sayısı olan 5'e böler ve maç başına 7.2 gol bulur. Hiçbir maçta 4'ten fazla gol atılmadı, bu yüzden 7.2 doğru olamaz. Veri değerlerinin sayısına, yani sıklıkların toplamına bölün.

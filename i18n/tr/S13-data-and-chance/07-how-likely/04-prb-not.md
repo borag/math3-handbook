@@ -8,29 +8,29 @@ reviewed_by: ""
 
 Leo'nun bir oyunu kazanması için 5 ya da 6 atması gerekir. Kazanma olasılığı $\tfrac{2}{6} = \tfrac{1}{3}$'dir. Peki kazanmama olasılığı nedir? Leo 1, 2, 3 ya da 4 atarsa kazanmaz, bu yüzden olasılık $\tfrac{4}{6} = \tfrac{2}{3}$'dir. İki olasılığın toplamı 1 eder. Bu kısımda bunun her zaman olduğunu ispatlayacağız.
 
-## “Değil A” olayı
+## “A değil” olayı
 
 ::: definition def:prb-complement (Tümleyen olay) {lean="none: the school name for the complement of an event in the finite set of outcomes"}
-Bir deneyin bir A olayını alın. “Değil A” olayı, A içinde olmayan çıktıları içerir. Bu olaya A'nın **tümleyen olay**ı denir.
+Bir deneyin bir A olayını alın. “A değil” olayı, A içinde olmayan çıktıları içerir. Bu olaya A'nın **tümleyen olay**ı denir.
 :::
 
-Her çıktı ya A içindedir ya da “değil A” içindedir, ikisinde birden asla değildir. @fig:prb-not bunu Leo'nun oyunu için gösteriyor.
+Her çıktı ya A içindedir ya da “A değil” içindedir, ikisinde birden asla değildir. @fig:prb-not bunu Leo'nun oyunu için gösteriyor.
 
 ::: figure fig:prb-not {fig=s13-prb-not width=0.9}
-Bir zarın altı yüzü. 5 ya da 6 gelmesi olan A olayı, boyalı iki yüzü içerir. Tümleyen olay, yani değil A, öbür dört yüzü içerir. İkisi birlikte altı yüzün hepsini içerir ve ortak yüzleri yoktur.
+Bir zarın altı yüzü. 5 ya da 6 gelmesi olan A olayı, boyalı iki yüzü içerir. Tümleyen olay, yani “A değil” olayı, öbür dört yüzü içerir. İkisi birlikte altı yüzün hepsini içerir ve ortak yüzleri yoktur.
 :::
 
-::: theorem thm:prb-not (Değil A olayının olasılığı)
+::: theorem thm:prb-not (“A değil” olayının olasılığı)
 Eş olasılıklı çıktıları olan bir deneyin her A olayı için
-$$P(\text{değil } A) = 1 - P(A).$$
+$$P(A \text{ değil}) = 1 - P(A).$$
 :::
 
 ::: proof
-Bütün çıktıların sayısı $n$ olsun ve A içindeki çıktıların sayısı $a$ olsun. Geriye kalan $n - a$ çıktı “değil A” içindedir. Buna göre
-$$P(\text{değil } A) = \frac{n - a}{n} = \frac{n}{n} - \frac{a}{n} = 1 - P(A).$$
+Bütün çıktıların sayısı $n$ olsun ve A içindeki çıktıların sayısı $a$ olsun. Geriye kalan $n - a$ çıktı “A değil” içindedir. Buna göre
+$$P(A \text{ değil}) = \frac{n - a}{n} = \frac{n}{n} - \frac{a}{n} = 1 - P(A).$$
 :::
 
-Teorem, “değil A” olayını saymak A'yı saymaktan kolay olduğunda işe yarar. Ayrıca bir kontrol de sağlar: $P(A) + P(\text{değil } A)$ toplamı 1 olmalıdır.
+Teorem, “A değil” olayını saymak A'yı saymaktan kolay olduğunda işe yarar. Ayrıca bir kontrol de sağlar: $P(A) + P(A \text{ değil})$ toplamı 1 olmalıdır.
 
 ::: example ex:prb-not-six (Altı gelmemesi)
 Bir zarın bir atışında $P(\text{6 gelmesi}) = \tfrac{1}{6}$'dir. Buna göre $P(\text{6 gelmemesi}) = 1 - \tfrac{1}{6} = \tfrac{5}{6}$ olur. Sayarak kontrol edebiliriz: 1, 2, 3, 4 ve 5 çıktıları 6 değildir ve bunlardan 5 tane vardır.
@@ -38,7 +38,7 @@ Bir zarın bir atışında $P(\text{6 gelmesi}) = \tfrac{1}{6}$'dir. Buna göre 
 
 ## Ortak çıktısı olmayan olaylar
 
-Aynı sayma, olasılıkları toplamayı da sağlar. Bir zar, “1 gelmesi” olayı ve “5 ya da 6 gelmesi” olayı alın. Bu olayların ortak çıktısı yoktur. “1, 5 ya da 6 gelmesi” olayı $1 + 2 = 3$ çıktı içerir, bu yüzden olasılığı $\tfrac{1}{6} + \tfrac{2}{6} = \tfrac{3}{6}$'tür.
+Aynı sayma, olasılıkları toplamayı da sağlar. Bir zar, “1 gelmesi” olayı ve “5 ya da 6 gelmesi” olayı alın. Bu olayların ortak çıktısı yoktur. Böyle olaylara ayrık olaylar denir. “1, 5 ya da 6 gelmesi” olayı $1 + 2 = 3$ çıktı içerir, bu yüzden olasılığı $\tfrac{1}{6} + \tfrac{2}{6} = \tfrac{3}{6}$'tür.
 
 ::: proposition prop:prb-or (Olasılıkları toplamak)
 A ve B, eş olasılıklı çıktıları olan bir deneyin olayları olsun ve hiçbir çıktı hem A içinde hem B içinde olmasın. O zaman
@@ -81,5 +81,5 @@ Leo şöyle diyor: “İki zar on bir toplam verir, 2'den 12'ye kadar. O hâlde 
 1. Bir torbada 7 pul var ve bunlardan 2'si siyah. $P(\text{siyah değil})$ olasılığını bulun.
 2. İki zar atılıyor. $P(\text{toplam } 8)$ ve $P(\text{toplam 8 değil})$ olasılıklarını bulun.
 3. Bir zar için $P(\text{1 veya 2}) = P(\text{1}) + P(\text{2})$ midir? $P(\text{tek veya 3'ten küçük}) = P(\text{tek}) + P(\text{3'ten küçük})$ midir?
-4. İki zar atılıyor. İki zarın aynı sayıyı göstermesi olasılığını bulun.
+4. İki zar atılıyor. İki zarın aynı sayıyı gösterme olasılığını bulun.
 :::

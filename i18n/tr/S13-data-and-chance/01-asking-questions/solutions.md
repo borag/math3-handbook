@@ -10,14 +10,14 @@ reviewed_by: ""
 1. “Parktaki en yaşlı ağaç kaç yaşında?” sorusunun tek bir cevabı vardır, bu yüzden istatistiksel soru değildir. “Parktaki ağaçlar kaç yaşında?” bir istatistiksel sorudur, çünkü ağaçların yaşları birbirinden farklıdır.
 2. Tek bir cevabı vardır: Paris. Cevaplamak için değişen çok sayıda veri değerine ihtiyacımız yoktur.
 3. Örneğin: “Bugün şehrimdeki her dükkânda 1 kg muzun fiyatı nedir?”
-4. Örneğin: “Mai her sabah okula gitmek için kaç dakikaya ihtiyaç duyar?” Farklı sabahlarda farklı sürelere ihtiyaç duyar.
+4. Örneğin: “Mai her sabah okula kaç dakikada gidiyor?” Bu süre sabahtan sabaha değişir.
 :::
 
 ::: answer chk:ask-kinds
-1. Ayakkabı numarası nicel veridir, çünkü ayağın uzunluğunu ayakkabı numarası biriminde ölçer. Marka nitel veridir.
-2. Örneğin: “Ne tür bir evcil hayvanınız var?” nitel veri verir, “Kaç evcil hayvanınız var?” ise nicel veri verir.
-3. Bir kapı numarası bir evi adlandırır, hiçbir şeyi saymaz ya da ölçmez. Bu yüzden kapı numaralarının aritmetik ortalaması önemli bir evin numarası değildir ve öğrenciler hakkında bize bir şey söylemez.
-4. Nitel. Bir otobüsün numarası hattını adlandırır.
+1. Ayakkabı numarası nicel veridir, çünkü ayağın uzunluğunu ayakkabı numarası biriminde ölçer. Marka kategorik veridir.
+2. Örneğin: “Ne tür bir evcil hayvanınız var?” kategorik veri verir, “Kaç evcil hayvanınız var?” ise nicel veri verir.
+3. Bir kapı numarası bir evi adlandırır, hiçbir şeyi saymaz ya da ölçmez. Bu yüzden kapı numaralarının aritmetik ortalaması belli bir evi göstermez ve öğrenciler hakkında bize bir şey söylemez.
+4. Kategorik. Bir otobüsün numarası hattını adlandırır.
 :::
 
 ::: answer chk:ask-frequency
@@ -29,7 +29,7 @@ reviewed_by: ""
 
 ::: answer chk:ask-plan
 1. Bir istatistiksel soru sorun, verileri toplayın, verileri gösterin ve soruyu cevaplayın.
-2. 2 evcil hayvanı olan biri iki seçeneğe uyar, 0 ya da 3 evcil hayvanı olan biri hiçbirine uymaz. Daha iyi seçenekler: “0”, “1”, “2”, “3” ve “4 ya da daha fazla”.
+2. 2 evcil hayvanı olan biri iki seçeneğe uyar, 0 evcil hayvanı olan biri hiçbirine uymaz. Daha iyi seçenekler: “0”, “1”, “2”, “3” ve “4 ya da daha fazla”.
 3. Örneğin: “Kantindeki yemekler hakkında ne düşünüyorsunuz: iyi, idare eder ya da kötü?”
 4. Burada $7 \times 30 = 210$ ve $8 \times 25 = 200$. $210 > 200$ olduğundan gözlüklü öğrencilerin oranı C sınıfında daha büyüktür: $\%28$'e karşı yaklaşık $\%26.7$.
 :::
@@ -43,9 +43,9 @@ reviewed_by: ""
 
 ::: solution exr:ask-kind
 1. Nicel, ölçümler.
-2. Nitel.
+2. Kategorik.
 3. Nicel, sayımlar.
-4. Nitel.
+4. Kategorik.
 :::
 
 ::: solution exr:ask-table
@@ -126,7 +126,7 @@ Her veri değeri $v_1$, $v_2$, $v_3$ değerlerinden tam birine eşittir, bu yüz
 :::
 
 ::: solution exr:ask-merge
-@prop:ask-compare uyarınca $\tfrac{a}{m} < \tfrac{b}{n}$ eşitsizliği $a \times n < b \times m$ verir. Sol kısım için, $\tfrac{a}{m} < \tfrac{a + b}{m + n}$ eşitsizliği tam olarak $a \times (m + n) < (a + b) \times m$ olduğunda, yani $a \times m + a \times n < a \times m + b \times m$ olduğunda geçerlidir. İki taraftan $a \times m$ çıkarın: bu $a \times n < b \times m$ eşitsizliğidir ve doğrudur. Sağ kısım için, $\tfrac{a + b}{m + n} < \tfrac{b}{n}$ eşitsizliği tam olarak $(a + b) \times n < b \times (m + n)$ olduğunda, yani $a \times n + b \times n < b \times m + b \times n$ olduğunda geçerlidir. Bu yine $a \times n < b \times m$ eşitsizliğidir. Böylece birleştirilen kulübün oranı, iki kulübün oranları arasında yer alır.
+@prop:ask-compare uyarınca $\tfrac{a}{m} < \tfrac{b}{n}$ eşitsizliği $a \times n < b \times m$ verir. Sol kısım için, $\tfrac{a}{m} < \tfrac{a + b}{m + n}$ eşitsizliği ancak ve ancak $a \times (m + n) < (a + b) \times m$ ise, yani $a \times m + a \times n < a \times m + b \times m$ ise geçerlidir. İki taraftan $a \times m$ çıkarın: bu $a \times n < b \times m$ eşitsizliğidir ve doğrudur. Sağ kısım için, $\tfrac{a + b}{m + n} < \tfrac{b}{n}$ eşitsizliği ancak ve ancak $(a + b) \times n < b \times (m + n)$ ise, yani $a \times n + b \times n < b \times m + b \times n$ ise geçerlidir. Bu yine $a \times n < b \times m$ eşitsizliğidir. Böylece birleştirilen kulübün oranı, iki kulübün oranları arasında yer alır.
 :::
 
 ::: hint exr:ask-two-years

@@ -11,13 +11,13 @@ Leo bir penaltıyı 0.7 olasılıkla gole çeviriyor. Bir oyundaki üç penaltı
 ## Rakamlarla ve zarlarla deneyler
 
 ::: definition def:frq-simulation (Simülasyon) {lean="none: the school name for a model experiment with dice or random digits that has the same probabilities as the real experiment"}
-Bir deneyin **simülasyon**u, birinci deneyle aynı olasılıklara sahip, zarlarla, madenî paralarla, çarklarla ya da rastgele rakamlarla yapılan ikinci bir deneydir. Simülasyonun çok sayıda denemesini yaparız ve bu denemelerin bağıl sıklıklarını birinci deneyin deneysel olasılıkları olarak kullanırız.
+Bir deneyin **simülasyon**u, birinci deneyle aynı olasılıklara sahip, zarlarla, madenî paralarla, çarklarla ya da rastgele rakamlarla yapılan ikinci bir deneydir. Simülasyonun çok sayıda denemesini yaparız ve bu denemelerin göreli sıklıklarını birinci deneyin deneysel olasılıkları olarak kullanırız.
 :::
 
 Rastgele rakamlar, 0 ile 9 arasındaki rakamlardır. Her biri eş olasılıklıdır ve birbirinden bağımsız seçilir. Bir bilgisayar ya da hesap makinesi bunları üretebilir. 10 eşit parçalı bir çark da üretebilir.
 
 ::: proposition prop:frq-digits (Bir olasılık için rakamlar)
-On rakamdan $k$ tanesini seçin. O zaman bir rastgele rakam, seçilenlerden biri olma olasılığı $\tfrac{k}{10}$'dur. Aynı biçimde, 00'dan 99'a kadar yüz rakam ikilisinden $k$ tanesi $\tfrac{k}{100}$ olasılıkla gelir.
+On rakamdan $k$ tanesini seçin. O zaman bir rastgele rakamın seçilenlerden biri olma olasılığı $\tfrac{k}{10}$'dur. Aynı biçimde, 00'dan 99'a kadar yüz rakam ikilisinden $k$ tanesi $\tfrac{k}{100}$ olasılıkla gelir.
 :::
 
 ::: proof
@@ -61,12 +61,12 @@ Mai, Leo'nun penaltılarını bir madenî parayla simüle etmek istiyor: tura go
 :::
 
 ::: pitfall pit:frq-few-trials (Yirmi deneme bir başlangıçtır, bir cevap değil)
-Yirmi blok 0.343'e yakın bir değer olan 0.35'i verdi. Bir 20 blok daha 0.2 ya da 0.5 verebilirdi. Simülasyon ucuzdur, bu yüzden çok sayıda deneme yapın ya da @sec:frq-estimate içindeki gibi bütün sınıfın denemelerini birleştirin.
+Yirmi blok 0.343'e yakın bir değer olan 0.35'i verdi. 20 blok daha alınsaydı sonuç 0.2 ya da 0.5 olabilirdi. Simülasyon ucuzdur, bu yüzden çok sayıda deneme yapın ya da @sec:frq-estimate içindeki gibi bütün sınıfın denemelerini birleştirin.
 :::
 
 ::: check chk:frq-simulation
 1. Olasılığı 0.4 olan bir olayı hangi rakamlar simüle edebilir?
-2. Bir zar, kırmızı için olasılığı $\tfrac{1}{3}$ olan bir çarkı nasıl simüle edebilir?
-3. Rakam çiftleri, olasılığı 0.35 olan bir olayı nasıl simüle edebilir?
+2. Bir zar, kırmızı gelme olasılığı $\tfrac{1}{3}$ olan bir çarkı nasıl simüle edebilir?
+3. Rakam ikilileri, olasılığı 0.35 olan bir olayı nasıl simüle edebilir?
 4. @fig:frq-sim içinde kaç blokta Leo üç penaltıyı da kaçırdı? Bu olayın deneysel olasılığı nedir?
 :::

@@ -79,7 +79,7 @@ $$ \bar{x} = \frac{\sum_{j=1}^{k} n_j \bar{x}_j}{n} = \sum_{j=1}^{k} \frac{n_j}{
 $\bar{x}_j$ tanımına göre $j$ grubundaki değerlerin toplamı $n_j \bar{x}_j$'dir. Her üye tek bir gruptadır, bu yüzden bütün $n$ değerin toplamı $\sum_j n_j \bar{x}_j$'dir ve grup büyüklüklerinin toplamı $n$ eder. $n$'ye bölün.
 :::
 
-Her grup yalnızca aynı $v_j$ değerine sahip üyeleri içeriyorsa grup ortalaması $v_j$ olur ve sıklık tablosundan ortalamayı elde ederiz. $p_j = \frac{n_j}{n}$ bağıl sıklıklarıyla bu, $\bar{x} = \sum_j p_j v_j$ biçiminde okunur.
+Her grup yalnızca aynı $v_j$ değerine sahip üyeleri içeriyorsa grup ortalaması $v_j$ olur ve sıklık tablosundan ortalamayı elde ederiz. $p_j = \frac{n_j}{n}$ göreli sıklıklarıyla bu, $\bar{x} = \sum_j p_j v_j$ biçiminde okunur.
 
 ::: example ex:dst-geyser-groups (İki bekleme grubu)
 Bir püskürmeden sonraki 298 beklemenin 104'ünün ortalaması 55.6 dakika, 194'ünün ortalaması 81.2 dakikaydı. @prop:dst-groups gereğince 298 beklemenin hepsinin ortalaması şudur:

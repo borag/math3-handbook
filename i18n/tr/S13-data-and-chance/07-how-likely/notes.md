@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Zarlı oyunlar binlerce yıllıktır ama bu oyunlardaki olasılıkların sayılması geç gelmiştir. İtalyan doktor ve matematikçi Girolamo Cardano, şans oyunları üzerine *Liber de ludo aleae* adlı bir kitap yazdı. Kitap büyük olasılıkla 1563'e kadar bitmişti ama yalnızca 1663'te basıldı [@oconnor1998]. Bu kitap, olasılığın bulabileceğimiz kurallara uyduğu fikrine dayanan, zar atmaya dair ilk incelemeydi [@oconnor1998].
+Zarlı oyunlar binlerce yıllıktır ama bu oyunlardaki olasılıkların sayılması geç gelmiştir. İtalyan doktor ve matematikçi Girolamo Cardano, şans oyunları üzerine *Liber de ludo aleae* adlı bir kitap yazdı. Kitap büyük olasılıkla 1563'te bitmişti ama ancak 1663'te basıldı [@oconnor1998]. Bu kitap, olasılığın bulabileceğimiz kurallara uyduğu fikrine dayanan, zar atmaya dair ilk incelemeydi [@oconnor1998].
 
 1654 yazında Blaise Pascal ile Pierre de Fermat, oyunlarla ilgili iki problem hakkında birbirine beş mektup yazdı [@oconnor1996p]. Birincisi, çift altı beklemek için iki zarı kaç kez atmak gerektiğini soruyordu. İkincisi, sonuna varmadan biten bir oyunun bahis parasının nasıl paylaşılacağını soruyordu. Bu mektuplarla iki adam olasılık teorisinin temelini attı [@oconnor1996p].
 

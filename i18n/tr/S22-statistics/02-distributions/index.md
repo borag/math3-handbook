@@ -22,7 +22,7 @@ Bu bölümün büyük kısmı, sözcükler ve resimlerle, S13'ten tanıdıktır.
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-1. bir değişkenin dağılımını bir sıklık tablosundan okumak ve her grubun bağıl sıklığını vermek;
+1. bir değişkenin dağılımını bir sıklık tablosundan okumak ve her grubun göreli sıklığını vermek;
 2. bir histogramı yoğunluk ölçeğinde, genişlikleri eşit olmayan gruplarla da çizmek ve yüzdeleri alan olarak okumak;
 3. bir dağılımın biçimini betimlemek: tepelerini, simetrisini ya da çarpıklığını ve aykırı değerlerini;
 4. ortalamayı $\Sigma$ işaretiyle yazmak, ortalamadan olan sapmaların toplamının 0 olduğunu ispatlamak ve ağırlıklı ortalama hesaplamak;
@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-S13'ten [[categorical-data|nitel]] ve [[numerical-data|nicel]] verilere, [[relative-frequency|bağıl sıklıklara]], [[histogram|histograma]] (@def:dph-histogram), [[symmetric-data|simetrik]] ve [[skewed-data|çarpık]] verilere (@def:dph-symmetric), [[data-median|ortancaya]] (@def:mid-median) ve [[outlier|aykırı değere]] ihtiyacınız var. S20'den [[sigma-notation|toplam sembolüne]] (@def:sig-sigma) ve kurallarına ihtiyacınız var. İyi verilerin nereden geldiğini Bölüm 1 açıklar.
+S13'ten [[categorical-data|kategorik]] ve [[numerical-data|nicel]] verilere, [[relative-frequency|göreli sıklıklara]], [[histogram|histograma]] (@def:dph-histogram), [[symmetric-data|simetrik]] ve [[skewed-data|çarpık]] verilere (@def:dph-symmetric), [[data-median|ortancaya]] (@def:mid-median) ve [[outlier|aykırı değere]] ihtiyacınız var. S20'den [[sigma-notation|toplam sembolüne]] (@def:sig-sigma) ve kurallarına ihtiyacınız var. İyi verilerin nereden geldiğini Bölüm 1 açıklar.

@@ -66,7 +66,7 @@ Minh, 9 fasulye bitkisini bitki gübresiyle, 9 bitkiyi gübresiz yetiştiriyor. 
 :::
 
 ::: exercise exr:box-count {level=2}
-Bir yarışa katılan 40 öğrencinin sürelerinin beş sayı özeti 3, 7, 10, 12, 20 dakikadır. Yaklaşık kaç öğrenci 12 dakikadan fazla süreye ihtiyaç duydu? Yaklaşık kaç öğrenci 10 ile 12 dakika arasında süreye ihtiyaç duydu? Yaklaşık kaç öğrenci 7 dakikadan fazla süreye ihtiyaç duydu?
+Bir yarışa katılan 40 öğrencinin sürelerinin beş sayı özeti 3, 7, 10, 12, 20 dakikadır. Yaklaşık kaç öğrencinin süresi 12 dakikadan uzundu? Yaklaşık kaç öğrencinin süresi 10 ile 12 dakika arasındaydı? Yaklaşık kaç öğrencinin süresi 7 dakikadan uzundu?
 :::
 
 ::: exercise exr:box-shape {level=2}
@@ -90,7 +90,7 @@ Beş sayı özeti 2, 4, 7, 10, 12 olan 5 değerlik veri kümesinin tam olarak bi
 :::
 
 ::: exercise exr:box-half-inside {level=3}
-Herhangi bir verinin değerlerinin en az yarısının $Q_1$ ile $Q_3$ arasında olduğunu ispatlayın. Buradan, 1.5 × IQR kuralına göre değerlerin en çok yarısının aykırı değer olabileceğini çıkarın.
+Herhangi bir verinin değerlerinin en az yarısının $Q_1$ ile $Q_3$ arasında olduğunu ispatlayın. Buradan, 1.5 × çeyrekler açıklığı kuralına göre değerlerin en çok yarısının aykırı değer olabileceğini çıkarın.
 :::
 
 ::: exercise exr:box-mean-outside {level=3}

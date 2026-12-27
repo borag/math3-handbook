@@ -10,7 +10,7 @@ reviewed_by: ""
 Her deneyin çıktılarını sıralayın ve eş olasılıklı olup olmadıklarını söyleyin.
 
 1. 1'den 5'e kadar numaralanmış, 5 eşit parçalı bir çark.
-2. C, H, A, N, C ve E harflerini taşıyan altı eşit karttan bir kart.
+2. S, A, Y, M, A ve K harflerini taşıyan altı eşit karttan bir kart.
 3. Okulun önünden geçecek bir sonraki arabanın rengi.
 :::
 
@@ -31,8 +31,8 @@ Bir çarkın 8 eşit parçası var: 4'ü mavi, 3'ü beyaz, 1'i siyah. 0'dan 1'e 
 :::
 
 ::: exercise exr:prb-not1 {level=1}
-1. $P(A) = 0.35$. $P(\text{değil } A)$ değerini bulun.
-2. $P(\text{değil } B) = \tfrac{3}{8}$. $P(B)$ değerini bulun.
+1. $P(A) = 0.35$. $P(A \text{ değil})$ değerini bulun.
+2. $P(B \text{ değil}) = \tfrac{3}{8}$. $P(B)$ değerini bulun.
 3. Yarın yağmur yağma olasılığı $\%70$. Yağmur yağmama olasılığı kaçtır?
 :::
 
@@ -45,7 +45,7 @@ Bir çarkın $\tfrac{1}{2}$'i kırmızı, $\tfrac{1}{3}$'i mavi ve $\tfrac{1}{6}
 :::
 
 ::: exercise exr:prb-word {level=2}
-PROBABILITY sözcüğünün on bir harfi eşit kartlara yazılıyor ve rastgele bir kart alınıyor. $P(\text{B})$, $P(\text{ünlü})$ ve $P(\text{ünlü değil})$ değerlerini bulun. Ünlüler olarak A, E, I, O ve U harflerini alın.
+OLASILIK sözcüğünün sekiz harfi eşit kartlara yazılıyor ve rastgele bir kart alınıyor. $P(\text{L})$, $P(\text{ünlü})$ ve $P(\text{ünlü değil})$ değerlerini bulun.
 :::
 
 ::: exercise exr:prb-sums {level=2}

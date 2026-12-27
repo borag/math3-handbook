@@ -43,7 +43,7 @@ Bir okul, öğrencilerinin en sevdiği sporu öğrenmek istiyor. Hangi seçme yo
 :::
 
 ::: exercise exr:smp-mean-est {level=1}
-Rastgele seçilen 8 öğrenci okula gitmek için 12, 5, 20, 8, 15, 10, 25 ve 9 dakika harcıyor. Okulun bütün öğrencileri için bu sürenin aritmetik ortalamasını tahmin edin.
+Rastgele seçilen 8 öğrenci okula 12, 5, 20, 8, 15, 10, 25 ve 9 dakikada gidiyor. Okulun bütün öğrencileri için bu sürenin aritmetik ortalamasını tahmin edin.
 :::
 
 ::: exercise exr:smp-parts-mean {level=2}
@@ -63,7 +63,7 @@ Bir haber sitesi okuyucularına soruyor: “Kasabamız yeni bir yüzme havuzu ya
 :::
 
 ::: exercise exr:smp-plan {level=2}
-Bir okulda 450 öğrenci var. Rastgele rakamlar tablosuyla 30 öğrencilik rastgele bir örneklemi nasıl seçeceğinizi adım adım planlayın.
+Bir okulda 450 öğrenci var. Rastgele rakam tablosuyla 30 öğrencilik rastgele bir örneklemi nasıl seçeceğinizi adım adım planlayın.
 :::
 
 ::: exercise exr:smp-two-estimates {level=2}
@@ -109,6 +109,6 @@ Bir evrenin toplamı $S$ olan $N$ değeri var. 2 üyeli bütün örneklemlerin a
 ## Konuşalım
 
 - İnsanlar bir ankete her zaman doğru cevap vermez, örneğin ödev süreleri konusunda. Bu bir yanlılık türü mü? Bir anket dürüst cevapları nasıl kolaylaştırabilir?
-- Bir arkadaşınıza sınıfınızdan 5 öğrencilik rastgele bir örneklemi önce kartlarla, sonra rastgele rakamlar tablosuyla nasıl seçeceğini öğretin.
+- Bir arkadaşınıza sınıfınızdan 5 öğrencilik rastgele bir örneklemi önce kartlarla, sonra rastgele rakam tablosuyla nasıl seçeceğini öğretin.
 - Bir televizyon programı şöyle diyor: “Telefon eden izleyicilerimizin $\%80$'i katılıyor.” Ülkenin $\%80$'inin katıldığına inanmadan önce hangi soruları sorarsınız?
 - Küçük proje: bir kitaptaki sözcüklerin harf sayısının aritmetik ortalamasını tahmin edin. Rastgele rakamlarla sayfa ve satır seçerek önce 5 sözcüklük, sonra 20 sözcüklük rastgele bir örneklem alın. İki tahmini sınıf arkadaşlarınızınkilerle karşılaştırın.

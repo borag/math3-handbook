@@ -16,7 +16,7 @@ Biliyor musunuz? Tukey, bir bilgisayarın sakladığı 0 ya da 1 için İngilizc
 
 ## Buradan nereye
 
-Bölüm 6, büyük bir gruptan örneklemler alır ve bunların ortancalarının ve çeyreklerinin ne kadar değiştiğini sorar. Birçok örneklemin paralel kutu grafikleri bunu bir bakışta gösterir. İstatistiğe ayrılmış sonraki ciltlerde kutu grafikleri birkaç grubu aynı anda karşılaştırır ve soru, iki grup arasındaki bir farkın rastlantının vereceğinden büyük olup olmadığına dönüşür. 1.5 × IQR kuralı, aykırı değerler için kullanılan birkaç kuraldan biridir. Sonraki ciltlerde, bunun yerine aritmetik ortalamayı ve standart sapmayı kullanan bir kuralla karşılaşacaksınız.
+Bölüm 6, büyük bir gruptan örneklemler alır ve bunların ortancalarının ve çeyreklerinin ne kadar değiştiğini sorar. Birçok örneklemin paralel kutu grafikleri bunu bir bakışta gösterir. İstatistiğe ayrılmış sonraki ciltlerde kutu grafikleri birkaç grubu aynı anda karşılaştırır ve soru, iki grup arasındaki bir farkın rastlantının vereceğinden büyük olup olmadığına dönüşür. 1.5 × çeyrekler açıklığı kuralı, aykırı değerler için kullanılan birkaç kuraldan biridir. Sonraki ciltlerde, bunun yerine aritmetik ortalamayı ve standart sapmayı kullanan bir kuralla karşılaşacaksınız.
 
 ## Başka kitaplar
 
