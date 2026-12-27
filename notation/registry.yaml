@@ -352,6 +352,9 @@ symbols:
         meaning: 'the action of a permutation w on X^{\otimes n}, as P_w'
       - scope: F8/09-fraisse-limits
         meaning: 'the Paley graph on \mathbb{F}_q, as P_q'
+      - scope: N24/08-riemann-hilbert
+        meaning: 'on a closed curve P_\pm = \frac12(I \pm S), the projections with P_+ + P_- = I; on the circle P_+ keeps the frequencies n \ge 0'
+        concept: singular-cauchy-operator
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -1228,6 +1231,8 @@ symbols:
         meaning: 'the Cameron-Martin space of absolutely continuous h with h(0) = 0 and h'' in L^2[0, 1]'
       - scope: N15/02-hartogs-extension
         meaning: 'the Hartogs figure, the points (z, w) of the bidisc with \lvert z \rvert < a or \lvert w \rvert > b, and its general form'
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the operator of Schwarz on the circle: Hw is holomorphic in the disc, has the real part w on the circle, and \operatorname{Im}(Hw)(0) = 0'
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1395,6 +1400,9 @@ symbols:
         meaning: 'the shift T(z) on H^2, the multiplication by z'
         concept: shift-operator
       - scope: N24/07-singular-equations
+        meaning: 'the singular Cauchy operator on a closed curve, with S^2 = I'
+        concept: singular-cauchy-operator
+      - scope: N24/08-riemann-hilbert
         meaning: 'the singular Cauchy operator on a closed curve, with S^2 = I'
         concept: singular-cauchy-operator
 
@@ -2837,6 +2845,8 @@ symbols:
         meaning: 'the map whose zeros are the hypothesis, or the skewness of a law'
       - scope: N24/06-cauchy-plemelj
         meaning: 'the parametrization of the closed curve \Gamma, with the period 2\pi'
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the parametrization of the closed curve \Gamma, with the period 2\pi; in the section on arcs an exponent'
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -3167,6 +3177,9 @@ symbols:
         meaning: 'the vector \sum_j e_j \otimes e_j of H \otimes H for an orthonormal basis e_j'
       - scope: N24/05-boundary-integral-equations
         meaning: 'the inside of the closed curve \Gamma; the outside is \Omega'''
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the Cauchy integral of \log(t^{-\kappa} G), whose exponential gives the canonical solution'
+        concept: canonical-solution-rh
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -4695,6 +4708,8 @@ symbols:
         meaning: 'the discriminant of a Weierstrass polynomial, a holomorphic function of z'''
       - scope: A15/01-permutation-groups
         meaning: 'an orbital, an orbit of a permutation group on the ordered pairs of points'
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the matrix function G - I for a coefficient G near the unit matrix I'
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -5501,6 +5516,8 @@ symbols:
       - scope: N24/07-singular-equations
         meaning: 'a regularizer of the operator A = aI + bS + K'
         concept: regularizer
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the set of the ends of an arc at which a solution must be almost bounded'
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -5954,6 +5971,9 @@ symbols:
       - scope: P5/12-multiuser-channels
         meaning: 'the function \frac12 \log(1 + t), the capacity for the ratio t of the powers'
         concept: gaussian-channel
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the Cauchy integral as an operator, C\varphi = \Phi'
+        concept: cauchy-type-integral
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -6465,6 +6485,8 @@ symbols:
         meaning: 'the group scheme of the n-th roots of unity, as \mu_n, with the points r in R with r^n = 1'
       - scope: F8/09-fraisse-limits
         meaning: 'the fraction of the graphs on {1, ..., n} in which a sentence \sigma holds, as \mu_n(\sigma)'
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the moments of g/X^+, the integrals of g/X^+ \tau^m over \Gamma, as \mu_m'
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -7007,6 +7029,9 @@ symbols:
         meaning: the geodesic with the velocity v at the time 0, as gamma_v
       - scope: N16/04-mixing
         meaning: 'the upper limit of the modulus of the means of the inner products of u_{n+h} and u_n, as \gamma_h'
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the exponents of the canonical solution at the ends of an arc, as \gamma_a and \gamma_b'
+        concept: canonical-solution-rh
   - latex: '\kappa_{.}(.)'
     meaning: the relative condition number kappa_f(x) of a function f at x
     concept: relative-condition-number
@@ -7123,6 +7148,8 @@ symbols:
       - scope: N24/07-singular-equations
         meaning: 'the finite Hilbert transform, 1/\pi times the principal value of the integral of \varphi(t)/(t - x) over (-1, 1)'
         concept: finite-hilbert-transform
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the operator F \mapsto -P_-(\Delta F) on the matrix functions on the circle'
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -7336,6 +7363,9 @@ symbols:
         meaning: 'the rate of a Poisson process'
       - scope: F14/09-representation-categories
         meaning: 'a left integral of the dual Hopf algebra, a linear form on H'
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the direction in Hilbert''s boundary value problem, a function on the circle without zeros'
+        concept: hilbert-boundary-problem
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -8323,6 +8353,9 @@ symbols:
         meaning: 'the curvature of the closed curve \Gamma'
       - scope: N24/07-singular-equations
         meaning: 'a constant of the elastic material around a crack'
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the index of the coefficient G of a Riemann-Hilbert problem, \operatorname{wind} G'
+        concept: index-of-coefficient
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -8682,6 +8715,8 @@ symbols:
         meaning: 'the opening of a crack, as \delta(x)'
       - scope: N15/08-analytic-sets
         meaning: 'the discriminant of the Weierstrass polynomial of the first dependent coordinate, a function of z'''
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the largest value of the norm |\Delta(t)| on the circle'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -11825,6 +11860,9 @@ symbols:
       - scope: N24/06-cauchy-plemelj
         meaning: 'the Cauchy integral of a density \varphi, a function off \Gamma'
         concept: cauchy-type-integral
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the unknown function of a Riemann-Hilbert problem, holomorphic off \Gamma'
+        concept: riemann-hilbert-problem
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -12450,6 +12488,8 @@ symbols:
       - scope: G16/08-contact-manifolds
         meaning: 'a Liouville vector field, a field with L_Z\omega = \omega'
         concept: liouville-vector-field
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the function (a + b)X^+ = (a - b)X^- on \Gamma'
   - latex: 'd_M(., .)'
     meaning: the Mahalanobis distance of two points for a positive definite covariance S
     concept: mahalanobis-distance
@@ -12486,6 +12526,9 @@ symbols:
         concept: strong-szego-limit-theorem
       - scope: F8/08-omitting-types
         meaning: 'the Gödel sentence of PA'
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the coefficient of a Riemann-Hilbert problem, a function or a matrix function on \Gamma without zeros of the determinant'
+        concept: riemann-hilbert-problem
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -12675,6 +12718,8 @@ symbols:
         meaning: 'the number of integers up to N^2 without a prime factor above y'
       - scope: T8/05-gelfond-schneider
         meaning: 'the interpolation determinant with all points multiplied by z, as \Psi(z)'
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the Cauchy integral of g/X^+'
   # G5 Algebraic Topology, Chapter 8
   - latex: '\deg . |_{.}'
     meaning: the local degree of a map f at an isolated point x of the preimage of a point, as deg f|_x
@@ -13069,6 +13114,8 @@ symbols:
         meaning: 'the harmonic polynomials of degree l on R^3, as \mathcal{H}_l'
       - scope: P6/08-martingale-representation
         meaning: 'the Wiener chaos of order n, the space of the multiple integrals I_n(f), as \mathcal{H}_n'
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the matrix functions in L^2 on the circle with frequencies n \ge 0 only, or n < 0 only, as \mathcal{H}_+ and \mathcal{H}_-'
   - latex: 'z(.)'
     meaning: the random Fourier features of a point x, a vector in R^D whose inner products approximate the Gaussian kernel
     concept: random-fourier-features
@@ -13137,6 +13184,9 @@ symbols:
     local:
       - scope: T2/10-dedekind-zeta
         meaning: the density of the ideals of one class of a number field K, as \kappa_K
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the partial indices of a matrix function G on \Gamma, as \kappa_j'
+        concept: partial-indices
   - latex: '\operatorname{ht}(.)'
     meaning: the height of a border strip gamma, its number of rows minus one
     concept: border-strip
@@ -13503,6 +13553,9 @@ symbols:
         meaning: the high-pass filter of the wavelet
       - scope: G9/01-sard-theorem
         meaning: 'the function of class C^1 with g(C) = K and g'' = 0 on C'
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the right side of a Riemann-Hilbert problem \Phi^+ = G\Phi^- + g'
+        concept: riemann-hilbert-problem
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -13815,6 +13868,9 @@ symbols:
         meaning: 'the set of the irrational numbers in (0, 1)'
       - scope: D14/08-quantum
         meaning: the Pauli gate that flips a letter
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the canonical solution of a homogeneous Riemann-Hilbert problem, with the limits X^+ and X^- on \Gamma'
+        concept: canonical-solution-rh
   - latex: 'h_s'
     meaning: a one-parameter group of maps of the configuration space, with the parameter s
     volume: C8
@@ -14012,6 +14068,8 @@ symbols:
         meaning: 'a closed curve of class C^2 in the plane, and in the section on surfaces a closed surface'
       - scope: N24/06-cauchy-plemelj
         meaning: 'a closed curve of class C^2 with positive direction'
+      - scope: N24/08-riemann-hilbert
+        meaning: 'a closed curve of class C^2 with its inside on the left, and in the section on arcs an arc of this class'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -14203,6 +14261,9 @@ symbols:
       - scope: N24/06-cauchy-plemelj
         meaning: 'the limits of the Cauchy integral \Phi on \Gamma from the left'
         concept: sokhotski-plemelj-formulas
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the limits on \Gamma from the left of a function that is holomorphic off \Gamma'
+        concept: riemann-hilbert-problem
   - latex: '\Phi^-'
     meaning: the set of the negative roots of a root system Phi for a base
     concept: positive-root
@@ -14211,6 +14272,9 @@ symbols:
       - scope: N24/06-cauchy-plemelj
         meaning: 'the limits of the Cauchy integral \Phi on \Gamma from the right'
         concept: sokhotski-plemelj-formulas
+      - scope: N24/08-riemann-hilbert
+        meaning: 'the limits on \Gamma from the right of a function that is holomorphic off \Gamma'
+        concept: riemann-hilbert-problem
   - latex: 'G_2'
     meaning: the root system of rank 2 with twelve roots
     concept: root-system
@@ -19927,3 +19991,8 @@ symbols:
     meaning: 'the part of an analytic set over the points at which the discriminant \delta is not 0'
     concept: local-parametrization-theorem
     volume: N15
+  # N24 Integral Equations, Chapter 8
+  - latex: '\operatorname{wind} .'
+    meaning: 'the number of turns around 0 of a continuous function without zeros on a closed curve'
+    concept: index-of-coefficient
+    volume: N24
