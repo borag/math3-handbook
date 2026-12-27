@@ -1,7 +1,7 @@
 ---
 title: Hesaplama
 source: content/F9-forcing/01-models-absoluteness/09-absm-computing.md
-source_hash: "ab0daa7a"
+source_hash: "5ebaf4a7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Program, tek bir cümleden oluşan aksiyomları değerlendirir. Ayırma ve yerin
 ::: proposition prop:absm-finite-models (Sonlu bir geçişken kümede aksiyomlar)
 $M$ boş olmayan sonlu bir geçişken küme olsun.
 
-1. Her $x \in M$ için parametresiz öyle bir $\delta_x(v)$ formülü vardır ki $x$, $M$'nin $\delta_x^M(x)$ koşulunu sağlayan biricik elemanıdır.
+1. Her $x \in M$ için parametresiz öyle bir $\delta_x(v)$ formülü vardır ki $M$'nin $\delta_x^M(v)$ koşulunu sağlayan biricik $v$ elemanı $x$'tir.
 2. Ayırma aksiyomu $M$'de ancak ve ancak $M$'nin her elemanının her alt kümesi $M$'de ise doğrudur.
 3. Çiftleme, kuvvet kümesi ve sonsuzluk aksiyomları $M$'de yanlıştır. Yerine koyma aksiyomu $M$'de yalnızca $M = \{0\}$ için doğrudur.
 :::

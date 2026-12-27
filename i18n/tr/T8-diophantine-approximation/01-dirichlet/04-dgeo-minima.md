@@ -1,7 +1,7 @@
 ---
 title: Ardışık minimumlar
 source: content/T8-diophantine-approximation/01-dirichlet/04-dgeo-minima.md
-source_hash: "8b253cf0"
+source_hash: "dc955459"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,14 +35,14 @@ Minimumlar vardır ve öyle doğrusal bağımsız $v_1, \dots, v_n \in \Lambda$ 
 :::
 
 ::: proof
-Her $tK$ sınırlıdır, bu yüzden $\Lambda$'nın sonlu sayıda noktasını içerir. $v_1, v_2, \dots$ vektörlerini sırayla seçin: $v_i$, $\Lambda$'nın $v_1, \dots, v_{i-1}$ vektörlerinin $V_{i-1}$ germesi dışında kalan ve $|v_i|_K$ normu olabilecek en küçük değerde olan bir vektörüdür. $i \leq n$ için böyle bir vektör vardır, çünkü $\Lambda$, $\mathbb{R}^n$ uzayını gerer. $v_{i+1}$ de $V_{i-1}$ dışında olduğundan $|v_i|_K \leq |v_{i+1}|_K$ olur. Demek ki $t = |v_i|_K$ için $tK$ cismi $i$ tane bağımsız vektör içerir. $t < |v_i|_K$ için, $v_i$'nin seçimi gereğince $\Lambda$'nın $tK$ içindeki bütün vektörleri $V_{i-1}$ içindedir, bu yüzden bunların hiçbir $i$ tanesi bağımsız değildir. Bu, $\lambda_i = |v_i|_K$ eşitliğini ve son iddiayı ispatlar.
+Her $tK$ sınırlıdır, bu yüzden $\Lambda$'nın sonlu sayıda noktasını içerir. $v_1, v_2, \dots$ vektörlerini sırayla seçin: $v_i$, $\Lambda$'nın $v_1, \dots, v_{i-1}$ vektörlerinin $U_{i-1}$ germesi dışında kalan ve $|v_i|_K$ normu olabilecek en küçük değerde olan bir vektörüdür. $i \leq n$ için böyle bir vektör vardır, çünkü $\Lambda$, $\mathbb{R}^n$ uzayını gerer. $v_{i+1}$ de $U_{i-1}$ dışında olduğundan $|v_i|_K \leq |v_{i+1}|_K$ olur. Demek ki $t = |v_i|_K$ için $tK$ cismi $i$ tane bağımsız vektör içerir. $t < |v_i|_K$ için, $v_i$'nin seçimi gereğince $\Lambda$'nın $tK$ içindeki bütün vektörleri $U_{i-1}$ içindedir, bu yüzden bunların hiçbir $i$ tanesi bağımsız değildir. Bu, $\lambda_i = |v_i|_K$ eşitliğini ve son iddiayı ispatlar.
 :::
 
 ::: example ex:dgeo-minima-plane (Düzlemde iki minimum)
 $\Lambda = \mathbb{Z}(2, -1) + \mathbb{Z}(3, 1)$ kafesinin eş hacmi $5$'tir. $K$, $\frac{x^2}4 + y^2 \leq 1$ elipsi olsun. Buna göre $|(x, y)|_K^2 = \frac{x^2}4 + y^2$ olur. $\Lambda$'nın sıfırdan farklı noktalarındaki en küçük değerler, $\pm(2, -1)$ noktalarında $2$ ve $\pm(3, 1)$ noktalarında $3.25$ değerleridir. Demek ki $\lambda_1 = \sqrt2 = 1.41\ldots$ ve $\lambda_2 = \sqrt{3.25} = 1.80\ldots$ olur.
 :::
 
-@fig:dgeo-minima iki elipsi gösteriyor. Burada iki vektör $\Lambda$'nın bir tabanıdır ve bu, düzlemdeki her kafes ve her elips için doğrudur (@exr:dgeo-plane-basis). Daha yüksek boyutlarda ise doğru olmaz.
+@fig:dgeo-minima iki elipsi gösteriyor. Burada iki vektör $\Lambda$'nın bir tabanıdır ve bu, düzlemdeki her kafes ve her elips için doğrudur (@exr:dgeo-plane-basis). $4$ ve daha yüksek boyutlarda ise doğru olmaz (@exr:dgeo-four).
 
 ::: figure fig:dgeo-minima {fig=t8-dgeo-minima width=0.8}
 @ex:dgeo-minima-plane içindeki kafes ve $K$ elipsi. $\lambda_1K$ elipsi bir çift kafes noktasına, $\lambda_2K$ ise yeni bir yönde ikinci bir çifte değer.

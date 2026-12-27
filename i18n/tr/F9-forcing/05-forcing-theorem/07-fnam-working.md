@@ -1,7 +1,7 @@
 ---
 title: Adlarla nasıl çalışılır
 source: content/F9-forcing/05-forcing-theorem/07-fnam-working.md
-source_hash: "6dbe8b79"
+source_hash: "3b01f5e4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Bir $\{q_0, q_1, q_2\}$ antizinciri üzerinde karıştırma. $q_i$'nin altında 
 
 ## Maksimum ilkesi
 
-$p \Vdash \exists x\, \varphi(x)$ ise her genişlemede bir tanık vardır. Farklı filtreler farklı tanıklar gerektirebilir ve @cor:fnam-rules içindeki kural yalnızca yoğun bir koşullar kümesi için bir ad verir. Karıştırmayla hepsi için ortak bir ad elde ederiz. Buna **zorlamanın maksimum ilkesi** (maximum principle of forcing) denir.
+$p \Vdash \exists x\, \varphi(x)$ ise $p \in G$ olan her $M[G]$ genişlemesinde bir tanık vardır. Farklı filtreler farklı tanıklar gerektirebilir ve @cor:fnam-rules içindeki kural yalnızca yoğun bir koşullar kümesi için bir ad verir. Karıştırmayla hepsi için ortak bir ad elde ederiz. Buna **zorlamanın maksimum ilkesi** (maximum principle of forcing) denir.
 
 ::: lemma lem:fnam-maximum (Maksimum ilkesi)
 $p \in \mathbb{P}$ olsun, $\varphi(x, \bar{y})$ bir formül olsun ve $\bar{\tau}$, $M^{\mathbb{P}}$'de adlar olsun. $p \Vdash \exists x\, \varphi(x, \bar{\tau})$ ise $p \Vdash \varphi(\pi, \bar{\tau})$ olacak şekilde bir $\pi \in M^{\mathbb{P}}$ adı vardır.

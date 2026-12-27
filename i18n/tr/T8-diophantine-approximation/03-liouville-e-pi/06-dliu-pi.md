@@ -1,7 +1,7 @@
 ---
 title: $\pi$ aşkındır
 source: content/T8-diophantine-approximation/03-liouville-e-pi/06-dliu-pi.md
-source_hash: "c917d69a"
+source_hash: "0bf2de01"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ $$ \lvert J\rvert \leq nBe^B \cdot l^{np-1}B^{p-1}M^p \leq C^p $$
 Burada $C$; $n$, $l$, $B$ ve $M$'ye bağlı olan, ama $p$'ye bağlı olmayan bir sabittir. Büyük bir $p$ asalı için $C^p < (p-1)!$ olur ve bu bir çelişkidir.
 :::
 
-Yeni olan nokta, hiçbir $F(\beta_j)$'nin tek başına bir tam sayı olmamasıdır. Yalnızca hepsinin toplamı bir tam sayıdır, çünkü bu toplam simetriktir.
+Yeni olan nokta, tek bir $F(\beta_j)$'nin tam sayı olmasının gerekmemesidir. Ama hepsinin toplamı bir tam sayıdır, çünkü bu toplam simetriktir.
 
 ::: example ex:dliu-root-ten ($\pi$, 10'un kareköküne eşit midir?)
 $\sqrt{10} = 3.162\ldots$ sayısı $\pi$'ye yakındır. İspatı $\pi = \sqrt{10}$ varsayımı için izleyelim. $i\sqrt{10}$'un eşlenikleri $\pm i\sqrt{10}$'dur, bu yüzden $d = 2$ olur. Dört toplam $0$, $i\sqrt{10}$, $-i\sqrt{10}$ ve $0$'dır. Bunların ikisi $0$'dır, bu yüzden $A = 2$ ve $n = 2$ olur ve şunlar elde edilir:

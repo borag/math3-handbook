@@ -1,7 +1,7 @@
 ---
 title: Her şeyin bir iyi sıralaması
 source: content/F9-forcing/03-choice-gch-in-l/02-gchl-order.md
-source_hash: "91bc4486"
+source_hash: "ac55a020"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Madde 1 ve 2'yi birlikte, $\alpha$ üzerinde tümevarımla ispatlarız. $\alpha 
 
 *Ardıl adımı.* İddialar $\alpha$ için geçerli olsun. $x = D(L_\alpha, \varphi_x, a_x)$ olduğundan $(\varphi_x, a_x)$ ikilisi $x$'i belirler. Dolayısıyla $x \mapsto (\varphi_x, a_x)$, $L_{\alpha + 1} \setminus L_\alpha$ kümesinden, bir kod ile bir sonlu diziden oluşan ikililerin kümesine birebir bir fonksiyondur. Durum 3 ve 4 ikililerin sözlük sıralamasını verir ve bu bir iyi sıralamadır. Demek ki yeni elemanlar iyi sıralanmıştır. Durum 1 ve 2 gereğince eski elemanlar, $<_\alpha$ sırasıyla, bunlardan önce gelir. Dolayısıyla $<_{\alpha + 1}$, bir iyi sıralama ile onun ardından gelen başka bir iyi sıralamadan oluşur. Bu bir iyi sıralamadır ve $L_\alpha$ onun bir başlangıç dilimidir. $\beta < \alpha$ için $L_\beta$ kümesi $L_\alpha$'nın, dolayısıyla $L_{\alpha + 1}$'in bir başlangıç dilimidir.
 
-*Limit adımı.* $\lambda$ bir limit ordinal olsun. $\lambda$'nın altında madde 2 gereğince $<_\alpha$ sıralamaları birbirini genişletir. Dolayısıyla birleşim $L_\lambda$'nın bir tam sıralamasıdır ve $\alpha < \lambda$ olan her $L_\alpha$ bir başlangıç dilimidir. $S \subseteq L_\lambda$ boş olmayan bir küme olsun. O zaman en az bir $\alpha < \lambda$ için $S \cap L_\alpha$ boş değildir. Bunun $<_\alpha$ için en küçük elemanı $S$'nin en küçük elemanıdır, çünkü $S$'nin öbür bütün elemanları $L_\alpha$'dan sonra gelir.
+*Limit adımı.* $\lambda$ bir limit ordinal olsun. $\lambda$'nın altında madde 2 gereğince $<_\alpha$ sıralamaları birbirini genişletir. Dolayısıyla birleşim $L_\lambda$'nın bir tam sıralamasıdır ve $\alpha < \lambda$ olan her $L_\alpha$ bir başlangıç dilimidir. $S \subseteq L_\lambda$ boş olmayan bir küme olsun. O zaman en az bir $\alpha < \lambda$ için $S \cap L_\alpha$ boş değildir. Bunun $<_\alpha$ için en küçük elemanı $S$'nin en küçük elemanıdır, çünkü $S$'nin $L_\alpha$ dışındaki bütün elemanları $L_\alpha$'daki elemanlarından sonra gelir.
 
 *Madde 3.* Limit adımındaki akıl yürütme, bütün ordinaller üzerinden alınan birleşim için de işler. $x \in L_\alpha$ ise bütün $z <_{\mathbf{L}} x$ elemanları $L_\alpha$'dadır, dolayısıyla ayırma gereğince bir küme oluştururlar.
 :::

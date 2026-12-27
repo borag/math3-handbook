@@ -1,7 +1,7 @@
 ---
 title: Baker'in logaritmalarda doğrusal formlar teorisi
 source: content/T8-diophantine-approximation/06-linear-forms-in-logarithms/index.md
-source_hash: "ea169671"
+source_hash: "e8cb8d54"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,4 +23,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bölüm 5'ten [[siegel-lemma|Siegel lemması]] (@cor:dgsc-siegel-number-field) ve [[liouville-inequality|Liouville eşitsizliği]] (@lem:dgsc-liouville) gerekir. T2'den bir [[number-field|sayı cisminin]] yerleri (@thm:padl-places) ve [[continued-fraction|sürekli kesirler]] gerekir. N5'ten maksimum ilkesi (@thm:cif-maximum-modulus) gerekir.
+Bölüm 3'ten $\pi$'nin aşkınlığı (@thm:dliu-pi) gerekir. Bölüm 5'ten [[siegel-lemma|Siegel lemması]] (@cor:dgsc-siegel-number-field) ve [[liouville-inequality|Liouville eşitsizliği]] (@lem:dgsc-liouville) gerekir. T2'den bir [[number-field|sayı cisminin]] yerleri (@thm:padl-places), T1'den [[continued-fraction|sürekli kesirler]] gerekir. N5'ten maksimum ilkesi (@thm:cif-maximum-modulus) gerekir.

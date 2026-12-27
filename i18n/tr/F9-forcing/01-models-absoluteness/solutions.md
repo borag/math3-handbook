@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F9-forcing/01-models-absoluteness/solutions.md
-source_hash: "5d44cb82"
+source_hash: "a5216367"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ Böyle bir küme sonlu ve boş olmayan bir küme olamaz. $a$, sonlu geçişken b
 
 ::: solution exr:absm-onto
 “$f$ bir fonksiyondur” @prop:absm-basic-notions gereğince $\Delta_0$'dır. Genel olarak, $f$'deki bir ikilinin bir koordinatı üç sınır gerektirir. Formülün geri kalanı, $f$'deki her ikilinin $a$'dan $b$'ye gittiğini, her $x \in a$'nın bir değeri olduğunu ve her $y \in b$'nin bir değer olduğunu söyler:
-$$ \forall p \in f\ \exists x \in a\ \exists y \in b\ (p = (x, y)) \ \wedge\ \forall x \in a\ \exists p \in f\ \exists y \in b\ (p = (x, y)) \ \wedge\ \forall y \in b\ \exists p \in f\ \exists x \in a\ (p = (x, y)) . $$
+$$ \begin{aligned} &\forall p \in f\ \exists x \in a\ \exists y \in b\ (p = (x, y)) \\ &\wedge\ \forall x \in a\ \exists p \in f\ \exists y \in b\ (p = (x, y)) \\ &\wedge\ \forall y \in b\ \exists p \in f\ \exists x \in a\ (p = (x, y)) . \end{aligned} $$
 Burada sınırlar $a$ ve $b$'dir, çünkü üç kümenin üçü de verilmiştir.
 
 Örnek için $a = b = 1$ ve $f = \{(0, 0)\}$ olsun; bu $f$, $1$'i $1$ üzerine örten olarak götürür. $M' = \{0, 1, f\}$ olsun. $f$'nin tek elemanı $(0, 0) = \{1\}$ ikilisidir ve bu ikili $M'$'de değildir. O hâlde $M'$'nin içinden bakıldığında $f$ kümesi boştur. $y = 0 \in b$ için $M'$'de hiçbir $p \in f$ yoktur ve son kısım yanlıştır.

@@ -1,0 +1,27 @@
+---
+title: Testin cevapları
+source: content/F9-forcing/99-back/01-f9-answers.md
+source_hash: "5a5c3d29"
+translator: agent:tr-claude-opus-5-6-2026-12
+reviewed_by: ""
+---
+
+## Hazır mısınız?
+
+Bunlar, kitabın başındaki @sec:f9-are-you-ready kısmının cevaplarıdır. Her cevaptan sonra parantez içinde, o beceriyi öğreten daha önceki bir kitabın kısmı belirtilir. Bir soruyu yapamadıysanız o kısmı okuyun, sonra soruyu yeniden çözün.
+
+1. $x$'in her elemanı $x$'in bir alt kümesidir, dolayısıyla $x$ geçişkendir. Bir ordinal değildir, çünkü $\{\{\emptyset\}\}$ elemanı geçişken değildir: bu elemanın $\{\emptyset\}$ elemanı vardır ama $\emptyset$ elemanı yoktur. Üç elemanın rankları 0, 1 ve 2'dir, dolayısıyla $x$'in rankı 3'tür. (F3, Kısım 2.4, 3.4 ve 10.2.)
+2. Boş olmayan her alt kümenin bir minimal elemanı vardır: $a$, $b$, $c$ içinden o alt kümede bulunan ilk eleman. Üç elemanın öncüllerinin kümeleri $\emptyset$, $\{a\}$ ve $\{b\}$'dir ve bunlar birbirinden farklıdır. Çöküş $a$'yı $\emptyset$'ye, $b$'yi $\{\emptyset\}$'ye ve $c$'yi $\{\{\emptyset\}\}$'ye gönderir ve görüntüsü Soru 1'deki $x$ kümesidir. $a \mathrel{E} c$ de varsa $c$ noktası $\{\emptyset, \{\emptyset\}\} = 2$'ye gider ve görüntü 3 ordinalidir. (F3, Kısım 4.6.)
+3. Yerine koyma aksiyomu sağlanmaz. $n \mapsto \omega + n$ fonksiyonu, $V_{\omega + \omega}$'nın $\omega$ elemanı üzerinde bir formülle tanımlanır ve bütün değerleri $V_{\omega + \omega}$ içindedir. Değerlerin kümesinin rankı $\omega + \omega$'dır, dolayısıyla bu küme bir eleman değildir. (F3, Kısım 10.4.)
+4. $\aleph_2$ tane sonlu alt küme vardır, çünkü her $n \ge 1$ için $\aleph_2^n = \aleph_2$ olur. Sayılabilir alt kümelerin sayısı $\aleph_2^{\aleph_0}$'dır. Hausdorff formülüne göre bu sayı $\aleph_2 \cdot \aleph_1^{\aleph_0}$'dır ve CH altında $\aleph_2 \cdot 2^{\aleph_0} = \aleph_2$ olur. (F3, Kısım 6.4, 6.6 ve 8.6.)
+5. $2^{\aleph_0} \le \aleph_1^{\aleph_0} \le (2^{\aleph_0})^{\aleph_0} = 2^{\aleph_0}$ olduğundan ilk ikisi eşittir. Her ikisi de en çok $2^{\aleph_1}$'dir. GCH altında bunlar $\aleph_1$'dir ve $2^{\aleph_1} = \aleph_2$ daha büyüktür. (F3, Kısım 6.5 ve 8.6.)
+6. Kofinaliteler $\omega$, $\omega_1$ ve $\aleph_{\omega + 1}$'dir. $2^{\aleph_0}$'ın kofinalitesi sayılamazdır, dolayısıyla yalnızca $\aleph_\omega$ dışlanır. (F3, Kısım 8.1, 8.2 ve 8.4.)
+7. Sayılabilir limit ordinaller $\omega_1$ içinde bir club oluşturur, dolayısıyla durağan bir kümedir. Fodor lemması gereğince $f$ durağan bir küme üzerinde sabittir. $\omega_1$'in durağan bir alt kümesi sınırsızdır, dolayısıyla sayılamazdır. (F3, Kısım 9.4-9.6.)
+8. Sağlamlık gereğince, ZFC'nin $\varphi$'nin yanlış olduğu bir modeli yeterlidir. $\varphi$'nin ispatı yoksa ZFC ile $\neg\varphi$ birlikte tutarlıdır ve tamlık teoremi bunun bir modelini verir. ZFC tutarlıysa bir modeli olduğunu ispatlayamaz. Böyle bir ispat, ikinci eksiklik teoremine aykırı olarak, ZFC'nin kendi tutarlılığını gösterirdi. (F2, Kısım 6.5, 7.5 ve 11.6.)
+9. Hayır. “$x$ ile $y$ arasında bir nokta vardır” formülü 0 ve 2 için $\mathbb{Z}$'de doğru, $2\mathbb{Z}$'de yanlıştır. İki sıralama arasındaki bir izomorfizma işe yaramaz, çünkü noktaların yerini değiştirir. Son sorunun cevabı, $\{\pi\}$ kümesiyle uygulanan aşağı doğru Löwenheim-Skolem teoremi gereğince evettir. (F2, Kısım 8.4 ve 8.5.)
+10. $n \mapsto n$ dizisinin sınıfını alın. Bu sınıf, $m$ sabitinin sınıfından büyüktür, çünkü $\{n : n > m\}$ kümesinin tümleyeni sonludur ve bu yüzden küme $U$'dadır. Her sonlu alt küme sınırlıdır, çünkü “bütün $x$ ve $y$ için, her ikisinden de büyük bir $z$ vardır” önermesi $(\omega, <)$ içinde, dolayısıyla Łoś teoremi gereğince ultrakuvvette de geçerlidir. (F2, Kısım 8.3.)
+11. $a \le b$ ise $a \wedge \neg b \le b \wedge \neg b = 0$ olur. $a \wedge \neg b = 0$ ise $a = (a \wedge b) \vee (a \wedge \neg b) = a \wedge b$ olur, dolayısıyla $a \le b$'dir. Cebirin 5 atomu, yani tek elemanlı kümeler, ve 32 elemanı vardır. (F2, Kısım 2.3 ve 2.4.)
+12. $\mathbb{Q}$, tek noktalı kümelerin sayılabilir bir birleşimidir ve bu kümelerin her biri hiçbir yerde yoğun değildir. İrrasyonel sayılar birinci kategoriden olsaydı $\mathbb{R}$, birinci kategoriden iki kümenin birleşimi olurdu ve bu yüzden birinci kategoriden olurdu. Baire kategori teoremi öyle olmadığını söyler. (N3, Kısım 9.1 ve 9.2.)
+13. Rasyonel sayıları $q_0, q_1, \ldots$ diye listeleyin ve $q_n$'nin çevresinde uzunluğu $2^{-n-1}/1000$ olan bir açık aralık alın. Toplam uzunluk $1/1000$'dir. Aynı yol her $\varepsilon > 0$ için işe yarar, dolayısıyla $\mathbb{Q}$ sıfır ölçülüdür. (N3, Kısım 13.1.)
+14. $k \ge n$ olmak üzere $x(k) = 1$ ise, $k$'ye kadar ($k$ dahil) $x$ ile aynı olan bütün noktalar $D_n$'dedir, dolayısıyla $D_n$ açıktır. Bir temel açık küme sonlu sayıda değeri belirler ve daha sonraki bir yerde 1 değerini seçebiliriz, dolayısıyla $D_n$ yoğundur. Bütün $D_n$'lerde bulunan noktalar, sonsuz sayıda 1 değeri olan noktalardır. Yalnızca sayılabilir sayıda noktanın sonlu sayıda 1 değeri vardır, dolayısıyla $D_n$'lerin hepsinde bulunan $2^{\aleph_0}$ nokta vardır. (G1, Kısım 11.2 ve 11.3.)
+15. $\mathbb{Q}$ bir Polonya uzayı değildir. Tek noktalı kapalı kümelerin sayılabilir bir birleşimidir ve bu kümelerin her birinin içi boştur. Bu, Baire kategori teoremine aykırıdır. $(0, 1)$ aralığı $\mathbb{R}$'ye homeomorftur ve ondan bir tam metrik alır. $\omega^\omega$'da, farklı iki noktanın ayrıldığı ilk yer $n$ ise bu noktaların uzaklığı $2^{-n}$ olsun. Bu metrik tamdır ve bir yerden sonra 0 olan diziler sayılabilir yoğun bir kümedir. (G1, Kısım 11.3.)

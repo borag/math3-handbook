@@ -1,0 +1,11 @@
+# The labels of figs/F9/f9-fpax-dictionary.py in Turkish.
+'Chapter 5': 'Bölüm 5'
+'Section 12.4': 'Kısım 12.4'
+'$\text{a poset } \mathbb{P} \text{ in } M$': '$M \text{ içinde bir } \mathbb{P} \text{ kısmi sıralı kümesi}$'
+'$\text{an algebra } \mathbb{B} = \operatorname{RO}(\mathbb{P})$': '$\text{bir } \mathbb{B} = \operatorname{RO}(\mathbb{P}) \text{ cebiri}$'
+'$\text{an entry } (\pi, p) \text{ of a name}$': '$\text{bir adın } (\pi, p) \text{ girdisi}$'
+'$\text{an entry } (\pi, e(p)) \text{ of a name}$': '$\text{bir adın } (\pi, e(p)) \text{ girdisi}$'
+'$\text{a dense set of conditions}$': '$\text{yoğun bir koşullar kümesi}$'
+'$\text{a join with the value } 1$': '$\text{değeri } 1 \text{ olan bir birleşim}$'
+'$\varphi \text{ is true in } M[G]$': '$\varphi,\ M[G] \text{ içinde doğrudur}$'
+'$\text{no word: there is no } G$': '$\text{karşılığı yok: } G \text{ yoktur}$'

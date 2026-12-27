@@ -1,0 +1,9 @@
+# The labels of figs/F9/f9-itma-opening.py in Turkish.
+'Do sets of this size have measure zero?': 'Bu büyüklükteki kümelerin ölçüsü sıfır mı?'
+'yes': 'evet'
+'not decided in ZFC': 'ZFC''de karara bağlanamaz'
+'yes under MA': 'MA altında evet'
+'no': 'hayır'
+'Do so many null sets have a null union?': 'Bu kadar sıfır kümesinin birleşimi de sıfır mı?'
+'Do so many functions have a bound': 'Bu kadar çok fonksiyonun, hemen hemen'
+'at almost all places?': 'her yerde geçerli bir sınırı var mı?'

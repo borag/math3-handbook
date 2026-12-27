@@ -1,7 +1,7 @@
 ---
 title: Minkowski'nin ikinci teoremi
 source: content/T8-diophantine-approximation/01-dirichlet/05-dgeo-second.md
-source_hash: "875861d1"
+source_hash: "26f3500b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,9 +22,9 @@ $v_1, \dots, v_n$, @prop:dgeo-minima-attained içindeki vektörler olsun.
 
 *Madde 1.* $K$ cismi $\pm v_i/\lambda_i$ noktalarını içerir, bu yüzden $\sum|t_i| \leq 1$ koşulunu sağlayan bütün $\sum_i t_iv_i/\lambda_i$ noktalarını içerir. $\sum|t_i| \leq 1$ kümesinin hacmi $\frac{2^n}{n!}$ sayısıdır (T2, @lem:geon-volume, $r_2 = 0$ ve $t = 1$ ile). Dolayısıyla $\operatorname{vol} K \geq \frac{2^n}{n!} \cdot \frac{D}{\lambda_1 \cdots \lambda_n}$ olur; burada $D = |\det(v_1, \dots, v_n)|$. $D$ sayısı $\Lambda$'nın bir alt kafesinin eş hacmidir, bu yüzden $D \geq \operatorname{covol}(\Lambda)$ olur (T2, @prop:geon-index).
 
-*Madde 2.* Bir doğrusal dönüşüm $\operatorname{vol} K$ ile $\operatorname{covol}(\Lambda)$ sayılarını aynı çarpanla değiştirir (N2, @thm:linear-change-volume) ve minimumları korur (@prop:dgeo-minima-rules). Bu yüzden $K$'nin birim yuvar olduğunu varsayabiliriz. $V_i$, $v_1, \dots, v_i$ vektörlerinin germesi olsun ve $u_1, \dots, u_n$, Gram-Schmidt yönteminin $v_1, \dots, v_n$ vektörlerinden kurduğu ortonormal taban olsun (A1, @thm:gram-schmidt). O zaman $u_1, \dots, u_i$, $V_i$'nin bir tabanıdır. $S$, her $i$ için $Su_i = u_i/\lambda_i$ olan doğrusal dönüşüm olsun; buna göre $\det S = (\lambda_1 \cdots \lambda_n)^{-1}$ olur.
+*Madde 2.* Tersinir bir doğrusal dönüşüm $\operatorname{vol} K$ ile $\operatorname{covol}(\Lambda)$ sayılarını aynı çarpanla değiştirir (N2, @thm:linear-change-volume) ve minimumları korur (@prop:dgeo-minima-rules). Bu yüzden $K$'nin birim yuvar olduğunu varsayabiliriz. $U_i$, $v_1, \dots, v_i$ vektörlerinin germesi olsun ve $u_1, \dots, u_n$, Gram-Schmidt yönteminin $v_1, \dots, v_n$ vektörlerinden kurduğu ortonormal taban olsun (A1, @thm:gram-schmidt). O zaman $u_1, \dots, u_i$, $U_i$'nin bir tabanıdır. $S$, her $i$ için $Su_i = u_i/\lambda_i$ olan doğrusal dönüşüm olsun; buna göre $\det S = (\lambda_1 \cdots \lambda_n)^{-1}$ olur.
 
-İddiamız şudur: $|Sx|_2 \geq 1$ eşitsizliği, $x \neq 0$ olan her $x \in \Lambda$ için geçerlidir. $i$, $x \in V_i$ olan en küçük indis olsun ve $x = t_1u_1 + \dots + t_iu_i$ yazalım. $x \notin V_{i-1}$ olduğundan, @prop:dgeo-minima-attained gereğince $|x|_2 \geq \lambda_i$ olur. $\lambda_j \leq \lambda_i$ eşitsizliği $j \leq i$ için geçerli olduğundan şunu buluruz:
+İddiamız şudur: $|Sx|_2 \geq 1$ eşitsizliği, $x \neq 0$ olan her $x \in \Lambda$ için geçerlidir. $i$, $x \in U_i$ olan en küçük indis olsun ve $x = t_1u_1 + \dots + t_iu_i$ yazalım. $x \notin U_{i-1}$ olduğundan, @prop:dgeo-minima-attained gereğince $|x|_2 \geq \lambda_i$ olur. $\lambda_j \leq \lambda_i$ eşitsizliği $j \leq i$ için geçerli olduğundan şunu buluruz:
 $$ |Sx|_2^2 = \sum_{j=1}^{i} \frac{t_j^2}{\lambda_j^2} \geq \frac{1}{\lambda_i^2}\sum_{j=1}^{i} t_j^2 = \frac{|x|_2^2}{\lambda_i^2} \geq 1 . $$
 Demek ki açık birim yuvar, $S\Lambda$'nın $0$ dışında hiçbir noktasını içermez. [[minkowski-convex-body-theorem]] gereğince (T2, @thm:geon-minkowski) bu yuvarın $V_n$ hacmi en çok $2^n\operatorname{covol}(S\Lambda) = 2^n\operatorname{covol}(\Lambda)/(\lambda_1 \cdots \lambda_n)$ olur. Bu, madde 2'dir.
 :::
@@ -72,5 +72,5 @@ Hacimler $\lambda_n$ için bir üst sınır vermez. Eş hacmi $1$ olan $\mathbb{
 ::: check chk:dgeo-second
 1. Birim disk ve $s \geq 1$ olan $\mathbb{Z}(s, 0) + \mathbb{Z}(0, \frac1s)$ kafesi için her iki sınırı kontrol edin.
 2. $\operatorname{covol}(\Lambda) = 1$, $\operatorname{vol} K = 2^n$ ve $\lambda_1 \geq \delta$ olsun. $\lambda_n$'yi $C_n$ ile üstten sınırlayın.
-3. Madde 2'nin ispatında neden $x \in V_i$ olan en küçük $i$'yi alıyoruz da bütün $x$ için $i = n$ almıyoruz?
+3. Madde 2'nin ispatında neden $x \in U_i$ olan en küçük $i$'yi alıyoruz da bütün $x$ için $i = n$ almıyoruz?
 :::

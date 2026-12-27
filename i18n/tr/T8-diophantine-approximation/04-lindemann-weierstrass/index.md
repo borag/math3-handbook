@@ -1,7 +1,7 @@
 ---
 title: Lindemann-Weierstrass teoremi
 source: content/T8-diophantine-approximation/04-lindemann-weierstrass/index.md
-source_hash: "9b7eb88d"
+source_hash: "89c38546"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cebirsel üslü ve cebirsel katsayılı sonlu sayıda üstel ifadenin toplamı s
 Bir $\beta_1 + \beta_2e^{\sqrt[3]{2}} + \beta_3e^{1+i}$ toplamının $0$, $\sqrt[3]{2}$ ve $1 + i$ üsleri içi dolu noktalardır. İçi boş noktalar bunların $\mathbb{Q}$ üzerindeki diğer eşlenikleridir; burada $\omega = e^{2\pi i/3}$.
 :::
 
-Bölüm 3, $e$ ve $\pi$ sayılarının aşkın olduğunu ispatladı. Bu bölüm, her iki sonucu da içeren ve $\exp$, $\sin$, $\cos$, $\tan$ ve $\log$ fonksiyonlarının cebirsel noktalardaki değerlerini tek adımda veren bir teoremi ispatlar.
+Bölüm 3, $e$ ve $\pi$ sayılarının aşkın olduğunu ispatladı. Bu bölüm, her iki sonucu da içeren ve $\exp$, $\sin$, $\cos$, $\tan$ ve $\log$ fonksiyonlarının cebirsel noktalardaki değerlerinden hangilerinin aşkın olduğunu tek adımda belirleyen bir teoremi ispatlar.
 
 ## Hedefler
 

@@ -1,7 +1,7 @@
 ---
 title: Bir halka olarak üstel toplamlar
 source: content/T8-diophantine-approximation/04-lindemann-weierstrass/02-dlwt-ring.md
-source_hash: "91dbd14f"
+source_hash: "d6a23c15"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Tablo olarak iki biçimsel toplamın çarpımı. Bir satır ve bir sütun, üsle
 :::
 
 ::: pitfall pit:dlwt-value-zero (Sıfırdan farklı bir biçimsel toplamın değeri sıfır olabilir)
-$[i\pi] + [0]$ biçimsel toplamı sıfır değildir, çünkü iki üste katsayısı $1$'dir. Değeri $e^{i\pi} + 1 = 0$'dır. Demek ki $\operatorname{ev}$, $\mathcal{E}$'nin tamamı üzerinde birebir değildir. Teorem, üsler cebirsel ise birebir olduğunu söyler. “Değer sıfırdır” önermesinden “biçimsel toplam sıfırdır” sonucunu çıkaramayız; bunu yapmak teoremi varsaymak olurdu.
+$[i\pi] + [0]$ biçimsel toplamı sıfır değildir, çünkü iki üste katsayısı $1$'dir. Değeri $e^{i\pi} + 1 = 0$'dır. Demek ki $\operatorname{ev}$, $\mathcal{E}$'nin tamamı üzerinde birebir değildir. Teorem, üsler ve katsayılar cebirsel ise birebir olduğunu söyler. “Değer sıfırdır” önermesinden “biçimsel toplam sıfırdır” sonucunu çıkaramayız; bunu yapmak teoremi varsaymak olurdu.
 :::
 
 ## Toplamayla uyumlu bir sıralama

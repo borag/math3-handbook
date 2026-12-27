@@ -1,7 +1,7 @@
 ---
 title: İspatın sonu
 source: content/T8-diophantine-approximation/04-lindemann-weierstrass/05-dlwt-proof.md
-source_hash: "adf4dbc1"
+source_hash: "24497f47"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ $c$ sayısı $p$'ye bağlı değildir ve $c^p/(p-1)! \to 0$ olur. Sonsuz sayıda
 ::: example ex:dlwt-false-relation (İki artı iki üstel terim)
 $C = 2 + [\sqrt2] + [-\sqrt2]$ biçimsel toplamı tamdır. Değeri şudur: $6.3563\ldots$ Bu değerin $0$ olduğunu varsayarız ve ispatı bozulduğu yere kadar izleriz. Veriler $n = 3$, $(\alpha_i) = (0, \sqrt2, -\sqrt2)$, $(\beta_i) = (2, 1, 1)$, $l = 1$ ve $b = 2$ biçimindedir. Burada $D_1 = -2$ ve $D_2 = D_3 = 4$ olur, dolayısıyla $D = -32$ olur. Kaçınılacak yalnız bir asal vardır, o da $2$'dir.
 
-$p = 3$ için polinomlar, @fig:dlwt-polynomials içindeki $f_1$, $f_2$ ile $f_3(x) = -f_2(-x)$ polinomudur. Varsayılan bağıntı şunu verir:
+$p = 3$ için polinomlar, @fig:dlwt-polynomials içindeki $f_1$, $f_2$ ile $f_3(x) = f_2(-x)$ polinomudur. Varsayılan bağıntı şunu verir:
 $$ J_1 = -(2F_1(0) + F_1(\sqrt2) + F_1(-\sqrt2)) = -230560, \qquad J_2, J_3 = -238592 \mp 29136\sqrt2 . $$
 $\sqrt2 \mapsto -\sqrt2$ otomorfizması $J_1$'i sabit bırakır, $J_2$ ile $J_3$'ün yerlerini değiştirir. Çarpım şudur:
 $$ N = -12733443643064320 = (2!)^3 \cdot (-1591680455383040) . $$

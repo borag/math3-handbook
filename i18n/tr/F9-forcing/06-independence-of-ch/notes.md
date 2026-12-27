@@ -1,14 +1,14 @@
 ---
 title: Notlar
 source: content/F9-forcing/06-independence-of-ch/notes.md
-source_hash: "dafb5423"
+source_hash: "cba1ddea"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Tarihçe
 
-Paul Cohen sonuçlarını 1963 baharında duyurdu ve iki kısım hâlinde yayımladı [@cohen1963; @cohen1964]. Nisan 1963 tarihli bir el yazmasında bunların dördü zaten vardı. İlk ikisi, bir yeni gerçek sayı ve CH'nin başarısızlığıyla birlikte birçok yeni gerçek sayıdır. Üçüncü modelde gerçek sayıların bir iyi sıralaması yoktur, dördüncüsünde ise seçim, ikililerden oluşan sayılabilir bir aile için başarısız olur. Cohen Δ-sistemi lemmasını kendi başına buldu ve onu kardinallerin korunduğunu göstermek için kullandı. Haziran 1963'te Cohen ve Robert Solovay, her biri kendi başına, ilk modeldeki kontinuumun tam olarak $\aleph_2$ olduğunu buldu [@kanamori2008]. Cohen'in kitabı ispatları 1966'daki biçimiyle verir [@cohen1966].
+Paul Cohen sonuçlarını 1963 baharında duyurdu ve iki kısım hâlinde yayımladı [@cohen1963; @cohen1964]. Nisan 1963 tarihli bir el yazmasında bunların dördü zaten vardı. İlk ikisi, bir yeni gerçek sayı ve CH'nin başarısızlığıyla birlikte birçok yeni gerçek sayıdır. Üçüncü modelde gerçek sayıların bir iyi sıralaması yoktur, dördüncüsünde ise seçim, ikililerden oluşan sayılabilir bir aile için başarısız olur. Cohen Δ-sistemi lemmasını kendi başına buldu ve onu kardinallerin korunduğunu göstermek için kullandı. Haziran 1963'te Cohen ve Robert Solovay, her biri kendi başına, CH'nin başarısız olduğu ilk modeldeki kontinuumun tam olarak $\aleph_2$ olduğunu buldu [@kanamori2008]. Cohen'in kitabı ispatları 1966'daki biçimiyle verir [@cohen1966].
 
 Sonlu kümelerin sayılamaz aileleri için Δ-sistemi lemması, N. A. Shanin'in bir notuna dayanır [@shanin1946]. Erdős ve Rado böyle sistemleri her büyüklükten kümeler için inceledi ve Kısım 6.9'daki sınırı verdi [@erdosrado1960]. Solovay, $2^{\aleph_0}$'ın hangi değerleri alabileceğini belirledi [@solovay1965]. William Easton bunu bütün düzenli kardinaller için aynı anda yaptı [@easton1970].
 

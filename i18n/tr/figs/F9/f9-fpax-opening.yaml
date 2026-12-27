@@ -1,0 +1,9 @@
+# The labels of figs/F9/f9-fpax-opening.py in Turkish.
+'type theory': 'tip teorisi'
+'types, terms, a checker': 'tipler, terimler, bir denetleyici'
+'models': 'modeller'
+'trees with an equality, trees with Boolean values': 'eşitlikli ağaçlar, Boole değerli ağaçlar'
+'proofs in ZFC': 'ZFC içindeki ispatlar'
+'formulas, axioms and derivations as data': 'veri olarak formüller, aksiyomlar ve türetmeler'
+'builds': 'kurar'
+'soundness': 'sağlamlık'

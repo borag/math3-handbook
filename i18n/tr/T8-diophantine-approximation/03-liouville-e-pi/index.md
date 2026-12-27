@@ -1,12 +1,12 @@
 ---
 title: Liouville sayıları ile $e$ ve $\pi$'nin aşkınlığı
 source: content/T8-diophantine-approximation/03-liouville-e-pi/index.md
-source_hash: "13bab5ee"
+source_hash: "a36dcc93"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Bir sayının tam sayı katsayılı hiçbir polinomun kökü olmadığını nasıl ispatlarız? @fig:dliu-constant içinde bir sayının ondalık basamakları bunu gösterir: kesirler fazla iyidir. $e$ ve $\pi$ için hiçbir kesir yeterince iyi değildir. Orada ispat, birkaç sayı için bir ortak payda gerektirir.
+Bir sayının tam sayı katsayılı ve sıfırdan farklı hiçbir polinomun kökü olmadığını nasıl ispatlarız? @fig:dliu-constant içinde bir sayının ondalık basamakları bunu gösterir: kesirler fazla iyidir. $e$ ve $\pi$ için hiçbir kesir yeterince iyi değildir. Orada ispat, birkaç sayı için bir ortak payda gerektirir.
 
 ::: figure fig:dliu-constant {fig=t8-dliu-constant width=0.95}
 Liouville sabitinin ilk $30$ ondalık basamağı ve paydaları $10$, $10^2$, $10^6$ ve $10^{24}$ olan kesirler. Art arda gelen sıfırların her dizisi, paydasının düşündürdüğünden çok daha iyi bir kesir verir.

@@ -1,7 +1,7 @@
 ---
 title: Suslin'in doğrusu
 source: content/F9-forcing/03-choice-gch-in-l/07-gchl-suslin.md
-source_hash: "ae18197b"
+source_hash: "5883897a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Bir $(T, <_T)$ kısmi sıralı kümesinde her $x \in T$ için $\{y \in T : y <_T
 Bir ağacın bir parçası. $T_2$ düzeyinin düğümleri bir sıradadır. Kalın yol bir dalın bir parçasıdır. İşaretli üç düğüm bir antizincir oluşturur: hiçbiri bir başkasının üstünde değildir. Farklı düzeylerdedirler.
 :::
 
-Çizgelerde bir ağacın böyle bir sıralaması yoktur ve bu bölümde “ağaç” her zaman tanımdaki anlamı taşır. Her düzey bir antizincirdir, çünkü karşılaştırılabilir düğümlerin yükseklikleri farklıdır. O hâlde bir Suslin ağacının düzeyleri sayılabilirdir ve her Suslin ağacı bir Aronszajn ağacıdır (@exr:gchl-suslin-is-aronszajn).
+Çizgelerde bir ağacın böyle bir sıralaması yoktur ve bu bölümde “ağaç” her zaman tanımdaki anlamı taşır. Her düzey bir antizincirdir, çünkü karşılaştırılabilir ve farklı düğümlerin yükseklikleri farklıdır. O hâlde bir Suslin ağacının düzeyleri sayılabilirdir ve her Suslin ağacı bir Aronszajn ağacıdır (@exr:gchl-suslin-is-aronszajn).
 
 $\omega$ yüksekliği için bu türden hiçbir şey yoktur. [[konig-lemma|König lemması]], yüksekliği $\omega$ olan ve düzeyleri sonlu olan bir ağacın kofinal bir dalı olduğunu söyler (@exr:gchl-konig). Aynısı, düzeyler sayılabilir olduğunda $\omega_1$ yüksekliği için de beklenir. Bu, ZFC'de yanlıştır.
 

@@ -1,7 +1,7 @@
 ---
 title: Sınırların verdikleri
 source: content/T8-diophantine-approximation/06-linear-forms-in-logarithms/08-dbak-uses.md
-source_hash: "a5f27a91"
+source_hash: "347fc22b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Hesaplanabilir öyle bir $C$ sayısı vardır ki $x^p - y^q = 1$ koşulunu sağl
 
 Bu sonuç [@tijdeman1976] kaynağındandır. Hangi doğrusal form kullanılır? $p \neq q$ asal sayılarını ele almak yeterlidir ve ana durum, her ikisinin de tek sayı olduğu durumdur. Cassels'in bir teoremi gereğince $p$, $y$'yi böler ve $q$, $x$'i böler. $x - 1$ ve $\frac{x^p-1}{x-1}$ sayılarının çarpımı $y^q$, en büyük ortak böleni $p$'dir ve $p^2$ ikincisini bölmez. Dolayısıyla bir $r$ tam sayısı ile $x - 1 = p^{q-1}r^q$ ve aynı şekilde $y + 1 = q^{p-1}s^p$ olur. Şimdi $x^p$ ve $y^q$ neredeyse eşittir, dolayısıyla $(x - 1)^p$ ve $(y + 1)^q$ birbirine yakındır. Buna göre şu form küçüktür:
 $$ \Lambda = p(q - 1)\log p - q(p - 1)\log q + pq\log\frac rs $$ {#eq:dbak-catalan}
-Bu formda üç logaritma vardır, katsayılar en çok $pq$ olur ve yalnızca son yükseklik küçük değildir. Bu türden formlar için alt sınırlar $p$ ve $q$'yu sınırlar; sabit tutulan $p$ ve $q$ için de Baker'ın başka bir teoremi $x$ ve $y$'yi sınırlar. Mihăilescu, Catalan'ın iddiasını 2004'te siklotomik cisimlerle tam olarak ispatladı [@mihailescu2004].
+Bu formda üç logaritma vardır, katsayılar en çok $pq$ olur ve yalnızca son yükseklik küçük değildir. Bu türden formlar için alt sınırlar $p$ ve $q$'yu sınırlar; sabit tutulan $p$ ve $q$ için de Baker'ın başka bir teoremi $x$ ve $y$'yi sınırlar. Mihăilescu, Catalan'ın iddiasını 2004'te siklotomik cisimlerle tam olarak ispatladı [@mihailescu2004]. OpenAI'ın 14 Aralık 2026 tarihli bir ön baskısı, aynı şeyi sıfırdan farklı rasyonel sayılar için de öne sürüyor: artı ya da eksi işaretli, üsleri en az 2 olan ve ikisi birden 2 olmayan tam sayılar olan iki kuvvetin toplamı yalnızca $9 - 8 = 1$ biçiminde 1 olur [@openai2026db]. Bu yazının yazıldığı sırada ön baskı hakem denetiminden geçmemişti ve bu bölüm onu kullanmaz.
 
 ::: check chk:dbak-uses
 1. $n(n + 1)$ sayısının yalnızca $2$ ve $3$ asal çarpanlarına sahip olduğu bütün $n \leq 100$ sayılarını bulun.

@@ -1,0 +1,10 @@
+# The labels of figs/T8/t8-dsub-uses.py in Turkish.
+'$\text{theorem,\ }n = 3$': '$\text{teorem,\ }n = 3$'
+'$\text{theorem,\ }n \geq 4$': '$\text{teorem,\ }n \geq 4$'
+'several places, 9.8': 'birkaç yer, 9.8'
+'two numbers, 9.2': 'iki sayı, 9.2'
+'norm forms in three variables, 9.9': 'üç değişkenli norm formları, 9.9'
+'three or more numbers, 9.2': 'üç ya da daha çok sayı, 9.2'
+'digits, 9.9': 'basamaklar, 9.9'
+'recurrences, 9.9': 'indirgeme bağıntıları, 9.9'
+'unit equations, Chapter 10': 'birim denklemleri, Bölüm 10'
