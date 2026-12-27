@@ -6051,7 +6051,7 @@ Volumes named in the front and back matter: F2 Logic; F3 Lý thuyết tập hợ
 
 ### 5.48 Cryptography (C9)
 
-These words come from Chapters 1, 3, 4 and 5 and were compared with the registry and with the Vietnamese pages of A5, D5, D14 and P1. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
+These words come from Chapters 1 and 3 to 9 and were compared with the registry and with the Vietnamese pages of A5, D5, D14 and P1. They hold for the whole volume. When a chapter makes a word a registry concept, the registry term rules.
 
 Words that need a choice:
 
@@ -6090,6 +6090,27 @@ Words that need a choice:
 | plaintext awareness; partial-domain one-way | tính nhận biết bản rõ; một chiều trên một phần miền. The English stays in brackets at the first place |
 | rail (of a Feistel picture); entry (of a lazy table) | nhánh; ô |
 | fact (of the random oracle model) | sự kiện. Biến cố stays the event of a probability space |
+| real world; random world | thế giới thật; thế giới ngẫu nhiên |
+| transcript | bản ghi |
+| description of a group; encoding of a group | bộ mô tả; phép gán mã |
+| pairing | cặp ghép |
+| heuristic argument | lập luận kinh nghiệm |
+| tame kangaroo; wild kangaroo; trap | con chuột túi thuần; con chuột túi hoang; bẫy |
+| validation of a public key | kiểm tra tính hợp lệ của khóa công khai. The word xác thực is kept for authentication |
+| filter sequence; signed window | dãy lọc; cửa sổ có dấu |
+| twisted Edwards curve; Edwards sum | đường cong Edwards xoắn; tổng Edwards |
+| masking vector | vectơ che |
+| tower number field sieve | sàng trường số tháp mở rộng |
+| signer; checker (of a signature) | người ký; bên kiểm tra |
+| prover; verifier; challenger | bên chứng minh; bên kiểm chứng; người thách đấu |
+| commitment, challenge, answer (in a protocol) | cam kết; câu thách đấu; câu trả lời |
+| salt; seed; stateful scheme | muối; hạt giống; lược đồ có trạng thái |
+| rogue key; misbinding attack | khóa gian lận; tấn công gắn sai danh tính |
+| key share (in TLS) | phần chia sẻ |
+| statistical distance; view | khoảng cách thống kê; khung nhìn |
+| knowledge error; rewinding access | sai số tri thức; quyền truy cập tua lại |
+| argument; succinct argument; range proof | lập luận; lập luận cô đọng; chứng minh khoảng |
+| algebraic group model | mô hình nhóm đại số |
 
 Terms that the plan homes, by chapter:
 
@@ -6111,6 +6132,23 @@ Terms that the plan homes, by chapter:
 | 5 | Rabin cryptosystem; Goldwasser-Micali cryptosystem | hệ mật Rabin; hệ mật Goldwasser-Micali |
 | 5 | quadratic residuosity assumption | giả thiết thặng dư bậc hai |
 | 5 | OAEP (optimal asymmetric encryption padding) | OAEP (phần đệm mã hóa bất đối xứng tối ưu) |
+| 6 | computational Diffie-Hellman problem; decisional Diffie-Hellman problem | bài toán Diffie-Hellman tính toán; bài toán Diffie-Hellman quyết định |
+| 6 | man-in-the-middle attack; random self-reduction | tấn công người đứng giữa; phép tự quy dẫn ngẫu nhiên |
+| 6 | ElGamal encryption; Cramer-Shoup cryptosystem | mã hóa ElGamal; hệ mật Cramer-Shoup |
+| 6 | generic group model; kangaroo method; index calculus | mô hình nhóm tổng quát; phương pháp chuột túi; phương pháp tính chỉ số |
+| 7 | Edwards curve; Montgomery form of a curve | đường cong Edwards; dạng Montgomery của đường cong |
+| 7 | invalid curve attack; anomalous curve; MOV attack | tấn công đường cong không hợp lệ; đường cong dị thường; tấn công MOV |
+| 7 | embedding degree; distortion map; pairing-friendly curve | bậc nhúng; ánh xạ biến dạng; đường cong thân thiện với cặp ghép |
+| 7 | bilinear Diffie-Hellman problem; identity-based encryption | bài toán Diffie-Hellman song tuyến tính; mã hóa dựa trên định danh |
+| 7 | supersingular isogeny graph | đồ thị đẳng giống siêu kỳ dị |
+| 8 | digital signature; Lamport signature; Winternitz signature | chữ ký số; chữ ký Lamport; chữ ký Winternitz |
+| 8 | full-domain hash; identification scheme; forking lemma | băm toàn miền; lược đồ định danh; bổ đề rẽ nhánh |
+| 8 | Schnorr signature; EdDSA; BLS signature; aggregate signature | chữ ký Schnorr; chữ ký EdDSA; chữ ký BLS; chữ ký gộp |
+| 8 | public-key certificate; forward secrecy | chứng chỉ khóa công khai; bí mật chuyển tiếp |
+| 9 | interactive proof; soundness error; simulator | chứng minh tương tác; sai số đúng đắn; bộ mô phỏng |
+| 9 | zero-knowledge proof; proof of knowledge; knowledge extractor | chứng minh không tiết lộ tri thức; chứng minh tri thức; bộ trích xuất tri thức |
+| 9 | commitment scheme; Pedersen commitment; polynomial commitment | lược đồ cam kết; cam kết Pedersen; cam kết đa thức |
+| 9 | Sigma protocol; Fiat-Shamir transform; inner-product argument | giao thức Sigma; phép biến đổi Fiat-Shamir; lập luận tích trong |
 
 ### 5.49 Proof Theory (F13)
 
