@@ -2747,6 +2747,8 @@ symbols:
         meaning: 'the integral of e^{-t}/(1 + xt) over t > 0, as S(x), and its limits S_+ and S_- on the two sides of the cut'
       - scope: N24/04-abel-radon
         meaning: 'the length of a wire from the ground up to the height y, as S(y)'
+      - scope: F8/08-omitting-types
+        meaning: the Stirling number of the second kind, as S(n, k)
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -3810,6 +3812,8 @@ symbols:
         meaning: 'the Chebyshev polynomial with T_n(\cos \psi) = \cos n\psi, as T_n'
       - scope: F8/04-quantifier-elimination
         meaning: 'the theory T_\infty of the infinite sets, the theory T_K of the infinite vector spaces over a field K, and the theory T_{\mathbb{Z}} of the integers with addition, order and divisibility by each n'
+      - scope: F8/08-omitting-types
+        meaning: 'the theory of a structure with new constants for a tuple a, as T_a'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -6169,6 +6173,8 @@ symbols:
         meaning: 'the Pontryagin class p_i of a vector bundle'
       - scope: P6
         meaning: 'the transition density of a diffusion, as p_t(x, y)'
+      - scope: F8/08-omitting-types
+        meaning: 'the one type over 0 of the integers with the successor that is not isolated, as p_\infty'
   # D2 Combinatorics, Chapter 12
   - latex: '[w^{-1}]'
     meaning: the formal residue, the coefficient of w^(-1) in a formal Laurent series, as [w^{-1}] F(w)
@@ -9713,6 +9719,8 @@ symbols:
     local:
       - scope: P7/08-minimax-bounds
         meaning: 'the Hölder class of the functions with the smoothness \beta and the constant L, as \Sigma(\beta, L)'
+      - scope: F8/08-omitting-types
+        meaning: a partial type in the variables x, as \Sigma(x)
   # G4 Manifolds, Chapter 3
   - latex: '\operatorname{rank}_{p} F'
     meaning: the rank of a smooth map F at a point p, the rank of its differential dF_p
@@ -12379,6 +12387,8 @@ symbols:
       - scope: N24/10-toeplitz-szego
         meaning: 'the number e^{b_0}, the exponential of the mean of b = \log a'
         concept: strong-szego-limit-theorem
+      - scope: F8/08-omitting-types
+        meaning: 'the Gödel sentence of PA'
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -17552,6 +17562,9 @@ symbols:
     meaning: the twisted sphere \Sigma_\varphi, two discs glued by a diffeomorphism \varphi of the boundary sphere; also \Sigma_E, the boundary of the plumbing along E_8
     concept: twisted-sphere
     volume: G9
+    local:
+      - scope: F8/08-omitting-types
+        meaning: 'the type of an element below a that is not an element of the old model, as \Sigma_a'
   # D7 Extremal Combinatorics, Chapter 10
   - latex: '\mathcal{F}^\sigma_\ell'
     meaning: 'the flags of size \ell of the type \sigma, up to isomorphism'
@@ -19688,3 +19701,12 @@ symbols:
   - latex: '\mathrm{PGL}_2(.)'
     meaning: 'the group of the fractional linear maps over the field with q elements, as \mathrm{PGL}_2(q)'
     volume: A15
+  # F8 Model Theory, Chapter 8
+  - latex: '\mathfrak{M}_{\mathrm{pr}}'
+    meaning: 'the prime model of a complete theory, unique up to isomorphism'
+    concept: prime-model
+    volume: F8
+  - latex: '\mathfrak{M}_{\mathrm{sat}}'
+    meaning: 'the countable saturated model of a small complete theory, unique up to isomorphism'
+    concept: small-theory
+    volume: F8
