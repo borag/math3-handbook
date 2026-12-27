@@ -3617,6 +3617,9 @@ symbols:
         meaning: 'the map (q, p) -> (q, p + \alpha_q) of a cotangent bundle for a 1-form \alpha, as T_\alpha'
       - scope: F8/01-structures-theories
         meaning: 'one of the four theories of the section on spectra, as T_K for vector spaces over K, T_\infty for infinite sets and T_P for a predicate P'
+      - scope: F8
+        meaning: 'the set of the sentences of one form that follow from a theory T: the universal sentences, as T_\forall, or the \forall\exists-sentences, as T_{\forall\exists}'
+        concept: universal-theory
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -18310,3 +18313,8 @@ symbols:
     meaning: 'the influence function of a map T from laws to numbers at a law P, as \operatorname{IF}(x)'
     concept: influence-function
     volume: P7
+  # F8 Model Theory, Chapter 2
+  - latex: '[X]^k'
+    meaning: 'the set of the subsets of a set X with exactly k elements'
+    concept: infinite-ramsey-theorem
+    volume: F8
