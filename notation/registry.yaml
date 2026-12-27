@@ -2007,6 +2007,8 @@ symbols:
       - scope: P5/12-multiuser-channels
         meaning: 'the pentagon of the pairs of rates with the three bounds a, b and c, as \mathcal{P}(a, b, c)'
         concept: capacity-region
+      - scope: P7/08-minimax-bounds
+        meaning: 'the set of the probability densities in the Hölder class, as \mathcal{P}(\beta, L)'
   - latex: '\neg .'
     meaning: not, the negation of a statement
     concept: negation
@@ -3015,6 +3017,9 @@ symbols:
         meaning: the diagonal matrix of the canonical angles between two subspaces, as Theta(X, Y)
       - scope: N20/11-minimizing-hypersurfaces
         meaning: 'the density of the boundary of a set E at a point x, as \Theta(E, x)'
+      - scope: P7/08-minimax-bounds
+        meaning: 'the Sobolev ellipsoid with the exponent \beta and the size Q, as \Theta(\beta, Q)'
+        concept: sobolev-ellipsoid
   # N1 Calculus, Chapter 14
   - latex: '\lVert . \rVert_{.}'
     meaning: the uniform norm of a bounded function g on a set D, as \lVert g \rVert_D, the supremum of |g(x)| over x in D
@@ -9415,6 +9420,8 @@ symbols:
         meaning: the soundness error
       - scope: C7/05-weighted-matchings
         meaning: 'the change of the dual solution in one round'
+      - scope: P7/08-minimax-bounds
+        meaning: 'the noise level of the sequence model, and in the section on privacy the level of local differential privacy'
   - latex: 'G^{\mathrm{ab}}'
     meaning: the abelianization of a group G, its quotient by the commutator subgroup
     concept: abelianization
@@ -9589,6 +9596,9 @@ symbols:
     meaning: the most ones that a machine with n states leaves on halting
     concept: busy-beaver-function
     volume: F5
+    local:
+      - scope: P7/08-minimax-bounds
+        meaning: 'the Hölder class of the functions with the smoothness \beta and the constant L, as \Sigma(\beta, L)'
   # G4 Manifolds, Chapter 3
   - latex: '\operatorname{rank}_{p} F'
     meaning: the rank of a smooth map F at a point p, the rank of its differential dF_p
@@ -10358,6 +10368,8 @@ symbols:
         meaning: 'the kernel 2k(v) - k(v - 1) - k(v - \sqrt{2}) in the proof of the prime number theorem'
       - scope: N24/05-boundary-integral-equations
         meaning: 'the operator with the kernel of the double layer potential on a curve, the Neumann-Poincaré operator'
+      - scope: P7/08-minimax-bounds
+        meaning: 'a kernel for estimates of a density or of a regression function, or a bump in a lower bound'
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -13560,6 +13572,8 @@ symbols:
     local:
       - scope: S7/10-volume-of-boxes
         meaning: the length of a box
+      - scope: P7/08-minimax-bounds
+        meaning: 'the largest integer that is strictly smaller than \beta'
   - latex: '\mathbb{I}'
     meaning: the inertia tensor of a rigid body about the fixed point, in the body frame
     concept: inertia-tensor
@@ -19213,3 +19227,15 @@ symbols:
     meaning: 'the contraction of a set S of elements of the matroid M'
     concept: matroid-minor
     volume: C7
+  # P7 Mathematical Statistics, Chapter 8
+  - latex: 'P_\beta'
+    meaning: 'the constant of Pinsker for the Sobolev ellipsoid with the exponent \beta'
+    concept: pinsker-constant
+    volume: P7
+  - latex: 's_\lambda'
+    meaning: 'the soft threshold, which moves a number by \lambda in the direction of 0 and stops there'
+    volume: P7
+  - latex: '\mathrm{CV}(h)'
+    meaning: 'the criterion of cross-validation for the bandwidth h of a kernel density estimate'
+    concept: cross-validation
+    volume: P7
