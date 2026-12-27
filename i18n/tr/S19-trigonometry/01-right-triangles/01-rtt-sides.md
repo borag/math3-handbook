@@ -10,7 +10,7 @@ Düz bir zemin üzerinde 1.5 m boyunda bir çubuk dik duruyor ve gölgesi 2 m uz
 
 ## Karşı kenar ve komşu kenar
 
-Bir dik üçgende en uzun kenar dik açının karşısında bulunur. Bu kenar [[hypotenuse|hipotenüs]]tür. Diğer iki kenar dik kenarlardır. İki dar açıdan birine baktığımızda, iki dik kenar farklı roller oynar.
+Bir dik üçgende en uzun kenar dik açının karşısında bulunur. Bu kenar [[hypotenuse|hipotenüstür]]. Diğer iki kenar dik kenarlardır. İki dar açıdan birine baktığımızda, iki dik kenar farklı roller oynar.
 
 ::: definition def:rtt-sides (Karşı kenar ve komşu kenar)
 $ABC$, $C$ köşesinde dik açısı olan bir üçgen olsun. $A$ dar açısı için, $A$'ya değmeyen $BC$ dik kenarı $A$'nın **karşı kenar**ıdır. $A$ açısının bir kenarı olan $AC$ dik kenarı ise $A$'nın **komşu kenar**ıdır.

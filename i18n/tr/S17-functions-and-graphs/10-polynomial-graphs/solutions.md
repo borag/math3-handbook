@@ -61,7 +61,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pgr-intercepts
-$p(0) = (-2) \cdot 1 \cdot (-5) = 10$. $x$-kesişimleri $-1$, 2 ve 5'tir. Baş terim $x^3$ şunu verir: solda aşağı, sağda yukarı. İşaretler: $(-\infty, -1)$ üzerinde $-$, $(-1, 2)$ üzerinde $+$, $(2, 5)$ üzerinde $-$, $(5, \infty)$ üzerinde $+$. Grafik sol alttan yükselir, $-1$'de keser, $(0, 10)$ noktasından geçer, 2'de ekseni keserek iner, eksenin altında döner ve 5'te yeniden keser.
+$p(0) = (-2) \cdot 1 \cdot (-5) = 10$. $x$-kesenleri $-1$, 2 ve 5'tir. Baş terim $x^3$ şunu verir: solda aşağı, sağda yukarı. İşaretler: $(-\infty, -1)$ üzerinde $-$, $(-1, 2)$ üzerinde $+$, $(2, 5)$ üzerinde $-$, $(5, \infty)$ üzerinde $+$. Grafik sol alttan yükselir, $-1$'de keser, $(0, 10)$ noktasından geçer, 2'de ekseni keserek iner, eksenin altında döner ve 5'te yeniden keser.
 :::
 
 ::: solution exr:pgr-ivt-basic

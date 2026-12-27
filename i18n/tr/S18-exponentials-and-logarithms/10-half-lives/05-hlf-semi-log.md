@@ -13,7 +13,7 @@ Bazı ölçümler üstel bir modele uyar mı? Sıradan bir grafikte noktalar bir
 ::: proposition prop:hlf-straight (Üstel bir modelin logaritması)
 $a > 0$ ve $b > 0$ olmak üzere $Q(t) = a \cdot b^t$ olsun. O zaman her $t$ için şu eşitlik vardır:
 $$ \log Q(t) = \log a + t \log b, $$
-yani $(t, \log Q(t))$ noktaları eğimi $m = \log b$ ve y-kesişimi $c = \log a$ olan doğru üzerinde durur. Tersine, her $t$ için $\log Q(t) = m t + c$ ise $Q(t) = 10^c \cdot \left(10^m\right)^t$ olur.
+yani $(t, \log Q(t))$ noktaları eğimi $m = \log b$ ve y-keseni $c = \log a$ olan doğru üzerinde durur. Tersine, her $t$ için $\log Q(t) = m t + c$ ise $Q(t) = 10^c \cdot \left(10^m\right)^t$ olur.
 :::
 
 ::: proof

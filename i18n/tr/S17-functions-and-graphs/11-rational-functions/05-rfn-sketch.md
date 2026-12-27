@@ -27,7 +27,7 @@ Yani bir rasyonel fonksiyonun işaret tablosu, Bölüm 10'daki gibi yapılır; t
 Bir $f = \frac pq$ rasyonel fonksiyonunun grafiğini kabaca çizmek için:
 
 1. $p$'yi ve $q$'yu çarpanlarına ayırın. Tanım kümesini yazın. Ortak çarpanları sadeleştirin ve boşlukları işaretleyin (@thm:rfn-hole-or-asymptote).
-2. 0 tanım kümesindeyse $y$-kesişimini, yani $f(0)$'ı, ayrıca yeni payın kökleri olan $x$-kesişimlerini bulun.
+2. 0 tanım kümesindeyse $y$-kesenini, yani $f(0)$'ı, ayrıca yeni payın kökleri olan $x$-kesenlerini bulun.
 3. Yeni paydanın kökleri olan düşey asimptotları çizin. Her iki yandaki yönü bulun (@thm:rfn-vertical).
 4. Yatay ya da eğik asimptotu (@thm:rfn-horizontal, @thm:rfn-slant), grafiğin onun hangi yanında kaldığını ve asimptotla kesiştiği noktaları bulun.
 5. Bir işaret tablosu yapın (@thm:rfn-sign).
@@ -37,7 +37,7 @@ Bir $f = \frac pq$ rasyonel fonksiyonunun grafiğini kabaca çizmek için:
 $f(x) = \frac{x - 1}{x^2 - 4}$ fonksiyonunun grafiğini kabaca çizin.
 
 1. $f(x) = \frac{x - 1}{(x - 2)(x + 2)}$. Tanım kümesi $\pm 2$ dışındaki bütün $x$ sayılarıdır. Ortak çarpan yoktur, yani boşluk yoktur.
-2. $f(0) = \frac{-1}{-4} = \frac14$. Tek $x$-kesişimi 1'dir.
+2. $f(0) = \frac{-1}{-4} = \frac14$. Tek $x$-keseni 1'dir.
 3. 2'de: $k = 1$ ve $\frac{p(2)}{s(2)} = \frac14 > 0$ olduğundan grafik $x = 2$'nin sağında yukarı, solunda aşağı gider. $-2$'de: $\frac{p(-2)}{s(-2)} = \frac{-3}{-4} > 0$ olduğundan yine sağda yukarı, solda aşağı gider.
 4. Dereceler 1 ve 2 olduğundan yatay asimptot $y = 0$'dır. Grafik onunla $x = 1$'de kesişir.
 5. Tablodaki sayılar $-2$, 1 ve 2'dir ve hepsi basittir. Sağda işaret $+$'dır. Sola doğru: $(1, 2)$ üzerinde $-$, $(-2, 1)$ üzerinde $+$, $(-\infty, -2)$ üzerinde $-$.

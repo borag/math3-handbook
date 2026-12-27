@@ -16,7 +16,7 @@ Bu kitap S13'teki veri gösterimlerini ve özetlerini, S20'deki $\Sigma$ işaret
 4. Bir okul, 800 öğrencisinin okula nasıl geldiğini öğrenmek istiyor. Satranç kulübündeki 30 öğrenciye soruyor. Bu örneklemin neden yanlış bir tablo çizebileceğine iki gerekçe yazın.
 5. $\sum_{i=1}^{4} (2i - 1)$ ve $\sum_{i=1}^{3} i^2$ değerlerini hesaplayın.
 6. $(2, 5)$ ve $(6, 13)$ noktalarından geçen doğrunun eğimini bulun ve denklemini yazın.
-7. Bir serpilme grafiği 20 öğrencinin boyunu ve kulaç uzunluğunu gösteriyor ve eğilim doğrusu yukarı doğru gidiyor. Bu, boyu uzun bir öğrenci hakkında size ne söyler?
+7. Bir saçılım grafiği 20 öğrencinin boyunu ve kulaç uzunluğunu gösteriyor ve eğilim doğrusu yukarı doğru gidiyor. Bu, boyu uzun bir öğrenci hakkında size ne söyler?
 8. $\sqrt{\dfrac{0.25 \cdot 0.75}{300}}$ değerini hesaplayın.
 9. $e^{-2}$ değerini üç ondalık basamağa kadar hesaplayın. $e^{-x^2/2}$ hangi $x$ sayısı için en büyüktür ve neden?
 10. $y = f\left(\frac{x - 3}{2}\right)$ grafiği, $y = f(x)$ grafiğine göre nasıl yerleşir?

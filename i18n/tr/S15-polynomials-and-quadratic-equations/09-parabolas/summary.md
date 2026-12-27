@@ -12,8 +12,8 @@ reviewed_by: ""
 4. Tepe noktası, bir parabolün en alçak ya da en yüksek noktasıdır. Simetri ekseni, tepe noktasından geçen düşey doğrudur.
 5. $y = a(x - h)^2 + k$ fonksiyonunun grafiği, $y = ax^2$ grafiğinin $h$ birim sağa ve $k$ birim yukarı ötelenmiş hâlidir. Tepe noktası $(h, k)$, ekseni $x = h$ doğrusudur. Buna tepe noktası biçimi denir.
 6. $y = ax^2 + bx + c$ fonksiyonunun tepe noktası $\left(-\frac{b}{2a}, -\frac{D}{4a}\right)$ noktasıdır. Tepe noktasının yüksekliği, polinomun $x = -\frac{b}{2a}$ noktasındaki değerine de eşittir.
-7. $y$-kesişimi $(0, c)$ noktasıdır. $x$-kesişimleri köklerden gelir: $D > 0$ ise iki tane, $D = 0$ ise bir tane vardır, $D < 0$ ise hiç yoktur. $a$ ile $D$'nin işaretleri altı resim verir.
+7. $y$-keseni $(0, c)$ noktasıdır. $x$-kesenleri köklerden gelir: $D > 0$ ise iki tane, $D = 0$ ise bir tane vardır, $D < 0$ ise hiç yoktur. $a$ ile $D$'nin işaretleri altı resim verir.
 8. $D < 0$ ise $ax^2 + bx + c$ ifadesinin değeri her $x$ için $a$'nın işaretini taşır.
-9. Kabaca çizmek için tepe noktasını, ekseni, kesişimleri ve $y$-kesişiminin ayna görüntüsü olan $(2h, c)$ noktasını işaretleyin ve tepe noktası yuvarlak olan düzgün bir eğri çizin.
+9. Kabaca çizmek için tepe noktasını, ekseni, kesişimleri ve $y$-keseninin ayna görüntüsü olan $(2h, c)$ noktasını işaretleyin ve tepe noktası yuvarlak olan düzgün bir eğri çizin.
 10. $y = a(x - r)(x - s)$ fonksiyonunun ekseni $x = \frac{r + s}{2}$ doğrusudur. Daha genel olarak, bir parabolün aynı yükseklikteki iki noktası eksene göre simetriktir.
 11. $x$ koordinatları farklı olan üç nokta, $ax^2 + bx + c$ biçiminde tek bir fonksiyonu belirler. Bu fonksiyon, ancak ve ancak noktalar bir doğru üzerinde değilse bir paraboldür.

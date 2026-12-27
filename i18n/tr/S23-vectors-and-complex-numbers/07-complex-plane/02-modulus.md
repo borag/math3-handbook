@@ -11,7 +11,7 @@ $z = a + bi$ noktasının 0'a uzaklığı, Pisagor bağıntısına (@prop:coord-
 ::: definition def:plane-modulus (Modül)
 $z = a + bi$ karmaşık sayısı için şu gerçek sayıya **modül** denir:
 $$ |z| = \sqrt{a^2 + b^2}. $$
-Bu sayı, $0$ noktasından $z$ noktasına olan uzaklıktır ve $(a, b)$ vektörünün [[length>|uzunluğu]]dur.
+Bu sayı, $0$ noktasından $z$ noktasına olan uzaklıktır ve $(a, b)$ vektörünün [[length>|uzunluğudur]].
 :::
 
 ::: lean def:plane-modulus
@@ -108,7 +108,7 @@ $|z| = 2$ olsun. $|z + 3 - 4i|$ en çok ve en az ne kadar olabilir?
 ::: remark rem:plane-dot (Çarpımın içindeki iç çarpım)
 $z = a + bi$ ve $w = c + di$ olsun. O zaman şu eşitlik vardır:
 $$ \overline{z}w = (a - bi)(c + di) = (ac + bd) + (ad - bc)i. $$
-Gerçek kısım $ac + bd$, $(a, b)$ ve $(c, d)$ vektörlerinin [[dot-product>|iç çarpım]]ıdır (Bölüm 3). Demek ki $z \ne 0$ ve $w \ne 0$ sayılarının okları ancak ve ancak $\overline{z}w$ saf sanal ise diktir. Sanal kısım $ad - bc$, @eq:coord-parallel eşitliğindeki sayıdır, yani oklar ancak ve ancak $\overline{z}w$ gerçek ise paraleldir.
+Gerçek kısım $ac + bd$, $(a, b)$ ve $(c, d)$ vektörlerinin [[dot-product>|iç çarpımıdır]] (Bölüm 3). Demek ki $z \ne 0$ ve $w \ne 0$ sayılarının okları ancak ve ancak $\overline{z}w$ saf sanal ise diktir. Sanal kısım $ad - bc$, @eq:coord-parallel eşitliğindeki sayıdır, yani oklar ancak ve ancak $\overline{z}w$ gerçek ise paraleldir.
 :::
 
 ::: check chk:plane-modulus

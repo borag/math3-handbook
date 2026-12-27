@@ -80,7 +80,7 @@ $n \ge 0$ için $f(n)$, $j \le n - j$ olduğu sürece $j = 0, 1, 2, \dots$ değe
 
 (a) $f(0), f(1), \dots, f(6)$ değerlerini hesaplayın.
 
-(b) Pascal kuralını kullanarak $n \ge 2$ için $f(n) = f(n - 1) + f(n - 2)$ olduğunu ispatlayın. Demek ki $f(n)$ sayıları [[fibonacci-sequence|Fibonacci sayıları]]dır.
+(b) Pascal kuralını kullanarak $n \ge 2$ için $f(n) = f(n - 1) + f(n - 2)$ olduğunu ispatlayın. Demek ki $f(n)$ sayıları [[fibonacci-sequence|Fibonacci sayılarıdır]].
 :::
 
 ::: exercise exr:pas-squares-sum {level=4}

@@ -7,7 +7,7 @@ from mhb.figlib import FILL, FULL, figure, tint
 from _s14 import LINE, dot, plane
 
 CORNERS = {"A": (0, 0), "B": (4, 2), "C": (3, 4), "D": (-1, 2)}
-POS = {"A": "below right", "B": "right", "C": "above", "D": "left"}
+POS = {"A": None, "B": "right", "C": "above", "D": "left"}
 BOX = (-2, 5, -1, 5)
 
 
@@ -26,6 +26,11 @@ def shapes(c):
         v, a, b = pts[i], pts[(i + 1) % 4], pts[i - 1]
         assert slope(v, a) * slope(v, b) == -1
         c.right_angle(P(v), P(a), P(b))
-        dot(c, P, v, label=f"{n} = ({v[0]}, {v[1]})", pos=POS[n], size="scriptsize")
+        name = f"{n} = ({v[0]}, {v[1]})"
+        if POS[n]:
+            dot(c, P, v, label=name, pos=POS[n], size="scriptsize")
+        else:  # the corner on the axes: its name goes below the numbers of the axis
+            dot(c, P, v)
+            c.label(P((Fraction(9, 10), Fraction(-7, 10))), name, pos="center", size="scriptsize")
     c.label(P((2, 1)), "\\tfrac{1}{2}", pos="below right", size="scriptsize", gap=2)
     c.label(P((Fraction(7, 2), 3)), "-2", pos="right", size="scriptsize", gap=2)

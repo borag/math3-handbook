@@ -40,7 +40,7 @@ Tasarruf hesabının farkları bu yüzden 100, 110, 121 idi: her biri bir değer
 $(x_1, y_1), \dots, (x_n, y_n)$ her $y_i > 0$ olan veriler olsun. Verinin **yarı logaritmik çizim**i, $(x_i, \log y_i)$ noktalarının çizimidir. Yatay eksen olağan ölçeğe sahiptir, düşey eksen $\log y$ değerlerini taşır.
 :::
 
-Burada $\log$, S18'deki gibi 10 tabanında [[logarithm|onluk logaritma]]dır. Düşey eksen, $y$ değerleri $\log y$ yüksekliklerine yazılarak işaretlenirse çizim, S18'deki [[semi-log-graph|yarı logaritmik grafik]]tir ve yarı logaritmik kâğıda çizilir. Resim aynıdır, yalnızca etiketler farklıdır.
+Burada $\log$, S18'deki gibi 10 tabanında [[logarithm|onluk logaritmadır]]. Düşey eksen, $y$ değerleri $\log y$ yüksekliklerine yazılarak işaretlenirse çizim, S18'deki [[semi-log-graph|yarı logaritmik grafiktir]] ve yarı logaritmik kâğıda çizilir. Resim aynıdır, yalnızca etiketler farklıdır.
 
 ::: theorem thm:fit-semilog (Üstel modeller yarı logaritmik çizimde doğrudur)
 $a > 0$ ve $b > 0$ olsun. $(x, y)$ noktaları, ancak ve ancak $(x, \log y)$ noktaları $Y = mx + c$ doğrusu üzerinde ise $y = a \cdot b^x$ grafiği üzerinde yer alır. Burada $m$ ve $c$ şunlardır:

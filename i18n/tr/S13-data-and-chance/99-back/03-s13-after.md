@@ -10,7 +10,7 @@ Artık verinin cevaplayabileceği bir soru sorabilir, veriyi nokta grafikleri, h
 
 ## S14 Doğrusal Fonksiyonlar
 
-Bölüm 2, tek bir veri kümesini bir sayı doğrusu üzerinde çizdi. S14, her üyesi için iki sayı olan veriyi, örneğin çalışma saatlerini ve bir sınavdaki puanı, serpilme grafiğinin noktaları olarak çizer. Noktalardan geçen düz bir eğilim doğrusu veriyi anlatır ve öngörü yapmayı sağlar. Bölüm 3'teki aritmetik ortalama orada yeniden karşımıza çıkar, çünkü iyi bir eğilim doğrusu ortalamaların noktasının yakınından geçer.
+Bölüm 2, tek bir veri kümesini bir sayı doğrusu üzerinde çizdi. S14, her üyesi için iki sayı olan veriyi, örneğin çalışma saatlerini ve bir sınavdaki puanı, saçılım grafiğinin noktaları olarak çizer. Noktalardan geçen düz bir eğilim doğrusu veriyi anlatır ve öngörü yapmayı sağlar. Bölüm 3'teki aritmetik ortalama orada yeniden karşımıza çıkar, çünkü iyi bir eğilim doğrusu ortalamaların noktasının yakınından geçer.
 
 ## S21 Sayma ve Olasılık
 

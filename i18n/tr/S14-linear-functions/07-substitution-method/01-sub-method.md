@@ -21,7 +21,7 @@ Kurdele probleminde bir denklem bize $y$'nin ne olduğunu söyledi: $y = 2x + 1$
 Sonra bulduğunuz ikiliyi sistemin her iki denkleminde kontrol edin.
 :::
 
-“Yerine koymak” sözü, bir şeyin yerine başka bir şeyi koymak demektir. S11'de harflerin yerine sayılar koymuştuk. Burada bir harfin yerine bir ifade koyuyoruz, bu yüzden onu parantez içinde yazarız.
+S11'de harflerin yerine sayılar koymuştuk. Burada bir harfin yerine bir ifade koyuyoruz, bu yüzden onu parantez içinde yazarız.
 
 ## Yöntem neden doğrudur
 

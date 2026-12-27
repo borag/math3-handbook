@@ -49,7 +49,7 @@ Bir üçgenin her açısı, çokgenin bir iç açısıdır ya da bir iç açın�
 
 ## Düzgün çokgenler
 
-[[regular-polygon|Düzgün çokgen]]in kenarları eşit, açıları da eşittir. @fig:asum-regular içindeki gibi, $n$ eşit açı iç açıların toplamını paylaşır.
+[[regular-polygon|Düzgün çokgenin]] kenarları eşit, açıları da eşittir. @fig:asum-regular içindeki gibi, $n$ eşit açı iç açıların toplamını paylaşır.
 
 ::: corollary cor:asum-regular-angle (Düzgün çokgenin her açısı)
 $n$ kenarlı düzgün bir çokgenin her iç açısı şudur:

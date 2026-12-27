@@ -19,7 +19,7 @@ Karınca 4 birim ilerlerken 2 birim yükseliyor, yani her birim ilerleyişte $\t
 Yatay ve düşey değişimler, koordinatların farklarıdır. Bunların negatif olmasına izin veririz, böylece yönü de söylerler.
 
 ::: definition def:slp-rise-run (Düşey ve yatay değişim) {lean="none: the school names for the differences of the coordinates of two points; Mathlib writes them as q.1 - p.1 and q.2 - p.2"}
-$P = (x_1, y_1)$ ve $Q = (x_2, y_2)$ koordinat düzleminin iki noktası olsun. $P$'den $Q$'ya **yatay değişim**, birinci koordinatın değişimidir: $x_2 - x_1$. $P$'den $Q$'ya **düşey değişim**, ikinci koordinatın değişimidir: $y_2 - y_1$.
+$P = (x_1, y_1)$ ve $Q = (x_2, y_2)$ koordinat düzleminin iki noktası olsun. $P$'den $Q$'ya **yatay değişim**, birinci koordinatın değişimidir: $x_2 - x_1$. $P$'den $Q$'ya **düşey değişim**, ikinci koordinatın değişimidir: $y_2 - y_1$. Düşey değişime dikey değişim de denir.
 :::
 
 Harflerin altındaki küçük sayılar etikettir. $P$ noktasının koordinatları $x_1$ ve $y_1$, $Q$ noktasının koordinatları $x_2$ ve $y_2$'dir. $x_1$'i “x bir”, $x_2$'yi “x iki” diye okuruz.
@@ -33,16 +33,16 @@ $$\text{eğim} = \frac{\text{düşey değişim}}{\text{yatay değişim}} = \frac
 
 Eğim, yatay değişimin her birimi için düşey değişimdir. Eğim $\tfrac{1}{2}$ olduğunda yol, her birim ilerleyişte $\tfrac{1}{2}$ birim yükselir. Eğim $-3$ olduğunda yol, her birim ilerleyişte 3 birim alçalır.
 
-$x_1 \neq x_2$ olması gerekir, çünkü 0'a bölemeyiz. İki noktanın birinci koordinatı aynıysa biri diğerinin tam üstündedir. Yatay değişim 0'dır ve birinden diğerine eğim yoktur.
+$x_1 \neq x_2$ olması gerekir, çünkü 0'a bölemeyiz. İki noktanın birinci koordinatı aynıysa biri diğerinin tam yukarısındadır. Yatay değişim 0'dır ve birinden diğerine eğim tanımsızdır.
 
 ::: example ex:slp-first (Koordinatlardan eğimler)
 1. $(1, 2)$ noktasından $(5, 4)$ noktasına: yatay değişim $5 - 1 = 4$, düşey değişim $4 - 2 = 2$'dir. Eğim $\tfrac{2}{4} = \tfrac{1}{2}$'dir.
 2. $(0, 3)$ noktasından $(2, -1)$ noktasına: yatay değişim $2 - 0 = 2$, düşey değişim $(-1) - 3 = -4$'tür. Eğim $\tfrac{-4}{2} = -2$'dir. Yol sağa doğru aşağı iner.
 3. $(-2, 5)$ noktasından $(4, 5)$ noktasına: yatay değişim $4 - (-2) = 6$, düşey değişim $5 - 5 = 0$'dır. Eğim $\tfrac{0}{6} = 0$'dır. Yol düzdür.
-4. $(3, -1)$ noktasından $(3, 6)$ noktasına: yatay değişim $3 - 3 = 0$'dır. Eğim yoktur, çünkü yol dosdoğru yukarı gider.
+4. $(3, -1)$ noktasından $(3, 6)$ noktasına: yatay değişim $3 - 3 = 0$'dır. Eğim tanımsızdır, çünkü yol dosdoğru yukarı gider.
 :::
 
-Son durum, tanıma uymayan bir örnektir. Dosdoğru yukarı giden bir yol, bir yolun olabileceği en dik yoldur ama 0'a bölüm bir sayı vermez. Bu yüzden onun eğimi yoktur deriz. Eğiminin 0 olduğunu söylemek yanlıştır. 0 eğimi, 3. durumdaki düz yola aittir.
+Son durum, tanıma uymayan bir örnektir. Dosdoğru yukarı giden bir yol, bir yolun olabileceği en dik yoldur ama 0'a bölüm bir sayı vermez. Bu yüzden onun eğimi tanımsızdır deriz. Eğiminin 0 olduğunu söylemek yanlıştır. 0 eğimi, 3. durumdaki düz yola aittir.
 
 ## İki noktanın sırası
 
@@ -83,12 +83,12 @@ Adım 5. Öbür sırayla kontrol edin. $B$'den $A$'ya yatay değişim $(-3) - 5 
 Günlük hayatta bir yolun eğimi çoğu zaman yüzde olarak verilir. $\%8$ yazan bir tabela, yolun yatayda her 100 m için 8 m yükseldiğini söyler: eğim $\tfrac{8}{100} = 0.08$ olur. Eğimi $\tfrac{1}{12}$ olan bir rampanın yüzde eğimi yaklaşık $\%8$'dir.
 
 ::: pitfall pit:slp-swap (Yatay değişim bölü düşey değişim)
-Mai, $(1, 2)$ noktasından $(5, 4)$ noktasına eğimi $\frac{5 - 1}{4 - 2} = 2$ diye buluyor. Yatay değişimi düşey değişime bölmüş. Onun sayısı, yolun yukarı doğru her birim için yatayda 2 birim gittiğini söyler. Bu başka bir olgudur. Eğimde ikinci koordinatın değişimi her zaman kesrin payına yazılır: yukarı ve aşağı hareket paya, yatay hareket paydaya. Hızlı bir kontrol, eğimi 1 ile karşılaştırmaktır. @fig:slp-rise-run içindeki yol, eğimi 1 olan bir yoldan daha az diktir, bu yüzden eğimi 1'den küçük olmalıdır.
+Mai, $(1, 2)$ noktasından $(5, 4)$ noktasına eğimi $\frac{5 - 1}{4 - 2} = 2$ diye buluyor. Yatay değişimi düşey değişime bölmüş. Onun sayısı, yolun yukarı doğru her birim için yatayda 2 birim gittiğini söyler. Bu, eğim değildir. Eğimde ikinci koordinatın değişimi her zaman kesrin payına yazılır: yukarı ve aşağı hareket paya, yatay hareket paydaya. Hızlı bir kontrol, eğimi 1 ile karşılaştırmaktır. @fig:slp-rise-run içindeki yol, eğimi 1 olan bir yoldan daha az diktir, bu yüzden eğimi 1'den küçük olmalıdır.
 :::
 
 ::: check chk:slp-rise-run
 1. $(2, 1)$ noktasından $(6, 9)$ noktasına yatay değişimi, düşey değişimi ve eğimi bulun.
 2. $(-1, 3)$ ile $(3, -5)$ arasındaki eğimi bulun. Sonra noktaları öbür sırayla alarak yeniden bulun.
-3. Şu noktalardan hangi ikisi arasında eğim yoktur: $(4, 2)$, $(4, -7)$, $(0, 2)$? Hangi ikisi arasında eğim 0'dır?
+3. Şu noktalardan hangi ikisi arasında eğim tanımsızdır: $(4, 2)$, $(4, -7)$, $(0, 2)$? Hangi ikisi arasında eğim 0'dır?
 4. Bir yol 400 m ilerleyişte 30 m yükseliyor. Eğimini kesir olarak ve yüzde olarak bulun.
 :::

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Artık iki birinci dereceden denklemden oluşan bir sistem için üç yöntemimiz var: grafik, yerine koyma ve yok etme. Grafik anlamı gösterir ama yalnızca bir tahmin verebilir. Bir denklem bilinmeyenlerden birini zaten veriyorsa, örneğin $y = 3x - 4$ gibi, yerine koyma kısadır. Bilinmeyenlerden birinin katsayıları eşitse ya da ters işaretliyse, ya da küçük bir çarpmadan sonra öyle oluyorsa, yok etme kısadır. Bütün kesin yöntemler aynı cevabı verir, çünkü her adım çözümleri korur.
+Artık iki birinci dereceden denklemden oluşan bir sistem için üç yöntemimiz var: grafik, yerine koyma ve yok etme. Grafik anlamı gösterir ama yalnızca bir tahmin verebilir. Bir denklem bilinmeyenlerden birini zaten veriyorsa, örneğin $y = 3x - 4$ gibi, yerine koyma kısadır. Bilinmeyenlerden birinin katsayıları eşitse ya da ters işaretliyse, ya da küçük bir çarpmadan sonra öyle oluyorsa, yok etme kısadır. Cebirsel yöntemlerin hepsi aynı cevabı verir, çünkü her adım çözümleri korur.
 
 ## Katsayıları yer değiştiren bir sistem
 
@@ -28,9 +28,9 @@ Aynı biçimde, $bx + ay = \frac{(a + b)s - (a - b)t}{2} = \frac{(c + d) - (c - 
 ## Hikâyeler
 
 ::: example ex:elm-shop (Defterler ve kalemler)
-Canan üç defter ve iki kalem için 26 öder. Bao iki defter ve beş kalem için 32 öder. Bir defterin ve bir kalemin fiyatını bulun.
+Canan üç defter ve iki kalem için 26 lira öder. Bao iki defter ve beş kalem için 32 lira öder. Bir defterin ve bir kalemin fiyatını bulun.
 
-Adım 1. Bir defter $n$, bir kalem $p$ tutsun. O zaman $3n + 2p = 26$ ve $2n + 5p = 32$. Hiçbir katsayı 1 olmadığı için yok etmeyi kullanırız. Birinci denklemi 2 ile, ikinci denklemi 3 ile çarpın: $6n + 4p = 52$ ve $6n + 15p = 96$.
+Adım 1. Bir defter $n$ lira, bir kalem $p$ lira tutsun. O zaman $3n + 2p = 26$ ve $2n + 5p = 32$. Hiçbir katsayı 1 olmadığı için yok etmeyi kullanırız. Birinci denklemi 2 ile, ikinci denklemi 3 ile çarpın: $6n + 4p = 52$ ve $6n + 15p = 96$.
 
 Adım 2. Birinci denklemi ikinciden çıkarın: $11p = 44$.
 
@@ -38,7 +38,7 @@ Adım 3. Demek ki $p = 4$.
 
 Adım 4. O zaman $3n + 8 = 26$, yani $n = 6$.
 
-Kontrol: $18 + 8 = 26$ ve $12 + 20 = 32$. Bir defter 6, bir kalem 4 tutar.
+Kontrol: $18 + 8 = 26$ ve $12 + 20 = 32$. Bir defter 6 lira, bir kalem 4 lira tutar.
 :::
 
 Nehirdeki bir tekne akıntı yönünde, akıntıya karşı olduğundan daha hızlı gider, çünkü su onu taşır. @fig:elm-boat iki hızı gösteriyor.
@@ -62,16 +62,16 @@ Kontrol: $10 + 2 = 12$ ve $10 - 2 = 8$. Tekne durgun suda 10 km/sa hızla gider,
 :::
 
 ::: example ex:elm-same-fact (Örnek olmayan bir durum: iki kez söylenen tek bilgi)
-İki kalem ve dört kurşun kalem 10 tutar. Bir kalem ve iki kurşun kalem 5 tutar. Yok etme $0 = 0$ verir: ikinci bilgi, birinci bilginin 2'ye bölünmüş hâlidir. Bu hikâyenin birçok cevabı vardır: örneğin kalem 3 ve kurşun kalem 1 ya da kalem 1 ve kurşun kalem 2. Bir hikâyenin tam olarak bir cevabı olması için iki farklı bilgiye ihtiyaç vardır.
+İki tükenmez kalem ve dört kurşun kalem 10 lira tutar. Bir tükenmez kalem ve iki kurşun kalem 5 lira tutar. Yok etme $0 = 0$ verir: ikinci bilgi, birinci bilginin 2'ye bölünmüş hâlidir. Bu hikâyenin birçok cevabı vardır: örneğin tükenmez kalem 3 lira ve kurşun kalem 1 lira ya da tükenmez kalem 1 lira ve kurşun kalem 2 lira. Bir hikâyenin tam olarak bir cevabı olması için iki farklı bilgiye ihtiyaç vardır.
 :::
 
 ::: pitfall pit:elm-speed (Yol hız değildir)
-@ex:elm-boat örneğinde Tuan $b + c = 24$ ve $b - c = 24$ yazar. Ama 24 bir yoldur, hız değil. $c = 0$ bulur. Bu, nehrin akmadığı anlamına gelir ve hikâyeyle çelişir. Önce her yolu ve zamanı bir hıza çevirin: $24 \div 2 = 12$ ve $24 \div 3 = 8$. Her denklemin iki yanında aynı birim olduğunu kontrol edin.
+@ex:elm-boat örneğinde Tuan $b + c = 24$ ve $b - c = 24$ yazar. Ama 24 bir yoldur, hız değil. $c = 0$ bulur. Bu, nehrin akmadığı anlamına gelir ve hikâyeyle çelişir. Önce her yolu ve süreyi bir hıza çevirin: $24 \div 2 = 12$ ve $24 \div 3 = 8$. Her denklemin iki yanında aynı birim olduğunu kontrol edin.
 :::
 
 ::: check chk:elm-choosing
 1. Bir yöntem seçin ve $y = 2x - 1$, $3x + 2y = 12$ sistemini çözün.
 2. @prop:elm-swap önermesini kullanarak $5x + 4y = 22$, $4x + 5y = 23$ sistemini çözün.
 3. Bir uçak rüzgârla birlikte 600 km'yi 2 saatte, rüzgâra karşı 600 km'yi 3 saatte uçuyor. Uçağın durgun havadaki hızını ve rüzgârın hızını bulun.
-4. İki elma ve üç armut 19 tutar. Üç elma ve iki armut 21 tutar. Her meyvenin fiyatını bulun.
+4. İki elma ve üç armut 19 lira tutar. Üç elma ve iki armut 21 lira tutar. Her meyvenin fiyatını bulun.
 :::

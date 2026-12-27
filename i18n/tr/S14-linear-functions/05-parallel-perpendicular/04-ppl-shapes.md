@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bao, kareli kâğıda dört köşeli bir şekil çiziyor. Şekil bir dikdörtgene benziyor ama kenarları ızgaranın çizgilerini izlemiyor, bu yüzden açıları kontrol etmek için kareleri sayamıyor. Açıölçer ise açıları yalnızca yaklaşık olarak verir. Şekil bir dikdörtgen mi, değil mi? Eğimlerle kesin sayılarla karar verebiliriz. Bu kısımda bir ızgara üzerinde paralelkenarları, dikdörtgenleri ve dik üçgenleri sınayacağız.
+Bao, kareli kâğıda bir dörtgen çiziyor. Şekil bir dikdörtgene benziyor ama kenarları ızgaranın çizgilerini izlemiyor, bu yüzden açıları kontrol etmek için kareleri sayamıyor. Açıölçer ise açıları yalnızca yaklaşık olarak verir. Şekil bir dikdörtgen mi, değil mi? Eğimlere bakarak, ölçmeden, hesapla karar verebiliriz. Bu kısımda bir ızgara üzerinde paralelkenarları, dikdörtgenleri ve dik üçgenleri sınayacağız.
 
 ## Bir üçgende dik açılar
 
@@ -36,7 +36,7 @@ Bir köşeyi biraz değiştirin: $P = (0, 0)$, $Q = (5, 1)$ ve $R = (-1, 4)$. $P
 
 ## Paralelkenarlar ve dikdörtgenler
 
-S12'den hatırlayın: paralelkenar, karşılıklı kenarları paralel olan dört köşeli bir şekildir. Dikdörtgen ise bir dik açısı olan paralelkenardır. O zaman dört açısının hepsi dik açıdır. Kare, dört kenarı eşit olan bir dikdörtgendir.
+S12'den hatırlayın: paralelkenar, karşılıklı kenarları paralel olan dörtgendir. Dikdörtgen ise bir dik açısı olan paralelkenardır. O zaman dört açısının hepsi dik açıdır. Kare, dört kenarı eşit olan bir dikdörtgendir.
 
 ::: example ex:ppl-rectangle (Bao'nun şekli)
 Bao'nun şeklinin köşeleri bu sırayla $A = (0, 0)$, $B = (4, 2)$, $C = (3, 4)$ ve $D = (-1, 2)$'dir. Bu bir dikdörtgen mi? @fig:ppl-shapes şekli gösteriyor.
@@ -56,23 +56,23 @@ Köşeleri $A = (0, 0)$, $B = (4, 2)$, $C = (3, 4)$ ve $D = (-1, 2)$ olan Bao'nu
 
 Adım 2'deki sınama, köşelerin sırasına dikkat etmeyi gerektirir. $ABCD$'nin kenarları $AB$, $BC$, $CD$ ve $DA$'dır. $AC$ ve $BD$ doğru parçaları köşegenlerdir, kenar değildir.
 
-## Tek bir yürüyüşle paralelkenar sınaması
+## Tek bir ötelemeyle paralelkenar sınaması
 
-Paralelkenar için daha kısa bir sınama vardır. Bao'nun şeklinde $A$'dan $B$'ye yürüyüş 4 yana ve 2 yukarıdır. $D$'den $C$'ye yürüyüş de 4 yana ve 2 yukarıdır.
+Paralelkenar için daha kısa bir sınama vardır. Bao'nun şeklinde $A$'dan $B$'ye 4 birim sağa ve 2 birim yukarı gidilir. $D$'den $C$'ye de 4 birim sağa ve 2 birim yukarı gidilir.
 
-::: proposition prop:ppl-same-walk (Eşit yürüyüşler paralelkenar verir)
-$A$, $B$, $C$ ve $D$ dört nokta olsun ve $D$, $AB$ doğrusu üzerinde olmasın. $A$'dan $B$'ye yürüyüş, $D$'den $C$'ye yürüyüşle aynı olsun: aynı sayıda yana ve aynı sayıda yukarı. O zaman $ABCD$ bir paralelkenardır.
+::: proposition prop:ppl-same-walk (Aynı ötelemeden paralelkenar oluşur)
+$A$, $B$, $C$ ve $D$ dört nokta olsun ve $D$, $AB$ doğrusu üzerinde olmasın. $A$'yı $B$'ye taşıyan öteleme, $D$'yi $C$'ye taşıyan ötelemeyle aynı olsun: aynı sayıda birim sağa ve aynı sayıda birim yukarı. O zaman $ABCD$ bir paralelkenardır.
 :::
 
 ::: proof
-$A$'dan $B$'ye ve $D$'den $C$'ye yürüyüş $u$ yana ve $v$ yukarı olsun. O zaman $A$'dan $D$'ye yürüyüş ile $B$'den $C$'ye yürüyüş de eşittir. Gerçekten, $A = (a_1, a_2)$ ve $D = (d_1, d_2)$ ise $B = (a_1 + u, a_2 + v)$ ve $C = (d_1 + u, d_2 + v)$'dir. Yani $B$'den $C$'ye yürüyüş $d_1 - a_1$ yana ve $d_2 - a_2$ yukarıdır, bu da $A$'dan $D$'ye yürüyüştür.
+$A$'yı $B$'ye ve $D$'yi $C$'ye taşıyan öteleme $u$ birim sağa ve $v$ birim yukarı olsun. O zaman $A$'yı $D$'ye taşıyan öteleme ile $B$'yi $C$'ye taşıyan öteleme de aynıdır. Gerçekten, $A = (a_1, a_2)$ ve $D = (d_1, d_2)$ ise $B = (a_1 + u, a_2 + v)$ ve $C = (d_1 + u, d_2 + v)$'dir. Yani $B$'yi $C$'ye taşıyan öteleme $d_1 - a_1$ birim sağa ve $d_2 - a_2$ birim yukarıdır, bu da $A$'yı $D$'ye taşıyan ötelemedir.
 
-İki eşit yürüyüş, aynı doğrultulu doğrular verir. $u \neq 0$ ise $AB$ ve $DC$ doğrularının ikisinin de eğimi $\frac{v}{u}$'dur. $u = 0$ ise iki doğru da düşeydir. Doğrular farklıdır, çünkü $D$, $AB$ doğrusu üzerinde değildir. Yani Kısım 1 gereğince $AB$ ve $DC$ paraleldir.
+Aynı öteleme, aynı doğrultulu doğrular verir. $u \neq 0$ ise $AB$ ve $DC$ doğrularının ikisinin de eğimi $\frac{v}{u}$'dur. $u = 0$ ise iki doğru da düşeydir. Doğrular farklıdır, çünkü $D$, $AB$ doğrusu üzerinde değildir. Yani Kısım 1 gereğince $AB$ ve $DC$ paraleldir.
 
-$AD$ ve $BC$ doğruları da farklıdır. $D$, $AB$ doğrusu üzerinde olmadığı için $A$, $B$ ve $D$ aynı doğru üzerinde değildir, dolayısıyla $B$, $AD$ doğrusu üzerinde değildir. $A$'dan $D$'ye ve $B$'den $C$'ye yürüyüşler eşittir, bu yüzden $AD$ ve $BC$ aynı biçimde paraleldir. Yani $ABCD$ bir paralelkenardır.
+$AD$ ve $BC$ doğruları da farklıdır. $D$, $AB$ doğrusu üzerinde olmadığı için $A$, $B$ ve $D$ aynı doğru üzerinde değildir, dolayısıyla $B$, $AD$ doğrusu üzerinde değildir. $A$'yı $D$'ye ve $B$'yi $C$'ye taşıyan ötelemeler aynıdır, bu yüzden $AD$ ve $BC$ aynı biçimde paraleldir. Yani $ABCD$ bir paralelkenardır.
 :::
 
-Bu sınama, bir paralelkenarın dördüncü köşesini hemen verir. $A = (1, 1)$, $B = (5, 2)$ ve $D = (2, 4)$ ise $C$, $D$'nin $A$'dan $B$'ye yürüyüş kadar, yani 4 yana ve 1 yukarı ötelenmiş hâlidir: $C = (6, 5)$.
+Bu sınama, bir paralelkenarın dördüncü köşesini hemen verir. $A = (1, 1)$, $B = (5, 2)$ ve $D = (2, 4)$ ise $C$ noktası, $D$'nin $A$'dan $B$'ye gidildiği kadar, yani 4 birim sağa ve 1 birim yukarı ötelenmiş hâlidir: $C = (6, 5)$.
 
 ::: pitfall pit:ppl-wrong-pairs (Yanlış çiftlerdeki kenarlar)
 Nam, $ABCD$'nin paralelkenar olup olmadığını $AB$ ve $BC$'nin eğimlerini karşılaştırarak sınıyor. Bu kenarlar $B$'de kesişir, bu yüzden hiçbir zaman paralel olmazlar. Paralelkenar için karşılıklı kenarları karşılaştırın: $AB$ ile $CD$'yi ve $BC$ ile $DA$'yı. Dik açı için bir köşede kesişen iki kenarı karşılaştırın. Başlamadan önce dört kenarı sırayla yazın.

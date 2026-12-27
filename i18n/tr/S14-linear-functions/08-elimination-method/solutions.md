@@ -56,7 +56,7 @@ Canan $3y - y$ yazdı, ama $-y$'yi çıkarıyor, bu yüzden sonuç $3y - (-y) = 
 :::
 
 ::: solution exr:elm-cases1
-1. İlk denklemi 3 ile çarpın ve çıkarın: $0 = 0$. Sonsuz çoklukta çözüm vardır: $(3 + 2y, y)$ ikilileri.
+1. İlk denklemi 3 ile çarpın ve çıkarın: $0 = 0$. Sonsuz sayıda çözüm vardır: $(3 + 2y, y)$ ikilileri.
 2. Aynı adımlar $0 = 8 - 9 = -1$ verir, bu yanlıştır. Çözüm yoktur.
 3. İlk denklemi 3 ile çarpın ve toplayın: $6x = 18$, yani $x = 3$ ve $y = 0$. Tam olarak bir çözüm vardır, $(3, 0)$.
 :::
@@ -124,7 +124,7 @@ Bu sistem için $ae - bd$ değerini hesaplayın ve @thm:elm-formula teoremini ku
 :::
 
 ::: solution exr:elm-always-one
-Burada ikinci denklemin katsayıları $b$ ve $-a$'dır. Yani $ae - bd = a \times (-a) - b \times b = -(a^2 + b^2)$. $a$ ve $b$ ikisi birden 0 olmadığı için $a^2 + b^2$ pozitiftir, bu yüzden $ae - bd \neq 0$. @thm:elm-formula ile sistemin her $c$ ve $d$ için tam olarak bir çözümü vardır.
+Burada ikinci denklemin katsayıları $b$ ve $-a$'dır. Yani $ae - bd = a \times (-a) - b \times b = -(a^2 + b^2)$. $a$ ile $b$ aynı anda 0 olmadığı için $a^2 + b^2$ pozitiftir, bu yüzden $ae - bd \neq 0$. @thm:elm-formula ile sistemin her $c$ ve $d$ için tam olarak bir çözümü vardır.
 
 Doğrular diktir. $a$ ve $b$ 0 değilse eğimleri $-\frac{a}{b}$ ve $\frac{b}{a}$'dir ve eğimlerin çarpımı $-1$'dir, Bölüm 5'teki gibi. $b = 0$ ise ilk doğru düşey, ikincisi yataydır. $a = 0$ ise ilki yatay, ikincisi düşeydir.
 :::
@@ -134,5 +134,5 @@ Denklemleri toplayarak $x$'i $k$ cinsinden bulun. Bu sayı ne zaman bir doğal s
 :::
 
 ::: solution exr:elm-whole
-Denklemleri toplayın: $3x = k + 1$, yani $x = \frac{k + 1}{3}$. Sonra $y = k - x = \frac{2k - 1}{3}$. $x$ sayısı ancak $k + 1$ sayısı 3'ün katı olduğunda doğal sayıdır. O zaman $2k - 1 = 2(k + 1) - 3$ de 3'ün katıdır ve $y$ doğal sayıdır, çünkü $k \geq 2$ onu pozitif yapar. Demek ki sistemin doğal sayılarda bir çözümü tam olarak $k = 2, 5, 8, 11, \dots$ için vardır. Bunlar 3'ün bir katından bir eksik olan sayılardır. Örneğin $k = 2$ için $(1, 1)$ bulunur.
+Denklemleri toplayın: $3x = k + 1$, yani $x = \frac{k + 1}{3}$. Sonra $y = k - x = \frac{2k - 1}{3}$. $x$ sayısı ancak ve ancak $k + 1$ sayısı 3'ün katı ise doğal sayıdır. O zaman $2k - 1 = 2(k + 1) - 3$ de 3'ün katıdır ve $y$ doğal sayıdır, çünkü $k \geq 2$ onu pozitif yapar. Demek ki sistemin doğal sayılarda ancak ve ancak $k = 2, 5, 8, 11, \dots$ için bir çözümü vardır. Bunlar 3'ün bir katından bir eksik olan sayılardır. Örneğin $k = 2$ için $(1, 1)$ bulunur.
 :::

@@ -9,12 +9,12 @@ reviewed_by: ""
 Aynı teknenin altında iki dalgıç yüzüyor. @fig:opp-depths ile gösterildiği gibi Mai $-12$ m'de, Leo $-20$ m'de. Kim daha derinde? Leo yüzeyden 20 m, Mai ise 12 m uzakta, bu yüzden Leo daha derindedir. Yükseklik olarak bakıldığında $-20 < -12$ olur, yani Leo'nun yüksekliği daha küçük sayıdır. 0'dan daha büyük uzaklığa daha küçük sayı karşılık gelir. Bunu bütün sayılar için işe yarayan bir kurala nasıl dönüştürebiliriz?
 
 ::: figure fig:opp-depths {fig=s10-opp-depths width=0.6}
-Bir teknenin altındaki iki dalgıç. Mai $-12$ m'de, Leo $-20$ m'de. Leo daha derindedir: yüksekliğinin [[absolute-value-as-distance|mutlak değer]]i daha büyüktür ve yüksekliği daha küçük sayıdır.
+Bir teknenin altındaki iki dalgıç. Mai $-12$ m'de, Leo $-20$ m'de. Leo daha derindedir: yüksekliğinin [[absolute-value-as-distance|mutlak değeri]] daha büyüktür ve yüksekliği daha küçük sayıdır.
 :::
 
 ## İki sayıyı karşılaştırma
 
-Bölüm 1 şu kuralı verdi: iki [[negative-number|negatif sayı]]dan 0'a daha uzak olanı daha küçüktür. Mutlak değerlerle bu kuralı kısa bir biçimde yazabiliriz. @fig:opp-compare bunu $-8$ ve $-3$ için gösteriyor.
+Bölüm 1 şu kuralı verdi: iki [[negative-number|negatif sayıdan]] 0'a daha uzak olanı daha küçüktür. Mutlak değerlerle bu kuralı kısa bir biçimde yazabiliriz. @fig:opp-compare bunu $-8$ ve $-3$ için gösteriyor.
 
 ::: figure fig:opp-compare {fig=s10-opp-compare width=1}
 $-8$ ve $-3$ sayıları. $-3$ ile 0 arasındaki ayracın uzunluğu $\lvert -3 \rvert = 3$, $-8$ ile 0 arasındaki ayracın uzunluğu $\lvert -8 \rvert = 8$'dir. Mutlak değeri büyük olan sayı daha soldaki noktaya karşılık gelir, bu yüzden $-8 < -3$.

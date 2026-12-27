@@ -29,4 +29,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Bölüm 3'ten [[binomial-coefficient-school|binom katsayıları]]nı ve formüllerini (@thm:cmb-formula), $\binom{n}{k} = \binom{n}{n - k}$ simetrisini (@thm:cmb-symmetry) ve satır toplamlarını (@cor:cmb-sum) bilmeniz gerekir. Bölüm 2'den tekrarlı harfler içeren kelimeleri (@thm:pmn-repeats) bilmeniz gerekir. İki ispatta, S20'de olduğu gibi, tümevarım kullanılır.
+Bölüm 3'ten [[binomial-coefficient-school|binom katsayılarını]] ve formüllerini (@thm:cmb-formula), $\binom{n}{k} = \binom{n}{n - k}$ simetrisini (@thm:cmb-symmetry) ve satır toplamlarını (@cor:cmb-sum) bilmeniz gerekir. Bölüm 2'den tekrarlı harfler içeren kelimeleri (@thm:pmn-repeats) bilmeniz gerekir. İki ispatta, S20'de olduğu gibi, tümevarım kullanılır.

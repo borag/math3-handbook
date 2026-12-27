@@ -32,7 +32,7 @@ Arbuthnot, kayıtları rastlantının açıklayamayacağı sonucuna vardı. Bu g
 
 ## Olasılık ne söyler
 
-Para için bulduğumuz 0.012 sayısı, Bölüm 8'in diliyle bir [[conditional-probability-school|koşullu olasılık]]tır. Paranın adil olduğu verildiğinde, ortalamadan bu kadar uzak bir sonucun olasılığıdır. Sonuç verildiğinde paranın adil olma olasılığı değildir. Bu ikinci olasılığı bulmak için Bölüm 10'daki Bayes kuralına ve atışlardan önce adil bir paranın olasılığına ihtiyacınız vardır.
+Para için bulduğumuz 0.012 sayısı, Bölüm 8'in diliyle bir [[conditional-probability-school|koşullu olasılıktır]]. Paranın adil olduğu verildiğinde, ortalamadan bu kadar uzak bir sonucun olasılığıdır. Sonuç verildiğinde paranın adil olma olasılığı değildir. Bu ikinci olasılığı bulmak için Bölüm 10'daki Bayes kuralına ve atışlardan önce adil bir paranın olasılığına ihtiyacınız vardır.
 
 S22 bu gerekçeyi, kuralı önceden belirlenmiş bir teste dönüştürür. Yaygın bir kural, olasılık 0.05'ten küçük olduğunda iddiadan şüphe eder. S22 ayrıca yanlış karar riskini iki yönde de ölçer.
 

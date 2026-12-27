@@ -16,7 +16,7 @@ reviewed_by: ""
 ::: answer chk:trd-line
 1. Sol grup $A = \left(\frac{6}{3}, \frac{9}{3}\right) = (2, 3)$, sağ grup $B = \left(\frac{15}{3}, \frac{21}{3}\right) = (5, 7)$ verir. Eğim $\frac{7 - 3}{5 - 2} = \frac{4}{3}$'tür. $3 = \frac{4}{3} \times 2 + b$ denkleminden $b = \frac{1}{3}$ bulunur. Doğru $y = \frac{4}{3}x + \frac{1}{3}$'dir.
 2. Ortalama noktası $\left(\frac{21}{6}, \frac{30}{6}\right) = \left(\frac{7}{2}, 5\right)$'tir ve $\frac{4}{3} \times \frac{7}{2} + \frac{1}{3} = \frac{14}{3} + \frac{1}{3} = 5$.
-3. Hayır. Bir eğilim doğrusu noktaların ortasından geçer. Üstünde ve altında yaklaşık aynı sayıda nokta bulunur.
+3. Hayır. Bir eğilim doğrusu noktaların ortasından geçer. Yukarısında ve altında yaklaşık aynı sayıda nokta bulunur.
 4. Eğim $\frac{4 - 10}{8 - 2} = -1$'dir ve $10 = -2 + b$ denkleminden $b = 12$ bulunur. Yani $y = -x + 12$ ve $x = 5$ için tahmin 7'dir.
 :::
 
@@ -69,7 +69,7 @@ Sol grup $A = \left(\frac{6}{3}, \frac{18}{3}\right) = (2, 6)$, sağ grup $B = \
 
 Eğim $\frac{13 - 6}{5 - 2} = \frac{7}{3}$'dir. $6 = \frac{7}{3} \times 2 + b$ denkleminden $b = \frac{4}{3}$ bulunur. Doğru $y = \frac{7}{3}x + \frac{4}{3}$'tür.
 
-Ortalama noktası $\left(\frac{21}{6}, \frac{57}{6}\right) = \left(\frac{7}{2}, \frac{19}{2}\right)$'dir ve $\frac{7}{3} \times \frac{7}{2} + \frac{4}{3} = \frac{49}{6} + \frac{8}{6} = \frac{57}{6} = \frac{19}{2}$.
+Ortalama noktası $\left(\frac{21}{6}, \frac{57}{6}\right) = \left(\frac{7}{2}, \frac{19}{2}\right)$'dur ve $\frac{7}{3} \times \frac{7}{2} + \frac{4}{3} = \frac{49}{6} + \frac{8}{6} = \frac{57}{6} = \frac{19}{2}$.
 :::
 
 ::: solution exr:trd-sum-errors
@@ -93,9 +93,9 @@ $y = x - 3$ doğrusu $y = x$ doğrusundan 3 aşağıdadır, bu yüzden her hata 
 :::
 
 ::: solution exr:trd-rate
-1. Eğim $(-40)$'tır, bu yüzden fiyat her yıl 40 düşer.
-2. $300 - 40 \times 4 = 140$.
-3. $300 - 40 \times 10 = -100$. Bir fiyat negatif olamaz. 10 yaşı verilerin çok dışındadır, bu yüzden doğru orada geçerli değildir.
+1. Eğim $(-40)$'tır, bu yüzden fiyat her yıl 40 lira düşer.
+2. $300 - 40 \times 4 = 140$ lira.
+3. $300 - 40 \times 10 = -100$ lira. Bir fiyat negatif olamaz. 10 yaşı verilerin çok dışındadır, bu yüzden doğru orada geçerli değildir.
 :::
 
 ::: solution exr:trd-temp
@@ -106,7 +106,7 @@ Sol grup $A = \left(\frac{1}{2}, 22\right)$, sağ grup $B = \left(\frac{5}{2}, 1
 
 ::: solution exr:trd-two-lines
 1. $2 \times \frac{5}{2} = 5$ ve $y = 5$ doğrusu her yerde 5 değerini alır.
-2. $y = 2x$ doğrusu 2, 4, 6 ve 8 verir, bu yüzden hataları 0, $(-1)$, 1 ve 0'dır ve büyüklüklerinin toplamı 2'dir. $y = 5$ doğrusunun hataları $(-3)$, $(-2)$, 2 ve 3'tür ve büyüklüklerinin toplamı 10'dur.
+2. $y = 2x$ doğrusu 2, 4, 6 ve 8 verir, bu yüzden hataları 0, $(-1)$, 1 ve 0'dır ve mutlak değerlerinin toplamı 2'dir. $y = 5$ doğrusunun hataları $(-3)$, $(-2)$, 2 ve 3'tür ve mutlak değerlerinin toplamı 10'dur.
 3. İki hata toplamı da 0'dır ama $y = 2x$ doğrusunun hataları daha küçüktür. Yani $y = 2x$ daha iyi eğilim doğrusudur.
 :::
 

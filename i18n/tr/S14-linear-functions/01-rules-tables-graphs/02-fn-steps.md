@@ -9,10 +9,10 @@ reviewed_by: ""
 S11'de kibritleri yan yana karelerden oluşan bir sıra hâlinde dizmiştik. Bir kare için 4 kibrit gerekiyordu ve her yeni kare için 3 kibrit daha gerekiyordu. $x$ kare için kibrit sayısı $3x + 1$'dir. @fig:fn-steps, bunun $x = 0$ ile 5 arasındaki [[table-of-values|değer tablosunu]] gösteriyor. Girdi 1 arttığında çıktı 3 artar. Çıktının adımı tablonun her yerinde aynıdır.
 
 ::: figure fig:fn-steps {fig=s14-fn-steps width=0.75}
-$y = 3x + 1$ tablosu. Üst satırdaki her $+1$ adımı, alt satırdaki bir $+3$ adımıyla birlikte gider.
+$y = 3x + 1$ tablosu. Üst satırdaki her $+1$ adımına, alt satırda bir $+3$ adımı karşılık gelir.
 :::
 
-Bisiklet kiralamada da bu özellik vardır ve adım 4'tür: fazladan her saat 4 daha tutar. Mumda da vardır ve adım $-2$'dir: her saat boydan 2 cm eksilir. Karenin alanında bu özellik yoktur. Kenarları 0, 1, 2, 3 ve 4 olan karelerin alanları 0, 1, 4, 9 ve 16'dır ve adımlar 1, 3, 5 ve 7'dir. Adımlar büyür.
+Bisiklet kiralamada da bu özellik vardır ve adım 4'tür: fazladan her saat 4 lira daha tutar. Mumda da vardır ve adım $-2$'dir: her saat boydan 2 cm eksilir. Karenin alanında bu özellik yoktur. Kenarları 0, 1, 2, 3 ve 4 olan karelerin alanları 0, 1, 4, 9 ve 16'dır ve adımlar 1, 3, 5 ve 7'dir. Adımlar büyür.
 
 ## Doğrusal fonksiyonlar
 
@@ -27,10 +27,10 @@ $m$ ve $b$ herhangi birer sayı olabilir: pozitif, negatif, 0, kesir ya da ondal
 1. Bisiklet kiralama $c = 4h + 6$: burada $m = 4$ ve $b = 6$.
 2. Kibritler $y = 3x + 1$: burada $m = 3$ ve $b = 1$.
 3. Mum $y = 20 - 2t$. Bunu $y = -2t + 20$ diye yazarız, yani $m = -2$ ve $b = 20$.
-4. S9'dan $y = kx$ biçiminde bir [[proportional-relationship|doğru orantı]], örneğin kilogramı 3 olan elmanın $x$ kg'ının fiyatı. Burada $m = k$ ve $b = 0$.
-5. Sabit bir fiyat: bir sinema bileti 12 ile 60 arasındaki her yaş için 9'dur. Kural $y = 9$'dur, yani $m = 0$ ve $b = 9$.
+4. S9'dan $y = kx$ biçiminde bir [[proportional-relationship|doğru orantı]], örneğin kilogramı 3 lira olan elmanın $x$ kilogramının fiyatı. Burada $m = k$ ve $b = 0$.
+5. Sabit bir fiyat: bir sinema bileti 12 ile 60 yaş arasındaki herkes için 9 liradır. Kural $y = 9$'dur, yani $m = 0$ ve $b = 9$.
 
-$m$ ve $b$ harfleri birçok ülkede olağan adlardır. Başka kitaplar $y = ax + b$ ya da $y = mx + c$ yazar. Ad önemli değildir. Önemli olan görevdir: bir sayı girdiyi çarpar, bir sayı da eklenir.
+Türkiye'deki okul kitaplarında aynı kural $y = mx + n$ diye yazılır. Harf önemli değildir. Önemli olan görevdir: bir sayı girdiyi çarpar, bir sayı da eklenir.
 
 ## Adımlar neden eşit
 
@@ -44,7 +44,7 @@ $y = mx + b$ bir doğrusal fonksiyon olsun. Girdi $x$'ten $x + h$'ye arttığın
 $x$ girdisi için çıktı $mx + b$'dir. $x + h$ girdisi için çıktı $m(x + h) + b$'dir. Dağılma özelliğiyle bu, $mx + mh + b$ olur. Çıktının değişimi iki çıktının farkıdır: $(mx + mh + b) - (mx + b) = mh$. Değişim $x$'e bağlı değildir. Tablonun her yerinde $m \times h$'dir. $h = 1$ için değişim $m$'dir.
 :::
 
-Demek ki doğrusal bir fonksiyonda çıktı, sabit bir [[rate|birimli oranla]] değişir: girdinin her birimi için $m$. Bisiklet kiralamada bu oran saat başına 4'tür. Mumda saat başına $-2$ cm'dir, yani 2 cm kayıp. Bölüm 2'de bu orana kendi adı, eğim verilir.
+Demek ki doğrusal bir fonksiyonda çıktı, sabit bir [[rate|değişim oranıyla]] değişir: girdinin her birimi için $m$. Bisiklet kiralamada bu oran saat başına 4 liradır. Mumda saat başına $-2$ cm'dir, yani 2 cm kayıp. Bölüm 2'de bu orana kendi adı, eğim verilir.
 
 ::: example ex:fn-steps (Farklı büyüklükte adımlar)
 $y = 5x - 2$ için $m = 5$'tir.
@@ -91,9 +91,9 @@ Tablo 0'dan başlamayabilir. O zaman $b$'yi bulmak için bir adım geriye gidebi
 Karenin alanı tablosunun girdileri 0, 1, 2, 3, 4 ve çıktıları 0, 1, 4, 9, 16'dır. Adımlar 1, 3, 5 ve 7'dir. Eşit değildir. @prop:fn-equal-steps gereği her doğrusal fonksiyonun adımları eşittir. Bu yüzden hiçbir doğrusal fonksiyon bu tabloyu vermez. Karenin alanı bir kuraldır ama doğrusal bir fonksiyon değildir. S15 bu türden kuralları inceler.
 :::
 
-## 1'er artmayan girdiler
+## Birer birer artmayan girdiler
 
-Birçok tabloda girdiler 2'şer, 5'er ya da düzensiz miktarlarda artar. O zaman çıktının her adımını, girdinin kendi adımıyla karşılaştırırız.
+Birçok tabloda girdiler ikişer, beşer ya da düzensiz miktarlarda artar. O zaman çıktının her adımını, girdinin kendi adımıyla karşılaştırırız.
 
 ::: example ex:fn-uneven (Düzensiz girdili bir tablo)
 Bir tablonun girdileri 1, 2, 4 ve 5, çıktıları 5, 8, 14 ve 17'dir. Bu bir doğrusal fonksiyon mudur?
@@ -102,13 +102,13 @@ Adım 1. Girdilerin adımlarını yazın: $+1$, $+2$ ve $+1$.
 
 Adım 2. Çıktıların adımlarını yazın: $+3$, $+6$ ve $+3$.
 
-Adım 3. Çıktının her adımını girdinin adımına bölün: $3 \div 1 = 3$, $6 \div 2 = 3$ ve $3 \div 1 = 3$. Oran her yerde 3'tür.
+Adım 3. Çıktının her adımını girdinin adımına bölün: $3 \div 1 = 3$, $6 \div 2 = 3$ ve $3 \div 1 = 3$. Değişim oranı her yerde 3'tür.
 
 Adım 4. $b$'yi bulun. 1 girdisinden 0'a dönünce çıktı 3 azalır, 5'ten 2'ye. Yani $y = 3x + 2$. Kontrol: $3 \times 4 + 2 = 14$.
 :::
 
 ::: pitfall pit:fn-uneven-steps (Girdiye bakmadan çıktının adımları)
-Leo, @ex:fn-uneven içindeki 5, 8, 14 ve 17 çıktılarına bakar. 3, 6 ve 3 adımlarını görür ve kuralın doğrusal olmadığını söyler. Girdileri unutmuştur. Girdi ortada birden 2 arttı, bu yüzden çıktı da oranın iki katı kadar arttı. Çıktının bir adımını her zaman girdinin kendi adımıyla karşılaştırın. İki adımın bölümü her sütun çifti için aynıysa kural doğrusaldır.
+Leo, @ex:fn-uneven içindeki 5, 8, 14 ve 17 çıktılarına bakar. 3, 6 ve 3 adımlarını görür ve kuralın doğrusal olmadığını söyler. Girdileri unutmuştur. Girdi ortada 1 değil, 2 arttı, bu yüzden çıktı da değişim oranının iki katı kadar arttı. Çıktının bir adımını her zaman girdinin kendi adımıyla karşılaştırın. İki adımın bölümü her sütun çifti için aynıysa kural doğrusaldır.
 :::
 
 ::: check chk:fn-steps

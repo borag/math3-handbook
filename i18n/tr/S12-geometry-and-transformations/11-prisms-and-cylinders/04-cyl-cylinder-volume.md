@@ -10,7 +10,7 @@ Bir konserve kutusu, bir su borusu, bir madenî para ve yuvarlak bir kule birer 
 
 ## Silindirin parçaları
 
-Bir [[cylinder|silindir]]in paralel düzlemlerde duran ve eş iki daire olan iki ucu ile bunları birleştiren eğri bir yanal yüzeyi vardır. Silindirin $r$ yarıçapı, uçlardan birinin yarıçapıdır. İki ucun merkezlerinden geçen doğruya eksen denir. $h$ yüksekliği, iki ucun düzlemleri arasındaki uzaklıktır ve bu düzlemlere dik olarak ölçülür.
+Bir [[cylinder|silindirin]] paralel düzlemlerde duran ve eş iki daire olan iki ucu ile bunları birleştiren eğri bir yanal yüzeyi vardır. Silindirin $r$ yarıçapı, uçlardan birinin yarıçapıdır. İki ucun merkezlerinden geçen doğruya eksen denir. $h$ yüksekliği, iki ucun düzlemleri arasındaki uzaklıktır ve bu düzlemlere dik olarak ölçülür.
 
 @fig:cyl-parts-cylinder (a) içindeki gibi dik bir silindirde eksen uçlara diktir. O zaman yükseklik eksenin uzunluğudur. (b) içindeki gibi eğik bir silindirde eksen eğiktir ve yükseklik ana doğrudan kısadır.
 

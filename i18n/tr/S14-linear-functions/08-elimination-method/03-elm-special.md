@@ -31,7 +31,7 @@ Bu, Kısım 2'deki $(3, 2)$ çözümüdür. Formül ispatlarda işe yarar. Tek b
 
 ## Formül ne zaman işlemez
 
-$ae - bd = 0$ ise teorem bir şey söylemez. Sıradaki önerme, sol tarafların birinin ötekinin katı olduğu olağan durumu ele alır.
+$ae - bd = 0$ ise teorem bir şey söylemez. Sıradaki önerme, sol tarafların birinin ötekinin katı olduğu, sık görülen durumu ele alır.
 
 ::: proposition prop:elm-zero (Orantılı sol taraflar)
 $k$ bir sayı olsun ve $ax + by = c$, $kax + kby = f$ sistemini ele alın.
@@ -44,7 +44,7 @@ $k$ bir sayı olsun ve $ax + by = c$, $kax + kby = f$ sistemini ele alın.
 @thm:elm-add teoremini $-k$ katıyla uygularsak sistemin çözümleri, $ax + by = c$, $0 = f - kc$ sisteminin çözümleriyle aynıdır. $f \neq kc$ ise ikinci denklem yanlıştır, bu yüzden hiçbir ikili çözüm değildir. $f = kc$ ise ikinci denklem $0 = 0$ olur ve her ikili bunu sağlar. O zaman çözümler, $ax + by = c$ denkleminin çözümleridir.
 :::
 
-Bu önermede $ae - bd = a \times kb - b \times ka = 0$ olur. $a$ ya da $b$ 0 değilse $ax + by = c$ denklemi bir doğrudur, bu yüzden 2. durum sonsuz çoklukta çözüm verir. @fig:elm-cases iki durumu gösteriyor.
+Bu önermede $ae - bd = a \times kb - b \times ka = 0$ olur. $a$ ya da $b$ 0 değilse $ax + by = c$ denklemi bir doğrudur, bu yüzden 2. durum sonsuz sayıda çözüm verir. @fig:elm-cases iki durumu gösteriyor.
 
 ::: figure fig:elm-cases {fig=s14-elm-cases width=0.85}
 Solda: $x + 2y = 5$ ve $2x + 4y = 7$ paralel doğrulardır ve yok etme $0 = -3$ verir. Sağda: $3x - y = 2$ ve $6x - 2y = 4$ aynı doğrudur ve yok etme $0 = 0$ verir.
@@ -60,14 +60,14 @@ Adım 2. Bunu ikinci denklemden çıkarın: $0 = 7 - 10 = -3$.
 Bu yanlıştır, bu yüzden sistemin çözümü yoktur. İkinci denklemin sol tarafı birincinin sol tarafının iki katıdır, ama $7 \neq 2 \times 5$. Bu, @prop:elm-zero önermesinin $k = 2$ için 1. durumudur.
 :::
 
-::: example ex:elm-many (Sonsuz çoklukta çözüm)
+::: example ex:elm-many (Sonsuz sayıda çözüm)
 $3x - y = 2$, $6x - 2y = 4$ sistemini çözün.
 
 Birinci denklemi 2 ile çarpın ve ikinci denklemden çıkarın: $0 = 0$. Demek ki çözümler $3x - y = 2$ denkleminin çözümleridir, yani $(x, 3x - 2)$ ikilileridir. Örneğin $(0, -2)$, $(1, 1)$ ve $(2, 4)$ birer çözümdür.
 :::
 
 ::: example ex:elm-right-sides (Örnek olmayan bir durum: eşit sağ taraflar)
-Tuan, $x + y = 2$, $3x + 4y = 6$ sistemine bakıyor. $6 = 3 \times 2$ olduğunu görüyor ve sistemin sonsuz çoklukta çözümü olduğunu söylüyor. Ama $3x + 4y$ sol tarafı, $x + y$ ifadesinin 3 katı değildir. Burada $ae - bd = 4 - 3 = 1 \neq 0$ olduğu için tam olarak bir çözüm vardır. İkinci denklemden birinci denklemin 3 katını çıkarın: $y = 0$, sonra $x = 2$. Çözüm $(2, 0)$'dır.
+Tuan, $x + y = 2$, $3x + 4y = 6$ sistemine bakıyor. $6 = 3 \times 2$ olduğunu görüyor ve sistemin sonsuz sayıda çözümü olduğunu söylüyor. Ama $3x + 4y$ sol tarafı, $x + y$ ifadesinin 3 katı değildir. Burada $ae - bd = 4 - 3 = 1 \neq 0$ olduğu için tam olarak bir çözüm vardır. İkinci denklemden birinci denklemin 3 katını çıkarın: $y = 0$, sonra $x = 2$. Çözüm $(2, 0)$'dır.
 :::
 
 ::: pitfall pit:elm-all-pairs (Her ikili değil)

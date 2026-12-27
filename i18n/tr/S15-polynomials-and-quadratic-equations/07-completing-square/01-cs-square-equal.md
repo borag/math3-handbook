@@ -62,7 +62,7 @@ $y = 9$ doğrusu grafikle iki noktada kesişir: $x = -1$ ve $x = 5$. Bu noktalar
 
 $k > 0$ olduğunda $(x + h)^2 = k$ denkleminin çarpanlara ayırarak da bir çözümü vardır. $k = \left(\sqrt{k}\right)^2$ yazın ve sol tarafa geçirin:
 $$ (x + h)^2 - \left(\sqrt{k}\right)^2 = 0. $$
-Sol taraf bir [[difference-of-squares|iki kare farkı]]dır, bu yüzden çarpanlarına ayrılır:
+Sol taraf bir [[difference-of-squares|iki kare farkıdır]], bu yüzden çarpanlarına ayrılır:
 $$ \left(x + h - \sqrt{k}\right)\left(x + h + \sqrt{k}\right) = 0. $$
 Bölüm 6'daki [[zero-product-property|sıfır çarpım özelliği]] uyarınca çarpanlardan biri 0'dır. Bu, aynı iki çözümü verir: $x = -h \pm \sqrt{k}$.
 

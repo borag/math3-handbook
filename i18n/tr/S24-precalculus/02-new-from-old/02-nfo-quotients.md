@@ -18,7 +18,7 @@ Bölüm, $f$ ve $g$ fonksiyonlarının tanım kümelerinde bulunan ve $g(x) \neq
 
 $a$, $g$ fonksiyonunun bir sıfırı olsun. $a$ yakınında $g(x)$ paydası küçüktür. Bölümün orada ne yaptığı paya bağlıdır.
 
-1. $f(a) \neq 0$ ise pay $f(a)$ yakınında kalırken payda küçülür. Bölümün büyüklüğü sınırsız artar ve grafiğin $x = a$ doğrusu bir [[vertical-asymptote|düşey asimptot]]u olur.
+1. $f(a) \neq 0$ ise pay $f(a)$ yakınında kalırken payda küçülür. Bölümün büyüklüğü sınırsız artar ve grafiğin $x = a$ doğrusu bir [[vertical-asymptote|düşey asimptotu]] olur.
 2. $f(a)$ da 0 ise pay ve payda birlikte küçülür ve bölüm bir sayıya yaklaşabilir. O zaman grafikte $x = a$ noktasında bir [[hole-of-graph|boşluk]] vardır.
 
 Polinomlarda ikinci durum, S17'deki çarpan teoremiyle çözülebilir.
@@ -30,7 +30,7 @@ $q_1(a) \neq 0$ ise $\frac{p}{q}$ fonksiyonunun grafiği, $\frac{p_1}{q_1}$ graf
 :::
 
 ::: proof
-[[factor-theorem|Çarpan teoremi]]ne göre $x - a$, $p(x)$ ve $q(x)$ polinomlarını böler ve bu $p_1$ ile $q_1$ polinomlarını verir. $x \neq a$ için $x - a$ çarpanı 0 değildir ve onu sadeleştiririz. İki fonksiyon her $x \neq a$ için aynı değeri alır ve $a$ noktasında yalnızca $\frac{p_1}{q_1}$ tanımlıdır.
+[[factor-theorem|Çarpan teoremine]] göre $x - a$, $p(x)$ ve $q(x)$ polinomlarını böler ve bu $p_1$ ile $q_1$ polinomlarını verir. $x \neq a$ için $x - a$ çarpanı 0 değildir ve onu sadeleştiririz. İki fonksiyon her $x \neq a$ için aynı değeri alır ve $a$ noktasında yalnızca $\frac{p_1}{q_1}$ tanımlıdır.
 :::
 
 ::: example ex:nfo-hole (Boşluklu bir doğru)
@@ -67,7 +67,7 @@ Tanjant da bir bölümdür: $\tan x = \frac{\sin x}{\cos x}$. Paydası $\frac{\p
 
 $x = 0$ noktasında $\frac{\sin x}{x}$ bölümünün payı ve paydası birlikte 0'dır. Çarpan teoremi uygulanamaz, çünkü $\sin x$ bir polinom değildir. O hâlde 0 yakınında ne olur? Radyan cinsinden bir tablo bir cevap önerir:
 $$ \begin{array}{c|ccccc} x & 1 & 0.5 & 0.1 & 0.01 & 0.001 \\ \hline \frac{\sin x}{x} & 0.8415 & 0.9589 & 0.99833 & 0.9999833 & 0.999999833 \end{array} $$
-Değerler 1'e yaklaşır. Fonksiyon çifttir, bu yüzden aynısı negatif $x$ için de geçerlidir. Bu, S19'daki $\sin x \approx x$ [[small-angle-approximation|küçük açı yaklaşımı]]dır. Birim çember bunu ispatlar.
+Değerler 1'e yaklaşır. Fonksiyon çifttir, bu yüzden aynısı negatif $x$ için de geçerlidir. Bu, S19'daki $\sin x \approx x$ [[small-angle-approximation|küçük açı yaklaşımıdır]]. Birim çember bunu ispatlar.
 
 ::: theorem thm:nfo-sinc ($\frac{\sin x}{x}$ için bir sıkıştırma)
 $0 < |x| < \frac{\pi}{2}$ için şu eşitsizlik vardır:

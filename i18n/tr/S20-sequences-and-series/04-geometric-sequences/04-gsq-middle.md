@@ -18,7 +18,7 @@ $a$, $b$, $c$ sıfırdan farklı sayılar olsun. O zaman $a, b, c$ sayıları, a
 $a, b, c$ oranı $r$ olan ardışık terimlerse $b = ar$ ve $c = ar^2$ olur, bu yüzden $b^2 = a^2 r^2 = a \cdot ar^2 = ac$. Tersine, $b^2 = ac$ olsun ve $r = \frac{b}{a}$ alın. O zaman $ar = b$ ve $br = \frac{b^2}{a} = \frac{ac}{a} = c$ olur. Demek ki $a, b, c$ oranı $r$ olan ardışık üç terimdir. Pozitif sayılar için $b^2 = ac$ ve $b > 0$ koşulları $b = \sqrt{ac}$ verir.
 :::
 
-$\sqrt{ac}$ sayısı, S17'den bildiğiniz $a$ ile $c$ sayılarının [[geometric-mean|geometrik ortalaması]]dır. Yani terimleri pozitif olan bir geometrik dizide her terim, komşularının geometrik ortalamasıdır. Ad buradan gelir. Bu sayı, $a$ çarpı $c$ boyutlarındaki bir dikdörtgenle aynı alana sahip karenin kenarıdır: 4 çarpı 9 boyutlarındaki dikdörtgenin ve 6 çarpı 6 boyutlarındaki karenin alanı da 36'dır.
+$\sqrt{ac}$ sayısı, S17'den bildiğiniz $a$ ile $c$ sayılarının [[geometric-mean|geometrik ortalamasıdır]]. Yani terimleri pozitif olan bir geometrik dizide her terim, komşularının geometrik ortalamasıdır. Ad buradan gelir. Bu sayı, $a$ çarpı $c$ boyutlarındaki bir dikdörtgenle aynı alana sahip karenin kenarıdır: 4 çarpı 9 boyutlarındaki dikdörtgenin ve 6 çarpı 6 boyutlarındaki karenin alanı da 36'dır.
 
 Öklid'in *Elemanlar* adlı eserinin VIII. kitabı, iki kare sayı arasında tek bir orta orantılı sayı bulunduğunu ispatlar [@joyce1996viii11]. Bizim sözlerimizle: $c$ ve $d$ doğal sayıları için $c^2$, $cd$, $d^2$ sayıları oranı $\frac{d}{c}$ olan bir geometrik dizi oluşturur.
 

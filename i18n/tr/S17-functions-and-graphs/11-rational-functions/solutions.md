@@ -67,7 +67,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rfn-intercepts
-$f(x) = \frac{(x - 3)(x + 2)}{(x - 1)(x + 1)}$. $x$-kesişimleri 3 ve $-2$'dir ve $f(0) = 6$. Düşey asimptotlar $x = \pm 1$, yatay asimptot $y = 1$'dir. $f(x) = 1 - \frac{x + 5}{x^2 - 1}$ olduğundan grafik $y = 1$ doğrusuyla $(-5, 1)$ noktasında kesişir.
+$f(x) = \frac{(x - 3)(x + 2)}{(x - 1)(x + 1)}$. $x$-kesenleri 3 ve $-2$'dir ve $f(0) = 6$. Düşey asimptotlar $x = \pm 1$, yatay asimptot $y = 1$'dir. $f(x) = 1 - \frac{x + 5}{x^2 - 1}$ olduğundan grafik $y = 1$ doğrusuyla $(-5, 1)$ noktasında kesişir.
 :::
 
 ::: solution exr:rfn-sketch-hole

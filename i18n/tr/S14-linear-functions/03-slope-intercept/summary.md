@@ -6,14 +6,14 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Bir doğrunun $y$-kesişimi, doğrunun düşey eksenle kesiştiği noktanın ikinci koordinatıdır. $x$-kesişimi, doğrunun yatay eksenle kesiştiği noktanın birinci koordinatıdır. Bir kesişim bir sayıdır.
-- $y$-kesişimini bulmak için $x = 0$ yazın. $x$-kesişimini bulmak için $y = 0$ yazın ve denklemi çözün.
-- $y = mx + b$ doğrusunun $y$-kesişimi $b$'dir. $m \neq 0$ iken $x$-kesişimi, $mx + b = 0$ denkleminin çözümüdür.
-- Bir hikâyede $y$-kesişimi çoğu zaman başlangıç değeridir, $x$-kesişimi ise niceliğin 0'a ulaştığı andır.
-- $y = mx + b$ denklemi eğim-kesişim biçimindedir: $m$ eğim, $b$ ise $y$-kesişimidir. Bir sayının önündeki işaret o sayıya aittir: $y = 3x - 4$ denkleminde $b = -4$'tür.
+- Bir doğrunun $y$-keseni, doğrunun düşey ekseni kestiği noktanın ikinci koordinatıdır. $x$-keseni, doğrunun yatay ekseni kestiği noktanın birinci koordinatıdır. $y$-keseni de $x$-keseni de bir sayıdır.
+- $y$-kesenini bulmak için $x = 0$ yazın. $x$-kesenini bulmak için $y = 0$ yazın ve denklemi çözün.
+- $y = mx + b$ doğrusunun $y$-keseni $b$'dir. $m \neq 0$ iken $x$-keseni, $mx + b = 0$ denkleminin çözümüdür.
+- Bir hikâyede $y$-keseni çoğu zaman başlangıç değeridir, $x$-keseni ise niceliğin 0'a ulaştığı andır.
+- $y = mx + b$ biçimindeki bir denklemde $m$ eğim, $b$ ise $y$-kesenidir. Bir sayının önündeki işaret o sayıya aittir: $y = 3x - 4$ denkleminde $b = -4$'tür.
 - Düşey olmayan her doğru, tam olarak bir $y = mx + b$ denkleminin grafiğidir.
 - $y = mx + b$ doğrusunu çizmek için $(0, b)$ noktasını işaretleyin ve eğime göre yürüyün. Bir doğrunun denklemini yazmak için $b$'yi okuyun ve eğimi iki noktadan bulun.
-- $p$ ve $q$ birlikte 0 olmamak üzere $px + qy = r$ denklemi, iki bilinmeyenli birinci dereceden bir denklemdir. Çözümleri sayı ikilileridir ve bir doğru oluşturur. $q \neq 0$ için bu doğru $y = -\tfrac{p}{q}x + \tfrac{r}{q}$ doğrusudur, $q = 0$ için düşey bir doğrudur.
+- $p$ ve $q$ birlikte 0 olmamak üzere $px + qy = r$ denklemi, iki bilinmeyenli birinci dereceden bir denklemdir. Çözümleri sıralı ikililerdir ve bir doğru oluşturur. $q \neq 0$ için bu doğru $y = -\tfrac{p}{q}x + \tfrac{r}{q}$ doğrusudur, $q = 0$ için düşey bir doğrudur.
 - $y$'yi yalnız bırakırken tarafın her terimini bölün.
 - $(a, k)$ noktasından geçen yatay doğru $y = k$, $(k, a)$ noktasından geçen düşey doğru $x = k$ doğrusudur.
 - Aynı $b$ değerine sahip $y = mx + b$ doğruları düşey eksenin aynı noktasından geçer. $m$'nin değişmesi doğruyu bu nokta etrafında döndürür.

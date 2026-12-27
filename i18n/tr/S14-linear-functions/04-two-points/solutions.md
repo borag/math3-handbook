@@ -9,8 +9,8 @@ reviewed_by: ""
 ::: answer chk:tpt-point-slope
 1. $y - 6 = 3(x - 2)$: $(2, 6)$ noktası ve eğim 3. $y + 1 = -\tfrac{1}{2}(x - 4)$: $(4, -1)$ noktası ve eğim $-\tfrac{1}{2}$. $y = 5(x + 2)$ ifadesi $y - 0 = 5(x - (-2))$ demektir: $(-2, 0)$ noktası ve eğim 5.
 2. $y + 5 = 4(x - 1)$, bu yüzden $y = 4x - 4 - 5 = 4x - 9$.
-3. Birincisi $y = -3x + 3 + 2 = -3x + 5$ verir. İkincisi $y = -3x + 9 - 4 = -3x + 5$ verir. İkisinin de eğim-kesişim biçimindeki denklemi aynıdır, bu yüzden aynı doğruyu gösterirler.
-4. Hayır. İki noktanın birinci koordinatları aynıdır, bu yüzden doğru düşeydir ve eğimi yoktur. Denklemi $x = -2$'dir.
+3. Birincisi $y = -3x + 3 + 2 = -3x + 5$ verir. İkincisi $y = -3x + 9 - 4 = -3x + 5$ verir. İkisinin de $y = mx + b$ biçimindeki denklemi aynıdır, bu yüzden aynı doğruyu gösterirler.
+4. Hayır. İki noktanın birinci koordinatları aynıdır, bu yüzden doğru düşeydir ve eğimi tanımsızdır. Denklemi $x = -2$'dir.
 :::
 
 ::: answer chk:tpt-two-points
@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:tpt-stories
-1. Eğim $\frac{130 - 70}{5 - 2} = 20$'dir ve $70 = 20 \times 2 + b$ eşitliğinden $b = 30$ bulunur. Kural $y = 20x + 30$'dur. Tesisatçı her saat için 20, gelmek için 30 alır.
+1. Eğim $\frac{130 - 70}{5 - 2} = 20$'dir ve $70 = 20 \times 2 + b$ eşitliğinden $b = 30$ bulunur. Kural $y = 20x + 30$'dur. Tesisatçı her saat için 20 lira, gelmek için 30 lira alır.
 2. Eğim $\frac{10 - 16}{5 - 2} = -2$'dir ve $16 = (-2) \times 2 + b$ eşitliğinden $b = 20$ bulunur. Kural $h = -2t + 20$'dir ve mum yakıldığında 20 cm boyundaydı.
 3. $(2, 1)$ noktasından eğimler $\frac{6 - 1}{4 - 2} = \tfrac{5}{2}$ ve $\frac{13 - 1}{7 - 2} = \tfrac{12}{5}$'dir. Eğimler farklıdır, bu yüzden noktalar tek bir doğru üzerinde değildir.
 4. Birinci formül nokta-eğim biçimindedir, bu yüzden o da bir doğrusal fonksiyondur. İki farklı girdide aynı değeri alan iki doğrusal fonksiyon, @prop:tpt-two-values gereği aynıdır. Yani her $x$ için $3(x - 2) + 5 = 3x - 1$.
@@ -58,7 +58,7 @@ reviewed_by: ""
 ::: solution exr:tpt-two-easy
 1. Eğim 2'dir ve $3 = 2 + b$ eşitliğinden $b = 1$ bulunur: $y = 2x + 1$.
 2. Eğim $\frac{0 - 4}{2 - 0} = -2$'dir ve $b = 4$'tür: $y = -2x + 4$.
-3. Eğim $\frac{8}{4} = 2$'dir ve $-1 = -2 + b$ eşitliğinden $b = 1$ bulunur: $y = 2x + 1$. Bu, 1. sorudaki doğrunun aynısıdır.
+3. Eğim $\frac{8}{4} = 2$'dir ve $-1 = -2 + b$ eşitliğinden $b = 1$ bulunur: $y = 2x + 1$. Bu, 1. maddedeki doğrunun aynısıdır.
 4. Eğim $\frac{4 - 6}{6 - 2} = -\tfrac{1}{2}$'dir ve $6 = -1 + b$ eşitliğinden $b = 7$ bulunur: $y = -\tfrac{1}{2}x + 7$.
 :::
 
@@ -94,7 +94,7 @@ Hoa, düşey değişimi birinci noktadan ikinciye doğru aldı: $1 - 7 = -6$. Am
 
 ::: solution exr:tpt-taxi
 1. Eğim $\frac{31 - 19}{9 - 5} = 3$'tür ve $19 = 15 + b$ eşitliğinden $b = 4$ bulunur. Yani $y = 3x + 4$.
-2. Sabit ücret 4'tür ve her kilometre 3 tutar.
+2. Sabit ücret 4 lira, kilometre başına ücret ise 3 liradır.
 3. $3x + 4 = 49$ eşitliğinden $3x = 45$, yani $x = 15$ km.
 :::
 
@@ -143,9 +143,9 @@ $x_1 \neq x_2$ olduğunda, iki tarafı da $x_2 - x_1$'e bölün. Hangi biçimi e
 :::
 
 ::: solution exr:tpt-two-point-form
-$x_1 \neq x_2$ olsun ve $m = \frac{y_2 - y_1}{x_2 - x_1}$ olsun. Denklemin iki tarafını da 0 olmayan $x_2 - x_1$'e bölün. $y - y_1 = m(x - x_1)$ bulunur ve geri çarpabiliriz. Yani denklem, bu nokta-eğim denklemiyle aynı çözümlere sahiptir. @thm:tpt-point-slope gereği grafiği, $(x_1, y_1)$ noktasından geçen ve eğimi $m$ olan doğrudur. @thm:tpt-two-points gereği bu, iki noktadan geçen doğrudur.
+$x_1 \neq x_2$ olsun ve $m = \frac{y_2 - y_1}{x_2 - x_1}$ olsun. Denklemin iki tarafını da 0 olmayan $x_2 - x_1$'e bölün. $y - y_1 = m(x - x_1)$ bulunur ve $x_2 - x_1$ ile çarparak ilk denkleme geri dönebiliriz. Yani denklem, bu nokta-eğim denklemiyle aynı çözümlere sahiptir. @thm:tpt-point-slope gereği grafiği, $(x_1, y_1)$ noktasından geçen ve eğimi $m$ olan doğrudur. @thm:tpt-two-points gereği bu, iki noktadan geçen doğrudur.
 
-Şimdi $x_1 = x_2$ ve $y_1 \neq y_2$ olsun. Sol taraf $(y - y_1) \times 0 = 0$'dır. Yani denklem $(y_2 - y_1)(x - x_1) = 0$ der. $y_2 - y_1 \neq 0$ olduğu için bu, ancak ve ancak $x = x_1$ olduğunda sağlanır. Yani grafik, @prop:tpt-vertical gereği iki noktadan geçen doğru olan $x = x_1$ düşey doğrusudur.
+Şimdi $x_1 = x_2$ ve $y_1 \neq y_2$ olsun. Sol taraf $(y - y_1) \times 0 = 0$'dır. Yani denklem $(y_2 - y_1)(x - x_1) = 0$ olur. $y_2 - y_1 \neq 0$ olduğu için bu, ancak ve ancak $x = x_1$ ise sağlanır. Yani grafik, @prop:tpt-vertical gereği iki noktadan geçen doğru olan $x = x_1$ düşey doğrusudur.
 :::
 
 ::: hint exr:tpt-symmetric

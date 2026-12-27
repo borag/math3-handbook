@@ -32,7 +32,7 @@ $n = 4$ için tek sayıların tümevarım adımı. $4^2 = 16$ olan açık renkli
 
 ## Tümevarımla geometrik serinin toplamı
 
-Bölüm 5, [[geometric-sum|geometrik seri]]nin toplamını $r$ ile çarpıp çıkararak bulmuştu (@thm:gsm-sum). Tümevarım ikinci bir ispat verir.
+Bölüm 5, [[geometric-sum|geometrik serinin]] toplamını $r$ ile çarpıp çıkararak bulmuştu (@thm:gsm-sum). Tümevarım ikinci bir ispat verir.
 
 ::: proposition prop:dmn-geometric (Tümevarımla geometrik serinin toplamı)
 $r \ne 1$ olsun. Her $n \ge 1$ doğal sayısı için şu eşitlik vardır:

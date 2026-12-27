@@ -12,7 +12,7 @@ Mai fasulye bitkisinin boyunu iki günde bir ölçüyor. Tablo bitkinin boyunu s
 |---|---|---|---|---|---|---|
 | boy (cm) | 5 | 6 | 10 | 14 | 15 | 19 |
 
-Bitki 7. günde, yani Mai'nin ölçmediği günde ne kadar uzundu? 14. günde ne kadar uzun olacak? Bir eğilim doğrusu her iki soru için de tahmin verir. Bu kısımda eğilim doğrusunu kullanacak ve hangi tahminlere güvenebileceğimizi göreceğiz.
+Mai 7. günde ölçüm yapmadı. Bitkinin boyu o gün yaklaşık kaç santimetreydi? 14. günde ne kadar uzun olacak? Bir eğilim doğrusu her iki soru için de tahmin verir. Bu kısımda eğilim doğrusunu kullanacak ve hangi tahminlere güvenebileceğimizi göreceğiz.
 
 ## Bitkinin eğilim doğrusu
 
@@ -22,9 +22,9 @@ Sol grup olan 2, 4 ve 6. günlerin ortalama noktası $(4, 7)$'dir, çünkü $5 +
 Fasulye bitkisinin boyları ve $y = \frac{3}{2}x + 1$ eğilim doğrusu. 7. gün için tahmin verilerin arasında, 14. gün için tahmin verilerin sağında yer alır.
 :::
 
-Bir eğilim doğrusunun eğimi, Bölüm 2'deki gibi bir [[rate]] olur. Burada eğim, bitkinin günde yaklaşık $\frac{3}{2}$ cm uzadığını söyler.
+Bir eğilim doğrusunun eğimi, Bölüm 2'deki gibi bir [[rate|değişim oranıdır]]. Burada eğim, bitkinin günde yaklaşık $\frac{3}{2}$ cm uzadığını söyler.
 
-::: proposition prop:trd-rate (Birimli oran olarak eğim)
+::: proposition prop:trd-rate (Değişim oranı olarak eğim)
 $y = mx + b$ doğrusunda $x$ değeri $h$ kadar artarsa $y$ değeri $mh$ kadar artar.
 :::
 
@@ -55,7 +55,7 @@ $x = 365$ için eğilim doğrusu $\frac{3}{2} \times 365 + 1 = 548.5$ verir. Bir
 :::
 
 ::: pitfall pit:trd-cause (Eğilim bir neden değildir)
-Yazın bir kasabada daha çok dondurma satılır ve daha çok kişi yüzer. Günlük satılan dondurma ile yüzücü sayısının serpilme grafiği yükselir. Canan dondurmanın insanları yüzdürdüğünü söylüyor. Ama her iki nicelik de günün sıcaklığıyla birlikte artar. İki nicelik arasındaki bir eğilim, onların birlikte gittiğini gösterir, birinin diğerine neden olduğunu göstermez.
+Yazın bir kasabada daha çok dondurma satılır ve daha çok kişi yüzer. Günlük satılan dondurma ile yüzücü sayısının saçılım grafiği yükselir. Canan dondurmanın insanları yüzdürdüğünü söylüyor. Ama her iki nicelik de günün sıcaklığıyla birlikte artar. İki nicelik arasındaki bir eğilim, onların birlikte değiştiğini gösterir, birinin diğerine neden olduğunu göstermez.
 :::
 
 ::: check chk:trd-predict

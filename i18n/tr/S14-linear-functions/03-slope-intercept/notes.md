@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-René Descartes, 1637'de *La Géométrie* adlı kitabını yayımladı. Bu kitapta geometri problemlerini çözmek için cebiri kullandı [@oconnor1997d]. Aynı yıllarda Pierre de Fermat, *Introduction to Plane and Solid Loci* adlı kısa bir metin yazdı. Roberval ve Mersenne onun yöntemlerini isteyince bu metni Paris'teki matematikçilere gönderdi [@oconnor2002f]. Metin, bu bölümün merkezindeki bir fikirle başlar. Fermat'nın sözleriyle, son denklemde iki bilinmeyen büyüklük göründüğünde bir geometrik yer elde ederiz ve bilinmeyenlerden birinin ucu bir doğru ya da bir eğri çizer [@oconnor2002fq].
+René Descartes, 1637'de *La Géométrie* adlı kitabını yayımladı. Bu kitapta geometri problemlerini çözmek için cebiri kullandı [@oconnor1997d]. Aynı yıllarda Pierre de Fermat, düzlemsel ve cisimsel geometrik yerler üzerine kısa bir metin yazdı. Roberval ve Mersenne onun yöntemlerini isteyince bu metni Paris'teki matematikçilere gönderdi [@oconnor2002f]. Metin, bu bölümün merkezindeki bir fikirle başlar. Fermat'nın sözleriyle, son denklemde iki bilinmeyen büyüklük göründüğünde bir geometrik yer elde ederiz ve bilinmeyenlerden birinin ucu bir doğru ya da bir eğri çizer [@oconnor2002fq].
 
 Geometrik yer, bir denklemin grafiği gibi, bir nokta kümesidir. Fermat, iki bilinmeyenli bir denklemin birçok çözümü olduğunu ve çözümlerin birlikte bir şekil çizdiğini gördü. En basit denklemler, yani $2x + 3y = 6$ gibi birinci dereceden denklemler, doğrular çizer. Bu, Kısım 3'teki teoremdir.
 
@@ -18,8 +18,8 @@ Biliyor musunuz? Fermat geometrik yerler üzerine çalışmasını yayımlamadı
 
 ## Buradan nereye
 
-Bölüm 4, verilen iki noktadan geçen bir doğrunun denklemini ve verilen bir eğimle bir noktadan geçen bir doğrunun denklemini yazar. Bölüm 5, iki doğrunun ancak ve ancak eğimleri aynıysa hiç kesişmediğini gösterir. Bölüm 6, 7 ve 8'de iki bilinmeyenli iki birinci dereceden denklem aynı anda çözülür: geometrik olarak, iki doğrunun kesiştiği nokta bulunur. S17'de Kısım 4'teki hareketler bütün bir yönteme dönüşür: bir grafiği, formülündeki sayıları değiştirerek ötelemek ve uzatmak.
+Bölüm 4'te, verilen iki noktadan geçen bir doğrunun denklemi ve verilen bir eğimle bir noktadan geçen bir doğrunun denklemi yazılır. Bölüm 5, iki doğrunun ancak ve ancak eğimleri aynıysa hiç kesişmediğini gösterir. Bölüm 6, 7 ve 8'de iki bilinmeyenli iki birinci dereceden denklem aynı anda çözülür: geometrik olarak, iki doğrunun kesiştiği nokta bulunur. S17'de Kısım 4'teki hareketler bütün bir yönteme dönüşür: bir grafiği, formülündeki sayıları değiştirerek ötelemek ve uzatmak.
 
 ## Başka kitaplar
 
-Gelfand, Glagoleva ve Kirillov [@gelfand1990], her doğrunun birinci dereceden bir denklemi olduğunu gösterir ve denklemlerinden birçok doğru çizer. Wu [@wu2020], $px + qy = r$ denkleminin grafiğinin bir doğru olduğunu ve her doğrunun bu yolla ortaya çıktığını özenle ispatlar. Rusczyk [@rusczyk2007], doğru denkleminin biçimleri üzerine uzun bir problem bölümü içerir. Japonya'nın 8. sınıf kitabı [@kodaira1992c], kesişimleri ve eğimi günlük hayattan birçok problemde kullanır. Van de Walle ve arkadaşları [@vandewalle2019], bir hikâyede eğimin ve $y$-kesişiminin ne anlama geldiğini ve öğrencilerin bunları nasıl karıştırdığını tartışır.
+Gelfand, Glagoleva ve Kirillov [@gelfand1990], her doğrunun birinci dereceden bir denklemi olduğunu gösterir ve denklemlerinden birçok doğru çizer. Wu [@wu2020], $px + qy = r$ denkleminin grafiğinin bir doğru olduğunu ve her doğrunun bu yolla ortaya çıktığını özenle ispatlar. Rusczyk [@rusczyk2007], doğru denkleminin biçimleri üzerine uzun bir problem bölümü içerir. Japonya'nın 8. sınıf kitabı [@kodaira1992c], doğrunun eksenleri kestiği noktaları ve eğimini günlük hayattan birçok problemde kullanır. Van de Walle ve arkadaşları [@vandewalle2019], bir hikâyede eğimin ve $y$-keseninin ne anlama geldiğini ve öğrencilerin bunları nasıl karıştırdığını tartışır.

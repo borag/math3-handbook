@@ -9,7 +9,7 @@ reviewed_by: "Bora Gonul"
 Bir sayı tutun. Onu $3$ ile çarpın ve $4$ çıkarın. Sonuç $11$'den küçüktür. Hangi sayıları tutmuş olabilirsiniz? Sembollerle soru $3x - 4 < 11$ şeklindedir. $2$ sayısı sağlar, çünkü $3 \cdot 2 - 4 = 2 < 11$. $6$ sayısı sağlamaz, çünkü $3 \cdot 6 - 4 = 14$. Bütün sayıları bulmak için @sec:moves-that-keep-the-order içindeki işlemleri kullanırız.
 
 ::: definition def:ine-linear (Birinci dereceden eşitsizlik)
-$x$ değişkenine bağlı **birinci dereceden eşitsizlik**, iki tarafı da $x$ değişkenine bağlı [[linear-expression|birinci dereceden ifadeler]] olan bir eşitsizliktir. Birinci dereceden bir eşitsizliği çözmek, onun [[solution-set|çözüm kümesi]]ni bulmaktır.
+$x$ değişkenine bağlı **birinci dereceden eşitsizlik**, iki tarafı da $x$ değişkenine bağlı [[linear-expression|birinci dereceden ifadeler]] olan bir eşitsizliktir. Birinci dereceden bir eşitsizliği çözmek, onun [[solution-set|çözüm kümesini]] bulmaktır.
 :::
 
 ::: lean def:ine-linear

@@ -18,8 +18,8 @@ Biliyor musunuz? En küçük kareler doğrusu, iki grubun doğrusu gibi, her zam
 
 ## Buradan nereye
 
-Bölüm 10, bir telefon tarifesinin fiyatı gibi hikâyelerden doğrularla modeller kurar ve onları karşılaştırır. S13'te tek bir sayı listesinin aritmetik ortalamasını ve yayılımını gördünüz. İstatistik üzerine sonraki bir cilt, bir serpilme grafiğinin noktalarının bir doğruya ne kadar yakın durduğunu korelasyon denen bir sayıyla ölçer. Ayrıca hataların karelerini gerektiren en küçük kareler doğrusunu da bulur.
+Bölüm 10, bir telefon tarifesinin tutarı gibi hikâyelerden doğrularla modeller kurar ve onları karşılaştırır. S13'te tek bir sayı listesinin aritmetik ortalamasını ve yayılımını gördünüz. İstatistik üzerine sonraki bir cilt, bir saçılım grafiğinin noktalarının bir doğruya ne kadar yakın durduğunu korelasyon denen bir sayıyla ölçer. Ayrıca hataların karelerini gerektiren en küçük kareler doğrusunu da bulur.
 
 ## Başka kitaplar
 
-Freedman, Pisani ve Purves [@freedman2007], serpilme diyagramlarını, ortalama noktasını ve regresyon doğrusunu okur. Verinin çok uzağındaki tahminler ve nedensellik konusunda da birçok uyarıda bulunur. Stigler [@stigler1986], Legendre'ın, Gauss'un ve Galton'ın bu fikirleri nasıl bulduğunu anlatır.
+Freedman, Pisani ve Purves [@freedman2007], saçılım grafiklerini, ortalama noktasını ve regresyon doğrusunu anlatır. Verinin çok uzağındaki tahminler ve nedensellik konusunda da birçok uyarıda bulunur. Stigler [@stigler1986], Legendre'ın, Gauss'un ve Galton'ın bu fikirleri nasıl bulduğunu anlatır.

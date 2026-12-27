@@ -32,7 +32,7 @@ Hikâyede kontrol edin: $3 \times 9 - 4 = 23$ ve $2 \times 9 + 2 \times 23 = 18 
 
 ## Bir oranda paylaştırmak
 
-S9'da bir niceliği şerit modeliyle bir [[ratio|oran]]da paylaştırdık. $s$ niceliğini $a : b$ oranında paylaştırmak, $x + y = s$ ve $x : y = a : b$ koşullarını sağlayan $x$ ile $y$'yi bulmak demektir. İkinci koşul $\frac{x}{y} = \frac{a}{b}$ olduğunu, yani $bx = ay$ olduğunu söyler. Yerine koyma, böyle her paylaşım için bir kural verir.
+S9'da bir niceliği şerit modeliyle bir [[ratio|oranda]] paylaştırdık. $s$ niceliğini $a : b$ oranında paylaştırmak, $x + y = s$ ve $x : y = a : b$ koşullarını sağlayan $x$ ile $y$'yi bulmak demektir. İkinci koşul $\frac{x}{y} = \frac{a}{b}$ olduğunu, yani $bx = ay$ olduğunu söyler. Yerine koyma, böyle her paylaşım için bir kural verir.
 
 ::: proposition prop:sub-ratio (Bir oranda paylaştırmak)
 $a$ ve $b$ pozitif sayılar, $s$ de bir sayı olsun. $x + y = s$, $bx = ay$ sisteminin tam olarak bir çözümü vardır:
@@ -66,7 +66,7 @@ Kontrol edin: $15 + 25 = 40$ ve $15 : 25 = 3 : 5$, çünkü $5 \times 15 = 3 \ti
 :::
 
 ::: example ex:sub-tickets (Biletler)
-Bir yetişkin bileti, bir çocuk biletinin iki katı tutar. Üç yetişkin bileti ile dört çocuk bileti toplam 60 tutar. Her biletin fiyatını bulun.
+Bir yetişkin bileti, bir çocuk biletinin iki katı tutar. Üç yetişkin bileti ile dört çocuk bileti toplam 60 lira tutar. Her biletin fiyatını bulun.
 
 Adım 1. Bir çocuk biletinin fiyatına $c$, bir yetişkin biletinin fiyatına $a$ deyin. O zaman $a = 2c$ ve $3a + 4c = 60$ olur.
 
@@ -76,7 +76,7 @@ Adım 3. Böylece $10c = 60$ ve $c = 6$.
 
 Adım 4. O hâlde $a = 2 \times 6 = 12$.
 
-Kontrol edin: $12 = 2 \times 6$ ve $36 + 24 = 60$. Bir çocuk bileti 6, bir yetişkin bileti 12 tutar.
+Kontrol edin: $12 = 2 \times 6$ ve $36 + 24 = 60$. Bir çocuk bileti 6 lira, bir yetişkin bileti 12 lira tutar.
 :::
 
 ::: example ex:sub-no-share (Örnek olmayan bir durum: doğal sayı olmayan bir pay)
@@ -90,6 +90,6 @@ Kontrol edin: $12 = 2 \times 6$ ve $36 + 24 = 60$. Bir çocuk bileti 6, bir yeti
 ::: check chk:sub-stories
 1. 36'yı $4 : 5$ oranında paylaştırın.
 2. Bir dikdörtgenin çevre uzunluğu 50 cm'dir. Uzunluğu genişliğinden 5 cm fazladır. Genişliğini ve uzunluğunu bulun.
-3. Bir tükenmez kalem, bir kurşun kalemin üç katı tutar. İki tükenmez kalem ile beş kurşun kalem toplam 33 tutar. Her birinin fiyatını bulun.
+3. Bir tükenmez kalem, bir kurşun kalemin üç katı tutar. İki tükenmez kalem ile beş kurşun kalem toplam 33 lira tutar. Her birinin fiyatını bulun.
 4. Bir sayı, başka bir sayının üç katından 2 fazladır ve toplamları 22'dir. İki sayıyı bulun.
 :::

@@ -17,7 +17,7 @@ $f(x) = 4^x$ olsun. $f(-2)$, $f\left(-\frac{1}{2}\right)$, $f(0)$, $f\left(\frac
 :::
 
 ::: exercise exr:expf-moves {level=1}
-Her grafiğin asimptotunu, görüntü kümesini ve $y$-kesişimini yazın.
+Her grafiğin asimptotunu, görüntü kümesini ve $y$-kesenini yazın.
 
 (a) $y = 2^x + 3$ (b) $y = 5 - 3^x$ (c) $y = -2^{x + 1}$ (d) $y = \left(\frac{1}{2}\right)^x - 4$
 :::

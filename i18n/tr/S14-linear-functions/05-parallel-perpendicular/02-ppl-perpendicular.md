@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir inşaatçı, ızgaralı bir kat planı üzerine kare bir karo yerleştiriyor. Karonun bir kenarı $y = 2x$ doğrusu boyunca uzanıyor. Bu doğru, sağa doğru her adımda 2 yükselir. Bir sonraki kenar köşeden dik açıyla ayrılmalıdır. Bu kenarın eğimi kaçtır? Birçok öğrenci $-2$ diye tahmin eder, çünkü kenar “öbür yöne gitmelidir”. Bir çizim $-2$'nin yanlış olduğunu gösterir: $y = 2x$ ve $y = -2x$ doğruları, dik açıdan çok daha geniş bir açıyla kesişir. Bu kısımda doğru eğimi, bir eğim üçgenini döndürerek buluruz.
+Bir inşaatçı, ızgaralı bir kat planı üzerine kare bir karo yerleştiriyor. Karonun bir kenarı $y = 2x$ doğrusu boyunca uzanıyor. Bu doğru, sağa doğru her adımda 2 yükselir. Bir sonraki kenar köşeden dik açıyla ayrılmalıdır. Bu kenarın eğimi kaçtır? Birçok öğrenci $-2$ diye tahmin eder, çünkü kenar “öbür yöne gitmelidir”. Bir çizim $-2$'nin yanlış olduğunu gösterir: $y = 2x$ ve $y = -2x$ doğruları, dik açıdan çok daha geniş bir açıyla kesişir. Bu kısımda istenen eğimi, bir eğim üçgenini döndürerek buluruz.
 
 ## Bir nokta etrafında dönme
 
@@ -17,11 +17,11 @@ $P = (p, q)$ bir nokta olsun, $u$ ve $v$ de sayılar olsun. $P$ etrafındaki çe
 :::
 
 ::: proof
-$E = (p + u, q)$ olsun. $P$'den $A$'ya gitmek için önce $P$'den $E$'ye yatay olarak $u$ kadar, sonra $E$'den $A$'ya düşey olarak $v$ kadar yürüyebiliriz. Dönme, $P, E, A$ yolunu aynı uzunluklara ve köşede aynı açıya sahip bir $P, E', A'$ yoluna taşır.
+$E = (p + u, q)$ olsun. $P$'den $A$'ya gitmek için önce $P$'den $E$'ye yatay olarak $u$ birim, sonra $E$'den $A$'ya düşey olarak $v$ birim ilerleyebiliriz. Dönme, $P, E, A$ yolunu aynı uzunluklara ve köşede aynı açıya sahip bir $P, E', A'$ yoluna taşır.
 
-$P$'den $E$'ye yatay yürüyüş, $u > 0$ ise sağa $u$ kadar, $u < 0$ ise sola $-u$ kadardır. Dönme “sağa”yı “yukarı”ya, “sola”yı “aşağı”ya çevirir. Böylece $PE'$, $u$ kadar düşey bir yürüyüştür: iki durumda da $E' = (p, q + u)$.
+$P$'den $E$'ye yatay olarak, $u > 0$ ise $u$ birim sağa, $u < 0$ ise $-u$ birim sola gidilir. Dönme “sağa”yı “yukarı”ya, “sola”yı “aşağı”ya çevirir. Böylece $P$'den $E'$'ye düşey olarak $u$ birim gidilir: iki durumda da $E' = (p, q + u)$.
 
-$E$'den $A$'ya düşey yürüyüş, $v > 0$ ise yukarı $v$ kadar, $v < 0$ ise aşağı $-v$ kadardır. Dönme “yukarı”yı “sola”, “aşağı”yı “sağa” çevirir. Böylece $E'A'$, $-v$ kadar yatay bir yürüyüştür: iki durumda da $A' = (p - v, q + u)$. $u$ ya da $v$ sıfır olduğunda yürüyüşlerden biri boştur ve aynı formül geçerlidir.
+$E$'den $A$'ya düşey olarak, $v > 0$ ise $v$ birim yukarı, $v < 0$ ise $-v$ birim aşağı gidilir. Dönme “yukarı”yı “sola”, “aşağı”yı “sağa” çevirir. Böylece $E'$'den $A'$'ya yatay olarak $-v$ birim gidilir: iki durumda da $A' = (p - v, q + u)$. $u$ ya da $v$ sıfır olduğunda yolun bir parçası boştur ve aynı formül geçerlidir.
 :::
 
 @fig:ppl-turn, önermeyi $P = (2, 1)$, $u = 2$ ve $v = 4$ için gösteriyor. $PEA$ eğim üçgeni, kendisine eş olan $PE'A'$ üçgenine döner ve $A = (4, 5)$ noktası $A' = (-2, 3)$ noktasına taşınır.
@@ -58,14 +58,14 @@ Başka bir deyişle, $m_1 \neq 0$ iken doğrular ancak ve ancak $m_2$, $m_1$'in 
 ::: proof
 Önce iki yönde de doğruların kesiştiğini gösterelim. Dik doğrular, tanımları gereği kesişir. $m_1 \times m_2 = -1$ ise $m_1 \neq m_2$ olur, çünkü $m_1 \times m_1$ hiçbir zaman negatif değildir. Böylece doğrular @thm:ppl-parallel gereği kesişir. Kesiştikleri nokta $P = (p, q)$ olsun.
 
-$A = (p + 1, q + m_1)$ noktası $L_1$ üzerindedir, çünkü $P$'den $A$'ya eğim $\frac{m_1}{1} = m_1$'dir. @prop:ppl-turn gereği $P$ etrafındaki çeyrek dönüş $A$'yı $A' = (p - m_1, q + 1)$ noktasına taşır. Dönme, $P$'den çıkıp $A$'dan geçen ışını $P$'den çıkıp $A'$'den geçen ışına taşır, bu yüzden $APA'$ açısı dik açıdır. $K$, $P$ ve $A'$ noktalarından geçen doğru olsun. O zaman $K$, $L_1$'e $P$ noktasında diktir. S12 gereği $P$'den geçen ve $L_1$'e dik olan tam olarak bir doğru vardır. Yani $L_2$ ancak ve ancak $L_2 = K$ olduğunda $L_1$'e diktir.
+$A = (p + 1, q + m_1)$ noktası $L_1$ üzerindedir, çünkü $P$'den $A$'ya eğim $\frac{m_1}{1} = m_1$'dir. @prop:ppl-turn gereği $P$ etrafındaki çeyrek dönüş $A$'yı $A' = (p - m_1, q + 1)$ noktasına taşır. Dönme, $P$'den çıkıp $A$'dan geçen ışını $P$'den çıkıp $A'$'dan geçen ışına taşır, bu yüzden $APA'$ açısı dik açıdır. $K$, $P$ ve $A'$ noktalarından geçen doğru olsun. O zaman $K$, $L_1$'e $P$ noktasında diktir. S12 gereği $P$'den geçen ve $L_1$'e dik olan tam olarak bir doğru vardır. Yani $L_2$ ancak ve ancak $L_2 = K$ olduğunda $L_1$'e diktir.
 
 Durum $m_1 = 0$. O zaman $A' = (p, q + 1)$ olur ve $K$, $P$'den geçen düşey doğrudur. $L_2$ doğrusunun eğimi vardır, yani düşey değildir ve $L_2 \neq K$. Böylece $L_2$, $L_1$'e dik değildir. Ayrıca $m_1 \times m_2 = 0 \neq -1$. Teoremin iki tarafı da yanlıştır.
 
 Durum $m_1 \neq 0$. $K$'nin $P$'den $A'$'ya eğimi $\frac{(q + 1) - q}{(p - m_1) - p} = \frac{1}{-m_1} = -\tfrac{1}{m_1}$'dir. $L_2$ ve $K$ doğrularının ikisi de $P$'den geçer. Bölüm 4 gereği, ancak ve ancak eğimleri eşitse, yani $m_2 = -\tfrac{1}{m_1}$ ise aynı doğrudurlar. $m_1$ ile çarpın: bu, $m_1 \times m_2 = -1$ demektir. Böylece $L_2$ ancak ve ancak $m_1 \times m_2 = -1$ olduğunda $L_1$'e diktir.
 :::
 
-Teorem, eğimi olan doğruları ele alır. Yatay bir $y = k$ doğrusu ile düşey bir $x = h$ doğrusu da, iki eksen gibi, diktir. Teorem bunu söyleyemez, çünkü düşey doğrunun eğimi yoktur.
+Teorem, eğimi olan doğruları ele alır. Yatay bir $y = k$ doğrusu ile düşey bir $x = h$ doğrusu da, iki eksen gibi, diktir. Teorem bunu söyleyemez, çünkü düşey doğrunun eğimi tanımsızdır.
 
 ## Teoremi kullanmak
 
@@ -82,7 +82,7 @@ Adım 4. @thm:ppl-perp gereği doğrular diktir. $2x - 1 = -\tfrac{1}{2}x + 4$ o
 :::
 
 ::: figure fig:ppl-perp {fig=s14-ppl-perp width=0.55}
-$y = 2x - 1$ ve $y = -\tfrac{1}{2}x + 4$ doğruları $(2, 3)$ noktasında dik açıyla kesişir. Eğimleri olan 2 ile $-\tfrac{1}{2}$'nin çarpımı $-1$'dir.
+$y = 2x - 1$ ve $y = -\tfrac{1}{2}x + 4$ doğruları $(2, 3)$ noktasında dik açıyla kesişir. 2 ve $-\tfrac{1}{2}$ olan eğimlerinin çarpımı $-1$'dir.
 :::
 
 Dik açıyı, S12'deki Pisagor bağıntısının karşıtıyla da kontrol edebiliriz. Kesişme noktası $P = (2, 3)$, birinci doğru üzerindeki $A = (3, 5)$ noktası ve ikinci doğru üzerindeki $B = (4, 2)$ noktasını alın. S12'deki koordinat düzleminde uzaklıkla $PA^{2} = 1^{2} + 2^{2} = 5$, $PB^{2} = 2^{2} + 1^{2} = 5$ ve $AB^{2} = 1^{2} + 3^{2} = 10$ bulunur. $5 + 5 = 10$ olduğundan $P$ açısı dik açıdır. İki farklı ispat aynı cevabı verir.

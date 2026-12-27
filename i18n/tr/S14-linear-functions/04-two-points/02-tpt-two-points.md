@@ -63,14 +63,14 @@ Teoremdeki $m$ sayısı, Bölüm 2'de tanımlandığı gibi $P$'den $Q$'ya eğim
 Bir doğrunun birçok noktası vardır. Aynı doğrunun başka iki noktasını alırsak adımlar aynı denklemi verir.
 
 ::: proposition prop:tpt-any-two (İki noktanın seçimi önemli değildir)
-$L$ düşey olmayan bir doğru, $R$ ve $S$ de $L$'nin iki farklı noktası olsun. @thm:tpt-two-points ile verilen yöntem, $R$ ve $S$ ile kullanıldığında, $R$ ve $S$ noktalarını nasıl seçersek seçelim, Bölüm 3'teki $L$ doğrusunun $y = mx + b$ denklemini verir.
+$L$ düşey olmayan bir doğru, $R$ ve $S$ de $L$'nin iki farklı noktası olsun. @thm:tpt-two-points ile verilen yöntem, $R$ ve $S$ ile kullanıldığında, $R$ ve $S$ noktalarını nasıl seçersek seçelim, $L$ doğrusunun Bölüm 3'teki $y = mx + b$ denklemini verir.
 :::
 
 ::: proof
 Bölüm 3'ün teoremine göre $L$, tek bir $y = mx + b$ denkleminin grafiğidir. $L$ düşey olmadığı için $R$ ve $S$ noktalarının birinci koordinatları farklıdır. İki nokta da $L$ üzerindedir, bu yüzden $y = mx + b$ grafiği ikisinden de geçer. @thm:tpt-two-points gereği bu özelliği taşıyan yalnızca bir denklem vardır. Demek ki yöntem, $R$ ve $S$ ile kullanıldığında $y = mx + b$ verir.
 :::
 
-Bu yüzden iki noktadan geçen doğrunun “o” denkleminden söz edebiliriz. Doğrunun farklı noktalarını seçen iki öğrenci aynı cevabı bulur.
+Bu yüzden iki noktadan geçen doğrunun tek bir denklemi olduğunu söyleyebiliriz. Doğrunun farklı noktalarını seçen iki öğrenci aynı cevabı bulur.
 
 ## Kesirli ikinci bir örnek
 
@@ -101,7 +101,7 @@ $y = mx + b$ grafiğinin her iki noktadan geçtiğini varsayın. O zaman $y_1 = 
 :::
 
 ::: figure fig:tpt-vertical {fig=s14-tpt-vertical width=0.8}
-Solda: $(3, -1)$ ve $(3, 4)$ noktalarının birinci koordinatı aynıdır. Bunlardan geçen doğru düşey $x = 3$ doğrusudur ve eğimi yoktur. Sağda: $(-2, 3)$ ve $(4, 3)$ noktalarının ikinci koordinatı aynıdır. Bunlardan geçen doğru yatay $y = 3$ doğrusudur ve eğimi 0'dır.
+Solda: $(3, -1)$ ve $(3, 4)$ noktalarının birinci koordinatı aynıdır. Bunlardan geçen doğru düşey $x = 3$ doğrusudur ve eğimi tanımsızdır. Sağda: $(-2, 3)$ ve $(4, 3)$ noktalarının ikinci koordinatı aynıdır. Bunlardan geçen doğru yatay $y = 3$ doğrusudur ve eğimi 0'dır.
 :::
 
 Diğer özel durum @fig:tpt-vertical içindeki resmin sağındadır. İkinci koordinatları aynı olan $(-2, 3)$ ve $(4, 3)$ gibi iki nokta, $\frac{3 - 3}{4 - (-2)} = 0$ eğimini verir. @thm:tpt-two-points yöntemi her zamanki gibi işler: $b = 3 - 0 \times (-2) = 3$ ve doğru $y = 3$'tür.

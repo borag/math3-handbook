@@ -48,7 +48,7 @@ Kenarları 8 cm olan bir [[equilateral-triangle|eşkenar üçgen]] çizin. Her k
 
 ## Silindirler ve koniler
 
-Bir silindirin eğri bir yüzeyi vardır ama onu yine de açabilirsiniz. Bir konserve kutusunun etiketini çıkarın. Etiket bir dikdörtgendir. Uzunluğu, kutunun tabanındaki [[circumference|çemberin uzunluğu]]dur; genişliği kutunun yüksekliğidir. Yani bir silindirin açınımı, her uzun kenarında bir daire bulunan bir dikdörtgendir. Bir koninin açınımı bir daire ile daha büyük bir dairenin bir [[sector|daire dilimi]]dir.
+Bir silindirin eğri bir yüzeyi vardır ama onu yine de açabilirsiniz. Bir konserve kutusunun etiketini çıkarın. Etiket bir dikdörtgendir. Uzunluğu, kutunun tabanındaki [[circumference|çemberin uzunluğudur]]; genişliği kutunun yüksekliğidir. Yani bir silindirin açınımı, her uzun kenarında bir daire bulunan bir dikdörtgendir. Bir koninin açınımı bir daire ile daha büyük bir dairenin bir [[sector|daire dilimidir]].
 
 ::: check chk:nets-boxes
 1. Bir kutu 5 cm uzunluğunda, 3 cm genişliğinde ve 2 cm yüksekliğindedir. Altı yüzünün ölçülerini söyleyin.

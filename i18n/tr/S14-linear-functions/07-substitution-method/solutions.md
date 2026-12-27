@@ -21,16 +21,16 @@ reviewed_by: ""
 :::
 
 ::: answer chk:sub-special
-1. Yerine koyun: $6x - 2(3x - 1) = 2$, yani $6x - 6x + 2 = 2$, yani $2 = 2$. Bu her $x$ için doğrudur. Çözümler $(x, 3x - 1)$ biçimindeki bütün ikililerdir, yani sonsuz çoklukta çözüm vardır.
+1. Yerine koyun: $6x - 2(3x - 1) = 2$, yani $6x - 6x + 2 = 2$, yani $2 = 2$. Bu her $x$ için doğrudur. Çözümler $(x, 3x - 1)$ biçimindeki bütün ikililerdir, yani sonsuz sayıda çözüm vardır.
 2. Yerine koyun: $2x + 2(-x + 4) = 5$, yani $8 = 5$. Bu yanlıştır, bu yüzden sistemin çözümü yoktur. Doğrular paraleldir.
 3. Yerine koyun: $2x + 5x = 0$, yani $7x = 0$ ve $x = 0$. O zaman $y = 0$. Sistemin tek bir çözümü vardır: $(0, 0)$.
-4. Yerine koyun: $x - (x + 3) = r$, yani $-3 = r$. $r = -3$ için bu her $x$ için doğrudur ve sistemin sonsuz çoklukta çözümü vardır: $(x, x + 3)$ ikilileri. Diğer her $r$ için yanlıştır ve sistemin çözümü yoktur.
+4. Yerine koyun: $x - (x + 3) = r$, yani $-3 = r$. $r = -3$ için bu her $x$ için doğrudur ve sistemin sonsuz sayıda çözümü vardır: $(x, x + 3)$ ikilileri. Diğer her $r$ için yanlıştır ve sistemin çözümü yoktur.
 :::
 
 ::: answer chk:sub-stories
 1. Paylara $x$ ve $y$ deyin; $x + y = 36$ ve $5x = 4y$ olsun. @prop:sub-ratio ile $x = \frac{4 \times 36}{9} = 16$ ve $y = \frac{5 \times 36}{9} = 20$. Kontrol: $16 + 20 = 36$ ve $5 \times 16 = 4 \times 20 = 80$.
 2. Genişliğe $x$ cm, uzunluğa $y$ cm deyin. O zaman $y = x + 5$ ve $2x + 2y = 50$. Yerine koyun: $2x + 2(x + 5) = 50$, yani $4x = 40$, $x = 10$ ve $y = 15$. Dikdörtgen 10 cm genişliğinde ve 15 cm uzunluğundadır. Kontrol: $20 + 30 = 50$.
-3. Bir kurşun kalemin fiyatına $c$, bir tükenmez kalemin fiyatına $p$ deyin. O zaman $p = 3c$ ve $2p + 5c = 33$. Yerine koyun: $6c + 5c = 33$, yani $c = 3$ ve $p = 9$. Bir kurşun kalem 3, bir tükenmez kalem 9 tutar. Kontrol: $18 + 15 = 33$.
+3. Bir kurşun kalemin fiyatına $c$, bir tükenmez kalemin fiyatına $p$ deyin. O zaman $p = 3c$ ve $2p + 5c = 33$. Yerine koyun: $6c + 5c = 33$, yani $c = 3$ ve $p = 9$. Bir kurşun kalem 3 lira, bir tükenmez kalem 9 lira tutar. Kontrol: $18 + 15 = 33$.
 4. Sayılara $x$ ve $y$ deyin; $y = 3x + 2$ ve $x + y = 22$ olsun. Yerine koyun: $x + 3x + 2 = 22$, yani $x = 5$ ve $y = 17$. Kontrol: $3 \times 5 + 2 = 17$ ve $5 + 17 = 22$.
 :::
 
@@ -56,7 +56,7 @@ Mai, $2x - 1$ çevresindeki parantezleri unuttu. Doğru denklem $5x - 3(2x - 1) 
 :::
 
 ::: solution exr:sub-cases1
-1. $8x - 2(4x + 1) = -2$ denkleminden $-2 = -2$ çıkar. Bu her $x$ için doğrudur. Sonsuz çoklukta çözüm vardır: $(x, 4x + 1)$ ikilileri.
+1. $8x - 2(4x + 1) = -2$ denkleminden $-2 = -2$ çıkar. Bu her $x$ için doğrudur. Sonsuz sayıda çözüm vardır: $(x, 4x + 1)$ ikilileri.
 2. $8x - 2(4x + 1) = 3$ denkleminden $-2 = 3$ çıkar. Bu yanlıştır. Çözüm yoktur.
 3. $2x + (4x + 1) = 7$ denkleminden $6x = 6$ çıkar, yani $x = 1$ ve $y = 5$. Tam olarak bir çözüm vardır: $(1, 5)$.
 :::
@@ -86,7 +86,7 @@ Genişliğe $x$ cm, uzunluğa $y$ cm deyin. O zaman $y = 2x - 1$ ve $2x + 2y = 7
 :::
 
 ::: solution exr:sub-tickets
-Bir çocuk biletinin fiyatına $c$, bir yetişkin biletinin fiyatına $a$ deyin. O zaman $a = c + 4$ ve $2a + 3c = 38$. Yerine koyun: $2(c + 4) + 3c = 38$, yani $5c = 30$, $c = 6$ ve $a = 10$. Bir çocuk bileti 6, bir yetişkin bileti 10 tutar. Kontrol: $20 + 18 = 38$.
+Bir çocuk biletinin fiyatına $c$, bir yetişkin biletinin fiyatına $a$ deyin. O zaman $a = c + 4$ ve $2a + 3c = 38$. Yerine koyun: $2(c + 4) + 3c = 38$, yani $5c = 30$, $c = 6$ ve $a = 10$. Bir çocuk bileti 6 lira, bir yetişkin bileti 10 lira tutar. Kontrol: $20 + 18 = 38$.
 :::
 
 ::: solution exr:sub-walk
@@ -98,7 +98,7 @@ Yerine koyun: $2x + (kx + 3) = 5$, yani $(2 + k)x = 2$.
 
 1. $k = 1$ için: $3x = 2$, yani $x = \frac{2}{3}$ ve $y = \frac{2}{3} + 3 = \frac{11}{3}$.
 2. $k = -2$ için denklem $0 = 2$ olur ve bu yanlıştır. Yani çözüm yoktur. $y = -2x + 3$ ve $y = -2x + 5$ doğruları paraleldir.
-3. Hayır. Sonsuz çoklukta çözüm için $0 = 0$ denklemi gerekir. Ama sağ taraf her zaman 2'dir, 0 değil.
+3. Hayır. Sonsuz sayıda çözüm için $0 = 0$ denklemi gerekir. Ama sağ taraf her zaman 2'dir, 0 değil.
 :::
 
 ::: solution exr:sub-error
@@ -137,7 +137,7 @@ $p = -qm$ ve $r = qb$ yazın ve bunları $px + qy = r$ denkleminde yerine koyun.
 :::
 
 ::: solution exr:sub-same-line
-$p + qm = 0$ ve $r - qb = 0$ koşullarından $p = -qm$ ve $r = qb$ bulunur. Böylece $px + qy = r$ denklemi $-qmx + qy = qb$ olur, yani $q(y - mx - b) = 0$. $q \neq 0$ olduğundan bu, ancak ve ancak $y - mx - b = 0$ iken, yani $y = mx + b$ iken doğrudur. Demek ki iki denklemin çözümleri aynıdır ve aynı doğruyu verirler.
+$p + qm = 0$ ve $r - qb = 0$ koşullarından $p = -qm$ ve $r = qb$ bulunur. Böylece $px + qy = r$ denklemi $-qmx + qy = qb$ olur, yani $q(y - mx - b) = 0$. $q \neq 0$ olduğundan bu, ancak ve ancak $y - mx - b = 0$ ise, yani $y = mx + b$ ise doğrudur. Demek ki iki denklemin çözümleri aynıdır ve aynı doğruyu verirler.
 
 $q = 0$ olduğunda koşullar $p = 0$ ve $r = 0$ verir. O zaman ikinci denklem $0 \times x + 0 \times y = 0$ olur ve bu her ikili için doğrudur. Bu bir doğrunun denklemi değildir. Sistemin birinci denklemden gelen $(x, mx + b)$ çözümleri yine de vardır.
 :::

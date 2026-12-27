@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Artık bir çalışmada kimlerin yer aldığını ve onların nasıl seçildiğini sorabilir, bir veri listesini merkezi ve yayılımıyla tanımlayabilir ve normal eğriyi kullanabilirsiniz. Bir serpilme grafiğine doğru uydurabilir ve uyumun ne kadar iyi olduğunu söyleyebilirsiniz. Hata payıyla bir tahmin verebilir ve bir sonucun şansın etkisi olup olamayacağına karar verebilirsiniz. Bu kitaptaki bazı bilgiler ispatsız kullanıldı: normal eğrinin formülü, altındaki alanın 1 olması ve merkezî limit teoremi. Sonraki kitaplar bunları ispatlar.
+Artık bir çalışmada kimlerin yer aldığını ve onların nasıl seçildiğini sorabilir, bir veri listesini merkezi ve yayılımıyla tanımlayabilir ve normal eğriyi kullanabilirsiniz. Bir saçılım grafiğine doğru uydurabilir ve uyumun ne kadar iyi olduğunu söyleyebilirsiniz. Hata payıyla bir tahmin verebilir ve bir sonucun şansın etkisi olup olamayacağına karar verebilirsiniz. Bu kitaptaki bazı bilgiler ispatsız kullanıldı: normal eğrinin formülü, altındaki alanın 1 olması ve merkezî limit teoremi. Sonraki kitaplar bunları ispatlar.
 
 ## P1 Olasılık
 

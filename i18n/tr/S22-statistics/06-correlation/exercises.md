@@ -19,7 +19,7 @@ Beş uydurma çift $(2, 9)$, $(4, 7)$, $(6, 8)$, $(8, 4)$, $(10, 2)$ olsun. $r$ 
 :::
 
 ::: exercise exr:crr-match {level=1}
-Dört serpilme grafiğinin korelasyonları $-0.9$, 0, 0.3 ve 0.99'dur. Her değeri bir betimlemeyle eşleştirin. (a) Yönü olmayan yuvarlak bir bulut. (b) Neredeyse yükselen bir doğru üzerinde duran noktalar. (c) Soldan sağa inen dar bir şerit. (d) Biraz yükselen geniş bir şerit.
+Dört saçılım grafiğinin korelasyonları $-0.9$, 0, 0.3 ve 0.99'dur. Her değeri bir betimlemeyle eşleştirin. (a) Yönü olmayan yuvarlak bir bulut. (b) Neredeyse yükselen bir doğru üzerinde duran noktalar. (c) Soldan sağa inen dar bir şerit. (d) Biraz yükselen geniş bir şerit.
 :::
 
 ::: exercise exr:crr-units {level=1}
@@ -47,7 +47,7 @@ $\sum_{i=1}^{n} (x_i - \bar{x})(y_i - \bar{y}) = \sum_{i=1}^{n} (x_i - \bar{x}) 
 :::
 
 ::: exercise exr:crr-symmetric {level=2}
-Bir serpilme grafiğinin noktalarının $x = \bar{x}$ düşey doğrusuna göre simetrik olduğunu varsayın: her $(\bar{x} + d, y)$ noktası için $y$ değeri aynı olan bir $(\bar{x} - d, y)$ noktası vardır. $r = 0$ olduğunu ispatlayın. @sec:crr-limits kısmındaki örneklerden hangisinde bu özellik vardır?
+Bir saçılım grafiğinin noktalarının $x = \bar{x}$ düşey doğrusuna göre simetrik olduğunu varsayın: her $(\bar{x} + d, y)$ noktası için $y$ değeri aynı olan bir $(\bar{x} - d, y)$ noktası vardır. $r = 0$ olduğunu ispatlayın. @sec:crr-limits kısmındaki örneklerden hangisinde bu özellik vardır?
 :::
 
 ::: exercise exr:crr-classes {level=2}
@@ -92,4 +92,4 @@ Anscombe'un [@anscombe1973] yaptığı gibi, ortalamaları, standart sapmaları 
 1. Dükkân içecekleri yüzlük birimlerle saysa bile sıcak günlerle soğuk içeceklerin korelasyonunun neden değişmediğini bir arkadaşınıza açıklayın. Formülleri değil, z puanlarını kullanın.
 2. Bir gazete şöyle yazıyor: “Kahvaltı eden çocuklar okulda daha başarılı oluyor, bu yüzden okullar kahvaltı vermeli.” @sec:crr-cause kısmındaki açıklamalardan hangileri bu verileri açıklayabilir? Hangi çalışma soruyu çözerdi?
 3. Anscombe makalesine neden “Korelasyon” değil de “İstatistiksel analizde grafikler” adını verdi? Bir grafiğin göstereceği ama tek bir sayının gösteremeyeceği şeyleri tartışın.
-4. Proje. Gerçek çift veriler bulun, örneğin sınıfınızın boyları ve kulaç uzunlukları ya da ücretsiz OpenIntro kitabındaki [@diez2019] bir veri kümesinin iki değişkeni. Serpilme grafiğini çizin, $r$ değerini hesaplayın ve etkili noktalara bakın. $r$ değerinin neyi söylediğini ve neyi söylemediğini yazın.
+4. Proje. Gerçek çift veriler bulun, örneğin sınıfınızın boyları ve kulaç uzunlukları ya da ücretsiz OpenIntro kitabındaki [@diez2019] bir veri kümesinin iki değişkeni. Saçılım grafiğini çizin, $r$ değerini hesaplayın ve etkili noktalara bakın. $r$ değerinin neyi söylediğini ve neyi söylemediğini yazın.

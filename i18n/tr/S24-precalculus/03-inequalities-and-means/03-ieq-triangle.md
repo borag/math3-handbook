@@ -34,7 +34,7 @@ $$ |a + b|^2 = a^2 + 2ab + b^2, \qquad \left(|a| + |b|\right)^2 = a^2 + 2|ab| + 
 Bunlar ancak ve ancak $ab = |ab|$, yani $ab \ge 0$ ise eşittir.
 :::
 
-Bu, **mutlak değer için üçgen eşitsizliği**dir. Adı düzlemden gelir. S12'de bir üçgenin her kenarının diğer ikisinin toplamından kısa olduğunu görmüştük. Bu, kenarlar için [[triangle-inequality|üçgen eşitsizliği]]dir. S23'te @sec:modulus kısmı aynısını karmaşık sayılar için gösterdi: $|z + w| \le |z| + |w|$. Sayı doğrusunda üçgen düzdür: üç köşesi 0, $a$ ve $a + b$'dir.
+Bu, **mutlak değer için üçgen eşitsizliği**dir. Adı düzlemden gelir. S12'de bir üçgenin her kenarının diğer ikisinin toplamından kısa olduğunu görmüştük. Bu, kenarlar için [[triangle-inequality|üçgen eşitsizliğidir]]. S23'te @sec:modulus kısmı aynısını karmaşık sayılar için gösterdi: $|z + w| \le |z| + |w|$. Sayı doğrusunda üçgen düzdür: üç köşesi 0, $a$ ve $a + b$'dir.
 
 Eşitsizlik daha çok terime de genişler. Üç sayı için, teoremi iki kez kullanarak $|a + b + c| \le |a + b| + |c| \le |a| + |b| + |c|$ elde ederiz. Terim sayısı ne olursa olsun aynı yoldan gidilir.
 

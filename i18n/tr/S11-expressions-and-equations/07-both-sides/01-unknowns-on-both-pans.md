@@ -44,9 +44,9 @@ $$
 \begin{aligned} 3x + 4 &= x + 10 && \text{ilk denklem} \\ 2x + 4 &= 10 && \text{iki taraftan da } x \text{ çıkarın} \\ 2x &= 6 && \text{iki taraftan da 4 çıkarın} \\ x &= 3 && \text{iki tarafı da 2'ye bölün} \end{aligned}
 $$
 
-Her hamle, Bölüm 5'teki bir hamledir ve iki tarafa da uygulanır. İki tarafa da yapılan bir hamle, denklemi aynı [[solution-set|çözüm kümesi]]ne sahip bir [[equivalent-equations|denk denklem]]e dönüştürür. Böylece son satır, ilk satırdaki denklemin çözümünü verir.
+Her hamle, Bölüm 5'teki bir hamledir ve iki tarafa da uygulanır. İki tarafa da yapılan bir hamle, denklemi aynı [[solution-set|çözüm kümesine]] sahip bir [[equivalent-equations|denk denkleme]] dönüştürür. Böylece son satır, ilk satırdaki denklemin çözümünü verir.
 
-İlk hamle yenidir. Bölüm 5'te bir sayı ekliyor ya da çıkarıyorduk. Burada ise değerini bilmediğimiz $x$ [[term|terim]]ini çıkarıyoruz. Bu da güvenlidir. Her $x$ sayısı için iki taraf da aynı miktarı kaybeder. Böylece doğru bir denklem doğru, yanlış bir denklem de yanlış kalır.
+İlk hamle yenidir. Bölüm 5'te bir sayı ekliyor ya da çıkarıyorduk. Burada ise değerini bilmediğimiz $x$ [[term|terimini]] çıkarıyoruz. Bu da güvenlidir. Her $x$ sayısı için iki taraf da aynı miktarı kaybeder. Böylece doğru bir denklem doğru, yanlış bir denklem de yanlış kalır.
 
 ::: algorithm alg:bot-balance (Terazi yöntemi)
 Bilinmeyenin iki tarafta da olduğu bir denklemi çözmek için:

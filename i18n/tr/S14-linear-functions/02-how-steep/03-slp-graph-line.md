@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 1'de $y = 3x + 1$ fonksiyonunun noktalarını 0, 1, 2, 3 ve 4 girdileri için çizdik. Noktalar eşit adımlı bir merdiven oluşturdu ve bir cetvel hepsinin üzerinden geçti. Ama cetvel bir ispat değildir. Belki noktalar, bir kalemin kalınlığından daha az da olsa, hafifçe bükülüyordur. Peki doğal sayılar arasındaki girdiler, örneğin $\tfrac{1}{3}$ ya da $2.5$, ne olacak? Bu kısımda bir [[linear-function|doğrusal fonksiyon]]un grafiğinin bütün noktalarının tek bir doğru üzerinde olduğunu ve bu doğrunun eğiminin $m$ olduğunu ispatlayacağız.
+Bölüm 1'de $y = 3x + 1$ fonksiyonunun noktalarını 0, 1, 2, 3 ve 4 girdileri için çizdik. Noktalar eşit adımlı bir merdiven oluşturdu ve bir cetvel hepsinin üzerinden geçti. Ama cetvel bir ispat değildir. Belki noktalar, bir kalemin kalınlığından daha az da olsa, hafifçe bükülüyordur. Peki doğal sayılar arasındaki girdiler, örneğin $\tfrac{1}{3}$ ya da $2.5$, ne olacak? Bu kısımda bir [[linear-function|doğrusal fonksiyonun]] grafiğinin bütün noktalarının tek bir doğru üzerinde olduğunu ve bu doğrunun eğiminin $m$ olduğunu ispatlayacağız.
 
 ## Grafiğin iki noktası arasındaki eğim
 
@@ -37,7 +37,7 @@ $A = (0, b)$ ve $B = (1, m + b)$ noktaları grafiğin üzerindedir, çünkü $m 
 
 Önce grafiğin her noktasının $L$ üzerinde olduğunu gösterelim. $A$ noktası $L$ üzerindedir. $C = (x, mx + b)$, grafiğin $x \neq 0$ olan bir noktası olsun. @prop:slp-graph-slope gereğince $A$'dan $C$'ye eğim $m$'dir. @prop:slp-test gereğince $C$ noktası $L$ üzerindedir.
 
-Sonra $L$'nin her noktasının grafik üzerinde olduğunu gösterelim. $D = (x, y)$, $L$'nin bir noktası olsun. $x = 0$ ise $D$, $L$'nin düşey eksenle kesiştiği noktadır ve bu nokta $A$'dır. Yani $D$ grafiğin üzerindedir. $x \neq 0$ ise @thm:slp-same gereğince $A$'dan $D$'ye eğim $m$'dir. Böylece $\frac{y - b}{x - 0} = m$ olur, bu da $y - b = mx$ ve $y = mx + b$ verir. Yani $D$ grafiğin üzerindedir.
+Sonra $L$'nin her noktasının grafik üzerinde olduğunu gösterelim. $D = (x, y)$, $L$'nin bir noktası olsun. $x = 0$ ise $D$, $L$'nin düşey ekseni kestiği noktadır ve bu nokta $A$'dır. Yani $D$ grafiğin üzerindedir. $x \neq 0$ ise @thm:slp-same gereğince $A$'dan $D$'ye eğim $m$'dir. Böylece $\frac{y - b}{x - 0} = m$ olur, bu da $y - b = mx$ ve $y = mx + b$ verir. Yani $D$ grafiğin üzerindedir.
 
 Demek ki grafikle $L$ doğrusunun noktaları aynıdır.
 :::
@@ -48,14 +48,14 @@ Demek ki grafikle $L$ doğrusunun noktaları aynıdır.
 $y = \tfrac{1}{2}x + 1$ fonksiyonunun grafiği. $A = (0, 1)$ noktasından $B = (1, \tfrac{3}{2})$ noktasına yatay değişim 1, düşey değişim $\tfrac{1}{2}$'dir. $A$'dan $C = (4, 3)$ noktasına yatay değişim 4, düşey değişim 2'dir. Grafiğin her noktası $A$ ile birlikte $\tfrac{1}{2}$ eğimini verir, bu yüzden $AB$ doğrusu üzerindedir.
 :::
 
-Teoremin iki kısmı vardır ve ikisi de önemlidir. İlk kısım, grafiğin noktalarının, $\tfrac{1}{3}$ gibi girdilerde bile doğrudan sapmadığını söyler. İkinci kısım, doğrunun grafikte olmayan fazladan noktaları bulunmadığını söyler. Bu yüzden grafiğin iki noktasından bir doğru çizdiğimizde doğrunun tamamı grafiktir ve üzerindeki her nokta $y = mx + b$ denklemini sağlar.
+Teoremin iki maddesi vardır ve ikisi de önemlidir. İlk madde, grafiğin noktalarının, $\tfrac{1}{3}$ gibi girdilerde bile doğrudan sapmadığını söyler. İkinci madde, doğrunun grafikte olmayan fazladan noktaları bulunmadığını söyler. Bu yüzden grafiğin iki noktasından bir doğru çizdiğimizde doğrunun tamamı grafiktir ve üzerindeki her nokta $y = mx + b$ denklemini sağlar.
 
 Bundan sonra $m$ sayısına $y = mx + b$ doğrusal fonksiyonunun eğimi diyeceğiz ve “$y = mx + b$ doğrusu” diyeceğiz. Bölüm 3 ikinci sayı olan $b$'yi inceler.
 
 ::: example ex:slp-draw-graph (İki noktayla grafik çizmek)
 $y = -2x + 3$ fonksiyonunun grafiğini çizin.
 
-Adım 1. Çizimin duyarlı olması için birbirinden uzak iki girdi seçin: $x = -1$ ve $x = 3$.
+Adım 1. Çizim daha doğru olsun diye birbirinden uzak iki girdi seçin: $x = -1$ ve $x = 3$.
 
 Adım 2. Çıktıları bulun: $(-2) \times (-1) + 3 = 5$ ve $(-2) \times 3 + 3 = -3$. Noktalar $(-1, 5)$ ve $(3, -3)$'tür.
 
@@ -68,7 +68,7 @@ Adım 4. Üçüncü bir noktayla kontrol edin. $x = 1$ için çıktı $(-2) \tim
 
 S9'daki $y = kx$ biçimindeki bir [[proportional-relationship|doğru orantı]], $m = k$ ve $b = 0$ olan doğrusal bir fonksiyondur. Bu yüzden teorem, grafiğinin orijinden geçen ve eğimi $k$ olan doğru olduğunu söyler. [[constant-of-proportionality|Orantı sabiti]] eğimdir.
 
-Örneğin elmanın kilogramı 3 olsun. $x$ kg'ın fiyatı $y = 3x$'tir. Grafik, $(0, 0)$ ve $(1, 3)$ noktalarından geçen, eğimi 3 olan doğrudur. Eğim, 1 kg'ın fiyatı olan [[unit-rate|birim oran]]dır. S9'da bir doğru orantının grafiğinin orijinden geçen bir doğru olduğunu görmüştük. Şimdi bunun ispatı var ve dikliğinin birim oran olduğunu da biliyoruz.
+Örneğin elmanın kilogramı 3 lira olsun. $x$ kg'ın fiyatı $y = 3x$'tir. Grafik, $(0, 0)$ ve $(1, 3)$ noktalarından geçen, eğimi 3 olan doğrudur. Eğim, 1 kg'ın fiyatı olan [[unit-rate|birim orandır]]. S9'da bir doğru orantının grafiğinin orijinden geçen bir doğru olduğunu görmüştük. Şimdi bunun ispatı var ve dikliğinin birim oran olduğunu da biliyoruz.
 
 ::: example ex:slp-not-line (Örnek olmayan bir durum)
 $y = x^{2}$ fonksiyonunun grafiği bir doğru değildir. Grafiğin $(0, 0)$, $(1, 1)$ ve $(2, 4)$ noktalarını alın. $(0, 0)$'dan $(1, 1)$'e eğim 1'dir. $(0, 0)$'dan $(2, 4)$'e eğim $\tfrac{4}{2} = 2$'dir. @thm:slp-same gereğince, aynı doğru üzerindeki iki nokta çifti aynı eğimi verir. Demek ki üç nokta aynı doğru üzerinde değildir. Grafik kıvrılır ve S15 onu çizer.

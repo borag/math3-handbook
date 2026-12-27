@@ -51,7 +51,7 @@ Kökler $-2$, 1 ve 3'tür ve katlılıkları 1, 2 ve 1'dir. Baş katsayı 1'dir.
 |---|---|---|---|---|
 | $p(x)$'in işareti | $+$ | $-$ | $-$ | $+$ |
 
-$y$-kesişimi $p(0) = 2 \cdot 1 \cdot (-3) = -6$'dır. @fig:pgr-signs grafiği tablonun üstünde gösteriyor. Grafik $-2$ ve 3'te ekseni keser, 1'de eksene alttan değer.
+$y$-keseni $p(0) = 2 \cdot 1 \cdot (-3) = -6$'dır. @fig:pgr-signs grafiği tablonun üstünde gösteriyor. Grafik $-2$ ve 3'te ekseni keser, 1'de eksene alttan değer.
 :::
 
 ::: figure fig:pgr-signs {fig=s17-pgr-signs width=0.8}

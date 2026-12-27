@@ -15,7 +15,7 @@ reviewed_by: ""
 - Glivenko-Cantelli teoremi: her $F$ için hemen hemen kesin olarak $D_n = \sup_x \lvert F_n(x) - F(x) \rvert \to 0$ (@thm:desc-glivenko-cantelli). $\mathbb{P}(D_n > \varepsilon) \le 2e^{-2n\varepsilon^2}$ DKW eşitsizliği, $F$'nin tamamını en az $1 - \alpha$ olasılıkla içeren, yarı genişliği $\sqrt{\ln(2/\alpha)/(2n)}$ olan bir bant verir (@thm:desc-dkw).
 - Histogram bir yoğunluğu, aralık genişliğiyle artan bir yanlılık ve genişlik küçüldükçe artan bir varyansla kestirir. Çekirdek yoğunluk kestirimi $\hat{f}_h$, genişliği $h$ olan $n$ tümseğin ortalamasıdır ve bir yoğunluktur (@def:desc-kde, @prop:desc-kde-density). En iyi bant genişliği $n^{-1/5}$ gibi küçülür ve Silverman kuralı $0.9 \min(s, \frac{Q_3 - Q_1}{1.34}) \, n^{-1/5}$ sık kullanılan bir ilk seçimdir (@alg:desc-kde).
 - Kantil-kantil grafiği, sıralanmış veriyi $p_k = \frac{k - 1/2}{n}$ noktalarında bir model dağılımın kantillerine karşı çizer. Bir doğru, verinin bir konum-ölçek ailesine uyduğunu gösterir; eğriler ise çarpıklığı ve ağır kuyrukları gösterir.
-- Değer çiftleri için örneklem kovaryansı ve korelasyon katsayısı $r$ yalnızca doğrusal bir eğilimi ölçer. Anscombe'un dört veri kümesi ve $y = x^2$ parabolü, bir korelasyonun her zaman bir serpilme grafiğiyle birlikte verilmesi gerektiğini gösterir.
+- Değer çiftleri için örneklem kovaryansı ve korelasyon katsayısı $r$ yalnızca doğrusal bir eğilimi ölçer. Anscombe'un dört veri kümesi ve $y = x^2$ parabolü, bir korelasyonun her zaman bir saçılım grafiğiyle birlikte verilmesi gerektiğini gösterir.
 
 ## Semboller
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 3'te bir doğru parçasının [[midpoint|orta nokta]]sını cetvel ve pergelle buldunuz (@sec:ruc-bisectors). Koordinat düzleminde ise onu aritmetikle bulabilirsiniz.
+Bölüm 3'te bir doğru parçasının [[midpoint|orta noktasını]] cetvel ve pergelle buldunuz (@sec:ruc-bisectors). Koordinat düzleminde ise onu aritmetikle bulabilirsiniz.
 
 ## Sayı doğrusunda
 

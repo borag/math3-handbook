@@ -4879,7 +4879,7 @@
   term:
     en: y-intercept
     vi: tung độ gốc
-    tr: y-kesişimi
+    tr: y-keseni
   forms:
     en: [y-intercepts]
   home: S14/03-slope-intercept/01-yeq-intercepts
@@ -4888,7 +4888,7 @@
   term:
     en: x-intercept
     vi: hoành độ giao điểm với trục hoành
-    tr: x-kesişimi
+    tr: x-keseni
   forms:
     en: [x-intercepts]
   home: S14/03-slope-intercept/01-yeq-intercepts
@@ -4897,7 +4897,7 @@
   term:
     en: slope-intercept form
     vi: dạng hệ số góc và tung độ gốc
-    tr: eğim-kesişim biçimi
+    tr: eğim-kesen biçimi
   home: S14/03-slope-intercept/02-yeq-slope-intercept
   prerequisites: [slope-of-line, y-intercept, linear-function]
 - id: linear-equation-in-two-variables
@@ -4973,9 +4973,9 @@
   term:
     en: scatter plot
     vi: biểu đồ phân tán
-    tr: serpilme grafiği
+    tr: saçılım grafiği
   forms:
-    tr: [serpilme grafikleri]
+    tr: [saçılım grafikleri]
   home: S14/09-trend-lines/01-trd-scatter
   prerequisites: [coordinates]
 

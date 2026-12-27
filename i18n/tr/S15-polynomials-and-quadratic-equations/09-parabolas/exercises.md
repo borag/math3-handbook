@@ -45,7 +45,7 @@ Parabolün $y = a(x - h)^2 + k$ denklemini bulun.
 
 (c) Tepe noktası $(-2, 4)$ ve parabol orijinden geçiyor.
 
-(d) Tepe noktası $(1, -9)$ ve bir $x$-kesişimi $4$'tür. Öbür $x$-kesişimi kaçtır?
+(d) Tepe noktası $(1, -9)$ ve bir $x$-keseni $4$'tür. Öbür $x$-keseni kaçtır?
 :::
 
 ::: exercise exr:par-error {level=2}
@@ -53,7 +53,7 @@ Bir öğrenci $y = 2x^2 + 8x + 3$ parabolünün tepe noktasını şöyle buluyor
 :::
 
 ::: exercise exr:par-from-roots {level=2}
-Bir parabolün $x$-kesişimleri $-2$ ve $4$ ve parabol $(0, -16)$ noktasından geçiyor. Denklemini $y = ax^2 + bx + c$ biçiminde bulun ve tepe noktasını bulun.
+Bir parabolün $x$-kesenleri $-2$ ve $4$ ve parabol $(0, -16)$ noktasından geçiyor. Denklemini $y = ax^2 + bx + c$ biçiminde bulun ve tepe noktasını bulun.
 :::
 
 ::: exercise exr:par-sign {level=2}

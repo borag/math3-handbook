@@ -10,7 +10,7 @@ reviewed_by: ""
 - Yok etme yöntemi, denklemleri 0'dan farklı sayılarla çarpar ve böylece bir bilinmeyenin katsayıları eşit ya da ters işaretli olur. Sonra denklemleri çıkarır ya da toplar, öbür bilinmeyeni çözer ve bulduğu sonucu yerine koyar.
 - Bir denklemin iki tarafını da çarpın. Çıkarılan denklemi parantez içine alın ve işaretlere dikkat edin.
 - $ae - bd \neq 0$ ise sistemin tam olarak bir çözümü vardır: $x = \frac{ce - bf}{ae - bd}$ ve $y = \frac{af - cd}{ae - bd}$.
-- Bir sol taraf ötekinin $k$ katıysa yok etme $0 = f - kc$ verir. $f \neq kc$ ise sistemin çözümü yoktur. $f = kc$ ise sistemin çözümleri birinci denklemin çözümleridir ve bunlar her sayı ikilisi değildir.
+- Bir sol taraf ötekinin $k$ katıysa yok etme $0 = f - kc$ verir. $f \neq kc$ ise sistemin çözümü yoktur. $f = kc$ ise sistemin çözümleri birinci denklemin çözümleridir, yani her sıralı ikili çözüm değildir.
 - Katsayılar $ax + by = c$, $bx + ay = d$ örneğindeki gibi yer değiştirmişse, $x + y$ ve $x - y$ değerlerini bulmak için denklemleri toplayın ve çıkarın.
 - Bir denklem bir bilinmeyeni veriyorsa yerine koymayı, katsayılar eşleşiyorsa ya da neredeyse eşleşiyorsa yok etmeyi seçin. Bir hikâyede, bilgileri, iki tarafında aynı birimler olan denklemlere dönüştürün ve cevabı hikâyede kontrol edin.
 

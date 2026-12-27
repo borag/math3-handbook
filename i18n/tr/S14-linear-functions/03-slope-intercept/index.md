@@ -15,18 +15,18 @@ Mumun boyu, $y = -2t + 20$. Doğru düşey ekseni başlangıç boyu olan 20'de, 
 Bölüm 2'de $y = mx + b$ denkleminin grafiğinin eğimi $m$ olan bir doğru olduğunu ispatladık. Bu bölümde öteki sayıyı, yani $b$'yi inceliyoruz. $b$, doğrunun düşey ekseni kestiği yerdir. Eğimi ve bu tek noktayı bilirsek bir doğruyu denkleminden çizebiliriz, bir doğrunun denklemini de grafiğinden yazabiliriz. Ayrıca $2x + 3y = 6$ gibi denklemlerle de tanışıyoruz. Bunlarda iki harften hiçbiri bir tarafta tek başına durmaz. Bu denklemlerin grafiklerinin de doğru olduğunu göstereceğiz.
 
 ::: note {for=teachers}
-Bölüm, iki kesişimi sayı olarak ve eğim-kesişim biçimi $y = mx + b$'yi tanımlar. Düşey olmayan her doğrunun bu biçimde, $m$ eğim ve $b$ $y$-kesişimi olmak üzere, tam olarak bir denklemi olduğunu ispatlar. Sonra $px + qy = r$ iki bilinmeyenli birinci dereceden denklemini ele alır ve çözümlerinin bir doğru oluşturduğunu ispatlar. Bu, düşey doğruları da kapsar. Son kısım $m$ ve $b$'yi birer birer değiştirir. Sık görülen hatalar şunlardır: iki kesişimin birbirine karıştırılması, $y = 3x - 4$ denkleminde $b$'nin işaretinin kaybolması ve $y$'yi yalnız bırakırken yalnızca bir terimin bölünmesi. Öğrenciler ayrıca $y = 5 - 2x$ denkleminde ilk sayıyı eğim sanır ve daha büyük bir $b$'nin doğruyu daha dik yaptığını düşünür.
+Bölüm, $y$-kesenini ve $x$-kesenini birer sayı olarak tanımlar, $y = mx + b$ biçimini de tanımlar. Düşey olmayan her doğrunun bu biçimde, $m$ eğim ve $b$ $y$-keseni olmak üzere, tam olarak bir denklemi olduğunu ispatlar. Sonra $px + qy = r$ iki bilinmeyenli birinci dereceden denklemini ele alır ve çözümlerinin bir doğru oluşturduğunu ispatlar. Bu, düşey doğruları da kapsar. Son kısım $m$ ve $b$'yi birer birer değiştirir. Sık görülen hatalar şunlardır: $y$-keseni ile $x$-keseninin birbirine karıştırılması, $y = 3x - 4$ denkleminde $b$'nin işaretinin kaybolması ve $y$'yi yalnız bırakırken yalnızca bir terimin bölünmesi. Öğrenciler ayrıca $y = 5 - 2x$ denkleminde ilk sayıyı eğim sanır ve daha büyük bir $b$'nin doğruyu daha dik yaptığını düşünür.
 :::
 
 ## Hedefler
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-- bir doğrunun $y$-kesişimini ve $x$-kesişimini grafiğinden ve denkleminden bulmak;
-- kesişimlerin bir hikâyede ne anlama geldiğini açıklamak;
-- $y = mx + b$ denkleminden eğimi ve $y$-kesişimini okumak ve doğruyu çizmek;
+- bir doğrunun $y$-kesenini ve $x$-kesenini grafiğinden ve denkleminden bulmak;
+- $y$-keseninin ve $x$-keseninin bir hikâyede ne anlama geldiğini açıklamak;
+- $y = mx + b$ denkleminden eğimi ve $y$-kesenini okumak ve doğruyu çizmek;
 - bir doğrunun $y = mx + b$ denklemini grafiğinden yazmak;
-- $2x + 3y = 6$ gibi bir denklemi $y = mx + b$ biçiminde yazmak ve iki kesişimiyle çizmek;
+- $2x + 3y = 6$ gibi bir denklemi $y = mx + b$ biçiminde yazmak ve grafiğini, eksenleri kestiği iki noktayı kullanarak çizmek;
 - yatay ve düşey doğruların denklemlerini yazmak;
 - $m$ ya da $b$ değiştiğinde doğrunun nasıl hareket ettiğini anlatmak.
 

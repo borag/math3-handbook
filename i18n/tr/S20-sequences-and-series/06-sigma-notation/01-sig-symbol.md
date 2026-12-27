@@ -40,7 +40,7 @@ $\sum_{k=3}^{7} k^2$ nasıl hesaplanır. İndis 3'ten 7'ye kadar değerler alır
 
 ## İndis yalnızca bir yer tutucudur
 
-İndisin harfi önemli değildir. $\sum_{k=1}^{4} k^2$ ve $\sum_{j=1}^{4} j^2$ toplamlarının ikisi de $1 + 4 + 9 + 16$ demektir. Toplamda başka bir anlamı olmayan herhangi bir harfi kullanabiliriz. Genellikle $i$, $j$, $k$ ve $m$ harfleri kullanılır. Aynı biçimde S17'deki bir [[function-machine|fonksiyon]]un değişkeninin adı da önemli değildir: $f(x) = x^2$ ve $f(t) = t^2$ aynı fonksiyonu verir.
+İndisin harfi önemli değildir. $\sum_{k=1}^{4} k^2$ ve $\sum_{j=1}^{4} j^2$ toplamlarının ikisi de $1 + 4 + 9 + 16$ demektir. Toplamda başka bir anlamı olmayan herhangi bir harfi kullanabiliriz. Genellikle $i$, $j$, $k$ ve $m$ harfleri kullanılır. Aynı biçimde S17'deki bir [[function-machine|fonksiyonun]] değişkeninin adı da önemli değildir: $f(x) = x^2$ ve $f(t) = t^2$ aynı fonksiyonu verir.
 
 Yani indis yalnızca toplamın içinde yaşar. Toplam hesaplandıktan sonra indis ortadan kalkar. $\sum_{k=1}^{n} k$ toplamının değeri $n$'ye bağlıdır, $k$'ye bağlı değildir. “$k = 3$ iken toplamın değeri”ni sormanın anlamı olmaz.
 
@@ -59,7 +59,7 @@ Bir toplamı işaretle yazmak için, her terimi konumundan veren bir kural bulun
 ::: example ex:sig-write (Kuralı bulun)
 (a) $2 + 4 + 6 + \dots + 100$. Terimler $2k$'dir. İlk terimde $k = 1$'dir, son terim olan $100 = 2 \cdot 50$ için $k = 50$'dir. Demek ki toplam $\sum_{k=1}^{50} 2k$'dir.
 
-(b) $5 + 8 + 11 + \dots + 62$. Bu, [[common-difference|ortak fark]]ı 3 olan bir [[arithmetic-sequence|aritmetik dizi]]dir, bu yüzden terimleri $3k + 2$'dir. İlk terimde $k = 1$'dir ve $3k + 2 = 62$ denkleminden $k = 20$ bulunur. Demek ki toplam $\sum_{k=1}^{20} (3k + 2)$'dir.
+(b) $5 + 8 + 11 + \dots + 62$. Bu, [[common-difference|ortak farkı]] 3 olan bir [[arithmetic-sequence|aritmetik dizidir]], bu yüzden terimleri $3k + 2$'dir. İlk terimde $k = 1$'dir ve $3k + 2 = 62$ denkleminden $k = 20$ bulunur. Demek ki toplam $\sum_{k=1}^{20} (3k + 2)$'dir.
 
 (c) $\frac12 + \frac23 + \frac34 + \dots + \frac{9}{10}$. Terimler $k = 1$'den 9'a kadar $\frac{k}{k + 1}$'dir, bu yüzden toplam $\sum_{k=1}^{9} \frac{k}{k + 1}$'dir.
 

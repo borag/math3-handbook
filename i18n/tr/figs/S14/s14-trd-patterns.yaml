@@ -1,9 +1,9 @@
 # The labels of figs/S14/s14-trd-patterns.py in Turkish.
 'arm span': 'kulaç'
 'height': 'boy'
-'rise': 'çıkan'
+'rise': 'yükselen'
 'age': 'yaş'
 'price': 'fiyat'
-'fall': 'inen'
-'birthday': 'doğum g.'
-'no trend': 'düzensiz'
+'fall': 'alçalan'
+'birthday': 'doğum günü'
+'no trend': 'eğilim yok'

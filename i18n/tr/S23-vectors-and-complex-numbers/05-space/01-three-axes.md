@@ -29,7 +29,7 @@ Bunun için bir el kuralı vardır. Sağ elinizin parmaklarını $\mathbf{e}_1$'
 
 $O$'dan $\mathbf{e}_1$ boyunca $x$ birim, sonra $\mathbf{e}_2$ boyunca $y$ birim, sonra $\mathbf{e}_3$ boyunca $z$ birim giderek bir $P$ noktasına ulaşıyorsak, $P$'nin koordinatları $(x, y, z)$'dir. Bu durumda yer vektörü şudur:
 $$ \mathbf{p} = \overrightarrow{OP} = x\mathbf{e}_1 + y\mathbf{e}_2 + z\mathbf{e}_3 = \begin{bmatrix} x \\ y \\ z \end{bmatrix}. $$ {#eq:space-components}
-Bu üç sayı $\mathbf{p}$'nin [[component|bileşenleri]]dir. Metinde, düzlemde olduğu gibi $(x, y, z)$ yazarız.
+Bu üç sayı $\mathbf{p}$'nin [[component|bileşenleridir]]. Metinde, düzlemde olduğu gibi $(x, y, z)$ yazarız.
 
 ::: example ex:space-point-box
 $P = (3, 4, 2)$ noktasına ulaşmak için $x$ ekseni boyunca 3 birim, sonra $y$ eksenine paralel 4 birim, sonra 2 birim yukarı gidin (@fig:space-box). Üç hareket $3\mathbf{e}_1$, $4\mathbf{e}_2$ ve $2\mathbf{e}_3$'tür ve toplamları $\mathbf{p}$'dir. Karşılıklı köşeleri $O$ ve $P$ olan ve ayrıtları eksenler boyunca uzanan [kutu]{.idx sub="bir noktadan geçen"}nun ayrıtları 3, 4 ve 2'dir. Bu kutunun çizimi $P$'nin nerede olduğunu gösterir. Düz bir sayfadaki tek bir nokta bunu gösteremez.

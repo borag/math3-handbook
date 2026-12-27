@@ -25,9 +25,9 @@ Karmaşık düzlem. $3 + 2i$ sayısı $(3, 2)$ noktasıdır: gerçek eksen boyun
 
 ## Toplamlar vektörlerin toplamlarıdır
 
-Her $z = a + bi$ karmaşık sayısı aynı zamanda $(a, b)$ vektörünü verir. Bu vektörün $0$ noktasından çıkan oku $z$ noktasında biter, bu yüzden bu vektör $z$ noktasının [[position-vector|yer vektörü]]dür. Şimdi karmaşık sayıların toplamını vektörlerin toplamıyla karşılaştırın:
+Her $z = a + bi$ karmaşık sayısı aynı zamanda $(a, b)$ vektörünü verir. Bu vektörün $0$ noktasından çıkan oku $z$ noktasında biter, bu yüzden bu vektör $z$ noktasının [[position-vector|yer vektörüdür]]. Şimdi karmaşık sayıların toplamını vektörlerin toplamıyla karşılaştırın:
 $$ (a + bi) + (c + di) = (a + c) + (b + d)i, \qquad (a, b) + (c, d) = (a + c, b + d). $$
-Toplamın kısımları, toplamın [[component|bileşenleri]]dir. Yani karmaşık sayıları toplamak için oklarını toplarız. [[parallelogram-rule|Paralelkenar kuralı]]na göre $z + w$ noktası, köşeleri $0$, $z$ ve $w$ olan paralelkenarın dördüncü köşesidir (@fig:plane-sum). Aynı biçimde, bir $t$ gerçek sayısı için $tz = ta + tbi$ sayısı vektörün $t(a, b)$ katıdır ve $-z$ sayısı [[opposite-vector|ters vektör]]dür.
+Toplamın kısımları, toplamın [[component|bileşenleridir]]. Yani karmaşık sayıları toplamak için oklarını toplarız. [[parallelogram-rule|Paralelkenar kuralına]] göre $z + w$ noktası, köşeleri $0$, $z$ ve $w$ olan paralelkenarın dördüncü köşesidir (@fig:plane-sum). Aynı biçimde, bir $t$ gerçek sayısı için $tz = ta + tbi$ sayısı vektörün $t(a, b)$ katıdır ve $-z$ sayısı [[opposite-vector|ters vektördür]].
 
 Bölüm 2'deki “uç eksi başlangıç” kuralı (@thm:coord-arrow) artık şöyle okunur: $z$ noktasından $w$ noktasına giden ok, $w - z$ sayısının vektörüdür. Yani üçgen kuralının söylediği gibi $z + (w - z) = w$ olur.
 

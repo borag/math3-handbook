@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Açılıştaki kulübün $2x + 5y \leq 20$ eşitsizliğini sağlaması gerekiyor. Bu eşitsizlik $y \leq mx + b$ biçiminde değil ama S11'de birinci dereceden eşitsizlikleri çözdüğümüz gibi onu bu biçime getirebiliriz. İki taraftan $2x$ çıkarın: $5y \leq 20 - 2x$. İki tarafı pozitif 5 sayısına bölün: $y \leq -\frac{2}{5}x + 4$. Böylece @thm:hpl-above uyarınca çözümler, $y = -\frac{2}{5}x + 4$ doğrusunun üzerindeki ve altındaki noktalardır. Bu doğru $2x + 5y = 20$ doğrusudur.
+Bölümün başındaki kulübün $2x + 5y \leq 20$ eşitsizliğini sağlaması gerekiyor. Bu eşitsizlik $y \leq mx + b$ biçiminde değil ama S11'de birinci dereceden eşitsizlikleri çözdüğümüz gibi onu bu biçime getirebiliriz. İki taraftan $2x$ çıkarın: $5y \leq 20 - 2x$. İki tarafı pozitif 5 sayısına bölün: $y \leq -\frac{2}{5}x + 4$. Böylece @thm:hpl-above uyarınca çözümler, $y = -\frac{2}{5}x + 4$ doğrusunun üzerindeki ve altındaki noktalardır. Bu doğru $2x + 5y = 20$ doğrusudur.
 
 ## Her birinci dereceden eşitsizlik bir yarı düzlem verir
 
@@ -16,14 +16,14 @@ Aynı adımlar iki bilinmeyenli her [[linear-inequality|birinci dereceden eşits
 $p$, $q$ ve $r$ birer sayı olsun. $p$ ve $q$ aynı anda 0 olmasın.
 
 1. $q > 0$ ise $px + qy < r$ eşitsizliğinin çözümleri $px + qy = r$ doğrusunun altındaki noktalardır.
-2. $q < 0$ ise çözümler bu doğrunun üstündeki noktalardır.
+2. $q < 0$ ise çözümler bu doğrunun yukarısındaki noktalardır.
 3. $q = 0$ ise doğru, $x = \frac{r}{p}$ düşey doğrusudur. $p > 0$ iken çözümler doğrunun solundaki noktalar, $p < 0$ iken sağındaki noktalardır.
 
 Böylece çözümler her zaman, sınır doğrusu $px + qy = r$ olan açık bir yarı düzlem oluşturur. $\leq$ için yarı düzlem kapalıdır. $>$ ve $\geq$ için ise öbür yarı düzlemdir.
 :::
 
 ::: proof
-İki taraftan $px$ çıkarın: $qy < r - px$. $q > 0$ ise $q$'ya bölün ve işareti koruyun: $y < -\frac{p}{q}x + \frac{r}{q}$. @thm:hpl-above uyarınca çözümler $y = -\frac{p}{q}x + \frac{r}{q}$ doğrusunun altındadır ve bu doğru $px + qy = r$ doğrusudur. $q < 0$ ise $q$'ya bölmek, S11'deki gibi eşitsizliğin yönünü değiştirir: $y > -\frac{p}{q}x + \frac{r}{q}$. Yani çözümler doğrunun üstündedir. $q = 0$ ise $p \neq 0$ olur ve eşitsizlik $px < r$ biçimini alır. $p > 0$ için bu, $x < \frac{r}{p}$ demektir: düşey doğrunun solundaki noktalar. $p < 0$ için $x > \frac{r}{p}$ demektir: sağdaki noktalar. $\leq$ için doğrunun noktaları eklenir, $>$ ve $\geq$ ise öbür tarafı verir.
+İki taraftan $px$ çıkarın: $qy < r - px$. $q > 0$ ise $q$'ya bölün ve eşitsizliğin yönünü koruyun: $y < -\frac{p}{q}x + \frac{r}{q}$. @thm:hpl-above uyarınca çözümler $y = -\frac{p}{q}x + \frac{r}{q}$ doğrusunun altındadır ve bu doğru $px + qy = r$ doğrusudur. $q < 0$ ise $q$'ya bölmek, S11'deki gibi eşitsizliğin yönünü değiştirir: $y > -\frac{p}{q}x + \frac{r}{q}$. Yani çözümler doğrunun yukarısındadır. $q = 0$ ise $p \neq 0$ olur ve eşitsizlik $px < r$ biçimini alır. $p > 0$ için bu, $x < \frac{r}{p}$ demektir: düşey doğrunun solundaki noktalar. $p < 0$ için $x > \frac{r}{p}$ demektir: sağdaki noktalar. $\leq$ için doğrunun noktaları eklenir, $>$ ve $\geq$ ise öbür tarafı verir.
 :::
 
 Örneğin $x \geq 3$ kapalı bir yarı düzlemdir: $x = 3$ düşey doğrusunun üzerindeki ve sağındaki noktalar.
@@ -63,16 +63,16 @@ Adım 2. Eşitsizlikte $\leq$ var, bu yüzden doğru kesiksiz çizilir.
 
 Adım 3. $(0, 0)$'ı deneyin: $0 \leq 20$ doğrudur. O hâlde $(0, 0)$ noktasının tarafını, doğrunun altını boyayın.
 
-Adım 4. Hikâyede $x$ ve $y$ kalem ve defter sayısıdır, yani $x \geq 0$ ve $y \geq 0$ olan doğal sayılardır. Kulüp, köşeleri $(0, 0)$, $(10, 0)$ ve $(0, 4)$ olan üçgendeki, koordinatları doğal sayı olan noktaları satın alabilir. $y = 0, 1, 2, 3, 4$ için böyle $11 + 8 + 6 + 3 + 1 = 29$ nokta vardır.
+Adım 4. Hikâyede $x$ ve $y$ kalem ve defter sayısıdır, yani $x \geq 0$ ve $y \geq 0$ olan doğal sayılardır. Kulüp, köşeleri $(0, 0)$, $(10, 0)$ ve $(0, 4)$ olan üçgendeki, koordinatları doğal sayı olan noktaların gösterdiği sayıda kalem ve defter alabilir. $y = 0, 1, 2, 3, 4$ için böyle $11 + 8 + 6 + 3 + 1 = 29$ nokta vardır.
 :::
 
-::: pitfall pit:hpl-flip (Yönü değiştirilmeyen bir işaret)
-Bao, $3x - 2y > 6$ eşitsizliğini $-2y > 6 - 3x$ diye, sonra da $y > \frac{3}{2}x - 3$ diye yazar. Doğrunun üstünü boyar. Ama $-2$'ye bölmek eşitsizliğin yönünü değiştirir: $y < \frac{3}{2}x - 3$. Bir deneme noktası hatayı yakalar: $(0, 0)$ doğrunun üstündedir ve bir çözüm değildir.
+::: pitfall pit:hpl-flip (Yönü değiştirilmeyen bir eşitsizlik)
+Bao, $3x - 2y > 6$ eşitsizliğini $-2y > 6 - 3x$ diye, sonra da $y > \frac{3}{2}x - 3$ diye yazar. Doğrunun yukarısını boyar. Ama $-2$'ye bölmek eşitsizliğin yönünü değiştirir: $y < \frac{3}{2}x - 3$. Bir deneme noktası hatayı yakalar: $(0, 0)$ doğrunun yukarısındadır ve bir çözüm değildir.
 :::
 
 ::: check chk:hpl-test
 1. $x + 2y \geq 4$ eşitsizliğinin çözümlerinin tarafını seçmek için $(0, 0)$ deneme noktasını kullanın.
-2. $4x + 2y < 8$ eşitsizliğini $y < mx + b$ biçiminde yazın. Çözümler sınır doğrusunun üstünde mi, altında mı?
+2. $4x + 2y < 8$ eşitsizliğini $y < mx + b$ biçiminde yazın. Çözümler sınır doğrusunun yukarısında mı, altında mı?
 3. $x < -1$ eşitsizliğinin çözümlerini anlatın ve sınır doğrusunu nasıl çizdiğinizi söyleyin.
-4. $-x + 3y \geq 6$ eşitsizliğinin çözümleri sınır doğrusunun üstünde mi, altında mı? @prop:hpl-general kullanın.
+4. $-x + 3y \geq 6$ eşitsizliğinin çözümleri sınır doğrusunun yukarısında mı, altında mı? @prop:hpl-general uyarınca karar verin.
 :::

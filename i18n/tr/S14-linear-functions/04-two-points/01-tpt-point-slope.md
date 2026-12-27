@@ -28,7 +28,7 @@ $$y - y_1 = m(x - x_1)$$
 denklemi **nokta-eğim biçimi**ndedir. Bu denklem $(x_1, y_1)$ noktasına ve $m$ eğimine aittir.
 :::
 
-$x$ ve $y$ harflerinin altındaki küçük 1 sayıları adın parçasıdır. $x_1$ ve $y_1$ harfleri, bilinen bir noktanın koordinatları olan iki sabit sayıdır. Küçük sayısı olmayan $x$ ve $y$ harfleri ise herhangi bir noktanın koordinatlarının yerine geçer. Biçimden bazı örnekler:
+$x$ ve $y$ harflerinin altındaki küçük 1 sayıları adın parçasıdır. $x_1$ ve $y_1$ harfleri, bilinen bir noktanın koordinatları olan iki sabit sayıdır. Küçük sayısı olmayan $x$ ve $y$ harfleri ise herhangi bir noktanın koordinatlarının yerine geçer. Bu biçimde yazılmış bazı denklemler:
 
 1. $y - 5 = 2(x - 3)$ denklemi $(3, 5)$ noktasına ve 2 eğimine aittir.
 2. $y - 1 = -4(x - 6)$ denklemi $(6, 1)$ noktasına ve $-4$ eğimine aittir.
@@ -42,7 +42,7 @@ $x$ ve $y$ harflerinin altındaki küçük 1 sayıları adın parçasıdır. $x_
 ::: theorem thm:tpt-point-slope (Bir noktadan geçen ve eğimi verilen doğru)
 $L$, $P = (x_1, y_1)$ noktasından geçen ve eğimi $m$ olan doğru olsun. O zaman $L$, şu denklemin grafiğidir:
 $$y - y_1 = m(x - x_1).$$
-Eğim-kesişim biçiminde bu, $y = mx + (y_1 - m x_1)$ doğrusudur. Yani $L$'nin $y$-kesişimi $y_1 - m x_1$'dir.
+$y = mx + b$ biçiminde bu, $y = mx + (y_1 - m x_1)$ doğrusudur. Yani $L$'nin $y$-keseni $y_1 - m x_1$'dir.
 :::
 
 ::: proof
@@ -52,9 +52,9 @@ Durum 1: $x \neq x_1$. Bölüm 2'deki teste göre $C$, ancak ve ancak $P$'den $C
 $$\frac{y - y_1}{x - x_1} = m.$$
 $x - x_1$ sayısı 0 değildir. Bu yüzden iki tarafı onunla çarpabiliriz ve tekrar bölebiliriz. Yani bu koşul $y - y_1 = m(x - x_1)$ ile aynı şeyi söyler.
 
-Durum 2: $x = x_1$. O zaman denklemin sağ tarafı $m \times 0 = 0$ olur, yani denklem $y = y_1$, yani $C = P$ der. $P$ ise $L$'nin birinci koordinatı $x_1$ olan tek noktasıdır. Gerçekten de $L$'nin bu birinci koordinata sahip ikinci bir noktası olsaydı, $L$ alt alta duran iki noktadan geçerdi ve $L$ düşey olurdu. Ama $L$'nin eğimi var, yani düşey değildir. Bu durumda da $C$, ancak ve ancak denklemi sağlıyorsa $L$ üzerindedir.
+Durum 2: $x = x_1$. O zaman denklemin sağ tarafı $m \times 0 = 0$ olur, yani denklem $y = y_1$ olur, bu da $C = P$ demektir. $P$ ise $L$'nin birinci koordinatı $x_1$ olan tek noktasıdır. Gerçekten de $L$'nin bu birinci koordinata sahip ikinci bir noktası olsaydı, $L$ alt alta duran iki noktadan geçerdi ve $L$ düşey olurdu. Ama $L$'nin eğimi var, yani düşey değildir. Bu durumda da $C$, ancak ve ancak denklemi sağlıyorsa $L$ üzerindedir.
 
-Son olarak denklemi açarız: $y - y_1 = mx - m x_1$, yani $y = mx + (y_1 - m x_1)$. Bu eğim-kesişim biçimidir ve $y$-kesişimi $y_1 - m x_1$'dir.
+Son olarak denklemi açarız: $y - y_1 = mx - m x_1$, yani $y = mx + (y_1 - m x_1)$. Bu, $y = mx + b$ biçimidir ve $y$-keseni $y_1 - m x_1$'dir.
 :::
 
 Son satır, $b$'yi bulmak için ikinci bir yol verir. Bilinen noktayı $y = mx + b$ içine koyun ve $b$ için çözün: $y_1 = m x_1 + b$, yani $b = y_1 - m x_1$. İki yol da aynı sayıyı verir, çünkü ikisi de aynı denklemden gelir.
@@ -62,7 +62,7 @@ Son satır, $b$'yi bulmak için ikinci bir yol verir. Bilinen noktayı $y = mx +
 ## Nokta-eğim biçimini kullanmak
 
 ::: example ex:tpt-use (Bir noktadan ve bir eğimden denkleme)
-$(-3, 4)$ noktasından geçen ve eğimi $-2$ olan doğrunun denklemini nokta-eğim biçiminde ve eğim-kesişim biçiminde yazın.
+$(-3, 4)$ noktasından geçen ve eğimi $-2$ olan doğrunun denklemini nokta-eğim biçiminde ve $y = mx + b$ biçiminde yazın.
 
 Adım 1. Sayıları okuyun: $x_1 = -3$, $y_1 = 4$ ve $m = -2$.
 
@@ -85,9 +85,9 @@ Yani rampa orada $\tfrac{1}{2}$ m yüksekliktedir. Rampa, $-\tfrac{1}{12}(x - 2)
 
 @fig:tpt-point-slope içindeki doğru $(2, 1)$ noktasından ve $(6, 7)$ noktasından da geçer. Bu yüzden nokta-eğim biçiminde iki denklemi vardır:
 $$y - 1 = \tfrac{3}{2}(x - 2) \quad \text{ve} \quad y - 7 = \tfrac{3}{2}(x - 6).$$
-Farklı görünürler. Ama ikisini de açın. Birincisi $y = \tfrac{3}{2}x - 3 + 1 = \tfrac{3}{2}x - 2$ verir. İkincisi $y = \tfrac{3}{2}x - 9 + 7 = \tfrac{3}{2}x - 2$ verir. Eğim-kesişim biçiminde aynı denklemdirler, yani aynı doğruyu anlatırlar. Bu her zaman olur. Bölüm 3'teki teoreme göre düşey olmayan bir doğrunun eğim-kesişim biçiminde yalnızca bir denklemi vardır. Yani bir doğrunun nokta-eğim biçimindeki bütün denklemleri, her noktası için bir tane, açıldığında aynı $y = mx + b$ denklemi olur.
+Farklı görünürler. Ama ikisini de açın. Birincisi $y = \tfrac{3}{2}x - 3 + 1 = \tfrac{3}{2}x - 2$ verir. İkincisi $y = \tfrac{3}{2}x - 9 + 7 = \tfrac{3}{2}x - 2$ verir. $y = mx + b$ biçiminde aynı denklemdirler, yani aynı doğruyu anlatırlar. Bu her zaman olur. Bölüm 3'teki teoreme göre düşey olmayan bir doğrunun $y = mx + b$ biçiminde yalnızca bir denklemi vardır. Yani bir doğrunun nokta-eğim biçimindeki bütün denklemleri, her noktası için bir tane, açıldığında aynı $y = mx + b$ denklemi olur.
 
-Demek ki bir doğrunun nokta-eğim biçiminde çok denklemi vardır, ama eğim-kesişim biçiminde yalnızca bir tane. Nokta-eğim biçimi çabuk yazılır. Eğim-kesişim biçimi ise doğruları karşılaştırmak ve cevap vermek için kullanılandır.
+Demek ki bir doğrunun nokta-eğim biçiminde çok denklemi vardır, ama $y = mx + b$ biçiminde yalnızca bir tane. Nokta-eğim biçimi çabuk yazılır. $y = mx + b$ biçimi ise doğruları karşılaştırmak ve cevap vermek için kullanılandır.
 
 ::: example ex:tpt-not-form (Örnek olmayan bir durum)
 $2(y - 1) = x - 4$ denklemi nokta-eğim biçiminde değildir, çünkü $y - 1$'in önünde 2 çarpanı vardır. Yine de bir doğruyu anlatır. İki tarafı 2'ye bölün: $y - 1 = \tfrac{1}{2}(x - 4)$. Şimdi nokta-eğim biçimindedir; noktası $(4, 1)$, eğimi $\tfrac{1}{2}$'dir.
@@ -97,7 +97,7 @@ $y - 3 = 2(x^{2} - 1)$ denklemi de nokta-eğim biçiminde değildir ve bu biçim
 
 ## Düşey doğrular
 
-Nokta-eğim biçimi bir eğim ister. Düşey bir doğrunun eğimi yoktur, bu yüzden nokta-eğim biçiminde denklemi de yoktur. Denklemi, Bölüm 3'teki gibi, $x = x_1$'dir. Burada $x_1$, doğrunun herhangi bir noktasının birinci koordinatıdır. Örneğin $(5, -2)$ noktasından geçen düşey doğru $x = 5$'tir.
+Nokta-eğim biçimi bir eğim ister. Düşey bir doğrunun eğimi tanımsızdır, bu yüzden nokta-eğim biçiminde bir denklemi yoktur. Denklemi, Bölüm 3'teki gibi, $x = x_1$'dir. Burada $x_1$, doğrunun herhangi bir noktasının birinci koordinatıdır. Örneğin $(5, -2)$ noktasından geçen düşey doğru $x = 5$'tir.
 
 ::: pitfall pit:tpt-sign (Noktanın işareti)
 Minh, $y - 4 = 2(x + 3)$ denkleminin noktasını $(3, 4)$ diye okuyor. Ama biçimde eksi işaretleri var: $y - y_1$ ve $x - x_1$. $x + 3 = x - (-3)$ olduğundan nokta $(-3, 4)$'tür. Kontrol edin: $x = -3$ için sağ taraf $2 \times 0 = 0$, yani $y = 4$ olur. $x = 3$ için sağ taraf 12 ve $y = 16$ olur, 4 değil. Noktayla yapılan hızlı bir kontrol bu hatayı yakalar.
@@ -105,7 +105,7 @@ Minh, $y - 4 = 2(x + 3)$ denkleminin noktasını $(3, 4)$ diye okuyor. Ama biçi
 
 ::: check chk:tpt-point-slope
 1. $y - 6 = 3(x - 2)$, $y + 1 = -\tfrac{1}{2}(x - 4)$ ve $y = 5(x + 2)$ denklemlerinin noktasını ve eğimini verin.
-2. $(1, -5)$ noktasından geçen ve eğimi 4 olan doğrunun denklemini nokta-eğim biçiminde ve eğim-kesişim biçiminde yazın.
+2. $(1, -5)$ noktasından geçen ve eğimi 4 olan doğrunun denklemini nokta-eğim biçiminde ve $y = mx + b$ biçiminde yazın.
 3. $y - 2 = -3(x - 1)$ ve $y + 4 = -3(x - 3)$ denklemlerinin aynı doğruyu anlattığını gösterin.
-4. $(-2, 7)$ ve $(-2, 1)$ noktalarından geçen doğruyu nokta-eğim biçiminde yazabilir misiniz? Denklemini yazın.
+4. $(-2, 7)$ ve $(-2, 1)$ noktalarından geçen doğrunun denklemini nokta-eğim biçiminde yazabilir misiniz? Bu doğrunun denklemini yazın.
 :::

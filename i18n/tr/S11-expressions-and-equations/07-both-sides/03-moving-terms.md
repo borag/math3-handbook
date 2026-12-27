@@ -40,7 +40,7 @@ Birinci dereceden bir denklemi çözmek için:
 
 1. $x$ içeren bütün terimleri bir tarafa taşıyın ve taşıdığınız her terimin işaretini değiştirin.
 2. Bütün sayıları diğer tarafa taşıyın ve onların da işaretlerini değiştirin.
-3. Her taraftaki [[like-terms|benzer terimler]]i birleştirin.
+3. Her taraftaki [[like-terms|benzer terimleri]] birleştirin.
 4. İki tarafı da $x$'in katsayısına bölün.
 5. Cevabı ilk denklemde kontrol edin.
 :::
@@ -88,7 +88,7 @@ Adım 5. Kontrol: $6 \cdot \frac{1}{2} + 5 = 8$ ve $2 \cdot \frac{1}{2} + 7 = 8$
 Kural, $+$ ya da $-$ ile bağlanan parçalar olan terimleri taşır. Bir çarpanı taşımaz. Şu örnek farkı gösterir.
 
 ::: pitfall pit:bot-coefficient (Çarpan, terim gibi taşınmaz)
-$3x = 12$ denkleminde 3, $3x$ teriminin bir çarpanıdır. Terim değildir. Bu yüzden $3x = 12$ denkleminden $x = 12 - 3$ elde edilmez. “3 ile çarpma” için [[inverse-operation|ters işlem]]i kullanın: iki tarafı da 3'e bölün. Böylece $x = 4$ elde edilir.
+$3x = 12$ denkleminde 3, $3x$ teriminin bir çarpanıdır. Terim değildir. Bu yüzden $3x = 12$ denkleminden $x = 12 - 3$ elde edilmez. “3 ile çarpma” için [[inverse-operation|ters işlemi]] kullanın: iki tarafı da 3'e bölün. Böylece $x = 4$ elde edilir.
 :::
 
 Bu bölümde en sık yapılan hata, bir terimin taşınırken işaretinin aynı kalmasıdır.

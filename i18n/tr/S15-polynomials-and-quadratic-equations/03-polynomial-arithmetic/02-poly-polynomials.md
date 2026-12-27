@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Açılıştaki kutuya dönelim. Kutunun hacmi $V = x(30 - 2x)(20 - 2x)$ cm³'tür ve Kısım 4'te bu çarpımın $4x^3 - 100x^2 + 600x$ olduğunu ispatlayacağız. İkinci biçim üç [[monomial|tek terimli]]nin toplamıdır. Her $x$ kesimi için hacmi iki biçimden biriyle hesaplayabiliriz. Tablo, 0'dan 10'a kadar doğal sayı olan $x$ değerleri için hacimleri verir.
+Açılıştaki kutuya dönelim. Kutunun hacmi $V = x(30 - 2x)(20 - 2x)$ cm³'tür ve Kısım 4'te bu çarpımın $4x^3 - 100x^2 + 600x$ olduğunu ispatlayacağız. İkinci biçim üç [[monomial|tek terimlinin]] toplamıdır. Her $x$ kesimi için hacmi iki biçimden biriyle hesaplayabiliriz. Tablo, 0'dan 10'a kadar doğal sayı olan $x$ değerleri için hacimleri verir.
 
 | $x$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

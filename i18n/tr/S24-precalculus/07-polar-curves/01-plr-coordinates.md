@@ -61,7 +61,7 @@ $$ d^2 = (r_1\cos\theta_1 - r_2\cos\theta_2)^2 + (r_1\sin\theta_1 - r_2\sin\thet
 Parantezleri açın. Kareler $r_1^2(\cos^2\theta_1 + \sin^2\theta_1) = r_1^2$ verir, $r_2^2$ de aynı biçimde bulunur. Diğer terimler $-2r_1r_2(\cos\theta_1\cos\theta_2 + \sin\theta_1\sin\theta_2)$ verir ve parantez içi, toplam formülü uyarınca $\cos(\theta_1 - \theta_2)$'dir.
 :::
 
-$O$, $P_1$ ve $P_2$ bir üçgen oluşturduğunda bu, o üçgen için [[law-of-cosines|kosinüs teoremi]]dir.
+$O$, $P_1$ ve $P_2$ bir üçgen oluşturduğunda bu, o üçgen için [[law-of-cosines|kosinüs teoremidir]].
 
 ::: example ex:plr-radar (Radarda iki gemi)
 Bir radar, bir gemiyi $r = 5$ km, $\theta = \frac{\pi}{9}$ (yani $20^\circ$) konumunda, bir diğerini $r = 3$ km, $\theta = \frac{4\pi}{9}$ konumunda gösteriyor. İki yön arasındaki açı $\frac{3\pi}{9} = \frac{\pi}{3}$'tür, bu yüzden

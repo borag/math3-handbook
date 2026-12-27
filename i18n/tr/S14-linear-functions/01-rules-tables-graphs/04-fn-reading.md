@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir grafik, hesap yapmadan soruları cevaplar. @fig:fn-read içindeki bisiklet kiralama grafiğinde saat ekseninde 5'ten başlayın, doğruya kadar yukarı çıkın, sonra ücret eksenine doğru yatay gidin. Ücreti 26 olarak okursunuz. Bölümün başındaki Mai'nin sorusunun, yani 7 saatlik ücretin cevabı da aynı türdendir. Leo'nun sorusu ters yöndedir. Ücret ekseninde 30'dan başlayın, doğruya kadar yatay gidin, sonra saat eksenine inin. 6 saat okursunuz.
+Bir grafik, hesap yapmadan soruları cevaplar. @fig:fn-read içindeki bisiklet kiralama grafiğinde saat ekseninde 5'ten başlayın, doğruya kadar yukarı çıkın, sonra ücret eksenine doğru yatay gidin. Ücreti 26 lira olarak okursunuz. Bölümün başındaki Mai'nin sorusunun, yani 7 saatlik ücretin cevabı da aynı türdendir. Leo'nun sorusu ters yöndedir. Ücret ekseninde 30'dan başlayın, doğruya kadar yatay gidin, sonra saat eksenine inin. 6 saat okursunuz.
 
 ::: figure fig:fn-read {fig=s14-fn-read width=0.7}
 $c = 4h + 6$ grafiğini iki yönde okumak. Renkli çizgi: 5 girdisinden doğruya kadar yukarı, oradan 26 çıktısına yatay. Siyah çizgi: 30 çıktısından doğruya kadar yatay, oradan 6 girdisine aşağı.
@@ -16,7 +16,7 @@ $c = 4h + 6$ grafiğini iki yönde okumak. Renkli çizgi: 5 girdisinden doğruya
 
 İlk okuma bir girdiden onun çıktısına gider. $4 \times 5 + 6 = 26$ hesabıyla aynıdır. İkinci okuma bir çıktıdan bir girdiye geri döner. $4h + 6 = 30$ [[equation|denkleminin]] çözümüyle aynıdır. S11'de bunu $4h = 24$ ve $h = 6$ diye çözmüştünüz. Bir grafik denklemi gözle çözer.
 
-Bir grafikten yapılan okuma çoğu zaman kesin değildir. Kareli kâğıtta yaklaşık yarım kareye kadar okuyabilirsiniz. Bu yüzden grafiği hızlı bir cevap ya da bir tahmin için, formülü ise kesin cevap için kullanırız. İkisi uyuşmuyorsa grafikte ya da hesapta bir hata vardır.
+Bir grafikten okunan değer çoğu zaman yaklaşık bir değerdir. Kareli kâğıtta yaklaşık yarım kareye kadar okuyabilirsiniz. Bu yüzden grafiği hızlı bir cevap ya da bir tahmin için, formülü ise tam cevap için kullanırız. İkisi uyuşmuyorsa grafikte ya da hesapta bir hata vardır.
 
 ::: example ex:fn-read (Su deposundan okumalar)
 @fig:fn-dots-or-line içindeki depoda $t$ dakika sonra $y = 4t + 10$ litre su vardır ve depo 34 litrede dolar.
@@ -46,7 +46,7 @@ $y = mx + b$ doğrusal bir fonksiyon olsun ve $x_1 < x_2$, çıktıları $y_1$ v
 $h = x_2 - x_1$ olsun. $x_1 < x_2$ olduğu için $h$ pozitiftir. @prop:fn-equal-steps gereğince $y_2 - y_1 = m \times h$ olur. $m > 0$ ise $m \times h$ iki pozitif sayının çarpımıdır, dolayısıyla pozitiftir ve $y_2 > y_1$ olur. $m < 0$ ise $m \times h$ negatif bir sayı ile pozitif bir sayının çarpımıdır, dolayısıyla negatiftir ve $y_2 < y_1$ olur. $m = 0$ ise $m \times h = 0$ olur ve $y_2 = y_1$ olur.
 :::
 
-$m = 0$ olan $y = b$ grafiği, $b$ yüksekliğindeki yatay bir doğrudur. Her girdinin çıktısı aynıdır. Her yaş için 9 olan sinema bileti bunun bir örneğidir.
+$m = 0$ olan $y = b$ grafiği, $b$ yüksekliğindeki yatay bir doğrudur. Her girdinin çıktısı aynıdır. Her yaş için 9 lira olan sinema bileti bunun bir örneğidir.
 
 ::: example ex:fn-up-down (Yukarı, aşağı ya da yatay)
 1. $y = 7x - 100$ yukarı gider, çünkü $m = 7 > 0$. Küçük girdiler için çıktıları negatiftir ama yine de büyürler.
@@ -78,12 +78,12 @@ Adım 4. Üçüncü bir noktayla kontrol edin. $x = 2$ için $3 \times 2 - 2 = 4
 Bölüm 2, $m$'yi yalnızca bir adım arayla duran iki noktadan değil, doğrunun herhangi iki noktasından bulmanın bir yolunu verir. Bölüm 3, grafiğin $m$ ve $b$ sayılarını ayrıntılı biçimde inceler.
 
 ::: pitfall pit:fn-wrong-axis (Yanlış eksenden başlamak)
-Mai, @fig:fn-read içindeki grafikte 4 saatin ücretini bulmak istiyor. Ücret ekseninde 4'ü bulup yatay gidiyor. Yolu doğruya rastlamıyor, çünkü doğru 6 ücretinden başlıyor. Mai şaşırıyor. Yanlış eksenden başlamış. Girdi her zaman yatay eksene yazılır. Bir çıktıyı bulmak için yatay eksenden başlayıp yukarı çıkın. Bir girdiyi bulmak için düşey eksenden başlayıp yatay gidin. Başlamadan önce her eksenin adını söyleyin: “saat yatayda, ücret düşeyde”.
+Mai, @fig:fn-read içindeki grafikte 4 saatin ücretini bulmak istiyor. Ücret ekseninde 4'ü bulup yatay gidiyor. Yolu doğruya rastlamıyor, çünkü doğru 6 liralık ücretten başlıyor. Mai şaşırıyor. Yanlış eksenden başlamış. Girdi her zaman yatay eksene yazılır. Bir çıktıyı bulmak için yatay eksenden başlayıp yukarı çıkın. Bir girdiyi bulmak için düşey eksenden başlayıp yatay gidin. Başlamadan önce her eksenin adını söyleyin: “saat yatayda, ücret düşeyde”.
 :::
 
 ::: check chk:fn-reading
 1. @fig:fn-read içindeki grafikte 2 saatin ücretini okuyun. $c = 4h + 6$ formülüyle kontrol edin.
-2. Formülü kullanarak 38 ücreti için saat sayısını bulun.
+2. Formülü kullanarak 38 liralık ücret için saat sayısını bulun.
 3. $y = -\tfrac{1}{2}x + 4$ grafiği soldan sağa yukarı mı gider, aşağı mı? Nedenini söyleyin.
 4. Bir doğru $(0, 5)$ ve $(1, 3)$ noktalarından geçiyor. Formülünü bulun.
 :::

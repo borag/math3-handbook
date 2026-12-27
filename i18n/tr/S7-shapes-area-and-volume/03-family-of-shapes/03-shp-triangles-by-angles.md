@@ -32,7 +32,7 @@ Yukarıdaki tanımlar “bir dik açı” ve “bir geniş açı” diyor. Bir �
 (a) A'da ve B'de dik açılar varsa iki kenar yan yana yukarı çıkar ve hiç kesişmez. (b) A'da ve B'de geniş açılar varsa kenarlar birbirinden uzaklaşır.
 :::
 
-İki kenar da AB'ye diktir, bu yüzden [[parallel|paralel]]dir ve hiç kesişmez. Üçüncü köşe yoktur, dolayısıyla üçgen de yoktur. (b) resminde kenarlar birbirinden uzaklaşır ve daha da az kesişir.
+İki kenar da AB'ye diktir, bu yüzden [[parallel|paraleldir]] ve hiç kesişmez. Üçüncü köşe yoktur, dolayısıyla üçgen de yoktur. (b) resminde kenarlar birbirinden uzaklaşır ve daha da az kesişir.
 
 ::: proposition prop:shp-one-large (En çok bir büyük açı)
 Bir üçgenin dik ya da geniş olan en çok bir açısı vardır. Öbür iki açısı dardır.

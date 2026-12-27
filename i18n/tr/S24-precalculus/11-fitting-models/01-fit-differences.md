@@ -16,7 +16,7 @@ Bir tablo, bir değişkenin $x_1, x_2, \dots, x_n$ değerlerini ve ölçülen $y
 Bir tablo eşit adımlı olsun. Tablonun *birinci farkları* $y_{i+1} - y_i$ sayılarıdır, *ikinci farkları* ise birinci farkların farklarıdır. Aynı biçimde $k$. farklar, $(k-1)$. farkların farklarıdır.
 :::
 
-Bunlar, $y$ sütununa uygulanmış S20'deki [[difference-sequence|farklar]] ve [[second-differences|ikinci farklar]]dır. $n$ satırlı bir tablonun $n - 1$ birinci farkı ve $n - 2$ ikinci farkı vardır.
+Bunlar, $y$ sütununa uygulanmış S20'deki [[difference-sequence|farklar]] ve [[second-differences|ikinci farklardır]]. $n$ satırlı bir tablonun $n - 1$ birinci farkı ve $n - 2$ ikinci farkı vardır.
 
 ## Sabit birinci farklar
 

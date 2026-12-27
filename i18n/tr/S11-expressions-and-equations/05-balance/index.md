@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-[[expression|İfadeler]]i ve değerlerini bilmeniz gerekir: bir sayıyı bir harfin [[substitution|yerine koymak]] ve [[value-of-expression|ifadenin değeri]]ni hesaplamak. Bölüm 3'ten [[like-terms|benzer terimler]] konusuna ihtiyacınız var, böylece $x + x$ ifadesini $2x$ olarak yazabilirsiniz. Bölüm 4'ten de [[equivalent-expressions|denk ifadeler]] düşüncesine ihtiyacınız var: her sayı için aynı değere sahip iki ifade.
+[[expression|İfadeleri]] ve değerlerini bilmeniz gerekir: bir sayıyı bir harfin [[substitution|yerine koymak]] ve [[value-of-expression|ifadenin değerini]] hesaplamak. Bölüm 3'ten [[like-terms|benzer terimler]] konusuna ihtiyacınız var, böylece $x + x$ ifadesini $2x$ olarak yazabilirsiniz. Bölüm 4'ten de [[equivalent-expressions|denk ifadeler]] düşüncesine ihtiyacınız var: her sayı için aynı değere sahip iki ifade.

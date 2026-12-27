@@ -11,7 +11,7 @@ Bu kitap S15'teki cebiri (polinomlar ve ikinci dereceden denklemler) ve S14'teki
 ## Sorular
 
 1. Bir kural bir sayıyı alır, iki katına çıkarır ve 3 ekler. Kural 5 için ve $-2$ için ne verir? Kural hangi sayıyı 0'a dönüştürür?
-2. $2x + 3y = 6$ doğrusunun eğimini ve $y$-kesişimini bulun.
+2. $2x + 3y = 6$ doğrusunun eğimini ve $y$-kesenini bulun.
 3. $(-1, 4)$ ve $(2, -2)$ noktalarından geçen doğrunun denklemini bulun.
 4. $2(x - 3) \ge 5x + 3$ eşitsizliğini çözün ve çözümleri bir sayı doğrusunda gösterin.
 5. $\lvert -7 \rvert$ ve $\lvert 3 - 8 \rvert$ değerlerini hesaplayın. Sayı doğrusunda 1'e uzaklığı 4 olan sayılar hangileridir?
@@ -29,7 +29,7 @@ Bu kitap S15'teki cebiri (polinomlar ve ikinci dereceden denklemler) ve S14'teki
 ## Cevaplar
 
 1. $2 \cdot 5 + 3 = 13$ ve $2 \cdot (-2) + 3 = -1$. $2x + 3 = 0$ denkleminden $x = -\frac{3}{2}$ bulunur. S14, Bölüm 1'e bakın.
-2. $y$'yi yalnız bırakın: $3y = -2x + 6$, yani $y = -\frac{2}{3}x + 2$. Eğim $-\frac{2}{3}$, $y$-kesişimi 2'dir. S14, Bölüm 3'e bakın.
+2. $y$'yi yalnız bırakın: $3y = -2x + 6$, yani $y = -\frac{2}{3}x + 2$. Eğim $-\frac{2}{3}$, $y$-keseni 2'dir. S14, Bölüm 3'e bakın.
 3. Eğim $\frac{-2 - 4}{2 - (-1)} = -2$ olduğundan $y = -2x + b$ olur. $(-1, 4)$ noktası $4 = 2 + b$ verir, yani $b = 2$ ve $y = -2x + 2$. S14, Bölüm 4'e bakın.
 4. $2x - 6 \ge 5x + 3$ eşitsizliğinden $-9 \ge 3x$ bulunur, yani $x \le -3$. Sayı doğrusunda bu, $-3$ noktası ve onun solundaki her şeydir. S11, Bölüm 10'a bakın.
 5. $\lvert -7 \rvert = 7$ ve $\lvert 3 - 8 \rvert = \lvert -5 \rvert = 5$. 1'e uzaklığı 4 olan sayılar $-3$ ve 5'tir. S10, Bölüm 2'ye bakın.

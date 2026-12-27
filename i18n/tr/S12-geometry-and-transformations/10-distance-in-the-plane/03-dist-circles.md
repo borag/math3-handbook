@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-[[circle|Çember]], sabit bir noktaya aynı uzaklıktaki bütün noktaların kümesidir. Sabit nokta [[centre-of-circle|merkez]], bu uzaklık da [[radius|yarıçap]]tır. Uzaklık formülüyle bu cümle $x$ ve $y$ cinsinden bir denkleme dönüşür.
+[[circle|Çember]], sabit bir noktaya aynı uzaklıktaki bütün noktaların kümesidir. Sabit nokta [[centre-of-circle|merkez]], bu uzaklık da [[radius|yarıçaptır]]. Uzaklık formülüyle bu cümle $x$ ve $y$ cinsinden bir denkleme dönüşür.
 
 ## Uzaklıktan denkleme
 

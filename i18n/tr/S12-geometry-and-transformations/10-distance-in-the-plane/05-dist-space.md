@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Bir kutunun köşegeni
 
-Bir [[cuboid|kutu]]nun, yani bir dikdörtgenler prizmasının 8 köşesi vardır. Aynı yüzde olmayan iki köşe, karşılıklı köşelerdir. Bir dikdörtgenler prizmasının **cisim köşegeni**, iki karşılıklı köşeyi birleştiren doğru parçasıdır. Kutunun içinden geçer. Bir kutunun dört cisim köşegeni vardır. Bölüm 9'daki @exr:pyth-box alıştırmasında bunlardan birinin uzunluğunu, tek bir kutu için zaten bulmuştunuz. Şimdi bunu her kutu için yapıyoruz. @fig:dist-box, ayrıtları $a$, $b$ ve $c$ olan bir kutuyu gösteriyor.
+Bir [[cuboid|kutunun]], yani bir dikdörtgenler prizmasının 8 köşesi vardır. Aynı yüzde olmayan iki köşe, karşılıklı köşelerdir. Bir dikdörtgenler prizmasının **cisim köşegeni**, iki karşılıklı köşeyi birleştiren doğru parçasıdır. Kutunun içinden geçer. Bir kutunun dört cisim köşegeni vardır. Bölüm 9'daki @exr:pyth-box alıştırmasında bunlardan birinin uzunluğunu, tek bir kutu için zaten bulmuştunuz. Şimdi bunu her kutu için yapıyoruz. @fig:dist-box, ayrıtları $a$, $b$ ve $c$ olan bir kutuyu gösteriyor.
 
 ::: figure fig:dist-box {fig=s12-dist-box width=0.5}
 Ayrıtları $a$, $b$ ve $c$ olan bir kutu. Tabanın $AE$ köşegeni ile düşey $EG$ ayrıtı $E$ noktasında bir dik açı oluşturur. $AG$ cisim köşegeni, $AEG$ üçgeninin hipotenüsüdür.

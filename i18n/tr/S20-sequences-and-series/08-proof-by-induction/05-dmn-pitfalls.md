@@ -45,14 +45,14 @@ $Q(n)$, “$P(m), P(m + 1), \dots, P(n)$ ifadelerinin hepsi doğrudur” ifadesi
 Bu biçime güçlü tümevarım denir. İspatladığı şey bakımından daha güçlü değildir ama hipotezi kullanılacak daha fazla şey verir.
 
 ::: proposition prop:dmn-primes (Her sayı asalların çarpımıdır)
-$n \ge 2$ olan her doğal sayı bir [[prime-number|asal sayı]]dır ya da asalların çarpımıdır.
+$n \ge 2$ olan her doğal sayı bir [[prime-number|asal sayıdır]] ya da asalların çarpımıdır.
 :::
 
 ::: proof
 @thm:dmn-strong teoremini $m = 2$ ile kullanırız. Başlangıç adımı: 2 asaldır. Adım: 2'den $n$'ye kadar her sayının asal ya da asalların çarpımı olduğunu varsayın ve $n + 1$'e bakın. $n + 1$ asalsa işimiz biter. Değilse $n + 1 = ab$ olur ve $a$ ile $b$, 2 ile $n$ arasında doğal sayılardır. Hipoteze göre $a$ ve $b$ asal ya da asalların çarpımıdır, bu yüzden $ab$ de asalların çarpımıdır.
 :::
 
-@fig:dmn-primes ispatı bir ağaç olarak gösteriyor. Asal olmayan her sayı iki küçük çarpana ayrılır ve yapraklar asallardır. Bu, [[factorization-into-primes|asal çarpanlara ayrılış]]ın var olduğunu ispatlar. Bu ayrılışın tek olması daha zor bir teoremdir ve F1 İspatlar cildinde ispatlanır.
+@fig:dmn-primes ispatı bir ağaç olarak gösteriyor. Asal olmayan her sayı iki küçük çarpana ayrılır ve yapraklar asallardır. Bu, [[factorization-into-primes|asal çarpanlara ayrılışın]] var olduğunu ispatlar. Bu ayrılışın tek olması daha zor bir teoremdir ve F1 İspatlar cildinde ispatlanır.
 
 ::: figure fig:dmn-primes {fig=s20-dmn-primes width=0.55}
 $360$ için bir çarpan ağacı. Sayı $8 \cdot 45$ olarak ayrılır, sonra $8 = 2 \cdot 4$, $4 = 2 \cdot 2$ ve $45 = 5 \cdot 9$, $9 = 3 \cdot 3$ olur. Yapraklar $360 = 2 \cdot 2 \cdot 2 \cdot 3 \cdot 3 \cdot 5$ eşitliğini verir.

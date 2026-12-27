@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir çalışmanın her birimi çoğu zaman iki sayı verir: bir kişinin boyu ve kilosu ya da bir hastanın iki ilaçtan her biriyle uyku süresi. Veriler $(x_1, y_1), \ldots, (x_n, y_n)$ çiftleridir ve model, tek bir ortak dağılımdan alınmış $(X_i, Y_i)$ rastgele çiftlerinden oluşan bir b.a.d. örneklemdir. Bir çiftin iki sayısı birbirine bağlı olabilir; farklı çiftler bağımsızdır. İlk resim serpilme grafiğidir: her çift için bir nokta.
+Bir çalışmanın her birimi çoğu zaman iki sayı verir: bir kişinin boyu ve kilosu ya da bir hastanın iki ilaçtan her biriyle uyku süresi. Veriler $(x_1, y_1), \ldots, (x_n, y_n)$ çiftleridir ve model, tek bir ortak dağılımdan alınmış $(X_i, Y_i)$ rastgele çiftlerinden oluşan bir b.a.d. örneklemdir. Bir çiftin iki sayısı birbirine bağlı olabilir; farklı çiftler bağımsızdır. İlk resim saçılım grafiğidir: her çift için bir nokta.
 
 ## Örneklem kovaryansı ve korelasyonu
 
@@ -38,10 +38,10 @@ köşegeninde $j$-inci sütunun örneklem varyansı $s_{jj}$, köşegen dışın
 
 ## Korelasyon her şeyi söylemez
 
-Korelasyon tek bir sayıdır ve farklı biçimli bulutlar aynı sayıyı verebilir. Frank Anscombe, ortalamaları, varyansları ve korelasyonu (0.816) aynı olan, 11'er çiftlik dört küme oluşturdu [@anscombe1973]. Özetler bu kümeleri birbirinden ayıramaz, serpilme grafikleri ayırır.
+Korelasyon tek bir sayıdır ve farklı biçimli bulutlar aynı sayıyı verebilir. Frank Anscombe, ortalamaları, varyansları ve korelasyonu (0.816) aynı olan, 11'er çiftlik dört küme oluşturdu [@anscombe1973]. Özetler bu kümeleri birbirinden ayıramaz, saçılım grafikleri ayırır.
 
 ::: pitfall pit:desc-zero-correlation (Sıfır korelasyon, güçlü bağımlılık)
-$x$, $-2, -1, 0, 1, 2$ değerlerini alsın ve $y = x^2$ olsun. O zaman $\bar{x} = 0$ ve $\sum x_i y_i = \sum x_i^3 = 0$, dolayısıyla $r = 0$ olur. Ama $y$, $x$'in bir fonksiyonudur. Korelasyon noktaların bir doğruya ne kadar yakın olduğunu ölçer ve parabol bir doğru değildir. $r$'ye güvenmeden önce serpilme grafiğine bakın.
+$x$, $-2, -1, 0, 1, 2$ değerlerini alsın ve $y = x^2$ olsun. O zaman $\bar{x} = 0$ ve $\sum x_i y_i = \sum x_i^3 = 0$, dolayısıyla $r = 0$ olur. Ama $y$, $x$'in bir fonksiyonudur. Korelasyon noktaların bir doğruya ne kadar yakın olduğunu ölçer ve parabol bir doğru değildir. $r$'ye güvenmeden önce saçılım grafiğine bakın.
 :::
 
 ::: check chk:desc-bivariate

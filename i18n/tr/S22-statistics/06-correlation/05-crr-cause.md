@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Güçlü bir korelasyon bir hikâyeyi çağırır: “$x$'in artması $y$'yi artırır”. Bölüm 1, bir [[observational-study|gözlemsel çalışma]]daki ilişkinin bir nedeni ispatlamadığını gösterdi (@pit:sty-association). Korelasyon katsayısı böyle bir ilişki için bir sayıdır ve aynı uyarı onun için de geçerlidir. Bu kısımda bir korelasyonun ortaya çıkabileceği yolları sıralıyoruz ve hangi tasarımların bu yolları birbirinden ayırabildiğini söylüyoruz.
+Güçlü bir korelasyon bir hikâyeyi çağırır: “$x$'in artması $y$'yi artırır”. Bölüm 1, bir [[observational-study|gözlemsel çalışmadaki]] ilişkinin bir nedeni ispatlamadığını gösterdi (@pit:sty-association). Korelasyon katsayısı böyle bir ilişki için bir sayıdır ve aynı uyarı onun için de geçerlidir. Bu kısımda bir korelasyonun ortaya çıkabileceği yolları sıralıyoruz ve hangi tasarımların bu yolları birbirinden ayırabildiğini söylüyoruz.
 
 ## Korelasyon elde etmenin dört yolu
 
@@ -37,7 +37,7 @@ Birçok nicelik yıldan yıla büyür: bir kentin nüfusu, dükkânlarındaki fi
 
 ## Neden nasıl bulunur
 
-$x$'in $y$'yi etkilediğini göstermenin en sağlam yolu bir [[randomized-controlled-experiment|rastgele kontrollü deney]]dir (@def:sty-rce). Hangi birimlerin $x$'in hangi değerini alacağına şans karar verir. @prop:sty-balance gereğince şans, bilinen ve bilinmeyen karıştırıcı değişkenleri gruplar arasında dengeler. Böylece gruplar arasında $y$'deki bir fark, şans payı farkıyla, $x$'in etkisidir.
+$x$'in $y$'yi etkilediğini göstermenin en sağlam yolu bir [[randomized-controlled-experiment|rastgele kontrollü deneydir]] (@def:sty-rce). Hangi birimlerin $x$'in hangi değerini alacağına şans karar verir. @prop:sty-balance gereğince şans, bilinen ve bilinmeyen karıştırıcı değişkenleri gruplar arasında dengeler. Böylece gruplar arasında $y$'deki bir fark, şans payı farkıyla, $x$'in etkisidir.
 
 Çoğu zaman deney yapmak mümkün ya da izinli değildir. Öğrencilerin yaşını biz seçemeyiz; kimin sigara içeceğini de seçmemeliyiz. O zaman bir nedene ilişkin kanıt, birçok gözlemsel çalışmanın birlikte verdiği sonuçtan gelir. İlişki güçlüyse ve birçok grupta ve birçok çalışmada görülüyorsa neden daha inandırıcı olur. Nedenin etkiden önce gelmesi, nedenin artınca etkinin de artması ve bir mekanizmanın bunu açıklaması da yardımcı olur.
 

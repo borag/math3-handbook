@@ -12,7 +12,7 @@ Geometrik bir dizinin bilinen eski bir toplamı, Rhind papirüsündeki 79 numara
 79 numaralı problemin bir okunuşu. 7 ev var, her evde 7 kedi var, her kedi 7 fare yer, her fare 7 kavılca başağı yerdi ve her başak 7 ölçek (hekat) tahıl verir. Resim bir evi, bir kediyi ve bir fareyi izler. Her düzeydeki sayı, bir önceki düzeydekinin 7 katıdır.
 :::
 
-Listedeki her sayı kendisinden önceki sayının 7 katıdır. Bu yüzden liste, ilk terimi 7 ve [[common-ratio|ortak oranı]] 7 olan bir [[geometric-sequence|geometrik dizi]]dir. Chace sözcükleri bu okunuşla açıklar, ama yazman evleri, kedileri ve tahılı birlikte toplar. Onun derdi sayılardır. Bu kısımda böyle bir toplam için kısa bir formül buluyoruz.
+Listedeki her sayı kendisinden önceki sayının 7 katıdır. Bu yüzden liste, ilk terimi 7 ve [[common-ratio|ortak oranı]] 7 olan bir [[geometric-sequence|geometrik dizidir]]. Chace sözcükleri bu okunuşla açıklar, ama yazman evleri, kedileri ve tahılı birlikte toplar. Onun derdi sayılardır. Bu kısımda böyle bir toplam için kısa bir formül buluyoruz.
 
 ## Formül
 

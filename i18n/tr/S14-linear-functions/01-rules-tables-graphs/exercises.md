@@ -77,12 +77,12 @@ Grafik soldan sağa doğru yükselir mi, alçalır mı, yoksa yatay mı kalır?
 :::
 
 ::: exercise exr:fn-taxi {level=2}
-Bir taksi başlangıçta 12, her kilometre için 3 alıyor.
+Bir taksi başlangıçta 12 lira, her kilometre için 3 lira alıyor.
 
-1. $d$ km'lik bir yolculuğun $c$ tutarını formül olarak yazın.
+1. $d$ km'lik bir yolculuğun $c$ ücretini formül olarak yazın.
 2. $d = 0$ ile 5 arasında bir tablo yapın.
-3. 15 km'lik bir yolculuğun tutarını bulun.
-4. Leo 60 ödüyor. Yolculuğu kaç kilometreydi?
+3. 15 km'lik bir yolculuğun ücretini bulun.
+4. Leo 60 lira ödüyor. Yolculuğu kaç kilometreydi?
 :::
 
 ::: exercise exr:fn-uneven {level=2}
@@ -96,7 +96,7 @@ Bir tabloda girdiler 3, 4, 5 ve 6, çıktılar 1, $-1$, $-3$ ve $-5$. Bunun içi
 ::: exercise exr:fn-dots {level=2}
 Grafiğin noktaları bir doğruyla birleştirilmeli mi? Nedenini söyleyin.
 
-1. Tanesi 3 olan $x$ kurşun kalemin fiyatı.
+1. Tanesi 3 lira olan $x$ kurşun kalemin fiyatı.
 2. Saatte 60 km hızla giden bir arabanın $t$ saat sonraki yolu.
 3. Her birinin 4 ayağı olan $x$ sandalyenin ayak sayısı.
 4. Bir mumun, yaktıktan $t$ saat sonraki boyu.
@@ -115,7 +115,7 @@ Leo'nun girdileri 1, 2, 3, 4 ve çıktıları 5, 7, 9, 11 olan bir tablosu var. 
 :::
 
 ::: exercise exr:fn-phone {level=2}
-A telefon tarifesi, kaç saat konuşulursa konuşulsun her ay 15 tutuyor. B telefon tarifesi her ay 5 ve konuşmanın her saati için 1 tutuyor.
+A telefon tarifesi, kaç saat konuşulursa konuşulsun her ay 15 lira tutuyor. B telefon tarifesi her ay 5 lira ve konuşmanın her saati için 1 lira tutuyor.
 
 1. $x$ saatlik konuşma için her tarifenin tutarını formül olarak yazın.
 2. $x = 0$, 5, 10, 15 ve 20 için iki tarifenin tablosunu yapın.
@@ -146,7 +146,7 @@ $y = mx + b$ doğrusal fonksiyonu iki farklı girdi için aynı çıktıyı veri
 
 ## Konuşalım
 
-- Bir kuralın dört görünümünü bir arkadaşınıza öğretin. Hayatınızdan bir kural seçin, örneğin bir otobüs yolculuğunun tutarı ya da bir yürüyüşün süresi. Kuralı sözle, formülle, tabloyla ve grafikle gösterin.
+- Bir kuralın dört görünümünü bir arkadaşınıza öğretin. Hayatınızdan bir kural seçin, örneğin bir otobüs yolculuğunun ücreti ya da bir yürüyüşün süresi. Kuralı sözle, formülle, tabloyla ve grafikle gösterin.
 - İki girdi neden aynı çıktıyı paylaşabilir, ama bir girdinin iki çıktısı olamaz? Bir otomatı düşünün: tek bir düğme iki farklı içecek verebilseydi ne ters giderdi?
 - Günün saati sıcaklığa bağlı bir kural mıdır, yoksa sıcaklık saate bağlı bir kural mı? Hangisinin girdi olduğunu ve nedenini konuşun.
 - Küçük proje: evinizde ya da okulunuzda eşit adımlı üç kural bulun, örneğin bir küvetteki su, fotokopinin tutarı ya da üst üste konmuş tabakların yüksekliği. Birkaç değer ölçün, bir tablo yapın ve grafiği kareli kâğıda çizin.

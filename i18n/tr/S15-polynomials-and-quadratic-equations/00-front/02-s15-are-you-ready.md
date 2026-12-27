@@ -22,7 +22,7 @@ Bu kitap S10 (tam sayılar ve rasyonel sayılar), S11 (ifadeler ve denklemler), 
 10. $\sqrt{40}$ hangi iki doğal sayı arasındadır? $\sqrt{49}$ ve $\sqrt{50}$ sayılarından hangisi bir doğal sayıdır?
 11. Bir dik üçgenin iki kısa kenarı 5 cm ve 12 cm'dir. Üçüncü kenarın uzunluğu nedir?
 12. $0.25$, $\sqrt{9}$, $\sqrt{2}$ ve $\frac{1}{3}$ sayılarından hangileri rasyoneldir?
-13. $y = 3 - 2x$ doğrusunun eğimini ve $y$-kesişimini bulun. $(4, -5)$ noktası bu doğru üzerinde midir?
+13. $y = 3 - 2x$ doğrusunun eğimini ve $y$-kesenini bulun. $(4, -5)$ noktası bu doğru üzerinde midir?
 14. $(1, 2)$ ve $(3, 8)$ noktalarından geçen doğrunun denklemini bulun.
 15. $x + y = 7$ ve $x - y = 1$ denklem sistemini çözün.
 
@@ -40,6 +40,6 @@ Bu kitap S10 (tam sayılar ve rasyonel sayılar), S11 (ifadeler ve denklemler), 
 10. $6^2 = 36$ ve $7^2 = 49$ olduğundan $\sqrt{40}$, 6 ile 7 arasındadır. $\sqrt{49} = 7$ bir doğal sayıdır, $\sqrt{50}$ ise değildir. S12, Bölüm 7'ye bakın.
 11. $5^2 + 12^2 = 25 + 144 = 169 = 13^2$ olduğundan üçüncü kenar 13 cm'dir. S12, Bölüm 9'a bakın.
 12. $0.25 = \frac{1}{4}$, $\sqrt{9} = 3$ ve $\frac{1}{3}$ rasyoneldir. $\sqrt{2}$ rasyonel değildir. S12, Bölüm 8'e bakın.
-13. $y = -2x + 3$ olduğundan eğim $-2$, $y$-kesişimi 3'tür. $x = 4$ için $y = 3 - 8 = -5$ buluruz, yani nokta doğru üzerindedir. S14, Bölüm 2 ve 3'e bakın.
+13. $y = -2x + 3$ olduğundan eğim $-2$, $y$-keseni 3'tür. $x = 4$ için $y = 3 - 8 = -5$ buluruz, yani nokta doğru üzerindedir. S14, Bölüm 2 ve 3'e bakın.
 14. Eğim $\frac{8 - 2}{3 - 1} = 3$ olduğundan $y = 3x + b$ olur. $(1, 2)$ noktası $2 = 3 + b$ verir, yani $b = -1$ ve $y = 3x - 1$. S14, Bölüm 4'e bakın.
 15. İki denklemi toplayın: $2x = 8$, yani $x = 4$, sonra da $y = 3$. S14, Bölüm 7 ve 8'e bakın.

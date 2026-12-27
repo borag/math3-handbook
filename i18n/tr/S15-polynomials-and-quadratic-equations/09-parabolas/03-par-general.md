@@ -17,8 +17,8 @@ $a \ne 0$ olsun ve $D = b^2 - 4ac$ olsun. $y = ax^2 + bx + c$ grafiği, $y = ax^
 
 1. tepe noktası $\left(-\frac{b}{2a}, -\frac{D}{4a}\right)$, simetri ekseni $x = -\frac{b}{2a}$;
 2. $a > 0$ ise yukarı, $a < 0$ ise aşağı açılır;
-3. $y$-kesişimi $(0, c)$;
-4. $D > 0$ ise iki $x$-kesişimi, $D = 0$ ise bir $x$-kesişimi vardır, $D < 0$ ise hiç $x$-kesişimi yoktur. $x$-kesişimleri, $ax^2 + bx + c = 0$ denkleminin $r$ kökleri için $(r, 0)$ noktalarıdır.
+3. $y$-keseni $(0, c)$;
+4. $D > 0$ ise iki $x$-keseni, $D = 0$ ise bir $x$-keseni vardır, $D < 0$ ise hiç $x$-keseni yoktur. $x$-kesenleri, $ax^2 + bx + c = 0$ denkleminin $r$ kökleri için $(r, 0)$ noktalarıdır.
 :::
 
 ::: proof
@@ -36,7 +36,7 @@ Demek ki her ikinci dereceden fonksiyonun grafiği bir paraboldür ve bu parabol
 ::: example ex:par-vertex
 $y = -2x^2 + 4x + 6$ parabolünün tepe noktasını, eksenini ve kesişimlerini bulun.
 
-Burada $a = -2$, $b = 4$, $c = 6$. Tepe noktasının $x$ değeri $-\frac{4}{2 \cdot (-2)} = 1$'dir. Yüksekliği, $x = 1$ için değerdir: $-2 + 4 + 6 = 8$. Yani tepe noktası $(1, 8)$, simetri ekseni $x = 1$'dir ve parabol aşağı açılır. $y$-kesişimi $(0, 6)$'dır. $-2x^2 + 4x + 6 = 0$ denklemi $x^2 - 2x - 3 = 0$ denklemine, yani $(x - 3)(x + 1) = 0$ denklemine denktir. Demek ki $x$-kesişimleri $(-1, 0)$ ve $(3, 0)$'dır.
+Burada $a = -2$, $b = 4$, $c = 6$. Tepe noktasının $x$ değeri $-\frac{4}{2 \cdot (-2)} = 1$'dir. Yüksekliği, $x = 1$ için değerdir: $-2 + 4 + 6 = 8$. Yani tepe noktası $(1, 8)$, simetri ekseni $x = 1$'dir ve parabol aşağı açılır. $y$-keseni $(0, 6)$'dır. $-2x^2 + 4x + 6 = 0$ denklemi $x^2 - 2x - 3 = 0$ denklemine, yani $(x - 3)(x + 1) = 0$ denklemine denktir. Demek ki $x$-kesenleri $(-1, 0)$ ve $(3, 0)$'dır.
 :::
 
 Örnekte tepe noktasının yüksekliğini $-\frac{D}{4a}$ ile değil, $f(1)$ değeri olarak bulduk. İkisi de aynı sayıyı verir: $D = 16 + 48 = 64$ ve $-\frac{64}{-8} = 8$. $x = -\frac{b}{2a}$ için değeri hesaplamak çoğu zaman daha kolaydır.
@@ -47,14 +47,14 @@ Tepe noktasının $x$ değeri eksi işaretli $-\frac{b}{2a}$'dır. $y = x^2 + 6x
 
 ## Altı resim
 
-$a$'nın işareti yönü, $D$'nin işareti $x$-kesişimlerinin sayısını verir. İkisi birlikte altı resim oluşturur (@fig:par-cases-up ve @fig:par-cases-down).
+$a$'nın işareti yönü, $D$'nin işareti $x$-kesenlerinin sayısını verir. İkisi birlikte altı resim oluşturur (@fig:par-cases-up ve @fig:par-cases-down).
 
 ::: figure fig:par-cases-up {fig=s15-par-cases-up width=1}
-$a > 0$ için üç durum: (a) $D > 0$, iki $x$-kesişimi; (b) $D = 0$, tepe noktası $x$ ekseni üzerinde; (c) $D < 0$, parabolün tamamı $x$ ekseninin üstünde.
+$a > 0$ için üç durum: (a) $D > 0$, iki $x$-keseni; (b) $D = 0$, tepe noktası $x$ ekseni üzerinde; (c) $D < 0$, parabolün tamamı $x$ ekseninin üstünde.
 :::
 
 ::: figure fig:par-cases-down {fig=s15-par-cases-down width=1}
-$a < 0$ için üç durum: (a) $D > 0$, iki $x$-kesişimi; (b) $D = 0$, tepe noktası $x$ ekseni üzerinde; (c) $D < 0$, parabolün tamamı $x$ ekseninin altında.
+$a < 0$ için üç durum: (a) $D > 0$, iki $x$-keseni; (b) $D = 0$, tepe noktası $x$ ekseni üzerinde; (c) $D < 0$, parabolün tamamı $x$ ekseninin altında.
 :::
 
 \(c) resimleri, polinomun değerleri hakkında bir şey söyler. $a > 0$ ve $D < 0$ ise grafik $x$ ekseninin üstündedir, yani değerlerin hepsi pozitiftir. Bunu ispatlayalım.
@@ -74,7 +74,7 @@ Burada $(x - h)^2 \ge 0$ ve $-\frac{D}{4a^2} > 0$ olur, çünkü $D < 0$ ve $4a^
 ::: example ex:par-which-picture
 Her grafik hangi resme uyar? Çizmeyin.
 
-(a) $y = 3x^2 - x - 2$: $a > 0$, $D = 1 + 24 = 25 > 0$. Yukarı açılır, iki $x$-kesişimi vardır.
+(a) $y = 3x^2 - x - 2$: $a > 0$, $D = 1 + 24 = 25 > 0$. Yukarı açılır, iki $x$-keseni vardır.
 
 (b) $y = -x^2 + 6x - 9$: $a < 0$, $D = 36 - 36 = 0$. Aşağı açılır, tepe noktası $x$ ekseni üzerinde, $(3, 0)$'dadır.
 
@@ -82,7 +82,7 @@ Her grafik hangi resme uyar? Çizmeyin.
 :::
 
 ::: pitfall pit:par-c-not-vertex
-$c$ sayısı, parabolün $y$ ekseniyle kesiştiği yüksekliktir, tepe noktasının yüksekliği değil. İkisi yalnızca $b = 0$ olduğunda eşittir. $y = x^2 - 4x + 3$ için $y$-kesişimi 3'tür, ama tepe noktasının yüksekliği $-1$'dir.
+$c$ sayısı, parabolün $y$ ekseniyle kesiştiği yüksekliktir, tepe noktasının yüksekliği değil. İkisi yalnızca $b = 0$ olduğunda eşittir. $y = x^2 - 4x + 3$ için $y$-keseni 3'tür, ama tepe noktasının yüksekliği $-1$'dir.
 :::
 
 ::: check chk:par-general

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir [[isosceles-triangle|ikizkenar üçgen]]in iki kenarı eşittir. Üçgeni simetri doğrusu boyunca katlarsanız taban açıları üst üste düşer. KAK eşlik kuralı bu katlamayı bir ispata dönüştürür.
+Bir [[isosceles-triangle|ikizkenar üçgenin]] iki kenarı eşittir. Üçgeni simetri doğrusu boyunca katlarsanız taban açıları üst üste düşer. KAK eşlik kuralı bu katlamayı bir ispata dönüştürür.
 
 ## Taban açıları
 

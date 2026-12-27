@@ -13,7 +13,7 @@ Düz bir aynaya çarpan ışık ışını, aynadan geldiği açıyla ayrılır. 
 $f > 0$ olmak üzere $x^2 = 4fy$ parabolünü, odağı $F = (0, f)$ ve doğrultmanı $\ell$ olan $y = -f$ doğrusunu alın. Parabolün bir $P = (x_0, y_0)$ noktası için $D = (x_0, -f)$, $P$'nin $\ell$ üzerindeki ayağı olsun. O zaman $PF = PD$ olur, dolayısıyla $P$, @fig:fdx-tangent içindeki gibi $FD$ doğru parçasının [[perpendicular-bisector|orta dikmesi]] üzerindedir.
 
 ::: lemma lem:fdx-bisector-tangent ($FD$'yi teğet ikiye böler)
-$m$, $FD$'nin orta dikmesi olsun. O zaman $m$ doğrusu $P$'den geçer, düşey değildir ve parabolle yalnızca $P$'de kesişir. Dolayısıyla $m$, @def:sys-tangent anlamında $P$'deki [[tangent-to-parabola|teğet]]tir. $m$, $FD$'nin $M = \left(\frac{x_0}{2}, 0\right)$ orta noktasından geçer.
+$m$, $FD$'nin orta dikmesi olsun. O zaman $m$ doğrusu $P$'den geçer, düşey değildir ve parabolle yalnızca $P$'de kesişir. Dolayısıyla $m$, @def:sys-tangent anlamında $P$'deki [[tangent-to-parabola|teğettir]]. $m$, $FD$'nin $M = \left(\frac{x_0}{2}, 0\right)$ orta noktasından geçer.
 :::
 
 ::: proof
@@ -39,7 +39,7 @@ Bir parabolün her $P$ noktasında teğet, odağa giden $PF$ doğru parçasıyla
 :::
 
 ::: proof
-$P$ tepe noktasıysa ışın eksen boyunca ilerler, teğete dik çarpar ve doğrudan $F$'den geçerek geri döner. Değilse $FPD$ üçgeninde $PF = PD$ olduğundan bu üçgen, tepesi $P$ olan bir [[isosceles-triangle|ikizkenar üçgen]]dir. $PMF$ ve $PMD$ üçgenlerinde $PF = PD$, $MF = MD$ ve $PM$ kenarı ortaktır, bu yüzden bu üçgenler üç kenarlarından eştir. Dolayısıyla $PM$ teğeti, $PF$ ile ve $PD$ ile eşit açılar yapar.
+$P$ tepe noktasıysa ışın eksen boyunca ilerler, teğete dik çarpar ve doğrudan $F$'den geçerek geri döner. Değilse $FPD$ üçgeninde $PF = PD$ olduğundan bu üçgen, tepesi $P$ olan bir [[isosceles-triangle|ikizkenar üçgendir]]. $PMF$ ve $PMD$ üçgenlerinde $PF = PD$, $MF = MD$ ve $PM$ kenarı ortaktır, bu yüzden bu üçgenler üç kenarlarından eştir. Dolayısıyla $PM$ teğeti, $PF$ ile ve $PD$ ile eşit açılar yapar.
 
 $PD$ doğrusu, $P$'den geçen ve eksene paralel olan düşey doğrudur. Bu doğru boyunca $P$'ye inen bir ışın, $DP$'nin $P$'nin üstündeki uzantısı boyunca gelir. Bu uzantı ile teğet arasındaki açı, $P$'nin öbür tarafında, $PD$ ile teğet arasındaki açının ters açısıdır. Bu yüzden gelen ışın ve giden $PF$ ışını teğetle eşit açılar yapar. Bu, aynanın kuralıdır. $F$'den çıkan bir ışın bu yolu geriye doğru izler.
 :::

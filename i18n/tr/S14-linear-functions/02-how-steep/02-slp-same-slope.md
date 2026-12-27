@@ -31,7 +31,7 @@ Doğrularla ilgili bir bilgiyi de kullanıyoruz. Paralel olmayan iki farklı do�
 ## Teorem
 
 ::: theorem thm:slp-same (Her nokta çifti aynı eğimi verir)
-$L$ düşey olmayan bir doğru olsun. $A$ ve $B$, $L$ üzerinde iki farklı nokta olsun; $C$ ve $D$ de $L$ üzerinde başka iki farklı nokta olsun. O zaman $A$'dan $B$'ye eğim, $C$'den $D$'ye eğime eşittir.
+$L$ düşey olmayan bir doğru olsun. $A$ ve $B$, $L$ üzerinde iki farklı nokta olsun; $C$ ve $D$ de $L$ üzerinde iki farklı nokta olsun. O zaman $A$'dan $B$'ye eğim, $C$'den $D$'ye eğime eşittir.
 :::
 
 ::: proof
@@ -39,20 +39,20 @@ $L$ düşey olmayan bir doğru olsun. $A$ ve $B$, $L$ üzerinde iki farklı nokt
 
 Şimdi $L$'nin yatay olmadığını varsayalım. $L$ düşey olmadığı için yatay değişimler 0 değildir. @prop:slp-order gereği $A$ ile $B$'nin ve $C$ ile $D$'nin adlarını değiştirebiliriz. Bu yüzden $B$'nin $A$'nın sağında, $D$'nin $C$'nin sağında olduğunu varsayabiliriz. O zaman iki yatay değişim de pozitiftir.
 
-$A$ ve $B$ için eğim üçgenini @fig:slp-similar içindeki gibi çizin. Üçüncü köşesi $E$'dir: $A$ ile aynı yükseklikte olan ve $B$'nin tam üstünde ya da altında bulunan noktadır. $AE$ kenarı yataydır ve uzunluğu $A$'dan $B$'ye yatay değişimdir. $EB$ kenarı düşeydir ve uzunluğu işareti olmadan düşey değişimdir. $E$'deki açı diktir. Aynı biçimde $C$ ve $D$ için $C F D$ eğim üçgenini çizin.
+$A$ ve $B$ için eğim üçgenini @fig:slp-similar içindeki gibi çizin. Üçüncü köşesi $E$'dir: $A$ ile aynı yükseklikte olan ve $B$'nin tam yukarısında ya da aşağısında bulunan noktadır. $AE$ kenarı yataydır ve uzunluğu $A$'dan $B$'ye yatay değişimdir. $EB$ kenarı düşeydir ve uzunluğu işareti olmadan düşey değişimdir. $E$'deki açı diktir. Aynı biçimde $C$ ve $D$ için $C F D$ eğim üçgenini çizin.
 
 $AE$ ve $CF$ kenarları iki yatay doğru üzerindedir ve iki yatay doğru paraleldir. $L$ doğrusu ikisini de keser. $A$'da, sağa giden yatay ışın ile $L$ boyunca sağa, $B$'ye doğru giden ışın arasındaki açı, $C$'deki açının yöndeşidir. 1. bilgiye göre bu iki açı eşittir. Böylece $AEB$ ve $CFD$ üçgenlerinin iki açısı eşittir: $E$ ve $F$'deki dik açılar ile $A$ ve $C$'deki açılar. 2. bilgiye göre üçgenler benzerdir ve
 $$\frac{EB}{AE} = \frac{FD}{CF}.$$
 Sol taraf, $A$'dan $B$'ye düşey değişimin işaretsiz hâlinin yatay değişime bölümüdür. Sağ taraf $C$ ve $D$ için aynıdır.
 
-İşaretleri kontrol etmek kalıyor. $B$ ve $D$ noktaları $L$ üzerinde $A$ ve $C$'nin sağındadır. $L$ sağa doğru yükseliyorsa iki düşey değişim de pozitiftir. $L$ sağa doğru alçalıyorsa iki düşey değişim de negatiftir. Her iki durumda da iki eğimin işareti ve büyüklüğü aynıdır. Yani eşittirler.
+İşaretleri kontrol etmek kalıyor. $B$ ve $D$ noktaları $L$ üzerinde $A$ ve $C$'nin sağındadır. $L$ sağa doğru yükseliyorsa iki düşey değişim de pozitiftir. $L$ sağa doğru alçalıyorsa iki düşey değişim de negatiftir. Her iki durumda da iki eğimin işareti ve mutlak değeri aynıdır. Yani eşittirler.
 :::
 
 ::: figure fig:slp-similar {fig=s14-slp-similar width=0.6}
-Aynı doğru üzerinde iki eğim üçgeni. $A$'dan $B$'ye giden küçük üçgenin yatay değişimi 2, düşey değişimi 3'tür. $C$'den $D$'ye giden büyük üçgenin yatay değişimi 4, düşey değişimi 6'dır. $A$ ve $C$'deki işaretli açılar eşittir, bu yüzden üçgenler benzerdir ve $\tfrac{3}{2} = \tfrac{6}{4}$.
+Aynı doğru üzerinde iki eğim üçgeni. $A$'dan $B$'ye giden küçük üçgenin yatay değişimi 2, düşey değişimi 1'dir. $C$'den $D$'ye giden büyük üçgenin yatay değişimi 6, düşey değişimi 3'tür. $A$ ve $C$'deki işaretli açılar eşittir, bu yüzden üçgenler benzerdir ve $\tfrac{1}{2} = \tfrac{3}{6}$.
 :::
 
-Teorem, yalnızca iki nokta arasındaki eğimden değil, bir doğrunun eğiminden söz etmemizi sağlar. Bulmak için doğrunun herhangi iki noktasını alabiliriz. Yatay bir doğrunun eğimi 0'dır. Düşey bir doğrunun eğimi yoktur, çünkü üzerindeki her yatay değişim 0'dır.
+Teorem, yalnızca iki nokta arasındaki eğimden değil, bir doğrunun eğiminden söz etmemizi sağlar. Bulmak için doğrunun herhangi iki noktasını alabiliriz. Yatay bir doğrunun eğimi 0'dır. Düşey bir doğrunun eğimi tanımsızdır, çünkü üzerindeki her yatay değişim 0'dır.
 
 Teorem, S12'nin geometrisinin bu kitaba girdiği yerdir. Bu teorem olmasa bir doğru, ilke olarak bir noktanın yakınında hızla yükselip başka bir noktanın yakınında yavaş yükselebilirdi. Benzer üçgenler bunu dışarıda bırakır. Bir doğrunun dikliği her yerde aynıdır.
 
@@ -81,7 +81,7 @@ Sağ taraflar eşittir, bu yüzden $y - y_1 = y' - y_1$ ve $y = y'$ olur. Yani $
 2. $A = (0, 0)$, $B = (2, 2)$ ve $C = (5, 6)$ bir doğru üzerinde mi? $A$'dan $B$'ye eğim 1, $A$'dan $C$'ye eğim $\tfrac{6}{5}$'dır. Eğimler farklıdır, bu yüzden üç nokta bir doğru üzerinde değildir. Kareli kâğıtta fark küçüktür ve hızlı bir çizim bizi yanıltabilir. Karar veren eğimlerdir.
 :::
 
-İkinci durum, neden yalnızca bir çizime güvenmeyip ispat yaptığımızı gösterir. Cetvelin ve kalemin bir kalınlığı vardır. $x = 5$ için $AB$ doğrusu $(5, 5)$ noktasından geçer, yani $C$ doğrunun yalnızca bir kare üstündedir. Beş kare uzunluğundaki bir doğrunun yanında bunu gözle kaçırmak kolaydır.
+İkinci durum, neden yalnızca bir çizime güvenmeyip ispat yaptığımızı gösterir. Cetvelin ve kalemin bir kalınlığı vardır. $x = 5$ için $AB$ doğrusu $(5, 5)$ noktasından geçer, yani $C$ doğrunun yalnızca bir kare yukarısındadır. Beş kare uzunluğundaki bir doğrunun yanında bunu gözle kaçırmak kolaydır.
 
 ::: example ex:slp-find-point (Testi kullanmak)
 $A = (2, -1)$ noktasından geçen ve eğimi $\tfrac{2}{3}$ olan doğru, birinci koordinatı 8 olan bir noktadan geçer. Bu noktanın ikinci koordinatı $y$'yi bulun.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.76pt" height="168.86pt" viewBox="0 0 224.76 168.86">
 <!-- figure s14-yeq-draw from figs/S14/s14-yeq-draw.py, function draw; fig:yeq-draw -->
-<metadata id="m3-figure">{"name": "s14-yeq-draw", "source": "figs/S14/s14-yeq-draw.py", "function": "draw", "labels": ["fig:yeq-draw"], "sha256": "af0711d22dbf137b1782b891cd1da3675affbffbad70c4e6df886e2c5d51b2a9", "alt": "A coordinate plane from -3 to 9 across and -3 to 5 up. Starting at (0, -2) on the vertical axis, two tinted steps each go 4 to the right and 3 up, reaching (4, 1) and (8, 4). A line passes through the three points."}</metadata>
+<metadata id="m3-figure">{"name": "s14-yeq-draw", "source": "figs/S14/s14-yeq-draw.py", "function": "draw", "labels": ["fig:yeq-draw"], "sha256": "41d8211450b37b95effd75bfa0ac9a97d83b232d0da4f814d81a0c2a1242928a", "alt": "A coordinate plane from -3 to 9 across and -3 to 5 up. Starting at (0, -2) on the vertical axis, two tinted steps each go 4 to the right and 3 up, reaching (4, 1) and (8, 4). A line passes through the three points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -136,13 +136,13 @@
 <use xlink:href="#glyph-1-6" x="90.058" y="141.383"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="123.555" y="114.397"/>
-</g>
-<g fill="#1f2328">
 <use xlink:href="#glyph-1-6" x="146.465" y="99.078"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="179.99" y="72.064"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="112.968" y="124.251"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-7" x="39.143" y="135.354"/>

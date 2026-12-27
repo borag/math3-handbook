@@ -1,12 +1,12 @@
 ---
-title: "Serpilme grafiğinde ilişki"
+title: "Saçılım grafiğinde ilişki"
 source: content/S22-statistics/06-correlation/01-crr-association.md
 source_hash: "8f955224"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-S14'te değer çiftlerinin [[scatter-plot|serpilme grafiklerini]] çizdik ve bunlardan gözle bir [[trend-line|eğilim doğrusu]] geçirdik. Burada böyle bir grafiğin neyi gösterdiğini sözcüklerle anlatıyoruz. Sonraki kısım bu sözcükleri bir sayıya dönüştürür.
+S14'te değer çiftlerinin [[scatter-plot|saçılım grafiklerini]] çizdik ve bunlardan gözle bir [[trend-line|eğilim doğrusu]] geçirdik. Burada böyle bir grafiğin neyi gösterdiğini sözcüklerle anlatıyoruz. Sonraki kısım bu sözcükleri bir sayıya dönüştürür.
 
 ## Değer çiftleri
 
@@ -20,7 +20,7 @@ Bu bölümde veriler $n$ tane $(x_1, y_1), (x_2, y_2), \dots, (x_n, y_n)$ çifti
 Birinin büyük değerleri ötekinin büyük değerleriyle, küçük değerleri de küçük değerleriyle birlikte gidiyorsa iki değişkenin **pozitif ilişki**si vardır. Birinin büyük değerleri ötekinin küçük değerleriyle birlikte gidiyorsa iki değişkenin **negatif ilişki**si vardır.
 :::
 
-Bir serpilme grafiğinde pozitif ilişki, soldan sağa yükselen bir bulut olarak görünür. Negatif ilişki ise alçalan bir bulut olarak görünür. @fig:crr-opening içindeki sıcaklık ile içecekler arasında pozitif ilişki vardır. Dış sıcaklık ile bir evin kışın ısınmak için yaktığı gaz arasında negatif ilişki vardır: soğuk günlerde ev daha çok yakar.
+Bir saçılım grafiğinde pozitif ilişki, soldan sağa yükselen bir bulut olarak görünür. Negatif ilişki ise alçalan bir bulut olarak görünür. @fig:crr-opening içindeki sıcaklık ile içecekler arasında pozitif ilişki vardır. Dış sıcaklık ile bir evin kışın ısınmak için yaktığı gaz arasında negatif ilişki vardır: soğuk günlerde ev daha çok yakar.
 
 Tanım, her çift için geçerli bir kuraldan değil, bir eğilimden söz eder. @fig:crr-opening içinde 27 derecelik gün 26 derecelik günden daha sıcaktır, ama dükkân o gün daha az içecek sattı: 130'a karşı 120 içecek. İlişki yine de pozitiftir, çünkü daha sıcak günlerin çoğunda satış daha fazladır.
 

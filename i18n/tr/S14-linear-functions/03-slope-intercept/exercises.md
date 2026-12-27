@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:yeq-read-mb {level=1}
-Her doğrunun eğimini ve $y$-kesişimini verin.
+Her doğrunun eğimini ve $y$-kesenini verin.
 
 1. $y = 2x + 7$
 2. $y = -x - 4$
@@ -18,7 +18,7 @@ Her doğrunun eğimini ve $y$-kesişimini verin.
 :::
 
 ::: exercise exr:yeq-find-int {level=1}
-Varsa her doğrunun iki kesişimini de bulun.
+Varsa her doğrunun $x$-kesenini ve $y$-kesenini bulun.
 
 1. $y = 2x - 8$
 2. $y = -3x + 9$
@@ -27,16 +27,16 @@ Varsa her doğrunun iki kesişimini de bulun.
 :::
 
 ::: exercise exr:yeq-write {level=1}
-Doğrunun denklemini eğim-kesişim biçiminde yazın.
+Doğrunun denklemini $y = mx + b$ biçiminde yazın.
 
-1. Eğim 3 ve $y$-kesişimi $-2$.
-2. Eğim $-\tfrac{1}{2}$ ve $y$-kesişimi 4.
-3. Eğim 0 ve $y$-kesişimi $-5$.
+1. Eğim 3 ve $y$-keseni $-2$.
+2. Eğim $-\tfrac{1}{2}$ ve $y$-keseni 4.
+3. Eğim 0 ve $y$-keseni $-5$.
 4. Doğru orijinden geçiyor ve eğimi 7.
 :::
 
 ::: exercise exr:yeq-draw-lines {level=1}
-Her doğruyu $y$-kesişiminden ve eğiminden yararlanarak çizin. Her doğrunun iki noktasını daha verin.
+Her doğruyu $y$-keseninden ve eğiminden yararlanarak çizin. Her doğrunun iki noktasını daha verin.
 
 1. $y = 2x - 3$
 2. $y = -\tfrac{3}{2}x + 4$
@@ -50,7 +50,7 @@ Her doğruyu $y$-kesişiminden ve eğiminden yararlanarak çizin. Her doğrunun 
 :::
 
 ::: exercise exr:yeq-rewrite-ex {level=1}
-Her denklemi eğim-kesişim biçiminde yazın.
+Her denklemi $y = mx + b$ biçiminde yazın.
 
 1. $3x + y = 5$
 2. $2x - y = 4$
@@ -59,7 +59,7 @@ Her denklemi eğim-kesişim biçiminde yazın.
 :::
 
 ::: exercise exr:yeq-draw-int {level=1}
-Her doğruyu iki kesişimiyle birlikte çizin.
+Her doğruyu, eksenleri kestiği iki noktadan yararlanarak çizin.
 
 1. $x + y = 4$
 2. $3x + 5y = 15$
@@ -72,25 +72,25 @@ Her doğruyu iki kesişimiyle birlikte çizin.
 :::
 
 ::: exercise exr:yeq-from-points {level=2}
-Her doğrunun denklemini eğim-kesişim biçiminde yazın.
+Her doğrunun denklemini $y = mx + b$ biçiminde yazın.
 
 1. $(0, -4)$ ve $(2, 2)$ noktalarından geçen doğru.
 2. $(0, 5)$ ve $(5, 0)$ noktalarından geçen doğru.
 :::
 
 ::: exercise exr:yeq-loan {level=2}
-Leo kız kardeşinden 120 borç alıyor. Her hafta 15 geri ödüyor.
+Leo kız kardeşinden 120 lira borç alıyor. Her hafta 15 lira geri ödüyor.
 
 1. $x$ hafta sonra hâlâ borçlu olduğu $y$ miktarını yazın.
-2. İki kesişimi de bulun ve ne anlama geldiklerini söyleyin.
+2. $x$-kesenini ve $y$-kesenini bulun ve ne anlama geldiklerini söyleyin.
 3. Eğim ne anlama geliyor?
 :::
 
 ::: exercise exr:yeq-fahrenheit {level=2}
-$C$ derece Celsius sıcaklık, $F = \tfrac{9}{5}C + 32$ derece Fahrenheit eder.
+$C$ santigrat derece sıcaklık, $F = \tfrac{9}{5}C + 32$ Fahrenheit derece eder.
 
-1. Eğimi ve $F$-kesişimini verin ve ne anlama geldiklerini söyleyin.
-2. $C$-kesişimini bulun. 0 derece Fahrenheit kaç derece Celsius eder?
+1. Eğimi ve $F$-kesenini verin ve ne anlama geldiklerini söyleyin.
+2. $C$-kesenini bulun. 0 Fahrenheit derece kaç santigrat derece eder?
 :::
 
 ::: exercise exr:yeq-same-line {level=2}
@@ -114,29 +114,29 @@ $b$ değerini bulun ve doğrunun denklemini yazın.
 :::
 
 ::: exercise exr:yeq-from-int {level=2}
-Bir doğrunun $x$-kesişimi 4, $y$-kesişimi $-2$'dir. Denklemini eğim-kesişim biçiminde yazın.
+Bir doğrunun $x$-keseni 4, $y$-keseni $-2$'dir. Denklemini $y = mx + b$ biçiminde yazın.
 :::
 
 ::: exercise exr:yeq-phone {level=2}
-Mobil veri için A tarifesi her ay 10, her gigabayt için 2 tutuyor. B tarifesi her gigabayt için 4 tutuyor ve aylık ücreti yok.
+Mobil veri için A tarifesi her ay 10 lira, her gigabayt için 2 lira tutuyor. B tarifesi her gigabayt için 4 lira tutuyor ve aylık ücreti yok.
 
 1. Her tarife için bir ayda $x$ gigabaytın $y$ tutarını yazın.
-2. Hangi doğru daha diktir? Hangi doğrunun $y$-kesişimi daha büyüktür?
+2. Hangi doğru daha diktir? Hangi doğrunun $y$-keseni daha büyüktür?
 3. Kaç gigabaytta iki tarife aynı tutar? Daha fazla veri için hangi tarife daha ucuzdur?
 :::
 
 ::: exercise exr:yeq-sign-error {level=2}
-Mai, $4x - 2y = 6$ denklemini eğim-kesişim biçiminde yazıyor ve $y = 2x + 3$ buluyor. Hatasını bulun ve doğru biçimi verin. Cevabınızı bir noktayla kontrol edin.
+Mai, $4x - 2y = 6$ denklemini $y = mx + b$ biçiminde yazıyor ve $y = 2x + 3$ buluyor. Hatasını bulun ve doğru biçimi verin. Cevabınızı bir noktayla kontrol edin.
 :::
 
 ::: exercise exr:yeq-intercept-form {level=3}
-Bir doğrunun $x$-kesişimi $a$, $y$-kesişimi $b$'dir; $a \neq 0$ ve $b \neq 0$. Denkleminin şu biçimde yazılabileceğini gösterin:
+Bir doğrunun $x$-keseni $a$, $y$-keseni $b$'dir; $a \neq 0$ ve $b \neq 0$. Denkleminin şu biçimde yazılabileceğini gösterin:
 $$\frac{x}{a} + \frac{y}{b} = 1.$$
-Bunu kullanarak kesişimleri 3 ve 5 olan doğrunun denklemini yazın.
+Bunu kullanarak $x$-keseni 3, $y$-keseni 5 olan doğrunun denklemini yazın.
 :::
 
 ::: exercise exr:yeq-one-x-int {level=3}
-$y = mx + b$ doğrusunun ancak ve ancak $m \neq 0$ ise bir $x$-kesişimi olduğunu gösterin.
+$y = mx + b$ doğrusunun ancak ve ancak $m \neq 0$ ise bir $x$-keseni olduğunu gösterin.
 :::
 
 ::: exercise exr:yeq-multiples {level=3}
@@ -149,7 +149,7 @@ $px + qy = r$ iki bilinmeyenli birinci dereceden bir denklem olsun.
 
 ## Konuşalım
 
-- Bir arkadaşınıza $y = mx + b$ denkleminden bir doğruyu nasıl çizeceğini öğretin. $y$-kesişiminden başlayın ve eğimin bir sonraki noktaya nasıl gideceğinizi söylediğini açıklayın.
-- Taksi ücreti gibi bir hikâyede eğim ve $y$-kesişimi ne anlama gelir? $x$-kesişiminin anlamlı olduğu bir hikâye ve anlamlı olmadığı bir hikâye bulun.
+- Bir arkadaşınıza $y = mx + b$ denkleminden bir doğruyu nasıl çizeceğini öğretin. $y$-keseninden başlayın ve eğimin bir sonraki noktaya nasıl gideceğinizi söylediğini açıklayın.
+- Taksi ücreti gibi bir hikâyede eğim ve $y$-keseni ne anlama gelir? $x$-keseninin anlamlı olduğu bir hikâye ve anlamlı olmadığı bir hikâye bulun.
 - Her doğru neden $px + qy = r$ biçiminde yazılabilir de her doğru $y = mx + b$ biçiminde yazılamaz?
 - Küçük proje: günlük hayattan üç fiyat tarifesi toplayın, örneğin bir spor salonu, bir bisiklet kiralama ve bir cep telefonu. Her birini $y = mx + b$ olarak yazın, doğruları tek bir ızgarada çizin ve her kullanım miktarı için hangi tarifenin en ucuz olduğunu bulun.

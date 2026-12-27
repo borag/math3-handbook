@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Bölüm 5'teki [[equation|denklemler]]i, [[unknown|bilinmeyenler]]i ve [[solution|çözümler]]i bilmeniz gerekir. Orada ispatlanan teoremi de bilmeniz gerekir. Bir denklemin iki tarafına da aynı sayıyı ekleyin ya da iki tarafı da 0 olmayan aynı sayıyla çarpın. Böylece aynı [[solution-set|çözüm kümesi]]ne sahip [[equivalent-equations|denk denklemler]] elde edersiniz. Ayrıca bir [[expression|ifade]]de bir sayıyı [[substitution|yerine koymanız]] ve ifadenin değerini hesaplamanız gerekir.
+Bölüm 5'teki [[equation|denklemleri]], [[unknown|bilinmeyenleri]] ve [[solution|çözümleri]] bilmeniz gerekir. Orada ispatlanan teoremi de bilmeniz gerekir. Bir denklemin iki tarafına da aynı sayıyı ekleyin ya da iki tarafı da 0 olmayan aynı sayıyla çarpın. Böylece aynı [[solution-set|çözüm kümesine]] sahip [[equivalent-equations|denk denklemler]] elde edersiniz. Ayrıca bir [[expression|ifadede]] bir sayıyı [[substitution|yerine koymanız]] ve ifadenin değerini hesaplamanız gerekir.

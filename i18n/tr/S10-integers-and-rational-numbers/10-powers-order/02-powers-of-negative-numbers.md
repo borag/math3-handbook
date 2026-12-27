@@ -6,7 +6,7 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: ""
 ---
 
-Bir kuvvetin [[base-of-power|taban]]ı negatif olabilir. O zaman $(-2)^{2} = (-2) \times (-2) = 4$ ve $(-2)^{3} = (-2) \times (-2) \times (-2) = -8$ olur. Bir kez daha $-2$ ile çarpınca $16$, sonra $-32$ elde edersiniz. @fig:pwr-negative bu kuvvetleri sayı doğrusunda gösterir. Her yeni $-2$ çarpanı, 0'a olan uzaklığı iki katına çıkarır ve sayıyı 0'ın öteki yanına geçirir. Böylece işaretler sırayla değişir: negatif, pozitif, negatif, pozitif.
+Bir kuvvetin [[base-of-power|tabanı]] negatif olabilir. O zaman $(-2)^{2} = (-2) \times (-2) = 4$ ve $(-2)^{3} = (-2) \times (-2) \times (-2) = -8$ olur. Bir kez daha $-2$ ile çarpınca $16$, sonra $-32$ elde edersiniz. @fig:pwr-negative bu kuvvetleri sayı doğrusunda gösterir. Her yeni $-2$ çarpanı, 0'a olan uzaklığı iki katına çıkarır ve sayıyı 0'ın öteki yanına geçirir. Böylece işaretler sırayla değişir: negatif, pozitif, negatif, pozitif.
 
 ::: figure fig:pwr-negative {fig=s10-pwr-negative width=0.95}
 $(-2)^{1} = -2$, $(-2)^{2} = 4$, $(-2)^{3} = -8$ ve $(-2)^{4} = 16$ kuvvetleri. Her yay $-2$ ile çarpar ve 0'ın üzerinden geçer.

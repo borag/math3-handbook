@@ -29,4 +29,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Bölüm 3'ten bir sayı listesinin aritmetik ortalamasını bilmeniz gerekir. Bölüm 7'den [[probability-of-event|olasılık]] ve [[complementary-event|tümleyen olay]] kavramlarını bilmeniz gerekir. Bölüm 8'den [[relative-frequency|göreli sıklığı]] ve onun çok sayıda denemede nasıl bir değere oturduğunu bilmeniz gerekir. Bölüm 9'dan [[table-of-outcomes|çıktı tablosu]]nu, [[tree-diagram|ağaç şeması]]nı ve çarpma kuralını bilmeniz gerekir.
+Bölüm 3'ten bir sayı listesinin aritmetik ortalamasını bilmeniz gerekir. Bölüm 7'den [[probability-of-event|olasılık]] ve [[complementary-event|tümleyen olay]] kavramlarını bilmeniz gerekir. Bölüm 8'den [[relative-frequency|göreli sıklığı]] ve onun çok sayıda denemede nasıl bir değere oturduğunu bilmeniz gerekir. Bölüm 9'dan [[table-of-outcomes|çıktı tablosunu]], [[tree-diagram|ağaç şemasını]] ve çarpma kuralını bilmeniz gerekir.

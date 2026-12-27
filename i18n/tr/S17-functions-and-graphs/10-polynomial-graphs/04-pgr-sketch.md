@@ -14,7 +14,7 @@ Bir $p$ polinomunun grafiğini kabaca çizmek için:
 
 1. $p$ polinomunu elinizden geldiğince çarpanlarına ayırın: ortak çarpanları, çarpan teoremini ve rasyonel kök teoremini (@thm:rrt-rational-root) kullanın.
 2. Gerçek kökleri katlılıklarıyla birlikte yazın.
-3. $y$-kesişimini, yani $p(0)$ değerini hesaplayın.
+3. $y$-kesenini, yani $p(0)$ değerini hesaplayın.
 4. Uç davranışı baş terimden bulun (@thm:pgr-ends).
 5. Bir işaret tablosu yapın (@thm:pgr-sign-between).
 6. Birkaç değer daha hesaplayın, örneğin kökler arasındaki her aralıkta bir tane. Sonra noktalardan geçen düzgün bir eğri çizin. Eğri işaretlerle uyumlu olsun, katlılığı tek olan köklerde ekseni kessin, katlılığı çift olan köklerde eksene değip geri dönsün.
@@ -63,19 +63,19 @@ $p(x) = x^4 - 5x^2 + 4$ polinomunun grafiğini kabaca çizin.
 
 Polinom çifttir. $u = x^2$ alın: $u^2 - 5u + 4 = (u - 1)(u - 4)$. Böylece şunu elde ederiz:
 $$ p(x) = (x^2 - 1)(x^2 - 4) = (x + 2)(x + 1)(x - 1)(x - 2). $$
-$\pm 1$ ve $\pm 2$ olmak üzere dört basit kök vardır. $y$-kesişimi $p(0) = 4$'tür. Baş terim $x^4$ iki ucu da yukarı gönderir. Sağdan başlayarak işaretler: $(2, \infty)$ aralığında $+$, $(1, 2)$ aralığında $-$, $(-1, 1)$ aralığında $+$, $(-2, -1)$ aralığında $-$, $(-\infty, -2)$ aralığında $+$.
+$\pm 1$ ve $\pm 2$ olmak üzere dört basit kök vardır. $y$-keseni $p(0) = 4$'tür. Baş terim $x^4$ iki ucu da yukarı gönderir. Sağdan başlayarak işaretler: $(2, \infty)$ aralığında $+$, $(1, 2)$ aralığında $-$, $(-1, 1)$ aralığında $+$, $(-2, -1)$ aralığında $-$, $(-\infty, -2)$ aralığında $+$.
 
 Çukurlar için $u$ cinsinden tam kareye tamamlayın: $p = \left(x^2 - \frac52\right)^2 - \frac94$. Böylece $p(x) \ge -\frac94$ olur ve eşitlik ancak ve ancak $x^2 = \frac52$, yani $x = \pm \sqrt{2.5} \approx \pm 1.58$ ise sağlanır. @fig:pgr-quartic içindeki grafik W biçimindedir.
 :::
 
 ::: figure fig:pgr-quartic {fig=s17-pgr-quartic width=0.6}
-$y = x^4 - 5x^2 + 4$ fonksiyonunun, $y$ eksenine göre simetrik grafiği. $x$ eksenini $\pm 1$ ve $\pm 2$ noktalarında keser, $y$-kesişimi $(0, 4)$'tür ve en alçak noktaları $y = -\frac94$ olduğu $x = \pm\sqrt{2.5}$ noktalarındadır.
+$y = x^4 - 5x^2 + 4$ fonksiyonunun, $y$ eksenine göre simetrik grafiği. $x$ eksenini $\pm 1$ ve $\pm 2$ noktalarında keser, $y$-keseni $(0, 4)$'tür ve en alçak noktaları $y = -\frac94$ olduğu $x = \pm\sqrt{2.5}$ noktalarındadır.
 :::
 
 ::: example ex:pgr-sketch-negative (Negatif bir baş katsayı)
 $p(x) = -x^3 + 3x^2 - 4$ polinomunun grafiğini kabaca çizin.
 
-Adaylar $\pm 1$, $\pm 2$ ve $\pm 4$'tür. Burada $p(-1) = 1 + 3 - 4 = 0$. $x + 1$'e bölmek $p(x) = (x + 1)(-x^2 + 4x - 4) = -(x + 1)(x - 2)^2$ verir. Kökler basit $-1$ ve çift katlı 2'dir. $y$-kesişimi $-4$'tür. Baş terim $-x^3$ şunu verir: solda yukarı, sağda aşağı. İşaretler: $(2, \infty)$ aralığında $-$, $(-1, 2)$ aralığında $-$, $(-\infty, -1)$ aralığında $+$. Grafik $-1$'de ekseni keser, eksenin altına iner, 2'de eksene aşağıdan değecek kadar yükselir ve yeniden iner. 2, $p(x) - 0$ polinomunun çift katlı kökü olduğundan, @prop:pgr-level-touch gereği $(2, 0)$ noktası bir tepedir.
+Adaylar $\pm 1$, $\pm 2$ ve $\pm 4$'tür. Burada $p(-1) = 1 + 3 - 4 = 0$. $x + 1$'e bölmek $p(x) = (x + 1)(-x^2 + 4x - 4) = -(x + 1)(x - 2)^2$ verir. Kökler basit $-1$ ve çift katlı 2'dir. $y$-keseni $-4$'tür. Baş terim $-x^3$ şunu verir: solda yukarı, sağda aşağı. İşaretler: $(2, \infty)$ aralığında $-$, $(-1, 2)$ aralığında $-$, $(-\infty, -1)$ aralığında $+$. Grafik $-1$'de ekseni keser, eksenin altına iner, 2'de eksene aşağıdan değecek kadar yükselir ve yeniden iner. 2, $p(x) - 0$ polinomunun çift katlı kökü olduğundan, @prop:pgr-level-touch gereği $(2, 0)$ noktası bir tepedir.
 :::
 
 ## Kaç dönüş var?

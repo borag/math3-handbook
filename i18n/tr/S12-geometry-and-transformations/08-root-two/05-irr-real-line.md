@@ -14,7 +14,7 @@ $\sqrt{2}$ sayısının bir kesir olmadığını biliyoruz. Ama o bir uzunluktur
 3. Pergeli sayı doğrusuna doğru döndürün. Pergel doğruyu $\sqrt{2}$ noktasında keser.
 :::
 
-@fig:irr-compass içindeki (a) resmi adımları gösteriyor. Bu, Bölüm 3'teki gibi bir [[ruler-compass-construction|cetvel ve pergelle çizim]]dir. (b) kısmı $\pi$ sayısını doğruya başka bir yolla yerleştirir: çapı 1 olan bir tekerlek bir tam dönüş yapar.
+@fig:irr-compass içindeki (a) resmi adımları gösteriyor. Bu, Bölüm 3'teki gibi bir [[ruler-compass-construction|cetvel ve pergelle çizimdir]]. (b) kısmı $\pi$ sayısını doğruya başka bir yolla yerleştirir: çapı 1 olan bir tekerlek bir tam dönüş yapar.
 
 ::: figure fig:irr-compass {fig=s12-irr-compass width=0.95}
 (a) 0 ile 1 arasındaki doğru parçası üzerindeki birim karenin köşegeni sayı doğrusuna döndürülür ve $\sqrt{2}$ noktasını işaretler. (b) Çapı 1 olan bir tekerlek 0'dan başlayarak bir tam dönüş yapar ve çevresindeki başlangıç noktası $\pi$ noktasına iner.

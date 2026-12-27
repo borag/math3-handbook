@@ -38,7 +38,7 @@ $$ 5^{n + 1} - 1 = 5 \cdot 5^n - 5 + 4 = 5(5^n - 1) + 4. $$
 İki parça da 4'e bölünebilir, bu yüzden $5^{n + 1} - 1$ sayısı 4'e bölünebilir. Tümevarımla, ifade her $n \ge 1$ için doğrudur.
 :::
 
-İkinci bir ispat [[geometric-sum|geometrik seri]]yi kullanır: $5^n - 1 = (5 - 1)(5^{n - 1} + \dots + 5 + 1)$ ve ilk çarpan 4'tür.
+İkinci bir ispat [[geometric-sum|geometrik seriyi]] kullanır: $5^n - 1 = (5 - 1)(5^{n - 1} + \dots + 5 + 1)$ ve ilk çarpan 4'tür.
 
 ## Daha geç başlayan bir sıra
 

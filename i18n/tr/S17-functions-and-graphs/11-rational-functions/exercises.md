@@ -77,7 +77,7 @@ $f(x) = \frac{(x + 1)^2 (x - 3)}{x(x - 1)}$ olsun.
 ::: exercise exr:rfn-find {level=2}
 Her özelliğe sahip bir rasyonel fonksiyon bulun.
 
-(a) Düşey asimptotu $x = 2$, yatay asimptotu $y = 3$ ve $x$-kesişimi 1 olan.
+(a) Düşey asimptotu $x = 2$, yatay asimptotu $y = 3$ ve $x$-keseni 1 olan.
 
 (b) Düşey asimptotları $x = \pm 1$, yatay asimptotu $y = 0$ olan, kökü olmayan ve $f(0) = 2$ olan.
 

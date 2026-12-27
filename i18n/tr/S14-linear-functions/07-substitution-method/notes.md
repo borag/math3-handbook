@@ -10,10 +10,10 @@ reviewed_by: ""
 
 Birinci dereceden denklem sistemlerinin çözüm yöntemleri eskidir. Avrupa'da determinantlarla ilgili ilk yayımlanmış sonuçlar, Colin Maclaurin'in ölümünden iki yıl sonra, 1748'de yayımlanan *Treatise of Algebra* adlı kitabındadır [@oconnor1996]. Kitap, iki ve üç birinci dereceden denklemden oluşan sistemler için bir kuralı ispatlar [@oconnor1996]. Gabriel Cramer, 1750'de herhangi bir sayıda denklem için genel kuralı ispatsız olarak verdi [@oconnor1996]. Bugün bu kurala Cramer kuralı denir.
 
-İki denklem için Cramer kuralı, $px + qy = r$, $sx + ty = u$ sisteminin çözümü için bir formüldür. $pt - qs \neq 0$ olduğunda birinci koordinat $x = \frac{rt - qu}{pt - qs}$ olur. @exr:sub-formula ile bu formülü yerine koyma yöntemiyle ispatlarsınız. $pt - qs$ sayısı, @thm:sub-cases içindeki $p + qm$ sayısının rolünü oynar: bu sayı 0 olduğunda sistemin ya çözümü yoktur ya da sonsuz çoklukta çözümü vardır.
+İki denklem için Cramer kuralı, $px + qy = r$, $sx + ty = u$ sisteminin çözümü için bir formüldür. $pt - qs \neq 0$ olduğunda birinci koordinat $x = \frac{rt - qu}{pt - qs}$ olur. @exr:sub-formula ile bu formülü yerine koyma yöntemiyle ispatlarsınız. $pt - qs$ sayısı, @thm:sub-cases içindeki $p + qm$ sayısının rolünü oynar: bu sayı 0 olduğunda sistemin ya çözümü yoktur ya da sonsuz sayıda çözümü vardır.
 
 ::: note {for=history}
-Biliyor musunuz? Japonya'da Seki Takakazu, 1683'te Çinli *Dokuz Bölüm*'ün yaptığı gibi sistemleri sayı tablolarıyla çözen bir kitap yazdı [@oconnor1996]. Avrupa'daki ilk determinant on yıl sonra, Leibniz'in 1693 tarihli bir mektubunda ortaya çıktı [@oconnor1996].
+Biliyor musunuz? Japonya'da Seki Takakazu, 1683'te Çinlilerin *Dokuz Bölüm* kitabının yaptığı gibi sistemleri sayı tablolarıyla çözen bir kitap yazdı [@oconnor1996]. Avrupa'daki ilk determinant on yıl sonra, Leibniz'in 1693 tarihli bir mektubunda ortaya çıktı [@oconnor1996].
 :::
 
 ## Buradan nereye

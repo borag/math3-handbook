@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Bölüm 7'den [[equally-likely-outcomes|eş olasılıklı çıktılar]] için [[probability-of-event|olasılık]] kavramını, [[complementary-event|tümleyen olay]]ı ve iki zarın 36 ikilisini bilmeniz gerekir. Bölüm 8'den [[relative-frequency|göreli sıklık]], [[experimental-probability|deneysel olasılık]] ve rastgele rakamlarla [[simulation|simülasyon]] konularını bilmeniz gerekir. S5'ten kesirleri çarpmayı bilmeniz gerekir.
+Bölüm 7'den [[equally-likely-outcomes|eş olasılıklı çıktılar]] için [[probability-of-event|olasılık]] kavramını, [[complementary-event|tümleyen olayı]] ve iki zarın 36 ikilisini bilmeniz gerekir. Bölüm 8'den [[relative-frequency|göreli sıklık]], [[experimental-probability|deneysel olasılık]] ve rastgele rakamlarla [[simulation|simülasyon]] konularını bilmeniz gerekir. S5'ten kesirleri çarpmayı bilmeniz gerekir.

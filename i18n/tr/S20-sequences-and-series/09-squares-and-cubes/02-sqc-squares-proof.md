@@ -37,7 +37,7 @@ $$ 1^2 + 2^2 + \dots + n^2 = \frac{n(n + 1)(2n + 1)}{6}. $$
 
 [[induction-base|Başlangıç adımı]]. $n = 1$ için sol taraf $1^2 = 1$, sağ taraf $\frac{1 \cdot 2 \cdot 3}{6} = 1$'dir.
 
-[[induction-step|Tümevarım adımı]]. $n \ge 1$ olsun ve $1^2 + \dots + n^2 = \frac{n(n + 1)(2n + 1)}{6}$ olduğunu varsayalım. Bu, [[induction-assumption|tümevarım hipotezi]]dir. $1^2 + \dots + n^2 + (n + 1)^2 = \frac{(n + 1)(n + 2)(2n + 3)}{6}$ olduğunu göstermeliyiz. Tümevarım hipotezine göre sol taraf şudur:
+[[induction-step|Tümevarım adımı]]. $n \ge 1$ olsun ve $1^2 + \dots + n^2 = \frac{n(n + 1)(2n + 1)}{6}$ olduğunu varsayalım. Bu, [[induction-assumption|tümevarım hipotezidir]]. $1^2 + \dots + n^2 + (n + 1)^2 = \frac{(n + 1)(n + 2)(2n + 3)}{6}$ olduğunu göstermeliyiz. Tümevarım hipotezine göre sol taraf şudur:
 
 $$ \frac{n(n + 1)(2n + 1)}{6} + (n + 1)^2 = \frac{(n + 1)\left(n(2n + 1) + 6(n + 1)\right)}{6} = \frac{(n + 1)(2n^2 + 7n + 6)}{6}. $$
 

@@ -18,7 +18,7 @@ Kenarı $x$ olan bir kare karo ile $x$ çarpı 1 boyutunda altı şerit alın. A
 
 Köşede dokuz birim kare olunca karolar, kenarı $x + 3$ olan bir kare oluşturur:
 $$ x^2 + 6x + 9 = (x + 3)^2. $$
-Yani $x^2 + 6x + 9$, Bölüm 5'teki gibi bir [[perfect-square-trinomial|tam kare üç terimli]]dir. Dokuz birim kare olmadan alan 9 eksiktir:
+Yani $x^2 + 6x + 9$, Bölüm 5'teki gibi bir [[perfect-square-trinomial|tam kare üç terimlidir]]. Dokuz birim kare olmadan alan 9 eksiktir:
 $$ x^2 + 6x = (x + 3)^2 - 9. $$
 İhtiyacımız olan özdeşlik budur. $x^2 + 6x$ ifadesini, bir parantezin karesi eksi bir sayıya dönüştürür. 3 sayısı 6'nın yarısıdır ve $9 = 3^2$.
 

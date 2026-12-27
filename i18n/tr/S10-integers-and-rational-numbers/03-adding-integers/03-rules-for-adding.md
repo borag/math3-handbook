@@ -17,7 +17,7 @@ Aynı işaretli iki sayı. (a) 0'dan başlayan $+3$ ve $+5$ hareketleri $8$'de b
 :::
 
 ::: proposition prop:iad-same-signs (Aynı işaretli iki sayıyı toplama)
-İki negatif sayıyı toplamak için [[absolute-value-as-distance|mutlak değer]]lerini toplayın ve sonucu negatif yapın. Örneğin, $-3 + (-5) = -(3 + 5) = -8$.
+İki negatif sayıyı toplamak için [[absolute-value-as-distance|mutlak değerlerini]] toplayın ve sonucu negatif yapın. Örneğin, $-3 + (-5) = -(3 + 5) = -8$.
 :::
 
 ::: proof

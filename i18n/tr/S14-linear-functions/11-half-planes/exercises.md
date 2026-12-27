@@ -11,7 +11,7 @@ $(0, 0)$, $(1, 1)$, $(2, 5)$ ve $(3, 0)$ noktalarından hangileri $y \leq 3x - 2
 :::
 
 ::: exercise exr:hpl-solid-dashed {level=1}
-Her eşitsizlik için sınır doğrusunun kesiksiz mi kesikli mi çizileceğini ve çözümlerin doğrunun üstünde mi, altında mı, solunda mı, sağında mı olduğunu söyleyin.
+Her eşitsizlik için sınır doğrusunun kesiksiz mi kesikli mi çizileceğini ve çözümlerin doğrunun yukarısında mı, altında mı, solunda mı, sağında mı olduğunu söyleyin.
 
 1. $y < 2x$
 2. $y \geq -x + 1$
@@ -71,11 +71,11 @@ $(1, 7)$ ve $(5, 0)$ noktalarının $2x + y \leq 10$ eşitsizliğinin çözümle
 :::
 
 ::: exercise exr:hpl-tickets {level=2}
-Bir aile bilet için en fazla 120 harcayabiliyor. Bir yetişkin bileti 10, bir çocuk bileti 4 tutuyor ve en az 2 yetişkin gitmek zorunda. $x$ yetişkin ve $y$ çocuk için eşitsizlikleri yazın ve bölgenin köşelerini bulun. 6 yetişkin ve 15 çocuk gidebilir mi?
+Bir aile bilet için en fazla 120 lira harcayabiliyor. Bir yetişkin bileti 10 lira, bir çocuk bileti 4 lira tutuyor ve en az 2 yetişkin gitmek zorunda. $x$ yetişkin ve $y$ çocuk için eşitsizlikleri yazın ve bölgenin köşelerini bulun. 6 yetişkin ve 15 çocuk gidebilir mi?
 :::
 
 ::: exercise exr:hpl-workshop2 {level=2}
-@sec:hpl-stories içindeki atölye şimdi bir masadan 40, bir sandalyeden 10 kazanıyor. En iyi planı ve kazancını bulun.
+@sec:hpl-stories içindeki atölye şimdi bir masadan 40 lira, bir sandalyeden 10 lira kazanıyor. En iyi planı ve kazancını bulun.
 :::
 
 ::: exercise exr:hpl-segment {level=2}
@@ -83,7 +83,7 @@ $v = 2x + 3y$, $A = (0, 4)$ ve $B = (6, 1)$ olsun. $v$ değerini $A$ noktasında
 :::
 
 ::: exercise exr:hpl-garden {level=2}
-Bir bahçede domates ve fasulye için en fazla 20 metrekare yer var. Domates bir günde her metrekare için 3 litre, fasulye 1 litre su ister. Bir günde 36 litre su var. Bir metrekare domates 5, bir metrekare fasulye 3 kazandırıyor. $x$ metrekare domates ve $y$ metrekare fasulye için bölgeyi, köşelerini ve en iyi planı bulun.
+Bir bahçede domates ve fasulye için en fazla 20 metrekare yer var. Domates bir günde her metrekare için 3 litre, fasulye 1 litre su ister. Bir günde 36 litre su var. Bir metrekare domates 5 lira, bir metrekare fasulye 3 lira kazandırıyor. $x$ metrekare domates ve $y$ metrekare fasulye için bölgeyi, köşelerini ve en iyi planı bulun.
 :::
 
 ::: exercise exr:hpl-cross {level=3}

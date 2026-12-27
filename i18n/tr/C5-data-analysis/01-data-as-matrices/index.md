@@ -23,7 +23,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - veriyi standartlaştırmak, örneklem korelasyon matrisini hesaplamak ve ölçeklemenin temel bileşenleri ne zaman değiştirdiğini söylemek;
 - Öklid, Manhattan, kosinüs ve Mahalanobis uzaklıklarını hesaplamak, veriyi beyazlatmak ve uzaklıkların bütün karelerini Gram matrisinden elde etmek;
 - eksik verinin mekanizmalarını adlandırmak ve ortalama atamanın varyansa etkisini hesaplamak;
-- uzaklıkların yüksek boyutta yoğunlaştığını ispatlamak ve bir serpilme grafiği matrisini, bir paralel koordinat grafiğini ve bir korelasyon ısı haritasını okumak.
+- uzaklıkların yüksek boyutta yoğunlaştığını ispatlamak ve bir saçılım grafiği matrisini, bir paralel koordinat grafiğini ve bir korelasyon ısı haritasını okumak.
 
 ## Ön koşullar
 

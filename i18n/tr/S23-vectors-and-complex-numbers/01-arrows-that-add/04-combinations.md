@@ -10,7 +10,7 @@ Sokak ızgarası olan bir şehir haritasında her kavşağa iki tür adımla ula
 
 ## İki yönden her vektör
 
-$a$ ve $b$ gerçek sayıları için $a\mathbf{u} + b\mathbf{v}$ toplamı, $\mathbf{u}$ ve $\mathbf{v}$ vektörlerinin bir [[linear-combination>|doğrusal bileşimi]]dir. @fig:combination-grid içindeki resim $\mathbf{u}$ ve $\mathbf{v}$ vektörlerinin katlarının oluşturduğu eğik ızgarayı ve üzerindeki $\mathbf{w} = 2\mathbf{u} + 1.5\mathbf{v}$ vektörünü gösteriyor.
+$a$ ve $b$ gerçek sayıları için $a\mathbf{u} + b\mathbf{v}$ toplamı, $\mathbf{u}$ ve $\mathbf{v}$ vektörlerinin bir [[linear-combination>|doğrusal bileşimidir]]. @fig:combination-grid içindeki resim $\mathbf{u}$ ve $\mathbf{v}$ vektörlerinin katlarının oluşturduğu eğik ızgarayı ve üzerindeki $\mathbf{w} = 2\mathbf{u} + 1.5\mathbf{v}$ vektörünü gösteriyor.
 
 ::: figure fig:combination-grid {fig=s23-combination-grid width=0.65}
 Paralel olmayan iki vektör $\mathbf{u}$ ve $\mathbf{v}$ eğik bir ızgara oluşturur. $\mathbf{w} = 2\mathbf{u} + 1.5\,\mathbf{v}$ vektörü, kenarları $2\mathbf{u}$ ve $1.5\,\mathbf{v}$ olan paralelkenarın köşegenidir.

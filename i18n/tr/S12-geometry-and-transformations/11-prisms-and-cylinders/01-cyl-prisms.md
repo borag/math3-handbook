@@ -10,7 +10,7 @@ Bir kurşun kalem, iki ucu üçgen olan bir çikolata ve bir oda birer prizmadı
 
 ## Taban ve yükseklik
 
-S7, Bölüm 11'de gördüğünüz gibi bir [[prism|prizma]]nın birbirine eş çokgenler olan iki ucu ve ucun her kenarı için bir dikdörtgen yüzü vardır. Bu bölümde uçlardan herhangi birine prizmanın tabanı diyoruz. Tabanın alanını $B$ ile yazıyoruz. Prizmanın $h$ yüksekliği, iki ucu arasındaki uzaklıktır.
+S7, Bölüm 11'de gördüğünüz gibi bir [[prism|prizmanın]] birbirine eş çokgenler olan iki ucu ve ucun her kenarı için bir dikdörtgen yüzü vardır. Bu bölümde uçlardan herhangi birine prizmanın tabanı diyoruz. Tabanın alanını $B$ ile yazıyoruz. Prizmanın $h$ yüksekliği, iki ucu arasındaki uzaklıktır.
 
 @fig:cyl-parts içindeki resme bakın. Birinci prizma bir ucunun üzerinde durur, bu yüzden tabanı altta ve üsttedir. İkinci prizma bir ev biçimindedir ve yan yatar. Tabanı evin ucundaki beşgendir, yerdeki dikdörtgen değil. Yüksekliği evin uzunluğudur.
 

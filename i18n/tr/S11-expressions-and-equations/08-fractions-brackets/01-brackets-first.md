@@ -12,7 +12,7 @@ $$
 3(x - 2) = 2(x + 1).
 $$
 
-Harf parantezlerin içinde olduğu için henüz bir terimi diğer tarafa geçiremez ya da bölme yapamayız. Önce [[distributive-law|dağılma özelliği]] ile parantezleri [[expand|açarız]]. @fig:fra-expand-tiles, iki tarafı da [[algebra-tile|cebir karoları]]yla gösteriyor: her biri $x - 2$ olan üç sıra, üç uzun karo ve altı negatif birim karo verir; her biri $x + 1$ olan iki sıra ise iki uzun karo ve iki birim karo verir.
+Harf parantezlerin içinde olduğu için henüz bir terimi diğer tarafa geçiremez ya da bölme yapamayız. Önce [[distributive-law|dağılma özelliği]] ile parantezleri [[expand|açarız]]. @fig:fra-expand-tiles, iki tarafı da [[algebra-tile|cebir karolarıyla]] gösteriyor: her biri $x - 2$ olan üç sıra, üç uzun karo ve altı negatif birim karo verir; her biri $x + 1$ olan iki sıra ise iki uzun karo ve iki birim karo verir.
 
 ::: figure fig:fra-expand-tiles {fig=s11-fra-expand-tiles width=0.75}
 Her satır parantezin bir kopyasıdır. $x - 2$ ifadesinin üç kopyası $3x$ ve altı adet $-1$ karosu içerir, bu yüzden $3(x - 2) = 3x - 6$. $x + 1$ ifadesinin iki kopyası $2x$ ve iki adet $1$ karosu içerir, bu yüzden $2(x + 1) = 2x + 2$.

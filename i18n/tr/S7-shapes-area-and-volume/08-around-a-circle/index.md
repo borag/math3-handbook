@@ -29,7 +29,7 @@ Bu bölümde şunları öğreneceksiniz:
 
 ## Başlamadan önce
 
-[[circle|Daire]]yi S1, Bölüm 10'dan biliyorsunuz. Bölüm 5'te bir şeklin [[perimeter|çevre uzunluğu]]nu, yani şeklin etrafını tam dolanan uzunluğu buldunuz ve eğri bir şekli bir iple ölçtünüz. Ondalık gösterimleri doğal sayılarla ve ondalık gösterimlerle çarpabilir (S6, Bölüm 5), bir ondalık gösterimi bir ondalık gösterime bölebilir (S6, Bölüm 6) ve bir ondalık gösterimi yuvarlayabilirsiniz (S6, Bölüm 3). Yanınızda bir pergel, bir cetvel, bir ip ve konserve kutusu, tabak, madenî para gibi birkaç yuvarlak nesne bulundurun.
+[[circle|Daireyi]] S1, Bölüm 10'dan biliyorsunuz. Bölüm 5'te bir şeklin [[perimeter|çevre uzunluğunu]], yani şeklin etrafını tam dolanan uzunluğu buldunuz ve eğri bir şekli bir iple ölçtünüz. Ondalık gösterimleri doğal sayılarla ve ondalık gösterimlerle çarpabilir (S6, Bölüm 5), bir ondalık gösterimi bir ondalık gösterime bölebilir (S6, Bölüm 6) ve bir ondalık gösterimi yuvarlayabilirsiniz (S6, Bölüm 3). Yanınızda bir pergel, bir cetvel, bir ip ve konserve kutusu, tabak, madenî para gibi birkaç yuvarlak nesne bulundurun.
 
 ::: note {for=parents}
 Bu bölüm iple ve yuvarlamayla başlar, böylece çocuk kuralı görmeden önce uzunluğu görür. Çocuk sonra, etrafının uzunluğu çapına bölününce her çemberde hemen hemen aynı sayının, 3'ten biraz büyük bir sayının çıktığını görür. Bu sayının adını söylemeden önce çocuğun onu evdeki gerçek nesnelerden bulmasına fırsat verin. Sık yapılan hatalar, kural çapı isterken yarıçapı 3.14 ile çarpmak ve yarım dairenin düz kenarını unutmaktır. 3.14 ile bulunan cevaplar yakındır, kesin değildir; bu yüzden kitap bunların yanına “yaklaşık” yazar.

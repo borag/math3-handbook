@@ -34,7 +34,7 @@ Bir tablonun toplamı veri değerlerinin sayısına eşit değilse, bir veri de�
 
 ## Bütünün parçaları
 
-Sıklık bize kaç tane olduğunu söyler. Çoğu zaman grubun ne kadarının bir cevap verdiğini bilmek isteriz. Mangonun sıklığı 25 öğrenci içinde 9'dur, bu yüzden sınıfın $\tfrac{9}{25}$'u en çok mangoyu sever. [[percent|Yüzde]] olarak bu $\tfrac{36}{100}$, yani $\%36$'dır. Bu, S9'daki bir [[part-to-whole-ratio|parçanın bütüne oranı]]dır: parça 9, bütün 25'tir.
+Sıklık bize kaç tane olduğunu söyler. Çoğu zaman grubun ne kadarının bir cevap verdiğini bilmek isteriz. Mangonun sıklığı 25 öğrenci içinde 9'dur, bu yüzden sınıfın $\tfrac{9}{25}$'u en çok mangoyu sever. [[percent|Yüzde]] olarak bu $\tfrac{36}{100}$, yani $\%36$'dır. Bu, S9'daki bir [[part-to-whole-ratio|parçanın bütüne oranıdır]]: parça 9, bütün 25'tir.
 
 ::: proposition prop:ask-fractions (Parçalar bir bütün oluşturur)
 $n$ veri değerinin her birinin bir sıklık tablosunun değerlerinden tam olarak birine eşit olduğunu varsayın. O zaman tablonun her $f$ sıklığı için bir tane olan $\tfrac{f}{n}$ kesirlerinin toplamı 1'dir ve yüzdelerin toplamı $\%100$'dür.

@@ -18,8 +18,8 @@ Bu bölümdeki uyarılar daha yenidir. 1950'de William Robinson, nüfus sayımı
 
 ## Buradan nereye
 
-Bölüm 7, bir serpilme grafiğinden geçen en iyi doğruyu bulur. Bu doğrunun eğimi $r \frac{\sigma_y}{\sigma_x}$'tir ve $r^2$, doğrunun $y$'nin yayılımının ne kadarını açıkladığını ölçer. P1'de iki rastgele değişkenin korelasyonu, ortalamaların yerine beklenen değerler konularak aynı biçimde tanımlanır ve @thm:crr-range teoreminin ispatı Cauchy-Schwarz eşitsizliğine dönüşür. Doğrusal cebirde $r$, vektör olarak görülen iki sapma listesi arasındaki açının kosinüsüdür.
+Bölüm 7, bir saçılım grafiğinden geçen en iyi doğruyu bulur. Bu doğrunun eğimi $r \frac{\sigma_y}{\sigma_x}$'tir ve $r^2$, doğrunun $y$'nin yayılımının ne kadarını açıkladığını ölçer. P1'de iki rastgele değişkenin korelasyonu, ortalamaların yerine beklenen değerler konularak aynı biçimde tanımlanır ve @thm:crr-range teoreminin ispatı Cauchy-Schwarz eşitsizliğine dönüşür. Doğrusal cebirde $r$, vektör olarak görülen iki sapma listesi arasındaki açının kosinüsüdür.
 
 ## Başka kitaplar
 
-Freedman, Pisani ve Purves [@freedman2007] korelasyona iki bölüm ayırır. Bu bölümlerde babaların ve oğulların boyları gibi gerçek verilerle çok sayıda serpilme grafiği ve ekolojik korelasyonların özenli bir tartışması bulunur. Diez, Çetinkaya-Rundel ve Barr [@diez2019] korelasyonu Bölüm 8'de, gerçek verilerle ve yazılımla yapılan alıştırmalarla ele alır. Stigler [@stigler1986] Galton ile Pearson'ın hikâyesini ayrıntılı biçimde anlatır.
+Freedman, Pisani ve Purves [@freedman2007] korelasyona iki bölüm ayırır. Bu bölümlerde babaların ve oğulların boyları gibi gerçek verilerle çok sayıda saçılım grafiği ve ekolojik korelasyonların özenli bir tartışması bulunur. Diez, Çetinkaya-Rundel ve Barr [@diez2019] korelasyonu Bölüm 8'de, gerçek verilerle ve yazılımla yapılan alıştırmalarla ele alır. Stigler [@stigler1986] Galton ile Pearson'ın hikâyesini ayrıntılı biçimde anlatır.

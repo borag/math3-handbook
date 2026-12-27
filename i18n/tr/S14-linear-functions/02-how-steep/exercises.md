@@ -75,7 +75,7 @@ Bu noktalardan hangileri $y = -3x + 4$ doğrusu üzerindedir? Doğru üzerinde o
 ::: exercise exr:slp-battery {level=2}
 Bir telefonun bataryası saat 9:00'da $\%80$, saat 11:00'de $\%50$ gösteriyor. Batarya sabit bir hızla boşalıyor.
 
-1. Şarj düzeyinin, saat 9:00'dan sonra geçen saat cinsinden zamana göre grafiğini çizin.
+1. Şarj düzeyinin, saat 9:00'dan sonra geçen saat cinsinden süreye göre grafiğini çizin.
 2. Eğimi birimiyle birlikte bulun.
 3. Aynı hızla batarya ne zaman boşalır?
 :::
@@ -83,13 +83,13 @@ Bir telefonun bataryası saat 9:00'da $\%80$, saat 11:00'de $\%50$ gösteriyor. 
 ::: exercise exr:slp-ride {level=2}
 Bir bisikletli evden uzaklığı kaydediyor.
 
-| zaman (sa) | 0 | 1 | 3 | 4 |
+| süre (sa) | 0 | 1 | 3 | 4 |
 |---|---|---|---|---|
 | uzaklık (km) | 0 | 18 | 54 | 72 |
 
 1. Yan yana olan her sütun çifti arasındaki eğimi bulun.
 2. Hız sabit mi? Hızı birimiyle birlikte yazın.
-3. $d$ uzaklığını $t$ zamanının bir kuralı olarak yazın.
+3. $d$ uzaklığını $t$ süresinin bir kuralı olarak yazın.
 :::
 
 ::: exercise exr:slp-steep-order {level=2}
@@ -101,7 +101,7 @@ Leo, $(1, 2)$ ve $(4, 8)$ noktaları arasındaki eğimi $\frac{8 - 2}{1 - 4} = -
 :::
 
 ::: exercise exr:slp-proportional {level=2}
-$x$ kg peynirin $y$ fiyatı $x$ ile doğru orantılıdır ve 6 kg peynir 90 tutuyor.
+$x$ kg peynirin $y$ fiyatı $x$ ile doğru orantılıdır ve 6 kg peynir 90 lira tutuyor.
 
 1. Orantı sabitini bulun.
 2. Grafiğin eğimi nedir ve ne anlama gelir?
@@ -138,6 +138,6 @@ Rhind papirüsünün 57. problemi, tabanı kare olan bir piramidi anlatır. Taba
 ## Konuşalım
 
 - Bir arkadaşınıza eğimi öğretin. Kareli kâğıtta iki nokta kullanın, yatay değişimi ve düşey değişimi bir üçgenin dik kenarları olarak gösterin ve noktaların sırasının eğimi neden değiştirmediğini açıklayın.
-- Düşey bir doğruya neden çok büyük bir eğim değil de hiç eğim verilmez? 0'a bölünce ne ters gider?
+- Düşey bir doğrunun eğimi neden çok büyük bir sayı değildir de tanımsızdır? 0'a bölünce ne ters gider?
 - Mısırlılar her birim yükseklik için yatay ilerlemeyi ölçtü, biz ise her birim yatay ilerleme için yüksekliği ölçüyoruz. Dik bir piramit için hangi sayı daha büyüktür?
 - Küçük proje: evinizin ya da okulunuzun yakınındaki üç rampanın, merdivenin ya da yolun eğimini ölçün. Her eğimi hem kesir hem yüzde olarak bulun ve onları diklik sırasına koyun.

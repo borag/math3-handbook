@@ -12,7 +12,7 @@ A makinesi $2(x + 3)$, B makinesi de $2x + 6$ hesaplar. İlk deneme, daha fazla 
 Yedi girdi için $2(x + 3)$, $2x + 6$ ve $2x + 3$ ifadelerinin değerleri. Boyalı iki satırın değerleri her sütunda aynıdır. Son satır her sütunda onlardan farklıdır.
 :::
 
-A ve B'nin satırları yedi girdinin hepsi için aynı değerleri verir. Bu güçlü bir kanıttır ama bir ispat değildir, çünkü sayılar hiçbir tablonun alamayacağı kadar çoktur. Bunun gerekçesi [[distributive-law|dağılma özelliği]]dir. A makinesi $x + 3$ ifadesinin iki kopyasını oluşturur. @fig:sam-tiles, bu iki kopyayı cebir karolarıyla gösterir, sonra aynı karoları türlerine göre ayırır.
+A ve B'nin satırları yedi girdinin hepsi için aynı değerleri verir. Bu güçlü bir kanıttır ama bir ispat değildir, çünkü sayılar hiçbir tablonun alamayacağı kadar çoktur. Bunun gerekçesi [[distributive-law|dağılma özelliğidir]]. A makinesi $x + 3$ ifadesinin iki kopyasını oluşturur. @fig:sam-tiles, bu iki kopyayı cebir karolarıyla gösterir, sonra aynı karoları türlerine göre ayırır.
 
 ::: figure fig:sam-tiles {fig=s11-sam-tiles width=0.75}
 (a) $x + 3$ ifadesinin iki kopyası. (b) Aynı karolar türlerine göre ayrılmış: 2 uzun karo ve 6 birim karo. Hiçbir karo eklenmez ya da çıkarılmaz, bu yüzden toplamlar her $x$ uzunluğu için eşittir.

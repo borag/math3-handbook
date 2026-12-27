@@ -10,7 +10,7 @@ Küpleri tek tek saymak yavaştır. Bir kutu için çok daha hızlı sayabilirsi
 
 ## Dikdörtgenler prizması
 
-Bir tuğlanın, bir ayakkabı kutusunun ve bir odanın biçimi aynı türdendir. **Dikdörtgenler prizması**, altı yüzü olan bir geometrik cisimdir ve her yüzü bir [[rectangle|dikdörtgen]]dir. Yüzler dik köşelerde birleşir. Küp, bütün yüzleri kare olan bir dikdörtgenler prizmasıdır. Bu kitapta dikdörtgenler prizmasına kutu da diyoruz.
+Bir tuğlanın, bir ayakkabı kutusunun ve bir odanın biçimi aynı türdendir. **Dikdörtgenler prizması**, altı yüzü olan bir geometrik cisimdir ve her yüzü bir [[rectangle|dikdörtgendir]]. Yüzler dik köşelerde birleşir. Küp, bütün yüzleri kare olan bir dikdörtgenler prizmasıdır. Bu kitapta dikdörtgenler prizmasına kutu da diyoruz.
 
 Bir dikdörtgenler prizmasının büyüklüğünü üç uzunluk belirler: uzunluk, genişlik (önden arkaya) ve yükseklik. Genişliğe derinlik de denir.
 

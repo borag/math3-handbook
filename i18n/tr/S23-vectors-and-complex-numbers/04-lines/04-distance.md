@@ -27,7 +27,7 @@ Yani $\overrightarrow{FP}$ vektörü $\mathbf{d}$ vektörüne diktir. $Q$, $\ell
 ::: lean prop:line-foot
 :::
 
-$F$ noktası, $P$ noktasından $\ell$ doğrusuna indirilen [dikme ayağı]{.idx}dır (@fig:line-foot). $P$ noktası $\ell$ üzerindeyse $F = P$ olur. $t_0\mathbf{d}$ vektörü, Bölüm 3'teki anlamıyla $\mathbf{p} - \mathbf{a}$ vektörünün $\mathbf{d}$ üzerindeki [[vector-projection|izdüşümü]]dür. Yani dikme ayağı, $A$ noktası artı $\overrightarrow{AP}$ vektörünün doğru üzerindeki izdüşümüdür.
+$F$ noktası, $P$ noktasından $\ell$ doğrusuna indirilen [dikme ayağı]{.idx}dır (@fig:line-foot). $P$ noktası $\ell$ üzerindeyse $F = P$ olur. $t_0\mathbf{d}$ vektörü, Bölüm 3'teki anlamıyla $\mathbf{p} - \mathbf{a}$ vektörünün $\mathbf{d}$ üzerindeki [[vector-projection|izdüşümüdür]]. Yani dikme ayağı, $A$ noktası artı $\overrightarrow{AP}$ vektörünün doğru üzerindeki izdüşümüdür.
 
 ::: figure fig:line-foot {fig=s23-line-foot width=0.55}
 $P$ noktasından $\mathbf{r} = \mathbf{a} + t\mathbf{d}$ doğrusuna indirilen dikmenin $F$ ayağı. Burada $\mathbf{a} = (1, 1)$, $\mathbf{d} = (3, 1)$ ve $\mathbf{p} = (3, 4)$ olduğundan $t_0 = \tfrac{9}{10}$ ve $F = (3.7, 1.9)$ bulunur.

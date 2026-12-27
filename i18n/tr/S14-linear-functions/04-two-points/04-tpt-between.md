@@ -14,7 +14,7 @@ Mai, bir fen projesi için bir fasulye fidesinin boyunu ölçüyor. 4. günde fi
 $(x_1, y_1)$ ve $(x_2, y_2)$, $x_1 < x_2$ olacak şekilde bilinen iki nokta olsun ve $x$, $x_1$ ile $x_2$ arasında bir sayı olsun. **Doğrusal interpolasyon**, $x$ noktasındaki değeri, bilinen iki noktadan geçen doğrunun $x$ noktasındaki değeriyle tahmin eder.
 :::
 
-Sözcüğün “inter” kısmı, “uluslararası” sözcüğündeki gibi “arasında” demektir. Doğrusal interpolasyon bir tahmin verir, bir gerçek vermez. Hikâye doğrusal olduğunda tam sonucu verir. Hikâye iki nokta arasında doğrusala yakın olduğunda ise sonuca yakındır.
+“İnter” Latincede “arasında” demektir. Doğrusal interpolasyon bir tahmin verir, bir gerçek vermez. Hikâye doğrusal olduğunda tam sonucu verir. Hikâye iki nokta arasında doğrusala yakın olduğunda ise sonuca yakındır.
 
 ::: example ex:tpt-plant (Eksik gün)
 Mai'nin fidesinin 5. gündeki boyunu tahmin edin. @fig:tpt-between iki ölçümü ve doğruyu gösteriyor.
@@ -61,14 +61,14 @@ $x_1 < x_2$ olsun ve $y$, $(x_1, y_1)$ ile $(x_2, y_2)$ noktalarından geçen do
 ::: proof
 1. Orta noktada $x - x_1 = \frac{x_2 - x_1}{2}$ olur, bu yüzden $t = \tfrac{1}{2}$'dir. @prop:tpt-share gereği $y = y_1 + \tfrac{1}{2}(y_2 - y_1) = \tfrac{1}{2}y_1 + \tfrac{1}{2}y_2 = \frac{y_1 + y_2}{2}$ olur.
 
-2. $x_1 \leq x \leq x_2$ için $0 \leq x - x_1 \leq x_2 - x_1$ olur ve dolayısıyla $0 \leq t \leq 1$'dir. Yani $y - y_1 = t \times (y_2 - y_1)$, bütün değişim $y_2 - y_1$'in aynı işaretli bir parçasıdır. $y_2 \geq y_1$ ise $0 \leq y - y_1 \leq y_2 - y_1$ olur, bu yüzden $y_1 \leq y \leq y_2$'dir. $y_2 < y_1$ ise aynı adımlar işaretler çevrilerek $y_2 \leq y \leq y_1$ verir.
+2. $x_1 \leq x \leq x_2$ için $0 \leq x - x_1 \leq x_2 - x_1$ olur ve dolayısıyla $0 \leq t \leq 1$'dir. Yani $y - y_1 = t \times (y_2 - y_1)$, bütün değişim $y_2 - y_1$'in aynı işaretli bir parçasıdır. $y_2 \geq y_1$ ise $0 \leq y - y_1 \leq y_2 - y_1$ olur, bu yüzden $y_1 \leq y \leq y_2$'dir. $y_2 < y_1$ ise aynı adımlar, eşitsizliklerin yönü değiştirilerek $y_2 \leq y \leq y_1$ verir.
 :::
 
-İkinci kısım, doğrusal interpolasyonla yapılan bir tahminin bilinen iki değerin aralığından asla çıkmadığını söyler. Bu iyi bir kontroldür. 5. gün için tahmininiz 8. günün 20 cm'sinden büyük olan 25 cm olsaydı, bir hata yaptığınızı bilirdiniz.
+İkinci madde, doğrusal interpolasyonla yapılan bir tahminin bilinen iki değerin aralığından asla çıkmadığını söyler. Bu iyi bir kontroldür. 5. gün için tahmininiz 8. günün 20 cm'sinden büyük olan 25 cm olsaydı, bir hata yaptığınızı bilirdiniz.
 
 ## Hikâye doğrusal olmadığında
 
-Doğrusal interpolasyon, iki nokta arasında sabit bir hız varsayar. Hız değiştiğinde tahmin yalnızca bir tahmindir.
+Doğrusal interpolasyon, iki nokta arasında değişim oranının sabit olduğunu varsayar. Bu oran değiştiğinde tahmin yalnızca bir tahmindir.
 
 ::: example ex:tpt-square (Örnek olmayan bir durum)
 Kenarı 2 cm olan bir karenin alanı 4 santimetrekare, kenarı 4 cm olan bir karenin alanı 16 santimetrekaredir. Doğrusal interpolasyon, @prop:tpt-middle gereği, kenarı 3 cm olan karenin alanını $\frac{4 + 16}{2} = 10$ santimetrekare olarak tahmin eder. Gerçek alan $3 \times 3 = 9$ santimetrekaredir. Alan, kenarın doğrusal bir fonksiyonu değildir, bu yüzden tahmin 1 kadar şaşar. Tahmin yine de doğru aralıktadır, 4 ile 16 arasındadır.
@@ -87,7 +87,7 @@ Bir çocuk 2 yaşında 86 cm, 6 yaşında 114 cm boyundadır. $(2, 86)$ ve $(6, 
 :::
 
 ::: pitfall pit:tpt-far (Verinin çok dışında)
-Minh iki bilgiden bir doğru geçirir ve onu bu bilgilerin çok dışında kullanır. Doğrunun kendisi doğrudur ama hikâye, iki bilginin dışında hızını değiştirebilir. Kısım 3'teki yay ağır bir yük altında kopar ve bir çocuk büyümeyi bırakır. Verinizin dışındaki bir tahmine güvenmeden önce, sabit hızın orada hâlâ anlamlı olup olmadığını sorun. Verinin içinde doğrusal interpolasyon genellikle güvenlidir. Çok dışında saçma olabilir.
+Minh iki bilgiden bir doğru geçirir ve onu bu bilgilerin çok dışında kullanır. Doğrunun kendisinde hata yoktur ama hikâyedeki değişim oranı, iki bilginin dışında farklı olabilir. Kısım 3'teki yay ağır bir yük altında kopar ve bir çocuk büyümeyi bırakır. Verinizin dışındaki bir tahmine güvenmeden önce, sabit değişim oranının orada hâlâ anlamlı olup olmadığını sorun. Verinin içinde doğrusal interpolasyon genellikle güvenlidir. Çok dışında saçma olabilir.
 :::
 
 ::: check chk:tpt-between

@@ -6,16 +6,16 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Gerçek verilerin bütün noktalarından geçen bir eğilim doğrusu yoktur. Her nokta doğrunun biraz üstünde ya da altındadır. Bir doğruyu değerlendirmek için her noktanın ondan $y$ yönünde ne kadar uzak olduğunu ölçeriz. Bu kısımda bu uzaklıkları işaretleriyle toplayacak ve hangi doğruların toplamı 0 yaptığını bulacağız.
+Gerçek verilerin bütün noktalarından geçen bir eğilim doğrusu yoktur. Her nokta doğrunun biraz yukarısında ya da altındadır. Bir doğruyu değerlendirmek için her noktanın ondan $y$ yönünde ne kadar uzak olduğunu ölçeriz. Bu kısımda bu uzaklıkları işaretleriyle toplayacak ve hangi doğruların toplamı 0 yaptığını bulacağız.
 
 ## Bir noktanın hatası
 
 $y = mx + b$ bir eğilim doğrusu olsun ve $(x_i, y_i)$ verinin bir noktası olsun. Doğru, $x_i$ için $mx_i + b$ tahminini verir. Noktanın hatası, veri değerinden tahminin çıkarılmasıyla bulunur:
 $$e_i = y_i - (mx_i + b).$$
-Nokta doğrunun üstündeyse hata pozitif, altındaysa negatiftir. Hatanın büyüklüğü, noktadan doğruya olan düşey uzaklıktır. @fig:trd-errors, sekiz öğrencinin $y = x$ doğrusuna göre hatalarını gösteriyor.
+Nokta doğrunun yukarısındaysa hata pozitif, altındaysa negatiftir. Hatanın mutlak değeri, noktadan doğruya olan düşey uzaklıktır. @fig:trd-errors, sekiz öğrencinin $y = x$ doğrusuna göre hatalarını gösteriyor.
 
 ::: figure fig:trd-errors {fig=s14-trd-errors width=0.6}
-$y = x$ eğilim doğrusu ve sekiz öğrenci. Düşey bir doğru parçası her noktayı doğruya bağlar. Uzunluğu hatanın büyüklüğüdür. Hatalar $2, 0, 2, -4, -1, 4, -2, -1$'dir ve toplamları 0'dır.
+$y = x$ eğilim doğrusu ve sekiz öğrenci. Düşey bir doğru parçası her noktayı doğruya bağlar. Uzunluğu hatanın mutlak değeridir. Hatalar $2, 0, 2, -4, -1, 4, -2, -1$'dir ve toplamları 0'dır.
 :::
 
 ::: example ex:trd-errors (y = x doğrusunun hataları)
@@ -43,7 +43,7 @@ Hataların toplamı $(y_1 + \dots + y_n) - m(x_1 + \dots + x_n) - nb$ olur. Orta
 ::: example ex:trd-flat (Örnek olmayan bir durum: toplamın 0 olması yetmez)
 Bao, ortalama noktasından geçen yatay $y = 162$ doğrusunu alıyor. Bu doğrunun hataları şunlardır:
 $$-10, \quad -8, \quad -2, \quad -4, \quad 1, \quad 8, \quad 4, \quad 11,$$
-ve bunların toplamı da 0'dır. Ama Bao'nun doğrusu örüntüyü yok sayar: kulaç uzunluğu ne olursa olsun her öğrencinin yaklaşık 162 cm boyunda olduğunu söyler. Hatalarının büyüklüklerinin toplamı 48'dir, $y = x$ doğrusununki ise 16'dır. İyi bir eğilim doğrusu hem ortalama noktasından geçer hem de hataları küçüktür.
+ve bunların toplamı da 0'dır. Ama Bao'nun doğrusu örüntüyü yok sayar: kulaç uzunluğu ne olursa olsun her öğrencinin yaklaşık 162 cm boyunda olduğunu söyler. Hatalarının mutlak değerlerinin toplamı 48'dir, $y = x$ doğrusununki ise 16'dır. İyi bir eğilim doğrusu hem ortalama noktasından geçer hem de hataları küçüktür.
 :::
 
 ::: pitfall pit:trd-sign (Bir hatanın işareti)

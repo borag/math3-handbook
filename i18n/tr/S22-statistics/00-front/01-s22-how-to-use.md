@@ -12,7 +12,7 @@ S13'te veriyi nokta grafikleri, histogramlar ve kutu grafikleriyle çizdiniz, or
 
 ## Kitabın sonunda neler yapabilirsiniz
 
-Kitabı bitirdiğinizde, bir çalışmanın verisini nasıl topladığını değerlendirebilir ve nedensellik hakkındaki çıkarımının geçerli olup olmadığını söyleyebilirsiniz. Bir sayı listesinin standart sapmasını hesaplayabilir, yüzdeleri ve yüzdelikleri bulmak için normal eğriyi kullanabilirsiniz. İki niceliğin birlikte ne kadar güçlü değiştiğini ölçebilir ve bir serpilme grafiğine en küçük kareler doğrusunu uydurabilirsiniz. Bir oran ya da bir ortalama için güven aralığı verebilir ve onun %95'inin ne anlama geldiğini açıklayabilirsiniz. Basit bir hipotezi test edebilir ve bir p-değerini doğru okuyabilirsiniz. Bir grafiği ya da bir sayıyı yanıltıcı yapan olağan hileleri de görebilirsiniz.
+Kitabı bitirdiğinizde, bir çalışmanın verisini nasıl topladığını değerlendirebilir ve nedensellik hakkındaki çıkarımının geçerli olup olmadığını söyleyebilirsiniz. Bir sayı listesinin standart sapmasını hesaplayabilir, yüzdeleri ve yüzdelikleri bulmak için normal eğriyi kullanabilirsiniz. İki niceliğin birlikte ne kadar güçlü değiştiğini ölçebilir ve bir saçılım grafiğine en küçük kareler doğrusunu uydurabilirsiniz. Bir oran ya da bir ortalama için güven aralığı verebilir ve onun %95'inin ne anlama geldiğini açıklayabilirsiniz. Basit bir hipotezi test edebilir ve bir p-değerini doğru okuyabilirsiniz. Bir grafiği ya da bir sayıyı yanıltıcı yapan olağan hileleri de görebilirsiniz.
 
 ## Kitapta izlenecek yol
 
@@ -20,7 +20,7 @@ On bir bölüm beş grup oluşturur.
 
 1. Veri ve yayılımı. Bölüm 1, verinin nereden geldiğini sorar: bir örneklemden, gözlemsel bir çalışmadan ya da bir deneyden. Bölüm 2, tek bir değişkenin dağılımını, şeklini ve merkezini betimler. Bölüm 3, yayılımını standart sapmayla ölçer.
 2. Normal eğri. Bölüm 4, normal eğriyi çizer ve altındaki alanları bulur. Bölüm 5, her değeri bir z puanına çevirir ve yüzdeler ile yüzdelikler için normal eğriyi kullanır.
-3. İki değişken. Bölüm 6, bir serpilme grafiğinin noktalarının bir doğruyu ne kadar yakından izlediğini korelasyon katsayısıyla ölçer. Bölüm 7, en iyi uyan doğruyu, yani en küçük kareler doğrusunu bulur.
+3. İki değişken. Bölüm 6, bir saçılım grafiğinin noktalarının bir doğruyu ne kadar yakından izlediğini korelasyon katsayısıyla ölçer. Bölüm 7, en iyi uyan doğruyu, yani en küçük kareler doğrusunu bulur.
 4. Örneklemden evrene. Bölüm 8, bir örneklem oranının ve bir örneklem ortalamasının örneklemden örnekleme nasıl değiştiğini gösterir. Bölüm 9 bunu güven aralıklarına, Bölüm 10 ise anlamlılık testlerine dönüştürür.
 5. Bölüm 11, insanların istatistikle yaptığı hataları toplar ve bunları nasıl bulacağınızı gösterir.
 

@@ -72,7 +72,7 @@ $M$ noktası $AB$ doğru parçasının orta noktasıdır. $B$ noktasını bulun.
 ::: exercise exr:dist-rhombus {level=2}
 $A(0, 0)$, $B(4, 3)$, $C(9, 3)$ ve $D(5, 0)$ noktaları bir dörtgenin köşeleridir.
 
-1. Dört kenarın eşit olduğunu gösterin, böylece $ABCD$ bir [[rhombus|eşkenar dörtgen]]dir.
+1. Dört kenarın eşit olduğunu gösterin, böylece $ABCD$ bir [[rhombus|eşkenar dörtgendir]].
 2. İki köşegenin uzunluklarını bulun ve aynı orta noktaya sahip olduklarını gösterin.
 :::
 

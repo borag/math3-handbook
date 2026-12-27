@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Bölüm 1'deki gibi, sayıları [[substitution|yerine koyarak]] bir ifadenin değerini bulabilmeniz gerekir. Bölüm 5'ten bir [[equation|denklem]]in ve çözümlerinin ne olduğunu ve [[equivalent-equations|denk denklemler]] veren hamleleri bilmeniz gerekir. Bölüm 6'daki gibi bir adımın [[inverse-operation|ters işlem]]ini yapabilmeniz ve bir [[table-of-values|değer tablosu]] okuyabilmeniz gerekir.
+Bölüm 1'deki gibi, sayıları [[substitution|yerine koyarak]] bir ifadenin değerini bulabilmeniz gerekir. Bölüm 5'ten bir [[equation|denklemin]] ve çözümlerinin ne olduğunu ve [[equivalent-equations|denk denklemler]] veren hamleleri bilmeniz gerekir. Bölüm 6'daki gibi bir adımın [[inverse-operation|ters işlemini]] yapabilmeniz ve bir [[table-of-values|değer tablosu]] okuyabilmeniz gerekir.

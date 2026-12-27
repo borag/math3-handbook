@@ -19,7 +19,7 @@ $$ b = \frac{a + c}{2}. $$
 $a, b, c$ sayıları, ancak ve ancak iki adım eşit olduğunda, yani $b - a = c - b$ olduğunda bir aritmetik dizinin yan yana terimleridir. Her iki tarafa $a + b$ ekleyin: bu, $2b = a + c$ demektir, yani $b = \frac{a + c}{2}$ demektir.
 :::
 
-Demek ki ortadaki terim, iki komşusunun [[mean|ortalaması]]dır. İki sayının ortalamasına aritmetik ortalama da denir ve bu ad, dizinin adına uyar. Sayı doğrusunda $b$, @fig:ari-mean (a) içindeki gibi $a$ ile $c$'nin orta noktasıdır.
+Demek ki ortadaki terim, iki komşusunun [[mean|ortalamasıdır]]. İki sayının ortalamasına aritmetik ortalama da denir ve bu ad, dizinin adına uyar. Sayı doğrusunda $b$, @fig:ari-mean (a) içindeki gibi $a$ ile $c$'nin orta noktasıdır.
 
 ::: figure fig:ari-mean {fig=s20-ari-mean width=1}
 (a) Bir sayı doğrusunda yan yana üç terim $a, b, c$: $b$ orta noktadır ve her iki yanında $d$ kadar bir adım vardır. (b) $2, 3.5, 5, 6.5, 8, 9.5$ terimlerinin iki uçtan başlayarak ikişerli eşleştirilmesi. Her çift üst üste konunca aynı 11.5 yüksekliğini verir.

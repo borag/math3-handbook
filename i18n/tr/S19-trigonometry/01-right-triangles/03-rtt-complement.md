@@ -10,7 +10,7 @@ Kısım 2'deki tabloya yeniden bakın. Kosinüs satırı, sinüs satırının sa
 
 ## Tümler açılar
 
-Bir dik üçgenin iki dar açısının toplamı $90^\circ$'dir, çünkü üç açının toplamı $180^\circ$'dir (@thm:pll-angle-sum). Yani bu iki açı [[complementary-angles|tümler açılar]]dır.
+Bir dik üçgenin iki dar açısının toplamı $90^\circ$'dir, çünkü üç açının toplamı $180^\circ$'dir (@thm:pll-angle-sum). Yani bu iki açı [[complementary-angles|tümler açılardır]].
 
 ::: proposition prop:rtt-complement (Tümler açıların oranları)
 Her dar $A$ açısı için şu eşitlikler vardır:

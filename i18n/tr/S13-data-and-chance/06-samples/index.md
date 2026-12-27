@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Bölüm 1'den [[survey|anket]]i, Bölüm 3'ten [[measure-of-centre|merkezî eğilim ölçüsü]]nü ve [[data-median|ortanca]]yı, Bölüm 2'den [[dot-plot|nokta grafiği]]ni bilmeniz gerekir. Ayrıca S8'deki gibi bir grubun kesirlerini ve yüzdelerini de bilmeniz gerekir.
+Bölüm 1'den [[survey|anketi]], Bölüm 3'ten [[measure-of-centre|merkezî eğilim ölçüsünü]] ve [[data-median|ortancayı]], Bölüm 2'den [[dot-plot|nokta grafiğini]] bilmeniz gerekir. Ayrıca S8'deki gibi bir grubun kesirlerini ve yüzdelerini de bilmeniz gerekir.

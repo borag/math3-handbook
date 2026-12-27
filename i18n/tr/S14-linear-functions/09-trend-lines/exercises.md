@@ -7,11 +7,11 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:trd-plot {level=1}
-Bir havuz, altı günde ziyaretçilerini sayıyor. Hava sıcaklığı $x$ °C ve ziyaretçi sayısı $y$ olmak üzere değerler şöyle: $(20, 30)$, $(22, 35)$, $(25, 50)$, $(27, 55)$, $(30, 70)$, $(32, 80)$. Serpilme grafiğini çizin ve örüntüyü anlatın.
+Bir havuz, altı günde ziyaretçilerini sayıyor. Hava sıcaklığı $x$ °C ve ziyaretçi sayısı $y$ olmak üzere değerler şöyle: $(20, 30)$, $(22, 35)$, $(25, 50)$, $(27, 55)$, $(30, 70)$, $(32, 80)$. Saçılım grafiğini çizin ve örüntüyü anlatın.
 :::
 
 ::: exercise exr:trd-pattern {level=1}
-Her serpilme grafiği için noktaların yükselmesini mi, alçalmasını mı, yoksa hiçbir eğilim göstermemesini mi beklediğinizi söyleyin.
+Her saçılım grafiği için noktaların yükselmesini mi, alçalmasını mı, yoksa hiçbir eğilim göstermemesini mi beklediğinizi söyleyin.
 
 1. Bir arabanın yaşı ve fiyatı.
 2. Bir öğrencinin ayakkabı numarası ve boyu.
@@ -35,7 +35,7 @@ Bir kafenin, sıcaklığı $x$ °C olan bir günde sattığı soğuk içecek say
 :::
 
 ::: exercise exr:trd-not-trend {level=1}
-Canan, on noktalı bir serpilme grafiğinin en alttaki iki noktasından geçen doğruyu çiziyor. Öbür bütün noktalar onun doğrusunun üstünde. Bu bir eğilim doğrusu mudur? Açıklayın.
+Canan, on noktalı bir saçılım grafiğinin en alttaki iki noktasından geçen doğruyu çiziyor. Öbür bütün noktalar onun doğrusunun yukarısında. Bu bir eğilim doğrusu mudur? Açıklayın.
 :::
 
 ::: exercise exr:trd-groups {level=2}
@@ -47,7 +47,7 @@ $(1, 4)$, $(2, 5)$, $(3, 9)$, $(4, 10)$, $(5, 13)$ ve $(6, 16)$ noktalarının e
 :::
 
 ::: exercise exr:trd-shift {level=2}
-Açılıştaki kulaç uzunlukları ve boylar için $y = x$ doğrusunun hataları 2, 0, 2, $(-4)$, $(-1)$, 4, $(-2)$ ve $(-1)$'dir. $y = x - 3$ doğrusu için hataları ve toplamlarını bulun. Sonra toplamı @prop:trd-means ile yeniden bulun.
+Bölümün başındaki kulaç uzunlukları ve boylar için $y = x$ doğrusunun hataları 2, 0, 2, $(-4)$, $(-1)$, 4, $(-2)$ ve $(-1)$'dir. $y = x - 3$ doğrusu için hataları ve toplamlarını bulun. Sonra toplamı @prop:trd-means ile yeniden bulun.
 :::
 
 ::: exercise exr:trd-best-b {level=2}
@@ -71,10 +71,10 @@ Bir yürüyüşçü grubu, $x$ km yükseklikteki hava sıcaklığını $y$ °C o
 :::
 
 ::: exercise exr:trd-two-lines {level=2}
-$(1, 2)$, $(2, 3)$, $(3, 7)$ ve $(4, 8)$ noktalarının ortalama noktası $\left(\frac{5}{2}, 5\right)$'dir.
+$(1, 2)$, $(2, 3)$, $(3, 7)$ ve $(4, 8)$ noktalarının ortalama noktası $\left(\frac{5}{2}, 5\right)$'tir.
 
 1. $y = 2x$ ve $y = 5$ doğrularının ikisinin de bu noktadan geçtiğini gösterin.
-2. İki doğrunun hatalarını ve hataların büyüklüklerinin toplamını bulun.
+2. İki doğrunun hatalarını ve hataların mutlak değerlerinin toplamını bulun.
 3. Hangi doğru daha iyi bir eğilim doğrusudur?
 :::
 
@@ -83,7 +83,7 @@ Bir şehirde, daha çok itfaiye aracının gittiği yangınlar daha çok hasar d
 :::
 
 ::: exercise exr:trd-outlier {level=2}
-Açılıştaki sekiz öğrenciye, kulaç uzunluğu 180 cm ve boyu 126 cm olan dokuzuncu bir öğrenci katılıyor. Sekiz öğrencinin toplamları 1296 ve 1296'dır. Yeni ortalama noktasını bulun. $y = x$ doğrusu hâlâ bu noktadan geçiyor mu? Yeni ikilinin gerçek bir ölçüm olması olası mı?
+Bölümün başındaki sekiz öğrenciye, kulaç uzunluğu 180 cm ve boyu 126 cm olan dokuzuncu bir öğrenci katılıyor. Sekiz öğrencinin toplamları 1296 ve 1296'dır. Yeni ortalama noktasını bulun. $y = x$ doğrusu hâlâ bu noktadan geçiyor mu? Yeni ikilinin gerçek bir ölçüm olması olası mı?
 :::
 
 ::: exercise exr:trd-groups-zero {level=3}
@@ -100,7 +100,7 @@ Bir veri kümesinin bütün ikinci sayılarına 5 ekliyoruz. İki grubun doğrus
 
 ## Konuşalım
 
-- Açılıştaki kulaç uzunlukları ve boylarla bir arkadaşınıza iki grup yöntemini öğretin. Doğrunun neden ortalama noktasından geçtiğini açıklayın.
+- Bölümün başındaki kulaç uzunlukları ve boylarla bir arkadaşınıza iki grup yöntemini öğretin. Doğrunun neden ortalama noktasından geçtiğini açıklayın.
 - İki farklı doğrunun hatalarının toplamı da 0 olabilir. Daha iyi olanı nasıl seçersiniz?
 - Bir eğilim doğrusundan yapılan tahmine ne zaman güvenirsiniz, ne zaman güvenmezsiniz?
-- Küçük proje: on kişinin kulaç uzunluğunu ve boyunu ölçün. Serpilme grafiğini çizin, iki grubun doğrusunu bulun ve eğimini 1 ile karşılaştırın.
+- Küçük proje: on kişinin kulaç uzunluğunu ve boyunu ölçün. Saçılım grafiğini çizin, iki grubun doğrusunu bulun ve eğimini 1 ile karşılaştırın.

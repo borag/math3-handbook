@@ -14,11 +14,11 @@ reviewed_by: ""
 - $C$ noktası, ancak ve ancak $A$'dan $C$'ye eğim $m$ ise $A$'dan geçen ve eğimi $m$ olan doğru üzerindedir.
 - $y = mx + b$ grafiğinin herhangi iki noktası arasındaki eğim $m$'dir. Grafik, $(0, b)$ ve $(1, m + b)$ noktalarından geçen doğrudur ve eğimi $m$'dir.
 - $y = kx$ doğru orantısının grafiği, orijinden geçen ve eğimi $k$ olan doğrudur. $k$ birim orandır.
-- Pozitif eğim sağa doğru yukarı çıkar, negatif eğim aşağı iner, 0 eğim ise yataydır. Düşey bir doğrunun eğimi yoktur.
-- Eğimin işaretsiz değeri ne kadar büyükse doğru o kadar diktir.
-- Bir noktadan ve $\tfrac{p}{q}$ eğiminden bir doğru çizmek için noktadan $q$ kadar sağa ve $p$ kadar yukarı yürüyün, sonra bunu yineleyin.
-- Eksenler nicelikleri gösterdiğinde eğim, birimi “her girdi birimi için çıktı birimi” olan bir birimli orandır; örneğin her saat için km.
-- Açılıştaki rampalar: A rampasının eğimi $\tfrac{2}{5} = \tfrac{16}{40}$, B rampasının eğimi $\tfrac{3}{8} = \tfrac{15}{40}$'tir, bu yüzden A rampası daha diktir.
+- Eğimi pozitif olan doğru sağa doğru yükselir, negatif olan alçalır, eğimi 0 olan doğru yataydır. Düşey bir doğrunun eğimi tanımsızdır.
+- Eğimin mutlak değeri ne kadar büyükse doğru o kadar diktir.
+- Bir noktadan ve $\tfrac{p}{q}$ eğiminden bir doğru çizmek için noktadan $q$ birim sağa ve $p$ birim yukarı gidin, sonra bunu yineleyin.
+- Eksenlerde birimli nicelikler varsa eğim, birimi “her girdi birimi için çıktı birimi” olan bir değişim oranıdır; örneğin her saat için km.
+- Bölümün başındaki rampalar: A rampasının eğimi $\tfrac{2}{5} = \tfrac{16}{40}$, B rampasının eğimi $\tfrac{3}{8} = \tfrac{15}{40}$'tir, bu yüzden A rampası daha diktir.
 
 ## Semboller
 

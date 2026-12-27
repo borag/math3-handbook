@@ -54,7 +54,7 @@ $x^2 - 2x = -5$, yani $x^2 - 2x + 1 = -4$ ve $(x - 1)^2 = -4$. Bir karenin değe
 ::: example ex:cs-solve-double
 $4x^2 - 12x + 9 = 0$ denklemini çözün.
 
-1\. adım: $x^2 - 3x + \frac{9}{4} = 0$. Burada sol taraf zaten bir karedir: $\left(x - \frac{3}{2}\right)^2 = 0$. Böylece tek bir çözüm vardır: $x = \frac{3}{2}$. Ayrıca $4x^2 - 12x + 9 = (2x - 3)^2$ olduğunu da görebilirdik. Bu, Bölüm 5'teki bir [[perfect-square-trinomial|tam kare üç terimli]]dir.
+1\. adım: $x^2 - 3x + \frac{9}{4} = 0$. Burada sol taraf zaten bir karedir: $\left(x - \frac{3}{2}\right)^2 = 0$. Böylece tek bir çözüm vardır: $x = \frac{3}{2}$. Ayrıca $4x^2 - 12x + 9 = (2x - 3)^2$ olduğunu da görebilirdik. Bu, Bölüm 5'teki bir [[perfect-square-trinomial|tam kare üç terimlidir]].
 :::
 
 Bu beş örnek bütün olası sonuçları gösterir. Tam sayı olan iki kök, kareköklü iki kök, tek kök ya da hiç kök olabilir. 1. adımdaki kesirler bir sorun değildir, yalnızca daha çok işlem demektir.

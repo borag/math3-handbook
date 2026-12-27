@@ -10,7 +10,7 @@ Birçok cisim tek bir kutu değildir. Bir basamak, bir ev ya da L harfi iki ya d
 
 ## Kutuları birleştirin
 
-Bölüm 6'da bir [[composite-shape|bileşik şekil]]in alanını, onu dikdörtgenlere ayırarak buldunuz. Aynısını bir cisimle de yapabilirsiniz: cismi kutulara ayırın, her kutunun hacmini bulun ve toplayın.
+Bölüm 6'da bir [[composite-shape|bileşik şekilin]] alanını, onu dikdörtgenlere ayırarak buldunuz. Aynısını bir cisimle de yapabilirsiniz: cismi kutulara ayırın, her kutunun hacmini bulun ve toplayın.
 
 ::: example ex:cubv-two-cuts (Bir cisim, iki kesim)
 @fig:cubv-composite içindeki cisim 5 cm uzunluğunda ve 3 cm genişliğindedir. Sol parçası 4 cm yüksekliğinde, sağ parçası 2 cm yüksekliğindedir.

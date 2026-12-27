@@ -1,5 +1,5 @@
 ---
-title: "Veriden geçen doğrular: serpilme grafikleri ve eğilim doğruları"
+title: "Veriden geçen doğrular: saçılım grafikleri ve eğilim doğruları"
 source: content/S14-linear-functions/09-trend-lines/index.md
 source_hash: "98184dc4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -21,14 +21,14 @@ Sekiz öğrencinin kulaç uzunluğu ve boyu, her öğrenci için bir nokta. Nokt
 Noktalar tek bir doğru üzerinde değil. Gerçek veriler nadiren öyle olur. Ama bir doğruyu yakından izlerler: boy, yaklaşık olarak kulaç uzunluğudur. Bu bölümde böyle bir doğru çizeceğiz, denklemini bulacağız, doğrunun veriye ne kadar iyi uyduğunu ölçeceğiz ve onunla tahminler yapacağız.
 
 ::: note {for=teachers}
-Bu bölüm serpilme grafiğini ve eğilim doğrusunu tanımlar ve bunlar hakkında üç olgu ispatlar. Ortalama noktası, en küçük ve en büyük değerler arasında yer alır. Eşit büyüklükte iki grubun ortalama noktalarından geçen doğru, bütün verinin ortalama noktasından geçer. Bir doğrunun düşey hataları, ancak ve ancak doğru ortalama noktasından geçiyorsa toplamda 0 eder. Son kısım eğimi birimli oran olarak okur ve verinin içindeki tahminleri, verinin çok dışındaki tahminlerden ayırır. Sık görülen hatalar şunlardır: noktaları bir çizgi grafiği gibi birleştirmek, noktaların çoğunun bir yanda kaldığı bir doğru çizmek, işareti yanlış bir hata hesaplamak ve bir eğilimin bir neden gösterdiğine inanmak.
+Bu bölüm saçılım grafiğini ve eğilim doğrusunu tanımlar ve bunlar hakkında üç sonuç ispatlar. Ortalama noktası, en küçük ve en büyük değerler arasında yer alır. Eşit büyüklükte iki grubun ortalama noktalarından geçen doğru, bütün verinin ortalama noktasından geçer. Bir doğrunun düşey hataları, ancak ve ancak doğru ortalama noktasından geçiyorsa toplamda 0 eder. Son kısımda eğim, değişim oranı olarak ele alınır ve verinin içindeki tahminler, verinin çok dışındaki tahminlerden ayrılır. Sık görülen hatalar şunlardır: noktaları bir çizgi grafiği gibi birleştirmek, noktaların çoğunun bir yanda kaldığı bir doğru çizmek, işareti yanlış bir hata hesaplamak ve bir eğilimin bir neden gösterdiğine inanmak.
 :::
 
 ## Hedefler
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-- bir serpilme grafiği çizmek ve noktalarının yükselip yükselmediğini, alçalıp alçalmadığını ya da hiçbir eğilim göstermediğini söylemek;
+- bir saçılım grafiği çizmek ve noktalarının yükselip yükselmediğini, alçalıp alçalmadığını ya da hiçbir eğilim göstermediğini söylemek;
 - bir veri kümesinin ortalama noktasını bulmak;
 - iki grubun ortalama noktalarından geçen bir eğilim doğrusu çizmek ve denklemini bulmak;
 - bir eğilim doğrusunun hatalarını hesaplamak ve doğrunun veriye ne kadar iyi uyduğunu yargılamak;
@@ -37,4 +37,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Bölüm 3 ve 4'ten $y = mx + b$ denklemini, iki noktadan geçen doğruyu ve [[linear-interpolation]] yöntemini bilmeniz gerekir. Bölüm 2'den [[slope-of-line|eğimi]] birimli oran olarak bilmeniz gerekir. S13'ten bir sayı listesinin ortalamasını bilmeniz gerekir: sayıların toplamının, kaç sayı olduğuna bölümü. S9'dan günde kaç santimetre gibi bir [[rate]] kavramını bilmeniz gerekir.
+Bölüm 3 ve 4'ten $y = mx + b$ denklemini, iki noktadan geçen doğruyu ve [[linear-interpolation]] yöntemini bilmeniz gerekir. Bölüm 2'den [[slope-of-line|eğimi]] değişim oranı olarak bilmeniz gerekir. S13'ten bir sayı listesinin ortalamasını bilmeniz gerekir: sayıların toplamının, kaç sayı olduğuna bölümü. S9'dan günde kaç santimetre gibi bir [[rate]] kavramını bilmeniz gerekir.

@@ -66,7 +66,7 @@ Tepe noktasını, ekseni ve açılma yönünü okuyun.
 $y = 2(x - 1)^2 - 3$ grafiği, tepe noktası $(1, -3)$ ve kesikli çizgiyle gösterilen $x = 1$ ekseniyle. $(0, -1)$ ve $(2, -1)$ noktaları eksenin iki yanında aynı yüksekliktedir. Grafik $x$ ekseniyle $1 \pm \sqrt{1.5}$ noktalarında kesişir.
 :::
 
-Tepe noktası biçimi kesişimleri de verir. (a) şıkkında $x = 0$ için $y = 2 \cdot 1 - 3 = -1$. $x$-kesişimleri için $2(x - 1)^2 - 3 = 0$ denklemini çözün: $(x - 1)^2 = \frac{3}{2}$, yani $x = 1 \pm \sqrt{1.5}$, yaklaşık $-0.22$ ve $2.22$. (b) şıkkında $-(x + 2)^2 + 4 = 0$ denkleminden $(x + 2)^2 = 4$ bulunur, yani $x = 0$ ya da $x = -4$.
+Tepe noktası biçimi kesişimleri de verir. (a) şıkkında $x = 0$ için $y = 2 \cdot 1 - 3 = -1$. $x$-kesenleri için $2(x - 1)^2 - 3 = 0$ denklemini çözün: $(x - 1)^2 = \frac{3}{2}$, yani $x = 1 \pm \sqrt{1.5}$, yaklaşık $-0.22$ ve $2.22$. (b) şıkkında $-(x + 2)^2 + 4 = 0$ denkleminden $(x + 2)^2 = 4$ bulunur, yani $x = 0$ ya da $x = -4$.
 
 ## Resimden denkleme
 
@@ -90,5 +90,5 @@ Orijini seçmek işi kısalttı. Orijin bir uçta olsaydı tepe noktası $(10, 5
 1. Tepe noktasını, ekseni ve açılma yönünü yazın: (a) $y = (x - 5)^2 + 1$ (b) $y = -3(x + 1)^2$ (c) $y = 4 - x^2$.
 2. $y = x^2$ grafiği 2 birim sola ve 3 birim aşağı öteleniyor. Yeni grafiğin denklemini yazın.
 3. Bir parabolün tepe noktası $(-1, 4)$ ve parabol $(1, 0)$ noktasından geçiyor. Denklemini bulun.
-4. $y = (x - 2)^2 - 9$ fonksiyonunun $x$-kesişimlerini bulun.
+4. $y = (x - 2)^2 - 9$ fonksiyonunun $x$-kesenlerini bulun.
 :::

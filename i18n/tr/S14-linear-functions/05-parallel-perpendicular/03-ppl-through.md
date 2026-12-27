@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir çiftçinin düz bir kanalı ve kanalın yanında bir evi var. Evden kanala en kısa hendeği kazmak istiyor. S12, bir noktadan bir doğruya en kısa yolun dik doğru boyunca olduğunu söyler. Bu yüzden evinden geçen ve kanala dik olan doğruya, bir de bu doğrunun kanalla kesiştiği noktaya ihtiyacı var. Bu kısımda verilen bir noktadan geçen ve verilen bir doğruya paralel ya da dik olan doğruların denklemlerini yazıyoruz. Sonra bunları bir doğruya en kısa yolu ve bir doğru parçasının orta dikmesini bulmak için kullanıyoruz.
+Bir çiftçinin düz bir kanalı ve kanalın yanında bir evi var. Evden kanala en kısa hendeği kazmak istiyor. S12, bir noktadan bir doğruya en kısa yolun dikme olduğunu söyler. Bu yüzden evinden geçen ve kanala dik olan doğruya, bir de bu doğrunun kanalla kesiştiği noktaya ihtiyacı var. Bu kısımda verilen bir noktadan geçen ve verilen bir doğruya paralel ya da dik olan doğruların denklemlerini yazıyoruz. Sonra bunları bir doğruya en kısa yolu ve bir doğru parçasının orta dikmesini bulmak için kullanıyoruz.
 
-## Bir noktadan geçen dik doğru
+## Bir noktadan geçen dikme
 
-Kısım 1, bir noktadan geçen paraleli buldu. Eğimini bildiğimiz sürece dik doğruyu yazmak da aynı derecede kolaydır.
+Kısım 1'de bir noktadan geçen paraleli bulduk. Eğimini bildiğimiz sürece dikmeyi yazmak da aynı derecede kolaydır.
 
-::: proposition prop:ppl-perp-through (Bir noktadan geçen dik doğru)
+::: proposition prop:ppl-perp-through (Bir noktadan geçen dikme)
 $L$, $y = mx + b$ doğrusu olsun ve $P = (x_1, y_1)$ herhangi bir nokta olsun.
 
 1. $m \neq 0$ ise $P$'den geçen ve $L$'ye dik olan doğru $y - y_1 = -\tfrac{1}{m}(x - x_1)$ doğrusudur.
@@ -22,7 +22,7 @@ $L$, $y = mx + b$ doğrusu olsun ve $P = (x_1, y_1)$ herhangi bir nokta olsun.
 ::: proof
 1. $K$, $y - y_1 = -\tfrac{1}{m}(x - x_1)$ doğrusu olsun. Bu doğru $P$'den geçer ve Bölüm 4'e göre eğimi $-\tfrac{1}{m}$'dir. $m \times (-\tfrac{1}{m}) = -1$ olduğundan $K$ doğrusu, @thm:ppl-perp gereği $L$'ye diktir. S12'ye göre $P$'den geçen ve $L$'ye dik olan yalnızca bir doğru vardır, o da $K$'dir.
 
-2. $L$ yataydır ve $x = x_1$ düşey doğrusu $P$'den geçer. İki eksenin dik olması gibi, bir yatay doğru ile bir düşey doğru diktir. Yine $P$'den geçen yalnızca bir dik doğru vardır.
+2. $L$ yataydır ve $x = x_1$ düşey doğrusu $P$'den geçer. İki eksenin dik olması gibi, bir yatay doğru ile bir düşey doğru diktir. Yine $P$'den geçen yalnızca bir dikme vardır.
 :::
 
 @fig:ppl-through, $y = 2x - 1$ doğrusunu, $P = (7, 3)$ noktasını ve $P$'den geçen iki doğruyu gösteriyor: paralel olanı ve dik olanı.
@@ -46,7 +46,7 @@ Adım 4. $(7, 3)$'ten $(3, 5)$'e yatay değişim $-4$, düşey değişim 2'dir. 
 $P$'den geçen paralel daha kolaydır: eğimi aynı olan 2'dir, yani $y - 3 = 2(x - 7)$, bu da $y = 2x - 11$ demektir.
 
 ::: example ex:ppl-vertical-case (Örnek olmayan bir durum)
-$(3, -2)$ noktasından geçen ve $x = 5$ doğrusuna dik olan doğruyu bulun. “Eğimin çarpmaya göre tersinin ters işaretlisini alın” kuralı burada uygulanmaz, çünkü $x = 5$ düşey doğrusunun eğimi yoktur. Düşey bir doğruya dik olan doğru yataydır. Bu yüzden cevap $y = -2$'dir. @prop:ppl-perp-through içindeki formül, eğimi 0 olmayan bir doğru ister.
+$(3, -2)$ noktasından geçen ve $x = 5$ doğrusuna dik olan doğruyu bulun. “Eğimin çarpmaya göre tersinin ters işaretlisini alın” kuralı burada uygulanmaz, çünkü $x = 5$ düşey doğrusunun eğimi tanımsızdır. Düşey bir doğruya dik olan doğru yataydır. Bu yüzden cevap $y = -2$'dir. @prop:ppl-perp-through içindeki formül, eğimi 0 olmayan bir doğru ister.
 :::
 
 ## Bir doğru parçasının orta noktası
@@ -87,13 +87,13 @@ Adım 4. Doğrunun bir noktasıyla, örneğin $C = (4, 1)$ ile kontrol edin. S12
 $A = (1, 2)$ noktasından $B = (5, 4)$ noktasına çizilen doğru parçası, orta noktası $M = (3, 3)$ ve orta dikmesi $y = -2x + 9$. Orta dikmenin $C = (4, 1)$ noktası $A$'ya ne kadar uzaksa $B$'ye de o kadar uzaktır.
 :::
 
-::: pitfall pit:ppl-old-intercept (Eski kesişim)
-Hoa, $(2, 5)$ noktasından geçen ve $y = 2x + 3$ doğrusuna dik olan doğruyu istiyor. $y = -\tfrac{1}{2}x + 3$ yazıyor. Eğimi doğru buldu ama eski doğrunun $y$-kesişimi olan 3'ü korudu. Onun doğrusu $(2, 5)$'ten geçmez, çünkü $-\tfrac{1}{2} \times 2 + 3 = 2$ eder. Yeni doğrunun kendi kesişimi vardır. Bunu verilen noktadan nokta-eğim biçimiyle bulun: $y - 5 = -\tfrac{1}{2}(x - 2)$, yani $y = -\tfrac{1}{2}x + 6$.
+::: pitfall pit:ppl-old-intercept (Eski $y$-keseni)
+Hoa, $(2, 5)$ noktasından geçen ve $y = 2x + 3$ doğrusuna dik olan doğruyu istiyor. $y = -\tfrac{1}{2}x + 3$ yazıyor. Eğimi doğru buldu ama eski doğrunun $y$-keseni olan 3'ü korudu. Onun doğrusu $(2, 5)$'ten geçmez, çünkü $-\tfrac{1}{2} \times 2 + 3 = 2$ eder. Yeni doğrunun kendi $y$-keseni vardır. Bunu verilen noktadan nokta-eğim biçimiyle bulun: $y - 5 = -\tfrac{1}{2}(x - 2)$, yani $y = -\tfrac{1}{2}x + 6$.
 :::
 
 ::: check chk:ppl-through
-1. $(2, -1)$ noktasından geçen ve $y = -4x + 3$ doğrusuna dik olan doğruyu yazın.
-2. $(-3, 4)$ noktasından geçen ve $2x - y = 7$ doğrusuna paralel olan doğruyu ve aynı noktadan geçen, ona dik olan doğruyu yazın.
+1. $(2, -1)$ noktasından geçen ve $y = -4x + 3$ doğrusuna dik olan doğrunun denklemini yazın.
+2. $(-3, 4)$ noktasından geçen ve $2x - y = 7$ doğrusuna paralel olan doğrunun denklemini ve aynı noktadan geçen, ona dik olan doğrunun denklemini yazın.
 3. $(-2, 5)$ ve $(6, -1)$ noktalarının orta noktasını bulun.
 4. $(0, 0)$ noktasından $(4, 2)$ noktasına çizilen doğru parçasının orta dikmesini bulun.
 :::

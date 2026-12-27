@@ -17,8 +17,8 @@ Bir $(a_n)$ dizisinin bir ya da daha fazla ilk terimini ve sonraki her terimi ke
 $a_1 = 5$, $a_{n+1} = a_n + 3$ kuralı bir indirgeme bağıntısıdır. Terimleri 5, 8, 11, 14 diye birbiri ardından verir. Bununla $a_{100}$'ü bulmak için önce ondan önceki 99 terimi hesaplamamız gerekir. $a_n = 3n + 2$ formülü ise açıktır. Aynı diziyi verir ve $a_{100} = 302$ değerini hemen verir.
 
 ::: example ex:rcs-known (Eski diziler yeni biçimde)
-1. İlk terimi $a$ ve ortak farkı $d$ olan bir [[arithmetic-sequence|aritmetik dizi]]nin indirgeme bağıntısı $a_1 = a$, $a_{n+1} = a_n + d$'dir. Açık formülü @prop:ari-nth gereğince $a_n = a + (n - 1)d$'dir.
-2. İlk terimi $a$ ve [[common-ratio|ortak oranı]] $r$ olan bir [[geometric-sequence|geometrik dizi]]nin kuralı $a_1 = a$, $a_{n+1} = r a_n$, açık formülü $a_n = a r^{n-1}$'dir.
+1. İlk terimi $a$ ve ortak farkı $d$ olan bir [[arithmetic-sequence|aritmetik dizinin]] indirgeme bağıntısı $a_1 = a$, $a_{n+1} = a_n + d$'dir. Açık formülü @prop:ari-nth gereğince $a_n = a + (n - 1)d$'dir.
+2. İlk terimi $a$ ve [[common-ratio|ortak oranı]] $r$ olan bir [[geometric-sequence|geometrik dizinin]] kuralı $a_1 = a$, $a_{n+1} = r a_n$, açık formülü $a_n = a r^{n-1}$'dir.
 3. Faktöriyellerin kuralı $1! = 1$, $(n + 1)! = (n + 1) \cdot n!$'dir. Kural, önceki terimin yanında $n$ indisini de kullanır. Açık formül $n! = 1 \cdot 2 \cdot 3 \cdots n$ çarpımıdır.
 :::
 
@@ -51,7 +51,7 @@ Bir açık formülü ispatlamak için iki şeyi kontrol ederiz: formül doğru i
 ::: example ex:rcs-hanoi-proof (Kuleler için formül)
 $b_n = 2^n - 1$ olsun. O zaman $b_1 = 1 = M_1$ olur. Ayrıca her $n$ için şu eşitlik vardır:
 $$ 2b_n + 1 = 2(2^n - 1) + 1 = 2^{n+1} - 1 = b_{n+1}, $$
-yani $(b_n)$ dizisi $b_{n+1} = 2b_n + 1$ kuralına uyar. @prop:rcs-same-start gereğince her $n$ için $M_n = 2^n - 1$'dir. 10 diskli bulmaca $2^{10} - 1 = 1023$ hamle ister. $2^n - 1$ sayısı aynı zamanda Bölüm 5'teki $1 + 2 + 4 + \dots + 2^{n-1}$ [[geometric-sum|geometrik seri]]sidir.
+yani $(b_n)$ dizisi $b_{n+1} = 2b_n + 1$ kuralına uyar. @prop:rcs-same-start gereğince her $n$ için $M_n = 2^n - 1$'dir. 10 diskli bulmaca $2^{10} - 1 = 1023$ hamle ister. $2^n - 1$ sayısı aynı zamanda Bölüm 5'teki $1 + 2 + 4 + \dots + 2^{n-1}$ [[geometric-sum|geometrik serisidir]].
 :::
 
 ::: pitfall pit:rcs-no-start (Bir kural başlangıcını ister)
@@ -60,7 +60,7 @@ yani $(b_n)$ dizisi $b_{n+1} = 2b_n + 1$ kuralına uyar. @prop:rcs-same-start ge
 
 ## $a_{n+1} = r a_n + c$ biçimindeki kurallar
 
-Kulelerin kuralı, $r$ ve $c$ sabit sayılar olmak üzere $a_{n+1} = r a_n + c$ kuralının bir örneğidir. Her adımda $f(x) = rx + c$ doğrusal fonksiyonu çalışır. $r \ne 1$ için S17'deki @thm:fcomp-linear-iterate, $f$'nin yinelemelerini $p = \frac{c}{1 - r}$ [[fixed-point-of-function|sabit nokta]]sı çevresinde verir. Bu teorem dizilerin diliyle şunu söyler.
+Kulelerin kuralı, $r$ ve $c$ sabit sayılar olmak üzere $a_{n+1} = r a_n + c$ kuralının bir örneğidir. Her adımda $f(x) = rx + c$ doğrusal fonksiyonu çalışır. $r \ne 1$ için S17'deki @thm:fcomp-linear-iterate, $f$'nin yinelemelerini $p = \frac{c}{1 - r}$ [[fixed-point-of-function|sabit noktası]] çevresinde verir. Bu teorem dizilerin diliyle şunu söyler.
 
 ::: proposition prop:rcs-linear ($a_{n+1} = r a_n + c$ kuralı)
 $r \ne 1$ olsun, $p = \frac{c}{1 - r}$ olsun ve her $n \ge 1$ için $a_{n+1} = r a_n + c$ olsun. O zaman şu eşitlik vardır:

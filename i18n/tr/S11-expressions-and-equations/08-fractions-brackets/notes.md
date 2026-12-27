@@ -18,7 +18,7 @@ Biliyor musunuz? Ahmes'in problemini bu bölümün yöntemiyle de çözebilirsin
 
 ## Buradan nereye
 
-@sec:a-plan-for-any-equation içindeki plan, bir bilinmeyenli her birinci dereceden denklemi çözer. Bölüm 9'da hikâyelerden bu tür denklemler yazarsınız. Bölüm 11'de aynı adımları bir [[formula>|formül]]de değişkeni yalnız bırakmak için kullanırsınız. Bölüm 12'de harfin ortadan kalktığı, hiç çözümü olmayan ya da her sayının çözüm olduğu denklemlerle karşılaşırsınız. Orantılar; benzer şekillerin, oranların ve ölçekli çizimlerin incelenmesinde yeniden karşınıza çıkar. @prop:fra-cross ile verilen kural, aynı zamanda iki kesrin ne zaman eşit olduğunu söyleyen kuraldır. Sonraki ciltler bu kuralı rasyonel sayıları kurmak için kullanır.
+@sec:a-plan-for-any-equation içindeki plan, bir bilinmeyenli her birinci dereceden denklemi çözer. Bölüm 9'da hikâyelerden bu tür denklemler yazarsınız. Bölüm 11'de aynı adımları bir [[formula>|formülde]] değişkeni yalnız bırakmak için kullanırsınız. Bölüm 12'de harfin ortadan kalktığı, hiç çözümü olmayan ya da her sayının çözüm olduğu denklemlerle karşılaşırsınız. Orantılar; benzer şekillerin, oranların ve ölçekli çizimlerin incelenmesinde yeniden karşınıza çıkar. @prop:fra-cross ile verilen kural, aynı zamanda iki kesrin ne zaman eşit olduğunu söyleyen kuraldır. Sonraki ciltler bu kuralı rasyonel sayıları kurmak için kullanır.
 
 ## Başka kitaplar
 

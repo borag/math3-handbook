@@ -6,7 +6,7 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: "Bora Gonul"
 ---
 
-@fig:bot-form içindeki $5x - 3 = 2x + 9$ denklemine bakın. Her iki taraf da [[linear-expression|birinci dereceden ifade]]dir: bir sayı çarpı $x$, artı bir sayı. Böylece denklemi dört sayı belirler: $x$'in iki [[coefficient|katsayı]]sı ve iki [[constant-term|sabit terim]].
+@fig:bot-form içindeki $5x - 3 = 2x + 9$ denklemine bakın. Her iki taraf da [[linear-expression|birinci dereceden ifadedir]]: bir sayı çarpı $x$, artı bir sayı. Böylece denklemi dört sayı belirler: $x$'in iki [[coefficient|katsayısı]] ve iki [[constant-term|sabit terim]].
 
 ::: figure fig:bot-form {fig=s11-bot-form width=0.5}
 $5x - 3 = 2x + 9$ denklemi $ax + b = cx + d$ biçimindedir. Kutular $a = 5$, $b = -3$, $c = 2$ ve $d = 9$ olan dört sayıyı gösterir.

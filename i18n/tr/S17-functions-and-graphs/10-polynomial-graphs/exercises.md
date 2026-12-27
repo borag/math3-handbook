@@ -31,7 +31,7 @@ Her polinom için bir işaret tablosu yapın.
 :::
 
 ::: exercise exr:pgr-intercepts {level=1}
-$p(x) = (x - 2)(x + 1)(x - 5)$ için $y$-kesişimini, $x$-kesişimlerini ve uç davranışı bulun. Sonra grafiği kabaca çizin.
+$p(x) = (x - 2)(x + 1)(x - 5)$ için $y$-kesenini, $x$-kesenlerini ve uç davranışı bulun. Sonra grafiği kabaca çizin.
 :::
 
 ::: exercise exr:pgr-ivt-basic {level=1}

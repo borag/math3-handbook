@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-S13, Bölüm 10'dan bir oyunun [[expected-value]] kavramını bilmeniz gerekir. Bölüm 7'den [[sample-space-school|örnek uzay]], [[event-school|olay]]lar ve @sec:eql-model kısmındaki olasılık modelleri gerekir. Bölüm 6'dan bir örnek için [[derangement-school|düzensiz sıralama]]lar, Bölüm 9'dan @sec:rvr-spread kısmındaki bir kural için [[independent-events-school|bağımsız olay]]lar gerekir.
+S13, Bölüm 10'dan bir oyunun [[expected-value]] kavramını bilmeniz gerekir. Bölüm 7'den [[sample-space-school|örnek uzay]], [[event-school|olaylar]] ve @sec:eql-model kısmındaki olasılık modelleri gerekir. Bölüm 6'dan bir örnek için [[derangement-school|düzensiz sıralamalar]], Bölüm 9'dan @sec:rvr-spread kısmındaki bir kural için [[independent-events-school|bağımsız olaylar]] gerekir.

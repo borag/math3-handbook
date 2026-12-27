@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Bölüm 5'ten [[equation|denklem]], [[solution|çözüm]] ve [[solution-set|çözüm kümesi]] sözcüklerini ve $\{\ \}$ boş kümesini bilmeniz gerekir. Bölüm 4'ten [[equivalent-expressions|denk ifadeler]]i, çözüm kümesini koruyan iki hamleyle birlikte de [[equivalent-equations|denk denklemler]]i bilmeniz gerekir. Parantezleri [[expand|açmayı]], [[like-terms|benzer terimler]]i toplamayı ve bilinmeyenin iki tarafta da bulunduğu bir [[linear-equation|birinci dereceden denklem]]i çözmeyi bilmeniz gerekir.
+Bölüm 5'ten [[equation|denklem]], [[solution|çözüm]] ve [[solution-set|çözüm kümesi]] sözcüklerini ve $\{\ \}$ boş kümesini bilmeniz gerekir. Bölüm 4'ten [[equivalent-expressions|denk ifadeleri]], çözüm kümesini koruyan iki hamleyle birlikte de [[equivalent-equations|denk denklemleri]] bilmeniz gerekir. Parantezleri [[expand|açmayı]], [[like-terms|benzer terimleri]] toplamayı ve bilinmeyenin iki tarafta da bulunduğu bir [[linear-equation|birinci dereceden denklemi]] çözmeyi bilmeniz gerekir.

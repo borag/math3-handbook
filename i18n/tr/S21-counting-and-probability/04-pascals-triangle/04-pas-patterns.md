@@ -38,7 +38,7 @@ Bu, S20, Bölüm 3'teki Gauss toplamıdır. $n = 100$ için $\binom{101}{2} = 50
 ::: example ex:pas-pyramid (Toplardan bir piramit)
 Toplar, tabanı bir üçgen olan bir piramit biçiminde üst üste dizilmiştir. En üst katta 1 top vardır, altındaki katlarda $3, 6, 10, \dots$ top vardır; bunlar üçgensel sayılardır. Üstten $m$. katta $\binom{m + 1}{2}$ top vardır. 4 katlı bir piramitte
 $$ \binom{2}{2} + \binom{3}{2} + \binom{4}{2} + \binom{5}{2} = \binom{6}{3} = 20 $$
-top vardır; bu, @fig:pas-hockey içindeki toplamdır. Bu piramitlerdeki $\binom{m + 2}{3} = 1, 4, 10, 20, 35, \dots$ top sayıları [[tetrahedral-number>|dörtyüzlü sayı]]lardır.
+top vardır; bu, @fig:pas-hockey içindeki toplamdır. Bu piramitlerdeki $\binom{m + 2}{3} = 1, 4, 10, 20, 35, \dots$ top sayıları [[tetrahedral-number>|dörtyüzlü sayılardır]].
 :::
 
 ::: pitfall pit:pas-hockey-start (Sap kenardan başlar)

@@ -17,7 +17,7 @@ reviewed_by: ""
 1. $y = 2x - 9$ doğrusaldır; $m = 2$ ve $b = -9$'dur. $y = 7 - x$ doğrusaldır; $m = -1$ ve $b = 7$'dir. $y = x^{2} + 1$ doğrusal değildir. $y = \tfrac{1}{2}x$ doğrusaldır; $m = \tfrac{1}{2}$, $b = 0$'dır.
 2. Girdi 4 artar, bu yüzden çıktı $(-4) \times 4 = -16$ değişir. Çıktı 16 azalır, $-5$'ten $-21$'e düşer.
 3. Adım 2, başlangıç değeri $-5$'tir, bu yüzden $y = 2x - 5$.
-4. Girdiler 2, çıktılar 6 artıyor, bu yüzden oran $6 \div 2 = 3$'tür. 0 için çıktı 1'dir, bu yüzden $y = 3x + 1$.
+4. Girdiler 2, çıktılar 6 artıyor, bu yüzden değişim oranı $6 \div 2 = 3$'tür. 0 için çıktı 1'dir, bu yüzden $y = 3x + 1$.
 :::
 
 ::: answer chk:fn-graphs
@@ -28,15 +28,15 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fn-reading
-1. Grafik 14 veriyor ve $4 \times 2 + 6 = 14$.
+1. Grafik 14 lira veriyor ve $4 \times 2 + 6 = 14$.
 2. $4h + 6 = 38$ eşitliğinden $4h = 32$, yani $h = 8$ saat bulunur.
 3. Aşağı, çünkü $m = -\tfrac{1}{2}$ negatiftir.
 4. $b = 5$ ve $(0, 5)$ noktasından $(1, 3)$ noktasına doğru sağa 1, aşağı 2 gider, bu yüzden $m = -2$. Formül $y = -2x + 5$'tir.
 :::
 
 ::: solution exr:fn-name
-1. Girdi kütle, çıktı tutardır.
-2. Girdi hız, çıktı zamandır.
+1. Girdi kütle, çıktı fiyattır.
+2. Girdi hız, çıktı süredir.
 3. Girdi kenar, çıktı çevre uzunluğudur.
 4. Girdi hafta sayısı, çıktı boydur.
 :::
@@ -94,13 +94,13 @@ $y = -x + 4$ için tabloda $-2$ ile 5 arasındaki girdiler için çıktılar 6, 
 
 ::: solution exr:fn-taxi
 1. $c = 3d + 12$.
-2. $d = 0$ ile 5 arasında tutarlar 12, 15, 18, 21, 24 ve 27'dir.
-3. $3 \times 15 + 12 = 57$.
+2. $d = 0$ ile 5 arasında ücretler 12, 15, 18, 21, 24 ve 27 liradır.
+3. $3 \times 15 + 12 = 57$ lira.
 4. $3d + 12 = 60$ eşitliğinden $3d = 48$, yani $d = 16$ km bulunur.
 :::
 
 ::: solution exr:fn-uneven
-Girdilerin adımları 3, 1 ve 4, çıktıların adımları 9, 3 ve 12'dir. Bölümler $9 \div 3 = 3$, $3 \div 1 = 3$ ve $12 \div 4 = 3$, hepsi eşit. Yani oran $m = 3$'tür. 2 girdisinden 0'a geri gidince çıktı $3 \times 2 = 6$ azalır, 3'ten $-3$'e düşer. Yani $y = 3x - 3$. Kontrol: $3 \times 10 - 3 = 27$.
+Girdilerin adımları 3, 1 ve 4, çıktıların adımları 9, 3 ve 12'dir. Bölümler $9 \div 3 = 3$, $3 \div 1 = 3$ ve $12 \div 4 = 3$, hepsi eşit. Yani değişim oranı $m = 3$'tür. 2 girdisinden 0'a geri gidince çıktı $3 \times 2 = 6$ azalır, 3'ten $-3$'e düşer. Yani $y = 3x - 3$. Kontrol: $3 \times 10 - 3 = 27$.
 :::
 
 ::: solution exr:fn-start-not-zero
@@ -126,7 +126,7 @@ Tablo 0'dan değil, 1 girdisinden başlıyor. $b$ sayısı 0 girdisinin çıktı
 
 ::: solution exr:fn-phone
 1. A tarifesi: $y = 15$. B tarifesi: $y = x + 5$.
-2. A tarifesi her sütunda 15 tutar. B tarifesi 0, 5, 10, 15 ve 20 saat için 5, 10, 15, 20 ve 25 tutar.
+2. A tarifesi her sütunda 15 lira tutar. B tarifesi 0, 5, 10, 15 ve 20 saat için 5, 10, 15, 20 ve 25 lira tutar.
 3. A tarifesi 15 yüksekliğinde yatay bir doğrudur. B tarifesi $(0, 5)$ noktasından başlayıp her saat için 1 yukarı çıkan bir doğrudur.
 4. B tarifesi 10 saatten az için daha ucuzdur, çünkü $x < 10$ iken $x + 5 < 15$ olur. 10 saatte tarifeler aynı tutar, iki doğru $(10, 15)$ noktasında kesişir. 10 saatten fazla için A tarifesi daha ucuzdur.
 :::

@@ -48,11 +48,11 @@ $x = -1$, $2x + 3y = 7$ ve $y = -2$, $x - y = 5$ sistemlerini çözün.
 :::
 
 ::: exercise exr:tcs-coins {level=2}
-Bao'nun 2'lik ve 5'lik 15 madenî parası var ve bunların toplam değeri 54. Her türden kaç madenî parası var?
+Bao'nun 2 puanlık ve 5 puanlık 15 kartı var ve kartların toplamı 54 puan. Her türden kaç kartı var?
 :::
 
 ::: exercise exr:tcs-exact {level=2}
-$y = 3x - 2$ ve $y = -2x + 4$ doğrularını çizin ve kesiştikleri noktayı tahmin edin. Sonra sistemin kesin çözümünü bulun ve iki denklemde de kontrol edin.
+$y = 3x - 2$ ve $y = -2x + 4$ doğrularını çizin ve kesiştikleri noktayı tahmin edin. Sonra sistemin tam çözümünü bulun ve iki denklemde de kontrol edin.
 :::
 
 ::: exercise exr:tcs-ages {level=2}
@@ -67,7 +67,7 @@ Bir dikdörtgenin çevre uzunluğu 46 cm'dir. Uzunluğu, genişliğinin iki kat�
 $y = kx + 2$, $y = 3x - 1$ sistemini düşünün.
 
 1. $k$ hangi sayı olduğunda sistemin çözümü yoktur?
-2. Sistemin sonsuz çoklukta çözümü olabilir mi? Açıklayın.
+2. Sistemin sonsuz sayıda çözümü olabilir mi? Açıklayın.
 3. $k$ hangi sayı olduğunda çözümün birinci koordinatı 1 olur?
 :::
 
@@ -76,7 +76,7 @@ $3x - y = 4$ denkleminin, $6x - 2y = 8$, $6x - 2y = 5$ ve $x + y = 4$ denklemler
 :::
 
 ::: exercise exr:tcs-saving {level=2}
-Tuan'ın 20'si var ve her hafta 5 biriktiriyor. Canan'ın 12'si var ve her hafta 7 biriktiriyor. Kaç hafta sonra ikisinin parası eşit olur ve o zaman her birinin ne kadar parası olur? Canan her hafta bunun yerine 5 biriktirirse ne olur?
+Tuan'ın 20 lirası var ve her hafta 5 lira biriktiriyor. Canan'ın 12 lirası var ve her hafta 7 lira biriktiriyor. Kaç hafta sonra ikisinin parası eşit olur ve o zaman her birinin ne kadar parası olur? Canan her hafta bunun yerine 5 lira biriktirirse ne olur?
 :::
 
 ::: exercise exr:tcs-nine {level=2}
@@ -84,7 +84,7 @@ Bu, *Dokuz Bölüm* kitabının yedinci bölümündeki ilk problemdir. Bazı ins
 :::
 
 ::: exercise exr:tcs-rice {level=2}
-Bir dükkân iki çeşit pirinçten 20 kg karışım yapıyor. Birinci çeşidin kilogramı 3, ikinci çeşidin kilogramı 5'tir. Karışım toplam 76 tutuyor. Karışımda her çeşitten kaç kilogram var?
+Bir dükkân iki çeşit pirinçten 20 kg karışım yapıyor. Birinci çeşidin kilogramı 3 lira, ikinci çeşidin kilogramı 5 liradır. Karışım toplam 76 lira tutuyor. Karışımda her çeşitten kaç kilogram var?
 :::
 
 ::: exercise exr:tcs-error {level=2}
@@ -112,7 +112,7 @@ Bir sistemde $x$ ve $y$ cinsinden üç denklem olabilir.
 
 ## Konuşalım
 
-- Bir ikilinin bir sistemin çözümü olup olmadığını nasıl kontrol edeceğinizi bir arkadaşınıza öğretin. Mai'nin madenî paralarını kullanın ve $(1, 6)$ ikilisinin neden çözüm olmadığını gösterin.
+- Bir ikilinin bir sistemin çözümü olup olmadığını nasıl kontrol edeceğinizi bir arkadaşınıza öğretin. Mai'nin puan kartlarını kullanın ve $(1, 6)$ ikilisinin neden çözüm olmadığını gösterin.
 - Bir grafik iki doğrunun kesişme noktasını gösterir, ama bazen yalnızca bir tahmin olarak. Grafik ne zaman yeterlidir, ne zaman hesap yapmanız gerekir?
 - İki doğru neden tam olarak iki noktada kesişemez? Önce bir çizimle, sonra Bölüm 4'teki teoremle açıklayın.
 - Küçük proje: Kısım 3'teki teoremin her durumu için bir tane olmak üzere kendi üç hikâyenizi yazın. Bunları bir arkadaşınıza çözmesi için verin ve hangi hikâyenin cevabı olmadığını, nedenini sorun.

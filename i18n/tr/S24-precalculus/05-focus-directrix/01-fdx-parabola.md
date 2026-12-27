@@ -10,7 +10,7 @@ S15'te parabol, $y = ax^2$ grafiği ve onun ötelemeleriydi. Bölüm 4'te ise bi
 
 ## Bir doğruya uzaklık
 
-$P$ noktasının $\ell$ doğrusuna uzaklığı, $P$'den $\ell$ üzerindeki noktalara olan en kısa uzaklıktır. S16'ya göre bu uzaklık $PD$ uzunluğudur. Burada $D$, $P$'den $\ell$'ye indirilen [[foot-of-perpendicular|dikme ayağı]]dır. $\ell$ üzerindeki her başka $E$ noktası daha uzaktır, çünkü $PE$, $PDE$ dik üçgeninin hipotenüsüdür. Bu uzaklığı $d(P, \ell)$ ile gösteririz.
+$P$ noktasının $\ell$ doğrusuna uzaklığı, $P$'den $\ell$ üzerindeki noktalara olan en kısa uzaklıktır. S16'ya göre bu uzaklık $PD$ uzunluğudur. Burada $D$, $P$'den $\ell$'ye indirilen [[foot-of-perpendicular|dikme ayağıdır]]. $\ell$ üzerindeki her başka $E$ noktası daha uzaktır, çünkü $PE$, $PDE$ dik üçgeninin hipotenüsüdür. Bu uzaklığı $d(P, \ell)$ ile gösteririz.
 
 Yatay bir doğru için uzaklığı hesaplamak kolaydır. $P = (x, y)$ noktasının $y = c$ doğrusuna uzaklığı yüksekliklerin farkı olan $|y - c|$'dir, çünkü dikme ayağı $(x, c)$ noktasıdır. Aynı biçimde $(x, y)$ noktasının dik duran $x = c$ doğrusuna uzaklığı $|x - c|$'dir.
 
@@ -54,7 +54,7 @@ Burada $4f = 1$ olduğundan $f = \frac{1}{4}$ olur. Odak $\left(0, \frac{1}{4}\r
 
 ## Her tepe noktası, her açılış yönü
 
-[[vertex-form|Tepe noktası biçimi]]ndeki bir parabol, $y = ax^2$ parabolünün bir ötelemesidir. Öteleme, odağı ve doğrultmanı eğriyle birlikte taşır.
+[[vertex-form|Tepe noktası biçimindeki]] bir parabol, $y = ax^2$ parabolünün bir ötelemesidir. Öteleme, odağı ve doğrultmanı eğriyle birlikte taşır.
 
 ::: proposition prop:fdx-vertex-form (Tepe noktası biçiminden odak)
 $a \neq 0$ olmak üzere $y - k = a(x - h)^2$ parabolünün odağı $\left(h, k + \frac{1}{4a}\right)$, doğrultmanı $y = k - \frac{1}{4a}$ doğrusudur. Odak uzaklığı $\frac{1}{4|a|}$'dir.

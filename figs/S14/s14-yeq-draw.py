@@ -16,7 +16,9 @@ def draw(c):
     line(c, P, M, B, BOX, color="muted")
     pts = [(0, -2), (4, 1), (8, 4)]
     for p, q in zip(pts, pts[1:]):
-        assert slope_triangle(c, P, p, q, size="scriptsize") == M
+        # the first rise would stand among the numbers of the axis, so it goes inside its triangle
+        assert slope_triangle(c, P, p, q, rise="" if p == pts[0] else None, size="scriptsize") == M
+    c.label(P((4, -1.2)), "3", pos="left", size="scriptsize", gap=2)
     for p in pts:
         dot(c, P, p, check=(M, B), r=2.0)
     c.label(P((0, -2)), "(0, -2)", pos="left", size="scriptsize", gap=4)

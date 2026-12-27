@@ -67,7 +67,7 @@ Burada $\hat{y}_i = \bar{y} + b(x_i - \bar{x})$'dir. $x$'in sapmalarının topla
 $r^2$ ve $\sigma_e$ sayıları artıkların ne kadar büyük olduğunu söyler. Bir doğrunun doğru biçim olup olmadığını söylemezler. Bunun için artıkları çizeriz.
 
 ::: definition def:lsl-residual-plot (Artık grafiği)
-Bir doğrunun **artık grafiği**, $(x_i, e_i)$ noktalarının serpilme grafiğidir: her $x$ değeri, kendi noktasının artığıyla birlikte çizilir.
+Bir doğrunun **artık grafiği**, $(x_i, e_i)$ noktalarının saçılım grafiğidir: her $x$ değeri, kendi noktasının artığıyla birlikte çizilir.
 :::
 
 @thm:lsl-residuals gereğince en küçük kareler doğrusunun artıklarının ortalaması 0'dır ve $x$ ile doğrusal bir ilişkileri yoktur. Doğrusal biçim uygunsa artık grafiği 0 çevresinde örüntüsüz bir banttır. Artık grafiğindeki bir eğri, genişleyen bir yelpaze ya da uzakta tek bir nokta bir uyarıdır. @fig:lsl-residuals iyi bir grafiği ve kötü bir grafiği gösterir.

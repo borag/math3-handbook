@@ -20,7 +20,7 @@ Bu kısımda aynı formülü resimlerle görüyoruz ve üçgensel sayılar hakk�
 
 ## İki komşu bir kare yapar
 
-@fig:gau-staircase (b) içinde kopya bir basamak aşağıdadır. $T_5$ merdiveni, $T_6$ merdiveninin üstüne oturur ve ikisi 6'ya 6'lık bir kareyi doldurur. Demek ki iki komşu üçgensel sayının toplamı bir [[square-number|kare sayı]]dır.
+@fig:gau-staircase (b) içinde kopya bir basamak aşağıdadır. $T_5$ merdiveni, $T_6$ merdiveninin üstüne oturur ve ikisi 6'ya 6'lık bir kareyi doldurur. Demek ki iki komşu üçgensel sayının toplamı bir [[square-number|kare sayıdır]].
 
 ::: proposition prop:gau-neighbours (İki komşu üçgensel sayı)
 Her $n \ge 1$ doğal sayısı için $T_{n - 1} + T_n = n^2$. Burada $T_0 = 0$.

@@ -27,7 +27,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - iki birinci dereceden denklemden oluşan bir sistemi denklemleri toplayarak ya da çıkararak çözmek;
 - bir denklemin katını diğerine eklemenin neden çözümleri koruduğunu açıklamak;
 - toplamadan ya da çıkarmadan önce bir denklemi ya da iki denklemi uygun sayılarla çarpmak;
-- $0 = 5$ ya da $0 = 0$ sonucundan bir sistemin çözümünün olmadığını ya da sonsuz çoklukta olduğunu anlamak;
+- $0 = 5$ ya da $0 = 0$ sonucundan bir sistemin çözümünün olmadığını ya da sonsuz sayıda çözümü olduğunu anlamak;
 - $ae - bd \neq 0$ olduğunda bir sistemin çözüm formülünü kullanmak;
 - yerine koyma ile yok etme yöntemi arasında seçim yapmak ve hikâyeleri yok etme yöntemiyle çözmek.
 

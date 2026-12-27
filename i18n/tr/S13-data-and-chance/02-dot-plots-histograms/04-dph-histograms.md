@@ -62,7 +62,7 @@ Bazen aralıkların genişlikleri farklıdır. Bir müze, bir sabah gelen 40 ziy
 40 müze ziyaretçisinin yaşları. (a) Yanlış: yükseklik sıklıktır ve geniş sütun gereğinden çok büyük görünür. (b) Doğru: yükseklik bir yaşa düşen sıklıktır, bu yüzden her sütunun alanı kendi sıklığıdır.
 :::
 
-@prop:dph-area ile gösterildiği gibi göz alanları karşılaştırır. Bu yüzden her sütunun alanını kendi sıklığına eşit yaparız: yükseklik, sıklığın genişliğe bölünmesiyle bulunur. Bu yükseklik bir [[rate|birimli oran]]dır: bir yaşa düşen ziyaretçi sayısı. Dört aralık için bu değerler $\dfrac{8}{10} = 0.8$, $\dfrac{10}{10} = 1$, $\dfrac{7}{10} = 0.7$ ve $\dfrac{15}{30} = 0.5$ olur. @fig:dph-unequal (b) içinde son sütun en alçaktır. 30 ile 60 yaş arasında, bir yaşa düşen ziyaretçi sayısı diğer gruplardakinden azdı.
+@prop:dph-area ile gösterildiği gibi göz alanları karşılaştırır. Bu yüzden her sütunun alanını kendi sıklığına eşit yaparız: yükseklik, sıklığın genişliğe bölünmesiyle bulunur. Bu yükseklik bir [[rate|birimli orandır]]: bir yaşa düşen ziyaretçi sayısı. Dört aralık için bu değerler $\dfrac{8}{10} = 0.8$, $\dfrac{10}{10} = 1$, $\dfrac{7}{10} = 0.7$ ve $\dfrac{15}{30} = 0.5$ olur. @fig:dph-unequal (b) içinde son sütun en alçaktır. 30 ile 60 yaş arasında, bir yaşa düşen ziyaretçi sayısı diğer gruplardakinden azdı.
 
 ::: pitfall pit:dph-unequal (Yüksekliği sıklık olarak çizilen eşit olmayan genişlikler)
 Genişlikler eşit değilse ve yükseklikler sıklıksa, geniş sütunlar gereğinden büyük görünür. Her sıklığı kendi aralığının genişliğine bölün ve bunu yükseklik olarak kullanın. O zaman her alan bir sıklık olur ve resim yanıltmaz. Genişlikler eşitken bütün yükseklikler aynı sayıya bölünür ve biçim değişmez.

@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Bölüm 1'den [[multiplication-principle]], [[addition-principle]] ve bir kümenin [[school-subset|alt küme]]lerine ihtiyacınız var. Bölüm 2'den, $n$ nesne arasından $k$ nesnenin [[k-permutation|permütasyon]]larına (@thm:pmn-some), [[n-factorial|faktöriyel]]e ve tekrarlı harfler içeren kelimelere (@thm:pmn-repeats) ihtiyacınız var.
+Bölüm 1'den [[multiplication-principle]], [[addition-principle]] ve bir kümenin [[school-subset|alt kümelerine]] ihtiyacınız var. Bölüm 2'den, $n$ nesne arasından $k$ nesnenin [[k-permutation|permütasyonlarına]] (@thm:pmn-some), [[n-factorial|faktöriyele]] ve tekrarlı harfler içeren kelimelere (@thm:pmn-repeats) ihtiyacınız var.

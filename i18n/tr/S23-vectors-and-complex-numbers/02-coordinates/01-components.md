@@ -99,7 +99,7 @@ $$ a + 3b = 7, \qquad 2a - b = 0. $$
 $\mathbf{w} = (7, 0)$ vektörü, $\mathbf{u} = (1, 2)$ ve $\mathbf{v} = (3, -1)$ ile $\mathbf{u} + 2\mathbf{v}$ olarak: önce $\mathbf{u}$'nun bir oku, sonra $\mathbf{v}$'nin iki oku, uç uca.
 :::
 
-@ex:coord-decompose örneğindeki denklem çifti [[linear-system>|iki doğrusal denklemden oluşan bir sistem]]dir. A1 Doğrusal Cebir'de aynı soru, daha çok vektör ve daha çok bileşenle, yok etme yöntemine götürür.
+@ex:coord-decompose örneğindeki denklem çifti [[linear-system>|iki doğrusal denklemden oluşan bir sistemdir]]. A1 Doğrusal Cebir'de aynı soru, daha çok vektör ve daha çok bileşenle, yok etme yöntemine götürür.
 
 ::: pitfall pit:coord-order (Bileşenlerin sırası)
 $(4, 3)$ vektörü $(3, 4)$ vektörü değildir. Birinci bileşen her zaman $x$ ekseni boyunca $\mathbf{e}_1$ ile, ikinci bileşen $\mathbf{e}_2$ ile gider. Bir okun adımlarını bu sırayla okuyun: önce sağa ya da sola, sonra yukarı ya da aşağı.

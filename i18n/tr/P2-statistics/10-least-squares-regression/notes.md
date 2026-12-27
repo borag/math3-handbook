@@ -22,7 +22,7 @@ Bölüm 11, varyans analizini gösterge sütunları üzerinde bir regresyon olar
 
 ## Başka kitaplar
 
-Freedman, Pisani ve Purves (2007), serpilme grafiklerini ve regresyon doğrularını, öngörü ve nedenle ilgili birçok uyarıyla birlikte okur [@freedman2007]. Golub ve Van Loan (2013) ile Trefethen ve Bau (1997), QR'yi, tekil değer ayrışımını ve en küçük kareler problemlerinin koşullanmasını ele alır [@golubvanloan2013; @trefethenbau1997]. Efron ve Hastie (2016), ridge regresyonunu ve çapraz doğrulamayı modern hesaplamanın çerçevesine yerleştirir [@efron2016]. Wasserman (2004), bu bölümün konularını tek bir bölümde işler [@wasserman2004].
+Freedman, Pisani ve Purves (2007), saçılım grafiklerini ve regresyon doğrularını, öngörü ve nedenle ilgili birçok uyarıyla birlikte okur [@freedman2007]. Golub ve Van Loan (2013) ile Trefethen ve Bau (1997), QR'yi, tekil değer ayrışımını ve en küçük kareler problemlerinin koşullanmasını ele alır [@golubvanloan2013; @trefethenbau1997]. Efron ve Hastie (2016), ridge regresyonunu ve çapraz doğrulamayı modern hesaplamanın çerçevesine yerleştirir [@efron2016]. Wasserman (2004), bu bölümün konularını tek bir bölümde işler [@wasserman2004].
 
 ## Lean
 

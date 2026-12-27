@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Bölüm 1'deki [[variable|değişkenler]] ve [[expression|ifadeler]] konusunu, $3n$ ve $n^2$ gibi kısa yazımları ve [[value-of-expression|ifadenin değerini]] bulmak için bir sayıyı nasıl [[substitution|yerine koyacağınız]]ı bilmeniz gerekir.
+Bölüm 1'deki [[variable|değişkenler]] ve [[expression|ifadeler]] konusunu, $3n$ ve $n^2$ gibi kısa yazımları ve [[value-of-expression|ifadenin değerini]] bulmak için bir sayıyı nasıl [[substitution|yerine koyacağınızı]] bilmeniz gerekir.

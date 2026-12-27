@@ -21,7 +21,7 @@ Son satır, S18 kitabındaki kuvvetler toplamıdır. Bölüm 5 böyle bir toplam
 
 ## Doğrusal terimler
 
-Bir [[arithmetic-sequence|aritmetik dizi]]nin her terimi $a_k = a_1 + (k - 1)d$ biçimindedir. Böylece kurallar, @thm:gau-sum için üçüncü bir ispat verir:
+Bir [[arithmetic-sequence|aritmetik dizinin]] her terimi $a_k = a_1 + (k - 1)d$ biçimindedir. Böylece kurallar, @thm:gau-sum için üçüncü bir ispat verir:
 $$ \sum_{k=1}^{n} \left(a_1 + (k - 1)d\right) = n a_1 + d \sum_{k=1}^{n} (k - 1) = n a_1 + d \cdot \frac{(n - 1)n}{2}. $$
 Burada $\sum_{k=1}^{n} (k - 1) = \sum_{j=0}^{n-1} j$ eşitliği bir kaydırmayla gelir ve $j = 0$ terimi hiçbir şey eklemez. Kurallar sayesinde aritmetik serinin formülünü ezberlememiz gerekmez. Terimi, @fig:sig-linear içindeki gibi sabit bir parçaya ve $k$ içeren bir parçaya ayırırız.
 

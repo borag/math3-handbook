@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu test, bu kitabın önceki kitaplardan kullandığı becerileri kontrol eder. 15 soru var. Soruları kurşun kalemle, kareli kâğıtla ve hesap makinesi kullanmadan çözün. Çoğu kişinin yaklaşık 30 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:s14-answers içinde yer alır ve her cevap, o beceriyi öğreten kitabı ve bölümü belirtir.
+Bu test, bu kitabın önceki kitaplardan kullandığı becerileri kontrol eder. 15 soru var. Soruları kurşun kalemle, kareli kâğıtla ve hesap makinesi kullanmadan çözün. Test çoğu kişi için yaklaşık 30 dakika sürer. Cevaplar kitabın sonunda, @sec:s14-answers içinde yer alır ve her cevap, o beceriyi öğreten kitabı ve bölümü belirtir.
 
-13 ya da daha fazla soruyu doğru yaptıysanız Bölüm 1 ile başlayın. Aynı konuda iki ya da daha fazla soruyu yanlış yaptıysanız önce o konu için cevapların belirttiği bölümleri okuyun. Denklemlerle ilgili sorular en önemlileridir, çünkü bu kitabın her bölümü denklem çözer.
+13 ya da daha fazla soruyu doğru yaptıysanız Bölüm 1 ile başlayın. Aynı konuda iki ya da daha fazla soruyu yanlış yaptıysanız önce o konu için cevapların belirttiği bölümleri okuyun. Denklemlerle ilgili sorular en önemlileridir, çünkü bu kitabın her bölümünde denklem çözülür.
 
 ## Negatif sayılar ve düzlem
 
@@ -19,7 +19,7 @@ Bu test, bu kitabın önceki kitaplardan kullandığı becerileri kontrol eder. 
 ## Oran ve birimli oran
 
 4. Bir araba sabit hızla 2 saatte 180 km gidiyor. 5 saatte kaç kilometre gider?
-5. 3 kg'lık bir torba pirinç 12, 5 kg'lık bir torba 15 tutuyor. Hangi torbayı almak daha kârlıdır? Nedenini söyleyin.
+5. 3 kg'lık bir torba pirinç 12 lira, 5 kg'lık bir torba 15 lira tutuyor. Hangi torbayı almak daha hesaplıdır? Nedenini söyleyin.
 6. Tablo bir doğru orantı gösteriyor. Orantı sabitini ve eksik sayıyı bulun.
 
 | $x$ | 2 | 5 | 8 |

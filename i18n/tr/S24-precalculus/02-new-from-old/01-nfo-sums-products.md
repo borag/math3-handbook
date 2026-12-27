@@ -27,7 +27,7 @@ $x > 0$ için $y = x + \frac{1}{x}$ grafiği (düz çizgi) ve onun parçaları $
 Şekilden hiç hesap yapmadan üç şey okunabilir.
 
 1. 0'a yakınken $\frac{1}{x}$ parçası büyük, $x$ küçüktür. Bu yüzden toplam $\frac{1}{x}$'e benzer: yukarı fırlar.
-2. Büyük $x$ için $\frac{1}{x}$ parçası küçüktür, bu yüzden toplam $x$'e benzer. Grafik $y = x$ doğrusuna yukarıdan yaklaşır. Bu doğru bir [[slant-asymptote|eğik asimptot]]tur.
+2. Büyük $x$ için $\frac{1}{x}$ parçası küçüktür, bu yüzden toplam $x$'e benzer. Grafik $y = x$ doğrusuna yukarıdan yaklaşır. Bu doğru bir [[slant-asymptote|eğik asimptottur]].
 3. Bu iki durum arasında toplamın en alçak bir noktası vardır. Bu nokta $x = 1$'de gibi görünüyor ve yüksekliği 2.
 
 Üçüncü okuma bir ispat ister. $x > 0$ için şu eşitsizlik vardır:

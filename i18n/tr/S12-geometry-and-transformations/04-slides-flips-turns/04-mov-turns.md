@@ -23,7 +23,7 @@ $O$ noktasına **dönme merkezi** denir. Dönmeye günlük dilde döndürme de d
 $O$ etrafında $70^\circ$'lik dönme. $OP$ ve $OP'$ doğru parçalarının uzunluğu aynıdır ve $OP$'den $OP'$'ye saat yönünün tersine açı $70^\circ$'dir.
 :::
 
-Üç dönmenin adı vardır. Çeyrek dönüş, bir dik açı kadar, yani $90^\circ$'lik dönmedir. $180^\circ$'lik dönme bir **yarım dönüş**tür. $360^\circ$'lik dönme bir [[full-turn|tam dönüş]]tür ve her noktayı başladığı yere geri getirir. Saat yönünde $90^\circ$'lik bir dönme, her noktayı saat yönünün tersine $270^\circ$'lik dönmenin götürdüğü yere götürür. Bu yüzden ikinci bir yöne ihtiyacımız yoktur.
+Üç dönmenin adı vardır. Çeyrek dönüş, bir dik açı kadar, yani $90^\circ$'lik dönmedir. $180^\circ$'lik dönme bir **yarım dönüş**tür. $360^\circ$'lik dönme bir [[full-turn|tam dönüştür]] ve her noktayı başladığı yere geri getirir. Saat yönünde $90^\circ$'lik bir dönme, her noktayı saat yönünün tersine $270^\circ$'lik dönmenin götürdüğü yere götürür. Bu yüzden ikinci bir yöne ihtiyacımız yoktur.
 
 ## Orijin etrafında yarım dönüş
 

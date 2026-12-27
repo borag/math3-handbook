@@ -29,4 +29,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Bölüm 1'den bir [[number-sequence|dizi]]yi, onun [[sequence-term|terimleri]]ni, [[nth-term]] formülünü ve [[difference-sequence|farklar dizisi]]ni bilmeniz gerekir. Bölüm 2'den bir [[arithmetic-sequence]] ile terimlerinin sayısını veren @prop:ari-count önermesini bilmeniz gerekir. Bölüm 3'ten [[sum-of-first-terms|ilk n terimin toplamı]]nı, [[arithmetic-series|aritmetik seri]]yi ve @prop:gau-first-n ile @prop:gau-odd formüllerini bilmeniz gerekir. S18'den @prop:cmpd-sum önermesindeki kuvvetlerin toplamını bilmeniz gerekir.
+Bölüm 1'den bir [[number-sequence|diziyi]], onun [[sequence-term|terimlerini]], [[nth-term]] formülünü ve [[difference-sequence|farklar dizisini]] bilmeniz gerekir. Bölüm 2'den bir [[arithmetic-sequence]] ile terimlerinin sayısını veren @prop:ari-count önermesini bilmeniz gerekir. Bölüm 3'ten [[sum-of-first-terms|ilk n terimin toplamını]], [[arithmetic-series|aritmetik seriyi]] ve @prop:gau-first-n ile @prop:gau-odd formüllerini bilmeniz gerekir. S18'den @prop:cmpd-sum önermesindeki kuvvetlerin toplamını bilmeniz gerekir.

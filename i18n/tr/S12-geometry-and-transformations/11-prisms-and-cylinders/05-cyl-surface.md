@@ -10,7 +10,7 @@ Hacim, bir konserve kutusunun ne kadar aldığını söyler. Yüzey alanı ise k
 
 ## Dik prizmanın açınımı
 
-Dik bir prizmayı bazı ayrıtları boyunca kesin ve düz serin. Böylece onun [[net|açınım]]ını elde edersiniz: iki uç yüz ve tabanın her kenarı için bir dikdörtgen. @fig:cyl-prism-net içinde taban, kenarları 3 cm, 4 cm ve 5 cm olan bir dik üçgendir ve prizmanın yüksekliği 6 cm'dir.
+Dik bir prizmayı bazı ayrıtları boyunca kesin ve düz serin. Böylece onun [[net|açınımını]] elde edersiniz: iki uç yüz ve tabanın her kenarı için bir dikdörtgen. @fig:cyl-prism-net içinde taban, kenarları 3 cm, 4 cm ve 5 cm olan bir dik üçgendir ve prizmanın yüksekliği 6 cm'dir.
 
 ::: figure fig:cyl-prism-net {fig=s12-cyl-prism-net width=0.8}
 Yüksekliği 6 cm olan ve tabanında kenarları 3 cm, 4 cm ve 5 cm olan bir dik üçgen bulunan dik bir prizmanın açınımı. Üç yan dikdörtgen, uzunluğu 12 cm ve yüksekliği 6 cm olan tek bir uzun dikdörtgen oluşturur.

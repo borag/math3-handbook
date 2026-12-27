@@ -16,13 +16,13 @@ Her denklemin iki tarafı için $x = -1$ ile $3$ arasında değer tabloları. Ç
 
 ## Tek çözüm ve çözüm olmaması
 
-$2x + 3 = 5$ denklemi, alışılmış türdeki [[linear-equation|birinci dereceden denklem]]lerden biridir. İki taraftan da $3$ çıkarın ve iki tarafı da $2$'ye bölün:
+$2x + 3 = 5$ denklemi, alışılmış türdeki [[linear-equation|birinci dereceden denklemlerden]] biridir. İki taraftan da $3$ çıkarın ve iki tarafı da $2$'ye bölün:
 
 $$
 \begin{aligned} 2x + 3 &= 5 && \text{denklem} \\ 2x &= 2 && \text{Adım 1: iki taraftan da } 3 \text{ çıkarın} \\ x &= 1 && \text{Adım 2: iki tarafı da } 2 \text{'ye bölün} \end{aligned}
 $$
 
-Her adım [[solution-set|çözüm kümesi]]ni korur, bu yüzden çözüm kümesi $\{1\}$'dir.
+Her adım [[solution-set|çözüm kümesini]] korur, bu yüzden çözüm kümesi $\{1\}$'dir.
 
 Şimdi aynı işlemleri $2x + 3 = 2x + 5$ üzerinde deneyin. İki taraftan da $2x$ çıkarın. Bilinmeyen kaybolur ve geriye $3 = 5$ denklemi kalır. Bu cümle yanlıştır ve içinde harf yoktur, bu yüzden her sayı için yanlıştır. Bu işlem çözüm kümesini koruduğu için ilk denklem de her sayı için yanlıştır.
 
@@ -33,7 +33,7 @@ $$
 \begin{aligned} 3(x + 1) &= 3x + 1 && \text{denklem} \\ 3x + 3 &= 3x + 1 && \text{Adım 1: sol tarafı açın} \\ 3 &= 1 && \text{Adım 2: iki taraftan da } 3x \text{ çıkarın} \end{aligned}
 $$
 
-Adım 3: Sonucu okuyun. $3 = 1$ cümlesi her sayı için yanlıştır. Zincirdeki denklemler [[equivalent-equations|denk denklemler]]dir, bu yüzden ilk denklemin çözüm kümesi $\{\ \}$'dir.
+Adım 3: Sonucu okuyun. $3 = 1$ cümlesi her sayı için yanlıştır. Zincirdeki denklemler [[equivalent-equations|denk denklemlerdir]], bu yüzden ilk denklemin çözüm kümesi $\{\ \}$'dir.
 :::
 
 Bir grafik de aynı şeyi gösterir. Bölüm 7'deki gibi her tarafın grafiğini çizin. Bir çözüm, iki grafiğin kesiştiği bir noktanın $x$ değeridir. @fig:how-lines, kartlardaki üç denklem için grafikleri gösterir.

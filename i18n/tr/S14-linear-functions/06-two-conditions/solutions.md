@@ -9,27 +9,27 @@ reviewed_by: ""
 ::: answer chk:tcs-systems
 1. Yalnızca $(4, 3)$: $4 + 3 = 7$ ve $4 - 3 = 1$. Öbür ikililer birinci denklemi sağlar ama ikincisini sağlamaz: $3 - 4 = -1$, $5 - 2 = 3$ ve $8 - (-1) = 9$.
 2. $x + y = 20$ ve $x - y = 6$. @prop:tcs-steps önermesini $a = 1$ ve $b = -1$ ile uygularsak $x = \frac{6 + 20}{1 + 1} = 13$ ve $y = 7$ bulunur. Kontrol: $13 + 7 = 20$ ve $13 - 7 = 6$.
-3. 1'lik madenî paraların sayısına $x$, 2'lik madenî paraların sayısına $y$ deyin. O zaman $x + y = 12$ ve $x + 2y = 19$. Buradan $x = \frac{19 - 24}{1 - 2} = 5$ ve $y = 7$. Kontrol: $5 + 14 = 19$.
+3. 1 puanlık kartların sayısına $x$, 2 puanlık kartların sayısına $y$ deyin. O zaman $x + y = 12$ ve $x + 2y = 19$. Buradan $x = \frac{19 - 24}{1 - 2} = 5$ ve $y = 7$. Kontrol: $5 + 14 = 19$.
 4. $x + y = 5$ olan her ikili için $3x + 3y = 3(x + y) = 15$ olur. Bu yüzden birinci denklemin her çözümü, örneğin $(0, 5)$ ya da $(1, 4)$, sistemin de çözümüdür.
 :::
 
 ::: answer chk:tcs-graph
 1. Doğrular $(2, 3)$ noktasında kesişir. Kontrol: $2 + 1 = 3$ ve $-2 + 5 = 3$.
 2. Doğrular $y = -2x + 4$ ve $y = x + 1$'dir. $(1, 2)$ noktasında kesişirler. Kontrol: $2 + 2 = 4$ ve $1 - 2 = -1$.
-3. Evet: $4 \times 1 - 1 = 3$ ve $1 + 2 = 3$. Kesin çözüm $4x - 1 = x + 2$ denkleminden gelir: $3x = 3$, $x = 1$ ve $y = 3$. Burada grafikten okunan değer kesin çıktı.
+3. Evet: $4 \times 1 - 1 = 3$ ve $1 + 2 = 3$. Tam çözüm $4x - 1 = x + 2$ denkleminden gelir: $3x = 3$, $x = 1$ ve $y = 3$. Burada grafikten okunan değer tam çözümün kendisi çıktı.
 4. $x = -2$ için ikinci doğruda $y = 3 \times (-2) + 4 = -2$ olur. Doğrular $(-2, -2)$ noktasında kesişir.
 :::
 
 ::: answer chk:tcs-how-many
-1. Çözüm yok: eğimlerin ikisi de 3'tür, y-kesişimleri olan 1 ve $-2$ ise farklıdır.
-2. İki denklem de $y = \tfrac{1}{2}x - 2$ verir, bu yüzden sonsuz çoklukta çözüm vardır.
+1. Çözüm yok: eğimlerin ikisi de 3'tür, y-kesenleri olan 1 ve $-2$ ise farklıdır.
+2. İki denklem de $y = \tfrac{1}{2}x - 2$ verir, bu yüzden sonsuz sayıda çözüm vardır.
 3. Tam olarak bir tane, çünkü 4 ve $-1$ eğimleri farklıdır. $4x = -x + 5$ denkleminden $x = 1$ ve $y = 4$ bulunur.
-4. İkinci denklem $3y = 6x - 9$ verir, yani $y = 2x - 3$. $b = -3$ için sonsuz çoklukta çözüm vardır. Diğer her $b$ için doğrular paraleldir ve çözüm yoktur.
+4. İkinci denklem $3y = 6x - 9$ verir, yani $y = 2x - 3$. $b = -3$ için sonsuz sayıda çözüm vardır. Diğer her $b$ için doğrular paraleldir ve çözüm yoktur.
 :::
 
 ::: answer chk:tcs-stories
 1. $x + y = 25$ ve $y = 4x$. O zaman $x + 4x = 25$, yani $x = 5$ ve $y = 20$.
-2. Tavukların sayısına $x$, ineklerin sayısına $y$ deyin. O zaman $x + y = 5$ ve $2x + 4y = 16$, yani $x + 2y = 8$. Buradan $x = \frac{8 - 10}{1 - 2} = 2$ ve $y = 3$. Kontrol: $4 + 12 = 16$ bacak.
+2. Tavukların sayısına $x$, ineklerin sayısına $y$ deyin. O zaman $x + y = 5$ ve $2x + 4y = 16$, yani $x + 2y = 8$. Buradan $x = \frac{8 - 10}{1 - 2} = 2$ ve $y = 3$. Kontrol: $4 + 12 = 16$ ayak.
 3. 3'e bölün: $x + 2y = 7$. $(1, 3)$ ikilisi iki biçimi de sağlar: $3 + 18 = 21$ ve $1 + 6 = 7$.
 4. Kalemlerin sayısına $x$, defterlerin sayısına $y$ deyin. O zaman $x + y = 8$ ve $3x + 5y = 30$. Buradan $x = \frac{30 - 40}{3 - 5} = 5$ ve $y = 3$. Kontrol: $15 + 15 = 30$.
 :::
@@ -52,7 +52,7 @@ Yalnızca $(2, 5)$: $6 + 5 = 11$ ve $2 + 5 = 7$. $(3, 4)$ için $9 + 4 = 13$. $(
 ::: solution exr:tcs-count1
 1. Çözüm yok: doğrular paraleldir.
 2. Tam olarak bir tane, $(2, 2)$.
-3. Sonsuz çoklukta: ikinci denklem, birinci denklemin iki yanının 2 ile çarpılmış hâlidir.
+3. Sonsuz sayıda çözüm: ikinci denklem, birinci denklemin iki yanının 2 ile çarpılmış hâlidir.
 4. Tam olarak bir tane, $(2, 5)$.
 :::
 
@@ -77,7 +77,7 @@ Birinci sistemde $x = -1$, bu yüzden $-2 + 3y = 7$, $3y = 9$ ve $y = 3$. Çöz�
 :::
 
 ::: solution exr:tcs-coins
-2'lik madenî paraların sayısına $x$, 5'lik madenî paraların sayısına $y$ deyin. O zaman $x + y = 15$ ve $2x + 5y = 54$. @prop:tcs-steps önermesine göre $x = \frac{54 - 75}{2 - 5} = 7$ ve $y = 8$. Kontrol: $14 + 40 = 54$.
+2 puanlık kartların sayısına $x$, 5 puanlık kartların sayısına $y$ deyin. O zaman $x + y = 15$ ve $2x + 5y = 54$. @prop:tcs-steps önermesine göre $x = \frac{54 - 75}{2 - 5} = 7$ ve $y = 8$. Kontrol: $14 + 40 = 54$.
 :::
 
 ::: solution exr:tcs-exact
@@ -93,17 +93,17 @@ Genişliğe $x$ cm, uzunluğa $y$ cm deyin. O zaman $2x + 2y = 46$, yani $x + y 
 :::
 
 ::: solution exr:tcs-find-k
-1. $k = 3$ için eğimler eşittir, y-kesişimleri olan 2 ve $-1$ ise farklıdır. Bu yüzden çözüm yoktur.
-2. Hayır. Sonsuz çoklukta çözüm için eğimlerin de y-kesişimlerinin de eşit olması gerekir. 2 ve $-1$ ise hiçbir zaman eşit olmaz.
+1. $k = 3$ için eğimler eşittir, y-kesenleri olan 2 ve $-1$ ise farklıdır. Bu yüzden çözüm yoktur.
+2. Hayır. Sonsuz sayıda çözüm için eğimlerin de y-kesenlerinin de eşit olması gerekir. 2 ve $-1$ ise hiçbir zaman eşit olmaz.
 3. $x = 1$ için ikinci doğruda $y = 2$ olur. Birinci doğru, $k + 2 = 2$ olduğunda, yani $k = 0$ için $(1, 2)$ noktasından geçer.
 :::
 
 ::: solution exr:tcs-standard
-Birinci denklem $y = 3x - 4$'tür. $6x - 2y = 8$ ile, yani $y = 3x - 4$ ile sonsuz çoklukta çözüm vardır. $6x - 2y = 5$ ile, yani $y = 3x - \tfrac{5}{2}$ ile çözüm yoktur. $x + y = 4$ ile, yani $y = -x + 4$ ile tam olarak bir çözüm vardır: $3x - 4 = -x + 4$ denkleminden $x = 2$ ve $y = 2$ bulunur.
+Birinci denklem $y = 3x - 4$'tür. $6x - 2y = 8$ ile, yani $y = 3x - 4$ ile sonsuz sayıda çözüm vardır. $6x - 2y = 5$ ile, yani $y = 3x - \tfrac{5}{2}$ ile çözüm yoktur. $x + y = 4$ ile, yani $y = -x + 4$ ile tam olarak bir çözüm vardır: $3x - 4 = -x + 4$ denkleminden $x = 2$ ve $y = 2$ bulunur.
 :::
 
 ::: solution exr:tcs-saving
-$x$ hafta sonra Tuan'ın $5x + 20$, Canan'ın $7x + 12$ parası olur. $5x + 20 = 7x + 12$ denkleminden $2x = 8$ ve $x = 4$ bulunur. 4 hafta sonra ikisinin de 40 parası olur. Canan her hafta 5 biriktirirse $y = 5x + 12$ doğrusu Tuan'ın doğrusuna paralel olur. İkisinin parası hiçbir zaman eşit olmaz: Tuan hep 8 önde kalır.
+$x$ hafta sonra Tuan'ın $5x + 20$, Canan'ın $7x + 12$ lirası olur. $5x + 20 = 7x + 12$ denkleminden $2x = 8$ ve $x = 4$ bulunur. 4 hafta sonra ikisinin de 40 lirası olur. Canan her hafta 5 lira biriktirirse $y = 5x + 12$ doğrusu Tuan'ın doğrusuna paralel olur. İkisinin parası hiçbir zaman eşit olmaz: Tuan hep 8 lira önde kalır.
 :::
 
 ::: solution exr:tcs-nine
@@ -127,12 +127,12 @@ Sistemin birbirinden farklı iki çözümü vardır, bu yüzden @prop:tcs-two-so
 :::
 
 ::: hint exr:tcs-sum-diff
-1\. soru için @prop:tcs-steps önermesini $a = 1$ ve $b = -1$ ile kullanın. 2. soru için $s + d$'ye bakın.
+1\. madde için @prop:tcs-steps önermesini $a = 1$ ve $b = -1$ ile kullanın. 2. madde için $s + d$'ye bakın.
 :::
 
 ::: solution exr:tcs-sum-diff
 1. @prop:tcs-steps önermesini $a = 1$, $b = -1$ ve $c = d$ ile uygularsak sistemin tam olarak bir çözümü olduğu görülür: $x = \frac{d + s}{2}$ ve $y = s - x = \frac{s - d}{2}$. Kontrol: $x + y = \frac{2s}{2} = s$ ve $x - y = \frac{2d}{2} = d$.
-2. $x = \frac{s + d}{2}$ sayısı negatif değildir, bu yüzden doğal sayı olması için $s + d$'nin çift olması gerekir ve yeter. O zaman $s - d = (s + d) - 2d$ de çifttir. $y = \frac{s - d}{2}$ sayısının doğal sayı olması için $s - d$'nin çift olması ve $d \le s$ olması gerekir ve yeter. Demek ki çözümün bir doğal sayı ikilisi olması için $s$ ile $d$'nin ikisinin de çift ya da ikisinin de tek olması ve $d \le s$ olması gerekir ve yeter. Örneğin $s = 1$ ve $d = 3$ için $x = 2$ ve $y = -1$ bulunur.
+2. $x = \frac{s + d}{2}$ sayısı negatif değildir, bu yüzden ancak ve ancak $s + d$ çift ise doğal sayıdır. O zaman $s - d = (s + d) - 2d$ de çifttir. $y = \frac{s - d}{2}$ sayısı ancak ve ancak $s - d$ çift ve $d \le s$ ise doğal sayıdır. Demek ki çözüm, ancak ve ancak $s$ ile $d$'nin ikisi de çift ya da ikisi de tek ve ayrıca $d \le s$ ise bir doğal sayı ikilisidir. Örneğin $s = 1$ ve $d = 3$ için $x = 2$ ve $y = -1$ bulunur.
 3. Hayır: $15 + 4 = 19$ tek sayıdır. Çözüm $x = \tfrac{19}{2}$ ve $y = \tfrac{11}{2}$ olurdu.
 :::
 

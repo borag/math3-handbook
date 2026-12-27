@@ -13,7 +13,7 @@ reviewed_by: ""
 - Uzaklıkların kareleri Gram matrisinden gelir: $D = g \mathbf{1}^{\mathsf T} + \mathbf{1} g^{\mathsf T} - 2G$ (@thm:dmx-gram-distance). Bir yıldızın yol uzunlukları gibi bazı benzemezlik matrisleri hiçbir nokta kümesinden gelmez.
 - Değerler tamamen rastgele, rastgele ya da rastgele olmayan biçimde eksik olabilir (@def:dmx-missing-mechanisms). Ortalama atama varyansı $(m - 1)/(n - 1)$ katına indirir (@prop:dmx-mean-imputation).
 - Yuvar, küpün gitgide sıfıra inen bir kesrini doldurur (@prop:dmx-ball-volume) ve bağımsız koordinatlar için bir noktadan olan bütün uzaklıklar $d$ büyüdükçe neredeyse eşit olur (@thm:dmx-distance-concentration). Rakamlar gibi gerçek verilerde yoğunlaşma çok daha azdır.
-- Serpilme grafiği matrisleri, paralel koordinatlar ve $R$'nin ısı haritaları ikiden çok sütun gösterir ve her grafik, yapıyı gizleyebilen bir izdüşümdür.
+- Saçılım grafiği matrisleri, paralel koordinatlar ve $R$'nin ısı haritaları ikiden çok sütun gösterir ve her grafik, yapıyı gizleyebilen bir izdüşümdür.
 
 ## Semboller
 

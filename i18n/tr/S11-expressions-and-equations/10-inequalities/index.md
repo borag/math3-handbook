@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Negatif sayıların ve kesirlerin de yer aldığı sayı doğrusunu ve [[equivalent-equations|denk denklemler]] yöntemini bilmeniz gerekir: bir [[equation|denklem]]i, aynı [[solution-set|çözüm kümesi]]ne sahip daha basit bir denkleme dönüştürürsünüz. Ayrıca [[linear-expression|birinci dereceden ifadeler]]i ve bir [[model|model]]in dört adımını kullanacaksınız.
+Negatif sayıların ve kesirlerin de yer aldığı sayı doğrusunu ve [[equivalent-equations|denk denklemler]] yöntemini bilmeniz gerekir: bir [[equation|denklemi]], aynı [[solution-set|çözüm kümesine]] sahip daha basit bir denkleme dönüştürürsünüz. Ayrıca [[linear-expression|birinci dereceden ifadeleri]] ve bir [[model|modelin]] dört adımını kullanacaksınız.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Parkın yanındaki bir dükkân bisiklet kiralıyor. Bir tur, kask ve kilit için başlangıçta 6, sonra her saat için 4 tutuyor. Mai 7 saat bisiklete biniyor. Ne kadar öder? Leo'nun harcayacak 30'u var. Kaç saat binebilir? @fig:fn-opening kuralı arka arkaya iki makine olarak gösteriyor. Saat sayısı girer, birinci makine onu 4 ile çarpar, ikinci makine 6 ekler.
+Parkın yanındaki bir dükkân bisiklet kiralıyor. Bir tur, kask ve kilit için başlangıçta 6 lira, sonra her saat için 4 lira tutuyor. Mai 7 saat bisiklete biniyor. Ne kadar öder? Leo'nun harcayacak 30 lirası var. Kaç saat binebilir? @fig:fn-opening kuralı arka arkaya iki makine olarak gösteriyor. Saat sayısı girer, birinci makine onu 4 ile çarpar, ikinci makine 6 ekler.
 
 ::: figure fig:fn-opening {fig=s14-fn-opening width=0.8}
 Bisiklet kiralama kuralı, iki makine olarak. $h$ saat girer, $4h + 6$ ücreti çıkar. Okların altında, renkli olarak, 7 saatlik durum var: $4 \times 7 = 28$ ve $28 + 6 = 34$.

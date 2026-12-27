@@ -27,7 +27,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 1. bir polinomun uç davranışını, çarpanlarına ayrılmış biçiminde de olsa, baş teriminden bulmak;
 2. bir kökün katlılığını bulmak ve grafiğin $x$ eksenini orada kesip kesmediğini ya da yalnızca değip değmediğini söylemek;
 3. çarpanlarına ayrılmış bir polinomun işaret tablosunu yapmak;
-4. bir polinomun grafiğini çarpanlarından, $y$-kesişiminden ve uçlarından kabaca çizmek;
+4. bir polinomun grafiğini çarpanlarından, $y$-keseninden ve uçlarından kabaca çizmek;
 5. bir polinomun formülünü grafiğinden bulmak ve grafiği kutu gibi problemlerde kullanmak.
 
 ## Başlamadan önce

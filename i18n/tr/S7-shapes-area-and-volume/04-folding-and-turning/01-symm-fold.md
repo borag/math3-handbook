@@ -48,7 +48,7 @@ Bir üçgen ve onun ayna görüntüsü. A'dan görüntüsü $A'$'ne çizilen [[l
 A ile $A'$'nü birleştirin ve ölçün. Aynısını B ile $B'$ için, C ile $C'$ için de yapın. Her seferinde aynı iki bilgiyi bulursunuz.
 
 ::: proposition prop:symm-point-image (Bir nokta ve görüntüsü)
-Bir doğru boyunca katlayın ve A noktası $A'$ noktasının üstüne düşsün. O zaman A ve $A'$ doğruya aynı uzaklıktadır ve doğrunun zıt yanlarındadır. $AA'$ doğru parçası doğruya [[perpendicular|dik]]tir.
+Bir doğru boyunca katlayın ve A noktası $A'$ noktasının üstüne düşsün. O zaman A ve $A'$ doğruya aynı uzaklıktadır ve doğrunun zıt yanlarındadır. $AA'$ doğru parçası doğruya [[perpendicular|diktir]].
 :::
 
 ::: proof (Neden işe yarar)

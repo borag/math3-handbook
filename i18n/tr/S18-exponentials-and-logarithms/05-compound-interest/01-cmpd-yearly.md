@@ -21,7 +21,7 @@ $$ A = P (1 + r)^t. $$
 Her yıl tutarı $1 + r$ ile çarpar. Yani tutar, başlangıç değeri $P$ olmak üzere $1 + r$ sabit çarpanıyla büyür ve @prop:dbl-formula önermesi $t$ adım sonra $A = P(1 + r)^t$ sonucunu verir.
 :::
 
-Demek ki anapara [[initial-value|başlangıç değeri]] ve $1 + r$ [[growth-factor|büyüme çarpanı]]dır. Bileşik faiz, yılda bir adımlık [[exponential-growth|üstel büyüme]]dir. @fig:cmpd-ladder, $\%5$ ile 1000 için adımları gösterir.
+Demek ki anapara [[initial-value|başlangıç değeri]] ve $1 + r$ [[growth-factor|büyüme çarpanıdır]]. Bileşik faiz, yılda bir adımlık [[exponential-growth|üstel büyümedir]]. @fig:cmpd-ladder, $\%5$ ile 1000 için adımları gösterir.
 
 ::: figure fig:cmpd-ladder {fig=s18-cmpd-ladder width=0.95}
 Yıllık $\%5$ ile 1000. (a) Zamanda ileri: her yıl tutarı 1.05 ile çarpar. (b) Zamanda geri: geriye giden her yıl tutarı 1.05'e böler. Şimdi 1000 olan tutarın bir yıl önceki değeri 952.38, iki yıl önceki değeri 907.03'tür.

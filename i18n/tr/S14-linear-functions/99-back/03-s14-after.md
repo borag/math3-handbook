@@ -26,4 +26,4 @@ Bölüm 6, 7 ve 8'deki sistemler, birçok denklemi ve birçok bilinmeyeni olan s
 
 ## Yeniden başlayan yetişkinler için
 
-Bu kitaba matematiğe yeniden başlamak için geldiyseniz artık haberlerdeki grafiklerin çoğunu okuyabilir, sabit ücreti ve birim fiyatı olan iki tarifeyi karşılaştırabilirsiniz. Bir teklif “saat başına yalnızca 2” diyorsa, seçim yapmadan önce iki doğruyu çizin ve nerede kesiştiklerini bulun. İyi bir sonraki adım S15'tir, çünkü S15'teki ikinci dereceden kurallar, sabit bir hızla artmayan birçok niceliği anlatır.
+Bu kitaba matematiğe yeniden başlamak için geldiyseniz artık haberlerdeki grafiklerin çoğunu okuyabilir, sabit ücreti ve birim fiyatı olan iki tarifeyi karşılaştırabilirsiniz. Bir teklif “saat başına yalnızca 2 lira” diyorsa, seçim yapmadan önce iki doğruyu çizin ve nerede kesiştiklerini bulun. İyi bir sonraki adım S15'tir, çünkü S15'teki ikinci dereceden kurallar, sabit bir hızla artmayan birçok niceliği anlatır.

@@ -36,7 +36,7 @@ I. küme bir doğru çevresinde toplanan bir buluttur ve $r$ onu iyi anlatır. I
 
 ## Tek bir uzak nokta
 
-S13'te [[outlier|aykırı değer]], bir listedeki diğer değerlerden uzak duran bir değerdi. Bir serpilme grafiğinde, iki değerinin her biri sıradan olduğu hâlde bir nokta buluttan uzak olabilir.
+S13'te [[outlier|aykırı değer]], bir listedeki diğer değerlerden uzak duran bir değerdi. Bir saçılım grafiğinde, iki değerinin her biri sıradan olduğu hâlde bir nokta buluttan uzak olabilir.
 
 ::: example ex:crr-hot-day (Satışların az olduğu bir gün)
 İçecek verisine 13. bir gün ekleyin: sıcaklığın 34 derece olduğu ve dükkânın yalnızca 60 içecek sattığı bir gün. Belki yol kapalıydı. 34 derecelik sıcaklık diğer günlerin aralığı içindedir, 60 sayısı da neredeyse öyledir. Ama nokta bulutun çok altında kalır. Korelasyon, @fig:crr-outlier içindeki gibi 0.966'dan 0.469'a düşer.
@@ -47,7 +47,7 @@ S13'te [[outlier|aykırı değer]], bir listedeki diğer değerlerden uzak duran
 :::
 
 ::: definition def:crr-influential (Etkili nokta)
-Bir serpilme grafiğindeki bir nokta, çıkarılması korelasyonu ya da eğilim doğrusunu çok değiştiriyorsa **etkili nokta**dır.
+Bir saçılım grafiğindeki bir nokta, çıkarılması korelasyonu ya da eğilim doğrusunu çok değiştiriyorsa **etkili nokta**dır.
 :::
 
 Uzak noktalar $r$ değerini yükseltebilir de. 13. gün 45 derece ve 260 içecekli bir gün olsaydı çok sağda dururdu ama diğer günlerin doğrusu üzerinde olurdu. O zaman $r$ değeri 0.966'dan 0.986'ya çıkar. @fig:crr-anscombe içindeki IV. kümede tek bir uzak nokta bütün korelasyonu oluşturur.

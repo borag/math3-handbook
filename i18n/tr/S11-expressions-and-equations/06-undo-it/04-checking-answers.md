@@ -26,7 +26,7 @@ $x = 6$ için: sol taraf $2 \cdot 6 + 7 = 12 + 7 = 19$ olur. Sağ taraf $19$'dur
 $x = 13$ için: sol taraf $2 \cdot 13 + 7 = 26 + 7 = 33$ olur. Sağ taraf $19$'dur. $33 \ne 19$ olduğundan $13$ sayısı bir çözüm değildir.
 :::
 
-Kontrol yalnızca hataları bulmakla kalmaz. Kontrol başarılı olduğunda, sayıyı hangi adımlarla bulmuş olursanız olun onun bir çözüm olduğunu bilirsiniz. Terazi yönteminin her adımı [[solution-set|çözüm kümesi]]ni korur, bu yüzden yöntem bütün çözümleri bulur. Kontrol, adımları hatasız yaptığınızı doğrular.
+Kontrol yalnızca hataları bulmakla kalmaz. Kontrol başarılı olduğunda, sayıyı hangi adımlarla bulmuş olursanız olun onun bir çözüm olduğunu bilirsiniz. Terazi yönteminin her adımı [[solution-set|çözüm kümesini]] korur, bu yüzden yöntem bütün çözümleri bulur. Kontrol, adımları hatasız yaptığınızı doğrular.
 
 ::: example ex:und-check-fraction (Bir kesri kontrol edin)
 $x = \frac{3}{2}$ değerinin $4x + 1 = 7$ denklemini sağladığını kontrol edin. Sol taraf $4 \cdot \frac{3}{2} + 1 = 6 + 1 = 7$ olur. Sağ taraf $7$'dir. Böylece $\frac{3}{2}$ bir çözümdür.

@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Orantısal düşünme
 
-Birçok yasa, bir niceliğin başka bir niceliğin bir kuvvetiyle orantılı olduğunu söyler. “Yol zamanla orantılıdır” sözü, $d = kt$ ile verilen [[proportional-relationship|doğru orantı]] demektir. “Alan, uzunluğun karesiyle orantılıdır” sözü $A = kL^2$ demektir. “Kuvvet, uzaklığın karesiyle ters orantılıdır” sözü $F = \frac{k}{r^2}$ demektir ve bu, S9'daki [[inverse-proportion|ters orantı]]yı genişletir. Üçü de üssü bilinen kuvvet modelleridir.
+Birçok yasa, bir niceliğin başka bir niceliğin bir kuvvetiyle orantılı olduğunu söyler. “Yol zamanla orantılıdır” sözü, $d = kt$ ile verilen [[proportional-relationship|doğru orantı]] demektir. “Alan, uzunluğun karesiyle orantılıdır” sözü $A = kL^2$ demektir. “Kuvvet, uzaklığın karesiyle ters orantılıdır” sözü $F = \frac{k}{r^2}$ demektir ve bu, S9'daki [[inverse-proportion|ters orantıyı]] genişletir. Üçü de üssü bilinen kuvvet modelleridir.
 
 ::: proposition prop:fit-one-point (Bir ölçüm sabiti belirler)
 $y = k\,x^n$ olsun, üs $n$ bilinsin ve bir ölçüm $x_1 > 0$ için $y_1$ değerini versin. O zaman $k = \frac{y_1}{x_1^n}$ olur ve şu eşitlik vardır:
@@ -35,7 +35,7 @@ burada $P$ lambanın gücüdür. Bu, $k = -2$ olan, $r$'ye bağlı bir kuvvet mo
 
 ## Büyüme ve azalma yasaları
 
-Sabit bir yüzdeden söz eden yasa, S9'daki [[compound-interest|bileşik faiz]]de ve S18'deki üstel modellerde olduğu gibi üstel bir model verir.
+Sabit bir yüzdeden söz eden yasa, S9'daki [[compound-interest|bileşik faizde]] ve S18'deki üstel modellerde olduğu gibi üstel bir model verir.
 
 ::: proposition prop:fit-percent (Sabit yüzde değişimi)
 $Q$ niceliği, uzunluğu $h$ olan her dönemde aynı $p$ yüzdesiyle değişsin, yani $Q(t + h) = \left(1 + \frac{p}{100}\right) Q(t)$ olsun. O zaman $t = 0, h, 2h, \dots$ anlarında şu eşitlik vardır:
@@ -103,7 +103,7 @@ Londra'daki gün ışığı süresi için @ex:fit-daylight içindeki sinüs mode
 
 ## Bir model seçmek
 
-Bir durumun anlatımı çoğu zaman modelinin ailesini söyler. Sabit bir hız doğru verir, hızın sabit bir değişim hızı ise, serbest düşmede olduğu gibi, ikinci dereceden bir fonksiyon verir. Sabit bir yüzde üstel bir fonksiyon verir. Bir düzeyin üzerindeki ve sabit bir yüzdeyle küçülen fazlalık $L + (y_0 - L)\,b^t$ verir. Bir büyüklükle ölçeklenme kuvvet modeli verir, yinelenen bir durum ise sinüs modeli verir. Üstel gibi başlayıp bir tavanın altında düzleşen büyüme, @def:twf-logistic içindeki [[logistic-function|lojistik model]]i gerektirir.
+Bir durumun anlatımı çoğu zaman modelinin ailesini söyler. Sabit bir hız doğru verir, hızın sabit bir değişim hızı ise, serbest düşmede olduğu gibi, ikinci dereceden bir fonksiyon verir. Sabit bir yüzde üstel bir fonksiyon verir. Bir düzeyin üzerindeki ve sabit bir yüzdeyle küçülen fazlalık $L + (y_0 - L)\,b^t$ verir. Bir büyüklükle ölçeklenme kuvvet modeli verir, yinelenen bir durum ise sinüs modeli verir. Üstel gibi başlayıp bir tavanın altında düzleşen büyüme, @def:twf-logistic içindeki [[logistic-function|lojistik modeli]] gerektirir.
 
 ::: pitfall pit:fit-same-start (İlk değerler karar vermez)
 Bir kasabada 10 000 kişi var. Bir plana göre kasaba yılda 500 kişi büyüyor, başka bir plana göre yılda $\%5$ büyüyor. İkisi de bir yıl sonra 10 500 verir. 10 yıl sonra 15 000 ve yaklaşık 16 300, 30 yıl sonra 25 000 ve yaklaşık 43 200 verirler. Başlangıçtaki birkaç değer iki modeli ayırt edemez ama büyümenin nedeni ayırt edebilir. Eğriye güvenmeden önce yasanın ne olduğunu sorun.

@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Bölüm 1'den [[negative-number|negatif sayılar]]ı, [[integer-on-number-line|tam sayılar]]ı ve sayıların sayı doğrusundaki sırasını bilmeniz gerekir. Özellikle @fig:front-two-sides içindeki ayna görüntüsünü ve iki negatif sayıdan 0'a daha uzak olanın daha küçük olduğu kuralını bilmeniz gerekir.
+Bölüm 1'den [[negative-number|negatif sayıları]], [[integer-on-number-line|tam sayıları]] ve sayıların sayı doğrusundaki sırasını bilmeniz gerekir. Özellikle @fig:front-two-sides içindeki ayna görüntüsünü ve iki negatif sayıdan 0'a daha uzak olanın daha küçük olduğu kuralını bilmeniz gerekir.

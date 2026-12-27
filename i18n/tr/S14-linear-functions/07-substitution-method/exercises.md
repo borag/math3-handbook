@@ -64,7 +64,7 @@ Bir dikdörtgenin çevre uzunluğu 70 cm'dir. Uzunluğu, genişliğinin iki kat�
 :::
 
 ::: exercise exr:sub-tickets {level=2}
-Bir yetişkin bileti, bir çocuk biletinden 4 fazla tutuyor. İki yetişkin ve üç çocuk bileti toplam 38 tutuyor. Her biletin fiyatını bulun.
+Bir yetişkin bileti, bir çocuk biletinden 4 lira fazla tutuyor. İki yetişkin ve üç çocuk bileti toplam 38 lira tutuyor. Her biletin fiyatını bulun.
 :::
 
 ::: exercise exr:sub-walk {level=2}
@@ -76,7 +76,7 @@ $y = kx + 3$, $2x + y = 5$ sistemini düşünün. Burada $k$ bir sayıdır.
 
 1. Sistemi $k = 1$ için çözün.
 2. Hangi $k$ için sistemin çözümü yoktur?
-3. Sistemin sonsuz çoklukta çözümünün olduğu bir $k$ var mıdır? Açıklayın.
+3. Sistemin sonsuz sayıda çözümünün olduğu bir $k$ var mıdır? Açıklayın.
 :::
 
 ::: exercise exr:sub-error {level=2}

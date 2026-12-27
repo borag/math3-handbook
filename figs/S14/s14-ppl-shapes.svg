@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="204.81pt" height="184.08pt" viewBox="0 0 204.81 184.08">
 <!-- figure s14-ppl-shapes from figs/S14/s14-ppl-shapes.py, function shapes; fig:ppl-shapes -->
-<metadata id="m3-figure">{"name": "s14-ppl-shapes", "source": "figs/S14/s14-ppl-shapes.py", "function": "shapes", "labels": ["fig:ppl-shapes"], "sha256": "0b4feb58b1185e8fd63464a4dfb5291bc3c0c6cd117c46a55ea26f2525b1f792", "alt": "A coordinate plane from -2 to 5 across and -1 to 5 up. A shaded four-sided shape has the corners A = (0, 0), B = (4, 2), C = (3, 4) and D = (-1, 2). The long sides AB and DC rise gently, the short sides BC and AD are steep, and a square mark shows a right angle at each corner."}</metadata>
+<metadata id="m3-figure">{"name": "s14-ppl-shapes", "source": "figs/S14/s14-ppl-shapes.py", "function": "shapes", "labels": ["fig:ppl-shapes"], "sha256": "43a319dd01c89005a4bccdb957953e0194abf6077889eb912fd55a3e9aea200c", "alt": "A coordinate plane from -2 to 5 across and -1 to 5 up. A shaded four-sided shape has the corners A = (0, 0), B = (4, 2), C = (3, 4) and D = (-1, 2). The long sides AB and DC rise gently, the short sides BC and AD are steep, and a square mark shows a right angle at each corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -150,19 +150,19 @@
 <use xlink:href="#glyph-1-6" x="58.024" y="147.747"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="68.767" y="150.61"/>
+<use xlink:href="#glyph-1-7" x="69.42" y="157.509"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="75.567" y="150.61"/>
+<use xlink:href="#glyph-1-8" x="76.221" y="157.509"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-9" x="81.993" y="150.61"/>
-<use xlink:href="#glyph-1-6" x="84.463" y="150.61"/>
-<use xlink:href="#glyph-1-10" x="87.69" y="150.61"/>
+<use xlink:href="#glyph-1-9" x="82.646" y="157.509"/>
+<use xlink:href="#glyph-1-6" x="85.117" y="157.509"/>
+<use xlink:href="#glyph-1-10" x="88.344" y="157.509"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="90.375" y="150.61"/>
-<use xlink:href="#glyph-1-11" x="93.602" y="150.61"/>
+<use xlink:href="#glyph-1-6" x="91.029" y="157.509"/>
+<use xlink:href="#glyph-1-11" x="94.256" y="157.509"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-12" x="154.88" y="100.251"/>

@@ -82,7 +82,7 @@ $\cos x - x$ için $[0, 1]$ üzerinde yirmi adım, @prop:sql-cos önermesindeki 
 
 ## Yineleme, bir kez daha
 
-Bölüm 8 ikinci bir yöntem göstermişti. $x = g(x)$ denklemini çözmek için bir $x_0$ tahmininden başlayarak $x_{n+1} = g(x_n)$ işlemini yineleyin. Terimler $L$'ye yakınsıyorsa ve $g$ sürekliyse $L = g(L)$ olur ve $L$, @def:sql-cobweb tanımındaki örümcek ağının gösterdiği gibi bir [[fixed-point-of-function|sabit nokta]]dır.
+Bölüm 8 ikinci bir yöntem göstermişti. $x = g(x)$ denklemini çözmek için bir $x_0$ tahmininden başlayarak $x_{n+1} = g(x_n)$ işlemini yineleyin. Terimler $L$'ye yakınsıyorsa ve $g$ sürekliyse $L = g(L)$ olur ve $L$, @def:sql-cobweb tanımındaki örümcek ağının gösterdiği gibi bir [[fixed-point-of-function|sabit noktadır]].
 
 ::: example ex:rfc-iterate (Bir denklem, iki düzenleme)
 $2^x = x + 2$ denklemi $x = 2^x - 2$ biçiminde ya da $x > -2$ için $x = \log_2(x + 2)$ biçiminde yazılabilir.

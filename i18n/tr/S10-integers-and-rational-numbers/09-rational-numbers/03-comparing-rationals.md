@@ -30,7 +30,7 @@ Bütün $p$ ve $q$ rasyonel sayıları için: $p < q$ ise $-q < -p$ olur.
 Ters işaretli sayı, sayının 0'a göre simetriğidir ve simetri solu sağa çevirir. $p$ sayısı $q$ sayısının solundaysa $p$'nin simetriği, $q$'nün simetriğinin sağındadır. Böylece $-p$, $-q$'nün sağındadır; bu da $-q < -p$ demektir.
 :::
 
-Bu yüzden iki negatif sayıyı karşılaştırmak için mutlak değerlerini karşılaştırın ve cevabı tersine çevirin. Bu, Bölüm 2'deki kuraldır: iki negatif sayıdan [[absolute-value-as-distance|mutlak değer]]i daha büyük olan daha küçüktür.
+Bu yüzden iki negatif sayıyı karşılaştırmak için mutlak değerlerini karşılaştırın ve cevabı tersine çevirin. Bu, Bölüm 2'deki kuraldır: iki negatif sayıdan [[absolute-value-as-distance|mutlak değeri]] daha büyük olan daha küçüktür.
 
 ::: example ex:rq-compare (Rasyonel sayıları karşılaştırma)
 1. $-\tfrac{3}{4} < -\tfrac{2}{3}$, çünkü $\tfrac{3}{4} > \tfrac{2}{3}$.
@@ -58,7 +58,7 @@ Adım 3. Negatif sayılar için sıralamayı tersine çevirin: $-0.75 < -0.7 < -
 Adım 4. Böylece en alçak olandan başlayan sıralama $-\tfrac{3}{4}$, $-0.7$, $-\tfrac{2}{3}$, $-\tfrac{5}{8}$ biçimindedir.
 :::
 
-Ortak payda da işe yarar. Payda 120 olduğunda dört sayı $-\tfrac{84}{120}$, $-\tfrac{80}{120}$, $-\tfrac{90}{120}$ ve $-\tfrac{75}{120}$ olur. @prop:rq-same-denominator gereğince sıralama $-90 < -84 < -80 < -75$ eşitsizliğinden çıkar. 120 sayısı 10, 3, 4 ve 8'in [[lcm-of-numbers|en küçük ortak kat]]ıdır.
+Ortak payda da işe yarar. Payda 120 olduğunda dört sayı $-\tfrac{84}{120}$, $-\tfrac{80}{120}$, $-\tfrac{90}{120}$ ve $-\tfrac{75}{120}$ olur. @prop:rq-same-denominator gereğince sıralama $-90 < -84 < -80 < -75$ eşitsizliğinden çıkar. 120 sayısı 10, 3, 4 ve 8'in [[lcm-of-numbers|en küçük ortak katıdır]].
 
 ::: pitfall pit:rq-digits (Rakamlar büyük, sayı küçük)
 Ondalık gösterimle yazılmış pozitif sayılarda $0.75 > 0.7$ olur. Ondalık gösterimle yazılmış negatif sayılarda sıralama tersine döner: $-0.75 < -0.7$. Negatif sayıları rakamlarına bakarak sıralamayın. Hangi sayının doğru üzerinde daha solda olduğunu sorun.

@@ -16,7 +16,7 @@ Nokta-eğim biçiminde verilen her denklem için noktayı ve eğimi yazın.
 :::
 
 ::: exercise exr:tpt-write-ps {level=1}
-Verilen noktadan geçen ve verilen eğime sahip doğrunun denklemini önce nokta-eğim biçiminde, sonra eğim-kesişim biçiminde yazın.
+Verilen noktadan geçen ve verilen eğime sahip doğrunun denklemini önce nokta-eğim biçiminde, sonra $y = mx + b$ biçiminde yazın.
 
 1. $(2, 5)$ noktası ve eğim 3.
 2. $(-1, 4)$ noktası ve eğim $-2$.
@@ -34,7 +34,7 @@ Her nokta çiftinden geçen doğrunun eğimini bulun.
 :::
 
 ::: exercise exr:tpt-two-easy {level=1}
-Her nokta çiftinden geçen doğrunun denklemini eğim-kesişim biçiminde yazın.
+Her nokta çiftinden geçen doğrunun denklemini $y = mx + b$ biçiminde yazın.
 
 1. $(1, 3)$ ve $(2, 5)$
 2. $(0, 4)$ ve $(2, 0)$
@@ -64,7 +64,7 @@ $L$ doğrusu $(1, 1)$ ve $(4, 7)$ noktalarından geçiyor. $(0, -1)$, $(2, 4)$, 
 :::
 
 ::: exercise exr:tpt-two-hard {level=2}
-Her nokta çiftinden geçen doğrunun denklemini eğim-kesişim biçiminde yazın.
+Her nokta çiftinden geçen doğrunun denklemini $y = mx + b$ biçiminde yazın.
 
 1. $(-4, 3)$ ve $(2, -1)$
 2. $(-5, -2)$ ve $(-1, 4)$
@@ -77,11 +77,11 @@ Hoa, $(2, 7)$ ve $(5, 1)$ noktalarından geçen doğruyu şöyle buluyor. Eğim 
 :::
 
 ::: exercise exr:tpt-taxi {level=2}
-5 km'lik bir taksi yolculuğu 19, 9 km'lik bir yolculuk 31 tutuyor.
+5 km'lik bir taksi yolculuğu 19 lira, 9 km'lik bir yolculuk 31 lira tutuyor.
 
-1. $x$ km için $y$ fiyatının kuralını bulun.
-2. Sabit ücret nedir, her kilometrenin fiyatı nedir?
-3. 49 ile ne kadar yol gidebilirsiniz?
+1. $x$ km için $y$ ücretinin kuralını bulun.
+2. Sabit ücret nedir, her kilometrenin ücreti nedir?
+3. 49 lira ile ne kadar yol gidebilirsiniz?
 :::
 
 ::: exercise exr:tpt-phone {level=2}
@@ -105,7 +105,7 @@ $(1, 4)$, $(3, 10)$ ve $(6, k)$ noktaları aynı doğru üzerindedir. $k$ değer
 :::
 
 ::: exercise exr:tpt-water {level=2}
-Bir havuz, doldurmanın 10. dakikasında 1500 litre, 25. dakikasında 3300 litre su içeriyor. Pompa suyu sabit bir hızla ekliyor.
+Bir havuz dolduruluyor. 10 dakika sonra havuzda 1500 litre, 25 dakika sonra 3300 litre su var. Pompa suyu sabit bir hızla ekliyor.
 
 1. Pompanın hızını dakikada litre olarak bulun.
 2. Başlangıçta havuzda ne kadar su vardı?
@@ -125,7 +125,7 @@ Bir üçgenin köşeleri $A = (0, 0)$, $B = (6, 2)$ ve $C = (2, 6)$. $AB$, $BC$ 
 :::
 
 ::: exercise exr:tpt-boiling {level=2}
-Su deniz seviyesinde 100 derece Celsius'ta kaynar. 3000 m yükseklikte yaklaşık 90 derecede kaynar. Kaynama noktasının yükseklikle sabit bir hızla azaldığını varsayın.
+Su deniz seviyesinde 100 santigrat derecede kaynar. 3000 m yükseklikte yaklaşık 90 derecede kaynar. Kaynama noktasının yükseklikle sabit bir hızla azaldığını varsayın.
 
 1. Metre cinsinden $h$ yüksekliğinde $T$ kaynama noktasının kuralını bulun.
 2. 1500 m yükseklikteki kaynama noktasını tahmin edin.
@@ -135,11 +135,11 @@ Su deniz seviyesinde 100 derece Celsius'ta kaynar. 3000 m yükseklikte yaklaşı
 ::: exercise exr:tpt-two-point-form {level=3}
 $(x_1, y_1)$ ve $(x_2, y_2)$, $x_1 \neq x_2$ olan iki nokta olsun. Bu noktalardan geçen doğrunun şu denklemin grafiği olduğunu gösterin:
 $$(y - y_1)(x_2 - x_1) = (y_2 - y_1)(x - x_1).$$
-Bu denklemin $x_1 = x_2$ ve $y_1 \neq y_2$ olduğunda da doğru doğruyu verdiğini gösterin.
+Bu denklemin $x_1 = x_2$ ve $y_1 \neq y_2$ olduğunda da istenen doğruyu verdiğini gösterin.
 :::
 
 ::: exercise exr:tpt-symmetric {level=3}
-$P = (x_1, y_1)$ ve $Q = (x_2, y_2)$, $x_1 \neq x_2$ olsun. $PQ$ doğrusunun $y$-kesişiminin şu olduğunu gösterin:
+$P = (x_1, y_1)$ ve $Q = (x_2, y_2)$, $x_1 \neq x_2$ olsun. $PQ$ doğrusunun $y$-keseninin şu olduğunu gösterin:
 $$b = \frac{x_2 y_1 - x_1 y_2}{x_2 - x_1}.$$
 $P$ ve $Q$'nun adlarını değiştirdiğinizde formülün neden değişmediğini açıklayın. Formülü kullanarak $(1, 2)$ ve $(3, 8)$ noktaları için $b$ değerini bulun.
 :::
@@ -154,6 +154,6 @@ $M$ noktası, $x_1 \neq x_2$ olmak üzere $P = (x_1, y_1)$ ve $Q = (x_2, y_2)$ n
 ## Konuşalım
 
 - İki noktadan geçen doğrunun denklemini nasıl bulacağınızı bir arkadaşınıza öğretin. Her adımı açıklayın ve ikinci noktayla yapılan kontrolün neden zaman harcamaya değdiğini anlatın.
-- Bir doğrunun nokta-eğim biçiminde neden birçok denklemi vardır, ama eğim-kesişim biçiminde neden yalnızca bir tane?
+- Bir doğrunun nokta-eğim biçiminde neden birçok denklemi vardır, ama $y = mx + b$ biçiminde neden yalnızca bir tane?
 - Arkadaşınız şöyle diyor: “İki bilgi her zaman bir hikâyenin kuralını verir.” Bu ne zaman doğrudur, ne zaman yanlıştır? Bu bölümdeki ağacı ve çocuğu kullanın.
 - Küçük proje: bir lastik bandın ya da bir yayın uzunluğunu iki yükle ölçün, örneğin bir ve iki dolu su şişesiyle. Doğrusal kuralı bulun, üç şişeyle uzunluğu tahmin etmek için kullanın, sonra ölçün. Tahmin iyi miydi?

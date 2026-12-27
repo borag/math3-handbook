@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-S1'de [[circle|daire]]yle tanıştınız. Dairenin kenarı yuvarlak bir eğridir; bu eğriye çember denir. Çemberin her noktası ortadaki bir noktaya aynı uzaklıktadır.
+S1'de [[circle|daireyle]] tanıştınız. Dairenin kenarı yuvarlak bir eğridir; bu eğriye çember denir. Çemberin her noktası ortadaki bir noktaya aynı uzaklıktadır.
 
 ## Merkez, yarıçap ve çap
 

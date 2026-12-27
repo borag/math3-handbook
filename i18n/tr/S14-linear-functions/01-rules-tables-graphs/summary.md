@@ -17,7 +17,7 @@ reviewed_by: ""
 - Girdileri hikâye belirler. Noktaları ancak aralarındaki her girdi anlamlıysa birleştirin.
 - Bir grafiği girdiden yukarı, doğruya kadar ve oradan yatay olarak çıktıya doğru okuyun ya da çıktıdan yatay olarak doğruya ve oradan aşağı doğru okuyun. İkinci okuma bir denklemi çözer.
 - $y = mx + b$ grafiği, $m > 0$ ise soldan sağa yükselir, $m < 0$ ise alçalır, $m = 0$ ise yataydır.
-- Bölümün başındaki soru: Mai 7 saat için $4 \times 7 + 6 = 34$ öder, Leo ise 30 ile $(30 - 6) \div 4 = 6$ saat binebilir.
+- Bölümün başındaki soru: Mai 7 saat için $4 \times 7 + 6 = 34$ lira öder, Leo ise 30 lirayla $(30 - 6) \div 4 = 6$ saat binebilir.
 
 ## Semboller
 

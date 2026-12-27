@@ -41,7 +41,7 @@ $a$ çıkarmak, $-a$ eklemek demektir. Bu yüzden $(x + a) - a = x + (a + (-a)) 
 
 ## Tek adımlı denklemler
 
-$x + 7 = 12$ gibi bir [[equation|denklem]], [[unknown|bilinmeyene]] bir adım uygulandığını söyler: 7 eklemek. $x$'i bulmak için bu adımın ters işlemini yaparız: eşitliğin iki tarafından da 7 çıkarırız. Bölüm 5, bu hamlenin [[solution-set|çözüm kümesini]] değiştirmediğini ispatladı (@thm:bal-moves). Böylece yeni denklem, ilk denklemle [[equivalent-equations|denk]]tir ve aynı çözüme sahiptir.
+$x + 7 = 12$ gibi bir [[equation|denklem]], [[unknown|bilinmeyene]] bir adım uygulandığını söyler: 7 eklemek. $x$'i bulmak için bu adımın ters işlemini yaparız: eşitliğin iki tarafından da 7 çıkarırız. Bölüm 5, bu hamlenin [[solution-set|çözüm kümesini]] değiştirmediğini ispatladı (@thm:bal-moves). Böylece yeni denklem, ilk denklemle [[equivalent-equations|denktir]] ve aynı çözüme sahiptir.
 
 ::: example ex:und-add (Toplamanın ters işlemini kullanın)
 $x + 7 = 12$ denklemini çözün.

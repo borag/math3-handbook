@@ -10,7 +10,7 @@ Tam kareye tamamlanmış biçim yalnızca denklem çözmekle kalmaz. İkinci der
 
 ## En küçük değer
 
-$p(x) = x^2 - 6x + 11$ [[quadratic-polynomial|ikinci dereceden polinom]]unu alın. Tam kareye tamamlayın:
+$p(x) = x^2 - 6x + 11$ [[quadratic-polynomial|ikinci dereceden polinomunu]] alın. Tam kareye tamamlayın:
 $$ p(x) = (x - 3)^2 + 2. $$
 Bir kare hiçbir zaman negatif olmaz, bu yüzden $(x - 3)^2 \ge 0$ ve her $x$ için $p(x) \ge 2$ olur. $x = 3$ için kare 0'dır ve $p(3) = 2$ olur. Diğer her $x$ için kare pozitiftir ve $p(x) > 2$ olur. Yani 2, $p$'nin en küçük değeridir ve $p$ bu değeri yalnızca $x = 3$ için alır (@fig:cs-lowest).
 

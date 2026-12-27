@@ -51,7 +51,7 @@ $|r| < 1$ olsun ve $S_n = a + ar + \dots + ar^{n-1} = \frac{a(1 - r^n)}{1 - r}$ 
 :::
 
 ::: exercise exr:sql-nth-root {level=3}
-$n^{1/n} \to 1$ olduğunu ispatlayın. $n^{1/n} = 1 + d_n$ yazın ($d_n \ge 0$) ve $(1 + d_n)^n$ için [[binomial-theorem-school|binom teoremi]]nin tek bir terimini tutarak $n \ge 2$ için $n \ge \frac{n(n - 1)}{2}\,d_n^2$ olduğunu gösterin.
+$n^{1/n} \to 1$ olduğunu ispatlayın. $n^{1/n} = 1 + d_n$ yazın ($d_n \ge 0$) ve $(1 + d_n)^n$ için [[binomial-theorem-school|binom teoreminin]] tek bir terimini tutarak $n \ge 2$ için $n \ge \frac{n(n - 1)}{2}\,d_n^2$ olduğunu gösterin.
 :::
 
 ::: exercise exr:sql-nested {level=3}

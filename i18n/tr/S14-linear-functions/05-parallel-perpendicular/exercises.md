@@ -95,14 +95,14 @@ $ABCD$ paralelkenarının üç köşesi $A = (1, 2)$, $B = (4, 3)$ ve $C = (6, 7
 :::
 
 ::: exercise exr:ppl-error {level=2}
-Canan şöyle yazıyor: “$(2, 3)$ noktasından geçen ve $y = 4x - 1$ doğrusuna dik olan doğru $y = -4x + 11$ doğrusudur.” Canan'ın doğrusunu eğimlerin çarpımıyla kontrol edin, hatasını bulun ve doğru olan doğruyu yazın.
+Canan şöyle yazıyor: “$(2, 3)$ noktasından geçen ve $y = 4x - 1$ doğrusuna dik olan doğru $y = -4x + 11$ doğrusudur.” Canan'ın doğrusunu eğimlerin çarpımıyla kontrol edin, hatasını bulun ve istenen doğrunun denklemini yazın.
 :::
 
 ::: exercise exr:ppl-altitude {level=2}
 Bir üçgenin köşeleri $A = (0, 0)$, $B = (6, 0)$ ve $C = (2, 4)$'tür. Bir üçgenin yüksekliği, bir köşeden geçen ve karşı kenara dik olan doğrudur.
 
-1. $C$'den $AB$'ye dik olan yüksekliği yazın.
-2. $A$'dan $BC$'ye dik olan yüksekliği yazın.
+1. $C$ köşesinden geçen, $AB$'ye dik olan yüksekliğin denklemini yazın.
+2. $A$ köşesinden geçen, $BC$'ye dik olan yüksekliğin denklemini yazın.
 3. İki yüksekliğin kesiştiği noktayı bulun.
 :::
 
@@ -111,7 +111,7 @@ $L$, eğimi $m \neq 0$ olan bir doğru olsun.
 
 1. $L$'ye dik olan iki farklı doğrunun paralel olduğunu gösterin.
 2. $K$, $L$'ye paralel bir doğru olsun. $L$'ye dik olan her doğrunun $K$'ye de dik olduğunu gösterin.
-3. $L$ yatay olduğunda 1. soruda ne olur?
+3. $L$ yatay olduğunda 1. maddede ne olur?
 :::
 
 ::: exercise exr:ppl-rhombus {level=3}
@@ -134,4 +134,4 @@ Bir $P$ noktası etrafındaki yarım dönüş, $P$ etrafında iki kez yapılan �
 - Verilen bir doğruya dik olan doğrunun eğimini nasıl bulacağınızı bir arkadaşınıza öğretin. $y = 2x$ doğrusu için $-2$'nin neden yanlış olduğunu kareli kâğıtta bir çizimle gösterin.
 - Dik doğrular için kullanılan test, bir yatay ve bir düşey doğru için neden işe yaramaz? Bu durumu nasıl ele alırsınız?
 - Bir çizim, 93 derecelik bir açıyı dik açı gibi gösterebilir. Bu test için eğimler neden açıölçerden daha iyidir? Açıölçer ne zaman yine de işe yarar?
-- Küçük proje: kasabanızın bir sokak haritasını ya da okulunuzun kareli kâğıda çizilmiş bir planını bulun. Dört doğru sokak ya da duvar seçin, denklemlerini yazın ve hangilerinin paralel, hangilerinin dik olduğunu kontrol edin.
+- Küçük proje: kasabanızın bir sokak haritasını ya da okulunuzun kareli kâğıda çizilmiş bir planını bulun. Dört düz sokak ya da duvar seçin, denklemlerini yazın ve hangilerinin paralel, hangilerinin dik olduğunu kontrol edin.

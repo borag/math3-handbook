@@ -6,7 +6,7 @@ translator: agent:tr-kimi-k3.1-pro-2026-12
 reviewed_by: "Bora Gonul"
 ---
 
-Bir terazinin sol kefesine iki $x$ kutusu ve üç birim, sağ kefesine de on bir birim koyun. $2x + 3 = 11$ [[equation|denklem]]inde kefeler dengededir ve bu yalnızca $x = 4$ için olur. Başka sayılarda terazinin dengesi @fig:ine-balance içindeki gibi bozulur. $x = 3$ için sol tarafın ağırlığı $9$ olur. Bu değer $11$'den küçük olduğu için sol kefe yükselir. $x = 5$ için ağırlık $13$ olur. Bu değer $11$'den büyük olduğu için sol kefe alçalır.
+Bir terazinin sol kefesine iki $x$ kutusu ve üç birim, sağ kefesine de on bir birim koyun. $2x + 3 = 11$ [[equation|denkleminde]] kefeler dengededir ve bu yalnızca $x = 4$ için olur. Başka sayılarda terazinin dengesi @fig:ine-balance içindeki gibi bozulur. $x = 3$ için sol tarafın ağırlığı $9$ olur. Bu değer $11$'den küçük olduğu için sol kefe yükselir. $x = 5$ için ağırlık $13$ olur. Bu değer $11$'den büyük olduğu için sol kefe alçalır.
 
 ::: figure fig:ine-balance {fig=s11-ine-balance width=0.85}
 $2x + 3$ ile $11$'in karşılaştırıldığı terazi. (a)'da $x = 3$ ve sol kefe daha hafiftir. (b)'de $x = 5$ ve sol kefe daha ağırdır. Dengesi bozulan bir terazi bir eşitsizlik gösterir.
@@ -60,7 +60,7 @@ $2x + 1 < 9$ eşitsizliği $0, 1, 2, 3$ için doğru, $4, 5, 6$ için yanlışt�
 
 Tablo yalnızca yedi sayıyı dener. Aralarında $3.5$ gibi başka çözümler de vardır: $2 \cdot 3.5 + 1 = 8 < 9$. $0$'ın altında da $-10$ gibi daha birçok çözüm vardır. @sec:solving-inequalities içinde bütün çözümleri aynı anda bulacaksınız: bunlar $x < 4$ olan sayılardır.
 
-Şunlar eşitsizlik değildir. $2x + 1 = 9$ cümlesi bir denklemdir. $2x + 1$ dizisi bir [[expression|ifade]]dir: karşılaştırma işareti yoktur, bu yüzden doğru ya da yanlış olmaz. $5 < 3$ cümlesi ise bir eşitsizliktir, ama harf içermez ve yanlıştır.
+Şunlar eşitsizlik değildir. $2x + 1 = 9$ cümlesi bir denklemdir. $2x + 1$ dizisi bir [[expression|ifadedir]]: karşılaştırma işareti yoktur, bu yüzden doğru ya da yanlış olmaz. $5 < 3$ cümlesi ise bir eşitsizliktir, ama harf içermez ve yanlıştır.
 
 ::: pitfall pit:ine-open-closed (İçi boş mu, içi dolu mu)
 $x < 2$ eşitsizliğinin çözüm kümesi $2$'yi içermez, çünkü $2 < 2$ yanlıştır. $2$'de içi boş bir nokta çizin. $x \le 2$ eşitsizliğinin çözüm kümesi $2$'yi içerir, çünkü $2 \le 2$ doğrudur. İçi dolu bir nokta çizin. Karar vermek için uçtaki sayıyı eşitsizlikte yerine koyun ve kontrol edin.

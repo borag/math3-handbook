@@ -17,7 +17,7 @@ $\mathbf{v}$ bir vektör ve $t$ bir gerçek sayı olsun. $t = 0$ ya da $\mathbf{
 ::: lean def:multiple-of-vector
 :::
 
-Bu görevde bir gerçek sayıya **skaler** denir, çünkü okun ölçeğini değiştirir. $t\mathbf{v}$ vektörü, $\mathbf{v}$ vektörünün bir [[scalar-multiple>|skaler katı]]dır. @fig:multiples içindeki resim bir vektörün bazı katlarını gösteriyor. Tanım şu uzunluk kuralını verir:
+Bu görevde bir gerçek sayıya **skaler** denir, çünkü okun ölçeğini değiştirir. $t\mathbf{v}$ vektörü, $\mathbf{v}$ vektörünün bir [[scalar-multiple>|skaler katıdır]]. @fig:multiples içindeki resim bir vektörün bazı katlarını gösteriyor. Tanım şu uzunluk kuralını verir:
 $$ \lVert t\mathbf{v} \rVert = |t| \, \lVert \mathbf{v} \rVert, $$ {#eq:length-of-multiple}
 Bu kural her durumda geçerlidir, $t = 0$ ya da $\mathbf{v} = \mathbf{0}$ iken de.
 

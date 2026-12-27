@@ -62,7 +62,7 @@ $2x + 3y = 4$, $4x - 3y = 5$ sistemini çözün. Cevabınızı kontrol edin.
 :::
 
 ::: exercise exr:elm-shop {level=2}
-Dört defter ile üç kalem 37 tutuyor. İki defter ile beş kalem 29 tutuyor. Bir defterin ve bir kalemin fiyatını bulun.
+Dört defter ile üç kalem 37 lira tutuyor. İki defter ile beş kalem 29 lira tutuyor. Bir defterin ve bir kalemin fiyatını bulun.
 :::
 
 ::: exercise exr:elm-boat {level=2}
@@ -70,14 +70,14 @@ Bir tekne akıntı yönünde 36 km'yi 2 saatte, akıntıya karşı 36 km'yi 3 sa
 :::
 
 ::: exercise exr:elm-tickets {level=2}
-Bir okul bir oyun için 40 bilet satıyor. Yetişkin bileti 5, çocuk bileti 3 tutuyor ve okul toplam 168 alıyor. Okul her türden kaç bilet sattı?
+Bir okul bir oyun için 40 bilet satıyor. Yetişkin bileti 5 lira, çocuk bileti 3 lira tutuyor ve okul toplam 168 lira alıyor. Okul her türden kaç bilet sattı?
 :::
 
 ::: exercise exr:elm-param {level=2}
 $kx + 2y = 5$, $3x + y = 4$ sistemini düşünün. Burada $k$ bir sayıdır.
 
 1. $k$ kaç olduğunda sistemin çözümü yoktur?
-2. Sistemin sonsuz çoklukta çözümü olduğu bir $k$ var mı? Açıklayın.
+2. Sistemin sonsuz sayıda çözümü olduğu bir $k$ var mı? Açıklayın.
 3. Sistemi $k = 4$ için çözün.
 :::
 
@@ -107,7 +107,7 @@ Hangi $k$ doğal sayıları için $x + y = k$, $2x - y = 1$ sisteminin doğal sa
 
 ## Konuşalım
 
-- Açılıştaki iki sayıyla bir arkadaşınıza yok etme yöntemini öğretin. İki denklemi neden toplayabileceğimizi açıklayın.
+- Bölümün başındaki iki sayıyla bir arkadaşınıza yok etme yöntemini öğretin. İki denklemi neden toplayabileceğimizi açıklayın.
 - Yerine koymayı ne zaman, yok etmeyi ne zaman tercih edersiniz? Her türden birer sistem verin.
 - @prop:elm-multiply neden $h \neq 0$ ister? $h = 0$ olursa ne ters gider?
 - Küçük proje: iki hızlı bir hikâye bulun; örneğin nehirdeki bir tekne, rüzgârdaki bir uçak ya da yürüyen banttaki bir kişi. Süreleri ölçün ya da uydurun, bir sistem yazın ve yok etme yöntemiyle çözün.

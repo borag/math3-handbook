@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 5'te bir geometrik dizinin ilk $n$ terimini topladık. Şimdi bütün terimleri, @def:inf-sum tanımındaki anlamıyla toplayacağız. Her $\varepsilon > 0$ için, her $n \ge N$ için $|S_n - S| < \varepsilon$ olacak biçimde bir $N$ varsa $S$ sayısı bir serinin [[sum-of-infinite-series|toplamıdır]]. Burada $S_n$ sayıları [[series-partial-sum|kısmi toplamlar]]dır.
+Bölüm 5'te bir geometrik dizinin ilk $n$ terimini topladık. Şimdi bütün terimleri, @def:inf-sum tanımındaki anlamıyla toplayacağız. Her $\varepsilon > 0$ için, her $n \ge N$ için $|S_n - S| < \varepsilon$ olacak biçimde bir $N$ varsa $S$ sayısı bir serinin [[sum-of-infinite-series|toplamıdır]]. Burada $S_n$ sayıları [[series-partial-sum|kısmi toplamlardır]].
 
 ::: definition def:igs-series (Sonsuz geometrik seri)
 Terimleri, ilk terimi $a$ ve oranı $r$ olan bir geometrik dizinin terimleri olan $a + ar + ar^2 + \dots$ [[infinite-series|sonsuz serisine]] **sonsuz geometrik seri** denir. Bu serinin kısmi toplamları $S_n = a + ar + \dots + ar^{n-1}$ olur.

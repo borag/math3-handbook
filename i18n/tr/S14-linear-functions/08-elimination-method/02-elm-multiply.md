@@ -60,7 +60,7 @@ Kontrol: $6 + 6 = 12$ ve $15 - 8 = 7$. Çözüm $(3, 2)$'dir.
 Bölüm 7'de aynı sistemi yerine koyma yöntemiyle çözmüştük ve 1. adımda bir kesir çıkmıştı. Burada hiç kesir çıkmıyor. $x$'i yok etmek isterseniz 5 ile ve 2 ile çarpın, katsayıları 10 ve 10 yapın, sonra çıkarın.
 
 ::: example ex:elm-zero-times (Örnek olmayan bir durum: 0 ile çarpmak)
-Tuan, $x + 2y = 7$, $3x - y = 7$ sisteminden $x$'i yok etmek istiyor. İkinci denklemi 0 ile çarpıyor ve $0 = 0$ buluyor. Bu doğrudur, ama $x + 2y = 7$, $0 = 0$ sisteminin $(7, 0)$ ve $(1, 3)$ gibi sonsuz çoklukta çözümü vardır. Tuan ikinci denklemi kaybetti. @prop:elm-multiply için $h \neq 0$ gerekir. $x$'i yok etmek için birinci denklemi 3 ile çarpın ve ikinci denklemden çıkarın: $-7y = -14$, yani $y = 2$.
+Tuan, $x + 2y = 7$, $3x - y = 7$ sisteminden $x$'i yok etmek istiyor. İkinci denklemi 0 ile çarpıyor ve $0 = 0$ buluyor. Bu doğrudur, ama $x + 2y = 7$, $0 = 0$ sisteminin $(7, 0)$ ve $(1, 3)$ gibi sonsuz sayıda çözümü vardır. Tuan ikinci denklemi kaybetti. @prop:elm-multiply için $h \neq 0$ gerekir. $x$'i yok etmek için birinci denklemi 3 ile çarpın ve ikinci denklemden çıkarın: $-7y = -14$, yani $y = 2$.
 :::
 
 ::: pitfall pit:elm-both-sides (İki tarafı da çarpın)

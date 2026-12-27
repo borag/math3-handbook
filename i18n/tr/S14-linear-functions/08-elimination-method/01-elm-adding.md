@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Canan bir defter ve bir kalem alıyor ve 10 ödüyor. Bao bir defter ve iki kalem alıyor ve 13 ödüyor. Bao, Canan'dan bir kalem fazla aldı ve 3 fazla ödedi. Demek ki bir kalem 3, bir defter de 7 eder. Denklemlerle $n + p = 10$ ve $n + 2p = 13$ yazarız. Birinci denklemi ikinciden çıkardık: $(n + 2p) - (n + p) = 13 - 10$, yani $p = 3$. Bu kısımda böyle adımların her zaman geçerli olduğunu ispatlayacağız.
+Canan bir defter ve bir kalem alıyor ve 10 lira ödüyor. Bao bir defter ve iki kalem alıyor ve 13 lira ödüyor. Bao, Canan'dan bir kalem fazla aldı ve 3 lira fazla ödedi. Demek ki bir kalem 3 lira, bir defter de 7 lira eder. Denklemlerle $n + p = 10$ ve $n + 2p = 13$ yazarız. Birinci denklemi ikinciden çıkardık: $(n + 2p) - (n + p) = 13 - 10$, yani $p = 3$. Bu kısımda böyle adımların her zaman geçerli olduğunu ispatlayacağız.
 
 ## İki eski denklemden yeni bir denklem
 
@@ -46,7 +46,7 @@ Teoremdeki her yeni denklem için $(7, 3)$ kesişme noktası bir çözümdür, b
 Sonra ikiliyi verilen iki denklemde de kontrol edin.
 :::
 
-“Yok etmek”, ortadan kaldırmak demektir. 1. adım çözümleri değiştirmez, bunu Bölüm 6 gösterir. 2. adım da çözümleri değiştirmez, bunu @thm:elm-add gösterir.
+Birinci adım çözümleri değiştirmez, bunu Bölüm 6 gösterir. İkinci adım da çözümleri değiştirmez, bunu @thm:elm-add gösterir.
 
 ::: example ex:elm-sum-diff (Toplamak)
 $x + y = 10$, $x - y = 4$ sistemini çözün.

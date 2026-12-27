@@ -12,7 +12,7 @@ Birçok durumda geçerli olan bir örüntü insanı şu tahmine götürür: ör�
 
 $p(n) = n^2 + n + 41$ ifadesinde sırasıyla $n = 0, 1, 2, \dots$ alın; şu sayılar çıkar:
 $$ 41,\ 43,\ 47,\ 53,\ 61,\ 71,\ 83,\ 97,\ 113,\ 131,\ \dots $$
-Bu sayıların her biri bir [[prime-number|asal sayı]]dır. Euler 1772 tarihli bir mektubunda aynı sayıları $41 - x + x^2$ biçiminde yazdı ve ifadenin 0'dan 40'a kadar her $x$ için bir asal sayı verdiğini belirtti [@euler1772]. Bizim biçimimizde $p(n)$, 0'dan 39'a kadar her $n$ için asaldır. Bu, üst üste 40 asal sayı demektir. İfade her $n$ için bir asal sayı verir mi?
+Bu sayıların her biri bir [[prime-number|asal sayıdır]]. Euler 1772 tarihli bir mektubunda aynı sayıları $41 - x + x^2$ biçiminde yazdı ve ifadenin 0'dan 40'a kadar her $x$ için bir asal sayı verdiğini belirtti [@euler1772]. Bizim biçimimizde $p(n)$, 0'dan 39'a kadar her $n$ için asaldır. Bu, üst üste 40 asal sayı demektir. İfade her $n$ için bir asal sayı verir mi?
 
 ::: proposition prop:dmn-forty (Asal sayı örüntüsü 40'ta bozulur)
 $p(40) = 40^2 + 40 + 41$ sayısı asal değildir.
@@ -22,7 +22,7 @@ $p(40) = 40^2 + 40 + 41$ sayısı asal değildir.
 Son iki terimi toplayın: $40^2 + 40 + 41 = 40^2 + 81 = 40^2 + 2 \cdot 40 + 1 = (40 + 1)^2 = 41^2$. Böylece $p(40) = 1681 = 41 \cdot 41$ olur ve bu sayı asal değildir.
 :::
 
-@fig:dmn-euler, $n = 0$ ile $49$ arasındaki değerleri gösteriyor. İlk 40 değer asaldır. Ondan sonra örüntü giderek daha sık bozulur: $p(41) = 41 \cdot 43$ asal değildir, $p(44)$ ve $p(49)$ da asal değildir. 40 satırlık bir tablo hiçbir şeyi ispatlamaz, çünkü kırk birinci satır bir [[counterexample|karşı örnek]]tir.
+@fig:dmn-euler, $n = 0$ ile $49$ arasındaki değerleri gösteriyor. İlk 40 değer asaldır. Ondan sonra örüntü giderek daha sık bozulur: $p(41) = 41 \cdot 43$ asal değildir, $p(44)$ ve $p(49)$ da asal değildir. 40 satırlık bir tablo hiçbir şeyi ispatlamaz, çünkü kırk birinci satır bir [[counterexample|karşı örnektir]].
 
 ::: figure fig:dmn-euler {fig=s20-dmn-euler width=0.85}
 $n = 0$ ile $49$ arasında $n^2 + n + 41$ değerleri, her $n$ için bir kare. Açık renkli kare asal sayıyı, koyu renkli kare asal olmayan sayıyı gösterir. İlk 40 kare açık renklidir. $n = 40, 41, 44$ ve $49$ için kareler koyu renklidir.

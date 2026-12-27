@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir atölye masa ve sandalye yapıyor. Bir masa için 4 birim, bir sandalye için 2 birim ahşap gerekiyor. Atölyenin bir haftada 40 birim ahşabı var. Bir masa 2 saatlik iş ister, bir sandalye de 2 saatlik iş ister ve atölyenin 24 saati var. Bir masadan 30, bir sandalyeden 20 kazanıyor. En çok kazanmak için her birinden kaç tane yapmalı?
+Bir atölye masa ve sandalye yapıyor. Bir masa için 4 birim, bir sandalye için 2 birim ahşap gerekiyor. Atölyenin bir haftada 40 birim ahşabı var. Bir masa 2 saatlik iş ister, bir sandalye de 2 saatlik iş ister ve atölyenin 24 saati var. Bir masadan 30 lira, bir sandalyeden 20 lira kazanıyor. En çok kazanmak için her birinden kaç tane yapmalı?
 
 ## Bir hikâyenin bölgesi
 
-Masa sayısına $x$, sandalye sayısına $y$ deyin. Ahşap $4x + 2y \leq 40$ verir, yani $2x + y \leq 20$. Saatler $2x + 2y \leq 24$ verir, yani $x + y \leq 12$. Sayılar negatif olamaz, bu yüzden $x \geq 0$ ve $y \geq 0$. Bu dört eşitsizliğin bölgesi dört köşeli bir şekildir. Atölye $30x + 20y$ kazanır. Bölgede bu kazancın en büyük olduğu noktayı arıyoruz.
+Masa sayısına $x$, sandalye sayısına $y$ deyin. Ahşap $4x + 2y \leq 40$ verir, yani $2x + y \leq 20$. Saatler $2x + 2y \leq 24$ verir, yani $x + y \leq 12$. Sayılar negatif olamaz, bu yüzden $x \geq 0$ ve $y \geq 0$. Bu dört eşitsizliğin bölgesi bir dörtgendir. Atölye $30x + 20y$ kazanır. Bölgede bu kazancın en büyük olduğu noktayı arıyoruz.
 
 ## Bir doğru parçası boyunca değerler
 
@@ -35,19 +35,19 @@ Adım 1. Köşeleri bulun. Üçü kolaydır: $(0, 0)$; $2x + y = 20$ ile $y = 0$
 
 Adım 2. Köşeleri dört eşitsizliğin hepsinde kontrol edin. Örneğin $(10, 0)$ için $10 + 0 \leq 12$, $(0, 12)$ için $0 + 12 \leq 20$ olur.
 
-Adım 3. Köşelerdeki kazancı hesaplayın: $(0, 0)$ için 0, $(10, 0)$ için 300, $(0, 12)$ için 240 ve $(8, 4)$ için $240 + 80 = 320$.
+Adım 3. Köşelerdeki kazancı lira olarak hesaplayın: $(0, 0)$ için 0, $(10, 0)$ için 300, $(0, 12)$ için 240 ve $(8, 4)$ için $240 + 80 = 320$.
 
-Adım 4. En iyi plan 8 masa ve 4 sandalyedir ve kazanç 320'dir. Bu plan $32 + 8 = 40$ birim ahşabı ve $16 + 8 = 24$ saati kullanır, yani ikisinin de hepsini.
+Adım 4. En iyi plan 8 masa ve 4 sandalyedir ve kazanç 320 liradır. Bu plan $32 + 8 = 40$ birim ahşabı ve $16 + 8 = 24$ saati kullanır, yani ikisinin de hepsini.
 :::
 
 @fig:hpl-workshop bölgeyi ve köşelerindeki değerleri gösteriyor.
 
 ::: figure fig:hpl-workshop {fig=s14-hpl-workshop width=0.65}
-Atölyenin planları: $2x + y \leq 20$, $x + y \leq 12$, $x \geq 0$ ve $y \geq 0$ eşitsizliklerinin bölgesi. Köşeleri $(0, 0)$, $(10, 0)$, $(8, 4)$ ve $(0, 12)$ sırasıyla 0, 300, 320 ve 240 kazanç taşır. En iyi plan $(8, 4)$ köşesidir.
+Atölyenin planları: $2x + y \leq 20$, $x + y \leq 12$, $x \geq 0$ ve $y \geq 0$ eşitsizliklerinin bölgesi. Köşeleri $(0, 0)$, $(10, 0)$, $(8, 4)$ ve $(0, 12)$ sırasıyla 0, 300, 320 ve 240 lira kazanç taşır. En iyi plan $(8, 4)$ köşesidir.
 :::
 
 ::: example ex:hpl-not-whole (Örnek olmayan bir durum: koordinatları doğal sayı olmayan bir köşe)
-İkinci bir atölyenin bölgesi $3x + y \leq 20$, $x + 2y \leq 16$, $x \geq 0$, $y \geq 0$ ve o da $30x + 20y$ kazanıyor. İki eğik sınır doğrusu $\left(\frac{24}{5}, \frac{28}{5}\right)$ noktasında kesişir ve kazanç 256'dır. Ama atölye $\frac{24}{5}$ masa yapamaz. Koordinatları doğal sayı olan noktalar arasında en iyisi, kazancı 250 olan $(5, 5)$'tir ve bu bir köşe değildir. Köşenin koordinatları doğal sayı değilse, yakınındaki koordinatları doğal sayı olan noktaları deneyin.
+İkinci bir atölyenin bölgesi $3x + y \leq 20$, $x + 2y \leq 16$, $x \geq 0$, $y \geq 0$ ve o da $30x + 20y$ kazanıyor. İki eğik sınır doğrusu $\left(\frac{24}{5}, \frac{28}{5}\right)$ noktasında kesişir ve kazanç 256 liradır. Ama atölye $\frac{24}{5}$ masa yapamaz. Koordinatları doğal sayı olan noktalar arasında en iyisi, kazancı 250 lira olan $(5, 5)$'tir ve bu bir köşe değildir. Köşenin koordinatları doğal sayı değilse, yakınındaki koordinatları doğal sayı olan noktaları deneyin.
 :::
 
 ::: pitfall pit:hpl-words (En fazla ve -den az)
@@ -55,8 +55,8 @@ Atölyenin planları: $2x + y \leq 20$, $x + y \leq 12$, $x \geq 0$ ve $y \geq 0
 :::
 
 ::: check chk:hpl-stories
-1. Bir sınıf tanesi 3'e kalem ve tanesi 5'e defter alıyor ve en fazla 60 harcayabilir. $x$ kalem ve $y$ defter için eşitsizlikleri yazın.
+1. Bir sınıf tanesi 3 liraya kalem ve tanesi 5 liraya defter alıyor ve en fazla 60 lira harcayabilir. $x$ kalem ve $y$ defter için eşitsizlikleri yazın.
 2. Atölyenin $30x + 20y$ kazancını $(0, 12)$ ve $(8, 4)$ köşelerinin orta noktasında bulun ve @prop:hpl-segment ile karşılaştırın.
-3. Atölye bir masadan 10, bir sandalyeden 30 kazanıyor. Şimdi hangi köşe en iyidir?
+3. Atölye bir masadan 10 lira, bir sandalyeden 30 lira kazanıyor. Şimdi hangi köşe en iyidir?
 4. Bir bölgenin köşeleri $(0, 0)$, $(6, 0)$, $(4, 3)$ ve $(0, 5)$. Bölge üzerinde $x + 2y$ ifadesinin en büyük değerini bulun.
 :::

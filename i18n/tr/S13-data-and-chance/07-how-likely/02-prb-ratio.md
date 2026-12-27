@@ -19,7 +19,7 @@ $$P(A) = \frac{A\text{ olayındaki çıktıların sayısı}}{\text{bütün çık
 
 $P(A)$ ifadesini “A'nın olasılığı” diye okuruz. Harf yerine olayı sözcüklerle de yazabiliriz: $P(\text{kırmızı})$ ya da $P(\text{çift sayı})$ gibi.
 
-Olasılık, S9'daki [[part-to-whole-ratio|parçanın bütüne oranı]]dır: parça olay içindeki çıktılardır, bütün ise bütün çıktılardır. Her oran gibi, olasılık da kesir, ondalık gösterim ya da [[percent|yüzde]] olarak yazılabilir.
+Olasılık, S9'daki [[part-to-whole-ratio|parçanın bütüne oranıdır]]: parça olay içindeki çıktılardır, bütün ise bütün çıktılardır. Her oran gibi, olasılık da kesir, ondalık gösterim ya da [[percent|yüzde]] olarak yazılabilir.
 
 ::: example ex:prb-bag (Mai'nin torbası)
 Torbada eş olasılıklı 6 pul var. Bunların 3'ü kırmızı, 2'si mavi, 1'i sarı. Buna göre
@@ -39,7 +39,7 @@ $$\frac{k \times a}{k \times n} = \frac{a}{n}.$$
 :::
 
 ::: proof
-A içindeki $a$ çıktının her biri $k$ küçük çıktı olur, bu yüzden A olayı $k \times a$ küçük çıktı içerir. Toplam $k \times n$ küçük çıktı vardır. $\dfrac{k \times a}{k \times n}$ kesrinin payında ve paydasında ortak çarpan $k$ vardır, bu yüzden bu kesir $\dfrac{a}{n}$ kesrine eşittir. Bunlar S9'daki [[equivalent-ratios|denk oranlar]]dır.
+A içindeki $a$ çıktının her biri $k$ küçük çıktı olur, bu yüzden A olayı $k \times a$ küçük çıktı içerir. Toplam $k \times n$ küçük çıktı vardır. $\dfrac{k \times a}{k \times n}$ kesrinin payında ve paydasında ortak çarpan $k$ vardır, bu yüzden bu kesir $\dfrac{a}{n}$ kesrine eşittir. Bunlar S9'daki [[equivalent-ratios|denk oranlardır]].
 :::
 
 Aynı önerme Mai'nin torbasını da açıklar. Her puldan bir tane daha koyarsa torbada 6 kırmızı, 4 mavi ve 2 sarı pul olur. Her rengin olasılığı aynı kalır.

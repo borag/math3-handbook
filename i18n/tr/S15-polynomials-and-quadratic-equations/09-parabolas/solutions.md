@@ -19,18 +19,18 @@ reviewed_by: ""
 1. (a) Tepe noktası $(5, 1)$, simetri ekseni $x = 5$, yukarı doğru. (b) Tepe noktası $(-1, 0)$, simetri ekseni $x = -1$, aşağı doğru. (c) $y = -(x - 0)^2 + 4$: tepe noktası $(0, 4)$, simetri ekseni $x = 0$, aşağı doğru.
 2. $y = (x + 2)^2 - 3$.
 3. $y = a(x + 1)^2 + 4$ ve $x = 1$ için: $4a + 4 = 0$, bu yüzden $a = -1$. Denklem $y = -(x + 1)^2 + 4$'tür.
-4. $(x - 2)^2 = 9$ denkleminden $x - 2 = \pm 3$ bulunur, bu yüzden $x$-kesişimleri $(5, 0)$ ve $(-1, 0)$'dır.
+4. $(x - 2)^2 = 9$ denkleminden $x - 2 = \pm 3$ bulunur, bu yüzden $x$-kesenleri $(5, 0)$ ve $(-1, 0)$'dır.
 :::
 
 ::: answer chk:par-general
 1. (a) $x = -4$, $y = 16 - 32 + 10 = -6$: tepe noktası $(-4, -6)$, simetri ekseni $x = -4$. (b) $x = 1$, $y = -1 + 2 + 3 = 4$: tepe noktası $(1, 4)$, simetri ekseni $x = 1$. (c) $x = \frac{3}{2}$, $y = \frac{9}{2} - 9 = -\frac{9}{2}$: tepe noktası $\left(\frac32, -\frac92\right)$, simetri ekseni $x = \frac32$.
-2. $y$-kesişimi $(0, -8)$'dir. $x^2 - 2x - 8 = (x - 4)(x + 2)$ olduğu için $x$-kesişimleri $(4, 0)$ ve $(-2, 0)$'dır.
+2. $y$-keseni $(0, -8)$'dir. $x^2 - 2x - 8 = (x - 4)(x + 2)$ olduğu için $x$-kesenleri $(4, 0)$ ve $(-2, 0)$'dır.
 3. $a = 2 > 0$ ve $D = 16 - 40 = -24 < 0$. Bu, @fig:par-cases-up içindeki (c) resmidir. @prop:par-sign gereği bütün değerleri pozitiftir. Tepe noktası $(-1, 3)$'tür.
 4. $-\frac{b}{2} = 3$ denkleminden $b = -6$ bulunur. Tepe noktasının yüksekliği $9 - 18 + 7 = -2$'dir.
 :::
 
 ::: answer chk:par-sketching
-1. $y = x^2 + 4x = x(x + 4)$: yukarı doğru, tepe noktası $(-2, -4)$, kesişimleri $(0, 0)$ ve $(-4, 0)$. $y = -x^2 + 4$: aşağı doğru, tepe noktası $(0, 4)$ ve bu aynı zamanda $y$-kesişimidir, $x$-kesişimleri $(-2, 0)$ ve $(2, 0)$.
+1. $y = x^2 + 4x = x(x + 4)$: yukarı doğru, tepe noktası $(-2, -4)$, kesişimleri $(0, 0)$ ve $(-4, 0)$. $y = -x^2 + 4$: aşağı doğru, tepe noktası $(0, 4)$ ve bu aynı zamanda $y$-kesenidir, $x$-kesenleri $(-2, 0)$ ve $(2, 0)$.
 2. Simetri ekseni $x = 3$'tür, bu yüzden $(0, 2)$ noktasının ayna görüntüsü $(6, 2)$'dir.
 3. Simetri ekseni $x = \frac{2 + 6}{2} = 4$'tür. Yükseklik $-3 \cdot 2 \cdot (-2) = 12$'dir, bu yüzden tepe noktası $(4, 12)$'dir.
 4. $x = \frac{1 + 9}{2} = 5$.
@@ -54,19 +54,19 @@ reviewed_by: ""
 :::
 
 ::: solution exr:par-intercepts
-(a) $(0, 6)$; $(2, 0)$ ve $(3, 0)$. (b) $(0, 8)$; $-x^2 + 2x + 8 = -(x - 4)(x + 2)$, bu yüzden $(-2, 0)$ ve $(4, 0)$. (c) $(0, 3)$; $D = 4 - 12 = -8 < 0$, bu yüzden $x$-kesişimi yoktur. (d) $(0, 1)$; $4x^2 - 4x + 1 = (2x - 1)^2$, bu yüzden tek $x$-kesişimi $\left(\frac12, 0\right)$ noktasıdır.
+(a) $(0, 6)$; $(2, 0)$ ve $(3, 0)$. (b) $(0, 8)$; $-x^2 + 2x + 8 = -(x - 4)(x + 2)$, bu yüzden $(-2, 0)$ ve $(4, 0)$. (c) $(0, 3)$; $D = 4 - 12 = -8 < 0$, bu yüzden $x$-keseni yoktur. (d) $(0, 1)$; $4x^2 - 4x + 1 = (2x - 1)^2$, bu yüzden tek $x$-keseni $\left(\frac12, 0\right)$ noktasıdır.
 :::
 
 ::: solution exr:par-sketch
-(a) Yukarı doğru, tepe noktası $(2, -4)$, simetri ekseni $x = 2$, kesişimleri $(0, 0)$ ve $(4, 0)$. $y$-kesişiminin ayna görüntüsü $x$-kesişimi $(4, 0)$'dır, bu yüzden $(1, -3)$ ve $(3, -3)$ noktalarını ekleyin. (b) Aşağı doğru, tepe noktası $(1, 4)$, kesişimleri $(-1, 0)$, $(3, 0)$ ve $(0, 3)$, ayna noktası $(2, 3)$. (c) Yukarı doğru, tepe noktası $(-1, 1)$, $D = -8$, bu yüzden $x$-kesişimi yoktur; $y$-kesişimi $(0, 3)$ ve ayna noktası $(-2, 3)$. (d) Aşağı doğru, kökleri $-1$ ve $5$, simetri ekseni $x = 2$, tepe noktası $(2, 9)$, $y$-kesişimi $(0, 5)$, ayna noktası $(4, 5)$.
+(a) Yukarı doğru, tepe noktası $(2, -4)$, simetri ekseni $x = 2$, kesişimleri $(0, 0)$ ve $(4, 0)$. $y$-keseninin ayna görüntüsü $x$-keseni $(4, 0)$'dır, bu yüzden $(1, -3)$ ve $(3, -3)$ noktalarını ekleyin. (b) Aşağı doğru, tepe noktası $(1, 4)$, kesişimleri $(-1, 0)$, $(3, 0)$ ve $(0, 3)$, ayna noktası $(2, 3)$. (c) Yukarı doğru, tepe noktası $(-1, 1)$, $D = -8$, bu yüzden $x$-keseni yoktur; $y$-keseni $(0, 3)$ ve ayna noktası $(-2, 3)$. (d) Aşağı doğru, kökleri $-1$ ve $5$, simetri ekseni $x = 2$, tepe noktası $(2, 9)$, $y$-keseni $(0, 5)$, ayna noktası $(4, 5)$.
 :::
 
 ::: solution exr:par-picture
-(a) $a > 0$, $D = -3$: yukarı doğru, $x$ ekseninin üstünde. (b) $a < 0$, $D = 25$: aşağı doğru, iki $x$-kesişimi var. (c) $a > 0$, $D = 0$: yukarı doğru, tepe noktası $\left(\frac13, 0\right)$ $x$ ekseni üzerinde. (d) $a < 0$, $D = -3$: aşağı doğru, $x$ ekseninin altında. (e) $a > 0$, $D = 4 + 2 = 6$: yukarı doğru, iki $x$-kesişimi var.
+(a) $a > 0$, $D = -3$: yukarı doğru, $x$ ekseninin üstünde. (b) $a < 0$, $D = 25$: aşağı doğru, iki $x$-keseni var. (c) $a > 0$, $D = 0$: yukarı doğru, tepe noktası $\left(\frac13, 0\right)$ $x$ ekseni üzerinde. (d) $a < 0$, $D = -3$: aşağı doğru, $x$ ekseninin altında. (e) $a > 0$, $D = 4 + 2 = 6$: yukarı doğru, iki $x$-keseni var.
 :::
 
 ::: solution exr:par-from-vertex
-(a) $4a = 12$, bu yüzden $y = 3x^2$. (b) $4a - 1 = 7$, bu yüzden $y = 2(x - 3)^2 - 1$. (c) $4a + 4 = 0$, bu yüzden $y = -(x + 2)^2 + 4$. (d) $9a - 9 = 0$, bu yüzden $y = (x - 1)^2 - 9$. Öbür $x$-kesişimi, 4'ün $x = 1$ simetri eksenine göre ayna görüntüsüdür, yani $-2$.
+(a) $4a = 12$, bu yüzden $y = 3x^2$. (b) $4a - 1 = 7$, bu yüzden $y = 2(x - 3)^2 - 1$. (c) $4a + 4 = 0$, bu yüzden $y = -(x + 2)^2 + 4$. (d) $9a - 9 = 0$, bu yüzden $y = (x - 1)^2 - 9$. Öbür $x$-keseni, 4'ün $x = 1$ simetri eksenine göre ayna görüntüsüdür, yani $-2$.
 :::
 
 ::: solution exr:par-error

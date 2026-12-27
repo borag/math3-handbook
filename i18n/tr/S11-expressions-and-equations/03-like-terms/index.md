@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Bölüm 1'deki [[variable|değişkenler]] ve [[expression|ifadeler]] konusunu, [[value-of-expression|ifadenin değeri]]ni bulmayı ve [[table-of-values|değer tablosu]] yapmayı bilmeniz gerekir. Ayrıca negatif sayılar için işaret kurallarını bilmeniz gerekir: $-(-4) = 4$ ve $(-2) \cdot 3 = -6$.
+Bölüm 1'deki [[variable|değişkenler]] ve [[expression|ifadeler]] konusunu, [[value-of-expression|ifadenin değerini]] bulmayı ve [[table-of-values|değer tablosu]] yapmayı bilmeniz gerekir. Ayrıca negatif sayılar için işaret kurallarını bilmeniz gerekir: $-(-4) = 4$ ve $(-2) \cdot 3 = -6$.

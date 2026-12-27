@@ -20,7 +20,7 @@ Boyalı yarım 3 hücreyi kaplar, bu yüzden $\frac{1}{2} = \frac{3}{6}$. Üst s
 
 $$\frac{1}{2} + \frac{1}{3} = \frac{3}{6} + \frac{2}{6} = \frac{5}{6}$$
 
-Canan ile Kim'in kurdelesi $\frac{5}{6}$ m uzunluğundadır. Bu, olması gerektiği gibi $\frac{1}{2}$ m'den fazladır. Altıda birler, yarımların ve üçte birlerin bir [[common-denominator|ortak payda]]sıdır: hem yarımlar hem üçte birler altıda birlere bölünebilir.
+Canan ile Kim'in kurdelesi $\frac{5}{6}$ m uzunluğundadır. Bu, olması gerektiği gibi $\frac{1}{2}$ m'den fazladır. Altıda birler, yarımların ve üçte birlerin bir [[common-denominator|ortak paydasıdır]]: hem yarımlar hem üçte birler altıda birlere bölünebilir.
 
 ## Çarpım neden her zaman işe yarar
 

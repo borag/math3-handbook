@@ -17,12 +17,12 @@ Aynı biçimde, $p \neq 0$ ise çözümleri $x = \frac{r - qy}{p}$ denkleminin �
 :::
 
 ::: proof
-$px + qy = r$ denkleminin iki tarafından $px$ çıkarın. Bu, [[equivalent-equations|denk denklem]] olan $qy = r - px$ denklemini verir. $q \neq 0$ olduğu için iki tarafı $q$'ya bölebiliriz ve denk denklem olan $y = \frac{r - px}{q}$ denklemini elde ederiz. Her adım geri alınabilir: $q$ ile çarpın, sonra $px$ ekleyin. Demek ki iki denklemin çözümleri aynıdır. $x$ için ispat, $x$ ile $y$'nin rolleri değiştirilerek aynı biçimde yapılır.
+$px + qy = r$ denkleminin iki tarafından $px$ çıkarın. Bu, [[equivalent-equations|denk denklem]] olan $qy = r - px$ denklemini verir. $q \neq 0$ olduğu için iki tarafı $q$'ya bölebiliriz ve denk denklem olan $y = \frac{r - px}{q}$ denklemini elde ederiz. Her adımdan geri dönülebilir: $q$ ile çarpın, sonra $px$ ekleyin. Demek ki iki denklemin çözümleri aynıdır. $x$ için ispat, $x$ ile $y$'nin rolleri değiştirilerek aynı biçimde yapılır.
 :::
 
 Önerme $q \neq 0$ olmasını ister. $2x + 0 \times y = 6$ denkleminde $y$ yalnız bırakılamaz: denklem $y$ hakkında hiçbir şey söylemez. Bunun yerine $x = 3$ sonucunu verir.
 
-Yani denklem bilinmeyeni içerdiğinde 1. adım her zaman yapılabilir. @thm:sub-works ile birlikte yöntem, bir denklemi $y$ ya da $x$ içeren her iki bilinmeyenli birinci dereceden denklem sistemi için işler. Denklemin ve bilinmeyenin seçimi işi değiştirir ama cevabı değiştirmez.
+Yani denklem bilinmeyeni içerdiğinde 1. adım her zaman yapılabilir. @thm:sub-works ile birlikte yöntem, iki bilinmeyenli ve bir denklemi $y$ ya da $x$ içeren her birinci dereceden denklem sisteminde işe yarar. Denklemin ve bilinmeyenin seçimi işi değiştirir ama cevabı değiştirmez.
 
 ## İyi bir seçim
 
@@ -55,7 +55,7 @@ Kontrol: $3 \times 2 + (-1) = 5$ ve $2 \times 2 - 3 \times (-1) = 4 + 3 = 7$. Ç
 Hiçbir katsayı 1 ya da $-1$ değilse 1. adım bir kesir verir. Yöntem yine işler. Kesirden kurtulmak için yeni denklemin iki tarafını paydayla çarpın. @fig:sub-fractions bir sonraki örneğin sistemini gösteriyor.
 
 ::: figure fig:sub-fractions {fig=s14-sub-fractions width=0.55}
-$2x + 3y = 12$ ve $5x - 4y = 7$ doğruları $(3, 2)$ noktasında kesişir. Hiçbir katsayı 1 değildir ama yerine koyma yine de kesin noktayı verir.
+$2x + 3y = 12$ ve $5x - 4y = 7$ doğruları $(3, 2)$ noktasında kesişir. Hiçbir katsayı 1 değildir ama yerine koyma yine de kesişme noktasının tam yerini verir.
 :::
 
 ::: example ex:sub-fractions (1. adımda kesirler)

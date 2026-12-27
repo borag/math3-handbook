@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-Bölüm 5'ten [[equation|denklem]]leri, denklemlerin [[solution|çözüm]]lerini ve [[equivalent-equations|denk denklemler]]i bilmeniz gerekir. Bölüm 6'daki [[inverse-operation|ters işlem]]leri bilmeniz gerekir. Bölüm 3'ten [[like-terms|benzer terimler]]i ve $3x + 4$ gibi [[linear-expression|birinci dereceden ifadeler]]i bilmeniz gerekir.
+Bölüm 5'ten [[equation|denklemleri]], denklemlerin [[solution|çözümlerini]] ve [[equivalent-equations|denk denklemleri]] bilmeniz gerekir. Bölüm 6'daki [[inverse-operation|ters işlemleri]] bilmeniz gerekir. Bölüm 3'ten [[like-terms|benzer terimleri]] ve $3x + 4$ gibi [[linear-expression|birinci dereceden ifadeleri]] bilmeniz gerekir.

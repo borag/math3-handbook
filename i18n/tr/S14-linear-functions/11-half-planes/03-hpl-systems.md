@@ -10,12 +10,12 @@ Hangi noktalar $y \geq 1$, $y \leq x + 1$ ve $x + y \leq 7$ eşitsizliklerinin �
 
 ## Bölge ve köşeleri
 
-Birlikte sağlanması gereken birkaç eşitsizlik, Bölüm 6'da birkaç denklemin yaptığı gibi bir eşitsizlik sistemi oluşturur. Yarı düzlemlerin ortak kısmına sistemin bölgesi denir. İki sınır doğrusunun kesiştiği yerde bölgenin bir köşesi olabilir. Bir köşe iki sınır doğrusunun üzerinde bulunur, bu yüzden iki denklemli bir [[system-of-equations|denklem sistemi]]ni sağlar. Onu Bölüm 6, 7 ve 8'deki yöntemlerle buluruz.
+Birlikte sağlanması gereken birkaç eşitsizlik, Bölüm 6'da birkaç denklemin yaptığı gibi bir eşitsizlik sistemi oluşturur. Yarı düzlemlerin ortak kısmına sistemin bölgesi denir. İki sınır doğrusunun kesiştiği yerde bölgenin bir köşesi olabilir. Bir köşe iki sınır doğrusunun üzerinde bulunur, bu yüzden iki denklemli bir [[system-of-equations|denklem sistemini]] sağlar. Onu Bölüm 6, 7 ve 8'deki yöntemlerle buluruz.
 
 ::: example ex:hpl-triangle (Bir üçgen)
 $y \geq 1$, $y \leq x + 1$ ve $x + y \leq 7$ eşitsizliklerinin bölgesini ve köşelerini bulun.
 
-Adım 1. Üç sınır doğrusunu çizin. Üç eşitsizlikte de $\leq$ ya da $\geq$ olduğu için doğrular kesiksizdir. Bölge $y = 1$ doğrusunun üstünde, $y = x + 1$ doğrusunun altında ve $x + y = 7$ doğrusunun altındadır.
+Adım 1. Üç sınır doğrusunu çizin. Üç eşitsizlikte de $\leq$ ya da $\geq$ olduğu için doğrular kesiksizdir. Bölge $y = 1$ doğrusunun yukarısında, $y = x + 1$ doğrusunun altında ve $x + y = 7$ doğrusunun altındadır.
 
 Adım 2. Köşeleri bulun. $y = 1$ ve $y = x + 1$ doğruları $1 = x + 1$ olduğu yerde, yani $(0, 1)$ noktasında kesişir. $y = 1$ ve $x + y = 7$ doğruları $(6, 1)$ noktasında kesişir. $y = x + 1$ ve $x + y = 7$ için yerine koyma yöntemi $x + (x + 1) = 7$ verir. Buradan $x = 3$ olur ve köşe $(3, 4)$ noktasıdır.
 
@@ -32,7 +32,7 @@ $y \geq 1$, $y \leq x + 1$ ve $x + y \leq 7$ eşitsizliklerinin bölgesi: köşe
 
 ## Girinti yok
 
-Üçgenin hiç girintisi yoktur: iki noktasını alırsanız, bu iki noktanın tam ortasındaki nokta da üçgenin içindedir. Bu, her yarı düzlem için geçerlidir ve bu yüzden birinci dereceden eşitsizlik sistemlerinin her bölgesi için de geçerlidir.
+Üçgenin hiç girintisi yoktur: herhangi iki noktasını alırsanız, bu iki noktanın tam ortasındaki nokta da üçgenin içindedir. Bu, her yarı düzlem için geçerlidir ve bu yüzden birinci dereceden eşitsizlik sistemlerinin her bölgesi için de geçerlidir.
 
 ::: proposition prop:hpl-midpoint (Orta nokta bölgede kalır)
 $(x_1, y_1)$ ve $(x_2, y_2)$ noktaları $px + qy \leq r$ eşitsizliğinin çözümleriyse, bunların orta noktası $\left(\frac{x_1 + x_2}{2}, \frac{y_1 + y_2}{2}\right)$ de bir çözümdür. Aynısı $<$, $\geq$ ve $>$ için de geçerlidir. Yani iki nokta birinci dereceden eşitsizlik sisteminin bölgesindeyse, orta noktaları da bölgededir.
@@ -44,10 +44,10 @@ $$p \times \frac{x_1 + x_2}{2} + q \times \frac{y_1 + y_2}{2} = \frac{(px_1 + qy
 $px_1 + qy_1$ ve $px_2 + qy_2$ en çok $r$ olduğu için toplamları en çok $2r$ olur ve yarısı en çok $r$ olur. $<$, $\geq$ ve $>$ için ispatlar aynıdır. İki nokta bir sistemin her eşitsizliğini sağlıyorsa, bu akıl yürütmeyle orta nokta da her eşitsizliği sağlar.
 :::
 
-@sec:hpl-above içindeki örnek olmayan durumun iki çeyreği $(1, 1)$ ve $(-1, -1)$ noktalarını içerir ama bunların orta noktasını içermez. Bu yüzden @prop:hpl-midpoint gereğince bu çeyrekler, hiçbir birinci dereceden eşitsizlik sisteminin bölgesi değildir.
+@sec:hpl-above içindeki örnek olmayan durumdaki I. ve III. bölgeler $(1, 1)$ ve $(-1, -1)$ noktalarını içerir ama bunların orta noktasını içermez. Bu yüzden @prop:hpl-midpoint gereğince bu iki bölge birlikte, hiçbir birinci dereceden eşitsizlik sisteminin bölgesi değildir.
 
 ::: example ex:hpl-empty (Örnek olmayan bir durum: hiç bölge yok)
-$y > x + 2$ ve $y < x - 1$ sisteminin çözümü yoktur. Sınır doğruları paraleldir. Birinci yarı düzlem üstteki doğrunun üstündedir, ikincisi alttaki doğrunun altındadır. Bir çözüm için $x + 2 < y < x - 1$ gerekir. Buradan $x + 2 < x - 1$, yani $2 < -1$ olur ve bu yanlıştır. Bir eşitsizlik sisteminin de, tıpkı bir denklem sistemi gibi, çözümü olmayabilir.
+$y > x + 2$ ve $y < x - 1$ sisteminin çözümü yoktur. Sınır doğruları paraleldir. Birinci yarı düzlem üstteki doğrunun yukarısındadır, ikincisi alttaki doğrunun altındadır. Bir çözüm için $x + 2 < y < x - 1$ gerekir. Buradan $x + 2 < x - 1$, yani $2 < -1$ olur ve bu yanlıştır. Bir eşitsizlik sisteminin de, tıpkı bir denklem sistemi gibi, çözümü olmayabilir.
 :::
 
 ::: pitfall pit:hpl-corner (Kesikli doğru üzerindeki köşe)

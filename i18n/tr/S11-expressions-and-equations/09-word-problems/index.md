@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Başlamadan önce
 
-[[linear-equation|Birinci dereceden denklemler]]i, ayrıca [[unknown|bilinmeyen]]in iki tarafta da bulunduğu (Bölüm 7) ve kesirler ve ondalık gösterimler içeren (Bölüm 8) denklemleri çözebilmeniz gerekir. Ayrıca [[bar-model|şerit modelleri]]ni (Bölüm 2), [[consecutive-integers|ardışık sayılar]]ı (Bölüm 2) ve bir [[equation|denklem]]in [[solution|çözüm]]ünün ne anlama geldiğini (Bölüm 5) bilmeniz gerekir. Önceki ciltlerden de yüzdeyi ve bir üçgenin açılarının toplamını bilmeniz gerekir.
+[[linear-equation|Birinci dereceden denklemleri]], ayrıca [[unknown|bilinmeyenin]] iki tarafta da bulunduğu (Bölüm 7) ve kesirler ve ondalık gösterimler içeren (Bölüm 8) denklemleri çözebilmeniz gerekir. Ayrıca [[bar-model|şerit modellerini]] (Bölüm 2), [[consecutive-integers|ardışık sayıları]] (Bölüm 2) ve bir [[equation|denklemin]] [[solution|çözümünün]] ne anlama geldiğini (Bölüm 5) bilmeniz gerekir. Önceki ciltlerden de yüzdeyi ve bir üçgenin açılarının toplamını bilmeniz gerekir.

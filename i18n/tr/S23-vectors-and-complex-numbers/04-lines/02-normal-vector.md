@@ -10,7 +10,7 @@ Bir marangoz, bir rafın yatay olup olmadığını çekül ile kontrol eder. Raf
 
 ## Normal vektörle doğrunun denklemi
 
-Sıfırdan farklı bir $\mathbf{n}$ vektörü, doğrunun bir doğrultu vektörü $\mathbf{d}$'ye dikse, yani $\mathbf{n} \cdot \mathbf{d} = 0$ ise doğruya diktir. Böyle bir vektör, doğrunun bir [[normal-vector>|normal vektörü]]dür; kısaca [normal]{.idx} de denir. Bölüm 3'e göre iki vektörün [[dot-product>|iç çarpımı]] ancak ve ancak vektörler dik ise $0$ olur. Her doğrunun normal vektörleri vardır: $\mathbf{d} = (d_1, d_2)$ ise $\mathbf{n} = (-d_2, d_1)$ vektörü $\mathbf{0}$ değildir ve
+Sıfırdan farklı bir $\mathbf{n}$ vektörü, doğrunun bir doğrultu vektörü $\mathbf{d}$'ye dikse, yani $\mathbf{n} \cdot \mathbf{d} = 0$ ise doğruya diktir. Böyle bir vektör, doğrunun bir [[normal-vector>|normal vektörüdür]]; kısaca [normal]{.idx} de denir. Bölüm 3'e göre iki vektörün [[dot-product>|iç çarpımı]] ancak ve ancak vektörler dik ise $0$ olur. Her doğrunun normal vektörleri vardır: $\mathbf{d} = (d_1, d_2)$ ise $\mathbf{n} = (-d_2, d_1)$ vektörü $\mathbf{0}$ değildir ve
 $$ \mathbf{n} \cdot \mathbf{d} = -d_2 d_1 + d_1 d_2 = 0. $$
 $(-d_2, d_1)$ vektörü, $\mathbf{d}$'nin saat yönünün tersine çeyrek dönüşle döndürülmüş hâlidir.
 
