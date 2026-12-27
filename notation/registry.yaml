@@ -338,6 +338,8 @@ symbols:
         meaning: 'the sum p_0 + ... + p_n of the weights of a Nörlund mean, as P_n'
       - scope: F8/01-structures-theories
         meaning: 'the predicate for the classes of E in the language of \mathfrak{M}^{\mathrm{eq}}, as P_E'
+      - scope: N24/04-abel-radon
+        meaning: 'the projection onto the step functions with N equal steps on (0, 1), as P_N'
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -2573,6 +2575,8 @@ symbols:
         meaning: 'the least weight of a set of the first i things of a knapsack with the value p, as L(i, p)'
       - scope: C9/05-rsa-encryption
         meaning: 'the function exp(sqrt(ln N ln ln N)) in the cost of factoring N, as L(N)'
+      - scope: N24/04-abel-radon
+        meaning: 'the kernel L(x, s) that is left after the second integration of an equation of Abel type'
   - latex: 'U(.)'
     meaning: the upper sum U(f, P) of a bounded function f for a partition P; with f only, the upper integral U(f), the infimum of the upper sums
     concept: upper-sum
@@ -2647,6 +2651,8 @@ symbols:
         meaning: 'the fingerprint of an independent set I, as S(I)'
       - scope: N23/05-asymptotic-expansions
         meaning: 'the integral of e^{-t}/(1 + xt) over t > 0, as S(x), and its limits S_+ and S_- on the two sides of the cut'
+      - scope: N24/04-abel-radon
+        meaning: 'the length of a wire from the ground up to the height y, as S(y)'
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -3660,6 +3666,8 @@ symbols:
       - scope: F8
         meaning: 'the set of the sentences of one form that follow from a theory T: the universal sentences, as T_\forall, or the \forall\exists-sentences, as T_{\forall\exists}'
         concept: universal-theory
+      - scope: N24/04-abel-radon
+        meaning: 'the Chebyshev polynomial with T_n(\cos \psi) = \cos n\psi, as T_n'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -5158,6 +5166,8 @@ symbols:
       - scope: G16/04-lagrangian-submanifolds
         meaning: 'the Lagrangian product torus of the z with \pi|z_j|^2 = a_j for all j, as T(a_1, ..., a_n)'
         concept: product-torus-lagrangian
+      - scope: N24/04-abel-radon
+        meaning: 'the time of descent of a bead from rest at the height h, as T(h)'
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
@@ -7157,6 +7167,8 @@ symbols:
         meaning: 'the mean supremum of a process over a set H, or a functional with the growth condition, as F(H)'
       - scope: P5/11-rate-distortion
         meaning: 'the mean of -log Z_r(x) over the source letters x, for a law r on the answers, as F(r)'
+      - scope: N24/04-abel-radon
+        meaning: 'the line transform of a radial function, its integral over a line at the distance p from 0, as F(p)'
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -9347,6 +9359,9 @@ symbols:
     meaning: the stalk of a presheaf F at a point x, the colimit of the sets F(U) over the open sets U that contain x
     concept: stalk
     volume: F6
+    local:
+      - scope: N24/04-abel-radon
+        meaning: 'the mean F_x(q) of the integrals of f over all lines at the distance q from the point x'
   - latex: '[s]_x'
     meaning: the germ at a point x of a section s of a presheaf
     concept: germ
@@ -14625,6 +14640,8 @@ symbols:
     local:
       - scope: N13/11-restriction
         meaning: the restriction of the Fourier transform of f to a surface
+      - scope: N24/04-abel-radon
+        meaning: 'the integral of f over the line x \cdot \theta = p with \theta = (\cos \varphi, \sin \varphi), as Rf(\varphi, p)'
   - latex: '\theta^\perp'
     meaning: 'the direction (-sin phi, cos phi) of the lines at the angle phi of the Radon transform'
     concept: radon-transform
@@ -18619,3 +18636,11 @@ symbols:
     meaning: 'the score statistic of a hypothesis with r conditions'
     concept: score-test
     volume: P7
+  # N24 Integral Equations, Chapter 4
+  - latex: 'J^\beta'
+    meaning: 'the integral of order \beta > 0 on (0, 1), with the kernel (t - s)^{\beta - 1}/\Gamma(\beta) for s < t'
+    volume: N24
+  - latex: 'g_l(.)'
+    meaning: 'the Fourier coefficient of Rf(\varphi, p) in the angle \varphi, as g_l(p), where f_l(r) is the one of f'
+    concept: cormack-formula
+    volume: N24
