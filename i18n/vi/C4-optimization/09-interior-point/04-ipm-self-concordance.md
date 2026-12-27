@@ -1,7 +1,7 @@
 ---
 title: "Tính tự tương hợp"
 source: content/C4-optimization/09-interior-point/04-ipm-self-concordance.md
-source_hash: "900b281e"
+source_hash: "b8800a77"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mỗi lần định tâm của phương pháp hàm chắn là một lần chạy
 Cho $f$ lồi và thuộc lớp $C^3$ trên một tập lồi mở $D \subseteq \mathbb{R}^n$. Khi đó $f$ là **tự tương hợp** nếu với mọi $x \in D$ và $v \in \mathbb{R}^n$, hàm $\phi(s) = f(x + sv)$ thỏa mãn
 $$ \lvert \phi'''(s) \rvert \le 2 \, \phi''(s)^{3/2} $$ {#eq:ipm-self-concordant}
 với mọi $s$ sao cho $x + sv \in D$.
+:::
+
+::: lean def:ipm-self-concordant
 :::
 
 Các hàm tuyến tính và các hàm bậc hai lồi là tự tương hợp, vì $\phi''' = 0$. Với $\phi(s) = -\log s$ ta được $\phi'' = 1/s^2$ và $\phi''' = -2/s^3$, nên @eq:ipm-self-concordant đúng với dấu bằng. Hằng số $2$ chỉ là một cách chọn thang đo, chọn sao cho $-\log$ thỏa mãn nó đúng với dấu bằng. Hàm $e^s$ không tự tương hợp, vì $\phi'''/\phi''^{3/2} = e^{-s/2}$ không bị chặn (@exr:ipm-log-self-concordant).
@@ -33,6 +36,7 @@ Vậy $t \langle c, x \rangle - \sum_i \log (b_i - a_i^{\mathsf T} x)$ tự tư�
 ::: theorem thm:ipm-self-concordant-newton (Newton tắt dần trên một hàm tự tương hợp) {lean="none: Mathlib không có kết quả hội tụ cho phương pháp Newton trên các hàm tự tương hợp"}
 Cho $f$ lồi ngặt và tự tương hợp, với các tập mức dưới đóng và giá trị nhỏ nhất $p^*$. Chạy @alg:qnwt-damped-newton với $\alpha \in (0, \frac12)$ và $\beta \in (0, 1)$, và đặt
 $$ \eta = \frac{1 - 2\alpha}{4} , \qquad \gamma = \frac{\alpha \beta \eta^2}{1 + \eta} . $$
+
 1. Nếu $\lambda(x_k) > \eta$ thì $f(x_{k+1}) \le f(x_k) - \gamma$.
 2. Nếu $\lambda(x_k) \le \eta$ thì phép tìm kiếm theo đường lấy $t = 1$, và $2 \lambda(x_{k+1}) \le \big( 2 \lambda(x_k) \big)^2$.
 

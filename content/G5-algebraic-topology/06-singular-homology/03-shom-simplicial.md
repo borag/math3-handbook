@@ -13,6 +13,9 @@ Its vertices are the unit vectors $e_0, \ldots, e_n$. For $0 \le i \le n$ the fa
 $$ \delta_i (t_0, \ldots, t_{n-1}) = (t_0, \ldots, t_{i-1}, 0, t_i, \ldots, t_{n-1}) . $$
 :::
 
+::: lean def:shom-standard-simplex
+:::
+
 So $\Delta^0$ is a point, $\Delta^1$ is a segment, $\Delta^2$ is a triangle and $\Delta^3$ is a tetrahedron (@fig:shom-simplices). The simplex $\Delta^n$ is convex and compact. The face map $\delta_i$ is the affine map that sends the vertices $e_0, \ldots, e_{n-1}$ of $\Delta^{n-1}$ to the vertices of $\Delta^n$ other than $e_i$, keeping their order. Its image is the face opposite to $e_i$.
 
 ::: figure fig:shom-simplices {fig=g5-shom-simplices width=0.95}
@@ -30,6 +33,9 @@ More generally, let $v_0, \ldots, v_n$ be points of $\mathbb{R}^m$. We write $[v
 A **simplicial complex** $\mathcal{K}$ on a set $V$ is a set of finite nonempty subsets of $V$, the simplices. Each one point set $\{ v \}$ must be a simplex, and each nonempty subset of a simplex must be a simplex. A simplex with $n + 1$ elements has dimension $n$. The complex is ordered if $V$ has a total order.
 :::
 
+::: lean def:shom-simplicial-complex
+:::
+
 For a finite set $V = \{ 0, 1, \ldots, m \}$ the space of $\mathcal{K}$ is the union $|\mathcal{K}| \subseteq \mathbb{R}^{m+1}$ of the convex hulls of the sets $\{ e_v : v \in s \}$ for $s \in \mathcal{K}$. For example, the nonempty subsets of $\{ 0, 1, 2, 3 \}$ with at most three elements form a simplicial complex, and its space is the boundary of the tetrahedron $\Delta^3$, a sphere. The $14$ triangles $\{ i, i+1, i+3 \}$ and $\{ i, i+2, i+3 \}$ modulo $7$ of @fig:cw-triangulation, with all their nonempty subsets, form a simplicial complex whose space is the torus. A simplicial complex whose space is homeomorphic to $X$ is a triangulation of $X$.
 
 A simplicial complex is rigid. Two distinct edges have distinct pairs of ends, so a complex with $V$ vertices has at most $V(V-1)/2$ edges. In a triangulation of the torus each edge lies in two triangles, so $2E = 3F$. With $V - E + F = 0$ (@prop:shom-euler) this gives $E = 3V$, and then $3V \le V(V-1)/2$ gives $V \ge 7$. The next notion allows a simplex to be glued to itself, and it gives the torus with one vertex.
@@ -40,6 +46,9 @@ A simplicial complex is rigid. Two distinct edges have distinct pairs of ends, s
 A **Delta complex** $X$ is a family of sets $X_0, X_1, X_2, \ldots$ with maps $d_i \colon X_n \to X_{n-1}$ for $n \ge 1$ and $0 \le i \le n$, the face maps, such that
 $$ d_i \circ d_j = d_{j-1} \circ d_i \qquad \text{for } i < j . $$ {#eq:shom-delta-identity}
 The elements of $X_n$ are the $n$-simplices. The space $|X|$ of $X$ is the quotient of the disjoint union of the spaces $X_n \times \Delta^n$, with $X_n$ discrete, by the relation $(d_i x, t) \sim (x, \delta_i t)$ for all $x \in X_n$ and $t \in \Delta^{n-1}$. The map $\sigma_x \colon \Delta^n \to |X|$, $t \mapsto [x, t]$, is the characteristic map of $x$.
+:::
+
+::: lean def:shom-delta-complex
 :::
 
 A Delta complex structure on a space $Y$ is a Delta complex $X$ with a homeomorphism $|X| \cong Y$. The complex is finite if all $X_n$ are finite and $X_n$ is empty for large $n$. The relation glues the $i$-th face of each $n$-simplex $x$ to the simplex $d_i x$. The identity @eq:shom-delta-identity matches @eq:shom-face-identity, so the gluings agree on the faces of the faces: $\sigma_x \circ \delta_j \circ \delta_i = \sigma_x \circ \delta_i \circ \delta_{j-1}$ is the characteristic map of $d_i d_j x = d_{j-1} d_i x$.
@@ -70,10 +79,16 @@ $$ \partial \partial x = \sum_{j=0}^{n} \sum_{i=0}^{n-1} (-1)^{i+j} \, d_i d_j x
 Split the sum into the terms with $i < j$ and the terms with $i \ge j$. For $i < j$, @eq:shom-delta-identity gives $d_i d_j x = d_{j-1} d_i x$, which is the term with the index pair $(i', j') = (j - 1, i)$. This pair has $i' \ge j'$, and its sign $(-1)^{i + j - 1}$ is opposite to $(-1)^{i+j}$. The map $(i, j) \mapsto (j - 1, i)$ is a bijection from the pairs with $i < j$ onto the pairs with $i' \ge j'$, with the inverse $(i', j') \mapsto (j', i' + 1)$. So the terms cancel in pairs, and $\partial \partial x = 0$.
 :::
 
+::: lean prop:shom-dd
+:::
+
 So the groups $C^\Delta_n(X)$ with the boundary @eq:shom-boundary form a chain complex in the sense of @def:shom-chain-complex.
 
 ::: definition def:shom-simplicial-homology (Simplicial homology)
 The **simplicial homology** of a Delta complex $X$ is the homology of its chain complex: $H^\Delta_n(X) = H_n(C^\Delta(X))$.
+:::
+
+::: lean def:shom-simplicial-homology
 :::
 
 If $X$ is finite, $C^\Delta_n(X) \cong \mathbb{Z}^{c_n}$ with $c_n$ the number of $n$-simplices, and @thm:shom-snf-homology computes $H^\Delta_n(X)$. A priori the groups depend on the Delta complex, not only on its space. Section 6.7 states that they depend only on the space.
@@ -92,7 +107,7 @@ is a cycle, and it generates the cycles. There are no $3$-simplices, so $H^\Delt
 
 Each surface below is a square cut by one diagonal into two triangles, with sides glued. The corners of the square are $(0, 0)$, $(1, 0)$, $(1, 1)$ and $(0, 1)$. The diagonal $c$ runs from $(0, 0)$ to $(1, 1)$. The lower triangle $\sigma$ and the upper triangle $\tau$ have their vertices in an order that agrees with all arrows. So each surface is the space of a Delta complex with two $2$-simplices and three $1$-simplices $a$, $b$, $c$. In each case the family of the two triangle words is a family of words in the sense of @def:cw-polygon-word, so @prop:cw-word-surface makes the space a closed surface.
 
-::: proposition prop:shom-torus (The homology of the torus)
+::: proposition prop:shom-torus (The homology of the torus) {lean="none: the proof needs the homology by the Smith normal form, which this library has not stated yet"}
 The torus has $H^\Delta_0 \cong \mathbb{Z}$, $H^\Delta_1 \cong \mathbb{Z}^2$, $H^\Delta_2 \cong \mathbb{Z}$, and $H^\Delta_n = 0$ for $n \ge 3$, for the Delta complex of @fig:shom-torus-delta.
 :::
 
@@ -106,7 +121,7 @@ $$ \partial \sigma = a + b - c , \qquad \partial \tau = a + b - c . $$
 Since $\partial_1 = 0$, we get $H^\Delta_0 = \mathbb{Z} v$. The cycles of degree $1$ are all of $\mathbb{Z}^3$, and the boundaries are the multiples of $a + b - c$. The vectors $a$, $b$, $a + b - c$ form a basis of $\mathbb{Z}^3$, so $H^\Delta_1 \cong \mathbb{Z}^2$, with the classes of $a$ and $b$ as a basis. A $2$-chain $m \sigma + n \tau$ has the boundary $(m + n)(a + b - c)$, which is $0$ exactly when $n = -m$. So $H^\Delta_2 = \mathbb{Z} (\sigma - \tau) \cong \mathbb{Z}$.
 :::
 
-::: proposition prop:shom-rp2 (The homology of the projective plane)
+::: proposition prop:shom-rp2 (The homology of the projective plane) {lean="none: the proof needs the homology by the Smith normal form, which this library has not stated yet"}
 The projective plane has $H^\Delta_0 \cong \mathbb{Z}$, $H^\Delta_1 \cong \mathbb{Z}/2$ and $H^\Delta_n = 0$ for $n \ge 2$, for the Delta complex of @fig:shom-rp2-delta.
 :::
 
@@ -120,7 +135,7 @@ $$ \partial \sigma = b - a + c , \qquad \partial \tau = a - b + c . $$
 The image of $\partial_1$ is $\mathbb{Z} (w - v)$, so $H^\Delta_0 \cong \mathbb{Z}^2 / \mathbb{Z} (w - v) \cong \mathbb{Z}$. The $1$-cycles $x a + y b + z c$ are those with $x + y = 0$. They form a free group with the basis $a - b$ and $c$. In this basis $\partial \sigma = -(a - b) + c$ and $\partial \tau = (a - b) + c$. The matrix with the columns $(-1, 1)$ and $(1, 1)$ has the determinant $-2$, and its Smith form is $\operatorname{diag}(1, 2)$. So $H^\Delta_1 \cong \mathbb{Z}/2$, generated by the class of $c$. Finally $\partial (m \sigma + n \tau) = (n - m)(a - b) + (m + n) c$ is $0$ only for $m = n = 0$, so $H^\Delta_2 = 0$.
 :::
 
-::: proposition prop:shom-klein (The homology of the Klein bottle)
+::: proposition prop:shom-klein (The homology of the Klein bottle) {lean="none: the proof needs the homology by the Smith normal form, which this library has not stated yet"}
 The Klein bottle has $H^\Delta_0 \cong \mathbb{Z}$, $H^\Delta_1 \cong \mathbb{Z} \oplus \mathbb{Z}/2$ and $H^\Delta_n = 0$ for $n \ge 2$, for the Delta complex of @fig:shom-klein-delta.
 :::
 

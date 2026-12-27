@@ -1,7 +1,7 @@
 ---
 title: "Bình phương tối thiểu phi tuyến"
 source: content/C4-optimization/08-newton-quasi-newton/06-qnwt-gauss-newton.md
-source_hash: "f77b79e9"
+source_hash: "1a311667"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Số hạng thứ nhất chỉ cần đạo hàm bậc nhất. Số hạng thứ
 ::: definition def:qnwt-gauss-newton (Phương pháp Gauss-Newton)
 Viết $r_k = r(x_k)$ và $J_k = J(x_k)$, và cho $J_k$ có hạng cột đầy đủ. **Phương pháp Gauss-Newton** đặt $x_{k+1} = x_k + d_k$, trong đó
 $$ J_k^{\mathsf T} J_k \, d_k = -J_k^{\mathsf T} r_k . $$ {#eq:qnwt-gn}
+:::
+
+::: lean def:qnwt-gauss-newton
 :::
 
 Đây là hệ Newton @eq:qnwt-newton-system không có số hạng thứ hai của @eq:qnwt-ls-hessian. Theo @thm:normal-equations, @eq:qnwt-gn là hệ phương trình chuẩn của bài toán bình phương tối thiểu tuyến tính $\min_d \lVert J_k d + r_k \rVert^2$. Vậy $d_k$ cực tiểu hóa tuyến tính hóa $r_k + J_k d$ của $r(x_k + d)$; trong thực hành QR giải bài toán này (@thm:least-squares-qr).
@@ -61,6 +64,7 @@ Xa $x^*$, hoặc khi $J_k$ gần suy biến hạng, bước Gauss-Newton có th�
 ::: proposition prop:qnwt-levenberg-marquardt (Bước Levenberg-Marquardt) {lean="none: các tính chất của bước tắt dần cần đại số ma trận dài mà Mathlib không có"}
 Cho $J \in \mathbb{R}^{N \times n}$ và $r \in \mathbb{R}^N$ với $J^{\mathsf T} r \ne 0$. Với $\lambda > 0$ đặt
 $$ d(\lambda) = -(J^{\mathsf T} J + \lambda I)^{-1} J^{\mathsf T} r . $$ {#eq:qnwt-lm}
+
 1. $d(\lambda)$ là điểm cực tiểu duy nhất của $\lVert J d + r \rVert^2 + \lambda \lVert d \rVert^2$.
 2. $d(\lambda)$ cực tiểu hóa $\lVert J d + r \rVert^2$ trên hình cầu $\lVert d \rVert \le \lVert d(\lambda) \rVert$.
 3. $\lVert d(\lambda) \rVert$ giảm ngặt theo $\lambda$, và $\lambda d(\lambda) \to -J^{\mathsf T} r$ khi $\lambda \to \infty$. Nếu $J$ có hạng cột đầy đủ, $d(\lambda)$ tiến tới bước Gauss-Newton khi $\lambda \to 0$.

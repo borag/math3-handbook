@@ -38,6 +38,9 @@ $$ f(\lambda) = 1 + \rho \sum_{i = 1}^{n} \frac{z_i^{2}}{d_i - \lambda} , $$ {#e
 and $f(\lambda) = 0$ is the **secular equation**.
 :::
 
+::: lean def:qra-secular
+:::
+
 The name of the [[secular-equation|secular equation]] comes from celestial mechanics, where such equations gave the slow (secular) changes of planetary orbits. @fig:qra-secular draws the secular function for $n = 4$.
 
 ::: theorem thm:qra-secular (Eigenvalues of a rank-one change)
@@ -54,6 +57,9 @@ $$ (D + \rho z z^{\mathsf T}) (D - \lambda I)^{-1} z = \lambda (D - \lambda I)^{
 Now $f'(\lambda) = \rho \sum z_i^{2} / (d_i - \lambda)^{2} > 0$, so $f$ increases between its poles. Near $d_i$ it tends to $+\infty$ from the left and to $-\infty$ from the right. So $f$ has one root in each interval $(d_i, d_{i + 1})$ and one right of $d_n$, where it rises toward 1. It has none left of $d_1$, where it lies above 1. At $\lambda = d_n + \rho \lVert z \rVert^{2}$ every $\lvert d_i - \lambda \rvert \ge \rho \lVert z \rVert^{2}$, with strict inequality for $i < n$, so $f(\lambda) > 0$. These are $n$ roots, so they are all the eigenvalues.
 :::
 
+::: lean thm:qra-secular
+:::
+
 ::: figure fig:qra-secular {fig=c3-qra-secular width=0.9}
 The secular function for $d = (1, 2, 3.5, 4.5)$, $z_i = 0.5$ and $\rho = 1$. The poles are dashed. Each branch rises once through zero (accent dots), at 1.17, 2.23, 3.73 and 4.87; the last root lies below $d_4 + \rho \lVert z \rVert^{2} = 5.5$.
 :::
@@ -66,7 +72,7 @@ The formula $(D - \lambda_i I)^{-1} z$ loses orthogonality when roots are close 
 $$ z_j^{2} = \frac{\prod_{i} (\lambda_i - d_j)}{\rho \prod_{i \ne j} (d_i - d_j)} . $$ {#eq:qra-gu-eisenstat}
 They put the computed roots into @eq:qra-gu-eisenstat to get a vector $\hat z$, of which the computed roots are the exact eigenvalues. The vectors $(D - \hat\lambda_i I)^{-1} \hat z$ are then orthogonal to working accuracy.
 
-::: proposition prop:qra-cuppen-cost (Cost of divide and conquer)
+::: proposition prop:qra-cuppen-cost (Cost of divide and conquer) {lean="none: a count of flops, and the book has no model of the cost of an algorithm in Lean"}
 Let $n = 2^{p}$. If each merge solves its secular equations in $O(n^{2})$ flops and multiplies $Q$ by the eigenvector matrix of $D + \rho z z^{\mathsf T}$ as dense matrices, then the divide and conquer method costs
 $$ \sum_{j = 0}^{p - 1} 2^{j} \Bigl( \frac{n}{2^{j}} \Bigr)^{3} + O(n^{2}) = \frac{4}{3} n^{3} \bigl( 1 - 4^{-p} \bigr) + O(n^{2}) \text{ flops.} $$ {#eq:qra-cuppen-cost}
 :::

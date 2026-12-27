@@ -1,7 +1,7 @@
 ---
 title: "Giải thức tự do, Ext và Tor"
 source: content/G5-algebraic-topology/09-cohomology/03-coh-ext.md
-source_hash: "a07e1064"
+source_hash: "58390bda"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,11 +16,14 @@ $$ 0 \to F_1 \xrightarrow{r} F_0 \xrightarrow{q} A \to 0 $$ {#eq:coh-resolution}
 trong đó $F_0$ và $F_1$ là các nhóm abel tự do.
 :::
 
+::: lean def:coh-resolution
+:::
+
 Với nhóm cyclic $\mathbb{Z}/n$, $n \ge 1$, dãy $0 \to \mathbb{Z} \xrightarrow{n} \mathbb{Z} \to \mathbb{Z}/n \to 0$ là một giải thức tự do, được vẽ với $n = 3$ trong @fig:coh-resolution.
 
 Mỗi nhóm abel đều có một giải thức tự do. Cho $F_0$ là nhóm tự do trên các phần tử của $A$, và cho $q$ gửi mỗi phần tử cơ sở tới phần tử mà nó gọi tên (@prop:modh-quotient-of-free). Hạt nhân $F_1$ của nó là tự do theo mệnh đề tiếp theo, mệnh đề này mở rộng @thm:fab-subgroup-free cho các nhóm abel tự do có hạng bất kỳ.
 
-::: proposition prop:coh-subgroup-free (Nhóm con của nhóm abel tự do là tự do)
+::: proposition prop:coh-subgroup-free (Nhóm con của nhóm abel tự do là tự do) {lean="none: Mathlib chỉ có kết quả này cho các nhóm Abel tự do có hạng hữu hạn"}
 Mọi nhóm con của một nhóm abel tự do đều là tự do.
 :::
 
@@ -46,15 +49,21 @@ $$ \operatorname{Ext}(A, G) = \operatorname{coker} \big( r^* \colon \operatornam
 là **nhóm Ext** của $A$ và $G$.
 :::
 
+::: lean def:coh-ext
+:::
+
 ::: definition def:coh-tor (Nhóm Tor)
 Với một giải thức tự do $0 \to F_1 \xrightarrow{r} F_0 \to A \to 0$ và một nhóm abel $G$, nhóm
 $$ \operatorname{Tor}(A, G) = \ker \big( r \otimes 1 \colon F_1 \otimes G \to F_0 \otimes G \big) $$ {#eq:coh-tor}
 là **nhóm Tor** của $A$ và $G$.
 :::
 
+::: lean def:coh-tor
+:::
+
 Dãy $0 \to \operatorname{Hom}(A, G) \to \operatorname{Hom}(F_0, G) \to \operatorname{Hom}(F_1, G)$ là khớp: một ánh xạ trên $F_0$ triệt tiêu $r(F_1)$ là một ánh xạ trên $A$. Ánh xạ $r^*$ không nhất thiết là toàn ánh, và $\operatorname{Ext}$ đo mức độ nó không là toàn ánh. Tương tự, $F_1 \otimes G \to F_0 \otimes G \to A \otimes G \to 0$ là khớp theo @lem:coh-right-exact, và $\operatorname{Tor}$ đo mức độ $r \otimes 1$ không là đơn ánh.
 
-::: theorem thm:coh-ext-well-defined (Ext và Tor không phụ thuộc vào giải thức)
+::: theorem thm:coh-ext-well-defined (Ext và Tor không phụ thuộc vào giải thức) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $0 \to F_1 \xrightarrow{r} F_0 \xrightarrow{q} A \to 0$ và $0 \to F'_1 \xrightarrow{r'} F'_0 \xrightarrow{q'} A' \to 0$ là các giải thức tự do, và cho $\alpha \colon A \to A'$ là một đồng cấu.
 
 1. Có các ánh xạ $f_0 \colon F_0 \to F'_0$ và $f_1 \colon F_1 \to F'_1$ với $q' f_0 = \alpha q$ và $r' f_1 = f_0 r$.
@@ -68,7 +77,7 @@ Cho $0 \to F_1 \xrightarrow{r} F_0 \xrightarrow{q} A \to 0$ và $0 \to F'_1 \xri
 3. Lấy các ánh xạ $(f_0, f_1)$ từ giải thức thứ nhất tới giải thức thứ hai trên $1_A$, và các ánh xạ $(g_0, g_1)$ theo chiều ngược lại. Hợp thành $(g_0 f_0, g_1 f_1)$ nằm trên $1_A$, và ánh xạ đồng nhất của giải thức thứ nhất cũng vậy. Theo phần 2 chúng cảm sinh cùng một ánh xạ, chính là ánh xạ đồng nhất. Điều tương tự đúng theo thứ tự ngược lại. Vậy các ánh xạ cảm sinh là các đẳng cấu nghịch đảo của nhau. Theo phần 2 chúng không phụ thuộc vào các cách chọn.
 :::
 
-::: proposition prop:coh-ext-cyclic (Ext của các nhóm cyclic)
+::: proposition prop:coh-ext-cyclic (Ext của các nhóm cyclic) {lean="none: chứng minh cần tính độc lập của Ext và Tor đối với giải thức, mà thư viện này chưa phát biểu"}
 Cho $A$, $A'$ và $G$ là các nhóm abel và $n \ge 1$.
 
 1. Nếu $A$ là tự do, thì $\operatorname{Ext}(A, G) = 0$.
@@ -82,7 +91,7 @@ Cho $A$, $A'$ và $G$ là các nhóm abel và $n \ge 1$.
 3. Tổng trực tiếp của hai giải thức tự do là một giải thức tự do của $A \oplus A'$. Ánh xạ $r^*$ cho tổng là tổng trực tiếp của hai ánh xạ $r^*$, và đối hạt nhân của nó cũng vậy.
 :::
 
-::: proposition prop:coh-tor-cyclic (Tor của các nhóm cyclic)
+::: proposition prop:coh-tor-cyclic (Tor của các nhóm cyclic) {lean="none: chứng minh cần tính độc lập của Ext và Tor đối với giải thức, mà thư viện này chưa phát biểu"}
 Cho $A$, $A'$ và $G$ là các nhóm abel và $n \ge 1$.
 
 1. Nếu $A$ là tự do, thì $\operatorname{Tor}(A, G) = 0$.

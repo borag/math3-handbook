@@ -16,6 +16,9 @@ $$ G \wr H = G^n \rtimes_\varphi H , $$
 with $\varphi$ given by @eq:sdp-shuffle.
 :::
 
+::: lean def:sdp-wreath
+:::
+
 By @thm:sdp-semidirect-group, $G \wr H$ is a group of order $|G|^n \, |H|$, and $G^n$ is a normal subgroup with the complement $H$. Its product is
 $$ (g, \sigma)(g', \tau) = (g \, \varphi_\sigma(g'), \ \sigma\tau) . $$
 Read $(g, \sigma)$ as a recipe: first move the $n$ copies along $\sigma$, then act on the copy in place $i$ by $g_i$. If $G$ acts on a set $X$, then $G \wr H$ acts on $n$ copies of $X$ in this way. In @exr:sdp-wreath-action you check that this rule is an action.
@@ -28,8 +31,9 @@ A signed permutation matrix is an $n \times n$ matrix with exactly one entry $\p
 The eight signed permutation matrices for $n = 2$, each drawn by the images of $e_1$, solid, and $e_2$, dashed. The top row keeps the axes and changes signs; the bottom row exchanges the axes. They are the 8 symmetries of the square.
 :::
 
-::: proposition prop:sdp-hyperoctahedral-order (The symmetries of the cube)
+::: proposition prop:sdp-hyperoctahedral-order (The symmetries of the cube) {lean="none: Lean proves only the order 2^n n! of B_n, which is one step of the proposition. The symmetries of the cube and the wreath product are not formalized"}
 Let $C = [-1, 1]^n$ be the cube in $\mathbb{R}^n$.
+
 1. An orthogonal matrix $A$ satisfies $A(C) = C$ if and only if $A \in B_n$.
 2. $B_n \cong \mathbb{Z}/2 \wr S_n$, so $|B_n| = 2^n \, n!$.
 :::

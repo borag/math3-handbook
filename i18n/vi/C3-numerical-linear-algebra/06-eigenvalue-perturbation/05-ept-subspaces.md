@@ -1,7 +1,7 @@
 ---
 title: Không gian con bất biến và góc
 source: content/C3-numerical-linear-algebra/06-eigenvalue-perturbation/05-ept-subspaces.md
-source_hash: "fb4f0650"
+source_hash: "933c934e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $\mathcal{X}$ và $\mathcal{Y}$ là các không gian con số chiều $k$ c�
 
 ::: definition def:ept-canonical-angles (Các góc chính tắc)
 Cho $\cos \theta_1 \ge \dots \ge \cos \theta_k$ là các giá trị kỳ dị của $X^{*} Y$, với $0 \le \theta_1 \le \dots \le \theta_k \le \pi / 2$. Các số $\theta_i$ là **các góc chính tắc** giữa $\mathcal{X}$ và $\mathcal{Y}$. Ta viết $\Theta(\mathcal{X}, \mathcal{Y}) = \operatorname{diag}(\theta_1, \dots, \theta_k)$.
+:::
+
+::: lean def:ept-canonical-angles
 :::
 
 Chúng không phụ thuộc vào cách chọn cơ sở. Với $k = 1$, $\cos \theta_1 = \lvert x^{*} y \rvert$. Nếu $X^{*} Y = P \cos \Theta \, R^{*}$ là một SVD, các cột của $X P$ và $Y R$ là các vectơ chính, từng cặp tạo với nhau các góc $\theta_i$. @fig:ept-angles cho thấy hai mặt phẳng.
@@ -32,7 +35,7 @@ Nó cũng là khoảng cách $\lVert X X^{*} - Y Y^{*} \rVert$ giữa các phép
 
 Cho $A$ và $A + E$ Hermite, với $(A + E) \hat{X} = \hat{X} \hat{\Lambda}_1$ cho một ma trận trực chuẩn $\hat{X}$ cỡ $n \times k$ và một ma trận đường chéo $\hat{\Lambda}_1$ có các phần tử trong $[a, b]$. Cho $A = [X_1, X_2] \operatorname{diag}(\Lambda_1, \Lambda_2) [X_1, X_2]^{*}$ là một phép chéo hóa unita, với $X_1$ cỡ $n \times k$.
 
-::: theorem thm:ept-davis-kahan (Davis và Kahan, định lý sin theta)
+::: theorem thm:ept-davis-kahan (Davis và Kahan, định lý sin theta) {lean="none: phát biểu dùng bối cảnh của bài, một không gian con bất biến chính xác và một không gian con bất biến xấp xỉ, và chứng minh giải một phương trình Sylvester với các phổ tách rời, mà Mathlib không xử lý"}
 Trong bối cảnh này, cho $\delta > 0$ và giả sử mọi trị riêng trong $\Lambda_2$ nằm ngoài khoảng $(a - \delta, b + \delta)$. Khi đó
 $$ \lVert \sin \Theta(X_1, \hat{X}) \rVert \le \frac{\lVert E \hat{X} \rVert}{\delta} \le \frac{\lVert E \rVert}{\delta} . $$ {#eq:ept-davis-kahan}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Tính bất biến đồng luân"
 source: content/G5-algebraic-topology/06-singular-homology/05-shom-invariance.md
-source_hash: "7696508a"
+source_hash: "87a0e499"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Cho $F \colon X \times I \to Y$ là một phép đồng luân từ $f$ tới $g$
 Các lăng trụ $\Delta^1 \times I$ và $\Delta^2 \times I$ được cắt thành các đơn hình. Bên trái là hai tam giác $[v_0, w_0, w_1]$ và $[v_0, v_1, w_1]$. Bên phải là ba tứ diện $[v_0, w_0, w_1, w_2]$, $[v_0, v_1, w_1, w_2]$ và $[v_0, v_1, v_2, w_2]$, mỗi tứ diện được tô bóng trong một bản sao riêng của lăng trụ.
 :::
 
-::: proposition prop:shom-prism (Toán tử lăng trụ)
+::: proposition prop:shom-prism (Toán tử lăng trụ) {lean="none: Mathlib có đồng luân xích của một đồng luân, nhưng không có công thức của nó qua toán tử lăng trụ"}
 Cho $F \colon X \times I \to Y$ là một phép đồng luân từ $f$ tới $g$. Với một đơn hình kỳ dị $\sigma \colon \Delta^n \to X$, đặt
 $$ P \sigma = \sum_{i=0}^{n} (-1)^i \, F \circ (\sigma \times \mathrm{id}) \circ [v_0, \ldots, v_i, w_i, \ldots, w_n] , $$ {#eq:shom-prism}
 và mở rộng $P$ lên các xích theo tính tuyến tính. Khi đó $P \colon C_n(X) \to C_{n+1}(Y)$ thỏa mãn
@@ -50,12 +50,18 @@ Theo @prop:shom-prism, các ánh xạ xích $f_\sharp$ và $g_\sharp$ đồng lu
 Cho $g \colon Y \to X$ là một nghịch đảo đồng luân của $f$ (@def:htpy-equivalence). Khi đó $g \circ f \simeq \mathrm{id}_X$ và $f \circ g \simeq \mathrm{id}_Y$. Theo phần thứ nhất và @lem:shom-functor, $g_* f_* = (g \circ f)_* = \mathrm{id}$ và $f_* g_* = \mathrm{id}$. Vậy $f_*$ là một đẳng cấu với nghịch đảo $g_*$. Các ánh xạ trên đồng điều rút gọn cũng có tính hàm tử, vì $(g \circ f)_\sharp = g_\sharp f_\sharp$ trên các phức tăng cường. Vậy cùng lập luận đó, cùng với phần thứ nhất cho đồng điều rút gọn, cho đẳng cấu trên $\tilde{H}_n$.
 :::
 
+::: lean thm:shom-homotopy-invariance
+:::
+
 ::: corollary cor:shom-contractible (Không gian co rút được)
 Nếu $X$ co rút được thì $\tilde{H}_n(X) = 0$ với mọi $n$. Vậy $H_0(X) \cong \mathbb{Z}$ và $H_n(X) = 0$ khi $n \ge 1$.
 :::
 
 ::: proof
 Một không gian co rút được thì tương đương đồng luân với một điểm $P$ (@def:htpy-contractible). Theo @thm:shom-homotopy-invariance, đồng điều rút gọn của nó là đồng điều rút gọn của $P$, và đồng điều này bằng $0$ theo @thm:shom-point.
+:::
+
+::: lean cor:shom-contractible
 :::
 
 ## Các ví dụ

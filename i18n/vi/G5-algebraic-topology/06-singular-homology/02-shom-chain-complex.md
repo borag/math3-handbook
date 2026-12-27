@@ -1,7 +1,7 @@
 ---
 title: "Phức xích"
 source: content/G5-algebraic-topology/06-singular-homology/02-shom-chain-complex.md
-source_hash: "78bddde5"
+source_hash: "749b4c0b"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Một **phức xích các nhóm abel** $C$ là một họ các nhóm abel $C_n$,
 $$ \partial_{n-1} \circ \partial_n = 0 \qquad \text{for each } n . $$ {#eq:shom-dd-zero}
 Ánh xạ $\partial_n$ là **đồng cấu biên** bậc $n$. Các phần tử của $Z_n(C) = \ker \partial_n$ là các chu trình $n$ chiều, và các phần tử của $B_n(C) = \operatorname{im} \partial_{n+1}$ là các biên $n$ chiều. **Nhóm đồng điều của một phức xích** ở bậc $n$ là thương
 $$ H_n(C) = Z_n(C) / B_n(C) . $$
+:::
+
+::: lean def:shom-chain-complex
 :::
 
 Điều kiện @eq:shom-dd-zero nói rằng $B_n(C) \subseteq Z_n(C)$, nên thương này được xác định. Hai chu trình trong cùng một lớp được gọi là đồng điều với nhau: chúng sai khác nhau một biên. Ta thường bỏ chỉ số và viết $\partial \partial = 0$. Trong mọi ví dụ của ta, $C_n = 0$ khi $n < 0$, và trong các ví dụ hữu hạn thì điều đó cũng đúng khi $n$ lớn. Ta viết một phức như vậy thành một hàng các ánh xạ từ trái sang phải,
@@ -31,6 +34,9 @@ Cho $C$ và $D$ là các phức xích. Một **ánh xạ xích** $f \colon C \to
 $$ \partial_n \circ f_n = f_{n-1} \circ \partial_n \qquad \text{for each } n . $$
 :::
 
+::: lean def:shom-chain-map
+:::
+
 Hình vuông các ánh xạ từ $C_n$ tới $D_{n-1}$ giao hoán: ta có thể áp dụng $f$ rồi lấy biên của $D$, hoặc lấy biên của $C$ rồi áp dụng $f$. Ánh xạ đồng nhất là một ánh xạ xích, và hợp thành của các ánh xạ xích cũng vậy.
 
 ::: proposition prop:shom-chain-map-homology (Ánh xạ xích tác động lên đồng điều)
@@ -43,6 +49,9 @@ Với các ánh xạ xích $f \colon C \to D$ và $g \colon D \to E$, ta có $(g
 Nếu $\partial z = 0$ thì $\partial f(z) = f(\partial z) = 0$. Nếu $z = \partial c$ thì $f(z) = f(\partial c) = \partial f(c)$. Vậy $f_n$ ánh xạ $Z_n(C)$ vào $Z_n(D)$ và $B_n(C)$ vào $B_n(D)$, và nó cảm sinh một đồng cấu giữa các thương. Cả hai công thức cho hợp thành đều đúng trên các đại diện: $(g \circ f)_*[z] = [g(f(z))] = g_* f_* [z]$.
 :::
 
+::: lean prop:shom-chain-map-homology
+:::
+
 ## Đồng luân xích
 
 Hai ánh xạ xích có thể cảm sinh cùng một ánh xạ trên đồng điều mà không bằng nhau. Lý do đại số là một đồng luân xích. Mục 6.5 dựng một đồng luân xích từ mỗi đồng luân giữa các ánh xạ giữa các không gian.
@@ -51,6 +60,9 @@ Hai ánh xạ xích có thể cảm sinh cùng một ánh xạ trên đồng đi
 Cho $f, g \colon C \to D$ là các ánh xạ xích. Một **đồng luân xích** từ $f$ tới $g$ là một họ các đồng cấu $s_n \colon C_n \to D_{n+1}$ với
 $$ \partial_{n+1} \circ s_n + s_{n-1} \circ \partial_n = g_n - f_n \qquad \text{for each } n . $$ {#eq:shom-chain-homotopy}
 Khi có một đồng luân xích như vậy, ta nói $f$ và $g$ đồng luân xích với nhau.
+:::
+
+::: lean def:shom-chain-homotopy
 :::
 
 Các ánh xạ $s_n$ tăng bậc lên một, nên chúng không phải là một ánh xạ xích. Mỗi số hạng trong hai số hạng của @eq:shom-chain-homotopy là một hợp thành $C_n \to D_n$.
@@ -63,6 +75,9 @@ Nếu $f, g \colon C \to D$ đồng luân xích với nhau thì $f_* = g_* \colo
 Cho $z$ là một chu trình $n$ chiều. Khi đó $\partial z = 0$, nên @eq:shom-chain-homotopy cho $g(z) - f(z) = \partial s(z) + s(\partial z) = \partial s(z)$. Đây là một biên, nên $[g(z)] = [f(z)]$.
 :::
 
+::: lean prop:shom-chain-homotopy
+:::
+
 Đồng luân xích là một quan hệ tương đương trên các ánh xạ xích từ $C$ tới $D$. Một ánh xạ xích $f \colon C \to D$ là một tương đương đồng luân xích nếu có một ánh xạ xích $g \colon D \to C$ với hai tính chất. Ánh xạ $g \circ f$ đồng luân xích với ánh xạ đồng nhất của $C$, và $f \circ g$ đồng luân xích với ánh xạ đồng nhất của $D$. Khi đó $g_* f_*$ và $f_* g_*$ là các ánh xạ đồng nhất, theo @prop:shom-chain-map-homology và @prop:shom-chain-homotopy. Vậy $f_*$ là một đẳng cấu ở mỗi bậc.
 
 Chẳng hạn, cho $C$ có $C_1 = C_0 = \mathbb{Z}$ với $\partial_1 = 1$. Ánh xạ không $C \to C$ và ánh xạ đồng nhất của $C$ đồng luân xích với nhau qua $s_0 = 1 \colon C_0 \to C_1$ và $s_1 = 0$. Thật vậy, ở bậc $0$ ta được $\partial_1 s_0 = 1$, và ở bậc $1$ ta được $s_0 \partial_1 = 1$. Vậy $H_n(C) = 0$ với mọi $n$, điều mà ta cũng có thể thấy trực tiếp.
@@ -71,7 +86,7 @@ Chẳng hạn, cho $C$ có $C_1 = C_0 = \mathbb{Z}$ với $\partial_1 = 1$. Ánh
 
 Cho $C$ là một phức với $C_n = \mathbb{Z}^{c_n}$, trong đó $c_n = 0$ khi $n < 0$ và khi $n > N$. Khi đó mỗi $\partial_n$ là phép nhân với một ma trận nguyên $D_n$ có $c_{n-1}$ hàng và $c_n$ cột. Hạng $r_n$ của nó là hạng trên $\mathbb{Q}$. Theo @thm:fab-smith, có các ma trận unimodular $U$ và $V$ sao cho $U D_n V$ có dạng Smith, với các phần tử dương $d_1 \mid d_2 \mid \cdots \mid d_{r_n}$ trên đường chéo, và các số không sau chúng. Các $d_i$ này là các nhân tử bất biến của $D_n$, và $U D_n V$ có cùng hạng $r_n$ với $D_n$. A4 chứng minh cùng dạng đó cho các ma trận trên mọi miền iđêan chính (@thm:snf-smith). Đây là lời hứa của A4: dạng chuẩn Smith tính được đồng điều.
 
-::: theorem thm:shom-snf-homology (Đồng điều qua dạng chuẩn Smith)
+::: theorem thm:shom-snf-homology (Đồng điều qua dạng chuẩn Smith) {lean="none: Mathlib có dạng chuẩn Smith, nhưng không có đồng điều của một phức xích các nhóm tự do tính qua dạng này"}
 Cho $C$ là một phức xích với $C_n = \mathbb{Z}^{c_n}$, và cho $\partial_n$ có hạng $r_n$. Cho $d_1, \ldots, d_{r_{n+1}}$ là các nhân tử bất biến dương của $\partial_{n+1}$. Khi đó
 $$ H_n(C) \cong \mathbb{Z}^{c_n - r_n - r_{n+1}} \oplus \mathbb{Z}/d_1 \oplus \cdots \oplus \mathbb{Z}/d_{r_{n+1}} . $$ {#eq:shom-snf-homology}
 :::

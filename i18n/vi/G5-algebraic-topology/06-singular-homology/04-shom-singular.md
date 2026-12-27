@@ -1,7 +1,7 @@
 ---
 title: "Đồng điều kỳ dị"
 source: content/G5-algebraic-topology/06-singular-homology/04-shom-singular.md
-source_hash: "9a71cb42"
+source_hash: "9ecc200a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 Cho $X$ là một không gian. Một **đơn hình kỳ dị** $n$ chiều trong $X$ là một ánh xạ $\sigma \colon \Delta^n \to X$. Nhóm abel tự do $C_n(X)$ với các đơn hình kỳ dị $n$ chiều làm cơ sở là nhóm các **xích kỳ dị** bậc $n$. Biên của một đơn hình kỳ dị là
 $$ \partial \sigma = \sum_{i=0}^{n} (-1)^i \, \sigma \circ \delta_i , $$ {#eq:shom-singular-boundary}
 được mở rộng lên các xích theo tính tuyến tính, và $C_n(X) = 0$ khi $n < 0$. **Đồng điều kỳ dị** của $X$ là $H_n(X) = H_n(C(X))$.
+:::
+
+::: lean def:shom-singular
 :::
 
 Ở đây một ánh xạ là một hàm liên tục, như trong Chương 1. Đơn hình kỳ dị không cần là đơn ánh: một ánh xạ hằng $\Delta^n \to X$ là một đơn hình kỳ dị. Các tập $X_n$ gồm các đơn hình kỳ dị $n$ chiều, với $d_i \sigma = \sigma \circ \delta_i$, thỏa mãn @eq:shom-delta-identity. Thật vậy, với $i < j$, @eq:shom-face-identity cho
@@ -36,13 +39,16 @@ $$ \partial f_\sharp \sigma = \sum_i (-1)^i f \circ \sigma \circ \delta_i = f_\s
 Vậy $f_\sharp$ là một ánh xạ xích, và @prop:shom-chain-map-homology cho $f_*$. Ngoài ra $(g \circ f)_\sharp = g_\sharp \circ f_\sharp$ và $(\mathrm{id}_X)_\sharp = \mathrm{id}$ đúng trên mỗi đơn hình, do đó đúng trên các xích, và chúng chuyển xuống đồng điều theo @prop:shom-chain-map-homology.
 :::
 
+::: lean lem:shom-functor
+:::
+
 Vậy các không gian đồng phôi có các nhóm đồng điều đẳng cấu: nếu $f$ có ánh xạ ngược $g$ thì $g_* f_* = \mathrm{id}$ và $f_* g_* = \mathrm{id}$. Trong ngôn ngữ phạm trù, $H_n$ là một hàm tử từ các không gian tới các nhóm abel, cũng như $\pi_1$ là một hàm tử từ các không gian có điểm gốc tới các nhóm (@def:fgrp-induced).
 
 ## Các thành phần liên thông đường
 
 Ảnh của một đơn hình kỳ dị là liên thông đường, vì $\Delta^n$ lồi. Vậy nó nằm trong một thành phần liên thông đường của $X$ (@def:tcon-path-component). Điều này tách phức xích thành tổng trực tiếp.
 
-::: lemma lem:shom-components (Đồng điều tách theo các thành phần liên thông đường)
+::: lemma lem:shom-components (Đồng điều tách theo các thành phần liên thông đường) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $X_\alpha$ là các thành phần liên thông đường của $X$, và $i_\alpha \colon X_\alpha \to X$ là các phép bao hàm. Khi đó các ánh xạ $(i_\alpha)_*$ cho một đẳng cấu
 $$ \bigoplus_\alpha H_n(X_\alpha) \cong H_n(X) . $$
 :::
@@ -63,6 +69,9 @@ $$ c = \sum_x m_x x - \Big( \sum_x m_x \Big) x_0 = \sum_x m_x (x - x_0) = \parti
 Vậy $\ker \varepsilon = B_0(X)$, và $\varepsilon$ cảm sinh một đẳng cấu $H_0(X) \cong \mathbb{Z}$, gửi lớp của mỗi điểm tới $1$.
 :::
 
+::: lean thm:shom-h0
+:::
+
 Chẳng hạn, một tập ba điểm với tôpô rời rạc có ba thành phần liên thông đường, nên $H_0 \cong \mathbb{Z}^3$. Đường cong sin của nhà tôpô trong G1 liên thông nhưng có hai thành phần liên thông đường, nên $H_0 \cong \mathbb{Z}^2$. Đồng điều nhìn thấy các thành phần liên thông đường, không phải các thành phần liên thông.
 
 ## Đồng điều của một điểm
@@ -79,11 +88,14 @@ $$ \cdots \xrightarrow{\ 1\ } \mathbb{Z} \xrightarrow{\ 0\ } \mathbb{Z} \xrighta
 với $\partial_1 = 0$, $\partial_2 = 1$, $\partial_3 = 0$, và cứ thế. Với $n$ lẻ, ta được $\ker \partial_n = \mathbb{Z}$ và $\operatorname{im} \partial_{n+1} = \mathbb{Z}$, nên $H_n = 0$. Với $n \ge 2$ chẵn, ta được $\ker \partial_n = 0$. Ở bậc $0$, $\ker \partial_0 = \mathbb{Z}$ và $\operatorname{im} \partial_1 = 0$, nên $H_0 = \mathbb{Z}$.
 :::
 
+::: lean thm:shom-point
+:::
+
 ## Đồng điều rút gọn
 
 Nhóm $\mathbb{Z}$ ở bậc $0$ của một điểm gây phiền: một không gian có đồng điều tầm thường ở mọi bậc chỉ khi nó rỗng. Đồng điều rút gọn loại bỏ nhóm này.
 
-::: definition def:shom-reduced (Đồng điều rút gọn)
+::: definition def:shom-reduced (Đồng điều rút gọn) {lean="none: Mathlib có đồng điều kỳ dị, nhưng không có đồng điều rút gọn"}
 Cho $X$ là một không gian khác rỗng. Phức xích tăng cường $\tilde{C}(X)$ trùng với $C(X)$ ở mỗi bậc $n \ne -1$, và nó có $\tilde{C}_{-1}(X) = \mathbb{Z}$, với ánh xạ tăng cường $\varepsilon \colon C_0(X) \to \mathbb{Z}$, $\varepsilon(\sum m_x x) = \sum m_x$, làm $\partial_0$. Đồng điều của nó là **đồng điều rút gọn** $\tilde{H}_n(X)$ của $X$.
 :::
 

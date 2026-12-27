@@ -1,7 +1,7 @@
 ---
 title: Tăng tốc Chebyshev
 source: content/C3-numerical-linear-algebra/09-classical-iteration/05-cit-chebyshev.md
-source_hash: "c84e0313"
+source_hash: "5ad1eae7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong mục này $A$ đối xứng và các trị riêng của nó nằm trong m
 
 ::: definition def:cit-richardson (Phép lặp Richardson)
 **Phép lặp Richardson** với bước $\alpha > 0$ là $x_{k+1} = x_k + \alpha (b - A x_k)$. Ma trận lặp của nó là $I - \alpha A$.
+:::
+
+::: lean def:cit-richardson
 :::
 
 C1 đã gặp phương pháp này trong @ex:itm-richardson. Nó là phép tách $M = \alpha^{-1} I$. Mỗi bước tốn một phép nhân với $A$.
@@ -34,6 +37,9 @@ Bán kính phổ của $I - \alpha A$ là $\max(\lvert 1 - \alpha \lambda_{\min}
 
 ::: proof
 Các trị riêng $1 - \alpha \lambda$ nằm giữa $1 - \alpha \lambda_{\max}$ và $1 - \alpha \lambda_{\min}$. Với $\alpha \le 2/(\lambda_{\min} + \lambda_{\max})$, giá trị tuyệt đối lớn hơn là $1 - \alpha \lambda_{\min}$, giảm theo $\alpha$. Với $\alpha$ lớn hơn, nó là $\alpha \lambda_{\max} - 1$, giá trị này tăng. Điều này cho giá trị của $\alpha$, và $1 - \alpha \lambda_{\min} = (\lambda_{\max} - \lambda_{\min}) / (\lambda_{\max} + \lambda_{\min})$.
+:::
+
+::: lean prop:cit-richardson-optimal
 :::
 
 @fig:cit-richardson cho thấy ba bước $\alpha$ với lưới $7 \times 7$.
@@ -66,7 +72,10 @@ $$ x_{k+1} = \omega_{k+1} \bigl( x_k + \gamma r_k - x_{k-1} \bigr) + x_{k-1} , \
 trong đó $r_k = b - A x_k$, $\omega_2 = 1/\bigl( 1 - 1/(2\sigma^{2}) \bigr)$ và $\omega_{k+1} = 1/\bigl( 1 - \omega_k/(4\sigma^{2}) \bigr)$.
 :::
 
-::: theorem thm:cit-chebyshev-semi (Phép bán lặp Chebyshev)
+::: lean def:cit-chebyshev-iteration
+:::
+
+::: theorem thm:cit-chebyshev-semi (Phép bán lặp Chebyshev) {lean="none: cận cần chuẩn 2 của p_k(A) qua một cơ sở riêng trực chuẩn của A, và Mathlib chỉ có chuẩn 2 của ma trận như một instance có phạm vi, không có cận này"}
 Phép lặp Chebyshev có $e_k = p_k(A) e_0$ với $p_k$ lấy từ @eq:cit-chebyshev-p. Vậy
 $$ \lVert e_k \rVert_2 \le \frac{\lVert e_0 \rVert_2}{T_k(\sigma)} \le 2 \Bigl( \frac{\sqrt{\kappa} - 1}{\sqrt{\kappa} + 1} \Bigr)^{k} \lVert e_0 \rVert_2 . $$
 :::

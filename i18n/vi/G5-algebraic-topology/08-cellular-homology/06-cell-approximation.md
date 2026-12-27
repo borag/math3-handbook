@@ -1,7 +1,7 @@
 ---
 title: "Xấp xỉ tế bào"
 source: content/G5-algebraic-topology/08-cellular-homology/06-cell-approximation.md
-source_hash: "9a3ff2db"
+source_hash: "452cf51f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,19 +12,22 @@ Một ánh xạ giữa các phức CW có thể cắt ngang các ô theo bất k
 Cho $X$ và $Y$ là các phức CW. Một ánh xạ $f \colon X \to Y$ là một **ánh xạ tế bào** nếu $f(X^n) \subseteq Y^n$ với mỗi $n \ge 0$.
 :::
 
+::: lean def:cell-cellular-map
+:::
+
 Phép nhúng $\mathbb{R}P^k \to \mathbb{R}P^n$ là ánh xạ tế bào, và ánh xạ thắt $M_g \to M_h$ của @sec:cell-computations cũng vậy. Một ánh xạ hằng nhận giá trị tại một đỉnh là ánh xạ tế bào. Phép quay của $S^1$ một góc khác $0$ không phải là ánh xạ tế bào đối với cấu trúc có một đỉnh, vì nó đẩy đỉnh vào trong ô mở $1$ chiều.
 
 Một ánh xạ tế bào $f$ gửi mỗi cặp $(X^n, X^{n-1})$ vào $(Y^n, Y^{n-1})$. Vậy nó cảm sinh các đồng cấu $f_n \colon C^{\mathrm{CW}}_n(X) \to C^{\mathrm{CW}}_n(Y)$. Chúng giao hoán với các biên tế bào, vì $\partial_n$ và $j_{n-1}$ tự nhiên đối với các ánh xạ cặp. Vậy $(f_n)$ là một ánh xạ xích, và nó cảm sinh các ánh xạ $H^{\mathrm{CW}}_n(X) \to H^{\mathrm{CW}}_n(Y)$. Mỗi đẳng cấu trong chứng minh của @thm:cell-cellular-singular đến từ một ánh xạ cặp hoặc từ một ánh xạ biên. Vậy các ánh xạ này tương ứng với $f_* \colon H_n(X) \to H_n(Y)$.
 
 Chẳng hạn, cho $f \colon S^n \to S^n$ là ánh xạ tế bào đối với cấu trúc có một đỉnh $v$ và một ô $n$ chiều. Khi đó $f_n \colon \mathbb{Z} \to \mathbb{Z}$ là phép nhân với $\deg f$. Nếu $f(x) = v$ với mọi $x$ gần biên của ô thì có thể đọc ra $f_n$ bằng các bậc địa phương bên trong ô mở.
 
-::: theorem thm:cell-approximation (Xấp xỉ tế bào)
+::: theorem thm:cell-approximation (Xấp xỉ tế bào) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $f \colon X \to Y$ là một ánh xạ giữa các phức CW. Khi đó $f$ đồng luân với một ánh xạ tế bào. Nếu $f$ đã là ánh xạ tế bào trên một phức con $A$ của $X$ thì có thể chọn đồng luân là hằng trên $A$.
 :::
 
 Ta gọi đây là **định lý xấp xỉ tế bào**, và ta không chứng minh nó ở đây [@hatcher2002, Theorem 4.8]. Chứng minh đi lên dần theo các khung của $X$. Giả sử $f$ là ánh xạ tế bào trên $X^{n-1}$, và cho $e$ là một ô $n$ chiều của $X$. Ảnh của ô đóng của nó là compact, nên nó chỉ gặp hữu hạn ô của $Y$ (@thm:cw-compact-finite). Lấy một ô có số chiều $k$ lớn nhất, và giả sử $k > n$. Một quả cầu có số chiều $n$ không thể lấp đầy một ô có số chiều $k$ theo một cách có kiểm soát. Sau một phép đồng luân của $f$ trên ô, giữ cố định mặt cầu biên, có một điểm $y$ nào đó của $e^k$ không nằm trong ảnh. Chứng minh của bước này dùng xấp xỉ đơn hình, chủ đề của Chương 12. Khi đó phép biến dạng theo bán kính của $e^k \setminus y$ lên biên của nó đẩy ảnh ra khỏi $e^k$. Sau hữu hạn bước, $f$ biến ô đóng vào $Y^n$. Tính chất mở rộng đồng luân của các cặp CW (@thm:cw-hep) mở rộng mỗi đồng luân ra toàn bộ $X$.
 
-::: corollary cor:cell-spheres-homotopy (Ánh xạ từ một mặt cầu vào một mặt cầu lớn hơn)
+::: corollary cor:cell-spheres-homotopy (Ánh xạ từ một mặt cầu vào một mặt cầu lớn hơn) {lean="none: chứng minh cần xấp xỉ tế bào, mà thư viện này chưa phát biểu"}
 Cho $0 \le k < n$. Mỗi ánh xạ $f \colon S^k \to S^n$ đồng luân với một ánh xạ hằng.
 :::
 

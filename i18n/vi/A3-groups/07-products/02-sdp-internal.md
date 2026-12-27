@@ -1,7 +1,7 @@
 ---
 title: Tích trực tiếp trong
 source: content/A3-groups/07-products/02-sdp-internal.md
-source_hash: "f7cfe23f"
+source_hash: "357e5eb2"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,9 +14,13 @@ Vậy nhìn từ bên trong, $\mathbb{Z}/6$ trông giống $H \times K \cong \ma
 
 ::: definition def:sdp-internal-direct (Tích trực tiếp trong)
 Một nhóm $G$ là **tích trực tiếp trong** của hai nhóm con $H$ và $K$ khi
+
 1. $H$ và $K$ chuẩn tắc trong $G$,
 2. $H \cap K = \{e\}$, và
 3. $HK = G$, tức là mọi phần tử của $G$ là một tích $hk$ với $h \in H$ và $k \in K$.
+:::
+
+::: lean def:sdp-internal-direct
 :::
 
 Tích trực tiếp $G \times H$ của @def:sdp-direct-product là tích trực tiếp trong của các nhóm con $G \times \{e\}$ và $\{e\} \times H$ của nó. Cả hai đều chuẩn tắc, như ta đã thấy ở @sec:sdp-external, chúng chỉ giao nhau tại $(e, e)$, và $(g, e)(e, h) = (g, h)$. Định lý dưới đây cho chiều ngược lại.
@@ -29,6 +33,9 @@ Cho $H$ và $K$ là các nhóm con chuẩn tắc của $G$ với $H \cap K = \{e
 Xét hoán tử $c = h k h^{-1} k^{-1}$. Nhóm nó thành $c = (h k h^{-1}) k^{-1}$. Vì $K$ chuẩn tắc, $h k h^{-1} \in K$, nên $c \in K$. Nhóm nó thành $c = h (k h^{-1} k^{-1})$. Vì $H$ chuẩn tắc, $k h^{-1} k^{-1} \in H$, nên $c \in H$. Do đó $c \in H \cap K = \{e\}$, và $hk = kh$.
 :::
 
+::: lean lem:sdp-commute
+:::
+
 ::: theorem thm:sdp-internal-direct (Tích trực tiếp trong và ngoài)
 Cho $G$ là tích trực tiếp trong của $H$ và $K$. Khi đó ánh xạ
 $$ f \colon H \times K \to G, \qquad f(h, k) = hk $$
@@ -39,6 +46,9 @@ là một đẳng cấu. Mọi phần tử của $G$ là một tích $hk$ với 
 Ánh xạ $f$ là một đồng cấu. Theo @lem:sdp-commute ta có thể chuyển $k_1$ qua $h_2$:
 $$ f(h_1, k_1) f(h_2, k_2) = h_1 k_1 h_2 k_2 = h_1 h_2 k_1 k_2 = f(h_1 h_2, k_1 k_2) . $$
 Ánh xạ là toàn ánh, vì $HK = G$. Hạt nhân của nó là tập các cặp với $hk = e$, tức là $h = k^{-1}$. Một phần tử như vậy nằm trong $H \cap K = \{e\}$, nên $h = k = e$, và $f$ là đơn ánh. Một đồng cấu song ánh là một đẳng cấu. Tính duy nhất của các thừa số chính là tính đơn ánh của $f$.
+:::
+
+::: lean thm:sdp-internal-direct
 :::
 
 Với các nhóm hữu hạn, ta có thể thay điều kiện thứ ba bằng một phép đếm. Nếu $H$ và $K$ chuẩn tắc với $H \cap K = \{e\}$, thì $|HK| = |H| \cdot |K|$ theo công thức tích (@prop:cos-product-formula). Vậy $HK = G$ khi và chỉ khi $|H| \cdot |K| = |G|$.

@@ -48,7 +48,7 @@ Each chapter has the same parts.
 8. A summary.
 9. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, some of them from classic papers and books. Every exercise has a solution or a hint at the end of its chapter.
 
-This book has no boxes with Lean code. Many of its theorems are also proved in Lean, a computer program that checks every step of a proof, in the Lean library of the series, and each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean. The Lean library Mathlib has much of the theory of modules, including exact sequences, projective and injective modules, tensor products, semisimple modules, the Artin-Wedderburn theorem, the Jacobson radical and Morita equivalence. It does not have the Krull-Schmidt theorem, the Skolem-Noether theorem, the double centralizer theorem or Frobenius's theorem, so the theorems on these have no Lean proof yet.
+Boxes with the name "In Lean" stand after many statements of this book. Such a box gives the name of the statement in Lean and the statement as Lean reads it, and you can skip it. Many theorems of the book are also proved in Lean, a computer program that checks every step of a proof, in the Lean library of the series, and each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean. The Lean library Mathlib has much of the theory of modules, including exact sequences, projective and injective modules, tensor products, semisimple modules, the Artin-Wedderburn theorem, the Jacobson radical and Morita equivalence. It does not have the Krull-Schmidt theorem, the Skolem-Noether theorem, the double centralizer theorem or Frobenius's theorem, so the theorems on these have no Lean proof yet.
 
 ## How to read
 
@@ -74,7 +74,7 @@ You can read the book in order. The paths below are shorter, and each one leads 
 
 - The core, for every reader: Chapters 1 to 3, 5 and 6.
 - The path to representations of finite groups (A8): Chapters 1 to 3, 5, 6 and 9 to 13.
-- The path to commutative algebra (A7): Chapters 1 to 7 and 9, and Sections 12.1 to 12.3 on the radical and Nakayama's lemma.
+- The path to commutative algebra (A7): Chapters 1 to 7 and 9, and Sections 8.1 to 8.5 and 12.1 to 12.5. Chapter 8 is needed up to the Fitting ideals, and Chapter 12 for the radical, Nakayama's lemma and Artinian rings. Sections 12.4 and 12.5 quote four results on semisimple rings from Chapters 10 and 11. On this path, read their statements and take them as given.
 - The path to homological algebra (A10): Chapters 1 to 3 and 5 to 8, with Chapters 13 and 14 for two of its sections.
 - The path to Lie algebras and noncommutative rings (A9 and A18): Chapters 1, 2, 5, 8, 9 and 10.
 - The path for computation and applications: Chapters 1 to 5.

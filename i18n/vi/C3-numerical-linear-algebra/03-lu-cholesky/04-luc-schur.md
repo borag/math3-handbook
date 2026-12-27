@@ -1,7 +1,7 @@
 ---
 title: Phần bù Schur
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/04-luc-schur.md
-source_hash: "2b4954f1"
+source_hash: "ab8ea899"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $A$ là một ma trận $n \times n$ ở dạng khối
 $$ A = \begin{pmatrix} A_{11} & A_{12} \\ A_{21} & A_{22} \end{pmatrix} , $$
 với $A_{11}$ cấp $k$ và khả nghịch. **Phần bù Schur** của $A_{11}$ trong $A$ là ma trận cấp $n - k$
 $$ S = A_{22} - A_{21} A_{11}^{-1} A_{12} . $$ {#eq:luc-schur}
+:::
+
+::: lean def:luc-schur-complement
 :::
 
 Với $k = 1$, khối $A_{11}$ là số $a_{11}$, và $S$ là ma trận của @eq:luc-outer.
@@ -34,6 +37,9 @@ Cho $A$, $A_{11}$ và $S$ như trong @def:luc-schur-complement.
 $$ A = \begin{pmatrix} L_{11} & 0 \\ L_{21} & I \end{pmatrix} \begin{pmatrix} U_{11} & U_{12} \\ 0 & \tilde{A}_{22} \end{pmatrix} , $$
 trong đó $L_{11}$ là tam giác dưới đơn vị, $U_{11}$ là tam giác trên với $k$ phần tử trụ khác không trên đường chéo, và $\tilde{A}_{22}$ là khối đang xử lý. So sánh các khối: $A_{11} = L_{11} U_{11}$, nên $A_{11}$ khả nghịch, và $A_{12} = L_{11} U_{12}$, $A_{21} = L_{21} U_{11}$ và $A_{22} = L_{21} U_{12} + \tilde{A}_{22}$. Do đó
 $$ \tilde{A}_{22} = A_{22} - L_{21} U_{12} = A_{22} - (A_{21} U_{11}^{-1})(L_{11}^{-1} A_{12}) = A_{22} - A_{21} A_{11}^{-1} A_{12} = S . $$
+:::
+
+::: lean prop:luc-schur-det
 :::
 
 Phần 3 nói rằng phép khử không phụ thuộc vào cách nó được gom nhóm. Khử từng cột một hay một khối $k$ cột cùng lúc, như thuật toán khối làm, thì cùng một ma trận còn lại. Nó cũng cho các phần tử trụ theo các định thức. Gọi $A_k$ là khối đầu cấp $k$. Theo các phần 1 và 3, $\det A_k$ là tích của $k$ phần tử trụ đầu tiên, nên phần tử trụ của bước $k$ là $\det A_k / \det A_{k - 1}$. Đây là công thức mà Wilkinson dùng để xây dựng cận @eq:luc-complete-bound.
@@ -56,11 +62,14 @@ $$ \begin{pmatrix} x \\ y \end{pmatrix}^{\mathsf T} A \begin{pmatrix} x \\ y \en
 và biểu thức này là $y^{\mathsf T} S y$. Vectơ $(x, y)$ khác 0, nên $y^{\mathsf T} S y > 0$.
 :::
 
+::: lean thm:luc-schur-spd
+:::
+
 Với $k = 1$, định lý cho lại sự tồn tại của [[cholesky-factorization|phân tích Cholesky]] (@thm:cholesky): phần tử trụ $a_{11}$ dương, phần bù Schur xác định dương, và quy nạp làm phần còn lại. Vậy phép khử không chọn trụ không bao giờ thất bại trên một ma trận xác định dương, và mọi phần tử trụ đều dương. Phép kiểm thử `TestSchur` kiểm tra điều này trên các ma trận xác định dương ngẫu nhiên cấp 12 với mọi $k$.
 
 Điều tương tự đúng cho tính chéo trội. C1 đã chứng minh rằng một bước của phép khử giữ tính chéo trội ngặt theo hàng (@thm:dls-diagonal-dominance).
 
-::: proposition prop:luc-dominance-kept (Phần bù Schur của các ma trận chéo trội)
+::: proposition prop:luc-dominance-kept (Phần bù Schur của các ma trận chéo trội) {lean="none: C1 chỉ gắn trường hợp một bước, thm:dls-diagonal-dominance, còn k bước cần tính chất thương của phần bù Schur, mà Mathlib không có"}
 Nếu $A$ [[strictly-diagonally-dominant|chéo trội ngặt]] theo hàng, thì với mọi $k$, khối $A_{11}$ khả nghịch và phần bù Schur của $A_{11}$ chéo trội ngặt theo hàng. Điều tương tự đúng theo cột.
 :::
 

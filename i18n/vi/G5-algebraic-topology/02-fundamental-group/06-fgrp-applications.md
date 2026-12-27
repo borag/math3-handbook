@@ -1,7 +1,7 @@
 ---
 title: "Những ứng dụng đầu tiên"
 source: content/G5-algebraic-topology/02-fundamental-group/06-fgrp-applications.md
-source_hash: "602d1585"
+source_hash: "58e3ed37"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,11 +18,14 @@ Không có phép co rút nào của $D^2$ lên đường tròn biên $S^1$ của
 Cho $i \colon S^1 \to D^2$ là phép nhúng và giả sử $r \colon D^2 \to S^1$ là một phép co rút. Khi đó $r_* i_* = \mathrm{id}$ trên $\pi_1(S^1, (1, 0)) \cong \mathbb{Z}$, theo @sec:fgrp-functor. Nhưng $i_*$ đi vào $\pi_1(D^2, (1, 0))$, nhóm này tầm thường theo @ex:fgrp-convex. Vậy $r_* i_*$ tầm thường, trong khi $\mathbb{Z}$ không phải nhóm tầm thường.
 :::
 
+::: lean cor:fgrp-no-retraction
+:::
+
 Điều này giải quyết ba khẳng định của các tập trước. G1 phát biểu sau định lý Tietze (@thm:ury-tietze) rằng ánh xạ đồng nhất của $S^1$ không mở rộng được thành một ánh xạ từ $D^2$ lên $S^1$. F6 phát biểu rằng phép nhúng $S^1 \to D^2$ là một đơn cấu của $\mathsf{Top}$ không chẻ. Chương 1 phát biểu rằng $S^1$ không phải là một co rút của $D^2$. Theo @prop:htpy-nullhomotopic-extends, ánh xạ đồng nhất của $S^1$ không đồng luân không, điều mà @thm:fgrp-circle cũng đã cho.
 
 ## Điểm bất động
 
-::: theorem thm:fgrp-brouwer (Định lý điểm bất động Brouwer trong mặt phẳng)
+::: theorem thm:fgrp-brouwer (Định lý điểm bất động Brouwer trong mặt phẳng) {lean="none: chứng minh cần phép co rút của đĩa lên biên của nó dọc theo các tia, và chứng minh này dài"}
 Mỗi ánh xạ $g \colon D^2 \to D^2$ có một điểm bất động, tức một điểm $x$ với $g(x) = x$.
 :::
 
@@ -62,11 +65,14 @@ $$ |c_{n-1} z^{n-1} + \dots + c_0| \le (|c_{n-1}| + \dots + |c_0|) R^{n-1} < R^n
 nên $g_t$ không có nghiệm trên đường tròn $|z| = R$. Lại theo @lem:fgrp-degree-homotopy, vòng $\gamma_R = g_1(R e^{2\pi i s})$ có cùng bậc với $g_0(R e^{2\pi i s}) = R^n e^{2\pi i n s}$, tức là $\deg \omega_n = n$. Vậy $n = 0$, mâu thuẫn.
 :::
 
-Chứng minh này đếm số lần ảnh của một đường tròn bán kính lớn quấn quanh $0$. S23 chứng minh định lý bằng giá trị nhỏ nhất của $|g|$ (@thm:fta-fundamental), và N5 chứng minh nó bằng định lý Liouville.
+::: lean cor:fgrp-algebra
+:::
+
+Chứng minh này đếm số lần ảnh của một đường tròn bán kính lớn quấn quanh $0$. S23 giải thích định lý theo cùng cách đó, nhưng không chứng minh hết các bước (@thm:fta-fundamental). N5 chứng minh nó bằng định lý Liouville.
 
 ## Mặt cầu và số chiều của không gian
 
-::: proposition prop:fgrp-sphere (Các mặt cầu là đơn liên)
+::: proposition prop:fgrp-sphere (Các mặt cầu là đơn liên) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Với $n \ge 2$ mặt cầu $S^n$ là đơn liên.
 :::
 
@@ -76,7 +82,7 @@ Chứng minh là @exr:fgrp-sphere. Một vòng tránh một điểm $N$ của $S
 Một vòng trên $S^2$ được đẩy ra khỏi một điểm. (a) Một vòng tại $x_0$ đi qua điểm $N$. (b) Vòng sau khi mỗi mảnh ngắn được thay bằng một cung của một đường tròn lớn. Vòng mới tránh $N$, và nó co lại về $x_0$ trong $S^2 \setminus \{ N \}$, không gian này đồng phôi với mặt phẳng.
 :::
 
-::: corollary cor:fgrp-plane-not-space (Mặt phẳng không phải là không gian)
+::: corollary cor:fgrp-plane-not-space (Mặt phẳng không phải là không gian) {lean="none: chứng minh cần tính đơn liên của các mặt cầu, mà thư viện này chưa phát biểu"}
 Với $n \ge 3$ mặt phẳng $\mathbb{R}^2$ không đồng phôi với $\mathbb{R}^n$.
 :::
 
@@ -90,7 +96,7 @@ Cho $h \colon \mathbb{R}^2 \to \mathbb{R}^n$ là một phép đồng phôi, và 
 
 Một ánh xạ $h \colon S^1 \to S^1$ là lẻ khi $h(-z) = -h(z)$ với mọi $z$.
 
-::: lemma lem:fgrp-odd-degree (Các ánh xạ lẻ của đường tròn)
+::: lemma lem:fgrp-odd-degree (Các ánh xạ lẻ của đường tròn) {lean="none: phát biểu dùng bậc của một ánh xạ của đường tròn, mà thư viện này chưa định nghĩa"}
 Một ánh xạ lẻ $h \colon S^1 \to S^1$ có bậc lẻ.
 :::
 
@@ -99,7 +105,7 @@ Cho $\tilde{f}$ là một phép nâng của $h \circ \omega_1$. Với $s \in [0,
 $$ \deg h = \bigl( \tilde{f}(1) - \tilde{f}(\tfrac12) \bigr) + \bigl( \tilde{f}(\tfrac12) - \tilde{f}(0) \bigr) = (k + \tfrac12) + (k + \tfrac12) = 2k + 1 . $$
 :::
 
-::: theorem thm:fgrp-borsuk-ulam-two (Định lý Borsuk-Ulam cho mặt cầu)
+::: theorem thm:fgrp-borsuk-ulam-two (Định lý Borsuk-Ulam cho mặt cầu) {lean="none: chứng minh cần sự kiện một ánh xạ lẻ của đường tròn có bậc lẻ, mà thư viện này chưa phát biểu"}
 Với mỗi ánh xạ $f \colon S^2 \to \mathbb{R}^2$ có một điểm $x$ với $f(x) = f(-x)$.
 :::
 

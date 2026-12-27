@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/F4-formal-mathematics/00-front/01-f4-how-to-use.md
-source_hash: "1640d0b2"
+source_hash: "2bba8bab"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Mười một chương của cuốn sách này trong bốn phần. Một mũi t�
 
 F1 đã cho bạn cái nhìn đầu tiên về Lean: một mục ngắn ở cuối phần lớn các chương, và toàn bộ Chương 12. Ở đó bạn đã đọc và viết các chứng minh ngắn. Cuốn sách này đi xa hơn theo ba hướng. Nó cho thấy các đối tượng của Lean là gì: hạng thức, kiểu, mệnh đề, kiểu quy nạp, cấu trúc và lớp. Nó cho thấy cách làm việc trong một thư viện có hơn 100 000 định nghĩa và 250 000 định lý. Bạn học cách thư viện được sắp xếp, cách đặt tên trong đó, và cách tìm một bổ đề trong đó. Nó cho thấy một chứng minh hình thức lớn được lập kế hoạch và chia cho nhiều người như thế nào.
 
-Chứng minh hình thức nay đã là một phần của nghiên cứu. Chứng minh của giả thuyết Kepler về cách xếp các quả cầu, định lý bốn màu và một định lý trung tâm của toán học cô đặc đều đã được các trợ lý chứng minh kiểm tra. Mỗi cuốn sách về sau của bộ sách gắn các định lý của nó với các chứng minh Lean, và cuốn sách này dạy bạn đọc và viết các chứng minh đó.
+Chứng minh hình thức nay đã là một phần của nghiên cứu. Chứng minh của giả thuyết Kepler về cách xếp các quả cầu, định lý bốn màu và một định lý trung tâm của toán học cô đặc đều đã được các trợ lý chứng minh kiểm tra. Nhiều định lý của bộ sách này cũng có chứng minh trong Lean, và cuốn sách này dạy bạn đọc và viết những chứng minh như vậy.
 
 Học xong cuốn sách, bạn có thể:
 
@@ -47,7 +47,7 @@ Mỗi chương có cùng các phần.
 1. Một hình vẽ và một bài toán mà chương giải.
 2. Mục tiêu: những gì bạn làm được sau chương.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn trước mà chương dùng.
-4. Các mục. Mỗi mục đưa ra định nghĩa, ví dụ trong Lean và, ở chỗ có phát biểu về toán học, chứng minh. Một khung có tên “Lỗi hay gặp” nêu một lỗi dễ mắc.
+4. Các mục. Mỗi mục đưa ra định nghĩa, ví dụ trong Lean và, ở chỗ có phát biểu về toán học, chứng minh. Một khung có tên “Lỗi hay gặp” nêu một lỗi dễ mắc. Một khung có tên “Trong Lean”, ở một vài mục, cho biết tên của một phát biểu trong thư viện Lean của bộ sách và phát biểu đó theo cách Lean đọc.
 5. Các chương trình bằng ngôn ngữ Go, trong một vài chương. Mỗi chương trình cho thấy một phần của Lean hoạt động thế nào, ở dạng nhỏ: một bộ kiểm tra kiểu, một cuộc tìm kiếm thực thể, một dạng chuẩn cho đa thức. Các chương trình nằm trong thư mục `examples/F4` của mã nguồn cuốn sách, kèm các bài kiểm thử kiểm tra chúng.
 6. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 7. Ghi chú: lịch sử của các ý tưởng, chúng dẫn tới đâu, và các sách khác.

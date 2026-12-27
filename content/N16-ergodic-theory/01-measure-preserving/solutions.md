@@ -35,7 +35,7 @@ title: Solutions
 :::
 
 ::: answer chk:mps-constructions
-1. Let $\varphi : X' \to Y$ and $\psi : Y' \to Z$ be factor maps, and let $X'' = \{ x \in X' : \varphi(x) \in Y' \}$. Then $\mu(X'') = \nu(Y') = 1$. If $x \in X''$, then $Tx \in X'$ and $\varphi(Tx) = S\varphi(x) \in SY' \subseteq Y'$, so $Tx \in X''$. On $X''$ the map $\psi \circ \varphi$ commutes with the maps, and it sends $\mu$ to the measure of $Z$.
+1. Let $\varphi : X' \to Y$ and $\psi : Y' \to Z$ be factor maps, and let $X'' = \{ x \in X' : \varphi(x) \in Y' \}$. Then $\mu(X'') = \nu(Y') = 1$. If $x \in X''$, then $Tx \in X'$ and $\varphi(Tx) = S\varphi(x) \in SY' \subseteq Y'$, so $Tx \in X''$. On $X''$ the map $\psi \circ \varphi$ commutes with the maps of the two systems, and it sends $\mu$ to the measure of $Z$.
 2. It is the system itself, up to null sets. Let $T$ be a bijection of $X'$ with $\mu(X') = 1$. Almost every history has all coordinates in $X'$, and then $x_i = T^{-i}x_0$. So $\varphi$ is one-to-one on a set of full measure, and its inverse is $x \mapsto (x, T^{-1}x, T^{-2}x, \dots)$.
 3. The two-sided Bernoulli shift of $p$. A history is a sequence $x^{(0)}, x^{(1)}, \dots$ of points of $\Sigma_k$ with $\sigma x^{(i+1)} = x^{(i)}$. Each step adds one symbol on the left. So the histories are the two-sided sequences, and $x^{(i)}$ is the part that starts at the place $-i$. Under the two-sided measure $x^{(i)}$ has the law $\mu_p$, so part 1 of @thm:mps-natural-extension shows that the measures agree.
 :::
@@ -139,7 +139,7 @@ Let $T$ be the doubling map.
 
 *One-to-one.* Let $z = (x, y)$, and let $\varepsilon_1, \varepsilon_2, \dots$ be the binary digits of $y$, with $\varepsilon_1 = \lfloor 2y \rfloor$ and so on. The formula for $B^{-1}$ deletes the first digit of the second coordinate and puts it in front of the first coordinate. So the coordinates $x_n = \Phi(z)_n$ satisfy $x_0 = x$ and $x_n = \frac{x_{n-1} + \varepsilon_n}{2}$, and $\varepsilon_n = \lfloor 2 x_n \rfloor$. Hence $\Phi(z)$ determines $x$ and all digits of $y$.
 
-*The image.* The digits $\lfloor 2y \rfloor, \dots$ of a number $y \in [0, 1)$ are not all $1$ from some place on, and each other sequence of digits belongs to exactly one $y$. So the image of $\Phi$ is the Borel set of the histories for which the digits $\lfloor 2 x_n \rfloor$ are not all $1$ from some place on. It has the measure $\widehat{\mu}(\Phi[0,1)^2) = m([0, 1)^2) = 1$. The inverse $x_0$, $y = \sum_{n \ge 1} \lfloor 2 x_n \rfloor 2^{-n}$ is measurable.
+*The image.* The digits $\lfloor 2y \rfloor, \dots$ of a number $y \in [0, 1)$ are not all $1$ from some place on, and each other sequence of digits belongs to exactly one $y$. So the image of $\Phi$ is the Borel set of the histories for which the digits $\lfloor 2 x_n \rfloor$ are not all $1$ from some place on. It has the measure $\widehat{\mu}(\Phi[0,1)^2) = m([0, 1)^2) = 1$. The inverse, which maps a history to $(x_0, y)$ with $y = \sum_{n \ge 1} \lfloor 2 x_n \rfloor 2^{-n}$, is measurable.
 :::
 
 ::: solution exr:mps-piecewise-linear
@@ -156,7 +156,7 @@ and $T$ keeps $\rho \, dm$ by @prop:mps-transfer. For the golden map this is the
 *The laws $\omega_z$.* Let $H$ be the set of the $z = x + iy$ with $y > 0$. The density of $\omega_z$ is $P_z(t) = - \frac1\pi \operatorname{Im} \frac{1}{z - t}$, and its integral over $\mathbb{R}$ is $1$. For $z \in H$ the number $Tz = z - \frac1z$ has the imaginary part $y + \frac{y}{\lvert z \rvert^2} > 0$, so $T$ maps $H$ into $H$.
 
 *The law of $T$ under $\omega_z$ is $\omega_{Tz}$.* Fix $s \in \mathbb{R}$ and let $t_1, t_2$ be the real roots of $t - \frac1t = s$, so $t_1 t_2 = -1$. For $w \in H$,
-$$ \frac{1}{Tw - s} = \frac{w}{w^2 - sw - 1} = \frac{w}{(w - t_1)(w - t_2)} = \frac{r_1}{w - t_1} + \frac{r_2}{w - t_2} , \qquad r_1 = \frac{t_1}{t_1 - t_2} = \frac{t_1}{t_1 + t_1^{-1}} = \frac{1}{1 + t_1^{-2}} . $$
+$$ \begin{gathered} \frac{1}{Tw - s} = \frac{w}{w^2 - sw - 1} = \frac{w}{(w - t_1)(w - t_2)} = \frac{r_1}{w - t_1} + \frac{r_2}{w - t_2} , \\ r_1 = \frac{t_1}{t_1 - t_2} = \frac{t_1}{t_1 + t_1^{-1}} = \frac{1}{1 + t_1^{-2}} . \end{gathered} $$
 So $r_1 = \frac{1}{T'(t_1)}$, and in the same way $r_2 = \frac{1}{T'(t_2)}$. Take $- \frac1\pi$ times the imaginary part at $w = z$. This gives $P_{Tz}(s) = \sum_{Tt = s} \frac{P_z(t)}{T'(t)}$. By @prop:mps-transfer the right side is the density of $T_*\omega_z$.
 
 *The function $u$.* Let $T^{-1}A = A$ and $u(z) = \omega_z(A)$ for $z \in H$. Then $u(Tz) = \omega_z(T^{-1}A) = u(z)$. We show that $u$ is constant.

@@ -12,6 +12,9 @@ $$ A y - \theta y \perp \mathcal{K} . $$
 With $y = V s$ the condition reads $V^{\mathsf T} A V s = \theta s$, so $\theta$ is an eigenvalue of the $k \times k$ matrix $V^{\mathsf T} A V$ and $s$ is an eigenvector. Each such $\theta$ is a **Ritz value** of $A$ for $\mathcal{K}$, and $y$ is a **Ritz vector**.
 :::
 
+::: lean def:arn-ritz
+:::
+
 For the Krylov subspace with the Arnoldi basis, $V_k^{\mathsf T} A V_k = H_k$ by @thm:arn-arnoldi-relation. So the Ritz values are the eigenvalues of the small Hessenberg matrix $H_k$, which the QR algorithm of Chapter 7 computes in $O(k^{3})$ flops. If $A$ is symmetric, then $H_k$ is symmetric, the Ritz values are real, and $\theta = y^{\mathsf T} A y / y^{\mathsf T} y$ is the Rayleigh quotient of its Ritz vector. They then lie in $[\lambda_{\min}, \lambda_{\max}]$.
 
 The Ritz vectors are never formed until we need them. The residual of a Ritz pair comes from the small matrix, at no extra cost.
@@ -29,13 +32,16 @@ Let $A$ be symmetric with orthonormal eigenvectors $u_i$ and eigenvalues $\lambd
 $$ \lVert A y - \theta y \rVert^{2} = \sum_i c_i^{2} (\lambda_i - \theta)^{2} \ge \min_i (\lambda_i - \theta)^{2} . $$
 :::
 
+::: lean prop:arn-residual
+:::
+
 Programs stop when the residual of each wanted Ritz pair is below a tolerance times $\lvert \theta \rvert$.
 
 ## The best monic polynomial
 
 Every vector of $\mathcal{K}_k(A, v_1)$ has the form $q(A) v_1$ with $q$ a polynomial of degree less than $k$. The Ritz values have a description by polynomials, which is the basis of all the convergence results of this chapter.
 
-::: theorem thm:arn-minimal (The characteristic polynomial of $H_k$ is optimal)
+::: theorem thm:arn-minimal (The characteristic polynomial of $H_k$ is optimal) {lean="none: the proof uses the Arnoldi relation, thm:arn-arnoldi-relation, which is also not stated"}
 Suppose the Arnoldi process runs $k$ steps without stopping, and let $p_k(t) = \det(t I - H_k)$. Then for every monic polynomial $p$ of degree $k$,
 $$ \lVert p_k(A) v_1 \rVert \le \lVert p(A) v_1 \rVert , $$
 with equality only for $p = p_k$. Moreover $p_k(A) v_1 = (h_{21} h_{32} \cdots h_{k + 1, k}) \, v_{k + 1}$.

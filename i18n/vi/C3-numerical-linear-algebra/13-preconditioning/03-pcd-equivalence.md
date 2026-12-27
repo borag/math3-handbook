@@ -1,7 +1,7 @@
 ---
 title: Tương đương phổ và chia tỉ lệ đường chéo
 source: content/C3-numerical-linear-algebra/13-preconditioning/03-pcd-equivalence.md
-source_hash: "782301c3"
+source_hash: "bb3e6237"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ reviewed_by: ""
 ::: definition def:pcd-spectral-equivalence (Tương đương phổ)
 Cho $A$ và $M$ đối xứng xác định dương cấp $n$. Chúng **tương đương phổ** với các hằng số $0 < c_1 \le c_2$ nếu
 $$ c_1 \, x^{\mathsf T} M x \le x^{\mathsf T} A x \le c_2 \, x^{\mathsf T} M x \quad \text{for all } x \in \mathbb{R}^{n} . $$ {#eq:pcd-equivalence}
+:::
+
+::: lean def:pcd-spectral-equivalence
 :::
 
 Với một cặp đơn lẻ, luôn tồn tại một số hằng số như vậy. Định nghĩa có ý nghĩa thật sự với một họ $A_h$, $M_h$ đánh chỉ số theo bước lưới, khi $c_1$ và $c_2$ không phụ thuộc vào $h$.
@@ -27,6 +30,9 @@ $$ \frac{x^{\mathsf T} A x}{x^{\mathsf T} M x} = \frac{y^{\mathsf T} \hat{A} y}{
 và $y$ chạy qua mọi vectơ khác không khi $x$ chạy qua mọi vectơ khác không. Thương Rayleigh của ma trận đối xứng $\hat{A}$ đạt giá trị nhỏ nhất $\lambda_{\min}(\hat{A})$ và giá trị lớn nhất $\lambda_{\max}(\hat{A})$ tại các vectơ riêng. Vậy @eq:pcd-equivalence đúng khi và chỉ khi $c_1 \le \lambda_{\min}(\hat{A})$ và $\lambda_{\max}(\hat{A}) \le c_2$.
 :::
 
+::: lean thm:pcd-equivalence
+:::
+
 Ví dụ: cho $A$ là $h^{2}$ nhân với ma trận 5 điểm của $-\nabla \cdot (a \nabla u)$ với $a_{\min} \le a(x, y) \le a_{\max}$, trong đó $a$ được lấy tại trung điểm của mỗi cạnh. Khi đó $x^{\mathsf T} A x$ là tổng của các số hạng $a_e (x_i - x_j)^{2}$ theo các cạnh $e$, cộng với các số hạng biên $a_e x_i^{2}$. Với $M$ là ma trận ứng với $a = 1$, mọi số hạng so sánh được với nhau, và $\kappa(M^{-1} A) \le a_{\max} / a_{\min}$ với mọi $h$. Khi đó một bộ giải nhanh cho toán tử Laplace là một bộ tiền điều kiện cho mọi $A$ như vậy.
 
 Phản ví dụ: các phân tích không đầy đủ của @sec:pcd-incomplete không tương đương phổ với $A$ đều theo $h$. $\kappa$ của chúng tăng khi $h$ giảm (@fig:pcd-kappa-h). Phương pháp đa lưới cho các hằng số đều, và C10 Phương trình đạo hàm riêng số xây dựng nó.
@@ -35,7 +41,7 @@ Phản ví dụ: các phân tích không đầy đủ của @sec:pcd-incomplete 
 
 Bộ tiền điều kiện rẻ nhất là một ma trận đường chéo $M = D$. Với PCG, $D^{-1/2} A D^{-1/2}$ đóng vai trò của $\hat{A}$. Khi $D = \operatorname{diag}(A)$, đây là phép chia tỉ lệ Jacobi, và nó cho một ma trận có đường chéo bằng 1. Trên bài toán mẫu nó không thay đổi gì, vì đường chéo là hằng (@pit:itm-jacobi-constant). Trên một ma trận bị chia tỉ lệ tồi, nó có thể thay đổi tất cả. Van der Sluis đã chứng minh rằng không có ma trận đường chéo nào khác làm tốt hơn nhiều [@vandersluis1969].
 
-::: theorem thm:pcd-van-der-sluis (Van der Sluis)
+::: theorem thm:pcd-van-der-sluis (Van der Sluis) {lean="none: chứng minh chặn các giá trị riêng cực biên của ma trận đã co giãn bởi số phần tử khác không trong một hàng, và Mathlib không có đặc trưng minimax của các giá trị riêng"}
 Cho $A$ đối xứng xác định dương với nhiều nhất $q$ phần tử khác không trên mỗi hàng, và $D = \operatorname{diag}(A)$. Khi đó
 $$ \kappa ( D^{-1/2} A D^{-1/2} ) \le q \min_{E} \kappa ( E A E ) , $$ {#eq:pcd-van-der-sluis}
 trong đó $E$ chạy qua các ma trận đường chéo dương.

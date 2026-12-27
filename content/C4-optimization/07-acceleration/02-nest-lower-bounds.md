@@ -14,6 +14,9 @@ $$ x_0 + \operatorname{span} \{ \nabla f(y_0), \dots, \nabla f(y_{k-1}) \} . $$ 
 The coefficients of the combination may depend on everything the method has seen, in any way.
 :::
 
+::: lean def:nest-first-order-model
+:::
+
 Gradient descent with any steps fits the definition, with $y_k = x_k$, and so do the heavy ball of @def:nest-heavy-ball and Nesterov's method. A preconditioned method does not fit, but Nemirovski and Yudin show bounds of the same order for every deterministic method that uses only values and gradients [@nemirovski1983].
 
 For a quadratic with the gradient $A x - b$, the set @eq:nest-krylov is $x_0$ plus the [[krylov-subspace|Krylov subspace]] $\mathcal{K}_k(A, r_0)$ of the residual $r_0 = b - A x_0$ (@def:nla-krylov-subspace). The [[conjugate-gradient|conjugate gradient method]] picks the best point of this set in the A-norm (@thm:nla-cg-optimal).
@@ -27,6 +30,7 @@ The bound comes from a chain: each coordinate is coupled to its two neighbours, 
 ::: proposition prop:nest-worst-function (The worst function) {lean="none: the eigenvalue bounds and the formula for the minimizer of this quadratic need long matrix algebra"}
 Let $L > 0$ and $n \ge 1$, and let
 $$ f_n(x) = \frac{L}{4} \Big( \frac12 \Big( x_1^2 + \sum_{i=1}^{n-1} (x_i - x_{i+1})^2 + x_n^2 \Big) - x_1 \Big) , \qquad x \in \mathbb{R}^n . $$ {#eq:nest-worst}
+
 1. $f_n(x) = \frac12 x^{\mathsf T} A_n x - b^{\mathsf T} x$, where $A_n = \frac{L}{4} T_n$, the matrix $T_n$ is tridiagonal with $2$ on the diagonal and $-1$ beside it, and $b = \frac{L}{4} e_1$.
 2. $0 \le x^{\mathsf T} A_n x \le L \lVert x \rVert^2$ for all $x$, so $f_n$ is convex and L-smooth.
 3. The unique minimizer is $x^*_i = 1 - \frac{i}{n+1}$ for $i = 1, \dots, n$, and $f_n^* = \frac{L}{8} \big( \frac{1}{n+1} - 1 \big)$.

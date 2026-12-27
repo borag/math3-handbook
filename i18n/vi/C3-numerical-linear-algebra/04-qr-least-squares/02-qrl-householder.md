@@ -1,7 +1,7 @@
 ---
 title: Các phép phản xạ Householder
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/02-qrl-householder.md
-source_hash: "d77cc4a1"
+source_hash: "9377a0a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Sau vòng lặp, tam giác trên của $A$ chứa $R$, và phần bên dưới �
 QR Householder của một ma trận $6 \times 4$. Mỗi ô cho thấy ma trận sau thêm một phép phản xạ. Các phần tử mà phép phản xạ thay đổi được tô (màu nhấn), các số 0 mà nó tạo ra để rỗng và ghi 0, các số 0 tạo ra trước đó để rỗng, và các phần tử mà nó không chạm tới có màu xám. Phép phản xạ $k$ thay đổi các hàng $k$ tới 6 của các cột $k$ tới 4.
 :::
 
-::: proposition prop:qrl-householder-cost (Chi phí của QR Householder)
+::: proposition prop:qrl-householder-cost (Chi phí của QR Householder) {lean="none: một phép đếm flop tới bậc đầu, và cuốn sách không có mô hình chi phí của thuật toán trong Lean"}
 QR Householder của một ma trận $m \times n$, $m \ge n$, tốn $2 m n^{2} - \tfrac{2}{3} n^{3}$ flop tính tới bậc cao nhất. Lập $n$ cột đầu của $Q$ từ các vectơ đã lưu tốn thêm $2 m n^{2} - \tfrac{2}{3} n^{3}$ flop.
 :::
 
@@ -59,6 +59,9 @@ Mỗi phép phản xạ là một phép toán cấp 2, với 4 flop cho mỗi ph
 Cho $Q = H_1 H_2 \cdots H_b$ là một tích các phép phản xạ Householder $H_k = I - \beta_k v_k v_k^{\mathsf T}$ cấp $m$. Một **biểu diễn WY** của $Q$ là một cặp ma trận $m \times b$ là $W$ và $Y$ với $Q = I - W Y^{\mathsf T}$. Dạng WY gọn là $Q = I - Y T Y^{\mathsf T}$ với $Y = [v_1 \; \cdots \; v_b]$ và $T$ tam giác trên cấp $b$.
 :::
 
+::: lean def:qrl-wy
+:::
+
 ::: proposition prop:qrl-wy (Dạng WY gọn)
 Cho $Y_1 = [v_1]$ và $T_1 = [\beta_1]$. Với $k = 2, \dots, b$ cho $Y_k = [Y_{k - 1} \; v_k]$ và
 $$ T_k = \begin{pmatrix} T_{k - 1} & -\beta_k T_{k - 1} Y_{k - 1}^{\mathsf T} v_k \\ 0 & \beta_k \end{pmatrix} . $$ {#eq:qrl-wy}
@@ -71,6 +74,9 @@ $$ Q_{k - 1} H_k = (I - Y T Y^{\mathsf T})(I - \beta_k v_k v_k^{\mathsf T}) = I 
 Đặt $z = -\beta_k T Y^{\mathsf T} v_k$. Tích khối
 $$ \begin{pmatrix} Y & v_k \end{pmatrix} \begin{pmatrix} T & z \\ 0 & \beta_k \end{pmatrix} \begin{pmatrix} Y^{\mathsf T} \\ v_k^{\mathsf T} \end{pmatrix} = Y T Y^{\mathsf T} + Y z v_k^{\mathsf T} + \beta_k v_k v_k^{\mathsf T} $$
 có $Y z v_k^{\mathsf T} = -\beta_k Y T Y^{\mathsf T} v_k v_k^{\mathsf T}$. Vậy $I$ trừ tích này là $Q_{k - 1} H_k$. Mẫu số 0 của $Y_b$ là mẫu của các cột của nó.
+:::
+
+::: lean prop:qrl-wy
 :::
 
 Để áp dụng $Q^{\mathsf T} = I - Y T^{\mathsf T} Y^{\mathsf T}$ cho khối còn lại $C$ cỡ $m \times p$, tính $Y^{\mathsf T} C$, rồi $T^{\mathsf T}$ nhân với kết quả, rồi $C - Y(\cdot)$. Đây là ba tích ma trận với khoảng $4 m b p$ flop, đúng số flop của $b$ phép phản xạ riêng rẽ. QR khối trong LAPACK phân tích một dải cột gồm $b$ cột, dựng $T$ theo @eq:qrl-wy, và cập nhật phần còn lại bằng các tích này. Với $b = 4$ phép phản xạ cấp 12, $Y$ và $T$ chứa $38 + 10 = 48$ số thay cho 144 phần tử của $Q$.

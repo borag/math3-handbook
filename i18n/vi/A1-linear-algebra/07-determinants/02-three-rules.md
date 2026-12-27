@@ -1,7 +1,7 @@
 ---
 title: Ba quy tắc
 source: content/A1-linear-algebra/07-determinants/02-three-rules.md
-source_hash: "24d9facc"
+source_hash: "7782a1f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Một hàm định thức cho các ma trận cỡ $n \times n$ là một quy t�
 3. $D(I) = 1$.
 
 Theo @thm:det-unique, với mỗi $n$ có đúng một hàm định thức. Giá trị của nó tại $A$ là **định thức** của $A$, ký hiệu $\det A$ hoặc $|A|$.
+:::
+
+::: lean def:determinant
 :::
 
 Trong cách viết với hai gạch đứng, các hàng được đặt giữa hai đường thẳng đứng: $\begin{vmatrix} a & b \\ c & d \end{vmatrix} = \det \begin{bmatrix} a & b \\ c & d \end{bmatrix}$. Với $n = 1$, hàm định thức duy nhất là $D([a]) = a$, vì theo quy tắc 1 và 3 ta có $D([a]) = a\,D([1]) = a$.
@@ -45,13 +48,16 @@ Cho $D$ là một hàm định thức, và $A$ là một ma trận cỡ $n \time
 :::
 
 ::: proof
-1. Một hàng bằng không thì bằng $0$ nhân với chính nó, nên theo quy tắc 1, $D(A) = 0 \cdot D(A) = 0$.
+*Phần 1.* Một hàng bằng không thì bằng $0$ nhân với chính nó, nên theo quy tắc 1, $D(A) = 0 \cdot D(A) = 0$.
 
-3. Theo quy tắc 1 cho hàng $i$, $D(\dots, \mathbf{r}_i + c\mathbf{r}_j, \dots, \mathbf{r}_j, \dots) = D(\dots, \mathbf{r}_i, \dots, \mathbf{r}_j, \dots) + c\, D(\dots, \mathbf{r}_j, \dots, \mathbf{r}_j, \dots)$. Ma trận cuối cùng có hàng $j$ ở hai vị trí, nên theo quy tắc 2, giá trị của nó bằng 0.
+*Phần 3.* Theo quy tắc 1 cho hàng $i$, $D(\dots, \mathbf{r}_i + c\mathbf{r}_j, \dots, \mathbf{r}_j, \dots) = D(\dots, \mathbf{r}_i, \dots, \mathbf{r}_j, \dots) + c\, D(\dots, \mathbf{r}_j, \dots, \mathbf{r}_j, \dots)$. Ma trận cuối cùng có hàng $j$ ở hai vị trí, nên theo quy tắc 2, giá trị của nó bằng 0.
 
-2. Ta chỉ viết hàng $i$ và hàng $j$, vì các hàng khác giữ cố định. Ma trận có $\mathbf{r}_i + \mathbf{r}_j$ ở cả hai vị trí có hai hàng bằng nhau. Theo quy tắc 2, rồi theo quy tắc 1 ở cả hai vị trí,
+*Phần 2.* Ta chỉ viết hàng $i$ và hàng $j$, vì các hàng khác giữ cố định. Ma trận có $\mathbf{r}_i + \mathbf{r}_j$ ở cả hai vị trí có hai hàng bằng nhau. Theo quy tắc 2, rồi theo quy tắc 1 ở cả hai vị trí,
 $$ 0 = D(\mathbf{r}_i + \mathbf{r}_j, \mathbf{r}_i + \mathbf{r}_j) = D(\mathbf{r}_i, \mathbf{r}_i) + D(\mathbf{r}_i, \mathbf{r}_j) + D(\mathbf{r}_j, \mathbf{r}_i) + D(\mathbf{r}_j, \mathbf{r}_j) . $$
 Số hạng đầu và số hạng cuối bằng 0 theo quy tắc 2. Vậy $D(\mathbf{r}_j, \mathbf{r}_i) = -D(\mathbf{r}_i, \mathbf{r}_j)$.
+:::
+
+::: lean prop:axiom-consequences
 :::
 
 Phép biến đổi hàng thứ ba của Chương 2, $R_i \to cR_i$ với $c \neq 0$, nhân $D$ với $c$; đó chính là quy tắc 1. Vậy mỗi phép biến đổi hàng nhân giá trị của $D$ với một số không phụ thuộc vào $D$: với $-1$, với $c$, hoặc với $1$. Phần 3 chính là phép trượt của @fig:shear-preserves-area, giờ đây với mọi cỡ.

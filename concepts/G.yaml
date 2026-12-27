@@ -12757,3 +12757,309 @@
     vi: [các phép lộn mặt cầu]
   home: G9/11-immersions-h-principle/07-hpri-immersions
   prerequisites: [regular-homotopy, smale-hirsch-theorem]
+- id: symplectic-complement
+  term:
+    en: symplectic complement
+    vi: phần bù symplectic
+  forms:
+    en: [symplectic complements]
+    vi: [các phần bù symplectic]
+  home: G16/01-linear-algebra/02-slin-subspaces
+  prerequisites: [symplectic-basis, alternating-form]
+- id: isotropic-subspace-symplectic
+  term:
+    en: isotropic subspace of a symplectic space
+    vi: không gian con đẳng hướng của không gian symplectic
+  forms:
+    en: [isotropic subspaces of a symplectic space, isotropic subspace, isotropic subspaces]
+    vi: [các không gian con đẳng hướng của không gian symplectic, không gian con đẳng hướng, các không gian con đẳng hướng]
+  home: G16/01-linear-algebra/02-slin-subspaces
+  prerequisites: [symplectic-complement]
+- id: coisotropic-subspace
+  term:
+    en: coisotropic subspace
+    vi: không gian con đối đẳng hướng
+  forms:
+    en: [coisotropic subspaces]
+    vi: [các không gian con đối đẳng hướng]
+  home: G16/01-linear-algebra/02-slin-subspaces
+  prerequisites: [symplectic-complement]
+- id: lagrangian-subspace
+  term:
+    en: Lagrangian subspace
+    vi: không gian con Lagrange
+  forms:
+    en: [Lagrangian subspaces]
+    vi: [các không gian con Lagrange]
+  home: G16/01-linear-algebra/02-slin-subspaces
+  prerequisites: [isotropic-subspace-symplectic, coisotropic-subspace]
+- id: real-symplectic-group
+  term:
+    en: symplectic group
+    vi: nhóm symplectic
+  forms:
+    en: [symplectic groups]
+    vi: [các nhóm symplectic]
+  home: G16/01-linear-algebra/03-slin-group
+  prerequisites: [symplectic-basis]
+- id: tame-complex-structure
+  term:
+    en: tamed complex structure
+    vi: cấu trúc phức bị thuần hóa
+  forms:
+    en: [tamed complex structures]
+    vi: [các cấu trúc phức bị thuần hóa]
+  home: G16/01-linear-algebra/04-slin-compatible
+  prerequisites: [real-symplectic-group]
+- id: compatible-complex-structure
+  term:
+    en: compatible complex structure
+    vi: cấu trúc phức tương thích
+  forms:
+    en: [compatible complex structures]
+    vi: [các cấu trúc phức tương thích]
+  home: G16/01-linear-algebra/04-slin-compatible
+  prerequisites: [tame-complex-structure, inner-product]
+- id: maslov-index
+  term:
+    en: Maslov index
+    vi: chỉ số Maslov
+  forms:
+    en: [Maslov indices]
+    vi: [các chỉ số Maslov]
+  home: G16/01-linear-algebra/05-slin-topology
+  prerequisites: [real-symplectic-group, fundamental-group]
+- id: lagrangian-grassmannian
+  term:
+    en: Lagrangian Grassmannian
+    vi: đa tạp Grassmann Lagrange
+  forms:
+    en: [Lagrangian Grassmannians]
+    vi: [các đa tạp Grassmann Lagrange]
+  home: G16/01-linear-algebra/06-slin-lagrangian-grassmannian
+  prerequisites: [lagrangian-subspace]
+- id: williamson-normal-form
+  term:
+    en: Williamson normal form
+    vi: dạng chuẩn Williamson
+  forms:
+    en: [Williamson normal forms]
+    vi: [các dạng chuẩn Williamson]
+  home: G16/01-linear-algebra/07-slin-williamson
+  prerequisites: [real-symplectic-group, quadratic-form]
+- id: linear-symplectic-width
+  term:
+    en: linear symplectic width
+    vi: bề rộng symplectic tuyến tính
+  forms:
+    en: [linear symplectic widths, linear width]
+    vi: [các bề rộng symplectic tuyến tính, bề rộng tuyến tính]
+  home: G16/01-linear-algebra/08-slin-nonsqueezing
+  prerequisites: [real-symplectic-group]
+- id: symplectomorphism
+  term:
+    en: symplectomorphism
+    vi: vi phôi symplectic
+  forms:
+    en: [symplectomorphisms]
+    vi: [các vi phôi symplectic]
+  home: G16/02-darboux-moser/02-darb-examples
+  prerequisites: [symplectic-form, canonical-transformation]
+- id: symplectic-submanifold
+  term:
+    en: symplectic submanifold
+    vi: đa tạp con symplectic
+  forms:
+    en: [symplectic submanifolds]
+    vi: [các đa tạp con symplectic]
+  home: G16/02-darboux-moser/02-darb-examples
+  prerequisites: [symplectic-form, embedded-submanifold]
+- id: fubini-study-form
+  term:
+    en: Fubini-Study form
+    vi: dạng Fubini-Study
+  forms:
+    en: [Fubini-Study forms]
+    vi: [các dạng Fubini-Study]
+  home: G16/02-darboux-moser/02-darb-examples
+  prerequisites: [symplectic-form, complex-projective-space]
+- id: kodaira-thurston-manifold
+  term:
+    en: Kodaira-Thurston manifold
+    vi: đa tạp Kodaira-Thurston
+  forms:
+    en: [Kodaira-Thurston manifolds]
+    vi: [các đa tạp Kodaira-Thurston]
+  home: G16/02-darboux-moser/03-darb-topology
+  prerequisites: [symplectic-form, betti-number]
+- id: moser-method
+  term:
+    en: Moser's method
+    vi: phương pháp Moser
+  forms:
+    en: [Moser method]
+    vi: [phương pháp của Moser]
+  home: G16/02-darboux-moser/04-darb-moser
+  prerequisites: [symplectic-form, lie-derivative]
+- id: darboux-theorem-symplectic
+  term:
+    en: Darboux theorem
+    vi: định lý Darboux
+  forms:
+    en: [Darboux's theorem]
+    vi: [định lý của Darboux]
+  home: G16/02-darboux-moser/05-darb-darboux
+  prerequisites: [moser-method]
+- id: darboux-chart
+  term:
+    en: Darboux chart
+    vi: bản đồ Darboux
+  forms:
+    en: [Darboux charts, Darboux coordinates]
+    vi: [các bản đồ Darboux, tọa độ Darboux]
+  home: G16/02-darboux-moser/05-darb-darboux
+  prerequisites: [darboux-theorem-symplectic, canonical-coordinates]
+- id: symplectic-vector-field
+  term:
+    en: symplectic vector field
+    vi: trường vectơ symplectic
+  forms:
+    en: [symplectic vector fields, symplectic field, symplectic fields]
+    vi: [các trường vectơ symplectic, trường symplectic]
+  home: G16/03-hamiltonian-flows/02-hflw-fields
+  prerequisites: [symplectic-form, hamiltonian-vector-field]
+- id: hamiltonian-diffeomorphism
+  term:
+    en: Hamiltonian diffeomorphism
+    vi: vi phôi Hamilton
+  forms:
+    en: [Hamiltonian diffeomorphisms]
+    vi: [các vi phôi Hamilton]
+  home: G16/03-hamiltonian-flows/03-hflw-time
+  prerequisites: [hamiltonian-vector-field, symplectomorphism]
+- id: hamiltonian-diffeomorphism-group
+  term:
+    en: group of Hamiltonian diffeomorphisms
+    vi: nhóm các vi phôi Hamilton
+  forms:
+    en: [groups of Hamiltonian diffeomorphisms]
+    vi: [nhóm vi phôi Hamilton]
+  home: G16/03-hamiltonian-flows/03-hflw-time
+  prerequisites: [hamiltonian-diffeomorphism, normal-subgroup]
+- id: flux-homomorphism
+  term:
+    en: flux homomorphism
+    vi: đồng cấu thông lượng
+  forms:
+    en: [flux homomorphisms]
+    vi: [các đồng cấu thông lượng]
+  home: G16/03-hamiltonian-flows/04-hflw-flux
+  prerequisites: [symplectic-vector-field, de-rham-cohomology, group-homomorphism]
+- id: characteristic-foliation-hypersurface
+  term:
+    en: characteristic foliation of a hypersurface
+    vi: phân lá đặc trưng của siêu mặt
+  forms:
+    en: [characteristic foliations of hypersurfaces]
+    vi: [các phân lá đặc trưng của siêu mặt]
+  home: G16/03-hamiltonian-flows/06-hflw-levels
+  prerequisites: [symplectic-form, symplectic-complement]
+- id: poisson-manifold
+  term:
+    en: Poisson manifold
+    vi: đa tạp Poisson
+  forms:
+    en: [Poisson manifolds]
+    vi: [các đa tạp Poisson]
+  home: G16/03-hamiltonian-flows/07-hflw-poisson
+  prerequisites: [poisson-bracket]
+- id: lie-poisson-bracket
+  term:
+    en: Lie-Poisson bracket
+    vi: móc Lie-Poisson
+  forms:
+    en: [Lie-Poisson brackets]
+    vi: [các móc Lie-Poisson]
+  home: G16/03-hamiltonian-flows/07-hflw-poisson
+  prerequisites: [poisson-manifold, lie-algebra]
+- id: lagrangian-submanifold
+  term:
+    en: Lagrangian submanifold
+    vi: đa tạp con Lagrange
+  forms:
+    en: [Lagrangian submanifolds]
+    vi: [các đa tạp con Lagrange]
+  home: G16/04-lagrangian-submanifolds/02-lagr-definition
+  prerequisites: [lagrangian-subspace, symplectic-form, embedded-submanifold]
+- id: product-torus-lagrangian
+  term:
+    en: Lagrangian product torus
+    vi: xuyến tích Lagrange
+  forms:
+    en: [Lagrangian product tori]
+    vi: [các xuyến tích Lagrange]
+  home: G16/04-lagrangian-submanifolds/02-lagr-definition
+  prerequisites: [lagrangian-submanifold]
+- id: isotropic-submanifold
+  term:
+    en: isotropic submanifold
+    vi: đa tạp con đẳng hướng
+  forms:
+    en: [isotropic submanifolds]
+    vi: [các đa tạp con đẳng hướng]
+  home: G16/04-lagrangian-submanifolds/02-lagr-definition
+  prerequisites: [symplectic-form, symplectic-complement, embedded-submanifold]
+- id: coisotropic-submanifold
+  term:
+    en: coisotropic submanifold
+    vi: đa tạp con đối đẳng hướng
+  forms:
+    en: [coisotropic submanifolds]
+    vi: [các đa tạp con đối đẳng hướng]
+  home: G16/04-lagrangian-submanifolds/02-lagr-definition
+  prerequisites: [symplectic-form, symplectic-complement, embedded-submanifold]
+- id: conormal-bundle
+  term:
+    en: conormal bundle
+    vi: phân thớ đối pháp
+  forms:
+    en: [conormal bundles]
+    vi: [các phân thớ đối pháp]
+  home: G16/04-lagrangian-submanifolds/03-lagr-cotangent
+  prerequisites: [cotangent-bundle, embedded-submanifold]
+- id: weinstein-neighborhood-theorem
+  term:
+    en: Weinstein neighborhood theorem
+    vi: định lý lân cận Weinstein
+  forms:
+    en: ["Weinstein's neighborhood theorem"]
+    vi: [định lý lân cận của Weinstein]
+  home: G16/04-lagrangian-submanifolds/04-lagr-weinstein
+  prerequisites: [lagrangian-submanifold, cotangent-bundle, tubular-neighbourhood]
+- id: exact-lagrangian
+  term:
+    en: exact Lagrangian submanifold
+    vi: đa tạp con Lagrange khớp
+  forms:
+    en: [exact Lagrangian submanifolds]
+    vi: [các đa tạp con Lagrange khớp]
+  home: G16/04-lagrangian-submanifolds/07-lagr-exact
+  prerequisites: [lagrangian-submanifold, tautological-one-form, exact-form]
+- id: whitney-sphere
+  term:
+    en: Whitney sphere
+    vi: mặt cầu Whitney
+  forms:
+    en: [Whitney spheres]
+    vi: [các mặt cầu Whitney]
+  home: G16/04-lagrangian-submanifolds/07-lagr-exact
+  prerequisites: [exact-lagrangian, immersion]
+- id: maslov-class
+  term:
+    en: Maslov class
+    vi: lớp Maslov
+  forms:
+    en: [Maslov classes]
+    vi: [các lớp Maslov]
+  home: G16/04-lagrangian-submanifolds/08-lagr-area-class
+  prerequisites: [lagrangian-submanifold, maslov-index, de-rham-cohomology]

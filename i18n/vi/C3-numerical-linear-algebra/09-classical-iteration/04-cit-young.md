@@ -1,7 +1,7 @@
 ---
 title: Lý thuyết SOR của Young
 source: content/C3-numerical-linear-algebra/09-classical-iteration/04-cit-young.md
-source_hash: "b7ddbc1c"
+source_hash: "0f6a5796"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ C1 đã cho tham số SOR tốt nhất với bài toán mẫu (@prop:itm-optimal
 Một ma trận vuông $A$ có **tính chất A** nếu tập các chỉ số của nó tách thành hai tập $S_1$ và $S_2$ sao cho $a_{ij} \ne 0$ với $i \ne j$ kéo theo $i$ và $j$ nằm trong hai tập khác nhau.
 :::
 
+::: lean def:cit-property-a
+:::
+
 Vậy $A$ có tính chất A khi đồ thị của $A$ là đồ thị hai phía (@def:bipartite-graph). Với lưới, tô điểm $(i, j)$ màu đỏ khi $i + j$ chẵn và màu đen khi $i + j$ lẻ, như trên bàn cờ. Mỗi điểm kề của một điểm đỏ là điểm đen, nên ma trận 5 điểm có tính chất A. **Thứ tự đỏ đen** đánh số tất cả các điểm đỏ trước rồi đến tất cả các điểm đen.
 
 ::: definition def:cit-consistently-ordered (Thứ tự nhất quán)
 Cho $A = D - L - U$ với $D$ khả nghịch. Với mọi số phức $\alpha \ne 0$, đặt
 $$ J(\alpha) = \alpha D^{-1} L + \alpha^{-1} D^{-1} U . $$
 Ma trận $A$ được **sắp thứ tự nhất quán** nếu các trị riêng của $J(\alpha)$, kể cả bội, không phụ thuộc vào $\alpha$.
+:::
+
+::: lean def:cit-consistently-ordered
 :::
 
 Ở đây $J(1) = G_J$. Với $\alpha = -1$ ta được $J(-1) = -G_J$, nên các trị riêng của $G_J$ đi theo cặp $\pm \mu$ với một ma trận sắp thứ tự nhất quán. Đó là tính đối xứng của @fig:cit-jacobi-spectrum. Khác với tính chất A, thứ tự nhất quán phụ thuộc vào thứ tự của các ẩn.
@@ -36,6 +42,9 @@ $$ P \, G_J \, P^{-1} = \begin{pmatrix} 0 & \alpha^{-1} D_1^{-1} C \\ \alpha D_2
 nên $J(\alpha)$ đồng dạng với $G_J$.
 :::
 
+::: lean prop:cit-red-black
+:::
+
 @fig:cit-red-black cho thấy thứ tự đỏ đen của lưới $7 \times 7$.
 
 ::: figure fig:cit-red-black {fig=c3-cit-red-black width=0.85}
@@ -46,7 +55,7 @@ Thứ tự tự nhiên theo từng hàng của lưới cũng là thứ tự nh�
 
 ## Hệ thức của Young
 
-::: theorem thm:cit-young (Young)
+::: theorem thm:cit-young (Young) {lean="none: chứng minh so sánh đa thức đặc trưng của ma trận SOR và ma trận Jacobi qua phép co giãn của def:cit-consistently-ordered, một phép tính định thức dài chưa được làm ở đây"}
 Cho $A$ được sắp thứ tự nhất quán và $\omega \ne 0$. Một số $\lambda \ne 0$ là một trị riêng của $G_\omega$ khi và chỉ khi
 $$ (\lambda + \omega - 1)^{2} = \lambda \, \omega^{2} \mu^{2} $$ {#eq:cit-young}
 với một trị riêng $\mu$ nào đó của $G_J$.
@@ -60,7 +69,7 @@ $$ \det(\lambda I - G_\omega) = \prod_{i=1}^{n} (\lambda + \omega - 1 - \omega s
 Do đó $\lambda$ là một trị riêng của $G_\omega$ khi và chỉ khi $\lambda + \omega - 1 = \omega s \mu$ với một trị riêng $\mu$ của $G_J$. Vì $-\mu$ là một trị riêng mỗi khi $\mu$ là trị riêng, điều này tương đương với @eq:cit-young.
 :::
 
-::: proposition prop:cit-gs-jacobi-square (Gauss-Seidel và Jacobi)
+::: proposition prop:cit-gs-jacobi-square (Gauss-Seidel và Jacobi) {lean="none: đây là trường hợp omega = 1 của định lý Young, thm:cit-young, cũng chưa được phát biểu"}
 Nếu $A$ được sắp thứ tự nhất quán thì $\rho(G_{GS}) = \rho(G_J)^{2}$.
 :::
 
@@ -72,7 +81,7 @@ Vậy với một ma trận sắp thứ tự nhất quán, Gauss-Seidel cần m�
 
 ## Tham số tốt nhất
 
-::: theorem thm:cit-best-omega (Tham số SOR tốt nhất)
+::: theorem thm:cit-best-omega (Tham số SOR tốt nhất) {lean="none: kết quả dựa trên định lý Young, thm:cit-young, cũng chưa được phát biểu, và trên việc khảo sát nghiệm của một phương trình bậc hai cho mỗi giá trị riêng của ma trận Jacobi"}
 Cho $A$ được sắp thứ tự nhất quán, các trị riêng của $G_J$ là số thực, và $\rho_J = \rho(G_J) < 1$. Đặt
 $$ \omega_{\mathrm{opt}} = \frac{2}{1 + \sqrt{1 - \rho_J^{2}}} . $$ {#eq:cit-omega-opt}
 Với $0 < \omega < 2$,

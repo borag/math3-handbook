@@ -1,7 +1,7 @@
 ---
 title: Trụ, nón và phép treo
 source: content/G5-algebraic-topology/01-homotopy/05-htpy-cylinder.md
-source_hash: "a56a4a5f"
+source_hash: "2776b223"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ Ba phép dán của G1 dựng các không gian mới từ một không gian $X$ 
 
 ## Trụ ánh xạ
 
-::: definition def:htpy-mapping-cylinder (Trụ ánh xạ)
+::: definition def:htpy-mapping-cylinder (Trụ ánh xạ) {lean="none: Mathlib không có trụ ánh xạ"}
 Cho $f \colon X \to Y$ là một ánh xạ. **Trụ ánh xạ** $M_f$ là không gian dán $(X \times I) \cup_g Y$ của @def:spq-adjunction, với tập đóng $X \times \{ 1 \}$ được gắn vào $Y$ bởi $g(x, 1) = f(x)$.
 :::
 
 Vậy $M_f$ là hình trụ $X \times I$ với mặt trên $X \times \{ 1 \}$ được dán vào $Y$ dọc theo $f$. Ta viết $[x, s]$ cho điểm của $(x, s)$, để $[x, 1] = f(x)$. Mặt đáy $X \times \{ 0 \}$ cho một bản sao của $X$ trong $M_f$, qua ánh xạ $j(x) = [x, 0]$. @fig:htpy-mapping-cylinder cho thấy trụ ánh xạ của ánh xạ $z \mapsto z^2$ của đường tròn: mỗi đoạn thẳng đứng trên $z$ kết thúc tại điểm $z^2$ của đường tròn trên cùng. Vậy mỗi điểm của đường tròn trên cùng được hai đoạn gặp.
 
-::: theorem thm:htpy-mapping-cylinder (Trụ ánh xạ co rút về đích của nó)
+::: theorem thm:htpy-mapping-cylinder (Trụ ánh xạ co rút về đích của nó) {lean="none: phát biểu dùng trụ ánh xạ, mà Mathlib không có"}
 Cho $f \colon X \to Y$ là một ánh xạ. Khi đó $Y$ là một co rút biến dạng của $M_f$, qua đồng luân
 $$ H([x, s], t) = [x, (1 - t) s + t] , \qquad H(y, t) = y . $$
 Vậy $M_f \simeq Y$.
@@ -36,7 +36,7 @@ Một hình vẽ sơ đồ của trụ ánh xạ của $f(z) = z^2$ trên đư�
 
 **Nón trên một không gian** $X$ là $C X = (X \times I) / (X \times \{ 1 \})$, như trong G1 sau @def:spq-adjunction. Lớp của $X \times \{ 1 \}$ là đỉnh của nó. Nón là trụ ánh xạ của ánh xạ từ $X$ vào một điểm (@exr:htpy-cone-cylinder). Ánh xạ $(p, t) \mapsto (1 - t) p$ cho một song ánh liên tục $C S^n \to D^{n+1}$ từ một không gian compact vào một không gian Hausdorff, nên $C S^n \cong D^{n+1}$ theo @thm:tcpt-homeomorphism. Với $n = 1$, đây là @exr:spq-cone-suspension.
 
-::: proposition prop:htpy-cone-contractible (Các nón co rút được)
+::: proposition prop:htpy-cone-contractible (Các nón co rút được) {lean="none: Mathlib không có nón trên một không gian"}
 Với mỗi không gian $X$, nón $C X$ có một phép co rút biến dạng lên đỉnh của nó. Vậy $C X$ co rút được.
 :::
 
@@ -50,7 +50,7 @@ Bản thân không gian $X$ không nhất thiết co rút được: $C S^1$ co r
 
 **Phép treo của một không gian** $X$ là không gian $S X$ thu được từ $X \times [-1, 1]$ bằng cách co $X \times \{ 1 \}$ thành một điểm và $X \times \{ -1 \}$ thành một điểm khác. Nó là hai nón trên $X$ được dán dọc theo mặt đáy của chúng (@fig:htpy-cone-suspension).
 
-::: proposition prop:htpy-suspension-sphere (Phép treo của các mặt cầu)
+::: proposition prop:htpy-suspension-sphere (Phép treo của các mặt cầu) {lean="none: Mathlib không có phép treo của một không gian"}
 Với $n \ge 0$, phép treo $S(S^n)$ đồng phôi với $S^{n+1}$.
 :::
 
@@ -74,6 +74,9 @@ Nếu $A$ và $B$ đều là các co rút biến dạng của một không gian 
 
 ::: proof
 Theo @lem:htpy-deformation-equivalence, các phép bao hàm của $A$ và của $B$ vào $Z$ là các tương đương đồng luân. Vậy $A \simeq Z$ và $Z \simeq B$, và $A \simeq B$ vì $\simeq$ là một quan hệ tương đương trên các không gian (@sec:htpy-equivalence).
+:::
+
+::: lean prop:htpy-common-retract
 :::
 
 Chẳng hạn, hình vành khăn đóng $1 \le |x| \le 2$ có các phép co rút biến dạng lên đường tròn trong và lên đường tròn ngoài của nó, qua chuyển động theo tia của @prop:htpy-punctured-space. Một ví dụ ít hiển nhiên hơn là trụ ánh xạ $M_\varphi$ của phép co $\varphi \colon \Theta \to S^1 \vee S^1$ của @prop:htpy-theta. Nó co rút biến dạng lên $S^1 \vee S^1$ theo @thm:htpy-mapping-cylinder, và lên đồ thị theta theo @prop:htpy-hep-retract ở dưới. Chiều ngược lại của @prop:htpy-common-retract cũng đúng, và @sec:htpy-extension phát biểu nó: hai không gian cùng kiểu đồng luân là các co rút biến dạng của một không gian.

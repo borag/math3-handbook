@@ -1,7 +1,7 @@
 ---
 title: Các mở rộng không chẻ ra
 source: content/A3-groups/07-products/05-sdp-extensions.md
-source_hash: "c79da37f"
+source_hash: "20390da3"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một tích nửa trực tiếp có một nhóm con chuẩn tắc $N$ và một 
 
 ::: definition def:sdp-split (Mở rộng)
 Cho $N$ và $Q$ là các nhóm. Một **mở rộng** của $N$ bởi $Q$ là một nhóm $G$ có một nhóm con chuẩn tắc $N'$ sao cho $N' \cong N$ và $G/N' \cong Q$. Mở rộng đó là một **mở rộng chẻ ra** khi $N'$ có một phần bù trong $G$.
+:::
+
+::: lean def:sdp-split
 :::
 
 Một số sách đặt $N$ và $Q$ theo thứ tự ngược lại, và nói về một mở rộng của $Q$ bởi $N$. Theo @thm:sdp-internal-semidirect, các mở rộng chẻ ra của $N$ bởi $Q$ là các tích nửa trực tiếp $N \rtimes_\varphi Q$. Ngược lại, mỗi $N \rtimes_\varphi Q$ là một mở rộng chẻ ra, theo @thm:sdp-semidirect-group. Vậy một mở rộng chẻ ra được xác định bởi đồng cấu $\varphi \colon Q \to \operatorname{Aut}(N)$, và @sec:sdp-classify cho ta biết khi nào hai đồng cấu như vậy cho cùng một nhóm.
@@ -33,6 +36,9 @@ Mọi nhóm con của $Q_8$ khác $\{1\}$ đều chứa $-1$. Vậy $Q_8$ không
 Phần tử cấp 2 duy nhất trong $Q_8$ là $-1$: các phần tử $\pm i$, $\pm j$, $\pm k$ có bình phương bằng $-1$, nên chúng có cấp 4. Một nhóm con khác $\{1\}$ có cấp chẵn theo định lý Lagrange, nên nó có một phần tử cấp 2 theo định lý Cauchy (@thm:act-cauchy), và phần tử đó là $-1$. Một tích nửa trực tiếp của $N$ và $H$ cần $N \cap H = \{1\}$. Nếu $N \neq \{1\}$ và $H \neq \{1\}$, thì $-1 \in N \cap H$, điều này không thể xảy ra.
 :::
 
+::: lean prop:sdp-q8-non-split
+:::
+
 @fig:sdp-q8-lattice so sánh các nhóm con của $Q_8$ với các nhóm con của $D_4$. Trong $D_4$, các nhóm con $\langle r \rangle$ và $\langle s \rangle$ chỉ giao nhau tại $\{e\}$, và $D_4 = \langle r \rangle \rtimes \langle s \rangle$. Trong $Q_8$, mọi dây chuyền nhóm con đi lên từ $\{1\}$ đều đi qua $\langle -1 \rangle$, nên không có hai nhóm con nào chỉ giao nhau tại $\{1\}$.
 
 ::: figure fig:sdp-q8-lattice {fig=a3-sdp-q8-lattice width=0.95}
@@ -51,10 +57,14 @@ Một điều kiện về cấp buộc mở rộng phải chẻ ra.
 Cho $N$ là một nhóm con chuẩn tắc của một nhóm hữu hạn $G$ với $\gcd(|N|, [G : N]) = 1$. Khi đó $N$ có một phần bù trong $G$, nên $G \cong N \rtimes_\varphi G/N$ với một $\varphi$ nào đó.
 :::
 
+::: lean thm:sdp-schur-zassenhaus
+:::
+
 Sách này không chứng minh định lý. @exr:sdp-schur-zassenhaus-abelian phác thảo một chứng minh khi $N$ abel. Trong các ví dụ ở trên, điều kiện không thỏa mãn: $\{0, 2\}$ trong $\mathbb{Z}/4$ và $\langle -1 \rangle$ trong $Q_8$ có cấp 2 và chỉ số 2 hoặc 4. Chứng minh của @prop:sdp-order-pq đã tìm phần bù của nhóm con chuẩn tắc cấp $q$ bằng một nhóm con Sylow, một trường hợp của định lý có chứng minh dễ. Cùng lập luận đó dùng được cho một nhóm con Sylow chuẩn tắc có chỉ số là lũy thừa của một số nguyên tố (@exr:sdp-normal-sylow).
 
 ::: example ex:sdp-order-12 (Nhóm cấp 12 có một nhóm con chuẩn tắc cấp 3)
 Cho $|G| = 12$, và cho 3-nhóm con Sylow $N$ chuẩn tắc. Một 2-nhóm con Sylow $H$ có cấp 4 và giao với $N$ tại $\{e\}$, nên nó là một phần bù, đúng như định lý dự đoán. Vậy $G \cong \mathbb{Z}/3 \rtimes_\varphi H$ với $H \cong \mathbb{Z}/4$ hoặc $H \cong V_4$, và $\varphi \colon H \to \operatorname{Aut}(\mathbb{Z}/3) \cong \{\pm 1\}$.
+
 1. Với $\varphi$ tầm thường ta được $\mathbb{Z}/12$ và $\mathbb{Z}/3 \times V_4 \cong \mathbb{Z}/6 \times \mathbb{Z}/2$.
 2. Với $H = V_4$ có ba đồng cấu $\varphi$ không tầm thường, và các tự đẳng cấu của $V_4$ hoán vị chúng, nên theo @prop:sdp-isomorphic-twists chúng cho một nhóm. Đó là $D_6 \cong S_3 \times \mathbb{Z}/2$ (@prop:sdp-hexagon), vì $D_6$ có nhóm con chuẩn tắc $\langle r^2 \rangle$ cấp 3 và phần bù $\{e, r^3, s, r^3 s\} \cong V_4$.
 3. Với $H = \mathbb{Z}/4$ và $\varphi_1(x) = -x$ ta được một nhóm có sáu phần tử cấp 4 (@exr:sdp-compute). Nó không phải là $D_6$, vì nhóm nhị diện đó không có phần tử cấp 4.

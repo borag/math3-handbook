@@ -11,6 +11,9 @@ A **cochain complex of abelian groups** $C$ is a family of abelian groups $C^n$,
 $$ H^n(C) = Z^n(C) / B^n(C) . $$ {#eq:coh-cohomology}
 :::
 
+::: lean def:coh-cochain
+:::
+
 This is a chain complex (@def:shom-chain-complex) with the degrees raised, so the algebra of Chapters 6 and 7 holds. A *cochain map* $f \colon C \to C'$ is a family of maps $f^n \colon C^n \to C'^n$ with $\delta f = f \delta$, and it induces maps $f^* \colon H^n(C) \to H^n(C')$. A *cochain homotopy* between two cochain maps $f$ and $g$ is a family of maps $s \colon C^n \to C'^{n-1}$ with $\delta s + s \delta = f - g$. As for chains (@prop:shom-chain-homotopy), homotopic cochain maps induce the same maps on cohomology. A short exact sequence $0 \to A \to B \to C \to 0$ of cochain complexes gives a long exact sequence
 $$ \cdots \to H^n(A) \to H^n(B) \to H^n(C) \xrightarrow{\delta} H^{n+1}(A) \to H^{n+1}(B) \to \cdots $$ {#eq:coh-long-exact}
 by @thm:exc-long-exact, and it is natural. The connecting map sends the class of a cocycle $c \in C^n$ to the class of the element of $A^{n+1}$ that maps to $\delta b$, where $b \in B^n$ maps to $c$.
@@ -19,7 +22,7 @@ The main source of cochain complexes is the dual of a chain complex. Let $C$ be 
 $$ \operatorname{Hom}(C, G)^n = \operatorname{Hom}(C_n, G) , \qquad \delta \varphi = \varphi \circ \partial_{n+1} . $$ {#eq:coh-dual}
 Then $\delta \delta \varphi = \varphi \circ \partial \circ \partial = 0$, so this is a cochain complex. We write $H^n(C; G)$ for its cohomology. A chain map $f \colon C \to C'$ gives a cochain map $f^\sharp \colon \operatorname{Hom}(C', G) \to \operatorname{Hom}(C, G)$ with $f^\sharp \varphi = \varphi \circ f$.
 
-::: lemma lem:coh-dual (Duals of chain maps and sequences)
+::: lemma lem:coh-dual (Duals of chain maps and sequences) {lean="none: this library has not stated it yet"}
 Let $G$ be an abelian group.
 
 1. If $s$ is a chain homotopy between chain maps $f, g \colon C \to C'$, then $s^\sharp$, with $s^\sharp \varphi = \varphi \circ s$, is a cochain homotopy between $f^\sharp$ and $g^\sharp$. So a chain homotopy equivalence $f$ induces isomorphisms $f^* \colon H^n(C'; G) \to H^n(C; G)$.
@@ -35,7 +38,7 @@ If $g f$ and $f g$ are homotopic to identities, then $f^\sharp g^\sharp$ and $g^
 
 ## Singular cohomology
 
-::: definition def:coh-cohomology (Singular cohomology)
+::: definition def:coh-cohomology (Singular cohomology) {lean="none: Mathlib has singular homology, but not singular cohomology"}
 Let $X$ be a space, $A \subseteq X$ a subspace and $G$ an abelian group. The group of singular $n$-cochains is $C^n(X; G) = \operatorname{Hom}(C_n(X), G)$, the group of functions from the singular $n$-simplices of $X$ to $G$. The **singular cohomology** of $X$ with coefficients in $G$ is
 $$ H^n(X; G) = H^n(\operatorname{Hom}(C_\bullet(X), G)) . $$
 With $C^n(X, A; G) = \operatorname{Hom}(C_n(X, A), G)$ the relative group is $H^n(X, A; G)$. We write $H^n(X) = H^n(X; \mathbb{Z})$.
@@ -43,7 +46,7 @@ With $C^n(X, A; G) = \operatorname{Hom}(C_n(X, A), G)$ the relative group is $H^
 
 A cochain of $C^n(X, A; G)$ is a cochain on $X$ that vanishes on the simplices of $A$, since $C_n(X, A)$ is free on the simplices of $X$ that do not lie in $A$. A map $f \colon X \to Y$ gives the cochain map $f^\sharp \varphi = \varphi \circ f_\sharp$ and the maps $f^* \colon H^n(Y; G) \to H^n(X; G)$. Here $(g f)^* = f^* g^*$. In degree $0$ a cochain is a function from the points of $X$ to $G$, and $H^0(X; G)$ is the group of functions from the set of path components of $X$ to $G$ (@exr:coh-h0).
 
-::: theorem thm:coh-cohomology-axioms (Properties of singular cohomology)
+::: theorem thm:coh-cohomology-axioms (Properties of singular cohomology) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 Let $G$ be an abelian group.
 
 1. *Homotopy.* If $f, g \colon X \to Y$ are homotopic, then $f^* = g^* \colon H^n(Y; G) \to H^n(X; G)$.
@@ -73,7 +76,7 @@ For a Delta complex $X$, the simplicial chains $C^\Delta_\bullet(X)$ are free on
 
 For a CW complex $X$, Chapter 8 builds the cellular chain complex $C^{\mathrm{CW}}_\bullet(X)$ (@def:cell-cellular-complex). It is free on the $n$-cells, and its dual gives the cellular cohomology $H^n_{\mathrm{CW}}(X; G)$.
 
-::: proposition prop:coh-cellular (Simplicial and cellular cohomology)
+::: proposition prop:coh-cellular (Simplicial and cellular cohomology) {lean="none: the statement uses singular cohomology, which Mathlib does not have"}
 Let $G$ be an abelian group.
 
 1. For a Delta complex $X$, the map $\theta$ of @thm:shom-simplicial-singular induces isomorphisms $\theta^* \colon H^n(|X|; G) \to H^n_\Delta(X; G)$.

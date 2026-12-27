@@ -1,7 +1,7 @@
 ---
 title: "Đồng cấu cảm sinh"
 source: content/G5-algebraic-topology/02-fundamental-group/04-fgrp-functor.md
-source_hash: "0d554734"
+source_hash: "d46d7d92"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một ánh xạ mang vòng tới vòng và mang đồng luân đường tới đ
 Cho $f \colon X \to Y$ là một ánh xạ và $x_0 \in X$. **Đồng cấu cảm sinh** $f_* \colon \pi_1(X, x_0) \to \pi_1(Y, f(x_0))$ là $f_*[\gamma] = [f \circ \gamma]$.
 :::
 
+::: lean def:fgrp-induced
+:::
+
 Quy tắc này được định nghĩa tốt: nếu $H$ là một đồng luân đường từ $\gamma$ tới $\gamma'$, thì $f \circ H$ là một đồng luân đường từ $f \circ \gamma$ tới $f \circ \gamma'$. Nó là một đồng cấu, vì $f \circ (\gamma \cdot \delta) = (f \circ \gamma) \cdot (f \circ \delta)$ theo @eq:fgrp-product. Hai quy tắc suy ra ngay từ $(g \circ f) \circ \gamma = g \circ (f \circ \gamma)$ và $\mathrm{id} \circ \gamma = \gamma$:
 $$ (g \circ f)_* = g_* \circ f_* , \qquad (\mathrm{id}_X)_* = \mathrm{id} . $$ {#eq:fgrp-functor}
 Theo ngôn ngữ của F6, $\pi_1$ là một hàm tử từ các không gian có một điểm được chọn, cùng các ánh xạ giữ điểm được chọn, tới các nhóm. Một phép đồng phôi $f$ có một nghịch đảo $g$, và @eq:fgrp-functor cho $g_* f_* = \mathrm{id}$ và $f_* g_* = \mathrm{id}$. Vậy các không gian đồng phôi có các nhóm cơ bản đẳng cấu.
@@ -24,7 +27,7 @@ Các quy tắc này đã cho thấy một số ánh xạ không tồn tại. Cho
 
 Cho $F$ là một đồng luân từ $f$ tới $g \colon X \to Y$, và cho $x_0 \in X$. Đường đi $h(t) = F(x_0, t)$ là vết của điểm gốc, từ $f(x_0)$ tới $g(x_0)$. Hai đồng cấu $f_*$ và $g_*$ đi tới các nhóm tại hai điểm khác nhau, và vết này so sánh chúng.
 
-::: theorem thm:fgrp-homotopy-invariance (Tính bất biến đồng luân)
+::: theorem thm:fgrp-homotopy-invariance (Tính bất biến đồng luân) {lean="none: Mathlib có tương đương của các grupoit cơ bản của một tương đương đồng luân, nhưng không có đẳng cấu của các nhóm cơ bản"}
 1. Cho $F$ là một đồng luân từ $f$ tới $g \colon X \to Y$ và $h(t) = F(x_0, t)$. Khi đó $g_* = \beta_h \circ f_*$ như các đồng cấu từ $\pi_1(X, x_0)$ tới $\pi_1(Y, g(x_0))$.
 2. Nếu $f \colon X \to Y$ là một tương đương đồng luân, thì $f_* \colon \pi_1(X, x_0) \to \pi_1(Y, f(x_0))$ là một đẳng cấu với mỗi $x_0 \in X$.
 :::
@@ -44,13 +47,16 @@ Một không gian co rút được là đơn liên.
 Cho $X$ co rút được. Theo @def:htpy-contractible có các ánh xạ $f \colon X \to \{ * \}$ và $g \colon \{ * \} \to X$ với $g f \simeq \mathrm{id}_X$. Cho $H$ là một đồng luân từ $\mathrm{id}_X$ tới $g f$. Với mỗi $x$, đường đi $t \mapsto H(x, t)$ nối $x$ với điểm $g(*)$, nên $X$ liên thông đường. Theo phần 2 của @thm:fgrp-homotopy-invariance, $\pi_1(X, x_0)$ đẳng cấu với nhóm của một điểm, tức nhóm tầm thường.
 :::
 
+::: lean cor:fgrp-contractible
+:::
+
 Vậy giờ mỗi bất biến của Chương 1 đều có một nhóm. Theo @prop:htpy-punctured-space, $\pi_1(\mathbb{R}^n \setminus \{ 0 \}) \cong \pi_1(S^{n-1})$. Theo @ex:htpy-mobius dải Möbius có nhóm của đường tròn, và theo @ex:htpy-letters mỗi chữ cái in hoa có nhóm của một điểm, của đường tròn hoặc của hình số tám.
 
 ## Tích
 
 Cho $\mathrm{pr}_X \colon X \times Y \to X$ và $\mathrm{pr}_Y \colon X \times Y \to Y$ là hai phép chiếu.
 
-::: proposition prop:fgrp-product (Nhóm cơ bản của một tích)
+::: proposition prop:fgrp-product (Nhóm cơ bản của một tích) {lean="none: Mathlib có tích của các grupoit cơ bản, nhưng không có đẳng cấu của các nhóm cơ bản"}
 Cho $x_0 \in X$ và $y_0 \in Y$. Ánh xạ
 $$ \pi_1(X \times Y, (x_0, y_0)) \to \pi_1(X, x_0) \times \pi_1(Y, y_0) , \qquad [\gamma] \mapsto ((\mathrm{pr}_X)_* [\gamma], (\mathrm{pr}_Y)_* [\gamma]) $$
 là một đẳng cấu.

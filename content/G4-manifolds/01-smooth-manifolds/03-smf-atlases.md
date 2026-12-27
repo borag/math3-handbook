@@ -78,7 +78,7 @@ A smooth atlas $\mathcal{A}$ of $M$ is a **maximal atlas** when it is not contai
 ::: lean def:smf-maximal-atlas
 :::
 
-::: theorem thm:smf-maximal-atlas (Each atlas lies in one maximal atlas) {lean="none: this library has not stated it yet"}
+::: theorem thm:smf-maximal-atlas (Each atlas lies in one maximal atlas)
 Let $\mathcal{A}$ be a smooth atlas of a topological manifold $M$.
 
 1. The family $\overline{\mathcal{A}}$ of all charts of $M$ that are smoothly compatible with each chart of $\mathcal{A}$ is a maximal smooth atlas. It is the only maximal smooth atlas that contains $\mathcal{A}$.
@@ -91,6 +91,9 @@ Let $\mathcal{A}$ be a smooth atlas of a topological manifold $M$.
 It is maximal. Let $(U, \varphi)$ be a chart compatible with each chart of $\overline{\mathcal{A}}$. Then it is compatible with each chart of $\mathcal{A} \subseteq \overline{\mathcal{A}}$, so it lies in $\overline{\mathcal{A}}$. It is the only one. Let $\mathcal{M}$ be a maximal atlas with $\mathcal{A} \subseteq \mathcal{M}$. Each chart of $\mathcal{M}$ is compatible with each chart of $\mathcal{A}$, so $\mathcal{M} \subseteq \overline{\mathcal{A}}$. Since $\mathcal{M}$ is maximal and $\overline{\mathcal{A}}$ is an atlas, $\mathcal{M} = \overline{\mathcal{A}}$.
 
 2. Suppose that $\mathcal{A} \cup \mathcal{B}$ is a smooth atlas. Its maximal atlas contains $\mathcal{A}$ and $\mathcal{B}$, so by part 1 it equals $\overline{\mathcal{A}}$ and $\overline{\mathcal{B}}$. Conversely, suppose that $\overline{\mathcal{A}} = \overline{\mathcal{B}}$. Then $\mathcal{A} \cup \mathcal{B}$ lies in this one atlas, so its charts are compatible in pairs, and their domains cover $M$.
+:::
+
+::: lean thm:smf-maximal-atlas
 :::
 
 ::: definition def:smf-smooth-structure (Smooth structure)
@@ -120,12 +123,15 @@ From now on, a manifold means a smooth manifold, and a chart of a manifold means
 
 ## Two structures on the line
 
-::: proposition prop:smf-cube-root (The chart $t^3$) {lean="none: this library has not stated it yet"}
+::: proposition prop:smf-cube-root (The chart $t^3$)
 The maps $\varphi(t) = t$ and $\psi(t) = t^3$ are charts of $\mathbb{R}$ with the domain $\mathbb{R}$. Each one is a smooth atlas by itself, and the two are not smoothly compatible. So they give two different smooth structures on $\mathbb{R}$.
 :::
 
 ::: proof
 The map $\psi$ is a continuous bijection of $\mathbb{R}$ with the continuous inverse $t \mapsto t^{1/3}$, so it is a homeomorphism, and $(\mathbb{R}, \psi)$ is a chart. An atlas with one chart is a smooth atlas, since the transition map of a chart to itself is the identity. The transition map $\varphi \circ \psi^{-1}(t) = t^{1/3}$ has the difference quotient $h^{1/3}/h = h^{-2/3}$ at $0$, which is not bounded as $h \to 0$. So it is not differentiable at $0$, and the charts are not compatible. By @thm:smf-maximal-atlas, the two maximal atlases are different.
+:::
+
+::: lean prop:smf-cube-root
 :::
 
 @fig:smf-cube-root shows the two transition maps. The cube root has a vertical tangent at $0$. The two structures are different sets of charts. Chapter 2 shows that the map $t \mapsto t^{1/3}$ is a diffeomorphism from $\mathbb{R}$ with the chart $\psi$ to $\mathbb{R}$ with the chart $\varphi$, so the two manifolds are the same up to diffeomorphism.

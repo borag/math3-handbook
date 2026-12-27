@@ -1,7 +1,7 @@
 ---
 title: Giá trị Ritz
 source: content/C3-numerical-linear-algebra/10-arnoldi-lanczos/03-arn-ritz.md
-source_hash: "8dd20bb4"
+source_hash: "7fe60b3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Quá trình Arnoldi cho một cơ sở. Để lấy các ước lượng trị r
 Cho $\mathcal{K}$ là một không gian con của $\mathbb{R}^{n}$ có số chiều $k$ với một cơ sở trực chuẩn là các cột của $V$. **Thủ tục Rayleigh-Ritz** tìm các cặp $(\theta, y)$ với $y \in \mathcal{K}$, $y \ne 0$ và
 $$ A y - \theta y \perp \mathcal{K} . $$
 Với $y = V s$, điều kiện trở thành $V^{\mathsf T} A V s = \theta s$, nên $\theta$ là một trị riêng của ma trận $V^{\mathsf T} A V$ cỡ $k \times k$ và $s$ là một vectơ riêng. Mỗi $\theta$ như vậy là một **giá trị Ritz** của $A$ đối với $\mathcal{K}$, và $y$ là một **vectơ Ritz**.
+:::
+
+::: lean def:arn-ritz
 :::
 
 Với không gian con Krylov và cơ sở Arnoldi, $V_k^{\mathsf T} A V_k = H_k$ theo @thm:arn-arnoldi-relation. Vậy các giá trị Ritz là các trị riêng của ma trận Hessenberg nhỏ $H_k$, mà thuật toán QR của Chương 7 tính trong $O(k^{3})$ flop. Nếu $A$ đối xứng thì $H_k$ đối xứng, các giá trị Ritz là thực, và $\theta = y^{\mathsf T} A y / y^{\mathsf T} y$ là thương Rayleigh của vectơ Ritz của nó. Khi đó chúng nằm trong $[\lambda_{\min}, \lambda_{\max}]$.
@@ -33,13 +36,16 @@ Cho $A$ đối xứng với các vectơ riêng trực chuẩn $u_i$ và các tr�
 $$ \lVert A y - \theta y \rVert^{2} = \sum_i c_i^{2} (\lambda_i - \theta)^{2} \ge \min_i (\lambda_i - \theta)^{2} . $$
 :::
 
+::: lean prop:arn-residual
+:::
+
 Các chương trình dừng khi phần dư của mỗi cặp Ritz cần tìm nhỏ hơn một dung sai nhân với $\lvert \theta \rvert$.
 
 ## Đa thức monic tốt nhất
 
 Mọi vectơ của $\mathcal{K}_k(A, v_1)$ có dạng $q(A) v_1$ với $q$ là một đa thức bậc nhỏ hơn $k$. Các giá trị Ritz có một mô tả bằng đa thức, và mô tả đó là cơ sở của mọi kết quả hội tụ trong chương này.
 
-::: theorem thm:arn-minimal (Đa thức đặc trưng của $H_k$ là tối ưu)
+::: theorem thm:arn-minimal (Đa thức đặc trưng của $H_k$ là tối ưu) {lean="none: chứng minh dùng hệ thức Arnoldi, thm:arn-arnoldi-relation, cũng chưa được phát biểu"}
 Giả sử quá trình Arnoldi chạy $k$ bước mà không dừng, và cho $p_k(t) = \det(t I - H_k)$. Khi đó với mọi đa thức monic $p$ bậc $k$,
 $$ \lVert p_k(A) v_1 \rVert \le \lVert p(A) v_1 \rVert , $$
 và dấu bằng chỉ xảy ra khi $p = p_k$. Hơn nữa $p_k(A) v_1 = (h_{21} h_{32} \cdots h_{k + 1, k}) \, v_{k + 1}$.

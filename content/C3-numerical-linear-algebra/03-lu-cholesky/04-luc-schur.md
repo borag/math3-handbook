@@ -13,6 +13,9 @@ with $A_{11}$ of order $k$ and invertible. The **Schur complement** of $A_{11}$ 
 $$ S = A_{22} - A_{21} A_{11}^{-1} A_{12} . $$ {#eq:luc-schur}
 :::
 
+::: lean def:luc-schur-complement
+:::
+
 For $k = 1$ the block $A_{11}$ is the number $a_{11}$, and $S$ is the matrix of @eq:luc-outer.
 
 ::: proposition prop:luc-schur-det (Block elimination)
@@ -30,6 +33,9 @@ Let $A$, $A_{11}$ and $S$ be as in @def:luc-schur-complement.
 $$ A = \begin{pmatrix} L_{11} & 0 \\ L_{21} & I \end{pmatrix} \begin{pmatrix} U_{11} & U_{12} \\ 0 & \tilde{A}_{22} \end{pmatrix} , $$
 where $L_{11}$ is unit lower triangular, $U_{11}$ is upper triangular with the $k$ nonzero pivots on its diagonal, and $\tilde{A}_{22}$ is the active block. Compare the blocks: $A_{11} = L_{11} U_{11}$, so $A_{11}$ is invertible, and $A_{12} = L_{11} U_{12}$, $A_{21} = L_{21} U_{11}$ and $A_{22} = L_{21} U_{12} + \tilde{A}_{22}$. Hence
 $$ \tilde{A}_{22} = A_{22} - L_{21} U_{12} = A_{22} - (A_{21} U_{11}^{-1})(L_{11}^{-1} A_{12}) = A_{22} - A_{21} A_{11}^{-1} A_{12} = S . $$
+:::
+
+::: lean prop:luc-schur-det
 :::
 
 Part 3 says that elimination does not depend on the way it is grouped. Eliminate one column at a time or a block of $k$ columns at once, as the blocked algorithm does, and the same matrix remains. It also gives the pivots in terms of determinants. Let $A_k$ be the leading block of order $k$. By parts 1 and 3, $\det A_k$ is the product of the first $k$ pivots, so the pivot of step $k$ is $\det A_k / \det A_{k - 1}$. This is the formula on which Wilkinson built the bound @eq:luc-complete-bound.
@@ -52,11 +58,14 @@ $$ \begin{pmatrix} x \\ y \end{pmatrix}^{\mathsf T} A \begin{pmatrix} x \\ y \en
 which is $y^{\mathsf T} S y$. The vector $(x, y)$ is not 0, so $y^{\mathsf T} S y > 0$.
 :::
 
+::: lean thm:luc-schur-spd
+:::
+
 With $k = 1$ the theorem gives the existence of the [[cholesky-factorization|Cholesky factorization]] again (@thm:cholesky): the pivot $a_{11}$ is positive, the Schur complement is positive definite, and induction does the rest. So elimination without pivoting never fails on a positive definite matrix, and every pivot is positive. The test `TestSchur` checks this on random positive definite matrices of order 12 for every $k$.
 
 The same holds for diagonal dominance. C1 proved that one step of elimination keeps strict diagonal dominance by rows (@thm:dls-diagonal-dominance).
 
-::: proposition prop:luc-dominance-kept (Schur complements of diagonally dominant matrices)
+::: proposition prop:luc-dominance-kept (Schur complements of diagonally dominant matrices) {lean="none: C1 ties only the case of one step, thm:dls-diagonal-dominance, and k steps need the quotient property of Schur complements, which Mathlib does not have"}
 If $A$ is [[strictly-diagonally-dominant|strictly diagonally dominant]] by rows, then for every $k$ the block $A_{11}$ is invertible and the Schur complement of $A_{11}$ is strictly diagonally dominant by rows. The same holds by columns.
 :::
 

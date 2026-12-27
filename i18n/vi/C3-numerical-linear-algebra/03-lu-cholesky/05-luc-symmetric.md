@@ -1,7 +1,7 @@
 ---
 title: Các ma trận đối xứng
 source: content/C3-numerical-linear-algebra/03-lu-cholesky/05-luc-symmetric.md
-source_hash: "f8e8ee5b"
+source_hash: "56061020"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,9 +16,12 @@ Các phép đổi chỗ hàng không kèm các phép đổi chỗ cột tương 
 Một **phân tích LDLᵀ** của một ma trận đối xứng $A$ là $P A P^{\mathsf T} = L D L^{\mathsf T}$, trong đó $P$ là một ma trận hoán vị, $L$ là tam giác dưới đơn vị, và $D$ đối xứng và chéo khối với các khối cấp 1 hoặc 2. Khi $D$ có một khối cấp 2 ở các hàng $k$ và $k + 1$, phần tử $l_{k + 1, k}$ của $L$ bằng 0.
 :::
 
+::: lean def:luc-ldlt
+:::
+
 Khi mọi khối đều có cấp 1 và $P = I$, đây là phép phân tích $A = L D L^{\mathsf T}$ của A1 (@eq:ldlt) với một $D$ đường chéo.
 
-::: proposition prop:luc-ldlt-exists (LDLᵀ không chọn trụ)
+::: proposition prop:luc-ldlt-exists (LDLᵀ không chọn trụ) {lean="none: Mathlib chỉ có phân tích LDL cho ma trận xác định dương, còn trường hợp các khối đầu khả nghịch cần phép khử không chọn trụ"}
 Cho $A$ đối xứng cấp $n$, và cho các khối đầu $A_k$ cấp $k$ của nó khả nghịch với $k = 1, \dots, n - 1$. Khi đó $A = L D L^{\mathsf T}$ với $L$ tam giác dưới đơn vị và $D$ đường chéo, và $d_k = \det A_k / \det A_{k - 1}$, với $\det A_0 = 1$.
 :::
 
@@ -46,11 +49,14 @@ $$ \alpha = \frac{1 + \sqrt{17}}{8} \approx 0.6404 . $$ {#eq:luc-alpha}
 4. nếu không, phần tử trụ $\begin{pmatrix} a_{kk} & a_{rk} \\ a_{rk} & a_{rr} \end{pmatrix}$ cấp 2, sau phép đổi chỗ đối xứng của $k + 1$ và $r$.
 :::
 
+::: lean def:luc-bunch-kaufman
+:::
+
 Hàm `BunchKaufman` thực hiện lựa chọn này rồi khử một hoặc hai cột.
 
 Một phần tử trụ cấp 1 với các phần tử $a_{ik}$ bên dưới nó thay khối đang xử lý bằng phần bù Schur của nó, $a_{ij} \leftarrow a_{ij} - a_{ik} a_{kj} / a_{kk}$. Một phần tử trụ $E$ cấp 2 với khối $C$ gồm hai cột bên dưới nó thay khối đang xử lý bằng $A_{22} - C E^{-1} C^{\mathsf T}$, lại là một phần bù Schur. Hệ số tăng trưởng $\rho_n$ là tỉ số giữa phần tử lớn nhất của mọi khối này và phần tử lớn nhất của $A$, như trong C1.
 
-::: theorem thm:luc-bunch-kaufman-growth (Sự tăng trưởng của chọn trụ Bunch-Kaufman)
+::: theorem thm:luc-bunch-kaufman-growth (Sự tăng trưởng của chọn trụ Bunch-Kaufman) {lean="none: cận nói về toàn bộ quá trình chạy của thuật toán chọn trụ, và Mathlib không có phép khử đối xứng với chọn trụ"}
 Cho $A$ đối xứng và khả nghịch. Khi đó mọi phần tử trụ mà chọn trụ Bunch-Kaufman chọn đều khả nghịch, và
 $$ \rho_n \le \Bigl( 1 + \frac{1}{\alpha} \Bigr)^{n - 1} \approx 2.56^{\, n - 1} . $$ {#eq:luc-bk-growth}
 :::

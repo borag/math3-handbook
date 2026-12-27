@@ -14541,3 +14541,619 @@
   home: N20/12-simons-cone-bernstein/07-scon-bernstein
   prerequisites: [entire-minimal-graph]
   mathlib: none
+# N23 Special Functions, Asymptotics and Approximation, Chapter 1
+- id: log-convex-function
+  term:
+    en: log-convex function
+    vi: hàm lồi loga
+  forms:
+    en: [log-convex functions, log-convex]
+    vi: []
+  home: N23/01-gamma-and-beta/02-gmfn-bohr-mollerup
+  prerequisites: [convex-function, natural-logarithm]
+  mathlib: none
+- id: bohr-mollerup-theorem
+  term:
+    en: Bohr-Mollerup theorem
+    vi: định lý Bohr-Mollerup
+  home: N23/01-gamma-and-beta/02-gmfn-bohr-mollerup
+  prerequisites: [log-convex-function, gamma-function]
+  mathlib: Real.eq_Gamma_of_log_convex
+- id: digamma-function
+  term:
+    en: digamma function
+    vi: hàm digamma
+  home: N23/01-gamma-and-beta/03-gmfn-digamma
+  prerequisites: [gamma-function, euler-constant]
+  mathlib: Complex.digamma
+- id: polygamma-function
+  term:
+    en: polygamma function
+    vi: hàm polygamma
+  forms:
+    en: [polygamma functions]
+    vi: [các hàm polygamma]
+  home: N23/01-gamma-and-beta/03-gmfn-digamma
+  prerequisites: [digamma-function]
+  mathlib: none
+- id: gauss-multiplication-formula
+  term:
+    en: Gauss multiplication formula
+    vi: công thức nhân Gauss
+  home: N23/01-gamma-and-beta/04-gmfn-multiplication
+  prerequisites: [gamma-function, bohr-mollerup-theorem]
+  mathlib: none
+- id: gauss-digamma-theorem
+  term:
+    en: Gauss's digamma theorem
+    vi: định lý Gauss về hàm digamma
+  home: N23/01-gamma-and-beta/05-gmfn-gauss-digamma
+  prerequisites: [digamma-function]
+  mathlib: none
+- id: dirichlet-simplex-integral
+  term:
+    en: Dirichlet's simplex integral
+    vi: tích phân Dirichlet trên đơn hình
+  home: N23/01-gamma-and-beta/06-gmfn-dirichlet
+  prerequisites: [beta-function]
+  mathlib: none
+- id: hankel-contour
+  term:
+    en: Hankel contour
+    vi: chu tuyến Hankel
+  forms:
+    en: [Hankel contours]
+    vi: [các chu tuyến Hankel]
+  home: N23/01-gamma-and-beta/07-gmfn-hankel
+  prerequisites: [gamma-function]
+  mathlib: none
+- id: incomplete-gamma-function
+  term:
+    en: incomplete gamma function
+    vi: hàm gamma không đầy đủ
+  forms:
+    en: [incomplete gamma functions]
+    vi: [các hàm gamma không đầy đủ]
+  home: N23/01-gamma-and-beta/08-gmfn-incomplete
+  prerequisites: [gamma-function, improper-integral]
+  mathlib: none
+- id: pochhammer-symbol
+  term:
+    en: Pochhammer symbol
+    vi: ký hiệu Pochhammer
+  forms:
+    en: [Pochhammer symbols]
+    vi: []
+  home: N23/01-gamma-and-beta/08-gmfn-incomplete
+  prerequisites: [gamma-function]
+  mathlib: none
+- id: error-function
+  term:
+    en: error function
+    vi: hàm sai số
+  forms:
+    en: [error functions]
+    vi: [các hàm sai số]
+  home: N23/01-gamma-and-beta/08-gmfn-incomplete
+  prerequisites: [improper-integral, incomplete-gamma-function]
+# N23 Special Functions, Asymptotics and Approximation, Chapter 2
+- id: bernoulli-polynomial
+  term:
+    en: Bernoulli polynomial
+    vi: đa thức Bernoulli
+  forms:
+    en: [Bernoulli polynomials]
+    vi: [các đa thức Bernoulli]
+  home: N23/02-euler-maclaurin/02-eums-bernoulli-polynomials
+  prerequisites: [taylor-polynomial]
+  mathlib: Polynomial.bernoulli
+- id: euler-maclaurin-summation
+  term:
+    en: Euler-Maclaurin summation
+    vi: phép lấy tổng Euler-Maclaurin
+  forms:
+    en: []
+    vi: []
+  home: N23/02-euler-maclaurin/03-eums-formula
+  prerequisites: [bernoulli-polynomial, trapezoidal-rule]
+  mathlib: none
+- id: stirling-series
+  term:
+    en: Stirling series
+    vi: chuỗi Stirling
+  forms:
+    en: []
+    vi: []
+  home: N23/02-euler-maclaurin/05-eums-stirling
+  prerequisites: [euler-maclaurin-summation, gamma-function]
+  mathlib: none
+- id: binet-function
+  term:
+    en: "Binet's function"
+    vi: hàm Binet
+  forms:
+    en: []
+    vi: []
+  home: N23/02-euler-maclaurin/05-eums-stirling
+  prerequisites: [stirling-series]
+  mathlib: none
+- id: abel-plana-formula
+  term:
+    en: Abel-Plana formula
+    vi: công thức Abel-Plana
+  forms:
+    en: []
+    vi: []
+  home: N23/02-euler-maclaurin/08-eums-abel-plana
+  prerequisites: [residue-theorem]
+  mathlib: none
+- id: summability-method
+  term:
+    en: summability method
+    vi: phương pháp khả tổng
+  forms:
+    en: [summability methods]
+    vi: [các phương pháp khả tổng]
+  home: N23/03-summability/02-smby-matrix
+  prerequisites: [partial-sum, convergent-series]
+  mathlib: none
+- id: regular-summability-method
+  term:
+    en: regular summability method
+    vi: phương pháp khả tổng chính quy
+  forms:
+    en: [regular summability methods, regular method, regular matrix, regular matrices]
+    vi: [các phương pháp khả tổng chính quy]
+  home: N23/03-summability/02-smby-matrix
+  prerequisites: [summability-method]
+  mathlib: none
+- id: silverman-toeplitz-theorem
+  term:
+    en: Silverman-Toeplitz theorem
+    vi: định lý Silverman-Toeplitz
+  forms:
+    en: []
+    vi: []
+  home: N23/03-summability/02-smby-matrix
+  prerequisites: [regular-summability-method, banach-steinhaus-theorem]
+  mathlib: none
+- id: cesaro-mean-of-order
+  term:
+    en: Cesàro mean of order $k$
+    vi: trung bình Cesàro cấp $k$
+  forms:
+    en: [Cesàro means of order $k$, Cesàro mean of order k, Cesàro means of order k]
+    vi: [các trung bình Cesàro cấp $k$]
+  home: N23/03-summability/03-smby-cesaro-order
+  prerequisites: [cesaro-mean, gamma-function]
+  mathlib: none
+- id: borel-sum
+  term:
+    en: Borel sum
+    vi: tổng Borel
+  forms:
+    en: [Borel sums]
+    vi: [các tổng Borel]
+  home: N23/03-summability/05-smby-borel
+  prerequisites: [summability-method, improper-integral]
+  mathlib: none
+- id: euler-sum
+  term:
+    en: Euler sum
+    vi: tổng Euler
+  forms:
+    en: [Euler sums]
+    vi: [các tổng Euler]
+  home: N23/03-summability/06-smby-euler
+  prerequisites: [summability-method, binomial-coefficient]
+  mathlib: none
+- id: lambert-summability
+  term:
+    en: Lambert summability
+    vi: tính khả tổng Lambert
+  forms:
+    en: []
+    vi: []
+  home: N23/03-summability/07-smby-kernel
+  prerequisites: [summability-method, bounded-variation]
+  mathlib: none
+- id: norlund-mean
+  term:
+    en: Nörlund mean
+    vi: trung bình Nörlund
+  forms:
+    en: [Nörlund means]
+    vi: [các trung bình Nörlund]
+  home: N23/03-summability/08-smby-norlund
+  prerequisites: [regular-summability-method, cauchy-product]
+  mathlib: none
+- id: smooth-cutoff-sum
+  term:
+    en: smooth cutoff sum
+    vi: tổng với hàm cắt trơn
+  forms:
+    en: [smooth cutoff sums]
+    vi: [các tổng với hàm cắt trơn]
+  home: N23/03-summability/09-smby-cutoff
+  prerequisites: [euler-maclaurin-summation]
+# N24 Integral Equations, Chapter 1
+- id: volterra-first-kind
+  term:
+    en: Volterra equation of the first kind
+    vi: phương trình Volterra loại một
+  forms:
+    en: [Volterra equations of the first kind]
+    vi: [các phương trình Volterra loại một]
+  home: N24/01-volterra-equations/02-volt-memory
+  prerequisites: [integral-operator]
+  mathlib: none
+- id: volterra-resolvent-kernel
+  term:
+    en: resolvent kernel
+    vi: nhân giải
+  forms:
+    en: [resolvent kernels]
+    vi: [các nhân giải]
+  home: N24/01-volterra-equations/03-volt-resolvent
+  prerequisites: [iterated-kernel]
+  mathlib: none
+- id: iterated-kernel
+  term:
+    en: iterated kernel
+    vi: nhân lặp
+  forms:
+    en: [iterated kernels]
+    vi: [các nhân lặp]
+  home: N24/01-volterra-equations/03-volt-resolvent
+  prerequisites: [integral-operator]
+  mathlib: none
+- id: weakly-singular-volterra-kernel
+  term:
+    en: Volterra kernel with a weak singularity
+    vi: nhân Volterra kỳ dị yếu
+  forms:
+    en: [Volterra kernels with a weak singularity]
+    vi: [các nhân Volterra kỳ dị yếu]
+  home: N24/01-volterra-equations/04-volt-weak
+  prerequisites: [iterated-kernel, beta-function]
+  mathlib: none
+- id: mittag-leffler-function
+  term:
+    en: Mittag-Leffler function
+    vi: hàm Mittag-Leffler
+  forms:
+    en: [Mittag-Leffler functions, function of Mittag-Leffler]
+    vi: [các hàm Mittag-Leffler]
+  home: N24/01-volterra-equations/04-volt-weak
+  prerequisites: [gamma-function]
+  mathlib: none
+- id: volterra-comparison-principle
+  term:
+    en: comparison principle for Volterra equations
+    vi: nguyên lý so sánh cho phương trình Volterra
+  forms:
+    en: []
+    vi: []
+  home: N24/01-volterra-equations/05-volt-comparison
+  prerequisites: [volterra-resolvent-kernel]
+  mathlib: none
+- id: paley-wiener-stability
+  term:
+    en: Paley-Wiener theorem for Volterra equations
+    vi: định lý Paley-Wiener về phương trình Volterra
+  forms:
+    en: []
+    vi: []
+  home: N24/01-volterra-equations/08-volt-paley-wiener
+  prerequisites: [volterra-resolvent-kernel, banach-algebra]
+  mathlib: none
+- id: renewal-density
+  term:
+    en: renewal density
+    vi: mật độ đổi mới
+  forms:
+    en: [renewal densities]
+    vi: [các mật độ đổi mới]
+  home: N24/01-volterra-equations/09-volt-renewal
+  prerequisites: [volterra-resolvent-kernel]
+# N24 Integral Equations, Chapter 2
+- id: degenerate-kernel
+  term:
+    en: degenerate kernel
+    vi: nhân suy biến
+  forms:
+    en: [degenerate kernels]
+    vi: []
+  home: N24/02-fredholm-determinant/02-fdet-degenerate
+  prerequisites: [integral-operator]
+  mathlib: none
+- id: characteristic-value
+  term:
+    en: characteristic value of a kernel
+    vi: giá trị đặc trưng của một nhân
+  forms:
+    en: [characteristic value, characteristic values]
+    vi: [giá trị đặc trưng]
+  home: N24/02-fredholm-determinant/02-fdet-degenerate
+  prerequisites: [integral-operator, eigenvalue]
+  mathlib: none
+- id: weakly-singular-kernel
+  term:
+    en: kernel with a weak singularity
+    vi: nhân kỳ dị yếu
+  forms:
+    en: [kernels with a weak singularity, weakly singular kernel, weakly singular kernels]
+    vi: []
+  home: N24/02-fredholm-determinant/03-fdet-alternative
+  prerequisites: [integral-operator, compact-operator]
+  mathlib: none
+- id: transposed-kernel
+  term:
+    en: transposed kernel
+    vi: nhân chuyển vị
+  forms:
+    en: [transposed kernels]
+    vi: []
+  home: N24/02-fredholm-determinant/03-fdet-alternative
+  prerequisites: [integral-operator, transpose]
+  mathlib: none
+- id: hadamard-determinant-inequality
+  term:
+    en: "Hadamard's inequality for determinants"
+    vi: bất đẳng thức Hadamard cho định thức
+  forms:
+    en: ["Hadamard's inequality", inequality of Hadamard]
+    vi: [bất đẳng thức Hadamard]
+  home: N24/02-fredholm-determinant/04-fdet-series
+  prerequisites: [determinant]
+  mathlib: none
+- id: fredholm-determinant
+  term:
+    en: Fredholm determinant
+    vi: định thức Fredholm
+  forms:
+    en: [Fredholm determinants]
+    vi: []
+  home: N24/02-fredholm-determinant/04-fdet-series
+  prerequisites: [hadamard-determinant-inequality, integral-operator, entire-function]
+  mathlib: none
+- id: fredholm-minor
+  term:
+    en: "Fredholm's first minor"
+    vi: định thức con thứ nhất của Fredholm
+  forms:
+    en: [first minor]
+    vi: [định thức con thứ nhất]
+  home: N24/02-fredholm-determinant/05-fdet-minor
+  prerequisites: [fredholm-determinant]
+  mathlib: none
+- id: regularized-determinant
+  term:
+    en: regularized determinant
+    vi: định thức chính quy hóa
+  forms:
+    en: [regularized determinants]
+    vi: []
+  home: N24/02-fredholm-determinant/08-fdet-regularized
+  prerequisites: [fredholm-determinant, hilbert-schmidt-operator]
+  mathlib: none
+- id: determinant-trace-class
+  term:
+    en: determinant of the identity plus a trace class operator
+    vi: định thức của toán tử đồng nhất cộng một toán tử lớp vết
+  forms:
+    en: [determinant for trace class operators, determinant of the identity plus the trace class operator]
+    vi: []
+  home: N24/02-fredholm-determinant/09-fdet-trace-class
+  prerequisites: [regularized-determinant, trace-class-operator]
+  mathlib: none
+# N23 Special Functions, Asymptotics and Approximation, Chapter 4
+- id: tauberian-theorem
+  term:
+    en: Tauberian theorem
+    vi: định lý Tauber
+  forms:
+    en: [Tauberian theorems]
+    vi: [các định lý Tauber]
+  home: N23/04-tauberian-theorems/02-taub-tauber
+  prerequisites: [abel-mean, cesaro-mean]
+  mathlib: none
+- id: slowly-decreasing-function
+  term:
+    en: slowly decreasing function
+    vi: hàm giảm chậm
+  forms:
+    en: [slowly decreasing functions]
+    vi: [các hàm giảm chậm]
+  home: N23/04-tauberian-theorems/02-taub-tauber
+  prerequisites: [tauberian-theorem]
+  mathlib: none
+- id: hardy-littlewood-tauberian-theorem
+  term:
+    en: Hardy-Littlewood Tauberian theorem
+    vi: định lý Tauber của Hardy-Littlewood
+  forms:
+    en: []
+    vi: []
+  home: N23/04-tauberian-theorems/03-taub-karamata
+  prerequisites: [tauberian-theorem]
+  mathlib: none
+- id: wiener-division-lemma
+  term:
+    en: "Wiener's division lemma"
+    vi: bổ đề chia của Wiener
+  forms:
+    en: []
+    vi: []
+  home: N23/04-tauberian-theorems/04-taub-division
+  prerequisites: [fourier-transform, fejer-kernel]
+  mathlib: none
+- id: wiener-tauberian-theorem
+  term:
+    en: "Wiener's Tauberian theorem"
+    vi: định lý Tauber của Wiener
+  forms:
+    en: []
+    vi: []
+  home: N23/04-tauberian-theorems/05-taub-wiener
+  prerequisites: [tauberian-theorem, wiener-division-lemma]
+  mathlib: none
+- id: pitt-theorem
+  term:
+    en: "Pitt's theorem"
+    vi: định lý Pitt
+  forms:
+    en: []
+    vi: []
+  home: N23/04-tauberian-theorems/05-taub-wiener
+  prerequisites: [wiener-tauberian-theorem, slowly-decreasing-function]
+  mathlib: none
+- id: wiener-ikehara-boundary
+  term:
+    en: Wiener-Ikehara theorem
+    vi: định lý Wiener-Ikehara
+  forms:
+    en: []
+    vi: []
+  home: N23/04-tauberian-theorems/08-taub-ikehara
+  prerequisites: [pitt-theorem, riemann-lebesgue-lemma]
+- id: asymptotic-scale
+  term:
+    en: asymptotic scale
+    vi: thang tiệm cận
+  forms:
+    en: [asymptotic scales]
+    vi: [các thang tiệm cận]
+  home: N23/05-asymptotic-expansions/02-asxp-definition
+  prerequisites: [limit-point]
+  mathlib: none
+- id: asymptotic-expansion
+  term:
+    en: asymptotic expansion
+    vi: khai triển tiệm cận
+  forms:
+    en: [asymptotic expansions]
+    vi: [các khai triển tiệm cận]
+  home: N23/05-asymptotic-expansions/02-asxp-definition
+  prerequisites: [asymptotic-scale]
+  mathlib: none
+- id: borel-ritt-theorem
+  term:
+    en: Borel-Ritt theorem
+    vi: định lý Borel-Ritt
+  forms:
+    en: []
+    vi: []
+  home: N23/05-asymptotic-expansions/04-asxp-borel-ritt
+  prerequisites: [asymptotic-expansion, holomorphic-function]
+  mathlib: none
+- id: watson-lemma
+  term:
+    en: "Watson's lemma"
+    vi: bổ đề Watson
+  forms:
+    en: []
+    vi: []
+  home: N23/05-asymptotic-expansions/05-asxp-watson
+  prerequisites: [asymptotic-expansion, gamma-function]
+  mathlib: none
+- id: optimal-truncation
+  term:
+    en: optimal truncation
+    vi: ngắt tối ưu
+  forms:
+    en: []
+    vi: []
+  home: N23/05-asymptotic-expansions/08-asxp-stokes
+  prerequisites: [asymptotic-expansion]
+  mathlib: none
+- id: stokes-phenomenon
+  term:
+    en: Stokes phenomenon
+    vi: hiện tượng Stokes
+  forms:
+    en: []
+    vi: []
+  home: N23/05-asymptotic-expansions/08-asxp-stokes
+  prerequisites: [asymptotic-expansion, identity-theorem]
+# N24 Integral Equations, Chapter 3
+- id: singular-expansion-kernel
+  term:
+    en: singular value expansion of a kernel
+    vi: khai triển của một nhân theo giá trị kỳ dị
+  forms:
+    en: [singular value expansion, singular value expansions]
+    vi: [khai triển theo giá trị kỳ dị]
+  home: N24/03-hilbert-schmidt-kernels/02-hske-expansion
+  prerequisites: [singular-value, hilbert-schmidt-operator, integral-operator]
+  mathlib: none
+- id: best-degenerate-approximation
+  term:
+    en: best degenerate approximation
+    vi: xấp xỉ suy biến tốt nhất
+  forms:
+    en: [best degenerate approximations]
+    vi: [các xấp xỉ suy biến tốt nhất]
+  home: N24/03-hilbert-schmidt-kernels/03-hske-schmidt
+  prerequisites: [singular-expansion-kernel, degenerate-kernel]
+  mathlib: none
+- id: approximation-number
+  term:
+    en: approximation number
+    vi: số xấp xỉ
+  forms:
+    en: [approximation numbers, approximation number of an operator]
+    vi: [các số xấp xỉ, số xấp xỉ của một toán tử]
+  home: N24/03-hilbert-schmidt-kernels/03-hske-schmidt
+  prerequisites: [operator-norm, rank-of-map, compact-operator]
+  mathlib: none
+- id: weyl-multiplicative-inequality
+  term:
+    en: "Weyl's multiplicative inequality"
+    vi: bất đẳng thức Weyl dạng tích
+  forms:
+    en: ["Weyl's inequality between eigenvalues and singular values", "Weyl's inequality for the products"]
+    vi: [bất đẳng thức Weyl giữa trị riêng và giá trị kỳ dị]
+  home: N24/03-hilbert-schmidt-kernels/06-hske-weyl
+  prerequisites: [singular-value, algebraic-multiplicity, compact-operator]
+  mathlib: none
+- id: first-kind-equation
+  term:
+    en: integral equation of the first kind
+    vi: phương trình tích phân loại một
+  forms:
+    en: [integral equations of the first kind, equation of the first kind, equations of the first kind]
+    vi: [các phương trình tích phân loại một, phương trình loại một]
+  home: N24/03-hilbert-schmidt-kernels/07-hske-picard
+  prerequisites: [integral-operator, compact-operator]
+  mathlib: none
+- id: picard-criterion
+  term:
+    en: "Picard's criterion"
+    vi: tiêu chuẩn Picard
+  forms:
+    en: [criterion of Picard]
+    vi: []
+  home: N24/03-hilbert-schmidt-kernels/07-hske-picard
+  prerequisites: [first-kind-equation, singular-expansion-kernel]
+  mathlib: none
+- id: source-condition
+  term:
+    en: source condition
+    vi: điều kiện nguồn
+  forms:
+    en: [source conditions]
+    vi: [các điều kiện nguồn]
+  home: N24/03-hilbert-schmidt-kernels/08-hske-tikhonov
+  prerequisites: [picard-criterion, adjoint-operator]
+  mathlib: none
+- id: jentzsch-theorem
+  term:
+    en: "Jentzsch's theorem"
+    vi: định lý Jentzsch
+  forms:
+    en: [theorem of Jentzsch]
+    vi: []
+  home: N24/03-hilbert-schmidt-kernels/09-hske-jentzsch
+  prerequisites: [integral-operator, algebraic-multiplicity, transposed-kernel]
+  mathlib: none

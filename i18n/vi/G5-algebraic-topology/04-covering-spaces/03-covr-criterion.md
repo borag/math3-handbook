@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chuẩn nâng"
 source: content/G5-algebraic-topology/04-covering-spaces/03-covr-criterion.md
-source_hash: "9ebee2fa"
+source_hash: "6739e3e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Bây giờ giả sử @eq:covr-criterion, và viết $H = p_* \pi_1(\tilde{X}, \
 *Tính liên tục.* Cho $y \in Y$, cho $U$ là một lân cận được phủ đều của $f(y)$, và cho $V$ là lá trên $U$ chứa $\tilde{f}(y)$. Vì $f$ liên tục và $Y$ liên thông đường địa phương, có một lân cận mở liên thông đường $N$ của $y$ với $f(N) \subseteq U$. Cho $y' \in N$, lấy một đường $\gamma$ từ $y_0$ tới $y$ và một đường $\eta$ trong $N$ từ $y$ tới $y'$, và dùng đường $\gamma \cdot \eta$ để tính $\tilde{f}(y')$. Phép nâng của $f \circ (\gamma \cdot \eta)$ là phép nâng của $f \circ \gamma$, kết thúc tại $\tilde{f}(y)$, nối tiếp bởi phép nâng của $f \circ \eta$ từ $\tilde{f}(y)$. Đường $f \circ \eta$ nằm trong $U$, nên phép nâng của nó từ $\tilde{f}(y)$ là $(p|_V)^{-1} \circ f \circ \eta$. Vậy $\tilde{f}(y') = (p|_V)^{-1}(f(y'))$. Như thế $\tilde{f} = (p|_V)^{-1} \circ f$ trên $N$, và $\tilde{f}$ liên tục tại $y$.
 :::
 
+::: lean thm:covr-lifting-criterion
+:::
+
 Định lý này là **tiêu chuẩn nâng**. Tính liên thông đường địa phương chỉ được dùng cho tính liên tục, và @exr:covr-warsaw đưa ra một không gian liên thông đường $Y$ với $\pi_1(Y)$ tầm thường và một ánh xạ $Y \to S^1$ không có phép nâng lên $\mathbb{R}$.
 
 ::: corollary cor:covr-simply-connected-lift (Các ánh xạ đi ra từ một không gian đơn liên)
@@ -34,6 +37,9 @@ Cho $p \colon (\tilde{X}, \tilde{x}_0) \to (X, x_0)$ là một ánh xạ phủ, 
 
 ::: proof
 Nhóm $\pi_1(Y, y_0)$ tầm thường, nên @eq:covr-criterion đúng.
+:::
+
+::: lean cor:covr-simply-connected-lift
 :::
 
 Chẳng hạn, cho $n \ge 2$. Khi đó $S^n$ đơn liên (@prop:fgrp-sphere), nên mỗi ánh xạ $f \colon S^n \to S^1$ nâng được thành một ánh xạ $\tilde{f} \colon S^n \to \mathbb{R}$. Đường thẳng co rút được, nên $\tilde{f}$ và $f = p \circ \tilde{f}$ đồng luân không.
@@ -50,7 +56,7 @@ Cho $f \colon S^1 \to S^1$ là một ánh xạ với $f(1) = 1$ và bậc $d$, v
 
 Ứng dụng thứ ba dùng sự kiện $\pi_1(\mathbb{R}P^2)$ có cấp $2$, theo @prop:svk-surfaces.
 
-::: proposition prop:covr-rp2-circle (Các ánh xạ từ mặt phẳng xạ ảnh vào đường tròn)
+::: proposition prop:covr-rp2-circle (Các ánh xạ từ mặt phẳng xạ ảnh vào đường tròn) {lean="none: chứng minh cần nhóm cơ bản của mặt phẳng xạ ảnh, mà thư viện này chưa phát biểu"}
 Mỗi ánh xạ $f \colon \mathbb{R}P^2 \to S^1$ đều đồng luân không.
 :::
 
@@ -64,7 +70,7 @@ Vòng của @fig:covr-sphere-rp2 không đồng luân không. Phép nâng của 
 
 Hai không gian phủ $p_1 \colon \tilde{X}_1 \to X$ và $p_2 \colon \tilde{X}_2 \to X$ là đẳng cấu khi có một phép đồng phôi $\varphi \colon \tilde{X}_1 \to \tilde{X}_2$ với $p_2 \circ \varphi = p_1$. Ánh xạ $z \mapsto z^2$ và ánh xạ $S^1 \to \mathbb{R}P^1$ của @ex:covr-sphere-projective là đẳng cấu, qua một phép đồng phôi $\mathbb{R}P^1 \cong S^1$.
 
-::: proposition prop:covr-isomorphic (Khi nào hai không gian phủ đẳng cấu)
+::: proposition prop:covr-isomorphic (Khi nào hai không gian phủ đẳng cấu) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $X$ liên thông đường và liên thông đường địa phương, và cho $p_1 \colon (\tilde{X}_1, \tilde{x}_1) \to (X, x_0)$ và $p_2 \colon (\tilde{X}_2, \tilde{x}_2) \to (X, x_0)$ là các ánh xạ phủ với $\tilde{X}_1$ và $\tilde{X}_2$ liên thông đường. Có một đẳng cấu $\varphi$ với $\varphi(\tilde{x}_1) = \tilde{x}_2$ khi và chỉ khi
 $$ p_{1*} \pi_1(\tilde{X}_1, \tilde{x}_1) = p_{2*} \pi_1(\tilde{X}_2, \tilde{x}_2) . $$ {#eq:covr-same-subgroup}
 Không kể các điểm gốc, $\tilde{X}_1$ và $\tilde{X}_2$ đẳng cấu khi và chỉ khi hai nhóm con liên hợp với nhau trong $\pi_1(X, x_0)$.

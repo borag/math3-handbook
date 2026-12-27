@@ -1,7 +1,7 @@
 ---
 title: Bài toán đặt không chỉnh và chỉnh hóa
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/06-svdc-regularization.md
-source_hash: "2110a07f"
+source_hash: "4b2846ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Nhiễu không có hướng ưu tiên, nên các hệ số $u_i^{\mathsf T} e$ c
 
 Với $i$ nhỏ, các hệ số $u_i^{\mathsf T} b$ giảm nhanh hơn $\sigma_i$, và các tỉ số giảm, nhỏ nhất tại $i = 17$. Các giá trị $\sigma_i$ cắt mức nhiễu tại $i = 29$. Từ đó trở đi, $u_i^{\mathsf T} b$ phần lớn là nhiễu, với trung vị $4.0 \cdot 10^{-4}$ trên $i > 30$, và các tỉ số tăng như $1/\sigma_i$. Hansen đặt tên cho tính chất của dữ liệu chính xác làm cho phần đầu hoạt động được [@hansen1990].
 
-::: definition def:svdc-picard (Điều kiện Picard rời rạc)
+::: definition def:svdc-picard (Điều kiện Picard rời rạc) {lean="none: một định nghĩa không hình thức, vì sự suy giảm trung bình phía trên mức nhiễu không phải là một điều kiện toán học"}
 Cho $A = U \Sigma V^{\mathsf T}$, và cho $b_{\mathrm{ex}} = A x_{\mathrm{ex}}$ là vế phải chính xác. Dữ liệu thỏa **điều kiện Picard rời rạc** nếu các hệ số $\lvert u_i^{\mathsf T} b_{\mathrm{ex}} \rvert$ giảm nhanh hơn các giá trị kỳ dị $\sigma_i$, tính trung bình, chừng nào $\sigma_i$ còn nằm trên mức nhiễu.
 :::
 
@@ -38,6 +38,9 @@ $$ \lVert A x - b \rVert_2^{2} + \lambda^{2} \lVert x \rVert_2^{2} . $$ {#eq:svd
 Số $\lambda$ là tham số chỉnh hóa.
 :::
 
+::: lean def:svdc-tikhonov
+:::
+
 Tikhonov đề xuất phương pháp này năm 1963 cho các phương trình tích phân [@tikhonov1963]. Trong thống kê, cùng phương pháp này là hồi quy ridge [@hoerl1970].
 
 ::: proposition prop:svdc-tikhonov-stacked (Tikhonov dưới dạng bình phương tối thiểu)
@@ -50,9 +53,12 @@ và nó là nghiệm của $(A^{\mathsf T} A + \lambda^{2} I) x = A^{\mathsf T} 
 Bình phương của chuẩn trong @eq:svdc-stacked là $\lVert A x - b \rVert^{2} + \lVert \lambda x \rVert^{2}$, tức là @eq:svdc-tikhonov. Ma trận xếp chồng có các cột độc lập của $\lambda I$, nên nghiệm bình phương tối thiểu là duy nhất và là nghiệm của hệ phương trình chuẩn (@thm:normal-equations). Ma trận Gram của nó là $A^{\mathsf T} A + \lambda^{2} I$, và tích của nó với $(b, 0)$ là $A^{\mathsf T} b$.
 :::
 
+::: lean prop:svdc-tikhonov-stacked
+:::
+
 Vậy QR Householder của ma trận xếp chồng cỡ $(m + n) \times n$ tính được $x_\lambda$ mà không cần lập ra $A^{\mathsf T} A$ (@exr:svdc-stacked).
 
-::: theorem thm:svdc-filter (Tikhonov là một bộ lọc)
+::: theorem thm:svdc-filter (Tikhonov là một bộ lọc) {lean="none: phát biểu được viết theo các hệ số của một SVD đầy đủ cùng các vectơ kỳ dị, và Mathlib không có SVD của ma trận chữ nhật"}
 Cho $A = U \Sigma V^{\mathsf T}$ là một SVD với các giá trị kỳ dị $\sigma_1, \dots, \sigma_n$, $m \ge n$, và $\lambda > 0$. Khi đó $x_\lambda$ là nghiệm được lọc @eq:svdc-filtered với
 $$ \varphi_i = \frac{\sigma_i^{2}}{\sigma_i^{2} + \lambda^{2}} , $$ {#eq:svdc-tik-filter}
 trong đó số hạng bằng 0 khi $\sigma_i = 0$. Với $c_i = u_i^{\mathsf T} b$ và $b_\perp$ là phần của $b$ nằm ngoài không gian sinh bởi $u_1, \dots, u_n$,

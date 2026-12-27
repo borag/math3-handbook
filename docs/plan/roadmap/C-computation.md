@@ -12,7 +12,7 @@ Shelf C holds the mathematics that computes and the mathematics of the sciences:
 | C5 | Data Analysis | undergraduate | 3 | P2, C3, C4, D3 | 400 |
 | C6 | Signal Processing | undergraduate | 4 | N8, C3, P1, C4 | 350 |
 | C8 | Classical Mechanics | undergraduate | 4 | N4, G4 | 400 |
-| C9 | Cryptography | undergraduate | 4 | T4, P1 | 400 |
+| C9 | Cryptography | undergraduate | 4 | T4, P1 | 529 |
 | C7 | Combinatorial Optimization | graduate | | C4, D3, D12 | 450 |
 | C10 | Numerical PDE | graduate | | N11, C3 | 450 |
 | C12 | Mathematics of Machine Learning | graduate | | P8, C5 | 450 |
@@ -49,7 +49,7 @@ Shelf C holds the mathematics that computes and the mathematics of the sciences:
 | C43 | Celestial Mechanics | research | | C20, G16 | 400 |
 | C44 | Geophysical Fluid Dynamics | research | | C20, N22 | 400 |
 
-Totals: 42 volumes, 17,600 pages; by level: undergraduate 7 volumes, 2,800 pages (year 2: 1 volume, 400 pages; year 3: 3 volumes, 1,250 pages; year 4: 3 volumes, 1,150 pages); graduate 14 volumes, 6,200 pages; research 21 volumes, 8,600 pages.
+Totals: 42 volumes, 17,729 pages; by level: undergraduate 7 volumes, 2,929 pages (year 2: 1 volume, 400 pages; year 3: 3 volumes, 1,250 pages; year 4: 3 volumes, 1,279 pages); graduate 14 volumes, 6,200 pages; research 21 volumes, 8,600 pages.
 
 ## Undergraduate
 
@@ -160,7 +160,7 @@ year: 4
 prereqs: [N8, C3, P1, C4]
 pages: 350
 msc: [94A, 42C, 65T]
-status: writing
+status: released
 ```
 
 **Why read it.** Sound, images and radio are functions sampled at discrete points. This volume teaches how to sample, filter and compress them, from the sampling theorem and the fast Fourier transform to wavelets and compressed sensing.
@@ -184,7 +184,7 @@ year: 4
 prereqs: [N4, G4]
 pages: 400
 msc: [70H, 70E, 70F, 37J]
-status: writing
+status: released
 ```
 
 **Why read it.** Classical mechanics is the source of the calculus of variations, symplectic geometry and much of dynamical systems. This volume states Newton's laws, rewrites them in the forms of Lagrange and Hamilton on manifolds, and uses the geometry to solve the integrable systems.
@@ -206,7 +206,7 @@ slug: cryptography
 level: undergraduate
 year: 4
 prereqs: [T4, P1]
-pages: 400
+pages: 529
 msc: [94A, 11T, 68P]
 status: writing
 ```
@@ -233,7 +233,7 @@ level: graduate
 prereqs: [C4, D3, D12]
 pages: 450
 msc: [90C, 05C, 52B]
-status: planned
+status: writing
 ```
 
 **Why read it.** Paths, flows, matchings, tours and schedules are discrete problems, but the best methods for them come from polyhedra and linear programming. This volume teaches the polyhedral method, the exact algorithms it gives, and the approximation algorithms for the problems that are NP-hard.

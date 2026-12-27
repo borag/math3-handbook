@@ -36,6 +36,9 @@ At $H_n(C_\bullet)$: if $c = j(b)$ with $b$ a cycle, then $\partial b = 0 = i(0)
 At $H_{n-1}(A_\bullet)$: $i_* \partial [c] = [i(a)] = [\partial b] = 0$. Conversely, let $a$ be a cycle with $i(a) = \partial b$. Then $c = j(b)$ is a cycle, since $\partial c = j(i(a)) = 0$, and $\partial [c] = [a]$ by @eq:exc-connecting.
 :::
 
+::: lean thm:exc-long-exact
+:::
+
 The sequence of part 1 is the **long exact sequence in homology** of the short exact sequence. Part 2 says that a map of short exact sequences gives a map of long exact sequences in which each square commutes.
 
 ## The five lemma
@@ -54,19 +57,22 @@ Injective: let $x \in A_3$ with $f_3(x) = 0$. Then $f_4(\alpha_3 x) = \beta_3 f_
 Onto: let $z \in B_3$. Since $f_4$ is onto, $\beta_3 z = f_4(y)$ for some $y \in A_4$. Then $f_5(\alpha_4 y) = \beta_4 \beta_3 z = 0$, so $\alpha_4 y = 0$, and $y = \alpha_3 x$ for some $x \in A_3$. Now $\beta_3 (z - f_3(x)) = f_4(y) - f_4(\alpha_3 x) = 0$. So $z - f_3(x) = \beta_2 u$ with $u \in B_2$, and $u = f_2(v)$ since $f_2$ is onto. Then $f_3(x + \alpha_2 v) = f_3(x) + \beta_2 f_2(v) = z$.
 :::
 
+::: lean prop:exc-five-lemma
+:::
+
 The first half of the proof uses only that $f_1$ is onto and that $f_2$ and $f_4$ are injective. The second half uses only that $f_2$ and $f_4$ are onto and that $f_5$ is injective. In most uses, all four outer maps are isomorphisms.
 
 ## Relative homology
 
 Let $A$ be a subspace of $X$. The boundary of a singular chain of $A$ is a chain of $A$, so $C_\bullet(A)$ is a subcomplex of $C_\bullet(X)$ (@def:shom-singular).
 
-::: definition def:exc-relative (Relative homology)
+::: definition def:exc-relative (Relative homology) {lean="none: Mathlib has singular homology, but not relative homology"}
 For a subspace $A \subseteq X$, the quotient groups $C_n(X, A) = C_n(X) / C_n(A)$, with the boundary maps induced by $\partial$, form a chain complex. Its homology groups $H_n(X, A)$ are the **relative homology groups** of the pair $(X, A)$.
 :::
 
 The group $C_n(X, A)$ is free abelian on the singular simplices whose image is not inside $A$. A class of $H_n(X, A)$ is given by a chain $z$ of $X$ with $\partial z$ in $A$, a *relative cycle*. Its class is $0$ when $z = \partial w + a$ with $a$ a chain of $A$. A *map of pairs* $f \colon (X, A) \to (Y, B)$ is a map $f \colon X \to Y$ with $f(A) \subseteq B$. Its chain map $f_\#$ sends $C_\bullet(A)$ into $C_\bullet(B)$, so it induces $f_* \colon H_n(X, A) \to H_n(Y, B)$. If $F \colon X \times I \to Y$ is a homotopy with $F(A \times I) \subseteq B$, then the prism operator of @prop:shom-prism sends the chains of $A$ to chains of $B$. So $F_0$ and $F_1$ induce chain homotopic maps of the quotient complexes, and the same map on $H_n(X, A)$ by @prop:shom-chain-homotopy.
 
-::: proposition prop:exc-pair-sequence (The sequences of a pair and of a triple)
+::: proposition prop:exc-pair-sequence (The sequences of a pair and of a triple) {lean="none: the statement uses relative homology, which Mathlib does not have"}
 Let $A \subseteq X$, with inclusion $i \colon A \to X$ and quotient chain map $j$.
 
 1. The sequence $\cdots \to H_n(A) \xrightarrow{i_*} H_n(X) \xrightarrow{j_*} H_n(X, A) \xrightarrow{\partial} H_{n-1}(A) \to \cdots \to H_0(X, A) \to 0$ is exact, and $\partial [z] = [\partial z]$ for a relative cycle $z$.

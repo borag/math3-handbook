@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Newton tắt dần và độ giảm Newton"
 source: content/C4-optimization/08-newton-quasi-newton/02-qnwt-damped.md
-source_hash: "8214a785"
+source_hash: "7f5f15df"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Nếu $\nabla^2 f(x)$ xác định dương và $\nabla f(x) \ne 0$ thì bước 
 Nghịch đảo của một ma trận xác định dương là xác định dương. Vậy $\nabla f(x)^{\mathsf T} p = - \nabla f(x)^{\mathsf T} \nabla^2 f(x)^{-1} \nabla f(x) < 0$.
 :::
 
+::: lean prop:qnwt-descent
+:::
+
 Đây là trường hợp $D = \nabla^2 f(x)^{-1}$ của nhận xét sau @def:gdes-descent-direction.
 
 ## Độ giảm Newton
@@ -25,6 +28,9 @@ Số $-\nabla f(x)^{\mathsf T} p$ trong chứng minh đo khoảng cách từ $x$
 ::: definition def:qnwt-decrement (Độ giảm Newton)
 Cho $\nabla^2 f(x)$ xác định dương. **Độ giảm Newton** của $f$ tại $x$ là
 $$ \lambda(x) = \big( \nabla f(x)^{\mathsf T} \nabla^2 f(x)^{-1} \nabla f(x) \big)^{1/2} . $$ {#eq:qnwt-decrement}
+:::
+
+::: lean def:qnwt-decrement
 :::
 
 Với bước Newton $p$, ta có $\lambda(x)^2 = -\nabla f(x)^{\mathsf T} p = p^{\mathsf T} \nabla^2 f(x) p$. Vậy $\lambda(x)$ là độ dài của bước Newton trong chuẩn $(v^{\mathsf T} \nabla^2 f(x) v)^{1/2}$ cho bởi ma trận Hesse. Nó bất biến afin: với $g(y) = f(Ay + b)$, các công thức trong chứng minh của @prop:qnwt-affine-invariance cho $\lambda_g(y) = \lambda_f(Ay + b)$ (@exr:qnwt-affine-decrement).
@@ -88,6 +94,7 @@ Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ thuộc lớp $C^2$, và cho $0 < \mu
 $$ \mu I \preceq \nabla^2 f(x) \preceq M I , \qquad \lVert \nabla^2 f(x) - \nabla^2 f(y) \rVert \le L \lVert x - y \rVert . $$
 Chạy các bước của @alg:qnwt-damped-newton, không có phép thử dừng, với $\alpha \in (0, \frac12)$ và $\beta \in (0, 1)$, và đặt
 $$ \eta = \min \big( 1, 3 (1 - 2\alpha) \big) \frac{\mu^2}{L} , \qquad \gamma = \alpha \beta \eta^2 \frac{\mu}{M^2} . $$
+
 1. Nếu $\lVert \nabla f(x_k) \rVert \ge \eta$ thì $f(x_{k+1}) \le f(x_k) - \gamma$.
 2. Nếu $\lVert \nabla f(x_k) \rVert < \eta$ thì phép tìm kiếm theo đường lấy $t = 1$, $\lVert \nabla f(x_{k+1}) \rVert < \eta$, và
 $$ \frac{L}{2\mu^2} \lVert \nabla f(x_{k+1}) \rVert \le \Big( \frac{L}{2\mu^2} \lVert \nabla f(x_k) \rVert \Big)^2 . $$

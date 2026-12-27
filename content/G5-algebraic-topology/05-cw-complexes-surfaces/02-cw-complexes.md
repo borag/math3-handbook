@@ -16,6 +16,9 @@ A **CW complex** is a space $X$ with a sequence of subspaces $X^0 \subseteq X^1 
 The space $X^n$ is the **$n$-skeleton** of $X$. If $X = X^n$ for some $n$, the smallest such $n$ is the *dimension* of $X$. The complex is *finite* if it has finitely many cells in all.
 :::
 
+::: lean def:cw-complex
+:::
+
 The topology of condition 3 is the *weak topology* of the skeleta. If $X = X^n$, then condition 3 holds for free, since $F \cap X^n = F$. So the condition matters only when $X$ has cells of every dimension.
 
 To build a CW complex, we choose the sets $J_n$ and the maps $\varphi_\alpha$ one dimension at a time, and then give the union the weak topology. The torus of @sec:cw-examples has $J_0$, $J_1$ and $J_2$ with $1$, $2$ and $1$ elements. The sphere $S^n$ has two structures: one $0$-cell and one $n$-cell, or two cells in each dimension up to $n$. A topological graph (@def:svk-graph) is a CW complex of dimension at most $1$.
@@ -24,9 +27,12 @@ To build a CW complex, we choose the sets $J_n$ and the maps $\varphi_\alpha$ on
 Let $X$ be a CW complex, and let $\alpha \in J_n$. The **characteristic map** $\Phi_\alpha \colon D^n \to X$ of the cell $\alpha$ is the map $D^n_\alpha \to X^n$ of the attachment, followed by the inclusion of $X^n$ in $X$. Its restriction to $S^{n-1}$ is the map $\varphi_\alpha \colon S^{n-1} \to X^{n-1}$, the **attaching map** of the cell. The image $e_\alpha = \Phi_\alpha(\operatorname{int} D^n)$ is the *open cell*, and $\Phi_\alpha(D^n)$ is the *closed cell*. For a $0$-cell $x \in X^0$, the open cell, the closed cell and the image of $\Phi_x \colon D^0 \to X$ are the point $x$.
 :::
 
+::: lean def:cw-characteristic-map
+:::
+
 By @lem:cw-attach, the map $\Phi_\alpha$ sends $\operatorname{int} D^n$ homeomorphically onto $e_\alpha$, and $e_\alpha$ is open in $X^n$. But $e_\alpha$ need not be open in $X$, since cells of higher dimension attach to it. For example, the $1$-cell $a$ of the torus is not open in $T^2$, since each disc around a point of $a$ meets the $2$-cell. The closed cell is the image of a compact set, so it is compact (@thm:tcpt-image). By continuity it lies in the closure of $e_\alpha$.
 
-::: lemma lem:cw-topology (The topology of a CW complex)
+::: lemma lem:cw-topology (The topology of a CW complex) {lean="none: this library has parts 2 and 3 in another form, but not part 1"}
 Let $X$ be a CW complex.
 
 1. Each skeleton $X^n$ is a closed subset of $X$, and the topology of $X^n$ is its subspace topology.
@@ -56,6 +62,9 @@ A finer structure on the torus, the product of two circles with two $0$-cells an
 A **subcomplex** of a CW complex $X$ is a closed subset $A \subseteq X$ that is a union of open cells of $X$. The pair $(X, A)$ is then a *CW pair*.
 :::
 
+::: lean def:cw-subcomplex
+:::
+
 Each skeleton $X^n$ is a subcomplex, by @lem:cw-topology. In the structure on $S^n$ with two cells in each dimension, each $S^k$ with $k \le n$ is a subcomplex. A vertex together with one open edge of a graph is not a subcomplex, since it is not closed: the other end of the edge lies in its closure.
 
 Let $A$ be a subcomplex and let $e_\alpha \subseteq A$ be an open $n$-cell. The closed cell $\Phi_\alpha(D^n)$ lies in the closure of $e_\alpha$, which lies in $A$ since $A$ is closed. In particular the attaching map $\varphi_\alpha$ takes its values in $A^{n-1} = A \cap X^{n-1}$. So the cells of $A$ are attached to cells of $A$. The next result says that $A$ is a CW complex in its own right.
@@ -70,13 +79,16 @@ The set $A^0$ is discrete as a subset of $X^0$. Let $n \ge 1$, and let $J'_n \su
 For the weak topology, let $F \subseteq A$ meet each $A^n$ in a closed set of $A^n$. Since $A^n$ is closed in $X^n$, the set $F \cap X^n = F \cap A^n$ is closed in $X^n$. So $F$ is closed in $X$.
 :::
 
+::: lean prop:cw-subcomplex-complex
+:::
+
 ## Projective spaces
 
 G1 defined the real projective space $\mathbb{R}P^n$ as the orbit space $S^n / \{ \pm 1 \}$, the space of lines through the origin of $\mathbb{R}^{n+1}$. We write $[x]$ for the class of a unit vector $x$, so $[x] = [-x]$. The map $\mathbb{R}^n \to \mathbb{R}^{n+1}$, $x \mapsto (x, 0)$, sends $S^{n-1}$ into $S^n$ and induces a map $\mathbb{R}P^{n-1} \to \mathbb{R}P^n$. It is injective, and we treat $\mathbb{R}P^{n-1}$ as a subset of $\mathbb{R}P^n$. Two facts make the spaces fit @lem:cw-recognize. The space $\mathbb{R}P^n$ is compact, as the image of $S^n$. It is also Hausdorff. The map $[x] \mapsto x x^{\mathsf{T}}$ to the symmetric matrices is continuous, by @thm:spq-quotient-universal. It is injective: if $x x^{\mathsf{T}} = y y^{\mathsf{T}}$, apply both sides to $x$ to get $x = (y^{\mathsf{T}} x) \, y$, so $y = \pm x$. A space with a continuous injection into a Hausdorff space is Hausdorff.
 
 The **complex projective space** $\mathbb{C}P^n$ is the space of complex lines through the origin of $\mathbb{C}^{n+1}$. It is the orbit space of the unit sphere $S^{2n+1} \subseteq \mathbb{C}^{n+1}$ under the circle group, where $\lambda \in S^1$ acts by $z \mapsto \lambda z$. We write $[z]$ for the class of $z$, so $[z] = [\lambda z]$ for $|\lambda| = 1$. The same arguments show that $\mathbb{C}P^n$ is compact and Hausdorff: if $z z^* = w w^*$ for the conjugate transpose $w^*$, then $z = (w^* z) \, w$ with $|w^* z| = 1$. Again $\mathbb{C}P^{n-1} \subseteq \mathbb{C}P^n$ by $[z] \mapsto [z, 0]$. The space $\mathbb{C}P^0$ is one point.
 
-::: proposition prop:cw-projective (Projective spaces)
+::: proposition prop:cw-projective (Projective spaces) {lean="none: Mathlib has no CW structure on the projective spaces"}
 1. $\mathbb{R}P^n$ is a CW complex with one cell in each dimension $0, 1, \ldots, n$. Its $k$-skeleton is $\mathbb{R}P^k$, and the attaching map of the $k$-cell is the quotient map $S^{k-1} \to \mathbb{R}P^{k-1}$.
 2. $\mathbb{C}P^n$ is a CW complex with one cell in each dimension $0, 2, \ldots, 2n$. Its $2k$-skeleton is $\mathbb{C}P^k$, and the attaching map of the $2k$-cell is the quotient map $S^{2k-1} \to \mathbb{C}P^{k-1}$.
 :::
@@ -97,7 +109,7 @@ The projective plane $\mathbb{R}P^2$ as a CW complex. (a) The disc $D^2$, with e
 
 The lens spaces of Chapter 4 also have one cell in each dimension, but their attaching maps are not quotient maps [@hatcher2002, Example 2.43]. Let $n \ge 2$, $m \ge 2$, $\zeta = e^{2 \pi i / m}$, and let $r_1, \ldots, r_n$ be integers prime to $m$. Let $L$ be the orbit space of the action $k \cdot z = (\zeta^{k r_1} z_1, \ldots, \zeta^{k r_n} z_n)$ on $S^{2n-1} \subseteq \mathbb{C}^n$ of @exr:covr-lens-higher, with the orbit map $\pi$. For $n = 2$, $r_1 = 1$ and $r_2 = r$ this is the lens space $L(m, r)$ of @eq:covr-lens-action. For $m = 2$ it is $\mathbb{R}P^{2n-1}$. For $k \le n$ we view $S^{2k-1}$ as the set of the points of $S^{2n-1}$ with $z_j = 0$ for $j > k$.
 
-::: proposition prop:cw-lens (Cells of a lens space)
+::: proposition prop:cw-lens (Cells of a lens space) {lean="none: Mathlib has no lens spaces"}
 The space $L$ is a CW complex with one cell in each dimension $0, 1, \ldots, 2n - 1$. For $1 \le k \le n$ the following hold.
 
 1. The $(2k-1)$-skeleton is $\pi(S^{2k-1})$.

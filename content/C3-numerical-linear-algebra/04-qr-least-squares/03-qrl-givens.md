@@ -11,6 +11,9 @@ Let $1 \le i < k \le m$, and let $c$ and $s$ be real with $c^{2} + s^{2} = 1$. T
 $$ \begin{pmatrix} g_{ii} & g_{ik} \\ g_{ki} & g_{kk} \end{pmatrix} = \begin{pmatrix} c & s \\ -s & c \end{pmatrix} . $$
 :::
 
+::: lean def:qrl-givens
+:::
+
 The product $G(i, k) A$ changes only rows $i$ and $k$ of $A$. Row $i$ becomes $c$ times row $i$ plus $s$ times row $k$, and row $k$ becomes $-s$ times row $i$ plus $c$ times row $k$. This costs $6$ flops per column. The matrix is orthogonal, since its columns $i$ and $k$ are orthonormal and the others are columns of $I$. For a pair of numbers $(a, b) \ne (0, 0)$, the choice
 $$ r = \pm \sqrt{a^{2} + b^{2}} , \qquad c = \frac{a}{r} , \qquad s = \frac{b}{r} $$ {#eq:qrl-givens-cs}
 gives $\begin{pmatrix} c & s \\ -s & c \end{pmatrix} \begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} r \\ 0 \end{pmatrix}$, because $c a + s b = (a^{2} + b^{2})/r = r$ and $-s a + c b = (-b a + a b)/r = 0$. For $(a, b) = (3, 4)$ this is $c = \tfrac35$, $s = \tfrac45$ and $r = 5$.
@@ -29,7 +32,7 @@ The formula @eq:qrl-givens-cs squares $a$ and $b$. In double precision $a^{2}$ o
 5. | $t \leftarrow b/a$, $\tau \leftarrow \operatorname{sign}(a) \sqrt{1 + t^{2}}$, $c \leftarrow 1/\tau$, $s \leftarrow t/\tau$, $r \leftarrow a \tau$
 :::
 
-::: proposition prop:qrl-givens-safe (The rotation is safe)
+::: proposition prop:qrl-givens-safe (The rotation is safe) {lean="none: the claim is about the intermediate quantities of an algorithm in pseudocode and about overflow in floating point, which Mathlib does not model"}
 In exact arithmetic @alg:qrl-givens returns $c$, $s$ and $r$ with $c^{2} + s^{2} = 1$ and $\begin{pmatrix} c & s \\ -s & c \end{pmatrix} \begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} r \\ 0 \end{pmatrix}$, and $\lvert r \rvert = \sqrt{a^{2} + b^{2}}$. Every intermediate quantity is bounded in absolute value by 2 or by $\lvert r \rvert$. So in floating point no intermediate result overflows unless $r$ does.
 :::
 

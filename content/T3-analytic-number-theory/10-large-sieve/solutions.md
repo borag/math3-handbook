@@ -62,7 +62,7 @@ A fraction $\frac aq$ that is not an integer has at least the distance $\frac1q 
 1. Take $a_n = e(-n\alpha_1)$. Then $|S(\alpha_1)|^2 = N^2 = N \sum |a_n|^2$, and so $\Delta \ge N$. Now take only one coefficient different from 0. Then $|S(\alpha_r)|^2 = \sum |a_n|^2$ for each $r$, and so $\Delta \ge R$.
 2. Let $R = \lfloor \frac1\delta \rfloor \ge 2$ and $\alpha_r = \frac rR$. The distances are at least $\frac1R \ge \delta$. By part 1, $\Delta \ge R > \frac1\delta - 1$.
 
-So a constant that is true for all points with the distance $\delta$ is at least $\max(N, \frac1\delta - 1)$. This is at least half of the constant $N + \frac1\delta - 1$.
+So a constant that is true for all points with distances of at least $\delta$ is at least $\max(N, \frac1\delta - 1)$. This is at least half of the constant $N + \frac1\delta - 1$.
 :::
 
 ::: solution exr:anls-two-rows
@@ -141,7 +141,7 @@ The terms with $k \ge 1$ are $\frac1{\sqrt p} (k + \frac ap)^{-1/2}$. Their sum 
 $$ \sum_{\chi \bmod p} \Big| \sum_a \chi(a) w_a \Big|^2 = (p - 1) \sum_{a = 1}^{p - 1} w_a^2 . $$
 Here $\sum_a w_a^2 = \sum_a \frac1a + O\big( p^{-1/2} \sum_a a^{-1/2} \big) + O(1) = \log p + O(1)$. The principal character gives $\big( \sum_a w_a \big)^2 = O(\sqrt p)^2 = O(p)$. We subtract it and get $p \log p + O(p)$.
 
-So $|L(\frac12, \chi)|$ is about $\sqrt{\log p}$ in mean square over the characters, as $\zeta$ is on the line.
+So the root mean square of $|L(\frac12, \chi)|$ over the characters is about $\sqrt{\log p}$, as for $\zeta$ on the line.
 :::
 
 ::: solution exr:anls-one-modulus
@@ -178,6 +178,7 @@ First, $d_k(n)^2 \le d_{k^2}(n)$. Let $n = x_1 \cdots x_k = y_1 \cdots y_k$. The
 Second, $\sum_{n \le x} d_j(n) \le x(1 + \log x)^{j - 1}$ for $x \ge 1$. This holds for $j = 1$. The step from $j - 1$ to $j$ is
 $$ \sum_{n \le x} d_j(n) = \sum_{a \le x} \sum_{b \le x/a} d_{j - 1}(b) \le \sum_{a \le x} \frac xa (1 + \log x)^{j - 2} \le x (1 + \log x)^{j - 1} . $$
 Take $j = k^2$ and $x = N^k$.
+
 2. The bound is $2Q^4 Q^{-4\sigma} (1 + 2 \log Q)^{k^2 - 1}$, so $\mathcal R = O_{k, \varepsilon}(Q^{4(1 - \sigma) + \varepsilon})$. For $\sigma$ near 1 almost no character has a sum of this size. Bounds of this kind lead to theorems on the density of zeros of L-functions.
 :::
 
@@ -193,6 +194,7 @@ In the last step $\log^2 \frac Qd = \log^2 Q + O(\log Q \cdot \log d)$ for $d \l
 The factor of $G$ at 2 is $\frac14 (1 + 1) = \frac12$. For $p > 2$ it is
 $$ \Big( 1 - \frac1p \Big)^2 \Big( 1 + \frac2{p - 2} \Big) = \frac{(p - 1)^2}{p(p - 2)} = \Big( 1 - \frac1{(p - 1)^2} \Big)^{-1} . $$
 So $G = \frac1{2C_2}$ and $L \sim \frac{\log^2 Q}{4C_2}$.
+
 2. Let $Q = \lfloor \frac{\sqrt x}{\log x} \rfloor$. Then $Q^2 = o(x)$ and $\log Q \sim \frac12 \log x$, so $L \sim \frac{\log^2 x}{16 C_2}$. The number of twin primes is at most
 $$ Q + \frac{x + Q^2}L = (1 + o(1)) \frac{16 C_2 x}{\log^2 x} = (8 + o(1)) \, \frac{2C_2 x}{\log^2 x} . $$
 The first term counts the primes up to $Q$, so $\pi(Q)$ can stand in place of $Q$. For $x = 10^6$ the best $Q$ then gives the bound 41868.0, and the conjectured number is 6917.5. The quotient is 6.1. The limit 8 is still far away, because $L$ has a second term of the order $\log Q$.

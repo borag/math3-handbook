@@ -1,7 +1,7 @@
 ---
 title: Phức CW
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/02-cw-complexes.md
-source_hash: "593644ac"
+source_hash: "dbce8c18"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Một **phức CW** là một không gian $X$ cùng một dãy các không gian 
 Không gian $X^n$ là **khung $n$ chiều** của $X$. Nếu $X = X^n$ với một $n$ nào đó, thì $n$ nhỏ nhất như vậy là *số chiều* của $X$. Phức là *hữu hạn* nếu tổng cộng nó có hữu hạn ô.
 :::
 
+::: lean def:cw-complex
+:::
+
 Tôpô của điều kiện 3 là *tôpô yếu* của các khung. Nếu $X = X^n$, thì điều kiện 3 tự động đúng, vì $F \cap X^n = F$. Vậy điều kiện này chỉ có ý nghĩa khi $X$ có ô ở mọi chiều.
 
 Để dựng một phức CW, ta chọn các tập $J_n$ và các ánh xạ $\varphi_\alpha$ lần lượt từng chiều một, rồi cho hợp của chúng tôpô yếu. Mặt xuyến của @sec:cw-examples có $J_0$, $J_1$ và $J_2$ với $1$, $2$ và $1$ phần tử. Mặt cầu $S^n$ có hai cấu trúc: một ô $0$ chiều và một ô $n$ chiều, hoặc hai ô ở mỗi chiều cho đến $n$. Một đồ thị tôpô (@def:svk-graph) là một phức CW có số chiều nhiều nhất là $1$.
@@ -28,9 +31,12 @@ Tôpô của điều kiện 3 là *tôpô yếu* của các khung. Nếu $X = X^
 Cho $X$ là một phức CW, và cho $\alpha \in J_n$. **Ánh xạ đặc trưng** $\Phi_\alpha \colon D^n \to X$ của ô $\alpha$ là ánh xạ $D^n_\alpha \to X^n$ của phép dán, tiếp theo là phép bao hàm $X^n$ vào $X$. Thu hẹp của nó lên $S^{n-1}$ là ánh xạ $\varphi_\alpha \colon S^{n-1} \to X^{n-1}$, tức **ánh xạ dán** của ô. Ảnh $e_\alpha = \Phi_\alpha(\operatorname{int} D^n)$ là *ô mở*, còn $\Phi_\alpha(D^n)$ là *ô đóng*. Với một ô $0$ chiều $x \in X^0$, ô mở, ô đóng và ảnh của $\Phi_x \colon D^0 \to X$ đều là điểm $x$.
 :::
 
+::: lean def:cw-characteristic-map
+:::
+
 Theo @lem:cw-attach, ánh xạ $\Phi_\alpha$ gửi $\operatorname{int} D^n$ đồng phôi lên $e_\alpha$, và $e_\alpha$ mở trong $X^n$. Nhưng $e_\alpha$ không nhất thiết mở trong $X$, vì các ô có số chiều cao hơn được dán vào nó. Chẳng hạn, ô $1$ chiều $a$ của mặt xuyến không mở trong $T^2$, vì mỗi đĩa quanh một điểm của $a$ đều gặp ô $2$ chiều. Ô đóng là ảnh của một tập compact, nên nó compact (@thm:tcpt-image). Theo tính liên tục, nó nằm trong bao đóng của $e_\alpha$.
 
-::: lemma lem:cw-topology (Tôpô của một phức CW)
+::: lemma lem:cw-topology (Tôpô của một phức CW) {lean="none: thư viện này có phần 2 và phần 3 ở một dạng khác, nhưng không có phần 1"}
 Cho $X$ là một phức CW.
 
 1. Mỗi khung $X^n$ là một tập con đóng của $X$, và tôpô của $X^n$ là tôpô con của nó.
@@ -60,6 +66,9 @@ Một cấu trúc mịn hơn trên mặt xuyến, tích của hai đường trò
 Một **phức con** của một phức CW $X$ là một tập con đóng $A \subseteq X$ là hợp của các ô mở của $X$. Khi đó cặp $(X, A)$ là một *cặp CW*.
 :::
 
+::: lean def:cw-subcomplex
+:::
+
 Mỗi khung $X^n$ là một phức con, theo @lem:cw-topology. Trong cấu trúc trên $S^n$ với hai ô ở mỗi chiều, mỗi $S^k$ với $k \le n$ là một phức con. Một đỉnh cùng với một cạnh mở của một đồ thị không phải là một phức con, vì nó không đóng: đầu mút kia của cạnh nằm trong bao đóng của nó.
 
 Cho $A$ là một phức con và cho $e_\alpha \subseteq A$ là một ô $n$ chiều mở. Ô đóng $\Phi_\alpha(D^n)$ nằm trong bao đóng của $e_\alpha$, mà bao đóng này nằm trong $A$ vì $A$ đóng. Đặc biệt, ánh xạ dán $\varphi_\alpha$ nhận giá trị trong $A^{n-1} = A \cap X^{n-1}$. Vậy các ô của $A$ được dán vào các ô của $A$. Kết quả tiếp theo nói rằng bản thân $A$ là một phức CW.
@@ -74,13 +83,16 @@ Tập $A^0$ rời rạc vì là một tập con của $X^0$. Cho $n \ge 1$, và 
 Với tôpô yếu, cho $F \subseteq A$ gặp mỗi $A^n$ theo một tập đóng của $A^n$. Vì $A^n$ đóng trong $X^n$, tập $F \cap X^n = F \cap A^n$ đóng trong $X^n$. Vậy $F$ đóng trong $X$.
 :::
 
+::: lean prop:cw-subcomplex-complex
+:::
+
 ## Các không gian xạ ảnh
 
 G1 đã định nghĩa không gian xạ ảnh thực $\mathbb{R}P^n$ là không gian quỹ đạo $S^n / \{ \pm 1 \}$, không gian các đường thẳng qua gốc tọa độ của $\mathbb{R}^{n+1}$. Ta viết $[x]$ cho lớp của một vectơ đơn vị $x$, nên $[x] = [-x]$. Ánh xạ $\mathbb{R}^n \to \mathbb{R}^{n+1}$, $x \mapsto (x, 0)$, gửi $S^{n-1}$ vào $S^n$ và cảm sinh một ánh xạ $\mathbb{R}P^{n-1} \to \mathbb{R}P^n$. Nó là đơn ánh, và ta xem $\mathbb{R}P^{n-1}$ như một tập con của $\mathbb{R}P^n$. Hai sự kiện làm cho các không gian này khớp với @lem:cw-recognize. Không gian $\mathbb{R}P^n$ compact, vì là ảnh của $S^n$. Nó cũng Hausdorff. Ánh xạ $[x] \mapsto x x^{\mathsf{T}}$ vào các ma trận đối xứng là liên tục, theo @thm:spq-quotient-universal. Nó là đơn ánh: nếu $x x^{\mathsf{T}} = y y^{\mathsf{T}}$, áp dụng hai vế lên $x$ ta được $x = (y^{\mathsf{T}} x) \, y$, nên $y = \pm x$. Một không gian có một đơn ánh liên tục vào một không gian Hausdorff thì Hausdorff.
 
 **Không gian xạ ảnh phức** $\mathbb{C}P^n$ là không gian các đường thẳng phức qua gốc tọa độ của $\mathbb{C}^{n+1}$. Nó là không gian quỹ đạo của mặt cầu đơn vị $S^{2n+1} \subseteq \mathbb{C}^{n+1}$ dưới tác động của nhóm đường tròn, trong đó $\lambda \in S^1$ tác động bởi $z \mapsto \lambda z$. Ta viết $[z]$ cho lớp của $z$, nên $[z] = [\lambda z]$ với $|\lambda| = 1$. Cùng các lập luận đó cho thấy $\mathbb{C}P^n$ compact và Hausdorff: nếu $z z^* = w w^*$ với chuyển vị liên hợp $w^*$, thì $z = (w^* z) \, w$ với $|w^* z| = 1$. Một lần nữa $\mathbb{C}P^{n-1} \subseteq \mathbb{C}P^n$ qua $[z] \mapsto [z, 0]$. Không gian $\mathbb{C}P^0$ là một điểm.
 
-::: proposition prop:cw-projective (Các không gian xạ ảnh)
+::: proposition prop:cw-projective (Các không gian xạ ảnh) {lean="none: Mathlib không có cấu trúc CW trên các không gian xạ ảnh"}
 1. $\mathbb{R}P^n$ là một phức CW với một ô ở mỗi chiều $0, 1, \ldots, n$. Khung $k$ chiều của nó là $\mathbb{R}P^k$, và ánh xạ dán của ô $k$ chiều là ánh xạ thương $S^{k-1} \to \mathbb{R}P^{k-1}$.
 2. $\mathbb{C}P^n$ là một phức CW với một ô ở mỗi chiều $0, 2, \ldots, 2n$. Khung $2k$ chiều của nó là $\mathbb{C}P^k$, và ánh xạ dán của ô $2k$ chiều là ánh xạ thương $S^{2k-1} \to \mathbb{C}P^{k-1}$.
 :::
@@ -101,7 +113,7 @@ Mặt phẳng xạ ảnh $\mathbb{R}P^2$ như một phức CW. (a) Đĩa $D^2$, 
 
 Các không gian thấu kính của Chương 4 cũng có một ô ở mỗi chiều, nhưng các ánh xạ dán của chúng không phải là ánh xạ thương [@hatcher2002, Example 2.43]. Cho $n \ge 2$, $m \ge 2$, $\zeta = e^{2 \pi i / m}$, và cho $r_1, \ldots, r_n$ là các số nguyên nguyên tố cùng nhau với $m$. Cho $L$ là không gian quỹ đạo của tác động $k \cdot z = (\zeta^{k r_1} z_1, \ldots, \zeta^{k r_n} z_n)$ trên $S^{2n-1} \subseteq \mathbb{C}^n$ của @exr:covr-lens-higher, với ánh xạ quỹ đạo $\pi$. Với $n = 2$, $r_1 = 1$ và $r_2 = r$, đây là không gian thấu kính $L(m, r)$ của @eq:covr-lens-action. Với $m = 2$ nó là $\mathbb{R}P^{2n-1}$. Với $k \le n$, ta xem $S^{2k-1}$ là tập các điểm của $S^{2n-1}$ có $z_j = 0$ với $j > k$.
 
-::: proposition prop:cw-lens (Các ô của một không gian thấu kính)
+::: proposition prop:cw-lens (Các ô của một không gian thấu kính) {lean="none: Mathlib không có không gian thấu kính"}
 Không gian $L$ là một phức CW với một ô ở mỗi chiều $0, 1, \ldots, 2n - 1$. Với $1 \le k \le n$, các điều sau đúng.
 
 1. Khung $(2k-1)$ chiều là $\pi(S^{2k-1})$.

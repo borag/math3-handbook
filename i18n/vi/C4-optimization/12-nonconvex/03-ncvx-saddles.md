@@ -1,7 +1,7 @@
 ---
 title: "Điều kiện bậc hai và điểm yên ngựa"
 source: content/C4-optimization/12-nonconvex/03-ncvx-saddles.md
-source_hash: "804957f6"
+source_hash: "912a0238"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,10 +17,16 @@ Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ thuộc lớp $C^2$. Một điểm $x
 $$ \lVert \nabla f(x) \rVert \le \varepsilon \qquad \text{and} \qquad \lambda_{\min} \big( \nabla^2 f(x) \big) \ge -\sqrt{\rho \varepsilon} . $$ {#eq:ncvx-eps-second-order}
 :::
 
+::: lean def:ncvx-second-order-stationary
+:::
+
 Hai dung sai co giãn như nhau: $\sqrt{\rho \varepsilon}$ có đơn vị của ma trận Hesse. Cách co giãn này đến từ phương pháp Newton với chính quy hóa bậc ba của Y. Nesterov và B. Polyak, phương pháp tìm ra những điểm như vậy [@nesterov2018, Section 4.1].
 
 ::: definition def:ncvx-strict-saddle (Điểm yên ngựa ngặt)
 Cho $f$ thuộc lớp $C^2$. Một điểm tới hạn $x$ của $f$ là một **điểm yên ngựa ngặt** nếu $\lambda_{\min}(\nabla^2 f(x)) < 0$.
+:::
+
+::: lean def:ncvx-strict-saddle
 :::
 
 Tại một điểm yên ngựa ngặt có một hướng $d$ với $d^{\mathsf T} \nabla^2 f(x) d < 0$, một hướng có độ cong âm, và $f$ giảm dọc theo hướng đó ở bậc hai. Vậy một điểm yên ngựa ngặt không phải là điểm cực tiểu địa phương. Mỗi điểm tới hạn của một hàm $C^2$ hoặc là một điểm dừng bậc hai, hoặc là một điểm yên ngựa ngặt. Vấn đề là một điểm dừng bậc hai không nhất thiết là điểm cực tiểu địa phương. Hàm $f(x, y) = x^2 + y^3$ có một điểm tới hạn duy nhất $0$, với ma trận Hesse $\operatorname{diag}(2, 0)$, là ma trận nửa xác định dương. Thế nhưng $f(0, y) = y^3 < 0$ với $y < 0$. @sec:ncvx-hard chỉ ra rằng nói chung không có phép kiểm tra hiệu quả nào quyết định được những trường hợp như vậy. Tính dừng bậc hai là mục tiêu mà các phương pháp có thể đạt tới.
@@ -51,7 +57,7 @@ Dải này là quan trọng. Từ $y_0 = 3$, bước quá dài so với độ co
 
 ## Đa tạp ổn định
 
-Tập các điểm xuất phát mà từ đó các điểm lặp hội tụ tới điểm yên ngựa là đường thẳng $y = 0$. Đó là đa tạp ổn định của điểm bất động $0$ của ánh xạ $g(x, y) = (\frac78 x, \varphi(y))$. Đạo hàm $Dg(0) = \operatorname{diag}(\frac78, \frac98)$ có một trị riêng nhỏ hơn $1$ và một trị riêng lớn hơn, nên $0$ là một điểm bất động hyperbolic của $g$. Với các dòng, N4 chứng minh rằng một tập như vậy là một đa tạp tiếp xúc với các hướng ổn định (@thm:lzn-stable-manifold). @fig:ncvx-stable-manifold cho thấy các đường đi gần điểm yên ngựa.
+Tập các điểm xuất phát mà từ đó các điểm lặp hội tụ tới điểm yên ngựa là đường thẳng $y = 0$. Đó là đa tạp ổn định của điểm bất động $0$ của ánh xạ $g(x, y) = (\frac78 x, \varphi(y))$. Đạo hàm $Dg(0) = \operatorname{diag}(\frac78, \frac98)$ có một trị riêng nhỏ hơn $1$ và một trị riêng lớn hơn, nên $0$ là một điểm bất động hyperbolic của $g$. Với các dòng, một tập như vậy là một đa tạp tiếp xúc với các hướng ổn định (@thm:lzn-stable-manifold). N4 phát biểu định lý này và chứng minh trường hợp điểm yên ngựa trong mặt phẳng, còn N10 chứng minh nó trong trường hợp tổng quát (@thm:stm-stable-manifold-flows). @fig:ncvx-stable-manifold cho thấy các đường đi gần điểm yên ngựa.
 
 ::: figure fig:ncvx-stable-manifold {fig=c4-ncvx-stable-manifold width=0.8}
 Phương pháp hạ gradient với bước $\frac18$ gần điểm yên ngựa của $f(x, y) = \frac12 x^2 - \frac12 y^2 + \frac14 y^4$, từ $x_0 = \pm 1.2$ với $y_0 \in \{0, \pm 0.002, \pm 0.02, \pm 0.1, \pm 0.35\}$. Mỗi bước nhân $x$ với $\frac78$ và, gần điểm yên ngựa, nhân $y$ với khoảng $\frac98$. Các đường đi với $y_0 = 0$ nằm trên đường thẳng $y = 0$, đa tạp ổn định, và hội tụ tới điểm yên ngựa. Các đường đi khác đến gần điểm yên ngựa rồi rời khỏi nó dọc theo trục $y$ về phía $(0, \pm 1)$, $\lvert y_0 \rvert$ càng nhỏ thì rời càng muộn.

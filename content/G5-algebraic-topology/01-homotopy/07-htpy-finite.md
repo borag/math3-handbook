@@ -10,6 +10,9 @@ A space with finitely many points seems too small for homotopy theory. A finite 
 A **finite topological space** is a topological space with a finite set of points. For a point $x$ of a finite space $X$, let $U_x$ be the intersection of all open sets that contain $x$. Write $x \le y$ when $x \in U_y$.
 :::
 
+::: lean def:htpy-finite-space
+:::
+
 There are finitely many open sets, so $U_x$ is open, and it is the smallest open set that contains $x$. The relation $\le$ is reflexive, since $x \in U_x$. It is transitive: if $x \in U_y$ and $y \in U_z$, then $U_y \subseteq U_z$, since $U_z$ is an open set that contains $y$, so $x \in U_z$. A relation that is reflexive and transitive is a *preorder*. So $x \le y$ exactly when $U_x \subseteq U_y$.
 
 A set $U \subseteq X$ is a *down set* when $y \in U$ and $x \le y$ give $x \in U$. The open sets of $X$ are exactly the down sets. An open set $U$ that contains $y$ contains $U_y$, so it is a down set. A down set $U$ is the union of the open sets $U_y$ for $y \in U$, so it is open. Thus the topology gives the preorder, and the preorder gives the topology back. Conversely, for each preorder on a finite set the down sets form a topology, with this preorder as its order. So finite spaces and finite preorders are the same thing. A subspace $A$ of $X$ has the smallest open sets $U_z \cap A$ for $z \in A$, so $A$ carries the restricted order.
@@ -24,9 +27,12 @@ A map $f \colon X \to Y$ of finite spaces is continuous exactly when $x \le y$ g
 Let $f$ be continuous, and let $x \le y$. The set $f^{-1}(U_{f(y)})$ is open and contains $y$, so it contains $U_y$ and $x$. Thus $f(x) \in U_{f(y)}$, that is, $f(x) \le f(y)$. Conversely, let $f$ keep the order, and let $V$ be an open set of $Y$. If $y \in f^{-1}(V)$ and $x \le y$, then $f(x) \le f(y)$ and $f(x) \in V$, since $V$ is a down set. So $f^{-1}(V)$ is a down set, and it is open.
 :::
 
+::: lean prop:htpy-finite-continuous
+:::
+
 For maps $f, g \colon X \to Y$ into a finite space, write $f \le g$ when $f(x) \le g(x)$ for each $x$.
 
-::: lemma lem:htpy-finite-order-homotopy (Comparable maps are homotopic)
+::: lemma lem:htpy-finite-order-homotopy (Comparable maps are homotopic) {lean="none: this library has not stated it yet"}
 Let $X$ be a space, $Y$ a finite space and $f, g \colon X \to Y$ maps with $f \le g$. Then $f \simeq g$ relative to the set of points where $f$ and $g$ agree.
 :::
 
@@ -36,7 +42,7 @@ $$ H^{-1}(V) = \bigl( f^{-1}(V) \times [0, 1) \bigr) \cup \bigl( g^{-1}(V) \time
 which is open. So $H$ is a homotopy from $f$ to $g$. A point $x$ with $f(x) = g(x)$ has $H(x, t) = f(x)$ for each $t$.
 :::
 
-::: lemma lem:htpy-finite-fence (Homotopies of finite spaces are fences)
+::: lemma lem:htpy-finite-fence (Homotopies of finite spaces are fences) {lean="none: this library has not stated it yet"}
 Let $X$ and $Y$ be finite spaces. Maps $f, g \colon X \to Y$ are homotopic exactly when there are maps $f = f_0, f_1, \dots, f_n = g$ such that $f_{i-1} \le f_i$ or $f_{i-1} \ge f_i$ for each $i$.
 :::
 
@@ -52,9 +58,12 @@ From here on all finite spaces are $T_0$, so they are partial orders. Let $\hat{
 A point $x$ of a finite $T_0$ space is a **down beat point** when $\hat{U}_x$ has a [[greatest-element|greatest element]], and an **up beat point** when $\hat{F}_x$ has a least element. A **beat point** is a down beat point or an up beat point.
 :::
 
+::: lean def:htpy-beat-point
+:::
+
 In the Hasse diagram, $x$ is a down beat point when exactly one edge goes down from $x$, and an up beat point when exactly one edge goes up from $x$.
 
-::: proposition prop:htpy-beat-point-removal (Removing a beat point)
+::: proposition prop:htpy-beat-point-removal (Removing a beat point) {lean="none: the proof needs that comparable maps into a finite space are homotopic, which this library has not stated yet"}
 Let $x$ be a beat point of a finite $T_0$ space $X$. Then $X \setminus \{ x \}$ is a deformation retract of $X$.
 :::
 
@@ -66,11 +75,14 @@ Let $x$ be a down beat point, and let $y$ be the greatest element of $\hat{U}_x$
 A **minimal finite space** is a finite $T_0$ space with no beat points. A *core* of a finite $T_0$ space $X$ is a minimal finite space that we get from $X$ by the removal of beat points, one at a time.
 :::
 
+::: lean def:htpy-minimal-space
+:::
+
 Each finite $T_0$ space has a core: remove beat points as long as there is one. The process stops, since each step removes a point. By @prop:htpy-beat-point-removal and @lem:htpy-deformation-equivalence, $X$ has the homotopy type of each of its cores.
 
 ## The theorem of Stong
 
-::: lemma lem:htpy-minimal-identity (Maps near the identity)
+::: lemma lem:htpy-minimal-identity (Maps near the identity) {lean="none: this library has not stated it yet"}
 Let $X$ be a minimal finite space, and let $f \colon X \to X$ be a map with $f \le \mathrm{id}_X$ or $f \ge \mathrm{id}_X$. Then $f = \mathrm{id}_X$.
 :::
 
@@ -78,7 +90,7 @@ Let $X$ be a minimal finite space, and let $f \colon X \to X$ be a map with $f \
 Let $f \le \mathrm{id}_X$. We show $f(x) = x$ by induction on the number of points of $U_x$. Assume that $f(z) = z$ for each $z < x$. If $f(x) \ne x$, then $f(x) < x$, so $f(x) \in \hat{U}_x$. For each $z \in \hat{U}_x$ we have $z = f(z) \le f(x)$. So $f(x)$ is the greatest element of $\hat{U}_x$, and $x$ is a down beat point. This is not possible, so $f(x) = x$. The case $f \ge \mathrm{id}_X$ is the same with the order reversed.
 :::
 
-::: theorem thm:htpy-stong (Stong)
+::: theorem thm:htpy-stong (Stong) {lean="none: the statement uses the core of a finite space, which this library has not defined yet"}
 Two minimal finite spaces have the same homotopy type exactly when they are homeomorphic. So two finite $T_0$ spaces have the same homotopy type exactly when their cores are homeomorphic.
 :::
 
@@ -96,7 +108,7 @@ Step 2. The map $h_{n-1}$ is comparable with $\mathrm{id}_X$, so $h_{n-1} = \mat
 Step 3. Let $X_c$ and $Y_c$ be cores of finite $T_0$ spaces $X$ and $Y$. Then $X \simeq X_c$ and $Y \simeq Y_c$. If $X \simeq Y$, then $X_c \simeq Y_c$, and the cores are homeomorphic by step 2. Conversely, if $X_c \cong Y_c$, then $X \simeq X_c \simeq Y_c \simeq Y$.
 :::
 
-::: corollary cor:htpy-core-unique (The core is unique)
+::: corollary cor:htpy-core-unique (The core is unique) {lean="none: the statement uses the core of a finite space, which this library has not defined yet"}
 All cores of a finite $T_0$ space are homeomorphic. A finite $T_0$ space is contractible exactly when its core is one point.
 :::
 
