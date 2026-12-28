@@ -1,0 +1,4 @@
+# The labels of figs/C3/c3-cgm-lsqr.py in Turkish.
+'LSQR': 'LSQR'
+'CGLS': 'CGLS'
+'$A^{\mathsf T} A \text{ formed}$': '$A^{\mathsf T} A \text{ ile}$'

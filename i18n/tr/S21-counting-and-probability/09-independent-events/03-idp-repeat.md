@@ -1,7 +1,7 @@
 ---
 title: "Tekrarlanan denemeler"
 source: content/S21-counting-and-probability/09-independent-events/03-idp-repeat.md
-source_hash: "4bea5245"
+source_hash: "5030476d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bağımsızlığın çoğu kullanımında ikiden fazla olay vardır: bir madenî
 
 ::: example ex:idp-pairwise (Çiftler yetmez)
 İki hilesiz madenî para atın. $A$ “birinci para tura gelir”, $B$ “ikinci para tura gelir”, $C$ da “iki para farklı yüz gösterir” olayı olsun. TT, TY, YT, YY çıktılarının dördü de eş olasılıklıdır, bu yüzden
-$$ P(A) = P(B) = P(C) = \tfrac{1}{2}, \quad P(A \cap B) = P(\{\text{TT}\}) = \tfrac{1}{4}, \quad P(A \cap C) = P(\{\text{TY}\}) = \tfrac{1}{4}, \quad P(B \cap C) = P(\{\text{YT}\}) = \tfrac{1}{4}. $$
+$$ \begin{gathered} P(A) = P(B) = P(C) = \tfrac{1}{2}, \\ P(A \cap B) = P(\{\text{TT}\}) = \tfrac{1}{4}, \quad P(A \cap C) = P(\{\text{TY}\}) = \tfrac{1}{4}, \quad P(B \cap C) = P(\{\text{YT}\}) = \tfrac{1}{4}. \end{gathered} $$
 Yani her çift bağımsızdır. Ama $A \cap B \cap C = \emptyset$: iki para da tura geldiyse farklı değildir. Bu yüzden $P(A \cap B \cap C) = 0$ olur, $\frac{1}{8}$ değil. $A$ ve $B$'yi biliyorsak $C$'nin gerçekleşmediğini de biliriz.
 :::
 
@@ -22,7 +22,7 @@ Bu yüzden üç olay için çarpım kuralını her çift için ve ayrıca üçü
 
 ::: definition def:idp-mutual (Karşılıklı bağımsız olaylar) {lean="none: the school form of ProbabilityTheory.iIndepSet for finitely many events"}
 $A_1, A_2, \ldots, A_n$ olayları için, bunlardan iki ya da daha fazlası nasıl seçilirse seçilsin, seçilen olayların hepsinin gerçekleşme olasılığı bu olayların olasılıklarının çarpımına eşitse, bu olaylara karşılıklı bağımsız olaylar denir. Üç $A$, $B$, $C$ olayı için bu, şu dört eşitlik demektir:
-$$ P(A \cap B) = P(A) P(B), \quad P(A \cap C) = P(A) P(C), \quad P(B \cap C) = P(B) P(C), \quad P(A \cap B \cap C) = P(A) P(B) P(C). $$
+$$ \begin{gathered} P(A \cap B) = P(A) P(B), \quad P(A \cap C) = P(A) P(C), \quad P(B \cap C) = P(B) P(C), \\ P(A \cap B \cap C) = P(A) P(B) P(C). \end{gathered} $$
 :::
 
 Bu kitapta ikiden fazla olay için “bağımsız” her zaman karşılıklı bağımsız demektir.

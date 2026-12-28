@@ -1,7 +1,7 @@
 ---
 title: "Madenî para hilesiz mi?"
 source: content/S21-counting-and-probability/12-binomial-distribution/05-bdi-decide.md
-source_hash: "cd0b7ed4"
+source_hash: "b00240d3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Bir arkadaşınız size bir madenî para gösteriyor ve onu 20 kez atıyor. Para
 ## Bir sonuç ne kadar şaşırtıcı
 
 Paranın hilesiz olduğunu varsayın. O zaman 20 atıştaki tura sayısı $X$, ortalaması 10 ve standart sapması $\sqrt{5} \approx 2.24$ olan $\operatorname{Bin}(20, \frac{1}{2})$ dağılımına sahiptir. 16 sonucu ortalamanın 6 üstündedir. Tam olarak 16 tura gelme olasılığını sormayız, çünkü her tek değer düşük olasılıklıdır. Ortalamaya uzaklığı en az 16'nınki kadar olan bir sonucun olasılığını sorarız:
-$$ P(X \ge 16) = \frac{\binom{20}{16} + \binom{20}{17} + \binom{20}{18} + \binom{20}{19} + \binom{20}{20}}{2^{20}} = \frac{4845 + 1140 + 190 + 20 + 1}{1\,048\,576} = \frac{6196}{1\,048\,576} \approx 0.0059. $$
+$$ \begin{aligned} P(X \ge 16) &= \frac{\binom{20}{16} + \binom{20}{17} + \binom{20}{18} + \binom{20}{19} + \binom{20}{20}}{2^{20}} \\ &= \frac{4845 + 1140 + 190 + 20 + 1}{1\,048\,576} = \frac{6196}{1\,048\,576} \approx 0.0059. \end{aligned} $$
 Yazı lehine olan bir para, tura lehine olan bir para kadar şüphelidir. @sec:bdi-shape kısmındaki simetriye göre $P(X \le 4)$ de yaklaşık 0.0059'dur. Böylece hilesiz bir para, 10'a uzaklığı en az 16'nınki kadar olan bir sonucu yaklaşık 0.012 olasılıkla verir. Bu, 20 atışlık yaklaşık 85 seriden birine denk gelir. @fig:bdi-tail bu sonuçları gösterir.
 
 ::: figure fig:bdi-tail {fig=s21-bdi-tail width=0.85}

@@ -1,7 +1,7 @@
 ---
 title: "Ortalamadan ne kadar uzak"
 source: content/S21-counting-and-probability/11-numbers-from-chance/05-rvr-spread.md
-source_hash: "2848de1f"
+source_hash: "0f8cc6e6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -73,9 +73,9 @@ $$ \operatorname{Var}(X + Y) = \operatorname{Var}(X) + \operatorname{Var}(Y). $$
 
 ::: proof
 Çıktıları, $X$ ve $Y$'nin $(x, y)$ değer çiftine göre gruplara ayırın. @thm:rvr-outcomes teoreminin ispatındaki gibi şu eşitlik geçerlidir:
-$$ E(XY) = \sum_{x, y} xy\, P(X = x \text{ ve } Y = y) = \sum_{x, y} xy\, P(X = x) P(Y = y) = \Big(\sum_x x P(X = x)\Big)\Big(\sum_y y P(Y = y)\Big). $$
+$$ \begin{aligned} E(XY) &= \sum_{x, y} xy\, P(X = x \text{ ve } Y = y) = \sum_{x, y} xy\, P(X = x) P(Y = y) \\ &= \Big(\sum_x x P(X = x)\Big)\Big(\sum_y y P(Y = y)\Big). \end{aligned} $$
 Bu, $E(X)E(Y)$'dir. Varyans için $(X + Y)^2$'yi açın ve @thm:rvr-shortcut teoremini kullanın:
-$$ \operatorname{Var}(X + Y) = E(X^2) + 2E(XY) + E(Y^2) - \big(E(X) + E(Y)\big)^2 = \operatorname{Var}(X) + \operatorname{Var}(Y) + 2\big(E(XY) - E(X)E(Y)\big). $$
+$$ \begin{aligned} \operatorname{Var}(X + Y) &= E(X^2) + 2E(XY) + E(Y^2) - \big(E(X) + E(Y)\big)^2 \\ &= \operatorname{Var}(X) + \operatorname{Var}(Y) + 2\big(E(XY) - E(X)E(Y)\big). \end{aligned} $$
 Son parantez 0'dır.
 :::
 
