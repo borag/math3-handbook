@@ -1,0 +1,7 @@
+# The labels of figs/C7/c7-pldy-table.py in Turkish.
+'$x_j \text{ free}$': '$x_j \text{ serbest}$'
+'$y_i \text{ free}$': '$y_i \text{ serbest}$'
+'(a)~rows of the primal': '(a)~primalin satırları'
+'(b)~unknowns of the primal': '(b)~primalin bilinmeyenleri'
+'dual (min)': 'dual (min)'
+'primal (max)': 'primal (maks)'

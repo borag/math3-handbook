@@ -8358,7 +8358,7 @@
   term:
     en: feasible potential
     vi: thế chấp nhận được
-    tr: uygun potansiyel
+    tr: olurlu potansiyel
   forms:
     en: [feasible potentials]
     vi: [các thế chấp nhận được]
@@ -8479,7 +8479,7 @@
   term:
     en: random contraction algorithm
     vi: thuật toán co ngẫu nhiên
-    tr: rastgele büzme algoritması
+    tr: rastgele daraltma algoritması
   forms:
     en: [random contraction]
     vi: [co ngẫu nhiên]
