@@ -8211,7 +8211,7 @@
   term:
     en: combinatorial optimization problem
     vi: bài toán tối ưu tổ hợp
-    tr: kombinatorik optimizasyon problemi
+    tr: kombinatoryal optimizasyon problemi
   forms:
     en: [combinatorial optimization problems]
   home: C7/01-graph-problems/02-gopt-instance
