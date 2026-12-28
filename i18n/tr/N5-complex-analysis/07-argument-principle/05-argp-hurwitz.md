@@ -1,7 +1,7 @@
 ---
 title: Hurwitz teoremi
 source: content/N5-complex-analysis/07-argument-principle/05-argp-hurwitz.md
-source_hash: "08911af2"
+source_hash: "b57723b1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Teorem
 
-::: theorem thm:argp-hurwitz (Hurwitz teoremi)
+::: theorem thm:argp-hurwitz (Hurwitz teoremi) {lean="none: this library has only the case without zeros, not the count of the zeros"}
 $U$ bir bölge olsun ve $f_n$ fonksiyonları $U$ üzerinde holomorf olsun. $U$ üzerinde $f_n \to f$ yerel düzgün yakınsasın (@def:cif-locally-uniform). $f$ özdeş olarak $0$ olmasın.
 
 1. $\bar D(a, r) \subseteq U$ ise ve $f$'nin $C(a, r)$ üzerinde sıfırı yoksa, öyle bir $N$ vardır ki $n \ge N$ için $f_n$ ve $f$ fonksiyonlarının $D(a, r)$ içindeki sıfırlarının sayısı, mertebeleriyle sayıldığında aynıdır.
@@ -21,9 +21,6 @@ $U$ bir bölge olsun ve $f_n$ fonksiyonları $U$ üzerinde holomorf olsun. $U$ �
 Madde 1. @thm:cif-weierstrass gereğince limit $f$ holomorftur. Çember kompakttır ve $|f|$ çember üzerinde sürekli ve pozitiftir, bu yüzden $\delta = \min_{C(a, r)} |f| > 0$. Yakınsama çember üzerinde düzgündür, bu yüzden öyle bir $N$ vardır ki $z \in C(a, r)$ ve $n \ge N$ için $|f_n(z) - f(z)| < \delta \le |f(z)|$ olur. @thm:argp-rouche gereğince $f_n$ ve $f$ fonksiyonlarının $D(a, r)$ içinde aynı sayıda sıfırı vardır.
 
 Madde 2. $f(a) = 0$ olsun. $f$, $U$ bölgesinde özdeş olarak $0$ olmadığından sıfırları yalıtılmıştır (@prop:cif-zeros-isolated). Bu yüzden öyle bir $r > 0$ vardır ki $\bar D(a, r) \subseteq U$ olur ve $f$'nin $\bar D(a, r)$ üzerinde $a$ dışında sıfırı yoktur. 1. madde gereğince büyük $n$ için $f_n$'nin $D(a, r)$ içinde bir sıfırı vardır. Bu bir çelişkidir.
-:::
-
-::: lean thm:argp-hurwitz
 :::
 
 @thm:argp-hurwitz teoremine **Hurwitz teoremi** (Hurwitz's theorem) deriz. Küçük $r$ ile 1. madde şunu söyler: $f_n$'nin sıfırları $f$'nin sıfırlarına yakınsar ve $f$'nin her sıfırı, kendi mertebesi kadar $f_n$ sıfırını çeker.

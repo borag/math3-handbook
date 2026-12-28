@@ -1,7 +1,7 @@
 ---
 title: Sonraki adım
 source: content/F5-computability/99-back/02-f5-where-next.md
-source_hash: "685b020f"
+source_hash: "062f387c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bölüm 14 bir hesaplamanın adımlarını saydı ve Cook-Levin teoremini Church
 
 ## F13 İspat Teorisi
 
-Bölüm 9 Peano aritmetiğinin kendi tutarlılığını ispatlayamayacağını ispatladı. Bölüm 10, PA'nın Robinson aritmetiğinin ispatlayamadığı doğru bir $\Pi_1$ cümlesini ve bir $\Pi_2$ cümlesi olan Ackermann fonksiyonunun tamlığını ispatladığını gösterdi. F13, bir teorinin gücünü, iyi sıralı olduğunu ispatlayabildiği ordinallerle ve tam olduğunu ispatlayabildiği fonksiyonlarla ölçer. Gentzen'in PA'nın tutarlılığı üzerine teoremini ispatlar. Ayrıca F3 ve F7'yi de gerektirir.
+Bölüm 9, türetilebilirlik koşullarından ikisini literatürden alarak, Peano aritmetiğinin kendi tutarlılığını ispatlayamayacağını ispatladı. Bölüm 10, PA'nın Robinson aritmetiğinin ispatlayamadığı doğru bir $\Pi_1$ cümlesini ispatladığını gösterdi. Ayrıca PA'nın, bir $\Pi_2$ cümlesi olan Ackermann fonksiyonunun tamlığını ispatladığını, ispat vermeden belirtti. F13, bir teorinin gücünü, iyi sıralı olduğunu ispatlayabildiği ordinallerle ve tam olduğunu ispatlayabildiği fonksiyonlarla ölçer. Gentzen'in PA'nın tutarlılığı üzerine teoremini ispatlar. Ayrıca F3 ve F7'yi de gerektirir.
 
 ## F21 Algoritmik Rastgelelik
 

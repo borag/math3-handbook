@@ -1,7 +1,7 @@
 ---
 title: Doğal sayılar ve tümevarım
 source: content/F1-proofs/07-induction/01-natural-numbers.md
-source_hash: "fc6377e0"
+source_hash: "fe9852dd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Doğal sayıları saymaktan tanıyorsunuz: 0'dan başlayın ve tekrar tekrar 1 e
 2. $0$ hiçbir doğal sayının ardılı değildir: her $n \in \mathbb{N}$ için $n + 1 \neq 0$.
 3. Farklı sayıların ardılları farklıdır: $n + 1 = m + 1$ ise $n = m$.
 4. Bir $S \subseteq \mathbb{N}$ kümesi 0'ı içeriyorsa ve $n$'yi içerdiğinde $n + 1$'i de içeriyorsa $S = \mathbb{N}$.
+:::
+
+::: lean def:natural-numbers
 :::
 
 Bu kitapta ve serinin her cildinde doğal sayılar 0'dan başlar. Birçok kitap onları 1'den başlatır. Lean ve onun kütüphanesi Mathlib de bizim gibi 0'dan başlatır. Bir önerme pozitif sayılara ihtiyaç duyduğunda $n \geq 1$ yazarız.
@@ -73,6 +76,9 @@ $m \in \mathbb{N}$ olsun ve $P(n)$, bir $n$ doğal sayısı hakkında bir önerm
 
 ::: proof
 $j \in \mathbb{N}$ için $Q(j)$, $P(m + j)$ önermesi olsun. O zaman $Q(0)$, $P(m)$'dir ve doğrudur. $Q(j)$ doğruysa $m + j \geq m$ olmak üzere $P(m + j)$ doğrudur, dolayısıyla hipotezden $P(m + j + 1)$ doğrudur ve bu $Q(j + 1)$'dir. @thm:induction gereğince her $j \in \mathbb{N}$ için $Q(j)$ doğrudur. Her $n \geq m$, bir $j \in \mathbb{N}$ için $n = m + j$ biçimindedir, dolayısıyla $P(n)$ doğrudur.
+:::
+
+::: lean cor:ind-start-at-m
 :::
 
 ::: example ex:ind-start-at-three (3'ten itibaren bir eşitsizlik)

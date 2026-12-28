@@ -1,7 +1,7 @@
 ---
 title: Taylor polinomları
 source: content/N1-calculus/09-taylor/01-tay-polynomial.md
-source_hash: "271d3a5f"
+source_hash: "9c167899"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,10 +26,16 @@ $f$ fonksiyonunun $a$ noktasında $n$. mertebeye kadar türevleri olsun. $f$'nin
 $$ T_n(x) = \sum_{k=0}^{n} \frac{f^{(k)}(a)}{k!} (x - a)^k = f(a) + f'(a)(x - a) + \frac{f''(a)}{2} (x - a)^2 + \dots + \frac{f^{(n)}(a)}{n!} (x - a)^n . $$ {#eq:tay-polynomial}
 :::
 
+::: lean def:taylor-polynomial
+:::
+
 Fonksiyon ya da nokta bağlamdan anlaşılmadığında $T_n f$ ya da $T_{n, a} f$ yazarız. @lem:tay-coefficients gereğince $T_n$, $k = 0, 1, \dots, n$ için $p^{(k)}(a) = f^{(k)}(a)$ koşulunu sağlayan, derecesi en çok $n$ olan tek $p$ polinomudur. $T_1$ polinomu teğet doğrudur ve $T_{n+1} = T_n + \frac{f^{(n+1)}(a)}{(n+1)!}(x - a)^{n+1}$ olur: her derece bir terim ekler. $f^{(n)}(a) = 0$ olduğunda $T_n$'nin derecesi $n$'den küçüktür.
 
 ::: definition def:taylor-remainder (Taylor kalanı)
 $f$'nin $a$ noktasındaki $n$. mertebeden **Taylor kalanı** (Taylor remainder), $R_n(x) = f(x) - T_n(x)$ hatasıdır.
+:::
+
+::: lean def:taylor-remainder
 :::
 
 Bölümün geri kalanı $R_n(x)$'in büyüklüğü hakkındadır. Önce birkaç Taylor polinomuna bakalım.

@@ -1,7 +1,7 @@
 ---
 title: "Teklik ve mutlak yakınsaklık"
 source: content/N8-fourier-analysis/01-fourier-series/07-fser-partial-sums.md
-source_hash: "3497552d"
+source_hash: "0650120a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $$ \lVert f * h_\delta - f \rVert_1 \le \frac{1}{2\pi} \int_{-\delta}^{\delta} \
 
 ## Mutlak yakınsaklık
 
-::: theorem thm:fser-absolute-convergence (Toplanabilir katsayılar)
+::: theorem thm:fser-absolute-convergence (Toplanabilir katsayılar) {lean="none: this library has it only for a continuous function, not for an integrable one"}
 $f \in L^1(\mathbb{T})$ ve $\sum_{n \in \mathbb{Z}} |\hat f(n)| < \infty$ olsun. O zaman $S_N f$, $\mathbb{T}$ üzerinde sürekli bir $g$ fonksiyonuna düzgün yakınsar ve hemen her yerde $f = g$ olur. $f$ sürekliyse $S_N f \to f$ yakınsaması düzgündür.
 :::
 
@@ -34,9 +34,6 @@ $f \in L^1(\mathbb{T})$ ve $\sum_{n \in \mathbb{Z}} |\hat f(n)| < \infty$ olsun.
 $\hat f(n) e^{i n \theta}$ terimlerinin sınırları, toplamı sonlu olan $|\hat f(n)|$ sayılarıdır. Gerçek ve sanal kısımlara uygulanan M-testi (@thm:weierstrass-m-test) gereğince $S_N f$ bir $g$ fonksiyonuna düzgün yakınsar. Bu fonksiyon @thm:nsp-uniform-limit gereğince süreklidir. Sabit bir $m$ için $S_N f(\theta) e^{-i m \theta} \to g(\theta) e^{-i m \theta}$ yakınsaması düzgündür, dolayısıyla @thm:uniform-limit-integral ve @eq:fser-orthogonality gereğince şu elde edilir:
 $$ \hat g(m) = \lim_{N \to \infty} \frac{1}{2\pi} \int_{-\pi}^{\pi} S_N f(\theta) e^{-i m \theta} \, d\theta = \hat f(m) . $$
 @thm:fser-uniqueness gereğince hemen her yerde $f = g$ olur. $f$ sürekliyse $f - g$ süreklidir ve hemen her yerde $0$'dır, dolayısıyla her yerde $f = g$ olur.
-:::
-
-::: lean thm:fser-absolute-convergence
 :::
 
 ::: corollary cor:fser-c2-convergence (Pürüzsüz bir fonksiyon için yakınsaklık) {lean="none: a rate of uniform convergence of partial sums; Mathlib has no such bound"}

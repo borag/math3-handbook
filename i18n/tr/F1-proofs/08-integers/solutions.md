@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F1-proofs/08-integers/solutions.md
-source_hash: "fe6054c3"
+source_hash: "9111a7d6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -75,9 +75,11 @@ reviewed_by: ""
 :::
 
 ::: solution exr:int-order-proofs
-1. $c - a = (c - b) + (b - a)$ iki pozitif tam sayının toplamıdır, bu yüzden kural 6 gereğince pozitiftir.
-2. $(b + c) - (a + c) = b - a$ ve bu sayı pozitiftir.
-4. $b - a$ pozitiftir ve kural 7 gereğince $-c$ de pozitiftir. Kural 6 gereğince çarpımları $(b - a)(-c) = ac - bc$ pozitiftir, yani $bc < ac$.
+*Madde 1.* $c - a = (c - b) + (b - a)$ iki pozitif tam sayının toplamıdır, bu yüzden kural 6 gereğince pozitiftir.
+
+*Madde 2.* $(b + c) - (a + c) = b - a$ ve bu sayı pozitiftir.
+
+*Madde 4.* $b - a$ pozitiftir ve kural 7 gereğince $-c$ de pozitiftir. Kural 6 gereğince çarpımları $(b - a)(-c) = ac - bc$ pozitiftir, yani $bc < ac$.
 :::
 
 ::: solution exr:div-gcd-scaling

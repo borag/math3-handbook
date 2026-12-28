@@ -1,7 +1,7 @@
 ---
 title: Küme cebirinin yasaları
 source: content/F1-proofs/04-sets/04-set-algebra.md
-source_hash: "25a96f60"
+source_hash: "b2c01633"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ \begin{aligned} x \in (A \cup B) \cup C &\iff (x \in A \text{ veya } x \in B)
 İlk ve son adım, iki kez kullanılan birleşim tanımıdır. Ortadaki adım, Bölüm 1'deki $(P \lor Q) \lor R \iff P \lor (Q \lor R)$ yasasıdır. Demek ki iki kümenin elemanları aynıdır ve kümeler eşittir.
 :::
 
+::: lean prop:sets-basic-laws
+:::
+
 Bu ispat bir iki yönlü koşullu önerme zinciridir ve iki kapsamayı birden ispatlar. Her adım bir mantık yasasıysa bu türden bir zincir en kısa ispattır. Bir adım daha fazla düşünmeyi gerektirdiğinde, iki ayrı kapsama daha açıktır. Sıradaki ispat iki biçimi de gösterir.
 
 ::: proposition prop:distributive-sets (Dağılma yasaları)
@@ -41,6 +44,9 @@ $x \in A \cap (B \cup C)$ olsun. O zaman $x \in A$ ve ($x \in B$ veya $x \in C$)
 İkinci yasa için bir zincir kullanalım. Her $x$ için
 $$ x \in A \cup (B \cap C) \iff P \lor (Q \land R) \iff (P \lor Q) \land (P \lor R) \iff x \in (A \cup B) \cap (A \cup C), $$
 burada $P$, $Q$ ve $R$ sırasıyla $x \in A$, $x \in B$ ve $x \in C$ önermeleridir. Ortadaki adım, Bölüm 1'deki “veya”nın “ve” üzerine dağılma yasasıdır.
+:::
+
+::: lean prop:distributive-sets
 :::
 
 Bir Venn şeması bir yasayı tahmin etmenize ve kontrol etmenize yardım eder. @fig:venn-three içindeki resimde $B \cup C$, 2 ile 7 arasındaki bölgelerin kümesidir, bu yüzden $A \cap (B \cup C)$ 4, 5 ve 7. bölgelerden oluşur. Sağ tarafta $A \cap B$ 4 ve 7. bölgelerden, $A \cap C$ 5 ve 7. bölgelerden oluşur, dolayısıyla birleşimleri 4, 5 ve 7. bölgelerden oluşur. İki taraf uyuşur. Bu kontrol aslında bir ispattır, çünkü sekiz bölge, üyeliğin sekiz örüntüsünün hepsini kapsar. Dört ya da daha fazla küme için diskler bütün örüntüleri gösteremez ve o zaman yukarıdaki ispatın mantığı bir resimden daha güvenlidir.
@@ -79,6 +85,9 @@ $A$ ve $B$ kümeleri için ancak ve ancak $A \cap B = A$ ise $A \subseteq B$ olu
 $A \subseteq B$ olsun. @prop:sets-basic-laws önermesindeki madde 5'ten $A \cap B \subseteq A$ olur. Öbür kapsama için $x \in A$ alalım. $A \subseteq B$ olduğundan $x \in B$ olur, yani $x \in A \cap B$. Böylece $A \cap B = A$.
 
 Tersine, $A \cap B = A$ olsun ve $x \in A$ alalım. O zaman $x \in A \cap B$ olur, yani $x \in B$. Böylece $A \subseteq B$.
+:::
+
+::: lean prop:sets-subset-intersection
 :::
 
 Aynı olgu birleşim için de geçerlidir: ancak ve ancak $A \cup B = B$ ise $A \subseteq B$ olur. Bunu @exr:sets-union-subset alıştırmasında ispatlarsınız.

@@ -1,7 +1,7 @@
 ---
 title: "Bir grup üzerinde Fourier dönüşümü"
 source: content/N8-fourier-analysis/10-pontryagin-duality/04-pont-fourier.md
-source_hash: "cbbe5207"
+source_hash: "48b6d8e2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,15 +18,12 @@ $$ \hat f(\chi) = \int_G f(x) \, \overline{\chi(x)} \, dx , \qquad \chi \in \hat
 $$ \widehat{f * g} = \hat f \, \hat g , \qquad \widehat{\tau_h f}(\chi) = \overline{\chi(h)} \, \hat f(\chi) , \qquad \widehat{\psi f}(\chi) = \hat f(\chi \overline{\psi}) , \qquad \widehat{f^*} = \overline{\hat f} , $$ {#eq:pont-rules}
 burada $\psi \in \hat G$ ve $f^*(x) = \overline{f(-x)}$'tir. Birincisi @eq:pont-multiplicative eşitliğidir, öbürleri ise tanımdan ve ölçünün değişmezliğinden çıkar.
 
-::: proposition prop:pont-riemann-lebesgue ($G$ üzerinde Riemann-Lebesgue lemması)
+::: proposition prop:pont-riemann-lebesgue ($G$ üzerinde Riemann-Lebesgue lemması) {lean="none: this library has only the bound by the norm of `f`, not that the transform vanishes at infinity"}
 $f \in L^1(G)$ olsun. O zaman $\hat f$, $\hat G$ üzerinde süreklidir, $|\hat f| \le \lVert f \rVert_1$'dir ve $\hat f$ sonsuzda $0$'a yakınsar: her $\varepsilon > 0$ için $\{ \chi : |\hat f(\chi)| \ge \varepsilon \}$ kümesi kompakttır.
 :::
 
 ::: proof
 Sınır $|\chi| = 1$ olduğundan geçerlidir, süreklilik ise @prop:pont-gelfand önermesinin 2. maddesidir. $D = \hat G \cup \{0\}$, 3. maddenin ispatındaki zayıf-yıldız kompakt küme olsun. Bu küme üzerinde $\varphi \mapsto \varphi(f)$ süreklidir ve $\varphi = 0$'daki değeri $0$'dır. Demek ki $\{\varphi \in D : |\varphi(f)| \ge \varepsilon\}$, $D$'de kapalıdır, dolayısıyla kompakttır ve $\hat G$'nin içindedir.
-:::
-
-::: lean prop:pont-riemann-lebesgue
 :::
 
 $\mathbb{R}^n$ ve $\mathbb{T}$ üzerinde bu, Bölüm 5 ve 1'in lemmasıdır; burada pürüzsüz fonksiyonlar kullanılmadan ispatlandı. $\mathbb{Z}$ üzerinde, $\hat{\mathbb{Z}}$ kompakt olduğundan, yalnızca $\hat f$'nin sürekli olduğunu söyler.

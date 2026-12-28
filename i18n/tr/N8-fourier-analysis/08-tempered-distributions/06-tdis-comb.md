@@ -1,7 +1,7 @@
 ---
 title: "Periyodik distribüsyonlar ve Dirac tarağı"
 source: content/N8-fourier-analysis/08-tempered-distributions/06-tdis-comb.md
-source_hash: "a6b71fc5"
+source_hash: "121743fd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $L = \mathbb{Z}$ için bu, tam sayıların tarağıdır.
 
 Tarak ılımlıdır. @eq:tdis-weight gereğince $|\varphi(v)| \le C_n (1 + |v|^2)^{-n} q_{2n}(\varphi)$'dir. $B$ tersinir olmak üzere $L = B\mathbb{Z}^n$ ve bir $c > 0$ için $|Bk| \ge c|k|$ olduğundan, $(1 + |v|^2)^{-n}$'nin $L$ üzerinden toplamı sonludur. $|v| \le R$ olan $v$'ler üzerinden kısmi toplamlar $\mathcal{S}'(\mathbb{R}^n)$'de $\delta_L$'ye yakınsar.
 
-::: theorem thm:tdis-comb (Tarağın dönüşümü)
+::: theorem thm:tdis-comb (Tarağın dönüşümü) {lean="none: this library has only the comb of the integers, not that of a lattice in `ℝⁿ`"}
 $L$, $\mathbb{R}^n$'de dual kafesi $L^*$ (@def:psum-lattice-dual) olan bir kafes olsun. O zaman şu geçerlidir:
 $$ \hat \delta_L = \frac{1}{\operatorname{vol}(L)} \, \delta_{L^*} . $$ {#eq:tdis-comb-transform}
 Özel olarak $\mathbb{Z}$'nin tarağı kendi dönüşümüdür ve $\mathcal{S}'(\mathbb{R})$'de şu geçerlidir:
@@ -32,9 +32,6 @@ $$ \sum_{k \in \mathbb{Z}} e^{2\pi i k x} = \sum_{k \in \mathbb{Z}} \delta_k . $
 $\varphi \in \mathcal{S}(\mathbb{R}^n)$ olsun. @thm:psum-lattice teoremini $x = 0$'da, $\mathcal{S}(\mathbb{R}^n)$'de olan ve $\hat f(w) = \varphi(-w)$ eşitliğini sağlayan $f = \hat \varphi$'ye uygulayın. Bu şunu verir:
 $$ \hat \delta_L(\varphi) = \sum_{v \in L} \hat \varphi(v) = \frac{1}{\operatorname{vol}(L)} \sum_{w \in L^*} \varphi(-w) = \frac{1}{\operatorname{vol}(L)} \, \delta_{L^*}(\varphi) , $$
 çünkü $-L^* = L^*$'dir. $\mathbb{Z}$ kafesinin hacmi $1$'dir ve kendi dualidir. @prop:tdis-delta-transform önermesinin 1. maddesi gereğince $\sum_{|k| \le N} \delta_k$'nin dönüşümü $\sum_{|k| \le N} e^{2\pi i k \xi}$'dir. @thm:tdis-isomorphism teoreminin 2. maddesi gereğince bu dönüşümler $\hat \delta_{\mathbb{Z}} = \delta_{\mathbb{Z}}$'ye yakınsar.
-:::
-
-::: lean thm:tdis-comb
 :::
 
 @fig:tdis-comb içindeki resim $\operatorname{vol}(L) = 2$ olan bir durumu gösteriyor.

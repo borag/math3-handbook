@@ -1,7 +1,7 @@
 ---
 title: Montel teoremi
 source: content/N5-complex-analysis/10-riemann-mapping/02-rmt-montel.md
-source_hash: "85cbc456"
+source_hash: "cc5a2242"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Böylece $L = M/r$ işe yarar. $\varepsilon > 0$ verildiğinde $\delta = \min(r,
 
 ## Montel teoremi
 
-::: theorem thm:rmt-montel (Montel teoremi)
+::: theorem thm:rmt-montel (Montel teoremi) {lean="none: this library has only that the limits are holomorphic, not that a locally bounded family is normal"}
 Yerel sınırlı bir $\mathcal{F} \subseteq H(U)$ ailesi normaldir. Yakınsak dizilerinin limitleri $U$ üzerinde holomorftur.
 :::
 
@@ -61,9 +61,6 @@ Yerel sınırlı bir $\mathcal{F} \subseteq H(U)$ ailesi normaldir. Yakınsak di
 $(f_k)$, $\mathcal{F}$ içinde bir dizi olsun ve $(K_n)$, $U$'nun bir tükenişi olsun. Kompakt $K_1$ kümesi üzerinde $f_k$ fonksiyonları ortak bir sayıyla sınırlıdır ve @prop:rmt-equicontinuous gereğince eş süreklidir. Bu durumda $K_1$ üzerindeki $\operatorname{Re} f_k$ gerçek kısımları $C(K_1)$ içinde sınırlı ve eş sürekli bir aile oluşturur. Bu yüzden Arzelà-Ascoli teoremi (@thm:asc-arzela-ascoli) gereğince bunların bir alt dizisi $K_1$ üzerinde düzgün yakınsar. Teoremi bu alt dizinin sanal kısımlarına yeniden uygulayın. Sonuçta $(f_k)$ dizisinin, $K_1$ üzerinde düzgün yakınsayan bir $(f_{1, k})$ alt dizisi elde edilir.
 
 Aynı yolla $(f_{1, k})$ dizisinin, $K_2$ üzerinde düzgün yakınsayan bir $(f_{2, k})$ alt dizisi vardır ve böyle sürer. $g_k = f_{k, k}$ köşegen dizisi $(f_k)$ dizisinin bir alt dizisidir ve @prop:asc-diagonal içindeki gibi, $n$ indisinden itibaren $(f_{n, k})$ dizisinin bir alt dizisidir. Böylece $(g_k)$ her $K_n$ üzerinde düzgün yakınsar. $U$'nun her kompakt alt kümesi bir $K_n$ içinde yer alır, bu yüzden $(g_k)$ yerel düzgün yakınsar. Limiti @thm:cif-weierstrass gereğince holomorftur.
-:::
-
-::: lean thm:rmt-montel
 :::
 
 @thm:rmt-montel ile verilen teoreme **Montel teoremi** (Montel's theorem) denir. Bir sınır bilindiğinde kompaktlığı kendiliğinden verir. Dönüşüm teoremindeki sınırlar diskten gelir: $\mathbb{D}$ içine giden dönüşümlerden oluşan bir aile $1$ ile sınırlıdır. Karşıtı da geçerlidir: normal bir aile yerel sınırlıdır (@exr:rmt-montel-converse). Yani $H(U)$ içinde bir kümenin kapanışı ancak ve ancak küme yerel sınırlı ise kompakttır; tıpkı $\mathbb{C}^n$ içinde bir kümenin kapanışının ancak ve ancak küme sınırlı ise kompakt olması gibi.

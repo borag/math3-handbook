@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N7-functional-analysis/05-baire-at-work/exercises.md
-source_hash: "87e986d6"
+source_hash: "55b4bd73"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -70,6 +70,9 @@ $E_n x = (x_1, \dots, x_n, 0, 0, \ldots)$ olsun.
 
 ::: exercise exr:omap-lean {level=2 lean=true}
 Lean'de Mathlib ile `E` ve `F` gerçek Banach uzayları ve `T : E →L[ℝ] F` örten olsun. @thm:omap-open-mapping teoremindeki gibi `IsOpenMap T`'yi ispatlayın. Sonra `T` birebir de olsun ve @thm:omap-bounded-inverse teoremindeki gibi, `T (S y) = y` eşitliğini her `y` için sağlayan bir `S : F →L[ℝ] E` kurun.
+:::
+
+::: lean exr:omap-lean
 :::
 
 ::: exercise exr:omap-open-from-inverse {level=3}

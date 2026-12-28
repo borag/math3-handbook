@@ -1,7 +1,7 @@
 ---
 title: "Karşılaştırma"
 source: content/N11-elliptic-equations/11-quasilinear-equations/02-eql-comparison.md
-source_hash: "d15b2d85"
+source_hash: "c15aceec"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,7 @@ Denklem doğrusal değildir, dolayısıyla iki çözümün farkı aynı denklemi
 
 ::: theorem thm:eql-comparison (Kuazi doğrusal denklemler için karşılaştırma)
 $Q$, @def:eql-quasilinear tanımındaki gibi olsun ve $u, v \in C^2(U)$, $U$'da $Qu \le Qv$'yi sağlasın.
+
 1. $u$ ve $v$, $\bar U$ üzerinde sürekli ve $\partial U$ üzerinde $u \le v$ ise $U$'da $u \le v$'dir.
 2. $U$ bağlantılıysa, $U$'da $u \le v$ ise ve bir $x_1 \in U$ için $u(x_1) = v(x_1)$ ise $U$'da $u = v$'dir.
 :::

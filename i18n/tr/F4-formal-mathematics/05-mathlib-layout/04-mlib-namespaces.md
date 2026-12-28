@@ -1,7 +1,7 @@
 ---
 title: Ad alanları ve nokta gösterimi
 source: content/F4-formal-mathematics/05-mathlib-layout/04-mlib-namespaces.md
-source_hash: "125f6eb8"
+source_hash: "0127a732"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -155,6 +155,9 @@ Böylece `h.le` ve `le_of_lt h` aynı ispattır.
 
 ::: proof
 @def:mlib-dot-notation gereğince `h`'nin tipi `LT.lt a b` olup başı `LT.lt` olduğundan `h.le`, `LT.lt.le h` demektir. Takma ad, aynı bildirimin ikinci bir adıdır: `LT.lt.le`, `le_of_lt` olarak açılır. Böylece `h.le`, `le_of_lt h` olarak açılır.
+:::
+
+::: lean prop:mlib-dot-notation
 :::
 
 ```lean

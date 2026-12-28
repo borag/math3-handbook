@@ -1,7 +1,7 @@
 ---
 title: Kesme elemesinin sonuçları
 source: content/F7-type-theory/04-cut-elimination/05-cutel-consequences.md
-source_hash: "6f8b2270"
+source_hash: "72ad1746"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,15 +27,12 @@ LJ'nin her kuralı için, öncüllerin her formülü sonucun bir formülünün a
 
 $\Rightarrow \bot$ sekuenti LJ + Cut'ta türetilemez. Türetilebilseydi @thm:cutel-hauptsatz gereğince LJ'de de türetilebilir olurdu. Ama LJ'nin hiçbir kuralı $\Rightarrow \bot$ ile bitmez. Bir aksiyom ve $\mathrm{L}{\bot}$ solda bir formül ister, bir sol kural üzerinde işleyeceği bir formül ister, bir sağ kural da sağda bileşik bir formül üretir. Dolayısıyla LJ + Cut tutarlıdır ve @thm:cutel-translation gereğince sezgici doğal çıkarım da tutarlıdır.
 
-::: proposition prop:cutel-disjunction (Disjonksiyon özelliği)
+::: proposition prop:cutel-disjunction (Disjonksiyon özelliği) {lean="none: this library has only the case of a derivation without cuts, not the step that removes the cuts"}
 $\Rightarrow A \vee B$ sekuenti LJ + Cut'ta türetilebiliyorsa, $\Rightarrow A$ ya da $\Rightarrow B$ türetilebilir.
 :::
 
 ::: proof
 @thm:cutel-hauptsatz gereğince LJ'de bir türetim alalım. Son sekuentinin sol tarafı boştur, bu yüzden son kuralı bir aksiyom, $\mathrm{L}{\bot}$ ya da bir sol kural değildir. Son kural $\vee$ için bir sağ kuraldır ve öncülü $\Rightarrow A$ ya da $\Rightarrow B$'dir.
-:::
-
-::: lean prop:cutel-disjunction
 :::
 
 İspat yalnızca son kurala bakar. Bütün normal terimlerin biçimini gerektiren @prop:cuho-disjunction ile karşılaştırın.

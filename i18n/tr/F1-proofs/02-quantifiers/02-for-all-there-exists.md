@@ -1,7 +1,7 @@
 ---
 title: Her ve vardır
 source: content/F1-proofs/02-quantifiers/02-for-all-there-exists.md
-source_hash: "2e9e768b"
+source_hash: "a2449add"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $P(x)$, bir $D$ tanım kümesi üzerinde bir yüklem olsun. “her $x$ için $P(
 
 ::: definition def:existential-quantifier (Varlıksal niceleyici)
 $P(x)$, bir $D$ tanım kümesi üzerinde bir yüklem olsun. “$P(x)$ olan bir $x$ vardır” diye okunan $\exists x \, P(x)$ önermesi, $D$'nin en az bir $a$ nesnesi için $P(a)$ doğruysa doğrudur, aksi hâlde yanlıştır. $\exists$ simgesine **varlıksal niceleyici** (existential quantifier) denir.
+:::
+
+::: lean def:existential-quantifier
 :::
 
 $\forall$ simgesi, İngilizce “all” (hepsi) sözcüğündeki A harfinin ters çevrilmiş hâlidir. $\exists$ simgesi, “exists” (vardır) sözcüğündeki E harfinin aynadaki görüntüsüdür. Doğruluk kümesi diliyle: $\forall x \, P(x)$, doğruluk kümesinin bütün tanım kümesi olduğunu söyler. $\exists x \, P(x)$ ise doğruluk kümesinin boş olmadığını söyler.

@@ -1,7 +1,7 @@
 ---
 title: Yakınsama ne kadar hızlı
 source: content/P1-probability/11-central-limit-theorem/08-clt-berry-esseen.md
-source_hash: "8b49a44b"
+source_hash: "9ce258bc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,12 +12,9 @@ Bu bölümdeki örnekler, $D_n$'nin $\frac{1}{\sqrt n}$ gibi azaldığını ve s
 
 ## Berry-Esseen sınırı
 
-::: proposition prop:berry-esseen (Berry-Esseen sınırı)
+::: proposition prop:berry-esseen (Berry-Esseen sınırı) {lean="none: this library has only the uniform convergence to the normal law, not the bound on its rate"}
 $X_1, X_2, \ldots$ bağımsız ve aynı dağılımlı olsun; ortalamaları $\mu$, varyansları $\sigma^2 > 0$ ve üçüncü mutlak merkezî momentleri $\rho = \mathbb{E}\big[|X_1 - \mu|^3\big]$ sonlu olsun. $Z_n = \frac{S_n - n\mu}{\sigma\sqrt n}$ olsun. O zaman her $n \ge 1$ için,
 $$ \sup_{x \in \mathbb{R}} \big| \mathbb{P}(Z_n \le x) - \Phi(x) \big| \le \frac{C \rho}{\sigma^3 \sqrt n} \qquad \text{burada } C = 0.4748 . $$ {#eq:clt-berry-esseen}
-:::
-
-::: lean prop:berry-esseen
 :::
 
 İspat, $Z_n$ ile $Z$'nin karakteristik fonksiyonlarını karşılaştırır ve Esseen'in bir eşitsizliği aralarındaki uzaklığı dağılım fonksiyonları için bir sınıra dönüştürür. İspat P3 cildindedir. Sabitin değerinin uzun bir tarihi vardır. Esseen sınırı $C = 7.59$ ile ispatladı ve birçok yazar sabiti küçülttü. $0.4748$ değeri 2011'de Irina Shevtsova'ya aittir [@shevtsova2011]. Esseen ayrıca $0.4097$'den küçük hiçbir sabitin bütün dağılımlar için geçerli olmadığını da ispatladı. $\frac{\rho}{\sigma^3}$ oranı birimlere bağlı değildir ve $|X_1 - \mu|^2$ ile $y \mapsto y^{3/2}$ dışbükey fonksiyonuna uygulanan Jensen eşitsizliği (@thm:jensen) gereğince en az 1'dir.

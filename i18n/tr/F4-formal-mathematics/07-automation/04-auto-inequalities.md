@@ -1,7 +1,7 @@
 ---
 title: Eşitsizlikler
 source: content/F4-formal-mathematics/07-automation/04-auto-inequalities.md
-source_hash: "7e71b0bc"
+source_hash: "4c5a3dd2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Sistemin çözümü olmadığında neden her zaman bir sertifika vardır? `ℚ` 
 
 ::: theorem thm:auto-farkas (Farkas)
 $K$ sıralı bir cisim olsun ve $x \in K^n$ için $i \in I$ olmak üzere $a_i \cdot x \le b_i$ ile $i \in J$ olmak üzere $a_i \cdot x < b_i$, doğrusal eşitsizliklerden oluşan sonlu bir sistem olsun. Sistemin çözümü, ancak ve ancak $\sum_i \lambda_i a_i = 0$ eşitliğini ve ya $\sum_i \lambda_i b_i < 0$ koşulunu ya da $\sum_i \lambda_i b_i = 0$ ile bir $i \in J$ için $\lambda_i > 0$ koşulunu sağlayan $\lambda_i \ge 0$ ($i \in I \cup J$) sayıları varsa yoktur.
+:::
+
+::: lean thm:auto-farkas
 :::
 
 $\lambda_i$ katsayıları sertifikadır: bileşim, $c < 0$ olmak üzere $0 \le c$ ya da $0 < 0$ biçimini alır. **Farkas lemması** (Farkas lemma) adı, onun bir biçimini 1902'de ispatlayan Julius Farkas'tan gelir [@farkas1902]. Aşağıdaki ispat, Fourier'nin 1826'da anlattığı [@fourier1826] ve Motzkin'in 1936'da yeniden incelediği [@motzkin1936] bir seferde bir değişkeni yok etme yöntemini kullanır.

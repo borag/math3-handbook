@@ -1,7 +1,7 @@
 ---
 title: Diferansiyel denklemler ve yön alanları
 source: content/N1-calculus/17-differential-equations/01-ode-intro.md
-source_hash: "d69dfef9"
+source_hash: "5cf6b95c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Bir integralin birçok ters türevi olması gibi, bir denklemin de birçok çöz
 $f : D \to \mathbb{R}$ olsun ve $(x_0, y_0) \in D$ olsun. Şu probleme bir **başlangıç değer problemi** (initial value problem) denir:
 $$ y' = f(x, y), \qquad y(x_0) = y_0 $$ {#eq:ode-ivp}
 Bu problem, $y' = f(x, y)$ denkleminin $x_0$'ı içeren bir $I$ aralığında tanımlı ve $y(x_0) = y_0$ olan bir $y$ çözümünü arar. $y(x_0) = y_0$ koşulu başlangıç koşuludur.
+:::
+
+::: lean def:solution-ivp
 :::
 
 ::: example ex:ode-antiderivative (Sağ tarafında y olmayan bir denklem)

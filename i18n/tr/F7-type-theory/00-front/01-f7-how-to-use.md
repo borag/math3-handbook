@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/F7-type-theory/00-front/01-f7-how-to-use.md
-source_hash: "dd9586f6"
+source_hash: "899eb41d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -88,7 +88,7 @@ Kitabı sırayla okuyabilirsiniz. Bölüm 1, 2, 3, 5, 7 ve 8 çekirdektir ve ço
 - Dönüm noktasına: Bölüm 1, 2, 3, 5 ve 6.
 - Lean'in çekirdeğine: çekirdek, sonra Bölüm 9, 10 ve 12.
 - Univalence ilkesine: çekirdek, sonra Bölüm 9, 10 ve 11.
-- F13 İspat Teorisi'ne: Bölüm 1 ile 6 arası, sonra 9, 10 ve 13.
+- F13 İspat Teorisi'ne: Bölüm 1 ile 6 arası ve T sistemi üzerine Kısım 8.1, sonra Bölüm 9, 10 ve 13.
 - Programcılar için: çekirdek, sonra Bölüm 9.
 - Bir dönemlik ders: Bölüm 1 ile 3 arası, 5, 7 ile 10 arası ve 12.
 

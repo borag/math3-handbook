@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/D2-combinatorics/06-transfer-matrix/notes.md
-source_hash: "ee7d7543"
+source_hash: "80233f5c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ W. Penney oyununu 1969'da Journal of Recreational Mathematics dergisinde ortaya 
 
 ## Buradan nereye
 
-Bölüm 7, üreteç fonksiyonları nesnelerin yapısından kurar ve @sec:tfm-automata kısmındaki düzenli diller bunun ilk örnekleri arasındadır. Bölüm 11, rasyonel olmayan fonksiyonların katsayılarının büyümesini bulur. D9, sonlu otomatları ve düzenli dilleri kendi başlarına inceler. D3, Bölüm 10, Kasteleyn'in ispatının arkasındaki fikir olan mükemmel eşlemelere ve determinantlara geri döner. A2 cildi Perron ve Frobenius teoremini ispatlar.
+Bölüm 7, üreteç fonksiyonları nesnelerin yapısından kurar ve @sec:tfm-automata kısmındaki düzenli diller bunun ilk örnekleri arasındadır. Bölüm 11, rasyonel olmayan fonksiyonların katsayılarının büyümesini bulur. F5, Kısım 2.6 sonlu otomatları Turing makineleriyle karşılaştırır ve palindromların düzenli bir dil olmadığını gösterir. D3, Bölüm 10, Kasteleyn'in ispatının arkasındaki fikir olan mükemmel eşlemelere ve determinantlara geri döner. A2 cildi Perron ve Frobenius teoremini ispatlar.
 
 ## Başka kitaplar
 

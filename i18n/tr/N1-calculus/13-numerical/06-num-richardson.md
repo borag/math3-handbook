@@ -1,7 +1,7 @@
 ---
 title: Richardson ekstrapolasyonu ve Romberg yöntemi
 source: content/N1-calculus/13-numerical/06-num-richardson.md
-source_hash: "0bee5c19"
+source_hash: "af2f008c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ $j = 1$ sütunu Simpson kuralıdır ve $j$ sütunu $c_j h^{2j}$ terimini yok ede
 5. | $j = 1, \ldots, k$ için:
 6. | | $R(k, j) = R(k, j-1) + (R(k, j-1) - R(k-1, j-1))/(4^j - 1)$ olsun
 7. $R$ tablosunu döndürün
+:::
+
+::: lean alg:romberg
 :::
 
 Algoritmanın 4. satırı $T_{2^{k-1}}$ değerlerini yeniden kullanır, bu yüzden her satır yalnızca orta noktalardaki yeni $f$ değerlerinin maliyetini taşır.

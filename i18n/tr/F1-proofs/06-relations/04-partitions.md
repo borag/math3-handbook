@@ -1,7 +1,7 @@
 ---
 title: Bölüntüler
 source: content/F1-proofs/06-relations/04-partitions.md
-source_hash: "60e0ced9"
+source_hash: "8907bd1e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $A$'nın alt kümelerinden (bölüntünün bloklarından) oluşan ve şu koşull
 1. hiçbir blok boş değildir;
 2. farklı iki blok ayrıktır: $S, T \in \mathcal{P}$ ve $S \neq T$ ise $S \cap T = \varnothing$;
 3. blokların birleşimi $A$'dır: her $a \in A$ bir bloğun içindedir.
+:::
+
+::: lean def:partition
 :::
 
 Koşul 2 ve 3 birlikte, $A$'nın her elemanının tek bir blokta bulunduğunu söyler.
@@ -67,6 +70,9 @@ Her $S$ bloğu, $S \times S$ içindeki bütün ikilileri katar. Bağıntının t
 
 ::: proof
 @thm:equivalence-partition gereğince bir kümenin denklik bağıntıları, bölüntüleriyle birebir karşılık gelir. @ex:rel-partitions-small örneğinde görüldüğü gibi üç elemanlı bir kümenin beş bölüntüsü vardır.
+:::
+
+::: lean cor:rel-count-equivalences
 :::
 
 $n$ elemanlı bir kümenin bölüntülerinin sayısı $B_n$ Bell sayısıdır. İlk değerler $B_1 = 1$, $B_2 = 2$, $B_3 = 5$, $B_4 = 15$ ve $B_5 = 52$'dir. @exr:rel-five-equivalences alıştırması sizden $B_4 = 15$ olduğunu kontrol etmenizi ister.

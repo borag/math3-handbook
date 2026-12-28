@@ -1,7 +1,7 @@
 ---
 title: Uç değer teoremi
 source: content/N1-calculus/06-intervals/03-int-evt.md
-source_hash: "76c42d5f"
+source_hash: "dbf35ed4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ En büyük değeri olmayan üç fonksiyon. (a) $(0, 1]$ üzerinde $1/x$ sürekli
 
 ::: definition def:int-extremum (Maksimum ve minimum)
 $f : D \to \mathbb{R}$ ve $c \in D$ olsun. Her $x \in D$ için $f(x) \le f(c)$ ise $f$ fonksiyonunun $c$ noktasında bir **maksimum**u (maximum) vardır. Her $x \in D$ için $f(x) \ge f(c)$ ise $f$'nin $c$ noktasında bir **minimum**u vardır. O zaman $f(c)$ sayısı, $f$'nin $D$ üzerindeki maksimum değeri ya da minimum değeridir.
+:::
+
+::: lean def:int-extremum
 :::
 
 Değerler kümesinin supremumu bir değer olduğunda maksimum değer bu supremumdur. Aşağıdaki teorem, kapalı ve sınırlı bir aralıkta sürekli bir fonksiyonda bu üç aksaklıktan hiçbirinin olmadığını söyler. İspatın iki adımı vardır. İlk adım (a) kısmındaki aksaklığı dışarıda bırakır.
@@ -41,6 +44,9 @@ $$ M - \frac1n < f(x_n) \le M . $$
 @thm:bolzano-weierstrass gereğince bir $(x_{n_k})$ alt dizisinin limiti $c$'dir ve lemmanın ispatındaki gibi $c \in [a, b]$ olur. @cor:cont-sequential gereğince $f(x_{n_k}) \to f(c)$ olur. $M - 1/n_k < f(x_{n_k}) \le M$ eşitsizlikleri ve @prop:limit-preserves-le, $M \le f(c) \le M$ sonucunu verir. Yani $f(c) = M$ ve $f$ fonksiyonunun $c$ noktasında bir maksimumu vardır. Minimum için aynı işlemi $-f$ fonksiyonuna uygulayın.
 :::
 
+::: lean thm:extreme-value
+:::
+
 @fig:int-evt, üçüncü dereceden bir polinom için teoremin iki noktasını gösteriyor. Teorem bu noktaların var olduğunu garanti eder, ama nerede olduklarını söylemez.
 
 ::: figure fig:int-evt {fig=n1-evt width=0.8}
@@ -61,6 +67,9 @@ $f$ fonksiyonu $[a, b]$ üzerinde sürekli olsun, minimum değeri $m$ ve maksimu
 
 ::: proof
 $m$ ve $M$'nin tanımı gereğince değerler $[m, M]$ içinde yer alır. $m$ ve $M$'nin ikisi de değerdir ve $d$ ile $c$ noktaları arasındaki aralığa uygulanan @thm:intermediate-value gereğince aradaki her sayı da bir değerdir.
+:::
+
+::: lean cor:int-image-closed
 :::
 
 @thm:extreme-value içindeki her varsayım gereklidir; @fig:int-evt-failures, varsayımlardan biri olmadığında neyin bozulduğunu gösterir. Sınırlı olmayan bir aralıkta da sonuç bozulur: $[0, \infty)$ üzerinde $x$ fonksiyonunun maksimumu yoktur. $[0, \infty)$ üzerinde $1/(1 + x^2)$ fonksiyonunun maksimumu 0 noktasında 1'dir ama minimumu yoktur, çünkü değerleri 0'a yaklaşır ve ona hiç ulaşmaz.

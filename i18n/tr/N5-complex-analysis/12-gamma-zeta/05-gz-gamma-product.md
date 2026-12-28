@@ -1,7 +1,7 @@
 ---
 title: Çarpımlar ve yansıma formülü
 source: content/N5-complex-analysis/12-gamma-zeta/05-gz-gamma-product.md
-source_hash: "1b4c59da"
+source_hash: "0c49346e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Euler integrali $\Gamma$'nın bir tanımıdır. Bu kısım ikincisini verir: ras
 
 ## Gauss limiti ve Weierstrass çarpımı
 
-::: theorem thm:gz-gamma-product (Gauss limiti ve Weierstrass çarpımı)
+::: theorem thm:gz-gamma-product (Gauss limiti ve Weierstrass çarpımı) {lean="none: this library has the limit of Gauss, but not the Weierstrass product"}
 Her $z \in \mathbb{C} \setminus \{0, -1, -2, \dots\}$ için şu eşitlik geçerlidir:
 $$ \Gamma(z) = \lim_{n \to \infty} \frac{n! \, n^z}{z (z + 1) \cdots (z + n)} . $$ {#eq:gz-gauss}
 $\frac{1}{\Gamma}$ fonksiyonu bir tam fonksiyona genişletilebilir ve $\gamma$ Euler sabiti olmak üzere şu eşitlik geçerlidir:
@@ -26,9 +26,6 @@ $0 \le t \le n$ için $0 \le e^{-t} - (1 - \frac{t}{n})^n \le \frac{t^2}{n} e^{-
 Şimdi $n^{-z} = e^{-z \ln n}$ ve $H_n = \sum_{k \le n} \frac1k$ yazın. O zaman şu eşitlik geçerlidir:
 $$ \frac{1}{G_n(z)} = z \, e^{z (H_n - \ln n)} \prod_{k = 1}^{n} \Big( 1 + \frac{z}{k} \Big) e^{-z/k} . $$
 $R > 0$ sabitleyin. $k \ge 2R$ ve $|z| \le R$ için $(1 + \frac{z}{k}) e^{-z/k}$ çarpanı, esas logaritma $h_k(z) = \operatorname{Log}(1 + \frac zk) - \frac zk$ ile $e^{h_k(z)}$ biçimindedir ve $|h_k(z)| \le \frac{|z|^2}{k^2}$ olur. M-testi (@prop:nsp-m-test) gereğince $h_k$ fonksiyonlarının toplamı $|z| \le R$ üzerinde düzgün yakınsar, bu yüzden $k \ge 2R$ olan çarpanların çarpımı düzgün yakınsar. Sonlu sayıdaki diğer çarpanlar, polinomlarla üstel fonksiyonların çarpımıdır. $H_n - \ln n \to \gamma$ olduğundan (@cor:euler-constant), $\frac{1}{G_n}$ dizisi $\mathbb{C}$ üzerinde yerel düzgün olarak @eq:gz-weierstrass eşitliğinin sağ tarafı $E(z)$'ye yakınsar. @thm:cif-weierstrass gereğince $E$ bir tam fonksiyondur. $\operatorname{Re} z > 0$ üzerinde $E \Gamma = 1$ olur, bu yüzden özdeşlik teoremi gereğince $\Gamma$'nın bütün tanım kümesinde $E \Gamma = 1$ olur. Bu, @eq:gz-weierstrass eşitliğini verir ve @eq:gz-gauss her $z$ için ondan çıkar.
-:::
-
-::: lean thm:gz-gamma-product
 :::
 
 ::: corollary cor:gz-gamma-no-zeros (Gama fonksiyonunun sıfırı yoktur)

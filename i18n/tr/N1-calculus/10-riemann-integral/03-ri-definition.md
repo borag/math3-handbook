@@ -1,7 +1,7 @@
 ---
 title: İntegral ve Riemann ölçütü
 source: content/N1-calculus/10-riemann-integral/03-ri-definition.md
-source_hash: "8e722dda"
+source_hash: "a39d0f23"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:ri-lower-upper-integral (Alt ve üst integral)
 $f$, $[a, b]$ üzerinde sınırlı olsun. $f$'nin $[a, b]$ üzerindeki **alt integral**i (lower integral) ve **üst integral**i (upper integral) şunlardır:
 $$ \begin{gathered} L(f) = \sup \{ L(f, P) : P \text{ şunun bir bölüntüsü: } [a, b] \} , \\ U(f) = \inf \{ U(f, P) : P \text{ şunun bir bölüntüsü: } [a, b] \} . \end{gathered} $$
+:::
+
+::: lean def:ri-lower-upper-integral
 :::
 
 ::: proposition prop:ri-lower-le-upper (Alt integral üst integralden büyük değildir)
@@ -31,9 +34,15 @@ Dıştaki eşitsizlikler, supremumun ve infimumun tanımlarından gelir. Bir $Q$
 $[a, b]$ üzerinde sınırlı bir $f$ fonksiyonu için $L(f) = U(f)$ ise $f$'ye $[a, b]$ üzerinde **Riemann integrallenebilir** (Riemann integrable) denir. Kısaca $f$ integrallenebilirdir de deriz.
 :::
 
+::: lean def:riemann-integrable
+:::
+
 ::: definition def:riemann-integral (Riemann integrali)
 $f$, $[a, b]$ üzerinde integrallenebilir ise ortak değer $L(f) = U(f)$ sayısına $f$'nin $[a, b]$ üzerindeki **Riemann integrali** (Riemann integral) ya da $f$'nin $a$'dan $b$'ye integrali denir. Bunu şöyle yazarız:
 $$ \int_a^b f \qquad\text{ya da}\qquad \int_a^b f(x) \, dx . $$
+:::
+
+::: lean def:riemann-integral
 :::
 
 İkinci yazımda $x$, bir toplamın indisi gibi sahte bir değişkendir: $\int_a^b f(x)\,dx$, $\int_a^b f(t)\,dt$ ve $\int_a^b f(u)\,du$ aynı sayıdır. $dx$ sembolü değişkenin adını verir. $\int$ işareti “toplam” için uzun bir S harfidir. Leibniz ikisini de 1675'te, $f(x) \cdot \Delta x$ terimlerinin toplamını hatırlatmak için seçti.
@@ -70,6 +79,9 @@ $$ 0 \le U(f) - L(f) \le U(f, P) - L(f, P) < \varepsilon . $$
 Yani $U(f) - L(f) \ge 0$ sayısı her pozitif sayıdan küçüktür ve 0'dır. Bu yüzden $f$ integrallenebilirdir.
 :::
 
+::: lean thm:riemann-criterion
+:::
+
 Ölçüt, hesaplaması zor olan iki sayının, $L(f)$ ile $U(f)$'in yerine tek bir bölüntü koyar. $f$'nin integrallenebilir olduğunu ispatlamak için farkı küçük olan bir bölüntü ararız. @fig:ri-riemann-criterion, $x^2$ için farkları gösteriyor: açık renkli şeritlerin toplam alanı $U - L$'dir ve $n$ büyüdükçe şeritler incelir.
 
 ::: figure fig:ri-riemann-criterion {fig=n1-riemann-criterion width=1}
@@ -85,6 +97,9 @@ $$ \int_a^b f = \lim_{n \to \infty} L(f, P_n) = \lim_{n \to \infty} U(f, P_n) . 
 
 ::: proof
 $\varepsilon > 0$ için bir $P_n$ bölüntüsünün farkı $\varepsilon$'dan küçüktür, bu yüzden @thm:riemann-criterion gereğince $f$ integrallenebilirdir. İntegrale $I$ diyelim. O zaman $L(f, P_n) \le I \le U(f, P_n)$ olur, dolayısıyla $0 \le I - L(f, P_n) \le U(f, P_n) - L(f, P_n) \to 0$ ve @thm:squeeze gereğince $L(f, P_n) \to I$ olur. Üst toplamlar için de sonuç aynı biçimde çıkar.
+:::
+
+::: lean cor:ri-sequence-of-partitions
 :::
 
 Aşağıdaki Go programı, artan bir fonksiyonun iki toplamını $n$ eşit parça için `math/big` ile kesin rasyonel aritmetikle hesaplar. Artan bir fonksiyonda bir parçadaki infimum sol uçtaki değerdir, supremum ise sağ uçtaki değerdir. Bu yüzden hiçbir supremum aramak gerekmez.

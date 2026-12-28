@@ -1,7 +1,7 @@
 ---
 title: Üreteçler üzerinde bağımsızlık testi
 source: content/P3-probability-theory/03-independence-zero-one/01-indep-generators.md
-source_hash: "52fa6f0c"
+source_hash: "2434cf19"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ $$ \mathbb{P}\Big( \bigcap_{j \in J} A_j \Big) = \prod_{j \in J} \mathbb{P}(A_j)
 $\sigma(X_i)$ σ-cebirleri bağımsız olduğunda $(X_i)_{i \in I}$ rastgele elemanları bağımsızdır. Her biri $\mathcal{F}$'nin bir alt kümesi olan $(\mathcal{C}_i)_{i \in I}$ olay sınıfları, her sonlu $J$ ve her $A_j \in \mathcal{C}_j$ seçimi için @eq:indep-product-rule sağlandığında bağımsızdır.
 :::
 
+::: lean def:indep-sigma-algebras
+:::
+
 Rastgele değişkenler için bu, P1'deki @def:independent-random-variables tanımında verilen [[independent-random-variables|bağımsız rastgele değişkenler]] tanımıdır, çünkü $\sigma(X)$, Borel kümeleri $B$ için $\{X \in B\}$ olaylarının ailesidir. Olaylar için, @prop:cp-independent-complements gereğince $A_1, A_2, \ldots$ olayları, ancak ve ancak $\{\varnothing, A_i, A_i^c, \Omega\}$ σ-cebirleri bağımsız olduğunda @def:mutually-independent anlamında karşılıklı bağımsızdır. $I$ indis kümesi sonsuz olabilir, ama her koşul yalnızca sonlu sayıda olayı içerir.
 
 ## Bir π-sistemi yeterlidir
@@ -80,6 +83,9 @@ $j_0 \in J$ ve $j \in J \setminus \{j_0\}$ için $A_j \in \mathcal{P}_j$ olaylar
 Demek ki $\mathcal{D}$ bir Dynkin sistemi, yani λ-sistemidir (@def:salg-dynkin). Varsayım gereğince $\mathcal{P}_{j_0}$ π-sistemini içerir. π-λ teoremi gereğince $\mathcal{D}$, $\sigma(\mathcal{P}_{j_0})$'ı içerir.
 
 Böylece $\sigma(\mathcal{P}_{j_0})$ ve $j \ne j_0$ için $\mathcal{P}_j$ sınıfları bağımsızdır. Her sınıf hâlâ bir π-sistemidir, bu yüzden aynı adım $J$'nin bir sonraki indisine uygulanır. $|J|$ adım sonra her $\mathcal{P}_j$, $\sigma(\mathcal{P}_j)$ ile değiştirilmiş olur.
+:::
+
+::: lean thm:indep-pi-system
 :::
 
 Varsayım her sonlu alt aile için gereklidir, çünkü ispatın Adım 1'i daha küçük aileyi kullanır. $\Omega$ her $\mathcal{P}_i$ içinde yer alıyorsa, dikdörtgenlerde olduğu gibi, tüm aile için koşul daha küçük ailelerin koşullarını içerir.
@@ -108,6 +114,9 @@ $\mathcal{P}_k$, $I_k$ içindeki farklı $i_1, \ldots, i_m$ indisleri ve $A_{i_l
 Sonlu bir $L \subseteq K$ kümesi ve her $k \in L$ için bir $B_k \in \mathcal{P}_k$ kümesi alın. Her $B_k$, $i \in I_k$ olan farklı $\mathcal{F}_i$'lerden gelen olayların bir kesişimidir ve $I_k$ blokları ayrıktır. Böylece bu olayların hepsi farklı σ-cebirlerden gelir ve $\mathcal{F}_i$'ler için @eq:indep-product-rule şunu verir:
 $$ \mathbb{P}\Big( \bigcap_{k \in L} B_k \Big) = \prod_{k \in L} \prod_{l} \mathbb{P}(A_{i_l}) = \prod_{k \in L} \mathbb{P}(B_k) . $$
 Demek ki $\mathcal{P}_k$ sınıfları bağımsızdır ve @thm:indep-pi-system ispatı tamamlar.
+:::
+
+::: lean thm:indep-grouping
 :::
 
 Bir bloğun fonksiyonu, bloğun σ-cebiri için ölçülebilirdir. Bu yüzden bağımsız bir $X_1, X_2, \ldots$ dizisi için $X_1 + X_2 + X_3$, $\max(X_4, X_5)$ ve $\limsup_n X_n$ değişkenleri bağımsızdır, çünkü $\{1, 2, 3\}$, $\{4, 5\}$ ve $\{6, 7, \ldots\}$ ayrık bloklarını kullanırlar. Son değişken sonsuz bloğa ihtiyaç duyar: $\limsup_n X_n$, $X_1, \ldots, X_5$'e bağlı değildir ve $\sigma(X_6, X_7, \ldots)$ için ölçülebilirdir.

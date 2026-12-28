@@ -1,7 +1,7 @@
 ---
 title: Olasılığı değiştirmek
 source: content/P3-probability-theory/02-expectation-integral/07-pexp-change-measure.md
-source_hash: "a6f75008"
+source_hash: "d3c726a3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ $$ \mathbb{Q}(A) = \mathbb{E}\big[Z \mathbf{1}_A\big] , \qquad A \in \mathcal{F}
 $Z = d\mathbb{Q}/d\mathbb{P}$ yazarız ve $\mathbb{Q}$ altındaki beklenen değer için $\mathbb{E}_\mathbb{Q}$ kullanırız. $\mathbb{P}$'den $\mathbb{Q}$'ya geçişe **olasılık değişimi** (change of probability) denir.
 :::
 
+::: lean def:pexp-change-measure
+:::
+
 $\mathbb{Q}$ bir olasılıktır: $\mathbb{Q}(\Omega) = \mathbb{E}[Z] = 1$ ve sayılabilir toplamsallık, seriler için monoton yakınsaklıktan çıkar. Bu, N6'daki yoğunluklu ölçüdür (@prop:mct-density-measure) ve $\mathbb{P}(A) = 0$ ise $\mathbb{Q}(A) = 0$ olur. Radon ve Nikodym teoremi (N6, @thm:radn-radon-nikodym) karşıtını verir: $\mathcal{F}$ üzerinde bu özelliğe sahip her $\mathbb{Q}$ olasılığının, hemen hemen kesin olarak biricik bir $Z$ yoğunluğu vardır.
 
 ::: proposition prop:pexp-change-law (Olasılık değişimi altında beklenen değerler)
@@ -53,6 +56,9 @@ $\mathbb{Q}$, $\mathbb{P}$'ye göre $Z$ yoğunluğuna sahip olsun.
 2. Hemen hemen kesin tanımlı olan $Y = \mathbf{1}_A / Z$ ile madde 1'den $\mathbb{E}_\mathbb{Q}[\mathbf{1}_A / Z] = \mathbb{E}[\mathbf{1}_A \mathbf{1}\{Z > 0\}] = \mathbb{P}(A)$ bulunur.
 
 3. İlk formül, madde 1'in $Y = \mathbf{1}\{X \in B\}$ ile uygulanmasıdır. $Z = h(X)$ ise @thm:pexp-change-variables gereğince $\mathbb{E}[h(X) \mathbf{1}\{X \in B\}] = \int_B h \, d\mu_X$ olur.
+:::
+
+::: lean prop:pexp-change-law
 :::
 
 @ex:pexp-reweight-coin örneğinde yoğunluk, $h(k) = (2p)^k (2(1 - p))^{10 - k}$ olmak üzere $Z = h(H)$'dir. Madde 3 gereğince $H$'nin $\mathbb{Q}$ altındaki dağılımının ağırlıkları $h(k) \binom{10}{k} 2^{-10} = \binom{10}{k} p^k (1 - p)^{10 - k}$ olur. Bu, $p$ parametreli binom dağılımıdır. @fig:pexp-tilt içindeki resim yoğunluğu ve iki dağılımı gösterir.

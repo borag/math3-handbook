@@ -1,7 +1,7 @@
 ---
 title: İyi sıralama ilkesi
 source: content/F1-proofs/07-induction/04-well-ordering.md
-source_hash: "6fc6ca26"
+source_hash: "011a934b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Eleman sayısı en az bir olan herhangi bir doğal sayı kümesi alın, örneği
 
 ::: definition def:least-element
 $S$, $\mathbb{N}$'nin bir alt kümesi olsun. Her $s \in S$ için $m \leq s$ ise $m \in S$ elemanına $S$'nin **en küçük eleman**ı (least element) denir.
+:::
+
+::: lean def:least-element
 :::
 
 Bir kümenin en çok bir en küçük elemanı vardır: $m$ ve $m'$ ikisi de en küçük eleman ise $m \leq m'$ ve $m' \leq m$ olur, yani $m = m'$. En küçük eleman varsa onu $\min S$ ile yazarız.
@@ -60,6 +63,9 @@ $\mathbb{N}$'nin boş olmayan her alt kümesinin bir en küçük elemanı olduğ
 
 ::: proof
 $C = \{n \in \mathbb{N} : P(n) \text{ yanlış}\}$ olsun, yani karşı örnekler kümesi. $C$'nin boş olmadığını varsayalım. O zaman $C$'nin bir en küçük elemanı $m$ vardır. $P(0)$ doğru olduğu için $m \neq 0$, dolayısıyla bir $k \in \mathbb{N}$ için $m = k + 1$ olur. $k < m$ ve $m$ en küçük karşı örnek olduğu için $k \notin C$, yani $P(k)$ doğrudur. O zaman $P(k + 1) = P(m)$ doğrudur, yani $m \notin C$. Bu bir çelişkidir, dolayısıyla $C$ boştur.
+:::
+
+::: lean prop:well-ordering-gives-induction
 :::
 
 ## En küçük karşı örnek

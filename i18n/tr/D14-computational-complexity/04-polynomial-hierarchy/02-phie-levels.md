@@ -1,7 +1,7 @@
 ---
 title: Uzunluk sınırlı niceleyiciler
 source: content/D14-computational-complexity/04-polynomial-hierarchy/02-phie-levels.md
-source_hash: "2d8c4196"
+source_hash: "72ba02d3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ $k$ düzeyi, $k$ almaşık niceleyiciye izin verir. Uzunlukları bilinen kelimel
 ::: definition def:phie-hierarchy (Polinom hiyerarşisi) {lean="none: Mathlib has no classes defined by time"}
 $k \geq 1$ olsun. Bir $A$ kümesinin $\Sigma_k^p$ içinde olması şu demektir: öyle bir $q$ polinomu ve öyle bir $D \in \mathrm{P}$ kümesi vardır ki her $x$ kelimesi için
 $$ x \in A \iff \exists y_1 \, \forall y_2 \, \exists y_3 \cdots \mathsf{Q} y_k \; \langle x, y_1 y_2 \cdots y_k \rangle \in D . $$ {#eq:phie-sigma}
-Burada her $y_i$, uzunluğu $q(|x|)$ olan kelimeleri dolaşır, $k$ niceleyici almaşıktır ve $\mathsf{Q}$, tek $k$ için $\exists$, çift $k$ için $\forall$ olur. $D$ kümesine *matris* denir. Bir küme, niceleyiciler $\forall$ ile başlamak üzere aynı biçime sahipse $\Pi_k^p$ içindedir. $\Sigma_0^p = \Pi_0^p = \mathrm{P}$ koyarız. $\mathrm{PH} = \bigcup_{k \geq 0} \Sigma_k^p$ sınıfına [[polynomial-hierarchy|**polinom hiyerarşisi**]] (polynomial hierarchy) denir.
+Burada her $y_i$, uzunluğu $q(|x|)$ olan kelimeleri dolaşır, $k$ niceleyici almaşıktır ve $\mathsf{Q}$, tek $k$ için $\exists$, çift $k$ için $\forall$ olur. $D$ kümesine *matris* denir. Bir küme, niceleyiciler $\forall$ ile başlamak üzere aynı biçime sahipse $\Pi_k^p$ içindedir. $\Sigma_0^p = \Pi_0^p = \mathrm{P}$ koyarız. $\mathrm{PH} = \bigcup_{k \geq 0} \Sigma_k^p$ sınıfına **polinom hiyerarşisi** (polynomial hierarchy) denir.
 :::
 
 @def:npc-verifier gereğince $\Sigma_1^p = \mathrm{NP}$ olur (@exr:phie-sigma-one). $\neg \exists$, $\forall \neg$ olduğundan, bir küme ancak ve ancak tümleyeni $\Sigma_k^p$ içindeyse $\Pi_k^p$ içindedir. Böylece $\Pi_1^p = \mathrm{coNP}$ olur. @sec:phie-opening kısmındaki 4 numaralı soru $\Pi_2^p$ içindedir: $y_1$, yalnızca $|x|$ değerine bağlı bir uzunluğa dolguyla tamamlanarak yazılmış $D$ devresidir, $y_2$ ise $a$ girdisidir.

@@ -1,7 +1,7 @@
 ---
 title: Rademacher teoremi
 source: content/N20-geometric-measure-theory/02-lipschitz-functions/03-lipf-rademacher.md
-source_hash: "9c732700"
+source_hash: "60b485a7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ $$ \lim_{r \to 0} \frac{1}{|B(x, r)|} \int_{B(x, r)} |h(y) - h(x)|^p \, dy = 0 .
 Rasyonel koordinatlı bir $q$ vektörü için $|h - q|^p$ fonksiyonu $U$'nun kompakt alt kümeleri üzerinde integrallenebilirdir. Dolayısıyla @thm:ldiff-lebesgue-differentiation gereğince, bu fonksiyonun $B(x, r)$ üzerindeki ortalamaları sıfır ölçülü bir $Z_q$ kümesinin dışında $|h(x) - q|^p$ değerine yakınsar. $x$, sayılabilir çokluktaki $Z_q$ kümelerinin birleşiminin dışında olsun. $|h(y) - h(x)|^p \le 2^{p-1} \big( |h(y) - q|^p + |q - h(x)|^p \big)$ olduğundan, @eq:lipf-good-point içindeki ortalamaların üst limiti en çok $2^p |h(x) - q|^p$ olur. Uygun bir $q$ için bu, istediğimiz kadar küçüktür.
 
 *Türev.* $x$ iyi bir nokta olsun. $w(x) = 0$ olan ve zayıf gradyanı $h - h(x)$ olan $w(y) = u(y) - u(x) - h(x) \cdot (y - x)$ fonksiyonunu ele alalım. $\overline{B}(x, 2\rho) \subset U$ olsun ve $\zeta$, $B(x, 2\rho)$ içinde kompakt destekli, $B(x, \rho)$ üzerinde $\zeta = 1$ olan pürüzsüz bir fonksiyon olsun. O zaman $\zeta w \in W^{1,p}(\mathbb{R}^n)$ olur. $0 < |y - x| = r \le \frac\rho2$ olsun. $B(x, 2r)$ yuvarı, $\zeta w = w$ eşitliğinin geçerli olduğu $B(x, \rho)$ içinde kalır. Böylece @eq:esm-morrey ile verilen Morrey eşitsizliğinden şunu elde ederiz:
-$$ |w(y)| = |w(y) - w(x)| \le C \, r^{1 - n/p} \Big( \int_{B(x, 2r)} |h - h(x)|^p \, dz \Big)^{1/p} = C' \, r \Big( \frac{1}{|B(x, 2r)|} \int_{B(x, 2r)} |h - h(x)|^p \, dz \Big)^{1/p} , $$ {#eq:lipf-morrey-remainder}
+$$ \begin{aligned} |w(y)| &= |w(y) - w(x)| \le C \, r^{1 - n/p} \Big( \int_{B(x, 2r)} |h - h(x)|^p \, dz \Big)^{1/p} \\ &= C' \, r \Big( \frac{1}{|B(x, 2r)|} \int_{B(x, 2r)} |h - h(x)|^p \, dz \Big)^{1/p} , \end{aligned} $$ {#eq:lipf-morrey-remainder}
 çünkü $|B(x, 2r)|^{1/p}$, bir sabit çarpı $r^{n/p}$'dir. @eq:lipf-good-point gereğince sağ taraf, $r$ ile $0$'a yakınsayan bir niceliğin çarpımıdır. Dolayısıyla $u$, $x$'te $h(x)$ türeviyle türevlenebilirdir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/N7-functional-analysis/11-banach-algebras/solutions.md
-source_hash: "53fba117"
+source_hash: "b308c70c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -158,6 +158,7 @@ $\sum |x_{m n}| < \infty$ olan $(x_{m n})$ ailelerinden oluşan ve çarpımı $(
 | $32$ | $0$ | $5.76 \cdot 10^{-19}$ |
 
 $N = 32$ için hata, çift duyarlığın yuvarlamasının altındadır.
+
 3. $a = 1.01$ için $s = 0.141774$ ve $r = 0.868226$'dır. Hata $\frac{2}{s} \frac{r^N}{1 - r^N}$'dir: $N = 128$ için $1.97 \cdot 10^{-7}$, $N = 256$ için $2.75 \cdot 10^{-15}$'tir. Demek ki $N = 256$'dır. $-r$ ve $-1/r$ sıfırları şimdi çembere yakındır, dolayısıyla katsayılar yavaş azalır ve $1/s \approx 7.05$ çarpanı büyüktür.
 :::
 

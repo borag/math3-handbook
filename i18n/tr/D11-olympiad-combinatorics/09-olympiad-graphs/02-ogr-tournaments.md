@@ -1,7 +1,7 @@
 ---
 title: Turnuvalar ve krallar
 source: content/D11-olympiad-combinatorics/09-olympiad-graphs/02-ogr-tournaments.md
-source_hash: "5cc9e595"
+source_hash: "394470b3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -80,6 +80,9 @@ Her turnuvada en büyük puana sahip bir oyuncu bir kraldır.
 
 ::: proof
 $x$ en büyük puana sahip olsun ve bir $w$ oyuncusuna $x$'ten en çok iki adımda ulaşılmadığını varsayalım. O zaman $w \to x$ olur, çünkü aksi hâlde $x \to w$ olurdu. $z$, $x$'in yendiği bir oyuncu olsun. $z \to w$ ise $x \to z \to w$ olur ve bu iki adımlık bir yoldur. Demek ki $x$'in yendiği $s(x)$ oyuncudan her $z$ için $w \to z$ olur. $w \to x$ ile birlikte bu, $s(w) \ge s(x) + 1$ verir. Bu, $x$'in seçimiyle çelişir.
+:::
+
+::: lean prop:ogr-king
 :::
 
 H. G. Landau bu olguyu 1953'te, bir gruptaki hayvanlardan hangisinin hangisine baskın olduğunu inceleyen bir çalışmada buldu [@landau1953]. İspat, Bölüm 4'teki [[extremal-principle|ekstremal ilke]]nin iş başında olmasıdır: en büyük puana sahip oyuncuyu seçeriz ve bir karşı örnek daha büyük bir puan verirdi. @fig:ogr-king bir kralı ve ispatı gösteriyor.

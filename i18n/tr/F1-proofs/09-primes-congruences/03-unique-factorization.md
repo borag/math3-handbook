@@ -1,7 +1,7 @@
 ---
 title: Aritmetiğin temel teoremi
 source: content/F1-proofs/09-primes-congruences/03-unique-factorization.md
-source_hash: "5330e7ac"
+source_hash: "97025795"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ $n = p_1^{a_1} \cdots p_r^{a_r}$ olsun. Bir $d$ pozitif tam sayısı ancak ve an
 
 ::: proof
 $d$ bu biçimdeyse $n = d \cdot p_1^{a_1 - b_1} \cdots p_r^{a_r - b_r}$ olur, yani $d \mid n$. Tersine, $n = de$ olsun. $d$ ve $e$ sayılarının asal çarpanlara ayrılışlarını yan yana koyun. Birlikte $n$'nin bir asal çarpanlara ayrılışını oluştururlar ve teklikten dolayı bu, $n$'nin ayrılışıdır. Bu yüzden $d$'nin her asalı $p_1, \dots, p_r$ asallarından biridir ve $d$ içinde en çok $n$ içindeki kadar sık görünür.
+:::
+
+::: lean prop:pc-divisors
 :::
 
 Önerme, bölenlerle ilgili soruları üslerle ilgili sorulara çevirir. Örneğin $360 = 2^3 \cdot 3^2 \cdot 5$ sayısının $4 \cdot 3 \cdot 2 = 24$ pozitif böleni vardır. $60 = 2^2 \cdot 3 \cdot 5$ sayısının ise 12 böleni vardır ve bunlar @fig:divisor-lattice-60 içindeki noktalardır. $a$ ve $b$ sayılarının bir ortak böleninde her asalın üssü, iki üssün küçüğünden çok olamaz. Bu yüzden en büyük ortak bölen her asalın küçük üssünü, en küçük ortak kat büyük üssünü alır:

@@ -1,7 +1,7 @@
 ---
 title: Kısıtlı yapılar
 source: content/D2-combinatorics/08-labelled-structures/04-lbl-restricted.md
-source_hash: "a8e6d400"
+source_hash: "211e02b9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ $n = 4$ için @eq:lbl-odd-cycles eşitliği $a_4 = 9$ verir: birim permütasyon 
 
 @eq:lbl-exp-bivariate içindeki ikinci değişken parçaları sayar. Permütasyonlarda parçalar devirler, küme bölüntülerinde bloklardır. Böylece D1'in Stirling sayıları iki tane iki değişkenli serinin katsayılarıdır.
 
-::: theorem thm:lbl-stirling-bgf (Stirling serileri)
+::: theorem thm:lbl-stirling-bgf (Stirling serileri) {lean="none: this library has only the rising factorial formula, not the two series"}
 $c(n, k)$ ve $S(n, k)$, birinci ve ikinci tür [[stirling-first-kind|Stirling sayıları]] olsun. O zaman
 $$ \sum_{n, k \ge 0} c(n, k) \, u^k \frac{x^n}{n!} = \exp \Bigl( u \log \frac{1}{1 - x} \Bigr) , \qquad \sum_{n, k \ge 0} S(n, k) \, u^k \frac{x^n}{n!} = \exp \bigl( u (\exp x - 1) \bigr) . $$ {#eq:lbl-stirling-bgf}
 Ayrıca birinci serideki $x^n/n!$ teriminin katsayısı $u^{\overline{n}} = u (u + 1) \cdots (u + n - 1)$ artan faktöriyelidir.
@@ -76,9 +76,6 @@ Ayrıca birinci serideki $x^n/n!$ teriminin katsayısı $u^{\overline{n}} = u (u
 
 ::: proof
 İki seri, permütasyonların devirleri ve küme bölüntülerinin blokları için @thm:lbl-exponential-formula teoreminin 4. maddesidir. Birinci seri $F$, onun $x^n/n!$ teriminin katsayısı $f_n(u)$ olsun. @lem:smb-exp-log lemmasının 2. maddesi gereğince $F' = \frac{u}{1 - x} F$, yani $(1 - x) F' = u F$. $x^n/n!$ teriminin katsayıları $f_{n+1} - n f_n = u f_n$ verir; böylece $f_0 = 1$ ile $f_{n+1} = (u + n) f_n$ ve $f_n = u^{\overline{n}}$.
-:::
-
-::: lean thm:lbl-stirling-bgf
 :::
 
 Son iddia D1'deki @eq:ptn-rising eşitliğidir ve ikinci serideki $u^k$ teriminin katsayısı D1'deki @eq:gf-stirling-egf serisidir. İki değişkenli seri ortalamaları da verir. @thm:smb-mean-variance içindeki gibi, $[n]$ kümesinin bir permütasyonunun ortalama devir sayısı, $u^{\overline{n}}$ ifadesinin $u$'ya göre türevinin $u = 1$ noktasındaki değerinin $n!$'e bölümüdür. Bu, $1 + \frac12 + \dots + \frac1n$ harmonik sayısıdır; @exr:lbl-mean-cycles bunu göstermenizi ister.

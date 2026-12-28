@@ -1,7 +1,7 @@
 ---
 title: "Parametriklik"
 source: content/F7-type-theory/05-system-f/06-sysf-parametricity.md
-source_hash: "daee767f"
+source_hash: "764a8521"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,7 @@ Bu kısımda kapalı bir tipin serbest tip değişkeni yoktur ve bütün terimle
 
 ::: definition def:sysf-relation (Bağıntısal yorum)
 Bir $\rho$ ortamı, sonlu bir $\operatorname{dom}(\rho)$ kümesindeki her $X$ tip değişkenine iki kapalı tip, $\rho_1 X$ ve $\rho_2 X$, ve bir $\rho X : \rho_1 X \leftrightarrow \rho_2 X$ bağıntısı verir. $\operatorname{FTV}(A) \subseteq \operatorname{dom}(\rho)$ olan bir $A$ tipi için $\rho_1 A$ ve $\rho_2 A$, $A$'daki her serbest $X$'in sırasıyla $\rho_1 X$ ve $\rho_2 X$ ile değiştirilmiş hâli olsun. $[\![A]\!]\rho : \rho_1 A \leftrightarrow \rho_2 A$ bağıntısı $A$ üzerinde özyineleme ile tanımlanır:
+
 1. $[\![X]\!]\rho = \rho X$;
 2. $[\![A]\!]\rho$ içindeki her $(a, b)$ için $(f\,a, g\,b) \in [\![B]\!]\rho$ ise $(f, g) \in [\![A \to B]\!]\rho$;
 3. bütün $B$, $C$ kapalı tipleri ve bütün $R : B \leftrightarrow C$ bağıntıları için $(f\,[B], g\,[C]) \in [\![A]\!]\rho[X \mapsto R]$ ise $(f, g) \in [\![\forall X.A]\!]\rho$.
@@ -40,6 +41,7 @@ Tanımdaki 3. madde bütün bağıntılar üzerinden niceleme yapar ve bunların
 
 ::: proof
 Her madde $A$ üzerinde tümevarımla yapılır.
+
 1. $X$ için bu, $\rho X$ bir bağıntı olduğundan doğrudur. $(f, g) \in [\![A \to B]\!]\rho$ ve $f =_\beta f'$, $g =_\beta g'$ ise $f'\,a =_\beta f\,a$ ve $g'\,b =_\beta g\,b$ olur; böylece $B$ için tümevarım hipotezi $(f'\,a, g'\,b) \in [\![B]\!]\rho$ verir. $\forall$ durumu da aynıdır; burada $f'\,[B] =_\beta f\,[B]$ kullanılır.
 2. Bir tipin bağıntısı yalnızca $\rho$'nun o tipin serbest değişkenlerindeki değerlerine bağlıdır.
 3. $A = X$ için iki taraf da $[\![B]\!]\rho$'dur; başka bir değişken için ikisi de o değişkenin değeridir. $\to$ durumu tümevarım hipotezinden çıkar. $A = \forall Y.D$ için $Y$'yi, $Y \ne X$, $Y \notin \operatorname{dom}(\rho)$ ve $Y \notin \operatorname{FTV}(B)$ olacak biçimde yeniden adlandırın. O zaman $A[X := B] = \forall Y.D[X := B]$ olur ve her $R$ için tümevarım hipotezi $[\![D[X := B]]\!]\rho[Y \mapsto R] = [\![D]\!]\rho[Y \mapsto R][X \mapsto [\![B]\!]\rho[Y \mapsto R]]$ verir. 2. madde gereğince $[\![B]\!]\rho[Y \mapsto R] = [\![B]\!]\rho$ olur ve $X \ne Y$ olduğundan iki güncelleme değişmelidir.

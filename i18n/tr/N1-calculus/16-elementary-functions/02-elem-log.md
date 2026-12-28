@@ -1,7 +1,7 @@
 ---
 title: Logaritma
 source: content/N1-calculus/16-elementary-functions/02-elem-log.md
-source_hash: "305e9a02"
+source_hash: "89053bf7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ $e^x = 2$ denkleminin bir çözümü vardır: $\exp$ süreklidir, $\exp 0 = 1 < 
 ::: definition def:log (Doğal logaritma)
 $\exp$ fonksiyonunun tersi olan $\ln : (0, \infty) \to \mathbb{R}$ fonksiyonuna **doğal logaritma** (natural logarithm) denir: $y > 0$ için $\ln y$, $\exp x = y$ koşulunu sağlayan tek gerçek $x$ sayısıdır. Yani
 $$ \exp(\ln y) = y \quad\text{şu değerler için: } y > 0, \qquad \ln(\exp x) = x \quad\text{şu gerçek sayıların her biri için: } x . $$ {#eq:elem-log-inverse}
+:::
+
+::: lean def:log
 :::
 
 Tanım sağlamdır. $\exp$ kesin artandır (@prop:elem-exp-positive), bu yüzden birebirdir ve görüntüsü $(0, \infty)$ aralığıdır (@prop:elem-exp-image). Böylece her $y > 0$, tek bir $x$ için $\exp x$ olur. @thm:continuous-inverse gereğince $\ln$, $(0, \infty)$ üzerinde sürekli ve kesin artandır. @fig:elem-exp-log içinde görüldüğü gibi grafiği, $\exp$ grafiğinin $y = x$ doğrusuna göre yansımasıdır. $\exp 0 = 1$ ve $\exp 1 = e$ olduğundan $\ln 1 = 0$ ve $\ln e = 1$ bulunur.
@@ -54,6 +57,9 @@ $\exp$ türevlenebilir ve kesin artandır, ayrıca her yerde $\exp' = \exp > 0$ 
 $$ \ln' y = \frac{1}{\exp'(x)} = \frac{1}{\exp x} = \frac{1}{y} . $$
 :::
 
+::: lean thm:elem-log-derivative
+:::
+
 Zincir kuralıyla (@thm:chain-rule), $f > 0$ olan türevlenebilir bir $f$ için şu bulunur:
 $$ (\ln f)' = \frac{f'}{f} . $$ {#eq:elem-log-diff}
 Örneğin $(\ln(1 + x^2))' = 2x/(1 + x^2)$. $f'/f$ oranı, $f$ fonksiyonunun *göreli* değişim hızıdır. $f = \exp$ için bu hız her yerde 1'dir: üstel fonksiyon, $x$'in her birim artışında kendisinin aynı kesri kadar büyür.
@@ -69,6 +75,9 @@ $$ \ln x = \int_1^x \frac{dt}{t} . $$ {#eq:elem-log-integral}
 
 ::: proof
 $1/t$ fonksiyonu $(0, \infty)$ üzerinde süreklidir. @thm:ftc-first gereğince $L(x) = \int_1^x dt/t$ türevlenebilirdir ve $L'(x) = 1/x$ olur. @thm:elem-log-derivative gereğince $\ln' x = 1/x$ de geçerlidir. Böylece $(0, \infty)$ aralığında $(L - \ln)' = 0$ olur ve @prop:zero-derivative-constant gereğince $L - \ln$ bir sabittir. $x = 1$ için ikisi de 0 olduğundan sabit 0'dır.
+:::
+
+::: lean prop:elem-log-integral
 :::
 
 Demek ki $\ln 2$, @fig:elem-log-area içindeki gibi, $y = 1/t$ hiperbolünün altında $t = 1$ ile $t = 2$ arasında kalan alandır. $\ln 3 = \ln 2 + \ln \tfrac32$ kuralı, 1'den 3'e kadar olan alanın, 1'den 2'ye olan alan ile 2'den 3'e olan alanın toplamı olduğunu söyler. 2'den 3'e olan alanın, 1'den $\tfrac32$'e olan alana eşit olması hiperbolün bir özelliğidir: $t = 2s$ değişken değiştirmesi (@thm:substitution) birini ötekine çevirir.

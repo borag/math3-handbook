@@ -1,7 +1,7 @@
 ---
 title: "Fredholm alternatifi"
 source: content/N11-elliptic-equations/03-weak-solutions/05-ewk-fredholm.md
-source_hash: "afa67b0f"
+source_hash: "4bc6f5b5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ u(x) = \frac{1}{\pi^2} \Big( \frac12 - x - \frac12 \cos \pi x \Big) + t \sin 
 :::
 
 Genel durum, $a^*(v, u) = a(u, v)$ *eşlenik formuyla*, bunun aynısıdır. Pürüzsüz katsayılar için bu form $L^* v = -\operatorname{div}(A^T \nabla v) - \operatorname{div}(b v) + c v$ operatörüne aittir. Şunlar olsun:
-$$ N = \{ u \in H_0^1(U) : a(u, v) = 0 \text{ şunların her biri için: } v \in H_0^1(U) \} , \quad N^* = \{ v \in H_0^1(U) : a(u, v) = 0 \text{ şunların her biri için: } u \in H_0^1(U) \} . $$
+$$ \begin{gathered} N = \{ u \in H_0^1(U) : a(u, v) = 0 \text{ şunların her biri için: } v \in H_0^1(U) \} , \\ N^* = \{ v \in H_0^1(U) : a(u, v) = 0 \text{ şunların her biri için: } u \in H_0^1(U) \} . \end{gathered} $$
 $N$, $Lu = 0$'ın çözümlerinin kümesi; $N^*$, $L^* v = 0$'ın çözümlerinin kümesidir.
 
 ::: theorem thm:ewk-fredholm (Eliptik operatörler için Fredholm alternatifi)

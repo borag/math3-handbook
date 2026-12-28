@@ -1,7 +1,7 @@
 ---
 title: İntegraller için ortalama değer teoremi
 source: content/N1-calculus/10-riemann-integral/06-ri-mean-value.md
-source_hash: "b6462bd4"
+source_hash: "39bdec3d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ $$ f(s) \int_a^b g \le \int_a^b fg \le f(t) \int_a^b g . $$
 $\int_a^b g = 0$ ise dıştaki terimler 0'dır, bu yüzden $\int fg = 0$ olur ve her $c$ işe yarar. Aksi hâlde $\int g > 0$'dır ve $\int fg / \int g$ oranı $[f(s), f(t)]$ içindedir. @thm:intermediate-value gereğince bu oran, $s$ ile $t$ arasındaki bir $c$ için $f(c)$'ye eşittir.
 :::
 
+::: lean prop:ri-weighted-mean-value
+:::
+
 $g = 1$ için bu, @prop:mean-value-integral ile aynıdır. $g$ üzerindeki işaret koşulu olmadan sonuç geçersizdir: $[-1, 1]$ üzerinde $f(x) = g(x) = x$ için @exr:ri-integral-x gereğince $\int fg = \tfrac23$'tür ama $\int g = 0$'dır.
 
 Sıradaki olgunun ispatı sürekliliği başka bir biçimde kullanır. Olgu, bir noktada pozitif olan sürekli bir fonksiyonun integralinin pozitif olduğunu söyler.
@@ -65,6 +68,9 @@ $f$, $[a, b]$ üzerinde sürekli olsun, her $x$ için $f(x) \ge 0$ olsun ve bir 
 
 ::: proof
 @prop:cont-sign gereğince, $|x - x_0| < \delta$ olan her $x \in [a, b]$ için $f(x) > f(x_0)/2$ olacak şekilde bir $\delta > 0$ vardır. $[p, q]$, $[a, b]$ ile $[x_0 - \delta/2, x_0 + \delta/2]$ aralıklarının kesişimi olsun; o zaman $p < q$ olur ve $[p, q]$ üzerinde $f(x) > f(x_0)/2$ olur. $[p, q]$ üzerinde $h = f(x_0)/2$, $[a, b]$ içinde başka her yerde $h = 0$ olsun. O zaman $f \ge h$ olur. Toplamsallık gereğince $\int_a^b h = 0 + h \cdot (q - p) + 0 > 0$ olur ve $p$ ile $q$ noktalarındaki değerleri @exr:ri-change-one-point halleder. Sıralama kuralı $\int f \ge \int h > 0$ sonucunu verir.
+:::
+
+::: lean prop:ri-positive-integral
 :::
 
 Demek ki $\int_a^b f = 0$ olan sürekli bir $f \ge 0$ fonksiyonu sıfır fonksiyonudur. @exr:ri-positive bunun için sürekliliğin gerekli olduğunu gösterir.

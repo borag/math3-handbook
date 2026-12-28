@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/D7-extremal-combinatorics/04-regularity-lemma/solutions.md
-source_hash: "7289d7c1"
+source_hash: "18fdf30c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -120,7 +120,7 @@ $k$ ve $\delta$ sabit, $n$ büyük olduğunda bu $\delta$'dan küçüktür, bu y
 
 ::: solution exr:szrl-four-cycles
 1. $c(u, v)$ ortak komşuların sayısı, $d(w)$ derece olsun. @eq:szrl-hom-c4 ve Cauchy ile Schwarz eşitsizliğinin iki kez kullanılması şunu verir:
-$$ \hom(C_4, G) = \sum_{u, v} c(u, v)^2 \ge \frac{1}{n^2} \Big( \sum_{u, v} c(u, v) \Big)^2 = \frac{1}{n^2} \Big( \sum_w d(w)^2 \Big)^2 \ge \frac{1}{n^2} \Big( \frac{(2m)^2}{n} \Big)^2 = \frac{(d n^2)^4}{n^4} = d^4 n^4 . $$
+$$ \begin{aligned} \hom(C_4, G) = \sum_{u, v} c(u, v)^2 &\ge \frac{1}{n^2} \Big( \sum_{u, v} c(u, v) \Big)^2 = \frac{1}{n^2} \Big( \sum_w d(w)^2 \Big)^2 \\ &\ge \frac{1}{n^2} \Big( \frac{(2m)^2}{n} \Big)^2 = \frac{(d n^2)^4}{n^4} = d^4 n^4 . \end{aligned} $$
 2. $\hom(C_4, G)$ ile sayılan ve birebir olmayan bir $u, x, v, y$ dönüşümünde $u = v$ ya da $x = y$ olur, çünkü komşu köşelerin görüntüleri farklıdır. $u = v$ için $u$, $x$ ve $y$'nin her biri için en çok $n$ seçenek, yani en çok $n^3$ dönüşüm vardır. Aynısı $x = y$ için de geçerlidir. O hâlde en az $d^4 n^4 - 2n^3$ dönüşüm birebirdir.
 3. Burada $d = \frac{5000}{10^4} = \frac{1}{2}$ olur. En az $\frac{10^8}{16} - 2 \cdot 10^6 = 4\,250\,000$ etiketli 4-döngü vardır. Her 4-döngü 8 kez sayılır, bu yüzden bunlardan en az $531\,250$ tane vardır. $K_{50,50}$ içinde bir 4-döngü, her tarafta iki köşe ile verilir. Bunların sayısı $\binom{50}{2}^2 = 1225^2 = 1\,500\,625$'tir.
 :::
@@ -269,5 +269,6 @@ $\lvert Y_u \rvert \ge \gamma b$ olsun. $Y = Y_u$ ile @lem:szrl-degrees gereğin
 $\lvert Y_u \rvert < \gamma b$ olsun. O zaman bütün $v$ için $0 \le c(u, v) \le \lvert Y_u \rvert < \gamma b$ ve $0 \le d^2 b \le db \le \lvert Y_u \rvert + \gamma b < 2 \gamma b$ olur. O hâlde fark bütün $v$ için en çok $2 \gamma b$'dir.
 
 Hepsi birlikte $2 \gamma a^2 + a \cdot 2 \gamma a = 4 \gamma a^2$ sayısından az istisna vardır.
+
 4. $N$, $c(u, v) > (d^2 + \theta) b$ olan sıralı ikililerin sayısı olsun. $N \le \theta a^2$ ise madde 2 gereğince $(A, B)$ $\varepsilon$-düzenlidir. $N > \theta a^2$ olsun ve $(A, B)$'nin $\gamma = \frac{\varepsilon^5}{64} = \frac{\theta}{4}$ ile $\gamma$-düzenli olduğunu varsayalım. Madde 3 gereğince en çok $4 \gamma a^2 = \theta a^2$ ikili için $c(u, v) > d^2 b + 2 \gamma b = \left( d^2 + \frac{\theta}{2} \right) b$ olur. O hâlde $N \le \theta a^2$ olur, bu bir çelişkidir.
 :::

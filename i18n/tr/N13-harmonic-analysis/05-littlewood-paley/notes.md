@@ -1,7 +1,7 @@
 ---
 title: "Notlar"
 source: content/N13-harmonic-analysis/05-littlewood-paley/notes.md
-source_hash: "5674f822"
+source_hash: "df88c14c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Littlewood ve Paley, Fourier serilerinin dyadik blokları üzerine olan teoremi 
 
 ## Buradan nereye
 
-Bölüm 6, bir $m$ fonksiyonunun her oktavda, oktavlara göre düzgün olarak, pürüzsüz olduğunda $L^p$ üzerinde bir çarpan olduğunu ispatlamak için parçaları kullanır. Bölüm 7'de $t \, \partial_t u$'nun karesi yarı uzay üzerinde, sınırlı ortalama salınımlı fonksiyonları betimleyen bir ölçü verir. Bölüm 8'de alan integrali, @thm:hlp-g-function teoreminde $L^1$'in yerini alan Hardy uzayını betimler. Haar fonksiyonları (@prop:hilb-haar-complete) da bir fonksiyonu ölçeklere ayırır, ama sıçramaları vardır; C6 pürüzsüz dalgacıklar kurar. N22 böyle sınırları zamanla değişen denklemler için kullanır.
+Bölüm 6, bir $m$ fonksiyonunun her oktavda, oktavlara göre düzgün olarak, pürüzsüz olduğunda $L^p$ üzerinde bir çarpan olduğunu ispatlamak için parçaları kullanır. Bölüm 7'de $t \, \partial_t u$'nun karesi yarı uzay üzerinde, sınırlı ortalama salınımlı fonksiyonları betimleyen bir ölçü verir. Bölüm 8'de alan integrali, @thm:hlp-g-function teoreminde $L^1$'in yerini alan Hardy uzayını betimler. Haar fonksiyonları (@prop:hilb-haar-complete) da bir fonksiyonu ölçeklere ayırır, ama sıçramaları vardır. C6, kompakt destekli başka dalgacıkları, Daubechies'in dalgacıklarını kurar. N22 böyle sınırları zamanla değişen denklemler için kullanır.
 
 ## Başka kitaplar
 

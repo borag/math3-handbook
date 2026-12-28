@@ -1,7 +1,7 @@
 ---
 title: Doğru üzerinde dağılımlar
 source: content/P3-probability-theory/01-measure-foundations/05-pspace-line.md
-source_hash: "b55d7a30"
+source_hash: "ae276c16"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $\mu$, $\mathbb{R}$'nin Borel kümeleri üzerinde sonlu bir ölçü olsun ve $\l
 3. Her $x$ için $\mu(\{x\}) = 0$ ise ve $\lambda(N) = 0$ olan bir Borel kümesi $N$ için $\mu(\mathbb{R} \setminus N) = 0$ ise $\mu$ ölçüsü *tekil sürekli*dir.
 
 Üçüncü türden bir olasılığa **tekil sürekli dağılım** (singular continuous law) denir.
+:::
+
+::: lean def:pspace-singular-law
 :::
 
 Radon-Nikodym teoremi (N6, @thm:radn-radon-nikodym) gereğince $\mu$, ancak ve ancak bir yoğunluğu varsa mutlak süreklidir; yoğunluk, her Borel $B$ için $\mu(B) = \int_B f \, d\lambda$ olan bir $f \ge 0$ Borel fonksiyonudur. İlk iki tür, P1'deki kesikli ve sürekli dağılımlardır. Üçüncü tür yenidir. Dağılım fonksiyonu süreklidir ama yoğunluğu yoktur.

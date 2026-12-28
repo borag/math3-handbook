@@ -1,7 +1,7 @@
 ---
 title: "Öz-eşlenik genişlemeler"
 source: content/N12-spectral-theory/02-self-adjointness/06-sadj-extensions.md
-source_hash: "ea41bb94"
+source_hash: "da87b6f4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $(0, \infty)$ üzerinde indeksler $(1, 0)$'dır ve $C_c^\infty(0, \infty)$ üzer
 $C_c^\infty(0, 1)$ üzerinde $A = -\frac{d^2}{dx^2}$ olsun. $m = 2$ ile @lem:sadj-weak-derivative ve @ex:sadj-momentum-adjoint örneğindeki akıl yürütme gereğince $A^*$, $H^2(0, 1)$ üzerindeki $-\frac{d^2}{dx^2}$'dir. $-u'' = \pm i u$ denklemlerinin her birinin, hepsi $L^2(0, 1)$'de olan iki bağımsız pürüzsüz çözümü vardır, dolayısıyla indeksler $(2, 2)$'dir ve öz-eşlenik genişlemeler, gerçek boyutu $4$ olan $U(2)$'nin bir kopyasını oluşturur. İki kısmi integrasyon $y, z \in H^2(0, 1)$ için sınır formunu verir:
 $$ [y, z] = \overline{y(1)} z'(1) - \overline{y'(1)} z(1) - \overline{y(0)} z'(0) + \overline{y'(0)} z(0) . $$ {#eq:sadj-boundary-form-interval}
 
-$\beta(u) = (u(0), u'(0), u(1), u'(1)) \in \mathbb{C}^4$ olsun. Derecesi $3$ olan polinomlar $\beta$'nın bütün değerlerini alır, dolayısıyla $\beta$ örtendir. $x \in D(\bar A)$ ise, $\bar A = A^{**}$ olduğundan, bütün $z \in H^2(0, 1)$ için $[z, x] = 0$'dır; $z$ polinomlarıyla bu $\beta(x) = 0$ verir. $\dim H^2(0, 1) / D(\bar A) = n_+ + n_- = 4 = \dim H^2(0, 1) / \ker \beta$ olduğundan $D(\bar A) = \ker \beta$ elde ederiz. @thm:sadj-extensions teoreminin 3. maddesi gereğince öz-eşlenik genişlemeler, $A^*$'ın $\{ u \in H^2(0, 1) : \beta(u) \in L \}$ kümesine kısıtlamalarıdır; burada $L \subset \mathbb{C}^4$, üzerinde @eq:sadj-boundary-form-interval formunun sıfır olduğu $2$ boyutlu bir alt uzaydır. Dört örnek ailesi şunlardır:
+$\beta(u) = (u(0), u'(0), u(1), u'(1)) \in \mathbb{C}^4$ olsun. Derecesi en çok $3$ olan polinomlar $\beta$'nın bütün değerlerini alır, dolayısıyla $\beta$ örtendir. $x \in D(\bar A)$ ise, $\bar A = A^{**}$ olduğundan, bütün $z \in H^2(0, 1)$ için $[z, x] = 0$'dır; $z$ polinomlarıyla bu $\beta(x) = 0$ verir. $\dim H^2(0, 1) / D(\bar A) = n_+ + n_- = 4 = \dim H^2(0, 1) / \ker \beta$ olduğundan $D(\bar A) = \ker \beta$ elde ederiz. @thm:sadj-extensions teoreminin 3. maddesi gereğince öz-eşlenik genişlemeler, $A^*$'ın $\{ u \in H^2(0, 1) : \beta(u) \in L \}$ kümesine kısıtlamalarıdır; burada $L \subset \mathbb{C}^4$, üzerinde @eq:sadj-boundary-form-interval formunun sıfır olduğu $2$ boyutlu bir alt uzaydır. Dört örnek ailesi şunlardır:
 
 1. Dirichlet: $u(0) = u(1) = 0$; bu, @ex:sadj-dirichlet örneğindeki, özdeğerleri $k \ge 1$ için $(k\pi)^2$ olan $A_D$ operatörüdür.
 2. Neumann: $u'(0) = u'(1) = 0$; özdeğerleri $k \ge 0$ için $(k\pi)^2$, özfonksiyonları $\cos k\pi x$'tir.

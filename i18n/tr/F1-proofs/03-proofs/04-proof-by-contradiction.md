@@ -1,7 +1,7 @@
 ---
 title: Çelişkiyle ispat
 source: content/F1-proofs/03-proofs/04-proof-by-contradiction.md
-source_hash: "eb3de628"
+source_hash: "b7bfdeb2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Kesirleri okuldan biliyorsunuz. İspatlarda kullandığımız tanım şudur.
 
 ::: definition def:pf-rational (Rasyonel ve irrasyonel sayılar)
 $q \ne 0$ olmak üzere $x = \frac{p}{q}$ olacak biçimde $p$ ve $q$ tam sayıları varsa, $x$ gerçek sayısına **rasyonel sayı** (rational number) denir. Rasyonel olmayan bir gerçek sayıya **irrasyonel sayı** (irrational number) denir. Rasyonel sayılar kümesini $\mathbb{Q}$ ile gösteririz.
+:::
+
+::: lean def:pf-rational
 :::
 
 Buna göre $\frac34$, $-5 = \frac{-5}{1}$ ve $0.125 = \frac18$ rasyoneldir. Bir rasyonel sayının birçok yazılışı vardır: $\frac34 = \frac68 = \frac{-9}{-12}$. $p$ ve $q$ ikisi de çiftse, her ikisinden de 2'yi sadeleştirebiliriz. Yeni payda eskisinin yarısıdır, bu yüzden birkaç adımdan sonra sadeleştirme durur. O zaman $p$ ve $q$ ikisi birden çift değildir. Demek ki her rasyonel sayı, ikisi birden çift olmayan $p$ ve $q$ tam sayılarıyla $\frac{p}{q}$ biçiminde yazılabilir.

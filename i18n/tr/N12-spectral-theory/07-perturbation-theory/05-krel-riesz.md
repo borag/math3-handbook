@@ -1,7 +1,7 @@
 ---
 title: "Riesz izdüşümleri ve kararlılık"
 source: content/N12-spectral-theory/07-perturbation-theory/05-krel-riesz.md
-source_hash: "c8e6d2e2"
+source_hash: "c3fd13e4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ $A_n$ ve $A$, $\lVert (A_n - i)^{-1} - (A - i)^{-1} \rVert \to 0$ olan öz-eşle
 ::: proof
 $\Gamma$, $\rho(A)$'da yatan $|z - \lambda| = \varepsilon$ çemberi olsun; $R_n$ ve $W_n$, $A_n$'ye ait olsun. Kompakt $\Gamma$ kümesi üzerinde $W(z)$ tersinir ve süreklidir, dolayısıyla $\lVert W(z)^{-1} \rVert \le M$'dir. $\Gamma$ üzerinde düzgün olarak $\lVert W_n(z) - W(z) \rVert \le |z - i| \lVert R_n(i) - R(i) \rVert \to 0$ olduğundan Neumann serisi, büyük $n$ için $W_n(z)$'nin tersinir olduğunu ve $\Gamma$ üzerinde düzgün olarak $W_n(z)^{-1} \to W(z)^{-1}$ olduğunu gösterir. @eq:krel-resolvent-at-i gereğince $\Gamma \subset \rho(A_n)$'dir ve $\Gamma$ üzerinde düzgün olarak $R_n(z) \to R(z)$'dir. Demek ki Riesz izdüşümleri $\lVert P_n - P \rVert \to 0$'ı sağlar.
 
-$P_n$ ve $P$ izdüşümleri için $\lVert P_n - P \rVert < 1$ ise görüntülerinin boyutu aynıdır. Gerçekten de $\dim \operatorname{ran} P_n > \dim \operatorname{ran} P$ ise $P$'nin $\operatorname{ran} P_n$'ye kısıtlamasının bir çekirdeği vardır ve bu çekirdekteki bir $x$ birim vektörü için $\lVert (P_n - P) x \rVert = \lVert x \rVert = 1$'dir; öteki durum, roller yer değiştirince aynıdır. @prop:krel-riesz-projection önermesinin 3. maddesi gereğince $\dim \operatorname{ran} P = m$'dir, dolayısıyla büyük $n$ için $\dim \operatorname{ran} P_n = m$'dir. 2. madde gereğince $\sigma(A_n) \cap (\lambda - \varepsilon, \lambda + \varepsilon)$, $A_n$'nin $m$ boyutlu $\operatorname{ran} P_n$ uzayı üzerindeki spektrumudur, dolayısıyla toplam katlılığı $m$ olan özdeğerlerden oluşur. Daha küçük $\varepsilon$'lar bunların $\lambda$'ya yakınsadığını gösterir.
+$P_n$ ve $P$ izdüşümleri için $\lVert P_n - P \rVert < 1$ ise görüntülerinin boyutu aynıdır. Gerçekten de $\dim \operatorname{ran} P_n > \dim \operatorname{ran} P$ ise $P$'nin $\operatorname{ran} P_n$'ye kısıtlamasının sıfırdan farklı bir çekirdeği vardır ve bu çekirdekteki bir $x$ birim vektörü için $\lVert (P_n - P) x \rVert = \lVert x \rVert = 1$'dir; öteki durum, roller yer değiştirince aynıdır. @prop:krel-riesz-projection önermesinin 3. maddesi gereğince $\dim \operatorname{ran} P = m$'dir, dolayısıyla büyük $n$ için $\dim \operatorname{ran} P_n = m$'dir. 2. madde gereğince $\sigma(A_n) \cap (\lambda - \varepsilon, \lambda + \varepsilon)$, $A_n$'nin $m$ boyutlu $\operatorname{ran} P_n$ uzayı üzerindeki spektrumudur, dolayısıyla toplam katlılığı $m$ olan özdeğerlerden oluşur. Daha küçük $\varepsilon$'lar bunların $\lambda$'ya yakınsadığını gösterir.
 :::
 
 ::: check chk:krel-riesz

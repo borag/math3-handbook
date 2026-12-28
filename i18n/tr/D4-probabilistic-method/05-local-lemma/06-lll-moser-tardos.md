@@ -1,7 +1,7 @@
 ---
 title: "Moser ve Tardos algoritması"
 source: content/D4-probabilistic-method/05-local-lemma/06-lll-moser-tardos.md
-source_hash: "a2814df9"
+source_hash: "40d4e74b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -102,7 +102,7 @@ Rastgeleliği önceden çekin. Her $X_v$ değişkeni için, $X_v$'nin dağılım
 $\tau = \tau(t)$ olduğunu varsayalım ve $u$, $\tau$'nun $s$ adımı için eklenen, etiketi $A_i = C(s)$ olan bir köşesi olsun. $v \in S_i$ olsun. $v$ değişkenine bağlı bir olayı yeniden örnekleyen bir $s' < s$ adımının etiketi $A_i$'ye yakındır. $s'$ işlendiğinde $u$ ağaçtaydı, bu yüzden $s'$, $u$'dan daha derin bir köşe aldı. Tersine, $u$'dan daha derin olan ve etiketi $v$'yi içeren bir $w$ köşesi $u$'dan sonra eklenmiştir, çünkü aksi hâlde en büyük derinlik kuralı $u$'yu $w$'nin altına koyardı. Demek ki $w$, $s$'den önceki bir adımdan gelir. Dolayısıyla $s$ adımında $v$ değişkeninin değeri $X_v^{(r)}$'dir; burada $r = r(u, v)$, $\tau$'nun, $u$'dan daha derin olan ve etiketi $v$'yi içeren köşelerinin sayısıdır. Bu sayı yalnızca $\tau$'ya bağlıdır.
 
 $E_u$, $v \in S_i$ olan her $X_v$, $X_v^{(r(u, v))}$ değerini aldığında $A_i$'nin gerçekleşmesi olayı olsun. O zaman $\tau = \tau(t)$ olması, her $E_u$'nun gerçekleşmesini gerektirir, çünkü $A_i$, $s$ adımında gerçekleşmişti. $E_u$ olayının olasılığı $\mathbb{P}(A_i)$'dir. Etiketlerinin ortak bir $v$ değişkeni olan iki köşe, 2. olgu gereğince farklı derinliklerdedir ve $r(\cdot, v)$'nin değeri daha derin olanda daha küçüktür. Demek ki farklı köşeler farklı kopyalar kullanır, $E_u$ olayları karşılıklı bağımsızdır ve
-$$ \mathbb{P}(\tau \text{ ortaya çıkar}) \le \mathbb{P}\Big( \bigcap_{u \in \tau} E_u \Big) = \prod_{u \in \tau} \mathbb{P}(A_{[u]}) . \qquad \square $$
+$$ \mathbb{P}(\tau \text{ ortaya çıkar}) \le \mathbb{P}\Big( \bigcap_{u \in \tau} E_u \Big) = \prod_{u \in \tau} \mathbb{P}(A_{[u]}) . $$
 :::
 
 ## Teoremin ispatı

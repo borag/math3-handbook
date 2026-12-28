@@ -1,7 +1,7 @@
 ---
 title: Frenet çatısı ve burulma
 source: content/N2-multivariable-calculus/03-curves/05-cur-frenet.md
-source_hash: "cc29a2a7"
+source_hash: "953c76ab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ $$ \mathbf{B}'(s) = -\tau(s) \, \mathbf{N}(s) . $$
 
 Eksi işareti, @ex:cur-helix-frenet örneğinde görüldüğü gibi, sıradan bir vida gibi dönen bir helisin burulmasını pozitif yapar. Eğrilikten farklı olarak burulmanın bir işareti vardır. Bir eğrinin ve aynadaki görüntüsünün burulmaları zıt işaretlidir.
 
-::: theorem thm:frenet-equations (Frenet denklemleri)
+::: theorem thm:frenet-equations (Frenet denklemleri) {lean="none: this library has only the first equation, not the equations for the normal and the binormal"}
 $\boldsymbol{\beta}$, $\mathbb{R}^3$ içinde $C^3$ sınıfından, $\kappa > 0$ olan birim hızlı bir eğri olsun. O zaman şu eşitlikler geçerlidir:
 $$ \mathbf{T}' = \kappa \mathbf{N} , \qquad \mathbf{N}' = -\kappa \mathbf{T} + \tau \mathbf{B} , \qquad \mathbf{B}' = -\tau \mathbf{N} . $$ {#eq:cur-frenet}
 :::
@@ -50,9 +50,6 @@ $$ \mathbf{T}' = \kappa \mathbf{N} , \qquad \mathbf{N}' = -\kappa \mathbf{T} + \
 Birinci denklem $\mathbf{N}$'nin tanımıdır, üçüncüsü $\tau$'nun tanımıdır. İkinci denklem için $\mathbf{N}'$ vektörünü ortonormal tabanda yazarız: $\mathbf{N}' = (\mathbf{N}' \cdot \mathbf{T})\mathbf{T} + (\mathbf{N}' \cdot \mathbf{N})\mathbf{N} + (\mathbf{N}' \cdot \mathbf{B})\mathbf{B}$. Sabit olan $\mathbf{N} \cdot \mathbf{T} = 0$, $\mathbf{N} \cdot \mathbf{N} = 1$ ve $\mathbf{N} \cdot \mathbf{B} = 0$ çarpımlarının türevini alırız:
 $$ \mathbf{N}' \cdot \mathbf{T} = -\mathbf{N} \cdot \mathbf{T}' = -\kappa , \qquad \mathbf{N}' \cdot \mathbf{N} = 0 , \qquad \mathbf{N}' \cdot \mathbf{B} = -\mathbf{N} \cdot \mathbf{B}' = \tau . $$
 Bunlar aranan üç katsayıdır.
-:::
-
-::: lean thm:frenet-equations
 :::
 
 Matris biçiminde bu denklemler, çatının çarpık simetrik bir matrisle döndüğünü söyler:

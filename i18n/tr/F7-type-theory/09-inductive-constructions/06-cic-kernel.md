@@ -1,7 +1,7 @@
 ---
 title: "Küçük bir çekirdek"
 source: content/F7-type-theory/09-inductive-constructions/06-cic-kernel.md
-source_hash: "ce17c7ff"
+source_hash: "c5dad783"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 Çekirdeğin veri akışı. Bir bildirim ayrıştırılır ve @def:cic-inductive içindeki koşullara göre denetlenir, sonra tip oluşturucusu, kurucuları ve özyineleyicisi ortama girer. Bir tanım denetlenir ve yüksekliğiyle birlikte girer. $t : A$ yargısı çıkarımla denetlenir. Çıkarım, zayıf baş normalleştirmeyi ve çevrim testini çağırır; bu ikisi de ortamı okur.
 :::
 
-::: algorithm alg:cic-kernel (Hesap için bir çekirdek)
+::: algorithm alg:cic-kernel (Hesap için bir çekirdek) {lean="none: the kernel in Lean covers only a fragment with simple types, without sorts, Π-types and the test of conversion by weak head normal form, so the algorithm of the book is not written in Lean yet"}
 Girdi: iyi biçimli bir $\mathcal{E}$ ortamı, bir $\Gamma$ bağlamı ve bir $t$ terimi. Çıktı: $t$'nin bir tipi ya da başarısız olan ilk kural; her yargı yazdırılır.
 
 1. $t = \mathrm{Sort}\,u$ ise $\mathrm{Sort}\,(u+1)$ döndürün.
@@ -22,9 +22,6 @@ Girdi: iyi biçimli bir $\mathcal{E}$ ortamı, bir $\Gamma$ bağlamı ve bir $t$
 5. $t = f\,a$ ise $f$'nin tipini @alg:cic-whnf ile $\Pi x{:}A.B$ biçimine indirgeyin, $a$'nın $A'$ tipini çıkarın, $A' \equiv A$ testini @alg:cic-defeq ile yapın ve $B[x := a]$ döndürün.
 
 $t : A$ denetlemek için $A$'nın bir sırası olduğunu bulun, $t$'nin bir tipini çıkarın ve bu tipin $A$ ile çevrilebilir olduğunu test edin. Bir bildirim eklemek için @def:cic-inductive içindeki beş koşulu sırayla test edin. $c : A := d$ tanımını eklemek için $d : A$ yargısını denetleyin ve $c$'ye, $d$ içindeki tanımların en büyük yüksekliğinden bir fazla yükseklik verin.
-:::
-
-::: lean alg:cic-kernel
 :::
 
 Çekirdeğin tipleri karşılaştırdığı tek yer 5. adımdır; `kernel.go` dosyasındaki `cic-infer-app` bölgesindedir.
@@ -93,15 +90,12 @@ Her satır @def:cic-judgement içindeki bir kuraldır: iki kez sabit, iki kez uy
 Çekirdeğin $n + 0 = n$ üzerindeki izi. Yargıların ağacı, yapraklardan yukarı doğru okunur: iki sabit, iki uygulama ve bir λ. Kökte çevrim kuralı tipi değiştirir; çevrim testinin δ, β, β ve ι adımları kullanılır.
 :::
 
-::: proposition prop:cic-kernel-sound (Çekirdek sağlamdır)
+::: proposition prop:cic-kernel-sound (Çekirdek sağlamdır) {lean="none: soundness is proved in Lean only for the kernel of a fragment with simple types, and the kernel of the full calculus is not in Lean yet"}
 Çekirdek bir $\mathcal{E}$ ortamının bildirimlerini kabul eder ve sonra $t : A$ yargısını kabul ederse $\mathcal{E}$ iyi biçimlidir ve $\mathcal{E}; \cdot \vdash t : A$ geçerlidir.
 :::
 
 ::: proof
 Önce, @alg:cic-whnf algoritmasının attığı her adım bir $\to$ adımıdır. @alg:cic-defeq algoritmasının her evet cevabı bağlı adlar farkıyla eşitlikten, $\to$ adımlarından, parçalar üzerindeki kongrüanstan ya da η'dan gelir. Yani test evet dediğinde $a \equiv b$ olur. Sonra, @alg:cic-kernel çağrıları üzerinde tümevarımla, $t$ için $\Gamma$ içinde döndürülen bir $B$ tipi $\mathcal{E}; \Gamma \vdash t : B$ sonucunu verir. Ortaya çıkan bağlamlar iyi biçimlidir, çünkü $x : A$ bağı ancak $A$'nın bir sırası olduktan sonra eklenir. 1'den 3'e kadar olan adımlar sıra, değişken, sabit ve Π kurallarıdır. 4. adımda gövdenin $B$ tipi, tiplerin tiplenmesi gereğince bir sıradır ya da bir sırası vardır, bu yüzden $\Pi x{:}A.B$'nin bir sırası vardır ve λ kuralı uygulanır. 5. adımda $f$'nin tipi $\Pi x{:}A.B$'ye, $a$'nın tipi de $A$'ya çevrilir. Π-tipinin bir sırası vardır; bu, özne indirgemesinden gelir. Çevrim kuralının iki kullanımı ve uygulama kuralı $f\,a : B[x := a]$ sonucunu verir. $t : A$ denetlemesi çevrim kuralının bir kullanımını daha ekler; $A$'nın sırası önce bulunur. Ortama gelince, her tanım girmeden önce denetlenir. Her bildirim ancak oluşturucusunun ve kurucularının sıraları olduğunda, kesin pozitiflik düzgün parametrelerle sağlandığında (`indt.Positive` bunu test eder) ve düzeyler 5. koşulu sağladığında kabul edilir; yani bildirim kabul edilebilirdir.
-:::
-
-::: lean prop:cic-kernel-sound
 :::
 
 Karşıtı tamlıktır: çekirdek geçerli olan her yargıyı kabul eder. Bunun için her çağrının sona ermesini sağlayan normalleşme gerekir ve Lean için tamlık sağlanmaz; @sec:cic-limits bunu gösteriyor.

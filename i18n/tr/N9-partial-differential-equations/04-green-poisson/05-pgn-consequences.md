@@ -1,7 +1,7 @@
 ---
 title: "Formülün verdikleri"
 source: content/N9-partial-differential-equations/04-green-poisson/05-pgn-consequences.md
-source_hash: "9f3d2d1d"
+source_hash: "91ed9c32"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -54,13 +54,10 @@ $$ \mathcal{K}u(x) = |x|^{2 - n} \, u\Big( \frac{x}{|x|^2} \Big) , \qquad x \in 
 ::: lean def:pgn-kelvin
 :::
 
-::: proposition prop:pgn-kelvin (Bir Kelvin dönüşümünün Laplasyeni)
+::: proposition prop:pgn-kelvin (Bir Kelvin dönüşümünün Laplasyeni) {lean="none: this library has only that the transform is its own inverse, not the formula for the Laplacian"}
 $u$, $U$ üzerinde $C^2$ sınıfındansa $U^\circ$ üzerinde şu geçerlidir:
 $$ \Delta(\mathcal{K}u)(x) = |x|^{-n-2} \, (\Delta u)\Big( \frac{x}{|x|^2} \Big) . $$ {#eq:pgn-kelvin-laplacian}
 Demek ki $\mathcal{K}u$, ancak ve ancak $u$ harmonikse harmoniktir. Ayrıca $\mathcal{K}(\mathcal{K}u) = u$'dur.
-:::
-
-::: lean prop:pgn-kelvin
 :::
 
 @exr:pgn-kelvin ispatı ister. Örneğin $1$ sabitinin Kelvin dönüşümü $|x|^{2-n}$'dir. $x_1$'in dönüşümü $\frac{x_1}{|x|^n}$'dir; bu, bir çarpan farkıyla $\Phi$'nin bir türevidir. $k$. dereceden her homojen harmonik polinom bu yolla, $|x|^{2-n-k}$ gibi azalan bir harmonik fonksiyon verir.

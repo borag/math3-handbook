@@ -1,7 +1,7 @@
 ---
 title: Kayan noktalı sayılar
 source: content/N1-calculus/13-numerical/01-num-floating.md
-source_hash: "9a189898"
+source_hash: "04600d5c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Go'da bir program, bir gerçek sayıyı `float64` tipinde saklar. Bu tip, IEEE 7
 
 ::: definition def:num-float (Kayan noktalı sayı)
 `float64` türünden bir **kayan noktalı sayı** (floating point number), $0$ ya da $x = \pm m \cdot 2^{e}$ biçiminde bir sayıdır. Burada $m$ ve $e$ tam sayılardır, $2^{52} \le m < 2^{53}$ ve $-1074 \le e \le 971$ koşulları sağlanır. $m$ tam sayısının 53 ikili basamağı vardır. Bunlar $x$'in anlamlı basamaklarıdır.
+:::
+
+::: lean def:num-float
 :::
 
 2'nin her kuvveti bir kayan noktalı sayıdır, $3$ de öyledir. $0.1$ ise değildir: ikili açılımı $0.000110011001100\ldots$ sona ermez, oysa $m$ ve $e$ tam sayılarıyla yazılan $m \cdot 2^e$ sayısının açılımı her zaman sonludur. En büyük kayan noktalı sayı $(2^{53} - 1) \cdot 2^{971} \approx 1.8 \cdot 10^{308}$'dir. Tanımdaki en küçük pozitif sayı $2^{52} \cdot 2^{-1074} = 2^{-1022}$'dir. Biçimde ayrıca daha az basamaklı daha küçük sayılar, iki sonsuz ve NaN (“sayı değil”) değeri vardır. Bu bölüm bunlara ihtiyaç duymaz.

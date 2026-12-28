@@ -1,7 +1,7 @@
 ---
 title: Yönlü çizgeler ve artırıcı yollar
 source: content/D3-graph-theory/01-graph-connectivity/06-kcon-directed.md
-source_hash: "c849fcf7"
+source_hash: "7e3ea67f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -117,7 +117,7 @@ Yönlü teorem, yönsüz biçimlerin ikisini de verir. @thm:kcon-menger-edge iç
 
 `Kappa`, $n^3(n + m)$ ile orantılı sürede, `EdgeKappa` ise $n\,m(n + m)$ ile orantılı sürede çalışır. Testler bunları 600 rastgele çizge üzerinde bütün kümeler üzerinden yapılan bir aramayla karşılaştırır.
 
-Her $a$ yayı en çok $c(a)$ birim taşıyabiliyorsa aynı artırıcı yollar en büyük akışı bulur ve $X$'ten çıkan yaylar aynı kapasitede bir kesim verir. Bu, Ford ve Fulkerson'ın en büyük akış en küçük kesim teoremidir ve C7 Kombinatoryal Optimizasyon cildinde ele alınır.
+Her $a$ yayı en çok $c(a)$ birim taşıyabiliyorsa aynı artırıcı yollar en büyük akışı bulur ve $X$'ten çıkan yaylar aynı kapasitede bir kesim verir. Bu, Ford ve Fulkerson'ın en büyük akış en küçük kesim teoremidir ve D12 Algoritmalar cildinde ispatlanır (@thm:flw-max-flow-min-cut).
 
 ::: check chk:kcon-directed
 1. $C_4$'ün ayrıtlarını, her köşede $\deg^{+}(v) = \deg^{-}(v) = 1$ olacak biçimde yönlendirin ve @eq:kcon-directed-handshake eşitliğini kontrol edin.

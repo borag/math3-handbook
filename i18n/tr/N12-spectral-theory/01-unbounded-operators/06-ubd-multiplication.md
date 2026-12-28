@@ -1,7 +1,7 @@
 ---
 title: "Çarpma operatörleri"
 source: content/N12-spectral-theory/01-unbounded-operators/06-ubd-multiplication.md
-source_hash: "60882962"
+source_hash: "963d9b4a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ $L^2(\mathbb{R})$ üzerindeki $M_x$ konum operatörü için $\sigma(M_x) = \math
 :::
 
 ::: example ex:ubd-step-multiplication
-$[0, 1]$ üzerinde $g(x) = x$ ve $(1, 2]$ üzerinde $g(x) = 2$ olsun ve $M_g$, $L^2(0, 2)$ üzerinde etki etsin. Spektrumu $\operatorname{ess\,ran} g = [0, 1] \cup \{ 2 \}$'dir (@fig:ubd-multiplication). $2$ değeri, uzunluğu $1$ olan $(1, 2]$ üzerinde alınır, dolayısıyla bir özdeğerdir ve $L^2(1, 2)$ özuzayı sonsuz boyutludur. Demek ki $2$, katlılığı sonsuz olan yalıtılmış bir özdeğerdir; hiçbir kompakt operatörün böyle bir özdeğeri olamaz.
+$[0, 1]$ üzerinde $g(x) = x$ ve $(1, 2]$ üzerinde $g(x) = 2$ olsun ve $M_g$, $L^2(0, 2)$ üzerinde etki etsin. Spektrumu $\operatorname{ess\,ran} g = [0, 1] \cup \{ 2 \}$'dir (@fig:ubd-multiplication). $2$ değeri, uzunluğu $1$ olan $(1, 2]$ üzerinde alınır, dolayısıyla bir özdeğerdir ve $L^2(1, 2)$ özuzayı sonsuz boyutludur. Demek ki $2$, katlılığı sonsuz olan, sıfırdan farklı, yalıtılmış bir özdeğerdir; hiçbir kompakt operatörün böyle bir özdeğeri olamaz.
 :::
 
 ::: figure fig:ubd-multiplication {fig=n12-ubd-multiplication width=0.8}

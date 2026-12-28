@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/F3-set-theory/00-front/01-f3-how-to-use.md
-source_hash: "e34abcd8"
+source_hash: "a76f350a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Her bölümün aynı parçaları vardır.
 1. Bir resim ve bölümün çözdüğü bir problem.
 2. Hedefler: bölümden sonra neler yapabileceğiniz.
 3. Ön koşullar: bölümün kullandığı bu kitaptaki ve F1'deki bölümler.
-4. Kısımlar. Her kısım, elle ya da bir programla kontrol edebileceğiniz küçük bir örnekle başlar: ağaç olarak çizilmiş üç elemanlı bir küme, beş noktanın bir iyi sıralaması, $\omega^2$'nin altında bir ordinal. Sonra tanımları, tam ispatlı teoremleri ve daha çok örneği verir. “Dikkat” adlı bir kutu, kolayca yapılan bir hatayı belirtir.
+4. Kısımlar. Her kısım, elle ya da bir programla kontrol edebileceğiniz küçük bir örnekle başlar: ağaç olarak çizilmiş üç elemanlı bir küme, beş noktanın bir iyi sıralaması, $\omega^2$'nin altında bir ordinal. Sonra tanımları, tam ispatlı teoremleri ve daha çok örneği verir. “Dikkat” adlı bir kutu, kolayca yapılan bir hatayı belirtir. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve F1, Kısım 1.6'dan başlayarak onun nasıl okunacağını öğretir.
 5. Algoritmalar. Bazı kısımlar Go dilinde bir programla bir algoritma verir. Programlar kitabın kaynağındaki `examples/F3` klasöründedir ve onları kontrol eden testler vardır. Programlar kalıtsal sonlu kümeleri doğal sayılarla kodlar, iyi sıralamaları kontrol eder ve Cantor normal biçimindeki ordinallerle hesap yapar. Ayrıca Goodstein dizilerini çalıştırır, Bölüm 6'daki çiftleme fonksiyonuyla ikilileri listeler ve filtreleri ve kapalı sınırsız kümeleri küçük durumlarda test eder.
 6. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular, cevapları bölümün sonunda.
 7. Lean'de bir kısım, bölümün sonunda. Mathlib'in bölümün sonuçlarını nasıl ifade ettiğini gösterir ve metin her satırı açıklar. Lean'i çalıştırmadan okuyabilirsiniz ve kitabın geri kalanı için bir şey kaybetmeden atlayabilirsiniz. Her kod listesi Lean 4 ve Mathlib ile kontrol edilmiştir.
@@ -77,5 +77,5 @@ Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri
 - Bir dönemlik çekirdek yol: Bölüm 1-3, Kısım 4.1-4.4 ve 5.1-5.5, Bölüm 6 ve 7 ve Kısım 8.1-8.4.
 - Dönüm noktasına, yani $\kappa \cdot \kappa = \kappa$ eşitliğine ve König teoremine giden yol. Kısım 1.1-1.6 ve 2.4-2.6 ve Bölüm 3. Sonra Kısım 4.1-4.4, 6.1-6.4, 7.1-7.4 ve 8.1-8.4.
 - Seçim aksiyomu ve Zorn lemmasıyla analiz ve cebir yolu. Kısım 1.6, Kısım 3.1-3.4 ve 4.1-4.3, Bölüm 7 ve Kısım 9.1-9.3.
-- F9 Zorlama'ya giden yol: Bölüm 1-4, Kısım 6.1-6.4, Bölüm 8, Kısım 9.4-9.6 ve Bölüm 10.
+- F9 Zorlama'ya giden yol: Bölüm 1-4, Kısım 5.1-5.5, Bölüm 6-8, Kısım 9.1-9.7 ve Bölüm 10. F9'un Lean bölümü Kısım 11.5'i de kullanır.
 - Lean yolu: F1, Bölüm 12'den sonra Kısım 1.8, 2.8, 3.8, 5.8, 6.8, 7.7 ve 8.7 ve Bölüm 11.

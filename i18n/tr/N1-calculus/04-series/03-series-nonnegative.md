@@ -1,7 +1,7 @@
 ---
 title: Negatif olmayan terimli seriler
 source: content/N1-calculus/04-series/03-series-nonnegative.md
-source_hash: "839a8da4"
+source_hash: "e4959ba3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Her $n \ge N$ için $0 \le a_n \le b_n$ olsun.
 @prop:ser-tail gereğince $N$'den önceki terimleri atıp $N = 1$ varsayabiliriz. $B = \sum b_n$ olmak üzere kısmi toplamlar $a_1 + \dots + a_n \le b_1 + \dots + b_n \le B$ eşitsizliğini sağlar, çünkü $\sum b_n$ serisinin artan kısmi toplamlar dizisinin her terimi en çok o dizinin limiti kadardır. Böylece $\sum a_n$ serisinin kısmi toplamları $B$ ile sınırlıdır ve @prop:ser-nonneg-bounded gereğince $\sum a_n$ yakınsar. @prop:limit-preserves-le gereğince toplamı en çok $B$'dir. Madde 2, madde 1'in tersten okunuşudur: $\sum b_n$ yakınsasaydı $\sum a_n$ de yakınsardı.
 :::
 
+::: lean thm:comparison-test
+:::
+
 Testi kullanmak için büyük $n$ değerlerinde $a_n$'nin büyüklüğünü tahmin edin ve bildiğiniz bir seriyle karşılaştırın. Geometrik seri, harmonik seri ve $\sum 1/n^2$ denenecek ilk serilerdir.
 
 ::: example ex:ser-comparison (Üç karşılaştırma)
@@ -60,6 +63,9 @@ $a_n > 0$ ve $b_n > 0$ olsun ve $0 < c < \infty$ olmak üzere $a_n / b_n \to c$ 
 
 ::: proof
 Limit tanımında $\varepsilon = c/2$ alın. Öyle bir $N$ vardır ki $n \ge N$ için $|a_n/b_n - c| < c/2$, yani $\tfrac{c}{2} b_n < a_n < \tfrac{3c}{2} b_n$ olur. $\sum b_n$ yakınsarsa $\sum \tfrac{3c}{2} b_n$ de yakınsar (@prop:ser-linear) ve sağdaki eşitsizlik @thm:comparison-test ile birlikte $\sum a_n$ serisinin yakınsadığını gösterir. $\sum a_n$ yakınsarsa soldaki eşitsizlik aynı biçimde $\sum b_n$ serisinin yakınsadığını gösterir.
+:::
+
+::: lean prop:ser-limit-comparison
 :::
 
 ::: example ex:ser-limit-comparison (En yüksek dereceli terimler karar verir)
@@ -86,6 +92,9 @@ $$ s_{2^k} \ge a_1 + \sum_{j=1}^{k} 2^{j-1} a_{2^j} \ge \frac12 t_k . $$
 $(t_k)$ sınırlıysa birinci eşitsizlik $n \le 2^{k+1} - 1$ için $s_n$'yi, dolayısıyla bütün $n$ için $s_n$'yi sınırlar. $(s_n)$ sınırlıysa ikinci eşitsizlik $(t_k)$'yı sınırlar. @prop:ser-nonneg-bounded gereğince iki seri ya birlikte yakınsar ya da birlikte ıraksar.
 :::
 
+::: lean prop:ser-condensation
+:::
+
 Yoğunlaştırılmış $\sum 2^j a_{2^j}$ serisi yalnızca 2'nin kuvvetlerindeki terimleri örnekler, ama her örnek $2^j$ kez sayılır. $a_n = 1/n$ için bu seri $\sum 1$ olur ve ıraksar: bu yine harmonik seridir. $a_n = 1/n^p$ için bu seri geometrik bir seridir.
 
 ::: proposition prop:p-series (p-serisi)
@@ -96,6 +105,9 @@ $p$ bir rasyonel sayı olsun. $\sum_{n=1}^\infty \frac{1}{n^p}$ serisi $p > 1$ i
 $p \le 0$ ise $1/n^p = n^{-p} \ge 1$ olur, yani terimler 0'a yakınsamaz ve seri @prop:ser-terms-to-zero gereğince ıraksar. $p > 0$ olsun. O zaman $n^p$, $n$ ile birlikte artar, dolayısıyla $a_n = 1/n^p$ azalır ve yoğunlaştırma uygulanır. Yoğunlaştırılmış seri şudur:
 $$ \sum_{j=0}^\infty 2^j \frac{1}{(2^j)^p} = \sum_{j=0}^\infty \bigl(2^{1-p}\bigr)^j , $$
 Bu, oranı $r = 2^{1-p}$ olan bir geometrik seridir. Bu seri ancak ve ancak $r < 1$, yani $1 - p < 0$ ise yakınsar. @prop:ser-condensation gereğince $p$-serisi ancak ve ancak $p > 1$ ise yakınsar.
+:::
+
+::: lean prop:p-series
 :::
 
 Önerme yalnızca rasyonel $p$ için söyleniyor, çünkü gerçek üslü $x^p$ kuvvetleri Bölüm 16'da gelir. Gerçek $p$ için ispat değişmez. @fig:ser-p-series-map içindeki resim en önemli üç durumu gösteriyor.

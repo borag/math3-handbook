@@ -1,7 +1,7 @@
 ---
 title: SAT zaman ya da alan gerektirir
 source: content/D14-computational-complexity/04-polynomial-hierarchy/07-phie-fortnow.md
-source_hash: "9a3ec57a"
+source_hash: "61b8ff27"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,12 +18,12 @@ Konjonktif normal biçimdeki formüllerin bir kodunu sabitleyelim. Kodun beş se
 Hiçbir $c$ sabiti için, $\mathrm{SAT}$ kümesine $c \, m^{1.2}$ zamanda ve $c \, m^{0.2}$ alanda karar veren bir makine yoktur; burada $m \geq 1$ girdinin uzunluğudur.
 :::
 
-Buna [[time-space-tradeoff-sat|**sağlanabilirlik için zaman-alan ödünleşimi**]] (time-space tradeoff for satisfiability) denir; buradaki biçimi Fortnow ile Fortnow, Lipton, van Melkebeek ve Viglas vermiştir (@fortnow1997, @fortnowlipton2005). İspat için, bir $\mathrm{Sol}$ makinesinin $\mathrm{SAT}$ kümesine $c \, m^{1.2}$ zamanda ve $c \, m^{0.2}$ alanda karar verdiğini varsayalım.
+Buna **sağlanabilirlik için zaman-alan ödünleşimi** (time-space tradeoff for satisfiability) denir; buradaki biçimi Fortnow ile Fortnow, Lipton, van Melkebeek ve Viglas vermiştir (@fortnow1997, @fortnowlipton2005). İspat için, bir $\mathrm{Sol}$ makinesinin $\mathrm{SAT}$ kümesine $c \, m^{1.2}$ zamanda ve $c \, m^{0.2}$ alanda karar verdiğini varsayalım.
 
 ## Bir niceleyiciyi çıkarmak
 
 ::: lemma lem:phie-solver (Hızlı bir çözücü tahminleri deterministik yapar) {lean="none: Mathlib has no such machines"}
-$\mathrm{Sol}$ yukarıdaki gibi olsun. $T$ tertipli ve zaman kurulabilir olsun ve $L \in \mathrm{NTIME}(T)$ olsun. O zaman bir $a$ sabiti için, bir makine $L$ kümesine $O(T(n)^{1.2} (\log n)^a)$ zamanda ve $O(T(n)^{0.2} (\log n)^a)$ alanda karar verir.
+$\mathrm{Sol}$ yukarıdaki gibi olsun. $T$ tertipli ve zaman kurulabilir olsun ve $L \in \mathrm{NTIME}(T)$ olsun. O zaman bir $a$ sabiti için, bir makine, uzunluğu $n \geq 2$ olan girdilerde, $L$ kümesine $O(T(n)^{1.2} (\log n)^a)$ zamanda ve $O(T(n)^{0.2} (\log n)^a)$ alanda karar verir.
 :::
 
 $L$ için formül bu alana göre fazla uzundur. Bu yüzden makine, $\mathrm{Sol}$ makinesinin okuduğu her harfi @thm:npcr-short-cook-levin teoreminin 3. maddesi ile hesaplar.
@@ -70,7 +70,7 @@ $L \in \mathrm{NTIME}(n^2)$ olsun. $\log n$ kuvvetleri farkıyla, @lem:phie-solv
 ::: proof (@thm:phie-fortnow için)
 $g(n) = n^2 + 2$ ve $f(n) = \lfloor n^{19/10} \rfloor + 2$ olsun. Her ikisi de tertipli ve zaman kurulabilirdir: bir makine girdisini sayar ve değerin yazımını, kökü ikili aramayla bularak hesaplar. $f$ fonksiyonu azalmayandır ve $f(n + 1) = o(g(n))$ olur. @thm:tihi-ntime-hierarchy gereğince bir $L \in \mathrm{NTIME}(g) \setminus \mathrm{NTIME}(f)$ kümesi vardır. $L \in \mathrm{NTIME}(f)$ olduğunu gösteririz ve bu bir çelişkidir.
 
-@lem:phie-solver gereğince bir $D$ makinesi, $c_1$ ve $a$ sabitleri için, $L$ kümesine $t(n) = c_1 (\lfloor n^{12/5} \rfloor + 1) \lceil \log n \rceil^a$ zamanda ve $s(n) = c_1 (\lfloor n^{2/5} \rfloor + 1) \lceil \log n \rceil^a$ alanda karar verir; büyük $n$ için $(n^2 + 2)^{1.2} \leq 2 n^{2.4}$ olur. $k(n) = c_2 (n + 1)$ olsun; burada $c_2$ sabiti $t(n) \leq k(n)^2 s(n)$ olacak kadar büyüktür. @lem:phie-cut, $\lambda(n) = O(n^{1.4} (\log n)^a)$ ve $Q \in \mathrm{NTIME}(m + 1)$ verir. $m + 1$ fonksiyonu tertipli ve zaman kurulabilirdir. @lem:phie-solver gereğince bir makine $Q$ kümesine, dolayısıyla onun tümleyenine de, $O(m^{1.2} (\log m)^{a'})$ zamanda karar verir.
+@lem:phie-solver gereğince bir $D$ makinesi, $c_1$ ve $a$ sabitleri için, $L$ kümesine $t(n) = c_1 (\lfloor n^{12/5} \rfloor + 1) (\lceil \log n \rceil + 1)^a$ zamanda ve $s(n) = c_1 (\lfloor n^{2/5} \rfloor + 1) (\lceil \log n \rceil + 1)^a$ alanda karar verir; burada $c_1$ sabiti $1$ uzunluğunu da kapsar. Büyük $n$ için $(n^2 + 2)^{1.2} \leq 2 n^{2.4}$ olur. $k(n) = c_2 (n + 1)$ olsun; burada $c_2$ sabiti $t(n) \leq k(n)^2 s(n)$ olacak kadar büyüktür. @lem:phie-cut, $\lambda(n) = O(n^{1.4} (\log n)^a)$ ve $Q \in \mathrm{NTIME}(m + 1)$ verir. $m + 1$ fonksiyonu tertipli ve zaman kurulabilirdir. @lem:phie-solver gereğince bir makine $Q$ kümesine, dolayısıyla onun tümleyenine de, $O(m^{1.2} (\log m)^{a'})$ zamanda karar verir.
 
 $L$ için nondeterministik bir makine $\lambda(n)$ değerini hesaplar, bu uzunlukta bir $C$ tahmin eder, $\langle x, C \rangle$ kelimesini bir çalışma şeridine yazar ve $Q$ kümesinin tümleyeni için olan makineyi bu kelime üzerinde çalıştırır. Burada $m = 2n + 2 + \lambda(n) = O(n^{1.4} (\log n)^a)$ olur. Böylece zaman $O(n + m^{1.2} (\log m)^{a'}) = O(n^{1.68} (\log n)^{1.2 a + a'})$ olur ve $1.68 < 1.9$ olduğundan bu, en çok $f(n)$'nin bir sabit katıdır. Demek ki $L \in \mathrm{NTIME}(f)$ olur.
 :::

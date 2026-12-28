@@ -1,12 +1,12 @@
 ---
 title: "$1 < p < \\infty$ için $L^p$ uzayının duali"
 source: content/N7-functional-analysis/06-lp-duals-reflexivity/02-refl-lp-dual.md
-source_hash: "86496214"
+source_hash: "2628646a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-N3, $L^1[a, b]$'nin tam olduğunu ispatladı (@thm:leb-l1-complete) ve N6 bunu $L^p(\mu)$ uzaylarına genişletti. Bu kısım onların duallerini bulur. N6, bir durumu @exr:lsp-riesz-dual alıştırmasında yaptı: $[0, 1]$ üzerinde $1 < p \le 2$ için fonksiyoneller, Riesz'in 1910 tarihli makalesindeki [@riesz1910] gibi, Riesz-Fréchet teoremi yoluyla $L^2$'den gelir. Burada bütün $p$'ler ve bütün ölçüler için Radon-Nikodym teoremini kullanırız.
+N3, $L^1[a, b]$'nin tam olduğunu ifade etti (@thm:leb-l1-complete) ve N6 bunu bütün $L^p(\mu)$ uzayları için ispatladı. Bu kısım onların duallerini bulur. N6, bir durumu @exr:lsp-riesz-dual alıştırmasında yaptı: $[0, 1]$ üzerinde $1 < p \le 2$ için fonksiyoneller, Riesz'in 1910 tarihli makalesindeki [@riesz1910] gibi, Riesz-Fréchet teoremi yoluyla $L^2$'den gelir. Burada bütün $p$'ler ve bütün ölçüler için Radon-Nikodym teoremini kullanırız.
 
 ::: theorem thm:refl-lp-dual ($L^p$ uzayının duali)
 $\mu$ bir ölçü ve $1 < p < \infty$ olsun. Her $\varphi \in L^p(\mu)^*$ için $\varphi = \varphi_g$ olan tek bir $g \in L^q(\mu)$ vardır ve $\lVert g \rVert_q = \lVert \varphi \rVert$ olur. Demek ki $g \mapsto \varphi_g$, $L^q(\mu)$'den $L^p(\mu)^*$ üzerine bir izometrik izomorfizmadır.

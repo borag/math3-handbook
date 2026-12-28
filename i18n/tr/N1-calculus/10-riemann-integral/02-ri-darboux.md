@@ -1,7 +1,7 @@
 ---
 title: Bölüntüler, alt ve üst toplamlar
 source: content/N1-calculus/10-riemann-integral/02-ri-darboux.md
-source_hash: "685bca9f"
+source_hash: "2febd21a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu kısım, @sec:ri-area içindeki basamaklı şekilleri kesin hâle getirir. Ba
 $[a, b]$ gibi bir **aralığın bölüntüsü** (partition of an interval), şu koşulu sağlayan noktalardan oluşan sonlu bir $P = \{x_0, x_1, \dots, x_n\}$ kümesidir:
 $$ a = x_0 < x_1 < x_2 < \dots < x_n = b . $$
 $k = 1, \dots, n$ için $[x_{k-1}, x_k]$ aralıkları $P$'nin parçalarıdır ve $\Delta x_k = x_k - x_{k-1}$, $k$-inci parçanın genişliğidir.
+:::
+
+::: lean def:ri-partition
 :::
 
 Genişlikler pozitiftir ve toplamları aralığın uzunluğuna eşittir: toplam teleskopik olduğu için $\Delta x_1 + \dots + \Delta x_n = b - a$ olur. Parçalar $[a, b]$ aralığını örter ve birbirine komşu iki parça tek bir uç noktayı paylaşır.
@@ -25,9 +28,15 @@ $f$ fonksiyonunun $P$ bölüntüsü için **alt toplam**ı (lower sum) şudur:
 $$ L(f, P) = \sum_{k=1}^{n} m_k \, \Delta x_k . $$
 :::
 
+::: lean def:lower-sum
+:::
+
 ::: definition def:upper-sum (Üst toplam)
 $f$ fonksiyonunun $P$ bölüntüsü için **üst toplam**ı (upper sum) şudur:
 $$ U(f, P) = \sum_{k=1}^{n} M_k \, \Delta x_k . $$
+:::
+
+::: lean def:upper-sum
 :::
 
 Pozitif bir fonksiyon için $m_k \Delta x_k$, $k$-inci parça üzerinde grafiğin altında kalan bir dikdörtgenin alanıdır. $M_k \Delta x_k$ ise parça üzerindeki bölgeyi içine alan bir dikdörtgenin alanıdır. @fig:ri-lower-upper-sums, bir bölüntü için iki basamaklı şekli de gösteriyor.
@@ -52,6 +61,9 @@ Demek ki sınırlı bir fonksiyonun alt toplamları ve üst toplamları, bütün
 
 ::: definition def:refinement (İnceltme)
 $[a, b]$ aralığının bir $P'$ bölüntüsü, $P \subseteq P'$ olduğunda $P$ bölüntüsünün **inceltme**sidir (refinement): $P$'nin her noktası $P'$'nin de bir noktasıdır. Herhangi iki $P$ ve $Q$ bölüntüsü için $P \cup Q$ birleşimi ikisinin de bir inceltmesidir. Ona ortak inceltme deriz.
+:::
+
+::: lean def:refinement
 :::
 
 ::: lemma lem:ri-refinement (İnceltme toplamları birbirine yaklaştırır)
@@ -86,6 +98,9 @@ $$ L(f, P) \le U(f, Q) . $$
 ::: proof
 $R = P \cup Q$ ortak inceltme olsun. Önce $P$ ve $R$ için, sonra $Q$ ve $R$ için @lem:ri-refinement uygulanırsa şu elde edilir:
 $$ L(f, P) \le L(f, R) \le U(f, R) \le U(f, Q) . $$
+:::
+
+::: lean lem:ri-lower-upper
 :::
 
 Bu lemma tanımlardan açıkça görünmez. Pozitif bir fonksiyon için şunu söyler: iki basamaklı şekil $[a, b]$ aralığının birbirinden bağımsız kesimlerinden gelse bile, her iç basamaklı şeklin alanı her dış basamaklı şeklin alanından küçüktür. İspat, ikisinden de daha ince olan üçüncü bir basamaklı şekil üzerinden gider.

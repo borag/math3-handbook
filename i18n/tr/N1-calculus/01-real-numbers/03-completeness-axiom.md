@@ -1,7 +1,7 @@
 ---
 title: Tamlık aksiyomu
 source: content/N1-calculus/01-real-numbers/03-completeness-axiom.md
-source_hash: "32599ef6"
+source_hash: "58bcf1fc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,14 +16,23 @@ F1, Bölüm 6, herhangi bir sıralı kümede üst sınırları ve en küçük ü
 $A$, bir $F$ sıralı cisminin bir alt kümesi olsun. Her $a \in A$ için $a \le b$ ise $b$ sayısı $A$'nın bir üst sınırıdır. Her $a \in A$ için $a \ge b$ ise $b$ sayısı $A$'nın bir alt sınırıdır. $A$ kümesinin bir üst sınırı varsa $A$ **üstten sınırlı**dır (bounded above); bir alt sınırı varsa **alttan sınırlı**dır (bounded below); ikisi de varsa $A$ bir **sınırlı küme**dir (bounded set).
 :::
 
+::: lean def:reals-bounded
+:::
+
 ::: definition def:reals-supremum (Supremum)
 $A$, bir sıralı cismin alt kümesi olsun. $s$ sayısı $A$'nın bir üst sınırıysa ve $A$'nın her $b$ üst sınırı için $s \le b$ ise $s$ sayısına $A$'nın **supremum**u denir. Bunu $s = \sup A$ diye yazarız.
+:::
+
+::: lean def:reals-supremum
 :::
 
 Demek ki supremum, en küçük üst sınırdır. Bir kümenin en fazla bir supremumu vardır: $s$ ve $s'$ ikisi de supremum ise $s'$ bir üst sınır olduğu için $s \le s'$ olur, aynı nedenle $s' \le s$ olur, dolayısıyla $s = s'$ bulunur. Supremum $A$ içinde yer alırsa, $A$'nın en büyük elemanıdır, yani onun maksimumu $\max A$ olur.
 
 ::: definition def:reals-infimum (Infimum)
 $t$ sayısı $A$'nın bir alt sınırıysa ve $A$'nın her $b$ alt sınırı için $t \ge b$ ise $t$ sayısına $A$'nın **infimum**u denir. Bunu $t = \inf A$ diye yazarız. $\inf A$, $A$ içinde yer alırsa $A$'nın minimumu $\min A$ olur.
+:::
+
+::: lean def:reals-infimum
 :::
 
 ::: example ex:reals-sup-examples (Supremumlar ve infimumlar)
@@ -54,6 +63,9 @@ Bir $F$ sıralı cisminin üstten sınırlı ve boş olmayan her alt kümesinin 
 $\mathbb{R}$ ile gösterilen **gerçek sayı** (real number) sistemi bir tam ve sıralı cisimdir. Elemanları gerçek sayılardır.
 :::
 
+::: lean def:reals-real-numbers
+:::
+
 Bu tanım, bu bölümde ispatlamadığımız iki olgu ister: bir tam ve sıralı cisim vardır ve herhangi iki tam ve sıralı cisim, elemanlarının yeniden adlandırılması farkıyla aynıdır. @sec:constructions-of-r bir tanesini $\mathbb{Q}$'dan kurar ve ikinci olguyu @prop:reals-unique-field olarak ifade eder. Bundan sonra $\mathbb{R}$ hakkında kullandığımız tek şey A1'den O4'e kadar olan aksiyomlar ve tamlıktır. Bu ciltteki gerçek sayılara dair her olgu, bunlardan çıkan bir teoremdir.
 
 Tamlık üst sınırlar için ifade edilmiştir ama alt sınırları bedavaya verir. Doğruyu 0 etrafında ters çevirin.
@@ -64,6 +76,9 @@ $\mathbb{R}$'nin alttan sınırlı ve boş olmayan her $A$ alt kümesinin bir in
 
 ::: proof
 @prop:reals-order-rules içindeki madde 2 gereğince, ancak ve ancak $-b$ sayısı $-A$'nın bir üst sınırı ise $b$ sayısı $A$'nın bir alt sınırıdır. Bu yüzden $-A$ boş değildir ve üstten sınırlıdır, dolayısıyla bir $s$ supremumu vardır. O zaman $-s$, $A$'nın bir alt sınırıdır. $b$, $A$'nın herhangi bir alt sınırı ise $-b$, $-A$'nın bir üst sınırıdır, bu yüzden $s \le -b$ olur ve $-s \ge b$ bulunur. Böylece $-s$ en büyük alt sınırdır.
+:::
+
+::: lean prop:reals-inf-exists
 :::
 
 ## Supremuma yakın
@@ -78,6 +93,9 @@ $A$, $\mathbb{R}$'nin boş olmayan bir alt kümesi olsun ve $s$, $A$'nın bir ü
 $s = \sup A$ ve $\varepsilon > 0$ olsun. $s - \varepsilon$ sayısı $s$'den küçüktür, bu yüzden $A$'nın bir üst sınırı değildir. Dolayısıyla bir $a \in A$ için $a > s - \varepsilon$ olur.
 
 Tersine, koşul sağlansın ve $b$, $A$'nın bir üst sınırı olsun. $b < s$ ise $\varepsilon = s - b$ alın. Bir $a \in A$ için $a > s - \varepsilon = b$ olur ve bu, $b$'nin seçimiyle çelişir. Demek ki $b \ge s$ olur ve $s$ en küçük üst sınırdır.
+:::
+
+::: lean prop:reals-sup-approx
 :::
 
 ::: figure fig:reals-sup-approx {fig=n1-sup-approx width=1}

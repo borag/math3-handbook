@@ -1,14 +1,14 @@
 ---
 title: İzodiyametrik eşitsizlik
 source: content/N20-geometric-measure-theory/01-hausdorff-coverings/03-hcov-isodiametric.md
-source_hash: "2f1070ba"
+source_hash: "c067d756"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 N6, Hausdorff ölçüsü ile hacim arasındaki kesin sabiti ispatsız olarak ifade etti. Eksik olan adım, tek bir küme hakkında bir teoremdir. İspat, kümeyi adım adım daha yuvarlak hâle getirir.
 
-## Çapı d olan bir küme, çapı d olan bir yuvarın içinde değildir
+## Çapı d olan bir küme, çapı d olan bir yuvarın içinde olmayabilir
 
 ::: pitfall pit:hcov-ball (Yanlış ispat)
 “Çapı $d$ olan bir küme, çapı $d$ olan bir yuvarın içindedir, bu yüzden hacmi en çok bu yuvarın hacmi kadardır.” İlk yarı yanlıştır. Kenarı $1$ olan bir eşkenar üçgenin çapı $1$'dir. Onu içeren en küçük diskin yarıçapı $\frac{1}{\sqrt3} = 0.577$'dir, $\frac12$ değildir.

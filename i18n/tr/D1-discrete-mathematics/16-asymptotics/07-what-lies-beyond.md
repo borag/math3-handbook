@@ -1,7 +1,7 @@
 ---
 title: Ötesinde ne var
 source: content/D1-discrete-mathematics/16-asymptotics/07-what-lies-beyond.md
-source_hash: "a484c8a1"
+source_hash: "95153125"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Karmaşıklık teorisi bu farkı kesinleştirir. Bir karar problemi, büyüklü�
 
 1971'de S. Cook, NP içindeki bazı problemlerin en zor problemler olduğunu ispatladı [@cook1971]: bunlardan biri P içindeyse NP içindeki her problem P içindedir. Böyle problemlere [NP-tam]{.idx} denir. Bir yıl sonra R. Karp, tanınmış 21 problemin NP-tam olduğunu gösterdi [@karp1972]; bunların arasında çizgelerin 3 renkle boyanması ve Hamilton döngüsü de vardır.
 
-P'nin NP'ye eşit olup olmadığı açıktır. Çoğu araştırmacı P'nin NP'ye eşit olmadığına, yani hiçbir NP-tam problemin polinom zamanda çalışan bir algoritması olmadığına inanır. C2 Algoritmalar bu sınıfları kesin hesaplama modelleriyle ele alır ve problemlerin NP-tam olduğunu ispatlar.
+P'nin NP'ye eşit olup olmadığı açıktır. Çoğu araştırmacı P'nin NP'ye eşit olmadığına, yani hiçbir NP-tam problemin polinom zamanda çalışan bir algoritması olmadığına inanır. D12 Algoritmalar bu sınıfları kesin hesaplama modelleriyle ele alır. Bölüm 12'si Cook teoremini ispatlar ve 3 renkle boyamanın ve başka problemlerin NP-tam olduğunu ispatlar.
 
 ::: check chk:asy-beyond
 1. $n = 6$ için $\lceil \log_2 n! \rceil$ kaçtır? Birleştirmeli sıralama buna ulaşır mı?

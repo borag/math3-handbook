@@ -1,7 +1,7 @@
 ---
 title: Seyrek kümeler
 source: content/D14-computational-complexity/02-np-revisited/06-npcr-sparse.md
-source_hash: "8396f3e3"
+source_hash: "f7434612"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,14 +12,14 @@ Seyrek bir $S$ kümesi için $\mathrm{SAT} \le_p S$ olduğunu varsayalım (@def:
 $\mathrm{P} \neq \mathrm{NP}$ ise hiçbir seyrek küme NP-zor değildir. Yani seyrek bir $S$ kümesi için $\mathrm{SAT} \le_p S$ ise $\mathrm{P} = \mathrm{NP}$ olur.
 :::
 
-Bu teoreme [[mahaney-theorem|**Mahaney teoremi**]] (Mahaney's theorem) denir [@mahaney1982]. M. Ogiwara ile O. Watanabe'nin daha kısa ispatını izliyoruz [@ogiwarawatanabe1991]. $S$ kümesinin $\mathrm{NP}$ içinde olması gerekmez. Polinomunun var olması yeterlidir.
+Bu teoreme **Mahaney teoremi** (Mahaney's theorem) denir [@mahaney1982]. M. Ogiwara ile O. Watanabe'nin daha kısa ispatını izliyoruz [@ogiwarawatanabe1991]. $S$ kümesinin $\mathrm{NP}$ içinde olması gerekmez. Polinomunun var olması yeterlidir.
 
 ## Sol taraf hakkında sorular
 
 $m$ değişkenli bir $\varphi$ formülü için atamalar $\{0, 1\}^m$ içindeki kelimelerdir ve onları sayılar olarak soldan sağa sıralarız. $\varphi$ için bir soru, $S$ içinde ya da $S$ dışında yalnızca bir kelime verir ve karşılaştıracak bir şeyimiz olmaz. Bu yüzden her atama için bir soru sorarız.
 
 ::: definition def:npcr-left-set (Sol küme) {lean="none: not in Mathlib"}
-$\mathrm{SAT}$ kümesinin $\mathrm{Left}$ ile gösterilen [[left-set|**sol küme**]]si (left set), $\varphi$'nin $b \leq a$ olan bir sağlayan ataması bulunan $\langle \varphi, a \rangle$ ikililerinden oluşur. Burada $\varphi$, $m$ değişkenli bir formüldür ve $a, b \in \{0, 1\}^m$ ikili sayı yazımları olarak karşılaştırılır.
+$\mathrm{SAT}$ kümesinin $\mathrm{Left}$ ile gösterilen **sol küme**si (left set), $\varphi$'nin $b \leq a$ olan bir sağlayan ataması bulunan $\langle \varphi, a \rangle$ ikililerinden oluşur. Burada $\varphi$, $m$ değişkenli bir formüldür ve $a, b \in \{0, 1\}^m$ ikili sayı yazımları olarak karşılaştırılır.
 :::
 
 $\mathrm{Left}$ kümesi $\mathrm{NP}$ içindedir, çünkü $b$ bir sertifikadır. $\varphi$ sağlanabilir olsun ve $a^*$ onun en soldaki sağlayan ataması olsun. O zaman $\langle \varphi, a \rangle \in \mathrm{Left}$ ancak ve ancak $a \geq a^*$ ise doğrudur. Böylece @fig:npcr-left-set içindeki gibi, $a^*$'ın solunda bütün cevaplar hayır, $a^*$'dan itibaren bütün cevaplar evettir. Bu sınırı bulmak istiyoruz.

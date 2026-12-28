@@ -1,7 +1,7 @@
 ---
 title: Ters türevler ve ikinci biçim
 source: content/N1-calculus/11-fundamental-theorem-calculus/03-ftc-second.md
-source_hash: "d2efe4e4"
+source_hash: "7e48adff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Birinci biçim, türevi verilmiş olan bir fonksiyon üretir. Bu tür fonksiyonl
 
 ::: definition def:antiderivative (Ters türev)
 $f$, bir $I$ aralığında tanımlı bir fonksiyon olsun. $I$ üzerindeki bir $G$ fonksiyonu $I$ üzerinde türevlenebilirse ve her $x \in I$ için $G'(x) = f(x)$ ise, $G$'ye $f$'nin $I$ üzerinde bir **ters türev**i (antiderivative) denir. $I$ bir uç nokta içeriyorsa, oradaki türev, @def:differentiable-on içindeki gibi tek yönlüdür.
+:::
+
+::: lean def:antiderivative
 :::
 
 Örneğin $x^3/3$ ve $x^3/3 + 7$, kuvvet kuralına (@prop:power-rule) göre $x^2$ fonksiyonunun $\mathbb{R}$ üzerinde ters türevleridir. Birinci biçim, her sürekli fonksiyonun ters türevlerini verir.
@@ -43,6 +46,9 @@ $$ D(y) - D(x) = D'(c) (y - x) = 0 . $$
 Demek ki $D$, $I$ içindeki bütün noktalarda aynı $C$ değerini alır. Bu, $D$ fonksiyonu için @prop:zero-derivative-constant önermesidir.
 :::
 
+::: lean prop:antiderivatives-differ-by-constant
+:::
+
 ::: pitfall pit:ftc-not-an-interval
 Önerme bir aralık ister. $x < 0$ için $D(x) = 0$ ve $x > 0$ için $D(x) = 1$ olan fonksiyonun, tanım kümesi $\mathbb{R} \setminus \{0\}$ içindeki her noktada türevi 0'dır ama fonksiyon sabit değildir. Yani tanım kümesinde bir boşluk varsa iki ters türev, boşluğun bir yanında bir sabit kadar, öbür yanında başka bir sabit kadar farklı olabilir. $\mathbb{R} \setminus \{0\}$ üzerinde $1/x^2$ için, $x < 0$ iken $-1/x + C_1$, $x > 0$ iken $-1/x + C_2$ olan her fonksiyon bir ters türevdir.
 :::
@@ -62,6 +68,9 @@ $$ G(x_k) - G(x_{k-1}) = G'(c_k) \, \Delta x_k . $$
 $G'(c_k)$ değeri, $G'$ fonksiyonunun o parçadaki infimumu $m_k$ ile supremumu $M_k$ arasındadır. $\Delta x_k > 0$ ile çarpar ve $k$ üzerinden toplarız. Ortadaki toplam teleskopiktir:
 $$ L(G', P) \le \sum_{k=1}^{n} \big( G(x_k) - G(x_{k-1}) \big) = G(b) - G(a) \le U(G', P) . $$
 Demek ki $G(b) - G(a)$ sayısı, her $P$ bölüntüsü için $G'$ fonksiyonunun alt toplamı ile üst toplamı arasındadır. $G'$ integrallenebilir olduğundan, bu özelliğe sahip tek sayı onun integralidir (@def:riemann-integral). Böylece $\int_a^b G' = G(b) - G(a)$ olur.
+:::
+
+::: lean thm:ftc-second
 :::
 
 İspat, toplamların limitini kullanmaz. Her bölüntü için ortalama değer teoremi her parçada bir etiket seçer, öyle ki Riemann toplamı (@def:riemann-sum) tam olarak $G(b) - G(a)$ olur. $G(b) - G(a)$ farkı küçük değişimlerin toplamıdır ve her küçük değişim bir eğim çarpı bir genişliktir.

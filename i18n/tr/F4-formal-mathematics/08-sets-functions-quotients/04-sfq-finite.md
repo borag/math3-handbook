@@ -1,7 +1,7 @@
 ---
 title: Sonlu kümeler
 source: content/F4-formal-mathematics/08-sets-functions-quotients/04-sfq-finite.md
-source_hash: "24379827"
+source_hash: "9f85b71d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -111,7 +111,10 @@ Böylece Mathlib'de F1'in sonlu küme dediği üç kavram vardır: veri olan bir
 :::
 
 ::: proof
-`f`, `s` üzerinde birebir olsaydı `s`'nin görüntüsünün `s.card` tane elemanı olurdu ve hepsi `t` içinde olurdu, yani `s.card ≤ t.card` olurdu. Bu, F1'deki @cor:card-pigeonhole sonucudur. Mathlib'de bu önerme `Finset.exists_ne_map_eq_of_card_lt_of_maps_to` olarak geçer. ∎
+`f`, `s` üzerinde birebir olsaydı `s`'nin görüntüsünün `s.card` tane elemanı olurdu ve hepsi `t` içinde olurdu, yani `s.card ≤ t.card` olurdu. Bu, F1'deki @cor:card-pigeonhole sonucudur. Mathlib'de bu önerme `Finset.exists_ne_map_eq_of_card_lt_of_maps_to` olarak geçer.
+:::
+
+::: lean prop:sfq-pigeonhole
 :::
 
 İşte kalanlar için kullanımı. Beş doğal sayıdan en az ikisinin 4 modülündeki kalanı aynıdır, çünkü dört kalan vardır:

@@ -1,23 +1,20 @@
 ---
 title: Özdeğerler
 source: content/D3-graph-theory/11-strongly-regular/02-srg-eigenvalues.md
-source_hash: "e2c433c8"
+source_hash: "e9dcdbe5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Tanım, uzunluğu 2 olan yürüyüşleri sayar. Komşuluk matrisi de bunları sayar (@thm:walks), bu yüzden tanım tek bir matris denklemine dönüşür.
 
-::: theorem thm:srg-matrix-equation (Matris denklemi)
+::: theorem thm:srg-matrix-equation (Matris denklemi) {lean="none: this library has only the equation for a strongly regular graph, not the converse"}
 Ne tam ne de ayrıtsız olan bir $G$ çizgesi, ancak ve ancak komşuluk matrisi $A$ aşağıdaki eşitliği sağlıyorsa $(n, k, a, c)$ parametreli güçlü düzenli bir çizgedir:
 $$ A^2 = kI + aA + c(J - I - A) . $$ {#eq:srg-matrix}
 :::
 
 ::: proof
 $A^2$ matrisinin $(u, v)$ konumundaki elemanı, $u$ köşesinden $v$ köşesine uzunluğu 2 olan yürüyüşlerin sayısıdır. $u = v$ için bu sayı $u$ köşesinin derecesidir. $u \ne v$ için bu sayı, $u$ ve $v$ köşelerinin ortak komşularının sayısıdır. $J - I - A$ matrisi, çizgenin tümleyeninin komşuluk matrisidir. Bu yüzden sağ tarafta $(u, u)$ konumundaki eleman $k$, komşu bir çiftin konumundaki eleman $a$, komşu olmayan bir çiftin konumundaki eleman $c$'dir. Dolayısıyla iki taraf ancak ve ancak @def:srg-strongly-regular içindeki üç koşul sağlanıyorsa eşittir.
-:::
-
-::: lean thm:srg-matrix-equation
 :::
 
 $G$ çizgesi $k$-düzenli olduğundan $A\mathbf 1 = k\mathbf 1$ olur ve $k$ bir özdeğerdir. Öbür özdeğerleri denklem belirler.

@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F7-type-theory/03-curry-howard/solutions.md
-source_hash: "4357b9e7"
+source_hash: "9efaf044"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -129,6 +129,7 @@ $$ \lambda d{:}\neg p \vee \neg q.\lambda c{:}p \wedge q.\operatorname{case} d \
 ```
 
 İlk adım, fonksiyonun türetimini, yani alttaki ${\to}\mathrm{I}^{3}$ kuralını $[1]$ varsayımının yerine koyar. İkinci adım, $(p \to p) \vee q$ için ${\vee}\mathrm{I1}$ türetimini $[3]$ varsayımının yerine koyar ve ${\vee}\mathrm{E}$ kuralının ana öncülü artık bir giriş kuralı olur. Üçüncü adım sol dalı alır; $p \to p$ türetimi $[4]$'ün yerine geçer. Normal türetim şudur: $[2]$ varsayımı $p$, altında sonucu $p \to p$ olan ${\to}\mathrm{I}^{2}$, onun altında da sonucu $q \vee (p \to p)$ olan ${\vee}\mathrm{I2}$.
+
 3. $\operatorname{inr}_q(\lambda y{:}p.y)$ normal biçimi sağ tarafı, yani $p \to p$'yi ispatlar.
 :::
 

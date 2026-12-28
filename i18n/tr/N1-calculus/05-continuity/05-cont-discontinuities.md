@@ -1,7 +1,7 @@
 ---
 title: Süreksizlik türleri
 source: content/N1-calculus/05-continuity/05-cont-discontinuities.md
-source_hash: "7a9eb159"
+source_hash: "a46a7720"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Bir otopark, başlanan her saat için 2 avro alıyor. $t > 0$ için $t$ saat par
 $f$, $a$ çevresindeki bir aralıkta tanımlı olsun. $f(a^-) = \lim_{x \to a^-} f(x)$ ve $f(a^+) = \lim_{x \to a^+} f(x)$ tek yönlü limitlerinin ikisi de varsa ve farklıysa, $f$ fonksiyonunun $a$ noktasında bir **sıçrama süreksizliği** (jump discontinuity) vardır. $f(a^+) - f(a^-)$ sayısı da $f$ fonksiyonunun $a$ noktasındaki sıçramasıdır.
 :::
 
+::: lean def:jump-discontinuity
+:::
+
 ::: definition def:cont-removable (Kaldırılabilir süreksizlik)
 $\lim_{x \to a} f(x) = L$ varsa ama $f(a) \ne L$ ise, $f$ fonksiyonunun $a$ noktasında bir **kaldırılabilir süreksizlik** (removable discontinuity) vardır.
+:::
+
+::: lean def:cont-removable
 :::
 
 Adı, ne yapabileceğimizi söyler: yalnızca $f(a)$ değerini $L$ ile değiştirin; yeni fonksiyon $a$ noktasında süreklidir. Aynı biçimde, $a$ noktasında tanımlı olmayan ama orada limiti olan bir fonksiyon, $a$ noktasında sürekli olan bir fonksiyona genişletilebilir. $(x^2 - 1)/(x - 1)$ fonksiyonu, 1 noktasında 2 değerini alan $x + 1$ fonksiyonuna dönüşür. Bir sıçrama bu yolla kaldırılamaz: $a$ noktasında hem $f(a^-)$ değerine hem de $f(a^+)$ değerine yakın olan bir değer yoktur.
@@ -52,6 +58,9 @@ Açık bir $I$ aralığında monoton bir fonksiyonun en fazla sayılabilir çokl
 $f$ artan olsun; azalan bir $f$ için $-f$ kullanın. @prop:cont-monotone-one-sided gereğince her $a$ süreksizliği bir sıçramadır, bu yüzden $J_a = (f(a^-), f(a^+))$ açık aralığı boş değildir. @thm:reals-rationals-dense ile $J_a$ içinde bir $r(a)$ rasyonel sayısı seçebiliriz. $a < b$ olan iki süreksizlik için $a < c < b$ olan bir $c$ noktası alın; o zaman
 $$ f(a^+) \le f(c) \le f(b^-) , $$
 yani $J_a$ içindeki her nokta $J_b$ içindeki her noktadan küçüktür. Aralıklar ayrıktır ve bu yüzden $r(a) \ne r(b)$ olur. $a \mapsto r(a)$ fonksiyonu, süreksizlikler kümesinden $\mathbb{Q}$'ya birebirdir. Rasyonel sayılar sayılabilirdir (F1, Bölüm 10) ve bu yüzden süreksizlikler kümesi sayılabilirdir.
+:::
+
+::: lean prop:monotone-discontinuities-countable
 :::
 
 İspat süreksizliklerin bir listesini vermez, yalnızca $\mathbb{Q}$ kümesine birebir bir fonksiyon verir. @exr:cont-monotone-jumps, büyük sıçramaları sayan ikinci bir ispat verir.

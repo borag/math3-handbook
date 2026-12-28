@@ -1,7 +1,7 @@
 ---
 title: Nondeterministik zaman
 source: content/D14-computational-complexity/01-time-hierarchy/06-tihi-ntime.md
-source_hash: "d4a1feb4"
+source_hash: "18c6d395"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ D12, $\mathrm{NP}$'yi sertifikalarla tanımladı. Aynı sınıf, tahmin eden mak
 ::: definition def:tihi-ntime (Nondeterministik zaman) {lean="none: Mathlib has no nondeterministic time"}
 Bir *nondeterministik makine* $N$, @def:tihi-machine içindeki gibi, ama $\delta_0$ ve $\delta_1$ olmak üzere iki geçiş fonksiyonu olan bir makinedir. Her adımda bunlardan herhangi birini kullanabilir. $\{0, 1\}$ üzerinde bir $b_1 b_2 \dots b_t$ kelimesi ilk $t$ adımın seçimlerini belirler. Her seçim dizisi, $N$'nin $x$ üzerinde bir *yol*unu verir ve bu yol $N$ durduğunda biter. $\delta_0$ ile $\delta_1$'in aynı olduğu bir adımda iki seçim de aynı yolu verir. En az bir yol $q_{\mathrm{acc}}$ durumunda durursa $N$, $x$'i *kabul eder*.
 
-Uzunluğu $n$ olan her girdi üzerindeki her yol en çok $T(n)$ adımdan sonra duruyorsa ve $N$'nin kabul ettiği girdiler $x \in A$ olanlar ve yalnız onlarsa, $N$, $A$'ya $T$ *zamanında* karar verir. Bir nondeterministik makinenin, bir $c$ sabiti için $c \, T$ zamanında karar verdiği bütün kümelerin sınıfı [[ntime-class|**NTIME sınıfı**]]$(T)$'dir (class NTIME). Ayrıca $\mathrm{NE} = \bigcup_{c \geq 1} \mathrm{NTIME}(2^{cn})$ ve $\mathrm{NEXP} = \bigcup_{k \geq 1} \mathrm{NTIME}(2^{n^k})$ olur.
+Uzunluğu $n$ olan her girdi üzerindeki her yol en çok $T(n)$ adımdan sonra duruyorsa ve $N$'nin kabul ettiği girdiler $x \in A$ olanlar ve yalnız onlarsa, $N$, $A$'ya $T$ *zamanında* karar verir. Bir nondeterministik makinenin, bir $c$ sabiti için $c \, T$ zamanında karar verdiği bütün kümelerin sınıfı **NTIME sınıfı**$(T)$'dir (class NTIME). Ayrıca $\mathrm{NE} = \bigcup_{c \geq 1} \mathrm{NTIME}(2^{cn})$ ve $\mathrm{NEXP} = \bigcup_{k \geq 1} \mathrm{NTIME}(2^{n^k})$ olur.
 :::
 
 Bir nondeterministik makinenin betimlemesi iki tabloyu da listeler. Kodlar ve numaralar @sec:tihi-machines kısmındaki gibidir; $N_\alpha$ ve $N_i$, kodu $\alpha$ olan ve numarası $i$ olan nondeterministik makinelerdir.

@@ -1,7 +1,7 @@
 ---
 title: Diziler ve aileler
 source: content/F1-proofs/05-functions/06-sequences-families.md
-source_hash: "9e2181db"
+source_hash: "b99d5bd4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $1, \tfrac12, \tfrac13, \tfrac14, \dots$ listesi sonsuza kadar sürer. Bir birin
 
 ::: definition def:sequence (Dizi)
 Bir $a \colon \mathbb{N} \to A$ fonksiyonuna $A$ kümesinde bir **dizi** (sequence) denir. $a(n)$ değerini, yani $n$ indisli terimi, $a_n$ ile yazarız ve diziyi $(a_n)$ ya da $(a_n)_{n \in \mathbb{N}}$ biçiminde yazarız.
+:::
+
+::: lean def:sequence
 :::
 
 Bu kitapta $\mathbb{N} = \{0, 1, 2, \dots\}$ kümesi 0'dan başlar. Bazı diziler, $(\tfrac1n)_{n \geq 1}$ gibi, 1 indisinden başlar. Böyle bir dizi $\{1, 2, 3, \dots\}$ kümesi üzerinde bir fonksiyondur ve başka hiçbir şey değişmez.

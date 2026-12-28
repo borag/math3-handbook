@@ -1,7 +1,7 @@
 ---
 title: 25 ayrıta yakın
 source: content/D7-extremal-combinatorics/01-turan-stability/01-tstb-opening.md
-source_hash: "d9ba1e86"
+source_hash: "e6c1e66c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $a = 2$ olsun; o hâlde $G$'nin 10 köşesi ve 20 ayrıtı vardır. Ardışık i
 
 Kümeler $V_1, \dots, V_5$ olsun ve $V_i$'nin köşelerini $(i, 0)$ ve $(i, 1)$ diye yazalım. $x, y \in \{0, 1\}$ için $C_{x,y}$, şu köşelerden geçen 5-döngü olsun:
 $$ (1, x), \quad (2, y), \quad (3, x), \quad (4, y), \quad (5, x + y) , $$
-burada $x + y$, 2 modülüne göre alınır. Ardışık iki küme arasındaki bir ayrıt, iki ucunun ikinci koordinatlarını belirler. Böyle her koordinat ikilisi, $(x, y)$ ya da $(y, x + y)$ ya da $(x + y, x)$ olarak, $x$ ile $y$'yi belirler. Dolayısıyla dört $C_{x,y}$ döngüsünün ortak ayrıtı yoktur ve $4 \cdot 5 = 20$ eşitliği, bunların $G$'nin her ayrıtını kullandığını gösterir. İki parçalı bir çizgede 5-döngü yoktur, bu yüzden her $C_{x,y}$ döngüsünün en az bir ayrıtını silmemiz gerekir. En az 4 silme gereklidir.
+burada $x + y$, 2 modülüne göre alınır. Ardışık iki küme arasındaki bir ayrıt, iki ucunun ikinci koordinatlarını belirler. Böyle her koordinat ikilisi, $(x, y)$ ya da $(y, x)$ ya da $(y, x + y)$ ya da $(x + y, x)$ olarak, $x$ ile $y$'yi belirler. Dolayısıyla dört $C_{x,y}$ döngüsünün ortak ayrıtı yoktur ve $4 \cdot 5 = 20$ eşitliği, bunların $G$'nin her ayrıtını kullandığını gösterir. İki parçalı bir çizgede 5-döngü yoktur, bu yüzden her $C_{x,y}$ döngüsünün en az bir ayrıtını silmemiz gerekir. En az 4 silme gereklidir.
 :::
 
 Aynı argüman, $x, y$ değerleri $a$ modülüne göre alındığında, $a$ büyüklüğünde parçalarla yapılan şişirmenin tam $a^2 = n^2/25$ silme gerektirdiğini gösterir.

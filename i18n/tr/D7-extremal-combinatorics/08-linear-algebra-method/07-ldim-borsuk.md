@@ -1,7 +1,7 @@
 ---
 title: Uzay üzerine iki teorem
 source: content/D7-extremal-combinatorics/08-linear-algebra-method/07-ldim-borsuk.md
-source_hash: "035b0011"
+source_hash: "b2b34fb4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -138,7 +138,7 @@ $\alpha$'nın denklemi bir hile değildir. $h(2x) - h(x)$ fonksiyonunun türevin
 Büyüme üsteldir ve üstelden daha hızlı olamaz: $n \to \infty$ iken $\chi(\mathbb{R}^n) \le (3 + o(1))^n$ olur [@larmanrogers1972]. 1.2071 tabanı iyileştirilebilir. Raigorodskii, elemanları $-1, 0, 1$ olan vektörlerle 1.239 tabanına ulaştı [@raigorodskii2000], bkz. @exr:ldim-raigorodskii.
 
 ::: pitfall pit:ldim-large (Büyük $n$ için bir önerme)
-Teorem, $\chi(\mathbb{R}^n) \ge 1.2^n$ eşitsizliğinin her $n$ için geçerli olduğunu söylemez. $\frac{1}{n+1}$ çarpanı ve $\alpha n$ ile bir sonraki asal arasındaki boşluk $o(1)$ içinde kaybolur. Verilen bir $n$ için @eq:ldim-chi-prime sınırını kullanın. $n = 10$ için $p = 2$ asalı $\binom{10}{3} / \binom{10}{1} = 12$ renk verir ve bu $1.2071^{10} \approx 6.6$'dan fazladır, ama küçük boyutlarda başka yöntemler daha iyi sonuç verir.
+Teorem, $\chi(\mathbb{R}^n) \ge 1.2^n$ eşitsizliğinin her $n$ için geçerli olduğunu söylemez. $\frac{1}{n+1}$ çarpanı ve $\alpha n$ ile $p \le \alpha n$ olan en büyük asal arasındaki boşluk $o(1)$ içinde kaybolur. Verilen bir $n$ için @eq:ldim-chi-prime sınırını kullanın. $n = 10$ için $p = 2$ asalı $\binom{10}{3} / \binom{10}{1} = 12$ renk verir ve bu $1.2071^{10} \approx 6.6$'dan fazladır, ama küçük boyutlarda başka yöntemler daha iyi sonuç verir.
 :::
 
 ::: check chk:ldim-borsuk

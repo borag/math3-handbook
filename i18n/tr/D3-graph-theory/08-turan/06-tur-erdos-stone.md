@@ -1,7 +1,7 @@
 ---
 title: Erdős-Stone teoremi
 source: content/D3-graph-theory/08-turan/06-tur-erdos-stone.md
-source_hash: "74b3b443"
+source_hash: "fc74d047"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,11 +12,8 @@ $H = K_{r+1}$ için ekstremal sayı yaklaşık $(1 - \frac{1}{r}) \frac{n^2}{2}$
 
 Bütün parçaları $t$ büyüklüğünde olan tam $(r+1)$-parçalı çizgeyi $K_{r+1}(t)$ ile gösterin. Bu çizge $T_{r+1}((r+1)t)$'dir. $\chi = r + 1$ olan büyük bir çizgedir.
 
-::: theorem thm:tur-erdos-stone (Erdős-Stone teoremi)
+::: theorem thm:tur-erdos-stone (Erdős-Stone teoremi) {lean="none: this library has only the form with a minimum degree, not the form with a number of edges"}
 $r \ge 1$, $t \ge 1$ ve $\varepsilon > 0$ olsun. Öyle bir $n_0$ vardır ki, $n \ge n_0$ köşeli ve en az $\left(1 - \frac{1}{r} + \varepsilon\right) \frac{n^2}{2}$ ayrıtlı her çizge $K_{r+1}(t)$ içerir.
-:::
-
-::: lean thm:tur-erdos-stone
 :::
 
 Turán teoremi, bir $K_{r+1}$ için $(1 - \frac{1}{r}) \frac{n^2}{2}$ ayrıtın yaklaşık yeterli olduğunu söyler. Erdős-Stone teoremi ise $\varepsilon n^2$ ayrıt daha olunca, parçaları istediğimiz kadar büyük olan şişirilmiş bir $K_{r+1}$ elde edildiğini söyler. Teoremi burada ispatlamıyoruz. D7 Ekstremal Kombinatorik, Bölüm 2'deki ispat @thm:tur-kst anlayışıyla tam alt çizgeleri sayar. O cildin Bölüm 5'i, düzenlilik lemmasıyla ikinci bir ispat verir.

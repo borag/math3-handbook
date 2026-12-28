@@ -1,7 +1,7 @@
 ---
 title: Korunumlu alanlar
 source: content/N2-multivariable-calculus/12-line-integrals/05-li-conservative.md
-source_hash: "eed569bb"
+source_hash: "c9fc3e1f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $s^* < 1$ olsaydı, bu $S$'de $s^*$'dan büyük noktalar verirdi, ki bu mümkün
 
 $U$ üzerinde bir $\mathbf{F}$ alanının eğrisel integralleri, başlangıcı ve bitişi aynı olan $U$ içindeki herhangi iki parçalı pürüzsüz $\boldsymbol{\gamma}_1$ ve $\boldsymbol{\gamma}_2$ eğrisi için $\int_{\boldsymbol{\gamma}_1} \mathbf{F} \cdot d\mathbf{r} = \int_{\boldsymbol{\gamma}_2} \mathbf{F} \cdot d\mathbf{r}$ ise yoldan bağımsızdır.
 
-::: theorem thm:conservative-iff-path-independent (Korunumlu alanlar ve yoldan bağımsızlık)
+::: theorem thm:conservative-iff-path-independent (Korunumlu alanlar ve yoldan bağımsızlık) {lean="none: this library has only that statement 1 gives the statements 2 and 3, for curves of class C^1, not the converse"}
 $U \subseteq \mathbb{R}^n$ açık ve yol bağlantılı olsun ve $\mathbf{F} \colon U \to \mathbb{R}^n$ sürekli olsun. Aşağıdaki üç önerme denktir.
 
 1. $\mathbf{F}$ korunumludur.
@@ -60,9 +60,6 @@ $$ f(\mathbf{x} + h \mathbf{e}_i) - f(\mathbf{x}) = \int_{\boldsymbol{\sigma}} \
 $\varepsilon > 0$ olsun. $F_i$, $\mathbf{x}$'te sürekli olduğundan, $\lVert \mathbf{y} - \mathbf{x} \rVert < \delta$ için $|F_i(\mathbf{y}) - F_i(\mathbf{x})| < \varepsilon$ olacak biçimde bir $\delta \in (0, r)$ vardır. $0 < |h| < \delta$ için şunu buluruz:
 $$ \Big| \frac{f(\mathbf{x} + h\mathbf{e}_i) - f(\mathbf{x})}{h} - F_i(\mathbf{x}) \Big| = \Big| \int_0^1 \big( F_i(\mathbf{x} + t h \mathbf{e}_i) - F_i(\mathbf{x}) \big) \, dt \Big| \le \varepsilon . $$
 Demek ki $\partial f / \partial x_i (\mathbf{x}) = F_i(\mathbf{x})$. $f$'nin kısmi türevleri süreklidir, dolayısıyla $f$, $C^1$ sınıfındandır (@def:class-c1-rn) ve $\nabla f = \mathbf{F}$.
-:::
-
-::: lean thm:conservative-iff-path-independent
 :::
 
 “2'den 1 çıkar” ispatı, birinci temel teoremin (@thm:ftc-first) çok değişkenli hâlinin ispatıdır. @fig:li-path-independence, eğrisel integralleri yoldan bağımsız olan bir alanla olmayan bir alanı karşılaştırır.

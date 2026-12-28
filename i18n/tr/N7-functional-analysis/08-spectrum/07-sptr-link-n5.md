@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: Hardy uzayı üzerinde kaydırma"
 source: content/N7-functional-analysis/08-spectrum/07-sptr-link-n5.md
-source_hash: "e2bc63e5"
+source_hash: "87291ace"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ $E = E_w$ için $u$ fonksiyonu, @def:ent-blaschke tanımının $\frac{z - w}{1 -
 
 ## Sınırlı fonksiyonlar ve Blaschke çarpımları
 
-N5, $\mathbb{D}$ üzerinde sınırlı bir holomorf $h$ fonksiyonunun $a_n$ sıfırlarının $\sum_n (1 - |a_n|) < \infty$ koşulunu sağladığını ve sıfırları bunlar olan Blaschke çarpımının yakınsadığını ispatladı (@thm:ent-blaschke-condition). Bu çarpıma bölmek $h$'yi sınırlı bırakır.
+N5, $\mathbb{D}$ üzerinde sınırlı bir holomorf $h$ fonksiyonunun $a_n$ sıfırlarının $\sum_n (1 - |a_n|) < \infty$ koşulunu sağladığının ve sıfırları bunlar olan Blaschke çarpımının yakınsadığının ispatını ana hatlarıyla verdi (@thm:ent-blaschke-condition). Bu çarpıma bölmek $h$'yi sınırlı bırakır.
 
 ::: proposition prop:sptr-blaschke-factorization (Blaschke çarpanlara ayırması) {lean="none: Mathlib has no infinite Blaschke products and no Hardy space"}
 $h$, $\mathbb{D}$ üzerinde holomorf ve sınırlı olsun, her yerde $0$ olmasın ve $c = \sup_{\mathbb{D}} |h|$ olsun. $B$, sıfırları $h$'nin mertebeleri kadar tekrarlanan sıfırları olan @eq:ent-blaschke-infinite Blaschke çarpımı olsun. O zaman $h = B u$ olur; burada $u$, $\mathbb{D}$ üzerinde holomorftur, sıfırı yoktur ve $\sup_{\mathbb{D}} |u| = c$'dir.

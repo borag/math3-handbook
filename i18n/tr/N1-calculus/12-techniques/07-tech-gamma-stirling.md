@@ -1,7 +1,7 @@
 ---
 title: Gama fonksiyonu, Wallis çarpımı ve Stirling formülü
 source: content/N1-calculus/12-techniques/07-tech-gamma-stirling.md
-source_hash: "4f9a224e"
+source_hash: "c7b288c3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $n! = 1 \cdot 2 \cdots n$ faktöriyeli tam sayılar için tanımlıdır. $(\tfra
 ::: definition def:gamma-function (Gama fonksiyonu)
 Bir $x > 0$ gerçek sayısı için **gama fonksiyonu** (gamma function) şudur:
 $$ \Gamma(x) = \int_0^\infty t^{x-1} e^{-t} \, dt . $$ {#eq:tech-gamma}
+:::
+
+::: lean def:gamma-function
 :::
 
 İntegral, $x < 1$ olduğunda iki uçta da has olmayan bir integraldir, her $x$ için de $\infty$ ucunda has olmayan bir integraldir. Her $x > 0$ için yakınsar. İntegrali, @def:improper-converges içindeki gibi 1'de ikiye böleriz. $(0, 1]$ üzerinde $0 < t^{x-1} e^{-t} \le t^{x-1}$ olur ve $\int_0^1 t^{x-1} \, dt$ integrali, @ex:tech-power-integrals örneğinin 2. maddesine göre $p = 1 - x < 1$ ile $x > 0$ için yakınsar. $[1, \infty)$ üzerinde $n \ge x + 1$ olan bir tam sayı alın. O zaman $t \ge 1$ için $t^{x+1} \le t^n$ olur ve @prop:exp-dominates-polynomials gereğince $t \to \infty$ iken $t^n e^{-t} \to 0$ olur. Yani $t \ge t_0$ için $t^{x+1} e^{-t} \le 1$ olan bir $t_0$ vardır, bu da $t^{x-1} e^{-t} \le t^{-2}$ demektir. $[t_0, \infty)$ üzerindeki integral, $t^{-2}$ ile karşılaştırmayla yakınsar. $[1, t_0]$ üzerindeki integral ise sürekli bir fonksiyonun sıradan integralidir.
@@ -62,6 +65,9 @@ $$ 1 \le \frac{W_{2n}}{W_{2n+1}} \le \frac{2n + 1}{2n} . $$
 Sıkıştırma teoremiyle $W_{2n}/W_{2n+1} \to 1$ olur. @eq:tech-wallis-integrals gereğince $W_{2n}/W_{2n+1} = \frac\pi2 / P_n$ olur; burada $P_n$, @eq:tech-wallis-product içindeki çarpımın $k = n$'ye kadar olan kısmıdır. Böylece $P_n \to \pi/2$.
 :::
 
+::: lean thm:wallis-product
+:::
+
 Çarpım yavaş yakınsar. İspat $P_n \le \frac\pi2 \le P_n \frac{2n + 1}{2n}$ verir, bu yüzden $n$ çarpandan sonraki hata en fazla $P_n/(2n) < \frac{\pi}{4n}$ olur. $n = 10$ için $P_{10} \approx 1.5339$ ve $\pi/2 \approx 1.5708$ olur, hata yaklaşık $0.037$'dir.
 
 ## Stirling formülü
@@ -89,6 +95,9 @@ $$ \frac{2^{2n} (n!)^2}{(2n)! \sqrt n} = \frac{2^{2n} s_n^2 \, n^{2n+1} e^{-2n}}
 Öte yandan @eq:tech-wallis-product içindeki çarpım $P_n = \frac{2^{4n} (n!)^4}{((2n)!)^2 (2n + 1)}$ olur. Bunu $\prod (2k)^2 = (2^n n!)^2$ ve $\prod (2k - 1)(2k + 1) = \frac{(2n)! \, (2n + 1)!}{(2^n n!)^2}$ yazarak kontrol edin. Böylece şunu elde ederiz:
 $$ \Big( \frac{2^{2n} (n!)^2}{(2n)! \sqrt n} \Big)^2 = P_n \cdot \frac{2n + 1}{n} \to \frac\pi2 \cdot 2 = \pi . $$
 Dolayısıyla $C^2/2 = \pi$ ve $C = \sqrt{2\pi}$. Son olarak $\frac{n!}{\sqrt{2\pi n} (n/e)^n} = \frac{s_n}{\sqrt{2\pi}}$ olur ve bu oran azalarak 1'e yakınsar.
+:::
+
+::: lean thm:stirling
 :::
 
 ::: figure fig:tech-stirling-ratio {fig=n1-stirling-ratio width=0.9}

@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N16-ergodic-theory/11-multiple-recurrence/solutions.md
-source_hash: "41f3fcc5"
+source_hash: "ed0b02fa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -195,7 +195,7 @@ $V = \{ v_1, \dots, v_k \}$ olsun. $T_{v_1}, \dots, T_{v_k}$ dönüşümleri iç
 @alg:fmr-r3 için yazılan program şu değerleri ve kümeleri bulur. Tablo, $r_3(N) > r_3(N - 1)$ olan $N$'leri gösterir. Öbür bütün $N \le 40$ için değer ve küme, tablodaki son $N$'ninkilerdir.
 
 | $N$ | $r_3(N)$ | en büyük kümelerden biri |
-| --- | --- | --- |
+| --- | --- | --------------- |
 | $1$ | $1$ | $1$ |
 | $2$ | $2$ | $1, 2$ |
 | $4$ | $3$ | $1, 3, 4$ |

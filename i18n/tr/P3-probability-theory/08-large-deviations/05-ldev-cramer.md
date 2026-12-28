@@ -1,7 +1,7 @@
 ---
 title: Cramér teoremi
 source: content/P3-probability-theory/08-large-deviations/05-ldev-cramer.md
-source_hash: "015d0826"
+source_hash: "6ac63c32"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Genel bir ifade için tek noktalar çok küçüktür: $X$'in yoğunluğu varsa h
 
 ::: definition def:ldev-ldp (Büyük sapmalar ilkesi)
 $I : \mathbb{R} \to [0, \infty]$ alttan yarı sürekli olsun. $\mathbb{R}$ üzerindeki $\nu_1, \nu_2, \ldots$ olasılıkları şu iki koşulu sağlıyorsa bunlar $I$ oran fonksiyonuyla **büyük sapmalar ilkesi**ni (large deviation principle) sağlar:
-$$ \limsup_{n \to \infty} \frac1n \log \nu_n(F) \le -\inf_{x \in F} I(x) \quad \text{şu kapalı kümelerin her biri için: } F , \qquad \liminf_{n \to \infty} \frac1n \log \nu_n(G) \ge -\inf_{x \in G} I(x) \quad \text{şu açık kümelerin her biri için: } G . $$
+$$ \begin{gathered} \limsup_{n \to \infty} \frac1n \log \nu_n(F) \le -\inf_{x \in F} I(x) \quad \text{şu kapalı kümelerin her biri için: } F , \\ \liminf_{n \to \infty} \frac1n \log \nu_n(G) \ge -\inf_{x \in G} I(x) \quad \text{şu açık kümelerin her biri için: } G . \end{gathered} $$
 Aynı tanım, @sec:ldev-sanov içindeki sonlu küme üzerindeki dağılımların kümesi gibi, bir metrik uzay üzerindeki olasılıklar için de geçerlidir.
 :::
 

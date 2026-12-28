@@ -1,7 +1,7 @@
 ---
 title: Uzun dönemler, tersinirlik ve PageRank
 source: content/P1-probability/12-markov/08-markov-ergodic.md
-source_hash: "d9f832c1"
+source_hash: "f6280edb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Yakınsama teoremi tek bir $n$ zamanı hakkındadır. Bir zincirin tek bir uzun 
 
 ## Ergodik teorem
 
-::: theorem thm:markov-ergodic (Markov zincirleri için ergodik teorem)
+::: theorem thm:markov-ergodic (Markov zincirleri için ergodik teorem) {lean="none: this library has only the convergence of the means for an aperiodic chain, not the convergence with probability 1"}
 $(X_n)$, sonlu bir $S$ kümesi üzerinde, $\pi$ durağan dağılımına sahip indirgenemez bir zincir olsun ve başlangıç dağılımı herhangi biri olsun. Her $f : S \to \mathbb{R}$ fonksiyonu için 1 olasılıkla şu yakınsama geçerlidir:
 $$ \frac1n \sum_{t=0}^{n-1} f(X_t) \to \sum_{i \in S} \pi(i) f(i) \qquad (n \to \infty) . $$ {#eq:markov-ergodic}
 Özel olarak, $t < n$ olup $X_t = i$ olan zamanların oranı $\pi(i) = \frac{1}{\mathbb{E}_i[T_i]}$ değerine yakınsar.
@@ -20,9 +20,6 @@ $$ \frac1n \sum_{t=0}^{n-1} f(X_t) \to \sum_{i \in S} \pi(i) f(i) \qquad (n \to 
 $f$'yi bir $k$ durumunun gösterge fonksiyonu alın; genel bir $f$ bunların bir bileşimidir. $\tau_1 < \tau_2 < \cdots$, $k$ durumuna yapılan ziyaretlerin zamanları olsun. Sonlu indirgenemez bir zincir kalıcı olduğundan bu zamanlar 1 olasılıkla sonludur. Her ziyarette @prop:markov-restart gereğince, $k$'dan çıkan gezintilerin $\tau_{r+1} - \tau_r$ uzunlukları bağımsızdır ve her birinin dağılımı $\mathbb{P}_k$ altında $T_k$'nın dağılımıdır; @exr:markov-excursions alıştırması bunu ispatlar. Ortalaması $\mathbb{E}_k[T_k]$, @lem:markov-geometric-tail gereğince sonludur. Güçlü büyük sayılar yasası (@thm:strong-law) gereğince 1 olasılıkla $\frac{\tau_r}{r} \to \mathbb{E}_k[T_k]$ olur. $V_n$, $n$ zamanından önce $k$'ya yapılan ziyaret sayısı olsun; böylece $\tau_{V_n} < n \le \tau_{V_n + 1}$ olur. $\infty$'a giden $V_n$'ye bölün:
 $$ \frac{\tau_{V_n}}{V_n} < \frac{n}{V_n} \le \frac{\tau_{V_n + 1}}{V_n + 1} \cdot \frac{V_n + 1}{V_n} . $$
 İki taraf da $\mathbb{E}_k[T_k]$ değerine yakınsar; dolayısıyla @eq:markov-kac gereğince $\frac{V_n}{n} \to \frac{1}{\mathbb{E}_k[T_k]} = \pi(k)$ olur.
-:::
-
-::: lean thm:markov-ergodic
 :::
 
 Teorem indirgenemezliği ister ama aperiyodikliği istemez. Ehrenfest zinciri, $X_n$'nin dağılımı yakınsamasa da uzun dönemde zamanının $\frac38$ oranını 1 durumunda geçirir. Teorem, bağımlı bir dizi için büyük sayılar yasasıdır ve Markov'un 1906'da istediği sonuçtur.

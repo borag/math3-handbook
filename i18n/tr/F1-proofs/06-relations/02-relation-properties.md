@@ -1,7 +1,7 @@
 ---
 title: Yansıyan, simetrik, ters simetrik ve geçişken bağıntılar
 source: content/F1-proofs/06-relations/02-relation-properties.md
-source_hash: "5a35f72d"
+source_hash: "c7776b31"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,12 +21,21 @@ Her $a \in A$ için $a \mathrel{R} a$ ise $R$ bağıntısına **yansıyan** (ref
 Her $a, b \in A$ için $a \mathrel{R} b$ koşulu $b \mathrel{R} a$ koşulunu gerektiriyorsa $R$ bağıntısına **simetrik** (symmetric) denir.
 :::
 
+::: lean def:rel-symmetric
+:::
+
 ::: definition def:antisymmetric (Ters simetrik bağıntı)
 Her $a, b \in A$ için $a \mathrel{R} b$ ve $b \mathrel{R} a$ birlikte $a = b$ eşitliğini gerektiriyorsa $R$ bağıntısına **ters simetrik** (antisymmetric) denir.
 :::
 
+::: lean def:antisymmetric
+:::
+
 ::: definition def:transitive (Geçişken bağıntı)
 Her $a, b, c \in A$ için $a \mathrel{R} b$ ve $b \mathrel{R} c$ birlikte $a \mathrel{R} c$ koşulunu gerektiriyorsa $R$ bağıntısına **geçişken** (transitive) denir.
+:::
+
+::: lean def:transitive
 :::
 
 Her özelliğin yönlü çizgede bir resmi vardır ve @fig:relation-properties içindeki resim her özellik için birer bağıntı gösterir.

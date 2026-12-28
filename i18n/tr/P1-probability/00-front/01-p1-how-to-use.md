@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/P1-probability/00-front/01-p1-how-to-use.md
-source_hash: "25eb45ad"
+source_hash: "1ab4e35d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün kullandığı, bu kitabın ve önceki kitapların bölümleri.
 4. Kısımlar. Her kısım tanımları, tam ispatlarıyla teoremleri ve sayılarla çözümlü örnekleri verir. Kitabın ispatsız ifade ettiği bir teorem bunu söyler ve onu ispatlayan kitabın adını verir. “Dikkat” adlı bir kutu, bir yoğunluğu bir olasılık olarak okumak gibi, yapılması kolay bir hatayı adlandırır.
 5. Algoritmalar. Bölüm 1'deki Buffon'un iğnesinden Bölüm 13'teki RANDU üretecine kadar on iki algoritma sözde kodla yazılmıştır. Programlar, kitabın kaynağındaki `examples/P1` klasöründe, `github.com/tamnd/math3-handbook/examples` modülündedir. `buffon`'dan `randu`'ya kadar, her bölüm için bir, Bölüm 13 için iki tane olmak üzere on dört paket vardır. Her paketin, simülasyonlarını kesin değerlere ya da teoremlerin sınırlarına karşı kontrol eden testleri vardır. Simülasyonlar sabit bir tohum kullanır, bu yüzden bir çalıştırma her seferinde aynı sayıları yazdırır. Programlar yalnızca Go'nun standart kütüphanesini kullanır.
-6. “Lean'de” adlı kutular. Kitabın birçok teoremi, bir ispatın her adımını kontrol eden bir bilgisayar programı olan Lean'de de ispatlanmıştır ve 91 kısmın 77'sinde böyle bir kutu vardır. Lean'in kütüphanesi olasılığı ölçü teorisinin diliyle ifade eder, bu yüzden teoremleri bütün rastgele değişkenler için doğrudur. Kutu, teoremin Lean'deki adını ve ifadesini verir. Bu kutuları atlayabilirsiniz. F1, Bölüm 12 bunları okumayı öğretir.
+6. “Lean'de” adlı kutular. Kitabın birçok teoremi, bir ispatın her adımını kontrol eden bir bilgisayar programı olan Lean'de de ispatlanmıştır ve kısımların çoğunda böyle bir kutu vardır. Lean'in kütüphanesi olasılığı ölçü teorisinin diliyle ifade eder, bu yüzden teoremleri bütün rastgele değişkenler için doğrudur. Kutu, teoremin Lean'deki adını ve ifadesini verir. Bu kutuları atlayabilirsiniz. F1, Kısım 1.6'dan başlayarak bunları okumayı öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevapları bölümün sonundadır.
 8. Notlar: fikirlerin tarihi ve başka kitaplar.
 9. Bölümün sembollerinin ve her birinin tanımlandığı kısmın bir tablosuyla birlikte bir özet.

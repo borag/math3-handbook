@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/P1-probability/01-probability-spaces/solutions.md
-source_hash: "d2cc2228"
+source_hash: "5e0eee02"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ps-axioms
-1. Atomlar $\{1\}$, $\{2\}$ ve $\{3, 4\}$'tür. Bu yüzden σ-cebir $\{\varnothing, \{1\}, \{2\}, \{3, 4\}, \{1, 2\}, \{1, 3, 4\}, \{2, 3, 4\}, \Omega\}$ olur ve $2^3 = 8$ üyesi vardır.
+1. Atomlar $\{1\}$, $\{2\}$ ve $\{3, 4\}$'tür. Bu yüzden σ-cebirin $2^3 = 8$ üyesi vardır:
+
+   $$ \{\varnothing, \{1\}, \{2\}, \{3, 4\}, \{1, 2\}, \{1, 3, 4\}, \{2, 3, 4\}, \Omega\} . $$
 2. Hayır. $\mathbb{N}$ kümesinin kendisi sonlu değildir, bu yüzden 1. kural sağlanmaz. 2. kural da sağlanmaz: sonlu bir kümenin tümleyeni sonsuzdur.
 3. Hayır. Toplamlarla genişletme $\mathbb{P}(\Omega) = 0.5 + 0.3 + 0.3 = 1.1$ verir, 1 vermez.
 :::

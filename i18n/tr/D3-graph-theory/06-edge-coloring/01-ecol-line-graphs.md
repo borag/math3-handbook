@@ -1,7 +1,7 @@
 ---
 title: Ayrıt boyamalar ve ayrıt çizgeleri
 source: content/D3-graph-theory/06-edge-coloring/01-ecol-line-graphs.md
-source_hash: "922973b6"
+source_hash: "c89f124f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,15 +38,12 @@ $G$, en az bir ayrıtı olan bir çizge olsun. $G$'nin ayrıtları üzerinde tan
 
 Böylece D1'in ve Bölüm 5'in köşe boyamaları hakkındaki sonuçları ayrıt çizgelerine uygulanır. İlki açgözlü sınırdır.
 
-::: proposition prop:ecol-greedy-bound (Ayrıtlar için açgözlü sınır)
+::: proposition prop:ecol-greedy-bound (Ayrıtlar için açgözlü sınır) {lean="none: this library has only the lower bound, not the greedy upper bound"}
 En az bir ayrıtı olan her $G$ çizgesi için $\Delta(G) \le \chi'(G) \le 2\Delta(G) - 1$ olur.
 :::
 
 ::: proof
 En büyük dereceli bir köşedeki $\Delta(G)$ ayrıt $L(G)$ içinde bir klik oluşturur, bu yüzden farklı renkler gerektirir. Üst sınır için, $L(G)$'nin her $uv$ köşesinin derecesi $d(u) + d(v) - 2 \le 2\Delta(G) - 2$'dir. @thm:greedy-bound gereğince, $L(G)$'nin açgözlü boyaması en çok $\Delta(L(G)) + 1 \le 2\Delta(G) - 1$ renk kullanır.
-:::
-
-::: lean prop:ecol-greedy-bound
 :::
 
 Üst sınır gerçeğin çok uzağındadır. $L(G)$'nin bir kliği, ikişer ikişer bir uç paylaşan ayrıtlardan oluşan bir kümedir. Böyle bir küme ya tek bir köşede bulunur ya da bir üçgen oluşturur. Bunu @exr:ecol-line-k4 ile göstereceksiniz. Bu yüzden $\Delta(G) \ge 3$ olduğunda $\omega(L(G)) = \Delta(G)$ olur. O zaman Vizing teoremi, bir ayrıt çizgesi $H$ için $\chi(H) \le \omega(H) + 1$ olduğunu söyler. Genel çizgeler için Bölüm 5, $\chi$ değerinin $\omega$ değerinin çok üstünde olabildiğini gösterdi.

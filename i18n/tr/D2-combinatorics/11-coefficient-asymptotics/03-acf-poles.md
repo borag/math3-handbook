@@ -1,7 +1,7 @@
 ---
 title: Rasyonel ve meromorf fonksiyonlar
 source: content/D2-combinatorics/11-coefficient-asymptotics/03-acf-poles.md
-source_hash: "f0fd0b5b"
+source_hash: "0cde4bcf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -74,15 +74,12 @@ $c = 1/(2 \log 2)$ ile @thm:acf-meromorphic formülü verir.
 $n!/\bigl(2 (\log 2)^{n+1}\bigr)$ ifadesinin, $[n]$ kümesinin sıralı küme bölüntülerinin sayısına yaklaşım olarak göreli hatası; logaritmik ölçekte, $n$ 1'den 20'ye kadar. Noktalar, eğimi yaklaşık $\log_{10} 0.1097 \approx -0.96$ olan ve renkli çizilen bir doğru üzerinde yer alır. $\log 2 \pm 2 \pi i$ kutup çifti bunu öngörür. Hatanın işareti, bu iki karmaşık kutbun katkıları döndükçe, yaklaşık $4.3$ periyotlu $+, +, -, -$ örüntüsünü izler.
 :::
 
-::: proposition prop:acf-derangements (Düzensiz sıralamalar)
+::: proposition prop:acf-derangements (Düzensiz sıralamalar) {lean="none: this library has only the limit, not the error term and the nearest integer"}
 $[n]$ kümesinin [[derangement|düzensiz sıralamalarının]] sayısı olan $D_n$ değerleri, $r > 1$ olan her $r$ için $D_n / n! = e^{-1} + O(r^{-n})$ eşitliğini sağlar ve $n \ge 1$ için $D_n$, $n!/e$ değerine en yakın tam sayıdır.
 :::
 
 ::: proof
 @cor:lbl-derangements-egf gereğince $\sum D_n z^n/n! = e^{-z}/(1 - z)$ olur. Bu fonksiyon $z = 1$ dışında analitiktir ve orada $(1 - z) A(z) \to e^{-1}$ olur. @thm:acf-meromorphic her $R' > 1$ ile uygulanır. İkinci iddia için $D_n/n! = \sum_{k=0}^{n} (-1)^k / k!$ olduğundan $\lvert D_n - n!/e \rvert = n! \, \bigl\lvert \sum_{k > n} (-1)^k / k! \bigr\rvert < n!/(n + 1)! = 1/(n + 1)$ olur, çünkü işaretler almaşıktır ve terimler azalır. $n \ge 1$ için bu en çok $\tfrac12$'dir.
-:::
-
-::: lean prop:acf-derangements
 :::
 
 Bu örnekler bölümün ikinci ilkesini gösterir. Baskın tekilliğin yeri @eq:acf-shape içindeki $K$ değerini verir, doğası ise $n^\beta$ çarpanını verir: basit bir kutup $n^0$, $m$ mertebeli bir kutup $n^{m-1}$ verir. @sec:acf-singularity, bir karekökün $n^{-3/2}$ verdiğini gösterir. $e^z$ gibi hiç tekilliğin olmadığı durumlarda, sonraki iki kısım onun yerine bir eyer noktası koyar.

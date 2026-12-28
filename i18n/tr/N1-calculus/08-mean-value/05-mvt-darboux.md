@@ -1,7 +1,7 @@
 ---
 title: Türevler sıçrayamaz
 source: content/N1-calculus/08-mean-value/05-mvt-darboux.md
-source_hash: "31bd3fd0"
+source_hash: "d44bcba5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ \frac{f(c + h) - f(c)}{h} = f'(\xi_h) . $$
 $\varepsilon > 0$ olsun ve $c < x < c + \eta$ için $|f'(x) - L| < \varepsilon$ olacak şekilde bir $\eta \in (0, \delta)$ alın. $0 < h < \eta$ için $\xi_h$ noktası $(c, c + \eta)$ içinde yer alır, bu yüzden fark bölümü $L$'den $\varepsilon$'dan az farklıdır. Demek ki fark bölümü, $h \to 0^+$ iken $L$'ye yakınsar.
 :::
 
+::: lean prop:mvt-derivative-limit
+:::
+
 Örneğin $x \le 1$ için $f(x) = x^2$ ve $x > 1$ için $f(x) = 2x - 1$ olsun. Bu $f$, 1'de süreklidir ve $f'(x)$ her iki yandan 2'ye yakınsar. Böylece hesaplanacak bir fark bölümü olmadan $f'(1) = 2$ bulunur. Bu iki önerme birlikte, bir türevin sahip olabileceği süreksizliğin türünü verir.
 
 ::: corollary cor:mvt-no-jump (Türevlerde sıçrama olmaz)
@@ -41,6 +44,9 @@ $f$ fonksiyonu bir $I$ açık aralığında türevlenebilir olsun ve $c \in I$ o
 
 ::: proof
 @prop:mvt-derivative-limit gereğince $f$ fonksiyonunun $c$'deki sağ türevi $L$'dir. $f$, $c$'de türevlenebilir olduğundan sağ türevi $f'(c)$'dir. Demek ki $L = f'(c)$ olur.
+:::
+
+::: lean cor:mvt-no-jump
 :::
 
 Bu yüzden Bölüm 5'teki $H$ basamak fonksiyonu, $\mathbb{R}$ üzerinde hiçbir fonksiyonun türevi değildir: 0'da bir sıçraması vardır. Bir türevin tek süreksizlikleri, $k'$ fonksiyonunun 0'daki durumu gibi, tek yönlü bir limitin bulunmadığı noktalardır. $k$ için Bölüm 16, $x \ne 0$ iken $k'(x) = 2x \sin(1/x) - \cos(1/x)$ verir. Bu ifade $x \to 0$ iken $-1$ ve $1$ yakınındaki değerler arasında salınır. Darboux teoremi gereğince $k'$, her $(0, \delta)$ aralığında $-1$ ile $1$ arasındaki her değeri alır.

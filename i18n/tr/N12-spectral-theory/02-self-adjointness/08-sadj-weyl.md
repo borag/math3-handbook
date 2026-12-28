@@ -1,7 +1,7 @@
 ---
 title: "Weyl alternatifi"
 source: content/N12-spectral-theory/02-self-adjointness/08-sadj-weyl.md
-source_hash: "b09ed2f7"
+source_hash: "a43d3d1f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ Bir $C$ sabiti için $[0, \infty)$ üzerinde $q \ge -C$ ise $\tau$, $\infty$'da 
 ::: example ex:sadj-quartic ($-x^4$ potansiyeli)
 $q(x) = -x^4$ olsun. $\tau u = 0$ denklemi olan $u'' = -x^4 u$'nun her gerçek çözümünün $O(1/x)$ olduğunu, dolayısıyla bütün çözümlerin $L^2(0, \infty)$'da ve $\tau$'nun limit çember durumunda olduğunu gösterelim. Şunu alalım:
 $$ H = \frac{u'^2}{x^2} + x^2 u^2 + \frac{2 u u'}{x^3} = \Big( \frac{u'}{x} + \frac{u}{x^2} \Big)^2 + u^2 \Big( x^2 - \frac{1}{x^4} \Big) \qquad (x \ge 1) . $$
-Türev alıp $u'' = -x^4 u$ kullanılınca $H' = -\frac{6 u u'}{x^4}$ dışındaki bütün terimler götürülür. $x \ge 2$ için ikinci biçim $u^2 \le \frac{2H}{x^2}$ verir. Birinci biçim $\big| \frac{u'}{x} + \frac{u}{x^2} \big| \le \sqrt{H}$ verir, dolayısıyla $\frac{|u'|}{x} \le \sqrt{H} + \frac{|u|}{x^2} \le 2 \sqrt{H}$ olur. Buradan $|H'| \le \frac{12 \sqrt 2 \, H}{x^4} \le \frac{17 H}{x^4}$ çıkar. Gronwall'ın akıl yürütmesi gereğince $x \ge 2$ için $H(x) \le H(2) e^{17 / 24}$'tür, dolayısıyla $u^2 \le \frac{2H}{x^2}$ integrallenebilirdir. Karmaşık bir çözümün gerçek ve sanal kısımları gerçek çözümlerdir.
+Türev alıp $u'' = -x^4 u$ kullanılınca $H' = -\frac{6 u u'}{x^4}$ dışındaki bütün terimler götürülür. $x \ge 2$ için ikinci biçim $u^2 \le \frac{2H}{x^2}$ verir. Bu biçim ayrıca $\big| \frac{u'}{x} + \frac{u}{x^2} \big| \le \sqrt{H}$ verir, dolayısıyla $\frac{|u'|}{x} \le \sqrt{H} + \frac{|u|}{x^2} \le 2 \sqrt{H}$ olur. Buradan $|H'| \le \frac{12 \sqrt 2 \, H}{x^4} \le \frac{17 H}{x^4}$ çıkar. Gronwall'ın akıl yürütmesi gereğince $x \ge 2$ için $H(x) \le H(2) e^{17 / 24}$'tür, dolayısıyla $u^2 \le \frac{2H}{x^2}$ integrallenebilirdir. Karmaşık bir çözümün gerçek ve sanal kısımları gerçek çözümlerdir.
 :::
 
 Klasik olarak, Hamilton fonksiyonu $p^2 + q(x)$ olan, $E \ge 0$ enerjili bir parçacık $x' = 2 \sqrt{E + x^4}$ ile hareket eder, dolayısıyla $x = 1$'den $\infty$'a en çok $\int_1^\infty \frac{dx}{2 x^2} = \frac{1}{2}$ sürede ulaşır (@fig:sadj-escape). $\infty$'daki bir sınır koşulu, kuantum parçacığının nasıl geri döndüğünü söyler.

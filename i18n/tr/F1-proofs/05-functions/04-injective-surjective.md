@@ -1,7 +1,7 @@
 ---
 title: Birebir, örten ve birebir örten fonksiyonlar
 source: content/F1-proofs/05-functions/04-injective-surjective.md
-source_hash: "ae84a249"
+source_hash: "75f80540"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 $A$'nın farklı elemanlarının değerleri farklıysa bir $f \colon A \to B$ fonksiyonuna **birebir** (injective) denir: her $a, a' \in A$ için
 $$ f(a) = f(a') \implies a = a' . $$
 Birebir bir fonksiyona injeksiyon da denir (İngilizcede “injection” ya da “one-to-one function”).
+:::
+
+::: lean def:injective
 :::
 
 Tanım, “$a \neq a'$ ise $f(a) \neq f(a')$” önermesinin karşıt tersini kullanır. Bölüm 3 gereğince iki biçim aynı şeyi söyler, ama denklemli biçimi kullanmak daha kolaydır. Bu biçim bir ispat şablonu verir.
@@ -39,6 +42,9 @@ $g \colon \mathbb{R} \to \mathbb{R}$, $g(x) = x^2$ olsun. O zaman $g(-1) = g(1) 
 $B$'nin her elemanı $f$'nin bir değeriyse bir $f \colon A \to B$ fonksiyonuna **örten** (surjective) denir: her $b \in B$ için $f(a) = b$ olan bir $a \in A$ vardır. Başka bir deyişle görüntü kümesi $f(A)$, $B$'nin tamamıdır. Örten bir fonksiyona sürjeksiyon ya da $B$ üzerine bir fonksiyon da denir.
 :::
 
+::: lean def:surjective
+:::
+
 Bu önerme “her $b$ için öyle bir $a$ vardır” biçimindedir ve böyle bir önermenin nasıl ispatlanacağını Bölüm 2 anlatıyor.
 
 - $f$'nin örten olduğunu ispatlamak için: keyfî bir $b \in B$ alın ve $f(a) = b$ olan bir $a \in A$ bulun. Çoğu zaman $a$'yı $f(a) = b$ denklemini $a$ için çözerek bulursunuz. Sonra bu $a$'nın $A$ içinde olduğunu ve işe yaradığını kontrol edersiniz.
@@ -59,6 +65,9 @@ Yine $\mathbb{R}$ üzerinde $f(x) = 3x + 2$ olsun ve $y \in \mathbb{R}$ alın. $
 
 ::: definition def:bijective (Birebir örten fonksiyon)
 Hem birebir hem örten olan fonksiyona **birebir örten** (bijective) denir. Birebir örten bir fonksiyona bijeksiyon ya da birebir eşleme de denir.
+:::
+
+::: lean def:bijective
 :::
 
 Birebir örten bir $f \colon A \to B$ fonksiyonu, $A$'nın elemanlarını $B$'nin elemanlarıyla eşler: $B$'nin her elemanı tek bir ok alır. @ex:fun-injective-linear ve @ex:fun-surjective-linear örneklerinde görüldüğü gibi $\mathbb{R}$ üzerinde $f(x) = 3x + 2$ fonksiyonu birebir örtendir. @fig:injective-surjective içindeki resim olabilecek dört durumu gösteriyor.
@@ -83,12 +92,18 @@ $f \colon A \to B$ ve $g \colon B \to C$ birebir ise $g \circ f$ birebirdir.
 $(g \circ f)(a) = (g \circ f)(a')$, yani $g(f(a)) = g(f(a'))$ olacak şekilde $a, a' \in A$ alın. $g$ birebir olduğu için $f(a) = f(a')$ olur. $f$ birebir olduğu için $a = a'$ olur.
 :::
 
+::: lean prop:comp-injective
+:::
+
 ::: proposition prop:comp-surjective (Örten fonksiyonların bileşkesi örtendir)
 $f \colon A \to B$ ve $g \colon B \to C$ örten ise $g \circ f$ örtendir.
 :::
 
 ::: proof
 $c \in C$ alın. $g$ örten olduğu için $g(b) = c$ olan bir $b \in B$ vardır. $f$ örten olduğu için $f(a) = b$ olan bir $a \in A$ vardır. O zaman $(g \circ f)(a) = g(f(a)) = g(b) = c$ olur.
+:::
+
+::: lean prop:comp-surjective
 :::
 
 İki ispat zıt yönlerde ilerler. Birebirlik ispatı $C$'den başlar ve önce $g$'yi kullanarak $A$'ya geri döner. Örtenlik ispatı da $C$'den başlar, önce $B$'den sonra $A$'dan bir eleman seçer. İki önerme birlikte birebir örten fonksiyonlar için sonucu verir.

@@ -1,7 +1,7 @@
 ---
 title: Totolojiler ve geçerli çıkarımlar
 source: content/F1-proofs/01-statements/05-tautologies.md
-source_hash: "7a7b16bc"
+source_hash: "cc766461"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Son sütun karşıt durumu gösterir: $p \wedge \neg p$, yani “yağmur yağıy
 
 ::: definition def:tautology (Totoloji)
 Doğruluk tablosunun her satırında doğru olan formüle **totoloji** (tautology), doğruluk tablosunun her satırında yanlış olan formüle **çelişki** (contradiction) denir.
+:::
+
+::: lean def:tautology
 :::
 
 Demek ki $p \vee \neg p$ bir totoloji, $p \wedge \neg p$ ise bir çelişkidir. Çoğu formül ne totoloji ne çelişkidir: $p \Rightarrow q$ üç satırda doğru, bir satırda yanlıştır. Bir formül, ancak ve ancak değillemesi bir çelişkiyse totolojidir, çünkü $\neg$ son sütundaki her D'yi Y yapar.
@@ -39,6 +42,9 @@ Bu çıkarıma $n$'yi bilmeden güveniriz. Biçimi “$p \Rightarrow q$ ve $p$, 
 
 ::: definition def:stmt-valid-argument (Geçerli çıkarım)
 Öncülleri $A_1, \dots, A_n$ ve sonucu $B$ olan bir çıkarım, $A_1, \dots, A_n$ öncüllerinin hepsinin doğru olduğu her satırda $B$ doğruysa **geçerli çıkarım** (valid argument) olur. Başka bir deyişle $(A_1 \wedge \dots \wedge A_n) \Rightarrow B$ formülü bir totolojidir.
+:::
+
+::: lean def:stmt-valid-argument
 :::
 
 Geçerli bir çıkarım, sonucun doğru olacağına söz vermez. Yalnızca öncüller doğruysa sonucun doğru olacağına söz verir. “7 çiftse 49 çifttir; 7 çifttir; o hâlde 49 çifttir” çıkarımı geçerlidir ve sonucu yanlıştır, çünkü ikinci öncülü yanlıştır. Her ispatın çatısı bu ayrıma dayanır: mantık geçerli olmalı, başladığımız olgular doğru olmalıdır.

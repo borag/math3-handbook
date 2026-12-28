@@ -1,7 +1,7 @@
 ---
 title: Etiketli ağaçlar ve dönüşümler
 source: content/D2-combinatorics/08-labelled-structures/05-lbl-trees.md
-source_hash: "86017a9a"
+source_hash: "9a1d32b3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ D1'deki fonksiyon sayımı gereğince $[n]$ kümesinin $n^n$ dönüşümü vard�
 $[12]$ kümesinin bir dönüşümünün fonksiyon çizgesi. İki bileşeni vardır. 3, 7 ve 11 devirli noktaları bir devir oluşturur, 5 devirli noktası ise bir sabit noktadır. Her devirli nokta, ilk olarak ona ulaşan noktalardan oluşan bir ağacın köküdür ve her ağacın kendi rengi vardır. Yaylar devirlere doğru yönelir.
 :::
 
-::: theorem thm:lbl-mappings (Dönüşümler)
+::: theorem thm:lbl-mappings (Dönüşümler) {lean="none: this library has only the number of mappings, not the decomposition and the series"}
 $\mathcal{M}$ dönüşümlerin sınıfı olsun; burada $m_n = n^n$. O zaman $\mathcal{M} \cong \operatorname{SET}(\operatorname{CYC}(\mathcal{T}))$ ve
 $$ M(x) = \sum_{n \ge 0} n^n \frac{x^n}{n!} = \frac{1}{1 - T(x)} . $$ {#eq:lbl-mappings}
 Bağlantılı dönüşümlerin, yani fonksiyon çizgesi yönsüz bir çizge olarak bağlantılı olanların serisi $\log \frac{1}{1 - T(x)}$'tir.
@@ -63,9 +63,6 @@ $f$, $[n]$ kümesinin bir dönüşümü ve $Z$, onun devirli noktalarının küm
 $c \in Z$ için, $r(i) = c$ olan $i$ noktaları ve $i \ne c$ için $i$'den $f(i)$'ye giden yaylar, kökü $c$ olan bir ağaç oluşturur. Gerçekten, $i \ne c$ olan her böyle noktanın $c$'ye doğru tek bir yayı vardır ve $i$'den başlayan yol $c$'de biter. Böylece $f$, her devirli noktasının köklü bir ağaç taşıdığı bir devir kümesi, yani $f$'nin $Z$ üzerindeki devirlerini verir. Tersine, ağaçlardan oluşan devirlerin böyle bir kümesi $f$'yi geri verir: kök olmayan her noktayı ebeveynine, her kökü de kendi devri üzerindeki bir sonraki köke gönderin. Bu iki dönüşüm birbirinin tersidir. Yani $\mathcal{M} \cong \operatorname{SET}(\operatorname{CYC}(\mathcal{T}))$ ve seri $\exp \log \frac{1}{1 - T} = \frac{1}{1 - T}$'dir.
 
 Fonksiyon çizgesinin bir bileşeni, ağaçlardan oluşan tek bir devirdir. Yani bağlantılı dönüşümler $\operatorname{CYC}(\mathcal{T})$ sınıfını oluşturur ve serileri $\log \frac{1}{1 - T}$'dir.
-:::
-
-::: lean thm:lbl-mappings
 :::
 
 $n = 3$ için @eq:lbl-mappings eşitliği $3! \, [x^3] (T + T^2 + T^3) = 6 \bigl( \frac32 + 2 + 1 \bigr) = 27 = 3^3$ verir. $[n]$ kümesinin bağlantılı dönüşümlerinin sayısı $n \le 5$ için $1, 3, 17, 142, 1569$'dur. `examples/D2/labelled` içinde `Mappings` fonksiyonu $T$'yi $T \gets x \exp T$ yinelemesiyle, ardından $1/(1 - T)$ serisinin katsayılarını hesaplar. Test bunları $n \le 11$ için $n^n$ ile karşılaştırır.

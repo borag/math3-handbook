@@ -1,7 +1,7 @@
 ---
 title: Fonksiyonlardan bir galeri
 source: content/N1-calculus/05-continuity/06-cont-gallery.md
-source_hash: "cf020d27"
+source_hash: "ca6719c9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Her gerçek $a$ sayısı için $\lim_{x \to a} T(x) = 0$ olur. Dolayısıyla $T$
 Fonksiyonun periyodu 1'dir, çünkü $p/q$ ile $p/q + 1 = (p + q)/q$ en sade biçimde aynı paydaya sahiptir. Bu yüzden $0 < a < 1$ olan bir $a$ almak yeter; öbür noktalar için yalnızca küçük değişiklikler gerekir. $\varepsilon > 0$ olsun ve $1/m < \varepsilon$ olacak biçimde bir $m$ tam sayısı seçelim. $[0, 1]$ içinde paydası $q \le m$ olan kesirler sonlu sayıdadır, en çok $2 + 3 + \dots + (m + 1)$ tane. Bu yüzden bunlardan $a$'dan farklı olanlar arasında $a$'ya en yakın olan bir tane vardır; uzaklığı $\delta > 0$ olsun. O zaman $|x - a| < \delta$ olan her $x \ne a$ ya irrasyoneldir ve $T(x) = 0$ olur ya da paydası $q > m$ olan bir kesirdir ve $T(x) = 1/q < 1/m < \varepsilon$ olur. Böylece $|T(x) - 0| < \varepsilon$ olur ve limit 0'dır.
 
 $a$ irrasyonelse $T(a) = 0$ değeri limite eşittir ve $T$, $a$ noktasında süreklidir. $a = p/q$ rasyonelse $T(a) = 1/q > 0$ değeri limitten farklıdır ve $T$'nin $a$ noktasında kaldırılabilir süreksizliği vardır.
+:::
+
+::: lean prop:cont-thomae
 :::
 
 Thomae fonksiyonu irrasyonel sayılarda süreklidir, başka hiçbir yerde sürekli değildir. Tersi olamaz: hiçbir fonksiyon rasyonel sayılarda sürekli, irrasyonel sayılarda süreksiz olamaz. Bu, 4. düzeydeki @exr:cont-thomae-volterra alıştırmasıdır.

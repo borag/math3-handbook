@@ -1,7 +1,7 @@
 ---
 title: "Birman-Schwinger ilkesi"
 source: content/N12-spectral-theory/11-trace-ideals-weyl-law/05-trid-birman-schwinger.md
-source_hash: "8f339dcc"
+source_hash: "5c67948f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,7 @@ $$ \lVert K_E \rVert_{\mathcal{S}_2}^2 = \frac{1}{16\pi^2} \int\!\!\int \frac{|V
 
 ::: theorem thm:trid-birman-schwinger (Birman-Schwinger ilkesi)
 $V$ yukarıdaki gibi ve $E > 0$ olsun.
+
 1. $-E$'nin, $H$'nin katlılığı $m$ olan bir özdeğeri olması, ancak ve ancak $1$, $K_E$'nin katlılığı $m$ olan bir özdeğeri ise geçerlidir.
 2. $H$'nin $-E$'nin altındaki özdeğerlerinin $N(-E, H)$ sayısı, $K_E$'nin $1$'in üstündeki özdeğerlerinin sayısına eşittir; ikisi de katlılıkla sayılır.
 :::

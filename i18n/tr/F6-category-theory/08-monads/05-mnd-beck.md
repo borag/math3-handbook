@@ -1,7 +1,7 @@
 ---
 title: "Beck monadiklik teoremi"
 source: content/F6-category-theory/08-monads/05-mnd-beck.md
-source_hash: "1ce1362f"
+source_hash: "9ff59ac2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Aynı argüman $\mathsf{Ring}$'e de uygulanır; onun sol eşleniği (@thm:aft-ge
 
 ## Uzaylar monadik değildir
 
-::: proposition prop:mnd-top-not-monadic (Uzaylar monadik değildir)
+::: proposition prop:mnd-top-not-monadic (Uzaylar monadik değildir) {lean="none: this library has only the left adjoint, not the claim that the functor is not monadic"}
 $U \colon \mathsf{Top} \to \mathsf{Set}$ unutkan funktörünün bir sol eşleniği vardır ve bu funktör monadik değildir.
 :::
 
@@ -94,9 +94,6 @@ $U \colon \mathsf{Top} \to \mathsf{Set}$ unutkan funktörünün bir sol eşleni�
 Sol eşlenik, $D$ ayrık uzay funktörüdür (@prop:adj-discrete-indiscrete). Eşlenikliğin birebir örten fonksiyonu bir fonksiyonu kendisine gönderir, bu yüzden birim ve kobirim birim fonksiyonlardır. Demek ki $U D$ monadı birim monaddır. @thm:mnd-initial-terminal ardındaki üçüncü örnek gereğince $K = U$ olur ve bu tam değildir. Demek ki $K$ bir denklik değildir.
 
 @thm:mnd-beck diliyle, $U$, $U$-parçalanan çiftlerin koeşitleyicilerini yansıtmaz. $Y$, $\{0, 1\}$ üzerindeki ayrık uzay, $Y'$ de aşikâr uzay olsun. $q \colon Y \to Y'$ birim fonksiyonu $1_Y, 1_Y$ çiftini eşitler ve $U(q)$, $\mathsf{Set}$'te $1, 1$ çiftinin bir parçalanan koeşitleyicisidir. Ama $1_Y$, $q$ üzerinden çarpanlara ayrılmaz, çünkü $Y' \to Y$ birim fonksiyonu sürekli değildir.
-:::
-
-::: lean prop:mnd-top-not-monadic
 :::
 
 Demek ki bir unutkan funktörün monadının cebirleri yalnızca işlemleri ve eşitlikleri görür. Bir topoloji bu biçimde değildir. @sec:mnd-ultrafilter kısmı, kompakt Hausdorff uzaylarının, listelerin yerine ultrafiltreler konarak, bu biçimde olduğunu gösterir.

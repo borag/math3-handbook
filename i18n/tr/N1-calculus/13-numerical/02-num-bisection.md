@@ -1,7 +1,7 @@
 ---
 title: İkiye bölme ve yakınsamanın hızı
 source: content/N1-calculus/13-numerical/02-num-bisection.md
-source_hash: "7ae86fd7"
+source_hash: "37549304"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $B_n = (b - a)/2^{n+1}$ sınırı $B_{n+1} = B_n/2$ eşitliğini sağlar. Her ad
 $x_n \to p$ ve $e_n = x_n - p$ olsun. Şu eşitsizliği sağlayan bir $C > 0$ sabiti ve bir $N$ indeksi varsa dizinin **yakınsama mertebesi** (order of convergence) $q \ge 1$'dir:
 $$ \lvert e_{n+1} \rvert \le C \lvert e_n \rvert^q \qquad \text{şu değerlerin her biri için: } n \ge N , $$ {#eq:num-order}
 burada $q = 1$ için $C < 1$ isteriz. Mertebe 1'e $C$ oranıyla **doğrusal yakınsama** (linear convergence), mertebe 2'ye **karesel yakınsama** (quadratic convergence) denir.
+:::
+
+::: lean def:order-of-convergence
 :::
 
 ::: example ex:num-orders (Yakınsama mertebeleri)
@@ -53,6 +56,9 @@ $$ \lvert m_n - p \rvert \le \frac{b - a}{2^{n+1}} + \frac{\eta}{\mu} . $$ {#eq:
 2. @thm:intermediate-value teoremi bir $p$ kökü verir. $[a, b]$ içinde $x < y$ için ortalama değer teoremi (@thm:mean-value), aralarında $\lvert f(y) - f(x) \rvert = \lvert f'(\xi) \rvert (y - x) \ge \mu (y - x)$ olacak biçimde bir $\xi$ verir. Dolayısıyla $f$ birebirdir ve $p$ onun tek köküdür. Madde 1'deki $c$ noktası için
 $$ \mu \lvert c - p \rvert \le \lvert f(c) - f(p) \rvert = \lvert f(c) \rvert \le \eta , $$
 yani $\lvert c - p \rvert \le \eta/\mu$ olur. $c$ ve $m_n$ ikisi de $[a_n, b_n]$ içinde olduğu için $\lvert m_n - c \rvert \le (b - a)/2^{n+1}$ olur ve üçgen eşitsizliği sınırı verir.
+:::
+
+::: lean prop:num-bisection-rounding
 :::
 
 Demek ki yuvarlamalı ikiye bölme kökü $\eta/\mu$ hatası farkıyla bulur, daha iyisini bulamaz. $[1, 2]$ üzerinde $f(x) = x^3 - x - 1$ için $f'(x) = 3x^2 - 1 \ge 2$ olur, yani $\mu = 2$'dir. `x*x*x - x - 1` ifadesindeki dört işlemin yuvarlamalarını saymak, @prop:num-rounding önermesindeki $u = 2^{-53}$ birim yuvarlama ile $\eta = 30u < 4 \cdot 10^{-15}$ sınırını verir. $[1, 2]$ içindeki çok sayıda noktada yapılan bir test, yaklaşık $11.5u$'ya kadar hatalar buldu. Böylece orta noktaların $p$'ye uzaklığı $2 \cdot 10^{-15}$ değerinin altına iner ve sonraki adımlar bu sınırı iyileştirmez. $f$'nin yalnızca hesaplanan değerlerini gören her yöntem aynı sınıra takılır.

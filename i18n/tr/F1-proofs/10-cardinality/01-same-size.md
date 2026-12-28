@@ -1,7 +1,7 @@
 ---
 title: Aynı büyüklük
 source: content/F1-proofs/10-cardinality/01-same-size.md
-source_hash: "41094eff"
+source_hash: "e07dff41"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir salonda sandalye sayısının kişi sayısına eşit olduğunu saymadan nas�
 
 ::: definition def:equinumerous (Eşgüçlü kümeler)
 $A$ ve $B$ kümeleri için bir $f \colon A \to B$ birebir örten fonksiyonu varsa bu iki kümeye **eşgüçlü** (equinumerous) veya aynı büyüklükte denir. Bunu $A \approx B$ ile yazarız.
+:::
+
+::: lean def:equinumerous
 :::
 
 $A \approx B$ olduğunu ispatlamak için bir $f \colon A \to B$ fonksiyonu bulur ve onun birebir ve örten olduğunu ispatlarsınız. Çoğu zaman bir $g \colon B \to A$ fonksiyonu bulup $g \circ f = \operatorname{id}_A$ ve $f \circ g = \operatorname{id}_B$ olduğunu kontrol etmek daha kolaydır. O zaman @thm:bijective-iff-inverse gereğince $f$ birebir örtendir. $A \not\approx B$ olduğunu ispatlamak için $A$'dan $B$'ye hiçbir fonksiyonun birebir örten olmadığını göstermelisiniz. Birebir örten olmayan tek bir fonksiyon hiçbir şey ispatlamaz.

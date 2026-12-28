@@ -1,7 +1,7 @@
 ---
 title: Yönlü çizgeler üzerine anımsatma
 source: content/D3-graph-theory/09-directed-graphs/01-dig-basics.md
-source_hash: "5af7d49c"
+source_hash: "b8e2059d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Yönlü döngüsü olmayan bir yönlü çizgeye **yönlü döngüsüz çizge** (
 
 Giriş derecesi 0 olan köşeye [kaynak]{.idx}, çıkış derecesi 0 olan köşeye [kuyu]{.idx} denir. Bir topolojik sırada ilk köşe bir kaynak, son köşe bir kuyudur.
 
-::: theorem thm:dig-topological-order (Topolojik sıralar)
+::: theorem thm:dig-topological-order (Topolojik sıralar) {lean="none: this library has only that a graph with a topological order is acyclic, not the converse"}
 Bir yönlü çizgenin ancak ve ancak döngüsüz ise bir topolojik sırası vardır.
 :::
 
@@ -47,9 +47,6 @@ Bir yönlü çizgenin ancak ve ancak döngüsüz ise bir topolojik sırası vard
 $v_1, \dots, v_n$ bir topolojik sıra olsun. Bir yönlü döngü boyunca köşenin indisi her yayda büyür, bu yüzden başlangıcına geri dönemez. Demek ki $D$ döngüsüzdür.
 
 Tersine, $D$ döngüsüz olsun ve $n \ge 1$ köşesi bulunsun. Önce $D$'nin bir kaynağı olduğunu gösterelim. İlk köşesi $u$ olan en uzun bir yönlü $P$ yolunu alın. $w$ köşesi $P$ üzerindeyse bir $wu$ yayı bir yönlü döngü kapatır. $w$ köşesi $P$ üzerinde değilse bir $wu$ yayı daha uzun bir yol verir. Dolayısıyla $u$'ya giren yay yoktur. Şimdi $n$ üzerinden tümevarım kullanın. $u$ kaynağını başa koyun. $D - u$ döngüsüzdür, bu yüzden tümevarımla bir topolojik sırası vardır ve onu $u$'dan sonra koyarız. $u$'daki her yay $u$'dan çıkar, bu yüzden ileri gider.
-:::
-
-::: lean thm:dig-topological-order
 :::
 
 İspat bir algoritmadır. Tekrar tekrar bir kaynağı çıkarır ve ancak ve ancak çizgenin bir yönlü döngüsü varsa başarısız olur. A. B. Kahn bunu 1962'de büyük projelerin ağları için verdi [@kahn1962].

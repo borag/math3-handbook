@@ -1,7 +1,7 @@
 ---
 title: Yaklaşık teğet düzlemler
 source: content/N20-geometric-measure-theory/04-rectifiable-sets/03-rcfb-tangent.md
-source_hash: "53c3ee0e"
+source_hash: "a2c295a0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Yani $\mathcal{H}^m \llcorner \eta_{x,r}(E)$ ölçüleri $r \to 0$ için $\mathc
 ::: example ex:rcfb-corner (Bir köşe)
 $E \subset \mathbb{R}^2$, başlangıcı $0$ olan, farklı yönlerde ve birbirine zıt olmayan iki ışından oluşsun. O zaman her $r$ için $\eta_{0,r}(E) = E$ olur, bu yüzden @eq:rcfb-tangent içindeki limit $E$ üzerindeki integraldir. Hiçbir doğru aynı integralleri vermez. Yani oradaki yoğunluk $1$ olduğu hâlde $E$'nin $0$ noktasında yaklaşık teğet doğrusu yoktur. Üçüncü açıklamanın karşıtı tek bir noktada yanlıştır.
 
-Köşesi olan bir eğri için, yani $x$'te farklı teğet ışınlarla biten $C^1$ sınıfından iki yay için, limit iki teğet ışın üzerindeki integraldir. Bu, bir sonraki ispatın Adım 1'inin her bir yaya uygulanmasından çıkar. Eğrinin diğer her noktasında teğet doğru vardır.
+Köşesi olan bir eğri için, yani $x$'te farklı teğet ışınlarla biten $C^1$ sınıfından iki yay için, limit iki teğet ışın üzerindeki integraldir. Bu, bir sonraki ispatın Adım 1'inin her bir yaya uygulanmasından çıkar. Eğrinin uç nokta olmayan diğer her noktasında teğet doğru vardır.
 :::
 
 ::: theorem thm:rcfb-tangent (Teğet düzlemler hemen her yerde vardır)

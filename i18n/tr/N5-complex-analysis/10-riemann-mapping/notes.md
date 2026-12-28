@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/N5-complex-analysis/10-riemann-mapping/notes.md
-source_hash: "7173b84f"
+source_hash: "731e9731"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,4 +30,4 @@ Mathlib'de [@mathlib2026], yerel düzgün yakınsaklık `TendstoLocallyUniformly
 
 ## Bağlantılar
 
-N3, Bölüm 10, Montel teoreminde kullanılan Arzelà-Ascoli teoremini ispatlar. N2, Bölüm 13, @thm:rmt-caratheodory içinde kullanılan Jordan eğri teoremini ispatlar. G1, topolojide basit bağlantılı uzayları ele alır. G6, Riemann yüzeylerini ve uniformizasyon teoremini ele alır. N7, $H(U)$ uzayını bir Fréchet uzayı olarak, yani @eq:rmt-metric gibi bir metriğe sahip tam bir metrik uzay olarak ele alır.
+N3, Bölüm 10, Montel teoreminde kullanılan Arzelà-Ascoli teoremini ispatlar. N2, Bölüm 13, @thm:rmt-caratheodory içinde kullanılan Jordan eğri teoremini ifade eder; G5, Kısım 7.6 onu ispatlar. G1, topolojide basit bağlantılı uzayları ele alır. G6, Riemann yüzeylerini ve uniformizasyon teoremini ele alır. N7, $H(U)$ uzayını bir Fréchet uzayı olarak, yani @eq:rmt-metric gibi bir metriğe sahip tam bir metrik uzay olarak ele alır.

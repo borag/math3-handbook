@@ -1,7 +1,7 @@
 ---
 title: Çizgelerde ekstremal nesneler
 source: content/D11-olympiad-combinatorics/04-extremal/02-xtr-graphs.md
-source_hash: "0edf9d30"
+source_hash: "68236b18"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $v_0$'ın her komşusu $P$ yolunun üzerindedir.
 
 ::: proof
 $w$, $v_0$'ın $P$ üzerinde olmayan bir komşusu olsun. O zaman $w v_0 v_1 \dots v_m$, $m + 1$ ayrıtlı ve $P$'den daha uzun bir yoldur. Bu, $P$'nin seçimiyle çelişir.
+:::
+
+::: lean lem:xtr-end
 :::
 
 Lemma, derecelerle ilgili bir koşulu uzun bir yola ya da uzun bir [[graph-cycle|döngüye]] dönüştürür. Her köşenin derecesi en az $d$ ise $v_0$'ın en az $d$ komşusu vardır ve hepsi $v_1, \dots, v_m$ arasındadır. Yani $m \ge d$ olur ve $G$'nin en az $d$ ayrıtlı bir yolu vardır. Komşular ayrıca döngüleri de kapatır, @fig:xtr-longest-path bunu gösteriyor.

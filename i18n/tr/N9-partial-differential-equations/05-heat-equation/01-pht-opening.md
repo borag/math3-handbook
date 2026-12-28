@@ -1,7 +1,7 @@
 ---
 title: "Bir mürekkep damlası"
 source: content/N9-partial-differential-equations/05-heat-equation/01-pht-opening.md
-source_hash: "0f3f4fa9"
+source_hash: "7a40007e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ N8 onu Fourier dönüşümüyle bulur (@def:fpde-heat-kernel) ve onun çember ü
 (a) $n = 1$ ve $t = \frac14, 1, 4$ için $K_t(x)$ çekirdeği. (b) $\sqrt t \, K_t(x)$'in $\frac{x}{\sqrt t}$ üzerinde çizilmesiyle elde edilen aynı üç eğri. Bunlar tek bir eğridir: $(4\pi)^{-1/2} e^{-y^2/4}$ profili. İşaretler üç eğrinin değerleridir.
 :::
 
-::: proposition prop:pht-kernel (Isı çekirdeği)
+::: proposition prop:pht-kernel (Isı çekirdeği) {lean="none: this library has only that the kernel is positive with integral `1`, not the heat equation or the rule for `K_s * K_t`"}
 1. $K_t(x)$ pozitiftir ve $\mathbb{R}^n \times (0, \infty)$ üzerinde her mertebeden sürekli kısmi türevleri vardır. Orada $u_t = \Delta u$ denklemini çözer.
 2. Her $t > 0$ için $\int_{\mathbb{R}^n} K_t(x) \, dx = 1$ ve $\int_{\mathbb{R}^n} |x|^2 K_t(x) \, dx = 2nt$'dir.
 3. Her $\delta > 0$ için, $t \to 0$ iken $\int_{|x| > \delta} K_t(x) \, dx \to 0$ olur.
@@ -56,9 +56,6 @@ Madde 2. $x = \sqrt{4t} \, z$ değişken değiştirmesi, @prop:cvar-gaussian ger
 Madde 3. $|x| > \delta$ üzerinde $1 \le \frac{|x|^2}{\delta^2}$'dir, dolayısıyla 2. madde gereğince integral en çok $\frac{2nt}{\delta^2}$'dir.
 
 Madde 4. @thm:ftr-gaussian ve ölçek değiştirme kuralı (@prop:ftr-rules) gereğince $K_t$'nin Fourier dönüşümü $e^{-4\pi^2 t |\xi|^2}$'dir. Dönüşüm evrişimleri çarpımlara çevirir (@thm:ftr-convolution), dolayısıyla iki tarafın da dönüşümü $e^{-4\pi^2 (s + t) |\xi|^2}$'dir. @cor:ftr-injective gereğince hemen her yerde eşittirler ve ikisi de süreklidir. @exr:pht-semigroup dönüşüm kullanmayan bir ispat verir.
-:::
-
-::: lean prop:pht-kernel
 :::
 
 4\. madde gereğince, önce $s$ süresince, sonra $t$ süresince yayılan bir damla $s + t$ süresince yayılmıştır. 3\. madde gereğince küçük zamanlarda mürekkebin hemen hemen tamamı $0$'ın yakınındadır. Demek ki $K_t$, damlanın benzerlik çözümüdür.

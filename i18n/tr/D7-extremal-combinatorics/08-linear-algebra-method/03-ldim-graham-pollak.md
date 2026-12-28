@@ -1,7 +1,7 @@
 ---
 title: Graham ve Pollak teoremi
 source: content/D7-extremal-combinatorics/08-linear-algebra-method/03-ldim-graham-pollak.md
-source_hash: "04449b7b"
+source_hash: "7ee1631b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Gerçek sayıların karelerinin bir toplamı 0 ise bu sayıların hepsi 0'dır. 
 İspat denklemleri sayar, bu yüzden her biklik için bir denklem yeterlidir. Yalnızca $X_k$ kenarını kullanır. Son adım sıralı bir cisim gerektirir: $\mathbb{F}_2$ üzerinde sıfırdan farklı bir vektör için $\sum x_i^2 = 0$ olabilir.
 
 ::: pitfall pit:ldim-odd-cover (Tek bir kez olması gerekir)
-Her ayrıtın tek bir biklikte değil, tek sayıda biklikte olması gerektiğini varsayalım. O zaman @eq:ldim-tverberg yalnızca modulo 2 geçerlidir ve $n - 1$ sınırı geçerli olmaz. @exr:ldim-odd-cover alıştırmasının gösterdiği gibi, $K_8$'in sekiz köşesi bu şekilde 4 biklikle örtülebilir. Her ayrıtın en az bir biklikte olması gerekiyorsa, $\lceil \log_2 n \rceil$ biklik yeterlidir. Köşeleri 0 ve 1'lerden oluşan kelimeler olarak yazın ve $k$ bikliği, $k$ konumunda farklı olan kelimeleri birleştirsin.
+Her ayrıtın tek bir biklikte değil, tek sayıda biklikte olması gerektiğini varsayalım. O zaman @eq:ldim-tverberg yalnızca modulo 2 geçerlidir ve $n - 1$ sınırı geçerli olmaz. @exr:ldim-odd-cover alıştırmasının gösterdiği gibi, $K_8$'in ayrıtları bu şekilde 4 biklikle örtülebilir. Her ayrıtın en az bir biklikte olması gerekiyorsa, $\lceil \log_2 n \rceil$ biklik yeterlidir. Köşeleri 0 ve 1'lerden oluşan kelimeler olarak yazın ve $k$ bikliği, $k$ konumunda farklı olan kelimeleri birleştirsin.
 :::
 
 Teoremin ifadesinde yalnızca doğal sayılar vardır, ama en iyi bilinen kısa ispatlar doğrusal cebir kullanır. Graham ve Pollak bu soruya telefon ağlarından ulaştı. Bir çizgenin her köşesine, iki köşenin uzaklığı iki adresten okunabilecek şekilde bir adres vermek istiyorlardı. $K_n$ için $m$ harfli böyle adresler, $m$ biklik ile aynı şeydir.

@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N7-functional-analysis/04-hahn-banach/exercises.md
-source_hash: "3d295c30"
+source_hash: "be2e7883"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -74,6 +74,9 @@ $\ell^\infty$ üzerindeki şu dönüşümlerden hangileri alt doğrusaldır? Her
 
 ::: exercise exr:hahn-lean {level=2 lean=true}
 Lean'de Mathlib ile `E` gerçek bir normlu uzay olsun. `x ≠ 0` olan her `x : E` için, @thm:hahn-norming teoremindeki gibi, `‖g‖ = 1` ve `g x = ‖x‖` olan bir `g : StrongDual ℝ E` fonksiyoneli olduğunu ispatlayın. Sonra, @cor:hahn-separates-points sonucundaki gibi, iki farklı `x ≠ y` noktası için `g x ≠ g y` olan bir `g` fonksiyoneli olduğunu ispatlayın.
+:::
+
+::: lean exr:hahn-lean
 :::
 
 ::: exercise exr:hahn-minimal-sublinear {level=3}

@@ -1,7 +1,7 @@
 ---
 title: Üst limit ve alt limit
 source: content/N1-calculus/03-completeness/05-cpl-limsup.md
-source_hash: "234fcb4e"
+source_hash: "58601340"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,9 +21,15 @@ Sınırlı bir $(a_n)$ dizisinin **üst limit**i (limit superior) şudur:
 $$ \limsup_{n \to \infty} a_n = \lim_{n \to \infty} \sup \{ a_k : k \ge n \} = \inf_{n \ge 1} \sup \{ a_k : k \ge n \} . $$
 :::
 
+::: lean def:limsup
+:::
+
 ::: definition def:liminf (Alt limit)
 Sınırlı bir $(a_n)$ dizisinin **alt limit**i (limit inferior) şudur:
 $$ \liminf_{n \to \infty} a_n = \lim_{n \to \infty} \inf \{ a_k : k \ge n \} = \sup_{n \ge 1} \inf \{ a_k : k \ge n \} . $$
+:::
+
+::: lean def:liminf
 :::
 
 Her tanımdaki ikinci biçim @thm:monotone-convergence ile elde edilir: azalan bir dizi infimumuna, artan bir dizi supremumuna yakınsar. Her $n$ için $I_n \le S_n$ olduğundan @prop:limit-preserves-le, $\liminf a_n \le \limsup a_n$ eşitsizliğini verir.
@@ -80,6 +86,9 @@ $L = \limsup a_n$ olsun. $n_1 < n_2 < \dots$ indislerini adım adım seçeriz. $
 $a_{n_k} \to x$ ise her $k$ için $I_{n_k} \le a_{n_k} \le S_{n_k}$ olur. $(S_{n_k})$ ve $(I_{n_k})$ alt dizileri, @prop:cpl-subsequence-limit gereğince sırasıyla $\limsup a_n$ ve $\liminf a_n$ değerlerine yakınsar. Eşitsizlikleri @prop:limit-preserves-le verir.
 :::
 
+::: lean prop:cpl-limsup-subsequence
+:::
+
 Böylece $\limsup a_n$, yakınsak alt dizilerin limitlerinin en büyüğüdür, $\liminf a_n$ ise en küçüğüdür. Bu önerme @thm:bolzano-weierstrass için üçüncü bir ispat verir ve bu ispat limiti adlandırır.
 
 ::: proposition prop:cpl-converges-iff-equal (Üst limit ve alt limit ile yakınsaklık)
@@ -88,6 +97,9 @@ Sınırlı bir $(a_n)$ dizisi ancak ve ancak $\limsup a_n = \liminf a_n$ ise yak
 
 ::: proof
 $\limsup a_n = \liminf a_n = L$ ise $I_n \le a_n \le S_n$ olur ve dıştaki iki dizi de $L$'ye yakınsar. Böylece @thm:squeeze gereğince $a_n \to L$ olur. $a_n \to L$ ise bütün dizi, kendisinin $L$'ye yakınsayan bir alt dizisidir ve @prop:cpl-subsequence-limit gereğince her alt dizi $L$'ye yakınsar. @prop:cpl-limsup-subsequence gereğince $\limsup a_n$ ve $\liminf a_n$ sayıları alt dizilerin limitleridir, dolayısıyla ikisi de $L$'ye eşittir.
+:::
+
+::: lean prop:cpl-converges-iff-equal
 :::
 
 Üstten sınırlı olmayan bir dizi için $\limsup a_n = \infty$, alttan sınırlı olmayan bir dizi için $\liminf a_n = -\infty$ yazarız. Bu uzlaşımlarla her dizinin bir üst limiti ve bir alt limiti vardır. Bölüm 4'teki kök testi (@prop:ser-root-test), $\sqrt[n]{a_n}$ dizisinin limitini ister. Test, bu limitin yerine $\limsup \sqrt[n]{a_n}$ konduğunda da geçerlidir, bu yüzden köklerin limiti olmadığında da karar verir. İspat @exr:cpl-root-test-limsup alıştırmasında istenir.

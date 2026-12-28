@@ -1,7 +1,7 @@
 ---
 title: Normal akımlar
 source: content/N20-geometric-measure-theory/08-currents/05-curr-normal.md
-source_hash: "7f853ea1"
+source_hash: "da198d82"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Demek ki $u_\varepsilon$ fonksiyonları $L^1(W)$ içinde sınırlıdır ve $|Du_
 *Sınır.* Şimdi @eq:curr-boundary-variation eşitliğindeki supremumun içinde $\int_V u \operatorname{div} X \, dx$ vardır. Bu, $|Du|(V)$'nin tanımıdır. $\lVert \partial T \rVert$ ve $|Du|$ Radon ölçüleri açık kümelerde aynı değeri alır, dolayısıyla eşittir. Son iddia $\mathbf{M}(T) = \int_U |u| \, dx$ ve $\mathbf{M}(\partial T) = |Du|(U)$ demektir.
 :::
 
-Demek ki $\partial([\![U]\!] \llcorner u)$, $u$'nun formlar dilindeki türevidir. $u = \mathbf{1}_E$ için bunun $V$ içindeki kütlesi, $E$'nin $V$ içindeki çevresidir. Sınır $0$ ise fonksiyonun türevi yoktur.
+Demek ki $\partial([\![U]\!] \llcorner u)$, $u$'nun formlar dilindeki türevidir. $u = \mathbf{1}_E$ için bunun $V$ içindeki kütlesi, $E$'nin $V$ içindeki çevresidir. Sınır $0$ ise fonksiyonun türevi $0$'dır.
 
 ::: corollary cor:curr-constancy (Sabitlik teoremi) {lean="none: Mathlib has no currents"}
 $U$ bağlantılı olsun ve $T \in \mathcal{D}_n(U)$ için $\partial T = 0$ olsun. O zaman bir $c$ gerçek sayısı için $T = c \, [\![U]\!]$ olur. Kütlenin sonlu olduğu varsayılmaz.

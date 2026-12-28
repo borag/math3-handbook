@@ -1,7 +1,7 @@
 ---
 title: Yeterlilik
 source: content/P2-statistics/03-point-estimation/05-pest-sufficiency.md
-source_hash: "fe11ae74"
+source_hash: "27e3489c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Bu, $\lambda$'ya bağlı değildir, dolayısıyla $T$ yeterlidir. Toplam verildi
 
 Bir koşullu dağılımı hesaplamak zahmetlidir. Sıradaki teorem, ortak kütle ya da yoğunluk fonksiyonuna bakarak yeterli istatistikleri bulur.
 
-::: theorem thm:pest-factorization (Çarpanlara ayırma teoremi)
+::: theorem thm:pest-factorization (Çarpanlara ayırma teoremi) {lean="none: this library has it only for a finite sample space, not for a countable one or for densities"}
 Modelin, sayılabilir bir örnek uzayda $f(x; \theta)$ kütle fonksiyonları olsun. $T = t(X)$ istatistiği ancak ve ancak şu eşitliği sağlayan $g$ ve $h$ fonksiyonları varsa $\theta$ için yeterlidir:
 $$ f(x; \theta) = g\big(t(x); \theta\big) \, h(x) \qquad \text{şu değerlerin her biri için: } x \text{ ve } \theta . $$
 Aynısı, $\mathbb{R}^n$ üzerinde $f(x; \theta)$ yoğunluklarına sahip bir model için de geçerlidir. Bu durumda koşul hemen her $x$ için aranır.
@@ -55,9 +55,6 @@ Bu ifade $\theta$'ya bağlı değildir. Demek ki $T$ yeterlidir.
 Tersine, $T$'nin yeterli olduğunu varsayalım ve $q(x) = P_\theta(X = x \mid T = t(x))$ olsun. Bu, $P_\theta(T = t(x)) > 0$ olan bütün $\theta$ için aynıdır. $g(s; \theta) = P_\theta(T = s)$ ve $h(x) = q(x)$ alın. Bütün $\theta$ için $P_\theta(T = t(x)) = 0$ ise $h(x) = 0$ alın. $P_\theta(T = t(x)) > 0$ ise şu geçerlidir:
 $$ f(x; \theta) = P_\theta(X = x, \ T = t(x)) = P_\theta(T = t(x)) \, q(x) = g(t(x); \theta) \, h(x) . $$
 $P_\theta(T = t(x)) = 0$ ise $f(x; \theta) = 0$ ve $g(t(x); \theta) = 0$ olur, yani iki taraf da 0'dır.
-:::
-
-::: lean thm:pest-factorization
 :::
 
 Yoğunluklar için ispat, olasılığı 0 olan olaylar verilmişken koşullu dağılımlara ihtiyaç duyar ve biz onu vermiyoruz. Çarpanlara ayırma, yeterli istatistikleri ortak yoğunluğun formülünden okumamızı sağlar.

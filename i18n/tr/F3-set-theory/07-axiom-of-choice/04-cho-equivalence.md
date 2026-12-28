@@ -1,7 +1,7 @@
 ---
 title: Denklik
 source: content/F3-set-theory/07-axiom-of-choice/04-cho-equivalence.md
-source_hash: "bc5b6ddd"
+source_hash: "3f58613f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $A$ bir küme olsun ve $h(A)$, @thm:crd-hartogs ile verilen Hartogs sayısı ols
 
 İspat, seçim gerektirmeyen Hartogs teoremini kullanır. Hartogs, seçimsiz Zermelo aksiyomlarında çalıştı ve makalesi bu ispatı verir [@hartogs1915].
 
-::: theorem thm:cho-equivalence (Seçim, iyi sıralama, Zorn ve karşılaştırılabilirlik)
+::: theorem thm:cho-equivalence (Seçim, iyi sıralama, Zorn ve karşılaştırılabilirlik) {lean="none: Lean always has the axiom of choice, so an equivalence over ZF has no Lean form, and each statement is a theorem of Lean"}
 ZF üzerinde şu önermeler denktir.
 
 1. Seçim aksiyomu.
@@ -42,9 +42,6 @@ ZF üzerinde şu önermeler denktir.
 4'ten 2'nin çıkması @prop:cho-comparability ile gösterilir.
 
 Böylece 1, 2 ve 4 denktir ve 3, 1'e denktir. Bu, @fig:cho-opening içindeki bütün okları ispatlar.
-:::
-
-::: lean thm:cho-equivalence
 :::
 
 3'ten 1'in çıktığının ispatında “bir $x \in X$ seçin” adımı tek bir kümeden tek bir seçimdir ve hiçbir aksiyom gerektirmez (Kısım 7.1). Zorn lemması, sonsuz sayıda seçimi bir seferde yapar.

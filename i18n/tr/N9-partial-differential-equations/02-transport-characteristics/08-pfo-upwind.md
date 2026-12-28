@@ -1,7 +1,7 @@
 ---
 title: "Rüzgâr yönlü şema"
 source: content/N9-partial-differential-equations/02-transport-characteristics/08-pfo-upwind.md
-source_hash: "e3d2b1af"
+source_hash: "112e1b0f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ U_j^{k+1} = (1 - \lambda) U_j^k + \lambda U_{j-1}^k , \qquad U_j^0 = g(jh) \q
 
 Courant sayısı, rüzgârın bir zaman adımında aldığı, $h$ uzunluğundaki hücrelerle ölçülen yoldur. $0 \le \lambda \le 1$ için yeni değer, iki eski değerin $1 - \lambda$ ve $\lambda$ ağırlıklarıyla bir ortalamasıdır. Bunun geometrik bir nedeni vardır. Kesin çözüm, $jh$'deki değeri eski zamanın $jh - b\tau = (j - \lambda)h$ noktasından alır. $0 \le \lambda \le 1$ için bu nokta iki ızgara noktasının arasındadır ve şema oradaki değeri doğrusal interpolasyonla okur.
 
-::: theorem thm:pfo-upwind (Rüzgâr yönlü şemanın yakınsaklığı)
+::: theorem thm:pfo-upwind (Rüzgâr yönlü şemanın yakınsaklığı) {lean="none: this library has only the bounds of the computed values, not the error bound"}
 $b > 0$, $h > 0$ ve $\tau > 0$ olsun ve $\lambda = \frac{b\tau}{h}$ olmak üzere $0 < \lambda \le 1$ olsun. $g$, $\mathbb{R}$ üzerinde sınırlı bir fonksiyon olsun.
 
 1. Hesaplanan bütün değerler $\inf g \le U_j^k \le \sup g$'yi sağlar.
@@ -42,9 +42,6 @@ $1 - \lambda$ ve $\lambda$ ile çarpıp toplayın. $g'(z)$'li terimler sadeleşi
 $$ \big| (1 - \lambda) u_j^k + \lambda u_{j-1}^k - u_j^{k+1} \big| \le \tfrac12 \lambda (1 - \lambda) \big( \lambda + (1 - \lambda) \big) h^2 M = \tfrac12 \lambda (1 - \lambda) h^2 M . $$
 
 Adım 3, toplam. $E_j^k = U_j^k - u_j^k$ hatası, $r = \frac12 \lambda(1 - \lambda)h^2 M$ ile Adım 1'in indirgeme bağıntısını sağlar ve $E_j^0 = 0$'dır. @eq:pfo-stability gereğince $\sup_j |E_j^k| \le kr$ olur. $k\lambda h = kb\tau = bt_k$ olduğundan bu, @eq:pfo-upwind-error eşitsizliğidir. $1 - \lambda \le 1$ ve $h \le \tau + h$ olduğundan $C$'li sınır çıkar.
-:::
-
-::: lean thm:pfo-upwind
 :::
 
 İspatın, bir ızgara yöntemi için her yakınsaklık ispatında geri gelen iki parçası vardır. Şema kesin çözüm için neredeyse sağlanır (Adım 2) ve hataları büyütmez (Adım 1). İkinci parça şemanın kararlılığıdır ve $\lambda \le 1$ orada kullanılmıştır.

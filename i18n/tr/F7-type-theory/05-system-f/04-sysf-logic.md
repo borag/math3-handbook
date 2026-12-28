@@ -1,7 +1,7 @@
 ---
 title: "Tipler olarak ikinci mertebeden mantık"
 source: content/F7-type-theory/05-system-f/04-sysf-logic.md
-source_hash: "047c180c"
+source_hash: "f5f32559"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,7 @@ Her tanım, bağlacın ne işe yaradığını söyler. $A \vee B$'nin bir ispat�
 
 ::: proposition prop:sysf-connectives (Tanımlanan bağlaçlar)
 Bu tanımlarla $\wedge$, $\vee$, $\bot$ ve $\exists$ bağlaçlarının giriş ve eleme kuralları F sisteminde türetilebilir. Terimlerle:
+
 1. $\Gamma \vdash M : A$ ve $\Gamma \vdash N : B$ ise $\Gamma \vdash \Lambda X.\lambda k{:}A \to B \to X.k\,M\,N : A \wedge B$ olur. $\Gamma \vdash P : A \wedge B$ ise $\Gamma \vdash P\,[A]\,(\lambda a{:}A.\lambda b{:}B.a) : A$ olur, $B$ için de aynı biçimde.
 2. $\Gamma \vdash M : A$ ise $\Gamma \vdash \Lambda X.\lambda f{:}A \to X.\lambda g{:}B \to X.f\,M : A \vee B$ olur, $B$ için de aynı biçimde. $\Gamma \vdash P : A \vee B$, $\Gamma, x : A \vdash N_1 : C$ ve $\Gamma, y : B \vdash N_2 : C$ ise $\Gamma \vdash P\,[C]\,(\lambda x{:}A.N_1)\,(\lambda y{:}B.N_2) : C$ olur.
 3. $\Gamma \vdash P : \bot$ ise $\Gamma \vdash P\,[C] : C$ olur.

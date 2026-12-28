@@ -1,7 +1,7 @@
 ---
 title: Tanjant ve arktanjant
 source: content/N1-calculus/16-elementary-functions/07-elem-tan-arctan.md
-source_hash: "ba733b56"
+source_hash: "644c1197"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Tanjant, orijinden çemberin $(\cos t, \sin t)$ noktasına çizilen doğrunun e�
 $\cos x \ne 0$ olan, yani $x \ne \pi/2 + k\pi$ olan bütün gerçek $x$ için tanımlanan $\tan x = \dfrac{\sin x}{\cos x}$ fonksiyonuna **tanjant** (tangent) denir.
 :::
 
+::: lean def:tan
+:::
+
 @eq:elem-periodic ile $\tan(x + \pi) = (-\sin x)/(-\cos x) = \tan x$ olur, yani tanjantın periyodu $\pi$'dir. Onu bir periyot üzerinde, $(-\pi/2, \pi/2)$ aralığında inceleriz. Bölüm kuralından ve @prop:sin-sq-add-cos-sq sonucundan,
 $$ \tan' x = \frac{\cos x \cos x - \sin x \cdot (-\sin x)}{\cos^2 x} = \frac{1}{\cos^2 x} = 1 + \tan^2 x . $$ {#eq:elem-tan-derivative}
 Böylece $\tan' > 0$ olur ve tanjant $(-\pi/2, \pi/2)$ üzerinde kesin artandır. $x$ soldan $\pi/2$'ye yakınsarken $\sin x \to 1$ olur ve $\cos x$ pozitif değerlerle $0$'a yakınsar, bu yüzden $\tan x \to \infty$ olur. Aynı biçimde $x$ sağdan $-\pi/2$'ye yakınsarken $\tan x \to -\infty$ olur. @thm:intermediate-value ile $(-\pi/2, \pi/2)$ aralığının görüntüsü $\mathbb{R}$'nin tamamıdır.
@@ -20,6 +23,9 @@ $\pi/4$ noktasında sinüs ve kosinüs eşittir: @eq:elem-quarter-turn ile $\sin
 
 ::: definition def:arctan (Arktanjant)
 Tanjantın $(-\pi/2, \pi/2)$ üzerindeki tersi olan $\arctan : \mathbb{R} \to (-\pi/2, \pi/2)$ fonksiyonuna **arktanjant** (arctangent) denir: $\arctan y$, $\tan x = y$ olan ve $(-\pi/2, \pi/2)$ içinde bulunan tek $x$ değeridir.
+:::
+
+::: lean def:arctan
 :::
 
 @thm:continuous-inverse ile arktanjant sürekli ve kesin artandır. @thm:inverse-derivative ve @eq:elem-tan-derivative ile,

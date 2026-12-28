@@ -1,7 +1,7 @@
 ---
 title: Satranç tahtası boyaması
 source: content/D11-olympiad-combinatorics/08-colouring-tiling/01-tile-chessboard.md
-source_hash: "98654f0e"
+source_hash: "ad56346b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu bölümdeki bir tahta, kareli kâğıt üzerine çizilir. Kâğıdın kareler
 
 ::: definition def:tile-tiling (Döşeme)
 Tahta, hücrelerden oluşan sonlu bir kümedir. Şekil de hücrelerden oluşan sonlu bir kümedir. Bir şeklin karosu, o şeklin başka bir yere taşınmış, problem izin veriyorsa döndürülmüş ya da yansıtılmış bir kopyasıdır. Bir şekil kümesi verilsin. Bu şekillerin $B$'nin alt kümesi olan, ikişer ikişer ayrık olan ve birlikte $B$'yi örten karolarından oluşan bir kümeye, $B$ tahtasının bu şekillerle bir **döşeme**si (tiling) denir.
+:::
+
+::: lean def:tile-tiling
 :::
 
 Yani bir döşemenin karoları tahtanın bir [[partition|bölüntüsünü]] oluşturur. Domino, bir kenarı ortak iki hücreden oluşan bir şekildir ve domino döşemesi, iki yönden herhangi birinde duran dominolarla yapılan bir döşemedir. $B$ tahtasının ızgara çizgesinin köşeleri $B$'nin hücreleridir ve bir kenarı ortak olan iki hücre arasında bir ayrıt vardır. $B$'nin bir domino döşemesi, bu çizgenin bir [[perfect-matching|mükemmel eşlemesi]] ile aynı şeydir. Her domino, eşlemenin bir ayrıtıdır.

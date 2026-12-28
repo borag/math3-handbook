@@ -1,7 +1,7 @@
 ---
 title: "Sonuçlar"
 source: content/N12-spectral-theory/09-min-max/03-mmax-consequences.md
-source_hash: "3df0efec"
+source_hash: "42387df8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $N(\lambda, A)$, bütün $u \in L$, $u \ne 0$ için $q(u) < \lambda \lVert u \rV
 :::
 
 ::: proof
-Supremuma $d$ diyelim. $L$ böyle bir alt uzay ve $\dim L > N(\lambda, A)$ ise, @thm:mmax-min-max ispatındaki gibi, $L$ üzerindeki $u \mapsto E((-\infty, \lambda)) u$ dönüşümünün bir çekirdeği vardır ve onun içindeki bir $u \ne 0$ için, @eq:mmax-form-measure gereğince, $q(u) \ge \lambda \lVert u \rVert^2$'dir. Demek ki $d \le N(\lambda, A)$'dır. Tersine, $L$, $\operatorname{ran} E((-\infty, \lambda))$'nın sonlu boyutlu bir alt uzayı olsun. $u \in L$ için $\mu_u$ ölçüsü $[m, \lambda)$ üzerinde taşınır, dolayısıyla $u \in D(A)$'dır ve $u \ne 0$ için
+Supremuma $d$ diyelim. $L$ böyle bir alt uzay ve $\dim L > N(\lambda, A)$ ise, @thm:mmax-min-max ispatındaki gibi, $L$ üzerindeki $u \mapsto E((-\infty, \lambda)) u$ dönüşümünün sıfırdan farklı bir çekirdeği vardır ve onun içindeki bir $u \ne 0$ için, @eq:mmax-form-measure gereğince, $q(u) \ge \lambda \lVert u \rVert^2$'dir. Demek ki $d \le N(\lambda, A)$'dır. Tersine, $L$, $\operatorname{ran} E((-\infty, \lambda))$'nın sonlu boyutlu bir alt uzayı olsun. $u \in L$ için $\mu_u$ ölçüsü $[m, \lambda)$ üzerinde taşınır, dolayısıyla $u \in D(A)$'dır ve $u \ne 0$ için
 $$ \lambda \lVert u \rVert^2 - q(u) = \int_{[m, \lambda)} (\lambda - t) \, d\mu_u(t) > 0 , $$
 çünkü integrali alınan fonksiyon pozitiftir ve $\mu_u \ne 0$'dır. Demek ki $d \ge \dim L$ ve $d \ge N(\lambda, A)$'dır; $N(\lambda, A) = \infty$ iken de böyledir.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Enerji ve Frostman lemması
 source: content/N20-geometric-measure-theory/05-densities-marstrand/06-mdns-frostman.md
-source_hash: "32575cc0"
+source_hash: "ee6b3fbd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ $A \subset \mathbb{R}^n$ kompakt olsun. O zaman $\dim_H A$, $0 < \mu(A) < \infty
 :::
 
 ::: proof
-Böyle bir ölçü için $I_s(\mu) < \infty$ ise @lem:mdns-energy gereğince $\mathcal{H}^s(A) \ge \mathcal{H}^s_\infty(A) > 0$ olur, dolayısıyla $\dim_H A \ge s$ olur. Tersine, $0 < s < \dim_H A$ olsun ve $s < t < \dim_H A$ olan bir $t$ seçin. O zaman $\mathcal{H}^t(A) > 0$ olur ve @thm:mdns-frostman, $A$ üzerinde $\mu(\overline{B}(x, r)) \le r^t$ olan bir ölçü verir. @lem:mdns-energy içindeki ilk madde gereğince bu ölçünün $s$-enerjisi sonludur.
+Böyle bir ölçü için $I_s(\mu) < \infty$ ise @lem:mdns-energy gereğince $\mathcal{H}^s(A) \ge \mathcal{H}^s_\infty(A) > 0$ olur, dolayısıyla $\dim_H A \ge s$ olur. Tersine, $0 < s < \dim_H A$ olsun ve $s < t < \dim_H A$ olan bir $t$ seçin. O zaman $\mathcal{H}^t(A) > 0$ olur ve @thm:mdns-frostman, $A$ üzerinde $\mu(\overline{B}(x, r)) \le r^t$ olan, sıfırdan farklı bir ölçü verir. @lem:mdns-energy içindeki ilk madde gereğince bu ölçünün $s$-enerjisi sonludur.
 :::
 
 $s = \dim_H A$ değerinin kendisi için sonlu bir $s$-enerjisi yalnızca $\mathcal{H}^s(A) = \infty$ ise mümkündür (@exr:mdns-infinite-measure).

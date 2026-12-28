@@ -1,7 +1,7 @@
 ---
 title: Zaman hiyerarşisi teoremi
 source: content/D14-computational-complexity/01-time-hierarchy/05-tihi-hierarchy.md
-source_hash: "e5737195"
+source_hash: "6a878c59"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ reviewed_by: ""
 Bu küme hiç karar verilebilir değildir. Zaman üzerine bir teorem için köşegen makinesi her makineyi bir saatle çalıştırır ve yalnızca cevap zamanında gelirse karşıt cevabı verir.
 
 ::: theorem thm:tihi-time-hierarchy (Zaman hiyerarşisi) {lean="none: Mathlib has no time classes"}
-$f, g \colon \mathbb{N} \to \mathbb{N}$ fonksiyonları için $f(n) \geq n + 1$ olsun. $g$ zaman kurulabilir olsun ve $f(n) \log f(n) = o(g(n))$ olsun. O zaman $\mathrm{DTIME}(f) \subsetneq \mathrm{DTIME}(g)$ olur. Buna [[time-hierarchy-theorem|**zaman hiyerarşisi teoremi**]] (time hierarchy theorem) denir.
+$f, g \colon \mathbb{N} \to \mathbb{N}$ fonksiyonları için $f(n) \geq n + 1$ olsun. $g$ zaman kurulabilir olsun ve $f(n) \log f(n) = o(g(n))$ olsun. O zaman $\mathrm{DTIME}(f) \subsetneq \mathrm{DTIME}(g)$ olur. Buna **zaman hiyerarşisi teoremi** (time hierarchy theorem) denir.
 :::
 
 ::: proof
@@ -40,7 +40,7 @@ $D$ de bir makinedir, dolayısıyla kendisinin de $w = u10^j$ kodları vardır. 
 
 ::: definition def:tihi-exp (Üstel zaman) {lean="none: Mathlib has no time classes"}
 $$ \mathrm{E} = \bigcup_{c \geq 1} \mathrm{DTIME}(2^{cn}) , \qquad \mathrm{EXP} = \bigcup_{k \geq 1} \mathrm{DTIME}(2^{n^k}) . $$
-Bir $p$ polinomu için bir makinenin $2^{p(n)}$ zamanda karar verdiği kümelerin sınıfına [[complexity-class-exp|**EXP sınıfı**]] (class EXP) denir.
+Bir $p$ polinomu için bir makinenin $2^{p(n)}$ zamanda karar verdiği kümelerin sınıfına **EXP sınıfı** (class EXP) denir.
 :::
 
 $\mathrm{E}$ sınıfı $\mathrm{EXP}$ sınıfından küçüktür (@exr:tihi-e-exp). $\mathrm{EXP}$ polinom zamanda indirgemeler altında kapalıdır, çünkü $p$ ve $q$ polinomları için $2^{q(p(n))}$ yine bu biçimde bir sınırdır. Ama $\mathrm{E}$ kapalı değildir (@exr:tihi-e-not-closed).

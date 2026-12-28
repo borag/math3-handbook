@@ -1,7 +1,7 @@
 ---
 title: Sonraki adım
 source: content/P1-probability/99-back/02-p1-where-next.md
-source_hash: "6c79bf26"
+source_hash: "d280d347"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ N6 Ölçü Lebesgue integralini kurar ve yazılmıştır. Kısımlarından on bi
 
 ## Daha sonra
 
-Bazı kitaplar bu kitabı P2 ya da P3 aracılığıyla gerektirir. D4 Olasılıksal Yöntem yazılmıştır. Bir nesnenin var olduğunu, rastgele bir nesne seçerek ispatlar. Bölüm 4'ün birinci ve ikinci momentlerini, Kısım 2.5'in Borel ve Cantelli lemmalarını ve Kısım 10.3'ün sınırlarını kullanır. D3 Çizge Teorisi'ni ve P3'ü gerektirir. C5 Veri Analizi yazılmıştır ve P2'yi gerektirir. P4 Stokastik Süreçler, P3'ten sonra Bölüm 12'yi, yeniden ölçeklenmiş bir rastgele yürüyüşün dağılımda Brown hareketine yakınsadığını söyleyen Donsker teoremine kadar sürdürecektir.
+Bazı kitaplar bu kitabı P2 ya da P3 aracılığıyla gerektirir. D4 Olasılıksal Yöntem yazılmıştır. Bir nesnenin var olduğunu, rastgele bir nesne seçerek ispatlar. Bölüm 4'ün birinci ve ikinci momentlerini, Kısım 2.5'in Borel ve Cantelli lemmalarını ve Kısım 10.3'ün sınırlarını kullanır. D3 Çizge Teorisi'ni ve P3'ü gerektirir. C5 Veri Analizi yazılmıştır ve P2'yi gerektirir. P4 Stokastik Süreçler yazılmıştır. P3'ten sonra Bölüm 12'yi, yeniden ölçeklenmiş bir rastgele yürüyüşün dağılımda Brown hareketine yakınsadığını söyleyen Donsker teoremine kadar sürdürür.
 
 ## Kitaplar
 

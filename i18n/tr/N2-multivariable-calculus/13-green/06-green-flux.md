@@ -1,7 +1,7 @@
 ---
 title: Dolaşım ve akı
 source: content/N2-multivariable-calculus/13-green/06-green-flux.md
-source_hash: "c7473a1e"
+source_hash: "36513161"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,16 +45,13 @@ $$ \operatorname{div} \mathbf{F} = \frac{\partial P}{\partial x} + \frac{\partia
 ::: lean def:divergence-plane
 :::
 
-::: proposition prop:green-flux-form (Akı biçiminde Green teoremi)
+::: proposition prop:green-flux-form (Akı biçiminde Green teoremi) {lean="none: this library has only the case of a rectangle, not of a general region"}
 $D$ ve $\mathbf{F} = (P, Q)$, @thm:green-general içindeki gibi olsun ve $\mathbf{n}$, $\partial D$ eğrisinin $D$ bölgesinden dışarı bakan birim normali olsun. O zaman şu eşitlik sağlanır:
 $$ \int_{\partial D} \mathbf{F} \cdot \mathbf{n} \, ds = \iint_D \operatorname{div} \mathbf{F} \, dA . $$ {#eq:green-flux}
 :::
 
 ::: proof
 Green teoremini, $\mathbf{F}$ alanının saat yönünün tersine çeyrek tur döndürülmüş hâli olan $\mathbf{G} = (-Q, P)$ alanına uygulayın. Skaler rotasyoneli $\partial P / \partial x - \partial (-Q) / \partial y = \operatorname{div} \mathbf{F}$ olur ve eğrisel integrali $\int_{\partial D} -Q \, dx + P \, dy$ ifadesidir. Bu da $\mathbf{F}$ alanının $\partial D$ eğrisinden geçen akısıdır.
-:::
-
-::: lean prop:green-flux-form
 :::
 
 @fig:green-flux-boundary içindeki resimde $\mathbf{F}(x, y) = (x, y)/2$ vektör alanı bir diskin sınırından geçiyor. Diverjansı $1/2 + 1/2 = 1$ olduğundan akı, diskin alanına eşittir.

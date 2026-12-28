@@ -1,7 +1,7 @@
 ---
 title: "Girard paradoksu"
 source: content/F7-type-theory/10-universes/05-univ-girard-paradox.md
-source_hash: "1331493d"
+source_hash: "35614b72"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Yani bir sınıfın $\tau \circ \sigma$ altındaki ters görüntüsü $t$'de bul
 
 ## Paradoks
 
-::: theorem thm:univ-hurkens (Hurkens)
+::: theorem thm:univ-hurkens (Hurkens) {lean="none: this library has only a form of the argument in Lean itself, not the statement on the system λU⁻"}
 λU⁻'de, @eq:univ-hurkens-defs içindeki tanımlarla
 $$ \ell_1 = \lambda p{:}\mathcal{P}U.\,\lambda h_1{:}\Pi x{:}U.\,(\sigma\,x\,p \to p\,x).\,h_1\,\Omega\,(\lambda x{:}U.\,h_1\,(\tau\,(\sigma\,x))) $$
 $$ \ell_2 = \lambda h_0.\,h_0\,\Delta\,(\lambda x{:}U.\,\lambda h_2{:}\sigma\,x\,\Delta.\,\lambda h_3.\,h_3\,\Delta\,h_2\,(\lambda p{:}\mathcal{P}U.\,h_3\,p')) \, (\lambda p{:}\mathcal{P}U.\,h_0\,p'), $$
@@ -42,9 +42,6 @@ Dolayısıyla $\ell_2\,\ell_1 : \bot$, λU⁻'nin kapalı bir terimidir.
 Birinci tip, $\Omega$'nın her tümevarımsal sınıfta bulunduğunu söyler. $p$ bir sınıf, $h_1$ de onun tümevarımsal olduğunun ispatı olsun. O zaman $h_1\,\Omega$ için $\sigma\,\Omega\,p$'nin bir ispatı gerekir. @eq:univ-sigma-tau gereğince $\sigma\,\Omega\,p$, $\Pi x{:}U.\,\sigma\,x\,p' \to p'\,x$ ile β-eşittir ve bu, $p'$'nün tümevarımsal olduğunu söyler. Öyleyse $x : U$ ve $\sigma\,x\,p'$'nün bir ispatı olan $h$'yi alırız ve $p'\,x$'i, yani $p\,(\tau\,(\sigma\,x))$'i ispatlamamız gerekir. $h_1\,(\tau\,(\sigma\,x))$ terimi bunu, $\sigma\,(\tau\,(\sigma\,x))\,p$'nin bir ispatından çıkarır. Bu ifade, $t = \sigma\,x$ ile @eq:univ-sigma-tau gereğince $\sigma\,x\,p'$ ile β-eşittir. Böylece $h_1\,(\tau\,(\sigma\,x))$ terimi çevrim yoluyla $\sigma\,x\,p' \to p'\,x$ tipine sahiptir ve $\ell_1$ tiplenmiş olur.
 
 $\ell_2$ için $h_0$, $\Omega$'nın her tümevarımsal sınıfta bulunduğunun ispatı olsun. Önce $\Delta$'nın tümevarımsal olduğunu gösterelim. $x : U$ ve $h_2 : \sigma\,x\,\Delta$ olsun, ayrıca $h_3 : \Pi p{:}\mathcal{P}U.\,\sigma\,x\,p \to p\,(\tau\,(\sigma\,x))$ olsun. $\bot$ önermesini türetiriz ve bu, $\Delta\,x$'i ispatlar. $h_3\,\Delta\,h_2$ terimi, bir değilleme olan $\Delta\,(\tau\,(\sigma\,x))$'i ispatlar. Bu yüzden her $p$ için $\sigma\,(\tau\,(\sigma\,x))\,p$'nin $p\,(\tau\,(\sigma\,(\tau\,(\sigma\,x))))$'i gerektirdiğinin bir ispatına ihtiyaç duyar. @eq:univ-sigma-tau gereğince hipotez $\sigma\,x\,p'$'dür ve $h_3\,p'$ onu sonuç olan $p'\,(\tau\,(\sigma\,x))$'e götürür. Böylece $h_0\,\Delta\,(\dots)$, $\Delta\,\Omega$'yı, yani $\neg\,\Pi p.\,\sigma\,\Omega\,p \to p\,(\tau\,(\sigma\,\Omega))$'yı ispatlar. Son olarak, her $p$ için $\sigma\,\Omega\,p$'nin bir ispatı, @eq:univ-sigma-tau gereğince $p'$'nün tümevarımsal olduğunu söyler ve $h_0\,p'$ bunu $p'\,\Omega = p\,(\tau\,(\sigma\,\Omega))$'ya çevirir. $\Delta\,\Omega$'nın çürüttüğü argüman budur ve $\ell_2$ tiplenmiş olur. Her adım yalnızca λU⁻'nin kurallarını ve β ile çevrimi kullanır.
-:::
-
-::: lean thm:univ-hurkens
 :::
 
 Yukarıdaki okumada $\Omega$, her tümevarımsal sınıfta bulunduğu için iyi temellidir. $\ell_2$'nin ispatı $\tau\,(\sigma\,\Omega)$'nin $\Omega$'nın bir öncülü olduğunu gösterir, $\Delta\,\Omega$ ise öncül olmadığını söyler. $\Omega$, bütün iyi temelli sıralamaların sıralamasıdır. Burali-Forti paradoksundaki gibi (@thm:wo-burali-forti), iyi temellidir ve kendisinden küçüktür. @fig:univ-hurkens terimler zincirini çiziyor.

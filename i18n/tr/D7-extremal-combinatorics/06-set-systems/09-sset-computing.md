@@ -1,7 +1,7 @@
 ---
 title: Küme sistemleriyle hesaplama
 source: content/D7-extremal-combinatorics/06-set-systems/09-sset-computing.md
-source_hash: "1c158849"
+source_hash: "33b99858"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ next := up | rest
 ```
 
 ::: example ex:sset-next (Üç adım)
-$345$'ten sonraki küme için blok $3, 4, 5$'tir, yani $x = 3$ ve $y = 5$ olur. Bloğu çıkarırız, 6'yı ekleriz ve $1, 2$ sayılarının ikisini de ekleriz. Sonuç $126$'dır. Sonraki blok $1, 2$'dir: $3$'ü ve bir küçük sayıyı elde ederiz, yani $136$. $136$ için blok yalnızca $1$'dir ve sonraki küme $236$'dır.
+$345$ kümesinden sonraki kümeyi bulmak için ilk kümenin bloğu olan $3, 4, 5$'i alırız, yani $x = 3$ ve $y = 5$ olur. Bloğu çıkarırız, 6'yı ekleriz ve $1, 2$ sayılarının ikisini de ekleriz. Sonuç $126$'dır. Sonraki blok $1, 2$'dir: $3$'ü ve bir küçük sayıyı elde ederiz, yani $136$. $136$ için blok yalnızca $1$'dir ve sonraki küme $236$'dır.
 :::
 
 Bir kümenin yeri @eq:sset-place içindeki toplamdır. Fonksiyon yerleri 0'dan başlayarak sayar, bu yüzden değer, önce gelen kümelerin sayısıdır.

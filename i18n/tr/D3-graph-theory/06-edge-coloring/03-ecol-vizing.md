@@ -1,7 +1,7 @@
 ---
 title: Vizing teoremi
 source: content/D3-graph-theory/06-edge-coloring/03-ecol-vizing.md
-source_hash: "37751b99"
+source_hash: "c1e04b02"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -60,15 +60,12 @@ Bu değişim yalnızca $P$'nin ayrıtlarını ve yalnızca $c_0$ ile $d$ renkler
 @fig:ecol-fan içindeki yelpaze için yol değişimi. $c_0 = 3$ rengi $u$ köşesinde, $d = 1$ rengi $v_2$ köşesinde boştur ama $d$ rengi $u$ köşesinde boş değildir. $u v_1 y z$ yolu üzerindeki değişim $d$ rengini $u$ köşesinde boş yapar. Şimdi $d$ rengi $v_0$ köşesinde boştur ve $uv_0$ ayrıtı 1 rengini alır.
 :::
 
-::: theorem thm:ecol-vizing (Vizing teoremi)
+::: theorem thm:ecol-vizing (Vizing teoremi) {lean="none: this library has only the lower bound, not the upper bound of the theorem"}
 Her basit $G$ çizgesi için $\Delta(G) \le \chi'(G) \le \Delta(G) + 1$ sağlanır.
 :::
 
 ::: proof
 Alt sınır @eq:col-index-lower ile verilir. Üst sınır için hiç renkli ayrıt olmadan başlayın ve her ayrıt için bir kez @thm:ecol-misra-gries uygulayın.
-:::
-
-::: lean thm:ecol-vizing
 :::
 
 İspat basit bir çizge ister: yelpaze, $u$'nun farklı komşularını kullanır ve her birine bir ayrıt gider. @sec:ecol-multigraphs, çoklu çizgelerin daha çok renge ihtiyaç duyabileceğini gösterir.

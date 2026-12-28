@@ -1,7 +1,7 @@
 ---
 title: log n büyüklüğünde parçalar
 source: content/D7-extremal-combinatorics/02-erdos-stone-simonovits/05-esst-logarithm.md
-source_hash: "06258dc5"
+source_hash: "a5cf945d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ $n = 2^4, 2^6, \dots, 2^{40}$ ve en az $\frac{1}{2} \binom{n}{2}$ ayrıtlı çiz
 $c$ sabiti $\varepsilon$ ve $r$'ye nasıl bağlıdır? Yukarıdaki ispat küçük bir sayı verir. Bollobás ve Erdős $\log n$ mertebesini gösterdi [@bollobaserdos1973]. Chvátal ve Szemerédi ise küçük $\varepsilon$ için $c$'nin, $r$'ye bağlı olmayan bir sabitin $\log(1/\varepsilon)$ ile bölümü olabileceğini gösterdi [@chvatalszemeredi1981]. Bunu ifade ediyoruz ve kullanmıyoruz.
 
 ::: pitfall pit:esst-log-hypergraph (Hiperçizgeler için değil)
-$\mathcal{M}$ yerine $s \ge 3$ olan yoğun bir $s$-düzgün hiperçizgenin ayrıtları konursa @lem:esst-covered yanlış olur. O zaman, rastgele bir $s$-düzgün hiperçizgede @prop:esst-log-sharp içindeki sayım gereğince, en büyük $K^{(s)}(t)$ için $t$ yalnızca $(\log n)^{1/(s-1)}$ mertebesinde olabilir. İspat son adımda bozulur: her $R_i$ ile ayrıt oluşturan yeni bir köşe, köşelerini farklı $R_i$'lerden alan karışık kümelerle ayrıt oluşturmaz.
+$\mathcal{M}$ yerine $s \ge 3$ olan yoğun bir $s$-düzgün hiperçizgenin ayrıtları konursa @lem:esst-covered yanlış olur. O zaman, rastgele bir $s$-düzgün hiperçizgede @prop:esst-log-sharp içindeki sayım gereğince, en büyük $K^{(s)}(t)$ için $t$ yalnızca $(\log n)^{1/(s-1)}$ mertebesinde olabilir. İspat son adımda bozulur: her $R_i$ ile ayrıt oluşturan yeni bir köşe, köşelerini farklı $R_i$'lerden alan karışık kümelerle ayrıt oluşturmak zorunda değildir.
 :::
 
 ::: check chk:esst-logarithm

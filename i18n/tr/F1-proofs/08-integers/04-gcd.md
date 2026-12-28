@@ -1,7 +1,7 @@
 ---
 title: En büyük ortak bölen
 source: content/F1-proofs/08-integers/04-gcd.md
-source_hash: "02401591"
+source_hash: "78fd8d65"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Boyutları 30 ve 12 birim olan bir zemini, hepsi aynı boyda kare karolarla, hi�
 
 ::: definition def:gcd (En büyük ortak bölen)
 $a$ ve $b$ tam sayılar olsun. $d \mid a$ ve $d \mid b$ olan bir $d$ tam sayısına $a$ ile $b$'nin **ortak bölen**i (common divisor) denir. $a$ ile $b$'nin ikisi birden 0 değilse, **en büyük ortak bölen** (greatest common divisor) $\gcd(a, b)$, ortak bölenlerin en büyüğüdür. Ayrıca $\gcd(0, 0) = 0$ alırız.
+:::
+
+::: lean def:gcd
 :::
 
 En büyük ortak bölen vardır. 1 bir ortak bölendir, bu yüzden ortak bölenler kümesi boş değildir. Örneğin $a \neq 0$ ise her ortak bölen $d$ için @prop:divides-rules (madde 4) gereğince $d \leq \lvert a \rvert$ olur, yani küme sonludur. Sonlu ve boş olmayan bir tam sayı kümesinin de en büyük elemanı vardır. 1 bir ortak bölen olduğundan, $a$ ile $b$'nin ikisi birden 0 değilse $\gcd(a, b) \geq 1$ olur. Her tam sayı 0'ı böler, bu yüzden $0$ ile $0$'ın en büyük ortak böleni yoktur. $\gcd(0, 0) = 0$ değeri, sonraki teoremlerin istisnasız geçerli olmasını sağlayan bir kabuldür.
@@ -52,6 +55,9 @@ Adımı yineleyin: $(a, b)$ ikilisini $(b, a \bmod b)$ ikilisiyle değiştirin v
 4. $a$ değerini döndürün
 :::
 
+::: lean alg:euclid
+:::
+
 @fig:euclid-table içindeki resim, algoritmayı $a = 252$ ve $b = 198$ için gösteriyor. Dört bölme yapılır ve sıfırdan farklı son kalan olan 18, $\gcd(252, 198)$'dir.
 
 ::: figure fig:euclid-table {fig=f1-euclid-table width=0.5}
@@ -62,6 +68,9 @@ Cevabı kontrol edin: $252 = 18 \cdot 14$ ve $198 = 18 \cdot 11$, yani 18 bir or
 
 ::: theorem thm:euclid-algorithm (Öklid algoritması doğrudur)
 $a, b \in \mathbb{N}$ olsun. @alg:euclid algoritması en çok $b$ bölmeden sonra durur ve $\gcd(a, b)$ değerini verir.
+:::
+
+::: lean thm:euclid-algorithm
 :::
 
 Bir algoritmanın doğru olduğunun ispatı iki parçadan oluşur. İlk parça algoritmanın durduğunu gösterir. İkincisi, algoritma durduğunda cevabın doğru olduğunu gösterir. İkinci parça için Bölüm 7'deki gibi bir döngü değişmezi kullanırız: döngüden önce doğru olan ve her turda doğru kalan bir önerme.
@@ -100,6 +109,9 @@ $a \geq b \geq 1$ olsun. O zaman $a \bmod b < a / 2$. Dolayısıyla @alg:euclid 
 
 ::: proof
 $r = a \bmod b$ olsun. $b \leq a/2$ ise $r < b \leq a/2$ olur. $b > a/2$ ise $a < 2b$ olur, yani bölüm 1'dir ve $r = a - b < a - a/2 = a/2$ olur. İkinci iddia için: bir turdan sonra ikili $(b, r)$, iki turdan sonra $(r, s)$ olur ve $r < a/2$'dir.
+:::
+
+::: lean prop:div-euclid-halving
 :::
 
 $2k$ turdan sonra birinci sayı $a / 2^k$'dan küçüktür ve 1'den küçük bir doğal sayı 0'dır. Böylece bölme sayısı en çok yaklaşık $2 \log_2 a$ olur. 50 basamaklı bir $a$ için $a < 10^{50} < 2^{167}$ olur ve algoritma en çok yaklaşık 334 bölme yapar. @fig:gcd-steps-cost içindeki resim, küçük sayılar için gerçek bölme sayılarını gösteriyor.

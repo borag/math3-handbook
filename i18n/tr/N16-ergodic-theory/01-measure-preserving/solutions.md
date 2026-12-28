@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/N16-ergodic-theory/01-measure-preserving/solutions.md
-source_hash: "10263223"
+source_hash: "a75c4f71"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -160,7 +160,7 @@ ve @prop:mps-transfer gereğince $T$, $\rho \, dm$'yi korur. Altın dönüşüm 
 *$\omega_z$ dağılımları.* $H$, $y > 0$ olan $z = x + iy$'lerin kümesi olsun. $\omega_z$'nin yoğunluğu $P_z(t) = - \frac1\pi \operatorname{Im} \frac{1}{z - t}$'dir ve $\mathbb{R}$ üzerindeki integrali $1$'dir. $z \in H$ için $Tz = z - \frac1z$ sayısının sanal kısmı $y + \frac{y}{\lvert z \rvert^2} > 0$'dır, dolayısıyla $T$, $H$'yi $H$'nin içine götürür.
 
 *$T$'nin $\omega_z$ altındaki dağılımı $\omega_{Tz}$'dir.* $s \in \mathbb{R}$'yi sabit tutun ve $t_1, t_2$, $t - \frac1t = s$'nin gerçek kökleri olsun, dolayısıyla $t_1 t_2 = -1$'dir. $w \in H$ için
-$$ \frac{1}{Tw - s} = \frac{w}{w^2 - sw - 1} = \frac{w}{(w - t_1)(w - t_2)} = \frac{r_1}{w - t_1} + \frac{r_2}{w - t_2} , \qquad r_1 = \frac{t_1}{t_1 - t_2} = \frac{t_1}{t_1 + t_1^{-1}} = \frac{1}{1 + t_1^{-2}} . $$
+$$ \begin{gathered} \frac{1}{Tw - s} = \frac{w}{w^2 - sw - 1} = \frac{w}{(w - t_1)(w - t_2)} = \frac{r_1}{w - t_1} + \frac{r_2}{w - t_2} , \\ r_1 = \frac{t_1}{t_1 - t_2} = \frac{t_1}{t_1 + t_1^{-1}} = \frac{1}{1 + t_1^{-2}} . \end{gathered} $$
 Demek ki $r_1 = \frac{1}{T'(t_1)}$'dir ve aynı biçimde $r_2 = \frac{1}{T'(t_2)}$'dir. $w = z$'de sanal kısmın $- \frac1\pi$ katını alın. Bu, $P_{Tz}(s) = \sum_{Tt = s} \frac{P_z(t)}{T'(t)}$ verir. @prop:mps-transfer gereğince sağ taraf $T_*\omega_z$'nin yoğunluğudur.
 
 *$u$ fonksiyonu.* $T^{-1}A = A$ ve $z \in H$ için $u(z) = \omega_z(A)$ olsun. O zaman $u(Tz) = \omega_z(T^{-1}A) = u(z)$'dir. $u$'nun sabit olduğunu gösteririz.

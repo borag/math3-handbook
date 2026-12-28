@@ -1,7 +1,7 @@
 ---
 title: "Özfonksiyonlar"
 source: content/N16-ergodic-theory/04-mixing/05-wmx-eigenfunctions.md
-source_hash: "15040f63"
+source_hash: "9aa77563"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ $$ k(y, x) = \overline{k(x, y)} , \qquad k(Tx, Ty) = k(x, y) , \qquad \int k \, 
 *Kompakt bir operatör.* $f \in L^2(\mu)$ için $Kf(x) = \int k(x, y) f(y) \, d\mu(y)$ olsun. Cauchy-Schwarz eşitsizliği, $k$'nin normu $L^2(\mu \times \mu)$ içinde olmak üzere, $\lVert Kf \rVert \le \lVert k \rVert \lVert f \rVert$ verir. Fubini teoremi ve @eq:wmx-kernel gereğince $K$ öz eşleniktir. @lem:wmx-pi-dense gereğince, dikdörtgenlerin gösterge fonksiyonlarının $\lVert k - k^{(j)} \rVert \to 0$ olan $k^{(j)}$ doğrusal bileşimleri vardır. Bunların operatörlerinin rankı sonludur ve operatörler normda $K$'ye yakınsar, dolayısıyla @prop:fred-ideal gereğince $K$ kompakttır. $K$, $0$ değildir: yoksa bütün dikdörtgenler için $\int_{A \times B} k \, d(\mu \times \mu) = \langle K 1_B, 1_A \rangle = 0$ olurdu ve $k$ hemen her yerde $0$ olurdu.
 
 *$U$ ile değişmelidir.* $T$, $\mu$'yü koruduğundan ve $k$ değişmez olduğundan
-$$ (UKf)(x) = \int k(Tx, y) f(y) \, d\mu(y) = \int k(Tx, Ty) f(Ty) \, d\mu(y) = \int k(x, y) f(Ty) \, d\mu(y) = (KUf)(x) . $$ {#eq:wmx-commute}
+$$ \begin{aligned} (UKf)(x) &= \int k(Tx, y) f(y) \, d\mu(y) = \int k(Tx, Ty) f(Ty) \, d\mu(y) \\ &= \int k(x, y) f(Ty) \, d\mu(y) = (KUf)(x) . \end{aligned} $$ {#eq:wmx-commute}
 
 *Bir özfonksiyon.* @thm:cst-spectral gereğince $K$ operatörünün bir $\kappa \ne 0$ özdeğeri vardır ve $V = \{ f : Kf = \kappa f \}$ özuzayının boyutu sonludur. $f \in V$ ise $K(Uf) = U(Kf) = \kappa \, Uf$'dir, dolayısıyla $U$, $V$'yi $V$'nin içine gönderir. Orada normları korur. Boyutu sonlu olan bir uzayın doğrusal bir izometrisi örtendir, dolayısıyla $U$, $L^2$ üzerinde üniter olmayabildiği hâlde $V$ üzerinde üniterdir. Demek ki $U$'nun bir $f \in V$ özvektörü vardır ve bu, sistemin bir özfonksiyonudur. $f$ sabit olsaydı $K1 = \kappa 1$ ve $\int k \, d(\mu \times \mu) = \langle K1, 1 \rangle = \kappa \ne 0$ olurdu; bu, @eq:wmx-kernel ile çelişir.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "İki tür eliptiklik"
 source: content/N11-elliptic-equations/12-elliptic-systems/02-esy-ellipticity.md
-source_hash: "eac66ac9"
+source_hash: "9ce0cbab"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,7 @@ Bir tek denklem için $A \xi \cdot \xi \ge a_0 |\xi|^2$'nin iki görevi vardır.
 
 ::: definition def:esy-legendre (Legendre koşulu ve Legendre-Hadamard koşulu)
 $a_0 > 0$ olsun ve $A$, @eq:esy-coefficients içindeki gibi olsun.
+
 1. $a_0$ sabitiyle **Legendre koşulu** (Legendre condition) şudur:
 $$ A(x) \xi : \xi \ge a_0 |\xi|^2 \qquad \text{şu matrislerin hepsi için: } \xi \in \mathbb{R}^{N \times n} \text{ ve hemen hemen her } x \in U . $$ {#eq:esy-legendre}
 2. $a_0$ sabitiyle **Legendre-Hadamard koşulu** (Legendre-Hadamard condition) şudur:
@@ -22,6 +23,7 @@ $$ A(x) (p \otimes q) : (p \otimes q) \ge a_0 |p|^2 |q|^2 \qquad \text{şunları
 
 ::: proposition prop:esy-separate (Onları ayıran bir örnek)
 $n = N = 2$ ve $t \in \mathbb{R}$ olsun ve $A_t$, formu $A_t \xi : \xi = |\xi|^2 + t \det \xi$ olan sabit simetrik dönüşüm olsun.
+
 1. $A_t$ Legendre koşulunu ancak ve ancak $|t| < 2$ ise sağlar. En iyi sabit $1 - \frac{|t|}{2}$'dir.
 2. $A_t$ bütün $t$'ler için Legendre-Hadamard koşulunu $a_0 = 1$ ile sağlar.
 3. Bütün $u \in H_0^1(U; \mathbb{R}^2)$'ler için $\int_U \det \nabla u \, dx = 0$, dolayısıyla $\int_U A_t \nabla u : \nabla u \, dx = \int_U |\nabla u|^2 \, dx$'tir.

@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N2-multivariable-calculus/07-extrema/solutions.md
-source_hash: "8d002ee8"
+source_hash: "00cb52c5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -157,5 +157,6 @@ Bunun nedeni $\sum t_i = 6$, $\sum t_i^2 = 14$, $\sum y_i = 9$ ve $\sum t_i y_i 
 $\mathbf{x}$ yolun bir noktası, $\mathbf{g} = \nabla f(\mathbf{x})$ ve $\mathbf{y} = \mathbf{x} - \tau\rho(\mathbf{x})\mathbf{g}$ olsun. @prop:chain-mvt-scalar gereğince $[\mathbf{x}, \mathbf{y}]$ doğru parçasının bir $\mathbf{z}$ noktası için $f(\mathbf{y}) - f(\mathbf{x}) = -\tau\rho(\mathbf{x}) \nabla f(\mathbf{z}) \cdot \mathbf{g}$ olur. Burada $\nabla f(\mathbf{z}) \cdot \mathbf{g} \ge \lVert \mathbf{g} \rVert^2 - \tfrac{\alpha}{2} \lVert \mathbf{g} \rVert \ge -\alpha^2/16$, yani her durumda $f(\mathbf{y}) \le f(\mathbf{x}) + \tau\alpha^2/16$. $f(\mathbf{x}) \le c - \varepsilon/2$ ise bu $f(\mathbf{y}) < c$ verir. $f(\mathbf{x}) > c - \varepsilon/2$ ise $\rho(\mathbf{x}) = 1$ ve 3. madde gereğince $\lVert \mathbf{g} \rVert \ge \alpha$ olur, dolayısıyla $\nabla f(\mathbf{z}) \cdot \mathbf{g} \ge \lVert \mathbf{g} \rVert (\lVert \mathbf{g} \rVert - \alpha/2) \ge \alpha^2/2$. O zaman $f(\mathbf{y}) \le f(\mathbf{x}) - \tau\alpha^2/2 < c + \eta - \tau\alpha^2/2 \le c$.
 
 $\mathbf{p}$ ve $\mathbf{q}$ uçlarında $f < c - \varepsilon$ olduğundan orada $\rho = 0$ olur ve bu uçlar sabit kalır. Yeni yol süreklidir, bu yüzden $\Gamma$ içindedir ve maksimumu $c$'den küçüktür. Bu, $c$'nin tanımıyla çelişir. Yani bir kritik noktanın değeri $c$'dir ve $c > f(\mathbf{p}), f(\mathbf{q})$ olduğundan bu nokta ne $\mathbf{p}$ ne de $\mathbf{q}$'dur.
+
 5. $\nabla f = (4x(x^2 - 1), 2y)$, $(-1, 0)$, $(0, 0)$ ve $(1, 0)$ noktalarında sıfırdır. Fonksiyon $\ge 0$'dır ve iki minimum olan $(\pm 1, 0)$ noktalarında 0'dır. Koersiftir, çünkü $f \ge y^2$ ve $f \ge (x^2 - 1)^2$. $(-1, 0)$ noktasından $(1, 0)$ noktasına giden her yol $y$ eksenini bir $(0, y)$ noktasında keser ve orada $f = 1 + y^2 \ge 1$ olur; $x$ ekseni boyunca giden yolun maksimumu $f(0, 0) = 1$'dir. Yani $c = 1$, orijindeki değerdir. Orada $H_f = \operatorname{diag}(-4, 2)$ belirsizdir, dolayısıyla üçüncü kritik nokta bir eyer noktasıdır: dağ geçidi.
 :::

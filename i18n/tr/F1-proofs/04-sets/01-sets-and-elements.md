@@ -1,7 +1,7 @@
 ---
 title: Kümeler ve elemanlar
 source: content/F1-proofs/04-sets/01-sets-and-elements.md
-source_hash: "365b82b9"
+source_hash: "219d7709"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ Bazı özellikler hiçbir nesne için sağlanmaz. Hiçbir gerçek sayı için $x
 
 ::: definition def:sets-empty (Boş küme)
 Hiç elemanı olmayan kümeye **boş küme** (empty set) denir ve $\varnothing$ ile gösterilir: her $x$ nesnesi için $x \notin \varnothing$.
+:::
+
+::: lean def:sets-empty
 :::
 
 “Bir boş küme” değil, “boş küme” deriz, çünkü yalnızca bir tane vardır. Bunu sonraki kısım ispatlar. Yani $\{x \in \mathbb{R} \mid x^2 = -1\} = \varnothing$ ve $\{n \in \mathbb{N} \mid n < 0\} = \varnothing$ ve $\lvert \varnothing \rvert = 0$.

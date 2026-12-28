@@ -1,7 +1,7 @@
 ---
 title: Kümelerin aileleri
 source: content/D11-olympiad-combinatorics/06-counting-twice/05-dbc-families.md
-source_hash: "6f7828e4"
+source_hash: "5d0d6c32"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Zincirlere göre: bir zincirin iki kümesi karşılaştırılabilir, çünkü bi
 Kümelere göre: büyüklüğü $k$ olan bir $A$ kümesi $k! \, (n - k)!$ zincirin içinde yer alır. Bu yüzden ikililerin sayısı $\sum_{A \in \mathcal{F}} \lvert A \rvert! \, (n - \lvert A \rvert)!$ olur. İkisini birleştirince şu eşitsizlik bulunur:
 $$ \sum_{A \in \mathcal{F}} \lvert A \rvert! \, (n - \lvert A \rvert)! \le n! . $$
 $n!$ ile bölün ve $\frac{k! \, (n - k)!}{n!} = 1 / \binom{n}{k}$ eşitliğini kullanın.
+:::
+
+::: lean thm:dbc-lym
 :::
 
 Soldaki her terim en az $1 / \binom{n}{\lfloor n/2 \rfloor}$ kadardır, çünkü ortadaki binom katsayısı en büyüğüdür. Böylece teorem Sperner sınırını verir: $\{1, \dots, n\}$ kümesinin alt kümelerinden oluşan bir antizincirin en çok $\binom{n}{\lfloor n/2 \rfloor}$ kümesi vardır. @exr:dbc-sperner ayrıntıları ve eşitlik durumunu işler.

@@ -1,7 +1,7 @@
 ---
 title: Görüntü ve ters görüntü
 source: content/F1-proofs/05-functions/02-image-preimage.md
-source_hash: "aec5ac56"
+source_hash: "a8a3ccc1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bir fonksiyon elemanları elemanlara gönderir. Kümeleri de kümelere gönderir
 ::: definition def:fun-image (Görüntü)
 $f \colon A \to B$ olsun ve $S \subseteq A$ olsun. Şu kümeye $S$'nin $f$ altındaki **görüntü**sü (image) denir:
 $$ f(S) = \{f(s) \mid s \in S\} = \{b \in B \mid b = f(s) \text{, şu elemanlardan biri için: } s \in S\} . $$
+:::
+
+::: lean def:fun-image
 :::
 
 Yani @def:fun-range tanımındaki görüntü kümesi, bütün tanım kümesinin görüntüsü $f(A)$'dır. Sözle, $b \in f(S)$ demek, $S$'nin bir elemanının $b$'ye gittiği demektir. $b \in f(S)$ olduğunu ispatlamak için böyle bir eleman gösterirsiniz.
@@ -32,6 +35,9 @@ Madde 2, @fig:image-preimage içindeki resmin sol panelidir. Bir aralığın gö
 ::: definition def:preimage (Ters görüntü)
 $f \colon A \to B$ olsun ve $T \subseteq B$ olsun. Şu kümeye $T$'nin $f$ altındaki **ters görüntü**sü (preimage) denir:
 $$ f^{-1}(T) = \{a \in A \mid f(a) \in T\} . $$
+:::
+
+::: lean def:preimage
 :::
 
 Sözle, $a \in f^{-1}(T)$ demek $f(a) \in T$ demektir. Ters görüntülerle çalışmak için gereken tek şey bu satırdır. $a$ ve $f^{-1}(T)$ hakkındaki bir önermeyi, $f(a)$ ve $T$ hakkındaki bir önermeye çevirir.
@@ -99,6 +105,9 @@ $$ f(f^{-1}(T)) \subseteq T \qquad\text{ve}\qquad S \subseteq f^{-1}(f(S)) . $$
 
 ::: proof
 $b \in f(f^{-1}(T))$ olsun. O zaman bir $a \in f^{-1}(T)$ için $b = f(a)$ olur. Bu, $f(a) \in T$ demektir, dolayısıyla $b \in T$ olur. İkinci kapsama için $s \in S$ olsun. O zaman $f(s) \in f(S)$ olur, bu da $s \in f^{-1}(f(S))$ demektir.
+:::
+
+::: lean prop:fun-image-preimage
 :::
 
 İki kapsama da öz olabilir. $\mathbb{R}$ üzerinde $f(x) = x^2$ için $T = [-1, 1]$ alın. O zaman $f^{-1}(T) = [-1, 1]$ olur ve $f(f^{-1}(T)) = [0, 1] \neq T$ olur: $T$'nin negatif kısmı görüntü kümesinde değildir. $S = [0, 1]$ alın. O zaman $f(S) = [0, 1]$ olur ve $f^{-1}(f(S)) = [-1, 1] \neq S$ olur: ters görüntü, aynı kareleri veren negatif sayıları da geri getirir.

@@ -1,7 +1,7 @@
 ---
 title: "Tümevarımsal aileler ve yapılar"
 source: content/F7-type-theory/08-inductive-types/06-indt-families.md
-source_hash: "0a65f41d"
+source_hash: "935e06fe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ theorem not_ev_one : ¬ Ev 1 := fun h => nomatch h
 
 Yapı, tek kurucusu olan ve özyinelemeli argümanı bulunmayan bir tümevarımsal tiptir. Argümanları alanlardır.
 
-::: proposition prop:indt-projection (İzdüşümler)
+::: proposition prop:indt-projection (İzdüşümler) {lean="none: this library has only the case of two components, not the general number of components"}
 `S` tipinin tek kurucusu $\mathrm{mk} : (a_1 : A_1) \to \cdots \to (a_m : A_m) \to S$ olsun ve özyinelemeli argüman bulunmasın. $j = 1, \dots, m$ için sırayla şunu tanımlayın:
 $$ \mathrm{proj}_j = \lambda s.\,S.\mathrm{rec}\,(\lambda a_1 \cdots a_m.\,a_j)\,s : (s : S) \to A_j[a_1 := \mathrm{proj}_1\,s, \dots, a_{j-1} := \mathrm{proj}_{j-1}\,s], $$
 motif $\lambda s.\,A_j[a_i := \mathrm{proj}_i\,s]$ olsun. O zaman tanımın bir tipi vardır, $\mathrm{proj}_j\,(\mathrm{mk}\,\vec{a}) \to_\iota a_j$ olur ve her $s : S$ için $\mathrm{mk}\,(\mathrm{proj}_1\,s) \cdots (\mathrm{proj}_m\,s) = s$ olur.
@@ -56,9 +56,6 @@ motif $\lambda s.\,A_j[a_i := \mathrm{proj}_i\,s]$ olsun. O zaman tanımın bir 
 
 ::: proof
 $j$ üzerinde tümevarımla. $\lambda \vec{a}.\,a_j$ durumunun tipi $(\vec{a} : \vec{A}) \to A_j$'dir ve özyineleyici $(\vec{a} : \vec{A}) \to A_j[a_i := \mathrm{proj}_i\,(\mathrm{mk}\,\vec{a})]$ ister. $i < j$ için önceki adım $\mathrm{proj}_i\,(\mathrm{mk}\,\vec{a}) \to_\iota a_i$ verir, bu yüzden iki tip tanımsal olarak eşittir ve $\mathrm{proj}_j$ belirtilen tiptedir. Onun ι-adımı $S.\mathrm{rec}\,(\lambda \vec{a}.\,a_j)\,(\mathrm{mk}\,\vec{a}) \to (\lambda \vec{a}.\,a_j)\,\vec{a} \to_\beta a_j$ olur. Son iddia için, $\lambda s.\,\mathrm{mk}\,(\mathrm{proj}_1\,s) \cdots (\mathrm{proj}_m\,s) = s$ motifiyle önermeler içine giden özyineleyiciyi kullanın. $s = \mathrm{mk}\,\vec{a}$ noktasında sol taraf ι-adımlarıyla $\mathrm{mk}\,\vec{a}$ ifadesine indirgenir, bu yüzden bu durum yansıma ile $\mathrm{mk}\,\vec{a} = \mathrm{mk}\,\vec{a}$ eşitliğinin bir ispatıdır.
-:::
-
-::: lean prop:indt-projection
 :::
 
 F4'teki yapılar ([[structure-type|yapı tipleri]]) bu tiplerdir. Lean izdüşümleri ilkel yapar: `#print Point.x` çıktısı `fun self => self.1` gösterir ve çekirdek, yukarıdaki ι-adımının yaptığı gibi `(Point.mk x y).1` ifadesini `x`'e indirger. @prop:indt-projection önermesinin son iddiası Lean'de tanım gereği geçerlidir. Bu kurala yapılar için η denir:

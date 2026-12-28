@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/D1-discrete-mathematics/13-colorings-planar/notes.md
-source_hash: "9294b3cb"
+source_hash: "376f8528"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ J. Mycielski, üçgen içermeyen ve kromatik sayısı büyük olan çizgeler iç
 
 ## Buradan nereye
 
-D3 Çizge Teorisi, Brooks teoremini, Vizing teoremini ve Kuratowski teoremini ispatlar. Ayrıca başka yüzeyler üzerine çizilen çizgelerin boyamalarını inceler. Orada dört rengin yerini Heawood sınırı alır. Bölüm 15'teki olasılıksal yöntem, en kısa döngüsü uzun olan ve aynı zamanda kromatik sayısı büyük olan çizgeler verir. Bu, P. Erdős'ün 1959'dan kalma bir sonucudur. C2 Algoritmalar, kromatik sayının hesaplanmasının neden zor olduğu sorusuna döner. Bir çizgenin 3 renkle boyanıp boyanamayacağına karar vermek NP-tamdır. Düzlemsellik testi ise çizgenin büyüklüğüyle orantılı bir sürede yapılır.
+D3 Çizge Teorisi, Brooks teoremini, Vizing teoremini ve Kuratowski teoremini ispatlar. Ayrıca başka yüzeyler üzerine çizilen çizgelerin boyamalarını inceler. Orada dört rengin yerini Heawood sınırı alır. Bölüm 15'teki olasılıksal yöntem, en kısa döngüsü uzun olan ve aynı zamanda kromatik sayısı büyük olan çizgeler verir. Bu, P. Erdős'ün 1959'dan kalma bir sonucudur. D12 Algoritmalar, kromatik sayının hesaplanmasının neden zor olduğu sorusuna döner. Bir çizgenin 3 renkle boyanıp boyanamayacağına karar vermek NP-tamdır. Düzlemsellik testi ise çizgenin büyüklüğüyle orantılı bir sürede yapılır.
 
 ## Başka kitaplar
 

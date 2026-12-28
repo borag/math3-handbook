@@ -1,7 +1,7 @@
 ---
 title: Sonraki adım
 source: content/F4-formal-mathematics/99-back/04-f4-where-next.md
-source_hash: "28602f36"
+source_hash: "d55c7ebc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,9 +16,9 @@ Bu kitap Lean'in kurallarını bir kullanıcının karşılaştığı biçimde k
 
 Bölüm 10 son yirmi yılın büyük projelerini, Bölüm 11 bu el kitabının kütüphanesini anlattı. F24 ikisini de sürdürür. Milyonlarca satırlık bir kütüphaneye uyum sağlayan tanımların nasıl tasarlanacağını ve blueprint ile nasıl plan yapılacağını öğretir. Ayrıca Liquid Tensor Experiment'in, PFR projesinin ve FLT projesinin neler öğrettiğini anlatır.
 
-## Her cildin Lean'i
+## Öteki ciltlerin Lean'i
 
-Bu el kitabının sonraki her cildinde Lean bağları vardır: metindeki bir önerme, math3-lean içindeki bir bildirime bağlanır. Çalıştığınız ciltlerin Lean kodunu okuyun ve `lean=true` olan alıştırmaları, Kısım 11.5'teki gibi, math3-lean'in bir kopyasında yapın. A3 Gruplar ve A4 Halkalar, Bölüm 4'teki cebirsel hiyerarşiyi kullanır. A2 İleri Doğrusal Cebir, Bölüm 9'u, onun ikinci ispatındaki bölüm uzayıyla sürdürür.
+Bu el kitabının birçok cildinde Lean bağları vardır: metindeki bir önerme, math3-lean içindeki bir bildirime bağlanır. Çalıştığınız ciltlerin Lean kodunu okuyun ve `lean=true` olan alıştırmaları, Kısım 11.5'teki gibi, math3-lean'in bir kopyasında yapın. A3 Gruplar ve A4 Halkalar, Bölüm 4'teki cebirsel hiyerarşiyi kullanır. A2 İleri Doğrusal Cebir, Bölüm 9'u, onun ikinci ispatındaki bölüm uzayıyla sürdürür.
 
 ## Daha sonra
 

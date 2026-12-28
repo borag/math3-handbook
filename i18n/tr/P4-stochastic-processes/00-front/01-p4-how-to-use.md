@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/P4-stochastic-processes/00-front/01-p4-how-to-use.md
-source_hash: "d705a852"
+source_hash: "97c56df5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün kullandığı, bu kitaptaki ve önceki kitaplardaki bölümler.
 4. Kısımlar. Her kısım verilerle ya da bir simülasyonla açılır, sonra tanımları, tam ispatlarıyla teoremleri ve çözülmüş örnekleri verir. Uzun bir ispat, numaralı adımlardan oluşan planıyla başlar. Kitabın ispatsız ifade ettiği bir teorem bunu söyler ve bir kaynak gösterir.
 5. Programlar. Her bölümün, kitabın kaynağındaki `examples/P4` klasöründe, Go dilinde, sayılarını kontrol eden testleri olan bir paketi vardır. Her bölümün ayrıca 10 resmi vardır ve her birini `figs/P4` klasöründeki bir program çizer.
-6. “Lean'de” adlı kutular. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve onu nasıl okuyacağınızı F1, Bölüm 12 öğretir. Kutu, bir teoremin Lean'deki adını ve Lean'in okuduğu hâliyle ifadesini verir. Bu kutuları atlayabilirsiniz.
+6. “Lean'de” adlı kutular. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve onu nasıl okuyacağınızı F1, Kısım 1.6'dan başlayarak öğretir. Kutu, bir teoremin Lean'deki adını ve Lean'in okuduğu hâliyle ifadesini verir. Bu kutuları atlayabilirsiniz.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular, cevapları bölümün sonundadır.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye gittikleri ve başka kitaplar.
 9. Bir özet.
@@ -60,7 +60,7 @@ Her bölümün parçaları aynıdır.
 
 Birkaç teorem ispatsız ifade edilir, çünkü ispatları bu kitabın alabileceğinden fazlasını gerektirir. Bölüm 1'deki de Finetti teoremi ve Bölüm 4'te iki desteli karma üzerine Bayer ve Diaconis teoremi bunların arasındadır. Bölüm 5'teki Lévy ve Khintchine formülü, Bölüm 7'de aritmetik olmayan dağılımlar için Blackwell teoremi ve Bölüm 8'de büyük bir salgının büyüklüğünün limiti de öyle. Metin bunların her birini işaretler, ispatının nerede bulunacağını söyler ve onu bir örnek ya da bir simülasyon üzerinde kontrol eder.
 
-Lean kütüphanesi Mathlib'de Kolmogorov genişleme teoremi, Ionescu-Tulcea teoremi ve değişmez, tersinir ve indirgenemez çekirdekler vardır. Filtrasyonlar, durma zamanları ve ayrık zamanlı martingaller, toplam varyasyon, iki yönüyle Prokhorov teoremi ve Gauss süreçleri de vardır. Bir sürecin bir özelliği olarak Brown hareketi de vardır. Zincirler için ergodik teorem, karışma zamanları, nokta süreçleri, yenileme teorisi ve dallanma süreçleri yoktur. Brown hareketi için bir varlık teoremi ve Donsker teoremi de yoktur, dolayısıyla bu sonuçların henüz bir Lean ispatı yoktur.
+Lean kütüphanesi Mathlib'de Kolmogorov genişleme teoremi, Ionescu-Tulcea teoremi ve değişmez, tersinir ve indirgenemez çekirdekler vardır. Filtrasyonlar, durma zamanları ve ayrık zamanlı martingaller, toplam varyasyon, iki yönüyle Prokhorov teoremi ve Gauss süreçleri de vardır. Bir sürecin bir özelliği olarak Brown hareketi de vardır. Zincirler için ergodik teorem, karışma zamanları, nokta süreçleri, yenileme teorisi ve dallanma süreçleri yoktur. Brown hareketi için bir varlık teoremi ve Donsker teoremi de yoktur.
 
 ## Nasıl okunur
 

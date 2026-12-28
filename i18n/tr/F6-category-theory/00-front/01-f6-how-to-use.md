@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/F6-category-theory/00-front/01-f6-how-to-use.md
-source_hash: "1ea60ca6"
+source_hash: "b5a5d338"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Her bölümün parçaları aynıdır.
 8. Bir özet.
 9. Dört basamaklı bir merdivende alıştırmalar. Bir yıldız (★) bir kısmın doğrudan kullanımıdır. İki yıldız (★★) bir yöntem seçmeyi ya da iki kısmı birlikte kullanmayı gerektirir. Üç yıldız (★★★) bir fikir gerektirir ve bazılarının ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir; bazıları klasik makalelerden ve kitaplardan alınmıştır. Her alıştırmanın, kendi bölümünün sonunda bir çözümü ya da ipucu vardır.
 
-Bölüm 1-12'de Lean kodu içeren kutu yoktur. Teoremlerinin birçoğu Lean kütüphanesi Mathlib'de de ispatlanmıştır. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve her bölümde Lean ile yapılan bir alıştırma vardır. F1, Bölüm 12 Lean okumayı öğretir; bu kitabın Bölüm 13'ü ise Mathlib'in kategorileri, funktörleri, limitleri ve eşleniklikleri nasıl yazdığını öğretir. Kitabın birkaç teoremi ifade edilir ama ispatlanmaz ve bölüm bunu her seferinde söyler. Bunlar Mac Lane'in tutarlılık teoremi, Freyd-Mitchell gömme teoremi ve Gaifman ile Hales'in serbest tam Boole cebirleri üzerine teoremidir.
+Bu kitabın birçok ifadesinin ardından “Lean'de” adlı kutular gelir. Böyle bir kutu, ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Bölüm 1-12'nin teoremlerinin birçoğu Lean kütüphanesi Mathlib'de de ispatlanmıştır. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve her bölümde Lean ile yapılan bir alıştırma vardır. F1, Kısım 1.6'dan başlayarak Lean okumayı öğretir; bu kitabın Bölüm 13'ü ise Mathlib'in kategorileri, funktörleri, limitleri ve eşleniklikleri nasıl yazdığını öğretir. Kitabın birkaç teoremi ifade edilir ama ispatlanmaz ve bölüm bunu her seferinde söyler. Bunlar Mac Lane'in tutarlılık teoremi, Freyd-Mitchell gömme teoremi ve Gaifman ile Hales'in serbest tam Boole cebirleri üzerine teoremidir.
 
 ## Nasıl okunmalı
 

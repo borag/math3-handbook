@@ -1,7 +1,7 @@
 ---
 title: Bir küme üzerinde rastgele matris
 source: content/P8-high-dimensional-probability/12-generic-chaining/07-gnc-deviation.md
-source_hash: "5cb4f0d1"
+source_hash: "5145f103"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ $$ \mathbb{E} \lVert \Sigma_N - \Sigma \rVert \le C K^4 \Big( \sqrt{\frac{r(\Sig
 :::
 
 ::: proof
-*İzotrop satırlar.* $p$, $\Sigma$'nın rankı olsun. $\Sigma = U \Lambda U^{\mathsf T}$ yazalım. Burada $\Lambda$, elemanları pozitif olan bir $p \times p$ köşegen matristir ve $U$, $U^{\mathsf T} U = I$ koşulunu sağlayan bir $n \times p$ matrisidir. $x \perp U\mathbb{R}^p$ için $\mathbb{E} \langle X, x \rangle^2 = 0$ olur. Bu yüzden hemen hemen kesin olarak $X \in U \mathbb{R}^p$ olur ve $Z_i = \Lambda^{-1/2} U^{\mathsf T} X_i \in \mathbb{R}^p$ olmak üzere $X_i = U \Lambda^{1/2} Z_i$ olur. Burada $\mathbb{E} Z_i Z_i^{\mathsf T} = I$'dır. $z \in \mathbb{R}^p$ için $x = U \Lambda^{-1/2} z$ koyalım. O zaman $\langle Z_i, z \rangle = \langle X_i, x \rangle$ ve $\langle \Sigma x, x \rangle = \lvert z \rvert^2$ olur. Böylece @eq:gnc-relative, satırları $Z_i$ olan $N \times p$ matrisi $A$ için @lem:gnc-increments lemmasının varsayımıdır.
+*İzotrop satırlar.* $p$, $\Sigma$'nın rankı olsun. $\Sigma = U \Lambda U^{\mathsf T}$ yazalım. Burada $\Lambda$, köşegen elemanları pozitif olan bir $p \times p$ köşegen matristir ve $U$, $U^{\mathsf T} U = I$ koşulunu sağlayan bir $n \times p$ matrisidir. $x \perp U\mathbb{R}^p$ için $\mathbb{E} \langle X, x \rangle^2 = 0$ olur. Bu yüzden hemen hemen kesin olarak $X \in U \mathbb{R}^p$ olur ve $Z_i = \Lambda^{-1/2} U^{\mathsf T} X_i \in \mathbb{R}^p$ olmak üzere $X_i = U \Lambda^{1/2} Z_i$ olur. Burada $\mathbb{E} Z_i Z_i^{\mathsf T} = I$'dır. $z \in \mathbb{R}^p$ için $x = U \Lambda^{-1/2} z$ koyalım. O zaman $\langle Z_i, z \rangle = \langle X_i, x \rangle$ ve $\langle \Sigma x, x \rangle = \lvert z \rvert^2$ olur. Böylece @eq:gnc-relative, satırları $Z_i$ olan $N \times p$ matrisi $A$ için @lem:gnc-increments lemmasının varsayımıdır.
 
 *Küme.* Bir $x \in \mathbb{R}^n$ birim vektörü için $z = \Lambda^{1/2} U^{\mathsf T} x$ olsun. O zaman $\langle \Sigma_N x, x \rangle = \frac1N \lvert Az \rvert^2$ ve $\langle \Sigma x, x \rangle = \lvert z \rvert^2 \le \lVert \Sigma \rVert$ olur. $T$, bu $z$ vektörlerinin kümesi olsun ve $D = \sup_{z \in T} \big\lvert \lvert Az \rvert - \sqrt N \lvert z \rvert \big\rvert$ olsun. $\alpha^2 - \beta^2 = (\alpha - \beta)(\alpha - \beta + 2 \beta)$ özdeşliğinde $\alpha = \lvert Az \rvert$ ve $\beta = \sqrt N \lvert z \rvert$ alarak şunu elde ederiz:
 $$ \lVert \Sigma_N - \Sigma \rVert = \sup_{\lvert x \rvert = 1} \big\lvert \langle (\Sigma_N - \Sigma) x, x \rangle \big\rvert \le \frac1N \big( D^2 + 2 \sqrt N \, \lVert \Sigma \rVert^{1/2} D \big) . $$

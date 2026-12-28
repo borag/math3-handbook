@@ -1,7 +1,7 @@
 ---
 title: Logaritmik alan
 source: content/D14-computational-complexity/03-space-complexity/03-spcx-log-space.md
-source_hash: "7fbe0594"
+source_hash: "d8249bf5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ $\mathrm{P}$ içindeki problemleri karşılaştırmak için D12'nin indirgemeler
 ::: definition def:spcx-log-reduction (Logaritmik alanlı indirgeme) {lean="none: Mathlib has no space classes"}
 Bir $f \colon \{0, 1\}^* \to \{0, 1\}^*$ fonksiyonunu çıktı şeridi olan deterministik bir makine $O(\log n)$ alanda hesaplıyorsa, bu fonksiyona *logaritmik alanda hesaplanabilir* denir. Bir $A$ kümesi için, eğer aşağıdakini sağlayan böyle bir $f$ varsa, $B$'ye *logaritmik alanda indirgenir* denir ve $A \le_{\ell} B$ yazılır:
 $$ x \in A \iff f(x) \in B \qquad \text{her kelime için: } x . $$
-Bu $f$ fonksiyonuna [[log-space-reduction|**logaritmik alanlı indirgeme**]] (log-space reduction) denir. $B \in \mathrm{NL}$ ise ve her $A \in \mathrm{NL}$ için $A \le_{\ell} B$ ise, $B$ kümesine *NL-tam* denir.
+Bu $f$ fonksiyonuna **logaritmik alanlı indirgeme** (log-space reduction) denir. $B \in \mathrm{NL}$ ise ve her $A \in \mathrm{NL}$ için $A \le_{\ell} B$ ise, $B$ kümesine *NL-tam* denir.
 :::
 
 @lem:spcx-configurations gereğince $f$ için olan makine polinom sayıda adımdan sonra durur. Bu yüzden $|f(x)|$ en çok $|x|$'in bir polinomu kadardır ve $A \le_{\ell} B$ olması $A \le_p B$ olmasını gerektirir.
@@ -63,7 +63,7 @@ Ama soldan sağa sabit sayıda geçiş hiçbir şey eklemez. $N$, $V$'nin geçi�
 
 ## Yol problemi
 
-$G$, köşeleri $1, \dots, m$ olan yönlü bir çizge olsun. Onu bir kelime olarak, önce $1^m 0$, sonra tablosunun $m^2$ elemanı ile yazarız; burada $(u, v)$ için olan eleman, $u$'dan $v$'ye bir ayrıt varsa $1$'dir. Şu kümeye [[directed-path-problem|**yönlü çizgede yol problemi**]] (path problem in a directed graph) denir:
+$G$, köşeleri $1, \dots, m$ olan yönlü bir çizge olsun. Onu bir kelime olarak, önce $1^m 0$, sonra tablosunun $m^2$ elemanı ile yazarız; burada $(u, v)$ için olan eleman, $u$'dan $v$'ye bir ayrıt varsa $1$'dir. Şu kümeye **yönlü çizgede yol problemi** (path problem in a directed graph) denir:
 $$ \mathrm{PATH} = \{ \langle G, s, t \rangle : \text{bir yol vardır, başlangıcı } s \text{, bitişi } t \text{, çizgesi } G \} . $$
 
 ::: theorem thm:spcx-path-nl-complete (PATH NL-tamdır) {lean="none: Mathlib has no space classes"}

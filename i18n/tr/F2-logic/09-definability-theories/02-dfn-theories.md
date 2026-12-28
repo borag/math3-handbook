@@ -1,7 +1,7 @@
 ---
 title: Teoriler
 source: content/F2-logic/09-definability-theories/02-dfn-theories.md
-source_hash: "36078a27"
+source_hash: "904e02b5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Solda: tam bir $T$ teorisinin modelleri. Bunların izomorf olması gerekmez ama 
 Tam bir teorinin ikinci bir özelliği daha vardır ve F5 bunu kesinleştirir. Bir program elemanlarını birbiri ardına yazdırıyorsa, bir cümle kümesine *listelenebilir* diyelim. $T$, listelenebilir bir aksiyom kümesine sahip tam bir teori olsun. Her türetim sonlu bir nesne olduğundan, bir program aksiyomlardan yapılan tüm türetimleri listeleyebilir. Verilen bir $\sigma$ için program, $\sigma$ ya da $\neg \sigma$ cümlesinin bir türetimi görünene kadar bekler. $T$'nin tamlığı ve @thm:henk-completeness gereğince bunlardan biri mutlaka görünür. Böylece bir program her $\sigma$ için $T \models \sigma$ olup olmadığına karar verir.
 
 ::: remark rem:dfn-complete-decidable (Tam teoriler karar verilebilirdir)
-Sayılabilir bir dilde, listelenebilir bir aksiyom kümesine sahip tam bir teori karar verilebilirdir: bir program her cümle için onun bir sonuç olup olmadığına karar verir. F5 bunu, programların bir tanımıyla ispatlar.
+Sayılabilir bir dilde, listelenebilir bir aksiyom kümesine sahip tam bir teori karar verilebilirdir: bir program her cümle için onun bir sonuç olup olmadığına karar verir. F5 bunu sonlu diller için, programların kesin bir tanımıyla ispatlar.
 :::
 
 ::: check chk:dfn-theories

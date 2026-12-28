@@ -1,7 +1,7 @@
 ---
 title: Ayırıcı kümeler ve bağlantılılık
 source: content/D3-graph-theory/01-graph-connectivity/01-kcon-separators.md
-source_hash: "1ddcf916"
+source_hash: "5df78cf5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ $G$'yi bağlantısız yapan en küçük $F$ kümesi bir ayrıt kesimidir: $X$, $
 
 $\delta(G)$ en küçük derece olsun. Derecesi $\delta(G)$ olan bir köşedeki ayrıtlar bir ayrıt kesimi oluşturur ve bu ayrıtlar çıkarılınca o köşe yalıtılmış kalır. Bu yüzden $G$'nin en az iki köşesi varsa $\kappa'(G) \le \delta(G)$ olur. Whitney'in aşağıdaki teoremine göre [@whitney1932], bir köşe kesimi en çok bir ayrıt kesimi kadar büyüktür.
 
-::: theorem thm:kcon-whitney-inequality (Whitney eşitsizliği)
+::: theorem thm:kcon-whitney-inequality (Whitney eşitsizliği) {lean="none: this library has only the bound of the edge connectivity by the least degree, not the bound of the connectivity by the edge connectivity"}
 En az iki köşesi olan her $G$ çizgesi için
 $$ \kappa(G) \le \kappa'(G) \le \delta(G) . $$ {#eq:kcon-whitney}
 :::
@@ -63,9 +63,6 @@ $$ \kappa(G) \le \kappa'(G) \le \delta(G) . $$ {#eq:kcon-whitney}
 İkinci eşitsizlik yukarıda gösterildi. Birincisi için $[X, \overline{X}]$, büyüklüğü $k = \kappa'(G)$ olan bir ayrıt kesimi olsun. $X$'in her köşesi $\overline{X}$'in her köşesine komşuysa $a = \lvert X \rvert$ için $k = a(n - a)$ olur ve $a(n - a) - (n - 1) = (a - 1)(n - a - 1) \ge 0$ bulunur. Böylece $k \ge n - 1 \ge \kappa(G)$ olur.
 
 Aksi durumda, komşu olmayan $x \in X$ ve $y \in \overline{X}$ vardır. Kesimin her ayrıtı için bir köşe alarak bir $S$ kümesi kuralım. $x$'teki bir ayrıt için onun $\overline{X}$'teki ucunu, diğer her ayrıt için onun $X$'teki ucunu alın. Bu durumda $\lvert S \rvert \le k$ olur. $xy$ bir ayrıt olmadığı için ne $x$ ne de $y$, $S$'nin içindedir. $x$'ten $y$'ye giden bir yol kesimi $u \in X$ olan bir $uv$ ayrıtıyla geçer ve $u \ne x$ ise $u \in S$, $u = x$ ise $v \in S$ olur. Böylece $S$, $x$'i $y$'den ayırır ve $\kappa(G) \le \lvert S \rvert \le k$ olur.
-:::
-
-::: lean thm:kcon-whitney-inequality
 :::
 
 İki eşitsizlik de kesin olabilir. @fig:kcon-whitney-strict içindeki çizgede $v$ köşesi tek başına bir ayırıcı kümedir, yani $\kappa = 1$ olur. Her ayrıt kesiminin en az iki ayrıtı vardır, yani $\kappa' = 2$ ve $\delta = 3$ olur.

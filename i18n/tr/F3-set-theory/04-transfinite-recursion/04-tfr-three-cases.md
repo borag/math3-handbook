@@ -1,7 +1,7 @@
 ---
 title: Üç durumlu özyineleme
 source: content/F3-set-theory/04-transfinite-recursion/04-tfr-three-cases.md
-source_hash: "acbd9aff"
+source_hash: "af141638"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,7 @@ Sonlu ötesi özyineleme ile yapılan tanımların çoğu, her adımda $F \restr
 
 ::: proposition prop:tfr-three-cases (Üç durumlu özyineleme)
 $a$ bir küme olsun ve $G_1$ ile $G_2$ bütün kümeler üzerinde tanımlı sınıf fonksiyonları olsun. Ordinaller üzerinde, aşağıdaki koşulları sağlayan tek bir $F$ sınıf fonksiyonu vardır:
+
 1. $F(0) = a$;
 2. her $\alpha$ ordinali için $F(\alpha + 1) = G_1(F(\alpha))$;
 3. her $\lambda$ limit ordinali için $F(\lambda) = G_2(F \restriction \lambda)$.

@@ -1,7 +1,7 @@
 ---
 title: "İşaretleme ve Campbell teoremi"
 source: content/P4-stochastic-processes/05-poisson-processes/05-ppp-campbell.md
-source_hash: "657618fd"
+source_hash: "b891011e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Zamandaki noktalar ve yükseklik olarak işaretleri. (a) $[0, 20]$ üzerinde hı
 
 Bütün hasarların toplamı gibi, noktalar üzerinden bir toplamın dağılımını **Campbell teoremi** (Campbell's theorem) verir.
 
-::: theorem thm:ppp-campbell (Campbell teoremi)
+::: theorem thm:ppp-campbell (Campbell teoremi) {lean="none: this library has only the mean for a nonnegative function, not the integrable case and parts 2 to 4"}
 $N$, $S$ üzerinde, yoğunluğu $\Lambda$ ve noktaları $X_i$ olan bir nokta süreci ve $f \colon S \to \mathbb{R}$ ölçülebilir olsun.
 
 1. $f \ge 0$ ya da $\int \lvert f \rvert \, d\Lambda < \infty$ ise $\mathbb{E}\big[\sum_i f(X_i)\big] = \int f \, d\Lambda$'dır. İkinci durumda toplam hemen hemen kesin olarak mutlak yakınsar.

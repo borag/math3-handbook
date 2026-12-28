@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/D1-discrete-mathematics/00-front/01-d1-how-to-use.md
-source_hash: "03981819"
+source_hash: "91c4fb4e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün kullandığı, bu kitabın ve F1'in bölümleri.
 4. Kısımlar. Her kısım, elle sayabileceğiniz ya da çizebileceğiniz küçük bir durumla başlar, sonra tanımları, tam ispatlarıyla teoremleri ve başka örnekleri verir. “Dikkat” adlı bir kutu, yapılması kolay bir hatayı adlandırır.
 5. Algoritmalar. Birçok kısım, Go dilinde bir programla birlikte bir algoritma verir. Programlar, kitabın kaynağındaki `examples/D1` klasöründedir ve onları kontrol eden testlerle birliktedir. Programlar permütasyonları ve alt kümeleri listeler, binom katsayılarını, Stirling sayılarını ve bölüntülerin sayısını hesaplar ve bir derece listesini test eder. Bölüm 10'un aramalarını da çalıştırır, en küçük kapsayan ağaçlar ve Prüfer kodları kurar, eşlemeler ve kararlı eşlemeler bulur ve çizgeleri boyar. Başkaları doğum günlerinin ve kuponların simülasyonunu yapar, listeleri sıralar ve Dijkstra algoritmasını çalıştırır.
-6. “Lean'de” adlı kutular. Kitabın teoremlerinin çoğu, bir ispatın her adımını kontrol eden bir bilgisayar programı olan Lean ile de ispatlanmıştır. Kutu, teoremin Lean'deki adını ve Lean'in okuduğu biçimiyle ifadesini verir. Bu kutuları atlayabilirsiniz. F1, Bölüm 12 bunları okumayı öğretir.
+6. “Lean'de” adlı kutular. Kitabın teoremlerinin çoğu, bir ispatın her adımını kontrol eden bir bilgisayar programı olan Lean ile de ispatlanmıştır. Kutu, teoremin Lean'deki adını ve Lean'in okuduğu biçimiyle ifadesini verir. Bu kutuları atlayabilirsiniz. F1, Kısım 1.6'dan başlayarak bunları okumayı öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevapları bölümün sonundadır.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Bir özet.

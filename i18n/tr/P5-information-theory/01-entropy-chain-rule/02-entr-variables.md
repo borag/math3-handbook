@@ -1,7 +1,7 @@
 ---
 title: Alfabeler, dağılımlar ve kelimeler
 source: content/P5-information-theory/01-entropy-chain-rule/02-entr-variables.md
-source_hash: "45afee8c"
+source_hash: "7e6a9e8e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ $$ p(x^n) = p(x_1) \, p(x_2 \mid x_1) \, p(x_3 \mid x_1 x_2) \cdots p(x_n \mid x
 $i = 1$ için çarpan $p(x_1)$ olur, çünkü boş geçmiş hiçbir şey söylemez. $X_i$'ler $X$'in bağımsız kopyalarıysa $p(x^n) = p(x_1) p(x_2) \cdots p(x_n)$ olur.
 
 ::: example ex:entr-word (Bir kelimenin olasılığı)
-Harfler bağımsız olsun ve $p(a) = \frac23$ ile $p(b) = \frac13$ olsun. $aab$ kelimesinin olasılığı $\frac23 \cdot \frac23 \cdot \frac13 = \frac4{27}$ olur; $aba$ ve $baa$ kelimelerininki de aynıdır. Bir kelimenin olasılığı yalnızca içindeki $b$ harflerinin sayısına bağlıdır.
+Harfler bağımsız olsun ve $p(a) = \frac23$ ile $p(b) = \frac13$ olsun. $aab$ kelimesinin olasılığı $\frac23 \cdot \frac23 \cdot \frac13 = \frac4{27}$ olur; $aba$ ve $baa$ kelimelerininki de aynıdır. Aynı uzunluktaki kelimeler arasında, bir kelimenin olasılığı yalnızca içindeki $b$ harflerinin sayısına bağlıdır.
 :::
 
 ::: check chk:entr-variables

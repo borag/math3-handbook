@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N4-ordinary-differential-equations/01-first-order/solutions.md
-source_hash: "04964b57"
+source_hash: "d954e48a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -115,7 +115,7 @@ $\varepsilon$ ile denge noktaları $y^2 - ry - \varepsilon = 0$ denklemini çöz
 
 ::: solution exr:foe-exact-test-proof
 İkinci integral $\int_{y_0}^y N(t, s) \, ds$'dir ve birinci integral $y$'ye bağlı değildir. Dolayısıyla analizin temel teoremi gereğince $F_y = N(t, y)$ olur. $F_t$ için birinci integral $M(t, y_0)$ verir. İkincide $N_t$ dikdörtgen üzerinde süreklidir, bu yüzden integral işareti altında türev alabiliriz:
-$$ F_t(t, y) = M(t, y_0) + \int_{y_0}^y N_t(t, s) \, ds = M(t, y_0) + \int_{y_0}^y M_y(t, s) \, ds = M(t, y_0) + M(t, y) - M(t, y_0) = M(t, y) . $$
+$$ \begin{aligned} F_t(t, y) &= M(t, y_0) + \int_{y_0}^y N_t(t, s) \, ds \\ &= M(t, y_0) + \int_{y_0}^y M_y(t, s) \, ds = M(t, y_0) + M(t, y) - M(t, y_0) = M(t, y) . \end{aligned} $$
 Yolun parçaları $R$ içinde kalır, çünkü $R$ bir dikdörtgendir. Başka biçimli bir kümede parçalar kümeden çıkabilir ve o zaman Poincaré lemması gerekir.
 :::
 

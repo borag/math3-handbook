@@ -1,12 +1,12 @@
 ---
 title: Sonraki adım
 source: content/D1-discrete-mathematics/99-back/04-d1-where-next.md
-source_hash: "0946d96c"
+source_hash: "d65065f6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Artık dizilimleri, seçimleri ve bölüntüleri sayabilir, bir sayımı bir indirgeme bağıntısına ya da bir üreteç fonksiyona dönüştürüp çözebilirsiniz. Çizgeler, ağaçlar, eşlemeler ve boyamalar hakkındaki ilk teoremleri ve Ramsey teorisinin ilk teoremlerini ispatlayabilirsiniz. Sonlu uzaylarda olasılıkları ve beklenen değerleri hesaplayabilir, bir algoritmanın maliyetini O gösterimiyle ölçebilirsiniz. Bu beceriler birkaç yol açar. Aşağıdaki kitaplardan D2, D3, D11, P1 ve D12 yazılmıştır, D4'ün büyük bölümü yazılmıştır, son başlıktaki kitaplar ise henüz yazılmamıştır. Bu sayfa onların neleri ele alacağını söyler.
+Artık dizilimleri, seçimleri ve bölüntüleri sayabilir, bir sayımı bir indirgeme bağıntısına ya da bir üreteç fonksiyona dönüştürüp çözebilirsiniz. Çizgeler, ağaçlar, eşlemeler ve boyamalar hakkındaki ilk teoremleri ve Ramsey teorisinin ilk teoremlerini ispatlayabilirsiniz. Sonlu uzaylarda olasılıkları ve beklenen değerleri hesaplayabilir, bir algoritmanın maliyetini O gösterimiyle ölçebilirsiniz. Bu beceriler birkaç yol açar. Aşağıdaki kitaplardan D2, D3, D11, P1, D12 ve D4 yazılmıştır. Son başlıktakilerden D7 ve D5 yazılmıştır, öteki kitaplar ise henüz yazılmamıştır. Bu sayfa onların neleri ele alacağını söyler.
 
 ## D2 Kombinatorik
 
@@ -30,12 +30,12 @@ Bölüm 16 sıralamanın ve Dijkstra algoritmasının maliyetini ölçtü ve ana
 
 ## D4 Olasılıksal Yöntem
 
-@sec:erdos-lower-bound kısmı, Ramsey sayıları için bir alt sınırı rastgele bir boyamayla ispatladı, @sec:probabilistic-method kısmı da bu yöntemin ilk adımlarını attı. D4 bunu birinci ve ikinci moment yöntemleriyle, değişikliklerle, rastgele çizgelerle ve Lovász yerel lemmasıyla bir araç hâline getirir. Sonraki bölümleri bağımlı rastgele seçimi, açığa çıkarma martingallerini, korelasyon eşitsizliklerini, Janson eşitsizliğini ve diskrepansı ele alır. Önce D3'ü ve P3 Olasılık Teorisi'ni gerektirir. On iki bölümünün onu yazılmıştır. Öteki ikisi derandomizasyonu ve eşikleri ele alacaktır.
+@sec:erdos-lower-bound kısmı, Ramsey sayıları için bir alt sınırı rastgele bir boyamayla ispatladı, @sec:probabilistic-method kısmı da bu yöntemin ilk adımlarını attı. D4 bunu birinci ve ikinci moment yöntemleriyle, değişikliklerle, rastgele çizgelerle ve Lovász yerel lemmasıyla bir araç hâline getirir. Sonraki bölümleri bağımlı rastgele seçimi, açığa çıkarma martingallerini, korelasyon eşitsizliklerini, Janson eşitsizliğini, diskrepansı, rastgelelikten arındırmayı ve eşikleri ele alır. Önce D3'ü ve P3 Olasılık Teorisi'ni gerektirir.
 
 ## Daha sonra
 
-D7 Ekstremal Kombinatorik D4'ten başlayacak ve Turán teoreminin D3'te yaptığı gibi, bir örüntünün mutlaka ortaya çıkmasından önce bir yapının kaç ayrıtı ya da kümesi olabileceğini soracak. D17 Ramsey Teorisi D7'yi izleyecek ve Bölüm 14'ü sürdürecek; oradaki @sec:schur kısmının Schur teoremi, sayılar için Ramsey türünden ilk teoremdi. D19 Tasarımlar ve Ayrışımlar, D7'yi ve D5'i gerektirecek.
+D7 Ekstremal Kombinatorik D4'ten başlar ve Turán teoreminin D3'te yaptığı gibi, bir örüntünün mutlaka ortaya çıkmasından önce bir yapının kaç ayrıtı ya da kümesi olabileceğini sorar. D17 Ramsey Teorisi D7'yi izleyecek ve Bölüm 14'ü sürdürecek; oradaki @sec:schur kısmının Schur teoremi, sayılar için Ramsey türünden ilk teoremdi. D19 Tasarımlar ve Ayrışımlar, D7'yi ve D5'i gerektirecek.
 
-D5 Kodlama Teorisi, D2'yi ve A5 Galois Teorisi'ni gerektirecek. Sonlu cisimler üzerinde Hamming, Reed-Solomon ve Reed-Muller kodlarını kuracak ve büyüklüklerine ilişkin sınırları sayarak ispatlayacak. D6 Cebirsel Kombinatorik, D2'yi ve A8 Sonlu Grupların Temsilleri'ni gerektirecek. Simetrik fonksiyonları ve RSK eşlemesini kuracak; bu eşlemede Bölüm 8'in bölüntüleri simetrik grupların temsillerini indisler.
+D5 Kodlama Teorisi, D2'yi ve A5 Galois Teorisi'ni gerektirir. Sonlu cisimler üzerinde Hamming, Reed-Solomon ve Reed-Muller kodlarını kurar ve büyüklüklerine ilişkin sınırları sayarak ispatlar. D6 Cebirsel Kombinatorik, D2'yi ve A8 Sonlu Grupların Temsilleri'ni gerektirecek. Simetrik fonksiyonları ve RSK eşlemesini kuracak; bu eşlemede Bölüm 8'in bölüntüleri simetrik grupların temsillerini indisler.
 
-D13 Kısmi Sıralı Kümeler, Kafesler ve Matroidler, D2'yi ve D3'ü gerektirecek. Bir çizgenin ormanları matroidin ilk örneğidir ve @sec:minimum-spanning-trees kısmındaki açgözlü algoritma, bir çizge üzerinde hangi nedenle işe yarıyorsa bir matroid üzerinde de aynı nedenle işe yarar. C7 Kombinatoryal Optimizasyon, C4 Optimizasyon'u, D3'ü ve D12'yi gerektirecek. Bölüm 12'deki Kőnig ve Hall teoremlerini, doğrusal programların dualitesinin durumları olarak ele alacak. D14 Hesaplama Karmaşıklığı, F5 Hesaplanabilirlik'i, D4'ü ve D12'yi gerektirecek ve dönüm noktası PCP teoremi olacak. D15 Rastgele Algoritmalar, D4'ü, D12'yi ve P4 Stokastik Süreçler'i gerektirecek ve rastgele seçimleri algoritma tasarımının bir yöntemi hâline getirecek. Bu öteki ön koşullardan A5, A8, C4 ve F5 yazılmıştır, P4 ise henüz yazılmamıştır.
+D13 Kısmi Sıralı Kümeler, Kafesler ve Matroidler, D2'yi ve D3'ü gerektirecek. Bir çizgenin ormanları matroidin ilk örneğidir ve @sec:minimum-spanning-trees kısmındaki açgözlü algoritma, bir çizge üzerinde hangi nedenle işe yarıyorsa bir matroid üzerinde de aynı nedenle işe yarar. C7 Kombinatoryal Optimizasyon, C4 Optimizasyon'u, D3'ü ve D12'yi gerektirecek. Bölüm 12'deki Kőnig ve Hall teoremlerini, doğrusal programların dualitesinin durumları olarak ele alacak. D14 Hesaplama Karmaşıklığı, F5 Hesaplanabilirlik'i, D4'ü ve D12'yi gerektirecek ve dönüm noktası PCP teoremi olacak. D15 Rastgele Algoritmalar, D4'ü, D12'yi ve P4 Stokastik Süreçler'i gerektirecek ve rastgele seçimleri algoritma tasarımının bir yöntemi hâline getirecek. Burada adı geçen öteki ön koşullar, yani A5, A8, C4, F5 ve P4 yazılmıştır.

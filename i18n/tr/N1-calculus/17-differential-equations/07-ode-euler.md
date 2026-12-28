@@ -1,7 +1,7 @@
 ---
 title: Euler yöntemi
 source: content/N1-calculus/17-differential-equations/07-ode-euler.md
-source_hash: "0eb18e95"
+source_hash: "9f8c3a6f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ $$ y_{k+1} = y_k + h\, f(x_k, y_k), \qquad k = 0, 1, 2, \dots , $$ {#eq:ode-eule
 değerlerini, $(x_k, y_k) \in D$ olduğu sürece hesaplar. $y_k$ değeri $y(x_k)$ için yaklaşık değerdir ve $(x_k, y_k)$ noktalarından geçen kırık çizgi Euler çokgenidir.
 :::
 
+::: lean def:euler-method
+:::
+
 ::: algorithm alg:euler-method (Euler yöntemi)
 1. girdi: $f$ fonksiyonu, $(x_0, y_0)$ başlangıcı, $h > 0$ adımı ve $n$ adım sayısı
 2. $k = 0, 1, \dots, n - 1$ için: $x_k = x_0 + kh$ ve $y_{k+1} = y_k + h f(x_k, y_k)$ olsun
 3. $y_0, y_1, \dots, y_n$ değerlerini döndürün
+:::
+
+::: lean alg:euler-method
 :::
 
 Bu bölümün Go programı tam da bunu yapar.
@@ -69,6 +75,9 @@ Euler yöntemi her adımın yalnızca sol ucundaki eğimi kullanır. Heun yönte
 3. $\quad$ $s_1 = f(x_k, y_k)$ ve $s_2 = f(x_k + h, y_k + h s_1)$ olsun
 4. $\quad$ $y_{k+1} = y_k + \tfrac12 h (s_1 + s_2)$ olsun
 5. $y_0, y_1, \dots, y_n$ değerlerini döndürün
+:::
+
+::: lean alg:heun-method
 :::
 
 ```go file=examples/N1/euler/euler.go region=heun

@@ -1,7 +1,7 @@
 ---
 title: "Formlar: KLMN teoremi ve Hardy eşitsizliği"
 source: content/N12-spectral-theory/07-perturbation-theory/04-krel-klmn.md
-source_hash: "d30a7f74"
+source_hash: "85ff6d58"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $$ 0 \le \int |\nabla u + c F u|^2 = \int |\nabla u|^2 + c^2 \int \frac{|u|^2}{|
 Son terime $\{|x| > \varepsilon\}$ üzerinde kısmi integrasyon uygulayın. Sınır terimi en çok, $\varepsilon^{-1} \sup |u|^2$ ile kürenin $\omega \varepsilon^{n-1}$ alanının çarpımıdır; bu ise $n \ge 3$ olduğundan $\varepsilon \to 0$ iken $0$'a yakınsar. Demek ki $c \int F \cdot \nabla |u|^2 = -c(n - 2) \int |u|^2 |x|^{-2} = -2c^2 \int |u|^2 |x|^{-2}$'dir ve eşitsizlik $c^2 \int |u|^2 |x|^{-2} \le \int |\nabla u|^2$, yani @eq:krel-hardy olur. $u \in H^1$ için, $H^1$'de $u_k \to u$ olan ve bir alt dizi için hemen her yerde yakınsayan $u_k \in C_c^\infty$ seçin (@prop:lsp-riesz-subsequence). Fatou lemması $u$ için @eq:krel-hardy eşitsizliğini verir.
 
 *Sabit.* $0 < \varepsilon < 1$ için $u_\varepsilon(x) = \varphi(|x|)$ olsun; burada $r < 1$ için $\varphi(r) = r^{\varepsilon - c} (1 - r)$ ve $r \ge 1$ için $\varphi = 0$'dır. O zaman $u_\varepsilon \in H^1(\mathbb{R}^n)$'dir ve kutupsal koordinatlarla
-$$ \int \frac{|u_\varepsilon|^2}{|x|^2} = \omega \int_0^1 r^{2\varepsilon - 1} (1 - r)^2 \, dr = \frac{\omega}{\varepsilon (2\varepsilon + 1)(2\varepsilon + 2)} , \qquad \int |\nabla u_\varepsilon|^2 = \omega \int_0^1 r^{2\varepsilon - 1} \big( (\varepsilon - c) - (\varepsilon - c + 1) r \big)^2 \, dr . $$
+$$ \begin{gathered} \int \frac{|u_\varepsilon|^2}{|x|^2} = \omega \int_0^1 r^{2\varepsilon - 1} (1 - r)^2 \, dr = \frac{\omega}{\varepsilon (2\varepsilon + 1)(2\varepsilon + 2)} , \\ \int |\nabla u_\varepsilon|^2 = \omega \int_0^1 r^{2\varepsilon - 1} \big( (\varepsilon - c) - (\varepsilon - c + 1) r \big)^2 \, dr . \end{gathered} $$
 İkinci integral, $\omega (\varepsilon - c)^2 / 2\varepsilon$ ile $\varepsilon \to 0$ iken sınırlı kalan bir terimin toplamıdır. Demek ki sağdaki integralin soldakine oranı $c^2$'ye yakınsar (@fig:krel-hardy) ve $1/c^2$'den küçük hiçbir sabit işe yaramaz.
 :::
 

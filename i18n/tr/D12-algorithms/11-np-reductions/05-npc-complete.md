@@ -1,7 +1,7 @@
 ---
 title: NP-zor ve NP-tam problemler
 source: content/D12-algorithms/11-np-reductions/05-npc-complete.md
-source_hash: "6ffa1cd7"
+source_hash: "70823207"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Her $A \in \mathrm{NP}$ için $A \le_p B$ ise $B$ karar problemine **NP-zor** (N
 
 NP-zor bir problem NP içinde olmayabilir. Durma problemi, yani makineler ile üzerinde durdukları girdilerden oluşan ikililerin kümesi, NP-zordur ve karar verilebilir bile değildir (@exr:npc-halting). Bu terim, karar problemi olmayan problemler için de kullanılır: bir optimizasyon probleminin çözümü, polinom zamanlı ek işle NP-zor bir karar problemine karar verdiriyorsa bu optimizasyon problemi NP-zordur. Bu anlamda Bölüm 8'deki gezgin satıcı problemi NP-zordur.
 
-::: theorem thm:npc-complete-in-p (P içindeki bir NP-tam problem)
+::: theorem thm:npc-complete-in-p (P içindeki bir NP-tam problem) {lean="none: this library has only part 3, not the claim that P equals NP when one NP-complete problem is in P"}
 $B$ NP-tam olsun.
 
 1. $B \in \mathrm{P}$ ise $\mathrm{P} = \mathrm{NP}$ olur.
@@ -31,9 +31,6 @@ $B$ NP-tam olsun.
 1. $A \in \mathrm{NP}$ olsun. O zaman $A \le_p B$ ve $B \in \mathrm{P}$ olduğundan @prop:npc-p-closed gereğince $A \in \mathrm{P}$ olur. Buradan $\mathrm{NP} \subseteq \mathrm{P}$ çıkar. Diğer kapsamayı @thm:npc-p-in-np verir.
 2. $A \in \mathrm{NP}$ için $A \le_p B$ ve $B \le_p C$ olduğundan, @thm:npc-reduction-transitive gereğince $A \le_p C$ olur. Yani $C$ NP-zordur ve NP içindedir.
 3. İkisinin her biri NP içindedir ve diğeri NP-zordur.
-:::
-
-::: lean thm:npc-complete-in-p
 :::
 
 Demek ki NP-tam problemler birlikte ayakta kalır ya da birlikte düşer. Bunlardan birinin polinom zamanlı bir algoritması varsa NP içindeki bütün problemlerin vardır. Birinin yoksa hiçbirinin yoktur. On yıllarca çabaya rağmen böyle bir algoritma bilinmiyor. NP-tamlık ispatının pratik anlamı budur: hızlı bir kesin algoritmanın bulunamayacağına dair güçlü bir kanıttır.

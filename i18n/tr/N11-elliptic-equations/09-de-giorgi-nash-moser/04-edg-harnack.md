@@ -1,7 +1,7 @@
 ---
 title: "Harnack eşitsizliği"
 source: content/N11-elliptic-equations/09-de-giorgi-nash-moser/04-edg-harnack.md
-source_hash: "c18244ec"
+source_hash: "d66b87fb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,7 @@ Pozitif bir fonksiyonun $1$ ile $16$ arasındaki değerleri için $m_p(u, B)$ or
 
 ::: proposition prop:edg-moser (Pozitif bir fonksiyonun kuvvetleri)
 Bir $\varepsilon > 0$ için $u \ge \varepsilon$ ile $u \in H^1(B_R)$ olsun. $C$ sabitleri yalnızca $n$, $a_0$ ve $a_1$'e, söylendiği yerde $p$ ve $\bar p$'ye de bağlıdır.
+
 1. $-\operatorname{div}(A \nabla u) \le 0$ ve $p > 1$ ise $\sup_{B_{R/2}} u \le C \, m_p(u, B_R)$'dir; burada $C$, $p$'ye de bağlıdır.
 2. $-\operatorname{div}(A \nabla u) \ge 0$ ve $p > 0$ ise $\sup_{B_{R/2}} u^{-p} \le \frac{C}{|B_R|} \int_{B_R} u^{-p} \, dx$'tir.
 3. $-\operatorname{div}(A \nabla u) \ge 0$ ve $0 < p < \bar p < \chi$ ise $m_{\bar p}(u, B_{R/2}) \le C \, m_p(u, B_R)$'dir; burada $C$, $p$ ve $\bar p$'ye de bağlıdır.

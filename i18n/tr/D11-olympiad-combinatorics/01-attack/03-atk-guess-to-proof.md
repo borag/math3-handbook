@@ -1,7 +1,7 @@
 ---
 title: Tahminden ispata
 source: content/D11-olympiad-combinatorics/01-attack/03-atk-guess-to-proof.md
-source_hash: "fc98a006"
+source_hash: "90feba6d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ ve $J(1) = 1$ olur.
 
 ::: proof
 Yukarıdaki iki paragrafa göre çemberin çevresinde bir tur, $2n$ kişilik oyunu $k \mapsto 2k - 1$ yeniden adlandırmasıyla $n$ kişilik oyuna çevirir. $2n + 1$ kişilik oyunu ise $k \mapsto 2k + 1$ yeniden adlandırmasıyla $n$ kişilik oyuna çevirir. Küçük oyunda hayatta kalan $J(n)$ olduğundan büyük oyunda hayatta kalan $2J(n) - 1$ ya da $2J(n) + 1$ olur. Bir kişi varsa o kişi hayatta kalır.
+:::
+
+::: lean lem:atk-josephus-rec
 :::
 
 ::: proposition prop:atk-josephus (Hayatta kalan)

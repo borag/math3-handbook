@@ -1,7 +1,7 @@
 ---
 title: Diziler
 source: content/D2-combinatorics/07-symbolic-method/02-smb-sequence.md
-source_hash: "9410f221"
+source_hash: "c75a0bbf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Bir [[integer-partition|bölüntü]], parçaların sırası unutulmuş bir bile�
 4'ün 8 bileşimi, parçalara kesilmiş 4 birim kutudan oluşan bir çubuk olarak gösterilmiştir. Her parça bileşimin bir parçasıdır ve kendi rengi vardır. Bir bileşim, kutular arasındaki 3 boşluktan kesilecek olanların seçimidir, bu yüzden $2^3$ tanedir.
 :::
 
-::: proposition prop:smb-compositions (Bileşimleri saymak)
+::: proposition prop:smb-compositions (Bileşimleri saymak) {lean="none: this library has only the number of all compositions, not the generating function"}
 $S$, pozitif tam sayılardan oluşan bir küme olsun ve $c_S(n)$, $n$'nin bütün parçaları $S$ içinde olan bileşimlerinin sayısı olsun. O zaman şu eşitlik geçerlidir:
 $$ \sum_{n \ge 0} c_S(n) \, x^n = \frac{1}{1 - \sum_{s \in S} x^s} . $$ {#eq:smb-compositions}
 $S$ bütün pozitif tam sayıların kümesi ise seri $(1 - x)/(1 - 2x)$'tir ve $n \ge 1$ için $2^{n-1}$ bileşim vardır. Bunların tam $\binom{n-1}{k-1}$ tanesi $k$ parçalıdır.
@@ -56,9 +56,6 @@ $S$ bütün pozitif tam sayıların kümesi ise seri $(1 - x)/(1 - 2x)$'tir ve $
 $\mathcal{I}_S$, $S$ içindeki tam sayıların sınıfı olsun ve $s$ sayısının büyüklüğü $s$ alınsın. Bu sınıfın üreteç fonksiyonu $\sum_{s \in S} x^s$'tir ve parçaları $S$ içinde olan bileşimler $\operatorname{SEQ}(\mathcal{I}_S)$ sınıfıdır. Yani @eq:smb-compositions eşitliği, @eq:smb-sequence eşitliğinin kendisidir. Bütün pozitif tam sayılar için $\sum_{s \ge 1} x^s = x/(1 - x)$ olur ve şu eşitlik geçerlidir:
 $$ \frac{1}{1 - \frac{x}{1 - x}} = \frac{1 - x}{1 - 2x} = 1 + \sum_{n \ge 1} 2^{n-1} x^n . $$
 $k$ parçalı bileşimler $\mathcal{I}^k$ sınıfıdır, serisi $x^k/(1 - x)^k$'dir ve bu serideki $x^n$'nin katsayısı @eq:gf-negative-powers gereğince $\binom{n-1}{k-1}$'dir.
-:::
-
-::: lean prop:smb-compositions
 :::
 
 @fig:smb-compositions içindeki resim, aynı sayıları seri kullanmadan verir. $n$'nin bir bileşimi, bir çubuğun $n - 1$ boşluğu arasından yapılan kesimlerin bir kümesidir ve $k$ parçalı bir bileşim $k - 1$ kesimin bir kümesidir. Parçalar kısıtlandığında seri işe yarar.

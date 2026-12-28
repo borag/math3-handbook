@@ -1,7 +1,7 @@
 ---
 title: İki kâhin
 source: content/D14-computational-complexity/04-polynomial-hierarchy/08-phie-two-oracles.md
-source_hash: "5d7ae48a"
+source_hash: "c83f6984"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -85,6 +85,6 @@ Görelileşen bir ispat, $\Sigma_2^p$ ile $\Sigma_1^p$ sınıflarını da birbir
 
 ::: check chk:phie-two-oracles
 1. @ex:phie-stages içinde $p_2(n) = 4n^2$ olursa $n_2$ kaçtır?
-2. @eq:phie-stage neden yalnızca $j = i - 1$ için değil de bütün $j < i$ için $n_i > p_j(n_j)$ koşulunu gerektirir?
+2. @eq:phie-stage içinde $n_i > p_j(n_j)$ koşulunu yalnızca $j = i - 1$ için istemek yeterli olurdu. Koşul o zaman neden bütün $j < i$ için sağlanır ve ispat buna nerede ihtiyaç duyar?
 3. @ex:phie-stages içindeki aşama 1'de $P_1$ hem $000$ hem de $001$ kelimesini sorar ve reddederse $B$ kümesine hangi kelime girer?
 :::

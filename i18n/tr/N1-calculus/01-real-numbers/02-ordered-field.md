@@ -1,7 +1,7 @@
 ---
 title: Sıralı cismin aksiyomları
 source: content/N1-calculus/01-real-numbers/02-ordered-field.md
-source_hash: "fe4a39f3"
+source_hash: "d6982340"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ Sıralı bir cisimde, bütün $x, y, z$ için:
 6. O3, $x + u \le y + u$ ve $y + u \le y + v$ verir; O2 ikisini birleştirir.
 :::
 
+::: lean prop:reals-order-rules
+:::
+
 ::: example ex:reals-no-order (Sıralaması olmayan bir cisim)
 $F = \{0, 1\}$ olsun ve $1 + 1 = 0$ olsun. $F$'nin O1-O4 aksiyomlarını sağlayan bir sıralaması olduğunu varsayın. @prop:reals-order-rules içindeki madde 3 $1 > 0$ verir. Sonra O3, $1 + 1 > 0 + 1 = 1 > 0$ verir, yani O2 ile $1 + 1 > 0$. Ama $1 + 1 = 0$ ve O1, $0 > 0$ olmasına izin vermez. Demek ki böyle bir sıralama yoktur. Aynı akıl yürütme, sıralı bir cisimde $1$, $1 + 1$, $1 + 1 + 1$ ve benzeri sayıların hepsinin farklı ve pozitif olduğunu gösterir. Yani sıralı bir cisim $\mathbb{N}$'nin, $\mathbb{Z}$'nin ve $\mathbb{Q}$'nun bir kopyasını içerir.
 :::
@@ -67,6 +70,9 @@ Sayı doğrusunda bir sayının bir büyüklüğü ve bir tarafı vardır. Mutla
 Sıralı bir cisimde $x$ sayısının **mutlak değer**i (absolute value) şudur:
 $$ \lvert x \rvert = \begin{cases} x & \text{eğer } x \ge 0, \\ -x & \text{eğer } x < 0 . \end{cases} $$
 $x$ ile $y$ arasındaki uzaklık $\lvert x - y \rvert$ sayısıdır.
+:::
+
+::: lean def:reals-absolute-value
 :::
 
 Böylece $\lvert 3 \rvert = 3$, $\lvert -3 \rvert = 3$ ve $\lvert 0 \rvert = 0$ olur. $-2$ ile $3$ arasındaki uzaklık $\lvert -2 - 3 \rvert = 5$ sayısıdır ve bu, birinden ötekine giden birim adımların sayısıdır. @fig:reals-abs-distance iki uzaklığı ve bir noktaya verilen bir uzaklıktan daha yakın noktaların kümesini çiziyor.
@@ -84,6 +90,9 @@ Bütün $x, y$ için ve her $a \ge 0$ için:
 2. $-\lvert x \rvert \le x \le \lvert x \rvert$.
 3. $\lvert xy \rvert = \lvert x \rvert \, \lvert y \rvert$.
 4. Ancak ve ancak $-a \le x \le a$ ise $\lvert x \rvert \le a$ olur. İki yerde de $<$ yazıldığında aynısı geçerlidir.
+:::
+
+::: lean prop:reals-abs-rules
 :::
 
 Madde 4, uzaklık hakkındaki bir önermeyi mutlak değersiz iki eşitsizliğe çevirir. $x$ yerine $x - c$ ile şöyle okunur:

@@ -1,7 +1,7 @@
 ---
 title: Monoton fonksiyonlar ve tersleri
 source: content/N1-calculus/06-intervals/05-int-inverse.md
-source_hash: "ab4c7e3b"
+source_hash: "051cd977"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Karekök kareyi geri alır: $x \ge 0$ için $\sqrt{x^2} = x$ ve $(\sqrt x)^2 = x
 
 ::: definition def:strictly-monotone (Kesin monoton fonksiyonlar)
 $f : D \to \mathbb{R}$ olsun. Her $x, y \in D$ için $x < y$ iken $f(x) < f(y)$ oluyorsa $f$ fonksiyonuna $D$ üzerinde **kesin artan** (strictly increasing) denir; $x < y$ iken $f(x) > f(y)$ oluyorsa **kesin azalan** denir. Kesin artan ya da kesin azalan bir fonksiyona kesin monoton denir.
+:::
+
+::: lean def:strictly-monotone
 :::
 
 Kesin monoton bir fonksiyon birebirdir: $x \ne y$ iken $f(x) \ne f(y)$ olur. Bu yüzden $f(D)$ görüntüsü üzerinde, $f(x) = v$ iken $f^{-1}(v) = x$ ile tanımlı bir $f^{-1}$ tersi vardır. Grafikte ters fonksiyon iki koordinatın yerini değiştirir: $f$ grafiğinin $(a, f(a))$ noktası, $f^{-1}$ grafiğinin $(f(a), a)$ noktasıdır. @fig:int-inverse bu yansımayı $y = x$ doğrusuna göre gösteriyor.
@@ -45,6 +48,9 @@ $f$, bir $I$ aralığı üzerinde sürekli ve kesin artan olsun ve $J = f(I)$ ol
 @cor:int-image-interval gereğince $J$ bir aralıktır. $g = f^{-1}$ olsun. $J$ içinde $u < v$ ve $g(u) \ge g(v)$ olsaydı, $f$ artan olduğundan $u = f(g(u)) \ge f(g(v)) = v$ olurdu. Bu yanlıştır, dolayısıyla $g$ kesin artandır.
 
 $v \in J$, $c = g(v)$ ve $\varepsilon > 0$ olsun. Önce $c$ noktasının $I$ aralığının bir ucu olmadığını varsayın. $0 < \eta \le \varepsilon$ ve $c \pm \eta \in I$ olacak şekilde bir $\eta$ seçin. O zaman $f(c - \eta) < v < f(c + \eta)$ olur. $\delta$, $v - f(c - \eta)$ ile $f(c + \eta) - v$ sayılarının küçüğü olsun. $|u - v| < \delta$ olan $u \in J$ için $f(c - \eta) < u < f(c + \eta)$ olur. $g$ artan olduğundan $c - \eta < g(u) < c + \eta$ olur, yani $|g(u) - g(v)| < \varepsilon$ çıkar. $c$ noktası $I$ aralığının sol ucuysa $v$ noktası $J$ aralığının sol ucudur. O durumda yalnızca $c + \eta$ ve $\delta = f(c + \eta) - v$ kullanın. Sağ uç için de aynısı yapılır. $f$ azalansa bunu $-f$ fonksiyonuna uygulayın.
+:::
+
+::: lean thm:continuous-inverse
 :::
 
 ::: example ex:int-roots-inverse (Kökler ve logaritmalar)

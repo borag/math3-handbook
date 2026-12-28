@@ -1,7 +1,7 @@
 ---
 title: Eğer-ise ve ancak ve ancak
 source: content/F1-proofs/01-statements/03-if-then.md
-source_hash: "3e1bf0d7"
+source_hash: "6f23ead2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -74,6 +74,9 @@ $p \Rightarrow q$ önermesinin iki parçasının yerini değiştirirseniz $q \Ri
 
 ::: definition def:stmt-biconditional (İki yönlü koşullu önerme)
 $p$ ve $q$ birer önerme olsun. “$p$ ancak ve ancak $q$” diye okunan $p \Leftrightarrow q$ **iki yönlü koşullu önerme** (biconditional), $p$ ile $q$'nun doğruluk değerleri aynı olduğunda doğru, farklı olduğunda yanlış olan önermedir.
+:::
+
+::: lean def:stmt-biconditional
 :::
 
 | $p$ | $q$ | $p \Leftrightarrow q$ |

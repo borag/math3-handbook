@@ -1,7 +1,7 @@
 ---
 title: Basit kesirler
 source: content/N1-calculus/12-techniques/02-tech-partial-fractions.md
-source_hash: "f87a3ba4"
+source_hash: "5c2dbd3a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ $k = 1$ için bu $\frac1d \arctan \frac{x + p/2}{d}$ olur. $k \ge 2$ için kısm
 
 ::: corollary cor:tech-rational-antiderivative (Rasyonel fonksiyonların ters türevleri)
 $P/Q$ bir rasyonel fonksiyon olsun ve $Q$, @thm:partial-fractions içindeki gibi olsun. $Q$'nun sıfırını içermeyen her aralıkta, $P/Q$'nun bir ters türevi vardır; bu ters türev bir rasyonel fonksiyonun, $\ln \lvert x - a \rvert$ ve $\ln(x^2 + px + q)$ ifadelerinin katlarının ve doğrusal fonksiyonların $\arctan$ altındaki görüntülerinin katlarının toplamıdır.
+:::
+
+::: lean cor:tech-rational-antiderivative
 :::
 
 ::: example ex:tech-repeated-factor (Tekrarlanan bir çarpan)

@@ -1,7 +1,7 @@
 ---
 title: Üst ucunun fonksiyonu olarak integral
 source: content/N1-calculus/11-fundamental-theorem-calculus/01-ftc-integral-function.md
-source_hash: "1bc42f21"
+source_hash: "19c2dfdb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bölüm 10'da integral aralığının uçları sabitti. Burada üst uç değişi
 $f$, $[a, b]$ üzerinde integrallenebilir olsun. $f$'nin $a$ taban noktalı **integral fonksiyonu** (integral function), şu eşitlikle verilen $F : [a, b] \to \mathbb{R}$ fonksiyonudur:
 $$ F(x) = \int_a^x f(t) \, dt . $$ {#eq:ftc-integral-function}
 Özel olarak $F(a) = 0$.
+:::
+
+::: lean def:integral-function
 :::
 
 @eq:ftc-integral-function içindeki $t$ harfi, bir $\sum_{k=1}^{n} a_k$ toplamındaki $k$ göstergesi gibi bir kukla değişkendir. $F(x)$ değeri $x$'e bağlıdır ama integral değişkeninin adına bağlı değildir. $[a, b]$ içinde başka bir $c$ taban noktası, $x \mapsto \int_c^x f$ fonksiyonunu verir. Bu fonksiyon @eq:ri-additivity-any-order gereğince $F(x) - F(c)$'dir. Yani $F$'den bir sabit kadar farklıdır.

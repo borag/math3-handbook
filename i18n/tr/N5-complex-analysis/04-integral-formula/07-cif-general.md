@@ -1,7 +1,7 @@
 ---
 title: Genel formül
 source: content/N5-complex-analysis/04-integral-formula/07-cif-general.md
-source_hash: "b9649e38"
+source_hash: "691ada34"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $$ n(\Gamma, z) f(z) = \frac{1}{2\pi i} \oint_\Gamma \frac{f(\zeta)}{\zeta - z} 
 İspat için iki değişkenli bir fonksiyon gerekir. $f$, $U$ üzerinde holomorf olsun ve $g$'yi $U \times U$ üzerinde şöyle tanımlayın:
 $$ g(\zeta, z) = \frac{f(\zeta) - f(z)}{\zeta - z} \quad (\zeta \neq z), \qquad g(z, z) = f'(z) . $$
 
-::: lemma lem:cif-difference-quotient (Fark bölümü süreklidir)
+::: lemma lem:cif-difference-quotient (Fark bölümü süreklidir) {lean="none: this library has only that the quotient is holomorphic in one variable, not that it is continuous in both"}
 $g$ fonksiyonu $U \times U$ üzerinde süreklidir. Sabit her $\zeta \in U$ için $z \mapsto g(\zeta, z)$ fonksiyonu $U$ üzerinde holomorftur.
 :::
 
@@ -36,9 +36,6 @@ $g$ fonksiyonu $U \times U$ üzerinde süreklidir. Sabit her $\zeta \in U$ için
 $\zeta = z$ köşegeni dışında $g$, sürekli fonksiyonların bir bölümüdür. $z_0 \in U$ alın ve $D(z_0, \delta) \subseteq U$ olsun. Bu diskteki $\zeta, z$ için $[z, \zeta]$ doğru parçası diskin içinde kalır ve orada $f$, $f'$'nin bir ilkelidir. Bu yüzden $\zeta \neq z$ için şu eşitlik geçerlidir:
 $$ g(\zeta, z) = \frac{1}{\zeta - z} \int_{[z, \zeta]} f'(w) \, dw = \int_0^1 f'\big(z + t(\zeta - z)\big) \, dt , $$
 Sağ taraf $\zeta = z$ iken de $f'(z)$'ye eşittir. $f'$ fonksiyonu @cor:cif-smooth gereğince süreklidir ve $z_0$ çevresindeki daha küçük bir kapalı diskte düzgün süreklidir. Bu yüzden $(\zeta, z) \to (z_0, z_0)$ iken integral $f'(z_0)$'a yakınsar. Sabit $\zeta$ için $z \mapsto g(\zeta, z)$ fonksiyonu $U \setminus \{\zeta\}$ üzerinde holomorftur ve $\zeta$'da süreklidir. Bu yüzden tek bir istisnai noktaya izin veren Goursat teoremi (@thm:cint-goursat) ve @thm:cif-morera gereğince $U$ üzerinde holomorftur.
-:::
-
-::: lean lem:cif-difference-quotient
 :::
 
 ::: proof

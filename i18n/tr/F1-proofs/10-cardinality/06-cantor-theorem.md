@@ -1,7 +1,7 @@
 ---
 title: Cantor teoremi
 source: content/F1-proofs/10-cardinality/06-cantor-theorem.md
-source_hash: "5626452c"
+source_hash: "930ea2f5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Eşgüçlü kümelerin büyüklüğü aynıdır. Bir kümenin en çok öteki kad
 Birebir bir $A \to B$ fonksiyonu varsa $A \preceq B$ yazarız ve $A$ kümesinin en çok $B$ kümesi kadar büyük olduğunu söyleriz. $A \preceq B$ ve $A \not\approx B$ ise $A \prec B$ yazarız ve $A$'nın $B$'den daha küçük olduğunu söyleriz.
 :::
 
+::: lean def:card-at-most
+:::
+
 $\preceq$ bağıntısı birim fonksiyon sayesinde yansıyandır, @prop:comp-injective sayesinde de geçişkendir. $A \subseteq B$ ise $a \mapsto a$ içerme fonksiyonu sayesinde $A \preceq B$ olur. $A \approx B$ ise $A \preceq B$ olur. Bir $A$ kümesi, @prop:countable-iff-injection gereğince, ancak ve ancak $A \preceq \mathbb{N}$ ise sayılabilirdir. Sonlu kümelerde $A \preceq B$, @cor:card-pigeonhole gereğince $\lvert A \rvert \leq \lvert B \rvert$ demektir.
 
 ::: corollary cor:card-power-larger (Her küme kuvvet kümesinden daha küçüktür)
@@ -51,6 +54,9 @@ Her $A$ kümesi için $A \prec \mathcal{P}(A)$.
 
 ::: proof
 $A$'dan $\mathcal{P}(A)$'ya giden $a \mapsto \{a\}$ fonksiyonu birebirdir, çünkü $\{a\} = \{a'\}$ ise $a = a'$ olur. Yani $A \preceq \mathcal{P}(A)$. $A$'dan $\mathcal{P}(A)$'ya bir birebir örten fonksiyon örten olurdu, oysa @thm:cantor-power-set bunu dışlar. Yani $A \not\approx \mathcal{P}(A)$.
+:::
+
+::: lean cor:card-power-larger
 :::
 
 Sonucu tekrar tekrar uygulayın:

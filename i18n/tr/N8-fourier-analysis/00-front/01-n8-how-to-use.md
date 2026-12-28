@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/N8-fourier-analysis/00-front/01-n8-how-to-use.md
-source_hash: "b5853a54"
+source_hash: "bb9ceffc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Her bölüm aynı parçalardan oluşur.
 3. Ön koşullar: bölümün kullandığı, bu kitabın ve önceki kitapların bölümleri.
 4. Kısımlar. Her kısım, katsayılarını ya da dönüşümünü elle hesaplayabileceğiniz bir fonksiyonla başlar. Sonra tanımları, tam ispatlı teoremleri ve daha fazla örneği verir. Uzun bir ispat, numaralı adımlarla bir plan sunarak başlar ve ispat bu planı izler. “Dikkat” adlı bir kutu, kolayca yapılabilecek bir hatayı belirtir.
 5. Algoritmalar. Her bölüm, Go dilinde programlarla algoritmalar verir. Örnekler arasında kare dalganın kısmi toplamları, teta fonksiyonunun toplamı, hızlı Fourier dönüşümü ve uzun bir aralıktaki ısı denklemi vardır. Programlar, kitabın kaynağındaki `examples/N8` klasöründedir ve sayılarını kesin değerlerle karşılaştıran testler içerir.
-6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de çember üzerindeki Fourier serileri, ters çevrilmesiyle birlikte $\mathbb{R}^n$ üzerindeki Fourier dönüşümü ve Poisson toplama formülü vardır. Schwartz uzayı, ılımlı distribüsyonlar ve Pontryagin duali de vardır. Bu kitabın birçok tanımı ve teoremi Mathlib'deki adlarıyla ilişkilendirilmiştir ve her bölümde Lean ile bir alıştırma vardır. Lean'in nasıl okunacağını F1, Bölüm 12 öğretir.
+6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de çember üzerindeki Fourier serileri, ters çevrilmesiyle birlikte $\mathbb{R}^n$ üzerindeki Fourier dönüşümü ve Poisson toplama formülü vardır. Schwartz uzayı, ılımlı distribüsyonlar ve Pontryagin duali de vardır. Bu kitabın birçok tanımı ve teoremi Mathlib'deki adlarıyla ilişkilendirilmiştir ve her bölümde Lean ile bir alıştırma vardır. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Lean'in nasıl okunacağını F1, Kısım 1.6'dan başlayarak öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevaplar bölümün sonundadır.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Bir özet.

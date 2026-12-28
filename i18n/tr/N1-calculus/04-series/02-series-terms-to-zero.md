@@ -1,7 +1,7 @@
 ---
 title: Sıfıra yakınsayan terimler
 source: content/N1-calculus/04-series/02-series-terms-to-zero.md
-source_hash: "e2a277c2"
+source_hash: "a8030383"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $2^j$'de biten blokta $2^{j-1}$ terim vardır ve bunların en küçüğü $1/2^j
 Bütün terimler pozitif olduğu için kısmi toplamlar artar. Herhangi bir $M$ sınırı verildiğinde $1 + k/2 > M$ olacak şekilde bir $k$ seçin. O zaman bütün $n \ge 2^k$ için $s_n \ge s_{2^k} > M$ olur. Böylece $s_n \to \infty$ bulunur.
 :::
 
+::: lean prop:harmonic-diverges
+:::
+
 İspat, $n$'ye ulaşmak için gereken ikiye katlama sayısı gibi büyüyen bir alt sınır verir. Aynı gruplama yukarıdan bir üst sınır da verir: $2^{j-1}$'de başlayan blokta $2^{j-1}$ terim vardır ve her biri en çok $1/2^{j-1}$ olduğundan, böyle her blok en çok 1 eder. İkisi birlikte şunu verir: $s_n$, $\tfrac12$ ile 1 arasında bir çarpan farkıyla $\log_2 n$ gibi büyür.
 
 @fig:ser-harmonic-integral içindeki resim daha keskin bir karşılaştırma verir. Bu karşılaştırma, kitabın Bölüm 16'da tanımladığı doğal logaritmayı kullanır. Logaritma burada yalnızca bir örnek için kullanılıyor.
@@ -70,6 +73,9 @@ $$ |a_{n+1} + a_{n+2} + \dots + a_m| < \varepsilon \quad\text{şu değerlerin he
 
 ::: proof
 Mutlak değerin içindeki toplam $s_m - s_n$'dir. Böylece koşul, $(s_n)$'nin bir Cauchy dizisi (@def:cauchy-sequence) olduğunu söyler ve @thm:cauchy-criterion gereğince bu ancak ve ancak $(s_n)$ yakınsıyorsa doğrudur.
+:::
+
+::: lean prop:ser-cauchy
 :::
 
 Ölçüt, yakınsak bir serinin yeterince ilerideki her uzunluktan bloklarının küçük olduğunu söyler. Harmonik seri bu ölçütü sağlamaz: $n + 1$'den $2n$'ye kadar olan blokta $n$ terim vardır ve her biri en az $1/(2n)$ olduğundan, blok her $n$ için en az $\tfrac12$ eder. Bu, @prop:harmonic-diverges için tek satırlık bir ispattır. $m = n + 1$ alındığında ölçüt, $n \ge N$ için $|a_{n+1}| < \varepsilon$ verir. Bu yine @prop:ser-terms-to-zero sonucudur.

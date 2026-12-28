@@ -1,7 +1,7 @@
 ---
 title: Sonraki adım
 source: content/D12-algorithms/99-back/04-d12-where-next.md
-source_hash: "8c9141e3"
+source_hash: "371c6e32"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Bölüm 7'deki açgözlü algoritma her ağırlıklı matroidde optimaldir ve ya
 
 ## F5 Hesaplanabilirlik
 
-Bölüm 11 zamanı tanımlamak için Turing makinelerini kullandı ve Bölüm 5 Ackermann fonksiyonuyla tanıştı. F5, bir makinenin hangi fonksiyonları hesaplayabildiğini sorar. Durma probleminin karar verilemez olduğunu ispatlar, Ackermann fonksiyonunun dışında kaldığı ilkel özyinelemeli fonksiyonları inceler ve Gödel'in eksiklik teoremlerini ispatlar. F2 gerekir.
+Bölüm 11 zamanı tanımlamak için Turing makinelerini kullandı ve Bölüm 5 Ackermann fonksiyonuyla tanıştı. F5, bir makinenin hangi fonksiyonları hesaplayabildiğini sorar. Durma probleminin karar verilemez olduğunu ispatlar, Ackermann fonksiyonunun dışında kaldığı ilkel özyinelemeli fonksiyonları inceler ve Gödel'in birinci eksiklik teoremini ispatlar. İkinci teorem için ispatlanabilirlik üzerine iki koşulu literatürden alır. F2 gerekir.
 
 ## Daha sonra
 

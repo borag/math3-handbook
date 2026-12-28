@@ -1,7 +1,7 @@
 ---
 title: Kuvvet serileri ve yakınsaklık yarıçapı
 source: content/N1-calculus/15-power-series/01-ps-radius.md
-source_hash: "149929e6"
+source_hash: "65720cd1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $c_0, c_1, c_2, \dots$ gerçek sayılar ve $a \in \mathbb{R}$ olsun. Katsayıları $c_n$ ve merkezi $a$ olan **kuvvet serisi** (power series) şu seridir:
 $$ \sum_{n=0}^\infty c_n (x - a)^n = c_0 + c_1 (x - a) + c_2 (x - a)^2 + \cdots , $$
 burada $x \in \mathbb{R}$ ve $x = a$ için de $(x - a)^0 = 1$ alınır. Serinin toplamı $f(x)$, serinin yakınsadığı her $x$ noktasında tanımlıdır.
+:::
+
+::: lean def:power-series
 :::
 
 Bir kuvvet serisi merkezinde yakınsar ve toplamı $c_0$ olur. $y = x - a$ değişken değiştirmesi merkezi 0'a taşır, bu yüzden teoremleri $a = 0$ için ifade ederiz. Polinom, katsayılarından yalnızca sonlu sayıda tanesi $\ne 0$ olan bir kuvvet serisidir.
@@ -45,12 +48,18 @@ $$ R = \sup \Bigl\{ |x| : \sum c_n x^n \text{ yakınsar} \Bigr\} , $$
 burada bu küme üstten sınırlı değilse $R = \infty$ alınır. Küme 0'ı içerdiği için asla boş değildir, bu yüzden $0 \le R \le \infty$ olur.
 :::
 
+::: lean def:radius-of-convergence
+:::
+
 ::: proposition prop:ps-radius (Yarıçapın içi ve dışı)
 $R$, $\sum c_n x^n$ serisinin yakınsaklık yarıçapı olsun. Seri $|x| < R$ için mutlak yakınsar ve $|x| > R$ için ıraksar.
 :::
 
 ::: proof
 $|x| < R$ olsun. @prop:reals-sup-approx gereğince, ya da $R = \infty$ iken küme sınırlı olmadığı için, $|x_0| > |x|$ olan bir yakınsaklık noktası $x_0$ vardır. @lem:ps-domination gereğince seri $x$ noktasında mutlak yakınsar. $|x| > R$ olsun. Seri $x$ noktasında yakınsasaydı, $|x|$ tanımdaki kümede bulunurdu ve $|x| \le R$ olurdu. Bu yüzden seri ıraksar.
+:::
+
+::: lean prop:ps-radius
 :::
 
 Önerme, $x = \pm R$ olan iki nokta hakkında hiçbir şey söylemez. Bu yüzden $0 < R < \infty$ iken yakınsaklık kümesi $(-R, R)$, $[-R, R)$, $(-R, R]$ ve $[-R, R]$ aralıklarından biridir. Bu küme **yakınsaklık aralığı**dır (interval of convergence). $R = 0$ için bu küme $\{0\}$, $R = \infty$ için $\mathbb{R}$ olur. @fig:ps-radius ile gösterildiği gibi, dört durumun hepsi daha $R = 1$ iken ortaya çıkar.
@@ -78,6 +87,9 @@ Her $n$ için $c_n \ne 0$ olsun ve $|c_{n+1}|/|c_n| \to L$ olsun; burada $L$, $\
 $x \ne 0$ için $a_n = |c_n x^n| > 0$ alalım. O zaman $a_{n+1}/a_n \to L|x|$ olur. $L|x| < 1$ ise $\sum a_n$ serisi @thm:ratio-test gereğince yakınsar. $L|x| > 1$ ise bir indisten itibaren $a_{n+1} > a_n$ olur, bu yüzden terimler 0'a yakınsamaz ve seri @prop:ser-terms-to-zero gereğince ıraksar. Böylece $R = 1/L$ olur.
 :::
 
+::: lean prop:ps-ratio-radius
+:::
+
 Oran formülü, $\sum (-1)^n x^{2n}$ örneğindeki gibi, sonsuz sayıda katsayı 0 olduğunda geçersizdir. Bölüm 3'teki üst limitli kök testi her zaman işe yarar; $(b_n)$ üstten sınırlı değilse $\limsup b_n = \infty$ alınır.
 
 ::: theorem thm:cauchy-hadamard (Cauchy-Hadamard formülü)
@@ -93,6 +105,9 @@ $\rho |x| < 1$ olsun ve $\rho |x| < q < 1$ olacak şekilde bir $q$ seçelim. @pr
 $\rho |x| > 1$ olsun. $\rho < \infty$ ise @prop:limsup-characterization önermesinin 2. koşulu, $\varepsilon = \rho |x| - 1$ ile, sonsuz sayıda $n$ için $b_n > 1$ verir. $\rho = \infty$ ise $(b_n)$ dizisi üstten sınırlı değildir ve yine sonsuz sayıda $n$ için $b_n > 1$ olur. Bu $n$ değerleri için $|c_n x^n| > 1$ olur, bu yüzden terimler 0'a yakınsamaz ve seri @prop:ser-terms-to-zero gereğince ıraksar.
 
 Böylece seri $|x| < 1/\rho$ için yakınsar ve $|x| > 1/\rho$ için ıraksar. @def:radius-of-convergence gereğince $R = 1/\rho$ olur.
+:::
+
+::: lean thm:cauchy-hadamard
 :::
 
 Oranların $0 < L < \infty$ olan bir $L$ limiti olduğunda, $\sqrt[n]{|c_n|}$ kökleri de $L$'ye yakınsar (@exr:ser-root-stronger), bu yüzden iki formül aynı sonucu verir.

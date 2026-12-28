@@ -1,7 +1,7 @@
 ---
 title: İkişerli bağımsızlık karşılıklı bağımsızlık değildir
 source: content/P3-probability-theory/03-independence-zero-one/03-indep-pairwise.md
-source_hash: "5345c536"
+source_hash: "cecc7461"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ Y_S = \sum_{i \in S} B_i \bmod 2 . $$
 Bu $2^k - 1$ tane $Y_S$ biti, $k$ bitlik ikişerli bağımsız ailedir. $k = 2$ için bunlar $B_1$, $B_2$ ve $B_1 \oplus B_2$'dir.
 :::
 
+::: lean def:indep-pairwise-family
+:::
+
 ::: proposition prop:indep-xor (Aile ikişerli bağımsızdır)
 1. Her $Y_S$ hilesiz bir bittir.
 2. Farklı, boş olmayan $S$ ve $T$ kümeleri için $Y_S$ ve $Y_T$ bitleri bağımsızdır.
@@ -42,6 +45,9 @@ Madde 1 için $i \in S$ alın. $B_i$ bitini değiştiren dönüşüm $\{0, 1\}^k
 Madde 2 için kümeler farklıdır, bu yüzden birinde bulunan ve diğerinde bulunmayan bir eleman vardır. Diyelim ki $i \in S \setminus T$; diğer durum aynıdır. $Y_T$'nin her $b$ değeri için, $Y_T = b$ olan tohumlar $B_i$'nin değiştirilmesi altında kapalıdır, çünkü $i \notin T$. Bu tohumlarda $B_i$'nin değiştirilmesi $Y_S$'yi değiştirir, bu yüzden bunların yarısında $Y_S = 1$ olur. Madde 1 gereğince $Y_T = b$ olan $2^{k-1}$ tohum vardır, bu yüzden $(Y_S, Y_T)$'nin dört değerinin her birinin $2^{k-2}$ tohumu vardır. Bu, $\frac14 = \frac12 \cdot \frac12$ olasılığıdır.
 
 Madde 3 için $S \cap T$ içindeki her $i$ için $B_i$, $Y_S + Y_T$ içinde iki kez görünür, bu yüzden $Y_S \oplus Y_T = Y_U$ olur. $Y_S = Y_T = 1$ ise $Y_U = 0$ olur. $S \ne T$ olduğundan $U$ boş değildir.
+:::
+
+::: lean prop:indep-xor
 :::
 
 Program, madde 2'yi ve dolayısıyla madde 1'i, $k = 2, \ldots, 6$ için tohumları sayarak kontrol eder. Madde 3'ü, $k = 3$ ile bir maske üçlüsü için kontrol eder. $k$ bit için $S$'nin maskesini, yani $1$ ile $2^k - 1$ arasında bir sayıyı, ve $x$'in $S$ içindeki bitlerinin paritesini kullanır.
@@ -71,6 +77,9 @@ $$ \operatorname{Var}(X_1 + \cdots + X_n) = \operatorname{Var}(X_1) + \cdots + \
 
 ::: proof
 @thm:variance-of-sum gereğince toplamın varyansı $\sum_i \operatorname{Var}(X_i) + 2 \sum_{i < j} \operatorname{Cov}(X_i, X_j)$'dir. $i \ne j$ için $X_i$ ve $X_j$ değişkenleri bağımsızdır, bu yüzden @prop:indep-mean-product gereğince $\mathbb{E}[X_i X_j] = \mathbb{E}[X_i] \, \mathbb{E}[X_j]$ olur ve her kovaryans $0$'dır.
+:::
+
+::: lean prop:indep-variance-pairwise
 :::
 
 Böylece Chebyshev eşitsizliği ve onunla birlikte P1'deki zayıf yasa (@thm:weak-law) ikişerli bağımsız değişkenler için de geçerlidir. Etemadi 1981'de, aynı dağılımlı ve sonlu beklenen değerli ikişerli bağımsız değişkenler için güçlü yasanın bile geçerli olduğunu ispatladı ve N6 onun ispatını verir (@thm:fub-strong-law).

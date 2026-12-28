@@ -1,7 +1,7 @@
 ---
 title: Bölünebilirlik
 source: content/F1-proofs/08-integers/02-divisibility.md
-source_hash: "379b60a0"
+source_hash: "bf2b270e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir fırıncı 12 ekmeği poşetlere koyuyor. Her poşette aynı sayıda ekmek v
 
 ::: definition def:divides (Bölünebilirlik)
 $a$ ve $b$ tam sayı olsun. $b = ak$ olacak şekilde bir $k$ tam sayısı varsa $a$ sayısı $b$ sayısını **böler** (divides) deriz ve $a \mid b$ yazarız. O zaman $a$, $b$'nin bir bölenidir (divisor) ve $b$, $a$'nın bir **kat**ıdır (multiple). $a$ sayısı $b$ sayısını bölmüyorsa $a \nmid b$ yazarız.
+:::
+
+::: lean def:divides
 :::
 
 $a \mid b$ olduğunu ispatlamak için $k$ tam sayısını bulursunuz. $a \nmid b$ olduğunu ispatlamak için hiçbir $k$ tam sayısının işe yaramadığını gösterirsiniz. Birkaç örnek:

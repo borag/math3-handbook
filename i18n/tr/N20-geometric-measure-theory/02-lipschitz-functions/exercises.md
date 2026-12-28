@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N20-geometric-measure-theory/02-lipschitz-functions/exercises.md
-source_hash: "b836a7a7"
+source_hash: "1312f036"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ $a_1 > a_2 > \dots$ dizisi $0$'a yakınsasın ve $c_1, c_2, \dots$ gerçek sayı
 :::
 
 ::: exercise exr:lipf-lean {level=3 lean=true}
-Mathlib ile Lean'de, `A` bir `X` psödometrik uzayında bir küme olsun ve `f`, `A` üzerinde `L ≥ 0` sabitine sahip olsun. `F x`, `a ∈ A` olmak üzere `f a + L * dist x a` sayılarının en büyük alt sınırı olsun. `A` üzerinde `F = f` olduğunu, `F` fonksiyonunun `L` sabitine sahip olduğunu ve `F` fonksiyonunun bu sabite sahip en büyük genişleme olduğunu ispatlayın.
+Mathlib ile Lean'de, `A` bir `X` psödometrik uzayında boş olmayan bir küme olsun ve `f`, `A` üzerinde `L ≥ 0` sabitine sahip olsun. `F x`, `a ∈ A` olmak üzere `f a + L * dist x a` sayılarının en büyük alt sınırı olsun. `A` üzerinde `F = f` olduğunu, `F` fonksiyonunun `L` sabitine sahip olduğunu ve `F` fonksiyonunun bu sabite sahip en büyük genişleme olduğunu ispatlayın.
 :::
 
 ::: exercise exr:lipf-c11 {level=4 source=stein1970}

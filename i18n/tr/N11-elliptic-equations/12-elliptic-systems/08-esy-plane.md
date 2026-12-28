@@ -1,7 +1,7 @@
 ---
 title: "İki boyut ve kürelere dönüşümler"
 source: content/N11-elliptic-equations/12-elliptic-systems/08-esy-plane.md
-source_hash: "05981393"
+source_hash: "0701ed9d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,7 @@ reviewed_by: ""
 
 ::: corollary cor:esy-plane (Düzlemde sistemler)
 $n = 2$ ve $U \subset \mathbb{R}^2$ açık olsun.
+
 1. $A$, $U$ üzerinde ölçülebilir olsun ve $a_0$, $a_1$ sabitleriyle Legendre koşulunu sağlasın ve $u \in H^1(U; \mathbb{R}^N)$, $\operatorname{div}(A \nabla u) = 0$'ın bir zayıf çözümü olsun. O zaman $u$, $U$'nun kompakt alt kümeleri üzerinde $1 - \frac2p$ üssüyle Hölder süreklidir; burada $p > 2$, @lem:esy-meyers lemmasındaki sayıdır. Bu sayı yalnızca $N$, $a_0$ ve $a_1$'e bağlıdır.
 2. @thm:esy-partial teoreminde $n = 2$ için tekil küme boştur.
 :::

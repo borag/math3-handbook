@@ -1,7 +1,7 @@
 ---
 title: Dizisel ölçüt
 source: content/N1-calculus/05-continuity/02-cont-sequential.md
-source_hash: "f25bcd92"
+source_hash: "f74402ce"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $D$ içinde, bütün terimleri $a$'dan farklı olan ve ikisi de $a$'ya yakınsay
 
 ::: proof
 $\lim_{x \to a} f(x) = L$ ise @thm:sequential-criterion $f(x_n) \to L$ ve $f(y_n) \to L$ verir; oysa bir dizinin limiti tektir (@thm:limit-unique).
+:::
+
+::: lean cor:cont-no-limit-test
 :::
 
 ::: example ex:cont-sequential-no-limit (Limiti olmayan fonksiyonlar)

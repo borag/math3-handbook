@@ -1,7 +1,7 @@
 ---
 title: Sertifikası olan fonksiyonlar
 source: content/P8-high-dimensional-probability/04-convex-distance/05-tcd-certificate.md
-source_hash: "f299c00e"
+source_hash: "720eef74"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Bir ortanca $3 \sqrt n$'nin üstünde olsaydı $L_n \ge k$ olayının olasılı�
 Demek ki $L_n$ en çok $\sqrt n$ mertebesindedir ve dalgalanmaları en çok $n^{1/4}$ mertebesindedir.
 
 ::: example ex:tcd-lis (On bin nokta)
-$2000$ örneklemde, $n = 10^4$ için, $L_n$'nin ortancası $192$, standart sapması $4.0$ çıktı. $M = 192$ ile @eq:tcd-increasing, uzunluğu $125.6$ olan ve $L_n$'yi en az $0.95$ olasılıkla içeren bir aralık verir.
+$2000$ örneklemde, $n = 10^4$ için, $L_n$'nin ortancası $192$, standart sapması $4.0$ çıktı. $M = 192$ ile @eq:tcd-increasing, uzunluğu $125.4$ olan ve $L_n$'yi en az $0.95$ olasılıkla içeren bir aralık verir.
 :::
 
 ::: check chk:tcd-certificate

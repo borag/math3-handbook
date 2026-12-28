@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/F4-formal-mathematics/00-front/01-f4-how-to-use.md
-source_hash: "1640d0b2"
+source_hash: "2bba8bab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Bu kitabın on bir bölümü, dört kesimde. Bir kesimden ötekine giden ok, iki
 
 F1 size Lean'e ilk bakışı verdi: çoğu bölümün sonunda kısa bir kısım ve Bölüm 12'nin tamamı. Orada kısa ispatlar okudunuz ve yazdınız. Bu kitap üç yönden daha ileri gider. Lean'in nesnelerinin ne olduğunu gösterir: terimler, tipler, önermeler, tümevarımsal tipler, yapılar ve sınıflar. 100 000'den fazla tanımı ve 250 000 teoremi olan bir kütüphanede nasıl çalışılacağını gösterir. Kütüphanenin nasıl düzenlendiğini, adlarının nasıl kurulduğunu ve içinde bir lemmanın nasıl bulunacağını öğrenirsiniz. Büyük bir biçimsel ispatın nasıl planlandığını ve birçok kişi arasında nasıl paylaşıldığını gösterir.
 
-Biçimsel ispatlar artık araştırmanın bir parçasıdır. Kürelerin istiflenmesi üzerine Kepler sanısının ispatı, dört renk teoremi ve yoğunlaştırılmış matematiğin merkezî bir teoremi ispat asistanlarıyla kontrol edildi. Bu serinin sonraki her kitabı teoremlerini Lean ispatlarına bağlar ve bu kitap size o ispatları okumayı ve yazmayı öğretir.
+Biçimsel ispatlar artık araştırmanın bir parçasıdır. Kürelerin istiflenmesi üzerine Kepler sanısının ispatı, dört renk teoremi ve yoğunlaştırılmış matematiğin merkezî bir teoremi ispat asistanlarıyla kontrol edildi. Bu serinin birçok teoreminin Lean'de de ispatı vardır ve bu kitap size böyle ispatları okumayı ve yazmayı öğretir.
 
 Kitabı bitirdiğinizde şunları yapabilirsiniz:
 
@@ -47,7 +47,7 @@ Her bölümün aynı parçaları vardır.
 1. Bir resim ve bölümün çözdüğü bir problem.
 2. Hedefler: bölümden sonra neler yapabileceğiniz.
 3. Ön koşullar: bölümün kullandığı, bu kitaptaki ve önceki kitaplardaki bölümler.
-4. Kısımlar. Her kısım tanımlar, Lean'de örnekler ve matematik hakkında önermeler olan yerlerde ispatlar verir. “Dikkat” adlı bir kutu, kolayca yapılan bir hatayı belirtir.
+4. Kısımlar. Her kısım tanımlar, Lean'de örnekler ve matematik hakkında önermeler olan yerlerde ispatlar verir. “Dikkat” adlı bir kutu, kolayca yapılan bir hatayı belirtir. Birkaç kısımda bulunan “Lean'de” adlı bir kutu, bir ifadenin serinin Lean kütüphanesindeki adını ve ifadeyi Lean'in okuduğu biçimiyle verir.
 5. Birkaç bölümde Go dilinde programlar. Her biri Lean'in bir parçasının nasıl çalıştığını küçük bir biçimde gösterir: bir tip denetleyici, tip sınıfı örneklerinin aranması, polinomlar için bir normal biçim. Programlar kitabın kaynağındaki `examples/F4` klasöründedir ve onları kontrol eden testler vardır.
 6. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular, cevapları bölümün sonunda.
 7. Notlar: fikirlerin tarihi, nereye gittikleri ve başka kitaplar.

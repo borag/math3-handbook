@@ -1,7 +1,7 @@
 ---
 title: Hiçbir yerde türevi olmayan sürekli bir fonksiyon
 source: content/N1-calculus/14-function-series/06-fs-nowhere-differentiable.md
-source_hash: "283f5fc4"
+source_hash: "6eb4a84d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $M_k = 2^{-k}$ ile M-testi, $W$'nin sürekli olduğunu hemen gösterir. Türevin
 ::: definition def:fs-takagi (Takagi fonksiyonu)
 Şu fonksiyona **Takagi fonksiyonu** (Takagi's function) denir:
 $$ T(x) = \sum_{k=0}^\infty \frac{s(2^k x)}{2^k} , \qquad x \in \mathbb{R} . $$ {#eq:fs-takagi}
+:::
+
+::: lean def:fs-takagi
 :::
 
 Terimler $0 \le s(2^k x)/2^k \le 2^{-k-1}$ eşitsizliğini sağlar ve $\sum_{k \ge 0} 2^{-k-1} = 1$ olduğundan seri her $x$'te yakınsar ve $0 \le T(x) \le 1$ olur. $|s(x) - s(y)| \le |x - y|$ olduğundan her terim süreklidir: her $m$ tam sayısı için $|x - m| \le |x - y| + |y - m|$, dolayısıyla $s(x) \le |x - y| + s(y)$ olur ve aynısı $x$ ile $y$ yer değiştirerek de geçerlidir. @cor:fs-termwise gereğince $T$, her $[a, b]$ üzerinde sürekli, dolayısıyla $\mathbb{R}$ üzerinde süreklidir. Grafiği @fig:fs-blancmange içindedir.
@@ -57,6 +60,9 @@ $$ D_n = \frac{T(v_n) - T(u_n)}{2^{-n}} = \sum_{k=0}^\infty 2^{n-k} \big( s(2^k 
 $k \ge n$ için $2^k u_n$ ve $2^k v_n$ tam sayıdır, bu yüzden terim 0'dır. $k < n$ için $2^k u_n$ ve $2^k v_n$ noktaları $2^{k-n}$'nin ardışık katlarıdır. $n - k \ge 1$ olduğundan her $\tfrac m2$ yarım tam sayısı $2^{k-n}$'nin bir katıdır, bu yüzden iki noktanın kesin olarak arasında hiçbir yarım tam sayı yoktur. Dolayısıyla $s$, aralarındaki aralıkta doğrusaldır, eğimi $\pm 1$'dir ve $s(2^k v_n) - s(2^k u_n) = \pm 2^{k-n}$ olur. Böylece şunu buluruz:
 $$ D_n = \sum_{k=0}^{n-1} (\pm 1) , $$
 bu, her biri $1$ ya da $-1$ olan $n$ terimin toplamıdır. Böyle bir toplam, $n$ çiftse çift tam sayı, $n$ tekse tek tam sayıdır. Bu yüzden $D_{n+1} - D_n$ tek tam sayıdır ve her $n$ için $|D_{n+1} - D_n| \ge 1$ olur. $(D_n)$ dizisi bir Cauchy dizisi değildir, dolayısıyla limiti yoktur. $T$'nin $x$'te türevi olsaydı @lem:fs-straddle, $D_n \to T'(x)$ sonucunu verirdi. Demek ki $T$'nin $x$'te türevi yoktur.
+:::
+
+::: lean thm:fs-takagi-nowhere
 :::
 
 $x = \tfrac13$ için ilk eğimler $D_1, \dots, D_6 = 1, 0, 1, 0, 1, 0$'dır ve $x = 0$ için $D_n = n$'dir. Her iki durumda da $x$ yakınındaki kirişler tek bir eğime oturmaz. Grafiğin her penceresi, @fig:fs-blancmange (b) içindeki gibi, bütün grafiğin bir kopyasını içerir, bu yüzden köşeler her ölçekte yinelenir.

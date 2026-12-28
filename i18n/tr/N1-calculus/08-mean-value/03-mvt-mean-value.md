@@ -1,7 +1,7 @@
 ---
 title: Ortalama değer teoremi
 source: content/N1-calculus/08-mean-value/03-mvt-mean-value.md
-source_hash: "79ad7208"
+source_hash: "11094fd3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $$ \frac{f(b) - f(a)}{g(b) - g(a)} = \frac{f'(c)}{g'(c)} . $$ {#eq:mvt-cauchy}
 $h(x) = \big(f(b) - f(a)\big) g(x) - \big(g(b) - g(a)\big) f(x)$ olsun. Bu fonksiyon $[a, b]$ üzerinde sürekli, $(a, b)$ üzerinde türevlenebilirdir. Çarpımları açarak şunu buluruz:
 $$ h(a) = f(b) g(a) - f(a) g(b) = h(b) . $$
 @thm:rolle gereğince $h'(c) = 0$ olan bir $c \in (a, b)$ vardır. Bu, ilk iddiadır. $(a, b)$ üzerinde $g' \ne 0$ ise $g(b) \ne g(a)$ olur, çünkü aksi hâlde @thm:rolle, $g$ fonksiyonuna uygulanınca $g'$ türevinin bir kökünü verirdi. Böylece $g'(c)$'ye ve $g(b) - g(a)$'ya bölebiliriz ve @eq:mvt-cauchy eşitliğini elde ederiz.
+:::
+
+::: lean thm:cauchy-mean-value
 :::
 
 ::: figure fig:mvt-cauchy-mvt {fig=n1-cauchy-mvt width=0.75}

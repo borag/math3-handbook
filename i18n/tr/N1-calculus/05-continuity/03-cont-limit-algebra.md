@@ -1,7 +1,7 @@
 ---
 title: Limitlerin cebiri
 source: content/N1-calculus/05-continuity/03-cont-limit-algebra.md
-source_hash: "10f9991a"
+source_hash: "33edcb37"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $f$, $g$ ve $h$, $D$ üzerinde fonksiyonlar olsun ve $a$ yakınındaki, $x \ne a
 
 ::: proof
 $D$ içinde $x_n \ne a$ olan ve $a$'ya yakınsayan bir $(x_n)$ dizisi için büyük $n$ değerlerinde $x_n$ terimleri $a$ yakınındadır. Bu yüzden büyük $n$ için $f(x_n) \le g(x_n) \le h(x_n)$ olur. Dıştaki iki dizi de $L$'ye yakınsar ve @thm:squeeze, $g(x_n) \to L$ sonucunu verir. Sonra @thm:sequential-criterion, $g$'nin limitini verir.
+:::
+
+::: lean prop:cont-squeeze
 :::
 
 Aynı biçimde @prop:limit-preserves-le şunu verir: $a$ yakınındaki $x$ için $f(x) \le g(x)$ ise ve iki limit de varsa $\lim_{x \to a} f(x) \le \lim_{x \to a} g(x)$ olur.

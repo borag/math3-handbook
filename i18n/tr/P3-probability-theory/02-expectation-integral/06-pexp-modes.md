@@ -1,7 +1,7 @@
 ---
 title: Yakınsama türleri
 source: content/P3-probability-theory/02-expectation-integral/06-pexp-modes.md
-source_hash: "4a7487b8"
+source_hash: "39712d22"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Sivri uçlar olasılıkta ve hemen hemen kesin yakınsar ama ortalama uzaklığ�
 $p \ge 1$ olsun. $X_1, X_2, \ldots$ ve $X$, aynı olasılık uzayında tanımlı, $p$ mertebesinden sonlu momentleri olan rastgele değişkenler olsun. Şu koşul sağlandığında $L^p$'de ya da $p$ mertebesinden ortalamada $X_n \to X$ olur:
 $$ \mathbb{E}|X_n - X|^p \to 0 . $$
 $p = 1$ için buna **ortalamada yakınsama** (convergence in mean), $p = 2$ için kareler ortalamasında yakınsama denir.
+:::
+
+::: lean def:pexp-convergence-mean
 :::
 
 N6'nın diliyle bu, olasılık uzayının $L^p$ uzayının normunda yakınsamadır. Bir olasılık uzayında türler sıralıdır: Lyapunov eşitsizliğine (@prop:pexp-lyapunov) göre, $L^p$ içinde yakınsama her $q < p$ için $L^q$ içinde yakınsamayı verir.
@@ -132,6 +135,9 @@ Olasılıkta yakınsama hemen hemen kesin yakınsamayı vermez, ama bir alt dizi
 1. $\mathbb{P}(|X_{n_k} - X| > 2^{-k}) < 2^{-k}$ olacak şekilde $n_k > n_{k - 1}$ seçin. Bu olasılıkların toplamı sonludur, bu yüzden Borel ve Cantelli lemmasına göre hemen hemen kesin olarak bu olaylardan yalnızca sonlu çoğu gerçekleşir. Olasılığı $1$ olan bu olay üzerinde yeterince büyük her $k$ için $|X_{n_k} - X| \le 2^{-k}$ olur, dolayısıyla $X_{n_k} \to X$.
 
 2. $X_n$ olasılıkta $X$'e yakınsıyorsa her alt dizi de öyledir ve ona madde 1 uygulanır. Tersine, $X_n$ olasılıkta $X$'e yakınsamasın. O zaman bir $\varepsilon > 0$, bir $\eta > 0$ ve her $j$ için $\mathbb{P}(|X_{n_j} - X| > \varepsilon) \ge \eta$ olan bir alt dizi vardır. Bunun bir alt dizisi hemen hemen kesin yakınsar, dolayısıyla @thm:pexp-modes teoreminin madde 1'i gereğince olasılıkta da yakınsar. Bu, $\eta$ sınırıyla çelişir.
+:::
+
+::: lean prop:pexp-subsequence
 :::
 
 Daktilo için $n_k = 2^k$ alt dizisi $[0, 2^{-k})$ aralıklarını verir ve $2^{-k} \le \omega$ olur olmaz $X_{2^k}(\omega) = 0$ olur. Yani her $\omega > 0$ için $X_{2^k} \to 0$.

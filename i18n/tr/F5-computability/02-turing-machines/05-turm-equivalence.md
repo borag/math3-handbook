@@ -1,7 +1,7 @@
 ---
 title: Turing makineleri ve yazmaç makineleri
 source: content/F5-computability/02-turing-machines/05-turm-equivalence.md
-source_hash: "c603c542"
+source_hash: "fcd56887"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ $P$'nin çalışması $R_0$ içinde $r_0$ ile durursa $M_P$ temizlik aşamasına
 Tersine, bir yazmaç makinesi bir Turing makinesinin şeridini tutabilir. Şerit alfabesini $\Gamma = \{ \gamma_0, \gamma_1, \dots, \gamma_{d - 1} \}$ olarak numaralayın, burada $\gamma_0 = \sqcup$ ve $d \ge 2$ olsun. Her simgeyi, indisine eşit bir basamak olarak okuyun. Şeridi kafanın olduğu yerden kesin. Kafadan sağa doğru hücreler, dışarıya doğru okunduğunda, bir $R$ sayısının $d$ tabanındaki basamaklarıdır ve en düşük basamak kafanın altındadır. Kafanın solundaki hücreler, dışarıya doğru okunduğunda, bir $L$ sayısının basamaklarıdır. Sonlu sayıda hücre dışında hepsi boş olduğundan $L$ ve $R$ doğal sayılardır.
 
 Kafa $a = R \bmod d$ basamağını okur. $b$ basamağını yazmak $R$'yi $R - a + b$ yapar. Sağa hareket, kafanın altındaki basamağı sol yarıya taşır. Sola hareket ise sol yarının ilk basamağını kafanın altına getirir:
-$$ \text{sağa:}\quad L' = dL + b,\quad R' = \Bigl\lfloor \frac{R - a + b}{d} \Bigr\rfloor ; \qquad \text{sola:}\quad L' = \Bigl\lfloor \frac{L}{d} \Bigr\rfloor,\quad R' = d\,(R - a + b) + (L \bmod d) . $$ {#eq:turm-move-numbers}
+$$ \begin{aligned} &\text{sağa:}\quad L' = dL + b,\quad R' = \Bigl\lfloor \frac{R - a + b}{d} \Bigr\rfloor ; \\ &\text{sola:}\quad L' = \Bigl\lfloor \frac{L}{d} \Bigr\rfloor,\quad R' = d\,(R - a + b) + (L \bmod d) . \end{aligned} $$ {#eq:turm-move-numbers}
 @fig:turm-tape-as-numbers içindeki resim, $3$ tabanında sağa bir hareketi gösterir.
 
 ::: figure fig:turm-tape-as-numbers {fig=f5-turm-tape-as-numbers width=1.0}

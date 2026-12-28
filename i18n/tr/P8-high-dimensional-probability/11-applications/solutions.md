@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/P8-high-dimensional-probability/11-applications/solutions.md
-source_hash: "9fbb789a"
+source_hash: "8e1eaadc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ On kat daha küçük bir hata için yüz kat daha fazla nokta gerekir: $N = 1\,0
 :::
 
 ::: solution exr:aps-dependent
-$Ah = 0$ olan ve en çok $2s$ tane sıfırdan farklı koordinatı bulunan bir $h \ne 0$ vardır. $p$ ve $q$ $s$-seyrek vektörler olmak üzere $h = p - q$ yazın; örneğin bunlar $h$'nin destekleri ayrık iki parçası olabilir. O zaman $Ap = Aq$ ve $p \ne q$ olur, bu yüzden hiçbir yöntem $p$'yi $q$'dan ayırt edemez. $m < 2s$ ise herhangi $2s$ sütun bağımlıdır.
+$Ah = 0$ olan ve en çok $2s$ tane sıfırdan farklı koordinatı bulunan bir $h \ne 0$ vardır. $p$ ve $q$ $s$-seyrek vektörler olmak üzere $h = p - q$ yazın; örneğin $p$ ve $-q$, $h$'nin destekleri ayrık iki parçası olsun. O zaman $Ap = Aq$ ve $p \ne q$ olur, bu yüzden hiçbir yöntem $p$'yi $q$'dan ayırt edemez. $m < 2s$ ise herhangi $2s$ sütun bağımlıdır.
 :::
 
 ::: solution exr:aps-unknown-mean

@@ -1,7 +1,7 @@
 ---
 title: Tanımsal eşitlik
 source: content/F4-formal-mathematics/02-terms-and-types/08-typ-defeq.md
-source_hash: "85ce4067"
+source_hash: "8603f52d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ theorem F4.zero_add' (n : ℕ) : 0 + n = n := by
   | zero => rfl
   | succ k ih => rw [Nat.add_succ, ih]
 ```
+:::
+
+::: lean prop:typ-zero-add
 :::
 
 Terim ispatının adımında `congrArg (· + 1) ih` terimi `0 + k + 1 = k + 1` tipindedir, hedef ise `0 + (k + 1) = k + 1`'dir. İki tip farklıdır ama tanımsal olarak eşittir, bu yüzden çekirdek terimi kabul eder. Bir ispat asistanının işinin büyük bölümü böyle denetimlere gider.

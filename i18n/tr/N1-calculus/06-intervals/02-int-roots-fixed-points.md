@@ -1,7 +1,7 @@
 ---
 title: Kökler ve sabit noktalar
 source: content/N1-calculus/06-intervals/02-int-roots-fixed-points.md
-source_hash: "652e6153"
+source_hash: "6ed84446"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $x^3 - 10x^2 - 5$ için ispat $S = 15$ ve $M = 30$ verir. O zaman $p(30) = 17\,9
 $f : D \to \mathbb{R}$ olsun. $f(p) = p$ olan bir $p \in D$ noktasına $f$'nin **sabit nokta**sı (fixed point) denir.
 :::
 
+::: lean def:int-fixed-point
+:::
+
 Grafikte sabit nokta, grafiğin $y = x$ köşegenini kestiği noktadır. @fig:int-fixed-point, $[0, 1]$ aralığını $[0, 1]$ aralığına gönderen iki dönüşümü gösteriyor. Birim kare içindeki bir grafik sol kenardan, köşegenin üstünde ya da üzerinde başlar ve sağ kenarda, köşegenin altında ya da üzerinde biter. Kalem kaldırılmadan çizilirse köşegeni kesmek zorundadır.
 
 ::: figure fig:int-fixed-point {fig=n1-fixed-point-diagonal width=0.9}
@@ -43,6 +46,9 @@ $f : [a, b] \to [a, b]$ sürekli olsun. O zaman $f$'nin bir sabit noktası vard�
 
 ::: proof
 $g(x) = f(x) - x$ olsun. $g$, $[a, b]$ üzerinde süreklidir. $f(a) \ge a$ ve $f(b) \le b$ olduğundan $g(a) \ge 0 \ge g(b)$ olur. @thm:intermediate-value gereğince $g(p) = 0$ olan, yani $f(p) = p$ olan bir $p \in [a, b]$ vardır.
+:::
+
+::: lean prop:fixed-point-interval
 :::
 
 ::: example ex:int-fixed-points (Sabit noktalar)
@@ -65,6 +71,9 @@ $f$, $[0, 1]$ üzerinde sürekli ve $f(0) = f(1)$ olsun. O zaman $f(x + \tfrac12
 $x \in [0, \tfrac12]$ için $g(x) = f(x + \tfrac12) - f(x)$ olsun. $g$ süreklidir ve şu eşitlik geçerlidir:
 $$ g(0) + g(\tfrac12) = \big(f(\tfrac12) - f(0)\big) + \big(f(1) - f(\tfrac12)\big) = f(1) - f(0) = 0 . $$
 Yani $g(0)$ ve $g(\tfrac12)$ ya $0$'dır ya da zıt işaretlidir. İki durumda da @thm:intermediate-value, $g(x) = 0$ olan bir $x \in [0, \tfrac12]$ verir.
+:::
+
+::: lean prop:int-half-chord
 :::
 
 $g(x) = f(x + \tfrac1n) - f(x)$ ile aynı fikir, her $n \ge 1$ için $1/n$ uzunluğunda bir kiriş verir. $1/n$ biçiminde olmayan uzunluklar için önerme doğru olmayabilir. @exr:int-universal-chord her iki kısmı da verir.

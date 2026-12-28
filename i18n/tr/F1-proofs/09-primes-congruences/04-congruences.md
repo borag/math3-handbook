@@ -1,7 +1,7 @@
 ---
 title: Denklikler
 source: content/F1-proofs/09-primes-congruences/04-congruences.md
-source_hash: "5d10a9de"
+source_hash: "13540287"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bugün salı. 100 gün sonra haftanın hangi günü olur? Takvime ihtiyacınız 
 
 ::: definition def:congruence (n modülünde denklik)
 $n \geq 1$ olsun. $n \mid a - b$ ise $a$ ve $b$ tam sayılarına $n$ modülünde **denk** (congruent) denir. Bunu $a \equiv b \pmod{n}$ diye yazarız.
+:::
+
+::: lean def:congruence
 :::
 
 Böylece $100 \equiv 2 \pmod{7}$ olur, çünkü $100 - 2 = 98 = 7 \cdot 14$. Ayrıca $-1 \equiv 6 \pmod{7}$ ve $10 \equiv 1 \pmod{9}$. Her tam sayı, 1 modülünde diğer her tam sayıya denktir. İki sayı, ikisi de çift veya ikisi de tek olduğunda 2 modülünde denktir. Aşağıdaki önerme, denkliğin “aynı kalan” ile aynı şey olduğunu söyler. Haftanın günlerinde kullandığınız biçim budur.
@@ -30,6 +33,9 @@ $0 \leq r, r' < n$ olmak üzere $a = qn + r$ ve $b = q'n + r'$ yazın (@thm:divi
 ::: definition def:residue-class (Kalan sınıfları)
 $n \geq 1$ olsun. Bir $a$ tam sayısının $n$ modülündeki **kalan sınıfı** (residue class) şu kümedir:
 $$ [a] = \{ b \in \mathbb{Z} : b \equiv a \pmod{n} \} = \{ \dots, a - 2n, a - n, a, a + n, a + 2n, \dots \} . $$
+:::
+
+::: lean def:residue-class
 :::
 
 Kalan sınıfları, $n$ modülünde denkliğin denklik sınıflarıdır (@def:equivalence-class). @prop:pc-same-remainder gereğince bunlardan tam olarak $n$ tane vardır: $[0], [1], \dots, [n - 1]$. Bunlar, @ex:rel-integers-mod-n içindeki $\mathbb{Z}_n$ kümesini oluşturur. 7 modülünde $[2]$ sınıfı $\{\dots, -12, -5, 2, 9, 16, \dots\}$ kümesidir: 0. gün salı iken perşembeye denk gelen bütün günler.
@@ -52,6 +58,9 @@ $a - a' = ns$ ve $b - b' = nt$ yazın.
 1. $(a + b) - (a' + b') = n(s + t)$.
 2. $ab - a'b' = a(b - b') + (a - a')b' = n(at + sb')$.
 3. $k$ üzerinden tümevarımla. $k = 0$ için iki taraf da 1'dir. $a^k \equiv a'^k$ ise 2. maddeyi bu denkliğe ve $a \equiv a'$ denkliğine uygulamak $a^{k+1} \equiv a'^{k+1}$ verir.
+:::
+
+::: lean prop:pc-congruence-arithmetic
 :::
 
 Bu kurallarla her adımda indirgeme yapabilir ve sayıları küçük tutabilirsiniz.

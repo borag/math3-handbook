@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/N12-spectral-theory/00-front/01-n12-how-to-use.md
-source_hash: "e9ec13c6"
+source_hash: "34ed43bb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Her bölüm aynı parçalardan oluşur.
 3. Ön koşullar: bölümün kullandığı, bu kitabın ve önceki kitapların bölümleri.
 4. Kısımlar. Her soyut ifade önce, yazabileceğiniz bir operatör üzerinde görülür: bir çarpma operatörü, bir aralık üzerindeki türev ya da Fourier dönüşümü üzerinden $-\Delta$. Sonra tanımlar, tam ispatlı teoremler ve daha fazla örnek gelir. Uzun bir ispat, sözcüklerle verilen planıyla başlar. “Dikkat” adlı bir kutu, kolayca yapılabilecek bir hatayı belirtir.
 5. Algoritmalar. Her bölüm, Go dilinde programlarla algoritmalar verir. Örnekler arasında bir spektral ölçü için Lanczos süreci, Schrödinger denklemi için bölünmüş adım yöntemi, bir davulun özdeğerleri için sonlu elemanlar ve doğru üzerinde saçılma için transfer matrisleri vardır. Programlar, her bölüm için bir paket olmak üzere, kitabın kaynağındaki `examples/N12` klasöründedir ve sayılarını kesin değerlerle karşılaştıran testler içerir. Paketler, bu sırayla Bölüm 1-12 için, `unbounded`, `extensions`, `spectralmeasure`, `functionalcalculus`, `stone`, `forms`, `perturbation`, `essential`, `minmax`, `schrodinger`, `heattrace` ve `scattering` paketleridir.
-6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de eşlenikleriyle birlikte kısmi doğrusal dönüşümler, bir C\*-cebirinde spektrum, sürekli fonksiyonel hesap ve sonlu boyutta spektral teorem vardır. Mathlib'de sınırsız operatörler için spektral teorem yoktur, dolayısıyla bu kitabın teoremlerinin çoğu hâlâ formal bir ispat beklemektedir. Her bölümde Lean ile bir alıştırma vardır. Lean'in nasıl okunacağını F1, Bölüm 12 öğretir.
+6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de eşlenikleriyle birlikte kısmi doğrusal dönüşümler, bir C\*-cebirinde spektrum, sürekli fonksiyonel hesap ve sonlu boyutta spektral teorem vardır. Mathlib'de sınırsız operatörler için spektral teorem yoktur, dolayısıyla bu kitabın teoremlerinin çoğu hâlâ formal bir ispat beklemektedir. Her bölümde Lean ile bir alıştırma vardır. Lean'in nasıl okunacağını F1, Kısım 1.6'dan başlayarak öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevaplar bölümün sonundadır.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Bir özet.

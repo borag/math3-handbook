@@ -1,7 +1,7 @@
 ---
 title: Monoton diziler
 source: content/N1-calculus/03-completeness/01-cpl-monotone.md
-source_hash: "2bfd2f05"
+source_hash: "81d09d02"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Yalnızca tek yönde ilerleyen bir dizi salınım yapamaz. Bir tavanın altında
 
 ::: definition def:monotone-sequence (Monoton dizi)
 Her $n$ için $a_n \le a_{n+1}$ ise $(a_n)$ dizisi **artan** (increasing) dizidir. Her $n$ için $a_n \ge a_{n+1}$ ise **azalan** (decreasing) dizidir. Dizi artan ya da azalan ise **monoton** (monotone) dizidir. Eşitsizlikler kesin ise kesin artan ve kesin azalan deriz.
+:::
+
+::: lean def:monotone-sequence
 :::
 
 Bazı kitaplar, bizim artan dediğimiz diziye “azalmayan” der. Sabit bir dizi hem artan hem azalandır. $1/n$ dizisi kesin azalan, $2n/(n + 1)$ dizisi kesin artan, $(-1)^n$ dizisi ise monoton değildir.
@@ -41,6 +44,9 @@ Teorem $\mathbb{Q}$ içinde geçerli değildir. $\sqrt{2}$ sayısının $1, 1.4,
 
 ::: proof
 $M$ verilsin. $M$ bir üst sınır olmadığından bir $N$ için $a_N > M$ olur ve o zaman her $n \ge N$ için $a_n \ge a_N > M$ olur. İkinci iddia, @prop:convergent-bounded ve onun azalan diziler için simetriğiyle elde edilir.
+:::
+
+::: lean cor:cpl-monotone-infinity
 :::
 
 ## Özyinelemeyle verilen diziler
@@ -78,6 +84,9 @@ $$ x_{n+1} - \sqrt{c} = \frac{(x_n - \sqrt{c})^2}{2 x_n} . $$ {#eq:cpl-heron-err
 Tümevarımla bütün terimler pozitiftir. Kareyi açın:
 $$ x_{n+1}^2 - c = \frac{1}{4} \Bigl( x_n^2 + 2c + \frac{c^2}{x_n^2} \Bigr) - c = \frac{1}{4} \Bigl( x_n - \frac{c}{x_n} \Bigr)^2 \ge 0 . $$
 Demek ki $n \ge 2$ için $x_n^2 \ge c$. O zaman $c/x_n \le x_n$ olur ve bu iki sayının ortalaması olan $x_{n+1}$, $x_n$'den büyük değildir. Dizi $n = 2$'den itibaren azalır ve 0 ile alttan sınırlıdır, bu yüzden @thm:monotone-convergence gereğince bir $L$ limiti vardır. $x_n^2 \ge c$ eşitsizliğinden $L^2 \ge c$ çıkar, yani $L > 0$. Limitlerin cebiri, $2 x_n x_{n+1} = x_n^2 + c$ eşitliğine uygulanınca $2L^2 = L^2 + c$ verir. Böylece $L^2 = c$ ve $L = \sqrt{c}$ olur. @eq:cpl-heron-error için $2 x_n (x_{n+1} - \sqrt{c}) = x_n^2 + c - 2 x_n \sqrt{c} = (x_n - \sqrt{c})^2$.
+:::
+
+::: lean prop:cpl-heron
 :::
 
 @eq:cpl-heron-error gereğince hatanın her adımda, $1/(2x_n) \approx 0.35$ çarpanı farkıyla, karesi alınır. Uygulamada doğru basamak sayısı her adımda iki katına çıkar. $c = 2$ ve $x_1 = 2$ için:

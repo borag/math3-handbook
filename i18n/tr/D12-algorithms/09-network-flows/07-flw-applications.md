@@ -1,7 +1,7 @@
 ---
 title: Akışlara daha fazla indirgeme
 source: content/D12-algorithms/09-network-flows/07-flw-applications.md
-source_hash: "b4d55d33"
+source_hash: "185bf1e8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $$f(V, v) - f(v, V) = d(v) \quad \text{şu değerlerin her biri için: } v \in V
 
 $d(v) > 0$ olan bir köşe $d(v)$ birim tüketir, $d(v) < 0$ olan bir köşe $-d(v)$ birim sağlar. Koşulu bütün $v$ köşeleri üzerinden toplamak, @sec:flw-networks kısmındaki gibi $0 = \sum_v d(v)$ verir. Bu yüzden toplam arz, $D = \sum_{d(v) > 0} d(v)$ toplam talebine eşit olmalıdır ve bundan sonra bunu varsayıyoruz. Burada çizgenin kaynağı ya da kuyusu yoktur. Bunları ekleyin.
 
-::: proposition prop:flw-circulation (Bir akışla dolaşımlar)
+::: proposition prop:flw-circulation (Bir akışla dolaşımlar) {lean="none: this library has only one direction, not the existence of a circulation from the condition on the cuts"}
 $\sum_v d(v) = 0$ olsun. $G$'ye bir $s^*$ kaynağı ve $d(v) < 0$ olan her $v$ için kapasitesi $-d(v)$ olan bir $(s^*, v)$ yayı ekleyin. Ayrıca bir $t^*$ kuyusu ve $d(v) > 0$ olan her $v$ için kapasitesi $d(v)$ olan bir $(v, t^*)$ yayı ekleyin. O zaman ancak ve ancak $s^*$'dan $t^*$'a en büyük akışın değeri $D$ ise talepli bir dolaşım vardır. Bu da ancak ve ancak şu koşul sağlanırsa olur:
 $$\sum_{v \in A} d(v) \le c(V \setminus A, A) \quad \text{şu kümelerin her biri için: } A \subseteq V.$$
 Bütün kapasiteler ve talepler tam sayıysa ve bir dolaşım varsa, tam değerli bir dolaşım da vardır.
@@ -52,9 +52,6 @@ Bir $f$ dolaşımı, değeri $D$ olan bir akış verir: her $(s^*, v)$ yayına $
 Yeni ağın $S = \{s^*\} \cup (V \setminus A)$ olan kesiminin kapasitesi şudur:
 $$\sum_{v \in A,\, d(v) < 0} \bigl( -d(v) \bigr) + \sum_{v \notin A,\, d(v) > 0} d(v) + c(V \setminus A, A).$$
 Bu kapasite ancak ve ancak $c(V \setminus A, A) \ge \sum_{v \in A} d(v)$ ise en az $D$'dir. Yeni ağın her kesimi, bir $A$ için bu biçimdedir. $T = \{t^*\}$ olan kesimin kapasitesi $D$'dir, bu yüzden en büyük akış en çok $D$'dir. @thm:flw-max-flow-min-cut gereğince en büyük akış ancak ve ancak bütün kesimlerin kapasitesi en az $D$ ise $D$'ye eşittir. Son iddia @thm:flw-integrality teoremidir.
-:::
-
-::: lean prop:flw-circulation
 :::
 
 Koşul, her $A$ kümesinin talebinin en çok $A$'ya akabilecek miktar kadar olduğunu söyler. $A = V$ ve $A = \emptyset$ için koşul $0 \le 0$ olur. Yayların akışı üzerindeki alt sınırlar da taleplere indirgenir (@exr:flw-lower-bounds).

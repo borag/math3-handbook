@@ -1,7 +1,7 @@
 ---
 title: Birebir ve örten fonksiyonlar, paketli eşlemeler
 source: content/F4-formal-mathematics/08-sets-functions-quotients/03-sfq-functions.md
-source_hash: "03177d63"
+source_hash: "fcced061"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -138,7 +138,10 @@ F1, @thm:bijective-iff-inverse teoremini ispatladı: bir fonksiyon ancak ve anca
 :::
 
 ::: proof
-Her `b` için örtenlik, `∃ a, f a = b` önermesinin bir ispatını verir. Seçim aksiyomu, `Classical.choose` olarak, bu ispattan bir girdi alır. `invFun b` bu girdi olsun. O zaman `Classical.choose_spec` gereği `f (invFun b) = b` olur ve bu `right_inv` alanıdır. `left_inv` için, `invFun (f a)` girdisinin görüntüsü `a`'nın görüntüsüyle aynıdır, bu yüzden birebirlik gereği o girdi `a`'dır. ∎
+Her `b` için örtenlik, `∃ a, f a = b` önermesinin bir ispatını verir. Seçim aksiyomu, `Classical.choose` olarak, bu ispattan bir girdi alır. `invFun b` bu girdi olsun. O zaman `Classical.choose_spec` gereği `f (invFun b) = b` olur ve bu `right_inv` alanıdır. `left_inv` için, `invFun (f a)` girdisinin görüntüsü `a`'nın görüntüsüyle aynıdır, bu yüzden birebirlik gereği o girdi `a`'dır.
+:::
+
+::: lean thm:sfq-bijective-equiv
 :::
 
 Lean'de ispat tanımın kendisidir:

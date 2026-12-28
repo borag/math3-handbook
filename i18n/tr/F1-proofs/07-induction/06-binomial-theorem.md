@@ -1,7 +1,7 @@
 ---
 title: Binom teoremi
 source: content/F1-proofs/07-induction/06-binomial-theorem.md
-source_hash: "5fd668d2"
+source_hash: "f9a9f50a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Sayılar önce $1, 1$, sonra $1, 2, 1$, sonra $1, 3, 3, 1$, sonra $1, 4, 6, 4, 1
 $n, k \in \mathbb{N}$ için $\binom{n}{k}$ **binom katsayıları** (binomial coefficients) $n$ üzerinde özyinelemeyle şöyle tanımlanır:
 $$ \binom{n}{0} = 1, \qquad \binom{0}{k + 1} = 0, \qquad \binom{n + 1}{k + 1} = \binom{n}{k} + \binom{n}{k + 1} . $$
 $\binom{n}{k}$ ifadesi “$n$'nin $k$'lı kombinasyonu” diye okunur. Üçüncü eşitlik Pascal kuralıdır.
+:::
+
+::: lean def:binomial-coefficient
 :::
 
 Binom katsayılarının satır satır yazılmasıyla oluşan üçgene **Pascal üçgeni** (Pascal's triangle) denir (@fig:pascal-triangle içindeki resim): $n$. satır $\binom{n}{0}, \binom{n}{1}, \dots, \binom{n}{n}$ sayılarını sıralar ve içteki her eleman, üstündeki iki elemanın toplamıdır.
@@ -44,6 +47,9 @@ $0 \leq k \leq n$ için
 $$ \binom{n}{k} = \frac{n!}{k! \, (n - k)!} . $$
 :::
 
+::: lean prop:ind-choose-factorial
+:::
+
 Örneğin üçgende olduğu gibi $\binom{5}{2} = 120 / (2 \cdot 6) = 10$.
 
 ::: proof
@@ -58,6 +64,9 @@ Formül tek bir katsayıyı hesaplamak için iyidir ve $\binom{n}{k} = \binom{n}
 
 ::: proposition prop:ind-choose-subsets (Alt kümeleri saymak)
 $n, k \in \mathbb{N}$ için $\{1, 2, \dots, n\}$ kümesinin $k$ elemanlı $\binom{n}{k}$ tane alt kümesi vardır.
+:::
+
+::: lean prop:ind-choose-subsets
 :::
 
 Örneğin $\{1, 2, 3, 4\}$ kümesinin 2 elemanlı alt kümeleri $\{1, 2\}$, $\{1, 3\}$, $\{1, 4\}$, $\{2, 3\}$, $\{2, 4\}$ ve $\{3, 4\}$'tür ve $\binom{4}{2} = 6$. “$n$'nin $k$'lı kombinasyonu” okunuşunun nedeni budur: $\binom{n}{k}$, $n$ şey arasından $k$ tanesini seçmenin yollarını sayar.
@@ -75,6 +84,9 @@ Bu ispat sonlu bir kümenin büyüklüğünü saymaktan bildiğiniz biçimiyle k
 ::: theorem thm:binomial-theorem (Binom teoremi)
 $a$ ve $b$ gerçek sayılar olsun. Her $n \in \mathbb{N}$ için
 $$ (a + b)^n = \sum_{k=0}^{n} \binom{n}{k} a^k b^{n-k} . $$
+:::
+
+::: lean thm:binomial-theorem
 :::
 
 $n = 4$ için toplam $b^4 + 4ab^3 + 6a^2b^2 + 4a^3b + a^4$'tür; bu, kısmın başındaki açılımdır.
@@ -99,6 +111,9 @@ Her $n \in \mathbb{N}$ için $\sum_{k=0}^{n} \binom{n}{k} = 2^n$ ve her $n \geq 
 
 ::: proof
 Birinci toplam için @thm:binomial-theorem teoreminde $a = b = 1$, ikinci toplam için $a = -1$, $b = 1$ koyun; $n \geq 1$ için sol taraf $0^n = 0$'dır.
+:::
+
+::: lean cor:ind-row-sums
 :::
 
 Birinci toplam bir sayım da yapar: @prop:ind-choose-subsets gereğince $\{1, \dots, n\}$ kümesinin bütün alt kümelerinin sayısıdır; demek ki $n$ elemanlı bir kümenin $2^n$ alt kümesi vardır. Bu, Bölüm 4'teki @prop:sets-power-set-size önermesidir, şimdi tümevarımla bir ispatıyla. İkinci toplam, en az bir elemanı olan bir kümenin çift sayıda elemanlı alt kümelerinin sayısının tek sayıda elemanlı alt kümelerinin sayısına eşit olduğunu söyler. Bunu 4. satırda kontrol edin: $1 + 6 + 1 = 4 + 4$.

@@ -1,7 +1,7 @@
 ---
 title: Niceleyicili formüller
 source: content/D14-computational-complexity/03-space-complexity/06-spcx-tqbf.md
-source_hash: "b3d3e61d"
+source_hash: "ac3dbb82"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 SAT, bir formülün *en az bir* iyi atamasının olup olmadığını sorar. Bu kısımda niceleyiciler değişebilir: $x$'in her değeri için $y$'nin bir değeri vardır ve bu böyle sürer. Yeni problem, en az $\mathrm{PSPACE}$ içindeki her problem kadar zordur.
 
 ::: definition def:spcx-tqbf (Niceleyicili Boole formülü) {lean="none: Mathlib has no such formulas"}
-$Q_1 x_1 \, Q_2 x_2 \dots Q_n x_n \; \varphi$ biçimindeki bir ifadeye [[quantified-boolean-formula|**niceleyicili Boole formülü**]] (quantified Boolean formula) denir. Burada $\varphi$, değişkenleri $x_1, \dots, x_n$ arasından olan bir önerme formülüdür ve her $Q_i$ ya $\forall$ ya da $\exists$ olur. Değişkenler $0$ (yanlış) ve $1$ (doğru) değerlerini alır. Buna göre $\psi$ hem $x = 0$ hem de $x = 1$ için doğruysa $\forall x \, \psi$ doğrudur, $\psi$ bunların en az biri için doğruysa $\exists x \, \psi$ doğrudur. $\mathrm{TQBF}$ kümesi, kelime olarak yazılmış doğru niceleyicili Boole formüllerini içerir.
+$Q_1 x_1 \, Q_2 x_2 \dots Q_n x_n \; \varphi$ biçimindeki bir ifadeye **niceleyicili Boole formülü** (quantified Boolean formula) denir. Burada $\varphi$, değişkenleri $x_1, \dots, x_n$ arasından olan bir önerme formülüdür ve her $Q_i$ ya $\forall$ ya da $\exists$ olur. Değişkenler $0$ (yanlış) ve $1$ (doğru) değerlerini alır. Buna göre $\psi$ hem $x = 0$ hem de $x = 1$ için doğruysa $\forall x \, \psi$ doğrudur, $\psi$ bunların en az biri için doğruysa $\exists x \, \psi$ doğrudur. $\mathrm{TQBF}$ kümesi, kelime olarak yazılmış doğru niceleyicili Boole formüllerini içerir.
 :::
 
 Niceleyicilerin sırası önemlidir. $\forall x \, \exists y \, (x \neq y)$ formülü doğrudur: $y = \neg x$ alın. $\exists y \, \forall x \, (x \neq y)$ formülü yanlıştır, çünkü $y$'nin bir değeri $x$'in her iki değerinden de farklı olamaz. Burada $x \neq y$, $(x \vee y) \wedge (\neg x \vee \neg y)$ formülünün kısaltmasıdır.

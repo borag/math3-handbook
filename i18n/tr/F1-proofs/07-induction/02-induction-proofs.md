@@ -1,7 +1,7 @@
 ---
 title: Tümevarımla ispatlar
 source: content/F1-proofs/07-induction/02-induction-proofs.md
-source_hash: "bee4c3cb"
+source_hash: "515e8eee"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ $$ 1 + r + \dots + r^k + r^{k+1} = \frac{r^{k+1} - 1}{r - 1} + r^{k+1} = \frac{r
 bu da $k + 1$ için formüldür. Tümevarımla, formül her $n \in \mathbb{N}$ için doğrudur.
 :::
 
+::: lean prop:finite-geometric-sum
+:::
+
 $r = 2$ için önerme $1 + 2 + 4 + \dots + 2^n = 2^{n+1} - 1$ verir. $r = \tfrac12$ için $1 + \tfrac12 + \dots + \tfrac{1}{2^n} = 2 - \tfrac{1}{2^n}$ verir. Bu sayı, $n$ ne kadar büyük olursa olsun, her $n$ için 2'den küçüktür.
 
 ## Eşitsizlikler
@@ -78,6 +81,9 @@ Başlangıç adımı. $n = 0$ için iki taraf da 1'dir.
 Tümevarım adımı. $k \in \mathbb{N}$ olsun ve $(1 + x)^k \geq 1 + kx$ olduğunu varsayalım. $x \geq -1$ olduğundan $1 + x$ sayısı en az 0'dır, bu yüzden tümevarım hipotezinin iki tarafını eşitsizliğin yönünü değiştirmeden onunla çarpabiliriz:
 $$ (1 + x)^{k+1} = (1 + x)^k (1 + x) \geq (1 + kx)(1 + x) = 1 + (k + 1)x + kx^2 \geq 1 + (k + 1)x . $$
 Son adımda $kx^2 \geq 0$ kullanılır. Bu, $k + 1$ için iddiadır.
+:::
+
+::: lean prop:bernoulli-inequality
 :::
 
 İspat, $x \geq -1$ varsayımını yalnız bir yerde kullanır: bir eşitsizliği $1 + x$ ile çarparken. Bu varsayım olmadan önerme yanlış olabilir: $x = -3$ ve $n = 5$ için sol taraf $(-2)^5 = -32$, sağ taraf $1 - 15 = -14$'tür.
@@ -108,6 +114,9 @@ $n$ üzerinde tümevarım kullanırız. $P(n)$ şu önerme olsun: “$2^n$ çarp
 Başlangıç adımı. Bir karesi çıkarılmış 2 çarpı 2 karelik bir tahta, bir L-trominodur.
 
 Tümevarım adımı. $k \geq 1$ olsun ve $P(k)$'yi varsayalım. Bir karesi çıkarılmış, $2^{k+1}$ çarpı $2^{k+1}$ karelik bir tahta alın. Tahtayı $2^k$ çarpı $2^k$ karelik dört çeyreğe bölün. Çıkarılan kare çeyreklerden birindedir. Tahtanın merkezine bir tromino, diğer üç çeyreğin her birinden merkeze komşu köşedeki bir kareyi örtecek biçimde yerleştirin. Şimdi dört çeyreğin her biri, bir karesi eksik ya da örtülü olan $2^k$ çarpı $2^k$ karelik bir tahtadır. Tümevarım hipotezine göre her çeyrek döşenebilir. Dört döşeme ve merkezdeki tromino tahtayı döşer. Bu, $P(k + 1)$'i ispatlar.
+:::
+
+::: lean prop:ind-tromino
 :::
 
 @fig:tromino-tiling içindeki resim ispatı iş başında gösteriyor. Tümevarım hipotezi, dört farklı yerdeki delikler için dört kez kullanılır. $P(n)$'nin “her kare için” demesinin nedeni budur. Sabit bir köşedeki bir delik hakkında daha zayıf bir önerme, çeyreklere gerekeni vermezdi, çünkü deliklerinin üçü tahtanın merkezindedir. Burada daha güçlü bir önerme daha zayıf bir önermeden daha kolay ispatlanır, çünkü daha güçlü bir tümevarım hipotezi verir.

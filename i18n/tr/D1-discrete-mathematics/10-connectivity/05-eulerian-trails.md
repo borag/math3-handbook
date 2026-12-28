@@ -1,7 +1,7 @@
 ---
 title: Euler patikaları ve devreleri
 source: content/D1-discrete-mathematics/10-connectivity/05-eulerian-trails.md
-source_hash: "11af3b83"
+source_hash: "8ffb821d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Bir $G$ çoklu çizgesinde, $G$'nin her ayrıtını tam bir kez kullanan patikay
 
 @sec:graphs-as-models kısmındaki tek-çift argümanı iki olguyu gösterir. $G$'nin bir Euler devresi varsa her köşenin derecesi çift sayıdır. $G$'nin $x$ köşesinden $y \ne x$ köşesine bir Euler patikası varsa $x$ ve $y$'nin dereceleri tek sayıdır ve diğer bütün köşelerin dereceleri çift sayıdır. Teorem, bağlantılı çoklu çizgeler için bu koşulların yeterli olduğunu da söyler.
 
-::: theorem thm:euler-trail (Euler teoremi)
+::: theorem thm:euler-trail (Euler teoremi) {lean="none: this library has the theorem only for simple graphs, not for the multigraphs of this section"}
 $G$, en az bir ayrıtı olan bağlantılı bir çoklu çizge olsun.
 
 1. $G$'nin ancak ve ancak her köşesinin derecesi çiftse bir Euler devresi vardır.
@@ -32,9 +32,6 @@ Tek-çift argümanı iki maddede de “gerek” yönünü verir. Madde 1'in “y
 $C$ bütün ayrıtları kullanıyorsa bir Euler devresidir. Kullanmıyorsa $H$, $G$'den $C$'nin ayrıtları çıkarılarak elde edilen çizge olsun. Her köşe çift sayıda ayrıt kaybeder, dolayısıyla $H$'deki bütün dereceler çifttir. $H$'nin ayrıtı olan her bileşeninin $m$'den az ayrıtı vardır, bu yüzden tümevarım gereğince bu bileşenin bir Euler devresi vardır. Böyle her $K$ bileşeni $C$ ile bir köşeyi paylaşır. Bunu görmek için $G$'de $v$'den $K$'nin bir köşesine giden bir yol alın ve $w$ bu yolun $C$ üzerindeki son köşesi olsun. $w$'den sonra yol yalnızca $H$'nin ayrıtlarını kullanır, dolayısıyla $w$, $K$'dedir. Paylaşılan bir $u$ köşesinde bileşenin devresini $C$'ye yerleştirin: $C$ boyunca $u$'ya gidin, sonra devre boyunca dönüp $u$'ya geri gelin, sonra $C$'nin kalanı boyunca gidin. Bunu her bileşen için yapın; sonuç $G$'nin bir Euler devresidir.
 
 Madde 2'nin “yeter” yönü için $x$ ve $y$ derecesi tek sayı olan iki köşe olsun. Yeni bir $xy$ ayrıtı ekleyin; $xy$ zaten bir ayrıtsa ikincisini ekleyin. Yeni çoklu çizge bağlantılıdır ve bütün dereceleri çifttir, dolayısıyla madde 1 gereğince bir Euler devresi vardır. Devreye yeni ayrıtla, $y$'den $x$'e giderek başlayın ve bu ilk adımı atın. Kalan, $G$'nin $x$'ten $y$'ye bir Euler patikasıdır.
-:::
-
-::: lean thm:euler-trail
 :::
 
 Madde 2, kısmın çoklu çizgelerle çalışmasının nedenidir: eklenen ayrıt $x$ ile $y$ arasındaki ikinci bir ayrıt olabilir. Königsberg'de dört köşenin hepsinin derecesi tek sayıdır, bu yüzden Königsberg'in ne Euler devresi ne de Euler patikası vardır.

@@ -1,7 +1,7 @@
 ---
 title: T = x φ(T) biçimindeki denklemler
 source: content/D2-combinatorics/12-lagrange-inversion/01-lgi-equations.md
-source_hash: "b45133d8"
+source_hash: "b8162307"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ burada $\phi(w) = \sum_{k \ge 0} \phi_k w^k$ bir formal kuvvet serisidir. $\phi_
 
 D1'in gösterdiği gibi, $T$'nin sabit terimi 0 ise $\phi(T)$ bileşkesi anlamlıdır: o zaman $T^k$ içinde $x^k$'den küçük dereceli terim yoktur ve $\sum_k \phi_k T^k$ toplamının her katsayısı sonlu bir toplamdır.
 
-::: theorem thm:lgi-unique-solution (Denklemin tek bir çözümü vardır)
+::: theorem thm:lgi-unique-solution (Denklemin tek bir çözümü vardır) {lean="none: this library has only the compositional inverse, not the solution of the equation"}
 $\phi$ bir formal kuvvet serisi olsun.
 
 1. @eq:lgi-equation denkleminin $T(0) = 0$ koşulunu sağlayan tek bir $T$ çözümü vardır. Bu çözümün $t_n$ katsayısı, $\phi_0, \dots, \phi_{n-1}$ cinsinden tam sayı katsayılı bir polinomdur.
@@ -27,9 +27,6 @@ $$ t_n = \sum_{k = 0}^{n-1} \phi_k \sum_{j_1 + \dots + j_k = n - 1} t_{j_1} \cdo
 burada bütün $j_i \ge 1$ olur ve sağ taraf yalnızca $t_1, \dots, t_{n-1}$ değerlerini içerir. Demek ki denklem $t_1, t_2, \dots$ değerlerini birbiri ardına belirler ve $n$ üzerinden tümevarımla her $t_n$, $\phi_0, \dots, \phi_{n-1}$ cinsinden tam sayı katsayılı bir polinomdur.
 
 2. $\phi(w) = w/F(w) = 1/(f_1 + f_2 w + f_3 w^2 + \dots)$ alalım. $f_1 \ne 0$ olduğu için bu bir formal kuvvet serisidir ve $F(w) = w/\phi(w)$ olur. $G(0) = 0$ olan bir $G$ serisi için $F(G) = x$ denklemi $G/\phi(G) = x$ olarak, yani $G = x \, \phi(G)$ olarak yazılır. 1. madde gereğince bunun tek bir çözümü vardır. Bu çözümün $g_1 = \phi_0 = 1/f_1$ katsayısı 0 değildir, bu yüzden aynı yolla $G$ için $G(H(x)) = x$ eşitliğini sağlayan bir $H$ serisi vardır. Bileşke, polinomlarda olduğu gibi birleşmelidir. Böylece $F = F(G(H)) = (F \circ G)(H) = H$ olur ve $G(F(x)) = G(H(x)) = x$ bulunur.
-:::
-
-::: lean thm:lgi-unique-solution
 :::
 
 İlk terimler $t_1 = \phi_0$, $t_2 = \phi_0 \phi_1$ ve $t_3 = \phi_0 \phi_1^2 + \phi_0^2 \phi_2$ olur. Katsayıların her çarpımı bir ağaçtır: $\phi_0 \phi_1^2$ üç düğümlü yoldur ve düğümlerinin çocuk sayıları 1, 1 ve 0'dır, $\phi_0^2 \phi_2$ ise iki yaprağı olan köktür. @sec:lgi-plane-trees kısmında bu okuma, Lagrange formülünün ikinci ispatı olur. $\phi_0 = 0$ ise tek çözüm $T = 0$'dır, çünkü bir ağacın bir yaprağa ihtiyacı vardır.

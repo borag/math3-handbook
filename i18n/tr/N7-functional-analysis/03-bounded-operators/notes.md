@@ -1,14 +1,14 @@
 ---
 title: "Notlar"
 source: content/N7-functional-analysis/03-bounded-operators/notes.md
-source_hash: "d325138c"
+source_hash: "dfc1a624"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Tarihçe
 
-Sınırlı operatörler integral denklemlerinden doğdu. Ivar Fredholm 1903'te, çekirdeği sürekli olan ikinci türden $f - T_k f = g$ denklemlerini sonlu doğrusal denklem sistemlerinin limitleri olarak çözdü [@fredholm1903]. David Hilbert'in 1904'ten 1910'a kadarki bildirileri integral denklemleriyle başladı [@hilbert1904]. 1906 tarihli dördüncüsü bunları sonsuz çoklukta değişkenli formlara dönüştürdü ve bir forma, $\sum x_i^2 \le 1$ için sınırlı kaldığında sınırlı dedi [@hilbert1906]. Issai Schur 1911'de @prop:bop-schur önermesindeki testi ispatladı ve Hilbert eşitsizliğindeki (@thm:bop-hilbert-inequality) en iyi sabitin $\pi$ olduğunu gösterdi [@schur1911].
+Sınırlı operatörler integral denklemlerinden doğdu. Ivar Fredholm 1903'te, çekirdeği sürekli olan ikinci türden $f - T_k f = g$ denklemlerini determinant serileriyle çözdü [@fredholm1903]. David Hilbert'in 1904'ten 1910'a kadarki bildirileri integral denklemleriyle başladı [@hilbert1904]. 1906 tarihli dördüncüsü bunları sonsuz çoklukta değişkenli formlara dönüştürdü ve bir forma, $\sum x_i^2 \le 1$ için sınırlı kaldığında sınırlı dedi [@hilbert1906]. Issai Schur 1911'de @prop:bop-schur önermesindeki testi ispatladı ve Hilbert eşitsizliğindeki (@thm:bop-hilbert-inequality) en iyi sabitin $\pi$ olduğunu gösterdi [@schur1911].
 
 İlk dualler 1907'de bulundu. Frigyes Riesz ve Maurice Fréchet, birbirinden bağımsız olarak, $L^2$ üzerindeki her sınırlı doğrusal fonksiyonelin bir iç çarpım olduğunu gösterdi [@riesz1907; @frechet1907]. Riesz 1909'da $C[a, b]$'nin dualini Stieltjes integralleriyle [@riesz1909], 1910'da $L^p$'nin dualini $L^q$ ile betimledi [@riesz1910]. $x - K x = y$ denklemleri üzerine 1918 tarihli makalesi, operatör normuyla birlikte $C[a, b]$ normlu uzayında çalıştı ve kompakt operatörler teorisini başlattı [@riesz1918].
 

@@ -1,7 +1,7 @@
 ---
 title: Kısmi ve tam sıralamalar
 source: content/F1-proofs/06-relations/06-orders-hasse.md
-source_hash: "aee87515"
+source_hash: "ffb857ad"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Bir posetin $a$ ve $b$ elemanları, $a \preceq b$ ya da $b \preceq a$ ise karş�
 $A$ üzerinde, herhangi iki elemanı karşılaştırılabilir olan kısmi sıralamaya **tam sıralama** (total order) denir: her $a, b \in A$ için $a \preceq b$ ya da $b \preceq a$. Tam sıralamaya doğrusal sıralama da denir.
 :::
 
+::: lean def:total-order
+:::
+
 Sayı sistemleri üzerindeki $\leq$ sıralamaları ve sözlük sıralaması tamdır. $X$ kümesinin en az iki elemanı varsa $\mathcal{P}(X)$ üzerindeki kapsama tam değildir. Pozitif tam sayılar üzerindeki bölünebilme tam değildir, çünkü 2 ve 3 karşılaştırılamaz. Bir soy ağacında iki kuzen karşılaştırılamaz.
 
 ## Hasse diyagramları
@@ -43,6 +46,9 @@ Bir kısmi sıralamanın yönlü çizgesinde çok ok vardır: yansıma özelliğ
 
 ::: definition def:hasse-diagram (Hasse diyagramı)
 $\preceq$, sonlu bir $A$ kümesi üzerinde bir kısmi sıralama olsun. $a \prec b$ ise ve $a \prec c \prec b$ olacak biçimde bir $c$ yoksa $b$, $a$'yı örter. $\preceq$ sıralamasının **Hasse diyagramı** (Hasse diagram) her elemanı bir nokta olarak çizer, $a \prec b$ olduğunda $b$'yi $a$'dan daha yukarıya koyar ve $b$, $a$'yı örttüğünde $a$ ile $b$'yi bir doğru parçasıyla birleştirir.
+:::
+
+::: lean def:hasse-diagram
 :::
 
 Bir Hasse diyagramını okumak için şu kuralı kullanın: $a \preceq b$ ancak ve ancak $a$'dan $b$'ye hep yukarı giden doğru parçaları boyunca gidilebiliyorsa sağlanır. Uzunluğu sıfır olan yola izin verilir, bu da $a \preceq a$ verir. Sıralama ters simetriktir, bu yüzden hiçbir yol yukarı çıkıp geri dönmez ve resimde ok yoktur: yön “yukarı”dır.

@@ -1,7 +1,7 @@
 ---
 title: Sinüs ve kosinüs
 source: content/N1-calculus/16-elementary-functions/05-elem-sin-cos.md
-source_hash: "80a08709"
+source_hash: "eacaef6e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,9 +13,15 @@ Okulda $\sin x$, bir $x$ açısı olan bir dik üçgenin iki kenarının oranıd
 $$ \sin x = \sum_{k=0}^\infty \frac{(-1)^k x^{2k+1}}{(2k + 1)!} = x - \frac{x^3}{6} + \frac{x^5}{120} - \frac{x^7}{5040} + \cdots . $$ {#eq:elem-sin-series}
 :::
 
+::: lean def:sin
+:::
+
 ::: definition def:cos (Kosinüs)
 Şu biçimde tanımlanan $\cos : \mathbb{R} \to \mathbb{R}$ fonksiyonuna **kosinüs** (cosine) denir:
 $$ \cos x = \sum_{k=0}^\infty \frac{(-1)^k x^{2k}}{(2k)!} = 1 - \frac{x^2}{2} + \frac{x^4}{24} - \frac{x^6}{720} + \cdots . $$ {#eq:elem-cos-series}
+:::
+
+::: lean def:cos
 :::
 
 Her iki seri de her $x$ için mutlak yakınsar: terimleri, işaret farkıyla, $\exp |x|$ serisinin terimleridir, bu yüzden @thm:comparison-test uygulanır. Sinüs yalnızca üssü tek sayı olan kuvvetler içerir, bu yüzden $\sin(-x) = -\sin x$ olur. Kosinüs yalnızca çift kuvvetler içerir, bu yüzden $\cos(-x) = \cos x$ olur. 0'da $\sin 0 = 0$ ve $\cos 0 = 1$'dir. $\exp$ serisi çift ve tek terimlerine ayrılır ve dönüşümlü işaretlerle bunlar $\cos$ ve $\sin$ serileri olur. Bu cildin kullanmadığı karmaşık sayılarla bu, $e^{ix} = \cos x + i \sin x$ Euler formülü olur. Bölümün notları bu konuda daha fazlasını söyler.
@@ -48,6 +54,9 @@ Her gerçek $x$ için $\sin^2 x + \cos^2 x = 1$ olur. Özel olarak $|\sin x| \le
 $f = \sin^2 + \cos^2$ olsun. @thm:sin-cos-derivatives ve çarpım kuralı gereğince $f' = 2 \sin \cos + 2 \cos \cdot (-\sin) = 0$ olur. @prop:zero-derivative-constant gereğince $f$ sabittir ve $f(0) = 0 + 1 = 1$ olur.
 :::
 
+::: lean prop:sin-sq-add-cos-sq
+:::
+
 $|\sin x| \le 1$ sınırı seriden hiç de açık değildir. $x = 10$ için terimler düşmeden önce $10^9/9! = 2756$ değerine kadar büyür ve birbirini götürerek $\sin 10 = -0.544$ toplamını verir.
 
 ## Toplam formülleri
@@ -61,6 +70,9 @@ $$ \sin(x + y) = \sin x \cos y + \cos x \sin y , \qquad \cos(x + y) = \cos x \co
 $y$'yi sabitleyin ve şu fonksiyonları alın:
 $$ f(x) = \sin(x + y) - \sin x \cos y - \cos x \sin y , \qquad g(x) = \cos(x + y) - \cos x \cos y + \sin x \sin y . $$
 @thm:sin-cos-derivatives ve zincir kuralı gereğince $f' = g$ ve $g' = -f$ olur. Böylece $(f^2 + g^2)' = 2 f g - 2 g f = 0$ olur ve $f^2 + g^2$ sabittir. $x = 0$ için $f(0) = \sin y - \sin y = 0$ ve $g(0) = \cos y - \cos y = 0$ olur. Demek ki her yerde $f^2 + g^2 = 0$ ve $f = g = 0$ olur.
+:::
+
+::: lean prop:elem-addition
 :::
 
 $y = x$ ile iki kat açı formüllerini elde ederiz: $\sin 2x = 2 \sin x \cos x$ ve $\cos 2x = \cos^2 x - \sin^2 x = 1 - 2 \sin^2 x$. $y$ yerine $-y$ alırsak $\cos(x - y) = \cos x \cos y + \sin x \sin y$ olur. @exr:elem-addition-series, $\exp$ için yaptığımız gibi Cauchy çarpımıyla, @eq:elem-addition için doğrudan seriden ikinci bir ispat ister.

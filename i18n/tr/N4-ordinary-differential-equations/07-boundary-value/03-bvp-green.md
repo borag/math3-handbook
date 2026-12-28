@@ -1,7 +1,7 @@
 ---
 title: "Green fonksiyonu"
 source: content/N4-ordinary-differential-equations/07-boundary-value/03-bvp-green.md
-source_hash: "93ffde31"
+source_hash: "af690cd7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ $y$ ve $z$ ikisi de $a$ noktasındaki ayrık koşulu sağlıyorsa, @prop:bvp-ker
 $$ \int_a^b (L y) \, z \, dt = \int_a^b y \, (L z) \, dt $$ {#eq:bvp-green-identity}
 Bu eşitlik, @eq:bvp-homogeneous-conditions koşullarını sağlayan her $y$, $z$ için geçerlidir. $\langle y, z \rangle = \int_a^b y z \, dt$ iç çarpımıyla bu, $L$'nin bu fonksiyon uzayında, bir [[symmetric-matrix|simetrik matris]] ya da bir [[self-adjoint-operator|öz-eşlenik operatör]] gibi simetrik olduğunu söyler.
 
-::: proposition prop:bvp-green-symmetric (Green fonksiyonu simetriktir)
+::: proposition prop:bvp-green-symmetric (Green fonksiyonu simetriktir) {lean="none: this library has only the symmetry of the formula, not that the Green's function has this form"}
 $L$, @eq:bvp-self-adjoint öz-eşlenik biçiminde, koşullar da @eq:bvp-homogeneous-conditions ayrık koşulları olsun ve homojen problemin yalnızca $y = 0$ çözümü olsun. $u$ ve $v$ yukarıdaki gibiyse $C = P (u v' - u' v)$ sıfırdan farklı bir sabittir ve @eq:bvp-homogeneous-conditions koşullarıyla $Ly = g$ probleminin çözümü, @eq:bvp-green-integral formülünde şu $G$ alınarak elde edilir:
 $$ G(t, s) = \frac{u\big( \min(t, s) \big) \, v\big( \max(t, s) \big)}{C} . $$
 Özellikle $G(t, s) = G(s, t)$ olur.
@@ -91,9 +91,6 @@ $$ G(t, s) = \frac{u\big( \min(t, s) \big) \, v\big( \max(t, s) \big)}{C} . $$
 $y = u$ ve $z = v$ için @eq:bvp-lagrange gereğince $P (u' v - u v')$ fonksiyonunun türevi $(Lu) v - u (Lv) = 0$ olur, yani $C$ sabittir. $P \ne 0$ ve $W \ne 0$ olduğundan $C \ne 0$ olur. $P$'ye bölününce $Ly = g$ denklemi $y'' + \frac{P'}{P} y' + \frac{Q}{P} y = \frac{g}{P}$ olur ve bu denklemin $u$, $v$, $W$ fonksiyonları aynıdır. @thm:bvp-green gereğince çözümü şudur:
 $$ y(t) = \int_a^b \frac{u(\min(t, s)) \, v(\max(t, s))}{W(s)} \, \frac{g(s)}{P(s)} \, ds , $$
 Burada $W(s) P(s) = C$ olur.
-:::
-
-::: lean prop:bvp-green-symmetric
 :::
 
 $g \mapsto y$ dönüşümü, çekirdeği sürekli olan $\mathcal{G} g(t) = \int_a^b G(t, s) g(s) \, ds$ integral operatörüdür. @thm:asc-integral-operator gereğince $C[a, b]$ üzerinde bir kompakt operatördür ve önermeye göre simetriktir: $\langle \mathcal{G} f, g \rangle = \langle f, \mathcal{G} g \rangle$. $L y + \lambda y = g$ problemi, @def:cmap-integral-equation tanımındaki türden bir [[integral-equation|integral denklemi]] olan $y + \lambda \mathcal{G} y = \mathcal{G} g$ olur.

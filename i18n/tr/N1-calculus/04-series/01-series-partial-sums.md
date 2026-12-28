@@ -1,7 +1,7 @@
 ---
 title: Seriler ve kısmi toplamları
 source: content/N1-calculus/04-series/01-series-partial-sums.md
-source_hash: "d515c005"
+source_hash: "85d4e1f2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,13 +21,22 @@ $(a_n)_{n \ge 1}$ gerçek sayılardan oluşan bir dizi olsun. Terimleri $a_n$ ol
 $$ \sum_{n=1}^{\infty} a_n \quad\text{ya da}\quad a_1 + a_2 + a_3 + \cdots . $$
 :::
 
+::: lean def:series
+:::
+
 ::: definition def:partial-sum (Kısmi toplam)
 $\sum_{n=1}^\infty a_n$ serisinin $n$'inci **kısmi toplam**ı (partial sum), şu sonlu toplamdır:
 $$ s_n = a_1 + a_2 + \dots + a_n = \sum_{k=1}^{n} a_k . $$
 :::
 
+::: lean def:partial-sum
+:::
+
 ::: definition def:series-converges (Yakınsak seri, toplam)
 $\sum_{n=1}^\infty a_n$ serisinin kısmi toplamlar dizisi $(s_n)$ yakınsıyorsa seriye **yakınsak seri** (convergent series) denir ya da serinin yakınsadığı söylenir. $L = \lim_{n \to \infty} s_n$ limiti serinin toplamıdır ve $\sum_{n=1}^\infty a_n = L$ yazarız. Yakınsamayan bir seri ıraksar. $s_n \to \infty$ ise serinin sonsuza ıraksadığını söyleriz ve $\sum_{n=1}^\infty a_n = \infty$ yazarız.
+:::
+
+::: lean def:series-converges
 :::
 
 Demek ki bir seri, başka bir biçimde yazılmış bir dizidir. Terimler, toplama yoluyla kısmi toplamları verir: $s_n = s_{n-1} + a_n$. Kısmi toplamlar da çıkarma yoluyla terimleri geri verir: $a_n = s_n - s_{n-1}$ (burada $s_0 = 0$). Seriler hakkındaki her önerme, $(s_n)$ dizisi hakkında bir önermedir ve @def:sequence-limit onun limitinin ne anlama geldiğini söyler: her $\varepsilon > 0$ için öyle bir $N$ vardır ki, her $n \ge N$ için $|s_n - L| < \varepsilon$ olur.
@@ -87,6 +96,9 @@ $$ \sum_{n=1}^\infty (a_n + b_n) = A + B, \qquad \sum_{n=1}^\infty c\,a_n = cA .
 $\sum (a_n + b_n)$ serisinin kısmi toplamları $\sum_{k=1}^n (a_k + b_k) = \sum_{k=1}^n a_k + \sum_{k=1}^n b_k$ olur, yani iki serinin kısmi toplamlarının toplamıdır. @thm:limit-algebra gereğince bunlar $A + B$'ye yakınsar. $\sum c\,a_n$ serisinin kısmi toplamları $\sum a_n$ serisinin kısmi toplamlarının $c$ katıdır ve $cA$'ya yakınsar.
 :::
 
+::: lean prop:ser-linear
+:::
+
 Bir serinin ilk terimleri toplamını değiştirir ama yakınsaklığını değiştirmez. Bu sayede sonraki testlerde “terimler $n \ge N$ için şunu sağlıyor” diyebiliriz.
 
 ::: proposition prop:ser-tail (Bir seri ve kuyrukları)
@@ -97,6 +109,9 @@ $$ \sum_{n=1}^\infty a_n = (a_1 + \dots + a_N) + \sum_{n=N+1}^\infty a_n . $$
 
 ::: proof
 $n > N$ için kuyruğun $t_n = a_{N+1} + \dots + a_n$ kısmi toplamı $s_n - s_N$'dir ve $s_N$ sabit bir sayıdır. Bu yüzden $(t_n)$, ancak ve ancak $(s_n)$ yakınsıyorsa yakınsar ve $\lim t_n = \lim s_n - s_N$ olur. Toplam $L$ ise $N$'den sonraki kuyruğun toplamı $L - s_N$'dir ve bu, $L - L = 0$'a yakınsar.
+:::
+
+::: lean prop:ser-tail
 :::
 
 ::: pitfall pit:ser-sequence-or-series

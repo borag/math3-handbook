@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/N16-ergodic-theory/00-front/01-n16-how-to-use.md
-source_hash: "472f60d3"
+source_hash: "26cac72a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Her bölüm aynı parçalardan oluşur.
 3. Ön koşullar: bölümün kullandığı, bu kitabın ve önceki kitapların bölümleri.
 4. Kısımlar. Kısımlarda tanımlar, tam ispatlı teoremler ve çözülmüş örnekler vardır. Metin her teorem için dönüşümün tersinir olması gerekip gerekmediğini ve sistemin ergodik olması gerekip gerekmediğini söyler. Uzun bir ispat, kelimelerle anlatılan planıyla başlar. “Dikkat” adlı bir kutu, kolayca yapılabilecek bir hatayı belirtir.
 5. Algoritmalar. Her bölüm, Go dilinde programlarla algoritmalar verir. Örnekler arasında bir noktanın ikiye katlama dönüşümü altındaki kesin yörüngesi, bir metnin dönüş zamanlarından bulunan entropisi ve 1'den $N$'ye kadar olan sayıların, eşit aralıklı üç sayı içermeyen en büyük alt kümesi vardır. Programlar, kitabın kaynağındaki `examples/N16` klasöründedir ve sayılarını kontrol eden testler içerir.
-6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de ölçü koruyan dönüşümler ve ergodik dönüşümler, Poincaré tekrarlama teoremi, ortalama ergodik teorem ve Roth teoremi vardır. Orada noktasal ergodik teorem, karıştırma ve bir ölçünün entropisini bulamadık, dolayısıyla bu kitabın teoremlerinin çoğu hâlâ formal bir ispat beklemektedir. Her bölümde Lean ile tek bir alıştırma vardır. Lean'in nasıl okunacağını F1, Bölüm 12 öğretir.
+6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de ölçü koruyan dönüşümler ve ergodik dönüşümler, Poincaré tekrarlama teoremi, ortalama ergodik teorem ve Roth teoremi vardır. Orada noktasal ergodik teorem, karıştırma ve bir ölçünün entropisini bulamadık, dolayısıyla bu kitabın teoremlerinin çoğu hâlâ formal bir ispat beklemektedir. Her bölümde Lean ile tek bir alıştırma vardır. Lean'in nasıl okunacağını F1, Kısım 1.6'dan başlayarak öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevaplar bölümün sonundadır.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Bir özet.

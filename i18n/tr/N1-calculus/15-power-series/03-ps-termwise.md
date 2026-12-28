@@ -1,7 +1,7 @@
 ---
 title: Terim terim türev ve integral
 source: content/N1-calculus/15-power-series/03-ps-termwise.md
-source_hash: "e7dca7d9"
+source_hash: "406c3272"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ burada türev serisinin yarıçapı da aynı $R$'dir.
 $|x_0| < R$ olan bir $x_0$ seçin ve $|x_0| < r < R$ olacak şekilde bir $r$ alın. $s_N(x) = \sum_{n=0}^N c_n x^n$ kısmi toplamının türevi, türev serisinin $s_N'$ kısmi toplamıdır. Bu serinin yarıçapı @lem:ps-derived-radius gereğince $R$'dir, bu yüzden @thm:ps-uniform gereğince $s_N'$ kısmi toplamları $[-r, r]$ üzerinde bu serinin toplamı olan $g$'ye düzgün yakınsar. Ayrıca $s_N(0) = c_0$ yakınsar. Bu yüzden @thm:uniform-limit-derivative, $f = \lim s_N$ fonksiyonunun $[-r, r]$ üzerinde türevlenebilir olduğunu ve $f' = g$ olduğunu verir. $x_0$, $(-r, r)$ aralığının içinde olduğundan bu, $f$'nin $x_0$'daki türevidir.
 :::
 
+::: lean thm:power-series-differentiable
+:::
+
 Türev serisi yine yarıçapı $R$ olan bir kuvvet serisidir, bu yüzden teorem ona yeniden uygulanabilir.
 
 ::: corollary cor:ps-smooth (Kuvvet serileri pürüzsüzdür)
@@ -50,12 +53,18 @@ $$ c_k = \frac{f^{(k)}(0)}{k!} \qquad\text{şu değerler için: } k = 0, 1, 2, \
 @thm:power-series-differentiable ile $k$ üzerinden tümevarım uygulayın. Her $f^{(k)}$ türevlenebilirdir, dolayısıyla süreklidir. $x = 0$ noktasında yalnızca $n = k$ terimi sıfırdan farklıdır ve değeri $k!\, c_k$'dir.
 :::
 
+::: lean cor:ps-smooth
+:::
+
 ::: corollary cor:ps-uniqueness (Katsayıların tekliği)
 $\sum a_n x^n$ ve $\sum b_n x^n$ serileri yakınsıyorsa ve $\delta > 0$ olmak üzere $(-\delta, \delta)$ aralığında aynı toplama sahipse, her $n$ için $a_n = b_n$ olur.
 :::
 
 ::: proof
 Ortak toplam $f$ için @eq:ps-coefficient gereğince $a_n = f^{(n)}(0)/n! = b_n$ olur. 0'daki türevler yalnızca $f$'nin 0 yakınındaki değerlerini kullanır.
+:::
+
+::: lean cor:ps-uniqueness
 :::
 
 Teklik, bir fonksiyon için kuvvet serisi bulmanın her yolunun aynı katsayıları verdiği anlamına gelir. Terim terim integral alma, terim terim türev almadan çıkar.
@@ -67,6 +76,9 @@ $$ \int_0^x f(t) \, dt = \sum_{n=0}^\infty \frac{c_n}{n + 1} x^{n+1} . $$
 
 ::: proof
 $F$, integral serisinin toplamı olsun. Serinin yarıçapı @lem:ps-derived-radius gereğince $R$'dir ve türev serisi $\sum c_n x^n$ olduğundan @thm:power-series-differentiable gereğince $(-R, R)$ üzerinde $F' = f$ olur. $f$ süreklidir ve @thm:ftc-second, $\int_0^x f = F(x) - F(0) = F(x)$ eşitliğini verir.
+:::
+
+::: lean prop:ps-integrate
 :::
 
 @thm:uniform-limit-integral ikinci bir ispat verir. Geometrik serinin integrali iki yeni seri verir.

@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/N12-spectral-theory/03-bounded-spectral-theorem/solutions.md
-source_hash: "923a1a3d"
+source_hash: "f1b4bca9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -75,8 +75,8 @@ Sınırlı bir $f$ Borel fonksiyonu, basit $s_n$ fonksiyonlarının düzgün lim
 :::
 
 ::: solution exr:spbd-support
-Madde 1. $\lambda$ desteğin dışında olsun, yani bir $I = (\lambda - \varepsilon, \lambda + \varepsilon)$ aralığı için $E(I) = 0$ olsun. $I$'nın dışında $h(t) = (\lambda - t)^{-1}$, $I$ üzerinde $h = 0$ olsun, dolayısıyla $|h| \le \frac1\varepsilon$ olur. @prop:spbd-pvm-integral gereğince $(\int h \, dE)(\lambda - A) = \int h(t) (\lambda - t) \, dE = E(\mathbb{R} \setminus I) = I$'dır ve öbür taraftan da aynısı geçerlidir. Demek ki $\lambda \notin \sigma(A)$'dır. Tersine, $\lambda$ destekte ve $I_n = (\lambda - \frac1n, \lambda + \frac1n)$ olsun. O zaman $E(I_n) \ne 0$'dır; görüntüsünden bir $x_n$ birim vektörü seçin. O zaman $\mu^E_{x_n}(\mathbb{R} \setminus I_n) = \lVert E(\mathbb{R} \setminus I_n) E(I_n) x_n \rVert^2 = 0$ ve @eq:spbd-pvm-norm gereğince şu geçerlidir:
-$$ \lVert (A - \lambda) x_n \rVert^2 = \int_{I_n} |t - \lambda|^2 \, d\mu^E_{x_n} \le \frac{1}{n^2} . $$
+Madde 1. $\lambda$ desteğin dışında olsun, yani bir $J = (\lambda - \varepsilon, \lambda + \varepsilon)$ aralığı için $E(J) = 0$ olsun. $J$'nın dışında $h(t) = (\lambda - t)^{-1}$, $J$ üzerinde $h = 0$ olsun, dolayısıyla $|h| \le \frac1\varepsilon$ olur. @prop:spbd-pvm-integral gereğince $(\int h \, dE)(\lambda - A) = \int h(t) (\lambda - t) \, dE = E(\mathbb{R} \setminus J) = I$'dır ve öbür taraftan da aynısı geçerlidir. Demek ki $\lambda \notin \sigma(A)$'dır. Tersine, $\lambda$ destekte ve $J_n = (\lambda - \frac1n, \lambda + \frac1n)$ olsun. O zaman $E(J_n) \ne 0$'dır; görüntüsünden bir $x_n$ birim vektörü seçin. O zaman $\mu^E_{x_n}(\mathbb{R} \setminus J_n) = \lVert E(\mathbb{R} \setminus J_n) E(J_n) x_n \rVert^2 = 0$ ve @eq:spbd-pvm-norm gereğince şu geçerlidir:
+$$ \lVert (A - \lambda) x_n \rVert^2 = \int_{J_n} |t - \lambda|^2 \, d\mu^E_{x_n} \le \frac{1}{n^2} . $$
 Demek ki $\lambda$ yaklaşık bir özdeğerdir ve $\sigma(A)$ içindedir.
 
 Madde 2. $\lVert (A - \lambda) x \rVert^2 = \int |t - \lambda|^2 \, d\mu^E_x$, ancak ve ancak $\mu^E_x(\mathbb{R} \setminus \{\lambda\}) = 0$, yani $E(\{\lambda\}) x = x$ ise $0$'dır. Demek ki $\ker(A - \lambda)$, $E(\{\lambda\})$'nın görüntüsüdür.

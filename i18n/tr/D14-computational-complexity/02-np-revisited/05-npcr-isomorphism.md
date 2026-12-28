@@ -1,7 +1,7 @@
 ---
 title: Bütün NP-tam kümeler aynı küme midir?
 source: content/D14-computational-complexity/02-np-revisited/05-npcr-isomorphism.md
-source_hash: "58df9f2f"
+source_hash: "66806d23"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Formüller ve çizgeler farklı görünür. Ama $\mathrm{SAT}$'tan $\mathrm{CLIQUE}$'e ve geriye giden indirgemeler, bir taraftaki her soruyu öbür taraftaki bir soruya çevirir. $\mathrm{CLIQUE}$, kelimelerine başka adlar verilmiş $\mathrm{SAT}$ bile olabilir mi?
 
 ::: definition def:npcr-isomorphic (İzomorf kümeler) {lean="none: not in Mathlib"}
-$A, B \subseteq \{0, 1\}^*$ iki küme olsun. $x \in A$ ancak ve ancak $h(x) \in B$ ise sağlanacak ve hem $h$ hem de $h^{-1}$ polinom zamanda hesaplanabilecek şekilde bir $h : \{0, 1\}^* \to \{0, 1\}^*$ birebir örten fonksiyonu varsa, bu iki kümeye [[polynomially-isomorphic-sets|**polinom zamanda izomorf**]] (isomorphic in polynomial time) denir.
+$A, B \subseteq \{0, 1\}^*$ iki küme olsun. $x \in A$ ancak ve ancak $h(x) \in B$ ise sağlanacak ve hem $h$ hem de $h^{-1}$ polinom zamanda hesaplanabilecek şekilde bir $h : \{0, 1\}^* \to \{0, 1\}^*$ birebir örten fonksiyonu varsa, bu iki kümeye **polinom zamanda izomorf** (isomorphic in polynomial time) denir.
 :::
 
 Zıt yönlerdeki iki birebir fonksiyon, Schröder-Bernstein teoremi (@thm:schroeder-bernstein) gereğince birebir örten bir fonksiyon verir. L. Berman ve J. Hartmanis bunu 1977'de kullandı [@bermanhartmanis1977]. İki indirgemeyi birebir yaptılar ve onları o teoremdeki gibi birleştirdiler. Birebir örten fonksiyonun hesaplanması özen ister, çünkü F1'deki ispat sonsuz olabilen bir zinciri izler.
@@ -19,7 +19,7 @@ Zıt yönlerdeki iki birebir fonksiyon, Schröder-Bernstein teoremi (@thm:schroe
 Bir indirgeme birçok kelimeyi tek bir kelimeye götürebilir. Bunu, $x$ kelimesinin kendisini sonucun içine, yeniden bulunabileceği bir yere yazarak düzeltiriz.
 
 ::: definition def:npcr-paddable (Doldurulabilir küme) {lean="none: not in Mathlib"}
-Bir $A$ kümesi için, her ikisi de polinom zamanda hesaplanabilen $\mathrm{pad} : \{0, 1\}^* \times \{0, 1\}^* \to \{0, 1\}^*$ ve $\mathrm{dec} : \{0, 1\}^* \to \{0, 1\}^*$ fonksiyonları varsa ve bunlar bütün $x$ ve $y$ kelimeleri için aşağıdaki özellikleri sağlıyorsa, $A$'ya [[paddable-set|**doldurulabilir küme**]] (paddable set) denir:
+Bir $A$ kümesi için, her ikisi de polinom zamanda hesaplanabilen $\mathrm{pad} : \{0, 1\}^* \times \{0, 1\}^* \to \{0, 1\}^*$ ve $\mathrm{dec} : \{0, 1\}^* \to \{0, 1\}^*$ fonksiyonları varsa ve bunlar bütün $x$ ve $y$ kelimeleri için aşağıdaki özellikleri sağlıyorsa, $A$'ya **doldurulabilir küme** (paddable set) denir:
 
 1. $\mathrm{pad}(x, y) \in A$ ancak ve ancak $x \in A$ ise sağlanır;
 2. $|\mathrm{pad}(x, y)| > |x| + |y|$;
@@ -86,7 +86,7 @@ Kelimelerin iki kopyası arasında üç zincir; bir noktanın yüksekliği kelim
 Demek ki $\mathrm{SAT}$, $\mathrm{3SAT}$ ve $\mathrm{CLIQUE}$ üç adı olan tek bir kümedir. Berman ve Hartmanis'in kontrol ettiği bütün öbür doğal NP-tam problemler de doldurulabilirdi.
 
 ::: remark rem:npcr-conjecture (İzomorfizma sanısı)
-Bütün NP-tam kümelerin polinom zamanda birbirine izomorf olduğunu söyleyen sanıya [[berman-hartmanis-conjecture|**Berman ve Hartmanis'in izomorfizma sanısı**]] (isomorphism conjecture of Berman and Hartmanis) denir. Sanı 24 Aralık 2026 tarihinde çözülmemiştir. $\mathrm{P} \neq \mathrm{NP}$ olmasını gerektirir. Çünkü $\mathrm{P} = \mathrm{NP}$ ise sonlu $\{1\}$ kümesi NP-tamdır ve sonsuz $\mathrm{SAT}$ kümesine izomorf değildir.
+Bütün NP-tam kümelerin polinom zamanda birbirine izomorf olduğunu söyleyen sanıya **Berman ve Hartmanis'in izomorfizma sanısı** (isomorphism conjecture of Berman and Hartmanis) denir. Sanı 24 Aralık 2026 tarihinde çözülmemiştir. $\mathrm{P} \neq \mathrm{NP}$ olmasını gerektirir. Çünkü $\mathrm{P} = \mathrm{NP}$ ise sonlu $\{1\}$ kümesi NP-tamdır ve sonsuz $\mathrm{SAT}$ kümesine izomorf değildir.
 :::
 
 Birçok araştırmacı sanıdan kuşku duyar. $f$, hesaplanması kolay ve tersini almak zor olan, hiçbir kelimeyi polinom ölçüsünden fazla kısaltmayan birebir bir fonksiyon olsun. O zaman $f(\mathrm{SAT})$ NP-tamdır, ama bu kümenin nasıl doldurulacağı açık değildir. Sanı, hiçbir seyrek kümenin NP-tam olmamasını gerektirir. Çünkü $\mathrm{SAT}$'ın uzunluğu en çok $n$ olan üstel sayıda kelimesi vardır ve $h$ kelimeleri en çok polinom ölçüsünde uzatır. Bu sonuç, $\mathrm{P} \neq \mathrm{NP}$ ise bir teoremdir ve onu bundan sonra ispatlıyoruz.

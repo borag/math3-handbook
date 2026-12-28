@@ -1,7 +1,7 @@
 ---
 title: Alternatif
 source: content/N4-ordinary-differential-equations/07-boundary-value/02-bvp-alternative.md
-source_hash: "c811f4ab"
+source_hash: "8fe1cf02"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $L y = y'' + p y' + q y$ olsun. Burada $p$, $q$ fonksiyonları $[a, b]$ üzerind
 $$ L y = g , \qquad B_1 y = \gamma_1 , \qquad B_2 y = \gamma_2 , $$ {#eq:bvp-full}
 Ayrıca $L y = 0$, $B_1 y = B_2 y = 0$ homojen problemini de ele alıyoruz.
 
-::: theorem thm:bvp-alternative (Sınır değer problemleri için alternatif)
+::: theorem thm:bvp-alternative (Sınır değer problemleri için alternatif) {lean="none: this library has only that `y + c z` is again a solution, not the alternative of the two cases"}
 Aşağıdaki iki durumdan biri ve yalnızca biri geçerlidir.
 
 1. Homojen problemin yalnızca $y = 0$ çözümü vardır. O zaman her sürekli $g$ için ve her $\gamma_1$, $\gamma_2$ sayısı için @eq:bvp-full probleminin tek bir çözümü vardır.
@@ -29,9 +29,6 @@ $g = 0$ için $y_p = 0$ olur. Bu yüzden homojen problemin çözümleri, $M c = 
 Homojen problemin yalnızca sıfır çözümü varsa, $M c = 0$ yalnızca $c = 0$ için sağlanır. Dolayısıyla $\det M \ne 0$ olur ve @eq:bvp-matrix sisteminin her sağ taraf için tek bir $c$ çözümü vardır. Bu birinci durumdur.
 
 Homojen problemin $z \ne 0$ olan bir çözümü varsa, $\det M = 0$ olur ve $M$'nin görüntü kümesi $\mathbb{R}^2$'nin boyutu en çok $1$ olan bir alt uzayıdır. $g = 0$ alın ve bu görüntü kümesinin dışında bir $(\gamma_1, \gamma_2)$ vektörü seçin. O zaman $y_p = 0$ olur ve @eq:bvp-matrix sisteminin çözümü yoktur. $y$, @eq:bvp-full problemini çözüyorsa, her $c$ için $L(y + c z) = g$ ve $B_j(y + c z) = B_j y = \gamma_j$ olur ve bu fonksiyonlar farklı $c$ değerleri için farklıdır. İki durum birbirini dışlar, çünkü birincisinde homojen problemin çözümü tektir.
-:::
-
-::: lean thm:bvp-alternative
 :::
 
 Bu iki duruma **sınır değer problemleri için Fredholm alternatifi** (Fredholm alternative for boundary value problems) denir. Fredholm aynı önermeyi, N3, Bölüm 10'daki gibi, $f - \lambda K f = g$ integral denklemleri için ispatlamıştı.
@@ -52,7 +49,7 @@ Ayrık olmayan koşullar için uzayın boyutu $2$ olabilir. $[0, 2\pi]$ üzerind
 
 İkinci durumda teorem, bazı verilerin çözümü olmadığını söyler ama hangilerinin olmadığını söylemez. $y'$ terimi içermeyen bir denklemin Dirichlet problemi için cevap tek bir integraldir.
 
-::: proposition prop:bvp-solvability (Çözülebilirlik koşulu)
+::: proposition prop:bvp-solvability (Çözülebilirlik koşulu) {lean="none: this library has only that the condition is necessary, not that it is sufficient"}
 $q$ ve $g$ fonksiyonları $[a, b]$ üzerinde sürekli olsun ve $z \ne 0$, $z(a) = z(b) = 0$ olacak biçimde $z'' + q z = 0$ denklemini çözsün. O zaman $y'' + q y = g$, $y(a) = y(b) = 0$ probleminin ancak ve ancak şu eşitlik sağlanırsa çözümü vardır:
 $$ \int_a^b g(t) \, z(t) \, dt = 0 . $$ {#eq:bvp-solvability}
 :::
@@ -65,9 +62,6 @@ Bu, koşulun gerekli olduğunu ispatlar.
 Karşıtı için $y_p$, $y_p(a) = y_p'(a) = 0$ olacak biçimde $y'' + q y = g$ denklemini çözsün. $z(a) = 0$ ve $z \ne 0$ olduğundan teklik $z'(a) \ne 0$ ve $z'(b) \ne 0$ verir. $w$, $w(a) = 1$, $w'(a) = 0$ olacak biçimde $w'' + q w = 0$ denklemini çözsün. $z$ ile Wronskiyeni $a$ noktasında $z(a) w'(a) - z'(a) w(a) = -z'(a) \ne 0$'dır. Dolayısıyla $z$, $w$ bir temel sistemdir ve $y'' + q y = g$ denkleminin çözümleri $y_p + c z + d w$ biçimindedir. $y(a) = 0$ koşulu $d = 0$ verir ve sonra $y(b) = y_p(b) + c z(b) = y_p(b)$ olur. Yani çözüm ancak ve ancak $y_p(b) = 0$ ise vardır. İspatın ilk kısmındaki hesap $y_p$'ye uygulanınca şunu verir:
 $$ \int_a^b g z \, dt = \big[ y_p' z - y_p z' \big]_a^b = -y_p(b) \, z'(b) , $$
 $z'(b) \ne 0$ olduğundan, $y_p(b) = 0$ eşitliği ancak ve ancak @eq:bvp-solvability sağlanıyorsa geçerlidir.
-:::
-
-::: lean prop:bvp-solvability
 :::
 
 ::: example ex:bvp-alternative (Bir telde rezonans)

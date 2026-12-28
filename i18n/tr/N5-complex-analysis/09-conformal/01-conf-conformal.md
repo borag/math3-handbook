@@ -1,7 +1,7 @@
 ---
 title: Konform dönüşümler
 source: content/N5-complex-analysis/09-conformal/01-conf-conformal.md
-source_hash: "ef92f85f"
+source_hash: "d3f44aa9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $U \subseteq \mathbb{C}$ açık olsun. Bir $f \colon U \to \mathbb{C}$ fonksiyon
 
 Tanımdaki açının bir işareti vardır. Her açının büyüklüğünü koruyup işaretini değiştiren bir dönüşüm, örneğin $z \mapsto \bar z$, bu anlamda konform değildir. Bazı kitaplar bu tür dönüşümlere antikonform der.
 
-::: theorem thm:conf-holomorphic-conformal (Holomorf dönüşümler konformdur)
+::: theorem thm:conf-holomorphic-conformal (Holomorf dönüşümler konformdur) {lean="none: the statement uses conformal maps that keep the oriented angles, which this library has not defined yet"}
 $U$ açık olsun, $f \colon U \to \mathbb{C}$, $a \in U$ noktasında $\mathbb{R}^2$'nin bir dönüşümü olarak türevlenebilir olsun ve $Df(a)$ tersinir olsun. O zaman $f$ ancak ve ancak $a$ noktasında karmaşık türevlenebilir ise $a$ noktasında konformdur. Bu durumda $f'(a) \ne 0$'dır ve $Df(a)$, $f'(a)$ ile çarpmadır: $\arg f'(a)$ kadar bir dönme ve ardından $|f'(a)|$ kadar bir ölçeklemedir.
 :::
 
@@ -29,9 +29,6 @@ $U$ açık olsun, $f \colon U \to \mathbb{C}$, $a \in U$ noktasında $\mathbb{R}
 $L = Df(a)$ yazalım. $f$, $a$ noktasında karmaşık türevlenebilir ise her $v$ için $L v = f'(a) v$ olur (@thm:hol-cauchy-riemann) ve $L$ tersinir olduğundan $f'(a) \ne 0$'dır. O zaman $\frac{L v_2}{L v_1} = \frac{v_2}{v_1}$ olur, yani açılar korunur.
 
 Tersine, $L$ açıları korusun ve $w = L(1) \ne 0$ alalım. $1$'den $i$'ye açı $\frac{\pi}{2}$'dir, bu yüzden $\frac{L(i)}{w}$ sayısının argümanı $\frac{\pi}{2}$'dir ve bir $t > 0$ için $L(i) = t i w$ olur. $1$'den $1 + i$'ye açı $\frac{\pi}{4}$'tür. $L(1 + i) = w (1 + ti)$ olduğundan $1 + ti$ sayısının argümanı $\frac{\pi}{4}$'tür, yani $t = 1$'dir. O zaman gerçek $x$ ve $y$ için $L(x + iy) = x w + y i w = w (x + iy)$ olur. Böylece $L$, $w$ ile çarpmadır ve $f$, $a$ noktasında karmaşık türevlenebilirdir ve $f'(a) = w$'dir (@def:hol-complex-differentiable).
-:::
-
-::: lean thm:conf-holomorphic-conformal
 :::
 
 Demek ki bir [[holomorphic-function]], türevinin $0$ olmadığı her noktada konformdur. @fig:conf-angles, $z \mapsto z^2$ dönüşümünü $a = 1 + 0.5i$ yakınında gösteriyor. $a$'dan geçen iki doğru, $a^2$'den geçen iki parabole gider ve parabollerin kesişme açısı doğruların kesişme açısıyla aynıdır.

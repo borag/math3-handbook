@@ -1,7 +1,7 @@
 ---
 title: Fonksiyonlar kural olarak ve grafik olarak
 source: content/F1-proofs/05-functions/01-rules-and-graphs.md
-source_hash: "b8ddc9cb"
+source_hash: "c3e87f66"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir otomat B4 gibi bir kod alır ve tek bir ürün verir. Her kod tek bir ürün
 
 ::: definition def:function (Fonksiyon)
 $A$ ve $B$ iki küme olsun. $A$'nın her $a$ elemanına $B$'nin tek bir $f(a)$ elemanını karşılık getiren bir $f$ kuralına $A$'dan $B$'ye bir **fonksiyon** (function) denir. Bunu $f \colon A \to B$ diye yazarız. $A$ kümesine $f$'nin **tanım kümesi** (domain), $B$ kümesine $f$'nin **değer kümesi** (codomain) denir. $f(a)$ elemanı $f$'nin $a$ noktasındaki değeridir ya da $a$'nın görüntüsüdür.
+:::
+
+::: lean def:function
 :::
 
 “Her elemana tek bir” sözlerinde iki koşul saklıdır. $A$'nın her elemanı bir değer almalıdır: hiçbir girdi dışarıda kalmaz. Ayrıca $A$'nın her elemanı yalnızca bir değer alır: kural hiçbir zaman bir seçenek sunmaz. $f$'nin $a$'yı $f(a)$'ya gönderdiğini de söyleriz ve $a \mapsto f(a)$ yazarız. Böylece @fig:arrow-diagram içindeki kare alma kuralı şu fonksiyondur:
@@ -53,6 +56,9 @@ $$ \Gamma_f = \{(a, f(a)) \mid a \in A\} , $$
 Bu küme, $A \times B$ Kartezyen çarpımının bir alt kümesidir.
 :::
 
+::: lean def:graph-of-function
+:::
+
 $A \times B$'nin bir $G$ alt kümesi, ancak ve ancak her $a \in A$ elemanı $G$'deki tek bir ikilinin birinci bileşeni ise $A$'dan $B$'ye bir fonksiyonun grafiğidir. $A = B = \mathbb{R}$ için bu, okuldaki düşey doğru testidir: her $x = a$ düşey doğrusu eğriyle tek bir noktada kesişir. @fig:function-graph içindeki resim testi $f(x) = x^2 - 1$ için gösteriyor, @fig:not-a-function içindeki (c) parçası ise testi geçemeyen bir eğriyi gösteriyor.
 
 ::: figure fig:function-graph {fig=f1-function-graph width=0.48}
@@ -86,6 +92,9 @@ Değer kümesinin her elemanının bir değer olması gerekmez. @fig:arrow-diagr
 $f \colon A \to B$ fonksiyonunun **görüntü kümesi** (range), değerlerinin kümesidir:
 $$ f(A) = \{f(a) \mid a \in A\} = \{b \in B \mid b = f(a) \text{, şu elemanlardan biri için: } a \in A\} . $$
 Bu, değer kümesi $B$'nin bir alt kümesidir.
+:::
+
+::: lean def:fun-range
 :::
 
 Bir $b$ elemanının görüntü kümesinde olduğunu göstermek için $f(a) = b$ olan bir $a$ bulursunuz. $b$'nin görüntü kümesinde olmadığını göstermek için hiçbir $a$'nın işe yaramadığını ispatlarsınız.

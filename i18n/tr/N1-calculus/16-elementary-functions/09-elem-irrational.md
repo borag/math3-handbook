@@ -1,7 +1,7 @@
 ---
 title: e ve pi için sınırlar ve irrasyonellikleri
 source: content/N1-calculus/16-elementary-functions/09-elem-irrational.md
-source_hash: "da4e4161"
+source_hash: "fd27b8d3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ $0 < x < \pi/2$ için $\sin x < x < \tan x$ olur.
 
 ::: proof
 $g(x) = x - \sin x$ ve $h(x) = \tan x - x$ olsun. O zaman $g(0) = h(0) = 0$ olur. @eq:elem-tan-derivative gereğince $(0, \pi/2)$ üzerinde $g'(x) = 1 - \cos x > 0$ ve $h'(x) = \tan^2 x > 0$ olur. Kosinüs $[0, \pi]$ üzerinde kesin azalandır, dolayısıyla orada $\cos x < 1$ olur ve $\tan x > 0$ olur. @prop:derivative-sign-monotone gereğince $g$ ve $h$, $[0, \pi/2)$ üzerinde kesin artandır; bu yüzden $(0, \pi/2)$ üzerinde pozitiftir.
+:::
+
+::: lean prop:elem-sin-x-tan
 :::
 
 $n \ge 3$ için $x = \pi/n$ koyup $n$ ile çarpalım:
@@ -79,6 +82,9 @@ Dört olguyu ispatlarız.
 4. *Büyük $n$ için $0 < \int_0^\pi f(x) \sin x \, dx < 1$.* $(0, \pi)$ üzerinde $x > 0$ ve $a - bx = b(\pi - x) > 0$ olduğundan integrand sürekli ve pozitiftir, integral de pozitiftir. Ayrıca $x(a - bx) = b\,x(\pi - x) \le b\pi^2/4 = a\pi/4$ olduğundan $0 \le f(x)\sin x \le (a\pi/4)^n / n!$ olur ve @thm:integral-properties gereğince integral en fazla $\pi (a\pi/4)^n / n!$'dir. Her $c$ için $c^n/n! \to 0$ olduğundan, @ex:ser-ratio içindeki gibi, bu değer $n \to \infty$ iken 0'a yakınsar.
 
 $n$'yi, madde 4'teki sınır 1'den küçük olacak kadar büyük alın. Madde 1 ve 3 gereğince integral bir tam sayıdır, madde 4 gereğince da 0'dan büyük ve 1'den küçüktür. Bu bir çelişkidir.
+:::
+
+::: lean thm:pi-irrational
 :::
 
 @fig:elem-niven-integrand, madde 4'teki integrandı $a = \pi$ ve $b = 1$ ile gösterir ($a$ ve $b$ tam sayıları yoktur, ama şekil aynıdır). Tepe noktası $\pi/2$'dedir ve yüksekliği $(\pi^2/4)^n/n!$'dir: $n = 1, 2, 4, 6$ için 2.467, 3.044, 1.544 ve 0.313. Sonunda faktöriyel kazanır, @prop:exp-dominates-polynomials içindeki gibi.

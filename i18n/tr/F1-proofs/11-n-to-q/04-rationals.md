@@ -1,7 +1,7 @@
 ---
 title: Rasyonel sayılar, ikililerin bölümü olarak
 source: content/F1-proofs/11-n-to-q/04-rationals.md
-source_hash: "fb9d479f"
+source_hash: "c6885e95"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\mathbb{Z}$ içinde $2x = 1$ denkleminin çözümü yoktur. Onarım, @sec:integ
 
 ::: definition def:rat-pair (İkililerin sınıfları olarak rasyonel sayılar)
 $\mathbb{Z}^{*}$, 0 dışındaki tam sayıların kümesi olsun. $\mathbb{Z} \times \mathbb{Z}^{*}$ üzerinde $(a, b) \sim (c, d)$, $ad = bc$ anlamına gelsin. Rasyonel sayılar, $\mathbb{Q} = (\mathbb{Z} \times \mathbb{Z}^{*})/{\sim}$ bölüm kümesinin elemanlarıdır. $(a, b)$ ikilisinin sınıfını $\frac{a}{b}$ veya $a/b$ diye yazarız.
+:::
+
+::: lean def:rat-pair
 :::
 
 Bağıntı yansıyandır, çünkü $ab = ba$. Simetriktir, çünkü $ad = bc$ eşitliğinden $cb = da$ çıkar. Geçişkenlik için $ad = bc$ ve $cf = de$ olsun. Birinci denklemi $f$ ile çarpın ve ikincisini kullanın:
@@ -70,6 +73,9 @@ Her rasyonel sayının, $b > 0$ ve $\gcd(a, b) = 1$ olan tek bir $(a, b)$ ikilis
 $x = \frac{a}{b}$ ve $b > 0$ olsun, $g = \gcd(a, b)$ olsun. O zaman $b' > 0$ ve $\gcd(a', b') = 1$ olmak üzere $a = ga'$ ve $b = gb'$ olur ve $(a, b) \sim (a', b')$ olur, çünkü $ab' = ga'b' = a'b$. Teklik için $\frac{a}{b} = \frac{c}{d}$ olsun ve ikisinin de ikinci bileşeni pozitif, en büyük ortak böleni 1 olsun. O zaman $ad = bc$ olur. $\gcd(a, b) = 1$ olduğundan, Bölüm 8'deki Bézout özdeşliği $ua + vb = 1$ olan $u, v$ tam sayılarını verir. O zaman $d = uad + vbd = ubc + vbd = b(uc + vd)$ olur, yani $b$, $d$'yi böler. Aynı biçimde $d$, $b$'yi böler. İkisi de pozitif olduğundan $b = d$ olur ve sonra $a = c$ olur.
 :::
 
+::: lean prop:nq-lowest-terms
+:::
+
 ## Ondalık açılımlar
 
 Uzun bölme bir kesri ondalık gösterim olarak yazar. $\frac17$ için 10'u 7'ye bölün: basamak 1, kalan 3. 30'u 7'ye bölün: basamak 4, kalan 2. Devam edin, kalanlar $1, 3, 2, 6, 4, 5$ olur ve sonra yeniden 1 gelir. Buradan sonra bölme kendini tekrarlar, bu yüzden
@@ -109,6 +115,9 @@ $0 \leq p < q$ olan $p, q$ tam sayıları olsun. $\frac{p}{q}$ kesrinin uzun bö
 
 ::: proof
 Bölmenin $r_0 = p, r_1, r_2, \dots$ kalanları, $q$ elemanlı bir küme olan $\{0, 1, \dots, q - 1\}$ içinde yer alır. Güvercin yuvası ilkesi (@cor:card-pigeonhole) gereğince $q + 1$ tane $r_0, \dots, r_q$ kalanından ikisi eşittir, diyelim $i < j \leq q$ için $r_i = r_j$. Her kalan, kendinden sonraki bütün basamakları ve kalanları belirler, bu yüzden $i$. basamaktan itibaren basamaklar, $i$. basamaktan $j - 1$. basamağa kadar olan basamakların oluşturduğu blokla tekrar eder. Bir kalan 0 ise sonraki bütün basamaklar 0'dır ve açılım durur. Hiçbir kalan 0 değilse kalanlar $\{1, \dots, q - 1\}$ içinde yer alır ve $q - 1$ yuvayla aynı akıl yürütme en çok $q - 1$ basamaklık bir blok verir.
+:::
+
+::: lean prop:nq-decimal-repeats
 :::
 
 Karşıtı da doğrudur: tekrar eden bir ondalık gösterim bir kesrin açılımıdır. Örneğin $x = 0.\overline{27}$ ise $100x - x = 27$ olur, yani $x = \frac{27}{99} = \frac{3}{11}$. @exr:nq-decimals-rational genel durumun ispatını ister. Sonsuz bir ondalık gösterimin bir sayı olarak ne anlama geldiği limitlerle ilgili bir sorudur ve N1 bunu yanıtlar. Burada açılımı, uzun bölmenin yazdığı basamaklar listesi olarak ele alıyoruz.

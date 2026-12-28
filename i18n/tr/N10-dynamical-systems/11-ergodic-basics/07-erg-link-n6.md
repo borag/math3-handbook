@@ -1,7 +1,7 @@
 ---
 title: Ölçüler ve ergodik teoremler
 source: content/N10-dynamical-systems/11-ergodic-basics/07-erg-link-n6.md
-source_hash: "e4fd9a34"
+source_hash: "abfb3763"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,4 +20,4 @@ $(0, 1)$ aralığındaki $G(x) = 1/x - \lfloor 1/x \rfloor$ Gauss dönüşümü,
 (a)~$G(x) = 1/x - \lfloor 1/x \rfloor$ Gauss dönüşümü ve $k \le 12$ için $(\frac1{k+1}, \frac1k]$ üzerindeki kolları. (b)~$\pi - 3$ sayısının kayan noktalı bir yörüngesinin $10^6$ noktasının, $40$ aralıkta ve alanı $1$ olacak biçimde ölçeklenmiş histogramı ve üstünde $1/((1 + x) \log 2)$ yoğunluğu. Her sütun yoğunluktan en çok $\%3$ farklıdır ve $1$ basamağının sıklığı $0.4150$ değerinden en çok $0.003$ uzaktadır.
 :::
 
-Bu teoremlerin ispatları, bir ölçünün entropisi ve karıştırıcılık P3 ve N16'dadır.
+Bu teoremlerin ispatları, bir ölçünün entropisi ve karıştırıcılık N16'dadır.

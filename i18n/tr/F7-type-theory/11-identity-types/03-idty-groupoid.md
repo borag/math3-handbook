@@ -1,7 +1,7 @@
 ---
 title: "Yollar bir grupoit oluşturur"
 source: content/F7-type-theory/11-identity-types/03-idty-groupoid.md
-source_hash: "e2cc8f23"
+source_hash: "e1053049"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ $\mathrm{sym}(\mathrm{refl}_x) \equiv \mathrm{refl}_x$ olacak biçimde $\mathrm{
 :::
 
 ::: proof
-$C\,x\,y\,p = \mathrm{Id}_A(y, x)$ motifiyle yol tümevarımı kullanırız. $C\,x\,x\,\mathrm{refl}_x = \mathrm{Id}_A(x, x)$ durumunun terimi $\mathrm{refl}_x$'tir. Böylece $\mathrm{sym}(p) = \mathrm{J}_C(\lambda x.\,\mathrm{refl}_x, x, y, p)$ olur ve J'nin hesaplama kuralı $\mathrm{sym}(\mathrm{refl}_x) \equiv \mathrm{refl}_x$ verir. ∎
+$C\,x\,y\,p = \mathrm{Id}_A(y, x)$ motifiyle yol tümevarımı kullanırız. $C\,x\,x\,\mathrm{refl}_x = \mathrm{Id}_A(x, x)$ durumunun terimi $\mathrm{refl}_x$'tir. Böylece $\mathrm{sym}(p) = \mathrm{J}_C(\lambda x.\,\mathrm{refl}_x, x, y, p)$ olur ve J'nin hesaplama kuralı $\mathrm{sym}(\mathrm{refl}_x) \equiv \mathrm{refl}_x$ verir.
 :::
 
 ::: lean prop:idty-symm
@@ -26,7 +26,7 @@ Her $p : \mathrm{Id}_A(x, y)$ için $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p
 :::
 
 ::: proof
-$x$ ve $p : \mathrm{Id}_A(x, y)$ sabit olsun. İkinci yol $q$ üzerinde, $y$ taban noktası ve $C\,w\,q = \mathrm{Id}_A(x, w)$ motifiyle tabanlı yol tümevarımı kullanırız. $C\,y\,\mathrm{refl}_y = \mathrm{Id}_A(x, y)$ durumunun terimi $p$'dir. Böylece $\mathrm{trans}(p, q)$, $p$ ve $q$ üzerine uygulanan $\mathrm{Id.rec}$ olur ve hesaplama kuralı $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p$ verir. ∎
+$x$ ve $p : \mathrm{Id}_A(x, y)$ sabit olsun. İkinci yol $q$ üzerinde, $y$ taban noktası ve $C\,w\,q = \mathrm{Id}_A(x, w)$ motifiyle tabanlı yol tümevarımı kullanırız. $C\,y\,\mathrm{refl}_y = \mathrm{Id}_A(x, y)$ durumunun terimi $p$'dir. Böylece $\mathrm{trans}(p, q)$, $p$ ve $q$ üzerine uygulanan $\mathrm{Id.rec}$ olur ve hesaplama kuralı $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p$ verir.
 :::
 
 ::: lean prop:idty-trans
@@ -52,7 +52,7 @@ $\mathrm{trans}(\mathrm{refl}_w, p) = p$ için, $p$ üzerinde $w$ taban noktası
 
 Madde 2'nin denklemleri için, yasayı $p$ için ifade eden motifle $p$ üzerinde tümevarım kullanın. Başlangıç adımında $\mathrm{sym}(\mathrm{refl}_w) \equiv \mathrm{refl}_w$ ve $\mathrm{trans}(\mathrm{refl}_w, \mathrm{refl}_w) \equiv \mathrm{refl}_w$ olduğundan iki taraf da $\mathrm{refl}_w$ olur. Madde 3 de aynıdır: $\mathrm{sym}(\mathrm{sym}(\mathrm{refl}_w)) \equiv \mathrm{refl}_w$.
 
-Madde 4 için $p$ ve $q$ sabit olsun ve $r$ üzerinde $y$ taban noktasıyla tabanlı tümevarım kullanın. Başlangıç adımında sol taraf $\mathrm{trans}(p, \mathrm{trans}(q, \mathrm{refl}_y)) \equiv \mathrm{trans}(p, q)$, sağ taraf $\mathrm{trans}(\mathrm{trans}(p, q), \mathrm{refl}_y) \equiv \mathrm{trans}(p, q)$ olur. Böylece $\mathrm{refl}_{\mathrm{trans}(p, q)}$ onu ispatlar. ∎
+Madde 4 için $p$ ve $q$ sabit olsun ve $r$ üzerinde $y$ taban noktasıyla tabanlı tümevarım kullanın. Başlangıç adımında sol taraf $\mathrm{trans}(p, \mathrm{trans}(q, \mathrm{refl}_y)) \equiv \mathrm{trans}(p, q)$, sağ taraf $\mathrm{trans}(\mathrm{trans}(p, q), \mathrm{refl}_y) \equiv \mathrm{trans}(p, q)$ olur. Böylece $\mathrm{refl}_{\mathrm{trans}(p, q)}$ onu ispatlar.
 :::
 
 ::: lean thm:idty-groupoid
@@ -71,7 +71,7 @@ $f : A \to B$ için $\mathrm{ap}_f(\mathrm{refl}_x) \equiv \mathrm{refl}_{f\,x}$
 :::
 
 ::: proof
-Terim, $\mathrm{Id}_B(f\,x, f\,y)$ motifi ve $\mathrm{refl}_{f\,x}$ başlangıç adımıyla $\mathrm{J}$'dir. İlk yol için $p$ sabit olsun ve $q$ üzerinde tabanlı tümevarım kullanın: başlangıç adımında iki taraf da $\mathrm{ap}_f(p)$'ye indirgenir, çünkü $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p$ ve $\mathrm{ap}_f(\mathrm{refl}_y) \equiv \mathrm{refl}_{f\,y}$. İkincisi için $p$ üzerinde tümevarım kullanın: iki taraf da $\mathrm{refl}_{f\,x}$'e indirgenir. ∎
+Terim, $\mathrm{Id}_B(f\,x, f\,y)$ motifi ve $\mathrm{refl}_{f\,x}$ başlangıç adımıyla $\mathrm{J}$'dir. İlk yol için $p$ sabit olsun ve $q$ üzerinde tabanlı tümevarım kullanın: başlangıç adımında iki taraf da $\mathrm{ap}_f(p)$'ye indirgenir, çünkü $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p$ ve $\mathrm{ap}_f(\mathrm{refl}_y) \equiv \mathrm{refl}_{f\,y}$. İkincisi için $p$ üzerinde tümevarım kullanın: iki taraf da $\mathrm{refl}_{f\,x}$'e indirgenir.
 :::
 
 ::: lean prop:idty-ap
@@ -99,7 +99,7 @@ $u : P\,x$, $p : \mathrm{Id}_A(x, y)$ ve $q : \mathrm{Id}_A(y, z)$ için:
 :::
 
 ::: proof
-Madde 1 hesaplama kuralıdır. Madde 2 için $p$ sabit olsun ve $q$ üzerinde tabanlı tümevarım kullanın; başlangıç adımında iki taraf da $\mathrm{transport}^P(p, u)$'ya indirgenir. Madde 3'ün her yolu için motifte $u$ ya da $v$ bulunacak biçimde $p$ üzerinde tümevarım kullanın; başlangıç adımında iki taraf da $u$'ya ya da $v$'ye indirgenir. ∎
+Madde 1 hesaplama kuralıdır. Madde 2 için $p$ sabit olsun ve $q$ üzerinde tabanlı tümevarım kullanın; başlangıç adımında iki taraf da $\mathrm{transport}^P(p, u)$'ya indirgenir. Madde 3'ün her yolu için motifte $u$ ya da $v$ bulunacak biçimde $p$ üzerinde tümevarım kullanın; başlangıç adımında iki taraf da $u$'ya ya da $v$'ye indirgenir.
 :::
 
 ::: lean prop:idty-transport

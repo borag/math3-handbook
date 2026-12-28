@@ -1,7 +1,7 @@
 ---
 title: "Dağılma"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/07-pfs-dispersion.md
-source_hash: "8fc255b4"
+source_hash: "e312118c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ $\mu > 0$ olsun. **Klein-Gordon denklemi** (Klein-Gordon equation) şudur:
 $$ u_{tt} = \Delta u - \mu^2 u . $$ {#eq:pfs-klein-gordon}
 Yayların denge konumunda tuttuğu bir teli, kuantum fiziğinde ise, ışık hızı $1$ olmak üzere, kütlesi $\mu$ olan serbest bir parçacığı betimler. $k \in \mathbb{R}^n$ için $\omega(k) = \sqrt{|k|^2 + \mu^2}$ koyarız.
 
-::: proposition prop:pfs-klein-gordon (Klein-Gordon denklemi)
+::: proposition prop:pfs-klein-gordon (Klein-Gordon denklemi) {lean="none: this library has only the phase speed and the group velocity, not the solution formula or the energy"}
 1. $k \ne 0$ için $\frac{\omega(k)}{|k|}$ faz hızı $1$'den büyüktür. $\nabla\omega(k) = \frac{k}{\omega(k)}$ grup hızının uzunluğu $1$'den küçüktür ve iki hızın çarpımı $1$'dir.
 2. $g, h \in \mathcal{S}(\mathbb{R}^n)$ olsun ve $\omega = \omega(2\pi\xi)$ yazın. O zaman
 $$ \hat u(\xi, t) = \cos(\omega t) \, \hat g(\xi) + \frac{\sin(\omega t)}{\omega} \, \hat h(\xi) $$ {#eq:pfs-klein-gordon-solution}
@@ -65,9 +65,6 @@ $$ \hat u(\xi, t) = \cos(\omega t) \, \hat g(\xi) + \frac{\sin(\omega t)}{\omega
 $u$, bu özelliğe sahip herhangi bir çözüm olsun. Sınır $\mathbb{R}^n$ üzerinde integrallenebilirdir. Demek ki denklemin dönüşümünü alabilir ve integralin altında $t$'ye göre iki kez türev alabiliriz. @prop:ftr-derivative gereğince her $\xi$ için, $t = 0$'da $\hat u = \hat g$ ve $\hat u_t = \hat h$ ile, $\hat u_{tt} = -\omega^2\hat u$'dur. Bunun @eq:pfs-klein-gordon-solution dışında çözümü yoktur ve $\hat u$, $u$'yu belirler.
 
 *Madde 3.* Plancherel teoremi (@thm:plch-plancherel) gereğince enerji $\frac12 \int (|\hat u_t|^2 + \omega^2|\hat u|^2) \, d\xi$'dir. Her $\xi$ için integrallenen fonksiyon $t$'ye göre sabittir: formül gereğince her anda $\omega^2|\hat g|^2 + |\hat h|^2$'dir.
-:::
-
-::: lean prop:pfs-klein-gordon
 :::
 
 Tepeler ışıktan hızlı hareket eder. Hiçbir sinyal bunu yapmaz. $n = 1$ ve $n = 2$ için, bir $y$ değişkeni daha ekleyerek $v(x, y, t) = u(x, t) \cos \mu y$ koyun. O zaman $v_{tt} - v_{yy} - \Delta v = (u_{tt} - \Delta u + \mu^2 u) \cos \mu y = 0$'dır. Demek ki $v$, $n + 1$ boyutta dalga denklemini çözer ve @prop:pwv-huygens gereğince $u(x, t)$ yalnızca $x$'e uzaklığı en çok $|t|$ olan yerlerdeki verilere bağlıdır.

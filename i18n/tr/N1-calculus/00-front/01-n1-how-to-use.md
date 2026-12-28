@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/N1-calculus/00-front/01-n1-how-to-use.md
-source_hash: "9e4f22dc"
+source_hash: "86589480"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün kullandığı, bu kitabın ve F1'in bölümleri.
 4. Kısımlar. Her kısım tanımları, tam ispatlarıyla teoremleri ve sayılarla örnekleri verir. Uzun bir ispat planıyla başlar. “Dikkat” adlı bir kutu, var olmayan bir limiti sadeleştirmek ya da iki limitin sırasını buna izin veren bir teorem olmadan değiştirmek gibi, yapılması kolay bir hatayı adlandırır.
 5. Algoritmalar. On altı algoritma sözde kodla ve Go dilinde programlar olarak yazılmıştır. Programlar, kitabın kaynağındaki `examples/N1` klasöründe, `github.com/tamnd/math3-handbook/examples` modülündedir. Bölüm 1 ve 6'daki `bisection`'dan Bölüm 17'deki `euler`'e kadar, her konu için bir tane olmak üzere on dört paket vardır. Her paketin, programları teoremlerin sınırlarına karşı kontrol eden testleri vardır. Programlar yalnızca Go'nun standart kütüphanesini kullanır, bu yüzden onları çalıştırmak için başka bir şeye ihtiyacınız yoktur.
-6. “Lean'de” adlı kutular. Kitabın teoremlerinin çoğu, bir ispatın her adımını kontrol eden bir bilgisayar programı olan Lean'de de ispatlanmıştır ve 115 kısmın 111'inde böyle bir kutu vardır. Kutu, teoremin Lean'deki adını ve Lean'in okuduğu biçimiyle ifadesini verir. Bu kutuları atlayabilirsiniz. F1, Bölüm 12 bunları okumayı öğretir.
+6. “Lean'de” adlı kutular. Kitabın teoremlerinin çoğu, bir ispatın her adımını kontrol eden bir bilgisayar programı olan Lean'de de ispatlanmıştır ve kısımların çoğunda böyle bir kutu vardır. Kutu, teoremin Lean'deki adını ve Lean'in okuduğu biçimiyle ifadesini verir. Bu kutuları atlayabilirsiniz. F1, Kısım 1.6'dan başlayarak bunları okumayı öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevapları bölümün sonundadır.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Bölümün sembollerinin ve her birinin tanımlandığı kısmın bir tablosuyla birlikte bir özet.

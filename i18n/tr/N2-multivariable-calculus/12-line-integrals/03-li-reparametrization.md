@@ -1,7 +1,7 @@
 ---
 title: Parametreyi değiştirmek
 source: content/N2-multivariable-calculus/12-line-integrals/03-li-reparametrization.md
-source_hash: "ad094b4a"
+source_hash: "e072af09"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $0 \le t \le 2\pi$ için $(\cos t, \sin t)$ çemberi ile $0 \le u \le \pi$ için
 
 @sec:li-integrals içindeki ters eğri $-\boldsymbol{\gamma}$, $\varphi(t) = a + b - t$ ile elde edilen yeniden parametrizasyondur ve yönü ters çevirir. Parçalı pürüzsüz bir eğri için $\varphi$, $\boldsymbol{\delta}$'nın bölüntü noktalarını $\boldsymbol{\gamma}$'nın bölüntü noktalarına götürür ve $\boldsymbol{\delta}$ yine parçalı pürüzsüzdür.
 
-::: theorem thm:line-integral-reparametrization (Eğrisel integraller ve yeniden parametrizasyon)
+::: theorem thm:line-integral-reparametrization (Eğrisel integraller ve yeniden parametrizasyon) {lean="none: this library has parts 1 and 2 only for a smooth curve and a field on the whole space, and not part 3"}
 $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ parçalı pürüzsüz olsun, $\boldsymbol{\delta} = \boldsymbol{\gamma} \circ \varphi$ bir yeniden parametrizasyon olsun ve $\mathbf{F}$ ile $f$, izi içeren bir açık küme üzerinde sürekli olsun.
 
 1. $\varphi$ yönü koruyorsa $\int_{\boldsymbol{\delta}} \mathbf{F} \cdot d\mathbf{r} = \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r}$ olur.
@@ -33,9 +33,6 @@ $g(t) = \mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)$ olsun;
 $\varphi$ yönü koruyorsa sınırlar $a$ ve $b$ olur ve $\int_a^b g(t) \, dt = \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r}$ bulunur. $\varphi$ yönü ters çeviriyorsa sınırlar $b$ ve $a$ olur ve $\int_b^a g(t) \, dt = -\int_a^b g(t) \, dt$ bulunur. Bu, 1. ve 2. maddeleri ispatlar.
 
 Üçüncü madde için integrand, $\varphi'$ türevinin mutlak değerini içeren $f(\boldsymbol{\gamma}(\varphi(u))) \, \lVert \boldsymbol{\gamma}'(\varphi(u)) \rVert \, |\varphi'(u)|$ ifadesidir. $\varphi' > 0$ ise değişken değiştirme $\int_a^b f(\boldsymbol{\gamma}(t)) \lVert \boldsymbol{\gamma}'(t) \rVert \, dt$ verir. $\varphi' < 0$ ise $|\varphi'| = -\varphi'$ olur ve değişken değiştirme, aynı fonksiyonun $-\int_b^a$ değerini verir; bu da yine $\int_a^b$ değeridir.
-:::
-
-::: lean thm:line-integral-reparametrization
 :::
 
 Demek ki bir vektör alanının eğrisel integrali izin yanı sıra bir yöne de bağlıdır. Bu yöne eğrinin yönlendirmesi diyoruz. Bir fonksiyonun eğrisel integrali ise yalnızca ize bağlıdır. @fig:li-reversal nedenini gösteriyor: yön değişince her hız vektörü ters döner ve her $\mathbf{F} \cdot \boldsymbol{\gamma}'$ iç çarpımı işaret değiştirir, ama $\lVert \boldsymbol{\gamma}' \rVert$ hızı aynı kalır.

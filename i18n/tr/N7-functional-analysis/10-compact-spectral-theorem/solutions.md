@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/solutions.md
-source_hash: "5a904d15"
+source_hash: "e5cd50e4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -195,6 +195,7 @@ $\varphi_{\varepsilon, i} \ge 0$ ve integrali $1$ olduğundan, çift katlı inte
 | kesin | 0.10132118 | 0.02533030 | 0.01125791 | 0.1666667 |
 
 Hatalar pozitiftir ve $j = 1$ için hatanın $n^2$ katı $0.08375$, $0.08334$ ve $0.08333$'tür. Demek ki hata $1/(12 n^2)$'ye yakındır.
+
 2. Bütün özdeğerlerin toplamı matrisin izidir: $\frac1n \sum_{i=1}^{n-1} x_i (1 - x_i) = \frac16 - \frac{1}{6 n^2}$. Bu, $-\frac{1}{6 n^2}$ hatasıyla, $\int_0^1 x (1 - x) \, dx$ için yamuk kuralıdır.
 3. Uç düğümlerde çekirdek $0$'dır. İç düğümler için $a_{ij} = \frac1n k(x_i, x_j) = \frac{1}{n^3} \min(i, j) (n - \max(i, j))$'dir. Köşegeninde $2$ ve onun yanında $-1$ olan, $n - 1$ boyutlu $D$ ikinci fark matrisinin tersi $\min(i, j)(n - \max(i, j))/n$'dir. Demek ki $a = (n^2 D)^{-1}$'dir. $D$'nin özdeğerleri $4 \sin^2(j \pi/(2 n))$'dir, dolayısıyla şu geçerlidir:
 $$ \nu_j = \frac{1}{4 n^2 \sin^2(j \pi / (2 n))} = \frac{1}{j^2 \pi^2} + \frac{1}{12 n^2} + O\Big( \frac{j^2}{n^4} \Big) . $$

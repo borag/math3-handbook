@@ -1,7 +1,7 @@
 ---
 title: Periyodik yörüngeleri dışlamak
 source: content/N4-ordinary-differential-equations/11-phase-plane/07-phpl-dulac.md
-source_hash: "db712da0"
+source_hash: "d46c6fb0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 $V \colon W \to \mathbb{R}$ fonksiyonu $C^2$ sınıfından olsun. $\mathbf{x}' = -\nabla V(\mathbf{x})$ sistemine gradyan sistemi denir. Çözümleri $V$'nin grafiği üzerinde aşağı doğru, düzey eğrilerini keserek ve $V$'nin en hızlı düştüğü yönde akar.
 
-::: proposition prop:phpl-gradient-no-cycle (Gradyan sistemlerinin kapalı yörüngesi yoktur)
+::: proposition prop:phpl-gradient-no-cycle (Gradyan sistemlerinin kapalı yörüngesi yoktur) {lean="none: this library has only that V does not increase along a solution, not the strict decrease and not that there is no closed orbit"}
 $V \colon W \to \mathbb{R}$ fonksiyonu $C^2$ sınıfından olsun. $\mathbf{x}' = -\nabla V(\mathbf{x})$ sisteminin denge noktası olmayan her çözümü boyunca $V$ kesin olarak azalır. Bu yüzden sistemin kapalı yörüngesi yoktur.
 :::
 
@@ -20,9 +20,6 @@ $V \colon W \to \mathbb{R}$ fonksiyonu $C^2$ sınıfından olsun. $\mathbf{x}' =
 $\mathbf{x}$ bir çözüm olsun. Zincir kuralı gereğince şu eşitlik geçerlidir:
 $$ \frac{d}{dt} V(\mathbf{x}(t)) = \nabla V(\mathbf{x}(t)) \cdot \mathbf{x}'(t) = - \lVert \mathbf{x}'(t) \rVert^2 . $$
 Bir $t_0$ için $\mathbf{x}'(t_0) = \mathbf{0}$ ise $\mathbf{x}(t_0)$ bir denge noktasıdır ve teklikten dolayı $\mathbf{x}$ sabittir. Yani denge noktası olmayan bir çözüm için türev her anda negatiftir ve $V(\mathbf{x}(t))$ kesin olarak azalır. Böyle bir çözümün bir $T > 0$ periyodu olsaydı $V(\mathbf{x}(T)) = V(\mathbf{x}(0))$ olurdu ve bu kesin azalmayla çelişirdi.
-:::
-
-::: lean prop:phpl-gradient-no-cycle
 :::
 
 Bir gradyan sistemini tanımak için N2'den şunu hatırlayın: yıldız biçimli bir açık küme üzerinde $C^1$ sınıfından bir alan, ancak ve ancak skaler rotasyoneli $0$ ise bir gradyandır (@prop:li-conservative-closed, @thm:poincare-lemma). Yani $W$ yıldız biçimliyse @eq:phpl-system sistemi, ancak ve ancak $W$ üzerinde $\partial f / \partial y = \partial g / \partial x$ ise bir gradyan sistemidir.

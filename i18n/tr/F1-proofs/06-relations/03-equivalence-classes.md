@@ -1,7 +1,7 @@
 ---
 title: Denklik bağıntıları ve denklik sınıfları
 source: content/F1-proofs/06-relations/03-equivalence-classes.md
-source_hash: "a21c5495"
+source_hash: "8db165fb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir dükkân çoraplarını renge göre ayırıyor. Alıcı için iki çorap, fa
 
 ::: definition def:equivalence-relation (Denklik bağıntısı)
 Bir $A$ kümesi üzerinde yansıyan, simetrik ve geçişken olan bir bağıntıya $A$ üzerinde **denklik bağıntısı** (equivalence relation) denir.
+:::
+
+::: lean def:equivalence-relation
 :::
 
 Denklik bağıntısı için çoğunlukla $a \sim b$ yazarız ve bunu “$a$, $b$'ye denktir” diye okuruz. Bağıntı, hangi elemanların “amacımız için aynı” olduğunu söyler ve öbür farkları unutur.
@@ -48,6 +51,9 @@ Bölüm 9 denklikleri ayrıntılı inceler. Burada yalnızca tanıma ve okuldan 
 $\sim$, bir $A$ kümesi üzerinde bir denklik bağıntısı ve $a \in A$ olsun. $a$'nın **denklik sınıfı** (equivalence class)
 $$ [a] = \{x \in A : x \sim a\} $$
 kümesidir, yani $a$'ya denk olan bütün elemanların kümesidir. $[a]$ kümesinin her elemanı bu sınıfın bir temsilcisidir.
+:::
+
+::: lean def:equivalence-class
 :::
 
 ::: example ex:rel-classes-mod-3 (3 modülünde sınıflar)

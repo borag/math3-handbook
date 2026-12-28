@@ -1,14 +1,14 @@
 ---
 title: Notlar
 source: content/N3-real-analysis/08-contractions/notes.md
-source_hash: "de0d4a2e"
+source_hash: "4608a51e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ## Tarihçe
 
-Bu bölümün yöntemi, teoreminden daha eskidir. Carl Gustav Jacob Jacobi, 1845'te en küçük kareler yönteminin normal denklemlerini yineleme ile çözdü. Önce bir dönme ile köşegeni büyüttü, sonra her denklemi köşegen bilinmeyeni için sırayla çözdü [@jacobi1845]. Bu, @sec:cmap-linear içindeki yinelemedir. Émile Picard, 1890'da diferansiyel denklemlerin çözümlerinin var olduğunu ispatlamak için ardışık yaklaşımları kullandı [@picard1890]. Ernst Lindelöf, 1894'te yinelemelerin Picard'ın bulduğundan daha uzun bir aralıkta yakınsadığını gösterdi [@lindelof1894]. Ivar Fredholm, 1903'te ikinci tür integral denklemlerini, sonlu doğrusal denklem sistemlerinin determinantlarının limitleriyle çözdü [@fredholm1903].
+Bu bölümün yöntemi, teoreminden daha eskidir. Carl Gustav Jacob Jacobi, 1845'te en küçük kareler yönteminin normal denklemlerini yineleme ile çözdü. Önce bir dönme ile köşegeni büyüttü, sonra her denklemi köşegen bilinmeyeni için sırayla çözdü [@jacobi1845]. Bu, @sec:cmap-linear içindeki yinelemedir. Émile Picard, 1890'da diferansiyel denklemlerin çözümlerinin var olduğunu ispatlamak için ardışık yaklaşımları kullandı [@picard1890]. Ernst Lindelöf, 1894'te yinelemelerin Picard'ın bulduğundan daha uzun bir aralıkta yakınsadığını gösterdi [@lindelof1894]. Ivar Fredholm, 1903'te ikinci tür integral denklemlerini, determinant serileriyle çözdü [@fredholm1903].
 
 Stefan Banach, büzülme ilkesini 1922 tarihli tezinde, tam normlu uzaylar için Teorem 6 olarak ifade etti ve onu integral denklemlerine uyguladı [@banach1922]. İspat yalnızca metriği ister. Renato Caccioppoli, 1930'da Banach'tan bağımsız olarak tam metrik uzaylar için biçimini buldu [@caccioppoli1930]. Birçok yazar bu sonuca Banach ve Caccioppoli teoremi der. Jacek Jachymski, Izabela Jóźwik ve Małgorzata Terepeta, teoremin yüzüncü yılı için yazdıkları derlemede bu hikâyeyi anlatır [@jachymski2024]. Adam Bielecki, @def:cmap-weighted-norm içindeki ağırlıklı normu 1956'da getirdi. Bu norm, Picard operatörünü bütün aralıkta bir büzülme dönüşümü yapar [@bielecki1956]. Thomas Grönwall, @sec:cmap-parameters içindeki eşitsizliğini 1919'da ispatladı [@gronwall1919].
 
@@ -18,7 +18,7 @@ Michael Edelstein, @prop:cmap-edelstein sonucunu 1962'de ispatladı [@edelstein1
 
 ## Buradan nereye
 
-N4, Bölüm 3 bu bölümü, diferansiyel denklemlerin akışları ve çözümlerin verilere bağlılığı için hatırlatır. Bölüm 11, N2'de $\mathbb{R}^n$ içinde yapıldığı gibi, ters fonksiyon teoremini Banach uzaylarında bir büzülme ile ispatlar ve @cor:cmap-invertible-open sonucunu kullanır. C1, sabit nokta yinelemesi için büzülme ilkesini, C3 ise doğrusal denklem sistemlerinin yinelemeli yöntemleri için kullanır. N7, kompakt çekirdekli integral denklemlerini ele alır. Orada Fredholm teorisi her $\lambda$ için geçerlidir ve Schauder'in sabit nokta teoremi ispatlanır. G1, Brouwer'in teoremini dereceyle ispatlar ve topolojideki kullanımlarını verir.
+N4, Bölüm 3 bu bölümü, diferansiyel denklemlerin akışları ve çözümlerin verilere bağlılığı için hatırlatır. Bölüm 11, N2'de $\mathbb{R}^n$ içinde yapıldığı gibi, ters fonksiyon teoremini Banach uzaylarında bir büzülme ile ispatlar ve @cor:cmap-invertible-open sonucunu kullanır. C1, sabit nokta yinelemesi için büzülme ilkesini, C3 ise doğrusal denklem sistemlerinin yinelemeli yöntemleri için kullanır. N7, kompakt çekirdekli integral denklemlerini ele alır. Orada Fredholm teorisi her $\lambda$ için geçerlidir ve Schauder'in sabit nokta teoremi ispatlanır. G4, Brouwer'in teoremini mod 2 dereceyle ispatlar. G5 ise onu homolojiyle ispatlar ve topolojideki kullanımlarını verir.
 
 ## Başka kitaplar
 

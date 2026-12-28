@@ -1,7 +1,7 @@
 ---
 title: Mutlaka duran süreçler
 source: content/D11-olympiad-combinatorics/03-monovariants/02-mono-must-stop.md
-source_hash: "9ea349ab"
+source_hash: "b6797d0b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ Beşgenin çevresindeki sayılara $v, x, y, z, w$ deyin. Adım $y$'de yapılsın
 $y$ köşesindeki terim değişmez. Diğer dört terim şu kadar değişir:
 $$ 2y(x - w) + y^2 , \quad 4yv , \quad 4yw , \quad -2y(v - z) + y^2 , $$
 ve bunların toplamı $2y^2 + 2y(x + v + w + z) = 2y(v + x + y + z + w) = 2yS$ eder. $y \le -1$ ve $S \ge 1$ olduğundan $2yS$ değişimi en çok $-2$'dir. @thm:mono-stops teoremini $f/2$ fonksiyonuna uygularsak süreç en çok $f/2$ adım sonra durur.
+:::
+
+::: lean prop:mono-pentagon
 :::
 
 İspat, her adımda hangi negatif sayıyı seçtiğimizi önemsemez. Her seçim $f$'yi küçültür, bu yüzden her koşu durur. Sınır aslında $f/(2S)$'dir, çünkü her adım $f$'yi $2 \lvert y \rvert S \ge 2S$ kadar azaltır. @fig:mono-opening içinde $S = 3$'tür ve $f$ 42'den başlayarak ilk adımda $2 \cdot 3 \cdot 3 = 18$, diğer üç adımın her birinde 6 azalır.

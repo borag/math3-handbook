@@ -1,7 +1,7 @@
 ---
 title: Birden fazla şeritli makineler
 source: content/D14-computational-complexity/01-time-hierarchy/02-tihi-machines.md
-source_hash: "b1528c05"
+source_hash: "51ccb57c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $M$, $q_{\mathrm{acc}}$ durumunda durursa $x$'i *kabul eder*. Her $x$ üzerinde 
 Sonraki kesimlerin her biri bir noktayı değiştirir. @sec:tihi-ntime kısmında ve Bölüm 5'te, tahminler için ve bir madenî para için, iki geçiş fonksiyonu vardır. Bölüm 3, çalışma şeritlerinin makinenin ziyaret ettiği hücrelerini sayar. Bölüm 4'te ek bir şerit, bir kâhine sorulan soruları tutar.
 
 ::: definition def:tihi-dtime (Deterministik zaman) {lean="none: Mathlib has only Turing.TM2ComputableInPolyTime, for functions"}
-$T \colon \mathbb{N} \to \mathbb{N}$, $T(n) \geq n + 1$ koşulunu sağlayan bir fonksiyon olsun. Bir makine, her $n$ uzunluğundaki her girdi üzerinde en çok $T(n)$ adımdan sonra duruyorsa $T$ *zamanında* çalışır. Bütün $A$ kümelerinden, bir $c$ sabiti ve $A$'ya $c \, T$ zamanında karar veren bir makine bulunanların sınıfına [[multitape-time-class|**DTIME sınıfı**]]$(T)$ (class DTIME) denir.
+$T \colon \mathbb{N} \to \mathbb{N}$, $T(n) \geq n + 1$ koşulunu sağlayan bir fonksiyon olsun. Bir makine, her $n$ uzunluğundaki her girdi üzerinde en çok $T(n)$ adımdan sonra duruyorsa $T$ *zamanında* çalışır. Bütün $A$ kümelerinden, bir $c$ sabiti ve $A$'ya $c \, T$ zamanında karar veren bir makine bulunanların sınıfına **DTIME sınıfı**$(T)$ (class DTIME) denir.
 :::
 
 Çalışma şeritlerinin sayısı ve alfabe kümeye bağlı olabilir ama girdiye bağlı olamaz. $T(n) \geq n + 1$ koşulu, makineye girdisini ve ondan sonraki boşluğu okuyacak zamanı verir. Bir formül $n + 1$'den küçük olduğunda $n + 1$'i kastederiz. Buna göre $\mathrm{DTIME}(n)$, $\mathrm{DTIME}(n + 1)$ demektir. Bir sınırın içinde $\log m$ en az $1$ demektir.
@@ -61,7 +61,7 @@ $\mathrm{DTIME}(T)$ tanımında bir $c$ çarpanı vardır. $T(n)$, $n$'den daha 
 ::: theorem thm:tihi-speedup (Doğrusal hızlanma) {lean="none: Mathlib does not count the steps of such machines"}
 $T(n) \geq n + 1$ olsun ve $M$, bir $A$ kümesine $T$ zamanında karar versin. Her $\varepsilon > 0$ gerçek sayısı için öyle bir $c$ sabiti ve öyle bir $M'$ makinesi vardır ki $M'$, $A$'ya en çok şu kadar adımda karar verir:
 $$ (1 + \varepsilon) \, n + \varepsilon \, T(n) + c $$ {#eq:tihi-speedup}
-Bu teoreme [[linear-speedup-theorem|**doğrusal hızlanma teoremi**]] (linear speedup theorem) denir.
+Bu teoreme **doğrusal hızlanma teoremi** (linear speedup theorem) denir.
 :::
 
 Fikir @fig:tihi-speedup içinde görülüyor. $M'$'nin bir hücresi, $M$'nin $m$ hücrelik bir bloğunu tutar. $M$'nin bir kafası $m$ adımda yalnızca kendi bloğunu ve iki komşudan birini ziyaret eder. Bu yüzden $M'$ üç blok okur, $M$'nin sonraki $m$ adımda ne yaptığını tablosunda bulur ve sonucu yazar.

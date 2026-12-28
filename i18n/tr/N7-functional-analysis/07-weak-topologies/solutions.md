@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/N7-functional-analysis/07-weak-topologies/solutions.md
-source_hash: "7c85ded1"
+source_hash: "2f2d4588"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -163,6 +163,7 @@ dolayısıyla $|\nu_n(u)| \le (2 \lVert u \rVert_\infty + \lVert u' \rVert_\inft
 | $10^4$ | $0.00003$ $(0.00010)$ | $-0.00003$ $(0.00019)$ | $0.00012$ $(0.00014)$ | $0.00011$ $(0.00011)$ | $-0.00013$ $(0.00045)$ |
 
 Her değer sınırının içindedir ve sınırlar $1/n$ gibi azalır.
+
 2. $[0, 1]$'in uçlarını bir çember olacak biçimde yapıştırın. @prop:wtop-sequential gereğince ampirik ölçülerin her alt dizisinin, bir $\mu$ olasılık ölçüsüne zayıf-yıldız yakınsayan bir alt dizisi vardır. $\mu$'ye göre $\cos(2 \pi k x)$ ve $\sin(2 \pi k x)$ integralleri, $\lambda$ Lebesgue ölçüsündeki gibi, $k \ge 1$ için $0$'dır. Trigonometrik polinomlar, sabitleri içeren ve çemberin noktalarını ayıran bir cebir oluşturur, dolayısıyla @thm:sw-stone-weierstrass gereğince çember üzerindeki sürekli fonksiyonlar içinde yoğundur. Demek ki $\mu = \lambda$'dır. Her alt dizinin $\lambda$'ya yakınsayan bir alt dizisi vardır, dolayısıyla dizinin tamamı @prop:wtop-sequential önermesinin metriğinde $\lambda$'ya yakınsar.
 3. Yörünge, periyodu $5$ olan $0, \frac25, \frac45, \frac15, \frac35$'tir. Kesin değerler $c_1 = c_2 = c_3 = c_4 = 0$ ve $c_5 = 1$'dir, çünkü $k = 1, \dots, 4$ için $e^{2 \pi i k x_j}$ noktaları birimin beşinci köklerini birer kez dolaşır. Program $c_1$ ve $c_2$ için $0.00000$, yuvarlamanın çok küçük negatif bir değer bıraktığı $c_3$ ve $c_4$ için $-0.00000$ ve $c_5$ için $1.00000$ yazar. Ampirik ölçüler $\frac15 (\delta_0 + \delta_{1/5} + \delta_{2/5} + \delta_{3/5} + \delta_{4/5})$ ölçüsüne yakınsar.
 :::

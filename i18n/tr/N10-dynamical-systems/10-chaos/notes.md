@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/N10-dynamical-systems/10-chaos/notes.md
-source_hash: "6c8e1c6a"
+source_hash: "36941f06"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Oseledets [@oseledets1968], bir değişmez ölçünün hemen her noktası için 
 
 ## Buradan nereye
 
-Bölüm 9, at nalını ve gölgelemenin ve pozitif entropinin genel olarak ispatlandığı hiperbolik kümeleri kurar. Bölüm 11, @eq:chao-mean-log içindeki ortalamaları Birkhoff ortalamalarına dönüştürür ve bunların ne zaman yakınsadığını sorar. Bölüm 13, kaosla polinomların Julia kümelerinde yeniden karşılaşır. Bir ölçünün entropisi, onu @def:chao-entropy ile ilişkilendiren varyasyonel ilke ve Oseledets teoreminin ispatı ergodik teoriye aittir ve P3 ile N16'da yer alır.
+Bölüm 9, at nalını ve gölgelemenin ve pozitif entropinin genel olarak ispatlandığı hiperbolik kümeleri kurar. Bölüm 11, @eq:chao-mean-log içindeki ortalamaları Birkhoff ortalamalarına dönüştürür ve bunların ne zaman yakınsadığını sorar. Bölüm 13, kaosla polinomların Julia kümelerinde yeniden karşılaşır. N16, Bölüm 8, bir ölçünün entropisini tanımlar ve onu @def:chao-entropy ile ilişkilendiren varyasyonel ilkeyi ispatlar. Oseledets teoremi, planlanan N42 Pürüzsüz Ergodik Teori ve Rijitlik cildinin konusudur.
 
 ## Başka kitaplar
 

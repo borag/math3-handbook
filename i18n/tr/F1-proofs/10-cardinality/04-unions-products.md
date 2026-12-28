@@ -1,7 +1,7 @@
 ---
 title: Birleşimler ve çarpımlar
 source: content/F1-proofs/10-cardinality/04-unions-products.md
-source_hash: "5eb486b6"
+source_hash: "a5c9f65b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ h(x) = \begin{cases} 2 f(x) & \text{eğer } x \in A, \\ 2 g(x) + 1 & \text{e�
 İki durum çakışmadığı için $A \cup B$ kümesinin her elemanı tek bir değer alır. $h(x) = h(y)$ olsun. Değer çift sayı ise $x, y \in A$ ve $2f(x) = 2f(y)$ olur, yani $x = y$ bulunur. Değer tek sayı ise $x, y \in B$ ve $2g(x) + 1 = 2g(y) + 1$ olur, yani $x = y$ bulunur. Demek ki $h$ birebirdir.
 :::
 
+::: lean prop:card-union-two
+:::
+
 İspat, iki otel için kış planıdır. Tümevarımla, sonlu sayıda sayılabilir kümenin birleşimi sayılabilirdir.
 
 ## Sayılabilir birleşimler
@@ -43,6 +46,9 @@ $(A_k)_{k \in \mathbb{N}}$ sayılabilir kümelerden oluşan bir aile olsun. O za
 
 ::: proof
 $U = \bigcup_{k} A_k$ ve $K = \{k \in \mathbb{N} \mid A_k \neq \varnothing\}$ olsun. $K$ boşsa $U$ boştur ve sayılabilirdir. Değilse her $k \in K$ için örten bir $g_k \colon \mathbb{N} \to A_k$ fonksiyonu seçin; @prop:countable-iff-injection gereğince böyle bir fonksiyon vardır. $G \colon K \times \mathbb{N} \to U$ fonksiyonunu $G(k, n) = g_k(n)$ olarak tanımlayın. Her $x \in U$ bir $A_k$ kümesinde yer alır, yani $k \in K$ ve bir $n$ için $x = g_k(n)$ olur. Demek ki $G$ örtendir. $K \times \mathbb{N}$ kümesi $\mathbb{N} \times \mathbb{N}$ kümesinin bir alt kümesidir, dolayısıyla @prop:card-pairing ve @cor:card-subset-countable gereğince sayılabilirdir. Bu yüzden @cor:card-image-countable gereğince $U$ sayılabilirdir.
+:::
+
+::: lean prop:card-countable-union
 :::
 
 Oteller için: $k$ numaralı otelin $n$ numaralı misafiri $\pi(k, n)$ numaralı odaya gider. Her odaya en çok bir misafir düşer ve bazı otellerde yalnızca birkaç misafir varsa bazı odalar boş kalır.
@@ -61,6 +67,9 @@ $L$, doğal sayılardan oluşan, uzunluğu $k \geq 0$ olan her türlü sonlu $(a
 $p_1 = 2$, $p_2 = 3$, $p_3 = 5, \dots$ asal sayıları artan sırayla yazın. $(a_1, \dots, a_k)$ listesini
 $$ c(a_1, \dots, a_k) = p_1^{a_1 + 1} \, p_2^{a_2 + 1} \cdots p_k^{a_k + 1} , $$
 sayısına, boş listeyi de $c() = 1$ sayısına gönderin. İki listenin aynı $N$ değerini aldığını varsayalım. Aritmetiğin temel teoremi (@thm:fundamental-theorem-arithmetic) gereğince $N$ sayısının asal çarpanlara tek bir ayrılışı vardır. Her $a_i + 1$ üssü en az 1 olduğu için listenin uzunluğu, $N$ sayısını bölen asalların sayısıdır ve bu asallar $p_1, \dots, p_k$ olur. $a_i$ bileşeni, $p_i$ asalının üssünden bir eksiktir. Demek ki iki liste eşittir ve $c$ birebirdir. Dolayısıyla $L$ sayılabilirdir ve uzunluğu 1 olan $(n)$ listeleri zaten $\mathbb{N}$ kümesinin bir kopyasını oluşturduğu için $L$ sonsuzdur.
+:::
+
+::: lean prop:card-finite-sequences
 :::
 
 Örneğin $c(2, 0, 1) = 2^3 \cdot 3^1 \cdot 5^2 = 600$ olur ve $90 = 2 \cdot 3^2 \cdot 5$ sayısı $c(0, 1, 0)$ değeridir. $10 = 2 \cdot 5$ sayısını 3 bölmediği için bu sayı $c$ fonksiyonunun bir değeri değildir ve buna izin vardır: $c$ birebirdir, örten değildir. Üsler $a_i$ değil $a_i + 1$ alınır, çünkü böylece sıfır olan bir bileşen de asalını çarpanlara ayrılışta bırakır ve $(1)$ ile $(1, 0)$ listeleri farklı sayılar, yani $4$ ve $12$ alır.

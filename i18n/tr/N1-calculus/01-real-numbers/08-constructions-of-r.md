@@ -1,7 +1,7 @@
 ---
 title: Gerçek sayıların iki inşası
 source: content/N1-calculus/01-real-numbers/08-constructions-of-r.md
-source_hash: "649e3e94"
+source_hash: "6d763585"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Aşağıdaki koşulları sağlayan bir $\alpha \subseteq \mathbb{Q}$ kümesine *
 1. $\alpha$ boş değildir ve $\alpha \neq \mathbb{Q}$;
 2. $p \in \alpha$ ve $q < p$ rasyonel ise $q \in \alpha$;
 3. $\alpha$'nın en büyük elemanı yoktur.
+:::
+
+::: lean def:reals-dedekind-cut
 :::
 
 Bir kesim, $-\infty$'a doğru inen ve üstten açık olan bir rasyonel sayı ışınıdır. Her $r$ rasyonel sayısı $r^* = \{ q \in \mathbb{Q} : q < r \}$ kesimini verir.

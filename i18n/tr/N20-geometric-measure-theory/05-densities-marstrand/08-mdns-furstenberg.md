@@ -1,7 +1,7 @@
 ---
 title: Yön ve doğru kümeleri
 source: content/N20-geometric-measure-theory/05-densities-marstrand/08-mdns-furstenberg.md
-source_hash: "d4c9cfc7"
+source_hash: "13e0489a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -55,5 +55,5 @@ Bu, Wang ve Zahl'ın teoremidir [@wangzahl2025]. Şubat 2025 tarihli bir ön bas
 ::: check chk:mdns-furstenberg
 1. Hangi $u$ değerleri için @thm:mdns-sharp-exceptional ile verilen sınır Kaufman'ın sınırına eşittir?
 2. @eq:mdns-furstenberg içindeki üç terimden hangisi $s = \frac12$ ve $t = 1$ için en küçüktür?
-3. $E = \mathbb{R}^2$ kümesinin ve bir tek doğrunun @def:mdns-furstenberg için uç durumlar olduğunu gösterin ve bunların hangi $s$ ve $t$ için koşulları sağladığını söyleyin.
+3. $E = \mathbb{R}^2$ hangi $s$ ve $t$ için bir $(s, t)$-Furstenberg kümesidir (@def:mdns-furstenberg)? Tek bir $E$ doğrusu bazı $s$ ve $t$ için böyle bir küme midir?
 :::

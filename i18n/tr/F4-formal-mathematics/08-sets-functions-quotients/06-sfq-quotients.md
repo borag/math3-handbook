@@ -1,7 +1,7 @@
 ---
 title: Bölüm tipleri
 source: content/F4-formal-mathematics/08-sets-functions-quotients/06-sfq-quotients.md
-source_hash: "8cd45448"
+source_hash: "37724bf5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,10 @@ Bir bölüm tipi üzerinde bir fonksiyon. `α` tipi, `s` setoidinin üç sınıf
 :::
 
 ::: proof
-Varlık: `g = Quotient.lift f h` alınır ve `g ⟦a⟧ = f a`, yükseltmenin hesaplama kuralından gelir. Teklik: `g` bu özelliğe sahip olsun. Fonksiyon genişlemesi gereğince, her `q` için `g` ile yükseltmenin `q` noktasında aynı değeri aldığını göstermek yeterlidir. `Quot.ind` ile bunu her `⟦a⟧` için göstermek yeterlidir. Orada ikisi de `f a` olur. ∎
+Varlık: `g = Quotient.lift f h` alınır ve `g ⟦a⟧ = f a`, yükseltmenin hesaplama kuralından gelir. Teklik: `g` bu özelliğe sahip olsun. Fonksiyon genişlemesi gereğince, her `q` için `g` ile yükseltmenin `q` noktasında aynı değeri aldığını göstermek yeterlidir. `Quot.ind` ile bunu her `⟦a⟧` için göstermek yeterlidir. Orada ikisi de `f a` olur.
+:::
+
+::: lean thm:sfq-lift
 :::
 
 Teklik ispatı Lean'de üç satırdır:

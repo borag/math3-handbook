@@ -1,7 +1,7 @@
 ---
 title: Almaşma
 source: content/D14-computational-complexity/04-polynomial-hierarchy/06-phie-alternation.md
-source_hash: "faa0b3c9"
+source_hash: "ac5665e6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Başlangıç konfigürasyonu $\mathcal{A}$ içindeyse makine $x$'i *kabul eder*.
 $$ \mathrm{AP} = \bigcup_{k \geq 1} \mathrm{ATIME}(n^k) , \qquad \mathrm{AL} = \mathrm{ASPACE}(\log n) , \qquad \mathrm{APSPACE} = \bigcup_{k \geq 1} \mathrm{ASPACE}(n^k) . $$
 :::
 
-Bu makineye [[alternating-turing-machine|**almaşık Turing makinesi**]] (alternating Turing machine) denir (@chandrakozenstockmeyer1981). En küçük küme vardır: üç özelliği taşıyan bütün kümelerin kesişimidir. Bütün durumlar varlıksalsa makine ancak ve ancak en az bir yol $q_{\mathrm{acc}}$ durumunda bitiyorsa kabul eder. Bütün yollar duruyorsa $x$ üzerindeki çalışmalar sonlu bir ağaç oluşturur ve $\mathcal{A}$ yapraklardan yukarıya doğru hesaplanır.
+Bu makineye **almaşık Turing makinesi** (alternating Turing machine) denir (@chandrakozenstockmeyer1981). En küçük küme vardır: üç özelliği taşıyan bütün kümelerin kesişimidir. Bütün durumlar varlıksalsa makine ancak ve ancak en az bir yol $q_{\mathrm{acc}}$ durumunda bitiyorsa kabul eder. Bütün yollar duruyorsa $x$ üzerindeki çalışmalar sonlu bir ağaç oluşturur ve $\mathcal{A}$ yapraklardan yukarıya doğru hesaplanır.
 
 ::: example ex:phie-mod-three (Sayısı 3 ile bölünen birler, logaritmik alanda)
 $A$, içindeki birlerin sayısı $3$ ile bölünen kelimelerin kümesi olsun. Almaşık bir makine $(i, j, r)$ *iddiaları* ile çalışır: “$x_i \cdots x_{j-1}$ harfleri, $3$ modülüne göre $r$ tane bir içerir”. Makine $(1, n + 1, 0)$ iddiasıyla başlar. $j \leq i + 1$ olan bir iddia için $x_i$ harfini okur, $j = i$ ise hiçbir harf okumaz ve iddia doğruysa kabul eder. Aksi hâlde $h = \lfloor (i + j)/2 \rfloor$ olsun. Makine varlıksal bir durumda $r_1 \in \{0, 1, 2\}$ değerini tahmin eder ve evrensel bir durumda $(i, h, r_1)$ ve $(h, j, r - r_1 \bmod 3)$ iddialarından birini seçer.

@@ -1,7 +1,7 @@
 ---
 title: Abel teoremi
 source: content/N1-calculus/15-power-series/06-ps-abel.md
-source_hash: "d18dfb29"
+source_hash: "b46c2930"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -72,12 +72,18 @@ $\arctan(1/m) = \sum_{k \ge 0} (-1)^k / \bigl((2k + 1) m^{2k+1}\bigr)$ olduğund
 9. $\lfloor (P - E)/10^g \rfloor = \lfloor (P + E)/10^g \rfloor$ ise bu tam sayıyı döndürün; değilse daha büyük bir $g$ ile yeniden çalıştırın
 :::
 
+::: lean alg:machin
+:::
+
 ::: proposition prop:ps-machin-correct (Basamaklar doğrudur)
 @alg:machin bir $D$ tam sayısı döndürürse $D = \lfloor 10^n \pi \rfloor$ olur, yani $D$, 3 basamağı ile onu izleyen, $\pi$'nin ilk $n$ ondalık basamağından oluşur.
 :::
 
 ::: proof
 $u \ge 0$ ve $b, c \ge 1$ tam sayıları için $\lfloor \lfloor u/b \rfloor / c \rfloor = \lfloor u/(bc) \rfloor$ olur. Bu yüzden döngüde $t = \lfloor S/m^{2k+1} \rfloor$ olur ve 5. adımda eklenen sayı $\lfloor S/((2k + 1) m^{2k+1}) \rfloor$ olur. Bu sayı, $S \arctan(1/m)$ toplamının kesin terimi olan $S/((2k + 1) m^{2k+1})$ sayısının aşağı yuvarlanmış hâlidir ve hatası $[0, 1)$ aralığındadır. Döngü $t = 0$ olduğunda durur, yani $k = K_m$ için $S/m^{2k+1} < 1$ olduğunda. Serinin terimlerinin işareti sırayla değişir ve terimler azalır, bu yüzden @eq:ser-alternating-bound ile $K_m$ indisli terimden başlayan kuyruk, $K_m$ indisli terimin kendisinden küçüktür, o da 1'den küçüktür. Bunlar birlikte $|a_m - S \arctan(1/m)| < K_m + 1$ olur. @eq:ps-machin ile $S\pi = 16 S \arctan \frac15 - 4 S \arctan \frac{1}{239}$ olur, dolayısıyla $|P - S\pi| < E$ çıkar. $10^g$'ye bölün: $10^n \pi$ sayısı, $(P - E)/10^g$ ile $(P + E)/10^g$ arasında, ikisine de eşit olmadan yer alır. Böylece $\lfloor 10^n \pi \rfloor$, 9. adımdaki birbirine eşit iki tam kısım arasında kalır.
+:::
+
+::: lean prop:ps-machin-correct
 :::
 
 Go dilindeki `ArctanInv` fonksiyonu, `math/big` tam sayılarıyla 3. adımdan 6. adıma kadar olan adımların döngüsüdür.

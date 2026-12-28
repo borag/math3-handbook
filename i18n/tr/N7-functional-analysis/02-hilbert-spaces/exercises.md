@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N7-functional-analysis/02-hilbert-spaces/exercises.md
-source_hash: "5ef48e71"
+source_hash: "95eb9376"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -128,4 +128,7 @@ Gram [@gram1883], fonksiyonlar için en küçük kareler yöntemini determinantl
 
 ::: exercise exr:hilb-lean {level=1 lean=true}
 Lean'de Mathlib ile `E` gerçek bir iç çarpım uzayı olsun. `x y : E` için `‖x + y‖ ^ 2 + ‖x - y‖ ^ 2 = 2 * (‖x‖ ^ 2 + ‖y‖ ^ 2)` paralelkenar yasasını ispatlayın.
+:::
+
+::: lean exr:hilb-lean
 :::

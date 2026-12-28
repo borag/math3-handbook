@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/D3-graph-theory/01-graph-connectivity/notes.md
-source_hash: "d77e2777"
+source_hash: "c6209de9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ W. T. Tutte tekerlek teoremini 1961'de ispatladı [@tutte1961]. R. Halin 1969'da
 
 ## Buradan nereye
 
-Bölüm 2, @sec:kcon-ears içindeki yöntemle, faktör-kritik çizgeleri ayrıt sayısı tek sayı olan kulaklardan kurar. Bölüm 9 Robbins teoremini yeniden ispatlar. C7 Kombinatoryal Optimizasyon cildi en büyük akış en küçük kesim teoremini ispatlar ve @sec:kcon-directed içindeki artırıcı yollar, onun birim kapasiteli durumudur. Bölüm 12, Thomassen'in Kuratowski teoremi ispatı için @thm:kcon-contractible-edge teoremini kullanır. D10, minörler ve ağaç ayrışımlarıyla devam eder.
+Bölüm 2, @sec:kcon-ears içindeki yöntemle, faktör-kritik çizgeleri ayrıt sayısı tek sayı olan kulaklardan kurar. Bölüm 9 Robbins teoremini yeniden ispatlar. D12 Algoritmalar cildi en büyük akış en küçük kesim teoremini Bölüm 9'unda ispatlar ve @sec:kcon-directed içindeki artırıcı yollar, onun birim kapasiteli durumudur. Bölüm 12, Thomassen'in Kuratowski teoremi ispatı için @thm:kcon-contractible-edge teoremini kullanır. D10, minörler ve ağaç ayrışımlarıyla devam eder.
 
 ## Başka kitaplar
 

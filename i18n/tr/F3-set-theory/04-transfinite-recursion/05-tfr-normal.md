@@ -1,7 +1,7 @@
 ---
 title: Normal fonksiyonlar ve sabit noktalar
 source: content/F3-set-theory/04-transfinite-recursion/05-tfr-normal.md
-source_hash: "9df2aa53"
+source_hash: "02a2a662"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,7 @@ reviewed_by: ""
 
 ::: definition def:tfr-normal (Normal fonksiyon)
 Ordinallerden ordinallere giden bir $f$ sınıf fonksiyonu aşağıdaki koşulları sağlıyorsa ona **normal fonksiyon** (normal function) denir:
+
 1. kesin artandır: $\alpha < \beta$ ise $f(\alpha) < f(\beta)$;
 2. süreklidir: her $\lambda$ limit ordinali için $f(\lambda) = \sup_{\beta < \lambda} f(\beta)$.
 :::
@@ -37,6 +38,7 @@ Gerçek doğru üzerinde çizilmiş bir $f$ normal fonksiyonu modeli. Renkli gra
 
 ::: theorem thm:tfr-fixed-point (Normal fonksiyonların sabit noktaları)
 $f$ bir normal fonksiyon ve $\alpha$ bir ordinal olsun.
+
 1. $\beta = \sup_{n < \omega} f^n(\alpha)$ ordinali $f$'nin bir sabit noktasıdır ve $\alpha$'dan büyük ya da $\alpha$'ya eşit en küçük sabit noktadır.
 2. $f$'nin sabit noktalarından oluşan boş olmayan bir kümenin supremumu da bir sabit noktadır.
 

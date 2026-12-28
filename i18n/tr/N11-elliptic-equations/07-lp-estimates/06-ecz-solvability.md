@@ -1,7 +1,7 @@
 ---
 title: "W²ᵖ'de çözümler"
 source: content/N11-elliptic-equations/07-lp-estimates/06-ecz-solvability.md
-source_hash: "b0b06749"
+source_hash: "f5111cd9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,7 @@ reviewed_by: ""
 
 ::: theorem thm:ecz-solvability ($W^{2,p}$'de Dirichlet problemi)
 $U$ sınırlı ve sınırı $C^\infty$ sınıfından olsun ve $1 < p < \infty$ olsun.
+
 1. Her $f \in L^p(U)$ için, $U$'da hemen her yerde $-\Delta u = f$ olan yalnız bir $u \in W^{2,p}(U) \cap W_0^{1,p}(U)$ vardır. Bu çözüm şunu sağlar:
 $$ \lVert u \rVert_{W^{2,p}(U)} \le C \, \lVert f \rVert_{L^p(U)} , $$ {#eq:ecz-solvability}
 burada $C$ yalnızca $U$ ve $p$'ye bağlıdır.

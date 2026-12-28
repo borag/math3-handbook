@@ -1,7 +1,7 @@
 ---
 title: Elemanlar kategorisi
 source: content/F6-category-theory/04-yoneda/06-yon-elements.md
-source_hash: "8f9c450c"
+source_hash: "46a8f952"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,15 +19,12 @@ Bileşke, $\operatorname{el}(F)$'nin bir morfizmasıdır: $g \colon Z \to Y$ iç
 
 @sec:eqv-invariance kısmından hatırlayın: her nesneden kendisine tek bir morfizma giden nesneye *son*, kendisinden her nesneye tek bir morfizma giden nesneye *başlangıç* nesnesi denir.
 
-::: theorem thm:yon-elements (Temsiller son elemanlardır)
+::: theorem thm:yon-elements (Temsiller son elemanlardır) {lean="none: this library has only the form for a covariant functor, not the criterion for representability"}
 $F$, yerel olarak küçük bir $\mathcal{C}$ kategorisi üzerinde bir ön demet olsun. $\operatorname{el}(F)$'nin son nesneleri, tam olarak $F$'nin evrensel elemanlarıdır. Dolayısıyla $F$, ancak ve ancak $\operatorname{el}(F)$'nin bir son nesnesi var ise temsil edilebilirdir. Bir $G \colon \mathcal{C} \to \mathsf{Set}$ funktörü için $\operatorname{el}(G)$'nin başlangıç nesneleri, tam olarak $G$'nin evrensel elemanlarıdır.
 :::
 
 ::: proof
 $\operatorname{el}(F)$'nin $(Y, y) \to (A, a)$ morfizmaları, $F(f)(a) = y$ olan $f \colon Y \to A$ morfizmalarıdır. Bu yüzden $(A, a)$, ancak ve ancak her $(Y, y)$ için böyle tek bir $f$ var ise sondur. Bu, @def:yon-universal-element tanımıdır. @prop:yon-universal gereğince $F$, ancak ve ancak bir evrensel elemanı var ise temsil edilebilirdir. Kovaryant durum, $\operatorname{el}(G)$'nin okları ters çevrilerek aynı biçimde gösterilir.
-:::
-
-::: lean thm:yon-elements
 :::
 
 @thm:yon-elements ile birlikte @thm:yon-unique, basit bir olgunun bir durumu olur: bir kategorinin herhangi iki son nesnesi tek bir izomorfizma ile izomorftur. Her birinden öbürüne tek bir morfizma, kendisine de tek bir morfizma, yani birim morfizma vardır.

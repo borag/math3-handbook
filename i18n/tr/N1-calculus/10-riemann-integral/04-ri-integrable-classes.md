@@ -1,7 +1,7 @@
 ---
 title: Monoton ve sürekli fonksiyonlar integrallenebilirdir
 source: content/N1-calculus/10-riemann-integral/04-ri-integrable-classes.md
-source_hash: "ad76db4f"
+source_hash: "017f6b14"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ $$ |f(x) - f(y)| < \frac{\varepsilon}{b - a} \qquad\text{şu koşulu sağlayan h
 $h = (b - a)/n < \delta$ olacak şekilde $n$ seçin. $[x_{k-1}, x_k]$ parçasında fonksiyon süreklidir, bu yüzden @thm:extreme-value gereğince supremumunu ve infimumunu değer olarak alır: parçanın bazı $s_k, t_k$ noktaları için $M_k = f(s_k)$ ve $m_k = f(t_k)$ olur. O zaman $|s_k - t_k| \le h < \delta$ olduğundan $M_k - m_k < \varepsilon/(b - a)$ bulunur. Buradan şu elde edilir:
 $$ U(f, P_n) - L(f, P_n) = \sum_{k=1}^{n} (M_k - m_k) \, h < \frac{\varepsilon}{b - a} \sum_{k=1}^{n} h = \varepsilon , $$
 ve @thm:riemann-criterion sonucu verir.
+:::
+
+::: lean thm:continuous-integrable
 :::
 
 @fig:ri-continuous-integrable ispatı gösteriyor. Bir parçanın üstündeki her kutu, grafiğin o parça üzerindeki kısmını içine alır ve yüksekliği $M_k - m_k$, verilen sınırdan küçüktür. Kutuların toplam genişliği $b - a$ olduğu için toplam alanları, sınır çarpı $b - a$ değerinden küçüktür.

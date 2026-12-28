@@ -1,7 +1,7 @@
 ---
 title: Büyüme
 source: content/N1-calculus/16-elementary-functions/04-elem-growth.md
-source_hash: "9625c78b"
+source_hash: "89db561a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ $$ \frac{\ln x}{x^a} = \frac{t}{a e^t} , $$
 ve bu ifade, $n = 1$ için @prop:exp-dominates-polynomials gereğince 0'a yakınsar. İkinci limit için $x = 1/y$ alalım. O zaman $x^a \ln x = -(\ln y)/y^a$ olur ve $x \to 0^+$ iken $y \to \infty$ olur.
 :::
 
+::: lean prop:elem-log-slow
+:::
+
 Demek ki $\ln x$, $\sqrt x$'ten daha yavaş ve $x^{0.01}$'den de daha yavaş büyür. Burada da limit geç ortaya çıkar. $x = 10^{100}$ için $\ln x = 230.3$ iken $x^{0.01} = 10$'dur. İkisi $x = 1.3 \times 10^{281}$ civarında buluşur ve orada $\ln x = 647.3$ olur. $x \to 0^+$ iken $x \ln x \to 0$ limiti, $x^x = e^{x \ln x}$ ifadesine $0^+$ noktasında bir değer verir: ifade $e^0 = 1$ değerine yakınsar.
 
 ## exp için bir limit
@@ -58,6 +61,9 @@ $$ \lim_{n \to \infty} \Bigl( 1 + \frac{x}{n} \Bigr)^n = e^x . $$
 $x = 0$ için iki taraf da 1'dir. $x \ne 0$ ve $n > |x|$ olsun, böylece $1 + x/n > 0$ olur. O zaman
 $$ \Bigl( 1 + \frac{x}{n} \Bigr)^n = \exp\Bigl( n \ln\Bigl(1 + \frac xn\Bigr) \Bigr) , \qquad n \ln\Bigl(1 + \frac xn\Bigr) = x \cdot \frac{\ln(1 + h_n) - \ln 1}{h_n} , $$
 ve burada $h_n = x/n \to 0$, $h_n \ne 0$'dır. Sağdaki kesir, @thm:elem-log-derivative gereğince $\ln' 1 = 1$ değerine yakınsar, bu yüzden üs $x$'e yakınsar. $\exp$ sürekli olduğu için @cor:cont-sequential limitin $e^x$ olduğunu verir.
+:::
+
+::: lean prop:elem-exp-limit
 :::
 
 $x = 1$ için bu, @prop:elem-exp-one önermesinin yeni bir ispatıdır; bunun için $\ln$ fonksiyonunun türevlenebilir olduğunu bilmemiz yeter. $x = -1$ için $(1 - 1/n)^n \to 1/e = 0.367879$ olduğunu söyler. Yakınsama yavaştır: $n = 100$ için değer $0.366032$'dir.

@@ -1,7 +1,7 @@
 ---
 title: Geometrik ve negatif binom
 source: content/P1-probability/05-discrete-distributions/02-dl-geometric.md
-source_hash: "d7545783"
+source_hash: "92a095c2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -91,15 +91,12 @@ O zaman $N$ rastgele değişkeni $r$ ve $p$ parametreli **negatif binom dağıl�
 
 Bu sayılar neden toplamda 1 eder? $n \ge r$ için $\{N_r = n\}$ olayları ayrıktır ve birleşimleri en az $r$ başarının gerçekleşmesi olayıdır. $H_1, H_2, \ldots$ başarıları bağımsızdır ve $\sum_n \mathbb{P}(H_n) = \infty$ olur. Bu yüzden Borel ve Cantelli'nin ikinci lemması (@thm:borel-cantelli-second) gereğince 1 olasılıkla sonsuz sayıda başarı gerçekleşir ve birleşimin olasılığı 1'dir. Ad, bir seriden gelir: $\sum_{n \ge r} \binom{n-1}{r-1} q^{n-r} = (1 - q)^{-r}$ özdeşliği, @thm:binomial-series teoremindeki binom serisinin $-r$ negatif üsle yazılmış hâlidir.
 
-::: proposition prop:dl-negative-binomial-sum (r'inci başarı, r bekleyişin toplamıdır)
+::: proposition prop:dl-negative-binomial-sum (r'inci başarı, r bekleyişin toplamıdır) {lean="none: this library takes the law Geom(p) of each wait as a hypothesis, and proves only the sum and its mean"}
 $G_1 = N_1$ ve $j \ge 2$ için $G_j = N_j - N_{j-1}$, ardışık başarılar arasındaki bekleyişler olsun. Her $G_j$ için dağılım $\operatorname{Geom}(p)$'dir. Böylece $N_r = G_1 + \cdots + G_r$ ve $\mathbb{E}[N_r] = r / p$ olur.
 :::
 
 ::: proof
 $j \ge 2$, $m \ge 1$ ve $k \ge 1$ olsun. $\{N_{j-1} = m\}$ olayı $1, \ldots, m$ denemelerine bağlıdır. Bu olay verildiğinde $G_j = k$, $m + 1, \ldots, m + k - 1$ denemelerinde başarısızlık ve $m + k$ denemesinde başarı demektir; bu olay başka denemelere bağlıdır. Bağımsızlık gereği $q = 1 - p$ ile $\mathbb{P}(N_{j-1} = m, \, G_j = k) = \mathbb{P}(N_{j-1} = m) \, q^{k-1} p$ olur. $m$ üzerinden toplayın; $\{N_{j-1} = m\}$ olaylarının toplam olasılığı 1'dir, bu yüzden $\mathbb{P}(G_j = k) = q^{k-1} p$ olur. $N_r = G_1 + \cdots + G_r$ toplamı teleskopiktir ve doğrusallık ile @prop:dl-geometric-mean-variance birlikte $\mathbb{E}[N_r] = r/p$ verir.
-:::
-
-::: lean prop:dl-negative-binomial-sum
 :::
 
 Aynı gerekçe, $G_1, \ldots, G_r$ bekleyişlerinin bağımsız rastgele değişkenler olduğunu da gösterir. Bölüm 7 bunu kesinleştirir ve bağımsız değişkenlerin varyanslarının toplandığını gösterir. O zaman $\operatorname{Var}(N_r) = r (1 - p) / p^2$ olur. @fig:dl-negative-binomial dağılımı üç $r$ değeri için gösterir. $r$ büyüdükçe $r$ bekleyişin toplamı yayılır ve binom dağılımında olduğu gibi çan biçimini alır.

@@ -1,7 +1,7 @@
 ---
 title: Bölüm olarak tam sayılar
 source: content/F1-proofs/11-n-to-q/03-integer-pairs.md
-source_hash: "23936144"
+source_hash: "8bd6633d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ Tam sayıları ikili sınıfları olarak yazdığımızda her kural $\mathbb{N}$
 Sıfır bölen yokluğu: @prop:int-from-pairs önermesinin 1. maddesi gereğince her tam sayı, $m \in \mathbb{N}$ için $[(m, 0)]$ veya $[(0, m)]$ biçimindedir. @eq:nq-int-mul gereğince böyle iki sınıfın çarpımı $[(mn, 0)]$ veya $[(0, mn)]$ olur. Bu çarpım yalnızca $mn = 0$ ise 0'dır ve o zaman @prop:nq-mul-rules gereğince $m = 0$ veya $n = 0$ olur.
 
 Bir çarpımın görüntüsü: $[(m, 0)] \cdot [(n, 0)] = [(mn + 0, m \cdot 0 + 0 \cdot n)] = [(mn, 0)]$.
+:::
+
+::: lean prop:nq-int-rules
 :::
 
 Toplaması ve çarpması 1. ve 2. maddelere uyan bir kümeye değişmeli halka denir. 3. madde $\mathbb{Z}$'yi tamlık bölgesi yapar ve A1 bu yapıları inceler. Bundan sonra, 5. maddenin izin verdiği gibi, $m$ doğal sayısını $[(m, 0)]$ tam sayısıyla özdeşleştiririz. Tam sayıları $\dots, -2, -1, 0, 1, 2, \dots$ olarak yazarız ve ikilileri unuturuz.

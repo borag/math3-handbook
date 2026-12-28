@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/N10-dynamical-systems/11-ergodic-basics/notes.md
-source_hash: "862c081e"
+source_hash: "992dc6bb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Von Neumann, ortalama ergodik teoremi [@vonneumann1932a] üniter operatörlerin 
 
 ## Buradan nereye
 
-Bölüm 12, alanı koruyan dönüşümleri inceler. Bu dönüşümlerde alan integrali değişmezdir ve Poincaré'nin tekrarlaması geçerlidir. Ergodik teoremler ve ispatları, karıştırıcılık ve ölçülerin entropisi P3 ile N16'nın konusudur. Gauss dönüşümü, T1'de sürekli kesirlerin metrik teorisine götürür.
+Bölüm 12, alanı koruyan dönüşümleri inceler. Bu dönüşümlerde alan integrali değişmezdir ve Poincaré'nin tekrarlaması geçerlidir. Ergodik teoremler ve ispatları, karıştırıcılık ve ölçülerin entropisi N16'nın konusudur. Gauss dönüşümü, N16'nın Bölüm 6'sında sürekli kesirlerin metrik teorisine götürür.
 
 ## Başka kitaplar
 

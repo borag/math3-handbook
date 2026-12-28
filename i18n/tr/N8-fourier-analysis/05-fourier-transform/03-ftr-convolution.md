@@ -1,7 +1,7 @@
 ---
 title: "Evrişim, türevler ve azalma"
 source: content/N8-fourier-analysis/05-fourier-transform/03-ftr-convolution.md
-source_hash: "85b036b7"
+source_hash: "47a3b628"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $L^1(\mathbb{R}^n)$'de evrişimin birim elemanı yoktur. Her $f$ için $f * u = 
 
 $x$'e göre türev alma $2\pi i \xi_j$ ile çarpmaya, $x_j$ ile çarpma da $\xi$'ye göre türev almaya dönüşür. $\frac{\partial}{\partial x_j}$ yerine $\partial_j$ yazarız.
 
-::: proposition prop:ftr-derivative (Türevler ve momentler)
+::: proposition prop:ftr-derivative (Türevler ve momentler) {lean="none: this library has it only in one variable, not in every dimension"}
 $f \in L^1(\mathbb{R}^n)$ ve $1 \le j \le n$ olsun.
 
 1. $f$, $C^1$ ise ve $\partial_j f \in L^1(\mathbb{R}^n)$ ise $\widehat{\partial_j f}(\xi) = 2\pi i \xi_j \, \hat f(\xi)$ olur.
@@ -37,9 +37,6 @@ $$ \int_{\mathbb{R}} \partial_1 f(t, x') \, e^{-2\pi i t \xi_1} \, dt = 2\pi i \
 $e^{-2\pi i x' \cdot \xi'}$ ile çarpın ve $x'$ üzerinden integral alın.
 
 Madde 2. $f(x) e^{-2\pi i x \cdot \xi}$ ifadesinin $\xi_j$'ye göre türevi $-2\pi i x_j f(x) e^{-2\pi i x \cdot \xi}$'dir; modülü $2\pi |x_j f(x)|$'tir ve bu, $\xi$'ye bağlı olmayan integrallenebilir bir sınırdır. @thm:mct-parameter-derivative gereğince integral işareti altında türev alabiliriz. Türev $\hat g$'dir ve @thm:ftr-riemann-lebesgue gereğince süreklidir.
-:::
-
-::: lean prop:ftr-derivative
 :::
 
 İki maddeyi yinelemek, çoklu indisler için kuralları verir. $\alpha = (\alpha_1, \dots, \alpha_n)$ için $x^\alpha = x_1^{\alpha_1} \cdots x_n^{\alpha_n}$, $\partial^\alpha = \partial_1^{\alpha_1} \cdots \partial_n^{\alpha_n}$ ve $|\alpha| = \alpha_1 + \dots + \alpha_n$ yazın. $f$, $C^k$ ise ve $|\alpha| \le k$ için $\partial^\alpha f \in L^1$ ise şu geçerlidir:

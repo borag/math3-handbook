@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/D1-discrete-mathematics/15-probability/notes.md
-source_hash: "06cdf856"
+source_hash: "b11fff1e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ P. Erdős, Ramsey sayıları için alt sınırı 1947'de çizgeleri sayarak ispa
 
 ## Buradan nereye
 
-P1 Olasılık, olasılık uzaylarını genel olarak kurar: sonsuz sayıda sonuç ve yoğunluklar da buna dahildir. Büyük sayılar yasalarını ve merkezî limit teoremini ispatlar. İlk dört bölümü bu bölümün tanımlarını genelleştirir ve sonlu durum akılda tutulacak model olarak kalır. Bölüm 16, rastgele seçimler yapan algoritmaları çözümlemek için beklenen değerleri kullanır ve C2 Algoritmalar bunu sürdürür. D3 Çizge Teorisi rastgele çizgeleri ve olasılıksal yöntemi ikinci momentler ve silme yöntemiyle birlikte kullanır. P2 İstatistik ise Bayes kuralını bir çıkarım yöntemine dönüştürür.
+P1 Olasılık, olasılık uzaylarını genel olarak kurar: sonsuz sayıda sonuç ve yoğunluklar da buna dahildir. Büyük sayılar yasalarını ispatlar, merkezî limit teoremini de moment üreten fonksiyonu olan değişkenler için ispatlar. P3 Olasılık Teorisi bu teoremi varyansı sonlu olan her dağılım için ispatlar. P1'in ilk dört bölümü bu bölümün tanımlarını genelleştirir ve sonlu durum akılda tutulacak model olarak kalır. Bölüm 16, rastgele seçimler yapan algoritmaları çözümlemek için beklenen değerleri kullanır ve D12 Algoritmalar bunu sürdürür. D3 Çizge Teorisi rastgele çizgeleri ve olasılıksal yöntemi ikinci momentler ve silme yöntemiyle birlikte kullanır. P2 İstatistik ise Bayes kuralını bir çıkarım yöntemine dönüştürür.
 
 ## Başka kitaplar
 

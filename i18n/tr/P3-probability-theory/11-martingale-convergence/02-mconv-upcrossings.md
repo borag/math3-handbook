@@ -1,7 +1,7 @@
 ---
 title: Yukarı geçişler
 source: content/P3-probability-theory/11-martingale-convergence/02-mconv-upcrossings.md
-source_hash: "41c40caf"
+source_hash: "807ecaec"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ $$ (b - a) \, \mathbb{E}\big[U_n[a, b]\big] \le \mathbb{E}\big[(X_n - a)^+\big] 
 $Y_n = (X_n - a)^+$ olsun. $x \mapsto (x - a)^+$ fonksiyonu dışbükey ve azalmayandır, dolayısıyla $(Y_n)$ bir alt martingaldir (@prop:mart-convex). $X$ ancak ve ancak $Y = 0$ ise en çok $a$'dır ve ancak ve ancak $Y \ge b - a$ ise en az $b$'dir. Böylece $Y$ için $[0, b - a]$ aralığında aynı $\sigma_j, \tau_j$ zamanları ve aynı $H$ hisse sayısı geçerlidir. $Y$ için açık işlemin kazancı $Y_n - Y_{\sigma_j} = Y_n \ge 0$ olur. Bu yüzden $Y$ için @eq:mconv-strategy, $(H \cdot Y)_n \ge (b - a) U_n[a, b]$ verir.
 
 $1 - H$ süreci öngörülebilirdir ve değerleri $\{0, 1\}$ kümesindedir. Bu yüzden $((1 - H) \cdot Y)_n$, $0$'dan başlayan bir alt martingaldir (@thm:mart-transform) ve ortalaması $\ge 0$'dır. $(H \cdot Y)_n + ((1 - H) \cdot Y)_n = Y_n - Y_0$ olduğundan
-$$ (b - a) \, \mathbb{E}\big[U_n[a, b]\big] \le \mathbb{E}\big[(H \cdot Y)_n\big] \le \mathbb{E}[Y_n - Y_0] . \qquad \square $$
+$$ (b - a) \, \mathbb{E}\big[U_n[a, b]\big] \le \mathbb{E}\big[(H \cdot Y)_n\big] \le \mathbb{E}[Y_n - Y_0] . $$
 :::
 
 Bu eşitsizliğe **yukarı geçiş eşitsizliği** (upcrossing inequality) denir. Sınır yalnızca son nokta $X_n$'e bağlıdır. $a = 0$ ve $b = 2$ olan adil yürüyüş için $n = 100$'deki sınır, Bölüm 10'daki $7.9589$ değerinden $\frac12 \mathbb{E}[S_{100}^+] = \frac14 \mathbb{E}\lvert S_{100} \rvert = 1.9897$ olur. Go fonksiyonu `WalkUpcrossings`, $4$ tohumuyla $200\,000$ yürüyüş çalıştırır ve ortalamayı $1.9875$ bulur. Burada sınır bir eşitliktir. Yürüyüş $1$'lik adımlarla ilerler, bu yüzden $a$ ya da $b$'yi hiç aşmaz ve çift bir zamanda açık bir işlem $\le 0$ olan bir noktada biter. $[-2, 2]$ için ortalama $0.7445$'tir, sınır ise $\frac14 \big(\mathbb{E}[(S_{100} + 2)^+] - 2\big) = 0.7648$'dir. @fig:mconv-strategy ispatın iki tarafını $10\,000$ yürüyüş üzerinde gösterir: stratejinin kazançları ortalamada $0$ eder ve yukarı geçişlerin ortalama sayısı her $n$ için sınırın altında kalır.

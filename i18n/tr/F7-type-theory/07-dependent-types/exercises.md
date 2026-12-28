@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F7-type-theory/07-dependent-types/exercises.md
-source_hash: "9f5c06c9"
+source_hash: "e82ae243"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,11 @@ F sistemini, $F\omega$ sistemini (tip operatörlü F sistemi) ve LF mantıksal �
 :::
 
 ::: exercise exr:dept-conversion {level=2}
-@eq:dept-infer ve @eq:dept-check kurallarıyla $\mathrm{cons}\,(\mathrm{succ}\,\mathrm{zero})\,\mathrm{zero}\,(\mathrm{cons}\,\mathrm{zero}\,\mathrm{zero}\,\mathrm{nil})$ teriminin $\mathrm{Vec}\,((\lambda m.\,\mathrm{succ}\,m : \mathrm{Nat} \to \mathrm{Nat})\,(\mathrm{succ}\,\mathrm{zero}))$ tipine karşı denetlendiğini gösterin. İki tip yazıldığı biçimde hangi kip değişiminde birbirinden farklıdır?
+Bu alıştırmada @eq:dept-infer ve @eq:dept-check kurallarını kullanın. Şu terimi ele alın:
+
+$$ \mathrm{cons}\,(\mathrm{succ}\,\mathrm{zero})\,\mathrm{zero}\,(\mathrm{cons}\,\mathrm{zero}\,\mathrm{zero}\,\mathrm{nil}) $$
+
+Bu terimin $\mathrm{Vec}\,((\lambda m.\,\mathrm{succ}\,m : \mathrm{Nat} \to \mathrm{Nat})\,(\mathrm{succ}\,\mathrm{zero}))$ tipine karşı denetlendiğini gösterin. İki tip yazıldığı biçimde hangi kip değişiminde birbirinden farklıdır?
 :::
 
 ::: exercise exr:dept-exists-snd {level=2}

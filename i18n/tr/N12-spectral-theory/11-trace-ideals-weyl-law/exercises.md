@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N12-spectral-theory/11-trace-ideals-weyl-law/exercises.md
-source_hash: "5fb17394"
+source_hash: "ea08a6e7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -67,6 +67,7 @@ $U = \{(x, y) \in \mathbb{R}^2 : |y| < e^{-x^2}\}$ olsun. $|U| = 2\sqrt\pi$ ve $
 ::: exercise exr:trid-polygon {level=4 source=kac1966}
 Kac [@kac1966], açıları $\alpha_1, \ldots, \alpha_m$ olan bir $U$ çokgeni için şunu bildirir:
 $$ \operatorname{tr} e^{t\Delta_U} = \frac{|U|}{4\pi t} - \frac{|\partial U|}{8\sqrt{\pi t}} + \sum_i \frac{\pi^2 - \alpha_i^2}{24\pi\alpha_i} + o(1) . $$
+
 1. Kenarı $\pi$ olan kare için sabit terimi @eq:trid-square-trace ile kontrol edin.
 2. $0 < y < x < \pi$ üçgeninin Dirichlet özdeğerleri, $j > k \ge 1$ olan $j^2 + k^2$ sayılarıdır. Isı izini @eq:trid-square-trace eşitliğinden $o(1)$ farkıyla hesaplayın ve formülün üç terimini de, $\frac38$ sabitiyle, kontrol edin.
 3. Bütün üçgenler arasında sabit terimin, $\frac13$ olduğu eşkenar üçgende en küçük olduğunu gösterin.
@@ -74,6 +75,7 @@ $$ \operatorname{tr} e^{t\Delta_U} = \frac{|U|}{4\pi t} - \frac{|\partial U|}{8\
 
 ::: exercise exr:trid-liyau1983 {level=4 source=liyau1983}
 Li ve Yau [@liyau1983], @eq:trid-li-yau eşitsizliğini $\frac1N \sum_{k \le N} \lambda_k \ge \frac{n}{n + 2} C_n (N/|U|)^{2/n}$ biçiminde ispatladı.
+
 1. $C_n$'yi bulun ve onun, $\lambda_N$ için Weyl yasasının sabiti olduğunu gösterin.
 2. Sol tarafı $\max_N (N\lambda - \sum_{k \le N} \lambda_k)$ olarak yazarak, @eq:trid-li-yau eşitsizliğinin $\sum_k (\lambda - \lambda_k)_+ \le \frac{2}{n + 2} \omega_n |U| \lambda^{1 + n/2} / (2\pi)^n$ Berezin eşitsizliğini gerektirdiğini gösterin.
 3. Verilen $N$ için $\lambda$'yı seçerek karşıtını gösterin.

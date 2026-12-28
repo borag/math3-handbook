@@ -1,7 +1,7 @@
 ---
 title: Alan sınıfları
 source: content/D14-computational-complexity/03-space-complexity/02-spcx-classes.md
-source_hash: "679fc84c"
+source_hash: "60cfceee"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: definition def:spcx-space (Alan) {lean="none: Mathlib does not count the cells of such machines"}
 $S \colon \mathbb{N} \to \mathbb{N}$, $S(n) \geq 1$ koşulunu sağlayan bir fonksiyon olsun. Tahminli ya da tahminsiz bir makine, her $n$ uzunluğundaki her girdi için her yolu duruyorsa ve her yolu çalışma şeritlerinde, bütün şeritler birlikte sayıldığında, en çok $S(n)$ hücreyi ziyaret ediyorsa *$S$ alanı kullanır*. Girdi şeridinin hücreleri sayılmaz. Makinenin bir çıktı şeridi varsa onun hücreleri de sayılmaz, çünkü makine onları yeniden okuyamaz.
 
-$\mathrm{SPACE}(S)$ [[space-class|**alan sınıfı**]] (space class), deterministik bir makinenin bir $c$ sabiti için $c \, S$ alanında karar verdiği bütün kümelerin sınıfıdır. Nondeterministik makineler için bu sınıf $\mathrm{NSPACE}(S)$ olur.
+$\mathrm{SPACE}(S)$ **alan sınıfı** (space class), deterministik bir makinenin bir $c$ sabiti için $c \, S$ alanında karar verdiği bütün kümelerin sınıfıdır. Nondeterministik makineler için bu sınıf $\mathrm{NSPACE}(S)$ olur.
 :::
 
 Nondeterministik bir makine, yollarından en az biri kabul ediyorsa kabul eder (@def:tihi-ntime).
@@ -26,7 +26,7 @@ $A = \{ 0^a 1^a : a \geq 0 \}$ olsun. $R$ makinesi girdiyi bir kez okur. Çalı�
 
 ## Konfigürasyonlar
 
-Bir makine belli bir anda ne bilir? Bunun tamamı bir *konfigürasyon* içindedir: durum, çalışma şeritlerinin içerikleri ve bütün kafaların konumları. Girdi bunun bir parçası değildir, çünkü değişmez. Makinenin bir çıktı şeridi varsa onun içeriği ve kafası da bunun parçası değildir, çünkü makine onları okuyamaz. Bir $x$ girdisi için konfigürasyonlar bir yönlü çizgenin köşeleridir. Bu çizgeye makinenin $x$ üzerindeki [[configuration-graph|**konfigürasyon çizgesi**]] (graph of configurations) denir. Bir adım $C$'den $D$'ye götürüyorsa $C$'den $D$'ye bir ayrıt gider. Bir makine $x$'i ancak ve ancak bu çizgede başlangıç konfigürasyonundan kabul eden bir konfigürasyona bir yol varsa kabul eder. @fig:spcx-configurations böyle bir çizgenin bir parçasını gösterir.
+Bir makine belli bir anda ne bilir? Bunun tamamı bir *konfigürasyon* içindedir: durum, çalışma şeritlerinin içerikleri ve bütün kafaların konumları. Girdi bunun bir parçası değildir, çünkü değişmez. Makinenin bir çıktı şeridi varsa onun içeriği ve kafası da bunun parçası değildir, çünkü makine onları okuyamaz. Bir $x$ girdisi için konfigürasyonlar bir yönlü çizgenin köşeleridir. Bu çizgeye makinenin $x$ üzerindeki **konfigürasyon çizgesi** (graph of configurations) denir. Bir adım $C$'den $D$'ye götürüyorsa $C$'den $D$'ye bir ayrıt gider. Bir makine $x$'i ancak ve ancak bu çizgede başlangıç konfigürasyonundan kabul eden bir konfigürasyona bir yol varsa kabul eder. @fig:spcx-configurations böyle bir çizgenin bir parçasını gösterir.
 
 ::: figure fig:spcx-configurations {fig=d14-spcx-configurations width=0.95}
 @ex:spcx-two-blocks içindeki $R$ makinesinin $0011$ girdisi üzerindeki konfigürasyon çizgesi. Her kutuda durum, girdi kafasının konumu ve kafasının bulunduğu hücre çerçeve içine alınmış çalışma şeridi vardır. Son konfigürasyon kabul eder. Gri kutular, $R$'nin başlangıcından hiçbir zaman ulaşmadığı konfigürasyonlardır.
@@ -56,7 +56,7 @@ $S(n) \geq \log n$ için $n + 2$ çarpanı en çok $2^{2 S(n) + 1}$'dir ve o zam
 Bölüm 1, bir makineyi zamanında durdurmak için bir saat kullandı. Alan için makinenin kaç hücre kullanabileceğini bilmesi gerekir.
 
 ::: definition def:spcx-constructible (Alanda kurulabilir fonksiyon) {lean="none: Mathlib has no such bounds"}
-$S(n) \geq 1$ koşulunu sağlayan bir $S \colon \mathbb{N} \to \mathbb{N}$ fonksiyonu verilsin. Deterministik bir makine her $x$ girdisi üzerinde aşağıdakini yapıyorsa $S$'ye [[space-constructible-function|**alanda kurulabilir fonksiyon**]] (space-constructible function) denir. Makine birinci çalışma şeridine $1^{S(|x|)}$ kelimesini yazar, bir $c$ sabiti için en çok $c \, S(|x|)$ hücre ziyaret eder ve durur.
+$S(n) \geq 1$ koşulunu sağlayan bir $S \colon \mathbb{N} \to \mathbb{N}$ fonksiyonu verilsin. Deterministik bir makine her $x$ girdisi üzerinde aşağıdakini yapıyorsa $S$'ye **alanda kurulabilir fonksiyon** (space-constructible function) denir. Makine birinci çalışma şeridine $1^{S(|x|)}$ kelimesini yazar, bir $c$ sabiti için en çok $c \, S(|x|)$ hücre ziyaret eder ve durur.
 :::
 
 $\operatorname{bin}(S(n))$'yi $O(S(n))$ alanında hesaplamak yeterlidir. Sonra makine bu ikili yazılıştan, $0$ olana kadar $1$ çıkarır ve her seferinde bir $1$ yazar. Örneğin bir sayaç, makine girdiyi okurken $\ell(n)$ basamaklı $\operatorname{bin}(n)$'yi bulur. Demek ki $\ell(n)$ alanda kurulabilir. Aynısı, $0$ yerine $1$ alınarak, $n^k$, $\ell(n)^k$ ve $\lceil \sqrt n \, \rceil$ için de geçerlidir, çünkü $\operatorname{bin}(n)$ ile yapılan kısa hesaplar bunların ikili yazılışlarını verir. $\log n$'ye de alanda kurulabilir deriz ve bununla aynı mertebeden olan $\ell(n)$'yi kastederiz.
@@ -97,7 +97,7 @@ Listede, uzunluğu $m + 1$ olan en çok $2^m$ kayıt vardır. Makine her kayıt 
 :::
 
 ::: definition def:spcx-classes (L, NL ve PSPACE sınıfları) {lean="none: Mathlib has no space classes"}
-[[complexity-class-l|**L sınıfı**]] (class L) $\mathrm{L} = \mathrm{SPACE}(\log n)$ sınıfıdır ve [[complexity-class-nl|**NL sınıfı**]] (class NL) $\mathrm{NL} = \mathrm{NSPACE}(\log n)$ sınıfıdır. [[complexity-class-pspace|**PSPACE sınıfı**]] (class PSPACE) şudur:
+**L sınıfı** (class L) $\mathrm{L} = \mathrm{SPACE}(\log n)$ sınıfıdır ve **NL sınıfı** (class NL) $\mathrm{NL} = \mathrm{NSPACE}(\log n)$ sınıfıdır. **PSPACE sınıfı** (class PSPACE) şudur:
 $$ \mathrm{PSPACE} = \bigcup_{k \geq 1} \mathrm{SPACE}(n^k) , \qquad \text{ve} \quad \mathrm{NPSPACE} = \bigcup_{k \geq 1} \mathrm{NSPACE}(n^k) . $$
 :::
 

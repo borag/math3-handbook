@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/N13-harmonic-analysis/00-front/01-n13-how-to-use.md
-source_hash: "06af1073"
+source_hash: "9d5b1273"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Her bölüm aynı parçalardan oluşur.
 3. Ön koşullar: bölümün kullandığı, bu kitabın ve önceki kitapların bölümleri.
 4. Kısımlar. Bunlarda tanımlar, tam ispatlı teoremler ve çözülmüş örnekler vardır. Bir teorem bir uç noktada yanlışsa aynı kısımdaki bir örnek bunu gösterir. Uzun bir ispat, sözle anlatılan planıyla başlar. “Dikkat” adlı bir kutu, kolayca yapılabilecek bir hatayı belirtir.
 5. Algoritmalar. Her bölüm, Go dilinde programlarla algoritmalar verir. Örnekler, bir tablonun maksimal fonksiyonunun doğrusal zamanda hesaplanması, bir matrisin $\ell^p$'den $\ell^q$'ya normu ve ince üçgenlerin bir birleşiminin kesin alanıdır. Programlar, kitabın kaynağındaki `examples/N13` klasöründedir ve sayılarını kesin değerlerle karşılaştıran testler içerir.
-6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de Plancherel teoremi, Bölüm 2'nin üç doğru teoremi ve Bölüm 1'in Besicovitch örtü teoremi vardır. İnterpolasyon teoremi ve $L^p$ üzerinde tekil integral yoktur, dolayısıyla bu kitabın teoremlerinin çoğu hâlâ formal bir ispat beklemektedir. Her bölümde Lean ile tek bir alıştırma vardır. Lean'in nasıl okunacağını F1, Bölüm 12 öğretir.
+6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de Plancherel teoremi, Bölüm 2'nin üç doğru teoremi ve Bölüm 1'in Besicovitch örtü teoremi vardır. İnterpolasyon teoremi ve $L^p$ üzerinde tekil integral yoktur, dolayısıyla bu kitabın teoremlerinin çoğu hâlâ formal bir ispat beklemektedir. Her bölümde Lean ile tek bir alıştırma vardır. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Lean'in nasıl okunacağını F1, Kısım 1.6'dan başlayarak öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevaplar bölümün sonundadır.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Bir özet.

@@ -1,7 +1,7 @@
 ---
 title: Schwarz teoremi
 source: content/N2-multivariable-calculus/06-higher-derivatives/02-hder-schwarz.md
-source_hash: "453363d6"
+source_hash: "0eeb2d7a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $S(h, k)$ çift farkı. $f$ değerleri $(a + h, b + k)$ ve $(a, b)$ köşelerind
 
 Dört terimi sütunlara göre gruplayın. $g(x) = f(x, b + k) - f(x, b)$ ile $S(h, k) = g(a + h) - g(a)$ elde ederiz. Bu, bir $y$ farkının $x$ yönündeki farkıdır. Şimdi satırlara göre gruplayın. $q(y) = f(a + h, y) - f(a, y)$ ile $S(h, k) = q(b + k) - q(b)$ elde ederiz. Bu da bir $x$ farkının $y$ yönündeki farkıdır. $hk$ ile bölündüğünde, limitler iyi davranırsa birinci biçim $f_{xy}$'ye, ikinci biçim $f_{yx}$'e yakınsar. Teorem, bunun ne zaman olduğunu söyler.
 
-::: theorem thm:schwarz (Schwarz teoremi)
+::: theorem thm:schwarz (Schwarz teoremi) {lean="none: this library has it only for a function whose derivative is differentiable at the point, which is a stronger condition"}
 $U \subseteq \mathbb{R}^2$ açık küme olsun, $f \colon U \to \mathbb{R}$ olsun ve $(a, b) \in U$ olsun. $f_x$, $f_y$, $f_{xy}$ ve $f_{yx}$ kısmi türevlerinin $U$ üzerinde var olduğunu ve $f_{xy}$ ile $f_{yx}$'in $(a, b)$ noktasında sürekli olduğunu varsayın. O zaman
 $$ f_{xy}(a, b) = f_{yx}(a, b) . $$
 :::
@@ -31,9 +31,6 @@ $$ S(h, k) = hk \, f_{xy}(\xi, \eta) . $$
 İkinci gruplama aynı biçimde, dikdörtgenin $S(h, k) = hk \, f_{yx}(\xi', \eta')$ koşulunu sağlayan bir $(\xi', \eta')$ noktasını verir. Böylece
 $$ f_{xy}(\xi, \eta) = f_{yx}(\xi', \eta') . $$
 Şimdi $h = k \to 0$ alın. İki nokta da köşeleri $(a, b)$ ve $(a + h, b + k)$ olan dikdörtgenin içinde kaldığı için $(a, b)$'ye yakınsar. $f_{xy}$ ve $f_{yx}$ fonksiyonları $(a, b)$ noktasında sürekli olduğundan sol taraf $f_{xy}(a, b)$'ye, sağ taraf $f_{yx}(a, b)$'ye yakınsar. Demek ki iki limit eşittir.
-:::
-
-::: lean thm:schwarz
 :::
 
 $n$ değişkenli durumda iki koordinat $x$ ve $y$ rollerini oynar, diğerleri sabit kalır. Böylece teorem, her iki karışık kısmi türev $\mathbf{a}$ noktasında sürekli olduğunda $\partial_j \partial_i f(\mathbf{a}) = \partial_i \partial_j f(\mathbf{a})$ eşitliğini verir.

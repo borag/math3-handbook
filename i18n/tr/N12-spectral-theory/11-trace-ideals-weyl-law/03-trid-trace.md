@@ -1,7 +1,7 @@
 ---
 title: "İz"
 source: content/N12-spectral-theory/11-trace-ideals-weyl-law/03-trid-trace.md
-source_hash: "656a0bff"
+source_hash: "a4e4591f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,7 @@ Bu, $r = 1$ ile @thm:trid-holder teoreminden, @thm:trid-ideal teoreminden ve $|\
 
 ::: theorem thm:trid-duality (Dualite)
 $B$ için $\ell_B(A) = \operatorname{tr}(AB)$ olsun.
+
 1. $1 < p < \infty$ ve $\frac1p + \frac1q = 1$ olsun. O zaman $B \mapsto \ell_B$, $\mathcal{S}_q$'dan $\mathcal{S}_p$'nin dualinin üzerine bir izometrik izomorfizmadır.
 2. $B \mapsto \ell_B$, $B(\mathcal{H})$'den $\mathcal{S}_1$'in dualinin üzerine bir izometrik izomorfizmadır.
 3. $B \mapsto \ell_B$, $\mathcal{S}_1$'den $\mathcal{S}_\infty$'un dualinin üzerine bir izometrik izomorfizmadır.

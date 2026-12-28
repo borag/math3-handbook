@@ -1,7 +1,7 @@
 ---
 title: Sonraki adım
 source: content/F1-proofs/99-back/02-f1-where-next.md
-source_hash: "c1b115cb"
+source_hash: "c2533915"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,15 +18,15 @@ D1 sayar. Bölüm 5'in fonksiyonlarından, Bölüm 7'nin tümevarımından ve bi
 
 ## T1 Temel Sayı Teorisi
 
-Bölüm 9; denkliklerle, Fermat ve Euler teoremleriyle, Çin kalan teoremiyle ve RSA ile bitti. T1 bir asal modülünde hangi sayıların kare olduğunu, hangi asal sayıların iki karenin toplamı olduğunu ve hangi denklemlerin tam sayı çözümü bulunduğunu sorar. Dönüm noktası, Bölüm 4'ündeki, iki ispatıyla birlikte verilen karesel karşılıklılık yasasıdır. Bölüm 11'i büyük sayıların asal olup olmadığını test eder ve onları çarpanlara ayırır; RSA'nın güvenliğinin dayandığı soru budur. T1 en çok Bölüm 8 ve 9'u, bunların yanında Bölüm 3, 6 ve 7'yi ve Kısım 10.2'nin güvercin yuvası ilkesini kullanır. Okul kitaplarından S15'i ve S23'ün Bölüm 10'unu da kullanır. T4 Eliptik Eğriler T1'den başlar ve yazılmıştır. T2 Cebirsel Sayı Teorisi ve T3 Analitik Sayı Teorisi ondan başlayacaktır ve henüz yazılmamıştır.
+Bölüm 9; denkliklerle, Fermat ve Euler teoremleriyle, Çin kalan teoremiyle ve RSA ile bitti. T1 bir asal modülünde hangi sayıların kare olduğunu, hangi asal sayıların iki karenin toplamı olduğunu ve hangi denklemlerin tam sayı çözümü bulunduğunu sorar. Dönüm noktası, Bölüm 4'ündeki, iki ispatıyla birlikte verilen karesel karşılıklılık yasasıdır. Bölüm 11'i büyük sayıların asal olup olmadığını test eder ve onları çarpanlara ayırır; RSA'nın güvenliğinin dayandığı soru budur. T1 en çok Bölüm 8 ve 9'u, bunların yanında Bölüm 3, 6 ve 7'yi ve Kısım 10.2'nin güvercin yuvası ilkesini kullanır. Okul kitaplarından S15'i ve S23'ün Bölüm 10'unu da kullanır. T2 Cebirsel Sayı Teorisi, T3 Analitik Sayı Teorisi ve T4 Eliptik Eğriler T1'den başlar ve üçü de yazılmıştır.
 
 ## F2 Mantık
 
-Bölüm 1 ve 2, doğruluk tablolarını ve niceleyicileri araç olarak kullandı. F2 onları inceleme nesnesi yapar. Formülleri, ispatları ve yapıları tanımlar ve her yapıda doğru olan bir formülün ne zaman bir ispatı olduğunu sorar. Dönüm noktası, Bölüm 7'sindeki Gödel'in tamlık teoremidir; kompaktlık teoremi ve Löwenheim-Skolem teoremleri Bölüm 8'indedir. Bölüm 10'u, bu kitabın Kısım 11.1'indeki tümevarım aksiyomunu onun birinci mertebeden biçimiyle karşılaştırır ve Peano aritmetiğinin, $\mathbb{N}$'ye izomorf olmayan modellerini inceler. Son bölümü eksiklik teoremlerini ifade eder. F2 en çok Bölüm 1, 2, 7, 10 ve 11'i kullanır. F5 Hesaplanabilirlik ve F7 Tip Teorisi F2'den başlar ve yazılmıştır; F7, F4 Biçimsel Matematik'i de gerektirir. F8 Model Teorisi, F9 Zorlama ve F10 Topos Teorisi F2'den başlayacaktır ve henüz yazılmamıştır.
+Bölüm 1 ve 2, doğruluk tablolarını ve niceleyicileri araç olarak kullandı. F2 onları inceleme nesnesi yapar. Formülleri, ispatları ve yapıları tanımlar ve her yapıda doğru olan bir formülün ne zaman bir ispatı olduğunu sorar. Dönüm noktası, Bölüm 7'sindeki Gödel'in tamlık teoremidir; kompaktlık teoremi ve Löwenheim-Skolem teoremleri Bölüm 8'indedir. Bölüm 10'u, bu kitabın Kısım 11.1'indeki tümevarım aksiyomunu onun birinci mertebeden biçimiyle karşılaştırır ve Peano aritmetiğinin, $\mathbb{N}$'ye izomorf olmayan modellerini inceler. Son bölümü eksiklik teoremlerini ifade eder. F2 en çok Bölüm 1, 2, 7, 10 ve 11'i kullanır. F5 Hesaplanabilirlik ve F7 Tip Teorisi F2'den başlar ve yazılmıştır; F7, F4 Biçimsel Matematik'i de gerektirir. F8 Model Teorisi ve F9 Zorlama da F2'den başlar ve yazılmıştır; F9, G1 Topoloji'yi de gerektirir. F10 Topos Teorisi, F2'den ve F6 Kategori Teorisi'nden başlayacaktır ve henüz yazılmamıştır.
 
 ## F3 Kümeler Teorisi
 
-Kısım 4.7, kendi kendisinin elemanı olmayan bütün kümelerin kümesinin bir çelişkiye götürdüğünü gösterdi. F3 bu paradokstan başlar ve ondan kaçınan Zermelo ve Fraenkel aksiyomlarını verir. Doğal sayıları ve ordinalleri bu aksiyomların içinde kurar. Kardinaller üzerine Bölüm 6'sı, bu kitabın Bölüm 10'undan, Schröder-Bernstein teoremi ve Cantor teoremiyle başlar. Bölüm 7'si, Kısım 10.8'in seçim aksiyomunun Zorn lemmasına ve iyi sıralama teoremine denk olduğunu ispatlar. Dönüm noktası sonsuz kardinallerin aritmetiğidir: her sonsuz $\kappa$ kardinali için $\kappa \cdot \kappa = \kappa$ ve $2^{\aleph_0} \ne \aleph_\omega$ olduğunu gösteren König teoremi. F3 en çok Bölüm 4 ile 7 arasını, 10 ve 11'i kullanır; Lean kısımları ise Bölüm 12'yi kullanır. G1 Topoloji, F3'ten ve N3 Gerçek Analiz'den başlar ve yazılmıştır. F8 Model Teorisi, F3'ten ve F2'den başlayacaktır ve henüz yazılmamıştır.
+Kısım 4.7, kendi kendisinin elemanı olmayan bütün kümelerin kümesinin bir çelişkiye götürdüğünü gösterdi. F3 bu paradokstan başlar ve ondan kaçınan Zermelo ve Fraenkel aksiyomlarını verir. Doğal sayıları ve ordinalleri bu aksiyomların içinde kurar. Kardinaller üzerine Bölüm 6'sı, bu kitabın Bölüm 10'undan, Schröder-Bernstein teoremi ve Cantor teoremiyle başlar. Bölüm 7'si, Kısım 10.8'in seçim aksiyomunun Zorn lemmasına ve iyi sıralama teoremine denk olduğunu ispatlar. Dönüm noktası sonsuz kardinallerin aritmetiğidir: her sonsuz $\kappa$ kardinali için $\kappa \cdot \kappa = \kappa$ ve $2^{\aleph_0} \ne \aleph_\omega$ olduğunu gösteren König teoremi. F3 en çok Bölüm 4 ile 7 arasını, 10 ve 11'i kullanır; Lean kısımları ise Bölüm 12'yi kullanır. G1 Topoloji, F3'ten ve N3 Gerçek Analiz'den başlar ve yazılmıştır. F8 Model Teorisi, F3'ten, F2'den ve A5 Galois Teorisi'nden başlar ve yazılmıştır.
 
 ## A3 Gruplar ve F4 Biçimsel Matematik
 

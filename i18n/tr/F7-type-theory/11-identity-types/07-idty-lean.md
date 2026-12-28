@@ -1,7 +1,7 @@
 ---
 title: "Univalence ve Lean"
 source: content/F7-type-theory/11-identity-types/07-idty-lean.md
-source_hash: "e4db8c0b"
+source_hash: "95c984ce"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Kısım 11.6, `Bool` tipinden kendisine giden iki denkliği saymıştı. Mathlib
 :::
 
 ::: proof
-İki denklik, fonksiyonları her noktada aynı değeri verdiğinde eşittir. Bu, `Equiv.ext` ile gösterilir. Bir `e` denkliği birebir olduğundan `e true` ile `e false` farklıdır. Bu iki değerin dört durumundan geriye ikisi kalır. `e true = true` ve `e false = false` ise `e`, her iki noktada birim fonksiyonla aynı değeri verir. `e true = false` ve `e false = true` ise `e`, `not` ile aynı değeri verir. Bu ikisi `true` noktasında farklı değerler aldığından birbirinden farklıdır. ∎
+İki denklik, fonksiyonları her noktada aynı değeri verdiğinde eşittir. Bu, `Equiv.ext` ile gösterilir. Bir `e` denkliği birebir olduğundan `e true` ile `e false` farklıdır. Bu iki değerin dört durumundan geriye ikisi kalır. `e true = true` ve `e false = false` ise `e`, her iki noktada birim fonksiyonla aynı değeri verir. `e true = false` ve `e false = true` ise `e`, `not` ile aynı değeri verir. Bu ikisi `true` noktasında farklı değerler aldığından birbirinden farklıdır.
 :::
 
 ::: lean prop:idty-bool-equivs
@@ -55,8 +55,6 @@ theorem not_univalence_bool (ua : (Bool ≃ Bool) → Bool = Bool)
     (h : ∀ e, Equiv.cast (ua e) = e) : False :=
   refl_ne_not ((proof_irrel (ua notEquiv) rfl ▸ h notEquiv : Equiv.cast rfl = notEquiv))
 ```
-
-∎
 :::
 
 ::: lean thm:idty-not-lean

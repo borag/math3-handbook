@@ -1,7 +1,7 @@
 ---
 title: Peano aksiyomları ve özyineleme teoremi
 source: content/F1-proofs/11-n-to-q/01-peano-axioms.md
-source_hash: "cd7017b0"
+source_hash: "01e797e4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Bir $z \in P$ elemanı ve bir $s \colon P \to P$ fonksiyonu olan ve şu özellik
 3. bir $S \subseteq P$ kümesi $z$'yi içeriyorsa ve $n$'yi içerdiğinde her seferinde $s(n)$'yi de içeriyorsa, $S = P$ olur.
 
 $z$'ye sistemin başlangıcı, $s$'ye ardıl fonksiyonu denir. 3. özellik tümevarım aksiyomudur.
+:::
+
+::: lean def:peano-system
 :::
 
 0 başlangıcı ve $n \mapsto n + 1$ fonksiyonuyla $\mathbb{N}$ kümesi bir Peano sistemidir: üç özellik, @def:natural-numbers içindeki 3., 2. ve 4. özelliklerdir. Başka adlı başka kümeler de Peano sistemidir. 0 başlangıçlı ve $n \mapsto n + 2$ adımlı çift sayılar $\{0, 2, 4, \dots\}$ bir sistem oluşturur. 1 başlangıçlı ve $n \mapsto n + 1$ adımlı $\{1, 2, 3, \dots\}$ sayıları da öyledir. Her durumda resim, @fig:peano-chain içindeki (a) satırının zinciridir: ilk bir nokta, sonraki noktaya giden bir ok ve sonsuza dek böyle devam eden noktalar.
@@ -56,6 +59,9 @@ Bölüm 7, dizileri özyineleme ile tanımladı ve her özyinelemenin en çok bi
 ::: theorem thm:recursion-theorem (Özyineleme teoremi)
 $(\mathbb{N}, 0, s)$ bir Peano sistemi olsun. $X$ bir küme, $a \in X$ ve $g \colon X \to X$ bir fonksiyon olsun. O zaman şu koşulu sağlayan tek bir $f \colon \mathbb{N} \to X$ fonksiyonu vardır:
 $$ f(0) = a \quad \text{ve} \quad f(s(n)) = g(f(n)) \text{ şu değerlerin her biri için: } n \in \mathbb{N} . $$ {#eq:nq-recursion}
+:::
+
+::: lean thm:recursion-theorem
 :::
 
 İspatın fikri, $f$'nin grafiğini uyması gereken iki kuralla tarif etmek ve bu kurallara uyan en küçük kümeyi almaktır. Bir $R \subseteq \mathbb{N} \times X$ kümesine, şu koşullarda kapalı diyelim:

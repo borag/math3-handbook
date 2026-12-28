@@ -1,14 +1,14 @@
 ---
 title: "Kurallar"
 source: content/F7-type-theory/09-inductive-constructions/02-cic-rules.md
-source_hash: "b96e715d"
+source_hash: "2b2fb2e2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Hesabın bir yargısının solunda iki parça vardır. $\Gamma$ bağlamı, Bölüm 7'deki gibi yerel değişkenleri tutar. Global ortam ise sabitleri, tipleriyle birlikte ve bir tanım söz konusuysa değeriyle birlikte tutar.
 
-::: definition def:cic-environment (Global ortam)
+::: definition def:cic-environment (Global ortam) {lean="none: this library has only environments for a fragment with Nat built in, not inductive declarations"}
 Bir **global ortam** (global environment) $\mathcal{E}$, her biri üç türden birine ait olan sonlu bir bildirim listesidir:
 
 1. bir aksiyom $c : A$;
@@ -18,12 +18,9 @@ Bir **global ortam** (global environment) $\mathcal{E}$, her biri üç türden b
 Bir ad en çok bir kez bildirilir ve her bildirim yalnızca kendinden önce bildirilen sabitleri kullanır. Her bildirim için kendinden önceki ortamda $A$ bir tip ve $t : A$ olduğunda, ayrıca her tümevarımsal bildirim orada @def:cic-inductive içindeki koşulları sağladığında ortam iyi biçimlidir.
 :::
 
-::: lean def:cic-environment
-:::
-
 Bir ortamın sabitlerinin tipleri kapalıdır, bu yüzden bir sabit her bağlamda kullanılabilir. Bir $c : A := t$ tanımı, $c \to_\delta t$ δ-adımını verir.
 
-::: definition def:cic-judgement (Kurallar)
+::: definition def:cic-judgement (Kurallar) {lean="none: this library has only a fragment with simple types, not the sorts and the dependent types of the book"}
 Sıralar, $u = 0, 1, 2, \dots$ için $\mathrm{Sort}\,u$ biçimindedir; burada $\mathrm{Prop} = \mathrm{Sort}\,0$ ve $\mathrm{Type}\,u = \mathrm{Sort}\,(u+1)$ olur. $\mathrm{imax}(u, 0) = 0$ ve $v > 0$ için $\mathrm{imax}(u, v) = \max(u, v)$ olsun. Terimler, sabitler eklenmiş hâliyle @def:dept-pts içindeki terimlerdir:
 $$ t ::= x \mid c \mid \mathrm{Sort}\,u \mid \Pi x{:}t.t \mid \lambda x{:}t.t \mid t\,t. $$
 $\mathcal{E}; \Gamma \vdash t : A$ yargısı şu kurallarla verilir:
@@ -36,9 +33,6 @@ Burada $\mathcal{E}$ iyi biçimlidir, $\Gamma$ $\mathcal{E}$ içinde iyi biçiml
 2. $\mathcal{E}$'nin her $c : A := t$ tanımı için $c \to_\delta t$ δ-adımları;
 3. @def:indt-recursor içindeki gibi, $\mathcal{E}$'nin özyineleyicilerinin ι-adımları;
 4. $x$, $f$ içinde serbest olmadığında $\lambda x{:}A.f\,x \equiv f$ η-denklemleri.
-:::
-
-::: lean def:cic-judgement
 :::
 
 Sıralar, Π, λ ve uygulama için kurallar, $\mathrm{Sort}\,u$ sıraları, $\mathrm{Sort}\,u : \mathrm{Sort}\,(u+1)$ aksiyomları ve $(u, v, \mathrm{imax}(u, v))$ kurallarıyla verilen saf tip sisteminin kurallarıdır. Π kuralının iki durumu vardır. $B$ bir önermeyse $v = 0$ olur ve $A$'nın sırası ne olursa olsun $\Pi x{:}A.B$ de bir önermedir: bu, `Prop`'un impredikatifliğidir ve yapılar hesabındaki $(\square, *)$ kuralıdır. Aksi hâlde düzey maksimumdur ve `Prop`'un üstündeki hiyerarşi predikatiftir: $\Pi x{:}\mathrm{Type}.\,x$ ifadesinin tipi $\mathrm{Type}$ değil, $\mathrm{Type}\,1$'dir. $\mathrm{Sort}\,u : \mathrm{Sort}\,u$ aksiyomu, Bölüm 10'da kurulan Girard paradoksunu verirdi.

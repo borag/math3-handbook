@@ -1,7 +1,7 @@
 ---
 title: Kombinatoryal sınıflar
 source: content/D2-combinatorics/07-symbolic-method/01-smb-classes.md
-source_hash: "87553fd8"
+source_hash: "f66c25ca"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,16 +40,13 @@ Toplamdaki kopyalar, sınıflar ortak nesneler içerdiğinde önem kazanır. Ör
 İki sınıfın çarpımı. $\mathcal{A}$ sınıfının 1 büyüklüğünde bir, 2 büyüklüğünde iki nesnesi vardır ve bunlar tek renkle boyanmıştır. $\mathcal{B}$ sınıfının 1 büyüklüğünde bir, 3 büyüklüğünde bir nesnesi vardır ve bunlar başka bir renktedir. Izgara bütün ikilileri, her birinin $\lvert \alpha \rvert + \lvert \beta \rvert$ büyüklüğüyle gösterir ve 4 büyüklüğündeki ikililer kutu içine alınmıştır.
 :::
 
-::: theorem thm:smb-sum-product (Toplamlar ve çarpımlar)
+::: theorem thm:smb-sum-product (Toplamlar ve çarpımlar) {lean="none: this library has the statement only for classes with finitely many objects, not for all classes"}
 $\mathcal{A}$ ve $\mathcal{B}$, üreteç fonksiyonları $A(x)$ ve $B(x)$ olan sınıflar olsun. O zaman $\mathcal{A} + \mathcal{B}$ ve $\mathcal{A} \times \mathcal{B}$ birer sınıftır ve üreteç fonksiyonları $A(x) + B(x)$ ve $A(x) B(x)$'tir.
 :::
 
 ::: proof
 Toplamın $n$ büyüklüğündeki bir nesnesi, iki kopyadan birinin $n$ büyüklüğündeki bir nesnesidir. Bu yüzden bunlardan $a_n + b_n$ tane vardır ve bu sayı sonludur. $n$ büyüklüğündeki bir ikili, bir $0 \le k \le n$ için $k$ ve $n - k$ büyüklüklerindeki iki nesnenin ikilisidir. Bu yüzden bunlardan $\sum_{k=0}^{n} a_k b_{n-k}$ tane vardır. Bu, @eq:gf-convolution çarpma kuralına göre $A(x) B(x)$ içindeki $x^n$'nin katsayısıdır. @eq:smb-class-gf dilinde,
 $$ \sum_{(\alpha, \beta)} x^{\lvert \alpha \rvert + \lvert \beta \rvert} = \sum_{\alpha} x^{\lvert \alpha \rvert} \sum_{\beta} x^{\lvert \beta \rvert} = A(x) B(x) . $$
-:::
-
-::: lean thm:smb-sum-product
 :::
 
 @fig:smb-sum-product içindeki ızgarada $A(x) = x + 2x^2$ ve $B(x) = x + x^3$ olduğundan $A(x) B(x) = x^2 + 2x^3 + x^4 + 2x^5$ olur ve ızgarada 4 büyüklüğünde tek bir ikili vardır.

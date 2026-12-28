@@ -1,7 +1,7 @@
 ---
 title: "Bir aralık üzerinde momentum"
 source: content/N12-spectral-theory/02-self-adjointness/01-sadj-opening.md
-source_hash: "c5ae9f04"
+source_hash: "2c5f460b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,6 @@ Demek ki formülü aynı olan üç operatörün bir $A_c \subset A_\theta \subse
 $[0, 1]$ üzerindeki bir parçacığın momentumu $A_\theta$ operatörlerinden hangisidir? Her biri öyledir: $A_\theta$, bir halka üzerindeki bir parçacığı betimler; halkadan geçen bir manyetik akı her turda $e^{i\theta}$ fazını ekler. Matematik bunlar arasında seçim yapamaz, ama seçeneklerin tam olarak bir çember oluşturduğunu söyleyebilir. Minimal $A_c$ operatörünün iki “eksiği” vardır; @ex:sadj-momentum-indices bunları $(1, 1)$ eksiklik indeksleriyle sayar, @sec:sadj-extensions ise onları koşulların çemberine dönüştürür.
 
 ::: check chk:sadj-opening
-1. $A_\pi$'nin özdeğerleri nelerdir ve mutlak değerce en küçüğü hangisidir?
+1. $A_\pi$'nin özdeğerleri nelerdir ve mutlak değerce en küçükleri hangileridir?
 2. $\frac{1}{2}$, $\bar A_c$'nin bir özdeğeri midir? $\bar A_c$'nin spektrumunda mıdır?
 :::

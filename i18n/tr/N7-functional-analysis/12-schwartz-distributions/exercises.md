@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N7-functional-analysis/12-schwartz-distributions/exercises.md
-source_hash: "ae157096"
+source_hash: "ec95494b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -94,4 +94,7 @@ $\psi$, $\mathbb{R}$ üzerindeki tümsek, $a_n = n \int_0^{1/n} \psi(x) \, dx$ v
 
 ::: exercise exr:lcvx-lean {level=1 lean=true}
 Mathlib ile Lean'de `p : Seminorm ℝ E`, gerçek bir `E` vektör uzayı üzerinde olsun. `p (x + y) ≤ p x + p y`'yi `map_add_le_add p x y` ile ispatlayın ve `p 0 = 0`'ı ispatlayın.
+:::
+
+::: lean exr:lcvx-lean
 :::

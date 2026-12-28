@@ -1,7 +1,7 @@
 ---
 title: Bölüntüler arasındaki eşlemeler
 source: content/D2-combinatorics/05-partition-identities/02-ptid-bijections.md
-source_hash: "6142749c"
+source_hash: "410e9131"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ $S$ dönüşümü $\lambda$'yı, $d_1, d_2$ ve ardından $S(\lambda^-)$ parçala
 
 Parçaları birbirinden farklı olan bir bölüntünün parçaları arasında ardışık tam sayılardan oluşan, genişletilemeyen bir bloğa o bölüntünün bir öbeği deyin. $9 + 6 + 4 + 2 + 1$ görüntüsünün $9$, $6$, $4$ ve $2 + 1$ olmak üzere dört öbeği vardır ve $7 + 5 + 5 + 3 + 1 + 1$ bölüntüsünün $7, 5, 3, 1$ olmak üzere dört farklı parçası vardır. Bu bir rastlantı değildir.
 
-::: theorem thm:ptid-sylvester (Sylvester eşlemesi)
+::: theorem thm:ptid-sylvester (Sylvester eşlemesi) {lean="none: this library has only the equality of the two counts, not the bijection of Sylvester"}
 $S$ dönüşümü, $n$'nin bütün parçaları tek sayı olan bölüntülerinden $n$'nin parçaları birbirinden farklı olan bölüntülerine bir eşlemedir. $\lambda$'nın farklı parçalarının sayısı, $S(\lambda)$'nın öbeklerinin sayısına eşittir.
 :::
 
@@ -90,9 +90,6 @@ Her hücre tek bir gamada bulunur, bu yüzden $S(\lambda)$, $n$'nin bir bölünt
 Sonra, $S$ birebirdir. $S(\lambda)$'nın tek bir $d_1$ parçası varsa $\lambda$, $d_1$ parçalı $1 + \dots + 1$'dir. Aksi hâlde $(d_3, d_4, \dots) = S(\lambda^-)$, tümevarımla $\lambda^-$'yi belirler. O zaman $m_1 = d_2 - (\ell_3 - 1)$ olur, burada $\ell_3 - 1$, $\lambda^-$'nin parça sayısıdır ve $\lambda$'nın 1'e eşit $d_1 - d_2 - 1 = \ell - \ell_3$ parçası vardır. Bu sayılar $\lambda$'yı belirler. @thm:odd-equals-distinct gereğince iki sınıf aynı büyüklükte sonlu kümelerdir, bu yüzden birebir $S$ dönüşümü bir eşlemedir.
 
 Öbekler için şuna dikkat edin: $d_1 - d_2 - 1$, $\lambda$'nın 1 parçalarının sayısıdır ve $d_2 - d_3 - 1 = m_1 - m_2 = (\lambda_1 - \lambda_2)/2$. Yani $d_1$'den sonra ancak ve ancak 1 bir parça ise, $d_2$'den sonra da ancak ve ancak $\lambda_1 > \lambda_2$ ise bir boşluk vardır. Öbek sayısı, boşluk sayısının 1 fazlasıdır. Tümevarımla $S(\lambda^-)$'nın öbek sayısı $\lambda^-$'nin farklı parça sayısıdır ve $\lambda^-$'nin farklı parçaları, $\lambda_2, \dots, \lambda_{\ell_3}$ farklı parçalarının 2 eksiğidir. İki boşluğu eklemek 1 parçasını ve $\lambda_2$'den farklı olduğunda $\lambda_1$ parçasını sayar. $\ell_3 \le 1$ olan durumlarda görüntüde en çok iki parça vardır ve aynı biçimde çıkar.
-:::
-
-::: lean thm:ptid-sylvester
 :::
 
 Birebirlik ispatı, bir eşleme elde etmek için @thm:odd-equals-distinct içindeki sayımı kullandı. @exr:ptid-sylvester-bijection ters dönüşümü doğrudan kurar, böylece teorem o sayımın ikinci bir ispatını verir. `Sylvester` fonksiyonu özyinelemeli anlatımı izler:

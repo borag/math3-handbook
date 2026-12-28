@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/D5-coding-theory/00-front/01-d5-how-to-use.md
-source_hash: "01723d0e"
+source_hash: "98c7feeb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Her bölümün parçaları aynıdır.
 
 Bazı teoremler ispatsız verilir, çünkü ispatları bu kitabın alabileceğinden fazlasını ister. Bölüm 3'te Tietäväinen ve van Lint'in mükemmel kodlar üzerine teoremi ve Bölüm 10'da Gleason'ın öz-dual kodlar üzerine teoremi bunların arasındadır. Bölüm 10'da McEliece, Rodemich, Rumsey ve Welch'in sınırı ve Bölüm 12'nin açık genişleticileri de ispatsız verilir. Metin bunların her birini işaretler, ispatının nerede bulunacağını söyler ve bir hesabın ulaşabildiği yerde teoremi örnekler üzerinde kontrol eder.
 
-Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve F1, Bölüm 12 onun nasıl okunacağını öğretir. Serinin kütüphanesinde bu kitabın her bölümü için bir modül vardır. Lean kütüphanesi Mathlib'de Hamming uzaklığı, entropi fonksiyonları, sonlu cisimler, Öklid algoritmasıyla birlikte polinomlar, Vandermonde determinantları ve Lagrange interpolasyonu vardır. Doğrusal, devirli, Reed-Solomon, BCH, Reed-Muller ya da Golay kodları, ağırlık sayaçları, Steiner sistemleri, genişleticiler ve listeyle çözme ise yoktur. Bu yüzden kodlar hakkındaki teoremlerin çoğunun henüz Lean ispatı yoktur.
+Bu kitabın birçok ifadesinin ardından “Lean'de” adlı kutular gelir. Böyle bir kutu, ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve F1, Kısım 1.6'dan başlayarak onun nasıl okunacağını öğretir. Serinin kütüphanesinde bu kitabın her bölümü için bir modül vardır. Lean kütüphanesi Mathlib'de Hamming uzaklığı, entropi fonksiyonları, sonlu cisimler, Öklid algoritmasıyla birlikte polinomlar, Vandermonde determinantları ve Lagrange interpolasyonu vardır. Doğrusal, devirli, Reed-Solomon, BCH, Reed-Muller ya da Golay kodları, ağırlık sayaçları, Steiner sistemleri, genişleticiler ve listeyle çözme ise yoktur. Bu yüzden bu konuların tanımları serinin kütüphanesindedir.
 
 ## Nasıl okunur
 

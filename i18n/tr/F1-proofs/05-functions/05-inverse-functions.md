@@ -1,7 +1,7 @@
 ---
 title: Ters fonksiyonlar
 source: content/F1-proofs/05-functions/05-inverse-functions.md
-source_hash: "d90e3c46"
+source_hash: "edce2110"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $f(x) = 3x + 2$ fonksiyonu önce 3 ile çarpar, sonra 2 ekler. Bunu geri almak i
 $f \colon A \to B$ olsun. Bir $g \colon B \to A$ fonksiyonu şu iki eşitliği sağlıyorsa $g$'ye $f$'nin bir **ters fonksiyon**u (inverse function) denir:
 $$ g \circ f = \operatorname{id}_A \qquad\text{ve}\qquad f \circ g = \operatorname{id}_B , $$
 yani her $a \in A$ için $g(f(a)) = a$ ve her $b \in B$ için $f(g(b)) = b$ olmalıdır. Tersi olan bir fonksiyona tersinir denir.
+:::
+
+::: lean def:inverse-function
 :::
 
 İki eşitlik de gereklidir. Birincisi $g$'nin $f$'yi geri aldığını söyler. İkincisi $f$'nin $g$'yi geri aldığını söyler. $f(x) = 3x + 2$ ve $g(y) = \tfrac{y - 2}{3}$ için ikisini de kontrol ediyoruz:
@@ -60,6 +63,9 @@ $$ (f^{-1} \circ g^{-1}) \circ (g \circ f) = f^{-1} \circ (g^{-1} \circ g) \circ
 ve aynı biçimde $(g \circ f) \circ (f^{-1} \circ g^{-1}) = \operatorname{id}_C$ olur. Ters tek olduğundan o, $f^{-1} \circ g^{-1}$'dir.
 :::
 
+::: lean prop:fun-inverse-composite
+:::
+
 Önce çorap, sonra ayakkabı giyersiniz. Bunu geri almak için önce ayakkabıları, sonra çorapları çıkarırsınız. Sıra tersine döner, önermedeki gibi.
 
 ## Sol ve sağ tersler
@@ -68,6 +74,9 @@ Birebir örten olmayan bir fonksiyonun tersi yoktur. Ama onu tek yönden geri al
 
 ::: definition def:left-inverse (Sol ve sağ tersler)
 $f \colon A \to B$ olsun. $g \circ f = \operatorname{id}_A$ ise bir $g \colon B \to A$ fonksiyonuna $f$'nin bir **sol ters**i (left inverse) denir. $f \circ h = \operatorname{id}_B$ ise bir $h \colon B \to A$ fonksiyonuna $f$'nin bir **sağ ters**i (right inverse) denir.
+:::
+
+::: lean def:left-inverse
 :::
 
 “Sol” sözcüğü, $g \circ f$ içinde $g$'nin yerine işaret eder. Bir ters fonksiyon aynı anda hem sol ters hem sağ terstir.
@@ -82,6 +91,9 @@ $f \colon A \to B$ olsun.
 ::: proof
 1. $g$ bir sol ters olsun ve $f(a) = f(a')$ olsun. O zaman $a = g(f(a)) = g(f(a')) = a'$ olur.
 2. $h$ bir sağ ters olsun ve $b \in B$ alın. O zaman $a = h(b)$ için $f(a) = f(h(b)) = b$ olur.
+:::
+
+::: lean prop:left-inverse-injective
 :::
 
 Bunlar, @thm:bijective-iff-inverse ispatının ilk parçasının iki yarısıdır. Karşıtları da geçerlidir, ama bir koşulla ve yeni bir fikirle. @fig:left-right-inverse içindeki resim ikisini de gösteriyor.

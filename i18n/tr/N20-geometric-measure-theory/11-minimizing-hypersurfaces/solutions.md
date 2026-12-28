@@ -1,7 +1,7 @@
 ---
 title: Cevaplar ve çözümler
 source: content/N20-geometric-measure-theory/11-minimizing-hypersurfaces/solutions.md
-source_hash: "4f860821"
+source_hash: "2426239a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -110,6 +110,7 @@ $$ 2\pi \int \Big( g \sqrt{1 + \rho'^2} + \frac{\rho \rho' g'}{\sqrt{1 + \rho'^2
 Dolayısıyla parantez $0$'dır. $\big( \rho' (1 + \rho'^2)^{-1/2} \big)' = \rho'' (1 + \rho'^2)^{-3/2}$ olur. Dolayısıyla parantez $(1 + \rho'^2)^{-3/2} \big( (1 + \rho'^2)^2 - \rho'^2 (1 + \rho'^2) - \rho \rho'' \big)$'dür ve bu $(1 + \rho'^2)^{-3/2} (1 + \rho'^2 - \rho\rho'')$ eder. Bu, denklemi verir.
 
 $q = \rho (1 + \rho'^2)^{-1/2}$ fonksiyonunun türevi $\rho' (1 + \rho'^2)^{-3/2} (1 + \rho'^2 - \rho\rho'') = 0$'dır. Dolayısıyla bir $a > 0$ sabitiyle $q = a$ ve $\rho \ge a$ olur. Denklem $\rho'' = \frac{1 + \rho'^2}{\rho} = \frac{\rho}{a^2}$ verir. Dolayısıyla $\rho(s) = c_1 e^{s/a} + c_2 e^{-s/a}$. $\rho^2 - a^2 \rho'^2 = a^2$ koşulu $4 c_1 c_2 = a^2$ verir, $\rho > 0$ ise $c_1, c_2 > 0$ verir. $c_1 = \frac a2 e^{-b/a}$ ile bu, $\rho(s) = a \cosh \frac{s-b}{a}$ olur. Böyle her fonksiyon bir çözümdür.
+
 2. Hayır. @cor:mnsr-low gereğince $\mathbb{R}^3$ içinde sınırı boş olmayan bir en küçükleyen, bir yarı uzaydır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Durma problemi
 source: content/F5-computability/06-halting-problem/04-halt-halting.md
-source_hash: "6ad7845f"
+source_hash: "26a1155d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,7 @@ $K$ kümesine karar verilemez.
 
 ::: proof
 $K$ kümesine karar verilebildiğini varsayalım. O zaman gösterge fonksiyonu $\chi_K$ hesaplanabilirdir (@def:rgm-decidable). $D$, $e$ girdisi üzerinde $\chi_K(e)$ değerini hesaplayan ve sonra şunu yapan program olsun:
+
 - $\chi_K(e) = 1$ ise, hiç durmayan Loop programını çalıştırır;
 - $\chi_K(e) = 0$ ise, $0$ çıktısıyla durur.
 

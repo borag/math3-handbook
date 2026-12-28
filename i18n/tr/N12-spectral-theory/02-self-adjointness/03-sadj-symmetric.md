@@ -1,7 +1,7 @@
 ---
 title: "Simetrik ve öz-eşlenik operatörler"
 source: content/N12-spectral-theory/02-self-adjointness/03-sadj-symmetric.md
-source_hash: "8fb470af"
+source_hash: "09013629"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -88,7 +88,7 @@ $A$ öz-eşlenik olsun. O zaman $\sigma(A) \subset \mathbb{R}$'dir ve $b \ne 0$ 
 $A' = b^{-1}(A - a)$ operatörü @prop:sadj-sum-product gereğince öz-eşleniktir. @thm:sadj-basic-criterion gereğince $\operatorname{ran}(A' \mp i) = \mathcal{H}$'dir, dolayısıyla $A - z = b (A' - i)$, $D(A)$'yı $\mathcal{H}$ üzerine götürür. @eq:sadj-norm-identity gereğince birebirdir ve aynı özdeşlik gereğince tersinin normu en çok $\frac{1}{|b|}$'dir. Demek ki $z \in \rho(A)$'dır (@def:ubd-spectrum) ve $R(z) = -(A - z)^{-1}$ belirtilen sınırı sağlar.
 :::
 
-Sınır keskindir: $L^2(\mathbb{R})$ üzerindeki $M_x$ için $R(z)$, $\frac{1}{z - x}$ ile çarpmadır; bunun supremumu $\frac{1}{|b|}$'dir ve $x = a$'da alınır.
+Sınır keskindir: $L^2(\mathbb{R})$ üzerindeki $M_x$ için $R(z)$, $\frac{1}{z - x}$ ile çarpmadır; bunun mutlak değerinin supremumu $\frac{1}{|b|}$'dir ve $x = a$'da alınır.
 
 ::: check chk:sadj-symmetric
 1. Simetrik bir $A$ ve $x \in D(A)$ için $\lVert (A + i) x \rVert = \lVert (A - i) x \rVert$ olduğunu gösterin.

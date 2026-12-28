@@ -1,7 +1,7 @@
 ---
 title: Ayçiçekleri
 source: content/D7-extremal-combinatorics/07-sunflowers/index.md
-source_hash: "1f1f6ee2"
+source_hash: "2ddf690d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Nokta sayısı ne olursa olsun, yedinci bir ayrıt mümkün değildir. Sonraki k
 
 $w$ noktalı kümeler için soru eski ve zordur. Erdős ve Rado 1960'ta, büyük bir $w$-küme ailesinin her zaman bir ayçiçeği içerdiğini ispatladı. Onların sınırı $w!$ gibi büyür ve $C^w$ biçiminde bir sınır olup olmadığını sordular. Bu bölüm bu biçime yakın bir sınır ispatlar ve ayçiçekleriyle neler yapılabileceğini gösterir.
 
-Bölümün son parçası, küme aileleri üzerine başka bir eski soru hakkındadır. Sonlu bir aile, herhangi iki kümesinin birleşimini içeriyor. Kümelerin yarısında bulunan bir nokta olmak zorunda mıdır? Soru 1979'dan beri çözülmemiştir. Rastgele kümelerin entropisiyle daha zayıf bir sınır, yüzde 38'den fazlasını, ispatlıyoruz. Bu türden ilk sınır 2022 tarihlidir.
+Bölümün son parçası, küme aileleri üzerine başka bir eski soru hakkındadır. Boş olmayan en az bir elemanı olan sonlu bir aile, herhangi iki kümesinin birleşimini içeriyor. Kümelerin yarısında bulunan bir nokta olmak zorunda mıdır? Soru 1979'dan beri çözülmemiştir. Rastgele kümelerin entropisiyle daha zayıf bir sınır, yüzde 38'den fazlasını, ispatlıyoruz. Bu türden ilk sınır 2022 tarihlidir.
 
 ## Hedefler
 

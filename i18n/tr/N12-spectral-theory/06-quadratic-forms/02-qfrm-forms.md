@@ -1,7 +1,7 @@
 ---
 title: "Yarı çift doğrusal formlar"
 source: content/N12-spectral-theory/06-quadratic-forms/02-qfrm-forms.md
-source_hash: "1bdbfc28"
+source_hash: "21732528"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ $L^2$'de $u_n \to u$ boyunca $q(u_n)$ değerleri ve $q(u)$. (a) $H_0^1(0, 1)$ ü
 :::
 
 ::: example ex:qfrm-point-form (Bir uzayda kapatılabilir olan, başka birinde olmayan bir form)
-$H^1(\mathbb{R})$'nin elemanları süreklidir ve N8'in $\lVert u \rVert_{H^1}^2 = \int (1 + |\xi|^2) |\hat u(\xi)|^2 \, d\xi$ normu için, $s = 1$ ile @thm:tdis-sobolev-embedding gereğince, $C^2 = \int (1 + |\xi|^2)^{-1} \, d\xi = \pi$ olmak üzere $\sup |u|^2 \le C^2 \lVert u \rVert_{H^1}^2$'dir. $\lVert u' \rVert^2 + \lVert u \rVert^2$ form normu $\int (1 + 4\pi^2 |\xi|^2) |\hat u|^2$'dir ve aynı argüman onun için $\int (1 + 4\pi^2 |\xi|^2)^{-1} \, d\xi = \frac12$ sabitini verir; bu sabit keskindir, eşitlik $e^{-|x|}$ için sağlanır. $p(u) = |u(0)|^2$ olsun.
+$H^1(\mathbb{R})$'nin elemanları süreklidir ve N8'in $\lVert u \rVert_{H^1}^2 = \int (1 + |\xi|^2) |\hat u(\xi)|^2 \, d\xi$ normu için, $s = 1$ ile @thm:tdis-sobolev-embedding gereğince, $C^2 = \int (1 + |\xi|^2)^{-1} \, d\xi = \pi$ olmak üzere $\sup |u|^2 \le C^2 \lVert u \rVert_{H^1}^2$'dir. Form normunun karesi olan $\lVert u' \rVert^2 + \lVert u \rVert^2$, $\int (1 + 4\pi^2 |\xi|^2) |\hat u|^2$'dir ve aynı argüman onun için $\int (1 + 4\pi^2 |\xi|^2)^{-1} \, d\xi = \frac12$ sabitini verir; bu sabit keskindir, eşitlik $e^{-|x|}$ için sağlanır. $p(u) = |u(0)|^2$ olsun.
 
 $Q(p) = H^1(\mathbb{R})$ ile $L^2(\mathbb{R})$'de $p$ kapatılabilir değildir: $u_n = e^{-n^2 x^2}$ için $\lVert u_n \rVert^2 = \sqrt{\pi/2} / n \to 0$ ve $p(u_n - u_k) = 0$'dır, ama $p(u_n) = 1$'dir, dolayısıyla @eq:qfrm-closable bozulur. $H^1(\mathbb{R})$ Hilbert uzayında ise $p(u) \le \pi \lVert u \rVert_{H^1}^2$'dir, dolayısıyla $p$ kapalıdır.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Asal sayılar ve Öklid lemması
 source: content/F1-proofs/09-primes-congruences/01-primes.md
-source_hash: "2fbfd142"
+source_hash: "13ea0b22"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:prime (Asal sayılar)
 $p \geq 2$ ise ve $p$'nin pozitif bölenleri yalnızca 1 ve $p$ ise $p$ doğal sayısına **asal** (prime) denir. Asal olmayan bir $n \geq 2$ doğal sayısına **bileşik** (composite) denir.
+:::
+
+::: lean def:prime
 :::
 
 Demek ki $n \geq 2$ sayısı ancak ve ancak $1 < a < n$ ve $1 < b < n$ olan $a$ ve $b$ doğal sayıları için $n = ab$ ise bileşiktir. $n$'nin 1'den ve $n$'den farklı bir $a$ pozitif böleni varsa $n = ab$ olur ve $b = n / a$ için de $1 < b < n$ olur.
@@ -48,6 +51,9 @@ $n$'ye kadar bütün asal sayıları listelemek için her sayıyı test etmekten
 3. $p = 2, 3, \dots, n$ için:
 4. | $p$'nin üstü çizili değilse $p$ asaldır; $p^2, p^2 + p, p^2 + 2p, \dots$ sayılarının $n$'ye kadar üstünü çizin
 5. üstü çizili olmayan sayıları döndürün
+:::
+
+::: lean alg:sieve
 :::
 
 Üstünü çizme neden $p^2$'den başlar? $2 \leq k < p$ olan daha küçük bir $kp$ katının $p$'den küçük bir asal çarpanı vardır, bu yüzden önceki bir tur onun üstünü çoktan çizmiştir. Aynı nedenle $p^2 > n$ olan turlar hiçbir şeyin üstünü çizmez. $n = 100$ için işlem $p = 7$'den sonra biter, @fig:sieve-100 bunu gösterir. Algoritma doğrudur. Bir sayının üstü yalnızca $k \geq 2$ olan bir $kp$ katı olduğunda çizilir, yani bileşiktir. Her bileşik $n$ sayısının üstü, en küçük asal çarpanının turunda çizilir. Go dilinde:
@@ -103,6 +109,9 @@ $p$ bir asal sayı, $a$ ve $b$ tam sayılar olsun. $p \mid ab$ ise $p \mid a$ ve
 $p \mid ab$ ve $p \nmid a$ olduğunu varsayalım. $\gcd(p, a)$ sayısı $p$'nin bir pozitif böleni olduğundan 1 veya $p$'dir. $p \nmid a$ olduğundan $p$ olamaz. Böylece $\gcd(p, a) = 1$ olur ve @lem:div-coprime-divides sonucu $p \mid b$ verir.
 :::
 
+::: lean thm:euclid-lemma
+:::
+
 Bu, Elemanlar'ın VII. kitabının 30. önermesi olan **Öklid lemması**dır (Euclid's lemma). İspat kısadır, çünkü işi Bölüm 8'de Bézout özdeşliği yapmıştı. Bir test: $7 \mid 8 \cdot 35$ ve 7, 35'i böler. Lemma, iki çarpandan birinin 7'nin katı olması gerektiğini söyler ve öyledir.
 
 Öklid lemması asal sayıları betimler: asal olmayan bir $n \geq 2$ sayısı bu özelliği sağlamaz. $1 < a, b < n$ olacak biçimde $n = ab$ yazın. O zaman $n \mid ab$ olur ama $0 < a, b < n$ olduğundan $n \nmid a$ ve $n \nmid b$ olur. Bu, 6, 4 ve 9 örneğinin genel hâlidir.
@@ -115,6 +124,9 @@ $p$ bir asal sayı olsun. $p \mid a_1 a_2 \cdots a_k$ ise bir $i$ için $p \mid 
 
 ::: proof
 $k$ üzerinden tümevarımla. $k = 1$ için ispatlanacak bir şey yoktur. $k \geq 1$ olsun ve $p \mid (a_1 \cdots a_k) a_{k+1}$ olduğunu varsayalım. @thm:euclid-lemma gereğince $p \mid a_1 \cdots a_k$ veya $p \mid a_{k+1}$ olur. İlk durumda tümevarım hipotezi, $p \mid a_i$ olan bir $i \leq k$ verir. Sonucun ikinci parçası için $q_i$ asal olmak üzere $p \mid q_i$ ve $p \geq 2$ olduğundan $p = q_i$ olur.
+:::
+
+::: lean cor:pc-euclid-many
 :::
 
 ::: pitfall pit:pc-one-not-prime

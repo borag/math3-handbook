@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D7-extremal-combinatorics/10-flag-algebras/summary.md
-source_hash: "8c69c208"
+source_hash: "9715d75f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 - Zincir kuralı, küçük bir bayrağın yoğunluğunu daha büyük bayraklarla yazar (@lem:flga-chain). Bir çarpımın yoğunluğu, $\frac1n$ mertebesinde bir hata farkıyla, yoğunlukların çarpımıdır (@lem:flga-product).
 - Zincir kuralına göre denk sayılan bayraklar, birimi $1_\sigma$ olan bir $\mathcal{A}^\sigma$ cebiri oluşturur (@prop:flga-well-defined). Büyüyen çizgelerden oluşan her dizinin, limiti bir pozitif homomorfizma olan bir alt dizisi vardır (@prop:flga-limit-homomorphism).
 - $[\![ \cdot ]\!]_\sigma$ ortalaması, rastgele kökler üzerinden alınan ortalamadır (@lem:flga-average). Bir karenin ortalaması her limitte en az 0'dır (@thm:flga-cauchy-schwarz).
-- Bir kare, üçgen yokken $\rho \le \frac12$ olduğunu (@ex:flga-mantel) ve bütün çizgeler için $D_0 + D_3 \ge \frac14$ olduğunu ispatlar (@thm:flga-goodman).
+- Bir kare, üçgen yokken $\rho \le \frac12$ olduğunu (@ex:flga-mantel) ve çizgelerin bütün limitleri için $D_0 + D_3 \ge \frac14$ olduğunu ispatlar (@thm:flga-goodman).
 - Pozitif yarı tanımlı $Q_j$ matrisleri bir üst sınır verir: $m$ köşeli bütün $L$ çizgeleri üzerinden en büyük $v(L)$ (@thm:flga-certificate). Keskin bir sertifika, en iyi inşadan gelen doğrusal denklemleri sağlar (@prop:flga-sharp).
 - $n$ köşeli, üçgen içermeyen bir çizgede en çok $(n/5)^5$ beşgen vardır (@thm:flga-pentagons). Yedi kare limit biçimini ispatlar (@lem:flga-pentagon-certificate) ve şişirmeler her $n$ için sonucu verir.
 - Verilen bir ayrıt yoğunluğu için en küçük üçgen yoğunluğu, bir küçük parçası olan tam çok parçalı çizgelerden gelir (@prop:flga-unequal-parts). Alt sınır, ispatsız ifade edilen Razborov teoremidir (@thm:flga-razborov).

@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/P3-probability-theory/11-martingale-convergence/notes.md
-source_hash: "0d54f102"
+source_hash: "8b30d456"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Joseph Doob yakınsaklık teoremlerini 1940'ta ispatladı [@doob1940]. 1953 tari
 
 ## Buradan nereye
 
-Bölüm 12, yakınsaklık teoremini Markov zincirleri için kullanır: indirgenemez kalıcı bir zincirin sınırlı harmonik fonksiyonu sabittir, çünkü $f(X_n)$ sınırlı bir martingaldir. Bölüm 13, $B_t$ ve $B_t^2 - t$ süreçlerinin martingal olduğunu gösterir ve bu bölümün teoremleri onlar için sürekli zamanda da geçerlidir. P4, sürekli zamanda martingaller ve onlar üzerinde stokastik integrali kurar. N16, ergodik teoremi ispatlar. Bu teorem, bağımsız olması gerekmeyen durağan diziler için $S_n / n$ ortalamalarının yakınsadığını söyler. Teorem, @prop:mconv-slln önermesinin akrabasıdır.
+Bölüm 12, yakınsaklık teoremini Markov zincirleri için kullanır: indirgenemez kalıcı bir zincirin sınırlı harmonik fonksiyonu sabittir, çünkü $f(X_n)$ sınırlı bir martingaldir. Bölüm 13, $B_t$ ve $B_t^2 - t$ süreçlerinin martingal olduğunu gösterir ve bu bölümün teoremleri onlar için sürekli zamanda da geçerlidir. P4, sürekli zamanda martingalleri, P6 ise onlar üzerinde stokastik integrali kurar. N16, ergodik teoremi ispatlar. Bu teorem, bağımsız olması gerekmeyen durağan diziler için $S_n / n$ ortalamalarının yakınsadığını söyler. Teorem, @prop:mconv-slln önermesinin akrabasıdır.
 
 ## Başka kitaplar
 

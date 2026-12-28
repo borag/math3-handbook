@@ -1,7 +1,7 @@
 ---
 title: Bir noktadaki türev
 source: content/N1-calculus/07-derivative/01-der-definition.md
-source_hash: "56dbda04"
+source_hash: "9ee93c1a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ bu limit varsa.
 
 ::: definition def:differentiable-at (Bir noktada türevlenebilir)
 @eq:der-derivative içindeki limit varsa, yani $f$ fonksiyonunun $a$ noktasında türevi varsa, $f$ fonksiyonu $a$ noktasında **türevlenebilir**dir (differentiable).
+:::
+
+::: lean def:differentiable-at
 :::
 
 $x = a + h$ alınırsa aynı limit şudur:
@@ -59,6 +62,9 @@ $f$, $a$ noktasında türevlenebilir olsun. $f$ fonksiyonunun grafiğine $(a, f(
 $$ y = f(a) + f'(a)(x - a) . $$
 :::
 
+::: lean def:tangent-line
+:::
+
 $f(x) = x^3$ için $a = 1$ noktasında teğet doğru $y = 1 + 3(x - 1) = 3x - 2$'dir. Doğru, grafiği bir kez daha keser: $x^3 - 3x + 2 = (x - 1)^2 (x + 2)$, yani doğru ve grafik $x = 1$ ve $x = -2$ noktalarında kesişir. $(x - 1)^2$ çift çarpanı bir teğetin cebirsel işaretidir; Bölüm 9 bunu bir temas mertebesi olarak kesinleştirir.
 
 ::: pitfall pit:der-tangent-touch
@@ -71,6 +77,9 @@ Bir fonksiyonun bir aralığın her noktasında türevi olabilir. O zaman türev
 $f$, bir açık $I$ aralığında tanımlı olsun. $f$ fonksiyonu $I$ aralığının her noktasında türevlenebilirse $I$ aralığında **türevlenebilir**dir. O zaman $x$ noktasında $f'(x)$ değerini alan $f' : I \to \mathbb{R}$ fonksiyonu, $f$ fonksiyonunun $I$ üzerindeki türevidir. Kapalı bir $[a, b]$ aralığında $f$ fonksiyonu, $(a, b)$ üzerinde türevlenebilirse ve
 $$ f'_+(a) = \lim_{h \to 0^+} \frac{f(a + h) - f(a)}{h} , \qquad f'_-(b) = \lim_{h \to 0^-} \frac{f(b + h) - f(b)}{h} $$
 tek yönlü limitleri varsa türevlenebilirdir. Bunlar $a$ noktasındaki sağ türev ve $b$ noktasındaki sol türevdir.
+:::
+
+::: lean def:differentiable-on
 :::
 
 Yani $\mathbb{R}$ üzerinde $(x^2)' = 2x$ ve $(-\infty, 0)$ ile $(0, \infty)$ aralıklarının her birinde $(1/x)' = -1/x^2$ olur. Leibniz, $f$ fonksiyonunun türevini $\frac{df}{dx}$ ve $y = f(x)$ için $\frac{dy}{dx}$ olarak da yazdı. Bu gösterim fark bölümünü, yani $f$ fonksiyonunun küçük bir değişiminin $x$ değişkeninin küçük bir değişimine bölümünü anımsatır, ama tek bir semboldür ve bir kesir değildir. Bu gösterimde $\frac{d}{dx} x^3 = 3x^2$ ve $x > 0$ için $\frac{d}{dx}\sqrt x = \frac{1}{2\sqrt x}$ olur.

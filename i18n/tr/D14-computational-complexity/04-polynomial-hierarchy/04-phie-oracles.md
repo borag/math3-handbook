@@ -1,7 +1,7 @@
 ---
 title: Kâhinli sınıflar
 source: content/D14-computational-complexity/04-polynomial-hierarchy/04-phie-oracles.md
-source_hash: "2a0a969b"
+source_hash: "cf0dc79c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Bir *kâhinli makine*, @def:tihi-machine ile tanımlanan, ama fazladan bir şeri
 3. $B \in \mathrm{P}^A$ ise $B$ kümesine *$A$'ya polinom zamanda indirgenebilir* denir ve $B \leq_T^p A$ yazılır.
 :::
 
-Bunlar [[oracle-complexity-class|**kâhinli sınıf**lar]] (class with an oracle) ve [[polynomial-time-turing-reduction|**polinom zamanlı Turing indirgemesi**]] (polynomial-time Turing reduction) kavramlarıdır. İkincisi, F5'teki $\leq_T$ bağıntısının (@def:ahier-turing-reducible) polinom zaman sınırı konmuş hâlidir.
+Bunlar **kâhinli sınıf**lar (class with an oracle) ve **polinom zamanlı Turing indirgemesi** (polynomial-time Turing reduction) kavramlarıdır. İkincisi, F5'teki $\leq_T$ bağıntısının (@def:ahier-turing-reducible) polinom zaman sınırı konmuş hâlidir.
 
 Zaman sınırı $p(n)$ olan bir makine yalnızca uzunluğu en çok $p(n)$ olan sorular sorar ve bunlardan en çok $p(n)$ tane sorar.
 

@@ -1,7 +1,7 @@
 ---
 title: Catalan nesneleri ve devir lemması
 source: content/D2-combinatorics/01-involutions/06-invol-catalan.md
-source_hash: "e4b35c41"
+source_hash: "a7674de9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ $[4]$ kümesinin 14 kesişmeyen bölüntüsü. $1, 2, 3, 4$ noktaları üstten b
 $UUDUDD$ Dyck yolu ve dört başka ailedeki eşleri. Bunlar, konturu bu yol olan düzlem ağacı, ilk dönüşünden elde edilen ikili ağaç ve bu ikili ağaçtan elde edilen beşgenin üçgenlemesidir. Beşincisi $[3]$ kümesinin $\{1, 3\}, \{2\}$ kesişmeyen bölüntüsüdür.
 :::
 
-::: theorem thm:invol-catalan-bijections (Catalan aileleri arasındaki eşlemeler)
+::: theorem thm:invol-catalan-bijections (Catalan aileleri arasındaki eşlemeler) {lean="none: this library has only the bijection of part 2, not the other three"}
 $n \ge 0$ olsun. Aşağıdaki dönüşümlerin her biri bir eşlemedir ve her ailenin $C_n$ elemanı vardır.
 
 1. $n$ ayrıtlı düzlem ağaçlarından $n$ yarı uzunluklu Dyck yollarına giden [kontur]{.idx} dönüşümü. Kökten başlayıp önce en soldaki alt ağaçtan aşağı inerek ağacın çevresinde dolaşın; kökten uzaklaşan her adım için $U$, geri dönen her adım için $D$ yazın.
@@ -68,9 +68,6 @@ Madde 4'teki dönüşüm. $1, \dots, i$ elemanları, en küçük elemanı en ço
 Dolayısıyla şu okuma dönüşümü tersine çevirir. Açık blokların ve her birinde kalan yerin bir yığınını tutun. $i$. $D$ harfinde, hemen öncesindeki $U$ harflerinin sayısı $b$ olsun. $b > 0$ ise $i$, $b$ elemanlı yeni bir blok açar ve bu blok $b > 1$ ise yığının tepesine konur. $b = 0$ ise $i$, yığının tepesindeki bloğa katılır ve blok dolunca yığından çıkar. Önek koşulu, gerektiğinde yığının boş olmamasını sağlar. Okuma $i$'yi yalnızca tepedeki bloğa koyar, bu yüzden kesişme oluşturmaz. Gerçekten, $a, i \in B$ ve $a', d \in B'$ olmak üzere $a < a' < i < d$ olsaydı, $i$ geldiğinde $d$ hâlâ eksik olduğundan $B'$ yığında $B$'nin üstünde olurdu. Böylece her Dyck yolu tek bir kesişmeyen bölüntüden gelir.
 
 Artık dört ailenin hepsi Dyck yollarının büyüklüğündedir ve bu büyüklük @prop:gf-dyck-count gereğince $C_n$ olur.
-:::
-
-::: lean thm:invol-catalan-bijections
 :::
 
 @fig:invol-plane-tree-dyck içindeki resim, beş ayrıtlı bir ağaç için madde 1'deki dönüşümü gösterir. Her ayrıt eşlenmiş bir harf çifti verir: kendi $U$ harfi ve aynı yüksekliğe geri dönen $D$ harfi.

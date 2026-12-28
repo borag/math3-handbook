@@ -1,7 +1,7 @@
 ---
 title: Gauss integrali
 source: content/N1-calculus/12-techniques/06-tech-gaussian.md
-source_hash: "e9274da9"
+source_hash: "d6857178"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ $$ G(t) + H(t) = G(0) + H(0) = 0 + \int_0^1 \frac{dx}{1 + x^2} = \arctan 1 = \fr
 burada $\arctan 1 = \pi/4$ eşitliği Bölüm 16'dan gelir.
 
 Şimdi $t \to \infty$ alalım. $e^{-t^2 (1 + x^2)} \le e^{-t^2}$ olduğundan $0 \le H(t) \le e^{-t^2} \cdot \frac\pi4$ olur ve bu ifade 0'a yakınsar. Yani $G(t) \to \frac\pi4$. $t > 0$ için $\int_0^t e^{-x^2} \, dx$ integrali pozitiftir ve $\sqrt{G(t)}$'ye eşittir. Karekökün sürekliliği gereğince bu ifade $\frac{\sqrt \pi}{2}$'ye yakınsar. Böylece $\int_0^\infty e^{-x^2} \, dx = \frac{\sqrt \pi}{2}$ olur. Simetri gereğince $(-\infty, 0]$ üzerindeki integral de aynı değerdedir ve toplam $\sqrt \pi$'dir.
+:::
+
+::: lean thm:gaussian-integral
 :::
 
 Çok değişkenli analiz cildi, $\big( \int e^{-x^2} \, dx \big)^2$ ifadesinin bütün düzlem üzerinde $e^{-(x^2 + y^2)}$ integraline dönüştüğü kutupsal koordinatlı olağan ispatı verir.

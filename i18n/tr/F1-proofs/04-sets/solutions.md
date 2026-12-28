@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F1-proofs/04-sets/solutions.md
-source_hash: "e208f086"
+source_hash: "6b48e6e1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -121,7 +121,7 @@ Tersine, $A \cup B = B$ olsun ve $x \in A$ alalım. O zaman $x \in A \cup B$ ve 
 
 ::: solution exr:sets-product-laws
 Her iki tarafın elemanları sıralı ikililerdir. Bir $(x, y)$ ikilisi için:
-$$ (x, y) \in A \times (B \cup C) \iff x \in A \text{ ve } (y \in B \text{ veya } y \in C) \iff (x \in A \text{ ve } y \in B) \text{ veya } (x \in A \text{ ve } y \in C), $$
+$$ \begin{aligned} (x, y) \in A \times (B \cup C) &\iff x \in A \text{ ve } (y \in B \text{ veya } y \in C) \\ &\iff (x \in A \text{ ve } y \in B) \text{ veya } (x \in A \text{ ve } y \in C), \end{aligned} $$
 ve son önerme $(x, y) \in (A \times B) \cup (A \times C)$ demektir. Ortadaki adım, “ve” işleminin “veya” üzerine dağılma yasasıdır. İkinci yasanın ispatı “veya” yerine “ve” konarak aynı biçimde yapılır. Bir ızgarada $A \times (B \cup C)$ kümesi, $B \cup C$ elemanlarının satırlarından oluşur ve $B$'nin satırları ile $C$'nin satırlarının birleşimidir.
 :::
 

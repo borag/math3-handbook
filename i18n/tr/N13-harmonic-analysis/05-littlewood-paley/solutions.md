@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/N13-harmonic-analysis/05-littlewood-paley/solutions.md
-source_hash: "88ebdbdc"
+source_hash: "99f8909b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ Demek ki $\lVert F \rVert_1^{2/3} \ge 3^{-1/3} \sigma^{2/3}$ ve $\lVert F \rVert
 
 ::: solution exr:hlp-marcinkiewicz-zygmund
 Önce sonlu bir $f_1, \dots, f_N$ listesi alın. $T$ doğrusal olduğundan her $t$ için $\sum_j r_j(t) \, Tf_j$ fonksiyonu $T \big( \sum_j r_j(t) f_j \big)$'dir. $a_j = Tf_j(y)$ ile $y$ noktasında @eq:hlp-khinchin eşitsizliğini, Tonelli teoremini, her $t$ için $T$'nin sınırını, yeniden Tonelli teoremini ve $x$ noktasında @eq:hlp-khinchin eşitsizliğini kullanırız:
-$$ A_p^p \int \Big( \sum_j |Tf_j|^2 \Big)^{p/2} d\nu \le \int_0^1 \Big\lVert T \Big( \sum_j r_j(t) f_j \Big) \Big\rVert_p^p \, dt \le M^p \int \! \int_0^1 \Big| \sum_j r_j(t) f_j \Big|^p dt \, d\mu \le M^p B_p^p \int \Big( \sum_j |f_j|^2 \Big)^{p/2} d\mu . $$
+$$ \begin{aligned} A_p^p \int \Big( \sum_j |Tf_j|^2 \Big)^{p/2} d\nu &\le \int_0^1 \Big\lVert T \Big( \sum_j r_j(t) f_j \Big) \Big\rVert_p^p \, dt \\ &\le M^p \int \! \int_0^1 \Big| \sum_j r_j(t) f_j \Big|^p dt \, d\mu \le M^p B_p^p \int \Big( \sum_j |f_j|^2 \Big)^{p/2} d\mu . \end{aligned} $$
 $p$'inci mertebeden kök, sonlu listeler için @eq:hlp-marcinkiewicz-zygmund eşitsizliğidir. Bir dizi için $N \to \infty$ alın ve monoton yakınsaklığı kullanın.
 :::
 

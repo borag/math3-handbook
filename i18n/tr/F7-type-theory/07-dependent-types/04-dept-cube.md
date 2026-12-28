@@ -1,7 +1,7 @@
 ---
 title: "λ-küpü"
 source: content/F7-type-theory/07-dependent-types/04-dept-cube.md
-source_hash: "b79cc738"
+source_hash: "2c605626"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Burada $s, s_1, s_2, s_3 \in \mathcal{S}$ ve start ile weakening kurallarında $
 Üç saf tip sistemi, $\mathcal{S}$ sıraları, $\mathcal{A}$ aksiyomları ve $\mathcal{R}$ kuralları tabloları olarak. Basit tipli hesap ile $\lambda C$ yalnızca kurallarıyla ayrılır. Lean'de sıralar $\mathrm{Prop}$ üzerinde bir kule oluşturur ve $(s, \mathrm{Prop}, \mathrm{Prop})$ kuralı, bir önermeye giden her Π-tipini $\mathrm{Prop}$ içinde tutar.
 :::
 
-::: lemma lem:dept-pts-basic (Her saf tip sisteminin özellikleri)
+::: lemma lem:dept-pts-basic (Her saf tip sisteminin özellikleri) {lean="none: this library has only generation for a Π-type, not for the other forms of a term, and not Π-injectivity"}
 Her saf tip sisteminde şunlar geçerlidir.
 
 1. Yerine koyma: $\Gamma, x : A, \Delta \vdash t : C$ ve $\Gamma \vdash a : A$ ise $\Gamma, \Delta[x := a] \vdash t[x := a] : C[x := a]$ olur.
@@ -52,9 +52,6 @@ Madde 3 için türetim üzerinde tümevarım yapın. $C = B[x := a]$ olan applic
 Madde 4 için: Church-Rosser teoremi (@thm:ulc-church-rosser) aynı ispatla geçerlidir, çünkü $\Pi$ yalnızca fazladan bir bağlayıcıdır. $\Pi x{:}A.B$ ifadesinin bir indirgemesi $A$ ve $B$ içinde kalır, bu yüzden ortak indirgenmiş terim $\Pi x{:}A_2.B_2$ biçimindedir ve $A \twoheadrightarrow_\beta A_2$, $A' \twoheadrightarrow_\beta A_2$, $B \twoheadrightarrow_\beta B_2$, $B' \twoheadrightarrow_\beta B_2$ geçerlidir.
 :::
 
-::: lean lem:dept-pts-basic
-:::
-
 ::: theorem thm:dept-subject-reduction (Özne indirgemesi) {lean="none: the proof needs the injectivity of Pi types, which needs the confluence of beta reduction, and the proof is long"}
 Her saf tip sisteminde $\Gamma \vdash t : C$ ve $t \to_\beta t'$ ise $\Gamma \vdash t' : C$ olur.
 :::
@@ -65,7 +62,7 @@ Türetim üzerinde tümevarımla, bağlamdaki bir $\Gamma \to_\beta \Gamma'$ ad�
 Kalan durum, $t = (\lambda x{:}A.b)\,a$ terimi redeks ve $t' = b[x := a]$ iken application kuralıdır. Öncüller $\lambda x{:}A.b : \Pi x{:}A'.B'$ ve $a : A'$ yargılarıdır ve $C = B'[x := a]$ olur. Üretim, $\Gamma, x : A \vdash b : B$ ve $\Pi x{:}A.B =_\beta \Pi x{:}A'.B'$ olmak üzere $\Gamma \vdash \Pi x{:}A.B : s$ verir. Π-birebirliği gereğince $A =_\beta A'$ ve $B =_\beta B'$ olur. Üretim $\Gamma \vdash A : s_1$ verir, bu yüzden conversion $\Gamma \vdash a : A$ verir ve yerine koyma $\Gamma \vdash b[x := a] : B[x := a]$ verir. $\Pi x{:}A'.B'$ için madde 3, 2 ve 1, $\Gamma \vdash C : s_2$ verir. $B[x := a] =_\beta C$ olduğundan conversion $\Gamma \vdash b[x := a] : C$ verir.
 :::
 
-::: theorem thm:dept-cube (λ-küpü)
+::: theorem thm:dept-cube (λ-küpü) {lean="none: this library has only the types of the three terms in the systems with the rule, not the claim that the eight systems differ"}
 1. Küpün iki sisteminin kural kümeleri $\mathcal{R} \subseteq \mathcal{R}'$ ise $\mathcal{R}$ ile türetilebilen her yargı $\mathcal{R}'$ ile de türetilebilir. Yani @fig:dept-cube içindeki her ok bir kapsamadır.
 2. $A : *$ bağlamında, $\lambda B{:}*.\,\lambda x{:}B.x$ teriminin bir tipi ancak ve ancak sistemde $(\square, *)$ kuralı varsa vardır. Aynı biçimde $\lambda x{:}A.A$ teriminin bir tipi ancak ve ancak $(*, \square)$ kuralı varsa, $\lambda B{:}*.\,B \to B$ teriminin bir tipi ise ancak ve ancak $(\square, \square)$ kuralı varsa vardır. Böylece sekiz sistem, sekiz farklı terim kümesini tipler.
 :::
@@ -74,9 +71,6 @@ Kalan durum, $t = (\lambda x{:}A.b)\,a$ terimi redeks ve $t' = b[x := a]$ iken a
 Madde 1 geçerlidir, çünkü $\mathcal{R}$ ile yapılan bir türetim yalnızca $\mathcal{R}'$ kurallarını kullanır. Madde 2 için ilk terimi ele alırız, diğer ikisi benzerdir. $(\square, *)$ varsa terimin tipi $\Pi B{:}*.\,B \to B$ olur, çünkü $(*, *)$ kuralı $A : *, B : *$ bağlamında $B \to B : *$ verir.
 
 Tersine, $A : * \vdash \lambda B{:}*.\,\lambda x{:}B.x : C$ olsun. Üretim, $\Gamma = A : *, B : *$ içinde $\lambda x{:}B.x$ için bir $D$ tipi ve $A : * \vdash \Pi B{:}*.D : s$ verir, sonra $A : * \vdash * : s_1$, $\Gamma \vdash D : s_2$ ve bir $(s_1, s_2, s_3)$ kuralı verir. $*$ için üretim $s_1 =_\beta \square$ verir, dolayısıyla $s_1 = \square$ olur, çünkü farklı normal terimler β-eşit değildir. İç λ için üretim $D =_\beta B \to B$ verir ve Church-Rosser ile özne indirgemesinden $\Gamma \vdash B \to B : s_2$ çıkar. $B \to B$'nin iki parçasının da sırası $*$'dır ve küpün $(*, *)$ ile başlayan tek kuralı $(*, *, *)$ olduğundan $s_2 = *$ olur. Demek ki $(\square, *)$ kuralı sistemdedir.
-:::
-
-::: lean thm:dept-cube
 :::
 
 ::: algorithm alg:dept-pts (Bir saf tip sistemi için tip çıkarımı)

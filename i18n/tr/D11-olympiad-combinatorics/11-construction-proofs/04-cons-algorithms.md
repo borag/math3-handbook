@@ -1,7 +1,7 @@
 ---
 title: Varlığı ispatlayan algoritmalar
 source: content/D11-olympiad-combinatorics/11-construction-proofs/04-cons-algorithms.md
-source_hash: "950839df"
+source_hash: "3e92fef6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Sol: her kutuda bir madenî paradan $B_6$ kutusunda $A$ madenî paraya giden yol
 $B_5$ üzerinde bir tür 1 hamleyle başlayın, sonra $B_4$, $B_3$, $B_2$ ve $B_1$ üzerinde tür 2 hamleler yapın:
 
 $$
-(1, 1, 1, 1, 1, 1) \to (1, 1, 1, 1, 0, 3) \to (1, 1, 1, 0, 3, 0) \to (1, 1, 0, 3, 0, 0) \to (1, 0, 3, 0, 0, 0) \to (0, 3, 0, 0, 0, 0).
+\begin{aligned} (1, 1, 1, 1, 1, 1) &\to (1, 1, 1, 1, 0, 3) \to (1, 1, 1, 0, 3, 0) \\ &\to (1, 1, 0, 3, 0, 0) \to (1, 0, 3, 0, 0, 0) \to (0, 3, 0, 0, 0, 0). \end{aligned}
 $$
 
 @lem:cons-tower lemması $B_2, \dots, B_5$ kutularına uygulanınca $(0, 0, P_3, 0, 0, 0) = (0, 0, 16, 0, 0, 0)$ verir. @lem:cons-tower lemması $B_3, \dots, B_6$ kutularına uygulanınca $(0, 0, 0, P_{16}, 0, 0)$ verir.

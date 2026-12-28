@@ -1,7 +1,7 @@
 ---
 title: Nim
 source: content/D11-olympiad-combinatorics/12-games/04-cgt-nim.md
-source_hash: "b9240356"
+source_hash: "cf19fb0b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:cgt-nim-sum (Nim toplamı)
 $a$ ve $b$ ikili düzende yazılmış doğal sayılar olsun. Bunların **Nim toplamı** (nim-sum) $a \oplus b$, her basamağı, $a$ ile $b$'den tek biri o basamakta 1'e sahipse 1, aksi hâlde 0 olan sayıdır.
+:::
+
+::: lean def:cgt-nim-sum
 :::
 
 Nim toplamı aynı basamaktaki değerleri 2 modülünde toplar ve elde taşımaz. Örneğin ikili düzende $7 = 0111$ ve $9 = 1001$ olduğundan $7 \oplus 9 = 1110 = 14$ olur. Her basamakta $a \oplus b$ sayısının basamağı, iki basamağın 2 modülündeki toplamıdır. Bu yüzden 2 modülündeki toplamın kuralları basamak basamak geçerlidir:

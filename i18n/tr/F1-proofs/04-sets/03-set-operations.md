@@ -1,7 +1,7 @@
 ---
 title: Birleşim, kesişim ve fark
 source: content/F1-proofs/04-sets/03-set-operations.md
-source_hash: "ed8eebad"
+source_hash: "a2cb5bd7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,15 +15,24 @@ $$ A = \{1, 2, 3, 4, 6, 12\}, \qquad B = \{1, 2, 3, 6, 9, 18\} . $$
 $$ A \cup B = \{x \mid x \in A \text{ veya } x \in B\} . $$
 :::
 
+::: lean def:union
+:::
+
 ::: definition def:intersection (Kesişim)
 İki $A$ ve $B$ kümesinin **kesişim** (intersection) kümesi, hem $A$'da hem $B$'de olan nesnelerin kümesidir:
 $$ A \cap B = \{x \mid x \in A \text{ ve } x \in B\} . $$
 İki küme, ortak hiçbir elemanları olmadığında, yani $A \cap B = \varnothing$ olduğunda **ayrık** (disjoint) kümelerdir.
 :::
 
+::: lean def:intersection
+:::
+
 ::: definition def:set-difference (Fark)
 İki $A$ ve $B$ kümesinin **fark** (difference) kümesi, $A$'nın $B$'de olmayan elemanlarının kümesidir:
 $$ A \setminus B = \{x \in A \mid x \notin B\} . $$
+:::
+
+::: lean def:set-difference
 :::
 
 $A \cup B$ ifadesini “$A$ birleşim $B$”, $A \cap B$ ifadesini “$A$ kesişim $B$”, $A \setminus B$ ifadesini “$A$ fark $B$” diye okuyun. 12'nin ve 18'in bölenleri için

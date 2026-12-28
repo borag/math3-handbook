@@ -1,7 +1,7 @@
 ---
 title: "Fourier dönüşümü"
 source: content/N8-fourier-analysis/08-tempered-distributions/04-tdis-fourier.md
-source_hash: "6fc26b9e"
+source_hash: "100b56af"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ \hat T(\varphi) = T(\hat \varphi) \qquad \text{şu fonksiyonların her biri i
 
 @eq:tdis-hat-bound gereğince $|\hat T(\varphi)| \le C' q_N(\hat \varphi) \le C C' q_M(\varphi)$'dir, dolayısıyla $\hat T$ ılımlıdır. Yeni tanım eski dönüşümleri değiştirmemelidir.
 
-::: proposition prop:tdis-agreement ($L^1$ ve $L^2$ üzerindeki dönüşümlerle uyuşma)
+::: proposition prop:tdis-agreement ($L^1$ ve $L^2$ üzerindeki dönüşümlerle uyuşma) {lean="none: this library has the agreement on `L²`, but not on `L¹`"}
 1. $f \in L^1(\mathbb{R}^n)$ olsun. $f$ ılımlı distribüsyonunun dönüşümü $\hat f(\xi) = \int f(x) e^{-2\pi i x \cdot \xi} \, dx$ fonksiyonudur.
 2. $f \in L^2(\mathbb{R}^n)$ olsun. $f$ ılımlı distribüsyonunun dönüşümü, @def:plch-transform-l2 tanımındaki $\mathcal{F} f$ fonksiyonudur.
 :::
@@ -28,14 +28,11 @@ $$ \hat T(\varphi) = T(\hat \varphi) \qquad \text{şu fonksiyonların her biri i
 1\. madde çarpma formülüdür (@thm:ftr-multiplication): $T_f(\hat \varphi) = \int f \hat \varphi = \int \hat f \varphi$. 2\. madde için $L^2$'de $f_k \to f$ olan $f_k \in \mathcal{S}(\mathbb{R}^n)$ fonksiyonları alın (@prop:ftr-schwartz-dense). O zaman 1. madde gereğince $\int f_k \hat \varphi = \int \hat f_k \varphi$ olur. Plancherel teoremi gereğince $L^2$'de $\hat f_k \to \mathcal{F} f$ olur. Cauchy-Schwarz eşitsizliği gereğince iki taraf da yakınsar ve $\int f \hat \varphi = \int (\mathcal{F} f) \varphi$ olur.
 :::
 
-::: lean prop:tdis-agreement
-:::
-
 @prop:tdis-examples önermesinin 1. maddesi gereğince distribüsyon, fonksiyonu hemen her yerde belirler. Demek ki üç dönüşüm, ikisinin tanımlı olduğu her yerde uyuşur ve hepsi için $\hat f$ yazarız. Bölüm 6, $p > 2$ olan $f \in L^p(\mathbb{R}^n)$ durumunu bu bölüme bıraktı. Böyle bir $f$ bir ılımlı distribüsyondur, dolayısıyla $\hat f$ vardır. $L^\infty$'daki $f = 1$'in gösterdiği gibi, $\hat f$ bir fonksiyon olmak zorunda değildir.
 
 ## Kurallar
 
-::: proposition prop:tdis-rules (Kurallar)
+::: proposition prop:tdis-rules (Kurallar) {lean="none: this library has only the rule for one derivative, not the rules for translations and convolutions"}
 $T \in \mathcal{S}'(\mathbb{R}^n)$, $\beta$ bir çoklu indis, $h, \eta \in \mathbb{R}^n$ ve $\varphi \in \mathcal{S}(\mathbb{R}^n)$ olsun. O zaman şunlar geçerlidir:
 
 1. $\widehat{\partial^\beta T} = (2\pi i \xi)^\beta \, \hat T$ ve $\widehat{x^\beta T} = \big( \frac{i}{2\pi} \big)^{|\beta|} \partial^\beta \hat T$;
@@ -51,12 +48,9 @@ Ayrıca $2\pi i \xi_j \hat \varphi$, $\partial_j \varphi$'nin dönüşümüdür,
 Madde 3. $\psi \in \mathcal{S}(\mathbb{R}^n)$ olsun. @prop:plch-product gereğince $\hat \varphi \psi$'nin dönüşümü $\hat{\hat \varphi} * \hat \psi$'dir ve ters çevirme gereğince $\hat{\hat \varphi} = \tilde \varphi$'dir. Demek ki @prop:tdis-convolution-smooth önermesinin 2. maddesi $\widehat{T * \varphi}(\psi) = T(\tilde \varphi * \hat \psi) = T(\widehat{\hat \varphi \psi}) = \hat T(\hat \varphi \psi) = (\hat \varphi \hat T)(\psi)$ verir.
 :::
 
-::: lean prop:tdis-rules
-:::
-
 ## Deltalar, dalgalar ve polinomlar
 
-::: proposition prop:tdis-delta-transform (Deltalar, dalgalar ve polinomlar)
+::: proposition prop:tdis-delta-transform (Deltalar, dalgalar ve polinomlar) {lean="none: this library has only the transform of the delta at `0`, not those of waves and polynomials"}
 $a \in \mathbb{R}^n$ olsun ve $\beta$ bir çoklu indis olsun.
 
 1. $\hat \delta_a = e^{-2\pi i a \cdot \xi}$. Özel olarak $\hat \delta = 1$ ve $\widehat{\partial^\beta \delta} = (2\pi i \xi)^\beta$'dır.
@@ -66,9 +60,6 @@ $a \in \mathbb{R}^n$ olsun ve $\beta$ bir çoklu indis olsun.
 
 ::: proof
 1\. madde için $\hat \delta_a(\varphi) = \hat \varphi(a) = \int e^{-2\pi i a \cdot x} \varphi(x) \, dx$'tir. 2\. madde için ters çevirme $\int e^{2\pi i a \cdot x} \hat \varphi(x) \, dx = \varphi(a)$ verir. Gerisi, $\delta$'ya ve $1$'e uygulanan @prop:tdis-rules önermesinden çıkar.
-:::
-
-::: lean prop:tdis-delta-transform
 :::
 
 3\. maddedeki işareti, $\hat \varphi = \varphi$ ve $\varphi''(0) = -2\pi$ olan $\varphi(x) = e^{-\pi x^2}$ Gauss fonksiyonu üzerinde kontrol ederiz. Sol taraf $\int x^2 e^{-\pi x^2} \, dx = \frac{1}{2\pi} = 0.159155$ verir. Sağ taraf $-\frac{1}{4\pi^2} \varphi''(0) = \frac{1}{2\pi}$ verir.

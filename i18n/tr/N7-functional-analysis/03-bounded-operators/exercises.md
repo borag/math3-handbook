@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N7-functional-analysis/03-bounded-operators/exercises.md
-source_hash: "9f8e118d"
+source_hash: "9dcdb0b9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -109,4 +109,7 @@ Schur 1911'de Hilbert eşitsizliğindeki $\pi$ sabitinin en iyisi olduğunu gös
 
 ::: exercise exr:bop-lean {level=2 lean=true}
 Lean'de Mathlib ile `E` ve `F` gerçek normlu uzaylar ve `T : E →L[ℝ] F` olsun. Operatör normunu tanımlayan `‖T x‖ ≤ ‖T‖ * ‖x‖` sınırını ispatlayın. Sonra @def:bop-dual tanımındaki anlamda bir `f : StrongDual ℝ E` fonksiyoneli için aynı `‖f x‖ ≤ ‖f‖ * ‖x‖` sınırını ispatlayın.
+:::
+
+::: lean exr:bop-lean
 :::

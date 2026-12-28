@@ -1,7 +1,7 @@
 ---
 title: Öz-eşlenik biçim
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/02-strm-self-adjoint.md
-source_hash: "30142466"
+source_hash: "d3e84ce0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Karmaşık bir $z$ için bunu $\bar z$'ye uygularız. Açılar gerçek olduğund
 
 ## Gerçek özdeğerler ve ortogonal özfonksiyonlar
 
-::: theorem thm:strm-real-orthogonal (Özdeğerler gerçektir, özfonksiyonlar ortogonaldir)
+::: theorem thm:strm-real-orthogonal (Özdeğerler gerçektir, özfonksiyonlar ortogonaldir) {lean="none: this library has the orthogonality of the eigenfunctions, but not that every eigenvalue is real"}
 Düzgün bir Sturm-Liouville problemi için her özdeğer gerçektir. $y$ ve $z$, $\lambda \ne \mu$ özdeğerlerine ait özfonksiyonlarsa $\langle y, z \rangle_w = 0$ olur.
 :::
 
@@ -57,9 +57,6 @@ $$ 0 = \int_a^b \big( \bar y \, L y - y \, L \bar y \big) \, dt = (\lambda - \ba
 İntegral pozitiftir, bu yüzden $\lambda = \bar\lambda$ olur.
 
 Şimdi gerçek $\lambda \ne \mu$ için $L y = \lambda w y$ ve $L z = \mu w z$ olsun. Bir özfonksiyonun gerçek ya da sanal kısmı gerçek bir özfonksiyon olduğundan $y$ ve $z$'yi gerçek alabiliriz. O zaman @eq:strm-green eşitliği $0 = \int (z L y - y L z) \, dt = (\lambda - \mu) \int y z w \, dt$ verir, yani $\langle y, z \rangle_w = 0$ olur.
-:::
-
-::: lean thm:strm-real-orthogonal
 :::
 
 Ağırlık ortogonalliğin içinde yer alır. @ex:strm-euler örneği için teorem şunu söyler:

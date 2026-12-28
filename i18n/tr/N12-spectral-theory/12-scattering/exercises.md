@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N12-spectral-theory/12-scattering/exercises.md
-source_hash: "01fe6f0f"
+source_hash: "ec8a7351"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,7 @@ $L^2(\mathbb{R})$ üzerinde, $H^1(\mathbb{R})$ üzerinde $H_0 = -i \frac{d}{dx}$
 
 ::: exercise exr:scat-factorization {level=3}
 $H^1(\mathbb{R})$ üzerinde $A = \frac{d}{dx} + \tanh x$ ve $H = -\frac{d^2}{dx^2} - 2 \operatorname{sech}^2 x$ olsun.
+
 1. $A^* A = H + 1$ ve $A A^* = H_0 + 1$ olduğunu gösterin.
 2. $A^*$'ın, $-u'' = k^2 u$'nun çözümlerini $-u'' - 2 \operatorname{sech}^2 x \, u = k^2 u$'nun çözümlerine götürdüğünü gösterin ve $f_\pm$'yi bulun.
 3. @prop:scat-reflectionless önermesini çıkarın ve $\ker A = \mathbb{C} \operatorname{sech} x$'in bağlı durum olduğunu gösterin.
@@ -55,6 +56,7 @@ $\Omega_\pm(A, B)$ ve $\Omega_\pm(B, C)$ var olsun. $\Omega_\pm(A, C)$'nin var o
 
 ::: exercise exr:scat-cook-power {level=3}
 $\mathbb{R}^3$ üzerinde $\beta > 1$ ile $|V(x)| \le C (1 + |x|)^{-\beta}$ ve $V$ gerçek olsun.
+
 1. $\varphi_{a, b}(x) = e^{-|x - a|^2/2 + i b \cdot x}$ için, $s^2 = 1 + 4t^2$ ile $|e^{-itH_0} \varphi_{a, b}(x)| = s^{-3/2} e^{-|x - a - 2bt|^2/(2s^2)}$ olduğunu gösterin.
 2. $\gamma = \min(\beta, \frac54) > 1$ ile $|t| \ge 1$ için $\lVert V e^{-itH_0} \varphi_{a, b} \rVert \le C' |t|^{-\gamma}$ olduğunu gösterin.
 3. $\Omega_\pm(H_0 + V, H_0)$'ın var olduğu sonucuna varın.
@@ -62,6 +64,7 @@ $\mathbb{R}^3$ üzerinde $\beta > 1$ ile $|V(x)| \le C (1 + |x|)^{-\beta}$ ve $V
 
 ::: exercise exr:scat-step-barrier {level=3}
 $-u'' + Vu = k^2 u$'nun bir çözümünü, $V = V_j$ olan $j$-inci parça üzerinde, $\kappa_j = \sqrt{k^2 - V_j}$ ile $A_j e^{i\kappa_j x} + B_j e^{-i\kappa_j x}$ olarak yazın.
+
 1. $x_0$'da, ikisi de $k^2$'nin altında olan $V_1$'den $V_2$'ye bir basamak için, $(A_2, B_2)$'yi $(A_1, B_1)$'e götüren matrisi bulun.
 2. $x_0 = 0$'da $0$'dan $V_0 < k^2$'ye basamak için, yansıyan $\frac{k - \kappa}{k + \kappa}$ genliğini bulun ve iletilen akımın, gelen akımın $\frac{4k\kappa}{(k + \kappa)^2}$ kesri olduğunu gösterin.
 3. İki basamağı çarparak @exr:scat-square-barrier alıştırmasındaki engeli elde edin.
@@ -73,12 +76,14 @@ $-u'' + Vu = k^2 u$'nun bir çözümünü, $V = V_j$ olan $j$-inci parça üzeri
 
 ::: exercise exr:scat-cook1957 {level=4 source=cook1957}
 Cook [@cook1957], $V \in L^2(\mathbb{R}^3)$ için dalga operatörlerinin varlığını @thm:scat-cook teoreminin akıl yürütmesiyle ispatladı.
+
 1. $e^{-|x|}/|x|$ Yukawa potansiyelinin $L^2(\mathbb{R}^3)$'te olduğunu, $1/|x|$ Coulomb potansiyelinin ise hiçbir $r \in [2, 3]$ için $L^2 + L^r$'de olmadığını gösterin.
 2. $2 < r < 3$ ile $V \in L^r(\mathbb{R}^3)$ ve $p = \frac{2r}{r - 2}$ olsun. @eq:scat-dispersive, üniterlik ve $|u|^p \le \lVert u \rVert_\infty^{p - 2} |u|^2$'den çıkan $\lVert u \rVert_p \le \lVert u \rVert_\infty^{2/r} \lVert u \rVert_2^{1 - 2/r}$ sınırıyla $\lVert e^{-itH_0} \varphi \rVert_p \le (4\pi |t|)^{-3/r} \lVert \varphi \rVert_1^{2/r} \lVert \varphi \rVert_2^{1 - 2/r}$ olduğunu gösterin ve $\Omega_\pm$'nin var olduğunu çıkarın.
 :::
 
 ::: exercise exr:scat-enss1978 {level=4 source=enss1978}
 Enss [@enss1978] asimptotik tamlığı bir paketi zaman içinde izleyerek ispatladı. Akıl yürütmesini, $V$ sınırlı, gerçek ve $[-1, 1]$'in dışında sıfır olmak üzere $L^2(\mathbb{R})$ üzerinde $H = H_0 + V$ için uygulayın.
+
 1. $\psi \in \mathcal{H}_c(H)$ olsun. @thm:ston-rage ile, her $R$ için $\lVert \chi_{[-R, R]} e^{-it_n H} \psi \rVert \to 0$ olan $t_n \to \infty$ zamanlarını bulun.
 2. $e^{-it_n H} \psi$'nin uzaktaki parçasını, $P = -i \frac{d}{dx}$ momentumunun işareti çarpı $x$'in işaretine göre bir giden ve bir gelen parçaya ayırın. Serbest hareket altında, $[-R, R]$'nin dışında başlayan bir giden paketin $[-1, 1]$ ile, $R \to \infty$ iken $0$'a yakınsayan bir kütleyle kesiştiğini gösterin. Aynısını geçmişte bir gelen paket için gösterin.
 3. $e^{-it_n H} \psi$'nin büyük $n$ için $\operatorname{ran} \Omega_+$'ya yakın olduğunu ve $\psi \in \operatorname{ran} \Omega_+$ olduğunu çıkarın.

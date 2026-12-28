@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/P5-information-theory/01-entropy-chain-rule/solutions.md
-source_hash: "101d0676"
+source_hash: "1212e49b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -181,7 +181,7 @@ $$ H(X) \le \sum_k p(k) \log \frac1{q(k)} \le 1 + 2 \sum_k p(k) \log k = 1 + 2 \
 $$ \mathbb{E}[(\log X)^s] = \sum_{k \ge 2} \frac{c}{k (\log k)^{2 - s}} . $$
 Terimler azalır, bu yüzden @prop:ser-condensation gereğince seri, $\sum_j c \, j^{-(2 - s)}$ ile birlikte yakınsar. $2 - s > 1$ olduğundan $1 < r < 2 - s$ olan bir $r$ rasyonel sayısı vardır. Terimler en çok $c \, j^{-r}$'dir ve bu seri @prop:p-series gereğince yakınsar.
 
-3. $p$ azalan ise $1 \ge p(1) + \cdots + p(k) \ge k \, p(k)$ olur, bu yüzden $p(k) > 0$ olduğu her durumda $\log(1/p(k)) \ge \log k$'dir. Ortalamayı alın: $H(X) \ge \mathbb{E}[\log X]$.
+3. $p$ artmayan ise $1 \ge p(1) + \cdots + p(k) \ge k \, p(k)$ olur, bu yüzden $p(k) > 0$ olduğu her durumda $\log(1/p(k)) \ge \log k$'dir. Ortalamayı alın: $H(X) \ge \mathbb{E}[\log X]$.
 
 Koşul olmadan bu sağlanmayabilir. $j = 1, 2, \ldots$ için $2^{-j}$ olasılıkla $X = 2^{2^j}$ olsun. O zaman $H(X) = \sum j \, 2^{-j} = 2$ olur, ama $\mathbb{E}[\log X] = \sum 2^{-j} \cdot 2^j = \infty$.
 :::

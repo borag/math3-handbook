@@ -1,7 +1,7 @@
 ---
 title: Kuvvet kümeleri ve çarpımlar
 source: content/F1-proofs/04-sets/06-power-sets-and-products.md
-source_hash: "85fb5593"
+source_hash: "d2ccb1de"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bu kısım, verilen kümelerden iki yeni küme yapar. Birincisi bir kümenin bü
 ::: definition def:power-set (Kuvvet kümesi)
 $A$ kümesinin **kuvvet kümesi** (power set), $A$'nın bütün alt kümelerinin kümesidir:
 $$ \mathcal{P}(A) = \{S \mid S \subseteq A\} . $$
+:::
+
+::: lean def:power-set
 :::
 
 Yani $S \in \mathcal{P}(A)$ ile $S \subseteq A$ aynı anlama gelir. $\mathcal{P}(A)$'nın elemanları kümelerdir. @prop:sets-subset-basics gereğince boş küme ve $A$ her zaman bu elemanlardan ikisidir.
@@ -50,6 +53,9 @@ Bir **sıralı ikili** (ordered pair) $(a, b)$, bir birinci bileşen $a$ ve bir 
 $$ (a, b) = (c, d) \quad\text{ancak ve ancak}\quad a = c \text{ ve } b = d . $$
 :::
 
+::: lean def:sets-ordered-pair
+:::
+
 Yani $(1, 2) \neq (2, 1)$ iken $\{1, 2\} = \{2, 1\}$ olur. Ayrıca $(1, 1)$ iki bileşeni eşit olan bir ikilidir, $\{1, 1\} = \{1\}$ ise tek elemanlıdır. Aynı biçimde bir sıralı üçlü $(a, b, c)$'nin üç bileşeni vardır ve uzunluğu $n$ olan bir $(a_1, \dots, a_n)$ listesinin sırayla $n$ bileşeni vardır.
 
 ::: remark rem:sets-kuratowski
@@ -61,6 +67,9 @@ Bir ikili kümelerden yapılabilir. 1921'de Kazimierz Kuratowski $(a, b) = \{\{a
 ::: definition def:cartesian-product (Kartezyen çarpım)
 $A$ ve $B$ kümelerinin **Kartezyen çarpım**ı (Cartesian product), birinci bileşeni $A$'da, ikinci bileşeni $B$'de olan bütün sıralı ikililerin kümesidir:
 $$ A \times B = \{(a, b) \mid a \in A \text{ ve } b \in B\} . $$
+:::
+
+::: lean def:cartesian-product
 :::
 
 Ad, düzlemin her noktasını bir sayı ikilisiyle anlatan René Descartes'ın anısına verilmiştir. Okul geometrisindeki düzlem $\mathbb{R} \times \mathbb{R}$'dir ve onu $\mathbb{R}^2$ yazarız. Aynı biçimde $A \times A$, $A^2$'dir ve $A_1 \times \dots \times A_n$, her $i$ için $a_i \in A_i$ olan $(a_1, \dots, a_n)$ listelerinin kümesidir.
@@ -81,6 +90,9 @@ $A$'nın $m$ elemanı ve $B$'nin $n$ elemanı varsa $A \times B$'nin $mn$ eleman
 
 ::: proof
 Her $b \in B$ için ikinci bileşeni $b$ olan ikililer, $a \in A$ olmak üzere $(a, b)$ ikilileridir. Bunlardan $m$ tane vardır, her $a$ için bir tane, ve hepsi farklıdır, çünkü birinci bileşenleri farklıdır. $B$'nin iki farklı elemanı $b$ ve $b'$ için $b$ elemanının satırı ile $b'$ elemanının satırı ortak bir ikili içermez, çünkü ikinci bileşenleri farklıdır. $A \times B$'nin her ikilisi, ikinci bileşeninin satırında bulunur. Böylece $A \times B$, her biri $m$ ikiliden oluşan $n$ ayrık satırın birleşimidir ve $mn$ elemanı vardır.
+:::
+
+::: lean prop:sets-product-size
 :::
 
 $A$ ya da $B$ boşsa hiç ikili yoktur: $A \times \varnothing = \varnothing \times B = \varnothing$. Bu, $m \cdot 0 = 0$ sayımıyla uyuşur.

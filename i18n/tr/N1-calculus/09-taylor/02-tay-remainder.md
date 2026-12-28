@@ -1,7 +1,7 @@
 ---
 title: Kalan
 source: content/N1-calculus/09-taylor/02-tay-remainder.md
-source_hash: "1277d90c"
+source_hash: "2106c596"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ R_n(x)\, G'(\xi) = \big(G(x) - G(a)\big) \frac{f^{(n+1)}(\xi)}{n!} (x - \xi)^
 @thm:taylor-lagrange için $G(t) = (x - t)^{n+1}$ alın. O zaman $G'(\xi) = -(n + 1)(x - \xi)^n \ne 0$ ve $G(x) - G(a) = -(x - a)^{n+1}$ olur. $G'(\xi)$'ye bölünce @eq:tay-lagrange bulunur. @thm:taylor-cauchy için $G(t) = t$ alın. O zaman $G' = 1$ ve $G(x) - G(a) = x - a$ olur, bu da @eq:tay-cauchy eşitliğini verir.
 :::
 
+::: lean thm:taylor-cauchy
+:::
+
 İki biçim, aynı $R_n(x)$ sayısını farklı $\xi$ noktalarıyla yazmanın iki yoludur. En çok kullanılan Lagrange biçimidir. Cauchy biçimi bazı durumlarda daha iyi sınırlar verir, @exr:tay-log-series içinde olduğu gibi. $n = 0$ için ikisi de ortalama değer teoremidir.
 
 Teorem $\xi$'nin nerede olduğunu söylemez, bu yüzden uygulamada $a$ ile $x$ arasında $f^{(n+1)}$ için bir sınır kullanırız.
@@ -40,6 +43,9 @@ Teorem $\xi$'nin nerede olduğunu söylemez, bu yüzden uygulamada $a$ ile $x$ a
 ::: corollary cor:tay-bound (Hata sınırı)
 @thm:taylor-lagrange içindeki varsayımlar altında, $a$ ile $x$ arasındaki bütün $t$ için $|f^{(n+1)}(t)| \le M$ olsun. O zaman şu eşitsizlik geçerlidir:
 $$ |f(x) - T_n(x)| \le \frac{M}{(n+1)!} |x - a|^{n+1} . $$ {#eq:tay-bound}
+:::
+
+::: lean cor:tay-bound
 :::
 
 Sınırı küçük yapan iki çarpan vardır: $x$, $a$'ya yakınken $|x - a|^{n+1}$ kuvveti ve büyük $n$ için $(n+1)!$ faktöriyeli. $M$ sınırı $n$ ile büyüyebilir ve o zaman faktöriyelin baskın çıkması gerekir.

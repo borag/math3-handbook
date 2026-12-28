@@ -1,7 +1,7 @@
 ---
 title: Hassas bağımlılık
 source: content/N4-ordinary-differential-equations/04-dependence/08-dep-sensitive.md
-source_hash: "d48d64b0"
+source_hash: "afae9d00"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $$ \operatorname{div} \mathbf{f} = -\sigma - 1 - \beta = -\tfrac{41}{3} $$
 
 Hacim küçülür ama her çözümün bir denge noktasına gittiği doğru değildir. Bir çözüm $C_+$ çevresinde birkaç kez döner, sonra karşıya geçip $C_-$ çevresinde birkaç kez döner ve bu böyle, hiç tekrarlanmayan bir örüntüyle sürer. @fig:dep-lorenz içindeki resim bir çözümü $(x, z)$ düzleminde gösterir. Çözüm, bir sonraki önermenin ispatladığı gibi, uzayın sınırlı bir kısmında kalır.
 
-::: proposition prop:dep-lorenz-bounded (Lorenz çözümleri sınırlıdır)
+::: proposition prop:dep-lorenz-bounded (Lorenz çözümleri sınırlıdır) {lean="none: this library has only the derivative of `V` along a solution, not that the solutions are bounded"}
 $V(x, y, z) = x^2 + y^2 + (z - \sigma - \rho)^2$ olsun. @eq:dep-lorenz denkleminin her çözümü boyunca şu eşitlik sağlanır:
 $$ \frac{d}{dt} V = -2 \big( \sigma x^2 + y^2 + \beta z^2 - \beta(\sigma + \rho) z \big) . $$
 Öyle bir $M$ sayısı vardır ki her $t \ge 0$ için $V(\mathbf{x}(t)) \le \max\big(V(\mathbf{x}(0)), M\big)$ olur. Özel olarak, her çözüm bütün $t \ge 0$ için vardır ve sınırlı kalır.
@@ -34,9 +34,6 @@ $$ 2x \sigma(y - x) + 2y \big( x(\rho - z) - y \big) + 2(z - \sigma - \rho)(xy -
 $xy$ içeren terimler $2\sigma xy + 2\rho xy - 2(\sigma + \rho) xy = 0$ eder ve $-2xyz$ ile $2xyz$ terimleri birbirini götürür. Geriye $-2\sigma x^2 - 2y^2 - 2\beta z^2 + 2\beta(\sigma + \rho)z$ kalır; bu da formüldür.
 
 $\sigma x^2 + y^2 + \beta z^2 \le \beta(\sigma + \rho) z$ koşulunu sağlayan $E$ kümesi bir elipsoittir, dolayısıyla kompakttır ve $V$ bu kümede bir $M$ maksimum değeri alır. $E$'nin dışında $\frac{d}{dt}V < 0$ olur. $c = \max(V(\mathbf{x}(0)), M)$ olsun ve maksimal aralıkta bir $t > 0$ için $V(\mathbf{x}(t)) > c$ olduğunu varsayalım. $s$, $t$'den önce $V(\mathbf{x}(s)) = c$ olan son an olsun. $(s, t]$ üzerinde $V(\mathbf{x}) > c \ge M$ olur, yani $\mathbf{x}$, $E$'nin dışında kalır ve $V$ orada azalır. O zaman $V(\mathbf{x}(t)) < V(\mathbf{x}(s)) = c$ olur ki bu yanlıştır. Demek ki çözüm $\{V \le c\}$ kompakt kümesinde kalır ve @thm:exu-blowup gereğince her $t \ge 0$ için vardır.
-:::
-
-::: lean prop:dep-lorenz-bounded
 :::
 
 ::: figure fig:dep-lorenz {fig=n4-dep-lorenz width=0.55}

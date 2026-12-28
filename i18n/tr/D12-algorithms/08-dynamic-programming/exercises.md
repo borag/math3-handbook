@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D12-algorithms/08-dynamic-programming/exercises.md
-source_hash: "587bd634"
+source_hash: "a7e2f78f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,6 +51,7 @@ Knuth'un probleminde, başarısız aramaların da ağırlıkları vardır. $i, \
 
 ::: exercise exr:dyp-hirschberg {level=3}
 $m \ge 2$ ve $h = \lfloor m/2 \rfloor$ olsun. $c^{+}(j) = \operatorname{lcs}(x_{\le h}, y_{\le j})$ olsun ve $c^{-}(j)$, $x_{h+1} \cdots x_m$ ile $y_{j+1} \cdots y_n$ kelimelerinin lcs değeri olsun.
+
 1. $\operatorname{lcs}(x, y) = \max_{0 \le j \le n} \bigl(c^{+}(j) + c^{-}(j)\bigr)$ olduğunu gösterin.
 2. İki satırın hesabının $O(mn)$ adım aldığını ve $O(n)$ bellek kullandığını gösterin.
 3. En iyi $j$ noktasında bölüp iki yarı üzerinde özyineleme uygulayın ve toplam sürenin en çok $mn$'nin bir sabit katı olduğunu, belleğin ise $O(m + n)$ kaldığını gösterin [@hirschberg1975].

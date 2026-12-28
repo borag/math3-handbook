@@ -1,7 +1,7 @@
 ---
 title: "Bir denklem, birçok çözüm"
 source: content/N9-partial-differential-equations/01-examples-classification/01-pcl-opening.md
-source_hash: "709babf7"
+source_hash: "9eb21bbb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bu kural bir teorem değildir. Kısım 1.5, bir doğru üzerindeki $u$ ve $u_y$'
 
 Bir $\alpha = (\alpha_1, \dots, \alpha_n)$ [[multi-index|çoklu indisi]] için $D^\alpha u = \partial_{x_1}^{\alpha_1} \cdots \partial_{x_n}^{\alpha_n} u$ ve $|\alpha| = \alpha_1 + \dots + \alpha_n$ yazın. $|\alpha| = k$ olan bütün $D^\alpha u$ türevlerinin listesi için $D^k u$ yazın.
 
-::: definition def:pcl-order-linear (Mertebe, doğrusal, yarı doğrusal, kuazi doğrusal)
+::: definition def:pcl-order-linear (Mertebe, doğrusal, yarı doğrusal, kuazi doğrusal) {lean="none: this library has only the linear operator, not the semilinear and quasilinear equations"}
 $U \subseteq \mathbb{R}^n$ açık ve $m \ge 1$ olsun. $U$ üzerinde bir kısmi diferansiyel denklem, verilen bir $F$ fonksiyonuyla, $U$ üzerinde bilinmeyen bir $u$ fonksiyonu için şu biçimde bir denklemdir:
 $$ F(x, u, Du, \dots, D^m u) = 0 , \qquad x \in U , $$
 Denklemde $u$'nun $m$ mertebeli bir türevinin bulunduğu en büyük $m$ sayısına **kısmi diferansiyel denklemin mertebesi** (order of a partial differential equation) denir. Klasik çözüm, denklemin $U$'nun her noktasında sağlandığı bir $u \in C^m(U)$ fonksiyonudur.
@@ -29,9 +29,6 @@ Denklemde $u$'nun $m$ mertebeli bir türevinin bulunduğu en büyük $m$ sayıs�
 2. $\sum_{|\alpha| = m} a_\alpha(x) D^\alpha u + H(x, u, \dots, D^{m-1} u) = 0$ biçimindeyse yarı doğrusaldır.
 3. $m$ mertebeli türevlere göre doğrusalsa, bu denkleme **kuazi doğrusal denklem** (quasilinear equation) denir: bu türevlerin katsayıları $a_\alpha(x, u, \dots, D^{m-1} u)$'dur ve öteki terimler en çok $m - 1$ mertebeli türevler içerir.
 4. Kuazi doğrusal değilse tümüyle doğrusal olmayan bir denklemdir.
-:::
-
-::: lean def:pcl-order-linear
 :::
 
 Doğrusal bir denklem yarı doğrusaldır, yarı doğrusal bir denklem de kuazi doğrusaldır.

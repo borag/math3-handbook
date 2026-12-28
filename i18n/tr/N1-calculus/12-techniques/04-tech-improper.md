@@ -1,7 +1,7 @@
 ---
 title: Has olmayan integraller
 source: content/N1-calculus/12-techniques/04-tech-improper.md
-source_hash: "191eeca2"
+source_hash: "f544b2c8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,10 +31,16 @@ limit $\mathbb{R}$ içinde varsa.
 $\int_{-\infty}^b f$ integrali ve $[a, b)$ üzerinde tanımlı bir fonksiyon için $\int_a^b f$ integrali de aynı biçimde tanımlanır; sırasıyla $a \to -\infty$ ve $c \to b^-$ alınır.
 :::
 
+::: lean def:improper-integral
+:::
+
 Limitler, @def:limit-at-infinity ve @def:one-sided-limit içindeki gibi, $b$ ve $c$ değişkenlerinin fonksiyonlarının limitleridir. $f$, Bölüm 10 anlamında $[a, b]$ üzerinde integrallenebilirse, @eq:tech-improper-singular Riemann integraliyle aynı sayıyı verir. Gerçekten de $\lvert f \rvert$ için bir $B$ sınırı alınırsa $\lvert \int_a^b f - \int_c^b f \rvert = \lvert \int_a^c f \rvert \le B (c - a)$ olur.
 
 ::: definition def:improper-converges (Has olmayan integralin yakınsaklığı)
 Has olmayan bir integral, @def:improper-integral içindeki limit $\mathbb{R}$ içinde varsa *yakınsar*, yoksa *ıraksar*. $\lvert f \rvert$ fonksiyonunun integrali yakınsıyorsa, $f$ fonksiyonunun integrali *mutlak olarak* yakınsar. $f$'nin integrali bir $(a, b)$ aralığının iki ucunda da has olmayan bir integralse ($a$ değeri $-\infty$, $b$ değeri $\infty$ olabilir), bir $m \in (a, b)$ noktası seçin. O zaman $\int_a^m f$ ve $\int_m^b f$ ikisi de yakınsıyorsa $\int_a^b f$ yakınsar ve değeri bunların toplamıdır.
+:::
+
+::: lean def:improper-converges
 :::
 
 Tanımın sonundaki değer, integralin toplamsallığı (@thm:integral-properties) sayesinde $m$'ye bağlı değildir. Aynı kural, $f$'nin sınırsız olduğu bir iç noktada da aralığı ikiye böler.
@@ -85,6 +91,9 @@ $f$, her $b > a$ için $[a, b]$ üzerinde integrallenebilir olsun. $\int_a^\inft
 
 ::: proof
 $\lvert f \rvert$ fonksiyonu @thm:integral-properties teoremine göre her $[a, b]$ üzerinde integrallenebilirdir, $f + \lvert f \rvert$ fonksiyonu da öyledir. $0 \le f + \lvert f \rvert \le 2 \lvert f \rvert$ olur. @prop:improper-comparison önermesine göre $\int_a^\infty (f + \lvert f \rvert)$ yakınsar. O zaman $\int_a^b f = \int_a^b (f + \lvert f \rvert) - \int_a^b \lvert f \rvert$ ifadesinin $b \to \infty$ iken bir limiti vardır. Sınır, $-\lvert f \rvert \le f \le \lvert f \rvert$ eşitsizliğinden ve limitte sıralama özelliğinden çıkar.
+:::
+
+::: lean prop:tech-absolute-convergence
 :::
 
 ::: example ex:tech-comparisons (Karşılaştırmalar)

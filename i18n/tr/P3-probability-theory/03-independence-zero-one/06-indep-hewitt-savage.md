@@ -1,7 +1,7 @@
 ---
 title: Değiştirilebilir olaylar ve Hewitt-Savage yasası
 source: content/P3-probability-theory/03-independence-zero-one/06-indep-hewitt-savage.md
-source_hash: "b8ec23dc"
+source_hash: "88661690"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ $\mathbb{N} = \{1, 2, \ldots\}$ kümesinin sonlu bir permütasyonu, bir sonlu k�
 $X = (X_1, X_2, \ldots)$ gerçek değerli rastgele değişkenlerin bir dizisi, yani çarpım σ-cebiriyle donatılmış $\mathbb{R}^{\mathbb{N}}$ içinde bir rastgele eleman olsun. Çarpım σ-cebirinin bir $B$ kümesi, her sonlu $\pi$ permütasyonu ve her $x \in \mathbb{R}^{\mathbb{N}}$ için $x \circ \pi \in B$ olması ile $x \in B$ olması denk ise simetriktir. Simetrik bir $B$ kümesiyle yazılan $\{X \in B\}$ olayı değiştirilebilir bir olaydır. Bu olaylar $X$'in **değiştirilebilir σ-cebir**ini (exchangeable σ-algebra) oluşturur.
 :::
 
+::: lean def:indep-exchangeable
+:::
+
 Koşullar tümleyenler ve sayılabilir birleşimler altında korunduğu için simetrik kümeler bir σ-cebir oluşturur. Dolayısıyla değiştirilebilir olaylar bir σ-cebir oluşturur. Her kuyruk olayı değiştirilebilirdir. Gerçekten, her $n$ için bir $A$ kuyruk olayı, $n$'den sonraki koordinatların σ-cebiri olan $\sigma(x_{n+1}, x_{n+2}, \ldots)$ içinde bir $B_n$ ile $\{X \in B_n\}$ biçimindedir. $B_n$ kümesi $n$ ile değişebilir, bu yüzden $B = \limsup_n B_n$ alın. O zaman $A = \limsup_n \{X \in B_n\} = \{X \in B\}$ olur ve her $m$ için $B = \limsup_{n \ge m} B_n$ kümesi $\sigma(x_{m+1}, x_{m+2}, \ldots)$ içindedir. Sonlu bir $\pi$ permütasyonu, bir $m$'den sonraki bütün yerleri sabit tutar ve $B$ yalnızca bu yerlere bağlıdır. Dolayısıyla $x \circ \pi \in B$ olması ile $x \in B$ olması denktir.
 
 Değiştirilebilir σ-cebir daha büyüktür. Kuyruk olayı olmayan değiştirilebilir olaylar şunlardır:
@@ -80,6 +83,9 @@ $\mathcal{F}_1 \subseteq \mathcal{F}_2 \subseteq \cdots$ σ-cebirler olsun ve $A
 $\mathcal{G}$, bu özelliği taşıyan $A$ olaylarının sınıfı olsun. $\mathcal{G}$, $A_n = A$ alınarak her $\mathcal{F}_n$'yi içerir. $\mathcal{G}$'nin bir σ-cebir olduğunu göstereceğiz, böylece $\mathcal{G}$, $\sigma\big(\bigcup_n \mathcal{F}_n\big)$'yi içerir.
 
 $\mathcal{G}$, $\Omega$'yı içerir. Tümleyenler altında kapalıdır, çünkü $A^c \mathbin{\triangle} A_n^c = A \mathbin{\triangle} A_n$. $A^{(1)}, A^{(2)}, \ldots$ kümeleri $\mathcal{G}$ içinde olsun ve birleşimleri $A$ olsun. Süreklilikten, $\mathbb{P}\big(A \setminus \bigcup_{k \le K} A^{(k)}\big) < \varepsilon / 2$ olacak biçimde bir $K$ vardır. Her $k \le K$ için $\mathbb{P}(A^{(k)} \mathbin{\triangle} B_k) < \varepsilon / (2K)$ olacak biçimde $n_k$ ve $B_k \in \mathcal{F}_{n_k}$ alın. $n = \max_k n_k$ ve $B = \bigcup_{k \le K} B_k \in \mathcal{F}_n$ koyun. $A \mathbin{\triangle} B$ içindeki bir nokta ya $A \setminus \bigcup_{k \le K} A^{(k)}$ içindedir ya da bir $A^{(k)} \mathbin{\triangle} B_k$ içindedir, bu yüzden $\mathbb{P}(A \mathbin{\triangle} B) < \varepsilon / 2 + K \cdot \varepsilon / (2K) = \varepsilon$.
+:::
+
+::: lean lem:indep-approximation
 :::
 
 Şimdi değiştirilebilir olaylar için 0-1 yasası olan **Hewitt-Savage 0-1 yasası**nı (Hewitt-Savage 0-1 law) ispatlayabiliriz.

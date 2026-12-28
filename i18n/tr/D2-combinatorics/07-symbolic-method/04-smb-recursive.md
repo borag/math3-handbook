@@ -1,7 +1,7 @@
 ---
 title: Özyinelemeli sınıflar
 source: content/D2-combinatorics/07-symbolic-method/04-smb-recursive.md
-source_hash: "dec0d41a"
+source_hash: "08a4ee40"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Büyüklüğü $n$ olan bir büyük Schröder yolu, $(0, 0)$ noktasından $(2n, 
 Büyüklüğü 3 olan 22 büyük Schröder yolu, düz adım sayısına göre sıralanmıştır: hiç düz adımı olmayan 5 yol, ki bunlar Dyck yollarıdır, bir düz adımlı 10, iki düz adımlı 6 ve üç düz adımlı 1 yol. Düz adımlar renklidir.
 :::
 
-::: proposition prop:smb-schroeder (Schröder sayıları)
+::: proposition prop:smb-schroeder (Schröder sayıları) {lean="none: this library has only the equation of the series, not the paths and the trees"}
 1. $R(x) = \sum_n r_n x^n$ serisi $R = 1 + xR + xR^2$ eşitliğini sağlar, dolayısıyla şu eşitlik geçerlidir:
 $$ R(x) = \frac{1 - x - \sqrt{1 - 6x + x^2}}{2x} , $$ {#eq:smb-schroeder}
 ve değerleri $1, 2, 6, 22, 90, 394, 1806$ olur.
@@ -63,9 +63,6 @@ $$ S = x + \frac{S^2}{1 - S} , \qquad \text{yani,} \qquad 2S^2 - (1 + x) S + x =
 Bu denklemin, yukarıdaki gibi, sabit terimi 0 olan tek bir çözümü vardır. $S = x(1 + R)/2$ koyun. O zaman madde 1 gereğince şu eşitlik geçerlidir:
 $$ 2S^2 - (1 + x) S + x = \frac{x}{2} \bigl( x(1 + R)^2 - (1 + x)(1 + R) + 2 \bigr) = \frac{x}{2} \bigl( xR^2 + xR + 1 - R \bigr) = 0 $$
 Böylece $S = x(1 + R)/2$ bulunur. $x^{n+1}$'in katsayısı, $n \ge 1$ için $s_n = r_n/2$ verir.
-:::
-
-::: lean prop:smb-schroeder
 :::
 
 Madde 2'deki ağaçlar, $n + 1$ harfli bir kelimenin parantezlemeleridir. Burada bir parantez, ikiden başlayarak istenen sayıda terim içerebilir. Üç harf için bunlar $abc$, $(ab)c$ ve $a(bc)$ olur, yani $s_2 = 3$. E. Schröder onları 1870'te saydı ve $s_n$ sayıları, [küçük Schröder sayıları]{.idx} olan $1, 1, 3, 11, 45, 197, 903, 4279, 20\,793, 103\,049$ sayılarıdır. Sonuncusu, on harf için olanı, notların anlattığı gibi Plutarkhos'un bir metninde yer alır.

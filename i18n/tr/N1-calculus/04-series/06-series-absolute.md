@@ -1,7 +1,7 @@
 ---
 title: Mutlak ve koşullu yakınsaklık
 source: content/N1-calculus/04-series/06-series-absolute.md
-source_hash: "1e311f0a"
+source_hash: "b7bbfdb5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Alterne seri testi burada uygulanamaz, karşılaştırma testleri de negatif olm
 
 ::: definition def:absolute-convergence (Mutlak yakınsaklık)
 $\sum |a_n|$ serisi yakınsıyorsa $\sum a_n$ serisine **mutlak yakınsak** (absolutely convergent) denir ya da serinin mutlak yakınsadığı söylenir.
+:::
+
+::: lean def:absolute-convergence
 :::
 
 ::: proposition prop:absolute-implies-convergent (Mutlak yakınsaklık yakınsaklığı gerektirir)
@@ -40,6 +43,9 @@ Bu önermeyle son iki kısımdaki her test, terimleri herhangi bir işarette ola
 Yakınsayan ama mutlak yakınsamayan bir seriye **koşullu yakınsak** (conditionally convergent) denir.
 :::
 
+::: lean def:conditional-convergence
+:::
+
 Bunun standart örneği $1 - \frac12 + \frac13 - \cdots$ alterne harmonik serisidir: @thm:alternating-series-test gereğince yakınsar, terimlerinin büyüklüklerinden oluşan seri ise ıraksayan harmonik seridir. Aynısı $\sum (-1)^{n+1}/\sqrt n$ için de geçerlidir. Öbür yönde, tanıma uymayan örnek $\sum (-1)^n$ serisidir: terimlerinin büyüklükleri 0'a yakınsamaz, bu yüzden ne mutlak ne koşullu yakınsaktır; ıraksar.
 
 ## Terimlerin sırasını değiştirmek
@@ -52,6 +58,9 @@ Bu, alterne harmonik serinin yarısıdır. Daha kesin söylersek, yeni serinin $
 
 ::: definition def:rearrangement (Yeniden düzenleme)
 $\sigma : \{1, 2, 3, \dots\} \to \{1, 2, 3, \dots\}$ birebir örten bir fonksiyon olsun. $\sum_{n=1}^\infty a_{\sigma(n)}$ serisine, $\sum_{n=1}^\infty a_n$ serisinin bir **yeniden düzenleme**si (rearrangement) denir.
+:::
+
+::: lean def:rearrangement
 :::
 
 $\sigma$'nın birebir örten olması, her $a_k$ teriminin yeni seride $n = \sigma^{-1}(k)$ yerinde bir kez ve yalnızca bir kez göründüğünü söyler. Yukarıdaki seri için $\sigma$, $1, 2, 4, 3, 6, 8, 5, 10, 12, \dots$ indislerini sıralar.
@@ -68,6 +77,9 @@ $$ |t_m - s_N| \le \sum_{k > N} |a_k| < \varepsilon , \qquad |t_m - L| \le |t_m 
 Yani $t_m \to L$ olur. $|a_{\sigma(n)}|$ terimleri için aynı akıl yürütme, $\sum |a_{\sigma(n)}|$ serisinin yakınsadığını gösterir.
 :::
 
+::: lean prop:ser-rearrange-absolute
+:::
+
 ## Riemann teoremi
 
 Koşullu yakınsak seriler için bunun tersi, en güçlü biçimiyle geçerlidir. @fig:ser-rearrangement içindeki resim, $1 - \frac12 + \frac13 - \cdots$ serisinin toplamı 2 olan bir yeniden düzenlemesini gösteriyor. Kural açgözlüdür: toplam 2'yi geçene kadar pozitif terimleri sırasıyla alın, sonra toplam 2'ye ya da altına düşene kadar negatif terimleri alın ve bunu yineleyin.
@@ -78,6 +90,9 @@ $1 - \tfrac12 + \tfrac13 - \cdots$ serisinin toplamı 2 olan bir yeniden düzenl
 
 ::: theorem thm:riemann-rearrangement (Riemann yeniden düzenleme teoremi)
 $\sum a_n$ koşullu yakınsak bir seri ve $c$ bir gerçek sayı olsun. O zaman $\sum a_n$ serisinin $c$ değerine yakınsayan bir yeniden düzenlemesi vardır.
+:::
+
+::: lean thm:riemann-rearrangement
 :::
 
 İspat bu bölümdeki diğer ispatlardan uzundur. İlk okumada asıl önemli olan resim ve açgözlü kuraldır.

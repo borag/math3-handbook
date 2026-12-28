@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/P2-statistics/06-hypothesis-tests/exercises.md
-source_hash: "b7437bb7"
+source_hash: "a6702180"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -86,6 +86,7 @@ burada $T$, iki örneklem t testinin istatistiğidir.
 ::: exercise exr:hyt-prove-holm {level=3}
 Sıralanmış $p_{(1)} \le \cdots \le p_{(m)}$ p-değerleri için düzeltilmiş p-değerlerini şöyle tanımlayın:
 $$ \tilde p_{(j)} = \max_{i \le j} \min\bigl(1, (m - i + 1)\, p_{(i)}\bigr) . $$
+
 1. $\alpha$ düzeyindeki Holm yönteminin $H_{(j)}$ hipotezini ancak ve ancak $\tilde p_{(j)} \le \alpha$ ise reddettiğini ispatlayın.
 2. @ex:hyt-ten-p-values örneğindeki düzeltilmiş p-değerlerini hesaplayın ve üç reddi kontrol edin.
 3. @prop:hyt-holm önermesini bu biçimde yeniden ispatlayın: en az bir doğru sıfır hipotezi için $\tilde p_{(j)} \le \alpha$ olmasının $\min_{i \in I_0} p_i \le \frac{\alpha}{m_0}$ olmasını gerektirdiğini gösterin.

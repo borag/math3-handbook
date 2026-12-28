@@ -1,14 +1,14 @@
 ---
 title: "Notlar"
 source: content/N7-functional-analysis/09-compact-fredholm/notes.md
-source_hash: "4b4dd8d7"
+source_hash: "3be91edc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Tarihçe
 
-Fredholm 1903'te, sürekli çekirdekli ikinci türden integral denklemlerini, sonlu doğrusal sistemlerin limitleri olarak, determinantlarla çözdü [@fredholm1903]. @exr:fred-fredholm1903 onun determinantını izler. Hilbert 1904'te simetrik çekirdekleri ele aldı ve fonksiyonları bunların özfonksiyonları cinsinden açtı [@hilbert1904]. Riesz, maksimum normlu sürekli fonksiyonlar üzerinde kompakt bir $T$ için $x - T x = y$ denklemini, iç çarpım olmadan inceledi [@riesz1918]. Onun hemen hemen ortogonal elemanlar üzerine lemması Kısım 9.4'ün teorisini verir.
+Fredholm 1903'te, sürekli çekirdekli ikinci türden integral denklemlerini determinant serileriyle çözdü [@fredholm1903]. @exr:fred-fredholm1903 onun determinantını izler. Hilbert 1904'te bu serileri sonlu doğrusal sistemlerin limitleri olarak elde etti. Simetrik çekirdekleri de ele aldı ve fonksiyonları bunların özfonksiyonları cinsinden açtı [@hilbert1904]. Riesz, maksimum normlu sürekli fonksiyonlar üzerinde kompakt bir $T$ için $x - T x = y$ denklemini, iç çarpım olmadan inceledi [@riesz1918]. Onun hemen hemen ortogonal elemanlar üzerine lemması Kısım 9.4'ün teorisini verir.
 
 Schauder 1930'da kompakt bir operatörün eşleniğinin kompakt olduğunu ispatladı [@schauder1930b] ve aynı ciltte sabit nokta teoremini ispatladı [@schauder1930]. Nyström aynı yıl integralin yerine bir kuadratür kuralı koydu [@nystrom1930]. Aronszajn ve Smith 1954'te kompakt operatörlerin değişmez alt uzaylarını buldu [@aronszajnsmith1954] ve Lomonosov 1973'te onların sonucunu genişletti [@lomonosov1973]. Aynı yıl Enflo, yaklaşım özelliği olmayan ayrılabilir bir Banach uzayı kurdu [@enflo1973]. [@pietsch2007] kompakt operatörlerin ve Fredholm operatörlerinin tarihini anlatır.
 

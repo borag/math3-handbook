@@ -1,7 +1,7 @@
 ---
 title: İşaret koymadan saymak
 source: content/D14-computational-complexity/03-space-complexity/05-spcx-counting.md
-source_hash: "14d4357a"
+source_hash: "49fe3e40"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,14 +11,14 @@ Nondeterministik bir makine bir yolun var olduğunu doğrulayabilir, çünkü yo
 N. Immerman ve R. Szelepcsényi cevabı 1987'de, birbirinden bağımsız olarak buldu [@immerman1988; @szelepcsenyi1988]. $s$'den ulaşılan köşelerin *sayısını* bilmek yeterlidir. Makine bu sayıda farklı köşeyi doğrulamışsa başka köşe yoktur.
 
 ::: theorem thm:spcx-immerman-szelepcsenyi (Immerman ve Szelepcsényi) {lean="none: Mathlib has no space classes"}
-$S$ alanda kurulabilir olsun ve $S(n) \geq \log n$ sağlansın. $A \in \mathrm{NSPACE}(S)$ ise $\{0, 1\}^* \setminus A$ tümleyeni de $\mathrm{NSPACE}(S)$ içindedir. Özel olarak, $\mathrm{NL}$ içindeki her kümenin tümleyeni $\mathrm{NL}$ içindedir. Buna [[immerman-szelepcsenyi-theorem|**Immerman-Szelepcsényi teoremi**]] (Immerman-Szelepcsényi theorem) denir.
+$S$ alanda kurulabilir olsun ve $S(n) \geq \log n$ sağlansın. $A \in \mathrm{NSPACE}(S)$ ise $\{0, 1\}^* \setminus A$ tümleyeni de $\mathrm{NSPACE}(S)$ içindedir. Özel olarak, $\mathrm{NL}$ içindeki her kümenin tümleyeni $\mathrm{NL}$ içindedir. Buna **Immerman-Szelepcsényi teoremi** (Immerman-Szelepcsényi theorem) denir.
 :::
 
 $\mathrm{NSPACE}(S)$ içindeki kümelerin tümleyenlerinin sınıfını $\mathrm{coNSPACE}(S)$ ile, $\mathrm{coNSPACE}(\log n)$ sınıfını da $\mathrm{coNL}$ ile gösteririz. Buna göre teorem $\mathrm{NSPACE}(S) = \mathrm{coNSPACE}(S)$ ve $\mathrm{NL} = \mathrm{coNL}$ olduğunu söyler.
 
 ## Katmanların sayıları
 
-$G$, $V$ köşeli bir çizge ve $s$ onun köşelerinden biri olsun. $R_i$, $s$'den en çok $i$ ayrıtlı bir yolla ulaşılan köşelerin kümesi olsun ve $r_i = |R_i|$ olsun. O zaman $r_0 = 1$ olur ve $R_{V-1}$, $s$'den ulaşılan bütün köşeleri içerir. Yöntem $r_0$'dan $r_1$'i, sonra $r_1$'den $r_2$'yi bulur ve böyle devam eder. Buna [[inductive-counting|**tümevarımla sayma**]] (inductive counting) denir.
+$G$, $V$ köşeli bir çizge ve $s$ onun köşelerinden biri olsun. $R_i$, $s$'den en çok $i$ ayrıtlı bir yolla ulaşılan köşelerin kümesi olsun ve $r_i = |R_i|$ olsun. O zaman $r_0 = 1$ olur ve $R_{V-1}$, $s$'den ulaşılan bütün köşeleri içerir. Yöntem $r_0$'dan $r_1$'i, sonra $r_1$'den $r_2$'yi bulur ve böyle devam eder. Buna **tümevarımla sayma** (inductive counting) denir.
 
 Nondeterministik bir makinenin bir sayıyı hesaplaması ne demektir? Bazı yollar yanlış tahminler yapabilir. Şunu isteriz: her yol ya doğru sayıyla biter ya da yanlış bir tahmini fark eder ve *vazgeçer*. En az bir yol vazgeçmez.
 

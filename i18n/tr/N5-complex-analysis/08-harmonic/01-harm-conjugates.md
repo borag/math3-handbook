@@ -1,7 +1,7 @@
 ---
 title: Harmonik eşlenikler
 source: content/N5-complex-analysis/08-harmonic/01-harm-conjugates.md
-source_hash: "26f81fab"
+source_hash: "b61ffcb0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Holomorf bir fonksiyonun gerçek ve sanal kısımları dik açıyla kesişir. Ca
 
 ## Basit bağlantılı bölgelerde varlık
 
-::: theorem thm:harm-conjugate-exists (Harmonik eşleniğin varlığı)
+::: theorem thm:harm-conjugate-exists (Harmonik eşleniğin varlığı) {lean="none: this library has the statement only for a disc, not for a simply connected region"}
 $U$ basit bağlantılı bir bölge ve $u$, $U$ üzerinde harmonik olsun. O zaman $u$'nun $U$ üzerinde bir harmonik eşleniği vardır. Yani $U$ üzerinde holomorf bir $f$ fonksiyonu için $u = \operatorname{Re} f$ olur ve $f$, eklenen bir sanal sabit farkıyla tektir.
 :::
 
@@ -46,9 +46,6 @@ $U$ basit bağlantılı bir bölge ve $u$, $U$ üzerinde harmonik olsun. O zaman
 $g = u_x - i u_y$ olsun. Gerçek kısmı $u_x$ ve sanal kısmı $-u_y$'nin sürekli kısmi türevleri vardır ve bunlar Cauchy-Riemann denklemlerini sağlar:
 $$ (u_x)_x = u_{xx} = -u_{yy} = (-u_y)_y , \qquad (u_x)_y = u_{xy} = u_{yx} = -(-u_y)_x . $$
 @thm:hol-cr-sufficient gereğince $g$, $U$ üzerinde holomorftur. @thm:cint-simply-connected gereğince $g$'nin $U$ üzerinde bir ilkeli $F = U_1 + iV_1$ vardır. $F$ için Cauchy-Riemann denklemleri $F' = \partial_x U_1 - i \, \partial_y U_1$ verir. $F' = g$ olduğundan $\nabla U_1 = \nabla u$ buluruz, bu yüzden $U_1 - u$, $U$ bölgesi üzerinde bir $c$ sabitidir. O zaman $f = F - c$ holomorftur ve $\operatorname{Re} f = u$ olur, $v = \operatorname{Im} f$ ise bir harmonik eşleniktir.
-:::
-
-::: lean thm:harm-conjugate-exists
 :::
 
 İspat bir tariftir. Aranan $f$'nin türevi $u_x - iu_y$'dir ve $f$, bunun bir ilkelidir. @ex:hol-find-conjugate içinde aynı ilkeli $x$ ve $y$ üzerinden integral alarak bulmuştuk.

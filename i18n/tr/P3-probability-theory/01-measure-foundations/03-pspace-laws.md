@@ -1,7 +1,7 @@
 ---
 title: Rastgele elemanlar ve dağılımları
 source: content/P3-probability-theory/01-measure-foundations/03-pspace-laws.md
-source_hash: "e0274f7f"
+source_hash: "ea85ef19"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 $(\Omega, \mathcal{F}, \mathbb{P})$ bir olasılık uzayı ve $(E, \mathcal{E})$ bir ölçülebilir uzay olsun. $E$'nin bir **rastgele eleman**ı (random element), her $B \in \mathcal{E}$ için $X^{-1}(B) \in \mathcal{F}$ olan bir $X \colon \Omega \to E$ dönüşümüdür.
 :::
 
+::: lean def:pspace-random-element
+:::
+
 Bir rastgele değişken, Borel kümeleriyle birlikte $\mathbb{R}$'nin bir rastgele elemanıdır (P1, @def:random-variable). Bir rastgele vektör, Borel kümeleriyle birlikte $\mathbb{R}^n$'nin bir rastgele elemanıdır. Bir rastgele dizi, çarpım σ-cebiriyle birlikte $\mathbb{R}^{\mathbb{N}}$'nin bir rastgele elemanıdır. Bu σ-cebir, $k \ge 1$ ve $B$ Borel olmak üzere $\{ x : x_k \in B \}$ kümelerinin ürettiği σ-cebirdir. Bir rastgele fonksiyon, $\| x \|_\infty = \sup_t |x(t)|$ [[uniform-norm|düzgün normunun]] Borel kümeleriyle birlikte $C[0, 1]$'in bir rastgele elemanıdır. Tanım, $\mathcal{E}$'nin her kümesi için bir koşul ister, ama koşulu bir üreteç üzerinde kontrol etmek yeter.
 
 ::: proposition prop:pspace-measurable-generator (Bir üreteç üzerinde ölçülebilirlik)
@@ -22,6 +25,9 @@ $E$'nin alt kümelerinden oluşan bir $\mathcal{C}$ ailesi için $\mathcal{E} = 
 
 ::: proof
 Bir yön açıktır. Öbür yön için $\mathcal{G} = \{ B \subseteq E : X^{-1}(B) \in \mathcal{F} \}$ olsun. Ters görüntüler tümleyenleri ve sayılabilir birleşimleri korur: $X^{-1}(B^c) = X^{-1}(B)^c$ ve $X^{-1}(\bigcup B_k) = \bigcup X^{-1}(B_k)$. Dolayısıyla $\mathcal{G}$ bir σ-cebirdir. Varsayım gereği $\mathcal{C}$'yi içerir, bu yüzden $\sigma(\mathcal{C}) = \mathcal{E}$'yi de içerir.
+:::
+
+::: lean prop:pspace-measurable-generator
 :::
 
 İspatın yöntemi “iyi kümeler ilkesi”dir: özelliği taşıyan kümeleri toplayın, bunların bir σ-cebir oluşturduğunu gösterin ve bir üretecin bu özelliği taşıdığını gösterin. P1, @prop:rv-halflines yarı doğrular durumuydu.
@@ -52,6 +58,9 @@ Supremum için $\{ \sup_n X_n \le x \} = \bigcap_n \{ X_n \le x \}$ her $x$ içi
 $(E, \mathcal{E})$'nin bir $X$ rastgele elemanının *dağılımı*, $\mathcal{E}$ üzerinde şöyle tanımlanan $\mu_X$ olasılığıdır:
 $$ \mu_X(B) = \mathbb{P}(X \in B) = \mathbb{P}\big( X^{-1}(B) \big) , \qquad B \in \mathcal{E} . $$ {#eq:pspace-law}
 $E$'nin, belki farklı olasılık uzaylarında tanımlı iki rastgele elemanı $X$ ve $Y$ için $\mu_X = \mu_Y$ ise $X$ ile $Y$'ye *dağılımca eşit* denir ve $X \stackrel{d}{=} Y$ yazılır.
+:::
+
+::: lean def:pspace-law
 :::
 
 N6'nın diliyle dağılım, $\mathbb{P} \circ X^{-1}$ görüntü ölçüsüdür (@prop:mfn-image-measure). $\mu_X$'in bir olasılık olması, @prop:pspace-three-models ispatındaki gibi, ters görüntülerin ayrık birleşimleri korumasından çıkar. Bir rastgele değişken için bu, P1, @def:distribution içindeki dağılımdır ve @thm:pspace-law-unique gereğince dağılım fonksiyonuyla belirlenir. Bir rastgele vektör için bu, ortak dağılım fonksiyonuyla belirlenen ortak dağılımdır.

@@ -1,7 +1,7 @@
 ---
 title: Polinomlarla yaklaşım
 source: content/N1-calculus/14-function-series/07-fs-approximation.md
-source_hash: "ffc35cbd"
+source_hash: "926a6c25"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Polinomlar, bir bilgisayarın yalnızca toplama ve çarpmayla hesaplayabildiği 
 ::: definition def:bernstein-polynomial (Bernstein polinomu)
 $f : [0, 1] \to \mathbb{R}$ ve $n \ge 1$ olsun. $f$ fonksiyonunun $n$. dereceden **Bernstein polinomu** (Bernstein polynomial) şudur:
 $$ B_n f(x) = \sum_{k=0}^n f\!\left(\frac kn\right) b_{n,k}(x) , \qquad b_{n,k}(x) = \binom nk x^k (1 - x)^{n-k} . $$
+:::
+
+::: lean def:bernstein-polynomial
 :::
 
 $B_n f$ yalnızca $f(0), f(\tfrac1n), \dots, f(1)$ olmak üzere $n + 1$ değeri kullanır ve en çok $n$ dereceli bir polinomdur. $x \in [0, 1]$ için $b_{n,k}(x)$ ağırlıkları en az 0'dır. Biraz olasılık biliyorsanız: $b_{n,k}(x)$, tura gelme olasılığı $x$ olan bir madenî paranın $n$ atışında tam $k$ kez tura gelme olasılığıdır. O zaman tura sayısı $nx$ civarındadır, yani $k/n$ sayısı $x$'e yakındır ve $B_n f(x)$, $x$'e yakın noktalardaki $f(k/n)$ değerlerinin bir ortalamasıdır. Sonraki lemma “yakın” sözünü kesinleştirir.
@@ -59,6 +62,9 @@ ve bu, $n > M/(\varepsilon\delta^2)$ olan her $n$ için $\varepsilon$'nin altın
 Genel bir $[a, b]$ için $t \in [0, 1]$ olmak üzere $g(t) = f(a + t(b - a))$ alın. O zaman $g$ süreklidir ve ispatın ilk yarısı, $\lVert g - q \rVert_{[0, 1]} < \varepsilon$ olan bir $q$ polinomu verir. $p(x) = q\big((x - a)/(b - a)\big)$ fonksiyonu bir polinomdur ve $x \in [a, b]$ için $t = (x - a)/(b - a)$ sayısı $[0, 1]$ içinde kalır, dolayısıyla $|f(x) - p(x)| = |g(t) - q(t)| < \varepsilon$ olur.
 :::
 
+::: lean thm:weierstrass-approximation
+:::
+
 $B_n f(x)$ değerini hesaplamak için binom katsayılarını açmamız gerekmez. Otomobil üreticisi Citroën'de mühendis olan Paul de Casteljau, 1959'da yinelenen ortalamalardan oluşan bir şema buldu. Bu şema, bilgisayar grafiğinde Bézier eğrilerini çizmenin standart yoludur.
 
 ::: algorithm alg:bernstein ($B_n f(x)$ için de Casteljau algoritması)
@@ -69,6 +75,9 @@ $B_n f(x)$ değerini hesaplamak için binom katsayılarını açmamız gerekmez.
 5. $c_0$ değerini döndürün
 :::
 
+::: lean alg:bernstein
+:::
+
 ::: proposition prop:fs-de-casteljau (de Casteljau algoritması doğrudur)
 @alg:bernstein algoritmasının $r$. turundan sonra, $k = 0, \dots, n - r$ için $c_k = \sum_{j=0}^r f\big(\tfrac{k+j}n\big) b_{r,j}(x)$ olur. Özel olarak algoritma $B_n f(x)$ değerini döndürür.
 :::
@@ -77,6 +86,9 @@ $B_n f(x)$ değerini hesaplamak için binom katsayılarını açmamız gerekmez.
 $r = 0$ için formül $c_k = f(k/n)$ olur, yani girdidir. $j < 0$ ve $j > r$ için $b_{r,j} = 0$ alın. Formülün $r$. turdan sonra geçerli olduğunu varsayın. $r + 1$. tur şunu verir:
 $$ (1 - x)c_k + x c_{k+1} = \sum_{j=0}^{r+1} f\!\left(\frac{k + j}n\right) \big( (1 - x) b_{r,j}(x) + x\, b_{r,j-1}(x) \big) . $$
 Pascal kuralı $\binom{r+1}{j} = \binom rj + \binom r{j-1}$ gereğince parantez içi $\big(\binom rj + \binom r{j-1}\big) x^j (1 - x)^{r+1-j} = b_{r+1,j}(x)$ olur. $n$. turdan sonra $k = 0$ için formül, $B_n f(x)$ tanımının kendisidir.
+:::
+
+::: lean prop:fs-de-casteljau
 :::
 
 Algoritma $n(n+1)/2$ adım sürer ve her adımda iki çarpma vardır. $x \in [0, 1]$ için her adım iki sayıyı onların ağırlıklı ortalamasıyla değiştirir, bu yüzden bütün ara değerler en küçük ve en büyük $f(k/n)$ değerleri arasında kalır ve büyük sayılar birbirini götürmez. Go sürümü @alg:bernstein algoritmasını satır satır izler.

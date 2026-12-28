@@ -1,7 +1,7 @@
 ---
 title: "Makineler özyinelemelidir"
 source: content/F5-computability/04-partial-recursive/04-murec-from-machines.md
-source_hash: "7388f879"
+source_hash: "ceee207f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $\operatorname{set}$ fonksiyonu ilkel özyinelemelidir.
 
 ::: proof
 $\operatorname{code}(a_1, \dots, a_n) = 1 + \pi(a_1, \operatorname{code}(a_2, \dots, a_n))$ kodu, $\pi$ her argümanında artan olduğundan, $n$ üzerinden tümevarımla her elemanında artandır. $\pi(a, w) \ge a$ olduğundan $z$'nin her elemanı en çok $z$'dir. Böylece $\operatorname{set}(z, i, a)$'nın her elemanı en çok $v = \max(z, a)$'dır ve $\operatorname{set}(z, i, a)$, $v$'nin $n = \operatorname{lh}(z)$ kopyasının $\operatorname{rep}(v, n)$ kodundan büyük olamaz. $\operatorname{rep}$ fonksiyonu $\operatorname{rep}(v, 0) = 0$, $\operatorname{rep}(v, n + 1) = \operatorname{cons}(v, \operatorname{rep}(v, n))$ ilkel özyinelemesidir. O zaman şu olur:
-$$ \operatorname{set}(z, i, a) = \mu w \le \operatorname{rep}(v, n) \, [\, \operatorname{lh}(w) = n \wedge \operatorname{entry}(w, i) = a \wedge \forall j \le n \, (j \ne i \rightarrow \operatorname{entry}(w, j) = \operatorname{entry}(z, j)) \,], $$
+$$ \begin{aligned} \operatorname{set}(z, i, a) &= \mu w \le \operatorname{rep}(v, n) \, [\, \operatorname{lh}(w) = n \wedge \operatorname{entry}(w, i) = a \\ &\wedge \forall j \le n \, (j \ne i \rightarrow \operatorname{entry}(w, j) = \operatorname{entry}(z, j)) \,], \end{aligned} $$
 bu, ilkel özyinelemeli bir yüklemin sınırlı minimizasyonudur (@thm:prec-closure, @prop:prec-coding). Arama kodu bulur, çünkü bu elemanlara sahip tek bir dizi vardır ve kodu sınırın altındadır.
 :::
 
@@ -139,7 +139,7 @@ $$ \varphi^{(k)}_e(x) \simeq U(\mu s \, [\, T_k(e, x, s) \,]). $$ {#eq:murec-nor
 
 ::: proof
 $T_k(e, x, s)$ şuna denktir:
-$$ \operatorname{lh}(s) \ge 1 \wedge \operatorname{entry}(s, 1) = \operatorname{init}_k(e, x) \wedge \operatorname{Halt}(e, \operatorname{entry}(s, \operatorname{lh}(s))) \wedge \forall i < \operatorname{lh}(s) \, \bigl( i \ge 1 \rightarrow \neg \operatorname{Halt}(e, \operatorname{entry}(s, i)) \wedge \operatorname{entry}(s, i + 1) = \operatorname{step}(e, \operatorname{entry}(s, i)) \bigr). $$
+$$ \begin{aligned} &\operatorname{lh}(s) \ge 1 \wedge \operatorname{entry}(s, 1) = \operatorname{init}_k(e, x) \wedge \operatorname{Halt}(e, \operatorname{entry}(s, \operatorname{lh}(s))) \\ &\wedge \forall i < \operatorname{lh}(s) \, \bigl( i \ge 1 \rightarrow \neg \operatorname{Halt}(e, \operatorname{entry}(s, i)) \wedge \operatorname{entry}(s, i + 1) = \operatorname{step}(e, \operatorname{entry}(s, i)) \bigr). \end{aligned} $$
 Gerçekten de bu koşullar, @thm:murec-step-primitive ile $i$ üzerinden tümevarımla, $s$'nin elemanlarının ilk durma konfigürasyonuna kadar $c_0, c_1, \dots$ konfigürasyonlarının kodları olduğunu söyler. Niceleyici $\operatorname{lh}(s)$ ile sınırlıdır, bu yüzden @thm:prec-closure ve @prop:prec-coding gereğince $T_k$ ilkel özyinelemelidir ve $U$, $\operatorname{entry}$ ile $\operatorname{lh}$'nin bileşkesidir.
 
 Aramanın içindeki fonksiyon $\overline{\operatorname{sg}}(\chi_{T_k}(e, x, s))$ tamdır. $P_e$'nin $x$ üzerindeki çalışması durursa, $T_k(e, x, s)$'yi sağlayan tek bir $s$ vardır, arama onu bulur ve $U(s)$, çalışmanın sonunda $R_0$'ın içeriğidir; bu da $\varphi^{(k)}_e(x)$'tir. Çalışma durmazsa hiçbir $s$, $T_k$'yı sağlamaz, arama hiç durmaz ve @eq:murec-normal-form eşitliğinin iki tarafı da tanımsızdır.

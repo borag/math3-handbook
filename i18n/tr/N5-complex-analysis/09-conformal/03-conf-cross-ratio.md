@@ -1,7 +1,7 @@
 ---
 title: Çapraz oran
 source: content/N5-complex-analysis/09-conformal/03-conf-cross-ratio.md
-source_hash: "bc5c8c0d"
+source_hash: "f98e2298"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $$ (z, z_1, z_2, z_3) = \frac{z - z_1}{z - z_3} : \frac{z_2 - z_1}{z_2 - z_3} . 
 
 Kitaplar dört noktayı farklı sırayla dizer. @def:conf-cross-ratio değeri, $z_1, z_2, z_3$'ü $0, 1, \infty$'a gönderen dönüşüm altında $z$'nin görüntüsüdür ve her başka sıra, birbiriyle ilişkili altı değerden birini verir.
 
-::: theorem thm:conf-cross-ratio (Çapraz oranın değişmezliği)
+::: theorem thm:conf-cross-ratio (Çapraz oranın değişmezliği) {lean="none: this library has only part 1 for points and images that are not infinity"}
 $z_1, z_2, z_3 \in \hat{\mathbb{C}}$ farklı olsun ve $z \in \hat{\mathbb{C}}$ olsun.
 
 1. Her $T$ Möbius dönüşümü için $(T z, T z_1, T z_2, T z_3) = (z, z_1, z_2, z_3)$ olur.
@@ -61,9 +61,6 @@ $z_1, z_2, z_3 \in \hat{\mathbb{C}}$ farklı olsun ve $z \in \hat{\mathbb{C}}$ o
 ::: proof
 1. $S$, $z_1, z_2, z_3$'ü $0, 1, \infty$'a göndersin. O zaman $S \circ T^{-1}$, $T z_1, T z_2, T z_3$'ü $0, 1, \infty$'a gönderir. @prop:conf-three-points içindeki tekliğe göre bu, $T z_j$ noktalarının çapraz oranını tanımlayan dönüşümdür. Onun $T z$ noktasındaki değeri $S(z)$'dir.
 2. Üç farklı nokta $\hat{\mathbb{C}}$ içinde tek bir çember üzerinde bulunur ve $S$ bu $C$ çemberini $0$, $1$ ve $\infty$'dan geçen bir çembere dönüştürür (@thm:conf-circles). Bu çember $\mathbb{R} \cup \{\infty\}$ kümesidir. $S$ birebir örten olduğundan, ancak ve ancak $S(z) \in \mathbb{R} \cup \{\infty\}$ ise $z \in C$ olur.
-:::
-
-::: lean thm:conf-cross-ratio
 :::
 
 ## Simetrik noktalar

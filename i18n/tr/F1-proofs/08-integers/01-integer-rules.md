@@ -1,7 +1,7 @@
 ---
 title: Tam sayılar
 source: content/F1-proofs/08-integers/01-integer-rules.md
-source_hash: "c02211c3"
+source_hash: "62bdbe50"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $\dots, -3, -2, -1, 0, 1, 2, 3, \dots$ sayılarına **tam sayı** (integer) deni
 3. Çarpma toplama üzerine dağılır: $a(b + c) = ab + ac$.
 4. Sıfır ve bir: $a + 0 = a$ ve $a \cdot 1 = a$, ayrıca $0 \neq 1$.
 5. Negatifler: $a + (-a) = 0$ olacak şekilde bir $-a$ tam sayısı vardır.
+:::
+
+::: lean def:integers
 :::
 
 $\mathbb{Z}$ harfi, sayılar anlamına gelen Almanca “Zahlen” sözcüğünden gelir. $a + (-b)$ yerine $a - b$ yazarız. $0, 1, 2, \dots$ doğal sayıları negatif olmayan tam sayılardır, yani $\mathbb{N} \subseteq \mathbb{Z}$.
@@ -59,6 +62,9 @@ Pozitif tam sayılar $1, 2, 3, \dots$ doğal sayılarıdır. Şu kurallara uyarl
 $b - a$ pozitif olduğunda $a < b$, $a < b$ ya da $a = b$ olduğunda $a \leq b$ yazarız.
 :::
 
+::: lean def:int-order
+:::
+
 Kural 8, Bölüm 7'deki iyi sıralama ilkesidir. Rasyonel sayılar, pozitif tam sayılar yerine pozitif rasyonel sayılarla kural 6 ve 7'ye uyar ama kural 8'e uymaz: pozitif rasyonel sayıların kümesinin en küçük elemanı yoktur (@fig:least-element). 1'den 8'e kadar olan kurallar birlikte tam sayıları betimler ve onlar hakkında başka hiçbir olgu kullanmayız. Bölüm 11 tam sayıları doğal sayılardan kurar ve kuralları ispatlar. Bildiğiniz eşitsizlik kurallarının hepsi kural 6 ve 7'den çıkar. İşte ihtiyacımız olanlar ve ikisinin ispatı.
 
 ::: proposition prop:int-order-rules (Eşitsizlik kuralları)
@@ -74,8 +80,12 @@ Her $a$, $b$ ve $c$ tam sayısı için:
 ::: proof
 Madde 3 ve 5'i ispatlarız. Diğerlerinin ispatları aynı türdendir ve @exr:int-order-proofs alıştırması bunları ister.
 
-3. $b - a$ ve $c$ sayıları pozitiftir, bu yüzden kural 6 gereğince çarpımları $(b - a) c = bc - ac$ pozitiftir. Yani $ac < bc$.
-5. Kural 7 gereğince $a$ pozitiftir ya da $-a$ pozitiftir. İlk durumda $a^2 = a \cdot a$, kural 6 gereğince pozitiftir. İkinci durumda @prop:int-arith-rules ile $a^2 = (-a)(-a)$ olur ve bu, kural 6 gereğince pozitiftir.
+*Madde 3.* $b - a$ ve $c$ sayıları pozitiftir, bu yüzden kural 6 gereğince çarpımları $(b - a) c = bc - ac$ pozitiftir. Yani $ac < bc$.
+
+*Madde 5.* Kural 7 gereğince $a$ pozitiftir ya da $-a$ pozitiftir. İlk durumda $a^2 = a \cdot a$, kural 6 gereğince pozitiftir. İkinci durumda @prop:int-arith-rules ile $a^2 = (-a)(-a)$ olur ve bu, kural 6 gereğince pozitiftir.
+:::
+
+::: lean prop:int-order-rules
 :::
 
 Madde 4, negatif bir sayıyla çarparken eşitsizliği ters çevirmeniz gerektiğini söyleyen kuraldır: $2 < 3$ ama $(-1) \cdot 2 > (-1) \cdot 3$, yani $-2 > -3$.
@@ -96,6 +106,9 @@ $a$ ve $b$ tam sayılar olsun.
 ::: proof
 1. Karşıt tersi ispatlarız. $a \neq 0$ ve $b \neq 0$ olsun. O zaman $\lvert a \rvert$ ve $\lvert b \rvert$ pozitiftir, bu yüzden $\lvert ab \rvert = \lvert a \rvert \lvert b \rvert$, kural 6 gereğince pozitiftir. $\lvert 0 \rvert = 0$ pozitif olmadığından $ab \neq 0$.
 2. $ab = ac$ eşitliğinden $a(b - c) = ab - ac = 0$ elde ederiz. $a \neq 0$ olduğundan 1. madde $b - c = 0$ verir, yani $b = c$.
+:::
+
+::: lean prop:int-no-zero-divisors
 :::
 
 Madde 2, sadeleştirme kuralıdır. Tam sayılarda genel olarak bölme olmamasına rağmen, $3x = 12$ denklemini “3'e bölerek” çözmenizi sağlayan odur. $a \neq 0$ hipotezi olmadan bu kural bozulur: $0 \cdot 2 = 0 \cdot 5$ ama $2 \neq 5$.

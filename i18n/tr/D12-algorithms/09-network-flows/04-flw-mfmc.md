@@ -1,7 +1,7 @@
 ---
 title: En büyük akış en küçük kesim teoremi
 source: content/D12-algorithms/09-network-flows/04-flw-mfmc.md
-source_hash: "b142574c"
+source_hash: "bc703f05"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Ford-Fulkerson yöntemi durduğunda, artık ağda $s$'den $t$'ye giden bir yol y
 
 Kapasiteler hangi gerçek sayılar olursa olsun bir en büyük akış vardır. Akışlar, ikililer üzerindeki fonksiyonların $\mathbb{R}^{n^2}$ uzayında kapalı ve sınırlı bir küme oluşturur, çünkü @def:flw-flow içindeki koşullar sonlu sayıda eşitsizlik ve denklemdir. $|f|$ değeri bu küme üzerinde sürekli bir fonksiyondur, bu yüzden en büyük değerine ulaşır. Bu değerin bir kesimin en küçük kapasitesi olduğunu söyleyen teoreme **en büyük akış en küçük kesim teoremi** (max-flow min-cut theorem) denir.
 
-::: theorem thm:flw-max-flow-min-cut (En büyük akış en küçük kesim)
+::: theorem thm:flw-max-flow-min-cut (En büyük akış en küçük kesim) {lean="none: this library has only some of the implications, not that a maximum flow has a cut of the same value"}
 Bir $N$ ağındaki bir $f$ akışı için şu üç koşul denktir.
 
 1. $f$ bir en büyük akıştır.
@@ -32,9 +32,6 @@ Toplamdaki iki terim de en az 0'dır, bu yüzden ikisi de 0'dır: $f(u, v) = c(u
 3'ten 1 çıkar. Bu tam olarak @prop:flw-weak-duality önermesidir.
 
 Son iddia için bir en büyük akış $f$ alalım. 1 ve 3'ten dolayı kapasitesi $|f|$ olan bir kesim vardır ve @prop:flw-weak-duality gereğince hiçbir kesimin kapasitesi bundan küçük değildir.
-:::
-
-::: lean thm:flw-max-flow-min-cut
 :::
 
 “2'den 3 çıkar” ispatı bir algoritmadır. Bir akışın artırıcı yolu kalmadığında, $N_f$ içinde yapılan tek bir arama bir en küçük kesim verir.

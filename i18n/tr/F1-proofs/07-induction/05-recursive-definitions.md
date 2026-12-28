@@ -1,7 +1,7 @@
 ---
 title: Özyinelemeli tanımlar
 source: content/F1-proofs/07-induction/05-recursive-definitions.md
-source_hash: "8b042b21"
+source_hash: "04f2d2f3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $$ \sum_{i=1}^{0} a_i = 0, \qquad \sum_{i=1}^{k+1} a_i = \left( \sum_{i=1}^{k} a
 Bunu “$i$ 1'den $n$'ye kadar giderken $a_i$'lerin toplamı” diye okuruz.
 :::
 
+::: lean def:sum-notation
+:::
+
 Böylece $\sum_{i=1}^{3} a_i = ((0 + a_1) + a_2) + a_3$ olur, bu da $a_1 + a_2 + a_3$ eder. Hiç terimi olmayan toplam 0'dır ve buna boş toplam denir. Boş toplamla birlikte $\sum_{i=1}^{n} i = n(n + 1)/2$ özdeşliği $n = 0$ için de geçerlidir. $i$ harfi, bir niceleyicinin değişkeni gibi, bağlı değişkendir: $\sum_{i=1}^{n} i^2$ ve $\sum_{j=1}^{n} j^2$ aynı sayıdır. Aynı tanım $\sum_{i=0}^{n}$ ya da $\sum_{i=m}^{n}$ gibi başka sınırlarla da çalışır. Bu gösterimle @prop:finite-geometric-sum önermesi $\sum_{i=0}^{n} r^i = (r^{n+1} - 1)/(r - 1)$ biçiminde okunur.
 
 ::: definition def:product-notation
@@ -53,10 +56,16 @@ $\prod_{i=1}^{n} a_i$ **çarpım gösterimi** (product notation) şöyle tanıml
 $$ \prod_{i=1}^{0} a_i = 1, \qquad \prod_{i=1}^{k+1} a_i = \left( \prod_{i=1}^{k} a_i \right) \cdot a_{k+1} . $$
 :::
 
+::: lean def:product-notation
+:::
+
 Boş çarpım 0 değil 1'dir, boş toplamın 0 olmasıyla aynı nedenle: 0 eklemek hiçbir şeyi değiştirmediği gibi 1 ile çarpmak da hiçbir şeyi değiştirmez. Kuvvetler de aynı örüntüye uyar: $x^0 = 1$ ve $x^{k+1} = x^k \cdot x$. $x^{m+n} = x^m x^n$ ve $(x^m)^n = x^{mn}$ kuralları $n$ üzerinde tümevarımla çıkar (@exr:ind-power-laws).
 
 ::: definition def:factorial
 $n \in \mathbb{N}$ sayısının **faktöriyel**i (factorial), $0! = 1$ ve $(k + 1)! = (k + 1) \cdot k!$ ile tanımlanır. Yani $n! = \prod_{i=1}^{n} i$ olur.
+:::
+
+::: lean def:factorial
 :::
 
 İlk değerler $1, 1, 2, 6, 24, 120, 720$'dir. Hızla büyürler: $10! = 3\,628\,800$ ve $20!$ yaklaşık $2.4 \cdot 10^{18}$'dir. 64 bitlik bir bilgisayar sözcüğü $20!$'i tutar ama $21!$'i tutamaz. Go dilinde tanım, $k!$ değerini tutan ve onu bir sonraki $k$ ile çarpan bir döngüye dönüşür:
@@ -78,6 +87,9 @@ return f
 $$ F_0 = 0, \qquad F_1 = 1, \qquad F_{k+2} = F_{k+1} + F_k \text{ şu değerlerin her biri için: } k \in \mathbb{N} . $$
 :::
 
+::: lean def:fibonacci
+:::
+
 Kural iki basamak geriye uzanır, bu yüzden tanım iki başlangıç değeri verir. İlk değerler şunlardır:
 
 | $n$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
@@ -97,6 +109,9 @@ $$ \sum_{i=1}^{k+1} F_i^2 = F_k F_{k+1} + F_{k+1}^2 = F_{k+1} (F_k + F_{k+1}) = 
 bu da $k + 1$ için iddiadır.
 :::
 
+::: lean prop:fibonacci-squares
+:::
+
 ::: figure fig:fibonacci-squares {fig=f1-fibonacci-squares width=0.56}
 Kenarları $1, 1, 2, 3, 5, 8$ olan kareler 8 çarpı 13 boyutunda bir dikdörtgeni doldurur, yani $1 + 1 + 4 + 9 + 25 + 64 = 8 \cdot 13 = 104$ olur. Her yeni kare, kendinden önceki dikdörtgenin uzun kenarına oturur.
 :::
@@ -113,6 +128,9 @@ Her $n \in \mathbb{N}$ için $F_n < 2^n$.
 Güçlü tümevarımla. Başlangıç adımları: $F_0 = 0 < 1 = 2^0$ ve $F_1 = 1 < 2 = 2^1$. Tümevarım adımı: $k \geq 1$ olsun ve her $j \leq k$ için $F_j < 2^j$ olduğunu varsayalım. O zaman şu sağlanır:
 $$ F_{k+1} = F_k + F_{k-1} < 2^k + 2^{k-1} < 2^k + 2^k = 2^{k+1} . $$
 Adım $k - 1$ değerini kullanır ve $k \geq 1$ olduğu için bu değer aralığın içindedir. Böylece adım her $n \geq 2$ durumunu kapsar ve başlangıç adımları 0 ile 1'i kapsar.
+:::
+
+::: lean prop:fibonacci-bound
 :::
 
 ## Özyineleme ile hesaplamak
@@ -138,6 +156,9 @@ Güçlü tümevarımla. $n = 0$ ve $n = 1$ için: $2F_1 - 1 = 1$ ve $2F_2 - 1 = 
 $$ c_{k+2} = 1 + (2F_{k+2} - 1) + (2F_{k+1} - 1) = 2(F_{k+2} + F_{k+1}) - 1 = 2F_{k+3} - 1 . $$
 :::
 
+::: lean prop:ind-fib-calls
+:::
+
 Böylece fonksiyon, cevabın büyüklüğünden daha fazla çağrı yapar: $F_{30} = 832\,040$ için $2F_{31} - 1 = 2\,692\,537$ çağrı yapar. Daha iyi bir yöntem son iki değeri tutar ve dizi boyunca ilerler.
 
 ::: algorithm alg:fib-iter (Yinelemeyle Fibonacci sayıları)
@@ -146,6 +167,9 @@ Böylece fonksiyon, cevabın büyüklüğünden daha fazla çağrı yapar: $F_{3
 3. $n$ kez tekrarlayın
 4. | $(a, b) = (b, a + b)$ olsun
 5. $a$ değerini döndürün
+:::
+
+::: lean alg:fib-iter
 :::
 
 Döngünün $k$ turundan sonra $(a, b) = (F_k, F_{k+1})$ olur. Bu, her $k$ için bir iddiadır ve $k$ üzerinde tümevarım onu ispatlar: $k = 0$ için doğrudur ve bir tur $(F_k, F_{k+1})$ ikilisini $(F_{k+1}, F_k + F_{k+1}) = (F_{k+1}, F_{k+2})$ ikilisine çevirir. Bir döngünün her turunda doğru kalan bir önerme bir döngü değişmezidir ve tümevarım, onu ispatlamanın yoludur. Go dilinde:

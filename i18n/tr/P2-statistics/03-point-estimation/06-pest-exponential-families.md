@@ -1,7 +1,7 @@
 ---
 title: Üstel aileler
 source: content/P2-statistics/03-point-estimation/06-pest-exponential-families.md
-source_hash: "c73d371d"
+source_hash: "129285bf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Beta dağılımı, $T(x) = (\ln x, \ln(1 - x))$ olan iki parametreli bir ailedir
 
 Bir üstel aileden alınan örneklem yine bir üstel ailedir ve çarpanlara ayırma teoremi onun yeterli istatistiğini doğrudan verir.
 
-::: proposition prop:pest-expfam-sufficient (Bir üstel ailenin yeterli istatistikleri)
+::: proposition prop:pest-expfam-sufficient (Bir üstel ailenin yeterli istatistikleri) {lean="none: this library has only the joint function of the sample, not that the vector of sums is sufficient"}
 $X_1, \dots, X_n$, @def:pest-exponential-family içindeki gibi $k$ parametreli bir üstel aileden alınmış bir örneklem olsun. O zaman örneklemin ortak fonksiyonu şudur:
 $$ \prod_{i=1}^n f(x_i; \theta) = \Big( \prod_{i=1}^n h(x_i) \Big) \exp\Big( \sum_{j=1}^k \eta_j(\theta) \sum_{i=1}^n T_j(x_i) - n B(\theta) \Big) , $$
 ve toplamlar vektörü $\big( \sum_i T_1(X_i), \dots, \sum_i T_k(X_i) \big)$, $\theta$ için yeterlidir.
@@ -47,9 +47,6 @@ ve toplamlar vektörü $\big( \sum_i T_1(X_i), \dots, \sum_i T_k(X_i) \big)$, $\
 
 ::: proof
 Üstellerin çarpımı toplamın üstelidir, bu da formülü verir. Formül, @thm:pest-factorization içindeki $g(t(x); \theta) \, h_n(x)$ biçimindedir. Burada $t(x)$ toplamlar vektörü, $h_n(x) = \prod_i h(x_i)$ ve $g(t; \theta) = \exp\big( \sum_j \eta_j(\theta) t_j - n B(\theta) \big)$'dır.
-:::
-
-::: lean prop:pest-expfam-sufficient
 :::
 
 Yani her $n$ için veri $k$ sayıya iner: Bernoulli, Poisson ve üstel modellerde $\sum_i X_i$, normal modelde $(\sum_i X_i, \sum_i X_i^2)$, gama modelinde $(\sum_i \ln X_i, \sum_i X_i)$.

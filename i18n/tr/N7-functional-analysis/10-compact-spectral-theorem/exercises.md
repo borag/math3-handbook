@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/exercises.md
-source_hash: "6dcabae9"
+source_hash: "e27c22d5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -132,4 +132,7 @@ $K$'yi $n = 10$, $100$ ve $1000$ aralıkla @alg:cst-kernel ile ayrıklaştırın
 
 ::: exercise exr:cst-lean {level=1 lean=true}
 Lean'de Mathlib ile, `T : E →L[ℂ] E`, karmaşık bir `E` Hilbert uzayı üzerinde `(T : E →ₗ[ℂ] E).IsSymmetric` ile kompakt olsun. `T`'nin özuzaylarının toplamının kapanışının bütün uzay olduğunu gösterin. `ContinuousLinearMap.orthogonalComplement_iSup_eigenspaces_eq_bot` ve `Submodule.topologicalClosure_eq_top_iff` kullanın. Sonra `ContinuousLinearMap.eq_zero_of_forall_hasEigenvalue_eq_zero` ile, `T`'nin her özdeğeri $0$ ise `T = 0` olduğunu gösterin. Bunlar @thm:cst-spectral teoreminin hangi maddesini ifade eder?
+:::
+
+::: lean exr:cst-lean
 :::

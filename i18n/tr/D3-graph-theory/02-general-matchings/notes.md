@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/D3-graph-theory/02-general-matchings/notes.md
-source_hash: "e9255cf8"
+source_hash: "e1f5d4a1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ I. Anderson, Tutte teoreminin Hall teoremi ile ispatını 1971'de verdi [@anders
 
 ## Buradan nereye
 
-Bölüm 3, Tutte teoremini $f$-faktörler ve düzenli çizgeler için kullanır. Bölüm 10, @exr:gmat-tutte-matrix içindeki Tutte matrisine geri döner. D12 Algoritmalar cildi, çiçek algoritmasının ve daha hızlı algoritmaların çalışma süresini inceler. C7 Kombinatoryal Optimizasyon cildi, ağırlıklı eşlemeleri ve çiçeklerin eşitsizlik olarak göründüğü eşleme politopunu ele alır.
+Bölüm 3, Tutte teoremini $f$-faktörler ve düzenli çizgeler için kullanır. Bölüm 10, @exr:gmat-tutte-matrix içindeki Tutte matrisine geri döner. D12 Algoritmalar, Bölüm 9, iki parçalı çizgelerdeki eşlemeleri ağ akışlarıyla bulur. C7 Kombinatoryal Optimizasyon cildi, ağırlıklı eşlemeleri ve çiçeklerin eşitsizlik olarak göründüğü eşleme politopunu ele alır.
 
 ## Başka kitaplar
 

@@ -1,7 +1,7 @@
 ---
 title: Aralıklar ve iç içe aralıklar
 source: content/N1-calculus/01-real-numbers/06-nested-intervals.md
-source_hash: "9b7cfcd5"
+source_hash: "0481366a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \begin{gathered} [a, b] = \{ x : a \le x \le b \}, \quad (a, b) = \{ x : a < 
 Birincisi kapalı, ikincisi açıktır ve her birinin uzunluğu $b - a$'dır. Sınırsız aralıklar şu ışınlardır:
 $$ [a, \infty) = \{ x : x \ge a \}, \quad (a, \infty) = \{ x : x > a \}, \quad (-\infty, b] = \{ x : x \le b \}, \quad (-\infty, b) = \{ x : x < b \}, $$
 ve $(-\infty, \infty) = \mathbb{R}$.
+:::
+
+::: lean def:reals-interval
 :::
 
 $\infty$ sembolü bir gerçek sayı değildir. $[a, \infty)$ içinde yalnızca kümenin sağ ucu olmadığını söyler. Köşeli parantez ucun kümeye ait olduğunu, yuvarlak parantez ait olmadığını söyler. @eq:reals-abs-interval gereğince, $(c - r, c + r)$ açık aralığı $\lvert x - c \rvert < r$ koşulunu sağlayan $x$ sayılarının kümesidir ve $[c - r, c + r]$ kapalı aralığı $\lvert x - c \rvert \le r$ koşulunu sağlayanların kümesidir.

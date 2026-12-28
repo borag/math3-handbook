@@ -1,7 +1,7 @@
 ---
 title: Kodlama
 source: content/F5-computability/01-register-machines/05-rgm-coding.md
-source_hash: "4cfa18a0"
+source_hash: "dd29ec03"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -62,6 +62,7 @@ F2, $(a_1, \dots, a_k)$ dizisini $p_1^{a_1 + 1} \cdots p_k^{a_k + 1}$ sayısıyl
 ::: theorem thm:rgm-sequence-coding (Dizi kodlaması) {lean="none: the proof needs the computable pairing, which this library has not stated yet"}
 Doğal sayıların sonlu bir dizisinin kodunu şöyle tanımlayın:
 $$ \operatorname{code}() = 0, \qquad \operatorname{code}(a_1, a_2, \dots, a_k) = 1 + \pi(a_1, \operatorname{code}(a_2, \dots, a_k)) \quad (k \ge 1). $$
+
 1. $\operatorname{code}$ dönüşümü, doğal sayıların sonlu dizileri kümesinden $\mathbb{N}$ üzerine birebir örten bir dönüşümdür.
 2. Her $k$ için $(a_1, \dots, a_k) \mapsto \operatorname{code}(a_1, \dots, a_k)$ fonksiyonu hesaplanabilirdir.
 3. Kodu $z$ olan dizinin uzunluğu $\operatorname{lh}(z)$, $z$'nin hesaplanabilir bir fonksiyonudur. $i$. terimi olan $\operatorname{entry}(z, i)$ de öyledir; bu değer $i = 0$ ya da $i > \operatorname{lh}(z)$ olduğunda $0$ alınır.
@@ -89,6 +90,7 @@ ve boş dizginin kodu $0$'dır. Örneğin $\operatorname{str}_2(121) = 4 + 4 + 1
 
 ::: proposition prop:rgm-strings (Sayı olarak dizgiler)
 $b \ge 1$ olsun.
+
 1. $\operatorname{str}_b$ dönüşümü, $\{ 1, \dots, b \}$ üzerindeki dizgiler kümesinden $\mathbb{N}$ üzerine birebir örten bir dönüşümdür.
 2. Kodu $z > 0$ olan dizginin son harfi $c = ((z - 1) \bmod b) + 1$'dir ve dizginin geri kalanının kodu $(z - c)/b$'dir. Sona $c$ harfini eklemek, $z$ kodunu $bz + c$ koduna götürür.
 3. $z$'nin bu fonksiyonları, dizginin uzunluğu ve iki dizginin art arda eklenmesinin kodu, kodların hesaplanabilir fonksiyonlarıdır.
@@ -96,6 +98,7 @@ $b \ge 1$ olsun.
 
 ::: proof
 1 ve 2. $z > 0$ için, kodu $z$ olan bir dizginin son harfi $c$, $c \equiv z \pmod b$ ve $1 \le c \le b$ koşullarını sağlar ve bunları yalnızca $c = ((z - 1) \bmod b) + 1$ sağlar. Geri kalanın kodu $(z - c)/b < z$'dir. @thm:rgm-sequence-coding teoremindeki gibi $z$ üzerinde güçlü tümevarım, her kod için tek bir dizgi verir. Sona $c$ eklemek, önceki basamakların değerini $b$ ile çarpar ve $c$ ekler.
+
 3. 2\. maddedeki fonksiyonlar $\bmod$, bölme, çıkarma, çarpma ve toplama kullanır. Bunlar @prop:rgm-div ve ondan önceki programlarla hesaplanabilirdir ve @prop:rgm-macro bunları bileştirir. Uzunluk, $0$'a ulaşmadan önce son harfin kaç kez silinebileceğini sayar. $u$ ve $v$ dizgilerinin art arda eklenmesinin kodu $\operatorname{str}_b(u) \cdot b^{|v|} + \operatorname{str}_b(v)$'dir; bu bir çarpım, bir kuvvet ve bir toplamdır.
 :::
 

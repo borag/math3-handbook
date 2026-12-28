@@ -1,7 +1,7 @@
 ---
 title: Köşegen yöntemi
 source: content/F1-proofs/10-cardinality/05-diagonal-argument.md
-source_hash: "4654a117"
+source_hash: "78f5f5e4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bölümde şimdiye kadar gördüğümüz her sonsuz küme sayılabilirdi. Her so
 
 ::: definition def:uncountable (Sayılamaz küme)
 Sayılabilir olmayan kümeye **sayılamaz küme** (uncountable set) denir.
+:::
+
+::: lean def:uncountable
 :::
 
 Sonlu kümeler sayılabilir olduğundan, sayılamaz bir küme sonsuzdur. @prop:countable-iff-injection gereğince bir $A$ kümesi, ancak ve ancak boş değilse ve $\mathbb{N}$'den $A$'ya giden hiçbir fonksiyon örten değilse sayılamazdır: $A$'nın elemanlarından oluşan her liste bir elemanı dışarıda bırakır. @cor:card-subset-countable gereğince, sayılamaz bir alt küme içeren bir küme sayılamazdır.
@@ -57,11 +60,14 @@ $S \mapsto \chi_S$ fonksiyonu, $\mathcal{P}(\mathbb{N})$'den $\{0, 1\}^{\mathbb{
 Ters fonksiyon, bir $x$ dizisini $\{n \in \mathbb{N} \mid x_n = 1\}$ kümesine gönderir. $\chi_S$'nin 1'lerinin yerlerinin kümesi $S$'dir ve $\{n \mid x_n = 1\}$ kümesinin göstergesi $x$'tir. Yani iki fonksiyon birbirinin tersidir ve $\mathcal{P}(\mathbb{N}) \approx \{0, 1\}^{\mathbb{N}}$ olur. $\mathcal{P}(\mathbb{N})$ sayılabilir olsaydı $\{0, 1\}^{\mathbb{N}}$ de sayılabilir olurdu. Bu, @thm:cantor-diagonal ile çelişir.
 :::
 
+::: lean cor:card-power-nat-uncountable
+:::
+
 Kümeler diliyle köşegen yöntemi şöyle okunur: $\mathbb{N}$'nin alt kümelerinden oluşan bir $S_0, S_1, S_2, \dots$ listesi için $D = \{k \in \mathbb{N} \mid k \notin S_k\}$ kümesi, her $S_k$'den $k$ elemanında farklıdır. Sonraki kısım bu biçimi $\mathbb{N}$ yerine herhangi bir küme için kullanır.
 
 ## Gerçek sayılar
 
-Her $x \in \{0, 1\}^{\mathbb{N}}$ dizisi, ondalık gösterimde $0.x_0 x_1 x_2 \dots$ gerçek sayısını verir. Bu, bütün basamakları 0 veya 1 olan, $[0, 1)$ içinde bir sayıdır. İki farklı dizi iki farklı sayı verir. İki ondalık açılımı olan sayılar yalnızca, açılımlarından biri sonsuz bir 9'lar dizisiyle biten sayılardır, örneğin $0.0999\dots = 0.1$. Bu dizilerde ise 9 yoktur. N1, Bölüm 1 ondalık gösterimler hakkındaki bu olguları ispatlar. Böylece $\{0, 1\}^{\mathbb{N}}$'den $[0, 1)$'e giden fonksiyon birebirdir.
+Her $x \in \{0, 1\}^{\mathbb{N}}$ dizisi, ondalık gösterimde $0.x_0 x_1 x_2 \dots$ gerçek sayısını verir. Bu, bütün basamakları 0 veya 1 olan, $[0, 1)$ içinde bir sayıdır. İki farklı dizi iki farklı sayı verir. İki ondalık açılımı olan sayılar yalnızca, açılımlarından biri sonsuz bir 9'lar dizisiyle biten sayılardır, örneğin $0.0999\dots = 0.1$. Bu dizilerde ise 9 yoktur. N1, Bölüm 1 her basamak listesinin bir gerçek sayının ondalık açılımı olduğunu gösterir. İki açılım hakkındaki olguyu ispatsız kullanıyoruz. Böylece $\{0, 1\}^{\mathbb{N}}$'den $[0, 1)$'e giden fonksiyon birebirdir.
 
 ::: example ex:card-reals-uncountable (Gerçek sayılar sayılamazdır)
 $[0, 1)$ sayılabilir olsaydı, bir $g \colon [0, 1) \to \mathbb{N}$ birebir fonksiyonu olurdu. Bunu yukarıdaki birebir fonksiyonla bileştirirsek $\{0, 1\}^{\mathbb{N}}$'den $\mathbb{N}$'ye giden birebir bir fonksiyon elde ederdik. O zaman $\{0, 1\}^{\mathbb{N}}$ sayılabilir olurdu, ki bu yanlıştır. Demek ki $[0, 1)$ sayılamazdır ve onu içeren $\mathbb{R}$ de öyledir. N1, Bölüm 1 iç içe aralıklarla ikinci bir ispat verir.

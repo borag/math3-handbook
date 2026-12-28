@@ -1,7 +1,7 @@
 ---
 title: "İleri ve geri denklemler"
 source: content/P4-stochastic-processes/06-chains-queues/04-ctq-kolmogorov.md
-source_hash: "46546ba4"
+source_hash: "5caf24fd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ Sonlu bir küme için geri denklem, biricik çözümü $e^{tQ}$ olan bir doğrus
 
 Bütün hızların en çok $\theta$ olduğunu varsayın. O zaman bütün durumlar için $\theta$ hızlı tek bir saatin çalmasına izin verebiliriz ve saat çaldığında zincir olduğu yerde de kalabilir.
 
-::: proposition prop:ctq-uniformization (Tekdüzeleştirme)
+::: proposition prop:ctq-uniformization (Tekdüzeleştirme) {lean="none: this library has it only for a finite state space"}
 $0 < \theta < \infty$ ve bütün $x$'ler için $q(x) \le \theta$ olsun. O zaman $K = I + Q / \theta$ bir stokastik matristir ve
 $$ P_t = \sum_{n=0}^{\infty} e^{-\theta t} \frac{(\theta t)^n}{n!} K^n . $$ {#eq:ctq-uniformization}
 :::

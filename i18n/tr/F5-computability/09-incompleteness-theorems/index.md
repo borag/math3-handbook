@@ -1,7 +1,7 @@
 ---
 title: "Gödel'in eksiklik teoremleri"
 source: content/F5-computability/09-incompleteness-theorems/index.md
-source_hash: "1d32c2ad"
+source_hash: "26e115e9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ F2, eksiklik teoremlerini köşegen lemmasıyla, yani kendisi hakkında konuşan
 Eksikliğe giden iki yol. F2, $\beta$ fonksiyonundan, temsil edilebilirlikten ve köşegen lemmasından geçerek “Ben ispatlanamam” diyen bir cümleye varır. Bu bölüm, h.s. kümelerin $\Sigma_1$ tanımından ve $\Sigma_1$-tamlıktan geçerek Bölüm 8'deki özyinelemeli ayrılamaz kümelere varır. İki yol da birinci teoremin Rosser biçiminde son bulur.
 :::
 
-Aynı araçlar, F2'de ifade edilen temsil edilebilirlik teoremini ispatlar. Ayrıca aritmetiğin, tam sayıların ve rasyonel sayıların teorilerinin karar verilemez olduğunu gösterirler. Bunların yanında ispatlanabilirlik üzerine Löb teoremini ve $\mathsf{PA}$'nın hiçbir standart olmayan modelinin hesaplanamayacağını söyleyen Tennenbaum teoremini de verirler.
+Aynı araçlar, F2'de ifade edilen temsil edilebilirlik teoremini ispatlar. Ayrıca aritmetiğin ve tam sayıların teorilerinin karar verilemez olduğunu gösterirler. Julia Robinson'ın ispatsız ifade ettiğimiz bir teoremiyle, aynısı rasyonel sayılar için de doğrudur. Bu araçlar bunların yanında ispatlanabilirlik üzerine Löb teoremini ve $\mathsf{PA}$'nın hiçbir standart olmayan modelinin hesaplanamayacağını söyleyen Tennenbaum teoremini de verirler.
 
 `examples/F5/arith` Go paketi, bir yazmaç programını grafiğinin $\Sigma_1$ formülüne çevirir, bir çalışmadan bir tanık kurar ve kontrol eder, küçük $\Sigma_1$ cümleleri için tanık arar ve Rosser yarışını yürütür.
 

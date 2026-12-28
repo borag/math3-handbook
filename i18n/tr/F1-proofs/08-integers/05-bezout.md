@@ -1,7 +1,7 @@
 ---
 title: Bézout özdeşliği
 source: content/F1-proofs/08-integers/05-bezout.md
-source_hash: "09089e4a"
+source_hash: "aa7b4ab5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ $a$ ile $b$'nin her ortak böleni $\gcd(a, b)$'yi böler.
 $a = b = 0$ ise $\gcd(a, b) = 0$ olur ve her tam sayı 0'ı böler. Değilse $\gcd(a, b) = ax + by$ yazın. $a$ ile $b$'nin bir ortak böleni, @prop:divides-rules (madde 3) gereğince $ax + by$'yi böler.
 :::
 
+::: lean cor:div-divides-gcd
+:::
+
 ## Genişletilmiş algoritma
 
 $x$ ile $y$'yi bulmak için Öklid algoritmasını çalıştırın ve her kalanı $a$ ile $b$'nin bir tam sayı bileşimi olarak izleyin. İlk iki sayı $a = a \cdot 1 + b \cdot 0$ ve $b = a \cdot 0 + b \cdot 1$'dir. Her yeni kalan $r_{k+1} = r_{k-1} - q r_k$ olduğundan katsayıları, $r_{k-1}$'in katsayılarından $r_k$'nin katsayılarının $q$ katını çıkararak bulunur. Buna **genişletilmiş Öklid algoritması** (extended Euclidean algorithm) denir. @sec:gcd kısmında en büyük ortak bölenini bulduğumuz $a = 252$ ve $b = 198$ için şöyledir:
@@ -65,6 +68,9 @@ Bir satırdaki bölüm, bir önceki satırdaki kalanın bu satırdaki kalana bö
 4. | $q$, $r_0$'ın $r_1$'e bölümü olsun
 5. | $(r_0, x_0, y_0, r_1, x_1, y_1) = (r_1, x_1, y_1, r_0 - q r_1, x_0 - q x_1, y_0 - q y_1)$ olsun
 6. $(r_0, x_0, y_0)$ değerini döndürün
+:::
+
+::: lean alg:extended-euclid
 :::
 
 $r_0$ ve $r_1$ sayıları @alg:euclid algoritmasındaki gibi değişir, bu yüzden algoritma durur ve sonunda $r_0 = \gcd(a, b)$ olur. Döngü değişmezi $r_0 = a x_0 + b y_0$ ve $r_1 = a x_1 + b y_1$'dir. Başlangıçta geçerlidir ve bir tur onu korur, çünkü
@@ -96,6 +102,9 @@ $a$ ve $b$ ikisi birden 0 olmayan tam sayılar, $c$ de bir tam sayı olsun. $ax 
 $g = \gcd(a, b)$ olsun. $ax + by = c$ ise $g$, $a$'yı ve $b$'yi böldüğü için $c$'yi böler. Tersine, $c = gk$ olsun. @thm:bezout gereğince $g = ax_0 + by_0$. O zaman $c = a(kx_0) + b(ky_0)$.
 :::
 
+::: lean prop:div-linear-solvable
+:::
+
 @fig:bezout-line içindeki resim, çözümleri nokta olarak gösteriyor. $ax + by = c$ denklemi düzlemde bir doğrudur ve bir tam sayı çözümü, doğrunun koordinatları tam sayı olan bir noktasıdır. $3x + 5y = 1$ doğrusu, birbirinden $(5, -3)$ adım uzaktaki böyle noktalardan geçer. $4x + 6y = 1$ doğrusu bunlardan hiçbirinden geçmez, çünkü $\gcd(4, 6) = 2$ sayısı 1'i bölmez.
 
 ::: figure fig:bezout-line {fig=f1-bezout-line width=1.0}
@@ -106,6 +115,9 @@ Doğrular üzerindeki tam sayı noktaları. (a) $3x + 5y = 1$ doğrusu $(-3, 2)$
 
 ::: definition def:coprime (Aralarında asal tam sayılar)
 $\gcd(a, b) = 1$ ise $a$ ve $b$ tam sayılarına **aralarında asal** (coprime, relatively prime) denir.
+:::
+
+::: lean def:coprime
 :::
 
 Yani 15 ve 28 aralarında asaldır, 12 ve 18 değildir. Ardışık iki tam sayı aralarında asaldır (@ex:div-consecutive), ardışık Fibonacci sayıları da öyledir (@exr:div-fibonacci-coprime). @thm:bezout ve @prop:div-linear-solvable gereğince $a$ ile $b$, ancak ve ancak $ax + by = 1$ denkleminin bir tam sayı çözümü varsa aralarında asaldır. @fig:visible-points içindeki resim bunu gösterir: koordinatları pozitif tam sayı olan bir $(x, y)$ noktası için, ancak ve ancak orijinden o noktaya giden doğru parçası üzerinde başka hiçbir tam sayı noktası yoksa $\gcd(x, y) = 1$ olur.
@@ -124,6 +136,9 @@ $a$, $b$ ve $c$ tam sayıları için $a \mid bc$ ve $\gcd(a, b) = 1$ olsun. O za
 @thm:bezout gereğince $ax + by = 1$ olan $x$ ve $y$ vardır. $c$ ile çarpın: $c = acx + bcy$. $a$, $acx$'i böler ve $a \mid bc$ olduğu için $bcy$'yi de böler. Böylece $a$, toplamları olan $c$'yi böler.
 :::
 
+::: lean lem:div-coprime-divides
+:::
+
 Bu, @ex:div-combination örneğini tamamlar. $7 \mid 2(5n + 4)$ idi ve $\gcd(7, 2) = 1$, bu yüzden $7 \mid 5n + 4$. $\gcd(a, b) = 1$ hipotezi gereklidir: $6 \mid 4 \cdot 3$ ama $6 \nmid 3$.
 
 ::: corollary cor:div-coprime-product (Aralarında asal bölenler)
@@ -134,12 +149,18 @@ $a \mid c$, $b \mid c$ ve $\gcd(a, b) = 1$ ise $ab \mid c$.
 $c = ak$ yazın. O zaman $b \mid ak$ ve $\gcd(b, a) = 1$ olduğundan @lem:div-coprime-divides gereğince $b \mid k$. $k = bl$ yazın. O zaman $c = abl$.
 :::
 
+::: lean cor:div-coprime-product
+:::
+
 Örneğin 3'e ve 4'e bölünen bir tam sayı 12'ye bölünür. Bu sonuç, hipotez olmadan geçersizdir: 12, 4'e ve 6'ya bölünür ama 24'e bölünmez.
 
 ## En küçük ortak kat
 
 ::: definition def:lcm (En küçük ortak kat)
 $a$ ve $b$ tam sayılar olsun. $a \mid m$ ve $b \mid m$ olan bir $m$ tam sayısı, $a$ ile $b$'nin bir **ortak kat**ıdır (common multiple). $a$ ve $b$ ikisi de sıfırdan farklıysa **en küçük ortak kat** (least common multiple) $\operatorname{lcm}(a, b)$, en küçük pozitif ortak kattır. Ayrıca $\operatorname{lcm}(a, 0) = \operatorname{lcm}(0, b) = 0$ alırız.
+:::
+
+::: lean def:lcm
 :::
 
 $a$ ile $b$'nin pozitif ortak katları arasında $\lvert ab \rvert$ vardır, bu yüzden iyi sıralama ilkesi gereğince bir en küçüğü bulunur. Örneğin 4'ün katları $4, 8, 12, 16, 20, 24, \dots$, 6'nın katları $6, 12, 18, 24, \dots$ olduğundan $\operatorname{lcm}(4, 6) = 12$. En küçük ortak kat, kesirleri toplarken kullandığınız ortak paydadır: $\frac14 + \frac16 = \frac{3}{12} + \frac{2}{12} = \frac{5}{12}$.
@@ -152,6 +173,9 @@ $a$ ile $b$'nin her ortak katı, $\operatorname{lcm}(a, b)$ sayısının bir kat
 $a$ ya da $b$ 0 ise tek ortak kat 0'dır ve 0, 0'ın katıdır. Değilse $l = \operatorname{lcm}(a, b)$ olsun, $m$ bir ortak kat olsun ve bölün: $m = ql + r$, $0 \leq r < l$. $a$ ile $b$ hem $m$'yi hem $l$'yi böldüğü için $r = m - ql$ bir ortak kattır. $r \geq 1$ ise $l$'den küçük bir pozitif ortak kat olur ki bu olamaz. Demek ki $r = 0$ ve $l \mid m$.
 :::
 
+::: lean prop:div-lcm-divides
+:::
+
 En büyük ortak bölen ve en küçük ortak kat bir formülle birbirine bağlıdır.
 
 ::: proposition prop:gcd-times-lcm (En büyük ortak bölenle en küçük ortak katın çarpımı)
@@ -162,6 +186,9 @@ $a$ ve $b$ pozitif tam sayıları için $\gcd(a, b) \cdot \operatorname{lcm}(a, 
 $d = \gcd(a, b)$ olsun ve $a = da'$, $b = db'$ yazın. $d = ax + by$ eşitliğinden $d = d(a'x + b'y)$ bulunur, yani $a'x + b'y = 1$ ve $a'$ ile $b'$ aralarında asaldır. $L = da'b'$ olsun. O zaman $L = ab' = a'b$, $a$ ile $b$'nin bir ortak katıdır.
 
 $m$ bir pozitif ortak kat olsun, $m = ak = da'k$. $b = db'$, $m = da'k$'yi böldüğünden $d$'yi sadeleştirince $b' \mid a'k$ bulunur. $\gcd(b', a') = 1$ olduğundan @lem:div-coprime-divides gereğince $b' \mid k$ olur; $t \geq 1$ olmak üzere $k = b't$ yazalım. O zaman $m = da'b't = Lt \geq L$. Demek ki $L$ en küçük pozitif ortak kattır: $L = \operatorname{lcm}(a, b)$. Son olarak $d \cdot L = da' \cdot db' = ab$.
+:::
+
+::: lean prop:gcd-times-lcm
 :::
 
 $a = 252$ ve $b = 198$ için bu, $\operatorname{lcm}(252, 198) = 252 \cdot 198 / 18 = 14 \cdot 198 = 2772$ verir. Bir en küçük ortak katı hesaplamak için en büyük ortak böleni Öklid algoritmasıyla hesaplayın ve bölün. Bunun için katlardan oluşan bir listeye gerek yoktur.

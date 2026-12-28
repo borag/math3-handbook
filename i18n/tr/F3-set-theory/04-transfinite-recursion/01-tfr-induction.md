@@ -1,7 +1,7 @@
 ---
 title: Sonlu ötesi tümevarım
 source: content/F3-set-theory/04-transfinite-recursion/01-tfr-induction.md
-source_hash: "e8656d7e"
+source_hash: "0c8f870b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,7 @@ Uygulamada $\alpha$ için adım üç duruma ayrılır, çünkü her ordinal $0$,
 
 ::: proposition prop:tfr-induction-three (Üç durumlu tümevarım)
 $\varphi(x)$ bir formül olsun. Şunları varsayalım:
+
 1. $\varphi(0)$ sağlanır;
 2. her $\alpha$ ordinali için $\varphi(\alpha)$, $\varphi(\alpha + 1)$ sonucunu verir;
 3. her $\lambda$ limit ordinali için, bütün $\beta < \lambda$ değerlerinde $\varphi(\beta)$ sağlanıyorsa $\varphi(\lambda)$ da sağlanır.

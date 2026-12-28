@@ -1,7 +1,7 @@
 ---
 title: Tersler, Fermat ve Euler
 source: content/F1-proofs/09-primes-congruences/05-fermat-euler.md
-source_hash: "8fbcd8cc"
+source_hash: "808b1f4a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:pc-inverse (n modülünde ters)
 $n \geq 2$ olsun. $ax \equiv 1 \pmod{n}$ ise $x$ tam sayısına $a$'nın $n$ modülünde tersi denir. Böyle bir $x$'e $a$'nın **modüler ters**i (modular inverse) denir.
+:::
+
+::: lean def:pc-inverse
 :::
 
 ::: proposition prop:inverse-mod-n (n modülünde tersler)
@@ -47,12 +50,18 @@ $\gcd(a, n) = 1$ ve $ab \equiv ac \pmod{n}$ ise $b \equiv c \pmod{n}$ olur.
 $x$, $a$'nın tersi olsun (@prop:inverse-mod-n). İki tarafı $x$ ile çarpın: $b \equiv (xa)b = x(ab) \equiv x(ac) = (xa)c \equiv c \pmod{n}$.
 :::
 
+::: lean cor:pc-cancel
+:::
+
 ## Fermat'nın küçük teoremi
 
 7 modülünde 3'ün kuvvetlerine yeniden bakın: $3^6 \equiv 1$. 2'yi deneyin: $2^6 = 64 = 9 \cdot 7 + 1$, yani $2^6 \equiv 1$ de olur. 5'i deneyin: $5^2 = 25 \equiv 4$, $5^3 \equiv 20 \equiv 6$ ve $5^6 \equiv 6^2 = 36 \equiv 1$. 1640'ta Pierre de Fermat bunun bir yasa olduğunu gördü.
 
 ::: theorem thm:fermat-little (Fermat'nın küçük teoremi)
 $p$ bir asal olsun ve $a$, $p \nmid a$ olan bir tam sayı olsun. O zaman $a^{p-1} \equiv 1 \pmod{p}$ olur.
+:::
+
+::: lean thm:fermat-little
 :::
 
 İspat tek bir gözleme dayanır. @fig:multiplication-mod-7 bunu $p = 7$ için gösteriyor. 7 modülündeki çarpım tablosunun her satırı $1, 2, \dots, 6$ sayılarını birer kez, yeni bir sırayla içerir.
@@ -85,6 +94,9 @@ Fermat'nın teoremi asal bir modül ister. Leonhard Euler, herhangi bir $n$ içi
 $n \geq 1$ için $\varphi(n)$, $1 \leq k \leq n$ ve $\gcd(k, n) = 1$ olan $k$ tam sayılarının sayısı olsun. Bu, **Euler phi fonksiyonu**dur (Euler's phi function).
 :::
 
+::: lean def:euler-phi
+:::
+
 Örneğin 1, 3, 7 ve 9 sayıldığı için $\varphi(10) = 4$, 1, 5, 7 ve 11 sayıldığı için $\varphi(12) = 4$ olur. Bir $p$ asalı için $1, \dots, p - 1$ sayılarının her biri $p$ ile aralarında asaldır, yani $\varphi(p) = p - 1$. @prop:inverse-mod-n gereğince $\varphi(n)$, $n$ modülünde tersi olan sınıfların sayısıdır.
 
 ::: proposition prop:euler-theorem (Euler teoremi)
@@ -95,6 +107,9 @@ $n \geq 2$ ve $\gcd(a, n) = 1$ olsun. O zaman $a^{\varphi(n)} \equiv 1 \pmod{n}$
 Fermat teoreminin ispatını daha az sayıyla yineleyin. $m = \varphi(n)$ olmak üzere $r_1, \dots, r_m$, 1'den $n$'ye kadar olan ve $n$ ile aralarında asal olan sayılar olsun. $ar_1, \dots, ar_m$ sayıları da $n$ ile aralarında asaldır (@thm:euclid-lemma). @cor:pc-cancel gereğince bunlardan hiçbir ikisi denk değildir. Böylece kalanları bir sırayla $r_1, \dots, r_m$ olur ve
 $$ a^m \cdot r_1 \cdots r_m \equiv r_1 \cdots r_m \pmod{n} . $$
 $r_1 \cdots r_m$ çarpımı $n$ ile aralarında asaldır, bu yüzden onu sadeleştirebiliriz ve geriye $a^m \equiv 1$ kalır.
+:::
+
+::: lean prop:euler-theorem
 :::
 
 Bu, **Euler teoremi**dir (Euler's theorem). $n = p$ asal olduğunda Fermat teoremidir. $n = 10$ için, $a$ tek sayı olduğunda ve 5'in katı olmadığında $a^4 \equiv 1 \pmod{10}$ olduğunu söyler. @ex:pc-last-digit içindeki $7^{100}$ sayısının son basamağının 1 olmasının nedeni budur. Şimdi @pit:pc-no-division anlam kazanır: $\gcd(a, n) = 1$ olduğunda $a$'nın üsleri $n$ modülünde değil, $\varphi(n)$ modülünde indirgenebilir.
@@ -110,6 +125,9 @@ Bu, **Euler teoremi**dir (Euler's theorem). $n = p$ asal olduğunda Fermat teore
 4. | $k$ tek sayıysa $r$ yerine $rs \bmod n$ yazın
 5. | $s$ yerine $s^2 \bmod n$, $k$ yerine $\lfloor k/2 \rfloor$ yazın
 6. $a^k \bmod n$ olan $r$ değerini döndürün
+:::
+
+::: lean alg:modpow
 :::
 
 Her adımda $r \cdot s^k \bmod n$ değişmeden kalır ve sonda $k = 0$ olur, dolayısıyla $r$ cevaptır. Döngü, $k$'nin her ikilik basamağı için bir kez çalışır; bu yüzden 600 basamaklı bir üs yaklaşık 2000 adım ister, $10^{600}$ adım değil. Go'da çarpımlar 64 bitten büyük olabilir, bu yüzden program her adım için 128 bitlik bir çarpım kullanır.

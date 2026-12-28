@@ -1,7 +1,7 @@
 ---
 title: Aralıklar
 source: content/D14-computational-complexity/01-time-hierarchy/07-tihi-gap.md
-source_hash: "f46fd077"
+source_hash: "75c7557b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Saat olmadan hiyerarşi teoremi yanlıştır. Öyle hesaplanabilir $t$ sınırla
 Sabit bir $n$ uzunluğu için, ilk $n$ makineye $n$ uzunluğundaki bütün kelimeler üzerinde bakın. Bunlar $n \, 2^n$ çalıştırmadır ve her birinin durduğu en çok bir zaman vardır. Sonlu sayıda zaman büyük aralıklar bırakır ve $t(n)$'yi bir aralığın sol ucuna koyarız.
 
 ::: theorem thm:tihi-gap (Aralık teoremi) {lean="none: Mathlib has no list of running times"}
-$r \colon \mathbb{N} \to \mathbb{N}$ hesaplanabilir olsun ve $r(m) \geq m$ sağlansın. Öyle hesaplanabilir bir $t$ fonksiyonu vardır ki $t(n) \geq n + 1$ olur ve her $M$ makinesi için, sonlu sayıda kelime dışında bütün $x$ kelimelerinde şu özellik sağlanır. $M$, $x$ üzerinde $r(t(|x|))$ adım içinde duruyorsa, $x$ üzerinde $t(|x|)$ adım içinde durur. Bu teoreme [[gap-theorem-complexity|**Borodin aralık teoremi**]] (gap theorem of Borodin) denir.
+$r \colon \mathbb{N} \to \mathbb{N}$ hesaplanabilir olsun ve $r(m) \geq m$ sağlansın. Öyle hesaplanabilir bir $t$ fonksiyonu vardır ki $t(n) \geq n + 1$ olur ve her $M$ makinesi için, sonlu sayıda kelime dışında bütün $x$ kelimelerinde şu özellik sağlanır. $M$, $x$ üzerinde $r(t(|x|))$ adım içinde duruyorsa, $x$ üzerinde $t(|x|)$ adım içinde durur. Bu teoreme **Borodin aralık teoremi** (gap theorem of Borodin) denir.
 :::
 
 ::: proof

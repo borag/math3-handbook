@@ -1,7 +1,7 @@
 ---
 title: Sonlu otomatlar ve örüntüler
 source: content/D2-combinatorics/06-transfer-matrix/05-tfm-automata.md
-source_hash: "d81b7814"
+source_hash: "854cf54b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Burada $\mathbf{e}$ başlangıç durumunu, $\mathbf{f}$ kabul durumlarını işa
 $n$ uzunluğundaki her kelime, $s_0$ durumundan başlayan $n$ uzunluğunda bir yürüyüş verir. Böyle her yürüyüş de tek bir kelimeden gelir, çünkü bir durumdan çıkan ayrıtların harfleri farklıdır. Yürüyüş $F$ içinde bitiyorsa kelime $L$ içindedir. Böylece $\ell_n = \sum_{t \in F} (A^n)_{s_0 t}$ olur ve gerisini @thm:tfm-transfer verir.
 :::
 
-Karşıtı doğru değildir: rasyonel bir üreteç fonksiyonu düzenli bir dilden gelmek zorunda değildir. Kleene 1956'da düzenli dillerin, harflerden birleşim, art arda ekleme ve tekrarla kurulan düzenli ifadelerle tanımlanan diller olduğunu ispatladı. Rabin ve Scott 1959'da, birkaç geçiş arasında seçim yapabilen otomatların @def:tfm-automaton tanımındaki otomatlardan daha fazla dil kabul etmediğini gösterdi. D9 ikisini de ele alır.
+Karşıtı doğru değildir: rasyonel bir üreteç fonksiyonu düzenli bir dilden gelmek zorunda değildir. Kleene 1956'da düzenli dillerin, harflerden birleşim, art arda ekleme ve tekrarla kurulan düzenli ifadelerle tanımlanan diller olduğunu ispatladı. Rabin ve Scott 1959'da, birkaç geçiş arasında seçim yapabilen otomatların @def:tfm-automaton tanımındaki otomatlardan daha fazla dil kabul etmediğini gösterdi. Bu kitap iki teoremi de ispatlamaz; makaleler [@kleene1956] ve [@rabinscott1959] kaynaklarıdır.
 
 ## Bir örüntünün otomatı
 

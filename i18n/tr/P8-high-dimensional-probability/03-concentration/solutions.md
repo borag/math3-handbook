@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/P8-high-dimensional-probability/03-concentration/solutions.md
-source_hash: "061b9779"
+source_hash: "0f732ce5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:cms-projection
 1. İzdüşüm birim dönüşümdür, bu yüzden her zaman $\lvert Px \rvert = \lvert x \rvert$ olur. Teorem olasılık için yalnızca bir sınır verir. Bu sınır doğrudur ama zayıftır.
 2. $\log 10^6/\log 10^3 = 2$ çarpanıyla.
-3. Hayır. $m < n$ olduğu için $A$ matrisinin bir çekirdeği vardır. $x_1 - x_2 \ne 0$ çekirdekteyse $Ax_1 = Ax_2$ olur ve alt sınır geçerli olmaz.
+3. Hayır. $m < n$ olduğu için $A$ matrisinin sıfırdan farklı bir çekirdeği vardır. $x_1 - x_2 \ne 0$ çekirdekteyse $Ax_1 = Ax_2$ olur ve alt sınır geçerli olmaz.
 :::
 
 ::: answer chk:cms-limits

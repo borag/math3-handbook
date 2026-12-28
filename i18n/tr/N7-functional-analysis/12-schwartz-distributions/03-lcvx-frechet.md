@@ -1,7 +1,7 @@
 ---
 title: "Fréchet uzayları"
 source: content/N7-functional-analysis/12-schwartz-distributions/03-lcvx-frechet.md
-source_hash: "b09a0271"
+source_hash: "bf3adf00"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,7 @@ G1, $C(\mathbb{R})$'nin gerçek fonksiyonları üzerinde, $p_k$ yarı normların
 ::: theorem thm:lcvx-frechet-metric (Sayılabilir bir aile bir metrik verir)
 $X$, ailesi yarı normların bir $p_1, p_2, \ldots$ dizisi olan yerel dışbükey bir uzay olsun ve şöyle tanımlayalım:
 $$ d(x, y) = \sum_{k \ge 1} 2^{-k} \min \big( 1, p_k(x - y) \big) . $$ {#eq:lcvx-metric}
+
 1. $d$, $X$ üzerinde $d(x + z, y + z) = d(x, y)$ olan bir metriktir.
 2. $d$ metriği ailenin topolojisini verir.
 3. Bir $(x_j)$ dizisi, ancak ve ancak her $k$ için $i, j \to \infty$ iken $p_k(x_i - x_j) \to 0$ ise $d$ için bir Cauchy dizisidir.

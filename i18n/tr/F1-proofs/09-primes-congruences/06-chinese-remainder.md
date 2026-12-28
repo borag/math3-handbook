@@ -1,7 +1,7 @@
 ---
 title: Çin kalan teoremi
 source: content/F1-proofs/09-primes-congruences/06-chinese-remainder.md
-source_hash: "30bbfb64"
+source_hash: "19852ef7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ $n_1, \dots, n_k \geq 1$ ikişer ikişer aralarında asal olsun, yani $i \neq j$
 $k$ üzerinde tümevarımla. $k = 1$ durumu açıktır. $k \geq 2$ için tümevarım hipotezi, ilk $k - 1$ denkliğin $N = n_1 \cdots n_{k-1}$ modülünde tek olan bir $y$ çözümünü verir. Demek ki $x$, ancak ve ancak $x \equiv y \pmod{N}$ ve $x \equiv a_k \pmod{n_k}$ ise $k$ denkliğin hepsini sağlar. $N$'nin her asal çarpanı $i < k$ olan bir $n_i$'yi böler, bu yüzden $n_k$'yi bölmez. Böylece $\gcd(N, n_k) = 1$ olur ve @thm:chinese-remainder, $N n_k$ modülünde tek olan bir çözüm verir.
 :::
 
+::: lean cor:pc-crt-many
+:::
+
 ::: example ex:pc-sunzi (Sunzi'nin problemi)
 Sunzi, 3'e bölündüğünde kalanı 2, 5'e bölündüğünde kalanı 3, 7'ye bölündüğünde kalanı 2 olan bir sayı ister. İlk iki koşul, yumurtalarda olduğu gibi $x \equiv 8 \pmod{15}$ verir. Şimdi $8, 23, 38, \dots$ sayılarını 7 modülünde deneyin: $8 \equiv 1$ ve $23 \equiv 2$. Böylece $x \equiv 23 \pmod{105}$ olur ve 23, Sunzi'nin verdiği cevaptır.
 :::
@@ -76,6 +79,9 @@ $\gcd(m, n) = 1$ ise $\varphi(mn) = \varphi(m) \varphi(n)$ olur.
 
 ::: proof
 $0 \leq x < mn$ olan her $x$'i $(x \bmod m, x \bmod n)$ ikilisine gönderin. @thm:chinese-remainder gereğince bu, $0 \leq r < m$ ve $0 \leq s < n$ olan $(r, s)$ ikililerine giden birebir örten bir fonksiyondur. Bir $x$ sayısı ancak ve ancak hem $m$ hem $n$ ile aralarında asalsa $mn$ ile aralarında asaldır, çünkü bir asal ancak ve ancak $m$'yi veya $n$'yi bölüyorsa $mn$'yi böler (@thm:euclid-lemma). Ayrıca $\gcd(x, m) = \gcd(x \bmod m, m)$ olur (@lem:gcd-step). Bu yüzden bu fonksiyon, $mn$ ile aralarında asal olan $x$'leri tam olarak $r$'nin $m$ ile, $s$'nin $n$ ile aralarında asal olduğu ikililerin üzerine gönderir. Böyle $\varphi(m) \varphi(n)$ ikili vardır.
+:::
+
+::: lean prop:pc-phi-multiplicative
 :::
 
 Bir $p^k$ asal kuvveti için, 1'den $p^k$'ye kadar olan ve $p^k$ ile aralarında asal olmayan sayılar $p$'nin katlarıdır ve bunlardan $p^{k-1}$ tane vardır. Yani $\varphi(p^k) = p^k - p^{k-1}$ olur. Önermeyle $\varphi(n)$'yi, $n$'nin asal çarpanlara ayrılışından hesaplayabilirsiniz. Örneğin $\varphi(100) = \varphi(4) \varphi(25) = 2 \cdot 20 = 40$. İki farklı asal $p$ ve $q$ için

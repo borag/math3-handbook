@@ -1,7 +1,7 @@
 ---
 title: "Örüntü eşlemeden özyineleyicilere"
 source: content/F7-type-theory/08-inductive-types/07-indt-compile.md
-source_hash: "6da30a4d"
+source_hash: "8a8a7898"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -80,6 +80,7 @@ Altındaki bütün elemanlar erişilebilirse bir eleman erişilebilirdir ve `Wel
 
 ::: proposition prop:indt-acc (Erişilebilirlik üzerinde özyineleme)
 `r : α → α → Prop` ve `C : α → Sort v` olsun.
+
 1. `Acc r x` ise her $i$ için $r\,x_{i+1}\,x_i$ sağlayan bir $x = x_0, x_1, x_2, \dots$ dizisi yoktur.
 2. $\mathit{wf} : \mathrm{WellFounded}\,r$ ve $F : (x : \alpha) \to ((y : \alpha) \to r\,y\,x \to C\,y) \to C\,x$ olsun. $\mathit{fix}$ fonksiyonu, durumu $\lambda x\,h\,\mathit{ih}.\,F\,x\,\mathit{ih}$ olan `Acc.rec` özyineleyicisinin $\mathit{wf}\,x$ ispatına uygulanmasıyla verilsin. O zaman her $x$ için, önermesel bir eşitlik olarak,
 $$ \mathit{fix}\,x = F\,x\,(\lambda y\,\_.\,\mathit{fix}\,y) $$

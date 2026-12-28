@@ -1,7 +1,7 @@
 ---
 title: Ulaşma olasılıkları ve birinci adım analizi
 source: content/P1-probability/12-markov/04-markov-hitting.md
-source_hash: "829e22b4"
+source_hash: "abdc07a4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ $$ h_1 = \tfrac12 h_2 + \tfrac12 h_3 , \quad h_2 = \tfrac13 h_1 + \tfrac13 h_2 +
 
 Kısım 1'deki kumarbazı alın: $i$ birimi var, her oyunu $p$ olasılıkla kazanıyor, $q = 1 - p$ olasılıkla kaybediyor ve 0'da ya da $N$'de duruyor. $r_i$ iflas olasılığı olsun, yani $i$'den $\{0\}$'a ulaşma olasılığı. $k_i$ de oyunun ortalama uzunluğu olsun, yani $\{0, N\}$'ye ortalama ulaşma zamanı.
 
-::: proposition prop:gamblers-ruin (Kumarbazın iflası)
+::: proposition prop:gamblers-ruin (Kumarbazın iflası) {lean="none: Lean shows only that the two formulas satisfy the first step equations, not that they are the ruin probability and the mean length of the game"}
 $\rho = q / p$ olsun. $0 \le i \le N$ için
 $$ r_i = \begin{cases} \dfrac{\rho^i - \rho^N}{1 - \rho^N} , & p \ne \frac12 , \\[2ex] 1 - \dfrac{i}{N} , & p = \frac12 , \end{cases} \qquad k_i = \begin{cases} \dfrac{i}{q - p} - \dfrac{N}{q - p} \cdot \dfrac{1 - \rho^i}{1 - \rho^N} , & p \ne \frac12 , \\[2ex] i (N - i) , & p = \frac12 . \end{cases} $$
 :::
@@ -68,9 +68,6 @@ $$ r_i = \begin{cases} \dfrac{\rho^i - \rho^N}{1 - \rho^N} , & p \ne \frac12 , \
 @thm:first-step-analysis gereğince $r_0 = 1$, $r_N = 0$ ve $0 < i < N$ için $r_i = p \, r_{i+1} + q \, r_{i-1}$ olur. Bu, 2. mertebeden $p \, r_{i+1} - r_i + q \, r_{i-1} = 0$ [[linear-recurrence|doğrusal indirgeme bağıntısı]]dır (@def:linear-recurrence). Karakteristik polinomu $p x^2 - x + q = (x - 1)(p x - q)$ olup kökleri 1 ve $\rho$'dur. $p \ne \frac12$ için kökler farklıdır ve @thm:distinct-roots-solution gereğince $r_i = a + b \rho^i$ olur. $a + b = 1$ ve $a + b \rho^N = 0$ koşulları $b = \frac{1}{1 - \rho^N}$ ve $a = -\frac{\rho^N}{1 - \rho^N}$ verir. $p = \frac12$ için 1 kökü iki katlıdır ve @thm:repeated-roots-solution gereğince $r_i = a + b i$ olur, dolayısıyla $a = 1$ ve $b = -\frac1N$ bulunur. Her iki durumda da iki sınır değeri $a$ ve $b$'yi belirler, bu yüzden $r_0 = 1$ ve $r_N = 0$ değerlerini taşıyan bağıntının tek bir çözümü vardır. Ulaşma olasılıkları bir çözümdür, o hâlde bu çözümdür.
 
 $k_i$ için, $A = \{0, N\}$ ile @eq:markov-time-eq denklemi $k_0 = k_N = 0$ ve $0 < i < N$ için $k_i = 1 + p \, k_{i+1} + q \, k_{i-1}$ verir. Bu bağıntı homojen değildir (@thm:inhomogeneous-solution). $p \ne \frac12$ için $\frac{i}{q - p}$ dizisi bir çözümdür: $p \frac{i + 1}{q - p} + q \frac{i - 1}{q - p} + 1 = \frac{i - (q - p)}{q - p} + 1 = \frac{i}{q - p}$. $p = \frac12$ için $-i^2$ dizisi bir çözümdür: $-\frac12 (i + 1)^2 - \frac12 (i - 1)^2 + 1 = -i^2$. İspatın ilk yarısındaki homojen bağıntının genel çözümünü ekleyin ve 0 ile $N$ değerlerine uydurun; bu, formülleri verir. Formüllerin değerleri sonludur ve negatif değildir. Gerçek ortalamalar $k_i$ en küçük çözümdür, dolayısıyla sonludur ve aynı sınır değerlerini taşıyan bağıntının sonlu bir çözümüdür. Bu çözüm tek olduğundan $k_i$ formüllerle verilir.
-:::
-
-::: lean prop:gamblers-ruin
 :::
 
 $k_i < \infty$ olduğundan oyun 1 olasılıkla biter. Dolayısıyla kumarbazın $N$'ye ulaşma olasılığı $1 - r_i$'dir. $N = 10$ ve $i = 5$ ile adil bir oyunda $\frac12$ olasılıkla iflas eder ve oyun ortalama $5 \cdot 5 = 25$ oyun sürer. @fig:gamblers-ruin içindeki resim küçük bir yanlılığın bunu nasıl değiştirdiğini gösteriyor. Adil bir oyuna yakın olan $p = 0.45$ ile 5'ten başlayan iflas olasılığı $0.7317$'ye çıkar. Her oyun kumarbaza ortalama $q - p = 0.1$ birime mal olur ve yaklaşık 23 oyun boyunca bu birikir.

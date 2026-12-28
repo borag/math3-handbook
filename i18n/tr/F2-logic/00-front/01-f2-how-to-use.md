@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/F2-logic/00-front/01-f2-how-to-use.md
-source_hash: "30909813"
+source_hash: "8d669974"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Her bölümün parçaları aynıdır.
 8. Bir özet.
 9. Dört basamaklı bir merdivende alıştırmalar. Bir yıldız (★) bir kısmın doğrudan kullanımıdır. İki yıldız (★★) bir yöntem seçmeyi ya da iki kısmı birlikte kullanmayı gerektirir. Üç yıldız (★★★) bir fikir gerektirir ve bazılarında ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir; bazıları araştırma makalelerinden ve klasik kitaplardan alınmıştır. Her alıştırmanın bölümün sonunda bir çözümü ya da ipucu vardır.
 
-Bu kitapta Lean kodu içeren kutu yoktur. Teoremlerinin birçoğu, serinin Lean kütüphanesinde Lean ile de ispatlanmıştır; Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. F1, Bölüm 12 Lean okumayı öğretir ve Kısım 3.9 ve 6.8 bu kitabın kurallarını Lean'in kurallarıyla karşılaştırır.
+Bu kitabın birçok ifadesinin ardından “Lean'de” adlı kutular gelir. Böyle bir kutu, ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Kitabın teoremlerinin birçoğu, serinin Lean kütüphanesinde Lean ile de ispatlanmıştır; Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. F1, Kısım 1.6'dan başlayarak Lean okumayı öğretir. Bu kitabın Kısım 3.9 ve 6.8'i, kitabın kurallarını Lean'in kurallarıyla karşılaştırır.
 
 ## Nasıl okunmalı
 
@@ -75,5 +75,5 @@ Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri
 - Bir dönemlik çekirdek yol: Bölüm 1, 3, 5 ve 7, Kısım 4.1-4.5, 6.1-6.6, 8.1, 8.2 ve 8.4-8.6.
 - F5 Hesaplanabilirlik'e giden yol: Bölüm 1, 3, 5 ve 11, Kısım 6.1-6.5, 7.1, 7.7 ve 10.1-10.3.
 - F7 Tip Teorisi'ne giden yol: Bölüm 1 ve 3, Kısım 4.1, 6.1-6.5 ve 6.8.
-- F8 Model Teorisi'ne giden model teorisi yolu: Bölüm 1, Kısım 2.3-2.6, Bölüm 5, 7, 8 ve 9 ve Kısım 10.4 ve 10.5.
+- F8 Model Teorisi'ne giden model teorisi yolu: Bölüm 1 ve Kısım 2.1, 2.3-2.6, 3.1-3.6 ve 4.1-4.6. Sonra Bölüm 5, Kısım 6.1-6.6, Bölüm 7, 8 ve 9 ve Kısım 10.2-10.6 gelir.
 - Hesaplama yolu: Bölüm 1, Kısım 2.1, 2.2, 2.7 ve 2.8, Kısım 3.8, 5.6 ve 6.7, Kısım 9.4 ve Kısım 11.1, Go programlarıyla birlikte.

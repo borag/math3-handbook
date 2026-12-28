@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/N12-spectral-theory/04-unbounded-spectral-theorem/solutions.md
-source_hash: "bdbc22e9"
+source_hash: "c6bfaa9e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ olur ve formül süreklilikle $L^2(0, \infty)$'un tamamına genişler. Bu, doğr
 ::: solution exr:spub-abs-momentum-domain
 @eq:spub-unitary-invariance ve @ex:spub-multiplication-pvm gereğince $\{ u : \int |2\pi\xi|^2 |\hat u|^2 < \infty \} = D(P) = H^1(\mathbb{R})$ üzerinde $|P| = \mathcal{F}^{-1} M_{2\pi|\xi|} \mathcal{F}$ ve $\lVert |P| u \rVert^2 = \int 4\pi^2 \xi^2 |\hat u|^2 = \lVert P u \rVert^2$ olur. O zaman $|P|^2$ ve $P^2$'nin ikisi de $H^2(\mathbb{R})$ üzerinde $4\pi^2 \xi^2$ çarpanıdır; bu, @prop:spub-laplacian gereğince $-\frac{d^2}{dx^2}$'dir. $\hat u$, $(0, \infty)$ üzerinde sıfır ve $u \ne 0$ ise $|P| u = -P u \ne P u$ olur.
 
-$|P|$ yerel değildir. $u \ne 0$ pürüzsüz ve desteği $(0, 1)$ içinde olsun ve $[0, 1]$ dışında $|P| u = 0$ olduğunu varsayalım. O zaman $u$ ve $|P| u$ kompakt desteklidir, dolayısıyla $\hat u$ ve $g = 2\pi|\xi| \hat u$ tam fonksiyonlara genişler. $(0, \infty)$ üzerinde $g = 2\pi \xi \hat u$'dur ve bir yarı doğru üzerinde aynı olan iki tam fonksiyon her yerde aynıdır, dolayısıyla bütün $\xi$ için $g(\xi) = 2\pi \xi \hat u(\xi)$ olur. Aynı biçimde bütün $\xi$ için $g(\xi) = -2\pi \xi \hat u(\xi)$ olur. Demek ki $\xi \hat u = 0$, $\hat u = 0$ ve $u = 0$'dır; bu bir çelişkidir. Gerçekte $\mathcal{H}$ Hilbert dönüşümüyle $|P| u = \mathcal{H}(u')$'dür ve $x \notin [0, 1]$ için kısmi integrasyon $|P| u(x) = -\frac1\pi \int u(y) (x - y)^{-2} \, dy$ verir; bu, $u \ge 0$ olduğunda negatiftir.
+$|P|$ yerel değildir. $u \ne 0$ pürüzsüz ve desteği $(0, 1)$ içinde olsun ve $[0, 1]$ dışında $|P| u = 0$ olduğunu varsayalım. O zaman $u$ ve $|P| u$ kompakt desteklidir, dolayısıyla $\hat u$ ve $g = 2\pi|\xi| \hat u$ tam fonksiyonlara genişler. $(0, \infty)$ üzerinde $g = 2\pi \xi \hat u$'dur ve bir yarı doğru üzerinde aynı olan iki tam fonksiyon her yerde aynıdır, dolayısıyla bütün $\xi$ için $g(\xi) = 2\pi \xi \hat u(\xi)$ olur. Aynı biçimde bütün $\xi$ için $g(\xi) = -2\pi \xi \hat u(\xi)$ olur. Demek ki $\xi \hat u = 0$, $\hat u = 0$ ve $u = 0$'dır; bu bir çelişkidir. Gerçekte $|P| u$, $u'$'nün Hilbert dönüşümüdür ve $x \notin [0, 1]$ için kısmi integrasyon $|P| u(x) = -\frac1\pi \int u(y) (x - y)^{-2} \, dy$ verir; bu, $u \ge 0$ olduğunda negatiftir.
 :::
 
 ::: solution exr:spub-zero-projection

@@ -1,12 +1,12 @@
 ---
 title: "Akımlar"
 source: content/N20-geometric-measure-theory/08-currents/index.md
-source_hash: "29f28f5b"
+source_hash: "d6a097d0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Yarıçapı $1/k$ olan $k$ çember alın ve bunları bir karenin üzerine yayın. Toplam uzunlukları her $k$ için $2\pi$'dir. Çemberler hiçbir zaman kısalmaz ve karenin her noktasının yakınına gelir. Ama sabit tutulan pürüzsüz bir $1$-formun hepsi üzerindeki integrali $0$'a gider. @fig:curr-opening ilk aşamaları gösteriyor. Eğrilerin küme olarak limiti gereğinden fazlasını tutar, formlar üzerinde fonksiyonel olarak limiti ise bir sınırın gerek duyduğunu tutar.
+Yarıçapı $1/k$ olan $k$ çember alın ve bunları bir karenin üzerine yayın. Toplam uzunlukları her $k$ için $2\pi$'dir. Toplam uzunluk hiçbir zaman küçülmez ve çemberler karenin her noktasının yakınına gelir. Ama sabit tutulan pürüzsüz bir $1$-formun hepsi üzerindeki integrali $0$'a gider. @fig:curr-opening ilk aşamaları gösteriyor. Eğrilerin küme olarak limiti gereğinden fazlasını tutar, formlar üzerinde fonksiyonel olarak limiti ise bir sınırın gerek duyduğunu tutar.
 
 ::: figure fig:curr-opening {fig=n20-curr-opening width=0.95}
 Kenarı $2$ olan bir karede yarıçapı $1/k$ olan $k$ çember, $k = 2, 4, 8$ için. Toplam uzunluk her karede $2\pi$'dir. $k$ diskin toplam alanı $\pi/k$'dir.

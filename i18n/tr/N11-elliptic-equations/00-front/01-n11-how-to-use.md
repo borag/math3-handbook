@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/N11-elliptic-equations/00-front/01-n11-how-to-use.md
-source_hash: "d466e609"
+source_hash: "2a2c2e55"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Her bölüm aynı parçalardan oluşur.
 3. Ön koşullar: bölümün kullandığı, bu kitabın ve önceki kitapların bölümleri.
 4. Kısımlar. Bir kestirim önce, formülünü yazabileceğiniz bir fonksiyon üzerinde görülür. Sonra tanımlar, tam ispatlı teoremler ve daha fazla örnek gelir. Uzun bir ispat, sözle anlatılan planıyla başlar. “Dikkat” adlı bir kutu, kolayca yapılabilecek bir hatayı belirtir.
 5. Algoritmalar. Her bölüm, Go dilinde programlarla algoritmalar verir. Örnekler arasında doğrusal sonlu elemanlar, sıçrayan katsayılar için bir çözücü, Calderón ve Zygmund'un durma küpleri ve bir sabun zarı için Newton yöntemi vardır. Programlar, kitabın kaynağındaki `examples/N11` klasöründedir ve sayılarını kesin değerlerle karşılaştıran testler içerir.
-6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de $\mathbb{R}^n$ üzerinde Sobolev eşitsizliği, Lax ve Milgram teoremi ve $H^s(\mathbb{R}^n)$ Sobolev uzayları vardır. Bir bölge üzerinde Sobolev uzayı ve eliptik denklemler üzerine teorem yoktur, dolayısıyla bu kitabın teoremlerinin çoğu hâlâ formal bir ispat beklemektedir. Her bölümde Lean ile tek bir alıştırma vardır. Lean'in nasıl okunacağını F1, Bölüm 12 öğretir.
+6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de $\mathbb{R}^n$ üzerinde Sobolev eşitsizliği, Lax ve Milgram teoremi ve $H^s(\mathbb{R}^n)$ Sobolev uzayları vardır. Bir bölge üzerinde Sobolev uzayı ve eliptik denklemler üzerine teorem yoktur, dolayısıyla bu kitabın teoremlerinin çoğu hâlâ formal bir ispat beklemektedir. Her bölümde Lean ile tek bir alıştırma vardır. Lean'in nasıl okunacağını F1, Kısım 1.6'dan başlayarak öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevaplar bölümün sonundadır.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Bir özet.

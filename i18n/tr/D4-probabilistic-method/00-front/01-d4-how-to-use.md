@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/D4-probabilistic-method/00-front/01-d4-how-to-use.md
-source_hash: "993cfe12"
+source_hash: "a6230e99"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Her bölümün parçaları aynıdır.
 
 Birkaç teorem ispatsız verilir, çünkü ispatları bu kitabın alabileceğinden fazlasını ister. Bölüm 10'da Spencer'ın 6 sabiti, Bölüm 7'de en uzun artan alt dizi için $2\sqrt{n}$ limiti ve Bölüm 8'de van den Berg ve Kesten eşitsizliği bunların arasındadır. Metin bunların her birini işaretler, ispatının nerede bulunacağını söyler ve teoremi örnekler üzerinde kontrol eder.
 
-Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve F1, Bölüm 12 onun nasıl okunacağını öğretir. Serinin kütüphanesinde bu kitabın her bölümü için bir modül vardır. Lean kütüphanesi Mathlib, $G(V, p)$ rastgele çizgesini tanımlar. Harris ve Kleitman eşitsizlikleri, dört fonksiyon teoremi, FKG ve Holley eşitsizlikleri ile Hoeffding ve Azuma eşitsizlikleri onda vardır. Turnuvalar, B özelliği, yerel lemma, Janson ya da Talagrand eşitsizliği, eşikler ve diskrepans ise yoktur; bu yüzden bu sonuçların henüz Lean ispatı yoktur.
+Bu kitabın birçok ifadesinin ardından “Lean'de” adlı kutular gelir. Böyle bir kutu, ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve F1, Kısım 1.6'dan başlayarak onun nasıl okunacağını öğretir. Serinin kütüphanesinde bu kitabın her bölümü için bir modül vardır. Lean kütüphanesi Mathlib, $G(V, p)$ rastgele çizgesini tanımlar. Harris ve Kleitman eşitsizlikleri, dört fonksiyon teoremi, FKG ve Holley eşitsizlikleri ile Hoeffding ve Azuma eşitsizlikleri onda vardır. Turnuvalar, B özelliği, yerel lemma, Janson ya da Talagrand eşitsizliği, eşikler ve diskrepans ise yoktur; bu yüzden bu konuların tanımları serinin kütüphanesindedir.
 
 ## Nasıl okunur
 

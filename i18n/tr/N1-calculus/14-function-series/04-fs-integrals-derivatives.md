@@ -1,7 +1,7 @@
 ---
 title: Limitlerin integralleri ve türevleri
 source: content/N1-calculus/14-function-series/04-fs-integrals-derivatives.md
-source_hash: "9fe46afb"
+source_hash: "aae02577"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $$ f(x) = L + \int_c^x g . $$
 $x \in [a, b]$ için, @thm:uniform-limit-integral içindeki sınırı $c$ ile $x$ arasındaki aralıkta uygulayarak şunu buluruz:
 $$ |f_n(x) - f(x)| \le |f_n(c) - L| + \left| \int_c^x (f_n' - g) \right| \le |f_n(c) - L| + (b - a)\lVert f_n' - g \rVert_{[a, b]} . $$
 Sağ taraf $x$'e bağlı değildir ve 0'a yakınsar, bu yüzden $f_n \to f$ yakınsaklığı düzgündür. $g$ sürekli olduğundan @thm:ftc-first, $x \in [a, b]$ için $f'(x) = g(x)$ verir.
+:::
+
+::: lean thm:uniform-limit-derivative
 :::
 
 ::: example ex:fs-derivative-limit (Türevi bilinen bir limit)

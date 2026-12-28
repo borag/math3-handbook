@@ -1,7 +1,7 @@
 ---
 title: Tip olarak önermeler
 source: content/F4-formal-mathematics/02-terms-and-types/05-typ-propositions.md
-source_hash: "0bead131"
+source_hash: "d8b58ae7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -124,6 +124,9 @@ example (p : Prop) (h₁ h₂ : p) : h₁ = h₂ := rfl
 ```text
 @proof_irrel : ∀ {a : Prop} (h₁ h₂ : a), h₁ = h₂
 ```
+:::
+
+::: lean prop:typ-proof-irrelevance
 :::
 
 Bu kuralın bir işe yaradığı yer var. `Fin 3` tipinin terimleri, bir sayı ile onun 3'ten küçük olduğunun bir ispatından oluşan ikililerdir. İspat ilgisizliği sayesinde, ispatlar ne olursa olsun, sayıları eşit olan iki ikili eşittir. Bu kural olmasaydı `Fin 3` tipinin üçten fazla terimi olabilirdi.

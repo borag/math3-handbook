@@ -1,7 +1,7 @@
 ---
 title: "Sınırsız öz-eşlenik operatörler için spektral teorem"
 source: content/N12-spectral-theory/04-unbounded-spectral-theorem/index.md
-source_hash: "bb11658d"
+source_hash: "f42a74a6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Fiziğin operatörleri sınırsızdır. $H^2(\mathbb{R}^n)$ üzerindeki $-\Delta$ Laplasyeni, $-\frac{d^2}{dx^2} + 4\pi^2 x^2$ salınıcısı ve $-i \frac{d}{dx}$ momentumu öz-eşlenik ve sınırsızdır, dolayısıyla Bölüm 3 onlara uygulanmaz. Yine de Fourier dönüşümü $-\Delta$'yı $4\pi^2 |\xi|^2$ ile çarpmaya dönüştürür (@prop:sadj-laplacian) ve bir çarpma operatörü, bir operatör ne kadar köşegen olabilirse o kadar köşegendir (@fig:spub-opening).
 
 ::: figure fig:spub-opening {fig=n12-spub-opening width=0.95}
-(a) $-\frac{d^2}{dx^2}$'nin $4\pi^2 \xi^2$ sembolü. Görüntüsü $[0, \infty)$'dur ve her düzey yalnızca iki noktada alınır. Düşey eksendeki $\Omega = [20, 60]$ aralığının ters görüntüsü $\xi$ ekseninde boyalıdır. (b) $E(\Omega)$ spektral izdüşümünün $\chi_\Omega(4\pi^2 \xi^2)$ çarpanı, yani bu ters görüntünün gösterge fonksiyonu.
+(a) $-\frac{d^2}{dx^2}$'nin $4\pi^2 \xi^2$ sembolü. Görüntüsü $[0, \infty)$'dur ve her pozitif düzey yalnızca iki noktada alınır. Düşey eksendeki $\Omega = [20, 60]$ aralığının ters görüntüsü $\xi$ ekseninde boyalıdır. (b) $E(\Omega)$ spektral izdüşümünün $\chi_\Omega(4\pi^2 \xi^2)$ çarpanı, yani bu ters görüntünün gösterge fonksiyonu.
 :::
 
 Bu bölüm her öz-eşlenik operatörün bu türden olduğunu ispatlar. Sınırsız fonksiyonların izdüşüm değerli bir ölçüye göre integralini alır, $A = \int \lambda \, dE(\lambda)$ spektral teoremini Bölüm 2'nin Cayley dönüşümüyle ispatlar ve $A$'yı gerçek bir fonksiyonla çarpmaya üniter olarak denk kılar. O zaman $f(A)$, her $f$ Borel fonksiyonu için tanımlıdır; $e^{-tA}$ ısı operatörleri ve $e^{-itA}$ üniter grupları özel durumlardır. Sonraki kısımlar değişmeli aileleri, Laplasyeni, yarı doğruyu, salınıcıyı ve kompakt rezolventli operatörleri ele alır ve $f(-\frac{d^2}{dx^2})$'yi hızlı Fourier dönüşümüyle hesaplar.

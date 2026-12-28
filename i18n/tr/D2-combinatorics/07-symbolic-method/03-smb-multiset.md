@@ -1,7 +1,7 @@
 ---
 title: Çoklu kümeler, kümeler ve devirler
 source: content/D2-combinatorics/07-symbolic-method/03-smb-multiset.md
-source_hash: "cc7a1d90"
+source_hash: "31cecef8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -108,12 +108,9 @@ $\mathcal{B}$, $b_0 = 0$ olan bir sınıf olsun. Bir alt kümenin büyüklüğü
 
 Bir alt küme, her $m_\beta \in \{0, 1\}$ olan bir çoklu kümedir. Böylece $\beta$'nın çarpanı $1 + x^{\lvert \beta \rvert}$ olur ve aynı ispat sonraki teoremi verir. Bunu kontrol etmeniz @exr:smb-powerset-proof alıştırmasında istenir.
 
-::: theorem thm:smb-powerset (Kuvvet kümesi yapısı)
+::: theorem thm:smb-powerset (Kuvvet kümesi yapısı) {lean="none: this library has only the product for classes with finitely many objects, not the general formula"}
 $\mathcal{B}$, $b_0 = 0$ olan bir sınıf olsun. O zaman şu eşitlik geçerlidir:
 $$ \operatorname{PSET}(\mathcal{B})(x) = \prod_{n \ge 1} (1 + x^n)^{b_n} = \exp \Bigl( \sum_{k \ge 1} \frac{(-1)^{k-1}}{k} B(x^k) \Bigr) . $$ {#eq:smb-powerset}
-:::
-
-::: lean thm:smb-powerset
 :::
 
 $\mathcal{B} = \mathcal{I}$ için bu, parçaları farklı olan bölüntülerin $\prod_n (1 + x^n)$ serisidir (@eq:gf-distinct-product). Sözlüğün diliyle, parçaları tek sayı olan bölüntülerle parçaları farklı olan bölüntülerin aynı sayıda olduğunu söyleyen Euler teoremi (@thm:odd-equals-distinct), tek sayıların $\operatorname{MSET}$'inin ve bütün pozitif tam sayıların $\operatorname{PSET}$'inin izomorf sınıflar olduğunu söyler.

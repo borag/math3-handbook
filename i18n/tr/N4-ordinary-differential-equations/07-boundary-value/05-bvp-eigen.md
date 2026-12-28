@@ -1,7 +1,7 @@
 ---
 title: "y'' + λy = 0 özdeğer problemi"
 source: content/N4-ordinary-differential-equations/07-boundary-value/05-bvp-eigen.md
-source_hash: "1febcbfb"
+source_hash: "7155df36"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Böyle bir $\lambda$ problemin bir özdeğeridir, böyle bir $y$ ise $\lambda$ i
 
 $L y = y''$ ile problem $-y'' = \lambda y$ olur. Koşulları sağlayan fonksiyonlar üzerinde $y \mapsto -y''$ operatörü bir matrisin rolünü oynar ve tanım, A1'deki [[eigenvalue|özdeğer]] tanımıdır; yalnızca vektörlerin yerine fonksiyonlar vardır. @thm:bvp-alternative gereğince $\lambda$, ancak ve ancak bu koşullarla $L y + \lambda y = g$ problemi ikinci durumdaysa bir özdeğerdir.
 
-::: proposition prop:bvp-dirichlet-eigen ($-y'' = \lambda y$ için özdeğerler)
+::: proposition prop:bvp-dirichlet-eigen ($-y'' = \lambda y$ için özdeğerler) {lean="none: the proof needs the general solution of the equation with each of the three boundary conditions, which this library has not stated yet"}
 $[0, L]$ üzerinde $-y'' = \lambda y$ denkleminin gerçek özdeğerleri ve özfonksiyonları şunlardır.
 
 1. Dirichlet koşulları $y(0) = y(L) = 0$: $n \ge 1$ için $\lambda_n = \big( \frac{n\pi}{L} \big)^2$, özfonksiyonlar $\sin \frac{n\pi t}{L}$.
@@ -39,9 +39,6 @@ Sınır terimi her durumda $0$'dır: birincide $y$ uçlarda sıfırdır, ikincid
 Şimdi $\mu > 0$ için $\lambda = \mu^2$ olsun. Bu durumda $y = c_1 \cos \mu t + c_2 \sin \mu t$ ve $y' = \mu (-c_1 \sin \mu t + c_2 \cos \mu t)$ olur. Dirichlet koşullarında $y(0) = 0$ bize $c_1 = 0$ verir. $c_2 \ne 0$ iken $y(L) = c_2 \sin \mu L = 0$ olması için $\mu L = n\pi$ gerekir. Neumann koşullarında $y'(0) = 0$ bize $c_2 = 0$ verir ve $y'(L) = -c_1 \mu \sin \mu L = 0$ için $\mu L = n \pi$ gerekir. Periyodik koşullarda iki denklem şudur:
 $$ c_1 (\cos \mu L - 1) + c_2 \sin \mu L = 0 , \qquad -c_1 \sin \mu L + c_2 (\cos \mu L - 1) = 0 . $$
 Bu sistemin determinantı $(\cos \mu L - 1)^2 + \sin^2 \mu L = 2 - 2 \cos \mu L$ değeridir. Bu değer ancak ve ancak $\mu L = 2n\pi$ ise $0$'dır. O zaman dört katsayının hepsi $0$ olur, dolayısıyla her $(c_1, c_2)$ ikilisi bir çözümdür.
-:::
-
-::: lean prop:bvp-dirichlet-eigen
 :::
 
 $y$ yerine karmaşık eşleniği $\bar y$ ile aynı kısmi integral, başka karmaşık özdeğer olmadığını gösterir. Dirichlet probleminde $\sin \frac{n\pi t}{L}$ özfonksiyonunun aralığın içinde tam olarak $n - 1$ sıfırı vardır. @fig:bvp-eigenfunctions içindeki resim bunu $L = 1$ için gösterir.

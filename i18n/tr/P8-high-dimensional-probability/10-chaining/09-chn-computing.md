@@ -1,7 +1,7 @@
 ---
 title: Entropi toplamını hesaplamak
 source: content/P8-high-dimensional-probability/10-chaining/09-chn-computing.md
-source_hash: "64b7d0d1"
+source_hash: "6b7163db"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $T = \{t_1, \ldots, t_V\}$ olsun. $G(\varepsilon)$, $\rho_j < \varepsilon$ koşu
 :::
 
 ::: proof
-İlk $j = G(\varepsilon)$ merkez, yarıçapı $\varepsilon$ olan bir ağ oluşturur, çünkü $\rho_j < \varepsilon$ olur. $j \ge 2$ için, $i \le j$ olan her $c_i$ merkezinin kendinden önceki merkezlere uzaklığı $\rho_{i-1} \ge \rho_{j-1} \ge \varepsilon$ idi. Dolayısıyla @prop:rmn-packing gereğince $G(\varepsilon) \le P(T, d, \varepsilon) \le N(T, d, \varepsilon/2)$ olur. $\sqrt{\log N(T, d, \varepsilon/2)}$ fonksiyonunun integrali $2I$'dır. $\rho_{j+1} < \varepsilon \le \rho_j$ için $G(\varepsilon) = j + 1$ olur ve bu, $Q$ için formülü verir.
+İlk $j = G(\varepsilon)$ merkez, yarıçapı $\varepsilon$ olan bir ağ oluşturur, çünkü $\rho_j < \varepsilon$ olur. $j \ge 2$ için, $2 \le i \le j$ olan her $c_i$ merkezinin kendinden önceki merkezlere uzaklığı $\rho_{i-1} \ge \rho_{j-1} \ge \varepsilon$ idi. Dolayısıyla @prop:rmn-packing gereğince $G(\varepsilon) \le P(T, d, \varepsilon) \le N(T, d, \varepsilon/2)$ olur. $\sqrt{\log N(T, d, \varepsilon/2)}$ fonksiyonunun integrali $2I$'dır. $\rho_{j+1} < \varepsilon \le \rho_j$ için $G(\varepsilon) = j + 1$ olur ve bu, $Q$ için formülü verir.
 :::
 
 $X_t = \langle g, t \rangle$ için buradan $w(T) \le 4 \sqrt2 \, I \le 4 \sqrt 2 \, Q$ elde edilir. Merkezler kümesine uzaklıklar bir listede tutulur, bu yüzden maliyet en çok yaklaşık $V^2$ uzaklık hesabıdır.

@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/P4-stochastic-processes/10-brownian-construction/solutions.md
-source_hash: "70d320cd"
+source_hash: "d3c4d4ff"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -175,6 +175,7 @@ Demek ki $m(\gamma - \frac12) > 1$ olduğundan $\mathbb{P}(E_n) \le (n + 1) \, c
 | $0.7$ | $4.567$ | $8.568$ | $19.702$ | $39.858$ | $85.791$ |
 
 $5$ ve $6$ tohumları $n = 20$'de $1.554$, $2.050$, $4.984$, $19.936$, $79.743$ ve $1.600$, $2.263$, $5.039$, $18.949$, $75.796$ değerlerini verir.
+
 2. $\gamma = 0.3$ ve $0.4$ için maksimuma $n \le 8$ olan kaba bir ızgarada ulaşılır ve sonraki ızgaralar onu değiştirmez. $\gamma \ge \frac12$ için büyür. $n = 20$'de $\sqrt{40 \ln 2} \approx 5.27$'dir ve $\gamma = 0.5$, $0.6$ ve $0.7$ için karşılaştırma değerleri $5.27$, $21.1$ ve $84.2$'dir. Simüle edilen değerlerin bunlardan sapması en çok $\%11$'dir. $\gamma = \frac12$ için büyüme $\sqrt n$ mertebesindedir ve böyle bir tabloda zor görülür.
 :::
 

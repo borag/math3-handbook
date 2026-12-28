@@ -1,7 +1,7 @@
 ---
 title: Değişken değiştirme
 source: content/N1-calculus/11-fundamental-theorem-calculus/05-ftc-substitution.md
-source_hash: "a8320888"
+source_hash: "caaa8b78"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ $$ \int_a^b f(c x + d) \, dx = \frac1c \int_{ca + d}^{cb + d} f(u) \, du . $$
 
 ::: proof
 @thm:substitution teoremini, $g'(x) = c$ olan $g(x) = c x + d$ fonksiyonuna ve $f/c$ fonksiyonuna uygulayın.
+:::
+
+::: lean cor:ftc-linear-substitution
 :::
 
 ## Kuralı sağdan sola kullanmak

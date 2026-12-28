@@ -1,7 +1,7 @@
 ---
 title: Çarpım ölçüleri ve varlık
 source: content/P3-probability-theory/03-independence-zero-one/02-indep-products.md
-source_hash: "c18ac772"
+source_hash: "e90d3210"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ \mu_{(X, Y)}(B \times C) = \mathbb{P}(X \in B, Y \in C), \qquad (\mu_X \otime
 İki dağılım eşitse bu iki sayı bütün $B$ ve $C$ için eşittir ve bu, $\sigma(X)$ ile $\sigma(Y)$'nin bağımsızlığıdır. Tersine, $X$ ve $Y$ bağımsızsa iki olasılık dikdörtgenler üzerinde aynıdır. Dikdörtgenler $\mathcal{E} \otimes \mathcal{G}$'yi üreten bir π-sistemi oluşturur, bu yüzden iki olasılık @thm:pspace-law-unique gereğince $\mathcal{E} \otimes \mathcal{G}$ üzerinde aynıdır. $n$ çarpan için ispat aynıdır, yalnızca $B_1 \times \cdots \times B_n$ kutuları kullanılır.
 :::
 
+::: lean prop:indep-product-law
+:::
+
 Bu önermeyle N6'nın Tonelli ve Fubini teoremleri (@thm:fub-tonelli, @thm:fub-fubini) bağımsız değişkenlerin beklenen değerlerini ardışık integraller olarak hesaplar. P1, sonraki sonucu kesikli değişkenlerle yaklaşıklık yaparak ispatlamıştı (@thm:expectation-product-independent). İşte ikinci bir ispat; çarpım dağılımından ve Fubini teoreminden gelir.
 
 ::: proposition prop:indep-mean-product (Bir çarpımın beklenen değeri)
@@ -44,6 +47,9 @@ $$ \mathbb{E}[XY] = \int_{\mathbb{R}^2} xy \, d\mu_{(X, Y)}(x, y) = \int_{\mathb
 Madde 1 için integrand, çarpım dağılımının desteği üzerinde negatif değildir ve Tonelli teoremi $\int \big( \int xy \, d\mu_Y(y) \big) d\mu_X(x) = \int x \, \mathbb{E}[Y] \, d\mu_X(x) = \mathbb{E}[X] \, \mathbb{E}[Y]$ sonucunu verir. Madde 2 için, madde 1'i $|X|$ ve $|Y|$ üzerine uygularsak $\mathbb{E}|XY| = \mathbb{E}|X| \, \mathbb{E}|Y| < \infty$ buluruz. Böylece $xy$ çarpım dağılımına göre integrallenebilirdir ve Fubini teoremi aynı ardışık integrali verir. Madde 3, $f(X)$ ve $g(Y)$ değişkenleri için madde 2'dir. Bu değişkenler bağımsızdır, çünkü $\sigma(f(X)) \subseteq \sigma(X)$ ve $\sigma(g(Y)) \subseteq \sigma(Y)$.
 :::
 
+::: lean prop:indep-mean-product
+:::
+
 @ex:indep-diagonal örneğinde $(X, Y')$ ikilisi için $\mathbb{E}[XY'] = \frac13 \ne \frac14$ olur, bu yüzden $X$ ve $Y'$ bağımsız değildir. Madde 2'nin karşıtı yanlıştır: $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{E}[Y]$ yalnızca $X$ ve $Y$'nin korelasyonsuz olduğunu söyler. Bütün sınırlı $f$ ve $g$ için madde 3 bağımsızlığa denktir, çünkü $f = \mathbf{1}_B$ ve $g = \mathbf{1}_C$ gösterge fonksiyonları çarpım kuralını verir.
 
 ## Bağımsız diziler vardır
@@ -58,6 +64,9 @@ Olasılıktaki birçok dizi bağımsız değildir: bir rastgele yürüyüşün k
 Her $n \ge 1$ için $\nu_n$, Borel kümeleriyle donatılmış $\mathbb{R}^n$ üzerinde bir olasılık olsun. Ailenin tutarlı olduğunu varsayın: her $n$ için ve her Borel kümesi $B \subseteq \mathbb{R}^n$ için şu eşitlik geçerlidir:
 $$ \nu_{n+1}(B \times \mathbb{R}) = \nu_n(B) . $$
 O zaman, çarpım σ-cebiriyle donatılmış $\mathbb{R}^{\mathbb{N}}$ üzerinde öyle tek bir $\nu$ olasılığı vardır ki her $n$ ve her Borel kümesi $B \subseteq \mathbb{R}^n$ için $\nu(B \times \mathbb{R} \times \mathbb{R} \times \cdots) = \nu_n(B)$ olur.
+:::
+
+::: lean thm:indep-kolmogorov-extension
 :::
 
 Teoremi burada ispatlamıyoruz. Teklik, $B \times \mathbb{R} \times \cdots$ silindirleri bir π-sistemi oluşturduğu için @thm:pspace-law-unique teoreminden çıkar. Varlık zor kısımdır: $\nu$ silindirler üzerinde teoremin formülüyle tanımlanır ve Carathéodory'nin genişleme teoremi (N6, Bölüm 3) silindirler üzerinde sayılabilir toplamsallığı ister. Bunun ispatı, $\mathbb{R}^n$ üzerindeki bir Borel olasılığının kompakt kümelerle içten düzenli olduğunu kullanır. P4, Bölüm 1 teoremi Polonya uzayları üzerindeki dağılımlar için ve $\mathbb{N}$'den başka indis kümeleri için ispatlar.

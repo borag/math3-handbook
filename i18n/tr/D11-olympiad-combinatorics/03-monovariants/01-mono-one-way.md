@@ -1,7 +1,7 @@
 ---
 title: Yalnızca tek yöne giden bir nicelik
 source: content/D11-olympiad-combinatorics/03-monovariants/01-mono-one-way.md
-source_hash: "046a7637"
+source_hash: "e6022556"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ $T$ toplamı bir değişmez değildi, çünkü her hamle onu değiştiriyordu. A
 
 ::: definition def:mono-monovariant (Monovaryant)
 $f$, bir sürecin durumlarından gerçek sayılara giden bir fonksiyon olsun. Her hamle $f$'yi aynı yönde değiştiriyorsa, yani ya bir $s$ durumundan bir $t$ durumuna giden her hamle için $f(t) \le f(s)$ ya da her hamle için $f(t) \ge f(s)$ oluyorsa, $f$'ye bir **monovaryant** (monovariant) denir. Eşitsizlik her hamle için kesinse monovaryanta kesin denir.
+:::
+
+::: lean def:mono-monovariant
 :::
 
 @def:ivt-state-graph dilinde, kesin bir monovaryant [[state-graph|durum çizgesinin]] her ayrıtı boyunca düşer ya da yükselir. Düşüyorsa, yükselmesi için $f$ yerine $-f$ alın; bu yüzden hangi yönü seçtiğimiz önemli değildir. Her hamle için $f(t) \le f(s)$ ise $f$ düşer, $f(t) < f(s)$ ise kesin olarak düşer deriz.

@@ -1,7 +1,7 @@
 ---
 title: Dışbükey fonksiyonlar
 source: content/N1-calculus/08-mean-value/07-mvt-convex.md
-source_hash: "d48a4add"
+source_hash: "2c4ad033"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $x^2$ fonksiyonunun grafiği yukarı doğru bükülür: her kiriş grafiğin üs
 $I$ bir aralık olsun. Her $x, y \in I$ ve her $t \in [0, 1]$ için şu eşitsizlik sağlanıyorsa $f : I \to \mathbb{R}$ fonksiyonuna **dışbükey** (convex) denir:
 $$ f\big(tx + (1 - t)y\big) \le t f(x) + (1 - t) f(y) $$ {#eq:mvt-convex}
 $-f$ dışbükey ise $f$ fonksiyonuna **içbükey** (concave) denir. $x \ne y$ ve $0 < t < 1$ için eşitsizlik kesin ise $f$ kesin dışbükeydir.
+:::
+
+::: lean def:convex-function
 :::
 
 $t$, 0'dan 1'e giderken $tx + (1 - t)y$ noktası, $y$ ile $x$ arasındaki doğru parçası üzerinde ilerler. @eq:mvt-convex içindeki eşitsizliğin sağ tarafı, $(x, f(x))$ noktasından $(y, f(y))$ noktasına çizilen kirişin bu noktanın üstündeki yüksekliğidir. Demek ki grafik her kirişinin altında kalıyorsa $f$ dışbükeydir, @fig:mvt-convex-chord içindeki gibi. $mx + c$ doğrusu hem dışbükey hem içbükeydir ve @eq:mvt-convex içinde eşitlik sağlanır.
@@ -49,6 +52,9 @@ $f$, açık bir $I$ aralığında türevlenebilir olsun.
 3. $x > c$ için madde 1'in ispatı $f'(c) \le s(c, x)$ verir; bunu $x - c > 0$ ile çarpın. $x < c$ için $s(x, c) \le f'(c)$ verir; bunu $x - c < 0$ ile çarpın, bu eşitsizliğin yönünü çevirir. Her iki durumda da $f(x) - f(c) \ge f'(c)(x - c)$ olur.
 :::
 
+::: lean prop:convex-second-derivative
+:::
+
 Madde 3, dışbükey bir grafiğin teğet doğrularının üstünde kaldığını söyler, @fig:mvt-convex-tangent içindeki gibi.
 
 ::: figure fig:mvt-convex-tangent {fig=n1-convex-tangent width=0.8}
@@ -67,6 +73,9 @@ $$ f\Big(\sum_{i=1}^{n} t_i x_i\Big) \le \sum_{i=1}^{n} t_i f(x_i) . $$
 ::: proof
 İspat $n$ üzerinde tümevarımla yapılır. $n = 1$ için iki taraf da $f(x_1)$ olur. $n \ge 2$ olsun ve iddianın $n - 1$ nokta için doğru olduğunu varsayın. $t_n = 1$ ise diğer ağırlıklar 0'dır ve iki taraf da $f(x_n)$ olur. Aksi hâlde $s = 1 - t_n > 0$ olur. $y = \sum_{i < n} (t_i/s) x_i$ alın; bu, $x_1, \dots, x_{n-1}$ sayılarının ağırlıklı ortalamasıdır, dolayısıyla $y \in I$. O zaman $\sum_i t_i x_i = s y + t_n x_n$ olur ve $s + t_n = 1$ olur. Önce @def:convex-function tanımı, sonra $n - 1$ nokta için iddia şunu verir:
 $$ f(s y + t_n x_n) \le s f(y) + t_n f(x_n) \le s \sum_{i < n} \frac{t_i}{s} f(x_i) + t_n f(x_n) = \sum_{i=1}^{n} t_i f(x_i) . $$
+:::
+
+::: lean prop:jensen-finite
 :::
 
 ::: example ex:mvt-jensen (Jensen eşitsizliğinden ortalamalar)

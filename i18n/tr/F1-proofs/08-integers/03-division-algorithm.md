@@ -1,7 +1,7 @@
 ---
 title: Bölme algoritması
 source: content/F1-proofs/08-integers/03-division-algorithm.md
-source_hash: "6a82e075"
+source_hash: "81b15da9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ $b > 0$ olsun. O zaman ancak ve ancak $a \bmod b = 0$ ise $b \mid a$ olur.
 
 ::: proof
 $a \bmod b = 0$ ise $a = qb$ olur, yani $b \mid a$. Tersine, $a = kb$ ise $0 \leq 0 < b$ olmak üzere $a = kb + 0$ olur. @thm:division-algorithm teoremindeki teklik gereğince kalan 0'dır.
+:::
+
+::: lean cor:div-remainder-zero
 :::
 
 İkinci sonuç tam sayıları kalanlarına göre sınıflandırır. $b = 2$ için kalanlar 0 ve 1'dir, yani her tam sayı $2k$ ya da $2k + 1$ biçimindedir; başka bir deyişle çift ya da tektir, ikisi birden olmaz. Bölüm 3 bu olguyu ispatsız olarak @prop:even-or-odd diye kullanmıştı. Şimdi ispatlandı. $b = 3$ için her tam sayı $3k$, $3k + 1$ ve $3k + 2$ biçimlerinden tek birindedir. Bu biçimler üzerinden durumlara ayırarak ispat sık kullanılan bir yöntemdir.

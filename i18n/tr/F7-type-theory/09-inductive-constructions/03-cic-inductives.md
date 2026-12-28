@@ -1,7 +1,7 @@
 ---
 title: "Tümevarımsal bildirimler"
 source: content/F7-type-theory/09-inductive-constructions/03-cic-inductives.md
-source_hash: "26c7be33"
+source_hash: "83f4bd10"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,15 +52,12 @@ end
 
 Lean 4.36.0, `Even.rec` için iki motif verir: `Even` için `motive_1`, `Odd` için `motive_2`; üç kurucunun her biri için de bir küçük öncül verir. Lean'in çekirdeği karşılıklı bildirimleri olduğu gibi denetler. Bir sonraki sonuç gereğince bunlar yeni bir şey eklemez.
 
-::: proposition prop:cic-mutual (Tek bir aile olarak karşılıklı tipler)
+::: proposition prop:cic-mutual (Tek bir aile olarak karşılıklı tipler) {lean="none: this library has only the example of trees and forests, not the general case"}
 $T_1, \dots, T_n$, her biri $\mathrm{Sort}\,\ell$ içinde olan, $\vec{p} : \vec{P}$ parametreli ve indissiz karşılıklı tümevarımsal tipler olsun. $K$, `Type` içinde, argümansız $n$ kurucusu $k_1, \dots, k_n$ olan bir tümevarımsal tip olsun. $U : (\vec{p} : \vec{P}) \to K \to \mathrm{Sort}\,\ell$ (aşağıda $\vec{p}$ örtük bırakılır), her $T_j$'nin her $c$ kurucusu için bir $c'$ kurucusu olan aile olsun. $c'$ kurucusunun argümanları, her $T_m$ yerine $U\,k_m$ konmuş olarak $c$'nin argümanlarıdır ve $c'$ kurucusu $U\,k_j$ ile biter. O zaman $c'$ kurucularıyla $T_j := U\,k_j$, karşılıklı bildirimin kurallarını sağlar. Kurucuların tipleri doğrudur ve karşılıklı özyineleyici ile onun ι-kuralları $U.\mathrm{rec}$'ten tanımlanabilir; her ι-kuralı çevrimle geçerli bir eşitliktir.
 :::
 
 ::: proof
 Kurucuların tipleri, $U$'nun tanımı gereği doğrudur. $j = 1, \dots, n$ için $M_j : T_j \to \mathrm{Sort}\,u$ motiflerini alın. $U$'nun $M$ motifini, her sıraya eleme yapan $K.\mathrm{rec}$ ile indis üzerinde durumlara ayırarak tanımlayın; böylece β farkıyla $M\,k_j\,t \to_\iota M_j\,t$ olur. $U.\mathrm{rec}$'in $M$ motifiyle $c'$ için küçük öncülü, bu durumda karşılıklı özyineleyicinin $M_1, \dots, M_n$ motifleriyle $c$ için küçük öncülüne çevrilebilirdir. $T_j.\mathrm{rec}$, $\lambda \vec{f}\,t.\,U.\mathrm{rec}\,M\,\vec{f}\,k_j\,t$ olsun. $U.\mathrm{rec}$'in $c'\,\vec{a}$ üzerindeki bir ι-adımı, $\vec{a}$'ya ve $a_l : U\,k_m$ özyinelemeli argümanları için $U.\mathrm{rec}\,M\,\vec{f}\,k_m\,a_l$ hipotezlerine uygulanan $c$ durumunu verir. β farkıyla bunlar $T_m.\mathrm{rec}\,\vec{f}\,a_l$'dir ve bu, karşılıklı özyineleyicinin ι-kuralını verir.
-:::
-
-::: lean prop:cic-mutual
 :::
 
 İki tip için indis `Bool` olabilir. Bölümün çekirdeği ağaçları ve ormanları bu biçimde bildirir; ağaçlar için `TF Bool.true`, ağaç listeleri olan ormanlar için `TF Bool.false` kullanılır:
@@ -93,7 +90,7 @@ Gül ağaçları ilk örnektir: `inductive Rose | node : List Rose → Rose`; bu
 İç içe bir tip ve onun karşılıklı çevirisi. Solda, argümanı `List Rose` olan tek kurucuya sahip `Rose`. Sağda, `Rose` ve `RoseList` karşılıklı çifti; `RoseList`, `List`'in her kurucusunun parametresi `Rose` yapılmış bir kopyasına sahiptir. `RoseList` ile `List Rose` arasındaki fonksiyonlar her kurucuyu aynı adlı kurucuya gönderir.
 :::
 
-::: theorem thm:cic-nested-reduction (İç içe tipler karşılıklı tiplerdir)
+::: theorem thm:cic-nested-reduction (İç içe tipler karşılıklı tiplerdir) {lean="none: this library has only the example of lists of trees, not the general case"}
 $F$, tek bir $\alpha$ parametresi olan, indissiz, $\alpha$'nın yalnızca kesin pozitif geçtiği ve özyinelemeli argümanlarının tipi $F\,\alpha$ olan bir tümevarımsal tip olsun. $T$ iç içe olsun ve kurucularının argümanlarında $F\,T$ bulunsun. $T'$ ve $F'$, $T$'nin kurucularındaki her $F\,T$'nin $F'$ ile değiştirildiği karşılıklı çift olsun. $F$'nin her kurucusu için $F'$ tipinin, $\alpha$ yerine $T'$ ve $F\,\alpha$ yerine $F'$ konmuş bir kurucusu vardır. O zaman tüm $x$ ve $y$ için `Eq` içinde $\psi\,(\varphi\,x) = x$ ve $\varphi\,(\psi\,y) = y$ olacak şekilde $\varphi : F' \to F\,T'$ ve $\psi : F\,T' \to F'$ fonksiyonları vardır.
 :::
 
@@ -101,9 +98,6 @@ $F$, tek bir $\alpha$ parametresi olan, indissiz, $\alpha$'nın yalnızca kesin 
 $\varphi$'yi, karşılıklı çiftin, motifi $T'$ üzerinde $T'$, $F'$ üzerinde $F\,T'$ olan özyineleyicisiyle tanımlayın. Her durum, $T'$'nin bir elemanını kendisine gönderir; $F'$'nin bir $d'$ kurucusunu da $F$'nin $d$ kurucusuna gönderir ve $F'$ tipindeki özyinelemeli argümanlar görüntüleriyle değiştirilir. $\psi$'yi, $F$'nin $T'$ parametresindeki özyineleyicisiyle öbür yönde tanımlayın: $d$, $d'$'ye gider ve her özyinelemeli argüman görüntüsüne gider. İkisi de iyi tiplidir, çünkü $F'$'nin bir kurucusunun her argümanı, $\alpha$ yerine $T'$ ve $F\,\alpha$ yerine $F'$ konmuş olarak $F$'nin karşılık gelen argümanının tipindedir.
 
 $\psi\,(\varphi\,x) = x$ için, karşılıklı çiftin `Prop` içine özyineleyicisini kullanın; motif $F'$ üzerinde $\lambda x.\,\psi\,(\varphi\,x) = x$, $T'$ üzerinde ise her zaman doğru olan önermedir. $d'\,\vec{a}$ durumunda iki ι-adımı $\psi\,(\varphi\,(d'\,\vec{a})) \equiv d'\,\vec{b}$ verir; burada $a_i$ özyinelemeli bir argümansa $b_i = \psi\,(\varphi\,a_i)$, değilse $b_i = a_i$'dir. Tümevarım hipotezleri $b_i = a_i$ verir ve kongrüans da eşitliği verir. $\varphi\,(\psi\,y) = y$ ispatı aynıdır; $y$ üzerinde, $F$'nin `Prop` içine özyineleyicisiyle tümevarım yapılır.
-:::
-
-::: lean thm:cic-nested-reduction
 :::
 
 Lean'in çekirdeği `Rose`'u, $F'$ yerine `List Rose` olan karşılıklı çift olarak denetler ve özyineleyicinin tiplerini ve ι-kurallarını geri çevirir. $\varphi$ ve $\psi$ fonksiyonları, çevirinin hiçbir şey kaybetmediğini gösterir.

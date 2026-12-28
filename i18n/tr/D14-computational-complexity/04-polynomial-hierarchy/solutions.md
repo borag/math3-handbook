@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/D14-computational-complexity/04-polynomial-hierarchy/solutions.md
-source_hash: "0cd9f63c"
+source_hash: "e34d8ad9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ reviewed_by: ""
 
 ::: answer chk:phie-two-oracles
 1. $n_2 > 6$ ve $4n^2 < 2^n$. $n = 7$ için $196 > 128$, $n = 8$ için $256 = 256$ olur. Demek ki $n_2 = 9$'dur ve $324 < 512$ olur.
-2. $P_j$'nin çalışması, uzunluğu $p_j(n_j)$'ye kadar olan kelimeleri sorar. $n_i \leq p_j(n_j)$ olan $n_i$ uzunluğunda eklenen bir kelime, cevaplarından birini değiştirebilir. Polinomunun derecesi yüksek olan küçük bir $j$ için $p_j(n_j)$, $p_{i-1}(n_{i-1})$'den büyük olabilir.
+2. Aşama $j + 1$'in koşulu gereğince $n_{j+1} > p_j(n_j)$ olur. Uzunluklar arttığı için $n_i \geq n_{j+1} > p_j(n_j)$ olur. $P_j$'nin çalışması yalnızca uzunluğu $p_j(n_j)$'ye kadar olan kelimeleri sorar, bu yüzden daha sonraki bir aşamada eklenen $n_i$ uzunluğundaki bir kelime cevaplarının hiçbirini değiştirmez.
 3. Uzunluğu $3$ olan ve sorulmamış en küçük kelime, yani $010$.
 :::
 

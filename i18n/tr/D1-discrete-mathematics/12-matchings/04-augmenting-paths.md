@@ -1,7 +1,7 @@
 ---
 title: Artırıcı yollar
 source: content/D1-discrete-mathematics/12-matchings/04-augmenting-paths.md
-source_hash: "be113842"
+source_hash: "a86805b3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Değişim, $P$ üzerindeki $k$ tane $M$ ayrıtını çıkarır ve $P$ yolunun ö
 
 Bu kısmın ana olgusu bunun karşıtıdır: artırıcı yol yoksa eşleme zaten en büyüktür. Berge bunu 1957'de tüm çizgeler için ispatladı [@berge1957].
 
-::: theorem thm:berge (Berge teoremi)
+::: theorem thm:berge (Berge teoremi) {lean="none: this library has only one direction, that a maximum matching has no augmenting path, not the converse"}
 Bir $G$ çizgesindeki bir $M$ eşlemesi, ancak ve ancak $G$ çizgesinde $M$ için artırıcı yol yoksa en büyük eşlemedir.
 :::
 
@@ -54,9 +54,6 @@ $G$ çizgesinde $M$ için bir artırıcı yol varsa @prop:match-switch daha büy
 Tersine, $M$ en büyük olmasın ve $M'$, $\lvert M' \rvert > \lvert M \rvert$ olan bir eşleme olsun. $H$, $G$ çizgesinin köşeleri üzerinde ayrıt kümesi $M \mathbin{\triangle} M'$ olan çizge olsun. Bir köşe, $M$ içinde en çok bir ayrıtın ve $M'$ içinde en çok bir ayrıtın ucudur. Bu yüzden $H$ içinde her köşenin derecesi en çok 2'dir. Tüm dereceleri en çok 2 olan bağlantılı bir çizge bir yol ya da bir döngüdür: en küçük dereceli bir köşeden başlayan yürüyüş, geri dönene ya da durana kadar sürebilir. $H$ çizgesinin her bileşeni boyunca ayrıtlar sırayla $M$ ve $M'$ içindendir, çünkü aynı eşlemenin iki ayrıtının ortak ucu yoktur. Bu yüzden $H$ çizgesinin her döngüsü çift uzunluktadır ve her döngüde $M$ ayrıtları ile $M'$ ayrıtları aynı sayıdadır.
 
 $M \mathbin{\triangle} M'$ kümesinde $M'$ ayrıtları $M$ ayrıtlarından fazladır. Bu yüzden $H$ çizgesinin bir bileşeninde de $M'$ ayrıtları daha fazladır. Bu bileşen, $M'$ ayrıtıyla başlayan ve biten bir $P$ yoludur. $v$, $P$ yolunun bir ucu olsun. $v$ köşesi $M$ içindeki bir $e$ ayrıtıyla örtülseydi, $e$ ayrıtı $M'$ içinde olmazdı, çünkü $v$ köşesindeki $M'$ ayrıtı $P$ üzerindedir ve $M$ içinde değildir. Bu durumda $e$, $H$ çizgesinde $v$ köşesindeki bir ayrıt olurdu ve $v$ köşesinin $H$ içindeki derecesi 2 olurdu. Bu, bir yolun ucu için yanlıştır. Bu yüzden $P$ yolunun iki ucu da $M$ için serbesttir ve $P$, $M$ için bir artırıcı yoldur.
-:::
-
-::: lean thm:berge
 :::
 
 Teorem bir yöntem verir: herhangi bir eşlemeyle başlayın, bir artırıcı yol bulun, değişimi yapın ve tekrarlayın. Her değişim bir ayrıt ekler, bu yüzden $n$ köşeli bir çizgede en çok $n/2$ değişim olur. Zor kısım, bir artırıcı yolun aranmasıdır.

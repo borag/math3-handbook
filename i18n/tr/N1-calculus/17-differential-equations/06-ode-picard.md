@@ -1,7 +1,7 @@
 ---
 title: Varlık ve teklik
 source: content/N1-calculus/17-differential-equations/06-ode-picard.md
-source_hash: "3337c029"
+source_hash: "96ffaf16"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $3y^{2/3}$ sağ tarafı süreklidir, ama $y = 0$ yakınında $y$'nin fonksiyonu 
 ::: definition def:lipschitz (Lipschitz koşulu)
 $D \subseteq \mathbb{R}^2$ olsun. Bir $f : D \to \mathbb{R}$ fonksiyonu için aşağıdaki eşitsizlik doğruysa, $f$ fonksiyonu $D$ üzerinde $y$'ye göre $L \ge 0$ sabitiyle bir **Lipschitz koşulu**nu (Lipschitz condition) sağlar:
 $$ |f(x, y) - f(x, z)| \le L\, |y - z| \quad\text{şu değerlerin her biri için: } (x, y), (x, z) \in D . $$
+:::
+
+::: lean def:lipschitz
 :::
 
 Her sabit $x$ için $y \mapsto f(x, y)$ fonksiyonu türevlenebilirse ve türevinin büyüklüğü en çok $L$ ise koşul @prop:mvt-lipschitz ile sağlanır. Buna göre $f(x, y) = y - x$ fonksiyonu $\mathbb{R}^2$ üzerinde $L = 1$ ile, $f(x, y) = y^2$ fonksiyonu $|y| \le b$ şeridinde $L = 2b$ ile bu koşulu sağlar, çünkü $|y^2 - z^2| = |y + z|\,|y - z|$. $3y^{2/3}$ fonksiyonu, $y = 0$ olan bir nokta içeren hiçbir dikdörtgende bu koşulu sağlamaz.
@@ -81,6 +84,9 @@ ve son integral $M L^{n+1} (x - x_0)^{n+2}/(n + 2)!$ değerine eşittir.
 *Adım 5: başka çözüm yoktur.* $z$, $J$ üzerinde bir çözüm olsun; @def:ode-first-order ile grafiği $R$ içindedir. $u = |y - z|$ olsun. $y$ ve $z$ için @eq:ode-integral-equation ve Lipschitz koşuluyla, $J$ içinde $x \ge x_0$ için $u(x) \le L \int_{x_0}^x u(t)\,dt$ olur. Aşağıdaki Grönwall eşitsizliği $C = 0$ ile burada $u = 0$ verir. $x < x_0$ durumu, $x \mapsto 2x_0 - x$ değişken değişikliğinden sonra aynı biçimde çıkar.
 :::
 
+::: lean thm:picard-lindelof
+:::
+
 ::: theorem thm:gronwall (Grönwall eşitsizliği)
 $u$, $[x_0, x_1]$ üzerinde sürekli ve $u \ge 0$ olsun, ayrıca $C, L \ge 0$ sayıları şu eşitsizliği sağlasın:
 $$ u(x) \le C + L \int_{x_0}^x u(t)\,dt \quad\text{şu değerlerin her biri için: } x \in [x_0, x_1] . $$
@@ -91,6 +97,9 @@ O zaman her $x \in [x_0, x_1]$ için $u(x) \le Ce^{L(x - x_0)}$ olur.
 $U(x) = C + L \int_{x_0}^x u(t)\,dt$ olsun. @thm:ftc-first gereğince $U' = Lu \le LU$ olur. Böylece şu elde edilir:
 $$ \big( e^{-L(x - x_0)} U(x) \big)' = e^{-L(x - x_0)} \big( U'(x) - L U(x) \big) \le 0 , $$
 ve $e^{-L(x - x_0)} U(x)$ fonksiyonu @prop:derivative-sign-monotone ile azalandır. $x_0$'da değeri $C$'dir. Dolayısıyla $u(x) \le U(x) \le Ce^{L(x - x_0)}$ olur.
+:::
+
+::: lean thm:gronwall
 :::
 
 $C > 0$ ile aynı argüman, çözümlerin başlangıç değerine sürekli olarak bağlı olduğunu gösterir: $y(x_0) = y_0$ ve $z(x_0) = z_0$ olan iki çözüm $|y(x) - z(x)| \le |y_0 - z_0|\, e^{L|x - x_0|}$ sağlar (@exr:ode-continuous-dependence). $e^{L|x - x_0|}$ çarpanı, @fig:ode-direction-field ile gösterilen büyümedir.

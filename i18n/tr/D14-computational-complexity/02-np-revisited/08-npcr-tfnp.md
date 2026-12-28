@@ -1,7 +1,7 @@
 ---
 title: Çözümü güvence altında olan arama problemleri
 source: content/D14-computational-complexity/02-np-revisited/08-npcr-tfnp.md
-source_hash: "eef5d542"
+source_hash: "3fde4dbc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Her satırda $g^{p-1} \equiv 1$ olduğu da kontrol edilir; `examples/D14/npsets/
 ## TFNP sınıfı
 
 ::: definition def:npcr-tfnp (TFNP sınıfı) {lean="none: not in Mathlib"}
-$R$, polinom zamanda karar verilebilen bir kelime ikilileri kümesi olsun ve $p$ bir polinom olsun. Her $x$ için $|y| \leq p(|x|)$ ve $(x, y) \in R$ olan bir $y$ bulunduğunu varsayalım. Böyle bütün $R$'ler için arama problemlerinden oluşan sınıfa [[tfnp-class|**TFNP sınıfı**]] (class TFNP) denir: $x$ verildiğinde, $|y| \leq p(|x|)$ ve $(x, y) \in R$ olan bir $y$ bulun.
+$R$, polinom zamanda karar verilebilen bir kelime ikilileri kümesi olsun ve $p$ bir polinom olsun. Her $x$ için $|y| \leq p(|x|)$ ve $(x, y) \in R$ olan bir $y$ bulunduğunu varsayalım. Böyle bütün $R$'ler için arama problemlerinden oluşan sınıfa **TFNP sınıfı** (class TFNP) denir: $x$ verildiğinde, $|y| \leq p(|x|)$ ve $(x, y) \in R$ olan bir $y$ bulun.
 
 $R$ için bir *çözücü*, her $x$'i böyle bir $y$'ye gönderen bir fonksiyondur. $R$'nin herhangi bir $s$ çözücüsünün yardımıyla $\mathrm{SAT}$'a polinom zamanda, bütün çözücüler için aynı olan bir sınırla karar veren bir $M$ makinesi varsa $R$ arama problemine *NP-zor* denir. Bu makine $x$ kelimeleri yazabilir ve $s(x)$ cevabını bir adımda alır.
 :::

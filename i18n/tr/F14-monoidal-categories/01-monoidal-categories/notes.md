@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/F14-monoidal-categories/01-monoidal-categories/notes.md
-source_hash: "c3f4c952"
+source_hash: "04a39fd4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Mac Lane, birleşmeli çarpımı olan kategorileri 1963'te beşgenle ve birim i�
 
 ## Buradan nereye
 
-Bölüm 2, $\alpha$, $\lambda$ ve $\rho$ dönüşümlerinden oluşan her diyagramın değişmeli olduğunu ve her monoidal kategorinin katı bir monoidal kategoriye denk olduğunu ispatlar. Bölüm 3 morfizmaları resimler olarak çizer. Bölüm 5'te, bir koçevrimle birlikte dereceli uzaylardan hangilerinin bir örgüsü olduğunu sorarız. Bölüm 10, bir grubu $\operatorname{Rep}_K(G)$ kategorisinden, bu kategoriden $\mathsf{Vect}_K$ kategorisine giden unutkan funktörle birlikte, geri elde eder.
+Bölüm 2, $\alpha$, $\lambda$ ve $\rho$ dönüşümlerinden oluşan her formel diyagramın değişmeli olduğunu ve her monoidal kategorinin katı bir monoidal kategoriye denk olduğunu ispatlar. Bölüm 3 morfizmaları resimler olarak çizer. Bölüm 5'te, bir koçevrimle birlikte dereceli uzaylardan hangilerinin bir örgüsü olduğunu sorarız. Bölüm 10, bir grubu $\operatorname{Rep}_K(G)$ kategorisinden, bu kategoriden $\mathsf{Vect}_K$ kategorisine giden unutkan funktörle birlikte, geri elde eder.
 
 A10'da grupların kohomolojisi üzerine bir bölüm vardır ve bu bölüm, devirli gruplar için bu grupları bütün derecelerde hesaplar. $3$ derecesinde sonuç @exr:mnct-cyclic-classes ile uyuşur.
 

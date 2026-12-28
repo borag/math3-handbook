@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/N5-complex-analysis/00-front/01-n5-how-to-use.md
-source_hash: "c4fa50ca"
+source_hash: "581dd8cc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,12 +40,12 @@ Her bölümün parçaları aynıdır.
 1. Bir resim ve bölümün çözdüğü bir problem.
 2. Hedefler: bölümden sonra yapabilecekleriniz.
 3. Ön koşullar: bölümün kullandığı, bu kitaptaki ve önceki kitaplardaki bölümler.
-4. Kısımlar. Her kısım tanımlar, tam ispatlı teoremler ve örnekler verir. “Tuzak” adlı bir kutu, yapılması kolay bir hatayı adlandırır.
+4. Kısımlar. Her kısım tanımlar, tam ispatlı teoremler ve örnekler verir. “Tuzak” adlı bir kutu, yapılması kolay bir hatayı adlandırır. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve F1, Kısım 1.6'dan başlayarak onun nasıl okunacağını öğretir.
 5. Algoritmalar. Bazı kısımlar, Go dilinde bir programla birlikte bir algoritma verir. Programlar, kitabın kaynağındaki `examples/N5` klasöründedir; yanlarında onları kontrol eden testler vardır.
 6. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular, cevapları bölümün sonundadır.
 7. Notlar: fikirlerin tarihi, sonraki matematikte nereye gittikleri ve başka kitaplar.
 8. Bir özet.
-9. Dört basamaklı bir merdiven üzerinde alıştırmalar. Bir yıldız (★) bir kısmın doğrudan kullanımıdır. İki yıldız (★★) bir yöntem seçimi ya da iki kısmın birlikte kullanımı ister. Üç yıldız (★★★) bir fikir ister ve bazılarının ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir, bazıları araştırma makalelerinden ve klasik kitaplardan gelir. Bazı alıştırmalar bir programla hesap yapmayı, bazıları da bir ispatın her adımını denetleyen bir bilgisayar programı olan Lean'de ispat yazmayı ister. F1, Bölüm 12 Lean'i nasıl okuyacağınızı öğretir. Her alıştırmanın bölümünün sonunda bir çözümü ya da bir ipucu vardır.
+9. Dört basamaklı bir merdiven üzerinde alıştırmalar. Bir yıldız (★) bir kısmın doğrudan kullanımıdır. İki yıldız (★★) bir yöntem seçimi ya da iki kısmın birlikte kullanımı ister. Üç yıldız (★★★) bir fikir ister ve bazılarının ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir, bazıları araştırma makalelerinden ve klasik kitaplardan gelir. Bazı alıştırmalar bir programla hesap yapmayı, bazıları da Lean'de ispat yazmayı ister. Her alıştırmanın bölümünün sonunda bir çözümü ya da bir ipucu vardır.
 
 ## Nasıl okunur
 

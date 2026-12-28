@@ -1,7 +1,7 @@
 ---
 title: Aynı şeyi söylemenin dört yolu
 source: content/P8-high-dimensional-probability/01-sub-gaussian/02-sgv-psi2.md
-source_hash: "bb1960df"
+source_hash: "6e066c6d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ $X$ bir rastgele değişken olsun. $K > 0$ için şu önermeleri ele alalım:
 (1), (2)'yi verir. @exr:sgv-tails-moments alıştırmasında istendiği gibi kuyruğun integralini alın. Sonuç $\mathbb{E}|X|^p \le 2\,\Gamma(\frac{p}{2} + 1)\,K^p$ olur ve bu, $p \ge 2$ için en çok $(K\sqrt{p})^p$ değerindedir. $1 \le p < 2$ için $\lVert X \rVert_{L^p} \le \lVert X \rVert_{L^2} \le K\sqrt{2} \le K\sqrt{2p}$ olur.
 
 (2), (3)'ü verir. $s = 2\sqrt{e}\,K$ olsun. Üstel serinin terimleri negatif değildir, dolayısıyla seri ile ortalamanın sırası değiştirilebilir (@thm:mct-monotone). (2) önermesini $2k$ üsleri için ve $k! \ge (k/e)^k$ eşitsizliğini kullanarak şunu buluruz:
-$$ \mathbb{E}\exp\Big(\frac{X^2}{s^2}\Big) = 1 + \sum_{k \ge 1} \frac{\mathbb{E}[X^{2k}]}{k!\,s^{2k}} \le 1 + \sum_{k \ge 1} \Big(\frac{e}{k}\Big)^k \Big(\frac{2kK^2}{s^2}\Big)^k = 1 + \sum_{k \ge 1} \Big(\frac{2eK^2}{s^2}\Big)^k = 1 + \sum_{k \ge 1} 2^{-k} = 2 . $$
+$$ \begin{aligned} \mathbb{E}\exp\Big(\frac{X^2}{s^2}\Big) &= 1 + \sum_{k \ge 1} \frac{\mathbb{E}[X^{2k}]}{k!\,s^{2k}} \\ &\le 1 + \sum_{k \ge 1} \Big(\frac{e}{k}\Big)^k \Big(\frac{2kK^2}{s^2}\Big)^k = 1 + \sum_{k \ge 1} \Big(\frac{2eK^2}{s^2}\Big)^k = 1 + \sum_{k \ge 1} 2^{-k} = 2 . \end{aligned} $$
 
 (1), (3)'ü verir. $s > K$ olsun. $e^{x^2/s^2} = 1 + \int_0^{|x|} \frac{2u}{s^2}\,e^{u^2/s^2}\,du$ olduğundan Tonelli teoremi (@thm:fub-tonelli) şunu verir:
 $$ \mathbb{E}\exp\Big(\frac{X^2}{s^2}\Big) = 1 + \int_0^\infty \frac{2u}{s^2}\,e^{u^2/s^2}\,\mathbb{P}(|X| \ge u)\,du \le 1 + \int_0^\infty \frac{4u}{s^2}\,e^{-u^2(1/K^2 - 1/s^2)}\,du = 1 + \frac{2K^2}{s^2 - K^2} . $$

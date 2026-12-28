@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/N7-functional-analysis/00-front/01-n7-how-to-use.md
-source_hash: "64c62206"
+source_hash: "2ea31603"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Her bölüm aynı parçalardan oluşur.
 3. Ön koşullar: bölümün kullandığı, bu kitabın ve önceki kitapların bölümleri.
 4. Kısımlar. Her kısım, elle hesap yapabileceğiniz bir uzay ya da operatörle başlar. Sonra tanımları, tam ispatlı teoremleri ve daha fazla örneği verir. Uzun bir ispat, numaralı adımlarla bir plan sunarak başlar ve ispat bu planı izler. “Dikkat” adlı bir kutu, kolayca yapılabilecek bir hatayı belirtir.
 5. Algoritmalar. Her bölüm, Go dilinde programlarla algoritmalar verir. Örnekler arasında $V$'ye yaklaşan bir matrisin normu, $K$'ye yaklaşan bir matrisin özdeğerleri ve Wiener lemmasında $1/f$ fonksiyonunun katsayıları vardır. Programlar, kitabın kaynağındaki `examples/N7` klasöründedir ve sayılarını kesin değerlerle karşılaştıran testler içerir.
-6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib, fonksiyonel analizin büyük bir bölümünü içerir. Bu kitabın birçok tanımı ve teoremi Mathlib'deki adlarıyla ilişkilendirilmiştir ve her bölümde Lean ile bir alıştırma vardır. Lean'in nasıl okunacağını F1 Bölüm 12 öğretir.
+6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib, fonksiyonel analizin büyük bir bölümünü içerir. Bu kitabın birçok tanımı ve teoremi Mathlib'deki adlarıyla ilişkilendirilmiştir ve her bölümde Lean ile bir alıştırma vardır. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Lean'in nasıl okunacağını F1, Kısım 1.6'dan başlayarak öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevaplar bölümün sonundadır.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Bir özet.

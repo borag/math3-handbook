@@ -1,7 +1,7 @@
 ---
 title: Sabit nokta yinelemesi
 source: content/N1-calculus/13-numerical/03-num-fixed-point.md
-source_hash: "8df51220"
+source_hash: "ee900d98"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Hataların işareti değişir ve her hata, bir öncekinin yaklaşık $0.64$ kat�
 $I$ bir aralık olsun. $0 \le L < 1$ olan ve şunu sağlayan bir $L$ sabiti varsa $g : I \to I$ fonksiyonuna **büzülme dönüşümü** (contraction) denir:
 $$ \lvert g(x) - g(y) \rvert \le L \lvert x - y \rvert \qquad \text{şu değerlerin her biri için: } x, y \in I . $$ {#eq:num-contraction}
 $L$ sayısı $g$'nin bir büzülme sabitidir.
+:::
+
+::: lean def:contraction
 :::
 
 İki koşul da önemlidir. $[1, \infty)$ üzerindeki $x + 1/x$ dönüşümü bütün uzaklıkları küçültür, ama küçültme çarpanları 1'e yakınsar ve dönüşümün sabit noktası yoktur.
@@ -68,6 +71,9 @@ $g$, bir $I$ aralığında sürekli ve $I$'nın iç noktalarında türevlenebili
 $I$ içinde $x < y$ için @thm:mean-value, $g(y) - g(x) = g'(\xi)(y - x)$ olacak biçimde bir $\xi \in (x, y)$ verir, bu yüzden $\lvert g(y) - g(x) \rvert \le L (y - x)$ olur.
 :::
 
+::: lean prop:num-derivative-contraction
+:::
+
 Bir sabit noktanın yakınında, o noktadaki eğim yeterlidir.
 
 ::: corollary cor:num-local-fixed-point (Çeken sabit noktalar)
@@ -76,6 +82,9 @@ $g$, bir $p$ sabit noktasını içeren açık bir aralıkta türevlenebilir olsu
 
 ::: proof
 $L = (1 + \lvert g'(p) \rvert)/2 < 1$ alın. $g'$ fonksiyonu $p$'de sürekli olduğundan, $\lvert x - p \rvert \le r$ için $\lvert g'(x) \rvert \le L$ olacak biçimde bir $r > 0$ vardır. $I = [p - r, p + r]$ üzerinde @prop:num-derivative-contraction, $\lvert g(x) - p \rvert = \lvert g(x) - g(p) \rvert \le L \lvert x - p \rvert \le r$ verir, bu yüzden $g(I) \subseteq I$ olur ve $g$, $I$ üzerinde bir büzülme dönüşümüdür. Yakınsamayı @thm:contraction-fixed-point verir. Oran için ortalama değer teoremi, $x_n$ ile $p$ arasında bir $\xi_n$ ile $x_{n+1} - p = g(x_n) - g(p) = g'(\xi_n)(x_n - p)$ verir. $\xi_n \to p$ olduğundan, $g'$'nin sürekliliği $g'(\xi_n) \to g'(p)$ verir.
+:::
+
+::: lean cor:num-local-fixed-point
 :::
 
 Tabloda hata oranları $g'(p) \approx -0.635$ değerine yakınsar. $\lvert g'(p) \rvert > 1$ ise ortalama değer teoremi, $p$ yakınında $x_n \ne p$ için $\lvert x_{n+1} - p \rvert > \lvert x_n - p \rvert$ verir ve $p$ yinelemeleri iter. $h(x) = 1 - x^3$ için ve @fig:num-cobweb içindeki 2 sabit noktası için durum budur.
@@ -87,6 +96,9 @@ Tabloda hata oranları $g'(p) \approx -0.635$ değerine yakınsar. $\lvert g'(p)
 4. | $x = y$ olsun
 5. | $B \le \tau$ ise $x$ ve $B$ değerlerini döndürün
 6. $N$ sınırına ulaşıldığını bildirin
+:::
+
+::: lean alg:fixed-point
 :::
 
 @thm:contraction-fixed-point teoreminin 4. maddesine göre, döndürülen $x$ değerinin sabit noktaya uzaklığı, yuvarlama hatası dışında, en çok $B \le \tau$'dur. Go sürümünde $g$ ve $L$ üzerindeki varsayımları çağıran taraf güvence eder.

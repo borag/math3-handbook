@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/N2-multivariable-calculus/00-front/01-n2-how-to-use.md
-source_hash: "8d4e10ba"
+source_hash: "506c9938"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Bu kitabın on altı bölümü, dört kesimde. Her kesim Kesim I'i kullanır, bu
 
 Fen bilimlerinde ve mühendislikte olağan durum, çok değişkenli bir fonksiyondur. Bir odadaki sıcaklık üç koordinata, bir ürünün maliyeti parçalarının fiyatlarına, bir modelin hatası bütün parametrelerine bağlıdır. Fiziğin kuvvetleri vektör alanlarıdır; Gauss yasası ve kütlenin korunumu yasası, yüzeyler ve cisimler üzerindeki integraller hakkında önermelerdir. Bu kitap bu soruların gerektirdiği araçları ispatlarıyla verir. $\mathbb{R}^n$'den $\mathbb{R}^m$'ye bir dönüşümün türevinin ne olduğunu ve ne zaman var olduğunu sorar. Bir fonksiyonun uç değerlerinin, kısıtlarla ve kısıtsız, nasıl bulunacağını ve bir denklemin bir değişkeni ne zaman ötekilerin bir fonksiyonu olarak tanımladığını sorar. Sonra düzlemin ya da uzayın bir bölgesi üzerinde nasıl integral alınacağını ve böyle bir integralde değişkenlerin nasıl değiştirileceğini sorar. Son kesim, bir bölge üzerindeki bir integrali, bölgenin sınırı üzerindeki bir integrale bağlar.
 
-Kitabın türevi bir doğrusal dönüşümdür, yani fonksiyonun bir nokta yakınındaki en iyi doğrusal yaklaşımıdır. Bu, N1, Kısım 7.2'nin fikridir, ama bir sayının yerinde bir matris vardır; A1'in doğrusal cebiri de bunun için gerekir. Zincir kuralı matrislerin bir çarpımı, ikinci türev simetrik bir matris olur ve değişken değiştirme bir determinant gerektirir. Kitap neyi ispatladığı konusunda dürüsttür. Bir kutu üzerinde Fubini teoremini, değişken değiştirme teoremini ve temel parçalara kesilebilen bölgeler için Green teoremini ispatlar. Stokes teoremini, bir dikdörtgen üzerinde tek bir dönüşümle verilen bir yüzey için, Gauss teoremini ise bir kutu ve temel cisimler için ispatlar. Green, Stokes ve Gauss teoremlerinin genel biçimleri varsayımlarıyla ifade edilir ve bunları G4 Manifoldlar ispatlar. Jordan eğri teoremi ispatsız ifade edilir.
+Kitabın türevi bir doğrusal dönüşümdür, yani fonksiyonun bir nokta yakınındaki en iyi doğrusal yaklaşımıdır. Bu, N1, Kısım 7.2'nin fikridir, ama bir sayının yerinde bir matris vardır; A1'in doğrusal cebiri de bunun için gerekir. Zincir kuralı matrislerin bir çarpımı, ikinci türev simetrik bir matris olur ve değişken değiştirme bir determinant gerektirir. Kitap neyi ispatladığı konusunda dürüsttür. Bir kutu üzerinde Fubini teoremini, değişken değiştirme teoremini ve temel parçalara kesilebilen bölgeler için Green teoremini ispatlar. Stokes teoremini, bir dikdörtgen üzerinde tek bir dönüşümle verilen bir yüzey için, Gauss teoremini ise bir kutu ve temel cisimler için ispatlar. Green, Stokes ve Gauss teoremlerinin genel biçimleri varsayımlarıyla ifade edilir. Alan ve sınır pürüzsüz olduğunda, sınırda kenar ve köşe yokken, bunları G4 Manifoldlar ispatlar. Jordan eğri teoremi ispatsız ifade edilir.
 
 Kitabı bitirdiğinizde şunları yapabileceksiniz:
 
@@ -49,7 +49,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün kullandığı, bu kitabın ve önceki kitapların bölümleri.
 4. Kısımlar. Her kısım tanımları, tam ispatlarıyla teoremleri ve örnekleri verir. Kitapta $100$ kısım, $155$ çözümlü örnek ve $139$ şekil vardır. “Dikkat” adlı bir kutu, bir noktada bütün kısmi türevleri olan bir fonksiyonun orada sürekli olduğu inancı gibi, yapılması kolay bir hatayı adlandırır.
 5. Algoritmalar. Altı algoritma sözde kodla ve Go dilinde programlar olarak yazılmıştır. Bunlar Kısım 3.2'deki yay uzunluğu, Kısım 7.7'deki gradyan inişi ve Kısım 8.7'deki $\mathbb{R}^n$ içinde Newton yöntemidir. Sonra Kısım 10.7'deki, katlı integralleri hesaplayan iki yöntem ve Kısım 13.5'teki ayakkabı bağı formülü gelir. Programlar, kitabın kaynağındaki `examples/N2` klasöründe, metnin sayılarını kontrol eden testleri olan dokuz pakettedir.
-6. “Lean'de” adlı kutular. Kitabın bazı teoremleri, bir ispatın her adımını kontrol eden bir bilgisayar programı olan Lean'de de ispatlanmıştır. Kutu, teoremin Lean'deki adını ve Lean'in okuduğu biçimiyle ifadesini verir. Her bölümde böyle kutular vardır; hepsi $84$ tanedir. Bu kutuları atlayabilirsiniz. F1, Bölüm 12 bunları okumayı öğretir.
+6. “Lean'de” adlı kutular. Kitabın bazı teoremleri, bir ispatın her adımını kontrol eden bir bilgisayar programı olan Lean'de de ispatlanmıştır. Kutu, teoremin Lean'deki adını ve Lean'in okuduğu biçimiyle ifadesini verir. Her bölümde böyle kutular vardır. Bu kutuları atlayabilirsiniz. F1, Kısım 1.6'dan başlayarak bunları okumayı öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevapları bölümün sonundadır.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Bir özet.

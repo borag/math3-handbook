@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/P3-probability-theory/00-front/01-p3-how-to-use.md
-source_hash: "07530417"
+source_hash: "fac7b23e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün kullandığı, bu kitaptaki ve önceki kitaplardaki bölümler.
 4. Kısımlar. Her kısım, bir zar, birkaç kez atılan bir madenî para ya da on adımlık bir rastgele yürüyüş gibi küçük bir durum üzerinde bir simülasyonla ya da çözülmüş bir örnekle açılır. Sonra tanımları, tam ispatlarıyla teoremleri ve başka örnekleri verir. Yarım sayfadan uzun bir ispat, birkaç numaralı adımdan oluşan planıyla başlar. Kitabın ispatsız verdiği bir teorem bunu söyler ve bir kaynak gösterir. “Dikkat” adlı bir kutu, yapılması kolay bir hatayı adlandırır.
 5. Algoritmalar. Her bölüm, Go dilinde programlarıyla algoritmalar verir. Örnekler: kantil dönüşümüyle örnekleme, bir atış dizisindeki en uzun tura serisi ve bir karakteristik fonksiyonun sayısal olarak tersine çevrilmesi. Başkaları: bir dışbükey fonksiyonun Legendre dönüşümü, bir kelime için beklenen bekleme süresi, Pólya kabı ve Brown hareketinin Lévy kuruluşu. Programlar kitabın kaynağındaki `examples/P3` klasöründedir. Her program sabit bir tohum kullanır, bu yüzden her seferinde aynı sayıları yazar ve testleri bu sayıları kesin değerlerle karşılaştırır. Kitaptaki resimlerin çoğu böyle bir programın çıktısından çizilmiştir.
-6. “Lean'de” adlı kutular. Kitaptaki bazı teoremler, bir ispatın her adımını kontrol eden bir bilgisayar programı olan Lean'de de ispatlanmıştır. Lean'in kütüphanesi, bağımsızlıktan ve güçlü yasadan koşullu beklenen değere ve martingallere kadar olasılık teorisinin büyük bir kısmını içerir. Kutu, teoremin Lean'deki adını ve Lean'in okuduğu hâliyle ifadesini verir. Bu kutuları atlayabilirsiniz. Onları nasıl okuyacağınızı F1, Bölüm 12 öğretir.
+6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib, bağımsızlıktan ve güçlü yasadan koşullu beklenen değere ve martingallere kadar olasılık teorisinin büyük bir kısmını içerir. Bu kitabın bazı ifadelerinin ardından “Lean'de” adlı kutular gelir. Böyle bir kutu, ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Her bölümde Lean ile bir alıştırma vardır. Lean'in nasıl okunacağını F1, Kısım 1.6'dan başlayarak öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular, cevapları bölümün sonundadır.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye gittikleri ve başka kitaplar.
 9. Bir özet.

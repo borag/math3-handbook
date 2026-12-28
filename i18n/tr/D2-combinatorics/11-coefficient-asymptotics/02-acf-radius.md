@@ -1,7 +1,7 @@
 ---
 title: Yakınsaklık yarıçapı
 source: content/D2-combinatorics/11-coefficient-asymptotics/02-acf-radius.md
-source_hash: "5c5dc68a"
+source_hash: "1aea0d46"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,15 +10,12 @@ reviewed_by: ""
 
 Bu kısım bölümü N1'deki [[power-series|kuvvet serilerine]] bağlar ve bölümün temel kısımları bu kısımdan yalnızca teorem ifadelerini kullanır. D1'deki $A(x) = \sum a_n x^n$ formal kuvvet serisinin bir noktada değeri yoktur. Katsayıları çok hızlı büyümüyorsa seri küçük karmaşık $z$ değerleri için yakınsar ve $A(z)$ bir fonksiyon olur. N1, serinin nerede yakınsadığını [[radius-of-convergence|yakınsaklık yarıçapı]] ve [[limit-superior|üst limit]] ile bulmuştu. @def:acf-growth-rate içindeki dille, $(a_n)$ dizisinin büyüme hızı $K$, $\limsup \lvert a_n \rvert^{1/n}$ değeridir ve N1'deki @thm:cauchy-hadamard şu biçimi alır.
 
-::: theorem thm:acf-growth-radius (Büyüme hızı ve yarıçap)
+::: theorem thm:acf-growth-radius (Büyüme hızı ve yarıçap) {lean="none: this library has it only for real sequences and a finite growth rate"}
 $(a_n)$ dizisinin üstel büyüme hızı $K$ olsun. O zaman $\sum a_n z^n$ serisi, $\lvert z \rvert < 1/K$ olan karmaşık sayılar için mutlak yakınsar ve $\lvert z \rvert > 1/K$ için ıraksar. Burada $1/0 = \infty$ ve $1/\infty = 0$ alınır. Yani serinin yakınsaklık yarıçapı $R = 1/K$ olur.
 :::
 
 ::: proof
 @thm:cauchy-hadamard için verilen ispat karmaşık $z$ için değişmeden çalışır. $\lvert z \rvert < 1/K$ olsun ve $K \lvert z \rvert < q < 1$ olacak şekilde bir $q$ seçin. O zaman $\varepsilon = q/\lvert z \rvert - K > 0$ olur ve @def:acf-growth-rate tanımının 1. koşulu, yeterince büyük $n$ için $\lvert a_n z^n \rvert \le q^n$ verir. Böylece seri, $\sum q^n$ ile karşılaştırılarak mutlak yakınsar. $\lvert z \rvert > 1/K$ olsun. O zaman 2. koşul, sonsuz sayıda $n$ için $\lvert a_n z^n \rvert \ge 1$ verir, terimler 0'a yakınsamaz ve seri ıraksar.
-:::
-
-::: lean thm:acf-growth-radius
 :::
 
 Demek ki büyüme hızı ve yarıçap aynı bilgidir: $K = 1/R$. $R > 0$ olan bir sayım en çok üstel hızla büyür ve üreteç fonksiyonu $\lvert z \rvert < R$ açık diski üzerinde bir fonksiyondur. Disk içinde D1'deki formal serilerle yapılan işlemler, fonksiyonlarla yapılan işlemlerle uyuşur. Toplam, çarpım, $A(0) \ne 0$ olan bir seriye bölme ve $B(0) = 0$ iken $A(B(z))$ bileşkesi iki tarafta da katsayı katsayı hesaplanır ve seriler, iki çarpanın da yakınsadığı yerde mutlak yakınsar. Örneğin Bölüm 8'deki $1/(2 - e^x)$ formal serisi, 0 yakınında $1/(2 - e^z)$ fonksiyonudur.

@@ -1,7 +1,7 @@
 ---
 title: Tek adımlı bir yöntemin hatası
 source: content/N4-ordinary-differential-equations/04-dependence/06-dep-one-step.md
-source_hash: "ec82854f"
+source_hash: "3216429e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,13 +33,10 @@ dolayısıyla $\Lambda = L(1 + \tfrac12 hL)$ olur. Runge-Kutta yönteminin dört
 
 $\mathbf{x}$, $[t_0, T]$ üzerindeki kesin çözüm olsun. Yerel hata, kesin çözümün üzerinden başlayan bir adımın kesin çözümü ne kadar iyi izlediğini ölçer.
 
-::: definition def:dep-order (Yerel hata ve mertebe)
+::: definition def:dep-order (Yerel hata ve mertebe) {lean="none: this library has only the bound of the local error along one solution, not the condition for all fields of class `C^p`"}
 Yöntemin $t$ zamanında ve $h$ adımıyla yerel hatası şudur:
 $$ \boldsymbol{\tau}(t, h) = \mathbf{x}(t + h) - \mathbf{x}(t) - h \, \boldsymbol{\Phi}\big(t, \mathbf{x}(t), h\big) . $$ {#eq:dep-local-error}
 $C^p$ sınıfından her $\mathbf{f}$ için, her $t \in [t_0, T - h]$ ve her $h \in (0, h_0]$ için $\lVert \boldsymbol{\tau}(t, h) \rVert \le C h^{p+1}$ olacak şekilde $C$ ve $h_0 > 0$ sayıları varsa, yöntemin mertebesi $p$'dir.
-:::
-
-::: lean def:dep-order
 :::
 
 Üs $p$ değil, $p + 1$'dir. Bir yöntem $N = (T - t_0)/h$ adım atar ve büyüklüğü $h^{p+1}$ olan $N$ yerel hata toplanınca büyüklük $h^p$ olur. Aşağıdaki teorem bu sayımı kesinleştirir.

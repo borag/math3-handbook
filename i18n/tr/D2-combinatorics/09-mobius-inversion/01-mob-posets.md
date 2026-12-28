@@ -1,7 +1,7 @@
 ---
 title: Kısmi sıralı kümeler
 source: content/D2-combinatorics/09-mobius-inversion/01-mob-posets.md
-source_hash: "14f12a3f"
+source_hash: "bbecaa10"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -66,11 +66,8 @@ Olağan sıralamayla rasyonel sayılar yerel sonlu değildir, çünkü $[0, 1]$ 
 
 $[n]$'nin alt kümeleri, $k$ büyüklüğündeki kümelerden oluşan düzeylere ayrılır ve bir maksimal zincirin her adımı bir düzey yukarı çıkar. Bu bölümdeki birçok kısmi sıralı kümenin böyle düzeyleri vardır.
 
-::: definition def:mob-graded (Dereceli kısmi sıralı küme)
+::: definition def:mob-graded (Dereceli kısmi sıralı küme) {lean="none: this library has only a rank function that goes up by 1 along covers, not the condition on the maximal chains"}
 En küçük elemanı $\hat{0}$ olan sonlu bir $P$ kısmi sıralı kümesinin her maksimal zincirinin uzunluğu $n$ ise $P$, $n$ rankında **dereceli**dir (graded). Rank fonksiyonu $\rho$, her $t \in P$ için $[\hat{0}, t]$ aralığının bir maksimal zincirinin uzunluğunu verir.
-:::
-
-::: lean def:mob-graded
 :::
 
 Rank fonksiyonu iyi tanımlıdır. $t \in P$ olsun ve $u \ge t$ elemanlarının bir $D$ maksimal zincirini sabitleyin. $[\hat{0}, t]$'nin bir maksimal zincirini $D$ izlerse bu, $P$'nin bir maksimal zinciri olur. Bu yüzden uzunluğu $n$ eksi $D$'nin uzunluğudur ve bu, $[\hat{0}, t]$'nin her zinciri için aynıdır. Aynı akıl yürütme, $t$, $s$'yi her örttüğünde $\rho(t) = \rho(s) + 1$ olduğunu ve $\rho(\hat{0}) = 0$ olduğunu verir. Böylece bir elemanın rankını Hasse diyagramında, yukarı çıkan herhangi bir yol boyunca $\hat{0}$'ın kaç adım üstünde olduğu olarak okursunuz.

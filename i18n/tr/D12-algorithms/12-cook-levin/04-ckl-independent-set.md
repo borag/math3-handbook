@@ -1,7 +1,7 @@
 ---
 title: Bağımsız kümeler, klikler ve örtüler
 source: content/D12-algorithms/12-cook-levin/04-ckl-independent-set.md
-source_hash: "0e40b210"
+source_hash: "8682b034"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $\varphi$, $C_1, \dots, C_m$ tümcelerinden oluşan bir 3-SAT formülü olsun. $
 Çalışılan örneğin $G_\varphi$ çizgesi. Her tümce bir üçgendir ve zıt literaller birleştirilmiştir. $C_1$ içindeki $x_1$, $C_2$ içindeki $x_2$ ve $C_3$ içindeki $\neg x_3$ olmak üzere üç dolu köşe bir bağımsız küme oluşturur ve bunlar $x_1 = x_2 = 1$, $x_3 = 0$ atamasından gelir.
 :::
 
-::: proposition prop:ckl-independent-set (Bağımsız küme NP-tamdır)
+::: proposition prop:ckl-independent-set (Bağımsız küme NP-tamdır) {lean="none: this library has only the equivalence with satisfiability, not that the problem is NP-complete"}
 $\varphi$ ancak ve ancak $G_\varphi$'nin $m$ köşeli bir [[independent-set|bağımsız kümesi]] varsa sağlanabilirdir. Dolayısıyla INDEPENDENT-SET NP-tamdır.
 :::
 
@@ -33,9 +33,6 @@ $\varphi$ ancak ve ancak $G_\varphi$'nin $m$ köşeli bir [[independent-set|bağ
 Bir atama $\varphi$'yi sağlasın. Her tümcede, atamanın doğru yaptığı bir literal seçin ve $I$, seçilen $m$ köşenin kümesi olsun. Bunlardan herhangi ikisi farklı üçgenlerdedir. İkisi de doğru olduğu için zıt değillerdir. Yani $I$ bağımsızdır.
 
 Tersine, $I$, $m$ köşeli bir bağımsız küme olsun. Bir üçgen $I$'nın en çok bir köşesini içerir, bu yüzden her üçgen tek bir köşe içerir. $I$'nın literalleri zıt bir çift içermez. Bu yüzden $I$'nın her literalini doğru yapan atama iyi tanımlıdır. Öbür değişkenlere herhangi bir değer verin. Bu atama her tümcenin bir literalini doğru yapar, dolayısıyla $\varphi$'yi sağlar. Çizgenin $3m$ köşesi ve $O(m^2)$ ayrıtı vardır ve polinom zamanda kurulur. INDEPENDENT-SET, Bölüm 11'e göre NP içindedir, bu yüzden @thm:npc-complete-in-p gereğince NP-tamdır.
-:::
-
-::: lean prop:ckl-independent-set
 :::
 
 ```go file=examples/D12/sat/reduce.go region=three-sat-to-independent-set

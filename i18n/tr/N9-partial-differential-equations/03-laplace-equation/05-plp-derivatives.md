@@ -1,7 +1,7 @@
 ---
 title: "Türevler"
 source: content/N9-partial-differential-equations/03-laplace-equation/05-plp-derivatives.md
-source_hash: "e69def89"
+source_hash: "fe0878c4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Kaynağı olmayan bir cisimde bütün sıcaklıklar $0$ ile $100$ derece arasın
 
 ## Analitiklik
 
-::: proposition prop:plp-analytic (Harmonik fonksiyonlar analitiktir)
+::: proposition prop:plp-analytic (Harmonik fonksiyonlar analitiktir) {lean="none: this library has only the case of the plane, not that of `ℝⁿ`"}
 $u$, $U$ üzerinde harmonik ve $\bar B(x_0, r) \subseteq U$ olsun. O zaman $|h| < \frac{r}{2 e n^{3/2}}$ için $u$'nun $x_0$'daki Taylor serisi mutlak yakınsar ve şu geçerlidir:
 $$ u(x_0 + h) = \sum_\alpha \frac{D^\alpha u(x_0)}{\alpha!} \, h^\alpha . $$ {#eq:plp-taylor}
 :::
@@ -55,14 +55,11 @@ $$ q = \frac{e n^{3/2} |h|}{s} = \frac{2 e n^{3/2} |h|}{r} < 1 . $$
 $y = x_0$ ile bu, serinin mutlak yakınsadığını gösterir. Taylor formülü (@thm:taylor-higher-order-rn teoreminin 1. maddesi) gereğince $u(x_0 + h)$ ile $|\alpha| < k$ olan terimler arasındaki fark, doğru parçası üzerindeki bir $y$ ile, aynı biçimde bir toplamdır. Bu en çok $M q^k$'dir ve $M q^k$, $0$'a yakınsar.
 :::
 
-::: lean prop:plp-analytic
-:::
-
 Demek ki bağlantılı bir $U$ kümesi üzerinde harmonik olan ve küçük bir yuvar üzerinde $0$ olan bir fonksiyon, $U$'nun tamamında $0$'dır. Bunu görmek için $E$, $U$'nun, bütün $D^\alpha u$'ların $0$ olduğu noktalarının kümesi olsun. $E$, $U$ içinde kapalıdır. @eq:plp-taylor gereğince açıktır. Boş değildir, dolayısıyla $E = U$'dur.
 
 ## Liouville teoremi
 
-::: corollary cor:plp-liouville (Liouville teoremi)
+::: corollary cor:plp-liouville (Liouville teoremi) {lean="none: this library has only the case of the plane, not that of `ℝⁿ`"}
 $u$, $\mathbb{R}^n$'nin tamamında harmonik olsun.
 
 1. $u$ sınırlıysa $u$ sabittir.
@@ -71,9 +68,6 @@ $u$, $\mathbb{R}^n$'nin tamamında harmonik olsun.
 
 ::: proof
 $|u| \le M$ olsun. @prop:plp-gradient gereğince her $r > 0$ için $|\nabla u(x)| \le \frac{nM}{r}$'dir. $r \to \infty$ olsun. O zaman $\nabla u = 0$'dır ve @prop:zero-derivative-constant-rn gereğince $u$ sabittir. Madde 2, $k + 1$ mertebeli türevleri aynı yolla kullanır; onu @exr:plp-polynomial ister.
-:::
-
-::: lean cor:plp-liouville
 :::
 
 $x_1^2 - x_2^2$ polinomu, madde 2'nin $k = 2$ için keskin olduğunu gösterir. Madde 1 için tek taraflı bir sınır yeterlidir (@exr:plp-positive).

@@ -1,7 +1,7 @@
 ---
 title: Üst sınırlar ve en küçük üst sınırlar
 source: content/F1-proofs/06-relations/07-upper-bounds.md
-source_hash: "f394f29c"
+source_hash: "31c7bf7a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $S \subseteq A$ olsun.
 2. Hiçbir $x \in S$ için $m \prec x$ sağlanmıyorsa $m \in S$ elemanına $S$'nin bir **maksimal eleman**ı (maximal element) denir.
 
 En küçük eleman ve minimal elemanlar, sıralama ters çevrilerek aynı biçimde tanımlanır.
+:::
+
+::: lean def:maximal-element
 :::
 
 Bu iki fikir birbirine benzer görünür ama farklıdır. En büyük eleman, $S$ içindeki her şeyin üstündedir. Maksimal elemanın üstünde hiçbir şey yoktur, ama onunla karşılaştırılamayan elemanlar olabilir.
@@ -50,6 +53,9 @@ $S \subseteq A$ olsun.
 $S \subseteq A$ olsun. Her $s \in S$ için $s \preceq u$ ise $u \in A$ elemanına $S$'nin bir **üst sınır**ı (upper bound) denir. Her $s \in S$ için $\ell \preceq s$ ise $\ell \in A$ elemanına $S$'nin bir **alt sınır**ı (lower bound) denir. Bir üst sınırı varsa $S$ kümesi üstten sınırlıdır, bir alt sınırı varsa alttan sınırlıdır.
 :::
 
+::: lean def:upper-bound
+:::
+
 Bir üst sınırın $S$ içinde olması gerekmez. $S$'nin en büyük elemanı, varsa, $S$ içinde bulunan bir üst sınırdır.
 
 ::: example ex:rel-upper-bounds-reals (Gerçek sayılarda üst sınırlar)
@@ -77,6 +83,9 @@ $S \subseteq A$ olsun. Şu iki koşul sağlanıyorsa $b \in A$ elemanına $S$'ni
 Başka bir deyişle $b$, $S$'nin üst sınırlarından oluşan kümenin en küçük elemanıdır. Bir **en büyük alt sınır** (greatest lower bound) da aynı biçimde tanımlanır: her alt sınırın üstünde olan bir alt sınır.
 :::
 
+::: lean def:least-upper-bound
+:::
+
 En küçük üst sınıra supremum da denir ve $\sup S$ diye yazılır. En büyük alt sınıra infimum denir ve $\inf S$ diye yazılır. Belirli tek bir nesneden söz eder gibi “en küçük üst sınır” demek (İngilizcede “the” ile) ve bir sembol kullanmak, sonraki önermeyle haklı çıkar.
 
 ::: proposition prop:lub-unique (En küçük üst sınır tektir)
@@ -85,6 +94,9 @@ $S \subseteq A$ kümesinin en çok bir en küçük üst sınırı vardır.
 
 ::: proof
 $b$ ve $b'$, $S$'nin en küçük üst sınırları olsun. O zaman $b'$ bir üst sınırdır ve $b$ en küçüktür, yani $b \preceq b'$. Aynı biçimde $b' \preceq b$. Ters simetri gereğince $b = b'$.
+:::
+
+::: lean prop:lub-unique
 :::
 
 Bu ispat, @prop:rel-greatest-unique önermesinin 1. maddesinin ispatının üst sınırlar kümesine uygulanmış hâlidir. $S$'nin bir en büyük elemanı $g$ varsa $g$, $S$'nin en küçük üst sınırıdır: $g$ bir üst sınırdır ve $g \in S$ olduğundan her $u$ üst sınırı için $g \preceq u$ olur.

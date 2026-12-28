@@ -1,7 +1,7 @@
 ---
 title: En kısa yollar ve negatif yaylar
 source: content/D12-algorithms/06-graph-algorithms/05-gra-bellman-ford.md
-source_hash: "ba55f81a"
+source_hash: "ec4dc53c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $(u, v)$ yayının **gevşetme**si (relaxation) şu adımdır: $D(u) + w(u, v) <
 
 D1, Dijkstra algoritmasında ayrıtları aynı biçimde gevşetir (@alg:dijkstra, satır 5). Algoritmalar yalnızca gevşetmelerin sırasında birbirinden ayrılır.
 
-::: proposition prop:gra-relaxation (Gevşetmenin özellikleri)
+::: proposition prop:gra-relaxation (Gevşetmenin özellikleri) {lean="none: this library has only part 1, not part 2 on relaxing the arcs of a shortest path in order"}
 Yukarıdaki kestirimlerle başlayın ve yayları herhangi bir sırayla gevşetin. O zaman:
 
 1. sonlu her $D(v)$, $s$'den $v$'ye giden bir yürüyüşün ağırlığıdır; dolayısıyla her an $D(v) \ge \delta(s, v)$ olur ve $D(v) = \delta(s, v)$ olduktan sonra değişmez;
@@ -43,9 +43,6 @@ Yukarıdaki kestirimlerle başlayın ve yayları herhangi bir sırayla gevşetin
 İlk iddia için gevşetme sayısı üzerinden tümevarım kullanın. Başlangıçta $D(s) = 0$, uzunluğu 0 olan yürüyüşün ağırlığıdır. Bir gevşetme $D(v) = D(u) + w(u, v)$ yapar; bu, $u$'ya giden bir yürüyüşün ardından $(u, v)$ yayının geldiği yürüyüşün ağırlığıdır. Bir kestirim yalnızca azalır ve $\delta(s, v)$'nin altına hiç inmez, bu yüzden $\delta(s, v)$'ye ulaştığında orada kalır.
 
 İkinci iddia için hiçbir negatif döngüye ulaşılamaz, bu yüzden $\delta(s, s) = 0 = D(s)$ olur ve $D(s)$ 0 olarak kalır. $(v_{i-1}, v_i)$ gevşetildikten sonra $D(v_i) \le D(v_{i-1}) + w(v_{i-1}, v_i)$ olur. $i$ üzerinden tümevarımla, o anda $D(v_{i-1}) = \delta(s, v_{i-1})$ olur ve yolun $v_i$'ye kadar olan parçası bir en kısa yoldur. Böylece $D(v_i) \le \delta(s, v_i)$ olur, ilk iddia eşitliği verir ve eşitlik sonra da korunur.
-:::
-
-::: lean prop:gra-relaxation
 :::
 
 Dijkstra algoritması $w \ge 0$ olan yönlü çizgelerde çalışır. @thm:dijkstra-correct teoreminin ispatı, ayrıtların yerine yaylar konarak kelimesi kelimesine geçerlidir. Negatif bir yay varsa ispat bozulur.

@@ -1,7 +1,7 @@
 ---
 title: Vitali teoremi ve Scheffé lemması
 source: content/P3-probability-theory/02-expectation-integral/05-pexp-vitali.md
-source_hash: "bf6402dd"
+source_hash: "cfabb900"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Bunlar sağlanıyorsa $\mathbb{E}[X_n] \to \mathbb{E}[X]$ olur.
 Sonra $\varepsilon > 0$ sabitleyin. $(X_n)$ ailesi ve tek başına $X$ düzgün integrallenebilirdir. Bu yüzden @prop:pexp-ui-forms önermesinin madde 2'si gereğince, öyle bir $\delta > 0$ vardır ki her $n$ için ve $\mathbb{P}(A) < \delta$ olan her $A$ olayı için $\mathbb{E}[|X_n| \mathbf{1}_A] < \varepsilon$ ve $\mathbb{E}[|X| \mathbf{1}_A] < \varepsilon$ olur. $A_n = \{|X_n - X| > \varepsilon\}$ olsun. O zaman
 $$ \mathbb{E}|X_n - X| \le \varepsilon + \mathbb{E}\big[|X_n - X| \mathbf{1}_{A_n}\big] \le \varepsilon + \mathbb{E}\big[|X_n| \mathbf{1}_{A_n}\big] + \mathbb{E}\big[|X| \mathbf{1}_{A_n}\big] . $$
 Olasılıkta $X_n \to X$ olduğundan, yeterince büyük her $n$ için $\mathbb{P}(A_n) < \delta$ olur ve sağ taraf $3\varepsilon$'dan küçük kalır. Son olarak $|\mathbb{E}[X_n] - \mathbb{E}[X]| \le \mathbb{E}|X_n - X|$ olur.
+:::
+
+::: lean thm:pexp-vitali
 :::
 
 Vitali teoremi, @prop:pexp-bounded-lp-ui önermesinin madde 2'si sayesinde baskın yakınsaklık teoremini içerir ve yalnızca olasılıkta yakınsamayı ister. Sivri uçlar için $X_n \to 0$ hemen hemen kesin olarak olur ve $\mathbb{E}|X_n - 0| = 1$'dir. Bu yüzden, @ex:pexp-ui-three-families örneğinin gösterdiği gibi, aile düzgün integrallenebilir değildir. Daha küçük sivri uçlar için $\mathbb{E}|X_n| = 1/\sqrt{n} \to 0$ olur, teoremin öngördüğü gibi.

@@ -1,7 +1,7 @@
 ---
 title: Her ekvatorun yakınında
 source: content/P8-high-dimensional-probability/03-concentration/01-cms-opening.md
-source_hash: "ed16e90f"
+source_hash: "423d7171"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ \sigma_{n-1}\big( \{ \xi \in S^{n-1} : \langle \xi, u \rangle \ge \varepsilon
 Bir $A \subseteq S^{n-1}$ kümesinin ölçüsü, $A$ üzerindeki koninin birim yuvardan aldığı paydır. @fig:cms-cap bu koninin daha küçük yarıçaplı bir yuvarın içine sığdığını gösteriyor. Yüksek boyutta bu yuvarın hacmi çok daha küçüktür.
 
 ::: figure fig:cms-cap {fig=p8-cms-cap width=0.62}
-$\varepsilon = 0.45$ için $\langle \xi, u \rangle \ge \varepsilon$ takkesi (kalın) ve üzerindeki koni (boyalı). Ok $u$ vektörüdür. Gri kiriş takkenin iki ucunu birleştirir. Koni, merkezi $\varepsilon u$ ve yarıçapı $\sqrt{1 - \varepsilon^2} = 0.893$ olan yuvarın (kesikli) içindedir ve bu yuvar bu uçlardan geçer.
+$\varepsilon = 0.45$ için $\langle \xi, u \rangle \ge \varepsilon$ takkesi (kalın) ve üzerindeki koni (boyalı). Ok $u$ vektörüdür. Gri kiriş takkenin iki ucunu birleştirir. Koni, merkezi $\varepsilon u$ ve yarıçapı $\sqrt{1 - \varepsilon^2} = 0.893$ olan yuvarın içindedir ve bu yuvarın sınırı (kesikli) bu uçlardan geçer.
 :::
 
 ::: proof

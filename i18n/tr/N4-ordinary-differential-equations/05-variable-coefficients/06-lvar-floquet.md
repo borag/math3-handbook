@@ -1,7 +1,7 @@
 ---
 title: Periyodik katsayılar
 source: content/N4-ordinary-differential-equations/05-variable-coefficients/06-lvar-floquet.md
-source_hash: "5846ea27"
+source_hash: "76dc1c1b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ $y(0) = 1$ ve $y'(0) = 0.447$ olan $y'' + (-0.2 - \cos 2t) y = 0$ denkleminin Fl
 
 ## Çarpanlardan kararlılık
 
-::: proposition prop:lvar-multiplier-stability (Çarpanlardan kararlılık)
+::: proposition prop:lvar-multiplier-stability (Çarpanlardan kararlılık) {lean="none: the proof needs the Jordan normal form of the monodromy matrix, which this library has not stated yet"}
 $T$-periyotlu @eq:lvar-homogeneous sistemi için:
 
 1. Bütün çözümler, ancak ve ancak bütün çarpanlar $|\rho| < 1$ koşulunu sağlıyorsa $t \to \infty$ iken $\mathbf{0}$'a yakınsar.
@@ -107,9 +107,6 @@ $T$-periyotlu @eq:lvar-homogeneous sistemi için:
 
 ::: proof
 @def:lvar-monodromy tanımından sonraki açıklama gereğince bir çözüm, ancak ve ancak $M^k \boldsymbol{\xi}$ dizisi sınırlıysa (sırasıyla $\mathbf{0}$'a yakınsıyorsa) $[0, \infty)$ üzerinde sınırlıdır (sırasıyla $\mathbf{0}$'a yakınsar). Yani bütün çözümler, ancak ve ancak $M^k$ kuvvetleri sınırlıysa (sırasıyla $0$'a yakınsıyorsa) sınırlıdır (sırasıyla hepsi $\mathbf{0}$'a yakınsar). $M = S J S^{-1}$ yazın (@cor:jor-complex). @prop:jor-power gereğince $J_m(\rho)^k$ matrisinin elemanları, $0 \le j < m$ için $\binom{k}{j} \rho^{k-j}$'dir. $|\rho| < 1$ iken bunlar her $j$ için $0$'a yakınsar; bu, @cor:jor-stability sonucunun 2. maddesiyle birlikte madde 1'i verir. $|\rho| = 1$ iken $m = 1$ için sınırlı kalırlar, $m \ge 2$ için $k \rho^{k-1}$ elemanı sınırsızdır. $|\rho| > 1$ iken $\rho^k$ köşegen elemanları sınırsızdır. Bu, madde 2'yi verir. Madde 3 için, @prop:lvar-floquet-solution önermesindeki, $\mathbf{x}(kT) = \rho^k \mathbf{x}(0)$ olan çözümü alın.
-:::
-
-::: lean prop:lvar-multiplier-stability
 :::
 
 Sabit bir $A$ matrisi için çarpanlar, $A$'nın $\lambda$ özdeğerleri için $e^{T\lambda}$'dır ve ancak ve ancak $\operatorname{Re} \lambda < 0$ ise $|e^{T\lambda}| < 1$ olur. Dondurulmuş her $A(t)$ matrisinin özdeğerlerinin gerçek kısımları negatifse periyodik sistemin kararlı olduğu sonucuna varmak cazip gelir. Sonraki örnek bunun yanlış olduğunu gösterir.

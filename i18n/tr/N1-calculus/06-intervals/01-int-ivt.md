@@ -1,7 +1,7 @@
 ---
 title: Ara değer teoremi
 source: content/N1-calculus/06-intervals/01-int-ivt.md
-source_hash: "b3839a40"
+source_hash: "20bc27bd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -89,6 +89,9 @@ $f$, bir $I$ aralığı üzerinde sürekli olsun. O zaman $f(I) = \{f(x) : x \in
 
 ::: proof
 Bazı $x, y \in I$ için $u = f(x)$ ve $v = f(y)$ olmak üzere $u < w < v$ olsun. $x$ ile $y$ arasındaki kapalı aralık $I$ içindedir ve bu aralığa uygulanan @thm:intermediate-value, $f(z) = w$ olan bir $z$ noktası verir. Demek ki $f(I)$ dışbükeydir ve boş olmayan dışbükey bir küme bir aralıktır.
+:::
+
+::: lean cor:int-image-interval
 :::
 
 Görüntü, $I$'dan farklı türde bir aralık olabilir. $(-1, 1)$ üzerinde $x^2$ için görüntü $[0, 1)$ olur; @exr:int-images başka durumlar bulur. Teoremin iki varsayımı da gereklidir. Süreklilik: $x < 0$ için $H(x) = -1$ ve $x \ge 0$ için $H(x) = 1$ olan $H$ fonksiyonunda $H(-1) < 0 < H(1)$ olur, ama $H$'nin hiç sıfırı yoktur. Aralık: $[-1, 0) \cup (0, 1]$ üzerinde $1/x$ fonksiyonu tanım kümesinin her noktasında süreklidir, $-1$'de değeri $-1$, $1$'de değeri $1$'dir ve hiçbir zaman 0 olmaz. $\mathbb{Q}$ üzerinde $x^2 - 2$ örneği, tanım kümesinin gerçek sayıların bir aralığı olması gerektiğini gösterir.

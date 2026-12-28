@@ -1,7 +1,7 @@
 ---
 title: İnvolüsyonlar
 source: content/D11-olympiad-combinatorics/07-bijections/03-bij-involutions.md
-source_hash: "fa62a4b5"
+source_hash: "d5122b6e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ \sum_{x \in X} \varepsilon(x) = \sum_{x \in X, \ \varphi(x) = x} \varepsilon(
 
 ::: proof
 $\varphi(x) \ne x$ olan bir $x$ elemanı alın ve $y = \varphi(x)$ deyin. O zaman $\varphi(y) = x \ne y$ olur, yani $y$ de bir sabit nokta değildir ve $\varphi$, $\{x, y\}$ kümesini kendisine gönderir. Böylece sabit nokta olmayan elemanlar, iki farklı elemandan oluşan ayrık $\{x, \varphi(x)\}$ ikililerine ayrılır. Bir ikilinin iki elemanının işaretleri zıttır, bu yüzden her ikili toplama 0 ekler. Yalnızca sabit noktalar kalır.
+:::
+
+::: lean lem:bij-involution
 :::
 
 Uygulamada involüsyon, bir nesnenin küçük bir özelliğini değiştirir ve işaret, bir büyüklüğün paritesini kaydeder. Asıl iş, özelliği öyle seçmektir ki değişiklik, sayabileceğimiz küçük bir nesne kümesi dışında her zaman yapılabilsin.

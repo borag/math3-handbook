@@ -1,7 +1,7 @@
 ---
 title: Görüntüler ve ters görüntüler
 source: content/F4-formal-mathematics/08-sets-functions-quotients/02-sfq-images.md
-source_hash: "379fedf7"
+source_hash: "a93190ec"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -89,7 +89,10 @@ example (α β : Type) (f : α → β) (s₁ s₂ : Set α) :
     · exact ⟨x, Or.inr hx, rfl⟩
 ```
 
-Madde 5, @exr:sfq-image-laws alıştırmasının konusudur. ∎
+Madde 5, @exr:sfq-image-laws alıştırmasının konusudur.
+:::
+
+::: lean thm:sfq-image-preimage
 :::
 
 Mathlib'de bu maddeler `Set.image_preimage_subset`, `Set.subset_preimage_image`, `Set.preimage_union`, `Set.preimage_inter`, `Set.preimage_compl`, `Set.image_union` ve `Set.image_inter_subset` adlarını taşır. Adlar, Kısım 5.5'in kurallarını izler: ad, önermenin sol tarafını okur ve `subset` bir kapsamayı belirtir.

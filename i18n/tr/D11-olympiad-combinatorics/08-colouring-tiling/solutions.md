@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/D11-olympiad-combinatorics/08-colouring-tiling/solutions.md
-source_hash: "fab670bb"
+source_hash: "b062d997"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -103,7 +103,11 @@ $a$ karo üç koyu hücre, $b$ karo bir koyu hücre kaplasın. Tahtada $3a + b$ 
 :::
 
 ::: solution exr:tile-four-by-n
-Program, $n = 0, \dots, 10$ için $T(4, n) = 1, 1, 5, 11, 36, 95, 281, 781, 2245, 6336, 18\,061$ değerlerini verir. Örneğin $11 + 5 \cdot 5 + 1 - 1 = 36$ ve $6336 + 5 \cdot 2245 + 781 - 281 = 18\,061$. Program ayrıca $T(5, 10) = 185\,921$, $T(6, 6) = 6728$ ve $T(8, 8) = 12\,988\,816$ değerlerini verir. @eq:tile-kasteleyn çarpımı kayan noktayla hesaplanıp yuvarlandığında son iki sayıyı aynı biçimde verir.
+Program, $n = 0, \dots, 10$ için $T(4, n)$'nin şu değerlerini verir:
+
+$$ 1, 1, 5, 11, 36, 95, 281, 781, 2245, 6336, 18061 . $$
+
+Örneğin $11 + 5 \cdot 5 + 1 - 1 = 36$ ve $6336 + 5 \cdot 2245 + 781 - 281 = 18\,061$. Program ayrıca $T(5, 10) = 185\,921$, $T(6, 6) = 6728$ ve $T(8, 8) = 12\,988\,816$ değerlerini verir. @eq:tile-kasteleyn çarpımı kayan noktayla hesaplanıp yuvarlandığında son iki sayıyı aynı biçimde verir.
 :::
 
 ::: solution exr:tile-three-closed

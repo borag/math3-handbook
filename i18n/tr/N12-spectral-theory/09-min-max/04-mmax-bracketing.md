@@ -1,7 +1,7 @@
 ---
 title: "Dirichlet ve Neumann kıskacı"
 source: content/N12-spectral-theory/09-min-max/04-mmax-bracketing.md
-source_hash: "4f700d02"
+source_hash: "e639e861"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$ q_U(u) = \sum_j q_{R_j}(u_j) < \lambda \sum_j \lVert u_j \rVert^2 = \lambda \
 
 *Madde 2.* @cor:mmax-monotone sonucunun 2. maddesi ve @eq:mmax-counting-mu gereğince $N(\lambda, -\Delta_U) \le N(\lambda, -\Delta_W)$'dir. $L \subset Q_W$, $u \in L$, $u \ne 0$ için $q_W(u) < \lambda \lVert u \rVert^2$ olan bir alt uzay olsun. Her $u \in Q_W \subset H^1(W)$'nin kısıtlamaları $u_j = u|_{R_j} \in H^1(R_j)$'dir; $H^1(R_j)$, $-\Delta^N_{R_j}$'nin form tanım kümesidir. Kesimler sıfır ölçülü bir küme olduğundan
 $$ q_W(u) = \int_W |\nabla u|^2 = \sum_j \int_{R_j} |\nabla u_j|^2 . $$
-$P_j$, $-\Delta^N_{R_j}$'nin $E((-\infty, \lambda))$ spektral izdüşümü olsun; rankı $N(\lambda, -\Delta^N_{R_j})$'dir. $\dim L > N_N(\lambda)$ ise $L$ üzerindeki $u \mapsto (P_1 u_1, \ldots, P_m u_m)$ dönüşümünün bir çekirdeği vardır ve onun içindeki bir $u \ne 0$ için, @eq:mmax-form-measure gereğince, her $j$ için $\int_{R_j} |\nabla u_j|^2 \ge \lambda \lVert u_j \rVert^2$'dir. Toplamak $q_W(u) \ge \lambda \lVert u \rVert^2$ verir ve bu olanaksızdır. Demek ki $\dim L \le N_N(\lambda)$'dır ve Glazman lemması gereğince $N(\lambda, -\Delta_W) \le N_N(\lambda)$'dır.
+$P_j$, $-\Delta^N_{R_j}$'nin $E((-\infty, \lambda))$ spektral izdüşümü olsun; rankı $N(\lambda, -\Delta^N_{R_j})$'dir. $\dim L > N_N(\lambda)$ ise $L$ üzerindeki $u \mapsto (P_1 u_1, \ldots, P_m u_m)$ dönüşümünün sıfırdan farklı bir çekirdeği vardır ve onun içindeki bir $u \ne 0$ için, @eq:mmax-form-measure gereğince, her $j$ için $\int_{R_j} |\nabla u_j|^2 \ge \lambda \lVert u_j \rVert^2$'dir. Toplamak $q_W(u) \ge \lambda \lVert u \rVert^2$ verir ve bu olanaksızdır. Demek ki $\dim L \le N_N(\lambda)$'dır ve Glazman lemması gereğince $N(\lambda, -\Delta_W) \le N_N(\lambda)$'dır.
 
 *Madde 3.* Birinci eşitsizlik, $U = R$ ile 1. maddedir. $R$'nin Neumann Laplasyeninin formu, $H^1(R) \supset Q_R$ üzerinde $\int_R |\nabla u|^2$'dir, dolayısıyla formlar anlamında $-\Delta^N_R \le -\Delta_R$'dir ve bu ikincisini verir. Üçüncüsü, $Q_W$ yerine $H^1(R)$ ile, 2. maddenin akıl yürütmesidir.
 :::

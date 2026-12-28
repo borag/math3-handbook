@@ -1,7 +1,7 @@
 ---
 title: Oran ve kök testleri
 source: content/N1-calculus/04-series/04-series-ratio-root.md
-source_hash: "930614ce"
+source_hash: "9c7ad17a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ Her $n$ için $a_n \ge 0$ olsun ve $\sqrt[n]{a_n} \to q$ olsun. $q < 1$ ise $\su
 
 ::: proof
 $q < 1$ ise $q < r < 1$ olacak şekilde bir $r$ seçin. Her $n \ge N$ için $\sqrt[n]{a_n} < r$ olur, yani $a_n < r^n$ olur ve seri, geometrik seriyle karşılaştırma yoluyla yakınsar. $q > 1$ ise her $n \ge N$ için $\sqrt[n]{a_n} > 1$ olur, dolayısıyla $a_n > 1$ olur ve terimler 0'a yakınsamaz. $q = 1$ için $p$-serileri yine iki cevabı da verir: $\sqrt[n]{n} \to 1$ olduğu için (@exr:ser-nth-root-n) $1/n$ ile $1/n^2$ terimlerinin köklerinin ikisi de 1'e yakınsar.
+:::
+
+::: lean prop:ser-root-test
 :::
 
 ::: example ex:ser-root ($n$'inci kuvvetler)

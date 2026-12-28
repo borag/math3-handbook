@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/D1-discrete-mathematics/16-asymptotics/notes.md
-source_hash: "13afb7db"
+source_hash: "5302b9c6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ S. Cook, NP-tamlığı 1971'de tanımladı [@cook1971], L. Levin ise aynı fikri
 
 ## Buradan nereye
 
-C2 Algoritmalar bu bölümün devamıdır. Daha fazla sıralama yöntemini, yığınları ve başka veri yapılarını, en küçük kapsayan ağaçlar ve akışlar gibi çizge algoritmalarını, dinamik programlamayı, P ve NP sınıflarını ve problemler arasındaki indirgemeleri ele alır. N1 Analiz, limitleri genel olarak tanımlar, bir nokta yakınında $o$ ve $O$ sembollerini inceler ve Stirling formülünü ispatlar.
+D12 Algoritmalar bu bölümün devamıdır. Daha fazla sıralama yöntemini, yığınları ve başka veri yapılarını, en küçük kapsayan ağaçlar ve akışlar gibi çizge algoritmalarını, dinamik programlamayı, P ve NP sınıflarını ve problemler arasındaki indirgemeleri ele alır. N1 Analiz, limitleri genel olarak tanımlar, bir nokta yakınında $o$ ve $O$ sembollerini inceler ve Stirling formülünü ispatlar.
 
 ## Başka kitaplar
 

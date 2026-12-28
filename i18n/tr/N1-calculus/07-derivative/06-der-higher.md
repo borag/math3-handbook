@@ -1,7 +1,7 @@
 ---
 title: Yüksek mertebeden türevler
 source: content/N1-calculus/07-derivative/06-der-higher.md
-source_hash: "689f433d"
+source_hash: "bc3ea908"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Bir fonksiyon bir aralıkta türevlenebilir olduğu hâlde türevi sürekli olma
 
 ::: definition def:class-ck ($C^k$ sınıfları)
 $I$ açık bir aralık ve $k \ge 0$ bir tam sayı olsun. $I$ üzerinde tanımlı bir $f$ fonksiyonu, $I$ üzerinde $k$ kez türevlenebilirse ve $f^{(k)}$, $I$ üzerinde sürekliyse $C^k$ sınıfındandır. $C^0$ sınıfı sürekli fonksiyonlardan oluşur. $C^1$ sınıfından bir fonksiyon **sürekli türevlenebilir**dir (continuously differentiable). Her $k$ için $C^k$ sınıfından olan bir fonksiyon $C^\infty$ sınıfındandır, yani **pürüzsüz**dür (smooth).
+:::
+
+::: lean def:class-ck
 :::
 
 $f$, $C^{k+1}$ sınıfındansa $f^{(k)}$ türevlenebilirdir, dolayısıyla @thm:differentiable-continuous gereğince süreklidir. Böylece $f$, $C^k$ sınıfındandır. Aynı teoremle $j < k$ olan her $f^{(j)}$ süreklidir. Sınıflar böylece bir merdiven oluşturur:

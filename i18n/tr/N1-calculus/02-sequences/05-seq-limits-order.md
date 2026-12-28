@@ -1,7 +1,7 @@
 ---
 title: Limitler ve sıralama
 source: content/N1-calculus/02-sequences/05-seq-limits-order.md
-source_hash: "72957c4e"
+source_hash: "10dd2412"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Bir $K$ indisinden itibaren bütün $n$ için $a_n \le b_n \le c_n$ olsun ve $a_
 $\varepsilon > 0$ olsun. Bütün $n \ge N$ için $L - \varepsilon < a_n$ ve $c_n < L + \varepsilon$ olacak biçimde bir $N \ge K$ seçelim. Bu $n$ değerleri için şu sağlanır:
 $$ L - \varepsilon < a_n \le b_n \le c_n < L + \varepsilon , $$
 dolayısıyla $\lvert b_n - L \rvert < \varepsilon$ olur.
+:::
+
+::: lean thm:squeeze
 :::
 
 Teoremin $(b_n)$ dizisinin yakınsadığını da ispatladığına dikkat edin; @prop:limit-preserves-le tek başına bunu bir varsayım olarak isterdi. @fig:seq-squeeze içindeki resim, teoremin $(\sin n)/n$ için nasıl işlediğini gösteriyor.

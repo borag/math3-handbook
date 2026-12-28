@@ -1,7 +1,7 @@
 ---
 title: Fonksiyon serileri ve M-testi
 source: content/N1-calculus/14-function-series/05-fs-m-test.md
-source_hash: "aa05995e"
+source_hash: "d215efb8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $\sum_{k \ge 1} x^k/k^2$ serisi, $|x^k/k^2| \le 1/k^2$ olduğu ve $\sum 1/k^2$ y
 
 ::: definition def:fs-series-of-functions (Fonksiyon serisi)
 Her $k \ge 1$ için $u_k : D \to \mathbb{R}$ olsun. $\sum_{k \ge 1} u_k$ **fonksiyon serisi** (series of functions), kısmi toplamlarının $s_n = u_1 + \cdots + u_n$ dizisidir. $(s_n)$ dizisi $D$ üzerinde noktasal olarak (ya da düzgün olarak) yakınsıyorsa seri de $D$ üzerinde noktasal olarak (ya da düzgün olarak) yakınsar. Toplamı $f = \lim s_n$ limitidir ve $f(x) = \sum_{k=1}^\infty u_k(x)$ biçiminde yazılır.
+:::
+
+::: lean def:fs-series-of-functions
 :::
 
 Bu tanım, @def:series-converges tanımını her noktada yineler ve düzgün yakınsaklığı ekler. @prop:uniform-cauchy içindeki Cauchy ölçütü, yalnızca sayılardan oluşan bir seriye ihtiyaç duyan bir teste dönüşür.
@@ -41,6 +44,9 @@ $u_k$ fonksiyonları $[a, b]$ üzerinde sürekli olsun, $[a, b]$ üzerinde $|u_k
 
 ::: proof
 Her $s_n$ kısmi toplamı @thm:continuity-algebra gereğince süreklidir ve @thm:weierstrass-m-test gereğince $s_n \to f$ yakınsaklığı düzgündür. İntegralin doğrusallığından $\int_a^b s_n = \sum_{k=1}^n \int_a^b u_k$ olduğu için madde 1 @thm:uniform-limit-continuous ve @thm:uniform-limit-integral teoremlerinden çıkar. Madde 2 için, $\sum u_k'$ serisi M-testi ile düzgün yakınsar. Bu yüzden $s_n' = \sum_{k \le n} u_k'$ düzgün yakınsar ve $(s_n(a))$ yakınsar. Gerisini @thm:uniform-limit-derivative verir.
+:::
+
+::: lean cor:fs-termwise
 :::
 
 ::: example ex:fs-m-test (M-testini kullanmak)

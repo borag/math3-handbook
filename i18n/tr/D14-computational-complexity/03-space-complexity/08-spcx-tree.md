@@ -1,7 +1,7 @@
 ---
 title: Az alanda bir ağaç
 source: content/D14-computational-complexity/03-space-complexity/08-spcx-tree.md
-source_hash: "0f8c599e"
+source_hash: "5e65a9f2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Uzun bir ifade bir ağaçtır. Değerini bulmak için parçaların değerlerini 
 ::: definition def:spcx-tree-evaluation (Ağaç değerlendirme problemi) {lean="none: Mathlib has no such trees"}
 $b, d \geq 1$ ve $h \geq 0$ olsun. Köklü bir ağaç alırız; bu ağaçta kökten başlayan her yolun en çok $h$ ayrıtı vardır ve her $u$ köşesinin sabit bir sırayla $d_u \leq d$ çocuğu $u_1, \dots, u_{d_u}$ vardır. Bir $u$ yaprağının bir $v_u \in \{0, 1\}^b$ *değeri* vardır. Diğer her $u$ köşesinin bir $f_u$ fonksiyonu vardır. Bu fonksiyon $d_u$ tane $b$ uzunluğunda kelimeye bağlıdır ve köşenin değeri şudur:
 $$ v_u = f_u(v_{u_1}, \dots, v_{u_{d_u}}) \in \{0, 1\}^b . $$
-Kökün değerini soran probleme [[tree-evaluation-problem|**ağaç değerlendirme problemi**]] (tree evaluation problem) denir.
+Kökün değerini soran probleme **ağaç değerlendirme problemi** (tree evaluation problem) denir.
 :::
 
 Bir köşenin *adı*, kökten ona giden yoldaki çocukların numaralarının listesidir. Ağaç iki yolla verilebilir. Girdinin bir parçası olabilir: her yaprak için bir kelime ve her $f_u$ fonksiyonu için bir tablo verilir. O zaman makine bu verileri girdi şeridinden okur ve saklamaz. Ya da verileri bir makine hesaplar: $u$'nun adından $d_u$'yu ve $u$ bir yapraksa $u$'nun değerini bulur, addan ve $a_1, \dots, a_{d_u}$ kelimelerinden de $f_u(a_1, \dots, a_{d_u})$ değerini bulur. Birinci durum ikincinin özel bir durumudur.
@@ -20,7 +20,7 @@ Alışılmış yöntem ilk çocuğa iner, onun değerini bulur ve saklar, sonra 
 
 ## Kullanımda olan yazmaçlar
 
-$p$ bir asal sayı olsun ve bir yazmaç $\mathbb{F}_p$'nin, yani $p$ modülüne göre sayıların cisminin, bir elemanını tutsun. Bütün yazmaçlarımızın kullanımda olduğunu varsayalım: başka birinin verilerini tutuyorlar. Çalışmamız sırasında onları değiştirebiliriz, ama sonunda her birinde eski içeriği bulunmalıdır. Böyle bir yazmaca, kimyadaki katalizörden esinlenerek, [[catalytic-register|**katalitik yazmaç**]] (catalytic register) deriz; katalizör bir tepkimeye katılır ve sonunda değişmemiş olarak oradadır [@buhrman2014]. Bu ne işe yarar?
+$p$ bir asal sayı olsun ve bir yazmaç $\mathbb{F}_p$'nin, yani $p$ modülüne göre sayıların cisminin, bir elemanını tutsun. Bütün yazmaçlarımızın kullanımda olduğunu varsayalım: başka birinin verilerini tutuyorlar. Çalışmamız sırasında onları değiştirebiliriz, ama sonunda her birinde eski içeriği bulunmalıdır. Böyle bir yazmaca, kimyadaki katalizörden esinlenerek, **katalitik yazmaç** (catalytic register) deriz; katalizör bir tepkimeye katılır ve sonunda değişmemiş olarak oradadır [@buhrman2014]. Bu ne işe yarar?
 
 Bir köşenin iki çocuğundaki değerlerin $a$ ve $b$, yani iki bit, olduğunu varsayalım. $f(a, b)$'yi bir $Z$ yazmacına eklemek istiyoruz. Diğer iki yazmaç $X$ ve $Y$, bilinmeyen $\tau_1$ ve $\tau_2$ sayılarını tutuyor. $a$'yı $X$'e, $b$'yi $Y$'ye ekleriz. Şimdi bunlar $\tau_1 + a$ ve $\tau_2 + b$ tutar ve $\tau_1$ ile $\tau_2$ olmadan kimse buradan $a$ ve $b$'yi okuyamaz. Sonraki lemma bir yol gösterir. Bunu $p - 1$ kez, her seferinde $\tau_1$ ve $\tau_2$'nin başka bir katıyla yaparız ve bilinmeyen kısımlar birbirini götürür.
 

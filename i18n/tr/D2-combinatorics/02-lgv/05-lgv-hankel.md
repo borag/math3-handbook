@@ -1,7 +1,7 @@
 ---
 title: Hankel determinantları
 source: content/D2-combinatorics/02-lgv/05-lgv-hankel.md
-source_hash: "7f42d6bf"
+source_hash: "993de664"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$ \det(1) = 1 , \qquad \det \begin{pmatrix} 1 & 1 \\ 1 & 2 \end{pmatrix} = 1 , 
 
 @def:invol-dyck-path içindeki çizgeyi alın: $y \ge 0$ ve $x + y$ çift olan $(x, y)$ noktaları ile $U = (1, 1)$ ve $D = (1, -1)$ adımları. Her adım $x$'i 1 artırır, bu yüzden çizge döngüsüzdür. $i, j = 0, \dots, n - 1$ için $A_i = (-2i, 0)$ ve $B_j = (2j, 0)$ olsun. $A_i$'den $B_j$'ye giden bir yol, yarı uzunluğu $i + j$ olan ve $2i$ kadar sola kaydırılmış bir Dyck yoludur. Bu yüzden @prop:gf-dyck-count gereğince bunlardan $C_{i+j}$ tane vardır ve yol matrisi Catalan sayılarının Hankel matrisidir.
 
-::: theorem thm:lgv-catalan-hankel (Catalan sayılarının Hankel determinantları)
+::: theorem thm:lgv-catalan-hankel (Catalan sayılarının Hankel determinantları) {lean="none: this library has only the cases n = 1, 2, 3, not a general n"}
 Her $n \ge 1$ için
 $$ \det(C_{i+j})_{i,j=0}^{n-1} = 1 \qquad \text{ve} \qquad \det(C_{i+j+1})_{i,j=0}^{n-1} = 1 . $$
 :::
@@ -35,9 +35,6 @@ $$ \det(C_{i+j})_{i,j=0}^{n-1} = 1 \qquad \text{ve} \qquad \det(C_{i+j+1})_{i,j=
 Yollar kesişmez, bu yüzden $y_0, \dots, y_{n-1}$ olan $n$ yükseklik, $\{0, 2, \dots, 2n - 2\}$ kümesinden alınmış farklı çift sayılardır. Böyle $n$ sayı vardır, bu yüzden her biri bir kez görülür. $2n - 2$ yüksekliğine yalnızca $\min(i, \sigma(i)) = n - 1$ olan bir yol ulaşabilir, dolayısıyla $\sigma(n - 1) = n - 1$ ve $y_{n-1} = 2n - 2$ olur. Sonra $2n - 4$ yüksekliği için $i \ne n - 1$ olmak üzere $\min(i, \sigma(i)) \ge n - 2$ gerekir, dolayısıyla $\sigma(n - 2) = n - 2$ ve $y_{n-2} = 2n - 4$ olur. Bu biçimde aşağı inildiğinde $\sigma = \mathrm{id}$ ve her $i$ için $y_i = 2i$ bulunur.
 
 $(-2i, 0)$ noktasından $(0, 2i)$ noktasına $2i$ adımda giden bir yol yalnızca $U$ adımlarını, $(0, 2i)$ noktasından $(2i, 0)$ noktasına giden bir yol yalnızca $D$ adımlarını kullanmak zorundadır. Demek ki $P_i$, $U^{2i} D^{2i}$ çadırıdır. Çadırlar kesişmez, çünkü $P_i$, apsisi $x$ olan düşey doğru üzerinde $2i - \lvert x \rvert$ yüksekliğindedir. Böylece işareti $+1$ ve ağırlığı 1 olan tek bir kesişmeyen aile vardır ve determinant 1'dir.
-:::
-
-::: lean thm:lgv-catalan-hankel
 :::
 
 @fig:lgv-hankel-dyck içindeki resim, $n = 4$ için çadırlardan oluşan aileyi gösteriyor. Buradaki adımlar E ve N adımları değildir, bu yüzden @lem:lgv-crossing uygulanamaz. Onun yerini $x = 0$ doğrusu üzerindeki yüksekliklerin sayımı alır: $\sigma = \mathrm{id}$ sonucunu ve aileyi tek bir akıl yürütmede verir.

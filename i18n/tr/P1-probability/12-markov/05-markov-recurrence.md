@@ -1,7 +1,7 @@
 ---
 title: Kalıcılık ve geçicilik
 source: content/P1-probability/12-markov/05-markov-recurrence.md
-source_hash: "1ebc89da"
+source_hash: "c96dad93"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $f_i = 1$ ise $i$ durumu **kalıcı durum** (recurrent state) olur, yani $i$'den
 
 Kalıcı bir durum tekrar tekrar ziyaret edilir. Geçici bir durum yalnızca sonlu sayıda ziyaret edilir.
 
-::: proposition prop:markov-returns-geometric (Dönüşlerin sayısı)
+::: proposition prop:markov-returns-geometric (Dönüşlerin sayısı) {lean="none: this library has only the mean number of returns, not its geometric law"}
 $R_i$, $X_n = i$ olan $n \ge 1$ zamanlarının sayısı olsun. O zaman her $k \ge 0$ için $\mathbb{P}_i(R_i \ge k) = f_i^k$ olur. Yani $i$ kalıcıysa $R_i = \infty$ olması 1 olasılıklıdır. $i$ geçiciyse $R_i$ sonludur ve bu 1 olasılıklıdır, ayrıca $\mathbb{P}_i(R_i = k) = f_i^k (1 - f_i)$ olur: dönüş sayısı geometriktir ve beklenen değeri $\frac{f_i}{1 - f_i}$'dir.
 :::
 
@@ -31,9 +31,6 @@ $R_i$, $X_n = i$ olan $n \ge 1$ zamanlarının sayısı olsun. O zaman her $k \g
 $k$ üzerinden tümevarım yaparız; $k = 0$ durumu açıktır. $A_m$, $i$'ye $k$'inci dönüşün $m$ zamanında olması olayı olsun. Bu olay yalnızca $X_0, \dots, X_m$'ye bağlıdır ve $A_m \subset \{X_m = i\}$ olur. $\mathbb{P}_i(A_m) > 0$ olan $A_m$ verildiğinde, @prop:markov-restart gereğince $m$ zamanından sonraki zincir $i$'den başlayan zincirdir. Yani bir kez daha $f_i$ olasılıkla geri döner ve
 $$ \mathbb{P}_i(R_i \ge k + 1) = \sum_m \mathbb{P}_i(A_m) \, f_i = \mathbb{P}_i(R_i \ge k) \, f_i = f_i^{k+1} . $$
 $\{R_i = \infty\}$ olayı, $k$ arttıkça küçülen $\{R_i \ge k\}$ olaylarının kesişimidir. Olasılığın sürekliliğine göre $\mathbb{P}_i(R_i = \infty) = \lim f_i^k$ olur; bu değer $f_i = 1$ için 1, $f_i < 1$ için 0'dır. $f_i < 1$ iken $R_i$'nin dağılımı ve beklenen değeri, $\mathbb{P}_i(R_i = k) = f_i^k - f_i^{k+1}$ eşitliğinden ve kuyruk formülünden (@prop:tail-formula) çıkar: $\mathbb{E}_i[R_i] = \sum_{k \ge 1} f_i^k = \frac{f_i}{1 - f_i}$.
-:::
-
-::: lean prop:markov-returns-geometric
 :::
 
 $f_i$ dönüş olasılığını doğrudan hesaplamak zordur. $P^n(i, i)$ sayıları daha kolaydır ve sıradaki teorem ikisini birbirine bağlar.
@@ -86,11 +83,8 @@ $C$ sonlu kapalı bir sınıf ve $i \in C$ olsun. $i$'den başlayan zincir $C$ i
 
 1921'de Pólya, $\mathbb{Z}^d$ kafesi üzerindeki basit rastgele yürüyüşün başlangıç noktasına dönüp dönmediğini sordu [@polya1921]. $\mathbb{Z}^d$ üzerinde yürüyüş, $2d$ komşudan birine, her biri $\frac{1}{2d}$ olasılıkla gider. Yanıt $d$'ye bağlıdır.
 
-::: theorem thm:polya-recurrence (Pólya teoremi)
+::: theorem thm:polya-recurrence (Pólya teoremi) {lean="none: this library has only the recurrence in dimensions 1 and 2, not the transience in dimension 3"}
 $\mathbb{Z}^d$ üzerindeki basit rastgele yürüyüş $d = 1$ ve $d = 2$ için kalıcı, $d = 3$ için geçicidir.
-:::
-
-::: lean thm:polya-recurrence
 :::
 
 Yürüyüş indirgenemezdir, bu yüzden @prop:markov-recurrence-class gereğince 0 durumunu incelemek yeter. Yürüyüşün periyodu 2'dir, yani tek sayı olan her $n$ için $P^n(0, 0) = 0$ olur. $P^{2n}(0, 0)$ değerlerinin büyüklüğüne ihtiyacımız var.

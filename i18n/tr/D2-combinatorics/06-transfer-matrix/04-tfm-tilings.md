@@ -1,7 +1,7 @@
 ---
 title: Domino döşemeleri
 source: content/D2-combinatorics/06-transfer-matrix/04-tfm-tilings.md
-source_hash: "d5041ff2"
+source_hash: "275fe6ab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,15 +23,12 @@ Satırları $0, 1, \dots, m - 1$ ve sütunları $1, \dots, n$ diye numaralayın.
 
 $j + 1$. sütunun döşenmesi yalnızca ondan önceki kesimin $s$ durumuna bağlıdır. $s$ içindeki satırlar soldan örtülmüştür. Sütunun diğer her karesi, altındaki kareyle birlikte dik duran bir dominoyla ya da sonraki sütuna geçen yatay bir dominoyla örtülür. Durumlar üzerinde bir çizge yapın. $s$ durumundan bir sütunu, sütundan çıkan yatay dominolar $t$ içindeki satırlarda olacak biçimde doldurmanın her yolu için bir $s \to t$ ayrıtı koyun. O zaman tahtanın döşemeleri, 0 durumundan 0 durumuna uzunluğu $n$ olan yürüyüşlerdir.
 
-::: proposition prop:tfm-domino-2n ($2 \times n$ şeridin döşemeleri)
+::: proposition prop:tfm-domino-2n ($2 \times n$ şeridin döşemeleri) {lean="none: this library has only the powers of the transfer matrix, not the number of the tilings"}
 $2 \times n$ bir şeridin domino döşemelerinin sayısı $F_{n+1}$ Fibonacci sayısıdır.
 :::
 
 ::: proof
 0 durumundan bir sütun, 0 durumuna dönen bir dik domino ya da 3 durumuna giden iki yatay dominodur. 3 durumundan sütun doludur ve sonraki durum 0'dır. 1 ve 2 durumlarına 0'dan ulaşılamaz. Yani 0 ve 3 durumları üzerindeki transfer matrisi, @sec:tfm-walks kısmındaki Fibonacci matrisidir ve orada bulduğumuz ters matris gereğince bu matrisin $n$. kuvvetinin $(0, 0)$ elemanı $F_{n+1}$'dir.
-:::
-
-::: lean prop:tfm-domino-2n
 :::
 
 Bu, @exr:rec-domino-strip alıştırmasındaki $d_n$ sayısıdır; burada yürüyüşler olarak bulundu.

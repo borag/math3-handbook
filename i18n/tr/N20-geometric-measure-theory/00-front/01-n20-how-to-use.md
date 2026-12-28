@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/N20-geometric-measure-theory/00-front/01-n20-how-to-use.md
-source_hash: "ccd5b358"
+source_hash: "637c4bc4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün kullandığı, bu kitabın ve önceki kitapların bölümleri.
 4. Kısımlar. Genel bir önerme önce tek bir küme üzerinde görülür. Sonra tanımlar, tam ispatlarıyla teoremler ve daha fazla örnek gelir. Uzun bir ispat, sözcüklerle anlatılan planıyla başlar. “Dikkat” adlı bir kutu, yapılması kolay bir hatayı gösterir.
 5. Algoritmalar. Her bölüm, Go dilinde programlarıyla birlikte algoritmalar verir. Bir Cantor ölçüsünün yoğunluğu, bir resmin çevresi, bir doğrusal programla bulunan en küçük yüzey ve bir çeyrek düzlemde maliyeti en küçük olan eğri bunlara örnektir. Programlar, kitabın kaynağındaki `examples/N20` klasöründedir ve sayılarını kontrol eden testlerle birlikte gelir.
-6. Lean. Lean, bir ispatın her adımını denetleyen bir bilgisayar programıdır. Kütüphanesi Mathlib'de Hausdorff ölçüsü, Besicovitch örtü teoremi ve Rademacher teoremi vardır. Doğrultulabilir kümeler, akımlar ve sonlu çevreli kümeler yoktur, bu yüzden bu kitabın teoremlerinin büyük bölümü hâlâ biçimsel bir ispat bekler. Her bölümde Lean ile bir alıştırma vardır. F1, Bölüm 12 Lean'in nasıl okunacağını öğretir.
+6. Lean. Lean, bir ispatın her adımını denetleyen bir bilgisayar programıdır. Kütüphanesi Mathlib'de Hausdorff ölçüsü, Besicovitch örtü teoremi ve Rademacher teoremi vardır. Doğrultulabilir kümeler, akımlar ve sonlu çevreli kümeler yoktur, bu yüzden bu kitabın teoremlerinin büyük bölümü hâlâ biçimsel bir ispat bekler. Her bölümde Lean ile bir alıştırma vardır. F1, Kısım 1.6'dan başlayarak Lean'in nasıl okunacağını öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: cevapları bölümün sonunda olan kısa sorular.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye gittikleri ve başka kitaplar.
 9. Bir özet.

@@ -1,7 +1,7 @@
 ---
 title: Alt kümeler ve eşitlik
 source: content/F1-proofs/04-sets/02-subsets-and-equality.md
-source_hash: "64dfa15e"
+source_hash: "25c607fe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $A$ ve $B$ birer küme olsun. $A$ kümesinin her elemanı $B$ kümesinin de elemanı ise $A$, $B$'nin bir **alt küme**si (subset) olur ve $A \subseteq B$ yazılır:
 $$ \text{şu değerlerin her biri için: } x, \quad x \in A \implies x \in B . $$
 $A \subseteq B$ ve $A \neq B$ ise $A$, $B$'nin bir **öz alt küme**sidir (proper subset) ve $A \subsetneq B$ yazılır.
+:::
+
+::: lean def:subset
 :::
 
 $A$, $B$ içinde yer alıyor ya da $B$, $A$'yı içeriyor da deriz. $A$, $B$'nin alt kümesi değilse $A \not\subseteq B$ yazarız. İşte bazı alt kümeler. $\{1, 2\} \subseteq \{1, 2, 3\}$ olur ve bu kapsama öz kapsamadır. Çift tam sayılar $\mathbb{Z}$'nin bir alt kümesini oluşturur. $[1, 2]$ aralığı $[0, 3]$ aralığının bir alt kümesidir. @sec:sets-and-elements kısmındaki sayı kümeleri bir zincir oluşturur,
@@ -46,6 +49,9 @@ $A$, $B$ ve $C$ birer küme olsun.
 1. Şunu göstermeliyiz: her $x$ için, $x \in \varnothing$ ise $x \in A$. $x \in \varnothing$ hipotezi her $x$ için yanlıştır. Hipotezi yanlış olan bir koşullu önerme doğrudur (Bölüm 1). Demek ki önerme geçerlidir. Buna boş yere doğru deriz.
 2. $x \in A$ ise $x \in A$.
 3. $x \in A$ olsun. $A \subseteq B$ olduğundan $x \in B$. $B \subseteq C$ olduğundan $x \in C$. Yani $A \subseteq C$.
+:::
+
+::: lean prop:sets-subset-basics
 :::
 
 ::: pitfall pit:sets-in-versus-subset

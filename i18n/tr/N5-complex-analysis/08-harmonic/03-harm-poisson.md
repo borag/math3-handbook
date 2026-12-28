@@ -1,7 +1,7 @@
 ---
 title: Poisson çekirdeği
 source: content/N5-complex-analysis/08-harmonic/03-harm-poisson.md
-source_hash: "62ab3468"
+source_hash: "a1b64df0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $$ \frac{1 + w}{1 - w} = \frac{1 - |w|^2 + w - \bar w}{|1 - w|^2} , \qquad \oper
 Böylece @eq:harm-kernel içindeki iki biçim birbirine eşit olur. $z = re^{i\theta}$ ve $\zeta = e^{it}$ için bu şöyle yazılır:
 $$ P_r(\theta - t) = \operatorname{Re} \frac{\zeta + z}{\zeta - z} = \frac{1 - |z|^2}{|\zeta - z|^2} . $$ {#eq:harm-kernel-complex}
 
-::: proposition prop:harm-kernel-properties (Çekirdeğin özellikleri)
+::: proposition prop:harm-kernel-properties (Çekirdeğin özellikleri) {lean="none: this library has only the bounds of the kernel, not its integral and its limit"}
 $0 \le r < 1$ olsun.
 
 1. $P_r(t) > 0$, $P_r(-t) = P_r(t)$ ve $\frac{1 - r}{1 + r} \le P_r(t) \le \frac{1 + r}{1 - r}$ olur; sınırlara sırasıyla $t = \pi$ ve $t = 0$ noktalarında ulaşılır.
@@ -41,9 +41,6 @@ $0 \le r < 1$ olsun.
 2. Seri $t$'ye göre düzgün yakınsar, bu yüzden terim terim integral alabiliriz. Yalnızca $n = 0$ teriminin integrali sıfırdan farklıdır.
 
 3. $\delta \le |t| \le \pi$ için $1 - 2r\cos t + r^2 = (1 - r)^2 + 2r(1 - \cos t) \ge 2r(1 - \cos \delta)$ olur. Bu yüzden $P_r(t) \le (1 - r^2)/(2r(1 - \cos \delta))$ olur ve bu ifade $0$'a yakınsar.
-:::
-
-::: lean prop:harm-kernel-properties
 :::
 
 @fig:harm-poisson-kernel çekirdeği gösteriyor. $r \to 1$ iken çekirdek ortalamasını $1$ olarak korur ve kütlesini $t = 0$ yakınında toplar. Bu durumda $P_r$ ile alınan integraller $t = 0$ noktasındaki değeri seçer. Sonraki kısmın içeriği budur.

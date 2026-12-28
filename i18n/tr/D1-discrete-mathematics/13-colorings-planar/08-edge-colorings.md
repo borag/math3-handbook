@@ -1,7 +1,7 @@
 ---
 title: Ayrıt boyamaları
 source: content/D1-discrete-mathematics/13-colorings-planar/08-edge-colorings.md
-source_hash: "fac9d0fe"
+source_hash: "30c44567"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,11 +21,8 @@ Derecesi $d$ olan bir köşede $d$ ayrıt $d$ farklı renk ister. Bu yüzden şu
 $$ \chi'(G) \ge \Delta(G) . $$ {#eq:col-index-lower}
 Açgözlü bir yöntem her ayrıtı, iki ucunda kullanılmayan en küçük renkle boyar. Bir ayrıt en çok $2\Delta(G) - 2$ başka ayrıtla uç paylaşır, bu yüzden bu yöntem en çok $2\Delta(G) - 1$ renk kullanır. Gerçek değer alt sınıra çok daha yakındır. V. G. Vizing bunu 1964'te ispatlamıştır.
 
-::: theorem thm:col-vizing (Vizing teoremi)
+::: theorem thm:col-vizing (Vizing teoremi) {lean="none: this library has only the lower bound, not the upper bound of the theorem"}
 Her $G$ çizgesi için $\Delta(G) \le \chi'(G) \le \Delta(G) + 1$ olur.
-:::
-
-::: lean thm:col-vizing
 :::
 
 İspat için bkz. [@west2001, Kısım 7.1]. İki değer de ortaya çıkar. Uzunluğu çift sayı olan bir döngüde $\chi' = 2 = \Delta$ olur. Uzunluğu tek sayı olan bir $C_n$ döngüsünde $\chi' = 3 = \Delta + 1$ olur, çünkü her renk sınıfı $n$ ayrıttan en çok $(n - 1)/2$ tanesini içeren bir eşlemedir, bu yüzden iki sınıf hepsini alamaz.

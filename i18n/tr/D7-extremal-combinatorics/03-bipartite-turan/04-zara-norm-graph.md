@@ -1,7 +1,7 @@
 ---
 title: Norm çizgesi
 source: content/D7-extremal-combinatorics/03-bipartite-turan/04-zara-norm-graph.md
-source_hash: "397298c1"
+source_hash: "2e85689b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $K_{3,3}$ için sınırın mertebesi $n^{5/3}$'tür. Bu mertebenin doğru olduğ
 
 ## $p^2$ elemanlı bir cisim
 
-$p$ bir tek asal olsun. Modulo $p$ sıfırdan farklı bir sayı modulo $p$ bir kare değilse ona [kalan olmayan]{.idx} denir. @prop:srg-squares-mod-p gereğince sıfırdan farklı $\frac{1}{2}(p - 1)$ kare vardır, dolayısıyla $\frac{1}{2}(p - 1)$ tane de kalan olmayan vardır. Kalan olmayan bir $d$'yi sabit tutalım. $\mathbb{F}_p[\sqrt d]$, $x, y \in \mathbb{F}_p$ olmak üzere bütün $X = x + y \sqrt d$ ifadelerinin kümesi olsun. Bunlarla her zamanki gibi hesap yaparız ve $\sqrt d \cdot \sqrt d$ yerine $d$ yazarız. Kuruluş, karmaşık sayılarınkiyle aynıdır; orada $-1$ bir kare değildir. $X$'in [eşlenik]{.idx}i $\bar X = x - y \sqrt d$'dir ve [norm]{.idx}u şudur:
+$p$ bir tek asal olsun. Modulo $p$ sıfırdan farklı bir sayı modulo $p$ bir kare değilse ona [kalan olmayan]{.idx} denir. @prop:srg-squares-mod-p gereğince sıfırdan farklı $\frac{1}{2}(p - 1)$ kare vardır, dolayısıyla $\frac{1}{2}(p - 1)$ tane de kalan olmayan vardır. Kalan olmayan bir $d$'yi sabit tutalım. $\mathbb{F}_p[\sqrt d]$, $x, y \in \mathbb{F}_p$ olmak üzere bütün $X = x + y \sqrt d$ ifadelerinin kümesi olsun. Bunlarla her zamanki gibi hesap yaparız ve $\sqrt d \cdot \sqrt d$ yerine $d$ yazarız. Kuruluş, karmaşık sayıların gerçek sayılardan kuruluşuyla aynıdır; orada $-1$ bir kare değildir. $X$'in [eşlenik]{.idx}i $\bar X = x - y \sqrt d$'dir ve [norm]{.idx}u şudur:
 $$ N(X) = X \bar X = x^2 - d y^2 \in \mathbb{F}_p . $$
 
 ::: lemma lem:zara-norm (Norm)

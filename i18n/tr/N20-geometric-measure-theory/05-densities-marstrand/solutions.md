@@ -1,7 +1,7 @@
 ---
 title: Cevaplar ve çözümler
 source: content/N20-geometric-measure-theory/05-densities-marstrand/solutions.md
-source_hash: "f1d14e73"
+source_hash: "bfa8362e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ reviewed_by: ""
 
 ::: solution exr:mdns-three-radii
 Kütleler $F(\frac19) = \frac14$, $F(\frac29) = \frac14$ ve $F(\frac13) = \frac12$'dir. $9^s = 4$ ve $3^s = 2$ ile şunu elde ederiz:
-$$ q(0, \tfrac19) = \tfrac14 \big( \tfrac92 \big)^s = 2^{-s} = 0.6458 , \quad q(0, \tfrac29) = \tfrac14 \big( \tfrac94 \big)^s = 4^{-s} = 0.4170 , \quad q(0, \tfrac13) = \tfrac12 \big( \tfrac32 \big)^s = 2^{-s} = 0.6458 . $$
+$$ \begin{gathered} q(0, \tfrac19) = \tfrac14 \big( \tfrac92 \big)^s = 2^{-s} = 0.6458 , \quad q(0, \tfrac29) = \tfrac14 \big( \tfrac94 \big)^s = 4^{-s} = 0.4170 , \\ q(0, \tfrac13) = \tfrac12 \big( \tfrac32 \big)^s = 2^{-s} = 0.6458 . \end{gathered} $$
 Bunlar @eq:mdns-extremes ile verilen iki uç değerdir.
 :::
 

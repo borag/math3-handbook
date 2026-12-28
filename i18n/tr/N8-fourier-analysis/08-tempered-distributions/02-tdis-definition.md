@@ -1,7 +1,7 @@
 ---
 title: "Ilımlı distribüsyonlar uzayı"
 source: content/N8-fourier-analysis/08-tempered-distributions/02-tdis-definition.md
-source_hash: "6103a32d"
+source_hash: "e7eb1bf4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Solda: $C_c^\infty$ test fonksiyonları, $e^{-\pi x^2}$ Gauss fonksiyonunu da i�
 Her $\varphi \in \mathcal{S}(\mathbb{R}^n)$ için $g \varphi$ integrallenebilir olan ölçülebilir bir $g$ fonksiyonu şu fonksiyoneli verir:
 $$ T_g(\varphi) = \int_{\mathbb{R}^n} g(x) \, \varphi(x) \, dx . $$ {#eq:tdis-function}
 
-::: proposition prop:tdis-examples (Fonksiyonlar, ölçüler ve esas değer)
+::: proposition prop:tdis-examples (Fonksiyonlar, ölçüler ve esas değer) {lean="none: this library has only the delta and the functions of `L^p`, not the general measures and the principal value"}
 Aşağıdakiler ılımlı distribüsyonlardır.
 
 1. Bir $m$ için $(1 + |x|^2)^{-m} g$ integrallenebilir olan, ölçülebilir bir $g$ için $T_g$. $1 \le p \le \infty$ olmak üzere her $g \in L^p(\mathbb{R}^n)$ böyledir. $T_{g_1} = T_{g_2}$ ise hemen her yerde $g_1 = g_2$'dir.
@@ -63,9 +63,6 @@ Madde 1 ve 2. $\beta = 0$ ile @eq:tdis-weight gereğince $\int |g \varphi| \le C
 $T_{g_1} = T_{g_2}$ ve $g = g_1 - g_2$ olsun. O zaman $g$ her yuvar üzerinde integrallenebilirdir ve her $\varphi \in C_c^\infty(\mathbb{R}^n)$ için $\int g \varphi = 0$'dır. @lem:tdis-dense lemmasındaki gibi bir $\chi$ için, integrallenebilir $f = \chi(\cdot/R) \, g$ fonksiyonu bütün $x$'ler ve her $\rho_\varepsilon$ yumuşatıcısı (@def:lsp-mollifier) için $\int f(y) \, \rho_\varepsilon(x - y) \, dy = 0$ eşitliğini sağlar. Bu evrişimler @prop:lsp-mollify gereğince $L^1$'de $f$'ye yakınsar. Demek ki hemen her yerde $f = 0$'dır ve her $R$ için, yarıçapı $R$ olan yuvar üzerinde hemen her yerde $g = 0$'dır.
 
 Madde 3. $x \ge \varepsilon$ ve $x \le -\varepsilon$ üzerindeki iki integralin toplamı $\int_\varepsilon^\infty \frac{\varphi(x) - \varphi(-x)}{x} \, dx$'tir. Gerçek ve sanal kısımlara uygulanan ortalama değer teoremi gereğince integrandın mutlak değeri en çok $4 \sup |\varphi'|$'dür. $x \ge 1$ için en çok $\frac{2}{x^2} \sup |y \varphi(y)|$'dir. Demek ki limit vardır ve mutlak değeri en çok $4 \sup |\varphi'| + 2 \sup |y \varphi(y)| \le 4 q_1(\varphi)$'dir.
-:::
-
-::: lean prop:tdis-examples
 :::
 
 1\. madde gereğince $T_g$ yerine $g$ yazabiliriz ve bundan sonra böyle yaparız. $\frac1x$ fonksiyonu $0$'ın yakınında integrallenebilir değildir, dolayısıyla onun yerini esas değer alır.

@@ -1,7 +1,7 @@
 ---
 title: Çetele kümeleri ve üstel zaman
 source: content/D14-computational-complexity/02-np-revisited/03-npcr-tally.md
-source_hash: "aea753af"
+source_hash: "d0da550a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 $\mathrm{NP}$ içindeki hangi kümelerin az sayıda kelimesi vardır? Uç durum, her uzunluktan en çok bir kelimesi olan bir kümedir.
 
 ::: definition def:npcr-tally (Çetele kümeleri ve seyrek kümeler) {lean="none: not in Mathlib"}
-Kelimelerinin her biri $1^m$ biçiminde olan bir $U \subseteq \{0, 1\}^*$ kümesine [[tally-set|**çetele kümesi**]] (tally set) denir. Bir $S$ kümesi için öyle bir $p$ polinomu varsa ki her $n$ için $S$ kümesinin uzunluğu en çok $n$ olan en çok $p(n)$ kelimesi bulunsun, $S$ kümesine [[sparse-set|**seyrek küme**]] (sparse set) denir.
+Kelimelerinin her biri $1^m$ biçiminde olan bir $U \subseteq \{0, 1\}^*$ kümesine **çetele kümesi** (tally set) denir. Bir $S$ kümesi için öyle bir $p$ polinomu varsa ki her $n$ için $S$ kümesinin uzunluğu en çok $n$ olan en çok $p(n)$ kelimesi bulunsun, $S$ kümesine **seyrek küme** (sparse set) denir.
 :::
 
 Bir çetele kümesi, $m$ tane çizgiyle yazılan $m$ doğal sayılarının bir kümesidir. Bu sayıların ikili yazımları çok daha kısadır, yaklaşık $\log m$ basamakları vardır. Bu yüzden $1^m$ için polinom zaman, $\operatorname{bin}(m)$ için üstel zamandır. Bu gözlem R. V. Book'a aittir [@book1974].

@@ -1,7 +1,7 @@
 ---
 title: Hiperbolik fonksiyonlar
 source: content/N1-calculus/16-elementary-functions/08-elem-hyperbolic.md
-source_hash: "b09ece76"
+source_hash: "81ba9bd5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,9 +13,15 @@ Sinüs ve kosinüs serileri, exp serisinin tek kısmı ve çift kısmıdır, yal
 $$ \sinh x = \frac{e^x - e^{-x}}{2} = \sum_{k=0}^\infty \frac{x^{2k+1}}{(2k+1)!} = x + \frac{x^3}{6} + \frac{x^5}{120} + \cdots . $$ {#eq:elem-sinh}
 :::
 
+::: lean def:sinh
+:::
+
 ::: definition def:cosh (Hiperbolik kosinüs)
 Şu eşitlikle tanımlanan $\cosh : \mathbb{R} \to \mathbb{R}$ fonksiyonuna **hiperbolik kosinüs** (hyperbolic cosine) denir:
 $$ \cosh x = \frac{e^x + e^{-x}}{2} = \sum_{k=0}^\infty \frac{x^{2k}}{(2k)!} = 1 + \frac{x^2}{2} + \frac{x^4}{24} + \cdots . $$ {#eq:elem-cosh}
+:::
+
+::: lean def:cosh
 :::
 
 Seriler @eq:elem-exp-series eşitliğinden çıkar: $e^x + e^{-x}$ toplamında tek kuvvetler birbirini götürür, çift kuvvetler ikiye katlanır. $e^x - e^{-x}$ farkında ise durum tersidir. Böylece $\cosh$ çifttir, $\sinh$ tektir, $\cosh 0 = 1$ ve $\sinh 0 = 0$ olur. Ayrıca $\cosh x + \sinh x = e^x$ eşitliği vardır.

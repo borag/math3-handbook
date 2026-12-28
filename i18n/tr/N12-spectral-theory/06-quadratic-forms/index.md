@@ -1,12 +1,12 @@
 ---
 title: "Kuadratik formlar ve Friedrichs genişlemesi"
 source: content/N12-spectral-theory/06-quadratic-forms/index.md
-source_hash: "e722710f"
+source_hash: "3dd99146"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Bir davulun modları, $-\Delta$'nın sınırda $u = 0$ olan özfonksiyonlarıdır. Köşesi olan bir bölgede operatörün tanım kümesi $H^2$ değildir, ama $\int |\nabla u|^2$ enerjisini yazmak kolaydır (@fig:qfrm-opening).
+Bir davulun modları, $-\Delta$'nın sınırda $u = 0$ olan özfonksiyonlarıdır. İç köşesi olan bir bölgede operatörün tanım kümesi $H^2$'nin içinde değildir, ama $\int |\nabla u|^2$ enerjisini yazmak kolaydır (@fig:qfrm-opening).
 
 ::: figure fig:qfrm-opening {fig=n12-qfrm-opening width=0.95}
 Üç birim kareden oluşan L biçimli bölge, birinci Dirichlet özfonksiyonunun düzey eğrileriyle. İç köşenin yakınında özfonksiyon $r^{2/3}$ gibi büyür. Birinci özdeğer yaklaşık $9.6397$'dir.

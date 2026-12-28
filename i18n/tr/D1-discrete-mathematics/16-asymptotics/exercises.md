@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D1-discrete-mathematics/16-asymptotics/exercises.md
-source_hash: "04c8b800"
+source_hash: "9c7768b0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -105,6 +105,7 @@ Madde 3 için $d = 1/2$ üssü bir tam sayı değildir; teoremin ispatının yin
 
 ::: exercise exr:asy-growth-proof {level=2}
 @prop:growth-hierarchy önermesini ispatlayın.
+
 1. $c = 1 + h$ yazın ($h > 0$) ve $c^n$'i binom açılımının $\binom{n}{k+1} h^{k+1}$ terimiyle alttan sınırlayın.
 2. $m \ge 2c$ olan bir tam sayı için $c^n / n!$ ile $(1/2)^{n-m}$'yi karşılaştırın.
 3. $m = \lfloor \log_2 n \rfloor$ alın ve madde 1'i $c = 2$ ile kullanın.
@@ -118,6 +119,7 @@ Sonra listedeki her fonksiyonun kendinden öncekinden daha hızlı büyüdüğü
 
 ::: exercise exr:asy-dijkstra-invariant {level=2}
 @thm:dijkstra-correct teoreminin ispatını tamamlayın.
+
 1. $u$ köşesinin $F$ kümesine eklendiği turdan sonra (I3) değişmezinin doğru olduğunu gösterin. $s$ köşesinden $v$ köşesine giden en kısa bir $(F \cup \{u\})$-yürüyüşü $W$ alın ve $W$ üzerinde $v$'den önceki köşeye bakın.
 2. Döngü durduğunda her $v$ köşesi için $D(v) = d_w(s, v)$ olduğunu ve $v$'den $P$ boyunca geriye giden yürüyüşün $s$'ye ulaştığını ve en kısa bir yol verdiğini gösterin.
 :::

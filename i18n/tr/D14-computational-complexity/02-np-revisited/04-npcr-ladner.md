@@ -1,12 +1,12 @@
 ---
 title: Ladner teoremi
 source: content/D14-computational-complexity/02-np-revisited/04-npcr-ladner.md
-source_hash: "ec36db30"
+source_hash: "0c763140"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-$\mathrm{P} \neq \mathrm{NP}$ olsun. $\mathrm{NP}$'de olup ne $\mathrm{P}$'de olan ne de NP-tam olan bir kümeye [[np-intermediate|**NP-ara küme**]] (NP-intermediate set) denir. R. E. Ladner 1975'te böyle kümelerin var olduğunu ispatladı [@ladner1975].
+$\mathrm{P} \neq \mathrm{NP}$ olsun. $\mathrm{NP}$'de olup ne $\mathrm{P}$'de olan ne de NP-tam olan bir kümeye **NP-ara küme** (NP-intermediate set) denir. R. E. Ladner 1975'te böyle kümelerin var olduğunu ispatladı [@ladner1975].
 
 Dolgu, bir kümenin ne kadar zor olduğunu değiştirebilir. $n$ harfli her formülün arkasına $2^n$ tane bir yazarsak, bütün atamaları denemeye yetecek kadar zaman olur ve doldurulmuş küme $\mathrm{P}$'dedir. Yalnızca $n^5$ tane bir yazarsak, doldurulmuş küme hâlâ NP-tamdır. Bu ikisinin arasında, kümenin ikisi de olmadığı bir dolgu miktarı istiyoruz. Bir fonksiyon bu miktarı, küme kurulurken kümeye bakarak bulur.
 
@@ -14,7 +14,7 @@ Dolgu, bir kümenin ne kadar zor olduğunu değiştirebilir. $n$ harfli her form
 $\mathrm{P} \neq \mathrm{NP}$ ise bir NP-ara küme vardır.
 :::
 
-Bu teoreme [[ladner-theorem|**Ladner teoremi**]] (Ladner's theorem) denir. İspat için $n = |\varphi| \geq 1$ harfli her $\varphi$ formülünü $n^{H(n)}$ tane bir ile doldururuz:
+Bu teoreme **Ladner teoremi** (Ladner's theorem) denir. İspat için $n = |\varphi| \geq 1$ harfli her $\varphi$ formülünü $n^{H(n)}$ tane bir ile doldururuz:
 $$ S = \{ \varphi \, 0 \, 1^{n^{H(n)}} : \varphi \in \mathrm{SAT}, \ |\varphi| = n \} . $$ {#eq:npcr-ladner-set}
 $H(n)$ aynı kaldığı sürece dolgu polinomdur. $H$ büyüdüğünde dolgu her polinomu aşar. $H$ fonksiyonu, @prop:tihi-clocked-list içindeki $P_1, P_2, \dots$ makinelerini izler; bu makineler tam olarak $\mathrm{P}$'deki kümelere karar verir. Sıradaki makine $S$ üzerinde bir hata yaptığı her seferde $H$, $1$ artar.
 

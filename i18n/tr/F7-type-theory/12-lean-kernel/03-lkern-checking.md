@@ -1,7 +1,7 @@
 ---
 title: "Çıkarım, indirgeme ve tanımsal eşitlik"
 source: content/F7-type-theory/12-lean-kernel/03-lkern-checking.md
-source_hash: "2f7a33bd"
+source_hash: "624ba6fa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Adım 3'te bir özyineleyicinin ana öncülü önce zayıf baş normal biçime g
 
 ## Tanımsal eşitlik
 
-::: definition def:lkern-defeq (Lean'in tanımsal eşitlik denetimi)
+::: definition def:lkern-defeq (Lean'in tanımsal eşitlik denetimi) {lean="none: this library has only seven examples of equations that hold by rfl, not the check itself"}
 Çekirdek $t \equiv s$ ifadesine, bir cevap veren ilk adımla karar verir:
 
 1. hızlı bir test: aynı ifade, ya da iki sıra, iki λ-terimi, iki Π-tipi veya iki literal, parça parça karşılaştırılır;
@@ -49,9 +49,6 @@ Adım 3'te bir özyineleyicinin ana öncülü önce zayıf baş normal biçime g
 9. yapılar için η (@prop:lkern-eta-structure);
 10. bir dizgi literalini açın ve karşılaştırın;
 11. $t$'nin tipi alanı olmayan bir yapıysa, tipler eşit olduğunda evet cevabını verin.
-:::
-
-::: lean def:lkern-defeq
 :::
 
 Bunlar, Lean 4.36.0'ın `type_checker.cpp` dosyasındaki `is_def_eq_core` fonksiyonunun adımlarıdır ve sırası da aynıdır. Adım 2, `decide` yoludur: ispat terimi `Eq.refl true` ifadesine `decide p = true` tipini verir ve adım 2, `decide p` ifadesini sonuna kadar hesaplar. Adım 1, 3 ve 5-8, @alg:cic-defeq algoritmasının işini daha hızlı yapar. Adım 4, 9 ve 11 yenidir: bunlar hiçbir indirgemenin vermediği eşitliklerdir. Lean'de bunların hepsi `rfl` ile gösterilir:

@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/D2-combinatorics/00-front/01-d2-how-to-use.md
-source_hash: "b5651ceb"
+source_hash: "468fb03d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Her bölümün kısımları aynıdır.
 
 Bazı kısımlar, “Bağlantı: N1” gibi başka bir kitabın işaretini taşır. Bu Bağlantı kısımları, N1 Analiz kitabındaki analizi ya da P1 Olasılık kitabındaki olasılığı kullanır; bu kitabın onlara ihtiyacı yoktur. Seriler karmaşık ya da gerçek bir değişkenin fonksiyonları olduğunda bir sonucun nereye vardığını gösterirler. Bölüm 11'de bunlardan üç tane vardır: yakınsaklık yarıçapı, eyer noktası ve tekillikler için. Bölüm 12'de rastgele ağaçlar üzerine bir tane vardır. Bir Bağlantı kısmını atlayabilirsiniz; işareti olmayan hiçbir kısım ona dayanmaz.
 
-Bu kitapta Lean kodu içeren kutu yoktur. Teoremlerinin birçoğu, serinin Lean kütüphanesinde Lean ile de ispatlanmıştır; Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. F1, Bölüm 12 Lean okumayı öğretir.
+Bu kitabın birçok ifadesinin ardından “Lean'de” adlı kutular gelir. Böyle bir kutu, ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Kitabın teoremlerinin birçoğu, serinin Lean kütüphanesinde Lean ile de ispatlanmıştır; Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. F1, Kısım 1.6'dan başlayarak Lean okumayı öğretir.
 
 ## Nasıl okunmalı
 

@@ -1,7 +1,7 @@
 ---
 title: Arşimet özelliği ve rasyonel sayıların yoğunluğu
 source: content/N1-calculus/01-real-numbers/04-archimedean.md
-source_hash: "51115b75"
+source_hash: "0782242a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Her $\varepsilon > 0$ için $1/n < \varepsilon$ olan bir $n \ge 1$ doğal sayıs
 @thm:reals-archimedean, $n > 1/\varepsilon$ olan bir $n$ verir ve $1/\varepsilon > 0$ olduğu için $n \ge 1$ olur. @prop:reals-order-rules içindeki madde 5 $n > 1/\varepsilon$ eşitsizliğini $1/n < \varepsilon$ eşitsizliğine çevirir. $m \ge n$ için $1/m \le 1/n < \varepsilon$ olur.
 :::
 
+::: lean cor:reals-one-over-n
+:::
+
 $\varepsilon = 0.003$ için $n > 1/0.003 = 333.3$ gerekir, bu yüzden $n = 334$ işe yarar, daha büyük her $n$ de işe yarar. Bu sonuç, @ex:reals-sup-examples içindeki madde 2'yi tamamlar: $\sup \{1 - 1/n\} = 1$.
 
 ## Tam kısımlar
@@ -42,6 +45,9 @@ $\varepsilon = 0.003$ için $n > 1/0.003 = 333.3$ gerekir, bu yüzden $n = 334$ 
 ::: definition def:reals-integer-part (Tam kısım)
 Bir $x$ gerçek sayısı için $k \le x$ olan en büyük $k$ tam sayısına $x$'in **tam kısım** (integer part) değeri denir. Bunu $\lfloor x \rfloor$ diye yazarız. Bu sayı, şu eşitsizliği sağlayan tek bir tam sayıdır:
 $$ \lfloor x \rfloor \le x < \lfloor x \rfloor + 1 . $$
+:::
+
+::: lean def:reals-integer-part
 :::
 
 Yani $\lfloor 2.7 \rfloor = 2$, $\lfloor 5 \rfloor = 5$ ve $\lfloor -2.7 \rfloor = -3$. Sayı doğrusunda $\lfloor x \rfloor$, $x$'i içeren birim aralığın sol ucundaki tam sayıdır.
@@ -56,6 +62,9 @@ Rasyonel sayıların boşlukları vardır ama $\mathbb{R}$ içinde her yerdedirl
 $x < y$ olan her $x, y$ gerçek sayısı için $x < d < y$ olan bir $d \in D$ varsa, $\mathbb{R}$'nin $D$ alt kümesine $\mathbb{R}$ içinde **yoğun** (dense) denir.
 :::
 
+::: lean def:reals-dense
+:::
+
 ::: theorem thm:reals-rationals-dense (Rasyonel sayıların yoğunluğu)
 $\mathbb{Q}$ kümesi $\mathbb{R}$ içinde yoğundur: $x < y$ olan her $x, y$ gerçek sayısı için $x < q < y$ olan bir $q$ rasyonel sayısı vardır.
 :::
@@ -64,6 +73,9 @@ $\mathbb{Q}$ kümesi $\mathbb{R}$ içinde yoğundur: $x < y$ olan her $x, y$ ger
 Fikir, $1/n$ adımlı ve $y - x$ boşluğundan daha ince bir ızgaradır. @cor:reals-one-over-n gereğince $1/n < y - x$ olan bir $n \ge 1$ vardır, yani $nx + 1 < ny$ olur. $m = \lfloor nx \rfloor + 1$ olsun. O zaman $m - 1 \le nx < m$ olur, dolayısıyla
 $$ nx < m \le nx + 1 < ny . $$
 $n$'ye bölelim: $x < m/n < y$. Demek ki $q = m/n$ işe yarar.
+:::
+
+::: lean thm:reals-rationals-dense
 :::
 
 @fig:reals-rational-between ispatı çizer. $m/n$ ızgara noktaları birbirinden $1/n$ uzaklıktadır, $x$'ten $y$'ye olan boşluk $1/n$'den uzundur, bu yüzden bir ızgara noktası bu boşluğu atlayamaz.

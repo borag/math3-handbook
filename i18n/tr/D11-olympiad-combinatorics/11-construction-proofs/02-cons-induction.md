@@ -1,7 +1,7 @@
 ---
 title: Tümevarımsal yapılar
 source: content/D11-olympiad-combinatorics/11-construction-proofs/02-cons-induction.md
-source_hash: "0235446f"
+source_hash: "01d1f620"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $d$ uzunluğundaki bütün ikili kelimeleri, her kelime bir sonrakinden tam olar
 
 ::: definition def:cons-gray (Yansıtılmış Gray kodu)
 Yansıtılmış Gray kodu $G_d$, $d$ uzunluğundaki ikili kelimelerin bir listesidir. $G_1$ listesi $0, 1$'dir. $d \ge 1$ için $G_{d+1}$ listesi, $G_d$ listesinin her kelimesinin önüne 0 konmuş hâlinin ardından, $G_d$ listesinin ters sırayla ve her kelimesinin önüne 1 konmuş hâlinin gelmesiyle oluşur.
+:::
+
+::: lean def:cons-gray
 :::
 
 Böylece $G_2$ listesi $00, 01, 11, 10$, $G_3$ listesi $000, 001, 011, 010, 110, 111, 101, 100$ olur. @fig:cons-gray listeleri ve $G_3$'ün küp üzerinde oluşturduğu döngüyü gösteriyor.
@@ -53,6 +56,9 @@ Kodun kısa bir formülü vardır ve @exr:cons-gray-formula bunu ispatlar. $t$'n
 
 ::: definition def:cons-de-bruijn (De Bruijn dizisi)
 $k \ge 1$ olsun. $k$ mertebeden bir de Bruijn dizisi, $i = 1, \dots, 2^k$ için $b_i b_{i+1} \dots b_{i+k-1}$ biçimindeki $2^k$ kelimenin hepsi farklı olacak biçimde seçilmiş $b_1, b_2, \dots, b_{2^k}$ bit dizisidir. İndisler $2^k$ modülünde alınır, yani dizi bir çember çevresinde okunur.
+:::
+
+::: lean def:cons-de-bruijn
 :::
 
 Bitleri tek tek denemek yavaştır ve erken yapılan bir seçim sonu tıkayabilir. Çizgede $k$ uzunluğundaki her kelime için bir ok vardır ve bir Euler devresi her oku bir kez kullanır.

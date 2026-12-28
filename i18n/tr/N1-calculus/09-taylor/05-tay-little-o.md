@@ -1,7 +1,7 @@
 ---
 title: Küçük o ve Peano kalanı
 source: content/N1-calculus/09-taylor/05-tay-little-o.md
-source_hash: "85a3c1c3"
+source_hash: "f04fac20"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ reviewed_by: ""
 $f$ ve $g$ bir $D$ kümesi üzerinde tanımlı olsun ve $a$, @def:function-limit içindeki gibi, $r > 0$ olan her $(a - r, a + r)$ aralığı $D$'nin $a$'dan farklı bir noktasını içerecek biçimde bir nokta olsun. Her $\varepsilon > 0$ için, şu koşulu sağlayan bir $\delta > 0$ varsa, $x \to a$ iken $f$, $g$'nin **küçük o**'sudur (little o) deriz ve $f(x) = o(g(x))$ yazarız:
 $$ |f(x)| \le \varepsilon\, |g(x)| \quad \text{şu koşulu sağlayan her } x \in D \text{ için: } 0 < |x - a| < \delta . $$
 $0 < |x - a| < \delta$ olan her $x \in D$ için $|f(x)| \le C |g(x)|$ olacak biçimde $C > 0$ ve $\delta > 0$ varsa, $x \to a$ iken $f$, $g$'nin **büyük O**'sudur (big O) deriz ve $f(x) = O(g(x))$ yazarız.
+:::
+
+::: lean def:little-o-at-point
 :::
 
 $a$ yakınında $x \ne a$ için $g(x) \ne 0$ ise, $f(x) = o(g(x))$ ifadesi $x \to a$ iken $f(x)/g(x) \to 0$ demektir. $f(x) = O(g(x))$ ifadesi ise $f/g$'nin $a$ yakınında sınırlı olduğunu söyler. $o(g(x))$ belirli tek bir fonksiyon değildir. Buradaki $=$ işareti “şu türdendir” demenin kısa bir yoludur. $f(x) - h(x) = o(g(x))$ olduğunda $f(x) = h(x) + o(g(x))$ yazarız. Bu gösterimde, @prop:linear-approximation gereğince, $f$ ancak ve ancak $f(x) = f(a) + f'(a)(x - a) + o(x - a)$ ise $a$'da türevlenebilirdir.
@@ -54,6 +57,9 @@ $$ |R_n(x)| \le \varepsilon |\xi - a|^{n-1} |x - a| \le \varepsilon |x - a|^n . 
 Böylece $R_n(x) = o\big((x - a)^n\big)$ olur.
 :::
 
+::: lean thm:taylor-peano
+:::
+
 Peano biçimi, verilen bir $x$ için bir sınır vermez. Yalnızca $x \to a$ iken $R_n(x)$'in 0'a ne kadar hızlı yakınsadığını söyler. Karşılığında daha azını ister: $n = 2$ için $f'$ fonksiyonunun yalnızca $a$'da türevlenebilir olması yeter.
 
 $f$'ye $o\big((x - a)^n\big)$ mertebesine kadar yaklaşan polinom, Taylor polinomudur. Bu, Taylor polinomlarını türev almadan bulmamızı sağlar.
@@ -66,6 +72,9 @@ $p$ ve $q$, derecesi en çok $n$ olan polinomlar olsun ve $x \to a$ iken $p(x) -
 $p(x) - q(x) = \sum_{k=0}^{n} c_k (x - a)^k$ yazın ve en az bir $c_k \ne 0$ olduğunu varsayın. $m$, $c_k \ne 0$ olan en küçük $k$ olsun. O zaman $x \to a$ iken şu geçerlidir:
 $$ \frac{p(x) - q(x)}{(x - a)^m} = c_m + c_{m+1}(x - a) + \dots + c_n (x - a)^{n-m} \to c_m \ne 0 $$
 Ama sol taraf $(x - a)^{n-m} \big(p(x) - q(x)\big)/(x - a)^n$ ifadesidir ve bu 0'a yakınsar. Bu bir çelişkidir, dolayısıyla $p = q$ olur. İkinci ifade için, @thm:taylor-peano ve @prop:tay-o-rules gereğince $p - T_n = (f - T_n) - (f - p) = o\big((x - a)^n\big)$ olur.
+:::
+
+::: lean prop:taylor-uniqueness
 :::
 
 ::: example ex:tay-uniqueness (Türevsiz Taylor polinomları)

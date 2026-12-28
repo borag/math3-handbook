@@ -1,7 +1,7 @@
 ---
 title: Hiperbolik kümeler
 source: content/N10-dynamical-systems/09-horseshoe/03-hors-hyperbolic-sets.md
-source_hash: "4c1d6532"
+source_hash: "3f168aec"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,7 @@ $f$, $\mathbb{R}^n$ içindeki açık bir $U$ kümesinden açık bir küme üzeri
 
 ::: definition def:hors-hyperbolic-set (Hiperbolik küme)
 $f(\Lambda) = \Lambda$ olan kompakt bir $\Lambda \subset U$ kümesi verilsin. $C \ge 1$ ve $0 < \lambda < 1$ sabitleri ve her $p \in \Lambda$ için aşağıdakileri sağlayan bir $\mathbb{R}^n = E^s_p \oplus E^u_p$ ayrışımı varsa $\Lambda$ kümesine $f$'nin bir **hiperbolik küme**si (hyperbolic set) denir:
+
 1. $Df(p) E^s_p = E^s_{f(p)}$ ve $Df(p) E^u_p = E^u_{f(p)}$,
 2. $v \in E^s_p$ ve $n \ge 0$ için $\lVert Df^n(p) v \rVert \le C \lambda^n \lVert v \rVert$,
 3. $v \in E^u_p$ ve $n \ge 0$ için $\lVert Df^{-n}(p) v \rVert \le C \lambda^n \lVert v \rVert$.
@@ -25,6 +26,7 @@ At nalında $\Lambda$'nın her noktasındaki türev, elemanları $\pm 3$ ve $\pm
 
 ::: theorem thm:hors-hyperbolic (Hiperbolik kümenin ayrışımı)
 $\Lambda$, $f$'nin bir hiperbolik kümesi olsun.
+
 1. Her $p \in \Lambda$ için $E^s_p$, $n \to \infty$ iken $Df^n(p) v$'nin sınırlı kaldığı $v$ vektörlerinin kümesidir. $E^u_p$ ise $Df^{-n}(p) v$'nin sınırlı kaldığı vektörlerin kümesidir. Özel olarak ayrışım tektir.
 2. $E^s_p$ ve $E^u_p$ alt uzayları $p \in \Lambda$ noktasına sürekli olarak bağlıdır.
 3. Öyle bir $K$ sabiti vardır ki $v = v_s + v_u$, $v_s \in E^s_p$, $v_u \in E^u_p$ ve $p \in \Lambda$ olduğunda her zaman $\lVert v_s \rVert \le K \lVert v \rVert$ ve $\lVert v_u \rVert \le K \lVert v \rVert$ olur.

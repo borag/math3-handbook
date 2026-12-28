@@ -1,7 +1,7 @@
 ---
 title: Bir permütasyonun paritesi
 source: content/D11-olympiad-combinatorics/02-invariants/05-ivt-permutations.md
-source_hash: "fb2d0d53"
+source_hash: "b450399a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ $2\,5\,3\,6\,1\,4$ listesinde 5 ile 1 bileşenlerini takas etmek $2\,1\,3\,6\,5\
 
 ::: corollary cor:ivt-swap-count (Takas sayısının paritesi sabittir)
 Bir $p$ permütasyonu bir yolla $k$ takasın, başka bir yolla $l$ takasın çarpımı olarak yazılıyorsa $k \equiv l \equiv \operatorname{inv}(p) \pmod 2$ olur.
+:::
+
+::: lean cor:ivt-swap-count
 :::
 
 $\operatorname{inv}(p)$ çiftse permütasyon çifttir, değilse tektir. Doğrusal cebirdeki permütasyon işareti, çift için $+1$, tek için $-1$, bu sonuca dayanır. [[cycle-decomposition|Devir ayrışımı]] açısından, uzunluğu $m$ olan bir devir $m - 1$ takasın çarpımıdır. Bu yüzden sabit noktalar dahil $c$ devri olan $n$ nesnelik bir permütasyon, $n - c$ takasın çarpımıdır.

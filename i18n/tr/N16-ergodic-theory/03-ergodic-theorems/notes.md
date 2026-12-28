@@ -1,7 +1,7 @@
 ---
 title: "Notlar ve tarihçe"
 source: content/N16-ergodic-theory/03-ergodic-theorems/notes.md
-source_hash: "f8c47ef8"
+source_hash: "0f63eb5f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Bourgain, $p > 1$ olmak üzere $f \in L^p$ için $\frac1N \sum_{n<N} f(T^{n^2}x)
 
 ## Buradan nereye
 
-Bölüm 4 ortalamaların yerine terimlerin kendilerini koyar ve karıştırmayı sorar. Bölüm 6, @thm:bkh-birkhoff teoremini sürekli kesirlere uygular; Bölüm 8 entropiyi @lem:bkh-fekete ile tanımlar. Bölüm 10 bir sistemi ergodik parçalara keser ve Bölüm 11, $T$'nin birkaç kuvveti üzerinden ortalamaları inceler. Oseledets teoremi N27'dedir ve Bourgain'in teoremi N37'nin konusudur.
+Bölüm 4 ortalamaların yerine terimlerin kendilerini koyar ve karıştırmayı sorar. Bölüm 6, @thm:bkh-birkhoff teoremini sürekli kesirlere uygular; Bölüm 8 entropiyi @lem:bkh-fekete ile tanımlar. Bölüm 10 bir sistemi ergodik parçalara keser ve Bölüm 11, $T$'nin birkaç kuvveti üzerinden ortalamaları inceler. Oseledets teoremi planlanan N42 cildindedir ve Bourgain'in teoremi N37'nin konusudur.
 
 @cor:bkh-strong-law ispatı, P3'ün Bölüm 4 ve 11'indekilerden sonra bu el kitabındaki üçüncü ispattır. N13'ün Bölüm 1'indeki doğan güneş lemmasının resmi @fig:bkh-maximal içindekiyle aynıdır.
 

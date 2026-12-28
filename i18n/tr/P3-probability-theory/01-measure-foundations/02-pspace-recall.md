@@ -1,7 +1,7 @@
 ---
 title: Olasılık uzaylarına bir bakış
 source: content/P3-probability-theory/01-measure-foundations/02-pspace-recall.md
-source_hash: "4dc964ba"
+source_hash: "dc74e1b0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $M \subseteq N$ ve $M' \subseteq N'$ olmak üzere $A \cup M = A' \cup M'$ ise $A
 $\bar{\mathbb{P}}$-sıfır bir $A \cup M$ kümesi için $\mathbb{P}(A) = 0$'dır, bu yüzden küme sıfır olasılıklı $A \cup N$ olayının içinde kalır ve alt kümeleri $\mathcal{N}$ içindedir. $\mathbb{P}$'nin her $\mathbb{Q}$ genişlemesi için $\mathbb{P}(A) \le \mathbb{Q}(A \cup M) \le \mathbb{P}(A \cup N) = \mathbb{P}(A)$ olur. Bu, madde 3'ü ispatlar.
 :::
 
+::: lean prop:pspace-complete
+:::
+
 $[0, 1]$ aralığının Borel kümelerinin $\lambda$ altındaki tamlaması, Lebesgue ölçülebilir kümelerin σ-cebiridir. Cildin büyük bölümü tam olabilen ya da olmayabilen bir uzayda çalışır. Bir olay ile tamlamadaki karşılığı bir sıfır kümeyle farklı olduğundan sonuçlar değişmez. Bölüm 13 bir kez tam bir uzaya ihtiyaç duyar ve bunu orada belirtir.
 
 ## π-λ teoremi
@@ -62,6 +65,9 @@ $\mu$ ve $\nu$, $(E, \mathcal{E})$ ölçülebilir uzayı üzerinde olasılıklar
 $\mathcal{L} = \{ A \in \mathcal{E} : \mu(A) = \nu(A) \}$ olsun. $\mathcal{L}$, $E$'yi içerir, çünkü ikisinin de kütlesi $1$'dir. $A \subseteq B$ kümeleri $\mathcal{L}$ içindeyse $\mu(B \setminus A) = \mu(B) - \mu(A) = \nu(B) - \nu(A) = \nu(B \setminus A)$ olur. $A_1 \subseteq A_2 \subseteq \cdots$ kümeleri $\mathcal{L}$ içindeyse süreklilikten $\mu(\bigcup A_k) = \lim \mu(A_k) = \lim \nu(A_k) = \nu(\bigcup A_k)$ olur. Böylece $\mathcal{L}$, $\mathcal{P}$'yi içeren bir λ-sistemidir ve π-λ teoremine göre $\sigma(\mathcal{P}) = \mathcal{E}$'yi içerir.
 
 Madde 1 için, $(-\infty, x]$ yarı doğruları ve $\emptyset$ bir π-sistemi oluşturur. Bunlar $\mathbb{R}$'nin Borel kümelerini üretir: $(a, b] = (-\infty, b] \setminus (-\infty, a]$ elde edilir, $(a, b)$ açık aralığı $(a, b - \frac1k]$ kümelerinin birleşimidir ve her açık küme, uçları rasyonel olan açık aralıkların sayılabilir birleşimidir. Madde 2, $(-\infty, x_1] \times \cdots \times (-\infty, x_n]$ kümeleriyle aynıdır; bu kümeler her koordinatta daha küçük $x_i$ alınarak kesişim altında kapalıdır. Madde 3 için, @eq:pspace-cylinder içindeki silindirler ve $\emptyset$ bir π-sistemi oluşturur, çünkü iki silindir ayrıktır ya da biri ötekinin içindedir, ve tanım gereği çarpım σ-cebirini üretirler.
+:::
+
+::: lean thm:pspace-law-unique
 :::
 
 İspat ölçülerin kütlesinin $1$ olduğunu kullanmaz, yalnızca ölçülerin sonlu olduğunu ve $E$ üzerinde aynı değeri aldığını kullanır. @exr:pspace-intervals, $(a, b]$ aralıklarıyla yazılan biçimi ister.

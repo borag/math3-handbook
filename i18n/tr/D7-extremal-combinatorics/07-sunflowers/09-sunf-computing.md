@@ -1,7 +1,7 @@
 ---
 title: Hesaplama
 source: content/D7-extremal-combinatorics/07-sunflowers/09-sunf-computing.md
-source_hash: "a360429f"
+source_hash: "1f4ec99d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ $r = 3$ olsun ve programa $23$, $12$, $34$, $56$ ikililerini bu sırayla verin. 
 
 ## En büyük aileler
 
-Küçük taban kümeleri için bir program, ayçiçeği içermeyen en büyük aileleri bulabilir. Program kümeleri birbiri ardına ele alır ve her birinin ailede olup olmadığına karar verir. Yeni küme bir ayçiçeğini tamamlıyorsa ya da kalan kümeler rekoru geçemiyorsa geri döner.
+Küçük taban kümeleri için bir program, ayçiçeği içermeyen en büyük aileleri bulabilir. Program kümeleri birbiri ardına ele alır ve her birinin ailede olup olmadığına karar verir. Yeni küme bir ayçiçeğini tamamlıyorsa ya da kalan kümeler rekora ulaşamıyorsa geri döner.
 
 ```go file=examples/D7/sunflowers/sunflowers.go region=largest
 var fam []Set

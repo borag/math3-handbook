@@ -1,7 +1,7 @@
 ---
 title: Konumlar ve kazanmak
 source: content/D11-olympiad-combinatorics/12-games/01-cgt-positions.md
-source_hash: "6157f0df"
+source_hash: "25b1c4e0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bir **kombinatoryal oyun** (combinatorial game), bir konumlar kümesine ve bir b
 Her konumda iki oyuncunun da seçenekleri aynıysa oyun bir **tarafsız oyun**dur (impartial game). Hamle yapamayan oyuncunun, yani uç konumdaki oyuncunun kaybettiği kurala **normal oyun** (normal play) kuralı denir.
 :::
 
+::: lean def:cgt-impartial
+:::
+
 Bu anlamdaki bir oyun, @def:ivt-state-graph içindeki gibi bir [[state-graph|durum çizgesi]]dir. Her konumdan her seçeneğine bir ok gider. Hiçbir oyunun bir konumu iki kez ziyaret etmemesi koşulu, okların döngü oluşturmadığını söyler. Yani her oyun biter ve uzunluğu en çok konum sayısı kadardır.
 
 @fig:cgt-opening içindeki yığın bir tarafsız oyundur. Konumları $0, 1, \dots, n$ yığınlarıdır, $k$ konumunun seçenekleri 0 ya da daha büyük olmaları koşuluyla $k - 1$ ve $k - 2$'dir ve tek uç konum 0'dır. Satrançta ve XOX oyununda iki oyuncunun taşları farklıdır, bu yüzden bu oyunlar tarafsız değildir. Bunlar taraflı oyunlardır. Bu bölümdeki teorinin büyük kısmı normal oyun altındaki tarafsız oyunlar hakkındadır, ama Kısım 2 ve 3 bazı taraflı oyunları da ele alır.
@@ -24,6 +27,9 @@ Tarafsız bir oyunda iki oyuncunun hamleleri aynı olduğu için, bir konumun so
 
 ::: definition def:cgt-p-position (P-konumu ve N-konumu)
 $x$, normal oyun altındaki bir tarafsız oyunun konumu olsun. Son hamleyi yapan önceki oyuncu $x$ konumundan kazanmayı zorlayabiliyorsa $x$ bir **P-konumu**dur (P-position). Şimdi hamle yapması gereken sonraki oyuncu $x$ konumundan kazanmayı zorlayabiliyorsa $x$ bir **N-konumu**dur (N-position).
+:::
+
+::: lean def:cgt-p-position
 :::
 
 Kazanmayı zorlamak, bir stratejiye sahip olmak demektir: her turda bir hamle seçen ve diğer oyuncu ne yaparsa yapsın, kurala uyan her oyunun kazançla bittiği bir kural. Tanım, her konumun bu iki türden biri olduğunu söylemez. Sıradaki teorem bunu ispatlar.

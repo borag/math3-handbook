@@ -1,7 +1,7 @@
 ---
 title: Standart limitler
 source: content/N1-calculus/02-sequences/06-seq-standard-limits.md
-source_hash: "66acd7e0"
+source_hash: "f2962ae6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ $$ c = (1 + h_n)^n \ge 1 + n h_n , \qquad \text{yani} \qquad 0 < h_n \le \frac{c
 Sıkıştırma teoremiyle $h_n \to 0$ olur, dolayısıyla $\sqrt[n]{c} = 1 + h_n \to 1$. $0 < c < 1$ ise $1/c > 1$ olur ve @thm:limit-algebra, madde 4 gereğince $\sqrt[n]{c} = 1/\sqrt[n]{1/c} \to 1/1 = 1$ bulunur.
 :::
 
+::: lean prop:seq-root-of-constant
+:::
+
 $c = 1000$ için sınır $\sqrt[n]{1000} \le 1 + 999/n$ der ve bu zayıf bir sınırdır; gerçekte $\sqrt[10]{1000} \approx 1.995$ ve $\sqrt[100]{1000} \approx 1.072$.
 
 ::: proposition prop:seq-nth-root-n ($n$'nin $n$. dereceden kökü)
@@ -63,6 +66,9 @@ $\sqrt[n]{n} \to 1$.
 $n \ge 2$ için $\sqrt[n]{n} > 1$ olduğundan $h_n > 0$ olmak üzere $\sqrt[n]{n} = 1 + h_n$ yazılabilir. Bernoulli eşitsizliği yalnızca $h_n \le (n - 1)/n$ verir ve bu 0'a yakınsamaz. Binom teoreminden bir terim daha kullanırız. Açılımın bütün terimleri pozitiftir, bu yüzden şu sağlanır:
 $$ n = (1 + h_n)^n \ge 1 + n h_n + \binom{n}{2} h_n^2 > \frac{n (n - 1)}{2} h_n^2 . $$
 $n(n - 1)/2$'ye bölün: $h_n^2 < 2/(n - 1)$, yani $0 < h_n < \sqrt{2/(n - 1)}$. Sağ taraf, $1/\sqrt{n}$ gibi 0'a yakınsar, dolayısıyla sıkıştırma teoremiyle $h_n \to 0$ olur.
+:::
+
+::: lean prop:seq-nth-root-n
 :::
 
 @fig:seq-nth-root-n içindeki dizi yavaş azalır: $\sqrt[50]{50} \approx 1.081$ ve $\sqrt[1000]{1000} \approx 1.0069$. @exr:seq-nth-root-amgm, aritmetik ve geometrik ortalamalar eşitsizliğiyle ikinci bir ispat verir.
@@ -85,6 +91,9 @@ $$ r^n = (1 + h)^n \ge \binom{n}{k + 1} h^{k+1} = \frac{n (n - 1) \cdots (n - k)
 $n \ge 2k$ için $j \le k$ olan $k + 1$ tane $n - j$ çarpanının her biri en az $n/2$'dir, dolayısıyla $r^n \ge (n/2)^{k+1} h^{k+1} / (k + 1)!$ olur. Buradan şu elde edilir:
 $$ 0 < \frac{n^k}{r^n} \le \frac{2^{k+1} (k + 1)!}{h^{k+1}} \cdot \frac{1}{n} , $$
 yani sağ taraf bir sabit ile $1/n$'nin çarpımıdır. Sıkıştırma teoremi $n^k / r^n \to 0$ sonucunu verir.
+:::
+
+::: lean prop:seq-power-over-exp
 :::
 
 İlk terimler yanıltabilir. $n^2 / 2^n$ için terimler $0.5, 1, 1.125, 1, 0.78, \dots$ olur; $n = 10$ iken terim yaklaşık $0.098$, $n = 20$ iken yaklaşık $0.00038$'dir. $n^{10}/1.1^n$ için terimler uzun süre büyür: üstel ifade kazanmadan önce en büyük terim $n = 105$ civarındadır ve yaklaşık $7.3 \times 10^{15}$'tir.

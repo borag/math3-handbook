@@ -1,7 +1,7 @@
 ---
 title: "Hesaplama"
 source: content/N13-harmonic-analysis/03-hilbert-transform/09-hht-computing.md
-source_hash: "2dfe83de"
+source_hash: "57a51797"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Dış sınırlar doğrudur: $x \ge b_n + D$ için her $x - b_i$ farkı en az $D$
 
 ::: example ex:hht-level-set (Üç aralık)
 Ölçüsü $1$ olan $E = [0, 0.25] \cup [0.5, 0.75] \cup [2, 2.5]$ ve $\alpha = \frac12$ için program şu aralıkları bulur:
-$$ (-0.1387, 0.0734), \ (0.2306, 0.2709), \ (0.4636, 0.5322), \ (0.7028, 0.8167), \ (1.9126, 2.0666), \ (2.3945, 2.6749) . $$
+$$ \begin{aligned} &(-0.1387, 0.0734), \ (0.2306, 0.2709), \ (0.4636, 0.5322), \\ &(0.7028, 0.8167), \ (1.9126, 2.0666), \ (2.3945, 2.6749) . \end{aligned} $$
 Toplam uzunlukları, tek bir aralıktaki gibi, $0.86907$'dir. En çok yedi aralığın yirmi rastgele birleşimi ve $\alpha = 0.1, 0.5, 1, 2$ için ölçü, en çok $10^{-9}$ hatayla @eq:hht-stein-weiss ile uyuşur. $E$'nin içindeki ve dışındaki parçalar @ex:hht-law ile uyuşur.
 :::
 

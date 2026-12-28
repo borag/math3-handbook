@@ -1,7 +1,7 @@
 ---
 title: Süreklilik
 source: content/N1-calculus/05-continuity/04-cont-continuity.md
-source_hash: "20967959"
+source_hash: "79745aa8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $$ |f(x) - f(a)| < \varepsilon \quad\text{şu koşulu sağlayan her } x \in D \t
 $f$ fonksiyonu $a$ noktasında sürekli değilse $a$ noktasında süreksizdir ve $a$, $f$'nin bir süreksizlik noktasıdır.
 :::
 
+::: lean def:continuous-at
+:::
+
 @def:function-limit ile bu tanım arasında iki fark vardır: $a$ noktası $D$ içinde olmalıdır ve $L$ yerine $f(a)$ gelir. $a$, $D$'nin bir noktasıysa ve $D$'nin başka noktaları ona istenildiği kadar yakınsa iki tanım örtüşür: $f$ ancak ve ancak $\lim_{x \to a} f(x) = f(a)$ ise $a$ noktasında süreklidir. En çok kullandığımız biçim budur. $D = \{1, 2, 3\}$ içindeki $a = 1$ gibi, $a$ noktasının yakınında $D$'nin başka noktası yoksa, küçük bir $\delta$ yalnızca $x = a$ noktasını bırakır ve her $f$ fonksiyonu $a$ noktasında süreklidir.
 
 ::: definition def:continuous-on (Bir küme üzerinde süreklilik)
 $f : D \to \mathbb{R}$ ve $S \subseteq D$ olsun. $f$ fonksiyonu $S$ kümesinin her noktasında sürekliyse $S$ üzerinde süreklidir. Tanım kümesinin her noktasında sürekli olan bir fonksiyona **sürekli fonksiyon** (continuous function) denir.
+:::
+
+::: lean def:continuous-on
 :::
 
 @thm:sequential-criterion ile süreklilik dizilerle ilgili bir önermeye dönüşür ve çoğu ispatta onu böyle kullanırız.
@@ -45,12 +51,18 @@ $f$ ve $g$, $a \in D$ noktasında sürekli olsun. O zaman $f + g$, her $c$ sayı
 $D$ içinde $x_n \to a$ olsun. @cor:cont-sequential gereğince $f(x_n) \to f(a)$ ve $g(x_n) \to g(a)$ olur. O zaman @thm:limit-algebra $f(x_n) + g(x_n) \to f(a) + g(a)$ verir, $cf$ ve $fg$ için de aynısı geçerlidir; böylece @cor:cont-sequential sürekliliği verir. $f/g$ için tanım kümesi, $g(x) \ne 0$ olan $x \in D$ noktalarının kümesidir. Bu kümedeki bir dizi için $g(x_n) \to g(a) \ne 0$ olduğundan $f(x_n)/g(x_n) \to f(a)/g(a)$ olur.
 :::
 
+::: lean thm:continuity-algebra
+:::
+
 ::: proposition prop:polynomials-continuous (Polinomlar süreklidir)
 Her $p(x) = c_0 + c_1 x + \dots + c_k x^k$ polinomu $\mathbb{R}$ üzerinde süreklidir. $p$ ve $q$ polinomlarıyla yazılan her $p/q$ rasyonel fonksiyonu, $q(a) \ne 0$ olan her $a$ noktasında süreklidir.
 :::
 
 ::: proof
 Sabit bir fonksiyon süreklidir; her $\delta$ işe yarar. $x \mapsto x$ fonksiyonu süreklidir; $\delta = \varepsilon$ işe yarar. @thm:continuity-algebra ve $j$ üzerinden tümevarımla, her $x^j = x \cdot x^{j - 1}$ kuvveti süreklidir, dolayısıyla her $c_j x^j$ süreklidir ve toplamları da süreklidir. $p/q$ ile ilgili önerme, @thm:continuity-algebra teoreminin oranla ilgili kısmıdır.
+:::
+
+::: lean prop:polynomials-continuous
 :::
 
 Bazı fonksiyonlar $x$'ten dört işlemle kurulmaz. Onlar için tanıma döneriz.
@@ -76,6 +88,9 @@ Her $x \in D$ için $g(x) \in E$ olacak biçimde $g : D \to \mathbb{R}$ ve $f : 
 $\varepsilon > 0$ olsun. $f$, $b$ noktasında sürekli olduğundan, $|y - b| < \eta$ olan her $y \in E$ için $|f(y) - f(b)| < \varepsilon$ olacak biçimde bir $\eta > 0$ vardır. $g$, $a$ noktasında sürekli olduğundan, bunu $\varepsilon$ yerine $\eta$ ile uygularsak $|x - a| < \delta$ olan her $x \in D$ için $|g(x) - b| < \eta$ olacak biçimde bir $\delta > 0$ vardır. Böyle bir $x$ için $y = g(x)$ alın: o zaman $y \in E$ ve $|y - b| < \eta$ olduğundan $|f(g(x)) - f(g(a))| < \varepsilon$ olur.
 :::
 
+::: lean thm:composition-continuous
+:::
+
 Örneğin $\sqrt{1 + x^2}$ fonksiyonu $\mathbb{R}$ üzerinde süreklidir: pozitif değerli bir polinomun kareköküdür. Aynı biçimde her $p$ polinomu için $|p(x)|$ süreklidir. Süreklilik bir değerin işaretini noktanın yakınında da korur ve Bölüm 6, ara değer teoreminin ispatında bu olguyu kullanır.
 
 ::: proposition prop:cont-sign (Sürekli fonksiyonlar bir noktanın yakınında işaretlerini korur)
@@ -84,6 +99,9 @@ $f$, $a$ noktasında sürekli ve $f(a) > 0$ olsun. O zaman $|x - a| < \delta$ ol
 
 ::: proof
 @def:continuous-at koşulunu $\varepsilon = f(a)/2$ ile uygulayın. $|x - a| < \delta$ için $f(x) > f(a) - \varepsilon = f(a)/2$ elde ederiz.
+:::
+
+::: lean prop:cont-sign
 :::
 
 ::: pitfall pit:cont-limit-of-composition

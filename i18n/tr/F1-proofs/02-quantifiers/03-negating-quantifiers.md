@@ -1,7 +1,7 @@
 ---
 title: Niceleyicili önermelerin değillenmesi
 source: content/F1-proofs/02-quantifiers/03-negating-quantifiers.md
-source_hash: "141e327c"
+source_hash: "abe50b58"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $P(x)$, bir $D$ tanım kümesi üzerinde bir yüklem olsun. O zaman $\neg \, \ex
 
 ::: proof
 $\exists x \, P(x)$ önermesi, ancak ve ancak $P(a)$ doğru olacak şekilde $D$'de hiçbir $a$ nesnesi bulunmadığında yanlıştır. Bu durum, ancak ve ancak her $a$ için $P(a)$ yanlış olduğunda, yani her $a$ için $\neg P(a)$ doğru olduğunda gerçekleşir. Bu da $\forall x \, \neg P(x)$ önermesinin anlamıdır.
+:::
+
+::: lean prop:negate-exists
 :::
 
 1, 2, 3 tanım kümesinde bu iki önerme, @prop:de-morgan-logic içindeki De Morgan yasalarıdır:

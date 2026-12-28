@@ -1,7 +1,7 @@
 ---
 title: "Alt toplamsal diziler"
 source: content/N16-ergodic-theory/03-ergodic-theorems/07-bkh-kingman.md
-source_hash: "6379502e"
+source_hash: "8637b4b7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ Bütün $M^{(n)}$ matrislerinin determinantı $\pm 1$'dir, dolayısıyla $\lVert
 @ex:bkh-fibonacci örneğindeki matrislerin beş rastgele çarpımı için $\frac1n \log \lVert M^{(n)} \rVert$ sayıları; $n$ logaritmik ölçektedir. Kesikli çizgi $\lambda = 0.12397\ldots$'dir.
 :::
 
-Sabit tutulan tek bir $v$ için $M^{(n)}(x) v$ vektörleri nasıl büyür? Bu, çarpımın bütün üslerini bulan Oseledets teoreminin sorusudur. N27 cildi onu ispatlar.
+Sabit tutulan tek bir $v$ için $M^{(n)}(x) v$ vektörleri nasıl büyür? Bu, çarpımın bütün üslerini bulan Oseledets teoreminin sorusudur. Onu, pürüzsüz ergodik teori üzerine planlanan N42 cildi ispatlar.
 
 ::: check chk:bkh-kingman
 1. $a_n = \sqrt n$ olsun. Dizi alt toplamsal mıdır? $\frac{a_n}{n}$'nin limiti nedir?

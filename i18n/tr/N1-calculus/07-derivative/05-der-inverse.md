@@ -1,7 +1,7 @@
 ---
 title: Ters fonksiyonun türevi
 source: content/N1-calculus/07-derivative/05-der-inverse.md
-source_hash: "b9f30897"
+source_hash: "75dae06e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ Her rasyonel $r$ sayısı için $x^r$ fonksiyonu $(0, \infty)$ üzerinde türevl
 $r = p/q$ yazın; $p$ ve $q \ge 1$ tam sayıdır. $p \ge 1$ için $f(u) = u^p$ ve $u = \sqrt[q]{x}$ ile zincir kuralı şunu verir:
 $$ (x^{p/q})' = p \big(\sqrt[q]{x}\big)^{p - 1} \cdot \frac1q \, x^{\frac1q - 1} = \frac pq \, x^{\frac{p - 1}{q} + \frac1q - 1} = \frac pq \, x^{\frac pq - 1} . $$
 $p = 0$ için iki taraf da 0'dır. $p < 0$ için $1/x^{-r}$ ifadesine bölüm kuralını uygulamak $-(-r)x^{-r - 1}/x^{-2r} = r x^{r - 1}$ verir.
+:::
+
+::: lean cor:der-rational-power
 :::
 
 Böylece $(x^r)' = r x^{r - 1}$ kuvvet kuralı, $(0, \infty)$ üzerinde her rasyonel $r$ için geçerlidir. Bölüm 16, her gerçek $r$ için $x^r$ ifadesini tanımlar ve aynı kuralı ispatlar.

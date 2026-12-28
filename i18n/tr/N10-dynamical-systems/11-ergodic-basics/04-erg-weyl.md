@@ -1,7 +1,7 @@
 ---
 title: Eşit dağılım
 source: content/N10-dynamical-systems/11-ergodic-basics/04-erg-weyl.md
-source_hash: "0423902b"
+source_hash: "8591c3ee"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,7 @@ Gerçek bir dizinin kesir kısımları eşit dağılımlı ise dizi $1$ modülü
 
 ::: theorem thm:erg-weyl (Weyl ölçütü)
 $[0, 1)$ içindeki $x_1, x_2, \ldots$ dizisi için aşağıdakiler denktir.
+
 1. Dizi eşit dağılımlıdır.
 2. Her $\varphi \in C(\mathbb{S})$ için $\frac1N \sum_{n=1}^N \varphi(x_n) \to \int_0^1 \varphi \, dx$.
 3. Her $k \ne 0$ tam sayısı için $\frac1N \sum_{n=1}^N e^{2\pi i k x_n} \to 0$.

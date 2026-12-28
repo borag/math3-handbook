@@ -1,7 +1,7 @@
 ---
 title: Sonsuza ıraksamak
 source: content/N1-calculus/02-sequences/07-seq-infinity.md
-source_hash: "66c009a9"
+source_hash: "a12ed0ea"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $n = 1$ ile 20 arasında üç ıraksak dizi. (a) $(-1)^n$ sınırlıdır ve limi
 
 ::: definition def:tends-to-infinity (Sonsuza ıraksamak)
 Her $M \in \mathbb{R}$ için, bütün $n \ge N$ değerlerinde $a_n > M$ olacak biçimde bir $N$ varsa, $(a_n)$ dizisi **sonsuza ıraksar** (tends to infinity). Bunu $a_n \to \infty$ ya da $\lim_{n \to \infty} a_n = \infty$ diye yazarız. $-a_n \to \infty$ ise dizi $-\infty$'a ıraksar.
+:::
+
+::: lean def:tends-to-infinity
 :::
 
 Tanım, @def:sequence-limit ile aynı biçimdedir. $\lvert a_n - L \rvert < \varepsilon$ bandı $a_n > M$ yarı doğrusuna dönüşür ve meydan okuyan artık bir $\varepsilon$ genişliği yerine bir $M$ yüksekliği seçer. Sonsuza ıraksayan bir dizi sınırsızdır, bu yüzden @prop:convergent-bounded gereğince ıraksar. $\lim a_n = \infty$ gösterimi $\infty$'u bir gerçek sayı yapmaz; yalnızca ıraksamanın hangi türden olduğunu kısaca söyler.
@@ -59,6 +62,9 @@ $a_n \to \infty$ olsun.
 1. Bütün $n$ için $b_n \ge K$ olsun. $M$ verildiğinde, $n \ge N$ için $a_n > M - K$ olmasını sağlayan bir $N$ alın. O zaman $n \ge N$ için $a_n + b_n > M$ olur. Yakınsak bir dizi sınırlıdır (@prop:convergent-bounded) ve sonsuza ıraksayan bir dizinin 0'ın altında yalnızca sonlu sayıda terimi vardır, bu yüzden her iki durumda da $(b_n)$ alttan sınırlıdır.
 2. $M > 0$ verildiğinde, $n \ge N$ için $a_n > M/c$ olmasını sağlayan bir $N \ge N_0$ alın. O zaman $a_n b_n > (M/c) c = M$ olur. $b_n \to b > 0$ ise $\varepsilon = b/2$ alın; bir $N_0$ indisinden itibaren $b_n > b/2 = c$ olur.
 3. $M$ verildiğinde, $(a_n)$ için işe yarayan $N$ aynı zamanda $(b_n)$ için de işe yarar.
+:::
+
+::: lean prop:seq-infinity-rules
 :::
 
 $\infty - \infty$ için ya da $0 \cdot \infty$ için bir kural yoktur. $a_n = n$ ile $(n + c) - n = c$, $n^2 - n$ ve $n - n^2$ farklarından ilki $c$'ye yakınsar, öbür ikisi sırasıyla sonsuza ve $-\infty$'a ıraksar. $(1/n) \cdot n^2$, $(1/n^2) \cdot n$ ve $(c/n) \cdot n$ çarpımlarından ilki sonsuza ıraksar, öbür ikisi sırasıyla 0'a ve $c$'ye yakınsar. Bu tür biçimlere belirsiz biçimler denir: parçaların limitleri sonucun limitini belirlemez.

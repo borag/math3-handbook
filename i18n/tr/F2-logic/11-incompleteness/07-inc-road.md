@@ -1,7 +1,7 @@
 ---
 title: Teoremlerin sınırları ve yolun devamı
 source: content/F2-logic/11-incompleteness/07-inc-road.md
-source_hash: "9f1c4e7e"
+source_hash: "2d97c4d9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,10 +43,14 @@ Madde 2, Church teoreminin (@thm:henk-church) $\mathcal{L}_A$ dili için biçimi
 Bu bölümün iki sonucu ispatsız verilmiştir: temsil edilebilirlik teoremi (@prop:inc-representability) ve türetilebilirlik koşulları (@prop:inc-derivability-conditions). İkisi de program kavramının kesin bir tanımını ister. F5 Hesaplanabilirlik bu tanımı verir ve @fig:inc-road parçaların nasıl birleştiğini gösterir.
 
 ::: figure fig:inc-road {fig=f2-inc-road width=0.95}
-Bu bölümün sonuçları. Kesikli kenarlı kutular burada ispatsız verilir ve F5'te ispatlanır: temsil edilebilirlik ve türetilebilirlik koşulları. Öbür kutular bu bölümde, bunlardan, @sec:inc-numbering içindeki kodlamadan ve @sec:inc-beta içindeki $\beta$ fonksiyonundan ispatlanır.
+Bu bölümün sonuçları. Kesikli kenarlı kutular burada ispatsız verilir. Bunlar, F5'in ispatladığı temsil edilebilirlik ile F5'in birincisini ispatladığı türetilebilirlik koşullarıdır. Öbür kutular bu bölümde, bunlardan, @sec:inc-numbering içindeki kodlamadan ve @sec:inc-beta içindeki $\beta$ fonksiyonundan ispatlanır.
 :::
 
-F5 hesaplanabilir fonksiyonları makinelerle ve özyinelemeyle birkaç biçimde tanımlar ve tanımların uyuştuğunu ispatlar. Bir kümenin ancak ve ancak hem kendisi hem de tümleyeni listelenebilir ise karar verilebilir olduğunu ispatlar. Duran programların kümesinin listelenebilir ama karar verilebilir olmadığını da ispatlar. @prop:inc-representability önermesini @sec:inc-beta içindeki $\beta$ fonksiyonuyla ispatlar. F8 Model Teorisi, $\neg G_{\mathsf{PA}}$'nın doğru olduğu ve $\mathrm{Prov}_{\mathsf{PA}}$ yüklemi için tanığın standart olmayan bir sayı olduğu, $\mathsf{PA}$'nın standart olmayan modellerine döner. F13 İspat Teorisi, $\mathsf{PA}$'nın gücünü ölçer ve yukarıda anlatıldığı gibi $\mathrm{Con}_{\mathsf{PA}}$'yı ispatlar.
+F5 hesaplanabilir fonksiyonları makinelerle ve özyinelemeyle birkaç biçimde tanımlar ve tanımların uyuştuğunu ispatlar. Bir kümenin ancak ve ancak hem kendisi hem de tümleyeni listelenebilir ise karar verilebilir olduğunu ispatlar. Duran programların kümesinin listelenebilir ama karar verilebilir olmadığını da ispatlar. @prop:inc-representability önermesini @sec:inc-beta içindeki $\beta$ fonksiyonuyla ispatlar.
+
+Türetilebilirlik koşullarından D1'i F5 ispatlar. D2 ve D3'ün arkasındaki fikirleri açıklar ve bunların ispatları için literatüre gönderme yapar [@hilbertbernays1939; @smith2013]. F13 İspat Teorisi'nin Bölüm 1'i, üç koşulun hepsini $\mathsf{PA}$'dan daha zayıf bir teori olan ilkel özyinelemeli aritmetik için ispatlar.
+
+F8 Model Teorisi, $\neg G_{\mathsf{PA}}$'nın doğru olduğu ve $\mathrm{Prov}_{\mathsf{PA}}$ yüklemi için tanığın standart olmayan bir sayı olduğu, $\mathsf{PA}$'nın standart olmayan modellerine döner. F13 İspat Teorisi, $\mathsf{PA}$'nın gücünü ölçer ve yukarıda anlatıldığı gibi $\mathrm{Con}_{\mathsf{PA}}$'yı ispatlar.
 
 ::: check chk:inc-road
 1. Presburger aritmetiğinin aksiyomlar kümesi karar verilebilirdir ve teori tutarlıdır. @thm:inc-first içindeki hangi hipotez ona uymaz?

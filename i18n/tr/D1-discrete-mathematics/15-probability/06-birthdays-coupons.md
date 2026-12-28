@@ -1,7 +1,7 @@
 ---
 title: Denemeler, doğum günleri ve kuponlar
 source: content/D1-discrete-mathematics/15-probability/06-birthdays-coupons.md
-source_hash: "36eb918b"
+source_hash: "3a1a1252"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -92,16 +92,13 @@ return false
 
 Bir kahvaltılık gevreğin her kutusunda $n$ çeşit kupondan biri bulunur. Her çeşidin olasılığı $1/n$'dir ve kutular birbirinden bağımsızdır. Bütün $n$ çeşidi toplamak için ortalama kaç kutu almanız gerekir? Bu kutu sayısı $T$ olsun. $n$'inci harmonik sayıyı $H_n = 1 + \frac{1}{2} + \dots + \frac{1}{n}$ ile gösteririz.
 
-::: proposition prop:coupon-collector (Kupon toplayıcı)
+::: proposition prop:coupon-collector (Kupon toplayıcı) {lean="none: Lean adds only the means of the n waiting times, since the space of infinite runs of boxes and the random variable T are not built"}
 Kutuların beklenen sayısı $\mathbb{E}[T] = n H_n$'dir.
 :::
 
 ::: proof
 Kutuları aşamalara bölün. $i = 0, 1, \dots, n - 1$ için $i$ numaralı aşama, elinizde $i$ çeşit olduğunda başlar ve yeni bir çeşit getiren kutuyla biter. $T_i$, $i$ numaralı aşamadaki kutu sayısı olsun, böylece $T = T_0 + T_1 + \dots + T_{n-1}$ olur. $i$ numaralı aşamada her kutu, önceki kutulardan bağımsız olarak $(n - i)/n$ olasılıkla yeni bir çeşit getirir. Dolayısıyla $T_i$, bu olasılıklı bir başarı için bekleme süresidir ve beklenen değeri $n/(n - i)$'dir. Doğrusallıktan şu çıkar:
 $$ \mathbb{E}[T] = \sum_{i=0}^{n-1} \frac{n}{n - i} = n \Bigl(\frac{1}{n} + \frac{1}{n - 1} + \dots + \frac{1}{1}\Bigr) = n H_n . $$
-:::
-
-::: lean prop:coupon-collector
 :::
 
 Yavaş olanlar son aşamalardır: son çeşit tek başına ortalama $n$ kutu gerektirir. Bölüm 16, $H_n$'nin $\ln n$ ile $\ln n + 1$ arasında kaldığını gösterir, dolayısıyla $\mathbb{E}[T]$, $n \ln n$'ye yakındır. $n = 50$ çeşit için $\mathbb{E}[T] = 50 H_{50} \approx 225$ olur. @fig:coupon-collector içindeki resim formülü bir simülasyonla karşılaştırıyor.

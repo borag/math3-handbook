@@ -1,7 +1,7 @@
 ---
 title: İki değişkenli normal dağılım
 source: content/P1-probability/07-joint-distributions/07-jd-bivariate-normal.md
-source_hash: "ee2a2e10"
+source_hash: "17c7e96d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,13 +33,13 @@ $-1 < \rho < 1$ ve $s = \sqrt{1 - \rho^2}$ olsun.
 :::
 
 ::: proof
-1. @eq:jd-complete-square ifadesini $2s^2 = 2(1 - \rho^2)$ ile bölün: $f_\rho$'nun üssü $-\frac{x^2}{2} - \frac{(y - \rho x)^2}{2s^2}$ olur. $\frac{1}{2\pi s}$ sabiti $\frac{1}{\sqrt{2\pi}} \cdot \frac{1}{s\sqrt{2\pi}}$'dir. Bu, çarpımı verir. Sabit bir $x$ için $w = (y - \rho x)/s$ dönüşümü $\int \frac1s \varphi(\frac{y - \rho x}{s}) \, dy = \int \varphi(w) \, dw = 1$ sonucunu verir.
+*Madde 1.* @eq:jd-complete-square ifadesini $2s^2 = 2(1 - \rho^2)$ ile bölün: $f_\rho$'nun üssü $-\frac{x^2}{2} - \frac{(y - \rho x)^2}{2s^2}$ olur. $\frac{1}{2\pi s}$ sabiti $\frac{1}{\sqrt{2\pi}} \cdot \frac{1}{s\sqrt{2\pi}}$'dir. Bu, çarpımı verir. Sabit bir $x$ için $w = (y - \rho x)/s$ dönüşümü $\int \frac1s \varphi(\frac{y - \rho x}{s}) \, dy = \int \varphi(w) \, dw = 1$ sonucunu verir.
 
-3. $Y' = \rho Z_1 + s Z_2$ olsun. Sabit bir $z$ için $w = (v - \rho z)/s$ ile $\mathbb{P}(\rho z + s Z_2 \le y) = \int_{-\infty}^{(y - \rho z)/s} \varphi(w) \, dw = \int_{-\infty}^{y} \frac1s \varphi(\frac{v - \rho z}{s}) \, dv$ olur. $Z_2$'den bağımsız olan ve $\varphi$ yoğunluğuna sahip $Z_1$'in $z \le x$ değerleri üzerinden integral alın; madde 1 gereğince şu bulunur:
+*Madde 3.* $Y' = \rho Z_1 + s Z_2$ olsun. Sabit bir $z$ için $w = (v - \rho z)/s$ ile $\mathbb{P}(\rho z + s Z_2 \le y) = \int_{-\infty}^{(y - \rho z)/s} \varphi(w) \, dw = \int_{-\infty}^{y} \frac1s \varphi(\frac{v - \rho z}{s}) \, dv$ olur. $Z_2$'den bağımsız olan ve $\varphi$ yoğunluğuna sahip $Z_1$'in $z \le x$ değerleri üzerinden integral alın; madde 1 gereğince şu bulunur:
 $$ \mathbb{P}(Z_1 \le x, \ Y' \le y) = \int_{-\infty}^{x} \varphi(z) \int_{-\infty}^{y} \frac1s \varphi\Big(\frac{v - \rho z}{s}\Big) dv \, dz = \int_{-\infty}^{x} \int_{-\infty}^{y} f_\rho(z, v) \, dv \, dz , $$
 Demek ki $f_\rho$, $(Z_1, Y')$ için bir ortak yoğunluktur ve özellikle madde 1 tamamlanmıştır.
 
-2. Madde 1 ve @prop:jd-marginal-density gereğince $f_X(x) = \varphi(x) \int \frac1s \varphi(\frac{y - \rho x}{s}) \, dy = \varphi(x)$ bulunur. Yoğunluk $x$ ve $y$ bakımından simetriktir, bu yüzden $f_Y = \varphi$ de olur. Madde 3 ve @thm:jd-joint-cdf-determines gereğince $(X, Y)$, $(Z_1, \rho Z_1 + s Z_2)$ ile aynı dağılıma sahiptir ve kovaryanslar yalnızca ortak dağılıma bağlıdır. Böylece @prop:jd-covariance-rules gereğince $\operatorname{Cov}(X, Y) = \rho \operatorname{Var}(Z_1) + s \operatorname{Cov}(Z_1, Z_2) = \rho$ olur. İki varyans da 1'dir, bu yüzden korelasyon da $\rho$'dur.
+*Madde 2.* Madde 1 ve @prop:jd-marginal-density gereğince $f_X(x) = \varphi(x) \int \frac1s \varphi(\frac{y - \rho x}{s}) \, dy = \varphi(x)$ bulunur. Yoğunluk $x$ ve $y$ bakımından simetriktir, bu yüzden $f_Y = \varphi$ de olur. Madde 3 ve @thm:jd-joint-cdf-determines gereğince $(X, Y)$, $(Z_1, \rho Z_1 + s Z_2)$ ile aynı dağılıma sahiptir ve kovaryanslar yalnızca ortak dağılıma bağlıdır. Böylece @prop:jd-covariance-rules gereğince $\operatorname{Cov}(X, Y) = \rho \operatorname{Var}(Z_1) + s \operatorname{Cov}(Z_1, Z_2) = \rho$ olur. İki varyans da 1'dir, bu yüzden korelasyon da $\rho$'dur.
 :::
 
 ::: lean prop:jd-bivariate-normal

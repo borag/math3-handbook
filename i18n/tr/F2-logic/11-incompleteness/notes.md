@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/F2-logic/11-incompleteness/notes.md
-source_hash: "7ba3b62a"
+source_hash: "6a56afb4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ K. Gödel birinci eksiklik teoremini 1931'de, aritmetiği içeren bir tipler sis
 
 ## Buradan nereye
 
-Bu bölüm cildi bitirir. F5, Hesaplanabilirlik, programlara kesin bir tanım verir, @prop:inc-representability önermesini ispatlar ve karar verilebilir kümeleri ve listelenebilir kümeleri inceler. @prop:inc-derivability-conditions içindeki türetilebilirlik koşullarının ispatları da orada yer alır. F8, Model Teorisi, $\mathsf{PA}$'nın standart olmayan modellerine geri döner. $\neg G_{\mathsf{PA}}$ modelleri de bunların arasındadır. F13, İspat Teorisi, teorileri ispatladıkları $\mathrm{Con}_T$ cümleleriyle karşılaştırır ve $\mathrm{Con}_{\mathsf{PA}}$ cümlesini $\varepsilon_0$ boyunca tümevarımla ispatlar.
+Bu bölüm cildi bitirir. F5, Hesaplanabilirlik, programlara kesin bir tanım verir, @prop:inc-representability önermesini ispatlar ve karar verilebilir kümeleri ve listelenebilir kümeleri inceler. Ayrıca @prop:inc-derivability-conditions içindeki D1 koşulunu ispatlar, D2 ve D3'ün arkasındaki fikirleri de ispatları için kaynak göstererek açıklar. F8, Model Teorisi, $\mathsf{PA}$'nın standart olmayan modellerine geri döner. $\neg G_{\mathsf{PA}}$ modelleri de bunların arasındadır. F13, İspat Teorisi, teorileri ispatladıkları $\mathrm{Con}_T$ cümleleriyle karşılaştırır ve $\mathrm{Con}_{\mathsf{PA}}$ cümlesini $\varepsilon_0$ boyunca tümevarımla ispatlar.
 
 ## Başka kitaplar
 

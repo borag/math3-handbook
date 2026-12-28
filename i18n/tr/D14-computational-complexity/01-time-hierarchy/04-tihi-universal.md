@@ -1,7 +1,7 @@
 ---
 title: İki şeritte evrensel benzetim
 source: content/D14-computational-complexity/01-time-hierarchy/04-tihi-universal.md
-source_hash: "1b42a40f"
+source_hash: "3e99b598"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Evrensel bir makinenin sabit sayıda şeridi vardır, ama bu makine herhangi sayıda şeridi olan makineleri çalıştırmak zorundadır. Kafalarının önceden bilinen bir biçimde hareket etmesini de isteriz.
 
 ::: definition def:tihi-oblivious (Habersiz makine) {lean="none: Mathlib has no such machines"}
-Adım sayısı yalnızca girdinin $n$ uzunluğuna bağlı olan ve $s$ adımdan sonra kafalarının konumları yalnızca $n$ ve $s$'ye bağlı olan makineye [[oblivious-turing-machine|**habersiz Turing makinesi**]] (oblivious Turing machine) denir.
+Adım sayısı yalnızca girdinin $n$ uzunluğuna bağlı olan ve $s$ adımdan sonra kafalarının konumları yalnızca $n$ ve $s$'ye bağlı olan makineye **habersiz Turing makinesi** (oblivious Turing machine) denir.
 :::
 
 Böylece daha önceki bir adımın yazdığını hangi adımın okuduğunu önceden biliriz. Bölüm 2 ve 6 bunu kullanır.

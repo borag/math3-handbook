@@ -1,7 +1,7 @@
 ---
 title: "Kleisli ve Eilenberg-Moore kategorileri"
 source: content/F6-category-theory/08-monads/04-mnd-kleisli.md
-source_hash: "9860b141"
+source_hash: "aed92bcf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -103,14 +103,11 @@ $\mathcal{C}$ üzerinde bir $T$ monadı sabitleyelim. $F \colon \mathcal{C} \to 
 Kleisli eşlenikliği, Eilenberg-Moore eşlenikliği ve monadı aynı $T$ olan bir $F \dashv G$ eşlenikliği, iki karşılaştırma funktörüyle birleştirilmiştir. $F_T \dashv G_T$, $F \dashv G$ ve $F^T \dashv U^T$ eşlenikliklerinin üçünün de $\mathcal{C}$ üzerindeki monadı $T$'dir. $L$ karşılaştırma funktörü $\mathcal{C}_T$ Kleisli kategorisinden $\mathcal{D}$'ye, $K$ karşılaştırma funktörü $\mathcal{D}$'den $\mathcal{C}^T$ Eilenberg-Moore kategorisine gider. Bunlar $L \circ F_T = F$, $G \circ L = G_T$, $K \circ F = F^T$ ve $U^T \circ K = G$ eşitliklerini sağlar. Program bu dört eşitliği, $\mathcal{D}$ noktalı kümelerin kategorisi olmak üzere belki monadı için, en çok $3$ noktalı kümeler arasındaki bütün nesneler ve morfizmalar üzerinde kontrol eder.
 :::
 
-::: theorem thm:mnd-initial-terminal (Kleisli başlangıç, Eilenberg-Moore son nesnedir)
+::: theorem thm:mnd-initial-terminal (Kleisli başlangıç, Eilenberg-Moore son nesnedir) {lean="none: this library has the comparison functor, but not its uniqueness and not the functor from the Kleisli category"}
 $F \dashv G$, birimi $\eta$, kobirimi $\varepsilon$ ve monadı $T$ olan bir eşleniklik olsun; burada $F \colon \mathcal{C} \to \mathcal{D}$.
 
 1. $U^T \circ K = G$ ve $K \circ F = F^T$ olan tek bir $K \colon \mathcal{D} \to \mathcal{C}^T$ funktörü vardır. Bu funktör $K(Y) = (G(Y), G(\varepsilon_Y))$ ve $K(h) = G(h)$ ile verilir.
 2. $G \circ L = G_T$ ve $L \circ F_T = F$ olan tek bir $L \colon \mathcal{C}_T \to \mathcal{D}$ funktörü vardır. Bu funktör $L(X) = F(X)$ ve $f \colon X \to T(Y)$ için $L(f) = \varepsilon_{F(Y)} \circ F(f)$ ile verilir.
-:::
-
-::: lean thm:mnd-initial-terminal
 :::
 
 $K$ funktörü, eşlenikliğin **karşılaştırma funktörü**dür (comparison functor).

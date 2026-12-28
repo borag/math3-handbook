@@ -1,7 +1,7 @@
 ---
 title: Kronecker lemması ve Kolmogorov güçlü yasası
 source: content/P3-probability-theory/04-strong-law/05-slaw-kolmogorov.md
-source_hash: "b1a1b5a3"
+source_hash: "57b8575e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -83,6 +83,9 @@ $$ \sum_n \frac{\operatorname{Var}(Y_n)}{n^2} \le \sum_n \frac{\mathbb{E}[X_1^2 
 @thm:slaw-kolmogorov gereğince hemen hemen kesin olarak $\frac1n \sum_{k \le n} (Y_k - \mathbb{E}[Y_k]) \to 0$ olur.
 
 Adım 3. $|X_1|$ sınırıyla baskın yakınsaklık teoremi (@thm:mct-dominated) gereğince $\mathbb{E}[Y_k] = \mathbb{E}[X_1 \mathbf{1}\{|X_1| \le k\}] \to \mu$ olur. Böylece, @lem:slaw-kronecker ispatının sonundaki akıl yürütmenin aynısıyla, $\frac1n \sum_{k \le n} \mathbb{E}[Y_k]$ ortalamaları da $\mu$'ye yakınsar. Üç adım $S_n / n \to \mu$ sonucunu verir.
+:::
+
+::: lean prop:slaw-iid-truncation
 :::
 
 ::: example ex:slaw-pareto-means (Sonlu ortalamalı bir Pareto dağılımı)

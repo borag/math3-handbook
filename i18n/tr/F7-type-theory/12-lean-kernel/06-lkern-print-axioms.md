@@ -1,7 +1,7 @@
 ---
 title: "Bir bildirimin kullandıkları"
 source: content/F7-type-theory/12-lean-kernel/06-lkern-print-axioms.md
-source_hash: "30a2dac3"
+source_hash: "085e4596"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Ortamın bir $d$ bildirimi için `#print axioms d`, $D(d)$ kümesinin adlarını
 
 `Name.lt` sırası, daha az parçalı bir adı öne koyar ve eşit sayıda parçası olan adları soldan karşılaştırır. Bu yüzden F4'teki satır `[propext, Classical.choice, Quot.sound]` biçiminde okunur.
 
-::: theorem thm:lkern-axiom-closure (Bir bildirimin aksiyomları yeterlidir)
+::: theorem thm:lkern-axiom-closure (Bir bildirimin aksiyomları yeterlidir) {lean="none: this library has only the closure of the set of constants, not the claim that the kernel accepts the smaller environment"}
 $E$, çekirdeğin kabul ettiği bir ortam ve $d$, $E$'nin bir bildirimi olsun. $E$'den, $D(e) \not\subseteq D(d)$ olan her $e$ bildirimini çıkarın ve sonuca $E'$ deyin. O zaman $d$, $E'$ içindedir ve çekirdek, bildirimleri $E$'deki sırayla olmak üzere $E'$ ortamını kabul eder. Yani $d$, $D(d)$ aksiyomlarıyla ve başka hiçbir aksiyom olmadan Lean'in bir teoremidir.
 :::
 
@@ -37,9 +37,6 @@ $E$, çekirdeğin kabul ettiği bir ortam ve $d$, $E$'nin bir bildirimi olsun. $
 $D(d) \subseteq D(d)$ olduğundan $d$ bildirimi $E'$ içindedir. $e$, $c$'yi kullanıyorsa $D(c) \subseteq D(e)$ olur, çünkü $c$'den başlayan bir zincir $e$'den başlayan bir zincirdir. Bu yüzden $e$, $E'$ içindeyse $c$ de $E'$ içindedir. Bir $I$ tümevarımsal tipi $E'$ içindeyse onun $R$ özyineleyicisi de $E'$ içindedir. $R$'nin tipi $I$'yı ve küçük öncüllerinde $I$'nın kurucularını ve onların tiplerinin sabitlerini anar; bunların hepsi $I$ ya da kurucuları tarafından kullanılır. $K$, çekirdeğin kendi kodu ile getirdiği sabitler olsun: `Nat`, `Nat.zero`, `Nat.succ`, `String`, `String.ofList`, `Char`, `Char.ofNat`, `List`, `List.nil`, `List.cons`, `Bool`, `Bool.true`, `Bool.false` ve `Eq`. Lean 4.36.0'da `#print axioms` bunların her biri için hiçbir aksiyom vermez. Dolayısıyla $D(k) = \emptyset$ olur ve $K$, $E'$ içindedir. @prop:lkern-nat-literals içindeki işlemler $K$ içinde değildir, çünkü çekirdek bir işlemle yalnızca terim onu andığı yerde hesap yapar: `Nat.land`, `Nat.lor` ve `Nat.xor`, `propext`'e bağlıdır.
 
 Şimdi $E'$ ortamını sırayla denetleyin ve $e$, onun sıradaki bildirimi olsun. $e$'nin $E$ içindeki denetimi yalnızca $e$'den önceki bildirimlere bakmıştır ve onun yalnızca $E'$ bildirimlerine baktığını gösteriyoruz. Denetim, $e$'nin tipinden ve değerinden başlayarak tipleri çıkarır, terimleri zayıf baş normal biçime getirir ve karşılaştırır (@def:lkern-defeq). Her adım yalnızca üç türden sabit getirir. Birincisi, zaten var olan bir sabitin tipinin ya da değerinin sabitleridir (çıkarım ya da bir δ-adımıyla). İkincisi, zaten var olan bir özyineleyicinin kuralının sabitleri ve karşılaştığı kurucudur (bir ι-adımıyla). Üçüncüsü $K$'nin sabitleridir (bir literalle, @prop:lkern-nat-literals içindeki aritmetikle, @def:lkern-defeq içindeki adım 2 ile ya da bölüm kuralıyla). Adımlar üzerinden tümevarımla her sabit $E'$ içindedir. $E'$ ortamının bir bildiriminin tipi ve değeri $E$'dekiyle aynıdır, bu yüzden her adım aynı cevabı verir ve $e$'nin denetimi, $E$'de olduğu gibi $E'$'de de başarılı olur.
-:::
-
-::: lean thm:lkern-axiom-closure
 :::
 
 Teorem, `#print axioms` çıktısına bir liste olarak güvenilebilmesinin nedenidir: listenin dışındaki bir aksiyom silinebilir ve ispat yine kabul edilir. Teorem, listedeki her aksiyomun gerekli olduğunu söylemez: `Classical.em`, `Quot.sound`'u yalnızca `funext` ondan ispatlandığı için listeler. @fig:lkern-axioms, Mathlib'in üç teoremi için kapanışı gösterir.

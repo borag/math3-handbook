@@ -1,7 +1,7 @@
 ---
 title: Sayılabilir kümeler
 source: content/F1-proofs/10-cardinality/03-countable-sets.md
-source_hash: "c5761291"
+source_hash: "a315059f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Açılıştaki otelin her doğal sayı için bir odası var. Hangi misafir küme
 
 ::: definition def:countable (Sayılabilir küme)
 $A \approx \mathbb{N}$ ise $A$ kümesine **sayılabilir sonsuz** (countably infinite) denir. Sonlu veya sayılabilir sonsuz olan bir kümeye **sayılabilir küme** (countable set) denir.
+:::
+
+::: lean def:countable
 :::
 
 Bir $f \colon \mathbb{N} \to A$ birebir örten fonksiyonu, $A$'nın elemanlarının her birinin bir ve yalnızca bir kez göründüğü bir $f(0), f(1), f(2), \dots$ listesidir. Yani sayılabilir sonsuz küme, elemanları bir dizi olarak listelenebilen kümedir. @ex:card-even-numbers ve @ex:card-integers örneklerinde görüldüğü gibi çift sayılar ve tam sayılar sayılabilir sonsuzdur. Bazı kitaplar “sayılabilir” sözcüğünü yalnızca sayılabilir sonsuz kümeler için kullanır, bazıları da “denumerable” der. Bu kitapta sayılabilir kümeler sonlu kümeleri de içerir.
@@ -55,6 +58,9 @@ Bir $A$ kümesi için aşağıdakiler denktir.
 (3)'ten (2) çıkar. $A$ boş ise boş fonksiyon birebirdir. Değilse $g \colon \mathbb{N} \to A$ örten olsun. $a \in A$ için $g^{-1}(\{a\})$, $\mathbb{N}$'nin boş olmayan bir alt kümesidir, dolayısıyla @thm:well-ordering gereğince bir en küçük elemanı vardır. $f(a)$ bu en küçük eleman olsun. O zaman her $a \in A$ için $g(f(a)) = a$ olur. Yani $g$, $f$'nin bir sol tersidir ve @prop:left-inverse-injective gereğince $f$ birebirdir.
 :::
 
+::: lean prop:countable-iff-injection
+:::
+
 \(3) biçimi liste biçimidir: $g(0), g(1), g(2), \dots$, $A$'nın elemanlarının her birinin en az bir kez göründüğü bir listedir. İspatın son adımı tekrarları kaldırır: her elemanı listedeki ilk yerinde tutar. “İlk yer” seçimi bir kuraldır, bu yüzden ispat seçim aksiyomuna ihtiyaç duymaz.
 
 ::: corollary cor:card-subset-countable (Sayılabilir kümelerin alt kümeleri)
@@ -65,12 +71,18 @@ Sayılabilir bir kümenin her alt kümesi sayılabilirdir.
 $S \subseteq A$ olsun ve $f \colon A \to \mathbb{N}$ birebir olsun. O zaman $f$'nin $S$ ile kısıtlaması birebirdir, dolayısıyla @prop:countable-iff-injection gereğince $S$ sayılabilirdir.
 :::
 
+::: lean cor:card-subset-countable
+:::
+
 ::: corollary cor:card-image-countable (Sayılabilir kümelerin görüntüleri)
 $A$ sayılabilir ve $f \colon A \to B$ örten olsun. O zaman $B$ sayılabilirdir.
 :::
 
 ::: proof
 $A$ boş ise $B$ de boştur. Değilse örten bir $g \colon \mathbb{N} \to A$ fonksiyonu vardır. O zaman @prop:comp-surjective gereğince $f \circ g \colon \mathbb{N} \to B$ örtendir, dolayısıyla @prop:countable-iff-injection gereğince $B$ sayılabilirdir.
+:::
+
+::: lean cor:card-image-countable
 :::
 
 ## Doğal sayı ikilileri
@@ -95,6 +107,9 @@ $m + n = d$ ise $0 \leq n \leq d$ olur, dolayısıyla $\pi(m, n) = T(d) + n$ say
 Birebir: $\pi(m, n) = \pi(m', n') = p$ olsun. O zaman $p$ hem $B_{m + n}$ hem de $B_{m' + n'}$ içindedir, yani $m + n = m' + n' = d$. O zaman $n = p - T(d) = n'$ ve $m = d - n = m'$ olur.
 
 Örten: $p \in \mathbb{N}$ olsun ve $B_d$ onun bloğu olsun. $n = p - T(d)$ diyelim, bu sayı $\{0, \dots, d\}$ içindedir. $m = d - n \geq 0$ olsun. O zaman $\pi(m, n) = T(d) + n = p$ olur.
+:::
+
+::: lean prop:card-pairing
 :::
 
 ::: example ex:card-pairing-compute (Elle eşleme)
@@ -140,6 +155,9 @@ $\mathbb{Q}$ kümesi sayılabilir sonsuzdur.
 $P = \{1, 2, 3, \dots\}$ olsun. $q(a, b) = a / b$ ile verilen $q \colon \mathbb{Z} \times P \to \mathbb{Q}$ fonksiyonu örtendir, çünkü her rasyonel sayı bir tam sayının bir pozitif tam sayıya oranıdır. $\mathbb{Z} \times P$ kümesi sayılabilir sonsuzdur: @ex:card-integers içindeki $z \colon \mathbb{N} \to \mathbb{Z}$ birebir örten fonksiyonu ile $(m, n) \mapsto (z(m), n + 1)$ fonksiyonu $\mathbb{N} \times \mathbb{N}$'den $\mathbb{Z} \times P$'ye birebir örten bir fonksiyondur ve @prop:card-pairing gereğince $\mathbb{N} \times \mathbb{N} \approx \mathbb{N}$ olur. Dolayısıyla @cor:card-image-countable gereğince $\mathbb{Q}$ sayılabilirdir. $\mathbb{N} \subseteq \mathbb{Q}$ olduğundan @prop:card-nat-infinite gereğince sonsuzdur. Sayılabilir ve sonsuz olan bir küme sayılabilir sonsuzdur.
 :::
 
+::: lean thm:rationals-countable
+:::
+
 İspat her rasyonel sayıyı birçok kez listeler, çünkü $\frac12 = \frac24 = \frac36$ ve tekrarları @prop:countable-iff-injection kaldırır. @fig:rationals-grid aynı işi pozitif rasyonel sayılar için elle yapar. $a/b$ kesrini $a$ sütununa ve $b$ satırına yazar, köşegenler boyunca yürür ve en sade biçimde olmayan her kesri atlar. Liste şöyle başlar:
 $$ 1, \ \tfrac12, \ 2, \ 3, \ \tfrac13, \ \tfrac14, \ \tfrac23, \ \tfrac32, \ 4, \ 5, \ \tfrac15, \ \dots $$
 $r_1, r_2, r_3, \dots$ bu liste ise $0, r_1, -r_1, r_2, -r_2, \dots$ listesi $\mathbb{Q}$'nun tamamını, her sayıyı bir kez olmak üzere listeler.
@@ -168,6 +186,9 @@ En sade biçim. Kök $\frac11$ en sade biçimdedir. $\frac ab$ en sade biçimde 
 Her rasyonel görünür. $\frac ab$, $a, b \geq 1$ olmak üzere en sade biçimde olsun. $a + b$ üzerinden güçlü tümevarım kullanırız (@thm:strong-induction). $a = b$ ise $a = b = 1$ olur ve $\frac11$ köktür. $a < b$ ise $\frac{a}{b - a}$ en sade biçimdedir ($a$ ve $b - a$'nın bir ortak böleni $b$'yi de böler) ve toplamı daha küçük olan $b$'dir. Hipoteze göre ağaçta görünür ve sol çocuğu $\frac{a}{a + (b - a)} = \frac ab$ olur. $a > b$ ise $\frac{a - b}{b}$ aynı biçimde görünür ve sağ çocuğu $\frac ab$ olur.
 
 Her rasyonel bir kez görünür. Bir sol çocuk olan $\frac{a}{a + b}$ 1'den küçüktür, bir sağ çocuk olan $\frac{a + b}{b}$ 1'den büyüktür ve kök 1'e eşittir. Dolayısıyla $\frac11$ yalnızca kökte görünür, 1'den küçük bir kesir yalnızca sol çocuk olarak, 1'den büyük bir kesir yalnızca sağ çocuk olarak görünür. Bir kesrin ağaçta iki yerde göründüğünü varsayalım ve bunlardan, $a + b$ en küçük olan $\frac ab$'yi alalım. Bu $\frac11$ değildir. $a < b$ diyelim. O zaman her iki yer de sol çocuktur ve ebeveynlerinin ikisi de $\frac{a}{b - a}$ taşır. İki ebeveyn farklı yerlerdir, çünkü bir yerin tek bir sol çocuğu vardır. Demek ki $\frac{a}{b - a}$ iki kez görünür ve toplamı daha küçük olan $b$'dir. Bu, $\frac ab$'nin seçimiyle çelişir. $a > b$ durumu sağ çocuklarla aynıdır.
+:::
+
+::: lean prop:card-calkin-wilf
 :::
 
 Ağacı düzey düzey okuyun: $\frac11, \frac12, \frac21, \frac13, \frac32, \frac23, \frac31, \frac14, \frac43, \frac35, \dots$ Bu, $\mathbb{N}$'den pozitif rasyonel sayılara giden birebir örten bir fonksiyondur. Bunu hesaplamak için bir liste tutun. Kökle başlayın ve listedeki her kesir için sırayla iki çocuğunu listenin sonuna ekleyin.

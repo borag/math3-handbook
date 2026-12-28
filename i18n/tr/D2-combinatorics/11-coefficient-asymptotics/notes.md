@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/D2-combinatorics/11-coefficient-asymptotics/notes.md
-source_hash: "6777a321"
+source_hash: "1c7e888d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ G. H. Hardy ve S. Ramanujan, $p(n)$ için asimptotik seriyi 1918'de buldular [@h
 
 ## Buradan nereye
 
-Bölüm 12, $T = x \, \phi(T)$ gibi denklemleri çözen serilerin katsayılarını bulur. Bu bölümdeki karekök tekilliği orada genel durumdur. D6, eyer noktası yöntemini çarpımların katsayıları ve bölüntülerin limit şekilleri için kullanır. N5 Karmaşık Analiz, bu bölümün Bağlantı kısımlarındaki olguları ispatlar: analitik fonksiyonlar, Cauchy formülü ve transfer teoremi için kontur. P1, eyer noktası yöntemindeki Gauss eğrisinin yansıttığı merkezî limit teoremini ispatlar. Büyük rastgele yapıların sayıları, örneğin rastgele bir permütasyonun devir sayısı, aynı mekanizmayla normal dağılır.
+Bölüm 12, $T = x \, \phi(T)$ gibi denklemleri çözen serilerin katsayılarını bulur. Bu bölümdeki karekök tekilliği orada genel durumdur. N5 Karmaşık Analiz, bu bölümün Bağlantı kısımlarındaki olguları ispatlar: analitik fonksiyonlar, Cauchy formülü ve transfer teoremi için kontur. P3, eyer noktası yöntemindeki Gauss eğrisinin yansıttığı merkezî limit teoremini ispatlar. Büyük rastgele yapıların sayıları, örneğin rastgele bir permütasyonun devir sayısı, aynı mekanizmayla normal dağılır.
 
 ## Başka kitaplar
 

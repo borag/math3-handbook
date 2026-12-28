@@ -1,7 +1,7 @@
 ---
 title: Kuyruk olayları ve Kolmogorov 0-1 yasası
 source: content/P3-probability-theory/03-independence-zero-one/05-indep-tail.md
-source_hash: "1881e9c9"
+source_hash: "71110593"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $X_1, X_2, \ldots$ rastgele değişkenler olsun. $\sigma(X_{n+1}, X_{n+2}, \ldot
 $X_1, X_2, \ldots$ dizisinin **kuyruk σ-cebiri** (tail σ-algebra) şudur:
 $$ \mathcal{T} = \bigcap_{n \ge 1} \sigma(X_{n+1}, X_{n+2}, \ldots) . $$
 $\mathcal{T}$'nin bir olayına **kuyruk olayı** (tail event) denir. $\mathcal{T}$ için ölçülebilir ve değerleri $[-\infty, \infty]$ içinde olan bir rastgele değişkene kuyruk değişkeni denir. $\mathcal{F}_1, \mathcal{F}_2, \ldots$ σ-cebirleri dizisi için kuyruk σ-cebiri $\bigcap_n \sigma\big( \bigcup_{k > n} \mathcal{F}_k \big)$'dir.
+:::
+
+::: lean def:indep-tail
 :::
 
 σ-cebirlerin kesişimi bir σ-cebirdir, bu yüzden $\mathcal{T}$ bir σ-cebirdir. Gerçek değerli rastgele değişkenlerden oluşan bir dizinin kuyruk olaylarından ve kuyruk değişkenlerinden bazıları şunlardır:
@@ -57,12 +60,18 @@ Plan, $\mathcal{T}$'nin kendisinden bağımsız olduğunu göstermektir. O zaman
 $\mathcal{F}_k$ σ-cebirleri için aynı ispat, $\mathcal{G}_n$ yerine $\sigma(\mathcal{F}_1 \cup \cdots \cup \mathcal{F}_n)$ alınarak işler.
 :::
 
+::: lean thm:indep-kolmogorov-01
+:::
+
 ::: proposition prop:indep-tail-constant (Kuyruk değişkenleri sabittir)
 $Y$, bağımsız bir dizinin değerleri $[-\infty, \infty]$ içinde olan bir kuyruk değişkeni olsun. O zaman hemen hemen kesin olarak $Y = c$ olacak şekilde bir $c \in [-\infty, \infty]$ sabiti vardır.
 :::
 
 ::: proof
 Her $y \in \mathbb{R}$ için $\{Y \le y\}$ olayı bir kuyruk olayıdır, bu yüzden $F(y) = \mathbb{P}(Y \le y)$ sayısı $0$ ya da $1$'dir. $F$ fonksiyonu azalmayandır. $c = \inf\{y \in \mathbb{R} : F(y) = 1\}$ alın, $\inf \varnothing = \infty$ olsun. $c$ sonluysa $y < c$ için $F(y) = 0$ ve $y > c$ için $F(y) = 1$ olur. Böylece her $k$ için $\mathbb{P}(Y \le c - 1/k) = 0$ ve $\mathbb{P}(Y \le c + 1/k) = 1$ olur ve süreklilikle $\mathbb{P}(Y < c) = 0$ ve $\mathbb{P}(Y \le c) = 1$ bulunur. Yani hemen hemen kesin olarak $Y = c$. $c = \infty$ ise her $k$ için $\mathbb{P}(Y \le k) = 0$ olur ve hemen hemen kesin olarak $Y = \infty$ olur. $c = -\infty$ ise her $k$ için $\mathbb{P}(Y \le -k) = 1$ olur ve hemen hemen kesin olarak $Y = -\infty$ olur.
+:::
+
+::: lean prop:indep-tail-constant
 :::
 
 Bağımsız bir dizi için $\limsup_n X_n$ ve $\limsup_n \frac1n (X_1 + \cdots + X_n)$ sabittir; bu sabitler $\pm \infty$ olabilir. @prop:indep-longest-run önermesindeki $\lim_n L_n / \log_2 n$ kuyruk değişkeni için, limitin var olduğu yerde, @prop:indep-tail-constant yalnızca bunun bir sabit olduğunu söyler. Lemmalar ise bu sabitin $1$ olduğunu söyler.

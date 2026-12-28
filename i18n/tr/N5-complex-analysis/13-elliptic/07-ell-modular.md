@@ -1,7 +1,7 @@
 ---
 title: Ölçekleme farkıyla kafesler ve modüler grup
 source: content/N5-complex-analysis/13-elliptic/07-ell-modular.md
-source_hash: "5c1c4f8c"
+source_hash: "9d89f391"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ $c \ne 0$ olmak üzere $\Lambda$ ve $c\Lambda$ iki kafesi aynı teoriyi verir: $
 ## Ölçekleme
 
 @eq:ell-wp ve @eq:ell-eisenstein içindeki her terim basit bir biçimde ölçeklenir. $c \ne 0$ için şu eşitlikler geçerlidir:
-$$ \wp(cz; c\Lambda) = c^{-2} \wp(z; \Lambda) , \qquad G_k(c\Lambda) = c^{-k} G_k(\Lambda) , \qquad g_2(c\Lambda) = c^{-4} g_2(\Lambda) , \qquad g_3(c\Lambda) = c^{-6} g_3(\Lambda) . $$ {#eq:ell-scaling}
+$$ \begin{gathered} \wp(cz; c\Lambda) = c^{-2} \wp(z; \Lambda) , \qquad G_k(c\Lambda) = c^{-k} G_k(\Lambda) , \\ g_2(c\Lambda) = c^{-4} g_2(\Lambda) , \qquad g_3(c\Lambda) = c^{-6} g_3(\Lambda) . \end{gathered} $$ {#eq:ell-scaling}
 $\Lambda$ ve $c\Lambda$ kafeslerine *benzer* diyoruz. Her $\mathbb{Z}\omega_1 + \mathbb{Z}\omega_2$ kafesi, $\tau = \omega_2/\omega_1$ olmak üzere $\omega_1^{-1} \Lambda = \mathbb{Z} + \mathbb{Z} \tau$ kafesine benzerdir. $\operatorname{Im} \tau < 0$ ise $\omega_1$ ile $\omega_2$'nin yerini değiştiririz. Böylece $\tau$'yu $\mathbb{H} = \{ \tau : \operatorname{Im} \tau > 0 \}$ üst yarı düzleminde alabiliriz ve $\Lambda_\tau = \mathbb{Z} + \mathbb{Z}\tau$ yazarız.
 
 Farklı $\tau$ değerleri benzer kafesler verebilir, çünkü bir kafesin birçok tabanı vardır. Örneğin $\Lambda_{\tau + 1} = \Lambda_\tau$ ve $\Lambda_{-1/\tau} = \tau^{-1} \Lambda_\tau$.

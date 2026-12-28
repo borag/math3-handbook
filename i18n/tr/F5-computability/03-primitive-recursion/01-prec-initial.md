@@ -1,7 +1,7 @@
 ---
 title: "Başlangıç fonksiyonları ve bileşke"
 source: content/F5-computability/03-primitive-recursion/01-prec-initial.md
-source_hash: "7711cddf"
+source_hash: "d8fc3f01"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $l = 1$ için bu, F1'deki $g \circ f_1$ bileşkesidir. Her başlangıç fonksiyo
 ## Bileşke ne yapar
 
 İzdüşümler işe yaramaz görünür ama bileşkeyle birlikte argümanların yerini değiştirir. $g \colon \mathbb{N}^2 \to \mathbb{N}$ olsun. O zaman şunlar olur:
-$$ g \circ (\operatorname{proj}^2_2, \operatorname{proj}^2_1)(x, y) = g(y, x), \quad g \circ (\operatorname{proj}^1_1, \operatorname{proj}^1_1)(x) = g(x, x), \quad g \circ (\operatorname{proj}^3_1, \operatorname{proj}^3_3)(x, y, z) = g(x, z). $$
+$$ \begin{gathered} g \circ (\operatorname{proj}^2_2, \operatorname{proj}^2_1)(x, y) = g(y, x), \quad g \circ (\operatorname{proj}^1_1, \operatorname{proj}^1_1)(x) = g(x, x), \\ g \circ (\operatorname{proj}^3_1, \operatorname{proj}^3_3)(x, y, z) = g(x, z). \end{gathered} $$
 Demek ki argümanların yerini değiştirebilir, bir argümanı tekrarlayabilir ve fonksiyonun yok saydığı argümanlar ekleyebiliriz. Bundan sonra bunu izdüşümleri yazmadan yaparız ve örneğin $h(x, y, z) = g(x, z)$ yazarız.
 
 Sabitler sıfırdan ve ardıldan gelir. $k$ argümanlı $c$ sabit fonksiyonu şudur:

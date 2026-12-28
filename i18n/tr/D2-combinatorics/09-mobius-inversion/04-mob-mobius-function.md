@@ -1,7 +1,7 @@
 ---
 title: Möbius fonksiyonu
 source: content/D2-combinatorics/09-mobius-inversion/04-mob-mobius-function.md
-source_hash: "100fcef7"
+source_hash: "a71ed931"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ for s := 0; s < p.N; s++ {
 
 Bir kısmi sıralı kümenin elemanları üzerinde tanımlı bir $f$ fonksiyonu, her noktada $f$'nin o noktanın altındaki elemanlar üzerinden toplanmasıyla yeni bir $g$ fonksiyonu verir. $g$'yi biliyorsanız Möbius fonksiyonu $f$'yi geri verir.
 
-::: theorem thm:mob-inversion-below (Aşağıdan Möbius ters çevirmesi)
+::: theorem thm:mob-inversion-below (Aşağıdan Möbius ters çevirmesi) {lean="none: this library has only one direction, for posets with a least element"}
 $P$, her $\{s : s \le t\}$ kümesi sonlu olan bir kısmi sıralı küme olsun ve $f, g : P \to \mathbb{Q}$ olsun. O zaman şu denklik vardır:
 $$ g(t) = \sum_{s \le t} f(s) \text{ şu elemanların hepsi için: } t \in P \quad \text{ancak ve ancak} \quad f(t) = \sum_{s \le t} g(s) \, \mu(s, t) \text{ şu elemanların hepsi için: } t \in P . $$ {#eq:mob-inversion-below}
 :::
@@ -84,19 +84,13 @@ $h : P \to \mathbb{Q}$ fonksiyonu ve $\alpha \in I(P)$ için, $h \alpha$, $t \ma
 @eq:mob-inversion-below denkliğinin sol tarafı $g = f \zeta$, sağ tarafı $f = g \mu$ demektir. $g = f \zeta$ ise $g \mu = f (\zeta \mu) = f \delta = f$ olur. $f = g \mu$ ise $f \zeta = g (\mu \zeta) = g$ olur.
 :::
 
-::: lean thm:mob-inversion-below
-:::
-
-::: theorem thm:mob-inversion-above (Yukarıdan Möbius ters çevirmesi)
+::: theorem thm:mob-inversion-above (Yukarıdan Möbius ters çevirmesi) {lean="none: this library has only one direction, for posets with a greatest element"}
 $P$, her $\{t : t \ge s\}$ kümesi sonlu olan bir kısmi sıralı küme olsun ve $f, g : P \to \mathbb{Q}$ olsun. O zaman şu denklik vardır:
 $$ g(s) = \sum_{t \ge s} f(t) \text{ şu elemanların hepsi için: } s \in P \quad \text{ancak ve ancak} \quad f(s) = \sum_{t \ge s} \mu(s, t) \, g(t) \text{ şu elemanların hepsi için: } s \in P . $$ {#eq:mob-inversion-above}
 :::
 
 ::: proof
 $\alpha h$, $s \mapsto \sum_{t \ge s} \alpha(s, t) \, h(t)$ fonksiyonu olsun. Öncekine benzer biçimde $\beta (\alpha h) = (\beta \alpha) h$ olur. Sol taraf $g = \zeta f$, sağ taraf $f = \mu g$ demektir ve her biri $\mu \zeta = \zeta \mu = \delta$ ile ötekinden çıkar.
-:::
-
-::: lean thm:mob-inversion-above
 :::
 
 İki teoreme birlikte **kısmi sıralı kümede Möbius ters çevirmesi** (Möbius inversion on a poset) denir. Sonlu bir kısmi sıralı kümede her iki sonluluk koşulu da sağlanır. $0, 1, 2, \dots$ sayıları üzerinde ve zincirin $\mu$ fonksiyonuyla @eq:mob-inversion-below, $g(n) = f(0) + \dots + f(n)$ toplamının farklarının $f(n) = g(n) - g(n - 1)$ olduğu kuralıdır.

@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/F1-proofs/06-relations/notes.md
-source_hash: "f23eba27"
+source_hash: "26a3cf98"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bağıntılar mantığa on dokuzuncu yüzyılda girdi. Aristoteles'in eski mant�
 
 Denklik bağıntıları, adı konmadan çok önce kullanılıyordu. Carl Friedrich Gauss, 1801 tarihli sayı teorisi kitabında denklikleri ve $a \equiv b \pmod{n}$ gösterimini ortaya koydu ve sınıflarla, sayılarla hesap yapar gibi hesap yaptı. Yüzyılın ilerleyen yıllarında Richard Dedekind yeni sayı sistemlerini nesne kümeleri olarak kurdu. Gottlob Frege ise bir topluluğun sayısını “birebir eşleştirilebilir” denklik bağıntısıyla tanımladı. Tam sayıların doğal sayı ikililerinden, rasyonel sayıların da tam sayı ikililerinden kurulması yirminci yüzyılın başında olağan hâle geldi. Halmos, bağıntıları, denklik bağıntılarını ve bölüntüleri birkaç sayfada kümeler olarak sunar [@halmos1960, Kısım 7].
 
-Sıralı kümeler, Felix Hausdorff'un 1914 tarihli küme teorisi kitabıyla başlı başına bir konu oldu. Bu kitap kısmi ve tam sıralamaları genel olarak inceledi. @sec:orders-hasse kısmındaki diyagramlar, bunları cebirde kullanan Helmut Hasse'nin adını taşır; benzer çizimler ondan önce de görülmüştü. Edward Szpilrajn 1930'da her kısmi sıralamanın bir tam sıralamaya genişletilebileceğini ispatladı [@szpilrajn1930]. Bu, @exr:rel-szpilrajn alıştırmasındaki sonuçtur. Sonsuz kümeler için ispatı seçim aksiyomunu kullanır. En küçük üst sınır genel teoriden daha eskidir: Dedekind'in 1872'deki gerçek sayı kuruluşu, sınırlı her gerçek sayı kümesinin bir en küçük üst sınırı olduğu özelliğine dayanır.
+Sıralı kümeler, Felix Hausdorff'un 1914 tarihli küme teorisi kitabıyla başlı başına bir konu oldu. Bu kitap kısmi ve tam sıralamaları genel olarak inceledi. @sec:orders-hasse kısmındaki diyagramlar, bunları cebirde kullanan Helmut Hasse'nin adını taşır; benzer çizimler ondan önce de görülmüştü. Edward Szpilrajn 1930'da her kısmi sıralamanın bir tam sıralamaya genişletilebileceğini ispatladı [@szpilrajn1930]. Bu, @exr:rel-szpilrajn alıştırmasındaki sonuçtur. Sonsuz kümeler için ispatı seçim aksiyomunu kullanır. En küçük üst sınır genel teoriden daha eskidir: Dedekind'in 1872'deki gerçek sayı kuruluşu, boş olmayan ve üstten sınırlı her gerçek sayı kümesinin bir en küçük üst sınırı olduğu özelliğine dayanır.
 
 ## Buradan nereye
 

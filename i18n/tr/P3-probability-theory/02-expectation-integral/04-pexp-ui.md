@@ -1,7 +1,7 @@
 ---
 title: Düzgün integrallenebilirlik
 source: content/P3-probability-theory/02-expectation-integral/04-pexp-ui.md
-source_hash: "8e0ecb07"
+source_hash: "18a82a89"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -74,6 +74,9 @@ $A = \Omega$ alıp, kuyruk ortalamalarının supremumunun en çok $1$ olduğu bi
 Tersine, 1 ve 2 sağlansın ve $C = \sup_i \mathbb{E}|X_i|$ olsun. $\varepsilon > 0$ sabitleyin ve $\delta$'yı madde 2'den alın. Markov eşitsizliğine göre $K > C / \delta$ olduğunda her $i$ için $\mathbb{P}(|X_i| > K) \le C / K < \delta$ olur. O zaman madde 2, $A = \{|X_i| > K\}$ ile her $i$ için $\varepsilon$'dan küçük bir kuyruk ortalaması verir.
 :::
 
+::: lean prop:pexp-ui-forms
+:::
+
 Madde 2 olmadan madde 1 yetmez: sivri uçlarda her $n$ için $\mathbb{E}|X_n| = 1$'dir. Bunlarda madde 2 sağlanmaz, çünkü $A = \{U < 1/n\}$ olayının olasılığı $1/n$'dir ve $\mathbb{E}[X_n \mathbf{1}_A] = 1$'dir.
 
 ## Yeter koşullar
@@ -87,6 +90,9 @@ Madde 2 olmadan madde 1 yetmez: sivri uçlarda her $n$ için $\mathbb{E}|X_n| = 
 ::: proof
 Tek bir integrallenebilir $Y$ için $K \to \infty$ iken $Y \mathbf{1}\{Y > K\} \to 0$ hemen hemen kesin olarak sağlanır ve bu ifade $Y$ ile baskındır, bu yüzden baskın yakınsaklıkla $\mathbb{E}[Y \mathbf{1}\{Y > K\}] \to 0$ olur. Sonlu aile üzerinden bir maksimum alarak madde 1 elde edilir. Madde 2 için $|X_i| \mathbf{1}\{|X_i| > K\} \le Y \mathbf{1}\{Y > K\}$ olduğundan her kuyruk ortalaması en çok $Y$'nin kuyruk ortalaması kadardır. Madde 3 için $\{|X_i| > K\}$ olayında $|X_i| \le |X_i|^p / K^{p - 1}$ olur, bu yüzden
 $$ \mathbb{E}\big[|X_i| \mathbf{1}\{|X_i| > K\}\big] \le \frac{\sup_j \mathbb{E}|X_j|^p}{K^{p - 1}} \to 0 . $$
+:::
+
+::: lean prop:pexp-bounded-lp-ui
 :::
 
 Daha küçük sivri uçlarda $\mathbb{E}[X_n^2] = n \cdot \frac1n = 1$ olur, bu yüzden madde 3, $p = 2$ ile uygulanır ve sınır, @fig:pexp-ui içindeki hız olan $1/K$'dir. Sivri uçlar yalnızca $L^1$'de sınırlıdır ve $p = 1$ yetmez.

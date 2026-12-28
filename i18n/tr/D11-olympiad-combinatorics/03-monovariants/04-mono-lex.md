@@ -1,7 +1,7 @@
 ---
 title: Sözlükbilimsel sıralama
 source: content/D11-olympiad-combinatorics/03-monovariants/04-mono-lex.md
-source_hash: "a8f4d33c"
+source_hash: "f97e7826"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Topların sayısı bir monovaryant değildir, çünkü etiketi 3 olan bir top, e
 
 ::: definition def:mono-lex (Sözlük sırası)
 $a = (a_1, \dots, a_k)$ ve $b = (b_1, \dots, b_k)$, $k$ doğal sayıdan oluşan listeler olsun ve $a \ne b$ olsun. $i$, listelerin ilk farklı olduğu yer olsun. $a_i < b_i$ ise sözlük sırasında $a < b$ olur.
+:::
+
+::: lean def:mono-lex
 :::
 
 Bu, aynı uzunluktaki kelimeler için bir sözlüğün sıralamasıdır: ilk harf karar verir, sonraki harfler yalnızca öncekiler aynı olduğunda önem taşır. Yani $(2, 9, 9) < (3, 0, 0)$ ve $(3, 0, 5) < (3, 1, 0)$. Farklı herhangi iki liste karşılaştırılabilir ve bu sıralama $\mathbb{N}^k$ üzerinde bir [[total-order|tam sıralama]] olur.

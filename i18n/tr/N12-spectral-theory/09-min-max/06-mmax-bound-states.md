@@ -1,7 +1,7 @@
 ---
 title: "Bağlı durumları saymak"
 source: content/N12-spectral-theory/09-min-max/06-mmax-bound-states.md
-source_hash: "30fe416d"
+source_hash: "8cd706d9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ \langle u, H u \rangle = \sum_{k < N} |c_k|^2 \langle \varphi_{R_k}, H \varph
 $\varphi_{R_0}, \ldots, \varphi_{R_{N-1}}$'in gerdiği uzay $D(H) \subset Q(H)$'nin içindedir ve boyutu $N$'dir, dolayısıyla @lem:mmax-glazman her $N$ için $N(0, H) \ge N$ verir. @ex:essp-hydrogen ve @thm:essp-schrodinger gereğince $\sigma_{ess}(H) = [0, \infty)$'dur ve spektrumun $0$'ın altındaki kısmı, yalnızca $0$'da yığılabilen, sonlu katlılıklı özdeğerlerden oluşur. $\operatorname{ran} E((-\infty, 0))$ sonsuz boyutlu olduğundan bunlardan sonsuz sayıda vardır ve $0$'da yığılırlar.
 :::
 
-İspat daha fazlasını verir: $N(-b/(4R_{N-1}), H) \ge N$'dir, dolayısıyla $E \to 0$ iken $N(-E, H)$ en az $\log(1/E)$ gibi büyür. @ex:essp-hydrogen örneğindeki, Bölüm 10'da türetilen, $n^2$ katlılıklı $-1/(4n^2)$ gerçek özdeğerleri çok daha hızlı büyür. Akıl yürütme işler, çünkü büyük ölçeklerde $b/R$ potansiyel enerjisi $a/R^2$ kinetik enerjisini yener (@fig:mmax-coulomb); $1/|x|^2$'den hızlı azalan bir potansiyel orada kaybeder.
+İspat daha fazlasını verir: $N(-b/(4R_{N-1}), H) \ge N$'dir, dolayısıyla $E \to 0$ iken $N(-E, H)$ en az $\log(1/E)$ gibi büyür. @ex:essp-hydrogen örneğindeki, Bölüm 10'da türetilen $-1/(4n^2)$ gerçek özdeğerlerinin katlılığı $n^2$'dir, dolayısıyla sayıları çok daha hızlı, $E^{-3/2}$ gibi büyür. Akıl yürütme işler, çünkü büyük ölçeklerde $b/R$ potansiyel enerjisi $a/R^2$ kinetik enerjisini yener (@fig:mmax-coulomb); $1/|x|^2$'den hızlı azalan bir potansiyel orada kaybeder.
 
 ::: figure fig:mmax-coulomb {fig=n12-mmax-coulomb width=0.95}
 (a) $R = 1, 2, 4, 8$ ölçeklerindeki $\varphi_R$ deneme fonksiyonlarının radyal profilleri; her birinin desteği $R < |x| < 2R$'dedir, dolayısıyla destekler ayrıktır. (b) $a/R^2 - b/R$ enerjisinin $R/b$ katı, yani $R_0/(2R) - 1$, logaritmik ölçekte $R$'ye karşı. $R > a/b$ olur olmaz negatiftir ve ispatın $R_k = 2^k R_0$ ölçeklerinde (noktalar) en çok $-\frac12$'dir.

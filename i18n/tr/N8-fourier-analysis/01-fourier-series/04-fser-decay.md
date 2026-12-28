@@ -1,7 +1,7 @@
 ---
 title: "Pürüzsüzlük ve azalma"
 source: content/N8-fourier-analysis/01-fourier-series/04-fser-decay.md
-source_hash: "dcd9130e"
+source_hash: "795b5f5f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $f$'nin her türevi, $\hat f(n)$'nin azalmasında $n$'nin bir kuvvetini kazandı
 
 $\mathbb{T}$ üzerindeki sürekli bir $f$ fonksiyonu için, her $[t_{j-1}, t_j]$ üzerinde $f$ bir $C^1$ fonksiyonuyla çakışacak biçimde $-\pi = t_0 < t_1 < \dots < t_m = \pi$ noktaları varsa, $f$'ye parçalı $C^1$ deriz. O zaman $t_j$ noktaları dışında $f'$ vardır, sınırlıdır ve integrallenebilirdir.
 
-::: proposition prop:fser-derivative (Bir türevin katsayıları)
+::: proposition prop:fser-derivative (Bir türevin katsayıları) {lean="none: this library has it only for a function with a derivative at every point, not for a piecewise smooth one"}
 $f$, $\mathbb{T}$ üzerinde sürekli ve parçalı $C^1$ olsun. O zaman her $n \in \mathbb{Z}$ için $\widehat{f'}(n) = i n \hat f(n)$ olur.
 :::
 
@@ -20,9 +20,6 @@ $f$, $\mathbb{T}$ üzerinde sürekli ve parçalı $C^1$ olsun. O zaman her $n \i
 Her parça üzerinde kısmi integrasyon yapın (@thm:integration-by-parts):
 $$ \int_{t_{j-1}}^{t_j} f'(\theta) e^{-i n \theta} \, d\theta = \Big[ f(\theta) e^{-i n \theta} \Big]_{t_{j-1}}^{t_j} + i n \int_{t_{j-1}}^{t_j} f(\theta) e^{-i n \theta} \, d\theta . $$
 $j$ üzerinden toplayın. $f$ sürekli olduğundan sınır terimleri teleskopik olarak $f(\pi) e^{-i n \pi} - f(-\pi) e^{i n \pi}$'ye sadeleşir. Bu $0$'dır, çünkü $e^{-i n \pi} = e^{i n \pi}$ ve $f(\pi) = f(-\pi)$'dir. $2\pi$'ye bölün.
-:::
-
-::: lean prop:fser-derivative
 :::
 
 ::: pitfall

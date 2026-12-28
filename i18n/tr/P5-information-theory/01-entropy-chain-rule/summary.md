@@ -1,20 +1,20 @@
 ---
 title: Özet
 source: content/P5-information-theory/01-entropy-chain-rule/summary.md
-source_hash: "e44e8465"
+source_hash: "c23b2a3b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 - $H(X) = \sum p(x) \log(1/p(x))$ entropisi, bit cinsinden ortalama sürprizdir. Yalnızca olasılıklara bağlıdır (@def:entr-entropy).
-- Gibbs eşitsizliği: $\sum p \log(1/p) \le \sum p \log(1/q)$, eğer $q \ge 0$ ise ve toplamı en çok 1 ise; eşitlik yalnızca $q = p$ için geçerlidir (@lem:entr-gibbs).
+- Gibbs eşitsizliği: $\sum p \log(1/p) \le \sum p \log(1/q)$, eğer $q \ge 0$ ise ve toplamı en çok 1 ise; sol taraf sonluysa eşitlik yalnızca $q = p$ için geçerlidir (@lem:entr-gibbs).
 - Sonlu bir alfabe üzerinde $0 \le H(X) \le \log |\mathcal{X}|$ olur. Sınırlar kesin dağılımlara ve düzgün dağılımlara aittir (@thm:entr-bounds). Sayılabilir bir alfabe üzerinde $H$ değeri $\infty$ olabilir.
 - Zincir kuralı: $H(X, Y) = H(X) + H(Y \mid X)$; bu kural $n$ değişken için ve bir koşul altında da geçerlidir (@thm:entr-chain-rule).
 - $H(X \mid Y) \le H(X)$ olur; eşitlik ancak ve ancak değişkenler bağımsız ise geçerlidir (@thm:entr-conditioning). $Y$'nin bir değeri tek başına yine de entropiyi artırabilir.
 - $H(X_1, \ldots, X_n) \le \sum H(X_i)$ (@cor:entr-subadditivity) ve $H(f(X)) \le H(X)$ (@prop:entr-functions).
 - Adlar, süreklilik, daha çok seçenek ve gruplama kuralı, formülü bir $c > 0$ çarpanı farkıyla belirler (@thm:entr-uniqueness).
 - Bir karışımın entropisi en az entropilerin ortalaması kadardır (@thm:entr-concave) ve bu ortalamadan en çok $h(\lambda)$ kadar fazladır (@prop:entr-mixing).
-- Dağılımı $p$ olan bir harf üreten hilesiz para atışlarının en küçük ortalama sayısı $[H(p), H(p) + 2)$ aralığındadır (@thm:entr-coins).
+- $H(p)$ sonluysa, dağılımı $p$ olan bir harf üreten hilesiz para atışlarının en küçük ortalama sayısı $[H(p), H(p) + 2)$ aralığındadır (@thm:entr-coins).
 
 ## Semboller
 

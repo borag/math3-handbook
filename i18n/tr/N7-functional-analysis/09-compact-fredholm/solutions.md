@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/N7-functional-analysis/09-compact-fredholm/solutions.md
-source_hash: "9ba8d2e9"
+source_hash: "841edb44"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -157,6 +157,7 @@ $U = I - T$ koyun.
 Her adım $h$'yi yaklaşık $10$'a, hatayı yaklaşık $100$'e böler. Kısım 9.5 gereğince $1$'deki Nyström değeri, $\Delta = 1 - \frac{\lambda}{3}$ ile $1 + \frac{\lambda}{2} / (\Delta - \frac{\lambda h^2}{6})$'dır. Demek ki hata şudur:
 $$ \frac{\lambda}{2} \cdot \frac{\lambda h^2 / 6}{\Delta \, (\Delta - \lambda h^2 / 6)} \approx \frac{\lambda^2 h^2}{12 \Delta^2} = C h^2 , \qquad C = \frac{3 \lambda^2}{4 (3 - \lambda)^2} . $$
 $C$, $\lambda$'nın üç değeri için $0.1875$, $3$ ve $630.75$'tir. $\lambda = 1$ ve $n = 10$ için $C h^2 = 2.315 \cdot 10^{-3}$'tür.
+
 2. $\lambda = 2.9$, $I - \lambda A$'nın tersinir olmadığı istisna değer olan $3$'e yakındır ve $\Delta = \frac{1}{30}$ küçüktür. $1$'deki değer kuadratüre $1 / (\Delta - \frac{\lambda h^2}{6})$ üzerinden bağlıdır ve $1 / \Delta$'nın $\Delta$'ya göre türevinin büyüklüğü $1 / \Delta^2 = 900$'dür. Demek ki $\frac{\lambda h^2}{6}$ kuadratür hatası yaklaşık $900 \cdot \frac{\lambda}{2}$ ile çarpılır; $\lambda = 1$ için ise $\frac94 \cdot \frac{\lambda}{2}$ ile çarpılır. $n = 10$ için $\frac{\lambda h^2}{6} \approx 0.006$ değişimi $\Delta$'nın yanında küçük bile değildir, dolayısıyla $C h^2 \approx 7.8$ hatayı olduğundan küçük kestirir.
 :::
 

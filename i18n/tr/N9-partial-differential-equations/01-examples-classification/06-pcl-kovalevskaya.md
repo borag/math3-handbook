@@ -1,7 +1,7 @@
 ---
 title: "Analitik veriler"
 source: content/N9-partial-differential-equations/01-examples-classification/06-pcl-kovalevskaya.md
-source_hash: "6d0db2aa"
+source_hash: "bde1e753"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $\Omega \subseteq \mathbb{C}^n$ açık olsun. Sürekliyse ve ötekiler sabitken 
 $$ P_r = \{ x \in \mathbb{C}^n : |x_j| < r \text{, şu değerler için: } j = 1, \dots, n \} , \qquad \lVert v \rVert_r = \sup_{x \in P_r} \max_i |v_i(x)| $$
 olsun. $N \times N$ boyutlu bir $A$ matris fonksiyonu için $\lVert A \rVert_r = \sup_{x \in P_r} \max_i \sum_l |A_{il}(x)|$ olsun. O zaman $\lVert Av \rVert_r \le \lVert A \rVert_r \lVert v \rVert_r$ olur.
 
-::: lemma lem:pcl-loss (Bir türev yarıçapın bir parçasına mal olur)
+::: lemma lem:pcl-loss (Bir türev yarıçapın bir parçasına mal olur) {lean="none: this library has it only in one complex variable, not on a polydisc"}
 $v \colon P_r \to \mathbb{C}^N$ holomorf ve $0 < \varepsilon < r$ olsun. O zaman her $v_{x_j}$, $P_r$ üzerinde holomorftur. $\lVert v \rVert_r < \infty$ ise $\lVert v_{x_j} \rVert_{r - \varepsilon} \le \frac{1}{\varepsilon} \lVert v \rVert_r$ olur.
 :::
 
@@ -22,9 +22,6 @@ $v \colon P_r \to \mathbb{C}^N$ holomorf ve $0 < \varepsilon < r$ olsun. O zaman
 Önce sınırı ispatlayalım. $\lVert v \rVert_r < \infty$, $x \in P_{r - \varepsilon}$ ve $0 < \rho < \varepsilon$ olsun. Her $v_i$ bileşeni, yalnızca $x_j$ değişkeninin fonksiyonu olarak, $x_j$ merkezli $\rho$ yarıçaplı kapalı diski içeren bir açık küme üzerinde holomorftur. Cauchy kestirimi (@thm:cif-estimates) $|\partial_{x_j} v_i(x)| \le \lVert v \rVert_r / \rho$ verir. $\rho \to \varepsilon$ alın. İlk iddia için $x$, bir $x^0 \in P_r$ noktasının yakınında olsun. @thm:cif-derivative-formula gereğince, $x^0_j$ çevresinde sabit tutulan küçük bir $\Gamma$ çemberiyle şu elde edilir:
 $$ v_{x_j}(x) = \frac{1}{2\pi i} \oint_\Gamma \frac{v(x_1, \dots, \zeta, \dots, x_n)}{(\zeta - x_j)^2} \, d\zeta , $$
 burada $\zeta$, $j$ yerindedir. İntegrant $(\zeta, x)$'e göre sürekli ve her $x_l$'ye göre holomorftur. Demek ki integral $x$'e göre süreklidir ve @prop:cif-integral-holomorphic gereğince her $x_l$'ye göre holomorftur.
-:::
-
-::: lean lem:pcl-loss
 :::
 
 ## Teorem

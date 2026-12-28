@@ -1,7 +1,7 @@
 ---
 title: Değişmez integraller
 source: content/N10-dynamical-systems/11-ergodic-basics/02-erg-invariant-integrals.md
-source_hash: "da098072"
+source_hash: "06202fba"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,7 @@ reviewed_by: ""
 
 ::: definition def:erg-invariant-integral (Değişmez integral)
 $f$ dönüşümünün **değişmez integral**i (invariant integral), şu koşulları sağlayan doğrusal bir $J \colon C(X) \to \mathbb{R}$ dönüşümüdür:
+
 1. $\varphi \ge 0$ olduğunda $J(\varphi) \ge 0$ ve $J(1) = 1$;
 2. Her $\varphi \in C(X)$ için $J(\varphi \circ f) = J(\varphi)$.
 :::

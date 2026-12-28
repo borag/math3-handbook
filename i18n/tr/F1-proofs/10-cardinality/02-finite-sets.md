@@ -1,7 +1,7 @@
 ---
 title: Sonlu kümeler
 source: content/F1-proofs/10-cardinality/02-finite-sets.md
-source_hash: "2170371c"
+source_hash: "9da07ba5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir kümenin elemanlarını sayarken onları birbiri ardına gösterir ve “bir
 
 ::: definition def:finite-set (Sonlu küme)
 Bir $n \in \mathbb{N}$ için $A \approx \{1, 2, \dots, n\}$ ise $A$ kümesine **sonlu küme** (finite set) denir. $n = 0$ için $\{1, \dots, n\}$ kümesi boş kümedir. Sonlu olmayan bir kümeye **sonsuz küme** (infinite set) denir.
+:::
+
+::: lean def:finite-set
 :::
 
 Yani $\{a, e, i, o, u\}$ kümesi $\{1, 2, 3, 4, 5\}$ kümesiyle eşgüçlü olduğundan sonludur ve boş küme de sonludur. Bir kümenin sonsuz olduğunu göstermek için onun $\{1, \dots, n\}$ kümelerinin hiçbiriyle eşgüçlü olmadığını göstermelisiniz. Bunu $\mathbb{N}$ için bu kısmın sonunda yapacağız.
@@ -49,6 +52,9 @@ $m > n$ ise $\{1, \dots, m\}$ kümesinden $\{1, \dots, n\}$ kümesine birebir bi
 Böyle bir $f$ fonksiyonu olsaydı, $n + 1 \leq m$ olduğundan $f$'nin $\{1, \dots, n + 1\}$ kümesine kısıtlaması birebir olurdu. Bu, @thm:no-injection-succ ile çelişir.
 :::
 
+::: lean cor:card-no-injection
+:::
+
 ## Eleman sayısı
 
 ::: corollary cor:card-well-defined (Sonlu bir kümenin büyüklüğü iyi tanımlıdır)
@@ -59,8 +65,14 @@ $A \approx \{1, \dots, m\}$ ve $A \approx \{1, \dots, n\}$ ise $m = n$ olur.
 @prop:card-equinumerous-equivalence ile $\{1, \dots, m\} \approx \{1, \dots, n\}$ olur. $m \neq n$ olduğunu, diyelim $m > n$ olduğunu varsayalım. O zaman $\{1, \dots, m\}$ kümesinden $\{1, \dots, n\}$ kümesine bir birebir örten fonksiyon birebirdir ve bu, @cor:card-no-injection ile çelişir. $m < n$ durumu, ters fonksiyonla aynıdır.
 :::
 
+::: lean cor:card-well-defined
+:::
+
 ::: definition def:cardinality-finite (Sonlu bir kümenin eleman sayısı)
 $A$ sonlu bir küme olsun. $A \approx \{1, \dots, n\}$ olan tek $n \in \mathbb{N}$ sayısı, $A$'nın eleman sayısıdır veya **kardinalite**sidir (cardinality). Bunu $\lvert A \rvert = n$ diye yazarız.
+:::
+
+::: lean def:cardinality-finite
 :::
 
 Bu, Bölüm 4'teki $\lvert A \rvert$ gösterimidir ve artık bir tanımı vardır. Bir kümeyi saymak, $\{1, \dots, n\}$ kümesinden ona bir birebir örten fonksiyon kurmaktır ve @cor:card-well-defined, aynı kümenin her sayımının aynı $n$ sayısını verdiğini söyler. İki sonlu küme, @prop:card-equinumerous-equivalence gereğince ancak ve ancak eleman sayıları aynıysa eşgüçlüdür.
@@ -73,6 +85,9 @@ $A$ ve $B$, $\lvert A \rvert > \lvert B \rvert$ olan sonlu kümeler olsun. O zam
 
 ::: proof
 $m = \lvert A \rvert$ ve $n = \lvert B \rvert$ olsun ve $u \colon \{1, \dots, m\} \to A$ ile $v \colon B \to \{1, \dots, n\}$ birebir örten fonksiyonlarını alın. $f$ birebir olsaydı, @prop:comp-injective ile $v \circ f \circ u$, $\{1, \dots, m\}$ kümesinden $\{1, \dots, n\}$ kümesine birebir bir fonksiyon olurdu ve $m > n$ olurdu. Bu, @cor:card-no-injection ile çelişir.
+:::
+
+::: lean cor:card-pigeonhole
 :::
 
 Bu önerme **güvercin yuvası ilkesi**dir (pigeonhole principle). Bu ilke, “daha büyük bir kümeden birebir fonksiyon yoktur” önermesinin sonlu kümeler için olan sürümüdür ve şaşırtıcı görünen birçok kullanımı vardır.
@@ -105,6 +120,9 @@ $A$ sonlu bir küme ve $S \subseteq A$ olsun. O zaman $S$ sonludur ve $\lvert S 
 Şimdi $A$, $\lvert A \rvert = n$ olan herhangi bir sonlu küme olsun ve $u \colon A \to \{1, \dots, n\}$ birebir örten bir fonksiyon olsun. O zaman $u$, $S$ kümesinden $\{1, \dots, n\}$ kümesinin $u(S)$ alt kümesine birebir örten bir fonksiyon verir. İlk adıma göre $u(S)$ sonludur ve en çok $n$ elemanı vardır, dolayısıyla $S$ de öyledir. $\lvert S \rvert = n$ ise $u(S) = \{1, \dots, n\}$ olur ve $u$ birebir örten olduğundan $S = A$ olur.
 :::
 
+::: lean prop:card-subset-finite
+:::
+
 ::: proposition prop:card-finite-proper-subset (Sonlu bir küme öz alt kümelerinden büyüktür)
 Sonlu bir küme, kendisinin hiçbir öz alt kümesiyle eşgüçlü değildir.
 :::
@@ -113,12 +131,18 @@ Sonlu bir küme, kendisinin hiçbir öz alt kümesiyle eşgüçlü değildir.
 $A$ sonlu ve $S \subsetneq A$ olsun. @prop:card-subset-finite gereğince $S$ sonludur ve $\lvert S \rvert \leq \lvert A \rvert$ olur; eşitlik ise $S = A$ verirdi. Yani $\lvert S \rvert < \lvert A \rvert$ olur ve @cor:card-well-defined ile $S \not\approx A$ olur.
 :::
 
+::: lean prop:card-finite-proper-subset
+:::
+
 ::: proposition prop:card-nat-infinite (Doğal sayılar sonsuz bir küme oluşturur)
 $\mathbb{N}$ kümesi sonsuzdur. Daha genel olarak, birebir bir $f \colon \mathbb{N} \to A$ fonksiyonu varsa $A$ kümesi sonsuzdur.
 :::
 
 ::: proof
 $n \mapsto n + 1$ fonksiyonu, @ex:card-hilbert-hotel örneğindeki gibi, $\mathbb{N}$ kümesinden onun öz alt kümesi $\mathbb{N} \setminus \{0\}$ kümesine birebir örten bir fonksiyondur. $\mathbb{N}$ sonlu olsaydı bu, @prop:card-finite-proper-subset ile çelişirdi. İkinci önerme için $f$, $\mathbb{N}$ kümesinden $A$ kümesinin $f(\mathbb{N})$ alt kümesine birebir örten bir fonksiyondur. $A$ sonlu olsaydı @prop:card-subset-finite gereğince $f(\mathbb{N})$ sonlu olurdu, $\mathbb{N}$ de öyle olurdu.
+:::
+
+::: lean prop:card-nat-infinite
 :::
 
 Yani $\mathbb{Z}$, $\mathbb{Q}$ ve $\mathbb{R}$ sonsuzdur, çünkü her biri $\mathbb{N}$ kümesini içerir. 1888'de Richard Dedekind, @prop:card-finite-proper-subset önermesini tersine çevirip bir tanım olarak kullandı: bir küme, kendisinin bir öz alt kümesiyle eşgüçlü olduğunda sonsuzdur. İki tanım uyuşur, ama bizim anlamımızdaki her sonsuz kümenin $\mathbb{N}$'nin bir kopyasını içerdiğinin ispatı, seçim aksiyomunun bir biçimini gerektirir (@exr:card-infinite-countable-subset).

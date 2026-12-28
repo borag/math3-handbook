@@ -1,7 +1,7 @@
 ---
 title: Avcılar ve av hayvanları
 source: content/N4-ordinary-differential-equations/11-phase-plane/04-phpl-lotka-volterra.md
-source_hash: "8301e841"
+source_hash: "609b81f4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$ H(x, y) = d x - c \log x + b y - a \log y . $$ {#eq:phpl-lv-integral}
 $Q$ içindeki bir çözüm boyunca şu eşitlik geçerlidir:
 $$ \frac{d}{dt} H = \Big( d - \frac{c}{x} \Big) x (a - b y) + \Big( b - \frac{a}{y} \Big) y (dx - c) = (dx - c)(a - by) + (by - a)(dx - c) = 0 . $$
 
-::: theorem thm:phpl-lotka-volterra (Lotka ve Volterra çevrimleri)
+::: theorem thm:phpl-lotka-volterra (Lotka ve Volterra çevrimleri) {lean="none: this library has only that `H` is constant along a solution, not that the orbits are closed"}
 $Q$ içinde @eq:phpl-lotka-volterra sisteminin $\mathbf{p}$ dışındaki her yörüngesi, $\mathbf{p}$ etrafında kapalı bir yörüngedir ve noktalarından geçen $H$ düzey eğrisidir. $(x, y)$, $T$ periyotlu periyodik bir çözümse şu eşitlikler geçerlidir:
 $$ \frac1T \int_0^T x(t) \, dt = \frac{c}{d} , \qquad \frac1T \int_0^T y(t) \, dt = \frac{a}{b} . $$ {#eq:phpl-lv-averages}
 :::
@@ -37,9 +37,6 @@ $\mathbf{x}$, $Q$ içindeki $\mathbf{q} \ne \mathbf{p}$ noktasından geçen bir 
 Dolayısıyla çözüm, $\{ y = a/b , \, x > c/d \}$ yarı doğrusundan ayrıldıktan sonra ona geri döner. Bu yarı doğru üzerinde $H(x, a/b) = \varphi(x) + \psi(a/b)$ olur ve $\varphi$, $x > c/d$ için kesin artandır, bu yüzden $h$ düzeyi yarı doğruyu tek noktada keser. Böylece çözüm aynı noktaya döner ve @exr:exu-periodic gereğince periyodiktir. Her bölgede düzey kümesi, bir yarı doğrudan diğerine giden tek bir yaydır, çünkü orada $y$ bu yay boyunca $x$'in monoton bir fonksiyonudur ve çözüm yayın tamamı boyunca ilerler. Yani yörünge, düzey eğrisinin tamamıdır.
 
 Ortalamalar için birinci denklemi $x$'e bölün: $(\log x)' = a - b y$. Bir periyot üzerinde integralini almak $0 = \log x(T) - \log x(0) = aT - b \int_0^T y \, dt$ verir. Aynı biçimde $(\log y)' = -c + d x$, $x$'in ortalamasını verir.
-:::
-
-::: lean thm:phpl-lotka-volterra
 :::
 
 ::: example ex:phpl-lv-numbers (Hesaplanmış bir çevrim)

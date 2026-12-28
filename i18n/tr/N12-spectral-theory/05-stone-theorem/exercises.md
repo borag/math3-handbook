@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N12-spectral-theory/05-stone-theorem/exercises.md
-source_hash: "495f700c"
+source_hash: "30ee477f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ $\mathcal{S}(\mathbb{R}^n)$ üzerinde $H_n = -\Delta + 4\pi^2 |x|^2$ olsun. @pro
 :::
 
 ::: exercise exr:ston-strang-order {level=3}
-$A$ ve $B$ sınırlı ve öz-eşlenik, $S(\tau) = e^{i\tau A/2} e^{i\tau B} e^{i\tau A/2}$ ve $V(\tau) = e^{i\tau(A + B)}$ olsun. $\tau^2$ mertebesindeki terimlere kadar açarak ve kalanı kuvvet serilerinin kuyruklarıyla sınırlayarak $S(\tau) - V(\tau) = O(\tau^3)$ olduğunu gösterin. $C$, $\lVert A \rVert + \lVert B \rVert$'ye bağlı olmak üzere $|t| \le 1$ için $\lVert S(t/n)^n - V(t) \rVert \le C t^3 / n^2$ olduğunu çıkarın. $S(\tau) S(-\tau) = I$ eşitliğinin, küçük $\tau$ için $\log S(\tau)$'nun $\tau$'ya göre neden tek fonksiyon olmasını sağladığını, dolayısıyla onda neden $\tau^4$ mertebesinde bir terim görünmediğini açıklayın.
+$A$ ve $B$ sınırlı ve öz-eşlenik, $S(\tau) = e^{i\tau A/2} e^{i\tau B} e^{i\tau A/2}$ ve $V(\tau) = e^{i\tau(A + B)}$ olsun. $\tau^2$ mertebesindeki terimlere kadar açarak ve kalanı kuvvet serilerinin kuyruklarıyla sınırlayarak $S(\tau) - V(\tau) = O(\tau^3)$ olduğunu gösterin. $C$, $\lVert A \rVert + \lVert B \rVert$'ye bağlı olmak üzere $|t| \le 1$ için $\lVert S(t/n)^n - V(t) \rVert \le C |t|^3 / n^2$ olduğunu çıkarın. $S(\tau) S(-\tau) = I$ eşitliğinin, küçük $\tau$ için $\log S(\tau)$'nun $\tau$'ya göre neden tek fonksiyon olmasını sağladığını, dolayısıyla onda neden $\tau^4$ mertebesinde bir terim görünmediğini açıklayın.
 :::
 
 ::: exercise exr:ston-stone-announcement {level=4 source=stone1932b}
@@ -75,7 +75,7 @@ Bu alıştırma, Stone'un makalesinin [@stone1932b] teoremini pozitif tanımlı 
 
 ::: exercise exr:ston-ruelle {level=4 source=ruelle1969}
 $H$, $L^2(\mathbb{R}^n)$'de öz-eşlenik, $\chi_R$, $\{ |x| \le R \}$ kümesinin gösterge fonksiyonu olsun ve her $R$ için $\chi_R (H + i)^{-1}$'in kompakt olduğunu varsayalım. Ruelle iki spektral alt uzayı durumlarının hareketiyle nitelendirdi [@ruelle1969]. Şunu ispatlayın:
-$$ \mathcal{H}_c = \Big\{ x : \lim_{T \to \infty} \frac1T \int_0^T \lVert \chi_R e^{-itH} x \rVert^2 \, dt = 0 \text{, şu sayıların her biri için: } R \Big\} , \qquad \mathcal{H}_{pp} = \Big\{ x : \lim_{R \to \infty} \sup_{t} \lVert (1 - \chi_R) e^{-itH} x \rVert = 0 \Big\} . $$
+$$ \begin{gathered} \mathcal{H}_c = \Big\{ x : \lim_{T \to \infty} \frac1T \int_0^T \lVert \chi_R e^{-itH} x \rVert^2 \, dt = 0 \text{, şu sayıların her biri için: } R \Big\} , \\ \mathcal{H}_{pp} = \Big\{ x : \lim_{R \to \infty} \sup_{t} \lVert (1 - \chi_R) e^{-itH} x \rVert = 0 \Big\} . \end{gathered} $$
 $\subset$ için @ex:ston-sech-well örneğindeki gibi ilerleyin ve @exr:ston-rage-pp alıştırmasını kullanın. $\supset$ için $x = x_{pp} + x_c$ yazın ve $x$ üzerindeki koşulun $x_{pp}$'ye ya da $x_c$'ye geçtiğini gösterin.
 :::
 

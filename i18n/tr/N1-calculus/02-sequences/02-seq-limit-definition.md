@@ -1,7 +1,7 @@
 ---
 title: Limitin tanımı
 source: content/N1-calculus/02-sequences/02-seq-limit-definition.md
-source_hash: "2faeb2ca"
+source_hash: "6a5dc1d5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $a_n = (2n + 1)/(n + 1)$ dizisi ve limiti olan 2'nin çevresindeki, yarı geniş
 
 ::: definition def:convergent-sequence (Yakınsak ve ıraksak diziler)
 Limiti olan, yani bir $L \in \mathbb{R}$ sayısına yakınsayan bir diziye **yakınsak** (convergent) dizi denir; böyle bir dizi **yakınsar**. Limiti olmayan bir diziye **ıraksak** (divergent) dizi denir; böyle bir dizi **ıraksar**.
+:::
+
+::: lean def:convergent-sequence
 :::
 
 ## Bir oyun olarak tanım

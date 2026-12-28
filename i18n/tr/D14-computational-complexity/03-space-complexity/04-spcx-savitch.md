@@ -1,7 +1,7 @@
 ---
 title: Savitch teoremi
 source: content/D14-computational-complexity/03-space-complexity/04-spcx-savitch.md
-source_hash: "785754d5"
+source_hash: "3c3f2745"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Zaman için, tahminlerin yerine deterministik bir makine koymanın bilinen en iy
 ::: theorem thm:spcx-savitch (Savitch) {lean="none: Mathlib has no space classes"}
 $S$ alanda kurulabilir olsun ve $S(n) \geq \log n$ olsun. O zaman şu geçerlidir:
 $$ \mathrm{NSPACE}(S) \subseteq \mathrm{SPACE}(S^2) . $$
-Buna [[savitch-theorem|**Savitch teoremi**]] (Savitch's theorem) denir.
+Buna **Savitch teoremi** (Savitch's theorem) denir.
 :::
 
 İspat, labirent yöntemini konfigürasyon çizgesi üzerinde çalıştırır. Bu çizge bellek için fazla büyüktür, ama ayrıtları hesaplanabilir.

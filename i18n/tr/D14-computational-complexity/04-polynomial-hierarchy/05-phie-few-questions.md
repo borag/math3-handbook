@@ -1,7 +1,7 @@
 ---
 title: Az sayıda soru
 source: content/D14-computational-complexity/04-polynomial-hierarchy/05-phie-few-questions.md
-source_hash: "79707716"
+source_hash: "302dbefe"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 $\mathrm{DP}$ sınıfı, $L_1 \in \mathrm{NP}$ ve $L_2 \in \mathrm{coNP}$ olmak üzere $L_1 \cap L_2$ kümelerinden oluşur.
 :::
 
-Bu sınıfa [[complexity-class-dp|**DP sınıfı**]] (class DP) denir. $\mathrm{NP}$'yi ve $\mathrm{coNP}$'yi içerir, çünkü $L_2$ ya da $L_1$ bütün kelimelerin kümesi olabilir. Bir makine $L_1$ için bir soru, $L_2$'nin tümleyeni için de bir soru sorar, dolayısıyla $\mathrm{DP} \subseteq \mathrm{P}^{\mathrm{NP}}$ olur.
+Bu sınıfa **DP sınıfı** (class DP) denir. $\mathrm{NP}$'yi ve $\mathrm{coNP}$'yi içerir, çünkü $L_2$ ya da $L_1$ bütün kelimelerin kümesi olabilir. Bir makine $L_1$ için bir soru, $L_2$'nin tümleyeni için de bir soru sorar, dolayısıyla $\mathrm{DP} \subseteq \mathrm{P}^{\mathrm{NP}}$ olur.
 
 ::: pitfall pit:phie-dp (DP, NP ile coNP'nin kesişimi değildir)
 $\mathrm{NP} \cap \mathrm{coNP}$'nin bir kümesi her iki sınıftadır. $\mathrm{DP}$'nin bir kümesi ise, her sınıftan bir tane olmak üzere iki kümenin kesişimidir. $\mathrm{DP}$, $\mathrm{NP}$'yi içerdiğinden, bu iki sınıf ancak ve ancak $\mathrm{NP} = \mathrm{coNP}$ ise eşittir.

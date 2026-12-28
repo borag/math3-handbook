@@ -1,7 +1,7 @@
 ---
 title: Düzgün süreklilik
 source: content/N1-calculus/06-intervals/04-int-uniform.md
-source_hash: "26deb301"
+source_hash: "4ee9a98a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Fark, niceleyicilerin sırasındadır. $D$ üzerinde süreklilik şunu söyler: 
 ::: definition def:uniformly-continuous (Düzgün süreklilik)
 $f : D \to \mathbb{R}$ bir fonksiyon olsun. Her $\varepsilon > 0$ için, şu koşulu sağlayan bir $\delta > 0$ varsa, $f$ fonksiyonuna $D$ üzerinde **düzgün sürekli** (uniformly continuous) denir:
 $$ |f(x) - f(y)| < \varepsilon \quad\text{şu koşulu sağlayan her } x, y \in D \text{ için: } |x - y| < \delta . $$
+:::
+
+::: lean def:uniformly-continuous
 :::
 
 Düzgün sürekli bir fonksiyon her noktada süreklidir: $y = a$ alın. İlk örnekler, @exr:cont-lipschitz içindeki gibi $|f(x) - f(y)| \le K|x - y|$ biçimindeki sınırlardan gelir; bu durumda $\delta = \varepsilon/K$ işe yarar.
@@ -55,6 +58,9 @@ $f$ fonksiyonu $[a, b]$ üzerinde sürekli olsun. O zaman $f$ fonksiyonu $[a, b]
 
 ::: proof
 Öyle olmadığını varsayın. @prop:int-not-uniform gereğince bir $\varepsilon > 0$ ile $[a, b]$ içinde, $x_n - y_n \to 0$ ve $|f(x_n) - f(y_n)| \ge \varepsilon$ olan $(x_n)$, $(y_n)$ dizileri vardır. @thm:bolzano-weierstrass gereğince bir $(x_{n_k})$ alt dizisinin bir $c$ limiti vardır ve @prop:limit-preserves-le gereğince $c \in [a, b]$ olur. O zaman $y_{n_k} = x_{n_k} - (x_{n_k} - y_{n_k}) \to c - 0 = c$ olur. @cor:cont-sequential gereğince hem $f(x_{n_k})$ hem de $f(y_{n_k})$, $f(c)$'ye yakınsar, dolayısıyla farkları 0'a yakınsar. Bu, $|f(x_{n_k}) - f(y_{n_k})| \ge \varepsilon$ ile çelişir.
+:::
+
+::: lean thm:heine-cantor
 :::
 
 Örneğin, @ex:cont-sqrt içindeki $\delta = \varepsilon\sqrt a$ tersini düşündürse de $\sqrt x$ fonksiyonu $[0, 1]$ üzerinde düzgün süreklidir. O $\delta$ yalnızca bir seçimdi, en büyüğü değildi; 0'ın yakınında $\delta = \varepsilon^2$ seçimi bütün noktalar için işe yarar (@exr:int-sqrt-uniform). Teorem $\delta$ için bir formül vermez, ama bir güvence verir. $f$ fonksiyonu $[a, b]$ üzerinde sürekliyse ve adımı $\delta$ olan bir ızgara üzerinde bir değer tablosu verilmişse, $f$'nin her değeri, en yakın ızgara noktasındaki değerden $\varepsilon$'dan az uzaktadır. Bölüm 10 bu güvenceyi, sürekli fonksiyonların integrallerinin olduğunu ispatlamak için kullanır.

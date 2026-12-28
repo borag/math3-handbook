@@ -1,7 +1,7 @@
 ---
 title: Disk içinde Cauchy teoremi
 source: content/N5-complex-analysis/03-cauchy-theorem/05-cint-disc.md
-source_hash: "1aa7f040"
+source_hash: "421ff4bb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Goursat teoremi ile @sec:cint-primitives kısmındaki ilkel kurulumu birbirine i
 
 ## Teorem
 
-::: theorem thm:cint-cauchy-disc (Yıldız biçimli kümeler için Cauchy teoremi)
+::: theorem thm:cint-cauchy-disc (Yıldız biçimli kümeler için Cauchy teoremi) {lean="none: this library has the theorem only for a disc, not for a star-shaped set"}
 $U$, bir $c$ noktasına göre yıldız biçimli olan açık bir küme olsun, örneğin bir disk ya da dışbükey bir açık küme. $f$, $U$ üzerinde holomorf olsun ya da $U$ üzerinde sürekli ve bir $p$ noktası için $U \setminus \{p\}$ üzerinde holomorf olsun. O zaman $f$'nin $U$ üzerinde bir ilkeli vardır ve $U$ içindeki her kapalı parçalı pürüzsüz $\gamma$ eğrisi için şu eşitlik geçerlidir:
 $$ \oint_\gamma f(z) \, dz = 0 $$ {#eq:cint-cauchy}
 
@@ -18,9 +18,6 @@ $$ \oint_\gamma f(z) \, dz = 0 $$ {#eq:cint-cauchy}
 
 ::: proof
 $T \subseteq U$, köşelerinden biri $c$ olan bir üçgen olsun. @thm:cint-goursat gereğince, iki biçiminden hangisi söz konusuysa, $\oint_{\partial T} f = 0$ olur. Böylece @cor:cint-primitive-star sonucu $F(z) = \int_{[c, z]} f(w) \, dw$ ilkelini verir. Sonra @eq:cint-cauchy, @thm:cint-primitive-integral teoreminden çıkar.
-:::
-
-::: lean thm:cint-cauchy-disc
 :::
 
 Bu, ilk biçimiyle **Cauchy teoremi**dir (Cauchy's theorem). @fig:cint-star yıldız biçimli bir kümeyi ve ilkeli tanımlayan, merkezden çıkan doğru parçalarını gösteriyor. Bir disk merkezine göre, dışbükey bir küme de her noktasına göre yıldız biçimlidir.
@@ -39,7 +36,7 @@ $1/z$ fonksiyonu, $C(2, 1)$ çemberini içeren $D(2, \frac32)$ diski üzerinde h
 
 Cauchy'nin 1846 tarihli kendi ispatı Green teoremini kullandı. Bu ispat sürekli bir türev ister, Goursat'nın ispatı istemez. Buna karşılık Green teoreminin uygulanabildiği her bölge için, yıldız biçimli olsun olmasın, geçerlidir. [[wirtinger-derivatives|Wirtinger türevleriyle]], burada @def:hol-wirtinger içindeki $\frac{\partial f}{\partial \bar z} = \frac12 \big( \frac{\partial f}{\partial x} + i \frac{\partial f}{\partial y} \big)$ ile, ispat şöyle yazılır.
 
-::: proposition prop:cint-green (Green teoremiyle Cauchy teoremi)
+::: proposition prop:cint-green (Green teoremiyle Cauchy teoremi) {lean="none: this library has the formula only for a rectangle, not for a region with a piecewise smooth boundary"}
 $D$, sınırı $\partial D$, @thm:green-general teoremindeki gibi yönlendirilmiş, sonlu sayıda parçalı pürüzsüz kapalı eğriden oluşan sınırlı bir bölge olsun. $f$'nin, $D$ ile $\partial D$'yi içeren açık bir küme üzerinde sürekli kısmi türevleri olsun. O zaman
 $$ \oint_{\partial D} f(z) \, dz = 2i \iint_D \frac{\partial f}{\partial \bar z} \, dA . $$ {#eq:cint-green}
 $f$ holomorf ise integral $0$'dır.
@@ -49,9 +46,6 @@ $f$ holomorf ise integral $0$'dır.
 $f = u + iv$ yazın. @eq:cint-real-parts ve Green teoremi şunu verir:
 $$ \oint_{\partial D} f \, dz = \iint_D \big( -v_x - u_y \big) \, dA + i \iint_D \big( u_x - v_y \big) \, dA . $$
 Sağ taraftaki integrand $i(u_x - v_y) - (v_x + u_y) = i \big( (u_x + i v_x) + i (u_y + i v_y) \big) = i (f_x + i f_y)$ olur. Bu, $2i \, \partial f / \partial \bar z$ ifadesidir. Holomorf bir $f$ için $u_x = v_y$ ve $u_y = -v_x$ Cauchy-Riemann denklemleri geçerlidir (@thm:hol-cauchy-riemann), bu yüzden $\partial f / \partial \bar z = 0$ olur.
-:::
-
-::: lean prop:cint-green
 :::
 
 $f(z) = \bar z$ için $\partial f / \partial \bar z = 1$ olur ve @eq:cint-green, $\oint_{\partial D} \bar z \, dz = 2i \operatorname{area}(D)$ sonucunu verir. Birim disk için bu, @ex:cint-path-dependence içindeki $2\pi i$ değeridir.

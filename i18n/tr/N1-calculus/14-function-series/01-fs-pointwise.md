@@ -1,7 +1,7 @@
 ---
 title: Noktasal yakınsaklık ve kaybettikleri
 source: content/N1-calculus/14-function-series/01-fs-pointwise.md
-source_hash: "04198a6d"
+source_hash: "15e619d1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Geometrik serinin kısmi toplamları $s_n(x) = 1 + x + \cdots + x^{n-1}$ polinom
 $D \subseteq \mathbb{R}$ olsun ve $n = 1, 2, 3, \dots$ için $f_n : D \to \mathbb{R}$ ile $f : D \to \mathbb{R}$ fonksiyonlar olsun. Her $x \in D$ için $f_n(x) \to f(x)$ ise $(f_n)$ dizisi $D$ üzerinde $f$'ye noktasal olarak yakınsar; buna **noktasal yakınsaklık** (pointwise convergence) denir. @def:sequence-limit ile açık yazılışı şöyledir: her $x \in D$ ve her $\varepsilon > 0$ için öyle bir $N$ vardır ki
 $$ |f_n(x) - f(x)| < \varepsilon \quad\text{şu değerlerin her biri için: } n \ge N . $$ {#eq:fs-pointwise}
 O zaman $f$, $(f_n)$ dizisinin noktasal limitidir ve $D$ üzerinde $f_n \to f$ yazarız.
+:::
+
+::: lean def:pointwise-convergence
 :::
 
 @eq:fs-pointwise içindeki $N$, $\varepsilon$'a ve $x$'e bağlı olabilir. Noktasal limit tektir, çünkü her $f_n(x)$ sayı dizisinin limiti tektir.

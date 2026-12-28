@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N6-measure/12-riesz-representation/solutions.md
-source_hash: "8ca5ca4a"
+source_hash: "c192f1db"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -112,7 +112,7 @@ Adım 2. $f$, $\mu(A) < \infty$ olan bir $A$ dışında $0$ olsun. $A \cap \{|f|
 
 ::: solution exr:rmk-weak-cdf
 $x$ ve $h > 0$ sabit olsun. $g$, $(-\infty, x]$ üzerinde $1$, $[x + h, \infty)$ üzerinde $0$ ve arada doğrusal olsun; $G(y) = g(y + h)$ olsun. İkisi de sınırlı ve süreklidir ve $G \le \mathbf{1}_{(-\infty, x]} \le g$. Dolayısıyla şu sağlanır:
-$$ F(x - h) \le \int G \, d\mu = \lim_n \int G \, d\mu_n \le \liminf_n F_n(x) \le \limsup_n F_n(x) \le \lim_n \int g \, d\mu_n = \int g \, d\mu \le F(x + h) . $$
+$$ \begin{aligned} F(x - h) &\le \int G \, d\mu = \lim_n \int G \, d\mu_n \le \liminf_n F_n(x) \\ &\le \limsup_n F_n(x) \le \lim_n \int g \, d\mu_n = \int g \, d\mu \le F(x + h) . \end{aligned} $$
 $h \to 0$ alın. $F$, $x$ noktasında sürekli ise iki uç da $F(x)$'e yakınsar.
 :::
 

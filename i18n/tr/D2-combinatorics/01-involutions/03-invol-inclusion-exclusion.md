@@ -1,7 +1,7 @@
 ---
 title: Bir involüsyon olarak içerme ve dışlama
 source: content/D2-combinatorics/01-involutions/03-invol-inclusion-exclusion.md
-source_hash: "900edf53"
+source_hash: "1a792257"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ D1, içerme ve dışlama ilkesini formülün her elemanı kaç kez saydığını
 
 $U$ sonlu bir küme olsun ve $A_1, \dots, A_n \subseteq U$ olsun. D1'deki gibi $A_J = \bigcap_{i \in J} A_i$ ve $A_\varnothing = U$ alın. $x \in U$ için $P(x) = \{ i : x \in A_i \}$, $x$'in özelliklerinin kümesi olsun.
 
-::: proposition prop:invol-inclusion-exclusion (Bir involüsyonla içerme ve dışlama)
+::: proposition prop:invol-inclusion-exclusion (Bir involüsyonla içerme ve dışlama) {lean="none: this library has only the value of the signed sum, not the involution"}
 $\Omega$, $x \in U$ ve $T \subseteq P(x)$ olan $(x, T)$ ikililerinin kümesi olsun ve işaret $(-1)^{\lvert T \rvert}$ olsun. Şu dönüşüm
 $$ \iota(x, T) = \begin{cases} (x, T \triangle \{\min P(x)\}) & \text{eğer } P(x) \neq \varnothing , \\ (x, T) & \text{eğer } P(x) = \varnothing \end{cases} $$
 $\Omega$ üzerinde işaret değiştiren bir involüsyondur. Sabit noktaları, $x$'in hiçbir $A_i$ içinde olmadığı $(x, \varnothing)$ ikilileridir ve
@@ -21,9 +21,6 @@ $$ \Bigl\lvert U \setminus \bigcup_{i=1}^n A_i \Bigr\rvert = \sum_{J \subseteq [
 
 ::: proof
 $(x, T)$ ikilisi, ancak ve ancak $x \in A_T$ olduğunda $\Omega$ içindedir. Bu yüzden her $J \subseteq [n]$ için $T = J$ olan ikililer $A_J$ kümesinin elemanlarıdır ve $\Omega$ kümesinin işaretli toplamı sağ taraftır. Dönüşüm $x$'i korur, dolayısıyla $P(x)$'i ve onun en küçük elemanı $i_0$'ı da korur. $T \triangle \{i_0\}$ kümesi yine $P(x)$ kümesinin bir alt kümesidir. $i_0$'ı iki kez ekleyip çıkarmak $T$'yi geri verir, bu yüzden $\iota$ bir involüsyondur ve sabit noktaların dışında $\lvert T \rvert$ değerini bir değiştirir. $P(x) \neq \varnothing$ ise $(x, T)$ sabit değildir. $P(x) = \varnothing$ ise tek seçenek $T = \varnothing$ olur. Dolayısıyla sabit noktalar, $P(x) = \varnothing$ olan $(x, \varnothing)$ ikilileridir, hepsi pozitiftir ve @thm:invol-signed-sum formülü verir.
-:::
-
-::: lean prop:invol-inclusion-exclusion
 :::
 
 İspat, @sec:invol-signed-sets kısmındaki örüntüyü kullanır. $x$ elemanı bir yer, yani en küçük özelliğini belirler ve involüsyon $T$'yi o yerde değiştirir. Yer yalnızca $x$'e bağlı olduğundan, $T$'yi değiştirmek yeri oynatmaz. @fig:invol-toggle içindeki resim üç eleman için ikilileri gösterir.
@@ -39,16 +36,13 @@ $$ \sum_{x \in U,\ P(x) = \varnothing} y^{w(x)} = \sum_{J \subseteq [n]} (-1)^{\
 
 Çoğu kullanımda $x$ elemanlarının kendileri birer yapıdır ve $T$, yapının bozuk olduğu yerlerden seçilmiş bir kümedir. $[n]$ kümesinin bir [[derangement|düzensiz sıralama]]sı, sabit noktası olmayan bir permütasyondur. Sayıları $D_n$, @eq:ie-derangements ile verilir.
 
-::: proposition prop:invol-derangement-involution (Bir involüsyonla düzensiz sıralamalar)
+::: proposition prop:invol-derangement-involution (Bir involüsyonla düzensiz sıralamalar) {lean="none: this library has only the formula for the number of derangements, not the involution"}
 $\Omega_n$, $\sigma$ bir $[n]$ permütasyonu ve $T$ de $\sigma$'nın sabit noktalarından oluşan bir küme olmak üzere $(\sigma, T)$ ikililerinin kümesi olsun ve işaret $(-1)^{\lvert T \rvert}$ olsun. $\sigma$'nın en küçük sabit noktasını $T$ içinde ekleyip çıkarmak işaret değiştiren bir involüsyondur ve bu involüsyonun sabit noktaları, $\sigma$ bir düzensiz sıralama olan $(\sigma, \varnothing)$ ikilileridir. Bu yüzden
 $$ D_n = \sum_{k=0}^{n} (-1)^k \binom{n}{k} (n - k)! . $$
 :::
 
 ::: proof
 Bu, $U$ kümesi $[n]$ permütasyonları ve $A_i$ kümesi $i$'yi sabit bırakan permütasyonlar olarak alındığında @prop:invol-inclusion-exclusion önermesinin ta kendisidir. $\lvert T \rvert = k$ olan ikilileri saymak için $T$ kümesini $\binom{n}{k}$ yolla seçin, sonra $T$'nin her noktasını sabit bırakan bir permütasyon seçin; bu, diğer $n - k$ noktanın bir permütasyonudur.
-:::
-
-::: lean prop:invol-derangement-involution
 :::
 
 $n = 3$ için işaretli toplam $6 - 3 \cdot 2 + 3 \cdot 1 - 1 = 2$ olur ve iki düzensiz sıralama $231$ ve $312$'dir. $\Omega_3$ içindeki 16 ikiliden 14'ünü involüsyon yedi çift olarak eşler. Örneğin birim permütasyonun sabit noktaları $1, 2, 3$'tür ve involüsyon her $T$ için $(123, T)$ ile $(123, T \triangle \{1\})$ ikililerini eşler.

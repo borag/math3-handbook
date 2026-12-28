@@ -1,7 +1,7 @@
 ---
 title: Riemann toplamları
 source: content/N1-calculus/10-riemann-integral/07-ri-riemann-sums.md
-source_hash: "244cc423"
+source_hash: "ad3473a3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Alt ve üst toplamlar, $f$ fonksiyonunun her parçadaki infimumunu ve supremumun
 ::: definition def:riemann-sum (Riemann toplamı)
 $P = \{x_0, \dots, x_n\}$, $[a, b]$ aralığının bir bölüntüsü olsun. Her parçadan birer tane olmak üzere seçilen $t_k \in [x_{k-1}, x_k]$ noktalarına etiket denir. $P$ bölüntüsü ve $t = (t_1, \dots, t_n)$ etiketleri birlikte bir **etiketli bölüntü** (tagged partition) oluşturur. $f$ fonksiyonunun bu etiketli bölüntü için **Riemann toplamı** (Riemann sum) şudur:
 $$ S(f, P, t) = \sum_{k=1}^{n} f(t_k) \, \Delta x_k . $$
+:::
+
+::: lean def:riemann-sum
 :::
 
 Her $k$ için $m_k \le f(t_k) \le M_k$ olduğundan her Riemann toplamı alt toplamla üst toplamın arasında kalır:
@@ -30,6 +33,9 @@ Riemann toplamlarının “parçalar küçüldükçe integrale yakınsadığın�
 ::: definition def:mesh (İncelik)
 Bir $P$ bölüntüsü için **incelik** (mesh), en geniş parçasının genişliğidir:
 $$ \operatorname{mesh}(P) = \max \{ \Delta x_k : k = 1, \dots, n \} . $$
+:::
+
+::: lean def:mesh
 :::
 
 Bir inceltmenin inceliği daha büyük olmaz. $n$ eşit parçalı bölüntünün inceliği $(b - a)/n$'dir. Küçük bir incelik, tek bir bölüntü için küçük bir farktan daha güçlü bir koşuldur: parçaların nerede olurlarsa olsunlar hepsinin kısa olmasını ister.
@@ -67,6 +73,9 @@ $$ \lim_{n \to \infty} \frac{b - a}{n} \sum_{k=1}^{n} f\Big( a + k \, \frac{b - 
 
 ::: proof
 $\varepsilon > 0$ olsun ve @thm:riemann-sums-converge içinden $\delta$ değerini alalım. $\operatorname{mesh}(P_n) \to 0$ olduğundan, $n \ge N$ için $\operatorname{mesh}(P_n) < \delta$ olan bir $N$ vardır. O zaman $|S(f, P_n, t^{(n)}) - \int f| < \varepsilon$ olur.
+:::
+
+::: lean cor:ri-riemann-sequence
 :::
 
 Sonuç, bazı toplam limitlerini integrale çevirir. Püf noktası, toplamı bir Riemann toplamı olarak görmektir.

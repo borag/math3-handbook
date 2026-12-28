@@ -1,7 +1,7 @@
 ---
 title: "F sisteminde veri"
 source: content/F7-type-theory/05-system-f/03-sysf-encodings.md
-source_hash: "53ac3832"
+source_hash: "f436a76a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -78,6 +78,7 @@ Bölüm 6'daki Girard teoremi gereğince her kapalı terimin bir normal biçimi 
 
 ::: proposition prop:sysf-numerals (Sayı terimleri üzerinde aritmetik)
 Her $A$ tipi, her $f : A \to A$ ve $a : A$ kapalı terimi ve her $m, n \ge 0$ için:
+
 1. $\overline{n}\,[A]\,f\,a \twoheadrightarrow_\beta f^n a$;
 2. $\mathrm{succ}\,\overline{n} \twoheadrightarrow_\beta \overline{n + 1}$, $\mathrm{add}\,\overline{m}\,\overline{n} \twoheadrightarrow_\beta \overline{m + n}$ ve $\mathrm{mul}\,\overline{m}\,\overline{n} \twoheadrightarrow_\beta \overline{m n}$;
 3. $\mathrm{iszero}\,\overline{0} \twoheadrightarrow_\beta \mathrm{true}$ ve $\mathrm{iszero}\,\overline{n + 1} \twoheadrightarrow_\beta \mathrm{false}$.

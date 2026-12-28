@@ -1,7 +1,7 @@
 ---
 title: "UIP ve K aksiyomu"
 source: content/F7-type-theory/11-identity-types/04-idty-uip.md
-source_hash: "74a1dd12"
+source_hash: "73de8e6b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Her $A$ tipi için, $A$ için K aksiyomu, ancak ve ancak $A$ için UIP geçerli 
 ::: proof
 K geçerli olsun. $x$'i sabitleyin ve her $y$ ve $q : \mathrm{Id}_A(x, y)$ için $\Pi p{:}\mathrm{Id}_A(x, y).\,\mathrm{Id}(p, q)$ önermesini, $x$ taban noktası ile $q$ üzerinde tabanlı yol tümevarımıyla ispatlayın. Başlangıç adımı $\Pi p{:}\mathrm{Id}_A(x, x).\,\mathrm{Id}(p, \mathrm{refl}_x)$ önermesidir. Bu, $C\,p = \mathrm{Id}(p, \mathrm{refl}_x)$ ailesi için K'dır ve $C\,\mathrm{refl}_x$ durumunun terimi $\mathrm{refl}_{\mathrm{refl}_x}$'tir.
 
-UIP geçerli olsun ve $C$, $c : C\,\mathrm{refl}_x$ ile $p : \mathrm{Id}_A(x, x)$ verilsin. UIP bir $u : \mathrm{Id}(\mathrm{refl}_x, p)$ yolu verir ve $\mathrm{transport}^C(u, c)$ terimi $C\,p$ tipindedir. ∎
+UIP geçerli olsun ve $C$, $c : C\,\mathrm{refl}_x$ ile $p : \mathrm{Id}_A(x, x)$ verilsin. UIP bir $u : \mathrm{Id}(\mathrm{refl}_x, p)$ yolu verir ve $\mathrm{transport}^C(u, c)$ terimi $C\,p$ tipindedir.
 :::
 
 ::: lean thm:idty-k-uip
@@ -62,7 +62,7 @@ Lean'de herhangi iki `p q : a = b` ispatı, `proof_irrel p q` ile ve hatta `rfl`
 :::
 
 ::: proof
-`Eq`, `Prop` içinde yaşar ve `proof_irrel : ∀ {a : Prop} (h₁ h₂ : a), h₁ = h₂`, tanımsal ispat ilgisizliği kuralından çıkan bir Lean teoremidir: bir önermenin iki terimi tanımsal olarak eşittir. Yani `p ≡ q` ve `rfl : p = p` terimi `p = q` tipindedir. K için `p ≡ rfl` olduğundan `C p ≡ C rfl` olur ve `c : C rfl` terimi çevrimle `C p` tipindedir. ∎
+`Eq`, `Prop` içinde yaşar ve `proof_irrel : ∀ {a : Prop} (h₁ h₂ : a), h₁ = h₂`, tanımsal ispat ilgisizliği kuralından çıkan bir Lean teoremidir: bir önermenin iki terimi tanımsal olarak eşittir. Yani `p ≡ q` ve `rfl : p = p` terimi `p = q` tipindedir. K için `p ≡ rfl` olduğundan `C p ≡ C rfl` olur ve `c : C rfl` terimi çevrimle `C p` tipindedir.
 :::
 
 ::: lean prop:idty-lean-uip

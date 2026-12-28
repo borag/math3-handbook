@@ -1,7 +1,7 @@
 ---
 title: Saatler
 source: content/D14-computational-complexity/01-time-hierarchy/03-tihi-clocks.md
-source_hash: "44048b23"
+source_hash: "20f729b2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Bir makinenin $T(n)$ adım sonra durabilmesi için önce $T(n)$'nin ne kadar büyük olduğunu, en çok yaklaşık $T(n)$ adımda bulması gerekir. $m \geq 1$ sayısının ikili gösterimi için $\operatorname{bin}(m)$, bu gösterimin uzunluğu için $\ell(m) = \lfloor \log m \rfloor + 1$ yazalım.
 
 ::: definition def:tihi-constructible (Zaman kurulabilir fonksiyon) {lean="none: Mathlib has no such bounds"}
-$T(n) \geq n + 1$ koşulunu sağlayan bir $T \colon \mathbb{N} \to \mathbb{N}$ fonksiyonunu bir makine fonksiyonun kendi zamanında hesaplıyorsa, bu fonksiyona [[time-constructible-function|**zaman kurulabilir fonksiyon**]] (time-constructible function) denir. Bu şu demektir: makine her $x$ girdisinde çıktı şeridine $\operatorname{bin}(T(|x|))$ yazar ve en çok $c \, T(|x|)$ adımda durur; burada $c$ bir sabittir.
+$T(n) \geq n + 1$ koşulunu sağlayan bir $T \colon \mathbb{N} \to \mathbb{N}$ fonksiyonunu bir makine fonksiyonun kendi zamanında hesaplıyorsa, bu fonksiyona **zaman kurulabilir fonksiyon** (time-constructible function) denir. Bu şu demektir: makine her $x$ girdisinde çıktı şeridine $\operatorname{bin}(T(|x|))$ yazar ve en çok $c \, T(|x|)$ adımda durur; burada $c$ bir sabittir.
 :::
 
 Alışılmış sınırlar bu türdendir, çünkü toplamlar ve çarpımlar bu özelliği korur.

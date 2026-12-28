@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/P2-statistics/11-analysis-of-variance/notes.md
-source_hash: "ecb8d331"
+source_hash: "8bf8301a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ George Snedecor 1934'te kareler ortalamalarının oranını doğrudan tablolaşt
 
 ## Buradan nereye
 
-Bölüm 12, normal doğrusal modeli genel olarak geliştirir: merkezî olmayan dağılımlar, Cochran teoremi ve herhangi bir doğrusal hipotezin $F$ testi. Tek yönlü $F$ testi bunun bir sonucu olarak çıkar. Rastgele etkiler ve varyans bileşenleri, karma modeller ve tekrarlı ölçümler, varyans analizini P7'de ve sonraki P15-P18 ciltlerinde genişletir. Makine öğrenmesinde, iç içe modellerin aynı karşılaştırması modeller arasında seçim yapar ve bir varyansın parçalara ayrılması her girdinin ne kadarını açıkladığını ölçer.
+Bölüm 12, normal doğrusal modeli genel olarak geliştirir: merkezî olmayan dağılımlar, Cochran teoremi ve herhangi bir doğrusal hipotezin $F$ testi. Tek yönlü $F$ testi bunun bir sonucu olarak çıkar. P7, dengeli tek yönlü bir düzen için varyans analizini rastgele etkilere ve varyans bileşenlerine genişletir. Genel karma modeller ve tekrarlı ölçümler, P7'nin ele almadığı başka genişletmelerdir. Makine öğrenmesinde, iç içe modellerin aynı karşılaştırması modeller arasında seçim yapar ve bir varyansın parçalara ayrılması her girdinin ne kadarını açıkladığını ölçer.
 
 ## Başka kitaplar
 

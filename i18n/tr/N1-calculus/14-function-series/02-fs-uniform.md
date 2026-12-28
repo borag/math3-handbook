@@ -1,7 +1,7 @@
 ---
 title: Düzgün yakınsaklık
 source: content/N1-calculus/14-function-series/02-fs-uniform.md
-source_hash: "94c19e15"
+source_hash: "c7d06264"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ $[0, 1]$ üzerinde $f_n(x) = x/n$ için tek bir sınır bütün noktalara yeter:
 ::: definition def:uniform-convergence (Düzgün yakınsaklık)
 $f_n, f : D \to \mathbb{R}$ olsun. Her $\varepsilon > 0$ için, şu koşulu sağlayan bir $N$ varsa, $(f_n)$ dizisi $D$ üzerinde $f$'ye düzgün yakınsar; buna **düzgün yakınsaklık** (uniform convergence) denir. Koşul şudur:
 $$ |f_n(x) - f(x)| < \varepsilon \quad\text{şu değerlerin her biri için: } n \ge N \text{ ve } x \in D . $$ {#eq:fs-uniform}
+:::
+
+::: lean def:uniform-convergence
 :::
 
 Burada $N$ yalnızca $\varepsilon$'a bağlıdır. Düzgün yakınsaklık, aynı $f$'ye noktasal yakınsaklığı verir: @eq:fs-uniform içinde $x$'i sabitleyin. Resimde, bütün $n \ge N$ için $f_n$'nin grafiği, $D$'nin tamamı üzerinde, $f$'nin grafiği çevresindeki $\varepsilon$ yarı yüksekliğindeki şeridin içinde kalır. @fig:fs-uniform-band, her şeride giren bir diziyi ve her $n$ için şeridi terk eden bir diziyi gösteriyor.
@@ -25,6 +28,9 @@ $D$ üzerindeki en büyük hata sonucu belirler, bu yüzden ona bir ad veririz.
 $g : D \to \mathbb{R}$ sınırlı olsun. $g$'nin $D$ üzerindeki **düzgün norm**u (uniform norm) şudur:
 $$ \lVert g \rVert_D = \sup_{x \in D} |g(x)| . $$
 $D$ açıkça belliyse $\lVert g \rVert$ yazarız.
+:::
+
+::: lean def:uniform-norm
 :::
 
 $\{|g(x)| : x \in D\}$ kümesi sınırlı ve boş olmadığından, supremum tamlık aksiyomuyla (@def:reals-supremum) vardır. $[a, b]$ üzerinde sürekli $g$ için supremum, @thm:extreme-value gereğince bir maksimumdur. Norm fonksiyonlar arasındaki uzaklığı ölçer: $\lVert f - g \rVert_D$, iki grafik arasındaki $D$ üzerindeki en büyük dikey açıklıktır; hiçbir açıklık en büyük değilse açıklıkların supremumudur.
@@ -49,6 +55,9 @@ $f_n, f : D \to \mathbb{R}$ olsun. O zaman $D$ üzerinde $f_n \to f$ düzgün ya
 $f_n \to f$ düzgün olsun ve $\varepsilon > 0$ verilsin. @eq:fs-uniform içindeki gibi $N$ alın. $n \ge N$ için $\varepsilon$ sayısı, $D$ üzerinde $|f_n(x) - f(x)|$ değerlerinin bir üst sınırıdır; bu yüzden $f_n - f$ sınırlıdır ve $\lVert f_n - f \rVert_D \le \varepsilon$ olur. Dolayısıyla $\lVert f_n - f \rVert_D \to 0$ olur. Tersine, $n \ge N$ için $\lVert f_n - f \rVert_D < \varepsilon$ olsun. O zaman bütün $x \in D$ ve $n \ge N$ için $|f_n(x) - f(x)| \le \lVert f_n - f \rVert_D < \varepsilon$ olur.
 :::
 
+::: lean prop:fs-uniform-norm
+:::
+
 Bu, verilen bir dizi için yöntemi verir. Önce noktasal limit $f$'yi bulun. Sonra $M_n = \lVert f_n - f \rVert_D$ sayısını hesaplayın ya da sınırlayın. $M_n \to 0$ ise yakınsaklık düzgündür. $M_n \not\to 0$ ise düzgün değildir. Bunu göstermek için, sonsuz sayıda $n$ için $|f_n(x_n) - f(x_n)| \ge \varepsilon$ olacak biçimde $x_n \in D$ noktaları ve bir $\varepsilon > 0$ bulmak yeter.
 
 ::: example ex:fs-uniform (Düzgün yakınsaklığa karar vermek)
@@ -70,6 +79,9 @@ $$ |f_n(x) - f_m(x)| < \varepsilon \quad\text{şu değerlerin her biri için: } 
 $f_n \to f$ düzgün olsun ve $n \ge N$ ile bütün $x$ için $|f_n(x) - f(x)| < \varepsilon/2$ olacak biçimde $N$ alın. $m, n \ge N$ için $|f_n(x) - f_m(x)| \le |f_n(x) - f(x)| + |f(x) - f_m(x)| < \varepsilon$ olur.
 
 Tersine, @eq:fs-uniform-cauchy sağlansın. Her sabit $x \in D$ için $(f_n(x))$, sayılardan oluşan bir Cauchy dizisidir; bu yüzden @thm:cauchy-criterion gereğince bir limiti vardır. Ona $f(x)$ deyin. $\varepsilon > 0$ olsun ve @eq:fs-uniform-cauchy içinde $\varepsilon/2$ için $N$ alın. $n \ge N$ ve $x \in D$ sabit olsun. Bütün $m \ge N$ için $|f_n(x) - f_m(x)| < \varepsilon/2$ olur. $m \to \infty$ yapın: @prop:limit-preserves-le gereğince $|f_n(x) - f(x)| \le \varepsilon/2 < \varepsilon$ olur. Bu, bütün $n \ge N$ ve bütün $x \in D$ için geçerlidir, yani $f_n \to f$ düzgündür.
+:::
+
+::: lean prop:uniform-cauchy
 :::
 
 ::: pitfall pit:fs-uniform-pieces

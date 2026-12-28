@@ -1,7 +1,7 @@
 ---
 title: İntegral testi ve harmonik toplamlar
 source: content/N1-calculus/12-techniques/05-tech-integral-test.md
-source_hash: "c1ca6ebd"
+source_hash: "35fe2f68"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ $H_n = 1 + \frac12 + \dots + \frac1n$ sayısı $n$-inci harmonik toplam olsun. $
 
 ::: corollary cor:euler-constant (Euler sabiti)
 Her $n \ge 1$ için $\ln(n + 1) \le H_n \le 1 + \ln n$ olur. $H_n - \ln n$ sayıları azalır ve $\gamma \in [0, 1]$ olan bir limite yakınsar.
+:::
+
+::: lean cor:euler-constant
 :::
 
 $\gamma$ limiti **Euler sabiti**dir (Euler's constant). Değeri $\gamma = 0.5772156649\dots$ olur. Yani $\varepsilon_n \to 0$ olmak üzere $H_n = \ln n + \gamma + \varepsilon_n$ yazılır ve @fig:tech-harmonic-log, $\varepsilon_n$ hatasının sıfıra ne kadar hızlı gittiğini gösterir. $\gamma$'nın rasyonel olup olmadığını kimse bilmiyor.

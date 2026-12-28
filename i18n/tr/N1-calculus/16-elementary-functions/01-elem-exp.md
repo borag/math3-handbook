@@ -1,7 +1,7 @@
 ---
 title: Üstel fonksiyon
 source: content/N1-calculus/16-elementary-functions/01-elem-exp.md
-source_hash: "eea83312"
+source_hash: "14c04c77"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Okulda $e^x$, “$e$ sayısının kendisiyle $x$ kez çarpılması” olarak ö�
 ::: definition def:exp (Üstel fonksiyon)
 $\exp : \mathbb{R} \to \mathbb{R}$ **üstel fonksiyon**u (exponential function) şöyle tanımlanır:
 $$ \exp x = \sum_{n=0}^\infty \frac{x^n}{n!} = 1 + x + \frac{x^2}{2} + \frac{x^3}{6} + \frac{x^4}{24} + \cdots . $$ {#eq:elem-exp-series}
+:::
+
+::: lean def:exp
 :::
 
 Seri her $x$ için mutlak yakınsar. $x = 0$ için seri $1 + 0 + 0 + \cdots = 1$ olur. $x \ne 0$ için $a_n = |x|^n/n!$ terimlerinin oranı $a_{n+1}/a_n = |x|/(n + 1) \to 0$ olur, bu yüzden $\sum a_n$ serisi @thm:ratio-test ile yakınsar. Demek ki $\exp$, bütün $\mathbb{R}$ üzerinde tanımlıdır ve $\exp 0 = 1$'dir.
@@ -55,6 +58,9 @@ Birçok sonuç yalnızca @eq:elem-exp-add eşitliğinden çıkar.
 4. $n \ge 0$ için bu, @thm:exp-add ile $n$ üzerinde tümevarımdır. $n < 0$ için madde 1'i kullanın.
 :::
 
+::: lean prop:elem-exp-positive
+:::
+
 ## 1'deki değer e'dir
 
 Bölüm 3, Euler sayısını $e = \lim (1 + 1/n)^n$ olarak tanımladı (@def:euler-number). Seri aynı sayıyı verir, hem de çok daha hızlı.
@@ -71,6 +77,9 @@ Her $1 - j/n$ çarpanı $[0, 1]$ aralığındadır, bu yüzden $e_n \le \sum_{k=
 Öbür yön için $m$'yi sabitleyin. $n \ge m$ için @eq:elem-en-binomial içinden $k > m$ olan terimleri atın; bunlar en az 0'dır. Böylece
 $$ e_n \ge \sum_{k=0}^m \frac{1}{k!} \Bigl(1 - \frac1n\Bigr) \cdots \Bigl(1 - \frac{k - 1}{n}\Bigr) . $$
 Sağ taraf sonlu bir toplamdır ve $n \to \infty$ iken her çarpan 1'e yakınsar. @thm:limit-algebra gereğince ve limitler katı olmayan eşitsizlikleri koruduğu için $e \ge \sum_{k=0}^m 1/k!$ olur. Bu her $m$ için geçerlidir, dolayısıyla $e \ge \exp 1$.
+:::
+
+::: lean prop:elem-exp-one
 :::
 
 $\sum 1/k!$ serisinin kısmi toplamları $e$'ye hızla yaklaşır. $k = 5$'e kadar olan toplam $2.716667$'dir ve hatası $1.6 \times 10^{-3}$'tür. $k = 10$'a kadar toplam $2.7182818011$'dir ve hatası $2.7 \times 10^{-8}$'dir. $k = 14$'e kadar hata $8.2 \times 10^{-13}$'tür. Bunu yalnızca iki ondalık basamağı doğru olan $e_{1000} = 2.71692$ ile karşılaştırın.
@@ -92,6 +101,9 @@ son adımda @prop:elem-exp-one ile @eq:cpl-e-bounds içindeki $e < 3$ kullanıld
 $$ \frac{\exp(x + h) - \exp x}{h} = \exp x \cdot \frac{\exp h - 1}{h} \to \exp x . $$
 :::
 
+::: lean thm:exp-derivative
+:::
+
 Aynı sonuç, Bölüm 15'teki @thm:power-series-differentiable teoreminden de çıkar. Bu teorem bir kuvvet serisinin terim terim türevini alır: $\sum x^n/n!$ serisinin türevi $\sum n x^{n-1}/n! = \sum x^{n-1}/(n-1)!$ olur ve bu aynı seridir. Yukarıdaki doğrudan ispat, fikri tek bir durumda gösterir. Türevlenebilir bir fonksiyon sürekli olduğundan $\exp$ süreklidir.
 
 ::: proposition prop:elem-exp-image (exp fonksiyonunun görüntüsü)
@@ -100,6 +112,9 @@ $x \to \infty$ iken $\exp x \to \infty$ ve $x \to -\infty$ iken $\exp x \to 0$. 
 
 ::: proof
 $\exp x \ge 1 + x$ eşitsizliği ilk limiti, $\exp x = 1/\exp(-x)$ eşitliği ikinci limiti verir. Görüntü, @cor:int-image-interval gereğince bir aralıktır, $(0, \infty)$ içinde yer alır ve istediğimiz kadar büyük ve 0'a istediğimiz kadar yakın sayılar içerir. Dolayısıyla $(0, \infty)$'dir.
+:::
+
+::: lean prop:elem-exp-image
 :::
 
 ::: check chk:elem-exp

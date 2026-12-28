@@ -1,7 +1,7 @@
 ---
 title: Hanoi, doğrular ve tavşanlar
 source: content/D1-discrete-mathematics/06-recurrence-relations/01-first-examples.md
-source_hash: "c2c5ccb9"
+source_hash: "b16df41f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,15 +37,12 @@ Düzlemde $n$ doğru çizin. Doğrular düzlemi kaç bölgeye ayırır? Cevap do
 Genel konumdaki bir, iki, üç ve dört doğru düzlemi 2, 4, 7 ve 11 bölgeye ayırır. Her pencere bütün kesişim noktalarını içerir, bu yüzden düzlemin her bölgesi pencereyle kesişir.
 :::
 
-::: proposition prop:lines-regions (Düzlemde doğrular)
+::: proposition prop:lines-regions (Düzlemde doğrular) {lean="none: this library has only the numbers given by the recurrence, not the regions of the plane"}
 Her $n \ge 1$ için $L_n = L_{n-1} + n$ olur. Dolayısıyla her $n \ge 0$ için $L_n = 1 + \frac{n(n+1)}{2}$ olur.
 :::
 
 ::: proof
 Genel konumdaki $n$ doğruyu alın ve sonuncusunu kaldırın. Kalan $n - 1$ doğru genel konumdadır ve $L_{n-1}$ bölge oluşturur. Şimdi son doğruyu yeniden çizin. Bu doğru, öteki doğruların her birini tek bir noktada keser ve bu $n - 1$ nokta birbirinden farklıdır, çünkü hiçbir üç doğru aynı noktadan geçmez. Noktalar son doğruyu $n$ parçaya böler: iki yarı doğru ve $n - 2$ doğru parçası. Her parça, $n - 1$ doğrunun oluşturduğu bir bölgeden geçer ve onu ikiye böler. Böylece son doğru tam $n$ bölge ekler. Formül tümevarımla çıkar, çünkü $1 + \frac{(n-1)n}{2} + n = 1 + \frac{n(n+1)}{2}$.
-:::
-
-::: lean prop:lines-regions
 :::
 
 Doğrular genel konumda olduğu sürece sayı, doğruların seçimine bağlı değildir. İki paralel doğru ya da aynı noktadan geçen üç doğru daha az bölge verir (@chk:rec-first-examples).

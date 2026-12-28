@@ -1,7 +1,7 @@
 ---
 title: Entropi
 source: content/P5-information-theory/01-entropy-chain-rule/03-entr-entropy.md
-source_hash: "07e0d6e7"
+source_hash: "2a082a42"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -116,7 +116,7 @@ $$ H(X) \le \sum_x p(x) \log |\mathcal{X}| = \log |\mathcal{X}| . $$
 Sol taraf sonludur, bu yüzden eşitlik ancak ve ancak $p = q$ ise geçerlidir.
 :::
 
-Alt sınır ve onun eşitlik durumu, aynı ispatla, sayılabilir alfabeler için de geçerlidir. Onlar için bir üst sınır yoktur.
+Alt sınır ve onun eşitlik durumu, aynı ispatla, sayılabilir alfabeler için de geçerlidir. Sonsuz alfabeler için bir üst sınır yoktur.
 
 @fig:entr-simplex üç harfli dağılımları gösterir. Bir $(p_1, p_2, p_3)$ dağılımı bir üçgenin bir noktasıdır ve köşelerde üç kesin dağılım bulunur. Entropi köşelerde 0'dır ve merkezde $\log 3 = 1.585$ değerine kadar büyür. Bir kenar üzerinde bir harfin olasılığı 0'dır ve entropi, diğer iki harfin ikili entropisidir.
 

@@ -1,7 +1,7 @@
 ---
 title: "Notlar"
 source: content/N12-spectral-theory/05-stone-theorem/notes.md
-source_hash: "1e427278"
+source_hash: "d8f4b7dc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,6 @@ Bölüm 6 formlardan öz-eşlenik operatörler kurar ve $e^{-tA}$ ısı yarı gr
 
 ## Başka kitaplar
 
-[@reedsimon1972, Kısım VIII.4 ve VIII.8] Stone teoremini rezolvent yoluyla ve Trotter çarpım formülünü @thm:ston-trotter teoremindeki gibi ispatlar. [@reedsimon1979, Kısım XI.17] Enss yöntemini betimler ve RAGE teoremini Teorem XI.115 olarak ispatlar. [@teschl2014, Bölüm 5] Stone teoremini, RAGE teoremini ve Trotter formülünü birlikte, bu bölümün sırasına yakın bir sırayla işler. [@schmudgen2012, Bölüm 6] üniter grupları ve büzülme yarı gruplarını, öz tanım kümeleri için değişmez tanım kümesi ölçütüyle birlikte kapsar.
+[@reedsimon1972, Kısım VIII.4 ve VIII.8] Stone teoremini $\int f(t) U(t) x \, dt$ yumuşatılmış vektörleriyle ispatlar; Trotter çarpım formülünü de @thm:ston-trotter teoremindeki gibi ispatlar. [@reedsimon1979, Kısım XI.17] Enss yöntemini betimler ve RAGE teoremini Teorem XI.115 olarak ispatlar. [@teschl2014, Bölüm 5] Stone teoremini, RAGE teoremini ve Trotter formülünü birlikte, bu bölümün sırasına yakın bir sırayla işler. [@schmudgen2012, Bölüm 6] üniter grupları ve büzülme yarı gruplarını, öz tanım kümeleri için değişmez tanım kümesi ölçütüyle birlikte kapsar.
 
 Mathlib'de Banach cebirlerinde `NormedSpace.exp` üstel fonksiyonu vardır; `selfAdjoint.expUnitary` bir C*-cebirinin öz-eşlenik bir elemanını $e^{ia}$ üniter elemanına gönderir ve değişmeli elemanlar için `Commute.expUnitary_add` grup yasası vardır; @exr:ston-exp-unitary ikisini de kullanır. Bunlar yalnızca sınırlı üreteçleri kapsar. Mathlib'de sınırsız üreteçli güçlü sürekli üniter gruplar ve Stone teoremi yoktur [@mathlib2026].

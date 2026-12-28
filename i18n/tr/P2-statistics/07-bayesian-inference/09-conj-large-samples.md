@@ -1,7 +1,7 @@
 ---
 title: "Büyük örneklemler ve Bayes faktörleri"
 source: content/P2-statistics/07-bayesian-inference/09-conj-large-samples.md
-source_hash: "71474125"
+source_hash: "d6572597"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Sonsal dağılım yalnızca yoğunlaşmaz, aynı zamanda normal hâle gelir. Dü
 Düzgün önsel dağılımdan elde edilen, $p$'nin sonsal dağılımı (düz çizgi) ve $\operatorname{N}(\hat p, \frac{\hat p(1-\hat p)}{n})$ normal dağılımı (kesikli çizgi). (a) 20 denemede 6 başarı: $\operatorname{Beta}(7, 15)$ sonsal dağılımı sağa çarpıktır. (b) 200 denemede 60 başarı: iki eğri neredeyse çakışır.
 :::
 
-Bernstein-von Mises teoremi bunu kesinleştirir. Sonlu boyutlu parametreli pürüzsüz bir model ve gerçek değerde sürekli pozitif yoğunluğa sahip bir önsel dağılım için, sonsal dağılım ile $\operatorname{N}(\hat\theta_n, \frac{1}{n I(\theta_0)})$ toplam varyasyon uzaklığında yakındır ve bunun olasılığı 1'e yakınsar. P7 bunu ispatlar. Bunun bir sonucu olarak büyük örneklemlerde bir inanılır aralık, Bölüm 5'teki Wald aralığına yakındır ve bu yüzden belirtilen kapsamaya yakın bir kapsama sahiptir.
+Bernstein-von Mises teoremi bunu kesinleştirir. Sonlu boyutlu parametreli pürüzsüz bir model ve $\theta_0$ gerçek değerinde sürekli pozitif yoğunluğa sahip bir önsel dağılım alın. Verilerin $\theta_0$'ı ondan uzak değerlerden ayırt edebildiğini de varsayın. Yani her $\varepsilon > 0$ için, $\theta_0$'ı $|\theta - \theta_0| \ge \varepsilon$ olan bütün $\theta$'lara karşı test eden ve iki hata olasılığı da $n \to \infty$ iken 0'a yakınsayan testler vardır. İkinci hata olasılığı bunu $\theta$'ya göre düzgün biçimde yapmalıdır. Bernoulli denemeleri için, $|\hat p - p_0| \ge \frac{\varepsilon}{2}$ olduğunda reddeden test bunu sağlar. Bu koşullar altında sonsal dağılım ile $\operatorname{N}(\hat\theta_n, \frac{1}{n I(\theta_0)})$ toplam varyasyon uzaklığında yakındır ve bunun olasılığı 1'e yakınsar. P7 bunu ispatlar. Bunun bir sonucu olarak büyük örneklemlerde bir inanılır aralık, Bölüm 5'teki Wald aralığına yakındır ve bu yüzden belirtilen kapsamaya yakın bir kapsama sahiptir.
 
 ## Bayes faktörleri
 

@@ -1,7 +1,7 @@
 ---
 title: Serilerin çarpımı
 source: content/N1-calculus/04-series/07-series-cauchy-product.md
-source_hash: "1e40fc88"
+source_hash: "44bb1e58"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $x = \tfrac12$ için bu eşitlik $1 + \tfrac22 + \tfrac34 + \tfrac48 + \cdots = 
 ::: definition def:cauchy-product (Cauchy çarpımı)
 $\sum_{n=0}^\infty a_n$ ve $\sum_{n=0}^\infty b_n$ serilerinin **Cauchy çarpımı** (Cauchy product), terimleri şöyle olan $\sum_{n=0}^\infty c_n$ serisidir:
 $$ c_n = \sum_{k=0}^{n} a_k b_{n-k} = a_0 b_n + a_1 b_{n-1} + \dots + a_n b_0 . $$
+:::
+
+::: lean def:cauchy-product
 :::
 
 Seriler burada, kuvvet serilerinde olduğu gibi $n = 0$'dan başlar. @fig:ser-cauchy-grid içindeki resim, $a_i b_j$ çarpımlarını bir ızgaranın noktaları olarak gösteriyor. $c_n$ terimi $i + j = n$ köşegenindeki noktaları toplar, $c_0 + \dots + c_N$ kısmi toplamı ise $i + j \le N$ üçgenindeki noktaları toplar.

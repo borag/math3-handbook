@@ -1,7 +1,7 @@
 ---
 title: Düzey kümeleri ve tüpler
 source: content/N20-geometric-measure-theory/03-area-coarea/07-arco-level-sets.md
-source_hash: "26f5cc2e"
+source_hash: "eabf5267"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ $\mathbb{R}^3$ içindeki $C^\infty$ sınıfından kompakt bir yüzey ve küçük
 
 $F = \{0\}$ olsun. O zaman $d(x) = |x|$ olur ve $\{d = r\}$, $r$ yarıçaplı küredir. @prop:arco-tubes önermesinin 1. maddesi şudur:
 $$ \int_{\mathbb{R}^n} g \, dx = \int_0^\infty \Big( \int_{\{|x| = r\}} g \, d\mathcal{H}^{n-1} \Big) dr = \int_0^\infty \Big( \int_{S^{n-1}} g(r \xi) \, d\mathcal{H}^{n-1}(\xi) \Big) r^{n-1} \, dr , $$ {#eq:arco-polar}
-çünkü $r$ ile ölçekleme $\mathcal{H}^{n-1}$ ölçüsünü $r^{n-1}$ ile çarpar (@prop:haus-scaling). @prop:arco-surfaces önermesinin 3. maddesiyle birlikte bu, N6'daki [[polar-integration-formula|kutupsal koordinatlar formülüdür]]. İlk biçim, kürenin bir parametrizasyonunu gerektirmez ve $\{0\}$ yerine herhangi bir kapalı küme için geçerlidir.
+çünkü $r$ ile ölçekleme $\mathcal{H}^{n-1}$ ölçüsünü $r^{n-1}$ ile çarpar (@prop:haus-scaling). @prop:arco-surfaces önermesinin 3. maddesiyle birlikte bu, N6'daki [[polar-integration-formula|kutupsal koordinatlar formülüdür]]. İlk biçim, kürenin bir parametrizasyonunu gerektirmez ve $\{0\}$ yerine ölçüsü $0$ olan, boş olmayan herhangi bir kapalı küme için geçerlidir.
 
 ::: check chk:arco-level-sets
 1. $\mathbb{R}^3$'ün birim yuvarında $u(x) = |x|^2$ olsun. @eq:arco-level-sets eşitliğinin iki tarafını hesaplayın.

@@ -1,7 +1,7 @@
 ---
 title: Üç seri teoremi
 source: content/P3-probability-theory/04-strong-law/04-slaw-three-series.md
-source_hash: "c84f33c9"
+source_hash: "95f148db"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir serinin terimlerinin varyanslarının toplamı sonsuz olsa da seri yakınsay
 
 ::: definition def:slaw-truncation (Kesme)
 $X$ bir rastgele değişken ve $c > 0$ olsun. $X$'in $c$ düzeyindeki kesmesi $Y = X \mathbf{1}\{|X| \le c\}$ ile tanımlanır. $Y$, $c$ ile sınırlıdır, bu yüzden bütün momentlere sahiptir ve $\{|X| \le c\}$ olayında $Y = X$ olur.
+:::
+
+::: lean def:slaw-truncation
 :::
 
 $\sum_n X_n$ serisi ve $c$ düzeyi için, üç sayı serisi serinin yakınsamamasının üç yolunu ölçer. @fig:slaw-truncation içindeki resim bunları tek bir terim için gösterir: düzeyin ötesindeki kütle, kesmenin ortalaması ve kesmenin yayılımı.

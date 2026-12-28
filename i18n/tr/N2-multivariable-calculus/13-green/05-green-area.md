@@ -1,23 +1,20 @@
 ---
 title: Eğrisel integralle alan
 source: content/N2-multivariable-calculus/13-green/05-green-area.md
-source_hash: "abec0b9b"
+source_hash: "bfd26f20"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Bir vektör alanının skaler rotasyoneli 1 ise Green teoremi çift katlı integrali bölgenin alanına çevirir. Bu özelliğe sahip üç vektör alanı, alan için üç formül verir.
 
-::: proposition prop:area-line-integral (Alanın eğrisel integral olarak yazılışı)
+::: proposition prop:area-line-integral (Alanın eğrisel integral olarak yazılışı) {lean="none: this library has only the case of a rectangle, not of a general region"}
 $D$, @thm:green-general içindeki gibi, Green teoreminin geçerli olduğu bir bölge olsun. O zaman şu eşitlikler sağlanır:
 $$ \operatorname{area}(D) = \int_{\partial D} x \, dy = -\int_{\partial D} y \, dx = \frac{1}{2} \int_{\partial D} x \, dy - y \, dx . $$ {#eq:green-area}
 :::
 
 ::: proof
 $(0, x)$, $(-y, 0)$ ve $\tfrac{1}{2}(-y, x)$ vektör alanları $\mathbb{R}^2$ üzerinde $C^1$ sınıfındandır ve her birinin skaler rotasyoneli 1'dir. Green teoremine göre her eğrisel integral $\iint_D 1 \, dA = \operatorname{area}(D)$ olur.
-:::
-
-::: lean prop:area-line-integral
 :::
 
 ::: example ex:green-ellipse-area (Bir elipsin alanı)

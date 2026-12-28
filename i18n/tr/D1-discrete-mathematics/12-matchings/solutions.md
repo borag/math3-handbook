@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/D1-discrete-mathematics/12-matchings/solutions.md
-source_hash: "a2e0c3e6"
+source_hash: "53b70051"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -103,7 +103,8 @@ reviewed_by: ""
 :::
 
 ::: solution exr:match-bipartite-compute
-1. ve 2. Her $c$ için 2000 çizgelik bir çalıştırma $0.336$, $0.523$, $0.688$ ve $0.805$ sıklıklarını verdi. $e^{-2 e^{-c}}$ limitleri $0.297$, $0.479$, $0.640$ ve $0.763$'tür. Sıklıklar biraz daha büyüktür, çünkü $n = 100$ limitten uzaktır.
+1 ve 2. Her $c$ için 2000 çizgelik bir çalıştırma $0.336$, $0.523$, $0.688$ ve $0.805$ sıklıklarını verdi. $e^{-2 e^{-c}}$ limitleri $0.297$, $0.479$, $0.640$ ve $0.763$'tür. Sıklıklar biraz daha büyüktür, çünkü $n = 100$ limitten uzaktır.
+
 3. Derecesi 0 olan köşesi bulunmayan çizgelerin sıklıkları $0.376$, $0.546$, $0.701$ ve $0.809$ oldu. Derecesi 0 olan bir köşe mükemmel eşlemeyi engeller ve mükemmel eşlemesi olmayan çizgelerin çoğunda böyle bir köşe vardı. Bu, yalıtılmış köşelerin rastgele bir çizgede ana engel olduğunu düşündürür ve Erdős ile Rényi bunun büyük $n$ için doğru olduğunu ispatladı.
 :::
 

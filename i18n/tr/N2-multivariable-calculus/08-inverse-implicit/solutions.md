@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N2-multivariable-calculus/08-inverse-implicit/solutions.md
-source_hash: "918935b2"
+source_hash: "71eb55b2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -134,6 +134,7 @@ $N\mathbf{h} = \mathbf{0}$ ise $\mathbf{h} = \mathbf{0}$, yani $N$ tersinirdir (
 | 6 | $1.446 \cdot 10^{-8}$ | |
 
 $(2, 2, 0)$ noktasından başlayınca ilk adım hatayı artırır: başlangıç noktası @thm:newton-rn için fazla uzaktadır. Bundan sonra hatanın üssü her adımda yaklaşık iki katına çıkar ve $\log_{10} e_k$ grafiği @fig:inv-newton-rn-steps içindeki resimdeki grafik gibi aşağı doğru kıvrılır.
+
 3. $(1.5, 1.5, 1.5)$ noktasında Jacobi matrisinin satırları $(3, 3, 3)$, $(1, 1, 1)$ ve $(1, 0, -6.75)$'tir. İlk iki satır orantılıdır, bu yüzden matris tekildir ve Go fonksiyonu sıfır pivot hatası döndürür.
 :::
 

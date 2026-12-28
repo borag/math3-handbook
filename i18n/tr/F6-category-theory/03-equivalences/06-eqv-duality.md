@@ -1,7 +1,7 @@
 ---
 title: Dualiteler
 source: content/F6-category-theory/03-equivalences/06-eqv-duality.md
-source_hash: "c77085ff"
+source_hash: "0ad35b57"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Bir Boole cebiri, $\wedge$ ve $\vee$ işlemleri, bir $b \mapsto b'$ tümleyeni v
 
 Bir $f \colon X \to Y$ dönüşümü, $f^{-1} \colon \mathcal{P}(Y) \to \mathcal{P}(X)$ ters görüntüsünü verir ve $f^{-1}$ kesişimleri, birleşimleri ve tümleyenleri korur. Bu, Bölüm 2'deki kontravaryant kuvvet kümesi funktörüdür, şimdi değerleri $\mathsf{FinBool}$ içindedir.
 
-::: theorem thm:eqv-boolean (Sonlu kümeler ve sonlu Boole cebirleri)
+::: theorem thm:eqv-boolean (Sonlu kümeler ve sonlu Boole cebirleri) {lean="none: this library has the functor, but not the proof that it is an equivalence"}
 $\mathcal{P} \colon \mathsf{FinSet} \to \mathsf{FinBool}$, $X \mapsto \mathcal{P}(X)$, $f \mapsto f^{-1}$ kontravaryant funktörü bir dual denkliktir. Yani $\mathsf{FinSet}^{\mathrm{op}} \simeq \mathsf{FinBool}$.
 :::
 
@@ -54,9 +54,6 @@ $\mathcal{P} \colon \mathsf{FinSet} \to \mathsf{FinBool}$, $X \mapsto \mathcal{P
 *Her sonlu Boole cebiri bir kuvvet kümesidir.* $B$ sonlu olsun. Bir atom, $B \setminus \{0\}$ kümesinin minimal bir elemanıdır. $A$ atomların kümesi ve $h(b) = \{a \in A : a \le b\}$ olsun. Bir $a$ atomu ve herhangi bir $b$ için $a \wedge b \le a$ olduğundan $a \wedge b$ elemanı $0$ ya da $a$'dır. $a \wedge b = 0$ ise $a = a \wedge (b \vee b') = a \wedge b'$ olur. Yani $a$, $b$'nin ya da $b'$'nin altındadır ve $b \wedge b' = 0$ olduğundan ikisinin birden altında değildir. Dolayısıyla $h(b') = A \setminus h(b)$. Ayrıca ancak ve ancak $a \le b$ ve $a \le c$ ise $a \le b \wedge c$ olur, bu yüzden $h(b \wedge c) = h(b) \cap h(c)$. De Morgan yasasıyla $h$, $\vee$'yu da korur ve $h(0) = \varnothing$, $h(1) = A$'dır. Böylece $h$, $B \to \mathcal{P}(A)$ homomorfizmasıdır.
 
 $B$ sonlu olduğundan, $b \ne 0$ olan her elemanın altında bir atom vardır. $b \ne c$ ise $b \wedge c' \ne 0$ ya da $c \wedge b' \ne 0$ olur, yoksa $b \le c \le b$ olurdu. $b \wedge c'$'nin altındaki bir atom $h(b)$ içindedir ve $h(c)$ içinde değildir, bu yüzden $h$ birebirdir. $S \subseteq A$ için $s$, $S$'nin birleşimi (join) olsun. $a \wedge t$ elemanı $0$'dır ya da hem $a$'ya hem $t$'ye eşittir, bu yüzden $S$ içinde olmayan bir $a$ atomu her $t \in S$ ile $0$'da kesişir. Dağılma özelliğiyle $a \wedge s = 0$ olur ve $h(s) = S$'dir. Böylece $h$, $B \cong \mathcal{P}(A)$ izomorfizmasıdır ve $\mathcal{P}$ her nesneye izomorfizma farkıyla ulaşır.
-:::
-
-::: lean thm:eqv-boolean
 :::
 
 Demek ki sonlu bir Boole cebirinin $2^n$ elemanı vardır ve bir $\mathcal{P}(X) \to \mathcal{P}(Y)$ homomorfizması tek bir $Y \to X$ dönüşümünün ters görüntüsüdür. Bunlardan $|X|^{|Y|}$ tane vardır. @fig:eqv-boolean bir tanesini gösterir.

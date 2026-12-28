@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/D7-extremal-combinatorics/00-front/01-d7-how-to-use.md
-source_hash: "f1bf1712"
+source_hash: "7912a62d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün bu kitaptan ve önceki kitaplardan kullandığı bölümler.
 4. Kısımlar. Genel bir önerme önce sayılarla görülür. Sonra tanımlar, tam ispatlarıyla teoremler ve başka örnekler gelir. Uzun bir ispat, sözcüklerle anlatılan planıyla başlar. “Dikkat” adlı bir kutu, kolayca yapılan bir hatayı belirtir.
 5. Algoritmalar. Her bölüm, Go dilinde programlarla algoritmalar verir. Düzenlilik lemmasının bölüntüsü, cap kümeleri için bir arama, bir bayrak cebiri sertifikasının kontrolü ve bir parmak izinin seçimi bunlara örnektir. Programlar, kitabın kaynağındaki `examples/D7` klasöründedir ve sayılarını kontrol eden testleri vardır.
-6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de Turán teoremi, düzenlilik lemması, üçgen çıkarma lemması, Kruskal-Katona teoremi ve Kombinatorik Nullstellensatz vardır. İçinde bayrak cebirleri, çizge limitleri ve kapsayıcı teoremi yoktur, bu yüzden bu kitabın birçok teoremi hâlâ biçimsel bir ispat bekliyor. Her bölümde Lean ile bir alıştırma vardır. Lean okumayı F1, Bölüm 12 öğretir.
+6. Lean. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Kütüphanesi Mathlib'de Turán teoremi, düzenlilik lemması, üçgen çıkarma lemması, Kruskal-Katona teoremi ve Kombinatorik Nullstellensatz vardır. İçinde bayrak cebirleri, çizge limitleri ve kapsayıcı teoremi yoktur, bu yüzden bu kitabın birçok teoremi hâlâ biçimsel bir ispat bekliyor. Her bölümde Lean ile bir alıştırma vardır. F1, Kısım 1.6'dan başlayarak Lean okumayı öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular, cevapları bölümün sonunda.
 8. Notlar: fikirlerin tarihçesi, daha sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Bir özet.

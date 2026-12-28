@@ -1,7 +1,7 @@
 ---
 title: Oyunlar
 source: content/D14-computational-complexity/03-space-complexity/07-spcx-games.md
-source_hash: "68add64d"
+source_hash: "f69c1d33"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Demek ki böyle bir oyunu kimin kazanabileceği sorusu, @thm:spcx-tqbf gereğinc
 Bir çocuk oyununda oyunculardan biri bir yer adı söyler. Sonraki ad, bir önceki adın son harfiyle başlamalıdır: Hanoi, İstanbul, London, Nairobi. Hiçbir ad iki kez kullanılamaz. Ad bulamayan ilk oyuncu kaybeder.
 
 ::: definition def:spcx-geography (Genelleştirilmiş coğrafya oyunu) {lean="none: Mathlib has no such game"}
-$G$ sonlu bir yönlü çizge ve $s$ bir köşe olsun. $s$ üzerinde bir taş durur ve $s$ *ziyaret edilmiştir*. I ve II adlı iki oyuncu sırayla oynar ve I başlar. Bir hamle, taşı bir ayrıt boyunca henüz ziyaret edilmemiş bir köşeye götürür ve bu köşe artık ziyaret edilmiş olur. Hamle yapamayan oyuncu kaybeder. I oyuncusunun bir kazanma planının olduğu bütün $\langle G, s \rangle$ girdilerinin kümesine [[generalized-geography|**genelleştirilmiş coğrafya oyunu**]] (generalized geography) denir.
+$G$ sonlu bir yönlü çizge ve $s$ bir köşe olsun. $s$ üzerinde bir taş durur ve $s$ *ziyaret edilmiştir*. I ve II adlı iki oyuncu sırayla oynar ve I başlar. Bir hamle, taşı bir ayrıt boyunca henüz ziyaret edilmemiş bir köşeye götürür ve bu köşe artık ziyaret edilmiş olur. Hamle yapamayan oyuncu kaybeder. I oyuncusunun bir kazanma planının olduğu bütün $\langle G, s \rangle$ girdilerinin kümesine **genelleştirilmiş coğrafya oyunu** (generalized geography) denir.
 :::
 
 ::: theorem thm:spcx-geography (Coğrafya oyunu PSPACE-tamdır) {lean="none: Mathlib has no space classes"}

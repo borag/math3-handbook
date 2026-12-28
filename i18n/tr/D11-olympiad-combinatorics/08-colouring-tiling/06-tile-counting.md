@@ -1,7 +1,7 @@
 ---
 title: Döşemeleri saymak
 source: content/D11-olympiad-combinatorics/08-colouring-tiling/06-tile-counting.md
-source_hash: "0d4a0991"
+source_hash: "328e0a37"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $n$'nin 1'den 5'e kadar olan değerleri için $2 \times n$ tahtasının bütün 
 
 $3 \times n$ tahtasında $3n$ hücre vardır, bu yüzden $n$ tek sayıysa $T(3, n) = 0$ olur. Çift $n$ için sol uçta daha çok durum vardır ve bunlardan biri dikdörtgen olmayan bir tahta bırakır. Bu yüzden iki tür tahtayı aynı anda sayarız. $f(n) = T(3, n)$ olsun. $g(n)$ de $3 \times n$ tahtasından sol üst hücresi $(0, 2)$ çıkarılınca kalan tahtanın domino döşemelerinin sayısı olsun.
 
-::: proposition prop:tile-three-by-n (Üç satır)
+::: proposition prop:tile-three-by-n (Üç satır) {lean="none: this library has only the step from the two recurrences to the formula and the values, not the recurrences for the numbers of tilings"}
 $n \ge 2$ için $f(n) = f(n - 2) + 2 g(n - 1)$, $n \ge 3$ için $g(n) = f(n - 1) + g(n - 2)$ olur. Başlangıç değerleri $f(0) = 1$, $f(1) = 0$, $g(1) = 1$ ve $g(2) = 0$'dır. Böylece şu bağıntı elde edilir:
 $$ T(3, n) = 4 \, T(3, n - 2) - T(3, n - 4) \quad (n \ge 4), $$
 ve $T(3, 0), T(3, 2), T(3, 4), \dots$ değerleri $1, 3, 11, 41, 153, 571, 2131, \dots$ sayılarıdır.
@@ -34,9 +34,6 @@ ve $T(3, 0), T(3, 2), T(3, 4), \dots$ değerleri $1, 3, 11, 41, 153, 571, 2131, 
 Şimdi @fig:tile-three-by-n içindeki sağdaki gibi, sol üst hücresi çıkarılmış tahtayı alın. 0. sütunun 0 ve 1. satırlarda iki hücresi vardır. Ya düşey bir domino onları kaplar ve $n - 1$ sütunluk tam bir tahta kalır, ya da iki yatay domino onları ve 1. sütunun 0 ve 1. satırlarını kaplar. O zaman $(1, 2)$ hücresi yalnızca $(2, 2)$ ile yatay bir domino tutabilir ve sol üst hücresi çıkarılmış $n - 2$ sütunluk bir tahta kalır. Bu, ikinci indirgeme bağıntısını verir. Başlangıç değerleri küçük tahtalardan gelir: bir hücresi çıkarılmış $3 \times 1$ tahtası tek bir düşey dominodur ve bir hücresi çıkarılmış $3 \times 2$ tahtasında 5 hücre vardır.
 
 Birinci bağıntı $2 g(n - 1) = f(n) - f(n - 2)$ verir. $n$ yerine $n - 2$ koyarsak $2 g(n - 3) = f(n - 2) - f(n - 4)$ olur. $n - 1$ için ikinci bağıntı $2 g(n - 1) - 2 g(n - 3) = 2 f(n - 2)$ verir. Yerine koyun: $f(n) - 2 f(n - 2) + f(n - 4) = 2 f(n - 2)$. Bu, $T(3, n)$ için bağıntıdır. Değerler $f(0) = 1$ ve $f(2) = 3$'ten çıkar.
-:::
-
-::: lean prop:tile-three-by-n
 :::
 
 ::: figure fig:tile-three-by-n {fig=d11-tile-three-by-n}

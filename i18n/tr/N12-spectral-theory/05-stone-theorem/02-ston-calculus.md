@@ -1,7 +1,7 @@
 ---
 title: "Öz-eşlenik bir operatörün fonksiyonları"
 source: content/N12-spectral-theory/05-stone-theorem/02-ston-calculus.md
-source_hash: "fb488139"
+source_hash: "4390e158"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ $H^2(\mathbb{R}^d)$ üzerinde $H = -\Delta$ ve $t \ge 0$ için $T(t) = e^{-tH}$ 
 
 ## Çarpanlar ve kesirli kuvvetler
 
-$-\Delta$ için hesap, tam olarak N8'in $L^2$ üzerindeki Fourier çarpanlarını verir (@def:fpde-multiplier) ve sınırlılığa Lebesgue ölçüsüyle karar verilebilir.
+$-\Delta$ için hesap, tam olarak N8'in $L^2$ üzerindeki, yalnızca $|\xi|$'ye bağlı olan Fourier çarpanlarını verir (@def:fpde-multiplier) ve sınırlılığa Lebesgue ölçüsüyle karar verilebilir.
 
 ::: proposition prop:ston-multiplier (Laplasyenin çarpanları)
 $m$, $[0, \infty)$ üzerinde bir Borel fonksiyonu olsun. O zaman $\tilde m(\xi) = m(4\pi^2 |\xi|^2)$ ile, $\{ u \in L^2(\mathbb{R}^n) : \tilde m \hat u \in L^2 \}$ tanım kümesi üzerinde $m(-\Delta) = \mathcal{F}^{-1} M_{\tilde m} \mathcal{F}$'dir. Bu operatör, ancak ve ancak $m$, $[0, \infty)$'un Lebesgue ölçüsü sıfır olan bir alt kümesinin dışında sınırlıysa sınırlıdır; o zaman $m(-\Delta) = T_{\tilde m}$ ve $\lVert m(-\Delta) \rVert = \operatorname{ess\,sup} |m|$ olur.

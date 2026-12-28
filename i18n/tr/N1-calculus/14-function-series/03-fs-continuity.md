@@ -1,7 +1,7 @@
 ---
 title: Sürekli fonksiyonların düzgün limitleri
 source: content/N1-calculus/14-function-series/03-fs-continuity.md
-source_hash: "f411c611"
+source_hash: "838d178b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $D$ üzerinde sürekli $f_n$ fonksiyonları, $D$ üzerinde sürekli olmayan bir 
 Düzgün olsaydı, limit @thm:uniform-limit-continuous ile sürekli olurdu.
 :::
 
+::: lean cor:fs-jump-not-uniform
+:::
+
 Örneğin $[-1, 1]$ üzerinde $f_n(x) = 1/(1 + nx^2)$, 0 noktasında 1'e, başka yerlerde 0'a yakınsar, bu yüzden yakınsaklık düzgün değildir. Sonucun karşıtı yanlıştır. @ex:fs-uniform içindeki $h_n$ tümsekleri süreklidir, sürekli limitleri 0'dır ve yakınsaklık düzgün değildir.
 
 Kapalı ve sınırlı bir aralıkta bir ek koşul karşıtını verir: dizi her noktada monoton olmalıdır. Örnek olarak polinomları şöyle tanımlayın:
@@ -50,6 +53,9 @@ $f_n$ ve $f$, $[a, b]$ üzerinde sürekli olsun; her $n$ ve her $x \in [a, b]$ i
 $g_n = f - f_n$ alın. Her $g_n$ süreklidir, $g_n \ge g_{n+1}$ ve her $x$ için $g_n(x) \to 0$ olur. Ayrıca $g_n \ge 0$: $m \ge n$ için $f_n(x) \le f_m(x)$ olur ve @prop:limit-preserves-le ile $m \to \infty$ iken $f_n(x) \le f(x)$ elde edilir. @thm:extreme-value ile her $g_n$ fonksiyonu, bir $x_n \in [a, b]$ noktasında $M_n = \lVert g_n \rVert$ maksimumuna sahiptir. $(M_n)$ dizisi azalandır, çünkü $g_{n+1} \le g_n$, ve 0 ile alttan sınırlıdır. $M_n \not\to 0$ olduğunu varsayın. O zaman öyle bir $\varepsilon > 0$ vardır ki her $n$ için $M_n \ge \varepsilon$ olur. @thm:bolzano-weierstrass ile bir $(x_{n_k})$ alt dizisi bir $c$ noktasına yakınsar ve @prop:limit-preserves-le ile $c \in [a, b]$ olur. $m$'yi sabitleyin. $n_k \ge m$ olan her $k$ için,
 $$ g_m(x_{n_k}) \ge g_{n_k}(x_{n_k}) = M_{n_k} \ge \varepsilon . $$
 $k \to \infty$ olsun. $g_m$ sürekli olduğundan @cor:cont-sequential ile $g_m(x_{n_k}) \to g_m(c)$ olur, dolayısıyla $g_m(c) \ge \varepsilon$. Bu her $m$ için geçerlidir ve $g_m(c) \to 0$ ile çelişir. Demek ki $M_n \to 0$ ve yakınsaklık @prop:fs-uniform-norm ile düzgündür. Azalan bir dizi için bunu $-f_n$'ye uygulayın.
+:::
+
+::: lean prop:fs-dini
 :::
 
 Demek ki $[0, 1]$ üzerinde $p_n \to \sqrt x$ düzgündür. Bunun sonradan kullanılacak bir sonucu var. $t \in [-1, 1]$ için $t^2 \in [0, 1]$ olur, bu yüzden $q_n(t) = p_n(t^2)$ polinomları $\lVert q_n - |t| \rVert_{[-1, 1]} = \lVert p_n - \sqrt x \rVert_{[0, 1]} \to 0$ sağlar. Köşesi olan $|t|$ fonksiyonu, polinomların düzgün limitidir. @sec:fs-approximation bunu her sürekli fonksiyon için ispatlar.

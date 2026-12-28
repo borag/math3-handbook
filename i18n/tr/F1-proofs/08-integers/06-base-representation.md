@@ -1,7 +1,7 @@
 ---
 title: b tabanında gösterim
 source: content/F1-proofs/08-integers/06-base-representation.md
-source_hash: "1e54e547"
+source_hash: "7887eb28"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Her basamak $0, 1, \dots, 9$ sayılarından biridir ve yeri, 10'un hangi kuvveti
 $b \geq 2$ bir tam sayı ve $n \geq 1$ olsun. $n$ sayısının $b$ tabanında bir **taban gösterimi** (base representation)
 $$ n = d_k b^k + d_{k-1} b^{k-1} + \dots + d_1 b + d_0 $$
 biçiminde bir denklemdir. Burada $d_i$ tam sayılarına basamak denir ve her $i$ için $0 \leq d_i < b$ ile $d_k \neq 0$ sağlanır. $n = (d_k d_{k-1} \dots d_0)_b$ yazarız.
+:::
+
+::: lean def:base-representation
 :::
 
 $d_k \neq 0$ koşulu baştaki sıfırları dışarıda bırakır. Baştaki sıfırlar basamakları tek olmaktan çıkarırdı. 10 tabanında alt indisi atar ve 2026 yazarız. 2 tabanında basamaklar 0 ve 1'dir, yani bitlerdir. @fig:base-two-blocks içindeki resim, 13'ün 2 tabanındaki yazılışını gösteriyor: 8, 4, 2 ve 1'lik bloklardan 8, 4 ve 1 kullanılır, yani $13 = (1101)_2$.
@@ -41,6 +44,9 @@ Bu, $n$ sayısının $b$'ye bölünmesidir. Bu yüzden @thm:division-algorithm g
 3. $n \neq 0$ olduğu sürece:
 4. | $i = i + 1$ ve $d_i = n \bmod b$ olsun, $n$ yerine $n$'nin $b$'ye bölümünden çıkan bölümü koyun
 5. $d_i, d_{i-1}, \dots, d_0$ basamaklarını döndürün
+:::
+
+::: lean alg:to-base
 :::
 
 Go dilindeki `ToBase` fonksiyonu algoritmayı izler. Basamakları sağdan toplar ve sonda ters çevirir.

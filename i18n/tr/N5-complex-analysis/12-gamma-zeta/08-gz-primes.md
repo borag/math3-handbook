@@ -1,7 +1,7 @@
 ---
 title: Sıfırlar ve asallar
 source: content/N5-complex-analysis/12-gamma-zeta/08-gz-primes.md
-source_hash: "63d8bf4f"
+source_hash: "6b93f400"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Hadamard [@hadamard1896] ve de la Vallée Poussin [@vallee1896] bunu 1896'da bir
 
 ## Riemann hipotezi
 
-Riemann, şeritteki ilk sıfırları hesapladı ve hepsinin kritik doğru üzerinde olmasının olası olduğunu yazdı [@riemann1859]. Bu iddiaya **Riemann hipotezi** (Riemann hypothesis) denir: $\zeta$'nın $0 < \operatorname{Re} s < 1$ kritik şeridindeki her sıfırının gerçek kısmı $\frac12$'dir. Kimse bunu ne ispatlayabildi ne çürütebildi. Doğru üzerinde sonsuz sayıda sıfır bulunduğu bilinir ve hesaplamalar, ilk sıfırlardan $10^{12}$'den fazlasının orada olduğunu kontrol etmiştir.
+Riemann, şeritteki ilk sıfırları hesapladı ve hepsinin kritik doğru üzerinde olmasının olası olduğunu yazdı [@riemann1859]. Bu iddiaya **Riemann hipotezi** (Riemann hypothesis) denir: $\zeta$'nın $0 < \operatorname{Re} s < 1$ kritik şeridindeki her sıfırının gerçek kısmı $\frac12$'dir. Aralık 2026 itibarıyla bu iddianın hakemli bir ispatı da hakemli bir çürütmesi de yoktur. OpenAI'ın 11 Aralık 2026 tarihli bir ön baskısı, onu $\zeta$ için ve her sayı cisminin zeta fonksiyonu için ispatladığını öne sürüyor [@openai2026da]. Bu satırlar yazılırken ön baskı hakem değerlendirmesinden geçmemiştir ve bu bölüm onu kullanmaz. Doğru üzerinde sonsuz sayıda sıfır bulunduğu bilinir ve hesaplamalar, ilk sıfırlardan $10^{12}$'den fazlasının orada olduğunu kontrol etmiştir.
 
 Kritik doğru üzerinde fonksiyonel denklem gerçek değerli bir fonksiyon verir. $t$ gerçek olmak üzere $s = \frac12 + it$ olsun. @eq:gz-functional-equation gereğince $\Lambda(\frac12 + it) = \Lambda(\frac12 - it) = \overline{\Lambda(\frac12 + it)}$ olur, yani $\Lambda(\frac12 + it)$ gerçektir. Gama çarpanının modülüne bölün. Şu Hardy fonksiyonu gerçek değerli ve süreklidir:
 $$ Z(t) = \frac{\pi^{1/4} \, \Lambda(\frac12 + it)}{|\Gamma(\frac14 + \frac{it}{2})|} = e^{i\vartheta(t)} \, \zeta\Big( \frac12 + it \Big) , \quad e^{i\vartheta(t)} = \frac{\pi^{-it/2} \, \Gamma(\frac14 + \frac{it}{2})}{|\Gamma(\frac14 + \frac{it}{2})|} , $$ {#eq:gz-hardy-z}

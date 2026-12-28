@@ -1,7 +1,7 @@
 ---
 title: İspatların normalleşmesi
 source: content/F7-type-theory/03-curry-howard/04-cuho-normalization.md
-source_hash: "51a7dba6"
+source_hash: "9cda2352"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -167,12 +167,9 @@ func Normalize(g Context, m *Term, limit int) ([]*Term, []string, bool) {
 
 ## Normalleşme
 
-::: theorem thm:cuho-normalization (İspatların normalleşmesi)
+::: theorem thm:cuho-normalization (İspatların normalleşmesi) {lean="none: this library has only part 1 on strong normalization without the disjunction, not a normal form for every proof term"}
 1. $\vee$ içermeyen parçada her ispat terimi güçlü normalleşendir: ondan başlayan sonsuz bir adım dizisi yoktur.
 2. Her ispat teriminin bir normal biçimi vardır: ondan başlayan en az bir adım dizisi normal bir terimde biter [@prawitz1965].
-:::
-
-::: lean thm:cuho-normalization
 :::
 
 Madde 1'i ispatlıyoruz, madde 2'yi Prawitz'den alıyoruz.

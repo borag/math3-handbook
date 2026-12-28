@@ -1,7 +1,7 @@
 ---
 title: Alt tipler ve paketli veri
 source: content/F4-formal-mathematics/04-structures-and-classes/02-cls-subtypes.md
-source_hash: "4ecc848a"
+source_hash: "0ae22318"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir `α` tipi ve bir `p : α → Prop` yüklemi için, `{x : α // p x}` tipinin
 
 ::: definition def:cls-subtype (Alt tip)
 Alanları `val : α` ve `property : p val` olan `Subtype p` yapısına, yani `{x : α // p x}` tipine **alt tip** (subtype) denir. Bir değer `⟨a, h⟩` biçiminde yazılır; burada `h : p a` olur.
+:::
+
+::: lean def:cls-subtype
 :::
 
 ```lean

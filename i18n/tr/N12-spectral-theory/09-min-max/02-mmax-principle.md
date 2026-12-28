@@ -1,7 +1,7 @@
 ---
 title: "Min-maks ilkesi"
 source: content/N12-spectral-theory/09-min-max/02-mmax-principle.md
-source_hash: "d2b1a6a0"
+source_hash: "4194c7df"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Demek ki $\mu_1(A) \le \mu_2(A) \le \cdots$, $\mu_1(A) = \inf \sigma(A)$'dır ve
 :::
 
 ::: proof
-*İki sınır.* $t \in \mathbb{R}$ olsun. $\operatorname{ran} E((-\infty, t])$'nin boyutu en az $k$ ise onun $k$ boyutlu bir $L$ alt uzayını alın. O zaman $L \subset D(A) \subset Q(A)$ ve $L$ üzerinde $q(u) \le t \lVert u \rVert^2$'dir, dolayısıyla $\mu_k(A) \le t$'dir. $\operatorname{ran} E((-\infty, t))$'nin boyutu $k$'den küçükse, $L \subset Q(A)$'nın boyutu $k$ olsun. $L$'den bu görüntüye giden $u \mapsto E((-\infty, t)) u$ doğrusal dönüşümünün bir çekirdeği vardır, dolayısıyla bir $u \in L$, $u \ne 0$ için $E((-\infty, t)) u = 0$ ve $q(u) \ge t \lVert u \rVert^2$'dir. Demek ki böyle her $L$ üzerindeki supremum en az $t$'dir ve $\mu_k(A) \ge t$'dir.
+*İki sınır.* $t \in \mathbb{R}$ olsun. $\operatorname{ran} E((-\infty, t])$'nin boyutu en az $k$ ise onun $k$ boyutlu bir $L$ alt uzayını alın. O zaman $L \subset D(A) \subset Q(A)$ ve $L$ üzerinde $q(u) \le t \lVert u \rVert^2$'dir, dolayısıyla $\mu_k(A) \le t$'dir. $\operatorname{ran} E((-\infty, t))$'nin boyutu $k$'den küçükse, $L \subset Q(A)$'nın boyutu $k$ olsun. $L$'den bu görüntüye giden $u \mapsto E((-\infty, t)) u$ doğrusal dönüşümünün sıfırdan farklı bir çekirdeği vardır, dolayısıyla bir $u \in L$, $u \ne 0$ için $E((-\infty, t)) u = 0$ ve $q(u) \ge t \lVert u \rVert^2$'dir. Demek ki böyle her $L$ üzerindeki supremum en az $t$'dir ve $\mu_k(A) \ge t$'dir.
 
 *Madde 1.* $t = \lambda_k$ olsun. $E((-\infty, \lambda_k])$'nin rankı en az $k$'dir ve $E((-\infty, \lambda_k))$'nin rankı en çok $k - 1$'dir, çünkü $\lambda_k$'nin altında yalnızca $\lambda_1, \ldots, \lambda_{k-1}$ bulunabilir. İki sınır $\mu_k(A) = \lambda_k$ verir. Özvektörlerin gerdiği $L$ uzayında $u = \sum_j c_j e_j$ için $q(u) = \sum_j \lambda_j |c_j|^2 \le \lambda_k \lVert u \rVert^2$'dir, dolayısıyla $L$ üzerindeki supremum $\lambda_k$'dir.
 

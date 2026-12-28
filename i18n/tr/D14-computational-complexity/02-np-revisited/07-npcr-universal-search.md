@@ -1,7 +1,7 @@
 ---
 title: Her algoritma kadar iyi olan bir algoritma
 source: content/D14-computational-complexity/02-np-revisited/07-npcr-universal-search.md
-source_hash: "efda5011"
+source_hash: "230bb14d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ adım sonra durur.
 3. $\mathrm{P} = \mathrm{NP}$ ise öyle bir $r$ polinomu vardır ki $W$, sağlanabilir her $\varphi$ formülü üzerinde en çok $r(|\varphi|)$ adım sonra durur.
 :::
 
-Bu yönteme [[universal-search|**evrensel arama**]] (universal search) denir. $\log t$ çarpanı, şerit sayısı sabit olan evrensel makinenin bedelidir (@cor:tihi-universal).
+Bu yönteme **evrensel arama** (universal search) denir. $\log t$ çarpanı, şerit sayısı sabit olan evrensel makinenin bedelidir (@cor:tihi-universal).
 
 ::: proof
 *$W$ makinesi.* Makine $j = 1, 2, 3, \dots$ aşamalarıyla çalışır. $j$ aşamasında, makinelerin $1 \leq |\alpha| \leq j / 2$ koşulunu sağlayan bütün $\alpha$ kodlarını dolaşır. Bunların her biri için şu işi baştan başlatır:

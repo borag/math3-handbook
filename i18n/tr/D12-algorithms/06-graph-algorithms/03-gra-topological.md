@@ -1,7 +1,7 @@
 ---
 title: Topolojik sıralama
 source: content/D12-algorithms/06-graph-algorithms/03-gra-topological.md
-source_hash: "12c73abd"
+source_hash: "aca6f3b9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,15 +17,12 @@ Yönlü bir çizgenin yönlü döngüsü yoksa çizgeye döngüsüz denir. Yönl
 
 D3, döngüsüz çizgeleri ve onların sıralarını inceler. Burada bir sırayı hızlıca buluyoruz. Çizgenin bir $w_0, w_1, \dots, w_k = w_0$ döngüsü varsa hiçbir sıra yoktur: $w_0, w_1, \dots, w_k$ köşelerinin listedeki konumları kesin olarak artardı, ama son köşe birinci köşedir. Karşıtı da doğrudur ve derinlik öncelikli arama bunu ispatlar.
 
-::: theorem thm:gra-topological-sort (Bitiş zamanlarıyla topolojik sıralama)
+::: theorem thm:gra-topological-sort (Bitiş zamanlarıyla topolojik sıralama) {lean="none: this library has only that a topological order exists exactly for acyclic graphs, not the order by finish times"}
 Yönlü bir çizgenin ancak ve ancak döngüsüzse bir topolojik sırası vardır. Döngüsüz bir çizgede yapılan derinlik öncelikli aramada her $(u, v)$ yayı için $f(v) < f(u)$ olur. Bu yüzden köşeleri bitiş zamanlarının azalan sırasıyla dizmek bir topolojik sıra verir ve bu sıra $O(n + m)$ adımda bulunur.
 :::
 
 ::: proof
 Döngüsü olan bir çizgenin topolojik sırasının olmadığını yukarıda gösterdik. Çizge döngüsüz olsun ve $(u, v)$ bir yay olsun. @prop:gra-back-arc gereğince arama hiçbir geri yay bulmaz, bu yüzden yay bir ağaç yayı, bir ileri yay ya da bir çapraz yaydır. Ağaç yayı ya da ileri yay için $v$, $u$'nun bir torunudur ve @lem:gra-parenthesis gereğince $f(v) < f(u)$ olur. Çapraz yay için, @sec:gra-dfs kısmında gösterdiğimiz gibi, $f(v) < d(u) < f(u)$ olur. Bu yüzden bitiş zamanlarının azalan sırasında $u$, $v$'den önce gelir.
-:::
-
-::: lean thm:gra-topological-sort
 :::
 
 Bu yönteme **topolojik sıralama** (topological sort) denir: bitiş zamanlarını tek bir aramayla hesaplar ve köşeleri bittikleri sırayla, tersten listeler. Go paketinin `TopoSort` yöntemi @alg:gra-dfs-times içindeki `Order` listesini döndürür ya da bir döngü bildirir.

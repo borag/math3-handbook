@@ -1,7 +1,7 @@
 ---
 title: Sınır davranışı ve Koebe fonksiyonu
 source: content/N5-complex-analysis/10-riemann-mapping/07-rmt-boundary.md
-source_hash: "37cf7706"
+source_hash: "d53087ed"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $$ k(z) = \frac{z}{(1 - z)^2} = \sum_{n=1}^{\infty} n z^n, \qquad z \in \mathbb{
 ::: lean def:rmt-koebe-function
 :::
 
-::: proposition prop:rmt-koebe-image (Koebe fonksiyonunun görüntüsü)
+::: proposition prop:rmt-koebe-image (Koebe fonksiyonunun görüntüsü) {lean="none: this library has only the value and the derivative at 0, not the image of the function"}
 Koebe fonksiyonu $\mathbb{D}$ üzerinde yalınkattır, $k(0) = 0$ ve $k'(0) = 1$'dir ve $k(\mathbb{D}) = \mathbb{C} \setminus (-\infty, -\frac14]$ olur.
 :::
 
@@ -42,9 +42,6 @@ Koebe fonksiyonu $\mathbb{D}$ üzerinde yalınkattır, $k(0) = 0$ ve $k'(0) = 1$
 $z \in \mathbb{D}$ için şu eşitlik geçerlidir:
 $$ k(z) = \frac14 \left( \left( \frac{1 + z}{1 - z} \right)^2 - 1 \right). $$
 $z \mapsto \frac{1 + z}{1 - z}$ Möbius dönüşümü, $\mathbb{D}$'yi sağ yarı düzlem $\{ \operatorname{Re} w > 0 \}$ üzerine birebir örten biçimde gönderir. $w \mapsto w^2$ dönüşümü sağ yarı düzlemi $\mathbb{C} \setminus (-\infty, 0]$ üzerine birebir örten biçimde gönderir. Son adım olan $v \mapsto \frac14 (v - 1)$, $\mathbb{C} \setminus (-\infty, 0]$ kümesini $\mathbb{C} \setminus (-\infty, -\frac14]$ üzerine gönderir. Birebir dönüşümlerin bileşkesi birebirdir. Kuvvet serisi $k(0) = 0$ ve $k'(0) = 1$ verir.
-:::
-
-::: lean prop:rmt-koebe-image
 :::
 
 @fig:rmt-koebe-function içindeki resim, çemberlerin ve yarıçapların görüntüsünü gösteriyor. Sınıra yakın çemberler yarığın etrafında katlanır ve $0$'dan $-1$'e giden yarıçap, yarığın $-\frac14$ ucunda biter.

@@ -1,7 +1,7 @@
 ---
 title: Fonksiyonun limiti
 source: content/N1-calculus/05-continuity/01-cont-function-limits.md
-source_hash: "406f625c"
+source_hash: "95e67385"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Daha küçük bir $\varepsilon$ daha küçük bir $\delta$ ister. Her $\varepsil
 ::: definition def:function-limit (Fonksiyonun limiti)
 $D$ gerçek sayılardan oluşan bir küme, $f : D \to \mathbb{R}$ bir fonksiyon ve $a$, $r > 0$ olan her $(a - r, a + r)$ aralığı $D$'nin $a$'dan farklı bir noktasını içerecek biçimde bir gerçek sayı olsun. Her $\varepsilon > 0$ için, şu koşulu sağlayan bir $\delta > 0$ varsa, $L$ sayısı $a$ noktasında **fonksiyonun limiti**dir (limit of a function) ve $\lim_{x \to a} f(x) = L$ ya da $x \to a$ iken $f(x) \to L$ yazılır:
 $$ |f(x) - L| < \varepsilon \quad\text{şu koşulu sağlayan her } x \in D \text{ için: } 0 < |x - a| < \delta . $$ {#eq:cont-limit-def}
+:::
+
+::: lean def:function-limit
 :::
 
 $0 < |x - a|$ koşulu $a$ noktasının kendisini dışarıda bırakır. $a$ için konan koşul, birden fazla noktası olan bir aralığın her noktasında ve her uç noktasında sağlanır. Bu yüzden aralıklar üzerindeki fonksiyonlar için bir kısıtlama değildir. Bu koşulla bir fonksiyonun $a$'da en fazla bir limiti vardır.
@@ -63,6 +66,9 @@ $x < 1$ için $f(x) = 1 + x^2/2$ ve $x \ge 1$ için $f(x) = x - \tfrac12$ olan f
 $f : D \to \mathbb{R}$ olsun ve $a$, $r > 0$ olan her $(a, a + r)$ aralığı $D$'nin bir noktasını içerecek biçimde bir sayı olsun. Her $\varepsilon > 0$ için, $a < x < a + \delta$ olan her $x \in D$ için $|f(x) - L| < \varepsilon$ olacak biçimde bir $\delta > 0$ varsa, $L$ sayısı $f$'nin $a$'da sağdan **tek yönlü limit**idir (one-sided limit) ve $\lim_{x \to a^+} f(x) = L$ yazılır. Soldan limit $\lim_{x \to a^-} f(x)$ aynı biçimde, $a - \delta < x < a$ ile tanımlanır.
 :::
 
+::: lean def:one-sided-limit
+:::
+
 Yukarıdaki $H$ için $\lim_{x \to 0^-} H(x) = 0$ ve $\lim_{x \to 0^+} H(x) = 1$ olur: her yanda fonksiyon sabittir ve her $\delta$ işe yarar. Bir aralığın uç noktasında yalnızca bir yan vardır. Örneğin $\lim_{x \to 0^+} \sqrt x = 0$ olur, çünkü $0 < x < \varepsilon^2$ için $\sqrt x < \varepsilon$ olur.
 
 ::: proposition prop:cont-two-sides (Bir limit, iki eşit tek yönlü limittir)
@@ -73,6 +79,9 @@ Her $(a - r, a + r)$ aralığında $a$'nın iki yanında da $D$'nin noktaları b
 $\lim_{x \to a} f(x) = L$ ise bir $\varepsilon$ için bulunan $\delta$ her yan için işe yarar, çünkü $a < x < a + \delta$ ve $a - \delta < x < a$ koşullarının ikisi de $0 < |x - a| < \delta$ koşulunu gerektirir. Tersine, iki tek yönlü limit $L$ olsun ve $\varepsilon > 0$ verilsin. İki yan bize $\delta_1$ ve $\delta_2$ verir. $\delta = \min(\delta_1, \delta_2)$ ile $0 < |x - a| < \delta$ olan her $x$ iki yandan birinde bulunur, bu yüzden $|f(x) - L| < \varepsilon$ olur.
 :::
 
+::: lean prop:cont-two-sides
+:::
+
 Son tür limitte $x$ sınırsız büyür. $f(x) = \dfrac{2x + 1}{x + 1}$ fonksiyonu $x = 1, 5, 100$ noktalarında $1.5$, $1.833\dots$, $1.990\dots$ değerlerini alır. Değerler 2'ye yaklaşır ve @fig:cont-limit-at-infinity grafiğin 2 düzeyi çevresindeki bir bandın içine girip orada kaldığını gösteriyor. Şimdi soru “$a$'ya ne kadar yakın” değil, “ne kadar büyük” sorusudur.
 
 ::: figure fig:cont-limit-at-infinity {fig=n1-limit-at-infinity width=0.8}
@@ -81,6 +90,9 @@ $f(x) = (2x + 1)/(x + 1) = 2 - 1/(x + 1)$ fonksiyonunun grafiği. $\varepsilon =
 
 ::: definition def:limit-at-infinity (Sonsuzda limit)
 $f : D \to \mathbb{R}$ olsun ve $D$ üstten sınırlı olmasın. Her $\varepsilon > 0$ için, $x > M$ olan her $x \in D$ için $|f(x) - L| < \varepsilon$ olacak biçimde bir $M$ sayısı varsa, $L$ sayısı $f$'nin **sonsuzda limit**idir (limit at infinity) ve $\lim_{x \to \infty} f(x) = L$ yazılır. $\lim_{x \to -\infty} f(x)$ limiti, alttan sınırlı olmayan bir $D$ kümesi için aynı biçimde, $x < M$ ile tanımlanır.
+:::
+
+::: lean def:limit-at-infinity
 :::
 
 Örnekte $|f(x) - 2| = \dfrac{1}{x + 1}$ olur ve bu, $x > 1/\varepsilon - 1$ iken $\varepsilon$'dan küçüktür. Böylece $M = 1/\varepsilon - 1$ işe yarar ve $\varepsilon = 0.2$ için şekildeki gibi $M = 4$ olur. Bir $(a_n)$ dizisi $D = \{1, 2, 3, \dots\}$ kümesi üzerinde bir fonksiyondur ve bir dizi için @def:limit-at-infinity ile @def:sequence-limit aynı şeyi söyler.

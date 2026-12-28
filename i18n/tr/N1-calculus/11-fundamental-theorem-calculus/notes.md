@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/N1-calculus/11-fundamental-theorem-calculus/notes.md
-source_hash: "b69a87d4"
+source_hash: "1ca7454b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Augustin-Louis Cauchy, 1823 tarihli derslerinde sürekli bir fonksiyonun integra
 
 ## Buradan nereye
 
-Bölüm 12, bir integral tablosu kurmak için ters türevleri, kısmi integrasyonu ve değişken değiştirmeyi kullanır ve integrali sonsuz aralıklara ve sınırsız fonksiyonlara genişletir. Bölüm 13, ters türevi kapalı biçimde olmayan integralleri sayısal kurallarla hesaplar ve @exr:ftc-taylor-integral içindeki Taylor kalanının integral biçimi bunların hata sınırlarını verir. Bölüm 14, bir limitin türevinin ne zaman türevlerin limiti olduğunu sorar ve birinci biçim bunun araçlarından biridir. Bölüm 16, $\exp$ fonksiyonunu serisiyle, $\ln$ fonksiyonunu ise onun tersi olarak tanımlar ve @prop:antiderivatives-differ-by-constant ile $\ln = \ell$ olduğunu ispatlar. N2, eğrisel integraller için temel teoremi ve Green, Stokes ve Gauss teoremlerini ispatlar. Bunlar, ikinci biçimin çok değişkenli sürümleridir. Ölçü ve integrasyon cildi, ikinci biçimi Lebesgue integrali için ispatlar ve hangi fonksiyonların kendi türevlerinin integrali olduğunu inceler.
+Bölüm 12, bir integral tablosu kurmak için ters türevleri, kısmi integrasyonu ve değişken değiştirmeyi kullanır ve integrali sonsuz aralıklara ve sınırsız fonksiyonlara genişletir. Bölüm 13, ters türevi kapalı biçimde olmayan integralleri sayısal kurallarla hesaplar ve @exr:ftc-taylor-integral içindeki Taylor kalanının integral biçimi bunların hata sınırlarını verir. Bölüm 14, bir limitin türevinin ne zaman türevlerin limiti olduğunu sorar ve birinci biçim bunun araçlarından biridir. Bölüm 16, $\exp$ fonksiyonunu serisiyle, $\ln$ fonksiyonunu ise onun tersi olarak tanımlar ve @prop:antiderivatives-differ-by-constant ile $\ln = \ell$ olduğunu ispatlar. N2, eğrisel integraller için temel teoremi ispatlar. Green, Stokes ve Gauss teoremlerini de basit bölgeler, yüzeyler ve cisimler için ispatlar ve genel biçimlerini ifade eder. Bunlar, ikinci biçimin çok değişkenli sürümleridir. Ölçü ve integrasyon cildi, ikinci biçimi Lebesgue integrali için ispatlar ve hangi fonksiyonların kendi türevlerinin integrali olduğunu inceler.
 
 ## Başka kitaplar
 

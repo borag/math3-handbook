@@ -1,7 +1,7 @@
 ---
 title: Taylor serisi
 source: content/N1-calculus/15-power-series/04-ps-taylor-series.md
-source_hash: "e691d655"
+source_hash: "7651d358"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ $$ \sum_{n=0}^\infty \frac{f^{(n)}(a)}{n!} (x - a)^n . $$
 Serinin $n$. dereceden kısmi toplamı, $f$ fonksiyonunun $a$ noktasındaki $T_n(x)$ Taylor polinomudur.
 :::
 
+::: lean def:taylor-series
+:::
+
 ::: definition def:analytic-at (Analitik fonksiyon)
 Bir $\delta > 0$ ve şu eşitliği sağlayan $c_n$ katsayıları varsa $f$ fonksiyonuna $a$ noktasında **analitik** (analytic) denir:
 $$ f(x) = \sum_{n=0}^\infty c_n (x - a)^n \qquad\text{şu koşulu sağlayan her } x \text{ için: } |x - a| < \delta . $$
 $f$ fonksiyonu bir $I$ açık aralığının her noktasında analitikse $I$ üzerinde analitiktir.
+:::
+
+::: lean def:analytic-at
 :::
 
 $f$ fonksiyonu $a$ noktasında analitikse, merkezi $a$ noktasına kaydırılmış hâliyle @cor:ps-smooth gereğince tanımdaki seri, $f$ fonksiyonunun $a$ noktasındaki Taylor serisidir. Yani $f$ fonksiyonu $a$ noktasında ancak ve ancak $a$ noktasındaki Taylor serisi $a$ çevresindeki bir aralıkta $f$'ye yakınsıyorsa analitiktir.

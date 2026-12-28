@@ -1,7 +1,7 @@
 ---
 title: Para atışlarından dağılım elde etmek
 source: content/P5-information-theory/01-entropy-chain-rule/08-entr-coins.md
-source_hash: "14279bc6"
+source_hash: "09cd4833"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ $$ \mathbb{E}[N] = 6 \Big( \frac38 + \frac5{32} + \frac7{128} + \cdots \Big) = \
 Entropi $\log 6 = 2.585$'tir. Tasarruf, ilk yolun çöpe attığı iki sonuçtan gelir: bunlar hâlâ hilesiz bir bittir.
 :::
 
-Teoremdeki 2 sayısı daha küçük olabilir mi? Hayır. $(2^{-n}, 1 - 2^{-n})$ dağılımı için $1 - 2^{-n}$ sayısının basamakları $n$ tane 1'dir ve en iyi ağacın ortalaması $2 - 2^{1-n}$'dir. $n = 10$ için bu 1.998'dir, ama entropi yalnızca $h(2^{-10}) = 0.011$'dir. Bir harf için maliyet entropiden uzak olabilir. Uzun bir kelime için olamaz. $H(X)$ sonlu olsun. $X$'in $n$ bağımsız kopyasını aynı ağaçta üretmek için $n H(X) + 2$'den az atışa ihtiyacımız vardır (@ex:entr-copies). Dolayısıyla her harfin maliyeti $H(X) + \frac2n$'den küçüktür.
+Teoremdeki 2 sayısı daha küçük olabilir mi? Hayır. $(2^{-n}, 1 - 2^{-n})$ dağılımı için $1 - 2^{-n}$ sayısının basamakları $n$ tane 1'dir ve en iyi ağacın ortalaması $2 - 2^{1-n}$'dir. $n = 10$ için bu 1.998'dir, ama entropi yalnızca $h(2^{-10}) = 0.011$'dir. Bir harf için maliyet entropiden uzak olabilir. Uzun bir kelime için olamaz. $H(X)$ sonlu olsun. $X$'in $n$ bağımsız kopyasını aynı ağaçta üretmek için ortalama olarak $n H(X) + 2$'den az atışa ihtiyacımız vardır (@ex:entr-copies). Dolayısıyla her harfin maliyeti $H(X) + \frac2n$'den küçüktür.
 
 ## Program
 

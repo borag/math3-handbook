@@ -1,7 +1,7 @@
 ---
 title: Etiketli yapılar
 source: content/D2-combinatorics/08-labelled-structures/02-lbl-constructions.md
-source_hash: "246d2074"
+source_hash: "f6fcfd82"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,11 +10,8 @@ Bölüm 7'deki çarpım iki nesneyi yan yana koyar. Etiketli nesnelerde bu, iki 
 
 ## Etiketli çarpım
 
-::: definition def:lbl-labelled-product (Etiketli çarpım)
+::: definition def:lbl-labelled-product (Etiketli çarpım) {lean="none: this library has only the counting sequence of the labelled product, not the class of the pairs"}
 $\mathcal{A}$ ve $\mathcal{B}$ etiketli sınıflar olsun ve $\alpha \in \mathcal{A}_k$, $\beta \in \mathcal{B}_m$ olsun. $\alpha$ ile $\beta$'nın bir etiketli çarpımı, $(\iota_S(\alpha), \iota_T(\beta))$ ikilisidir; burada $S$ ve $T$, $[k + m]$ kümesini $\lvert S \rvert = k$ ve $\lvert T \rvert = m$ olan iki kümeye ayırır. $\mathcal{A}$ ve $\mathcal{B}$ nesnelerinin bütün etiketli çarpımlarından oluşan ve büyüklüğü $k + m$ alınan $\mathcal{A} \star \mathcal{B}$ sınıfına **etiketli çarpım** (labelled product) denir.
-:::
-
-::: lean def:lbl-labelled-product
 :::
 
 $\alpha$ ile $\beta$'nın bir etiketli çarpımı $[k + m]$ üzerinde bir nesnedir, bu yüzden $\mathcal{A} \star \mathcal{B}$ bir etiketli sınıftır. @fig:lbl-relabel, büyüklüğü 3 olan bir devirli permütasyon ile büyüklüğü 2 olan bir ayrıtın çarpımlarından birini gösteriyor.
@@ -49,14 +46,11 @@ ve $n \le 5$ için sayıları $1, 1, 3, 13, 75, 541$'dir. Bunlar [Fubini sayıla
 
 $\operatorname{SEQ}_k(\mathcal{A})$ sınıfının nesnelerinin bir birinci parçası, bir ikinci parçası vb. vardır. Birçok yapının parçaları ise sırasızdır; örneğin bir permütasyonun devirleri ya da bir küme bölüntüsünün blokları.
 
-::: definition def:lbl-set-construction (Etiketli kümeler ve devirler)
+::: definition def:lbl-set-construction (Etiketli kümeler ve devirler) {lean="none: this library has only the counting sequences of the set and cycle constructions, not the classes of objects"}
 $\mathcal{A}$, $a_0 = 0$ olan bir etiketli sınıf olsun ve $k \ge 0$ olsun. $\operatorname{SEQ}_k(\mathcal{A})$ sınıfının bir $(\gamma_1, \dots, \gamma_k)$ nesnesinin parçaları $\gamma_1, \dots, \gamma_k$'dır.
 
 1. $\operatorname{SET}_k(\mathcal{A})$ sınıfı, bu nesnelerin parçalarının $\{\gamma_1, \dots, \gamma_k\}$ kümelerinden oluşur. Bu sınıfların $k \ge 0$ üzerinden toplamı olan $\operatorname{SET}(\mathcal{A})$ sınıfına **küme yapısı** (set construction) denir.
 2. $k \ge 1$ için $\operatorname{CYC}_k(\mathcal{A})$ sınıfı, döndürme farkıyla alınan $\operatorname{SEQ}_k(\mathcal{A})$ nesnelerinden oluşur; yani $(\gamma_1, \dots, \gamma_k)$ ile $(\gamma_{j+1}, \dots, \gamma_k, \gamma_1, \dots, \gamma_j)$ aynı devri verir. Bu sınıfların $k \ge 1$ üzerinden toplamı olan $\operatorname{CYC}(\mathcal{A})$ sınıfına **etiketli devir yapısı** (labelled cycle construction) denir.
-:::
-
-::: lean def:lbl-set-construction
 :::
 
 Bir etiketli nesnenin parçalarının etiket kümeleri kesişmez ve $a_0 = 0$ olduğu için her biri boş değildir. Bu yüzden parçalar $k$ farklı nesnedir. Sonraki teoremin dayandığı olgu budur ve bu olgu, iki parçanın eşit olabildiği etiketsiz nesnelerde geçersizdir.

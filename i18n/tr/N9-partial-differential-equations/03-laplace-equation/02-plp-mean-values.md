@@ -1,7 +1,7 @@
 ---
 title: "Ortalama değerler"
 source: content/N9-partial-differential-equations/03-laplace-equation/02-plp-mean-values.md
-source_hash: "ce4c959e"
+source_hash: "b6501eee"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $$ \frac{\partial}{\partial r} M_u(x, r) = \frac{1}{n \omega_n} \int_{S^{n-1}} \
 çünkü $x + r\xi$ noktasında $\nu = \xi$'dir. Yuvar ve $F = \nabla u$ için @eq:plp-divergence diverjans teoremi iddiayı verir.
 :::
 
-::: theorem thm:plp-mean-value (Ortalama değer özelliği)
+::: theorem thm:plp-mean-value (Ortalama değer özelliği) {lean="none: this library has only the circle mean in the plane, not the case of `ℝⁿ` or the converse"}
 $u$, $U \subseteq \mathbb{R}^n$ açık kümesi üzerinde $C^2$ sınıfından olsun.
 
 1. $u$, $U$ üzerinde harmonikse her $\bar B(x, r) \subseteq U$ kapalı yuvarı için şu geçerlidir:
@@ -57,9 +57,6 @@ $$ \int_{B(x, r)} u \, dy = \int_0^r n \omega_n s^{n-1} M_u(x, s) \, ds = u(x) \
 *Son iddia.* $0 < s < r$ için, $B(x, r)$ açık kümesinde madde 1, $M_u(x, s) = u(x)$ verir. $s \to r$ olsun. Ortalama $s \in [0, r]$'ye göre süreklidir, dolayısıyla $M_u(x, r) = u(x)$'tir. O zaman @eq:plp-ball-from-spheres önceki gibi geçerlidir.
 
 *Madde 2.* Bir $x \in U$ için $\Delta u(x) > 0$ olduğunu varsayalım. Süreklilik gereğince, $\bar B(x, R) \subseteq U$ olan bir $B(x, R)$ yuvarı üzerinde $\Delta u > 0$'dır. @lem:plp-mean-derivative gereğince $M_u(x, r)$ ortalaması $0 < r < R$ için kesin artar. Ama varsayım gereğince $u(x)$ sabit değerine eşittir. Bu bir çelişkidir. $\Delta u(x) < 0$ ise $-u$'yu kullanın.
-:::
-
-::: lean thm:plp-mean-value
 :::
 
 Düzlemde ilk formül @thm:harm-mean-value teoremidir. @fig:plp-mean-value bir örnek gösteriyor.
@@ -104,15 +101,12 @@ Son adımda $M_u(x, s) = u(x)$ ve $\int_0^\varepsilon \psi_\varepsilon(s) n \ome
 *Adım 3.* Demek ki $B(x_0, \varepsilon)$ üzerinde $u = g * \varphi_\varepsilon$'dur ve $u$'nun orada her mertebeden sürekli türevi vardır. $x_0$ noktası keyfîydi. Özel olarak $u$, $C^2$ sınıfındandır ve @thm:plp-mean-value teoreminin 2. maddesi $u$'nun harmonik olduğunu gösterir.
 :::
 
-::: corollary cor:plp-smooth (Harmonik fonksiyonlar pürüzsüzdür)
+::: corollary cor:plp-smooth (Harmonik fonksiyonlar pürüzsüzdür) {lean="none: this library has only the case of the plane, not that of `ℝⁿ`"}
 $U$ üzerinde harmonik olan bir fonksiyonun $U$ üzerinde her mertebeden sürekli türevi vardır ve her kısmi türevi yine harmoniktir.
 :::
 
 ::: proof
 @thm:plp-mean-value teoreminin 1. maddesi gereğince bir harmonik fonksiyon @thm:plp-converse teoreminin varsayımını sağlar. Kısmi türevler değişmelidir (@thm:schwarz), dolayısıyla $\Delta (D^\alpha u) = D^\alpha (\Delta u) = 0$'dır.
-:::
-
-::: lean cor:plp-smooth
 :::
 
 Dalga denklemi için bu yanlıştır: $u(x, t) = F(x - ct)$, $F$'den daha pürüzsüz değildir.

@@ -1,14 +1,14 @@
 ---
 title: Dolgu ve bilinmeyenler
 source: content/D14-computational-complexity/01-time-hierarchy/08-tihi-padding.md
-source_hash: "baf52c56"
+source_hash: "757faca4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Daha uzun kelimeler
 
-Bir makinenin zamanı, girdisinin uzunluğuna göre ölçülür. Bunu [[padding-argument|**dolgu argümanı**]] (padding argument) kullanır. Bir kümenin her kelimesinden sonra o kadar çok ek sembol yazın ki küme için yavaş olan bir makine yeni uzunluğa göre hızlı olsun. O zaman küçük zaman sınırları üzerine bir önerme, büyük zaman sınırları üzerine bir önerme verir.
+Bir makinenin zamanı, girdisinin uzunluğuna göre ölçülür. Bunu **dolgu argümanı** (padding argument) kullanır. Bir kümenin her kelimesinden sonra o kadar çok ek sembol yazın ki küme için yavaş olan bir makine yeni uzunluğa göre hızlı olsun. O zaman küçük zaman sınırları üzerine bir önerme, büyük zaman sınırları üzerine bir önerme verir.
 
 ::: proposition prop:tihi-padding (Eşitlikler yukarı taşınır) {lean="none: Mathlib has no time classes"}
 1. $\mathrm{P} = \mathrm{NP}$ ise $\mathrm{EXP} = \mathrm{NEXP}$ olur.

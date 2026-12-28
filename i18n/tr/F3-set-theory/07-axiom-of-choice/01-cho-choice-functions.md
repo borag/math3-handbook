@@ -1,7 +1,7 @@
 ---
 title: Seçim fonksiyonları
 source: content/F3-set-theory/07-axiom-of-choice/01-cho-choice-functions.md
-source_hash: "14f9c69c"
+source_hash: "93ccbb46"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Seçim aksiyomu (@def:zfc-choice), boş olmayan kümelerden oluşan her kümenin
 Boş olmayan beş kümeden oluşan bir aile $X_1, \dots, X_5$ ve bir seçim fonksiyonu $f$. Renkli gösterilen $f(X_i)$ noktası, $f$'nin $X_i$ içinden seçtiği noktadır.
 :::
 
-::: proposition prop:cho-forms (Seçim aksiyomunun biçimleri)
+::: proposition prop:cho-forms (Seçim aksiyomunun biçimleri) {lean="none: Lean always has the axiom of choice, so an equivalence over ZF has no Lean form, and each form is a theorem of Lean"}
 ZF üzerinde şu önermeler denktir.
 
 1. Boş olmayan kümelerden oluşan her kümenin bir seçim fonksiyonu vardır.
@@ -38,9 +38,6 @@ ZF üzerinde şu önermeler denktir.
 3'ten 4 çıkar. $A = \bigcup \mathcal{F}$ olsun. Kümeler ayrık olduğu için her $x \in A$, $\mathcal{F}$ içindeki tek bir $X$ kümesinde bulunur. $f(x)$ bu $X$ olsun. Her $X$ boş olmadığı için $f \colon A \to \mathcal{F}$ örtendir. $g$ bir sağ ters olsun ve $S$, $g$'nin görüntü kümesi olsun. $X \in \mathcal{F}$ için $g(X)$ noktası $S \cap X$ içindedir. $y = g(Y)$ noktası $S \cap X$ içindeyse $Y = f(y) = X$ olur, dolayısıyla $y = g(X)$ olur.
 
 4'ten 1 çıkar. $\mathcal{F}$, boş olmayan kümelerden oluşan bir küme olsun. $X \in \mathcal{F}$ için $\{X\} \times X$ kümeleri boş değildir ve ikişer ikişer ayrıktır. $S$ bunların her biriyle tek bir ikilide kesişsin. O zaman $S$ bir ikililer kümesidir, tanım kümesi $\mathcal{F}$ olan bir fonksiyondur ve $S(X) \in X$ olur.
-:::
-
-::: lean prop:cho-forms
 :::
 
 Madde 4'teki gibi bir $S$ kümesine $\mathcal{F}$'nin bir transversali denir. Madde 3, F1, Bölüm 5'te bir alıştırmaydı ve orada seçimle ispatlanmıştı (@exr:fun-right-inverse-choice). 2'nin 3'ü gerektirdiğinin ispatı o alıştırmadır. Bölüm 6'nın diliyle, madde 2 sıfır olmayan kardinallerin çarpımının sıfır olmadığını söyler.

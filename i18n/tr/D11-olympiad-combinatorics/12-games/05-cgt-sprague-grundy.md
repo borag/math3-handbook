@@ -1,7 +1,7 @@
 ---
 title: Sprague-Grundy teoremi
 source: content/D11-olympiad-combinatorics/12-games/05-cgt-sprague-grundy.md
-source_hash: "f98c1f5b"
+source_hash: "98565498"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,11 +24,17 @@ $x$ ve $y$ konumlarının sonuçları $(x, y)$ konumunun sonucunu belirlemez. 1 
 Doğal sayılardan oluşan sonlu bir $S$ kümesinin **mex** değeri, $S$'de bulunmayan en küçük doğal sayıdır. Bunu $\operatorname{mex} S$ ile yazarız.
 :::
 
+::: lean def:cgt-mex
+:::
+
 Ad, İngilizce “minimum excluded” (dışarıda kalan en küçük) ifadesinin kısaltmasıdır. Örneğin $\operatorname{mex} \{0, 1, 3\} = 2$, $\operatorname{mex} \{1, 2\} = 0$ ve $\operatorname{mex} \emptyset = 0$. Mex vardır, çünkü $S$'de bulunmayan doğal sayılar boş olmayan bir küme oluşturur ve [[well-ordering-principle|iyi sıralama ilkesi]] geçerlidir.
 
 ::: definition def:cgt-grundy (Grundy değeri)
 $x$, sonlu bir tarafsız oyunun konumu olsun. $x$'in **Grundy değeri** (Grundy value) şudur:
 $$ \mathcal{G}(x) = \operatorname{mex} \{ \mathcal{G}(y) : y \text{ şunun bir seçeneği: } x \} . $$ {#eq:cgt-grundy}
+:::
+
+::: lean def:cgt-grundy
 :::
 
 Tanım özyinelemelidir ve @thm:cgt-zermelo etiketleriyle aynı nedenle tutarlıdır: $x$'in her $y$ seçeneğinde en uzun oynanış daha kısadır, bu yüzden değeri önce tanımlanır. Bir uç konumun değeri $\operatorname{mex} \emptyset = 0$'dır. @fig:cgt-mex, çizgesiyle verilen bir oyunu ve her köşedeki değeri gösteriyor.

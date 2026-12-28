@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/N11-elliptic-equations/06-schauder-estimates/solutions.md
-source_hash: "05df2cab"
+source_hash: "47911430"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -96,7 +96,7 @@ $n \ge 2$ için $r = |x|$ ile $H = x_1 x_2$ ve $g = (-\log r)^{1/2}$ alın. @pro
 :::
 
 ::: solution exr:esc-no-solution
-$v$, $\rho \le \frac14$ ile böyle bir fonksiyon olsun. O zaman bütün $\varphi \in C_c^\infty(B_\rho)$ için $\int v \, \Delta \varphi \, dx = -\int f \varphi \, dx$'tir. @prop:esc-counterexample gereğince aynısı $u$ için de geçerlidir. Demek ki $\int (u - v) \, \Delta \varphi \, dx = 0$'dır ve Weyl lemması @thm:plp-weyl gereğince $u - v$, $B_\rho$'da harmoniktir. O zaman $\partial_{12} u = \partial_{12} v + \partial_{12}(u - v)$, $0$'ın yakınında sınırlıdır. Bu yanlıştır.
+$v$, $\rho \le \frac14$ ile böyle bir fonksiyon olsun. O zaman bütün $\varphi \in C_c^\infty(B_\rho)$ için $\int v \, \Delta \varphi \, dx = -\int f \varphi \, dx$'tir. @prop:esc-counterexample gereğince aynısı $u$ için de geçerlidir. Demek ki $\int (u - v) \, \Delta \varphi \, dx = 0$'dır ve Weyl lemması (@thm:plp-weyl) gereğince $u - v$, $B_\rho$'da harmoniktir. O zaman $\partial_{12} u = \partial_{12} v + \partial_{12}(u - v)$, $0$'ın yakınında sınırlıdır. Bu yanlıştır.
 :::
 
 ::: solution exr:esc-interpolation-line

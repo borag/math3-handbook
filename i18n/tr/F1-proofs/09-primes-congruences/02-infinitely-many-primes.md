@@ -1,7 +1,7 @@
 ---
 title: Sonsuz sayıda asal vardır
 source: content/F1-proofs/09-primes-congruences/02-infinitely-many-primes.md
-source_hash: "e9980963"
+source_hash: "e23a1d87"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Her $n \geq 2$ için ardışık $n - 1$ sayı olan $n! + 2, n! + 3, \dots, n! + 
 
 ::: proof
 $2 \leq k \leq n$ olsun. O zaman $k \mid n!$ ve $k \mid k$ olduğundan $k \mid n! + k$ olur. $2 \leq k < n! + k$ olduğundan $n! + k$ sayısı bileşiktir.
+:::
+
+::: lean prop:pc-prime-gaps
 :::
 
 $n = 5$ için önerme 122, 123, 124 ve 125 bileşik sayılarını verir. Daha kısa bloklar çok daha erken çıkar: 24, 25, 26, 27 ve 28 art arda gelen beş bileşik sayıdır. Önerme her uzunlukta bir blok verir ama ilkini vermez.

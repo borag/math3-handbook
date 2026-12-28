@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/D7-extremal-combinatorics/08-linear-algebra-method/solutions.md
-source_hash: "7f9bfe6d"
+source_hash: "97cb0987"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -208,6 +208,7 @@ Kod, Lean 4.36.0 ve Mathlib ile kontrol edildi.
 $$ {*}111, \quad {*}000, \quad 1{*}10, \quad 110{*}, \quad 10{*}1, \quad 0{*}01, \quad 01{*}0, \quad 001{*} . $$
 
 Bir ayrıt, bir kelimede 1, öbüründe 0 olan her yer için bir kez örtülür. 28 ikilinin kontrolü, böyle 1 ya da 3 yer verir. $12$, $36$, $48$ ve $57$ ayrıtları üç kez, öbürleri bir kez örtülür. Bir kontrol olarak, $4 \cdot 9 = 36 = 24 + 3 \cdot 4$.
+
 3. $n = 3$ için sınır 1'dir. Ama bir biklikte üçgen yoktur, bu yüzden tek bir biklik $K_3$ çizgesinin üç ayrıtını örtemez. @thm:ldim-graham-pollak gereğince iki tanesi yeter.
 :::
 
@@ -219,6 +220,7 @@ Bir ayrıt, bir kelimede 1, öbüründe 0 olan her yer için bir kez örtülür.
 $$ Q_2 = 1 - (1 - E_1)(1 - E_2)(1 - E_4), \qquad Q_3 = 1 - (1 - E_1^2)(1 - E_3^2) . $$
 
 O zaman $Q_2$ ancak ve ancak $8 \mid j$ ise çifttir. 3 modülüne göre her $1 - E_r^2$ çarpanı 0 ya da 1'dir, bu yüzden $Q_3$ ancak ve ancak $9 \mid j$ ise 3'e bölünür. Dereceler 7 ve 8'dir. $Q = 3 Q_2 + 4 Q_3$ koyun. Bu polinom 2 modülüne göre $Q_2$ ile, 3 modülüne göre $Q_3$ ile denktir. Demek ki $6 \mid Q(x)$ ancak ve ancak $72 \mid j$ ise geçerlidir. $0 \le j \le 71$ olduğu için bu, $j = 0$ demektir.
+
 4. 0 ve 1 değerleri için $z_i^e$ yerine $z_i$ koyabiliriz. Demek ki 6 modülüne göre polinom $\sum_I c_I \prod_{i \in I} z_i$ olur; burada $I$, $[71]$ kümesinin en çok 8 elemanlı alt kümelerini dolaşır ve $c_I \in \{0, \dots, 5\}$ olur. $S_w$, $1 \le c \le c_I$ olan bütün $(I, u, c)$ üçlülerinin kümesi olsun; burada $u$, $w$ kelimesinin $I$ içindeki yerlerde bulunan parçasıdır. $w$ ve $w'$ kelimelerinin ortak bir $(I, u, c)$ üçlüsü ancak ve ancak $I$ içindeki bütün yerlerde aynı iseler vardır. Demek ki $\lvert S_w \cap S_{w'} \rvert = \sum_I c_I \prod_{i \in I} z_i$.
 5. $w = w'$ için bütün $z_i$ değerleri 1'dir, bu yüzden $\lvert S_w \rvert = \sum_I c_I = k$ bütün kelimeler için aynıdır ve $k \equiv Q(0) \equiv 0 \pmod 6$ olur. $w \ne w'$ için en az bir $1 - z_i$ 1'dir, bu yüzden kesişimin büyüklüğü 6'ya bölünmez. Özellikle kümeler farklıdır, bu yüzden $k > 0$ olur. $q^{71}$ küme vardır. Bütün üçlülerin sayısı $h$ en çok $5 \sum_{i \le 8} \binom{71}{i} q^i \le C q^8$ olur, burada $C = 5 \cdot 2^{71}$. Demek ki $\binom h5 \le h^5 \le C^5 q^{40}$ olur ve bu, büyük $q$ için $q^{71}$ sayısından küçüktür. Kaynak, 2'nin ve 3'ün daha yüksek kuvvetlerini kullanır. O zaman değişkenlerin sayısı dereceden daha hızlı büyür ve kümelerin sayısı $h$'nin her sabit kuvvetinden büyük olur.
 :::

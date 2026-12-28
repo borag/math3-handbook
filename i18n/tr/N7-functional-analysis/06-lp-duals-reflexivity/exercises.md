@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N7-functional-analysis/06-lp-duals-reflexivity/exercises.md
-source_hash: "6a618779"
+source_hash: "e6968ac9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ $c$, $\lVert \cdot \rVert_\infty$ normlu yakınsak diziler uzayı olsun. @exr:bo
 
 ::: exercise exr:refl-lean {level=2 lean=true}
 Mathlib ile Lean'de `E` gerçek bir normlu uzay olsun. İkinci duale kanonik gömme `NormedSpace.inclusionInDoubleDual ℝ E`'dir. Bunun, @prop:hahn-bidual-isometry önermesindeki gibi, her `x : E`'nin normunu koruduğunu ve birebir olduğunu ispatlayın.
+:::
+
+::: lean exr:refl-lean
 :::
 
 ::: exercise exr:refl-hexagon {level=2}

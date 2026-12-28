@@ -1,7 +1,7 @@
 ---
 title: Newton yöntemi
 source: content/N1-calculus/13-numerical/04-num-newton.md
-source_hash: "943d99be"
+source_hash: "a87909df"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ ve $f'(x_n) \ne 0$ olduğunda teğet doğru eksenle tek bir noktada kesişir. Bu
 $f$ bir aralıkta türevlenebilir olsun. $f(x) = 0$ için **Newton yöntemi** (Newton's method) bir $x_0$ noktasından başlar ve $f'(x_n) \ne 0$ olduğu sürece şunu tanımlar:
 $$ x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)} , \qquad n = 0, 1, 2, \ldots $$ {#eq:num-newton}
 Bu, $N(x) = x - f(x)/f'(x)$ fonksiyonunun sabit nokta yinelemesidir.
+:::
+
+::: lean def:newton-iteration
 :::
 
 ::: figure fig:num-newton-tangents {fig=n1-newton-tangents width=1.0}
@@ -71,6 +74,9 @@ $f$, $[a, b]$ aralığında iki kez türevlenebilir olsun ve burada $f' > 0$ ve 
 $x_n \in [p, b]$ olsun. O zaman $f(x_n) \ge f(p) = 0$ ve $f'(x_n) > 0$ olduğundan $x_{n+1} \le x_n$ olur. @thm:taylor-lagrange gereğince $p$ ile $x_n$ arasında bir $\xi$ için $0 = f(p) = f(x_n) + f'(x_n)(p - x_n) + f''(\xi)(p - x_n)^2/2 \ge f(x_n) + f'(x_n)(p - x_n)$ olur. $f'(x_n)$ ile bölünce $p - x_n + f(x_n)/f'(x_n) \le 0$ bulunur, yani $x_{n+1} \ge p$. Demek ki yinelemeler azalır ve $[p, b]$ içinde kalır. @thm:monotone-convergence gereğince bir $q \in [p, b]$ limitleri vardır. $f$ ve $f'$ sürekli olduğundan, $x_{n+1} = x_n - f(x_n)/f'(x_n)$ üzerine uygulanan @cor:cont-sequential, $q = q - f(q)/f'(q)$ verir, yani $f(q) = 0$. $f$ kesin artan olduğundan $q = p$ olur.
 :::
 
+::: lean prop:num-newton-convex
+:::
+
 $[1, 2]$ aralığındaki $x^3 - x - 1$ için $f'(x) \ge 2$ ve $f''(x) = 6x > 0$ olduğundan $[p, 2]$ içindeki her başlangıç işe yarar. Sonraki önerme, programın durdurma kuralını verir.
 
 ::: proposition prop:num-newton-stop (Son adım hatayı sınırlar)
@@ -82,6 +88,9 @@ $$ \lvert x_n - p \rvert \le 2 \lvert x_{n+1} - x_n \rvert \qquad\text{ve}\qquad
 Üçgen eşitsizliği ve @eq:num-newton-quadratic gereğince $\lvert e_n \rvert \le \lvert x_{n+1} - x_n \rvert + \lvert e_{n+1} \rvert \le \lvert x_{n+1} - x_n \rvert + (K \lvert e_n \rvert) \lvert e_n \rvert \le \lvert x_{n+1} - x_n \rvert + \lvert e_n \rvert/2$ olur. Bu, ilk sınırı verir. İkincisi $\lvert e_{n+1} \rvert \le K e_n^2$ eşitsizliğinden çıkar.
 :::
 
+::: lean prop:num-newton-stop
+:::
+
 ::: algorithm alg:newton (Newton yöntemi)
 1. girdi: $f$ ve $f'$, bir $x$ başlangıç değeri, bir $\tau > 0$ toleransı ve bir $N$ adım sınırı
 2. $n = 1, 2, \ldots, N$ için:
@@ -90,6 +99,9 @@ $$ \lvert x_n - p \rvert \le 2 \lvert x_{n+1} - x_n \rvert \qquad\text{ve}\qquad
 5. | $x = y$ olsun
 6. | $s \le \tau$ ise $x$ değerini döndürün
 7. $N$ sınırına ulaşıldığını bildirin
+:::
+
+::: lean alg:newton
 :::
 
 Go sürümü, bir adım sonlu bir sayı olmayan bir değer verdiğinde de durur.

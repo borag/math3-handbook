@@ -1,7 +1,7 @@
 ---
 title: Temel teoremin birinci biçimi
 source: content/N1-calculus/11-fundamental-theorem-calculus/02-ftc-first.md
-source_hash: "30b600c9"
+source_hash: "6eaa2f83"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ \Big| \int_c^{c + h} \big( f(t) - f(c) \big) \, dt \Big| \le \varepsilon |h| 
 
 ::: corollary cor:ftc-continuous (Sürekli integrandlar)
 $f$, $[a, b]$ üzerinde sürekliyse, integral fonksiyonu $F$, $[a, b]$ üzerinde türevlenebilirdir ve $F' = f$ olur.
+:::
+
+::: lean cor:ftc-continuous
 :::
 
 Demek ki integral almak bir fonksiyonu bir adım daha pürüzsüz yapar. İntegrallenebilir bir fonksiyon sürekli bir $F$ verir (@prop:integral-function-continuous). Sürekli bir fonksiyon ise türevi sürekli olan, türevlenebilir bir $F$ verir. Açık bir aralıkta $C^k$ sınıfından bir fonksiyonun integral fonksiyonları $C^{k+1}$ sınıfındandır (@def:class-ck).

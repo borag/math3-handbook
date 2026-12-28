@@ -1,7 +1,7 @@
 ---
 title: "Ackermann-Péter fonksiyonu"
 source: content/F5-computability/03-primitive-recursion/06-prec-ackermann.md
-source_hash: "4b81bda3"
+source_hash: "e1fed403"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -150,7 +150,7 @@ son adım 5. madde gereğincedir. Demek ki $K + 2$, $h$ için bir sınırdır.
 *Özyineleme.* $h = \operatorname{Rec}(f, g)$ olsun ve $M$, hem $f$'nin hem $g$'nin birer sınırına eşit ya da onlardan büyük olsun. $s = \max x$ yazın. $y$ üzerinde tümevarımla şunu gösteririz:
 $$ h(x, y) < A(M + 1, s + y). $$ {#eq:prec-dominate-step}
 $y = 0$ için $h(x, 0) = f(x) < A(M, s) \le A(M + 1, s)$. Adım için, $g$'nin $x$, $y$ ve $h(x, y)$ argümanlarının hepsi $A(M + 1, s + y)$'den küçüktür: ilk ikisi en çok $s + y$ kadardır ve bu sayı 1. madde gereğince daha küçüktür, üçüncüsü de tümevarımla. Bu yüzden 2. madde gereğince şu olur:
-$$ h(x, y + 1) = g(x, y, h(x, y)) < A(M, \max(s, y, h(x, y))) < A(M, A(M + 1, s + y)) = A(M + 1, s + y + 1). $$
+$$ \begin{aligned} h(x, y + 1) &= g(x, y, h(x, y)) < A(M, \max(s, y, h(x, y))) \\ &< A(M, A(M + 1, s + y)) = A(M + 1, s + y + 1). \end{aligned} $$
 Şimdi $t = \max(x, y) = \max(s, y)$ olsun. O zaman $s + y \le 2t < A(2, t)$. $K = \max(M + 1, 2)$ ile @eq:prec-dominate-step ve 2. ile 5. maddeler şunu verir:
 $$ h(x, y) < A(M + 1, A(2, t)) \le A(K, A(K, t)) < A(K + 2, t). $$
 Demek ki $K + 2$, $h$ için bir sınırdır.

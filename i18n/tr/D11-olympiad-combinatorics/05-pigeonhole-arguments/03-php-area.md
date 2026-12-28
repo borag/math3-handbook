@@ -1,7 +1,7 @@
 ---
 title: Geometri ve alan
 source: content/D11-olympiad-combinatorics/05-pigeonhole-arguments/03-php-area.md
-source_hash: "d757aba6"
+source_hash: "331482ce"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $R$, alanı 1'den büyük olan sınırlı bir düzlem bölgesi olsun. O zaman $R
 
 ::: proof
 $R$ sınırlı olduğu için birim hücreler onu sonlu sayıda parçaya böler. Her $u$ kafes noktası için $R_u$, $R$'nin sol alt köşesi $u$ olan hücredeki kısmı olsun ve onu $-u$ kadar kaydırın. Kaydırılan $R_u - u$ parçası $[0, 1) \times [0, 1)$ birim hücresinin içindedir ve $R_u$ ile aynı alana sahiptir. Parçaların alanlarının toplamı $R$'nin alanıdır ve bu, hücrenin alanı olan 1'den büyüktür. Bu yüzden kaydırılan iki parça çakışır: $u \ne v$ olan kafes noktaları ve $z \in R_u - u$, $z \in R_v - v$ olan bir $z$ noktası vardır. O zaman $x = z + u$ noktası $R_u$ içindedir, $y = z + v$ noktası $R_v$ içindedir ve ikisi de $R$ içindedir. $u \ne v$ olduğu için farklıdırlar ve $x - y = u - v$ bir kafes noktasıdır.
+:::
+
+::: lean thm:php-blichfeldt
 :::
 
 @fig:php-blichfeldt ispatı çizer. Elipsin alanı yaklaşık $1.81$'dir ve ızgara onu altı parçaya böler. Tek bir hücreye kaydırılınca parçalar hücrenin bazı kısımlarını birkaç kez örter.

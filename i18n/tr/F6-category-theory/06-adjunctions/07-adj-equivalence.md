@@ -1,7 +1,7 @@
 ---
 title: Eşlenik denklikler
 source: content/F6-category-theory/06-adjunctions/07-adj-equivalence.md
-source_hash: "50cc7e14"
+source_hash: "5fbf4536"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,15 +42,12 @@ $X$, $\mathcal{C}$'nin bir nesnesi olsun. $(F(X), \eta_X)$ ikilisinin $X$'ten $G
 
 Birimi ve kobirimi izomorfizma olmayan bir eşlenikliğin içinde de yine bir denklik bulunur. Birimin ve kobirimin izomorfizma olduğu nesneler, birbirine denk iki kategori oluşturur.
 
-::: proposition prop:adj-fixed (Bir eşlenikliğin sabit nesneleri)
+::: proposition prop:adj-fixed (Bir eşlenikliğin sabit nesneleri) {lean="none: this library has only one step of the proof, not the equivalence of the two full subcategories"}
 $F \dashv G$, $F \colon \mathcal{C} \to \mathcal{D}$ olan, birimi $\eta$ ve kobirimi $\varepsilon$ olan bir eşleniklik olsun. $\mathcal{C}_1$, $\mathcal{C}$'nin $\eta_X$'in izomorfizma olduğu $X$ nesnelerinden oluşan tam alt kategorisi, $\mathcal{D}_1$ ise $\mathcal{D}$'nin $\varepsilon_Y$'nin izomorfizma olduğu $Y$ nesnelerinden oluşan tam alt kategorisi olsun. O zaman $F$, $\mathcal{C}_1$'i $\mathcal{D}_1$'in içine, $G$ ise $\mathcal{D}_1$'i $\mathcal{C}_1$'in içine gönderir. $F$ ve $G$'nin kısıtlamaları bir $\mathcal{C}_1 \simeq \mathcal{D}_1$ eşlenik denkliğini oluşturur.
 :::
 
 ::: proof
 $X$, $\mathcal{C}_1$ içinde olsun. Birinci üçgen özdeşliği $\varepsilon_{F(X)} \circ F(\eta_X) = 1_{F(X)}$ der. $F(\eta_X)$ bir izomorfizma olduğundan $\varepsilon_{F(X)} = F(\eta_X)^{-1}$ de bir izomorfizmadır, dolayısıyla $F(X)$, $\mathcal{D}_1$ içindedir. Aynı biçimde ikinci üçgen özdeşliği, $\mathcal{D}_1$ içindeki $Y$ için $\eta_{G(Y)} = G(\varepsilon_Y)^{-1}$ verir, dolayısıyla $G(Y)$, $\mathcal{C}_1$ içindedir. $\eta$'nın ve $\varepsilon$'un kısıtlamaları, kısıtlanmış funktörler arasında doğal izomorfizmalardır ve üçgen özdeşliklerini sağlarlar, çünkü bu özdeşlikler $\mathcal{C}$ ve $\mathcal{D}$ içinde geçerlidir. Dolayısıyla bir eşlenik denklik oluştururlar.
-:::
-
-::: lean prop:adj-fixed
 :::
 
 Bir Galois bağlantısı için @prop:adj-galois-closure daha fazlasını söyler: her $f(x)$ elemanı $\mathcal{D}_1$ içindedir ve her $g(y)$ elemanı $\mathcal{C}_1$ içindedir. Bir fonksiyonun görüntüleri için $\mathcal{C}_1$, liflerin birleşimlerinin kümesidir ve $\mathcal{D}_1$, görüntünün alt kümelerinin kümesidir; bunu @fig:adj-galois içinde görürsünüz. Cebirsel kapalı bir cisim üzerindeki polinomların sıfır kümeleri ve sıfırlayan idealleri için $\mathcal{C}_1$, polinom kümelerinin sıfır kümelerinden oluşur. Hilbert'in sıfır yeri teoremi (Nullstellensatz), $\mathcal{D}_1$'in radikal ideallerden oluştuğunu söyler. Yansıtıcı bir alt kategori için $\varepsilon$ her yerde bir izomorfizmadır ve $\mathcal{C}_1$, $\mathcal{A}$'nın nesnelerine izomorf olan nesnelerin tam alt kategorisidir. Değişmelileştirme için $\mathcal{C}_1$ değişmeli grupları içerir.

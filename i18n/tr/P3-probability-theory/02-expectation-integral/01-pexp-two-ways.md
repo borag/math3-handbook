@@ -1,7 +1,7 @@
 ---
 title: Bir beklenen değeri iki yolla hesaplamak
 source: content/P3-probability-theory/02-expectation-integral/01-pexp-two-ways.md
-source_hash: "4269c2f5"
+source_hash: "55801fa9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ $X$, $(E, \mathcal{E})$ ölçülebilir uzayında $\mu_X$ dağılımına sahip bi
 
 1. $g \ge 0$ ise $\mathbb{E}[g(X)] = \int_E g \, d\mu_X$ olur; iki taraf da $+\infty$ olabilir.
 2. $g(X)$ değişkeni ancak ve ancak $g$, $\mu_X$'e göre integrallenebilir ise integrallenebilirdir ve o zaman $\mathbb{E}[g(X)] = \int_E g \, d\mu_X$ olur.
+:::
+
+::: lean thm:pexp-change-variables
 :::
 
 İspat, bu ciltte defalarca geri gelen bir kalıbı, standart makineyi kullanır. İddiayı önce göstergeler için, sonra doğrusallıkla basit fonksiyonlar için, sonra monoton yakınsaklıkla negatif olmayan fonksiyonlar için, en sonunda da pozitif ve negatif kısımları alarak integrallenebilir fonksiyonlar için ispatlarız.

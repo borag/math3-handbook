@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N7-functional-analysis/08-spectrum/exercises.md
-source_hash: "1786a62a"
+source_hash: "63a7f4e5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -146,4 +146,7 @@ Mathlib'de `spectrum ℂ a`, karmaşık bir cebirin bir $a$ elemanının spektru
 
 1. Her $a$ için `¬ IsUnit (algebraMap ℂ A z - a)` olan bir $z \in \mathbb{C}$ bulunduğunu Lean'de ifade edin ve `spectrum.nonempty a` ile ispatlayın.
 2. `spectrum.nonempty`'nin hangi varsayımı @thm:sptr-nonempty teoreminin $X \ne \{0\}$ koşuluna, hangisi $X$'in tamlığına karşılık gelir? Sonucu $A = B(X)$'e uygulayın.
+:::
+
+::: lean exr:sptr-lean
 :::

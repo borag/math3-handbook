@@ -1,7 +1,7 @@
 ---
 title: Güçlü tümevarım
 source: content/F1-proofs/07-induction/03-strong-induction.md
-source_hash: "ed7ff0f4"
+source_hash: "93edc2da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ $p \geq 2$ olan bir $p$ doğal sayısı, $\mathbb{N}$ içindeki bölenleri yaln�
 
 ::: proposition prop:ind-prime-product (Asalların çarpımları)
 $n \geq 2$ olan her doğal sayı, bir ya da daha fazla asalın çarpımıdır.
+:::
+
+::: lean prop:ind-prime-product
 :::
 
 Bazı örnekler: $12 = 2 \cdot 2 \cdot 3$, $35 = 5 \cdot 7$ ve $13 = 13$ tek bir asalın çarpımıdır.

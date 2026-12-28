@@ -1,7 +1,7 @@
 ---
 title: e sayısı
 source: content/N1-calculus/03-completeness/02-cpl-number-e.md
-source_hash: "53e36f4e"
+source_hash: "b5b40465"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Demek ki $e_1 < e_2 < \dots$ ve $f_1 > f_2 > \dots$ olur. Ayrıca $e_n < e_n (1 
 ::: definition def:euler-number (Euler sayısı)
 Şu limite **Euler sayısı** (Euler's number) denir:
 $$ e = \lim_{n \to \infty} \Bigl( 1 + \frac{1}{n} \Bigr)^n . $$
+:::
+
+::: lean def:euler-number
 :::
 
 Böylece banka hesabı bir değere yaklaşır: hiçbir ödeme sayısı $e \approx 2.71828$ değerinden fazla para vermez. @fig:cpl-e-sequence, iki dizinin $e$'ye iki yandan yaklaştığını gösteriyor.

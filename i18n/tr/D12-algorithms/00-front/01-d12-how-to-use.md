@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/D12-algorithms/00-front/01-d12-how-to-use.md
-source_hash: "72d07fac"
+source_hash: "4e069dd2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Her bölümün parçaları aynıdır.
 1. Bir şekil ve bölümün çözdüğü bir problem.
 2. Hedefler: bölümden sonra neler yapabileceğiniz.
 3. Ön koşullar: bölümün kullandığı, bu kitaptaki ve önceki kitaplardaki bölümler.
-4. Kısımlar. Her kısım, elle yapabileceğiniz küçük bir algoritma çalıştırmasıyla başlar: sıralanacak sekiz sayı, altı köşeli bir çizge, beş düğümlü bir ağ. Sonra tanımlar, algoritmalar, tam ispatlı teoremler ve daha çok örnek verir. “Dikkat” adlı bir kutu, kolayca yapılan bir hatayı belirtir.
+4. Kısımlar. Her kısım, elle yapabileceğiniz küçük bir algoritma çalıştırmasıyla başlar: sıralanacak sekiz sayı, altı köşeli bir çizge, beş düğümlü bir ağ. Sonra tanımlar, algoritmalar, tam ispatlı teoremler ve daha çok örnek verir. “Dikkat” adlı bir kutu, kolayca yapılan bir hatayı belirtir. “Lean'de” adlı bir kutu, üstündeki ifadenin Lean'deki adını ve ifadeyi Lean'in okuduğu biçimiyle verir; bu kutuyu atlayabilirsiniz. Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır ve F1, Kısım 1.6'dan başlayarak onun nasıl okunacağını öğretir.
 5. Algoritmalar. Her algoritma sözde kodla, çoğu da Go dilinde bir program olarak yazılmıştır. Programlar kitabın kaynağındaki `examples/D12` klasöründedir ve onları birçok rastgele girdi üzerinde daha yavaş yöntemlerle karşılaştıran testler vardır.
 6. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular ve cevapları bölümün sonunda.
 7. Bölümün sonunda Lean kısmı. Mathlib'in bölümün bazı sonuçlarını nasıl ifade ettiğini gösterir ve metin her satırı açıklar. Lean'i çalıştırmadan okuyabilirsiniz, kitabın geri kalanı için bir kayıp olmadan atlayabilirsiniz. Her kod listesi Lean 4 ve Mathlib ile kontrol edilmiştir.

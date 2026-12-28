@@ -1,7 +1,7 @@
 ---
 title: Bölüm kümeleri ve iyi tanımlı fonksiyonlar
 source: content/F1-proofs/06-relations/05-quotient-sets.md
-source_hash: "c07f1dd4"
+source_hash: "a4f09251"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir denklik bağıntısı bir kümeyi sınıflara ayırır. Sonraki adım, her s
 $\sim$, bir $A$ kümesi üzerinde bir denklik bağıntısı olsun. $A$'nın $\sim$ bağıntısına göre **bölüm kümesi** (quotient set), denklik sınıflarının kümesidir:
 $$ A/{\sim} = \{[a] : a \in A\} . $$
 Bölüm dönüşümü, $q(a) = [a]$ olan $q \colon A \to A/{\sim}$ fonksiyonudur.
+:::
+
+::: lean def:quotient-set
 :::
 
 $A/{\sim}$ kümesinin elemanları kümelerdir, yani sınıflardır, ama her sınıfı tek bir nesne olarak düşünürüz. Bölüm dönüşümü örtendir, çünkü her $[a]$ sınıfı $q(a)$ değeridir. @prop:class-equal-or-disjoint gereğince iki elemanın değerleri ancak ve ancak bu elemanlar denk ise aynıdır.
@@ -69,6 +72,9 @@ $\mathbb{N} = \{0, 1, 2, \dots\}$ doğal sayılarını toplamalarıyla birlikte 
 $\mathbb{N} \times \mathbb{N}$ üzerinde $(a, b) \sim (c, d)$, $a + d = b + c$ anlamına gelsin. Tam sayılar, $(\mathbb{N} \times \mathbb{N})/{\sim}$ bölüm kümesinin elemanlarıdır.
 :::
 
+::: lean def:int-pair
+:::
+
 $\sim$ bağıntısının bir denklik bağıntısı olduğunu kontrol etmeliyiz. Bağıntı yansıyandır, çünkü $a + b = b + a$. Simetriktir, çünkü $a + d = b + c$ eşitliğinden $c + b = d + a$ çıkar. Geçişkenlik için $a + d = b + c$ ve $c + f = d + e$ olsun. İki eşitliği toplayınca şunu elde ederiz:
 $$ a + d + c + f = b + c + d + e . $$
 Şimdi iki taraftan $c + d$'yi sadeleştirin (bu, $\mathbb{N}$ içinde yapılabilir) ve $a + f = b + e$ elde edin, yani $(a, b) \sim (e, f)$. @fig:int-from-pairs içindeki resim sınıfları gösterir: her sınıf, $\mathbb{N} \times \mathbb{N}$ ızgarasında bir köşegen doğrudur.
@@ -91,6 +97,9 @@ $\sim$, @def:int-pair tanımındaki bağıntı olsun.
 2. $(a, b) \sim (a', b')$ ve $(c, d) \sim (c', d')$ olsun, yani $a + b' = b + a'$ ve $c + d' = d + c'$. Toplayınca $(a + c) + (b' + d') = (b + d) + (a' + c')$ elde edilir ve bu, $(a + c, b + d) \sim (a' + c', b' + d')$ demektir.
 
 3. $[(m, 0)] = [(k, 0)]$ ise $m + 0 = 0 + k$ olur, yani $m = k$. Toplam, madde 2'deki kural gereğince $[(m + k, 0 + 0)] = [(m + k, 0)]$ olur.
+:::
+
+::: lean prop:int-from-pairs
 :::
 
 Böylece $[(m, 0)]$ sınıfı $m$ doğal sayısının yerine geçebilir ve $[(0, m)]$ sınıfı için $-m$ yazarız. Madde 1, beklediğiniz gibi, her tam sayının bir $m$ doğal sayısı için $m$ ya da $-m$ olduğunu söyler. Bölüm 11 bu kurulumu tamamlar: çarpmayı ve sıralamayı tanımlar, aritmetik kurallarını ispatlar ve rasyonel sayıları tam sayılardan aynı yöntemle kurar.

@@ -1,7 +1,7 @@
 ---
 title: "Eşlenik"
 source: content/N12-spectral-theory/02-self-adjointness/02-sadj-adjoint.md
-source_hash: "be78072e"
+source_hash: "9c755700"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -85,14 +85,14 @@ $D(A)$ yoğunsa $\ker A^* = (\operatorname{ran} A)^\perp$'dir.
 Bir $y$ vektörü, ancak ve ancak @eq:sadj-adjoint $z = 0$ ile sağlanıyorsa, yani bütün $x \in D(A)$ için $\langle y, A x \rangle = 0$ ise $\ker A^*$'dadır.
 :::
 
-Bu, tanım kümesi olan operatörler için @prop:sptr-kernel-range önermesidir. $(\operatorname{ran} A)^{\perp\perp}$, $\operatorname{ran} A$'nın kapanışı olduğundan $A$'nın görüntüsü, ancak ve ancak $A^*$ birebirse yoğundur. Bunu, $A$'nın yerinde $A - z$ ile ve aşağıdaki birinci kuralla birlikte kullanırız.
+Bu, tanım kümesi olan operatörler için @prop:sptr-kernel-range önermesidir. $(\operatorname{ran} A)^{\perp\perp}$, $\operatorname{ran} A$'nın kapanışı olduğundan $A$'nın görüntüsü, ancak ve ancak $A^*$ birebirse yoğundur. Bunu, $A$'nın yerinde $A - z$ ile, @prop:sadj-sum-product önermesinin 3. maddesiyle birlikte kullanırız.
 
 ::: proposition prop:sadj-sum-product (Toplamlar ve çarpımlar)
 $A$ ve $B$, $\mathcal{H}$'de operatörler olsun.
 
 1. $D(A + B) = D(A) \cap D(B)$ yoğunsa $A^* + B^* \subset (A + B)^*$'dır.
 2. $D(A)$, $D(B)$ ve $D(B A)$ yoğunsa $A^* B^* \subset (B A)^*$'dır.
-3. $B$, $D(B) = \mathcal{H}$ ile sınırlıysa $(A + B)^* = A^* + B^*$ ve $(B A)^* = A^* B^*$'dır. Özel olarak $z \in \mathbb{C}$ için $(A - z)^* = A^* - \bar z$'dir.
+3. $D(A)$ yoğunsa ve $B$, $D(B) = \mathcal{H}$ ile sınırlıysa $(A + B)^* = A^* + B^*$ ve $(B A)^* = A^* B^*$'dır. Özel olarak $z \in \mathbb{C}$ için $(A - z)^* = A^* - \bar z$'dir.
 :::
 
 ::: proof

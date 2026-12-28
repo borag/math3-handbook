@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N7-functional-analysis/09-compact-fredholm/exercises.md
-source_hash: "3ff8eaa7"
+source_hash: "0b4bfc09"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -116,6 +116,9 @@ $\lambda = 1$, $2$ ve $2.9$ ve $n = 10$, $100$ ve $1000$ düğümle, $f - \lambd
 
 ::: exercise exr:fred-lean {level=2 lean=true}
 Lean'de Mathlib ile, `X` karmaşık bir Banach uzayı, `T : X →L[ℂ] X` kompakt ve `c ≠ 0` olsun. @thm:fred-spectrum teoremindeki gibi, `c`'nin `T`'nin bir özdeğeri olduğunu ya da rezolvent kümesinde olduğunu ispatlayın. `hT.hasEigenvalue_or_mem_resolventSet hc` kullanın.
+:::
+
+::: lean exr:fred-lean
 :::
 
 ::: exercise exr:fred-completely-continuous {level=3}

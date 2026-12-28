@@ -1,7 +1,7 @@
 ---
 title: Değişmeyen şey
 source: content/D11-olympiad-combinatorics/02-invariants/01-ivt-what-stays.md
-source_hash: "d132415c"
+source_hash: "d9d479f8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,12 +26,18 @@ Tek oyunculu bir bulmacada ya da oyunda konumlar ve bir konumdan başka bir konu
 Bir süreç, bir $S$ durumlar kümesinden ve bir hamleler kümesinden oluşur: her hamle bir $s$ durumunu bir $t$ durumuna götürür. Sürecin **durum çizgesi** (state graph), köşe kümesi $S$ olan ve $s$'den $t$'ye her hamle için $s$'den $t$'ye bir ayrıt içeren yönlü çizgedir. Sonlu (boş da olabilen) bir hamle dizisi $s$'yi $t$'ye götürüyorsa, yani durum çizgesinde $s$'den $t$'ye yönlü bir [[walk|yürüyüş]] varsa, $t$ durumuna $s$'den erişilebilir denir.
 :::
 
+::: lean def:ivt-state-graph
+:::
+
 Tahta oyununda durumlar, tahtada herhangi bir sırayla durabilen sayı listeleridir ve bir hamle bir silme işlemidir. On beş bulmacasında durumlar, taşların ve boş karenin dizilişleridir.
 
 Çoğu zaman her hamle başka bir hamleyle geri alınabilir. On beş bulmacasında taşı geri kaydırırız. O zaman durum çizgesinin her ayrıtının ters yönlü bir ayrıtı vardır ve çizgeyi yönsüz bir çizge olarak okuyabiliriz. $s$'den erişilebilen durumlar, o zaman $s$'nin [[connected-component|bağlantılı bileşeni]] olur ve erişilebilir olmak bir [[equivalence-relation|denklik bağıntısıdır]]. Tahta oyunu geri alınamaz, çünkü her hamle tahtayı kısaltır.
 
 ::: definition def:ivt-invariant (Sürecin değişmezi)
 Bir sürecin durumlar kümesi üzerinde tanımlı bir $f$ fonksiyonu, bir $s$ durumundan bir $t$ durumuna giden her hamle için $f(t) = f(s)$ sağlıyorsa $f$'ye o **sürecin değişmezi** (invariant of a process) denir.
+:::
+
+::: lean def:ivt-invariant
 :::
 
 $f$'nin değerleri sayılar, kalanlar, kalan ikilileri ya da başka herhangi bir şey olabilir. Tanım yalnızca bir şey ister: tek bir hamle bile $f$'yi değiştirmez.

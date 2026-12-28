@@ -1,7 +1,7 @@
 ---
 title: Bileşke
 source: content/F1-proofs/05-functions/03-composition.md
-source_hash: "c9ff7e96"
+source_hash: "6129b664"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $x = 3$ için $(2x + 1)^2$ ifadesini hesaplamak istiyorsanız önce $2 \cdot 3 +
 $f \colon A \to B$ ve $g \colon B \to C$ olsun. $g$ ile $f$'nin **bileşke**si (composition) şu fonksiyondur:
 $$ g \circ f \colon A \to C, \qquad (g \circ f)(a) = g(f(a)) . $$
 $g \circ f$ ifadesini “$f$'den sonra $g$” diye okuruz.
+:::
+
+::: lean def:composition
 :::
 
 $a \mapsto g(f(a))$ kuralı $A$'dan $C$'ye bir fonksiyondur: her $a$ bir $f(a) \in B$ verir ve bu eleman bir $g(f(a)) \in C$ verir. $f$'nin değer kümesi, $g$'nin tanım kümesi olmalıdır ya da en azından onun bir alt kümesi olmalıdır; böylece $g$, $f$'nin her değerini alabilir. Harflerin sırası ilk başta şaşırtabilir. $g \circ f$ ifadesinde önce $f$ etki eder, çünkü $g(f(a))$ yazımında argümanın hemen yanında $f$ durur.
@@ -60,6 +63,9 @@ Her küme üzerinde hiçbir şey yapmayan bir fonksiyon vardır.
 
 ::: definition def:fun-identity (Birim fonksiyon)
 Bir $A$ kümesinin **birim fonksiyon**u (identity function), her $a \in A$ için $\operatorname{id}_A(a) = a$ olan $\operatorname{id}_A \colon A \to A$ fonksiyonudur.
+:::
+
+::: lean def:fun-identity
 :::
 
 Birim fonksiyonla bileşke almak hiçbir şeyi değiştirmez. $f \colon A \to B$ için

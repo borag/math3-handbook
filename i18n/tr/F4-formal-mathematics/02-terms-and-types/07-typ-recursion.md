@@ -1,7 +1,7 @@
 ---
 title: Özyineleme ve tümevarım
 source: content/F4-formal-mathematics/02-terms-and-types/07-typ-recursion.md
-source_hash: "57527801"
+source_hash: "a3e41b5d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -66,6 +66,9 @@ theorem F4.nat_rec_unique {α : Type} (z : α) (s : ℕ → α → α)
   | zero => exact h0
   | succ k ih => exact (hs k).trans (congrArg (s k) ih)
 ```
+:::
+
+::: lean thm:typ-nat-rec
 :::
 
 Faktöriyel `Nat.rec 1 (fun n r => (n + 1) * r)` ifadesidir. Lean, `F4.fact` tanımını iki durumdan, araya birkaç adım koyarak özyineleyiciyle kurar. Özyineleyiciyle yapılan bir tanımı söylemek kısadır ama okumak zordur. Eşitlikleri okumak kolaydır. Bu yüzden durumları siz yazarsınız, özyineleyiciyi Lean yazar.

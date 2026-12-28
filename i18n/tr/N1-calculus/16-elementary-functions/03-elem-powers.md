@@ -1,7 +1,7 @@
 ---
 title: Gerçek üslü kuvvetler
 source: content/N1-calculus/16-elementary-functions/03-elem-powers.md
-source_hash: "76e2f196"
+source_hash: "68b292f7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ $2^{\sqrt 2}$ nedir? Okul; $2^n$, $2^{-n} = 1/2^n$ ve $2^{p/q} = \sqrt[q]{2^p}$ 
 ::: definition def:real-power (Gerçek üslü kuvvetler)
 $a > 0$ ve $x \in \mathbb{R}$ olsun. $a^x$ **gerçek üslü kuvvet**i (real power) şöyle tanımlanır:
 $$ a^x = \exp(x \ln a) . $$ {#eq:elem-real-power}
+:::
+
+::: lean def:real-power
 :::
 
 Böylece $2^{\sqrt 2} = \exp(\sqrt 2 \cdot 0.693147\dots) = 2.665144\dots$ olur. Tanım, eski tanımın geçerli olduğu yerlerde eskisiyle uyuşur. Bir $n$ tam sayısı için @prop:elem-exp-positive önermesinin 4. maddesi $\exp(n \ln a) = (\exp \ln a)^n = a^n$ eşitliğini verir. $q \ge 1$ olan bir $p/q$ rasyonel sayısı için $(\exp(\tfrac pq \ln a))^q = \exp(p \ln a) = a^p$ olur, yani $\exp(\tfrac pq \ln a)$, $a^p$ sayısının pozitif $q$. dereceden köküdür. $a = e$ için $\ln e = 1$ olduğundan Kısım 1'deki gibi $e^x = \exp x$ bulunur.
@@ -68,6 +71,9 @@ $$ \exp x = \exp(k \ln 2) \exp r = 2^k \exp r . $$
 3. $t_0 = 1$, $t_n = t_{n-1} \cdot r/n$ terimlerini $|t_n| < 2^{-60}$ olana kadar hesaplayın
 4. terimleri sondan başa doğru toplayın ve toplama $s$ deyin
 5. $2^k s$ değerini döndürün
+:::
+
+::: lean alg:exp-series
 :::
 
 Atılan terimlerin toplamı $|t_n| < 2^{-60}$'tan küçüktür, çünkü her biri kendinden öncekinin en çok $\tfrac12$ katıdır: çarpan $|r|/(j + 1) < \tfrac12$'dir. Bu, $s$ sayısının son basamak biriminden küçüktür; $s$ en az $0.7$'dir. $|r| \le 0.3466$ ile 3. adım en çok 16 terimde durur. $r = x - k \ln 2$ adımı dikkat ister: $\ln 2$, iki `float64` sayısının toplamı olarak, `ln2Hi + ln2Lo` biçiminde saklanır. `ln2Hi` yalnızca 32 anlamlı bit taşır, böylece `k*ln2Hi` kesin olur. Terimler en küçükten en büyüğe doğru toplanır; bu sıra, öbür sıradan daha az yuvarlama kaybı verir.

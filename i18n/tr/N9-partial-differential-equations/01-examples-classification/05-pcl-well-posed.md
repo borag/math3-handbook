@@ -1,7 +1,7 @@
 ---
 title: "Veriler ve iyi konulmuş problemler"
 source: content/N9-partial-differential-equations/01-examples-classification/05-pcl-well-posed.md
-source_hash: "da0066c6"
+source_hash: "3f7af5a5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Düzlemde Laplace denklemini, $y = 0$ doğrusu üzerindeki Cauchy verileriyle al
 $$ u_{xx} + u_{yy} = 0 , \qquad u(x, 0) = 0 , \qquad u_y(x, 0) = g(x) . $$ {#eq:pcl-hadamard-problem}
 Doğru karakteristik değildir, dolayısıyla @prop:pcl-cauchy-data gereğince veriler denkleme uyar.
 
-::: proposition prop:pcl-hadamard (Hadamard'ın örneği)
+::: proposition prop:pcl-hadamard (Hadamard'ın örneği) {lean="none: this library has only that the functions solve the problem, not that the problem is not well posed"}
 $n \ge 1$ için $g_n(x) = e^{-\sqrt n} \sin nx$ olsun ve $u_n$ şöyle tanımlansın:
 $$ u_n(x, y) = \frac{e^{-\sqrt n}}{n} \sin nx \, \sinh ny . $$
 
@@ -64,9 +64,6 @@ $$ \sup_x |u_n(x, y)| = \frac{e^{-\sqrt n}}{n} \sinh n|y| = \frac{e^{n|y| - \sqr
 Sabit $y \ne 0$ için, büyük $n$'lerde $n|y| - \sqrt n$ üssü en az $n|y|/2$'dir ve $e^{n|y|/2}/n \to \infty$ olur.
 
 Son iddia için, problemin iyi konulmuş olduğunu varsayın. Teklik gereğince $u_n$, $g_n$'nin çözümüdür, $0$ da $g = 0$'ın çözümüdür. 2. madde gereğince $X$'te $g_n \to 0$'dır. Demek ki $y = y_0$ doğrusu üzerinde $u_n$, $0$'a düzgün yakınsar; bu, 3. maddeyle çelişir.
-:::
-
-::: lean prop:pcl-hadamard
 :::
 
 ::: example ex:pcl-hadamard-numbers ($n = 100$ ile Hadamard'ın verileri)

@@ -1,7 +1,7 @@
 ---
 title: Eşitsizlikler
 source: content/P3-probability-theory/02-expectation-integral/02-pexp-inequalities.md
-source_hash: "743ba6fd"
+source_hash: "1c467cd2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Yani $p \mapsto (\mathbb{E}|X|^p)^{1/p}$ azalmayan bir fonksiyondur ve $q$ merte
 $r = q/p > 1$ alın ve @eq:pexp-holder eşitsizliğini $r$ üssüyle $|X|^p$ ve $1$ değişkenlerine uygulayın:
 $$ \mathbb{E}|X|^p = \mathbb{E}\big[|X|^p \cdot 1\big] \le \big(\mathbb{E}|X|^{pr}\big)^{1/r} \big(\mathbb{E}[1]\big)^{1 - 1/r} = \big(\mathbb{E}|X|^q\big)^{p/q} . $$
 İki tarafın da $1/p$ kuvvetini alın. $\mathbb{E}|X|^q = \infty$ ise ispatlanacak bir şey yoktur.
+:::
+
+::: lean prop:pexp-lyapunov
 :::
 
 @fig:pexp-lyapunov içindeki resim, üç dağılım için $p \mapsto (\mathbb{E}|X|^p)^{1/p}$ fonksiyonunu gama fonksiyonundan gelen kesin değerlerle gösterir. Her dağılımdan $400\,000$ çekilişle ve $3$ tohumuyla yapılan bir simülasyon şu değerleri verir. Kesin değerler parantez içindedir:

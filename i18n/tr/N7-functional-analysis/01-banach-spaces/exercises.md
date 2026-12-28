@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N7-functional-analysis/01-banach-spaces/exercises.md
-source_hash: "5721ea42"
+source_hash: "e4d26e22"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -98,4 +98,7 @@ Clarkson [@clarkson1936] düzgün dışbükey uzayları tanımladı ve $1 < p < 
 
 ::: exercise exr:bsp-lean {level=2 lean=true}
 Lean'de Mathlib ile `p : ℝ≥0∞` ve `[Fact (1 ≤ p)]` olsun. @thm:bsp-ellp-complete teoremindeki gerçek diziler durumu olan `CompleteSpace (lp (fun _ : ℕ => ℝ) p)` önermesini ispatlayın.
+:::
+
+::: lean exr:bsp-lean
 :::

@@ -1,7 +1,7 @@
 ---
 title: Dış türev
 source: content/N2-multivariable-calculus/16-differential-forms/04-df-exterior-derivative.md
-source_hash: "bcc2db55"
+source_hash: "5d29955c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Yani katsayıların türevini alırız ve her $dx_I$'yı olduğu gibi bırakır�
 $\mathbb{R}^3$ içinde $f$ bir fonksiyon, $\mathbf{F} = (P, Q, R)$ bir alan olsun. Bir 1-form için @eq:df-d şunu verir:
 $$ d(P \, dx + Q \, dy + R \, dz) = (P_y \, dy + P_z \, dz) \wedge dx + (Q_x \, dx + Q_z \, dz) \wedge dy + (R_x \, dx + R_y \, dy) \wedge dz , $$
 çünkü $P_x \, dx \wedge dx$, $Q_y \, dy \wedge dy$ ve $R_z \, dz \wedge dz$ terimleri 0'dır. Terimleri @prop:df-wedge-rules yardımıyla bir araya getirin. @eq:df-two-form-flux eşitliğindeki, $\mathbf{F} \cdot (\mathbf{u} \times \mathbf{v})$ değerini veren 2-formu kullanarak üç formül elde ederiz:
-$$ \begin{aligned} df &= f_x \, dx + f_y \, dy + f_z \, dz , \\ d(P \, dx + Q \, dy + R \, dz) &= (R_y - Q_z) \, dy \wedge dz + (P_z - R_x) \, dz \wedge dx + (Q_x - P_y) \, dx \wedge dy , \\ d(P \, dy \wedge dz + Q \, dz \wedge dx + R \, dx \wedge dy) &= (P_x + Q_y + R_z) \, dx \wedge dy \wedge dz . \end{aligned} $$ {#eq:df-grad-curl-div}
+$$ \begin{aligned} df &= f_x \, dx + f_y \, dy + f_z \, dz , \\ d(P \, dx + Q \, dy + R \, dz) &= (R_y - Q_z) \, dy \wedge dz + (P_z - R_x) \, dz \wedge dx \\ &\quad + (Q_x - P_y) \, dx \wedge dy , \\ d(P \, dy \wedge dz + Q \, dz \wedge dx + R \, dx \wedge dy) &= (P_x + Q_y + R_z) \, dx \wedge dy \wedge dz . \end{aligned} $$ {#eq:df-grad-curl-div}
 Son satırda $dy \wedge dz \wedge dx$ ve $dz \wedge dx \wedge dy$, $dx \wedge dy \wedge dz$'ye eşittir, çünkü üç çarpanın devirli kaydırılması iki yer değişimidir. Böylece bir fonksiyonun dış türevi, gradyanının iş formudur. $\mathbf{F}$'nin iş formunun dış türevi, $\operatorname{curl} \mathbf{F}$'nin akı formudur. $\mathbf{F}$'nin akı formunun dış türevi $\operatorname{div} \mathbf{F} \, dx \wedge dy \wedge dz$'dir. @fig:df-forms-table içindeki resim bu sözlüğü gösterir. Düzlemde $d(P \, dx + Q \, dy) = (Q_x - P_y) \, dx \wedge dy$, @def:scalar-curl ile verilen skaler rotasyoneldir.
 
 ::: figure fig:df-forms-table {fig=n2-forms-table width=1.0}

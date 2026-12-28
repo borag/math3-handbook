@@ -1,7 +1,7 @@
 ---
 title: Binom serisi
 source: content/N1-calculus/15-power-series/05-ps-binomial.md
-source_hash: "72c92956"
+source_hash: "f4d5ac81"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Payın anlamı her gerçek $m$ için vardır. $m = -1$ için bu kesir $(-1)^n$'d
 $\alpha$ bir gerçek sayı ve $n \ge 0$ bir tam sayı olsun. Binom katsayısı şudur:
 $$ \binom{\alpha}{n} = \frac{\alpha(\alpha - 1) \cdots (\alpha - n + 1)}{n!} , \qquad \binom{\alpha}{0} = 1 . $$
 $\alpha$ üslü **binom serisi** (binomial series), $\sum_{n=0}^\infty \binom{\alpha}{n} x^n$ kuvvet serisidir.
+:::
+
+::: lean def:ps-binomial-series
 :::
 
 $\alpha = \frac12$ için katsayılar $1, \frac12, -\frac18, \frac{1}{16}, -\frac{5}{128}, \frac{7}{256}, \dots$ olur. $\alpha = -\frac12$ için katsayılar $\binom{-1/2}{n} = (-1)^n \binom{2n}{n}/4^n$ olur, yani $1, -\frac12, \frac38, -\frac{5}{16}, \dots$. $\alpha = m$ bir doğal sayı ise $m - m$ çarpanı, $n > m$ olan bütün katsayıları sıfır yapar ve seri, binom teoreminin polinomu olur.
@@ -50,6 +53,9 @@ $$ u'(x) = B(x)^{q-1} (1 + x)^{-p-1} \bigl( q (1 + x) B'(x) - p B(x) \bigr) = B(
 burada $q\alpha = p$ olduğunu kullandık. @prop:zero-derivative-constant ile $u$, $(-1, 1)$ üzerinde sabittir ve $u(0) = B(0)^q = 1$'dir. Demek ki $B(x)^q = (1 + x)^p$ olur.
 
 Adım 3: $B(x) > 0$. $(1 + x)^p > 0$ olduğundan Adım 2, $(-1, 1)$ üzerinde $B(x) \ne 0$ olduğunu verir. $B$ fonksiyonu @thm:ps-uniform ile süreklidir ve $B(0) = 1 > 0$'dır. Bir $x$ için $B(x) < 0$ olsaydı @thm:intermediate-value, 0 ile $x$ arasında $B$'nin bir sıfırını verirdi. Bu yüzden $B(x) > 0$'dır ve $B(x)$, $(1 + x)^p$ sayısının pozitif $q$. dereceden köküdür.
+:::
+
+::: lean thm:binomial-series
 :::
 
 Teorem her gerçek $\alpha$ için geçerlidir; burada $(1 + x)^\alpha$, Bölüm 16'daki gerçek üslü kuvvettir ve aynı ispat $u(x) = B(x)(1 + x)^{-\alpha}$ ile orada da işler. @fig:ps-binomial, $\alpha = \frac12$ için kısmi toplamları çizer.

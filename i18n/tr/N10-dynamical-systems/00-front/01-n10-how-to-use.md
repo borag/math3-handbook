@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/N10-dynamical-systems/00-front/01-n10-how-to-use.md
-source_hash: "5d61ec7f"
+source_hash: "20387192"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün kullandığı, bu kitaptan ve önceki kitaplardan bölümler.
 4. Kısımlar. Her kısım tanımlar, tam ispatlı teoremler ve örnekler verir. Kitabın ispatsız ifade ettiği bir teorem bunu söyler ve bir kaynak belirtir. “Dikkat” adlı bir kutu, yapılması kolay bir hatayı belirtir.
 5. Algoritmalar. Her bölüm, Go dilinde programlarla algoritmalar verir. Örnekler bir dönüşümün yörüngeleri ve örümcek ağları, bir sabit noktanın bir parametreye göre sürdürülmesi ve bir çember dönüşümünün dönme sayısıdır. Başkaları lojistik ailenin çatallanma diyagramını çizer, bir alt kaydırmanın periyodik noktalarını sayar ve bir Julia kümesinin kaçış zamanını bulur. Programlar, kitabın kaynağındaki `examples/N10` klasöründedir; sayılarını kesin değerlerle karşılaştıran testleri vardır. Kitabın çoğu şekli böyle bir programın çıktısından çizilmiştir.
-6. “Lean'de” adlı kutular. Kitabın bazı teoremleri, bir ispatın her adımını denetleyen bir bilgisayar programı olan Lean ile de ispatlanmıştır. Kutu, teoremin Lean'deki adını ve Lean'in okuduğu biçimiyle ifadesini verir. Bu kutuları atlayabilirsiniz. F1, Bölüm 12 onları nasıl okuyacağınızı öğretir.
+6. Lean. Lean, bir ispatın her adımını denetleyen bir bilgisayar programıdır. Her bölümde Lean ile bir alıştırma vardır. Lean'in nasıl okunacağını F1, Kısım 1.6'dan başlayarak öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; yanıtları bölümün sonundadır.
 8. Notlar: düşüncelerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Bir özet.

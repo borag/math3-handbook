@@ -1,7 +1,7 @@
 ---
 title: Çarpımlardan ve eşitleyicilerden limitler
 source: content/F6-category-theory/05-limits/05-lim-construction.md
-source_hash: "8ee6f1f8"
+source_hash: "b3efcbef"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -99,7 +99,7 @@ Cebirsel kategoriler @thm:lim-products-equalizers teoreminden ve onun dualinden 
 
 Bir kısmi sıralı kümenin kategorisinde iki nesne arasında en çok bir morfizma vardır, dolayısıyla her diyagram değişmelidir. Böylece limitler ve kolimitler sınırlardır. Her alt kümenin bir en küçük üst sınırı ve bir en büyük alt sınırı varsa kısmi sıralı kümenin bir tam kafes olduğunu hatırlayın.
 
-::: proposition prop:lim-complete-lattice (Tam kısmi sıralı kümeler tam kafeslerdir)
+::: proposition prop:lim-complete-lattice (Tam kısmi sıralı kümeler tam kafeslerdir) {lean="none: this library has only some of the implications, not the equivalence of the four statements"}
 $P$, bir kategori olarak görülen bir kısmi sıralı küme olsun. Aşağıdakiler denktir.
 
 1. $P$ tamdır.
@@ -112,9 +112,6 @@ $P$, bir kategori olarak görülen bir kısmi sıralı küme olsun. Aşağıdaki
 Bir $D \colon J \to P$ diyagramı üzerinde tepe nesnesi $t$ olan bir koni, ancak ve ancak $t$, $\{D(i)\}$ değerler kümesinin bir alt sınırı ise vardır ve o zaman tektir. $t$'den $t'$'ye bir koni morfizması, ancak ve ancak $t \le t'$ ise vardır. Dolayısıyla $D$'nin bir limiti, değerler kümesinin en büyük alt sınırıdır. Her $A \subseteq P$ alt kümesi, $A$ üzerindeki ayrık diyagramın değerler kümesidir. Böylece madde 1 ile madde 2 denktir.
 
 Madde 2'yi varsayın. $A \subseteq P$ olsun ve $U$ onun üst sınırlarının kümesi olsun. $b$, $U$'nun en büyük alt sınırı olsun. Her $a \in A$, $U$'nun bir alt sınırıdır, dolayısıyla $a \le b$ ve $b$, $A$'nın bir üst sınırıdır. $A$'nın her $c$ üst sınırı $U$'dadır, dolayısıyla $b \le c$. Böylece $b$, $A$'nın en küçük üst sınırıdır ve madde 3 sağlanır. Madde 3, tanım gereğince madde 2'yi gerektirir. Kolimitler en küçük üst sınırlar olduğundan, dual argüman madde 3 ile madde 4'ün denk olduğunu gösterir.
-:::
-
-::: lean prop:lim-complete-lattice
 :::
 
 Bir kümenin alt kümeleri, içerme ile sıralandığında, sınırları kesişimler ve birleşimler olan bir tam kafes oluşturur. Bir uzayın açık kümeleri de bir tam kafes oluşturur ama onun en büyük alt sınırı kesişimin içidir, kesişimin kendisi değil. $\mathbb{R}$ kısmi sıralı kümesi tam değildir, çünkü $\mathbb{R}$'nin kendisinin en büyük alt sınırı yoktur. Genişletilmiş doğru $[-\infty, \infty]$ ise $\mathbb{R}$'nin [[least-upper-bound|en küçük üst sınır]] özelliği gereğince tamdır.

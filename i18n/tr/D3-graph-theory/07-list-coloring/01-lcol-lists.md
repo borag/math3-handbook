@@ -1,7 +1,7 @@
 ---
 title: Listeler ve seçilebilirlik
 source: content/D3-graph-theory/07-list-coloring/01-lcol-lists.md
-source_hash: "ae7f08da"
+source_hash: "a75ee8b0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Bir $G$ çizgesinin **seçim sayısı** (choice number) $\operatorname{ch}(G)$, 
 
 Bazı kitaplar $\operatorname{ch}(G)$ için liste kromatik sayısı der ve $\chi_\ell(G)$ yazar. Seçim sayısı vardır; bunu sıradaki sonucun üst sınırı gösterir. Bölüm 5'ten hatırlayın: boyama sayısı $\operatorname{col}(G)$, köşelerin öyle bir sıralaması olduğu en küçük $k$'dir ki bu sırada her köşenin kendinden önce gelen komşularının sayısı $k$'den azdır.
 
-::: proposition prop:lcol-choice-bounds (Seçim sayısı için sınırlar)
+::: proposition prop:lcol-choice-bounds (Seçim sayısı için sınırlar) {lean="none: this library has only the lower bound by the chromatic number, not the two upper bounds"}
 Her $G$ çizgesi için şu eşitsizlikler sağlanır:
 $$ \chi(G) \le \operatorname{ch}(G) \le \operatorname{col}(G) \le \Delta(G) + 1 . $$
 :::
@@ -46,9 +46,6 @@ $$ \chi(G) \le \operatorname{ch}(G) \le \operatorname{col}(G) \le \Delta(G) + 1 
 $k = \operatorname{ch}(G)$ olsun. $L(v) = \{1, \dots, k\}$ listelerinin boyutu $k$'dir, bu yüzden $G$'nin bir $L$-boyaması vardır. Bu, $k$ renkli bir uygun boyamadır ve $\chi(G) \le k$ olur.
 
 $k = \operatorname{col}(G)$ olsun ve köşelerin, her köşenin kendinden önce $k$'den az komşusunun bulunduğu bir sıralamasını alın. $L$, boyutu $k$ olan listeler olsun. Köşeleri bu sırayla boyayın ve her köşeye, listesinden önceki hiçbir komşusunun kullanmadığı bir renk verin. Önceki komşular en çok $k - 1$ renk kullanır, bu yüzden böyle bir renk vardır. Sonuç bir $L$-boyamasıdır. Son olarak, $\operatorname{col}(G) \le \Delta(G) + 1$ her sıralama için geçerlidir.
-:::
-
-::: lean prop:lcol-choice-bounds
 :::
 
 Üst sınır, @thm:greedy-bound içindeki gibi açgözlü boyamadır; yalnızca $1, \dots, k$ renkleri yerine listeler kullanılır. Açgözlü yöntem, listelerin hangi renkleri içerdiğine bakmaz. Bu yüzden her ağaç 2-seçilebilirdir, çünkü boyama sayısı 2'dir. Her düzlemsel çizge de 6-seçilebilirdir, çünkü düzlemsel bir çizgenin her alt çizgesinin derecesi en çok 5 olan bir köşesi vardır.

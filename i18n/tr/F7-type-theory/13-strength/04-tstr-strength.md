@@ -1,7 +1,7 @@
 ---
 title: "Lean'in gücü"
 source: content/F7-type-theory/13-strength/04-tstr-strength.md
-source_hash: "b15a621f"
+source_hash: "7ff05eff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,11 +43,8 @@ $\kappa_0 < \kappa_1 < \cdots$ güçlü limit kardinaller olsun ve bunların yet
 
 Teorem ispatsız verilmiştir ve @thm:lkern-carneiro teoreminin 1. maddesidir. $\bot$'nin bir ispatı sonlu sayıda evren kullanır, dolayısıyla onun için sonlu sayıda erişilemez yeter. Carneiro erişilemezlerin kesin sayısını belirlemez.
 
-::: proposition prop:tstr-lean-zfc (Lean, ZFC'den güçlüdür)
+::: proposition prop:tstr-lean-zfc (Lean, ZFC'den güçlüdür) {lean="none: this library has only the facts on an inaccessible cardinal, not the statement that ZFC is consistent"}
 Lean, ZFC'nin tutarlılığını ispatlar. Daha kesin söylersek, $n + 2$ evrenli Lean, $\mathrm{Con}_{\mathsf{ZFC}_n}$'yi ispatlar.
-:::
-
-::: lean prop:tstr-lean-zfc
 :::
 
 Önerme ispatsız verilmiştir. Carneiro bunu ileri sürer, çünkü Werner'in küme teorisi kodlaması küçük değişikliklerle Lean'de yinelenmiştir [@carneiro2019]. @thm:tstr-carneiro ile birlikte bu önerme, Lean'i @fig:tstr-opening içindeki merdivenin üzerine yerleştirir.

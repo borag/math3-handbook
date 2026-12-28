@@ -1,7 +1,7 @@
 ---
 title: Alt diziler ve Bolzano-Weierstrass teoremi
 source: content/N1-calculus/03-completeness/03-cpl-subsequences.md
-source_hash: "8f904b26"
+source_hash: "b334b9b3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $a_n = (-1)^n (1 + 1/n)$ dizisi ıraksar, ama yakınsayan iki parçadan oluşur.
 
 ::: definition def:subsequence (Alt dizi)
 $(a_n)$ bir dizi olsun ve $n_1 < n_2 < n_3 < \dots$ pozitif tam sayılardan oluşan kesin artan bir dizi olsun. $b_k = a_{n_k}$ ile verilen $(b_k)$ dizisine $(a_n)$ dizisinin **alt dizi**si (subsequence) denir.
+:::
+
+::: lean def:subsequence
 :::
 
 Bir alt dizinin indisi $n$ değil, $k$'dir. $b_k$ terimi, tuttuğumuz $k$'inci terimdir ve $n_k$ onun asıl dizide nerede durduğunu söyler. Yukarıdaki çift terimler için $n_k = 2k$ ve $b_k = a_{2k} = 1 + 1/(2k)$ olur. $n_k$ sayıları artan sırada birbirinden farklı pozitif tam sayılar olduğu için tümevarım şunu verir:
@@ -48,6 +51,9 @@ Sınırlı bir dizinin yakınsaması gerekmez. Sıradaki teorem, böyle bir dizi
 Gerçek sayılardan oluşan her sınırlı dizinin yakınsak bir alt dizisi vardır.
 :::
 
+::: lean thm:bolzano-weierstrass
+:::
+
 İlk ispat bir aralığı tekrar tekrar ikiye böler ve sonra Bölüm 1'deki iç içe aralıklar özelliğini (@prop:reals-nested-intervals) uygular. @fig:cpl-bisection-bw adımları bir dizi için gösteriyor.
 
 ::: proof
@@ -76,6 +82,9 @@ Resimde $[-2, 2]$ aralığının iki yarısı da sonsuz sayıda terim içerir: t
 Her $n > m$ için $a_m \ge a_n$ ise $a_m$ terimi $(a_n)$ dizisinin bir **tepe terimi**dir (peak).
 :::
 
+::: lean def:cpl-peak
+:::
+
 Terimleri sıra sıra dizilmiş kuleler olarak düşünün ve $m$'inci kulenin üzerinde sağa bakan birini hayal edin. Sonraki hiçbir kule daha yüksek değilse o terim bir tepe terimidir. @fig:cpl-peak-points, sonsuz sayıda tepe terimi olan bir dizi ile hiç tepe terimi olmayan bir dizi gösteriyor.
 
 ::: figure fig:cpl-peak-points {fig=n1-peak-points width=1}
@@ -90,6 +99,9 @@ Gerçek sayılardan oluşan her dizinin monoton bir alt dizisi vardır.
 Önce $(a_n)$ dizisinin $m_1 < m_2 < \dots$ indislerinde sonsuz sayıda tepe terimi olduğunu varsayalım. Her $a_{m_k}$ bir tepe terimidir ve $m_{k+1} > m_k$ olduğundan $a_{m_k} \ge a_{m_{k+1}}$ olur. Tepe terimleri azalan bir alt dizi oluşturur.
 
 Şimdi yalnızca sonlu sayıda tepe terimi olduğunu varsayalım. $n_1$, son tepe teriminden sonraki bir indis olsun; hiç tepe terimi yoksa $n_1 = 1$ olsun. $a_{n_1}$ terimi tepe terimi değildir, dolayısıyla $a_{n_2} > a_{n_1}$ olan bir $n_2 > n_1$ vardır. $a_{n_2}$ terimi de tepe terimi değildir, dolayısıyla $a_{n_3} > a_{n_2}$ olan bir $n_3 > n_2$ vardır. Tümevarımla bu, kesin artan bir alt dizi verir.
+:::
+
+::: lean prop:cpl-monotone-subsequence
 :::
 
 $(a_n)$ sınırlıysa @prop:cpl-monotone-subsequence içindeki monoton alt dizi de sınırlıdır ve @thm:monotone-convergence gereğince yakınsar. Böylece @thm:bolzano-weierstrass ikinci kez ispatlanmış olur. İlk ispat iç içe aralıklar özelliğini, ikincisi monoton yakınsaklığı kullandı. Bu ikisi de tamlığa dayanır.

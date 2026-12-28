@@ -1,7 +1,7 @@
 ---
 title: Normal vektörlerde kuadratik formlar
 source: content/P2-statistics/12-normal-linear-model/05-nlm-quadratic-forms.md
-source_hash: "04aa5ed6"
+source_hash: "4022b34b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -78,14 +78,17 @@ $U \sim \chi^2(r, \lambda)$ olsun.
 :::
 
 ::: proof
-2. $\boldsymbol{\mu} = \sqrt\lambda\,\mathbf{e}_1$ alın. O zaman bağımsız standart normal $Z_j$'ler için $U = (\sqrt\lambda + Z_1)^2 + Z_2^2 + \dots + Z_r^2$ olur. İntegralde tam kareye tamamlama, $t < \frac12$ için şunu verir:
+*Madde 2.* $\boldsymbol{\mu} = \sqrt\lambda\,\mathbf{e}_1$ alın. O zaman bağımsız standart normal $Z_j$'ler için $U = (\sqrt\lambda + Z_1)^2 + Z_2^2 + \dots + Z_r^2$ olur. İntegralde tam kareye tamamlama, $t < \frac12$ için şunu verir:
 $$ E\,e^{t(a + Z)^2} = \int_{-\infty}^{\infty} \frac{1}{\sqrt{2\pi}} e^{t(a + z)^2 - z^2/2}\,dz = (1 - 2t)^{-1/2}\exp\Big(\frac{a^2t}{1 - 2t}\Big) . $$
 Diğer $r - 1$ terim için $(1 - 2t)^{-(r-1)/2}$ ile çarpın.
-1. Madde 2'deki fonksiyonun logaritması $K(t) = -\frac r2\ln(1 - 2t) + \frac{\lambda t}{1 - 2t}$'dir. O zaman $K'(0) = r + \lambda$ ve $K''(0) = 2r + 4\lambda$ olur. Bunlar beklenen değer ve varyanstır (@thm:mgf-moments).
-3. Karışımın üreten fonksiyonu şudur:
+
+*Madde 1.* Madde 2'deki fonksiyonun logaritması $K(t) = -\frac r2\ln(1 - 2t) + \frac{\lambda t}{1 - 2t}$'dir. O zaman $K'(0) = r + \lambda$ ve $K''(0) = 2r + 4\lambda$ olur. Bunlar beklenen değer ve varyanstır (@thm:mgf-moments).
+
+*Madde 3.* Karışımın üreten fonksiyonu şudur:
 $$ \sum_{j=0}^\infty e^{-\lambda/2}\frac{(\lambda/2)^j}{j!}(1 - 2t)^{-r/2 - j} = (1 - 2t)^{-r/2}\exp\Big(-\frac\lambda2 + \frac{\lambda/2}{1 - 2t}\Big) , $$
 Ayrıca $-\frac\lambda2 + \frac{\lambda/2}{1 - 2t} = \frac{\lambda t}{1 - 2t}$'dir. İki fonksiyon $t < \frac12$ için eşittir, bu yüzden dağılımlar @thm:mgf-uniqueness gereğince eşittir.
-4. @thm:spectral-real gereğince ortonormal $\mathbf{u}_j$'lerle $A = \sum_{j=1}^r \mathbf{u}_j\mathbf{u}_j^{\mathsf T}$ yazın. O zaman $\mathbf{Y}^{\mathsf T}A\mathbf{Y} = \sum_{j=1}^r (\mathbf{u}_j^{\mathsf T}\mathbf{Y})^2$ olur. $(\mathbf{u}_1^{\mathsf T}\mathbf{Y}, \dots, \mathbf{u}_r^{\mathsf T}\mathbf{Y})$ vektörü normaldir, kovaryansı $I_r$'dir ve ortalaması $(\mathbf{u}_j^{\mathsf T}\boldsymbol{\mu})_j$'dir. Bu ortalamanın uzunluğunun karesi $\sum_j (\mathbf{u}_j^{\mathsf T}\boldsymbol{\mu})^2 = \boldsymbol{\mu}^{\mathsf T}A\boldsymbol{\mu}$'dür.
+
+*Madde 4.* @thm:spectral-real gereğince ortonormal $\mathbf{u}_j$'lerle $A = \sum_{j=1}^r \mathbf{u}_j\mathbf{u}_j^{\mathsf T}$ yazın. O zaman $\mathbf{Y}^{\mathsf T}A\mathbf{Y} = \sum_{j=1}^r (\mathbf{u}_j^{\mathsf T}\mathbf{Y})^2$ olur. $(\mathbf{u}_1^{\mathsf T}\mathbf{Y}, \dots, \mathbf{u}_r^{\mathsf T}\mathbf{Y})$ vektörü normaldir, kovaryansı $I_r$'dir ve ortalaması $(\mathbf{u}_j^{\mathsf T}\boldsymbol{\mu})_j$'dir. Bu ortalamanın uzunluğunun karesi $\sum_j (\mathbf{u}_j^{\mathsf T}\boldsymbol{\mu})^2 = \boldsymbol{\mu}^{\mathsf T}A\boldsymbol{\mu}$'dür.
 :::
 
 ::: lean prop:nlm-noncentral-mean

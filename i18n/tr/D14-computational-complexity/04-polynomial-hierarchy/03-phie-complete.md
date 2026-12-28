@@ -1,7 +1,7 @@
 ---
 title: Tam problemler
 source: content/D14-computational-complexity/04-polynomial-hierarchy/03-phie-complete.md
-source_hash: "ea2c46cd"
+source_hash: "dae57cff"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ burada bloklar ayrık değişken listeleridir, $\varphi$ formülünün her deği
 $k \geq 1$ olsun. $\Sigma_k\mathrm{SAT}$ kümesi, $k$ bloklu doğru @eq:phie-blocks formüllerinin kodlarından oluşur. Burada $\varphi$, son niceleyici $\mathsf{Q}$ eğer $\exists$ ise konjonktif normal biçimdedir, $\mathsf{Q}$ eğer $\forall$ ise disjonktif normal biçimdedir. $\Pi_k\mathrm{SAT}$ kümesi aynı yolla, niceleyiciler $\forall$ ile başlayacak şekilde ve son niceleyici için aynı kuralla tanımlanır.
 :::
 
-Bunlar [[quantified-sat-level|**$k$ niceleyici bloklu sağlanabilirlik**]] (satisfiability with k blocks of quantifiers) problemleridir. Disjonktif normal biçimdeki bir formül, *terimlerin* bir tikel evetlemesidir ve bir terim, literallerin bir tümel evetlemesidir. Bir formülün kodu önce blokları, sonra tümceleri ya da terimleri sıralar. Kod olmayan bir kelime ise bu iki kümenin hiçbirinde değildir. Demek ki $\Sigma_1\mathrm{SAT}$, farklı bir kodla $\mathrm{SAT}$ kümesidir.
+Bunlar **$k$ niceleyici bloklu sağlanabilirlik** (satisfiability with k blocks of quantifiers) problemleridir. Disjonktif normal biçimdeki bir formül, *terimlerin* bir tikel evetlemesidir ve bir terim, literallerin bir tümel evetlemesidir. Bir formülün kodu önce blokları, sonra tümceleri ya da terimleri sıralar. Kod olmayan bir kelime ise bu iki kümenin hiçbirinde değildir. Demek ki $\Sigma_1\mathrm{SAT}$, farklı bir kodla $\mathrm{SAT}$ kümesidir.
 
 ::: example ex:phie-exists-forall (İki bloklu bir formül)
 $\exists x \, \forall y \, (x \vee y)$ formülünü alın. Son niceleyici $\forall$ niceleyicisidir ve $x \vee y$, iki terimi $x$ ve $y$ olan disjonktif normal biçimdedir. $x = 1$ için $x$ terimi, $y$'nin her iki değeri için de doğrudur. Demek ki formül doğrudur ve kodu $\Sigma_2\mathrm{SAT}$ kümesindedir.

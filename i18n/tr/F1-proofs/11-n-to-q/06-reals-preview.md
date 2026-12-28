@@ -1,7 +1,7 @@
 ---
 title: Gerçek sayılar ne yapmalı
 source: content/F1-proofs/11-n-to-q/06-reals-preview.md
-source_hash: "55f8330d"
+source_hash: "a22df1c9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Rasyonel sayılar 1. ve 2. özelliğe sahiptir, 3. özelliğe sahip değildir. $
 
 ## ℝ kümesini kurmanın iki yolu
 
-N1, $\mathbb{Q}$ kümesinden başlayarak tam ve sıralı bir cismi iki yolla kurar (@sec:constructions-of-r). İkisi de bu cildin araçlarını kullanır.
+N1, $\mathbb{Q}$ kümesinden başlayarak tam ve sıralı bir cisim kurmanın iki yolunu ana çizgileriyle anlatır (@sec:constructions-of-r). İkisi de bu cildin araçlarını kullanır.
 
 Dedekind kesimi (@def:reals-dedekind-cut), rasyonel sayılardan oluşan, boş olmayan, $\mathbb{Q}$ kümesinin tamamı olmayan, her elemanının altındaki her rasyonel sayıyı içeren ve en büyük elemanı olmayan bir kümedir. $A$ kümesi negatif rasyonel sayılarla birlikte bir kesimdir ve $\sqrt2$ sayısını temsil eder. Bir gerçek sayı bir kesimdir, sıralama kümelerin kapsamasıdır ve bir kesim kümesinin en küçük üst sınırı onların birleşimidir. Yani gerçek sayılar rasyonel sayı kümeleridir ve tamlık, Bölüm 4'teki birleşimden gelir.
 

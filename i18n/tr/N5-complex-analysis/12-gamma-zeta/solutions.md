@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N5-complex-analysis/12-gamma-zeta/solutions.md
-source_hash: "af68638a"
+source_hash: "41fdcb30"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -125,7 +125,8 @@ reviewed_by: ""
 :::
 
 ::: solution exr:gz-lean
-1. ve 2. Aşağıdaki iki ispat, lemmanın ilgili özel durumunu dönüştürür.
+1 ve 2. Aşağıdaki iki ispat, lemmanın ilgili özel durumunu dönüştürür.
+
 3. $s = -n$ için Mathlib'de $\Gamma(-n) = 0$ ve $\sin(-\pi n) = 0$'dır, bu yüzden iki taraf da $0$'dır. $s = n \ge 1$ için aynı biçimde $\Gamma(1 - n) = 0$ olur. Aşağıdaki üçüncü örnek ilk durumu gösterir.
 
 ```lean

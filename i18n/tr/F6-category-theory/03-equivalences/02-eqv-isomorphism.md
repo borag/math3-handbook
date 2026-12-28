@@ -1,7 +1,7 @@
 ---
 title: Kategorilerin izomorfizmaları
 source: content/F6-category-theory/03-equivalences/02-eqv-isomorphism.md
-source_hash: "2045e972"
+source_hash: "c239db2b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,15 +54,12 @@ Bir $A$ değişmeli grubu, tek bir skaler çarpma ile bir $\mathbb{Z}$-modüldü
 
 Kategorilerin izomorfizması, nesneler üzerinde birebir örtendir. Yani nesneleri sayar ve izomorf nesnelerin her sınıfındaki nesneleri de sayar. $X \ne X'$ olan iki izomorf nesne, $F(X) \ne F(X')$ olan iki izomorf nesneye gider.
 
-::: proposition prop:eqv-mat-not-iso (Matrisler ve uzaylar izomorf değildir)
+::: proposition prop:eqv-mat-not-iso (Matrisler ve uzaylar izomorf değildir) {lean="none: this library has only the first two steps of the proof, not the claim that the two categories are not isomorphic"}
 $\mathrm{Mat}_K$ ve $\mathsf{FinVect}_K$ kategorileri izomorf değildir.
 :::
 
 ::: proof
 $\mathrm{Mat}_K$ içinde iki izomorf nesne eşittir, çünkü tersinir bir matris karedir. $\mathsf{FinVect}_K$ içinde $K$ ve $K^2$'nin alt kümesi $\{(x, x) : x \in K\}$ uzayları farklı ve izomorftur. Bir $F \colon \mathsf{FinVect}_K \to \mathrm{Mat}_K$ kategorilerin izomorfizması olsaydı, bunları $\mathrm{Mat}_K$'nin @prop:fnt-preserves-iso gereğince izomorf olan iki farklı nesnesine gönderirdi. Bu imkânsızdır.
-:::
-
-::: lean prop:eqv-mat-not-iso
 :::
 
 Aynı sav, $\mathsf{FinSet}$'in $\{0, \dots, n - 1\}$ kümelerinin oluşturduğu tam alt kategorisine izomorf olmadığını da gösterir. Her iki durumda da fark, kopya sayısından kaynaklanır: bir kategori bir nesnenin birçok izomorf kopyasını tutar, öbürü tek bir kopyasını tutar. Sonraki kısım, bu farkı yok sayan bir aynılık kavramı verir.

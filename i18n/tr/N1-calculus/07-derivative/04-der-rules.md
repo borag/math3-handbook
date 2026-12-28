@@ -1,7 +1,7 @@
 ---
 title: Türev alma kuralları
 source: content/N1-calculus/07-derivative/04-der-rules.md
-source_hash: "bb23ab9a"
+source_hash: "39e82218"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ $n$ üzerinden tümevarımla. $n = 1$ için @ex:der-from-definition gereğince $
 $$ (x^{n + 1})' = 1 \cdot x^n + x \cdot n x^{n - 1} = (n + 1) x^n . $$
 :::
 
+::: lean prop:power-rule
+:::
+
 Toplam kuralıyla her polinom $\mathbb{R}$ üzerinde türevlenebilirdir ve türevi yine bir polinomdur: $p(x) = \sum_{k=0}^{n} c_k x^k$ için $p'(x) = \sum_{k=1}^{n} k c_k x^{k - 1}$ buluruz. Bölüm kuralıyla her $p/q$ rasyonel fonksiyonu, $q \ne 0$ olan her noktada türevlenebilirdir. @exr:der-integer-powers kuvvet kuralını bütün $n$ tam sayılarına genişletir.
 
 ::: example ex:der-rules (Kuralları kullanmak)
@@ -74,6 +77,9 @@ $$ f(g(a + h)) - f(g(a)) = f'(b) \, k(h) + k(h) \, \varepsilon(k(h)) = \big( f'(
 $h \ne 0$ için $h$'ye böleriz:
 $$ \frac{f(g(a + h)) - f(g(a))}{h} = \big( f'(b) + \varepsilon(k(h)) \big) \, \frac{g(a + h) - g(a)}{h} . $$
 $h \to 0$ iken son fark bölümü $g'(a)$ değerine yakınsar. $h \mapsto k(h)$ fonksiyonu 0 noktasında süreklidir ve $k(0) = 0$ olur, $\varepsilon$ da 0 noktasında süreklidir. Bu yüzden @thm:composition-continuous gereğince $\varepsilon(k(h)) \to \varepsilon(0) = 0$ olur. Limit kuralları $f'(b) \, g'(a)$ limitini verir.
+:::
+
+::: lean thm:chain-rule
 :::
 
 Leibniz gösteriminde, $y = f(u)$ ve $u = g(x)$ için zincir kuralı şöyle okunur:

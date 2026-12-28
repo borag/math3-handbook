@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/D11-olympiad-combinatorics/00-front/01-d11-how-to-use.md
-source_hash: "1e470d4b"
+source_hash: "06e59f65"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Her bölüm aynı kısımlardan oluşur.
 3. Ön koşullar: bölümün bu kitaptan, F1'den ve D1'den kullandığı bölümler.
 4. Kısımlar. Bir kısım, çözülmüş bir problemle başlar. Sonra yöntemi adlandırır, mümkün olduğunda bir teorem olarak belirtir ve artan sırayla daha fazla problem verir. Çözülmüş bir problemin çözümü önce aramayı gösterir: ne denedik, neden olmadı ve fikir nereden geldi. Sonra ispatı verir; ispat tam ve bir yarışmada yazacağınız biçimde yazılmıştır.
 5. Algoritmalar. Bazı kısımlar Go dilinde bir program verir; program küçük durumları hesaplar, bir tahmini kontrol eder ya da bir oyun oynar. Programlar kitabın kaynağındaki `examples/D11` klasöründedir ve onları kontrol eden testler vardır.
-6. “Lean'de” adlı kutular. Kitaptaki bazı teoremler Lean'de de ispatlanmıştır; Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Bu kutuları atlayabilirsiniz. Bunları nasıl okuyacağınızı F1, Bölüm 12 öğretir.
+6. “Lean'de” adlı kutular. Kitaptaki bazı teoremler Lean'de de ispatlanmıştır; Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Bu kutuları atlayabilirsiniz. Bunları nasıl okuyacağınızı F1, Kısım 1.6'dan başlayarak öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular; cevapları bölümün sonundadır.
 8. Notlar: fikirlerin ve problemlerin tarihi ve yöntemlerin sonraki matematikte nereye gittiği.
 9. Bir özet.

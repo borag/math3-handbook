@@ -1,7 +1,7 @@
 ---
 title: Mantıksal denklik
 source: content/F1-proofs/01-statements/04-equivalence.md
-source_hash: "cd726c7a"
+source_hash: "100e4de0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Dördüncü ve son sütun her satırda aynıdır. Yani $p$ ve $q$ ne söylerse s
 
 ::: definition def:logical-equivalence (Mantıksal denklik)
 $A$ ve $B$ formülleri, içlerinde geçen bütün harflerin doğruluk tablosunun her satırında aynı doğruluk değerini alıyorsa bu iki formüle **mantıksal olarak denk** (logically equivalent) denir. Bu durumda $A \equiv B$ yazarız.
+:::
+
+::: lean def:logical-equivalence
 :::
 
 $\equiv$ işareti bir bağlaç değildir. $A \Leftrightarrow B$ bir formüldür, bazı satırlarda doğru, belki bazılarında yanlıştır. $A \equiv B$ ise iki formül hakkında bir iddiadır ve $A \Leftrightarrow B$ formülünün her satırda doğru olduğunu söyler. Mantıksal denklik, cebirdeki $(a + b)^2 = a^2 + 2ab + b^2$ gibi bir özdeşliğin mantıktaki karşılığıdır. Bu özdeşlik bütün $a$ ve $b$ sayıları için geçerlidir.
@@ -64,7 +67,8 @@ $p$, $q$ ve $r$ önerme olsun.
 1. $p$ D iken $\neg p$ Y, $\neg\neg p$ D olur. $p$ Y iken $\neg p$ D, $\neg\neg p$ Y olur. İki satırda da $\neg\neg p$, $p$'nin değerini alır.
 2. $\wedge$ ve $\vee$ tanımları iki parçaya aynı biçimde davranır: “ikisi de doğru” ve “en az biri doğru” sıraya bağlı değildir.
 3. Birinci yasanın her iki tarafı ancak ve ancak $p$, $q$, $r$'nin üçü de doğruysa doğrudur. İkinci yasanın her iki tarafı ancak ve ancak üçü de yanlışsa yanlıştır.
-5. $p \wedge p$, iki parça da doğru olduğunda, yani $p$ doğru olduğunda doğrudur. $p \vee p$, en az bir parça doğru olduğunda, yani $p$ doğru olduğunda doğrudur.
+
+Tek kuvvet yasaları (madde 5) için: $p \wedge p$, iki parça da doğru olduğunda, yani $p$ doğru olduğunda doğrudur. $p \vee p$, en az bir parça doğru olduğunda, yani $p$ doğru olduğunda doğrudur.
 
 Dağılma yasaları (madde 4) için birinci yasanın tablosu şöyledir. Üç harf için sekiz satır vardır:
 
@@ -80,6 +84,9 @@ Dağılma yasaları (madde 4) için birinci yasanın tablosu şöyledir. Üç ha
 | Y | Y | Y | Y | Y | Y | Y | Y |
 
 Beşinci ve son sütun aynıdır. İkinci yasanın tablosu aynı büyüklüktedir ve @exr:stmt-second-distributive alıştırması bu tabloyu yazmanızı ister.
+:::
+
+::: lean prop:stmt-laws
 :::
 
 Dağılma yasaları, sayılardaki $a(b + c) = ab + ac$ yasasına benzer. Burada $\wedge$ çarpımın, $\vee$ toplamın yerindedir. Ama mantıkta bu yasaların ikisi de vardır, sayılarda yalnızca biri vardır: $a + bc = (a + b)(a + c)$ çoğu sayı için yanlıştır.
@@ -111,6 +118,9 @@ $p$ ve $q$ önerme olsun. O zaman $p \Rightarrow q \equiv \neg p \vee q$.
 Üçüncü ve son sütun her satırda aynıdır.
 :::
 
+::: lean prop:implication-as-or
+:::
+
 Bu önerme, @sec:if-then kısmındaki sözün iddia ettiğini söyler: “Yağmur yağmıyor veya şemsiyemi alıyorum”. Bundan ve yasalardan bir koşullu önermenin değillemesini elde ederiz. Adımları bir zincir olarak yazarız ve her adımın gerekçesini sağa koyarız. İlk adımda @prop:implication-as-or önermesi kullanılır.
 
 ::: example ex:stmt-negate-implication (Bir koşullu önermenin değillemesi)
@@ -128,6 +138,9 @@ $p$ ve $q$ önerme olsun. O zaman $p \Rightarrow q \equiv \neg q \Rightarrow \ne
 Bunu, @fig:stmt-equivalence-chain içindeki resimde çizilen bir yasalar zinciriyle ispatlarız. Burada “koşullu önermenin ‘veya’ biçimi” adı @prop:implication-as-or önermesini gösterir:
 $$ \begin{aligned} p \Rightarrow q &\equiv \neg p \vee q && \text{koşullu önermenin “veya” biçimi} \\ &\equiv q \vee \neg p && \text{değişme yasası} \\ &\equiv \neg\neg q \vee \neg p && \text{çift değilleme} \\ &\equiv \neg q \Rightarrow \neg p && \text{koşullu önermenin “veya” biçimi.} \end{aligned} $$
 Son adım, @prop:implication-as-or önermesini sağdan sola kullanır. $p$ yerine $\neg q$, $q$ yerine $\neg p$ konur (@rem:stmt-substitution).
+:::
+
+::: lean prop:contrapositive
 :::
 
 ::: figure fig:stmt-equivalence-chain {fig=f1-equivalence-chain width=1}
@@ -149,6 +162,9 @@ $p$ ve $q$ önerme olsun. O zaman $p \Leftrightarrow q \equiv (p \Rightarrow q) 
 | Y | Y | D | D | D | D |
 
 Son iki sütun her satırda aynıdır.
+:::
+
+::: lean prop:stmt-iff-two-implications
 :::
 
 Bölüm 3'te “$p$ ancak ve ancak $q$” önermesini böyle ispatlarız: önce $p \Rightarrow q$ ispatlanır, sonra $q \Rightarrow p$ ispatlanır.

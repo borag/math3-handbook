@@ -1,7 +1,7 @@
 ---
 title: Teklik ve sınırlılık
 source: content/N1-calculus/02-sequences/03-seq-unique-bounded.md
-source_hash: "ad8cb8fe"
+source_hash: "7ade1809"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $L = 1$ ve $M = 2$ olan iki aday limit ve çevrelerinde yarı genişliği $\tfra
 $\lvert a_n \rvert \le M$ eşitsizliğini her $n$ için sağlayan bir $M$ sayısı varsa $(a_n)$ dizisine **sınırlı dizi** (bounded sequence) denir. $a_n \le B$ eşitsizliğini her $n$ için sağlayan bir $B$ varsa dizi üstten sınırlıdır. $a_n \ge b$ eşitsizliğini her $n$ için sağlayan bir $b$ varsa dizi alttan sınırlıdır.
 :::
 
+::: lean def:bounded-sequence
+:::
+
 Yani $(a_n)$ dizisi ancak ve ancak değer kümesi @def:reals-bounded anlamında sınırlı bir küme ise sınırlıdır. $1/n$ ve $(-1)^n$ dizileri sınırlıdır; $M = 1$ alınabilir. $n^2$ dizisi 0 ile alttan sınırlıdır ama üstten sınırlı değildir.
 
 ::: proposition prop:convergent-bounded (Yakınsak diziler sınırlıdır)
@@ -45,6 +48,9 @@ $$ \lvert a_n \rvert = \lvert (a_n - L) + L \rvert \le \lvert a_n - L \rvert + \
 Geriye yalnızca sonlu sayıda terim kalır: $a_1, \dots, a_{N-1}$. Şunu tanımlayalım:
 $$ M = \max \bigl( \lvert a_1 \rvert, \dots, \lvert a_{N-1} \rvert, \; 1 + \lvert L \rvert \bigr) . $$
 O zaman her $n$ için $\lvert a_n \rvert \le M$ olur.
+:::
+
+::: lean prop:convergent-bounded
 :::
 
 ::: example ex:seq-bound-numbers (Sınır, sayılarla)

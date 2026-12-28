@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N7-functional-analysis/07-weak-topologies/exercises.md
-source_hash: "0695bc7c"
+source_hash: "a1c8a1be"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -132,4 +132,7 @@ De Branges'ın yöntemi, noktaları ayırmayan bir cebirin kapanışını bulur.
 
 ::: exercise exr:wtop-lean {level=2 lean=true}
 Mathlib ile Lean'de `E` gerçek bir normlu uzay olsun. Dualin kapalı birim yuvarının, @thm:wtop-alaoglu teoremindeki gibi, zayıf-yıldız topolojisinde kompakt olduğunu ispatlayın. `WeakDual.isCompact_closedBall (𝕜 := ℝ) 0 1` kullanın.
+:::
+
+::: lean exr:wtop-lean
 :::

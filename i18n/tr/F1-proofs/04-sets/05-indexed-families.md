@@ -1,7 +1,7 @@
 ---
 title: Kümelerin indisli aileleri
 source: content/F1-proofs/04-sets/05-indexed-families.md
-source_hash: "4aa0aead"
+source_hash: "b76a22ee"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $I$ bir küme olsun ve her $i \in I$ için $A_i$ bir küme olsun. $A_i$ kümeleri, $I$ indis kümesiyle bir **indisli aile** (indexed family) $(A_i)_{i \in I}$ oluşturur. Ailenin birleşimi ve kesişimi şöyledir:
 $$ \bigcup_{i \in I} A_i = \{x \mid x \in A_i \text{, en az bir } i \in I\}, \qquad \bigcap_{i \in I} A_i = \{x \mid x \in A_i \text{, her } i \in I\} . $$
 Kesişim için $I$'nın boş olmamasını isteriz.
+:::
+
+::: lean def:indexed-union
 :::
 
 Bir ailenin birleşimi, Bölüm 2'deki “vardır” niceleyicisine, kesişimi ise “her” niceleyicisine karşılık gelir. $I = \{1, 2\}$ olduğunda ailenin birleşimi $A_1 \cup A_2$, kesişimi $A_1 \cap A_2$ olur. Demek ki tanım, @sec:set-operations kısmındaki işlemleri genişletir. $I = \{1, 2, 3, \dots\}$ olduğunda $\bigcup_{n=1}^{\infty} A_n$ ve $\bigcap_{n=1}^{\infty} A_n$ da yazarız. Üstteki $\infty$ işareti yalnızca indisin bütün pozitif tam sayıları dolaştığını söyler.

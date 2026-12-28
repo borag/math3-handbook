@@ -1,7 +1,7 @@
 ---
 title: Kutupsal koordinatlar
 source: content/N2-multivariable-calculus/11-change-of-variables/03-cov-polar.md
-source_hash: "3ac67c06"
+source_hash: "8933e8c2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Diskler, halkalar, daire dilimleri ve kenarları yuvarlak olan diğer bölgeler,
 
 ## Kutupsal koordinatlarda integraller
 
-::: theorem thm:polar-integral (Kutupsal koordinatlarda integraller)
+::: theorem thm:polar-integral (Kutupsal koordinatlarda integraller) {lean="none: Mathlib has the integral in polar coordinates over the whole plane, but not over a region bounded by two polar graphs"}
 $\alpha < \beta \le \alpha + 2\pi$ olsun, $g, h \colon [\alpha, \beta] \to \mathbb{R}$ fonksiyonları $0 \le g \le h$ koşuluyla sürekli olsun ve $E$ şu küme olsun:
 $$ E = \{ (r\cos\theta, \, r\sin\theta) : \alpha \le \theta \le \beta, \ g(\theta) \le r \le h(\theta) \} . $$
 O zaman $E$ üzerinde sürekli olan her $f$ fonksiyonu için şu eşitlik geçerlidir:
@@ -20,9 +20,6 @@ $$ \iint_E f \, dA = \int_\alpha^\beta \Big( \int_{g(\theta)}^{h(\theta)} f(r\co
 ::: proof
 $D = \{ (r, \theta) : \alpha \le \theta \le \beta, \ g(\theta) \le r \le h(\theta) \}$ olsun. Bu, Bölüm 10'daki ikinci türden bir bölgedir ve $\theta$, $y$'nin yerini alır. $D$ kompakt ve Jordan ölçülebilirdir. Aynı formülle bütün $\mathbb{R}^2$ üzerinde tanımlanan kutupsal dönüşüm $\mathbf{P}$, $D$'yi $E$ üzerine gönderir. $D$'nin iç noktalarında $\alpha < \theta < \beta$ ve $r > g(\theta) \ge 0$ olur. Bu noktalarda Jacobi determinantı $r$, 0'dan farklıdır ve $\mathbf{P}$ orada birebirdir. $r, r' > 0$ için $\mathbf{P}(r, \theta) = \mathbf{P}(r', \theta')$ olsun. O zaman orijine uzaklık olarak $r = r'$ bulunur. Ayrıca $\theta - \theta'$, mutlak değerce $2\pi$'den küçük olan bir $2\pi$ katıdır, dolayısıyla $\theta = \theta'$ olur. @cor:cov-boundary ve $D$ üzerinde Fubini teoremi (@thm:fubini-region) şunu verir:
 $$ \iint_E f \, dA = \iint_D f(r\cos\theta, \, r\sin\theta) \, r \, dr \, d\theta = \int_\alpha^\beta \int_{g(\theta)}^{h(\theta)} f(r\cos\theta, \, r\sin\theta) \, r \, dr \, d\theta . $$
-:::
-
-::: lean thm:polar-integral
 :::
 
 Kısaca: $dA = r \, dr \, d\theta$. Bu bölümün başındaki @fig:cov-polar-area-element, çarpanın nereden geldiğini gösteriyor. $r = \text{sabit}$ ve $\theta = \text{sabit}$ çizgileri düzlemi küçük kutupsal dikdörtgenlere böler. Bunlardan birinin yarıçap yönündeki kenarı $\Delta r$, çember boyunca kenarı $r \, \Delta\theta$ olur, dolayısıyla alanı yaklaşık $r \, \Delta r \, \Delta\theta$'dır. Tam alan $\frac12 \big( (r + \Delta r)^2 - r^2 \big) \Delta\theta = (r + \frac12 \Delta r) \, \Delta r \, \Delta\theta$ olur.

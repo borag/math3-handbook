@@ -1,7 +1,7 @@
 ---
 title: Yerel ekstremumlar ve Fermat kuralı
 source: content/N1-calculus/08-mean-value/01-mvt-fermat.md
-source_hash: "9e1b2282"
+source_hash: "d70a541c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Kenarı 12 santimetre olan kare biçimli bir kartonun her köşesinden kenarı $
 $f : D \to \mathbb{R}$ ve $c \in D$ olsun. $|x - c| < \delta$ koşulunu sağlayan her $x \in D$ için $f(x) \le f(c)$ olacak şekilde bir $\delta > 0$ varsa $f$ fonksiyonunun $c$ noktasında bir **yerel maksimum** (local maximum) vardır.
 :::
 
+::: lean def:local-maximum
+:::
+
 ::: definition def:local-minimum (Yerel minimum)
 $f : D \to \mathbb{R}$ ve $c \in D$ olsun. $|x - c| < \delta$ koşulunu sağlayan her $x \in D$ için $f(x) \ge f(c)$ olacak şekilde bir $\delta > 0$ varsa $f$ fonksiyonunun $c$ noktasında bir **yerel minimum** (local minimum) vardır.
+:::
+
+::: lean def:local-minimum
 :::
 
 Yerel ekstremum, bir yerel maksimum ya da bir yerel minimumdur. @def:int-extremum anlamındaki bir maksimum, herhangi bir $\delta$ için yerel maksimumdur. Ona global maksimum da deriz. Yerel bir maksimum global olmak zorunda değildir, @fig:mvt-fermat-rule bunu gösterir.

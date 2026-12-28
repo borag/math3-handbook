@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/P8-high-dimensional-probability/00-front/01-p8-how-to-use.md
-source_hash: "e92a9c52"
+source_hash: "1f8d1aae"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Her bölüm aynı parçalardan oluşur.
 3. Ön koşullar: bölümün kullandığı, bu kitaptaki ve önceki kitaplardaki bölümler.
 4. Kısımlar. Bunlarda tanımlar, tam ispatlarıyla teoremler ve çözümlü örnekler vardır. Metin her sınırı gerçek değerle karşılaştırır. Sınırın bir sabit farkıyla ne zaman keskin olduğunu söyler ve keskin olmadığı bir durumu gösterir. Uzun bir ispat, planının sözcüklerle anlatılmasıyla başlar. “Dikkat” adlı bir kutu, kolayca yapılan bir hatayı belirtir.
 5. Algoritmalar. Her bölüm, Go dilinde programlarla birlikte algoritmalar verir. Bir binom dağılımının kesin kuyruğu, sonlu bir sınıfın VC boyutu ve bölüntülerden oluşan açgözlü bir dizi bunlara örnektir. Programlar, kitabın kaynağındaki `examples/P8` klasöründedir ve yanlarında sayılarını kesin değerlerle karşılaştıran testler vardır.
-6. Lean. Lean, bir ispatın her adımını denetleyen bir bilgisayar programıdır. Kütüphanesi Mathlib'de alt Gauss moment üreten fonksiyonlar, göreli entropi, örtme sayıları ve Sauer ile Shelah'ın lemması vardır. Zincirleme ve Gauss karşılaştırması yoktur, bu yüzden bu kitabın teoremlerinin çoğu hâlâ biçimsel bir ispat beklemektedir. Her bölümde Lean ile yapılacak bir alıştırma vardır. F1, Bölüm 12 Lean okumayı öğretir.
+6. Lean. Lean, bir ispatın her adımını denetleyen bir bilgisayar programıdır. Kütüphanesi Mathlib'de alt Gauss moment üreten fonksiyonlar, göreli entropi, örtme sayıları ve Sauer ile Shelah'ın lemması vardır. Zincirleme ve Gauss karşılaştırması yoktur, bu yüzden bu kitabın teoremlerinin çoğu hâlâ biçimsel bir ispat beklemektedir. Her bölümde Lean ile yapılacak bir alıştırma vardır. F1, Kısım 1.6'dan başlayarak Lean okumayı öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: cevapları bölümün sonunda verilen kısa sorular.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye vardıkları ve başka kitaplar.
 9. Bir özet.

@@ -1,7 +1,7 @@
 ---
 title: Cevaplar ve çözümler
 source: content/N20-geometric-measure-theory/04-rectifiable-sets/solutions.md
-source_hash: "99b48246"
+source_hash: "d314070b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:rcfb-continua
 1. Bir örnek, $\sin \frac1x$ fonksiyonunun $(0, 1]$ üzerindeki grafiğinin $E$ kapanışıdır. Bu küme kompakt ve bağlantılıdır. $[0, 1]$'in sürekli bir dönüşüm altındaki görüntüsünde herhangi iki nokta, görüntünün içindeki bir yolla birleştirilir; oysa $E$ içindeki hiçbir yol $(0, 0)$ ve $(1, \sin 1)$ noktalarını birleştirmez. @thm:rcfb-continua gereğince uzunluğu sonsuzdur.
 2. @lem:rcfb-growth içinde, küçük yuvarlardaki uzunluğun alt sınırı için. Sonra Adım 3'te; orada iki eksik nokta arasındaki bir boşluk $E_j$'yi bölerdi. Ayrıca @lem:rcfb-blaschke, $E$'nin bağlantılı olduğunu göstermek için buna ihtiyaç duyar.
-3. Evet. Bütün büyük $j$ için parçalar $A_j$ ve $B_j$ ise, $\mathcal{H}^1(E_j)$'nin alt limitine yakınsadığı bir alt dizi için @lem:rcfb-blaschke gereğince $A_j \to A$ ve $B_j \to B$ olur; burada $E = A \cup B$'dir. O zaman $\mathcal{H}^1(E) \le \mathcal{H}^1(A) + \mathcal{H}^1(B) \le \liminf_j (\mathcal{H}^1(A_j) + \mathcal{H}^1(B_j))$ olur. Alt dizinin sonsuz sayıda $j$'si için $E_j$ bağlantılıysa, teoremi bu $j$'ler için kullanın.
+3. Evet. $\mathcal{H}^1(E_j)$'nin alt limitine yakınsadığı bir alt dizi alın. Alt dizinin sonsuz sayıda $j$'si için $E_j$ bağlantılıysa, teoremi bu $j$'ler için kullanın. Aksi hâlde alt dizinin bütün büyük $j$'leri için $E_j$'nin $A_j$ ve $B_j$ diye iki parçası vardır. @lem:rcfb-blaschke gereğince, bu alt dizinin bir alt dizisi için $A_j \to A$ ve $B_j \to B$ olur; burada $E = A \cup B$'dir. O zaman $\mathcal{H}^1(E) \le \mathcal{H}^1(A) + \mathcal{H}^1(B) \le \liminf_j (\mathcal{H}^1(A_j) + \mathcal{H}^1(B_j))$ olur.
 :::
 
 ::: answer chk:rcfb-beta

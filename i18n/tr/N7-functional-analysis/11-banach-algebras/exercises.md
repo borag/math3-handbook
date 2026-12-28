@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N7-functional-analysis/11-banach-algebras/exercises.md
-source_hash: "909a7c3c"
+source_hash: "b6efa437"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -130,4 +130,7 @@ $a > 1$ olmak üzere $f = a + \cos t$ için @alg:gelf-inverse algoritmasını ku
 
 ::: exercise exr:gelf-lean {level=2 lean=true}
 Mathlib ile Lean'de `A` karmaşık bir Banach cebiri ve `a : A` olsun. @prop:gelf-radius önermesindeki Gelfand formülünü, `(‖a ^ n‖₊ : ℝ≥0∞) ^ (1 / n : ℝ)` ifadesinin `spectralRadius ℂ a`'ya yakınsadığı biçimde ispatlayın. `spectrum.pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius` teoremini kullanın. Sonra, `‖1‖ = 1` iken `spectralRadius ℂ a`'nın en çok `‖a ^ (n + 1)‖₊ ^ (1 / (n + 1))` olduğunu ispatlayın.
+:::
+
+::: lean exr:gelf-lean
 :::

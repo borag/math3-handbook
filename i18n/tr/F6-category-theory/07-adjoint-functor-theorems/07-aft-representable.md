@@ -1,14 +1,14 @@
 ---
 title: Temsil edilebilir funktörler
 source: content/F6-category-theory/07-adjoint-functor-theorems/07-aft-representable.md
-source_hash: "3fc13d47"
+source_hash: "91e20ddd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Bir $H \colon \mathcal{C} \to \mathsf{Set}$ funktörü, bir $A$ nesnesi için $H \cong \mathcal{C}(A, -)$ ise temsil edilebilirdir (@def:yon-representable). Bölüm 4, bunun ancak ve ancak $\operatorname{el}(H)$ elemanlar kategorisinin bir başlangıç nesnesi varsa gerçekleştiğini gösterdi (@thm:yon-elements). @thm:aft-initial ile birlikte bu, temsil edilebilirlik için @thm:aft-general ile aynı biçimde bir test verir.
 
-::: theorem thm:aft-representable (Temsil edilebilirlik teoremi)
+::: theorem thm:aft-representable (Temsil edilebilirlik teoremi) {lean="none: this library has only one direction, not the converse that gives a representable functor"}
 $\mathcal{C}$ tam bir kategori olsun ve $H \colon \mathcal{C} \to \mathsf{Set}$ bir funktör olsun. O zaman $H$, ancak ve ancak limitleri koruyorsa ve $x_i \in H(A_i)$ olmak üzere $(A_i, x_i)$, $i \in I$, ikililerinden oluşan ve aşağıdaki özelliği olan bir küme varsa temsil edilebilirdir. Özellik şudur: her $Y$ nesnesi ve her $y \in H(Y)$ için, $H(h)(x_i) = y$ olacak biçimde $i \in I$ ve $h \colon A_i \to Y$ vardır.
 :::
 
@@ -16,9 +16,6 @@ $\mathcal{C}$ tam bir kategori olsun ve $H \colon \mathcal{C} \to \mathsf{Set}$ 
 $H \cong \mathcal{C}(A, -)$ ise $H$, @thm:lim-hom-preserves gereğince limitleri korur. Bir $x \in H(A)$ evrensel elemanı, @def:yon-universal-element gereğince istenen özelliğe sahip olan $\{(A, x)\}$ kümesini verir.
 
 Tersine, $\mathbf{1} = \{\ast\}$ olsun. Bir $y \in H(Y)$ elemanı bir $\mathbf{1} \to H(Y)$ fonksiyonudur, bu yüzden $\operatorname{el}(H)$ kategorisi $(\mathbf{1} \downarrow H)$ virgül kategorisidir. $H$ limitleri koruduğu için bu kategori, @lem:aft-comma-complete gereğince tamdır. $(A_i, x_i)$ ikilileri onun bir zayıf başlangıç kümesini oluşturur. @thm:aft-initial gereğince $\operatorname{el}(H)$ kategorisinin bir başlangıç nesnesi vardır ve @thm:yon-elements gereğince bu, $H$'nin bir evrensel elemanıdır. Böylece $H$ temsil edilebilirdir.
-:::
-
-::: lean thm:aft-representable
 :::
 
 Teorem, çözüm kümesini tek bir $\mathbf{1}$ nesnesinde kullanır. @thm:aft-general ise her $X$ kümesinde bir çözüm kümesi isterdi. Dört örnek verelim. İlk üçünde temsil eden nesne elle kurulabilir, ama teorem onun varlığını bu inşa olmadan ispatlar. Dördüncü funktör temsil edilebilir değildir.

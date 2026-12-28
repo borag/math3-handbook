@@ -1,7 +1,7 @@
 ---
 title: Küçük durumları hesaplamak
 source: content/D7-extremal-combinatorics/02-erdos-stone-simonovits/09-esst-computing.md
-source_hash: "25147847"
+source_hash: "b2b3f72c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $K_4^{(3)}$ için, $n = 4$ durumunda 3 ile başlayın. Zincir $3, 7, 14, 24, 38,
 
 $\operatorname{ex}(m, \mathcal{H})$ değerini bulmak için orada *olmayan* ayrıtlara bakarız. $m$ köşeli tam hiperçizgede $\mathcal{H}$ hiperçizgesinin bütün kopyalarını listeleyin. Bir hiperçizge, ancak ve ancak eksik ayrıtları her kopyayı kesiyorsa $\mathcal{H}$ içermez. Dolayısıyla $\operatorname{ex}(m, \mathcal{H}) = \binom{m}{k} - \tau$ olur; burada $\tau$, her kopyayı kesen $k$ elemanlı kümelerin en küçük sayısıdır. $K_4^{(3)}$ ve $m = 7$ için her birinde 4 üçlü bulunan 35 kopya vardır ve $\tau = 12$.
 
-Arama, kesilmeyen bir kopya alır ve onun ayrıtlarının her birini çıkarmayı dener. Bir ayrıtı denedikten sonra bu ayrıtı döngünün geri kalanı boyunca tutar, bu yüzden hiçbir eksik ayrıt kümesine iki kez bakmaz. Bir alt sınır aramayı budar: kesilmeyen $j$ kopyanın hâlâ çıkarılabilecek ortak bir ayrıtı yoksa, en az $j$ ayrıtın daha çıkması gerekir.
+Arama, kesilmeyen bir kopya alır ve onun ayrıtlarının her birini çıkarmayı dener. Bir ayrıtı denedikten sonra bu ayrıtı döngünün geri kalanı boyunca tutar, bu yüzden hiçbir eksik ayrıt kümesine iki kez bakmaz. Bir alt sınır aramayı budar: kesilmeyen $j$ kopyanın herhangi ikisinin hâlâ çıkarılabilecek ortak bir ayrıtı yoksa, en az $j$ ayrıtın daha çıkması gerekir.
 
 ```go file=examples/D7/density/density.go region=search
 var search func(gone, kept uint64)

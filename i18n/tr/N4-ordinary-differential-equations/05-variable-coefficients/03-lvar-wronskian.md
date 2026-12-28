@@ -1,7 +1,7 @@
 ---
 title: Wronskiyen ve Abel formülü
 source: content/N4-ordinary-differential-equations/05-variable-coefficients/03-lvar-wronskian.md
-source_hash: "720ebd0c"
+source_hash: "00ad61be"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$ W(y_1, \dots, y_n)(t) = \det \begin{bmatrix} y_1(t) & \cdots & y_n(t) \\ y_1'
 
 ## Abel formülü
 
-::: theorem thm:lvar-abel (Abel formülü)
+::: theorem thm:lvar-abel (Abel formülü) {lean="none: this library has only the formula for two solutions of an equation of second order, not for a linear system"}
 $X$, $J$ üzerinde $X' = A(t) X$ denkleminin bir çözümü olsun ve $W = \det X$ olsun. $s, t \in J$ için
 $$ W(t) = W(s) \exp \int_s^t \operatorname{tr} A(r) \, dr . $$ {#eq:lvar-abel}
 $g = 0$ olan @eq:lvar-order-n denkleminin $n$ çözümü $y_1, \dots, y_n$ için
@@ -35,22 +35,16 @@ $$ W(y_1, \dots, y_n)(t) = W(y_1, \dots, y_n)(s) \exp \Big( -\int_s^t p_{n-1}(r)
 İlk ifade, determinantın satır satır türevini alan, Bölüm 4'teki @lem:dep-det lemmasıdır. İkinci ifade için $(y_k, \dots, y_k^{(n-1)})$ vektörleri eşlik sistemini çözer. Eşlik matrisinde köşegenin üstündeki elemanlar $1$'dir ve son satır $(-p_0, \dots, -p_{n-1})$'dir. Bu yüzden sıfırdan farklı tek köşegen elemanı $-p_{n-1}$'dir ve izi $-p_{n-1}$'e eşittir.
 :::
 
-::: lean thm:lvar-abel
-:::
-
 İkinci mertebeden $y'' + p(t) y' + q(t) y = 0$ denklemi için formül şöyle yazılır:
 $$ y_1 y_2' - y_1' y_2 = C \exp\Big( -\int p \Big) , $$ {#eq:lvar-abel-two}
 ve Abel formülü bu biçimde bulmuştur (@exr:lvar-abel-direct). $q$ katsayısı formülde görünmez. Özellikle $p = 0$ ise, örneğin $y'' + q(t) y = 0$ için, iki çözümün Wronskiyeni sabittir.
 
-::: proposition prop:lvar-wronskian-zero (Çözümlerin Wronskiyeni ya hiç sıfır olmaz ya da hep sıfırdır)
+::: proposition prop:lvar-wronskian-zero (Çözümlerin Wronskiyeni ya hiç sıfır olmaz ya da hep sıfırdır) {lean="none: this library has only the case of two solutions of an equation of order two, not the general case"}
 $\mathbf{x}_1, \dots, \mathbf{x}_n$, $J$ üzerinde @eq:lvar-homogeneous denkleminin Wronskiyeni $W$ olan çözümleri olsun. Ya her $t \in J$ için $W(t) = 0$ olur ya da her $t \in J$ için $W(t) \ne 0$ olur. İkinci durum ancak ve ancak $\mathbf{x}_1, \dots, \mathbf{x}_n$ bir temel sistemse geçerlidir. Aynısı, $n$. mertebeden bir homojen denklemin $n$ çözümü için de geçerlidir.
 :::
 
 ::: proof
 @eq:lvar-abel içindeki üstel ifadenin sıfırı yoktur, bu yüzden bir $t$ için $W(t) = 0$ olması her yerde $W = 0$ olmasını gerektirir. @thm:lvar-dimension gereğince çözümler ancak ve ancak bir noktadaki değerleri $\mathbb{R}^n$ için bir taban ise, yani $W$ orada sıfır olmuyorsa bir tabandır. $n$. mertebeden bir denklem için bunu eşlik sistemine uygulayın.
-:::
-
-::: lean prop:lvar-wronskian-zero
 :::
 
 ::: example ex:lvar-airy-wronskian (Airy fonksiyonlarının Wronskiyeni)

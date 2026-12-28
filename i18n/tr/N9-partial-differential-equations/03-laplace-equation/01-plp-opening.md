@@ -1,7 +1,7 @@
 ---
 title: "Durağan durumlar"
 source: content/N9-partial-differential-equations/03-laplace-equation/01-plp-opening.md
-source_hash: "1bd6ac89"
+source_hash: "6dbde0fd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ $$ \varphi(r) = A \log r + B \ \ (n = 2) , \qquad \varphi(r) = A r^{2 - n} + B \
 
 Laplace operatörü, dik eksenlerin nasıl seçildiğini görmez. Ortalamalar için doğal kümelerin küreler olmasının nedeni budur.
 
-::: proposition prop:plp-rotation (Katı hareketler ve ölçekleme altında değişmezlik)
+::: proposition prop:plp-rotation (Katı hareketler ve ölçekleme altında değişmezlik) {lean="none: this library has it only for a function on the whole space, not on an open set"}
 $R$ ortogonal bir $n \times n$ matris, $b \in \mathbb{R}^n$, $\lambda > 0$ ve $u$, $U$ üzerinde $C^2$ sınıfından olsun. $\lambda R x + b \in U$ olan $x$'lerin açık kümesi üzerinde $v(x) = u(\lambda R x + b)$ alın. O zaman şu geçerlidir:
 $$ \Delta v(x) = \lambda^2 (\Delta u)(\lambda R x + b) . $$ {#eq:plp-rotation}
 Özel olarak, $u$ harmonikse $v$ de harmoniktir.
@@ -56,9 +56,6 @@ $$ \Delta v(x) = \lambda^2 (\Delta u)(\lambda R x + b) . $$ {#eq:plp-rotation}
 
 ::: proof
 $H$, $u$'nun $\lambda R x + b$ noktasındaki ikinci türevlerinin matrisi olsun. İki kez kullanılan zincir kuralı (@thm:chain-rule-rn) gereğince $v$'nin $x$'teki ikinci türevlerinin matrisi $\lambda^2 R^{\mathsf T} H R$'dir. Bunun izi $\Delta v(x)$'tir. $R^{\mathsf T} H R$'nin izi, $H R R^{\mathsf T} = H$'nin izidir; bu da $(\Delta u)(\lambda R x + b)$'dir.
-:::
-
-::: lean prop:plp-rotation
 :::
 
 Demek ki bir noktayı orijine taşıyabilir ve bir yönü döndürerek birinci eksene getirebiliriz. Bazı doğrusal değişken değiştirmelere izin yoktur. $u = x^2 - y^2$ için $u(2x, y) = 4x^2 - y^2$ fonksiyonunun Laplasyeni $6$'dır.

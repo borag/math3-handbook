@@ -1,7 +1,7 @@
 ---
 title: Yamuk kuralı ve Simpson kuralı
 source: content/N1-calculus/13-numerical/05-num-quadrature.md
-source_hash: "1c9c65fe"
+source_hash: "92b698c5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bu kısımda $[a, b]$ aralığı, $h = (b - a)/n$ eşit genişliğinde $n$ dilim
 ::: definition def:trapezoidal-rule (Yamuk kuralı)
 $n$ dilimli **yamuk kuralı** (trapezoidal rule) şudur:
 $$ T_n(f) = h \Bigl( \frac{f_0}{2} + f_1 + f_2 + \cdots + f_{n-1} + \frac{f_n}{2} \Bigr) . $$ {#eq:num-trapezoid}
+:::
+
+::: lean def:trapezoidal-rule
 :::
 
 Kural her dilimde $f$'nin yerine bir kiriş koyar ve kirişin altındaki alan $h(f_{k-1} + f_k)/2$ yamuğudur. $[1, 2]$ üzerinde $f(x) = 1/x$ için
@@ -53,6 +56,9 @@ $[a, b]$ üzerinde $f'' \ge 0$ ise $T_n(f) \ge \int_a^b f$ olur.
 @lem:num-trapezoid-panel sonucunu her dilime uygulayın ve toplayın. Her dilimde $w \le 0$ olduğundan, @thm:integral-properties ile $\lvert \int w f'' \rvert \le M_2 \int \lvert w \rvert = M_2 h^3/12$ olur. $n$ dilim $n M_2 h^3/12 = (b - a) h^2 M_2/12$ verir. $f'' \ge 0$ ise her $\int w f''$ en çok 0'dır, bu yüzden integral en çok $T_n(f)$ kadardır.
 :::
 
+::: lean thm:trapezoidal-error
+:::
+
 Hata $h^2$ mertebesindedir. $[1, 2]$ üzerinde $1/x$ için $f''(x) = 2/x^3 \le 2$ olur, bu yüzden sınır $h^2/6$'dır ve $n \ge 409$ dilim onu $10^{-6}$'dan küçük yapar.
 
 ::: algorithm alg:trapezoid (Yamuk kuralı)
@@ -63,6 +69,9 @@ Hata $h^2$ mertebesindedir. $[1, 2]$ üzerinde $1/x$ için $f''(x) = 2/x^3 \le 2
 5. $h s$ değerini döndürün
 :::
 
+::: lean alg:trapezoid
+:::
+
 Üç noktadan geçen bir parabol, bir kirişten daha iyi sonuç verir. $[c - h, c + h]$ çift diliminde $q$, $f$ ile $c - h$, $c$ ve $c + h$ noktalarında aynı değerleri alan, derecesi en çok 2 olan polinom olsun. Kısa bir hesap (@exr:num-exactness) şunu verir:
 $$ \int_{c-h}^{c+h} q(t)\,dt = \frac{h}{3} \bigl( f(c - h) + 4 f(c) + f(c + h) \bigr) . $$ {#eq:num-simpson-panel}
 Sağ taraf $f(t) = (t - c)^3$ için de kesindir: fonksiyon $c$'ye göre tek fonksiyon olduğundan iki taraf da 0'dır. Yani formül bütün üçüncü derece polinomlar için kesindir. Çift dilimler üzerinden toplamak bir sonraki kuralı verir.
@@ -71,6 +80,9 @@ Sağ taraf $f(t) = (t - c)^3$ için de kesindir: fonksiyon $c$'ye göre tek fonk
 Çift sayıda $n$ dilim için **Simpson kuralı** (Simpson's rule) şudur:
 $$ S_n(f) = \frac{h}{3} \bigl( f_0 + 4 f_1 + 2 f_2 + 4 f_3 + \cdots + 2 f_{n-2} + 4 f_{n-1} + f_n \bigr) , $$ {#eq:num-simpson}
 burada tek numaralı düğümlerin ağırlığı 4, $(a, b)$ içindeki çift numaralı düğümlerin ağırlığı 2'dir.
+:::
+
+::: lean def:simpson-rule
 :::
 
 $[1, 2]$ üzerinde $1/x$ için $n = 2$ ve $h = \tfrac12$ alınırsa $S_2 = \tfrac16 (1 + \tfrac83 + \tfrac12) = \tfrac{25}{36} = 0.69444$ bulunur. $f$'nin yalnızca üç değeriyle hata $1.3 \cdot 10^{-3}$ olur. @fig:num-simpson parabolleri daha uzun bir aralıkta çizer.
@@ -92,6 +104,9 @@ $$ G'''(t) = -\frac{t}{3} \bigl( f'''(c + t) - f'''(c - t) \bigr) . $$
 @thm:mean-value ile $\lvert f'''(c + t) - f'''(c - t) \rvert \le 2t M_4$ olur, bu yüzden $\lvert G'''(t) \rvert \le \tfrac23 t^2 M_4$'tür. $f'''$ türevlenebilir olduğundan $G'''$ süreklidir ve @thm:ftc-second, $G''(t) = \int_0^t G'''$ verir, bu yüzden $\lvert G''(t) \rvert \le \tfrac29 t^3 M_4$ olur. İki integrasyon daha $\lvert G'(t) \rvert \le \tfrac1{18} t^4 M_4$ ve $\lvert G(t) \rvert \le \tfrac1{90} t^5 M_4$ verir. $n/2$ çift dilim en çok $\tfrac{n}{2} \cdot \tfrac{h^5}{90} M_4 = \tfrac{(b - a) h^4}{180} M_4$ hata verir.
 :::
 
+::: lean thm:simpson-error
+:::
+
 $[1, 2]$ üzerinde $1/x$ için $f^{(4)}(x) = 24/x^5 \le 24$ olur ve sınır $2h^4/15$'tir. $n = 20$ bile onu $10^{-6}$'dan küçük yapar. Yamuk kuralında ise 409 dilim gerekir. @exr:num-simpson-sharp, $\tfrac1{180}$ sabitinin daha küçük yapılamayacağını gösterir.
 
 ::: algorithm alg:simpson (Simpson kuralı)
@@ -100,6 +115,9 @@ $[1, 2]$ üzerinde $1/x$ için $f^{(4)}(x) = 24/x^5 \le 24$ olur ve sınır $2h^
 3. $k = 1, \ldots, n - 1$ için:
 4. | $k$ tekse $4 f(a + kh)$, $k$ çiftse $2 f(a + kh)$ değerini $s$'ye ekleyin
 5. $h s/3$ değerini döndürün
+:::
+
+::: lean alg:simpson
 :::
 
 Yamuk kuralı için yazılan Go fonksiyonu algoritmayı izler.

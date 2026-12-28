@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/N6-measure/00-front/01-n6-how-to-use.md
-source_hash: "3ba07e35"
+source_hash: "df62ff3b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Her bölümün parçaları aynıdır.
 3. Ön koşullar: bölümün kullandığı, bu kitaptaki ve önceki kitaplardaki bölümler.
 4. Kısımlar. Her kısım, sonlu bir küme, bir aralık ya da bir basamak fonksiyonu gibi küçük bir durum üzerinde bir resimle ya da çözülmüş bir örnekle açılır. Sonra tanımları, tam ispatlarıyla teoremleri ve başka örnekleri verir. Yarım sayfadan uzun bir ispat, birkaç numaralı adımdan oluşan planıyla başlar. Kitabın ispatsız verdiği bir teorem bunu söyler ve bir kaynak gösterir. “Dikkat” adlı bir kutu, yapılması kolay bir hatayı adlandırır.
 5. Algoritmalar. Her bölüm, Go dilinde programlarıyla algoritmalar verir. Örnekler: sonlu bir kümenin alt kümelerinden oluşan bir ailenin ürettiği σ-cebir ve dyadik kareler arasında sıkıştırılmış bir düzlem kümesinin alanı. Başka örnekler: bir dizinin maksimal fonksiyonu ve kendine benzer bir kümenin boyutu. Programlar kitabın kaynağındaki `examples/N6` klasöründedir; yanlarında sayılarını kesin değerlerle karşılaştıran testler vardır. Kitaptaki resimlerin çoğu böyle bir programın çıktısından çizilmiştir.
-6. “Lean'de” adlı kutular. Kitaptaki bazı teoremler, bir ispatın her adımını denetleyen bir bilgisayar programı olan Lean'de de ispatlanmıştır. Lean'in kütüphanesi ölçü teorisinin büyük bir kısmını içerir, bu yüzden bu kutular çoktur. Kutu, teoremin Lean'deki adını ve Lean'in okuduğu hâliyle ifadesini verir. Bu kutuları atlayabilirsiniz. Onları nasıl okuyacağınızı F1, Bölüm 12 öğretir.
+6. Lean. Lean, bir ispatın her adımını denetleyen bir bilgisayar programıdır. Kütüphanesi Mathlib ölçü teorisinin büyük bir kısmını içerir. Her bölümde Lean ile bir alıştırma vardır. Lean'in nasıl okunacağını F1, Kısım 1.6'dan başlayarak öğretir.
 7. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular, cevapları bölümün sonundadır.
 8. Notlar: fikirlerin tarihi, sonraki matematikte nereye gittikleri ve başka kitaplar.
 9. Bir özet.

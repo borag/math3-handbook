@@ -1,7 +1,7 @@
 ---
 title: "Noktasal ergodik teorem"
 source: content/N16-ergodic-theory/03-ergodic-theorems/05-bkh-pointwise.md
-source_hash: "5e911c31"
+source_hash: "3cf40013"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Bu sistem ergodiktir ve hemen hemen bütün yörüngelerin limiti aynıdır. Son
 
 ::: example ex:bkh-two-parts (İki ergodik parça)
 $T$, $[0, 1)$'in her yarısını ikiye katlayarak kendisine göndersin: $[0, \frac12)$ üzerinde $Tx = 2x \bmod \frac12$ ve $[\frac12, 1)$ üzerinde $Tx = \frac12 + \big( 2(x - \frac12) \bmod \frac12 \big)$ olsun. Her yarı, ikiye katlama dönüşümünün $\frac12$ ile ölçeklenmiş bir kopyasını taşır. Demek ki $T$, $m$'yi korur ve değişmez bir kümenin her yarıyla kesişimi ya bir sıfır ölçülü kümedir ya da o yarının hemen hemen tümüdür. Sıfır ölçülü kümeler farkıyla $\mathcal{I}$ şunlardan oluşur: $\emptyset$, iki yarı ve $[0, 1)$. Koşullu beklenen değer, $x$'i içeren yarı üzerindeki ortalamadır. $f(x) = x^2$ için bu şunu verir:
-$$ \lim_{N \to \infty} A_N f(x) = 2 \int_0^{1/2} t^2 \, dt = \frac{1}{12} \ \text{ hemen hemen her nokta için: } x < \tfrac12 , \qquad 2 \int_{1/2}^{1} t^2 \, dt = \frac{7}{12} \ \text{ hemen hemen her nokta için: } x \ge \tfrac12 . $$
+$$ \begin{gathered} \lim_{N \to \infty} A_N f(x) = 2 \int_0^{1/2} t^2 \, dt = \frac{1}{12} \ \text{ hemen hemen her nokta için: } x < \tfrac12 , \\ 2 \int_{1/2}^{1} t^2 \, dt = \frac{7}{12} \ \text{ hemen hemen her nokta için: } x \ge \tfrac12 . \end{gathered} $$
 $f$'nin bütün uzay üzerindeki integrali $\frac13$'tür ve tipik hiçbir yörüngenin ortalaması bu değildir (@fig:bkh-two-parts).
 :::
 

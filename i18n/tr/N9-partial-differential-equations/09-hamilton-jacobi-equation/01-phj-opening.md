@@ -1,7 +1,7 @@
 ---
 title: "Dalga cepheleri"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/01-phj-opening.md
-source_hash: "f0ea5097"
+source_hash: "6fb19a19"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $K \subset \mathbb{R}^n$ boş olmayan kapalı bir küme olsun. $K$ üzerinde ba�
 $$ d_K(x) = \min_{y \in K} |x - y| , $$ {#eq:phj-distance}
 bu, $x$'in $K$'ye uzaklığıdır. Minimum vardır, çünkü $K$'nin yalnızca $x$ çevresindeki kapalı bir yuvarda bulunan noktaları önemlidir. Bu fonksiyon hangi denklemi sağlar?
 
-::: proposition prop:phj-distance (Uzaklığın denklemi)
+::: proposition prop:phj-distance (Uzaklığın denklemi) {lean="none: this library has only that the distance is Lipschitz, not that its gradient has length `1`"}
 $d_K$ fonksiyonu $1$ sabitiyle Lipschitz'dir. $x \notin K$ ise ve $d_K$, $x$'te türevlenebilirse, $|\nabla d_K(x)| = 1$'dir. Bu durumda $x$'e en yakın tek bir $y \in K$ noktası vardır ve $\nabla d_K(x) = \frac{x - y}{|x - y|}$ olur.
 :::
 
@@ -18,9 +18,6 @@ $d_K$ fonksiyonu $1$ sabitiyle Lipschitz'dir. $x \notin K$ ise ve $d_K$, $x$'te 
 Lipschitz sınırı @prop:ms-distance-to-set-lipschitz önermesidir. Türevlenebilir olduğu her noktada $|\nabla d_K(x)| \le 1$ verir.
 
 $y$ en yakın bir nokta, $r = |x - y| = d_K(x) > 0$ ve $e = \frac{x - y}{r}$ olsun. $0 < h < r$ için $x - he$ noktasının $y$'ye uzaklığı $r - h$'dir, dolayısıyla $d_K(x - he) \le r - h$ olur. Demek ki $d_K(x) - d_K(x - he) \ge h$'dir; $h$'ye bölme ve $h \to 0$, $\nabla d_K(x) \cdot e \ge 1$ verir. Cauchy ve Schwarz eşitsizliği gereğince $|\nabla d_K(x)| \ge 1$, dolayısıyla $1$'dir ve o eşitsizlikteki eşitlik $\nabla d_K(x) = e$ verir. Demek ki gradyan $y = x - re$'yi belirler.
-:::
-
-::: lean prop:phj-distance
 :::
 
 ::: definition def:phj-eikonal (Eikonal denklemi)

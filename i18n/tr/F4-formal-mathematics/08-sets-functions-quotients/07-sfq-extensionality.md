@@ -1,7 +1,7 @@
 ---
 title: Genişleme
 source: content/F4-formal-mathematics/08-sets-functions-quotients/07-sfq-extensionality.md
-source_hash: "d65276a8"
+source_hash: "9eccde2f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,10 @@ fun {α} {β} {f g} h =>
 :::
 
 ::: proof
-`f` ve `g` her noktada aynı değeri alsın. Fonksiyonlar tipi üzerinde “her noktada aynı değeri alır” bağıntısı `r` olsun ve `Quot r` bölüm tipini kurun. `app : Quot r → (x : α) → β x` fonksiyonunu `app q x = Quot.lift (fun h => h x) _ q` ile tanımlayın. Yükseltmeye izin vardır, çünkü bağıntılı fonksiyonlar `x` noktasında aynı değeri alır. Hesaplama kuralına göre `app (Quot.mk r f) = fun x => f x` olur ve Lean bu terimle `f`'yi hesaplamayla eşit sayar (η kuralı). Aynı biçimde `app (Quot.mk r g)` terimi `g`'dir. `f` ve `g` bağıntılı olduğundan `Quot.sound`, `Quot.mk r f = Quot.mk r g` eşitliğini verir. Bu eşitliğin iki tarafına `app` uygulamak `f = g` sonucunu verir. ∎
+`f` ve `g` her noktada aynı değeri alsın. Fonksiyonlar tipi üzerinde “her noktada aynı değeri alır” bağıntısı `r` olsun ve `Quot r` bölüm tipini kurun. `app : Quot r → (x : α) → β x` fonksiyonunu `app q x = Quot.lift (fun h => h x) _ q` ile tanımlayın. Yükseltmeye izin vardır, çünkü bağıntılı fonksiyonlar `x` noktasında aynı değeri alır. Hesaplama kuralına göre `app (Quot.mk r f) = fun x => f x` olur ve Lean bu terimle `f`'yi hesaplamayla eşit sayar (η kuralı). Aynı biçimde `app (Quot.mk r g)` terimi `g`'dir. `f` ve `g` bağıntılı olduğundan `Quot.sound`, `Quot.mk r f = Quot.mk r g` eşitliğini verir. Bu eşitliğin iki tarafına `app` uygulamak `f = g` sonucunu verir.
+:::
+
+::: lean prop:sfq-funext-from-quot
 :::
 
 İspat `Quot.sound` kullanır ve başka hiçbir aksiyom kullanmaz. Bu yüzden `funext` kullanan bir teoremin `#print axioms` çıktısında, Kısım 8.6'daki `F4.lift_unique` örneğinde olduğu gibi, `Quot.sound` yer alır. @exr:sfq-funext alıştırmasında bu ispat Lean'de istenir.

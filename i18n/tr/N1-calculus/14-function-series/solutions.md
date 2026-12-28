@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N1-calculus/14-function-series/solutions.md
-source_hash: "4746297e"
+source_hash: "843c743c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -147,6 +147,7 @@ Bir çelişki yoktur: $0 < u_n < v_n$ olduğundan kirişler 0'ı kuşatmaz ve @l
 | 640 | 0.0157634 | 0.0157696 |
 
 Ardışık hataların oranları 1.963, 1.991 ve 1.998'dir, yani derece dört katına çıkınca hata yarıya iner.
+
 2. Hatalar $x(1 - x)/n$ olur ve en büyük değer $x = \tfrac12$'de $1/(4n)$'dür: $0.025$, $0.00625$, $0.0015625$ ve $0.000390625$. Burada derece dört katına çıkınca hata 4'e bölünür.
 3. $\delta = 0.005$ ile $|x - y| < \delta$ olduğunda her zaman $|f(x) - f(y)| \le |x - y| < 0.005 = \varepsilon/2$ olur. Sınır $n > M/(\varepsilon\delta^2) = 0.5/(0.01 \cdot 0.000025) = 2\,000\,000$ ister. Hesap, $n \ge 1592$ değerinin yeterli olduğunu gösterir: $\tfrac12$'deki hata $n = 1590$ için $0.0100033$, $n = 1592$ için $0.0099970$'tir. Sınır her sürekli $f$ için geçerlidir, bu yüzden bu fonksiyon için keskin olmaktan çok uzaktır.
 :::

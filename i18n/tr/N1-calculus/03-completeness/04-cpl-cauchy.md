@@ -1,7 +1,7 @@
 ---
 title: Cauchy dizileri
 source: content/N1-calculus/03-completeness/04-cpl-cauchy.md
-source_hash: "3c458956"
+source_hash: "e943144d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ $a_n \to L$ olduğunu tanımdan ispatlamak için $L$ sayısına ihtiyacınız va
 ::: definition def:cauchy-sequence (Cauchy dizisi)
 Her $\varepsilon > 0$ için, şu koşulu sağlayan bir $N$ varsa, $(a_n)$ dizisine **Cauchy dizisi** (Cauchy sequence) denir:
 $$ \lvert a_m - a_n \rvert < \varepsilon \quad \text{şu değerlerin her biri için: } m, n \ge N . $$
+:::
+
+::: lean def:cauchy-sequence
 :::
 
 Sözle söylersek: bir indisten itibaren herhangi iki terim birbirine $\varepsilon$'dan daha yakındır. Tanım bir limitten söz etmez. Yalnızca terimlerden söz eder, bu yüzden elinizdeki diziden kontrol edebilirsiniz. @fig:cpl-cauchy-tail, alterne harmonik serinin $s_n = 1 - \tfrac12 + \tfrac13 - \dots \pm \tfrac1n$ kısmi toplamları için bu koşulu gösteriyor.
@@ -43,6 +46,9 @@ Her Cauchy dizisi sınırlıdır.
 Tanımda $\varepsilon = 1$ alın. Her $n \ge N$ için $\lvert a_n - a_N \rvert < 1$ olacak şekilde bir $N$ vardır, dolayısıyla bu $n$ değerleri için $\lvert a_n \rvert < \lvert a_N \rvert + 1$ olur. O zaman her $n$ için $\lvert a_n \rvert \le \max\{ \lvert a_1 \rvert, \dots, \lvert a_{N-1} \rvert, \lvert a_N \rvert + 1 \}$ olur.
 :::
 
+::: lean prop:cpl-cauchy-bounded
+:::
+
 @prop:cpl-convergent-cauchy önermesinin karşıtı bu kısmın ana sonucudur. Bu sonuç tamlığı gerektirir.
 
 ::: theorem thm:cauchy-criterion (Cauchy ölçütü)
@@ -54,6 +60,9 @@ Bir yönü @prop:cpl-convergent-cauchy verir. Diğer yön için $(a_n)$ bir Cauc
 
 $\varepsilon > 0$ olsun. Her $m, n \ge N$ için $\lvert a_m - a_n \rvert < \varepsilon/2$ olacak şekilde bir $N$ alın ve her $k \ge K$ için $\lvert a_{n_k} - x \rvert < \varepsilon/2$ olacak şekilde bir $K$ alın. $k \ge \max\{K, N\}$ olan bir $k$ seçin. O zaman @eq:cpl-nk-ge-k gereğince $n_k \ge k \ge N$ olur. Her $n \ge N$ için şu sağlanır:
 $$ \lvert a_n - x \rvert \le \lvert a_n - a_{n_k} \rvert + \lvert a_{n_k} - x \rvert < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon . $$
+:::
+
+::: lean thm:cauchy-criterion
 :::
 
 İspat, sık sık geri dönen bir örüntüyü gösterir: yakınsak bir alt dizisi olan bir Cauchy dizisi yakınsar, hem de alt diziyle aynı limite. Dizinin terimleri alt dizinin terimlerine yakındır, bunlar da $x$'e yakındır.
@@ -86,6 +95,9 @@ $C \ge 0$ ve $0 \le r < 1$ olsun ve her $n$ için $\lvert a_{n+1} - a_n \rvert \
 $m > n$ için üçgen eşitsizliği ve geometrik dizinin toplamı şunu verir:
 $$ \lvert a_m - a_n \rvert \le \sum_{k=n}^{m-1} \lvert a_{k+1} - a_k \rvert \le C (r^n + r^{n+1} + \dots + r^{m-1}) < \frac{C r^n}{1 - r} . $$
 $r^n \to 0$ olduğundan (@prop:geometric-sequence-limit), uygun bir $N$ ile her $n \ge N$ için sağ taraf $\varepsilon$'dan küçüktür. $L$ için sınırı elde etmek üzere $\lvert a_m - a_n \rvert \le C r^n / (1 - r)$ eşitsizliğinde @prop:limit-preserves-le ile $m \to \infty$ alın.
+:::
+
+::: lean prop:cpl-geometric-steps
 :::
 
 ## Ölçüt rasyonel sayılarda geçersizdir
