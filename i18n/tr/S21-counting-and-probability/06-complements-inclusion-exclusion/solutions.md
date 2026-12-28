@@ -9,21 +9,21 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:inx-complement
-1. İçinde 0 ve 1 olmayan kodlarda her rakam için 8 seçenek vardır, bu yüzden bunlardan $8^4 = 4096$ tane vardır. O hâlde $10\,000 - 4096 = 5904$ kodda 0 ya da 1 vardır.
-2. $26^5 - 21^5 = 11\,881\,376 - 4\,084\,101 = 7\,797\,275$.
+1. İçinde 0 ve 1 olmayan kodlarda her rakam için 8 seçenek vardır, bu yüzden bunlardan $8^4 = 4096$ tane vardır. O hâlde $10\,000 - 4096 = 5904$ kodda 0 veya 1 vardır.
+2. $29^5 - 21^5 = 20\,511\,149 - 4\,084\,101 = 16\,427\,048$.
 3. $\binom{22}{5} - \binom{10}{5} = 26\,334 - 252 = 26\,082$.
 4. İki kızdan ve bir erkekten oluşan bir takım, örneğin Ayşe, Bea ve Cal, iki kez sayılır: bir kez ilk kız Ayşe iken, bir kez de ilk kız Bea iken. Üç kızdan oluşan bir takım üç kez sayılır. Doğru cevap $\binom{10}{3} - \binom{5}{3} = 120 - 10 = 110$'dur.
 :::
 
 ::: answer chk:inx-two
-1. $32 + 21 - 10 = 43$ kişinin kedisi ya da köpeği vardır, bu yüzden $50 - 43 = 7$ kişinin ikisi de yoktur. Bölgelerde 22 (yalnızca kedi), 10 (ikisi de), 11 (yalnızca köpek) ve 7 (ikisi de yok) kişi vardır.
+1. $32 + 21 - 10 = 43$ kişinin kedisi veya köpeği vardır, bu yüzden $50 - 43 = 7$ kişinin ne kedisi ne köpeği vardır. Bölgelerde 22 (yalnızca kedi), 10 (ikisi de), 11 (yalnızca köpek) ve 7 (hiçbiri) kişi vardır.
 2. 4'ün 50 katı ve 6'nın 33 katı vardır. Bir sayı ancak ve ancak 12'ye bölünüyorsa hem 4'e hem 6'ya bölünür ve 12'nin 16 katı vardır. O hâlde $50 + 33 - 16 = 67$.
 3. $|A \cap B| = |A| + |B| - |A \cup B| = 12 + 9 - 17 = 4$.
-4. $5 \cdot 26 \cdot 26 = 3380$ dizgi ünlü harfle başlar, 3380 dizgi ünlü harfle biter ve $5 \cdot 26 \cdot 5 = 650$ dizgi ikisini birden yapar. O hâlde $3380 + 3380 - 650 = 6110$.
+4. Ünlüler 8 tanedir. $8 \cdot 29 \cdot 29 = 6728$ dizgi ünlü harfle başlar, 6728 dizgi ünlü harfle biter ve $8 \cdot 29 \cdot 8 = 1856$ dizgi ikisini birden yapar. O hâlde $6728 + 6728 - 1856 = 11\,600$.
 :::
 
 ::: answer chk:inx-three
-1. 2, 3 ve 5'in sırasıyla 60, 40 ve 24 katı, 6, 10 ve 15'in sırasıyla 20, 12 ve 8 katı, 30'un ise 4 katı vardır. O hâlde $60 + 40 + 24 - 20 - 12 - 8 + 4 = 88$ sayı 2'ye, 3'e ya da 5'e bölünür ve $120 - 88 = 32$ sayı hiçbirine bölünmez.
+1. 2, 3 ve 5'in sırasıyla 60, 40 ve 24 katı, 6, 10 ve 15'in sırasıyla 20, 12 ve 8 katı, 30'un ise 4 katı vardır. O hâlde $60 + 40 + 24 - 20 - 12 - 8 + 4 = 88$ sayı 2'ye, 3'e veya 5'e bölünür ve $120 - 88 = 32$ sayı hiçbirine bölünmez.
 2. $30 + 25 + 20 - 10 - 8 - 6 + 3 = 54$ kişi en az bir dil konuşur, bu yüzden $60 - 54 = 6$ kişi hiçbirini konuşmaz.
 3. $3^4 - 3 \cdot 2^4 + 3 \cdot 1^4 = 81 - 48 + 3 = 36$.
 4. $|A \cup B \cup C \cup D| = |A| + |B| + |C| + |D| - |A \cap B| - |A \cap C| - |A \cap D| - |B \cap C| - |B \cap D| - |C \cap D| + |A \cap B \cap C| + |A \cap B \cap D| + |A \cap C \cap D| + |B \cap C \cap D| - |A \cap B \cap C \cap D|$. Bunda $4 + 6 + 4 + 1 = 15$ terim vardır.
@@ -43,15 +43,15 @@ reviewed_by: ""
 :::
 
 ::: solution exr:inx-committee
-Toplam $\binom{14}{5} = 2002$ kurul vardır. (a) Hiç kadın olmayan yalnızca $\binom{6}{5} = 6$ kurul vardır, bu yüzden $2002 - 6 = 1996$ kurulda en az bir kadın vardır. (b) Ayrıca hiç erkek olmayan $\binom{8}{5} = 56$ kurul vardır. Bir kurulda hem kadın hem erkek bulunmaması olamaz, bu yüzden istemediğimiz iki tür kurul kesişmez ve $2002 - 6 - 56 = 1940$ kurulda ikisi de vardır.
+Toplam $\binom{14}{5} = 2002$ kurul vardır. (a) Hiç kadın olmayan yalnızca $\binom{6}{5} = 6$ kurul vardır, bu yüzden $2002 - 6 = 1996$ kurulda en az bir kadın vardır. (b) Ayrıca hiç erkek olmayan $\binom{8}{5} = 56$ kurul vardır. Bir kurul hem kadınsız hem erkeksiz olamaz, bu yüzden istemediğimiz iki tür kurul kesişmez ve $2002 - 6 - 56 = 1940$ kurulda ikisi de vardır.
 :::
 
 ::: solution exr:inx-venn-fill
-İkisini de okuyanlar: 15. Yalnızca biyoloji: $45 - 15 = 30$. Yalnızca fizik: $38 - 15 = 23$. En az bir ders: $45 + 38 - 15 = 68$, bu yüzden $100 - 68 = 32$ öğrenci ikisini de okumaz. O hâlde 23 öğrenci fizik okur, biyoloji okumaz.
+İkisini de okuyanlar: 15. Yalnızca biyoloji: $45 - 15 = 30$. Yalnızca fizik: $38 - 15 = 23$. En az bir ders: $45 + 38 - 15 = 68$, bu yüzden $100 - 68 = 32$ öğrenci iki dersin hiçbirini okumaz. O hâlde 23 öğrenci fizik okur, biyoloji okumaz.
 :::
 
 ::: solution exr:inx-divisible
-3'ün 166 katı, 7'nin 71 katı ve 21'in 23 katı vardır. O hâlde $166 + 71 - 23 = 214$ sayı 3'e ya da 7'ye bölünür ve $500 - 214 = 286$ sayı hiçbirine bölünmez.
+3'ün 166 katı, 7'nin 71 katı ve 21'in 23 katı vardır. O hâlde $166 + 71 - 23 = 214$ sayı 3'e veya 7'ye bölünür ve $500 - 214 = 286$ sayı hiçbirine bölünmez.
 :::
 
 ::: solution exr:inx-three-sets
@@ -119,15 +119,15 @@ Hem kare hem küp olan bir sayı, bir altıncı kuvvettir.
 :::
 
 ::: solution exr:inx-squares-cubes
-Kareler $1^2, \dots, 31^2$'dir, çünkü $31^2 = 961$ ve $32^2 = 1024$: 31 sayı. Küpler $1^3, \dots, 10^3$'tür: 10 sayı. Hem kare hem küp olan bir sayı altıncı kuvvettir ve 1000'e kadar altıncı kuvvetler 1, 64 ve 729'dur. O hâlde $31 + 10 - 3 = 38$ sayı kare ya da küptür ve $1000 - 38 = 962$ sayı ikisi de değildir.
+Kareler $1^2, \dots, 31^2$'dir, çünkü $31^2 = 961$ ve $32^2 = 1024$: 31 sayı. Küpler $1^3, \dots, 10^3$'tür: 10 sayı. Hem kare hem küp olan bir sayı altıncı kuvvettir ve 1000'e kadar altıncı kuvvetler 1, 64 ve 729'dur. O hâlde $31 + 10 - 3 = 38$ sayı kare veya küptür ve $1000 - 38 = 962$ sayı ne kare ne küptür.
 :::
 
 ::: hint exr:inx-couples
-$A_i$, $i$ numaralı çiftin yan yana oturduğu oturma düzenleri olsun. Böyle her çifti tek bir blok olarak yapıştırın ve bir blokun içindeki iki sırayı unutmayın.
+$A_i$, $i$ numaralı çiftin yan yana oturduğu oturma düzenleri olsun. Böyle her çifti tek bir blok olarak yapıştırın ve bir bloğun içindeki iki sırayı unutmayın.
 :::
 
 ::: solution exr:inx-couples
-Yan yana oturan verilmiş $k$ çift için her birini bir blok olarak yapıştırın. O zaman $8 - k$ blok ve kişi bir sırada $(8 - k)!$ yolla oturur ve her blokun 2 sırası vardır. Böylece $N_k = 2^k (8 - k)!$ olur. İçerme-dışlama ilkesine göre, en az bir çiftin yan yana oturduğu oturma düzenlerinin sayısı şudur:
+Yan yana oturan verilmiş $k$ çift için her birini bir blok olarak yapıştırın. O zaman $8 - k$ blok ve kişi bir sırada $(8 - k)!$ yolla oturur ve her bloğun 2 sırası vardır. Böylece $N_k = 2^k (8 - k)!$ olur. İçerme-dışlama ilkesine göre, en az bir çiftin yan yana oturduğu oturma düzenlerinin sayısı şudur:
 $$ 4 \cdot 2 \cdot 5040 - 6 \cdot 4 \cdot 720 + 4 \cdot 8 \cdot 120 - 1 \cdot 16 \cdot 24 = 40\,320 - 17\,280 + 3840 - 384 = 26\,496. $$
 Toplam $8! = 40\,320$ oturma düzeni vardır, bu yüzden $40\,320 - 26\,496 = 13\,824$ oturma düzeninde her çift ayrı oturur.
 :::

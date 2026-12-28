@@ -26,7 +26,7 @@ reviewed_by: ""
 1. $(x + 3)^6$ açılımında $x^3$ içeren terimde $k = 3$ olur: $\binom{6}{3} \cdot 3^3 = 20 \cdot 27 = 540$. $(1 - 2x)^7$ açılımında $x^2$ içeren terimde $k = 2$ olur: $\binom{7}{2}(-2)^2 = 21 \cdot 4 = 84$.
 2. Beşinci terimde $k = 4$ olur: $\binom{9}{4} a^5 (-b)^4 = 126a^5 b^4$.
 3. Genel terim $\binom{6}{k} x^{6-k} \left(\frac{2}{x}\right)^k = \binom{6}{k} 2^k x^{6 - 2k}$ olur. $k = 3$ için $x$ kalmaz ve terim $20 \cdot 8 = 160$ olur.
-4. $1.01^6 \approx 1 + 6 \cdot 0.01 + 15 \cdot 0.0001 = 1.0615$. Sonraki terim $20 \cdot 0.000001 = 0.00002$ olduğundan dördüncü ondalık basamak doğrudur.
+4. $1.01^6 \approx 1 + 6 \cdot 0.01 + 15 \cdot 0.0001 = 1.0615$. Sonraki terim $20 \cdot 0.000001 = 0.00002$ olduğundan on binde birler basamağı doğrudur.
 5. $1$, $1 \cdot \frac{8}{1} = 8$, $8 \cdot \frac{7}{2} = 28$, $28 \cdot \frac{6}{3} = 56$, $56 \cdot \frac{5}{4} = 70$, simetriyle de 56, 28, 8, 1.
 :::
 

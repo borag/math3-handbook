@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir zarın 4 kez atılmasında tam olarak 2 kez altı gelme olasılığı nedir? $SFFS$ dizisinin olasılığı, @ex:bdi-sequence örneğine göre $\frac{25}{1296}$ olur. Ama iki altı başka yerlerde de gelebilir ve her yer başka bir dizi verir. 2 altı gelme olasılığını bulmak için bu dizileri sayarız.
+Bir zarın 4 kez atılmasında tam olarak 2 kez altı gelme olasılığı nedir? $1001$ dizisinin olasılığı, @ex:bdi-sequence örneğine göre $\frac{25}{1296}$ olur. Ama iki altı başka yerlerde de gelebilir ve her yer başka bir dizi verir. 2 altı gelme olasılığını bulmak için bu dizileri sayarız.
 
 ## Dizileri saymak
 
@@ -17,7 +17,7 @@ $k$ başarı içeren $n$ sonuçluk bir dizi, başarıların bulunduğu $k$ yerin
 :::
 
 ::: theorem thm:bdi-formula (Binom formülü)
-$X$, başarı olasılığı $p$ olan $n$ Bernoulli denemesindeki başarı sayısı olsun ve $q = 1 - p$ olsun. O zaman $k = 0, 1, \dots, n$ için şu eşitlik vardır:
+$X$, başarı olasılığı $p$ olan $n$ Bernoulli denemesindeki başarı sayısı olsun ve $q = 1 - p$ olsun. O zaman $k = 0, 1, \dots, n$ için şu eşitlik geçerlidir:
 $$ P(X = k) = \binom{n}{k} p^k q^{n-k}. $$
 :::
 
@@ -30,14 +30,14 @@ $X = k$ olayı, $k$ başarı içeren dizilerin kümesidir. Bu dizilerden $\binom
 :::
 
 ::: example ex:bdi-four (Dört atışta altılar)
-Bir zarı 4 kez atın ve $X$ altı gelme sayısı olsun. O zaman $X$, $\operatorname{Bin}(4, \frac{1}{6})$ dağılımına sahiptir ve şu eşitlik vardır:
+Bir zarı 4 kez atın ve $X$ altı gelme sayısı olsun. O zaman $X$, $\operatorname{Bin}(4, \frac{1}{6})$ dağılımına sahiptir ve şu eşitlik geçerlidir:
 $$ P(X = k) = \binom{4}{k} \frac{5^{4-k}}{6^4} = \binom{4}{k} \frac{5^{4-k}}{1296}. $$
 
 | $k$ | 0 | 1 | 2 | 3 | 4 |
 | --- | --- | --- | --- | --- | --- |
 | $P(X = k)$ | $\frac{625}{1296}$ | $\frac{500}{1296}$ | $\frac{150}{1296}$ | $\frac{20}{1296}$ | $\frac{1}{1296}$ |
 
-Paylar toplanınca $625 + 500 + 150 + 20 + 1 = 1296$ olur. İki altı, $\frac{150}{1296} \approx 0.116$ olasılıkla gelir. Bu, tek bir $SFFS$ dizisinin olasılığının altı katıdır.
+Paylar toplanınca $625 + 500 + 150 + 20 + 1 = 1296$ olur. İki altı, $\frac{150}{1296} \approx 0.116$ olasılıkla gelir. Bu, tek bir $1001$ dizisinin olasılığının altı katıdır.
 :::
 
 ::: example ex:bdi-free-throws (Baştaki soru)
@@ -51,7 +51,7 @@ Oyuncunun en az 8 atışı sayıya çevirme olasılığı $P(X = 8) + P(X = 9) +
 Dağılımın adı, Bölüm 5'teki binom teoreminden gelir. $P(X = k)$ sayıları, $(q + p)^n$ açılımının terimleridir.
 
 ::: theorem thm:bdi-sum-one (Toplam 1'dir)
-Her $n \ge 1$ ve $0 \le p \le 1$ olan her $p$ için şu eşitlik vardır:
+Her $n \ge 1$ ve $0 \le p \le 1$ olan her $p$ için şu eşitlik geçerlidir:
 $$ \sum_{k=0}^{n} \binom{n}{k} p^k q^{n-k} = 1. $$
 :::
 
@@ -75,7 +75,7 @@ $$ P(X \ge 2) = 1 - \left(\frac{5}{6}\right)^{12} - 12 \cdot \frac{1}{6} \left(\
 :::
 
 ::: pitfall pit:bdi-coefficient (Unutulan katsayı)
-4 atışta 2 altı gelme olasılığı $\left(\frac{1}{6}\right)^2 \left(\frac{5}{6}\right)^2 = \frac{25}{1296}$ değildir. Bu sayı, $SSFF$ gibi tek bir dizinin olasılığıdır. “2 altı” olayının $\binom{4}{2} = 6$ dizisi vardır, bu yüzden olasılığı $\frac{150}{1296}$ olur. $p^k q^{n-k}$ ifadesini kullanmadan önce başarıların yerlerinin sabit olup olmadığını sorun.
+4 atışta 2 altı gelme olasılığı $\left(\frac{1}{6}\right)^2 \left(\frac{5}{6}\right)^2 = \frac{25}{1296}$ değildir. Bu sayı, $1100$ gibi tek bir dizinin olasılığıdır. “2 altı” olayının $\binom{4}{2} = 6$ dizisi vardır, bu yüzden olasılığı $\frac{150}{1296}$ olur. $p^k q^{n-k}$ ifadesini kullanmadan önce başarıların yerlerinin sabit olup olmadığını sorun.
 :::
 
 ::: check chk:bdi-formula

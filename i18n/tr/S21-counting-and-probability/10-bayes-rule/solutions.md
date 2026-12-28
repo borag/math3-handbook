@@ -74,11 +74,11 @@ Doğal sayıları elde etmek için payı ve paydayı $10^6$ ile çarpın.
 :::
 
 ::: solution exr:bay-taxi
-$B$ “taksi maviydi”, $S$ “tanık mavi diyor” olsun. O zaman $P(S \mid B) = 0.8$ ve $P(S \mid B^{c}) = 0.2$'dir. Yani $P(B \mid S) = \frac{0.8 \cdot 0.15}{0.8 \cdot 0.15 + 0.2 \cdot 0.85} = \frac{0.12}{0.29} = \frac{12}{29} \approx 0.41$. Tanık zamanın $\%80$'inde haklı olsa da taksinin yeşil olması daha olasıdır.
+$M$ “taksi maviydi”, $S$ “tanık mavi diyor” olsun. O zaman $P(S \mid M) = 0.8$ ve $P(S \mid M^{c}) = 0.2$'dir. Yani $P(M \mid S) = \frac{0.8 \cdot 0.15}{0.8 \cdot 0.15 + 0.2 \cdot 0.85} = \frac{0.12}{0.29} = \frac{12}{29} \approx 0.41$. Tanık 100 denemenin 80'inde doğru söylese de taksinin yeşil olması daha olasıdır.
 :::
 
 ::: solution exr:bay-what-specificity
-(a) $P(I \mid T) \ge \frac{1}{2}$, “hasta”dan geçen yolun en az “sağlıklı”dan geçen yol kadar olması demektir: $s \cdot 0.01 \ge 0.05 \cdot 0.99 = 0.0495$. Bunun için $s \ge 4.95$ gerekir ama $s \le 1$ olur. (b) Yanlış pozitif oranına $f$ deyin. $0.9 \cdot 0.01 \ge f \cdot 0.99$ olmalıdır, yani $f \le \frac{0.009}{0.99} = \frac{1}{110}$. Özgüllük en az $\frac{109}{110} \approx 99.1\%$ olmalıdır.
+(a) $P(I \mid T) \ge \frac{1}{2}$, “hasta”dan geçen yolun en az “sağlıklı”dan geçen yol kadar olması demektir: $s \cdot 0.01 \ge 0.05 \cdot 0.99 = 0.0495$. Bunun için $s \ge 4.95$ gerekir ama $s \le 1$ olur. (b) Yanlış pozitif oranına $f$ deyin. $0.9 \cdot 0.01 \ge f \cdot 0.99$ olmalıdır, yani $f \le \frac{0.009}{0.99} = \frac{1}{110}$. Özgüllük en az $\frac{109}{110} \approx \%99.1$ olmalıdır.
 :::
 
 ::: solution exr:bay-plus-minus
@@ -127,7 +127,7 @@ Her pozitif sonuç bahis oranını 18 ile çarpar. (b) için $L^n o$ bahis oran�
 :::
 
 ::: solution exr:bay-many-tests
-(a) Önceki bahis oranı $\frac{1}{99}$ olur ve bahis oranı en az 999 olduğunda olasılık en az 0.999 olur. $n$ pozitif sonuçtan sonra bahis oranı $\frac{18^n}{99}$ olur. $n = 3$ için bu $\frac{5832}{99} \approx 59$ eder, çok küçüktür. $n = 4$ için $\frac{104\,976}{99} \approx 1060$ eder, yeterlidir. Yani 4 pozitif sonuç gerekir ve olasılık o zaman yaklaşık 0.9991'dir.
+(a) Önceki bahis oranı $\frac{1}{99}$ olur ve bahis oranı en az 999 olduğunda olasılık en az 0.999 olur. $n$ pozitif sonuçtan sonra bahis oranı $\frac{18^n}{99}$ olur. $n = 3$ için bu $\frac{5832}{99} \approx 59$ eder, yeterli değildir. $n = 4$ için $\frac{104\,976}{99} \approx 1060$ eder, yeterlidir. Yani 4 pozitif sonuç gerekir ve olasılık o zaman yaklaşık 0.9991'dir.
 
 (b) Önceki bahis oranı $o > 0$ olsun. $n$ pozitif sonuçtan sonra bahis oranı $L^n o$ ve olasılık $p_n = \frac{L^n o}{1 + L^n o} = 1 - \frac{1}{1 + L^n o}$ olur. $L > 1$ olduğundan $L^n$ sınırsız büyür, bu yüzden $\frac{1}{1 + L^n o}$ sıfıra yaklaşır ve $p_n$ 1'e yaklaşır.
 

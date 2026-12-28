@@ -18,7 +18,7 @@ Dikdörtgen, bütün 10 000 kodun $U$ kümesidir. Boyalı daire, en az bir 7 iç
 :::
 
 ::: proposition prop:inx-complement (Bir tümleyenin sayısı)
-$A$, sonlu bir $U$ kümesinin alt kümesi olsun. O zaman şu eşitlik vardır:
+$A$, sonlu bir $U$ kümesinin alt kümesi olsun. O zaman şu eşitlik geçerlidir:
 $$ |A| = |U| - |A^c|. $$
 :::
 
@@ -33,9 +33,9 @@ Bir $A$ kümesini, onun $A^c$ tümleyenini sayarak ve $|U| - |A^c|$ değerini he
 Tümleyen yoluyla sayma, tümleyeni saymak kümeyi saymaktan kolay olduğunda işe yarar. “En az bir”, “hepsi değil” ve “bazı” gibi sözler bunun işaretidir. “En az bir 7” kümesinde çok sayıda durum vardır ama tümleyeni olan “7 yok” kümesinde yalnızca bir durum vardır.
 
 ::: example ex:inx-repeat (Tekrar eden bir rakam)
-100 ile 999 arasındaki kaç sayıda, 717 ya da 335 gibi, en az bir rakam tekrar eder?
+100'den 999'a kadar olan kaç sayıda, 717 ya da 335 gibi, en az bir rakam tekrar eder?
 
-Bu aralıkta $999 - 100 + 1 = 900$ sayı vardır. Tümleyeni, yani üç rakamı da farklı olan sayıları sayın. İlk rakam için 1'den 9'a kadar 9 seçenek vardır. İkinci rakam için 9 seçenek vardır: ilk rakam dışındaki 10 rakam. Üçüncü rakam için 8 seçenek vardır. Böylece $9 \cdot 9 \cdot 8 = 648$ sayının üç rakamı farklıdır ve $900 - 648 = 252$ sayıda bir rakam tekrar eder.
+Bu aralıkta $999 - 100 + 1 = 900$ sayı vardır. Tümleyeni, yani üç rakamı da farklı olan sayıları sayın. İlk rakam için 1'den 9'a kadar 9 seçenek vardır. İkinci rakam için 9 seçenek vardır: 10 rakamdan ilk rakam dışında kalan 9 rakam. Üçüncü rakam için 8 seçenek vardır. Böylece $9 \cdot 9 \cdot 8 = 648$ sayının üç rakamı farklıdır ve $900 - 648 = 252$ sayıda bir rakam tekrar eder.
 :::
 
 ::: example ex:inx-committee (İçinde erkek olan bir kurul)
@@ -51,7 +51,7 @@ $$ \binom{52}{5} - \binom{48}{5} = 2\,598\,960 - 1\,712\,304 = 886\,656 $$
 elde en az bir as vardır.
 
 ::: pitfall pit:inx-double (Önce bir as)
-Canan, en az bir as içeren elleri başka bir yolla sayıyor. “Önce bir ası 4 yolla seçin. Sonra diğer 4 kartı kalan 51 karttan $\binom{51}{4} = 249\,900$ yolla seçin. Böylece $4 \cdot 249\,900 = 999\,600$ el vardır.” Cevabı çok büyük. Maça ası, kupa ası ve sinek 2, 3 ve 4'ten oluşan eli düşünün. Canan'ın yöntemi bu eli iki kez oluşturur: bir kez maça asını ilk as alarak, bir kez de kupa asını ilk as alarak. @fig:inx-aces bu iki yolu gösteriyor. Üç as içeren bir el üç kez, dört as içeren bir el dört kez gelir.
+Canan, en az bir as içeren elleri başka bir yolla sayıyor. “Önce bir ası 4 yolla seçin. Sonra diğer 4 kartı kalan 51 karttan $\binom{51}{4} = 249\,900$ yolla seçin. Böylece $4 \cdot 249\,900 = 999\,600$ el vardır.” Cevabı, doğru sayıdan büyüktür. Maça ası, kupa ası ve sinek 2, 3 ve 4'ten oluşan eli düşünün. Canan'ın yöntemi bu eli iki kez oluşturur: bir kez maça asını ilk as alarak, bir kez de kupa asını ilk as alarak. @fig:inx-aces bu iki yolu gösteriyor. Üç as içeren bir el üç kez, dört as içeren bir el dört kez gelir.
 :::
 
 ::: figure fig:inx-aces {fig=s21-inx-aces width=0.9}
@@ -71,8 +71,8 @@ Bu Dikkat kutusu, bir sayma yöntemini kontrol etmenin yolunu gösterir: yöntem
 İki çare, olması gerektiği gibi aynı sayıyı verir. Canan'ın sayımı $999\,600 - 886\,656 = 112\,944$ kadar fazladır. @exr:inx-lan bu farkı açıklıyor.
 
 ::: check chk:inx-complement
-1. 0000'dan 9999'a kadar 4 rakamlı kodların kaçında en az bir rakam 0 ya da 1'dir?
-2. A'dan Z'ye 26 harften oluşan 5 harfli dizgilerin kaçında en az bir ünlü vardır? Ünlüler A, E, I, O ve U'dur.
+1. 0000'dan 9999'a kadar 4 rakamlı kodların kaçında en az bir rakam 0 veya 1'dir?
+2. Alfabemizin 29 harfinden oluşan 5 harfli dizgilerin kaçında en az bir ünlü vardır? Ünlüler A, E, I, İ, O, Ö, U ve Ü'dür.
 3. Bir sınıfta 12 kız ve 10 erkek öğrenci var. 5 öğrencilik kaç takımda en az bir kız vardır?
 4. Tom şöyle diyor: “5 kız ve 5 erkekten 3 kişilik, en az bir kız içeren takımları saymak için önce bir kızı 5 yolla seçerim, sonra 9 öğrenciden 2 öğrenciyi daha 36 yolla seçerim. Böylece 180 takım vardır.” Tom'un iki kez saydığı bir takım bulun ve doğru cevabı bulun.
 :::

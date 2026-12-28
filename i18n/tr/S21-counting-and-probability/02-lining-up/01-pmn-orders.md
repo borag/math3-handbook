@@ -38,8 +38,8 @@ Listenin $n$ yerini soldan başlayarak dolduralım. İlk yere $n$ nesneden herha
 Kitaplar nesnelerdir ve raftaki bir sıra bir sıralamadır. @thm:pmn-orders gereğince $5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 = 120$ sıra vardır.
 :::
 
-::: example ex:pmn-math (MATH kelimesinin harfleri)
-MATH kelimesinin harf kümesinin kaç sıralaması vardır? Bunların kaçı A ünlüsüyle başlar?
+::: example ex:pmn-math (KART kelimesinin harfleri)
+KART kelimesinin harf kümesinin kaç sıralaması vardır? Bunların kaçı A ünlüsüyle başlar?
 
 Dört harf birbirinden farklıdır, bu yüzden $4 \cdot 3 \cdot 2 \cdot 1 = 24$ sıralama vardır. A ilk sıradaysa diğer üç harf, diğer üç yeri herhangi bir sırayla doldurur. Yani $3 \cdot 2 \cdot 1 = 6$ sıralama A ile başlar. Bu, 24 sıralamanın $\frac{1}{4}$'idir, çünkü 4 harfin her biri aynı sayıda sıralamayı başlatır.
 :::
@@ -55,6 +55,6 @@ Canan, üç konuğun üç sandalyedeki sıralarını her sandalye için 3 seçen
 ::: check chk:pmn-orders
 1. $\{1, 2, 3\}$ kümesinin sıralamalarını sözlük sırasıyla yazın.
 2. 6 koşucu, beraberlik olmadan bir yarışı kaç farklı sırayla bitirebilir?
-3. PLANET kelimesinin harflerinin kaç sıralaması T ile biter?
+3. MARKET kelimesinin harflerinin kaç sıralaması T ile biter?
 4. $\{a, b, c, d\}$ kümesinden alınan 4 uzunluğundaki dizgilerden kaçı bu kümenin sıralaması değildir?
 :::

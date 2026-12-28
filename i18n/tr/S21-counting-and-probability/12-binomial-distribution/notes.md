@@ -14,7 +14,7 @@ Abraham de Moivre, deneme sayısı büyük olduğunda binom dağılımının sü
 
 Adlar daha sonra geldi. Jeff Miller, “Bernoullian trials” adını J. V. Uspensky'nin 1937 tarihli bir kitabında buluyor. Dağılımın eski adı “binom yasası” idi. Karl Pearson “binom dağılımı” adını 1895 tarihli bir makalesinde, Ronald Fisher ise 1925 tarihli kitabında kullandı [@miller2026b].
 
-@ex:bdi-arbuthnot örneğindeki akıl yürütme, John Arbuthnot'un 1710'da Kraliyet Cemiyeti'ne sunduğu kısa bir makaleden alınmıştır [@arbuthnot1710]. Arbuthnot, Londra'da 82 yıl boyunca doğan erkek ve kız çocuklarını karşılaştırdı. Makalesi, olasılığın toplumsal istatistikte belki de ilk kullanımıdır ve ilk biçimsel anlamlılık testidir [@oconnor2005ar]. @ex:bdi-pepys örneğindeki soru, Isaac Newton'a günlük yazarı Samuel Pepys'ten geldi [@mosteller1965].
+@ex:bdi-arbuthnot örneğindeki akıl yürütme, John Arbuthnot'un 1710'da Royal Society'ye sunduğu kısa bir makaleden alınmıştır [@arbuthnot1710]. Arbuthnot, Londra'da 82 yıl boyunca doğan erkek ve kız çocuklarını karşılaştırdı. Makalesi, olasılığın toplumsal istatistikte belki de ilk kullanımıdır ve ilk biçimsel anlamlılık testidir [@oconnor2005ar]. @ex:bdi-pepys örneğindeki soru, Isaac Newton'a günlük yazarı Samuel Pepys'ten geldi [@mosteller1965].
 
 ## Buradan nereye
 

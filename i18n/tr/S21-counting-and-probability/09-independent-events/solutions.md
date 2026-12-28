@@ -48,7 +48,7 @@ $P(A \cap B) = 0.2$, $P(A \cup B) = 0.4 + 0.5 - 0.2 = 0.7$, @thm:idp-complement 
 :::
 
 ::: solution exr:idp-check-table
-Gruplar şöyledir: ikisi de 12, yalnız çalgı 28, yalnız spor 18, hiçbiri 42. O hâlde $P(\text{ikisi de}) = 0.12 = 0.4 \cdot 0.3$ olur, yani olaylar bağımsızdır. Ayrıca $P(\text{spor} \mid \text{çalgı}) = \frac{12}{40} = 0.3$ ve $P(\text{spor} \mid \text{çalgı yok}) = \frac{18}{60} = 0.3$. İkisi de $P(\text{spor})$ değerine eşittir, @thm:idp-news de bunu söyler.
+Gruplar şöyledir: ikisi de 12, yalnız çalgı 28, yalnız spor 18, hiçbiri 42. O hâlde $P(\text{ikisi de}) = 0.12 = 0.4 \cdot 0.3$ olur, yani olaylar bağımsızdır. Ayrıca $P(\text{spor} \mid \text{çalgı}) = \frac{12}{40} = 0.3$ ve $P(\text{spor} \mid \text{çalgı çalmıyor}) = \frac{18}{60} = 0.3$. İkisi de $P(\text{spor})$ değerine eşittir, @thm:idp-news de bunu söyler.
 :::
 
 ::: solution exr:idp-three-coins
@@ -84,7 +84,7 @@ Her cevap $\frac{3}{4}$ olasılıkla yanlıştır. (a) $\left(\frac{3}{4}\right)
 :::
 
 ::: solution exr:idp-parallel
-$n$ sensörle hepsi $0.2^n$ olasılıkla bozulur. $0.2^n \le 0.001$ olmalı. $0.2^4 = 0.0016$ ve $0.2^5 = 0.00032$ olduğundan 5 sensör gerekir.
+$n$ sensörün hiçbiri yangını algılamazsa sistem de algılamaz; bunun olasılığı $0.2^n$'dir. $0.2^n \le 0.001$ olmalı. $0.2^4 = 0.0016$ ve $0.2^5 = 0.00032$ olduğundan 5 sensör gerekir.
 :::
 
 ::: solution exr:idp-dice-sum

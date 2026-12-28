@@ -16,7 +16,7 @@ Mai'nin üç kartı var, kartlarda 1, 2 ve 3 rakamları yazılı. İki kartı ya
 $$ 12, \ 13, \qquad 21, \ 23, \qquad 31, \ 32. $$
 Her grupta 2 sayı vardır, çünkü ilk karttan sonra iki kart kalır. Şimdi ilk listede 23'ün eksik olduğunu ve toplam 6 sayı bulunduğunu görüyoruz.
 
-Bu sıra, sözlük sırasıdır. Önce ilk sembolleri karşılaştırırız, ikinci sembolleri ise yalnızca ilkleri eşit olduğunda karşılaştırırız. Sözlük sırasındaki bir liste yapısını gösterir: burada 2 sayılık 3 grup vardır.
+Bu sıra, sözlük sırasıdır. Önce ilk simgeleri karşılaştırırız, ikinci simgeleri ise yalnızca ilkleri eşit olduğunda karşılaştırırız. Sözlük sırasındaki bir liste yapısını gösterir: burada 2 sayılık 3 grup vardır.
 
 ::: example ex:mpr-outfits (Gömlekler ve pantolonlar)
 Leo'nun 4 gömleği var: beyaz, mavi, yeşil ve kırmızı. Ayrıca 3 pantolonu var: siyah, gri ve kahverengi. Bir kıyafet, bir gömlek ile bir pantolondur. Bir tablo kıyafetleri listeler: her gömlek için bir satır, her pantolon için bir sütun vardır:

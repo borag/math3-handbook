@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:bdi-trials
-1. (a) Evet, $n = 20$ ile: kasaba büyük olduğu için her seçimin solak çıkma olasılığı hemen hemen aynıdır. (b) Evet, $n = 5$ ve $p = \frac{6}{36} = \frac{1}{6}$ ile. (c) Hayır. Çekilişler bağımsız değildir ve kupa ası tam olarak bir kez çıkar.
+1. (a) Evet, $n = 20$ ile: kent büyük olduğu için her seçimin solak çıkma olasılığı hemen hemen aynıdır. (b) Evet, $n = 5$ ve $p = \frac{6}{36} = \frac{1}{6}$ ile. (c) Hayır. Çekilişler bağımsız değildir ve kupa ası tam olarak bir kez çıkar.
 2. 6 atışlık her dizinin olasılığı $\left(\frac{1}{2}\right)^6 = \frac{1}{64}$ olur, $TTTTTT$ dizisininki de.
 3. $\frac{1}{6} \cdot \frac{1}{6} \cdot \frac{5}{6} = \frac{5}{216}$.
 4. $0.2^2 \cdot 0.8^3 = 0.02048$. 2 başarı içeren her dizinin olasılığı budur ve bu tür $\binom{5}{2} = 10$ dizi vardır.
@@ -37,7 +37,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:bdi-decide
-1. Simetriden dolayı olasılık yaklaşık $2 \cdot 0.021 = 0.041$'dir. Bu 0.05'ten küçüktür, bu yüzden madenî paradan şüphelenmek için biraz neden verir, ama 16 turadan daha az.
+1. Simetriden dolayı olasılık yaklaşık $2 \cdot 0.021 = 0.041$'dir. Bu 0.05'ten küçüktür, bu yüzden madenî paradan şüphelenmek için biraz neden verir, ama 16 turanın verdiği neden daha güçlüdür.
 2. $P(X \ge 7) = \frac{120 + 45 + 10 + 1}{1024} = \frac{176}{1024} \approx 0.17$. Bu küçük değildir, bu yüzden madenî paradan şüphelenmek için iyi bir neden yoktur.
 3. Tek tek her değerin olasılığı küçüktür, ortalamanınki bile: 20 atışta $P(X = 10) \approx 0.18$. Küçük bir $P(X = 16)$ az şey söyler. Ortalamaya uzaklığı en az gördüğümüz sonucunki kadar olan bir sonucun ne kadar olası olduğunu sorarız.
 4. $P(X \ge 4) = 1 - \sum_{k=0}^{3} \binom{20}{k} (0.05)^k (0.95)^{20-k} \approx 1 - 0.984 = 0.016$. Bu küçüktür, bu yüzden $\%5$ iddiasından şüphelenmek için bir neden vardır.
@@ -74,7 +74,7 @@ $1 - \left(\frac{5}{6}\right)^n > 0.9$, yani $\left(\frac{5}{6}\right)^n < 0.1$ 
 :::
 
 ::: solution exr:bdi-planes
-Gelen yolcu sayısının dağılımı $\operatorname{Bin}(52, 0.9)$'dur. Çok fazla yolcu, 51 ya da 52 yolcu geldiğinde gelmiş olur:
+Gelen yolcu sayısının dağılımı $\operatorname{Bin}(52, 0.9)$'dur. 51 ya da 52 yolcu gelirse koltuklar yetmez:
 $$ P(X \ge 51) = 52 \cdot 0.9^{51} \cdot 0.1 + 0.9^{52} \approx 0.0241 + 0.0042 = 0.028. $$
 Beklenen sayı $52 \cdot 0.9 = 46.8$'dir.
 :::
@@ -88,7 +88,7 @@ $P(Y = n - k) = \binom{n}{n-k} (1 - p)^{n-k} p^{k}$. @thm:cmb-symmetry gereğinc
 :::
 
 ::: solution exr:bdi-guess
-Doğru cevap sayısının dağılımı $\operatorname{Bin}(12, \frac{1}{3})$ olur. Ortalama 4, standart sapma $\sqrt{12 \cdot \frac{1}{3} \cdot \frac{2}{3}} = \sqrt{\frac{8}{3}} \approx 1.63$'tür. Formülün $k = 6$ ile 12 arasındaki 7 teriminin toplamı $P(X \ge 6) \approx 0.178$ verir.
+Doğru cevap sayısının dağılımı $\operatorname{Bin}(12, \frac{1}{3})$ olur. Ortalama 4, standart sapma $\sqrt{12 \cdot \frac{1}{3} \cdot \frac{2}{3}} = \sqrt{\frac{8}{3}} \approx 1.63$'tür. Formülün $k = 6$'dan 12'ye kadar olan 7 teriminin toplamı $P(X \ge 6) \approx 0.178$ verir.
 :::
 
 ::: solution exr:bdi-which-p
@@ -112,7 +112,7 @@ Ortalama için $np$ çarpanını toplamın dışına alın ve $j = k - 1$ koyun.
 :::
 
 ::: solution exr:bdi-mean-direct
-@prop:cmb-chair ve @thm:bnt-binomial gereğince şu eşitlik vardır:
+@prop:cmb-chair ve @thm:bnt-binomial gereğince şu eşitlik geçerlidir:
 $$ E(X) = \sum_{k=1}^{n} k \binom{n}{k} p^k q^{n-k} = np \sum_{k=1}^{n} \binom{n-1}{k-1} p^{k-1} q^{n-k} = np \sum_{j=0}^{n-1} \binom{n-1}{j} p^{j} q^{n-1-j} = np\,(p + q)^{n-1} = np. $$
 :::
 
@@ -121,7 +121,7 @@ $X + Y$, bütün $m + n$ denemedeki başarıları sayar. İkinci yol için $X$'i
 :::
 
 ::: solution exr:bdi-sum
-$X + Y$, $m + n$ Bernoulli denemesindeki başarı sayısıdır, bu yüzden $P(X + Y = r) = \binom{m+n}{r} p^r q^{m+n-r}$. Öte yandan bir $j$ için $X = j$ ve $Y = r - j$ olduğunda $X + Y = r$ olur. İki sayı farklı denemelerden geldiği için bu olaylar bağımsızdır ve şu eşitlik vardır:
+$X + Y$, $m + n$ Bernoulli denemesindeki başarı sayısıdır, bu yüzden $P(X + Y = r) = \binom{m+n}{r} p^r q^{m+n-r}$. Öte yandan bir $j$ için $X = j$ ve $Y = r - j$ olduğunda $X + Y = r$ olur. İki sayı farklı denemelerden geldiği için bu olaylar bağımsızdır ve şu eşitlik geçerlidir:
 $$ P(X + Y = r) = \sum_{j} \binom{m}{j} p^j q^{m-j} \binom{n}{r-j} p^{r-j} q^{n-r+j} = p^r q^{m+n-r} \sum_{j} \binom{m}{j} \binom{n}{r-j}. $$
 $0 < p < 1$ için iki biçimi karşılaştırın ve $p^r q^{m+n-r}$'ye bölün. Bu, $\sum_j \binom{m}{j} \binom{n}{r-j} = \binom{m+n}{r}$ verir; bu, @exr:bnt-vandermonde ile verilen kuraldır.
 :::
@@ -131,14 +131,14 @@ $0 < p < 1$ için iki biçimi karşılaştırın ve $p^r q^{m+n-r}$'ye bölün. 
 :::
 
 ::: solution exr:bdi-points
-(a) 4 turda A en çok 1 tur kazanıyorsa B en az 3 tur kazanmıştır. Demek ki 4 turdan sonra ikisinden biri kazanmış olur. (b) @exr:bdi-series alıştırmasındaki gibi, A ancak ve ancak 4 turun en az 2'sini kazanırsa bahsi alır. Bunun olasılığı $\frac{6 + 4 + 1}{16} = \frac{11}{16}$ olur. Böylece A, $\frac{11}{16} \cdot 32 = 22$ madenî para alır, B 10 alır. (c) Oyun en çok $a + b - 1$ turda biter ve A, bunların en az $a$ tanesini kazandığında kazanır:
+(a) 4 turda A en çok 1 tur kazanıyorsa B en az 3 tur kazanmıştır. Demek ki 4 turdan sonra ikisinden biri kazanmış olur. (b) @exr:bdi-series alıştırmasındaki gibi, A ancak ve ancak 4 turun en az 2'sini kazanırsa bahsi alır. Bunun olasılığı $\frac{6 + 4 + 1}{16} = \frac{11}{16}$ olur. Böylece A, $\frac{11}{16} \cdot 32 = 22$ lira alır, B 10 lira alır. (c) Oyun en çok $a + b - 1$ turda biter ve A, bunların en az $a$ tanesini kazandığında kazanır:
 $$ P(\text{A kazanır}) = \frac{1}{2^{a+b-1}} \sum_{k=a}^{a+b-1} \binom{a + b - 1}{k}. $$
 :::
 
 ::: hint exr:bdi-how-many
-$\frac{X}{n}$ için @exr:rvr-chebyshev alıştırmasının (b) şıkkını $k\sigma = 0.1$ ile kullanın ve $p(1 - p) \le \frac{1}{4}$ olduğunu kullanın.
+$\frac{X}{n}$ için @exr:rvr-chebyshev alıştırmasının (b) maddesini $k\sigma = 0.1$ ile kullanın ve $p(1 - p) \le \frac{1}{4}$ olduğunu kullanın.
 :::
 
 ::: solution exr:bdi-how-many
-(a) $\frac{X}{n}$ oranının ortalaması $p$, varyansı $\sigma^2 = \frac{p(1 - p)}{n}$ olur. $\sigma = 0$ ise olasılık 0'dır. Değilse @exr:rvr-chebyshev alıştırmasının (b) şıkkında $k = \frac{0.1}{\sigma}$ alın. Sınır $\frac{1}{k^2} = \frac{\sigma^2}{0.01} = \frac{p(1 - p)}{0.01\, n}$ olur. $p(1 - p) \le \frac{1}{4}$ olduğundan bu en çok $\frac{25}{n}$ olur. (b) $n \ge 500$ için $\frac{25}{n} \le 0.05$. Demek ki her $p$ için 500 atış yeter. (c) 0.1 yerine $\varepsilon$ alınırsa aynı adımlar $\frac{1}{4 \varepsilon^2 n}$ sınırını verir ve bu, $n$ büyüdükçe 0'a gider.
+(a) $\frac{X}{n}$ oranının ortalaması $p$, varyansı $\sigma^2 = \frac{p(1 - p)}{n}$ olur. $\sigma = 0$ ise olasılık 0'dır. Değilse @exr:rvr-chebyshev alıştırmasının (b) maddesinde $k = \frac{0.1}{\sigma}$ alın. Sınır $\frac{1}{k^2} = \frac{\sigma^2}{0.01} = \frac{p(1 - p)}{0.01\, n}$ olur. $p(1 - p) \le \frac{1}{4}$ olduğundan bu en çok $\frac{25}{n}$ olur. (b) $n \ge 500$ için $\frac{25}{n} \le 0.05$. Demek ki her $p$ için 500 atış yeter. (c) 0.1 yerine $\varepsilon$ alınırsa aynı adımlar $\frac{1}{4 \varepsilon^2 n}$ sınırını verir ve bu, $n$ büyüdükçe 0'a gider.
 :::

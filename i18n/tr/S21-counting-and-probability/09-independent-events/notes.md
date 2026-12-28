@@ -12,11 +12,11 @@ reviewed_by: ""
 
 Abraham de Moivre, Doctrine of Chances adlı kitabının Giriş bölümünde tanımları sözcüklerle verdi [@demoivre1738]. Ona göre iki olay, “birbirleriyle hiçbir bağlantıları olmadığında” bağımsızdır. Bu durumda “birinin gerçekleşmesi ötekinin gerçekleşmesini ne ilerletir ne de engeller”. Bağımlı olaylar ise “birinin gerçekleşmesiyle diğerinin gerçekleşme olasılığının değiştiği” olaylardır. Sonra, @sec:idp-repeat kısmındaki gibi, bağımsız olayların olasılıklarını çarptı.
 
-Andrey Kolmogorov, olasılığı aksiyomlara oturtan 1933 tarihli kitabında tanımı çarpma kuralıyla verdi; önce iki olay için, sonra herhangi sonlu sayıda olay için [@kolmogorov1933]. Bunlar @def:idp-independent ve @def:idp-mutual tanımlarıdır.
+Andrey Kolmogorov, olasılığı aksiyomlara oturtan 1933 tarihli kitabında tanımı çarpım kuralıyla verdi; önce iki olay için, sonra herhangi sonlu sayıda olay için [@kolmogorov1933]. Bunlar @def:idp-independent ve @def:idp-mutual tanımlarıdır.
 
 ## Buradan nereye
 
-Bölüm 10, haberi tersine çevirmek için koşullu olasılığı kullanır. Oradaki tıbbi testte bir test sonucunun hastalığa bağlı olduğu varsayılır, yani iki olay bilerek bağımlı seçilmiştir. Bölüm 12, @ex:idp-three-shots örneğindeki gibi, $n$ bağımsız denemenin ağaç şemasının yollarını sayar ve binom dağılımını bulur. P1'de @def:idp-mutual tanımı, herhangi bir olasılık uzayında bağımsızlığın temelidir. Aynı çarpma kuralı bağımsız rastgele değişkenleri tanımlar ve bağımsız denemeler çarpım uzayları olur.
+Bölüm 10, haberi tersine çevirmek için koşullu olasılığı kullanır. Oradaki tıbbi testte bir test sonucunun hastalığa bağlı olduğu varsayılır, yani iki olay bilerek bağımlı seçilmiştir. Bölüm 12, @ex:idp-three-shots örneğindeki gibi, $n$ bağımsız denemenin ağaç şemasının yollarını sayar ve binom dağılımını bulur. P1'de @def:idp-mutual tanımı, herhangi bir olasılık uzayında bağımsızlığın temelidir. Aynı çarpım kuralı bağımsız rastgele değişkenleri tanımlar ve bağımsız denemeler çarpım uzayları olur.
 
 ## Başka kitaplar
 

@@ -31,8 +31,8 @@ Mia için $a = 4$ ve $b = 3$ olduğundan $\binom{7}{4} = 35$ yürüyüş vardır
 
 ## Izgara ve üçgen
 
-Yolları saymanın ikinci bir yolu, her noktaya bir sayı yazmaktır. $x, y \ge 1$ olmak üzere $(x, y)$ noktasına giden bir yol, son adımıyla ulaşır. Son adım R ise yol $(x - 1, y)$ noktasından gelir. Son adım U ise yol $(x, y - 1)$ noktasından gelir. Böylece toplama yoluyla sayma ilkesine göre şu eşitlik vardır:
-$$ \text{(şu noktaya giden yollar: } (x, y)) = \text{(şu noktaya giden yollar: } (x - 1, y)) + \text{(şu noktaya giden yollar: } (x, y - 1)). $$
+Yolları saymanın ikinci bir yolu, her noktaya bir sayı yazmaktır. $x, y \ge 1$ olmak üzere $(x, y)$ noktasına giden bir yol, son adımıyla ulaşır. Son adım R ise yol $(x - 1, y)$ noktasından gelir. Son adım U ise yol $(x, y - 1)$ noktasından gelir. Böylece toplama yoluyla sayma ilkesine göre şu eşitlik geçerlidir:
+$$ \text{yol sayısı (} (x, y)) = \text{yol sayısı (} (x - 1, y)) + \text{yol sayısı (} (x, y - 1)). $$
 $x = 0$ ve $y = 0$ kenarlarında her noktaya giden tek bir yol vardır. @fig:pas-paths, Mia'nın ızgarası için sayıları gösteriyor.
 
 ::: figure fig:pas-paths {fig=s21-pas-paths width=0.6}

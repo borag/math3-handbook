@@ -9,7 +9,7 @@ reviewed_by: ""
 Sıra önemli olmadığında bir alt küme seçeriz.
 
 ::: definition def:cmb-combination (Kombinasyon ve binom katsayısı)
-$S$, $n$ nesneli bir küme olsun ve $0 \le k \le n$ olsun. $S$ kümesinden $k$ nesnenin bir kombinasyonu, $S$ kümesinin $k$ elemanlı bir alt kümesidir. Bu alt kümelerin sayısı $\binom{n}{k}$ ile yazılır ve “$n$'nin $k$'lı kombinasyonu” diye okunur.
+$S$, $n$ nesneli bir küme olsun ve $0 \le k \le n$ olsun. $S$ kümesinden $k$ nesnenin bir kombinasyonu, $S$ kümesinin $k$ elemanlı bir alt kümesidir. Bu alt kümelerin sayısı $\binom{n}{k}$ ile yazılır ve “$n$'nin $k$'li kombinasyonu” diye okunur. Okul kitaplarında bu sayı $C(n, k)$ ile de gösterilir.
 :::
 
 $S$ kümesinin $k$ elemanlı bir alt kümesine, $S$ kümesinden $k$ nesnenin **kombinasyon**u denir. $\binom{n}{k}$ sayısı bir **binom katsayısı**dır. Bu ad Bölüm 5'ten gelir. Orada bu sayılar, $a + b$ iki terimlisinin kuvvetlerinin katsayılarıdır (@thm:bnt-binomial).
@@ -21,7 +21,7 @@ bu yüzden $\binom{4}{2} = 6$. Bazı değerler hemen görülür. Hiç elemanı o
 ## Formül
 
 ::: theorem thm:cmb-formula (Kombinasyonların sayısı)
-$0 \le k \le n$ olsun. O zaman şu eşitlik vardır:
+$0 \le k \le n$ olsun. O zaman şu eşitlik geçerlidir:
 $$ \binom{n}{k} = \frac{n (n - 1) \cdots (n - k + 1)}{k!} = \frac{n!}{k! \, (n - k)!}. $$
 :::
 
@@ -41,8 +41,8 @@ $$ \binom{52}{5} = \frac{52 \cdot 51 \cdot 50 \cdot 49 \cdot 48}{5 \cdot 4 \cdot
 el vardır.
 :::
 
-::: example ex:cmb-lottery (Bir piyango)
-Bir piyangoda oyuncu 1'den 45'e kadar olan sayılardan 6'sını işaretler. İşaretlerin sırası önemli değildir. Bu yüzden işaretleri farklı $\binom{45}{6} = 8\,145\,060$ bilet vardır. Bunlardan yalnızca birinde çekilen 6 sayı bulunur.
+::: example ex:cmb-lottery (Bir loto)
+Bir loto oyununda oyuncu 1'den 45'e kadar olan sayılardan 6'sını işaretler. İşaretlerin sırası önemli değildir. Bu yüzden işaretleri farklı $\binom{45}{6} = 8\,145\,060$ bilet vardır. Bunlardan yalnızca birinde çekilen 6 sayı bulunur.
 :::
 
 ## Bir eşleştirmeyle ikinci ispat

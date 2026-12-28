@@ -9,14 +9,14 @@ reviewed_by: ""
 Bir sınıfta 30 öğrenci var ve bunlardan 28'i geziye gidiyor. Öğretmen bu 28 öğrenciyi kaç farklı yolla seçebilir? Formül $\binom{30}{28} = \frac{30!}{28! \, 2!}$ sonucunu verir. Ama cevabı görmenin daha kısa bir yolu var. Gidecek 28 öğrenciyi seçmek, kalacak 2 öğrenciyi seçmekle aynıdır. Bu yüzden cevap $\binom{30}{2} = \frac{30 \cdot 29}{2} = 435$ olur.
 
 ::: theorem thm:cmb-symmetry (Simetri)
-$0 \le k \le n$ olsun. O zaman şu eşitlik vardır:
+$0 \le k \le n$ olsun. O zaman şu eşitlik geçerlidir:
 $$ \binom{n}{k} = \binom{n}{n - k}. $$
 :::
 
 ::: proof
 Önce sayma yoluyla bir ispat. $S$, $n$ nesneden oluşan bir küme olsun. $k$ elemanlı her $A$ alt kümesini, $A$'da olmayan nesnelerden oluşan alt kümeyle eşleştirin. Bu ikinci alt kümenin $n - k$ elemanı vardır. Farklı $A$ alt kümeleri farklı nesneleri dışarıda bırakır, bu yüzden farklı alt kümelerin eşleri de farklıdır. $n - k$ elemanlı her $B$ alt kümesi, $B$'de olmayan nesnelerden oluşan alt kümenin eşidir. Böylece eşleme birebirdir ve iki tür alt kümenin sayısı aynıdır.
 
-Şimdi cebirle bir ispat. @thm:cmb-formula gereğince şu eşitlik vardır:
+Şimdi cebirle bir ispat. @thm:cmb-formula gereğince şu eşitlik geçerlidir:
 $$ \binom{n}{n - k} = \frac{n!}{(n - k)! \, \bigl(n - (n - k)\bigr)!} = \frac{n!}{(n - k)! \, k!} = \binom{n}{k}. $$
 :::
 
@@ -32,10 +32,10 @@ $\binom{100}{98} = \binom{100}{2} = \frac{100 \cdot 99}{2} = 4950$. Ayrıca $\bi
 
 ## Bütün alt kümeler
 
-@thm:mpr-subsets gereğince $n$ elemanlı bir kümenin $2^n$ alt kümesi vardır. Bunların her birinin, 0 ile $n$ arasında bir $k$ sayısı kadar elemanı vardır. Alt kümeleri eleman sayısına göre ayırırsak, toplama yoluyla sayma ilkesi yeni bir özdeşlik verir.
+@thm:mpr-subsets gereğince $n$ elemanlı bir kümenin $2^n$ alt kümesi vardır. Bunların her birinin, 0'dan $n$'ye kadar bir $k$ sayısı kadar elemanı vardır. Alt kümeleri eleman sayısına göre ayırırsak, toplama yoluyla sayma ilkesi yeni bir özdeşlik verir.
 
 ::: corollary cor:cmb-sum (Binom katsayılarının toplamı)
-Her $n \ge 0$ doğal sayısı için şu eşitlik vardır:
+Her $n \ge 0$ doğal sayısı için şu eşitlik geçerlidir:
 $$ \binom{n}{0} + \binom{n}{1} + \binom{n}{2} + \dots + \binom{n}{n} = 2^n. $$
 :::
 

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:inx-codes {level=1}
-Bir kod, 00000 ile 99999 arasında 5 rakamdan oluşur. Kaç kod (a) en az bir 0 içerir, (b) en az bir çift rakam içerir, (c) beş rakamı da birbirine eşit değildir?
+Bir kod, 00000'dan 99999'a kadar 5 rakamlı bir dizgidir. Kaç kod (a) en az bir 0 içerir, (b) en az bir çift rakam içerir, (c) beş rakamı da birbirine eşit değildir?
 :::
 
 ::: exercise exr:inx-committee {level=1}
@@ -15,11 +15,11 @@ Bir kulüpte 8 kadın ve 6 erkek var. 5 üyeli bir kurul seçiliyor. Kaç kuruld
 :::
 
 ::: exercise exr:inx-venn-fill {level=1}
-100 öğrenciden 45'i biyoloji, 38'i fizik okuyor, 15'i ise ikisini birden okuyor. Her bölgedeki öğrenci sayısını gösteren Venn şemasını çizin. Kaç öğrenci iki dersi de okumuyor? Kaç öğrenci fizik okuyor ama biyoloji okumuyor?
+100 öğrenciden 45'i biyoloji, 38'i fizik okuyor, 15'i ise ikisini birden okuyor. Her bölgedeki öğrenci sayısını gösteren Venn şemasını çizin. Kaç öğrenci ne biyoloji ne fizik okuyor? Kaç öğrenci fizik okuyor ama biyoloji okumuyor?
 :::
 
 ::: exercise exr:inx-divisible {level=1}
-1 ile 500 arasındaki sayılardan kaçı 3'e ya da 7'ye bölünür? Kaçı ikisine de bölünmez?
+1'den 500'e kadar olan sayılardan kaçı 3'e veya 7'ye bölünür? Kaçı ne 3'e ne 7'ye bölünür?
 :::
 
 ::: exercise exr:inx-three-sets {level=1}
@@ -47,7 +47,7 @@ Ayşe ve Bao'nun da aralarında bulunduğu altı kişi, 6 sandalyelik bir sıray
 :::
 
 ::: exercise exr:inx-coprime {level=2}
-210 sayısı $2 \cdot 3 \cdot 5 \cdot 7$ çarpımına eşittir. 1 ile 210 arasındaki sayılardan kaçı 2, 3, 5 ve 7'nin hiçbirine bölünemez? Dört küme için içerme-dışlama ilkesini kullanın.
+210 sayısı $2 \cdot 3 \cdot 5 \cdot 7$ çarpımına eşittir. 1'den 210'a kadar olan sayılardan kaçı 2, 3, 5 ve 7'nin hiçbirine bölünemez? Dört küme için içerme-dışlama ilkesini kullanın.
 :::
 
 ::: exercise exr:inx-toys {level=2}
@@ -68,7 +68,7 @@ $$ |A| + |B| + |C| - 2\left(|A \cap B| + |A \cap C| + |B \cap C|\right) + 3|A \c
 :::
 
 ::: exercise exr:inx-squares-cubes {level=3}
-1 ile 1000 arasındaki sayılardan kaçı bir doğal sayının ne karesi ne de küpüdür?
+1'den 1000'e kadar olan sayılardan kaçı bir doğal sayının ne karesi ne de küpüdür?
 :::
 
 ::: exercise exr:inx-couples {level=4}
@@ -85,5 +85,5 @@ Dört evli çift 8 sandalyelik bir sıraya oturuyor. Hiçbir koca eşinin yanın
 
 1. @pit:inx-double içindeki Canan'ın yöntemi doğal geliyor ve pek çok insan aynı hatayı yapıyor. “Önce bir as seçin” düşüncesi neden güvenli görünüyor? Bir sayma yöntemine güvenmeden önce onu nasıl kontrol edebilirsiniz?
 2. Tümleyen yoluyla sayma ne zaman doğrudan saymadan daha kolaydır? Daha kolay olmadığı bir problem bulun.
-3. @thm:inx-three ispatında her elemanın kaç kez sayıldığını sayarız. Bu fikri bir arkadaşınıza 1 ile 30 arasındaki sayılarla ve 2, 3 ve 5'in katlarından oluşan kümelerle anlatın.
+3. @thm:inx-three ispatında her elemanın kaç kez sayıldığını sayarız. Bu fikri bir arkadaşınıza 1'den 30'a kadar olan sayılarla ve 2, 3 ve 5'in katlarından oluşan kümelerle anlatın.
 4. Proje. 5 kartla yılbaşı çekilişini çok kez yapın ya da 30 kişilik bir sınıfta herkesten numaralı 5 kartı karıştırıp bir sıraya dağıtmasını isteyin. Bir kartın kendi yerine düşüp düşmediğini kaydedin. Hiçbir kartın kendi yerine düşmediği dağıtımların oranını $\frac{44}{120} \approx 0.37$ ile karşılaştırın. Sonra aynısını 10 kartla yapın. Oran değişiyor mu?

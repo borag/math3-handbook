@@ -11,7 +11,7 @@ Tıbbi testte pozitif bir sonucun iki nedeni vardı: hastalık ya da testin sağ
 ## Bir parçalanış için kural
 
 ::: theorem thm:bay-general (Bir parçalanış için Bayes kuralı)
-$A_1, A_2, \dots, A_k$, örnek uzayın bir parçalanışı olsun ve her $i$ için $P(A_i) > 0$ olsun. $B$ de $P(B) > 0$ olan bir olay olsun. O zaman her $j$ için şu eşitlik vardır:
+$A_1, A_2, \dots, A_k$, örnek uzayın bir parçalanışı olsun ve her $i$ için $P(A_i) > 0$ olsun. $B$ de $P(B) > 0$ olan bir olay olsun. O zaman her $j$ için şu eşitlik geçerlidir:
 $$ P(A_j \mid B) = \frac{P(B \mid A_j) \cdot P(A_j)}{P(B \mid A_1) \cdot P(A_1) + P(B \mid A_2) \cdot P(A_2) + \dots + P(B \mid A_k) \cdot P(A_k)}. $$
 :::
 
@@ -33,7 +33,7 @@ $$ P(\text{fabrika } 1 \mid \text{arızalı}) = \frac{5}{21}, \qquad P(\text{fab
 
 ## Üç kapı
 
-Bir yarışma programında üç kapalı kapı var. Bir kapının arkasında araba, diğer ikisinin her birinin arkasında birer keçi var. Siz 1 numaralı kapıyı seçiyorsunuz. Sunucu arabanın nerede olduğunu biliyor. Her zaman arkasında keçi olan diğer iki kapıdan birini açıyor ve ikisinin de arkasında keçi varsa rastgele birini seçiyor. Diyelim ki 3 numaralı kapıyı açtı. Sonra size 2 numaralı kapıya geçmeyi öneriyor. Geçmeli misiniz?
+Bir yarışma programında üç kapalı kapı var. Bir kapının arkasında araba, diğer ikisinin her birinin arkasında birer keçi var. Siz 1 numaralı kapıyı seçiyorsunuz. Sunucu arabanın nerede olduğunu biliyor. Diğer iki kapıdan, her zaman arkasında keçi olan birini açıyor ve ikisinin de arkasında keçi varsa rastgele birini seçiyor. Diyelim ki 3 numaralı kapıyı açtı. Sonra size 2 numaralı kapıya geçmeyi öneriyor. Geçmeli misiniz?
 
 Pek çok kişi, kapalı kalan iki kapının artık eş olasılıklı olduğunu söyler. Bayes kuralı başka bir şey söyler.
 
@@ -62,5 +62,5 @@ $\frac{2}{3}$ cevabı sunucunun kuralını kullanır: sunucu arabanın yerini bi
 ::: check chk:bay-causes
 1. @ex:bay-phones örneğinde bir telefon arızalı değil. Telefonun 3 numaralı fabrikadan gelme olasılığını bulun.
 2. Üç kutuda madenî paralar var. 1 numaralı kutuda iki altın para, 2 numaralı kutuda bir altın ve bir gümüş para, 3 numaralı kutuda iki gümüş para var. Rastgele bir kutu seçiyor ve içinden rastgele bir para alıyorsunuz. Para altın. Kutudaki öbür paranın da altın olma olasılığını bulun.
-3. Üç kapı oyununu dört kapıyla oynayın: 1 numaralı kapıyı seçiyorsunuz ve bilen sunucu, 2, 3 ve 4 numaralı kapılardan arkasında keçi olan birini rastgele açıyor. Diyelim ki 4 numaralı kapıyı açtı. $P(C_1 \mid H)$ ve $P(C_2 \mid H)$ değerlerini bulun.
+3. Üç kapı oyununu dört kapıyla oynayın: 1 numaralı kapıyı seçiyorsunuz ve arabanın yerini bilen sunucu, 2, 3 ve 4 numaralı kapılardan arkasında keçi olan birini rastgele açıyor. Diyelim ki 4 numaralı kapıyı açtı. $P(C_1 \mid H)$ ve $P(C_2 \mid H)$ değerlerini bulun.
 :::

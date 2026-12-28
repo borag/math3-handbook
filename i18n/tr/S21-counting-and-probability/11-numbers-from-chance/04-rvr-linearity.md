@@ -11,13 +11,13 @@ $E(X)$ değerini tanımdan bulmak için $X$ değişkeninin bütün dağılımın
 ## Beklenen değerin doğrusallığı
 
 ::: theorem thm:rvr-linearity (Bir toplamın ortalaması)
-$X$ ve $Y$, aynı örnek uzay üzerinde iki rastgele değişken olsun. O zaman şu eşitlik vardır:
+$X$ ve $Y$, aynı örnek uzay üzerinde iki rastgele değişken olsun. O zaman şu eşitlik geçerlidir:
 $$ E(X + Y) = E(X) + E(Y). $$
 Daha genel olarak, aynı örnek uzay üzerindeki $X_1, \dots, X_n$ rastgele değişkenleri için $E(X_1 + X_2 + \dots + X_n) = E(X_1) + E(X_2) + \dots + E(X_n)$ olur.
 :::
 
 ::: proof
-@thm:rvr-outcomes gereğince şu eşitlik vardır:
+@thm:rvr-outcomes gereğince şu eşitlik geçerlidir:
 $$ E(X + Y) = \sum_{\omega} \big(X(\omega) + Y(\omega)\big)\, p(\omega) = \sum_{\omega} X(\omega)\, p(\omega) + \sum_{\omega} Y(\omega)\, p(\omega) = E(X) + E(Y). $$
 $n$ rastgele değişken için iki değişkenli kuralı $n - 1$ kez kullanın: $E(X_1 + \dots + X_n) = E(X_1 + \dots + X_{n-1}) + E(X_n)$ ve böyle sürdürün.
 :::

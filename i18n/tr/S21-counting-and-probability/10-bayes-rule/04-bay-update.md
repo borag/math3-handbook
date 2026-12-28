@@ -12,7 +12,7 @@ Nadir görülen bir hastalık için pozitif sonuç gören bir doktor çoğu zama
 
 İlk testten önce hastalık olasılığı temel orandı. İlk testten sonra bu olasılık $P(I \mid T)$ olur. İkinci test için bu yeni sayı temel oranın yerini alır. Kanıttan önceki olasılığa önsel olasılık, kanıttan sonraki olasılığa sonsal olasılık denir. Bir adımın sonsal olasılığı, sonraki adımın önsel olasılığıdır.
 
-Bu yöntem, iki sonucun hem hasta olan hem de sağlıklı olan her kişi için bağımsız olduğu durumda işler. Örneğin ikinci test farklı bir test olabilir ve farklı bir laboratuvarda yapılabilir. Bu kısımda bunu varsayarız.
+Bu yöntem, iki sonuç hem hastalar arasında hem de sağlıklılar arasında bağımsızsa işler. Örneğin ikinci test farklı bir test olabilir ve farklı bir laboratuvarda yapılabilir. Bu kısımda bunu varsayarız.
 
 ::: example ex:bay-second (İki pozitif sonuç)
 @ex:bay-table örneğindeki testi ele alın: duyarlılık $\%90$, özgüllük $\%95$. Bir pozitif sonuçtan sonra $P(I \mid T) = \frac{90}{585} = \frac{2}{13}$ olur. İkinci bir pozitif sonuçtan sonra olasılık şudur:
@@ -37,13 +37,13 @@ Duyarlılığı $\%90$, özgüllüğü $\%95$ ve temel oranı $\%1$ olan test i�
 ::: definition def:bay-odds (Bahis oranı) {lean="none: the school name for the quotient P(A) / P(A^c)"}
 $A$, $P(A) < 1$ olan bir olay olsun. $A$'nın **bahis oranı** şu sayıdır:
 $$ \frac{P(A)}{P(A^{c})} = \frac{P(A)}{1 - P(A)}. $$
-$\frac{a}{b}$ bahis oranını çoğu zaman “$a$'ya $b$” diye yazarız. Yanlış pozitif olasılığı $P(T \mid I^{c}) > 0$ olan bir test için, pozitif sonucun **olabilirlik oranı** $\frac{P(T \mid I)}{P(T \mid I^{c})}$ sayısıdır, yani duyarlılığın yanlış pozitif oranına bölümüdür.
+$\frac{a}{b}$ bahis oranını çoğu zaman “$a$'ya $b$” diye yazarız. Bu sayı, iddia sitelerinde yazan orandan farklıdır; orada oran, yatırılan 1 liraya karşılık ödenen paradır. Yanlış pozitif olasılığı $P(T \mid I^{c}) > 0$ olan bir test için, pozitif sonucun **olabilirlik oranı** $\frac{P(T \mid I)}{P(T \mid I^{c})}$ sayısıdır, yani duyarlılığın yanlış pozitif oranına bölümüdür.
 :::
 
 “$a$'ya $b$” bahis oranı, $\frac{a}{a + b}$ olasılığını verir. Örneğin $\frac{1}{4}$ olasılığı 1'e 3 bahis oranını verir, 2'ye 11 bahis oranı da $\frac{2}{13}$ olasılığını verir.
 
 ::: theorem thm:bay-odds (Bahis oranıyla Bayes kuralı) {lean="none: a quotient of two cases of Bayes' rule in a finite probability space"}
-$0 < P(I) < 1$, $P(T) > 0$ ve $P(T \mid I^{c}) > 0$ olsun. O zaman şu eşitlik vardır:
+$0 < P(I) < 1$, $P(T) > 0$ ve $P(T \mid I^{c}) > 0$ olsun. O zaman şu eşitlik geçerlidir:
 $$ \frac{P(I \mid T)}{P(I^{c} \mid T)} = \frac{P(T \mid I)}{P(T \mid I^{c})} \cdot \frac{P(I)}{P(I^{c})}. $$
 Sözle söylersek, sonuçtan sonraki bahis oranı, olabilirlik oranı çarpı sonuçtan önceki bahis oranıdır.
 :::

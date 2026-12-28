@@ -10,9 +10,9 @@ Bu kontrol kitabın dönüm noktasını sınar. Permütasyon ve kombinasyonla s�
 
 ## Sayma
 
-1. Bir parolada 6 karakter var. Her karakter, 26 küçük harften biri ya da 10 rakamdan biridir. Kaç parola vardır? Bunlardan kaçında hiç rakam yoktur? Kaçında en az bir rakam vardır?
+1. Bir parolada 6 karakter var. Her karakter, İngiliz alfabesinin 26 küçük harfinden biri ya da 10 rakamdan biridir. Kaç parola vardır? Bunlardan kaçında hiç rakam yoktur? Kaçında en az bir rakam vardır?
 2. 8 koşucu birinci, ikinci ve üçüncü sırayı kaç farklı biçimde alabilir? 6 kişi yuvarlak bir masaya, yalnızca masa çevresindeki sıra önemliyse, kaç farklı biçimde oturabilir?
-3. BANANA sözcüğünün altı harfinin hepsini kullanarak kaç farklı dizgi oluşturabilirsiniz?
+3. BANANA kelimesinin altı harfinin hepsini kullanarak kaç farklı dizgi oluşturabilirsiniz?
 4. 7 kadın ve 5 erkek arasından 4 kişilik bir kurul seçiliyor. Kaç kurul vardır? Bunlardan kaçında tam olarak 2 kadın vardır? Kaçında en az bir erkek vardır?
 5. Bir el, 52 kartlık bir desteden çekilen 5 karttır. Kaç elde tam olarak iki as vardır? Böyle bir elin olasılığını bulun.
 6. 10 özdeş şeker 4 çocuğa kaç farklı biçimde verilebilir? Her çocuk en az bir şeker alıyorsa kaç farklı biçimde verilebilir?
@@ -25,12 +25,12 @@ Bu kontrol kitabın dönüm noktasını sınar. Permütasyon ve kombinasyonla s�
 
 ## Tümleyenler ve içerme-dışlama
 
-10. 1'den 1000'e kadar olan sayılardan kaçı 3'e, 5'e ya da 7'ye bölünür?
+10. 1'den 1000'e kadar olan sayılardan kaçı 3'e, 5'e veya 7'ye bölünür?
 
 ## Olasılık
 
-11. İki adil zar atılıyor. Zarlardan en az biri 6 geldiğine göre, toplamın 8 olma olasılığını bulun.
+11. İki hilesiz zar atılıyor. Zarlardan en az biri 6 geldiğine göre, toplamın 8 olma olasılığını bulun.
 12. $A$ ve $B$ olayları bağımsızdır, $P(A) = 0.4$ ve $P(B) = 0.5$. $P(A \cap B)$ ve $P(A \cup B)$ değerlerini bulun. Olasılıkları 0.4 ve 0.5 olan iki ayrık olay bağımsız olabilir mi? Bir gerekçe verin.
 13. Bir hastalık, bir kasabadaki insanların $\%1$'ini etkiliyor. Bu hastalık için yapılan test, hasta insanların $\%90$'ında ve sağlıklı insanların $\%5$'inde pozitif çıkıyor. Kasabadan bir kişinin testi pozitif çıkıyor. Bu kişinin hasta olma olasılığını bulun.
-14. Adil bir madenî para 3 kez atılıyor ve $X$ tura sayısıdır. $X$'in dağılımını verin, $E(X)$ ve $\operatorname{Var}(X)$ değerlerini bulun. Adil bir zar 60 kez atılıyor. Beklenen altı sayısını bulun.
+14. Hilesiz bir madenî para 3 kez atılıyor ve $X$ tura sayısıdır. $X$'in dağılımını verin, $E(X)$ ve $\operatorname{Var}(X)$ değerlerini bulun. Hilesiz bir zar 60 kez atılıyor. Altı gelme sayısının beklenen değerini bulun.
 15. Bir testte 10 soru var, her sorunun 4 seçeneği ve tek bir doğru cevabı var. Bir öğrenci her cevabı rastgele tahmin ediyor. Tam olarak 3 doğru cevap olasılığını ve en az bir doğru cevap olasılığını bulun. Beklenen doğru cevap sayısını bulun.

@@ -15,7 +15,7 @@ Bir $X$ rastgele değişkeni 0, 1, 2 ve 3 değerlerini sırasıyla 0.1, 0.3, $p$
 :::
 
 ::: exercise exr:rvr-spinner {level=1}
-Bir çarkıfelek üç parçadan oluşuyor. Çark 1. parçada $\frac{1}{2}$ olasılıkla durur ve 1 öder, 2. parçada $\frac{1}{3}$ olasılıkla durur ve 3 öder, 3. parçada $\frac{1}{6}$ olasılıkla durur ve 12 öder. Beklenen kazancı bulun. Bir oyunun bedeli 4'tür. Bir oyuncunun oyun başına beklenen kârını bulun.
+Bir çark üç parçadan oluşuyor. Çark 1. parçada $\frac{1}{2}$ olasılıkla durur ve 1 lira öder, 2. parçada $\frac{1}{3}$ olasılıkla durur ve 3 lira öder, 3. parçada $\frac{1}{6}$ olasılıkla durur ve 12 lira öder. Beklenen kazancı bulun. Bir oyunun bedeli 4 liradır. Bir oyuncunun oyun başına beklenen kârını bulun.
 :::
 
 ::: exercise exr:rvr-scale {level=1}
@@ -35,11 +35,11 @@ Bir torbada 3 kırmızı ve 2 mavi bilye var. İlk bilye geri konmadan iki bilye
 :::
 
 ::: exercise exr:rvr-insurance {level=2}
-Bir şirket bir poliçeyi 50'ye satıyor. 0.02 olasılıkla poliçe sahibine 2000 ödüyor, aksi hâlde hiçbir şey ödemiyor. Şirketin bir poliçeden elde ettiği kârın ortalamasını ve standart sapmasını bulun. Şirket böyle 1000 poliçe satıyor ve ödemeler bağımsızdır. Toplam kârın ortalamasını ve standart sapmasını bulun.
+Bir şirket bir poliçeyi 5000 liraya satıyor. 0.02 olasılıkla poliçe sahibine 200 000 lira ödüyor, aksi hâlde hiçbir şey ödemiyor. Şirketin bir poliçeden elde ettiği kârın ortalamasını ve standart sapmasını bulun. Şirket böyle 1000 poliçe satıyor ve ödemeler bağımsızdır. Toplam kârın ortalamasını ve standart sapmasını bulun.
 :::
 
 ::: exercise exr:rvr-same-mean {level=2}
-A oyunu $\frac{1}{2}$ olasılıkla 10 öder. B oyunu $\frac{1}{20}$ olasılıkla 100 öder. Aksi hâlde her iki oyun da hiçbir şey ödemez. İki oyunun beklenen kazancının aynı olduğunu gösterin ve standart sapmalarını karşılaştırın.
+A oyunu $\frac{1}{2}$ olasılıkla 10 lira öder. B oyunu $\frac{1}{20}$ olasılıkla 100 lira öder. Aksi hâlde her iki oyun da hiçbir şey ödemez. İki oyunun beklenen kazancının aynı olduğunu gösterin ve standart sapmalarını karşılaştırın.
 :::
 
 ::: exercise exr:rvr-heads-pairs {level=2}

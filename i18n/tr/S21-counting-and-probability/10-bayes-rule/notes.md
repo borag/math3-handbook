@@ -12,13 +12,13 @@ Thomas Bayes 1702'de Londra'da doğdu ve 1761'de Tunbridge Wells'te öldü. Arka
 
 Pierre-Simon Laplace, olaylardan nedenlerin olasılığı olan aynı soruyu 1774 tarihli bir makalesinde ele aldı [@laplace1986]. 1812 tarihli Théorie analytique des probabilités adlı kitabında bu bölümün kuralı yer alır. Henri Poincaré ona Bayes'in adını çok daha sonra verdi [@oconnor1999la].
 
-@ex:bay-casscells örneğindeki soru 1978'de Harvard Tıp Fakültesi'ndeki 60 doktora ve tıp öğrencisine soruldu. 60 kişiden yalnızca 11'i doğru cevabı verdi, yani yaklaşık $\%2$. En yaygın cevap $\%95$ idi ve 27 kişi bu cevabı verdi [@casscells1978; @manrai2014]. 2014'te yayımlanan bir tekrar çalışması, aynı soruyu Boston yakınındaki bir hastanede 61 doktora ve öğrenciye sordu. Yalnızca 14 kişi doğru cevabı verdi ve 27 kişi yine $\%95$ cevabını verdi [@manrai2014].
+@ex:bay-casscells örneğindeki soru 1978'de Harvard Tıp Fakültesi'ndeki 60 doktora ve tıp öğrencisine soruldu. 60 kişiden yalnızca 11'i doğru cevabı, yani yaklaşık $\%2$'yi verdi. En yaygın cevap $\%95$ idi ve 27 kişi bu cevabı verdi [@casscells1978; @manrai2014]. 2014'te yayımlanan bir tekrar çalışması, aynı soruyu Boston yakınındaki bir hastanede 61 doktora ve öğrenciye sordu. Yalnızca 14 kişi doğru cevabı verdi ve 27 kişi yine $\%95$ cevabını verdi [@manrai2014].
 
 Steve Selvin, üç kapı problemini ve cevabını 1975'te The American Statistician dergisine yazdığı bir mektupta ortaya koydu [@selvin1975].
 
 ## Buradan nereye
 
-P1 Olasılık cildi, Bayes kuralını rastgele değişkenler için yeniden kullanır. İstatistikteki Bayesçi yöntemde önsel ve sonsal dağılımların her biri bir bütün dağılım olur ve her yeni veri, @sec:bay-update kısmındaki gibi bunları günceller. Bayes kuralı, istenmeyen e-posta süzgeçlerinden tıp testlerine kadar verilerden öğrenen pek çok yöntemin de temelidir.
+P1 Olasılık cildi, Bayes kuralını rastgele değişkenler için yeniden kullanır. İstatistikteki Bayesçi yöntemde önsel ve sonsal olasılıkların her biri bütün bir dağılım olur ve her yeni veri, @sec:bay-update kısmındaki gibi bunları günceller. Bayes kuralı, istenmeyen e-posta süzgeçlerinden tıp testlerine kadar verilerden öğrenen pek çok yöntemin de temelidir.
 
 ## Başka kitaplar
 

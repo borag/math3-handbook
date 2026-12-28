@@ -25,10 +25,10 @@ Testi her sayıma uygulayın.
 | --- | --- | --- | --- |
 | 5 karttan oluşan eller | aynı 5 kart, başka bir sırayla alınmış | evet | hayır |
 | 4 rakamlı şifreler | 1234 ve 4321 | hayır | evet |
-| 3 malzemeli pizzalar | jambon, zeytin, mantar ile mantar, jambon, zeytin | evet | hayır |
+| 3 malzemeli pizzalar | sucuk, zeytin, mantar ile mantar, sucuk, zeytin | evet | hayır |
 | 8 kişilik bir yarışta madalyalar | altın Ayşe'ye, gümüş Bo'ya ve bunun tersi | hayır | evet |
 | 12 oyuncudan 5 kişilik takımlar | aynı 5 oyuncu, başka bir sırayla sayılmış | evet | hayır |
-| 4 harfli kelimeler | STOP ve POTS | hayır | evet |
+| 4 harfli kelimeler | ELMA ve ALEM | hayır | evet |
 :::
 
 Test, nesneleri sorgular, onları seçme biçiminizi değil. Bir elin kartlarını birbiri ardına alabilirsiniz ama el, sonunda yine aynı kart kümesidir.
@@ -39,8 +39,8 @@ Altı kişi buluşuyor ve her kişi diğer her kişiyle bir kez el sıkışıyor
 Testi uygulayın. Ayşe'nin Bo ile el sıkışması, Bo'nun Ayşe ile el sıkışmasıyla aynıdır. Yani sıra önemli değildir. Önce listeleri sayın: ilk kişi için 6, ikinci kişi için 5 seçenek vardır. Bu, $6 \cdot 5 = 30$ liste verir. Her el sıkışma bunların içinde iki kez geçer, bu yüzden $\frac{30}{2} = 15$ el sıkışma vardır.
 :::
 
-::: pitfall pit:cmb-lock (Bir “kombinasyon kilidi”)
-3 sayılık bir şifreyle açılan kilide İngilizcede çoğu zaman “combination lock” (kombinasyon kilidi) denir. Ama 4, 17, 25 şifresi, 25, 17, 4 girerseniz kilidi açmaz. Sıra önemlidir, bu yüzden şifreler bu bölümdeki anlamıyla kombinasyon değil, listelerdir. Testi nesnelere uygulayın, ada güvenmeyin.
+::: pitfall pit:cmb-lock (Kilidin şifresi bir kombinasyon değildir)
+3 sayılık bir şifreyle açılan kilitlere bazen “kombinasyon kilidi” denir. Ama 4, 17, 25 şifresi, 25, 17, 4 girerseniz kilidi açmaz. Sıra önemlidir, bu yüzden şifreler bu bölümdeki anlamıyla kombinasyon değil, listelerdir. Testi nesnelere uygulayın, ada güvenmeyin.
 :::
 
 ::: check chk:cmb-order

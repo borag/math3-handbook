@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Üçgen, Pascal'dan çok daha eskidir. Yang Hui, 1261 tarihli *Xiangjie jiuzhang suanfa* adlı kitabında üçgeni altıncı satıra kadar verdi ve onu günümüze ulaşmayan Jia Xian'ın incelemesinden öğrendiğini yazdı [@oconnor2003yh]. Bağdat'ta el-Kerecî, binom katsayılarının, yan yatmış bir üçgene benzeyen bir tablosunu oluşturdu [@oconnor1999ka]. Zhu Shijie, 1303 tarihli *Siyuan yujian* adlı kitabında üçgeni sekizinci kuvvete kadar “eski yöntemin tablosu” olarak gösterdi [@oconnor2003z].
+Üçgen, Pascal'dan çok daha eskidir. Yang Hui, 1261 tarihli *Xiangjie jiuzhang suanfa* adlı kitabında üçgeni altıncı satıra kadar verdi ve onu Jia Xian'ın günümüze ulaşmayan incelemesinden öğrendiğini yazdı [@oconnor2003yh]. Bağdat'ta el-Kerecî, binom katsayılarının, yan yatmış bir üçgene benzeyen bir tablosunu oluşturdu [@oconnor1999ka]. Zhu Shijie, 1303 tarihli *Siyuan yujian* adlı kitabında üçgeni sekizinci kuvvete kadar “eski yöntemin tablosu” olarak gösterdi [@oconnor2003z].
 
 Pascal üçgeni inceleyen ilk kişi değildi ama onun *Aritmetik Üçgen Üzerine İnceleme* adlı eseri bu konudaki en önemli çalışmaydı. Wallis aracılığıyla, binom katsayıları üzerindeki çalışması Newton'u, kesir ya da negatif sayı olan kuvvetler için binom teoremine götürdü [@oconnor1996p]. Edwards incelemeyi 1654 yılına tarihler ve içindeki tümevarımla ispatlarla birlikte bütün hikâyeyi anlatır [@edwards2002].
 

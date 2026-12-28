@@ -67,7 +67,7 @@ Mai iki zarı 180 kez atıyor. 33 atışta toplam 7, 15 atışta toplam 12 geliy
 :::
 
 ::: exercise exr:tre-plates {level=2}
-Bir plaka, Türk alfabesinin 29 harfi arasından iki harf ve ardından üç rakamdan oluşuyor. Kaç plaka vardır?
+Bir plaka, Türk alfabesinin Ç, Ğ, İ, Ö, Ş ve Ü dışındaki 23 harfi arasından iki harf ve ardından üç rakamdan oluşuyor. Kaç plaka vardır?
 :::
 
 ::: exercise exr:tre-at-least-six {level=2}

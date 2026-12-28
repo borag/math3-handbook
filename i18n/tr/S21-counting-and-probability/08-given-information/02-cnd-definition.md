@@ -31,7 +31,7 @@ $$ P(A \mid B) = \frac{0.1}{0.4} = 0.25, \qquad P(B \mid A) = \frac{0.1}{0.5} = 
 ::: example ex:cnd-loaded (Hileli bir zar)
 @ex:eql-loaded içinde hileli bir zar, altıyı 0.25 olasılıkla, diğer her sayıyı 0.15 olasılıkla gösteriyordu. Sayının çift olduğunu öğreniyoruz. “Çift” olayının olasılığı $0.15 + 0.15 + 0.25 = 0.55$ olur, bu yüzden şunu buluruz:
 $$ P(\text{altı} \mid \text{çift}) = \frac{P(\text{altı})}{P(\text{çift})} = \frac{0.25}{0.55} = \frac{5}{11} \approx 0.45. $$
-Burada çıktıları sayamayız, çünkü eş olasılıklı değildir. Tanım yine de işe yarar. Adil bir zar için cevap $\frac{1}{3}$ olurdu.
+Burada çıktıları sayamayız, çünkü eş olasılıklı değildir. Tanım yine de işe yarar. Hilesiz bir zar için cevap $\frac{1}{3}$ olurdu.
 :::
 
 ## Koşullu olasılıklar kurallara uyar
@@ -49,7 +49,7 @@ $P(B) > 0$ olsun. O zaman:
 ::: proof
 (1) $A \cap B$ olayı $B$'nin bir alt kümesidir, bu yüzden $0 \le P(A \cap B) \le P(B)$ olur. $P(B)$'ye bölün. Ayrıca $P(B \mid B) = \frac{P(B)}{P(B)} = 1$.
 
-(2) $A_1 \cap B$ ve $A_2 \cap B$ olayları ayrıktır ve birleşimleri $(A_1 \cup A_2) \cap B$'dir. Toplama kuralına göre şu eşitlik vardır:
+(2) $A_1 \cap B$ ve $A_2 \cap B$ olayları ayrıktır ve birleşimleri $(A_1 \cup A_2) \cap B$'dir. Toplama kuralına göre şu eşitlik geçerlidir:
 $$ P((A_1 \cup A_2) \cap B) = P(A_1 \cap B) + P(A_2 \cap B). $$
 $P(B)$'ye bölün.
 
@@ -58,7 +58,7 @@ $P(B)$'ye bölün.
 
 Demek ki haberden sonra olasılığın bütün kuralları geçerlidir, yeter ki her olasılığın koşulu aynı olsun. Örneğin @ex:cnd-revision içinde kursa katılan bir öğrencinin kalma olasılığı $1 - 0.9 = 0.1$ olur ve gerçekten de $\frac{8}{80} = 0.1$ olur.
 
-::: example ex:cnd-two-sixes (Sayılar farklı verildiğinde en az bir altı)
+::: example ex:cnd-two-sixes (Sayıların farklı olduğu bilindiğinde en az bir altı)
 İki zar atılıyor ve zarların farklı sayılar gösterdiğini öğreniyoruz. En az bir altı gelme olasılığını bulun.
 
 $B$ koşulunun $36 - 6 = 30$ çıktısı vardır. “Hiç altı yok” olayının $5 \cdot 5 = 25$ çıktısı vardır ve bunların 5'inde iki zar aynıdır, bu yüzden $|\text{hiç altı yok} \cap B| = 20$ olur. $B$ verildiğinde tümleyen kuralına göre şunu buluruz:
@@ -76,13 +76,13 @@ Koşullu olasılıktaki hataların çoğu dil hatasıdır. Aşağıdaki söz öb
 
 @ex:cnd-revision içinde “kursa katılan öğrenciler içinde geçenlerin oranı” $P(\text{geçti} \mid \text{kurs}) = 0.9$'dur. “Kursa katılıp geçen öğrencilerin oranı” ise $P(\text{geçti} \cap \text{kurs}) = \frac{72}{200} = 0.36$'dır. Birincinin bütünü kursun 80 öğrencisidir. İkincinin bütünü 200 öğrencinin hepsidir.
 
-::: pitfall pit:cnd-and-given (Verildiğinde, ve demek değildir)
+::: pitfall pit:cnd-and-given (“$B$ bilindiğinde $A$” ile “$A$ ve $B$” aynı şey değildir)
 $P(A \mid B)$ ve $P(A \cap B)$ farklı sayılardır. Birincisi $P(B)$'ye böler, bu yüzden ikincisinden az değildir: $P(A \cap B) = P(B) \cdot P(A \mid B) \le P(A \mid B)$. Hesaplamadan önce sorun: bütün nedir? Bütün $B$ grubuysa olasılık koşulludur. Bütün herkesse bu, kesişimin olasılığıdır.
 :::
 
 ::: check chk:cnd-definition
 1. İki olay için $P(A) = 0.6$, $P(B) = 0.5$ ve $P(A \cap B) = 0.2$ olsun. $P(A \mid B)$ ve $P(B \mid A)$ değerlerini bulun.
-2. @ex:cnd-revision örneğini kullanarak $P(\text{kaldı} \mid \text{kurs yok})$ ve $P(\text{kurs yok} \mid \text{kaldı})$ değerlerini bulun.
-3. Bir çarkıfelek 1'i 0.5, 2'yi 0.2, 3'ü 0.2 ve 4'ü 0.1 olasılıkla gösteriyor. $P(1 \mid \text{tek})$ değerini bulun.
+2. @ex:cnd-revision örneğini kullanarak $P(\text{kaldı} \mid \text{kursa gitmedi})$ ve $P(\text{kursa gitmedi} \mid \text{kaldı})$ değerlerini bulun.
+3. Bir çark 1'i 0.5, 2'yi 0.2, 3'ü 0.2 ve 4'ü 0.1 olasılıkla gösteriyor. $P(1 \mid \text{tek})$ değerini bulun.
 4. $P(B) = 0$ olduğunda $P(A \mid B)$ neden anlamsızdır?
 :::

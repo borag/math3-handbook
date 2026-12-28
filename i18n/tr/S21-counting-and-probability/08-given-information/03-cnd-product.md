@@ -13,7 +13,7 @@ Bir desteden iki kart geri koymadan çekiliyor. İkisinin de as olma olasılığ
 $P(B \mid A)$ tanımının iki tarafını $P(A)$ ile çarpın.
 
 ::: theorem thm:cnd-product (Çarpma kuralı)
-$P(A) > 0$ olan $A$ ve $B$ olayları için şu eşitlik vardır:
+$P(A) > 0$ olan $A$ ve $B$ olayları için şu eşitlik geçerlidir:
 $$ P(A \cap B) = P(A) \cdot P(B \mid A). $$
 :::
 
@@ -32,7 +32,7 @@ S13'teki @ex:tre-no-multiply örneğinde, 2 kırmızı ve 1 mavi pul olan bir to
 Ağaç şeması, çarpma kuralını çizer. İlk aşamanın her dalı kendi sonucunun olasılığını taşır. İkinci aşamanın her dalı bir koşullu olasılık taşır: sonucunun, ona götüren dal bilindiğinde olasılığı. Bir yolun olasılığı, dallarındaki sayıların çarpımıdır.
 
 ::: example ex:cnd-bag (Bir torbadan iki pul)
-Bir torbada 5 kırmızı ve 3 mavi pul var. Geri koymadan ikisi çekiliyor. @fig:cnd-tree ağacı gösteriyor.
+Bir torbada 5 kırmızı ve 3 mavi pul var. R kırmızı pulu, B mavi pulu gösterir. Geri koymadan ikisi çekiliyor. @fig:cnd-tree ağacı gösteriyor.
 
 Bir kırmızı puldan sonra 4 kırmızı ve 3 mavi kalır, bu yüzden dallar $\frac{4}{7}$ ve $\frac{3}{7}$ taşır. Bir mavi puldan sonra 5 kırmızı ve 2 mavi kalır, bu yüzden dallar $\frac{5}{7}$ ve $\frac{2}{7}$ taşır. Dört yol şunu verir:
 $$ P(\mathrm{RR}) = \frac{5}{8} \cdot \frac{4}{7} = \frac{20}{56}, \quad P(\mathrm{RB}) = \frac{5}{8} \cdot \frac{3}{7} = \frac{15}{56}, \quad P(\mathrm{BR}) = \frac{3}{8} \cdot \frac{5}{7} = \frac{15}{56}, \quad P(\mathrm{BB}) = \frac{3}{8} \cdot \frac{2}{7} = \frac{6}{56}. $$
@@ -43,11 +43,11 @@ Dört yol ayrıktır ve bütün durumları kapsar. Gerçekten de $20 + 15 + 15 +
 5 kırmızı ve 3 mavi puldan geri koymadan yapılan iki çekilişin ağacı. İkinci aşamanın dalları koşullu olasılıkları taşır: bir kırmızı puldan sonra kalan 7 pulun 4'ü kırmızıdır. Yaprakların çarpımları $\frac{20}{56}$, $\frac{15}{56}$, $\frac{15}{56}$ ve $\frac{6}{56}$'dır.
 :::
 
-Bazı sorular iki ya da daha fazla yol ister. “Her renkten bir pul” RB ya da BR olayıdır, bu yüzden olasılığı $\frac{15}{56} + \frac{15}{56} = \frac{30}{56} = \frac{15}{28}$ olur. “İkinci pul kırmızı” RR ya da BR olayıdır, bu yüzden olasılığı $\frac{20}{56} + \frac{15}{56} = \frac{35}{56} = \frac{5}{8}$ olur. Bu, ilk pulun kırmızı olma olasılığıyla aynıdır. @ex:eql-second-card, aynı olguyu bir destenin ikinci kartı için simetriyle bulmuştu.
+Bazı sorular iki ya da daha fazla yol ister. “Her renkten bir pul” RB ya da BR olayıdır, bu yüzden olasılığı $\frac{15}{56} + \frac{15}{56} = \frac{30}{56} = \frac{15}{28}$ olur. “İkinci pul kırmızı” RR ya da BR olayıdır, bu yüzden olasılığı $\frac{20}{56} + \frac{15}{56} = \frac{35}{56} = \frac{5}{8}$ olur. Bu, ilk pulun kırmızı olma olasılığıyla aynıdır. @ex:eql-second-card, aynı sonucu bir destenin ikinci kartı için simetriyle bulmuştu.
 
 ## Üç ya da daha fazla olay
 
-Kuralı iki kez kullanın. $P(A \cap B) > 0$ olan üç olay için şu eşitlik vardır:
+Kuralı iki kez kullanın. $P(A \cap B) > 0$ olan üç olay için şu eşitlik geçerlidir:
 $$ P(A \cap B \cap C) = P(A \cap B) \cdot P(C \mid A \cap B) = P(A) \cdot P(B \mid A) \cdot P(C \mid A \cap B). $$
 Her çarpanın koşulu, kendinden önceki bütün olaylardır. Aynısı her sayıda olay için geçerlidir ve @exr:cnd-chain bunu ispatlar.
 

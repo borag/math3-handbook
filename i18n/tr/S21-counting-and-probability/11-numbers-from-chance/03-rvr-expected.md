@@ -24,16 +24,16 @@ $$ E(X) = 0 \cdot \frac{1}{16} + 1 \cdot \frac{4}{16} + 2 \cdot \frac{6}{16} + 3
 
 ## Denge noktası
 
-Sütun grafiğini, ağırlıkları olan ince bir tahta gibi düşünün: $x_i$ yerinde $P(X = x_i)$ kadar bir ağırlık var. Tahta, $E(X)$ altındaki bir noktada dengelenir. Grafik bir $c$ değerine göre simetrikse, tahta $c$'de dengelenir. Örneğin iki zarın toplamının grafiği 7'ye göre simetriktir, bu yüzden $E(S) = 7$ olur. $c - d$ ve $c + d$ değerlerinin olasılığı aynıdır ve bu olasılıkla çarpımları toplanınca bu olasılığın $2c$ katı çıkar.
+Sütun grafiğini, ağırlıkları olan ince bir tahta gibi düşünün: $x_i$ yerinde $P(X = x_i)$ kadar bir ağırlık var. Tahta, tam $E(X)$ noktasından desteklenirse dengede kalır. Grafik bir $c$ değerine göre simetrikse, tahta $c$'de dengelenir. Örneğin iki zarın toplamının grafiği 7'ye göre simetriktir, bu yüzden $E(S) = 7$ olur. $c - d$ ve $c + d$ değerlerinin olasılığı aynıdır ve bu olasılıkla çarpımları toplanınca bu olasılığın $2c$ katı çıkar.
 
 ::: example ex:rvr-max-mean (Büyük olan sayı)
 İki zardaki büyük olan sayı $M$ için @ex:rvr-max, $P(M = m) = \frac{2m - 1}{36}$ değerini verir. Buradan şu sonuç çıkar:
 $$ E(M) = \frac{1 \cdot 1 + 2 \cdot 3 + 3 \cdot 5 + 4 \cdot 7 + 5 \cdot 9 + 6 \cdot 11}{36} = \frac{161}{36} \approx 4.47. $$
-Grafik sağa yatıktır ve denge noktası orta değer olan 3.5'in sağındadır. @fig:rvr-balance bunu gösterir.
+Sağdaki sütunlar daha uzundur, bu yüzden denge noktası orta değer olan 3.5'in sağındadır. @fig:rvr-balance bunu gösterir.
 :::
 
 ::: figure fig:rvr-balance {fig=s21-rvr-balance width=0.8}
-İki zardaki büyük olan sayı $M$'nin dağılımı, bir tahta üzerindeki ağırlıklar olarak. Tahta, $E(M) = \frac{161}{36} \approx 4.47$ altındaki üçgen üzerinde dengelenir.
+İki zardaki büyük olan sayı $M$'nin dağılımı, bir tahta üzerindeki ağırlıklar olarak. Tahta, $E(M) = \frac{161}{36} \approx 4.47$ noktasına konan üçgenin üzerinde dengede kalır.
 :::
 
 ## Çıktılar üzerinden bir toplam
@@ -41,18 +41,18 @@ Grafik sağa yatıktır ve denge noktası orta değer olan 3.5'in sağındadır.
 Dağılım tablosu olmadan, çıktılar üzerinden de toplayabiliriz. İspatlarda bu biçimi kullanırız.
 
 ::: theorem thm:rvr-outcomes (Çıktılar üzerinden beklenen değer)
-Örnek uzayı $\Omega$ ve çıktıların olasılıkları $p(\omega)$ olan bir olasılık modelinde şu eşitlik vardır:
+Örnek uzayı $\Omega$ ve çıktıların olasılıkları $p(\omega)$ olan bir olasılık modelinde şu eşitlik geçerlidir:
 $$ E(X) = \sum_{\omega \in \Omega} X(\omega)\, p(\omega). $$
 :::
 
 ::: proof
-Çıktıları $X$'in değerine göre sıralayın. $X(\omega) = x_i$ olan çıktılar $\{X = x_i\}$ olayını oluşturur. Bunların toplamdaki terimleri $x_i p(\omega)$'dır ve toplamları $x_i P(X = x_i)$ eder. Her çıktı bu gruplardan tek birindedir, bu yüzden bütün çıktılar üzerindeki toplam $x_1 P(X = x_1) + \dots + x_k P(X = x_k) = E(X)$ olur.
+Çıktıları $X$'in değerine göre gruplara ayırın. $X(\omega) = x_i$ olan çıktılar $\{X = x_i\}$ olayını oluşturur. Bunların toplamdaki terimleri $x_i p(\omega)$'dır ve toplamları $x_i P(X = x_i)$ eder. Her çıktı bu gruplardan tek birindedir, bu yüzden bütün çıktılar üzerindeki toplam $x_1 P(X = x_1) + \dots + x_k P(X = x_k) = E(X)$ olur.
 :::
 
 İki zarın toplamı için teorem, 36 çift üzerinden $E(S) = \frac{1}{36} \sum (r + b)$ değerini verir. 1'den 6'ya kadar her sayı 6 çiftin birinci sayısı ve 6 çiftin ikinci sayısıdır, bu yüzden toplam $12 \cdot 21 = 252$ olur ve $E(S) = \frac{252}{36} = 7$ bulunur.
 
 ::: proposition prop:rvr-linear (Ölçek değişimi)
-Her $X$ rastgele değişkeni ve her $a$ ile $b$ sayısı için şu eşitlik vardır:
+Her $X$ rastgele değişkeni ve her $a$ ile $b$ sayısı için şu eşitlik geçerlidir:
 $$ E(aX + b) = aE(X) + b. $$
 :::
 
@@ -61,7 +61,7 @@ $$ E(aX + b) = aE(X) + b. $$
 :::
 
 ::: example ex:rvr-game-mean (Adil oyun)
-@ex:rvr-game örneğinde $W$ kazancı $\frac{6}{36} = \frac{1}{6}$ olasılıkla 10, aksi hâlde 0'dır. Bu yüzden $E(W) = \frac{10}{6} = \frac{5}{3}$ olur ve $G = W - 3$ kârı için $E(G) = \frac{5}{3} - 3 = -\frac{4}{3}$ bulunur. Bir oyuncu ortalama olarak oyun başına yaklaşık 1.33 kaybeder ve tezgâh bunu kazanır. Adil fiyat $\frac{5}{3} \approx 1.67$'dir, yani $E(G) = 0$ yapan fiyattır.
+@ex:rvr-game örneğinde $W$ kazancı $\frac{6}{36} = \frac{1}{6}$ olasılıkla 10, aksi hâlde 0'dır. Bu yüzden $E(W) = \frac{10}{6} = \frac{5}{3}$ olur ve $G = W - 3$ kârı için $E(G) = \frac{5}{3} - 3 = -\frac{4}{3}$ bulunur. Bir oyuncu ortalama olarak oyun başına yaklaşık 1.33 lira kaybeder ve tezgâh bunu kazanır. Adil fiyat $\frac{5}{3} \approx 1.67$ liradır, yani $E(G) = 0$ yapan fiyattır.
 :::
 
 ::: pitfall pit:rvr-square (Karenin ortalaması)
@@ -71,8 +71,8 @@ $$ E(X^2) = \frac{1 + 4 + 9 + 16 + 25 + 36}{6} = \frac{91}{6} \approx 15.17. $$
 :::
 
 ::: check chk:rvr-expected
-1. @chk:rvr-distribution kutusunun 1. maddesindeki tablonuzu kullanarak bir zarın iki atışındaki beklenen altı sayısını bulun.
+1. @chk:rvr-distribution kutusunun 1. maddesindeki tablonuzu kullanarak bir zarın iki atışında altı gelme sayısının beklenen değerini bulun.
 2. Bir rastgele değişken $-2$, 0 ve 5 değerlerini sırasıyla 0.5, 0.3 ve 0.2 olasılıklarıyla alıyor. $E(X)$ ve $E(4X - 1)$ değerlerini bulun.
-3. Bir bilet 2 tutuyor. 0.01 olasılıkla 100, 0.05 olasılıkla 10 kazandırıyor, aksi hâlde hiçbir şey kazandırmıyor. Bir biletin beklenen kazancını bulun.
+3. Bir bilet 2 lira. 0.01 olasılıkla 100 lira, 0.05 olasılıkla 10 lira kazandırıyor, aksi hâlde hiçbir şey kazandırmıyor. Bir biletin beklenen kârını bulun.
 4. İki karttaki as sayısı $A$ için (@ex:rvr-aces) $E(A)$ değerini bulun ve kesri sadeleştirin.
 :::

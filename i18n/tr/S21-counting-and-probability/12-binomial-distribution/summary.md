@@ -11,9 +11,9 @@ reviewed_by: ""
 3. Başarı sayısı $X$, $\operatorname{Bin}(n, p)$ binom dağılımına sahiptir: $k = 0, \dots, n$ için $P(X = k) = \binom{n}{k} p^k q^{n-k}$. $\binom{n}{k}$ katsayısı, $k$ başarı içeren dizileri sayar.
 4. Binom teoremine göre olasılıklar $(q + p)^n = 1$ ifadesinin terimleridir, bu yüzden toplamları 1 eder.
 5. Yan yana iki sütunun oranı $\frac{P(X = k + 1)}{P(X = k)} = \frac{n - k}{k + 1} \cdot \frac{p}{q}$ olur. Sütunlar önce yükselir, sonra alçalır. En olası değer $\lfloor (n + 1)p \rfloor$ sayısıdır. $(n + 1)p$ bir doğal sayı olduğunda en olası iki değer vardır.
-6. $\operatorname{Bin}(n, \frac{1}{2})$ grafiği simetriktir. $\operatorname{Bin}(n, q)$ grafiği, $\operatorname{Bin}(n, p)$ grafiğinin ayna görüntüsüdür.
+6. $\operatorname{Bin}(n, \frac{1}{2})$ grafiği simetriktir. $\operatorname{Bin}(n, q)$ grafiği, $\operatorname{Bin}(n, p)$ grafiğinin simetriğidir.
 7. $n$ bağımsız gösterge değişkeninin toplamı olarak $X$ için $E(X) = np$, $\operatorname{Var}(X) = np(1 - p)$ ve $\sigma = \sqrt{np(1 - p)}$ olur. $\frac{X}{n}$ oranının ortalaması $p$, standart sapması $\sqrt{\frac{p(1 - p)}{n}}$ olur ve bu sapma $n$ büyüdükçe küçülür.
-8. “Madenî para adil” gibi bir iddiayı değerlendirmek için, iddia doğruyken, ortalamaya uzaklığı en az gözlenen sonucunki kadar olan bir sonucun olasılığını hesaplayın. Küçük bir olasılık, iddiadan kuşku duymak için bir neden verir. Bu, iddianın doğru olma olasılığı değildir.
+8. “Madenî para hilesiz” gibi bir iddiayı değerlendirmek için, iddia doğruyken, ortalamaya uzaklığı en az gözlenen sonucunki kadar olan bir sonucun olasılığını hesaplayın. Küçük bir olasılık, iddiadan kuşku duymak için bir neden verir. Bu, iddianın doğru olma olasılığı değildir.
 
 ## Semboller
 

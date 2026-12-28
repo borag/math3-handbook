@@ -17,7 +17,7 @@ reviewed_by: ""
 
 ::: answer chk:cnd-definition
 1. $P(A \mid B) = \frac{0.2}{0.5} = 0.4$ ve $P(B \mid A) = \frac{0.2}{0.6} = \frac{1}{3}$.
-2. $P(\text{kaldı} \mid \text{kurs yok}) = \frac{72}{120} = 0.6$ ve $P(\text{kurs yok} \mid \text{kaldı}) = \frac{72}{80} = 0.9$.
+2. $P(\text{kaldı} \mid \text{kursa gitmedi}) = \frac{72}{120} = 0.6$ ve $P(\text{kursa gitmedi} \mid \text{kaldı}) = \frac{72}{80} = 0.9$.
 3. $P(\text{tek}) = 0.5 + 0.2 = 0.7$, bu yüzden $P(1 \mid \text{tek}) = \frac{0.5}{0.7} = \frac{5}{7}$.
 4. Tanım $P(B)$'ye böler ve 0'a bölemeyiz. Ayrıca olasılığı 0 olan bir olayın gerçekleştiği haberini de alamayız.
 :::
@@ -40,7 +40,7 @@ reviewed_by: ""
 1. $P(\text{erkek} \mid \text{futbol}) = \frac{8}{12} = \frac{2}{3}$ ve $P(\text{futbol} \mid \text{erkek}) = \frac{8}{15}$.
 2. $P(B \mid A) = \frac{0.3 \cdot 0.5}{0.2} = 0.75$.
 3. $\frac{0.010}{0.029} \approx 0.34$.
-4. Hemen her köpeğin dört bacağı vardır, bu yüzden birincisi 1'e yakındır. Dört bacaklı hayvanların çoğu köpek değildir, bu yüzden ikincisi küçüktür. İki sayı aynı kesişimi köpeklere ve dört bacaklı hayvanlara böler.
+4. Hemen her köpeğin dört bacağı vardır, bu yüzden birincisi 1'e yakındır. Dört bacaklı hayvanların çoğu köpek değildir, bu yüzden ikincisi küçüktür. İki kesrin payı aynıdır; paydaları köpeklerin sayısı ve dört bacaklı hayvanların sayısıdır.
 :::
 
 ## Alıştırmalar
@@ -92,7 +92,7 @@ Hepsi mavi: $\frac{6}{10} \cdot \frac{5}{9} \cdot \frac{4}{8} = \frac{1}{6}$. Sa
 :::
 
 ::: solution exr:cnd-firm-back
-$P(\text{firma } 2 \mid \text{kusurlu}) = \frac{0.012}{0.019} = \frac{12}{19} \approx 0.63$. 2. firma ampullerin $\%30$'unu satar ama kusurluların yaklaşık $\%63$'ünü üretir, çünkü ampulleri dört kat daha sık bozulur.
+$P(\text{firma } 2 \mid \text{kusurlu}) = \frac{0.012}{0.019} = \frac{12}{19} \approx 0.63$. 2. firma ampullerin $\%30$'unu satar ama kusurluların yaklaşık $\%63$'ünü üretir, çünkü onun ampulleri arasında kusurlu oranı, 1. firmanınkinin 4 katıdır.
 :::
 
 ::: solution exr:cnd-raise
@@ -112,7 +112,7 @@ Her okulun genel geçme oranını, iki dersin oranlarının ağırlıklı ortala
 :::
 
 ::: solution exr:cnd-simpson
-A okulunda geçme oranları $\%80$ ve $\%50$, B okulunda $\%85$ ve $\%60$ olur, bu yüzden B her derste daha iyidir. Genel olarak A $\frac{90}{120} = 75\%$, B ise $\frac{77}{120} \approx 64\%$ ile geçer. Bir okuldan rastgele bir öğrenci seçin. Toplam olasılık kuralına göre geçme oranı şudur:
+A okulunda geçme oranları $\%80$ ve $\%50$, B okulunda $\%85$ ve $\%60$ olur, bu yüzden B her derste daha iyidir. Genel olarak A $\frac{90}{120} = \%75$, B ise $\frac{77}{120} \approx \%64$ ile geçer. Bir okuldan rastgele bir öğrenci seçin. Toplam olasılık kuralına göre geçme oranı şudur:
 $$ P(\text{temel}) \cdot P(\text{geçti} \mid \text{temel}) + P(\text{ileri}) \cdot P(\text{geçti} \mid \text{ileri}). $$
 A okulunda ağırlıklar $\frac{100}{120}$ ve $\frac{20}{120}$'dir, bu yüzden öğrencilerinin çoğu kolay derstedir. B okulunda ağırlıklar $\frac{20}{120}$ ve $\frac{100}{120}$ olur, bu yüzden çoğu zor derstedir. B'nin genel oranı ileri ders oranına, yani $\%60$'a yakındır; A'nınki ise temel ders oranına, yani $\%80$'e yakındır. Genel oranların karşılaştırılması derslerin farklı karışımını gizler.
 :::

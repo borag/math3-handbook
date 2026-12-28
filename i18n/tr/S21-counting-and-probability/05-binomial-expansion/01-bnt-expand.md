@@ -20,13 +20,13 @@ Terimlerin önündeki sayılar önce 1, 2, 1, sonra 1, 3, 3, 1, sonra 1, 4, 6, 4
 
 $(a + b)^3$ ifadesini üç parantezin çarpımı olarak yazın: $(a + b)(a + b)(a + b)$. Bunu açmak için birinci parantezden bir harf, ikinciden bir harf, üçüncüden bir harf alırız ve üç harfi çarparız. Bunu olası bütün yollarla yaparız ve bütün çarpımları toplarız.
 
-Harfleri almanın her yolu, a ve b harflerinden oluşan üç harfli bir dizgidir. Örneğin $aba$ dizgisi birinci parantezden $a$, ikinciden $b$, üçüncüden $a$ alır ve $a \cdot b \cdot a = a^2 b$ çarpımını verir. @fig:bnt-tree bütün dizgileri bir ağaç olarak gösteriyor. Çarpma yoluyla sayma ilkesine göre $2 \cdot 2 \cdot 2 = 8$ dizgi vardır. Yani terimleri toplamadan önce $(a + b)^3$, 8 çarpımın toplamıdır.
+Harfleri almanın her yolu, a ve b harflerinden oluşan üç harfli bir dizgidir. Örneğin $aba$ dizgisi birinci parantezden $a$, ikinciden $b$, üçüncüden $a$ alır ve $a \cdot b \cdot a = a^2 b$ çarpımını verir. @fig:bnt-tree bütün dizgileri bir ağaç olarak gösteriyor. Çarpma yoluyla sayma ilkesine göre $2 \cdot 2 \cdot 2 = 8$ dizgi vardır. Yani benzer terimler birleştirilmeden önce $(a + b)^3$, 8 çarpımın toplamıdır.
 
 ::: figure fig:bnt-tree {fig=s21-bnt-tree width=0.8}
 $(a + b)(a + b)(a + b)$ için seçim ağacı. Ağaç her parantezde $a$ ya da $b$ alır. 8 uç, 8 dizgidir ve her dizgi bir çarpım verir. Bir dizgi $a^3$, üç dizgi $a^2 b$, üç dizgi $ab^2$ ve bir dizgi $b^3$ verir.
 :::
 
-Şimdi terimleri toplayın. Bir dizginin çarpımı yalnızca dizgide kaç tane $b$ harfi olduğuna bağlıdır. $aab$, $aba$ ve $baa$ dizgilerinde bir tane $b$ harfi vardır ve üçü de $a^2 b$ verir. Yani $a^2 b$ teriminin katsayısı 3'tür. Bu sayı, tam olarak bir tane $b$ içeren dizgilerin sayısıdır. Aynı biçimde $ab^2$ teriminin katsayısı, tam olarak iki tane $b$ harfi içeren dizgilerin sayısıdır ve bu da 3'tür.
+Şimdi benzer terimleri birleştirin. Bir dizginin çarpımı yalnızca dizgide kaç tane $b$ harfi olduğuna bağlıdır. $aab$, $aba$ ve $baa$ dizgilerinde bir tane $b$ harfi vardır ve üçü de $a^2 b$ verir. Yani $a^2 b$ teriminin katsayısı 3'tür. Bu sayı, tam olarak bir tane $b$ içeren dizgilerin sayısıdır. Aynı biçimde $ab^2$ teriminin katsayısı, tam olarak iki tane $b$ harfi içeren dizgilerin sayısıdır ve bu da 3'tür.
 
 ::: proposition prop:bnt-strings ($(a + b)^n$ içindeki çarpımlar)
 $n \ge 1$ olsun. $(a + b)^n$ ifadesini $n$ parantezin çarpımı olarak açın ve terimleri henüz toplamayın. O zaman a ve b harflerinden oluşan $n$ harfli her dizgi için bir çarpım vardır, yani $2^n$ çarpım vardır. $k$ tane b ve $n - k$ tane a harfi olan bir dizginin çarpımı $a^{n-k} b^k$'dir. Bu yüzden $(a + b)^n$ içinde $a^{n-k} b^k$ teriminin katsayısı, uzunluğu $n$ olan ve tam olarak $k$ tane b harfi içeren dizgilerin sayısıdır.

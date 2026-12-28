@@ -19,11 +19,11 @@ On iki at yarışıyor. Beraberlik yoksa birincilik, ikincilik ve üçüncülük
 :::
 
 ::: exercise exr:pmn-triangle {level=1}
-TRIANGLE kelimesindeki harflerin kümesinin kaç sıralaması vardır? Bunlardan kaçı T ile başlar?
+KOMŞULAR kelimesindeki harflerin kümesinin kaç sıralaması vardır? Bunlardan kaçı K ile başlar?
 :::
 
 ::: exercise exr:pmn-statistics {level=1}
-STATISTICS kelimesinin kaç farklı sıralaması vardır?
+İSTATİSTİK kelimesinin kaç farklı sıralaması vardır?
 :::
 
 ::: exercise exr:pmn-round {level=1}
@@ -39,7 +39,7 @@ Beş erkek ve üç kız bir sıraya giriyor. Hiçbir iki kız yan yana durmuyors
 :::
 
 ::: exercise exr:pmn-even {level=2}
-1 ile 7 arasındaki rakamlardan, rakamları birbirinden farklı kaç dört basamaklı sayı yazabilirsiniz? Bunlardan kaçı çifttir?
+1, 2, 3, 4, 5, 6, 7 rakamlarından, rakamları birbirinden farklı kaç dört basamaklı sayı yazabilirsiniz? Bunlardan kaçı çifttir?
 :::
 
 ::: exercise exr:pmn-solve {level=2}

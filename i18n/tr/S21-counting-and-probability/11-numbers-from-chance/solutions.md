@@ -18,14 +18,14 @@ reviewed_by: ""
 ::: answer chk:rvr-distribution
 1. Hiç altı gelmemesi 36 çıktının $5 \cdot 5 = 25$'inde, iki altı gelmesi 1 çıktıda, bir altı gelmesi de geri kalan $36 - 25 - 1 = 10$ çıktıda olur. Böylece $P(N = 0) = \frac{25}{36}$, $P(N = 1) = \frac{10}{36}$ ve $P(N = 2) = \frac{1}{36}$ ve $25 + 10 + 1 = 36$.
 2. $p = 1 - 0.1 - 0.3 - 0.4 = 0.2$ ve $P(X \ge 2) = 0.3 + 0.4 + 0.2 = 0.9$.
-3. 2 ile 12 arasındaki asal sayılar 2, 3, 5, 7 ve 11'dir. Bu yüzden olasılık $\frac{1 + 2 + 4 + 6 + 2}{36} = \frac{15}{36} = \frac{5}{12}$ olur.
+3. 2'den 12'ye kadar olan asal sayılar 2, 3, 5, 7 ve 11'dir. Bu yüzden olasılık $\frac{1 + 2 + 4 + 6 + 2}{36} = \frac{15}{36} = \frac{5}{12}$ olur.
 4. $L \ge m$ olması iki sayının da en az $m$ olduğunu söyler, bu yüzden $P(L \ge m) = \frac{(7 - m)^2}{36}$. O zaman $P(L = m) = \frac{(7 - m)^2 - (6 - m)^2}{36} = \frac{13 - 2m}{36}$: olasılıklar $\frac{11}{36}, \frac{9}{36}, \frac{7}{36}, \frac{5}{36}, \frac{3}{36}$ ve $\frac{1}{36}$ olur.
 :::
 
 ::: answer chk:rvr-expected
 1. $E(N) = 0 \cdot \frac{25}{36} + 1 \cdot \frac{10}{36} + 2 \cdot \frac{1}{36} = \frac{12}{36} = \frac{1}{3}$.
 2. $E(X) = -2 \cdot 0.5 + 0 \cdot 0.3 + 5 \cdot 0.2 = 0$ ve $E(4X - 1) = 4 \cdot 0 - 1 = -1$.
-3. Beklenen kazanç $100 \cdot 0.01 + 10 \cdot 0.05 = 1.5$'tir, bu yüzden beklenen kâr $1.5 - 2 = -0.5$'tir.
+3. Beklenen kazanç $100 \cdot 0.01 + 10 \cdot 0.05 = 1.5$ liradır, bu yüzden beklenen kâr $1.5 - 2 = -0.5$ liradır.
 4. $E(A) = \frac{0 \cdot 1128 + 1 \cdot 192 + 2 \cdot 6}{1326} = \frac{204}{1326} = \frac{2}{13}$.
 :::
 
@@ -55,7 +55,7 @@ $p = 1 - 0.1 - 0.3 - 0.2 = 0.4$ ve $P(X \ge 2) = 0.4 + 0.2 = 0.6$. O zaman $E(X)
 :::
 
 ::: solution exr:rvr-spinner
-Beklenen kazanç $1 \cdot \frac{1}{2} + 3 \cdot \frac{1}{3} + 12 \cdot \frac{1}{6} = 0.5 + 1 + 2 = 3.5$'tir. Kâr, kazançtan 4 çıkarılarak bulunur, bu yüzden @prop:rvr-linear gereğince ortalaması $3.5 - 4 = -0.5$'tir. Bir oyuncu oyun başına ortalama 0.5 kaybeder.
+Beklenen kazanç $1 \cdot \frac{1}{2} + 3 \cdot \frac{1}{3} + 12 \cdot \frac{1}{6} = 0.5 + 1 + 2 = 3.5$ liradır. Kâr, kazançtan 4 lira çıkarılarak bulunur, bu yüzden @prop:rvr-linear gereğince ortalaması $3.5 - 4 = -0.5$ liradır. Bir oyuncu oyun başına ortalama 0.5 lira kaybeder.
 :::
 
 ::: solution exr:rvr-scale
@@ -79,7 +79,7 @@ Standart sapma da yaklaşık 1.40 olur.
 :::
 
 ::: solution exr:rvr-insurance
-$I$, ödeme yapılmasının gösterge değişkeni olsun. Kâr $50 - 2000 I$'dır. Ortalaması $50 - 2000 \cdot 0.02 = 10$'dur. @prop:rvr-var-linear gereğince varyansı $2000^2 \cdot 0.02 \cdot 0.98 = 78\,400$'dür, bu yüzden standart sapması 280'dir. Bağımsız 1000 poliçe için toplam kârın ortalaması $1000 \cdot 10 = 10\,000$'dir. Varyansı $1000 \cdot 78\,400$'dür, bu yüzden standart sapması $280 \sqrt{1000} \approx 8854$'tür. Ortalama 1000 kat büyür ama standart sapma yalnızca yaklaşık 32 kat büyür.
+$I$, ödeme yapılmasının gösterge değişkeni olsun. Kâr $5000 - 200\,000 I$ liradır. Ortalaması $5000 - 200\,000 \cdot 0.02 = 1000$ liradır. @prop:rvr-var-linear gereğince varyansı $200\,000^2 \cdot 0.02 \cdot 0.98 = 784\,000\,000$'dur, bu yüzden standart sapması 28 000 liradır. Bağımsız 1000 poliçe için toplam kârın ortalaması $1000 \cdot 1000 = 1\,000\,000$ liradır. Varyansı $1000 \cdot 784\,000\,000$'dur, bu yüzden standart sapması $28\,000 \sqrt{1000} \approx 885\,438$ liradır. Ortalama 1000 katına çıkar ama standart sapma yalnızca yaklaşık 32 katına çıkar.
 :::
 
 ::: solution exr:rvr-same-mean
@@ -87,7 +87,7 @@ A oyunu için $E(A) = 10 \cdot \frac{1}{2} = 5$ ve $E(A^2) = 100 \cdot \frac{1}{
 :::
 
 ::: solution exr:rvr-heads-pairs
-$k = 2, \dots, 10$ için $A_k$, $(k - 1)$ numaralı ve $k$ numaralı atışların ikisinin de tura gelmesi olayı olsun. O zaman $P(A_k) = \frac{1}{4}$. Yer sayısı $I_{A_2} + \dots + I_{A_{10}}$'dur, bu yüzden ortalaması $9 \cdot \frac{1}{4} = 2.25$'tir. Olaylar örneğin TTT içinde çakışır, ama beklenen değerin doğrusallığı buna aldırmaz.
+$k = 2, \dots, 10$ için $A_k$, $(k - 1)$ numaralı ve $k$ numaralı atışların ikisinin de tura gelmesi olayı olsun. O zaman $P(A_k) = \frac{1}{4}$. Yer sayısı $I_{A_2} + \dots + I_{A_{10}}$'dur, bu yüzden ortalaması $9 \cdot \frac{1}{4} = 2.25$'tir. Olaylar örneğin TTT içinde çakışır, ama beklenen değerin doğrusallığı için bu önemli değildir.
 :::
 
 ::: solution exr:rvr-birthday
@@ -107,7 +107,7 @@ $X = I_1 + \dots + I_n$ yazın ve $X^2$'yi açın. $i \ne j$ için $I_i I_j$ ça
 :::
 
 ::: solution exr:rvr-own-var
-$I_i$, $i$ öğrencisinin kendi kartını almasının gösterge değişkeni olsun. O zaman şu eşitlik vardır:
+$I_i$, $i$ öğrencisinin kendi kartını almasının gösterge değişkeni olsun. O zaman şu eşitlik geçerlidir:
 $$ X^2 = \sum_i I_i^2 + 2 \sum_{i < j} I_i I_j = X + 2 \sum_{i < j} I_i I_j, $$
 çünkü $I_i^2 = I_i$ olur. $i$ ve $j$ öğrencilerinin ikisi de kendi kartını $n!$ dağıtımın $(n - 2)!$ tanesinde alır, bu yüzden $E(I_i I_j) = \frac{1}{n(n - 1)}$. $\binom{n}{2} = \frac{n(n - 1)}{2}$ çift vardır, bu yüzden $E(X^2) = 1 + 2 \cdot \frac{n(n - 1)}{2} \cdot \frac{1}{n(n - 1)} = 2$. @thm:rvr-shortcut gereğince $\operatorname{Var}(X) = 2 - 1^2 = 1$. $n = 5$ için: $E(X^2) = \frac{45 \cdot 1 + 20 \cdot 4 + 10 \cdot 9 + 0 \cdot 16 + 1 \cdot 25}{120} = \frac{240}{120} = 2$.
 :::

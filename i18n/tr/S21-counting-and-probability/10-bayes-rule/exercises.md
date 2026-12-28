@@ -23,7 +23,7 @@ $\frac{1}{2}$, $\frac{3}{4}$ ve $0.01$ olasılıklarını bahis oranına çeviri
 :::
 
 ::: exercise exr:bay-bags {level=1}
-A torbasında 3 kırmızı ve 2 mavi, B torbasında 1 kırmızı ve 4 mavi pul var. Adil bir madenî para torbayı seçiyor ve o torbadan rastgele bir pul çekiliyor. Pul kırmızı. Pulun A torbasından gelme olasılığını bulun.
+A torbasında 3 kırmızı ve 2 mavi, B torbasında 1 kırmızı ve 4 mavi pul var. Hilesiz bir madenî para torbayı seçiyor ve o torbadan rastgele bir pul çekiliyor. Pul kırmızı. Pulun A torbasından gelme olasılığını bulun.
 :::
 
 ::: exercise exr:bay-forecast {level=1}
@@ -43,7 +43,7 @@ Bir hastalık 10 000 kişiden 1'ini etkiliyor. Bir testin duyarlılığı $\%99$
 :::
 
 ::: exercise exr:bay-taxi {level=2}
-Bir şehirde taksilerin $\%85$'i yeşil, $\%15$'i mavidir. Gece bir taksi bir arabaya çarptı. Bir tanık taksinin mavi olduğunu söylüyor. Gece yapılan denemelerde tanık doğru rengi zamanın $\%80$'inde söylüyor. Taksinin mavi olma olasılığını bulun.
+Bir şehirde taksilerin $\%85$'i yeşil, $\%15$'i mavidir. Gece bir taksi bir arabaya çarptı. Bir tanık taksinin mavi olduğunu söylüyor. Gece yapılan denemelerde tanık rengi 100 denemenin 80'inde doğru söylüyor. Taksinin mavi olma olasılığını bulun.
 :::
 
 ::: exercise exr:bay-what-specificity {level=2}

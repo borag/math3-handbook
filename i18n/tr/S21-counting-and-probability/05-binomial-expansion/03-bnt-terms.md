@@ -41,19 +41,19 @@ $b$ küçük olduğunda $b^k$ kuvvetleri çabuk küçülür ve açılımın ilk 
 ::: example ex:bnt-estimate ($1.02^{10}$ için tahmin)
 $1.02 = 1 + 0.02$ yazın ve @cor:bnt-special sonucunu kullanın:
 $$ 1.02^{10} = 1 + \binom{10}{1} 0.02 + \binom{10}{2} 0.02^2 + \binom{10}{3} 0.02^3 + \dots = 1 + 0.2 + 0.018 + 0.00096 + \dots $$
-İlk dört terim $1.21896$ verir. Sonraki terim $\binom{10}{4} 0.02^4 = 210 \cdot 0.00000016 \approx 0.00003$'tür ve ondan sonraki terimler daha da küçüktür. Böylece $1.02^{10} \approx 1.2190$ olur (dört ondalık basamağa kadar). Hesap makinesi $1.218994\dots$ verir. Bu, S18'deki gibi $\%2$ faizle 10 yıl büyüyen bir paranın büyümesidir: para $\%20$ değil, yaklaşık $\%22$ büyür.
+İlk dört terim $1.21896$ verir. Sonraki terim $\binom{10}{4} 0.02^4 = 210 \cdot 0.00000016 \approx 0.00003$'tür ve ondan sonraki terimler daha da küçüktür. Böylece $1.02^{10} \approx 1.2190$ olur (on binde birler basamağına yuvarlanmış). Hesap makinesi $1.218994\dots$ verir. Bu, S18'deki gibi $\%2$ faizle 10 yıl büyüyen bir paranın büyümesidir: para $\%20$ değil, yaklaşık $\%22$ artar.
 :::
 
 ## Katsayıların en büyük olduğu yer
 
-@fig:bnt-row-ten, Pascal üçgeninin 10. satırını çiziyor. Katsayılar ortaya kadar artar, sonra ayna görüntüsü gibi azalır. Kısa bir hesap bunu açıklar ve bir satırı hızlı yazmanın yolunu da verir.
+@fig:bnt-row-ten, Pascal üçgeninin 10. satırını çiziyor. Katsayılar ortaya kadar artar, sonra simetrik olarak azalır. Kısa bir hesap bunu açıklar ve bir satırı hızlı yazmanın yolunu da verir.
 
 ::: figure fig:bnt-row-ten {fig=s21-bnt-row-ten width=0.85}
-$(a + b)^{10}$ açılımının $\binom{10}{k}$ katsayıları sütunlar olarak. Katsayılar 1'den ortadaki $\binom{10}{5} = 252$ değerine kadar artar ve yeniden azalır. İki yarı birbirinin ayna görüntüsüdür, çünkü $\binom{10}{k} = \binom{10}{10 - k}$.
+$(a + b)^{10}$ açılımının $\binom{10}{k}$ katsayıları sütunlar olarak. Katsayılar 1'den ortadaki $\binom{10}{5} = 252$ değerine kadar artar ve yeniden azalır. İki yarı birbirinin simetriğidir, çünkü $\binom{10}{k} = \binom{10}{10 - k}$.
 :::
 
 ::: proposition prop:bnt-rise (Bir katsayıdan sonrakine)
-$0 \le k \le n - 1$ için şu eşitlik vardır:
+$0 \le k \le n - 1$ için şu eşitlik geçerlidir:
 $$ \binom{n}{k+1} = \binom{n}{k} \cdot \frac{n - k}{k + 1}. $$
 Bu yüzden $n$. satırdaki sayılar $k < \frac{n - 1}{2}$ iken artar, ondan sonra azalır. $n$ çiftse $n$. satırın en büyük sayısı $\binom{n}{n/2}$ olur. $n$ tekse ortadaki iki sayı, yani $\binom{n}{(n-1)/2}$ ve $\binom{n}{(n+1)/2}$ eşittir ve en büyük sayılar onlardır.
 :::
@@ -72,6 +72,6 @@ gerisini simetriyle buluruz.
 1. $(x + 3)^6$ içindeki $x^3$'ün katsayısını ve $(1 - 2x)^7$ içindeki $x^2$'nin katsayısını bulun.
 2. $(a - b)^9$ açılımının beşinci terimini bulun.
 3. $\left(x + \frac{2}{x}\right)^6$ açılımında $x$ içermeyen terimi bulun.
-4. İlk üç terimle $1.01^{6}$ değerini dört ondalık basamağa kadar tahmin edin.
+4. İlk üç terimle $1.01^{6}$ değerini on binde birler basamağına yuvarlayarak tahmin edin.
 5. @prop:bnt-rise ile Pascal üçgeninin 8. satırını 1'den başlayarak yazın.
 :::

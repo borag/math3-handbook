@@ -30,7 +30,7 @@ $$ P(\text{en az bir as}) = 1 - \frac{\binom{48}{5}}{\binom{52}{5}} = 1 - \frac{
 :::
 
 ::: pitfall pit:eql-ace-twice (Önce bir as seçin, sonra herhangi dört kart)
-Leo, en az bir as içeren elleri “bir ası 4 yolla seçin, sonra diğer 51 karttan 4 kartı daha $\binom{51}{4}$ yolla seçin” diye sayıyor. Bu $4 \cdot 249\,900 = 999\,600$ el ve yaklaşık 0.385 olasılık verir, ki bu çok büyüktür. Maça asıyla kupa asını içeren bir el iki kez sayılır: bir kez önce maça seçilerek, bir kez de önce kupa seçilerek. Daha çok as içeren bir el daha da çok kez sayılır. @ex:eql-at-least-ace içindeki tümleyen bu sorundan kaçınır.
+Leo, en az bir as içeren elleri “bir ası 4 yolla seçin, sonra diğer 51 karttan 4 kartı daha $\binom{51}{4}$ yolla seçin” diye sayıyor. Bu $4 \cdot 249\,900 = 999\,600$ el ve yaklaşık 0.385 olasılık verir, ki bu doğru değerden büyüktür. Maça asıyla kupa asını içeren bir el iki kez sayılır: bir kez önce maça seçilerek, bir kez de önce kupa seçilerek. Daha çok as içeren bir el daha da çok kez sayılır. @ex:eql-at-least-ace içindeki tümleyen bu sorundan kaçınır.
 :::
 
 ## Kurullar ve çekilişler
@@ -41,8 +41,8 @@ Bir sınıfta 12 kız ve 8 erkek öğrenci var. Kurayla 4 kişilik bir kurul se�
 $\binom{20}{4} = 4845$ kurul vardır. 2 kız ve 2 erkekli kurulların sayısı $\binom{12}{2}\binom{8}{2} = 66 \cdot 28 = 1848$'dir. Böylece olasılık $\frac{1848}{4845} \approx 0.381$'dir.
 :::
 
-::: example ex:eql-lottery (49 sayıdan 6 sayılık çekiliş)
-Bir çekilişteki bilet, 1'den 49'a kadar sayılardan oluşan 6 sayılık bir kümedir ve çekiliş de 6 sayılık bir kümedir. $\binom{49}{6} = 13\,983\,816$ olası çekiliş vardır, bu yüzden bir bilet büyük ikramiyeyi $\frac{1}{13\,983\,816}$ olasılıkla, yani yaklaşık 14 milyonda bir kazanır. Tam 3 sayıyı tutturmak için çekilişte 6 sayınızdan 3'ü ve diğer 43 sayıdan 3'ü bulunmalıdır. Olasılık şudur:
+::: example ex:eql-lottery (49 sayıdan 6 sayı seçilen loto)
+Bir lotoda bilet, 1'den 49'a kadar sayılardan oluşan 6 sayılık bir kümedir ve çekiliş de 6 sayılık bir kümedir. $\binom{49}{6} = 13\,983\,816$ olası çekiliş vardır, bu yüzden bir bilet büyük ikramiyeyi $\frac{1}{13\,983\,816}$ olasılıkla, yani yaklaşık 14 milyonda bir kazanır. Tam 3 sayıyı tutturmak için çekilişte 6 sayınızdan 3'ü ve diğer 43 sayıdan 3'ü bulunmalıdır. Olasılık şudur:
 $$ \frac{\binom{6}{3}\binom{43}{3}}{\binom{49}{6}} = \frac{20 \cdot 12\,341}{13\,983\,816} \approx 0.018. $$
 :::
 
@@ -79,7 +79,7 @@ Olasılık neden bu kadar büyük? 23 kişilik bir grupta $\binom{23}{2} = 253$ 
 
 ::: check chk:eql-counting
 1. 5 kartlık bir elin 5 kupadan oluşma olasılığını bulun.
-2. Alfabenin 26 harfinden üç harf rastgele seçiliyor, hiçbir harf iki kez kullanılmıyor ve harfler bir sıraya yazılıyor. Sıranın CAT sözcüğü olma olasılığını bulun.
+2. Alfabemizin 29 harfinden üç harf rastgele seçiliyor, hiçbir harf iki kez kullanılmıyor ve harfler bir sıraya yazılıyor. Sıranın KAR kelimesi olma olasılığını bulun.
 3. Bir kutuda 5 sağlam ve 3 bozuk ampul var. Rastgele iki ampul alınıyor. İkisinin de sağlam olma olasılığını bulun.
 4. 4 kişinin doğum günlerinin birbirinden farklı olma olasılığını bulun.
 :::

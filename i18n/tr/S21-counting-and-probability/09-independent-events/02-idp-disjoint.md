@@ -18,7 +18,7 @@ $A$ ve $B$, $P(A) > 0$ ve $P(B) > 0$ olan ayrık olaylar olsun. O zaman $A$ ve $
 $A$ ve $B$ ayrık olduğu için $A \cap B = \emptyset$ olur, yani $P(A \cap B) = 0$. $P(A) > 0$ ve $P(B) > 0$ olduğu için $P(A) \cdot P(B)$ çarpımı pozitiftir. Böylece $P(A \cap B) \neq P(A) \cdot P(B)$ olur ve olaylar bağımsız değildir.
 :::
 
-İspat kısadır ama anlamı güçlüdür. $A$ ve $B$ ayrıksa “$B$ oldu” haberi bize $A$'nın olmadığını söyler. Bu yüzden $P(A \mid B) = 0$ olur, oysa $P(A) > 0$ olur. Bu haber, $A$'nın olasılığını bir haberin değiştirebileceği kadar çok değiştirir.
+İspat kısadır ama anlamı güçlüdür. $A$ ve $B$ ayrıksa “$B$ oldu” haberi bize $A$'nın olmadığını söyler. Bu yüzden $P(A \mid B) = 0$ olur, oysa $P(A) > 0$ olur. Bu haber $A$'yı imkânsız kılar.
 
 @fig:idp-square iki durumu gösterir. Bağımsız olaylar kesişmek zorundadır ve kesişimin büyüklüğü doğru olmalıdır.
 
@@ -36,11 +36,11 @@ Bir zar atılıyor. “Çift” ve “tek” olayları ayrıktır ve her birinin
 İki zar atılıyor. “Kırmızı zar 6 gelir” ve “mavi zar 6 gelir” olayları bağımsızdır (@ex:idp-red-blue). Ayrık değildirler, çünkü ikisi de $(6, 6)$ çıktısında gerçekleşir.
 :::
 
-::: example ex:idp-neither (İkisi de değil)
+::: example ex:idp-neither (Ne ayrık ne bağımsız)
 Bir zar atılıyor. “Çift” ve “en çok 3” olayları ayrık değildir, çünkü ikisi de 2 gelince gerçekleşir. Bağımsız da değildirler (@ex:idp-one-die). Pek çok olay çifti bu türdendir.
 :::
 
-Böylece olasılıkları pozitif olan çiftlerin üç türü vardır: ayrık (dolayısıyla bağımlı), bağımsız (dolayısıyla ayrık değil) ve ikisi de olmayan. Dördüncü bir tür yoktur.
+Böylece olasılıkları pozitif olan çiftlerin üç türü vardır: ayrık (dolayısıyla bağımlı), bağımsız (dolayısıyla ayrık değil) ve ne ayrık ne bağımsız. Dördüncü bir tür yoktur.
 
 ## Olasılığı 0 ya da 1 olan olaylar
 
@@ -58,12 +58,12 @@ Demek ki imkânsız olay $\emptyset$, her olayla ayrıktır ve aynı zamanda her
 
 ## “Ya da” ve “ve”
 
-Bu iki özellik, iki hesap kuralıyla birlikte gider.
+Bu iki özellik, iki hesap kuralına karşılık gelir.
 
-- Ayrık olaylar için toplama kuralı “ya da”yı verir: $P(A \cup B) = P(A) + P(B)$.
-- Bağımsız olaylar için çarpma kuralı “ve”yi verir: $P(A \cap B) = P(A) \cdot P(B)$.
+- Ayrık olaylar için toplama kuralı “veya”yı verir: $P(A \cup B) = P(A) + P(B)$.
+- Bağımsız olaylar için çarpım kuralı “ve”yi verir: $P(A \cap B) = P(A) \cdot P(B)$.
 
-Bağımsız olaylarda “ya da” için birleşimin genel kuralı gerekir:
+Bağımsız olaylarda “veya” için birleşimin genel kuralı gerekir:
 $$ P(A \cup B) = P(A) + P(B) - P(A) \cdot P(B). $$
 Başka bir yol tümleyendir: $A \cup B$, ancak ve ancak hem $A$ hem $B$ gerçekleşmezse gerçekleşmez. Bu yüzden @thm:idp-complement gereğince $P(A \cup B) = 1 - P(A^{c}) \cdot P(B^{c})$ olur.
 
@@ -74,7 +74,7 @@ $0.6 + 0.5 = 1.1$ toplamı 1'den büyüktür. Bu, toplama kuralının burada ge�
 :::
 
 ::: pitfall pit:idp-exclusive (Çarpmanız gerekirken toplamak)
-İki hata sık görülür. Birincisi, “ya da” için bağımsız olayların olasılıklarını toplamaktır. İkincisi, “ve” için ayrık olayların olasılıklarını çarpmaktır. Birincisi fazla büyük, bazen 1'den büyük cevaplar verir. İkincisi, gerçek cevabın 0 olduğu yerde pozitif bir cevap verir. Bir kuralı kullanmadan önce sorun: iki olay birlikte gerçekleşebilir mi? Bir olay ötekinin olasılığını değiştirir mi?
+İki hata sık görülür. Birincisi, “veya” için bağımsız olayların olasılıklarını toplamaktır. İkincisi, “ve” için ayrık olayların olasılıklarını çarpmaktır. Birincisi fazla büyük, bazen 1'den büyük cevaplar verir. İkincisi, gerçek cevabın 0 olduğu yerde pozitif bir cevap verir. Bir kuralı kullanmadan önce sorun: iki olay birlikte gerçekleşebilir mi? Bir olay ötekinin olasılığını değiştirir mi?
 :::
 
 ::: check chk:idp-disjoint
