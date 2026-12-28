@@ -8211,6 +8211,7 @@
   term:
     en: combinatorial optimization problem
     vi: bài toán tối ưu tổ hợp
+    tr: kombinatorik optimizasyon problemi
   forms:
     en: [combinatorial optimization problems]
   home: C7/01-graph-problems/02-gopt-instance
@@ -8220,6 +8221,7 @@
   term:
     en: strongly polynomial algorithm
     vi: thuật toán đa thức mạnh
+    tr: güçlü polinom zamanlı algoritma
   forms:
     en: [strongly polynomial algorithms, strongly polynomial]
   home: C7/01-graph-problems/03-gopt-good-algorithm
@@ -8229,6 +8231,7 @@
   term:
     en: good characterization
     vi: đặc trưng tốt
+    tr: iyi karakterizasyon
   forms:
     en: [good characterizations]
   home: C7/01-graph-problems/04-gopt-characterization
@@ -8238,6 +8241,7 @@
   term:
     en: relaxation
     vi: bài toán nới lỏng
+    tr: gevşetme
   forms:
     en: [relaxations, relaxation of a problem]
   home: C7/01-graph-problems/06-gopt-ratio
@@ -8247,6 +8251,7 @@
   term:
     en: metric closure of a graph
     vi: bao đóng mêtric của đồ thị
+    tr: çizgenin metrik kapanışı
   forms:
     en: [metric closure]
   home: C7/01-graph-problems/07-gopt-transform
@@ -8256,6 +8261,7 @@
   term:
     en: fully polynomial time approximation scheme
     vi: sơ đồ xấp xỉ hoàn toàn đa thức
+    tr: tam polinom zamanlı yaklaşım şeması
   forms:
     en: [fully polynomial time approximation schemes, fully polynomial scheme]
   home: C7/01-graph-problems/08-gopt-knapsack
@@ -8266,6 +8272,7 @@
   term:
     en: incidence vector
     vi: vectơ liên thuộc
+    tr: geliş vektörü
   forms:
     en: [incidence vectors]
     vi: [các vectơ liên thuộc]
@@ -8276,6 +8283,7 @@
   term:
     en: valid inequality
     vi: bất đẳng thức hợp lệ
+    tr: geçerli eşitsizlik
   forms:
     en: [valid inequalities]
     vi: [các bất đẳng thức hợp lệ]
@@ -8286,6 +8294,7 @@
   term:
     en: face of a polyhedron
     vi: mặt của tập đa diện
+    tr: çokyüzlünün yüzü
   forms:
     en: [faces of a polyhedron, faces of the polyhedron]
     vi: [các mặt của tập đa diện]
@@ -8296,6 +8305,7 @@
   term:
     en: facet
     vi: mặt tối đa
+    tr: faset
   forms:
     en: [facets]
     vi: [các mặt tối đa]
@@ -8306,6 +8316,7 @@
   term:
     en: integral polyhedron
     vi: tập đa diện nguyên
+    tr: tam sayılı çokyüzlü
   forms:
     en: [integral polyhedra]
     vi: [các tập đa diện nguyên]
@@ -8316,6 +8327,7 @@
   term:
     en: totally dual integral system
     vi: hệ nguyên đối ngẫu hoàn toàn
+    tr: tümüyle dual tam sayılı sistem
   forms:
     en: [totally dual integral, totally dual integral systems, total dual integrality, TDI]
     vi: [nguyên đối ngẫu hoàn toàn, tính nguyên đối ngẫu hoàn toàn]
@@ -8326,6 +8338,7 @@
   term:
     en: separation problem
     vi: bài toán tách
+    tr: ayırma problemi
   forms:
     en: [separation problems, separation routine]
     vi: [các bài toán tách, thủ tục tách]
@@ -8336,6 +8349,7 @@
   term:
     en: ellipsoid method
     vi: phương pháp ellipsoid
+    tr: elipsoit yöntemi
   home: C7/02-polyhedra-duality/08-pldy-separation
   prerequisites: [separation-problem, positive-definite]
   mathlib: none
@@ -8344,6 +8358,7 @@
   term:
     en: feasible potential
     vi: thế chấp nhận được
+    tr: uygun potansiyel
   forms:
     en: [feasible potentials]
     vi: [các thế chấp nhận được]
@@ -8354,6 +8369,7 @@
   term:
     en: A* search
     vi: tìm kiếm A*
+    tr: A* araması
   forms:
     en: [A* algorithm]
     vi: [thuật toán A*, tìm kiếm A sao]
@@ -8364,6 +8380,7 @@
   term:
     en: minimum mean cycle
     vi: chu trình có trung bình nhỏ nhất
+    tr: en küçük ortalamalı döngü
   forms:
     en: [minimum mean cycles]
     vi: [các chu trình có trung bình nhỏ nhất]
@@ -8374,6 +8391,7 @@
   term:
     en: spanning tree polytope
     vi: đa diện cây khung
+    tr: kapsayan ağaç politopu
   forms:
     en: [spanning tree polytopes]
     vi: [các đa diện cây khung]
@@ -8384,6 +8402,7 @@
   term:
     en: cut relaxation
     vi: bài toán nới lỏng theo lát cắt
+    tr: kesim gevşetmesi
   forms:
     en: [cut relaxations]
     vi: [các bài toán nới lỏng theo lát cắt]
@@ -8394,6 +8413,7 @@
   term:
     en: minimum-cost arborescence
     vi: cây có hướng từ gốc có chi phí nhỏ nhất
+    tr: en küçük maliyetli köklü yönlü ağaç
   forms:
     en: [minimum-cost arborescences]
     vi: [các cây có hướng từ gốc có chi phí nhỏ nhất]
@@ -8404,6 +8424,7 @@
   term:
     en: flow decomposition
     vi: sự phân tích luồng
+    tr: akış ayrışımı
   forms:
     en: [flow decompositions, decomposition of a flow]
     vi: [phân tích luồng, các sự phân tích luồng]
@@ -8414,6 +8435,7 @@
   term:
     en: push-relabel algorithm
     vi: thuật toán đẩy và gán nhãn lại
+    tr: it-yeniden etiketle algoritması
   forms:
     en: [push and relabel, push-relabel algorithms]
     vi: [đẩy và gán nhãn lại]
@@ -8424,6 +8446,7 @@
   term:
     en: minimum cost flow
     vi: luồng có chi phí nhỏ nhất
+    tr: en küçük maliyetli akış
   forms:
     en: [minimum cost flows, minimum-cost flow, minimum-cost flows]
     vi: [các luồng có chi phí nhỏ nhất]
@@ -8434,6 +8457,7 @@
   term:
     en: Gomory-Hu tree
     vi: cây Gomory-Hu
+    tr: Gomory-Hu ağacı
   forms:
     en: [Gomory-Hu trees]
     vi: [các cây Gomory-Hu]
@@ -8444,6 +8468,7 @@
   term:
     en: global minimum cut
     vi: lát cắt cực tiểu toàn cục
+    tr: global en küçük kesim
   forms:
     en: [global minimum cuts]
     vi: [các lát cắt cực tiểu toàn cục]
@@ -8454,6 +8479,7 @@
   term:
     en: random contraction algorithm
     vi: thuật toán co ngẫu nhiên
+    tr: rastgele büzme algoritması
   forms:
     en: [random contraction]
     vi: [co ngẫu nhiên]
@@ -8543,6 +8569,7 @@
   term:
     en: minimum cost perfect matching
     vi: cặp ghép hoàn hảo có chi phí nhỏ nhất
+    tr: en küçük maliyetli mükemmel eşleme
   forms:
     en: [minimum cost perfect matchings]
     vi: [các cặp ghép hoàn hảo có chi phí nhỏ nhất]
@@ -8553,6 +8580,7 @@
   term:
     en: Hungarian method
     vi: phương pháp Hungary
+    tr: Macar yöntemi
   home: C7/05-weighted-matchings/02-wmat-hungarian
   prerequisites: [bipartite-graph, augmenting-path, linear-program]
   mathlib: none
@@ -8560,6 +8588,7 @@
   term:
     en: odd cut
     vi: lát cắt lẻ
+    tr: tek kesim
   forms:
     en: [odd cuts]
     vi: [các lát cắt lẻ]
@@ -8570,6 +8599,7 @@
   term:
     en: weighted blossom algorithm
     vi: thuật toán bông hoa có trọng số
+    tr: ağırlıklı çiçek algoritması
   home: C7/05-weighted-matchings/05-wmat-blossom
   prerequisites: [blossom, hungarian-method, odd-cut, minimum-cost-perfect-matching]
   mathlib: none
@@ -8577,6 +8607,7 @@
   term:
     en: T-join
     vi: T-nối
+    tr: T-birleşimi
   forms:
     en: [T-joins]
     vi: [các T-nối]
@@ -8587,6 +8618,7 @@
   term:
     en: Chinese postman problem
     vi: bài toán người đưa thư Trung Hoa
+    tr: Çinli postacı problemi
   home: C7/05-weighted-matchings/08-wmat-t-join
   prerequisites: [t-join, eulerian-trail]
   mathlib: none
@@ -8595,6 +8627,7 @@
   term:
     en: perfect matching polytope
     vi: đa diện cặp ghép hoàn hảo
+    tr: mükemmel eşleme politopu
   forms:
     en: [perfect matching polytopes]
     vi: [các đa diện cặp ghép hoàn hảo]
@@ -8605,6 +8638,7 @@
   term:
     en: doubly stochastic matrix
     vi: ma trận ngẫu nhiên kép
+    tr: çift stokastik matris
   forms:
     en: [doubly stochastic matrices]
     vi: [các ma trận ngẫu nhiên kép]
@@ -8615,6 +8649,7 @@
   term:
     en: Birkhoff-von Neumann theorem
     vi: định lý Birkhoff-von Neumann
+    tr: Birkhoff-von Neumann teoremi
   home: C7/06-matching-polytope/02-mpol-bipartite
   prerequisites: [doubly-stochastic-matrix, extreme-point]
   mathlib: doublyStochastic_eq_convexHull_permMatrix
@@ -8622,6 +8657,7 @@
   term:
     en: matching polytope
     vi: đa diện cặp ghép
+    tr: eşleme politopu
   forms:
     en: [matching polytopes]
     vi: [các đa diện cặp ghép]
@@ -8632,6 +8668,7 @@
   term:
     en: blossom inequality
     vi: bất đẳng thức bông hoa
+    tr: çiçek eşitsizliği
   forms:
     en: [blossom inequalities]
     vi: [các bất đẳng thức bông hoa]
@@ -8642,6 +8679,7 @@
   term:
     en: T-join polyhedron
     vi: tập đa diện T-nối
+    tr: T-birleşimi çokyüzlüsü
   forms:
     en: [T-join polyhedra]
     vi: [các tập đa diện T-nối]
@@ -8652,6 +8690,7 @@
   term:
     en: extended formulation
     vi: mô tả mở rộng
+    tr: genişletilmiş formülasyon
   forms:
     en: [extended formulations]
     vi: [các mô tả mở rộng]
@@ -8662,6 +8701,7 @@
   term:
     en: extension complexity
     vi: độ phức tạp mở rộng
+    tr: genişletme karmaşıklığı
   home: C7/06-matching-polytope/08-mpol-extension
   prerequisites: [extended-formulation]
   mathlib: none
@@ -8670,6 +8710,7 @@
   term:
     en: integer linear program
     vi: bài toán quy hoạch nguyên
+    tr: tam sayılı doğrusal program
   forms:
     en: [integer linear programs, integer program, integer programs]
     vi: [các bài toán quy hoạch nguyên]
@@ -8680,6 +8721,7 @@
   term:
     en: integer hull
     vi: bao nguyên
+    tr: tam sayı zarfı
   forms:
     en: [integer hulls]
     vi: [các bao nguyên]
@@ -8690,6 +8732,7 @@
   term:
     en: totally unimodular matrix
     vi: ma trận unimodular hoàn toàn
+    tr: tümüyle unimodüler matris
   forms:
     en: [totally unimodular matrices, totally unimodular]
     vi: [các ma trận unimodular hoàn toàn, unimodular hoàn toàn]
@@ -8700,6 +8743,7 @@
   term:
     en: network matrix
     vi: ma trận mạng
+    tr: ağ matrisi
   forms:
     en: [network matrices]
     vi: [các ma trận mạng]
@@ -8710,6 +8754,7 @@
   term:
     en: Chvátal-Gomory cut
     vi: nhát cắt Chvátal-Gomory
+    tr: Chvátal-Gomory kesmesi
   forms:
     en: [Chvátal-Gomory cuts]
     vi: [các nhát cắt Chvátal-Gomory]
@@ -8720,6 +8765,7 @@
   term:
     en: cutting-plane method
     vi: phương pháp mặt phẳng cắt
+    tr: kesen düzlem yöntemi
   forms:
     en: [cutting-plane methods]
     vi: [các phương pháp mặt phẳng cắt]
@@ -8730,6 +8776,7 @@
   term:
     en: cover inequality
     vi: bất đẳng thức phủ
+    tr: örtü eşitsizliği
   forms:
     en: [cover inequalities]
     vi: [các bất đẳng thức phủ]
@@ -8740,6 +8787,7 @@
   term:
     en: Lagrangian relaxation
     vi: nới lỏng Lagrange
+    tr: Lagrange gevşetmesi
   forms:
     en: [Lagrangian relaxations]
     vi: [các nới lỏng Lagrange]
@@ -8750,6 +8798,7 @@
   term:
     en: branch and cut
     vi: nhánh và cắt
+    tr: dal ve kesme yöntemi
   forms:
     en: []
     vi: []
@@ -8761,6 +8810,7 @@
   term:
     en: rank function of a matroid
     vi: hàm hạng của matroid
+    tr: matroidin rank fonksiyonu
   forms:
     en: [rank functions of matroids]
     vi: [các hàm hạng của matroid]
@@ -8771,6 +8821,7 @@
   term:
     en: circuit of a matroid
     vi: mạch của matroid
+    tr: matroidin devresi
   forms:
     en: [circuits of a matroid]
     vi: [các mạch của matroid]
@@ -8781,6 +8832,7 @@
   term:
     en: partition matroid
     vi: matroid phân hoạch
+    tr: bölüntü matroidi
   forms:
     en: [partition matroids]
     vi: [các matroid phân hoạch]
@@ -8791,6 +8843,7 @@
   term:
     en: dual matroid
     vi: matroid đối ngẫu
+    tr: dual matroid
   forms:
     en: [dual matroids]
     vi: [các matroid đối ngẫu]
@@ -8801,6 +8854,7 @@
   term:
     en: minor of a matroid
     vi: minor của matroid
+    tr: matroidin minörü
   forms:
     en: [minors of a matroid]
     vi: [các minor của matroid]
@@ -8811,6 +8865,7 @@
   term:
     en: matroid polytope
     vi: đa diện matroid
+    tr: matroid politopu
   forms:
     en: [matroid polytopes]
     vi: [các đa diện matroid]
@@ -8821,6 +8876,7 @@
   term:
     en: matroid intersection
     vi: giao của hai matroid
+    tr: matroid kesişimi
   forms:
     en: []
     vi: []
@@ -8831,6 +8887,7 @@
   term:
     en: matroid union
     vi: hợp của các matroid
+    tr: matroid birleşimi
   forms:
     en: [matroid unions]
     vi: []
@@ -8841,6 +8898,7 @@
   term:
     en: arboricity
     vi: số rừng phủ
+    tr: ağaçsallık
   forms:
     en: [arboricities]
     vi: []
@@ -8851,6 +8909,7 @@
   term:
     en: weight splitting
     vi: phép tách trọng số
+    tr: ağırlık bölme
   forms:
     en: [weight splittings]
     vi: [các phép tách trọng số]
@@ -8863,6 +8922,7 @@
   term:
     en: submodular function
     vi: hàm dưới môđun
+    tr: alt modüler fonksiyon
   forms:
     en: [submodular functions]
     vi: [các hàm dưới môđun]
@@ -8873,6 +8933,7 @@
   term:
     en: base polytope
     vi: đa diện cơ sở
+    tr: taban politopu
   forms:
     en: [base polytopes]
     vi: [các đa diện cơ sở]
@@ -8883,6 +8944,7 @@
   term:
     en: polymatroid
     vi: polymatroid
+    tr: polimatroid
   forms:
     en: [polymatroids]
     vi: [các polymatroid]
@@ -8893,6 +8955,7 @@
   term:
     en: Lovász extension
     vi: mở rộng Lovász
+    tr: Lovász genişlemesi
   forms:
     en: [Lovász extensions]
     vi: [các mở rộng Lovász]
@@ -8903,6 +8966,7 @@
   term:
     en: submodular function minimization
     vi: cực tiểu hóa hàm dưới môđun
+    tr: alt modüler fonksiyon en küçüklemesi
   home: C7/09-submodular-functions/05-subm-minimization
   prerequisites: [submodular-function, base-polytope]
   mathlib: none
@@ -8910,6 +8974,7 @@
   term:
     en: minimum norm point
     vi: điểm có chuẩn nhỏ nhất
+    tr: en küçük normlu nokta
   forms:
     en: [minimum norm points]
     vi: [các điểm có chuẩn nhỏ nhất]
@@ -8920,6 +8985,7 @@
   term:
     en: discrete separation theorem
     vi: định lý tách rời rạc
+    tr: ayrık ayırma teoremi
   home: C7/09-submodular-functions/07-subm-two
   prerequisites: [submodular-function]
 # C7 Chapter 10 LP rounding and the primal-dual method
@@ -8927,6 +8993,7 @@
   term:
     en: set cover problem
     vi: bài toán phủ tập hợp
+    tr: küme örtüsü problemi
   forms:
     en: [set cover problems]
     vi: [các bài toán phủ tập hợp]
@@ -8937,6 +9004,7 @@
   term:
     en: half-integrality
     vi: tính nửa nguyên
+    tr: yarı tam sayılılık
   forms:
     en: []
     vi: []
@@ -8947,6 +9015,7 @@
   term:
     en: dual fitting
     vi: phép khớp đối ngẫu
+    tr: dual uydurma
   forms:
     en: []
     vi: []
@@ -8957,6 +9026,7 @@
   term:
     en: randomized rounding
     vi: phép làm tròn ngẫu nhiên hóa
+    tr: rastgele yuvarlama
   forms:
     en: []
     vi: []
@@ -8967,6 +9037,7 @@
   term:
     en: maximum satisfiability problem
     vi: bài toán thỏa được cực đại
+    tr: en büyük sağlanabilirlik problemi
   forms:
     en: [maximum satisfiability]
     vi: []
@@ -8977,6 +9048,7 @@
   term:
     en: primal-dual method
     vi: phương pháp gốc-đối ngẫu
+    tr: primal-dual yöntemi
   forms:
     en: [primal-dual methods]
     vi: [các phương pháp gốc-đối ngẫu]
@@ -8987,6 +9059,7 @@
   term:
     en: Steiner tree
     vi: cây Steiner
+    tr: Steiner ağacı
   forms:
     en: [Steiner trees]
     vi: [các cây Steiner]
@@ -8997,6 +9070,7 @@
   term:
     en: Steiner forest
     vi: rừng Steiner
+    tr: Steiner ormanı
   forms:
     en: [Steiner forests]
     vi: [các rừng Steiner]
@@ -9007,6 +9081,7 @@
   term:
     en: facility location problem
     vi: bài toán đặt cơ sở phục vụ
+    tr: tesis yerleştirme problemi
   forms:
     en: [facility location problems, facility location]
     vi: [các bài toán đặt cơ sở phục vụ]
@@ -9018,6 +9093,7 @@
   term:
     en: vector program
     vi: bài toán quy hoạch vectơ
+    tr: vektör programı
   forms:
     en: [vector programs]
     vi: [các bài toán quy hoạch vectơ]
@@ -9028,6 +9104,7 @@
   term:
     en: random hyperplane rounding
     vi: phép làm tròn bằng siêu phẳng ngẫu nhiên
+    tr: rastgele hiperdüzlemle yuvarlama
   forms:
     en: [random hyperplane rounding]
     vi: [phép làm tròn bằng siêu phẳng ngẫu nhiên]
@@ -9038,6 +9115,7 @@
   term:
     en: low-rank solution
     vi: nghiệm hạng thấp
+    tr: düşük ranklı çözüm
   forms:
     en: [low-rank solutions]
     vi: [các nghiệm hạng thấp]
@@ -9048,6 +9126,7 @@
   term:
     en: vector coloring
     vi: phép tô màu vectơ
+    tr: vektör boyaması
   forms:
     en: [vector colorings]
     vi: [các phép tô màu vectơ]
@@ -9058,6 +9137,7 @@
   term:
     en: metric travelling salesman problem
     vi: bài toán người du lịch mêtric
+    tr: metrik gezgin satıcı problemi
   forms:
     en: [metric traveling salesman problem, metric TSP]
     vi: []
@@ -9068,6 +9148,7 @@
   term:
     en: Christofides-Serdyukov algorithm
     vi: thuật toán Christofides-Serdyukov
+    tr: Christofides-Serdyukov algoritması
   forms:
     en: [algorithm of Christofides and Serdyukov]
     vi: [thuật toán của Christofides và Serdyukov]
@@ -9078,6 +9159,7 @@
   term:
     en: subtour relaxation
     vi: bài toán nới lỏng theo lộ trình con
+    tr: alt tur gevşetmesi
   forms:
     en: [subtour relaxations]
     vi: []
@@ -9088,6 +9170,7 @@
   term:
     en: one-tree
     vi: 1-cây
+    tr: 1-ağaç
   forms:
     en: [one-trees]
     vi: [các 1-cây]
@@ -9098,6 +9181,7 @@
   term:
     en: Held-Karp bound
     vi: cận Held-Karp
+    tr: Held-Karp sınırı
   forms:
     en: [bound of Held and Karp]
     vi: [cận của Held và Karp]
@@ -9108,6 +9192,7 @@
   term:
     en: asymmetric travelling salesman problem
     vi: bài toán người du lịch không đối xứng
+    tr: asimetrik gezgin satıcı problemi
   forms:
     en: [asymmetric traveling salesman problem, asymmetric TSP]
     vi: []

@@ -50,7 +50,7 @@ Kriptografi, yalnızca bazı girdilerde değil, girdilerin çoğunda zor olan bi
 
 ## Başka kitaplar
 
-Beş kitap bu kitabın konularının çoğunu kapsar, her biri kendi sırası ve beğenisiyle.
+Beş kitap bu kitabın konularının büyük bir bölümünü kapsar, her biri kendi sırası ve beğenisiyle.
 
 - S. Arora ve B. Barak, *Computational Complexity: A Modern Approach*, bu kitaba en yakın olanıdır ve devrelerde, kuantum bilgisayarlarda ve PCP'de daha ileri gider.
 - M. Sipser, *Introduction to the Theory of Computation*, kolay okunan bir ilk derstir; Bölüm 1'in makineleri ve alan için iyidir.

@@ -6214,6 +6214,7 @@
   term:
     en: dominated model
     vi: mô hình bị trội
+    tr: baskın ölçülü model
   forms:
     en: [dominated models]
     vi: []
@@ -6223,6 +6224,7 @@
   term:
     en: Halmos-Savage lemma
     vi: bổ đề Halmos-Savage
+    tr: Halmos-Savage lemması
   forms:
     en: []
     vi: []
@@ -6232,6 +6234,7 @@
   term:
     en: minimal sufficient statistic
     vi: thống kê đủ cực tiểu
+    tr: minimal yeterli istatistik
   forms:
     en: [minimal sufficient statistics, minimal sufficient]
     vi: []
@@ -6241,6 +6244,7 @@
   term:
     en: natural parameter space
     vi: không gian tham số tự nhiên
+    tr: doğal parametre uzayı
   forms:
     en: [natural parameter spaces]
     vi: []
@@ -6250,6 +6254,7 @@
   term:
     en: exponential family of full rank
     vi: họ mũ đủ hạng
+    tr: tam ranklı üstel aile
   forms:
     en: [exponential families of full rank]
     vi: []
@@ -6259,6 +6264,7 @@
   term:
     en: curved exponential family
     vi: họ mũ cong
+    tr: eğri üstel aile
   forms:
     en: [curved exponential families]
     vi: []
@@ -6268,6 +6274,7 @@
   term:
     en: mean map
     vi: ánh xạ trung bình
+    tr: ortalama dönüşümü
   forms:
     en: [mean maps]
     vi: []
@@ -6277,6 +6284,7 @@
   term:
     en: boundedly complete statistic
     vi: thống kê đầy đủ bị chặn
+    tr: sınırlı tam istatistik
   forms:
     en: [boundedly complete statistics, boundedly complete]
     vi: []
@@ -6286,6 +6294,7 @@
   term:
     en: Bahadur's theorem
     vi: định lý Bahadur
+    tr: Bahadur teoremi
   forms:
     en: []
     vi: []
@@ -6295,6 +6304,7 @@
   term:
     en: ancillary statistic
     vi: thống kê phụ trợ
+    tr: yardımcı istatistik
   forms:
     en: [ancillary statistics, ancillary]
     vi: []
@@ -6304,6 +6314,7 @@
   term:
     en: Basu's theorem
     vi: định lý Basu
+    tr: Basu teoremi
   forms:
     en: []
     vi: []
@@ -6313,6 +6324,7 @@
   term:
     en: Pitman-Koopman-Darmois theorem
     vi: định lý Pitman-Koopman-Darmois
+    tr: Pitman-Koopman-Darmois teoremi
   forms:
     en: []
     vi: []
@@ -6323,6 +6335,7 @@
   term:
     en: statistical decision problem
     vi: bài toán quyết định thống kê
+    tr: istatistiksel karar problemi
   forms:
     en: [statistical decision problems]
     vi: []
@@ -6332,6 +6345,7 @@
   term:
     en: decision rule
     vi: quy tắc quyết định
+    tr: karar kuralı
   forms:
     en: [decision rules]
     vi: []
@@ -6341,6 +6355,7 @@
   term:
     en: randomized decision rule
     vi: quy tắc quyết định ngẫu nhiên hóa
+    tr: rastgeleleştirilmiş karar kuralı
   forms:
     en: [randomized decision rules, randomized rule, randomized rules]
     vi: []
@@ -6350,6 +6365,7 @@
   term:
     en: risk function
     vi: hàm rủi ro
+    tr: risk fonksiyonu
   forms:
     en: [risk functions]
     vi: []
@@ -6359,6 +6375,7 @@
   term:
     en: admissible rule
     vi: quy tắc chấp nhận được
+    tr: kabul edilebilir kural
   forms:
     en: [admissible rules]
     vi: []
@@ -6368,6 +6385,7 @@
   term:
     en: Bayes rule
     vi: quy tắc Bayes
+    tr: Bayes kuralı
   forms:
     en: [Bayes rules]
     vi: []
@@ -6377,6 +6395,7 @@
   term:
     en: generalized Bayes rule
     vi: quy tắc Bayes suy rộng
+    tr: genelleştirilmiş Bayes kuralı
   forms:
     en: [generalized Bayes rules]
     vi: []
@@ -6386,6 +6405,7 @@
   term:
     en: minimax rule
     vi: quy tắc minimax
+    tr: minimaks kural
   forms:
     en: [minimax rules]
     vi: []
@@ -6395,6 +6415,7 @@
   term:
     en: least favorable prior
     vi: tiên nghiệm bất lợi nhất
+    tr: en elverişsiz önsel
   forms:
     en: [least favorable priors]
     vi: []
@@ -6404,6 +6425,7 @@
   term:
     en: "Blyth's method"
     vi: phương pháp Blyth
+    tr: Blyth yöntemi
   forms:
     en: []
     vi: []
@@ -6413,6 +6435,7 @@
   term:
     en: "Stein's identity"
     vi: đồng nhất thức Stein
+    tr: Stein özdeşliği
   forms:
     en: []
     vi: []
@@ -6422,6 +6445,7 @@
   term:
     en: James-Stein estimator
     vi: ước lượng James-Stein
+    tr: James-Stein kestiricisi
   forms:
     en: [James-Stein estimators, James-Stein rule]
     vi: []
@@ -6431,6 +6455,7 @@
   term:
     en: shrinkage estimator
     vi: ước lượng co
+    tr: büzme kestiricisi
   forms:
     en: [shrinkage estimators, shrinkage rule, shrinkage rules]
     vi: []
@@ -6440,6 +6465,7 @@
   term:
     en: risk set
     vi: tập rủi ro
+    tr: risk kümesi
   forms:
     en: [risk sets]
     vi: []
@@ -6449,6 +6475,7 @@
   term:
     en: complete class
     vi: lớp đầy đủ
+    tr: tam sınıf
   forms:
     en: [complete classes]
     vi: []
@@ -6458,6 +6485,7 @@
   term:
     en: equivariant estimator
     vi: ước lượng đẳng biến
+    tr: eşdeğişken kestirici
   forms:
     en: [equivariant estimators]
     vi: []
@@ -6467,6 +6495,7 @@
   term:
     en: Pitman estimator
     vi: ước lượng Pitman
+    tr: Pitman kestiricisi
   forms:
     en: [Pitman estimators]
     vi: []
@@ -6515,6 +6544,7 @@
   term:
     en: unbiased estimator of zero
     vi: ước lượng không chệch của số 0
+    tr: sıfırın yansız kestiricisi
   forms:
     en: [unbiased estimators of zero]
     vi: []
@@ -6524,6 +6554,7 @@
   term:
     en: nuisance parameter
     vi: tham số phiền nhiễu
+    tr: rahatsızlık parametresi
   forms:
     en: [nuisance parameters]
     vi: []
@@ -6533,6 +6564,7 @@
   term:
     en: efficient information
     vi: thông tin hiệu quả
+    tr: etkin bilgi
   forms:
     en: []
     vi: []
@@ -6542,6 +6574,7 @@
   term:
     en: Hammersley-Chapman-Robbins bound
     vi: cận Hammersley-Chapman-Robbins
+    tr: Hammersley-Chapman-Robbins sınırı
   forms:
     en: []
     vi: []
@@ -6551,6 +6584,7 @@
   term:
     en: van Trees inequality
     vi: bất đẳng thức van Trees
+    tr: van Trees eşitsizliği
   forms:
     en: []
     vi: []
@@ -6560,6 +6594,7 @@
   term:
     en: U-statistic
     vi: thống kê U
+    tr: U-istatistiği
   forms:
     en: [U-statistics]
     vi: []
@@ -6569,6 +6604,7 @@
   term:
     en: kernel of a U-statistic
     vi: hạch của thống kê U
+    tr: U-istatistiğinin çekirdeği
   forms:
     en: []
     vi: []
@@ -6578,6 +6614,7 @@
   term:
     en: random effects model
     vi: mô hình hiệu ứng ngẫu nhiên
+    tr: rastgele etkiler modeli
   forms:
     en: [random effects models]
     vi: []
@@ -6587,6 +6624,7 @@
   term:
     en: variance component
     vi: thành phần phương sai
+    tr: varyans bileşeni
   forms:
     en: [variance components]
     vi: []
@@ -6651,6 +6689,7 @@
   term:
     en: generalized Neyman-Pearson lemma
     vi: bổ đề Neyman-Pearson suy rộng
+    tr: genelleştirilmiş Neyman-Pearson lemması
   forms:
     en: []
     vi: []
@@ -6660,6 +6699,7 @@
   term:
     en: unbiased test
     vi: kiểm định không chệch
+    tr: yansız test
   forms:
     en: [unbiased tests]
     vi: []
@@ -6669,6 +6709,7 @@
   term:
     en: uniformly most powerful unbiased test
     vi: kiểm định không chệch mạnh nhất đều
+    tr: düzgün en güçlü yansız test
   forms:
     en: [uniformly most powerful unbiased tests, uniformly most powerful unbiased, UMPU, UMPU test, UMPU tests]
     vi: []
@@ -6678,6 +6719,7 @@
   term:
     en: similar test
     vi: kiểm định đồng dạng
+    tr: benzer test
   forms:
     en: [similar tests]
     vi: []
@@ -6687,6 +6729,7 @@
   term:
     en: Neyman structure
     vi: cấu trúc Neyman
+    tr: Neyman yapısı
   forms:
     en: []
     vi: []
@@ -6696,6 +6739,7 @@
   term:
     en: conditional test
     vi: kiểm định có điều kiện
+    tr: koşullu test
   forms:
     en: [conditional tests]
     vi: []
@@ -6705,6 +6749,7 @@
   term:
     en: invariant test
     vi: kiểm định bất biến
+    tr: değişmez test
   forms:
     en: [invariant tests]
     vi: []
@@ -6714,6 +6759,7 @@
   term:
     en: maximal invariant
     vi: bất biến cực đại
+    tr: maksimal değişmez
   forms:
     en: [maximal invariants]
     vi: []
@@ -6723,6 +6769,7 @@
   term:
     en: uniformly most accurate confidence set
     vi: tập tin cậy chính xác nhất đều
+    tr: düzgün en doğru güven kümesi
   forms:
     en: [uniformly most accurate confidence sets, uniformly most accurate]
     vi: []
@@ -6732,6 +6779,7 @@
   term:
     en: affinity
     vi: độ tương hợp
+    tr: afinite
   forms:
     en: [affinities]
     vi: []
@@ -6741,6 +6789,7 @@
   term:
     en: Hellinger distance
     vi: khoảng cách Hellinger
+    tr: Hellinger uzaklığı
   forms:
     en: [Hellinger distances]
     vi: []
@@ -6959,6 +7008,7 @@
   term:
     en: Z-estimator
     vi: ước lượng Z
+    tr: Z-kestirici
   forms:
     en: [Z-estimators, Z-estimation]
     vi: []
@@ -6968,6 +7018,7 @@
   term:
     en: estimating equation
     vi: phương trình ước lượng
+    tr: kestirim denklemi
   forms:
     en: [estimating equations]
     vi: []
@@ -6977,6 +7028,7 @@
   term:
     en: Wald's consistency theorem
     vi: định lý vững của Wald
+    tr: "Wald'ın tutarlılık teoremi"
   forms:
     en: []
     vi: []
@@ -6986,6 +7038,7 @@
   term:
     en: misspecified model
     vi: mô hình đặt sai
+    tr: yanlış belirlenmiş model
   forms:
     en: [misspecified models, misspecified]
     vi: []
@@ -6995,6 +7048,7 @@
   term:
     en: pseudo-true parameter
     vi: tham số giả đúng
+    tr: sözde gerçek parametre
   forms:
     en: [pseudo-true parameters]
     vi: []
@@ -7004,6 +7058,7 @@
   term:
     en: one-step estimator
     vi: ước lượng một bước
+    tr: tek adımlı kestirici
   forms:
     en: [one-step estimators]
     vi: []
@@ -7013,6 +7068,7 @@
   term:
     en: influence function
     vi: hàm ảnh hưởng
+    tr: etki fonksiyonu
   forms:
     en: [influence functions]
     vi: []
@@ -7022,6 +7078,7 @@
   term:
     en: gross error sensitivity
     vi: độ nhạy với sai số thô
+    tr: büyük hata duyarlılığı
   forms:
     en: [gross error sensitivities]
     vi: []
@@ -7031,6 +7088,7 @@
   term:
     en: contamination neighbourhood
     vi: lân cận nhiễm bẩn
+    tr: bulaşma komşuluğu
   forms:
     en: [contamination neighbourhoods]
     vi: []
@@ -7040,6 +7098,7 @@
   term:
     en: Huber's minimax theorem
     vi: định lý minimax của Huber
+    tr: "Huber'in minimaks teoremi"
   forms:
     en: []
     vi: []
@@ -7049,6 +7108,7 @@
   term:
     en: median of means
     vi: trung vị của các trung bình
+    tr: ortalamaların ortancası
   forms:
     en: [medians of means]
     vi: []
@@ -7058,6 +7118,7 @@
   term:
     en: Catoni's estimator
     vi: ước lượng Catoni
+    tr: Catoni kestiricisi
   forms:
     en: []
     vi: []
@@ -7068,6 +7129,7 @@
   term:
     en: multivariate delta method
     vi: phương pháp delta nhiều biến
+    tr: çok değişkenli delta yöntemi
   forms:
     en: []
     vi: []
@@ -7077,6 +7139,7 @@
   term:
     en: second-order delta method
     vi: phương pháp delta bậc hai
+    tr: ikinci mertebeden delta yöntemi
   forms:
     en: []
     vi: []
@@ -7086,6 +7149,7 @@
   term:
     en: asymptotically linear estimator
     vi: ước lượng tuyến tính tiệm cận
+    tr: asimptotik doğrusal kestirici
   forms:
     en: [asymptotically linear estimators, asymptotically linear]
     vi: []
@@ -7095,6 +7159,7 @@
   term:
     en: Bahadur representation
     vi: biểu diễn Bahadur
+    tr: Bahadur gösterimi
   forms:
     en: []
     vi: []
@@ -7104,6 +7169,7 @@
   term:
     en: Hájek projection
     vi: phép chiếu Hájek
+    tr: Hájek izdüşümü
   forms:
     en: [Hájek projections]
     vi: []
@@ -7113,6 +7179,7 @@
   term:
     en: linear rank statistic
     vi: thống kê hạng tuyến tính
+    tr: doğrusal rank istatistiği
   forms:
     en: [linear rank statistics]
     vi: []
@@ -7122,6 +7189,7 @@
   term:
     en: Wald test
     vi: kiểm định Wald
+    tr: Wald testi
   forms:
     en: [Wald tests]
     vi: []
@@ -7131,6 +7199,7 @@
   term:
     en: score test
     vi: kiểm định theo hàm điểm
+    tr: skor testi
   forms:
     en: [score tests]
     vi: []
@@ -7140,6 +7209,7 @@
   term:
     en: chi-bar-squared distribution
     vi: phân phối khi bình phương trộn
+    tr: ki-bar-kare dağılımı
   forms:
     en: [chi-bar-squared distributions]
     vi: []
@@ -7149,6 +7219,7 @@
   term:
     en: consistency of the bootstrap
     vi: tính vững của bootstrap
+    tr: "bootstrap'ın tutarlılığı"
   forms:
     en: []
     vi: []
@@ -7158,6 +7229,7 @@
   term:
     en: Edgeworth expansion
     vi: khai triển Edgeworth
+    tr: Edgeworth açılımı
   forms:
     en: [Edgeworth expansions]
     vi: []
@@ -7168,6 +7240,7 @@
   term:
     en: envelope of a class
     vi: hàm bao của lớp hàm
+    tr: sınıfın zarfı
   forms:
     en: [envelope, envelopes]
     vi: []
@@ -7177,6 +7250,7 @@
   term:
     en: Glivenko-Cantelli class
     vi: lớp Glivenko-Cantelli
+    tr: Glivenko-Cantelli sınıfı
   forms:
     en: [Glivenko-Cantelli classes]
     vi: []
@@ -7186,6 +7260,7 @@
   term:
     en: bracketing number
     vi: số ngoặc
+    tr: parantezleme sayısı
   forms:
     en: [bracketing numbers]
     vi: []
@@ -7195,6 +7270,7 @@
   term:
     en: weak convergence in a space of bounded functions
     vi: hội tụ yếu trong không gian các hàm bị chặn
+    tr: sınırlı fonksiyonlar uzayında zayıf yakınsama
   forms:
     en: [weak convergence with outer expectations]
     vi: []
@@ -7204,6 +7280,7 @@
   term:
     en: asymptotically equicontinuous process
     vi: quá trình đồng liên tục tiệm cận
+    tr: asimptotik eş sürekli süreç
   forms:
     en: [asymptotically equicontinuous, asymptotic equicontinuity]
     vi: []
@@ -7213,6 +7290,7 @@
   term:
     en: P-bridge
     vi: cầu Brown theo P
+    tr: P-köprüsü
   forms:
     en: [P-bridges]
     vi: []
@@ -7222,6 +7300,7 @@
   term:
     en: Donsker class
     vi: lớp Donsker
+    tr: Donsker sınıfı
   forms:
     en: [Donsker classes]
     vi: []
@@ -7231,6 +7310,7 @@
   term:
     en: uniform entropy condition
     vi: điều kiện entropy đều
+    tr: düzgün entropi koşulu
   forms:
     en: []
     vi: []
@@ -7240,6 +7320,7 @@
   term:
     en: Kolmogorov distribution
     vi: phân phối Kolmogorov
+    tr: Kolmogorov dağılımı
   forms:
     en: []
     vi: []
@@ -7249,6 +7330,7 @@
   term:
     en: Hadamard derivative
     vi: đạo hàm Hadamard
+    tr: Hadamard türevi
   forms:
     en: [Hadamard derivatives]
     vi: []
@@ -7258,6 +7340,7 @@
   term:
     en: functional delta method
     vi: phương pháp delta phiếm hàm
+    tr: fonksiyonel delta yöntemi
   forms:
     en: []
     vi: []
@@ -7267,6 +7350,7 @@
   term:
     en: quantile process
     vi: quá trình phân vị
+    tr: kantil süreci
   forms:
     en: [quantile processes]
     vi: []
@@ -7276,6 +7360,7 @@
   term:
     en: peeling argument
     vi: phép bóc lớp
+    tr: soyma yöntemi
   forms:
     en: [peeling]
     vi: []
@@ -7285,6 +7370,7 @@
   term:
     en: cube-root asymptotics
     vi: tiệm cận căn bậc ba
+    tr: küpkök asimptotiği
   forms:
     en: []
     vi: []
@@ -7295,6 +7381,7 @@
   term:
     en: minimax risk
     vi: rủi ro minimax
+    tr: minimaks risk
   forms:
     en: []
     vi: []
@@ -7304,6 +7391,7 @@
   term:
     en: minimax rate
     vi: tốc độ minimax
+    tr: minimaks hız
   forms:
     en: [minimax rates]
     vi: []
@@ -7313,6 +7401,7 @@
   term:
     en: Hölder class
     vi: lớp Hölder
+    tr: Hölder sınıfı
   forms:
     en: [Hölder classes]
     vi: []
@@ -7322,6 +7411,7 @@
   term:
     en: kernel of order $m$
     vi: hạch bậc $m$
+    tr: "$m$. mertebeden çekirdek"
   forms:
     en: [kernels of order $m$]
     vi: []
@@ -7331,6 +7421,7 @@
   term:
     en: local polynomial estimator
     vi: ước lượng đa thức địa phương
+    tr: yerel polinom kestiricisi
   forms:
     en: [local polynomial estimators]
     vi: []
@@ -7340,6 +7431,7 @@
   term:
     en: "Le Cam's two-point method"
     vi: phương pháp hai điểm của Le Cam
+    tr: "Le Cam'ın iki nokta yöntemi"
   forms:
     en: []
     vi: []
@@ -7349,6 +7441,7 @@
   term:
     en: Varshamov-Gilbert lemma
     vi: bổ đề Varshamov-Gilbert
+    tr: Varshamov-Gilbert lemması
   forms:
     en: []
     vi: []
@@ -7358,6 +7451,7 @@
   term:
     en: "Assouad's lemma"
     vi: bổ đề Assouad
+    tr: Assouad lemması
   forms:
     en: []
     vi: []
@@ -7367,6 +7461,7 @@
   term:
     en: Sobolev ellipsoid
     vi: ellipsoid Sobolev
+    tr: Sobolev elipsoidi
   forms:
     en: [Sobolev ellipsoids]
     vi: []
@@ -7376,6 +7471,7 @@
   term:
     en: orthogonal series estimator
     vi: ước lượng bằng chuỗi trực giao
+    tr: ortogonal seri kestiricisi
   forms:
     en: [orthogonal series estimators]
     vi: []
@@ -7385,6 +7481,7 @@
   term:
     en: "Pinsker's constant"
     vi: hằng số Pinsker
+    tr: Pinsker sabiti
   forms:
     en: []
     vi: []
@@ -7394,6 +7491,7 @@
   term:
     en: oracle inequality
     vi: bất đẳng thức oracle
+    tr: kâhin eşitsizliği
   forms:
     en: [oracle inequalities]
     vi: []
@@ -7403,6 +7501,7 @@
   term:
     en: adaptive estimator
     vi: ước lượng thích nghi
+    tr: uyarlanır kestirici
   forms:
     en: [adaptive estimators]
     vi: []
@@ -7412,6 +7511,7 @@
   term:
     en: local differential privacy
     vi: tính riêng tư vi phân địa phương
+    tr: yerel diferansiyel mahremiyet
   forms:
     en: []
     vi: []
@@ -7421,6 +7521,7 @@
   term:
     en: randomized response
     vi: trả lời ngẫu nhiên hóa
+    tr: rastgeleleştirilmiş yanıt
   forms:
     en: []
     vi: []
@@ -7431,6 +7532,7 @@
   term:
     en: closed testing principle
     vi: nguyên lý kiểm định đóng
+    tr: kapalı test ilkesi
   forms:
     en: []
     vi: []
@@ -7440,6 +7542,7 @@
   term:
     en: Simes inequality
     vi: bất đẳng thức Simes
+    tr: Simes eşitsizliği
   forms:
     en: []
     vi: []
@@ -7449,6 +7552,7 @@
   term:
     en: step-up procedure
     vi: thủ tục bước lên
+    tr: yukarı adımlı yöntem
   forms:
     en: []
     vi: []
@@ -7458,6 +7562,7 @@
   term:
     en: Hochberg's procedure
     vi: thủ tục Hochberg
+    tr: Hochberg yöntemi
   forms:
     en: []
     vi: []
@@ -7467,6 +7572,7 @@
   term:
     en: false discovery proportion
     vi: tỉ lệ phát hiện sai
+    tr: yanlış keşif payı
   forms:
     en: []
     vi: []
@@ -7476,6 +7582,7 @@
   term:
     en: false discovery rate
     vi: tỉ lệ phát hiện sai kỳ vọng
+    tr: yanlış keşif oranı
   forms:
     en: []
     vi: []
@@ -7485,6 +7592,7 @@
   term:
     en: Benjamini-Hochberg procedure
     vi: thủ tục Benjamini-Hochberg
+    tr: Benjamini-Hochberg yöntemi
   forms:
     en: []
     vi: []
@@ -7494,6 +7602,7 @@
   term:
     en: positive regression dependence
     vi: phụ thuộc hồi quy dương
+    tr: pozitif regresyon bağımlılığı
   forms:
     en: []
     vi: []
@@ -7503,6 +7612,7 @@
   term:
     en: Benjamini-Yekutieli procedure
     vi: thủ tục Benjamini-Yekutieli
+    tr: Benjamini-Yekutieli yöntemi
   forms:
     en: []
     vi: []
@@ -7512,6 +7622,7 @@
   term:
     en: Storey's procedure
     vi: thủ tục Storey
+    tr: Storey yöntemi
   forms:
     en: []
     vi: []
@@ -7521,6 +7632,7 @@
   term:
     en: two-groups model
     vi: mô hình hai nhóm
+    tr: iki grup modeli
   forms:
     en: []
     vi: []
@@ -7530,6 +7642,7 @@
   term:
     en: local false discovery rate
     vi: tỉ lệ phát hiện sai địa phương
+    tr: yerel yanlış keşif oranı
   forms:
     en: []
     vi: []
@@ -7539,6 +7652,7 @@
   term:
     en: higher criticism
     vi: thống kê higher criticism
+    tr: yüksek eleştiri istatistiği
   forms:
     en: []
     vi: []
@@ -7548,6 +7662,7 @@
   term:
     en: false coverage rate
     vi: tỉ lệ phủ sai
+    tr: yanlış kapsama oranı
   forms:
     en: []
     vi: []
@@ -7558,6 +7673,7 @@
   term:
     en: statistical experiment
     vi: thí nghiệm thống kê
+    tr: istatistiksel deney
   forms:
     en: [statistical experiments]
     vi: []
@@ -7567,6 +7683,7 @@
   term:
     en: contiguous
     vi: liền kề
+    tr: bitişik
   forms:
     en: [contiguity]
     vi: [tính liền kề]
@@ -7576,6 +7693,7 @@
   term:
     en: Le Cam's first lemma
     vi: bổ đề thứ nhất của Le Cam
+    tr: "Le Cam'ın birinci lemması"
   forms:
     en: []
     vi: []
@@ -7585,6 +7703,7 @@
   term:
     en: Le Cam's third lemma
     vi: bổ đề thứ ba của Le Cam
+    tr: "Le Cam'ın üçüncü lemması"
   forms:
     en: []
     vi: []
@@ -7594,6 +7713,7 @@
   term:
     en: differentiable in quadratic mean
     vi: khả vi theo trung bình bình phương
+    tr: karesel ortalamada türevlenebilir
   forms:
     en: [differentiability in quadratic mean, derivative in quadratic mean]
     vi: [đạo hàm theo trung bình bình phương]
@@ -7603,6 +7723,7 @@
   term:
     en: local asymptotic normality
     vi: tính chuẩn tiệm cận địa phương
+    tr: yerel asimptotik normallik
   forms:
     en: [locally asymptotically normal]
     vi: [chuẩn tiệm cận địa phương]
@@ -7612,6 +7733,7 @@
   term:
     en: local alternative
     vi: giả thuyết đối địa phương
+    tr: yerel alternatif
   forms:
     en: [local alternatives]
     vi: []
@@ -7621,6 +7743,7 @@
   term:
     en: asymptotic power function
     vi: hàm lực tiệm cận
+    tr: asimptotik güç fonksiyonu
   forms:
     en: [asymptotic power functions]
     vi: []
@@ -7630,6 +7753,7 @@
   term:
     en: Gaussian shift experiment
     vi: thí nghiệm dịch chuyển Gauss
+    tr: Gauss öteleme deneyi
   forms:
     en: [Gaussian shift experiments]
     vi: []
@@ -7639,6 +7763,7 @@
   term:
     en: limit experiment
     vi: thí nghiệm giới hạn
+    tr: limit deney
   forms:
     en: [limit experiments]
     vi: []
@@ -7648,6 +7773,7 @@
   term:
     en: asymptotic representation theorem
     vi: định lý biểu diễn tiệm cận
+    tr: asimptotik temsil teoremi
   forms:
     en: []
     vi: []
@@ -7658,6 +7784,7 @@
   term:
     en: posterior consistency
     vi: tính vững của hậu nghiệm
+    tr: sonsal tutarlılık
   forms:
     en: []
     vi: []
@@ -7667,6 +7794,7 @@
   term:
     en: Kullback-Leibler neighbourhood
     vi: lân cận Kullback-Leibler
+    tr: Kullback-Leibler komşuluğu
   forms:
     en: [Kullback-Leibler neighbourhoods]
     vi: []
@@ -7676,6 +7804,7 @@
   term:
     en: tests with exponentially small errors
     vi: kiểm định có sai lầm nhỏ theo hàm mũ
+    tr: hataları üstel küçük testler
   forms:
     en: []
     vi: []
@@ -7685,6 +7814,7 @@
   term:
     en: Bernstein-von Mises theorem
     vi: định lý Bernstein-von Mises
+    tr: Bernstein-von Mises teoremi
   forms:
     en: []
     vi: []
@@ -7694,6 +7824,7 @@
   term:
     en: Laplace approximation of the evidence
     vi: xấp xỉ Laplace của bằng chứng
+    tr: kanıtın Laplace yaklaşımı
   forms:
     en: []
     vi: []
@@ -7704,6 +7835,7 @@
   term:
     en: superefficient estimator
     vi: ước lượng siêu hiệu quả
+    tr: süper etkin kestirici
   forms:
     en: []
     vi: []
@@ -7713,6 +7845,7 @@
   term:
     en: Hodges's estimator
     vi: ước lượng Hodges
+    tr: Hodges kestiricisi
   forms:
     en: []
     vi: []
@@ -7722,6 +7855,7 @@
   term:
     en: regular estimator
     vi: ước lượng chính quy
+    tr: düzenli kestirici
   forms:
     en: [regular]
     vi: []
@@ -7731,6 +7865,7 @@
   term:
     en: Hájek-Le Cam convolution theorem
     vi: định lý tích chập Hájek-Le Cam
+    tr: Hájek-Le Cam evrişim teoremi
   forms:
     en: []
     vi: []
@@ -7740,6 +7875,7 @@
   term:
     en: bowl-shaped loss
     vi: hàm tổn thất hình bát
+    tr: çanak biçimli kayıp
   forms:
     en: [bowl-shaped]
     vi: []
@@ -7749,6 +7885,7 @@
   term:
     en: Anderson's lemma
     vi: bổ đề Anderson
+    tr: Anderson lemması
   forms:
     en: []
     vi: []
@@ -7758,6 +7895,7 @@
   term:
     en: local asymptotic minimax theorem
     vi: định lý minimax tiệm cận địa phương
+    tr: yerel asimptotik minimaks teoremi
   forms:
     en: []
     vi: []
@@ -7767,6 +7905,7 @@
   term:
     en: asymptotically efficient estimator
     vi: ước lượng hiệu quả tiệm cận
+    tr: asimptotik etkin kestirici
   forms:
     en: [asymptotically efficient estimators, asymptotically efficient]
     vi: []
@@ -7776,6 +7915,7 @@
   term:
     en: efficient influence function
     vi: hàm ảnh hưởng hiệu quả
+    tr: etkin etki fonksiyonu
   forms:
     en: []
     vi: []
@@ -7785,6 +7925,7 @@
   term:
     en: efficient score
     vi: hàm điểm hiệu quả
+    tr: etkin skor
   forms:
     en: []
     vi: []
