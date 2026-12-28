@@ -1,0 +1,8 @@
+# The labels of figs/P5/p5-ccth-separation.py in Turkish.
+'joint encoder': 'ortak kodlayıcı'
+'joint decoder': 'ortak çözücü'
+'\shortstack{source\\encoder}': '\shortstack{kaynak\\kodlayıcı}'
+'\shortstack{channel\\encoder}': '\shortstack{kanal\\kodlayıcı}'
+'channel': 'kanal'
+'\shortstack{channel\\decoder}': '\shortstack{kanal\\çözücü}'
+'\shortstack{source\\decoder}': '\shortstack{kaynak\\çözücü}'
