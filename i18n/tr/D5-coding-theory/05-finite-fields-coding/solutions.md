@@ -58,9 +58,9 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ffc-cosets-nine
-Yan kümeler $\{0\}$, $\{1, 2, 4, 8, 7, 5\}$ ve $\{3, 6\}$'dır. Demek ki çarpanların dereceleri 1, 6 ve 2'dir. $\alpha^3$ ve $\alpha^6$ elemanları, $x^2 + x + 1$'in $\mathbb{F}_4$'teki iki köküdür. $x^9 - 1 = (x^3 - 1)(x^6 + x^3 + 1)$'den
+Yan kümeler $\{0\}$, $\{1, 2, 4, 8, 7, 5\}$ ve $\{3, 6\}$'dır. Demek ki çarpanların dereceleri 1, 6 ve 2'dir. $\alpha^3$ ve $\alpha^6$ elemanları, $x^2 + x + 1$'in $\mathbb{F}_4$'teki iki köküdür. $x^9 - 1 = (x^3 - 1)(x^6 + x^3 + 1)$'den şunu elde ederiz:
 $$ x^9 - 1 = (x + 1)(x^2 + x + 1)(x^6 + x^3 + 1) . $$
-elde ederiz. 2'nin 9 modülündeki mertebesi 6'dır, dolayısıyla en küçük cisim $\mathbb{F}_{64}$'tür.
+2'nin 9 modülündeki mertebesi 6'dır, dolayısıyla en küçük cisim $\mathbb{F}_{64}$'tür.
 :::
 
 ::: solution exr:ffc-trace-f4

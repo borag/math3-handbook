@@ -27,9 +27,9 @@ $$ \kappa_f(x) = \Bigl\lvert \frac{x f'(x)}{f(x)} \Bigr\rvert . $$ {#eq:flp-kapp
 :::
 
 ::: proof
-$f(x + \Delta x) - f(x) = f'(x) \Delta x + r(\Delta x) \Delta x$ yazalım. Burada $\Delta x \to 0$ iken $r(\Delta x) \to 0$ olur. O zaman @eq:flp-kappa içindeki oran
+$f(x + \Delta x) - f(x) = f'(x) \Delta x + r(\Delta x) \Delta x$ yazalım. Burada $\Delta x \to 0$ iken $r(\Delta x) \to 0$ olur. O zaman @eq:flp-kappa içindeki oran şudur:
 $$ \frac{\lvert f'(x) + r(\Delta x) \rvert \, \lvert \Delta x \rvert / \lvert f(x) \rvert}{\lvert \Delta x \rvert / \lvert x \rvert} = \Bigl\lvert \frac{x}{f(x)} \Bigr\rvert \, \lvert f'(x) + r(\Delta x) \rvert . $$
-olur. $\varepsilon \to 0$ iken $0 < \lvert \Delta x \rvert \le \varepsilon \lvert x \rvert$ üzerindeki supremum, $\lvert x f'(x)/f(x) \rvert$ değerine yakınsar.
+$\varepsilon \to 0$ iken $0 < \lvert \Delta x \rvert \le \varepsilon \lvert x \rvert$ üzerindeki supremum, $\lvert x f'(x)/f(x) \rvert$ değerine yakınsar.
 :::
 
 ::: lean prop:flp-kappa-derivative

@@ -121,7 +121,7 @@ Bir sonraki örnek, $p_c / q$ oranının $\ln \ell$ gibi büyüyebileceğini gö
 ::: proposition prop:kkc-log-gap (Bir ızgaranın satırları) {lean="none: real estimates of `q` and `p_c` for the grid; the proof is long"}
 $n \ge 2$, $X = [n] \times [n]$ olsun ve $\mathcal{F}_n$, $X$'in her $\{i\} \times [n]$ satırıyla kesişen alt kümelerinin yukarı kümesi olsun. O zaman $\ell(\mathcal{F}_n) = n$ ve
 $$ \frac{1}{2n} \le q(\mathcal{F}_n) < \frac{1}{n} , \qquad \frac{L}{n + L} \le p_c(\mathcal{F}_n) \le \frac{\ln (2n / \ln 2)}{n} , \qquad L = \ln \frac{n}{\ln 2} . $$
-olur. Özel olarak $p_c(\mathcal{F}_n) / q(\mathcal{F}_n) > n L / (n + L)$'dir ve bu, $\ln n$ gibi büyür.
+Özel olarak $p_c(\mathcal{F}_n) / q(\mathcal{F}_n) > n L / (n + L)$'dir ve bu, $\ln n$ gibi büyür.
 :::
 
 ::: proof

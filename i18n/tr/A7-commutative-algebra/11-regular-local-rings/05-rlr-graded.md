@@ -26,7 +26,7 @@ $d = 0$ için iki halka da $k$'dir. $d \ge 1$ olsun ve $\varphi$'nin birebir olm
 $$ \dim_k \mathfrak{m}^i/\mathfrak{m}^{i+1} \le \binom{i+d-1}{d-1} - \binom{i-s+d-1}{d-1} , $$
 olur, $i < s$ için ise birinci terim bir sınırdır. @prop:hsam-hypersurface-lengths önermesindeki gibi, $i < n$ üzerinden toplayın. $n \ge s$ için
 $$ \ell(A/\mathfrak{m}^n) \le \binom{n+d-1}{d} - \binom{n-s+d-1}{d} . $$ {#eq:rlr-too-small}
-olur. İki binom katsayısı da $n$'nin, baş terimi $n^d/d!$ olan polinomlarıdır, dolayısıyla sağ taraf derecesi en çok $d - 1$ olan bir polinomdur. O hâlde $A$'nın Hilbert-Samuel polinomunun (Bölüm 9) $d(A)$ derecesi en çok $d - 1$'dir; bu, $d(A) = \dim A = d$ ile çelişir (@thm:hsam-dimension). Demek ki $\varphi$ bir izomorfizmadır.
+İki binom katsayısı da $n$'nin, baş terimi $n^d/d!$ olan polinomlarıdır, dolayısıyla sağ taraf derecesi en çok $d - 1$ olan bir polinomdur. O hâlde $A$'nın Hilbert-Samuel polinomunun (Bölüm 9) $d(A)$ derecesi en çok $d - 1$'dir; bu, $d(A) = \dim A = d$ ile çelişir (@thm:hsam-dimension). Demek ki $\varphi$ bir izomorfizmadır.
 :::
 
 ::: lean thm:rlr-graded

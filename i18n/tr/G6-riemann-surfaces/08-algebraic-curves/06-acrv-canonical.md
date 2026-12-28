@@ -29,7 +29,7 @@ $|K|$ taban noktasız olduğundan $\varphi_K$, ancak ve ancak bütün $p, q \in 
 ::: proposition prop:acrv-hyperelliptic-canonical (Hipereliptik durum) {lean="none: the proof uses the theorem on the canonical map, which rests on the Riemann-Roch theorem that Mathlib does not have"}
 $X$, cinsi $g \geq 2$ olan hipereliptik bir yüzey ve $f$, $X$ üzerinde derecesi $2$ olan bir fonksiyon olsun. $\Omega(X)$'in uygun bir tabanında
 $$ \varphi_K = (1 : f : f^2 : \dots : f^{g - 1}) . $$ {#eq:acrv-hyperelliptic-canonical}
-olur. Demek ki $\varphi_K$, $f$ ve ardından $\mathbb{P}^1$'in, derecesi $g - 1$ olan rasyonel normal eğri olarak gömülmesidir. $X$ üzerinde derecesi $2$ olan öteki her fonksiyon, $ae - bc \neq 0$ ile, $(af + b)/(cf + e)$'dir.
+Demek ki $\varphi_K$, $f$ ve ardından $\mathbb{P}^1$'in, derecesi $g - 1$ olan rasyonel normal eğri olarak gömülmesidir. $X$ üzerinde derecesi $2$ olan öteki her fonksiyon, $ae - bc \neq 0$ ile, $(af + b)/(cf + e)$'dir.
 :::
 
 ::: proof

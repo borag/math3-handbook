@@ -19,7 +19,7 @@ Bir $f\colon A \to B$ morfizması için $f[n]\colon A[n] \to B[n]$ morfizması $
 
 Demek ki $C[1]$, @fig:chcx-shift içindeki gibi, diferansiyeli ters işaretli olan ve bir yer sola taşınmış $C$'dir. $0$ derecesindeki bir $M$ nesnesi, $-n$ derecesinde $M$ olan $M[n]$'ye dönüşür. İşaret çekirdekleri ve görüntüleri değiştirmez, dolayısıyla
 $$ H^i(C[n]) = H^{i+n}(C), \qquad H^i(f[n]) = H^{i+n}(f) . $$
-olur. Kaydırma, $C[n][m] = C[n+m]$ olan bir $\mathsf{Ch}(\mathcal{A})$ otomorfizmasıdır. $f - g = ds + sd$ ise $s' = (-1)^n s$ olmak üzere $f[n] - g[n]$, $d_{B[n]}s' + s'd_{A[n]}$'dir. Demek ki kaydırma $\mathsf{K}(\mathcal{A})$'nın da bir otomorfizmasıdır.
+Kaydırma, $C[n][m] = C[n+m]$ olan bir $\mathsf{Ch}(\mathcal{A})$ otomorfizmasıdır. $f - g = ds + sd$ ise $s' = (-1)^n s$ olmak üzere $f[n] - g[n]$, $d_{B[n]}s' + s'd_{A[n]}$'dir. Demek ki kaydırma $\mathsf{K}(\mathcal{A})$'nın da bir otomorfizmasıdır.
 
 ::: figure fig:chcx-shift {fig=a10-chcx-shift width=0.95}
 Bir kompleks ve kaydırılmışı. $C^i$ terimi $C[1]$'de $i - 1$ derecesinde durur ve her diferansiyelin işareti değişmiştir.

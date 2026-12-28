@@ -30,7 +30,7 @@ Bir $C \otimes_B \Omega_{B/A} \to M$ doğrusal dönüşümü bir $B \to M$ $A$-t
 
 *Madde 2, parçalanma.* $s$ verilsin. $b \in B$ için $D(b) = b - s(\bar{b}) \in J/J^2$ koyun. $B/J^2$ halkasında
 $$ D(bb') = bb' - s(\bar{b})s(\bar{b}') = b\,D(b') + s(\bar{b}')\,D(b) = \bar{b}\,D(b') + \bar{b}'D(b) . $$
-olur. Demek ki $D$, $b \in J$ için $D(b) = b$ olan bir $B \to J/J^2$ $A$-türetmesidir. $C \otimes_B \Omega_{B/A}$ üzerinde $\rho\beta = 1$ olan bir $\rho$ doğrusal dönüşümü verir. Tersine, $\rho\beta = 1$ olsun ve $D(b) = \rho(1 \otimes db)$ koyun. $B$'den $B/J^2$'ye giden $b \mapsto b - D(b)$ dönüşümü $A$-cebirlerinin bir homomorfizmasıdır, çünkü $D(b)D(b')$ çarpımları $0$'dır. $J$ üzerinde $0$'dır, dolayısıyla $s$'yi verir.
+Demek ki $D$, $b \in J$ için $D(b) = b$ olan bir $B \to J/J^2$ $A$-türetmesidir. $C \otimes_B \Omega_{B/A}$ üzerinde $\rho\beta = 1$ olan bir $\rho$ doğrusal dönüşümü verir. Tersine, $\rho\beta = 1$ olsun ve $D(b) = \rho(1 \otimes db)$ koyun. $B$'den $B/J^2$'ye giden $b \mapsto b - D(b)$ dönüşümü $A$-cebirlerinin bir homomorfizmasıdır, çünkü $D(b)D(b')$ çarpımları $0$'dır. $J$ üzerinde $0$'dır, dolayısıyla $s$'yi verir.
 :::
 
 ::: example ex:smo-not-injective (Soldaki dönüşümlerin çekirdeği olabilir)

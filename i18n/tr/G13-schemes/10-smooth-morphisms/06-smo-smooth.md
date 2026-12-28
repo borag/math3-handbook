@@ -47,7 +47,7 @@ $B = A[x_1, \dots, x_n]/(f_1, \dots, f_r)$ ve $x \in \operatorname{Spec} B$ olsu
 ::: proof
 Değişkenleri, minör $h = \det(\partial f_i/\partial x_j)_{i, j \le r}$ olacak biçimde sıralayın. Bir $g \in A[x_1, \dots, x_n]$ kaldırmasıyla herhangi bir $b \in B$ için
 $$ B_b = A[y, x_1, \dots, x_n]/(gy - 1, f_1, \dots, f_r) . $$
-olur. Bu sunumun $y, x_1, \dots, x_r$ değişkenlerine ait minörü $g \cdot h$'dir, çünkü $y$, $f_i$'lerde geçmez. Birinci iddiada $b = h$ alın. İkinci iddiada $h$, $B$'de tersinirdir. İki durumda da $gh$, $B_b$'de tersinirdir ve göreli boyut $(n + 1) - (r + 1)$'dir.
+Bu sunumun $y, x_1, \dots, x_r$ değişkenlerine ait minörü $g \cdot h$'dir, çünkü $y$, $f_i$'lerde geçmez. Birinci iddiada $b = h$ alın. İkinci iddiada $h$, $B$'de tersinirdir. İki durumda da $gh$, $B_b$'de tersinirdir ve göreli boyut $(n + 1) - (r + 1)$'dir.
 :::
 
 ## Örnekler

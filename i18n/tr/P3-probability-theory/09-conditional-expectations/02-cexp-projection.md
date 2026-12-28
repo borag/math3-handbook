@@ -45,9 +45,9 @@ $X$ integrallenebilir olsun. O zaman $\mathbb{E}[X \mid \mathcal{G}]$ vardır. $
 ::: proof
 Önce $X \ge 0$ olan $X \in L^2$ alalım ve $Y$ izdüşüm olsun. $G = \{Y < 0\}$ kümesi $\mathcal{G}$ içindedir ve $\mathbb{E}[Y \mathbf{1}_G] = \mathbb{E}[X \mathbf{1}_G] \ge 0$ olur. $G$ üzerinde negatif olan bir değişkenin $G$ üzerindeki integrali, $\mathbb{P}(G) = 0$ olmadıkça negatiftir. Yani hemen hemen kesin olarak $Y \ge 0$ olur. Farklara uygulandığında izdüşüm sıralamayı korur: $L^2$ içinde $X \le X'$ ise hemen hemen kesin olarak $Y \le Y'$ olur.
 
-Şimdi $X \ge 0$ integrallenebilir olsun. $X_n = \min(X, n)$ değişkenleri sınırlıdır, bu yüzden $L^2$ içindedir ve $X$'e doğru artar. $Y_n$ onların izdüşümleri olsun. İlk adım gereğince sıfır ölçülü bir $N$ kümesinin dışında $0 \le Y_1 \le Y_2 \le \cdots$ olur. $N$ dışında $Y = \lim_n Y_n$, $N$ üzerinde $Y = 0$ alalım. $N \in \mathcal{G}$ olduğundan $Y$ değişkeni $\mathcal{G}$-ölçülebilirdir. $G \in \mathcal{G}$ için monoton yakınsaklık teoremi (N6, @thm:mct-monotone) iki kez kullanılınca
+Şimdi $X \ge 0$ integrallenebilir olsun. $X_n = \min(X, n)$ değişkenleri sınırlıdır, bu yüzden $L^2$ içindedir ve $X$'e doğru artar. $Y_n$ onların izdüşümleri olsun. İlk adım gereğince sıfır ölçülü bir $N$ kümesinin dışında $0 \le Y_1 \le Y_2 \le \cdots$ olur. $N$ dışında $Y = \lim_n Y_n$, $N$ üzerinde $Y = 0$ alalım. $N \in \mathcal{G}$ olduğundan $Y$ değişkeni $\mathcal{G}$-ölçülebilirdir. $G \in \mathcal{G}$ için monoton yakınsaklık teoremi (N6, @thm:mct-monotone) iki kez kullanılınca şu elde edilir:
 $$ \mathbb{E}[Y \mathbf{1}_G] = \lim_n \mathbb{E}[Y_n \mathbf{1}_G] = \lim_n \mathbb{E}[X_n \mathbf{1}_G] = \mathbb{E}[X \mathbf{1}_G] . $$
-elde edilir. $G = \Omega$ için bu, $\mathbb{E}[Y] = \mathbb{E}[X] < \infty$ olduğunu gösterir. Yani $Y$ integrallenebilirdir ve $\mathbb{E}[X \mid \mathcal{G}]$'nin bir sürümüdür.
+$G = \Omega$ için bu, $\mathbb{E}[Y] = \mathbb{E}[X] < \infty$ olduğunu gösterir. Yani $Y$ integrallenebilirdir ve $\mathbb{E}[X \mid \mathcal{G}]$'nin bir sürümüdür.
 
 Genel bir integrallenebilir $X$ için $X = X^+ - X^-$ yazalım ve $Y = \mathbb{E}[X^+ \mid \mathcal{G}] - \mathbb{E}[X^- \mid \mathcal{G}]$ alalım. Her iki terim de @eq:cexp-defining eşitliğini sağlar, dolayısıyla fark da sağlar.
 :::

@@ -64,7 +64,7 @@ Koboyutu 1 olan bir alt uzay, 0'dan geçen bir [[hyperplane>|hiperdüzlem]]dir. 
 
 Koboyut, bir alt uzaylar zinciri boyunca toplanır. $U \subseteq W \subseteq V$ ise @thm:quo-third-isomorphism, $(V/U)/(W/U) \cong V/W$ izomorfizmasını verir ve böylece
 $$ \operatorname{codim}_V U = \operatorname{codim}_V W + \operatorname{codim}_W U . $$ {#eq:quo-codim-add}
-olur. Burada $\operatorname{codim}_V U$, $U$'nun $V$ içindeki koboyutudur. @thm:quo-dimension içindeki taban, bir $X$ uzayının her $Y$ alt uzayı için $\dim X = \dim Y + \dim X/Y$ olduğunu kardinal sayılar olarak gösterir. Bunu $X = V/U$ ve $Y = W/U$ için uygulayın. $Y$'nin boyutu $\operatorname{codim}_W U$'dur.
+Burada $\operatorname{codim}_V U$, $U$'nun $V$ içindeki koboyutudur. @thm:quo-dimension içindeki taban, bir $X$ uzayının her $Y$ alt uzayı için $\dim X = \dim Y + \dim X/Y$ olduğunu kardinal sayılar olarak gösterir. Bunu $X = V/U$ ve $Y = W/U$ için uygulayın. $Y$'nin boyutu $\operatorname{codim}_W U$'dur.
 
 ::: check chk:quo-codimension
 1. $\mathbb{R}[x]$ içinde $p(0) = p'(0) = 0$ olan $p$ polinomları kümesinin koboyutu kaçtır?

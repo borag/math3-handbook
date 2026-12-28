@@ -31,7 +31,7 @@ $f$'nin konisi. Üst satır, $-d$ diferansiyeliyle, $A[1]$'dir; alt satır $B$'d
 2. *$\mathbb{Z}$ üzerinde $6$ ile çarpma.* Koni, $H^{-1} = 0$ ve $H^0 = \mathbb{Z}/6$ olmak üzere, $\mathbb{Z} \xrightarrow{6} \mathbb{Z}$'dir. Genel olarak, $C$ burulmasız grupların bir kompleksi ise $n\colon C \to C$'nin konisinin kohomolojisi $C/nC$'ninkidir. Bunun nedenini @prop:lexh-ses-cone verir.
 3. *Birim morfizma.* $\operatorname{cone}(1_A)$'nın terimleri $A^{i+1} \oplus A^i$'dir ve $d(a, a') = (-da,\ a + da')$'dür. $h(a, a') = (a', 0)$ alın. O zaman
 $$ dh(a, a') + hd(a, a') = (-da',\ a') + (a + da',\ 0) = (a, a') . $$ {#eq:lexh-cone-identity}
-olur. Demek ki $\operatorname{cone}(1_A)$ her $A$ kompleksi için büzülebilirdir.
+Demek ki $\operatorname{cone}(1_A)$ her $A$ kompleksi için büzülebilirdir.
 :::
 
 ## Bir koninin dizisi
@@ -90,7 +90,7 @@ Tersine, $g$, $gf - 1 = dp + pd$ ve $1 - fg = dq + qd$ olan, komplekslerin bir m
 $$ dh_0 + h_0d = 1 + N, \qquad N(a, b) = \bigl(0,\ (fp + qf)a\bigr) . $$
 Burada $N^2 = 0$'dır. Ayrıca $d(dh_0 + h_0d) = dh_0d = (dh_0 + h_0d)d$ olduğundan $dh_0 + h_0d$, $d$ ile değişmelidir. Demek ki $N$, $d$ ile değişmelidir. $h = h_0(1 - N)$ alın. O zaman
 $$ dh + hd = (dh_0 + h_0d)(1 - N) = (1 + N)(1 - N) = 1 . $$
-olur. Demek ki $\operatorname{cone}(f)$ büzülebilirdir.
+Demek ki $\operatorname{cone}(f)$ büzülebilirdir.
 :::
 
 $p$ ve $q$ homotopileri birbirinden bağımsız seçildiğinden $N$ ile yapılan düzeltme gereklidir. Demek ki büzülebilir koniler homotopi denkliklerine, asiklik koniler kuazi izomorfizmalara aittir.

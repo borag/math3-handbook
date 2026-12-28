@@ -11,7 +11,7 @@ Bu kısım Kahn ve Kalai sanısını açık sabitlerle ispatlar. İspat Park ve 
 ::: theorem thm:kkc-park-pham (Park-Pham teoremi) {lean="none: the Park-Pham theorem is a long proof"}
 $\mathcal{F}$, sonlu bir kümenin alt kümelerinden oluşan, aşikâr olmayan bir yukarı küme ve $q = q(\mathcal{F})$, $\ell = \ell(\mathcal{F})$ olsun. O zaman
 $$ p_c(\mathcal{F}) \le 16 \, q \, \big( \lfloor \log_2 \ell \rfloor + 1 \big) . $$ {#eq:kkc-park-pham}
-olur. $\ell \ge 2$ ise $p_c(\mathcal{F}) \le 32 \, q \log_2 \ell < 46.2 \, q \ln \ell$'dir.
+$\ell \ge 2$ ise $p_c(\mathcal{F}) \le 32 \, q \log_2 \ell < 46.2 \, q \ln \ell$'dir.
 :::
 
 Bu sonuca **Park-Pham teoremi** (Park-Pham theorem) deriz. İkinci biçim birinciden çıkar: $\ell \ge 2$ için $\lfloor \log_2 \ell \rfloor \ge 1$'dir, dolayısıyla $\lfloor \log_2 \ell \rfloor + 1 \le 2 \log_2 \ell$ ve $32 / \ln 2 < 46.2$ olur. $K = 46.2$ sabiti en iyisi değildir. Önemli olan, bir sabitin var olması ve $\mathcal{F}$'ye bağlı olmamasıdır. @thm:kkc-q-le-pc ile birlikte teorem, $p_c$'yi, sabit çarpanlar farkıyla, $q$ ile $q \log \ell$ arasına yerleştirir.

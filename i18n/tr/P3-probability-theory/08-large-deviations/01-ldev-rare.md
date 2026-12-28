@@ -32,9 +32,9 @@ $\frac12 \le x < 1$ olsun. $k = \lceil xn \rceil$, $k \ge xn$ koşulunu sağlaya
 $$ \frac{1}{n + 1} \, e^{-n I(y)} \le \mathbb{P}(S_n \ge xn) \le e^{-n I(x)} . $$ {#eq:ldev-coin-bounds}
 Sağ taraf Chernoff sınırıdır. Sol taraf için hilesiz madenî parayı, $y$ olasılıkla tura veren parayla karşılaştırın. Kısa bir hesap şunu verir:
 $$ 2^{-n} = y^k (1 - y)^{n - k} \, e^{-n I(y)} , $$
-çünkü sağ tarafın $\log$ değeri $k \log y + (n - k) \log (1 - y) - k \log (2y) - (n - k) \log (2(1 - y)) = -n \log 2$ olur. Buradan
+çünkü sağ tarafın $\log$ değeri $k \log y + (n - k) \log (1 - y) - k \log (2y) - (n - k) \log (2(1 - y)) = -n \log 2$ olur. Buradan şu çıkar:
 $$ \mathbb{P}(S_n \ge xn) \ge \mathbb{P}(S_n = k) = \binom{n}{k} y^k (1 - y)^{n - k} \, e^{-n I(y)} . $$
-çıkar. $\binom{n}{k} y^k (1 - y)^{n - k}$ çarpanı, $n$ denemeli ve başarı olasılığı $y = k/n$ olan binom dağılımının $k$'deki kütlesidir. Bu kütleler $k$'ye kadar artar, $k$'den sonra azalır. Çünkü $j + 1$ ve $j$'deki kütlelerin oranı $\frac{(n - j) y}{(j + 1)(1 - y)}$'dir ve bu oran ancak ve ancak $j + 1 \le k + y$ ise en az $1$'dir. Demek ki $k$'deki kütle, toplamı $1$ olan $n + 1$ kütlenin en büyüğüdür ve en az $1/(n + 1)$'dir.
+$\binom{n}{k} y^k (1 - y)^{n - k}$ çarpanı, $n$ denemeli ve başarı olasılığı $y = k/n$ olan binom dağılımının $k$'deki kütlesidir. Bu kütleler $k$'ye kadar artar, $k$'den sonra azalır. Çünkü $j + 1$ ve $j$'deki kütlelerin oranı $\frac{(n - j) y}{(j + 1)(1 - y)}$'dir ve bu oran ancak ve ancak $j + 1 \le k + y$ ise en az $1$'dir. Demek ki $k$'deki kütle, toplamı $1$ olan $n + 1$ kütlenin en büyüğüdür ve en az $1/(n + 1)$'dir.
 :::
 
 $y \to x$ olduğundan ve $I$, $[0, 1]$ üzerinde sürekli olduğundan, @eq:ldev-coin-bounds eşitsizliğinin iki tarafı şunu verir:

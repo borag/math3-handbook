@@ -60,9 +60,9 @@ $Q_8$'de mertebesi 2 olan tek eleman $-1$'dir. Bu yüzden her bileşim serisi $\
 :::
 
 ::: solution exr:jh-pq-squared
-$\mathbb{Z}/p^2 q$ grubunun, $p^2 q$'yu bölen her mertebeden tek bir alt grubu vardır. Bir bileşim serisi mertebeyi bir sırayla $p, p, q$ ile böler ve üç sıra vardır. Serilerin mertebeleri
+$\mathbb{Z}/p^2 q$ grubunun, $p^2 q$'yu bölen her mertebeden tek bir alt grubu vardır. Bir bileşim serisi mertebeyi bir sırayla $p, p, q$ ile böler ve üç sıra vardır. Serilerin mertebeleri şunlardır:
 $$ p^2 q, \ pq, \ q, \ 1; \qquad p^2 q, \ pq, \ p, \ 1; \qquad p^2 q, \ p^2, \ p, \ 1 . $$
-olur. Her birinde iki tane $\mathbb{Z}/p$ ve bir tane $\mathbb{Z}/q$ çarpanı vardır, bu yüzden seriler denktir.
+Her birinde iki tane $\mathbb{Z}/p$ ve bir tane $\mathbb{Z}/q$ çarpanı vardır, bu yüzden seriler denktir.
 :::
 
 ::: solution exr:jh-dihedral

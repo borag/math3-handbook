@@ -27,7 +27,7 @@ $$ \lVert X \tilde b - y \rVert^2 \le \frac{1 + \varepsilon}{1 - \varepsilon} \,
 ::: proof
 $V$, $[X \ y]$'nin sütun uzayı olsun. Her $b$ için $Xb - y = [X \ y] \begin{bmatrix} b \\ -1 \end{bmatrix}$ artığı $V$ içindedir; her $c$ için $Xc$ de öyledir. $SXc = 0$ ise @eq:jll-embedding gereğince $(1 - \varepsilon) \lVert Xc \rVert^2 \le \lVert SXc \rVert^2 = 0$ olur, dolayısıyla $Xc = 0$ ve $X$'in rankı $p$ olduğundan $c = 0$'dır. Demek ki $SX$'in rankı $p$'dir. Şimdi
 $$ (1 - \varepsilon) \lVert X \tilde b - y \rVert^2 \le \lVert S(X \tilde b - y) \rVert^2 \le \lVert S(X \hat b - y) \rVert^2 \le (1 + \varepsilon) \lVert X \hat b - y \rVert^2 . $$
-olur. Birinci ve son adım @eq:jll-embedding koşuludur; ortadaki adım, $\tilde b$ taslaktaki artığı minimize ettiği için geçerlidir.
+Birinci ve son adım @eq:jll-embedding koşuludur; ortadaki adım, $\tilde b$ taslaktaki artığı minimize ettiği için geçerlidir.
 :::
 
 ::: lean thm:jll-sketch

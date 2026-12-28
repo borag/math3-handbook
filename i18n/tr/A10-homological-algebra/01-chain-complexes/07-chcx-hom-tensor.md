@@ -31,7 +31,7 @@ Derecesi $n$ olan bir $f$ elemanı, $A^i \to B^{i+n} = B[n]^i$ morfizmalarından
 
 $g$'nin derecesi $n - 1$ olsun; o zaman $g$, $A^i \to B[n]^{i-1}$ morfizmalarından oluşan bir ailedir. $s = (-1)^n g$ alın. O zaman
 $$ d(g) = d_B g + (-1)^n g d_A = d_{B[n]} s + s d_A . $$
-olur. Demek ki $n$ derecesindeki kosınırlar, $0$'a homotop olan $A \to B[n]$ morfizmalarıdır.
+Demek ki $n$ derecesindeki kosınırlar, $0$'a homotop olan $A \to B[n]$ morfizmalarıdır.
 :::
 
 ::: example ex:chcx-hom-small (Mertebesi iki olan homotopi sınıfları)

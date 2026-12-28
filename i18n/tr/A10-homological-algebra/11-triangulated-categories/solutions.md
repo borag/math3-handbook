@@ -116,7 +116,7 @@ $vu = 0$ ve $u \circ w[-1] = 0$ olduğundan kareler değişmelidir. TR3'teki eş
 
 $w(c - 1) = 0$'dan, bir $k\colon C \to Y$ için $c = 1 + vk$ elde ederiz. $(e - 1)v = 0$'dan, bir $l\colon X[1] \to C$ için $e = 1 + lw$ elde ederiz. Dolayısıyla
 $$ 0 = ec = c + lwc = 1 + vk + lw . $$
-olur. Soldan $w$ ile bileşke alırız ve $wv = 0$'ı kullanırız. Dolayısıyla $w = -wlw$ olur.
+Soldan $w$ ile bileşke alırız ve $wv = 0$'ı kullanırız. Dolayısıyla $w = -wlw$ olur.
 
 $g\colon A \to B$ herhangi bir morfizma olsun. TR1 ve TR2 gereğince $g$, $B = X[1]$ ile seçkin bir $(u, v', g)$ üçgeninin üçüncü morfizmasıdır. @prop:tria-five gereğince $g = wa$ olan bir $a\colon A \to C(u)$ izomorfizması vardır. $h = -a^{-1}l$ için $ghg = -wlwa = wa = g$ elde ederiz.
 :::

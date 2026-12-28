@@ -119,9 +119,9 @@ $h > \operatorname{arcosh} R$ olsun ve $u$ bir zar olsun. @prop:eql-annulus gere
 :::
 
 ::: solution exr:eql-scherk
-Burada $u_{xy} = 0$'dır ve denklem $\frac{f''}{1 + (f')^2} = - \frac{g''}{1 + (g')^2}$'dir. Sol taraf $x$'e, sağ taraf $y$'ye bağlıdır, dolayısıyla ikisi de bir $a$ sabitine eşittir. $a = 0$ için $u$ fonksiyonu afindir. $a \ne 0$ için $(\arctan f')' = a$'dır, dolayısıyla $f' = \tan(ax + b)$ ve $g' = - \tan(ay + b')$'dür. Buradan
+Burada $u_{xy} = 0$'dır ve denklem $\frac{f''}{1 + (f')^2} = - \frac{g''}{1 + (g')^2}$'dir. Sol taraf $x$'e, sağ taraf $y$'ye bağlıdır, dolayısıyla ikisi de bir $a$ sabitine eşittir. $a = 0$ için $u$ fonksiyonu afindir. $a \ne 0$ için $(\arctan f')' = a$'dır, dolayısıyla $f' = \tan(ax + b)$ ve $g' = - \tan(ay + b')$'dür. Buradan şu çıkar:
 $$ u(x, y) = \frac1a \log \frac{\cos(ay + b')}{\cos(ax + b)} + b'' . $$
-çıkar. Bu, iki kosinüsün de pozitif olduğu, kenarı $\frac{\pi}{|a|}$ olan açık kare üzerinde vardır.
+Bu, iki kosinüsün de pozitif olduğu, kenarı $\frac{\pi}{|a|}$ olan açık kare üzerinde vardır.
 
 Merkezi $0$ ve yarıçapı $\varrho$ olan disk için $b = b' = b'' = 0$ ve $a = \frac1\varrho \arctan s$ olsun. O zaman $a \varrho < \frac\pi2$'dir ve disk karenin içindedir. $k(\tau) = \tan^2 (a \sqrt\tau)$ fonksiyonu, katsayıları $\ge 0$ ve $k(0) = 0$ olan, $\tau$'ya göre bir kuvvet serisidir. Demek ki dışbükeydir ve $|\nabla u|^2 = k(x^2) + k(y^2) \le k(x^2 + y^2) \le k(\varrho^2) = s^2$'dir. Eşitlik $(\varrho, 0)$'da geçerlidir. Başka bir disk için merkezi $b$ ve $b'$ sabitleriyle $0$'a kaydırırız.
 :::

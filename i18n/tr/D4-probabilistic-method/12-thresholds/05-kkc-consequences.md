@@ -35,7 +35,7 @@ $T$, $s$ ayrıttan oluşan bir küme olsun. $s = n$ ise $T \subseteq C$ olması 
 
 $s = 0$ için sınır $1 \le 1$'dir. Şimdi $1 \le s \le n - 1$ olsun. $T$ bir Hamilton döngüsünün içindeyse $T$ bir *doğrusal ormandır*: derecesi $3$ ya da daha büyük olan köşesi ve döngüsü olmayan, $c \ge 1$ yolun ayrık birleşimi. Bu yollar $s + c$ köşeyi örter. Her yolu tek bir birime büzün. Öteki $n - s - c$ köşe de birimdir, dolayısıyla $n - s$ birim vardır. $T$'yi içeren bir Hamilton döngüsü, her yol için bir yönle birlikte, birimlerin döngüsel bir sırasıdır. Ters çevirme farkıyla $(n - s - 1)!/2$ döngüsel sıra ve yönler için $2^c$ seçim vardır, dolayısıyla $T$'yi $2^{c-1} (n - s - 1)!$ döngü içerir. Doğrudan bir saymanın gösterdiği gibi, formül $n - s \le 2$ olduğunda da geçerlidir. Demek ki $c \le s$ ve $m = n - 1$ için @lem:kkc-falling ile
 $$ \mathbb{P}(T \subseteq C) = \frac{2^{c-1} (n - s - 1)!}{(n - 1)!/2} = \frac{2^c}{(n - 1)^{\underline{s}}} \le \frac{2^s e^s}{(n - 1)^s} = \tau^s . $$
-olur. $T$ bir doğrusal orman değilse ve $s < n$ ise $\mathbb{P}(T \subseteq C) = 0$'dır.
+$T$ bir doğrusal orman değilse ve $s < n$ ise $\mathbb{P}(T \subseteq C) = 0$'dır.
 :::
 
 Sınırın mertebesi doğrudur. Bir Hamilton döngüsü her köşenin derecesinin en az $2$ olmasını gerektirir, dolayısıyla mükemmel eşlemelerde olduğu gibi, büyük $n$ için $p_c(\mathcal{F}) > \ln n / n$'dir. Gerçek değer, @prop:gnp-hamilton gereğince $(\ln n + \ln \ln n + O(1))/n$'dir. $32e$ sabiti, @fig:kkc-hamilton ile görüldüğü gibi, $1$'den uzaktır, ama ispat, Hamilton döngüleri hakkında bir sayma dışında hiçbir şey kullanmadı. Beklenen değer eşiği $1/n$ mertebesindedir: $1$ köşesindeki ayrıt ikilileri, bedeli $\binom{n-1}{2} p^2$ olan bir örtü oluşturur, dolayısıyla $q(\mathcal{F}) \ge 1/\sqrt{(n - 1)(n - 2)} > 1/(n - 1)$'dir ve @prop:kkc-spread-bound $q(\mathcal{F}) < 2e/(n - 1)$ verir.
@@ -58,7 +58,7 @@ $\Phi(n)$, $n$ köşe üzerindeki tam $k$-düzgün hiperçizgenin mükemmel eşl
 
 $M$ düzgün dağılımlı rastgele bir mükemmel eşleme, $T$ de $s$ ayrıttan oluşan bir küme olsun. $T$ bir eşleme değilse $\mathbb{P}(T \subseteq M) = 0$'dır. Eşlemeyse $T$'yi içeren mükemmel eşlemeler, öteki $n - ks$ köşenin mükemmel eşlemeleridir. $m_j = n - jk$ ile
 $$ \mathbb{P}(T \subseteq M) = \frac{\Phi(n - ks)}{\Phi(n)} = \prod_{j=0}^{s-1} \binom{m_j - 1}{k - 1}^{-1} . $$
-olur. $\binom{m}{k} \ge (m/k)^k$'den $\binom{m - 1}{k - 1} = \frac{k}{m} \binom{m}{k} \ge (m/k)^{k-1}$ elde ederiz. Demek ki her çarpan en çok $(k/m_j)^{k-1}$'dir ve
+$\binom{m}{k} \ge (m/k)^k$'den $\binom{m - 1}{k - 1} = \frac{k}{m} \binom{m}{k} \ge (m/k)^{k-1}$ elde ederiz. Demek ki her çarpan en çok $(k/m_j)^{k-1}$'dir ve
 $$ \mathbb{P}(T \subseteq M) \le \Big( \prod_{j=0}^{s-1} \frac{k}{n - jk} \Big)^{k-1} = \Big( \frac{1}{(n/k)^{\underline{s}}} \Big)^{k-1} \le \Big( \frac{e k}{n} \Big)^{(k-1)s} , $$
 olur; son adım, $m = n/k$ ile @lem:kkc-falling gereğincedir. Demek ki $M$'nin dağılımı, $\tau = (ek/n)^{k-1}$ ile $\tau$-yayılmıştır ve @cor:kkc-fknp sınırı verir.
 :::
@@ -85,7 +85,7 @@ $\sigma$ düzgün dağılımlı rastgele bir permütasyon ve $S = \sigma(Y)$ ols
 
 $T \subseteq \sigma(Y)$ olayı, $\varphi = \sigma^{-1}$'in $V(T)$'ye kısıtlanmışının, $T$'nin her ayrıtını $Y$'nin bir ayrıtına götürdüğünü söyler. Böyle dönüşümleri sayalım. $T$'nin her bileşeninde bir kök seçin ve köşeleri, kökten sonraki her köşenin listede daha önce gelen bir komşusu olacak biçimde listeleyin. Kökün en çok $n$ görüntüsü vardır. Sonraki her köşe, daha önce gelen o komşunun görüntüsünün bir komşusuna gitmek zorundadır, dolayısıyla en çok $\Delta$ görüntüsü vardır. $v$ köşeli bir bileşenin $v - 1$ ayrıtı vardır, dolayısıyla en çok $n^c \Delta^s$ tane böyle dönüşüm vardır. $V(T)$'den $[n]$'ye giden her birebir dönüşüm, $1 / n^{\underline{s+c}}$ olasılıkla $\sigma^{-1}$'in kısıtlanmışıdır. @lem:kkc-falling gereğince ve $c \le s$ ile
 $$ \mathbb{P}(T \subseteq S) \le \frac{n^c \Delta^s}{n^{\underline{s+c}}} \le \frac{n^c \Delta^s e^{s+c}}{n^{s+c}} = \Big( \frac{e \Delta}{n} \Big)^s e^c \le \Big( \frac{e^2 \Delta}{n} \Big)^s . $$
-olur. Demek ki $S$'nin dağılımı, $\tau = e^2 \Delta / n$ ile $\tau$-yayılmıştır ve @cor:kkc-fknp sınırı verir.
+Demek ki $S$'nin dağılımı, $\tau = e^2 \Delta / n$ ile $\tau$-yayılmıştır ve @cor:kkc-fknp sınırı verir.
 :::
 
 Bir yol için $\Delta = 2$'dir ve sınır $\ln n / n$ mertebesindedir; kapsayan bir yolu olan bir çizgenin yalıtılmış köşesi olmadığından bu mertebe doğrudur. Bir yıldız için $\Delta = n - 1$'dir ve sınır işe yaramaz; böyle de olmalıdır: yıldız, derecesi $n - 1$ olan bir köşe gerektirir ve böyle bir köşe yalnızca $1$ yakınındaki $p$ için ortaya çıkar. Derecenin sınırlı olduğu durumda mertebesi doğru olan sınırı Montgomery ispatladı; bu sınırı Kahn sanı olarak ortaya atmıştı.

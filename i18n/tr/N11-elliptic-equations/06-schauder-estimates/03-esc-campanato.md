@@ -25,7 +25,7 @@ $U \subset \mathbb{R}^n$ açık ve $0 < \gamma \le 1$ olsun. $V \subset U$, $R_0
 $$ J(u, U_r(x)) \le M^2 \, r^{n + 2\gamma} \qquad \text{şunların hepsi için: } x \in V , \ 0 < r \le R_0 . $$ {#eq:esc-campanato}
 O zaman $u$, $V$'de hemen her yerde, yine $u$ dediğimiz sürekli bir fonksiyonla uyuşur ve
 $$ |u(x) - u(y)| \le C M |x - y|^\gamma \ \text{\ şunlar için: } x, y \in V, \ |x - y| \le \tfrac12 R_0 , \qquad \sup_V |u| \le C \big( R_0^{-n/2} \lVert u \rVert_{L^2(U)} + R_0^\gamma M \big) . $$ {#eq:esc-campanato-result}
-olur. $C$ sabiti yalnızca $n$, $\gamma$ ve $\kappa$'ya bağlıdır.
+$C$ sabiti yalnızca $n$, $\gamma$ ve $\kappa$'ya bağlıdır.
 :::
 
 Buna Hölder sürekliliğinin **Campanato karakterizasyonu** (Campanato's characterization) deriz. $\kappa$ üzerindeki koşul, her sınırlı dışbükey küme için $V = U$ ile sağlanır. $d$ kümenin çapı ve $r \le d$ ise $U$, $\{ x + \frac rd (y - x) : y \in U \}$ kümesini içerir; bu küme $B_r(x)$'in içindedir ve ölçüsü $\frac{r^n}{d^n} |U|$'dur. Demek ki bütün $r \le d$ için $\kappa = |U| / d^n$'dir. Bir yuvar için bu $2^{-n} \omega_n$, bir yarım yuvar için $2^{-n-1} \omega_n$'dir.

@@ -18,7 +18,7 @@ $K$ tam olsun ve $f(x) = a_nx^n + \dots + a_1x + a_0 \in K[x]$ indirgenemez ve d
 ::: proof
 1. $f(x)$'i mutlak değeri en büyük olan bir katsayıya bölüyor ve $\lVert f \rVert = 1$ olduğunu varsayıyoruz. $\lvert a_0 \rvert < 1$ ve $\lvert a_n \rvert < 1$ olduğunu varsayalım. $r$, $\lvert a_r \rvert = 1$ olan en küçük indis olsun. O zaman $0 < r < n$ ve
 $$ \bar f = x^r \cdot (\bar a_nx^{n - r} + \dots + \bar a_{r + 1}x + \bar a_r) , \qquad \bar a_r \neq 0 . $$ {#eq:lhen-ends}
-olur. İki çarpan aralarında asaldır, çünkü $0$ ikincinin bir kökü değildir. @thm:lhen-factorization gereğince $f(x)$'in $K[x]$'te derecesi $r$ olan bir çarpanı vardır. Bu, indirgenemezlikle çelişir.
+İki çarpan aralarında asaldır, çünkü $0$ ikincinin bir kökü değildir. @thm:lhen-factorization gereğince $f(x)$'in $K[x]$'te derecesi $r$ olan bir çarpanı vardır. Bu, indirgenemezlikle çelişir.
 2. Madde 1 gereğince bütün katsayılar $\lvert a_i \rvert \leq \max(\lvert a_0 \rvert, 1) = 1$ koşulunu sağlar.
 :::
 

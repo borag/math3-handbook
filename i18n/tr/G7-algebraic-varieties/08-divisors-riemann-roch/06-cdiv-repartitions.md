@@ -89,7 +89,7 @@ $k(C)$ üzerindeki $\Omega$ vektör uzayının boyutu $1$'dir.
 $$ L(nq) \times L(nq) \to \Omega(D - nq) , \qquad (f_1, f_2) \mapsto f_1\omega_1 + f_2\omega_2 $$ {#eq:cdiv-dual-map}
 birebirdir. Demek ki $2 \, l(nq) \le i(D - nq)$'dur. Solda Riemann teoremini kullanırız. Sağda, $n > \deg D$ ise $l(D - nq) = 0$'dır. Demek ki bütün büyük $n$'ler için
 $$ 2(n + 1 - g) \le n - \deg D - 1 + g . $$ {#eq:cdiv-dual-count}
-olur. $n$ büyükse bu yanlıştır.
+$n$ büyükse bu yanlıştır.
 :::
 
 ## Kanonik sınıf

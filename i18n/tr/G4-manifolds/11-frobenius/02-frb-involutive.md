@@ -62,7 +62,7 @@ $M$, boyutu $n \ge 2$ olan bir manifold olsun ve $\theta$, $M$ üzerinde hiçbir
 ::: proof
 $X$ ve $Y$, $\ker\theta$ içinde olsun. @eq:dfm-invariant-formula değişmez formülü gereğince
 $$ d\theta(X, Y) = X\big( \theta(Y) \big) - Y\big( \theta(X) \big) - \theta([X, Y]) = -\theta([X, Y]) . $$
-olur. $\ker\theta_p$ içindeki her vektör, $\ker\theta$ içindeki bir alanın $p$'deki değeridir. Bu alan, @eq:frb-kernel-frame çatısının sabit katsayılı bir bileşimidir. Demek ki $\ker\theta$ ancak ve ancak her $p$ için $d\theta_p$, $\ker\theta_p \times \ker\theta_p$ üzerinde sıfır oluyorsa involütiftir.
+$\ker\theta_p$ içindeki her vektör, $\ker\theta$ içindeki bir alanın $p$'deki değeridir. Bu alan, @eq:frb-kernel-frame çatısının sabit katsayılı bir bileşimidir. Demek ki $\ker\theta$ ancak ve ancak her $p$ için $d\theta_p$, $\ker\theta_p \times \ker\theta_p$ üzerinde sıfır oluyorsa involütiftir.
 
 Gerisi tek bir noktadaki doğrusal cebirdir. $T_pM$ için, $e_1, \dots, e_{n-1}$ elemanları $\ker\theta_p$ içinde olan bir $e_1, \dots, e_n$ tabanı seçin ve $e^1, \dots, e^n$ dual tabanı, $\theta_p = e^n$ olacak şekilde ölçekleyin. Şöyle yazın:
 $$ d\theta_p = \sum_{i < j < n} c_{ij} \, e^i \wedge e^j + \sum_{i < n} b_i \, e^i \wedge e^n . $$

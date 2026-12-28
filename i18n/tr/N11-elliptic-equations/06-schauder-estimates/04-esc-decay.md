@@ -13,7 +13,7 @@ $A_0$, $A_0 \xi \cdot \xi \ge a_0 |\xi|^2$ ve $|A_0 \xi| \le a_1 |\xi|$ olan sab
 ::: lemma lem:esc-decay (Sabit katsayılar için azalma)
 $v \in L^2(B_R)$, her $\rho < R$ için $H^1(B_\rho)$'da ve $B_\rho$'da $-\operatorname{div}(A_0 \nabla v) = 0$'ın bir zayıf çözümü olsun. O zaman $0 < r \le R$ için
 $$ \int_{B_r} v^2 \, dx \le C \Big( \frac rR \Big)^n \int_{B_R} v^2 \, dx , \qquad J(v, B_r) \le C \Big( \frac rR \Big)^{n+2} J(v, B_R) . $$ {#eq:esc-decay}
-olur. $C$ sabiti yalnızca $n$, $a_0$ ve $a_1$'e bağlıdır.
+$C$ sabiti yalnızca $n$, $a_0$ ve $a_1$'e bağlıdır.
 :::
 
 ::: proof

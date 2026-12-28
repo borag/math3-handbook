@@ -58,9 +58,9 @@ ifadesidir ve @eq:flp-horner-forward, @thm:flp-forward-backward içindeki kural�
 
 @eq:flp-horner-forward sınırı program çalışmadan önce geçerlidir ve çoğu zaman $n$'ye yakın bir çarpanla kötümserdir. Yürüyen hata sınırı ise değerle birlikte, ortaya çıkan sayılardan hesaplanır [@higham2002, Kısım 5.1]. Modelin ikinci biçimi gereğince $t_i = \operatorname{fl}(x \hat{q}_{i + 1})$ için $t_i (1 + \epsilon_i) = x \hat{q}_{i + 1}$ ve $\hat{q}_i (1 + \delta_i) = t_i + a_i$ olur. Böylece
 $$ \hat{q}_i = x \hat{q}_{i + 1} + a_i + f_i , \qquad f_i = -\epsilon_i t_i - \delta_i \hat{q}_i , \qquad \lvert f_i \rvert \le u \bigl( \lvert t_i \rvert + \lvert \hat{q}_i \rvert \bigr) . $$
-$e_i = \hat{q}_i - q_i$ hataları $e_n = 0$ ve $e_i = x e_{i + 1} + f_i$ bağıntılarını sağlar, yani $e_0 = \sum_{i = 0}^{n - 1} x^{i} f_i$. Birinci mertebeye kadar $\lvert t_i \rvert \le \lvert x \rvert \lvert \hat{q}_{i + 1} \rvert$ alınırsa
+$e_i = \hat{q}_i - q_i$ hataları $e_n = 0$ ve $e_i = x e_{i + 1} + f_i$ bağıntılarını sağlar, yani $e_0 = \sum_{i = 0}^{n - 1} x^{i} f_i$. Birinci mertebeye kadar $\lvert t_i \rvert \le \lvert x \rvert \lvert \hat{q}_{i + 1} \rvert$ alınırsa şu bulunur:
 $$ \lvert \hat{q}_0 - p(x) \rvert \le u \Bigl( 2 \sum_{i = 0}^{n} \lvert \hat{q}_i \rvert \lvert x \rvert^{i} - \lvert \hat{q}_0 \rvert - \lvert \hat{q}_n \rvert \lvert x \rvert^{n} \Bigr) . $$ {#eq:flp-running}
-bulunur. Toplam, kendi Horner yinelemesiyle hesaplanır: $\mu_n = \lvert \hat{q}_n \rvert / 2$ ve $\mu_i = \lvert x \rvert \mu_{i + 1} + \lvert \hat{q}_i \rvert$. O zaman $2 \mu_0 - \lvert \hat{q}_0 \rvert$, @eq:flp-running içindeki parantezdir.
+Toplam, kendi Horner yinelemesiyle hesaplanır: $\mu_n = \lvert \hat{q}_n \rvert / 2$ ve $\mu_i = \lvert x \rvert \mu_{i + 1} + \lvert \hat{q}_i \rvert$. O zaman $2 \mu_0 - \lvert \hat{q}_0 \rvert$, @eq:flp-running içindeki parantezdir.
 
 ::: algorithm alg:flp-horner-running (Yürüyen hata sınırlı Horner algoritması)
 1. $q \leftarrow a_n$, $\mu \leftarrow \lvert q \rvert / 2$

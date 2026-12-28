@@ -46,7 +46,7 @@ $h$, kökleri birbirinden farklı $a_1, \dots, a_n$ olan, derecesi $n \ge 1$ ola
 ::: proposition prop:rsurf-hyperelliptic-chart (y² = h(x)'in haritaları) {lean="none: the charts are those of a smooth affine plane curve, and Mathlib has no complex manifold structure on such a curve"}
 $C$ eğrisi pürüzsüz bir afin düzlem eğrisidir ve bir Riemann yüzeyidir. $y \neq 0$ olan bir noktanın yakınında $x$ fonksiyonu bir haritadır. $(a_j, 0)$ yakınında $y$ fonksiyonu bir haritadır ve bu haritada
 $$ x = a_j + \frac{y^2}{h'(a_j)} + O(y^4) . $$ {#eq:rsurf-branch-chart}
-olur. Demek ki $(x, y) \mapsto x$ dönüşümünün katlılığı $(a_j, 0)$'da $2$, öteki yerlerde $1$'dir.
+Demek ki $(x, y) \mapsto x$ dönüşümünün katlılığı $(a_j, 0)$'da $2$, öteki yerlerde $1$'dir.
 :::
 
 ::: proof

@@ -12,9 +12,9 @@ reviewed_by: ""
 
 @eq:ldev-coin-tilt denklemine $\theta = \log 1.5$ ve $I = I(0.6)$ ile dönün. $\delta > 0$ seçin ve yalnızca $0.6n \le S_n < (0.6 + \delta) n$ penceresine bakın. Bu pencerede
 $$ W = e^{-\theta S_n + n\Lambda(\theta)} = e^{-nI} \, e^{-\theta (S_n - 0.6n)} \ge e^{-nI} \, e^{-\theta\delta n} , $$
-olur ve buradan
+olur ve buradan şu elde edilir:
 $$ \mathbb{P}(S_n \ge 0.6n) \ge e^{-n(I + \theta\delta)} \, \mathbb{P}_\theta\big(0.6n \le S_n < (0.6 + \delta) n\big) . $$ {#eq:ldev-window}
-elde edilir. $\mathbb{P}_\theta$ altında atışların beklenen değeri $0.6$ ve varyansı $0.24$'tür. Merkezî limit teoremine (@thm:chf-clt) göre pencere olasılığı $\frac12$ değerine yakınsar: bu, $(S_n - 0.6n)/\sqrt{0.24 n}$ ifadesinin $[0, \delta\sqrt{n/0.24})$ aralığında olma olasılığıdır. $\delta = 0.05$ için Go programı $n = 100$'de $0.36383$, $n = 1000$'de $0.51308$ verir. @eq:ldev-window eşitsizliğinin $\frac1n \log$ değerini alın:
+$\mathbb{P}_\theta$ altında atışların beklenen değeri $0.6$ ve varyansı $0.24$'tür. Merkezî limit teoremine (@thm:chf-clt) göre pencere olasılığı $\frac12$ değerine yakınsar: bu, $(S_n - 0.6n)/\sqrt{0.24 n}$ ifadesinin $[0, \delta\sqrt{n/0.24})$ aralığında olma olasılığıdır. $\delta = 0.05$ için Go programı $n = 100$'de $0.36383$, $n = 1000$'de $0.51308$ verir. @eq:ldev-window eşitsizliğinin $\frac1n \log$ değerini alın:
 $$ \liminf_{n \to \infty} \frac1n \log \mathbb{P}(S_n \ge 0.6n) \ge -I - \theta\delta . $$
 Bu, her $\delta > 0$ için geçerlidir. Bu yüzden sol taraf en az $-I$ olur ve @eq:ldev-coin-limit bir kez daha hiçbir sayım yapmadan çıkar.
 

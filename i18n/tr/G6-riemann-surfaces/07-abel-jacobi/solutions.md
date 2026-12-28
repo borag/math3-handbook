@@ -148,9 +148,9 @@ Demek ki $\beta(x') = \beta(x) - 2 \pi i \, dF_i(x)$ ve $\beta(y') = \beta(y)$'d
 2. $\Theta$, $X$'in karmaşık yapısına göre holomorftur ve $\beta$'nın her sıfırda, rezidüsü sıfırın mertebesi olan basit bir kutbu vardır. Demek ki $\int_{\partial P} \beta$, sıfırların sayısının $2 \pi i$ katıdır. $b_i$ ve $b_i^{-1}$ kenarları birbirini götürür. $a_i$ ve $a_i^{-1}$ kenarları $2 \pi i \int_{a_i} dF_i = 2 \pi i$ verir. $i$ üzerinden toplam $2 \pi i g$'dir.
 3. $F_j \beta$'nın rezidüleriyle $2 \pi i \sum_k F_j(w_k) = \int_{\partial P} F_j \beta$'dır. $n_i = \frac{1}{2 \pi i} \int_{a_i} \beta$ olsun. $F$, $a_i$ boyunca $\varepsilon_i$ kadar değiştiğinden ve böylece $\Theta$'nın iki uçtaki değeri aynı olduğundan bu bir tam sayıdır. $a_i$ ve $a_i^{-1}$ kenarları şunu verir:
 $$ \int_{a_i} \big( F_j \beta - (F_j + Z_{ij})(\beta - 2 \pi i \, dF_i) \big) = 2 \pi i \Big( \int_{a_i} F_j \, dF_i - Z_{ij} n_i + Z_{ij} \Big) . $$
-$b_i$ ve $b_i^{-1}$ kenarları $\delta_{ij} \int_{b_i} \beta$ verir. $y_j$, $b_j$ kenarının ilk noktası olsun. $b_j$ boyunca $F$ vektörü $Z\varepsilon_j$ kadar değişir, dolayısıyla bir $n'_j$ tam sayısıyla $\int_{b_j} \beta = - \pi i Z_{jj} - 2 \pi i (F_j(y_j) - e_j) + 2 \pi i \, n'_j$'dir. Buradan
+$b_i$ ve $b_i^{-1}$ kenarları $\delta_{ij} \int_{b_i} \beta$ verir. $y_j$, $b_j$ kenarının ilk noktası olsun. $b_j$ boyunca $F$ vektörü $Z\varepsilon_j$ kadar değişir, dolayısıyla bir $n'_j$ tam sayısıyla $\int_{b_j} \beta = - \pi i Z_{jj} - 2 \pi i (F_j(y_j) - e_j) + 2 \pi i \, n'_j$'dir. Buradan şu çıkar:
 $$ \sum_k F_j(w_k) = e_j + \kappa_{0, j} + n'_j + \sum_i Z_{ji} (1 - n_i) , \qquad \kappa_{0, j} = \sum_i \int_{a_i} F_j \, dF_i - \tfrac{1}{2} Z_{jj} - F_j(y_j) . $$
-çıkar. Birinci formülün son iki terimi $\Lambda$'da bir vektör oluşturur ve $\kappa_0$, $e$'ye bağlı değildir.
+Birinci formülün son iki terimi $\Lambda$'da bir vektör oluşturur ve $\kappa_0$, $e$'ye bağlı değildir.
 :::
 
 ::: solution exr:ajac-compute

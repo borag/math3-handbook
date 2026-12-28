@@ -23,11 +23,11 @@ $a$ ve $b$ pozitif tam sayılar ise ve $k = (a^2 + b^2)/(ab + 1)$ bir tam sayı 
 :::
 
 ::: proof
-$k$'nin kare olmadığını varsayalım. $x^2 + y^2 = k(xy + 1)$ denkleminin, $(a, b)$ ikilisini de içeren pozitif tam sayı çözümleri arasından $x + y$ toplamı en küçük olanı seçelim ve simetri nedeniyle $x \geq y$ alalım. $t^2 - ky \cdot t + (y^2 - k) = 0$ denkleminin öbür kökü
+$k$'nin kare olmadığını varsayalım. $x^2 + y^2 = k(xy + 1)$ denkleminin, $(a, b)$ ikilisini de içeren pozitif tam sayı çözümleri arasından $x + y$ toplamı en küçük olanı seçelim ve simetri nedeniyle $x \geq y$ alalım. $t^2 - ky \cdot t + (y^2 - k) = 0$ denkleminin öbür kökü şudur:
 $$
 x' = ky - x = \frac{y^2 - k}{x} .
 $$
-olur. $y^2 \neq k$ olduğundan $x'$ sıfır değildir. $x' < 0$ ise $x'^2 + y^2 = k(x'y + 1) \leq 0$ olur ve bu yanlıştır. Bu yüzden $x' \geq 1$ ve $x' < y^2/x \leq x$ bulunur. O zaman $(x', y)$ pozitif tam sayılardan oluşan bir çözümdür ve $x' + y < x + y$ olur. Bu, $(x, y)$ seçimine aykırıdır.
+$y^2 \neq k$ olduğundan $x'$ sıfır değildir. $x' < 0$ ise $x'^2 + y^2 = k(x'y + 1) \leq 0$ olur ve bu yanlıştır. Bu yüzden $x' \geq 1$ ve $x' < y^2/x \leq x$ bulunur. O zaman $(x', y)$ pozitif tam sayılardan oluşan bir çözümdür ve $x' + y < x + y$ olur. Bu, $(x, y)$ seçimine aykırıdır.
 :::
 
 Engel, Avustralya problem komitesinin altı üyesinden hiçbirinin bu problemi çözemediğini ve olimpiyatta on bir öğrencinin tam çözüm verdiğini aktarır [@engel1998]. Bölümü $k = m^2$ olan bir çözümden başlayan aynı iniş, @fig:oly-vieta-descent içindeki resimde görüldüğü gibi $(m, 0)$ ya da $(0, m)$ ikilisinde biter. Geriye doğru okunduğunda bütün çözümler $x_0 = 0$, $x_1 = m$ ve $x_{i+1} = m^2 x_i - x_{i-1}$ ile elde edilir.

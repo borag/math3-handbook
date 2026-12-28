@@ -61,7 +61,7 @@ $k \ge 20 \sqrt{n} \ln n$ olduğundan $(3k/50)/\sqrt{n}$ terimi en az $1.2 \ln n
 
 Sonuç için $X = k^2/(1700 \ln^2 k) \ge 3$ ve $n = \lfloor X \rfloor \ge 3$ olsun. $X \le k^2$ olduğundan $\ln n \le 2 \ln k$ ve
 $$ 20 \sqrt{n} \ln n \le 20 \cdot \frac{k}{\sqrt{1700} \ln k} \cdot 2 \ln k = \frac{40 k}{\sqrt{1700}} < k . $$
-olur. Demek ki $k' = \lceil 20 \sqrt{n} \ln n \rceil \le k$'dir. Mavi $K_{k'}$ içermeyen bir boyama mavi $K_k$ da içermez, dolayısıyla $R(3, k) \ge R(3, k') > n$ ve $R(3, k) \ge n + 1 > X$ olur.
+Demek ki $k' = \lceil 20 \sqrt{n} \ln n \rceil \le k$'dir. Mavi $K_{k'}$ içermeyen bir boyama mavi $K_k$ da içermez, dolayısıyla $R(3, k) \ge R(3, k') > n$ ve $R(3, k) \ge n + 1 > X$ olur.
 :::
 
 1700 sabiti olabilecek en iyi sabitten çok uzaktır ve $R(3, k)$'nin gerçek mertebesi $k^2/\ln k$'dir [@alon2016]. İspat, genel lemmanın neden yararlı olduğunu gösterir: bütün olaylar için tek bir simetrik $p$ sınırının, olayları hem çok sayıda hem de olası olan üçgenleri kapsaması gerekirdi.

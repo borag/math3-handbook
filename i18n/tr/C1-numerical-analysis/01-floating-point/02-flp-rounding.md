@@ -70,7 +70,7 @@ Yani birbirine yakın iki sayının çıkarılması yeni bir hata yapmaz. Ama @s
 ::: example ex:flp-model-chain (İşlemlerden oluşan bir zincir)
 $F$'nin $x$, $y$, $w$ sayıları için $z = (x + y) \cdot w$ değerini hesaplayın. @eq:flp-model iki kez uygulanırsa,
 $$ \hat{z} = \bigl((x + y)(1 + \delta_1)\bigr) w (1 + \delta_2) = z (1 + \delta_1)(1 + \delta_2) , \qquad \lvert \delta_1 \rvert, \lvert \delta_2 \rvert \le u . $$
-olur. Yani $\lvert \theta \rvert \le 2u + u^2$ olmak üzere $\hat{z} = z(1 + \theta)$ elde edilir. Genel olarak $1 + \delta_i$ biçimindeki $n$ çarpanın çarpımı, $nu < 1$ olduğunda @lem:nla-gamma gereğince $\lvert \theta \rvert \le \gamma_n = nu/(1 - nu)$ olmak üzere $1 + \theta$ olur.
+Yani $\lvert \theta \rvert \le 2u + u^2$ olmak üzere $\hat{z} = z(1 + \theta)$ elde edilir. Genel olarak $1 + \delta_i$ biçimindeki $n$ çarpanın çarpımı, $nu < 1$ olduğunda @lem:nla-gamma gereğince $\lvert \theta \rvert \le \gamma_n = nu/(1 - nu)$ olmak üzere $1 + \theta$ olur.
 :::
 
 Birçok işlemcide, bir kez yuvarlayan $\operatorname{fma}(x, y, z) = \operatorname{fl}(xy + z)$ birleşik çarpma-toplama işlemi vardır. Daha hızlı ve daha doğrudur ama hesaplanan basamakları değiştirir. Go, bazı işlemcilerde `x*y + z` ifadesini birleştirebilir; `float64(x*y) + z` dönüşümü bunu yasaklar ve programlarımız basamakların önemli olduğu yerlerde bunu kullanır.

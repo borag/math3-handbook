@@ -98,7 +98,7 @@ $$ A \xrightarrow{\ k\ } \operatorname{cyl}(f) \xrightarrow{\ (a, a', b) \mapsto
 ::: proof
 $d^2(a, a', b)$'nin birinci bileşeni $d(da - a') + da' = 0$'dır ve öteki ikisi koninin bileşenleridir. Ayrıca $qd(a, a', b) = fda - fa' + fa' + db = dq(a, a', b)$'dir ve $k$ ile $j$ hakkındaki iddialar doğrudan görülür. $h(a, a', b) = (0, -a, 0)$ alın. O zaman
 $$ (dh + hd)(a, a', b) = (a,\ da,\ -fa) + (0,\ -da + a',\ 0) = (a,\ a',\ -fa) = (1 - jq)(a, a', b) . $$
-olur. Dizi $s(a', b) = (0, a', b)$ ve $r(a, a', b) = a$ ile parçalanır.
+Dizi $s(a', b) = (0, a', b)$ ve $r(a, a', b) = a$ ile parçalanır.
 :::
 
 @fig:lexh-cylinder üç kompleksi çizer. @eq:lexh-cylinder-sequence dizisi için $\theta(a', b) = rds(a', b) = -a'$'dür. Demek ki yukarıdaki işaretle uyumlu olarak $-\theta = \pi$'dir. Topolojide bir $X \to Y$ dönüşümünün silindiri, $X \times [0, 1]$'i bir ucu boyunca $Y$'ye yapıştırır; koni ise öteki ucu bir noktaya büzer.

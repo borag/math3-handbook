@@ -116,7 +116,7 @@ $$ s^{i+1}d^i + d^{i-1}s^i = t^{i+1}r^{i+1}\iota^{i+1}e^i + \iota^i e^{i-1} t^i 
 ::: solution exr:chcx-dual-snake
 @eq:chcx-snake-rule kuralının duali şöyle okunur: $m\colon \operatorname{coker} a \to T$ mono ise ve $y'\colon B' \to T$ ile $w'\colon C \to T$, $y'f' = m\pi$ ve $w'g = y'b$ eşitliklerini sağlıyorsa $m\delta' = w'\kappa$'dır. @prop:chcx-covers önermesinin duali gereğince böyle $m$, $y'$ ve $w'$ vardır. $p$, $y$ ve $w$, $gy = \kappa p$ ve $f'w = by$ olmak üzere, $\delta$'nın kuruluşundaki gibi olsun. O zaman
 $$ m\delta p = m\pi w = y'f'w = y'by = w'gy = w'\kappa p = m\delta' p . $$
-olur. $m$ mono ve $p$ epi olduğundan $\delta = \delta'$ olur.
+$m$ mono ve $p$ epi olduğundan $\delta = \delta'$ olur.
 :::
 
 ::: solution exr:chcx-two-totals

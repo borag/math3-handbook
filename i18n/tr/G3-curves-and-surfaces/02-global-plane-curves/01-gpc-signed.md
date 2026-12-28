@@ -60,9 +60,9 @@ $K \subseteq \mathbb{R}^m$ olsun ve $\boldsymbol{\varphi} : K \to S^1$ sürekli 
 
 Açı fonksiyonlarının var olduğunun ispatında, $\mathbf{u} \cdot \mathbf{w} > 0$ olan iki birim vektör $\mathbf{u}$ ve $\mathbf{w}$ hakkında küçük bir olgu kullanılır. Şunu tanımlayın:
 $$ \operatorname{ang}(\mathbf{u}, \mathbf{w}) = \arcsin \det(\mathbf{u}, \mathbf{w}) \in (-\pi/2, \pi/2) . $$ {#eq:gpc-ang}
-$\mathbf{u}$ ve $J\mathbf{u}$ vektörleri bir ortonormal taban oluşturur ve $\mathbf{w} = (\mathbf{u} \cdot \mathbf{w})\mathbf{u} + \det(\mathbf{u}, \mathbf{w})\,J\mathbf{u}$ olur. $\delta = \operatorname{ang}(\mathbf{u}, \mathbf{w})$ için ikinci katsayı $\sin\delta$'dır, birinci katsayı ise $1 - \sin^2\delta$'nın pozitif kökü olan $\cos\delta$'dır. $\mathbf{e}(\alpha + \delta) = \cos\delta\,\mathbf{e}(\alpha) + \sin\delta\,J\mathbf{e}(\alpha)$ olduğundan
+$\mathbf{u}$ ve $J\mathbf{u}$ vektörleri bir ortonormal taban oluşturur ve $\mathbf{w} = (\mathbf{u} \cdot \mathbf{w})\mathbf{u} + \det(\mathbf{u}, \mathbf{w})\,J\mathbf{u}$ olur. $\delta = \operatorname{ang}(\mathbf{u}, \mathbf{w})$ için ikinci katsayı $\sin\delta$'dır, birinci katsayı ise $1 - \sin^2\delta$'nın pozitif kökü olan $\cos\delta$'dır. $\mathbf{e}(\alpha + \delta) = \cos\delta\,\mathbf{e}(\alpha) + \sin\delta\,J\mathbf{e}(\alpha)$ olduğundan şunu elde ederiz:
 $$ \mathbf{u} = \mathbf{e}(\alpha) \implies \mathbf{w} = \mathbf{e}\big(\alpha + \operatorname{ang}(\mathbf{u}, \mathbf{w})\big) . $$ {#eq:gpc-ang-step}
-elde ederiz. $\operatorname{ang}$ fonksiyonu, $\mathbf{u} \cdot \mathbf{w} > 0$ olan ikililer kümesinde süreklidir ve $\operatorname{ang}(\mathbf{u}, \mathbf{u}) = 0$'dır.
+$\operatorname{ang}$ fonksiyonu, $\mathbf{u} \cdot \mathbf{w} > 0$ olan ikililer kümesinde süreklidir ve $\operatorname{ang}(\mathbf{u}, \mathbf{u}) = 0$'dır.
 
 ::: theorem thm:gpc-lifting (Açı fonksiyonlarının varlığı ve tekliği)
 $K \subseteq \mathbb{R}^m$ kompakt ve dışbükey olsun, $\boldsymbol{\varphi} : K \to S^1$ sürekli olsun, $\mathbf{p}_0 \in K$ olsun ve $\theta_0$, $\boldsymbol{\varphi}(\mathbf{p}_0) = \mathbf{e}(\theta_0)$ olan bir açı olsun. Bu durumda $\boldsymbol{\varphi}$'nin $\theta(\mathbf{p}_0) = \theta_0$ olan tek bir $\theta$ açı fonksiyonu vardır.

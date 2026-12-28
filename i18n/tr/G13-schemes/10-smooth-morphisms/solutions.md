@@ -141,7 +141,7 @@ $X$, $k$ üzerinde étale ve sonlu tipli olsun. @prop:smo-unramified gereğince 
 
 *Tek bir sunum.* $B = A[x_1, \dots, x_n]/(f_1, \dots, f_r)$ ve $C = B[y_1, \dots, y_m]/(g_1, \dots, g_q)$ olsun. $g_i$'lerin katsayılarını $A[x_1, \dots, x_n]$'deki polinomlara kaldırın. Bu, $G_i \in A[x_1, \dots, x_n, y_1, \dots, y_m]$'leri verir ve
 $$ C = A[x_1, \dots, x_n, y_1, \dots, y_m]/(f_1, \dots, f_r, G_1, \dots, G_q) . $$
-olur. $x_1, \dots, x_r, y_1, \dots, y_q$ değişkenlerine ait minörü alın. $f_i$'ler $y_j$'leri içermez, dolayısıyla matris şudur:
+$x_1, \dots, x_r, y_1, \dots, y_q$ değişkenlerine ait minörü alın. $f_i$'ler $y_j$'leri içermez, dolayısıyla matris şudur:
 $$ \begin{pmatrix} \partial f_i/\partial x_j & 0 \\ \partial G_i/\partial x_j & \partial G_i/\partial y_j \end{pmatrix} . $$
 Determinantı verilen iki minörün çarpımıdır, dolayısıyla $C$'de tersinirdir. Bu yüzden $C$, $A$ üzerinde standart pürüzsüzdür. Göreli boyut $(n + m) - (r + q) = (n - r) + (m - q)$'dur.
 :::

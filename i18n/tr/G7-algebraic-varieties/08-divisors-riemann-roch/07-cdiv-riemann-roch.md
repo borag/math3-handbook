@@ -16,7 +16,7 @@ $$ l(D) - l(K - D) = \deg D + 1 - g . $$ {#eq:cdiv-riemann-roch}
 ::: proof
 İndeksin tanımı gereğince iddia $i(D) = l(K - D)$'dir. $K = \operatorname{div}\omega$ olsun. @prop:cdiv-dual gereğince $\Omega$'nın her elemanı, yalnız bir $f \in k(C)$ ile $f\omega$'dır. $f \ne 0$ için
 $$ f\omega \in \Omega(D) \iff D \le \operatorname{div}(f\omega) = \operatorname{div} f + K \iff f \in L(K - D) . $$ {#eq:cdiv-serre-duality}
-olur. Demek ki $f \mapsto f\omega$ bir $L(K - D) \to \Omega(D)$ izomorfizmasıdır ve @eq:cdiv-omega-dimension gereğince $l(K - D) = \dim_k\Omega(D) = i(D)$'dir.
+Demek ki $f \mapsto f\omega$ bir $L(K - D) \to \Omega(D)$ izomorfizmasıdır ve @eq:cdiv-omega-dimension gereğince $l(K - D) = \dim_k\Omega(D) = i(D)$'dir.
 :::
 
 Bu, **eğriler için Riemann-Roch teoremi**dir (Riemann-Roch theorem for curves). $i(D)$ sayısı esas kısımlar üzerindeki koşulların bir boyutuydu. Şimdi aynı eğri üzerindeki fonksiyonların bir uzayının boyutudur. Denklem simetriktir: $D$'nin yerine $K - D$ koyarsak iki taraf da işaret değiştirir.

@@ -94,9 +94,9 @@ olur ve eşitlik ancak ve ancak iki vektörden biri ötekinin skaler katı oldu�
 :::
 
 ::: proof
-$\mathbf{u} = \mathbf{0}$ ise iki taraf da 0'dır ve $\mathbf{u} = 0\mathbf{v}$, $\mathbf{v}$ vektörünün bir katıdır; yani iddia doğrudur. $\mathbf{u} \neq \mathbf{0}$ olsun. $t = (\mathbf{u} \cdot \mathbf{v}) / (\mathbf{u} \cdot \mathbf{u})$, $\mathbf{p} = t\mathbf{u}$ ve $\mathbf{r} = \mathbf{v} - \mathbf{p}$ alın. O zaman $\mathbf{u} \cdot \mathbf{r} = \mathbf{u} \cdot \mathbf{v} - t\, \mathbf{u} \cdot \mathbf{u} = 0$ olur, dolayısıyla $\mathbf{p} \cdot \mathbf{r} = t\, (\mathbf{u} \cdot \mathbf{r}) = 0$ olur. @prop:pythagoras önermesini $\mathbf{v} = \mathbf{p} + \mathbf{r}$ üzerine uygularsak
+$\mathbf{u} = \mathbf{0}$ ise iki taraf da 0'dır ve $\mathbf{u} = 0\mathbf{v}$, $\mathbf{v}$ vektörünün bir katıdır; yani iddia doğrudur. $\mathbf{u} \neq \mathbf{0}$ olsun. $t = (\mathbf{u} \cdot \mathbf{v}) / (\mathbf{u} \cdot \mathbf{u})$, $\mathbf{p} = t\mathbf{u}$ ve $\mathbf{r} = \mathbf{v} - \mathbf{p}$ alın. O zaman $\mathbf{u} \cdot \mathbf{r} = \mathbf{u} \cdot \mathbf{v} - t\, \mathbf{u} \cdot \mathbf{u} = 0$ olur, dolayısıyla $\mathbf{p} \cdot \mathbf{r} = t\, (\mathbf{u} \cdot \mathbf{r}) = 0$ olur. @prop:pythagoras önermesini $\mathbf{v} = \mathbf{p} + \mathbf{r}$ üzerine uygularsak şunu buluruz:
 $$ \lVert \mathbf{v} \rVert^2 = \lVert \mathbf{p} \rVert^2 + \lVert \mathbf{r} \rVert^2 \geq \lVert \mathbf{p} \rVert^2 = t^2 \lVert \mathbf{u} \rVert^2 = \frac{(\mathbf{u} \cdot \mathbf{v})^2}{\lVert \mathbf{u} \rVert^2} . $$
-bulunur. $\lVert \mathbf{u} \rVert^2$ ile çarpın ve karekök alın: $|\mathbf{u} \cdot \mathbf{v}| \leq \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert$ elde edilir.
+$\lVert \mathbf{u} \rVert^2$ ile çarpın ve karekök alın: $|\mathbf{u} \cdot \mathbf{v}| \leq \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert$ elde edilir.
 
 Eşitlik ancak ve ancak $\lVert \mathbf{r} \rVert = 0$ olduğunda, yani $\mathbf{v} = t\mathbf{u}$ olduğunda geçerlidir. Demek ki eşitlik varsa $\mathbf{v}$, $\mathbf{u}$ vektörünün bir katıdır. Tersine, vektörlerden biri ötekinin katı olsun. $\mathbf{v} = c\mathbf{u}$ ise @prop:length-rules gereğince $|\mathbf{u} \cdot \mathbf{v}| = |c| \, \lVert \mathbf{u} \rVert^2 = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert$ olur. $\mathbf{u} \neq \mathbf{0}$ iken $\mathbf{u} = c\mathbf{v}$ ise $c \neq 0$ ve $\mathbf{v} = c^{-1}\mathbf{u}$ olur; bu da önceki durumdur.
 :::
@@ -114,9 +114,9 @@ Lean bu teoremi math3-lean kütüphanesinde kontrol eder ve aşağıdaki kutu ko
 
 ## İki vektör arasındaki açı
 
-Kenarları $a$ ve $b$ olan ve aralarındaki açı $\theta$ olan bir üçgende üçüncü kenar $c$, kosinüs teoremi $c^2 = a^2 + b^2 - 2ab\cos\theta$ bağıntısını sağlar. Bunu @fig:angle-cosine içindeki, kenarları $\mathbf{u}$, $\mathbf{v}$ ve $\mathbf{u} - \mathbf{v}$ olan üçgene uygulayın. @eq:expand-square bağıntısında $\mathbf{v}$ yerine $-\mathbf{v}$ alırsak
+Kenarları $a$ ve $b$ olan ve aralarındaki açı $\theta$ olan bir üçgende üçüncü kenar $c$, kosinüs teoremi $c^2 = a^2 + b^2 - 2ab\cos\theta$ bağıntısını sağlar. Bunu @fig:angle-cosine içindeki, kenarları $\mathbf{u}$, $\mathbf{v}$ ve $\mathbf{u} - \mathbf{v}$ olan üçgene uygulayın. @eq:expand-square bağıntısında $\mathbf{v}$ yerine $-\mathbf{v}$ alırsak şunu buluruz:
 $$ \lVert \mathbf{u} - \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 - 2\, \mathbf{u} \cdot \mathbf{v} + \lVert \mathbf{v} \rVert^2 . $$
-bulunur. İki formülü karşılaştırın: $\mathbf{u} \cdot \mathbf{v} = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert \cos\theta$. Düzlemde ve uzayda bu, üçgenlerle ilgili bir olgudur. $\mathbb{R}^n$ içinde bunu tersine çevirir ve açıyı tanımlamak için kullanırız.
+İki formülü karşılaştırın: $\mathbf{u} \cdot \mathbf{v} = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert \cos\theta$. Düzlemde ve uzayda bu, üçgenlerle ilgili bir olgudur. $\mathbb{R}^n$ içinde bunu tersine çevirir ve açıyı tanımlamak için kullanırız.
 
 ::: figure fig:angle-cosine {fig=a1-angle-cosine width=0.65}
 Kenarları $\mathbf{u} = (4, 1)$, $\mathbf{v} = (1, 3)$ ve $\mathbf{u} - \mathbf{v}$ olan, uzunlukları $a$, $b$ ve $c$ olan üçgen. Bu üçgene uygulanan $c^2 = a^2 + b^2 - 2ab\cos\theta$ kosinüs teoremi $\mathbf{u} \cdot \mathbf{v} = \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert \cos\theta$ sonucunu verir.
@@ -149,7 +149,7 @@ $\mathbf{u}$ ve $\mathbf{v}$, $\mathbb{R}^n$ içinde vektörler olsun. O zaman $
 ::: proof
 @eq:expand-square ve @thm:cauchy-schwarz gereğince
 $$ \lVert \mathbf{u} + \mathbf{v} \rVert^2 = \lVert \mathbf{u} \rVert^2 + 2\, \mathbf{u} \cdot \mathbf{v} + \lVert \mathbf{v} \rVert^2 \leq \lVert \mathbf{u} \rVert^2 + 2 \lVert \mathbf{u} \rVert \, \lVert \mathbf{v} \rVert + \lVert \mathbf{v} \rVert^2 = \left( \lVert \mathbf{u} \rVert + \lVert \mathbf{v} \rVert \right)^2 . $$
-olur. $\lVert \mathbf{u} + \mathbf{v} \rVert$ ve $\lVert \mathbf{u} \rVert + \lVert \mathbf{v} \rVert$ sayılarının ikisi de en az 0'dır, bu yüzden karekök alıp eşitsizliği koruyabiliriz.
+$\lVert \mathbf{u} + \mathbf{v} \rVert$ ve $\lVert \mathbf{u} \rVert + \lVert \mathbf{v} \rVert$ sayılarının ikisi de en az 0'dır, bu yüzden karekök alıp eşitsizliği koruyabiliriz.
 :::
 
 Aynı açılım bir özdeşlik daha verir. Bu özdeşlik, @fig:parallelogram-law içindeki gibi bir paralelkenarın iki köşegenini kenarlarıyla karşılaştırır.
@@ -157,7 +157,6 @@ Aynı açılım bir özdeşlik daha verir. Bu özdeşlik, @fig:parallelogram-law
 ::: proposition prop:parallelogram-law (Paralelkenar özdeşliği)
 $\mathbf{u}$ ve $\mathbf{v}$, $\mathbb{R}^n$ içinde vektörler olsun. O zaman
 $$ \lVert \mathbf{u} + \mathbf{v} \rVert^2 + \lVert \mathbf{u} - \mathbf{v} \rVert^2 = 2\lVert \mathbf{u} \rVert^2 + 2\lVert \mathbf{v} \rVert^2 . $$
-olur.
 :::
 
 ::: proof

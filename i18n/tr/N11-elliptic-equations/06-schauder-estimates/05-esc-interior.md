@@ -19,7 +19,7 @@ $R = \frac12$ ile $(-R, R)$ aralığı üzerinde dondurma. (a) $a(x) = 1 + |x|^{
 ::: theorem thm:esc-divergence (Hölder sürekli gradyan)
 $A$, $B_1$ üzerinde $A \xi \cdot \xi \ge a_0 |\xi|^2$'yi sağlasın ve elemanları, $C^{0,\gamma}(\bar B_1)$'de, normu en çok $\Lambda$ olan fonksiyonlar olsun. $f \in L^\infty(B_1)$ ve değerleri $\mathbb{R}^n$'de olan $F \in C^{0,\gamma}(\bar B_1)$ olsun. $u \in H^1(B_1)$, $B_1$'de $-\operatorname{div}(A \nabla u) = f - \operatorname{div} F$'nin bir zayıf çözümüyse $u \in C^{1,\gamma}(\bar B_{1/2})$'dir ve
 $$ \lVert u \rVert_{C^{1,\gamma}(\bar B_{1/2})} \le C \big( \lVert u \rVert_{L^2(B_1)} + \sup |f| + \lVert F \rVert_{C^{0,\gamma}(\bar B_1)} \big) . $$ {#eq:esc-divergence}
-olur. $C$ sabiti yalnızca $n$, $\gamma$, $a_0$ ve $\Lambda$'ya bağlıdır. $A$ matrisinin simetrik olması gerekmez.
+$C$ sabiti yalnızca $n$, $\gamma$, $a_0$ ve $\Lambda$'ya bağlıdır. $A$ matrisinin simetrik olması gerekmez.
 :::
 
 Plan, $J(\nabla u, B_r(x_0))$'ı $C r^{n+2\gamma}$ ile sınırlamak ve @thm:esc-campanato teoremini kullanmaktır. Başlangıçta yalnızca $\nabla u \in L^2$ olduğunu biliriz. Bu yüzden üç adımda ilerleriz: önce $|\nabla u|^2$'nin küçük yuvarlar üzerindeki integrali, sonra küçük bir kayıpla $|\nabla u|$ için bir sınır, sonra tam üs.

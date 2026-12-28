@@ -71,7 +71,7 @@ $P_M$ polinomuna $M$'nin **Hilbert polinomu** (Hilbert polynomial) denir. $P_M \
 
 *Bir hiperyüzey.* $f \in k[x_1, \dots, x_r]$, derecesi $s \ge 1$ olan, sıfırdan farklı bir form ve $S = k[x_1, \dots, x_r]/(f)$ olsun. $f$ ile çarpma birebirdir ve dereceleri $s$ artırır. Demek ki $(f)$ içindeki, derecesi $n$ olan formların boyutu, derecesi $n - s$ olan formlarınkiyle aynıdır ve
 $$ \operatorname{HS}_S(t) = \frac{1 - t^s}{(1 - t)^r} = \frac{1 + t + \dots + t^{s - 1}}{(1 - t)^{r - 1}} . $$ {#eq:hsam-hypersurface-series}
-olur. Koni için $r = 3$ ve $s = 2$'dir ve $(1 + t)/(1 - t)^2$'nin açılımı $\sum_n (2n + 1)t^n$'dir. @fig:hsam-series bu kesri okur.
+Koni için $r = 3$ ve $s = 2$'dir ve $(1 + t)/(1 - t)^2$'nin açılımı $\sum_n (2n + 1)t^n$'dir. @fig:hsam-series bu kesri okur.
 
 ::: figure fig:hsam-series {fig=a7-hsam-series width=0.75}
 Bir rasyonel fonksiyon olarak koninin Hilbert serisi. Kutbun $2$ mertebesi, Hilbert polinomunun $1$ derecesini, payın $t = 1$'deki $2$ değeri ise baş katsayısını verir.

@@ -40,7 +40,7 @@ $A$ bir Dedekind bölgesi olmak üzere $X = \operatorname{Spec} A$ için asal b�
 ::: example ex:lbd-plane-function (Düzlem üzerinde bir fonksiyon)
 $k$ bir cisim ve $\mathbb{P}^2_k$ üzerinde $f = (x^2 - y^2)/z^2$ olsun. $D_+(z)$ ile kesişmeyen biricik asal bölen $V_+(z)$'dir. $D_+(z)$ üzerinde fonksiyon $(x/z - y/z)(x/z + y/z)$'dir. Karakteristik $2$ değilse çarpanlar orantılı değildir ve
 $$ \operatorname{div} f = V_+(x - y) + V_+(x + y) - 2V_+(z) . $$ {#eq:lbd-plane-function}
-olur. $V_+(z)$'deki katsayı $D_+(x)$ üzerinde hesaplanır: orada $f = (1 - (y/x)^2)/(z/x)^2$'dir ve pay $z/x$ ile bölünmez. Karakteristik $2$'de iki doğru eşittir ve $\operatorname{div} f = 2V_+(x - y) - 2V_+(z)$'dir. @fig:lbd-divisor içindeki, bir kübiğin bir kübiğe oranı da aynı biçimde işler.
+$V_+(z)$'deki katsayı $D_+(x)$ üzerinde hesaplanır: orada $f = (1 - (y/x)^2)/(z/x)^2$'dir ve pay $z/x$ ile bölünmez. Karakteristik $2$'de iki doğru eşittir ve $\operatorname{div} f = 2V_+(x - y) - 2V_+(z)$'dir. @fig:lbd-divisor içindeki, bir kübiğin bir kübiğe oranı da aynı biçimde işler.
 :::
 
 ::: figure fig:lbd-divisor {fig=g13-lbd-divisor width=0.9}
@@ -81,7 +81,7 @@ $S = k[x_0, \dots, x_n]$ olsun. $F$, derecesi $d$ olan indirgenemez bir form ols
 
 $H = V_+(x_0)$ olsun. Son iki cümle gereğince $F \ne cx_0$ için
 $$ \operatorname{div}(F/x_0^d) = V_+(F) - dH . $$ {#eq:lbd-form-divisor}
-olur. $H$'deki katsayı için bir $i \neq 0$ alın. $U_i$ üzerinde fonksiyon $(F/x_i^d)/(x_0/x_i)^d$'dir ve $F/x_i^d$'nin $H$ boyunca mertebesi $0$'dır.
+$H$'deki katsayı için bir $i \neq 0$ alın. $U_i$ üzerinde fonksiyon $(F/x_i^d)/(x_0/x_i)^d$'dir ve $F/x_i^d$'nin $H$ boyunca mertebesi $0$'dır.
 
 Tersine, $Y \neq H$ bir asal bölen olsun. $U_0$ ile kesişir, çünkü $H$'nin içindeki bir asal bölen $H$'ye eşittir. O zaman @prop:lbd-factorial-ring gereğince $A_0$'ın bir $g$ asal elemanıyla $Y \cap U_0 = V(g)$'dir. $F = x_0^dg \in S$ olan en küçük $d$ için $F$ formu $x_0$ ile bölünmez. İndirgenemezdir, çünkü $F$'nin bir çarpanlaması $g$'nin bir çarpanlamasını verir. $V_+(F)$ kümesi indirgenemezdir ve $U_0$ üzerinde $Y$ ile uyuşur. Demek ki $V_+(F) = Y$'dir.
 

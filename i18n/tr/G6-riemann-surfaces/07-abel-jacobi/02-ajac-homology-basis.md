@@ -27,7 +27,7 @@ $X$, cinsi $g \geq 1$ olan kompakt bir Riemann yüzeyi olsun.
 2. $2g$ tane $c_1, \dots, c_{2g}$ sınıfı için $\det(c_i \cdot c_j) = \pm 1$ ise bunlar $H_1(X, \mathbb{Z})$'nin bir tabanını oluşturur.
 3. $\varphi \colon X \to M_g$, $a_1 b_1 a_1^{-1} b_1^{-1} \cdots a_g b_g a_g^{-1} b_g^{-1}$ sözcüğünün yüzeyi üzerine bir homeomorfizma olsun ve $a_i, b_i \in H_1(X, \mathbb{Z})$, $\varphi$'nin $a_i, b_i$ ilmeklerine gönderdiği sınıflar olsun. $\varphi_*[X] = [M_g]$ ise
 $$ a_i \cdot b_j = \delta_{ij} , \qquad a_i \cdot a_j = b_i \cdot b_j = 0 \qquad (1 \leq i, j \leq g) . $$ {#eq:ajac-canonical-table}
-olur. $\varphi_*[X] = - [M_g]$ ise aynısı, her $i$ için $a_i$ ile $b_i$'nin yerleri değiştirildikten sonra geçerlidir.
+$\varphi_*[X] = - [M_g]$ ise aynısı, her $i$ için $a_i$ ile $b_i$'nin yerleri değiştirildikten sonra geçerlidir.
 :::
 
 ::: proof

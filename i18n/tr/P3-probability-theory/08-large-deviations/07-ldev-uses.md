@@ -79,9 +79,9 @@ Simülasyon, sermayesi $u + 150$'yi aşan bir yolu durdurur, çünkü oradan son
 
 ## İki parayı ayırt etmek
 
-Bir paranın tura gelme olasılığı $0.5$ ya da $0.6$'dır ve $n$ atış gözlenir. Olabilirlik oranı testi, $0.6$ altındaki olabilirlik $0.5$ altındaki olabilirlikten az değilse $0.6$'yı seçer. $\{\text{yazı}, \text{tura}\}$ üzerindeki iki dağılım $\mu_0 = (0.5, 0.5)$ ve $\mu_1 = (0.4, 0.6)$ olsun. $\mu_0$ altında olabilirlik oranının logaritması $S_n = \sum_i X_i$ ve $X_i = \log(\mu_1(\xi_i)/\mu_0(\xi_i))$'dir. Burada $\xi_i$, $i$. atışın sonucudur. $X_1$'in $\mu_0$ altındaki kümülant üreten fonksiyonu
+Bir paranın tura gelme olasılığı $0.5$ ya da $0.6$'dır ve $n$ atış gözlenir. Olabilirlik oranı testi, $0.6$ altındaki olabilirlik $0.5$ altındaki olabilirlikten az değilse $0.6$'yı seçer. $\{\text{yazı}, \text{tura}\}$ üzerindeki iki dağılım $\mu_0 = (0.5, 0.5)$ ve $\mu_1 = (0.4, 0.6)$ olsun. $\mu_0$ altında olabilirlik oranının logaritması $S_n = \sum_i X_i$ ve $X_i = \log(\mu_1(\xi_i)/\mu_0(\xi_i))$'dir. Burada $\xi_i$, $i$. atışın sonucudur. $X_1$'in $\mu_0$ altındaki kümülant üreten fonksiyonu şudur:
 $$ \Lambda(t) = \log \sum_a \mu_0(a)^{1 - t} \mu_1(a)^t . $$
-olur. $\mu_0$ altındaki hata $\{S_n \ge 0\}$ olayıdır. Her terimin ortalaması $\mathbb{E}_0[X_1] = -H(\mu_0 \mid \mu_1) < 0$ olduğundan bu bir büyük sapmadır. Chernoff sınırı ve @thm:ldev-cramer gereğince olasılığı $e^{-nC + o(n)}$ olur ve
+$\mu_0$ altındaki hata $\{S_n \ge 0\}$ olayıdır. Her terimin ortalaması $\mathbb{E}_0[X_1] = -H(\mu_0 \mid \mu_1) < 0$ olduğundan bu bir büyük sapmadır. Chernoff sınırı ve @thm:ldev-cramer gereğince olasılığı $e^{-nC + o(n)}$ olur ve
 $$ C = I(0) = -\min_{0 \le t \le 1} \log \sum_a \mu_0(a)^{1 - t} \mu_1(a)^t . $$ {#eq:ldev-chernoff-information}
 $C$ sayısı, iki dağılımın Chernoff bilgisidir [@chernoff1952]. $\mu_1$ altındaki hata da aynı üsse sahiptir, çünkü @eq:ldev-chernoff-information içindeki toplam, $\mu_0$ ile $\mu_1$'in ve $t$ ile $1 - t$'nin yer değiştirmesi altında simetriktir. $\Lambda(0) = \Lambda(1) = 0$ ve $\Lambda$ dışbükey olduğundan minimum $[0, 1]$ içindedir. Go fonksiyonu `ChernoffInformation`, $t = 0.4983$ için $C = 0.005077$ verir. Yani iki hata da en çok $e^{-0.005077 n}$ olur ve $n = 908$ atış ikisini de en çok $\%1$ yapar. Bilgi teorisi üzerine P5 cildi bunu daha ileri götürür.
 
