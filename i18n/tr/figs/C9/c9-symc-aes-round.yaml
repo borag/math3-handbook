@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-symc-aes-round.py in Turkish.
+'SubBytes': 'SubBytes'
+'ShiftRows': 'ShiftRows'
+'MixColumns': 'MixColumns'
+'AddRoundKey': 'AddRoundKey'

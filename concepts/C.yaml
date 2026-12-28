@@ -5954,6 +5954,7 @@
   term:
     en: secure pseudorandom generator
     vi: bộ sinh giả ngẫu nhiên an toàn
+    tr: güvenli sözde rastgele üreteç
   forms:
     en: [secure pseudorandom generators]
   home: C9/02-pseudorandomness/01-owfn-opening
@@ -5962,6 +5963,7 @@
   term:
     en: one-way function
     vi: hàm một chiều
+    tr: tek yönlü fonksiyon
   forms:
     en: [one-way functions]
   home: C9/02-pseudorandomness/02-owfn-one-way
@@ -5970,6 +5972,7 @@
   term:
     en: one-way permutation
     vi: hoán vị một chiều
+    tr: tek yönlü permütasyon
   forms:
     en: [one-way permutations]
   home: C9/02-pseudorandomness/02-owfn-one-way
@@ -5978,6 +5981,7 @@
   term:
     en: hard-core bit
     vi: bit lõi cứng
+    tr: çekirdek bit
   forms:
     en: [hard-core bits]
   home: C9/02-pseudorandomness/03-owfn-hard-core
@@ -5986,18 +5990,21 @@
   term:
     en: next-bit test
     vi: phép thử bit kế tiếp
+    tr: sonraki bit testi
   home: C9/02-pseudorandomness/05-owfn-next-bit
   prerequisites: [secure-pseudorandom-generator, hybrid-argument]
 - id: blum-blum-shub-generator
   term:
     en: Blum-Blum-Shub generator
     vi: bộ sinh Blum-Blum-Shub
+    tr: Blum-Blum-Shub üreteci
   home: C9/02-pseudorandomness/05-owfn-next-bit
   prerequisites: [secure-pseudorandom-generator, quadratic-residue, jacobi-symbol]
 - id: pseudorandom-function
   term:
     en: pseudorandom function
     vi: hàm giả ngẫu nhiên
+    tr: sözde rastgele fonksiyon
   forms:
     en: [pseudorandom functions]
   home: C9/02-pseudorandomness/06-owfn-functions
@@ -6006,28 +6013,34 @@
   term:
     en: GGM tree
     vi: cây GGM
+    tr: GGM ağacı
   home: C9/02-pseudorandomness/06-owfn-functions
   prerequisites: [secure-pseudorandom-generator, pseudorandom-function]
 - id: pseudorandom-permutation
   term:
     en: pseudorandom permutation
     vi: hoán vị giả ngẫu nhiên
+    tr: sözde rastgele permütasyon
   forms:
     en: [pseudorandom permutations, strong pseudorandom permutation]
+    tr: [güçlü sözde rastgele permütasyon]
   home: C9/02-pseudorandomness/07-owfn-permutations
   prerequisites: [pseudorandom-function, permutation]
 - id: prp-prf-switching
   term:
     en: switching lemma for permutations
     vi: bổ đề chuyển đổi cho hoán vị
+    tr: permütasyonlar için geçiş lemması
   forms:
     en: [switching lemma]
+    tr: [geçiş lemması]
   home: C9/02-pseudorandomness/07-owfn-permutations
   prerequisites: [pseudorandom-permutation, pseudorandom-function]
 - id: feistel-network
   term:
     en: Feistel network
     vi: mạng Feistel
+    tr: Feistel ağı
   forms:
     en: [Feistel networks]
   home: C9/02-pseudorandomness/07-owfn-permutations
@@ -6036,22 +6049,27 @@
   term:
     en: digital signature
     vi: chữ ký số
+    tr: dijital imza
   forms:
     en: [digital signatures, signature scheme, signature schemes]
+    tr: [imza şeması]
   home: C9/08-digital-signatures/01-dsig-opening
   prerequisites: [security-game, hash-function]
 - id: lamport-signature
   term:
     en: Lamport signature
     vi: chữ ký Lamport
+    tr: Lamport imzası
   forms:
     en: [Lamport signatures, one-time signature, one-time signatures]
+    tr: [tek seferlik imza]
   home: C9/08-digital-signatures/02-dsig-one-time
   prerequisites: [digital-signature, hash-function]
 - id: winternitz-signature
   term:
     en: Winternitz signature
     vi: chữ ký Winternitz
+    tr: Winternitz imzası
   forms:
     en: [Winternitz signatures]
   home: C9/08-digital-signatures/02-dsig-one-time
@@ -6060,12 +6078,14 @@
   term:
     en: full-domain hash
     vi: băm toàn miền
+    tr: tam tanım kümeli özet
   home: C9/08-digital-signatures/03-dsig-fdh
   prerequisites: [digital-signature, rsa, hash-function]
 - id: identification-scheme
   term:
     en: identification scheme
     vi: lược đồ định danh
+    tr: kimlik doğrulama şeması
   forms:
     en: [identification schemes]
   home: C9/08-digital-signatures/04-dsig-schnorr
@@ -6074,6 +6094,7 @@
   term:
     en: Schnorr signature
     vi: chữ ký Schnorr
+    tr: Schnorr imzası
   forms:
     en: [Schnorr signatures]
   home: C9/08-digital-signatures/05-dsig-forking
@@ -6082,18 +6103,21 @@
   term:
     en: forking lemma
     vi: bổ đề rẽ nhánh
+    tr: çatallanma lemması
   home: C9/08-digital-signatures/05-dsig-forking
   prerequisites: [schnorr-signature]
 - id: eddsa
   term:
     en: EdDSA
     vi: chữ ký EdDSA
+    tr: EdDSA
   home: C9/08-digital-signatures/06-dsig-dsa
   prerequisites: [schnorr-signature, elliptic-curve, hash-function]
 - id: bls-signature
   term:
     en: BLS signature
     vi: chữ ký BLS
+    tr: BLS imzası
   forms:
     en: [BLS signatures]
   home: C9/08-digital-signatures/07-dsig-bls
@@ -6102,6 +6126,7 @@
   term:
     en: aggregate signature
     vi: chữ ký gộp
+    tr: birleştirilmiş imza
   forms:
     en: [aggregate signatures]
   home: C9/08-digital-signatures/07-dsig-bls
@@ -6110,6 +6135,7 @@
   term:
     en: public-key certificate
     vi: chứng chỉ khóa công khai
+    tr: açık anahtar sertifikası
   forms:
     en: [public-key certificates]
   home: C9/08-digital-signatures/08-dsig-certificates
@@ -6118,12 +6144,14 @@
   term:
     en: forward secrecy
     vi: bí mật chuyển tiếp
+    tr: ileriye dönük gizlilik
   home: C9/08-digital-signatures/08-dsig-certificates
   prerequisites: [diffie-hellman, public-key-certificate, security-game]
 - id: stream-cipher
   term:
     en: stream cipher
     vi: mã dòng
+    tr: akış şifresi
   forms:
     en: [stream ciphers]
   home: C9/03-symmetric-encryption/01-symc-opening
@@ -6132,6 +6160,7 @@
   term:
     en: nonce
     vi: số dùng một lần
+    tr: nonce
   forms:
     en: [nonces]
   home: C9/03-symmetric-encryption/01-symc-opening
@@ -6140,14 +6169,17 @@
   term:
     en: chosen-plaintext security
     vi: độ an toàn trước tấn công chọn bản rõ
+    tr: seçilmiş açık metin güvenliği
   forms:
     en: [CPA security, CPA-secure]
+    tr: [CPA güvenliği, CPA güvenli]
   home: C9/03-symmetric-encryption/02-symc-cpa
   prerequisites: [security-game, negligible-function, efficient-adversary]
 - id: block-cipher
   term:
     en: block cipher
     vi: mã khối
+    tr: blok şifre
   forms:
     en: [block ciphers]
   home: C9/03-symmetric-encryption/03-symc-aes
@@ -6156,22 +6188,27 @@
   term:
     en: AES
     vi: AES
+    tr: AES
   forms:
     en: [Advanced Encryption Standard, AES-128]
+    tr: [AES-128]
   home: C9/03-symmetric-encryption/03-symc-aes
   prerequisites: [block-cipher, finite-field]
 - id: s-box
   term:
     en: S-box
     vi: hộp S
+    tr: S-kutusu
   forms:
     en: [S-boxes, substitution box]
+    tr: [yerine koyma kutusu]
   home: C9/03-symmetric-encryption/03-symc-aes
   prerequisites: [block-cipher, finite-field]
 - id: branch-number
   term:
     en: branch number
     vi: số nhánh
+    tr: dallanma sayısı
   forms:
     en: [branch numbers]
   home: C9/03-symmetric-encryption/03-symc-aes
@@ -6180,30 +6217,37 @@
   term:
     en: cipher block chaining
     vi: chế độ xích các khối mã
+    tr: şifre bloğu zincirleme
   forms:
     en: [CBC mode, CBC]
+    tr: [CBC kipi, CBC]
   home: C9/03-symmetric-encryption/04-symc-modes
   prerequisites: [block-cipher, chosen-plaintext-security]
 - id: counter-mode
   term:
     en: counter mode
     vi: chế độ bộ đếm
+    tr: sayaç kipi
   forms:
     en: [CTR mode]
+    tr: [CTR kipi]
   home: C9/03-symmetric-encryption/04-symc-modes
   prerequisites: [block-cipher, nonce, chosen-plaintext-security]
 - id: chosen-ciphertext-security
   term:
     en: chosen-ciphertext security
     vi: độ an toàn trước tấn công chọn bản mã
+    tr: seçilmiş şifreli metin güvenliği
   forms:
     en: [CCA security, CCA-secure]
+    tr: [CCA güvenliği, CCA güvenli]
   home: C9/03-symmetric-encryption/05-symc-cca
   prerequisites: [chosen-plaintext-security]
 - id: padding-oracle-attack
   term:
     en: padding oracle attack
     vi: tấn công dùng máy kiểm tra phần đệm
+    tr: dolgu kâhini saldırısı
   forms:
     en: [padding oracle attacks]
   home: C9/03-symmetric-encryption/05-symc-cca
@@ -6212,16 +6256,20 @@
   term:
     en: meet-in-the-middle attack
     vi: tấn công gặp nhau ở giữa
+    tr: ortada buluşma saldırısı
   forms:
     en: [meet-in-the-middle attacks, meet in the middle]
+    tr: [ortada buluşma]
   home: C9/03-symmetric-encryption/06-symc-search
   prerequisites: [block-cipher]
 - id: differential-cryptanalysis
   term:
     en: differential cryptanalysis
     vi: thám mã vi sai
+    tr: diferansiyel kriptanaliz
   forms:
     en: [differential attack, differential attacks]
+    tr: [diferansiyel saldırı]
   home: C9/03-symmetric-encryption/07-symc-differential
   prerequisites: [block-cipher, s-box]
 # Chapter 4
@@ -6229,22 +6277,27 @@
   term:
     en: message authentication code
     vi: mã xác thực thông điệp
+    tr: mesaj doğrulama kodu
   forms:
     en: [message authentication codes, MAC]
+    tr: [MAC]
   home: C9/04-hash-functions/01-hmsg-opening
   prerequisites: [symmetric-cipher, efficient-adversary]
 - id: existential-unforgeability
   term:
     en: unforgeability under chosen messages
     vi: tính không thể giả mạo dưới thông điệp được chọn
+    tr: seçilmiş mesajlar altında taklit edilemezlik
   forms:
     en: [existentially unforgeable, strongly unforgeable]
+    tr: [varoluşsal olarak taklit edilemez, güçlü biçimde taklit edilemez]
   home: C9/04-hash-functions/01-hmsg-opening
   prerequisites: [message-authentication-code, security-game, negligible-function]
 - id: polynomial-mac
   term:
     en: polynomial authentication code
     vi: mã xác thực đa thức
+    tr: polinom doğrulama kodu
   forms:
     en: [polynomial authentication codes]
   home: C9/04-hash-functions/02-hmsg-carter-wegman
@@ -6253,14 +6306,17 @@
   term:
     en: collision resistance
     vi: tính kháng va chạm
+    tr: çakışma direnci
   forms:
     en: [collision-resistant hash function, collision-resistant hash functions, collision-resistant]
+    tr: [çakışmaya dirençli özet fonksiyonu, çakışmaya dirençli]
   home: C9/04-hash-functions/03-hmsg-collisions
   prerequisites: [security-game, efficient-adversary, negligible-function]
 - id: birthday-attack
   term:
     en: birthday attack
     vi: tấn công ngày sinh
+    tr: doğum günü saldırısı
   forms:
     en: [birthday attacks]
   home: C9/04-hash-functions/03-hmsg-collisions
@@ -6269,34 +6325,41 @@
   term:
     en: Merkle-Damgård construction
     vi: cấu trúc Merkle-Damgård
+    tr: Merkle-Damgård yapısı
   home: C9/04-hash-functions/04-hmsg-merkle-damgard
   prerequisites: [collision-resistance]
 - id: length-extension-attack
   term:
     en: length extension attack
     vi: tấn công mở rộng độ dài
+    tr: uzunluk uzatma saldırısı
   forms:
     en: [length extension attacks, length extension]
+    tr: [uzunluk uzatma]
   home: C9/04-hash-functions/04-hmsg-merkle-damgard
   prerequisites: [merkle-damgard-construction, message-authentication-code]
 - id: hmac-code
   term:
     en: HMAC
     vi: HMAC
+    tr: HMAC
   home: C9/04-hash-functions/05-hmsg-hmac-sponge
   prerequisites: [merkle-damgard-construction, message-authentication-code]
 - id: sponge-construction
   term:
     en: sponge construction
     vi: cấu trúc bọt biển
+    tr: sünger yapısı
   forms:
     en: [sponge, sponges]
+    tr: [sünger]
   home: C9/04-hash-functions/05-hmsg-hmac-sponge
   prerequisites: [collision-resistance]
 - id: merkle-tree
   term:
     en: Merkle tree
     vi: cây Merkle
+    tr: Merkle ağacı
   forms:
     en: [Merkle trees]
   home: C9/04-hash-functions/06-hmsg-merkle-tree
@@ -6305,12 +6368,14 @@
   term:
     en: random oracle model
     vi: mô hình tiên tri ngẫu nhiên
+    tr: rastgele kâhin modeli
   home: C9/04-hash-functions/07-hmsg-random-oracle
   prerequisites: [security-reduction, collision-resistance]
 - id: authenticated-encryption
   term:
     en: authenticated encryption
     vi: mã hóa có xác thực
+    tr: doğrulamalı şifreleme
   home: C9/04-hash-functions/08-hmsg-authenticated
   prerequisites: [existential-unforgeability, semantic-security]
 # Chapter 5
@@ -6318,30 +6383,37 @@
   term:
     en: public-key encryption scheme
     vi: hệ mã hóa khóa công khai
+    tr: açık anahtarlı şifreleme şeması
   forms:
     en: [public-key encryption, public-key encryption schemes]
+    tr: [açık anahtarlı şifreleme]
   home: C9/05-rsa-encryption/01-rsac-opening
   prerequisites: [public-key, symmetric-cipher, security-game]
 - id: key-encapsulation-mechanism
   term:
     en: key encapsulation mechanism
     vi: cơ chế đóng gói khóa
+    tr: anahtar kapsülleme mekanizması
   forms:
     en: [KEM, key encapsulation mechanisms]
+    tr: [KEM]
   home: C9/05-rsa-encryption/02-rsac-hybrid
   prerequisites: [public-key-encryption]
 - id: hybrid-encryption
   term:
     en: hybrid encryption
     vi: mã hóa lai
+    tr: hibrit şifreleme
   forms:
     en: [hybrid scheme, hybrid schemes]
+    tr: [hibrit şema]
   home: C9/05-rsa-encryption/02-rsac-hybrid
   prerequisites: [key-encapsulation-mechanism, symmetric-cipher]
 - id: trapdoor-permutation
   term:
     en: trapdoor permutation
     vi: hoán vị cửa sập
+    tr: tuzak kapılı permütasyon
   forms:
     en: [trapdoor permutations]
   home: C9/05-rsa-encryption/03-rsac-assumption
@@ -6350,49 +6422,59 @@
   term:
     en: RSA problem
     vi: bài toán RSA
+    tr: RSA problemi
   forms:
     en: [RSA assumption]
+    tr: [RSA varsayımı]
   home: C9/05-rsa-encryption/03-rsac-assumption
   prerequisites: [rsa, trapdoor-permutation, carmichael-function]
 - id: wiener-attack
   term:
     en: Wiener's attack
     vi: tấn công Wiener
+    tr: Wiener saldırısı
   home: C9/05-rsa-encryption/05-rsac-small-exponents
   prerequisites: [rsa, cf-convergent]
 - id: oaep-padding
   term:
     en: OAEP
     vi: OAEP
+    tr: OAEP
   forms:
     en: [optimal asymmetric encryption padding]
     vi: [phần đệm mã hóa bất đối xứng tối ưu]
+    tr: [en iyi asimetrik şifreleme dolgusu]
   home: C9/05-rsa-encryption/06-rsac-padding
   prerequisites: [rsa-problem, public-key-encryption, random-oracle-model]
 - id: rabin-cryptosystem
   term:
     en: Rabin cryptosystem
     vi: hệ mật Rabin
+    tr: Rabin kriptosistemi
   home: C9/05-rsa-encryption/07-rsac-rabin
   prerequisites: [quadratic-residue, chinese-remainder-theorem, public-key-encryption]
 - id: goldwasser-micali-cryptosystem
   term:
     en: Goldwasser-Micali cryptosystem
     vi: hệ mật Goldwasser-Micali
+    tr: Goldwasser-Micali kriptosistemi
   forms:
     en: [Goldwasser-Micali scheme]
+    tr: [Goldwasser-Micali şeması]
   home: C9/05-rsa-encryption/07-rsac-rabin
   prerequisites: [jacobi-symbol, quadratic-residue, public-key-encryption]
 - id: quadratic-residuosity-assumption
   term:
     en: quadratic residuosity assumption
     vi: giả thiết thặng dư bậc hai
+    tr: karesel kalan varsayımı
   home: C9/05-rsa-encryption/07-rsac-rabin
   prerequisites: [jacobi-symbol, quadratic-residue, negligible-function]
 - id: quadratic-sieve
   term:
     en: quadratic sieve
     vi: sàng bậc hai
+    tr: karesel elek
   home: C9/05-rsa-encryption/08-rsac-factoring
   prerequisites: [smooth-number, chinese-remainder-theorem]
 # Chapter 10
@@ -6400,74 +6482,89 @@
   term:
     en: dual of a Euclidean lattice
     vi: đối ngẫu của một dàn Euclid
+    tr: Öklid kafesinin duali
   home: C9/10-learning-with-errors/01-latw-opening
   prerequisites: [basis, dot-product]
 - id: shortest-vector-problem
   term:
     en: shortest vector problem
     vi: bài toán vectơ ngắn nhất
+    tr: en kısa vektör problemi
   forms:
     en: [SVP]
+    tr: [SVP]
   home: C9/10-learning-with-errors/02-latw-minkowski
   prerequisites: [basis, dot-product]
 - id: closest-vector-problem
   term:
     en: closest vector problem
     vi: bài toán vectơ gần nhất
+    tr: en yakın vektör problemi
   forms:
     en: [CVP]
+    tr: [CVP]
   home: C9/10-learning-with-errors/02-latw-minkowski
   prerequisites: [basis, dot-product]
 - id: bounded-distance-decoding-problem
   term:
     en: bounded distance decoding problem
     vi: bài toán giải mã khoảng cách bị chặn
+    tr: sınırlı uzaklıkta kod çözme problemi
   home: C9/10-learning-with-errors/02-latw-minkowski
   prerequisites: [closest-vector-problem]
 - id: lll-algorithm
   term:
     en: LLL algorithm
     vi: thuật toán LLL
+    tr: LLL algoritması
   home: C9/10-learning-with-errors/03-latw-lll
   prerequisites: [gram-schmidt, shortest-vector-problem]
 - id: nearest-plane-algorithm
   term:
     en: nearest plane algorithm
     vi: thuật toán mặt phẳng gần nhất
+    tr: en yakın düzlem algoritması
   home: C9/10-learning-with-errors/03-latw-lll
   prerequisites: [gram-schmidt, closest-vector-problem]
 - id: short-integer-solution
   term:
     en: short integer solution problem
     vi: bài toán nghiệm nguyên ngắn
+    tr: kısa tam sayı çözümü problemi
   forms:
     en: [SIS problem]
+    tr: [SIS problemi]
   home: C9/10-learning-with-errors/04-latw-sis
   prerequisites: [matrix, shortest-vector-problem]
 - id: learning-with-errors
   term:
     en: learning with errors
     vi: học với lỗi
+    tr: hatalarla öğrenme
   forms:
     en: [LWE problem]
+    tr: [LWE problemi]
   home: C9/10-learning-with-errors/05-latw-lwe
   prerequisites: [matrix, distinguisher, gaussian-elimination]
 - id: leftover-hash-lemma
   term:
     en: leftover hash lemma
     vi: bổ đề băm phần dư
+    tr: artık özet lemması
   home: C9/10-learning-with-errors/06-latw-regev
   prerequisites: [total-variation-distance]
 - id: regev-encryption
   term:
     en: Regev's encryption scheme
     vi: hệ mã hóa Regev
+    tr: Regev şifreleme şeması
   home: C9/10-learning-with-errors/06-latw-regev
   prerequisites: [learning-with-errors, leftover-hash-lemma, public-key]
 - id: discrete-gaussian
   term:
     en: discrete Gaussian
     vi: phân phối Gauss rời rạc
+    tr: ayrık Gauss dağılımı
   forms:
     en: [discrete Gaussians]
   home: C9/10-learning-with-errors/07-latw-gaussian
@@ -6476,12 +6573,14 @@
   term:
     en: smoothing parameter
     vi: tham số làm trơn
+    tr: düzleştirme parametresi
   home: C9/10-learning-with-errors/07-latw-gaussian
   prerequisites: [discrete-gaussian, euclidean-lattice-dual]
 - id: worst-case-reduction
   term:
     en: worst-case to average-case reduction
     vi: phép quy dẫn từ trường hợp xấu nhất về trường hợp trung bình
+    tr: en kötü durumdan ortalama duruma indirgeme
   forms:
     en: [worst-case to average-case reductions]
   home: C9/10-learning-with-errors/08-latw-worst-case
@@ -6491,95 +6590,118 @@
   term:
     en: man-in-the-middle attack
     vi: tấn công người đứng giữa
+    tr: ortadaki adam saldırısı
   forms:
     en: [man-in-the-middle attacks, man in the middle]
+    tr: [ortadaki adam]
   home: C9/06-discrete-logarithms/01-dlgc-opening
   prerequisites: [diffie-hellman]
 - id: computational-diffie-hellman
   term:
     en: computational Diffie-Hellman problem
     vi: bài toán Diffie-Hellman tính toán
+    tr: hesaplamalı Diffie-Hellman problemi
   forms:
     en: [CDH, computational Diffie-Hellman assumption]
+    tr: [CDH, hesaplamalı Diffie-Hellman varsayımı]
   home: C9/06-discrete-logarithms/02-dlgc-assumptions
   prerequisites: [diffie-hellman, cyclic-group, efficient-adversary]
 - id: decisional-diffie-hellman
   term:
     en: decisional Diffie-Hellman problem
     vi: bài toán Diffie-Hellman quyết định
+    tr: karar Diffie-Hellman problemi
   forms:
     en: [DDH, decisional Diffie-Hellman assumption]
+    tr: [DDH, karar Diffie-Hellman varsayımı]
   home: C9/06-discrete-logarithms/02-dlgc-assumptions
   prerequisites: [computational-diffie-hellman, distinguisher]
 - id: random-self-reduction
   term:
     en: random self-reduction
     vi: phép tự quy dẫn ngẫu nhiên
+    tr: rastgele öz indirgeme
   forms:
     en: [random self-reductions, randomly self-reducible]
+    tr: [rastgele öz indirgenebilir]
   home: C9/06-discrete-logarithms/03-dlgc-self-reduction
   prerequisites: [decisional-diffie-hellman, security-reduction]
 - id: elgamal-encryption
   term:
     en: ElGamal encryption
     vi: mã hóa ElGamal
+    tr: ElGamal şifrelemesi
   forms:
     en: [ElGamal scheme, hashed ElGamal]
+    tr: [ElGamal şeması, özetli ElGamal]
   home: C9/06-discrete-logarithms/04-dlgc-elgamal
   prerequisites: [decisional-diffie-hellman, semantic-security]
 - id: cramer-shoup-cryptosystem
   term:
     en: Cramer-Shoup cryptosystem
     vi: hệ mật Cramer-Shoup
+    tr: Cramer-Shoup kriptosistemi
   forms:
     en: [scheme of Cramer and Shoup]
+    tr: [Cramer ve Shoup şeması]
   home: C9/06-discrete-logarithms/05-dlgc-cramer-shoup
   prerequisites: [elgamal-encryption, decisional-diffie-hellman]
 - id: kangaroo-method
   term:
     en: kangaroo method
     vi: phương pháp chuột túi
+    tr: kanguru yöntemi
   forms:
     en: [lambda method, kangaroos]
+    tr: [lambda yöntemi]
   home: C9/06-discrete-logarithms/06-dlgc-generic
   prerequisites: [discrete-logarithm, pollard-rho]
 - id: generic-group-model
   term:
     en: generic group model
     vi: mô hình nhóm tổng quát
+    tr: genel grup modeli
   forms:
     en: [generic algorithm, generic algorithms]
     vi: [thuật toán tổng quát, các thuật toán tổng quát]
+    tr: [genel algoritma]
   home: C9/06-discrete-logarithms/06-dlgc-generic
   prerequisites: [cyclic-group, discrete-logarithm, baby-step-giant-step]
 - id: index-calculus
   term:
     en: index calculus
     vi: phương pháp tính chỉ số
+    tr: indis hesabı
   forms:
     en: [index calculus method]
+    tr: [indis hesabı yöntemi]
   home: C9/06-discrete-logarithms/07-dlgc-index-calculus
   prerequisites: [discrete-logarithm, smooth-number, primitive-root]
 - id: edwards-curve
   term:
     en: Edwards curve
     vi: đường cong Edwards
+    tr: Edwards eğrisi
   forms:
     en: [Edwards curves, twisted Edwards curve]
+    tr: [bükülmüş Edwards eğrisi]
   home: C9/07-elliptic-curves/02-eccp-edwards
   prerequisites: [elliptic-curve-field, weierstrass-equation]
 - id: montgomery-form-curve
   term:
     en: Montgomery form of a curve
     vi: dạng Montgomery của đường cong
+    tr: eğrinin Montgomery biçimi
   forms:
     en: [Montgomery curve, Montgomery curves, Montgomery form]
+    tr: [Montgomery eğrisi, Montgomery biçimi]
   home: C9/07-elliptic-curves/02-eccp-edwards
   prerequisites: [elliptic-curve-field, montgomery-ladder]
 - id: invalid-curve-attack
   term:
     en: invalid curve attack
     vi: tấn công đường cong không hợp lệ
+    tr: geçersiz eğri saldırısı
   forms:
     en: [invalid curve attacks, invalid-curve attack]
   home: C9/07-elliptic-curves/01-eccp-opening
@@ -6588,14 +6710,17 @@
   term:
     en: anomalous curve
     vi: đường cong dị thường
+    tr: anormal eğri
   forms:
     en: [anomalous curves, anomalous]
+    tr: [anormal]
   home: C9/07-elliptic-curves/04-eccp-anomalous
   prerequisites: [elliptic-curve-field, trace-of-frobenius, discrete-logarithm]
 - id: embedding-degree
   term:
     en: embedding degree
     vi: bậc nhúng
+    tr: gömme derecesi
   forms:
     en: [embedding degrees]
   home: C9/07-elliptic-curves/05-eccp-mov
@@ -6604,14 +6729,17 @@
   term:
     en: MOV attack
     vi: tấn công MOV
+    tr: MOV saldırısı
   forms:
     en: [MOV reduction]
+    tr: [MOV indirgemesi]
   home: C9/07-elliptic-curves/05-eccp-mov
   prerequisites: [weil-pairing, discrete-logarithm, embedding-degree]
 - id: distortion-map
   term:
     en: distortion map
     vi: ánh xạ biến dạng
+    tr: bozma dönüşümü
   forms:
     en: [distortion maps]
   home: C9/07-elliptic-curves/06-eccp-pairings
@@ -6620,22 +6748,27 @@
   term:
     en: bilinear Diffie-Hellman problem
     vi: bài toán Diffie-Hellman song tuyến tính
+    tr: bilineer Diffie-Hellman problemi
   forms:
     en: [BDH problem, bilinear Diffie-Hellman assumption]
+    tr: [BDH problemi, bilineer Diffie-Hellman varsayımı]
   home: C9/07-elliptic-curves/06-eccp-pairings
   prerequisites: [bilinear-map, distortion-map, security-game]
 - id: identity-based-encryption
   term:
     en: identity-based encryption
     vi: mã hóa dựa trên định danh
+    tr: kimlik tabanlı şifreleme
   forms:
     en: [identity-based encryption scheme, IBE]
+    tr: [kimlik tabanlı şifreleme şeması, IBE]
   home: C9/07-elliptic-curves/07-eccp-ibe
   prerequisites: [public-key, bilinear-diffie-hellman, security-game]
 - id: pairing-friendly-curve
   term:
     en: pairing-friendly curve
     vi: đường cong thân thiện với cặp ghép
+    tr: eşleşmeye uygun eğri
   forms:
     en: [pairing-friendly curves]
   home: C9/07-elliptic-curves/07-eccp-ibe
@@ -6644,8 +6777,10 @@
   term:
     en: supersingular isogeny graph
     vi: đồ thị đẳng giống siêu kỳ dị
+    tr: süpertekil izojeni çizgesi
   forms:
     en: [supersingular isogeny graphs, isogeny graph]
+    tr: [izojeni çizgesi]
   home: C9/07-elliptic-curves/08-eccp-isogenies
   prerequisites: [supersingular-curve, isogeny, isogeny-degree, j-invariant-weierstrass]
 # Chapter 9
@@ -6653,6 +6788,7 @@
   term:
     en: interactive proof
     vi: chứng minh tương tác
+    tr: etkileşimli ispat
   forms:
     en: [interactive proofs]
   home: C9/09-zero-knowledge/01-zkpf-opening
@@ -6661,6 +6797,7 @@
   term:
     en: soundness error
     vi: sai số đúng đắn
+    tr: sağlamlık hatası
   forms:
     en: [soundness errors]
   home: C9/09-zero-knowledge/01-zkpf-opening
@@ -6669,14 +6806,17 @@
   term:
     en: zero-knowledge proof
     vi: chứng minh không tiết lộ tri thức
+    tr: sıfır bilgi ispatı
   forms:
     en: [zero-knowledge proofs, zero-knowledge, zero knowledge]
+    tr: [sıfır bilgi, sıfır bilgili]
   home: C9/09-zero-knowledge/02-zkpf-simulator
   prerequisites: [interactive-proof, total-variation-distance, negligible-function]
 - id: simulator
   term:
     en: simulator
     vi: bộ mô phỏng
+    tr: simülatör
   forms:
     en: [simulators]
   home: C9/09-zero-knowledge/02-zkpf-simulator
@@ -6685,14 +6825,17 @@
   term:
     en: commitment scheme
     vi: lược đồ cam kết
+    tr: taahhüt şeması
   forms:
     en: [commitment schemes, commitment, commitments]
+    tr: [taahhüt]
   home: C9/09-zero-knowledge/03-zkpf-commitments
   prerequisites: [security-game, adversary-advantage]
 - id: pedersen-commitment
   term:
     en: Pedersen commitment
     vi: cam kết Pedersen
+    tr: Pedersen taahhüdü
   forms:
     en: [Pedersen commitments, Pedersen's commitment]
   home: C9/09-zero-knowledge/03-zkpf-commitments
@@ -6701,6 +6844,7 @@
   term:
     en: Sigma protocol
     vi: giao thức Sigma
+    tr: Sigma protokolü
   forms:
     en: [Sigma protocols]
   home: C9/09-zero-knowledge/05-zkpf-sigma
@@ -6709,6 +6853,7 @@
   term:
     en: proof of knowledge
     vi: chứng minh tri thức
+    tr: bilgi ispatı
   forms:
     en: [proofs of knowledge]
   home: C9/09-zero-knowledge/05-zkpf-sigma
@@ -6717,22 +6862,27 @@
   term:
     en: knowledge extractor
     vi: bộ trích xuất tri thức
+    tr: bilgi çıkarıcı
   forms:
     en: [knowledge extractors, extractor]
+    tr: [çıkarıcı]
   home: C9/09-zero-knowledge/05-zkpf-sigma
   prerequisites: [proof-of-knowledge]
 - id: fiat-shamir-transform
   term:
     en: Fiat-Shamir transform
     vi: phép biến đổi Fiat-Shamir
+    tr: Fiat-Shamir dönüşümü
   forms:
     en: [Fiat-Shamir heuristic]
+    tr: [Fiat-Shamir sezgisel yöntemi]
   home: C9/09-zero-knowledge/06-zkpf-fiat-shamir
   prerequisites: [sigma-protocol, hash-function]
 - id: inner-product-argument
   term:
     en: inner-product argument
     vi: lập luận tích trong
+    tr: iç çarpım argümanı
   forms:
     en: [inner-product arguments]
   home: C9/09-zero-knowledge/07-zkpf-short
@@ -6741,6 +6891,7 @@
   term:
     en: polynomial commitment
     vi: cam kết đa thức
+    tr: polinom taahhüdü
   forms:
     en: [polynomial commitments]
   home: C9/09-zero-knowledge/08-zkpf-kzg
@@ -8314,20 +8465,24 @@
   term:
     en: post-quantum cryptography
     vi: mật mã hậu lượng tử
+    tr: kuantum sonrası kriptografi
   home: C9/11-post-quantum/01-pqcs-opening
   prerequisites: [security-game]
 - id: module-lwe
   term:
     en: module learning with errors
     vi: học với lỗi trên môđun
+    tr: modül üzerinde hatalarla öğrenme
   forms:
     en: [module-LWE]
+    tr: [modül LWE]
   home: C9/11-post-quantum/02-pqcs-module-lwe
   prerequisites: [learning-with-errors, quotient-ring]
 - id: number-theoretic-transform
   term:
     en: number-theoretic transform
     vi: biến đổi lý thuyết số
+    tr: sayı teorik dönüşüm
   forms:
     en: [number-theoretic transforms]
   home: C9/11-post-quantum/03-pqcs-ntt
@@ -8336,30 +8491,35 @@
   term:
     en: Fujisaki-Okamoto transform
     vi: phép biến đổi Fujisaki-Okamoto
+    tr: Fujisaki-Okamoto dönüşümü
   home: C9/11-post-quantum/05-pqcs-fo
   prerequisites: [security-game, hash-function]
 - id: ml-kem
   term:
     en: ML-KEM
     vi: ML-KEM
+    tr: ML-KEM
   home: C9/11-post-quantum/04-pqcs-ml-kem
   prerequisites: [module-lwe, key-encapsulation-mechanism]
 - id: fiat-shamir-with-aborts
   term:
     en: Fiat-Shamir with aborts
     vi: Fiat-Shamir có hủy
+    tr: vazgeçmeli Fiat-Shamir
   home: C9/11-post-quantum/06-pqcs-ml-dsa
   prerequisites: [rejection-sampler, hash-function]
 - id: ml-dsa
   term:
     en: ML-DSA
     vi: ML-DSA
+    tr: ML-DSA
   home: C9/11-post-quantum/06-pqcs-ml-dsa
   prerequisites: [module-lwe, fiat-shamir-with-aborts]
 - id: few-time-signature
   term:
     en: few-time signature
     vi: chữ ký dùng vài lần
+    tr: birkaç seferlik imza
   forms:
     en: [few-time signatures]
   home: C9/11-post-quantum/07-pqcs-slh-dsa
@@ -8368,12 +8528,14 @@
   term:
     en: SLH-DSA
     vi: SLH-DSA
+    tr: SLH-DSA
   home: C9/11-post-quantum/07-pqcs-slh-dsa
   prerequisites: [hash-function, few-time-signature]
 - id: hybrid-key-exchange
   term:
     en: hybrid key exchange
     vi: trao đổi khóa lai
+    tr: hibrit anahtar değişimi
   home: C9/11-post-quantum/08-pqcs-next
   prerequisites: [diffie-hellman, post-quantum-cryptography]
 # C7 Chapter 5 Matchings and Edmonds' algorithm

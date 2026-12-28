@@ -1,0 +1,10 @@
+# The labels of figs/C9/c9-dlgc-problems.py in Turkish.
+'discrete logarithm': 'ayrık logaritma'
+'$\text{given } g^a$': '$\text{verilen } g^a$'
+'$\text{find } a$': '$\text{istenen } a$'
+'computational DH': 'hesaplamalı DH'
+'$\text{given } g^a,\ g^b$': '$\text{verilen } g^a,\ g^b$'
+'$\text{find } g^{ab}$': '$\text{istenen } g^{ab}$'
+'decisional DH': 'karar DH'
+'$\text{given } g^a,\ g^b,\ Z$': '$\text{verilen } g^a,\ g^b,\ Z$'
+'easy in $(\mathbb{Z}/p\mathbb{Z})^\times$': '$(\mathbb{Z}/p\mathbb{Z})^\times$ içinde kolay'

@@ -1,0 +1,4 @@
+# The labels of figs/C9/c9-dsig-schnorr.py in Turkish.
+'prover': 'ispatlayıcı'
+'checker': 'doğrulayıcı'
+'all numbers modulo 2039; exponents modulo 1019': 'bütün sayılar 2039, üsler 1019 modülünde'

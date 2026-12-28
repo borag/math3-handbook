@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/C9-cryptography/01-security-definitions/summary.md
-source_hash: "0bb4c15e"
+source_hash: "21c2b6ca"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 - Sonlu bir grup üzerindeki tek kullanımlık anahtar mükemmel gizlidir (@thm:secd-one-time-pad). Mükemmel gizli her şifrenin en az mesajları kadar anahtarı vardır (@thm:secd-shannon).
 - Bir güvenlik oyunu, saldırganın ne yapabileceğini, ne gördüğünü ve ne zaman kazandığını belirler (@def:secd-game). Bir tahminin avantajı, iki dünyanın farkının yarısıdır (@prop:secd-two-forms).
 - İki dağılımın en iyi ayırt edicisinin avantajı toplam varyasyon uzaklığıdır (@prop:secd-tv-optimal) ve hiçbir dönüşüm bu uzaklığı artırmaz (@prop:secd-tv-map).
-- $k$ hibrit ile, adımlardan en az biri avantajın en az $1/k$ kadarını taşır ve rastgele bir adımın beklenen değeri kesin olarak budur (@thm:secd-hybrid).
+- $k$ adımlı bir hibrit argümanda adımlardan en az biri avantajın en az $1/k$ kadarını taşır ve rastgele bir adımın beklenen değeri kesin olarak budur (@thm:secd-hybrid).
 - Verimli, $\lambda$ cinsinden polinom zaman demektir; ihmal edilebilir ise sonunda her $\lambda^{-c}$ değerinin altında kalmak demektir (@def:secd-efficient, @def:secd-negligible). Toplamlar ortak bir sınır gerektirir (@prop:secd-negligible-rules).
 - Bir indirgeme, bir saldırganı başka bir problemin çözücüsüne dönüştürür; bunun bir maliyeti ve bir kaybı vardır (@def:secd-reduction). Bir mesaj için güvenlik, 2 kayıpla anlamsal güvenlik verir (@thm:secd-semantic).
 - $F$ dışında aynı olan iki oyun en çok $\Pr[F]$ kadar farklıdır (@lem:secd-difference).

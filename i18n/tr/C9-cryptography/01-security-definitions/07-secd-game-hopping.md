@@ -1,7 +1,7 @@
 ---
 title: Oyunlar arasında geçiş
 source: content/C9-cryptography/01-security-definitions/07-secd-game-hopping.md
-source_hash: "2505f92e"
+source_hash: "83fe8517"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ \lvert \Pr[A] - \Pr[B] \rvert \le \Pr[F] \le \frac{q(q - 1)}{2^{\lambda + 1}}
 $\lambda = 128$ ve $q = 2^{32}$ kelime için sınır yaklaşık $2^{-65}$'tir.
 :::
 
-Oyunlarla yapılan bir ispat, oyunların bir $\mathsf{G}_0, \ldots, \mathsf{G}_r$ listesidir. İlki tanımdaki oyundur ve sonuncusunda avantaj doğrudan okunabilir, çoğu zaman da 0'dır. Her adım üç türden birindendir. Aynı dağılımı başka bir biçimde yazar. Ya da kötü bir olayın dışında bir şeyi değiştirir ve bedeli $\Pr[F]$ olur. Ya da bir dağılımın yerine ondan ayırt edilemez bir dağılım koyar ve bedeli bir ayırt edicinin avantajı olur. Üçgen eşitsizliği bedelleri toplar.
+Oyunlarla yapılan bir ispat, oyunların bir $\mathsf{G}_0, \ldots, \mathsf{G}_r$ listesidir. İlki tanımdaki oyundur ve sonuncusunda avantaj doğrudan okunabilir, çoğu zaman da 0'dır. Her adım üç türden birindendir. Aynı dağılımı başka bir biçimde yazar. Ya da bir şeyi yalnızca kötü bir $F$ olayının içinde değiştirir ve bedeli en çok $\Pr[F]$ olur. Ya da bir dağılımın yerine ondan ayırt edilemez bir dağılım koyar ve bedeli bir ayırt edicinin avantajı olur. Üçgen eşitsizliği bedelleri toplar.
 
 Bu kısmın ikinci yöntemi zayıf bir saldırganı güçlü yapar. Bir algoritma evet ya da hayır cevabını verir ve $0.6$ olasılıkla haklıdır. Ona birçok kez sorun ve çoğunluğun cevabını alın.
 

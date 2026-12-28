@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:secd-opening
-1. $26^5 = 11881376$ anahtarı vardır. Saldırgan her biri 26 anahtarlı 5 kaydırma şifresini çözer, bu yüzden 130 harf dener.
+1. $26^5 = 11\,881\,376$ anahtarı vardır. Saldırgan her biri 26 anahtarlı 5 kaydırma şifresini çözer, bu yüzden 130 harf dener.
 2. Sayılar 3, 2 ve 1'dir, yerine koymadan sonra da böyledir. Bu yüzden $I = (3 \cdot 2 + 2 \cdot 1 + 0)/(6 \cdot 5) = 8/30 = 0.267$ olur.
 3. Evet, tek elemanlı bir $\mathcal{K}$ kümesiyle. Programı okuyan herkes $\mathrm{Dec}$ algoritmasını ve yegâne anahtarı bilir ve her müşterinin her mesajının şifresini çözebilir. Kerckhoffs ilkesine uyan hiçbir güvenlik iddiası onun için geçerli değildir.
 :::

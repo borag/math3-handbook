@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-zkpf-or.py in Turkish.
+'$\text{side 0, false: simulated}$': '$\text{taraf 0, yanlış: simüle}$'
+'$\text{choose } e_0, \; z_0 = 344 \text{, then compute } a_0$': '$\text{seçilir: } e_0, \; z_0 = 344 \text{, sonra hesaplanır: } a_0$'
+'$\text{side 1, true: real}$': '$\text{taraf 1, doğru: gerçek}$'
+'$a_1 = (g^k, h^k) \text{ first, then get } e_1$': '$a_1 = (g^k, h^k) \text{ önce, sonra gelir: } e_1$'

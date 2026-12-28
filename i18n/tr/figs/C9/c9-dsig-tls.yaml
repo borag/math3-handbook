@@ -1,0 +1,9 @@
+# The labels of figs/C9/c9-dsig-tls.py in Turkish.
+'client': 'istemci'
+'server': 'sunucu'
+'$\text{ClientHello}, \; g^a$': '$\text{ClientHello}, \; g^a$'
+'$\text{ServerHello}, \; g^b$': '$\text{ServerHello}, \; g^b$'
+'$\{\text{EncryptedExtensions}\}$': '$\{\text{EncryptedExtensions}\}$'
+'$\{\text{Certificate}\}$': '$\{\text{Certificate}\}$'
+'$\{\text{CertificateVerify: } \mathrm{Sign}(\text{hash of transcript})\}$': '$\{\text{CertificateVerify: } \mathrm{Sign}(\text{konuşma kaydının özeti})\}$'
+'$\{\text{Finished: MAC of transcript}\}$': '$\{\text{Finished: konuşma kaydının MAC''i}\}$'

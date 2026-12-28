@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-eccp-sizes.py in Turkish.
+'security strength in bits': 'güvenlik gücü (bit)'
+'key size in bits': 'anahtar boyutu (bit)'
+'RSA': 'RSA'
+'curve': 'eğri'

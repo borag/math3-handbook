@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-dlgc-legendre.py in Turkish.
+'$a \text{ even},\ b \text{ even}$': '$a \text{ çift},\ b \text{ çift}$'
+'$a \text{ even},\ b \text{ odd}$': '$a \text{ çift},\ b \text{ tek}$'
+'$a \text{ odd},\ b \text{ even}$': '$a \text{ tek},\ b \text{ çift}$'
+'$a \text{ odd},\ b \text{ odd}$': '$a \text{ tek},\ b \text{ tek}$'

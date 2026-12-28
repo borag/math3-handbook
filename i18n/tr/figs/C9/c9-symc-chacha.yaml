@@ -1,0 +1,8 @@
+# The labels of figs/C9/c9-symc-chacha.py in Turkish.
+'const': 'sabit'
+'key': 'anahtar'
+'block': 'blok'
+'nonce': 'nonce'
+'(a)~start': '(a)~başlangıç'
+'(b)~column round': '(b)~sütun turu'
+'(c)~diagonal round': '(c)~köşegen turu'

@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-dsig-fdh.py in Turkish.
+'query': 'sorgu'
+'answer': 'cevap'
+'signature': 'imza'
+'$\text{forgery } \sigma^* \text{ on } m_3 \text{ with } (\sigma^*)^e = y$': '$\text{taklit } \sigma^* \text{, mesaj } m_3 \text{: } (\sigma^*)^e = y$'

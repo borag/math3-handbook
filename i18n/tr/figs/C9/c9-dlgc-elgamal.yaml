@@ -1,0 +1,5 @@
+# The labels of figs/C9/c9-dlgc-elgamal.py in Turkish.
+'real world': 'gerçek dünya'
+'random world': 'rastgele dünya'
+'$\mathcal{A} \text{ gets } pk = X$': '$\mathcal{A} \text{ alır: } pk = X$'
+'$m_b\, g^c \text{ uniform}$': '$m_b\, g^c \text{ düzgün}$'
