@@ -31,7 +31,7 @@ Bir permütasyonun uzunluğu $p$ olan iki devri olamaz, çünkü $2p > n$'dir. �
 $$
 \binom{n}{p} (p - 1)! \, (n - p)! = \frac{n!}{p} .
 $$
-En az iki başka nokta vardır. $p$ noktanın her seçimi için öbürlerinden ikisini, $u$'yu ve $v$'yi sabitleyin. $(u\ v)$ ile çarpma öbür $n - p$ noktanın permütasyonunu değiştirir ve kümemizin çift ve tek permütasyonlarını birbiriyle değiştirir. Demek ki bunların yarısı çift permütasyondur ve bu, $A_n$ içinde de $1/p$ oranını verir.
+En az iki başka nokta vardır. $p$ noktanın her seçimi için öbürlerinden ikisini, $u$'yu ve $v$'yi sabitleyin. $(u\ v)$ ile çarpma öbür $n - p$ noktanın permütasyonunu değiştirir ve kümemizin çift ve tek permütasyonlarının yerlerini değiştirir. Demek ki bunların yarısı çift permütasyondur ve bu, $A_n$ içinde de $1/p$ oranını verir.
 :::
 
 $n/2$'den büyük iki farklı asal için olaylar birbirini dışlar. Demek ki $n/2 < p \le n - 3$ olan bir $p$ asalı için uzunluğu $p$ olan bir devri olan elemanların $\beta(n)$ oranı, bu asallar üzerinde $1/p$'lerin toplamıdır. Her $n \ge 8$ için böyle asallar vardır. Bu, Chebyshev'in ispatladığı Bertrand postulatından çıkar: her $m > 3$ tam sayısı için $m < p < 2m - 2$ olan bir $p$ asalı vardır. $m = \lfloor n/2 \rfloor$ alın. @fig:prim-giant ve tablo $\beta(n)$'nin büyüklüğünü gösterir.

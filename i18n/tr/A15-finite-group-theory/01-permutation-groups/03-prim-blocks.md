@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Bir altıgenin $0, 1, \dots, 5$ köşelerini sırayla kırmızıya ve maviye boyayın. Altıgenin 12 simetrisinin her biri renkleri korur ya da birbiriyle değiştirir. Şimdi bunun yerine karşılıklı köşeleri bir çizgiyle birleştirin. Her simetri üç çizgiyi permüte eder. Demek ki $D_6$, altı köşenin iki bölünüşünü korur: iki üçgene ve üç çifte. @fig:prim-blocks bunları gösterir.
+Bir altıgenin $0, 1, \dots, 5$ köşelerini sırayla kırmızıya ve maviye boyayın. Altıgenin 12 simetrisinin her biri renkleri korur ya da yerlerini değiştirir. Şimdi bunun yerine karşılıklı köşeleri bir çizgiyle birleştirin. Her simetri üç çizgiyi permüte eder. Demek ki $D_6$, altı köşenin iki bölünüşünü korur: iki üçgene ve üç çifte. @fig:prim-blocks bunları gösterir.
 
 ::: figure fig:prim-blocks {fig=a15-prim-blocks width=0.9}
 $D_6$'nın bir altıgenin köşeleri üzerindeki iki blok sistemi. Solda: her birinde karşılıklı iki köşe olan üç blok. Sağda: her birinde üç köşe olan iki blok; birinin noktaları dolu, öbürününkiler boştur.
